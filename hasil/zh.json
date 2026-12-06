@@ -1,0 +1,235 @@
+{
+  "kode": "zh",
+  "nama": "Tionghoa (Mandarin)",
+  "aksara": "Hanzi (Sederhana & Tradisional)",
+  "catatan": "pipeline penuh (jieba+pypinyin per-kata + apostrof)",
+  "seed": [
+    "周杰倫 告白氣球",
+    "周杰倫 晴天",
+    "周杰倫 七里香",
+    "鄧紫棋 光年之外",
+    "李榮浩 年少有為",
+    "五月天 突然好想你",
+    "S.H.E 我愛你"
+  ],
+  "gaya_manusia": [
+    {
+      "baris": 38,
+      "kata_per_baris": 6.32,
+      "macron": 117,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "周杰倫 (Jay Chou) - 告白氣球 (Love Confession) (Romanized)"
+    }
+  ],
+  "diff": [
+    {
+      "recall": 0.479,
+      "precision": 0.714,
+      "kata_manusia": 141,
+      "top_hilang": [
+        [
+          "qin'ai",
+          4
+        ],
+        [
+          "zui",
+          2
+        ],
+        [
+          "ooh",
+          2
+        ],
+        [
+          "xie",
+          2
+        ],
+        [
+          "shui",
+          2
+        ],
+        [
+          "huh",
+          2
+        ],
+        [
+          "chorus",
+          2
+        ],
+        [
+          "shang",
+          2
+        ],
+        [
+          "verse",
+          1
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "saina",
+          1
+        ],
+        [
+          "hepan",
+          1
+        ],
+        [
+          "zuo'an",
+          1
+        ],
+        [
+          "kafei",
+          1
+        ],
+        [
+          "shou",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "qin",
+          4
+        ],
+        [
+          "aishang",
+          2
+        ],
+        [
+          "daoge",
+          1
+        ],
+        [
+          "zhinan",
+          1
+        ],
+        [
+          "zuigui",
+          1
+        ],
+        [
+          "xiangxie",
+          1
+        ],
+        [
+          "yue",
+          1
+        ],
+        [
+          "hui",
+          1
+        ],
+        [
+          "gaoza",
+          1
+        ],
+        [
+          "shi",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[daoge]\nni shuo ni youdian nan zhui\nxiang rang wo zhinan er tui\nliwu bu xu tiao zuigui\nzhiyao xiangxie de luoye\nyingzao langman de yue hui\nbu haipa gaoza yiqie\nyongyou ni jiu yongyou quan shi jie\n[fuge]\nqin ai de aishang ni cong natian qi\ntianmi de hen qingyi\nqin ai de bie renxing ni de yanjing\nzai shuo wo yuanyi\nqin ai de aishang ni lian ai ri ji\npiao xiangshui de huiyi\nyi zheng ping de mengjing quandou you ni\njiaoban zai yiqi\n[weizou]\nqin ai de bie renxing ni de yanjing\nzai shuo wo yuanyi",
+      "cuplikan_manusia": "[Verse 1]\nSāinà hépàn\nZuǒ'àn de kāfēi\nWǒ shǒu yībēi\nPǐncháng nǐ dì měi\nLiú xià chún yìn de zuǐ, ooh-ooh\nHuā diàn méiguī\nMíngzì xiě cuò shuí\nGàobái qìqiú\nFēngchuī dào duì jiē\nWéixiào zài tiānshàng fēi, huh, huh\n[Pre-Chorus]\nNǐ shuō nǐ yǒudiǎn nán zhuī\nXiǎng ràng wǒ zhī nán ér tuì\nLǐwù bù xū tiāo zuì guì\nZhǐyào xiāng xiè de luòyè\nYíngzào làngmàn de yuēhuì\nBù hàipà gǎo zá yīqiè\nYǒngyǒu nǐ jiù yǒngyǒu quán shìjiè\n[Chorus]\nQīn'ài de ài shàng nǐ\nCóng nèitiān qǐ\nTiánmì de hěn qīngyì\nQīn'ài de bié rènxì",
+      "lagu": "周杰倫 (Jay Chou) - 告白氣球 (Love Confession) (Romanized)",
+      "asli_judul": "告白氣球 (Love Confession)"
+    }
+  ],
+  "lewati": [
+    {
+      "q": "周杰倫 晴天",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "周杰倫 七里香",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "鄧紫棋 光年之外",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "李榮浩 年少有為",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "五月天 突然好想你",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "S.H.E 我愛你",
+      "alasan": "tidak ada entri romanisasi manusia"
+    }
+  ],
+  "agregat": {
+    "jumlah_lagu": 1,
+    "jumlah_lewati": 6,
+    "recall_rata2": 0.479,
+    "precision_rata2": 0.714,
+    "kata_hilang_paling_sering": [
+      [
+        "qin'ai",
+        4
+      ],
+      [
+        "zui",
+        2
+      ],
+      [
+        "ooh",
+        2
+      ],
+      [
+        "xie",
+        2
+      ],
+      [
+        "shui",
+        2
+      ],
+      [
+        "huh",
+        2
+      ],
+      [
+        "chorus",
+        2
+      ],
+      [
+        "shang",
+        2
+      ],
+      [
+        "verse",
+        1
+      ],
+      [
+        "1",
+        1
+      ],
+      [
+        "saina",
+        1
+      ],
+      [
+        "hepan",
+        1
+      ],
+      [
+        "zuo'an",
+        1
+      ],
+      [
+        "kafei",
+        1
+      ],
+      [
+        "shou",
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Hasil bisa di-regenerasi (TAPI kita commit hasilnya sesuai permintaan)
+# hasil/   <- jangan di-ignore
+
+# Rahasia
+.env
+keys.env

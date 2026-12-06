@@ -1,0 +1,209 @@
+"""Alat bersama proyek FRASA — mengukur romanisasi LOKAL vs romanisasi MANUSIA.
+
+Konsep: satu bahasa satu file (ja.py, zh.py, ko.py, ...). File bahasa hanya
+berisi daftar seed lagu populer; semua logika ada di sini.
+
+Metrik:
+  recall    = kata manusia yang berhasil ditulis ulang oleh romanisasi lokal
+  precision = kata lokal yang juga ada di romanisasi manusia
+Token dinormalkan (diakritik dibuang) supaya pinyin bertanda nada ikut terukur.
+"""
+from __future__ import annotations
+
+import json
+import re
+import sys
+import unicodedata
+from collections import Counter
+from pathlib import Path
+
+SONGID = Path(r"C:\Users\STAR Corps\Documents\song-id")
+if str(SONGID) not in sys.path:
+    sys.path.insert(0, str(SONGID))
+
+import engines as E  # noqa: E402
+
+HASIL_DIR = Path(__file__).resolve().parent / "hasil"
+
+
+# ------------------------------------------------------------ sumber ----
+def strip_diacritics(teks: str) -> str:
+    """Referensi untuk bahasa alfabet-Latin: teks asli tanpa diakritik
+    (NFD lalu buang combining mark)."""
+    t = unicodedata.normalize("NFD", teks or "")
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+
+def cari_entri(q: str):
+    """-> (hit_rom, hit_asli). Asli = entri non-roman yang BUKAN terjemahan,
+    diprioritaskan yang judulnya sama dengan judul roman (tanpa ' (Romanized)').
+    Fallback: kalau tak ada entri roman di hasil pertama, cari lagi dengan
+    kata kunci 'romanized' ditambahkan."""
+    hits = E._genius_search(q, per=15)
+    if not any(("roman" in (((h.get("result") or {}).get("primary_artist") or {}).get("name") or "").lower())
+               or ("romanized" in (((h.get("result") or {}).get("title") or "").lower()))
+               for h in hits if h.get("result")):
+        hits = hits + E._genius_search(q + " romanized", per=15)
+    rom = None
+    kandidat_asli: list[tuple[float, object]] = []
+    for h in hits:
+        res = h.get("result") or {}
+        t = res.get("title") or ""
+        a = ((res.get("primary_artist") or {}).get("name") or "")
+        if E._is_translation(t, a):
+            continue
+        is_rom = ("roman" in a.lower() or "romanized" in t.lower())
+        sc = E._relevance(q, t, a)
+        if is_rom:
+            if rom is None or sc > E._relevance(q, (rom.get("result") or {}).get("title", ""),
+                                                 ((rom.get("result") or {}).get("primary_artist") or {}).get("name", "")):
+                rom = h
+        else:
+            kandidat_asli.append((sc, h))
+    kandidat_asli.sort(key=lambda x: -x[0])
+    asli = None
+    if rom is not None:
+        base = re.sub(r"\s*\(Romanized\)\s*$", "", (rom.get("result") or {}).get("title", ""),
+                      flags=re.I).strip().lower()
+        for sc, h in kandidat_asli:
+            t = ((h.get("result") or {}).get("title") or "").lower()
+            if base and (base in t or t in base):
+                asli = h
+                break
+    if asli is None and kandidat_asli and kandidat_asli[0][0] >= 0.5:
+        asli = kandidat_asli[0][1]
+    return rom, asli
+
+
+def lirik_dari(hit) -> str:
+    if not hit:
+        return ""
+    url = (hit.get("result") or {}).get("url") or ""
+    if not url:
+        return ""
+    try:
+        return E._genius_page_lyrics(url)
+    except Exception:
+        return ""
+
+
+# -------------------------------------------------------------- metrik ----
+def kata(teks: str) -> list[str]:
+    """Token tahan diakritik: 'nǐ'->'ni', 'qīng'->'qing'."""
+    t = unicodedata.normalize("NFD", teks or "").lower()
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.findall(r"[a-z0-9']+", t)
+
+
+def diff_lokal_vs_manusia(asli: str, manusia: str) -> dict:
+    lokal = E._romanize_local(asli)
+    A, M = kata(manusia), kata(lokal)
+    sa, sm = set(A), set(M)
+    common = sa & sm
+    recall = len(common) / max(1, len(sa))
+    precision = len(common) / max(1, len(sm))
+    return {
+        "recall": round(recall, 3),
+        "precision": round(precision, 3),
+        "kata_manusia": len(A),
+        "top_hilang": Counter(w for w in A if w not in sm).most_common(15),
+        "top_lebih": Counter(w for w in M if w not in sa).most_common(10),
+        "cuplikan_lokal": lokal[:500],
+        "cuplikan_manusia": manusia[:500],
+    }
+
+
+def statistik_gaya(teks: str) -> dict:
+    baris = [l for l in teks.splitlines() if l.strip()]
+    kata_n = re.findall(r"[A-Za-z']+", teks)
+    return {
+        "baris": len(baris),
+        "kata_per_baris": round(len(kata_n) / max(1, len(baris)), 2),
+        "macron": len(re.findall(r"[āīūēōāàéèíìóòúù]", teks)),
+        "spasi_sebelum_tanda": len(re.findall(r"\s[?!]", teks)),
+        "apostrof_curly": sum(1 for c in teks if ord(c) in (0x2018, 0x2019)),
+        "awal_baris_kapital": round(
+            sum(1 for l in baris if l and l[0].isalpha() and l[0].isupper())
+            / max(1, sum(1 for l in baris if l and l[0].isalpha())), 2),
+    }
+
+
+# --------------------------------------------------------------- jalankan ----
+def jalankan(bahasa: dict) -> dict:
+    """Jalankan satu bahasa: seed -> (roman manusia, asli) -> diff -> agregat."""
+    kode = bahasa["kode"]
+    laporan = {"kode": kode, "nama": bahasa["nama"],
+               "aksara": bahasa.get("aksara", ""),
+               "catatan": bahasa.get("catatan", ""),
+               "seed": bahasa.get("seeds", []),
+               "gaya_manusia": [], "diff": [], "lewati": []}
+    for q in bahasa.get("seeds", []):
+        try:
+            rom, asli = cari_entri(q)
+        except Exception as e:
+            laporan["lewati"].append({"q": q, "alasan": f"pencarian: {e}"[:120]})
+            continue
+        mode = bahasa.get("mode", "romanisasi")
+        if mode == "latin":
+            # Bahasa alfabet-Latin (vi/tr): tidak pernah ada entri '(Romanized)'.
+            # Ukur PASS-THROUGH: romanisasi lokal vs teks asli tanpa diakritik.
+            if not asli:
+                laporan["lewati"].append({"q": q, "alasan": "teks asli tidak ketemu"})
+                continue
+            t_asli = lirik_dari(asli)
+            if not t_asli:
+                laporan["lewati"].append({"q": q, "alasan": "lirik asli kosong"})
+                continue
+            t_rom = strip_diacritics(t_asli)
+            judul = ((asli.get("result") or {}).get("title") or "")[:70]
+            d = diff_lokal_vs_manusia(t_asli, t_rom)
+            d["lagu"] = judul
+            d["asli_judul"] = judul
+            laporan["diff"].append(d)
+            laporan["gaya_manusia"].append({"lagu": judul, **statistik_gaya(t_rom)})
+            print(f"  [{kode}] {judul[:58]:58} recall={d['recall']:.3f} "
+                  f"prec={d['precision']:.3f} (mode latin)")
+            continue
+        t_rom = lirik_dari(rom)
+        if not t_rom:
+            laporan["lewati"].append({"q": q, "alasan": "tidak ada entri romanisasi manusia"})
+            continue
+        gaya = statistik_gaya(t_rom)
+        gaya["lagu"] = ((rom.get("result") or {}).get("title") or "")[:70]
+        laporan["gaya_manusia"].append(gaya)
+        t_asli = lirik_dari(asli)
+        if not t_asli:
+            laporan["lewati"].append({"q": q, "alasan": "teks asli tidak ketemu"})
+            continue
+        d = diff_lokal_vs_manusia(t_asli, t_rom)
+        d["lagu"] = gaya["lagu"]
+        d["asli_judul"] = ((asli.get("result") or {}).get("title") or "")[:70]
+        laporan["diff"].append(d)
+        print(f"  [{kode}] {d['lagu'][:58]:58} recall={d['recall']:.3f} "
+              f"prec={d['precision']:.3f}")
+
+    if laporan["diff"]:
+        n = len(laporan["diff"])
+        agg = Counter()
+        for d in laporan["diff"]:
+            agg.update(dict(d["top_hilang"]))
+        laporan["agregat"] = {
+            "jumlah_lagu": n,
+            "jumlah_lewati": len(laporan["lewati"]),
+            "recall_rata2": round(sum(d["recall"] for d in laporan["diff"]) / n, 3),
+            "precision_rata2": round(sum(d["precision"] for d in laporan["diff"]) / n, 3),
+            "kata_hilang_paling_sering": agg.most_common(25),
+        }
+    else:
+        laporan["agregat"] = {"jumlah_lagu": 0, "jumlah_lewati": len(laporan["lewati"]),
+                              "recall_rata2": None, "precision_rata2": None,
+                              "kata_hilang_paling_sering": [],
+                              "catatan": "belum ada pasangan (asli+roman) untuk bahasa ini"}
+    return laporan
+
+
+def simpan(laporan: dict) -> Path:
+    HASIL_DIR.mkdir(exist_ok=True)
+    p = HASIL_DIR / f"{laporan['kode']}.json"
+    p.write_text(json.dumps(laporan, ensure_ascii=False, indent=2), encoding="utf-8")
+    return p

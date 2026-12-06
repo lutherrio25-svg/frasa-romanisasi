@@ -1,0 +1,55 @@
+{
+  "kode": "th",
+  "nama": "Thailand",
+  "aksara": "Thai",
+  "catatan": "pipeline: anyascii (bukan RTGS baku)",
+  "seed": [
+    "Slot Machine ยังไงก็ไม่หาย",
+    "Three Man Down ไม่มีใครรู้",
+    "Tilly Birds ไม่รู้ตอนนี้",
+    "MEYOU เจ็บแทนเขาได้ไหม",
+    "Bowky อยู่ตรงนี้",
+    "BNK48 Koisuru Fortune Cookie",
+    "Palmy อยู่ตรงนี้"
+  ],
+  "gaya_manusia": [],
+  "diff": [],
+  "lewati": [
+    {
+      "q": "Slot Machine ยังไงก็ไม่หาย",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Three Man Down ไม่มีใครรู้",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Tilly Birds ไม่รู้ตอนนี้",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "MEYOU เจ็บแทนเขาได้ไหม",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Bowky อยู่ตรงนี้",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "BNK48 Koisuru Fortune Cookie",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Palmy อยู่ตรงนี้",
+      "alasan": "tidak ada entri romanisasi manusia"
+    }
+  ],
+  "agregat": {
+    "jumlah_lagu": 0,
+    "jumlah_lewati": 7,
+    "recall_rata2": null,
+    "precision_rata2": null,
+    "kata_hilang_paling_sering": [],
+    "catatan": "belum ada pasangan (asli+roman) untuk bahasa ini"
+  }
+}

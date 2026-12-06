@@ -1,0 +1,336 @@
+{
+  "waktu": "2026-12-06 17:10:17",
+  "durasi_detik": 123.0,
+  "bahasa": [
+    {
+      "kode": "ja",
+      "nama": "Jepang",
+      "aksara": "Hiragana/Katakana/Kanji",
+      "catatan": "pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi",
+      "lagu": 6,
+      "lewati": 2,
+      "recall": 0.825,
+      "precision": 0.811,
+      "top_hilang": [
+        [
+          "kara",
+          8
+        ],
+        [
+          "you",
+          7
+        ],
+        [
+          "demo",
+          4
+        ],
+        [
+          "da",
+          4
+        ],
+        [
+          "futari",
+          4
+        ],
+        [
+          "zenbu",
+          3
+        ],
+        [
+          "let's",
+          3
+        ],
+        [
+          "hey",
+          3
+        ]
+      ]
+    },
+    {
+      "kode": "zh",
+      "nama": "Tionghoa (Mandarin)",
+      "aksara": "Hanzi (Sederhana & Tradisional)",
+      "catatan": "pipeline penuh (jieba+pypinyin per-kata + apostrof)",
+      "lagu": 1,
+      "lewati": 6,
+      "recall": 0.479,
+      "precision": 0.714,
+      "top_hilang": [
+        [
+          "qin'ai",
+          4
+        ],
+        [
+          "zui",
+          2
+        ],
+        [
+          "ooh",
+          2
+        ],
+        [
+          "xie",
+          2
+        ],
+        [
+          "shui",
+          2
+        ],
+        [
+          "huh",
+          2
+        ],
+        [
+          "chorus",
+          2
+        ],
+        [
+          "shang",
+          2
+        ]
+      ]
+    },
+    {
+      "kode": "ko",
+      "nama": "Korea",
+      "aksara": "Hangul",
+      "catatan": "pipeline: anyascii saja (belum ada aturan Romanisasi Korea)",
+      "lagu": 7,
+      "lewati": 1,
+      "recall": 0.695,
+      "precision": 0.648,
+      "top_hilang": [
+        [
+          "the",
+          15
+        ],
+        [
+          "oh",
+          12
+        ],
+        [
+          "on",
+          10
+        ],
+        [
+          "ah",
+          10
+        ],
+        [
+          "seutail",
+          9
+        ],
+        [
+          "nae",
+          8
+        ],
+        [
+          "oppan",
+          7
+        ],
+        [
+          "you",
+          6
+        ]
+      ]
+    },
+    {
+      "kode": "ru",
+      "nama": "Rusia",
+      "aksara": "Cyrillic",
+      "catatan": "pipeline: anyascii (bukan GOST/ISO9 fonetik baku)",
+      "lagu": 2,
+      "lewati": 4,
+      "recall": 0.764,
+      "precision": 0.587,
+      "top_hilang": [
+        [
+          "detej",
+          10
+        ],
+        [
+          "menja",
+          5
+        ],
+        [
+          "ja",
+          5
+        ],
+        [
+          "pet",
+          5
+        ],
+        [
+          "moih",
+          5
+        ],
+        [
+          "ih",
+          5
+        ],
+        [
+          "menjajut",
+          5
+        ],
+        [
+          "ljudej",
+          5
+        ]
+      ]
+    },
+    {
+      "kode": "ar",
+      "nama": "Arab",
+      "aksara": "Abjad Arab",
+      "catatan": "pipeline: anyascii (bukan ALA-LC/ISO fonetik baku)",
+      "lagu": 0,
+      "lewati": 6,
+      "recall": null,
+      "precision": null,
+      "top_hilang": []
+    },
+    {
+      "kode": "hi",
+      "nama": "Hindi (Devanagari)",
+      "aksara": "Devanagari",
+      "catatan": "pipeline: anyascii (bukan IAST baku)",
+      "lagu": 2,
+      "lewati": 5,
+      "recall": 0.266,
+      "precision": 0.332,
+      "top_hilang": [
+        [
+          "ishq",
+          27
+        ],
+        [
+          "da",
+          8
+        ],
+        [
+          "rang",
+          7
+        ],
+        [
+          "chan",
+          6
+        ],
+        [
+          "jatti",
+          5
+        ],
+        [
+          "husan",
+          5
+        ],
+        [
+          "that",
+          5
+        ],
+        [
+          "thing",
+          5
+        ]
+      ]
+    },
+    {
+      "kode": "th",
+      "nama": "Thailand",
+      "aksara": "Thai",
+      "catatan": "pipeline: anyascii (bukan RTGS baku)",
+      "lagu": 0,
+      "lewati": 7,
+      "recall": null,
+      "precision": null,
+      "top_hilang": []
+    },
+    {
+      "kode": "vi",
+      "nama": "Vietnam",
+      "aksara": "Latin (Quốc ngữ, berdiakritik)",
+      "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
+      "lagu": 5,
+      "lewati": 2,
+      "recall": 0.954,
+      "precision": 0.954,
+      "top_hilang": [
+        [
+          "i",
+          37
+        ],
+        [
+          "au",
+          13
+        ],
+        [
+          "ung",
+          11
+        ],
+        [
+          "ot",
+          10
+        ],
+        [
+          "e",
+          9
+        ],
+        [
+          "ieu",
+          7
+        ],
+        [
+          "u",
+          7
+        ],
+        [
+          "ua",
+          7
+        ]
+      ]
+    },
+    {
+      "kode": "tr",
+      "nama": "Turki",
+      "aksara": "Latin (berdiakritik: ş ğ ı ö ü ç)",
+      "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
+      "lagu": 7,
+      "lewati": 1,
+      "recall": 0.717,
+      "precision": 0.833,
+      "top_hilang": [
+        [
+          "na",
+          24
+        ],
+        [
+          "y",
+          14
+        ],
+        [
+          "f",
+          12
+        ],
+        [
+          "nd",
+          12
+        ],
+        [
+          "kk",
+          12
+        ],
+        [
+          "ran",
+          12
+        ],
+        [
+          "lan",
+          12
+        ],
+        [
+          "c",
+          12
+        ]
+      ]
+    }
+  ]
+}

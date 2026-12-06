@@ -1,0 +1,822 @@
+{
+  "kode": "ja",
+  "nama": "Jepang",
+  "aksara": "Hiragana/Katakana/Kanji",
+  "catatan": "pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi",
+  "seed": [
+    "優里 ドライフラワー",
+    "Official髭男dism ホワイトノイズ",
+    "YOASOBI アイドル",
+    "THE BEAT GARDEN エスコート",
+    "忘れらんねえよ なんもねえ",
+    "ヨルシカ ただしかたがない",
+    "米津玄師 Lemon",
+    "あいみょん マリーゴールド"
+  ],
+  "gaya_manusia": [
+    {
+      "baris": 38,
+      "kata_per_baris": 4.29,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "優里 (Yuuri) - ドライフラワー (Dried Flower) (Romanized)"
+    },
+    {
+      "baris": 50,
+      "kata_per_baris": 6.1,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "YOASOBI - アイドル (Idol) (Romanized)"
+    },
+    {
+      "baris": 40,
+      "kata_per_baris": 4.65,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "THE BEAT GARDEN – エスコート (Escort) (Romanized)"
+    },
+    {
+      "baris": 35,
+      "kata_per_baris": 3.09,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "忘れらんねえよ (Wasureranneyo) - なんもねえ (Nannmonee) (Romanized)"
+    },
+    {
+      "baris": 25,
+      "kata_per_baris": 5.52,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "米津玄師 (Kenshi Yonezu) - Lemon (Romanized)"
+    },
+    {
+      "baris": 38,
+      "kata_per_baris": 4.87,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 2,
+      "awal_baris_kapital": 1.0,
+      "lagu": "あいみょん (aimyon) - マリーゴールド (Marigold) (Romanized)"
+    }
+  ],
+  "diff": [
+    {
+      "recall": 0.867,
+      "precision": 0.883,
+      "kata_manusia": 165,
+      "top_hilang": [
+        [
+          "demo",
+          2
+        ],
+        [
+          "bukiyou",
+          2
+        ],
+        [
+          "zenbu",
+          2
+        ],
+        [
+          "nai",
+          1
+        ],
+        [
+          "shi",
+          1
+        ],
+        [
+          "anna",
+          1
+        ],
+        [
+          "kana",
+          1
+        ],
+        [
+          "mitakunai",
+          1
+        ],
+        [
+          "kara",
+          1
+        ],
+        [
+          "kawattenain",
+          1
+        ],
+        [
+          "douka",
+          1
+        ],
+        [
+          "aka",
+          1
+        ],
+        [
+          "ki",
+          1
+        ],
+        [
+          "daikirai",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "de",
+          2
+        ],
+        [
+          "ka",
+          2
+        ],
+        [
+          "fukiyouna",
+          2
+        ],
+        [
+          "zembu",
+          2
+        ],
+        [
+          "naishi",
+          1
+        ],
+        [
+          "annani",
+          1
+        ],
+        [
+          "naikara",
+          1
+        ],
+        [
+          "kawattenai",
+          1
+        ],
+        [
+          "n",
+          1
+        ],
+        [
+          "dou",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Verse 3]\ntabun, kimi janakute yokatta\nmou nakasareru koto mo naishi\n\" watashi bakari\" nante kotoba mo\nnakunatta\n[Verse 4]\nannani kanashii wakare de mo\njikan ga tateba wasureteku\natarashii hito to narabu kimi wa\nchanto umaku yarete iru no ka na\n[Pre-Chorus]\nmou kao mo mitaku naikara sa\nhen ni renraku shite konaide hoshii\ntsugou ga ii no wa kawattenai n da ne\nde mo mushi dekizu ni mata sukoshi henji\n[Chorus]\nkoe mo kao mo fukiyouna toko mo\ntabun ima mo kirai janai no\ndorai furawaa mitaku\njikan ga",
+      "cuplikan_manusia": "[Verse 3]\nTabun, kimi janakute yokatta\nMou nakasareru koto mo nai shi\n\"Watashi bakari\" nante kotoba mo\nNakunatta\n[Verse 4]\nAnna ni kanashii wakare demo\nJikan ga tateba wasureteku\nAtarashii hito to narabu kimi wa\nChanto umaku yarete iru no kana\n[Pre-Chorus]\nMou kao mo mitakunai kara sa\nHen ni renraku shite konaide hoshii\nTsugou ga ii no wa kawattenain da ne\nDemo mushi dekizu ni mata sukoshi henji\n[Chorus]\nKoe mo kao mo bukiyou na toko mo\nTabun ima mo kirai janai no\nDorai furawaa mitaku\nJikan ga t",
+      "lagu": "優里 (Yuuri) - ドライフラワー (Dried Flower) (Romanized)",
+      "asli_judul": "ドライフラワー (Dried Flower)"
+    },
+    {
+      "recall": 0.813,
+      "precision": 0.735,
+      "kata_manusia": 306,
+      "top_hilang": [
+        [
+          "iya",
+          2
+        ],
+        [
+          "tokubetsu",
+          1
+        ],
+        [
+          "hikitateyaku",
+          1
+        ],
+        [
+          "okagena",
+          1
+        ],
+        [
+          "kanpeki",
+          1
+        ],
+        [
+          "ja",
+          1
+        ],
+        [
+          "boshi",
+          1
+        ],
+        [
+          "yado",
+          1
+        ],
+        [
+          "shiteiru",
+          1
+        ],
+        [
+          "konante",
+          1
+        ],
+        [
+          "misecha",
+          1
+        ],
+        [
+          "shiritakunai",
+          1
+        ],
+        [
+          "yuiitsumu",
+          1
+        ],
+        [
+          "janakucha",
+          1
+        ],
+        [
+          "sorekoso",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "sono",
+          3
+        ],
+        [
+          "iku",
+          2
+        ],
+        [
+          "kampeki",
+          2
+        ],
+        [
+          "hoshi",
+          2
+        ],
+        [
+          "aa",
+          2
+        ],
+        [
+          "h",
+          2
+        ],
+        [
+          "e",
+          2
+        ],
+        [
+          "y",
+          2
+        ],
+        [
+          "me",
+          1
+        ],
+        [
+          "ubawarete",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Chorus: ikura]\ndaremo ga me wo ubawarete iku\nkimi wa kampeki de kyuukyoku no aidoru\nkonrinzai arawarenai\nichiban hoshi no umarekawari\naa, sono egao de aishiterude\ndaremo kare mo toriko ni shite iku\nsono hitomi ga sono kotoba ga\nuso de mo sore wa kanzenna ai\n[Verse 2: ikura]\nhai hai ano ko wa tokubetsudesu\nwareware wa hana kara omake desu\nohoshi sama no hikitate yaku B desu\nsubete gaano ko no okage na wake nai\nsharakusai netami shitto nante nai\nwake ga nai kore wa neta janaikara koso yurusenai\nk",
+      "cuplikan_manusia": "[Verse 2: ikura]\nHai, hai, ano ko wa tokubetsu desu\nWareware wa hana kara omake desu\nOhoshi sama no hikitateyaku B desu\nSubete ga ano ko no okagena wake nai\nSharakusai netami shitto nante nai\nWake ga nai kore wa neta janai kara koso yurusenai\nKanpeki janai kimi ja yurusenai jibun wo yurusenai\nDare yori mo tsuyoi kimi igai wa mitomenai\n[Chorus: ikura, REAL AKIBA BOYZ]\nDaremo ga shinji agameteru\nMasani saikyou de muteki no aidoru\nJakuten nante miataranai\nIchiban boshi wo yado shiteiru\nYowai to kon",
+      "lagu": "YOASOBI - アイドル (Idol) (Romanized)",
+      "asli_judul": "アイドル (Idol)"
+    },
+    {
+      "recall": 0.858,
+      "precision": 0.826,
+      "kata_manusia": 187,
+      "top_hilang": [
+        [
+          "da",
+          4
+        ],
+        [
+          "let's",
+          3
+        ],
+        [
+          "hey",
+          3
+        ],
+        [
+          "ahh",
+          2
+        ],
+        [
+          "osaretakunai",
+          1
+        ],
+        [
+          "ashita",
+          1
+        ],
+        [
+          "kurande",
+          1
+        ],
+        [
+          "ku",
+          1
+        ],
+        [
+          "najimisugita",
+          1
+        ],
+        [
+          "omotteta",
+          1
+        ],
+        [
+          "kedo",
+          1
+        ],
+        [
+          "baibai",
+          1
+        ],
+        [
+          "suri",
+          1
+        ],
+        [
+          "muku",
+          1
+        ],
+        [
+          "donna",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "let",
+          3
+        ],
+        [
+          "'",
+          3
+        ],
+        [
+          "s",
+          3
+        ],
+        [
+          "u",
+          3
+        ],
+        [
+          "oi",
+          3
+        ],
+        [
+          "bai",
+          2
+        ],
+        [
+          "osaretaku",
+          1
+        ],
+        [
+          "asu",
+          1
+        ],
+        [
+          "kurandeku",
+          1
+        ],
+        [
+          "najimi",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Verse 2]\nosaretaku nai senaka wo\nosarete wa asu ga kurandeku\nmae ni narae ni najimi sugita\nwatashi wa zutto\ndareka no ekisutora\n[Pre-Chorus]\naahitori ga suki tte omottetakedo\nhitori mo kitto gikochinai\nbutsukariatte wakariaeru hodo\nyadoru netsu mo miataranai\nkakaekomu koto bakari umaku natta kono kokoro wo\nnugutte kureta sotto\n[Chorus]\nbai bai wo shitai kinou made no sekai ga\nkiezu iezu hanarezu ni harenakute mo\name no furu hibi niji ga matteru\nnan te sa kimi to dakara omoeta\n[Post-Chorus]\nLet ",
+      "cuplikan_manusia": "[Verse 2]\nOsaretakunai senaka wo\nOsarete wa ashita ga kurande ku\nMae ni narae ni najimisugita\nWatashi wa zutto\nDareka no ekisutora\n[Pre-Chorus]\nAhh hitori ga suki tte omotteta kedo\nHitori mo kitto gikochinai\nButsukariatte wakariaeru hodo\nYadoru netsu mo miataranai\nKakaekomu koto bakari umaku natta kono kokoro wo\nNugutte kureta sotto\n[Chorus]\nBaibai wo shitai kinou made no sekai ga\nKiezu iezu hanarezu ni harenakute mo\nAme no furu hibi niji ga matteru\nNante sa kimi to dakara omoeta\n[Post-Chorus]\nL",
+      "lagu": "THE BEAT GARDEN – エスコート (Escort) (Romanized)",
+      "asli_judul": "エスコート (Escort)"
+    },
+    {
+      "recall": 0.776,
+      "precision": 0.667,
+      "kata_manusia": 108,
+      "top_hilang": [
+        [
+          "kara",
+          3
+        ],
+        [
+          "hanpa",
+          3
+        ],
+        [
+          "ganbare",
+          3
+        ],
+        [
+          "yum",
+          1
+        ],
+        [
+          "miru",
+          1
+        ],
+        [
+          "korosuzo",
+          1
+        ],
+        [
+          "onatteru",
+          1
+        ],
+        [
+          "onatt",
+          1
+        ],
+        [
+          "ru",
+          1
+        ],
+        [
+          "kanau",
+          1
+        ],
+        [
+          "iranee",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "hampa",
+          3
+        ],
+        [
+          "owatteru",
+          2
+        ],
+        [
+          "mune",
+          2
+        ],
+        [
+          "n",
+          2
+        ],
+        [
+          "naka",
+          2
+        ],
+        [
+          "ona",
+          2
+        ],
+        [
+          "teru",
+          2
+        ],
+        [
+          "gambare",
+          2
+        ],
+        [
+          "warattero",
+          1
+        ],
+        [
+          "wakiyaku",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Chorus]\nnanmo nee nanmo nee\nnanmo nee yo orera\nowatteru owatteru\nwarattero wakiyaku\nnanmo nee nanmo nee\nnanmo neekedo orera\nmune n naka mune n naka\nanata ga waratteru\n[Interlude]\naa\n(Hey!)\n(One, two, three, go)\n(Yeah! Yeah!)\n[Chorus]\nnanmo nee nanmo nee\nnanmo nee no ni orera\nyumemiru yumemiru\nwarattara korosu zo\nnanmo nee nanmo nee\nnanmo neekara orera\nona teru ona teru\nkyou mo anata de\n[Post-Chorus]\nhampa nee hampa nee\nhampa nee yo orera\n[Refrain]\nsan ! san ! zero wan !\nsan ! san ! zero wan !\ns",
+      "cuplikan_manusia": "[Interlude]\nAa\n(Hey!)\n(One, two, three, go)\n(Yeah! Yeah!)\n[Chorus]\nNanmo nee nanmo nee\nNanmo nee no ni orera\nYumеmiru yumemiru\nWarattara korosuzo\nNanmo nee nanmo nee\nNanmo nee kara orera\nOnatteru onattеru\nKyou mo anata de\n[Post-Chorus]\nHanpa nee hanpa nee\nHanpa nee yo orera\n[Refrain]\nSan! San! Zero wan!\nSan! San! Zero wan!\nSan! San! Zero wan!\nZero wan! Zero wan!\nItsuka kitto kanau kara\n[Chorus]\nGanbare ganbare\nGanbare yo orera\nOwattara owattara\nHai ni naru dake\nHoshii mono sore shika iranee kara",
+      "lagu": "忘れらんねえよ (Wasureranneyo) - なんもねえ (Nannmonee) (Romanized)",
+      "asli_judul": "なんもねえ (Nannmonee)"
+    },
+    {
+      "recall": 0.9,
+      "precision": 0.878,
+      "kata_manusia": 138,
+      "top_hilang": [
+        [
+          "you",
+          3
+        ],
+        [
+          "shiteita",
+          2
+        ],
+        [
+          "demo",
+          2
+        ],
+        [
+          "miteita",
+          1
+        ],
+        [
+          "na",
+          1
+        ],
+        [
+          "douka",
+          1
+        ],
+        [
+          "anna",
+          1
+        ],
+        [
+          "soba",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "shite",
+          2
+        ],
+        [
+          "mo",
+          2
+        ],
+        [
+          "youni",
+          2
+        ],
+        [
+          "mite",
+          1
+        ],
+        [
+          "youna",
+          1
+        ],
+        [
+          "dou",
+          1
+        ],
+        [
+          "ka",
+          1
+        ],
+        [
+          "annani",
+          1
+        ],
+        [
+          "gawa",
+          1
+        ],
+        [
+          "saeano",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Pre-Chorus]\nnani wo shite ita no nani wo mite ita no\nwatashi no shiranai yokogao de\n[Chorus]\ndokoka de anata ga ima watashi to onaji youna\nnamida ni kure sabishisa no naka ni iru nara\nwatashi no koto nado dou ka wasurete kudasai\nsonna koto wo kokoro kara negau hodo ni\nima de mo anata wa watashi no hikari\n[Bridge]\njibun ga omou yori\nkoi wo shite ita anata ni\nare kara omou youni\niki ga dekinai\nannani gawa ni ita no ni\nmarude uso mitai\ntotemo wasurerarenai\nsore dake ga tashika\n[Chorus]\nano hi no k",
+      "cuplikan_manusia": "[Pre-Chorus]\nNani wo shiteita no nani wo miteita no\nWatashi no shiranai yokogao de\n[Chorus]\nDokoka de anata ga ima watashi to onaji you na\nNamida ni kure sabishisa no naka ni iru nara\nWatashi no koto nado douka wasurete kudasai\nSonna koto wo kokoro kara negau hodo ni\nIma demo anata wa watashi no hikari\n[Bridge]\nJibun ga omou yori\nKoi wo shiteita anata ni\nAre kara omou you ni\nIki ga dekinai\nAnna ni soba ni ita no ni\nMarude uso mitai\nTotemo wasurerarenai\nSore dake ga tashika\n[Chorus]\nAno hi no kan",
+      "lagu": "米津玄師 (Kenshi Yonezu) - Lemon (Romanized)",
+      "asli_judul": "Lemon"
+    },
+    {
+      "recall": 0.733,
+      "precision": 0.875,
+      "kata_manusia": 186,
+      "top_hilang": [
+        [
+          "futari",
+          4
+        ],
+        [
+          "you",
+          4
+        ],
+        [
+          "kara",
+          4
+        ],
+        [
+          "i",
+          2
+        ],
+        [
+          "love",
+          2
+        ],
+        [
+          "tarinai",
+          2
+        ],
+        [
+          "nokosu",
+          2
+        ],
+        [
+          "verse",
+          1
+        ],
+        [
+          "3",
+          1
+        ],
+        [
+          "hontou",
+          1
+        ],
+        [
+          "kimochi",
+          1
+        ],
+        [
+          "zenbu",
+          1
+        ],
+        [
+          "hakidaseru",
+          1
+        ],
+        [
+          "hodo",
+          1
+        ],
+        [
+          "tsuyoku",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "2nin",
+          4
+        ],
+        [
+          "airabuyuu",
+          2
+        ],
+        [
+          "tarinaikara",
+          2
+        ],
+        [
+          "nokosukara",
+          2
+        ],
+        [
+          "daisukisa",
+          1
+        ],
+        [
+          "nani",
+          1
+        ],
+        [
+          "onajide",
+          1
+        ],
+        [
+          "youni",
+          1
+        ],
+        [
+          "naki",
+          1
+        ],
+        [
+          "souna",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Pre-Chorus]\nme no oku ni zutto utsuru shiruetto\ndaisukisa\n[Chorus]\nyawarakana hada wo yoseai\nsukoshi tsumetai kuuki wo 2nin\nkamishimete aruku kyou to iu hi ni\nnani to namae wo tsukeyou ka nante hanashite\naa airabuyuu no kotoba ja\ntarinaikara to kisu shite\nkumo ga mada 2nin no kage wo nokosukara\nitsu made mo itsu made mo kono mama\n[Bridge]\nharuka tooi basho ni ite mo\ntsunagatte itai naa\n2nin no omoi ga\nonajide arimasu youni\n[Chorus]\nmugiwara no boushi no kimi ga\nyureta mariigoorudo ni niteru\nare",
+      "cuplikan_manusia": "[Verse 3]\nHontou no kimochi zenbu\nHakidaseru hodo tsuyoku wa nai\nDemo fushigina kurai ni\nZetsubou wa mienai\n[Pre-Chorus]\nMe no oku ni zutto utsuru shiruetto\nDaisuki sa\n[Chorus]\nYawarakana hada wo yoseai\nSukoshi tsumetai kuuki wo futari\nKamishimete aruku kyou to iu hi ni\nNan to namae wo tsukeyou ka nante hanashite\nAa, I love you no kotoba ja\nTarinai kara to kisu shite\nKumo ga mada futari no kage o nokosu kara\nItsu made mo itsu made mo kono mama\n[Bridge]\nHaruka tooi basho ni ite mo\nTsunagatte itai",
+      "lagu": "あいみょん (aimyon) - マリーゴールド (Marigold) (Romanized)",
+      "asli_judul": "マリーゴールド (Marigold)"
+    }
+  ],
+  "lewati": [
+    {
+      "q": "Official髭男dism ホワイトノイズ",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "ヨルシカ ただしかたがない",
+      "alasan": "tidak ada entri romanisasi manusia"
+    }
+  ],
+  "agregat": {
+    "jumlah_lagu": 6,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.825,
+    "precision_rata2": 0.811,
+    "kata_hilang_paling_sering": [
+      [
+        "kara",
+        8
+      ],
+      [
+        "you",
+        7
+      ],
+      [
+        "demo",
+        4
+      ],
+      [
+        "da",
+        4
+      ],
+      [
+        "futari",
+        4
+      ],
+      [
+        "zenbu",
+        3
+      ],
+      [
+        "let's",
+        3
+      ],
+      [
+        "hey",
+        3
+      ],
+      [
+        "hanpa",
+        3
+      ],
+      [
+        "ganbare",
+        3
+      ],
+      [
+        "bukiyou",
+        2
+      ],
+      [
+        "anna",
+        2
+      ],
+      [
+        "douka",
+        2
+      ],
+      [
+        "iya",
+        2
+      ],
+      [
+        "ahh",
+        2
+      ],
+      [
+        "shiteita",
+        2
+      ],
+      [
+        "i",
+        2
+      ],
+      [
+        "love",
+        2
+      ],
+      [
+        "tarinai",
+        2
+      ],
+      [
+        "nokosu",
+        2
+      ],
+      [
+        "nai",
+        1
+      ],
+      [
+        "shi",
+        1
+      ],
+      [
+        "kana",
+        1
+      ],
+      [
+        "mitakunai",
+        1
+      ],
+      [
+        "kawattenain",
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,402 @@
+{
+  "kode": "hi",
+  "nama": "Hindi (Devanagari)",
+  "aksara": "Devanagari",
+  "catatan": "pipeline: anyascii (bukan IAST baku)",
+  "seed": [
+    "Arijit Singh तुम ही हो",
+    "AP Dhillon Excuses",
+    "Diljit Dosanjh Do You Know",
+    "Neha Kakkar Karvaan",
+    "Shreya Ghoshal Deewani Mastani",
+    "Sidhu Moose Wala So High",
+    "Arijit Singh Kesariya"
+  ],
+  "gaya_manusia": [
+    {
+      "baris": 39,
+      "kata_per_baris": 7.49,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 5,
+      "awal_baris_kapital": 1.0,
+      "lagu": "Diljit Dosanjh & Sunny Malton - God Bless (Romanized)"
+    },
+    {
+      "baris": 45,
+      "kata_per_baris": 6.24,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "Ikka & Neha Kakkar - Valeti Daaru (Romanized)"
+    },
+    {
+      "baris": 24,
+      "kata_per_baris": 6.67,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "Pritam, Arijit Singh & Amitabh Bhattacharya - Kesariya (Romanized)"
+    }
+  ],
+  "diff": [
+    {
+      "recall": 0.066,
+      "precision": 0.164,
+      "kata_manusia": 281,
+      "top_hilang": [
+        [
+          "da",
+          8
+        ],
+        [
+          "chan",
+          6
+        ],
+        [
+          "jatti",
+          5
+        ],
+        [
+          "husan",
+          5
+        ],
+        [
+          "that",
+          5
+        ],
+        [
+          "thing",
+          5
+        ],
+        [
+          "neha",
+          4
+        ],
+        [
+          "kakkar",
+          4
+        ],
+        [
+          "kaale",
+          4
+        ],
+        [
+          "rang",
+          4
+        ],
+        [
+          "kardi",
+          4
+        ],
+        [
+          "lake",
+          4
+        ],
+        [
+          "varge",
+          4
+        ],
+        [
+          "daaru",
+          4
+        ],
+        [
+          "la",
+          4
+        ]
+      ],
+      "top_lebih": [
+        [
+          "vi",
+          8
+        ],
+        [
+          "peeti",
+          6
+        ],
+        [
+          "nahi",
+          6
+        ],
+        [
+          "jeha",
+          4
+        ],
+        [
+          "ae",
+          4
+        ],
+        [
+          "haaye",
+          2
+        ],
+        [
+          "ik",
+          2
+        ],
+        [
+          "suroor",
+          2
+        ],
+        [
+          "vaaste",
+          2
+        ],
+        [
+          "ve",
+          2
+        ]
+      ],
+      "cuplikan_lokal": "Ke tainu pyaar karan nu dil\nMajboor jeha ae\nPeeti vi nahi, peeti vi nahi\nHaaye, peeti vi nahi\nFer vi ik suroor jeha ae\nAkhiyaan udaas enj deed vaaste\nLabhe koi chann jivein Eid vaaste\nVe tu samajh ishaara\nNahiyo mera vi guzaara\nMera Rabb eh gawaah sohneya\nKar mera aitbaar\nThoda kar intezaar\nVe main khadi vich jaa sohneya\nKe tera shehar mere ghar ton\nBada door jeha ae\nPeeti vi nahi, peeti vi nahi\nHaaye, peeti vi nahi\nPhir bhi ik suroor jeha ae\nShaama ho gayiya udeek teri karde\nHun aaja ni na jeon",
+      "cuplikan_manusia": "[Chorus: Neha Kakkar]\nMain suit paaya kaale rang da, kaale rang da\nBazaar 'ch chand koi chaadu\nPanjeban chan-chan kardi, chan kardi\nJab chaloon toh bande maaru\nNain naini lake varge, lake varge\nPaani mein kise utaarun\nFigure kartoos jatti da, barood jatti da\nHusan valeti daaru, daaru\n[Bridge: Ikka & Neha Kakkar]\nMove that thing, move that thing\nPoori raat, jaan-e-jaana meri, loop that thing\nNa khatron se khelo, hoga tera nuksaan\nZara bachke rahiye if I lose that thing\nManneya karo, manneya karo\n",
+      "lagu": "Ikka & Neha Kakkar - Valeti Daaru (Romanized)",
+      "asli_judul": "Suroor"
+    },
+    {
+      "recall": 0.465,
+      "precision": 0.5,
+      "kata_manusia": 160,
+      "top_hilang": [
+        [
+          "ishq",
+          27
+        ],
+        [
+          "kesariya",
+          5
+        ],
+        [
+          "saari",
+          3
+        ],
+        [
+          "rang",
+          3
+        ],
+        [
+          "jaaun",
+          3
+        ],
+        [
+          "main",
+          3
+        ],
+        [
+          "lagaun",
+          3
+        ],
+        [
+          "beete",
+          2
+        ],
+        [
+          "saara",
+          2
+        ],
+        [
+          "t",
+          2
+        ],
+        [
+          "fikr",
+          2
+        ],
+        [
+          "mein",
+          2
+        ],
+        [
+          "manaun",
+          2
+        ],
+        [
+          "chanda",
+          1
+        ],
+        [
+          "deewana",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "isk'",
+          27
+        ],
+        [
+          "kesriya",
+          5
+        ],
+        [
+          "sari",
+          3
+        ],
+        [
+          "rmg",
+          3
+        ],
+        [
+          "jaum",
+          3
+        ],
+        [
+          "maim",
+          3
+        ],
+        [
+          "lgaum",
+          3
+        ],
+        [
+          "storiyam",
+          2
+        ],
+        [
+          "bite",
+          2
+        ],
+        [
+          "sara",
+          2
+        ]
+      ],
+      "cuplikan_lokal": "[Pre-Chorus]\ncmda bhi divana hai tera\njlti hai tujhse sari ckoriyam\nkajl ki sihai se likhi\nhai tune jane kitno ki love storiyam (Love storiyam)\n[Chorus]\nkesriya tera isk' hai, piya\nrmg jaum jo maim hath lgaum\ndin bite sara teri ph'ikr mem\nrain sari teri khair mnaum\nkesriya tera isk' hai, piya\nrmg jaum jo maim hath lgaum\ndin bite sara teri ph'ikr mem\nrain sari teri khair mnaum\n[Outro]\nkesriya tera isk' hai, piya, isk' hai, piya\nkesriya tera isk' hai, piya, isk' hai, piya\npiya, isk' hai, piya, isk",
+      "cuplikan_manusia": "[Pre-Chorus]\nChanda bhi deewana hai tera\nJalti hai tujhse saari chhakoriyan\nKajal ki siyahi se likhi\nHai tune jaane kitno ki love storiyan\n[Chorus]\nKesariya tera ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara tеri fikr mein\nRain saari teri khair manaun\nKesariya tеra ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara teri fikr mein\nRain saari teri khair manaun\n[Outro]\nKesariya tera ishq hai, piya, ishq hai, piya\nKesariya tera ishq hai, piya, ishq hai, piya\nPiya, ishq hai",
+      "lagu": "Pritam, Arijit Singh & Amitabh Bhattacharya - Kesariya (Romanized)",
+      "asli_judul": "Kesariya"
+    }
+  ],
+  "lewati": [
+    {
+      "q": "Arijit Singh तुम ही हो",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "AP Dhillon Excuses",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Diljit Dosanjh Do You Know",
+      "alasan": "teks asli tidak ketemu"
+    },
+    {
+      "q": "Shreya Ghoshal Deewani Mastani",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Sidhu Moose Wala So High",
+      "alasan": "tidak ada entri romanisasi manusia"
+    }
+  ],
+  "agregat": {
+    "jumlah_lagu": 2,
+    "jumlah_lewati": 5,
+    "recall_rata2": 0.266,
+    "precision_rata2": 0.332,
+    "kata_hilang_paling_sering": [
+      [
+        "ishq",
+        27
+      ],
+      [
+        "da",
+        8
+      ],
+      [
+        "rang",
+        7
+      ],
+      [
+        "chan",
+        6
+      ],
+      [
+        "jatti",
+        5
+      ],
+      [
+        "husan",
+        5
+      ],
+      [
+        "that",
+        5
+      ],
+      [
+        "thing",
+        5
+      ],
+      [
+        "kesariya",
+        5
+      ],
+      [
+        "neha",
+        4
+      ],
+      [
+        "kakkar",
+        4
+      ],
+      [
+        "kaale",
+        4
+      ],
+      [
+        "kardi",
+        4
+      ],
+      [
+        "lake",
+        4
+      ],
+      [
+        "varge",
+        4
+      ],
+      [
+        "daaru",
+        4
+      ],
+      [
+        "la",
+        4
+      ],
+      [
+        "saari",
+        3
+      ],
+      [
+        "jaaun",
+        3
+      ],
+      [
+        "main",
+        3
+      ],
+      [
+        "lagaun",
+        3
+      ],
+      [
+        "beete",
+        2
+      ],
+      [
+        "saara",
+        2
+      ],
+      [
+        "t",
+        2
+      ],
+      [
+        "fikr",
+        2
+      ]
+    ]
+  }
+}

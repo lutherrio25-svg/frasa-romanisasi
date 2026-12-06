@@ -1,0 +1,501 @@
+{
+  "kode": "vi",
+  "nama": "Vietnam",
+  "aksara": "Latin (Quốc ngữ, berdiakritik)",
+  "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
+  "seed": [
+    "Sơn Tùng M-TP Chạy Ngay Đi",
+    "Sơn Tùng M-TP Lạc Trôi",
+    "Đen Vâu Đom Đóm",
+    "Bích Phương Đi Đu Đèn",
+    "Hà Anh Tuấn Chỉ Còn Ký Ức",
+    "Mỹ Linh Tóc Nâu",
+    "Binz Get Out"
+  ],
+  "gaya_manusia": [
+    {
+      "lagu": "Chạy Ngay Đi",
+      "baris": 86,
+      "kata_per_baris": 7.99,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0
+    },
+    {
+      "lagu": "Lạc Trôi",
+      "baris": 48,
+      "kata_per_baris": 7.96,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0
+    },
+    {
+      "lagu": "Đi Đu Đưa Đi",
+      "baris": 35,
+      "kata_per_baris": 6.74,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0
+    },
+    {
+      "lagu": "Tóc Ngắn Ngắn",
+      "baris": 58,
+      "kata_per_baris": 9.34,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0
+    },
+    {
+      "lagu": "GET + OUT + MY + WAY",
+      "baris": 33,
+      "kata_per_baris": 8.64,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0
+    }
+  ],
+  "diff": [
+    {
+      "recall": 0.943,
+      "precision": 0.943,
+      "kata_manusia": 688,
+      "top_hilang": [
+        [
+          "i",
+          20
+        ],
+        [
+          "ot",
+          10
+        ],
+        [
+          "ieu",
+          7
+        ],
+        [
+          "on",
+          5
+        ],
+        [
+          "au",
+          4
+        ],
+        [
+          "en",
+          3
+        ],
+        [
+          "ung",
+          3
+        ],
+        [
+          "ap",
+          1
+        ],
+        [
+          "oc",
+          1
+        ],
+        [
+          "oi",
+          1
+        ],
+        [
+          "ang",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "di",
+          20
+        ],
+        [
+          "dot",
+          10
+        ],
+        [
+          "dieu",
+          7
+        ],
+        [
+          "don",
+          5
+        ],
+        [
+          "dau",
+          4
+        ],
+        [
+          "den",
+          3
+        ],
+        [
+          "dung",
+          3
+        ],
+        [
+          "doc",
+          1
+        ],
+        [
+          "doi",
+          1
+        ],
+        [
+          "dua",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Chorus]\nChay ngay di, truoc khi\nMoi dieu dan toi te hon (Dot sach het)\nChay ngay di, truoc khi\nLong han thu cuon tung con (Dot sach het)\nTua giong to den ben ghe tham\nTu noi ho sau toi tam (Oh)\nChay di (Chay di) truoc khi (Truoc khi)\nMoi dieu dan toi te hon\n[Post-Chorus]\nKhong con ai canh ben em ngay mai\nTam biet mot tuong lai ngang trai (Whoo)\nKhong con ai canh ben em ngay mai\nTam biet mot tuong lai ngang trai (Whoo)\nKhong con ai canh ben em ngay mai\nTam biet mot tuong lai ngang trai (Whoo)\nKh",
+      "cuplikan_manusia": "[Chorus]\nChay ngay đi, truoc khi\nMoi đieu dan toi te hon (Đot sach het)\nChay ngay đi, truoc khi\nLong han thu cuon tung con (Đot sach het)\nTua giong to đen ben ghe tham\nTu noi ho sau toi tam (Oh)\nChay đi (Chay đi) truoc khi (Truoc khi)\nMoi đieu dan toi te hon\n[Post-Chorus]\nKhong con ai canh ben em ngay mai\nTam biet mot tuong lai ngang trai (Whoo)\nKhong con ai canh ben em ngay mai\nTam biet mot tuong lai ngang trai (Whoo)\nKhong con ai canh ben em ngay mai\nTam biet mot tuong lai ngang trai (Whoo)\nKh",
+      "lagu": "Chạy Ngay Đi",
+      "asli_judul": "Chạy Ngay Đi"
+    },
+    {
+      "recall": 0.95,
+      "precision": 0.95,
+      "kata_manusia": 382,
+      "top_hilang": [
+        [
+          "oi",
+          5
+        ],
+        [
+          "ang",
+          5
+        ],
+        [
+          "au",
+          3
+        ],
+        [
+          "uong",
+          3
+        ],
+        [
+          "ung",
+          2
+        ],
+        [
+          "an",
+          1
+        ],
+        [
+          "ay",
+          1
+        ],
+        [
+          "on",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "doi",
+          5
+        ],
+        [
+          "dang",
+          5
+        ],
+        [
+          "dau",
+          3
+        ],
+        [
+          "duong",
+          3
+        ],
+        [
+          "dung",
+          2
+        ],
+        [
+          "day",
+          1
+        ],
+        [
+          "dua",
+          1
+        ],
+        [
+          "don",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Bridge]\nDoi chan lang thang ve noi dau?\nBao yeu thuong gio noi dau?\nCau tho tinh xua voi phai mo\nTheo lan suong tan bien trong coi mo\nMua bui vuong tren lan mi mat\nNgay chia lia hoa roi buon hiu hat\nTieng dan ai them sau tuong tu\nLang minh trong chieu hoang hon tan vao loi ca\nHey, loi mon duong vang mot minh ta (Hooh)\nNang chieu vang ua nhuom ngay qua, (Hooh)\nXin dung quay lung xoa\nDung mang cau hen uoc kia roi xa (Hooh)\nYen binh noi nao day? (Yeah)\nChon vui theo lan may\n(Yeah-yeah-yeah-yeah, l",
+      "cuplikan_manusia": "[Bridge]\nĐoi chan lang thang ve noi đau?\nBao yeu thuong gio noi đau?\nCau tho tinh xua voi phai mo\nTheo lan suong tan bien trong coi mo\nMua bui vuong tren lan mi mat\nNgay chia lia hoa roi buon hiu hat\nTieng đan ai them sau tuong tu\nLang minh trong chieu hoang hon tan vao loi ca\nHey, loi mon đuong vang mot minh ta (Hooh)\nNang chieu vang ua nhuom ngay qua, (Hooh)\nXin đung quay lung xoa\nĐung mang cau hen uoc kia roi xa (Hooh)\nYen binh noi nao đay? (Yeah)\nChon vui theo lan may\n(Yeah-yeah-yeah-yeah, l",
+      "lagu": "Lạc Trôi",
+      "asli_judul": "Lạc Trôi"
+    },
+    {
+      "recall": 0.933,
+      "precision": 0.933,
+      "kata_manusia": 237,
+      "top_hilang": [
+        [
+          "i",
+          16
+        ],
+        [
+          "u",
+          7
+        ],
+        [
+          "ua",
+          7
+        ],
+        [
+          "e",
+          5
+        ],
+        [
+          "au",
+          3
+        ],
+        [
+          "ung",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "di",
+          16
+        ],
+        [
+          "du",
+          7
+        ],
+        [
+          "dua",
+          7
+        ],
+        [
+          "de",
+          5
+        ],
+        [
+          "dau",
+          3
+        ],
+        [
+          "dung",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Refrain]\nHinh nhu em thich anh, thich that roi\nMa yeu thi chac em thay chua dau\nMot nguoi con gai ma kieu ngao thi rat la kho de yeu\n[Pre-Chorus]\nPhai ru di choi toi nay roi\nGap lai de xem co con thich hay thoi roi\nRon rang tho san nham con moi\nBon minh di dau, di anh oi, di du dua di\n[Chorus]\nLuc di het minh, luc ve het buon\nLuc di het minh, luc ve het buon\n[Bridge]\nBon minh du dua lai gan voi em\nBon minh say sua dung ngai moi quen\nBon minh du dua lai gan voi em\nLuc di het minh, luc ve het buo",
+      "cuplikan_manusia": "[Refrain]\nHinh nhu em thich anh, thich that roi\nMa yeu thi chac em thay chua đau\nMot nguoi con gai ma kieu ngao thi rat la kho đe yeu\n[Pre-Chorus]\nPhai ru đi choi toi nay roi\nGap lai đe xem co con thich hay thoi roi\nRon rang tho san nham con moi\nBon minh đi đau, đi anh oi, đi đu đua đi\n[Chorus]\nLuc đi het minh, luc ve het buon\nLuc đi het minh, luc ve het buon\n[Bridge]\nBon minh đu đua lai gan voi em\nBon minh say sua đung ngai moi quen\nBon minh đu đua lai gan voi em\nLuc đi het minh, luc ve het buo",
+      "lagu": "Đi Đu Đưa Đi",
+      "asli_judul": "Đi Đu Đưa Đi"
+    },
+    {
+      "recall": 0.945,
+      "precision": 0.945,
+      "kata_manusia": 543,
+      "top_hilang": [
+        [
+          "ung",
+          5
+        ],
+        [
+          "am",
+          4
+        ],
+        [
+          "e",
+          4
+        ],
+        [
+          "au",
+          3
+        ],
+        [
+          "ep",
+          2
+        ],
+        [
+          "i",
+          1
+        ],
+        [
+          "en",
+          1
+        ],
+        [
+          "ap",
+          1
+        ],
+        [
+          "uoc",
+          1
+        ],
+        [
+          "uong",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "dung",
+          5
+        ],
+        [
+          "dem",
+          4
+        ],
+        [
+          "dau",
+          3
+        ],
+        [
+          "day",
+          3
+        ],
+        [
+          "dep",
+          2
+        ],
+        [
+          "di",
+          1
+        ],
+        [
+          "den",
+          1
+        ],
+        [
+          "dap",
+          1
+        ],
+        [
+          "duoc",
+          1
+        ],
+        [
+          "duong",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "Vay thi toc ngan, toc dai, toc ngan, toc dai co xa-a gi dau (Gi dau)\nVay thi toc ngan, toc dai, toc ngan, toc dai co khac-ac gi nhau? (Gi nhau)\nSao cu phai trong na na nhau? Follow trend, follow others standard (Others standard, standard)\nSao cu phai trong nhu somebody else, how 'bout your own heart? (Hmm)\nSao khong tu nhin nguoi truoc guong? Bao kho khan qua em can het (Yes)\nSao khong tu mot lan dan long, \"Dam dam me, dam ruc ro\", yes\n[Chorus: My Linh, Phap Kieu]\nToc ngan, mat bo cau sang ngoi\n",
+      "cuplikan_manusia": "Vay thi toc ngan, toc dai, toc ngan, toc dai co xa-a gi đau (Gi đau)\nVay thi toc ngan, toc dai, toc ngan, toc dai co khac-ac gi nhau? (Gi nhau)\nSao cu phai trong na na nhau? Follow trend, follow others standard (Others standard, standard)\nSao cu phai trong nhu somebody else, how 'bout your own heart? (Hmm)\nSao khong tu nhin nguoi truoc guong? Bao kho khan qua em can het (Yes)\nSao khong tu mot lan dan long, \"Dam đam me, dam ruc ro\", yes\n[Chorus: My Linh, Phap Kieu]\nToc ngan, mat bo cau sang ngoi\n",
+      "lagu": "Tóc Ngắn Ngắn",
+      "asli_judul": "Tóc Ngắn Ngắn"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 285,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Verse]\nWide body Benz, boy, get out the way (Bang)\nWide body Benz, boy, get out the lane (Bang)\nBitches want fortune and all of the fame (Go)\nThese niggas is lame, they gon' steal that lane (Get out the way)\nI'ma die on the hill with all of my demons (Yeah)\nFifty racks in my bag, gonna spend it all day\nWe don't give a fuck about no season, huh\nCame out the car with the choppa, huh\nCame out the car, I'm a baller, huh (Woo)\nBallin', I'm ballin' like spartan, huh (Yeah)\nI'm ballin' forever, no fal",
+      "cuplikan_manusia": "[Verse]\nWide body Benz, boy, get out the way (Bang)\nWide body Benz, boy, get out the lane (Bang)\nBitches want fortune and all of the fame (Go)\nThese niggas is lame, they gon' steal that lane (Get out the way)\nI'ma die on the hill with all of my demons (Yeah)\nFifty racks in my bag, gonna spend it all day\nWe don't give a fuck about no season, huh\nCame out the car with the choppa, huh\nCame out the car, I'm a baller, huh (Woo)\nBallin', I'm ballin' like spartan, huh (Yeah)\nI'm ballin' forever, no fal",
+      "lagu": "GET + OUT + MY + WAY",
+      "asli_judul": "GET + OUT + MY + WAY"
+    }
+  ],
+  "lewati": [
+    {
+      "q": "Đen Vâu Đom Đóm",
+      "alasan": "teks asli tidak ketemu"
+    },
+    {
+      "q": "Hà Anh Tuấn Chỉ Còn Ký Ức",
+      "alasan": "teks asli tidak ketemu"
+    }
+  ],
+  "agregat": {
+    "jumlah_lagu": 5,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.954,
+    "precision_rata2": 0.954,
+    "kata_hilang_paling_sering": [
+      [
+        "i",
+        37
+      ],
+      [
+        "au",
+        13
+      ],
+      [
+        "ung",
+        11
+      ],
+      [
+        "ot",
+        10
+      ],
+      [
+        "e",
+        9
+      ],
+      [
+        "ieu",
+        7
+      ],
+      [
+        "u",
+        7
+      ],
+      [
+        "ua",
+        7
+      ],
+      [
+        "on",
+        6
+      ],
+      [
+        "oi",
+        6
+      ],
+      [
+        "ang",
+        6
+      ],
+      [
+        "en",
+        4
+      ],
+      [
+        "uong",
+        4
+      ],
+      [
+        "am",
+        4
+      ],
+      [
+        "ap",
+        2
+      ],
+      [
+        "ep",
+        2
+      ],
+      [
+        "oc",
+        1
+      ],
+      [
+        "an",
+        1
+      ],
+      [
+        "ay",
+        1
+      ],
+      [
+        "uoc",
+        1
+      ]
+    ]
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "backend": [
+    "hi",
+    "ar",
+    "ko",
+    "th",
+    "ru"
+  ],
+  "hasil": [
+    {
+      "kode": "hi",
+      "jumlah": 2,
+      "recall_pipeline": 0.266,
+      "recall_tool": 0.207,
+      "delta_rata2": -0.058,
+      "detail": [
+        {
+          "lagu": "[Chorus: Neha Kakkar]",
+          "recall_pipeline": 0.066,
+          "recall_tool": 0.066,
+          "precision_tool": 0.164,
+          "delta": -0.0
+        },
+        {
+          "lagu": "[Pre-Chorus]",
+          "recall_pipeline": 0.465,
+          "recall_tool": 0.349,
+          "precision_tool": 0.375,
+          "delta": -0.116
+        }
+      ]
+    },
+    {
+      "kode": "ko",
+      "jumlah": 7,
+      "recall_pipeline": 0.695,
+      "recall_tool": 0.73,
+      "delta_rata2": 0.035,
+      "detail": [
+        {
+          "lagu": "[Pre-Chorus: INA, Emma]",
+          "recall_pipeline": 0.041,
+          "recall_tool": 0.041,
+          "precision_tool": 0.073,
+          "delta": -0.0
+        },
+        {
+          "lagu": "[Verse 2: Lisa]",
+          "recall_pipeline": 0.856,
+          "recall_tool": 0.955,
+          "precision_tool": 0.955,
+          "delta": 0.099
+        },
+        {
+          "lagu": "[Verse 2: Jang Wonyoung, Liz, An Yujin]",
+          "recall_pipeline": 0.949,
+          "recall_tool": 0.949,
+          "precision_tool": 0.605,
+          "delta": 0.0
+        },
+        {
+          "lagu": "[Chorus: Hyunjin, Lee Know]",
+          "recall_pipeline": 0.804,
+          "recall_tool": 0.961,
+          "precision_tool": 0.961,
+          "delta": 0.157
+        },
+        {
+          "lagu": "[Pre-Chorus: Sio, All]",
+          "recall_pipeline": 0.877,
+          "recall_tool": 0.868,
+          "precision_tool": 0.902,
+          "delta": -0.009
+        },
+        {
+          "lagu": "[Verse 2: Soyeon]",
+          "recall_pipeline": 0.991,
+          "recall_tool": 0.991,
+          "precision_tool": 0.982,
+          "delta": -0.0
+        },
+        {
+          "lagu": "[Verse 2]",
+          "recall_pipeline": 0.344,
+          "recall_tool": 0.344,
+          "precision_tool": 0.355,
+          "delta": -0.0
+        }
+      ]
+    },
+    {
+      "kode": "ru",
+      "jumlah": 2,
+      "recall_pipeline": 0.764,
+      "recall_tool": 0.851,
+      "delta_rata2": 0.087,
+      "detail": [
+        {
+          "lagu": "[Verse 2]",
+          "recall_pipeline": 0.908,
+          "recall_tool": 0.805,
+          "precision_tool": 0.814,
+          "delta": -0.103
+        },
+        {
+          "lagu": "[Chorus: Vse]",
+          "recall_pipeline": 0.621,
+          "recall_tool": 0.897,
+          "precision_tool": 0.366,
+          "delta": 0.276
+        }
+      ]
+    },
+    {
+      "kode": "th",
+      "jumlah": 0,
+      "catatan": "tidak ada pasangan asli+manusia (Genius)"
+    },
+    {
+      "kode": "ar",
+      "jumlah": 0,
+      "catatan": "tidak ada pasangan asli+manusia (Genius)"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "kode": "ar",
+  "nama": "Arab",
+  "aksara": "Abjad Arab",
+  "catatan": "pipeline: anyascii (bukan ALA-LC/ISO fonetik baku)",
+  "seed": [
+    "عمرو دياب معاك",
+    "نانسي عجرم يا طبطبة",
+    "ماهر زين إن شاء الله",
+    "سعد المجرد غرامة",
+    "حسين الجسمي يا طيبة",
+    "أحمد عدوية مات القلب"
+  ],
+  "gaya_manusia": [],
+  "diff": [],
+  "lewati": [
+    {
+      "q": "عمرو دياب معاك",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "نانسي عجرم يا طبطبة",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "ماهر زين إن شاء الله",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "سعد المجرد غرامة",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "حسين الجسمي يا طيبة",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "أحمد عدوية مات القلب",
+      "alasan": "tidak ada entri romanisasi manusia"
+    }
+  ],
+  "agregat": {
+    "jumlah_lagu": 0,
+    "jumlah_lewati": 6,
+    "recall_rata2": null,
+    "precision_rata2": null,
+    "kata_hilang_paling_sering": [],
+    "catatan": "belum ada pasangan (asli+roman) untuk bahasa ini"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "kode": "ru",
+  "nama": "Rusia",
+  "aksara": "Cyrillic",
+  "catatan": "pipeline: anyascii (bukan GOST/ISO9 fonetik baku)",
+  "seed": [
+    "Скриптонит Улица36",
+    "Zivert Life",
+    "Мот Я не буду",
+    "Баста Сансара",
+    "Время и Стекло Наше Лето",
+    "Egor Kreed Зачем"
+  ],
+  "gaya_manusia": [
+    {
+      "baris": 23,
+      "kata_per_baris": 6.74,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "Zivert - Life (Romanized)"
+    },
+    {
+      "baris": 28,
+      "kata_per_baris": 4.82,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "Баста (Basta) - Сансара (Samsara) ft. Диана Арбенина (Diana Arbenina),"
+    }
+  ],
+  "diff": [
+    {
+      "recall": 0.908,
+      "precision": 0.919,
+      "kata_manusia": 156,
+      "top_hilang": [
+        [
+          "verse",
+          1
+        ],
+        [
+          "laif",
+          1
+        ],
+        [
+          "kaif",
+          1
+        ],
+        [
+          "lish",
+          1
+        ],
+        [
+          "fristail",
+          1
+        ],
+        [
+          "zholtyj",
+          1
+        ],
+        [
+          "yesli",
+          1
+        ],
+        [
+          "chorus",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "kuplet",
+          1
+        ],
+        [
+          "layf",
+          1
+        ],
+        [
+          "kayf",
+          1
+        ],
+        [
+          "lish'",
+          1
+        ],
+        [
+          "fristayl",
+          1
+        ],
+        [
+          "zheltyy",
+          1
+        ],
+        [
+          "pripev",
+          1
+        ]
+      ],
+      "cuplikan_lokal": "[Kuplet 2]\nEta layf v kayf, kogda ne khochetsya nazad\nI tol'ko etot mig lish' by povtoryat' podryad\nZabit' na palevo, esli tak ponravilos'\nChem-to bol'shim stat', ved' nasha zhizn' - eto fristayl\nNa trubke zanyato - vozmozhno vy uzhe nikto\nNo zheltyy svetofor - posledniy shans na tapku v pol\nEta karusel' dlya takikh, kak my detey\nEsli vse vokrug ne te - poishchi v sebe\n[Pripev]\nEvery time you're here I can love\nDon't you know I've been waiting so long\nLike the first time, give me this madness\nJu",
+      "cuplikan_manusia": "[Verse 2]\nEta laif v kaif, kogda ne khochetsya nazad\nI tol'ko etot mig lish by povtoryat' podryad\nZabit' na palevo, esli tak ponravilos'\nChem-to bol'shim stat', ved' nasha zhizn' — eto fristail\nNa trubke zanyato — vozmozhno vy uzhe nikto\nNo zholtyj svetofor — posledniy shans na tapku v pol\nEta karusel' dlya takikh, kak my detey\nYesli vse vokrug ne te — poishchi v sebe\n[Chorus]\nEvery time you're here I can love\nDon't you know I've been waiting so long\nLike the first time, give me this madness\nJus",
+      "lagu": "Zivert - Life (Romanized)",
+      "asli_judul": "Life"
+    },
+    {
+      "recall": 0.621,
+      "precision": 0.254,
+      "kata_manusia": 135,
+      "top_hilang": [
+        [
+          "detej",
+          10
+        ],
+        [
+          "menja",
+          5
+        ],
+        [
+          "ja",
+          5
+        ],
+        [
+          "pet",
+          5
+        ],
+        [
+          "moih",
+          5
+        ],
+        [
+          "ih",
+          5
+        ],
+        [
+          "menjajut",
+          5
+        ],
+        [
+          "ljudej",
+          5
+        ],
+        [
+          "oj",
+          5
+        ],
+        [
+          "chorus",
+          2
+        ],
+        [
+          "bridge",
+          1
+        ]
+      ],
+      "top_lebih": [
+        [
+          "menya",
+          11
+        ],
+        [
+          "detey",
+          10
+        ],
+        [
+          "my",
+          6
+        ],
+        [
+          "ya",
+          5
+        ],
+        [
+          "pet'",
+          5
+        ],
+        [
+          "moikh",
+          5
+        ],
+        [
+          "ikh",
+          5
+        ],
+        [
+          "menyayut",
+          5
+        ],
+        [
+          "lyudey",
+          5
+        ],
+        [
+          "oy",
+          5
+        ]
+      ],
+      "cuplikan_lokal": "[Kuplet 2: Basta]\nNas ne steret', my zhivem nazlo\nPust' ne vezet, no my svoe voz'mem\nEto nebo - vmesto stseny, zdes' vse vverkh nogami\nI eti zvezdy v temnote - toboy zazhzhennyy fonarik, ey\nTysyacha menya do menya i posle menya budet\nTysyacha menya i v tysyachakh ne menya - tyshcha menya\nI my snova vdrebezgi i nas ne pochinit'\nPlevat', ved' nashi deti budut luchshe, chem my\nLuchshe, chem my\nLuchshe, chem my\n[Pripev: vse]\nKogda menya ne stanet, ya budu pet' golosami\nMoikh detey i golosami ikh det",
+      "cuplikan_manusia": "[Chorus: Vse]\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\n[Bridge: Diana Arbenina]\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\n[C",
+      "lagu": "Баста (Basta) - Сансара (Samsara) ft. Диана Арбенина (Diana Arbenina),",
+      "asli_judul": "Сансара (Samsara)"
+    }
+  ],
+  "lewati": [
+    {
+      "q": "Скриптонит Улица36",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Мот Я не буду",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Время и Стекло Наше Лето",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
+      "q": "Egor Kreed Зачем",
+      "alasan": "tidak ada entri romanisasi manusia"
+    }
+  ],
+  "agregat": {
+    "jumlah_lagu": 2,
+    "jumlah_lewati": 4,
+    "recall_rata2": 0.764,
+    "precision_rata2": 0.587,
+    "kata_hilang_paling_sering": [
+      [
+        "detej",
+        10
+      ],
+      [
+        "menja",
+        5
+      ],
+      [
+        "ja",
+        5
+      ],
+      [
+        "pet",
+        5
+      ],
+      [
+        "moih",
+        5
+      ],
+      [
+        "ih",
+        5
+      ],
+      [
+        "menjajut",
+        5
+      ],
+      [
+        "ljudej",
+        5
+      ],
+      [
+        "oj",
+        5
+      ],
+      [
+        "chorus",
+        3
+      ],
+      [
+        "verse",
+        1
+      ],
+      [
+        "laif",
+        1
+      ],
+      [
+        "kaif",
+        1
+      ],
+      [
+        "lish",
+        1
+      ],
+      [
+        "fristail",
+        1
+      ],
+      [
+        "zholtyj",
+        1
+      ],
+      [
+        "yesli",
+        1
+      ],
+      [
+        "bridge",
+        1
+      ]
+    ]
+  }
+}
