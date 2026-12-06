@@ -6,7 +6,7 @@ BAHASA = {
     "kode": "ko",
     "nama": "Korea",
     "aksara": "Hangul",
-    "catatan": "pipeline: anyascii saja (belum ada aturan Romanisasi Korea)",
+    "catatan": "TERPASANG: korean-romanizer (RR) — menang benchmark0.695 -> 0.730",
     "seeds": [
         "BTS Dynamite",
         "BLACKPINK How You Like That",

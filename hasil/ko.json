@@ -2,7 +2,7 @@
   "kode": "ko",
   "nama": "Korea",
   "aksara": "Hangul",
-  "catatan": "pipeline: anyascii saja (belum ada aturan Romanisasi Korea)",
+  "catatan": "TERPASANG: korean-romanizer (RR) — menang benchmark0.695 -> 0.730",
   "seed": [
     "BTS Dynamite",
     "BLACKPINK How You Like That",
@@ -14,15 +14,6 @@
     "PSY Gangnam Style"
   ],
   "gaya_manusia": [
-    {
-      "baris": 57,
-      "kata_per_baris": 5.46,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 0,
-      "awal_baris_kapital": 1.0,
-      "lagu": "BADVILLAIN - HURRICANE (Romanized)"
-    },
     {
       "baris": 51,
       "kata_per_baris": 5.86,
@@ -89,169 +80,16 @@
   ],
   "diff": [
     {
-      "recall": 0.041,
-      "precision": 0.073,
-      "kata_manusia": 314,
-      "top_hilang": [
-        [
-          "the",
-          15
-        ],
-        [
-          "on",
-          10
-        ],
-        [
-          "nae",
-          8
-        ],
-        [
-          "you",
-          6
-        ],
-        [
-          "we",
-          6
-        ],
-        [
-          "know",
-          5
-        ],
-        [
-          "chloe",
-          4
-        ],
-        [
-          "young",
-          4
-        ],
-        [
-          "juwineun",
-          4
-        ],
-        [
-          "chotohwadwae",
-          4
-        ],
-        [
-          "hurricane",
-          4
-        ],
-        [
-          "to",
-          4
-        ],
-        [
-          "wanna",
-          4
-        ],
-        [
-          "ina",
-          3
-        ],
-        [
-          "one",
-          3
-        ]
-      ],
-      "top_lebih": [
-        [
-          "na",
-          82
-        ],
-        [
-          "e",
-          33
-        ],
-        [
-          "dinamit",
-          12
-        ],
-        [
-          "din",
-          11
-        ],
-        [
-          "pak",
-          10
-        ],
-        [
-          "ndezi",
-          9
-        ],
-        [
-          "porsi",
-          7
-        ],
-        [
-          "qe",
-          6
-        ],
-        [
-          "jam",
-          6
-        ],
-        [
-          "u",
-          6
-        ]
-      ],
-      "cuplikan_lokal": "[Verse 2: V, V & Jin, RM]\nBjere shoqnine, turmes bashkoju, kushdo qe don le t'vije\nBeni muhabet sa t'doni, thjesht levizni si na pa turp\nDit' a nat', qielli esht' n'flake, e na k'cejme dej n'agim (Hej)\nZonja e zoterinj, un' e kam ilacin, k'shtu qe mbani syte nga topi, hah\n[Pre-Chorus SUGA, Jimin, RM]\nGjendja po tensionohet, e d'gjon boom-in e basit? Jam gati (Uh-huh)\nJete e omel si mjalta, po, kjo melodi cha-ching si t'ishin para\nMbingarkuar n'disko, po m'pelqen, jam gati t'nisem\nUn' jam diamant",
-      "cuplikan_manusia": "[Pre-Chorus: INA, Emma]\nI'm crazier than crazy one\nYou know that I'm different like alien\nAmu dena natanamyeon nalliyeoseo\nJeokdanghi nadaun ge nae iriya\nTalkin' all the BS, who you are?\nDaki jeone gwie chuwolhaji like\nBeontteugine, meorin dynamite\nOppenheimer, dareuji nae drop (Drop)\n[Chorus: All, Chloe Young]\nOn the, on the screen\nOn the scene, oh, they screamin'\nDareun neukkim daranagil, I got a feelin'\nNae juwineun chotohwadwae hurricane\nNae juwineun chotohwadwae hurricane\n(We movin' to the ",
-      "lagu": "BADVILLAIN - HURRICANE (Romanized)",
-      "asli_judul": "BTS - Dynamite (Përkthim në Shqip)"
-    },
-    {
-      "recall": 0.856,
-      "precision": 0.856,
+      "recall": 0.955,
+      "precision": 0.955,
       "kata_manusia": 300,
       "top_hilang": [
-        [
-          "baek",
-          2
-        ],
-        [
-          "mokseul",
-          1
-        ],
         [
           "ttakajiman",
           1
         ],
         [
-          "eopjana",
-          1
-        ],
-        [
-          "bangasoereul",
-          1
-        ],
-        [
-          "misoreul",
-          1
-        ],
-        [
-          "silkeot",
-          1
-        ],
-        [
-          "biuseora",
-          1
-        ],
-        [
-          "kkoljoeunikka",
-          1
-        ],
-        [
-          "set",
-          1
-        ],
-        [
           "ileun",
-          1
-        ],
-        [
-          "chaero",
           1
         ],
         [
@@ -263,60 +101,40 @@
           1
         ],
         [
-          "itdeon",
+          "kkeunnaeya",
           1
         ]
       ],
       "top_lebih": [
         [
-          "baeg",
-          2
-        ],
-        [
-          "mogseul",
+          "ttakhajiman",
           1
         ],
         [
-          "ttaghajiman",
+          "ireun",
           1
         ],
         [
-          "eobsjanha",
+          "churakhaetdeon",
           1
         ],
         [
-          "bangasoeleul",
+          "gathyeo",
           1
         ],
         [
-          "misoleul",
-          1
-        ],
-        [
-          "silkeos",
-          1
-        ],
-        [
-          "biuseola",
-          1
-        ],
-        [
-          "kkoljoheunikka",
-          1
-        ],
-        [
-          "ses",
+          "kkeutnaeya",
           1
         ]
       ],
-      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaeg Gae JungE Baeg Nae MogsEul WonHae\nKarma come and get some\nTtagHaJiMan EoJjeol Su EobsJanhA\nWhat's up? I'm right back\nBangASoeLeul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\nDeo KamKamHan IGosE shine like the stars\nGeu MiSoLeul TtiMyeo I'll kiss you goodbye\nSilKeos BiUsEoLa KkolJohEuNiKka\nIJe NeoHui HaNa Dul Ses\n[Chorus: Rose, Jennie, Jisoo & Lisa]\nHa, how ",
+      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nbaek gae junge baek nae mokseul wonhae\nKarma come and get some\nttakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nbangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\ndeo kamkamhan igose shine like the stars\ngeu misoreul ttimyeo I'll kiss you goodbye\nsilkeot biuseora kkoljoeunikka\nije neohui hana dul set\n[Chorus: Rose, Jennie, Jisoo & Lisa]\nHa, how you",
       "cuplikan_manusia": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie, Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rosé, Jennie, Jisoo, Lisa]\nHa, how you li",
       "lagu": "BLACKPINK - How You Like That (Romanized)",
       "asli_judul": "How You Like That"
     },
     {
       "recall": 0.949,
-      "precision": 0.556,
+      "precision": 0.62,
       "kata_manusia": 168,
       "top_hilang": [
         [
@@ -366,16 +184,16 @@
           2
         ],
         [
-          "seololeul",
-          2
+          "a",
+          1
         ],
         [
-          "aleumdaun",
-          2
+          "beu",
+          1
         ],
         [
-          "nunbich",
-          2
+          "rang",
+          1
         ]
       ],
       "cuplikan_lokal": "[Refrain: All, Yujin, Leeseo]\nOoh-ooh, ooh-ooh\nLa-la-la-la-la-la\nOoh-ooh, ooh-ooh\nEoseo waseo love dive\nOoh-ooh, ooh-ooh\nOh, perfect sacrifice\nYeah, sum chamgo love dive\n[Verse 2: Wonyoung, Liz]\nMaeumeun ireoke aldagado moreuji\nSarangiraneun geon hansungane pil teni\nJikjeop deureowa du nuneuro hwaginhae\nNae mam gajang gipeun dero omyeon dwae\n[Pre-Chorus: All, Gaeul, Rei]\nOoh-ooh, ooh-ooh\nMangseoril siganeun\nOoh-ooh, ooh-ooh\n3chomyeon doeneun geol\nOoh-ooh, ooh-ooh\nYeah, it's so bad, it's good\nWon",
@@ -384,121 +202,69 @@
       "asli_judul": "IVE - LOVE DIVE (Fanchant Ver.)"
     },
     {
-      "recall": 0.804,
-      "precision": 0.804,
+      "recall": 0.961,
+      "precision": 0.961,
       "kata_manusia": 248,
       "top_hilang": [
         [
-          "uri",
-          5
-        ],
-        [
-          "baro",
-          2
-        ],
-        [
-          "ssak",
-          2
-        ],
-        [
-          "teoreo",
-          2
-        ],
-        [
-          "bureul",
+          "golla",
           1
         ],
         [
-          "saeroun",
+          "geollo",
           1
         ],
         [
-          "jjikgo",
+          "nollal",
           1
         ],
         [
-          "neukkyeotji",
+          "eomneun",
           1
         ],
         [
-          "ireon",
+          "immaseda",
           1
         ],
         [
-          "meoritsogeul",
-          1
-        ],
-        [
-          "bimiljaeryoga",
-          1
-        ],
-        [
-          "urin",
-          1
-        ],
-        [
-          "gyesok",
-          1
-        ],
-        [
-          "mandeureoga",
-          1
-        ],
-        [
-          "saeropge",
+          "manjokaji",
           1
         ]
       ],
       "top_lebih": [
         [
-          "uli",
-          5
-        ],
-        [
-          "balo",
-          2
-        ],
-        [
-          "ssag",
-          2
-        ],
-        [
-          "teoleo",
-          2
-        ],
-        [
-          "buleul",
+          "golra",
           1
         ],
         [
-          "saeloun",
+          "geolro",
           1
         ],
         [
-          "jjiggo",
+          "nolral",
           1
         ],
         [
-          "neukkyeossji",
+          "eopneun",
           1
         ],
         [
-          "ileon",
+          "ipmaseda",
           1
         ],
         [
-          "meolissogeul",
+          "manjokhaji",
           1
         ]
       ],
-      "cuplikan_lokal": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIGe ULi Tang Tang TangTang\nDu, du, du, du, du, du\nIGe ULi Tang Tang TangTang\n[Post-Chorus: Bang Chan, I.N, Han]\nJiGeum BaLo NunE BulEul Kyeo\nI just wanna taste it, make it hot\nSaeLoUn BulPan WiE trackEul DalGwo\nMeNyu GolLa call me up\nWonHaNeun GeolLo Da serve\nDu, du, du, du, du, du\n[Verse 2: Felix, Seungmin & I.N, Bang Chan, Hyunjin]\nCooking like a chef, I'm a five star Michelin\n\"Mi\"Ui JeongJeomEul JjigGo NunE BoYeo illusion\nOoh, CheoEum NeuKkye",
+      "cuplikan_lokal": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nige uri tang tang tangtang\nDu, du, du, du, du, du\nige uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\njigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nsaeroun bulpan wie trackeul dalgwo\nmenyu golra call me up\nwonhaneun geolro da serve\nDu, du, du, du, du, du\n[Verse 2: Felix, Seungmin & I.N, Bang Chan, Hyunjin]\nCooking like a chef, I'm a five star Michelin\n“mi”ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkye",
       "cuplikan_manusia": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tangtang\nDu, du, du, du, du, du\nIge uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golla call me up\nWonhaneun geollo da serve\nDu, du, du, du, du, du\n[Verse 2: Felix, Seungmin & I.N, Bang Chan, Hyunjin]\nCooking like a chef, I'm a five star Michelin\n“mi”ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkye",
       "lagu": "Stray Kids - 神메뉴 (God’s Menu) (Romanized)",
       "asli_judul": "神메뉴 (God’s Menu)"
     },
     {
-      "recall": 0.877,
-      "precision": 0.912,
+      "recall": 0.868,
+      "precision": 0.902,
       "kata_manusia": 253,
       "top_hilang": [
         [
@@ -522,10 +288,6 @@
           2
         ],
         [
-          "yeonseuphaetjyo",
-          1
-        ],
-        [
           "pogihalkka",
           1
         ],
@@ -542,15 +304,23 @@
           1
         ],
         [
-          "gidarimeun",
+          "eobseo",
           1
         ],
         [
-          "mot",
+          "midji",
           1
         ],
         [
-          "cheok",
+          "anha",
+          1
+        ],
+        [
+          "deuleun",
+          1
+        ],
+        [
+          "gihoeleul",
           1
         ]
       ],
@@ -560,19 +330,15 @@
           2
         ],
         [
-          "sumgyeowassdeon",
+          "sumgyeowatdeon",
           2
-        ],
-        [
-          "yeonseubhaessjyo",
-          1
         ],
         [
           "pogihalkkabwa",
           1
         ],
         [
-          "jjalishan",
+          "jjarithan",
           1
         ],
         [
@@ -580,19 +346,27 @@
           1
         ],
         [
-          "gidalimeun",
+          "eopseo",
           1
         ],
         [
-          "mos",
+          "mitji",
           1
         ],
         [
-          "cheog",
+          "ana",
+          1
+        ],
+        [
+          "deureun",
+          1
+        ],
+        [
+          "gihoereul",
           1
         ]
       ],
-      "cuplikan_lokal": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeIl KkumSogESeo YeonSeubHaessJyo kiss me (Kiss me)\nDaSi crying in my room\nPoGiHalKkaBwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid\nNeol MidEun NaeGa JeongMal stupid\nBoYeoJulGe SumGyeoWassDeon love, is it real?\nCupid is so dumb\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjaLisHan Geol WonHae who will really love me truly\nNaeGe GiDaLimEun EobsEo I can",
+      "cuplikan_lokal": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nmaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\ndasi crying in my room\npogihalkkabwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid\nneol mideun naega jeongmal stupid\nboyeojulge sumgyeowatdeon love, is it real?\nCupid is so dumb\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\njjarithan geol wonhae who will really love me truly\nnaege gidarimeun eopseo I can't",
       "cuplikan_manusia": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\nDashi crying in my room\nPogihalkka bwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid (Bap-bap)\nNeol mideun naega jeongmal stupid (Oh-oh-oh-oh)\nBoyeojulge sumkyeowatdeon love, is it real?\nCupid is so dumb (Ah-ah, ah-ah-ah)\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjalithan geol wonhae who'll really lov",
       "lagu": "FIFTY FIFTY - Cupid (Romanized)",
       "asli_judul": "Cupid"
@@ -738,27 +512,23 @@
   ],
   "lewati": [
     {
+      "q": "BTS Dynamite",
+      "alasan": "tidak ada entri romanisasi manusia"
+    },
+    {
       "q": "NewJeans Ditto",
       "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 7,
-    "jumlah_lewati": 1,
-    "recall_rata2": 0.695,
-    "precision_rata2": 0.648,
+    "jumlah_lagu": 6,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.845,
+    "precision_rata2": 0.796,
     "kata_hilang_paling_sering": [
-      [
-        "the",
-        15
-      ],
       [
         "oh",
         12
-      ],
-      [
-        "on",
-        10
       ],
       [
         "ah",
@@ -769,20 +539,8 @@
         9
       ],
       [
-        "nae",
-        8
-      ],
-      [
         "oppan",
         7
-      ],
-      [
-        "you",
-        6
-      ],
-      [
-        "we",
-        6
       ],
       [
         "bap",
@@ -791,14 +549,6 @@
       [
         "nom",
         6
-      ],
-      [
-        "know",
-        5
-      ],
-      [
-        "uri",
-        5
       ],
       [
         "naneun",
@@ -813,40 +563,68 @@
         5
       ],
       [
-        "chloe",
-        4
-      ],
-      [
-        "young",
-        4
-      ],
-      [
-        "juwineun",
-        4
-      ],
-      [
-        "chotohwadwae",
-        4
-      ],
-      [
-        "hurricane",
-        4
-      ],
-      [
-        "to",
-        4
-      ],
-      [
-        "wanna",
-        4
-      ],
-      [
         "yes",
         4
       ],
       [
         "yeoja",
         4
+      ],
+      [
+        "jang",
+        3
+      ],
+      [
+        "an",
+        3
+      ],
+      [
+        "dashi",
+        2
+      ],
+      [
+        "sumkyeowatdeon",
+        2
+      ],
+      [
+        "boijiman",
+        2
+      ],
+      [
+        "nol",
+        2
+      ],
+      [
+        "ttaen",
+        2
+      ],
+      [
+        "noneun",
+        2
+      ],
+      [
+        "geureon",
+        2
+      ],
+      [
+        "ttwineun",
+        2
+      ],
+      [
+        "geu",
+        2
+      ],
+      [
+        "wie",
+        2
+      ],
+      [
+        "ttakajiman",
+        1
+      ],
+      [
+        "ileun",
+        1
       ]
     ]
   }

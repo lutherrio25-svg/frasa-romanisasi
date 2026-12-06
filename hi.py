@@ -6,7 +6,7 @@ BAHASA = {
     "kode": "hi",
     "nama": "Hindi (Devanagari)",
     "aksara": "Devanagari",
-    "catatan": "pipeline: anyascii (bukan IAST baku)",
+    "catatan": "anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah)",
     "seeds": [
         "Arijit Singh तुम ही हो",
         "AP Dhillon Excuses",

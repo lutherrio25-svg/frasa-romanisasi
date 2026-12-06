@@ -5,15 +5,23 @@ BAHASA = {
     "kode": "th",
     "nama": "Thailand",
     "aksara": "Thai",
-    "catatan": "pipeline: anyascii (bukan RTGS baku)",
+    "catatan": "TERPASANG: pythainlp RTGS PER KATA — menang besar0.119 -> 0.557",
     "seeds": [
+        # --- seed LAMA (tidak punya entri romanisasi, tetap sebagai kontrol) ---
         "Slot Machine ยังไงก็ไม่หาย",
-        "Three Man Down ไม่มีใครรู้",
-        "Tilly Birds ไม่รู้ตอนนี้",
-        "MEYOU เจ็บแทนเขาได้ไหม",
-        "Bowky อยู่ตรงนี้",
-        "BNK48 Koisuru Fortune Cookie",
         "Palmy อยู่ตรงนี้",
+        # --- seed BARU: judul yang TERBUKTI punya '(Romanized)' di Genius ---
+        "Three Man Down เพลงรัก",
+        "SPRITE x GUYGEEGEE ทน",
+        "Jeff Satur ซ่อน(ไม)หา",
+        "LYKN ทัก",
+        "Gemini Norawit เพลงรัก",
+        "Fourth Nattawat ก้อนหินกับดวงดาว",
+        "Third เตือนแล้วนะ",
+        "Kinkaworn ซ้อมมีแฟน",
+        "FORTH เทคะแนน",
+        "Daou Pittaya รักไม่รู้ประสา",
+        "PtrpStudio ชอบเธออะ",
     ],
 }
 

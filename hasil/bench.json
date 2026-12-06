@@ -33,23 +33,23 @@
     {
       "kode": "ko",
       "jumlah": 7,
-      "recall_pipeline": 0.695,
-      "recall_tool": 0.73,
-      "delta_rata2": 0.035,
+      "recall_pipeline": 0.731,
+      "recall_tool": 0.731,
+      "delta_rata2": 0.0,
       "detail": [
         {
-          "lagu": "[Pre-Chorus: INA, Emma]",
-          "recall_pipeline": 0.041,
-          "recall_tool": 0.041,
-          "precision_tool": 0.073,
+          "lagu": "[Chorus: BIG Naughty, Choiza]",
+          "recall_pipeline": 0.047,
+          "recall_tool": 0.047,
+          "precision_tool": 0.055,
           "delta": -0.0
         },
         {
           "lagu": "[Verse 2: Lisa]",
-          "recall_pipeline": 0.856,
+          "recall_pipeline": 0.955,
           "recall_tool": 0.955,
           "precision_tool": 0.955,
-          "delta": 0.099
+          "delta": -0.0
         },
         {
           "lagu": "[Verse 2: Jang Wonyoung, Liz, An Yujin]",
@@ -60,17 +60,17 @@
         },
         {
           "lagu": "[Chorus: Hyunjin, Lee Know]",
-          "recall_pipeline": 0.804,
+          "recall_pipeline": 0.961,
           "recall_tool": 0.961,
           "precision_tool": 0.961,
-          "delta": 0.157
+          "delta": -0.0
         },
         {
           "lagu": "[Pre-Chorus: Sio, All]",
-          "recall_pipeline": 0.877,
+          "recall_pipeline": 0.868,
           "recall_tool": 0.868,
           "precision_tool": 0.902,
-          "delta": -0.009
+          "delta": -0.0
         },
         {
           "lagu": "[Verse 2: Soyeon]",
@@ -91,35 +91,134 @@
     {
       "kode": "ru",
       "jumlah": 2,
-      "recall_pipeline": 0.764,
+      "recall_pipeline": 0.851,
       "recall_tool": 0.851,
-      "delta_rata2": 0.087,
+      "delta_rata2": 0.0,
       "detail": [
         {
           "lagu": "[Verse 2]",
-          "recall_pipeline": 0.908,
+          "recall_pipeline": 0.805,
           "recall_tool": 0.805,
           "precision_tool": 0.814,
-          "delta": -0.103
+          "delta": -0.0
         },
         {
           "lagu": "[Chorus: Vse]",
-          "recall_pipeline": 0.621,
+          "recall_pipeline": 0.897,
           "recall_tool": 0.897,
           "precision_tool": 0.366,
-          "delta": 0.276
+          "delta": -0.0
         }
       ]
     },
     {
       "kode": "th",
-      "jumlah": 0,
-      "catatan": "tidak ada pasangan asli+manusia (Genius)"
+      "jumlah": 7,
+      "recall_pipeline": 0.551,
+      "recall_tool": 0.557,
+      "delta_rata2": 0.006,
+      "detail": [
+        {
+          "lagu": "[Chorus: Krit & whateve]",
+          "recall_pipeline": 0.412,
+          "recall_tool": 0.425,
+          "precision_tool": 0.362,
+          "delta": 0.013
+        },
+        {
+          "lagu": "[Post-Chorus: All, Tui, William]",
+          "recall_pipeline": 0.6,
+          "recall_tool": 0.593,
+          "precision_tool": 0.697,
+          "delta": -0.007
+        },
+        {
+          "lagu": "[Verse 3]",
+          "recall_pipeline": 0.671,
+          "recall_tool": 0.699,
+          "precision_tool": 0.699,
+          "delta": 0.028
+        },
+        {
+          "lagu": "[Pre-Chorus]",
+          "recall_pipeline": 0.695,
+          "recall_tool": 0.678,
+          "precision_tool": 0.741,
+          "delta": -0.017
+        },
+        {
+          "lagu": "[Refrain]",
+          "recall_pipeline": 0.241,
+          "recall_tool": 0.264,
+          "precision_tool": 0.291,
+          "delta": 0.023
+        },
+        {
+          "lagu": "[Verse 2]",
+          "recall_pipeline": 0.816,
+          "recall_tool": 0.816,
+          "precision_tool": 0.73,
+          "delta": -0.0
+        },
+        {
+          "lagu": "[Chorus: Daou & Offroad, Daou, Offroad]",
+          "recall_pipeline": 0.421,
+          "recall_tool": 0.421,
+          "precision_tool": 0.471,
+          "delta": 0.0
+        }
+      ]
     },
     {
       "kode": "ar",
-      "jumlah": 0,
-      "catatan": "tidak ada pasangan asli+manusia (Genius)"
+      "jumlah": 6,
+      "recall_pipeline": 0.278,
+      "recall_tool": 0.285,
+      "delta_rata2": 0.008,
+      "detail": [
+        {
+          "lagu": "[El-Mat'a' El-Tani]",
+          "recall_pipeline": 0.01,
+          "recall_tool": 0.01,
+          "precision_tool": 0.01,
+          "delta": -0.0
+        },
+        {
+          "lagu": "[Chorus]",
+          "recall_pipeline": 0.049,
+          "recall_tool": 0.049,
+          "precision_tool": 0.053,
+          "delta": -0.0
+        },
+        {
+          "lagu": "[Chorus]",
+          "recall_pipeline": 0.0,
+          "recall_tool": 0.0,
+          "precision_tool": 0.0,
+          "delta": 0.0
+        },
+        {
+          "lagu": "[Part 2: Mohamed Ramadan]",
+          "recall_pipeline": 0.653,
+          "recall_tool": 0.653,
+          "precision_tool": 0.669,
+          "delta": -0.0
+        },
+        {
+          "lagu": "[Chorus]",
+          "recall_pipeline": 0.0,
+          "recall_tool": 0.0,
+          "precision_tool": 0.0,
+          "delta": 0.0
+        },
+        {
+          "lagu": "As-salamu ‘alayk",
+          "recall_pipeline": 0.953,
+          "recall_tool": 1.0,
+          "precision_tool": 1.0,
+          "delta": 0.047
+        }
+      ]
     }
   ]
 }

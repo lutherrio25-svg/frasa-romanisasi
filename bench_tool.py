@@ -61,8 +61,10 @@ def tool_ko(teks: str) -> str:
 
 
 def tool_th(teks: str) -> str:
-    """Thailand -> RTGS (pythainlp 'royin') + buang sisa tanda nada."""
+    """Thailand -> RTGS per KATA (pythainlp tokenize + royin) + buang
+    sisa tanda nada. Spasi antar kata = gaya manusia."""
     import unicodedata
+    from pythainlp.tokenize import word_tokenize
     from pythainlp.transliterate import romanize
 
     def bersih(s: str) -> str:
@@ -71,7 +73,8 @@ def tool_th(teks: str) -> str:
 
     def f(l):
         if any("฀" <= c <= "๿" for c in l):
-            return bersih(romanize(l))
+            kata = word_tokenize(l)
+            return bersih(" ".join(romanize(k) for k in kata if k.strip()))
         return l
     return _per_baris(teks, f)
 

@@ -6,14 +6,20 @@ BAHASA = {
     "kode": "ar",
     "nama": "Arab",
     "aksara": "Abjad Arab",
-    "catatan": "pipeline: anyascii (bukan ALA-LC/ISO fonetik baku)",
+    "catatan": "TERPASANG: aksharamukha ISO233 — menang kecil0.275 -> 0.285",
     "seeds": [
+        # --- seed LAMA (tidak punya entri romanisasi, tetap sebagai kontrol) ---
         "عمرو دياب معاك",
-        "نانسي عجرم يا طبطبة",
         "ماهر زين إن شاء الله",
-        "سعد المجرد غرامة",
-        "حسين الجسمي يا طيبة",
-        "أحمد عدوية مات القلب",
+        # --- seed BARU: judul yang TERBUKTI punya '(Romanized)' di Genius ---
+        "Hussain Al Jassmi بشرة خير",
+        "Nancy Ajram بدنا نولع الجو",
+        "Nancy Ajram في حاجات",
+        "TUL8TE حبيبي ليه",
+        "Mohamed Habib Fidaka Qalbi Ya Rasool Allah",
+        "Olexesh Mohamed Ramadan Pow Pow Pow",
+        "Leh Benkhaby ومش بنقول",
+        "Mohamed Habib Qalbi Fil Medina",
     ],
 }
 

@@ -2,7 +2,7 @@
   "kode": "ru",
   "nama": "Rusia",
   "aksara": "Cyrillic",
-  "catatan": "pipeline: anyascii (bukan GOST/ISO9 fonetik baku)",
+  "catatan": "TERPASANG: transliterate ISO9/GOST — menang benchmark0.764 -> 0.851",
   "seed": [
     "Скриптонит Улица36",
     "Zivert Life",
@@ -33,8 +33,8 @@
   ],
   "diff": [
     {
-      "recall": 0.908,
-      "precision": 0.919,
+      "recall": 0.805,
+      "precision": 0.814,
       "kata_manusia": 156,
       "top_hilang": [
         [
@@ -50,7 +50,19 @@
           1
         ],
         [
+          "khochetsya",
+          1
+        ],
+        [
           "lish",
+          1
+        ],
+        [
+          "povtoryat'",
+          1
+        ],
+        [
+          "podryad",
           1
         ],
         [
@@ -58,15 +70,31 @@
           1
         ],
         [
+          "zanyato",
+          1
+        ],
+        [
           "zholtyj",
           1
         ],
         [
-          "yesli",
+          "posledniy",
           1
         ],
         [
-          "chorus",
+          "dlya",
+          1
+        ],
+        [
+          "takikh",
+          1
+        ],
+        [
+          "detey",
+          1
+        ],
+        [
+          "yesli",
           1
         ]
       ],
@@ -76,11 +104,15 @@
           1
         ],
         [
-          "layf",
+          "lajf",
           1
         ],
         [
-          "kayf",
+          "kajf",
+          1
+        ],
+        [
+          "hochetsja",
           1
         ],
         [
@@ -88,62 +120,38 @@
           1
         ],
         [
-          "fristayl",
+          "povtorjat'",
           1
         ],
         [
-          "zheltyy",
+          "podrjad",
           1
         ],
         [
-          "pripev",
+          "fristajl",
+          1
+        ],
+        [
+          "zanjato",
+          1
+        ],
+        [
+          "zheltyj",
           1
         ]
       ],
-      "cuplikan_lokal": "[Kuplet 2]\nEta layf v kayf, kogda ne khochetsya nazad\nI tol'ko etot mig lish' by povtoryat' podryad\nZabit' na palevo, esli tak ponravilos'\nChem-to bol'shim stat', ved' nasha zhizn' - eto fristayl\nNa trubke zanyato - vozmozhno vy uzhe nikto\nNo zheltyy svetofor - posledniy shans na tapku v pol\nEta karusel' dlya takikh, kak my detey\nEsli vse vokrug ne te - poishchi v sebe\n[Pripev]\nEvery time you're here I can love\nDon't you know I've been waiting so long\nLike the first time, give me this madness\nJu",
+      "cuplikan_lokal": "[Kuplet 2]\nEta lajf v kajf, kogda ne hochetsja nazad\nI tol'ko etot mig lish' by povtorjat' podrjad\nZabit' na palevo, esli tak ponravilos'\nChem-to bol'shim stat', ved' nasha zhizn' — eto fristajl\nNa trubke zanjato — vozmozhno vy uzhe nikto\nNo zheltyj svetofor — poslednij shans na tapku v pol\nEta karusel' dlja takih, kak my detej\nEsli vse vokrug ne te — poischi v sebe\n[Pripev]\nEvery time you're here I can love\nDon't you know I've been waiting so long\nLike the first time, give me this madness\nJust ",
       "cuplikan_manusia": "[Verse 2]\nEta laif v kaif, kogda ne khochetsya nazad\nI tol'ko etot mig lish by povtoryat' podryad\nZabit' na palevo, esli tak ponravilos'\nChem-to bol'shim stat', ved' nasha zhizn' — eto fristail\nNa trubke zanyato — vozmozhno vy uzhe nikto\nNo zholtyj svetofor — posledniy shans na tapku v pol\nEta karusel' dlya takikh, kak my detey\nYesli vse vokrug ne te — poishchi v sebe\n[Chorus]\nEvery time you're here I can love\nDon't you know I've been waiting so long\nLike the first time, give me this madness\nJus",
       "lagu": "Zivert - Life (Romanized)",
       "asli_judul": "Life"
     },
     {
-      "recall": 0.621,
-      "precision": 0.254,
+      "recall": 0.897,
+      "precision": 0.366,
       "kata_manusia": 135,
       "top_hilang": [
         [
-          "detej",
-          10
-        ],
-        [
-          "menja",
-          5
-        ],
-        [
-          "ja",
-          5
-        ],
-        [
           "pet",
-          5
-        ],
-        [
-          "moih",
-          5
-        ],
-        [
-          "ih",
-          5
-        ],
-        [
-          "menjajut",
-          5
-        ],
-        [
-          "ljudej",
-          5
-        ],
-        [
-          "oj",
           5
         ],
         [
@@ -157,47 +165,47 @@
       ],
       "top_lebih": [
         [
-          "menya",
-          11
-        ],
-        [
-          "detey",
-          10
-        ],
-        [
           "my",
           6
-        ],
-        [
-          "ya",
-          5
         ],
         [
           "pet'",
           5
         ],
         [
-          "moikh",
-          5
+          "luchshe",
+          3
         ],
         [
-          "ikh",
-          5
+          "chem",
+          3
         ],
         [
-          "menyayut",
-          5
+          "v",
+          2
         ],
         [
-          "lyudey",
-          5
+          "tysjacha",
+          2
         ],
         [
-          "oy",
-          5
+          "pripev",
+          2
+        ],
+        [
+          "kuplet",
+          1
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          "steret'",
+          1
         ]
       ],
-      "cuplikan_lokal": "[Kuplet 2: Basta]\nNas ne steret', my zhivem nazlo\nPust' ne vezet, no my svoe voz'mem\nEto nebo - vmesto stseny, zdes' vse vverkh nogami\nI eti zvezdy v temnote - toboy zazhzhennyy fonarik, ey\nTysyacha menya do menya i posle menya budet\nTysyacha menya i v tysyachakh ne menya - tyshcha menya\nI my snova vdrebezgi i nas ne pochinit'\nPlevat', ved' nashi deti budut luchshe, chem my\nLuchshe, chem my\nLuchshe, chem my\n[Pripev: vse]\nKogda menya ne stanet, ya budu pet' golosami\nMoikh detey i golosami ikh det",
+      "cuplikan_lokal": "[Kuplet 2: Basta]\nNas ne steret', my zhivem nazlo\nPust' ne vezet, no my svoe voz'mem\nEto nebo — vmesto stseny, zdes' vse vverh nogami\nI eti zvezdy v temnote — toboj zazhzhennyj fonarik, ej\nTysjacha menja do menja i posle menja budet\nTysjacha menja i v tysjachah ne menja — tyscha menja\nI my snova vdrebezgi i nas ne pochinit'\nPlevat', ved' nashi deti budut luchshe, chem my\nLuchshe, chem my\nLuchshe, chem my\n[Pripev: vse]\nKogda menja ne stanet, ja budu pet' golosami\nMoih detej i golosami ih detej\nNa",
       "cuplikan_manusia": "[Chorus: Vse]\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\n[Bridge: Diana Arbenina]\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\n[C",
       "lagu": "Баста (Basta) - Сансара (Samsara) ft. Диана Арбенина (Diana Arbenina),",
       "asli_judul": "Сансара (Samsara)"
@@ -224,48 +232,16 @@
   "agregat": {
     "jumlah_lagu": 2,
     "jumlah_lewati": 4,
-    "recall_rata2": 0.764,
-    "precision_rata2": 0.587,
+    "recall_rata2": 0.851,
+    "precision_rata2": 0.59,
     "kata_hilang_paling_sering": [
-      [
-        "detej",
-        10
-      ],
-      [
-        "menja",
-        5
-      ],
-      [
-        "ja",
-        5
-      ],
       [
         "pet",
         5
       ],
       [
-        "moih",
-        5
-      ],
-      [
-        "ih",
-        5
-      ],
-      [
-        "menjajut",
-        5
-      ],
-      [
-        "ljudej",
-        5
-      ],
-      [
-        "oj",
-        5
-      ],
-      [
         "chorus",
-        3
+        2
       ],
       [
         "verse",
@@ -280,7 +256,19 @@
         1
       ],
       [
+        "khochetsya",
+        1
+      ],
+      [
         "lish",
+        1
+      ],
+      [
+        "povtoryat'",
+        1
+      ],
+      [
+        "podryad",
         1
       ],
       [
@@ -288,7 +276,27 @@
         1
       ],
       [
+        "zanyato",
+        1
+      ],
+      [
         "zholtyj",
+        1
+      ],
+      [
+        "posledniy",
+        1
+      ],
+      [
+        "dlya",
+        1
+      ],
+      [
+        "takikh",
+        1
+      ],
+      [
+        "detey",
         1
       ],
       [

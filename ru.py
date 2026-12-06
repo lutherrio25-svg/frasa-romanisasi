@@ -6,7 +6,7 @@ BAHASA = {
     "kode": "ru",
     "nama": "Rusia",
     "aksara": "Cyrillic",
-    "catatan": "pipeline: anyascii (bukan GOST/ISO9 fonetik baku)",
+    "catatan": "TERPASANG: transliterate ISO9/GOST — menang benchmark0.764 -> 0.851",
     "seeds": [
         "Скриптонит Улица36",
         "Zivert Life",
