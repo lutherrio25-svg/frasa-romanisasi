@@ -127,7 +127,7 @@
           1
         ]
       ],
-      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nbaek gae junge baek nae mokseul wonhae\nKarma come and get some\nttakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nbangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\ndeo kamkamhan igose shine like the stars\ngeu misoreul ttimyeo I'll kiss you goodbye\nsilkeot biuseora kkoljoeunikka\nije neohui hana dul set\n[Chorus: Rose, Jennie, Jisoo & Lisa]\nHa, how you",
+      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rose, Jennie, Jisoo & Lisa]\nHa, how you",
       "cuplikan_manusia": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie, Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rosé, Jennie, Jisoo, Lisa]\nHa, how you li",
       "lagu": "BLACKPINK - How You Like That (Romanized)",
       "asli_judul": "How You Like That"
@@ -202,8 +202,8 @@
       "asli_judul": "IVE - LOVE DIVE (Fanchant Ver.)"
     },
     {
-      "recall": 0.961,
-      "precision": 0.961,
+      "recall": 0.948,
+      "precision": 0.96,
       "kata_manusia": 248,
       "top_hilang": [
         [
@@ -212,6 +212,14 @@
         ],
         [
           "geollo",
+          1
+        ],
+        [
+          "verse",
+          1
+        ],
+        [
+          "2",
           1
         ],
         [
@@ -257,7 +265,7 @@
           1
         ]
       ],
-      "cuplikan_lokal": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nige uri tang tang tangtang\nDu, du, du, du, du, du\nige uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\njigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nsaeroun bulpan wie trackeul dalgwo\nmenyu golra call me up\nwonhaneun geolro da serve\nDu, du, du, du, du, du\n[Verse 2: Felix, Seungmin & I.N, Bang Chan, Hyunjin]\nCooking like a chef, I'm a five star Michelin\n“mi”ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkye",
+      "cuplikan_lokal": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tangtang\nDu, du, du, du, du, du\nIge uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golra call me up\nWonhaneun geolro da serve\nDu, du, du, du, du, du\nCooking like a chef, I'm a five star Michelin\n\"mi\"ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkyeotji ireon gamjeong\nNolral geoya gonna shock, ah, bar",
       "cuplikan_manusia": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tangtang\nDu, du, du, du, du, du\nIge uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golla call me up\nWonhaneun geollo da serve\nDu, du, du, du, du, du\n[Verse 2: Felix, Seungmin & I.N, Bang Chan, Hyunjin]\nCooking like a chef, I'm a five star Michelin\n“mi”ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkye",
       "lagu": "Stray Kids - 神메뉴 (God’s Menu) (Romanized)",
       "asli_judul": "神메뉴 (God’s Menu)"
@@ -366,7 +374,7 @@
           1
         ]
       ],
-      "cuplikan_lokal": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nmaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\ndasi crying in my room\npogihalkkabwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid\nneol mideun naega jeongmal stupid\nboyeojulge sumgyeowatdeon love, is it real?\nCupid is so dumb\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\njjarithan geol wonhae who will really love me truly\nnaege gidarimeun eopseo I can't",
+      "cuplikan_lokal": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\nDasi crying in my room\nPogihalkkabwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid\nNeol mideun naega jeongmal stupid\nBoyeojulge sumgyeowatdeon love, is it real?\nCupid is so dumb\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjarithan geol wonhae who will really love me truly\nNaege gidarimeun eopseo I can't",
       "cuplikan_manusia": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\nDashi crying in my room\nPogihalkka bwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid (Bap-bap)\nNeol mideun naega jeongmal stupid (Oh-oh-oh-oh)\nBoyeojulge sumkyeowatdeon love, is it real?\nCupid is so dumb (Ah-ah, ah-ah-ah)\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjalithan geol wonhae who'll really lov",
       "lagu": "FIFTY FIFTY - Cupid (Romanized)",
       "asli_judul": "Cupid"
@@ -523,7 +531,7 @@
   "agregat": {
     "jumlah_lagu": 6,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.845,
+    "recall_rata2": 0.842,
     "precision_rata2": 0.796,
     "kata_hilang_paling_sering": [
       [

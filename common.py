@@ -97,6 +97,11 @@ def kata(teks: str) -> list[str]:
 
 def diff_lokal_vs_manusia(asli: str, manusia: str) -> dict:
     lokal = E._romanize_local(asli)
+    # SAMAKAN DENGAN ALUR PRODUKSI: hasil juga lewat _bersih_akhir
+    # (buang header metadata/kredit, rapikan spasi, kapital awal baris) —
+    # supaya angka di sini = kualitas output NYATA, bukan romanisasi mentah.
+    lokal = E._bersih_akhir({"lyrics": lokal,
+                             "source": "romanisasi-lokal"}).get("lyrics", lokal)
     A, M = kata(manusia), kata(lokal)
     sa, sm = set(A), set(M)
     common = sa & sm
