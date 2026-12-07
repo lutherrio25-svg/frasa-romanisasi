@@ -18,8 +18,7 @@ di musik modern.
 | `vi.py` | Vietnam (Latin+diakritik) | anyascii membuang diakritik |
 | `tr.py` | Turki (dizi populer di ID; Latin+diakritik) | anyascii membuang diakritik |
 
-Catatan: Ibrani & Yunani **dihapus** — tidak populer di Indonesia.
-(Malay/Filipino/Portugis dll sudah alfabet Latin murni → tidak butuh romanisasi.)
+Catatan: Malay/Filipino/Portugis dll sudah alfabet Latin murni → tidak butuh romanisasi.
 
 ## Cara pakai
 
