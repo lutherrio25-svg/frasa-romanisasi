@@ -7,6 +7,9 @@ BAHASA = {
     "nama": "Tionghoa (Mandarin)",
     "aksara": "Hanzi (Sederhana & Tradisional)",
     "catatan": "pipeline penuh (jieba+pypinyin per-kata + apostrof)",
+    "pelajaran": [
+        "2026-12-07: bench recall0.479/prec0.714 (hanya1 lagu,6 lewati — pasangan Genius langka) — hilang: qin'ai×4; LLM poles AKTIF lolos guardrail (panjang identik) — berguna untuk spasi/apostrof pinyin",
+    ],
     "seeds": [
         "周杰倫 告白氣球",
         "周杰倫 晴天",

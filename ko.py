@@ -7,6 +7,9 @@ BAHASA = {
     "nama": "Korea",
     "aksara": "Hangul",
     "catatan": "TERPASANG: korean-romanizer (RR) — menang benchmark0.695 -> 0.730",
+    "pelajaran": [
+        "2026-12-07: bench recall0.842/prec0.796 (6 lagu) — hilang: oh×12, ah×10, seutail×9 (kata seru tak ada di padanan); LLM poles DITOLAK guardrail (469→204, LLM memangkas bagian berulang/kredit)",
+    ],
     "seeds": [
         "BTS Dynamite",
         "BLACKPINK How You Like That",

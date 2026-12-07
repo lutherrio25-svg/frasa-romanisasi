@@ -41,18 +41,18 @@
       "awal_baris_kapital": 1.0
     },
     {
-      "lagu": "REMEDY",
-      "baris": 28,
-      "kata_per_baris": 2.21,
+      "lagu": "Tóc Ngắn Ngắn",
+      "baris": 58,
+      "kata_per_baris": 9.34,
       "macron": 0,
       "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 2,
-      "awal_baris_kapital": 0.24
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0
     },
     {
-      "lagu": "GET + OUT + MY + WAY",
-      "baris": 33,
-      "kata_per_baris": 8.64,
+      "lagu": "Get Out (Intro)",
+      "baris": 25,
+      "kata_per_baris": 5.68,
       "macron": 0,
       "spasi_sebelum_tanda": 0,
       "apostrof_curly": 0,
@@ -296,72 +296,108 @@
       "asli_judul": "Đi Đu Đưa Đi"
     },
     {
-      "recall": 0.947,
-      "precision": 0.254,
-      "kata_manusia": 63,
+      "recall": 0.945,
+      "precision": 0.945,
+      "kata_manusia": 543,
       "top_hilang": [
         [
-          "can",
+          "ung",
+          5
+        ],
+        [
+          "am",
+          4
+        ],
+        [
+          "e",
+          4
+        ],
+        [
+          "au",
+          3
+        ],
+        [
+          "ep",
           2
+        ],
+        [
+          "i",
+          1
+        ],
+        [
+          "en",
+          1
+        ],
+        [
+          "ap",
+          1
+        ],
+        [
+          "uoc",
+          1
+        ],
+        [
+          "uong",
+          1
         ]
       ],
       "top_lebih": [
         [
-          "r",
-          15
-        ],
-        [
-          "m",
-          14
-        ],
-        [
-          "w",
-          13
-        ],
-        [
-          "s",
-          12
-        ],
-        [
-          "b",
-          10
-        ],
-        [
-          "n",
-          10
-        ],
-        [
-          "d",
-          9
-        ],
-        [
-          "tw",
-          6
-        ],
-        [
-          "y",
+          "dung",
           5
         ],
         [
-          "p",
-          5
+          "dem",
+          4
+        ],
+        [
+          "dau",
+          3
+        ],
+        [
+          "day",
+          3
+        ],
+        [
+          "dep",
+          2
+        ],
+        [
+          "di",
+          1
+        ],
+        [
+          "den",
+          1
+        ],
+        [
+          "dap",
+          1
+        ],
+        [
+          "duoc",
+          1
+        ],
+        [
+          "duong",
+          1
         ]
       ],
-      "cuplikan_lokal": "[Refrain: Nadine El Roubi]\nSometimes I can't get you off my mind\nSometimes I can't get you off my mind\nSometimes I can't get you off my mind\n[Verse 3: JANI]\nکیwں tیrے ẖwʾb bھی ʾb کwˈyی ʾwr dیکھtʾ ہے\nکwˈyی ʾwr bھی کیʾ tǧھے ẖṭ bھیǧtʾ ہے?\nʾیک mrǧھʾtʾ ہے, ʾیک mہکtʾ ہے\nʾیک twڑ dیtʾ ہے, ʾیک smیٹtʾ ہے\nہmیں کrڑھnʾ ہے tm sے یʾ ǧlnʾ ہے\nPr tیrے pہlw mیں ʾâکr bکھrnʾ ہے\nʾb ʾs گھr sے tw کm ہی nکlnʾ ہwtʾ\nǦیsے ġm کʾ کwˈyی mʾtm bھی کrnʾ ہے\nMیں tیrے گھr کے sʾmʾn sے lگʾtʾ šwrtیں\nکے bdlے گی کs کw tw pہlے mگr\nʾیsʾ ہ",
-      "cuplikan_manusia": "[Refrain: Nadine El Roubi]\nSometimes I can't get you off my mind\nSometimes I can't get you off my mind\nSometimes I can't get you off my mind\n[Verse 3: JANI]\nکیوں تیرے خواب بھی اب کويی اور دیکھتا ہے\nکويی اور بھی کیا تجھے خط بھیجتا ہے؟\nایک مرجھاتا ہے، ایک مہکتا ہے\nایک توڑ دیتا ہے، ایک سمیٹتا ہے\nہمیں کرڑھنا ہے تم سے یا جلنا ہے\nپر تیرے پہلو میں اکر بکھرنا ہے\nاب اس گھر سے تو کم ہی نکلنا ہوتا\nجیسے غم کا کويی ماتم بھی کرنا ہے\nمیں تیرے گھر کے سامان سے لگاتا شورتیں\nکے بدلے گی کس کو تو پہلے مگر\nایسا ہے تو",
-      "lagu": "REMEDY",
-      "asli_judul": "REMEDY"
+      "cuplikan_lokal": "Vay thi toc ngan, toc dai, toc ngan, toc dai co xa-a gi dau (Gi dau)\nVay thi toc ngan, toc dai, toc ngan, toc dai co khac-ac gi nhau? (Gi nhau)\nSao cu phai trong na na nhau? Follow trend, follow others standard (Others standard, standard)\nSao cu phai trong nhu somebody else, how 'bout your own heart? (Hmm)\nSao khong tu nhin nguoi truoc guong? Bao kho khan qua em can het (Yes)\nSao khong tu mot lan dan long, \"Dam dam me, dam ruc ro\", yes\n[Chorus: My Linh, Phap Kieu]\nToc ngan, mat bo cau sang ngoi\n",
+      "cuplikan_manusia": "Vay thi toc ngan, toc dai, toc ngan, toc dai co xa-a gi đau (Gi đau)\nVay thi toc ngan, toc dai, toc ngan, toc dai co khac-ac gi nhau? (Gi nhau)\nSao cu phai trong na na nhau? Follow trend, follow others standard (Others standard, standard)\nSao cu phai trong nhu somebody else, how 'bout your own heart? (Hmm)\nSao khong tu nhin nguoi truoc guong? Bao kho khan qua em can het (Yes)\nSao khong tu mot lan dan long, \"Dam đam me, dam ruc ro\", yes\n[Chorus: My Linh, Phap Kieu]\nToc ngan, mat bo cau sang ngoi\n",
+      "lagu": "Tóc Ngắn Ngắn",
+      "asli_judul": "Tóc Ngắn Ngắn"
     },
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 285,
+      "kata_manusia": 142,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[Verse]\nWide body Benz, boy, get out the way (Bang)\nWide body Benz, boy, get out the lane (Bang)\nBitches want fortune and all of the fame (Go)\nThese niggas is lame, they gon' steal that lane (Get out the way)\nI'ma die on the hill with all of my demons (Yeah)\nFifty racks in my bag, gonna spend it all day\nWe don't give a fuck about no season, huh\nCame out the car with the choppa, huh\nCame out the car, I'm a baller, huh (Woo)\nBallin', I'm ballin' like spartan, huh (Yeah)\nI'm ballin' forever, no fal",
-      "cuplikan_manusia": "[Verse]\nWide body Benz, boy, get out the way (Bang)\nWide body Benz, boy, get out the lane (Bang)\nBitches want fortune and all of the fame (Go)\nThese niggas is lame, they gon' steal that lane (Get out the way)\nI'ma die on the hill with all of my demons (Yeah)\nFifty racks in my bag, gonna spend it all day\nWe don't give a fuck about no season, huh\nCame out the car with the choppa, huh\nCame out the car, I'm a baller, huh (Woo)\nBallin', I'm ballin' like spartan, huh (Yeah)\nI'm ballin' forever, no fal",
-      "lagu": "GET + OUT + MY + WAY",
-      "asli_judul": "GET + OUT + MY + WAY"
+      "cuplikan_lokal": "I get a new name in street\nIn street, they call me Show Biz\nI am not like these thugs\nI sell my music online\nI get money online\nI do my business online\nYeah\nLet me do that shit\nYou will be proud of me\nI'm buil-ding an Empire for the family\nLook at me, I am very talented\nI transform all things I touch, I do alchemy\nYeah\nLet me do that shit\nLet me do that shit\nYo yo yo-o you got something man\nI love it, but you don't listen\nI told you to stop with recording music\nAnyway, that's not my problem for ",
+      "cuplikan_manusia": "I get a new name in street\nIn street, they call me Show Biz\nI am not like these thugs\nI sell my music online\nI get money online\nI do my business online\nYeah\nLet me do that shit\nYou will be proud of me\nI'm buil-ding an Empire for the family\nLook at me, I am very talented\nI transform all things I touch, I do alchemy\nYeah\nLet me do that shit\nLet me do that shit\nYo yo yo-o you got something man\nI love it, but you don't listen\nI told you to stop with recording music\nAnyway, that's not my problem for ",
+      "lagu": "Get Out (Intro)",
+      "asli_judul": "Get Out (Intro)"
     }
   ],
   "lewati": [
@@ -377,20 +413,28 @@
   "agregat": {
     "jumlah_lagu": 5,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.955,
-    "precision_rata2": 0.816,
+    "recall_rata2": 0.954,
+    "precision_rata2": 0.954,
     "kata_hilang_paling_sering": [
       [
         "i",
-        36
+        37
+      ],
+      [
+        "au",
+        13
+      ],
+      [
+        "ung",
+        11
       ],
       [
         "ot",
         10
       ],
       [
-        "au",
-        10
+        "e",
+        9
       ],
       [
         "ieu",
@@ -409,10 +453,6 @@
         6
       ],
       [
-        "ung",
-        6
-      ],
-      [
         "oi",
         6
       ],
@@ -421,24 +461,24 @@
         6
       ],
       [
-        "e",
-        5
-      ],
-      [
         "en",
-        3
+        4
       ],
       [
         "uong",
-        3
+        4
       ],
       [
-        "can",
-        2
+        "am",
+        4
       ],
       [
         "ap",
-        1
+        2
+      ],
+      [
+        "ep",
+        2
       ],
       [
         "oc",
@@ -450,6 +490,10 @@
       ],
       [
         "ay",
+        1
+      ],
+      [
+        "uoc",
         1
       ]
     ]

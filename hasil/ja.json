@@ -293,8 +293,8 @@
       "asli_judul": "アイドル (Idol)"
     },
     {
-      "recall": 0.858,
-      "precision": 0.826,
+      "recall": 0.866,
+      "precision": 0.833,
       "kata_manusia": 187,
       "top_hilang": [
         [
@@ -315,10 +315,6 @@
         ],
         [
           "osaretakunai",
-          1
-        ],
-        [
-          "ashita",
           1
         ],
         [
@@ -356,6 +352,10 @@
         [
           "donna",
           1
+        ],
+        [
+          "sunao",
+          1
         ]
       ],
       "top_lebih": [
@@ -388,19 +388,19 @@
           1
         ],
         [
-          "asu",
-          1
-        ],
-        [
           "kurandeku",
           1
         ],
         [
           "najimi",
           1
+        ],
+        [
+          "sugita",
+          1
         ]
       ],
-      "cuplikan_lokal": "[Verse 2]\nOsaretaku nai senaka wo\nOsarete wa asu ga kurandeku\nMae ni narae ni najimi sugita\nWatashi wa zutto\nDareka no ekisutora\n[Pre-Chorus]\nAahitori ga suki tte omottetakedo\nHitori mo kitto gikochinai\nButsukariatte wakariaeru hodo\nYadoru netsu mo miataranai\nKakaekomu koto bakari umaku natta kono kokoro wo\nNugutte kureta sotto\n[Chorus]\nBai bai wo shitai kinou made no sekai ga\nKiezu iezu hanarezu ni harenakute mo\nAme no furu hibi niji ga matteru\nNan te sa kimi to dakara omoeta\n[Post-Chorus]\nLet ",
+      "cuplikan_lokal": "[Verse 2]\nOsaretaku nai senaka wo\nOsarete wa ashita ga kurandeku\nMae ni narae ni najimi sugita\nWatashi wa zutto\nDareka no ekisutora\n[Pre-Chorus]\nAahitori ga suki tte omottetakedo\nHitori mo kitto gikochinai\nButsukariatte wakariaeru hodo\nYadoru netsu mo miataranai\nKakaekomu koto bakari umaku natta kono kokoro wo\nNugutte kureta sotto\n[Chorus]\nBai bai wo shitai kinou made no sekai ga\nKiezu iezu hanarezu ni harenakute mo\nAme no furu hibi niji ga matteru\nNan te sa kimi to dakara omoeta\n[Post-Chorus]\nL",
       "cuplikan_manusia": "[Verse 2]\nOsaretakunai senaka wo\nOsarete wa ashita ga kurande ku\nMae ni narae ni najimisugita\nWatashi wa zutto\nDareka no ekisutora\n[Pre-Chorus]\nAhh hitori ga suki tte omotteta kedo\nHitori mo kitto gikochinai\nButsukariatte wakariaeru hodo\nYadoru netsu mo miataranai\nKakaekomu koto bakari umaku natta kono kokoro wo\nNugutte kureta sotto\n[Chorus]\nBaibai wo shitai kinou made no sekai ga\nKiezu iezu hanarezu ni harenakute mo\nAme no furu hibi niji ga matteru\nNante sa kimi to dakara omoeta\n[Post-Chorus]\nL",
       "lagu": "THE BEAT GARDEN – エスコート (Escort) (Romanized)",
       "asli_judul": "エスコート (Escort)"
@@ -714,8 +714,8 @@
   "agregat": {
     "jumlah_lagu": 6,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.825,
-    "precision_rata2": 0.811,
+    "recall_rata2": 0.826,
+    "precision_rata2": 0.812,
     "kata_hilang_paling_sering": [
       [
         "kara",

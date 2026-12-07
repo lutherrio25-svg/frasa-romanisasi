@@ -18,6 +18,7 @@ BAHASA = {
     "aksara": "Hiragana/Katakana/Kanji",
     "catatan": "pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi",
     "pelajaran": [
+        "2026-12-07: bench recall0.826/prec0.812 (6 lagu,2 lewati) — hilang teratas kara×8, you×7, demo×4; LLM poles DITOLAK guardrail (kata259→180, LLM memangkas ~30%) — kamus lokal = acuan, poles LLM bukan syarat",
         "bacaan kamus vs lagu: 明日 Unidic=アス tapi lagu=Ashita -> "
         "_BACAAN_LIRIK di song-id/lirik.py (bacaan lagu menang)",
     ],

@@ -7,6 +7,9 @@ BAHASA = {
     "nama": "Arab",
     "aksara": "Abjad Arab",
     "catatan": "TERPASANG: aksharamukha ISO233 — menang kecil0.275 -> 0.285",
+    "pelajaran": [
+        "2026-12-07: bench recall0.275/prec0.280 (6 lagu) — TERTERENDAH: transliterasi ISO233 vs gaya lirik berbeda jauh (el×44, ana×21 sering hilang); LLM poles AKTIF lolos guardrail — poles membantu tapi tak menaikkan recall",
+    ],
     "seeds": [
         # --- seed LAMA (tidak punya entri romanisasi, tetap sebagai kontrol) ---
         "عمرو دياب معاك",
