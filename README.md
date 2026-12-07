@@ -1,24 +1,45 @@
-# FRASA — Belajar romanisasi per bahasa (1 bahasa = 1 file)
+# FRASA — Kamus utama romanisasi lokal + bench per bahasa
 
-Mengukur seberapa dekat **romanisasi lokal pipeline kita** (`Documents\song-id`)
-terhadap **romanisasi buatan manusia** (Genius Romanizations), per bahasa populer
-di musik modern.
+Repo ini punya **dua peran**:
 
-## Bahasa (persis10 aksara yang sudah terdeteksi pipeline `deteksi_bahasa`)
-
-| File | Bahasa | Status di pipeline |
-|---|---|---|
-| `ja.py` | Jepang | **penuh** (fugashi+POS+Hepburn) — baseline |
-| `zh.py` | Tionghoa | **penuh** (jieba+pinyin per-kata) — baseline |
-| `ko.py` | Korea (Hangul) | anyascii saja |
-| `ru.py` | Rusia (Cyrillic) | anyascii saja |
-| `ar.py` | Arab | anyascii saja |
-| `hi.py` | Hindi (Devanagari) | anyascii saja |
-| `th.py` | Thailand | anyascii saja |
-| `vi.py` | Vietnam (Latin+diakritik) | anyascii membuang diakritik |
-| `tr.py` | Turki (dizi populer di ID; Latin+diakritik) | anyascii membuang diakritik |
+1. **`romanisasi.py` — MESIN ROMANISASI LOKAL (kamus utama).**
+   Dipanggil `song-id/lirik.py` (path repo ini didahulukan di `sys.path`);
+   mirror mobile memakai salinan vendor `engine/romanisasi.py` untuk APK.
+   Isi: pipeline Jepang (fugashi+POS+Hepburn), Tionghoa (jieba+pypinyin
+   per-kata), backend per-aksara baku (ko RR / ru ISO9 / th RTGS per-kata /
+   ar ISO233) + `_romanize_local`. Tanpa jaringan — LLM hanya pembantu di
+   lapisan `poles_llm` milik song-id.
+2. **Laboratorium ukur** — mengukur seberapa dekat romanisasi lokal kita
+   terhadap **romanisasi buatan manusia** (Genius Romanizations), per bahasa.
 
 Catatan: Malay/Filipino/Portugis dll sudah alfabet Latin murni → tidak butuh romanisasi.
+
+## Bahasa (9 — persis aksara yang dideteksi pipeline)
+
+| File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench 2026-12-07) |
+|---|---|---|---|
+| `ja.py` | Jepang | fugashi+POS+Hepburn (patokan tertinggi) | **0.826 / 0.812** (6 lagu) |
+| `ko.py` | Korea (Hangul) | korean-romanizer RR (0.695→0.730) | **0.842 / 0.796** (6 lagu) |
+| `zh.py` | Tionghoa | jieba+pypinyin per-kata | **0.479 / 0.714** (1 lagu; pasangan langka) |
+| `ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.590** (2 lagu) |
+| `ar.py` | Arab | aksharamukha ISO233 (0.275→0.285) | **0.275 / 0.280** (6 lagu) — terendah |
+| `hi.py` | Hindi (Devanagari) | anyascii (**IAST DITOLAK** benchmark 0.266→0.207) | **0.266 / 0.332** (2 lagu) |
+| `th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0.551 / 0.559** (7 lagu) |
+| `vi.py` | Vietnam (Latin) | mode `latin` (pass-through tanpa diakritik) | **0.954 / 0.954** (5 lagu) |
+| `tr.py` | Turki (Latin) | mode `latin` | **0.717 / 0.833** (7 lagu) |
+
+Backend per-aksara hanya dipasang **setelah menang benchmark vs manusia**
+(`bench_tool.py`) — bukan karena standarnya terdengar bagus.
+
+## Pelajaran (`pelajaran` di tiap file bahasa)
+
+Setiap `xx.py` memuat field `pelajaran` berisi angka bench + hasil **LLM
+poles** per bahasa. Temuan besar2026-12-07: LLM keyless (pollinations)
+**cenderung memangkas isi** — dari9 uji,4 `aktif` (lolos guardrail, poles
+murni spasi/tanda baca) dan4 **`ditolak_guardrail`** (kata259→180 dst) —
+guardrail (kata ≤10%, baris sama) menolak dan kamus lokal tetap dipakai.
+Aturan bacaan lagu menang atas kamus juga tercatat di sini:
+`_BACAAN_LIRIK` (明日 → *Ashita*, bukan *Asu*).
 
 ## Cara pakai
 
@@ -29,22 +50,27 @@ python run_all.py ja zh        # sebagian
 python ja.py                   # satu bahasa saja
 ```
 
-Butuh `Documents\song-id` (dipakai via `common.py`) + library di
-`song-id` (fugashi, pypinyin, jieba, anyascii, pykakasi).
+Dari song-id (hub): `run.bat bench` (ukur ulang) dan `run.bat pelajari`
+(analisis gaya romanisasi manusia — jaringan).
+
+Butuh `Documents\song-id` (dipakai `common.py` untuk menarik lirik pasangan
+asli + romanisasi manusia) + library di song-id (fugashi, pypinyin, jieba,
+anyascii, pykakasi).
 
 ## Metrik
 
 - **recall** = kata romanisasi MANUSIA yang berhasil ditulis ulang oleh kita
 - **precision** = kata kita yang juga ada di teks manusia
 - Token dinormalkan (diakritik dibuang) — pinyin bertanda nada tetap terukur
-
-Hasil per bahasa: `hasil/<kode>.json` · gabungan: `hasil/ringkasan.json` +
-`hasil/ringkasan.md`.
+- Hasil per bahasa: `hasil/<kode>.json` · gabungan: `hasil/ringkasan.json`
+  + `hasil/ringkasan.md` (keluaran — **tertimpa tiap run**; pelajaran yang
+  bertahan hidup ditulis di field `pelajaran` pada file bahasa)
 
 ## Strategi
 
-1. `ja`/`zh` = patokan (aturan penuh) — recall tinggi diharapkan.
-2. Bahasa `anyascii` → kalau recall rendah, **itulah bukti** bahwa bahasa itu
-   butuh aturan khusus (mis. Hangul→RR, Arab→fonetik) — daftar kata hilang
-   jadi bahan desain aturannya.
-3. Setiap aturan baru diuji ulang lewat `run_all.py` + regresi song-id.
+1. `ja`/`ko` = patokan (aturan penuh / backend menang) — recall tinggi.
+2. Bahasa dengan recall rendah (`ar`, `hi`) = **bukti** backend perlu
+   diganti — daftar kata hilang (`top_hilang`) jadi bahan desain aturan.
+3. Setiap aturan/backend baru diuji ulang lewat `run_all.py` + regresi
+   song-id (`run.bat test`) — dan **tidak pernah inline balik** ke
+   `lirik.py`; sinkron ke mirror hanya lewat `run.bat sync`.
