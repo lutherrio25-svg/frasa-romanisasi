@@ -41,6 +41,32 @@ guardrail (kata ≤10%, baris sama) menolak dan kamus lokal tetap dipakai.
 Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 `_BACAAN_LIRIK` (明日 → *Ashita*, bukan *Asu*).
 
+## Sumber & tools
+
+**Sumber data — semua keyless (tanpa API key, tanpa layanan berbayar):**
+
+| Sumber | Dipakai untuk |
+|---|---|
+| **Genius** — `genius.com/api/search` (tanpa token) + halaman lagu publik | mengambil pasangan **lirik asli** + **romanisasi manusia** `(Romanized)` sebagai patokan ukur; filter terjemahan/cover/varian ikut berlaku |
+
+**Tools (skrip di repo ini):**
+
+| File | Peran |
+|---|---|
+| `romanisasi.py` | **kamus utama** — mesin romanisasi lokal (dipanggil `song-id/lirik.py`) |
+| `common.py` | harness ukur: cari entri Genius → ambil lirik → metrik recall/precision (lewat `_bersih_akhir` supaya paritas alur produksi) |
+| `bench_tool.py` | benchmark backend per-aksara baru vs pipeline sekarang (ko/ru/th/ar/hi) |
+| `run_all.py` | jalankan bench semua/sebagian bahasa → `hasil/` |
+| `ja.py … tr.py` | seed lagu + catatan + field `pelajaran` per bahasa |
+| `hasil/` | keluaran ukur (`ringkasan.json/md`, `<kode>.json`) — **tertimpa tiap run** |
+
+**Library Python (sewa dari venv song-id):** `fugashi`+Unidic, `pykakasi`,
+`pypinyin`, `jieba`, `anyascii`, `korean-romanizer`, `transliterate`,
+`pythainlp`, `aksharamukha`.
+
+**Terkait:** `Documents/song-id` (pipeline produksi + `run.bat bench`) ·
+mirror `songid-mobile/engine/romanisasi.py` (salinan vendor untuk APK).
+
 ## Cara pakai
 
 ```bash
