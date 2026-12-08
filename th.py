@@ -8,6 +8,9 @@ BAHASA = {
     "catatan": "TERPASANG: pythainlp RTGS PER KATA — menang besar0.119 -> 0.557",
     "pelajaran": [
         "2026-12-07: bench recall0.551/prec0.559 (7 lagu) — RTGS per-kata sudah naik dari0.119; hilang: ter×23, plao×20; LLM lewati (seed gabung gagal — wajib pisah artist/judul; perlu curiga variant lirik Inggris dari bini)",
+        "2026-12-07: salah-lagunya DIPERBAIKI di song-id — lirik Inggris 'Free Fall' (bini) dan judul 'ไม่ยัก' Keng Tachaya "
+        "kini DITOLAK gerbang skrip + relevansi + lantai ketat0.75 (query murni-Thai tanpa kata artis). Seed kontrol lama "
+        "memang tak terindeks di sumber mana pun (LRCLIB0 hasil) -> hasil jujur 'tidak ditemukan' lebih baik dari lagu salah.",
     ],
     "seeds": [
         # --- seed LAMA (tidak punya entri romanisasi, tetap sebagai kontrol) ---
