@@ -14,15 +14,6 @@
   ],
   "gaya_manusia": [
     {
-      "baris": 45,
-      "kata_per_baris": 6.24,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 0,
-      "awal_baris_kapital": 1.0,
-      "lagu": "Ikka & Neha Kakkar - Valeti Daaru (Romanized)"
-    },
-    {
       "baris": 24,
       "kata_per_baris": 6.67,
       "macron": 0,
@@ -44,120 +35,6 @@
       "ref": "lokal-otomatis",
       "lagu": "Excuses",
       "asli_judul": "Excuses"
-    },
-    {
-      "recall": 0.066,
-      "precision": 0.164,
-      "kata_manusia": 281,
-      "top_hilang": [
-        [
-          "da",
-          8
-        ],
-        [
-          "chan",
-          6
-        ],
-        [
-          "jatti",
-          5
-        ],
-        [
-          "husan",
-          5
-        ],
-        [
-          "that",
-          5
-        ],
-        [
-          "thing",
-          5
-        ],
-        [
-          "neha",
-          4
-        ],
-        [
-          "kakkar",
-          4
-        ],
-        [
-          "kaale",
-          4
-        ],
-        [
-          "rang",
-          4
-        ],
-        [
-          "kardi",
-          4
-        ],
-        [
-          "lake",
-          4
-        ],
-        [
-          "varge",
-          4
-        ],
-        [
-          "daaru",
-          4
-        ],
-        [
-          "la",
-          4
-        ]
-      ],
-      "top_lebih": [
-        [
-          "vi",
-          8
-        ],
-        [
-          "peeti",
-          6
-        ],
-        [
-          "nahi",
-          6
-        ],
-        [
-          "jeha",
-          4
-        ],
-        [
-          "ae",
-          4
-        ],
-        [
-          "haaye",
-          2
-        ],
-        [
-          "ik",
-          2
-        ],
-        [
-          "suroor",
-          2
-        ],
-        [
-          "vaaste",
-          2
-        ],
-        [
-          "ve",
-          2
-        ]
-      ],
-      "cuplikan_lokal": "Ke tainu pyaar karan nu dil\nMajboor jeha ae\nPeeti vi nahi, peeti vi nahi\nHaaye, peeti vi nahi\nFer vi ik suroor jeha ae\nAkhiyaan udaas enj deed vaaste\nLabhe koi chann jivein Eid vaaste\nVe tu samajh ishaara\nNahiyo mera vi guzaara\nMera Rabb eh gawaah sohneya\nKar mera aitbaar\nThoda kar intezaar\nVe main khadi vich jaa sohneya\nKe tera shehar mere ghar ton\nBada door jeha ae\nPeeti vi nahi, peeti vi nahi\nHaaye, peeti vi nahi\nPhir bhi ik suroor jeha ae\nShaama ho gayiya udeek teri karde\nHun aaja ni na jeon",
-      "cuplikan_manusia": "[Chorus: Neha Kakkar]\nMain suit paaya kaale rang da, kaale rang da\nBazaar 'ch chand koi chaadu\nPanjeban chan-chan kardi, chan kardi\nJab chaloon toh bande maaru\nNain naini lake varge, lake varge\nPaani mein kise utaarun\nFigure kartoos jatti da, barood jatti da\nHusan valeti daaru, daaru\n[Bridge: Ikka & Neha Kakkar]\nMove that thing, move that thing\nPoori raat, jaan-e-jaana meri, loop that thing\nNa khatron se khelo, hoga tera nuksaan\nZara bachke rahiye if I lose that thing\nManneya karo, manneya karo\n",
-      "ref": "manusia",
-      "lagu": "Ikka & Neha Kakkar - Valeti Daaru (Romanized)",
-      "asli_judul": "Suroor"
     },
     {
       "recall": 1.0,
@@ -306,87 +183,35 @@
     {
       "q": "Diljit Dosanjh Do You Know",
       "alasan": "teks asli tidak ketemu"
+    },
+    {
+      "q": "Neha Kakkar Karvaan",
+      "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 5,
-    "jumlah_ref_manusia": 2,
+    "jumlah_lagu": 4,
+    "jumlah_ref_manusia": 1,
     "jumlah_ref_lokal_otomatis": 3,
-    "jumlah_lewati": 2,
-    "recall_rata2": 0.706,
-    "precision_rata2": 0.733,
-    "recall_manusia_rata2": 0.266,
+    "jumlah_lewati": 3,
+    "recall_rata2": 0.866,
+    "precision_rata2": 0.875,
+    "recall_manusia_rata2": 0.465,
     "kata_hilang_paling_sering": [
       [
         "ishq",
         27
       ],
       [
-        "da",
-        8
-      ],
-      [
-        "rang",
-        7
-      ],
-      [
-        "chan",
-        6
-      ],
-      [
-        "jatti",
-        5
-      ],
-      [
-        "husan",
-        5
-      ],
-      [
-        "that",
-        5
-      ],
-      [
-        "thing",
-        5
-      ],
-      [
         "kesariya",
         5
       ],
       [
-        "neha",
-        4
-      ],
-      [
-        "kakkar",
-        4
-      ],
-      [
-        "kaale",
-        4
-      ],
-      [
-        "kardi",
-        4
-      ],
-      [
-        "lake",
-        4
-      ],
-      [
-        "varge",
-        4
-      ],
-      [
-        "daaru",
-        4
-      ],
-      [
-        "la",
-        4
-      ],
-      [
         "saari",
+        3
+      ],
+      [
+        "rang",
         3
       ],
       [
@@ -416,6 +241,22 @@
       [
         "fikr",
         2
+      ],
+      [
+        "mein",
+        2
+      ],
+      [
+        "manaun",
+        2
+      ],
+      [
+        "chanda",
+        1
+      ],
+      [
+        "deewana",
+        1
       ]
     ]
   }

@@ -8,6 +8,11 @@ BAHASA = {
     "aksara": "Abjad Arab",
     "catatan": "TERPASANG: aksharamukha ISO233 — menang kecil0.275 -> 0.285",
     "pelajaran": [
+        "2026-12-09: KANDIDAT anyascii-kasual (buang modifier+al->el) DITOLAK "
+        "benchmark:0.284 vs ISO2330.285 (tak menang). Sisa gap = GAYA: manusia "
+        "nulis dialek Latin polos (el/ana/wel/badna), ISO233 formal berdiakritik "
+        "(ʾl/ʾn/wʾ) — tak ada library gaya-dialek di ekosistem; kandidat berikut "
+        "butuh aturan dialek (bukan transliterasi baku).",
         "2026-12-07: bench recall0.275/prec0.280 (6 lagu) — TERTERENDAH: transliterasi ISO233 vs gaya lirik berbeda jauh (el×44, ana×21 sering hilang); LLM poles AKTIF lolos guardrail — poles membantu tapi tak menaikkan recall",
     ],
     "seeds": [

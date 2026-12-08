@@ -161,14 +161,14 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 212,
+      "kata_manusia": 665,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[Pripev: @tundra]\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\nVau, va-a-a\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\n[Kuplet 2: @saintchasergoon]\nJa tot zhe emo mal'chik, no ja stal ih ozadachivat' (Ja)\nJa junky esche s detstva, no ja znaju svoju znachimost' (Znaju)\nEsli dvizhenie - zhizn', to znachit chto",
-      "cuplikan_manusia": "[Pripev: @tundra]\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\nVau, va-a-a\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\n[Kuplet 2: @saintchasergoon]\nJa tot zhe emo mal'chik, no ja stal ih ozadachivat' (Ja)\nJa junky esche s detstva, no ja znaju svoju znachimost' (Znaju)\nEsli dvizhenie - zhizn', to znachit chto",
+      "cuplikan_lokal": "[Kuplet 3: Artem Morgunov]\nMuzyka uverennym pocherkom\nBity dorozhe bitkoina\nDeneg pochti kak u Rotshil'dov\nMy prosto imi ne pol'zuemsja\nSlava zastelil zaboristo\nNashi shpili ne v Solsberi\nZabrat'sja poprobuj-ka\nNash rep nachinaetsja tam\nGde konchaetsja logika\nKakoj nahuj «Kazus Kukotskogo»?\nPosmotri luchshe mul't pro Bubonika\nMihaelja Ende\nVse byvaet neploho i bez heppi-enda\nEzhe - eto «Den' D», a ne Rembo\nDMB, a ne DnD\nNash DNK - eto 200 rublej v karmane\nI shapochka morjaka na pljazhe v Anape\nR",
+      "cuplikan_manusia": "[Kuplet 3: Artem Morgunov]\nMuzyka uverennym pocherkom\nBity dorozhe bitkoina\nDeneg pochti kak u Rotshil'dov\nMy prosto imi ne pol'zuemsja\nSlava zastelil zaboristo\nNashi shpili ne v Solsberi\nZabrat'sja poprobuj-ka\nNash rep nachinaetsja tam\nGde konchaetsja logika\nKakoj nahuj «Kazus Kukotskogo»?\nPosmotri luchshe mul't pro Bubonika\nMihaelja Ende\nVse byvaet neploho i bez heppi-enda\nEzhe - eto «Den' D», a ne Rembo\nDMB, a ne DnD\nNash DNK - eto 200 rublej v karmane\nI shapochka morjaka na pljazhe v Anape\nR",
       "ref": "lokal-otomatis",
-      "lagu": "биохазард (biohazard)",
-      "asli_judul": "биохазард (biohazard)"
+      "lagu": "Аутро (Outro KotA VI)",
+      "asli_judul": "Аутро (Outro KotA VI)"
     },
     {
       "recall": 0.897,

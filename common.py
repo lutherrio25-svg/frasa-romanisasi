@@ -62,6 +62,7 @@ def cari_entri(q: str):
             kandidat_asli.append((sc, h))
     kandidat_asli.sort(key=lambda x: -x[0])
     asli = None
+    base = ""                            # terdefinisi walau rom None
     if rom is not None:
         base = re.sub(r"\s*\(Romanized\)\s*$", "", (rom.get("result") or {}).get("title", ""),
                       flags=re.I).strip().lower()
@@ -70,8 +71,22 @@ def cari_entri(q: str):
             if base and (base in t or t in base):
                 asli = h
                 break
-    if asli is None and kandidat_asli and kandidat_asli[0][0] >= 0.5:
-        asli = kandidat_asli[0][1]
+    # Fallback KETAT: original wajib nyambung ke judul romanisasi (>=1 kata
+    # judul berarti ada di kandidat) ATAU relevansi sangat tinggi (>=0.75).
+    # Bukti2026-12-09: fallback lama (>=0.5) menerima original yang TIDAK
+    # nyambung ("Valeti Daaru (Romanized)" -> lagu lain) sehingga diff ukur
+    # jadi vs lagu salah dan recall hi anjlok.
+    if asli is None and kandidat_asli:
+        sc, cand = kandidat_asli[0]
+        judul_k = (((cand.get("result") or {}).get("title")) or "").lower()
+        # buang diakritik dulu: "Chạy Ngay Đi" -> [chay, ngay] (kata nyata),
+        # tanpa ini pemisah [^a-z0-9] memotong kata jadi huruan acak
+        dasar = strip_diacritics(base or q).lower()   # tanpa judul roman -> query
+        judul_n = strip_diacritics(judul_k)
+        kata = [w for w in re.split(r"[^a-z0-9]+", dasar) if len(w) > 2]
+        cocok = any(w in judul_n for w in kata) if kata else False
+        if sc >= 0.75 or cocok:
+            asli = cand
     return rom, asli
 
 

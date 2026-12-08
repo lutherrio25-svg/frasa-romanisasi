@@ -177,18 +177,6 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 156,
-      "top_hilang": [],
-      "top_lebih": [],
-      "cuplikan_lokal": "[zhuge]\nYe ceng yiqi xiang\nYouge difang shuijiao chifan\nKe zenme qu ao riye diandao\nLian tou kuan ye cou budao\n[daoge]\nQiangban bei wo zalan\nDao xianzai hai meixiu\nYiwan re de zhou ni pa wo meigou\nDou liu yiban daizou\nGei ni xingrong\nMeihao jinhou ni changchang yanjing huihong\nYuanlai xinteng wo\nWo na shihou bu dong\n[fuge]\nJiaru wo nian shaoyou wei bu zibei\nDongde shenme shi zhengui\nNaxie meimeng\nMei gei ni wo yisheng youkui\nJiaru wo nian shaoyou wei zhi jintui\nCai buhui rang ni ti wo shouzui\nHu",
-      "cuplikan_manusia": "[zhuge]\nYe ceng yiqi xiang\nYouge difang shuijiao chifan\nKe zenme qu ao riye diandao\nLian tou kuan ye cou budao\n[daoge]\nQiangban bei wo zalan\nDao xianzai hai meixiu\nYiwan re de zhou ni pa wo meigou\nDou liu yiban daizou\nGei ni xingrong\nMeihao jinhou ni changchang yanjing huihong\nYuanlai xinteng wo\nWo na shihou bu dong\n[fuge]\nJiaru wo nian shaoyou wei bu zibei\nDongde shenme shi zhengui\nNaxie meimeng\nMei gei ni wo yisheng youkui\nJiaru wo nian shaoyou wei zhi jintui\nCai buhui rang ni ti wo shouzui\nHu",
-      "ref": "lokal-otomatis",
-      "lagu": "年少有为 (If I Were Young)",
-      "asli_judul": "年少有为 (If I Were Young)"
-    },
-    {
-      "recall": 1.0,
-      "precision": 1.0,
       "kata_manusia": 67,
       "top_hilang": [],
       "top_lebih": [],
@@ -197,28 +185,25 @@
       "ref": "lokal-otomatis",
       "lagu": "突然好想你 (Suddenly I Miss You)",
       "asli_judul": "突然好想你 (Suddenly I Miss You)"
-    },
-    {
-      "recall": 1.0,
-      "precision": 1.0,
-      "kata_manusia": 284,
-      "top_hilang": [],
-      "top_lebih": [],
-      "cuplikan_lokal": "[zhuge 2: Hebe, Ella]\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\n[daoge: Hebe, Ella, Selina]\nYouda yishang lianren weiman\nTianmi xinfan yuyue hunluan (tianmi xinfan)\nWomen yi hou huibian zenyang\nWo po bu ji dai xiang zhidao da'an (Yeah, hey)\n[",
-      "cuplikan_manusia": "[zhuge 2: Hebe, Ella]\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\n[daoge: Hebe, Ella, Selina]\nYouda yishang lianren weiman\nTianmi xinfan yuyue hunluan (tianmi xinfan)\nWomen yi hou huibian zenyang\nWo po bu ji dai xiang zhidao da'an (Yeah, hey)\n[",
-      "ref": "lokal-otomatis",
-      "lagu": "戀人未滿 (Not Yet Lovers)",
-      "asli_judul": "戀人未滿 (Not Yet Lovers)"
     }
   ],
-  "lewati": [],
+  "lewati": [
+    {
+      "q": "李榮浩 年少有為",
+      "alasan": "teks asli tidak ketemu"
+    },
+    {
+      "q": "S.H.E 我愛你",
+      "alasan": "teks asli tidak ketemu"
+    }
+  ],
   "agregat": {
-    "jumlah_lagu": 7,
+    "jumlah_lagu": 5,
     "jumlah_ref_manusia": 1,
-    "jumlah_ref_lokal_otomatis": 6,
-    "jumlah_lewati": 0,
-    "recall_rata2": 0.926,
-    "precision_rata2": 0.959,
+    "jumlah_ref_lokal_otomatis": 4,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.896,
+    "precision_rata2": 0.943,
     "recall_manusia_rata2": 0.479,
     "kata_hilang_paling_sering": [
       [

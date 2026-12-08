@@ -24,15 +24,6 @@
       "awal_baris_kapital": 1.0
     },
     {
-      "lagu": "Şımarık",
-      "baris": 54,
-      "kata_per_baris": 3.91,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 0,
-      "awal_baris_kapital": 1.0
-    },
-    {
       "lagu": "Düm Tek Tek",
       "baris": 29,
       "kata_per_baris": 5.38,
@@ -79,119 +70,6 @@
     }
   ],
   "diff": [
-    {
-      "recall": 0.594,
-      "precision": 0.731,
-      "kata_manusia": 211,
-      "top_hilang": [
-        [
-          "na",
-          12
-        ],
-        [
-          "f",
-          6
-        ],
-        [
-          "nd",
-          6
-        ],
-        [
-          "kk",
-          6
-        ],
-        [
-          "ran",
-          6
-        ],
-        [
-          "y",
-          6
-        ],
-        [
-          "lan",
-          6
-        ],
-        [
-          "c",
-          6
-        ],
-        [
-          "karan",
-          6
-        ],
-        [
-          "s",
-          5
-        ],
-        [
-          "ocag",
-          4
-        ],
-        [
-          "kucag",
-          4
-        ],
-        [
-          "cag",
-          4
-        ],
-        [
-          "z",
-          3
-        ],
-        [
-          "yor",
-          2
-        ]
-      ],
-      "top_lebih": [
-        [
-          "findikkiran",
-          6
-        ],
-        [
-          "yilani",
-          6
-        ],
-        [
-          "cikaran",
-          6
-        ],
-        [
-          "ocagina",
-          4
-        ],
-        [
-          "kucagina",
-          4
-        ],
-        [
-          "sicagina",
-          4
-        ],
-        [
-          "arsiz",
-          2
-        ],
-        [
-          "takmis",
-          1
-        ],
-        [
-          "adamini",
-          1
-        ],
-        [
-          "catlatiyor",
-          1
-        ]
-      ],
-      "cuplikan_lokal": "[Arka Nakarat]\nOcagina dustum, yavru\nKucagina dustum, yavru\nSicagina dustum, yavru\nEl aman\nOcagina dustum, yavru\nKucagina dustum, yavru\nSicagina dustum, yavru\nEl aman\n[Bolum]\nTakmis koluna elin adamini\nBeni orta yerimden catlatiyor\nAgzinda sakizi sisirip sisirip\nArsiz arsiz patlatiyor\n[On Nakarat]\nBiz boyle mi gorduk babamizdan?\nEle gune rezil olduk\nYeni adet gelmis eski koye, vah\nDostlar mahvolduk\n[Nakarat]\nSeni gidi findikkiran\nYilani deliginden cikaran\nKaderim, puskullu belam\nYakalarsam (Muck",
-      "cuplikan_manusia": "[Arka Nakarat]\nOcagına dustum, yavru\nKucagına dustum, yavru\nSıcagına dustum, yavru\nEl aman\nOcagına dustum, yavru\nKucagına dustum, yavru\nSıcagına dustum, yavru\nEl aman\n[Bolum]\nTakmıs koluna elin adamını\nBeni orta yerimden catlatıyor\nAgzında sakızı sisirip sisirip\nArsız arsız patlatıyor\n[On Nakarat]\nBiz boyle mi gorduk babamızdan?\nEle gune rezil olduk\nYeni adet gelmis eski koye, vah\nDostlar mahvolduk\n[Nakarat]\nSeni gidi fındıkkıran\nYılanı deliginden cıkaran\nKaderim, puskullu belam\nYakalarsam (Muck",
-      "lagu": "Şımarık",
-      "asli_judul": "Şımarık"
-    },
     {
       "recall": 0.594,
       "precision": 0.731,
@@ -563,94 +441,98 @@
   ],
   "lewati": [
     {
+      "q": "Tarkan Simarik",
+      "alasan": "teks asli tidak ketemu"
+    },
+    {
       "q": "Mor ve Ötesi Dünyanın Sonuna Doğmuşum",
       "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 7,
+    "jumlah_lagu": 6,
     "jumlah_ref_manusia": 0,
-    "jumlah_ref_lokal_otomatis": 7,
-    "jumlah_lewati": 1,
-    "recall_rata2": 0.717,
-    "precision_rata2": 0.833,
+    "jumlah_ref_lokal_otomatis": 6,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.738,
+    "precision_rata2": 0.85,
     "recall_manusia_rata2": null,
     "kata_hilang_paling_sering": [
       [
         "na",
-        24
-      ],
-      [
-        "y",
-        14
-      ],
-      [
-        "f",
         12
-      ],
-      [
-        "nd",
-        12
-      ],
-      [
-        "kk",
-        12
-      ],
-      [
-        "ran",
-        12
-      ],
-      [
-        "lan",
-        12
-      ],
-      [
-        "c",
-        12
-      ],
-      [
-        "karan",
-        12
-      ],
-      [
-        "s",
-        10
       ],
       [
         "m",
         10
       ],
       [
-        "ocag",
+        "y",
         8
-      ],
-      [
-        "kucag",
-        8
-      ],
-      [
-        "cag",
-        8
-      ],
-      [
-        "yor",
-        8
-      ],
-      [
-        "z",
-        7
       ],
       [
         "n",
         7
       ],
       [
+        "f",
+        6
+      ],
+      [
+        "nd",
+        6
+      ],
+      [
+        "kk",
+        6
+      ],
+      [
+        "ran",
+        6
+      ],
+      [
+        "lan",
+        6
+      ],
+      [
+        "c",
+        6
+      ],
+      [
+        "karan",
+        6
+      ],
+      [
+        "yor",
+        6
+      ],
+      [
         "vard",
         6
       ],
       [
+        "s",
+        5
+      ],
+      [
         "k",
         5
+      ],
+      [
+        "ocag",
+        4
+      ],
+      [
+        "kucag",
+        4
+      ],
+      [
+        "cag",
+        4
+      ],
+      [
+        "z",
+        4
       ],
       [
         "baskas",

@@ -1,6 +1,6 @@
 {
-  "waktu": "2026-12-08 19:31:56",
-  "durasi_detik": 154.9,
+  "waktu": "2026-12-09 04:55:12",
+  "durasi_detik": 164.5,
   "bahasa": [
     {
       "kode": "ja",
@@ -54,13 +54,13 @@
       "nama": "Tionghoa (Mandarin)",
       "aksara": "Hanzi (Sederhana & Tradisional)",
       "catatan": "pipeline penuh (jieba+pypinyin per-kata + apostrof)",
-      "lagu": 7,
+      "lagu": 5,
       "ref_manusia": 1,
-      "ref_lokal": 6,
-      "lewati": 0,
-      "recall": 0.926,
+      "ref_lokal": 4,
+      "lewati": 2,
+      "recall": 0.896,
       "recall_manusia": 0.479,
-      "precision": 0.959,
+      "precision": 0.943,
       "top_hilang": [
         [
           "qin'ai",
@@ -242,45 +242,45 @@
       "nama": "Hindi (Devanagari)",
       "aksara": "Devanagari",
       "catatan": "anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah)",
-      "lagu": 5,
-      "ref_manusia": 2,
+      "lagu": 4,
+      "ref_manusia": 1,
       "ref_lokal": 3,
-      "lewati": 2,
-      "recall": 0.706,
-      "recall_manusia": 0.266,
-      "precision": 0.733,
+      "lewati": 3,
+      "recall": 0.866,
+      "recall_manusia": 0.465,
+      "precision": 0.875,
       "top_hilang": [
         [
           "ishq",
           27
         ],
         [
-          "da",
-          8
+          "kesariya",
+          5
+        ],
+        [
+          "saari",
+          3
         ],
         [
           "rang",
-          7
+          3
         ],
         [
-          "chan",
-          6
+          "jaaun",
+          3
         ],
         [
-          "jatti",
-          5
+          "main",
+          3
         ],
         [
-          "husan",
-          5
+          "lagaun",
+          3
         ],
         [
-          "that",
-          5
-        ],
-        [
-          "thing",
-          5
+          "beete",
+          2
         ]
       ]
     },
@@ -383,45 +383,45 @@
       "nama": "Turki",
       "aksara": "Latin (berdiakritik: ş ğ ı ö ü ç)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
-      "lagu": 7,
+      "lagu": 6,
       "ref_manusia": 0,
-      "ref_lokal": 7,
-      "lewati": 1,
-      "recall": 0.717,
+      "ref_lokal": 6,
+      "lewati": 2,
+      "recall": 0.738,
       "recall_manusia": null,
-      "precision": 0.833,
+      "precision": 0.85,
       "top_hilang": [
         [
           "na",
-          24
+          12
+        ],
+        [
+          "m",
+          10
         ],
         [
           "y",
-          14
+          8
+        ],
+        [
+          "n",
+          7
         ],
         [
           "f",
-          12
+          6
         ],
         [
           "nd",
-          12
+          6
         ],
         [
           "kk",
-          12
+          6
         ],
         [
           "ran",
-          12
-        ],
-        [
-          "lan",
-          12
-        ],
-        [
-          "c",
-          12
+          6
         ]
       ]
     }
