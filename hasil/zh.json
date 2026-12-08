@@ -134,41 +134,92 @@
       ],
       "cuplikan_lokal": "[daoge]\nNi shuo ni youdian nan zhui\nXiang rang wo zhinan er tui\nLiwu bu xu tiao zuigui\nZhiyao xiangxie de luoye\nYingzao langman de yue hui\nBu haipa gaoza yiqie\nYongyou ni jiu yongyou quan shi jie\n[fuge]\nQin ai de aishang ni cong natian qi\nTianmi de hen qingyi\nQin ai de bie renxing ni de yanjing\nZai shuo wo yuanyi\nQin ai de aishang ni lian ai ri ji\nPiao xiangshui de huiyi\nYi zheng ping de mengjing quandou you ni\nJiaoban zai yiqi\n[weizou]\nQin ai de bie renxing ni de yanjing\nZai shuo wo yuanyi",
       "cuplikan_manusia": "[Verse 1]\nSāinà hépàn\nZuǒ'àn de kāfēi\nWǒ shǒu yībēi\nPǐncháng nǐ dì měi\nLiú xià chún yìn de zuǐ, ooh-ooh\nHuā diàn méiguī\nMíngzì xiě cuò shuí\nGàobái qìqiú\nFēngchuī dào duì jiē\nWéixiào zài tiānshàng fēi, huh, huh\n[Pre-Chorus]\nNǐ shuō nǐ yǒudiǎn nán zhuī\nXiǎng ràng wǒ zhī nán ér tuì\nLǐwù bù xū tiāo zuì guì\nZhǐyào xiāng xiè de luòyè\nYíngzào làngmàn de yuēhuì\nBù hàipà gǎo zá yīqiè\nYǒngyǒu nǐ jiù yǒngyǒu quán shìjiè\n[Chorus]\nQīn'ài de ài shàng nǐ\nCóng nèitiān qǐ\nTiánmì de hěn qīngyì\nQīn'ài de bié rènxì",
+      "ref": "manusia",
       "lagu": "周杰倫 (Jay Chou) - 告白氣球 (Love Confession) (Romanized)",
       "asli_judul": "告白氣球 (Love Confession)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 204,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[leqi jian zou]\n[daoge]\nWei ni qiao ke de na yitian hualuo de na yitian\nJiaoshi de na yijian wo zenme kan bujian?\nXiaoshi de xia yu tian wo hao xiang zai lin yibian\nMei xiangdao shiqu de yongqi wo hailiu zhu yeah\n(haoxiang zaiwen yibian) ni hui dengdai haishi likai?\n[fuge]\nGua feng zhe tian woshi guowo zhu ni shou\nDan pianpian yu jianjian dadao wo kan ni bujian\nHaiyao duojiu wo caineng zai ni shenbian?\nDengdao fangqing de natian yexu wohui bi jiao hao yidian\nCongqian cong qian youge ren ai ni he",
+      "cuplikan_manusia": "[leqi jian zou]\n[daoge]\nWei ni qiao ke de na yitian hualuo de na yitian\nJiaoshi de na yijian wo zenme kan bujian?\nXiaoshi de xia yu tian wo hao xiang zai lin yibian\nMei xiangdao shiqu de yongqi wo hailiu zhu yeah\n(haoxiang zaiwen yibian) ni hui dengdai haishi likai?\n[fuge]\nGua feng zhe tian woshi guowo zhu ni shou\nDan pianpian yu jianjian dadao wo kan ni bujian\nHaiyao duojiu wo caineng zai ni shenbian?\nDengdao fangqing de natian yexu wohui bi jiao hao yidian\nCongqian cong qian youge ren ai ni he",
+      "ref": "lokal-otomatis",
+      "lagu": "晴天 (Sunny Day)",
+      "asli_judul": "晴天 (Sunny Day)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 151,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo de reqing leng que\nNi chuxian zai woshi de mei yiye\n[daoge]\nNa bao man de daosui xingfu le zhege jijie\nEr ni de lianjia xiang tianli shutou de fanqie\nNi turan dui wo shuo qi li xiang de mingzi hen mei\nWo cike que zhi xiangqin wen ni juejiang de zui\n[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo",
+      "cuplikan_manusia": "[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo de reqing leng que\nNi chuxian zai woshi de mei yiye\n[daoge]\nNa bao man de daosui xingfu le zhege jijie\nEr ni de lianjia xiang tianli shutou de fanqie\nNi turan dui wo shuo qi li xiang de mingzi hen mei\nWo cike que zhi xiangqin wen ni juejiang de zui\n[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo",
+      "ref": "lokal-otomatis",
+      "lagu": "七里香 (Common Jasmine Orange)",
+      "asli_judul": "七里香 (Common Jasmine Orange)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 140,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[daoge]\nYuzhou bang bo er lengmo\nWomen de ai weixiao que shanshuo\nDianbo que ruci wangwo\n[fuge]\nYuanfen rang women xiangyu luanshi yiwai\nMingyun que yao women weinan zhong xiang'ai\nYe xu wei lai yaoyuan zai guangnian zhiwai\nWoyuan shouhou weizhi liwei ni dengdai\nWo mei xiangdao wei le ni woneng fengkuang dao\nShanbeng haixiao meiyou ni genben buxiang tao\nWo de danao wei le ni yijing fengkuang dao\nMaibo xintiao meiyou ni genben bu zhongyao\n[guodu]\nYexu hangdao yiwai shi xing bulai de meng\nLuanshi ",
+      "cuplikan_manusia": "[daoge]\nYuzhou bang bo er lengmo\nWomen de ai weixiao que shanshuo\nDianbo que ruci wangwo\n[fuge]\nYuanfen rang women xiangyu luanshi yiwai\nMingyun que yao women weinan zhong xiang'ai\nYe xu wei lai yaoyuan zai guangnian zhiwai\nWoyuan shouhou weizhi liwei ni dengdai\nWo mei xiangdao wei le ni woneng fengkuang dao\nShanbeng haixiao meiyou ni genben buxiang tao\nWo de danao wei le ni yijing fengkuang dao\nMaibo xintiao meiyou ni genben bu zhongyao\n[guodu]\nYexu hangdao yiwai shi xing bulai de meng\nLuanshi ",
+      "ref": "lokal-otomatis",
+      "lagu": "光年之外 (Light Years Away)",
+      "asli_judul": "光年之外 (Light Years Away)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 156,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[zhuge]\nYe ceng yiqi xiang\nYouge difang shuijiao chifan\nKe zenme qu ao riye diandao\nLian tou kuan ye cou budao\n[daoge]\nQiangban bei wo zalan\nDao xianzai hai meixiu\nYiwan re de zhou ni pa wo meigou\nDou liu yiban daizou\nGei ni xingrong\nMeihao jinhou ni changchang yanjing huihong\nYuanlai xinteng wo\nWo na shihou bu dong\n[fuge]\nJiaru wo nian shaoyou wei bu zibei\nDongde shenme shi zhengui\nNaxie meimeng\nMei gei ni wo yisheng youkui\nJiaru wo nian shaoyou wei zhi jintui\nCai buhui rang ni ti wo shouzui\nHu",
+      "cuplikan_manusia": "[zhuge]\nYe ceng yiqi xiang\nYouge difang shuijiao chifan\nKe zenme qu ao riye diandao\nLian tou kuan ye cou budao\n[daoge]\nQiangban bei wo zalan\nDao xianzai hai meixiu\nYiwan re de zhou ni pa wo meigou\nDou liu yiban daizou\nGei ni xingrong\nMeihao jinhou ni changchang yanjing huihong\nYuanlai xinteng wo\nWo na shihou bu dong\n[fuge]\nJiaru wo nian shaoyou wei bu zibei\nDongde shenme shi zhengui\nNaxie meimeng\nMei gei ni wo yisheng youkui\nJiaru wo nian shaoyou wei zhi jintui\nCai buhui rang ni ti wo shouzui\nHu",
+      "ref": "lokal-otomatis",
+      "lagu": "年少有为 (If I Were Young)",
+      "asli_judul": "年少有为 (If I Were Young)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 67,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[fuge]\nTuran hao xiang ni ni hui zai nali\nGuode kuaile huo weiqu\nTuran hao xiang ni turan fengli de huiyi\nTuran mohu de yanjing\n[weizou]\nZuipa kongqi turan anjing\nZui pa pengyou turan de guanxin\nZuipa huiyi turan fangun jiaotong bu pingxi\nZui pa turan tingdao ni de xiaoxi\nZui pa cisheng yijing juexin ziji guo mei you ni\nQue you turan tingdao ni de xiaoxi",
+      "cuplikan_manusia": "[fuge]\nTuran hao xiang ni ni hui zai nali\nGuode kuaile huo weiqu\nTuran hao xiang ni turan fengli de huiyi\nTuran mohu de yanjing\n[weizou]\nZuipa kongqi turan anjing\nZui pa pengyou turan de guanxin\nZuipa huiyi turan fangun jiaotong bu pingxi\nZui pa turan tingdao ni de xiaoxi\nZui pa cisheng yijing juexin ziji guo mei you ni\nQue you turan tingdao ni de xiaoxi",
+      "ref": "lokal-otomatis",
+      "lagu": "突然好想你 (Suddenly I Miss You)",
+      "asli_judul": "突然好想你 (Suddenly I Miss You)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 284,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[zhuge 2: Hebe, Ella]\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\n[daoge: Hebe, Ella, Selina]\nYouda yishang lianren weiman\nTianmi xinfan yuyue hunluan (tianmi xinfan)\nWomen yi hou huibian zenyang\nWo po bu ji dai xiang zhidao da'an (Yeah, hey)\n[",
+      "cuplikan_manusia": "[zhuge 2: Hebe, Ella]\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\nWei shenme ni jimo zhi xiangyao wo pei?\nWei shenme wo nanguo zhiken rang ni anwei?\nWomen xin li mian mingming dou yougan jue\nWei shenme bugan miandui\n[daoge: Hebe, Ella, Selina]\nYouda yishang lianren weiman\nTianmi xinfan yuyue hunluan (tianmi xinfan)\nWomen yi hou huibian zenyang\nWo po bu ji dai xiang zhidao da'an (Yeah, hey)\n[",
+      "ref": "lokal-otomatis",
+      "lagu": "戀人未滿 (Not Yet Lovers)",
+      "asli_judul": "戀人未滿 (Not Yet Lovers)"
     }
   ],
-  "lewati": [
-    {
-      "q": "周杰倫 晴天",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "周杰倫 七里香",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "鄧紫棋 光年之外",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "李榮浩 年少有為",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "五月天 突然好想你",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "S.H.E 我愛你",
-      "alasan": "tidak ada entri romanisasi manusia"
-    }
-  ],
+  "lewati": [],
   "agregat": {
-    "jumlah_lagu": 1,
-    "jumlah_lewati": 6,
-    "recall_rata2": 0.479,
-    "precision_rata2": 0.714,
+    "jumlah_lagu": 7,
+    "jumlah_ref_manusia": 1,
+    "jumlah_ref_lokal_otomatis": 6,
+    "jumlah_lewati": 0,
+    "recall_rata2": 0.926,
+    "precision_rata2": 0.959,
+    "recall_manusia_rata2": 0.479,
     "kata_hilang_paling_sering": [
       [
         "qin'ai",

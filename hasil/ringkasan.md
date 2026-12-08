@@ -1,18 +1,18 @@
 # Hasil Belajar Frasa — romanisasi lokal vs manusia
 
-Waktu: 2026-12-07 16:47:57 · durasi 182.3 dtk
+Waktu: 2026-12-08 19:31:56 · durasi 154.9 dtk
 
-| Kode | Bahasa | Aksara | Lagu | Recall | Precision | Catatan pipeline |
-|---|---|---|---|---|---|---|
-| vi | Vietnam | Latin (Quốc ngữ, berdiakritik) | 5 | 0.954 | 0.954 | alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik |
-| ru | Rusia | Cyrillic | 2 | 0.851 | 0.59 | TERPASANG: transliterate ISO9/GOST — menang benchmark0.764 -> 0.851 |
-| ko | Korea | Hangul | 6 | 0.842 | 0.796 | TERPASANG: korean-romanizer (RR) — menang benchmark0.695 -> 0.730 |
-| ja | Jepang | Hiragana/Katakana/Kanji | 6 | 0.826 | 0.812 | pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi |
-| tr | Turki | Latin (berdiakritik: ş ğ ı ö ü ç) | 7 | 0.717 | 0.833 | alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik |
-| th | Thailand | Thai | 7 | 0.551 | 0.559 | TERPASANG: pythainlp RTGS PER KATA — menang besar0.119 -> 0.557 |
-| zh | Tionghoa (Mandarin) | Hanzi (Sederhana & Tradisional) | 1 | 0.479 | 0.714 | pipeline penuh (jieba+pypinyin per-kata + apostrof) |
-| ar | Arab | Abjad Arab | 6 | 0.275 | 0.28 | TERPASANG: aksharamukha ISO233 — menang kecil0.275 -> 0.285 |
-| hi | Hindi (Devanagari) | Devanagari | 2 | 0.266 | 0.332 | anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah) |
+| Kode | Bahasa | Aksara | Lagu | Ref M/L | Recall (campur) | Recall MANUSIA | Precision | Catatan pipeline |
+|---|---|---|---|---|---|---|---|---|
+| vi | Vietnam | Latin (Quốc ngữ, berdiakritik) | 4 | 0/4 | 0.949 | - | 0.949 | alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik |
+| ru | Rusia | Cyrillic | 5 | 2/3 | 0.94 | 0.851 | 0.836 | TERPASANG: transliterate ISO9/GOST — menang benchmark0.764 -> 0.851 |
+| zh | Tionghoa (Mandarin) | Hanzi (Sederhana & Tradisional) | 7 | 1/6 | 0.926 | 0.479 | 0.959 | pipeline penuh (jieba+pypinyin per-kata + apostrof) |
+| ko | Korea | Hangul | 7 | 6/1 | 0.865 | 0.842 | 0.825 | TERPASANG: korean-romanizer (RR) — menang benchmark0.695 -> 0.730 |
+| ja | Jepang | Hiragana/Katakana/Kanji | 7 | 6/1 | 0.851 | 0.826 | 0.839 | pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi |
+| tr | Turki | Latin (berdiakritik: ş ğ ı ö ü ç) | 7 | 0/7 | 0.717 | - | 0.833 | alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik |
+| hi | Hindi (Devanagari) | Devanagari | 5 | 2/3 | 0.706 | 0.266 | 0.733 | anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah) |
+| th | Thailand | Thai | 7 | 7/0 | 0.551 | 0.551 | 0.559 | TERPASANG: pythainlp RTGS PER KATA — menang besar0.119 -> 0.557 |
+| ar | Arab | Abjad Arab | 7 | 6/1 | 0.378 | 0.275 | 0.383 | TERPASANG: aksharamukha ISO233 — menang kecil0.275 -> 0.285 |
 
 ## Kata paling sering hilang (kandidat aturan berikutnya)
 
@@ -23,5 +23,5 @@ Waktu: 2026-12-07 16:47:57 · durasi 182.3 dtk
 - **Arab**: `el`×44, `ana`×21, `wel`×20, `la`×15, `badna`×14, `bab'a`×9, `al`×9, `malik`×9
 - **Hindi (Devanagari)**: `ishq`×27, `da`×8, `rang`×7, `chan`×6, `jatti`×5, `husan`×5, `that`×5, `thing`×5
 - **Thailand**: `ter`×23, `plao`×20, `ko`×18, `bpai`×14, `laew`×11, `ngii`×11, `roo`×9, `choop`×9
-- **Vietnam**: `i`×37, `au`×13, `ung`×11, `ot`×10, `e`×9, `ieu`×7, `u`×7, `ua`×7
+- **Vietnam**: `i`×25, `au`×16, `ot`×11, `ung`×10, `ieu`×8, `am`×6, `on`×5, `en`×5
 - **Turki**: `na`×24, `y`×14, `f`×12, `nd`×12, `kk`×12, `ran`×12, `lan`×12, `c`×12

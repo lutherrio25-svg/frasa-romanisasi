@@ -14,15 +14,6 @@
   ],
   "gaya_manusia": [
     {
-      "baris": 39,
-      "kata_per_baris": 7.49,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 5,
-      "awal_baris_kapital": 1.0,
-      "lagu": "Diljit Dosanjh & Sunny Malton - God Bless (Romanized)"
-    },
-    {
       "baris": 45,
       "kata_per_baris": 6.24,
       "macron": 0,
@@ -42,6 +33,18 @@
     }
   ],
   "diff": [
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 217,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Chorus: Gurinder Gill & AP Dhillon]\nDil naal larre ni tuu laun waalie\nDil tera jadon tuttuga taa pata lagunga\nDil naal larre ni tuu laun waalie\nDil tera jadon tutunga taan pata lagunga\nDil naal larre ni tu laun waalie\nDil tera jadon tutunga taan-\n[Verse 3: AP Dhillon]\nRaas na aaea tainu ni jo dil da mahal banaea si\nTodd ke moti phullan de uss mehal 'ch boota laaea si\nNi jivein sannu chadd gai aan ni tu alhade\nJado tainu koi chaduga taan\nOhhh jivein sannu chadd gayi aan ni tu allhade\nJado tainu ",
+      "cuplikan_manusia": "[Chorus: Gurinder Gill & AP Dhillon]\nDil naal larre ni tuu laun waalie\nDil tera jadon tuttuga taa pata lagunga\nDil naal larre ni tuu laun waalie\nDil tera jadon tutunga taan pata lagunga\nDil naal larre ni tu laun waalie\nDil tera jadon tutunga taan-\n[Verse 3: AP Dhillon]\nRaas na aaea tainu ni jo dil da mahal banaea si\nTodd ke moti phullan de uss mehal 'ch boota laaea si\nNi jivein sannu chadd gai aan ni tu alhade\nJado tainu koi chaduga taan\nOhhh jivein sannu chadd gayi aan ni tu allhade\nJado tainu ",
+      "ref": "lokal-otomatis",
+      "lagu": "Excuses",
+      "asli_judul": "Excuses"
+    },
     {
       "recall": 0.066,
       "precision": 0.164,
@@ -152,8 +155,33 @@
       ],
       "cuplikan_lokal": "Ke tainu pyaar karan nu dil\nMajboor jeha ae\nPeeti vi nahi, peeti vi nahi\nHaaye, peeti vi nahi\nFer vi ik suroor jeha ae\nAkhiyaan udaas enj deed vaaste\nLabhe koi chann jivein Eid vaaste\nVe tu samajh ishaara\nNahiyo mera vi guzaara\nMera Rabb eh gawaah sohneya\nKar mera aitbaar\nThoda kar intezaar\nVe main khadi vich jaa sohneya\nKe tera shehar mere ghar ton\nBada door jeha ae\nPeeti vi nahi, peeti vi nahi\nHaaye, peeti vi nahi\nPhir bhi ik suroor jeha ae\nShaama ho gayiya udeek teri karde\nHun aaja ni na jeon",
       "cuplikan_manusia": "[Chorus: Neha Kakkar]\nMain suit paaya kaale rang da, kaale rang da\nBazaar 'ch chand koi chaadu\nPanjeban chan-chan kardi, chan kardi\nJab chaloon toh bande maaru\nNain naini lake varge, lake varge\nPaani mein kise utaarun\nFigure kartoos jatti da, barood jatti da\nHusan valeti daaru, daaru\n[Bridge: Ikka & Neha Kakkar]\nMove that thing, move that thing\nPoori raat, jaan-e-jaana meri, loop that thing\nNa khatron se khelo, hoga tera nuksaan\nZara bachke rahiye if I lose that thing\nManneya karo, manneya karo\n",
+      "ref": "manusia",
       "lagu": "Ikka & Neha Kakkar - Valeti Daaru (Romanized)",
       "asli_judul": "Suroor"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 227,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "J'kh'm aisa tune lgaya\n(divani, divani, divani, divani ho gi)\nMrhm aisa tune lgaya\n(ruhani, ruhani, ruhani, ruhani ho gi)\nPhcan mere isk' ki ab to\nPhcan mere isk' ki ab to\nRvani, rvani, rvani (rvani ho gi)\nHo, mshur mere isk' ki khani ho gi\n(khte haim ye divani mstani ho gi)\nHam, divani ham divani, divani ho gi\nMshur mere isk' ki khani ho gi\nJo jg ne na mani to maimne bhi thani\nKham thi maim dekho kham cli ai\nKhte haim ye divani mstani ho gi\nDivani ham divani, divani ho gi\nSb nur-nur sa bikhra h",
+      "cuplikan_manusia": "J'kh'm aisa tune lgaya\n(divani, divani, divani, divani ho gi)\nMrhm aisa tune lgaya\n(ruhani, ruhani, ruhani, ruhani ho gi)\nPhcan mere isk' ki ab to\nPhcan mere isk' ki ab to\nRvani, rvani, rvani (rvani ho gi)\nHo, mshur mere isk' ki khani ho gi\n(khte haim ye divani mstani ho gi)\nHam, divani ham divani, divani ho gi\nMshur mere isk' ki khani ho gi\nJo jg ne na mani to maimne bhi thani\nKham thi maim dekho kham cli ai\nKhte haim ye divani mstani ho gi\nDivani ham divani, divani ho gi\nSb nur-nur sa bikhra h",
+      "ref": "lokal-otomatis",
+      "lagu": "Deewani Mastani",
+      "asli_judul": "Deewani Mastani"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 266,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Chorus: Sidhu Moose Wala]\nHo sir utton langan fly karke\nUnchiyan ne gallan tere yaar diyan\nUnchiyan ne gallan tere yaar diyan\nUnchiyan ne gallan tere yaar diyan\n[Verse 3: Sidhu Moose Wala]\nHo naam kare shine jivein dhup balliye\nMuhan utte rakhde aan chup balliye\nSuccess rehndi shehar vich shor kardi\nSadaa top te bandook'an da group balliye\nHo naam kare shine jivein dhup balliye\nMuhan utte rakhde aan chup balliye\nSuccess rehndi shehar vich shor kardi\nSadaa top te bandook'an da group balliye\nJihn",
+      "cuplikan_manusia": "[Chorus: Sidhu Moose Wala]\nHo sir utton langan fly karke\nUnchiyan ne gallan tere yaar diyan\nUnchiyan ne gallan tere yaar diyan\nUnchiyan ne gallan tere yaar diyan\n[Verse 3: Sidhu Moose Wala]\nHo naam kare shine jivein dhup balliye\nMuhan utte rakhde aan chup balliye\nSuccess rehndi shehar vich shor kardi\nSadaa top te bandook'an da group balliye\nHo naam kare shine jivein dhup balliye\nMuhan utte rakhde aan chup balliye\nSuccess rehndi shehar vich shor kardi\nSadaa top te bandook'an da group balliye\nJihn",
+      "ref": "lokal-otomatis",
+      "lagu": "So High",
+      "asli_judul": "So High"
     },
     {
       "recall": 0.465,
@@ -265,6 +293,7 @@
       ],
       "cuplikan_lokal": "[Pre-Chorus]\nCmda bhi divana hai tera\nJlti hai tujhse sari ckoriyam\nKajl ki sihai se likhi\nHai tune jane kitno ki love storiyam (Love storiyam)\n[Chorus]\nKesriya tera isk' hai, piya\nRmg jaum jo maim hath lgaum\nDin bite sara teri ph'ikr mem\nRain sari teri khair mnaum\nKesriya tera isk' hai, piya\nRmg jaum jo maim hath lgaum\nDin bite sara teri ph'ikr mem\nRain sari teri khair mnaum\n[Outro]\nKesriya tera isk' hai, piya, isk' hai, piya\nKesriya tera isk' hai, piya, isk' hai, piya\nPiya, isk' hai, piya, isk",
       "cuplikan_manusia": "[Pre-Chorus]\nChanda bhi deewana hai tera\nJalti hai tujhse saari chhakoriyan\nKajal ki siyahi se likhi\nHai tune jaane kitno ki love storiyan\n[Chorus]\nKesariya tera ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara tеri fikr mein\nRain saari teri khair manaun\nKesariya tеra ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara teri fikr mein\nRain saari teri khair manaun\n[Outro]\nKesariya tera ishq hai, piya, ishq hai, piya\nKesariya tera ishq hai, piya, ishq hai, piya\nPiya, ishq hai",
+      "ref": "manusia",
       "lagu": "Pritam, Arijit Singh & Amitabh Bhattacharya - Kesariya (Romanized)",
       "asli_judul": "Kesariya"
     }
@@ -272,30 +301,21 @@
   "lewati": [
     {
       "q": "Arijit Singh तुम ही हो",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "AP Dhillon Excuses",
-      "alasan": "tidak ada entri romanisasi manusia"
+      "alasan": "teks asli tidak ketemu"
     },
     {
       "q": "Diljit Dosanjh Do You Know",
       "alasan": "teks asli tidak ketemu"
-    },
-    {
-      "q": "Shreya Ghoshal Deewani Mastani",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "Sidhu Moose Wala So High",
-      "alasan": "tidak ada entri romanisasi manusia"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 2,
-    "jumlah_lewati": 5,
-    "recall_rata2": 0.266,
-    "precision_rata2": 0.332,
+    "jumlah_lagu": 5,
+    "jumlah_ref_manusia": 2,
+    "jumlah_ref_lokal_otomatis": 3,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.706,
+    "precision_rata2": 0.733,
+    "recall_manusia_rata2": 0.266,
     "kata_hilang_paling_sering": [
       [
         "ishq",

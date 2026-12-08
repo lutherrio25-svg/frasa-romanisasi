@@ -169,34 +169,57 @@ def jalankan(bahasa: dict) -> dict:
             print(f"  [{kode}] {judul[:58]:58} recall={d['recall']:.3f} "
                   f"prec={d['precision']:.3f} (mode latin)")
             continue
-        t_rom = lirik_dari(rom)
-        if not t_rom:
-            laporan["lewati"].append({"q": q, "alasan": "tidak ada entri romanisasi manusia"})
-            continue
-        gaya = statistik_gaya(t_rom)
-        gaya["lagu"] = ((rom.get("result") or {}).get("title") or "")[:70]
-        laporan["gaya_manusia"].append(gaya)
         t_asli = lirik_dari(asli)
         if not t_asli:
             laporan["lewati"].append({"q": q, "alasan": "teks asli tidak ketemu"})
             continue
+        t_rom = lirik_dari(rom)
+        ref = "manusia"
+        if not t_rom:
+            # TIDAK ADA entri romanisasi manusia -> GENERATE OTOMATIS dari lirik
+            # aksara asli memakai romanisasi lokal PRODUKSI (instruksi operator
+            # 2026-12-07). Ref buatan dipakai untuk parity/coverage/poles —
+            # BUKAN ukuran akurasi (vs diri sendiri selalu ~1.0), jadi selalu
+            # dilabeli dan dihitung terpisah dari ref manusia.
+            t_rom = E._bersih_akhir({"lyrics": E._romanize_local(t_asli),
+                                     "source": "romanisasi-lokal"}).get("lyrics") or ""
+            ref = "lokal-otomatis"
+        if not t_rom:
+            laporan["lewati"].append({"q": q, "alasan": "gagal generate romanisasi lokal"})
+            continue
+        if ref == "manusia":
+            gaya = statistik_gaya(t_rom)
+            gaya["lagu"] = (((rom or {}).get("result") or {}).get("title") or "")[:70]
+            laporan["gaya_manusia"].append(gaya)
+            judul_g = gaya["lagu"]
+        else:
+            judul_g = (((asli or {}).get("result") or {}).get("title") or "")[:70]
         d = diff_lokal_vs_manusia(t_asli, t_rom)
-        d["lagu"] = gaya["lagu"]
-        d["asli_judul"] = ((asli.get("result") or {}).get("title") or "")[:70]
+        d["ref"] = ref
+        d["lagu"] = judul_g
+        d["asli_judul"] = (((asli or {}).get("result") or {}).get("title") or "")[:70]
         laporan["diff"].append(d)
         print(f"  [{kode}] {d['lagu'][:58]:58} recall={d['recall']:.3f} "
-              f"prec={d['precision']:.3f}")
+              f"prec={d['precision']:.3f}"
+              + ("  [ref lokal-otomatis]" if ref != "manusia" else ""))
 
     if laporan["diff"]:
         n = len(laporan["diff"])
         agg = Counter()
         for d in laporan["diff"]:
             agg.update(dict(d["top_hilang"]))
+        n_man = sum(1 for d in laporan["diff"] if d.get("ref") == "manusia")
+        rec_man = [d["recall"] for d in laporan["diff"]
+                   if d.get("ref") == "manusia"]
         laporan["agregat"] = {
             "jumlah_lagu": n,
+            "jumlah_ref_manusia": n_man,
+            "jumlah_ref_lokal_otomatis": n - n_man,
             "jumlah_lewati": len(laporan["lewati"]),
             "recall_rata2": round(sum(d["recall"] for d in laporan["diff"]) / n, 3),
             "precision_rata2": round(sum(d["precision"] for d in laporan["diff"]) / n, 3),
+            "recall_manusia_rata2": (round(sum(rec_man) / len(rec_man), 3)
+                                     if rec_man else None),
             "kata_hilang_paling_sering": agg.most_common(25),
         }
     else:

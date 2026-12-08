@@ -33,6 +33,18 @@
   ],
   "diff": [
     {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 84,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Pripev]\nMoj stil' pahnet kak afganskij, kak na everest\nTvoj stajlak - bedlanskij\nUlitsa tridtsat' shest', tridtsat' shest'\nNalegke v litso, prodavtsami gandzhi\nNa stole serdtsa, serdtsa vseh telok nashih patsanov\nPahnet kak afganskij, kak na everest\nTvoj stajlak - bedlanskij\nUlitsa tridtsat' shest', tridtsat' shest'\nNalegke v litso, prodavtsami gandzhi\nNa stole serdtsa, serdtsa vseh telok nashih patsanov\n[Autro]\nNikomu ne uderzhat'\nNikomu ne uderzhat'\nNas tut nikomu ne uderzhat'\nNikomu ne uderz",
+      "cuplikan_manusia": "[Pripev]\nMoj stil' pahnet kak afganskij, kak na everest\nTvoj stajlak - bedlanskij\nUlitsa tridtsat' shest', tridtsat' shest'\nNalegke v litso, prodavtsami gandzhi\nNa stole serdtsa, serdtsa vseh telok nashih patsanov\nPahnet kak afganskij, kak na everest\nTvoj stajlak - bedlanskij\nUlitsa tridtsat' shest', tridtsat' shest'\nNalegke v litso, prodavtsami gandzhi\nNa stole serdtsa, serdtsa vseh telok nashih patsanov\n[Autro]\nNikomu ne uderzhat'\nNikomu ne uderzhat'\nNas tut nikomu ne uderzhat'\nNikomu ne uderz",
+      "ref": "lokal-otomatis",
+      "lagu": "Улица 36 (Jan 2017)",
+      "asli_judul": "Улица 36 (Jan 2017)"
+    },
+    {
       "recall": 0.805,
       "precision": 0.814,
       "kata_manusia": 156,
@@ -142,8 +154,21 @@
       ],
       "cuplikan_lokal": "[Kuplet 2]\nEta lajf v kajf, kogda ne hochetsja nazad\nI tol'ko etot mig lish' by povtorjat' podrjad\nZabit' na palevo, esli tak ponravilos'\nChem-to bol'shim stat', ved' nasha zhizn' - eto fristajl\nNa trubke zanjato - vozmozhno vy uzhe nikto\nNo zheltyj svetofor - poslednij shans na tapku v pol\nEta karusel' dlja takih, kak my detej\nEsli vse vokrug ne te - poischi v sebe\n[Pripev]\nEvery time you're here I can love\nDon't you know I've been waiting so long\nLike the first time, give me this madness\nJust ",
       "cuplikan_manusia": "[Verse 2]\nEta laif v kaif, kogda ne khochetsya nazad\nI tol'ko etot mig lish by povtoryat' podryad\nZabit' na palevo, esli tak ponravilos'\nChem-to bol'shim stat', ved' nasha zhizn' — eto fristail\nNa trubke zanyato — vozmozhno vy uzhe nikto\nNo zholtyj svetofor — posledniy shans na tapku v pol\nEta karusel' dlya takikh, kak my detey\nYesli vse vokrug ne te — poishchi v sebe\n[Chorus]\nEvery time you're here I can love\nDon't you know I've been waiting so long\nLike the first time, give me this madness\nJus",
+      "ref": "manusia",
       "lagu": "Zivert - Life (Romanized)",
       "asli_judul": "Life"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 212,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Pripev: @tundra]\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\nVau, va-a-a\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\n[Kuplet 2: @saintchasergoon]\nJa tot zhe emo mal'chik, no ja stal ih ozadachivat' (Ja)\nJa junky esche s detstva, no ja znaju svoju znachimost' (Znaju)\nEsli dvizhenie - zhizn', to znachit chto",
+      "cuplikan_manusia": "[Pripev: @tundra]\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\nVau, va-a-a\nOni ne gotovy, no ja dal im eto der'mo\nPills biohazard, my edem k nej srazu (Prjam srazu)\nMoj luchshij drug nazgul, ja ne budu s nim laskov\n[Kuplet 2: @saintchasergoon]\nJa tot zhe emo mal'chik, no ja stal ih ozadachivat' (Ja)\nJa junky esche s detstva, no ja znaju svoju znachimost' (Znaju)\nEsli dvizhenie - zhizn', to znachit chto",
+      "ref": "lokal-otomatis",
+      "lagu": "биохазард (biohazard)",
+      "asli_judul": "биохазард (biohazard)"
     },
     {
       "recall": 0.897,
@@ -207,33 +232,37 @@
       ],
       "cuplikan_lokal": "[Kuplet 2: Basta]\nNas ne steret', my zhivem nazlo\nPust' ne vezet, no my svoe voz'mem\nEto nebo - vmesto stseny, zdes' vse vverh nogami\nI eti zvezdy v temnote - toboj zazhzhennyj fonarik, ej\nTysjacha menja do menja i posle menja budet\nTysjacha menja i v tysjachah ne menja - tyscha menja\nI my snova vdrebezgi i nas ne pochinit'\nPlevat', ved' nashi deti budut luchshe, chem my\nLuchshe, chem my\nLuchshe, chem my\n[Pripev: vse]\nKogda menja ne stanet, ja budu pet' golosami\nMoih detej i golosami ih detej\nNa",
       "cuplikan_manusia": "[Chorus: Vse]\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\n[Bridge: Diana Arbenina]\nKogda menja ne stanet, ja budu petʹ golosami\nMoih detej i golosami ih detej\nNas prosto menjajut mestami\nTakov zakon Sansary — krugovorot ljudej\nOj, mama\n[C",
+      "ref": "manusia",
       "lagu": "Баста (Basta) - Сансара (Samsara) ft. Диана Арбенина (Diana Arbenina),",
       "asli_judul": "Сансара (Samsara)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 1,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Autro]\n[?]",
+      "cuplikan_manusia": "[Autro]\n[?]",
+      "ref": "lokal-otomatis",
+      "lagu": "последняя весна демо телефон вер 0.1 (LSDPVer.0.1)",
+      "asli_judul": "последняя весна демо телефон вер 0.1 (LSDPVer.0.1)"
     }
   ],
   "lewati": [
     {
-      "q": "Скриптонит Улица36",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "Мот Я не буду",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "Время и Стекло Наше Лето",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
       "q": "Egor Kreed Зачем",
-      "alasan": "tidak ada entri romanisasi manusia"
+      "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 2,
-    "jumlah_lewati": 4,
-    "recall_rata2": 0.851,
-    "precision_rata2": 0.59,
+    "jumlah_lagu": 5,
+    "jumlah_ref_manusia": 2,
+    "jumlah_ref_lokal_otomatis": 3,
+    "jumlah_lewati": 1,
+    "recall_rata2": 0.94,
+    "precision_rata2": 0.836,
+    "recall_manusia_rata2": 0.851,
     "kata_hilang_paling_sering": [
       [
         "pet",

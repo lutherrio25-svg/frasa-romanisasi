@@ -73,6 +73,18 @@
   ],
   "diff": [
     {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 163,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Pre-Chorus: Maher Zain]\nBut don't despair and never lose hope\n'Cause Allah is always by your side\n[Chorus: Maher Zain, Fadly]\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nYou'll find a way\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nAda jalan\n[Bridge: Maher Zain, Fadly]\nTurn to Allah\nHe's never far away\nPut your trust in Him, raise your hands and pray\nOoh, yʾ ʾllh\nTuntun langkahku di jalanMu\nHanya Engkaulah pelitaku\nTuntun aku di jalanMu\nSelamanya\n[Chorus: Maher Zain]\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾll",
+      "cuplikan_manusia": "[Pre-Chorus: Maher Zain]\nBut don't despair and never lose hope\n'Cause Allah is always by your side\n[Chorus: Maher Zain, Fadly]\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nYou'll find a way\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nAda jalan\n[Bridge: Maher Zain, Fadly]\nTurn to Allah\nHe's never far away\nPut your trust in Him, raise your hands and pray\nOoh, yʾ ʾllh\nTuntun langkahku di jalanMu\nHanya Engkaulah pelitaku\nTuntun aku di jalanMu\nSelamanya\n[Chorus: Maher Zain]\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾll",
+      "ref": "lokal-otomatis",
+      "lagu": "Insha Allah (feat. Fadly ”Padi”)",
+      "asli_judul": "Insha Allah (feat. Fadly ”Padi”)"
+    },
+    {
       "recall": 0.01,
       "precision": 0.01,
       "kata_manusia": 318,
@@ -182,6 +194,7 @@
       ],
       "cuplikan_lokal": "[ʾlmqṭʿ ʾlṯʾny]\nBḥyry mnwfy ˈʾw dmyʾṭy\nDwl ˈʾqrbly mn ˌʾẖwʾty\nḤlʾyb ˈʾhl wqrʾyb\nTnʾdylhm rwḥ\nWˈʾktr ḥʾǧẗ fyhʾ myzẗ\nNšwf ḥbʾybnʾ fy ʾlǧyzẗ\nYʾ mrḥb, ˈʾlf ẖṭwẗ ʿzyzẗ\nBnʾs mṭrwḥ\n[ʾllʾzmẗ]\nQwm nʾdy ʿ ʾlṣʿydy wˌʾbn ˈʾẖwk ʾlbwr sʿydy\nWʾlšbʾb ʾlˌʾskndrʾny, ʾllmẗ dy lmẗ rǧʾl\nWˈʾnʾ hʾǧy mʿ ʾlswhʾǧy wʾlqnʾwy wʾlsynʾwy\nWʾlmḥlʾwy ʾlly myẗ myẗ wʾlnwbẗ ʾlǧumʾl\nMʾ twṣyš ʾlswʾysẗ, ʾldnyʾ hʾyṣẗ kdh kdh\nWʾlˌʾsmʾʿlʾwyẗ yʾmʾ kʾdwʾ ʾlʿdʾ\nKlmny ʿ ʾlšrʾqwẗ, wˌʾḥnʾ wyʾ bʿḍ ˈʾqwỳ\nWˌʾḥnʾ wyʾ bʿḍ ˈʾqwỳ wˈʾmlnʾ kbyr\n[ʾlmqṭʿ",
       "cuplikan_manusia": "[El-Mat'a' El-Tani]\nBehēri Menoufi aw Demyati\nDol aqrabli men ekh wati\nHalaib ahl w-araayeb\nTenadilehom rooh\nW aktar haga feha meeza\nNeshof habayebna fel-Geeza\nYa marhab, alf khotwa 3azeeza\nBe-nas Matrouh\n[El-Lazma]\nOom nadi 3a el-Sa3eedi w-ebn akhook el-Bor Sa3eedi\nW-el-shabab el-Eskandarani, el-lamma di lammat regaal\nW-ana hagi ma3 el-Sohagi wel-Qenawi wel-Sinawi\nWel-Mahallawi elly meya meya wel-Nouba el-gemal\nMa tewasseesh el-Sawaysa, el-donya hayyasa keda keda\nWel-Isma3laweya yama kado el-3a",
+      "ref": "manusia",
       "lagu": "Hussain Al Jassmi - Boushret Kheir | حسين الجسمي - بشرة خير (Romanized",
       "asli_judul": "Boushret Kheir - بشرة خير"
     },
@@ -295,6 +308,7 @@
       ],
       "cuplikan_lokal": "[ʾllʾzmẗ]\nQlk ˈʾnʾ yʾryt nḍyʿ drb ʾlbyt\nQlk ˈʾnʾ yʾryt nḍyʿ drb ʾlbyt\nWʾlbyt yḍyʿnʾ\nBd꞉nʾ nwlʿ ʾlǧw wʾlǧw ywlʿnʾ\nNshr lṭlwʿ ʾlḍw nḥnʾ wʾlly mʿnʾ\nBd꞉nʾ nwlʿ ʾlǧw\n(yʾ lyly yʾ lyly yʾ lyl)\nBd꞉nʾ nwlʿ ʾlǧw\nBd꞉nʾ nwlʿ ʾlǧw\nBd꞉nʾ nwlʿ ʾlǧw\n[ʾlmqṭʿ ʾlṯʾny]\nNḥnʾ wshrʾnyn mʾ tsˈʾl nḥnʾ myn\nʾâh nḥnʾ wshrʾnyn mʾ tsˈʾl nḥnʾ myn\nBd꞉nʾ nrqṣ, bd꞉nʾ nġny, bd꞉nʾ nbqỳ mbswṭyn\nNḥnʾ wshrʾnyn (ʾâh) mʾ tsˈʾl nḥnʾ myn\nBd꞉nʾ nrqṣ, bd꞉nʾ nġny, bd꞉nʾ nbqỳ mbswṭyn\n[ʾllʾzmẗ]\nQlk ˈʾnʾ yʾryt (yʾryt) nḍyʿ drb ʾlbyt\nQlk ˈʾnʾ y",
       "cuplikan_manusia": "[Chorus]\nElek ana yarayt, enbayi dar balbayt\nElek ana yarayt, enbayi dar balbayt\nWalbayti diyena\n[Post-Chorus]\nBadna nwale aljaw, waljawi walena\nNes-har letlo aldaw nahana wally mena\nBadna nwale aljaw (Ya, li-li-ya, li-li-ya-lil)\nBadna nwale aljaw\nBadna nwale aljaw\nBadna nwale aljaw\n[Verse 2]\nNahanaw sahranin, ma tes-al nahana min\nNahanaw sahranin, ma tes-al nahana min\nBadna nur-es, badna n-khani, badna nib-ah mubsutin\nNahanaw sahranin (ah) ma tes-al nahana min\nBadna nur-es, badna n-khani, badna",
+      "ref": "manusia",
       "lagu": "Nancy Ajram - Badna Nwalee El Jaw - بدنا نولع الجو (Romanized)",
       "asli_judul": "Badna Nwalee El Jaw - بدنا نولع الجو"
     },
@@ -408,6 +422,7 @@
       ],
       "cuplikan_lokal": "[ʾllʾzmẗ]\nMʾ ˈʾqdrš ˈʾqwlk ġyr kl ṭryqẗ ḥbk lyʾ\nˈʾw ġyr ʿlyʾ wlʾ fǧˈʾny fy mrẗ whʾtly hdyẗ\nWˌʾmlʾ ʿynyʾ wˌʾʿml ḥʾǧẗ ˈʾnʾ mš ʿʾrfʾhʾ\nˌʾmlʾ ʿynyʾ wˌʾʿml ḥʾǧẗ ˈʾnʾ mš ʿʾrfʾhʾ (ˈʾnʾ mš ʿʾrfʾhʾ)\nMʾ ˈʾqdrš ˈʾqwlk ḥly ʾldnyʾ fy ʿyny wġyr fyʾ\nLw mhmʾ knt qryb mny wknt qryb lyʾ\nMʾ ˈʾqdrš ˈʾqwlk škl ḥyʾtnʾ ʾlly ˈʾnʾ ʿʾyzʾhʾ (ʾlly ˈʾnʾ ʿʾyzʾhʾ)\nMʾ tʿrf lwḥdk škl ḥyʾtnʾ ʾlly ˈʾnʾ ʿʾyzʾhʾ\nMʾ ˈʾqdrš ˈʾqwlk ġyr kl ṭryqẗ ḥbk lyʾ\nˈʾw ġyr ʿlyʾ (ˈʾw ġyr ʿlyʾ) mrẗ whʾtly hdyẗ\nWˌʾmlʾ ʿynyʾ wˈʾʿml ḥʾǧẗ ˈʾnʾ mš ʿʾrfʾh",
       "cuplikan_manusia": "[Chorus]\nMa aqdarsh a'ulak ghaeera kul tareeqit hubbak leya\nAou ghera 'alaya wla fag'ani fi mara we hatli hedeya\nWemla 'enaya wa'mel haga ana mesh 'arfaha\nEmla 'enaya wa'mel haga ana mesh 'arfaha (Ana mesh 'arfaha)\nMa aqdarsh aqulak hali al-dunya fai 'eny we ghayar feya\nLaw mahma kunt qurayb meny we kunt qurayb leya\nMa aqdarsh aqulak shakl hayatna elli ana 'ayzaha (Elli ana 'ayzaha)\nMa te'raf lewahdk shakl hayatna elli ana 'ayzaha\nMa aqdarsh a'ulak ghaeera kul tareeqit hubbak leya\nAou ghera 'ala",
+      "ref": "manusia",
       "lagu": "Nancy Ajram - نانسي عجرم - Fi Hagat - في حاجات (Romanized)",
       "asli_judul": "Fi Hagat - في حاجات"
     },
@@ -521,6 +536,7 @@
       ],
       "cuplikan_lokal": "[Part 2: Mohamed Ramadan]\nSihrt lyly (lʾ, lʾ, lʾ, lʾ, lʾ)\nʿšʾn ḥbyby (wlʾ, lʾ, lʾ, lʾ, lʾ)\nQlb kyʾny\nˈʾnʾ fy ṯwʾny bqyt nʾsyny (wlʾ, lʾ, lʾ, lʾ, lʾ)\nWbqit tshr ṭwl ʾllyl\nKl dqyqẗ bwḥšhʾ\nTnkšny wbnkšhʾ\nTzʿl mny ˈʾṣʾlḥhʾ\nʿmry mʾ ˈʾbʿd wlʾ ˈʾsybk yʾ ʾlly mḥlyly ʿyšty\nYʾ qmry ʿlšʾn wˈʾnʾ ǧnbk bbqỳ ʾlmlk ˈʾnʾ\nPistoleta, sie macht pow, pow, pow, pow, pow, pow, pow, pow, pow (Ah, bbqỳ ʾlmlk ˈʾnʾ)\nSitzt du mit mir, rauchst Ot, Ot, Ot, Ot, Ot, Ot, Ot, Ot (Ah, bbqỳ ʾlmlk ˈʾnʾ)\nSuper Soaker, sie macht pop,",
       "cuplikan_manusia": "[Part 2: Mohamed Ramadan]\nSehirt leily (La, la, la, la, la)\n'Ashan Habibi (W la, la, la, la, la)\n'Alab kayani\nAna fe thawany ba'eit naseeny (W la, la, la, la, la)\nWe ba'eit teshar tul el leil\nKul de'ee'a bawhashha\nTinkushni w bankushha\nTez'al menny asalehha\n'Omri ma 'ab'ed wala asybak ya elly  mehalily 'eshty\nYa 'amari 'alashan wa ana ganbak bab'a al-malik 'ana\n[Hook: Olexesh, Mohamed Ramadan & MC L da Vinte]\nPistoleta, sie macht pow, pow, pow, pow, pow, pow, pow, pow, pow (Ah, bab'a al-malik 'a",
+      "ref": "manusia",
       "lagu": "Olexesh, MC L da Vinte & Mohamed Ramadan - محمد رمضان - Pow Pow Pow (R",
       "asli_judul": "Pow Pow Pow"
     },
@@ -634,6 +650,7 @@
       ],
       "cuplikan_lokal": "[ʾllʾzmẗ]\nLw mš hʿyš ḥyʾty mʿʾk\nMʾ yfrqlyš lw mn ġyrk\nMstḥyl ˈʾsyb ˌʾydyk wˈʾnsʾk\nDh ˈʾnʾ mʾ lyš ḥbyb ġyrk",
       "cuplikan_manusia": "[Chorus]\nWa-law mis ha-is hayati maʿak\nMa yifriq-lis law min gayrik\nMustahil a-sibb iyyidik wa-ansak\nDa ana millis habibi gayrik",
+      "ref": "manusia",
       "lagu": "TUL8TE - Leh Benkhaby - ليه بنخبي ومش بنقول (Romanized)",
       "asli_judul": "Leh Benkhaby w Mesh Ben2ool - ليه بنخبي ومش بنقول"
     },
@@ -663,6 +680,7 @@
       ],
       "cuplikan_lokal": "As-salamu 'alayk\nYa Nur al-hidayah\nQalbi ma'ak dawman\nYashdu bil-ayat\nRih tayyibah tahubb\nTaghsilu ma mada\nKullu hamm yadhub\nFi ardhika rida\nQalbi fil Madinah\nWajada as-sakinah\nQala ya Nabina\nAs-salamu 'alayk\nAs-salamu 'alayk\nYa Nur al-hidayah\nQalbi ma'ak dawman\nYashdu bil-ayat\nCredits: https://www.qiratulquran.com/qalbi-fil-medina-beautiful-arabic-nasheed-for-madina-lover/",
       "cuplikan_manusia": "As-salamu ‘alayk\nYa Nur al-hidayah\nQalbi ma’ak dawman\nYashdu bil-ayat\nRih tayyibah tahubb\nTaghsilu ma mada\nKullu hamm yadhub\nFi ardhika rida\nQalbi fil Madinah\nWajada as-sakinah\nQala ya Nabina\nAs-salamu ‘alayk\nAs-salamu ‘alayk\nYa Nur al-hidayah\nQalbi ma’ak dawman\nYashdu bil-ayat\nCredits: https://www.qiratulquran.com/qalbi-fil-medina-beautiful-arabic-nasheed-for-madina-lover/",
+      "ref": "manusia",
       "lagu": "Qalbi Fil Medina (Romanized) Lyrics Mohamed Habib",
       "asli_judul": "Qalbi Fil Medina"
     }
@@ -670,26 +688,25 @@
   "lewati": [
     {
       "q": "عمرو دياب معاك",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
-      "q": "ماهر زين إن شاء الله",
-      "alasan": "tidak ada entri romanisasi manusia"
+      "alasan": "teks asli tidak ketemu"
     },
     {
       "q": "TUL8TE حبيبي ليه",
-      "alasan": "tidak ada entri romanisasi manusia"
+      "alasan": "teks asli tidak ketemu"
     },
     {
       "q": "Mohamed Habib Fidaka Qalbi Ya Rasool Allah",
-      "alasan": "tidak ada entri romanisasi manusia"
+      "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 6,
-    "jumlah_lewati": 4,
-    "recall_rata2": 0.275,
-    "precision_rata2": 0.28,
+    "jumlah_lagu": 7,
+    "jumlah_ref_manusia": 6,
+    "jumlah_ref_lokal_otomatis": 1,
+    "jumlah_lewati": 3,
+    "recall_rata2": 0.378,
+    "precision_rata2": 0.383,
+    "recall_manusia_rata2": 0.275,
     "kata_hilang_paling_sering": [
       [
         "el",

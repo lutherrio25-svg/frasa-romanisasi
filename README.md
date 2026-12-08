@@ -87,6 +87,12 @@ anyascii, pykakasi).
 
 - **recall** = kata romanisasi MANUSIA yang berhasil ditulis ulang oleh kita
 - **precision** = kata kita yang juga ada di teks manusia
+- **Ref otomatis (2026-12-07)**: kalau entri romanisasi manusia TIDAK ADA,
+  bench **generate ref sendiri** dari lirik aksara asli memakai romanisasi
+  lokal produksi (`_romanize_local` + `_bersih_akhir`) — berlabel
+  `lokal-otomatis` dan **dihitung terpisah**. Ref buatan = parity/coverage,
+  bukan ukuran akurasi (vs diri sendiri ≈1.0): **angka akurasi asli =
+  kolom "Recall MANUSIA"**, kolom "Recall (campur)" mengandung ref buatan.
 - Token dinormalkan (diakritik dibuang) — pinyin bertanda nada tetap terukur
 - Hasil per bahasa: `hasil/<kode>.json` · gabungan: `hasil/ringkasan.json`
   + `hasil/ringkasan.md` (keluaran — **tertimpa tiap run**; pelajaran yang

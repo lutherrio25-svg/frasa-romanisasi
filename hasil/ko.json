@@ -33,15 +33,6 @@
       "lagu": "IVE - LOVE DIVE (Romanized)"
     },
     {
-      "baris": 31,
-      "kata_per_baris": 5.87,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 0,
-      "awal_baris_kapital": 1.0,
-      "lagu": "NewJeans - Ditto (Romanized)"
-    },
-    {
       "baris": 47,
       "kata_per_baris": 5.26,
       "macron": 0,
@@ -79,6 +70,18 @@
     }
   ],
   "diff": [
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 383,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Verse 2: V, V & Jin, RM]\nBjere shoqnine, turmes bashkoju, kushdo qe don le t'vije\nBeni muhabet sa t'doni, thjesht levizni si na pa turp\nDit' a nat', qielli esht' n'flake, e na k'cejme dej n'agim (Hej)\nZonja e zoterinj, un' e kam ilacin, k'shtu qe mbani syte nga topi, hah\n[Pre-Chorus SUGA, Jimin, RM]\nGjendja po tensionohet, e d'gjon boom-in e basit? Jam gati (Uh-huh)\nJete e omel si mjalta, po, kjo melodi cha-ching si t'ishin para\nMbingarkuar n'disko, po m'pelqen, jam gati t'nisem\nUn' jam diamant",
+      "cuplikan_manusia": "[Verse 2: V, V & Jin, RM]\nBjere shoqnine, turmes bashkoju, kushdo qe don le t'vije\nBeni muhabet sa t'doni, thjesht levizni si na pa turp\nDit' a nat', qielli esht' n'flake, e na k'cejme dej n'agim (Hej)\nZonja e zoterinj, un' e kam ilacin, k'shtu qe mbani syte nga topi, hah\n[Pre-Chorus SUGA, Jimin, RM]\nGjendja po tensionohet, e d'gjon boom-in e basit? Jam gati (Uh-huh)\nJete e omel si mjalta, po, kjo melodi cha-ching si t'ishin para\nMbingarkuar n'disko, po m'pelqen, jam gati t'nisem\nUn' jam diamant",
+      "ref": "lokal-otomatis",
+      "lagu": "BTS - Dynamite (Përkthim në Shqip)",
+      "asli_judul": "BTS - Dynamite (Përkthim në Shqip)"
+    },
     {
       "recall": 0.955,
       "precision": 0.955,
@@ -129,6 +132,7 @@
       ],
       "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rose, Jennie, Jisoo & Lisa]\nHa, how you",
       "cuplikan_manusia": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie, Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rosé, Jennie, Jisoo, Lisa]\nHa, how you li",
+      "ref": "manusia",
       "lagu": "BLACKPINK - How You Like That (Romanized)",
       "asli_judul": "How You Like That"
     },
@@ -198,6 +202,7 @@
       ],
       "cuplikan_lokal": "[Refrain: All, Yujin, Leeseo]\nOoh-ooh, ooh-ooh\nLa-la-la-la-la-la\nOoh-ooh, ooh-ooh\nEoseo waseo love dive\nOoh-ooh, ooh-ooh\nOh, perfect sacrifice\nYeah, sum chamgo love dive\n[Verse 2: Wonyoung, Liz]\nMaeumeun ireoke aldagado moreuji\nSarangiraneun geon hansungane pil teni\nJikjeop deureowa du nuneuro hwaginhae\nNae mam gajang gipeun dero omyeon dwae\n[Pre-Chorus: All, Gaeul, Rei]\nOoh-ooh, ooh-ooh\nMangseoril siganeun\nOoh-ooh, ooh-ooh\n3chomyeon doeneun geol\nOoh-ooh, ooh-ooh\nYeah, it's so bad, it's good\nWon",
       "cuplikan_manusia": "[Verse 2: Jang Wonyoung, Liz, An Yujin]\nMaeumeun ireoke aldagado moreuji (moreuji)\nSarangiraneun geon hansungane pil teni (hansungane pil teni)\nJikjeop deureowa du nuneuro hwaginhae\nNae mam gajang gipeun dero omyeon dwae\n[Pre-Chorus: Gaeul, Rei, Liz]\n(Ooh; Mm) mangseoril siganeun\n(Ooh) samchomyeon doeneun geol\n(Ooh)  Yeah, it's so bad (So bad), it's good (It's good)\nWonhamyeon gamhi ttwieodeureo\n[Chorus: Leeseo, Rei, Liz]\nNarcissistic, my God, I love it\nSeororeul bichun bam (Ooh)\nAreumdaun kkama",
+      "ref": "manusia",
       "lagu": "IVE - LOVE DIVE (Romanized)",
       "asli_judul": "IVE - LOVE DIVE (Fanchant Ver.)"
     },
@@ -267,6 +272,7 @@
       ],
       "cuplikan_lokal": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tangtang\nDu, du, du, du, du, du\nIge uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golra call me up\nWonhaneun geolro da serve\nDu, du, du, du, du, du\nCooking like a chef, I'm a five star Michelin\n\"mi\"ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkyeotji ireon gamjeong\nNolral geoya gonna shock, ah, bar",
       "cuplikan_manusia": "[Chorus: Hyunjin, Lee Know]\nDu, du, du, du, du, du\nIge uri tang tang tangtang\nDu, du, du, du, du, du\nIge uri tang tang tangtang\n[Post-Chorus: Bang Chan, I.N, Han]\nJigeum baro nune bureul kyeo\nI just wanna taste it, make it hot\nSaeroun bulpan wie trackeul dalgwo\nMenyu golla call me up\nWonhaneun geollo da serve\nDu, du, du, du, du, du\n[Verse 2: Felix, Seungmin & I.N, Bang Chan, Hyunjin]\nCooking like a chef, I'm a five star Michelin\n“mi”ui jeongjeomeul jjikgo nune boyeo illusion\nOoh, cheoeum neukkye",
+      "ref": "manusia",
       "lagu": "Stray Kids - 神메뉴 (God’s Menu) (Romanized)",
       "asli_judul": "神메뉴 (God’s Menu)"
     },
@@ -376,6 +382,7 @@
       ],
       "cuplikan_lokal": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\nDasi crying in my room\nPogihalkkabwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid\nNeol mideun naega jeongmal stupid\nBoyeojulge sumgyeowatdeon love, is it real?\nCupid is so dumb\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjarithan geol wonhae who will really love me truly\nNaege gidarimeun eopseo I can't",
       "cuplikan_manusia": "[Pre-Chorus: Sio, All]\nNow I'm so lonely (Lonely)\nMaeil kkumsogeseo yeonseuphaetjyo kiss me (Kiss me)\nDashi crying in my room\nPogihalkka bwa (Say what you say, but I want it more)\nBut still I want it more, more, more\n[Chorus: All]\nI gave a second chance to Cupid (Bap-bap)\nNeol mideun naega jeongmal stupid (Oh-oh-oh-oh)\nBoyeojulge sumkyeowatdeon love, is it real?\nCupid is so dumb (Ah-ah, ah-ah-ah)\n[Verse 3: Keena, Saena, Both]\nI'm so lonely, hold me tightly\nJjalithan geol wonhae who'll really lov",
+      "ref": "manusia",
       "lagu": "FIFTY FIFTY - Cupid (Romanized)",
       "asli_judul": "Cupid"
     },
@@ -401,6 +408,7 @@
       ],
       "cuplikan_lokal": "[Verse 2: Soyeon]\nS.Y.\nI don't wanna play this ping-pong\nI would rather film a TikTok\nYour mom raised you as a prince\nBut this is queendom, right?\nI like dancing, I love my friends\nSometimes, we swear without cigarettes\nI like to \"eh\" on drinking whiskey\nI won't change it, what the hell?\n[Pre-Chorus: Shuhua, Miyeon, Soyeon]\nMichin cheogira malhae, what's the loss to me? Yeah\nSajeongeopsi ssibeurago you're lost to me, yeah (To me, yeah)\nSarang geukkat geo ttawi nae nune nunmul han bangul eorimeop",
       "cuplikan_manusia": "[Verse 2: Soyeon]\nS.Y.​\nI don't wanna play this ping-pong\nI would rather film a TikTok\nYour mom raised you as a prince\nBut this is queendom, right?\nI like dancing, I love my friends\nSometimes, we swear without cigarettes\nI like to \"eh\" on drinking whiskey\nI won't change it, what the hell?\n[Pre-Chorus: Shuhua, Miyeon, Soyeon]\nMichin cheogira malhae, what's the loss to me? Yeah\nSajeongeopsi ssibeurago you're lost to me, yeah (To me, yeah)\nSarang geukkat geo ttawi nae nune nunmul han bangul eorimeo",
+      "ref": "manusia",
       "lagu": "(G)I-DLE - TOMBOY (Romanized)",
       "asli_judul": "(G)I-DLE - TOMBOY (Fanchant Ver.)"
     },
@@ -514,25 +522,25 @@
       ],
       "cuplikan_lokal": "[Chorus: Psy]\nAreumdawo sarangseureowo\nGeurae neo, hey, geurae baro neo, hey\nAreumdawo sarangseureowo\nGeurae neo, hey geurae baro neo, hey\nJigeumbuteo gal dekkaji gabolkka\nOp, op, op, op\nOppa Gangnam Style\n[Verse 3: 2 Chainz]\nYou sexy and you know it\nClap your hands, drink some Moet\nBallin so hard, but we don't need no refs\nI took the elevator and used no steps\nYou think you sexy baby, put your hands high\nI'm the bomb baby, landmine\nAnd I like shoppin' in my spare time\nYou sexy and you know it\nC",
       "cuplikan_manusia": "[Verse 2]\nJeongsukae boijiman nol ttaen noneun yeoja\nIttaeda sipeumyeon mukkeotdeon meori puneun yeoja\nGaryeotjiman wenmanhan nochulboda yahan yeoja\nGeureon gamgakjeogin yeoja\n[Refrain]\nNaneun sanai\nJeomjana boijiman nol ttaen noneun sanai\nTtaega doemyeon wanjeon michyeobeorineun sanai\nGeunyukboda sasangi ultungbultunghan sanai\nGeureon sanai\n[Pre-Chorus]\nAreumdawo, sarangseureowo\nGeurae, neo (Hey), geurae, baro neo (Hey)\nAreumdawo, sarangseureowo\nGeurae, neo (Hey), geurae, baro neo (Hey)\nJigeumb",
+      "ref": "manusia",
       "lagu": "PSY - 강남스타일 (Gangnam Style) (Romanized)",
       "asli_judul": "Gangnam Style (Diplo Remix)"
     }
   ],
   "lewati": [
     {
-      "q": "BTS Dynamite",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
       "q": "NewJeans Ditto",
       "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 6,
-    "jumlah_lewati": 2,
-    "recall_rata2": 0.842,
-    "precision_rata2": 0.796,
+    "jumlah_lagu": 7,
+    "jumlah_ref_manusia": 6,
+    "jumlah_ref_lokal_otomatis": 1,
+    "jumlah_lewati": 1,
+    "recall_rata2": 0.865,
+    "precision_rata2": 0.825,
+    "recall_manusia_rata2": 0.842,
     "kata_hilang_paling_sering": [
       [
         "oh",

@@ -569,9 +569,12 @@
   ],
   "agregat": {
     "jumlah_lagu": 7,
+    "jumlah_ref_manusia": 0,
+    "jumlah_ref_lokal_otomatis": 7,
     "jumlah_lewati": 1,
     "recall_rata2": 0.717,
     "precision_rata2": 0.833,
+    "recall_manusia_rata2": null,
     "kata_hilang_paling_sering": [
       [
         "na",

@@ -1,16 +1,19 @@
 {
-  "waktu": "2026-12-07 16:47:57",
-  "durasi_detik": 182.3,
+  "waktu": "2026-12-08 19:31:56",
+  "durasi_detik": 154.9,
   "bahasa": [
     {
       "kode": "ja",
       "nama": "Jepang",
       "aksara": "Hiragana/Katakana/Kanji",
       "catatan": "pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi",
-      "lagu": 6,
-      "lewati": 2,
-      "recall": 0.826,
-      "precision": 0.812,
+      "lagu": 7,
+      "ref_manusia": 6,
+      "ref_lokal": 1,
+      "lewati": 1,
+      "recall": 0.851,
+      "recall_manusia": 0.826,
+      "precision": 0.839,
       "top_hilang": [
         [
           "kara",
@@ -51,10 +54,13 @@
       "nama": "Tionghoa (Mandarin)",
       "aksara": "Hanzi (Sederhana & Tradisional)",
       "catatan": "pipeline penuh (jieba+pypinyin per-kata + apostrof)",
-      "lagu": 1,
-      "lewati": 6,
-      "recall": 0.479,
-      "precision": 0.714,
+      "lagu": 7,
+      "ref_manusia": 1,
+      "ref_lokal": 6,
+      "lewati": 0,
+      "recall": 0.926,
+      "recall_manusia": 0.479,
+      "precision": 0.959,
       "top_hilang": [
         [
           "qin'ai",
@@ -95,10 +101,13 @@
       "nama": "Korea",
       "aksara": "Hangul",
       "catatan": "TERPASANG: korean-romanizer (RR) — menang benchmark0.695 -> 0.730",
-      "lagu": 6,
-      "lewati": 2,
-      "recall": 0.842,
-      "precision": 0.796,
+      "lagu": 7,
+      "ref_manusia": 6,
+      "ref_lokal": 1,
+      "lewati": 1,
+      "recall": 0.865,
+      "recall_manusia": 0.842,
+      "precision": 0.825,
       "top_hilang": [
         [
           "oh",
@@ -139,10 +148,13 @@
       "nama": "Rusia",
       "aksara": "Cyrillic",
       "catatan": "TERPASANG: transliterate ISO9/GOST — menang benchmark0.764 -> 0.851",
-      "lagu": 2,
-      "lewati": 4,
-      "recall": 0.851,
-      "precision": 0.59,
+      "lagu": 5,
+      "ref_manusia": 2,
+      "ref_lokal": 3,
+      "lewati": 1,
+      "recall": 0.94,
+      "recall_manusia": 0.851,
+      "precision": 0.836,
       "top_hilang": [
         [
           "pet",
@@ -183,10 +195,13 @@
       "nama": "Arab",
       "aksara": "Abjad Arab",
       "catatan": "TERPASANG: aksharamukha ISO233 — menang kecil0.275 -> 0.285",
-      "lagu": 6,
-      "lewati": 4,
-      "recall": 0.275,
-      "precision": 0.28,
+      "lagu": 7,
+      "ref_manusia": 6,
+      "ref_lokal": 1,
+      "lewati": 3,
+      "recall": 0.378,
+      "recall_manusia": 0.275,
+      "precision": 0.383,
       "top_hilang": [
         [
           "el",
@@ -227,10 +242,13 @@
       "nama": "Hindi (Devanagari)",
       "aksara": "Devanagari",
       "catatan": "anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah)",
-      "lagu": 2,
-      "lewati": 5,
-      "recall": 0.266,
-      "precision": 0.332,
+      "lagu": 5,
+      "ref_manusia": 2,
+      "ref_lokal": 3,
+      "lewati": 2,
+      "recall": 0.706,
+      "recall_manusia": 0.266,
+      "precision": 0.733,
       "top_hilang": [
         [
           "ishq",
@@ -272,8 +290,11 @@
       "aksara": "Thai",
       "catatan": "TERPASANG: pythainlp RTGS PER KATA — menang besar0.119 -> 0.557",
       "lagu": 7,
+      "ref_manusia": 7,
+      "ref_lokal": 0,
       "lewati": 6,
       "recall": 0.551,
+      "recall_manusia": 0.551,
       "precision": 0.559,
       "top_hilang": [
         [
@@ -315,42 +336,45 @@
       "nama": "Vietnam",
       "aksara": "Latin (Quốc ngữ, berdiakritik)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
-      "lagu": 5,
-      "lewati": 2,
-      "recall": 0.954,
-      "precision": 0.954,
+      "lagu": 4,
+      "ref_manusia": 0,
+      "ref_lokal": 4,
+      "lewati": 3,
+      "recall": 0.949,
+      "recall_manusia": null,
+      "precision": 0.949,
       "top_hilang": [
         [
           "i",
-          37
+          25
         ],
         [
           "au",
-          13
-        ],
-        [
-          "ung",
-          11
+          16
         ],
         [
           "ot",
+          11
+        ],
+        [
+          "ung",
           10
         ],
         [
-          "e",
-          9
-        ],
-        [
           "ieu",
-          7
+          8
         ],
         [
-          "u",
-          7
+          "am",
+          6
         ],
         [
-          "ua",
-          7
+          "on",
+          5
+        ],
+        [
+          "en",
+          5
         ]
       ]
     },
@@ -360,8 +384,11 @@
       "aksara": "Latin (berdiakritik: ş ğ ı ö ü ç)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
       "lagu": 7,
+      "ref_manusia": 0,
+      "ref_lokal": 7,
       "lewati": 1,
       "recall": 0.717,
+      "recall_manusia": null,
       "precision": 0.833,
       "top_hilang": [
         [

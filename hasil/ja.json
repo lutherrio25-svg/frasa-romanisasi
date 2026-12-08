@@ -176,8 +176,21 @@
       ],
       "cuplikan_lokal": "[Verse 3]\nTabun, kimi janakute yokatta\nMou nakasareru koto mo naishi\n\" watashi bakari\" nante kotoba mo\nNakunatta\n[Verse 4]\nAnnani kanashii wakare de mo\nJikan ga tateba wasureteku\nAtarashii hito to narabu kimi wa\nChanto umaku yarete iru no ka na\n[Pre-Chorus]\nMou kao mo mitaku naikara sa\nHen ni renraku shite konaide hoshii\nTsugou ga ii no wa kawattenai n da ne\nDe mo mushi dekizu ni mata sukoshi henji\n[Chorus]\nKoe mo kao mo fukiyouna toko mo\nTabun ima mo kirai janai no\nDorai furawaa mitaku\nJikan ga",
       "cuplikan_manusia": "[Verse 3]\nTabun, kimi janakute yokatta\nMou nakasareru koto mo nai shi\n\"Watashi bakari\" nante kotoba mo\nNakunatta\n[Verse 4]\nAnna ni kanashii wakare demo\nJikan ga tateba wasureteku\nAtarashii hito to narabu kimi wa\nChanto umaku yarete iru no kana\n[Pre-Chorus]\nMou kao mo mitakunai kara sa\nHen ni renraku shite konaide hoshii\nTsugou ga ii no wa kawattenain da ne\nDemo mushi dekizu ni mata sukoshi henji\n[Chorus]\nKoe mo kao mo bukiyou na toko mo\nTabun ima mo kirai janai no\nDorai furawaa mitaku\nJikan ga t",
+      "ref": "manusia",
       "lagu": "優里 (Yuuri) - ドライフラワー (Dried Flower) (Romanized)",
       "asli_judul": "ドライフラワー (Dried Flower)"
+    },
+    {
+      "recall": 1.0,
+      "precision": 1.0,
+      "kata_manusia": 60,
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Refrain]\nHiiroobutte waratte ita\nAnata no ryouhoo wo nuguu made tomaranai\nAa sou saano yoru kara anata wo mukae ni kita n da\nNando shikujiroutomo\n[Guitar Solo]\n[Refrain]\nHiiroobutte waratte ita\nAnata no zetsubou wo dakishimeru made makenai\nUmmei ni nagurarete mo itaku mo kayuku mo nai to\nDouro wo kakenuketeku\n[Outro]\nGareki no shita ni uzumoreta\nKoe wo kakikeshinagara",
+      "cuplikan_manusia": "[Refrain]\nHiiroobutte waratte ita\nAnata no ryouhoo wo nuguu made tomaranai\nAa sou saano yoru kara anata wo mukae ni kita n da\nNando shikujiroutomo\n[Guitar Solo]\n[Refrain]\nHiiroobutte waratte ita\nAnata no zetsubou wo dakishimeru made makenai\nUmmei ni nagurarete mo itaku mo kayuku mo nai to\nDouro wo kakenuketeku\n[Outro]\nGareki no shita ni uzumoreta\nKoe wo kakikeshinagara",
+      "ref": "lokal-otomatis",
+      "lagu": "ホワイトノイズ (White Noise)",
+      "asli_judul": "ホワイトノイズ (White Noise)"
     },
     {
       "recall": 0.813,
@@ -289,6 +302,7 @@
       ],
       "cuplikan_lokal": "[Chorus: ikura]\nDaremo ga me wo ubawarete iku\nKimi wa kampeki de kyuukyoku no aidoru\nKonrinzai arawarenai\nIchiban hoshi no umarekawari\nAa, sono egao de aishiterude\nDaremo kare mo toriko ni shite iku\nSono hitomi ga sono kotoba ga\nUso de mo sore wa kanzenna ai\n[Verse 2: ikura]\nHai hai ano ko wa tokubetsudesu\nWareware wa hana kara omake desu\nOhoshi sama no hikitate yaku B desu\nSubete gaano ko no okage na wake nai\nSharakusai netami shitto nante nai\nWake ga nai kore wa neta janaikara koso yurusenai\nK",
       "cuplikan_manusia": "[Verse 2: ikura]\nHai, hai, ano ko wa tokubetsu desu\nWareware wa hana kara omake desu\nOhoshi sama no hikitateyaku B desu\nSubete ga ano ko no okagena wake nai\nSharakusai netami shitto nante nai\nWake ga nai kore wa neta janai kara koso yurusenai\nKanpeki janai kimi ja yurusenai jibun wo yurusenai\nDare yori mo tsuyoi kimi igai wa mitomenai\n[Chorus: ikura, REAL AKIBA BOYZ]\nDaremo ga shinji agameteru\nMasani saikyou de muteki no aidoru\nJakuten nante miataranai\nIchiban boshi wo yado shiteiru\nYowai to kon",
+      "ref": "manusia",
       "lagu": "YOASOBI - アイドル (Idol) (Romanized)",
       "asli_judul": "アイドル (Idol)"
     },
@@ -402,6 +416,7 @@
       ],
       "cuplikan_lokal": "[Verse 2]\nOsaretaku nai senaka wo\nOsarete wa ashita ga kurandeku\nMae ni narae ni najimi sugita\nWatashi wa zutto\nDareka no ekisutora\n[Pre-Chorus]\nAahitori ga suki tte omottetakedo\nHitori mo kitto gikochinai\nButsukariatte wakariaeru hodo\nYadoru netsu mo miataranai\nKakaekomu koto bakari umaku natta kono kokoro wo\nNugutte kureta sotto\n[Chorus]\nBai bai wo shitai kinou made no sekai ga\nKiezu iezu hanarezu ni harenakute mo\nAme no furu hibi niji ga matteru\nNan te sa kimi to dakara omoeta\n[Post-Chorus]\nL",
       "cuplikan_manusia": "[Verse 2]\nOsaretakunai senaka wo\nOsarete wa ashita ga kurande ku\nMae ni narae ni najimisugita\nWatashi wa zutto\nDareka no ekisutora\n[Pre-Chorus]\nAhh hitori ga suki tte omotteta kedo\nHitori mo kitto gikochinai\nButsukariatte wakariaeru hodo\nYadoru netsu mo miataranai\nKakaekomu koto bakari umaku natta kono kokoro wo\nNugutte kureta sotto\n[Chorus]\nBaibai wo shitai kinou made no sekai ga\nKiezu iezu hanarezu ni harenakute mo\nAme no furu hibi niji ga matteru\nNante sa kimi to dakara omoeta\n[Post-Chorus]\nL",
+      "ref": "manusia",
       "lagu": "THE BEAT GARDEN – エスコート (Escort) (Romanized)",
       "asli_judul": "エスコート (Escort)"
     },
@@ -499,6 +514,7 @@
       ],
       "cuplikan_lokal": "[Chorus]\nNanmo nee nanmo nee\nNanmo nee yo orera\nOwatteru owatteru\nWarattero wakiyaku\nNanmo nee nanmo nee\nNanmo neekedo orera\nMune n naka mune n naka\nAnata ga waratteru\n[Interlude]\nAa\n(Hey!)\n(One, two, three, go)\n(Yeah! Yeah!)\n[Chorus]\nNanmo nee nanmo nee\nNanmo nee no ni orera\nYumemiru yumemiru\nWarattara korosu zo\nNanmo nee nanmo nee\nNanmo neekara orera\nOna teru ona teru\nKyou mo anata de\n[Post-Chorus]\nHampa nee hampa nee\nHampa nee yo orera\n[Refrain]\nSan! san! zero wan!\nSan! san! zero wan!\nSan! sa",
       "cuplikan_manusia": "[Interlude]\nAa\n(Hey!)\n(One, two, three, go)\n(Yeah! Yeah!)\n[Chorus]\nNanmo nee nanmo nee\nNanmo nee no ni orera\nYumеmiru yumemiru\nWarattara korosuzo\nNanmo nee nanmo nee\nNanmo nee kara orera\nOnatteru onattеru\nKyou mo anata de\n[Post-Chorus]\nHanpa nee hanpa nee\nHanpa nee yo orera\n[Refrain]\nSan! San! Zero wan!\nSan! San! Zero wan!\nSan! San! Zero wan!\nZero wan! Zero wan!\nItsuka kitto kanau kara\n[Chorus]\nGanbare ganbare\nGanbare yo orera\nOwattara owattara\nHai ni naru dake\nHoshii mono sore shika iranee kara",
+      "ref": "manusia",
       "lagu": "忘れらんねえよ (Wasureranneyo) - なんもねえ (Nannmonee) (Romanized)",
       "asli_judul": "なんもねえ (Nannmonee)"
     },
@@ -584,6 +600,7 @@
       ],
       "cuplikan_lokal": "[Pre-Chorus]\nNani wo shite ita no nani wo mite ita no\nWatashi no shiranai yokogao de\n[Chorus]\nDokoka de anata ga ima watashi to onaji youna\nNamida ni kure sabishisa no naka ni iru nara\nWatashi no koto nado dou ka wasurete kudasai\nSonna koto wo kokoro kara negau hodo ni\nIma de mo anata wa watashi no hikari\n[Bridge]\nJibun ga omou yori\nKoi wo shite ita anata ni\nAre kara omou youni\nIki ga dekinai\nAnnani gawa ni ita no ni\nMarude uso mitai\nTotemo wasurerarenai\nSore dake ga tashika\n[Chorus]\nAno hi no k",
       "cuplikan_manusia": "[Pre-Chorus]\nNani wo shiteita no nani wo miteita no\nWatashi no shiranai yokogao de\n[Chorus]\nDokoka de anata ga ima watashi to onaji you na\nNamida ni kure sabishisa no naka ni iru nara\nWatashi no koto nado douka wasurete kudasai\nSonna koto wo kokoro kara negau hodo ni\nIma demo anata wa watashi no hikari\n[Bridge]\nJibun ga omou yori\nKoi wo shiteita anata ni\nAre kara omou you ni\nIki ga dekinai\nAnna ni soba ni ita no ni\nMarude uso mitai\nTotemo wasurerarenai\nSore dake ga tashika\n[Chorus]\nAno hi no kan",
+      "ref": "manusia",
       "lagu": "米津玄師 (Kenshi Yonezu) - Lemon (Romanized)",
       "asli_judul": "Lemon"
     },
@@ -697,25 +714,25 @@
       ],
       "cuplikan_lokal": "[Pre-Chorus]\nMe no oku ni zutto utsuru shiruetto\nDaisukisa\n[Chorus]\nYawarakana hada wo yoseai\nSukoshi tsumetai kuuki wo 2nin\nKamishimete aruku kyou to iu hi ni\nNani to namae wo tsukeyou ka nante hanashite\nAa airabuyuu no kotoba ja\nTarinaikara to kisu shite\nKumo ga mada 2nin no kage wo nokosukara\nItsu made mo itsu made mo kono mama\n[Bridge]\nHaruka tooi basho ni ite mo\nTsunagatte itai naa\n2nin no omoi ga\nOnajide arimasu youni\n[Chorus]\nMugiwara no boushi no kimi ga\nYureta mariigoorudo ni niteru\nAre",
       "cuplikan_manusia": "[Verse 3]\nHontou no kimochi zenbu\nHakidaseru hodo tsuyoku wa nai\nDemo fushigina kurai ni\nZetsubou wa mienai\n[Pre-Chorus]\nMe no oku ni zutto utsuru shiruetto\nDaisuki sa\n[Chorus]\nYawarakana hada wo yoseai\nSukoshi tsumetai kuuki wo futari\nKamishimete aruku kyou to iu hi ni\nNan to namae wo tsukeyou ka nante hanashite\nAa, I love you no kotoba ja\nTarinai kara to kisu shite\nKumo ga mada futari no kage o nokosu kara\nItsu made mo itsu made mo kono mama\n[Bridge]\nHaruka tooi basho ni ite mo\nTsunagatte itai",
+      "ref": "manusia",
       "lagu": "あいみょん (aimyon) - マリーゴールド (Marigold) (Romanized)",
       "asli_judul": "マリーゴールド (Marigold)"
     }
   ],
   "lewati": [
     {
-      "q": "Official髭男dism ホワイトノイズ",
-      "alasan": "tidak ada entri romanisasi manusia"
-    },
-    {
       "q": "ヨルシカ ただしかたがない",
-      "alasan": "tidak ada entri romanisasi manusia"
+      "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 6,
-    "jumlah_lewati": 2,
-    "recall_rata2": 0.826,
-    "precision_rata2": 0.812,
+    "jumlah_lagu": 7,
+    "jumlah_ref_manusia": 6,
+    "jumlah_ref_lokal_otomatis": 1,
+    "jumlah_lewati": 1,
+    "recall_rata2": 0.851,
+    "precision_rata2": 0.839,
+    "recall_manusia_rata2": 0.826,
     "kata_hilang_paling_sering": [
       [
         "kara",
