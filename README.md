@@ -116,3 +116,7 @@ anyascii, pykakasi).
 3. Setiap aturan/backend baru diuji ulang lewat `run_all.py` + regresi
    song-id (`run.bat test`) — dan **tidak pernah inline balik** ke
    `lirik.py`; sinkron ke mirror hanya lewat `run.bat sync`.
+
+## Lisensi
+
+**Apache License2.0** — lihat [`LICENSE`](LICENSE). ©2026 STAR Corps Bks.
