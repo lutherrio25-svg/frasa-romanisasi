@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frasa-romanisasi"
+version = "1.0.0"
+description = "Kamus romanisasi frasa per bahasa — mesin romanisasi lokal Song ID (desktop & APK)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "STAR Corps Bks" }]
+keywords = ["romanisasi", "transliteration", "lyrics", "lyrics"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+# Tanpa dependensi wajib: romanisasi jalan dengan stdlib saja.
+# Pustaka opsional (fugashi, jieba, pykakasi, pypinyin, ...) di-import LAZY
+# oleh konsumen (song-id / APK) — lihat README.
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/lutherrio25-svg/frasa-romanisasi"
+Source = "https://github.com/lutherrio25-svg/frasa-romanisasi"
+
+[tool.setuptools]
+# Modul runtime saja — bench_tool/run_all adalah alat dev (butuh path song-id),
+# tidak ikut wheel.
+py-modules = [
+    "romanisasi",
+    "common",
+    "ja", "ko", "zh", "hi", "ar",
+    "ru", "th", "tr", "vi",
+]

@@ -117,6 +117,28 @@ anyascii, pykakasi).
    song-id (`run.bat test`) — dan **tidak pernah inline balik** ke
    `lirik.py`; sinkron ke mirror hanya lewat `run.bat sync`.
 
+## Pakai sebagai modul (pip)
+
+Wheel siap pakai — tanpa `sys.path` hack:
+
+```bash
+# dari wheel (lampiran GitHub Release)
+pip install frasa_romanisasi-1.0.0-py3-none-any.whl
+
+# atau langsung dari GitHub
+pip install "git+https://github.com/lutherrio25-svg/frasa-romanisasi.git"
+```
+
+```python
+import romanisasi            # mesin utama (romanisasi lokal, tanpa jaringan)
+from common import jalankan  # helper benchmark per bahasa
+import ja, ko, zh, hi, ar, ru, th, tr, vi
+```
+
+Dependensi: **nol** (stdlib saja) — pustaka opsional (`fugashi`, `jieba`,
+`pykakasi`, …) di-import lazy oleh konsumen (song-id / APK).
+Build sendiri: `pip wheel . -w dist --no-deps`.
+
 ## Lisensi
 
 **Apache License2.0** — lihat [`LICENSE`](LICENSE). ©2026 STAR Corps Bks.

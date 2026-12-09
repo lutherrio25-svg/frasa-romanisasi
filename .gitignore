@@ -9,3 +9,7 @@ __pycache__/
 # Rahasia
 .env
 keys.env
+
+dist/
+build/
+*.egg-info/
