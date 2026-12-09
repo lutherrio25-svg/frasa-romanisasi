@@ -38,6 +38,12 @@ poles** per bahasa. Temuan besar2026-12-07: LLM keyless (pollinations)
 **cenderung memangkas isi** — dari9 uji,4 `aktif` (lolos guardrail, poles
 murni spasi/tanda baca) dan4 **`ditolak_guardrail`** (kata259→180 dst) —
 guardrail (kata ≤10%, baris sama) menolak dan kamus lokal tetap dipakai.
+
+> **Update2026-12-09 — LLM keyless DIBUANG** dari song-id & APK (keputusan
+> operator): tak ada lagi panggilan LLM remote. Poles kini **on-device**
+> (llama.cpp) atau **mati** (aturan lokal saja). Temuan guardrail di atas
+> tetap berlaku sebagai arsip perilaku — modul `romanisasi.py` ini murni
+> kamus/aturan, tanpa jaringan.
 Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 `_BACAAN_LIRIK` (明日 → *Ashita*, bukan *Asu*).
 
