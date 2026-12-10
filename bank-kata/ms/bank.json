@@ -2127,5 +2127,5 @@
    "sumber": "kurasi"
   }
  ],
- "catatan_koreksi_bench": "Bench silang buta 2026-12-10 (kamus-terjemahan/bench_kamus.py): referensi independen dari pengetahuan bahasa model, ditulis tanpa melihat 'arti' bank. 370 kata, akurasi awal 93.51% (346/370), 24 beda. Hasil review: 20 beda sinonim/imbuhan (keduanya benar), 4 bank salah dan DIPERBAIKI: polisi (teman palsu -> kebijakan), nipis (adj -> tipis), pensel (-> pensil), nafas (-> napas). Rincian: frasa/hasil/bench-kamus-melayu-2026-12-10.md"
+ "catatan_koreksi_bench": "Bench silang buta 2026-12-10 (kamus-terjemahan/bench_kamus.py): referensi independen dari pengetahuan bahasa model, ditulis tanpa melihat 'arti' bank. 370 kata, akurasi awal 93.51% (346/370), 24 beda. Hasil review: 19 beda sinonim/imbuhan (keduanya benar), 1 nuansa (katil: referensi kurang tepat), 4 bank salah dan DIPERBAIKI: polisi (teman palsu -> kebijakan), nipis (adj -> tipis), pensel (-> pensil), nafas (-> napas). Rincian: frasa/hasil/bench-kamus-melayu-2026-12-10.md"
 }
