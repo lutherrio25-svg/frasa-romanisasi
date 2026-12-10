@@ -413,118 +413,46 @@
       "asli_judul": "(G)I-DLE - TOMBOY (Fanchant Ver.)"
     },
     {
-      "recall": 0.344,
-      "precision": 0.355,
+      "recall": 0.953,
+      "precision": 0.938,
       "kata_manusia": 184,
       "top_hilang": [
         [
-          "seutail",
-          9
+          "op",
+          24
         ],
         [
-          "oppan",
-          7
+          "jeongsukae",
+          1
         ],
         [
-          "nom",
-          6
-        ],
-        [
-          "naneun",
-          5
-        ],
-        [
-          "sanai",
-          5
-        ],
-        [
-          "uh",
-          5
-        ],
-        [
-          "yeoja",
-          4
-        ],
-        [
-          "boijiman",
-          2
-        ],
-        [
-          "nol",
-          2
-        ],
-        [
-          "ttaen",
-          2
-        ],
-        [
-          "noneun",
-          2
-        ],
-        [
-          "geureon",
-          2
-        ],
-        [
-          "ttwineun",
-          2
-        ],
-        [
-          "geu",
-          2
-        ],
-        [
-          "wie",
-          2
+          "michyeobeorineun",
+          1
         ]
       ],
       "top_lebih": [
         [
-          "and",
-          5
+          "o",
+          40
         ],
         [
-          "your",
-          4
+          "jeongsukhae",
+          1
         ],
         [
-          "hands",
-          4
+          "michyeo",
+          1
         ],
         [
-          "style",
-          3
-        ],
-        [
-          "it",
-          3
-        ],
-        [
-          "clap",
-          3
-        ],
-        [
-          "drink",
-          3
-        ],
-        [
-          "some",
-          3
-        ],
-        [
-          "moet",
-          3
-        ],
-        [
-          "psy",
-          2
+          "beorineun",
+          1
         ]
       ],
-      "cuplikan_lokal": "[Chorus: Psy]\nAreumdawo sarangseureowo\nGeurae neo, hey, geurae baro neo, hey\nAreumdawo sarangseureowo\nGeurae neo, hey geurae baro neo, hey\nJigeumbuteo gal dekkaji gabolkka\nOp, op, op, op\nOppa Gangnam Style\n[Verse 3: 2 Chainz]\nYou sexy and you know it\nClap your hands, drink some Moet\nBallin so hard, but we don't need no refs\nI took the elevator and used no steps\nYou think you sexy baby, put your hands high\nI'm the bomb baby, landmine\nAnd I like shoppin' in my spare time\nYou sexy and you know it\nC",
+      "cuplikan_lokal": "[Chorus]\nOppan gangnam seutail, uh\nGangnam seutail\nO, o, o, o, oppan gangnam seutail, uh\nGangnam seutail\nO, o, o, o, oppan gangnam seutail\nEh, sexy lady\nO, o, o, o, oppan gangnam seutail\nEh, sexy lady\nO, o, o, o (Eh-eh-eh, eh-eh-eh)\n[Verse 2]\nJeongsukhae boijiman nol ttaen noneun yeoja\nIttaeda sipeumyeon mukkeotdeon meori puneun yeoja\nGaryeotjiman wenmanhan nochulboda yahan yeoja\nGeureon gamgakjeogin yeoja\n[Refrain]\nNaneun sanai\nJeomjana boijiman nol ttaen noneun sanai\nTtaega doemyeon wanjeon mi",
       "cuplikan_manusia": "[Verse 2]\nJeongsukae boijiman nol ttaen noneun yeoja\nIttaeda sipeumyeon mukkeotdeon meori puneun yeoja\nGaryeotjiman wenmanhan nochulboda yahan yeoja\nGeureon gamgakjeogin yeoja\n[Refrain]\nNaneun sanai\nJeomjana boijiman nol ttaen noneun sanai\nTtaega doemyeon wanjeon michyeobeorineun sanai\nGeunyukboda sasangi ultungbultunghan sanai\nGeureon sanai\n[Pre-Chorus]\nAreumdawo, sarangseureowo\nGeurae, neo (Hey), geurae, baro neo (Hey)\nAreumdawo, sarangseureowo\nGeurae, neo (Hey), geurae, baro neo (Hey)\nJigeumb",
       "ref": "manusia",
       "lagu": "PSY - 강남스타일 (Gangnam Style) (Romanized)",
-      "asli_judul": "Gangnam Style (Diplo Remix)"
+      "asli_judul": "강남스타일 (Gangnam Style)"
     }
   ],
   "lewati": [
@@ -538,10 +466,14 @@
     "jumlah_ref_manusia": 6,
     "jumlah_ref_lokal_otomatis": 1,
     "jumlah_lewati": 1,
-    "recall_rata2": 0.865,
-    "precision_rata2": 0.825,
-    "recall_manusia_rata2": 0.842,
+    "recall_rata2": 0.952,
+    "precision_rata2": 0.908,
+    "recall_manusia_rata2": 0.944,
     "kata_hilang_paling_sering": [
+      [
+        "op",
+        24
+      ],
       [
         "oh",
         12
@@ -551,39 +483,11 @@
         10
       ],
       [
-        "seutail",
-        9
-      ],
-      [
-        "oppan",
-        7
-      ],
-      [
         "bap",
         6
       ],
       [
-        "nom",
-        6
-      ],
-      [
-        "naneun",
-        5
-      ],
-      [
-        "sanai",
-        5
-      ],
-      [
-        "uh",
-        5
-      ],
-      [
         "yes",
-        4
-      ],
-      [
-        "yeoja",
         4
       ],
       [
@@ -603,43 +507,67 @@
         2
       ],
       [
-        "boijiman",
-        2
-      ],
-      [
-        "nol",
-        2
-      ],
-      [
-        "ttaen",
-        2
-      ],
-      [
-        "noneun",
-        2
-      ],
-      [
-        "geureon",
-        2
-      ],
-      [
-        "ttwineun",
-        2
-      ],
-      [
-        "geu",
-        2
-      ],
-      [
-        "wie",
-        2
-      ],
-      [
         "ttakajiman",
         1
       ],
       [
         "ileun",
+        1
+      ],
+      [
+        "churakaetdeon",
+        1
+      ],
+      [
+        "gatyeo",
+        1
+      ],
+      [
+        "kkeunnaeya",
+        1
+      ],
+      [
+        "samchomyeon",
+        1
+      ],
+      [
+        "golla",
+        1
+      ],
+      [
+        "geollo",
+        1
+      ],
+      [
+        "verse",
+        1
+      ],
+      [
+        "2",
+        1
+      ],
+      [
+        "nollal",
+        1
+      ],
+      [
+        "eomneun",
+        1
+      ],
+      [
+        "immaseda",
+        1
+      ],
+      [
+        "manjokaji",
+        1
+      ],
+      [
+        "pogihalkka",
+        1
+      ],
+      [
+        "bwa",
         1
       ]
     ]

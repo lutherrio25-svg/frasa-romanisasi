@@ -2,7 +2,7 @@
   "kode": "hi",
   "nama": "Hindi (Devanagari)",
   "aksara": "Devanagari",
-  "catatan": "anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah)",
+  "catatan": "TERPASANG: aksharamukha IAST + PASCA-PROSES gaya kasual lirik — menang besar 0.465 -> 0.884",
   "seed": [
     "Arijit Singh तुम ही हो",
     "AP Dhillon Excuses",
@@ -42,8 +42,8 @@
       "kata_manusia": 227,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "J'kh'm aisa tune lgaya\n(divani, divani, divani, divani ho gi)\nMrhm aisa tune lgaya\n(ruhani, ruhani, ruhani, ruhani ho gi)\nPhcan mere isk' ki ab to\nPhcan mere isk' ki ab to\nRvani, rvani, rvani (rvani ho gi)\nHo, mshur mere isk' ki khani ho gi\n(khte haim ye divani mstani ho gi)\nHam, divani ham divani, divani ho gi\nMshur mere isk' ki khani ho gi\nJo jg ne na mani to maimne bhi thani\nKham thi maim dekho kham cli ai\nKhte haim ye divani mstani ho gi\nDivani ham divani, divani ho gi\nSb nur-nur sa bikhra h",
-      "cuplikan_manusia": "J'kh'm aisa tune lgaya\n(divani, divani, divani, divani ho gi)\nMrhm aisa tune lgaya\n(ruhani, ruhani, ruhani, ruhani ho gi)\nPhcan mere isk' ki ab to\nPhcan mere isk' ki ab to\nRvani, rvani, rvani (rvani ho gi)\nHo, mshur mere isk' ki khani ho gi\n(khte haim ye divani mstani ho gi)\nHam, divani ham divani, divani ho gi\nMshur mere isk' ki khani ho gi\nJo jg ne na mani to maimne bhi thani\nKham thi maim dekho kham cli ai\nKhte haim ye divani mstani ho gi\nDivani ham divani, divani ho gi\nSb nur-nur sa bikhra h",
+      "cuplikan_lokal": "Zak͟hm aisa tune lagaya\n(deewani, deewani, deewani, deewani ho gai)\nMarhm aisa tune lagaya\n(ruhani, ruhani, ruhani, ruhani ho gai)\nPahchan mere ishq ki ab to\nPahchan mere ishq ki ab to\nRawani, rawani, rawani (rawani ho gai)\nHo, mashhur mere ishq ki kahani ho gai\n(kahte hain ye deewani mastani ho gai)\nHan, deewani han deewani, deewani ho gai\nMashhur mere ishq ki kahani ho gai\nJo jag ne na maani to mainne bhi thaani\nKahan thi main dekho kahan chali aai\nKahte hain ye deewani mastani ho gai\nDeewani ",
+      "cuplikan_manusia": "Zak͟hm aisa tune lagaya\n(deewani, deewani, deewani, deewani ho gai)\nMarhm aisa tune lagaya\n(ruhani, ruhani, ruhani, ruhani ho gai)\nPahchan mere ishq ki ab to\nPahchan mere ishq ki ab to\nRawani, rawani, rawani (rawani ho gai)\nHo, mashhur mere ishq ki kahani ho gai\n(kahte hain ye deewani mastani ho gai)\nHan, deewani han deewani, deewani ho gai\nMashhur mere ishq ki kahani ho gai\nJo jag ne na maani to mainne bhi thaani\nKahan thi main dekho kahan chali aai\nKahte hain ye deewani mastani ho gai\nDeewani ",
       "ref": "lokal-otomatis",
       "lagu": "Deewani Mastani",
       "asli_judul": "Deewani Mastani"
@@ -61,114 +61,42 @@
       "asli_judul": "So High"
     },
     {
-      "recall": 0.465,
-      "precision": 0.5,
+      "recall": 0.884,
+      "precision": 0.95,
       "kata_manusia": 160,
       "top_hilang": [
-        [
-          "ishq",
-          27
-        ],
-        [
-          "kesariya",
-          5
-        ],
-        [
-          "saari",
-          3
-        ],
-        [
-          "rang",
-          3
-        ],
-        [
-          "jaaun",
-          3
-        ],
-        [
-          "main",
-          3
-        ],
-        [
-          "lagaun",
-          3
-        ],
-        [
-          "beete",
-          2
-        ],
-        [
-          "saara",
-          2
-        ],
         [
           "t",
           2
         ],
         [
-          "fikr",
-          2
-        ],
-        [
-          "mein",
-          2
-        ],
-        [
-          "manaun",
-          2
-        ],
-        [
-          "chanda",
+          "chhakoriyan",
           1
         ],
         [
-          "deewana",
+          "siyahi",
+          1
+        ],
+        [
+          "ri",
+          1
+        ],
+        [
+          "ra",
           1
         ]
       ],
       "top_lebih": [
         [
-          "isk'",
-          27
+          "chakoriyan",
+          1
         ],
         [
-          "kesriya",
-          5
-        ],
-        [
-          "sari",
-          3
-        ],
-        [
-          "rmg",
-          3
-        ],
-        [
-          "jaum",
-          3
-        ],
-        [
-          "maim",
-          3
-        ],
-        [
-          "lgaum",
-          3
-        ],
-        [
-          "storiyam",
-          2
-        ],
-        [
-          "bite",
-          2
-        ],
-        [
-          "sara",
-          2
+          "sihai",
+          1
         ]
       ],
-      "cuplikan_lokal": "[Pre-Chorus]\nCmda bhi divana hai tera\nJlti hai tujhse sari ckoriyam\nKajl ki sihai se likhi\nHai tune jane kitno ki love storiyam (Love storiyam)\n[Chorus]\nKesriya tera isk' hai, piya\nRmg jaum jo maim hath lgaum\nDin bite sara teri ph'ikr mem\nRain sari teri khair mnaum\nKesriya tera isk' hai, piya\nRmg jaum jo maim hath lgaum\nDin bite sara teri ph'ikr mem\nRain sari teri khair mnaum\n[Outro]\nKesriya tera isk' hai, piya, isk' hai, piya\nKesriya tera isk' hai, piya, isk' hai, piya\nPiya, isk' hai, piya, isk",
+      "cuplikan_lokal": "[Pre-Chorus]\nChanda bhi deewana hai tera\nJalti hai tujhse saari chakoriyan\nKajal ki sihai se likhi\nHai tune jaane kitno ki love storiyan (Love storiyan)\n[Chorus]\nKesariya tera ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara teri fikr mein\nRain saari teri khair manaun\nKesariya tera ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara teri fikr mein\nRain saari teri khair manaun\n[Outro]\nKesariya tera ishq hai, piya, ishq hai, piya\nKesariya tera ishq hai, piya, ishq hai, piya\n",
       "cuplikan_manusia": "[Pre-Chorus]\nChanda bhi deewana hai tera\nJalti hai tujhse saari chhakoriyan\nKajal ki siyahi se likhi\nHai tune jaane kitno ki love storiyan\n[Chorus]\nKesariya tera ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara tеri fikr mein\nRain saari teri khair manaun\nKesariya tеra ishq hai, piya\nRang jaaun jo main hath lagaun\nDin beete saara teri fikr mein\nRain saari teri khair manaun\n[Outro]\nKesariya tera ishq hai, piya, ishq hai, piya\nKesariya tera ishq hai, piya, ishq hai, piya\nPiya, ishq hai",
       "ref": "manusia",
       "lagu": "Pritam, Arijit Singh & Amitabh Bhattacharya - Kesariya (Romanized)",
@@ -194,68 +122,28 @@
     "jumlah_ref_manusia": 1,
     "jumlah_ref_lokal_otomatis": 3,
     "jumlah_lewati": 3,
-    "recall_rata2": 0.866,
-    "precision_rata2": 0.875,
-    "recall_manusia_rata2": 0.465,
+    "recall_rata2": 0.971,
+    "precision_rata2": 0.988,
+    "recall_manusia_rata2": 0.884,
     "kata_hilang_paling_sering": [
-      [
-        "ishq",
-        27
-      ],
-      [
-        "kesariya",
-        5
-      ],
-      [
-        "saari",
-        3
-      ],
-      [
-        "rang",
-        3
-      ],
-      [
-        "jaaun",
-        3
-      ],
-      [
-        "main",
-        3
-      ],
-      [
-        "lagaun",
-        3
-      ],
-      [
-        "beete",
-        2
-      ],
-      [
-        "saara",
-        2
-      ],
       [
         "t",
         2
       ],
       [
-        "fikr",
-        2
-      ],
-      [
-        "mein",
-        2
-      ],
-      [
-        "manaun",
-        2
-      ],
-      [
-        "chanda",
+        "chhakoriyan",
         1
       ],
       [
-        "deewana",
+        "siyahi",
+        1
+      ],
+      [
+        "ri",
+        1
+      ],
+      [
+        "ra",
         1
       ]
     ]

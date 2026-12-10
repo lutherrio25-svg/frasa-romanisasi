@@ -6,8 +6,20 @@ BAHASA = {
     "kode": "hi",
     "nama": "Hindi (Devanagari)",
     "aksara": "Devanagari",
-    "catatan": "anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah)",
+    "catatan": "TERPASANG: aksharamukha IAST + PASCA-PROSES gaya kasual lirik — menang besar 0.465 -> 0.884",
     "pelajaran": [
+        "2026-12-10: PASCA-PROSES GAYA MENANG — hipotesis 'diakritik' TERBUKTI "
+        "SEBAGIAN SALAH: output lama anyascii memang polos tapi RUSAK (isk', rmg, "
+        "maim, kesriya, Cmda), bukan IAST. Kini IAST (aksharamukha) dulu lalu "
+        "pasca-proses gaya: buang schwa bawaan (jalatI->jalti, fikra->fikr, "
+        "kAjala->kajal), vokal panjang kata-awal -> aa/ee HANYA bila kata berakhir "
+        "vokal (bIte->beete, jAne->jaane, sArI->saari, jAUm̐->jaaun; supaya "
+        "hAth->hath tetap 'hath'), ṃ/m̐->n, meṃ->mein, c->ch, v->w. "
+        "Bench: recall MANUSIA 0.465 -> 0.884, precision 0.875 -> 0.988 "
+        "(pasangan Kesariya, plafon pasangan = 0.884). Varian ejaan Indian-Lyrics-"
+        "Romanizer (ā->aa, ī->ee, ū->oo SELALU -> kesariyaa/lagaaoon) DITOLAK "
+        "bench: 0.558 vs 0.884. Sisa miss murni ejaan manusia (chhakoriyan, siyahi) "
+        "dan artefak teks ref ('tеri' beraksara Kiril -> token t, ri).",
         "2026-12-09: PASANGAN BENCH DIPERBAIKI — fallback cari_entri lama "
         "(relevansi>=0.5) menerima original yang tak nyambung (judul 'Valeti "
         "Daaru (Romanized)' -> lagu lain) sehingga diff vs lagu salah; kini "

@@ -159,18 +159,6 @@
       "asli_judul": "Life"
     },
     {
-      "recall": 1.0,
-      "precision": 1.0,
-      "kata_manusia": 665,
-      "top_hilang": [],
-      "top_lebih": [],
-      "cuplikan_lokal": "[Kuplet 3: Artem Morgunov]\nMuzyka uverennym pocherkom\nBity dorozhe bitkoina\nDeneg pochti kak u Rotshil'dov\nMy prosto imi ne pol'zuemsja\nSlava zastelil zaboristo\nNashi shpili ne v Solsberi\nZabrat'sja poprobuj-ka\nNash rep nachinaetsja tam\nGde konchaetsja logika\nKakoj nahuj «Kazus Kukotskogo»?\nPosmotri luchshe mul't pro Bubonika\nMihaelja Ende\nVse byvaet neploho i bez heppi-enda\nEzhe - eto «Den' D», a ne Rembo\nDMB, a ne DnD\nNash DNK - eto 200 rublej v karmane\nI shapochka morjaka na pljazhe v Anape\nR",
-      "cuplikan_manusia": "[Kuplet 3: Artem Morgunov]\nMuzyka uverennym pocherkom\nBity dorozhe bitkoina\nDeneg pochti kak u Rotshil'dov\nMy prosto imi ne pol'zuemsja\nSlava zastelil zaboristo\nNashi shpili ne v Solsberi\nZabrat'sja poprobuj-ka\nNash rep nachinaetsja tam\nGde konchaetsja logika\nKakoj nahuj «Kazus Kukotskogo»?\nPosmotri luchshe mul't pro Bubonika\nMihaelja Ende\nVse byvaet neploho i bez heppi-enda\nEzhe - eto «Den' D», a ne Rembo\nDMB, a ne DnD\nNash DNK - eto 200 rublej v karmane\nI shapochka morjaka na pljazhe v Anape\nR",
-      "ref": "lokal-otomatis",
-      "lagu": "Аутро (Outro KotA VI)",
-      "asli_judul": "Аутро (Outro KotA VI)"
-    },
-    {
       "recall": 0.897,
       "precision": 0.366,
       "kata_manusia": 135,
@@ -251,17 +239,21 @@
   ],
   "lewati": [
     {
+      "q": "Мот Я не буду",
+      "alasan": "teks asli tidak ketemu"
+    },
+    {
       "q": "Egor Kreed Зачем",
       "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 5,
+    "jumlah_lagu": 4,
     "jumlah_ref_manusia": 2,
-    "jumlah_ref_lokal_otomatis": 3,
-    "jumlah_lewati": 1,
-    "recall_rata2": 0.94,
-    "precision_rata2": 0.836,
+    "jumlah_ref_lokal_otomatis": 2,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.925,
+    "precision_rata2": 0.795,
     "recall_manusia_rata2": 0.851,
     "kata_hilang_paling_sering": [
       [

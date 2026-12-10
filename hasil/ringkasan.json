@@ -1,6 +1,6 @@
 {
-  "waktu": "2026-12-09 04:55:12",
-  "durasi_detik": 164.5,
+  "waktu": "2026-12-10 08:23:36",
+  "durasi_detik": 174.4,
   "bahasa": [
     {
       "kode": "ja",
@@ -53,33 +53,17 @@
       "kode": "zh",
       "nama": "Tionghoa (Mandarin)",
       "aksara": "Hanzi (Sederhana & Tradisional)",
-      "catatan": "pipeline penuh (jieba+pypinyin per-kata + apostrof)",
+      "catatan": "pipeline penuh (jieba+pypinyin:3 bentuk per run — per suku, per kata, bipartisi + apostrof)",
       "lagu": 5,
       "ref_manusia": 1,
       "ref_lokal": 4,
       "lewati": 2,
-      "recall": 0.896,
-      "recall_manusia": 0.479,
-      "precision": 0.943,
+      "recall": 0.926,
+      "recall_manusia": 0.628,
+      "precision": 0.901,
       "top_hilang": [
         [
-          "qin'ai",
-          4
-        ],
-        [
-          "zui",
-          2
-        ],
-        [
           "ooh",
-          2
-        ],
-        [
-          "xie",
-          2
-        ],
-        [
-          "shui",
           2
         ],
         [
@@ -91,8 +75,24 @@
           2
         ],
         [
-          "shang",
-          2
+          "verse",
+          1
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          "saina",
+          1
+        ],
+        [
+          "hepan",
+          1
+        ],
+        [
+          "zuo'an",
+          1
         ]
       ]
     },
@@ -105,10 +105,14 @@
       "ref_manusia": 6,
       "ref_lokal": 1,
       "lewati": 1,
-      "recall": 0.865,
-      "recall_manusia": 0.842,
-      "precision": 0.825,
+      "recall": 0.952,
+      "recall_manusia": 0.944,
+      "precision": 0.908,
       "top_hilang": [
+        [
+          "op",
+          24
+        ],
         [
           "oh",
           12
@@ -118,28 +122,24 @@
           10
         ],
         [
-          "seutail",
-          9
-        ],
-        [
-          "oppan",
-          7
-        ],
-        [
           "bap",
           6
         ],
         [
-          "nom",
-          6
+          "yes",
+          4
         ],
         [
-          "naneun",
-          5
+          "jang",
+          3
         ],
         [
-          "sanai",
-          5
+          "an",
+          3
+        ],
+        [
+          "dashi",
+          2
         ]
       ]
     },
@@ -148,13 +148,13 @@
       "nama": "Rusia",
       "aksara": "Cyrillic",
       "catatan": "TERPASANG: transliterate ISO9/GOST — menang benchmark0.764 -> 0.851",
-      "lagu": 5,
+      "lagu": 4,
       "ref_manusia": 2,
-      "ref_lokal": 3,
-      "lewati": 1,
-      "recall": 0.94,
+      "ref_lokal": 2,
+      "lewati": 2,
+      "recall": 0.925,
       "recall_manusia": 0.851,
-      "precision": 0.836,
+      "precision": 0.795,
       "top_hilang": [
         [
           "pet",
@@ -241,46 +241,34 @@
       "kode": "hi",
       "nama": "Hindi (Devanagari)",
       "aksara": "Devanagari",
-      "catatan": "anyascii (IAST DITOLAK benchmark:0.266 -> 0.207 kalah)",
+      "catatan": "TERPASANG: aksharamukha IAST + PASCA-PROSES gaya kasual lirik — menang besar 0.465 -> 0.884",
       "lagu": 4,
       "ref_manusia": 1,
       "ref_lokal": 3,
       "lewati": 3,
-      "recall": 0.866,
-      "recall_manusia": 0.465,
-      "precision": 0.875,
+      "recall": 0.971,
+      "recall_manusia": 0.884,
+      "precision": 0.988,
       "top_hilang": [
         [
-          "ishq",
-          27
-        ],
-        [
-          "kesariya",
-          5
-        ],
-        [
-          "saari",
-          3
-        ],
-        [
-          "rang",
-          3
-        ],
-        [
-          "jaaun",
-          3
-        ],
-        [
-          "main",
-          3
-        ],
-        [
-          "lagaun",
-          3
-        ],
-        [
-          "beete",
+          "t",
           2
+        ],
+        [
+          "chhakoriyan",
+          1
+        ],
+        [
+          "siyahi",
+          1
+        ],
+        [
+          "ri",
+          1
+        ],
+        [
+          "ra",
+          1
         ]
       ]
     },
@@ -336,21 +324,21 @@
       "nama": "Vietnam",
       "aksara": "Latin (Quốc ngữ, berdiakritik)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
-      "lagu": 4,
+      "lagu": 5,
       "ref_manusia": 0,
-      "ref_lokal": 4,
-      "lewati": 3,
-      "recall": 0.949,
+      "ref_lokal": 5,
+      "lewati": 2,
+      "recall": 0.948,
       "recall_manusia": null,
-      "precision": 0.949,
+      "precision": 0.95,
       "top_hilang": [
         [
           "i",
-          25
+          27
         ],
         [
           "au",
-          16
+          18
         ],
         [
           "ot",
@@ -359,6 +347,10 @@
         [
           "ung",
           10
+        ],
+        [
+          "oi",
+          9
         ],
         [
           "ieu",
@@ -370,10 +362,6 @@
         ],
         [
           "on",
-          5
-        ],
-        [
-          "en",
           5
         ]
       ]

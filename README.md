@@ -16,16 +16,16 @@ Catatan: Malay/Filipino/Portugis dll sudah alfabet Latin murni → tidak butuh r
 
 ## Bahasa (9 — persis aksara yang dideteksi pipeline)
 
-| File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench 2026-12-07) |
+| File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench 2026-12-10) |
 |---|---|---|---|
 | `ja.py` | Jepang | fugashi+POS+Hepburn (patokan tertinggi) | **0.826 / 0.839** (7 lagu) |
-| `ko.py` | Korea (Hangul) | korean-romanizer RR (0.695→0.730) | **0.842 / 0.825** (7 lagu) |
-| `zh.py` | Tionghoa | jieba+pypinyin per-kata | **0.479 / 0.943** (5 lagu; pasangan langka) |
-| `ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.836** (5 lagu) |
+| `ko.py` | Korea (Hangul) | korean-romanizer RR (0.695→0.730) | **0.944 / 0.908** (7 lagu) |
+| `zh.py` | Tionghoa | jieba+pypinyin,3 bentuk/run + apostrof | **0.628 / 0.901** (5 lagu; plafon pasangan) |
+| `ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.795** (4 lagu) |
 | `ar.py` | Arab | aksharamukha ISO233 (0.275→0.285) | **0.275 / 0.383** (7 lagu) — terendah (gap gaya) |
-| `hi.py` | Hindi (Devanagari) | anyascii (**IAST DITOLAK** benchmark 0.266→0.207) | **0.465 / 0.875** (4 lagu) |
+| `hi.py` | Hindi (Devanagari) | aksharamukha IAST + pasca-proses gaya (0.465→0.884) | **0.884 / 0.988** (4 lagu) |
 | `th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0.551 / 0.559** (7 lagu) |
-| `vi.py` | Vietnam (Latin) | mode `latin` (pass-through tanpa diakritik) | **0.949 / 0.949** (4 lagu) |
+| `vi.py` | Vietnam (Latin) | mode `latin` (pass-through tanpa diakritik) | **0.948 / 0.950** (5 lagu) |
 | `tr.py` | Turki (Latin) | mode `latin` | **0.738 / 0.850** (6 lagu) |
 
 Backend per-aksara hanya dipasang **setelah menang benchmark vs manusia**
@@ -93,7 +93,15 @@ anyascii, pykakasi).
 
 - **Pasangan ketat (2026-12-09)**: original benchmark wajib nyambung
   (>=1 kata judul / relevansi>=0.75) — sebelumnya fallback >=0.5 pernah
-  memasangkan lagu salah dan merusak recall (hi sempat0.266 -> kini0.465).
+  memasangkan lagu salah dan merusak recall (hi sempat0.266 ->0.465).
+
+- **Pasangan tanpa suffix versi (2026-12-10)**: judul roman vs original
+  dicocokkan juga dalam bentuk **tanpa `(Diplo Remix)`/`(Twin Version)`/
+  `(Fanchant Ver.)`**, relevansi fallback diukur terhadap **judul roman**
+  (bukan seed), ada pencarian original KEDUA memakai judul roman, dan entri
+  roman dengan relevansi <0.25 diabaikan. Bukti: Gangnam Style 0.344→0.953
+  (dulu salah ambil lirik remix), Cupid 0.453→0.868; ko 0.842→0.944.
+  Ini murni perbaikan **data bench**, bukan aturan romanisasi.
 
 - **recall** = kata romanisasi MANUSIA yang berhasil ditulis ulang oleh kita
 - **precision** = kata kita yang juga ada di teks manusia

@@ -2,7 +2,7 @@
   "kode": "zh",
   "nama": "Tionghoa (Mandarin)",
   "aksara": "Hanzi (Sederhana & Tradisional)",
-  "catatan": "pipeline penuh (jieba+pypinyin per-kata + apostrof)",
+  "catatan": "pipeline penuh (jieba+pypinyin:3 bentuk per run — per suku, per kata, bipartisi + apostrof)",
   "seed": [
     "周杰倫 告白氣球",
     "周杰倫 晴天",
@@ -25,28 +25,12 @@
   ],
   "diff": [
     {
-      "recall": 0.479,
-      "precision": 0.714,
+      "recall": 0.628,
+      "precision": 0.504,
       "kata_manusia": 141,
       "top_hilang": [
         [
-          "qin'ai",
-          4
-        ],
-        [
-          "zui",
-          2
-        ],
-        [
           "ooh",
-          2
-        ],
-        [
-          "xie",
-          2
-        ],
-        [
-          "shui",
           2
         ],
         [
@@ -55,10 +39,6 @@
         ],
         [
           "chorus",
-          2
-        ],
-        [
-          "shang",
           2
         ],
         [
@@ -88,51 +68,71 @@
         [
           "shou",
           1
+        ],
+        [
+          "yibei",
+          1
+        ],
+        [
+          "pinchang",
+          1
+        ],
+        [
+          "di",
+          1
+        ],
+        [
+          "mei",
+          1
+        ],
+        [
+          "liu",
+          1
         ]
       ],
       "top_lebih": [
         [
           "qin",
+          8
+        ],
+        [
+          "qin'aide",
           4
+        ],
+        [
+          "aide",
+          4
+        ],
+        [
+          "jing",
+          3
+        ],
+        [
+          "ge",
+          2
+        ],
+        [
+          "hui",
+          2
+        ],
+        [
+          "yong",
+          2
         ],
         [
           "aishang",
           2
         ],
         [
-          "daoge",
-          1
+          "tian",
+          2
         ],
         [
-          "zhinan",
-          1
-        ],
-        [
-          "zuigui",
-          1
-        ],
-        [
-          "xiangxie",
-          1
-        ],
-        [
-          "yue",
-          1
-        ],
-        [
-          "hui",
-          1
-        ],
-        [
-          "gaoza",
-          1
-        ],
-        [
-          "shi",
-          1
+          "ren",
+          2
         ]
       ],
-      "cuplikan_lokal": "[daoge]\nNi shuo ni youdian nan zhui\nXiang rang wo zhinan er tui\nLiwu bu xu tiao zuigui\nZhiyao xiangxie de luoye\nYingzao langman de yue hui\nBu haipa gaoza yiqie\nYongyou ni jiu yongyou quan shi jie\n[fuge]\nQin ai de aishang ni cong natian qi\nTianmi de hen qingyi\nQin ai de bie renxing ni de yanjing\nZai shuo wo yuanyi\nQin ai de aishang ni lian ai ri ji\nPiao xiangshui de huiyi\nYi zheng ping de mengjing quandou you ni\nJiaoban zai yiqi\n[weizou]\nQin ai de bie renxing ni de yanjing\nZai shuo wo yuanyi",
+      "cuplikan_lokal": "[dao ge daoge]\nNi shuo ni you dian nan zhui youdian\nXiang rang wo zhi nan er tui zhinan\nLi wu bu xu tiao zui gui liwu zuigui\nZhi yao xiang xie de luo ye zhiyao xiangxie luoye\nYing zao lang man de yue hui yingzao langman\nBu hai pa gao za yi qie haipa gaoza yiqie\nYong you ni jiu yong you yongyou quan shi jie quanshijie quan shijie quanshi jie\n[fu ge fuge]\nQin ai de ai shang ni qin'aide aishang qin aide qin'ai de cong na tian qi natian\nTian mi de hen qing yi tianmi qingyi\nQin ai de bie ren xing qin",
       "cuplikan_manusia": "[Verse 1]\nSāinà hépàn\nZuǒ'àn de kāfēi\nWǒ shǒu yībēi\nPǐncháng nǐ dì měi\nLiú xià chún yìn de zuǐ, ooh-ooh\nHuā diàn méiguī\nMíngzì xiě cuò shuí\nGàobái qìqiú\nFēngchuī dào duì jiē\nWéixiào zài tiānshàng fēi, huh, huh\n[Pre-Chorus]\nNǐ shuō nǐ yǒudiǎn nán zhuī\nXiǎng ràng wǒ zhī nán ér tuì\nLǐwù bù xū tiāo zuì guì\nZhǐyào xiāng xiè de luòyè\nYíngzào làngmàn de yuēhuì\nBù hàipà gǎo zá yīqiè\nYǒngyǒu nǐ jiù yǒngyǒu quán shìjiè\n[Chorus]\nQīn'ài de ài shàng nǐ\nCóng nèitiān qǐ\nTiánmì de hěn qīngyì\nQīn'ài de bié rènxì",
       "ref": "manusia",
       "lagu": "周杰倫 (Jay Chou) - 告白氣球 (Love Confession) (Romanized)",
@@ -141,11 +141,11 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 204,
+      "kata_manusia": 377,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[leqi jian zou]\n[daoge]\nWei ni qiao ke de na yitian hualuo de na yitian\nJiaoshi de na yijian wo zenme kan bujian?\nXiaoshi de xia yu tian wo hao xiang zai lin yibian\nMei xiangdao shiqu de yongqi wo hailiu zhu yeah\n(haoxiang zaiwen yibian) ni hui dengdai haishi likai?\n[fuge]\nGua feng zhe tian woshi guowo zhu ni shou\nDan pianpian yu jianjian dadao wo kan ni bujian\nHaiyao duojiu wo caineng zai ni shenbian?\nDengdao fangqing de natian yexu wohui bi jiao hao yidian\nCongqian cong qian youge ren ai ni he",
-      "cuplikan_manusia": "[leqi jian zou]\n[daoge]\nWei ni qiao ke de na yitian hualuo de na yitian\nJiaoshi de na yijian wo zenme kan bujian?\nXiaoshi de xia yu tian wo hao xiang zai lin yibian\nMei xiangdao shiqu de yongqi wo hailiu zhu yeah\n(haoxiang zaiwen yibian) ni hui dengdai haishi likai?\n[fuge]\nGua feng zhe tian woshi guowo zhu ni shou\nDan pianpian yu jianjian dadao wo kan ni bujian\nHaiyao duojiu wo caineng zai ni shenbian?\nDengdao fangqing de natian yexu wohui bi jiao hao yidian\nCongqian cong qian youge ren ai ni he",
+      "cuplikan_lokal": "[le qi jian zou leqi]\n[dao ge daoge]\nWei ni qiao ke de na yi tian yitian hua luo de na yi tian hualuo yitian\nJiao shi de na yi jian jiaoshi yijian wo zen me kan bu jian zenme bujian?\nXiao shi de xia yu tian xiaoshi xiayutian xia yutian xiayu tian wo hao xiang zai lin yi bian yibian\nMei xiang dao shi qu de yong qi wo hai liu zhu xiangdao shiqu yongqi hailiu yeah\n(hao xiang zai wen yi bian haoxiang zaiwen yibian) ni hui deng dai hai shi li kai dengdai haishi likai?\n[fu ge fuge]\nGua feng zhe tian w",
+      "cuplikan_manusia": "[le qi jian zou leqi]\n[dao ge daoge]\nWei ni qiao ke de na yi tian yitian hua luo de na yi tian hualuo yitian\nJiao shi de na yi jian jiaoshi yijian wo zen me kan bu jian zenme bujian?\nXiao shi de xia yu tian xiaoshi xiayutian xia yutian xiayu tian wo hao xiang zai lin yi bian yibian\nMei xiang dao shi qu de yong qi wo hai liu zhu xiangdao shiqu yongqi hailiu yeah\n(hao xiang zai wen yi bian haoxiang zaiwen yibian) ni hui deng dai hai shi li kai dengdai haishi likai?\n[fu ge fuge]\nGua feng zhe tian w",
       "ref": "lokal-otomatis",
       "lagu": "晴天 (Sunny Day)",
       "asli_judul": "晴天 (Sunny Day)"
@@ -153,11 +153,11 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 151,
+      "kata_manusia": 303,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo de reqing leng que\nNi chuxian zai woshi de mei yiye\n[daoge]\nNa bao man de daosui xingfu le zhege jijie\nEr ni de lianjia xiang tianli shutou de fanqie\nNi turan dui wo shuo qi li xiang de mingzi hen mei\nWo cike que zhi xiangqin wen ni juejiang de zui\n[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo",
-      "cuplikan_manusia": "[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo de reqing leng que\nNi chuxian zai woshi de mei yiye\n[daoge]\nNa bao man de daosui xingfu le zhege jijie\nEr ni de lianjia xiang tianli shutou de fanqie\nNi turan dui wo shuo qi li xiang de mingzi hen mei\nWo cike que zhi xiangqin wen ni juejiang de zui\n[fuge]\nYuxia zhengye wo de ai yichu jiu xiang yushui\nYuanzi luoye gen wo de sinian houhou yidie\nJiju shifei ye wu fa jiang wo",
+      "cuplikan_lokal": "[fu ge fuge]\nYu xia zheng ye yuxia zhengye wo de ai yi chu jiu xiang yu shui yichu yushui\nYuan zi luo ye yuanzi luoye gen wo de si nian hou hou yi die sinian houhou yidie\nJi ju shi fei ye wu fa jiang wo de re qing leng que jiju shifei wufajiang reqing wu fajiang wufa jiang\nNi chu xian zai wo shi de mei yi ye chuxian woshi yiye\n[dao ge daoge]\nNa bao man de dao sui nabaoman daosui na baoman nabao man xing fu le zhe ge ji jie xingfu zhege jijie\nEr ni de lian jia xiang tian li shu tou de fan qie lia",
+      "cuplikan_manusia": "[fu ge fuge]\nYu xia zheng ye yuxia zhengye wo de ai yi chu jiu xiang yu shui yichu yushui\nYuan zi luo ye yuanzi luoye gen wo de si nian hou hou yi die sinian houhou yidie\nJi ju shi fei ye wu fa jiang wo de re qing leng que jiju shifei wufajiang reqing wu fajiang wufa jiang\nNi chu xian zai wo shi de mei yi ye chuxian woshi yiye\n[dao ge daoge]\nNa bao man de dao sui nabaoman daosui na baoman nabao man xing fu le zhe ge ji jie xingfu zhege jijie\nEr ni de lian jia xiang tian li shu tou de fan qie lia",
       "ref": "lokal-otomatis",
       "lagu": "七里香 (Common Jasmine Orange)",
       "asli_judul": "七里香 (Common Jasmine Orange)"
@@ -165,11 +165,11 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 140,
+      "kata_manusia": 307,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[daoge]\nYuzhou bang bo er lengmo\nWomen de ai weixiao que shanshuo\nDianbo que ruci wangwo\n[fuge]\nYuanfen rang women xiangyu luanshi yiwai\nMingyun que yao women weinan zhong xiang'ai\nYe xu wei lai yaoyuan zai guangnian zhiwai\nWoyuan shouhou weizhi liwei ni dengdai\nWo mei xiangdao wei le ni woneng fengkuang dao\nShanbeng haixiao meiyou ni genben buxiang tao\nWo de danao wei le ni yijing fengkuang dao\nMaibo xintiao meiyou ni genben bu zhongyao\n[guodu]\nYexu hangdao yiwai shi xing bulai de meng\nLuanshi ",
-      "cuplikan_manusia": "[daoge]\nYuzhou bang bo er lengmo\nWomen de ai weixiao que shanshuo\nDianbo que ruci wangwo\n[fuge]\nYuanfen rang women xiangyu luanshi yiwai\nMingyun que yao women weinan zhong xiang'ai\nYe xu wei lai yaoyuan zai guangnian zhiwai\nWoyuan shouhou weizhi liwei ni dengdai\nWo mei xiangdao wei le ni woneng fengkuang dao\nShanbeng haixiao meiyou ni genben buxiang tao\nWo de danao wei le ni yijing fengkuang dao\nMaibo xintiao meiyou ni genben bu zhongyao\n[guodu]\nYexu hangdao yiwai shi xing bulai de meng\nLuanshi ",
+      "cuplikan_lokal": "[dao ge daoge]\nYu zhou bang bo er leng mo yuzhou lengmo\nWo men de ai wei xiao que shan shuo women weixiao shanshuo\nDian bo dianbo que ru ci wang wo ruci wangwo\n[fu ge fuge]\nYuan fen rang wo men xiang yu luan shi yi wai yuanfen women xiangyu luanshi yiwai\nMing yun que yao wo men wei nan zhong xiang ai mingyun women weinan xiang'ai\nYe xu wei lai yao yuan zai guang nian zhi wai xuweilai yaoyuan guangnian zhiwai xu weilai xuwei lai\nWo yuan shou hou wei zhi li wei ni deng dai woyuan shouhou weizhi li",
+      "cuplikan_manusia": "[dao ge daoge]\nYu zhou bang bo er leng mo yuzhou lengmo\nWo men de ai wei xiao que shan shuo women weixiao shanshuo\nDian bo dianbo que ru ci wang wo ruci wangwo\n[fu ge fuge]\nYuan fen rang wo men xiang yu luan shi yi wai yuanfen women xiangyu luanshi yiwai\nMing yun que yao wo men wei nan zhong xiang ai mingyun women weinan xiang'ai\nYe xu wei lai yao yuan zai guang nian zhi wai xuweilai yaoyuan guangnian zhiwai xu weilai xuwei lai\nWo yuan shou hou wei zhi li wei ni deng dai woyuan shouhou weizhi li",
       "ref": "lokal-otomatis",
       "lagu": "光年之外 (Light Years Away)",
       "asli_judul": "光年之外 (Light Years Away)"
@@ -177,11 +177,11 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 67,
+      "kata_manusia": 156,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[fuge]\nTuran hao xiang ni ni hui zai nali\nGuode kuaile huo weiqu\nTuran hao xiang ni turan fengli de huiyi\nTuran mohu de yanjing\n[weizou]\nZuipa kongqi turan anjing\nZui pa pengyou turan de guanxin\nZuipa huiyi turan fangun jiaotong bu pingxi\nZui pa turan tingdao ni de xiaoxi\nZui pa cisheng yijing juexin ziji guo mei you ni\nQue you turan tingdao ni de xiaoxi",
-      "cuplikan_manusia": "[fuge]\nTuran hao xiang ni ni hui zai nali\nGuode kuaile huo weiqu\nTuran hao xiang ni turan fengli de huiyi\nTuran mohu de yanjing\n[weizou]\nZuipa kongqi turan anjing\nZui pa pengyou turan de guanxin\nZuipa huiyi turan fangun jiaotong bu pingxi\nZui pa turan tingdao ni de xiaoxi\nZui pa cisheng yijing juexin ziji guo mei you ni\nQue you turan tingdao ni de xiaoxi",
+      "cuplikan_lokal": "[fu ge fuge]\nTu ran hao xiang ni turan haoxiangni hao xiangni haoxiang ni ni hui zai na li nali\nGuo de kuai le huo wei qu guode kuaile weiqu\nTu ran hao xiang ni turan haoxiangni hao xiangni haoxiang ni tu ran feng li de hui yi turan fengli huiyi\nTu ran mo hu de yan jing turan mohu yanjing\n[wei zou weizou]\nZui pa kong qi tu ran an jing zuipa kongqi turan anjing\nZui pa peng you tu ran de guan xin pengyou turan guanxin\nZui pa hui yi zuipa huiyi tu ran fan gun jiao tong bu ping xi turan fangun jiaot",
+      "cuplikan_manusia": "[fu ge fuge]\nTu ran hao xiang ni turan haoxiangni hao xiangni haoxiang ni ni hui zai na li nali\nGuo de kuai le huo wei qu guode kuaile weiqu\nTu ran hao xiang ni turan haoxiangni hao xiangni haoxiang ni tu ran feng li de hui yi turan fengli huiyi\nTu ran mo hu de yan jing turan mohu yanjing\n[wei zou weizou]\nZui pa kong qi tu ran an jing zuipa kongqi turan anjing\nZui pa peng you tu ran de guan xin pengyou turan guanxin\nZui pa hui yi zuipa huiyi tu ran fan gun jiao tong bu ping xi turan fangun jiaot",
       "ref": "lokal-otomatis",
       "lagu": "突然好想你 (Suddenly I Miss You)",
       "asli_judul": "突然好想你 (Suddenly I Miss You)"
@@ -202,28 +202,12 @@
     "jumlah_ref_manusia": 1,
     "jumlah_ref_lokal_otomatis": 4,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.896,
-    "precision_rata2": 0.943,
-    "recall_manusia_rata2": 0.479,
+    "recall_rata2": 0.926,
+    "precision_rata2": 0.901,
+    "recall_manusia_rata2": 0.628,
     "kata_hilang_paling_sering": [
       [
-        "qin'ai",
-        4
-      ],
-      [
-        "zui",
-        2
-      ],
-      [
         "ooh",
-        2
-      ],
-      [
-        "xie",
-        2
-      ],
-      [
-        "shui",
         2
       ],
       [
@@ -232,10 +216,6 @@
       ],
       [
         "chorus",
-        2
-      ],
-      [
-        "shang",
         2
       ],
       [
@@ -264,6 +244,26 @@
       ],
       [
         "shou",
+        1
+      ],
+      [
+        "yibei",
+        1
+      ],
+      [
+        "pinchang",
+        1
+      ],
+      [
+        "di",
+        1
+      ],
+      [
+        "mei",
+        1
+      ],
+      [
+        "liu",
         1
       ]
     ]

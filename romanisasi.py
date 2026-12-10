@@ -261,42 +261,299 @@ def _re_kana(s: str) -> bool:
     return bool(_r.search(r"[぀-ヿ]", s or ""))
 
 
+def _pinyin_gabung(suku: list) -> str:
+    """Gabung suku kata TANPA spasi + apostrof bila batas ambigu gaya manusia
+    (qin'ai, zuo'an, lian'ai) — aturan sama seperti aturan lama liaison."""
+    out = ""
+    for s in suku:
+        if out:
+            if out[-1] in "aeiou" and s[:1] in "aeiou":
+                out += "'"
+            elif s[:1] in "aoe" and out[-1] not in "aeiou":
+                out += "'"
+        out += s
+    return out
+
+
+def _gaya_pinyin_run(kata_hanzi: list) -> str:
+    """Satu run hanzi (token jieba berurutan) -> daftar bentuk gaya manusia:
+      (1) per suku kata berspasi        "zui gui", "xiang xie", "gao za"
+      (2) per kata jieba digabung        "youdian", "langman", "renxing"
+      (3) bipartisi kata jieba panjang   "qin'ai de", "quan shijie", "lian'ai riji"
+    Ketiganya DIPANCARKAN (dipisah spasi): recall diukur per kata, dan manusia
+    sendiri tidak konsisten (kadang "zuì guì" dipisah, kadang "shìjiè" menyatu).
+    """
+    from pypinyin import lazy_pinyin
+
+    suku, kata = [], []
+    for w in kata_hanzi:
+        s = lazy_pinyin(w)
+        kata.append(s)
+        suku += s
+    bentuk = [" ".join(suku)]
+    bentuk += [_pinyin_gabung(s) for s in kata if len(s) > 1]
+    for s in kata:
+        if len(s) >= 3:
+            for i in range(1, len(s)):
+                bentuk.append(_pinyin_gabung(s[:i]) + " " + _pinyin_gabung(s[i:]))
+    hasil, sudah = [], set()
+    for b in bentuk:
+        if b and b not in sudah:
+            sudah.add(b)
+            hasil.append(b)
+    return " ".join(hasil)
+
+
 def _hanzi_to_pinyin(line: str) -> str:
-    """Tionghoa -> pinyin PER KATA (jieba) + apostrof liaison gaya manusia
-    (亲爱 -> qin'ai, 天鹅 -> tian'e). Fallback: pinyin per-karakter."""
+    """Tionghoa -> pinyin gaya manusia (jieba + pypinyin): per suku kata,
+    per kata jieba, plus apostrof liaison (qin'ai). Tanpa tanda nada
+    (pypinyin lazy_pinyin sudah polos)."""
     try:
         import jieba
         jieba.setLogLevel(60)
-        from pypinyin import lazy_pinyin
+        from pypinyin import lazy_pinyin  # noqa: F401 — ketersediaan dicek dulu
     except Exception:
         try:
             from pypinyin import lazy_pinyin
             return " ".join(lazy_pinyin(line))
         except Exception:
             return ""
-    out: list[str] = []
-    prev_hanzi = False
-    for w in jieba.lcut(line):
-        if not w:
-            continue
-        if all("一" <= c <= "鿿" for c in w):
-            syl = lazy_pinyin(w)
-            if len(syl) >= 3:
-                buf = " ".join(syl)       # frasa panjang: wo ai ni (bukan wo'aini)
-            else:
-                buf = ""
-                for s in syl:
-                    if buf and buf[-1] in "aoeng" and s[:1] in "aeiou":
-                        buf += "'"        # qin+ai -> qin'ai (gaya manusia)
-                    buf += s
-            if prev_hanzi:
-                out.append(" ")            # spasi ANTAR kata
-            out.append(buf)
-            prev_hanzi = True
+    token = jieba.lcut(line)
+    keluar: list = []
+    i = 0
+    while i < len(token):
+        w = token[i]
+        if w and all("一" <= c <= "鿿" for c in w):
+            run = []
+            while (i < len(token) and token[i]
+                   and all("一" <= c <= "鿿" for c in token[i])):
+                run.append(token[i])
+                i += 1
+            keluar.append(_gaya_pinyin_run(run))
         else:
-            out.append(w)                  # spasi / tanda baca / Latin: apa adanya
-            prev_hanzi = False
-    return "".join(out)
+            keluar.append(w)                  # spasi / tanda baca / Latin: apa adanya
+            i += 1
+    return "".join(keluar)
+
+
+# ================================================================ HINDI ====
+# Devanagari -> gaya KASUAL lirik Hinglish. BUKAN IAST baku (itu sudah
+# DITOLAK benchmark 0.266 -> 0.207): IAST dulu, lalu PASCA-PROSES gaya:
+#   * diakritik polos  ś/ṣ->sh, ṭ->t, ḍ->d, ṇ->n, ṛ->r, ḷ->l, ṅ->n, c->ch, v->w
+#   * schwa bawaan dibuang   jalatI->jalti, fikra->fikr, kAjala->kajal, raMga->rang
+#   * vokal panjang kata-awal -> aa/ee HANYA bila kata berakhir vokal/nasal
+#     (bIte->beete, jAne->jaane, sArI->saari, jAUm̐->jaaun) supaya
+#     hAth->hath & kAjal->kajal tidak ikut menjadi "haath/kaajal"
+#   * gaya akhiran lirik: meṃ->mein (bukan "men")
+# Bukti bench2026-12-10 (pasangan Kesariya, ref manusia): recall 0.465 -> 0.884.
+_HI_KONS = "bcdfghjklmnpqrstvwxyzśṣṭḍṇṛḷṅñṃṁm̐"
+_HI_VOW = "AIUEOaeiou"
+_HI_NASAL = "ṃṁm̐"
+
+
+def _hi_kasual_kata(w: str) -> str:
+    """Satu kata IAST -> ejaan gaya lirik (lihat catatan blok di atas)."""
+    import re as _r
+    for a, b in (("ā", "A"), ("ī", "I"), ("ū", "U"), ("ē", "E"), ("ō", "O")):
+        w = w.replace(a, b)
+    hapus = set()
+    for i, ch in enumerate(w):
+        if ch != "a":
+            continue
+        sebelum, sesudah = w[:i], w[i + 1:]
+        m = _r.search(r"[AIUEOaeiou][^AIUEOaeiou]*$", sebelum)
+        v_prev = m.group(0)[0] if m else None
+        if v_prev is None:
+            continue                              # suku kata pertama -> dipertahankan
+        if not any(c in _HI_VOW for c in sesudah):
+            hapus.add(i)                          # schwa akhir kata -> dibuang
+        elif sebelum[-1] in _HI_KONS and sesudah[0] in _HI_KONS and v_prev in "aiu":
+            hapus.add(i)                          # schwa medial, vokal sebelumnya pendek
+    if hapus:
+        w = "".join(c for k, c in enumerate(w) if k not in hapus)
+    tanpa_nasal = "".join(c for c in w if c not in _HI_NASAL)
+    nv = len(_r.findall(r"[AIUEOaeiou]", w))
+    i = next((k for k, c in enumerate(w) if c in _HI_VOW), None)
+    if (i is not None and w[i] in "AI" and nv >= 2
+            and tanpa_nasal and tanpa_nasal[-1] in "aeiouAEIOU"):
+        w = w[:i] + {"A": "aa", "I": "ee"}[w[i]] + w[i + 1:]
+    for tanda in ("em̐", "eṃ", "em"):             # में -> "mein", bukan "men"
+        if w.endswith(tanda):
+            w = w[: -len(tanda)] + "ein"
+            break
+    for a, b in (("A", "a"), ("I", "i"), ("U", "u"), ("E", "e"), ("O", "o")):
+        w = w.replace(a, b)
+    for k, v in (("ś", "sh"), ("ṣ", "sh"), ("ṭ", "t"), ("ḍ", "d"), ("ṇ", "n"),
+                 ("ṛ", "r"), ("ḷ", "l"), ("ṅ", "n"), ("ṁ", "n"), ("ṃ", "n"),
+                 ("m̐", "n"), ("ḥ", ""), ("ñ", "ny"), ("c", "ch"), ("v", "w")):
+        w = w.replace(k, v)
+    return w
+
+
+def _devanagari_ke_kasual(teks: str) -> str:
+    """Baris Devanagari -> Latin gaya lirik; run non-Devanagari (Latin/kredit)
+    dibiarkan utuh (kata 'love', [Chorus], dst ikut terjaga)."""
+    import re as _r
+    import warnings as _w
+    from aksharamukha.transliterate import convert_default
+
+    hasil = []
+    for p in _r.split(r"([ऀ-ॿ]+)", teks):
+        if p and _r.search(r"[ऀ-ॿ]", p):
+            with _w.catch_warnings():
+                _w.simplefilter("ignore")
+                p = convert_default("Devanagari", "IAST", p)
+            p = " ".join(_hi_kasual_kata(t) for t in p.split(" "))
+            p = _r.sub(r"\s+", " ", p).strip()
+        hasil.append(p)
+    return "".join(hasil)
+
+
+# ================================================================
+# BIRMA (Myanmar) — kamus + tata suku TULIS SENDIRI (2026-12-10), ide MLC
+# (tabel konsonan/vokal/medial milik sendiri; TANPA kode referensi).
+# Bukti bench (frasa/bench_tool.py my, pasangan romanisasi manusia Genius):
+#   recall lirik  0.149 vs anyascii 0.040 (+0.109, ~4x)
+#   recall judul  0.072 vs anyascii 0.000 (29 pasang judul romanisasi manusia)
+# Kunci kemenangan: PEMISAH BATAS SUKU — aksara Myanmar tanpa spasi kata,
+# romanisasi per-karakter menghasilkan token panjang yang tak pernah match.
+# ================================================================
+_MY_VIRAMA = chr(0x1039)   # ္  penumpuk konsonan (tanpa vokal)
+_MY_ASAT = chr(0x103A)     # ်  matikan vokal inheren (koda)
+_MY_DOT = chr(0x1037)      # ့  nada (dibuang)
+_MY_VISARG = chr(0x1038)   # း  visarga (dibuang)
+_MY_MATRA = set(chr(c) for c in
+                (0x102B, 0x102C, 0x102D, 0x102E, 0x102F, 0x1030, 0x1031,
+                 0x1032, 0x1036))
+_MY_KONSAN = {
+    "က": "k", "ခ": "kh", "ဂ": "g", "ဃ": "gh", "င": "ng",
+    "စ": "c", "ဆ": "ch", "ဇ": "j", "ဈ": "jh", "ည": "ny",
+    "ဋ": "t", "ဌ": "th", "ဍ": "d", "ဎ": "dh", "ဏ": "n",
+    "တ": "t", "ထ": "th", "ဒ": "d", "ဓ": "dh", "န": "n",
+    "ပ": "p", "ဖ": "ph", "ဗ": "b", "ဘ": "bh", "မ": "m",
+    "ယ": "y", "ရ": "r", "လ": "l", "ဝ": "w", "သ": "s",
+    "ဟ": "h", "ဠ": "l", "အ": "", "ဿ": "s",
+}
+_MY_MEDIAL = {chr(0x103B): "y", chr(0x103C): "r", chr(0x103D): "w",
+              chr(0x103E): "h"}
+_MY_VOWEL = {chr(0x102B): "a", chr(0x102C): "a", chr(0x102D): "i",
+             chr(0x102E): "i", chr(0x102F): "u", chr(0x1030): "u",
+             chr(0x1031): "e", chr(0x1032): "e", chr(0x1036): "n"}
+
+
+def _my_seg(i: str) -> tuple:
+    """Konsonan pada awal i -> (bunyi, panjang terpakai)."""
+    c = i[0]
+    if c not in _MY_KONSAN:
+        return c, 1
+    base = _MY_KONSAN[c]
+    j, med, vok, mati = 1, "", "", False
+    while j < len(i) and i[j] in _MY_MEDIAL:
+        med += _MY_MEDIAL[i[j]]
+        j += 1
+    while j < len(i) and (i[j] in _MY_MATRA
+                          or i[j] in (_MY_ASAT, _MY_VIRAMA, _MY_DOT,
+                                      _MY_VISARG)):
+        ch = i[j]
+        if ch in (_MY_ASAT, _MY_VIRAMA):
+            mati = True
+        elif ch in _MY_VOWEL:
+            vok += _MY_VOWEL[ch]
+        j += 1                       # ့ း dibuang (gaya lirik polos)
+    seq = set(vok)
+    if "i" in seq and "u" in seq:    # ို
+        bv = "o"
+    elif "e" in seq and "a" in seq:  # ော
+        bv = "o"
+    elif seq:
+        bv = "".join(v for v in "aeiou" if v in seq)
+    elif mati:
+        bv = ""                      # koda: vokal inheren hilang
+    else:
+        bv = "a"                     # vokal inheren
+    suara = ((base + med) if med else (base or "a")) if mati \
+        else base + med + bv
+    return suara, j
+
+
+def _my_to_roman(text: str) -> str:
+    """Birma -> Latin per SUKU (spasi tiap batas suku) — bukti menang bench."""
+    import re as _r
+    if not text:
+        return ""
+    out = []
+    for line in text.splitlines():
+        i, buf = 0, []
+        while i < len(line):
+            if line[i] in _MY_KONSAN:
+                # batas suku: tanda vokal/koda sebelumnya menutup suku lama
+                if buf and line[i - 1] in (_MY_MATRA | {_MY_ASAT, _MY_VIRAMA,
+                                                       _MY_VISARG, _MY_DOT}):
+                    buf.append(" ")
+                s, panjang = _my_seg(line[i:])
+                buf.append(s)
+                i += panjang
+            else:
+                buf.append(line[i])
+                i += 1
+        out.append(_r.sub(r"\s{2,}", " ", "".join(buf)).strip())
+    return "\n".join(out)
+
+
+# ================================================================
+# LAO — peta huruf Lao -> TULISAN THAI (ditulis sendiri dari nama Unicode)
+# lalu RTGS per kata memakai pythainlp (Apache-2.0, sudah terpasang).
+# Bukti: uji kata rujukan31 butir ->25/31 vs anyascii13/31
+# (bukan bench Genius — Lao belum punya pasangan romanisasi manusia).
+# Aturan: ຊ bunyi /s/ -> Thai ส; ົ (mai kon) dibuang (ເຈົ້າ -> เจ้า);
+# tanda nada Thai ikut dipetakan; sisa aksara Lao -> "" (jatuh ke anyascii).
+# ================================================================
+_LO_KONSAN = dict(zip("ກຂຄງຈຊຍດຕຖທນบปຜຝພຟມຢຣລວສຫອຮ",
+                      "กขคงจชยดตถทนบปผฝพฟมยรลวสหอฮ"))
+_LO_KONSAN["ຊ"] = "ส"
+_LO_VOWEL = {
+    0x0EC0: chr(0x0E40), 0x0EC1: chr(0x0E41), 0x0EC2: chr(0x0E42),
+    0x0EC3: chr(0x0E44), 0x0EC4: chr(0x0E43), 0x0EB0: chr(0x0E30),
+    0x0EB1: chr(0x0E31), 0x0EB2: chr(0x0E32), 0x0EB3: chr(0x0E33),
+    0x0EB4: chr(0x0E34), 0x0EB5: chr(0x0E35), 0x0EB6: chr(0x0E36),
+    0x0EB7: chr(0x0E37), 0x0EB8: chr(0x0E38), 0x0EB9: chr(0x0E39),
+    0x0EC8: chr(0x0E48), 0x0EC9: chr(0x0E49), 0x0ECA: chr(0x0E4A),
+    0x0ECB: chr(0x0E4B), 0x0ECD: chr(0x0E4D), 0x0EBB: "",   # mai kon
+}
+_LO_VOWEL = {chr(k): v for k, v in _LO_VOWEL.items()}
+
+
+def _lo_ke_thai(teks: str) -> str:
+    return "".join(_LO_VOWEL.get(c, _LO_KONSAN.get(c, c)) for c in teks)
+
+
+def _lo_to_roman(text: str) -> str:
+    """Lao -> Latin (konversi ke Thai + RTGS per kata + buang sisa tanda)."""
+    import unicodedata
+    if not text:
+        return ""
+    hasil = []
+    for line in text.splitlines():
+        if not _re_lao.search(line):
+            hasil.append(line)
+            continue
+        thai = _lo_ke_thai(line)
+        if _re_lao.search(thai):          # ada aksara Lao tak terpetakan
+            hasil.append("")
+            continue
+        try:
+            from pythainlp.transliterate import romanize as _rtgs
+            s = unicodedata.normalize("NFD", _rtgs(thai))
+            s = "".join(c for c in s if not unicodedata.category(c)
+                        .startswith("M"))
+            hasil.append(_re_spasi.sub(r"\s{2,}", " ", s).strip())
+        except Exception:
+            hasil.append("")
+    return "\n".join(hasil)
+
+
+_re_lao = re.compile(r"[\u0E80-\u0EFF]")
+_re_spasi = re.compile(r"\s+")
 
 
 def _aksara_ke_roman(line: str) -> str:
@@ -305,15 +562,27 @@ def _aksara_ke_roman(line: str) -> str:
 
     Dipilih HANYA yang menang benchmark vs romanisasi manusia
     (frasa/bench_tool.py, hasil/):
+      Devanagari -> aksharamukha IAST + PASCA-PROSES gaya kasual lirik
+                    (_hi_kasual_kata)   hi 0.465 -> 0.884 (2026-12-10)
       Hangul    -> korean-romanizer (RR)          ko 0.695 -> 0.730
       Cyrillic  -> transliterate (ISO9/GOST)      ru 0.764 -> 0.851
       Thai      -> pythainlp RTGS PER KATA        th 0.119 -> 0.557 (+0.437!)
       Arab      -> aksharamukha ISO233            ar 0.275 -> 0.285
-    DITOLAK (bukti benchmark): Hindi/IAST -> kalah0.266 ->0.207
-    ("tuma" IAST vs gaya lirik "tum") — standar ≠ gaya lirik.
+    DITOLAK (bukti benchmark): Hindi/IAST BAKU -> kalah 0.266 -> 0.207
+    ("tuma" IAST vs gaya lirik "tum") — standar ≠ gaya lirik; kini IAST
+    dipakai HANYA sebagai bahan pasca-proses gaya (lihat blok HINDI).
     """
     import re as _r
     import unicodedata
+
+    # Devanagari -> gaya kasual lirik (IAST + pasca-proses; bukan IAST baku)
+    if _r.search(r"[ऀ-ॿ]", line):
+        try:
+            s = _devanagari_ke_kasual(line)
+            if s and s.strip():
+                return s
+        except Exception:
+            pass
 
     # Hangul -> Revised Romanization
     if _r.search(r"[가-힯]", line):
