@@ -102,4 +102,6 @@ python kamus-terjemahan/tests/test_kamus_latin_id.py         # OK (15 tes)
 - `edda9a1` — fix(kamus-ms): koreksi 4 entri salah + meta `catatan_koreksi_bench`
   (commit terpisah, sesuai prinsip)
 - `78059ae` — feat(bench): `bench_kamus.py` + `_bench_kata.txt` + `_bench_referensi.txt` + `_bench_hasil.json`
-- laporan ini: commit `docs(hasil)` berikutnya (lihat `git log`)
+- `83f50f2` — docs(hasil): laporan ini
+- `2f6bd88` — docs(kamus-ms): rapikan hitungan meta (19 + 1 nuansa + 4)
+- commit penyempurnaan laporan terakhir: lihat `git log -1`
