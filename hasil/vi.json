@@ -23,18 +23,9 @@
       "awal_baris_kapital": 1.0
     },
     {
-      "lagu": "Remember Me",
-      "baris": 34,
-      "kata_per_baris": 10.79,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 0,
-      "awal_baris_kapital": 1.0
-    },
-    {
-      "lagu": "Tóc Ngắn Ngắn",
-      "baris": 58,
-      "kata_per_baris": 9.34,
+      "lagu": "Lạc Trôi",
+      "baris": 48,
+      "kata_per_baris": 7.96,
       "macron": 0,
       "spasi_sebelum_tanda": 0,
       "apostrof_curly": 0,
@@ -149,210 +140,81 @@
       "asli_judul": "Chạy Ngay Đi"
     },
     {
-      "recall": 0.909,
-      "precision": 0.909,
-      "kata_manusia": 368,
+      "recall": 0.95,
+      "precision": 0.95,
+      "kata_manusia": 382,
       "top_hilang": [
         [
-          "au",
-          9
-        ],
-        [
-          "i",
-          4
-        ],
-        [
-          "uong",
-          4
-        ],
-        [
-          "a",
-          4
-        ],
-        [
           "oi",
-          3
-        ],
-        [
-          "ung",
-          2
-        ],
-        [
-          "am",
-          2
+          5
         ],
         [
           "ang",
-          2
-        ],
-        [
-          "ap",
-          2
-        ],
-        [
-          "uoc",
-          2
-        ],
-        [
-          "inh",
-          1
-        ],
-        [
-          "en",
-          1
-        ],
-        [
-          "ong",
-          1
-        ],
-        [
-          "ieu",
-          1
-        ],
-        [
-          "ot",
-          1
-        ]
-      ],
-      "top_lebih": [
-        [
-          "dau",
-          9
-        ],
-        [
-          "do",
-          7
-        ],
-        [
-          "di",
-          4
-        ],
-        [
-          "duong",
-          4
-        ],
-        [
-          "da",
-          4
-        ],
-        [
-          "dung",
-          2
-        ],
-        [
-          "dam",
-          2
-        ],
-        [
-          "dap",
-          2
-        ],
-        [
-          "duoc",
-          2
-        ],
-        [
-          "dinh",
-          1
-        ]
-      ],
-      "cuplikan_lokal": "[Verse 2]\nBa me tin may, em trai tin may\nLuon doi theo tung buoc chan may\nNiem vinh quang tu hao cua gia dinh nay\nCo nhung dem me may khoc, ba thuong may den bac toc\nDong luc do khong cho phep may chun buoc\nTron chay dau, hoi thang ngu kia?\nDung day di!\nManh me, cung ran dung len, vuot qua that bai\nSong chung voi nhung dieu khong the thay doi, bien tat ca tro thanh vo hai\nNao, thuc tinh di!\nBat tung xieng xich, dot chay het dam me va the xac\nQuay lung dang tay om tron bau troi yeu thuong, nhin l",
-      "cuplikan_manusia": "[Verse 2]\nBa me tin may, em trai tin may\nLuon doi theo tung buoc chan may\nNiem vinh quang tu hao cua gia đinh nay\nCo nhung đem me may khoc, ba thuong may đen bac toc\nĐong luc đo khong cho phep may chun buoc\nTron chay đau, hoi thang ngu kia?\nĐung day đi!\nManh me, cung ran đung len, vuot qua that bai\nSong chung voi nhung đieu khong the thay đoi, bien tat ca tro thanh vo hai\nNao, thuc tinh đi!\nBat tung xieng xich, đot chay het đam me va the xac\nQuay lung dang tay om tron bau troi yeu thuong, nhin l",
-      "lagu": "Remember Me",
-      "asli_judul": "Remember Me"
-    },
-    {
-      "recall": 0.945,
-      "precision": 0.945,
-      "kata_manusia": 543,
-      "top_hilang": [
-        [
-          "ung",
           5
-        ],
-        [
-          "am",
-          4
-        ],
-        [
-          "e",
-          4
         ],
         [
           "au",
           3
         ],
         [
-          "ep",
+          "uong",
+          3
+        ],
+        [
+          "ung",
           2
         ],
         [
-          "i",
+          "an",
           1
         ],
         [
-          "en",
+          "ay",
           1
         ],
         [
-          "ap",
-          1
-        ],
-        [
-          "uoc",
-          1
-        ],
-        [
-          "uong",
+          "on",
           1
         ]
       ],
       "top_lebih": [
         [
-          "dung",
+          "doi",
           5
         ],
         [
-          "dem",
-          4
+          "dang",
+          5
         ],
         [
           "dau",
           3
         ],
         [
-          "day",
+          "duong",
           3
         ],
         [
-          "dep",
+          "dung",
           2
         ],
         [
-          "di",
+          "day",
           1
         ],
         [
-          "den",
+          "dua",
           1
         ],
         [
-          "dap",
-          1
-        ],
-        [
-          "duoc",
-          1
-        ],
-        [
-          "duong",
+          "don",
           1
         ]
       ],
-      "cuplikan_lokal": "Vay thi toc ngan, toc dai, toc ngan, toc dai co xa-a gi dau (Gi dau)\nVay thi toc ngan, toc dai, toc ngan, toc dai co khac-ac gi nhau? (Gi nhau)\nSao cu phai trong na na nhau? Follow trend, follow others standard (Others standard, standard)\nSao cu phai trong nhu somebody else, how 'bout your own heart? (Hmm)\nSao khong tu nhin nguoi truoc guong? Bao kho khan qua em can het (Yes)\nSao khong tu mot lan dan long, \"Dam dam me, dam ruc ro\", yes\n[Chorus: My Linh, Phap Kieu]\nToc ngan, mat bo cau sang ngoi\n",
-      "cuplikan_manusia": "Vay thi toc ngan, toc dai, toc ngan, toc dai co xa-a gi đau (Gi đau)\nVay thi toc ngan, toc dai, toc ngan, toc dai co khac-ac gi nhau? (Gi nhau)\nSao cu phai trong na na nhau? Follow trend, follow others standard (Others standard, standard)\nSao cu phai trong nhu somebody else, how 'bout your own heart? (Hmm)\nSao khong tu nhin nguoi truoc guong? Bao kho khan qua em can het (Yes)\nSao khong tu mot lan dan long, \"Dam đam me, dam ruc ro\", yes\n[Chorus: My Linh, Phap Kieu]\nToc ngan, mat bo cau sang ngoi\n",
-      "lagu": "Tóc Ngắn Ngắn",
-      "asli_judul": "Tóc Ngắn Ngắn"
+      "cuplikan_lokal": "[Bridge]\nDoi chan lang thang ve noi dau?\nBao yeu thuong gio noi dau?\nCau tho tinh xua voi phai mo\nTheo lan suong tan bien trong coi mo\nMua bui vuong tren lan mi mat\nNgay chia lia hoa roi buon hiu hat\nTieng dan ai them sau tuong tu\nLang minh trong chieu hoang hon tan vao loi ca\nHey, loi mon duong vang mot minh ta (Hooh)\nNang chieu vang ua nhuom ngay qua, (Hooh)\nXin dung quay lung xoa\nDung mang cau hen uoc kia roi xa (Hooh)\nYen binh noi nao day? (Yeah)\nChon vui theo lan may\n(Yeah-yeah-yeah-yeah, l",
+      "cuplikan_manusia": "[Bridge]\nĐoi chan lang thang ve noi đau?\nBao yeu thuong gio noi đau?\nCau tho tinh xua voi phai mo\nTheo lan suong tan bien trong coi mo\nMua bui vuong tren lan mi mat\nNgay chia lia hoa roi buon hiu hat\nTieng đan ai them sau tuong tu\nLang minh trong chieu hoang hon tan vao loi ca\nHey, loi mon đuong vang mot minh ta (Hooh)\nNang chieu vang ua nhuom ngay qua, (Hooh)\nXin đung quay lung xoa\nĐung mang cau hen uoc kia roi xa (Hooh)\nYen binh noi nao đay? (Yeah)\nChon vui theo lan may\n(Yeah-yeah-yeah-yeah, l",
+      "lagu": "Lạc Trôi",
+      "asli_judul": "Lạc Trôi"
     },
     {
       "recall": 1.0,
@@ -378,93 +240,78 @@
     {
       "q": "Hà Anh Tuấn Chỉ Còn Ký Ức",
       "alasan": "teks asli tidak ketemu"
+    },
+    {
+      "q": "Mỹ Linh Tóc Nâu",
+      "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 4,
+    "jumlah_lagu": 3,
     "jumlah_ref_manusia": 0,
-    "jumlah_ref_lokal_otomatis": 4,
-    "jumlah_lewati": 3,
-    "recall_rata2": 0.949,
-    "precision_rata2": 0.949,
+    "jumlah_ref_lokal_otomatis": 3,
+    "jumlah_lewati": 4,
+    "recall_rata2": 0.964,
+    "precision_rata2": 0.964,
     "recall_manusia_rata2": null,
     "kata_hilang_paling_sering": [
       [
         "i",
-        25
-      ],
-      [
-        "au",
-        16
+        20
       ],
       [
         "ot",
-        11
-      ],
-      [
-        "ung",
         10
       ],
       [
         "ieu",
-        8
+        7
       ],
       [
-        "am",
-        6
+        "au",
+        7
       ],
       [
         "on",
+        6
+      ],
+      [
+        "oi",
+        6
+      ],
+      [
+        "ang",
+        6
+      ],
+      [
+        "ung",
         5
       ],
       [
         "en",
-        5
+        3
       ],
       [
         "uong",
-        5
+        3
       ],
       [
         "ap",
-        4
-      ],
-      [
-        "oi",
-        4
-      ],
-      [
-        "a",
-        4
-      ],
-      [
-        "e",
-        4
-      ],
-      [
-        "ang",
-        3
-      ],
-      [
-        "uoc",
-        3
-      ],
-      [
-        "ep",
-        2
+        1
       ],
       [
         "oc",
         1
       ],
       [
-        "inh",
+        "an",
         1
       ],
       [
-        "ong",
+        "ay",
         1
       ]
     ]
-  }
+  },
+  "fetch_gagal": []
 }

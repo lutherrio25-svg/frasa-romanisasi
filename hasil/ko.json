@@ -71,18 +71,6 @@
   ],
   "diff": [
     {
-      "recall": 1.0,
-      "precision": 1.0,
-      "kata_manusia": 383,
-      "top_hilang": [],
-      "top_lebih": [],
-      "cuplikan_lokal": "[Verse 2: V, V & Jin, RM]\nBjere shoqnine, turmes bashkoju, kushdo qe don le t'vije\nBeni muhabet sa t'doni, thjesht levizni si na pa turp\nDit' a nat', qielli esht' n'flake, e na k'cejme dej n'agim (Hej)\nZonja e zoterinj, un' e kam ilacin, k'shtu qe mbani syte nga topi, hah\n[Pre-Chorus SUGA, Jimin, RM]\nGjendja po tensionohet, e d'gjon boom-in e basit? Jam gati (Uh-huh)\nJete e omel si mjalta, po, kjo melodi cha-ching si t'ishin para\nMbingarkuar n'disko, po m'pelqen, jam gati t'nisem\nUn' jam diamant",
-      "cuplikan_manusia": "[Verse 2: V, V & Jin, RM]\nBjere shoqnine, turmes bashkoju, kushdo qe don le t'vije\nBeni muhabet sa t'doni, thjesht levizni si na pa turp\nDit' a nat', qielli esht' n'flake, e na k'cejme dej n'agim (Hej)\nZonja e zoterinj, un' e kam ilacin, k'shtu qe mbani syte nga topi, hah\n[Pre-Chorus SUGA, Jimin, RM]\nGjendja po tensionohet, e d'gjon boom-in e basit? Jam gati (Uh-huh)\nJete e omel si mjalta, po, kjo melodi cha-ching si t'ishin para\nMbingarkuar n'disko, po m'pelqen, jam gati t'nisem\nUn' jam diamant",
-      "ref": "lokal-otomatis",
-      "lagu": "BTS - Dynamite (Përkthim në Shqip)",
-      "asli_judul": "BTS - Dynamite (Përkthim në Shqip)"
-    },
-    {
       "recall": 0.955,
       "precision": 0.955,
       "kata_manusia": 300,
@@ -457,17 +445,21 @@
   ],
   "lewati": [
     {
+      "q": "BTS Dynamite",
+      "alasan": "teks asli tidak ketemu"
+    },
+    {
       "q": "NewJeans Ditto",
       "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 7,
+    "jumlah_lagu": 6,
     "jumlah_ref_manusia": 6,
-    "jumlah_ref_lokal_otomatis": 1,
-    "jumlah_lewati": 1,
-    "recall_rata2": 0.952,
-    "precision_rata2": 0.908,
+    "jumlah_ref_lokal_otomatis": 0,
+    "jumlah_lewati": 2,
+    "recall_rata2": 0.944,
+    "precision_rata2": 0.893,
     "recall_manusia_rata2": 0.944,
     "kata_hilang_paling_sering": [
       [
@@ -571,5 +563,6 @@
         1
       ]
     ]
-  }
+  },
+  "fetch_gagal": []
 }
