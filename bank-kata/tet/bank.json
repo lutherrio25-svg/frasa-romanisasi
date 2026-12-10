@@ -19,1342 +19,1688 @@
    "sumber": "Kurasi sendiri (pengetahuan umum penutur/ahli bahasa)",
    "lisensi": "bebas dipakai - kurasi sendiri",
    "tautan": "",
-   "catatan": "Entri di luar daftar Swadesh; disusun manual, tidak disalin dari korpus mana pun."
+   "catatan": "Entri di luar daftar Swadesh; disusun manual, tidak disalin dari korpus mana pun. Bagian kata_serap_portugis (padanan teks campur/code-switching) juga kurasi sendiri; tag `asal` per entri ditandai manual."
   }
  ],
- "catatan_cakupan": "Kamus dasar + frasa umum. Kepala kata: kosakata inti daftar Swadesh 207 (Wiktionary, CC BY-SA 4.0) + frasa perjalanan Wikivoyage (CC BY-SA 4.0) + kosakata umum kurasi sendiri (angka 6-10, rumah, sekolah). Sebagian nomor Swadesh tidak punya padanan di sumber sehingga tidak diisi. Kosakata modern dan gaya lirik kontemporer belum lengkap. Bukan kamus lengkap.",
+ "catatan_cakupan": "Kamus dasar + frasa umum. Kepala kata: kosakata inti daftar Swadesh 207 (Wiktionary, CC BY-SA 4.0) + frasa perjalanan Wikivoyage (CC BY-SA 4.0) + kosakata umum kurasi sendiri (angka 6-10, rumah, sekolah). Sebagian nomor Swadesh tidak punya padanan di sumber sehingga tidak diisi. Kosakata modern dan gaya lirik kontemporer belum lengkap. Bukan kamus lengkap. Setiap entri bertag `asal` (austronesia/portugis/campuran); bagian `kata_serap_portugis` berisi padanan kata campur yang sering muncul saat code-switching (kurasi sendiri, sebagian menunggu verifikasi penutur asli).",
  "tanggal_kurasi": "2026-12-10",
  "kamus_dasar": [
   {
    "kata": "a'at",
    "arti": "buruk",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "aban",
    "arti": "besok",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "abut",
    "arti": "akar",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ahi",
    "arti": "api",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ahu",
    "arti": "abu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ai",
    "arti": "pohon",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ai-fuan",
    "arti": "buah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ai-funan",
    "arti": "bunga",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ai-laran",
    "arti": "hutan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ai-tahan",
    "arti": "daun",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ain",
    "arti": "kaki",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ain-tu'ur",
    "arti": "lutut",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Ajuda",
    "arti": "tolong",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "aman",
    "arti": "ayah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ami",
    "arti": "kami",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "animál",
    "arti": "hewan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "anin",
    "arti": "angin",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "asu",
    "arti": "anjing",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Atelogu",
    "arti": "sampai jumpa",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "aten",
    "arti": "hati",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "atu",
    "arti": "membunuh",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "aviaun",
    "arti": "pesawat",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "badak",
    "arti": "pendek",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "bainhira",
    "arti": "kapan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "balu",
    "arti": "sebagian",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "barak",
    "arti": "banyak",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "be",
    "arti": "akan",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "be'e",
    "arti": "air",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "belun",
    "arti": "teman",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "bero",
    "arti": "perahu",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "besik",
    "arti": "dekat",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "bis",
    "arti": "bus",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "campuran",
+   "catatan": "perlu verifikasi - asal Eropa tidak pasti (bus/ônis/Inggris)"
   },
   {
    "kata": "bisikleta",
    "arti": "sepeda",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "bo'ok",
    "arti": "membengkak",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "bokon",
    "arti": "basah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "bokur",
    "arti": "lemak",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Bondia",
    "arti": "selamat pagi",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "Bonoite",
    "arti": "selamat malam",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "boot",
    "arti": "besar",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Botarde",
    "arti": "selamat sore",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "buat",
    "arti": "barang",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "dada",
    "arti": "tarik",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "perlu verifikasi - padanan Swadesh 'tarik'"
   },
   {
    "kata": "dai",
    "arti": "tanah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "dalan",
    "arti": "jalan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "de'it",
    "arti": "saja",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "dehan",
    "arti": "katakan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Deskupa",
    "arti": "maaf",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "diat",
    "arti": "baik",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "dikur",
    "arti": "tanduk",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "do'ok",
    "arti": "jauh",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "dodok",
    "arti": "busuk",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "du'ut",
    "arti": "rumput",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "dudu",
    "arti": "dorong",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "perlu verifikasi - padanan Swadesh 'dorong'"
   },
   {
    "kata": "Dumingu",
    "arti": "Minggu",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "Elo",
    "arti": "halo",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "ema",
    "arti": "orang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "eskola",
    "arti": "sekolah",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "fase",
    "arti": "cuci",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "campuran",
+   "catatan": "perlu verifikasi - asal tidak pasti (bukan padanan langsung PT)"
   },
   {
    "kata": "fatin",
    "arti": "tempat",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "fatuk",
    "arti": "batu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fe'en",
    "arti": "suami",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "festa",
    "arti": "pesta",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "feto",
    "arti": "wanita",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fila",
    "arti": "kembali",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fini",
    "arti": "biji",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fitun",
    "arti": "bintang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fó",
    "arti": "beri",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fo'er",
    "arti": "kotor",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "foho",
    "arti": "gunung",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "foun",
    "arti": "baru",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fu'uk",
    "arti": "rambut",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fuan",
    "arti": "hati",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "kata sama untuk 'hati' (jantung) dan 'buah'"
   },
   {
    "kata": "fulan",
    "arti": "bulan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "fulun",
    "arti": "bulu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "funu",
    "arti": "berperang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ha'u",
    "arti": "saya",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "haat",
    "arti": "empat",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hamnasa",
    "arti": "tertawa",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hamo'os",
    "arti": "menyeka",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hamri'ik",
    "arti": "berdiri",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hamutuk",
    "arti": "bersama-sama",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "han",
    "arti": "makan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hanoin",
    "arti": "berpikir",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hare'e",
    "arti": "melihat",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hatene",
    "arti": "tahu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hemu",
    "arti": "minum",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "hitu",
    "arti": "tujuh",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ho",
    "arti": "dengan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "horseik",
    "arti": "kemarin",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "hotu",
    "arti": "semua",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "huu",
    "arti": "meniup",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ibun",
    "arti": "mulut",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ida",
    "arti": "satu",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "igreja",
    "arti": "gereja",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "iha",
    "arti": "di",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ikan",
    "arti": "ikan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ikun",
    "arti": "ekor",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "imi",
    "arti": "kalian",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "inan",
    "arti": "ibu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "inus",
    "arti": "hidung",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "isin",
    "arti": "daging",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ita",
    "arti": "kita",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "jelu",
    "arti": "es",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "campuran",
+   "catatan": "perlu verifikasi - asal tidak pasti (diduga Portugis 'gelo')"
   },
   {
    "kata": "joga",
    "arti": "bermain",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "ka",
    "arti": "kah",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "ka'er",
    "arti": "pegang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "kabun",
    "arti": "perut",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "kadeira",
    "arti": "kursi",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "kakorok",
    "arti": "leher",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "kalan",
    "arti": "malam",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "kalohan",
    "arti": "awan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "kamioneta",
    "arti": "truk",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "kanta",
    "arti": "menyanyi",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "kareta",
    "arti": "mobil",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "karuk",
    "arti": "kiri",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ke'e",
    "arti": "gali",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "kesi",
    "arti": "mengikat",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ki'ik",
    "arti": "kecil",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Kinta",
    "arti": "Kamis",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "kinur",
    "arti": "kuning",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "klo'ot",
    "arti": "sempit",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Kolisensa",
    "arti": "permisi",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "kombiu",
    "arti": "kereta api",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "kose",
    "arti": "jahit",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "campuran",
+   "catatan": "perlu verifikasi - asal tidak pasti (diduga Portugis 'coser')"
   },
   {
    "kata": "kotuk",
    "arti": "punggung",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Kuarta",
    "arti": "Rabu",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "kuartu",
    "arti": "kamar",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "kukun",
    "arti": "kuku",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "kulit",
    "arti": "kulit",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "kata sama untuk 'kulit' dan 'kulit pohon'"
   },
   {
    "kata": "la",
    "arti": "tidak",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "la'en",
    "arti": "istri",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "la'o",
    "arti": "berjalan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "la'ós",
    "arti": "tidak",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "labarik",
    "arti": "anak kecil",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Lae",
    "arti": "tidak",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "lafaek",
    "arti": "kutu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
+   "catatan": "perlu verifikasi - padanan Swadesh 'kutu'; sumber lain menyebut 'buaya'"
   },
   {
    "kata": "lagoa",
    "arti": "danau",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "lalehan",
    "arti": "langit",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "laran-manas",
    "arti": "usus",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "lima",
    "arti": "lima",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "liman",
    "arti": "tangan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "liras",
    "arti": "sayap",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "livru",
    "arti": "buku",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "lo'os",
    "arti": "benar",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "kata sama untuk 'benar', 'lurus', dan 'tepat'"
   },
   {
    "kata": "lombriga",
    "arti": "cacing",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "loron",
    "arti": "hari",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "kata sama untuk 'hari' dan 'matahari'"
   },
   {
    "kata": "luan",
    "arti": "lebar",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mahar",
    "arti": "tebal",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mai",
    "arti": "datang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "malirin",
    "arti": "dingin",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mamuk",
    "arti": "tumpul",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "manas",
    "arti": "panas",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mane",
    "arti": "pria",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "manu-rade",
    "arti": "burung",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "manu-tolun",
    "arti": "telur",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "maran",
    "arti": "kering",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "masin",
    "arti": "garam",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "matan",
    "arti": "mata",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mate",
    "arti": "mati",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "me'an",
    "arti": "merah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "metan",
    "arti": "hitam",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mihis",
    "arti": "tipis",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "monu",
    "arti": "jatuh",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "moris",
    "arti": "hidup",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mos",
    "arti": "licin",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mota",
    "arti": "sungai",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "motór",
    "arti": "motor",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "mundu",
    "arti": "dunia",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "muta",
    "arti": "muntah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "mutin",
    "arti": "putih",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "nakonu",
    "arti": "penuh",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "namlele",
    "arti": "mengapung",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "nanal",
    "arti": "lidah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "nani",
    "arti": "berenang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "naran",
    "arti": "nama",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "naruk",
    "arti": "panjang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ne'e",
    "arti": "ini",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "ne'ebá",
    "arti": "itu",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "neen",
    "arti": "enam",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "nehan",
    "arti": "gigi",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "neve",
    "arti": "salju",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "nia",
    "arti": "dia",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "no",
    "arti": "dan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ó",
    "arti": "kamu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Obrigadu",
    "arti": "terima kasih",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "oda",
    "arti": "pintu",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "ohin",
    "arti": "hari ini",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "oinsá",
    "arti": "bagaimana",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Ola",
    "arti": "halo",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "patpat",
    "arti": "batang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "paun",
    "arti": "roti",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "ra'an",
    "arti": "darah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "rai-henek",
    "arti": "pasir",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "rai-rahun",
    "arti": "debu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "rona",
    "arti": "mendengar",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ru'in",
    "arti": "tulang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "rua",
    "arti": "dua",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Sabadu",
    "arti": "Sabtu",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "saida",
    "arti": "apa",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "samea",
    "arti": "ular",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "sanulu",
    "arti": "sepuluh",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "se",
    "arti": "jika",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "sé",
    "arti": "siapa",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Segunda",
    "arti": "Senin",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "seluk",
    "arti": "lain",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "semo",
    "arti": "terbang",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "sente",
    "arti": "mencium",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "campuran",
+   "catatan": "perlu verifikasi - asal tidak pasti (arti 'mencium' juga diragukan)"
   },
   {
    "kata": "Sesta",
    "arti": "Jumat",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "sia",
    "arti": "sembilan",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "Sin",
    "arti": "ya",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "sira",
    "arti": "mereka",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "so'e",
    "arti": "lempar",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "suar",
    "arti": "asap",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "suli",
    "arti": "mengalir",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "sunu",
    "arti": "bakar",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "sura",
    "arti": "hitung",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "susu",
    "arti": "susu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ta'uk",
    "arti": "takut",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tafui",
    "arti": "meludah",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tali",
    "arti": "tali",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tanba",
    "arti": "karena",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tasak",
    "arti": "tajam",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tasi",
    "arti": "laut",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tata",
    "arti": "menggigit",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tebes",
    "arti": "sangat",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "tempu",
    "arti": "waktu",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "portugis"
   },
   {
    "kata": "Tersa",
    "arti": "Selasa",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "tilun",
    "arti": "telinga",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tinan",
    "arti": "tahun",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "toba",
    "arti": "tidur",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "kata sama untuk 'tidur' dan 'berbaring'"
   },
   {
    "kata": "todan",
    "arti": "berat",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "tolu",
    "arti": "tiga",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "toos",
    "arti": "membeku",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "perlu verifikasi - padanan Swadesh 'membeku'"
   },
   {
    "kata": "tu'ur",
    "arti": "duduk",
    "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia",
    "catatan": "perlu verifikasi - padanan Swadesh 'duduk'"
   },
   {
    "kata": "tuan",
    "arti": "lama",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ualu",
    "arti": "delapan",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "udan",
    "arti": "hujan",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "ulun",
    "arti": "kepala",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "kata": "uma",
    "arti": "rumah",
-   "sumber": "kurasi"
+   "sumber": "kurasi",
+   "asal": "austronesia"
   },
   {
    "kata": "verde",
    "arti": "hijau",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "kata": "walu",
    "arti": "delapan",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   }
  ],
  "frasa_umum": [
   {
    "frasa": "aban loron",
    "id": "besok",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Até amañá",
    "id": "sampai besok",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "portugis"
   },
   {
    "frasa": "atus ida",
    "id": "seratus",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Diak ka lae?",
    "id": "apa kabar",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Favór ida",
    "id": "tolong",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "campuran"
   },
   {
    "frasa": "Ha'u ba lai",
    "id": "selamat tinggal",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Ha'u di'ak",
    "id": "saya baik",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Ha'u la komprende",
    "id": "saya tidak mengerti",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "campuran"
   },
   {
    "frasa": "Ha'u nia naran",
    "id": "nama saya",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "horseik loron",
    "id": "kemarin",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "ida ne'e",
    "id": "ini",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "ida ne'ebá",
    "id": "itu",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "iha ne'e",
    "id": "di sini",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "iha ne'ebá",
    "id": "di sana",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "iha ne'ebé",
    "id": "di mana",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Ita bele ko'alia Inglés?",
    "id": "apakah kamu bisa berbahasa Inggris?",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "campuran"
   },
   {
    "frasa": "Ita nia naran saida?",
    "id": "siapa namamu?",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Nia presu hira?",
    "id": "berapa harganya?",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "campuran"
   },
   {
    "frasa": "Obrigadu barak",
    "id": "terima kasih banyak",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "campuran"
   },
   {
    "frasa": "Ohin loron",
    "id": "hari ini",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "rihun ida",
    "id": "seribu",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "Sintina iha ne'ebe?",
    "id": "di mana kamar mandi?",
-   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)",
+   "asal": "austronesia"
   },
   {
    "frasa": "uitoan de'it",
    "id": "sedikit",
-   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)",
+   "asal": "austronesia"
+  }
+ ],
+ "kata_serap_portugis": [
+  {
+   "kata": "com",
+   "arti": "dengan",
+   "catatan": "serapan PT 'com' (dengan) di teks campur"
+  },
+  {
+   "kata": "de",
+   "arti": "dari"
+  },
+  {
+   "kata": "dokuntu",
+   "arti": "dokumen",
+   "catatan": "bentuk serapan; padanan PT 'documento'"
+  },
+  {
+   "kata": "em",
+   "arti": "di"
+  },
+  {
+   "kata": "familia",
+   "arti": "keluarga",
+   "catatan": "bentuk sebelum ejaan INL 'família'"
+  },
+  {
+   "kata": "favor",
+   "arti": "tolong",
+   "catatan": "serapan 'favór' = mohon/tolong"
+  },
+  {
+   "kata": "governu",
+   "arti": "pemerintah",
+   "catatan": "khusus Timor; padanan arti, bukan bentuk"
+  },
+  {
+   "kata": "igreja",
+   "arti": "gereja",
+   "catatan": "padanan langsung (gereja juga ada di Indonesia)"
+  },
+  {
+   "kata": "não",
+   "arti": "tidak"
+  },
+  {
+   "kata": "obrigado",
+   "arti": "terima kasih",
+   "catatan": "bentuk maskulin PT; perempuan 'obrigada'"
+  },
+  {
+   "kata": "obrigadu",
+   "arti": "terima kasih",
+   "catatan": "bentuk Tetum; juga ada di kamus_dasar"
+  },
+  {
+   "kata": "para",
+   "arti": "untuk"
+  },
+  {
+   "kata": "prezidente",
+   "arti": "presiden"
+  },
+  {
+   "kata": "sim",
+   "arti": "ya"
+  },
+  {
+   "kata": "skola",
+   "arti": "sekolah",
+   "catatan": "varian ejaan; kamus_dasar memakai 'eskola'"
+  },
+  {
+   "kata": "yang",
+   "arti": "yang",
+   "catatan": "perlu verifikasi - padanan kemungkinan langsung; konfirmasi penutur"
   }
  ]
 }

@@ -18,7 +18,7 @@ from pathlib import Path
 AKAR = Path(__file__).resolve().parent.parent          # frasa/kamus-terjemahan
 sys.path.insert(0, str(AKAR))
 
-import kamus_latin_id as kl  # noqa: E402
+import kamus_latin_id as kl  # noqa: E402, RUF100
 
 BANK = AKAR.parent / "bank-kata"                       # frasa/bank-kata
 # bahasa wajib punya kamus_dasar >=200 (vi = tahap awal, boleh lebih kecil)
@@ -126,7 +126,7 @@ def test_kamus_dasar_valid_dan_terurut():
         assert entri, b
         kunci = []
         for e in entri:
-            assert set(e) <= {"kata", "arti", "sumber", "catatan"}, (b, e)
+            assert set(e) <= {"kata", "arti", "sumber", "catatan", "asal"}, (b, e)
             assert e["kata"].strip(), (b, e)
             assert e["arti"].strip(), f"{b}: arti kosong: {e}"
             assert e["sumber"].strip(), f"{b}: sumber kosong: {e}"
@@ -145,7 +145,7 @@ def test_frasa_umum_valid_dan_terurut():
         assert entri, b
         kunci = []
         for e in entri:
-            assert set(e) <= {"frasa", "id", "sumber", "catatan"}, (b, e)
+            assert set(e) <= {"frasa", "id", "sumber", "catatan", "asal"}, (b, e)
             assert e["frasa"].strip() and e["id"].strip(), (b, e)
             assert e["sumber"].strip(), f"{b}: sumber kosong: {e}"
             kunci.append(e["frasa"].lower())
@@ -219,7 +219,7 @@ def test_bentuk_konsisten_terjemah_id():
     for teks, bahasa, status in kasus:
         r = kl.terjemah_latin_id(teks, bahasa)
         assert r["status"] == status, (teks, bahasa, r)
-        assert set(("status", "teks", "alasan")) <= set(r), (status, r)
+        assert {"status", "teks", "alasan"} <= set(r), (status, r)
         assert isinstance(r["teks"], str) and isinstance(r["alasan"], str), r
 
 
@@ -231,6 +231,78 @@ def test_tanpa_jaringan_tanpa_dependensi():
     import kamus_latin_id
     assert kamus_latin_id.FOLDER_BANK == BANK
     assert kamus_latin_id.FOLDER_DATA == BANK  # alias kompatibilitas
+
+
+def test_asal_tertag_valid():
+    """Tag `asal` wajib & valid di tet/tl; portugis/spanyol wajib punya arti."""
+    izin = {"austronesia", "portugis", "spanyol", "campuran"}
+    for b, kolonial in (("tet", "portugis"), ("tl", "spanyol")):
+        dok = _muat(b)
+        hitung = {"austronesia": 0, kolonial: 0, "campuran": 0}
+        for e in dok["kamus_dasar"]:
+            asal = e.get("asal")
+            assert asal in hitung, (b, e)          # tet: tanpa spanyol, tl: tanpa portugis
+            hitung[asal] += 1
+            if asal == kolonial:
+                arti = e["arti"].strip()
+                assert arti and arti != e["kata"].strip(), (b, e)
+        for e in dok["frasa_umum"]:
+            assert e.get("asal") in hitung, (b, e)
+        # kategori inti, kolonial, dan campuran semuanya benar-benar terisi
+        assert hitung["austronesia"] >= 100, (b, hitung)
+        assert hitung[kolonial] >= 30, (b, hitung)
+        assert hitung["campuran"] >= 1, (b, hitung)
+    # ms/vi: tag asal opsional — bila diisi harus tetap sah
+    for b in ("ms", "vi"):
+        for e in list(_muat(b)["kamus_dasar"]) + list(_muat(b)["frasa_umum"]):
+            assert e.get("asal") in (None, *izin), (b, e)
+
+
+def test_kata_serap_dipakai_engine():
+    """Bagian kata_serap_* terbaca engine & dipakai sebelum 'tidak diterjemahkan'."""
+    serap_tet = kl.muat_kamus("tet")["serap"]
+    assert serap_tet["governu"] == "pemerintah", serap_tet
+    assert kl.muat_kamus("tl")["serap"]["halimbawa"] == "misalnya"
+    # kata campur PT -> diterjemahkan, ditandai sumber kata_serap
+    r = kl.terjemah_latin_id("de governu igreja", "tet")
+    assert r["status"] == "aktif", r
+    assert r["teks"] == "dari pemerintah gereja", r["teks"]
+    assert r["entri_dipakai"][0] == {"kata": "de", "arti": "dari",
+                                     "sumber": "kata_serap"}, r
+    # kata yang benar-benar tak ada -> tetap dibiarkan (jangan mengarang)
+    r2 = kl.terjemah_latin_id("governu zzzq", "tet")
+    assert r2["status"] == "sebagian" and r2["belum"] == ["zzzq"], r2
+    # kata_serap TIDAK menimpa kamus_dasar: igreja tetap entri kamus biasa
+    r3 = kl.terjemah_latin_id("igreja", "tet")
+    assert r3["entri_dipakai"] == [{"kata": "igreja", "arti": "gereja"}], r3
+    # campuran Spanyol/Tagalog
+    r4 = kl.terjemah_latin_id("halimbawa porbisa", "tl")
+    assert r4["status"] == "aktif" and r4["teks"] == "misalnya mungkin", r4
+    # bahasa tanpa kata_serap (ms) tetap perilaku lamanya
+    r5 = kl.terjemah_latin_id("keldai", "ms")
+    assert r5["status"] == "tidak_ada", r5
+
+
+def test_daftar_verifikasi_berisi_entri_ragu():
+    """Antrean verifikasi: semua entri ber-flag + asal campuran terkumpul."""
+    import daftar_verifikasi as dv
+
+    dok = dv.bangun()
+    assert dok["jumlah"] == len(dok["entri"]), dok["jumlah"]
+    kunci = {(e["bahasa"], e.get("kata", e.get("frasa", "")))
+             for e in dok["entri"]}
+    for kata in ("dada", "dudu", "toos", "tu'ur"):      # entri ber-flag lama
+        assert ("tet", kata) in kunci, kata
+    assert any(e["asal"] == "campuran" for e in dok["entri"]), "asal campuran ikut"
+    assert any(e["alasan"] == "perlu verifikasi" for e in dok["entri"])
+    for e in dok["entri"]:                              # konteks lengkap
+        assert e["bahasa"] in ("tet", "tl"), e
+        assert e["bagian"] and e["alasan"] and e["sumber"], e
+        assert (e.get("kata") or e.get("frasa")), e
+        assert "arti_saat_ini" in e, e
+    # file ekspor yang tertulis = isi bangun() (wajib re-run setelah ubah bank)
+    file = json.loads((BANK / "daftar_verifikasi.json").read_text(encoding="utf-8"))
+    assert file["entri"] == dok["entri"], "daftar_verifikasi.json basi — jalankan daftar_verifikasi.py"
 
 
 def main() -> int:
@@ -250,7 +322,10 @@ def main() -> int:
         test_entri_dipakai_transparansi()
         test_bentuk_konsisten_terjemah_id()
         test_tanpa_jaringan_tanpa_dependensi()
-    except Exception:  # laporan kegagalan jelas (traceback penuh)
+        test_asal_tertag_valid()
+        test_kata_serap_dipakai_engine()
+        test_daftar_verifikasi_berisi_entri_ragu()
+    except Exception:  # noqa: BLE001 — laporan kegagalan jelas
         traceback.print_exc()
         return 1
     print("OK")

@@ -25,6 +25,7 @@ frasa/
     ├── kamus_latin_id.py         # modul lookup (offline)
     ├── bangun_kamus.py           # (opsional) rebuild/urutkan bank dari sumber
     ├── verifikasi_kamus.py       # skrip verifikasi integritas bank
+    ├── daftar_verifikasi.py      # ekspor antrean verifikasi penutur
     ├── sumber/swadesh_wiktionary.json  # mentahan parse Swadesh (provenans)
     ├── tests/test_kamus_latin_id.py
     └── README.md
@@ -56,8 +57,9 @@ Bentuk hasil konsisten dgn `lirik.terjemah_id()` — kunci `status` / `teks` /
 | `bahasa_tidak_didukung` | `alasan` berisi daftar bahasa tersedia |
 | `kosong` | input kosong/putih |
 
-Kunci `entri_dipakai` = daftar `{"kata", "arti"}` dari bank yang benar-benar
-dipakai, berurutan — supaya hasil terjemahan bisa diaudit.
+Kunci `entri_dipakai` = daftar `{"kata", "arti"[, "sumber"]}` dari bank yang
+benar-benar dipakai, berurutan — supaya hasil terjemahan bisa diaudit
+(`"sumber": "kata_serap"` hanya untuk padanan kata campur).
 
 ## Mekanisme lookup
 
@@ -67,9 +69,14 @@ dipakai, berurutan — supaya hasil terjemahan bisa diaudit.
    atas frasa lebih pendek — `maraming salamat` → `terima kasih banyak`,
    bukan `maraming terima kasih`.
 3. **Fallback kata-per-kata**: kata sisa dicoba ke `kamus_dasar` (kepala kata).
-4. **Sisanya dibiarkan utuh** (tidak dikarang) dan ditandai pada kunci `belum`
+4. **Kata campur (code-switching)**: bila tetap tidak ketemu, kata dicoba ke
+   bagian `kata_serap_*` (mis. `governu→pemerintah`, `halimbawa→misalnya`)
+   **sebelum** menyatakan tidak ada. Bagian ini tidak pernah menimpa
+   `kamus_dasar`.
+5. **Sisanya dibiarkan utuh** (tidak dikarang) dan ditandai pada kunci `belum`
    saat status `sebagian`.
-5. **Transparansi**: `entri_dipakai` mencantumkan entri bank yang dipakai.
+6. **Transparansi**: `entri_dipakai` mencantumkan entri bank yang dipakai;
+   padanan dari `kata_serap_*` bertanda `"sumber": "kata_serap"`.
 
 Urutan alfabetis memakai `kunci_urut()` (huruf dasar, diakritik diabaikan) —
 sama persis dengan yang dipakai menulis dan memverifikasi bank.
@@ -91,11 +98,17 @@ sama persis dengan yang dipakai menulis dan memverifikasi bank.
   "catatan_cakupan": "jujur: ini bukan kamus lengkap, isi ...",
   "tanggal_kurasi": "2026-12-10",
   "kamus_dasar": [                   // kepala kata, urut alfabetis
-    {"kata": "anjing", "arti": "anjing", "sumber": "kurasi"}
+    {"kata": "anjing", "arti": "anjing", "sumber": "kurasi",
+     "asal": "austronesia"}          // tet: austronesia|portugis|campuran
     // ,"catatan": "perlu verifikasi - ..."   // hanya bila memang ragu
   ],
   "frasa_umum": [                    // frasa/ungkapan, urut alfabetis
-    {"frasa": "apa khabar", "id": "apa kabar", "sumber": "kurasi"}
+    {"frasa": "apa khabar", "id": "apa kabar", "sumber": "kurasi",
+     "asal": "austronesia"}
+  ],
+  // bagian OPSIONAL utk teks campur (cuma di tet & tl):
+  "kata_serap_portugis": [           // tl memakai "kata_serap_spanyol"
+    {"kata": "governu", "arti": "pemerintah"}
   ]
 }
 ```
@@ -120,27 +133,39 @@ field `sumber`; meta bank punya `sumber_dan_lisensi` per sumber +
 | bahasa | kamus_dasar | frasa_umum | catatan |
 |---|---|---|---|
 | ms (Melayu) | 370 | 50 | Swadesh 207 (bagian yang terisi) + kosakata umum kurasi; frasa sapaan/ungkapan/lirik. |
-| tl (Filipino/Tagalog) | 375 | 68 | Swadesh 207 hampir lengkap + kosakata umum kurasi; varian Filipina lain belum ada. |
+| tl (Filipino/Tagalog) | 377 | 68 | Swadesh 207 hampir lengkap + kosakata umum kurasi; varian Filipina lain belum ada. |
 | tet (Tetum) | 241 | 23 | Swadesh 207 (sebagian nomor tidak ada padanan di sumber) + phrasebook + kosakata umum. |
-| vi (Vietnam) | 256 | 77 | **Tahap awal** — Swadesh yang terisi + kosakata umum; perluasan menyusul. |
+| vi (Vietnam) | 272 | 77 | **Tahap awal** — Swadesh yang terisi + kosakata umum; perluasan menyusul. |
+
+tet & tl juga punya tag `asal` per entri + bagian `kata_serap_*` (16 entri
+Portugis campur di tet, 11 entri campur di tl) untuk teks code-switching.
 
 ## Test & verifikasi
 
 ```
 python kamus-terjemahan/tests/test_kamus_latin_id.py   # → OK (exit 0)
 python kamus-terjemahan/verifikasi_kamus.py            # → OK (exit 0)
-ruff check --select F,E9 kamus-terjemahan/
+python kamus-terjemahan/daftar_verifikasi.py           # → OK (exit 0)
+ruff check kamus-terjemahan/                           # → All checks passed
 ```
 
 Test mencakup: longest-match menang, fallback kata dasar, status
 `tidak_ada`/`sebagian`/`bahasa_tidak_didukung`, normalisasi case+spasi,
 bank terbaca dari `frasa/bank-kata/`, entri valid + terurut alfabetis,
 meta lengkap + atribusi CC BY-SA, jumlah minimum per bahasa, transparansi
-`entri_dipakai`, bentuk hasil konsisten, dan modul bebas dependensi/jaringan.
+`entri_dipakai`, bentuk hasil konsisten, modul bebas dependensi/jaringan,
+tag `asal` wajib & sah di tet/tl, `kata_serap_*` terbaca engine, dan
+`daftar_verifikasi.json` memuat semua entri ber-flag.
 
 `verifikasi_kamus.py` memeriksa: meta lengkap, arti/sumber tidak kosong,
-duplikat (dalam & antar bagian), urutan alfabetis, jumlah minimum, dan
-daftar sumber yang dikenal.
+duplikat (dalam & antar bagian), urutan alfabetis, jumlah minimum, daftar
+sumber yang dikenal, tag `asal` (wajib di tet/tl; `portugis`/`spanyol` wajib
+punya arti berbeda dari kepalanya), dan struktur bagian `kata_serap_*`.
+
+`daftar_verifikasi.py` mengumpulkan entri ber-catatan `perlu verifikasi`
++ entri `asal: campuran` ke `bank-kata/daftar_verifikasi.json` (konteks
+lengkap, siap dikirim ke penutur asli Timor-Leste/Filipina); menulis hanya
+bila `verifikasi_kamus.py` OK.
 
 ## Menambah bahasa / menyetor data
 

@@ -33,8 +33,50 @@ menyesuaikan pembacaannya.
 | `sumber_dan_lisensi` | **daftar per sumber**: `sumber`, `lisensi`, `tautan`, `catatan` |
 | `catatan_cakupan` | cakupan **jujur** (apa yang sudah/ belum ada; "bukan kamus lengkap") |
 | `tanggal_kurasi` | tanggal kurasi terakhir (`YYYY-MM-DD`) |
-| `kamus_dasar` | kepala kata `{"kata", "arti", "sumber"[, "catatan"]}` — **urut alfabetis** |
-| `frasa_umum` | frasa `{"frasa", "id", "sumber"[, "catatan"]}` — **urut alfabetis** |
+| `kamus_dasar` | kepala kata `{"kata", "arti", "sumber", "asal"[, "catatan"]}` — **urut alfabetis** |
+| `frasa_umum` | frasa `{"frasa", "id", "sumber", "asal"[, "catatan"]}` — **urut alfabetis** |
+| `kata_serap_portugis` / `kata_serap_spanyol` | (opsional) padanan kata **campur** untuk teks code-switching: `{"kata", "arti"[, "catatan"]}` — **urut alfabetis** |
+
+## Tag `asal` — dari mana kata itu datang
+
+Setiap entri `kamus_dasar` (dan `frasa_umum` yang relevan) di bank **tet** dan
+**tl** membawa tag `"asal"` (di ms/vi tag ini opsional):
+
+| nilai | arti | contoh |
+|---|---|---|
+| `austronesia` | kata inti Austronesia — **termasuk pinjaman Melayu** yang juga masuk Indonesia lewat Melayu (`dalan→jalan`, `udan→hujan`, `uma→rumah`, `barak→banyak`) | `ha'u`, `feto`, `dalan` |
+| `portugis` (tet) / `spanyol` (tl) | pinjaman jelas dari bahasa kolonial | `governu→pemerintah`, `igreja→gereja`, `mesa→meja`, `trabaho→kerja` |
+| `campuran` | asal campuran atau **tidak pasti** (termasuk pinjaman Inggris & kata yang diduga pinjaman tapi belum terbukti) — **wajib lewat verifikasi penutur** | `bis`, `pista`, `bag` |
+
+Aturan jujur yang berlaku:
+
+1. Ragu asalnya → jangan mengarang: pakai `austronesia` (default mayoritas)
+   **atau** `campuran` + `catatan` yang diawali `perlu verifikasi`.
+2. Entri ber-tag `portugis`/`spanyol` **wajib** punya `arti` non-kosong dan
+   berbeda dari kepalanya (dicek `verifikasi_kamus.py`, cek struktural).
+3. Padanan yang sama persis dengan Indonesia (pinjaman PT yang juga lewat
+   Melayu: `igreja→gereja`, `eskola→sekolah`) tetap ditandai kolonial —
+   yang khusus Timor/Filipina diberi padanan **arti** (`governu→pemerintah`).
+
+## `kata_serap_*` — teks campur / code-switching
+
+Penutur Timor-Leste & Filipino sering menyisipkan kata Portugis/Spanyol
+(muda: *favor, governu, halimbawa, porbisa*). Bank menyimpan padanannya di
+bagian terpisah supaya kata campur tetap bisa diterjemahkan tanpa memaksa
+kata itu masuk `kamus_dasar`:
+
+```json
+"kata_serap_portugis": [
+  {"kata": "governu", "arti": "pemerintah", "catatan": "khusus Timor; padanan arti, bukan bentuk"}
+]
+```
+
+Urutan lookup engine (`kamus_latin_id.terjemah_latin_id`):
+`frasa_umum` (longest-match) → `kamus_dasar` → `kata_serap_*` → biarkan utuh.
+`kata_serap_*` **tidak pernah menimpa** `kamus_dasar`, dan padanan yang
+dipakai ditandai `"sumber": "kata_serap"` pada `entri_dipakai` (transparansi).
+Kata yang tidak ada di bagian mana pun tetap dibiarkan apa adanya — jangan
+mengarang.
 
 ## Aturan kurasi (WAJIB — berlaku untuk semua setoran)
 
@@ -55,10 +97,13 @@ menyesuaikan pembacaannya.
 ## Cara menyetor
 
 1. Edit `bank-kata/<kode>/bank.json` (atau jalankan builder engine:
-   `python kamus-terjemahan/bangun_kamus.py` bila datanya dari sumber terstruktur).
+   `python kamus-terjemahan/bangun_kamus.py` bila datanya dari sumber
+   terstruktur — builder **mempertahankan** tag `asal`, `catatan`, dan bagian
+   `kata_serap_*` yang sudah ada).
 2. Urutkan ulang & cek integritas:
    ```
    python kamus-terjemahan/verifikasi_kamus.py     # harus OK
+   python kamus-terjemahan/daftar_verifikasi.py    # ekspor antrean (harus OK)
    python kamus-terjemahan/tests/test_kamus_latin_id.py   # harus OK
    ```
 3. Commit ke repo `frasa` (folder `bank-kata/` saja, atau bank + engine bersamaan).
@@ -66,6 +111,28 @@ menyesuaikan pembacaannya.
 Bahasa baru: buat folder `<kode>/`, isi `bank.json` dengan minimal meta +
 `kamus_dasar` + `frasa_umum` (lihat skema di atas), jalankan verifikasi —
 engine `kamus-terjemahan` otomatis mengenalinya lewat `daftar_bahasa()`.
+
+## Alur verifikasi penutur (Tetum & Filipino)
+
+Entri ragu tidak disembunyikan — dikumpulkan rapi supaya bisa dikirim ke
+penutur asli Timor-Leste & Filipina:
+
+```
+bank.json (flag "perlu verifikasi" + tag asal "campuran")
+   └─ python kamus-terjemahan/daftar_verifikasi.py
+         └─ bank-kata/daftar_verifikasi.json   ← siap kirim ke penutur
+               └─ konfirmasi penutur (arti, asal, ejaan)
+                     └─ koreksi bank.json + hapus flag → verifikasi ulang
+```
+
+- Skrip menolak menulis bila `verifikasi_kamus.py` menemukan masalah
+  (tag asal tidak sah, tidak urut, duplikat, ...).
+- Tiap baris antrean membawa konteks lengkap: `bahasa`, `bagian`, `kata`,
+  `arti_saat_ini`, `asal`, `catatan`, `sumber`, `alasan`.
+- File ekspor di-regenerate setiap kali; test gagal bila ekspor basi
+  (isi `daftar_verifikasi.json` harus = hasil `bangun()`).
+- Jawaban penutur **menang** atas isi saat ini; setelah dikoreksi, jalankan
+  ulang ketiga skrip di atas sebelum commit.
 
 ## Bank yang ada sekarang
 

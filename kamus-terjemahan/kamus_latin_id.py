@@ -4,11 +4,19 @@ Struktur data menyerupai buku kamus — per bahasa satu file
 `frasa/bank-kata/<bahasa>/bank.json` (BANK KATA bersama, satu titik setor)
 dengan dua bagian utama:
   * `kamus_dasar` : kepala kata (kata dasar), terurut alfabetis seperti buku kamus
-                    -> entri {"kata", "arti", "sumber"[, "catatan"]}
+                    -> entri {"kata", "arti", "sumber", "asal"[, "catatan"]}
   * `frasa_umum`  : frasa/ungkapan sehari-hari, juga terurut alfabetis
-                    -> entri {"frasa", "id", "sumber"[, "catatan"]}
+                    -> entri {"frasa", "id", "sumber", "asal"[, "catatan"]}
+  * `kata_serap_*` (opsional, mis. `kata_serap_portugis` / `kata_serap_spanyol`):
+                    padanan kata tunggal untuk teks campur / code-switching
+                    -> entri {"kata", "arti"[, "catatan"]}
   + meta: judul_kamus, sumber_dan_lisensi (per sumber), catatan_cakupan,
           tanggal_kurasi.
+
+Tag `asal` menandai asal kata: "austronesia" | "portugis" | "spanyol" |
+"campuran" (tl memakai "spanyol"). Tag dipakai untuk audit & antrean
+verifikasi penutur (lihat `bank-kata/daftar_verifikasi.py`), bukan untuk
+lookup.
 
 Prinsip operator: semua isi kamus dalam bahasa manusia — terjemahan Indonesia
 yang mengalir dan AKURAT, bukan kata-per-kata kaku, dan tidak mengarang entri.
@@ -27,9 +35,13 @@ Mekanisme (tanpa jaringan, tanpa dependensi eksternal):
   2. LONGEST-MATCH dulu: frasa terpanjang (>=2 kata) yang cocok menang atas
      frasa lebih pendek pada posisi yang sama.
   3. fallback KATA-PER-KATA: kata tersisa dicoba terhadap `kamus_dasar`.
-  4. sisanya DIBIARKAN UTUH (jangan mengarang) + ditandai pada "belum".
-  5. transparansi: kunci "entri_dipakai" mencantumkan entri kamus yang benar-
-     benar dipakai (kata sumber -> arti Indonesia).
+  4. KATA CAMPUR: bila tetap tidak ketemu, kata dicoba ke bagian
+     `kata_serap_*` (padanan code-switching PT/ES -> Indonesia) SEBELUM
+     memutuskan "tidak diterjemahkan".
+  5. sisanya DIBIARKAN UTUH (jangan mengarang) + ditandai pada "belum".
+  6. transparansi: kunci "entri_dipakai" mencantumkan entri kamus yang benar-
+     benar dipakai (kata sumber -> arti Indonesia); padanan dari `kata_serap_*`
+     ditandai "sumber": "kata_serap".
 
 Data: frasa/bank-kata/<bahasa>/bank.json (bank kata bersama, di luar folder ini).
 """
@@ -85,6 +97,10 @@ def muat_kamus(bahasa: str) -> dict:
     dua peta lookup; entri satu kata masuk peta kata, entri >=2 kata masuk peta
     frasa. Peta frasa diisi belakangan supaya kepala kata menang untuk kata
     tunggal yang kebetulan sama.
+
+    Bagian opsional `kata_serap_*` (nama bagian berawalan "kata_serap") masuk
+    peta `serap` — dipakai paling akhir oleh `terjemah_latin_id` untuk kata
+    campur/code-switching yang tidak ada di kamus_dasar.
     """
     b = (bahasa or "").strip().lower()
     if b in _CACHE:
@@ -93,6 +109,7 @@ def muat_kamus(bahasa: str) -> dict:
     dok = json.loads(jalur.read_text(encoding="utf-8"))
     peta_frasa: dict[str, str] = {}
     peta_kata: dict[str, str] = {}
+    peta_serap: dict[str, str] = {}
 
     def _tambah(kunci: str, terj: str) -> None:
         k = _norm(_inti(kunci))
@@ -110,7 +127,20 @@ def muat_kamus(bahasa: str) -> dict:
     for e in dok.get("entri", []):          # kompatibilitas skema lama
         _tambah(e.get("frasa", ""), e.get("id", ""))
 
-    muat = {"frasa": peta_frasa, "kata": peta_kata, "meta": dok}
+    # kata_serap_* : padanan kata campur/code-switching -> peta `serap`
+    for nama, isi in dok.items():
+        if not str(nama).startswith("kata_serap") or not isinstance(isi, list):
+            continue
+        for e in isi:
+            if not isinstance(e, dict):
+                continue
+            k = _norm(_inti(str(e.get("kata", ""))))
+            terj = str(e.get("arti", "")).strip()
+            if k and terj:
+                peta_serap.setdefault(k, terj)
+
+    muat = {"frasa": peta_frasa, "kata": peta_kata, "serap": peta_serap,
+            "meta": dok}
     _CACHE[b] = muat
     return muat
 
@@ -132,8 +162,11 @@ def terjemah_latin_id(teks: str, bahasa: str) -> dict:
     """Terjemahkan teks Latin SEA ke Bahasa Indonesia via kamus bahasa.
 
     Offline penuh. Frasa/kata yang tidak ada dibiarkan utuh (tidak dikarang).
-    Kunci `entri_dipakai` berisi daftar {"kata", "arti"} yang benar-benar
-    dipakai dari kamus (transparansi), terurut sesuai urutan kata.
+    Urutan lookup: frasa_umum (longest-match) -> kamus_dasar -> `kata_serap_*`
+    (kata campur/code-switching) -> biarkan utuh.
+    Kunci `entri_dipakai` berisi daftar {"kata", "arti"[, "sumber"]} yang
+    benar-benar dipakai dari kamus (transparansi), terurut sesuai urutan kata;
+    padanan `kata_serap_*` bertanda "sumber": "kata_serap".
     """
     b = (bahasa or "").strip().lower()
     daftar = daftar_bahasa()
@@ -149,6 +182,7 @@ def terjemah_latin_id(teks: str, bahasa: str) -> dict:
 
     kamus = muat_kamus(b)
     peta_frasa, peta_kata = kamus["frasa"], kamus["kata"]
+    peta_serap = kamus.get("serap", {})   # kata campur (kata_serap_*), paling akhir
     maks_kata = max((len(k.split()) for k in peta_frasa), default=1)
 
     # potongan asli dipertahankan (termasuk tanda baca) utk rekonstruksi
@@ -184,6 +218,11 @@ def terjemah_latin_id(teks: str, bahasa: str) -> dict:
         # --- pass 2: fallback kata-per-kata (kamus_dasar / entri satu kata) ---
         if ketemu is None and p["core"] in peta_kata:
             ketemu = (1, peta_kata[p["core"]], p["core"])
+        # --- pass 3: kata campur (kata_serap_*) sebelum menyatakan tak ada ---
+        dari_serap = False
+        if ketemu is None and p["core"] in peta_serap:
+            ketemu = (1, peta_serap[p["core"]], p["core"])
+            dari_serap = True
         if ketemu is None:
             # tak ada di kamus -> DIBIARKAN UTUH, jangan mengarang
             hasil.append(p["asli"])
@@ -202,7 +241,10 @@ def terjemah_latin_id(teks: str, bahasa: str) -> dict:
         if awal and terj.startswith(awal):
             awal = ""
         hasil.append(f"{awal}{terj}{akhir}")
-        dipakai.append({"kata": kunci, "arti": terj})
+        entri_dipakai = {"kata": kunci, "arti": terj}
+        if dari_serap:
+            entri_dipakai["sumber"] = "kata_serap"
+        dipakai.append(entri_dipakai)
         cocok += L
         jumlah += L - 1
         i += L

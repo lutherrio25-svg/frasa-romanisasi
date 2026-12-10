@@ -24,7 +24,7 @@ from pathlib import Path
 
 AKAR = Path(__file__).resolve().parent
 sys.path.insert(0, str(AKAR))
-from kamus_latin_id import kunci_urut  # noqa: E402
+from kamus_latin_id import kunci_urut  # noqa: E402, RUF100
 
 BANK = AKAR.parent / "bank-kata"          # frasa/bank-kata/<bahasa>/bank.json
 SUMBER = AKAR / "sumber"
@@ -47,7 +47,8 @@ JUDUL = {
 }
 # tautan yang bukan kosakata (catatan pinggir di sel Swadesh)
 CATATAN_TAUTAN = re.compile(
-    r"(pronoun|Swadesh|Appendix|action=edit|redlink|see )", re.I)
+    r"(pronoun|Swadesh|Appendix|action=edit|redlink|see )",
+    re.IGNORECASE)
 
 
 def tautan_pertama(sel: str, indeks: int = 0) -> str:
@@ -350,14 +351,20 @@ def muat_lama(bahasa: str) -> list[dict]:
     if "entri" in dok:
         for e in dok["entri"]:
             keluar.append({"kunci": e["frasa"], "arti": e["id"],
-                           "sumber": e["sumber"]})
+                           "sumber": e["sumber"],
+                           "catatan": e.get("catatan", ""),
+                           "asal": e.get("asal")})
         return keluar
     for e in dok.get("kamus_dasar", []):
         keluar.append({"kunci": e["kata"], "arti": e["arti"],
-                       "sumber": e["sumber"]})
+                       "sumber": e["sumber"],
+                       "catatan": e.get("catatan", ""),
+                       "asal": e.get("asal")})
     for e in dok.get("frasa_umum", []):
         keluar.append({"kunci": e["frasa"], "arti": e["id"],
-                       "sumber": e["sumber"]})
+                       "sumber": e["sumber"],
+                       "catatan": e.get("catatan", ""),
+                       "asal": e.get("asal")})
     return keluar
 
 
@@ -384,7 +391,8 @@ def gabung(bahasa: str) -> tuple[list[dict], list[dict]]:
     entri: dict[str, dict] = {}
     konflik: list[str] = []
 
-    def _tambah(kunci: str, arti: str, sumber: str) -> None:
+    def _tambah(kunci: str, arti: str, sumber: str, catatan: str = "",
+                asal: str | None = None) -> None:
         k = kunci.strip()
         if not k or not arti.strip():
             return
@@ -396,10 +404,11 @@ def gabung(bahasa: str) -> tuple[list[dict], list[dict]]:
                                f"pertama")
             return
         entri[kunci_l] = {"kunci": k, "arti": arti.strip(), "sumber": sumber,
-                          "catatan": ""}
+                          "catatan": (catatan or "").strip(), "asal": asal}
 
     for e in muat_lama(bahasa):                       # 1. seed lama
-        _tambah(e["kunci"], e["arti"], e["sumber"])
+        _tambah(e["kunci"], e["arti"], e["sumber"], e.get("catatan", ""),
+                e.get("asal"))
     for w, a in kata_swadesh(bahasa):                 # 2. Swadesh (Wiktionary)
         _tambah(w, a, SUMBER_SW[bahasa])
     for w, a in EKSTRA.get(bahasa, []):               # 3. kurasi sendiri
@@ -418,6 +427,8 @@ def gabung(bahasa: str) -> tuple[list[dict], list[dict]]:
             baris = {"kata": e["kunci"], "arti": e["arti"], "sumber": e["sumber"]}
         else:
             baris = {"frasa": e["kunci"], "id": e["arti"], "sumber": e["sumber"]}
+        if e.get("asal"):                             # tag asal dipertahankan
+            baris["asal"] = e["asal"]
         if e["catatan"]:
             baris["catatan"] = e["catatan"]
         (dasar if "kata" in baris else frasa).append(baris)
@@ -477,6 +488,11 @@ def main() -> int:
         dok = meta(b, nama)
         dok["kamus_dasar"] = dasar
         dok["frasa_umum"] = frasa
+        # kunci tambahan (mis. kata_serap_*) ikut dipertahankan saat rebuild
+        for kunci, nilai in lama.items():
+            if kunci not in dok and kunci not in ("kamus_dasar", "frasa_umum",
+                                                  "entri"):
+                dok[kunci] = nilai
         jalur.write_text(json.dumps(dok, ensure_ascii=False, indent=1) + "\n",
                          encoding="utf-8")
         print(f"{b}: kamus_dasar={len(dasar)}  frasa_umum={len(frasa)}")
