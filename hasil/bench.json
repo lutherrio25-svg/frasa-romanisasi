@@ -4,46 +4,36 @@
     "ar",
     "ko",
     "th",
-    "ru"
+    "ru",
+    "ar_kasual",
+    "my",
+    "lo",
+    "km"
   ],
   "hasil": [
     {
       "kode": "hi",
-      "jumlah": 2,
-      "recall_pipeline": 0.266,
-      "recall_tool": 0.207,
-      "delta_rata2": -0.058,
+      "jumlah": 1,
+      "recall_pipeline": 0.884,
+      "recall_tool": 0.349,
+      "delta_rata2": -0.535,
       "detail": [
         {
-          "lagu": "[Chorus: Neha Kakkar]",
-          "recall_pipeline": 0.066,
-          "recall_tool": 0.066,
-          "precision_tool": 0.164,
-          "delta": -0.0
-        },
-        {
           "lagu": "[Pre-Chorus]",
-          "recall_pipeline": 0.465,
+          "recall_pipeline": 0.884,
           "recall_tool": 0.349,
           "precision_tool": 0.375,
-          "delta": -0.116
+          "delta": -0.535
         }
       ]
     },
     {
       "kode": "ko",
-      "jumlah": 7,
-      "recall_pipeline": 0.731,
-      "recall_tool": 0.731,
-      "delta_rata2": 0.0,
+      "jumlah": 6,
+      "recall_pipeline": 0.944,
+      "recall_tool": 0.946,
+      "delta_rata2": 0.002,
       "detail": [
-        {
-          "lagu": "[Chorus: BIG Naughty, Choiza]",
-          "recall_pipeline": 0.047,
-          "recall_tool": 0.047,
-          "precision_tool": 0.055,
-          "delta": -0.0
-        },
         {
           "lagu": "[Verse 2: Lisa]",
           "recall_pipeline": 0.955,
@@ -60,10 +50,10 @@
         },
         {
           "lagu": "[Chorus: Hyunjin, Lee Know]",
-          "recall_pipeline": 0.961,
+          "recall_pipeline": 0.948,
           "recall_tool": 0.961,
           "precision_tool": 0.961,
-          "delta": -0.0
+          "delta": 0.013
         },
         {
           "lagu": "[Pre-Chorus: Sio, All]",
@@ -81,10 +71,10 @@
         },
         {
           "lagu": "[Verse 2]",
-          "recall_pipeline": 0.344,
-          "recall_tool": 0.344,
-          "precision_tool": 0.355,
-          "delta": -0.0
+          "recall_pipeline": 0.953,
+          "recall_tool": 0.953,
+          "precision_tool": 0.938,
+          "delta": 0.0
         }
       ]
     },
@@ -172,9 +162,9 @@
     {
       "kode": "ar",
       "jumlah": 6,
-      "recall_pipeline": 0.278,
+      "recall_pipeline": 0.275,
       "recall_tool": 0.285,
-      "delta_rata2": 0.008,
+      "delta_rata2": 0.011,
       "detail": [
         {
           "lagu": "[El-Mat'a' El-Tani]",
@@ -199,10 +189,10 @@
         },
         {
           "lagu": "[Part 2: Mohamed Ramadan]",
-          "recall_pipeline": 0.653,
+          "recall_pipeline": 0.636,
           "recall_tool": 0.653,
           "precision_tool": 0.669,
-          "delta": -0.0
+          "delta": 0.017
         },
         {
           "lagu": "[Chorus]",
@@ -219,6 +209,39 @@
           "delta": 0.047
         }
       ]
+    },
+    {
+      "kode": "my",
+      "jumlah": 2,
+      "recall_pipeline": 0.161,
+      "recall_tool": 0.161,
+      "delta_rata2": 0.0,
+      "detail": [
+        {
+          "lagu": "[Refrain]",
+          "recall_pipeline": 0.2,
+          "recall_tool": 0.2,
+          "precision_tool": 0.213,
+          "delta": 0.0
+        },
+        {
+          "lagu": "[Bridge]",
+          "recall_pipeline": 0.122,
+          "recall_tool": 0.122,
+          "precision_tool": 0.072,
+          "delta": -0.0
+        }
+      ]
+    },
+    {
+      "kode": "lo",
+      "jumlah": 0,
+      "catatan": "tidak ada pasangan asli+manusia (Genius)"
+    },
+    {
+      "kode": "km",
+      "jumlah": 0,
+      "catatan": "tidak ada pasangan asli+manusia (Genius)"
     }
   ]
 }

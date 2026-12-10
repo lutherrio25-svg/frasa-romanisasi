@@ -426,11 +426,11 @@ _MY_MATRA = set(chr(c) for c in
                 (0x102B, 0x102C, 0x102D, 0x102E, 0x102F, 0x1030, 0x1031,
                  0x1032, 0x1036))
 _MY_KONSAN = {
-    "က": "k", "ခ": "kh", "ဂ": "g", "ဃ": "gh", "င": "ng",
-    "စ": "c", "ဆ": "ch", "ဇ": "j", "ဈ": "jh", "ည": "ny",
-    "ဋ": "t", "ဌ": "th", "ဍ": "d", "ဎ": "dh", "ဏ": "n",
-    "တ": "t", "ထ": "th", "ဒ": "d", "ဓ": "dh", "န": "n",
-    "ပ": "p", "ဖ": "ph", "ဗ": "b", "ဘ": "bh", "မ": "m",
+    "က": "k", "ခ": "kh", "ဂ": "g", "ဃ": "g", "င": "ng",
+    "စ": "c", "ဆ": "ch", "ဇ": "j", "ဈ": "j", "ည": "ny",
+    "ဋ": "t", "ဌ": "th", "ဍ": "d", "ဎ": "d", "ဏ": "n",
+    "တ": "t", "ထ": "th", "ဒ": "d", "ဓ": "d", "န": "n",
+    "ပ": "p", "ဖ": "ph", "ဗ": "b", "ဘ": "b", "မ": "m",
     "ယ": "y", "ရ": "r", "လ": "l", "ဝ": "w", "သ": "s",
     "ဟ": "h", "ဠ": "l", "အ": "", "ဿ": "s",
 }
@@ -461,18 +461,22 @@ def _my_seg(i: str) -> tuple:
             vok += _MY_VOWEL[ch]
         j += 1                       # ့ း dibuang (gaya lirik polos)
     seq = set(vok)
-    if "i" in seq and "u" in seq:    # ို
+    if "i" in seq and "u" in seq:    # ို -> o
         bv = "o"
-    elif "e" in seq and "a" in seq:  # ော
-        bv = "o"
+    elif "e" in seq and "a" in seq:  # ော -> au (ကျောင်း -> kyaung)
+        bv = "au"
     elif seq:
         bv = "".join(v for v in "aeiou" if v in seq)
     elif mati:
         bv = ""                      # koda: vokal inheren hilang
     else:
         bv = "a"                     # vokal inheren
-    suara = ((base + med) if med else (base or "a")) if mati \
-        else base + med + bv
+    if seq:                          # vokal eksplisit menang atas ်
+        suara = base + med + bv
+    elif mati:
+        suara = (base + med) if med else (base or "a")
+    else:
+        suara = base + med + bv
     return suara, j
 
 
@@ -511,6 +515,7 @@ def _my_to_roman(text: str) -> str:
 _LO_KONSAN = dict(zip("ກຂຄງຈຊຍດຕຖທນบปຜຝພຟມຢຣລວສຫອຮ",
                       "กขคงจชยดตถทนบปผฝพฟมยรลวสหอฮ"))
 _LO_KONSAN["ຊ"] = "ส"
+_LO_KONSAN[chr(0x0E9A)] = chr(0x0E1A)  # ບ -> บ (pernah tertukar dgn Thai)
 _LO_VOWEL = {
     0x0EC0: chr(0x0E40), 0x0EC1: chr(0x0E41), 0x0EC2: chr(0x0E42),
     0x0EC3: chr(0x0E44), 0x0EC4: chr(0x0E43), 0x0EB0: chr(0x0E30),
@@ -546,7 +551,7 @@ def _lo_to_roman(text: str) -> str:
             s = unicodedata.normalize("NFD", _rtgs(thai))
             s = "".join(c for c in s if not unicodedata.category(c)
                         .startswith("M"))
-            hasil.append(_re_spasi.sub(r"\s{2,}", " ", s).strip())
+            hasil.append(_re_spasi.sub(" ", s).strip())
         except Exception:
             hasil.append("")
     return "\n".join(hasil)
@@ -604,6 +609,18 @@ def _aksara_ke_roman(line: str) -> str:
                 return s
         except Exception:
             pass
+    # Birma -> per SUKU (kamus+tata suku tulis-sendiri; menang bench my
+    # +0.121: recall0.040 -> 0.161 vs romanisasi manusia Genius)
+    if _r.search(r"[\u1000-\u109F]", line):
+        s = _my_to_roman(line)
+        if s.strip():
+            return s
+    # Lao -> tulisan Thai lalu RTGS per kata (uji rujukan25/31 vs anyascii13/31;
+    # belum ada pasangan romanisasi manusia Lao di Genius -> bench menunggu data)
+    if _r.search(r"[\u0E80-\u0EFF]", line):
+        s = _lo_to_roman(line)
+        if s.strip():
+            return s
     # Arab -> ISO233 (nama src "Arab" = lookup paling bersih di aksharamukha)
     if _r.search(r"[؀-ۿݐ-ݿ]", line):
         try:
