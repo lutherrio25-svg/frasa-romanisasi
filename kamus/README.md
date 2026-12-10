@@ -1,26 +1,36 @@
-# Kamus —5 Lapisan Urut (fondasi → perluasan)
+# Kamus — Urutan Bangun (basic dulu, terjemahan menyusul)
 
-> Urutan: **00-huruf →01-kepala-kata →02-arti-dan-bukti →03-tata-bahasa
-> →04-perluasan-frekuensi**. (Ejaan baku menyatu di lapisan00.)
->
-> Prinsip: jangan melompat ke lapisan atas sebelum lapisan bawah siap.
+> **Urutan visi operator: huruf → angka → simbol → kata → kalimat → (baru) terjemahan.**
+> **Kita BELUM melakukan terjemahan apa pun** — semua fondasi dicatat MENTAH
+> dulu supaya rapi; lapisan terjemahan baru dikerjakan setelah basic lengkap.
 
-| # | Folder | Lapisan | Isi |
-|---|---|---|---|
-|0| `00-huruf/` | **Fondasi paling dasar** | Inventaris huruf/aksara + normalisasi + standar romanisasi + ejaan baku KBBI — terbagi `latin/` & `non-latin/` |
-|1| `01-kepala-kata/` | Kata apa yang layak masuk | Daftar lemma (kata mentah dulu, tanpa translasi) |
-|2| `02-arti-dan-bukti/` | Makna + bukti | Padanan arti + jejak sumber (bench silang = alat uji) |
-|3| `03-tata-bahasa/` | Kedalaman entri | Label POS, ragam, contoh kalimat |
-|4| `04-perluasan-frekuensi/` | Pertumbuhan bertahap | Ekspansi urut frekuensi + coverage test lirik |
+## Struktur folder (00–07)
+
+### FASE BASIC — MENTAH (00–04) ← sedang dikerjakan
+| # | Folder | Isi |
+|---|---|---|
+|0| `00-huruf/` ✅ | Inventaris huruf/aksara DUNIA (Latin + non-Latin per tipologi) + normalisasi + standar romanisasi + ejaan baku KBBI |
+|1| `01-angka/` | Sistem angka: bentuk digit lokal, sistem bilangan, penulisan angka dalam teks |
+|2| `02-simbol/` | Tanda baca, mata uang, matematika, teknis, musikal, emoji — kelas karakter ketiga |
+|3| `03-kata/` | Kepala kata mentah per bidang makna (domain) — TANPA padanan arti |
+|4| `04-kalimat/` | Pola kalimat + contoh kalimat ASLI — TANPA terjemahan |
+
+### FASE TERJEMAHAN & KEDALAMAN (05–07) — MENYUSUL, BELUM DIKERJAKAN
+| # | Folder | Isi |
+|---|---|---|
+|5| `05-arti-dan-bukti/` | Padanan arti + jejak sumber (bench silang = alat uji) |
+|6| `06-tata-bahasa/` | Label POS, ragam, partikel |
+|7| `07-perluasan-frekuensi/` | Ekspansi urut frekuensi + coverage test lirik |
 
 ## Peta ke aset yang sudah ada (jangan didobel)
-- Data entri hidup → `../bank-kata/<bahasa>/bank.json` (lapisan1+2)
-- Engine + bench → `../kamus-terjemahan/` (terjemah_latin_id, bench_kamus.py)
-- Backend aksara (romanisasi) → `../xx.py` per bahasa — lapisan0 mencatat
-  KEPUTUSAN standarnya, bukan mengulang kode
-- Lapisan3 &4 (tata bahasa, frekuensi) BELUM ADA — tempatnya berkembang
+- Data entri terjemahan hidup (hasil KERJA LAMA) → `../bank-kata/<bahasa>/bank.json`
+  — tetap dihormati, jadi milik fase `05` bila kelak disatukan; FASE BASIC
+  berjalan TERPISAH dulu sesuai instruksi operator.
+- Engine + bench → `../kamus-terjemahan/`
+- Backend aksara → `../xx.py` — `00-huruf` mencatat KEPUTUSAN standarnya.
 
 ## Aturan kontribusi
-1. Data masuk di folder lapisan yang sesuai; tanpa data mentah di akar.
-2. Sumber + lisensi wajib (CC BY-SA = atribusi; tanpa lisensi = jangan disalin).
-3. Perubahan besar dicatat bertanggal di README lapisan.
+1. Fase BASIC (00–04) = **MENTAH, tanpa terjemahan** — padanan Indonesia baru di05.
+2. Data masuk folder fase yang sesuai; tanpa data mentah di akar.
+3. Sumber + lisensi wajib (CC BY-SA = atribusi; tanpa lisensi = jangan disalin).
+4. Perubahan besar dicatat bertanggal di README lapisan.

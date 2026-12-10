@@ -1,4 +1,4 @@
-# Lapisan3 — Tata Bahasa (label, ragam, contoh)
+# Lapisan6 — Tata Bahasa (label, ragam, contoh)
 
 **Pertanyaan: bagaimana kata itu dipakai?** — STATUS: BELUM DIKERJAKAN.
 

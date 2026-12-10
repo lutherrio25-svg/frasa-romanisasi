@@ -8,17 +8,17 @@ Urutan kamus dimulai DI SINI — tidak ada kata tanpa huruf.
 - **Inventaris huruf/aksara per bahasa**: Latin (A–Z + diakritik), Hanzi,
   Kana/Kanji, Hangul, Cyrillic, Devanagari, Arab, Thai, Myanmar, Khmer, Lao.
 - **Normalisasi bentuk tulis**: NFKC, tradisional↔sederhana (zh), diakritik
-  vietnam, ligatur — rapikan SEBELUM masuk lapisan1.
+  vietnam, ligatur — rapikan SEBELUM masuk lapisan3 (kata).
 - **Standar romanisasi sebagai "ejaan baku" aksara** (dipindah dari lapisan
   ejaan-baku lama): Hepburn (ja), Revised Romanization (ko), pinyin tanpa
   nada (zh), ISO233/ALA-LC (ar, hi), RTGS (th).
 - **Ejaan baku sisi Indonesia (KBBI)**: `pensel→pensil`, `nafas→napas` —
-  diterapkan di lapisan2 saat menyimpan arti (contoh koreksi bench
+  diterapkan di lapisan5 saat menyimpan arti (menyusul) (contoh koreksi bench
   2026-12-10 di `../bank-kata/ms/bank.json`).
 
 ## Aturan
 - Setiap bahasa yang masuk wajib punya keputusan "huruf + normalisasi +
-  standar romanisasi" dulu, baru boleh kumpul kata (lapisan1).
+  standar romanisasi" dulu, baru boleh kumpul kata (lapisan3).
 - Romanisasi aksara = urusan backend di `../xx.py` (frasa); lapisan ini
   mencatat KEPUTUSAN standarnya (yang dipakai + mengapa), bukan mengulang kode.
 
