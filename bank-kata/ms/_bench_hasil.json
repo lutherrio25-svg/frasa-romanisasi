@@ -1,0 +1,135 @@
+{
+  "bahasa": "ms",
+  "jumlah_bank": 370,
+  "jumlah_referensi": 370,
+  "padu": 370,
+  "cocok": 350,
+  "beda": 20,
+  "beda_referensi_ragu": 2,
+  "hilang": 0,
+  "akurasi_persen": 94.59,
+  "akurasi_terhadap_semua_bank_persen": 94.59,
+  "detail_beda": [
+    {
+      "kata": "bakar",
+      "bank": "membakar",
+      "referensi": "bakar",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "belah",
+      "bank": "membelah",
+      "referensi": "belah",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "bunuh",
+      "bank": "membunuh",
+      "referensi": "bunuh",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "buru",
+      "bank": "berburu",
+      "referensi": "buru",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "faham",
+      "bank": "mengerti",
+      "referensi": "paham",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "fikir",
+      "bank": "berpikir",
+      "referensi": "pikir",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "gali",
+      "bank": "menggali",
+      "referensi": "gali",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "garu",
+      "bank": "menggaruk",
+      "referensi": "garuk?",
+      "referensi_ragu": true
+    },
+    {
+      "kata": "gigit",
+      "bank": "menggigit",
+      "referensi": "gigit",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "hisap",
+      "bank": "menghisap",
+      "referensi": "hisap",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "katil",
+      "bank": "tempat tidur",
+      "referensi": "kasur",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "kenapa",
+      "bank": "mengapa",
+      "referensi": "kenapa",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "ludah",
+      "bank": "meludah",
+      "referensi": "ludah?",
+      "referensi_ragu": true
+    },
+    {
+      "kata": "mesti",
+      "bank": "mesti",
+      "referensi": "harus",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "motorsikal",
+      "bank": "motor",
+      "referensi": "sepeda motor",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "percuma",
+      "bank": "gratis",
+      "referensi": "percuma",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "potong",
+      "bank": "memotong",
+      "referensi": "potong",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "pukul",
+      "bank": "memukul",
+      "referensi": "pukul",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "tikam",
+      "bank": "menusuk",
+      "referensi": "tikam",
+      "referensi_ragu": false
+    },
+    {
+      "kata": "tiup",
+      "bank": "meniup",
+      "referensi": "tiup",
+      "referensi_ragu": false
+    }
+  ],
+  "detail_hilang": []
+}
