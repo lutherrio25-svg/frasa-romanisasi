@@ -1,0 +1,978 @@
+{
+ "bahasa": "tet",
+ "nama": "Tetum (Timor-Leste)",
+ "sumber_dan_lisensi": "Entri frasa/angka/kendaraan: Wikivoyage 'Tetum phrasebook' dan Wikitravel (CC BY-SA 4.0); entri kosakata: Wiktionary 'Appendix:Tetum Swadesh list' (CC BY-SA 4.0). Terjemahan gloss Inggris -> Indonesia disusun kurasi sendiri. Bagian data ini mengikuti lisensi CC BY-SA 4.0 sumbernya, terpisah dari lisensi kode repo.",
+ "catatan_cakupan": "Cakupan AWAL (bukan kamus lengkap): sapaan, frasa perjalanan, angka, hari, kendaraan, dan kosakata inti daftar Swadesh 207 pilihan. Kosakata modern dan gaya lirik kontemporer belum lengkap.",
+ "entri": [
+  {
+   "frasa": "Bondia",
+   "id": "selamat pagi",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Botarde",
+   "id": "selamat sore",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Bonoite",
+   "id": "selamat malam",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ola",
+   "id": "halo",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Elo",
+   "id": "halo",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Diak ka lae?",
+   "id": "apa kabar",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ha'u di'ak",
+   "id": "saya baik",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Obrigadu",
+   "id": "terima kasih",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Obrigadu barak",
+   "id": "terima kasih banyak",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Favór ida",
+   "id": "tolong",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Kolisensa",
+   "id": "permisi",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Deskupa",
+   "id": "maaf",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Sin",
+   "id": "ya",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Lae",
+   "id": "tidak",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ha'u ba lai",
+   "id": "selamat tinggal",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Atelogu",
+   "id": "sampai jumpa",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Até amañá",
+   "id": "sampai besok",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ajuda",
+   "id": "tolong",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ita bele ko'alia Inglés?",
+   "id": "apakah kamu bisa berbahasa Inggris?",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ha'u la komprende",
+   "id": "saya tidak mengerti",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Sintina iha ne'ebe?",
+   "id": "di mana kamar mandi?",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Nia presu hira?",
+   "id": "berapa harganya?",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ita nia naran saida?",
+   "id": "siapa namamu?",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ha'u nia naran",
+   "id": "nama saya",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Ohin loron",
+   "id": "hari ini",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "aban loron",
+   "id": "besok",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "horseik loron",
+   "id": "kemarin",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Dumingu",
+   "id": "Minggu",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Segunda",
+   "id": "Senin",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Tersa",
+   "id": "Selasa",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Kuarta",
+   "id": "Rabu",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Kinta",
+   "id": "Kamis",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Sesta",
+   "id": "Jumat",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "Sabadu",
+   "id": "Sabtu",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ida",
+   "id": "satu",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "rua",
+   "id": "dua",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "tolu",
+   "id": "tiga",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "haat",
+   "id": "empat",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "neen",
+   "id": "enam",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hitu",
+   "id": "tujuh",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "walu",
+   "id": "delapan",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "sia",
+   "id": "sembilan",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "sanulu",
+   "id": "sepuluh",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "atus ida",
+   "id": "seratus",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "rihun ida",
+   "id": "seribu",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "bis",
+   "id": "bus",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "kareta",
+   "id": "mobil",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "kamioneta",
+   "id": "truk",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "aviaun",
+   "id": "pesawat",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "motór",
+   "id": "motor",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "bisikleta",
+   "id": "sepeda",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "bero",
+   "id": "perahu",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "kombiu",
+   "id": "kereta api",
+   "sumber": "wikivoyage:tetum_phrasebook (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ha'u",
+   "id": "saya",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ó",
+   "id": "kamu",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "nia",
+   "id": "dia",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ita",
+   "id": "kita",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "imi",
+   "id": "kalian",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "sira",
+   "id": "mereka",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ida ne'e",
+   "id": "ini",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ida ne'ebá",
+   "id": "itu",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "iha ne'e",
+   "id": "di sini",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "iha ne'ebá",
+   "id": "di sana",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "sé",
+   "id": "siapa",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "saida",
+   "id": "apa",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "iha ne'ebé",
+   "id": "di mana",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "bainhira",
+   "id": "kapan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "oinsá",
+   "id": "bagaimana",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "la'ós",
+   "id": "tidak",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hotu",
+   "id": "semua",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "barak",
+   "id": "banyak",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "balu",
+   "id": "sebagian",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "seluk",
+   "id": "lain",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "uitoan de'it",
+   "id": "sedikit",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "boot",
+   "id": "besar",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ki'ik",
+   "id": "kecil",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "naruk",
+   "id": "panjang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "badak",
+   "id": "pendek",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "todan",
+   "id": "berat",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "mihis",
+   "id": "tipis",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "feto",
+   "id": "wanita",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "mane",
+   "id": "pria",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ema",
+   "id": "orang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "labarik",
+   "id": "anak kecil",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "la'en",
+   "id": "istri",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fe'en",
+   "id": "suami",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "inan",
+   "id": "ibu",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "aman",
+   "id": "ayah",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "animál",
+   "id": "hewan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "manu-rade",
+   "id": "burung",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "asu",
+   "id": "anjing",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "samea",
+   "id": "ular",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ai",
+   "id": "pohon",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ai-laran",
+   "id": "hutan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ai-fuan",
+   "id": "buah",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fini",
+   "id": "biji",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ai-tahan",
+   "id": "daun",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ai-funan",
+   "id": "bunga",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "isin",
+   "id": "daging",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ra'an",
+   "id": "darah",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ru'in",
+   "id": "tulang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "manu-tolun",
+   "id": "telur",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fulun",
+   "id": "bulu",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fu'uk",
+   "id": "rambut",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ulun",
+   "id": "kepala",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "tilun",
+   "id": "telinga",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "matan",
+   "id": "mata",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "inus",
+   "id": "hidung",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ibun",
+   "id": "mulut",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "nehan",
+   "id": "gigi",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "nanal",
+   "id": "lidah",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ain",
+   "id": "kaki",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "liman",
+   "id": "tangan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fuan",
+   "id": "hati",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hemu",
+   "id": "minum",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "han",
+   "id": "makan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hamnasa",
+   "id": "tertawa",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hare'e",
+   "id": "melihat",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "rona",
+   "id": "mendengar",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hatene",
+   "id": "tahu",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hanoin",
+   "id": "berpikir",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ta'uk",
+   "id": "takut",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "toba",
+   "id": "tidur",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "moris",
+   "id": "hidup",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "mate",
+   "id": "mati",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "funu",
+   "id": "berperang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "la'o",
+   "id": "berjalan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "mai",
+   "id": "datang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "tu'ur",
+   "id": "duduk",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "hamri'ik",
+   "id": "berdiri",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fila",
+   "id": "kembali",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "monu",
+   "id": "jatuh",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fó",
+   "id": "beri",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ka'er",
+   "id": "pegang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fase",
+   "id": "cuci",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "dada",
+   "id": "tarik",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "dudu",
+   "id": "dorong",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "so'e",
+   "id": "lempar",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "kose",
+   "id": "jahit",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "sura",
+   "id": "hitung",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "dehan",
+   "id": "katakan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "kanta",
+   "id": "menyanyi",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "joga",
+   "id": "bermain",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "suli",
+   "id": "mengalir",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "sunu",
+   "id": "bakar",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ke'e",
+   "id": "gali",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "nani",
+   "id": "berenang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "loron",
+   "id": "hari",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fulan",
+   "id": "bulan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fitun",
+   "id": "bintang",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "be'e",
+   "id": "air",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "udan",
+   "id": "hujan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "mota",
+   "id": "sungai",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "tasi",
+   "id": "laut",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "masin",
+   "id": "garam",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "fatuk",
+   "id": "batu",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "dai",
+   "id": "tanah",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "kalohan",
+   "id": "awan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "lalehan",
+   "id": "langit",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "anin",
+   "id": "angin",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ahi",
+   "id": "api",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "dalan",
+   "id": "jalan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "foho",
+   "id": "gunung",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "me'an",
+   "id": "merah",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "kinur",
+   "id": "kuning",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "mutin",
+   "id": "putih",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "metan",
+   "id": "hitam",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "malirin",
+   "id": "dingin",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "manas",
+   "id": "panas",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "nakonu",
+   "id": "penuh",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "foun",
+   "id": "baru",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "diat",
+   "id": "baik",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "a'at",
+   "id": "buruk",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "lo'os",
+   "id": "benar",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "besik",
+   "id": "dekat",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "do'ok",
+   "id": "jauh",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "karuk",
+   "id": "kiri",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "iha",
+   "id": "di",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ho",
+   "id": "dengan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "no",
+   "id": "dan",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "se",
+   "id": "jika",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "tanba",
+   "id": "karena",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "naran",
+   "id": "nama",
+   "sumber": "wiktionary:appendix:tetum_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "ami",
+   "id": "kami",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ne'e",
+   "id": "ini",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ne'ebá",
+   "id": "itu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "be",
+   "id": "akan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ka",
+   "id": "kah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "la",
+   "id": "tidak",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "de'it",
+   "id": "saja",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "hamutuk",
+   "id": "bersama-sama",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ohin",
+   "id": "hari ini",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "aban",
+   "id": "besok",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "horseik",
+   "id": "kemarin",
+   "sumber": "kurasi"
+  }
+ ]
+}

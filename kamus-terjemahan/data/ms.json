@@ -1,0 +1,903 @@
+{
+ "bahasa": "ms",
+ "nama": "Melayu (Malaysia/Brunei)",
+ "sumber_dan_lisensi": "kurasi asli, bebas dipakai — disusun manual dari pengetahuan umum penutur Melayu; tidak disalin dari korpus mana pun",
+ "catatan_cakupan": "Cakupan AWAL (bukan kamus lengkap): sapaan, ungkapan sehari-hari, sebagian kosakata dasar yang berbeda dari Indonesia, dan frasa umum lirik. Angka 1-10 Melayu identik dengan Indonesia sehingga tidak dimasukkan (tidak menambah informasi). Frasa ragu sengaja tidak dimasukkan.",
+ "entri": [
+  {
+   "frasa": "apa khabar",
+   "id": "apa kabar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "khabar baik",
+   "id": "kabar baik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "khabar",
+   "id": "kabar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat pagi",
+   "id": "selamat pagi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat petang",
+   "id": "selamat sore",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat malam",
+   "id": "selamat malam",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat tengah hari",
+   "id": "selamat siang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat datang",
+   "id": "selamat datang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat tinggal",
+   "id": "selamat tinggal",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sampai jumpa",
+   "id": "sampai jumpa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jumpa lagi",
+   "id": "jumpa lagi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "terima kasih",
+   "id": "terima kasih",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "terima kasih banyak",
+   "id": "terima kasih banyak",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sama-sama",
+   "id": "sama-sama",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "minta maaf",
+   "id": "minta maaf",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tolong saya",
+   "id": "tolong saya",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jangan risau",
+   "id": "jangan khawatir",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tidak mengapa",
+   "id": "tidak apa-apa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tak apa",
+   "id": "tidak apa-apa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "baiklah",
+   "id": "baiklah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "okey",
+   "id": "oke",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tunggu sekejap",
+   "id": "tunggu sebentar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jom makan",
+   "id": "ayo makan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jom pergi",
+   "id": "ayo pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "awak siapa",
+   "id": "kamu siapa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "siapa nama anda",
+   "id": "siapa nama kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya tidak faham",
+   "id": "saya tidak mengerti",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "faham",
+   "id": "mengerti",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "di mana tandas",
+   "id": "di mana kamar mandi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "berapa harga ini",
+   "id": "berapa harganya",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya lapar sangat",
+   "id": "saya sangat lapar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya dahaga",
+   "id": "saya haus",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya penat",
+   "id": "saya lelah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya tidak sihat",
+   "id": "saya tidak sehat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jangan sedih",
+   "id": "jangan sedih",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jangan marah",
+   "id": "jangan marah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "awak cantik",
+   "id": "kamu cantik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya rindu awak",
+   "id": "saya rindu kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya sayang awak",
+   "id": "saya sayang kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "mahukah kamu",
+   "id": "maukah kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya mahu",
+   "id": "saya mau",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "mahu",
+   "id": "mau",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "nak pergi",
+   "id": "mau pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "mesti pergi",
+   "id": "harus pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "cuba lagi",
+   "id": "coba lagi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "cuba",
+   "id": "coba",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "guna ini",
+   "id": "pakai ini",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "guna",
+   "id": "pakai",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "apa yang berlaku",
+   "id": "apa yang terjadi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "berlaku",
+   "id": "terjadi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kenapa",
+   "id": "mengapa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "bila",
+   "id": "kapan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sebab",
+   "id": "karena",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kerana",
+   "id": "karena",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sahaja",
+   "id": "saja",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tiada",
+   "id": "tidak ada",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tak pernah",
+   "id": "tidak pernah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sesetengah",
+   "id": "sebagian",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sangat gembira",
+   "id": "sangat senang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "berbeza",
+   "id": "berbeda",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "betul",
+   "id": "benar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "percuma",
+   "id": "gratis",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sedap",
+   "id": "enak",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "pening",
+   "id": "pusing",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "berjaya",
+   "id": "berhasil",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "bapa",
+   "id": "ayah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kawan",
+   "id": "teman",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kawan baik",
+   "id": "teman baik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jiran",
+   "id": "tetangga",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "lelaki",
+   "id": "pria",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "perempuan",
+   "id": "wanita",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "budak",
+   "id": "anak",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "doktor",
+   "id": "dokter",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "polis",
+   "id": "polisi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tentera",
+   "id": "tentara",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jururawat",
+   "id": "perawat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "universiti",
+   "id": "universitas",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "hospital",
+   "id": "rumah sakit",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ubat",
+   "id": "obat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kereta",
+   "id": "mobil",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "bas",
+   "id": "bus",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "basikal",
+   "id": "sepeda",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "motorsikal",
+   "id": "motor",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "bandar",
+   "id": "kota",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kedai",
+   "id": "toko",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "akhbar",
+   "id": "koran",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "bilik",
+   "id": "kamar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tingkap",
+   "id": "jendela",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kerusi",
+   "id": "kursi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "beg",
+   "id": "tas",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kasut",
+   "id": "sepatu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "seluar",
+   "id": "celana",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "skrin",
+   "id": "layar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "telefon",
+   "id": "telepon",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kapal terbang",
+   "id": "pesawat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jambatan",
+   "id": "jembatan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "stesen",
+   "id": "stasiun",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "lapangan terbang",
+   "id": "bandara",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kerajaan",
+   "id": "pemerintah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "muzik",
+   "id": "musik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "filem",
+   "id": "film",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sejuk",
+   "id": "dingin",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "semalam",
+   "id": "kemarin",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "esok",
+   "id": "besok",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "minggu lepas",
+   "id": "minggu lalu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tahun lepas",
+   "id": "tahun lalu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "masa",
+   "id": "waktu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "apa",
+   "id": "apa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya",
+   "id": "saya",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kamu",
+   "id": "kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "awak",
+   "id": "kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ini",
+   "id": "ini",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "itu",
+   "id": "itu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "yang",
+   "id": "yang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "dan",
+   "id": "dan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "atau",
+   "id": "atau",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tidak",
+   "id": "tidak",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "bukan",
+   "id": "bukan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "untuk",
+   "id": "untuk",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "dengan",
+   "id": "dengan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "dari",
+   "id": "dari",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ke",
+   "id": "ke",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "di",
+   "id": "di",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "pada",
+   "id": "pada",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sudah",
+   "id": "sudah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "belum",
+   "id": "belum",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "akan",
+   "id": "akan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sedang",
+   "id": "sedang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "lagi",
+   "id": "lagi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "juga",
+   "id": "juga",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "hanya",
+   "id": "hanya",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sangat",
+   "id": "sangat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "lebih",
+   "id": "lebih",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "semua",
+   "id": "semua",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "beberapa",
+   "id": "beberapa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "setiap",
+   "id": "setiap",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selalu",
+   "id": "selalu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "pernah",
+   "id": "pernah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "masih",
+   "id": "masih",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "boleh",
+   "id": "boleh",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "mesti",
+   "id": "mesti",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "suka",
+   "id": "suka",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "benci",
+   "id": "benci",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "pergi",
+   "id": "pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "datang",
+   "id": "datang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "makan",
+   "id": "makan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "minum",
+   "id": "minum",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tidur",
+   "id": "tidur",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kerja",
+   "id": "kerja",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "belajar",
+   "id": "belajar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "baca",
+   "id": "baca",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tulis",
+   "id": "tulis",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "dengar",
+   "id": "dengar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "lihat",
+   "id": "lihat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "beli",
+   "id": "beli",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jual",
+   "id": "jual",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "bayar",
+   "id": "bayar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tunggu",
+   "id": "tunggu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "ambil",
+   "id": "ambil",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "beri",
+   "id": "beri",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "buka",
+   "id": "buka",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tutup",
+   "id": "tutup",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jalan",
+   "id": "jalan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "lari",
+   "id": "lari",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "naik",
+   "id": "naik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "turun",
+   "id": "turun",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "duduk",
+   "id": "duduk",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "panggil",
+   "id": "panggil",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tanya",
+   "id": "tanya",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jawab",
+   "id": "jawab",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "cerita",
+   "id": "cerita",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "hati",
+   "id": "hati",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "cinta",
+   "id": "cinta",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "rindu",
+   "id": "rindu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sayang",
+   "id": "sayang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "menangis",
+   "id": "menangis",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "senyum",
+   "id": "senyum",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "mimpi",
+   "id": "mimpi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "janji",
+   "id": "janji",
+   "sumber": "kurasi"
+  }
+ ]
+}
