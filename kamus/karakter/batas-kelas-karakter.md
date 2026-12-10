@@ -12,7 +12,7 @@ batas, normalisasi bisa salah membuang/mempertahankan karakter.
    karakter yang kelassinya X tapi lazim dipakai sebagai Y → tetap X
    dengan anotasi "berfungsi sebagai Y".
 
-## Daftar jebakan (batas kelas) — wajib diperiksa sebelum mengisi02-simbol
+## Daftar jebakan (batas kelas) — wajib diperiksa sebelum mengisikarakter/simbol
 
 | Karakter | Jebakan | Kelas Unicode (ARBITER) | Catatan fungsi |
 |---|---|---|---|
@@ -30,9 +30,9 @@ batas, normalisasi bisa salah membuang/mempertahankan karakter.
 | `«» “ ” ‘ ’` | kutip | **Pi/Pf** (punctuation) | gaya per bahasa |
 
 ## Pemakaian di lapisan
-- **00-huruf**: hanya karakter kelas `L*` — daftar ini jadi penanda batas.
-- **01-angka**: kelas `N*` (termasuk Nl/No — pecahan, angka romawi).
-- **02-simbol**: kelas `P*` + `S*` — kecuali yang tercatat sebagai
+- **karakter/huruf**: hanya karakter kelas `L*` — daftar ini jadi penanda batas.
+- **karakter/angka**: kelas `N*` (termasuk Nl/No — pecahan, angka romawi).
+- **karakter/simbol**: kelas `P*` + `S*` — kecuali yang tercatat sebagai
   pengecualian fungsional (mis. `µ` tetap dihuruf karena kelasnya Ll).
 - **Normalisasi**: jangan pernah membuang karakter `L*`/`N*` saat
   "membersihkan simbol" — uji dengan daftar jebakan di atas.

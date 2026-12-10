@@ -1,4 +1,4 @@
-# Lapisan5 — Arti + Bukti — MENYUSUL (fase terjemahan, belum dikerjakan)
+# Lapisan3 — Arti + Bukti — MENYUSUL (fase terjemahan, belum dikerjakan)
 
 **Pertanyaan: artinya apa, dan bagaimana kita tahu?**
 

@@ -1,4 +1,4 @@
-# Lapisan0 — Huruf (fondasi paling dasar)
+# Karakter · Huruf (fondasi paling dasar)
 
 **Pertanyaan: huruf/aksara apa yang dipakai, dan bagaimana bentuk tulis yang benar?**
 
@@ -8,17 +8,17 @@ Urutan kamus dimulai DI SINI — tidak ada kata tanpa huruf.
 - **Inventaris huruf/aksara per bahasa**: Latin (A–Z + diakritik), Hanzi,
   Kana/Kanji, Hangul, Cyrillic, Devanagari, Arab, Thai, Myanmar, Khmer, Lao.
 - **Normalisasi bentuk tulis**: NFKC, tradisional↔sederhana (zh), diakritik
-  vietnam, ligatur — rapikan SEBELUM masuk lapisan3 (kata).
+  vietnam, ligatur — rapikan SEBELUM masuk lapisan1 (kata).
 - **Standar romanisasi sebagai "ejaan baku" aksara** (dipindah dari lapisan
   ejaan-baku lama): Hepburn (ja), Revised Romanization (ko), pinyin tanpa
   nada (zh), ISO233/ALA-LC (ar, hi), RTGS (th).
 - **Ejaan baku sisi Indonesia (KBBI)**: `pensel→pensil`, `nafas→napas` —
-  diterapkan di lapisan5 saat menyimpan arti (menyusul) (contoh koreksi bench
+  diterapkan di lapisan3 saat menyimpan arti (menyusul) (contoh koreksi bench
   2026-12-10 di `../bank-kata/ms/bank.json`).
 
 ## Aturan
 - Setiap bahasa yang masuk wajib punya keputusan "huruf + normalisasi +
-  standar romanisasi" dulu, baru boleh kumpul kata (lapisan3).
+  standar romanisasi" dulu, baru boleh kumpul kata (lapisan1).
 - Romanisasi aksara = urusan backend di `../xx.py` (frasa); lapisan ini
   mencatat KEPUTUSAN standarnya (yang dipakai + mengapa), bukan mengulang kode.
 
@@ -30,9 +30,9 @@ Urutan kamus dimulai DI SINI — tidak ada kata tanpa huruf.
 
 **Rekap dunia (angka = isi file, anti-dobel)**: Latin = **53 kelompok** bahasa/negara per5 kawasan · non-Latin = **59 aksara unik** per7 tipologi → **total60 aksara unik terdokumentasi** (dari ±160+ aksara Unicode — inventaris mencakup yang utama; aturan hitung: Jepang/Tibet/Arab dihitung1×, reklasifikasi tipologis dicatat).
 
-## Batas kelas (WAJIB dibaca sebelum isi02-simbol)
+## Batas kelas (WAJIB dibaca sebelum isikarakter/simbol)
 Banyak karakter berbatasan huruf↔simbol↔angka (`₫` vs `đ`, `&`, `µ`, `Ⅰ`, `Rp`…) —
-aturan arbiter + daftar jebakan: [`batas-kelas-karakter.md`](batas-kelas-karakter.md).
+aturan arbiter + daftar jebakan: [`batas-kelas-karakter.md`](../batas-kelas-karakter.md).
 
 ## Status
 - Latin (ms/tl/tet/vi/tr): beres — alfabet Latin + normalisasi KBBI.

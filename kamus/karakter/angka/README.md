@@ -1,8 +1,8 @@
-# Lapisan1 — Angka (mentah, tanpa terjemahan)
+# Karakter · Angka (mentah, tanpa terjemahan)
 
 **Pertanyaan: bagaimana bahasa ini menulis bilangan?**
 
-Setelah huruf (lapisan0) → **angka**. Semuanya dicatat MENTAH dulu — belum
+Setelah huruf (karakter·huruf) → **angka**. Semuanya dicatat MENTAH dulu — belum
 diterjemahkan — supaya fondasi rapi sebelum lapisan terjemahan.
 
 ## Isi (per bahasa, saat dibangun)
@@ -18,7 +18,7 @@ diterjemahkan — supaya fondasi rapi sebelum lapisan terjemahan.
 
 ## Aturan
 - MENTAH dulu: daftar digit + pola bilangan per bahasa, TANPA padanan
-  terjemahan (terjemahan angka = lapisan `05-arti-dan-bukti` (menyusul)).
+  terjemahan (terjemahan angka = lapisan `03-arti-dan-bukti` (menyusul)).
 - Setiap digit lokal disertai blok Unicode + sitasi.
 - Untuk bahasa Latin (ms/tl/tet/vi/tr): angka = standar Arab (0-9) —
   catat sebagai "standar" + pengecualian (mis. Vietn: ngàn phẩy).

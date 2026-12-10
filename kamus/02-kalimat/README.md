@@ -1,4 +1,4 @@
-# Lapisan4 — Kalimat (MENTAH, tanpa terjemahan)
+# Lapisan2 — Kalimat (MENTAH, tanpa terjemahan)
 
 **Pertanyaan: bagaimana kalimat tersusun — dan contoh kalimat aslinya apa?**
 
@@ -18,7 +18,7 @@ terjemahan) — supaya struktur bahasa rapi sebelum lapisan terjemahan.
 
 ## Aturan
 - MENTAH dulu: struktur + contoh ASLI tanpa padanan Indonesia
-  (terjemahan kalimat = lapisan `05-arti-dan-bukti` (menyusul)).
+  (terjemahan kalimat = lapisan `03-arti-dan-bukti` (menyusul)).
 - Sumber wajib dicatat + lisensi (contoh kalimat dari kamus terbuka =
   atribusi; dari lirik = jangan menyalin lirik penuh — cukup pola/frasa
   pendek sebagai contoh, atau catat polanya saja).

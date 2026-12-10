@@ -1,4 +1,4 @@
-# Lapisan7 — Perluasan Frekuensi
+# Lapisan5 — Perluasan Frekuensi
 
 **Pertanyaan: kata ke berapa yang ditambahkan berikutnya?** — STATUS: BELUM DIKERJAKAN.
 

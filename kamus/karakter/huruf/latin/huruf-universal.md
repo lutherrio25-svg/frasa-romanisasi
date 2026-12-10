@@ -60,7 +60,7 @@ Sumber ortografi: **Quoc ngu** resmi (Bộ Giáo dục / quy tắc chính tả).
 | **vi** Vietnam | **seluruh Latin Extended Additional** + đ/Đ + ơ/ư +6 nada | paling kompleks — NFD/NFC wajib |
 | **tr** Turki | **ç ğ ı İ ö ş ü** + aturan khusus `I↔ı, i↔İ` | case-folding tak boleh asal `.lower()` |
 
-##7. Aturan normalisasi (lapisan00, diterapkan sebelum lapisan1)
+##7. Aturan normalisasi (karakter·huruf, diterapkan sebelum lapisan1)
 1. **NFC** (komposisi kanonik) untuk penyimpanan; **NFD** hanya untuk
    pencarian/pemisahan diakritik.
 2. Trim spasi ganda + buang tanda baca pemisah saat pencocokan.

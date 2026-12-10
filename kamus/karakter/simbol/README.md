@@ -1,4 +1,4 @@
-# Lapisan2 — Simbol (mentah, tanpa terjemahan)
+# Karakter · Simbol (mentah, tanpa terjemahan)
 
 **Pertanyaan: karakter apa lagi yang dipakai selain huruf & angka?**
 
@@ -19,7 +19,7 @@ angka (kategori Unicode **S\*** Symbol + **P\*** Punctuation). Mentah dulu.
   `«»`; dll)
 
 ## Aturan batas (WAJIB)
-Sebelum mengisi: baca [`../00-huruf/batas-kelas-karakter.md`](../00-huruf/batas-kelas-karakter.md)
+Sebelum mengisi: baca [`../karakter/huruf/batas-kelas-karakter.md`](../batas-kelas-karakter.md)
 — daftar jebakan huruf↔simbol (`₫`vs`đ`, `&`, `µ`, `Ⅰ`, `Rp`…). Arbiter =
 Unicode General Category (`L*`=huruf, `N*`=angka, `P*/S*`=simbol) + catatan fungsi.
 
@@ -30,4 +30,4 @@ Unicode General Category (`L*`=huruf, `N*`=angka, `P*/S*`=simbol) + catatan fung
 - Sumber: Unicode Charts (unicode.org/charts) + CLDR untuk simbol lokal.
 
 ## Status
-- ⏳ BELUM DIISI — fondasi berikutnya setelah `00-huruf` & `01-angka`.
+- ⏳ BELUM DIISI — fondasi berikutnya setelah `karakter/huruf` & `karakter/angka`.

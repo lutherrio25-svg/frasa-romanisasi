@@ -46,7 +46,7 @@ romanisasinya tetap di backend `../../<kode>.py` (frasa), jangan didobel.
 | **lo** Lao | Lao (U+0E80–U+0EFF) | ກ ຂ | Lao→Thai lalu **RTGS/pythainlp** (menang rujukan25/31 vs anyascii13/31) | Unicode; RTGS Thailand sebagai acuan |
 | **ru** Rusia | Cyrillic (U+0400–U+04FF) | А Б Я | **ISO9 / GOST** (transliterate — menang bench0,764→0,851) | ISO9:1995 / GOST7.79-2000 |
 
-## Normalisasi non-Latin (lapisan00)
+## Normalisasi non-Latin (karakter·huruf)
 1. **NFC** untuk penyimpanan; **NFD** untuk analisis diakritik (mis. Hindi).
 2. Hanzi: normalisasi **tradisional↔sederhana** (canggung bila campur —
    catat bentuk asli di entri).

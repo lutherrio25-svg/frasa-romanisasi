@@ -1,4 +1,4 @@
-# Lapisan3 — Kata / Kepala Kata (MENTAH, tanpa padanan arti)
+# Lapisan1 — Kata / Kepala Kata (MENTAH, tanpa padanan arti)
 
 **Pertanyaan: kata apa saja yang layak masuk kamus?**
 
