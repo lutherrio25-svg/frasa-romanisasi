@@ -10,7 +10,8 @@ import sys
 import time
 from pathlib import Path
 
-BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "ar", "hi", "th", "vi", "tr"]
+BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "ar", "hi", "th", "vi", "tr",
+                "my", "km", "lo", "ms", "tl", "tet"]
 HASIL_DIR = Path(__file__).resolve().parent / "hasil"
 
 
