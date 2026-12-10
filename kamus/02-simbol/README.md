@@ -18,6 +18,11 @@ angka (kategori Unicode **S\*** Symbol + **P\*** Punctuation). Mentah dulu.
 - **Varian regional**: tanda khusus per blok (CJK: `《》「」【】`; Arab:
   `«»`; dll)
 
+## Aturan batas (WAJIB)
+Sebelum mengisi: baca [`../00-huruf/batas-kelas-karakter.md`](../00-huruf/batas-kelas-karakter.md)
+— daftar jebakan huruf↔simbol (`₫`vs`đ`, `&`, `µ`, `Ⅰ`, `Rp`…). Arbiter =
+Unicode General Category (`L*`=huruf, `N*`=angka, `P*/S*`=simbol) + catatan fungsi.
+
 ## Aturan
 - MENTAH: daftar + blok Unicode + sitasi — TANPA padanan terjemahan
   (terjemahan simbol = bahasa05+ bila relevan; simbol umumnya universal).

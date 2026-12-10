@@ -30,6 +30,10 @@ Urutan kamus dimulai DI SINI — tidak ada kata tanpa huruf.
 
 **Rekap dunia (angka = isi file, anti-dobel)**: Latin = **53 kelompok** bahasa/negara per5 kawasan · non-Latin = **59 aksara unik** per7 tipologi → **total60 aksara unik terdokumentasi** (dari ±160+ aksara Unicode — inventaris mencakup yang utama; aturan hitung: Jepang/Tibet/Arab dihitung1×, reklasifikasi tipologis dicatat).
 
+## Batas kelas (WAJIB dibaca sebelum isi02-simbol)
+Banyak karakter berbatasan huruf↔simbol↔angka (`₫` vs `đ`, `&`, `µ`, `Ⅰ`, `Rp`…) —
+aturan arbiter + daftar jebakan: [`batas-kelas-karakter.md`](batas-kelas-karakter.md).
+
 ## Status
 - Latin (ms/tl/tet/vi/tr): beres — alfabet Latin + normalisasi KBBI.
 - Non-Latin (ja/ko/zh/hi/ar/th/my/km/lo/ru): standar sudah terpasang di
