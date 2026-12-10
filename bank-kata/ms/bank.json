@@ -1242,8 +1242,9 @@
   },
   {
    "kata": "nafas",
-   "arti": "nafas",
-   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+   "arti": "napas",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)",
+   "catatan": "Bentuk baku Indonesia KBBI = 'napas'; 'nafas' ejaan tidak baku."
   },
   {
    "kata": "naik",
@@ -1267,8 +1268,9 @@
   },
   {
    "kata": "nipis",
-   "arti": "nipis",
-   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+   "arti": "tipis",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)",
+   "catatan": "Melayu 'nipis' = tipis (adj). KBBI 'nipis' hanya nomina (pohon/buah jeruk nipis) — bukan padanan adjektiva ini."
   },
   {
    "kata": "okey",
@@ -1337,8 +1339,9 @@
   },
   {
    "kata": "pensel",
-   "arti": "pensel",
-   "sumber": "kurasi"
+   "arti": "pensil",
+   "sumber": "kurasi",
+   "catatan": "Bentuk baku Indonesia KBBI = 'pensil'; 'pensel' ejaan tidak baku."
   },
   {
    "kata": "penuh",
@@ -1402,8 +1405,9 @@
   },
   {
    "kata": "polisi",
-   "arti": "polisi",
-   "sumber": "kurasi"
+   "arti": "kebijakan",
+   "sumber": "kurasi",
+   "catatan": "Kata teman palsu: Melayu 'polisi' = policy/dasar (PRPM: rancangan tindakan sbg asas keputusan; padanan ID 'kebijakan/dasar'), BUKAN 'polisi' (penegak hukum) yang artinya Melayu 'polis'."
   },
   {
    "kata": "potong",
@@ -2122,5 +2126,6 @@
    "id": "tunggu sebentar",
    "sumber": "kurasi"
   }
- ]
+ ],
+ "catatan_koreksi_bench": "Bench silang buta 2026-12-10 (kamus-terjemahan/bench_kamus.py): referensi independen dari pengetahuan bahasa model, ditulis tanpa melihat 'arti' bank. 370 kata, akurasi awal 93.51% (346/370), 24 beda. Hasil review: 20 beda sinonim/imbuhan (keduanya benar), 4 bank salah dan DIPERBAIKI: polisi (teman palsu -> kebijakan), nipis (adj -> tipis), pensel (-> pensil), nafas (-> napas). Rincian: frasa/hasil/bench-kamus-melayu-2026-12-10.md"
 }
