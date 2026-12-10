@@ -1,0 +1,2126 @@
+{
+ "bahasa": "ms",
+ "nama": "Melayu (Malaysia/Brunei)",
+ "judul_kamus": "Kamus Melayu-Indonesia",
+ "sumber_dan_lisensi": [
+  {
+   "sumber": "Wiktionary - Appendix:Malay Swadesh list (en.wiktionary.org)",
+   "lisensi": "CC BY-SA 4.0",
+   "tautan": "https://en.wiktionary.org/wiki/Appendix:Malay_Swadesh_list",
+   "catatan": "Kata diambil dari daftar Swadesh 207; padanan Inggris -> Indonesia disusun kurasi sendiri. Bagian data mengikuti lisensi sumbernya, terpisah dari lisensi kode."
+  },
+  {
+   "sumber": "Kurasi sendiri (pengetahuan umum penutur/ahli bahasa)",
+   "lisensi": "bebas dipakai - kurasi sendiri",
+   "tautan": "",
+   "catatan": "Entri di luar daftar Swadesh; disusun manual, tidak disalin dari korpus mana pun."
+  }
+ ],
+ "catatan_cakupan": "Kamus dasar + frasa umum. Kepala kata: daftar Swadesh 207 (Wiktionary, CC BY-SA 4.0) yang kosakatanya terisi + kosakata umum kurasi sendiri (rumah, sekolah, angka 6-10, waktu, makanan, pekerjaan). Frasa: sapaan, ungkapan sehari-hari, dan frasa umum lirik. Kosakata ragu sengaja tidak dimasukkan. Bukan kamus lengkap.",
+ "tanggal_kurasi": "2026-12-10",
+ "kamus_dasar": [
+  {
+   "kata": "abu",
+   "arti": "abu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "air",
+   "arti": "air",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "ais",
+   "arti": "es",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "akan",
+   "arti": "akan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "akar",
+   "arti": "akar",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "akhbar",
+   "arti": "koran",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "aku",
+   "arti": "aku",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "ambil",
+   "arti": "ambil",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "anak",
+   "arti": "anak",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "angin",
+   "arti": "angin",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "anjing",
+   "arti": "anjing",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "apa",
+   "arti": "apa",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "api",
+   "arti": "api",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "asap",
+   "arti": "asap",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "atau",
+   "arti": "atau",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "awak",
+   "arti": "kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "awan",
+   "arti": "awan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "ayam",
+   "arti": "ayam",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "baca",
+   "arti": "baca",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bagaimana",
+   "arti": "bagaimana",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "baharu",
+   "arti": "baru",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "baik",
+   "arti": "baik",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "baiklah",
+   "arti": "baiklah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "baju",
+   "arti": "baju",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bakar",
+   "arti": "membakar",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "bandar",
+   "arti": "kota",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bangun",
+   "arti": "bangun",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "banyak",
+   "arti": "banyak",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "bapa",
+   "arti": "ayah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bas",
+   "arti": "bus",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "basah",
+   "arti": "basah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "basikal",
+   "arti": "sepeda",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "batang",
+   "arti": "batang",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "batu",
+   "arti": "batu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bau",
+   "arti": "bau",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "bayar",
+   "arti": "bayar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "beberapa",
+   "arti": "beberapa",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "beg",
+   "arti": "tas",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "belah",
+   "arti": "membelah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "belajar",
+   "arti": "belajar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "beli",
+   "arti": "beli",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "belum",
+   "arti": "belum",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "benci",
+   "arti": "benci",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "benih",
+   "arti": "benih",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "beras",
+   "arti": "beras",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "berat",
+   "arti": "berat",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "berbeza",
+   "arti": "berbeda",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "berdiri",
+   "arti": "berdiri",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "beri",
+   "arti": "beri",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "berita",
+   "arti": "berita",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "berjaya",
+   "arti": "berhasil",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "berlaku",
+   "arti": "terjadi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "besar",
+   "arti": "besar",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "betul",
+   "arti": "benar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bila",
+   "arti": "kapan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bilik",
+   "arti": "kamar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "binatang",
+   "arti": "hewan",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "bintang",
+   "arti": "bintang",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "boleh",
+   "arti": "boleh",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "buah",
+   "arti": "buah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "budak",
+   "arti": "anak",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "buka",
+   "arti": "buka",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bukan",
+   "arti": "bukan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "buku",
+   "arti": "buku",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bulan",
+   "arti": "bulan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "bulat",
+   "arti": "bulat",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "bulu",
+   "arti": "bulu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "bunga",
+   "arti": "bunga",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "bunuh",
+   "arti": "membunuh",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "buru",
+   "arti": "berburu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "buruk",
+   "arti": "buruk",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "burung",
+   "arti": "burung",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "busuk",
+   "arti": "busuk",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "cacing",
+   "arti": "cacing",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "cawan",
+   "arti": "cangkir",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "cerita",
+   "arti": "cerita",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "cermin",
+   "arti": "cermin",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "cinta",
+   "arti": "cinta",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "cuba",
+   "arti": "coba",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "daging",
+   "arti": "daging",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "dan",
+   "arti": "dan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "darah",
+   "arti": "darah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "dari",
+   "arti": "dari",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "datang",
+   "arti": "datang",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "daun",
+   "arti": "daun",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "debu",
+   "arti": "debu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "dekat",
+   "arti": "dekat",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "delapan",
+   "arti": "delapan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "dengan",
+   "arti": "dengan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "dengar",
+   "arti": "dengar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "di",
+   "arti": "di",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "dia",
+   "arti": "dia",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "doktor",
+   "arti": "dokter",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "dua",
+   "arti": "dua",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "duduk",
+   "arti": "duduk",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "duit",
+   "arti": "uang",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "dunia",
+   "arti": "dunia",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "ekor",
+   "arti": "ekor",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "empat",
+   "arti": "empat",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "enam",
+   "arti": "enam",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "engkau",
+   "arti": "kamu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "esok",
+   "arti": "besok",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "faham",
+   "arti": "mengerti",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "fikir",
+   "arti": "berpikir",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "filem",
+   "arti": "film",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "gajah",
+   "arti": "gajah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "gali",
+   "arti": "menggali",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "gambar",
+   "arti": "gambar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "garam",
+   "arti": "garam",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "garpu",
+   "arti": "garpu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "garu",
+   "arti": "menggaruk",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "gelas",
+   "arti": "gelas",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "gereja",
+   "arti": "gereja",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "gigi",
+   "arti": "gigi",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "gigit",
+   "arti": "menggigit",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "gula",
+   "arti": "gula",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "guna",
+   "arti": "pakai",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "gunung",
+   "arti": "gunung",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "guru",
+   "arti": "guru",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "hangat",
+   "arti": "hangat",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "hanya",
+   "arti": "hanya",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "harga",
+   "arti": "harga",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "hari",
+   "arti": "hari",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "harimau",
+   "arti": "harimau",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "hati",
+   "arti": "hati",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "hidung",
+   "arti": "hidung",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "hidup",
+   "arti": "hidup",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "hijau",
+   "arti": "hijau",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "hisap",
+   "arti": "menghisap",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "hitam",
+   "arti": "hitam",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "hospital",
+   "arti": "rumah sakit",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "hujan",
+   "arti": "hujan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "hutan",
+   "arti": "hutan",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "ibu",
+   "arti": "ibu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "ikan",
+   "arti": "ikan",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "ini",
+   "arti": "ini",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "isteri",
+   "arti": "istri",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "itu",
+   "arti": "itu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "jalan",
+   "arti": "jalan",
+   "sumber": "kurasi",
+   "catatan": "kata benda (jalan raya) sekaligus kata kerja (berjalan)"
+  },
+  {
+   "kata": "jam",
+   "arti": "jam",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "jambatan",
+   "arti": "jembatan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "janji",
+   "arti": "janji",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "jantung",
+   "arti": "jantung",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "jatuh",
+   "arti": "jatuh",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "jauh",
+   "arti": "jauh",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "jawab",
+   "arti": "jawab",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "jiran",
+   "arti": "tetangga",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "jual",
+   "arti": "jual",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "juga",
+   "arti": "juga",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "jururawat",
+   "arti": "perawat",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kabut",
+   "arti": "kabut",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kaki",
+   "arti": "kaki",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kalau",
+   "arti": "kalau",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kalian",
+   "arti": "kalian",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kambing",
+   "arti": "kambing",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kampung",
+   "arti": "desa",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kamu",
+   "arti": "kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kanan",
+   "arti": "kanan",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kapal",
+   "arti": "kapal",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kasut",
+   "arti": "sepatu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "katil",
+   "arti": "tempat tidur",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kawan",
+   "arti": "teman",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "ke",
+   "arti": "ke",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kecil",
+   "arti": "kecil",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kedai",
+   "arti": "toko",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kelawar",
+   "arti": "kelelawar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kenapa",
+   "arti": "mengapa",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kepala",
+   "arti": "kepala",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kerajaan",
+   "arti": "pemerintah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kerana",
+   "arti": "karena",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kerbau",
+   "arti": "kerbau",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kereta",
+   "arti": "mobil",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kering",
+   "arti": "kering",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kerja",
+   "arti": "kerja",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kertas",
+   "arti": "kertas",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kerusi",
+   "arti": "kursi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "ketawa",
+   "arti": "tertawa",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "khabar",
+   "arti": "kabar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kiri",
+   "arti": "kiri",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kita",
+   "arti": "kita",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "komputer",
+   "arti": "komputer",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kopi",
+   "arti": "kopi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kotor",
+   "arti": "kotor",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kucing",
+   "arti": "kucing",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kuku",
+   "arti": "kuku",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kulit",
+   "arti": "kulit",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kunci",
+   "arti": "kunci",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "kuning",
+   "arti": "kuning",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "kutu",
+   "arti": "kutu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lagi",
+   "arti": "lagi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "lagu",
+   "arti": "lagu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "lain",
+   "arti": "lain",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lama",
+   "arti": "lama",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lampu",
+   "arti": "lampu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "langit",
+   "arti": "langit",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "lari",
+   "arti": "lari",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "laut",
+   "arti": "laut",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "lawan",
+   "arti": "lawan",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lebar",
+   "arti": "lebar",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lebih",
+   "arti": "lebih",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "leher",
+   "arti": "leher",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lelaki",
+   "arti": "pria",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "lemak",
+   "arti": "lemak",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lembu",
+   "arti": "sapi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "licin",
+   "arti": "licin",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lidah",
+   "arti": "lidah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lihat",
+   "arti": "lihat",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "lima",
+   "arti": "lima",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "ludah",
+   "arti": "meludah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lurus",
+   "arti": "lurus",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "lutut",
+   "arti": "lutut",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "mahal",
+   "arti": "mahal",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "mahu",
+   "arti": "mau",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "makan",
+   "arti": "makan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "malam",
+   "arti": "malam",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "mana",
+   "arti": "mana",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "mandi",
+   "arti": "mandi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "mangkuk",
+   "arti": "mangkuk",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "marah",
+   "arti": "marah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "masa",
+   "arti": "waktu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "masih",
+   "arti": "masih",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "masjid",
+   "arti": "masjid",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "mata",
+   "arti": "mata",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "matahari",
+   "arti": "matahari",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "mati",
+   "arti": "mati",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "meja",
+   "arti": "meja",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "menangis",
+   "arti": "menangis",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "menteri",
+   "arti": "menteri",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "merah",
+   "arti": "merah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "mereka",
+   "arti": "mereka",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "mesti",
+   "arti": "mesti",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "mi",
+   "arti": "mie",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "mimpi",
+   "arti": "mimpi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "minggu",
+   "arti": "minggu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "minit",
+   "arti": "menit",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "minum",
+   "arti": "minum",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "minyak",
+   "arti": "minyak",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "monyet",
+   "arti": "monyet",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "motorsikal",
+   "arti": "motor",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "mulut",
+   "arti": "mulut",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "muntah",
+   "arti": "muntah",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "murah",
+   "arti": "murah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "murid",
+   "arti": "murid",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "muzik",
+   "arti": "musik",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "nafas",
+   "arti": "nafas",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "naik",
+   "arti": "naik",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "nama",
+   "arti": "nama",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "nasi",
+   "arti": "nasi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "negara",
+   "arti": "negara",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "nipis",
+   "arti": "nipis",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "okey",
+   "arti": "oke",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "orang",
+   "arti": "orang",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "pada",
+   "arti": "pada",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pagi",
+   "arti": "pagi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "panas",
+   "arti": "panas",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "panggil",
+   "arti": "panggil",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "panjang",
+   "arti": "panjang",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "pasar",
+   "arti": "pasar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pasir",
+   "arti": "pasir",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "payudara",
+   "arti": "payudara",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "pejabat",
+   "arti": "kantor",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pendek",
+   "arti": "pendek",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "pening",
+   "arti": "pusing",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pensel",
+   "arti": "pensel",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "penuh",
+   "arti": "penuh",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "percuma",
+   "arti": "gratis",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "perempuan",
+   "arti": "wanita",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pergi",
+   "arti": "pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pernah",
+   "arti": "pernah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "perut",
+   "arti": "perut",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "pesawat",
+   "arti": "pesawat",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "petang",
+   "arti": "sore",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pintu",
+   "arti": "pintu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pisau",
+   "arti": "pisau",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "pokok",
+   "arti": "pohon",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "polis",
+   "arti": "polisi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "polisi",
+   "arti": "polisi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "potong",
+   "arti": "memotong",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "pukul",
+   "arti": "memukul",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "punggung",
+   "arti": "punggung",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "putih",
+   "arti": "putih",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "raja",
+   "arti": "raja",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "rambut",
+   "arti": "rambut",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "renang",
+   "arti": "berenang",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "ribu",
+   "arti": "ribu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "rindu",
+   "arti": "rindu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "roti",
+   "arti": "roti",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "rumah",
+   "arti": "rumah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "rumput",
+   "arti": "rumput",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "saat",
+   "arti": "saat",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sahaja",
+   "arti": "saja",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "salji",
+   "arti": "salju",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sama-sama",
+   "arti": "sama-sama",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sana",
+   "arti": "sana",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sangat",
+   "arti": "sangat",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "satu",
+   "arti": "satu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "saya",
+   "arti": "saya",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sayang",
+   "arti": "sayang",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sayap",
+   "arti": "sayap",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "sayur",
+   "arti": "sayur",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sebab",
+   "arti": "karena",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sedang",
+   "arti": "sedang",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sedap",
+   "arti": "enak",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sedikit",
+   "arti": "sedikit",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "sejuk",
+   "arti": "dingin",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sekolah",
+   "arti": "sekolah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "selalu",
+   "arti": "selalu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "seluar",
+   "arti": "celana",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "semalam",
+   "arti": "kemarin",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sembilan",
+   "arti": "sembilan",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sempit",
+   "arti": "sempit",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "semua",
+   "arti": "semua",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "senyum",
+   "arti": "senyum",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sepuluh",
+   "arti": "sepuluh",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "seratus",
+   "arti": "seratus",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sesetengah",
+   "arti": "sebagian",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "setiap",
+   "arti": "setiap",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "siang",
+   "arti": "siang",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "siapa",
+   "arti": "siapa",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "sini",
+   "arti": "sini",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "situ",
+   "arti": "situ",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "skrin",
+   "arti": "layar",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "stesen",
+   "arti": "stasiun",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "suami",
+   "arti": "suami",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "sudah",
+   "arti": "sudah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sudu",
+   "arti": "sendok",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "suka",
+   "arti": "suka",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "sungai",
+   "arti": "sungai",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "surat",
+   "arti": "surat",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "susu",
+   "arti": "susu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tahu",
+   "arti": "tahu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tahun",
+   "arti": "tahun",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tajam",
+   "arti": "tajam",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "takut",
+   "arti": "takut",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tali",
+   "arti": "tali",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tanah",
+   "arti": "tanah",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tanduk",
+   "arti": "tanduk",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tangan",
+   "arti": "tangan",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tanya",
+   "arti": "tanya",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tasik",
+   "arti": "danau",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tebal",
+   "arti": "tebal",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "teh",
+   "arti": "teh",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "telefon",
+   "arti": "telepon",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "telinga",
+   "arti": "telinga",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "telur",
+   "arti": "telur",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tentera",
+   "arti": "tentara",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tepung",
+   "arti": "tepung",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "terbang",
+   "arti": "terbang",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tiada",
+   "arti": "tidak ada",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tidak",
+   "arti": "tidak",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tidur",
+   "arti": "tidur",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tiga",
+   "arti": "tiga",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tikam",
+   "arti": "menusuk",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tikus",
+   "arti": "tikus",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tingkap",
+   "arti": "jendela",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tiup",
+   "arti": "meniup",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "topi",
+   "arti": "topi",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tujuh",
+   "arti": "tujuh",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tulang",
+   "arti": "tulang",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tulis",
+   "arti": "tulis",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tumpul",
+   "arti": "tumpul",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "tunggu",
+   "arti": "tunggu",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "turun",
+   "arti": "turun",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "tutup",
+   "arti": "tutup",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "ubat",
+   "arti": "obat",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "ular",
+   "arti": "ular",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "universiti",
+   "arti": "universitas",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "untuk",
+   "arti": "untuk",
+   "sumber": "kurasi"
+  },
+  {
+   "kata": "usus",
+   "arti": "usus",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "kata": "yang",
+   "arti": "yang",
+   "sumber": "kurasi"
+  }
+ ],
+ "frasa_umum": [
+  {
+   "frasa": "apa khabar",
+   "id": "apa kabar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "apa yang berlaku",
+   "id": "apa yang terjadi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "awak cantik",
+   "id": "kamu cantik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "awak siapa",
+   "id": "kamu siapa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "berapa harga ini",
+   "id": "berapa harganya",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "cuba lagi",
+   "id": "coba lagi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "di dalam",
+   "id": "di dalam",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "di mana tandas",
+   "id": "di mana kamar mandi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "guna ini",
+   "id": "pakai ini",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jangan marah",
+   "id": "jangan marah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jangan risau",
+   "id": "jangan khawatir",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jangan sedih",
+   "id": "jangan sedih",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jom makan",
+   "id": "ayo makan",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jom pergi",
+   "id": "ayo pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "jumpa lagi",
+   "id": "jumpa lagi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kapal terbang",
+   "id": "pesawat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kawan baik",
+   "id": "teman baik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "khabar baik",
+   "id": "kabar baik",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "kulit kayu",
+   "id": "kulit kayu",
+   "sumber": "wiktionary:appendix:malay_swadesh_list (CC BY-SA 4.0)"
+  },
+  {
+   "frasa": "lapangan terbang",
+   "id": "bandara",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "mahukah kamu",
+   "id": "maukah kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "mesti pergi",
+   "id": "harus pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "minggu lepas",
+   "id": "minggu lalu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "minta maaf",
+   "id": "minta maaf",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "nak pergi",
+   "id": "mau pergi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sampai jumpa",
+   "id": "sampai jumpa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "sangat gembira",
+   "id": "sangat senang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya dahaga",
+   "id": "saya haus",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya lapar sangat",
+   "id": "saya sangat lapar",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya mahu",
+   "id": "saya mau",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya penat",
+   "id": "saya lelah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya rindu awak",
+   "id": "saya rindu kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya sayang awak",
+   "id": "saya sayang kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya tidak faham",
+   "id": "saya tidak mengerti",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "saya tidak sihat",
+   "id": "saya tidak sehat",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat datang",
+   "id": "selamat datang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat malam",
+   "id": "selamat malam",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat pagi",
+   "id": "selamat pagi",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat petang",
+   "id": "selamat sore",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat tengah hari",
+   "id": "selamat siang",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "selamat tinggal",
+   "id": "selamat tinggal",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "siapa nama anda",
+   "id": "siapa nama kamu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tahun lepas",
+   "id": "tahun lalu",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tak apa",
+   "id": "tidak apa-apa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tak pernah",
+   "id": "tidak pernah",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "terima kasih",
+   "id": "terima kasih",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "terima kasih banyak",
+   "id": "terima kasih banyak",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tidak mengapa",
+   "id": "tidak apa-apa",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tolong saya",
+   "id": "tolong saya",
+   "sumber": "kurasi"
+  },
+  {
+   "frasa": "tunggu sekejap",
+   "id": "tunggu sebentar",
+   "sumber": "kurasi"
+  }
+ ]
+}

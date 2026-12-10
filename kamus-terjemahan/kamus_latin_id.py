@@ -1,13 +1,23 @@
-"""Kamus frasa Latin SEA (ms/tl/tet/vi) -> Bahasa Indonesia. OFFLINE, tanpa LLM.
+"""Kamus BAHASA Latin SEA (ms/tl/tet/vi) -> Bahasa Indonesia. OFFLINE, tanpa LLM.
 
-Prinsip operator: semua frasa dalam bahasa manusia — kamus berisi frasa alami
-sehari-hari dengan terjemahan Indonesia yang mengalir, BUKAN kata-per-kata kaku.
+Struktur data menyerupai buku kamus — per bahasa satu file
+`frasa/bank-kata/<bahasa>/bank.json` (BANK KATA bersama, satu titik setor)
+dengan dua bagian utama:
+  * `kamus_dasar` : kepala kata (kata dasar), terurut alfabetis seperti buku kamus
+                    -> entri {"kata", "arti", "sumber"[, "catatan"]}
+  * `frasa_umum`  : frasa/ungkapan sehari-hari, juga terurut alfabetis
+                    -> entri {"frasa", "id", "sumber"[, "catatan"]}
+  + meta: judul_kamus, sumber_dan_lisensi (per sumber), catatan_cakupan,
+          tanggal_kurasi.
+
+Prinsip operator: semua isi kamus dalam bahasa manusia — terjemahan Indonesia
+yang mengalir dan AKURAT, bukan kata-per-kata kaku, dan tidak mengarang entri.
 
 API utama: terjemah_latin_id(teks, bahasa) -> dict konsisten dgn lirik.terjemah_id()
   status: "aktif"             -> seluruh terjemahan ketemu
-          "sebagian"          -> sebagian frasa ketemu; sisanya dibiarkan utuh
+          "sebagian"          -> sebagian cocok; sisanya dibiarkan utuh
                                  dan ditandai pada kunci "belum"
-          "tidak_ada"         -> tak ada satupun frasa cocok
+          "tidak_ada"         -> tak ada satupun cocok
           "bahasa_tidak_didukung" -> daftar bahasa tersedia di "alasan"
           "kosong"            -> teks kosong/putih
 
@@ -16,18 +26,23 @@ Mekanisme (tanpa jaringan, tanpa dependensi eksternal):
      dipisahkan supaya "Apa khabar?" == "apa khabar".
   2. LONGEST-MATCH dulu: frasa terpanjang (>=2 kata) yang cocok menang atas
      frasa lebih pendek pada posisi yang sama.
-  3. fallback KATA-PER-KATA: kata tersisa dicoba terhadap entri satu kata.
+  3. fallback KATA-PER-KATA: kata tersisa dicoba terhadap `kamus_dasar`.
   4. sisanya DIBIARKAN UTUH (jangan mengarang) + ditandai pada "belum".
+  5. transparansi: kunci "entri_dipakai" mencantumkan entri kamus yang benar-
+     benar dipakai (kata sumber -> arti Indonesia).
 
-Data: folder data/ di sebelah file ini (ms.json, tl.json, tet.json, vi.json).
+Data: frasa/bank-kata/<bahasa>/bank.json (bank kata bersama, di luar folder ini).
 """
 from __future__ import annotations
 
 import json
 import re
+import unicodedata
 from pathlib import Path
 
-FOLDER_DATA = Path(__file__).resolve().parent / "data"
+FOLDER_BANK = Path(__file__).resolve().parent.parent / "bank-kata"
+# alias lama (dipakai sebelum struktur bank-kata ada)
+FOLDER_DATA = FOLDER_BANK
 
 # cache per bahasa: {"frasa": {kunci: id}, "kata": {kunci: id}, "meta": {...}}
 _CACHE: dict[str, dict] = {}
@@ -38,31 +53,63 @@ _RE_POTONGAN = re.compile(r"\S+")
 _RE_TEPI = re.compile(r"^([^\w]*)(.*?)([^\w]*)$", re.UNICODE)
 
 
+def kunci_urut(kata: str) -> tuple[str, str]:
+    """Kunci pengurutan alfabetis gaya buku kamus.
+
+    Urut berdasarkan huruf dasarnya saja (diakritik diabaikan) supaya
+    "cá" < "chả" < "cơm" dan "a" < "á" tidak melompat ke huruf lain.
+    Huruf kecil/ besar diseragamkan. Mengembalikan (huruf_dasar, asli).
+    """
+    asli = (kata or "").strip().lower()
+    dasar = unicodedata.normalize("NFD", asli)
+    dasar = "".join(c for c in dasar if not unicodedata.combining(c))
+    return (dasar, asli)
+
+
+def jalur_bank(bahasa: str) -> Path:
+    """Jalur file bank satu bahasa: frasa/bank-kata/<bahasa>/bank.json."""
+    return FOLDER_BANK / (bahasa or "").strip().lower() / "bank.json"
+
+
 def daftar_bahasa() -> list[str]:
-    """Kode bahasa yang tersedia (terurut), dari file data/*.json."""
-    if not FOLDER_DATA.is_dir():
+    """Kode bahasa yang tersedia (terurut), dari folder bank-kata."""
+    if not FOLDER_BANK.is_dir():
         return []
-    return sorted(p.stem for p in FOLDER_DATA.glob("*.json"))
+    return sorted(p.parent.name for p in FOLDER_BANK.glob("*/bank.json"))
 
 
 def muat_kamus(bahasa: str) -> dict:
-    """Muat + cache kamus satu bahasa. KeyError bila file tidak ada."""
+    """Muat + cache kamus satu bahasa dari bank-kata. KeyError bila tidak ada.
+
+    `kamus_dasar` (kata -> arti) dan `frasa_umum` (frasa -> id) digabung menjadi
+    dua peta lookup; entri satu kata masuk peta kata, entri >=2 kata masuk peta
+    frasa. Peta frasa diisi belakangan supaya kepala kata menang untuk kata
+    tunggal yang kebetulan sama.
+    """
     b = (bahasa or "").strip().lower()
     if b in _CACHE:
         return _CACHE[b]
-    jalur = FOLDER_DATA / f"{b}.json"
+    jalur = jalur_bank(b)
     dok = json.loads(jalur.read_text(encoding="utf-8"))
     peta_frasa: dict[str, str] = {}
     peta_kata: dict[str, str] = {}
-    for e in dok.get("entri", []):
-        kunci = _norm(_inti(e["frasa"]))
-        if not kunci:
-            continue
-        # entri satu kata -> peta kata (fallback); sisanya -> peta frasa
-        if len(kunci.split()) == 1:
-            peta_kata.setdefault(kunci, e["id"])
+
+    def _tambah(kunci: str, terj: str) -> None:
+        k = _norm(_inti(kunci))
+        if not k or not (terj or "").strip():
+            return
+        if len(k.split()) == 1:
+            peta_kata.setdefault(k, terj)
         else:
-            peta_frasa.setdefault(kunci, e["id"])
+            peta_frasa.setdefault(k, terj)
+
+    for e in dok.get("kamus_dasar", []):
+        _tambah(e.get("kata", ""), e.get("arti", ""))
+    for e in dok.get("frasa_umum", []):
+        _tambah(e.get("frasa", ""), e.get("id", ""))
+    for e in dok.get("entri", []):          # kompatibilitas skema lama
+        _tambah(e.get("frasa", ""), e.get("id", ""))
+
     muat = {"frasa": peta_frasa, "kata": peta_kata, "meta": dok}
     _CACHE[b] = muat
     return muat
@@ -82,9 +129,11 @@ def _inti(kunci: str) -> str:
 
 
 def terjemah_latin_id(teks: str, bahasa: str) -> dict:
-    """Terjemahkan teks Latin SEA ke Bahasa Indonesia via kamus frasa.
+    """Terjemahkan teks Latin SEA ke Bahasa Indonesia via kamus bahasa.
 
-    Offline penuh. Frasa yang tidak ada dibiarkan utuh (tidak dikarang).
+    Offline penuh. Frasa/kata yang tidak ada dibiarkan utuh (tidak dikarang).
+    Kunci `entri_dipakai` berisi daftar {"kata", "arti"} yang benar-benar
+    dipakai dari kamus (transparansi), terurut sesuai urutan kata.
     """
     b = (bahasa or "").strip().lower()
     daftar = daftar_bahasa()
@@ -110,6 +159,7 @@ def terjemah_latin_id(teks: str, bahasa: str) -> dict:
 
     hasil: list[str] = []
     belum: list[str] = []
+    dipakai: list[dict] = []
     cocok = 0
     jumlah = 0
     i = 0
@@ -129,34 +179,42 @@ def terjemah_latin_id(teks: str, bahasa: str) -> dict:
                 continue
             kunci = " ".join(s["core"] for s in span)
             if kunci in peta_frasa:
-                ketemu = (L, peta_frasa[kunci])
+                ketemu = (L, peta_frasa[kunci], kunci)
                 break
-        # --- pass 2: fallback kata-per-kata (entri satu kata) ---
+        # --- pass 2: fallback kata-per-kata (kamus_dasar / entri satu kata) ---
         if ketemu is None and p["core"] in peta_kata:
-            ketemu = (1, peta_kata[p["core"]])
+            ketemu = (1, peta_kata[p["core"]], p["core"])
         if ketemu is None:
             # tak ada di kamus -> DIBIARKAN UTUH, jangan mengarang
             hasil.append(p["asli"])
             belum.append(p["asli"])
             i += 1
             continue
-        L, terj = ketemu
+        L, terj, kunci = ketemu
         m_awal = _RE_TEPI.match(potongan[i]["asli"])
         m_akhir = _RE_TEPI.match(potongan[i + L - 1]["asli"])
         awal = m_awal.group(1) if m_awal else ""
         akhir = m_akhir.group(3) if m_akhir else ""
+        # jangan gandakan tanda baca yang sudah ada di terjemahan
+        # ("Ita nia naran saida?" -> "siapa namamu?", bukan "siapa namamu??")
+        if akhir and terj.endswith(akhir):
+            akhir = ""
+        if awal and terj.startswith(awal):
+            awal = ""
         hasil.append(f"{awal}{terj}{akhir}")
+        dipakai.append({"kata": kunci, "arti": terj})
         cocok += L
         jumlah += L - 1
         i += L
 
     keluar = " ".join(hasil)
-    dasar = {"bahasa": b, "jumlah_kata": jumlah, "cocok": cocok}
+    dasar = {"bahasa": b, "jumlah_kata": jumlah, "cocok": cocok,
+             "entri_dipakai": dipakai}
     if cocok == 0:
         return {
             "status": "tidak_ada",
             "teks": teks,
-            "alasan": "frasa tidak ada di kamus",
+            "alasan": "kata/frasa tidak ada di kamus",
             **dasar,
         }
     if belum:
