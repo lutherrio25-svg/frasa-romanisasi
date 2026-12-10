@@ -145,6 +145,7 @@ CATATAN_KATA = {
     ("tet", "dudu"): "perlu verifikasi - padanan Swadesh 'dorong'",
     ("tet", "toos"): "perlu verifikasi - padanan Swadesh 'membeku'",
     ("tl", "puso"): "kata sama untuk 'hati' (perasaan) dan 'jantung' (organ)",
+    ("tl", "sa"): "preposisi serbaguna Tagalog (di/pada/untuk); default 'di'",
     ("vi", "đi"): "kata sama untuk 'berjalan' dan 'pergi'",
     ("vi", "trái"): "kata sama untuk 'kiri' dan 'buah'",
     ("vi", "phải"): "kata sama untuk 'kanan' dan 'harus/wajib'",

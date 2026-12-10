@@ -1517,7 +1517,8 @@
   {
    "kata": "sa",
    "arti": "di",
-   "sumber": "wiktionary:appendix:tagalog_swadesh_list (CC BY-SA 4.0)"
+   "sumber": "wiktionary:appendix:tagalog_swadesh_list (CC BY-SA 4.0)",
+   "catatan": "preposisi serbaguna Tagalog (di/pada/untuk); default 'di'"
   },
   {
    "kata": "saan",
