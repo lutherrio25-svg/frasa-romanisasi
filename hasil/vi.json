@@ -32,15 +32,6 @@
       "awal_baris_kapital": 1.0
     },
     {
-      "lagu": "Thiên Đường Mong Manh & Chàng Trai Viết Lên Cây (Ký Ức Part 5)",
-      "baris": 20,
-      "kata_per_baris": 9.05,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 0,
-      "awal_baris_kapital": 1.0
-    },
-    {
       "lagu": "Tóc Ngắn Ngắn",
       "baris": 58,
       "kata_per_baris": 9.34,
@@ -272,63 +263,6 @@
     },
     {
       "recall": 0.945,
-      "precision": 0.954,
-      "kata_manusia": 181,
-      "top_hilang": [
-        [
-          "oi",
-          5
-        ],
-        [
-          "i",
-          2
-        ],
-        [
-          "au",
-          2
-        ],
-        [
-          "ua",
-          2
-        ],
-        [
-          "a",
-          1
-        ],
-        [
-          "em",
-          1
-        ]
-      ],
-      "top_lebih": [
-        [
-          "doi",
-          5
-        ],
-        [
-          "di",
-          2
-        ],
-        [
-          "dua",
-          2
-        ],
-        [
-          "da",
-          1
-        ],
-        [
-          "dem",
-          1
-        ]
-      ],
-      "cuplikan_lokal": "Cau chuyen da rat xa xoi, niem rieng khong ai biet toi\nHai nguoi song o hai noi, tu lau khong di sat loi\nChi thuong co nguoi van hoai gin giu nhieu luyen luu\nMoi khi nho doi mat biec nhu thoi chua biet buon dau\n[Chorus]\nNgay co ay di theo noi phon hoa\nChang trai bo vo tu xa trong tim hut hang nhu mat mot thu gi\nKhong ai hieu thau vi tinh yeu nhung dua tre con thi (dua tre con thi)\nVu vo nhanh qua dau nghi gieo tuong tu dem dai nhu the\nDoi muon nga mang so kiep doi thay\nRoi khi tinh co gap lai ha",
-      "cuplikan_manusia": "Cau chuyen đa rat xa xoi, niem rieng khong ai biet toi\nHai nguoi song o hai noi, tu lau khong đi sat loi\nChi thuong co nguoi van hoai gin giu nhieu luyen luu\nMoi khi nho đoi mat biec nhu thoi chua biet buon đau\n[Chorus]\nNgay co ay đi theo noi phon hoa\nChang trai bo vo tu xa trong tim hut hang nhu mat mot thu gi\nKhong ai hieu thau vi tinh yeu nhung đua tre con thi (đua tre con thi)\nVu vo nhanh qua đau nghi gieo tuong tu đem dai nhu the\nĐoi muon nga mang so kiep đoi thay\nRoi khi tinh co gap lai ha",
-      "lagu": "Thiên Đường Mong Manh & Chàng Trai Viết Lên Cây (Ký Ức Part 5)",
-      "asli_judul": "Thiên Đường Mong Manh & Chàng Trai Viết Lên Cây (Ký Ức Part 5)"
-    },
-    {
-      "recall": 0.945,
       "precision": 0.945,
       "kata_manusia": 543,
       "top_hilang": [
@@ -440,24 +374,28 @@
     {
       "q": "Bích Phương Đi Đu Đèn",
       "alasan": "teks asli tidak ketemu"
+    },
+    {
+      "q": "Hà Anh Tuấn Chỉ Còn Ký Ức",
+      "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 5,
+    "jumlah_lagu": 4,
     "jumlah_ref_manusia": 0,
-    "jumlah_ref_lokal_otomatis": 5,
-    "jumlah_lewati": 2,
-    "recall_rata2": 0.948,
-    "precision_rata2": 0.95,
+    "jumlah_ref_lokal_otomatis": 4,
+    "jumlah_lewati": 3,
+    "recall_rata2": 0.949,
+    "precision_rata2": 0.949,
     "recall_manusia_rata2": null,
     "kata_hilang_paling_sering": [
       [
         "i",
-        27
+        25
       ],
       [
         "au",
-        18
+        16
       ],
       [
         "ot",
@@ -466,10 +404,6 @@
       [
         "ung",
         10
-      ],
-      [
-        "oi",
-        9
       ],
       [
         "ieu",
@@ -492,11 +426,15 @@
         5
       ],
       [
-        "a",
-        5
+        "ap",
+        4
       ],
       [
-        "ap",
+        "oi",
+        4
+      ],
+      [
+        "a",
         4
       ],
       [
@@ -512,10 +450,6 @@
         3
       ],
       [
-        "ua",
-        2
-      ],
-      [
         "ep",
         2
       ],
@@ -529,10 +463,6 @@
       ],
       [
         "ong",
-        1
-      ],
-      [
-        "em",
         1
       ]
     ]

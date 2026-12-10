@@ -74,6 +74,15 @@
       "lagu": "Kinkaworn - ซ้อมมีแฟน (trial) ft. bamm (Romanized)"
     },
     {
+      "baris": 40,
+      "kata_per_baris": 7.15,
+      "macron": 0,
+      "spasi_sebelum_tanda": 0,
+      "apostrof_curly": 0,
+      "awal_baris_kapital": 1.0,
+      "lagu": "FORTH - เทคะแนน (CANDIDATE) (Romanized)"
+    },
+    {
       "baris": 12,
       "kata_per_baris": 8.83,
       "macron": 0,
@@ -769,6 +778,120 @@
       "asli_judul": "ซ้อมมีแฟน (trial)"
     },
     {
+      "recall": 0.505,
+      "precision": 0.538,
+      "kata_manusia": 287,
+      "top_hilang": [
+        [
+          "ja",
+          12
+        ],
+        [
+          "ter",
+          9
+        ],
+        [
+          "chuay",
+          7
+        ],
+        [
+          "kae",
+          5
+        ],
+        [
+          "ha",
+          5
+        ],
+        [
+          "tay",
+          5
+        ],
+        [
+          "ka",
+          5
+        ],
+        [
+          "naen",
+          5
+        ],
+        [
+          "plao",
+          5
+        ],
+        [
+          "jai",
+          4
+        ],
+        [
+          "koi",
+          4
+        ],
+        [
+          "riak",
+          4
+        ],
+        [
+          "yo",
+          3
+        ],
+        [
+          "bai",
+          3
+        ],
+        [
+          "kue",
+          3
+        ]
+      ],
+      "top_lebih": [
+        [
+          "cha",
+          12
+        ],
+        [
+          "thoe",
+          9
+        ],
+        [
+          "chuai",
+          7
+        ],
+        [
+          "khoi",
+          5
+        ],
+        [
+          "khae",
+          5
+        ],
+        [
+          "e",
+          5
+        ],
+        [
+          "khanaen",
+          5
+        ],
+        [
+          "pela",
+          5
+        ],
+        [
+          "riakha",
+          4
+        ],
+        [
+          "k",
+          3
+        ]
+      ],
+      "cuplikan_lokal": "[Verse 2]\nKhwamsuk khong thoe na pen chutyuen lak\nNumber one nai chai khoi aochai thang yen lae chao\nYakdai arai k็ khae bok cha diao pe\nNayobai lak chring khue do everything you say\nAh, ah, cha pai nai say ma\nDiao chan rap pai song hai na\nPhrom rapfang lae kaepanha\nEvery time cha yu khang thoe thukwela\n[Pre-Chorus]\nTha chan cha kho okat\nLangasamakn pen khon nan khong thoe\n[Chorus]\nChuai metta lueak chan dai mai\nK็ cha khoi tamchai o e\nTwenty-four seven, phrom take care (Take care )\nCha khoi dul",
+      "cuplikan_manusia": "[Verse 2]\nKwam suk kong ter na pen jood yuen lak\nNumber one nai jai koy ao jai tang yen lae chao\nYak dai arai gor kae bok ja diaw pay\nNa-yo-bai lak lak jing jing kue do everything you say\nAh, ah, ja pai nai say ma\nDiaw chan rub pai song hai na\nProm rub fang lae gae pun ha\nEvery time ja yoo kang ter tuk way-la\n[Pre-Chorus]\nTha chan ja kor o gad\nLong sa-mak pen kon nan kong ter\n[Chorus]\nChuay metta leuak chan dai mai\nKor ja koi tam jai oh-eh\nTwenty-four seven, prom take care\nJa koi doo lae mai mee",
+      "ref": "manusia",
+      "lagu": "FORTH - เทคะแนน (CANDIDATE) (Romanized)",
+      "asli_judul": "เทคะแนน (CANDIDATE)"
+    },
+    {
       "recall": 0.421,
       "precision": 0.471,
       "kata_manusia": 106,
@@ -901,29 +1024,29 @@
       "alasan": "teks asli tidak ketemu"
     },
     {
-      "q": "FORTH เทคะแนน",
-      "alasan": "teks asli tidak ketemu"
-    },
-    {
       "q": "PtrpStudio ชอบเธออะ",
       "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 7,
-    "jumlah_ref_manusia": 7,
+    "jumlah_lagu": 8,
+    "jumlah_ref_manusia": 8,
     "jumlah_ref_lokal_otomatis": 0,
-    "jumlah_lewati": 6,
-    "recall_rata2": 0.551,
-    "precision_rata2": 0.559,
-    "recall_manusia_rata2": 0.551,
+    "jumlah_lewati": 5,
+    "recall_rata2": 0.545,
+    "precision_rata2": 0.557,
+    "recall_manusia_rata2": 0.545,
     "kata_hilang_paling_sering": [
       [
         "ter",
-        23
+        32
       ],
       [
         "plao",
+        25
+      ],
+      [
+        "ja",
         20
       ],
       [
@@ -943,6 +1066,10 @@
         11
       ],
       [
+        "kae",
+        10
+      ],
+      [
         "roo",
         9
       ],
@@ -953,10 +1080,6 @@
       [
         "maa",
         9
-      ],
-      [
-        "ja",
-        8
       ],
       [
         "cai",
@@ -975,11 +1098,19 @@
         7
       ],
       [
+        "ha",
+        7
+      ],
+      [
         "dtaa",
         7
       ],
       [
         "dteuan",
+        7
+      ],
+      [
+        "chuay",
         7
       ],
       [
@@ -1005,18 +1136,6 @@
       [
         "naa",
         6
-      ],
-      [
-        "pleng",
-        5
-      ],
-      [
-        "kae",
-        5
-      ],
-      [
-        "hak",
-        4
       ]
     ]
   }

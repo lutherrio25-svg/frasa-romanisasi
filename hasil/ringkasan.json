@@ -1,6 +1,6 @@
 {
-  "waktu": "2026-12-10 08:23:36",
-  "durasi_detik": 174.4,
+  "waktu": "2026-12-10 08:37:39",
+  "durasi_detik": 248.1,
   "bahasa": [
     {
       "kode": "ja",
@@ -277,20 +277,24 @@
       "nama": "Thailand",
       "aksara": "Thai",
       "catatan": "TERPASANG: pythainlp RTGS PER KATA — menang besar0.119 -> 0.557",
-      "lagu": 7,
-      "ref_manusia": 7,
+      "lagu": 8,
+      "ref_manusia": 8,
       "ref_lokal": 0,
-      "lewati": 6,
-      "recall": 0.551,
-      "recall_manusia": 0.551,
-      "precision": 0.559,
+      "lewati": 5,
+      "recall": 0.545,
+      "recall_manusia": 0.545,
+      "precision": 0.557,
       "top_hilang": [
         [
           "ter",
-          23
+          32
         ],
         [
           "plao",
+          25
+        ],
+        [
+          "ja",
           20
         ],
         [
@@ -310,12 +314,8 @@
           11
         ],
         [
-          "roo",
-          9
-        ],
-        [
-          "choop",
-          9
+          "kae",
+          10
         ]
       ]
     },
@@ -324,21 +324,21 @@
       "nama": "Vietnam",
       "aksara": "Latin (Quốc ngữ, berdiakritik)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
-      "lagu": 5,
+      "lagu": 4,
       "ref_manusia": 0,
-      "ref_lokal": 5,
-      "lewati": 2,
-      "recall": 0.948,
+      "ref_lokal": 4,
+      "lewati": 3,
+      "recall": 0.949,
       "recall_manusia": null,
-      "precision": 0.95,
+      "precision": 0.949,
       "top_hilang": [
         [
           "i",
-          27
+          25
         ],
         [
           "au",
-          18
+          16
         ],
         [
           "ot",
@@ -347,10 +347,6 @@
         [
           "ung",
           10
-        ],
-        [
-          "oi",
-          9
         ],
         [
           "ieu",
@@ -362,6 +358,10 @@
         ],
         [
           "on",
+          5
+        ],
+        [
+          "en",
           5
         ]
       ]
@@ -412,6 +412,123 @@
           6
         ]
       ]
+    },
+    {
+      "kode": "my",
+      "nama": "Myanmar (Birma)",
+      "aksara": "Myanmar",
+      "catatan": "aksara Myanmar — pasangan romanisasi manusia LANGKA (2 dari seed); backend: kamus tulis-sendiri (bukti menang bench) atau anyascii",
+      "lagu": 6,
+      "ref_manusia": 2,
+      "ref_lokal": 4,
+      "lewati": 0,
+      "recall": 0.72,
+      "recall_manusia": 0.161,
+      "precision": 0.714,
+      "top_hilang": [
+        [
+          "thu",
+          9
+        ],
+        [
+          "nya",
+          9
+        ],
+        [
+          "daw",
+          7
+        ],
+        [
+          "hma",
+          6
+        ],
+        [
+          "daung",
+          6
+        ],
+        [
+          "mazhi",
+          6
+        ],
+        [
+          "koya",
+          6
+        ],
+        [
+          "de",
+          5
+        ]
+      ]
+    },
+    {
+      "kode": "km",
+      "nama": "Khmer (Kamboja)",
+      "aksara": "Khmer",
+      "catatan": "aksara Khmer — BENCH MENUNGGU DATA: belum ada entri '(Romanized)' utk Khmer di Genius; backend = anyascii (ISC)",
+      "lagu": 2,
+      "ref_manusia": 0,
+      "ref_lokal": 2,
+      "lewati": 3,
+      "recall": 1.0,
+      "recall_manusia": null,
+      "precision": 1.0,
+      "top_hilang": []
+    },
+    {
+      "kode": "lo",
+      "nama": "Lao",
+      "aksara": "Lao",
+      "catatan": "aksara Lao — BENCH MENUNGGU DATA: belum ada entri '(Romanized)' utk Lao; backend: Lao->Thai + pythainlp RTGS",
+      "lagu": 1,
+      "ref_manusia": 0,
+      "ref_lokal": 1,
+      "lewati": 1,
+      "recall": 1.0,
+      "recall_manusia": null,
+      "precision": 1.0,
+      "top_hilang": []
+    },
+    {
+      "kode": "ms",
+      "nama": "Melayu (Malaysia/Brunei)",
+      "aksara": "Latin (Melayu)",
+      "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through pipeline (anyascii) vs teks asli",
+      "lagu": 6,
+      "ref_manusia": 0,
+      "ref_lokal": 6,
+      "lewati": 0,
+      "recall": 1.0,
+      "recall_manusia": null,
+      "precision": 1.0,
+      "top_hilang": []
+    },
+    {
+      "kode": "tl",
+      "nama": "Filipino (Tagalog)",
+      "aksara": "Latin (Tagalog)",
+      "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through pipeline (anyascii) vs teks asli",
+      "lagu": 6,
+      "ref_manusia": 0,
+      "ref_lokal": 6,
+      "lewati": 0,
+      "recall": 1.0,
+      "recall_manusia": null,
+      "precision": 0.979,
+      "top_hilang": []
+    },
+    {
+      "kode": "tet",
+      "nama": "Tetum (Timor-Leste)",
+      "aksara": "Latin (Tetum)",
+      "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through pipeline (anyascii) vs teks asli",
+      "lagu": 3,
+      "ref_manusia": 0,
+      "ref_lokal": 3,
+      "lewati": 0,
+      "recall": 1.0,
+      "recall_manusia": null,
+      "precision": 1.0,
+      "top_hilang": []
     }
   ]
 }
