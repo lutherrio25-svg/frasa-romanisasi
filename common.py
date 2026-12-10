@@ -34,6 +34,20 @@ def strip_diacritics(teks: str) -> str:
     return "".join(c for c in t if not unicodedata.combining(c))
 
 
+def _judul_dasar(t: str) -> str:
+    """Judul TANPA suffix versi / '(Romanized)': 
+    'Gangnam Style (Diplo Remix) (Romanized)' -> 'gangnam style'.
+    Bukti 2026-12-10 (korea.md): suffix versi bikin pasangan bench salah ambil
+    lirik REMIX (penuh kata Inggris) sehingga recall manusia anjlok padahal
+    mesin benar — murni perbaikan DATA bench, bukan aturan romanisasi."""
+    t = (t or "").strip().lower()
+    while True:
+        baru = re.sub(r"\s*\([^()]*\)\s*$", "", t).strip()
+        if baru == t:
+            return t
+        t = baru
+
+
 def cari_entri(q: str):
     """-> (hit_rom, hit_asli). Asli = entri non-roman yang BUKAN terjemahan,
     diprioritaskan yang judulnya sama dengan judul roman (tanpa ' (Romanized)').
@@ -55,6 +69,12 @@ def cari_entri(q: str):
         is_rom = ("roman" in a.lower() or "romanized" in t.lower())
         sc = E._relevance(q, t, a)
         if is_rom:
+            # GATE: entri roman yang tak nyambung ke seed diabaikan — bukti
+            # 2026-12-10: seed "Manga Beni Beni" menerima "(Pinyin/Romanized)"
+            # lagu Tionghoa -> pasangan bench jadi sampah (tr recall campur
+            # 0.738 -> 0.618). Relevansi 0 = judul sama sekali beda.
+            if sc < 0.25:
+                continue
             if rom is None or sc > E._relevance(q, (rom.get("result") or {}).get("title", ""),
                                                  ((rom.get("result") or {}).get("primary_artist") or {}).get("name", "")):
                 rom = h
@@ -64,13 +84,33 @@ def cari_entri(q: str):
     asli = None
     base = ""                            # terdefinisi walau rom None
     if rom is not None:
-        base = re.sub(r"\s*\(Romanized\)\s*$", "", (rom.get("result") or {}).get("title", ""),
+        # base_raw: hanya '(Romanized)' dibuang (perilaku lama)
+        # base_tanpa: suffix versi '(Diplo Remix)', '(Twin Version)', dst ikut dibuang
+        base = re.sub(r"\s*\(Romanized\)\s*$", "",
+                      (rom.get("result") or {}).get("title", ""),
                       flags=re.I).strip().lower()
-        for sc, h in kandidat_asli:
-            t = ((h.get("result") or {}).get("title") or "").lower()
-            if base and (base in t or t in base):
-                asli = h
+        base_tanpa = _judul_dasar(base)
+        judul_kandidat = [((((h.get("result") or {}).get("title")) or "").strip().lower())
+                          for sc, h in kandidat_asli]
+        # Urutan pencocokan (murni perbaikan DATA bench, 2026-12-10):
+        #   1) judul mentah SAMA PERSIS   -> "Kesariya" menang atas "Kesariya (Dance Mix)"
+        #   2) judul mentah saling mengandung (perilaku lama — dipertahankan)
+        #   3) judul TANPA suffix versi SAMA PERSIS
+        #   4) judul tanpa suffix versi saling mengandung -> buang "(Diplo Remix)"
+        for tanpa_versi in (False, True):
+            b = base_tanpa if tanpa_versi else base
+            ubah = _judul_dasar if tanpa_versi else (lambda x: x)
+            for fungsi in (lambda t: t == b, lambda t: b in t or t in b):
+                for (sc, h), t_mentah in zip(kandidat_asli, judul_kandidat):
+                    t = ubah(t_mentah)
+                    if b and fungsi(t):
+                        asli = h
+                        break
+                if asli is not None:
+                    break
+            if asli is not None:
                 break
+        base = base_tanpa               # dipakai fallback ketat di bawah
     # Fallback KETAT: original wajib nyambung ke judul romanisasi (>=1 kata
     # judul berarti ada di kandidat) ATAU relevansi sangat tinggi (>=0.75).
     # Bukti2026-12-09: fallback lama (>=0.5) menerima original yang TIDAK
@@ -78,15 +118,43 @@ def cari_entri(q: str):
     # jadi vs lagu salah dan recall hi anjlok.
     if asli is None and kandidat_asli:
         sc, cand = kandidat_asli[0]
-        judul_k = (((cand.get("result") or {}).get("title")) or "").lower()
+        judul_raw = ((((cand.get("result") or {}).get("title")) or "")).lower()
+        judul_k = _judul_dasar(judul_raw)
         # buang diakritik dulu: "Chạy Ngay Đi" -> [chay, ngay] (kata nyata),
         # tanpa ini pemisah [^a-z0-9] memotong kata jadi huruan acak
         dasar = strip_diacritics(base or q).lower()   # tanpa judul roman -> query
         judul_n = strip_diacritics(judul_k)
         kata = [w for w in re.split(r"[^a-z0-9]+", dasar) if len(w) > 2]
         cocok = any(w in judul_n for w in kata) if kata else False
-        if sc >= 0.75 or cocok:
+        # Relevansi diukur terhadap judul ROMAN, bukan terhadap seed: tanpa ini
+        # seed "BTS Dynamite" menerima original "BTS - Dynamite (Përkthim në
+        # Shqip)" untuk lagu roman YANG BERBEDA (BIG Naughty) -> diff jadi
+        # sampah dan recall manusia ko anjlok (bukti 2026-12-10).
+        sc_judul = E._relevance(base or q, judul_raw,
+                                (((cand.get("result") or {}).get("primary_artist") or {})
+                                 .get("name") or ""))
+        if sc_judul >= 0.75 or cocok:
             asli = cand
+    # Pencarian KEDUA memakai judul ROMAN sendiri (bukan seed): seed yang
+    # "kabur" (mis. "BTS Dynamite" menemukan lagu roman lain) tak boleh
+    # menentukan pasangan, dan "… (Gangnam Style) (Romanized)" perlu original
+    # "Gangnam Style" yang tak selalu ada di hasil pencarian seed.
+    if asli is None and base and rom is not None:
+        try:
+            hits2 = E._genius_search(base, per=15)
+        except Exception:
+            hits2 = []
+        for h in hits2:
+            res = h.get("result") or {}
+            t = res.get("title") or ""
+            a = ((res.get("primary_artist") or {}).get("name") or "")
+            if E._is_translation(t, a):
+                continue
+            if "roman" in a.lower() or "romanized" in t.lower():
+                continue                        # lewati entri romanisasi lain
+            if E._relevance(base, t, a) >= 0.75:
+                asli = h
+                break
     return rom, asli
 
 
