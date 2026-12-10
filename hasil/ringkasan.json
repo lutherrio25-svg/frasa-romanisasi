@@ -1,12 +1,19 @@
 {
-  "waktu": "2026-12-10 08:37:39",
-  "durasi_detik": 248.1,
+  "waktu": "2026-12-10 10:04:02",
+  "durasi_detik": 8.4,
+  "refresh": false,
+  "status": "lengkap",
+  "jumlah_fetch_gagal": 0,
   "bahasa": [
     {
       "kode": "ja",
       "nama": "Jepang",
       "aksara": "Hiragana/Katakana/Kanji",
       "catatan": "pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi",
+      "status": "OK",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 7,
       "ref_manusia": 6,
       "ref_lokal": 1,
@@ -54,6 +61,10 @@
       "nama": "Tionghoa (Mandarin)",
       "aksara": "Hanzi (Sederhana & Tradisional)",
       "catatan": "pipeline penuh (jieba+pypinyin:3 bentuk per run — per suku, per kata, bipartisi + apostrof)",
+      "status": "⚠ n=1, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 5,
       "ref_manusia": 1,
       "ref_lokal": 4,
@@ -101,13 +112,17 @@
       "nama": "Korea",
       "aksara": "Hangul",
       "catatan": "TERPASANG: korean-romanizer (RR) — menang benchmark0.695 -> 0.730",
-      "lagu": 7,
+      "status": "OK",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
+      "lagu": 6,
       "ref_manusia": 6,
-      "ref_lokal": 1,
-      "lewati": 1,
-      "recall": 0.952,
+      "ref_lokal": 0,
+      "lewati": 2,
+      "recall": 0.944,
       "recall_manusia": 0.944,
-      "precision": 0.908,
+      "precision": 0.893,
       "top_hilang": [
         [
           "op",
@@ -148,13 +163,17 @@
       "nama": "Rusia",
       "aksara": "Cyrillic",
       "catatan": "TERPASANG: transliterate ISO9/GOST — menang benchmark0.764 -> 0.851",
-      "lagu": 4,
+      "status": "OK",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
+      "lagu": 3,
       "ref_manusia": 2,
-      "ref_lokal": 2,
-      "lewati": 2,
-      "recall": 0.925,
+      "ref_lokal": 1,
+      "lewati": 3,
+      "recall": 0.901,
       "recall_manusia": 0.851,
-      "precision": 0.795,
+      "precision": 0.727,
       "top_hilang": [
         [
           "pet",
@@ -195,13 +214,17 @@
       "nama": "Arab",
       "aksara": "Abjad Arab",
       "catatan": "TERPASANG: aksharamukha ISO233 — menang kecil0.275 -> 0.285",
-      "lagu": 7,
+      "status": "OK",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
+      "lagu": 8,
       "ref_manusia": 6,
-      "ref_lokal": 1,
-      "lewati": 3,
-      "recall": 0.378,
+      "ref_lokal": 2,
+      "lewati": 2,
+      "recall": 0.456,
       "recall_manusia": 0.275,
-      "precision": 0.383,
+      "precision": 0.46,
       "top_hilang": [
         [
           "el",
@@ -242,6 +265,10 @@
       "nama": "Hindi (Devanagari)",
       "aksara": "Devanagari",
       "catatan": "TERPASANG: aksharamukha IAST + PASCA-PROSES gaya kasual lirik — menang besar 0.465 -> 0.884",
+      "status": "⚠ n=1, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 4,
       "ref_manusia": 1,
       "ref_lokal": 3,
@@ -277,24 +304,24 @@
       "nama": "Thailand",
       "aksara": "Thai",
       "catatan": "TERPASANG: pythainlp RTGS PER KATA — menang besar0.119 -> 0.557",
-      "lagu": 8,
-      "ref_manusia": 8,
+      "status": "OK",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
+      "lagu": 7,
+      "ref_manusia": 7,
       "ref_lokal": 0,
-      "lewati": 5,
-      "recall": 0.545,
-      "recall_manusia": 0.545,
-      "precision": 0.557,
+      "lewati": 6,
+      "recall": 0.551,
+      "recall_manusia": 0.551,
+      "precision": 0.559,
       "top_hilang": [
         [
           "ter",
-          32
+          23
         ],
         [
           "plao",
-          25
-        ],
-        [
-          "ja",
           20
         ],
         [
@@ -314,8 +341,12 @@
           11
         ],
         [
-          "kae",
-          10
+          "roo",
+          9
+        ],
+        [
+          "choop",
+          9
         ]
       ]
     },
@@ -324,44 +355,48 @@
       "nama": "Vietnam",
       "aksara": "Latin (Quốc ngữ, berdiakritik)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
-      "lagu": 4,
+      "status": "⚠ n=0, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
+      "lagu": 3,
       "ref_manusia": 0,
-      "ref_lokal": 4,
-      "lewati": 3,
-      "recall": 0.949,
+      "ref_lokal": 3,
+      "lewati": 4,
+      "recall": 0.964,
       "recall_manusia": null,
-      "precision": 0.949,
+      "precision": 0.964,
       "top_hilang": [
         [
           "i",
-          25
-        ],
-        [
-          "au",
-          16
+          20
         ],
         [
           "ot",
-          11
-        ],
-        [
-          "ung",
           10
         ],
         [
           "ieu",
-          8
+          7
         ],
         [
-          "am",
-          6
+          "au",
+          7
         ],
         [
           "on",
-          5
+          6
         ],
         [
-          "en",
+          "oi",
+          6
+        ],
+        [
+          "ang",
+          6
+        ],
+        [
+          "ung",
           5
         ]
       ]
@@ -371,6 +406,10 @@
       "nama": "Turki",
       "aksara": "Latin (berdiakritik: ş ğ ı ö ü ç)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through tanpa diakritik",
+      "status": "⚠ n=0, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 6,
       "ref_manusia": 0,
       "ref_lokal": 6,
@@ -418,6 +457,10 @@
       "nama": "Myanmar (Birma)",
       "aksara": "Myanmar",
       "catatan": "aksara Myanmar — pasangan romanisasi manusia LANGKA (2 dari seed); backend: kamus tulis-sendiri (bukti menang bench) atau anyascii",
+      "status": "OK",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 6,
       "ref_manusia": 2,
       "ref_lokal": 4,
@@ -465,6 +508,10 @@
       "nama": "Khmer (Kamboja)",
       "aksara": "Khmer",
       "catatan": "aksara Khmer — BENCH MENUNGGU DATA: belum ada entri '(Romanized)' utk Khmer di Genius; backend = anyascii (ISC)",
+      "status": "⚠ n=0, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 2,
       "ref_manusia": 0,
       "ref_lokal": 2,
@@ -479,6 +526,10 @@
       "nama": "Lao",
       "aksara": "Lao",
       "catatan": "aksara Lao — BENCH MENUNGGU DATA: belum ada entri '(Romanized)' utk Lao; backend: Lao->Thai + pythainlp RTGS",
+      "status": "⚠ n=0, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 1,
       "ref_manusia": 0,
       "ref_lokal": 1,
@@ -493,6 +544,10 @@
       "nama": "Melayu (Malaysia/Brunei)",
       "aksara": "Latin (Melayu)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through pipeline (anyascii) vs teks asli",
+      "status": "⚠ n=0, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 6,
       "ref_manusia": 0,
       "ref_lokal": 6,
@@ -507,6 +562,10 @@
       "nama": "Filipino (Tagalog)",
       "aksara": "Latin (Tagalog)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through pipeline (anyascii) vs teks asli",
+      "status": "⚠ n=0, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 6,
       "ref_manusia": 0,
       "ref_lokal": 6,
@@ -521,6 +580,10 @@
       "nama": "Tetum (Timor-Leste)",
       "aksara": "Latin (Tetum)",
       "catatan": "alfabet Latin — tak ada entri '(Romanized)'; ukur pass-through pipeline (anyascii) vs teks asli",
+      "status": "⚠ n=0, risiko overfit",
+      "incomplete": false,
+      "jumlah_fetch_gagal": 0,
+      "detail_fetch_gagal": [],
       "lagu": 3,
       "ref_manusia": 0,
       "ref_lokal": 3,

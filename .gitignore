@@ -5,6 +5,9 @@ __pycache__/
 
 # Hasil bisa di-regenerasi (TAPI kita commit hasilnya sesuai permintaan)
 # hasil/   <- jangan di-ignore
+# Cache fetch per bahasa = data mentah Genius (lirik penuh) -> jangan di-commit;
+# tetap bisa dibangun ulang dengan `python run_all.py --refresh`
+hasil/cache/
 
 # Rahasia
 .env
