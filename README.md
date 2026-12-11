@@ -96,9 +96,9 @@ CC BY 4.0 GeoNames, dst. pada tabel di atas); atribusi wajib saat redistribusi.
 | `kamus-terjemahan/` | alat kelola bank: `perbarui_bank.py` (pipeline mutu ambang >80%), `regen_rom.py`, `isi_arti.py`, `bench_kamus.py` |
 | `hasil/` | keluaran ukur (`ringkasan.json`, `<kode>.json`, `bench-kamus/`) — **tertimpa tiap run** |
 
-**Library Python (sewa dari venv song-id):** `fugashi`+Unidic, `pykakasi`,
-`pypinyin`, `jieba`, `anyascii`, `korean-romanizer`, `transliterate`,
-`pythainlp`, `aksharamukha`.
+**Library Python:** `fugashi`+Unidic, `pykakasi`, `pypinyin`, `jieba`,
+`anyascii`, `korean-romanizer`, `kiwipiepy` (Korea), `pymorphy3` (Rusia),
+`transliterate`, `pythainlp`, `aksharamukha` — semuanya lokal/offline saat runtime.
 
 **Terkait:** `Documents/song-id` (pipeline produksi + `run.bat bench`) ·
 mirror `songid-mobile/engine/romanisasi.py` (salinan vendor untuk APK).

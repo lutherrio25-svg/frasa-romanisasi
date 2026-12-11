@@ -395,8 +395,8 @@
         mesin   : apa kekuatan kunjung ada
         manusia : Kamu mencari sesuatu?   (recall 0.00 prec 0.00)
 [th] sumber : เที่ยวบินของพวกเราขึ้นบินเวลา 6 โมงเย็นเป๊ะ
-        mesin   : penerbangan rumah andi kami ( exclusive ) naik terbang waktu 6 jam dingin pe
-        manusia : Pesawat kami lepas landas tepat jam 6 malam.   (recall 0.29 prec 0.18)
+        mesin   : penerbangan rumah andi kami naik terbang waktu 6 jam dingin pe
+        manusia : Pesawat kami lepas landas tepat jam 6 malam.   (recall 0.29 prec 0.20)
 [th] sumber : สถานีรถไฟอยู่ตรงไหน
         mesin   : stasiun kereta api ada trangahanai
         manusia : Stasiun kereta ada di mana?   (recall 0.60 prec 0.60)
@@ -3119,304 +3119,304 @@
         mesin   : Omin
         manusia : Amin.   (recall 0.00 prec 0.00)
 [ru] sumber : Она каждое утро красится.
-        mesin   : dia kazhdoe utro krasitsja
+        mesin   : dia kazhdoe utro krasitsja .
         manusia : Dia berdandan setiap pagi.   (recall 0.25 prec 0.25)
 [ru] sumber : Она красится каждое утро.
-        mesin   : dia krasitsja kazhdoe utro
+        mesin   : dia krasitsja kazhdoe utro .
         manusia : Dia berdandan setiap pagi.   (recall 0.25 prec 0.25)
 [ru] sumber : Я бы предпочёл побыть дома.
-        mesin   : saya by predpochel pobyt' doma
+        mesin   : saya by predpochel pobyt' bangunan .
         manusia : Aku lebih memilih tinggal di rumah.   (recall 0.00 prec 0.00)
 [ru] sumber : Мне надо заснуть.
-        mesin   : saya harus zasnut'
+        mesin   : saya harus zasnut' .
         manusia : Aku harus pergi tidur.   (recall 0.25 prec 0.33)
 [ru] sumber : Добро пожаловать в девяностые.
-        mesin   : harta pozhalovat' dalam devjanostye
+        mesin   : harta pozhalovat' dalam kesembilanpuluh .
         manusia : Selamat datang di tahun 90-an!   (recall 0.00 prec 0.00)
 [ru] sumber : То, что Вы говорите, — бессмыслица.
-        mesin   : apa itu kalian berkata bessmyslitsa
-        manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.20)
+        mesin   : itu , karena kalian berkata , ada bessmyslitsa .
+        manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.17)
 [ru] sumber : То, что Вы говорите, лишено смысла.
-        mesin   : apa itu kalian berkata lisheno makna
+        mesin   : itu , karena kalian berkata , lisheno makna .
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.17)
 [ru] sumber : То, что Вы говорите, не имеет смысла.
-        mesin   : apa itu kalian berkata tidak imeet makna
+        mesin   : itu , karena kalian berkata , tidak imeet makna .
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.29)
 [ru] sumber : То, что вы говорите, не имеет смысла.
-        mesin   : apa itu kalian berkata tidak imeet makna
+        mesin   : itu , karena kalian berkata , tidak imeet makna .
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.29)
 [ru] sumber : То, что вы говорите, — бессмыслица.
-        mesin   : apa itu kalian berkata bessmyslitsa
-        manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.20)
+        mesin   : itu , karena kalian berkata , ada bessmyslitsa .
+        manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.17)
 [ru] sumber : То, что ты говоришь, — бессмыслица.
-        mesin   : apa itu kamu govorish' bessmyslitsa
-        manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.40)
+        mesin   : itu , karena kamu kata , ada bessmyslitsa .
+        manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.33)
 [ru] sumber : То, что ты говоришь, лишено смысла.
-        mesin   : apa itu kamu govorish' lisheno makna
+        mesin   : itu , karena kamu kata , lisheno makna .
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.33)
 [ru] sumber : Лучше не пить сладких напитков.
-        mesin   : Luchshe tidak minum sladkih napitkov
+        mesin   : baik tidak minum sladkih napitkov .
         manusia : Sebaiknya hindari minum minuman manis.   (recall 0.20 prec 0.20)
 [ru] sumber : Вы уже видели его жену?
-        mesin   : kalian sudah videli dia zhenu
+        mesin   : kalian sudah lihat dia istri ?
         manusia : Sudahkah kamu melihat istrinya?   (recall 0.00 prec 0.00)
 [ru] sumber : Ты уже видел его жену?
-        mesin   : kamu sudah videl dia zhenu
+        mesin   : kamu sudah lihat dia istri ?
         manusia : Sudahkah kamu melihat istrinya?   (recall 0.25 prec 0.20)
 [ru] sumber : Он мне друг, а не парень.
-        mesin   : dia saya teman dan tidak paren'
+        mesin   : dia saya teman , dan tidak paren' .
         manusia : Dia temanku, bukan pacarku.   (recall 0.25 prec 0.17)
 [ru] sumber : Он мой друг, а не парень.
-        mesin   : dia saya teman dan tidak paren'
+        mesin   : dia saya teman , dan tidak paren' .
         manusia : Dia temanku, bukan pacarku.   (recall 0.25 prec 0.17)
 [ru] sumber : Не весь персонал присутствовал.
-        mesin   : tidak seluruh personal prisutstvoval
+        mesin   : tidak seluruh personal prisutstvoval .
         manusia : Tidak semua pegawai datang hadir.   (recall 0.20 prec 0.25)
 [ru] sumber : Молоко холодное?
-        mesin   : Moloko holodnoe
+        mesin   : Moloko holodnoe ?
         manusia : Apakah susunya dingin?   (recall 0.00 prec 0.00)
 [ru] sumber : Пей не спеша.
-        mesin   : Pej tidak spesha
-        manusia : Jangan minum cepat-cepat.   (recall 0.00 prec 0.00)
+        mesin   : minum tidak spesha .
+        manusia : Jangan minum cepat-cepat.   (recall 0.25 prec 0.33)
 [ru] sumber : Я про вашу то же самое могу сказать.
-        mesin   : saya tentang vashu itu laku samoe mogu kata
+        mesin   : saya tentang -mu itu buat samoe boleh kata .
         manusia : Aku juga bisa mengatakan hal yang sama tentang kalian.   (recall 0.11 prec 0.12)
 [ru] sumber : Да, у меня есть велосипед.
-        mesin   : dan bekas saya adalah velosiped
-        manusia : Ya, aku punya sepeda.   (recall 0.00 prec 0.00)
+        mesin   : ya , di saya adalah velosiped .
+        manusia : Ya, aku punya sepeda.   (recall 0.25 prec 0.20)
 [ru] sumber : Завтра я пойду смотреть фильм.
-        mesin   : Zavtra saya pojdu smotret' film
+        mesin   : Zavtra saya pojdu smotret' film .
         manusia : Besok aku akan pergi menonton film.   (recall 0.17 prec 0.20)
 [ru] sumber : За моим домом стоит церковь.
-        mesin   : setelah moim domom stoit tserkov'
+        mesin   : setelah saya bangunan stoit tserkov' .
         manusia : Ada gereja di belakang rumahku.   (recall 0.00 prec 0.00)
 [ru] sumber : Стоматолог вырвал у меня зуб.
-        mesin   : Stomatolog vyrval bekas saya gigi
+        mesin   : Stomatolog vyrval di saya gigi .
         manusia : Dokter gigi mencabut gigiku.   (recall 0.25 prec 0.20)
 [ru] sumber : Здесь тоже больно, когда я нажимаю?
-        mesin   : kapan di sini tozhe bol'no saya nazhimaju
+        mesin   : kapan di sini tozhe bol'no , saya nazhimaju ?
         manusia : Di sini juga sakit, kalau saya tekan?   (recall 0.43 prec 0.38)
 [ru] sumber : Кто это на фото?
-        mesin   : siapa ini atas foto
+        mesin   : siapa ini atas foto ?
         manusia : Siapa itu yang di foto?   (recall 0.40 prec 0.50)
 [ru] sumber : Её убили?
-        mesin   : dia ubili
+        mesin   : dia bunuh ?
         manusia : Apakah dia dibunuh?   (recall 0.33 prec 0.50)
 [ru] sumber : Его убили?
-        mesin   : dia ubili
+        mesin   : dia bunuh ?
         manusia : Apakah dia dibunuh?   (recall 0.33 prec 0.50)
 [ru] sumber : Глубина пруда — три метра.
-        mesin   : Glubina pruda tiga metra
-        manusia : Kedalaman kolam tersebut tiga meter.   (recall 0.20 prec 0.25)
+        mesin   : Glubina kolam ada tiga meter .
+        manusia : Kedalaman kolam tersebut tiga meter.   (recall 0.60 prec 0.60)
 [ru] sumber : Надо спрашивать, да?
-        mesin   : harus sprashivat' dan
+        mesin   : harus sprashivat' , ya ?
         manusia : Aku harus bertanya, bukan?   (recall 0.25 prec 0.33)
 [ru] sumber : Надо спросить, да?
-        mesin   : harus sprosit' dan
+        mesin   : harus sprosit' , ya ?
         manusia : Aku harus bertanya, bukan?   (recall 0.25 prec 0.33)
 [ru] sumber : Мне что, надо спрашивать?
-        mesin   : apa saya harus sprashivat'
+        mesin   : saya karena , harus sprashivat' ?
         manusia : Aku harus bertanya, bukan?   (recall 0.25 prec 0.25)
 [ru] sumber : Газета где?
-        mesin   : di mana Gazeta
+        mesin   : di mana Gazeta ?
         manusia : Korannya mana?   (recall 0.50 prec 0.33)
 [ru] sumber : Не перетруждайся!
-        mesin   : tidak peretruzhdajsja
+        mesin   : tidak peretruzhdajsja !
         manusia : Jangan bekerja terlalu keras!   (recall 0.00 prec 0.00)
 [ru] sumber : Дам вам выиграть на этот раз.
-        mesin   : Dam kalian vyigrat' atas etot satu
+        mesin   : beri kalian vyigrat' atas etot satu .
         manusia : Aku akan membiarkan kamu menang untuk sekali ini.   (recall 0.00 prec 0.00)
 [ru] sumber : Дам тебе выиграть на этот раз.
-        mesin   : Dam tebe vyigrat' atas etot satu
-        manusia : Aku akan membiarkan kamu menang untuk sekali ini.   (recall 0.00 prec 0.00)
+        mesin   : beri kamu vyigrat' atas etot satu .
+        manusia : Aku akan membiarkan kamu menang untuk sekali ini.   (recall 0.12 prec 0.17)
 [ru] sumber : Меня зовут Людовико.
-        mesin   : saya zovut Ljudoviko
+        mesin   : nama saya Ljudoviko .
         manusia : Namaku adalah Ludoviko.   (recall 0.00 prec 0.00)
 [ru] sumber : Я не хочу жениться, но хочу детей.
-        mesin   : saya tidak ingin zhenit'sja namun ingin detej
-        manusia : Aku tidak mau menikah, tapi aku mau punya anak.   (recall 0.11 prec 0.12)
+        mesin   : saya tidak ingin zhenit'sja , namun ingin anak .
+        manusia : Aku tidak mau menikah, tapi aku mau punya anak.   (recall 0.22 prec 0.25)
 [ru] sumber : Я не хочу замуж, но хочу детей.
-        mesin   : saya tidak ingin zamuzh namun ingin detej
-        manusia : Aku tidak mau menikah, tapi aku mau punya anak.   (recall 0.11 prec 0.14)
+        mesin   : saya tidak ingin zamuzh , namun ingin anak .
+        manusia : Aku tidak mau menikah, tapi aku mau punya anak.   (recall 0.22 prec 0.29)
 [ru] sumber : Она мне подруга, а не девушка.
-        mesin   : dia saya podruga dan tidak pacar
+        mesin   : dia saya podruga , dan tidak pacar .
         manusia : Dia temanku, bukan pacarku.   (recall 0.25 prec 0.17)
 [ru] sumber : Она моя подруга, а не девушка.
-        mesin   : dia saya podruga dan tidak pacar
+        mesin   : dia saya podruga , dan tidak pacar .
         manusia : Dia temanku, bukan pacarku.   (recall 0.25 prec 0.17)
 [ru] sumber : Моя учительница французского одного со мной возраста.
-        mesin   : saya uchitel'nitsa frantsuzskogo odnogo so mnoj vozrasta
+        mesin   : saya uchitel'nitsa frantsuzskogo satu dengan saya vozrasta .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Мой преподаватель французского одного со мной возраста.
-        mesin   : saya prepodavatel' frantsuzskogo odnogo so mnoj vozrasta
+        mesin   : saya prepodavatel' frantsuzskogo satu dengan saya vozrasta .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моей преподавательнице французского столько же лет, сколько и мне.
-        mesin   : berapa Moej prepodavatel'nitse frantsuzskogo stol'ko laku tahun dan saya
+        mesin   : berapa saya prepodavatel'nitse frantsuzskogo stol'ko buat tahun , dan saya .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моей преподавательнице по французскому столько же лет, сколько и мне.
-        mesin   : berapa Moej prepodavatel'nitse perangkat lunak frantsuzskomu stol'ko laku tahun dan saya
+        mesin   : berapa saya prepodavatel'nitse perangkat lunak frantsuzskomu stol'ko buat tahun , dan saya .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Мой преподаватель по французскому — мой ровесник.
-        mesin   : saya prepodavatel' perangkat lunak frantsuzskomu saya rovesnik
+        mesin   : saya prepodavatel' perangkat lunak frantsuzskomu ada saya rovesnik .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моя преподавательница по французскому — моя ровесница.
-        mesin   : saya prepodavatel'nitsa perangkat lunak frantsuzskomu saya rovesnitsa
+        mesin   : saya prepodavatel'nitsa perangkat lunak frantsuzskomu ada saya rovesnitsa .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моя учительница французского — моя ровесница.
-        mesin   : saya uchitel'nitsa frantsuzskogo saya rovesnitsa
+        mesin   : saya uchitel'nitsa frantsuzskogo ada saya rovesnitsa .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Мой учитель французского — мой ровесник.
-        mesin   : saya uchitel' frantsuzskogo saya rovesnik
+        mesin   : saya uchitel' frantsuzskogo ada saya rovesnik .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моя преподавательница французского — моя ровесница.
-        mesin   : saya prepodavatel'nitsa frantsuzskogo saya rovesnitsa
+        mesin   : saya prepodavatel'nitsa frantsuzskogo ada saya rovesnitsa .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Мой преподаватель французского — мой ровесник.
-        mesin   : saya prepodavatel' frantsuzskogo saya rovesnik
+        mesin   : saya prepodavatel' frantsuzskogo ada saya rovesnik .
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Попроси Алекса.
-        mesin   : Poprosi Aleksa
+        mesin   : Poprosi Aleksa .
         manusia : Tanya Alex.   (recall 0.00 prec 0.00)
 [ru] sumber : Попросите Алекса.
-        mesin   : Poprosite Aleksa
+        mesin   : Poprosite Aleksa .
         manusia : Tanya Alex.   (recall 0.00 prec 0.00)
 [ru] sumber : Ученик ушёл, ничего не сказав.
-        mesin   : Uchenik ushel nichego tidak skazav
+        mesin   : Uchenik ushel , nichego tidak kata .
         manusia : Murid itu pergi tanpa berkata sesuatu.   (recall 0.00 prec 0.00)
 [ru] sumber : Ты хорошо спала?
-        mesin   : kamu horosho spala
+        mesin   : kamu horosho spala ?
         manusia : Apakah kamu tidur nyenyak?   (recall 0.25 prec 0.33)
 [ru] sumber : Мы не видели его больше десяти лет.
-        mesin   : kami ( exclusive ) tidak videli dia bol'she desjati tahun
-        manusia : Kami sudah tidak melihatnya selama sepuluh tahun.   (recall 0.43 prec 0.33)
+        mesin   : kami tidak lihat dia besar sepuluh tahun .
+        manusia : Kami sudah tidak melihatnya selama sepuluh tahun.   (recall 0.57 prec 0.57)
 [ru] sumber : Это потому, что Вы не хотите быть одна.
-        mesin   : apa ini karena kalian tidak hotite menjadi odna
+        mesin   : ini karena , karena kalian tidak hotite menjadi satu .
         manusia : Itu karena kamu tidak ingin sendiri.   (recall 0.33 prec 0.25)
 [ru] sumber : Это потому, что Вы не хотите быть один.
-        mesin   : apa ini karena kalian tidak hotite menjadi satu
+        mesin   : ini karena , karena kalian tidak hotite menjadi satu .
         manusia : Itu karena kamu tidak ingin sendiri.   (recall 0.33 prec 0.25)
 [ru] sumber : Поблизости есть банкомат?
-        mesin   : Poblizosti adalah bankomat
+        mesin   : Poblizosti adalah bankomat ?
         manusia : Apakah ada ATM di sekitar sini?   (recall 0.00 prec 0.00)
 [ru] sumber : Тут поблизости есть банкомат?
-        mesin   : di sini poblizosti adalah bankomat
+        mesin   : di sini poblizosti adalah bankomat ?
         manusia : Apakah ada ATM di sekitar sini?   (recall 0.33 prec 0.40)
 [ru] sumber : Да и бог с ним.
-        mesin   : dan dan tuhan sejak nim
+        mesin   : ya dan tuhan dengan mereka .
         manusia : Lupakan.   (recall 0.00 prec 0.00)
 [ru] sumber : Я знаю, что ты давно ждёшь, но не мог бы ты подождать ещё немного?
-        mesin   : apa saya znaju kamu davno zhdesh' namun tidak mog by kamu podozhdat' masih nemnogo
-        manusia : Saya tahu Anda telah menunggu lama, tapi bisakah anda menunggu sebentar lagi?   (recall 0.08 prec 0.07)
+        mesin   : saya tahu , karena kamu davno menunggu , namun tidak boleh by kamu podozhdat' masih nemnogo ?
+        manusia : Saya tahu Anda telah menunggu lama, tapi bisakah anda menunggu sebentar lagi?   (recall 0.25 prec 0.21)
 [ru] sumber : Я знаю, что вы давно ждёте, но не могли бы вы подождать ещё немного?
-        mesin   : apa saya znaju kalian davno zhdete namun tidak mogli by kalian podozhdat' masih nemnogo
-        manusia : Saya tahu Anda telah menunggu lama, tapi bisakah anda menunggu sebentar lagi?   (recall 0.08 prec 0.07)
+        mesin   : saya tahu , karena kalian davno menunggu , namun tidak boleh by kalian podozhdat' masih nemnogo ?
+        manusia : Saya tahu Anda telah menunggu lama, tapi bisakah anda menunggu sebentar lagi?   (recall 0.25 prec 0.21)
 [ru] sumber : Ещё чуть-чуть, и она бы утонула.
-        mesin   : masih chut' chut' dan dia by utonula
+        mesin   : masih chut'-chut' , dan dia by utonula .
         manusia : Dia hampir mati tenggelam.   (recall 0.25 prec 0.14)
 [ru] sumber : Я жду, что вы будете вовремя.
-        mesin   : apa saya zhdu kalian budete vovremja
+        mesin   : saya menunggu , karena kalian menjadi vovremja .
         manusia : Aku ingin kamu selalu tepat waktu.   (recall 0.00 prec 0.00)
 [ru] sumber : Я жду, что ты будешь вовремя.
-        mesin   : apa saya zhdu kamu budesh' vovremja
+        mesin   : saya menunggu , karena kamu menjadi vovremja .
         manusia : Aku ingin kamu selalu tepat waktu.   (recall 0.17 prec 0.17)
 [ru] sumber : Любовь важнее денег.
-        mesin   : cinta vazhnee deneg
+        mesin   : cinta vazhnee deneg .
         manusia : Cinta lebih penting daripada uang.   (recall 0.20 prec 0.33)
 [ru] sumber : Дети любят играть в футбол.
-        mesin   : Deti ljubjat main dalam futbol
-        manusia : Anak-anak suka bermain sepak bola.   (recall 0.00 prec 0.00)
+        mesin   : anak ljubjat main dalam futbol .
+        manusia : Anak-anak suka bermain sepak bola.   (recall 0.17 prec 0.20)
 [ru] sumber : Она выглядит озадаченной.
-        mesin   : dia vygljadit ozadachennoj
+        mesin   : dia vygljadit ozadachennoj .
         manusia : Dia nampak bingung.   (recall 0.33 prec 0.33)
 [ru] sumber : Пётр влюбился в девушку.
-        mesin   : Пётр vljubilsja dalam devushku
+        mesin   : petrus vljubilsja dalam pacar .
         manusia : Peter jatuh cinta dengan gadis itu.   (recall 0.00 prec 0.00)
 [ru] sumber : Вы должны поехать без меня.
-        mesin   : kalian dolzhny poehat' tanpa saya
+        mesin   : kalian dolzhny poehat' tanpa saya .
         manusia : Kalian harus pergi tanpa aku.   (recall 0.40 prec 0.40)
 [ru] sumber : Ты должен поехать без меня.
-        mesin   : kamu dolzhen poehat' tanpa saya
+        mesin   : kamu dolzhen poehat' tanpa saya .
         manusia : Kalian harus pergi tanpa aku.   (recall 0.20 prec 0.20)
 [ru] sumber : Вы должны пойти без меня.
-        mesin   : kalian dolzhny pojti tanpa saya
+        mesin   : kalian dolzhny pojti tanpa saya .
         manusia : Kalian harus pergi tanpa aku.   (recall 0.40 prec 0.40)
 [ru] sumber : Ты должен пойти без меня.
-        mesin   : kamu dolzhen pojti tanpa saya
+        mesin   : kamu dolzhen pojti tanpa saya .
         manusia : Kalian harus pergi tanpa aku.   (recall 0.20 prec 0.20)
 [ru] sumber : Сделайте так, чтобы мы вами гордились.
-        mesin   : Sdelajte ya chtoby kami ( exclusive ) kalian gordilis'
-        manusia : Buatlah kami bangga.   (recall 0.33 prec 0.14)
+        mesin   : Sdelajte ya , chtoby kami kalian gordilis' .
+        manusia : Buatlah kami bangga.   (recall 0.33 prec 0.17)
 [ru] sumber : В латыни нет артиклей.
-        mesin   : dalam latyni tidak artiklej
+        mesin   : dalam latyni tidak artiklej .
         manusia : Dalam bahasa Latin, tidak ada artikel.   (recall 0.33 prec 0.50)
 [ru] sumber : В латинском языке нет артиклей.
-        mesin   : dalam latinskom jazyke tidak artiklej
+        mesin   : dalam latinskom lidah tidak artiklej .
         manusia : Dalam bahasa Latin, tidak ada artikel.   (recall 0.33 prec 0.40)
 [ru] sumber : До вокзала отсюда ехать десять минут.
-        mesin   : sebelum vokzala otsjuda ehat' sepuluh menit
+        mesin   : sebelum vokzala otsjuda ehat' sepuluh menit .
         manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : До станции отсюда ехать десять минут.
-        mesin   : sebelum stantsii otsjuda ehat' sepuluh menit
+        mesin   : sebelum stantsii otsjuda ehat' sepuluh menit .
         manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : До вокзала отсюда десять минут езды.
-        mesin   : sebelum vokzala otsjuda sepuluh menit ezdy
+        mesin   : sebelum vokzala otsjuda sepuluh menit ezdy .
         manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : До станции отсюда десять минут езды.
-        mesin   : sebelum stantsii otsjuda sepuluh menit ezdy
+        mesin   : sebelum stantsii otsjuda sepuluh menit ezdy .
         manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : Станция в десяти минутах езды отсюда.
-        mesin   : Stantsija dalam desjati minutah ezdy otsjuda
+        mesin   : Stantsija dalam sepuluh minutah ezdy otsjuda .
         manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.00 prec 0.00)
 [ru] sumber : В арбузе много воды.
-        mesin   : dalam arbuze banyak vody
-        manusia : Semangka mengandung banyak air.   (recall 0.25 prec 0.25)
+        mesin   : dalam arbuze banyak air .
+        manusia : Semangka mengandung banyak air.   (recall 0.50 prec 0.50)
 [ru] sumber : Арбуз содержит много воды.
-        mesin   : Arbuz soderzhit banyak vody
-        manusia : Semangka mengandung banyak air.   (recall 0.25 prec 0.25)
+        mesin   : Arbuz soderzhit banyak air .
+        manusia : Semangka mengandung banyak air.   (recall 0.50 prec 0.50)
 [ru] sumber : Арбуз богат водой.
-        mesin   : Arbuz bogat vodoj
-        manusia : Semangka mengandung banyak air.   (recall 0.00 prec 0.00)
+        mesin   : Arbuz bogat air .
+        manusia : Semangka mengandung banyak air.   (recall 0.25 prec 0.33)
 [ru] sumber : Меня сейчас мало кто навещает.
-        mesin   : siapa saya sejchas sedikit naveschaet
+        mesin   : siapa saya sejchas sedikit naveschaet .
         manusia : Akhir-akhir ini, sedikit orang mengunjungiku.   (recall 0.17 prec 0.20)
 [ru] sumber : Он пытался разрезать мясо тупым ножом.
-        mesin   : dia pytalsja razrezat' daging tupym nozhom
-        manusia : Dia mencoba memotong daging dengan pisau yang tumpul.   (recall 0.25 prec 0.33)
+        mesin   : dia pytalsja razrezat' daging tumpul pisau .
+        manusia : Dia mencoba memotong daging dengan pisau yang tumpul.   (recall 0.50 prec 0.67)
 [ru] sumber : Он очень легко выходит из себя.
-        mesin   : dia ochen' legko vyhodit dari sebja
+        mesin   : dia ochen' legko vyhodit dari sebja .
         manusia : Dia sangat mudah marah.   (recall 0.25 prec 0.17)
 [ru] sumber : У меня три брата и три сестры.
-        mesin   : bekas saya tiga brata dan tiga sestry
-        manusia : Aku punya tiga saudara laki-laki dan tiga saudara perempuan.   (recall 0.30 prec 0.43)
+        mesin   : di saya tiga saudara dan tiga sestry .
+        manusia : Aku punya tiga saudara laki-laki dan tiga saudara perempuan.   (recall 0.40 prec 0.57)
 [ru] sumber : Мне уже семьдесят лет.
-        mesin   : saya sudah sem'desjat tahun
+        mesin   : saya sudah sem'desjat tahun .
         manusia : Umurku sudah tujuh puluh tahun.   (recall 0.40 prec 0.40)
 [ru] sumber : Слишком много сложностей.
-        mesin   : Slishkom banyak slozhnostej
+        mesin   : Slishkom banyak slozhnostej .
         manusia : Ada terlalu banyak kesulitan.   (recall 0.25 prec 0.33)
 [ru] sumber : Он работал, работал, работал, а потом умер.
-        mesin   : dia rabotal rabotal rabotal dan potom umer
+        mesin   : dia rabotal , rabotal , rabotal , dan potom mati .
         manusia : Dia bekerja, bekerja, bekerja, lalu meninggal.   (recall 0.17 prec 0.14)
 [ru] sumber : Какая экзопланета ближе всего к нам?
-        mesin   : Kakaja ekzoplaneta blizhe vsego hingga as
-        manusia : Apa eksoplanet yang paling dekat dengan kita?   (recall 0.00 prec 0.00)
+        mesin   : Kakaja ekzoplaneta dekat seluruh ke kami ?
+        manusia : Apa eksoplanet yang paling dekat dengan kita?   (recall 0.14 prec 0.17)
 [ru] sumber : Этот стол слишком большой, чтобы пролезть в дверь.
-        mesin   : Etot meja slishkom besar chtoby prolezt' dalam pintu
+        mesin   : Etot meja slishkom besar , chtoby prolezt' dalam pintu .
         manusia : Meja ini terlalu besar untuk masuk lewat pintu itu.   (recall 0.33 prec 0.38)
 [ru] sumber : Идёт сильный дождь. Возьми зонтик.
-        mesin   : Idet sil'nyj hujan Voz'mi zontik
+        mesin   : jalan sil'nyj hujan . ambil zontik .
         manusia : Hujannya deras. Bawalah payung.   (recall 0.00 prec 0.00)
 [ru] sumber : Сколько стоит тарелка супа в Турции?
-        mesin   : berapa stoit tarelka supa dalam Turtsii
-        manusia : Berapa harga sepiring sup di Turki?   (recall 0.17 prec 0.17)
+        mesin   : berapa stoit tarelka sup dalam Turtsii ?
+        manusia : Berapa harga sepiring sup di Turki?   (recall 0.33 prec 0.33)
 [ru] sumber : Нас трое братьев и сестёр.
-        mesin   : as troe brat'ev dan sester
-        manusia : Kami tiga bersaudara.   (recall 0.00 prec 0.00)
+        mesin   : kami troe saudara dan sester .
+        manusia : Kami tiga bersaudara.   (recall 0.33 prec 0.20)
 [ru] sumber : У меня та же проблема, что и у Тома.
-        mesin   : apa bekas saya itu laku problema dan bekas Toma
+        mesin   : di saya itu buat problema , karena dan di buku .
         manusia : Aku punya masalah yang sama dengan Tom.   (recall 0.00 prec 0.00)
 [ru] sumber : У меня такая же проблема, как у Тома.
-        mesin   : bekas saya takaja laku problema seberapa bekas Toma
+        mesin   : di saya takaja buat problema , seberapa di buku .
         manusia : Aku punya masalah yang sama dengan Tom.   (recall 0.00 prec 0.00)
 [fr] sumber : Tom est un vidéaste Web.
         mesin   : Tom adalah satu videografer Web
@@ -3476,8 +3476,8 @@
         mesin   : dia tidak tersedia quitté ini dunia
         manusia : Dia meninggal.   (recall 0.50 prec 0.17)
 [fr] sumber : Il nous a quittés hier.
-        mesin   : dia kami ( exclusive ) tidak tersedia quittés kemarin
-        manusia : Dia meninggal kemarin.   (recall 0.67 prec 0.29)
+        mesin   : dia kami tidak tersedia quittés kemarin
+        manusia : Dia meninggal kemarin.   (recall 0.67 prec 0.33)
 [fr] sumber : Fais ce qu'il en coûte.
         mesin   : melakukan ini qu dia ke coûte
         manusia : Lakukan apa pun yang diperlukan.   (recall 0.00 prec 0.00)
@@ -3593,11 +3593,11 @@
         mesin   : dia était aveuglé lewat itu kebencian
         manusia : Ia dibutakan oleh kebencian.   (recall 0.25 prec 0.17)
 [fr] sumber : Quelle exoplanète est la plus proche de nous ?
-        mesin   : apa exoplanète adalah itu paling dekat tentang kami ( exclusive )
-        manusia : Eksoplanet apa yang paling dekat dengan kita?   (recall 0.43 prec 0.33)
+        mesin   : apa exoplanète adalah itu paling dekat tentang kami
+        manusia : Eksoplanet apa yang paling dekat dengan kita?   (recall 0.43 prec 0.38)
 [fr] sumber : Quelle est l'exoplanète la plus proche de nous ?
-        mesin   : apa adalah l exoplanète itu paling dekat tentang kami ( exclusive )
-        manusia : Apa eksoplanet yang paling dekat dengan kita?   (recall 0.43 prec 0.30)
+        mesin   : apa adalah l exoplanète itu paling dekat tentang kami
+        manusia : Apa eksoplanet yang paling dekat dengan kita?   (recall 0.43 prec 0.33)
 [fr] sumber : Après le rendez-vous avec le thérapeute, elle se sent maintenant soulagée.
         mesin   : setelah itu rendez kalian bersama itu thérapeute dia kalian sent sekarang soulagée
         manusia : Setelah pertemuan dengan terapis, kini dia merasa lega.   (recall 0.25 prec 0.17)
@@ -3761,8 +3761,8 @@
         mesin   : mereka wußte nol atas itu islam
         manusia : Dia tidak tahu apa pun tentang Islam.   (recall 0.14 prec 0.17)
 [de] sumber : Wenn es morgen regnet, fahren wir mit dem Auto.
-        mesin   : ketika dia subuh regnet mengemudi kami ( exclusive ) bersama ke mobil
-        manusia : Kalau besok hujan, kita pergi naik mobil.   (recall 0.14 prec 0.10)
+        mesin   : ketika dia subuh regnet mengemudi kami bersama ke mobil
+        manusia : Kalau besok hujan, kita pergi naik mobil.   (recall 0.14 prec 0.11)
 [de] sumber : Waschen Sie das Gemüse!
         mesin   : cuci mereka itu sayuran
         manusia : Cucilah sayurnya!   (recall 0.00 prec 0.00)
@@ -3839,8 +3839,8 @@
         mesin   : satu angsa adalah satu burung
         manusia : Angsa adalah burung.   (recall 1.00 prec 0.60)
 [de] sumber : Wir kaufen ein Sofa im Möbelhaus.
-        mesin   : kami ( exclusive ) membeli satu sofa di dalam Möbelhaus
-        manusia : Kita membeli sofa di toko perabot.   (recall 0.50 prec 0.38)
+        mesin   : kami membeli satu sofa di dalam Möbelhaus
+        manusia : Kita membeli sofa di toko perabot.   (recall 0.50 prec 0.43)
 [de] sumber : Er ist nach Südamerika geflogen, um auf den Aconcagua zu gehen.
         mesin   : dia adalah setelah amerika selatan geflogen terhadap atas itu Aconcagua terlalu jalan
         manusia : Dia terbang ke Amerika Selatan untuk mendaki gunung Aconcagua.   (recall 0.44 prec 0.33)
@@ -3860,8 +3860,8 @@
         mesin   : Romane schreibe saya cinta saat daß saya mereka lese
         manusia : Aku lebih suka menulis novel daripada membacanya.   (recall 0.00 prec 0.00)
 [de] sumber : Wir müssen arbeiten.
-        mesin   : kami ( exclusive ) harus bekerja
-        manusia : Kita harus bekerja.   (recall 0.67 prec 0.50)
+        mesin   : kami harus bekerja
+        manusia : Kita harus bekerja.   (recall 0.67 prec 0.67)
 [de] sumber : Das Ticket ist kostenlos.
         mesin   : itu karcis adalah gratis
         manusia : Tiketnya gratis.   (recall 0.50 prec 0.25)
@@ -3935,8 +3935,8 @@
         mesin   : sayangnya punya saya tak satupun karcis
         manusia : Sayangnya, aku tidak punya tiket.   (recall 0.40 prec 0.33)
 [de] sumber : Wir sind drei Geschwister.
-        mesin   : kami ( exclusive ) adalah tiga kakak
-        manusia : Kami tiga bersaudara.   (recall 0.67 prec 0.40)
+        mesin   : kami adalah tiga kakak
+        manusia : Kami tiga bersaudara.   (recall 0.67 prec 0.50)
 [de] sumber : Tom will sich nicht von Maria anfassen lassen.
         mesin   : Tom ingin sich bukan tentang mariam menyentuh tinggal
         manusia : Tom tidak ingin Mary menyentuhnya.   (recall 0.40 prec 0.25)
@@ -4021,16 +4021,16 @@
 
 === REKAP ===
 ar   n=101 · recall 0.288 · prec 0.273 · bigram 0.049 · cocok-persis 0
-de   n=100 · recall 0.378 · prec 0.308 · bigram 0.065 · cocok-persis 0
-fr   n=100 · recall 0.335 · prec 0.230 · bigram 0.049 · cocok-persis 0
+de   n=100 · recall 0.378 · prec 0.312 · bigram 0.066 · cocok-persis 0
+fr   n=100 · recall 0.335 · prec 0.232 · bigram 0.049 · cocok-persis 0
 hi   n=104 · recall 0.354 · prec 0.270 · bigram 0.052 · cocok-persis 0
 ja   n=101 · recall 0.330 · prec 0.401 · bigram 0.044 · cocok-persis 0
 ko   n=105 · recall 0.359 · prec 0.393 · bigram 0.118 · cocok-persis 0
 ms   n=109 · recall 0.109 · prec 0.105 · bigram 0.047 · cocok-persis 0
-ru   n=100 · recall 0.160 · prec 0.168 · bigram 0.003 · cocok-persis 0
+ru   n=100 · recall 0.196 · prec 0.206 · bigram 0.017 · cocok-persis 0
 th   n=114 · recall 0.389 · prec 0.323 · bigram 0.053 · cocok-persis 0
 tl   n=102 · recall 0.467 · prec 0.437 · bigram 0.020 · cocok-persis 13
 tr   n=100 · recall 0.276 · prec 0.312 · bigram 0.075 · cocok-persis 0
 vi   n=101 · recall 0.399 · prec 0.297 · bigram 0.089 · cocok-persis 0
 zh   n=102 · recall 0.199 · prec 0.120 · bigram 0.027 · cocok-persis 0
-TOTAL n=1339 · recall 0.311 · prec 0.280 · bigram 0.053 · cocok-persis 13
+TOTAL n=1339 · recall 0.314 · prec 0.283 · bigram 0.054 · cocok-persis 13

@@ -161,6 +161,7 @@ FRASA = {
            ("どこ",): "di mana", ("なに",): "apa", ("何",): "apa",
            ("どうして",): "mengapa", ("なぜ",): "mengapa", ("いつ",): "kapan",
            ("だれ",): "siapa", ("誰",): "siapa", ("どう",): "bagaimana"},
+    "ru": {("меня", "зовут"): "nama saya", ("не",): "tidak", ("нет",): "tidak"},
     "zh": {("哪里",): "di mana", ("哪儿",): "di mana", ("什么",): "apa",
            ("为什么",): "mengapa", ("怎么",): "bagaimana", ("什么时候",): "kapan",
            ("谁",): "siapa", ("多少",): "berapa", ("不是",): "bukan",
@@ -265,6 +266,43 @@ def _ja_baca(baris):
         lem = [(w.feature.lemma or "").split("-")[0] or w.surface for w in ws]
         kana = [_hiragana(w.feature.kanaBase or w.feature.kana) for w in ws]
         return toks, gols, lem, kana
+    except Exception:
+        return None
+
+
+_MORPH_RU = None
+_RU_POS = {"NOUN": "kata benda", "NPRO": "kata ganti", "VERB": "kata kerja",
+           "INFN": "kata kerja", "GRND": "kata kerja", "PRTF": "kata sifat",
+           "PRTS": "kata sifat", "ADJF": "kata sifat", "ADJS": "kata sifat",
+           "COMP": "kata sifat", "ADVB": "kata keterangan", "NUM": "kata bilangan",
+           "CONJ": "kata sambung", "PRCL": "partikel", "INTJ": "kata seru",
+           "PREP": "kata depan", "PRED": "kata keterangan"}
+
+
+def _ru_baca(baris):
+    """Rusia via pymorphy3: (toks, gol, lemma) — lemma = bentuk dasar
+    (песнях -> песня) = kunci lookup yang selama ini hilang (imbuhan kasus)."""
+    global _MORPH_RU
+    if _MORPH_RU is None:
+        try:
+            import pymorphy3
+            _MORPH_RU = pymorphy3.MorphAnalyzer()
+        except Exception:
+            _MORPH_RU = False
+    if not _MORPH_RU:
+        return None
+    try:
+        toks = [x for x in re.findall(r"[\w\u0400-\u04FF'-]+|[^\w\s]", baris) if x.strip()]
+        gols, lemmas = [], []
+        for t in toks:
+            bersih = t.strip("'\"-")
+            if not bersih or not any("\u0400" <= c <= "\u04FF" for c in bersih):
+                gols.append(None); lemmas.append(None)
+                continue
+            pr = _MORPH_RU.parse(bersih)[0]
+            gols.append(_RU_POS.get(pr.tag.POS))
+            lemmas.append(pr.normal_form)
+        return toks, gols, lemmas
     except Exception:
         return None
 
@@ -397,7 +435,7 @@ def _pilih_en(kode, k, g):
     if ter:
         return ter
     if k in kand:
-        return str(kand[k][0]).split(",")[0].strip()
+        return _bersih_kandidat(kand[k][0])
     return None
 
 
@@ -458,6 +496,10 @@ def _tag(kode, tokens):
     return [g or _gol_urut(pos.get(_kunci(kode, x))) for g, x in zip(gol, tokens)]
 
 
+def _bersih_kandidat(c):
+    return re.sub(r"\s*\([^)]*\)", "", str(c).split(",")[0]).strip()
+
+
 def _pilih(kode, k, g):
     """Padanan terbaik — hierarki bukti: arti bank (kurasi) >= terpilih (gloss-sense)
     > kandidat POS-cocok > kandidat-1. Tagger POS bisa salah; jangan tinggalkan
@@ -465,8 +507,8 @@ def _pilih(kode, k, g):
     mendukung arti (kasus เด็ก: arti 'anak' nyaris diganti 'muda')."""
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     arti = bank.get(k, ("", ""))[1]
-    arti = "" if arti == "\u2014" else arti.split(",")[0].strip()
-    kand = [str(c).split(",")[0].strip() for c in kandidat.get(k, [])]
+    arti = "" if arti == "\u2014" else _bersih_kandidat(arti)
+    kand = [_bersih_kandidat(c) for c in kandidat.get(k, [])]
     ter = pilihan.get(k)
     g_id = pos_id.get(norm(arti), set()) if arti else set()
     konflik = bool(g and g_id and g not in g_id)
@@ -525,10 +567,13 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         kana2 = [None]
         ko = _ko_baca(baris) if kode == "ko" else None
         ja = _ja_baca(baris) if kode == "ja" else None
+        ru = _ru_baca(baris) if kode == "ru" else None
         if ko:
             toks, gols, lemmas = ko
         elif ja:
             toks, gols, lemmas, kana2 = ja
+        elif ru:
+            toks, gols, lemmas = ru
         else:
             toks = tokenisasi(kode, baris)
             gols = _tag(kode, toks) if toks else []
