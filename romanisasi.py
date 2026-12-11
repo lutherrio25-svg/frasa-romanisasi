@@ -151,6 +151,18 @@ def _pykakasi_read(s: str) -> str:
         return ""
 
 
+def _JA_GAYA(out: str) -> str:
+    """Gaya penulisan romaji Jepang mengikuti konsensus 2 rujukan Genius
+    (ulasan Escort+Sign 2026-12-11): kontraksi n-da menyatu, kana menyatu,
+    mitai ni dipisah, 'n' modern sebelum b/p, sou-de bergabung."""
+    out = re.sub(r"(\w) n da\b", lambda m: m.group(1) + "nda", out)
+    out = re.sub(r"\bka na\b", "kana", out)
+    out = out.replace("mitaini", "mitai ni")
+    out = re.sub(r"\bm(?=[bp])", "n", out)
+    out = re.sub(r"([aeiou])m(?=[bp])", lambda m: m.group(1) + "n", out)
+    out = re.sub(r"(\w) soude\b", lambda m: m.group(1) + "-sou de", out)
+    return out
+
 def _ja_to_roman(text: str) -> str:
     """Jepang -> romaji akurat (fugashi per morfem + tabel Hepburn)."""
     global _TAGGER
@@ -252,7 +264,8 @@ def _ja_to_roman(text: str) -> str:
         prev_p1, prev_p2 = pos1, pos2
         prev_surf = surf
         prev_kecil = bool(surf) and surf[-1] in "ゃゅょぁぃぅぇぉ"
-    out = re.sub(r"\s+([,.\"])", r"\1", out)     # " , " -> ", "
+    out = re.sub(r"\s+([,.\"])", r"\1", out)
+    out = _JA_GAYA(out)     # " , " -> ", "
     return re.sub(r"\s{2,}", " ", out).strip()
 
 
