@@ -1,12 +1,14 @@
-# Kamus — Urutan Bangun (basic dulu, terjemahan menyusul)
+# Kamus — 6 lapisan data (00–05) untuk mesin romanisasi & terjemahan
 
-> **Urutan visi operator: KARAKTER (huruf → angka → simbol) → kata → kalimat
-> → (baru) terjemahan.** Kita **BELUM menerjemahkan apa pun** — fondasi
-> dicatat MENTAH dulu; fase terjemahan baru setelah basic lengkap.
+> **Status 2026-12-11: SEMUA lapisan terisi.** Bank 3.085.881 kata 15 bahasa
+> (Romanisasi 1.773.247 · Arti 25.850 sah + 800rb kandidat terkelola),
+> mesin terjemahan tanpa LLM sudah berjalan (`../terjemahan.py`, bench
+> 0,471/0,416 vs terjemahan manusia), pipeline mutu `../kamus-terjemahan/perbarui_bank.py`
+> menjaga ambang >80% tiap batch.
 
 ## Struktur folder
 
-### FASE BASIC — MENTAH (sedang dikerjakan)
+### FASE BASIC — MENTAH ✅ (selesai)
 | # | Folder | Isi |
 |---|---|---|
 |0| **`00-karakter/`** ← induk kelas karakter | `huruf/` ✅ (60 aksara) · `angka/` ✅ (2.247 titik/119 blok) · `simbol/` ✅ (P*860·S*8760 (UCD 18.0.0)) + `batas-kelas-karakter.md` (peta7 kelas &12 jebakan) |
