@@ -18,8 +18,8 @@ from pathlib import Path
 
 import common
 
-BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "ar", "hi", "th", "vi", "tr",
-                "tl"]   # 10 runner (km/lo/my/tet DIHAPUS: di luar kamus · ms DIHAPUS 2026-12-11: Latin polos, tak ada yang diromanisasi)
+BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "hi", "th", "vi", "tr",
+                "ms", "tl"]   # ar DIHAPUS 2026-12-11 (operator: romanisasi ar 0,353 terlalu rendah)   # 10 runner (km/lo/my/tet DIHAPUS: di luar kamus · ms DIHAPUS 2026-12-11: Latin polos, tak ada yang diromanisasi)
 HASIL_DIR = Path(__file__).resolve().parent / "hasil"
 
 

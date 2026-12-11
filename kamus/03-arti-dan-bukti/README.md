@@ -19,7 +19,7 @@ penutur menang atas isi saat verifikasi.
 | [`english.md`](english.md) | **English** (Swadesh 207 + Ucapan) | 207 | 0 |
 | [`russian.md`](russian.md) | **Russian** (Swadesh 207 + Ucapan) | 207 | 207 |
 | [`korean.md`](korean.md) | **Korean** (Swadesh 207 + Ucapan) | 207 | 207 |
-| [`arabic.md`](arabic.md) | **Arabic** (Swadesh 207 + Ucapan) | 207 | 207 |
+| ~~Arabic (ar)~~ | **DIHAPUS 2026-12-11** — arsip di git | — | — |
 | [`turkish.md`](turkish.md) | **Turkish** (Swadesh 207 + Ucapan) | 207 | 0 |
 | [`french.md`](french.md) | **French** (Swadesh 207 + Ucapan) | 207 | 0 |
 | [`hindi.md`](hindi.md) | **Hindi** (Swadesh 207 + Ucapan) | 207 | 207 |

@@ -17,7 +17,7 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 49 pasangan ber-ID
    (`uji_terjemahan.py`) — recall 0,471 / precision 0,416.
 3. **`kamus/` + laboratorium ukur** — bank 3.085.881 kata 15 bahasa
-   (Romanisasi 1.773.247 · Arti 25.850 sah + 800rb kandidat terkelola) +
+   (Romanisasi 1.189.674 · Arti 25.764 sah + 800rb kandidat terkelola) +
    label jenis + POS 1,2jt rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 

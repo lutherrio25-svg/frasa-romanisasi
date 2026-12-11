@@ -22,7 +22,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 | [`english.md`](english.md) | **English** (en): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`russian.md`](russian.md) | **Russian** (ru): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`korean.md`](korean.md) | **Korean** (ko): 46 kalimat Tatoeba (CC BY2.0, ID atribusi) |
-| [`arabic.md`](arabic.md) | **Arabic** (ar): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| ~~Arabic (ar)~~ | **DIHAPUS 2026-12-11** (operator: romanisasi ar terlalu rendah) — arsip di git |
 | [`turkish.md`](turkish.md) | **Turkish** (tr): 49 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`french.md`](french.md) | **French** (fr): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`hindi.md`](hindi.md) | **Hindi** (hi): 49 kalimat Tatoeba (CC BY2.0, ID atribusi) |
@@ -39,7 +39,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 4. **Lirik: JANGAN menyalin penuh** — cukup pola/frasa pendek (lihat
    `sumber-kalimat.md` §2).
 
-> **Kolom Romanisasi (mesin)** ditambahkan ke seluruh 893 kalimat (2026-12-10) — output
+> **Kolom Romanisasi (mesin)** ditambahkan ke seluruh 843 kalimat (2026-12-10) — output
 > `../xx.py` per baris = data uji baca lirik untuk mesin romanisasi lokal.
 
 ## Cakupan kosakata vs `01-kata` (audit silang 2026-12-10)
@@ -50,7 +50,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 - Rujukan `kalimat-dari-kosakata.md`: **362/362 valid** vs fondasi `01-kata`
 
 ## Rekap (terverifikasi programatik2026-12-10)
-- **893 kalimat total** · **15 bahasa** — Tatoeba **743** (jv/su dihapus atas
+- **843 kalimat total** · **14 bahasa** (ar dihapus 2026-12-11) — Tatoeba **743** (jv/su dihapus atas
   permintaan operator) + **150 disusun** dari kosakata `01-kata` (10/bahasa)
 - Tidak ada: **bug · mak · mui · bew · osi** (tak ada di Tatoeba — bukan lupa)
 - Sumber: **Tatoeba** (`sort=created` — urutan default membawa sampah pendek)

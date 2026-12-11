@@ -69,12 +69,12 @@ def t_bank():
                 if m.group(3).strip() not in ("", "—"): arti += 1
         if n > 49999:
             raise AssertionError("%s melewati 49.999 baris" % f)
-    if baris < 3085881:
-        raise AssertionError("baris bank %d < 3.085.881" % baris)
-    if rom < 1773247:
-        raise AssertionError("rom %d < 1.773.247" % rom)
-    if arti < 25850:
-        raise AssertionError("arti %d < 25.850" % arti)
+    if baris < 2502308:
+        raise AssertionError("baris bank kurang")
+    if rom < 1189674:
+        raise AssertionError("rom kurang")
+    if arti < 25764:
+        raise AssertionError("arti kurang")
 
 
 def t_data_wajib():

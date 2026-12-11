@@ -26,7 +26,7 @@ KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietname
              "fr": "french", "hi": "hindi", "de": "german"}
 JANGAN_TERJEMAH = {"nama", "toponim", "merek"}
 SOV = {"ja", "ko", "tr", "hi"}      # sumber subjek-objek-verba -> Indonesia S-V-O
-VSO = {"ar", "tl"}                  # sumber verba-subjek-objek
+VSO = {"tl"}                  # sumber verba-subjek-objek
 NEG = {"th": {"ไม่", "ไม่ใช่"}, "ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
 BUANG_STRUKTURAL = {"ja", "zh", "ko", "th"}   # partikel/klasifikasi tata bahasa
 PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
@@ -44,8 +44,6 @@ PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
            "여러분": "semua orang"},
     "hi": {"मैं": "saya", "तुम": "kamu", "आप": "Anda", "वह": "dia",
            "हम": "kita", "वे": "mereka"},
-    "ar": {"أنا": "saya", "انا": "saya", "أنت": "kamu", "أنتَ": "kamu",
-           "هو": "dia", "هي": "dia", "نحن": "kita", "هم": "mereka"},
 }
 # Kurasi sense kata lirik paling umum (pengetahuan bahasa, bukan dari baris uji) —
 # menang atas kandidat/kurasi bila keduanya sense-nya salah utk konteks lirik.
@@ -113,11 +111,6 @@ KATA_BAKU = {
            "nagsasalita": "berbicara", "mahal": "cinta", "buhay": "kehidupan",
            "mundo": "dunia", "liwanag": "cahaya", "awit": "lagu", "tinig": "suara",
            "salita": "kata", "gabi": "malam", "panaginip": "mimpi"},
-    "ar": {"أريد": "ingin", "تدرس": "belajar", "تتعلم": "belajar", "أعمل": "bekerja",
-           "ليست": "bukan", "يكن": "menjadi", "لديه": "punya", "لديّ": "punya",
-           "تغيّر": "berubah", "الحياة": "kehidupan", "العالم": "dunia", "الضوء": "cahaya",
-           "أغنية": "lagu", "صوت": "suara", "كلمة": "kata", "ليل": "malam",
-           "حلم": "mimpi", "حب": "cinta", "صعب": "sulit"},
     "vi": {"ấy": "itu", "đấy": "itu", "chúng": "mereka", "vẫn": "masih",
            "cuối": "akhir", "nữa": "lagi", "mặc": "memakai", "chiếc": "(ukuran)",
            "ngạc nhiên": "kaget", "cuộc sống": "kehidupan", "thế giới": "dunia",

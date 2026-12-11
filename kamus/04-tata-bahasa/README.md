@@ -7,10 +7,10 @@ label POS = penata urutan kata · tabel partikel = pembuang penanda · ragam = r
 Selain itu: **klasifikasi jenis kata** (kata/nama/merek) = tugas lapisan ini.
 
 ## Isi
-- **`mesin/pos-<lang>-N.jsonl` (34 file)** — **1.208.636 rekaman POS** (yang tercakup dari 3.085.881 token bank)
+- **`mesin/pos-<lang>-N.jsonl` (33 file)** — **1.147.883 rekaman POS** (yang tercakup dari 3.085.881 token bank)
   (2026-12-11): Wiktionary (kaikki) + fallback tagger offline (unidic·jieba·PyThaiNLP).
   Format: `{"kata", "pos": [mentah], "golongan": [kata benda/kerja/sifat/dst], "sumber"}`.
-  Coverage: **ja/zh/th 100%** · **en 62% (187.297 — kaikki 2026-12-11)** · hi 51% · ko 46% · vi 43% · fr 40% · id 39% · ru 33% ·
+  Coverage: **ja/zh/th 100%** · en 62% (187.297) · hi 51% · ~~ar 10%~~ (ar dihapus dari lingkup) · ko 46% · vi 43% · fr 40% · id 39% · ru 33% ·
   tl 29% · de/tr 24% · ms 20% · ar 10% (tanpa tagger offline untuk bahasa ini).
   Jenis (nama/toponim/merek) terpisah di `label-<lang>.json`.
 - **`label-<lang>.json` (15 file)** — peta mesin **jenis** untuk seluruh bank `01-kata`
