@@ -1,4 +1,4 @@
-# Kamus — 6 lapisan data (00–05) untuk mesin romanisasi & terjemahan
+# Kamus — 7 lapisan data (00–06) untuk mesin romanisasi & terjemahan
 
 > **Status 2026-12-11: SEMUA lapisan terisi.** Bank 3.085.881 kata 15 bahasa
 > (Romanisasi 1.773.247 · Arti 25.850 sah + 800rb kandidat terkelola),
@@ -7,6 +7,9 @@
 > menjaga ambang >80% tiap batch.
 
 ## Struktur folder
+
+> Lapisan **06-kelancaran** (model bahasa Indonesia adaptif) = pemilih
+> susunan/kata paling alami — lihat `06-kelancaran/README.md`.
 
 ### FASE BASIC — MENTAH ✅ (selesai)
 | # | Folder | Isi |

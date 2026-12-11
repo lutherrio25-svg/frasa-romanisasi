@@ -392,7 +392,57 @@ def muat(kode):
     return _CACHE[kode]
 
 
+_LM_ID = None
+
+
+def _lm():
+    """Model kelancaran ID (kamus/06-kelancaran/ngram-id.json) — dibangun oleh
+    kamus-terjemahan/bangun_lm.py dari korpus yang terus bertambah (adaptif)."""
+    global _LM_ID
+    if _LM_ID is None:
+        try:
+            _LM_ID = json.load(io.open(os.path.join(KAMUS, "06-kelancaran", "ngram-id.json"), encoding="utf-8"))
+        except Exception:
+            _LM_ID = False
+    return _LM_ID or None
+
+
+def skor_kelancaran(kata):
+    """skor log-prob bigram dengan backoff unigram — makin natural makin tinggi."""
+    m = _lm()
+    if not m or not kata:
+        return 0.0
+    uni, bi = m["unigram"], m["bigram"]
+    N = sum(uni.values()) or 1
+    skor = 0.0
+    for a, b in zip(["<s>"] + [x.lower() for x in kata], [x.lower() for x in kata] + ["</s>"]):
+        k = "%s %s" % (a, b)
+        if k in bi:
+            c = bi[k]; n_a = uni.get(a, 10)
+            skor += __import__("math").log2((c + 0.1) / (n_a + 1))
+        else:
+            skor += __import__("math").log2((uni.get(b, 0) + 0.1) / (N + 1)) - 4
+    return skor
+
+
+def _rank_kand(kand, prev):
+    """Pilih kandidat paling lancar setelah kata sebelumnya (bigram ID)."""
+    if not kand:
+        return None
+    if not prev or len(kand) == 1:
+        return kand[0]
+    m = _lm()
+    if not m:
+        return kand[0]
+    bi = m["bigram"]
+    def s(c):
+        return bi.get("%s %s" % (prev.lower(), c.lower()), 0)
+    terbaik = max(kand, key=s)
+    return terbaik if s(terbaik) > 0 else kand[0]
+
+
 _CACHE_EN = {}
+_KONTEKS = []          # kata terakhir yang sudah diterjemahkan (utk bigram)
 
 
 def _muat_en(kode):
@@ -516,12 +566,12 @@ def _pilih(kode, k, g):
         return arti                              # arti sah menang (gloss setuju / tanpa konflik)
     if ter and ter != arti:
         return ter                               # bukti gloss menunjuk sense lain
-    if g and kand:                               # kandidat POS-cocok
-        for c in kand:
-            if g in pos_id.get(norm(c), set()):
-                return c
+    if g and kand:                               # kandidat POS-cocok -> paling lancar
+        cocok = [c for c in kand if g in pos_id.get(norm(c), set())]
+        if cocok:
+            return _rank_kand(cocok, _KONTEKS[0] if _KONTEKS else "")
     if kand:
-        return kand[0]
+        return pilihan.get(k) or _rank_kand(kand, _KONTEKS[0] if _KONTEKS else "")
     return arti or None
 
 
@@ -641,7 +691,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 p = _pilih_en(kode, v, g) if target == "en" else _pilih(kode, v, g)
                 if p:
                     break
-            kata.append((g or "lain", p if p else romanisasi_baris(kn or t, kode)))
+            _pilih_an = p if p else romanisasi_baris(kn or t, kode)
+            kata.append((g or "lain", _pilih_an))
+            _KONTEKS[:] = [_pilih_an]
             i += 1
         kata = _reorder(kode, kata)
         keluar.append(" ".join(x[1] for x in kata if x[1]))
