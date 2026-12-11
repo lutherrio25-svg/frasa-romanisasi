@@ -184,9 +184,9 @@ def muat(kode):
     for f in sorted(os.listdir(os.path.join(KAMUS, "01-kata"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
             for ln in io.open(os.path.join(KAMUS, "01-kata", f), encoding="utf-8").read().splitlines():
-                m = re.match(r"^\| \d+ \| ([^|]+?) \| ([^|]*?) \| ([^|]*?) \| \d+ \|$", ln)
+                m = re.match(r"^\| \d+ \| ([^|]+?) \| ([^|]*?) \| ([^|]*?) \| (\d+) \|$", ln)
                 if m:
-                    bank[_kunci(kode, m.group(1))] = (m.group(2).strip(), m.group(3).strip())
+                    bank[_kunci(kode, m.group(1))] = (m.group(2).strip(), m.group(3).strip(), int(m.group(4)))
     label = {}
     p = os.path.join(KAMUS, "04-tata-bahasa", "label-%s.json" % nama)
     if os.path.isfile(p):
@@ -270,7 +270,8 @@ def _tag(kode, tokens):
             if len(hasil) == len(tokens):
                 peta = {"名詞": "kata benda", "動詞": "kata kerja", "形容詞": "kata sifat",
                         "副詞": "kata keterangan", "代名詞": "kata ganti", "助詞": "partikel",
-                        "助動詞": "kata bantu", "接続詞": "kata sambung", "感動詞": "kata seru"}
+                        "助動詞": "partikel", "接続詞": "kata sambung", "感動詞": "kata seru",
+                        "接尾辞": "partikel", "接頭辞": "partikel", "記号": "partikel"}
                 gol = [peta.get(f.feature[0] if f.feature else "") for f in hasil]
         elif kode == "zh":
             import jieba.posseg as pseg
@@ -366,10 +367,13 @@ def terjemahkan(teks: str, kode: str) -> str:
                 i += 1
                 continue            # penanda struktural (は/を/เล่ม/은/이): POS menang
                                     # atas label nama (이=Lee, 은=Eun — homograf marga)
-            if any(label.get(v) in JANGAN_TERJEMAH for v in varian):
-                kata.append(("lain", t))
-                i += 1
-                continue
+            jenis = next((label.get(v) for v in varian if label.get(v) in JANGAN_TERJEMAH), None)
+            if jenis:
+                gol = g or _gol_urut(pos.get(k))
+                if gol not in ("kata benda", "kata kerja", "kata sifat", "kata keterangan"):
+                    kata.append(("lain", t))
+                    i += 1
+                    continue
             pro = next((PRONOMINA_ID[kode][v] for v in varian
                         if v in PRONOMINA_ID.get(kode, {})), None)
             if pro:                              # kelas tutup: padanan pronomina baku

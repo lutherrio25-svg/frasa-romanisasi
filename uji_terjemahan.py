@@ -21,9 +21,11 @@ kode = None
 uji = []
 for ln in baris:
     m = re.match(r"^## \d+\. (\w+)", ln)
+    if not m:
+        m = re.match(r"^### (\w+)", ln)          # seksi tambahan: '### thai (tambahan)'
     if m:
         nama = m.group(1)
-        kode = KODE.get(nama)
+        kode = KODE.get(nama) or KODE.get(nama.capitalize())
         continue
     if not ln.startswith("|") or "(ind)" not in ln or kode in (None, "id", "en"):
         continue
