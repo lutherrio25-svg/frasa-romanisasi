@@ -7,8 +7,10 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
    mirror mobile memakai salinan vendor `engine/romanisasi.py` untuk APK.
    Isi: pipeline Jepang (fugashi+POS+Hepburn), Tionghoa (jieba+pypinyin
    per-kata), backend per-aksara baku (ko RR / ru ISO9 / th RTGS per-kata /
-   ar ISO233+kosa dialek+ASCII) + `_romanize_local`. Tanpa jaringan — LLM
-   hanya pembantu di lapisan `poles_llm` milik song-id.
+   ar ISO233+kosa dialek+ASCII) + `_romanize_local`. Offline-capable;
+   **online-enhanced** (arah operator 2026-12-11: mesin online utk fungsi
+   maksimal — resolver Wiktionary/MyMemory utk kata tak dikenal, hasil
+   di-cache permanen ke kamus; tanpa jaringan tetap berfungsi).
 2. **`terjemahan.py` — MESIN TERJEMAHAN tanpa LLM (rute bank kata).**
    Kaskade keyakinan: label jenis → frasa → POS (Kiwi utk ko) → negasi →
    kurasi POS-cocok → kandidat POS-cocok → kandidat-1 → romanisasi (tak
@@ -75,6 +77,10 @@ Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/01-kata/sumber-kata.md`,
 `kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-arti.md`,
 `kamus/04-tata-bahasa/sumber-tata-bahasa.md`.
+
+**Sumber daring saat runtime** (keyless): Wiktionary API (padanan + definisi) ·
+MyMemory MT (fallback) — semuanya di-cache otomatis; daftar sumber tetap
+mengikuti tabel lisensi di atas.
 
 **Lisensi proyek: Apache License 2.0** (`LICENSE`) — data pihak lain tetap tunduk
 pada lisensi masing-masing (CC BY-SA 4.0 Wiktionary, CC BY 2.0 FR Tatoeba,

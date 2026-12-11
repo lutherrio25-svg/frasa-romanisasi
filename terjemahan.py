@@ -15,6 +15,7 @@ Kaskade keyakinan per token:
 Bench: python uji_terjemahan.py (49 pasangan Tatoeba ber-ID).
 """
 import io, os, re, json, unicodedata
+import urllib.request, urllib.parse
 
 KAMUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kamus")
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
@@ -425,6 +426,83 @@ def skor_kelancaran(kata):
     return skor
 
 
+_CACHE_ONLINE = None
+
+
+def _en2id():
+    """peta EN->ID terbalik dari padanan-en-indonesian (data kita sendiri)."""
+    kand, pilih, _ = _muat_en("id")
+    balik = {}
+    for kata, en in (pilih.items() if pilih else []):
+        balik.setdefault(en, kata)
+    return balik
+
+
+def _cari_online(kode, kunci_kata):
+    """Kaskade resolver online -> padanan Indonesia; cache permanen."""
+    global _CACHE_ONLINE
+    if os.environ.get("TERJEMAH_ONLINE", "1") == "0":
+        return None
+    jalur = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin", "online-cache.json")
+    if _CACHE_ONLINE is None:
+        try:
+            _CACHE_ONLINE = json.load(io.open(jalur, encoding="utf-8"))
+        except Exception:
+            _CACHE_ONLINE = {}
+    kunci = "%s:%s" % (kode, kunci_kata)
+    if kunci in _CACHE_ONLINE:
+        return _CACHE_ONLINE[kunci] or None
+    hasil = None
+    kata = urllib.parse.quote(kunci_kata)
+    # 1) Wiktionary {{t|id|...}}
+    try:
+        url = ("https://en.wiktionary.org/w/api.php?action=parse&page="
+               + kata + "&prop=wikitext&format=json&redirects=1")
+        with urllib.request.urlopen(url, timeout=6) as r:
+            w = json.load(r).get("parse", {}).get("wikitext", {}).get("*", "")
+        for m in re.finditer(r"\{\{t\+?\|id\|([^}|]+)", w):
+            hasil = m.group(1).strip()
+            break
+    except Exception:
+        pass
+    # 2) definisi EN -> kata tertaut -> peta EN->ID
+    if not hasil:
+        try:
+            url = "https://en.wiktionary.org/api/rest_v1/page/definition/" + kata
+            with urllib.request.urlopen(url, timeout=6) as r:
+                d = json.load(r)
+            taut = []
+            for seksi in d.values():
+                for entri in seksi:
+                    for dfn in entri.get("definitions", []):
+                        taut += re.findall(r'title="([^"]+)"', dfn.get("definition", ""))
+            balik = _en2id()
+            for e in taut[:12]:
+                if e.lower() in balik:
+                    hasil = balik[e.lower()]
+                    break
+        except Exception:
+            pass
+    # 3) MyMemory MT (fallback terakhir)
+    if not hasil:
+        try:
+            url = ("https://api.mymemory.translated.net/get?q=" + kata
+                   + "&langpair=%s|id" % kode)
+            with urllib.request.urlopen(url, timeout=6) as r:
+                tr = json.load(r).get("responseData", {}).get("translatedText", "")
+            if tr and len(tr.split()) <= 3 and tr.isascii():
+                hasil = tr.lower()
+        except Exception:
+            pass
+    if hasil:
+        _CACHE_ONLINE[kunci] = hasil
+    try:
+        io.open(jalur, "w", encoding="utf-8").write(json.dumps(_CACHE_ONLINE, ensure_ascii=False))
+    except Exception:
+        pass
+    return hasil
+
+
 def _rank_kand(kand, prev):
     """Pilih kandidat paling lancar setelah kata sebelumnya (bigram ID)."""
     if not kand:
@@ -725,7 +803,11 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     if ar and ar not in opsi:
                         opsi.append(ar)
             if not opsi:
-                opsi = [romanisasi_baris(kn or t, kode)]
+                daring = _cari_online(kode, k) or _cari_online(kode, (lem or k))
+                if daring:
+                    opsi = [daring]
+                else:
+                    opsi = [romanisasi_baris(kn or t, kode)]
             if target == "id" and len(opsi) > 1:
                 titik.append((len(kata), opsi[:4]))
             _pilih_an = opsi[0]
