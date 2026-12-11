@@ -48,6 +48,10 @@ PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
 }
 # Kurasi sense kata lirik paling umum (pengetahuan bahasa, bukan dari baris uji) —
 # menang atas kandidat/kurasi bila keduanya sense-nya salah utk konteks lirik.
+PRONOMINA_EN = {"saya": "I", "aku": "I", "kamu": "you", "Anda": "you", "dia": "they",
+                "kita": "we", "kalian": "you", "mereka": "they", "semua orang": "everyone",
+                "kakak": "older sibling", "adik": "younger sibling"}
+
 KATA_BAKU = {
     "ja": {"事": "hal", "こと": "hal", "独り": "sendiri", "熱": "hangat",
            "心": "hati", "気持ち": "perasaan", "涙": "air mata", "夢": "mimpi",
@@ -338,6 +342,53 @@ def muat(kode):
     return _CACHE[kode]
 
 
+_CACHE_EN = {}
+
+
+def _muat_en(kode):
+    """(kandidat_en, terpilih_en, id2en) — padanan EN dari 03/mesin/padanan-en-*."""
+    if kode in _CACHE_EN:
+        return _CACHE_EN[kode]
+    nama = KODE_FILE.get(kode, kode)
+    kand, pilih = {}, {}
+    d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
+    for f in sorted(os.listdir(d)):
+        if f.startswith("padanan-en-%s-" % nama) and f.endswith(".jsonl"):
+            for ln in io.open(os.path.join(d, f), encoding="utf-8").read().splitlines():
+                try:
+                    r = json.loads(ln)
+                except Exception:
+                    continue
+                if r.get("kandidat_en"):
+                    kand[_kunci(kode, r["kata"])] = r["kandidat_en"]
+                if r.get("terpilih_en"):
+                    pilih[_kunci(kode, r["kata"])] = r["terpilih_en"]
+    id2en = {}
+    if kode != "id":
+        for f in sorted(os.listdir(d)):
+            if f.startswith("padanan-en-indonesian-") and f.endswith(".jsonl"):
+                for ln in io.open(os.path.join(d, f), encoding="utf-8").read().splitlines():
+                    try:
+                        r = json.loads(ln)
+                    except Exception:
+                        continue
+                    if r.get("terpilih_en"):
+                        id2en[norm(r["kata"])] = r["terpilih_en"]
+    _CACHE_EN[kode] = (kand, pilih, id2en)
+    return _CACHE_EN[kode]
+
+
+def _pilih_en(kode, k, g):
+    """Padanan EN: terpilih (gloss-sense) > kandidat-1 > None (romaji)."""
+    kand, pilih, _ = _muat_en(kode)
+    ter = pilih.get(k)
+    if ter:
+        return ter
+    if k in kand:
+        return str(kand[k][0]).split(",")[0].strip()
+    return None
+
+
 def tokenisasi(kode, teks):
     if kode == "th":
         try:
@@ -454,7 +505,7 @@ def _reorder(kode, kata):
     return kata
 
 
-def terjemahkan(teks: str, kode: str) -> str:
+def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     keluar = []
@@ -505,6 +556,8 @@ def terjemahkan(teks: str, kode: str) -> str:
                     continue
             pro = next((PRONOMINA_ID[kode][v] for v in varian
                         if v in PRONOMINA_ID.get(kode, {})), None)
+            if pro and target == "en":
+                pro = PRONOMINA_EN.get(pro, pro)
             if pro:                              # kelas tutup: padanan pronomina baku
                 kata.append(("kata ganti", pro))
                 i += 1
@@ -513,6 +566,8 @@ def terjemahkan(teks: str, kode: str) -> str:
                 g = "kata ganti"     # penstabil: pronomina selalu kata ganti di lirik
             baku = next((KATA_BAKU.get(kode, {}).get(v) for v in varian
                          if v in KATA_BAKU.get(kode, {})), None)
+            if baku and target == "en" and not baku.startswith("("):
+                baku = _muat_en(kode)[2].get(norm(baku), baku)
             if baku:
                 if not baku.startswith("("):
                     kata.append((g or "lain", baku))
@@ -520,12 +575,13 @@ def terjemahkan(teks: str, kode: str) -> str:
                 continue
             if any(v in NEG.get(kode, ()) for v in varian):
                 g_berikut = gols[i + 1] if i + 1 < len(gols) else None
-                kata.append(("kata keterangan", "bukan" if g_berikut == "kata benda" else "tidak"))
+                _neg = "not" if target == "en" else ("bukan" if g_berikut == "kata benda" else "tidak")
+                kata.append(("kata keterangan", _neg))
                 i += 1
                 continue
             p = None
             for v in varian:         # lookup: bentuk penuh dulu, lalu hasil kupasan
-                p = _pilih(kode, v, g)
+                p = _pilih_en(kode, v, g) if target == "en" else _pilih(kode, v, g)
                 if p:
                     break
             kata.append((g or "lain", p if p else romanisasi_baris(kn or t, kode)))

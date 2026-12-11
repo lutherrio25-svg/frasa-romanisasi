@@ -4,12 +4,14 @@ Kunci jawaban: 03/padanan-kalimat-tatoeba.md baris ber-pasangan (ind).
 Metrik: recall/precision token Indonesia (multiset) + cocok-persis.
 Keluaran: hasil/bench-kamus/uji-terjemahan.log
 Pakai: python uji_terjemahan.py"""
-import io, os, re
+import io, os, re, sys
 from collections import Counter
 from terjemahan import terjemahkan
+TARGET = "en" if "--en" in sys.argv else "id"
+TANDA = "(eng)" if TARGET == "en" else "(ind)"
 
 F = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/padanan-kalimat-tatoeba.md"
-LOG = "C:/Users/STAR Corps/Documents/frasa/hasil/bench-kamus/uji-terjemahan.log"
+LOG = "C:/Users/STAR Corps/Documents/frasa/hasil/bench-kamus/uji-terjemahan%s.log" % ("" if TARGET == "id" else "-en")
 KODE = {"Thai": "th", "Japanese": "ja", "Chinese": "zh", "Korean": "ko", "Arabic": "ar",
         "Hindi": "hi", "Turkish": "tr", "Vietnamese": "vi", "Tagalog": "tl",
         "Malay": "ms", "Russian": "ru", "French": "fr", "German": "de",
@@ -30,7 +32,7 @@ for ln in baris:
         nama = m.group(1)
         kode = KODE.get(nama) or KODE.get(nama.capitalize())
         continue
-    if not ln.startswith("|") or "(ind)" not in ln or kode in (None, "id", "en"):
+    if not ln.startswith("|") or TANDA not in ln or kode in (None, "id", "en"):
         continue
     sel = [c.strip() for c in ln.strip().strip("|").split("|")]
     if len(sel) >= 5 and sel[0].isdigit():
@@ -38,11 +40,11 @@ for ln in baris:
 print("pasangan (ind) terbaca: %d" % len(uji), flush=True)
 
 keluaran = ["# Uji mesin terjemahan TANPA LLM (rute bank kata) vs terjemahan manusia",
-            "# kunci jawaban: padanan-kalimat-tatoeba.md baris (ind) · %d pasangan" % len(uji), ""]
+            "# kunci jawaban: padanan-kalimat-tatoeba.md baris %s · %d pasangan · target=%s" % (TANDA, len(uji), TARGET), ""]
 per = {}
 tot_r = tot_p = tot_sama = tot_n = tot_bi = 0
 for kode, src, ref in uji:
-    out = terjemahkan(src, kode)
+    out = terjemahkan(src, kode, target=TARGET)
     a, b = tok(out), tok(ref)
     irs = sum((a & b).values())
     r = irs / max(sum(b.values()), 1)
