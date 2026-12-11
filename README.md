@@ -76,6 +76,10 @@ Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/01-ka
 `kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-arti.md`,
 `kamus/04-tata-bahasa/sumber-tata-bahasa.md`.
 
+**Lisensi proyek: Apache License 2.0** (`LICENSE`) — data pihak lain tetap tunduk
+pada lisensi masing-masing (CC BY-SA 4.0 Wiktionary, CC BY 2.0 FR Tatoeba,
+CC BY 4.0 GeoNames, dst. pada tabel di atas); atribusi wajib saat redistribusi.
+
 **Tools (skrip di repo ini):**
 
 | File | Peran |
@@ -87,6 +91,7 @@ Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/01-ka
 | `bench_tool.py` | benchmark backend per-aksara baru vs pipeline sekarang (ko/ru/th/ar/hi) |
 | `run_all.py` | jalankan bench semua/sebagian bahasa → `hasil/` |
 | `ja.py … tr.py` | seed lagu + catatan + field `pelajaran` per bahasa (11 runner = bahasa kamus) |
+| `uji_e2e.py` | **uji menyeluruh repo** (kompilasi · mesin · integritas bank · alat · kredensial) — satu perintah |
 | `kamus/` | bank kata + label + POS + dokumen lapisan 00–05 |
 | `kamus-terjemahan/` | alat kelola bank: `perbarui_bank.py` (pipeline mutu ambang >80%), `regen_rom.py`, `isi_arti.py`, `bench_kamus.py` |
 | `hasil/` | keluaran ukur (`ringkasan.json`, `<kode>.json`, `bench-kamus/`) — **tertimpa tiap run** |
