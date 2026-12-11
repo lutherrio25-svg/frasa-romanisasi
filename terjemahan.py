@@ -123,9 +123,7 @@ KATA_BAKU = {
            "ngạc nhiên": "kaget", "cuộc sống": "kehidupan", "thế giới": "dunia",
            "ánh sáng": "cahaya", "bài hát": "lagu", "giọng": "suara", "từ": "kata",
            "đêm": "malam", "giấc mơ": "mimpi", "tình yêu": "cinta"},
-    "ms": {"man": "manusia", "bana": "rumah", "hidup": "kehidupan",
-           "dunia": "dunia", "cahaya": "cahaya", "lagu": "lagu", "suara": "suara",
-           "kata": "kata", "malam": "malam", "mimpi": "mimpi", "cinta": "cinta"},
+    "ms": {"hidup": "kehidupan"},   # catatan: padanan identik (dunia->dunia dst) sengaja TIDAK dicatat (no-op)
     "ko": {"무슨": "apa", "매년": "setiap tahun", "방금": "baru saja",
            "반드시": "pasti", "분명히": "jelas", "인도네시아": "Indonesia",
            "사랑": "cinta", "인생": "kehidupan", "세상": "dunia", "빛": "cahaya",
