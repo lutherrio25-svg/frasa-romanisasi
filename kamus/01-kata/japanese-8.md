@@ -7412,7 +7412,7 @@
 | 147400 | 見城 | jian cheng jiancheng | — | 45157 |
 | 147401 | 見境 | jian jing jianjing | — | 30214 |
 | 147402 | 見失い | miushinai | — | 31645 |
-| 147403 | 見失う | miushinau | — | 28801 |
+| 147403 | 見失う | miushinau | kehilangan | 28801 |
 | 147404 | 見失っ | miushina | — | 17341 |
 | 147405 | 見失わ | miushinawa | — | 36602 |
 | 147406 | 見奈良 | jian nai liang nailiang | — | 125002 |
@@ -8107,7 +8107,7 @@
 | 148095 | 言文 | yan wen yanwen | — | 102915 |
 | 148096 | 言明 | yan ming yanming | — | 40300 |
 | 148097 | 言渡し | iiwatashi | — | 104562 |
-| 148098 | 言葉 | yan ye yanye | — | 225 |
+| 148098 | 言葉 | yan ye yanye | kata | 225 |
 | 148099 | 言葉づかい | kotobazukai | — | 53642 |
 | 148100 | 言葉少な | kotobazukuna | — | 101248 |
 | 148101 | 言葉尻 | yan ye kao yanye | — | 65913 |

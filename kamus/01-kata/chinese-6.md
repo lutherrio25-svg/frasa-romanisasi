@@ -15705,7 +15705,7 @@
 | 115693 | 梢子 | shao zi shaozi | — | 158950 |
 | 115694 | 梣 | cen | — | 153567 |
 | 115695 | 梤 | fen | — | 204484 |
-| 115696 | 梦 | meng | — | 1235 |
+| 115696 | 梦 | meng | mimpi | 1235 |
 | 115697 | 梦中人 | meng zhong ren mengzhongren meng zhongren mengzhong ren | — | 63139 |
 | 115698 | 梦中见 | meng zhong jian mengzhongjian meng zhongjian mengzhong jian | — | 119043 |
 | 115699 | 梦之队 | meng zhi dui mengzhidui meng zhidui mengzhi dui | — | 48165 |
@@ -17657,7 +17657,7 @@
 | 117645 | 歉收 | qian shou qianshou | — | 45583 |
 | 117646 | 歉疚 | qian jiu qianjiu | — | 73370 |
 | 117647 | 歊 | xiao | — | 207824 |
-| 117648 | 歌 | ge | — | 2037 |
+| 117648 | 歌 | ge | lagu | 2037 |
 | 117649 | 歌乐 | ge le gele | — | 122264 |
 | 117650 | 歌乐山 | ge le shan geleshan ge leshan gele shan | — | 126549 |
 | 117651 | 歌乐山烈士陵园 | ge le shan lie shi ling yuan geleshanlieshilingyuan ge leshanlieshilingyuan gele shanlieshilingyuan geleshan lieshilingyuan geleshanlie shilingyuan geleshanlieshi lingyuan geleshanlieshiling yuan | — | 192935 |

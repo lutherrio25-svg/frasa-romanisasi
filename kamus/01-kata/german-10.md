@@ -11073,7 +11073,7 @@
 | 191061 | gehbehinderung | — | — | 117862 |
 | 191062 | gehbehinderungen | — | — | 500006 |
 | 191063 | gehdistanz | — | — | 500007 |
-| 191064 | gehe | — | — | 922 |
+| 191064 | gehe | — | pergi | 922 |
 | 191065 | gehebelt | — | — | 204381 |
 | 191066 | gehebelte | — | — | 374491 |
 | 191067 | gehebelten | — | — | 410417 |

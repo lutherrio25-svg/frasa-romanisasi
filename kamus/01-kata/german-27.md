@@ -13742,7 +13742,7 @@
 | 533730 | trauig | — | — | 604757 |
 | 533731 | traulich | — | — | 305812 |
 | 533732 | traulsen | — | — | 477888 |
-| 533733 | traum | — | — | 1583 |
+| 533733 | traum | — | mimpi | 1583 |
 | 533734 | trauma | — | trauma | 10877 |
 | 533735 | traumabehandlung | — | — | 552280 |
 | 533736 | traumabewältigung | — | — | 408003 |

@@ -14315,7 +14315,7 @@
 | 134303 | 爬越 | pa yue payue | — | 160494 |
 | 134304 | 爬高 | pa gao pagao | — | 89583 |
 | 134305 | 爰 | yuan | — | 37956 |
-| 134306 | 爱 | ai | — | 138 |
+| 134306 | 爱 | ai | cinta | 138 |
 | 134307 | 爱丁堡 | ai ding bao aidingbao ai dingbao aiding bao | — | 24721 |
 | 134308 | 爱丁堡大学 | ai ding bao da xue aidingbaodaxue ai dingbaodaxue aiding baodaxue aidingbao daxue aidingbaoda xue | — | 44592 |
 | 134309 | 爱丁顿 | ai ding dun aidingdun ai dingdun aiding dun | — | 75506 |

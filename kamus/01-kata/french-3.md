@@ -9560,7 +9560,7 @@
 | 49548 | chanoz | — | — | 250793 |
 | 49549 | chans | — | — | 116426 |
 | 49550 | chanse | — | — | 267590 |
-| 49551 | chanson | — | — | 1097 |
+| 49551 | chanson | — | lagu | 1097 |
 | 49552 | chansonnette | — | — | 46751 |
 | 49553 | chansonnettes | — | — | 97325 |
 | 49554 | chansonnier | — | — | 47902 |

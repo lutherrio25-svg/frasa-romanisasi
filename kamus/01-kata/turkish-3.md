@@ -3274,7 +3274,7 @@
 | 43262 | rütbeli | rutbeli | — | 19069 |
 | 43263 | rütbesi | rutbesi | — | 38104 |
 | 43264 | rütbesini | rutbesini | — | 57483 |
-| 43265 | rüya | ruya | — | 1585 |
+| 43265 | rüya | ruya | mimpi | 1585 |
 | 43266 | rüyada | ruyada | — | 12194 |
 | 43267 | rüyadan | ruyadan | — | 36205 |
 | 43268 | rüyalar | ruyalar | — | 7000 |
@@ -3872,7 +3872,7 @@
 | 43860 | samur | samur | — | 58396 |
 | 43861 | samuray | samuray | — | 24832 |
 | 43862 | san | san | — | 955 |
-| 43863 | sana | sana | — | 70 |
+| 43863 | sana | sana | kepadamu | 70 |
 | 43864 | sanacak | sanacak | — | 35605 |
 | 43865 | sanada | sanada | — | 38771 |
 | 43866 | sanal | sanal | — | 2671 |
@@ -5238,7 +5238,7 @@
 | 45226 | serçe | serce | — | 19078 |
 | 45227 | serüven | seruven | — | 45854 |
 | 45228 | serüveni | seruveni | — | 29301 |
-| 45229 | ses | ses | — | 390 |
+| 45229 | ses | ses | suara | 390 |
 | 45230 | sese | sese | — | 17708 |
 | 45231 | sesi | sesi | — | 1027 |
 | 45232 | sesidir | sesidir | — | 34417 |
@@ -5511,7 +5511,7 @@
 | 45499 | seviyorsanız | seviyorsanız | — | 18041 |
 | 45500 | seviyorsun | seviyorsun | — | 8327 |
 | 45501 | seviyorsunuz | seviyorsunuz | — | 23448 |
-| 45502 | seviyorum | seviyorum | — | 288 |
+| 45502 | seviyorum | seviyorum | mencintai | 288 |
 | 45503 | seviyoruz | seviyoruz | — | 5912 |
 | 45504 | seviş | sevis | — | 56609 |
 | 45505 | sevişelim | seviselim | — | 49701 |
@@ -7704,7 +7704,7 @@
 | 47692 | söylüyorsunuz | soyluyorsunuz | — | 20926 |
 | 47693 | söylüyorum | soyluyorum | — | 2677 |
 | 47694 | söylüyoruz | soyluyoruz | — | 14940 |
-| 47695 | söz | soz | — | 167 |
+| 47695 | söz | soz | kata | 167 |
 | 47696 | sözcü | sozcu | — | 16140 |
 | 47697 | sözcük | sozcuk | — | 7854 |
 | 47698 | sözcükler | sozcukler | — | 12463 |
@@ -16074,7 +16074,7 @@
 | 56062 | yaşını | yasını | — | 9416 |
 | 56063 | yaşının | yasının | — | 20257 |
 | 56064 | yaşınız | yasınız | — | 49834 |
-| 56065 | yaşıyor | yasıyor | — | 1101 |
+| 56065 | yaşıyor | yasıyor | hidup | 1101 |
 | 56066 | yaşıyordu | yasıyordu | — | 10614 |
 | 56067 | yaşıyorduk | yasıyorduk | — | 60386 |
 | 56068 | yaşıyordum | yasıyordum | — | 46739 |

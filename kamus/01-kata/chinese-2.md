@@ -2728,7 +2728,7 @@
 | 22716 | 偕同 | xie tong xietong | — | 51222 |
 | 22717 | 偕老 | xie lao xielao | — | 86793 |
 | 22718 | 偕行 | xie xing xiexing | — | 120731 |
-| 22719 | 做 | zuo | — | 78 |
+| 22719 | 做 | zuo | melakukan | 78 |
 | 22720 | 做一天和尚撞一天钟 | zuo yi tian he shang zhuang yi tian zhong zuoyitianheshangzhuangyitianzhong zuo yitianheshangzhuangyitianzhong zuoyi tianheshangzhuangyitianzhong zuoyitian heshangzhuangyitianzhong zuoyitianhe shangzhuangyitianzhong zuoyitianheshang zhuangyitianzhong zuoyitianheshangzhuang yitianzhong zuoyitianheshangzhuangyi tianzhong zuoyitianheshangzhuangyitian zhong | — | 201467 |
 | 22721 | 做一套 | zuo yi tao zuoyitao zuo yitao zuoyi tao | — | 65925 |
 | 22722 | 做不了 | zuo bu liao zuobuliao zuo buliao zuobu liao | — | 16420 |

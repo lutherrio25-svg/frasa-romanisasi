@@ -3925,7 +3925,7 @@
 | 83913 | 徇私 | xun si xunsi | — | 51899 |
 | 83914 | 徇私枉法 | xun si wang fa xunsiwangfa xun siwangfa xunsi wangfa xunsiwang fa | — | 78871 |
 | 83915 | 徇私舞弊 | xun si wu bi xunsiwubi xun siwubi xunsi wubi xunsiwu bi | — | 58326 |
-| 83916 | 很 | hen | — | 50 |
+| 83916 | 很 | hen | sangat | 50 |
 | 83917 | 很不简单 | hen bu jian dan henbujiandan hen bujiandan henbu jiandan henbujian dan | — | 136855 |
 | 83918 | 很丑 | hen chou henchou | — | 31510 |
 | 83919 | 很严 | hen yan henyan | — | 53011 |

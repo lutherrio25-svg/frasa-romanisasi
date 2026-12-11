@@ -390,7 +390,7 @@
 | 60378 | 多马克 | duo ma ke duomake duo make duoma ke | — | 153197 |
 | 60379 | 多鳞 | duo lin duolin | — | 169902 |
 | 60380 | 夛 | duo | — | 165669 |
-| 60381 | 夜 | ye | — | 3146 |
+| 60381 | 夜 | ye | malam | 3146 |
 | 60382 | 夜不成寐 | ye bu cheng mei yebuchengmei ye buchengmei yebu chengmei yebucheng mei | — | 212608 |
 | 60383 | 夜不能寐 | ye bu neng mei yebunengmei ye bunengmei yebu nengmei yebuneng mei | — | 96089 |
 | 60384 | 夜不闭户 | ye bu bi hu yebubihu ye bubihu yebu bihu yebubi hu | — | 132078 |

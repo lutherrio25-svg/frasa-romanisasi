@@ -18134,7 +18134,7 @@
 | 18121 | 伙计 | huo ji huoji | — | 14985 |
 | 18122 | 伙食 | huo shi huoshi | — | 20741 |
 | 18123 | 伙食费 | huo shi fei huoshifei huo shifei huoshi fei | — | 46840 |
-| 18124 | 会 | hui | — | 26 |
+| 18124 | 会 | hui | bisa | 26 |
 | 18125 | 会上 | hui shang huishang | — | 5365 |
 | 18126 | 会东县 | hui dong xian huidongxian hui dongxian huidong xian | — | 113509 |
 | 18127 | 会付 | hui fu huifu | — | 131822 |

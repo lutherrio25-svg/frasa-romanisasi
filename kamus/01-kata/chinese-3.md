@@ -12226,9 +12226,9 @@
 | 52214 | 喜果 | xi guo xiguo | — | 187026 |
 | 52215 | 喜树 | xi shu xishu | — | 113675 |
 | 52216 | 喜树碱 | xi shu jian xishujian xi shujian xishu jian | — | 164069 |
-| 52217 | 喜欢 | xi huan xihuan | — | 193 |
+| 52217 | 喜欢 | xi huan xihuan | suka | 193 |
 | 52218 | 喜歌剧 | xi ge ju xigeju xi geju xige ju | — | 141703 |
-| 52219 | 喜歡 | xi huan xihuan | — | 213191 |
+| 52219 | 喜歡 | xi huan xihuan | suka | 213191 |
 | 52220 | 喜气 | xi qi xiqi | — | 61827 |
 | 52221 | 喜气洋洋 | xi qi yang yang xiqiyangyang xi qiyangyang xiqi yangyang xiqiyang yang | — | 75232 |
 | 52222 | 喜洋洋 | xi yang yang xiyangyang xi yangyang xiyang yang | — | 92637 |
@@ -18847,7 +18847,7 @@
 | 58835 | 声门 | sheng men shengmen | — | 74569 |
 | 58836 | 声闻 | sheng wen shengwen | — | 75245 |
 | 58837 | 声阻抗 | sheng zu kang shengzukang sheng zukang shengzu kang | — | 168323 |
-| 58838 | 声音 | sheng yin shengyin | — | 706 |
+| 58838 | 声音 | sheng yin shengyin | suara | 706 |
 | 58839 | 声音文件 | sheng yin wen jian shengyinwenjian sheng yinwenjian shengyin wenjian shengyinwen jian | — | 151888 |
 | 58840 | 声音洪亮 | sheng yin hong liang shengyinhongliang sheng yinhongliang shengyin hongliang shengyinhong liang | — | 128482 |
 | 58841 | 声韵 | sheng yun shengyun | — | 58243 |

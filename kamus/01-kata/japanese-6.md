@@ -3622,7 +3622,7 @@
 | 103610 | 好か | yoshimi ka | — | 7232 |
 | 103611 | 好かっ | yoka | — | 140995 |
 | 103612 | 好かれ | sukare | — | 120750 |
-| 103613 | 好き | suki | — | 79 |
+| 103613 | 好き | suki | suka | 79 |
 | 103614 | 好きずき | sukizuki | — | 115066 |
 | 103615 | 好きもの | suki mono | — | 154259 |
 | 103616 | 好き好ん | sukikonon | — | 59100 |
@@ -3861,7 +3861,7 @@
 | 103849 | 始まれ | hajimare | — | 40584 |
 | 103850 | 始まろ | hajimaro | — | 44527 |
 | 103851 | 始まん | hajiman | — | 75924 |
-| 103852 | 始め | hajime | — | 242 |
+| 103852 | 始め | hajime | awal | 242 |
 | 103853 | 始める | hajimeru | mulai | 1178 |
 | 103854 | 始めれ | hajimere | — | 21042 |
 | 103855 | 始めろ | hajimero | — | 47759 |
@@ -5543,7 +5543,7 @@
 | 105531 | 宿願 | su yuan suyuan | — | 80403 |
 | 105532 | 宿駅 | shukueki | — | 84522 |
 | 105533 | 寂し | sabishi | — | 8630 |
-| 105534 | 寂しい | sabishii | — | 3170 |
+| 105534 | 寂しい | sabishii | sepi | 3170 |
 | 105535 | 寂しかっ | sabishika | — | 16347 |
 | 105536 | 寂しき | sabi shiki | — | 142141 |
 | 105537 | 寂しく | sabishiku | — | 6731 |
@@ -7943,7 +7943,7 @@
 | 107931 | 崩せる | kuzuseru | — | 70447 |
 | 107932 | 崩そ | kuzuso | — | 64010 |
 | 107933 | 崩れ | kuzure | — | 4607 |
-| 107934 | 崩れる | kuzureru | — | 12394 |
+| 107934 | 崩れる | kuzureru | runtuh | 12394 |
 | 107935 | 崩れ落ちる | kuzureochiru | — | 35353 |
 | 107936 | 崩壊 | beng huai | puing | 1883 |
 | 107937 | 崩御 | beng yu bengyu | — | 36487 |
@@ -9689,7 +9689,7 @@
 | 109677 | 府議会 | fu yi hui yihui | — | 50602 |
 | 109678 | 府連 | fu lian fulian | — | 75280 |
 | 109679 | 庠舎 | xiang she | — | 144569 |
-| 109680 | 度 | du | — | 160886 |
+| 109680 | 度 | du | sekali | 160886 |
 | 109681 | 度し難い | doshigatai | — | 68118 |
 | 109682 | 度会 | du hui duhui | — | 40603 |
 | 109683 | 度合 | du he duhe | — | 46377 |
@@ -11936,7 +11936,7 @@
 | 111924 | 心願 | xin yuan xinyuan | — | 94664 |
 | 111925 | 心髄 | xin sui | — | 124816 |
 | 111926 | 心魂 | xin hun xinhun | — | 112318 |
-| 111927 | 必ず | kanarazu | — | 773 |
+| 111927 | 必ず | kanarazu | pasti | 773 |
 | 111928 | 必ずしも | kanarazu shimo | — | 5114 |
 | 111929 | 必ずや | kanarazu ya | — | 27397 |
 | 111930 | 必中 | bi zhong bizhong | — | 50116 |
@@ -15332,7 +15332,7 @@
 | 115320 | 押しつける | oshitsukeru | menyusup | 30831 |
 | 115321 | 押しつぶさ | oshitsubusa | — | 24526 |
 | 115322 | 押しつぶし | oshitsubushi | — | 54047 |
-| 115323 | 押しつぶす | oshitsubusu | — | 51575 |
+| 115323 | 押しつぶす | oshitsubusu | menghancurkan | 51575 |
 | 115324 | 押しつぶそ | oshitsubuso | — | 119869 |
 | 115325 | 押しなべて | oshi nabete | — | 158176 |
 | 115326 | 押しのけ | oshinoke | — | 35007 |
@@ -15657,7 +15657,7 @@
 | 115645 | 括弧 | kuo hu kuohu | — | 25116 |
 | 115646 | 括約筋 | kuo yue jin | — | 40620 |
 | 115647 | 拭い | nugui | — | 8635 |
-| 115648 | 拭う | nuguu | — | 54049 |
+| 115648 | 拭う | nuguu | mengelap | 54049 |
 | 115649 | 拭え | nugue | — | 24214 |
 | 115650 | 拭か | fuka | — | 36510 |
 | 115651 | 拭き | fuki | — | 15430 |
@@ -19443,7 +19443,7 @@
 | 119431 | 明文 | ming wen mingwen | — | 50150 |
 | 119432 | 明文化 | ming wen hua wenhua | — | 31224 |
 | 119433 | 明方 | ming fang mingfang | — | 88838 |
-| 119434 | 明日 | ming ri mingri | — | 381 |
+| 119434 | 明日 | ming ri mingri | besok | 381 |
 | 119435 | 明日美 | ming ri mei mingri | — | 52513 |
 | 119436 | 明日香 | ming ri xiang mingrixiang ming rixiang mingri xiang | — | 12418 |
 | 119437 | 明星 | ming xing mingxing | — | 22751 |

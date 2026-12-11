@@ -41,6 +41,7 @@ tiada
 malam
 tahun
 kerana
+kata
 suka
 dua
 hidup
@@ -164,6 +165,7 @@ menteri
 guru
 saat
 hitam
+suara
 buruk
 minit
 mimpi
@@ -192,6 +194,7 @@ kulit
 benci
 bunga
 lawan
+cahaya
 jawab
 darah
 rambut
@@ -202,6 +205,7 @@ mulut
 gunung
 bas
 hospital
+man
 baca
 suami
 kunci
@@ -365,5 +369,6 @@ tumpul
 delapan
 garpu
 motorsikal
+bana
 napas
 garu

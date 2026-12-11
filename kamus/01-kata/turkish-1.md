@@ -4855,7 +4855,7 @@
 | 4842 | aşiret | asiret | — | 16830 |
 | 4843 | aşireti | asireti | — | 32252 |
 | 4844 | aşiretler | asiretler | — | 48394 |
-| 4845 | aşk | ask | — | 518 |
+| 4845 | aşk | ask | cinta | 518 |
 | 4846 | aşka | aska | — | 8080 |
 | 4847 | aşkla | askla | — | 14397 |
 | 4848 | aşklar | asklar | — | 25939 |
@@ -5417,7 +5417,7 @@
 | 5404 | bambu | bambu | — | 24550 |
 | 5405 | bamya | bamya | — | 47640 |
 | 5406 | ban | ban | — | 13846 |
-| 5407 | bana | bana | — | 56 |
+| 5407 | bana | bana | kepada saya | 56 |
 | 5408 | banada | banada | — | 39694 |
 | 5409 | banana | banana | — | 56925 |
 | 5410 | banane | banane | — | 57827 |
@@ -6953,7 +6953,7 @@
 | 6940 | benfica | benfica | — | 16836 |
 | 6941 | bengi | bengi | — | 41049 |
 | 6942 | bengü | bengu | — | 27414 |
-| 6943 | beni | beni | — | 53 |
+| 6943 | beni | beni | saya | 53 |
 | 6944 | benide | benide | — | 42426 |
 | 6945 | benim | benim | — | 42 |
 | 6946 | benimde | benimde | — | 9266 |
@@ -7654,7 +7654,7 @@
 | 7641 | biliyorsun | biliyorsun | — | 3483 |
 | 7642 | biliyorsunuz | biliyorsunuz | — | 4142 |
 | 7643 | biliyorsunuzdur | biliyorsunuzdur | — | 50882 |
-| 7644 | biliyorum | biliyorum | — | 802 |
+| 7644 | biliyorum | biliyorum | tahu | 802 |
 | 7645 | biliyoruz | biliyoruz | — | 1643 |
 | 7646 | biliyosun | biliyosun | — | 58763 |
 | 7647 | bilişim | bilisim | — | 4964 |
@@ -9291,7 +9291,7 @@
 | 9278 | bunları | bunları | — | 552 |
 | 9279 | bunların | bunların | — | 567 |
 | 9280 | bunny | bunny | — | 19237 |
-| 9281 | bunu | bunu | — | 82 |
+| 9281 | bunu | bunu | ini | 82 |
 | 9282 | bunuda | bunuda | — | 39066 |
 | 9283 | bunun | bunun | — | 106 |
 | 9284 | bununda | bununda | — | 45429 |
@@ -13832,7 +13832,7 @@
 | 13819 | doğduk | dogduk | — | 48496 |
 | 13820 | doğdukları | dogdukları | — | 56165 |
 | 13821 | doğduktan | dogduktan | — | 33495 |
-| 13822 | doğdum | dogdum | — | 13883 |
+| 13822 | doğdum | dogdum | lahir | 13883 |
 | 13823 | doğdun | dogdun | — | 11143 |
 | 13824 | doğduğu | dogdugu | — | 8097 |
 | 13825 | doğduğum | dogdugum | — | 29026 |

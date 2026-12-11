@@ -377,7 +377,7 @@
 | 20365 | gidiyorsa | gidiyorsa | — | 32976 |
 | 20366 | gidiyorsun | gidiyorsun | — | 9124 |
 | 20367 | gidiyorsunuz | gidiyorsunuz | — | 18245 |
-| 20368 | gidiyorum | gidiyorum | — | 1650 |
+| 20368 | gidiyorum | gidiyorum | pergi | 1650 |
 | 20369 | gidiyoruz | gidiyoruz | — | 3067 |
 | 20370 | gidiş | gidis | — | 9302 |
 | 20371 | gidişat | gidisat | — | 39185 |
@@ -3668,7 +3668,7 @@
 | 23656 | hayallerinizin | hayallerinizin | — | 60800 |
 | 23657 | hayallerle | hayallerle | — | 52731 |
 | 23658 | hayalperest | hayalperest | — | 41898 |
-| 23659 | hayat | hayat | — | 362 |
+| 23659 | hayat | hayat | kehidupan | 362 |
 | 23660 | hayata | hayata | — | 1062 |
 | 23661 | hayati | hayati | — | 5733 |
 | 23662 | hayatim | hayatim | — | 41899 |
@@ -6581,7 +6581,7 @@
 | 26569 | istemiyorsanız | istemiyorsanız | — | 13937 |
 | 26570 | istemiyorsun | istemiyorsun | — | 31858 |
 | 26571 | istemiyorsunuz | istemiyorsunuz | — | 43397 |
-| 26572 | istemiyorum | istemiyorum | — | 876 |
+| 26572 | istemiyorum | istemiyorum | tidak ingin | 876 |
 | 26573 | istemiyoruz | istemiyoruz | — | 4380 |
 | 26574 | istemiş | istemis | — | 7797 |
 | 26575 | istemişimdir | istemisimdir | — | 47899 |
@@ -16717,7 +16717,7 @@
 | 36705 | mhp'nin | mhp'nin | — | 10369 |
 | 36706 | mhp'ye | mhp'ye | — | 30302 |
 | 36707 | mhp'yi | mhp'yi | — | 53779 |
-| 36708 | mi | mi | — | 35 |
+| 36708 | mi | mi | ? (partikel tanya) | 35 |
 | 36709 | mia | mia | — | 11915 |
 | 36710 | miami | miami | — | 9739 |
 | 36711 | miami'de | miami'de | — | 34928 |

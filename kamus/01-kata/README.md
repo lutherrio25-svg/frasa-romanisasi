@@ -13,7 +13,7 @@ mengelompokkan — **tanpa terjemahan** (arti baru di lapisan berikutnya).
 > peringkat frekuensi korpus asli · **maks 20.000 baris/file** · nomor lanjut, **tanpa potong**.
 > Format baris bank: `| № | Kata | Romanisasi | Arti | Frek |` — **Romanisasi** = output mesin
 > `../xx.py` (1.773.247 baris terisi; bahasa Latin murni = `—`/mode-latin) · **Arti** = padanan
-> Indonesia dari `../03-arti-dan-bukti/` (**25.850 terisi**: 3.532 padanan sah + **22.318 hasil pengisian terukur 2026-12-11**
+> Indonesia dari `../03-arti-dan-bukti/` (**26.036 terisi**: 3.532 padanan sah + **22.318 hasil pengisian terukur 2026-12-11**
 > (Tier-1 10.730 + Tier-2 11.588 filter-F2 ketat; ambang >80%; alat `../kamus-terjemahan/perbarui_bank.py`) dari kandidat TUNGGAL kaikki — hanya bahasa ber-akurasi
 > kandidat-tunggal ≥80% (ru/de/zh/fr/ko/ja/hi), Frek ≤10.000; th/tl/vi/tr/ms/ar DITAHAN
 > (di bawah ambang; alat: `../kamus-terjemahan/isi_arti.py`), sisa `—` menyusul). Isi bank = kata + nama

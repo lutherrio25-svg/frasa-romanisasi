@@ -6914,7 +6914,7 @@
 | 86902 | 今成 | jin cheng jincheng | — | 56500 |
 | 86903 | 今戸 | jin hu | — | 95321 |
 | 86904 | 今新 | jin xin jinxin | — | 127774 |
-| 86905 | 今日 | jin ri jinri | — | 127 |
+| 86905 | 今日 | jin ri jinri | hari ini | 127 |
 | 86906 | 今日子 | jin ri zi jinri | — | 22681 |
 | 86907 | 今日日 | jin ri ri jinri | — | 47221 |
 | 86908 | 今昔 | jin xi jinxi | — | 41406 |
@@ -7874,7 +7874,7 @@
 | 87862 | 伝い | tsutai | — | 39307 |
 | 87863 | 伝う | tsutau | — | 68024 |
 | 87864 | 伝え | tsutae | — | 925 |
-| 87865 | 伝える | tsutaeru | — | 2405 |
+| 87865 | 伝える | tsutaeru | menyampaikan | 2405 |
 | 87866 | 伝えろ | tsutaero | — | 63940 |
 | 87867 | 伝え聞い | tsutaekii | — | 55975 |
 | 87868 | 伝え聞き | tsutaekiki | — | 140937 |
@@ -9680,7 +9680,7 @@
 | 89668 | 傷つい | kizutsui | — | 9026 |
 | 89669 | 傷つか | kizutsuka | — | 23852 |
 | 89670 | 傷つき | kizutsuki | — | 18682 |
-| 89671 | 傷つく | kizutsuku | — | 11453 |
+| 89671 | 傷つく | kizutsuku | terluka | 11453 |
 | 89672 | 傷つけ | kizutsuke | — | 6162 |
 | 89673 | 傷つける | kizutsukeru | melukai | 10596 |
 | 89674 | 傷つこ | kizutsuko | — | 136354 |
@@ -9702,7 +9702,7 @@
 | 89690 | 傷痍軍人 | shang yi jun ren shangyi junren | — | 94572 |
 | 89691 | 傷痕 | shang hen shanghen | — | 35667 |
 | 89692 | 傷者 | shang zhe shangzhe | — | 125695 |
-| 89693 | 傷跡 | shang ji shangji | — | 16562 |
+| 89693 | 傷跡 | shang ji shangji | bekas luka | 16562 |
 | 89694 | 傾い | katamui | — | 13699 |
 | 89695 | 傾か | katamuka | — | 62825 |
 | 89696 | 傾き | katamuki | bukit | 16563 |
@@ -17109,7 +17109,7 @@
 | 97097 | 合名 | he ming heming | — | 68659 |
 | 97098 | 合否 | he fou hefou | — | 33794 |
 | 97099 | 合唱 | he chang hechang | — | 6975 |
-| 97100 | 合図 | he tu | — | 12755 |
+| 97100 | 合図 | he tu | isyarat | 12755 |
 | 97101 | 合奏 | he zou hezou | konser | 25072 |
 | 97102 | 合宿 | he su hesu | — | 7349 |
 | 97103 | 合川 | he chuan hechuan | — | 71005 |
