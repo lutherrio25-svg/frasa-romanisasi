@@ -15,6 +15,9 @@ KODE = {"Thai": "th", "Japanese": "ja", "Chinese": "zh", "Korean": "ko", "Arabic
         "Malay": "ms", "Russian": "ru", "French": "fr", "German": "de",
         "English": "en", "Indonesian": "id"}
 tok = lambda s: Counter(w.lower() for w in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE))
+def bigram(s):
+    w = [x.lower() for x in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE)]
+    return set(zip(w, w[1:]))
 
 baris = io.open(F, encoding="utf-8").read().splitlines()
 kode = None
@@ -37,7 +40,7 @@ print("pasangan (ind) terbaca: %d" % len(uji), flush=True)
 keluaran = ["# Uji mesin terjemahan TANPA LLM (rute bank kata) vs terjemahan manusia",
             "# kunci jawaban: padanan-kalimat-tatoeba.md baris (ind) · %d pasangan" % len(uji), ""]
 per = {}
-tot_r = tot_p = tot_sama = tot_n = 0
+tot_r = tot_p = tot_sama = tot_n = tot_bi = 0
 for kode, src, ref in uji:
     out = terjemahkan(src, kode)
     a, b = tok(out), tok(ref)
@@ -45,18 +48,20 @@ for kode, src, ref in uji:
     r = irs / max(sum(b.values()), 1)
     p = irs / max(sum(a.values()), 1)
     sama = int(out.strip().lower() == ref.strip().lower())
-    n, sr, sp, ss = per.get(kode, (0, 0.0, 0.0, 0))
-    per[kode] = (n + 1, sr + r, sp + p, ss + sama)
-    tot_r += r; tot_p += p; tot_sama += sama; tot_n += 1
+    bo, br = bigram(out), bigram(ref)
+    fbi = (2 * len(bo & br) / (len(bo) + len(br))) if (bo or br) else 0.0
+    n, sr, sp, ss, sb = per.get(kode, (0, 0.0, 0.0, 0, 0.0))
+    per[kode] = (n + 1, sr + r, sp + p, ss + sama, sb + fbi)
+    tot_r += r; tot_p += p; tot_sama += sama; tot_n += 1; tot_bi += fbi
     keluaran.append("[%s] sumber : %s" % (kode, src))
     keluaran.append("        mesin   : %s" % out)
     keluaran.append("        manusia : %s   (recall %.2f prec %.2f%s)" % (ref, r, p, " · PERSIS" if sama else ""))
 
 keluaran += ["", "=== REKAP ==="]
 for kode in sorted(per):
-    n, sr, sp, ss = per[kode]
-    keluaran.append("%-4s n=%d · recall %.3f · prec %.3f · cocok-persis %d" % (kode, n, sr / n, sp / n, ss))
-keluaran.append("TOTAL n=%d · recall %.3f · prec %.3f · cocok-persis %d" % (tot_n, tot_r / max(tot_n, 1), tot_p / max(tot_n, 1), tot_sama))
+    n, sr, sp, ss, sb = per[kode]
+    keluaran.append("%-4s n=%d · recall %.3f · prec %.3f · bigram %.3f · cocok-persis %d" % (kode, n, sr / n, sp / n, sb / n, ss))
+keluaran.append("TOTAL n=%d · recall %.3f · prec %.3f · bigram %.3f · cocok-persis %d" % (tot_n, tot_r / max(tot_n, 1), tot_p / max(tot_n, 1), tot_bi / max(tot_n, 1), tot_sama))
 io.open(LOG, "w", encoding="utf-8", newline="\n").write("\n".join(keluaran) + "\n")
 print("\n".join(keluaran[-15:]))
 print("->", LOG)

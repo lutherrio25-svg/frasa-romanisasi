@@ -421,20 +421,36 @@ def _pilih(kode, k, g):
 
 
 def _reorder(kode, kata):
-    """Sederhana: geser verba sesuai urutan Indonesia (S-V-O)."""
-    verba = [x for x in kata if x[0] == "kata kerja"]
-    if not verba:
-        return kata
-    v = verba[-1] if kode in SOV else (verba[0] if kode in VSO else None)
-    if v is None:
-        return kata
-    kata.remove(v)
-    pos_subj = 0
+    """Susun ke urutan Indonesia (S-V-O) — pola dari 02-kalimat/pola-kalimat-dunia:
+    S-O-V (ja/ko/tr/hi) & V-S-O (ar) perlu geser verba; S-P-O sudah dekat.
+    v2: blok multi-verba (rantai aux) + fronting kata tanya (semua bahasa)."""
+    tanya = {"di mana", "apa", "kapan", "siapa", "mengapa", "bagaimana",
+             "kenapa", "berapa", "where", "what", "when", "who", "why", "how"}
+    if kode in SOV:
+        verbs = [x for x in kata if x[0] in ("kata kerja", "kata bantu")]
+        if verbs:
+            sisanya = [x for x in kata if x[0] not in ("kata kerja", "kata bantu")]
+            pos_subj = 0
+            for j, x in enumerate(sisanya):
+                if x[0] == "kata ganti":
+                    pos_subj = j + 1
+                    break
+            kata = sisanya[:pos_subj] + verbs + sisanya[pos_subj:]
+    elif kode in VSO:
+        verbs = [x for x in kata if x[0] in ("kata kerja", "kata bantu")]
+        if verbs:
+            sisanya = [x for x in kata if x[0] not in ("kata kerja", "kata bantu")]
+            pos_subj = 0
+            for j, x in enumerate(sisanya):
+                if x[0] in ("kata ganti", "kata benda"):
+                    pos_subj = j + 1
+                    break
+            kata = sisanya[:pos_subj] + verbs + sisanya[pos_subj:]
+    # fronting kata tanya — Indonesia mendahulukan kata tanya
     for j, x in enumerate(kata):
-        if x[0] == "kata ganti":
-            pos_subj = j + 1
+        if x[1].lower() in tanya and j > 0:
+            kata.insert(0, kata.pop(j))
             break
-    kata.insert(pos_subj, v)
     return kata
 
 
