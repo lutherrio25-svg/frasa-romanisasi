@@ -29,7 +29,7 @@
 | 60017 | conductivités | — | — | 219731 |
 | 60018 | conductor | — | — | 158281 |
 | 60019 | conductors | — | — | 222177 |
-| 60020 | conductrice | — | — | 28717 |
+| 60020 | conductrice | — | sopir | 28717 |
 | 60021 | conductrices | — | — | 66529 |
 | 60022 | condui | — | — | 178699 |
 | 60023 | conduir | — | — | 262003 |
@@ -152,7 +152,7 @@
 | 60140 | confiait | — | — | 29120 |
 | 60141 | confiance | — | — | 551 |
 | 60142 | confiances | — | — | 93206 |
-| 60143 | confiant | — | — | 10491 |
+| 60143 | confiant | — | yakin | 10491 |
 | 60144 | confiante | — | — | 24771 |
 | 60145 | confiantes | — | — | 75445 |
 | 60146 | confiants | — | — | 29518 |
@@ -277,7 +277,7 @@
 | 60265 | confisquant | — | — | 103055 |
 | 60266 | confisque | — | — | 43451 |
 | 60267 | confisquent | — | — | 84334 |
-| 60268 | confisquer | — | — | 27556 |
+| 60268 | confisquer | — | menyita | 27556 |
 | 60269 | confisquera | — | — | 276642 |
 | 60270 | confisquez | — | — | 158283 |
 | 60271 | confisquèrent | — | — | 273654 |
@@ -378,7 +378,7 @@
 | 60366 | conformeront | — | — | 245436 |
 | 60367 | conformes | — | — | 11350 |
 | 60368 | conformez | — | — | 123068 |
-| 60369 | conformisme | — | — | 30795 |
+| 60369 | conformisme | — | kepatuhan | 30795 |
 | 60370 | conformismes | — | — | 151518 |
 | 60371 | conformiste | — | — | 41353 |
 | 60372 | conformistes | — | — | 58526 |
@@ -447,7 +447,7 @@
 | 60435 | confrontés | — | — | 11727 |
 | 60436 | confrère | — | — | 17828 |
 | 60437 | confrères | — | — | 9645 |
-| 60438 | confrérie | — | — | 11728 |
+| 60438 | confrérie | — | persekutuan | 11728 |
 | 60439 | confréries | — | — | 35590 |
 | 60440 | confrérique | — | — | 240129 |
 | 60441 | confs | — | — | 96278 |
@@ -497,7 +497,7 @@
 | 60485 | confére | — | — | 222182 |
 | 60486 | conférence | — | — | 1431 |
 | 60487 | conférences | — | — | 3984 |
-| 60488 | conférencier | — | — | 24440 |
+| 60488 | conférencier | — | dosen | 24440 |
 | 60489 | conférenciers | — | — | 38904 |
 | 60490 | conférencière | — | — | 50827 |
 | 60491 | conférencières | — | — | 201374 |
@@ -615,7 +615,7 @@
 | 60603 | congédiement | — | — | 50241 |
 | 60604 | congédiements | — | — | 210415 |
 | 60605 | congédient | — | — | 159967 |
-| 60606 | congédier | — | — | 40842 |
+| 60606 | congédier | — | pecat | 40842 |
 | 60607 | congédiera | — | — | 292124 |
 | 60608 | congédiez | — | — | 298614 |
 | 60609 | congédié | — | — | 34238 |
@@ -658,7 +658,7 @@
 | 60646 | conjectural | — | — | 259200 |
 | 60647 | conjecturale | — | — | 170891 |
 | 60648 | conjecturales | — | — | 273658 |
-| 60649 | conjecture | — | — | 27201 |
+| 60649 | conjecture | — | tebakan | 27201 |
 | 60650 | conjecturent | — | — | 282661 |
 | 60651 | conjecturer | — | — | 98443 |
 | 60652 | conjectures | — | — | 36033 |
@@ -836,7 +836,7 @@
 | 60824 | connecterait | — | — | 248100 |
 | 60825 | connecteront | — | — | 182549 |
 | 60826 | connectes | — | — | 68030 |
-| 60827 | connecteur | — | — | 34239 |
+| 60827 | connecteur | — | dongkrak | 34239 |
 | 60828 | connecteurs | — | — | 41354 |
 | 60829 | connectez | — | — | 38432 |
 | 60830 | connecticut | — | — | 20882 |
@@ -967,8 +967,8 @@
 | 60955 | conquière | — | — | 222190 |
 | 60956 | conquièrent | — | — | 86193 |
 | 60957 | conquète | — | — | 163526 |
-| 60958 | conquérant | — | — | 17585 |
-| 60959 | conquérante | — | — | 47920 |
+| 60958 | conquérant | — | pemenang | 17585 |
+| 60959 | conquérante | — | pemenang | 47920 |
 | 60960 | conquérantes | — | — | 106574 |
 | 60961 | conquérants | — | — | 32110 |
 | 60962 | conquérir | — | menang | 8687 |
@@ -1159,7 +1159,7 @@
 | 61147 | conservatoire | — | — | 8688 |
 | 61148 | conservatoires | — | — | 29125 |
 | 61149 | conservatory | — | — | 153133 |
-| 61150 | conservatrice | — | — | 11539 |
+| 61150 | conservatrice | — | konservatif | 11539 |
 | 61151 | conservatrices | — | — | 26492 |
 | 61152 | conserve | — | kaleng | 4481 |
 | 61153 | conservent | — | — | 12317 |
@@ -1282,7 +1282,7 @@
 | 61270 | consista | — | — | 85231 |
 | 61271 | consistaient | — | — | 54595 |
 | 61272 | consistait | — | — | 14382 |
-| 61273 | consistance | — | — | 18353 |
+| 61273 | consistance | — | konsistensi | 18353 |
 | 61274 | consistances | — | — | 248102 |
 | 61275 | consistant | — | — | 10123 |
 | 61276 | consistante | — | — | 57191 |
@@ -1343,7 +1343,7 @@
 | 61331 | consolidait | — | — | 163527 |
 | 61332 | consolidant | — | — | 67288 |
 | 61333 | consolidated | — | — | 67289 |
-| 61334 | consolidation | — | — | 13312 |
+| 61334 | consolidation | — | konsolidasi | 13312 |
 | 61335 | consolidations | — | — | 105382 |
 | 61336 | consolide | — | — | 35148 |
 | 61337 | consolident | — | — | 69634 |
@@ -1417,7 +1417,7 @@
 | 61405 | consort | — | — | 44546 |
 | 61406 | consortia | — | — | 270652 |
 | 61407 | consortio | — | — | 186459 |
-| 61408 | consortium | — | — | 14619 |
+| 61408 | consortium | — | konsorsium | 14619 |
 | 61409 | consortiums | — | — | 76335 |
 | 61410 | consorts | — | — | 20886 |
 | 61411 | consorzio | — | — | 219740 |
@@ -1443,7 +1443,7 @@
 | 61431 | conspiratrices | — | — | 210421 |
 | 61432 | conspire | — | — | 73672 |
 | 61433 | conspirent | — | — | 89179 |
-| 61434 | conspirer | — | — | 70448 |
+| 61434 | conspirer | — | alur | 70448 |
 | 61435 | conspiré | — | — | 58530 |
 | 61436 | conspis | — | — | 194823 |
 | 61437 | conspuant | — | — | 292131 |
@@ -1552,7 +1552,7 @@
 | 61540 | consternés | — | — | 65799 |
 | 61541 | constestation | — | — | 285839 |
 | 61542 | consti | — | — | 143430 |
-| 61543 | constipation | — | — | 31267 |
+| 61543 | constipation | — | sembelit | 31267 |
 | 61544 | constipations | — | — | 182553 |
 | 61545 | constipe | — | — | 158291 |
 | 61546 | constiper | — | — | 264886 |
@@ -1564,7 +1564,7 @@
 | 61552 | constitua | — | — | 41360 |
 | 61553 | constituaient | — | — | 21807 |
 | 61554 | constituait | — | — | 13980 |
-| 61555 | constituant | — | — | 10496 |
+| 61555 | constituant | — | konstituen | 10496 |
 | 61556 | constituante | — | — | 12523 |
 | 61557 | constituantes | — | — | 57834 |
 | 61558 | constituants | — | — | 26493 |
@@ -1700,7 +1700,7 @@
 | 61688 | consulaires | — | — | 23365 |
 | 61689 | consular | — | — | 279601 |
 | 61690 | consularis | — | — | 232357 |
-| 61691 | consulat | — | — | 10124 |
+| 61691 | consulat | — | konsulat | 10124 |
 | 61692 | consulats | — | — | 35150 |
 | 61693 | consule | — | — | 105384 |
 | 61694 | consuls | — | — | 24773 |
@@ -1845,7 +1845,7 @@
 | 61833 | contaient | — | — | 276654 |
 | 61834 | contain | — | — | 170895 |
 | 61835 | contained | — | — | 131360 |
-| 61836 | container | — | — | 29521 |
+| 61836 | container | — | kontainer | 29521 |
 | 61837 | containers | — | — | 32526 |
 | 61838 | containeurs | — | — | 242827 |
 | 61839 | containing | — | — | 89182 |
@@ -1941,7 +1941,7 @@
 | 61929 | contendant | — | — | 285842 |
 | 61930 | contender | — | — | 143432 |
 | 61931 | contenders | — | — | 176760 |
-| 61932 | conteneur | — | — | 22721 |
+| 61932 | conteneur | — | kontainer | 22721 |
 | 61933 | conteneurisation | — | — | 188495 |
 | 61934 | conteneurisé | — | — | 248105 |
 | 61935 | conteneurisées | — | — | 292134 |
@@ -1991,7 +1991,7 @@
 | 61979 | contenus | — | — | 5144 |
 | 61980 | contenuto | — | — | 288974 |
 | 61981 | contenuz | — | — | 288975 |
-| 61982 | conter | — | — | 29941 |
+| 61982 | conter | — | menceritakan | 29941 |
 | 61983 | contera | — | — | 121689 |
 | 61984 | conterai | — | — | 135853 |
 | 61985 | contern | — | — | 194829 |
@@ -2047,7 +2047,7 @@
 | 62035 | contextualisé | — | — | 165318 |
 | 62036 | contextualisée | — | — | 137387 |
 | 62037 | contextualisées | — | — | 176761 |
-| 62038 | contextuel | — | — | 66536 |
+| 62038 | contextuel | — | kontekstual | 66536 |
 | 62039 | contextuelle | — | — | 62161 |
 | 62040 | contextuellement | — | — | 232358 |
 | 62041 | contextuelles | — | — | 83401 |
@@ -2214,7 +2214,7 @@
 | 62202 | contra | — | — | 31712 |
 | 62203 | contraceptif | — | — | 49625 |
 | 62204 | contraceptifs | — | — | 46775 |
-| 62205 | contraception | — | — | 15807 |
+| 62205 | contraception | — | kontrasepsi | 15807 |
 | 62206 | contraceptions | — | — | 137390 |
 | 62207 | contraceptive | — | — | 46227 |
 | 62208 | contraceptives | — | — | 68036 |
@@ -2228,7 +2228,7 @@
 | 62216 | contractants | — | — | 57836 |
 | 62217 | contracte | — | — | 29942 |
 | 62218 | contractent | — | — | 53288 |
-| 62219 | contracter | — | — | 19431 |
+| 62219 | contracter | — | kontrak | 19431 |
 | 62220 | contractera | — | — | 148178 |
 | 62221 | contracterait | — | — | 267708 |
 | 62222 | contracteront | — | — | 264894 |
@@ -2240,7 +2240,7 @@
 | 62228 | contractiles | — | — | 174768 |
 | 62229 | contractilité | — | — | 163532 |
 | 62230 | contracting | — | — | 131363 |
-| 62231 | contraction | — | — | 12526 |
+| 62231 | contraction | — | kontraksi | 12526 |
 | 62232 | contractions | — | — | 24065 |
 | 62233 | contractor | — | — | 138916 |
 | 62234 | contractors | — | — | 113961 |
@@ -2313,7 +2313,7 @@
 | 62301 | contrariants | — | — | 208163 |
 | 62302 | contrarie | — | — | 34243 |
 | 62303 | contrarient | — | — | 93215 |
-| 62304 | contrarier | — | — | 25449 |
+| 62304 | contrarier | — | menentang | 25449 |
 | 62305 | contrariera | — | — | 215029 |
 | 62306 | contrarierait | — | — | 167115 |
 | 62307 | contraries | — | — | 270655 |
@@ -2362,7 +2362,7 @@
 | 62350 | contrebalançant | — | — | 190605 |
 | 62351 | contrebande | — | — | 15064 |
 | 62352 | contrebandes | — | — | 208164 |
-| 62353 | contrebandier | — | — | 57837 |
+| 62353 | contrebandier | — | penyelundup | 57837 |
 | 62354 | contrebandiers | — | — | 38910 |
 | 62355 | contrebandière | — | — | 276659 |
 | 62356 | contrebas | — | — | 25451 |
@@ -2479,7 +2479,7 @@
 | 62467 | contrevaleur | — | — | 248106 |
 | 62468 | contrevenaient | — | — | 208166 |
 | 62469 | contrevenait | — | — | 134356 |
-| 62470 | contrevenant | — | — | 37450 |
+| 62470 | contrevenant | — | pelanggar | 37450 |
 | 62471 | contrevenante | — | — | 172823 |
 | 62472 | contrevenantes | — | — | 227246 |
 | 62473 | contrevenants | — | — | 36983 |
@@ -2583,7 +2583,7 @@
 | 62571 | controversial | — | — | 163536 |
 | 62572 | controversiste | — | — | 210431 |
 | 62573 | controversy | — | — | 138921 |
-| 62574 | controversé | — | — | 14385 |
+| 62574 | controversé | — | kontroversial | 14385 |
 | 62575 | controversée | — | — | 16792 |
 | 62576 | controversées | — | — | 32529 |
 | 62577 | controversés | — | — | 30801 |
@@ -2698,7 +2698,7 @@
 | 62686 | convecteurs | — | — | 128533 |
 | 62687 | convectif | — | — | 219750 |
 | 62688 | convectifs | — | — | 201385 |
-| 62689 | convection | — | — | 42939 |
+| 62689 | convection | — | konveksi | 42939 |
 | 62690 | convective | — | — | 167116 |
 | 62691 | convectives | — | — | 270657 |
 | 62692 | convegno | — | — | 128534 |
@@ -2716,7 +2716,7 @@
 | 62704 | convenez | — | — | 67291 |
 | 62705 | convenience | — | — | 117749 |
 | 62706 | convenient | — | — | 180632 |
-| 62707 | convenir | — | — | 14174 |
+| 62707 | convenir | — | berjanji | 14174 |
 | 62708 | convenons | — | — | 68038 |
 | 62709 | convent | — | — | 62829 |
 | 62710 | conventa | — | — | 295368 |
@@ -2726,7 +2726,7 @@
 | 62714 | conventionnalisme | — | — | 298627 |
 | 62715 | conventionnalité | — | — | 153139 |
 | 62716 | conventionnel | — | — | 14624 |
-| 62717 | conventionnelle | — | — | 13519 |
+| 62717 | conventionnelle | — | lurus | 13519 |
 | 62718 | conventionnellement | — | — | 79845 |
 | 62719 | conventionnelles | — | — | 20035 |
 | 62720 | conventionnels | — | — | 20036 |
@@ -2813,7 +2813,7 @@
 | 62801 | convertissant | — | — | 55249 |
 | 62802 | convertisse | — | — | 89185 |
 | 62803 | convertissent | — | — | 37453 |
-| 62804 | convertisseur | — | — | 34725 |
+| 62804 | convertisseur | — | pengubah | 34725 |
 | 62805 | convertisseurs | — | — | 50244 |
 | 62806 | convertissez | — | — | 90172 |
 | 62807 | convertissons | — | — | 288979 |
@@ -2851,7 +2851,7 @@
 | 62839 | conviennent | — | — | 14175 |
 | 62840 | conviens | — | — | 25807 |
 | 62841 | convient | — | — | 2805 |
-| 62842 | convier | — | — | 49626 |
+| 62842 | convier | — | mengundang | 49626 |
 | 62843 | conviera | — | — | 270659 |
 | 62844 | conviez | — | — | 180635 |
 | 62845 | convince | — | — | 264898 |
@@ -2887,7 +2887,7 @@
 | 62875 | convoitant | — | — | 141943 |
 | 62876 | convoite | — | — | 40335 |
 | 62877 | convoitent | — | — | 63506 |
-| 62878 | convoiter | — | — | 65801 |
+| 62878 | convoiter | — | mata | 65801 |
 | 62879 | convoiteras | — | — | 149817 |
 | 62880 | convoites | — | — | 184546 |
 | 62881 | convoitez | — | — | 132850 |
@@ -3070,7 +3070,7 @@
 | 63058 | coopérants | — | — | 78986 |
 | 63059 | coopérateur | — | — | 98452 |
 | 63060 | coopérateurs | — | — | 59267 |
-| 63061 | coopératif | — | — | 18358 |
+| 63061 | coopératif | — | koperasi | 18358 |
 | 63062 | coopératifs | — | — | 38438 |
 | 63063 | coopération | — | kerja sama | 2806 |
 | 63064 | coopérations | — | — | 35597 |
@@ -3091,13 +3091,13 @@
 | 63079 | coord | — | — | 72047 |
 | 63080 | coordinate | — | — | 285851 |
 | 63081 | coordinates | — | — | 111435 |
-| 63082 | coordinateur | — | — | 18624 |
+| 63082 | coordinateur | — | koordinator | 18624 |
 | 63083 | coordinateurs | — | — | 67294 |
 | 63084 | coordinating | — | — | 270661 |
 | 63085 | coordination | — | — | 6181 |
 | 63086 | coordinations | — | — | 62164 |
 | 63087 | coordinator | — | — | 143437 |
-| 63088 | coordinatrice | — | — | 37454 |
+| 63088 | coordinatrice | — | koordinator | 37454 |
 | 63089 | coordinatrices | — | — | 205907 |
 | 63090 | coordinence | — | — | 217386 |
 | 63091 | coordonateur | — | — | 143438 |
@@ -3105,9 +3105,9 @@
 | 63093 | coordonnaient | — | — | 234934 |
 | 63094 | coordonnait | — | — | 123088 |
 | 63095 | coordonnant | — | — | 72846 |
-| 63096 | coordonnateur | — | — | 25453 |
+| 63096 | coordonnateur | — | koordinator | 25453 |
 | 63097 | coordonnateurs | — | — | 72048 |
-| 63098 | coordonnatrice | — | — | 57196 |
+| 63098 | coordonnatrice | — | koordinator | 57196 |
 | 63099 | coordonne | — | — | 25454 |
 | 63100 | coordonnees | — | — | 146562 |
 | 63101 | coordonnent | — | — | 62831 |
@@ -3189,7 +3189,7 @@
 | 63177 | copieras | — | — | 248111 |
 | 63178 | copiers | — | — | 282678 |
 | 63179 | copies | — | — | 6932 |
-| 63180 | copieur | — | — | 65039 |
+| 63180 | copieur | — | peniru | 65039 |
 | 63181 | copieurs | — | — | 92156 |
 | 63182 | copieuse | — | — | 65040 |
 | 63183 | copieusement | — | — | 31714 |
@@ -3198,7 +3198,7 @@
 | 63186 | copiez | — | — | 70455 |
 | 63187 | copil | — | — | 131370 |
 | 63188 | copilotage | — | — | 292145 |
-| 63189 | copilote | — | — | 23366 |
+| 63189 | copilote | — | kopilot | 23366 |
 | 63190 | copilotes | — | — | 111436 |
 | 63191 | copiloté | — | — | 205908 |
 | 63192 | copin | — | — | 86199 |
@@ -3284,7 +3284,7 @@
 | 63272 | copropriete | — | — | 132852 |
 | 63273 | copropriétaire | — | — | 34251 |
 | 63274 | copropriétaires | — | — | 27938 |
-| 63275 | copropriété | — | — | 19139 |
+| 63275 | copropriété | — | kondominium | 19139 |
 | 63276 | copropriétés | — | — | 39371 |
 | 63277 | coprs | — | — | 140437 |
 | 63278 | coprésence | — | — | 215035 |
@@ -3357,14 +3357,14 @@
 | 63345 | coquetier | — | — | 144968 |
 | 63346 | coquetiers | — | — | 115222 |
 | 63347 | coquets | — | — | 134359 |
-| 63348 | coquette | — | — | 26160 |
+| 63348 | coquette | — | genit | 26160 |
 | 63349 | coquettement | — | — | 219755 |
 | 63350 | coquetterie | — | — | 50246 |
 | 63351 | coquetteries | — | — | 172831 |
 | 63352 | coquettes | — | — | 66540 |
 | 63353 | coqui | — | — | 190610 |
 | 63354 | coquihalla | — | — | 273673 |
-| 63355 | coquillage | — | — | 34728 |
+| 63355 | coquillage | — | kerang | 34728 |
 | 63356 | coquillages | — | — | 19735 |
 | 63357 | coquillard | — | — | 110244 |
 | 63358 | coquillards | — | — | 245459 |
@@ -3378,7 +3378,7 @@
 | 63366 | coquilliers | — | — | 134360 |
 | 63367 | coquillière | — | — | 199223 |
 | 63368 | coquimbo | — | — | 184549 |
-| 63369 | coquin | — | — | 14625 |
+| 63369 | coquin | — | bajingan | 14625 |
 | 63370 | coquine | — | — | 12918 |
 | 63371 | coquinerie | — | — | 190611 |
 | 63372 | coquineries | — | — | 163540 |
@@ -3395,7 +3395,7 @@
 | 63383 | coracoïde | — | — | 172832 |
 | 63384 | coradia | — | — | 212736 |
 | 63385 | coraf | — | — | 273674 |
-| 63386 | corail | — | — | 16544 |
+| 63386 | corail | — | karang | 16544 |
 | 63387 | corailleurs | — | — | 273675 |
 | 63388 | corails | — | — | 217387 |
 | 63389 | corajoud | — | — | 276664 |
@@ -3405,7 +3405,7 @@
 | 63393 | coraliens | — | — | 262024 |
 | 63394 | coraline | — | — | 59269 |
 | 63395 | coralli | — | — | 295371 |
-| 63396 | corallien | — | — | 69640 |
+| 63396 | corallien | — | karang | 69640 |
 | 63397 | corallienne | — | — | 137394 |
 | 63398 | coralliennes | — | — | 138922 |
 | 63399 | coralliens | — | — | 50832 |
@@ -3442,7 +3442,7 @@
 | 63430 | corbeaux | — | — | 21492 |
 | 63431 | corbehem | — | — | 172833 |
 | 63432 | corbeil | — | — | 18110 |
-| 63433 | corbeille | — | — | 21808 |
+| 63433 | corbeille | — | sampah | 21808 |
 | 63434 | corbeilles | — | — | 46235 |
 | 63435 | corbel | — | — | 119072 |
 | 63436 | corbelin | — | — | 234938 |
@@ -3501,7 +3501,7 @@
 | 63489 | corcyre | — | — | 115223 |
 | 63490 | cord | — | — | 50833 |
 | 63491 | corda | — | — | 61420 |
-| 63492 | cordage | — | — | 50834 |
+| 63492 | cordage | — | tali | 50834 |
 | 63493 | cordages | — | — | 34729 |
 | 63494 | cordata | — | — | 167122 |
 | 63495 | cordato | — | — | 242834 |
@@ -3538,7 +3538,7 @@
 | 63526 | cordia | — | — | 192689 |
 | 63527 | cordial | — | — | 39853 |
 | 63528 | cordiale | — | — | 36496 |
-| 63529 | cordialement | — | — | 11186 |
+| 63529 | cordialement | — | salam | 11186 |
 | 63530 | cordiales | — | — | 49036 |
 | 63531 | cordialité | — | — | 67297 |
 | 63532 | cordiaux | — | — | 73684 |
@@ -3630,7 +3630,7 @@
 | 63618 | coriacea | — | — | 229735 |
 | 63619 | coriaces | — | — | 38912 |
 | 63620 | corian | — | — | 186472 |
-| 63621 | coriandre | — | — | 32534 |
+| 63621 | coriandre | — | ketumbar | 32534 |
 | 63622 | coriaria | — | — | 276666 |
 | 63623 | coriat | — | — | 168999 |
 | 63624 | coric | — | — | 137396 |
@@ -3663,7 +3663,7 @@
 | 63651 | corisco | — | — | 192693 |
 | 63652 | coritiba | — | — | 178720 |
 | 63653 | corium | — | — | 137397 |
-| 63654 | cork | — | — | 45099 |
+| 63654 | cork | — | gabus | 45099 |
 | 63655 | corker | — | — | 201393 |
 | 63656 | corkscrew | — | — | 259223 |
 | 63657 | corky | — | — | 106582 |
@@ -3749,7 +3749,7 @@
 | 63737 | cornellier | — | — | 158302 |
 | 63738 | corneloup | — | — | 163543 |
 | 63739 | cornely | — | — | 262028 |
-| 63740 | cornemuse | — | — | 41911 |
+| 63740 | cornemuse | — | pipa | 41911 |
 | 63741 | cornemuses | — | — | 69643 |
 | 63742 | corner | — | — | 13316 |
 | 63743 | cornerback | — | — | 123090 |
@@ -3811,7 +3811,7 @@
 | 63799 | cornouillers | — | — | 227253 |
 | 63800 | cornouilles | — | — | 250908 |
 | 63801 | corns | — | — | 112659 |
-| 63802 | cornu | — | — | 34253 |
+| 63802 | cornu | — | bertanduk | 34253 |
 | 63803 | cornuaille | — | — | 264910 |
 | 63804 | cornuau | — | — | 163545 |
 | 63805 | cornucopia | — | — | 212739 |
@@ -3830,7 +3830,7 @@
 | 63818 | corny | — | — | 100764 |
 | 63819 | cornèbre | — | — | 279616 |
 | 63820 | corné | — | — | 87232 |
-| 63821 | cornée | — | — | 32535 |
+| 63821 | cornée | — | kornea | 32535 |
 | 63822 | cornéen | — | — | 115225 |
 | 63823 | cornéenne | — | — | 128541 |
 | 63824 | cornéennes | — | — | 128542 |
@@ -3885,7 +3885,7 @@
 | 63873 | coronel | — | — | 93222 |
 | 63874 | coronelle | — | — | 292152 |
 | 63875 | coronelli | — | — | 229737 |
-| 63876 | coroner | — | — | 35158 |
+| 63876 | coroner | — | koroner | 35158 |
 | 63877 | coroners | — | — | 161706 |
 | 63878 | corones | — | — | 186473 |
 | 63879 | coronet | — | — | 143442 |
@@ -4043,7 +4043,7 @@
 | 64031 | corrida | — | — | 23367 |
 | 64032 | corridas | — | — | 57841 |
 | 64033 | corrido | — | — | 267720 |
-| 64034 | corridor | — | — | 17345 |
+| 64034 | corridor | — | koridor | 17345 |
 | 64035 | corridors | — | — | 31274 |
 | 64036 | corrie | — | — | 87233 |
 | 64037 | corriente | — | — | 222213 |
@@ -4155,7 +4155,7 @@
 | 64143 | corrélat | — | — | 161709 |
 | 64144 | corrélatif | — | — | 159983 |
 | 64145 | corrélatifs | — | — | 219762 |
-| 64146 | corrélation | — | — | 12530 |
+| 64146 | corrélation | — | korelasi | 12530 |
 | 64147 | corrélations | — | — | 37946 |
 | 64148 | corrélative | — | — | 113971 |
 | 64149 | corrélativement | — | — | 75457 |
@@ -4433,9 +4433,9 @@
 | 64421 | cosmopolites | — | — | 47927 |
 | 64422 | cosmopolitique | — | — | 154796 |
 | 64423 | cosmopolitisme | — | — | 57842 |
-| 64424 | cosmos | — | — | 16793 |
+| 64424 | cosmos | — | kosmos | 16793 |
 | 64425 | cosmovision | — | — | 264916 |
-| 64426 | cosmétique | — | — | 21494 |
+| 64426 | cosmétique | — | kosmetik | 21494 |
 | 64427 | cosmétiques | — | — | 14628 |
 | 64428 | cosméto | — | — | 154797 |
 | 64429 | cosmétologie | — | — | 96293 |
@@ -4461,7 +4461,7 @@
 | 64449 | cossacks | — | — | 184556 |
 | 64450 | cossard | — | — | 163551 |
 | 64451 | cossart | — | — | 169003 |
-| 64452 | cosse | — | — | 32536 |
+| 64452 | cosse | — | polong | 32536 |
 | 64453 | cossec | — | — | 256423 |
 | 64454 | cosserat | — | — | 197050 |
 | 64455 | cosseron | — | — | 276673 |
@@ -4503,7 +4503,7 @@
 | 64491 | costanza | — | — | 73689 |
 | 64492 | costanzo | — | — | 117762 |
 | 64493 | costar | — | — | 109022 |
-| 64494 | costard | — | — | 18625 |
+| 64494 | costard | — | setelan | 18625 |
 | 64495 | costards | — | — | 55891 |
 | 64496 | costarica | — | — | 232376 |
 | 64497 | costaricain | — | — | 148189 |
@@ -4519,7 +4519,7 @@
 | 64507 | costata | — | — | 159991 |
 | 64508 | costatum | — | — | 279622 |
 | 64509 | costatus | — | — | 259230 |
-| 64510 | costaud | — | — | 18111 |
+| 64510 | costaud | — | tegar | 18111 |
 | 64511 | costaude | — | — | 128545 |
 | 64512 | costaudes | — | — | 192701 |
 | 64513 | costauds | — | — | 37948 |
@@ -4729,7 +4729,7 @@
 | 64717 | couac | — | — | 46239 |
 | 64718 | couach | — | — | 240160 |
 | 64719 | couacs | — | — | 55892 |
-| 64720 | couard | — | — | 76347 |
+| 64720 | couard | — | pengecut | 76347 |
 | 64721 | couarde | — | — | 121702 |
 | 64722 | couardise | — | — | 71253 |
 | 64723 | couards | — | — | 105395 |
@@ -4945,7 +4945,7 @@
 | 64933 | coulibaly | — | — | 24778 |
 | 64934 | coulier | — | — | 188518 |
 | 64935 | coulin | — | — | 154800 |
-| 64936 | coulis | — | — | 42455 |
+| 64936 | coulis | — | nat | 42455 |
 | 64937 | coulissage | — | — | 250916 |
 | 64938 | coulissant | — | — | 72849 |
 | 64939 | coulissante | — | — | 64266 |
@@ -5051,7 +5051,7 @@
 | 65039 | coupais | — | — | 84349 |
 | 65040 | coupait | — | — | 32538 |
 | 65041 | coupal | — | — | 113976 |
-| 65042 | coupant | — | — | 16546 |
+| 65042 | coupant | — | tajam | 16546 |
 | 65043 | coupante | — | — | 69647 |
 | 65044 | coupantes | — | — | 88234 |
 | 65045 | coupants | — | — | 87237 |
@@ -5073,7 +5073,7 @@
 | 65061 | couperais | — | — | 105396 |
 | 65062 | couperait | — | — | 67301 |
 | 65063 | couperas | — | — | 146575 |
-| 65064 | couperet | — | — | 43999 |
+| 65064 | couperet | — | kapak | 43999 |
 | 65065 | couperets | — | — | 146576 |
 | 65066 | couperez | — | — | 143449 |
 | 65067 | couperie | — | — | 212748 |
@@ -5317,7 +5317,7 @@
 | 65305 | courrière | — | — | 100775 |
 | 65306 | courrières | — | — | 96294 |
 | 65307 | courriériste | — | — | 229746 |
-| 65308 | courroie | — | — | 28334 |
+| 65308 | courroie | — | sabuk | 28334 |
 | 65309 | courroies | — | — | 45678 |
 | 65310 | courrons | — | — | 106593 |
 | 65311 | courront | — | — | 87241 |
@@ -5346,7 +5346,7 @@
 | 65334 | courses | — | — | 2505 |
 | 65335 | courset | — | — | 267732 |
 | 65336 | courseulles | — | — | 89193 |
-| 65337 | coursier | — | — | 31276 |
+| 65337 | coursier | — | kurir | 31276 |
 | 65338 | coursiers | — | — | 39858 |
 | 65339 | coursive | — | — | 75461 |
 | 65340 | coursives | — | — | 79852 |
@@ -5496,7 +5496,7 @@
 | 65484 | cousseau | — | — | 138929 |
 | 65485 | coussemaker | — | — | 194852 |
 | 65486 | coussergues | — | — | 151534 |
-| 65487 | coussin | — | — | 14388 |
+| 65487 | coussin | — | bantal | 14388 |
 | 65488 | coussinet | — | — | 72850 |
 | 65489 | coussinets | — | — | 43464 |
 | 65490 | coussins | — | — | 19738 |
@@ -5930,7 +5930,7 @@
 | 65918 | crachais | — | — | 141956 |
 | 65919 | crachait | — | — | 53945 |
 | 65920 | crachant | — | — | 47931 |
-| 65921 | crachat | — | — | 49044 |
+| 65921 | crachat | — | ludah | 49044 |
 | 65922 | crachats | — | — | 46785 |
 | 65923 | crache | — | — | 12131 |
 | 65924 | crachement | — | — | 282700 |
@@ -5947,7 +5947,7 @@
 | 65935 | cracheurs | — | — | 99576 |
 | 65936 | cracheuse | — | — | 242868 |
 | 65937 | crachez | — | — | 65049 |
-| 65938 | crachin | — | — | 83414 |
+| 65938 | crachin | — | gerimis | 83414 |
 | 65939 | crachoir | — | — | 100778 |
 | 65940 | crachoirs | — | — | 159997 |
 | 65941 | crachons | — | — | 250925 |
@@ -6089,7 +6089,7 @@
 | 66077 | cramponné | — | — | 119084 |
 | 66078 | cramponnée | — | — | 172855 |
 | 66079 | cramponnés | — | — | 176786 |
-| 66080 | crampons | — | — | 22728 |
+| 66080 | crampons | — | duri | 22728 |
 | 66081 | cramps | — | — | 182572 |
 | 66082 | crampton | — | — | 132863 |
 | 66083 | crampé | — | — | 212760 |
@@ -6142,7 +6142,7 @@
 | 66130 | crapahute | — | — | 224730 |
 | 66131 | crapahuter | — | — | 97383 |
 | 66132 | crapahuté | — | — | 219777 |
-| 66133 | crapaud | — | — | 22394 |
+| 66133 | crapaud | — | katak | 22394 |
 | 66134 | crapaudine | — | — | 144980 |
 | 66135 | crapauds | — | — | 40342 |
 | 66136 | crapeau | — | — | 170919 |
@@ -6156,7 +6156,7 @@
 | 66144 | crapouille | — | — | 273704 |
 | 66145 | crapouillot | — | — | 156603 |
 | 66146 | craps | — | — | 90182 |
-| 66147 | crapule | — | — | 42457 |
+| 66147 | crapule | — | bajingan | 42457 |
 | 66148 | crapulerie | — | — | 212761 |
 | 66149 | crapules | — | — | 46786 |
 | 66150 | crapuleuse | — | — | 109029 |
@@ -6246,7 +6246,7 @@
 | 66234 | crato | — | — | 199236 |
 | 66235 | craton | — | — | 151537 |
 | 66236 | cratyle | — | — | 190632 |
-| 66237 | cratère | — | — | 19145 |
+| 66237 | cratère | — | kawah | 19145 |
 | 66238 | cratères | — | — | 37459 |
 | 66239 | cratès | — | — | 163566 |
 | 66240 | crau | — | — | 44002 |
@@ -6260,7 +6260,7 @@
 | 66248 | cravan | — | — | 109030 |
 | 66249 | cravant | — | — | 125799 |
 | 66250 | cravat | — | — | 240175 |
-| 66251 | cravate | — | — | 10839 |
+| 66251 | cravate | — | dasi | 10839 |
 | 66252 | cravater | — | — | 289007 |
 | 66253 | cravates | — | — | 32117 |
 | 66254 | cravatte | — | — | 103081 |
@@ -6565,7 +6565,7 @@
 | 66553 | creva | — | — | 172858 |
 | 66554 | crevaient | — | — | 104223 |
 | 66555 | crevais | — | — | 117769 |
-| 66556 | crevaison | — | — | 38445 |
+| 66556 | crevaison | — | tusukan | 38445 |
 | 66557 | crevaisons | — | — | 78990 |
 | 66558 | crevait | — | — | 69654 |
 | 66559 | crevant | — | — | 50254 |
@@ -6586,7 +6586,7 @@
 | 66574 | crever | — | — | 6700 |
 | 66575 | crevera | — | — | 289012 |
 | 66576 | creves | — | — | 270682 |
-| 66577 | crevette | — | — | 24069 |
+| 66577 | crevette | — | udang | 24069 |
 | 66578 | crevettes | — | — | 14846 |
 | 66579 | crevettier | — | — | 232400 |
 | 66580 | crevettiers | — | — | 298668 |
@@ -6597,7 +6597,7 @@
 | 66585 | crevure | — | — | 90185 |
 | 66586 | crevures | — | — | 124399 |
 | 66587 | crevèrent | — | — | 248152 |
-| 66588 | crevé | — | — | 13522 |
+| 66588 | crevé | — | kempes | 13522 |
 | 66589 | crevée | — | — | 32955 |
 | 66590 | crevées | — | — | 138941 |
 | 66591 | crevés | — | — | 42458 |
@@ -6645,7 +6645,7 @@
 | 66633 | criblées | — | — | 131379 |
 | 66634 | criblés | — | — | 72060 |
 | 66635 | cribs | — | — | 222235 |
-| 66636 | cric | — | — | 52062 |
+| 66636 | cric | — | dongkrak | 52062 |
 | 66637 | crichton | — | — | 53947 |
 | 66638 | criciuma | — | — | 273707 |
 | 66639 | crick | — | — | 72854 |
@@ -6767,7 +6767,7 @@
 | 66755 | crique | — | — | 31720 |
 | 66756 | criquebeuf | — | — | 184568 |
 | 66757 | criques | — | — | 52065 |
-| 66758 | criquet | — | — | 49046 |
+| 66758 | criquet | — | belalang | 49046 |
 | 66759 | criquetot | — | — | 192715 |
 | 66760 | criquets | — | — | 44003 |
 | 66761 | criquette | — | — | 131380 |
@@ -6812,7 +6812,7 @@
 | 66800 | crispée | — | — | 69655 |
 | 66801 | crispées | — | — | 109033 |
 | 66802 | crispés | — | — | 73700 |
-| 66803 | criss | — | — | 40345 |
+| 66803 | criss | — | keris | 40345 |
 | 66804 | crissait | — | — | 224737 |
 | 66805 | crissant | — | — | 172860 |
 | 66806 | crisse | — | — | 37460 |
@@ -6990,8 +6990,8 @@
 | 66978 | croassent | — | — | 253634 |
 | 66979 | croasser | — | — | 222238 |
 | 66980 | croatan | — | — | 245480 |
-| 66981 | croate | — | — | 15557 |
-| 66982 | croates | — | — | 22115 |
+| 66981 | croate | — | kroasia | 15557 |
+| 66982 | croates | — | kroasia | 22115 |
 | 66983 | croatia | — | — | 113985 |
 | 66984 | croatian | — | — | 215057 |
 | 66985 | croatie | — | kroasia | 8546 |
@@ -7004,7 +7004,7 @@
 | 66992 | crochemore | — | — | 285886 |
 | 66993 | crocher | — | — | 267751 |
 | 66994 | croches | — | — | 49047 |
-| 66995 | crochet | — | — | 10131 |
+| 66995 | crochet | — | kait | 10131 |
 | 66996 | crochetage | — | — | 88241 |
 | 66997 | crochetan | — | — | 279641 |
 | 66998 | crochetant | — | — | 270686 |
@@ -7030,7 +7030,7 @@
 | 67018 | crocket | — | — | 224739 |
 | 67019 | crockett | — | — | 52691 |
 | 67020 | croco | — | — | 47934 |
-| 67021 | crocodile | — | — | 16549 |
+| 67021 | crocodile | — | buaya | 16549 |
 | 67022 | crocodiles | — | — | 23065 |
 | 67023 | crocodiliens | — | — | 117772 |
 | 67024 | crocodilus | — | — | 285887 |
@@ -7230,7 +7230,7 @@
 | 67218 | croquemitaines | — | — | 262056 |
 | 67219 | croquemort | — | — | 232404 |
 | 67220 | croquent | — | — | 106604 |
-| 67221 | croquer | — | — | 20039 |
+| 67221 | croquer | — | sketsa | 20039 |
 | 67222 | croques | — | — | 89203 |
 | 67223 | croquet | — | — | 65054 |
 | 67224 | croquets | — | — | 256443 |
@@ -7314,7 +7314,7 @@
 | 67302 | crotone | — | — | 82522 |
 | 67303 | crotoy | — | — | 78081 |
 | 67304 | crots | — | — | 229764 |
-| 67305 | crotte | — | — | 21810 |
+| 67305 | crotte | — | tahi | 21810 |
 | 67306 | crotter | — | — | 208192 |
 | 67307 | crottes | — | — | 24783 |
 | 67308 | crottet | — | — | 217418 |
@@ -7346,11 +7346,11 @@
 | 67334 | croulé | — | — | 161726 |
 | 67335 | crounch | — | — | 250935 |
 | 67336 | croup | — | — | 113988 |
-| 67337 | croupe | — | — | 34733 |
+| 67337 | croupe | — | tanjung | 34733 |
 | 67338 | croupes | — | — | 73703 |
 | 67339 | croupi | — | — | 144984 |
 | 67340 | croupie | — | — | 121716 |
-| 67341 | croupier | — | — | 55259 |
+| 67341 | croupier | — | bandar | 55259 |
 | 67342 | croupiers | — | — | 76352 |
 | 67343 | croupion | — | — | 51445 |
 | 67344 | croupions | — | — | 276707 |
@@ -7473,13 +7473,13 @@
 | 67461 | cru | — | mentah | 1286 |
 | 67462 | crua | — | — | 248160 |
 | 67463 | cruas | — | — | 95237 |
-| 67464 | cruauté | — | — | 12323 |
+| 67464 | cruauté | — | kejahatan | 12323 |
 | 67465 | cruautés | — | — | 64275 |
 | 67466 | cruce | — | — | 135876 |
 | 67467 | crucem | — | — | 285893 |
 | 67468 | cruces | — | — | 100784 |
 | 67469 | cruchaudet | — | — | 262059 |
-| 67470 | cruche | — | — | 26852 |
+| 67470 | cruche | — | kendi | 26852 |
 | 67471 | cruches | — | — | 60006 |
 | 67472 | cruchet | — | — | 224741 |
 | 67473 | cruchon | — | — | 131383 |
@@ -7502,7 +7502,7 @@
 | 67490 | crucifient | — | — | 163574 |
 | 67491 | crucifier | — | — | 41376 |
 | 67492 | crucifiez | — | — | 186498 |
-| 67493 | crucifix | — | — | 17087 |
+| 67493 | crucifix | — | salib | 17087 |
 | 67494 | crucifixion | — | — | 35606 |
 | 67495 | crucifixions | — | — | 128564 |
 | 67496 | crucifixus | — | — | 270690 |
@@ -7666,7 +7666,7 @@
 | 67654 | cryptogrammes | — | — | 215064 |
 | 67655 | cryptographe | — | — | 151545 |
 | 67656 | cryptographes | — | — | 172865 |
-| 67657 | cryptographie | — | — | 43468 |
+| 67657 | cryptographie | — | kriptografi | 43468 |
 | 67658 | cryptographique | — | — | 86216 |
 | 67659 | cryptographiques | — | — | 97390 |
 | 67660 | cryptologie | — | — | 96302 |
@@ -7843,10 +7843,10 @@
 | 67831 | crémage | — | — | 167137 |
 | 67832 | crémaillère | — | — | 27945 |
 | 67833 | crémaillères | — | — | 113989 |
-| 67834 | crémant | — | — | 60007 |
+| 67834 | crémant | — | sampanye | 60007 |
 | 67835 | crémants | — | — | 163576 |
 | 67836 | crémat | — | — | 273717 |
-| 67837 | crémation | — | — | 36990 |
+| 67837 | crémation | — | kremasi | 36990 |
 | 67838 | crémations | — | — | 137417 |
 | 67839 | crématoire | — | — | 75468 |
 | 67840 | crématoires | — | — | 84360 |
@@ -8062,7 +8062,7 @@
 | 68050 | cténophores | — | — | 222245 |
 | 68051 | ctésias | — | — | 153157 |
 | 68052 | ctésiphon | — | — | 120350 |
-| 68053 | cu | — | — | 18364 |
+| 68053 | cu | — | ki | 18364 |
 | 68054 | cua | — | — | 104231 |
 | 68055 | cuaderno | — | — | 298687 |
 | 68056 | cuadernos | — | — | 167142 |
@@ -8151,7 +8151,7 @@
 | 68139 | cucs | — | — | 182581 |
 | 68140 | cucu | — | — | 101934 |
 | 68141 | cucugnan | — | — | 178742 |
-| 68142 | cucul | — | — | 60009 |
+| 68142 | cucul | — | murahan | 60009 |
 | 68143 | cuculus | — | — | 250941 |
 | 68144 | cucumber | — | — | 186502 |
 | 68145 | cucumis | — | — | 194866 |
@@ -8319,7 +8319,7 @@
 | 68307 | cuisines | — | — | 13524 |
 | 68308 | cuisinette | — | — | 141964 |
 | 68309 | cuisinez | — | — | 62170 |
-| 68310 | cuisinier | — | — | 11361 |
+| 68310 | cuisinier | — | koki | 11361 |
 | 68311 | cuisiniere | — | — | 125813 |
 | 68312 | cuisiniers | — | — | 23716 |
 | 68313 | cuisiniste | — | — | 188544 |
@@ -8348,7 +8348,7 @@
 | 68336 | cuissy | — | — | 262067 |
 | 68337 | cuistax | — | — | 270701 |
 | 68338 | cuisto | — | — | 107821 |
-| 68339 | cuistot | — | — | 45681 |
+| 68339 | cuistot | — | koki | 45681 |
 | 68340 | cuistots | — | — | 79863 |
 | 68341 | cuistre | — | — | 99593 |
 | 68342 | cuistrerie | — | — | 273724 |
@@ -8366,7 +8366,7 @@
 | 68354 | cuivres | — | — | 26853 |
 | 68355 | cuivreux | — | — | 116502 |
 | 68356 | cuivrique | — | — | 234978 |
-| 68357 | cuivré | — | — | 52072 |
+| 68357 | cuivré | — | tembaga | 52072 |
 | 68358 | cuivrée | — | — | 72068 |
 | 68359 | cuivrées | — | — | 110262 |
 | 68360 | cuivrés | — | — | 103089 |
@@ -8413,7 +8413,7 @@
 | 68401 | culiacan | — | — | 176800 |
 | 68402 | culicidae | — | — | 279654 |
 | 68403 | culin | — | — | 264947 |
-| 68404 | culinaire | — | — | 13761 |
+| 68404 | culinaire | — | kuliner | 13761 |
 | 68405 | culinairement | — | — | 188545 |
 | 68406 | culinaires | — | — | 21191 |
 | 68407 | culinary | — | — | 165362 |
@@ -8512,7 +8512,7 @@
 | 68500 | cultivatrice | — | — | 143462 |
 | 68501 | cultive | — | — | 15559 |
 | 68502 | cultivent | — | — | 30363 |
-| 68503 | cultiver | — | — | 10671 |
+| 68503 | cultiver | — | budaya | 10671 |
 | 68504 | cultivera | — | — | 141965 |
 | 68505 | cultiveront | — | — | 256458 |
 | 68506 | cultives | — | — | 132874 |
@@ -8552,7 +8552,7 @@
 | 68540 | cultures | — | — | 3178 |
 | 68541 | culturespaces | — | — | 282725 |
 | 68542 | cultureux | — | — | 229779 |
-| 68543 | culturisme | — | — | 83422 |
+| 68543 | culturisme | — | binaraga | 83422 |
 | 68544 | culturiste | — | — | 81616 |
 | 68545 | culturistes | — | — | 125815 |
 | 68546 | culturo | — | — | 182583 |
@@ -8617,8 +8617,8 @@
 | 68605 | cumulonimbus | — | — | 92177 |
 | 68606 | cumuls | — | — | 58543 |
 | 68607 | cumulus | — | — | 41381 |
-| 68608 | cumulé | — | — | 20309 |
-| 68609 | cumulée | — | — | 34734 |
+| 68608 | cumulé | — | kumulatif | 20309 |
+| 68609 | cumulée | — | kumulatif | 34734 |
 | 68610 | cumulées | — | — | 42462 |
 | 68611 | cumulés | — | — | 31280 |
 | 68612 | cumène | — | — | 253648 |
@@ -8740,7 +8740,7 @@
 | 68728 | curci | — | — | 144989 |
 | 68729 | curcio | — | — | 229782 |
 | 68730 | curculio | — | — | 217428 |
-| 68731 | curcuma | — | — | 40348 |
+| 68731 | curcuma | — | kunyit | 40348 |
 | 68732 | curcumine | — | — | 146599 |
 | 68733 | curd | — | — | 86221 |
 | 68734 | curds | — | — | 279658 |
@@ -8828,7 +8828,7 @@
 | 68816 | currier | — | — | 229783 |
 | 68817 | curro | — | — | 176802 |
 | 68818 | curru | — | — | 289033 |
-| 68819 | curry | — | — | 14635 |
+| 68819 | curry | — | kari | 14635 |
 | 68820 | currys | — | — | 125817 |
 | 68821 | currywurst | — | — | 163581 |
 | 68822 | curs | — | — | 182588 |
@@ -9000,7 +9000,7 @@
 | 68988 | cuverie | — | — | 121723 |
 | 68989 | cuverville | — | — | 129970 |
 | 68990 | cuves | — | — | 21192 |
-| 68991 | cuvette | — | — | 18902 |
+| 68991 | cuvette | — | wastafel | 18902 |
 | 68992 | cuvettes | — | — | 60735 |
 | 68993 | cuvier | — | — | 36047 |
 | 68994 | cuvieri | — | — | 224761 |
@@ -9078,7 +9078,7 @@
 | 69066 | cyanosé | — | — | 224765 |
 | 69067 | cyanosée | — | — | 240199 |
 | 69068 | cyanuration | — | — | 224766 |
-| 69069 | cyanure | — | — | 26503 |
+| 69069 | cyanure | — | sianida | 26503 |
 | 69070 | cyanures | — | — | 156619 |
 | 69071 | cyanurique | — | — | 270706 |
 | 69072 | cyanus | — | — | 292204 |
@@ -9176,12 +9176,12 @@
 | 69164 | cycliquement | — | — | 174807 |
 | 69165 | cycliques | — | — | 39377 |
 | 69166 | cyclisation | — | — | 192725 |
-| 69167 | cyclisme | — | — | 10502 |
+| 69167 | cyclisme | — | sepeda | 10502 |
 | 69168 | cyclist | — | — | 178750 |
 | 69169 | cycliste | — | pesepeda | 7181 |
 | 69170 | cyclistes | — | — | 9155 |
 | 69171 | cyclists | — | — | 248179 |
-| 69172 | cyclo | — | — | 32544 |
+| 69172 | cyclo | — | becak | 32544 |
 | 69173 | cyclocross | — | — | 107827 |
 | 69174 | cyclodextrine | — | — | 279661 |
 | 69175 | cyclohexane | — | — | 158322 |
@@ -9429,11 +9429,11 @@
 | 69417 | câblées | — | — | 88250 |
 | 69418 | câblés | — | — | 72859 |
 | 69419 | câlice | — | — | 134385 |
-| 69420 | câlin | — | — | 13116 |
+| 69420 | câlin | — | pelukan | 13116 |
 | 69421 | câlina | — | — | 289038 |
 | 69422 | câlinant | — | — | 192731 |
 | 69423 | câline | — | — | 39378 |
-| 69424 | câliner | — | — | 55262 |
+| 69424 | câliner | — | berpelukan | 55262 |
 | 69425 | câlines | — | — | 124412 |
 | 69426 | câlinou | — | — | 234985 |
 | 69427 | câlins | — | — | 17590 |
@@ -9554,7 +9554,7 @@
 | 69542 | célebre | — | — | 86224 |
 | 69543 | célebrer | — | — | 172878 |
 | 69544 | célebres | — | — | 227297 |
-| 69545 | céleri | — | — | 33789 |
+| 69545 | céleri | — | seledri | 33789 |
 | 69546 | céleris | — | — | 132880 |
 | 69547 | célesta | — | — | 154834 |
 | 69548 | céleste | — | — | 8550 |
@@ -9711,7 +9711,7 @@
 | 69699 | céré | — | — | 51449 |
 | 69700 | céréa | — | — | 292211 |
 | 69701 | céréal | — | — | 203686 |
-| 69702 | céréale | — | — | 33790 |
+| 69702 | céréale | — | sereal | 33790 |
 | 69703 | céréales | — | sereal | 5763 |
 | 69704 | céréaliculture | — | — | 160018 |
 | 69705 | céréalier | — | — | 73709 |
@@ -9721,7 +9721,7 @@
 | 69709 | cérébelleuse | — | — | 135889 |
 | 69710 | cérébelleuses | — | — | 250965 |
 | 69711 | cérébelleux | — | — | 113997 |
-| 69712 | cérébral | — | — | 13117 |
+| 69712 | cérébral | — | berotak | 13117 |
 | 69713 | cérébrale | — | — | 9969 |
 | 69714 | cérébralement | — | — | 156629 |
 | 69715 | cérébrales | — | — | 18904 |
@@ -9817,7 +9817,7 @@
 | 69805 | côme | — | — | 26505 |
 | 69806 | cômme | — | — | 264956 |
 | 69807 | côn | — | — | 289044 |
-| 69808 | cône | — | — | 16038 |
+| 69808 | cône | — | kerucut | 16038 |
 | 69809 | cônes | — | — | 25813 |
 | 69810 | công | — | — | 106612 |
 | 69811 | cônique | — | — | 282741 |
@@ -9834,7 +9834,7 @@
 | 69822 | côtelés | — | — | 222259 |
 | 69823 | côter | — | — | 151555 |
 | 69824 | côtes | — | — | 3326 |
-| 69825 | côtier | — | — | 31282 |
+| 69825 | côtier | — | kelautan | 31282 |
 | 69826 | côtiers | — | — | 32546 |
 | 69827 | côtiser | — | — | 292213 |
 | 69828 | côtière | — | — | 17088 |
@@ -10251,7 +10251,7 @@
 | 70239 | dahleb | — | — | 148219 |
 | 70240 | dahlem | — | — | 174817 |
 | 70241 | dahlgren | — | — | 149856 |
-| 70242 | dahlia | — | — | 41386 |
+| 70242 | dahlia | — | dahlia | 41386 |
 | 70243 | dahlias | — | — | 77218 |
 | 70244 | dahlin | — | — | 210496 |
 | 70245 | dahlmann | — | — | 222263 |
@@ -10938,9 +10938,9 @@
 | 70926 | danseront | — | — | 106617 |
 | 70927 | danses | — | — | 9316 |
 | 70928 | dansette | — | — | 186520 |
-| 70929 | danseur | — | — | 13118 |
+| 70929 | danseur | — | penari | 13118 |
 | 70930 | danseurs | — | — | 10672 |
-| 70931 | danseuse | — | — | 10673 |
+| 70931 | danseuse | — | penari | 10673 |
 | 70932 | danseuses | — | — | 18367 |
 | 70933 | dansez | — | — | 40352 |
 | 70934 | dansiez | — | — | 215094 |
@@ -11416,7 +11416,7 @@
 | 71404 | dataset | — | — | 151565 |
 | 71405 | datasets | — | — | 250985 |
 | 71406 | datasheet | — | — | 253679 |
-| 71407 | datation | — | — | 20312 |
+| 71407 | datation | — | penanggalan | 20312 |
 | 71408 | datations | — | — | 64289 |
 | 71409 | datavisualisation | — | — | 201432 |
 | 71410 | dataviz | — | — | 176821 |
@@ -11456,7 +11456,7 @@
 | 71444 | datsyuk | — | — | 224791 |
 | 71445 | datta | — | — | 178768 |
 | 71446 | dattaquer | — | — | 273753 |
-| 71447 | datte | — | — | 52081 |
+| 71447 | datte | — | kurma | 52081 |
 | 71448 | dattendre | — | — | 182607 |
 | 71449 | dattente | — | — | 190661 |
 | 71450 | dattention | — | — | 203695 |
@@ -13030,7 +13030,7 @@
 | 73018 | delhalle | — | — | 262108 |
 | 73019 | delhaye | — | — | 107849 |
 | 73020 | delhez | — | — | 210522 |
-| 73021 | delhi | — | — | 16290 |
+| 73021 | delhi | — | delhi | 16290 |
 | 73022 | delhom | — | — | 224812 |
 | 73023 | delhommais | — | — | 276763 |
 | 73024 | delhomme | — | — | 117789 |
@@ -13345,9 +13345,9 @@
 | 73333 | demanderons | — | — | 44016 |
 | 73334 | demanderont | — | — | 27218 |
 | 73335 | demandes | — | — | 1979 |
-| 73336 | demandeur | — | — | 13325 |
+| 73336 | demandeur | — | penggugat | 13325 |
 | 73337 | demandeurs | — | — | 8694 |
-| 73338 | demandeuse | — | — | 88261 |
+| 73338 | demandeuse | — | penggugat | 88261 |
 | 73339 | demandeuses | — | — | 120378 |
 | 73340 | demandez | — | — | 5033 |
 | 73341 | demandiez | — | — | 49057 |
@@ -14278,7 +14278,7 @@
 | 74266 | derval | — | — | 83439 |
 | 74267 | dervallières | — | — | 154870 |
 | 74268 | dervaux | — | — | 128590 |
-| 74269 | derviche | — | — | 85267 |
+| 74269 | derviche | — | darwis | 85267 |
 | 74270 | derviches | — | — | 80741 |
 | 74271 | dervieux | — | — | 232461 |
 | 74272 | derville | — | — | 91214 |
@@ -14377,7 +14377,7 @@
 | 74365 | descendance | — | — | 15814 |
 | 74366 | descendances | — | — | 99622 |
 | 74367 | descendant | — | keturunan | 8695 |
-| 74368 | descendante | — | — | 21505 |
+| 74368 | descendante | — | keturunan | 21505 |
 | 74369 | descendantes | — | — | 55911 |
 | 74370 | descendants | — | — | 7971 |
 | 74371 | descende | — | — | 30821 |
@@ -14928,7 +14928,7 @@
 | 74916 | desséchants | — | — | 212825 |
 | 74917 | desséchement | — | — | 253712 |
 | 74918 | dessécher | — | — | 65077 |
-| 74919 | desséché | — | — | 55275 |
+| 74919 | desséché | — | kering | 55275 |
 | 74920 | desséchée | — | — | 62862 |
 | 74921 | desséchées | — | — | 81641 |
 | 74922 | desséchés | — | — | 75486 |
@@ -14985,7 +14985,7 @@
 | 74973 | destitue | — | — | 97410 |
 | 74974 | destituent | — | — | 253714 |
 | 74975 | destituer | — | — | 37962 |
-| 74976 | destitution | — | — | 18908 |
+| 74976 | destitution | — | pemakzulan | 18908 |
 | 74977 | destitutions | — | — | 227353 |
 | 74978 | destitué | — | — | 25464 |
 | 74979 | destituée | — | — | 71285 |
@@ -15011,14 +15011,14 @@
 | 74999 | destrousse | — | — | 245554 |
 | 75000 | destroy | — | — | 53958 |
 | 75001 | destroyed | — | — | 137466 |
-| 75002 | destroyer | — | — | 41393 |
+| 75002 | destroyer | — | perusak | 41393 |
 | 75003 | destroyers | — | — | 53959 |
 | 75004 | destroying | — | — | 235046 |
 | 75005 | destroys | — | — | 267830 |
 | 75006 | destru | — | — | 232468 |
 | 75007 | destruc | — | — | 267831 |
 | 75008 | destruct | — | — | 160060 |
-| 75009 | destructeur | — | — | 17836 |
+| 75009 | destructeur | — | perusak | 17836 |
 | 75010 | destructeurs | — | — | 31725 |
 | 75011 | destructible | — | — | 178795 |
 | 75012 | destructibles | — | — | 163618 |
@@ -15031,7 +15031,7 @@
 | 75019 | destructivité | — | — | 163619 |
 | 75020 | destructo | — | — | 265011 |
 | 75021 | destructor | — | — | 182645 |
-| 75022 | destructrice | — | — | 26508 |
+| 75022 | destructrice | — | perusak | 26508 |
 | 75023 | destructrices | — | — | 43477 |
 | 75024 | destructuration | — | — | 227355 |
 | 75025 | destructuré | — | — | 256531 |
@@ -15596,7 +15596,7 @@
 | 75584 | dextrogyre | — | — | 145035 |
 | 75585 | dextrométhorphane | — | — | 229849 |
 | 75586 | dextrose | — | — | 100813 |
-| 75587 | dextérité | — | — | 29965 |
+| 75587 | dextérité | — | ketangkasan | 29965 |
 | 75588 | dey | — | — | 37470 |
 | 75589 | deya | — | — | 251028 |
 | 75590 | deydier | — | — | 103114 |
@@ -15875,7 +15875,7 @@
 | 75863 | diagoras | — | — | 167189 |
 | 75864 | diagram | — | — | 142000 |
 | 75865 | diagramma | — | — | 253722 |
-| 75866 | diagramme | — | — | 17354 |
+| 75866 | diagramme | — | diagram | 17354 |
 | 75867 | diagrammes | — | — | 27953 |
 | 75868 | diagrams | — | — | 206007 |
 | 75869 | diagraphie | — | — | 227360 |
@@ -15945,7 +15945,7 @@
 | 75933 | dialyseur | — | — | 285981 |
 | 75934 | dialysé | — | — | 201465 |
 | 75935 | dialysés | — | — | 222321 |
-| 75936 | diam | — | — | 40358 |
+| 75936 | diam | — | bebatuan | 40358 |
 | 75937 | diam's | — | — | 68815 |
 | 75938 | diama | — | — | 174860 |
 | 75939 | diamagnétique | — | — | 229852 |
@@ -16020,7 +16020,7 @@
 | 76008 | diaphonie | — | — | 163628 |
 | 76009 | diaphorétique | — | — | 199296 |
 | 76010 | diaphragmatique | — | — | 117806 |
-| 76011 | diaphragme | — | — | 30823 |
+| 76011 | diaphragme | — | diafragma | 30823 |
 | 76012 | diaphragmes | — | — | 110290 |
 | 76013 | diaphysaire | — | — | 248256 |
 | 76014 | diaphyse | — | — | 156679 |
@@ -16053,7 +16053,7 @@
 | 76041 | diarville | — | — | 237652 |
 | 76042 | diary | — | — | 54623 |
 | 76043 | dias | — | — | 36053 |
-| 76044 | diaspora | — | — | 15562 |
+| 76044 | diaspora | — | diaspora | 15562 |
 | 76045 | diasporas | — | — | 65078 |
 | 76046 | diaspore | — | — | 279755 |
 | 76047 | diasporique | — | — | 203740 |
@@ -16187,7 +16187,7 @@
 | 76175 | dictaphone | — | — | 63538 |
 | 76176 | dictaphones | — | — | 251034 |
 | 76177 | dictat | — | — | 111488 |
-| 76178 | dictateur | — | — | 10505 |
+| 76178 | dictateur | — | diktator | 10505 |
 | 76179 | dictateurs | — | — | 25121 |
 | 76180 | dictator | — | — | 116524 |
 | 76181 | dictatorial | — | — | 40861 |
@@ -16208,7 +16208,7 @@
 | 76196 | dicteront | — | — | 165413 |
 | 76197 | dictes | — | — | 124442 |
 | 76198 | dictez | — | — | 156682 |
-| 76199 | diction | — | — | 31290 |
+| 76199 | diction | — | diksi | 31290 |
 | 76200 | dictionaire | — | — | 148251 |
 | 76201 | dictionaries | — | — | 210552 |
 | 76202 | dictionarium | — | — | 206011 |
@@ -16219,7 +16219,7 @@
 | 76207 | dictions | — | — | 237656 |
 | 76208 | dictis | — | — | 262138 |
 | 76209 | dicto | — | — | 270791 |
-| 76210 | dicton | — | — | 22741 |
+| 76210 | dicton | — | pepatah | 22741 |
 | 76211 | dictons | — | — | 49061 |
 | 76212 | dictum | — | — | 170978 |
 | 76213 | dictus | — | — | 186548 |
@@ -16562,7 +16562,7 @@
 | 76550 | différenciante | — | — | 199299 |
 | 76551 | différenciants | — | — | 219863 |
 | 76552 | différenciateur | — | — | 184627 |
-| 76553 | différenciation | — | — | 19154 |
+| 76553 | différenciation | — | turunan | 19154 |
 | 76554 | différenciations | — | — | 112721 |
 | 76555 | différencie | — | — | 17837 |
 | 76556 | différencient | — | — | 38931 |
@@ -16575,7 +16575,7 @@
 | 76563 | différenciée | — | — | 39384 |
 | 76564 | différenciées | — | — | 45692 |
 | 76565 | différenciés | — | — | 41927 |
-| 76566 | différend | — | — | 15077 |
+| 76566 | différend | — | perselisihan | 15077 |
 | 76567 | différends | — | — | 16552 |
 | 76568 | différens | — | — | 111489 |
 | 76569 | différent | — | beda | 1723 |
@@ -16585,11 +16585,11 @@
 | 76573 | différentiables | — | — | 184628 |
 | 76574 | différentialisme | — | — | 229862 |
 | 76575 | différentialiste | — | — | 186551 |
-| 76576 | différentiation | — | — | 67333 |
+| 76576 | différentiation | — | turunan | 67333 |
 | 76577 | différentiations | — | — | 292302 |
 | 76578 | différentie | — | — | 232482 |
 | 76579 | différentiel | — | — | 16292 |
-| 76580 | différentielle | — | — | 27954 |
+| 76580 | différentielle | — | diferensial | 27954 |
 | 76581 | différentiellement | — | — | 248264 |
 | 76582 | différentielles | — | — | 41398 |
 | 76583 | différentiels | — | — | 52091 |
@@ -16642,7 +16642,7 @@
 | 76630 | digestibles | — | — | 161786 |
 | 76631 | digestif | — | — | 17596 |
 | 76632 | digestifs | — | — | 32552 |
-| 76633 | digestion | — | — | 18369 |
+| 76633 | digestion | — | pencernaan | 18369 |
 | 76634 | digestions | — | — | 172943 |
 | 76635 | digestive | — | — | 36519 |
 | 76636 | digestives | — | — | 43481 |
@@ -16858,7 +16858,7 @@
 | 76846 | diligemment | — | — | 127172 |
 | 76847 | diligence | — | — | 19447 |
 | 76848 | diligences | — | — | 49064 |
-| 76849 | diligent | — | — | 68070 |
+| 76849 | diligent | — | rajin | 68070 |
 | 76850 | diligente | — | — | 68817 |
 | 76851 | diligenter | — | — | 80747 |
 | 76852 | diligentes | — | — | 186553 |
@@ -17042,7 +17042,7 @@
 | 77030 | dinant | — | — | 33378 |
 | 77031 | dinantais | — | — | 161792 |
 | 77032 | dinantaise | — | — | 253729 |
-| 77033 | dinar | — | — | 59298 |
+| 77033 | dinar | — | dinar | 59298 |
 | 77034 | dinara | — | — | 167198 |
 | 77035 | dinard | — | — | 41929 |
 | 77036 | dinardo | — | — | 194935 |
@@ -17120,7 +17120,7 @@
 | 77108 | dinons | — | — | 237671 |
 | 77109 | dinos | — | — | 53966 |
 | 77110 | dinosaur | — | — | 104262 |
-| 77111 | dinosaure | — | — | 16293 |
+| 77111 | dinosaure | — | dinosaurus | 16293 |
 | 77112 | dinosaures | — | — | 13766 |
 | 77113 | dinosauriens | — | — | 273825 |
 | 77114 | dinosaurs | — | — | 165420 |
@@ -17248,7 +17248,7 @@
 | 77236 | dioxide | — | — | 145047 |
 | 77237 | dioxine | — | — | 73737 |
 | 77238 | dioxines | — | — | 79021 |
-| 77239 | dioxyde | — | — | 19749 |
+| 77239 | dioxyde | — | dioksida | 19749 |
 | 77240 | dioxydes | — | — | 285994 |
 | 77241 | dioxygène | — | — | 87277 |
 | 77242 | dioïque | — | — | 120393 |
@@ -17533,15 +17533,15 @@
 | 77521 | discernait | — | — | 192811 |
 | 77522 | discernant | — | — | 203755 |
 | 77523 | discerne | — | — | 62865 |
-| 77524 | discernement | — | — | 15815 |
+| 77524 | discernement | — | wawasan | 15815 |
 | 77525 | discernements | — | — | 295558 |
 | 77526 | discernent | — | — | 149896 |
-| 77527 | discerner | — | — | 24455 |
+| 77527 | discerner | — | kata | 24455 |
 | 77528 | discernez | — | — | 262157 |
 | 77529 | discernons | — | — | 227378 |
 | 77530 | discerné | — | — | 125855 |
 | 77531 | discharge | — | — | 131436 |
-| 77532 | disciple | — | — | 12137 |
+| 77532 | disciple | — | murid | 12137 |
 | 77533 | disciples | — | — | 10309 |
 | 77534 | disciplina | — | — | 132906 |
 | 77535 | disciplinaire | — | — | 16044 |
@@ -17569,7 +17569,7 @@
 | 77557 | discogs | — | — | 178804 |
 | 77558 | discolor | — | — | 203757 |
 | 77559 | disconnect | — | — | 156689 |
-| 77560 | discontinu | — | — | 65843 |
+| 77560 | discontinu | — | rusak | 65843 |
 | 77561 | discontinuation | — | — | 219872 |
 | 77562 | discontinue | — | — | 51456 |
 | 77563 | discontinuer | — | — | 40862 |
@@ -17582,7 +17582,7 @@
 | 77570 | disconviens | — | — | 172950 |
 | 77571 | disconvient | — | — | 256557 |
 | 77572 | discord | — | — | 24077 |
-| 77573 | discordance | — | — | 68072 |
+| 77573 | discordance | — | hiatus | 68072 |
 | 77574 | discordances | — | — | 117816 |
 | 77575 | discordant | — | — | 117817 |
 | 77576 | discordante | — | — | 78105 |
@@ -18044,7 +18044,7 @@
 | 78032 | disquaire | — | — | 56563 |
 | 78033 | disquaires | — | — | 63542 |
 | 78034 | disqualifiant | — | — | 148261 |
-| 78035 | disqualification | — | — | 36056 |
+| 78035 | disqualification | — | diskualifikasi | 36056 |
 | 78036 | disqualifications | — | — | 170996 |
 | 78037 | disqualifie | — | — | 60021 |
 | 78038 | disqualifient | — | — | 138998 |
@@ -18125,7 +18125,7 @@
 | 78113 | dissimulant | — | — | 46266 |
 | 78114 | dissimulateur | — | — | 188603 |
 | 78115 | dissimulateurs | — | — | 273830 |
-| 78116 | dissimulation | — | — | 24081 |
+| 78116 | dissimulation | — | kerahasiaan | 24081 |
 | 78117 | dissimulations | — | — | 88280 |
 | 78118 | dissimule | — | — | 27580 |
 | 78119 | dissimulent | — | — | 50862 |
@@ -18388,7 +18388,7 @@
 | 78376 | distrairait | — | — | 253738 |
 | 78377 | distraire | — | — | 15566 |
 | 78378 | distrais | — | — | 182667 |
-| 78379 | distrait | — | — | 19751 |
+| 78379 | distrait | — | ceroboh | 19751 |
 | 78380 | distraite | — | — | 41405 |
 | 78381 | distraitement | — | — | 75496 |
 | 78382 | distraites | — | — | 135935 |
@@ -18535,7 +18535,7 @@
 | 78523 | divergeait | — | — | 253740 |
 | 78524 | divergeant | — | — | 95276 |
 | 78525 | divergeants | — | — | 210567 |
-| 78526 | divergence | — | — | 19158 |
+| 78526 | divergence | — | jurang | 19158 |
 | 78527 | divergences | — | — | 12925 |
 | 78528 | divergens | — | — | 222340 |
 | 78529 | divergent | — | — | 21511 |
@@ -18556,7 +18556,7 @@
 | 78544 | diversi | — | — | 123154 |
 | 78545 | diversidad | — | — | 267859 |
 | 78546 | diversifiant | — | — | 74596 |
-| 78547 | diversification | — | — | 16046 |
+| 78547 | diversification | — | diversifikasi | 16046 |
 | 78548 | diversifications | — | — | 146660 |
 | 78549 | diversifie | — | — | 42959 |
 | 78550 | diversifient | — | — | 68824 |
@@ -18654,7 +18654,7 @@
 | 78642 | diviserons | — | — | 224855 |
 | 78643 | diviseront | — | — | 178815 |
 | 78644 | divises | — | — | 97422 |
-| 78645 | diviseur | — | — | 44577 |
+| 78645 | diviseur | — | pembagi | 44577 |
 | 78646 | diviseurs | — | — | 63547 |
 | 78647 | divisez | — | — | 58571 |
 | 78648 | divisi | — | — | 292322 |
@@ -18689,14 +18689,14 @@
 | 78677 | divorced | — | — | 208286 |
 | 78678 | divorcee | — | — | 215160 |
 | 78679 | divorcent | — | — | 36058 |
-| 78680 | divorcer | — | — | 23389 |
+| 78680 | divorcer | — | perceraian | 23389 |
 | 78681 | divorcera | — | — | 130016 |
 | 78682 | divorceront | — | — | 256565 |
 | 78683 | divorces | — | — | 27956 |
 | 78684 | divorcez | — | — | 174871 |
 | 78685 | divorcèrent | — | — | 227383 |
-| 78686 | divorcé | — | — | 18372 |
-| 78687 | divorcée | — | — | 26867 |
+| 78686 | divorcé | — | bercerai | 18372 |
+| 78687 | divorcée | — | bercerai | 26867 |
 | 78688 | divorcées | — | — | 59301 |
 | 78689 | divorcés | — | — | 24460 |
 | 78690 | divorça | — | — | 148264 |
@@ -18869,7 +18869,7 @@
 | 78857 | djebel | — | — | 38456 |
 | 78858 | djebels | — | — | 194941 |
 | 78859 | djedda | — | — | 170998 |
-| 78860 | djeddah | — | — | 70479 |
+| 78860 | djeddah | — | jeddah | 70479 |
 | 78861 | djedid | — | — | 203769 |
 | 78862 | djedje | — | — | 137480 |
 | 78863 | djel | — | — | 270819 |
@@ -18936,7 +18936,7 @@
 | 78924 | djidji | — | — | 100824 |
 | 78925 | djief | — | — | 276825 |
 | 78926 | djigui | — | — | 267867 |
-| 78927 | djihad | — | — | 18373 |
+| 78927 | djihad | — | jihad | 18373 |
 | 78928 | djihadisme | — | — | 40866 |
 | 78929 | djihadiste | — | — | 19159 |
 | 78930 | djihadistes | — | — | 10134 |
@@ -18953,7 +18953,7 @@
 | 78941 | djin | — | — | 154884 |
 | 78942 | djing | — | — | 135938 |
 | 78943 | djingo | — | — | 289123 |
-| 78944 | djinn | — | — | 48510 |
+| 78944 | djinn | — | jin | 48510 |
 | 78945 | djinnit | — | — | 176886 |
 | 78946 | djinns | — | — | 59302 |
 | 78947 | djins | — | — | 201479 |
@@ -19125,7 +19125,7 @@
 | 79113 | docherty | — | — | 174877 |
 | 79114 | dochier | — | — | 289126 |
 | 79115 | doci | — | — | 295578 |
-| 79116 | docile | — | — | 24461 |
+| 79116 | docile | — | patuh | 24461 |
 | 79117 | docilement | — | — | 64308 |
 | 79118 | dociles | — | — | 39875 |
 | 79119 | docilité | — | — | 57864 |
@@ -19215,7 +19215,7 @@
 | 79203 | documente | — | — | 44028 |
 | 79204 | documented | — | — | 232498 |
 | 79205 | documentent | — | — | 92212 |
-| 79206 | documenter | — | — | 24083 |
+| 79206 | documenter | — | dokumen | 24083 |
 | 79207 | documentes | — | — | 222343 |
 | 79208 | documenteur | — | — | 190723 |
 | 79209 | documentez | — | — | 229883 |
@@ -19256,7 +19256,7 @@
 | 79244 | dodik | — | — | 217512 |
 | 79245 | dodin | — | — | 104276 |
 | 79246 | dodji | — | — | 286015 |
-| 79247 | dodo | — | — | 14192 |
+| 79247 | dodo | — | dadah | 14192 |
 | 79248 | dodoens | — | — | 237682 |
 | 79249 | dodoma | — | — | 222344 |
 | 79250 | dodon | — | — | 128613 |
@@ -19360,7 +19360,7 @@
 | 79348 | doigtage | — | — | 219884 |
 | 79349 | doigte | — | — | 80758 |
 | 79350 | doigtent | — | — | 227389 |
-| 79351 | doigter | — | — | 70481 |
+| 79351 | doigter | — | jari | 70481 |
 | 79352 | doigtier | — | — | 259373 |
 | 79353 | doigts | — | — | 2116 |
 | 79354 | doigté | — | — | 39876 |
@@ -19394,7 +19394,7 @@
 | 79382 | dojd | — | — | 174880 |
 | 79383 | doji | — | — | 194944 |
 | 79384 | dojima | — | — | 256573 |
-| 79385 | dojo | — | — | 34276 |
+| 79385 | dojo | — | dojo | 34276 |
 | 79386 | dojos | — | — | 134445 |
 | 79387 | dok | — | — | 91226 |
 | 79388 | doka | — | — | 262171 |
@@ -19540,7 +19540,7 @@
 | 79528 | dom | — | — | 7307 |
 | 79529 | doma | — | — | 92213 |
 | 79530 | domac | — | — | 121769 |
-| 79531 | domage | — | — | 64310 |
+| 79531 | domage | — | tol | 64310 |
 | 79532 | domages | — | — | 192827 |
 | 79533 | domagoj | — | — | 171003 |
 | 79534 | domai | — | — | 262172 |
@@ -19597,7 +19597,7 @@
 | 79585 | domesticité | — | — | 85281 |
 | 79586 | domesticus | — | — | 151603 |
 | 79587 | domestique | — | — | 6594 |
-| 79588 | domestiquer | — | — | 72095 |
+| 79588 | domestiquer | — | menjinakkan | 72095 |
 | 79589 | domestiques | — | — | 7308 |
 | 79590 | domestiqué | — | — | 59304 |
 | 79591 | domestiquée | — | — | 96350 |
@@ -19607,7 +19607,7 @@
 | 79595 | domfront | — | — | 74599 |
 | 79596 | domfrontais | — | — | 240300 |
 | 79597 | domhnall | — | — | 160075 |
-| 79598 | domi | — | — | 47394 |
+| 79598 | domi | — | atas | 47394 |
 | 79599 | domic | — | — | 227391 |
 | 79600 | domicil | — | — | 201482 |
 | 79601 | domicile | — | — | 1654 |
@@ -19695,7 +19695,7 @@
 | 79683 | domino's | — | — | 62189 |
 | 79684 | dominois | — | — | 292330 |
 | 79685 | dominons | — | — | 163656 |
-| 79686 | dominos | — | — | 32974 |
+| 79686 | dominos | — | domino | 32974 |
 | 79687 | dominque | — | — | 279794 |
 | 79688 | dominum | — | — | 98516 |
 | 79689 | dominus | — | — | 40868 |
@@ -19753,7 +19753,7 @@
 | 79741 | domptant | — | — | 178819 |
 | 79742 | dompte | — | — | 81657 |
 | 79743 | domptent | — | — | 184651 |
-| 79744 | dompter | — | — | 31298 |
+| 79744 | dompter | — | menjinakkan | 31298 |
 | 79745 | dompteur | — | — | 54631 |
 | 79746 | dompteurs | — | — | 106651 |
 | 79747 | dompteuse | — | — | 167216 |
@@ -19809,7 +19809,7 @@
 | 79797 | donatella | — | — | 70484 |
 | 79798 | donatelli | — | — | 206038 |
 | 79799 | donatello | — | — | 72097 |
-| 79800 | donateur | — | — | 23080 |
+| 79800 | donateur | — | donor | 23080 |
 | 79801 | donateurs | — | — | 14857 |
 | 79802 | donath | — | — | 240303 |
 | 79803 | donati | — | — | 71301 |
@@ -19957,7 +19957,7 @@
 | 79945 | donnery | — | — | 165435 |
 | 79946 | donnes | — | — | 6187 |
 | 79947 | donnet | — | — | 81658 |
-| 79948 | donneur | — | — | 13997 |
+| 79948 | donneur | — | donor | 13997 |
 | 79949 | donneurs | — | — | 16807 |
 | 79950 | donneuse | — | — | 52095 |
 | 79951 | donneuses | — | — | 107872 |
@@ -20004,7 +20004,7 @@
 | 79992 | dontje | — | — | 121771 |
 | 79993 | dontnod | — | — | 153213 |
 | 79994 | donum | — | — | 120401 |
-| 79995 | donut | — | — | 52710 |
+| 79995 | donut | — | donat | 52710 |
 | 79996 | donuts | — | — | 38936 |
 | 79997 | donville | — | — | 184653 |
 | 79998 | donwahi | — | — | 289137 |

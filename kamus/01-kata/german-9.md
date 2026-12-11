@@ -13,7 +13,7 @@
 | 160001 | faulgase | — | — | 444069 |
 | 160002 | faulhaber | — | — | 77418 |
 | 160003 | faulhabers | — | — | 468045 |
-| 160004 | faulheit | — | — | 20756 |
+| 160004 | faulheit | — | kemalasan | 20756 |
 | 160005 | faulhorn | — | — | 540722 |
 | 160006 | faulig | — | — | 143491 |
 | 160007 | faulige | — | — | 155883 |
@@ -125,7 +125,7 @@
 | 160113 | faustregeln | — | — | 147517 |
 | 160114 | fausts | — | — | 139590 |
 | 160115 | faustsage | — | — | 592468 |
-| 160116 | faustschlag | — | — | 50171 |
+| 160116 | faustschlag | — | pukulan | 50171 |
 | 160117 | faustschläge | — | — | 135743 |
 | 160118 | faustschlägen | — | — | 169193 |
 | 160119 | fauststoss | — | — | 415667 |
@@ -296,7 +296,7 @@
 | 160284 | fdjler | — | — | 426795 |
 | 160285 | fdpler | — | — | 104984 |
 | 160286 | fdu | — | — | 555023 |
-| 160287 | fe | — | — | 11382 |
+| 160287 | fe | — | litbang | 11382 |
 | 160288 | fea | — | — | 178588 |
 | 160289 | feal | — | — | 526606 |
 | 160290 | fear | — | — | 28454 |
@@ -325,7 +325,7 @@
 | 160313 | featuring | — | — | 73966 |
 | 160314 | feb | — | — | 21822 |
 | 160315 | febbraio | — | — | 359858 |
-| 160316 | feber | — | — | 92186 |
+| 160316 | feber | — | februari | 92186 |
 | 160317 | febo | — | — | 273090 |
 | 160318 | febr | — | — | 29843 |
 | 160319 | febraur | — | — | 615658 |
@@ -531,7 +531,7 @@
 | 160519 | federtasche | — | — | 480314 |
 | 160520 | federte | — | — | 328278 |
 | 160521 | federten | — | — | 615661 |
-| 160522 | federung | — | — | 51669 |
+| 160522 | federung | — | suspensi | 51669 |
 | 160523 | federungen | — | — | 295599 |
 | 160524 | federungskomfort | — | — | 480315 |
 | 160525 | federvieh | — | — | 90847 |
@@ -568,7 +568,7 @@
 | 160556 | feds | — | — | 341441 |
 | 160557 | fedtke | — | — | 540726 |
 | 160558 | fedtschenko | — | — | 519853 |
-| 160559 | fee | — | — | 14461 |
+| 160559 | fee | — | peri | 14461 |
 | 160560 | feeble | — | — | 493126 |
 | 160561 | feed | — | — | 14232 |
 | 160562 | feedback | — | — | 5679 |
@@ -629,7 +629,7 @@
 | 160617 | fegefeuers | — | — | 233472 |
 | 160618 | fegelein | — | — | 164621 |
 | 160619 | fegeler | — | — | 540727 |
-| 160620 | fegen | — | — | 32277 |
+| 160620 | fegen | — | menyapu | 32277 |
 | 160621 | feger | — | — | 54094 |
 | 160622 | fegerl | — | — | 328279 |
 | 160623 | fegers | — | — | 615662 |
@@ -1077,7 +1077,7 @@
 | 161065 | feige | — | — | 11165 |
 | 161066 | feigel | — | — | 284158 |
 | 161067 | feigen | — | — | 22595 |
-| 161068 | feigenbaum | — | — | 85778 |
+| 161068 | feigenbaum | — | ara | 85778 |
 | 161069 | feigenbaums | — | — | 421192 |
 | 161070 | feigenblatt | — | — | 66712 |
 | 161071 | feigenblätter | — | — | 284159 |
@@ -1621,7 +1621,7 @@
 | 161609 | feldmans | — | — | 315630 |
 | 161610 | feldmark | — | — | 62848 |
 | 161611 | feldmarken | — | — | 332625 |
-| 161612 | feldmarschall | — | — | 29352 |
+| 161612 | feldmarschall | — | marsekal | 29352 |
 | 161613 | feldmarschalleutnant | — | — | 280392 |
 | 161614 | feldmarschallin | — | — | 474230 |
 | 161615 | feldmarschallleutnant | — | — | 519869 |
@@ -1740,7 +1740,7 @@
 | 161728 | feldvorteile | — | — | 359869 |
 | 161729 | feldwache | — | — | 324053 |
 | 161730 | feldwachen | — | — | 369367 |
-| 161731 | feldwebel | — | — | 33853 |
+| 161731 | feldwebel | — | sersan | 33853 |
 | 161732 | feldwebeln | — | — | 438319 |
 | 161733 | feldwebels | — | — | 230367 |
 | 161734 | feldweg | — | — | 30319 |
@@ -1754,7 +1754,7 @@
 | 161742 | feldzeichen | — | — | 149623 |
 | 161743 | feldzeugmeister | — | — | 153759 |
 | 161744 | feldzeugmeisters | — | — | 421196 |
-| 161745 | feldzug | — | — | 18119 |
+| 161745 | feldzug | — | kampanye | 18119 |
 | 161746 | feldzuge | — | — | 284166 |
 | 161747 | feldzuges | — | — | 58335 |
 | 161748 | feldzugs | — | — | 94850 |
@@ -1766,7 +1766,7 @@
 | 161754 | fele | — | — | 468064 |
 | 161755 | felfe | — | — | 341454 |
 | 161756 | felfer | — | — | 615678 |
-| 161757 | felge | — | — | 48570 |
+| 161757 | felge | — | roda | 48570 |
 | 161758 | felgen | — | — | 26661 |
 | 161759 | felgenband | — | — | 432496 |
 | 161760 | felgenbremse | — | — | 319847 |
@@ -1940,7 +1940,7 @@
 | 161928 | felsenbühne | — | — | 303431 |
 | 161929 | felsendom | — | — | 166937 |
 | 161930 | felsendoms | — | — | 493137 |
-| 161931 | felsenfest | — | — | 55727 |
+| 161931 | felsenfest | — | teguh | 55727 |
 | 161932 | felsenfeste | — | — | 299508 |
 | 161933 | felsenfesten | — | — | 215467 |
 | 161934 | felsenfester | — | — | 548095 |
@@ -2126,7 +2126,7 @@
 | 162114 | femin | — | — | 341458 |
 | 162115 | femina | — | — | 124677 |
 | 162116 | feminazis | — | — | 171482 |
-| 162117 | feminin | — | — | 37863 |
+| 162117 | feminin | — | feminin | 37863 |
 | 162118 | feminina | — | — | 191148 |
 | 162119 | feminine | — | — | 43588 |
 | 162120 | femininem | — | — | 262562 |
@@ -2135,17 +2135,17 @@
 | 162123 | feminines | — | — | 198867 |
 | 162124 | femininity | — | — | 506208 |
 | 162125 | femininität | — | — | 341459 |
-| 162126 | femininum | — | — | 80935 |
+| 162126 | femininum | — | feminin | 80935 |
 | 162127 | femininums | — | — | 526634 |
 | 162128 | feminisierung | — | — | 160171 |
 | 162129 | feminism | — | — | 76246 |
 | 162130 | feminismen | — | — | 533766 |
 | 162131 | feminismus | — | feminisme | 9855 |
-| 162132 | feminist | — | — | 42874 |
+| 162132 | feminist | — | feminis | 42874 |
 | 162133 | feministen | — | — | 45590 |
-| 162134 | feministin | — | — | 26662 |
+| 162134 | feministin | — | feminis | 26662 |
 | 162135 | feministinnen | — | — | 24554 |
-| 162136 | feministisch | — | — | 63771 |
+| 162136 | feministisch | — | feminis | 63771 |
 | 162137 | feministische | — | — | 18773 |
 | 162138 | feministischem | — | — | 337019 |
 | 162139 | feministischen | — | — | 29353 |
@@ -2179,7 +2179,7 @@
 | 162167 | fenbendazol | — | — | 577150 |
 | 162168 | fence | — | — | 122896 |
 | 162169 | fences | — | — | 130104 |
-| 162170 | fenchel | — | — | 53315 |
+| 162170 | fenchel | — | adas | 53315 |
 | 162171 | fenchelsalat | — | — | 569761 |
 | 162172 | fenchelsamen | — | — | 276706 |
 | 162173 | fencheltee | — | — | 230370 |
@@ -2786,7 +2786,7 @@
 | 162774 | ferngesteuerter | — | — | 137696 |
 | 162775 | ferngesteuertes | — | — | 119489 |
 | 162776 | ferngezündet | — | — | 426818 |
-| 162777 | fernglas | — | — | 33306 |
+| 162777 | fernglas | — | teropong | 33306 |
 | 162778 | fernglases | — | — | 350604 |
 | 162779 | ferngläser | — | — | 93459 |
 | 162780 | ferngläsern | — | — | 180979 |
@@ -2979,7 +2979,7 @@
 | 162967 | fernsehgebühren | — | — | 209767 |
 | 162968 | fernsehgelder | — | — | 384219 |
 | 162969 | fernsehgeldern | — | — | 480335 |
-| 162970 | fernsehgerät | — | — | 67684 |
+| 162970 | fernsehgerät | — | televisi | 67684 |
 | 162971 | fernsehgeräte | — | — | 88267 |
 | 162972 | fernsehgeräten | — | — | 117775 |
 | 162973 | fernsehgerätes | — | — | 438333 |
@@ -3136,7 +3136,7 @@
 | 163124 | fernsehzeitung | — | — | 166942 |
 | 163125 | fernsehzentrum | — | — | 513041 |
 | 163126 | fernsehzimmer | — | — | 224375 |
-| 163127 | fernsehzuschauer | — | — | 80938 |
+| 163127 | fernsehzuschauer | — | pemirsa | 80938 |
 | 163128 | fernsehzuschauern | — | — | 153766 |
 | 163129 | fernsehübertragung | — | — | 112850 |
 | 163130 | fernsehübertragungen | — | — | 171488 |
@@ -3899,7 +3899,7 @@
 | 163887 | festkrallen | — | — | 221322 |
 | 163888 | festkrallt | — | — | 468088 |
 | 163889 | festkultur | — | — | 215473 |
-| 163890 | festkörper | — | — | 92196 |
+| 163890 | festkörper | — | padat | 92196 |
 | 163891 | festkörperchemie | — | — | 540768 |
 | 163892 | festkörperforschung | — | — | 421224 |
 | 163893 | festkörperlaser | — | — | 384225 |
@@ -4038,7 +4038,7 @@
 | 164026 | festschrift | — | — | 13298 |
 | 164027 | festschriften | — | — | 116148 |
 | 164028 | festsetze | — | — | 359889 |
-| 164029 | festsetzen | — | — | 31296 |
+| 164029 | festsetzen | — | menjadwalkan | 31296 |
 | 164030 | festsetzt | — | — | 84584 |
 | 164031 | festsetzte | — | — | 178611 |
 | 164032 | festsetzten | — | — | 207043 |
@@ -4250,7 +4250,7 @@
 | 164238 | fetalis | — | — | 404833 |
 | 164239 | fetch | — | — | 164634 |
 | 164240 | fetcher | — | — | 569787 |
-| 164241 | fete | — | — | 43590 |
+| 164241 | fete | — | pesta | 43590 |
 | 164242 | feten | — | — | 90852 |
 | 164243 | fetenhits | — | — | 426829 |
 | 164244 | feth | — | — | 239699 |
@@ -4370,7 +4370,7 @@
 | 164358 | fettleibige | — | — | 183473 |
 | 164359 | fettleibigen | — | — | 145556 |
 | 164360 | fettleibiger | — | — | 276719 |
-| 164361 | fettleibigkeit | — | — | 43591 |
+| 164361 | fettleibigkeit | — | obesitas | 43591 |
 | 164362 | fettlogik | — | — | 236658 |
 | 164363 | fettlöser | — | — | 513051 |
 | 164364 | fettlöslich | — | — | 307431 |
@@ -4440,7 +4440,7 @@
 | 164428 | fetus | — | — | 103505 |
 | 164429 | fetz | — | — | 99015 |
 | 164430 | fetze | — | — | 584779 |
-| 164431 | fetzen | — | — | 18455 |
+| 164431 | fetzen | — | lap | 18455 |
 | 164432 | fetzer | — | — | 90853 |
 | 164433 | fetzig | — | — | 94855 |
 | 164434 | fetzige | — | — | 97602 |
@@ -4490,7 +4490,7 @@
 | 164478 | feuchtgrünland | — | — | 486713 |
 | 164479 | feuchthaltemittel | — | — | 432520 |
 | 164480 | feuchtheissen | — | — | 426833 |
-| 164481 | feuchtigkeit | — | — | 10048 |
+| 164481 | feuchtigkeit | — | kelembapan | 10048 |
 | 164482 | feuchtigkeits | — | — | 160177 |
 | 164483 | feuchtigkeitsaufnahme | — | — | 276721 |
 | 164484 | feuchtigkeitscreme | — | — | 100464 |
@@ -4583,7 +4583,7 @@
 | 164571 | feuerberg | — | — | 173826 |
 | 164572 | feuerberge | — | — | 384232 |
 | 164573 | feuerbergen | — | — | 607765 |
-| 164574 | feuerbestattung | — | — | 89570 |
+| 164574 | feuerbestattung | — | kremasi | 89570 |
 | 164575 | feuerbestattungen | — | — | 233493 |
 | 164576 | feuerbeständig | — | — | 315644 |
 | 164577 | feuerbeständige | — | — | 394345 |
@@ -4706,7 +4706,7 @@
 | 164694 | feuermelder | — | — | 92199 |
 | 164695 | feuermeldung | — | — | 600087 |
 | 164696 | feuermond | — | — | 493169 |
-| 164697 | feuern | — | — | 17823 |
+| 164697 | feuern | — | pecat | 17823 |
 | 164698 | feuernacht | — | — | 526665 |
 | 164699 | feuernation | — | — | 379241 |
 | 164700 | feuernd | — | — | 426839 |
@@ -4741,7 +4741,7 @@
 | 164729 | feuerräder | — | — | 346048 |
 | 164730 | feuers | — | — | 18456 |
 | 164731 | feuersalamander | — | — | 180991 |
-| 164732 | feuersbrunst | — | — | 75085 |
+| 164732 | feuersbrunst | — | kebakaran | 75085 |
 | 164733 | feuersbrünste | — | — | 204240 |
 | 164734 | feuersbrünsten | — | — | 280406 |
 | 164735 | feuerschaden | — | — | 273123 |
@@ -4792,7 +4792,7 @@
 | 164780 | feuersteinknollen | — | — | 615719 |
 | 164781 | feuersteinmesser | — | — | 513054 |
 | 164782 | feuersteins | — | — | 227408 |
-| 164783 | feuerstelle | — | — | 44892 |
+| 164783 | feuerstelle | — | perapian | 44892 |
 | 164784 | feuerstellen | — | — | 63775 |
 | 164785 | feuerstellung | — | — | 204242 |
 | 164786 | feuerstellungen | — | — | 455917 |
@@ -5011,7 +5011,7 @@
 | 164999 | feuille | — | — | 155901 |
 | 165000 | feuilles | — | — | 221332 |
 | 165001 | feuillet | — | — | 319866 |
-| 165002 | feuilleton | — | — | 24150 |
+| 165002 | feuilleton | — | fitur | 24150 |
 | 165003 | feuilletonchef | — | — | 269583 |
 | 165004 | feuilletonist | — | — | 183475 |
 | 165005 | feuilletonisten | — | — | 221333 |
@@ -5133,7 +5133,7 @@
 | 165121 | fiasco | — | — | 218391 |
 | 165122 | fiasko | — | — | 30322 |
 | 165123 | fiaskos | — | — | 303453 |
-| 165124 | fiat | — | — | 10608 |
+| 165124 | fiat | — | fiat | 10608 |
 | 165125 | fiata | — | — | 555083 |
 | 165126 | fiatgeld | — | — | 359899 |
 | 165127 | fiats | — | — | 299534 |
@@ -5335,7 +5335,7 @@
 | 165323 | fideikommissbesitzer | — | — | 592523 |
 | 165324 | fideikommisse | — | — | 410181 |
 | 165325 | fideikommisses | — | — | 384234 |
-| 165326 | fidel | — | — | 25802 |
+| 165326 | fidel | — | biola | 25802 |
 | 165327 | fidele | — | — | 121184 |
 | 165328 | fidelen | — | — | 128253 |
 | 165329 | fideler | — | — | 374282 |
@@ -5366,7 +5366,7 @@
 | 165354 | fidler | — | — | 269588 |
 | 165355 | fido | — | — | 97605 |
 | 165356 | fidor | — | — | 99019 |
-| 165357 | fidschi | — | — | 36668 |
+| 165357 | fidschi | — | fiji | 36668 |
 | 165358 | fidschianer | — | — | 600101 |
 | 165359 | fidschiinseln | — | — | 415711 |
 | 165360 | fidschis | — | — | 147534 |
@@ -5385,7 +5385,7 @@
 | 165373 | fiebererkrankung | — | — | 577188 |
 | 165374 | fieberfrei | — | — | 426849 |
 | 165375 | fieberg | — | — | 506246 |
-| 165376 | fieberhaft | — | — | 49351 |
+| 165376 | fieberhaft | — | demam | 49351 |
 | 165377 | fieberhafte | — | — | 149640 |
 | 165378 | fieberhaften | — | — | 171496 |
 | 165379 | fieberhafter | — | — | 307437 |
@@ -5674,7 +5674,7 @@
 | 165662 | fikret | — | — | 249283 |
 | 165663 | fikri | — | — | 311533 |
 | 165664 | fiks | — | — | 562384 |
-| 165665 | fiktion | — | — | 15775 |
+| 165665 | fiktion | — | fiksi | 15775 |
 | 165666 | fiktional | — | — | 147535 |
 | 165667 | fiktionale | — | — | 68721 |
 | 165668 | fiktionalem | — | — | 468104 |
@@ -6205,7 +6205,7 @@
 | 166193 | filmrechten | — | — | 426854 |
 | 166194 | filmredaktion | — | — | 533805 |
 | 166195 | filmregie | — | — | 307442 |
-| 166196 | filmregisseur | — | — | 60155 |
+| 166196 | filmregisseur | — | sutradara | 60155 |
 | 166197 | filmregisseure | — | — | 236663 |
 | 166198 | filmregisseuren | — | — | 421247 |
 | 166199 | filmregisseurin | — | — | 303458 |
@@ -6485,7 +6485,7 @@
 | 166473 | filzschreiber | — | — | 432545 |
 | 166474 | filzschuhe | — | — | 540801 |
 | 166475 | filzstiefel | — | — | 415720 |
-| 166476 | filzstift | — | — | 94860 |
+| 166476 | filzstift | — | spidol | 94860 |
 | 166477 | filzstifte | — | — | 224389 |
 | 166478 | filzstiften | — | — | 287982 |
 | 166479 | filzstreifen | — | — | 474282 |
@@ -7215,7 +7215,7 @@
 | 167203 | findl | — | — | 499746 |
 | 167204 | findlay | — | — | 209792 |
 | 167205 | findley | — | — | 384252 |
-| 167206 | findling | — | — | 72931 |
+| 167206 | findling | — | bebatuan | 72931 |
 | 167207 | findlinge | — | — | 93467 |
 | 167208 | findlingen | — | — | 173833 |
 | 167209 | findlings | — | — | 315669 |
@@ -7281,7 +7281,7 @@
 | 167269 | fingerfarbe | — | — | 389295 |
 | 167270 | fingerfarben | — | — | 209793 |
 | 167271 | fingerfertig | — | — | 493197 |
-| 167272 | fingerfertigkeit | — | — | 97610 |
+| 167272 | fingerfertigkeit | — | ketangkasan | 97610 |
 | 167273 | fingerfood | — | — | 90861 |
 | 167274 | fingerförmig | — | — | 394368 |
 | 167275 | fingerförmige | — | — | 438385 |
@@ -8456,7 +8456,7 @@
 | 168444 | fittesten | — | — | 198904 |
 | 168445 | fitti | — | — | 96275 |
 | 168446 | fittich | — | sayap | 474302 |
-| 168447 | fittiche | — | — | 61031 |
+| 168447 | fittiche | — | naungan | 61031 |
 | 168448 | fittichen | — | — | 130121 |
 | 168449 | fittig | — | — | 328323 |
 | 168450 | fitting | — | — | 86984 |
@@ -8533,7 +8533,7 @@
 | 168521 | fixierer | — | — | 346079 |
 | 168522 | fixiermittel | — | — | 519934 |
 | 168523 | fixierst | — | — | 307459 |
-| 168524 | fixiert | — | — | 10609 |
+| 168524 | fixiert | — | teguh | 10609 |
 | 168525 | fixierte | — | — | 39031 |
 | 168526 | fixiertem | — | — | 276749 |
 | 168527 | fixierten | — | — | 48579 |
@@ -8668,12 +8668,12 @@
 | 168656 | flachlandes | — | — | 324095 |
 | 168657 | flachlandgorillas | — | — | 548172 |
 | 168658 | flachlands | — | — | 600153 |
-| 168659 | flachlegen | — | — | 97612 |
+| 168659 | flachlegen | — | rebah | 97612 |
 | 168660 | flachlegt | — | — | 569834 |
 | 168661 | flachliegen | — | — | 548173 |
 | 168662 | flachliegenden | — | — | 486753 |
 | 168663 | flachländer | — | — | 303482 |
-| 168664 | flachmann | — | — | 86986 |
+| 168664 | flachmann | — | labu | 86986 |
 | 168665 | flachmeer | — | — | 577231 |
 | 168666 | flachmoor | — | — | 379270 |
 | 168667 | flachmoore | — | — | 426871 |
@@ -8758,7 +8758,7 @@
 | 168746 | flaeche | — | — | 493218 |
 | 168747 | flaechendeckend | — | — | 513105 |
 | 168748 | flaesheim | — | — | 233516 |
-| 168749 | flag | — | — | 20438 |
+| 168749 | flag | — | bendera | 20438 |
 | 168750 | flage | — | — | 364648 |
 | 168751 | flagellanten | — | — | 379272 |
 | 168752 | flagellaten | — | — | 295659 |
@@ -8862,7 +8862,7 @@
 | 168850 | flamma | — | — | 415733 |
 | 168851 | flammang | — | — | 337071 |
 | 168852 | flammarion | — | — | 224401 |
-| 168853 | flamme | — | — | 11169 |
+| 168853 | flamme | — | nyala | 11169 |
 | 168854 | flammea | — | — | 461995 |
 | 168855 | flammen | — | — | 6266 |
 | 168856 | flammenbaum | — | — | 474306 |
@@ -9143,7 +9143,7 @@
 | 169131 | flatulenzen | — | — | 259256 |
 | 169132 | flatus | — | — | 533834 |
 | 169133 | flatz | — | — | 230406 |
-| 169134 | flau | — | — | 89582 |
+| 169134 | flau | — | datar | 89582 |
 | 169135 | flaubert | — | — | 79761 |
 | 169136 | flauberts | — | — | 221354 |
 | 169137 | flaucher | — | — | 379277 |
@@ -9247,7 +9247,7 @@
 | 169235 | flechtwerk | — | — | 121196 |
 | 169236 | flechtzaun | — | — | 374313 |
 | 169237 | fleck | — | — | 7734 |
-| 169238 | fleckchen | — | — | 36670 |
+| 169238 | fleckchen | — | bintik | 36670 |
 | 169239 | fleckchens | — | — | 486763 |
 | 169240 | flecke | — | — | 49360 |
 | 169241 | fleckeby | — | — | 584850 |
@@ -9729,7 +9729,7 @@
 | 169717 | flicka | — | — | 246051 |
 | 169718 | flickarbeiten | — | — | 350656 |
 | 169719 | flicke | — | — | 315689 |
-| 169720 | flicken | — | — | 30819 |
+| 169720 | flicken | — | tambalan | 30819 |
 | 169721 | flickenteppich | — | — | 71884 |
 | 169722 | flicker | — | — | 133878 |
 | 169723 | flickerei | — | — | 592582 |
@@ -9751,7 +9751,7 @@
 | 169739 | flie | — | — | 164652 |
 | 169740 | flieden | — | — | 153791 |
 | 169741 | fliedener | — | — | 615785 |
-| 169742 | flieder | — | — | 39032 |
+| 169742 | flieder | — | lila | 39032 |
 | 169743 | fliederbaum | — | — | 555135 |
 | 169744 | fliederbusch | — | — | 328332 |
 | 169745 | fliederfarben | — | — | 379280 |
@@ -9812,7 +9812,7 @@
 | 169800 | fliegerbrille | — | — | 426889 |
 | 169801 | fliegerclub | — | — | 291767 |
 | 169802 | fliegerclubs | — | — | 569845 |
-| 169803 | fliegerei | — | — | 62857 |
+| 169803 | fliegerei | — | penerbangan | 62857 |
 | 169804 | fliegerfaust | — | — | 607836 |
 | 169805 | fliegergruppe | — | — | 188594 |
 | 169806 | fliegerhorst | — | — | 57491 |
@@ -9965,7 +9965,7 @@
 | 169953 | fling | — | — | 204267 |
 | 169954 | flinger | — | — | 307467 |
 | 169955 | flingern | — | — | 119510 |
-| 169956 | flink | — | — | 32812 |
+| 169956 | flink | — | walet | 32812 |
 | 169957 | flinke | — | — | 73986 |
 | 169958 | flinkem | — | — | 577251 |
 | 169959 | flinken | — | — | 65751 |
@@ -10068,7 +10068,7 @@
 | 170056 | flitze | — | — | 204269 |
 | 170057 | flitzebogen | — | — | 196289 |
 | 170058 | flitzekacke | — | — | 474331 |
-| 170059 | flitzen | — | — | 66725 |
+| 170059 | flitzen | — | menyapu | 66725 |
 | 170060 | flitzer | — | — | 37870 |
 | 170061 | flitzern | — | — | 379281 |
 | 170062 | flitzers | — | — | 399601 |
@@ -10164,7 +10164,7 @@
 | 170152 | floppt | — | — | 145572 |
 | 170153 | floppte | — | — | 119513 |
 | 170154 | floppten | — | — | 319906 |
-| 170155 | floppy | — | — | 85789 |
+| 170155 | floppy | — | disket | 85789 |
 | 170156 | flops | — | — | 32813 |
 | 170157 | floquet | — | — | 615791 |
 | 170158 | flor | — | — | 38456 |
@@ -10307,14 +10307,14 @@
 | 170295 | flos | — | — | 89584 |
 | 170296 | flosbach | — | — | 421295 |
 | 170297 | flosi | — | — | 548194 |
-| 170298 | floskel | — | — | 46333 |
+| 170298 | floskel | — | klise | 46333 |
 | 170299 | floskelhaft | — | — | 519953 |
 | 170300 | floskeln | — | — | 34379 |
 | 170301 | floss | — | — | 12424 |
 | 170302 | flossbach | — | — | 186062 |
 | 170303 | flossbau | — | — | 468146 |
 | 170304 | flossdorf | — | — | 404882 |
-| 170305 | flosse | — | — | 60160 |
+| 170305 | flosse | — | sirip | 60160 |
 | 170306 | flossen | — | — | 16320 |
 | 170307 | flossenbürg | — | — | 83381 |
 | 170308 | flossenbürger | — | — | 506288 |
@@ -10418,7 +10418,7 @@
 | 170406 | fluc | — | — | 204271 |
 | 170407 | fluch | — | — | 8983 |
 | 170408 | fluche | — | — | 97615 |
-| 170409 | fluchen | — | — | 23385 |
+| 170409 | fluchen | — | kutuk | 23385 |
 | 170410 | fluchend | — | — | 88284 |
 | 170411 | fluchende | — | — | 332688 |
 | 170412 | fluchenden | — | — | 444160 |
@@ -10732,7 +10732,7 @@
 | 170720 | flugkraft | — | — | 404888 |
 | 170721 | flugkunst | — | — | 562441 |
 | 170722 | flugkurve | — | — | 266079 |
-| 170723 | flugkörper | — | — | 67702 |
+| 170723 | flugkörper | — | peluru | 67702 |
 | 170724 | flugkörpern | — | — | 212597 |
 | 170725 | flugkörpers | — | — | 324112 |
 | 170726 | flugkünste | — | — | 266080 |
@@ -11040,7 +11040,7 @@
 | 171028 | flugübungen | — | — | 288005 |
 | 171029 | fluh | — | — | 221362 |
 | 171030 | fluhr | — | — | 592592 |
-| 171031 | fluid | — | — | 42885 |
+| 171031 | fluid | — | fluida | 42885 |
 | 171032 | fluiddynamik | — | — | 319913 |
 | 171033 | fluide | — | — | 109706 |
 | 171034 | fluiden | — | — | 145574 |
@@ -11194,7 +11194,7 @@
 | 171182 | flussaue | — | — | 295674 |
 | 171183 | flussauen | — | — | 178635 |
 | 171184 | flussauf | — | — | 307477 |
-| 171185 | flussaufwärts | — | — | 53328 |
+| 171185 | flussaufwärts | — | hulu | 53328 |
 | 171186 | flussbad | — | — | 204274 |
 | 171187 | flussbarsch | — | — | 389327 |
 | 171188 | flussbau | — | — | 415755 |
@@ -11413,7 +11413,7 @@
 | 171401 | flächenbezogenen | — | — | 369442 |
 | 171402 | flächenbombardement | — | — | 295676 |
 | 171403 | flächenbombardements | — | — | 198914 |
-| 171404 | flächenbrand | — | — | 63796 |
+| 171404 | flächenbrand | — | kebakaran | 63796 |
 | 171405 | flächenbrände | — | — | 236686 |
 | 171406 | flächenbränden | — | — | 438421 |
 | 171407 | flächendeckend | — | — | 17483 |
@@ -11448,7 +11448,7 @@
 | 171436 | flächenheizungen | — | — | 444172 |
 | 171437 | flächenhelligkeit | — | — | 374327 |
 | 171438 | flächeninanspruchnahme | — | — | 364668 |
-| 171439 | flächeninhalt | — | — | 76260 |
+| 171439 | flächeninhalt | — | kawasan | 76260 |
 | 171440 | flächeninhalte | — | — | 307478 |
 | 171441 | flächeninhalts | — | — | 410235 |
 | 171442 | flächenkonkurrenz | — | — | 499797 |
@@ -11563,7 +11563,7 @@
 | 171551 | flössten | — | — | 394412 |
 | 171552 | flöt | — | — | 468162 |
 | 171553 | flöte | — | — | 15778 |
-| 171554 | flöten | — | — | 20763 |
+| 171554 | flöten | — | bersiul | 20763 |
 | 171555 | flötenbläser | — | — | 519974 |
 | 171556 | flötenchor | — | — | 493250 |
 | 171557 | flötenden | — | — | 600188 |
@@ -12254,7 +12254,7 @@
 | 172242 | folgereaktion | — | — | 540850 |
 | 172243 | folgereaktionen | — | — | 555165 |
 | 172244 | folgerecht | — | — | 355404 |
-| 172245 | folgerichtig | — | — | 19126 |
+| 172245 | folgerichtig | — | konsisten | 19126 |
 | 172246 | folgerichtige | — | — | 207070 |
 | 172247 | folgerichtigen | — | — | 337092 |
 | 172248 | folgerichtiger | — | — | 410248 |
@@ -12577,7 +12577,7 @@
 | 172565 | fons | — | — | 139635 |
 | 172566 | fonseca | — | — | 96284 |
 | 172567 | fonsi | — | — | 201638 |
-| 172568 | font | — | — | 22979 |
+| 172568 | font | — | fon | 22979 |
 | 172569 | fontaine | — | — | 37871 |
 | 172570 | fontainebleau | — | — | 76262 |
 | 172571 | fontaines | — | — | 171531 |
@@ -12753,7 +12753,7 @@
 | 172741 | forderen | — | — | 577282 |
 | 172742 | forderer | — | — | 273168 |
 | 172743 | fordern | — | — | 2222 |
-| 172744 | fordernd | — | — | 42204 |
+| 172744 | fordernd | — | berhak | 42204 |
 | 172745 | fordernde | — | — | 73990 |
 | 172746 | fordernden | — | — | 77438 |
 | 172747 | fordernder | — | — | 112877 |
@@ -12885,7 +12885,7 @@
 | 172873 | forio | — | — | 284237 |
 | 172874 | foris | — | — | 183505 |
 | 172875 | foristen | — | — | 379303 |
-| 172876 | fork | — | — | 52507 |
+| 172876 | fork | — | garpu | 52507 |
 | 172877 | forke | — | — | 207072 |
 | 172878 | forkel | — | — | 147555 |
 | 172879 | forken | — | — | 273170 |
@@ -13129,7 +13129,7 @@
 | 173117 | formmangel | — | — | 562466 |
 | 173118 | formmasse | — | — | 432608 |
 | 173119 | formmassen | — | — | 311588 |
-| 173120 | formosa | — | — | 71892 |
+| 173120 | formosa | — | taiwan | 71892 |
 | 173121 | formoso | — | — | 468179 |
 | 173122 | formosum | — | — | 540867 |
 | 173123 | formosus | — | — | 259278 |
@@ -13932,7 +13932,7 @@
 | 173920 | fortexistenz | — | — | 280469 |
 | 173921 | fortezza | — | — | 324142 |
 | 173922 | fortfahre | — | — | 269640 |
-| 173923 | fortfahren | — | — | 27997 |
+| 173923 | fortfahren | — | berangkat | 27997 |
 | 173924 | fortfall | — | — | 191205 |
 | 173925 | fortfliegen | — | — | 369468 |
 | 173926 | fortfuhr | — | — | 183509 |
@@ -13949,7 +13949,7 @@
 | 173937 | fortführung | — | — | 17485 |
 | 173938 | fortführungen | — | — | 438444 |
 | 173939 | fortführungsprognose | — | — | 462037 |
-| 173940 | fortgang | — | — | 34954 |
+| 173940 | fortgang | — | maret | 34954 |
 | 173941 | fortgangs | — | — | 384301 |
 | 173942 | fortgeben | — | — | 555180 |
 | 173943 | fortgebildet | — | — | 103522 |
@@ -14104,7 +14104,7 @@
 | 174092 | fortreiten | — | — | 607887 |
 | 174093 | fortress | — | — | 63800 |
 | 174094 | forts | — | — | 32286 |
-| 174095 | fortsatz | — | — | 85791 |
+| 174095 | fortsatz | — | proses | 85791 |
 | 174096 | fortsatzes | — | — | 526774 |
 | 174097 | fortschaffen | — | — | 191207 |
 | 174098 | fortschicken | — | — | 193669 |
@@ -14210,7 +14210,7 @@
 | 174198 | fortwirkung | — | — | 513164 |
 | 174199 | fortwo | — | — | 85793 |
 | 174200 | fortwähren | — | — | 493275 |
-| 174201 | fortwährend | — | — | 31303 |
+| 174201 | fortwährend | — | kronis | 31303 |
 | 174202 | fortwährende | — | — | 73994 |
 | 174203 | fortwährendem | — | — | 421332 |
 | 174204 | fortwährenden | — | — | 73995 |
@@ -14281,7 +14281,7 @@
 | 174269 | fosses | — | — | 341551 |
 | 174270 | fossey | — | — | 288034 |
 | 174271 | fossi | — | — | 262632 |
-| 174272 | fossil | — | — | 27998 |
+| 174272 | fossil | — | fosil | 27998 |
 | 174273 | fossile | — | — | 21464 |
 | 174274 | fossilem | — | — | 209821 |
 | 174275 | fossilen | — | — | 18125 |
@@ -14484,7 +14484,7 @@
 | 174472 | fotomechanischen | — | — | 303523 |
 | 174473 | fotomechanischer | — | — | 410280 |
 | 174474 | fotomodel | — | — | 141595 |
-| 174475 | fotomodell | — | — | 90874 |
+| 174475 | fotomodell | — | model | 90874 |
 | 174476 | fotomodelle | — | — | 284244 |
 | 174477 | fotomodells | — | — | 600222 |
 | 174478 | fotomodels | — | — | 533884 |
@@ -14631,7 +14631,7 @@
 | 174619 | foulkes | — | — | 315717 |
 | 174620 | foulon | — | — | 506339 |
 | 174621 | fouls | — | — | 47076 |
-| 174622 | foulspiel | — | — | 97630 |
+| 174622 | foulspiel | — | pelanggaran | 97630 |
 | 174623 | foulspiels | — | — | 256003 |
 | 174624 | foult | — | — | 155924 |
 | 174625 | foulte | — | — | 319932 |
@@ -14749,7 +14749,7 @@
 | 174737 | frac | — | — | 204297 |
 | 174738 | fracastoro | — | — | 486813 |
 | 174739 | frach | — | — | 438450 |
-| 174740 | fracht | — | — | 16323 |
+| 174740 | fracht | — | kargo | 16323 |
 | 174741 | frachtaufkommen | — | — | 291804 |
 | 174742 | frachtbereich | — | — | 319933 |
 | 174743 | frachtbrief | — | — | 162495 |
@@ -14898,7 +14898,7 @@
 | 174886 | fragezeichens | — | — | 350689 |
 | 174887 | fraggle | — | — | 379321 |
 | 174888 | fraggles | — | — | 355420 |
-| 174889 | fragil | — | — | 58352 |
+| 174889 | fragil | — | rapuh | 58352 |
 | 174890 | fragile | — | — | 44256 |
 | 174891 | fragilem | — | — | 555193 |
 | 174892 | fragilen | — | — | 89601 |
@@ -14916,7 +14916,7 @@
 | 174904 | fraglichkeit | — | — | 615868 |
 | 174905 | fraglos | — | — | 51689 |
 | 174906 | fraglose | — | — | 584913 |
-| 174907 | fragment | — | — | 22608 |
+| 174907 | fragment | — | fragmen | 22608 |
 | 174908 | fragmenta | — | — | 143544 |
 | 174909 | fragmentarisch | — | — | 67706 |
 | 174910 | fragmentarische | — | — | 121213 |
@@ -16090,7 +16090,7 @@
 | 176078 | fraîche | — | — | 137734 |
 | 176079 | fre | — | — | 78619 |
 | 176080 | frea | — | — | 438462 |
-| 176081 | freak | — | — | 21465 |
+| 176081 | freak | — | miring | 21465 |
 | 176082 | freakig | — | — | 513182 |
 | 176083 | freakige | — | — | 584927 |
 | 176084 | freakigen | — | — | 462058 |
@@ -16114,7 +16114,7 @@
 | 176102 | frecherweise | — | — | 230453 |
 | 176103 | freches | — | — | 62866 |
 | 176104 | frechette | — | — | 520036 |
-| 176105 | frechheit | — | — | 11604 |
+| 176105 | frechheit | — | bibir | 11604 |
 | 176106 | frechheiten | — | — | 124729 |
 | 176107 | frechste | — | — | 209830 |
 | 176108 | frechsten | — | — | 273183 |
@@ -16707,7 +16707,7 @@
 | 176695 | freikirchlichen | — | — | 117807 |
 | 176696 | freikirchlicher | — | — | 256014 |
 | 176697 | freikomme | — | — | 600256 |
-| 176698 | freikommen | — | — | 83391 |
+| 176698 | freikommen | — | jalan | 83391 |
 | 176699 | freikommt | — | — | 162503 |
 | 176700 | freikonservative | — | — | 480479 |
 | 176701 | freikonservativen | — | — | 299601 |
@@ -16883,7 +16883,7 @@
 | 176871 | freischaffender | — | — | 70858 |
 | 176872 | freischaltbaren | — | — | 600257 |
 | 176873 | freischaltcode | — | — | 493306 |
-| 176874 | freischalten | — | — | 40236 |
+| 176874 | freischalten | — | mengaktifkan | 40236 |
 | 176875 | freischaltet | — | — | 230456 |
 | 176876 | freischaltung | — | — | 77440 |
 | 176877 | freischar | — | — | 288057 |
@@ -16988,7 +16988,7 @@
 | 176976 | freisteller | — | — | 513189 |
 | 176977 | freistellt | — | — | 266124 |
 | 176978 | freistellte | — | — | 369493 |
-| 176979 | freistellung | — | — | 36673 |
+| 176979 | freistellung | — | imunitas | 36673 |
 | 176980 | freistellungen | — | — | 166998 |
 | 176981 | freistellungs | — | — | 600259 |
 | 176982 | freistellungsanspruch | — | — | 432648 |
@@ -17422,7 +17422,7 @@
 | 177410 | fremdgefährdung | — | — | 155932 |
 | 177411 | fremdgegangen | — | — | 124736 |
 | 177412 | fremdgeh | — | — | 186093 |
-| 177413 | fremdgehen | — | — | 30824 |
+| 177413 | fremdgehen | — | selingkuh | 30824 |
 | 177414 | fremdgehende | — | — | 468215 |
 | 177415 | fremdgehenden | — | — | 513195 |
 | 177416 | fremdgehens | — | — | 506366 |
@@ -17819,7 +17819,7 @@
 | 177807 | freudevoll | — | — | 615918 |
 | 177808 | freudianer | — | — | 332734 |
 | 177809 | freudianisch | — | — | 499865 |
-| 177810 | freudig | — | — | 18128 |
+| 177810 | freudig | — | senang | 18128 |
 | 177811 | freudige | — | — | 38464 |
 | 177812 | freudigem | — | — | 230462 |
 | 177813 | freudigen | — | — | 56597 |
@@ -18110,7 +18110,7 @@
 | 178098 | friedbert | — | — | 133903 |
 | 178099 | friedburg | — | — | 266131 |
 | 178100 | friedchen | — | — | 592692 |
-| 178101 | friede | — | — | 12851 |
+| 178101 | friede | — | damai | 12851 |
 | 178102 | friedeberg | — | — | 188629 |
 | 178103 | friedebert | — | — | 600269 |
 | 178104 | friedeburg | — | — | 77442 |
@@ -18329,7 +18329,7 @@
 | 178317 | friedensstiftend | — | — | 615927 |
 | 178318 | friedensstiftende | — | — | 337123 |
 | 178319 | friedensstiftenden | — | — | 513203 |
-| 178320 | friedensstifter | — | — | 90886 |
+| 178320 | friedensstifter | — | penenang | 90886 |
 | 178321 | friedensstifterin | — | — | 540925 |
 | 178322 | friedensstiftung | — | — | 311627 |
 | 178323 | friedensstrasse | — | — | 130140 |
@@ -19173,7 +19173,7 @@
 | 179161 | frontabschnitten | — | — | 307520 |
 | 179162 | frontage | — | — | 540935 |
 | 179163 | frontairbags | — | — | 506394 |
-| 179164 | frontal | — | — | 20768 |
+| 179164 | frontal | — | anterior | 20768 |
 | 179165 | frontalangriff | — | — | 84605 |
 | 179166 | frontalangriffe | — | — | 569957 |
 | 179167 | frontalansicht | — | — | 259308 |
@@ -19258,7 +19258,7 @@
 | 179246 | frontlinse | — | — | 319958 |
 | 179247 | frontlänge | — | — | 369511 |
 | 179248 | frontman | — | — | 130146 |
-| 179249 | frontmann | — | — | 33867 |
+| 179249 | frontmann | — | kedok | 33867 |
 | 179250 | frontmannes | — | — | 468242 |
 | 179251 | frontmanns | — | — | 284270 |
 | 179252 | frontmaske | — | — | 600283 |
@@ -19284,7 +19284,7 @@
 | 179272 | frontscheinwerfer | — | — | 164681 |
 | 179273 | frontscheinwerfern | — | — | 421380 |
 | 179274 | frontschürze | — | — | 173879 |
-| 179275 | frontseite | — | — | 49371 |
+| 179275 | frontseite | — | hadapan | 49371 |
 | 179276 | frontseiten | — | — | 421381 |
 | 179277 | frontseitig | — | — | 480500 |
 | 179278 | frontside | — | — | 450161 |
@@ -19321,7 +19321,7 @@
 | 179309 | frorath | — | — | 592708 |
 | 179310 | froren | — | — | 151744 |
 | 179311 | froriep | — | — | 299619 |
-| 179312 | frosch | — | — | 10799 |
+| 179312 | frosch | — | kodok | 10799 |
 | 179313 | froschart | — | — | 337126 |
 | 179314 | froscharten | — | — | 480501 |
 | 179315 | froschauer | — | — | 130148 |
@@ -19449,7 +19449,7 @@
 | 179437 | fruchtarten | — | — | 404974 |
 | 179438 | fruchtaufstrich | — | — | 474415 |
 | 179439 | fruchtaufstriche | — | — | 379366 |
-| 179440 | fruchtbar | — | — | 26681 |
+| 179440 | fruchtbar | — | subur | 26681 |
 | 179441 | fruchtbare | — | — | 30329 |
 | 179442 | fruchtbarem | — | — | 167008 |
 | 179443 | fruchtbaren | — | — | 21467 |
@@ -19486,7 +19486,7 @@
 | 179474 | fruchtcocktail | — | — | 350718 |
 | 179475 | fruchte | — | — | 415821 |
 | 179476 | fruchteis | — | — | 259311 |
-| 179477 | fruchten | — | — | 84607 |
+| 179477 | fruchten | — | buah | 84607 |
 | 179478 | fruchtend | — | — | 432668 |
 | 179479 | fruchtende | — | — | 426974 |
 | 179480 | fruchtenden | — | — | 548299 |
@@ -19527,7 +19527,7 @@
 | 179515 | fruchtkapsel | — | — | 584981 |
 | 179516 | fruchtkapseln | — | — | 374412 |
 | 179517 | fruchtkasten | — | — | 262670 |
-| 179518 | fruchtknoten | — | — | 75113 |
+| 179518 | fruchtknoten | — | ovarium | 75113 |
 | 179519 | fruchtknotens | — | — | 186107 |
 | 179520 | fruchtkorb | — | — | 389396 |
 | 179521 | fruchtkuchen | — | — | 438496 |
@@ -19586,13 +19586,13 @@
 | 179574 | fruchtzeit | — | — | 548301 |
 | 179575 | fruchtziehung | — | — | 592712 |
 | 179576 | fruchtzubereitungen | — | — | 513216 |
-| 179577 | fruchtzucker | — | — | 84608 |
+| 179577 | fruchtzucker | — | fruktosa | 84608 |
 | 179578 | fruchtzwerg | — | — | 355450 |
 | 179579 | fruchtzwerge | — | — | 186108 |
 | 179580 | fruck | — | — | 513217 |
 | 179581 | fructibus | — | — | 555250 |
 | 179582 | fructidor | — | — | 337130 |
-| 179583 | fructose | — | — | 54114 |
+| 179583 | fructose | — | fruktosa | 54114 |
 | 179584 | fructoseintoleranz | — | — | 577377 |
 | 179585 | fructus | — | — | 209843 |
 | 179586 | frue | — | — | 311631 |
@@ -19626,7 +19626,7 @@
 | 179614 | fruitvale | — | — | 295727 |
 | 179615 | fruity | — | — | 193691 |
 | 179616 | fruktifikation | — | — | 421386 |
-| 179617 | fruktose | — | — | 87000 |
+| 179617 | fruktose | — | fruktosa | 87000 |
 | 179618 | fruktoseintoleranz | — | — | 346166 |
 | 179619 | frum | — | — | 193692 |
 | 179620 | frumkin | — | — | 526831 |
@@ -19646,7 +19646,7 @@
 | 179634 | frustiert | — | — | 315758 |
 | 179635 | frustra | — | — | 569961 |
 | 179636 | frustrated | — | — | 569962 |
-| 179637 | frustration | — | — | 26263 |
+| 179637 | frustration | — | frustrasi | 26263 |
 | 179638 | frustrationen | — | — | 92232 |
 | 179639 | frustrations | — | — | 462089 |
 | 179640 | frustrationstoleranz | — | — | 117818 |
@@ -19767,7 +19767,7 @@
 | 179755 | fröhlicheren | — | — | 394490 |
 | 179756 | fröhlicheres | — | — | 540941 |
 | 179757 | fröhliches | — | — | 23784 |
-| 179758 | fröhlichkeit | — | — | 29854 |
+| 179758 | fröhlichkeit | — | kebahagiaan | 29854 |
 | 179759 | fröhlichs | — | — | 266138 |
 | 179760 | fröhlichsein | — | — | 555255 |
 | 179761 | fröhlichste | — | — | 183530 |

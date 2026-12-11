@@ -413,7 +413,7 @@
 | 180401 | fudo | — | — | 486879 |
 | 180402 | fudokan | — | — | 506409 |
 | 180403 | fudschijama | — | — | 513232 |
-| 180404 | fue | — | — | 75115 |
+| 180404 | fue | — | litbang | 75115 |
 | 180405 | fuego | — | — | 85808 |
 | 180406 | fuegos | — | — | 404986 |
 | 180407 | fuehl | — | — | 337139 |
@@ -753,7 +753,7 @@
 | 180741 | fundación | — | — | 204324 |
 | 180742 | fundament | — | yayasan | 9337 |
 | 180743 | fundamenta | — | — | 204325 |
-| 180744 | fundamental | — | — | 25811 |
+| 180744 | fundamental | — | esensial | 25811 |
 | 180745 | fundamentalanalyse | — | — | 209849 |
 | 180746 | fundamentalbereich | — | — | 468253 |
 | 180747 | fundamentaldaten | — | — | 181052 |
@@ -1195,7 +1195,7 @@
 | 181183 | funktionserweiterung | — | — | 540960 |
 | 181184 | funktionsfehler | — | — | 520096 |
 | 181185 | funktionsflächen | — | — | 585011 |
-| 181186 | funktionsfähig | — | — | 31786 |
+| 181186 | funktionsfähig | — | operasional | 31786 |
 | 181187 | funktionsfähige | — | — | 60172 |
 | 181188 | funktionsfähigem | — | — | 426991 |
 | 181189 | funktionsfähigen | — | — | 61048 |
@@ -1378,7 +1378,7 @@
 | 181366 | furcatus | — | — | 526845 |
 | 181367 | furch | — | — | 181058 |
 | 181368 | furchbar | — | — | 280494 |
-| 181369 | furche | — | — | 52522 |
+| 181369 | furche | — | suling | 52522 |
 | 181370 | furchen | — | — | 60173 |
 | 181371 | furchner | — | — | 462107 |
 | 181372 | furcht | — | — | 7869 |
@@ -1398,7 +1398,7 @@
 | 181386 | furchteinflössender | — | — | 233573 |
 | 181387 | furchteinflössendes | — | — | 389410 |
 | 181388 | furchten | — | — | 346180 |
-| 181389 | furchterregend | — | — | 93500 |
+| 181389 | furchterregend | — | menakutkan | 93500 |
 | 181390 | furchterregende | — | — | 132024 |
 | 181391 | furchterregenden | — | — | 116191 |
 | 181392 | furchterregender | — | — | 218459 |
@@ -1432,7 +1432,7 @@
 | 181420 | furi | — | — | 262679 |
 | 181421 | furia | — | — | 147582 |
 | 181422 | furian | — | — | 421401 |
-| 181423 | furie | — | — | 75118 |
+| 181423 | furie | — | angkara | 75118 |
 | 181424 | furien | — | — | 108143 |
 | 181425 | furier | — | — | 592735 |
 | 181426 | furies | — | — | 399702 |
@@ -1479,7 +1479,7 @@
 | 181467 | furniture | — | — | 122967 |
 | 181468 | furnivall | — | — | 415842 |
 | 181469 | furo | — | — | 506426 |
-| 181470 | furor | — | — | 82152 |
+| 181470 | furor | — | amarah | 82152 |
 | 181471 | furore | — | — | 39044 |
 | 181472 | furosemid | — | — | 212645 |
 | 181473 | furoshiki | — | — | 450178 |
@@ -1524,7 +1524,7 @@
 | 181512 | fury | — | — | 30830 |
 | 181513 | furyk | — | — | 404999 |
 | 181514 | furys | — | — | 438513 |
-| 181515 | furz | — | — | 26682 |
+| 181515 | furz | — | kentut | 26682 |
 | 181516 | furze | — | — | 130159 |
 | 181517 | furzegal | — | — | 540967 |
 | 181518 | furzen | — | — | 50949 |
@@ -2096,7 +2096,7 @@
 | 182084 | futon | — | — | 130161 |
 | 182085 | futonbett | — | — | 227495 |
 | 182086 | futons | — | — | 337149 |
-| 182087 | futsal | — | — | 35513 |
+| 182087 | futsal | — | futsal | 35513 |
 | 182088 | futsch | — | — | 32292 |
 | 182089 | futschi | — | — | 462114 |
 | 182090 | futschikato | — | — | 562557 |
@@ -2367,7 +2367,7 @@
 | 182355 | fährboot | — | — | 303572 |
 | 182356 | fährbrück | — | — | 506432 |
 | 182357 | fährdienst | — | — | 218462 |
-| 182358 | fähre | — | — | 10421 |
+| 182358 | fähre | — | feri | 10421 |
 | 182359 | fähren | — | — | 35515 |
 | 182360 | fährfahrt | — | — | 462117 |
 | 182361 | fährgesellschaft | — | — | 364739 |
@@ -2451,7 +2451,7 @@
 | 182439 | fälsch | — | — | 526859 |
 | 182440 | fälsche | — | — | 399708 |
 | 182441 | fälschen | — | — | 31787 |
-| 182442 | fälscher | — | — | 44913 |
+| 182442 | fälscher | — | penipu | 44913 |
 | 182443 | fälscherin | — | — | 615991 |
 | 182444 | fälschern | — | — | 236748 |
 | 182445 | fälschers | — | — | 273212 |
@@ -3027,7 +3027,7 @@
 | 183015 | fötaler | — | — | 615996 |
 | 183016 | föten | — | — | 69802 |
 | 183017 | föttinger | — | — | 155956 |
-| 183018 | fötus | — | — | 28466 |
+| 183018 | fötus | — | janin | 28466 |
 | 183019 | fötusstellung | — | — | 513260 |
 | 183020 | fötzchen | — | — | 89617 |
 | 183021 | fööss | — | — | 133918 |
@@ -3326,7 +3326,7 @@
 | 183314 | führungsrolle | — | — | 40877 |
 | 183315 | führungsrollen | — | — | 178682 |
 | 183316 | führungsrunden | — | — | 506445 |
-| 183317 | führungsschicht | — | — | 84615 |
+| 183317 | führungsschicht | — | elite | 84615 |
 | 183318 | führungsschichten | — | — | 215560 |
 | 183319 | führungsschiene | — | — | 252667 |
 | 183320 | führungsschienen | — | — | 230492 |
@@ -3398,7 +3398,7 @@
 | 183386 | füllende | — | — | 239804 |
 | 183387 | füllenden | — | — | 209864 |
 | 183388 | füllendes | — | — | 506446 |
-| 183389 | füller | — | — | 33321 |
+| 183389 | füller | — | pulpen | 33321 |
 | 183390 | füllern | — | — | 350749 |
 | 183391 | füllers | — | — | 499925 |
 | 183392 | füllfaktor | — | — | 499926 |
@@ -3481,7 +3481,7 @@
 | 183469 | fünfeichen | — | — | 346193 |
 | 183470 | fünfeinhalb | — | — | 55754 |
 | 183471 | fünfen | — | — | 119551 |
-| 183472 | fünfer | — | — | 36106 |
+| 183472 | fünfer | — | lima | 36106 |
 | 183473 | fünfergruppe | — | — | 239805 |
 | 183474 | fünfergruppen | — | — | 227499 |
 | 183475 | fünferkette | — | — | 332771 |
@@ -3602,7 +3602,7 @@
 | 183590 | fünfteilige | — | — | 171562 |
 | 183591 | fünfteiligen | — | — | 130168 |
 | 183592 | fünfteiliges | — | — | 474457 |
-| 183593 | fünftel | — | — | 18130 |
+| 183593 | fünftel | — | kelima | 18130 |
 | 183594 | fünfteln | — | — | 198971 |
 | 183595 | fünftelregelung | — | — | 533993 |
 | 183596 | fünftels | — | — | 394513 |
@@ -3716,7 +3716,7 @@
 | 183704 | fürchtend | — | — | 291854 |
 | 183705 | fürchtende | — | — | 526872 |
 | 183706 | fürchtenden | — | — | 468282 |
-| 183707 | fürchterlich | — | — | 16056 |
+| 183707 | fürchterlich | — | keren | 16056 |
 | 183708 | fürchterliche | — | — | 37253 |
 | 183709 | fürchterlichem | — | — | 303580 |
 | 183710 | fürchterlichen | — | — | 44915 |
@@ -3766,7 +3766,7 @@
 | 183754 | fürs | — | — | 1236 |
 | 183755 | fürsich | — | — | 410361 |
 | 183756 | fürsie | — | — | 432704 |
-| 183757 | fürsorge | — | — | 17495 |
+| 183757 | fürsorge | — | kementerian | 17495 |
 | 183758 | fürsorgeamt | — | — | 506457 |
 | 183759 | fürsorgeanstalt | — | — | 562576 |
 | 183760 | fürsorgearbeit | — | — | 480546 |
@@ -3799,7 +3799,7 @@
 | 183787 | fürsorglichkeit | — | — | 188653 |
 | 183788 | fürsprache | — | — | 47815 |
 | 183789 | fürsprech | — | — | 438534 |
-| 183790 | fürsprecher | — | — | 36676 |
+| 183790 | fürsprecher | — | pembela | 36676 |
 | 183791 | fürsprecherin | — | — | 149709 |
 | 183792 | fürsprechern | — | — | 233586 |
 | 183793 | fürsprechers | — | — | 548337 |
@@ -3911,7 +3911,7 @@
 | 183899 | fürsterzbischofs | — | — | 555303 |
 | 183900 | fürsterzbischöfe | — | — | 608002 |
 | 183901 | fürsterzbischöflichen | — | — | 468286 |
-| 183902 | fürstin | — | — | 20446 |
+| 183902 | fürstin | — | ratu | 20446 |
 | 183903 | fürstinnen | — | — | 224478 |
 | 183904 | fürstl | — | — | 116197 |
 | 183905 | fürstlich | — | — | 33322 |
@@ -4071,7 +4071,7 @@
 | 184059 | gabby | — | — | 40241 |
 | 184060 | gabbys | — | — | 486903 |
 | 184061 | gabe | — | — | 7585 |
-| 184062 | gabel | — | — | 13304 |
+| 184062 | gabel | — | garpu | 13304 |
 | 184063 | gabelbach | — | — | 374447 |
 | 184064 | gabelbart | — | — | 600350 |
 | 184065 | gabelbaum | — | — | 608005 |
@@ -4121,7 +4121,7 @@
 | 184109 | gabis | — | — | 215562 |
 | 184110 | gabius | — | — | 299657 |
 | 184111 | gabl | — | — | 209866 |
-| 184112 | gable | — | — | 90902 |
+| 184112 | gable | — | garpu | 90902 |
 | 184113 | gablenberg | — | — | 209867 |
 | 184114 | gablentz | — | — | 399724 |
 | 184115 | gablenz | — | — | 105040 |
@@ -4294,7 +4294,7 @@
 | 184282 | gaflei | — | — | 616008 |
 | 184283 | gaflenz | — | — | 303584 |
 | 184284 | gafsa | — | — | 315803 |
-| 184285 | gag | — | — | 14468 |
+| 184285 | gag | — | hoaks | 14468 |
 | 184286 | gaga | — | — | 18461 |
 | 184287 | gagaku | — | — | 600353 |
 | 184288 | gagarin | — | — | 67725 |
@@ -4530,12 +4530,12 @@
 | 184518 | galavorstellung | — | — | 191257 |
 | 184519 | galax | — | — | 480553 |
 | 184520 | galaxia | — | — | 616011 |
-| 184521 | galaxie | — | — | 16605 |
+| 184521 | galaxie | — | galaksi | 16605 |
 | 184522 | galaxien | — | — | 24973 |
 | 184523 | galaxienhaufen | — | — | 176267 |
 | 184524 | galaxienhaufens | — | — | 493385 |
 | 184525 | galaxies | — | — | 284307 |
-| 184526 | galaxis | — | — | 32295 |
+| 184526 | galaxis | — | galaksi | 32295 |
 | 184527 | galaxus | — | — | 249392 |
 | 184528 | galaxy | — | — | 7737 |
 | 184529 | galaxys | — | — | 570031 |
@@ -4703,7 +4703,7 @@
 | 184691 | gallaudet | — | — | 360031 |
 | 184692 | gallay | — | — | 570034 |
 | 184693 | gallberg | — | — | 616016 |
-| 184694 | galle | — | — | 30831 |
+| 184694 | galle | — | empedu | 30831 |
 | 184695 | gallega | — | — | 548347 |
 | 184696 | gallego | — | — | 176268 |
 | 184697 | gallegos | — | — | 269705 |
@@ -5217,7 +5217,7 @@
 | 185205 | gangende | — | — | 608015 |
 | 185206 | gangenheit | — | — | 585064 |
 | 185207 | ganger | — | — | 360041 |
-| 185208 | ganges | — | — | 33873 |
+| 185208 | ganges | — | gangga | 33873 |
 | 185209 | ganggenauigkeit | — | — | 320006 |
 | 185210 | ganggestein | — | — | 577452 |
 | 185211 | ganggesteine | — | — | 499945 |
@@ -5309,7 +5309,7 @@
 | 185297 | ganove | — | — | 108154 |
 | 185298 | ganoven | — | — | 40243 |
 | 185299 | ganovenehre | — | — | 379416 |
-| 185300 | gans | — | — | 16606 |
+| 185300 | gans | — | angsa | 16606 |
 | 185301 | gansbach | — | — | 616024 |
 | 185302 | gansberg | — | — | 384385 |
 | 185303 | gansch | — | — | 307578 |
@@ -5522,7 +5522,7 @@
 | 185510 | garance | — | — | 364761 |
 | 185511 | garand | — | — | 493402 |
 | 185512 | garang | — | — | 311665 |
-| 185513 | garant | — | — | 21473 |
+| 185513 | garant | — | penjamin | 21473 |
 | 185514 | garanten | — | — | 57511 |
 | 185515 | garantenpflicht | — | — | 427026 |
 | 185516 | garantenstellung | — | — | 221445 |
@@ -5695,7 +5695,7 @@
 | 185683 | gareis | — | — | 116203 |
 | 185684 | garel | — | — | 379422 |
 | 185685 | garelli | — | — | 415882 |
-| 185686 | garen | — | — | 50951 |
+| 185686 | garen | — | masak | 50951 |
 | 185687 | garenfeld | — | — | 320007 |
 | 185688 | garenne | — | — | 456090 |
 | 185689 | garens | — | — | 513292 |
@@ -5778,7 +5778,7 @@
 | 185766 | garmischpartenkirchen | — | — | 541015 |
 | 185767 | garmo | — | — | 570050 |
 | 185768 | garms | — | — | 284315 |
-| 185769 | garn | — | — | 29857 |
+| 185769 | garn | — | benang | 29857 |
 | 185770 | garnacha | — | — | 421434 |
 | 185771 | garne | — | — | 63819 |
 | 185772 | garned | — | — | 224485 |
@@ -5926,7 +5926,7 @@
 | 185914 | gartenausstellung | — | — | 224487 |
 | 185915 | gartenbahn | — | — | 224488 |
 | 185916 | gartenbank | — | — | 111315 |
-| 185917 | gartenbau | — | — | 22614 |
+| 185917 | gartenbau | — | hortikultura | 22614 |
 | 185918 | gartenbauamt | — | — | 341640 |
 | 185919 | gartenbauausstellung | — | — | 273237 |
 | 185920 | gartenbaubetrieb | — | — | 215574 |
@@ -6473,7 +6473,7 @@
 | 186461 | gassama | — | — | 444317 |
 | 186462 | gasschlauch | — | — | 506481 |
 | 186463 | gasschutz | — | — | 534021 |
-| 186464 | gasse | — | — | 11802 |
+| 186464 | gasse | — | gang | 11802 |
 | 186465 | gassektor | — | — | 379427 |
 | 186466 | gassel | — | — | 315817 |
 | 186467 | gasseldorf | — | — | 468323 |
@@ -6527,7 +6527,7 @@
 | 186515 | gastartikel | — | — | 160242 |
 | 186516 | gastaufenthalt | — | — | 399738 |
 | 186517 | gastaufenthalte | — | — | 438560 |
-| 186518 | gastauftritt | — | — | 57513 |
+| 186518 | gastauftritt | — | kependudukan | 57513 |
 | 186519 | gastauftritte | — | — | 99064 |
 | 186520 | gastauftritten | — | — | 201688 |
 | 186521 | gastaut | — | — | 592809 |
@@ -6609,7 +6609,7 @@
 | 186597 | gastgewerblichen | — | — | 374457 |
 | 186598 | gastgruppen | — | — | 534022 |
 | 186599 | gastgärten | — | — | 328446 |
-| 186600 | gasthaus | — | — | 11610 |
+| 186600 | gasthaus | — | kedai | 11610 |
 | 186601 | gasthausbrauerei | — | — | 415895 |
 | 186602 | gasthause | — | — | 616040 |
 | 186603 | gasthauses | — | — | 67728 |
@@ -6772,7 +6772,7 @@
 | 186760 | gastsemester | — | — | 592815 |
 | 186761 | gastsolist | — | — | 480576 |
 | 186762 | gastsolisten | — | — | 438561 |
-| 186763 | gastspiel | — | — | 27100 |
+| 186763 | gastspiel | — | kependudukan | 27100 |
 | 186764 | gastspieldirektion | — | — | 468325 |
 | 186765 | gastspiele | — | — | 56613 |
 | 186766 | gastspielen | — | — | 88320 |
@@ -6884,7 +6884,7 @@
 | 186872 | gatame | — | — | 369581 |
 | 186873 | gatan | — | — | 608030 |
 | 186874 | gatas | — | — | 608031 |
-| 186875 | gate | — | — | 12427 |
+| 186875 | gate | — | gerbang | 12427 |
 | 186876 | gateau | — | — | 346218 |
 | 186877 | gated | — | — | 117843 |
 | 186878 | gatefold | — | — | 444321 |
@@ -6899,7 +6899,7 @@
 | 186887 | gaterslebener | — | — | 548378 |
 | 186888 | gates | — | — | 11803 |
 | 186889 | gateshead | — | — | 299680 |
-| 186890 | gateway | — | — | 35519 |
+| 186890 | gateway | — | gerbang | 35519 |
 | 186891 | gateways | — | — | 126532 |
 | 186892 | gatewood | — | — | 332789 |
 | 186893 | gath | — | — | 183551 |
@@ -6933,7 +6933,7 @@
 | 186921 | gatt | — | — | 102026 |
 | 186922 | gatta | — | — | 450223 |
 | 186923 | gattaca | — | — | 227521 |
-| 186924 | gatte | — | — | 21833 |
+| 186924 | gatte | — | suami | 21833 |
 | 186925 | gatten | — | — | 18131 |
 | 186926 | gattendorf | — | — | 215579 |
 | 186927 | gattenliebe | — | — | 600390 |
@@ -6983,7 +6983,7 @@
 | 186971 | gatzka | — | — | 506489 |
 | 186972 | gatzke | — | — | 315821 |
 | 186973 | gatzweiler | — | — | 273244 |
-| 186974 | gau | — | — | 17180 |
+| 186974 | gau | — | daerah | 17180 |
 | 186975 | gauamtsleiter | — | — | 462166 |
 | 186976 | gauaschach | — | — | 506490 |
 | 186977 | gaub | — | — | 369582 |
@@ -7072,7 +7072,7 @@
 | 187060 | gauklertruppe | — | — | 499972 |
 | 187061 | gaukönig | — | — | 600391 |
 | 187062 | gaukönigshofen | — | — | 262710 |
-| 187063 | gaul | — | — | 30336 |
+| 187063 | gaul | — | kuda | 30336 |
 | 187064 | gaula | — | — | 513307 |
 | 187065 | gauland | — | — | 17836 |
 | 187066 | gaulands | — | — | 164712 |
@@ -7273,7 +7273,7 @@
 | 187261 | gazas | — | — | 337194 |
 | 187262 | gazastreifen | — | — | 31792 |
 | 187263 | gazastreifens | — | — | 160246 |
-| 187264 | gaze | — | — | 69808 |
+| 187264 | gaze | — | kasa | 69808 |
 | 187265 | gazebo | — | — | 415899 |
 | 187266 | gazella | — | — | 438567 |
 | 187267 | gazelle | — | — | 46351 |
@@ -7470,7 +7470,7 @@
 | 187458 | gebeco | — | — | 462170 |
 | 187459 | gebeichtet | — | — | 89625 |
 | 187460 | gebein | — | — | 147612 |
-| 187461 | gebeine | — | — | 33326 |
+| 187461 | gebeine | — | tulang | 33326 |
 | 187462 | gebeinen | — | — | 114524 |
 | 187463 | gebeinhaus | — | — | 513310 |
 | 187464 | gebeizt | — | — | 153834 |
@@ -7490,7 +7490,7 @@
 | 187478 | geben | — | beri, memberi | 220 |
 | 187479 | gebenbach | — | — | 276855 |
 | 187480 | gebend | — | — | 132047 |
-| 187481 | gebende | — | — | 87020 |
+| 187481 | gebende | — | pemberi | 87020 |
 | 187482 | gebenden | — | — | 100526 |
 | 187483 | gebender | — | — | 341648 |
 | 187484 | gebendes | — | — | 394554 |
@@ -7498,7 +7498,7 @@
 | 187486 | gebenen | — | — | 570075 |
 | 187487 | gebens | — | — | 109750 |
 | 187488 | gebenstorf | — | — | 526925 |
-| 187489 | geber | — | — | 34392 |
+| 187489 | geber | — | pemberi | 34392 |
 | 187490 | geberde | — | — | 616053 |
 | 187491 | geberin | — | — | 444331 |
 | 187492 | geberit | — | — | 135828 |
@@ -7587,7 +7587,7 @@
 | 187575 | gebettet | — | — | 56615 |
 | 187576 | gebettete | — | — | 399747 |
 | 187577 | gebetteten | — | — | 384405 |
-| 187578 | gebeugt | — | — | 33327 |
+| 187578 | gebeugt | — | bengkok | 33327 |
 | 187579 | gebeugte | — | — | 171572 |
 | 187580 | gebeugtem | — | — | 230518 |
 | 187581 | gebeugten | — | — | 128323 |
@@ -7614,7 +7614,7 @@
 | 187602 | gebietend | — | — | 181079 |
 | 187603 | gebietende | — | — | 350783 |
 | 187604 | gebietenden | — | — | 355512 |
-| 187605 | gebieter | — | — | 53350 |
+| 187605 | gebieter | — | tuan | 53350 |
 | 187606 | gebieterin | — | — | 126535 |
 | 187607 | gebieterisch | — | — | 233619 |
 | 187608 | gebieterische | — | — | 421447 |
@@ -7688,7 +7688,7 @@
 | 187676 | gebietsänderung | — | — | 577480 |
 | 187677 | gebietsänderungen | — | — | 520181 |
 | 187678 | gebietsänderungsvertrag | — | — | 389456 |
-| 187679 | gebilde | — | — | 21115 |
+| 187679 | gebilde | — | ciptaan | 21115 |
 | 187680 | gebilden | — | — | 114525 |
 | 187681 | gebildes | — | — | 173918 |
 | 187682 | gebildet | — | — | 3030 |
@@ -7868,7 +7868,7 @@
 | 187856 | gebn | — | — | 151771 |
 | 187857 | gebo | — | — | 243000 |
 | 187858 | gebockt | — | — | 394557 |
-| 187859 | gebogen | — | — | 23786 |
+| 187859 | gebogen | — | lengkung | 23786 |
 | 187860 | gebogene | — | — | 44275 |
 | 187861 | gebogenem | — | — | 135830 |
 | 187862 | gebogenen | — | — | 36680 |
@@ -8206,7 +8206,7 @@
 | 188194 | geburtsh | — | — | 592833 |
 | 188195 | geburtshaus | — | — | 40245 |
 | 188196 | geburtshauses | — | — | 191268 |
-| 188197 | geburtshelfer | — | — | 52529 |
+| 188197 | geburtshelfer | — | bidan | 52529 |
 | 188198 | geburtshelferin | — | — | 183554 |
 | 188199 | geburtshelferinnen | — | — | 315831 |
 | 188200 | geburtshelferkröte | — | — | 456107 |
@@ -8378,7 +8378,7 @@
 | 188366 | gebärhaus | — | — | 379441 |
 | 188367 | gebärmaschine | — | — | 324219 |
 | 188368 | gebärmaschinen | — | — | 233624 |
-| 188369 | gebärmutter | — | — | 24566 |
+| 188369 | gebärmutter | — | rahim | 24566 |
 | 188370 | gebärmutterentfernung | — | — | 364786 |
 | 188371 | gebärmutterentzündung | — | — | 450236 |
 | 188372 | gebärmutterhals | — | — | 149720 |
@@ -8650,7 +8650,7 @@
 | 188638 | gechlortem | — | — | 570079 |
 | 188639 | gechlortes | — | — | 486955 |
 | 188640 | gechter | — | — | 506499 |
-| 188641 | geck | — | — | 70868 |
+| 188641 | geck | — | rem | 70868 |
 | 188642 | geckeler | — | — | 427047 |
 | 188643 | gecken | — | — | 155978 |
 | 188644 | gecko | — | — | 59275 |
@@ -9028,7 +9028,7 @@
 | 189016 | gedruckter | — | — | 52531 |
 | 189017 | gedrucktes | — | — | 50953 |
 | 189018 | gedrueckt | — | — | 520191 |
-| 189019 | gedrungen | — | — | 45621 |
+| 189019 | gedrungen | — | jongkok | 45621 |
 | 189020 | gedrungene | — | — | 128328 |
 | 189021 | gedrungenem | — | — | 541053 |
 | 189022 | gedrungenen | — | — | 122990 |
@@ -9067,7 +9067,7 @@
 | 189055 | geduldeten | — | — | 97661 |
 | 189056 | geduldeter | — | — | 218494 |
 | 189057 | geduldetes | — | — | 526940 |
-| 189058 | geduldig | — | — | 11387 |
+| 189058 | geduldig | — | sabar | 11387 |
 | 189059 | geduldige | — | — | 66752 |
 | 189060 | geduldigem | — | — | 427054 |
 | 189061 | geduldigen | — | — | 76299 |
@@ -9184,7 +9184,7 @@
 | 189172 | gedünsteter | — | — | 405067 |
 | 189173 | gedünstetes | — | — | 337214 |
 | 189174 | gedüst | — | — | 196367 |
-| 189175 | gee | — | — | 58368 |
+| 189175 | gee | — | ada | 58368 |
 | 189176 | geebnet | — | — | 47089 |
 | 189177 | geef | — | — | 462184 |
 | 189178 | geehelicht | — | — | 221462 |
@@ -9378,7 +9378,7 @@
 | 189366 | gefahrgütern | — | — | 499994 |
 | 189367 | gefahrlich | — | — | 183559 |
 | 189368 | gefahrliche | — | — | 555363 |
-| 189369 | gefahrlos | — | — | 35522 |
+| 189369 | gefahrlos | — | brankas | 35522 |
 | 189370 | gefahrlose | — | — | 160260 |
 | 189371 | gefahrlosen | — | — | 196369 |
 | 189372 | gefahrloser | — | — | 311690 |
@@ -9413,7 +9413,7 @@
 | 189401 | gefallenem | — | — | 462189 |
 | 189402 | gefallenen | — | — | 13758 |
 | 189403 | gefallenendenkmal | — | — | 513327 |
-| 189404 | gefallener | — | — | 56619 |
+| 189404 | gefallener | — | korban | 56619 |
 | 189405 | gefallenes | — | — | 196370 |
 | 189406 | gefallens | — | — | 284337 |
 | 189407 | gefallsucht | — | — | 486962 |
@@ -9448,7 +9448,7 @@
 | 189436 | gefangenentransport | — | — | 167043 |
 | 189437 | gefangenentransporte | — | — | 369595 |
 | 189438 | gefangenentransporter | — | — | 256079 |
-| 189439 | gefangener | — | — | 22987 |
+| 189439 | gefangener | — | tahanan | 22987 |
 | 189440 | gefangenes | — | — | 196372 |
 | 189441 | gefangengehalten | — | — | 137782 |
 | 189442 | gefangengehaltenen | — | — | 592851 |
@@ -9970,11 +9970,11 @@
 | 189958 | gefährlichsten | — | — | 22211 |
 | 189959 | gefährlichster | — | — | 181093 |
 | 189960 | gefährlichstes | — | — | 474522 |
-| 189961 | gefährt | — | — | 27106 |
-| 189962 | gefährte | — | — | 35523 |
+| 189961 | gefährt | — | kendaraan | 27106 |
+| 189962 | gefährte | — | teman | 35523 |
 | 189963 | gefährten | — | — | 17183 |
 | 189964 | gefährtes | — | — | 499996 |
-| 189965 | gefährtin | — | — | 38485 |
+| 189965 | gefährtin | — | teman | 38485 |
 | 189966 | gefährtinnen | — | — | 135841 |
 | 189967 | gefährts | — | — | 196375 |
 | 189968 | gefährung | — | — | 506513 |
@@ -9984,7 +9984,7 @@
 | 189972 | gefälles | — | — | 130183 |
 | 189973 | gefällestrecke | — | — | 585124 |
 | 189974 | gefällestrecken | — | — | 541062 |
-| 189975 | gefällig | — | — | 18136 |
+| 189975 | gefällig | — | patuh | 18136 |
 | 189976 | gefällige | — | — | 96316 |
 | 189977 | gefälligem | — | — | 374487 |
 | 189978 | gefälligen | — | — | 105056 |
@@ -10158,7 +10158,7 @@
 | 190146 | geförderter | — | — | 93521 |
 | 190147 | gefördertes | — | — | 97668 |
 | 190148 | gefü | — | — | 526949 |
-| 190149 | gefüge | — | — | 28915 |
+| 190149 | gefüge | — | kerangka | 28915 |
 | 190150 | gefügen | — | — | 456122 |
 | 190151 | gefüges | — | — | 164720 |
 | 190152 | gefügig | — | — | 42909 |
@@ -10241,7 +10241,7 @@
 | 190229 | gefühlten | — | — | 22989 |
 | 190230 | gefühlter | — | — | 80980 |
 | 190231 | gefühltes | — | — | 122993 |
-| 190232 | gefühlvoll | — | — | 46359 |
+| 190232 | gefühlvoll | — | perasaan | 46359 |
 | 190233 | gefühlvolle | — | — | 54906 |
 | 190234 | gefühlvollem | — | — | 421467 |
 | 190235 | gefühlvollen | — | — | 65775 |
@@ -11106,7 +11106,7 @@
 | 191094 | geheim | — | — | 8179 |
 | 191095 | geheimabkommen | — | — | 252713 |
 | 191096 | geheimabteilung | — | — | 444365 |
-| 191097 | geheimagent | — | — | 65782 |
+| 191097 | geheimagent | — | hantu | 65782 |
 | 191098 | geheimagenten | — | — | 72971 |
 | 191099 | geheimagentin | — | — | 246159 |
 | 191100 | geheimakte | — | — | 139697 |
@@ -11209,7 +11209,7 @@
 | 191197 | geheimgänge | — | — | 280546 |
 | 191198 | geheimgängen | — | — | 474532 |
 | 191199 | geheimhalten | — | — | 141652 |
-| 191200 | geheimhaltung | — | — | 22617 |
+| 191200 | geheimhaltung | — | kerahasiaan | 22617 |
 | 191201 | geheimhaltungs | — | — | 438591 |
 | 191202 | geheimhaltungsgrad | — | — | 570102 |
 | 191203 | geheimhaltungsgründen | — | — | 410419 |
@@ -11242,7 +11242,7 @@
 | 191230 | geheimnis | — | — | 3351 |
 | 191231 | geheimnise | — | — | 493453 |
 | 191232 | geheimniskrämer | — | — | 341679 |
-| 191233 | geheimniskrämerei | — | — | 82172 |
+| 191233 | geheimniskrämerei | — | kerahasiaan | 82172 |
 | 191234 | geheimniskrämerisch | — | — | 513350 |
 | 191235 | geheimniss | — | — | 102033 |
 | 191236 | geheimnisschutz | — | — | 468372 |
@@ -11259,7 +11259,7 @@
 | 191247 | geheimnisumwitterten | — | — | 239837 |
 | 191248 | geheimnisverrat | — | — | 135848 |
 | 191249 | geheimnisverrats | — | — | 141653 |
-| 191250 | geheimnisvoll | — | — | 27108 |
+| 191250 | geheimnisvoll | — | aneh | 27108 |
 | 191251 | geheimnisvolle | — | — | 15282 |
 | 191252 | geheimnisvollem | — | — | 269737 |
 | 191253 | geheimnisvollen | — | — | 22216 |
@@ -11389,7 +11389,7 @@
 | 191377 | gehhilfen | — | — | 143593 |
 | 191378 | gehiessen | — | — | 480615 |
 | 191379 | gehievt | — | — | 100538 |
-| 191380 | gehilfe | — | — | 43628 |
+| 191380 | gehilfe | — | pembantu | 43628 |
 | 191381 | gehilfen | — | — | 39059 |
 | 191382 | gehilfenprüfung | — | — | 364805 |
 | 191383 | gehilfenschaft | — | — | 462210 |
@@ -11601,7 +11601,7 @@
 | 191589 | gehse | — | — | 207148 |
 | 191590 | gehst | — | — | 3490 |
 | 191591 | gehste | — | — | 100541 |
-| 191592 | gehsteig | — | — | 47092 |
+| 191592 | gehsteig | — | trotoar | 47092 |
 | 191593 | gehsteige | — | — | 141654 |
 | 191594 | gehsteigen | — | — | 196380 |
 | 191595 | gehsteiges | — | — | 608076 |
@@ -11630,7 +11630,7 @@
 | 191618 | gehversuche | — | — | 80983 |
 | 191619 | gehversuchen | — | — | 224519 |
 | 191620 | gehwagen | — | — | 239840 |
-| 191621 | gehweg | — | — | 16613 |
+| 191621 | gehweg | — | trotoar | 16613 |
 | 191622 | gehwege | — | — | 45624 |
 | 191623 | gehwegen | — | — | 55771 |
 | 191624 | gehweges | — | — | 249436 |
@@ -11833,7 +11833,7 @@
 | 191821 | geifernder | — | — | 600444 |
 | 191822 | geifert | — | — | 224522 |
 | 191823 | geigant | — | — | 355542 |
-| 191824 | geige | — | — | 15284 |
+| 191824 | geige | — | biola | 15284 |
 | 191825 | geigel | — | — | 374497 |
 | 191826 | geigelstein | — | — | 608080 |
 | 191827 | geigen | — | — | 34967 |
@@ -11937,7 +11937,7 @@
 | 191925 | geischt | — | — | 616111 |
 | 191926 | geise | — | — | 173943 |
 | 191927 | geisecke | — | — | 520219 |
-| 191928 | geisel | — | — | 10803 |
+| 191928 | geisel | — | sandera | 10803 |
 | 191929 | geiselbach | — | — | 307615 |
 | 191930 | geiselbefreiung | — | — | 186143 |
 | 191931 | geiselbefreiungen | — | — | 468378 |
@@ -12002,7 +12002,7 @@
 | 191990 | geismarer | — | — | 600447 |
 | 191991 | geismühle | — | — | 555395 |
 | 191992 | geison | — | — | 389496 |
-| 191993 | geiss | — | — | 47093 |
+| 191993 | geiss | — | kambing | 47093 |
 | 191994 | geissberg | — | — | 468379 |
 | 191995 | geissblatt | — | — | 181107 |
 | 191996 | geissbock | — | — | 119573 |
@@ -12162,7 +12162,7 @@
 | 192150 | geistesverwirrung | — | — | 506534 |
 | 192151 | geisteswelt | — | — | 188688 |
 | 192152 | geisteswissenschaft | — | — | 67737 |
-| 192153 | geisteswissenschaften | — | — | 21837 |
+| 192153 | geisteswissenschaften | — | humaniora | 21837 |
 | 192154 | geisteswissenschaftler | — | — | 79803 |
 | 192155 | geisteswissenschaftlern | — | — | 183577 |
 | 192156 | geisteswissenschaftlich | — | — | 243021 |
@@ -12205,7 +12205,7 @@
 | 192193 | geistloser | — | — | 295795 |
 | 192194 | geistloses | — | — | 493460 |
 | 192195 | geistlosigkeit | — | — | 427078 |
-| 192196 | geistreich | — | — | 52532 |
+| 192196 | geistreich | — | jenaka | 52532 |
 | 192197 | geistreiche | — | — | 77470 |
 | 192198 | geistreichem | — | — | 444373 |
 | 192199 | geistreichen | — | — | 77471 |
@@ -12347,7 +12347,7 @@
 | 192335 | gekerbten | — | — | 252719 |
 | 192336 | gekernt | — | — | 608087 |
 | 192337 | gekesselt | — | — | 399778 |
-| 192338 | gekettet | — | — | 72975 |
+| 192338 | gekettet | — | berantai | 72975 |
 | 192339 | gekeucht | — | — | 541085 |
 | 192340 | gekeult | — | — | 221487 |
 | 192341 | geki | — | — | 585148 |
@@ -12636,7 +12636,7 @@
 | 192624 | geküsst | — | — | 17844 |
 | 192625 | geküsste | — | — | 355551 |
 | 192626 | geküssten | — | — | 570115 |
-| 192627 | gel | — | — | 15286 |
+| 192627 | gel | — | gel | 15286 |
 | 192628 | gela | — | — | 106635 |
 | 192629 | gelabber | — | — | 427082 |
 | 192630 | gelabelt | — | — | 303647 |
@@ -12683,7 +12683,7 @@
 | 192671 | gelangte | — | — | 9693 |
 | 192672 | gelangten | — | — | 12855 |
 | 192673 | gelangtes | — | — | 555405 |
-| 192674 | gelangweilt | — | — | 18139 |
+| 192674 | gelangweilt | — | bosan | 18139 |
 | 192675 | gelangweilte | — | — | 79806 |
 | 192676 | gelangweiltem | — | — | 600454 |
 | 192677 | gelangweilten | — | — | 92261 |
@@ -12712,7 +12712,7 @@
 | 192700 | gelateria | — | — | 415947 |
 | 192701 | gelati | — | — | 291892 |
 | 192702 | gelatin | — | — | 438606 |
-| 192703 | gelatine | — | — | 33881 |
+| 192703 | gelatine | — | agar | 33881 |
 | 192704 | gelatineschicht | — | — | 541087 |
 | 192705 | gelatinös | — | — | 592881 |
 | 192706 | gelatinöse | — | — | 384440 |
@@ -12866,7 +12866,7 @@
 | 192854 | geldbetrags | — | — | 246168 |
 | 192855 | geldbeträge | — | — | 64798 |
 | 192856 | geldbeträgen | — | — | 147635 |
-| 192857 | geldbeutel | — | — | 11612 |
+| 192857 | geldbeutel | — | dompet | 11612 |
 | 192858 | geldbeuteln | — | — | 341692 |
 | 192859 | geldbeutels | — | — | 183580 |
 | 192860 | geldbewegungen | — | — | 324244 |
@@ -12876,7 +12876,7 @@
 | 192864 | geldbriefträger | — | — | 592885 |
 | 192865 | geldbusse | — | — | 34396 |
 | 192866 | geldbussen | — | — | 63838 |
-| 192867 | geldbörse | — | — | 18796 |
+| 192867 | geldbörse | — | dompet | 18796 |
 | 192868 | geldbörsel | — | — | 450263 |
 | 192869 | geldbörsen | — | — | 65786 |
 | 192870 | geldbörserl | — | — | 486992 |
@@ -12899,7 +12899,7 @@
 | 192887 | geldeinwurf | — | — | 500020 |
 | 192888 | geldelite | — | — | 513366 |
 | 192889 | geldentschädigung | — | — | 212694 |
-| 192890 | geldentwertung | — | — | 90920 |
+| 192890 | geldentwertung | — | inflasi | 90920 |
 | 192891 | gelder | — | — | 8020 |
 | 192892 | gelderblom | — | — | 350809 |
 | 192893 | gelderland | — | — | 128340 |
@@ -13446,7 +13446,7 @@
 | 193434 | geliebte | — | kekasih | 7877 |
 | 193435 | geliebtem | — | — | 364815 |
 | 193436 | geliebten | — | — | 6883 |
-| 193437 | geliebter | — | — | 22622 |
+| 193437 | geliebter | — | kekasih | 22622 |
 | 193438 | geliebtes | — | — | 33882 |
 | 193439 | geliebtesten | — | — | 450268 |
 | 193440 | geliebtwerden | — | — | 570130 |
@@ -13720,7 +13720,7 @@
 | 193708 | geländeprofil | — | — | 480639 |
 | 193709 | geländeprüfung | — | — | 384446 |
 | 193710 | geländepunkte | — | — | 555416 |
-| 193711 | geländer | — | — | 20779 |
+| 193711 | geländer | — | pagar | 20779 |
 | 193712 | geländereifen | — | — | 592898 |
 | 193713 | geländereiten | — | — | 462228 |
 | 193714 | geländeritt | — | — | 191286 |
@@ -13798,7 +13798,7 @@
 | 193786 | gelöt | — | — | 288165 |
 | 193787 | gelötet | — | — | 121267 |
 | 193788 | gelöteten | — | — | 520238 |
-| 193789 | gelübde | — | — | 27567 |
+| 193789 | gelübde | — | profesi | 27567 |
 | 193790 | gelübden | — | — | 218510 |
 | 193791 | gelübdes | — | — | 169311 |
 | 193792 | gelübte | — | — | 608100 |
@@ -13828,14 +13828,14 @@
 | 193816 | gemaelde | — | — | 570132 |
 | 193817 | gemaess | — | — | 541096 |
 | 193818 | gemafreie | — | — | 266195 |
-| 193819 | gemahl | — | — | 31321 |
+| 193819 | gemahl | — | suami | 31321 |
 | 193820 | gemahlen | — | — | 46368 |
 | 193821 | gemahlene | — | — | 74030 |
 | 193822 | gemahlenem | — | — | 105064 |
 | 193823 | gemahlenen | — | — | 84640 |
 | 193824 | gemahlener | — | — | 112941 |
 | 193825 | gemahlenes | — | — | 249448 |
-| 193826 | gemahlin | — | — | 15791 |
+| 193826 | gemahlin | — | istri | 15791 |
 | 193827 | gemahlinnen | — | — | 176318 |
 | 193828 | gemahls | — | — | 117867 |
 | 193829 | gemahlt | — | — | 526987 |
@@ -14519,7 +14519,7 @@
 | 194507 | gemessener | — | — | 176321 |
 | 194508 | gemessenes | — | — | 487003 |
 | 194509 | gemessert | — | — | 266199 |
-| 194510 | gemetzel | — | — | 44935 |
+| 194510 | gemetzel | — | pembantaian | 44935 |
 | 194511 | gemetzels | — | — | 128341 |
 | 194512 | gemetzelt | — | — | 415956 |
 | 194513 | gemeuchelt | — | — | 181118 |
@@ -15391,7 +15391,7 @@
 | 195379 | generikahersteller | — | — | 360088 |
 | 195380 | generikum | — | — | 176327 |
 | 195381 | generis | — | — | 116232 |
-| 195382 | generisch | — | — | 85836 |
+| 195382 | generisch | — | generik | 85836 |
 | 195383 | generische | — | — | 48617 |
 | 195384 | generischem | — | — | 480655 |
 | 195385 | generischen | — | — | 61071 |
@@ -15442,7 +15442,7 @@
 | 195430 | genetic | — | — | 97680 |
 | 195431 | genetically | — | — | 369644 |
 | 195432 | genetics | — | — | 97681 |
-| 195433 | genetik | — | — | 24168 |
+| 195433 | genetik | — | genetika | 24168 |
 | 195434 | genetiker | — | — | 83420 |
 | 195435 | genetikerin | — | — | 405106 |
 | 195436 | genetikern | — | — | 337248 |
@@ -15656,7 +15656,7 @@
 | 195644 | genoa | — | — | 183592 |
 | 195645 | genocide | — | — | 70880 |
 | 195646 | genogramm | — | — | 541117 |
-| 195647 | genom | — | — | 38489 |
+| 195647 | genom | — | genom | 38489 |
 | 195648 | genomanalyse | — | — | 324261 |
 | 195649 | genome | — | — | 90931 |
 | 195650 | genomen | — | — | 153862 |
@@ -15692,12 +15692,12 @@
 | 195680 | genossen | — | — | 4092 |
 | 195681 | genossene | — | — | 432816 |
 | 195682 | genossenen | — | — | 280575 |
-| 195683 | genossenschaft | — | — | 11179 |
+| 195683 | genossenschaft | — | koperasi | 11179 |
 | 195684 | genossenschaften | — | — | 22625 |
 | 195685 | genossenschafter | — | — | 149746 |
 | 195686 | genossenschaftern | — | — | 520258 |
 | 195687 | genossenschaftler | — | — | 299734 |
-| 195688 | genossenschaftlich | — | — | 96330 |
+| 195688 | genossenschaftlich | — | koperasi | 96330 |
 | 195689 | genossenschaftliche | — | — | 65791 |
 | 195690 | genossenschaftlichem | — | — | 577559 |
 | 195691 | genossenschaftlichen | — | — | 45634 |
@@ -15892,7 +15892,7 @@
 | 195880 | gentzgasse | — | — | 616148 |
 | 195881 | gentzsch | — | — | 394621 |
 | 195882 | genu | — | — | 139716 |
-| 195883 | genua | — | — | 16905 |
+| 195883 | genua | — | genoa | 16905 |
 | 195884 | genuas | — | — | 171606 |
 | 195885 | genuch | — | — | 374522 |
 | 195886 | genuckelt | — | — | 410462 |
@@ -15910,8 +15910,8 @@
 | 195898 | genugend | — | — | 432820 |
 | 195899 | genugsam | — | — | 427113 |
 | 195900 | genugt | — | — | 520264 |
-| 195901 | genugtuung | — | — | 21120 |
-| 195902 | genuin | — | — | 54137 |
+| 195901 | genugtuung | — | peradilan | 21120 |
+| 195902 | genuin | — | tulen | 54137 |
 | 195903 | genuina | — | — | 415973 |
 | 195904 | genuine | — | — | 97684 |
 | 195905 | genuinen | — | — | 199019 |
@@ -15919,7 +15919,7 @@
 | 195907 | genuines | — | — | 389523 |
 | 195908 | genuit | — | — | 444406 |
 | 195909 | genung | — | — | 97685 |
-| 195910 | genus | — | — | 24169 |
+| 195910 | genus | — | jenis | 24169 |
 | 195911 | genuschel | — | — | 332845 |
 | 195912 | genuschelt | — | — | 186161 |
 | 195913 | genuss | — | — | 5226 |
@@ -16082,7 +16082,7 @@
 | 196070 | geodynamik | — | — | 123014 |
 | 196071 | geodynamische | — | — | 534135 |
 | 196072 | geodynamischen | — | — | 608129 |
-| 196073 | geodäsie | — | — | 69825 |
+| 196073 | geodäsie | — | geodesi | 69825 |
 | 196074 | geodät | — | — | 295819 |
 | 196075 | geodäten | — | — | 259386 |
 | 196076 | geodätisch | — | — | 389525 |
@@ -16118,10 +16118,10 @@
 | 196106 | geografia | — | — | 303666 |
 | 196107 | geografica | — | — | 394623 |
 | 196108 | geografico | — | — | 493490 |
-| 196109 | geografie | — | — | 39064 |
+| 196109 | geografie | — | geografi | 39064 |
 | 196110 | geografieunterricht | — | — | 527013 |
 | 196111 | geografin | — | — | 394624 |
-| 196112 | geografisch | — | — | 41566 |
+| 196112 | geografisch | — | geografis | 41566 |
 | 196113 | geografische | — | — | 33886 |
 | 196114 | geografischem | — | — | 520266 |
 | 196115 | geografischen | — | — | 32312 |
@@ -16135,7 +16135,7 @@
 | 196123 | geographic | — | — | 54138 |
 | 196124 | geographica | — | — | 186162 |
 | 196125 | geographical | — | — | 119584 |
-| 196126 | geographie | — | — | 11613 |
+| 196126 | geographie | — | geografi | 11613 |
 | 196127 | geographielehrer | — | — | 562703 |
 | 196128 | geographien | — | — | 394625 |
 | 196129 | geographieunterricht | — | — | 273290 |
@@ -16172,7 +16172,7 @@
 | 196160 | geologic | — | — | 444408 |
 | 196161 | geologica | — | — | 315876 |
 | 196162 | geological | — | — | 93539 |
-| 196163 | geologie | — | — | 16616 |
+| 196163 | geologie | — | geologi | 16616 |
 | 196164 | geologin | — | — | 199020 |
 | 196165 | geologisch | — | — | 45636 |
 | 196166 | geologische | — | — | 21480 |
@@ -16235,7 +16235,7 @@
 | 196223 | geophys | — | — | 384469 |
 | 196224 | geophysical | — | — | 243043 |
 | 196225 | geophysics | — | — | 360091 |
-| 196226 | geophysik | — | — | 66766 |
+| 196226 | geophysik | — | geofisika | 66766 |
 | 196227 | geophysikalisch | — | — | 520268 |
 | 196228 | geophysikalische | — | — | 135873 |
 | 196229 | geophysikalischen | — | — | 119586 |
@@ -16290,7 +16290,7 @@
 | 196278 | georgetown | — | — | 54139 |
 | 196279 | georgette | — | — | 100553 |
 | 196280 | georgi | — | — | 39065 |
-| 196281 | georgia | — | — | 16906 |
+| 196281 | georgia | — | georgia | 16906 |
 | 196282 | georgiades | — | — | 311729 |
 | 196283 | georgiadis | — | — | 324266 |
 | 196284 | georgian | — | — | 221510 |
@@ -16302,7 +16302,7 @@
 | 196290 | georgias | — | — | 193765 |
 | 196291 | georgica | — | — | 193766 |
 | 196292 | georgie | — | — | 79812 |
-| 196293 | georgien | — | — | 13979 |
+| 196293 | georgien | — | georgia | 13979 |
 | 196294 | georgiens | — | — | 68772 |
 | 196295 | georgier | — | — | 54923 |
 | 196296 | georgierin | — | — | 307638 |
@@ -16700,7 +16700,7 @@
 | 196688 | gepäckraumvolumen | — | — | 541125 |
 | 196689 | gepäcks | — | — | 106647 |
 | 196690 | gepäckschein | — | — | 341723 |
-| 196691 | gepäckstück | — | — | 82188 |
+| 196691 | gepäckstück | — | bagasi | 82188 |
 | 196692 | gepäckstücke | — | — | 90934 |
 | 196693 | gepäckstücken | — | — | 207175 |
 | 196694 | gepäckstücks | — | — | 500055 |
@@ -17168,7 +17168,7 @@
 | 197156 | gerichteter | — | — | 75145 |
 | 197157 | gerichtetes | — | — | 88342 |
 | 197158 | gerichtetheit | — | — | 493495 |
-| 197159 | gerichtlich | — | — | 15022 |
+| 197159 | gerichtlich | — | yudisial | 15022 |
 | 197160 | gerichtliche | — | — | 21484 |
 | 197161 | gerichtlichem | — | — | 256129 |
 | 197162 | gerichtlichen | — | — | 20782 |
@@ -17255,7 +17255,7 @@
 | 197243 | gerichtslaube | — | — | 438635 |
 | 197244 | gerichtslinde | — | — | 468437 |
 | 197245 | gerichtsmedizin | — | — | 62890 |
-| 197246 | gerichtsmediziner | — | — | 49395 |
+| 197246 | gerichtsmediziner | — | koroner | 49395 |
 | 197247 | gerichtsmedizinerin | — | — | 133953 |
 | 197248 | gerichtsmedizinern | — | — | 364841 |
 | 197249 | gerichtsmediziners | — | — | 236826 |
@@ -17410,7 +17410,7 @@
 | 197398 | geringeres | — | — | 26691 |
 | 197399 | geringern | — | — | 500062 |
 | 197400 | geringes | — | — | 20122 |
-| 197401 | geringfügig | — | — | 12638 |
+| 197401 | geringfügig | — | anak | 12638 |
 | 197402 | geringfügige | — | — | 30848 |
 | 197403 | geringfügigem | — | — | 364844 |
 | 197404 | geringfügigen | — | — | 42237 |
@@ -17533,7 +17533,7 @@
 | 197521 | gerloff | — | — | 149750 |
 | 197522 | gerlos | — | — | 204407 |
 | 197523 | gerlospass | — | — | 493499 |
-| 197524 | germ | — | — | 62892 |
+| 197524 | germ | — | ragi | 62892 |
 | 197525 | germa | — | — | 201744 |
 | 197526 | germain | — | — | 21123 |
 | 197527 | germaine | — | — | 80996 |
@@ -17901,7 +17901,7 @@
 | 197889 | geruchsprobe | — | — | 421524 |
 | 197890 | geruchsproben | — | — | 562721 |
 | 197891 | geruchsrezeptoren | — | — | 432835 |
-| 197892 | geruchssinn | — | — | 52543 |
+| 197892 | geruchssinn | — | penciuman | 52543 |
 | 197893 | geruchssinnes | — | — | 608148 |
 | 197894 | geruchssinns | — | — | 236829 |
 | 197895 | geruchsstoff | — | — | 389538 |
@@ -18052,7 +18052,7 @@
 | 198040 | gerätturnen | — | — | 111347 |
 | 198041 | gerätturner | — | — | 487034 |
 | 198042 | geräubert | — | — | 592944 |
-| 198043 | geräuchert | — | — | 72988 |
+| 198043 | geräuchert | — | asap | 72988 |
 | 198044 | geräucherte | — | — | 89646 |
 | 198045 | geräuchertem | — | — | 149755 |
 | 198046 | geräucherten | — | — | 92270 |
@@ -18115,7 +18115,7 @@
 | 198103 | gerónimo | — | — | 374537 |
 | 198104 | gerö | — | — | 513420 |
 | 198105 | geröchelt | — | — | 592945 |
-| 198106 | geröll | — | — | 39641 |
+| 198106 | geröll | — | serpihan | 39641 |
 | 198107 | gerölle | — | — | 236830 |
 | 198108 | geröllen | — | — | 341736 |
 | 198109 | geröllfeld | — | — | 288191 |
@@ -18200,7 +18200,7 @@
 | 198188 | gesalbte | — | — | 145648 |
 | 198189 | gesalbten | — | — | 147653 |
 | 198190 | gesalbter | — | — | 249473 |
-| 198191 | gesalzen | — | — | 68777 |
+| 198191 | gesalzen | — | asin | 68777 |
 | 198192 | gesalzene | — | — | 97690 |
 | 198193 | gesalzenem | — | — | 221518 |
 | 198194 | gesalzenen | — | — | 139726 |
@@ -18306,7 +18306,7 @@
 | 198294 | gesamtbestands | — | — | 541141 |
 | 198295 | gesamtbesucherzahl | — | — | 480686 |
 | 198296 | gesamtbetrachtung | — | — | 102055 |
-| 198297 | gesamtbetrag | — | — | 52545 |
+| 198297 | gesamtbetrag | — | jumlah | 52545 |
 | 198298 | gesamtbetrages | — | — | 291923 |
 | 198299 | gesamtbetrags | — | — | 303676 |
 | 198300 | gesamtbetrieb | — | — | 280602 |
@@ -18713,7 +18713,7 @@
 | 198701 | gesamtstädtischen | — | — | 291930 |
 | 198702 | gesamtstärke | — | — | 149758 |
 | 198703 | gesamtstückzahl | — | — | 608153 |
-| 198704 | gesamtsumme | — | — | 32827 |
+| 198704 | gesamtsumme | — | jumlah | 32827 |
 | 198705 | gesamtsummen | — | — | 456189 |
 | 198706 | gesamtsystem | — | — | 59288 |
 | 198707 | gesamtsysteme | — | — | 474595 |
@@ -19292,7 +19292,7 @@
 | 199280 | geschichtswerkstätten | — | — | 432851 |
 | 199281 | geschichtswettbewerb | — | — | 215625 |
 | 199282 | geschichtswissen | — | — | 276926 |
-| 199283 | geschichtswissenschaft | — | — | 25822 |
+| 199283 | geschichtswissenschaft | — | sejarah | 25822 |
 | 199284 | geschichtswissenschaften | — | — | 114558 |
 | 199285 | geschichtswissenschaftler | — | — | 233679 |
 | 199286 | geschichtswissenschaftlern | — | — | 570180 |
@@ -19329,7 +19329,7 @@
 | 199317 | geschiebemergel | — | — | 212725 |
 | 199318 | geschieben | — | — | 266223 |
 | 199319 | geschied | — | — | 432852 |
-| 199320 | geschieden | — | — | 11180 |
+| 199320 | geschieden | — | bercerai | 11180 |
 | 199321 | geschiedene | — | — | 32315 |
 | 199322 | geschiedenen | — | — | 39643 |
 | 199323 | geschiedener | — | — | 105080 |
@@ -19708,7 +19708,7 @@
 | 199696 | geschmatzt | — | — | 534176 |
 | 199697 | geschmaust | — | — | 444446 |
 | 199698 | geschmeckt | — | — | 15023 |
-| 199699 | geschmeichelt | — | — | 39644 |
+| 199699 | geschmeichelt | — | tersanjung | 39644 |
 | 199700 | geschmeide | — | — | 133962 |
 | 199701 | geschmeidig | — | — | 25824 |
 | 199702 | geschmeidige | — | — | 81000 |
@@ -19977,7 +19977,7 @@
 | 199965 | geschweiftem | — | — | 350851 |
 | 199966 | geschweiften | — | — | 126576 |
 | 199967 | geschweifter | — | — | 311749 |
-| 199968 | geschweige | — | — | 11181 |
+| 199968 | geschweige | — | apalagi | 11181 |
 | 199969 | geschweigedenn | — | — | 474607 |
 | 199970 | geschweigen | — | — | 600555 |
 | 199971 | geschweisst | — | — | 70890 |

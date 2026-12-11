@@ -62,7 +62,7 @@
 | 360050 | musculi | — | — | 199769 |
 | 360051 | musculorum | — | — | 522021 |
 | 360052 | musculus | — | — | 52733 |
-| 360053 | muse | — | — | 18876 |
+| 360053 | muse | — | ilham | 18876 |
 | 360054 | musea | — | — | 515278 |
 | 360055 | museal | — | — | 140253 |
 | 360056 | museale | — | — | 92585 |
@@ -543,7 +543,7 @@
 | 360531 | musikgeschäfts | — | — | 342971 |
 | 360532 | musikgesellschaft | — | — | 123499 |
 | 360533 | musikgesellschaften | — | — | 543144 |
-| 360534 | musikgruppe | — | — | 56005 |
+| 360534 | musikgruppe | — | grup | 56005 |
 | 360535 | musikgruppen | — | — | 62177 |
 | 360536 | musikgrössen | — | — | 263672 |
 | 360537 | musikgymnasium | — | — | 225389 |
@@ -589,7 +589,7 @@
 | 360577 | musikkabarettist | — | — | 401229 |
 | 360578 | musikkameraden | — | — | 522026 |
 | 360579 | musikkanal | — | — | 406537 |
-| 360580 | musikkapelle | — | — | 54343 |
+| 360580 | musikkapelle | — | grup | 54343 |
 | 360581 | musikkapellen | — | — | 116652 |
 | 360582 | musikkarriere | — | — | 138317 |
 | 360583 | musikkassette | — | — | 285382 |
@@ -793,7 +793,7 @@
 | 360781 | musikstudiums | — | — | 440178 |
 | 360782 | musikstunde | — | — | 207884 |
 | 360783 | musikstunden | — | — | 237614 |
-| 360784 | musikstück | — | — | 48006 |
+| 360784 | musikstück | — | musik | 48006 |
 | 360785 | musikstücke | — | — | 40414 |
 | 360786 | musikstücken | — | — | 74329 |
 | 360787 | musikstückes | — | — | 267184 |
@@ -939,14 +939,14 @@
 | 360927 | musizierweise | — | — | 550291 |
 | 360928 | musk | — | — | 24669 |
 | 360929 | muska | — | — | 375882 |
-| 360930 | muskat | — | — | 62178 |
+| 360930 | muskat | — | pala | 62178 |
 | 360931 | muskatblüte | — | — | 347497 |
 | 360932 | muskateller | — | — | 148190 |
-| 360933 | muskatnuss | — | — | 66996 |
+| 360933 | muskatnuss | — | pala | 66996 |
 | 360934 | muskatnüsse | — | — | 417466 |
 | 360935 | muskau | — | — | 53544 |
 | 360936 | muskauer | — | — | 134464 |
-| 360937 | muskel | — | — | 12914 |
+| 360937 | muskel | — | otot | 12914 |
 | 360938 | muskelabbau | — | — | 361375 |
 | 360939 | muskelaktivität | — | — | 256966 |
 | 360940 | muskelansatz | — | — | 564752 |
@@ -1325,7 +1325,7 @@
 | 361313 | mutai | — | — | 253645 |
 | 361314 | mutandis | — | — | 361380 |
 | 361315 | mutans | — | — | 274222 |
-| 361316 | mutant | — | — | 56007 |
+| 361316 | mutant | — | mutan | 56007 |
 | 361317 | mutante | — | — | 130723 |
 | 361318 | mutanten | — | — | 36836 |
 | 361319 | mutantin | — | — | 317040 |
@@ -1336,7 +1336,7 @@
 | 361324 | mutares | — | — | 508428 |
 | 361325 | mutassim | — | — | 550296 |
 | 361326 | mutatio | — | — | 342975 |
-| 361327 | mutation | — | — | 23089 |
+| 361327 | mutation | — | mutasi | 23089 |
 | 361328 | mutationen | — | — | 28581 |
 | 361329 | mutations | — | — | 247021 |
 | 361330 | mutationsrate | — | — | 300832 |
@@ -1372,7 +1372,7 @@
 | 361360 | mutieren | — | — | 52736 |
 | 361361 | mutierende | — | — | 508429 |
 | 361362 | mutierenden | — | — | 470115 |
-| 361363 | mutiert | — | — | 29983 |
+| 361363 | mutiert | — | mutan | 29983 |
 | 361364 | mutierte | — | — | 61285 |
 | 361365 | mutierten | — | — | 80118 |
 | 361366 | mutierter | — | — | 240714 |
@@ -1499,7 +1499,7 @@
 | 361487 | mutterland | — | — | 38646 |
 | 361488 | mutterlandes | — | — | 169880 |
 | 361489 | mutterlauge | — | — | 529004 |
-| 361490 | mutterleib | — | — | 46538 |
+| 361490 | mutterleib | — | rahim | 46538 |
 | 361491 | mutterleibe | — | — | 428624 |
 | 361492 | mutterleibes | — | — | 361384 |
 | 361493 | mutterleibs | — | — | 488752 |
@@ -1537,7 +1537,7 @@
 | 361525 | mutterschaf | — | — | 247023 |
 | 361526 | mutterschafe | — | — | 216353 |
 | 361527 | mutterschafen | — | — | 482375 |
-| 361528 | mutterschaft | — | — | 42387 |
+| 361528 | mutterschaft | — | keibuan | 42387 |
 | 361529 | mutterschafts | — | — | 321216 |
 | 361530 | mutterschaftsgeld | — | — | 186851 |
 | 361531 | mutterschaftsrichtlinien | — | — | 618446 |
@@ -1580,7 +1580,7 @@
 | 361568 | muttertages | — | — | 515295 |
 | 361569 | muttertags | — | — | 176993 |
 | 361570 | muttertagsgeschenk | — | — | 231382 |
-| 361571 | muttertier | — | — | 99478 |
+| 361571 | muttertier | — | induk | 99478 |
 | 361572 | muttertiere | — | — | 152328 |
 | 361573 | muttertieren | — | — | 263680 |
 | 361574 | muttertieres | — | — | 329692 |
@@ -1679,7 +1679,7 @@
 | 361667 | myalgie | — | — | 361387 |
 | 361668 | myalgien | — | — | 423038 |
 | 361669 | myanimelist | — | — | 618448 |
-| 361670 | myanmar | — | — | 26795 |
+| 361670 | myanmar | — | myanmar | 26795 |
 | 361671 | myanmarische | — | — | 515297 |
 | 361672 | myanmarischen | — | — | 385825 |
 | 361673 | myanmars | — | — | 156591 |
@@ -1919,7 +1919,7 @@
 | 361907 | mysterious | — | — | 120015 |
 | 361908 | mysterium | — | — | 23090 |
 | 361909 | mysteriums | — | — | 207890 |
-| 361910 | mysteriös | — | — | 34534 |
+| 361910 | mysteriös | — | misterius | 34534 |
 | 361911 | mysteriöse | — | — | 19544 |
 | 361912 | mysteriösem | — | — | 240717 |
 | 361913 | mysteriösen | — | — | 21204 |
@@ -1975,7 +1975,7 @@
 | 361963 | mythic | — | — | 202468 |
 | 361964 | mythica | — | — | 610239 |
 | 361965 | mythical | — | — | 375890 |
-| 361966 | mythisch | — | — | 95298 |
+| 361966 | mythisch | — | menakjubkan | 95298 |
 | 361967 | mythische | — | — | 45129 |
 | 361968 | mythischem | — | — | 594972 |
 | 361969 | mythischen | — | — | 39195 |
@@ -2543,7 +2543,7 @@
 | 362531 | märchengesellschaft | — | — | 515308 |
 | 362532 | märchengestalt | — | — | 495275 |
 | 362533 | märchengestalten | — | — | 366141 |
-| 362534 | märchenhaft | — | — | 55132 |
+| 362534 | märchenhaft | — | menakjubkan | 55132 |
 | 362535 | märchenhafte | — | — | 51140 |
 | 362536 | märchenhaftem | — | — | 401247 |
 | 362537 | märchenhaften | — | — | 56842 |
@@ -2697,7 +2697,7 @@
 | 362685 | mäulesmühle | — | — | 610249 |
 | 362686 | mäurer | — | — | 132574 |
 | 362687 | mäusberg | — | — | 579543 |
-| 362688 | mäuschen | — | — | 38036 |
+| 362688 | mäuschen | — | labu | 38036 |
 | 362689 | mäuschenstill | — | — | 308789 |
 | 362690 | mäuse | — | — | 12069 |
 | 362691 | mäusebussard | — | — | 174584 |
@@ -3014,7 +3014,7 @@
 | 363002 | möhr | — | — | 375903 |
 | 363003 | möhra | — | — | 256975 |
 | 363004 | möhrchen | — | — | 120017 |
-| 363005 | möhre | — | — | 47265 |
+| 363005 | möhre | — | wortel | 47265 |
 | 363006 | möhren | — | — | 24278 |
 | 363007 | möhrenbach | — | — | 334054 |
 | 363008 | möhrendorf | — | — | 179379 |
@@ -3167,9 +3167,9 @@
 | 363155 | mörderer | — | — | 529025 |
 | 363156 | mördergrube | — | — | 199784 |
 | 363157 | mörderhand | — | — | 495281 |
-| 363158 | mörderin | — | — | 48010 |
+| 363158 | mörderin | — | pembunuh | 48010 |
 | 363159 | mörderinnen | — | — | 191970 |
-| 363160 | mörderisch | — | — | 61288 |
+| 363160 | mörderisch | — | pembunuhan | 61288 |
 | 363161 | mörderische | — | — | 36258 |
 | 363162 | mörderischem | — | — | 342989 |
 | 363163 | mörderischen | — | — | 38037 |
@@ -3303,7 +3303,7 @@
 | 363291 | müchler | — | — | 515317 |
 | 363292 | mück | — | — | 123505 |
 | 363293 | mücka | — | — | 370941 |
-| 363294 | mücke | — | — | 21568 |
+| 363294 | mücke | — | nyamuk | 21568 |
 | 363295 | mücken | — | — | 18879 |
 | 363296 | mückenarten | — | — | 390936 |
 | 363297 | mückenberg | — | — | 470133 |
@@ -3329,7 +3329,7 @@
 | 363317 | müdener | — | — | 476221 |
 | 363318 | müder | — | — | 49624 |
 | 363319 | müdes | — | — | 64090 |
-| 363320 | müdigkeit | — | — | 13594 |
+| 363320 | müdigkeit | — | kelelahan | 13594 |
 | 363321 | müdigkeits | — | — | 312864 |
 | 363322 | müdigkeitserkennung | — | — | 401252 |
 | 363323 | müdigkeitswarner | — | — | 508454 |
@@ -3798,7 +3798,7 @@
 | 363786 | mündlicher | — | — | 55134 |
 | 363787 | mündliches | — | — | 127018 |
 | 363788 | mündlichkeit | — | — | 184301 |
-| 363789 | mündung | — | — | 13813 |
+| 363789 | mündung | — | muara | 13813 |
 | 363790 | mündungen | — | — | 118339 |
 | 363791 | mündungsarm | — | — | 543180 |
 | 363792 | mündungsarme | — | — | 557362 |
@@ -4156,7 +4156,7 @@
 | 364144 | nabatäischen | — | — | 361413 |
 | 364145 | nabburg | — | — | 76607 |
 | 364146 | nabburger | — | — | 417492 |
-| 364147 | nabe | — | — | 60414 |
+| 364147 | nabe | — | hub | 60414 |
 | 364148 | nabeg | — | — | 451897 |
 | 364149 | nabel | — | — | 37441 |
 | 364150 | nabelbruch | — | — | 260294 |
@@ -4220,7 +4220,7 @@
 | 364208 | nachahmenswert | — | — | 140270 |
 | 364209 | nachahmenswerte | — | — | 334063 |
 | 364210 | nachahmenswertes | — | — | 396001 |
-| 364211 | nachahmer | — | — | 30969 |
+| 364211 | nachahmer | — | peniru | 30969 |
 | 364212 | nachahmerin | — | — | 522069 |
 | 364213 | nachahmern | — | — | 148205 |
 | 364214 | nachahmerprodukte | — | — | 476230 |
@@ -4569,7 +4569,7 @@
 | 364557 | nachexilischen | — | — | 411994 |
 | 364558 | nachf | — | — | 73268 |
 | 364559 | nachfahr | — | — | 274245 |
-| 364560 | nachfahre | — | — | 61292 |
+| 364560 | nachfahre | — | keturunan | 61292 |
 | 364561 | nachfahren | — | — | 21931 |
 | 364562 | nachfahrin | — | — | 123508 |
 | 364563 | nachfassen | — | — | 210660 |
@@ -4713,7 +4713,7 @@
 | 364701 | nachgebauter | — | — | 451900 |
 | 364702 | nachgebautes | — | — | 366156 |
 | 364703 | nachgebe | — | — | 228358 |
-| 364704 | nachgeben | — | — | 19881 |
+| 364704 | nachgeben | — | kepatuhan | 19881 |
 | 364705 | nachgebend | — | — | 300853 |
 | 364706 | nachgebende | — | — | 329720 |
 | 364707 | nachgebenden | — | — | 285395 |
@@ -4768,7 +4768,7 @@
 | 364756 | nachgehalten | — | — | 385855 |
 | 364757 | nachgehangen | — | — | 488795 |
 | 364758 | nachgehe | — | — | 152337 |
-| 364759 | nachgehen | — | — | 11857 |
+| 364759 | nachgehen | — | mengikuti | 11857 |
 | 364760 | nachgehend | — | — | 470146 |
 | 364761 | nachgehende | — | — | 366158 |
 | 364762 | nachgehenden | — | — | 440217 |
@@ -4799,7 +4799,7 @@
 | 364787 | nachgelesen | — | — | 39794 |
 | 364788 | nachgeliefert | — | — | 86132 |
 | 364789 | nachgelieferten | — | — | 602582 |
-| 364790 | nachgemacht | — | — | 54347 |
+| 364790 | nachgemacht | — | palsu | 54347 |
 | 364791 | nachgemachte | — | — | 165371 |
 | 364792 | nachgemachten | — | — | 197134 |
 | 364793 | nachgemachter | — | — | 495299 |
@@ -4903,7 +4903,7 @@
 | 364891 | nachgezüchtet | — | — | 361419 |
 | 364892 | nachgeäfft | — | — | 300855 |
 | 364893 | nachgibt | — | — | 53547 |
-| 364894 | nachgiebig | — | — | 95303 |
+| 364894 | nachgiebig | — | patuh | 95303 |
 | 364895 | nachgiebige | — | — | 285397 |
 | 364896 | nachgiebigen | — | — | 300856 |
 | 364897 | nachgiebiger | — | — | 274250 |
@@ -4919,7 +4919,7 @@
 | 364907 | nachguss | — | — | 317061 |
 | 364908 | nachgärung | — | — | 370958 |
 | 364909 | nachhaftung | — | — | 476234 |
-| 364910 | nachhaken | — | — | 62183 |
+| 364910 | nachhaken | — | pompa | 62183 |
 | 364911 | nachhakt | — | — | 274251 |
 | 364912 | nachhakte | — | — | 451904 |
 | 364913 | nachhall | — | — | 62184 |
@@ -5044,7 +5044,7 @@
 | 365032 | nachkoloriert | — | — | 550346 |
 | 365033 | nachkommastelle | — | — | 181770 |
 | 365034 | nachkommastellen | — | — | 98079 |
-| 365035 | nachkomme | — | — | 39795 |
+| 365035 | nachkomme | — | keturunan | 39795 |
 | 365036 | nachkommen | — | — | 6408 |
 | 365037 | nachkommend | — | — | 451905 |
 | 365038 | nachkommende | — | — | 194504 |
@@ -5258,7 +5258,7 @@
 | 365246 | nachpflanzen | — | — | 366160 |
 | 365247 | nachpflanzung | — | — | 550348 |
 | 365248 | nachpflanzungen | — | — | 406571 |
-| 365249 | nachplappern | — | — | 91293 |
+| 365249 | nachplappern | — | nuri | 91293 |
 | 365250 | nachplappert | — | — | 172236 |
 | 365251 | nachpolieren | — | — | 564813 |
 | 365252 | nachproduktion | — | — | 380910 |
@@ -5273,7 +5273,7 @@
 | 365261 | nachprüfbarkeit | — | — | 277847 |
 | 365262 | nachprüfen | — | — | 48820 |
 | 365263 | nachprüft | — | — | 329726 |
-| 365264 | nachprüfung | — | — | 51931 |
+| 365264 | nachprüfung | — | pemeriksaan | 51931 |
 | 365265 | nachprüfungen | — | — | 154468 |
 | 365266 | nachprüfungsantrag | — | — | 610286 |
 | 365267 | nachprüfungsverfahren | — | — | 366161 |
@@ -5539,7 +5539,7 @@
 | 365527 | nachsetzte | — | — | 304771 |
 | 365528 | nachsetzten | — | — | 463930 |
 | 365529 | nachsicht | — | — | 26357 |
-| 365530 | nachsichtig | — | — | 48014 |
+| 365530 | nachsichtig | — | lunak | 48014 |
 | 365531 | nachsichtige | — | — | 325461 |
 | 365532 | nachsichtigen | — | — | 240732 |
 | 365533 | nachsichtiger | — | — | 142196 |
@@ -5550,7 +5550,7 @@
 | 365538 | nachsingen | — | — | 216377 |
 | 365539 | nachsinnen | — | — | 199796 |
 | 365540 | nachsinnt | — | — | 401264 |
-| 365541 | nachsitzen | — | — | 48015 |
+| 365541 | nachsitzen | — | penahanan | 48015 |
 | 365542 | nachsommer | — | — | 189418 |
 | 365543 | nachsorge | — | — | 48016 |
 | 365544 | nachsorgeklinik | — | — | 602591 |
@@ -6173,7 +6173,7 @@
 | 366161 | nachzeichnungen | — | — | 495311 |
 | 366162 | nachzeitigkeit | — | — | 488810 |
 | 366163 | nachzensur | — | — | 495312 |
-| 366164 | nachziehen | — | — | 36846 |
+| 366164 | nachziehen | — | jejak | 36846 |
 | 366165 | nachziehende | — | — | 390957 |
 | 366166 | nachziehenden | — | — | 366166 |
 | 366167 | nachziehstapel | — | — | 281626 |
@@ -6443,7 +6443,7 @@
 | 366431 | nadelwaldes | — | — | 618522 |
 | 366432 | nadelwälder | — | — | 160904 |
 | 366433 | nadelwäldern | — | — | 189422 |
-| 366434 | nadelöhr | — | — | 57738 |
+| 366434 | nadelöhr | — | mata | 57738 |
 | 366435 | nadelöhre | — | — | 423084 |
 | 366436 | nadelöhrs | — | — | 495313 |
 | 366437 | nader | — | — | 99491 |
@@ -6619,11 +6619,11 @@
 | 366607 | nagenden | — | — | 240736 |
 | 366608 | nagender | — | — | 602606 |
 | 366609 | nagengast | — | — | 543202 |
-| 366610 | nager | — | — | 43803 |
+| 366610 | nager | — | pengerat | 43803 |
 | 366611 | nagern | — | — | 127028 |
 | 366612 | nagers | — | — | 457857 |
 | 366613 | nagespuren | — | — | 451921 |
-| 366614 | nagetier | — | — | 96686 |
+| 366614 | nagetier | — | pengerat | 96686 |
 | 366615 | nagetiere | — | — | 69070 |
 | 366616 | nagetieren | — | — | 118348 |
 | 366617 | nagetiers | — | — | 440241 |
@@ -6937,7 +6937,7 @@
 | 366925 | nahschuss | — | — | 610303 |
 | 366926 | nahsicht | — | — | 281632 |
 | 366927 | nahst | — | — | 515348 |
-| 366928 | naht | — | — | 11858 |
+| 366928 | naht | — | jahitan | 11858 |
 | 366929 | nahte | — | — | 103979 |
 | 366930 | nahten | — | — | 312887 |
 | 366931 | nahtlinie | — | — | 406583 |
@@ -7670,7 +7670,7 @@
 | 367658 | narmada | — | — | 380931 |
 | 367659 | narn | — | — | 325481 |
 | 367660 | narni | — | — | 352135 |
-| 367661 | narnia | — | — | 56019 |
+| 367661 | narnia | — | narnia | 56019 |
 | 367662 | narnias | — | — | 610318 |
 | 367663 | naro | — | — | 289216 |
 | 367664 | narod | — | — | 440260 |
@@ -7859,7 +7859,7 @@
 | 367847 | nasenbeins | — | — | 347557 |
 | 367848 | nasenbereich | — | — | 482450 |
 | 367849 | nasenbeutler | — | — | 610319 |
-| 367850 | nasenbluten | — | — | 39799 |
+| 367850 | nasenbluten | — | mimisan | 39799 |
 | 367851 | nasenbohren | — | — | 543214 |
 | 367852 | nasenbohrer | — | — | 495332 |
 | 367853 | nasenbruch | — | — | 312895 |
@@ -7937,7 +7937,7 @@
 | 367925 | nasheed | — | — | 347560 |
 | 367926 | nasher | — | — | 396036 |
 | 367927 | nashi | — | — | 289218 |
-| 367928 | nashorn | — | — | 39201 |
+| 367928 | nashorn | — | badak | 39201 |
 | 367929 | nashornkäfer | — | — | 457864 |
 | 367930 | nashorns | — | — | 207919 |
 | 367931 | nashornvogel | — | — | 476268 |
@@ -8450,7 +8450,7 @@
 | 368438 | natonek | — | — | 457870 |
 | 368439 | natorp | — | — | 181781 |
 | 368440 | natour | — | — | 550385 |
-| 368441 | natrium | — | — | 27673 |
+| 368441 | natrium | — | natrium | 27673 |
 | 368442 | natriumacetat | — | — | 352143 |
 | 368443 | natriumamalgam | — | — | 618551 |
 | 368444 | natriumamid | — | — | 451940 |
@@ -8762,7 +8762,7 @@
 | 368750 | naturgeschichtlichen | — | — | 202499 |
 | 368751 | naturgeschichtliches | — | — | 557433 |
 | 368752 | naturgeschützten | — | — | 495347 |
-| 368753 | naturgesetz | — | — | 41069 |
+| 368753 | naturgesetz | — | prinsip | 41069 |
 | 368754 | naturgesetze | — | — | 45822 |
 | 368755 | naturgesetzen | — | — | 100937 |
 | 368756 | naturgesetzes | — | — | 457874 |
@@ -9083,7 +9083,7 @@
 | 369071 | naturstudien | — | — | 189438 |
 | 369072 | naturstudium | — | — | 329748 |
 | 369073 | naturszenen | — | — | 572205 |
-| 369074 | naturtalent | — | — | 77805 |
+| 369074 | naturtalent | — | alami | 77805 |
 | 369075 | naturtalente | — | — | 312909 |
 | 369076 | naturteich | — | — | 463969 |
 | 369077 | naturtextilien | — | — | 347571 |
@@ -9342,7 +9342,7 @@
 | 369330 | navigare | — | — | 375964 |
 | 369331 | navigating | — | — | 482466 |
 | 369332 | navigatio | — | — | 587388 |
-| 369333 | navigation | — | — | 18882 |
+| 369333 | navigation | — | navigasi | 18882 |
 | 369334 | navigations | — | — | 91300 |
 | 369335 | navigationsakte | — | — | 579611 |
 | 369336 | navigationsbereich | — | — | 488846 |
@@ -9834,7 +9834,7 @@
 | 369822 | nebenerwerbslandwirte | — | — | 296902 |
 | 369823 | nebenerwerbslandwirtschaft | — | — | 390997 |
 | 369824 | nebenerzeugnisse | — | — | 317093 |
-| 369825 | nebenfach | — | — | 58617 |
+| 369825 | nebenfach | — | anak | 58617 |
 | 369826 | nebenfahrbahn | — | — | 595078 |
 | 369827 | nebenfigur | — | — | 140293 |
 | 369828 | nebenfiguren | — | — | 76620 |
@@ -10403,7 +10403,7 @@
 | 370391 | negen | — | — | 572228 |
 | 370392 | negenborn | — | — | 412051 |
 | 370393 | negendank | — | — | 618578 |
-| 370394 | neger | — | — | 12070 |
+| 370394 | neger | — | negro | 12070 |
 | 370395 | negerdorf | — | — | 618579 |
 | 370396 | negerin | — | — | 127049 |
 | 370397 | negerinnen | — | — | 281646 |
@@ -10563,7 +10563,7 @@
 | 370551 | neidhartshausen | — | — | 602652 |
 | 370552 | neidig | — | — | 181790 |
 | 370553 | neidingen | — | — | 595091 |
-| 370554 | neidisch | — | — | 10658 |
+| 370554 | neidisch | — | iri | 10658 |
 | 370555 | neidische | — | — | 111766 |
 | 370556 | neidischen | — | — | 142214 |
 | 370557 | neidischer | — | — | 274285 |
@@ -10999,7 +10999,7 @@
 | 370987 | neomarxistische | — | — | 370994 |
 | 370988 | neomarxistischen | — | — | 338536 |
 | 370989 | neomycin | — | — | 406621 |
-| 370990 | neon | — | — | 26803 |
+| 370990 | neon | — | neon | 26803 |
 | 370991 | neonatal | — | — | 338537 |
 | 370992 | neonatale | — | — | 317099 |
 | 370993 | neonatalen | — | — | 401314 |
@@ -11081,7 +11081,7 @@
 | 371069 | neozoon | — | — | 536208 |
 | 371070 | nep | — | — | 96695 |
 | 371071 | nepa | — | — | 375972 |
-| 371072 | nepal | — | — | 16688 |
+| 371072 | nepal | — | nepal | 16688 |
 | 371073 | nepalese | — | — | 361477 |
 | 371074 | nepalesen | — | — | 210694 |
 | 371075 | nepalesisch | — | — | 434445 |
@@ -11129,7 +11129,7 @@
 | 371117 | nepper | — | — | 361478 |
 | 371118 | neppermin | — | — | 564889 |
 | 371119 | neps | — | — | 451961 |
-| 371120 | neptun | — | — | 30474 |
+| 371120 | neptun | — | neptunus | 30474 |
 | 371121 | neptunbrunnen | — | — | 140298 |
 | 371122 | neptune | — | — | 127055 |
 | 371123 | neptune's | — | — | 347587 |
@@ -11229,7 +11229,7 @@
 | 371217 | nertschinsk | — | — | 370997 |
 | 371218 | neruda | — | — | 74350 |
 | 371219 | nerudas | — | — | 274287 |
-| 371220 | nerv | — | — | 11861 |
+| 371220 | nerv | — | saraf | 11861 |
 | 371221 | nerva | — | — | 128888 |
 | 371222 | nerval | — | — | 234572 |
 | 371223 | nervale | — | — | 543246 |
@@ -11491,7 +11491,7 @@
 | 371479 | nestes | — | — | 110185 |
 | 371480 | nestflüchter | — | — | 352166 |
 | 371481 | nesthocker | — | — | 191999 |
-| 371482 | nesthäkchen | — | — | 99499 |
+| 371482 | nesthäkchen | — | bayi | 99499 |
 | 371483 | nesthäkchens | — | — | 587411 |
 | 371484 | nesti | — | — | 557468 |
 | 371485 | nesting | — | — | 352167 |
@@ -11792,7 +11792,7 @@
 | 371780 | netzgewebe | — | — | 610365 |
 | 371781 | netzgewölbe | — | — | 300901 |
 | 371782 | netzhammer | — | — | 356872 |
-| 371783 | netzhaut | — | — | 36848 |
+| 371783 | netzhaut | — | retina | 36848 |
 | 371784 | netzhautablösung | — | — | 148230 |
 | 371785 | netzhautablösungen | — | — | 579646 |
 | 371786 | netzhautdegeneration | — | — | 543255 |
@@ -12741,7 +12741,7 @@
 | 372729 | neuliebel | — | — | 602685 |
 | 372730 | neulieferung | — | — | 515404 |
 | 372731 | neulietzegöricke | — | — | 529139 |
-| 372732 | neuling | — | — | 16976 |
+| 372732 | neuling | — | pemula | 16976 |
 | 372733 | neulinge | — | — | 26804 |
 | 372734 | neulingen | — | — | 62193 |
 | 372735 | neulinger | — | — | 289242 |
@@ -12869,14 +12869,14 @@
 | 372857 | neunstündiger | — | — | 610375 |
 | 372858 | neunt | — | — | 156632 |
 | 372859 | neuntausend | — | — | 385928 |
-| 372860 | neunte | — | — | 18218 |
+| 372860 | neunte | — | kesembilan | 18218 |
 | 372861 | neunteilige | — | — | 434462 |
 | 372862 | neunteiligen | — | — | 446063 |
 | 372863 | neuntel | — | — | 281665 |
 | 372864 | neuntem | — | — | 550435 |
 | 372865 | neunten | — | — | 11228 |
 | 372866 | neuntens | — | — | 451985 |
-| 372867 | neunter | — | — | 36269 |
+| 372867 | neunter | — | kesembilan | 36269 |
 | 372868 | neuntes | — | — | 89989 |
 | 372869 | neunteufel | — | — | 508555 |
 | 372870 | neuntgrösste | — | — | 446064 |
@@ -13096,7 +13096,7 @@
 | 373084 | neuromuskuläre | — | — | 186902 |
 | 373085 | neuromuskulären | — | — | 181797 |
 | 373086 | neuromuskulärer | — | — | 515412 |
-| 373087 | neuron | — | — | 86146 |
+| 373087 | neuron | — | neuron | 86146 |
 | 373088 | neuronal | — | — | 205180 |
 | 373089 | neuronale | — | — | 49633 |
 | 373090 | neuronalen | — | — | 51942 |
@@ -13275,7 +13275,7 @@
 | 373263 | neustadts | — | — | 210704 |
 | 373264 | neustadtstrasse | — | — | 572273 |
 | 373265 | neustart | — | — | 13817 |
-| 373266 | neustarten | — | — | 78971 |
+| 373266 | neustarten | — | melanjutkan | 78971 |
 | 373267 | neustartet | — | — | 522174 |
 | 373268 | neustarts | — | — | 102459 |
 | 373269 | neuste | — | — | 20206 |
@@ -13330,7 +13330,7 @@
 | 373318 | neutrale | — | — | 13357 |
 | 373319 | neutralem | — | — | 51943 |
 | 373320 | neutralen | — | — | 14539 |
-| 373321 | neutraler | — | — | 25941 |
+| 373321 | neutraler | — | netral | 25941 |
 | 373322 | neutralere | — | — | 274298 |
 | 373323 | neutraleren | — | — | 296925 |
 | 373324 | neutrales | — | — | 38655 |
@@ -13391,7 +13391,7 @@
 | 373379 | neutrophile | — | — | 216408 |
 | 373380 | neutrophilen | — | — | 202520 |
 | 373381 | neutrophiler | — | — | 618625 |
-| 373382 | neutrum | — | — | 62196 |
+| 373382 | neutrum | — | netral | 62196 |
 | 373383 | neutrums | — | — | 522175 |
 | 373384 | neutsch | — | — | 205181 |
 | 373385 | neutz | — | — | 536239 |
@@ -13659,7 +13659,7 @@
 | 373647 | newstime | — | — | 118371 |
 | 373648 | newsweek | — | — | 78974 |
 | 373649 | newt | — | — | 80139 |
-| 373650 | newton | — | — | 16977 |
+| 373650 | newton | — | newton | 16977 |
 | 373651 | newton's | — | — | 543272 |
 | 373652 | newton'schen | — | — | 434474 |
 | 373653 | newtonmeter | — | — | 127060 |
@@ -14044,7 +14044,7 @@
 | 374032 | nichthandelns | — | — | 595129 |
 | 374033 | nichtich | — | — | 417568 |
 | 374034 | nichtidentität | — | — | 618634 |
-| 374035 | nichtig | — | — | 20877 |
+| 374035 | nichtig | — | batal | 20877 |
 | 374036 | nichtige | — | — | 174625 |
 | 374037 | nichtigem | — | — | 181802 |
 | 374038 | nichtigen | — | — | 93923 |
@@ -14311,7 +14311,7 @@
 | 374299 | nichtweisser | — | — | 501942 |
 | 374300 | nichtweiterverbreitung | — | — | 446073 |
 | 374301 | nichtwestlichen | — | — | 495410 |
-| 374302 | nichtwissen | — | — | 83768 |
+| 374302 | nichtwissen | — | ketidaktahuan | 83768 |
 | 374303 | nichtwissens | — | — | 202525 |
 | 374304 | nichtwissenschaftliche | — | — | 417569 |
 | 374305 | nichtwissenschaftlichen | — | — | 347606 |
@@ -14349,7 +14349,7 @@
 | 374337 | nicka | — | — | 595141 |
 | 374338 | nickbewegungen | — | — | 595142 |
 | 374339 | nicke | — | — | 75425 |
-| 374340 | nickel | — | — | 14303 |
+| 374340 | nickel | — | nikel | 14303 |
 | 374341 | nickelback | — | — | 108631 |
 | 374342 | nickelbrille | — | — | 237672 |
 | 374343 | nickelerz | — | — | 595143 |
@@ -14365,7 +14365,7 @@
 | 374353 | nickelsdorf | — | — | 140307 |
 | 374354 | nickelsen | — | — | 434484 |
 | 374355 | nickelstahl | — | — | 522189 |
-| 374356 | nicken | — | — | 23103 |
+| 374356 | nicken | — | mengangguk | 23103 |
 | 374357 | nickend | — | — | 98101 |
 | 374358 | nickende | — | — | 329788 |
 | 374359 | nickenden | — | — | 308858 |
@@ -14719,7 +14719,7 @@
 | 374707 | niedergestimmt | — | — | 522196 |
 | 374708 | niedergestochen | — | — | 48031 |
 | 374709 | niedergestossen | — | — | 334142 |
-| 374710 | niedergestreckt | — | — | 76626 |
+| 374710 | niedergestreckt | — | bersujud | 76626 |
 | 374711 | niedergesäss | — | — | 396088 |
 | 374712 | niedergetrampelt | — | — | 225453 |
 | 374713 | niedergetreten | — | — | 434488 |
@@ -14810,7 +14810,7 @@
 | 374798 | niederlandistik | — | — | 446077 |
 | 374799 | niederlands | — | — | 508571 |
 | 374800 | niederlasse | — | — | 488896 |
-| 374801 | niederlassen | — | — | 30975 |
+| 374801 | niederlassen | — | hinggap | 30975 |
 | 374802 | niederlassung | — | — | 12484 |
 | 374803 | niederlassungen | — | — | 20208 |
 | 374804 | niederlassungs | — | — | 202529 |
@@ -14828,7 +14828,7 @@
 | 374816 | niederle | — | — | 192012 |
 | 374817 | niederlechner | — | — | 194547 |
 | 374818 | niederlege | — | — | 257018 |
-| 374819 | niederlegen | — | — | 34029 |
+| 374819 | niederlegen | — | berbaring | 34029 |
 | 374820 | niederleger | — | — | 543279 |
 | 374821 | niederlegt | — | — | 125290 |
 | 374822 | niederlegte | — | — | 80142 |
@@ -15391,7 +15391,7 @@
 | 375379 | niepmann | — | — | 440339 |
 | 375380 | nier | — | — | 70099 |
 | 375381 | nierchen | — | — | 380992 |
-| 375382 | niere | — | — | 16689 |
+| 375382 | niere | — | ginjal | 16689 |
 | 375383 | nieren | — | — | 12918 |
 | 375384 | nierenarterie | — | — | 391045 |
 | 375385 | nierenarterien | — | — | 412107 |
@@ -15488,10 +15488,10 @@
 | 375476 | niese | — | — | 78979 |
 | 375477 | niesel | — | — | 186912 |
 | 375478 | nieseln | — | — | 225460 |
-| 375479 | nieselregen | — | — | 53561 |
+| 375479 | nieselregen | — | gerimis | 53561 |
 | 375480 | nieselt | — | — | 169934 |
 | 375481 | nieselte | — | — | 274309 |
-| 375482 | niesen | — | — | 28590 |
+| 375482 | niesen | — | bersin | 28590 |
 | 375483 | niesenden | — | — | 515438 |
 | 375484 | nieser | — | — | 163190 |
 | 375485 | niesky | — | — | 76629 |
@@ -15851,7 +15851,7 @@
 | 375839 | nikopolis | — | — | 234603 |
 | 375840 | nikos | — | — | 61310 |
 | 375841 | nikosia | — | — | 68021 |
-| 375842 | nikotin | — | — | 25943 |
+| 375842 | nikotin | — | nikotin | 25943 |
 | 375843 | nikotinabhängigkeit | — | — | 401366 |
 | 375844 | nikotinentzug | — | — | 434499 |
 | 375845 | nikotinfrei | — | — | 557511 |
@@ -15873,7 +15873,7 @@
 | 375861 | nikuta | — | — | 263757 |
 | 375862 | nikutta | — | — | 352193 |
 | 375863 | nikäa | — | — | 446093 |
-| 375864 | nil | — | — | 21939 |
+| 375864 | nil | — | nil | 21939 |
 | 375865 | nila | — | — | 237685 |
 | 375866 | nilam | — | — | 361515 |
 | 375867 | nilas | — | — | 396098 |
@@ -16020,7 +16020,7 @@
 | 376008 | ninive | — | — | 69085 |
 | 376009 | niniveh | — | — | 300928 |
 | 376010 | ninives | — | — | 501958 |
-| 376011 | ninja | — | — | 16690 |
+| 376011 | ninja | — | ninja | 16690 |
 | 376012 | ninjago | — | — | 158793 |
 | 376013 | ninjas | — | — | 68023 |
 | 376014 | ninjutsu | — | — | 267290 |
@@ -16060,7 +16060,7 @@
 | 376048 | nippelblitzer | — | — | 564954 |
 | 376049 | nippelklammern | — | — | 522202 |
 | 376050 | nippelklemmen | — | — | 260349 |
-| 376051 | nippeln | — | — | 70101 |
+| 376051 | nippeln | — | isap | 70101 |
 | 376052 | nippelpiercing | — | — | 618664 |
 | 376053 | nippels | — | — | 495427 |
 | 376054 | nippen | — | — | 105508 |
@@ -16111,9 +16111,9 @@
 | 376099 | nirs | — | — | 515446 |
 | 376100 | nirschl | — | — | 557514 |
 | 376101 | nirumand | — | — | 452033 |
-| 376102 | nirvana | — | — | 30978 |
+| 376102 | nirvana | — | nirwana | 30978 |
 | 376103 | nirvanas | — | — | 371034 |
-| 376104 | nirwana | — | — | 71191 |
+| 376104 | nirwana | — | nirwana | 71191 |
 | 376105 | nis | — | — | 50430 |
 | 376106 | nisa | — | — | 174635 |
 | 376107 | nisan | — | — | 146236 |
@@ -16192,7 +16192,7 @@
 | 376180 | nist | — | — | 80143 |
 | 376181 | niste | — | — | 550479 |
 | 376182 | nistelrooy | — | — | 250415 |
-| 376183 | nisten | — | — | 51148 |
+| 376183 | nisten | — | sarang | 51148 |
 | 376184 | nistende | — | — | 371035 |
 | 376185 | nistenden | — | — | 293036 |
 | 376186 | nister | — | — | 121757 |
@@ -16914,7 +16914,7 @@
 | 376902 | nomini | — | — | 343098 |
 | 376903 | nominibus | — | — | 457962 |
 | 376904 | nominiere | — | — | 95327 |
-| 376905 | nominieren | — | — | 31932 |
+| 376905 | nominieren | — | menunjuk | 31932 |
 | 376906 | nominiert | — | — | 6296 |
 | 376907 | nominierte | — | — | 32956 |
 | 376908 | nominierten | — | — | 25101 |
@@ -17018,7 +17018,7 @@
 | 377006 | nonomura | — | — | 595183 |
 | 377007 | nonos | — | — | 281689 |
 | 377008 | nonplusultra | — | — | 86155 |
-| 377009 | nonprofit | — | — | 99512 |
+| 377009 | nonprofit | — | nirlaba | 99512 |
 | 377010 | nonproliferation | — | — | 529186 |
 | 377011 | nons | — | — | 457965 |
 | 377012 | nonsberg | — | — | 488924 |
@@ -17779,7 +17779,7 @@
 | 377767 | nordwohlde | — | — | 343107 |
 | 377768 | nordwolle | — | — | 396116 |
 | 377769 | nordwände | — | — | 579724 |
-| 377770 | nordwärts | — | — | 40426 |
+| 377770 | nordwärts | — | utara | 40426 |
 | 377771 | nordwürttemberg | — | — | 150312 |
 | 377772 | nordzipfel | — | — | 470291 |
 | 377773 | nordzone | — | — | 457978 |
@@ -17986,7 +17986,7 @@
 | 377974 | norman | — | — | 10295 |
 | 377975 | normand | — | — | 165421 |
 | 377976 | normande | — | — | 495447 |
-| 377977 | normandie | — | — | 21217 |
+| 377977 | normandie | — | normandia | 21217 |
 | 377978 | normands | — | — | 557546 |
 | 377979 | normandy | — | — | 240791 |
 | 377980 | normani | — | — | 423192 |
@@ -18227,7 +18227,7 @@
 | 378215 | nostale | — | — | 391068 |
 | 378216 | nostalgia | — | — | 152379 |
 | 378217 | nostalgic | — | — | 564980 |
-| 378218 | nostalgie | — | — | 18222 |
+| 378218 | nostalgie | — | nostalgia | 18222 |
 | 378219 | nostalgiefahrten | — | — | 602745 |
 | 378220 | nostalgiefaktor | — | — | 446105 |
 | 378221 | nostalgiegründen | — | — | 557553 |
@@ -18279,7 +18279,7 @@
 | 378267 | notae | — | — | 304852 |
 | 378268 | notam | — | — | 281700 |
 | 378269 | notamment | — | — | 417605 |
-| 378270 | notar | — | — | 13595 |
+| 378270 | notar | — | notaris | 13595 |
 | 378271 | notaras | — | — | 376027 |
 | 378272 | notare | — | — | 55152 |
 | 378273 | notaren | — | — | 128903 |
@@ -18324,7 +18324,7 @@
 | 378312 | notata | — | — | 338577 |
 | 378313 | notate | — | — | 219350 |
 | 378314 | notaten | — | — | 501981 |
-| 378315 | notation | — | — | 45831 |
+| 378315 | notation | — | notasi | 45831 |
 | 378316 | notationen | — | — | 142238 |
 | 378317 | notations | — | — | 417606 |
 | 378318 | notationssystem | — | — | 602748 |
@@ -18363,13 +18363,13 @@
 | 378351 | notburga | — | — | 192024 |
 | 378352 | notch | — | — | 82517 |
 | 378353 | notdach | — | — | 308891 |
-| 378354 | notdienst | — | — | 30983 |
+| 378354 | notdienst | — | darurat | 30983 |
 | 378355 | notdienste | — | — | 123553 |
 | 378356 | notdiensten | — | — | 476360 |
 | 378357 | notdienstes | — | — | 219351 |
 | 378358 | notdienstpraxis | — | — | 618690 |
 | 378359 | notdurft | — | — | 80149 |
-| 378360 | notdürftig | — | — | 37448 |
+| 378360 | notdürftig | — | juri | 37448 |
 | 378361 | notdürftige | — | — | 165422 |
 | 378362 | notdürftigen | — | — | 202544 |
 | 378363 | notdürftiger | — | — | 457986 |
@@ -18632,7 +18632,7 @@
 | 378620 | notitia | — | — | 110208 |
 | 378621 | notitiae | — | — | 452068 |
 | 378622 | notitz | — | — | 610443 |
-| 378623 | notiz | — | — | 13153 |
+| 378623 | notiz | — | notasi | 13153 |
 | 378624 | notizblatt | — | — | 464071 |
 | 378625 | notizblock | — | — | 67027 |
 | 378626 | notizblätter | — | — | 610444 |
@@ -18662,7 +18662,7 @@
 | 378650 | notkredit | — | — | 529211 |
 | 378651 | notkredite | — | — | 522231 |
 | 378652 | notkühlung | — | — | 587523 |
-| 378653 | notlage | — | — | 24286 |
+| 378653 | notlage | — | darurat | 24286 |
 | 378654 | notlagen | — | — | 54358 |
 | 378655 | notlagentarif | — | — | 522232 |
 | 378656 | notlager | — | — | 289281 |
@@ -19175,7 +19175,7 @@
 | 379163 | nuage | — | — | 434532 |
 | 379164 | nuages | — | — | 381024 |
 | 379165 | nuala | — | — | 300950 |
-| 379166 | nuance | — | — | 47279 |
+| 379166 | nuance | — | nuansa | 47279 |
 | 379167 | nuancen | — | — | 23508 |
 | 379168 | nuancenreich | — | — | 361542 |
 | 379169 | nuancenreiche | — | — | 401390 |
@@ -19335,7 +19335,7 @@
 | 379323 | nuke | — | — | 96710 |
 | 379324 | nukem | — | — | 111788 |
 | 379325 | nukes | — | — | 329823 |
-| 379326 | nuklear | — | — | 48033 |
+| 379326 | nuklear | — | nuklir | 48033 |
 | 379327 | nuklearabkommen | — | — | 428758 |
 | 379328 | nuklearanlage | — | — | 391077 |
 | 379329 | nuklearanlagen | — | — | 219358 |
@@ -19412,7 +19412,7 @@
 | 379400 | nulle | — | — | 213557 |
 | 379401 | nulleiter | — | — | 543335 |
 | 379402 | nullelement | — | — | 579742 |
-| 379403 | nullen | — | — | 29523 |
+| 379403 | nullen | — | tara | 29523 |
 | 379404 | nuller | — | — | 99515 |
 | 379405 | nullerjahre | — | — | 194569 |
 | 379406 | nullerjahren | — | — | 228420 |
@@ -19556,7 +19556,7 @@
 | 379544 | nummernkonto | — | — | 293060 |
 | 379545 | nummernkreis | — | — | 488957 |
 | 379546 | nummernrevue | — | — | 366253 |
-| 379547 | nummernschild | — | — | 33496 |
+| 379547 | nummernschild | — | pelat | 33496 |
 | 379548 | nummernschilder | — | — | 55156 |
 | 379549 | nummernschildern | — | — | 156653 |
 | 379550 | nummernschildes | — | — | 366254 |
@@ -19704,7 +19704,7 @@
 | 379692 | nusra | — | — | 33497 |
 | 379693 | nusrat | — | — | 564994 |
 | 379694 | nusret | — | — | 347644 |
-| 379695 | nuss | — | — | 13596 |
+| 379695 | nuss | — | kacang | 13596 |
 | 379696 | nussallee | — | — | 376039 |
 | 379697 | nussallergie | — | — | 312971 |
 | 379698 | nussartigen | — | — | 522242 |
@@ -19752,7 +19752,7 @@
 | 379740 | nusssorten | — | — | 595207 |
 | 379741 | nusstorte | — | — | 417621 |
 | 379742 | nussöl | — | — | 352227 |
-| 379743 | nut | — | — | 35701 |
+| 379743 | nut | — | ceruk | 35701 |
 | 379744 | nutans | — | — | 240795 |
 | 379745 | nutation | — | — | 312973 |
 | 379746 | nutbush | — | — | 488959 |

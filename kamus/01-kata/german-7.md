@@ -401,7 +401,7 @@
 | 120389 | dreiwöchigen | — | — | 88183 |
 | 120390 | dreiwöchiger | — | — | 221103 |
 | 120391 | dreiwöchiges | — | — | 265784 |
-| 120392 | dreizack | — | — | 73885 |
+| 120392 | dreizack | — | trisula | 73885 |
 | 120393 | dreizackigen | — | — | 479948 |
 | 120394 | dreizacks | — | — | 420829 |
 | 120395 | dreizahl | — | — | 311240 |
@@ -465,7 +465,7 @@
 | 120453 | dresbach | — | — | 280142 |
 | 120454 | dresch | — | — | 171325 |
 | 120455 | dresche | — | — | 185844 |
-| 120456 | dreschen | — | — | 60956 |
+| 120456 | dreschen | — | kari | 60956 |
 | 120457 | drescher | — | — | 46996 |
 | 120458 | dreschers | — | — | 369065 |
 | 120459 | dreschflegel | — | — | 162327 |
@@ -666,7 +666,7 @@
 | 120654 | dringendstes | — | — | 599582 |
 | 120655 | dringenst | — | — | 393973 |
 | 120656 | dringensten | — | — | 540301 |
-| 120657 | dringlich | — | — | 52437 |
+| 120657 | dringlich | — | mendesak | 52437 |
 | 120658 | dringliche | — | — | 70734 |
 | 120659 | dringlichen | — | — | 78508 |
 | 120660 | dringlicher | — | — | 77346 |
@@ -835,7 +835,7 @@
 | 120823 | driveclub | — | — | 345715 |
 | 120824 | driven | — | — | 57401 |
 | 120825 | drivenow | — | — | 79672 |
-| 120826 | driver | — | — | 28418 |
+| 120826 | driver | — | sopir | 28418 |
 | 120827 | driver's | — | — | 311245 |
 | 120828 | driverless | — | — | 584277 |
 | 120829 | drivers | — | — | 90753 |
@@ -1031,7 +1031,7 @@
 | 121019 | drogenwelt | — | — | 473851 |
 | 121020 | drogenüberdosis | — | — | 540304 |
 | 121021 | drogenübergabe | — | — | 554573 |
-| 121022 | drogerie | — | — | 25372 |
+| 121022 | drogerie | — | apotek | 25372 |
 | 121023 | drogerieartikel | — | — | 155777 |
 | 121024 | drogerieartikeln | — | — | 540305 |
 | 121025 | drogeriekette | — | — | 178449 |
@@ -1866,7 +1866,7 @@
 | 121854 | dschibuti | — | — | 98914 |
 | 121855 | dschibutis | — | — | 592019 |
 | 121856 | dschidda | — | — | 116015 |
-| 121857 | dschihad | — | — | 27055 |
+| 121857 | dschihad | — | jihad | 27055 |
 | 121858 | dschihadismus | — | — | 137574 |
 | 121859 | dschihadist | — | — | 108000 |
 | 121860 | dschihadisten | — | — | 27507 |
@@ -1877,7 +1877,7 @@
 | 121865 | dschihads | — | — | 473864 |
 | 121866 | dschinghis | — | — | 201420 |
 | 121867 | dschingis | — | — | 56514 |
-| 121868 | dschinn | — | — | 76165 |
+| 121868 | dschinn | — | jin | 76165 |
 | 121869 | dschinne | — | — | 584288 |
 | 121870 | dschinnen | — | — | 449632 |
 | 121871 | dschinni | — | — | 160037 |
@@ -1954,7 +1954,7 @@
 | 121942 | duad | — | — | 547659 |
 | 121943 | duae | — | — | 328025 |
 | 121944 | duah | — | — | 486322 |
-| 121945 | dual | — | — | 13275 |
+| 121945 | dual | — | dual | 13275 |
 | 121946 | duala | — | — | 196078 |
 | 121947 | dualband | — | — | 215286 |
 | 121948 | dualboot | — | — | 364307 |
@@ -1968,7 +1968,7 @@
 | 121956 | dualisierung | — | — | 599596 |
 | 121957 | dualism | — | — | 547660 |
 | 121958 | dualismen | — | — | 258980 |
-| 121959 | dualismus | — | — | 52440 |
+| 121959 | dualismus | — | dualisme | 52440 |
 | 121960 | dualisten | — | — | 607289 |
 | 121961 | dualistisch | — | — | 224191 |
 | 121962 | dualistische | — | — | 157907 |
@@ -2038,7 +2038,7 @@
 | 122026 | dublette | — | — | 280151 |
 | 122027 | dubletten | — | — | 166805 |
 | 122028 | dubli | — | — | 449633 |
-| 122029 | dublin | — | — | 10023 |
+| 122029 | dublin | — | dublin | 10023 |
 | 122030 | dubliner | — | — | 101863 |
 | 122031 | dubliners | — | — | 258981 |
 | 122032 | dublins | — | — | 185849 |
@@ -2120,7 +2120,7 @@
 | 122108 | duckdalben | — | — | 473867 |
 | 122109 | duckduckgo | — | — | 185850 |
 | 122110 | ducke | — | — | 162334 |
-| 122111 | ducken | — | — | 68633 |
+| 122111 | ducken | — | merunduk | 68633 |
 | 122112 | ducker | — | — | 221112 |
 | 122113 | duckett | — | — | 512622 |
 | 122114 | duckface | — | — | 315368 |
@@ -2428,7 +2428,7 @@
 | 122416 | dulcis | — | — | 206844 |
 | 122417 | duld | — | — | 554589 |
 | 122418 | dulde | — | — | 71796 |
-| 122419 | dulden | — | — | 13950 |
+| 122419 | dulden | — | menderita | 13950 |
 | 122420 | duldend | — | — | 432123 |
 | 122421 | duldende | — | — | 599600 |
 | 122422 | duldenden | — | — | 499308 |
@@ -2603,7 +2603,7 @@
 | 122591 | dunes | — | — | 147379 |
 | 122592 | dunfermline | — | — | 461555 |
 | 122593 | dunford | — | — | 196083 |
-| 122594 | dung | — | — | 44832 |
+| 122594 | dung | — | pupuk | 44832 |
 | 122595 | dunga | — | — | 249048 |
 | 122596 | dungelbeck | — | — | 373921 |
 | 122597 | dungen | — | — | 193473 |
@@ -3033,7 +3033,7 @@
 | 123021 | durchdrehte | — | — | 350298 |
 | 123022 | durchdrehten | — | — | 554593 |
 | 123023 | durchdringe | — | — | 299274 |
-| 123024 | durchdringen | — | — | 25376 |
+| 123024 | durchdringen | — | tembus | 25376 |
 | 123025 | durchdringend | — | — | 112737 |
 | 123026 | durchdringende | — | — | 112738 |
 | 123027 | durchdringendem | — | — | 350299 |
@@ -3090,7 +3090,7 @@
 | 123078 | durchfahrverbot | — | — | 533360 |
 | 123079 | durchfall | — | — | 13727 |
 | 123080 | durchfalle | — | — | 323785 |
-| 123081 | durchfallen | — | — | 47743 |
+| 123081 | durchfallen | — | gagal | 47743 |
 | 123082 | durchfallenden | — | — | 378918 |
 | 123083 | durchfaller | — | — | 526188 |
 | 123084 | durchfallerkrankung | — | — | 287713 |
@@ -3300,7 +3300,7 @@
 | 123288 | durchgeimpft | — | — | 399194 |
 | 123289 | durchgekaut | — | — | 93364 |
 | 123290 | durchgeklickt | — | — | 212391 |
-| 123291 | durchgeknallt | — | — | 37825 |
+| 123291 | durchgeknallt | — | gila | 37825 |
 | 123292 | durchgeknallte | — | — | 50128 |
 | 123293 | durchgeknallten | — | — | 55667 |
 | 123294 | durchgeknallter | — | — | 90759 |
@@ -3519,7 +3519,7 @@
 | 123507 | durchkonstruiert | — | — | 455555 |
 | 123508 | durchkontaktierungen | — | — | 547675 |
 | 123509 | durchkosten | — | — | 561904 |
-| 123510 | durchkreuzen | — | — | 62792 |
+| 123510 | durchkreuzen | — | menggugurkan | 62792 |
 | 123511 | durchkreuzt | — | — | 52444 |
 | 123512 | durchkreuzte | — | — | 121047 |
 | 123513 | durchkreuzten | — | — | 212394 |
@@ -3941,7 +3941,7 @@
 | 123929 | durchsetzten | — | — | 36615 |
 | 123930 | durchsetzter | — | — | 359590 |
 | 123931 | durchsetztes | — | — | 359591 |
-| 123932 | durchsetzung | — | — | 11982 |
+| 123932 | durchsetzung | — | penegakan | 11982 |
 | 123933 | durchsetzungs | — | — | 409845 |
 | 123934 | durchsetzungsfähig | — | — | 176036 |
 | 123935 | durchsetzungsfähige | — | — | 319609 |
@@ -3968,7 +3968,7 @@
 | 123956 | durchsichtiger | — | — | 98919 |
 | 123957 | durchsichtiges | — | — | 97506 |
 | 123958 | durchsichtigkeit | — | — | 166812 |
-| 123959 | durchsickern | — | — | 93368 |
+| 123959 | durchsickern | — | tembus | 93368 |
 | 123960 | durchsickert | — | — | 171346 |
 | 123961 | durchsickerte | — | — | 262366 |
 | 123962 | durchsickerten | — | — | 328036 |
@@ -3995,7 +3995,7 @@
 | 123983 | durchstechereien | — | — | 584315 |
 | 123984 | durchstecken | — | — | 258991 |
 | 123985 | durchstehe | — | — | 607311 |
-| 123986 | durchstehen | — | — | 44836 |
+| 123986 | durchstehen | — | berdiri | 44836 |
 | 123987 | durchsteht | — | — | 227238 |
 | 123988 | durchsteigen | — | — | 280161 |
 | 123989 | durchstellen | — | — | 280162 |
@@ -4278,7 +4278,7 @@
 | 124266 | durlach | — | — | 40808 |
 | 124267 | durlacher | — | — | 109594 |
 | 124268 | durlangen | — | — | 209612 |
-| 124269 | durm | — | — | 40809 |
+| 124269 | durm | — | menara | 40809 |
 | 124270 | durmaz | — | — | 252351 |
 | 124271 | durmersheim | — | — | 171348 |
 | 124272 | durmitor | — | — | 526205 |
@@ -4318,13 +4318,13 @@
 | 124306 | durscht | — | — | 455560 |
 | 124307 | dursley | — | — | 404491 |
 | 124308 | dursleys | — | — | 287719 |
-| 124309 | durst | — | — | 10959 |
+| 124309 | durst | — | haus | 10959 |
 | 124310 | dursten | — | — | 319613 |
 | 124311 | durstes | — | — | 323799 |
 | 124312 | durstet | — | — | 409848 |
 | 124313 | durstewitz | — | — | 328040 |
 | 124314 | durstgefühl | — | — | 183308 |
-| 124315 | durstig | — | — | 34896 |
+| 124315 | durstig | — | haus | 34896 |
 | 124316 | durstige | — | — | 112742 |
 | 124317 | durstigen | — | — | 90763 |
 | 124318 | durstiger | — | — | 169058 |
@@ -4515,7 +4515,7 @@
 | 124503 | duz | — | — | 162342 |
 | 124504 | duzdar | — | — | 245828 |
 | 124505 | duze | — | — | 171349 |
-| 124506 | duzen | — | — | 34898 |
+| 124506 | duzen | — | kamu | 34898 |
 | 124507 | duzend | — | — | 122783 |
 | 124508 | duzende | — | — | 206855 |
 | 124509 | duzenden | — | — | 426484 |
@@ -4663,7 +4663,7 @@
 | 124651 | dynamitstange | — | — | 526210 |
 | 124652 | dynamitstangen | — | — | 437964 |
 | 124653 | dynamix | — | — | 569338 |
-| 124654 | dynamo | — | — | 11369 |
+| 124654 | dynamo | — | dinamo | 11369 |
 | 124655 | dynamomaschine | — | — | 404494 |
 | 124656 | dynamomaschinen | — | — | 526211 |
 | 124657 | dynamometer | — | — | 319616 |
@@ -4700,7 +4700,7 @@
 | 124688 | dysbalancen | — | — | 369094 |
 | 124689 | dysenterie | — | — | 206857 |
 | 124690 | dysfunction | — | — | 258999 |
-| 124691 | dysfunktion | — | — | 68642 |
+| 124691 | dysfunktion | — | disfungsi | 68642 |
 | 124692 | dysfunktional | — | — | 162343 |
 | 124693 | dysfunktionale | — | — | 135633 |
 | 124694 | dysfunktionalen | — | — | 147388 |
@@ -5345,7 +5345,7 @@
 | 125333 | dümmersee | — | — | 561925 |
 | 125334 | dümmler | — | — | 137586 |
 | 125335 | dümmlers | — | — | 437968 |
-| 125336 | dümmlich | — | — | 55669 |
+| 125336 | dümmlich | — | dungu | 55669 |
 | 125337 | dümmliche | — | — | 89497 |
 | 125338 | dümmlichen | — | — | 86890 |
 | 125339 | dümmlicher | — | — | 133739 |
@@ -5382,16 +5382,16 @@
 | 125370 | dünge | — | — | 162347 |
 | 125371 | düngekalk | — | — | 554621 |
 | 125372 | düngel | — | — | 455570 |
-| 125373 | düngemittel | — | — | 47005 |
+| 125373 | düngemittel | — | pupuk | 47005 |
 | 125374 | düngemittelfabrik | — | — | 420876 |
 | 125375 | düngemittelhersteller | — | — | 404502 |
 | 125376 | düngemittelindustrie | — | — | 467716 |
 | 125377 | düngemitteln | — | — | 97508 |
 | 125378 | düngemittelproduktion | — | — | 607321 |
 | 125379 | düngemittelverordnung | — | — | 519507 |
-| 125380 | düngen | — | — | 49296 |
+| 125380 | düngen | — | pupuk | 49296 |
 | 125381 | düngenheim | — | — | 443770 |
-| 125382 | dünger | — | — | 19096 |
+| 125382 | dünger | — | pupuk | 19096 |
 | 125383 | düngerfabrik | — | — | 512658 |
 | 125384 | düngergaben | — | — | 420877 |
 | 125385 | düngerlehre | — | — | 499352 |
@@ -5404,7 +5404,7 @@
 | 125392 | düngte | — | — | 533382 |
 | 125393 | düngten | — | — | 554622 |
 | 125394 | düngung | — | — | 41480 |
-| 125395 | dünkel | — | — | 94759 |
+| 125395 | dünkel | — | keangkuhan | 94759 |
 | 125396 | dünkelberg | — | — | 526217 |
 | 125397 | dünkelhaft | — | — | 437970 |
 | 125398 | dünken | — | — | 255741 |
@@ -5553,7 +5553,7 @@
 | 125541 | dürr | — | kering | 24930 |
 | 125542 | dürrbach | — | — | 592050 |
 | 125543 | dürrbeck | — | — | 547701 |
-| 125544 | dürre | — | — | 17450 |
+| 125544 | dürre | — | kekeringan | 17450 |
 | 125545 | dürrejahr | — | — | 473903 |
 | 125546 | dürrekatastrophe | — | — | 486362 |
 | 125547 | dürrekatastrophen | — | — | 592051 |
@@ -5635,7 +5635,7 @@
 | 125623 | düst | — | — | 147392 |
 | 125624 | düste | — | — | 265813 |
 | 125625 | düsten | — | — | 359603 |
-| 125626 | düster | — | — | 14445 |
+| 125626 | düster | — | gelap | 14445 |
 | 125627 | düsterberg | — | — | 584339 |
 | 125628 | düstere | — | — | 16869 |
 | 125629 | düsterem | — | — | 166822 |
@@ -5693,7 +5693,7 @@
 | 125681 | eag | — | — | 185864 |
 | 125682 | eagan | — | — | 561932 |
 | 125683 | eager | — | — | 151530 |
-| 125684 | eagle | — | — | 22945 |
+| 125684 | eagle | — | elang | 22945 |
 | 125685 | eagle's | — | — | 355057 |
 | 125686 | eagles | — | — | 31739 |
 | 125687 | eagleton | — | — | 227245 |
@@ -6275,7 +6275,7 @@
 | 126263 | echot | — | — | 576748 |
 | 126264 | echoverleihung | — | — | 576749 |
 | 126265 | echr | — | — | 399221 |
-| 126266 | echse | — | — | 59178 |
+| 126266 | echse | — | kadal | 59178 |
 | 126267 | echsen | — | — | 54047 |
 | 126268 | echsenart | — | — | 592057 |
 | 126269 | echsenmann | — | — | 592058 |
@@ -6430,7 +6430,7 @@
 | 126418 | eckhorst | — | — | 437985 |
 | 126419 | eckhäuser | — | — | 432158 |
 | 126420 | ecki | — | — | 143389 |
-| 126421 | eckig | — | — | 36620 |
+| 126421 | eckig | — | lancip | 36620 |
 | 126422 | eckige | — | — | 40188 |
 | 126423 | eckigem | — | — | 283949 |
 | 126424 | eckigen | — | — | 41482 |
@@ -6592,7 +6592,7 @@
 | 126580 | ecru | — | — | 218200 |
 | 126581 | ecs | — | — | 119378 |
 | 126582 | ecstacy | — | — | 437987 |
-| 126583 | ecstasy | — | — | 35447 |
+| 126583 | ecstasy | — | ekstasi | 35447 |
 | 126584 | ect | — | — | 32767 |
 | 126585 | ectasy | — | — | 592061 |
 | 126586 | ecto | — | — | 499359 |
@@ -6600,7 +6600,7 @@
 | 126588 | ector | — | — | 315398 |
 | 126589 | ects | — | — | 46273 |
 | 126590 | ecu | — | — | 100367 |
-| 126591 | ecuador | — | — | 18430 |
+| 126591 | ecuador | — | ekuador | 18430 |
 | 126592 | ecuadorianer | — | — | 180850 |
 | 126593 | ecuadorianische | — | — | 151535 |
 | 126594 | ecuadorianischen | — | — | 104894 |
@@ -6717,7 +6717,7 @@
 | 126705 | edelleute | — | — | 101877 |
 | 126706 | edelleuten | — | — | 196102 |
 | 126707 | edelman | — | — | 101878 |
-| 126708 | edelmann | — | — | 28427 |
+| 126708 | edelmann | — | bangsawan | 28427 |
 | 126709 | edelmannes | — | — | 215301 |
 | 126710 | edelmanns | — | — | 215302 |
 | 126711 | edelmarke | — | — | 315401 |
@@ -6886,7 +6886,7 @@
 | 126874 | edin | — | — | 92108 |
 | 126875 | edina | — | — | 139470 |
 | 126876 | edinburg | — | — | 215304 |
-| 126877 | edinburgh | — | — | 20734 |
+| 126877 | edinburgh | — | edinburgh | 20734 |
 | 126878 | edinburgher | — | — | 239528 |
 | 126879 | edinburghs | — | — | 341220 |
 | 126880 | edingen | — | — | 98931 |
@@ -6967,11 +6967,11 @@
 | 126955 | edl | — | — | 111175 |
 | 126956 | edla | — | — | 547716 |
 | 126957 | edlau | — | — | 449680 |
-| 126958 | edle | — | — | 11155 |
+| 126958 | edle | — | mulia | 11155 |
 | 126959 | edlef | — | — | 341221 |
 | 126960 | edlem | — | — | 59180 |
 | 126961 | edlen | — | — | 11370 |
-| 126962 | edler | — | — | 16300 |
+| 126962 | edler | — | mulia | 16300 |
 | 126963 | edlere | — | — | 180854 |
 | 126964 | edlerem | — | — | 584357 |
 | 126965 | edleren | — | — | 151538 |
@@ -7062,7 +7062,7 @@
 | 127050 | eduscho | — | — | 252364 |
 | 127051 | edusei | — | — | 592071 |
 | 127052 | edutainment | — | — | 233297 |
-| 127053 | edv | — | — | 15500 |
+| 127053 | edv | — | komputasi | 15500 |
 | 127054 | edva | — | — | 319634 |
 | 127055 | edvard | — | — | 52450 |
 | 127056 | edvardsson | — | — | 369114 |
@@ -7236,7 +7236,7 @@
 | 127224 | effenberg | — | — | 57412 |
 | 127225 | effenberger | — | — | 131859 |
 | 127226 | effenbergs | — | — | 299302 |
-| 127227 | effendi | — | — | 96188 |
+| 127227 | effendi | — | efendi | 96188 |
 | 127228 | efferd | — | — | 432169 |
 | 127229 | efferen | — | — | 204081 |
 | 127230 | efferente | — | — | 461603 |
@@ -7393,7 +7393,7 @@
 | 127381 | egd | — | — | 607340 |
 | 127382 | ege | — | — | 96189 |
 | 127383 | egede | — | — | 341224 |
-| 127384 | egel | — | — | 92109 |
+| 127384 | egel | — | lintah | 92109 |
 | 127385 | egeland | — | — | 404516 |
 | 127386 | egeler | — | — | 303220 |
 | 127387 | egelhaaf | — | — | 259017 |
@@ -7580,7 +7580,7 @@
 | 127568 | egofm | — | — | 480016 |
 | 127569 | egoismen | — | — | 173693 |
 | 127570 | egoismus | — | — | 19416 |
-| 127571 | egoist | — | — | 60964 |
+| 127571 | egoist | — | egois | 60964 |
 | 127572 | egoisten | — | — | 55676 |
 | 127573 | egoistin | — | — | 540377 |
 | 127574 | egoistisch | — | — | 17452 |
@@ -7684,7 +7684,7 @@
 | 127672 | ehebrecherische | — | — | 369120 |
 | 127673 | ehebrecherischen | — | — | 311282 |
 | 127674 | ehebrechern | — | — | 415373 |
-| 127675 | ehebruch | — | — | 33269 |
+| 127675 | ehebruch | — | zina | 33269 |
 | 127676 | ehebruches | — | — | 615208 |
 | 127677 | ehebruchs | — | — | 94763 |
 | 127678 | ehebrüche | — | — | 592080 |
@@ -7703,7 +7703,7 @@
 | 127691 | ehefähigkeit | — | — | 404520 |
 | 127692 | ehefähigkeitszeugnis | — | — | 432175 |
 | 127693 | eheg | — | — | 364353 |
-| 127694 | ehegatte | — | — | 50136 |
+| 127694 | ehegatte | — | suami | 50136 |
 | 127695 | ehegatten | — | — | 21083 |
 | 127696 | ehegattennachzug | — | — | 227256 |
 | 127697 | ehegattensplitting | — | — | 86894 |
@@ -7759,7 +7759,7 @@
 | 127747 | ehelosigkeit | — | — | 145439 |
 | 127748 | ehem | — | — | 13280 |
 | 127749 | ehemal | — | — | 443794 |
-| 127750 | ehemalig | — | — | 93376 |
+| 127750 | ehemalig | — | mantan | 93376 |
 | 127751 | ehemalige | — | — | 1955 |
 | 127752 | ehemaligem | — | — | 60965 |
 | 127753 | ehemaligen | — | — | 1529 |
@@ -7810,7 +7810,7 @@
 | 127798 | ehesache | — | — | 607346 |
 | 127799 | ehesachen | — | — | 332393 |
 | 127800 | ehesakrament | — | — | 492808 |
-| 127801 | ehescheidung | — | — | 92110 |
+| 127801 | ehescheidung | — | perceraian | 92110 |
 | 127802 | ehescheidungen | — | — | 236502 |
 | 127803 | ehescheidungsverfahren | — | — | 584365 |
 | 127804 | eheschlampe | — | — | 486386 |
@@ -8221,7 +8221,7 @@
 | 128209 | ehresmann | — | — | 415381 |
 | 128210 | ehret | — | — | 78524 |
 | 128211 | ehrfeld | — | — | 607351 |
-| 128212 | ehrfurcht | — | — | 24527 |
+| 128212 | ehrfurcht | — | takut | 24527 |
 | 128213 | ehrfurchtgebietend | — | — | 350346 |
 | 128214 | ehrfurchtgebietende | — | — | 576766 |
 | 128215 | ehrfurchtig | — | — | 455585 |
@@ -8235,7 +8235,7 @@
 | 128223 | ehrfürchtiger | — | — | 319647 |
 | 128224 | ehrfürchtiges | — | — | 394043 |
 | 128225 | ehrgefühl | — | — | 83291 |
-| 128226 | ehrgeiz | — | — | 12201 |
+| 128226 | ehrgeiz | — | ambisi | 12201 |
 | 128227 | ehrgeizes | — | — | 178463 |
 | 128228 | ehrgeizig | — | — | 25377 |
 | 128229 | ehrgeizige | — | — | 36623 |
@@ -8401,7 +8401,7 @@
 | 128389 | eichbosonen | — | — | 519539 |
 | 128390 | eichbäume | — | — | 592090 |
 | 128391 | eichbühl | — | — | 561964 |
-| 128392 | eiche | — | — | 10779 |
+| 128392 | eiche | — | ek | 10779 |
 | 128393 | eichede | — | — | 307218 |
 | 128394 | eichel | — | — | 21084 |
 | 128395 | eichelbaum | — | — | 269375 |
@@ -8463,7 +8463,7 @@
 | 128451 | eichenhof | — | — | 249082 |
 | 128452 | eichenhofen | — | — | 369129 |
 | 128453 | eichenhofer | — | — | 336758 |
-| 128454 | eichenholz | — | — | 43537 |
+| 128454 | eichenholz | — | ek | 43537 |
 | 128455 | eichenholzes | — | — | 378955 |
 | 128456 | eichenkranz | — | — | 196112 |
 | 128457 | eichenkreuz | — | — | 569382 |
@@ -8601,12 +8601,12 @@
 | 128589 | eickum | — | — | 409887 |
 | 128590 | eicma | — | — | 218211 |
 | 128591 | eicosapentaensäure | — | — | 443798 |
-| 128592 | eid | — | — | 11778 |
+| 128592 | eid | — | sumpah | 11778 |
 | 128593 | eidam | — | — | 155802 |
 | 128594 | eidas | — | — | 526245 |
 | 128595 | eidbruch | — | — | 291498 |
 | 128596 | eide | — | — | 77369 |
-| 128597 | eidechse | — | — | 53266 |
+| 128597 | eidechse | — | kadal | 53266 |
 | 128598 | eidechsen | — | — | 44845 |
 | 128599 | eidel | — | — | 455593 |
 | 128600 | eidelstedt | — | — | 121063 |
@@ -8640,7 +8640,7 @@
 | 128628 | eidg | — | — | 56523 |
 | 128629 | eidgenosse | — | — | 171361 |
 | 128630 | eidgenossen | — | — | 32250 |
-| 128631 | eidgenossenschaft | — | — | 30788 |
+| 128631 | eidgenossenschaft | — | konfederasi | 30788 |
 | 128632 | eidgenossinnen | — | — | 592093 |
 | 128633 | eidgenössisch | — | — | 221141 |
 | 128634 | eidgenössische | — | — | 36064 |
@@ -8713,7 +8713,7 @@
 | 128701 | eierspeisen | — | — | 336762 |
 | 128702 | eierstab | — | — | 399249 |
 | 128703 | eierstich | — | — | 426529 |
-| 128704 | eierstock | — | — | 93384 |
+| 128704 | eierstock | — | ovarium | 93384 |
 | 128705 | eierstockkrebs | — | — | 149513 |
 | 128706 | eierstocks | — | — | 319651 |
 | 128707 | eierstöcke | — | — | 49299 |
@@ -8768,7 +8768,7 @@
 | 128756 | eifersuchtsszene | — | — | 438008 |
 | 128757 | eifersuchtsszenen | — | — | 341233 |
 | 128758 | eifersüchteleien | — | — | 133758 |
-| 128759 | eifersüchtig | — | — | 14449 |
+| 128759 | eifersüchtig | — | cemburu | 14449 |
 | 128760 | eifersüchtige | — | — | 64697 |
 | 128761 | eifersüchtigem | — | — | 607359 |
 | 128762 | eifersüchtigen | — | — | 68646 |
@@ -8786,7 +8786,7 @@
 | 128774 | eifler | — | — | 151549 |
 | 128775 | eifnach | — | — | 449692 |
 | 128776 | eiform | — | — | 373975 |
-| 128777 | eifrig | — | — | 14726 |
+| 128777 | eifrig | — | rajin | 14726 |
 | 128778 | eifrige | — | — | 60102 |
 | 128779 | eifrigem | — | — | 480022 |
 | 128780 | eifrigen | — | — | 66662 |
@@ -9093,7 +9093,7 @@
 | 129081 | eigenständigen | — | — | 17453 |
 | 129082 | eigenständiger | — | — | 33805 |
 | 129083 | eigenständiges | — | — | 22948 |
-| 129084 | eigenständigkeit | — | — | 21800 |
+| 129084 | eigenständigkeit | — | kedaulatan | 21800 |
 | 129085 | eigenständigkeiten | — | — | 576779 |
 | 129086 | eigenständigsten | — | — | 592103 |
 | 129087 | eigensucht | — | — | 336767 |
@@ -9173,7 +9173,7 @@
 | 129161 | eigentumsvorbehalts | — | — | 336769 |
 | 129162 | eigentumswechsel | — | — | 328073 |
 | 129163 | eigentumswohnanlage | — | — | 607361 |
-| 129164 | eigentumswohnung | — | — | 24531 |
+| 129164 | eigentumswohnung | — | kondominium | 24531 |
 | 129165 | eigentumswohnungen | — | — | 22571 |
 | 129166 | eigentumsübergang | — | — | 221144 |
 | 129167 | eigentumsübertragung | — | — | 126386 |
@@ -9392,7 +9392,7 @@
 | 129380 | eili | — | — | 599677 |
 | 129381 | eilidh | — | — | 533425 |
 | 129382 | eilif | — | — | 449698 |
-| 129383 | eilig | — | — | 12202 |
+| 129383 | eilig | — | mendesak | 12202 |
 | 129384 | eilige | — | — | 57418 |
 | 129385 | eiligem | — | — | 615229 |
 | 129386 | eiligen | — | — | 75014 |
@@ -9638,13 +9638,13 @@
 | 129626 | einbiegt | — | — | 212420 |
 | 129627 | einbiegung | — | — | 569392 |
 | 129628 | einbilde | — | — | 104902 |
-| 129629 | einbilden | — | — | 37197 |
+| 129629 | einbilden | — | bayangkan | 37197 |
 | 129630 | einbildest | — | — | 209632 |
 | 129631 | einbildet | — | — | 70751 |
 | 129632 | einbildete | — | — | 239541 |
 | 129633 | einbildung | — | — | 24117 |
 | 129634 | einbildungen | — | — | 193497 |
-| 129635 | einbildungskraft | — | — | 94768 |
+| 129635 | einbildungskraft | — | imajinasi | 94768 |
 | 129636 | einbinde | — | — | 438016 |
 | 129637 | einbinden | — | — | 23350 |
 | 129638 | einbindest | — | — | 607365 |
@@ -9871,7 +9871,7 @@
 | 129859 | eindrucken | — | — | 554663 |
 | 129860 | eindruckes | — | — | 404530 |
 | 129861 | eindrucks | — | — | 76175 |
-| 129862 | eindrucksvoll | — | — | 12410 |
+| 129862 | eindrucksvoll | — | impresif | 12410 |
 | 129863 | eindrucksvolle | — | — | 24532 |
 | 129864 | eindrucksvollem | — | — | 307223 |
 | 129865 | eindrucksvollen | — | — | 28428 |
@@ -9937,7 +9937,7 @@
 | 129925 | einendes | — | — | 533432 |
 | 129926 | einene | — | — | 350365 |
 | 129927 | einenen | — | — | 505858 |
-| 129928 | einengen | — | — | 86900 |
+| 129928 | einengen | — | kontrak | 86900 |
 | 129929 | einengend | — | — | 191008 |
 | 129930 | einengende | — | — | 193498 |
 | 129931 | einengenden | — | — | 204090 |
@@ -10045,7 +10045,7 @@
 | 130033 | einfallswinkel | — | — | 139480 |
 | 130034 | einfallt | — | — | 569395 |
 | 130035 | einfalt | — | — | 61860 |
-| 130036 | einfaltspinsel | — | — | 96196 |
+| 130036 | einfaltspinsel | — | getah | 96196 |
 | 130037 | einfamilien | — | — | 112753 |
 | 130038 | einfamilienhaus | — | — | 14988 |
 | 130039 | einfamilienhauses | — | — | 79692 |
@@ -10126,7 +10126,7 @@
 | 130114 | einflussmöglichkeiten | — | — | 75015 |
 | 130115 | einflussnahme | — | — | 16575 |
 | 130116 | einflussnahmen | — | — | 155804 |
-| 130117 | einflussreich | — | — | 44847 |
+| 130117 | einflussreich | — | berpengaruh | 44847 |
 | 130118 | einflussreiche | — | — | 23751 |
 | 130119 | einflussreichem | — | — | 584386 |
 | 130120 | einflussreichen | — | — | 25379 |
@@ -10180,7 +10180,7 @@
 | 130168 | einfsch | — | — | 212422 |
 | 130169 | einfuehrung | — | — | 291505 |
 | 130170 | einfugen | — | — | 615237 |
-| 130171 | einfuhr | — | — | 21801 |
+| 130171 | einfuhr | — | impor | 21801 |
 | 130172 | einfuhrabgaben | — | — | 249092 |
 | 130173 | einfuhrbeschränkungen | — | — | 236512 |
 | 130174 | einfuhrbestimmungen | — | — | 315425 |
@@ -10238,7 +10238,7 @@
 | 130226 | einfühlen | — | — | 101889 |
 | 130227 | einfühlend | — | — | 303230 |
 | 130228 | einfühlendes | — | — | 584387 |
-| 130229 | einfühlsam | — | — | 34347 |
+| 130229 | einfühlsam | — | perasaan | 34347 |
 | 130230 | einfühlsame | — | — | 65679 |
 | 130231 | einfühlsamen | — | — | 82055 |
 | 130232 | einfühlsamer | — | — | 101890 |
@@ -10305,7 +10305,7 @@
 | 130293 | einfüllöffnung | — | — | 438026 |
 | 130294 | eing | — | — | 109614 |
 | 130295 | eingab | — | — | 193500 |
-| 130296 | eingabe | — | — | 13729 |
+| 130296 | eingabe | — | petisi | 13729 |
 | 130297 | eingabeaufforderung | — | — | 224230 |
 | 130298 | eingabedatei | — | — | 615241 |
 | 130299 | eingabedaten | — | — | 212424 |
@@ -10446,7 +10446,7 @@
 | 130434 | eingebauter | — | — | 70754 |
 | 130435 | eingebautes | — | — | 108018 |
 | 130436 | eingebe | — | — | 78526 |
-| 130437 | eingeben | — | — | 13730 |
+| 130437 | eingeben | — | memasukkan | 13730 |
 | 130438 | eingebettet | — | — | 13953 |
 | 130439 | eingebettete | — | — | 68650 |
 | 130440 | eingebettetem | — | — | 492830 |
@@ -10471,7 +10471,7 @@
 | 130459 | eingebogenen | — | — | 455612 |
 | 130460 | eingebohrt | — | — | 409900 |
 | 130461 | eingeboren | — | — | 323840 |
-| 130462 | eingeborene | — | — | 60106 |
+| 130462 | eingeborene | — | pribumi | 60106 |
 | 130463 | eingeborenen | — | — | 24935 |
 | 130464 | eingeborener | — | — | 122809 |
 | 130465 | eingebornen | — | — | 473942 |
@@ -10775,7 +10775,7 @@
 | 130763 | eingelangt | — | — | 122810 |
 | 130764 | eingelangte | — | — | 554671 |
 | 130765 | eingelangten | — | — | 336783 |
-| 130766 | eingelassen | — | — | 13493 |
+| 130766 | eingelassen | — | siram | 13493 |
 | 130767 | eingelassene | — | — | 101892 |
 | 130768 | eingelassenem | — | — | 461631 |
 | 130769 | eingelassenen | — | — | 90776 |
@@ -11182,7 +11182,7 @@
 | 131170 | eingesteckte | — | — | 415416 |
 | 131171 | eingesteckten | — | — | 280197 |
 | 131172 | eingestehe | — | — | 307229 |
-| 131173 | eingestehen | — | — | 18759 |
+| 131173 | eingestehen | — | sendiri | 18759 |
 | 131174 | eingestehst | — | — | 328085 |
 | 131175 | eingesteht | — | — | 88209 |
 | 131176 | eingestellt | — | — | 2035 |
@@ -11215,7 +11215,7 @@
 | 131203 | eingestuften | — | — | 54840 |
 | 131204 | eingestufter | — | — | 295425 |
 | 131205 | eingestuftes | — | — | 420925 |
-| 131206 | eingeständnis | — | — | 36067 |
+| 131206 | eingeständnis | — | pengakuan | 36067 |
 | 131207 | eingeständnisse | — | — | 252397 |
 | 131208 | eingeständnisses | — | — | 554677 |
 | 131209 | eingestöpselt | — | — | 249096 |
@@ -11440,7 +11440,7 @@
 | 131428 | eingruben | — | — | 615250 |
 | 131429 | eingruppieren | — | — | 599698 |
 | 131430 | eingruppiert | — | — | 130016 |
-| 131431 | eingruppierung | — | — | 88211 |
+| 131431 | eingruppierung | — | pengelompokan | 88211 |
 | 131432 | eingruppierungen | — | — | 415417 |
 | 131433 | eingräbt | — | — | 259041 |
 | 131434 | einguss | — | — | 592117 |
@@ -11457,7 +11457,7 @@
 | 131445 | eingänglich | — | — | 519562 |
 | 131446 | einh | — | — | 540417 |
 | 131447 | einhacken | — | — | 139487 |
-| 131448 | einhaken | — | — | 89505 |
+| 131448 | einhaken | — | kait | 89505 |
 | 131449 | einhakt | — | — | 561998 |
 | 131450 | einhalb | — | — | 78531 |
 | 131451 | einhalt | — | — | 26221 |
@@ -11498,7 +11498,7 @@
 | 131486 | einheimische | — | pribumi | 8967 |
 | 131487 | einheimischem | — | — | 196121 |
 | 131488 | einheimischen | — | — | 6020 |
-| 131489 | einheimischer | — | — | 29816 |
+| 131489 | einheimischer | — | pribumi | 29816 |
 | 131490 | einheimisches | — | — | 119395 |
 | 131491 | einheimsen | — | — | 80885 |
 | 131492 | einheimst | — | — | 269395 |
@@ -12040,7 +12040,7 @@
 | 132028 | einkuscheln | — | — | 239556 |
 | 132029 | einkäufe | — | — | 16581 |
 | 132030 | einkäufen | — | — | 45547 |
-| 132031 | einkäufer | — | — | 34911 |
+| 132031 | einkäufer | — | pembeli | 34911 |
 | 132032 | einkäuferin | — | — | 183340 |
 | 132033 | einkäufern | — | — | 185885 |
 | 132034 | einkäufers | — | — | 473959 |
@@ -12088,7 +12088,7 @@
 | 132076 | einlagensicherungsfonds | — | — | 178479 |
 | 132077 | einlagensicherungssystem | — | — | 533449 |
 | 132078 | einlagensicherungssysteme | — | — | 449716 |
-| 132079 | einlagern | — | — | 63711 |
+| 132079 | einlagern | — | gudang | 63711 |
 | 132080 | einlagert | — | — | 280200 |
 | 132081 | einlagerung | — | — | 47022 |
 | 132082 | einlagerungen | — | — | 160079 |
@@ -12115,7 +12115,7 @@
 | 132103 | einlauf | — | — | 36630 |
 | 132104 | einlaufbauwerk | — | — | 394081 |
 | 132105 | einlaufe | — | — | 323857 |
-| 132106 | einlaufen | — | — | 33808 |
+| 132106 | einlaufen | — | sampai | 33808 |
 | 132107 | einlaufend | — | — | 540426 |
 | 132108 | einlaufende | — | — | 272924 |
 | 132109 | einlaufenden | — | — | 160080 |
@@ -12196,7 +12196,7 @@
 | 132184 | einlochen | — | — | 143405 |
 | 132185 | einlochte | — | — | 449718 |
 | 132186 | einlogge | — | — | 373997 |
-| 132187 | einloggen | — | — | 25767 |
+| 132187 | einloggen | — | masuk | 25767 |
 | 132188 | einloggst | — | — | 359642 |
 | 132189 | einloggt | — | — | 193510 |
 | 132190 | einloggte | — | — | 519578 |
@@ -12265,7 +12265,7 @@
 | 132253 | einmanualigen | — | — | 569419 |
 | 132254 | einmarsch | — | — | 19101 |
 | 132255 | einmarsches | — | — | 171377 |
-| 132256 | einmarschieren | — | — | 47023 |
+| 132256 | einmarschieren | — | menginvasi | 47023 |
 | 132257 | einmarschierenden | — | — | 394082 |
 | 132258 | einmarschiert | — | — | 62801 |
 | 132259 | einmarschierte | — | — | 188446 |
@@ -12357,7 +12357,7 @@
 | 132345 | einnickte | — | — | 373998 |
 | 132346 | einnimmst | — | — | 128149 |
 | 132347 | einnimmt | — | — | 15254 |
-| 132348 | einnisten | — | — | 89507 |
+| 132348 | einnisten | — | sarang | 89507 |
 | 132349 | einnistet | — | — | 173711 |
 | 132350 | einnistung | — | — | 176069 |
 | 132351 | einnorden | — | — | 461646 |
@@ -12496,12 +12496,12 @@
 | 132484 | einregelung | — | — | 554692 |
 | 132485 | einregulierung | — | — | 599708 |
 | 132486 | einreibemittel | — | — | 576812 |
-| 132487 | einreiben | — | — | 43546 |
+| 132487 | einreiben | — | gosok | 43546 |
 | 132488 | einreibt | — | — | 291512 |
 | 132489 | einreibung | — | — | 272929 |
 | 132490 | einreibungen | — | — | 272930 |
 | 132491 | einreiche | — | — | 221163 |
-| 132492 | einreichen | — | — | 12605 |
+| 132492 | einreichen | — | mengumpulkan | 12605 |
 | 132493 | einreichenden | — | — | 540430 |
 | 132494 | einreicher | — | — | 166841 |
 | 132495 | einreichers | — | — | 607397 |
@@ -12607,7 +12607,7 @@
 | 132595 | einruhr | — | — | 230227 |
 | 132596 | einräder | — | — | 269400 |
 | 132597 | einräume | — | — | 180880 |
-| 132598 | einräumen | — | — | 18433 |
+| 132598 | einräumen | — | konsesi | 18433 |
 | 132599 | einräumst | — | — | 415429 |
 | 132600 | einräumt | — | — | 34912 |
 | 132601 | einräumte | — | — | 62803 |
@@ -12716,7 +12716,7 @@
 | 132704 | einsatzfreudig | — | — | 364388 |
 | 132705 | einsatzfreudige | — | — | 432214 |
 | 132706 | einsatzfreudigen | — | — | 562011 |
-| 132707 | einsatzfähig | — | — | 40816 |
+| 132707 | einsatzfähig | — | operasional | 40816 |
 | 132708 | einsatzfähige | — | — | 131877 |
 | 132709 | einsatzfähigen | — | — | 155811 |
 | 132710 | einsatzfähiger | — | — | 512718 |
@@ -12859,7 +12859,7 @@
 | 132847 | einsaugen | — | — | 126396 |
 | 132848 | einsaugt | — | — | 291515 |
 | 132849 | einsbach | — | — | 569426 |
-| 132850 | einscannen | — | — | 59189 |
+| 132850 | einscannen | — | memindai | 59189 |
 | 132851 | einscannt | — | — | 341257 |
 | 132852 | einsch | — | — | 449728 |
 | 132853 | einschalige | — | — | 404557 |
@@ -12916,7 +12916,7 @@
 | 132904 | einschl | — | — | 41493 |
 | 132905 | einschlaf | — | — | 198741 |
 | 132906 | einschlafe | — | — | 82068 |
-| 132907 | einschlafen | — | — | 10599 |
+| 132907 | einschlafen | — | ketiduran | 10599 |
 | 132908 | einschlafens | — | — | 505887 |
 | 132909 | einschlafhilfe | — | — | 233333 |
 | 132910 | einschlafhilfen | — | — | 473969 |
@@ -13049,7 +13049,7 @@
 | 133037 | einschrumpfen | — | — | 315438 |
 | 133038 | einschränke | — | — | 151572 |
 | 133039 | einschränken | — | — | 14217 |
-| 133040 | einschränkend | — | — | 78533 |
+| 133040 | einschränkend | — | ketat | 78533 |
 | 133041 | einschränkende | — | — | 101899 |
 | 133042 | einschränkenden | — | — | 112769 |
 | 133043 | einschränkender | — | — | 355118 |
@@ -13113,7 +13113,7 @@
 | 133101 | einschüchterndes | — | — | 540433 |
 | 133102 | einschüchtert | — | — | 173718 |
 | 133103 | einschüchterte | — | — | 432221 |
-| 133104 | einschüchterung | — | — | 34349 |
+| 133104 | einschüchterung | — | intimidasi | 34349 |
 | 133105 | einschüchterungen | — | — | 128153 |
 | 133106 | einschüchterungs | — | — | 533460 |
 | 133107 | einschüchterungstaktik | — | — | 473972 |
@@ -13286,7 +13286,7 @@
 | 133274 | einspeisung | — | — | 63716 |
 | 133275 | einspeisungen | — | — | 350388 |
 | 133276 | einsperre | — | — | 615274 |
-| 133277 | einsperren | — | — | 17457 |
+| 133277 | einsperren | — | memenjarakan | 17457 |
 | 133278 | einsperrst | — | — | 519589 |
 | 133279 | einsperrt | — | — | 90785 |
 | 133280 | einsperrte | — | — | 227279 |
@@ -13656,7 +13656,7 @@
 | 133644 | eintagsfliegen | — | — | 101902 |
 | 133645 | eintagsküken | — | — | 191022 |
 | 133646 | eintauche | — | — | 455635 |
-| 133647 | eintauchen | — | — | 22174 |
+| 133647 | eintauchen | — | menenggelamkan | 22174 |
 | 133648 | eintauchens | — | — | 420949 |
 | 133649 | eintauchst | — | — | 584415 |
 | 133650 | eintaucht | — | — | 93393 |
@@ -13707,7 +13707,7 @@
 | 133695 | eintragen | — | — | 10963 |
 | 133696 | eintrages | — | — | 265859 |
 | 133697 | eintrags | — | — | 104920 |
-| 133698 | eintragung | — | — | 17160 |
+| 133698 | eintragung | — | mendaftar | 17160 |
 | 133699 | eintragungen | — | — | 34916 |
 | 133700 | eintragungsfrist | — | — | 569438 |
 | 133701 | eintragungsfähig | — | — | 384011 |
@@ -13899,7 +13899,7 @@
 | 133887 | einwandert | — | — | 323868 |
 | 133888 | einwanderte | — | — | 280213 |
 | 133889 | einwanderten | — | — | 185890 |
-| 133890 | einwanderung | — | — | 10601 |
+| 133890 | einwanderung | — | imigrasi | 10601 |
 | 133891 | einwanderungen | — | — | 265860 |
 | 133892 | einwanderungs | — | — | 89510 |
 | 133893 | einwanderungsbehörde | — | — | 106492 |
@@ -13972,7 +13972,7 @@
 | 133960 | einwegwindeln | — | — | 615283 |
 | 133961 | einweichen | — | — | 63720 |
 | 133962 | einweicht | — | — | 615284 |
-| 133963 | einweihen | — | — | 54059 |
+| 133963 | einweihen | — | curhat | 54059 |
 | 133964 | einweiht | — | — | 212445 |
 | 133965 | einweihte | — | — | 166846 |
 | 133966 | einweihten | — | — | 426565 |
@@ -14080,7 +14080,7 @@
 | 134068 | einwohnerwehr | — | — | 443843 |
 | 134069 | einwohnerwehren | — | — | 350395 |
 | 134070 | einwohnerwesen | — | — | 576828 |
-| 134071 | einwohnerzahl | — | — | 16020 |
+| 134071 | einwohnerzahl | — | populasi | 16020 |
 | 134072 | einwohnerzahlen | — | — | 52462 |
 | 134073 | einwohnerzuwachs | — | — | 355127 |
 | 134074 | einwohnung | — | — | 526305 |
@@ -14104,7 +14104,7 @@
 | 134092 | einz | — | — | 122823 |
 | 134093 | einz'ge | — | — | 420955 |
 | 134094 | einz'ger | — | — | 420956 |
-| 134095 | einzahl | — | — | 75022 |
+| 134095 | einzahl | — | tunggal | 75022 |
 | 134096 | einzahle | — | — | 415436 |
 | 134097 | einzahlen | — | — | 25384 |
 | 134098 | einzahlenden | — | — | 499417 |
@@ -14342,7 +14342,7 @@
 | 134330 | einzelgruppen | — | — | 332436 |
 | 134331 | einzelgräber | — | — | 315446 |
 | 134332 | einzelgräbern | — | — | 432233 |
-| 134333 | einzelgänger | — | — | 32775 |
+| 134333 | einzelgänger | — | bajingan | 32775 |
 | 134334 | einzelgängerin | — | — | 218241 |
 | 134335 | einzelgängerisch | — | — | 359658 |
 | 134336 | einzelgängerische | — | — | 473980 |
@@ -14390,7 +14390,7 @@
 | 134378 | einzelheft | — | — | 311329 |
 | 134379 | einzelhefte | — | — | 276545 |
 | 134380 | einzelheften | — | — | 461657 |
-| 134381 | einzelheit | — | — | 92125 |
+| 134381 | einzelheit | — | rinci | 92125 |
 | 134382 | einzelheiten | — | — | 8004 |
 | 134383 | einzelhilfe | — | — | 526307 |
 | 134384 | einzelhof | — | — | 307242 |
@@ -15088,7 +15088,7 @@
 | 135076 | einzügig | — | — | 473985 |
 | 135077 | einzügige | — | — | 359664 |
 | 135078 | einäschern | — | — | 183354 |
-| 135079 | einäscherung | — | — | 79704 |
+| 135079 | einäscherung | — | kremasi | 79704 |
 | 135080 | einäscherungen | — | — | 341275 |
 | 135081 | einäugig | — | — | 169085 |
 | 135082 | einäugige | — | — | 78537 |
@@ -15180,7 +15180,7 @@
 | 135168 | eisbomben | — | — | 599736 |
 | 135169 | eisborn | — | — | 255793 |
 | 135170 | eisbox | — | — | 512735 |
-| 135171 | eisbrecher | — | — | 42841 |
+| 135171 | eisbrecher | — | jalak | 42841 |
 | 135172 | eisbrechern | — | — | 319685 |
 | 135173 | eisbrechers | — | — | 245882 |
 | 135174 | eisbrenner | — | — | 461668 |
@@ -15357,7 +15357,7 @@
 | 135345 | eisenbahnverwaltung | — | — | 164530 |
 | 135346 | eisenbahnverwaltungen | — | — | 255796 |
 | 135347 | eisenbahnviadukt | — | — | 443853 |
-| 135348 | eisenbahnwagen | — | — | 96209 |
+| 135348 | eisenbahnwagen | — | gerbong | 96209 |
 | 135349 | eisenbahnwaggon | — | — | 204116 |
 | 135350 | eisenbahnwaggons | — | — | 149543 |
 | 135351 | eisenbahnwagon | — | — | 505908 |
@@ -15983,13 +15983,13 @@
 | 135971 | eitelberger | — | — | 443862 |
 | 135972 | eitelborn | — | — | 607430 |
 | 135973 | eitelfriedrich | — | — | 599744 |
-| 135974 | eitelkeit | — | — | 25386 |
+| 135974 | eitelkeit | — | angkuh | 25386 |
 | 135975 | eitelkeiten | — | — | 61873 |
 | 135976 | eitelsbach | — | — | 533480 |
 | 135977 | eitempera | — | — | 280228 |
 | 135978 | eiten | — | — | 467812 |
 | 135979 | eitensheim | — | — | 615313 |
-| 135980 | eiter | — | — | 54846 |
+| 135980 | eiter | — | nanah | 54846 |
 | 135981 | eiteransammlung | — | — | 519601 |
 | 135982 | eiterbach | — | — | 569468 |
 | 135983 | eiterbeule | — | — | 215342 |
@@ -16156,7 +16156,7 @@
 | 136144 | ekel | — | — | 17161 |
 | 136145 | ekelbilder | — | — | 384024 |
 | 136146 | ekele | — | — | 438073 |
-| 136147 | ekelerregend | — | — | 78538 |
+| 136147 | ekelerregend | — | menjijikkan | 78538 |
 | 136148 | ekelerregende | — | — | 206906 |
 | 136149 | ekelerregenden | — | — | 196147 |
 | 136150 | ekelerregender | — | — | 461678 |
@@ -16248,7 +16248,7 @@
 | 136236 | eklektizistische | — | — | 547802 |
 | 136237 | eklektizistischen | — | — | 432250 |
 | 136238 | eklich | — | — | 554743 |
-| 136239 | eklig | — | — | 11161 |
+| 136239 | eklig | — | menjijikkan | 11161 |
 | 136240 | eklige | — | — | 41497 |
 | 136241 | ekligem | — | — | 461682 |
 | 136242 | ekligen | — | — | 49314 |
@@ -16358,7 +16358,7 @@
 | 136346 | elastigirl | — | — | 592179 |
 | 136347 | elastik | — | — | 576848 |
 | 136348 | elastin | — | — | 209663 |
-| 136349 | elastisch | — | — | 34920 |
+| 136349 | elastisch | — | elastis | 34920 |
 | 136350 | elastische | — | — | 29326 |
 | 136351 | elastischem | — | — | 153691 |
 | 136352 | elastischen | — | — | 32777 |
@@ -16417,7 +16417,7 @@
 | 136405 | elbehochwasser | — | — | 315462 |
 | 136406 | elbel | — | — | 379020 |
 | 136407 | elbemündung | — | — | 432252 |
-| 136408 | elben | — | — | 43551 |
+| 136408 | elben | — | peri | 43551 |
 | 136409 | elbenau | — | — | 374030 |
 | 136410 | elbenberg | — | — | 369199 |
 | 136411 | elbenwald | — | — | 399321 |
@@ -16617,7 +16617,7 @@
 | 136605 | electrotechnical | — | — | 584448 |
 | 136606 | electrum | — | — | 328124 |
 | 136607 | electus | — | — | 409930 |
-| 136608 | elefant | — | — | 16022 |
+| 136608 | elefant | — | gajah | 16022 |
 | 136609 | elefanten | — | — | 8653 |
 | 136610 | elefantenanlage | — | — | 533485 |
 | 136611 | elefantenbaby | — | — | 236533 |
@@ -16657,7 +16657,7 @@
 | 136645 | eleftherios | — | — | 332458 |
 | 136646 | elegance | — | — | 133776 |
 | 136647 | elegans | — | — | 86910 |
-| 136648 | elegant | — | — | 10401 |
+| 136648 | elegant | — | bergaya | 10401 |
 | 136649 | elegante | — | — | 18104 |
 | 136650 | elegantem | — | — | 119414 |
 | 136651 | eleganten | — | — | 21088 |
@@ -16727,7 +16727,7 @@
 | 136715 | elektrisierte | — | — | 227294 |
 | 136716 | elektrisierten | — | — | 341284 |
 | 136717 | elektrisierung | — | — | 461686 |
-| 136718 | elektrizität | — | — | 16023 |
+| 136718 | elektrizität | — | listrik | 16023 |
 | 136719 | elektrizitäts | — | — | 90791 |
 | 136720 | elektrizitätserzeugung | — | — | 299370 |
 | 136721 | elektrizitätsgenossenschaft | — | — | 540469 |
@@ -16928,7 +16928,7 @@
 | 136916 | elektromyographie | — | — | 449774 |
 | 136917 | elektromärkte | — | — | 474004 |
 | 136918 | elektromüll | — | — | 303271 |
-| 136919 | elektron | — | — | 36638 |
+| 136919 | elektron | — | elektron | 36638 |
 | 136920 | elektronegativität | — | — | 336837 |
 | 136921 | elektronen | — | — | 17804 |
 | 136922 | elektronenabgabe | — | — | 607443 |
@@ -17018,7 +17018,7 @@
 | 137006 | elektroniksysteme | — | — | 615328 |
 | 137007 | elektronikteile | — | — | 599758 |
 | 137008 | elektronikunternehmen | — | — | 336838 |
-| 137009 | elektronisch | — | — | 17805 |
+| 137009 | elektronisch | — | elektronik | 17805 |
 | 137010 | elektronische | — | — | 6618 |
 | 137011 | elektronischem | — | — | 83313 |
 | 137012 | elektronischen | — | — | 8157 |
@@ -17253,7 +17253,7 @@
 | 137241 | elfen | — | — | 19425 |
 | 137242 | elfenau | — | — | 592194 |
 | 137243 | elfenbeauftragte | — | — | 576855 |
-| 137244 | elfenbein | — | — | 23760 |
+| 137244 | elfenbein | — | gading | 23760 |
 | 137245 | elfenbeinarbeiten | — | — | 420993 |
 | 137246 | elfenbeinarbeiter | — | — | 389054 |
 | 137247 | elfenbeinerne | — | — | 592195 |
@@ -17366,7 +17366,7 @@
 | 137354 | elgon | — | — | 540484 |
 | 137355 | elgort | — | — | 374041 |
 | 137356 | elham | — | — | 415472 |
-| 137357 | eli | — | — | 23761 |
+| 137357 | eli | — | eli | 23761 |
 | 137358 | elia | — | — | 32256 |
 | 137359 | eliab | — | — | 554756 |
 | 137360 | eliade | — | — | 176086 |
@@ -17520,7 +17520,7 @@
 | 137508 | elitismus | — | — | 319706 |
 | 137509 | elitist | — | — | 607453 |
 | 137510 | elitz | — | — | 426604 |
-| 137511 | elitär | — | — | 54848 |
+| 137511 | elitär | — | elite | 54848 |
 | 137512 | elitäre | — | — | 58296 |
 | 137513 | elitärem | — | — | 432258 |
 | 137514 | elitären | — | — | 46287 |
@@ -17584,7 +17584,7 @@
 | 137572 | ellar | — | — | 155828 |
 | 137573 | ellas | — | — | 124609 |
 | 137574 | ellbach | — | — | 399330 |
-| 137575 | ellbogen | — | — | 24127 |
+| 137575 | ellbogen | — | siku | 24127 |
 | 137576 | ellbogenfreiheit | — | — | 486475 |
 | 137577 | ellbogengelenk | — | — | 287800 |
 | 137578 | ellbogengelenkes | — | — | 480096 |
@@ -17813,7 +17813,7 @@
 | 137801 | elongatus | — | — | 255809 |
 | 137802 | elop | — | — | 224263 |
 | 137803 | eloquence | — | — | 359689 |
-| 137804 | eloquent | — | — | 60113 |
+| 137804 | eloquent | — | fasih | 60113 |
 | 137805 | eloquente | — | — | 157958 |
 | 137806 | eloquenten | — | — | 183370 |
 | 137807 | eloquenter | — | — | 178500 |
@@ -17927,7 +17927,7 @@
 | 137915 | elstar | — | — | 284017 |
 | 137916 | elstat | — | — | 592206 |
 | 137917 | elste | — | — | 262439 |
-| 137918 | elster | — | — | 15258 |
+| 137918 | elster | — | murai | 15258 |
 | 137919 | elsteraue | — | — | 176089 |
 | 137920 | elsterberg | — | — | 245890 |
 | 137921 | elsterbrücke | — | — | 519628 |
@@ -18012,7 +18012,7 @@
 | 138000 | elterngesprächen | — | — | 455666 |
 | 138001 | elterngruppe | — | — | 364422 |
 | 138002 | elterngruppen | — | — | 409941 |
-| 138003 | elternhaus | — | — | 13284 |
+| 138003 | elternhaus | — | rumah | 13284 |
 | 138004 | elternhause | — | — | 480103 |
 | 138005 | elternhauses | — | — | 66678 |
 | 138006 | elternhilfe | — | — | 409942 |
@@ -18295,7 +18295,7 @@
 | 138283 | embiid | — | — | 449788 |
 | 138284 | embl | — | — | 269431 |
 | 138285 | embla | — | — | 449789 |
-| 138286 | emblem | — | — | 24941 |
+| 138286 | emblem | — | lambang | 24941 |
 | 138287 | emblema | — | — | 526347 |
 | 138288 | emblemata | — | — | 345835 |
 | 138289 | emblematik | — | — | 287807 |
@@ -18462,7 +18462,7 @@
 | 138450 | emiliana | — | — | 307279 |
 | 138451 | emiliano | — | — | 103448 |
 | 138452 | emilias | — | — | 336856 |
-| 138453 | emilie | — | — | 28435 |
+| 138453 | emilie | — | emilia | 28435 |
 | 138454 | emilien | — | — | 272965 |
 | 138455 | emilienstrasse | — | — | 355155 |
 | 138456 | emilies | — | — | 307280 |
@@ -18508,7 +18508,7 @@
 | 138496 | emis | — | — | 307283 |
 | 138497 | emishi | — | — | 576867 |
 | 138498 | emissary | — | — | 569500 |
-| 138499 | emission | — | — | 22178 |
+| 138499 | emission | — | emisi | 22178 |
 | 138500 | emissionen | — | — | 9669 |
 | 138501 | emissions | — | — | 63727 |
 | 138502 | emissionsarm | — | — | 533505 |
@@ -18681,7 +18681,7 @@
 | 138669 | emobility | — | — | 280245 |
 | 138670 | emobilität | — | — | 245893 |
 | 138671 | emocore | — | — | 615357 |
-| 138672 | emoji | — | — | 26643 |
+| 138672 | emoji | — | emoji | 26643 |
 | 138673 | emojis | — | — | 27521 |
 | 138674 | emol | — | — | 139519 |
 | 138675 | emona | — | — | 404610 |
@@ -18699,7 +18699,7 @@
 | 138687 | emoticon | — | — | 111201 |
 | 138688 | emoticons | — | — | 82079 |
 | 138689 | emotio | — | — | 562069 |
-| 138690 | emotion | — | — | 18105 |
+| 138690 | emotion | — | perasaan | 18105 |
 | 138691 | emotional | — | emosional | 6490 |
 | 138692 | emotionale | — | — | 8158 |
 | 138693 | emotionalem | — | — | 112789 |
@@ -18745,7 +18745,7 @@
 | 138733 | empanadas | — | — | 164540 |
 | 138734 | empath | — | — | 212467 |
 | 138735 | empathen | — | — | 432269 |
-| 138736 | empathie | — | — | 14219 |
+| 138736 | empathie | — | empati | 14219 |
 | 138737 | empathiefähigkeit | — | — | 230257 |
 | 138738 | empathielos | — | — | 249144 |
 | 138739 | empathielosen | — | — | 284026 |
@@ -18967,7 +18967,7 @@
 | 138955 | empfängnisbereit | — | — | 533511 |
 | 138956 | empfängnisregelung | — | — | 404613 |
 | 138957 | empfängnisverhütende | — | — | 526355 |
-| 138958 | empfängnisverhütung | — | — | 83315 |
+| 138958 | empfängnisverhütung | — | kontrasepsi | 83315 |
 | 138959 | empfängniszeit | — | — | 592215 |
 | 138960 | empfängst | — | — | 193537 |
 | 138961 | empfängt | — | — | 9490 |
@@ -18994,7 +18994,7 @@
 | 138982 | empirik | — | — | 607478 |
 | 138983 | empiriker | — | — | 319717 |
 | 138984 | empiriokritizismus | — | — | 336860 |
-| 138985 | empirisch | — | — | 21449 |
+| 138985 | empirisch | — | empiris | 21449 |
 | 138986 | empirische | — | — | 15760 |
 | 138987 | empirischem | — | — | 415482 |
 | 138988 | empirischen | — | — | 23359 |
@@ -19058,7 +19058,7 @@
 | 139046 | empower | — | — | 236548 |
 | 139047 | empowered | — | — | 492914 |
 | 139048 | empowering | — | — | 284030 |
-| 139049 | empowerment | — | — | 63730 |
+| 139049 | empowerment | — | pemberdayaan | 63730 |
 | 139050 | empresa | — | — | 242757 |
 | 139051 | empresas | — | — | 315481 |
 | 139052 | empress | — | — | 164541 |
@@ -19290,7 +19290,7 @@
 | 139278 | endboss | — | — | 119424 |
 | 139279 | endbuchstaben | — | — | 474025 |
 | 139280 | endcard | — | — | 259084 |
-| 139281 | enddarm | — | — | 89515 |
+| 139281 | enddarm | — | rektum | 89515 |
 | 139282 | enddarmes | — | — | 455680 |
 | 139283 | enddarms | — | — | 272969 |
 | 139284 | enddatum | — | — | 164543 |
@@ -19370,7 +19370,7 @@
 | 139358 | endfünfziger | — | — | 540508 |
 | 139359 | endg | — | — | 280248 |
 | 139360 | endgame | — | — | 60119 |
-| 139361 | endgegner | — | — | 59199 |
+| 139361 | endgegner | — | bos | 59199 |
 | 139362 | endgehalt | — | — | 512787 |
 | 139363 | endgeil | — | — | 269439 |
 | 139364 | endgeile | — | — | 569509 |

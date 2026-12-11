@@ -68,7 +68,7 @@
 | 80056 | dopage | — | — | 14397 |
 | 80057 | dopages | — | — | 212863 |
 | 80058 | dopait | — | — | 190725 |
-| 80059 | dopamine | — | — | 32558 |
+| 80059 | dopamine | — | dopamin | 32558 |
 | 80060 | dopaminergique | — | — | 145064 |
 | 80061 | dopaminergiques | — | — | 104282 |
 | 80062 | dopant | — | — | 79030 |
@@ -186,7 +186,7 @@
 | 80174 | doriot | — | — | 66584 |
 | 80175 | dorique | — | — | 65093 |
 | 80176 | doriques | — | — | 104284 |
-| 80177 | doris | — | — | 20049 |
+| 80177 | doris | — | dori | 20049 |
 | 80178 | dorise | — | — | 227396 |
 | 80179 | dorison | — | — | 203780 |
 | 80180 | dorit | — | — | 188620 |
@@ -222,7 +222,7 @@
 | 80210 | dormance | — | — | 74601 |
 | 80211 | dormann | — | — | 197169 |
 | 80212 | dormans | — | — | 88288 |
-| 80213 | dormant | — | — | 16295 |
+| 80213 | dormant | — | terbengkalai | 16295 |
 | 80214 | dormante | — | — | 70486 |
 | 80215 | dormantes | — | — | 74602 |
 | 80216 | dormants | — | — | 60027 |
@@ -376,7 +376,7 @@
 | 80364 | dosquet | — | — | 224867 |
 | 80365 | doss | — | — | 75501 |
 | 80366 | dossa | — | — | 203782 |
-| 80367 | dossard | — | — | 37971 |
+| 80367 | dossard | — | oto | 37971 |
 | 80368 | dossards | — | — | 69692 |
 | 80369 | dossari | — | — | 273848 |
 | 80370 | dosse | — | — | 134448 |
@@ -475,7 +475,7 @@
 | 80463 | doualiya | — | — | 267891 |
 | 80464 | douance | — | — | 140529 |
 | 80465 | douane | — | — | 11368 |
-| 80466 | douanes | — | — | 10676 |
+| 80466 | douanes | — | bea | 10676 |
 | 80467 | douanier | — | — | 26868 |
 | 80468 | douaniers | — | — | 19451 |
 | 80469 | douanière | — | — | 26512 |
@@ -876,7 +876,7 @@
 | 80864 | doy | — | — | 107878 |
 | 80865 | doye | — | — | 171010 |
 | 80866 | doyen | — | dekan | 9008 |
-| 80867 | doyenne | — | — | 32559 |
+| 80867 | doyenne | — | dekan | 32559 |
 | 80868 | doyennes | — | — | 176905 |
 | 80869 | doyenné | — | — | 55286 |
 | 80870 | doyennés | — | — | 123165 |
@@ -940,7 +940,7 @@
 | 80928 | dracolosse | — | — | 176908 |
 | 80929 | dracon | — | — | 160084 |
 | 80930 | draconia | — | — | 298841 |
-| 80931 | draconien | — | — | 88291 |
+| 80931 | draconien | — | drastis | 88291 |
 | 80932 | draconienne | — | — | 80763 |
 | 80933 | draconiennes | — | — | 56568 |
 | 80934 | draconiens | — | — | 117838 |
@@ -1043,7 +1043,7 @@
 | 81031 | draille | — | — | 217523 |
 | 81032 | drailles | — | — | 217524 |
 | 81033 | drain | — | — | 32560 |
-| 81034 | drainage | — | — | 20323 |
+| 81034 | drainage | — | drainase | 20323 |
 | 81035 | drainages | — | — | 121776 |
 | 81036 | drainaient | — | — | 270845 |
 | 81037 | drainait | — | — | 178831 |
@@ -1152,7 +1152,7 @@
 | 81140 | dras | — | — | 169112 |
 | 81141 | drass | — | — | 199331 |
 | 81142 | drassm | — | — | 217525 |
-| 81143 | drastique | — | — | 23083 |
+| 81143 | drastique | — | drastis | 23083 |
 | 81144 | drastiquement | — | — | 28741 |
 | 81145 | drastiques | — | — | 33801 |
 | 81146 | drattak | — | — | 265062 |
@@ -1191,7 +1191,7 @@
 | 81179 | dread | — | — | 72099 |
 | 81180 | dreadeux | — | — | 224879 |
 | 81181 | dreadful | — | — | 106656 |
-| 81182 | dreadlocks | — | — | 55287 |
+| 81182 | dreadlocks | — | gimbal | 55287 |
 | 81183 | dreadnought | — | — | 139018 |
 | 81184 | dreadnoughts | — | — | 240309 |
 | 81185 | dreads | — | — | 60032 |
@@ -1636,7 +1636,7 @@
 | 81624 | drôlatique | — | — | 227406 |
 | 81625 | drôlatiques | — | — | 279811 |
 | 81626 | drôle | — | lucu | 1160 |
-| 81627 | drôlement | — | — | 21204 |
+| 81627 | drôlement | — | sumur | 21204 |
 | 81628 | drôlerie | — | — | 55921 |
 | 81629 | drôleries | — | — | 167229 |
 | 81630 | drôles | — | — | 8699 |
@@ -1672,18 +1672,18 @@
 | 81660 | du | — | beberapa | 14 |
 | 81661 | dua | — | — | 68086 |
 | 81662 | duae | — | — | 276859 |
-| 81663 | dual | — | — | 25128 |
+| 81663 | dual | — | dwi | 25128 |
 | 81664 | duala | — | — | 142026 |
 | 81665 | duale | — | — | 80766 |
 | 81666 | duales | — | — | 143525 |
 | 81667 | dualis | — | — | 219894 |
 | 81668 | dualisation | — | — | 190731 |
-| 81669 | dualisme | — | — | 50289 |
+| 81669 | dualisme | — | dualisme | 50289 |
 | 81670 | dualismes | — | — | 235103 |
 | 81671 | dualiste | — | — | 78112 |
 | 81672 | dualistes | — | — | 132921 |
 | 81673 | duality | — | — | 235104 |
-| 81674 | dualité | — | — | 21205 |
+| 81674 | dualité | — | dualisme | 21205 |
 | 81675 | dualités | — | — | 158396 |
 | 81676 | dualla | — | — | 256595 |
 | 81677 | dualshock | — | — | 125870 |
@@ -1746,7 +1746,7 @@
 | 81734 | dubius | — | — | 182691 |
 | 81735 | dubié | — | — | 217531 |
 | 81736 | dubled | — | — | 259399 |
-| 81737 | dublin | — | — | 14197 |
+| 81737 | dublin | — | dublin | 14197 |
 | 81738 | dubliners | — | — | 251083 |
 | 81739 | dublinois | — | — | 186589 |
 | 81740 | dubna | — | — | 282879 |
@@ -2444,7 +2444,7 @@
 | 82432 | duplessiste | — | — | 286046 |
 | 82433 | duplessy | — | — | 154909 |
 | 82434 | duplex | — | — | 23731 |
-| 82435 | duplicata | — | — | 57877 |
+| 82435 | duplicata | — | duplikat | 57877 |
 | 82436 | duplicatas | — | — | 192842 |
 | 82437 | duplicate | — | — | 116549 |
 | 82438 | duplicateur | — | — | 142029 |
@@ -2456,8 +2456,8 @@
 | 82444 | dupliquant | — | — | 235111 |
 | 82445 | duplique | — | — | 120414 |
 | 82446 | dupliquent | — | — | 229915 |
-| 82447 | dupliquer | — | — | 52098 |
-| 82448 | dupliqué | — | — | 93290 |
+| 82447 | dupliquer | — | duplikat | 52098 |
+| 82448 | dupliqué | — | duplikat | 93290 |
 | 82449 | dupliquée | — | — | 142030 |
 | 82450 | dupliquées | — | — | 156725 |
 | 82451 | dupliqués | — | — | 106664 |
@@ -2519,7 +2519,7 @@
 | 82507 | duquette | — | — | 77248 |
 | 82508 | dur | — | — | 905 |
 | 82509 | dura | — | — | 18645 |
-| 82510 | durabilité | — | — | 26871 |
+| 82510 | durabilité | — | keberlangsungan | 26871 |
 | 82511 | durable | — | lestari | 3259 |
 | 82512 | durablement | — | — | 13124 |
 | 82513 | durables | — | — | 12331 |
@@ -2627,7 +2627,7 @@
 | 82615 | durgence | — | — | 235112 |
 | 82616 | durham | — | — | 31303 |
 | 82617 | duri | — | — | 182700 |
-| 82618 | durian | — | — | 93291 |
+| 82618 | durian | — | durian | 93291 |
 | 82619 | durians | — | — | 248312 |
 | 82620 | durie | — | — | 212889 |
 | 82621 | durier | — | — | 171023 |
@@ -2854,7 +2854,7 @@
 | 82842 | duvernois | — | — | 110310 |
 | 82843 | duvernoy | — | — | 112743 |
 | 82844 | duvert | — | — | 158401 |
-| 82845 | duvet | — | — | 24800 |
+| 82845 | duvet | — | beludru | 24800 |
 | 82846 | duveteuse | — | — | 121786 |
 | 82847 | duveteuses | — | — | 127203 |
 | 82848 | duveteux | — | — | 79894 |
@@ -2980,7 +2980,7 @@
 | 82968 | dynamitée | — | — | 131459 |
 | 82969 | dynamitées | — | — | 262206 |
 | 82970 | dynamités | — | — | 212893 |
-| 82971 | dynamo | — | — | 21514 |
+| 82971 | dynamo | — | dinamo | 21514 |
 | 82972 | dynamomètre | — | — | 132927 |
 | 82973 | dynamométrique | — | — | 130043 |
 | 82974 | dynamométriques | — | — | 286055 |
@@ -3008,16 +3008,16 @@
 | 82996 | dysarthrie | — | — | 176921 |
 | 82997 | dysbiose | — | — | 237710 |
 | 82998 | dyscalculie | — | — | 145084 |
-| 82999 | dysenterie | — | — | 41935 |
+| 82999 | dysenterie | — | disentri | 41935 |
 | 83000 | dysenteries | — | — | 240319 |
 | 83001 | dysentérique | — | — | 267914 |
-| 83002 | dysfonction | — | — | 60757 |
+| 83002 | dysfonction | — | disfungsi | 60757 |
 | 83003 | dysfonctionne | — | — | 145085 |
 | 83004 | dysfonctionnel | — | — | 80768 |
 | 83005 | dysfonctionnelle | — | — | 68092 |
 | 83006 | dysfonctionnelles | — | — | 117850 |
 | 83007 | dysfonctionnels | — | — | 123181 |
-| 83008 | dysfonctionnement | — | — | 21206 |
+| 83008 | dysfonctionnement | — | disfungsi | 21206 |
 | 83009 | dysfonctionnements | — | — | 20608 |
 | 83010 | dysfonctionner | — | — | 203805 |
 | 83011 | dysfonctionné | — | — | 279826 |
@@ -3572,7 +3572,7 @@
 | 83560 | débusquant | — | — | 270881 |
 | 83561 | débusque | — | — | 100843 |
 | 83562 | débusquent | — | — | 237715 |
-| 83563 | débusquer | — | — | 35178 |
+| 83563 | débusquer | — | melacak | 35178 |
 | 83564 | débusqué | — | — | 91237 |
 | 83565 | débusquée | — | — | 229923 |
 | 83566 | débusqués | — | — | 160098 |
@@ -3581,8 +3581,8 @@
 | 83569 | débutaient | — | — | 96368 |
 | 83570 | débutais | — | — | 121789 |
 | 83571 | débutait | — | — | 40872 |
-| 83572 | débutant | — | — | 10678 |
-| 83573 | débutante | — | — | 32567 |
+| 83572 | débutant | — | pemula | 10678 |
+| 83573 | débutante | — | pemula | 32567 |
 | 83574 | débutantes | — | — | 55292 |
 | 83575 | débutants | — | — | 16298 |
 | 83576 | débute | — | — | 6088 |
@@ -3640,7 +3640,7 @@
 | 83628 | décalcomanies | — | — | 134471 |
 | 83629 | décale | — | — | 33806 |
 | 83630 | décalent | — | — | 127210 |
-| 83631 | décaler | — | — | 25477 |
+| 83631 | décaler | — | geser | 25477 |
 | 83632 | décales | — | — | 178850 |
 | 83633 | décalez | — | — | 163674 |
 | 83634 | décalitres | — | — | 276875 |
@@ -3771,13 +3771,13 @@
 | 83759 | décennaux | — | — | 232535 |
 | 83760 | décennie | — | — | 6708 |
 | 83761 | décennies | — | — | 4070 |
-| 83762 | décent | — | — | 21207 |
+| 83762 | décent | — | baik | 21207 |
 | 83763 | décente | — | — | 29152 |
 | 83764 | décentes | — | — | 52103 |
 | 83765 | décentrage | — | — | 265082 |
 | 83766 | décentralisant | — | — | 235121 |
 | 83767 | décentralisateur | — | — | 151629 |
-| 83768 | décentralisation | — | — | 12929 |
+| 83768 | décentralisation | — | desentralisasi | 12929 |
 | 83769 | décentralisatrice | — | — | 206077 |
 | 83770 | décentralise | — | — | 174907 |
 | 83771 | décentraliser | — | — | 59312 |
@@ -3819,7 +3819,7 @@
 | 83807 | décevantes | — | — | 45133 |
 | 83808 | décevants | — | — | 33809 |
 | 83809 | décevez | — | — | 58582 |
-| 83810 | décevoir | — | — | 13334 |
+| 83810 | décevoir | — | gagal | 13334 |
 | 83811 | décevra | — | — | 66591 |
 | 83812 | décevrai | — | — | 182707 |
 | 83813 | décevrais | — | — | 267924 |
@@ -3846,7 +3846,7 @@
 | 83834 | déchargeaient | — | — | 148298 |
 | 83835 | déchargeait | — | — | 95293 |
 | 83836 | déchargeant | — | — | 92230 |
-| 83837 | déchargement | — | — | 32979 |
+| 83837 | déchargement | — | pembongkaran | 32979 |
 | 83838 | déchargements | — | — | 160100 |
 | 83839 | déchargent | — | — | 60760 |
 | 83840 | déchargeons | — | — | 169136 |
@@ -3895,7 +3895,7 @@
 | 83883 | déchaînées | — | — | 69702 |
 | 83884 | déchaînés | — | — | 45134 |
 | 83885 | déchelette | — | — | 110315 |
-| 83886 | déchet | — | — | 15084 |
+| 83886 | déchet | — | sampah | 15084 |
 | 83887 | déchets | — | sampah | 3331 |
 | 83888 | déchetterie | — | — | 41413 |
 | 83889 | déchetteries | — | — | 94287 |
@@ -3964,7 +3964,7 @@
 | 83952 | déchue | — | — | 41938 |
 | 83953 | déchues | — | — | 97439 |
 | 83954 | déchus | — | — | 40377 |
-| 83955 | déchèterie | — | — | 59315 |
+| 83955 | déchèterie | — | ujung | 59315 |
 | 83956 | déchèteries | — | — | 105462 |
 | 83957 | déchéance | — | — | 14860 |
 | 83958 | déchéances | — | — | 154917 |
@@ -4305,7 +4305,7 @@
 | 84293 | décolérait | — | — | 237717 |
 | 84294 | décom | — | — | 259419 |
 | 84295 | décombe | — | — | 219914 |
-| 84296 | décombres | — | — | 20902 |
+| 84296 | décombres | — | puing | 20902 |
 | 84297 | décommande | — | — | 212897 |
 | 84298 | décommander | — | — | 120424 |
 | 84299 | décommandé | — | — | 131465 |
@@ -4881,7 +4881,7 @@
 | 84869 | décédés | — | — | 17848 |
 | 84870 | décélère | — | — | 153242 |
 | 84871 | décélérateur | — | — | 253789 |
-| 84872 | décélération | — | — | 47966 |
+| 84872 | décélération | — | perlambatan | 47966 |
 | 84873 | décélérations | — | — | 148303 |
 | 84874 | décélérer | — | — | 135959 |
 | 84875 | décéléré | — | — | 237720 |
@@ -5013,7 +5013,7 @@
 | 85001 | déduirai | — | — | 243023 |
 | 85002 | déduirais | — | — | 253791 |
 | 85003 | déduirait | — | — | 194977 |
-| 85004 | déduire | — | — | 11198 |
+| 85004 | déduire | — | menebak | 11198 |
 | 85005 | déduirez | — | — | 248334 |
 | 85006 | déduirons | — | — | 245638 |
 | 85007 | déduiront | — | — | 222386 |
@@ -5049,7 +5049,7 @@
 | 85037 | défaillent | — | — | 237723 |
 | 85038 | défailli | — | — | 173002 |
 | 85039 | défaillir | — | — | 68844 |
-| 85040 | défaire | — | — | 10511 |
+| 85040 | défaire | — | mengalahkan | 10511 |
 | 85041 | défais | — | — | 112749 |
 | 85042 | défaisaient | — | — | 251103 |
 | 85043 | défaisait | — | — | 124484 |
@@ -5109,10 +5109,10 @@
 | 85097 | défendants | — | — | 259425 |
 | 85098 | défende | — | — | 32983 |
 | 85099 | défendent | — | — | 9492 |
-| 85100 | défenderesse | — | — | 68100 |
+| 85100 | défenderesse | — | tergugat | 68100 |
 | 85101 | défenderesses | — | — | 146693 |
 | 85102 | défendes | — | — | 142042 |
-| 85103 | défendeur | — | — | 36070 |
+| 85103 | défendeur | — | tergugat | 36070 |
 | 85104 | défendeurs | — | — | 50873 |
 | 85105 | défendez | — | — | 29156 |
 | 85106 | défendiez | — | — | 99675 |
@@ -5179,7 +5179,7 @@
 | 85167 | défiaient | — | — | 128645 |
 | 85168 | défiais | — | — | 240335 |
 | 85169 | défiait | — | — | 83471 |
-| 85170 | défiance | — | — | 13339 |
+| 85170 | défiance | — | ketidakpercayaan | 13339 |
 | 85171 | défiances | — | — | 174913 |
 | 85172 | défiant | — | — | 29157 |
 | 85173 | défiante | — | — | 180795 |
@@ -5190,7 +5190,7 @@
 | 85178 | défibrillateurs | — | — | 90246 |
 | 85179 | défibrillation | — | — | 121794 |
 | 85180 | défibriller | — | — | 222387 |
-| 85181 | déficience | — | — | 22755 |
+| 85181 | déficience | — | kekurangan | 22755 |
 | 85182 | déficiences | — | — | 37980 |
 | 85183 | déficient | — | — | 39885 |
 | 85184 | déficiente | — | — | 45715 |
@@ -5202,7 +5202,7 @@
 | 85190 | déficits | — | — | 17364 |
 | 85191 | défie | — | — | 16808 |
 | 85192 | défient | — | — | 38465 |
-| 85193 | défier | — | — | 12335 |
+| 85193 | défier | — | menantang | 12335 |
 | 85194 | défiera | — | — | 93305 |
 | 85195 | défierais | — | — | 289183 |
 | 85196 | défierait | — | — | 237727 |
@@ -5329,7 +5329,7 @@
 | 85317 | défonceur | — | — | 219919 |
 | 85318 | défonceuse | — | — | 156753 |
 | 85319 | défoncez | — | — | 123192 |
-| 85320 | défoncé | — | — | 13532 |
+| 85320 | défoncé | — | tinggi | 13532 |
 | 85321 | défoncée | — | — | 32985 |
 | 85322 | défoncées | — | — | 65107 |
 | 85323 | défoncés | — | — | 35626 |
@@ -5353,7 +5353,7 @@
 | 85341 | déformants | — | — | 154926 |
 | 85342 | déformation | — | — | 14400 |
 | 85343 | déformations | — | — | 27587 |
-| 85344 | déforme | — | — | 29979 |
+| 85344 | déforme | — | miring | 29979 |
 | 85345 | déforment | — | — | 47968 |
 | 85346 | déformer | — | — | 27964 |
 | 85347 | déformera | — | — | 222388 |
@@ -5559,7 +5559,7 @@
 | 85547 | dégonflera | — | — | 203822 |
 | 85548 | dégonfles | — | — | 259426 |
 | 85549 | dégonflez | — | — | 222391 |
-| 85550 | dégonflé | — | — | 50874 |
+| 85550 | dégonflé | — | kempes | 50874 |
 | 85551 | dégonflée | — | — | 100857 |
 | 85552 | dégonflées | — | — | 219922 |
 | 85553 | dégonflés | — | — | 104312 |
@@ -5579,7 +5579,7 @@
 | 85567 | dégoté | — | — | 74616 |
 | 85568 | dégotée | — | — | 199349 |
 | 85569 | dégoulinait | — | — | 134482 |
-| 85570 | dégoulinant | — | — | 54648 |
+| 85570 | dégoulinant | — | murahan | 54648 |
 | 85571 | dégoulinante | — | — | 100858 |
 | 85572 | dégoulinantes | — | — | 160113 |
 | 85573 | dégoulinants | — | — | 135965 |
@@ -5618,7 +5618,7 @@
 | 85606 | dégoutés | — | — | 110326 |
 | 85607 | dégoût | — | — | 13127 |
 | 85608 | dégoûtait | — | — | 111522 |
-| 85609 | dégoûtant | — | — | 27965 |
+| 85609 | dégoûtant | — | menjijikkan | 27965 |
 | 85610 | dégoûtante | — | — | 56578 |
 | 85611 | dégoûtantes | — | — | 82569 |
 | 85612 | dégoûtants | — | — | 71319 |
@@ -5655,7 +5655,7 @@
 | 85643 | dégrades | — | — | 270902 |
 | 85644 | dégradez | — | — | 289188 |
 | 85645 | dégradèrent | — | — | 243026 |
-| 85646 | dégradé | — | — | 12549 |
+| 85646 | dégradé | — | gradasi | 12549 |
 | 85647 | dégradée | — | — | 24470 |
 | 85648 | dégradées | — | — | 32986 |
 | 85649 | dégradés | — | — | 26515 |
@@ -5736,7 +5736,7 @@
 | 85724 | dégueulassé | — | — | 232555 |
 | 85725 | dégueule | — | — | 90248 |
 | 85726 | dégueulent | — | — | 210609 |
-| 85727 | dégueuler | — | — | 68849 |
+| 85727 | dégueuler | — | muntah | 68849 |
 | 85728 | dégueulis | — | — | 134483 |
 | 85729 | dégueulé | — | — | 253798 |
 | 85730 | dégueus | — | — | 121796 |
@@ -5750,7 +5750,7 @@
 | 85738 | déguisement | — | — | 15573 |
 | 85739 | déguisements | — | — | 32142 |
 | 85740 | déguisent | — | — | 57882 |
-| 85741 | déguiser | — | — | 18650 |
+| 85741 | déguiser | — | menyamar | 18650 |
 | 85742 | déguisera | — | — | 212906 |
 | 85743 | déguiserai | — | — | 259428 |
 | 85744 | déguises | — | — | 156756 |
@@ -5768,11 +5768,11 @@
 | 85756 | dégustant | — | — | 68850 |
 | 85757 | dégustateur | — | — | 106676 |
 | 85758 | dégustateurs | — | — | 98534 |
-| 85759 | dégustation | — | — | 13128 |
+| 85759 | dégustation | — | penerbangan | 13128 |
 | 85760 | dégustations | — | — | 36072 |
 | 85761 | déguste | — | — | 30846 |
 | 85762 | dégustent | — | — | 82571 |
-| 85763 | déguster | — | — | 15821 |
+| 85763 | déguster | — | menikmati | 15821 |
 | 85764 | dégustera | — | — | 161837 |
 | 85765 | dégusterez | — | — | 194984 |
 | 85766 | dégusteront | — | — | 253799 |
@@ -6001,9 +6001,9 @@
 | 85989 | délibératives | — | — | 174916 |
 | 85990 | délibérement | — | — | 124486 |
 | 85991 | délibéremment | — | — | 235132 |
-| 85992 | délibérer | — | — | 36540 |
+| 85992 | délibérer | — | sengaja | 36540 |
 | 85993 | délibérera | — | — | 197213 |
-| 85994 | délibéré | — | — | 16557 |
+| 85994 | délibéré | — | sengaja | 16557 |
 | 85995 | délibérée | — | — | 25132 |
 | 85996 | délibérées | — | — | 79051 |
 | 85997 | délibérément | — | — | 12150 |
@@ -6043,7 +6043,7 @@
 | 86031 | délimitations | — | — | 69709 |
 | 86032 | délimite | — | — | 49672 |
 | 86033 | délimitent | — | — | 61473 |
-| 86034 | délimiter | — | — | 31742 |
+| 86034 | délimiter | — | perbatasan | 31742 |
 | 86035 | délimitez | — | — | 224921 |
 | 86036 | délimité | — | — | 32573 |
 | 86037 | délimitée | — | — | 40383 |
@@ -6114,7 +6114,7 @@
 | 86102 | délocalisable | — | — | 174918 |
 | 86103 | délocalisables | — | — | 121799 |
 | 86104 | délocalisant | — | — | 140548 |
-| 86105 | délocalisation | — | — | 29161 |
+| 86105 | délocalisation | — | relokasi | 29161 |
 | 86106 | délocalisations | — | — | 41418 |
 | 86107 | délocalise | — | — | 72118 |
 | 86108 | délocalisent | — | — | 106679 |
@@ -6141,7 +6141,7 @@
 | 86129 | déloyales | — | — | 75519 |
 | 86130 | déloyauté | — | — | 70508 |
 | 86131 | déloyaux | — | — | 91242 |
-| 86132 | déluge | — | — | 15329 |
+| 86132 | déluge | — | banjir | 15329 |
 | 86133 | déluges | — | — | 131471 |
 | 86134 | déluré | — | — | 107894 |
 | 86135 | délurée | — | — | 68105 |
@@ -6168,12 +6168,12 @@
 | 86156 | déléguait | — | — | 156760 |
 | 86157 | déléguant | — | — | 87312 |
 | 86158 | délégue | — | — | 237730 |
-| 86159 | déléguer | — | — | 23739 |
+| 86159 | déléguer | — | wakil | 23739 |
 | 86160 | déléguera | — | — | 184682 |
 | 86161 | déléguez | — | — | 194985 |
 | 86162 | déléguons | — | — | 298875 |
 | 86163 | délégué | — | — | 5248 |
-| 86164 | déléguée | — | — | 14200 |
+| 86164 | déléguée | — | wakil | 14200 |
 | 86165 | déléguées | — | — | 55932 |
 | 86166 | délégués | — | — | 8103 |
 | 86167 | délétion | — | — | 154932 |
@@ -6312,7 +6312,7 @@
 | 86300 | démembrement | — | — | 29982 |
 | 86301 | démembrements | — | — | 109113 |
 | 86302 | démembrent | — | — | 265096 |
-| 86303 | démembrer | — | — | 62890 |
+| 86303 | démembrer | — | anggota | 62890 |
 | 86304 | démembré | — | — | 46820 |
 | 86305 | démembrée | — | — | 78129 |
 | 86306 | démembrées | — | — | 151648 |
@@ -6440,7 +6440,7 @@
 | 86428 | démocratiquement | — | — | 23742 |
 | 86429 | démocratiques | — | — | 9163 |
 | 86430 | démocratisant | — | — | 180804 |
-| 86431 | démocratisation | — | — | 19169 |
+| 86431 | démocratisation | — | demokratisasi | 19169 |
 | 86432 | démocratise | — | — | 62209 |
 | 86433 | démocratisent | — | — | 124488 |
 | 86434 | démocratiser | — | — | 35630 |
@@ -6486,7 +6486,7 @@
 | 86474 | démolisseurs | — | — | 80776 |
 | 86475 | démolissez | — | — | 253803 |
 | 86476 | démolit | — | — | 48527 |
-| 86477 | démolition | — | — | 11744 |
+| 86477 | démolition | — | penghancuran | 11744 |
 | 86478 | démolitions | — | — | 48528 |
 | 86479 | démon | — | siluman | 6709 |
 | 86480 | démondialisation | — | — | 109114 |
@@ -6715,7 +6715,7 @@
 | 86703 | déneigées | — | — | 153246 |
 | 86704 | dénervation | — | — | 199360 |
 | 86705 | dénezé | — | — | 224926 |
-| 86706 | déni | — | — | 11018 |
+| 86706 | déni | — | penyangkalan | 11018 |
 | 86707 | dénia | — | — | 119160 |
 | 86708 | déniaient | — | — | 273905 |
 | 86709 | déniaise | — | — | 259437 |
@@ -6728,7 +6728,7 @@
 | 86716 | dénichant | — | — | 167266 |
 | 86717 | déniche | — | — | 58587 |
 | 86718 | dénichent | — | — | 137524 |
-| 86719 | dénicher | — | — | 20057 |
+| 86719 | dénicher | — | melacak | 20057 |
 | 86720 | dénichera | — | — | 222403 |
 | 86721 | dénicheur | — | — | 103174 |
 | 86722 | dénicheurs | — | — | 176941 |
@@ -6779,7 +6779,7 @@
 | 86767 | déniés | — | — | 286077 |
 | 86768 | déno | — | — | 286078 |
 | 86769 | dénombra | — | — | 169154 |
-| 86770 | dénombrable | — | — | 86267 |
+| 86770 | dénombrable | — | terhitung | 86267 |
 | 86771 | dénombrables | — | — | 161845 |
 | 86772 | dénombrait | — | — | 54657 |
 | 86773 | dénombrant | — | — | 176943 |
@@ -6805,7 +6805,7 @@
 | 86793 | dénommant | — | — | 219925 |
 | 86794 | dénomme | — | — | 72897 |
 | 86795 | dénomment | — | — | 127225 |
-| 86796 | dénommer | — | — | 83478 |
+| 86796 | dénommer | — | menamai | 83478 |
 | 86797 | dénommé | — | — | 15822 |
 | 86798 | dénommée | — | — | 23398 |
 | 86799 | dénommées | — | — | 50877 |
@@ -6894,7 +6894,7 @@
 | 86882 | dénés | — | — | 251119 |
 | 86883 | déo | — | — | 44594 |
 | 86884 | déodat | — | — | 111530 |
-| 86885 | déodorant | — | — | 37485 |
+| 86885 | déodorant | — | deodoran | 37485 |
 | 86886 | déodorants | — | — | 70509 |
 | 86887 | déols | — | — | 107898 |
 | 86888 | déom | — | — | 282929 |
@@ -6940,7 +6940,7 @@
 | 86928 | départage | — | — | 79056 |
 | 86929 | départageant | — | — | 227444 |
 | 86930 | départagent | — | — | 167267 |
-| 86931 | départager | — | — | 23745 |
+| 86931 | départager | — | biji | 23745 |
 | 86932 | départagera | — | — | 151652 |
 | 86933 | départageront | — | — | 197218 |
 | 86934 | départages | — | — | 298881 |
@@ -7043,7 +7043,7 @@
 | 87031 | dépendance | — | — | 5565 |
 | 87032 | dépendances | — | — | 14647 |
 | 87033 | dépendant | — | pecandu | 7437 |
-| 87034 | dépendante | — | — | 16306 |
+| 87034 | dépendante | — | pecandu | 16306 |
 | 87035 | dépendantes | — | — | 22759 |
 | 87036 | dépendants | — | — | 19170 |
 | 87037 | dépende | — | — | 55303 |
@@ -7055,7 +7055,7 @@
 | 87043 | dépendrai | — | — | 248345 |
 | 87044 | dépendraient | — | — | 153247 |
 | 87045 | dépendrait | — | — | 50878 |
-| 87046 | dépendre | — | — | 11746 |
+| 87046 | dépendre | — | tergantung | 11746 |
 | 87047 | dépendront | — | — | 60776 |
 | 87048 | dépends | — | — | 26875 |
 | 87049 | dépendu | — | — | 83479 |
@@ -7131,7 +7131,7 @@
 | 87119 | dépistages | — | — | 66604 |
 | 87120 | dépistant | — | — | 279864 |
 | 87121 | dépiste | — | — | 148313 |
-| 87122 | dépister | — | — | 34761 |
+| 87122 | dépister | — | melacak | 34761 |
 | 87123 | dépisteur | — | — | 143545 |
 | 87124 | dépisteurs | — | — | 176944 |
 | 87125 | dépisté | — | — | 101995 |
@@ -7232,7 +7232,7 @@
 | 87220 | déploration | — | — | 106688 |
 | 87221 | déplore | — | — | 12933 |
 | 87222 | déplorent | — | — | 36074 |
-| 87223 | déplorer | — | — | 19760 |
+| 87223 | déplorer | — | menangisi | 19760 |
 | 87224 | déplorera | — | — | 146705 |
 | 87225 | déploreront | — | — | 259439 |
 | 87226 | déplorez | — | — | 151654 |
@@ -7288,7 +7288,7 @@
 | 87276 | déporta | — | — | 203829 |
 | 87277 | déportait | — | — | 229950 |
 | 87278 | déportant | — | — | 158431 |
-| 87279 | déportation | — | — | 16810 |
+| 87279 | déportation | — | deportasi | 16810 |
 | 87280 | déportations | — | — | 46283 |
 | 87281 | déporte | — | — | 72124 |
 | 87282 | déportent | — | — | 145103 |
@@ -7331,7 +7331,7 @@
 | 87319 | dépossède | — | — | 96382 |
 | 87320 | dépossèdent | — | — | 256639 |
 | 87321 | dépossédant | — | — | 167270 |
-| 87322 | déposséder | — | — | 57886 |
+| 87322 | déposséder | — | jalur | 57886 |
 | 87323 | dépossédé | — | — | 47972 |
 | 87324 | dépossédée | — | — | 91247 |
 | 87325 | dépossédées | — | — | 149939 |
@@ -7607,7 +7607,7 @@
 | 87595 | déride | — | — | 142051 |
 | 87596 | dérider | — | — | 80782 |
 | 87597 | déridé | — | — | 201549 |
-| 87598 | dérision | — | — | 16811 |
+| 87598 | dérision | — | sindiran | 16811 |
 | 87599 | dérisoire | — | — | 20059 |
 | 87600 | dérisoirement | — | — | 253809 |
 | 87601 | dérisoires | — | — | 34763 |
@@ -7636,8 +7636,8 @@
 | 87624 | dériveurs | — | — | 121805 |
 | 87625 | dérivons | — | — | 210623 |
 | 87626 | dérivèrent | — | — | 227448 |
-| 87627 | dérivé | — | — | 12151 |
-| 87628 | dérivée | — | — | 22131 |
+| 87627 | dérivé | — | turunan | 12151 |
+| 87628 | dérivée | — | turunan | 22131 |
 | 87629 | dérivées | — | — | 23747 |
 | 87630 | dérivés | — | — | 8557 |
 | 87631 | dérnier | — | — | 292397 |
@@ -7779,7 +7779,7 @@
 | 87767 | désacralisant | — | — | 279868 |
 | 87768 | désacralisation | — | — | 85313 |
 | 87769 | désacralise | — | — | 158435 |
-| 87770 | désacraliser | — | — | 96385 |
+| 87770 | désacraliser | — | menodai | 96385 |
 | 87771 | désacralisé | — | — | 132952 |
 | 87772 | désacralisée | — | — | 137531 |
 | 87773 | désactivable | — | — | 132953 |
@@ -7915,7 +7915,7 @@
 | 87903 | désastreuse | — | — | 18652 |
 | 87904 | désastreusement | — | — | 292401 |
 | 87905 | désastreuses | — | — | 23748 |
-| 87906 | désastreux | — | — | 17613 |
+| 87906 | désastreux | — | malang | 17613 |
 | 87907 | désaturation | — | — | 148318 |
 | 87908 | désaturer | — | — | 192866 |
 | 87909 | désaturé | — | — | 282936 |
@@ -8020,7 +8020,7 @@
 | 88008 | désertant | — | — | 158436 |
 | 88009 | déserte | — | — | 14865 |
 | 88010 | désertent | — | — | 53999 |
-| 88011 | déserter | — | — | 39404 |
+| 88011 | déserter | — | membelot | 39404 |
 | 88012 | désertera | — | — | 232565 |
 | 88013 | déserteront | — | — | 217579 |
 | 88014 | désertes | — | — | 36545 |
@@ -8062,7 +8062,7 @@
 | 88050 | désespérer | — | — | 27593 |
 | 88051 | désespérez | — | — | 77274 |
 | 88052 | désespérons | — | — | 156768 |
-| 88053 | désespéré | — | — | 12337 |
+| 88053 | désespéré | — | kebelet | 12337 |
 | 88054 | désespérée | — | — | 14202 |
 | 88055 | désespérées | — | — | 40390 |
 | 88056 | désespérément | — | — | 13782 |
@@ -8095,7 +8095,7 @@
 | 88083 | déshonneurs | — | — | 267948 |
 | 88084 | déshonorable | — | — | 298893 |
 | 88085 | déshonorait | — | — | 251126 |
-| 88086 | déshonorant | — | — | 68862 |
+| 88086 | déshonorant | — | memalukan | 68862 |
 | 88087 | déshonorante | — | — | 96387 |
 | 88088 | déshonorantes | — | — | 229956 |
 | 88089 | déshonore | — | — | 64345 |
@@ -8123,7 +8123,7 @@
 | 88111 | déshumidificateur | — | — | 119166 |
 | 88112 | déshumidificateurs | — | — | 295658 |
 | 88113 | déshydratant | — | — | 165483 |
-| 88114 | déshydratation | — | — | 26189 |
+| 88114 | déshydratation | — | dehidrasi | 26189 |
 | 88115 | déshydratations | — | — | 259451 |
 | 88116 | déshydrate | — | — | 94304 |
 | 88117 | déshydratent | — | — | 201552 |
@@ -8277,7 +8277,7 @@
 | 88265 | désinvesti | — | — | 201555 |
 | 88266 | désinvestir | — | — | 156771 |
 | 88267 | désinvestis | — | — | 298896 |
-| 88268 | désinvestissement | — | — | 58591 |
+| 88268 | désinvestissement | — | divestasi | 58591 |
 | 88269 | désinvestissements | — | — | 212924 |
 | 88270 | désinviter | — | — | 224934 |
 | 88271 | désinvitée | — | — | 298897 |
@@ -8299,7 +8299,7 @@
 | 88287 | désirat | — | — | 276910 |
 | 88288 | désire | — | — | 6710 |
 | 88289 | désirent | — | — | 13534 |
-| 88290 | désirer | — | — | 13342 |
+| 88290 | désirer | — | hasrat | 13342 |
 | 88291 | désirera | — | — | 142056 |
 | 88292 | désirerai | — | — | 210625 |
 | 88293 | désireraient | — | — | 121807 |
@@ -8312,7 +8312,7 @@
 | 88300 | désires | — | — | 36546 |
 | 88301 | désireuse | — | — | 37988 |
 | 88302 | désireuses | — | — | 43501 |
-| 88303 | désireux | — | — | 11554 |
+| 88303 | désireux | — | cemas | 11554 |
 | 88304 | désirez | — | — | 11204 |
 | 88305 | désiriez | — | — | 75529 |
 | 88306 | désirions | — | — | 137534 |
@@ -8403,7 +8403,7 @@
 | 88391 | désopilants | — | — | 173016 |
 | 88392 | désor | — | — | 180814 |
 | 88393 | désorbiter | — | — | 292406 |
-| 88394 | désordonné | — | — | 49678 |
+| 88394 | désordonné | — | berantakan | 49678 |
 | 88395 | désordonnée | — | — | 46286 |
 | 88396 | désordonnées | — | — | 86275 |
 | 88397 | désordonnés | — | — | 70514 |
@@ -8416,7 +8416,7 @@
 | 88404 | désorganisent | — | — | 171058 |
 | 88405 | désorganiser | — | — | 77276 |
 | 88406 | désorganiserait | — | — | 289210 |
-| 88407 | désorganisé | — | — | 50880 |
+| 88407 | désorganisé | — | berantakan | 50880 |
 | 88408 | désorganisée | — | — | 60056 |
 | 88409 | désorganisées | — | — | 114079 |
 | 88410 | désorganisés | — | — | 70515 |
@@ -8434,7 +8434,7 @@
 | 88422 | désorption | — | — | 142060 |
 | 88423 | désossage | — | — | 171059 |
 | 88424 | désosse | — | — | 224935 |
-| 88425 | désosser | — | — | 91251 |
+| 88425 | désosser | — | tulang | 91251 |
 | 88426 | désosseur | — | — | 240355 |
 | 88427 | désossé | — | — | 94305 |
 | 88428 | désossée | — | — | 123207 |
@@ -8643,7 +8643,7 @@
 | 88631 | détendrait | — | — | 203836 |
 | 88632 | détendre | — | — | 8404 |
 | 88633 | détends | — | — | 39892 |
-| 88634 | détendu | — | — | 19173 |
+| 88634 | détendu | — | santai | 19173 |
 | 88635 | détendue | — | — | 26878 |
 | 88636 | détendues | — | — | 99695 |
 | 88637 | détendus | — | — | 48531 |
@@ -8770,7 +8770,7 @@
 | 88758 | détonants | — | — | 154951 |
 | 88759 | détonateur | — | — | 47417 |
 | 88760 | détonateurs | — | — | 69724 |
-| 88761 | détonation | — | — | 31746 |
+| 88761 | détonation | — | dentuman | 31746 |
 | 88762 | détonations | — | — | 51489 |
 | 88763 | détone | — | — | 160129 |
 | 88764 | détonent | — | — | 245660 |
@@ -8793,7 +8793,7 @@
 | 88781 | détournait | — | — | 63563 |
 | 88782 | détournant | — | — | 34765 |
 | 88783 | détourne | — | — | 16053 |
-| 88784 | détournement | — | — | 10141 |
+| 88784 | détournement | — | penggelapan | 10141 |
 | 88785 | détournements | — | — | 25487 |
 | 88786 | détournent | — | — | 29986 |
 | 88787 | détourner | — | — | 8702 |
@@ -8850,8 +8850,8 @@
 | 88838 | détritique | — | — | 116576 |
 | 88839 | détritiques | — | — | 98551 |
 | 88840 | détritivores | — | — | 210627 |
-| 88841 | détritus | — | — | 26879 |
-| 88842 | détroit | — | — | 10852 |
+| 88841 | détritus | — | sampah | 26879 |
+| 88842 | détroit | — | selat | 10852 |
 | 88843 | détroits | — | — | 58593 |
 | 88844 | détrompe | — | — | 57889 |
 | 88845 | détromper | — | — | 98552 |
@@ -9194,7 +9194,7 @@
 | 89182 | dévoration | — | — | 140561 |
 | 89183 | dévore | — | — | 22414 |
 | 89184 | dévorent | — | — | 40885 |
-| 89185 | dévorer | — | — | 17372 |
+| 89185 | dévorer | — | serigala | 17372 |
 | 89186 | dévorera | — | — | 109128 |
 | 89187 | dévoreraient | — | — | 295664 |
 | 89188 | dévorerait | — | — | 206114 |
@@ -9258,7 +9258,7 @@
 | 89246 | dézert | — | — | 237754 |
 | 89247 | déziel | — | — | 140562 |
 | 89248 | dézingue | — | — | 95318 |
-| 89249 | dézinguer | — | — | 78144 |
+| 89249 | dézinguer | — | membunuh | 78144 |
 | 89250 | dézingué | — | — | 125902 |
 | 89251 | dézonage | — | — | 188672 |
 | 89252 | dézoner | — | — | 219937 |
@@ -9384,7 +9384,7 @@
 | 89372 | eag | — | — | 90261 |
 | 89373 | eagan | — | — | 224945 |
 | 89374 | eager | — | — | 140564 |
-| 89375 | eagle | — | — | 23751 |
+| 89375 | eagle | — | elang | 23751 |
 | 89376 | eagle's | — | — | 224946 |
 | 89377 | eagles | — | — | 22764 |
 | 89378 | eagleson | — | — | 248362 |
@@ -10042,7 +10042,7 @@
 | 90030 | ecrouves | — | — | 292417 |
 | 90031 | ecs | — | — | 75537 |
 | 90032 | ecsta | — | — | 124505 |
-| 90033 | ecstasy | — | — | 39406 |
+| 90033 | ecstasy | — | ekstasi | 39406 |
 | 90034 | ect | — | — | 15332 |
 | 90035 | ectasie | — | — | 253826 |
 | 90036 | ectasy | — | — | 192882 |
@@ -10430,7 +10430,7 @@
 | 90418 | eff | — | — | 49684 |
 | 90419 | effa | — | — | 137547 |
 | 90420 | effac | — | — | 248373 |
-| 90421 | efface | — | — | 10314 |
+| 90421 | efface | — | penghapus | 10314 |
 | 90422 | effacement | — | — | 21839 |
 | 90423 | effacements | — | — | 156784 |
 | 90424 | effacent | — | — | 29552 |
@@ -10444,7 +10444,7 @@
 | 90432 | effacerons | — | — | 224965 |
 | 90433 | effaceront | — | — | 97467 |
 | 90434 | effaces | — | — | 72906 |
-| 90435 | effaceur | — | — | 89260 |
+| 90435 | effaceur | — | penghapus | 89260 |
 | 90436 | effaceurs | — | — | 208361 |
 | 90437 | effacez | — | — | 50886 |
 | 90438 | effacèrent | — | — | 232584 |
@@ -10525,13 +10525,13 @@
 | 90513 | effeil | — | — | 145117 |
 | 90514 | effel | — | — | 132971 |
 | 90515 | effeminé | — | — | 186636 |
-| 90516 | effendi | — | — | 72142 |
+| 90516 | effendi | — | efendi | 72142 |
 | 90517 | effenterre | — | — | 253832 |
 | 90518 | effer | — | — | 292424 |
 | 90519 | efferalgan | — | — | 131493 |
 | 90520 | effervescence | — | — | 19465 |
 | 90521 | effervescences | — | — | 212941 |
-| 90522 | effervescent | — | — | 69729 |
+| 90522 | effervescent | — | bersoda | 69729 |
 | 90523 | effervescente | — | — | 94314 |
 | 90524 | effervescentes | — | — | 180826 |
 | 90525 | effervescents | — | — | 79911 |
@@ -10579,7 +10579,7 @@
 | 90567 | effilochée | — | — | 153269 |
 | 90568 | effilochées | — | — | 273934 |
 | 90569 | effilochés | — | — | 195022 |
-| 90570 | effilé | — | — | 71330 |
+| 90570 | effilé | — | tajam | 71330 |
 | 90571 | effilée | — | — | 68119 |
 | 90572 | effilées | — | — | 65880 |
 | 90573 | effilés | — | — | 90266 |
@@ -10796,7 +10796,7 @@
 | 90784 | eget | — | — | 243051 |
 | 90785 | egf | — | — | 192892 |
 | 90786 | egfr | — | — | 182743 |
-| 90787 | egg | — | — | 42494 |
+| 90787 | egg | — | telur | 42494 |
 | 90788 | eggen | — | — | 217597 |
 | 90789 | eggenberger | — | — | 279895 |
 | 90790 | egger | — | — | 73782 |
@@ -11988,7 +11988,7 @@
 | 91976 | embal | — | — | 298938 |
 | 91977 | emball | — | — | 256670 |
 | 91978 | emballa | — | — | 158455 |
-| 91979 | emballage | — | — | 11377 |
+| 91979 | emballage | — | kemasan | 11377 |
 | 91980 | emballages | — | — | 16562 |
 | 91981 | emballaient | — | — | 224983 |
 | 91982 | emballait | — | — | 91263 |
@@ -12006,7 +12006,7 @@
 | 91994 | emballeuse | — | — | 265141 |
 | 91995 | emballez | — | — | 63572 |
 | 91996 | emballons | — | — | 106703 |
-| 91997 | emballé | — | — | 17856 |
+| 91997 | emballé | — | penuh | 17856 |
 | 91998 | emballée | — | — | 34303 |
 | 91999 | emballées | — | — | 60067 |
 | 92000 | emballés | — | — | 33397 |
@@ -12093,7 +12093,7 @@
 | 92081 | embauchant | — | — | 68122 |
 | 92082 | embauche | — | — | 6846 |
 | 92083 | embauchent | — | — | 40890 |
-| 92084 | embaucher | — | — | 11208 |
+| 92084 | embaucher | — | mempekerjakan | 11208 |
 | 92085 | embauchera | — | — | 92253 |
 | 92086 | embaucherai | — | — | 215269 |
 | 92087 | embaucheraient | — | — | 243062 |
@@ -12175,7 +12175,7 @@
 | 92163 | emblêmes | — | — | 298939 |
 | 92164 | embo | — | — | 174951 |
 | 92165 | embobine | — | — | 217609 |
-| 92166 | embobiner | — | — | 61486 |
+| 92166 | embobiner | — | angin | 61486 |
 | 92167 | embobiné | — | — | 192901 |
 | 92168 | embodied | — | — | 227483 |
 | 92169 | embodiment | — | — | 243063 |
@@ -12206,7 +12206,7 @@
 | 92194 | embouche | — | — | 165505 |
 | 92195 | emboucher | — | — | 259483 |
 | 92196 | embouchoir | — | — | 282971 |
-| 92197 | embouchure | — | — | 14867 |
+| 92197 | embouchure | — | muara | 14867 |
 | 92198 | embouchures | — | — | 84434 |
 | 92199 | embouché | — | — | 160149 |
 | 92200 | embouchée | — | — | 237779 |
@@ -12253,7 +12253,7 @@
 | 92241 | emboîtement | — | — | 80797 |
 | 92242 | emboîtements | — | — | 208380 |
 | 92243 | emboîtent | — | — | 66615 |
-| 92244 | emboîter | — | — | 57901 |
+| 92244 | emboîter | — | sarang | 57901 |
 | 92245 | emboîtera | — | — | 289250 |
 | 92246 | emboîteront | — | — | 240397 |
 | 92247 | emboîture | — | — | 253851 |
@@ -12276,10 +12276,10 @@
 | 92264 | embrasait | — | — | 146724 |
 | 92265 | embrasant | — | — | 137557 |
 | 92266 | embrase | — | — | 43507 |
-| 92267 | embrasement | — | — | 39415 |
+| 92267 | embrasement | — | kobaran | 39415 |
 | 92268 | embrasements | — | — | 224989 |
 | 92269 | embrasent | — | — | 82595 |
-| 92270 | embraser | — | — | 50890 |
+| 92270 | embraser | — | membakar | 50890 |
 | 92271 | embrasera | — | — | 171080 |
 | 92272 | embrasez | — | — | 243064 |
 | 92273 | embrassa | — | — | 40401 |
@@ -12703,7 +12703,7 @@
 | 92691 | emménagement | — | — | 46831 |
 | 92692 | emménagements | — | — | 188705 |
 | 92693 | emménagent | — | — | 68876 |
-| 92694 | emménager | — | — | 26194 |
+| 92694 | emménager | — | sarang | 26194 |
 | 92695 | emménagera | — | — | 197260 |
 | 92696 | emménageront | — | — | 286134 |
 | 92697 | emménagez | — | — | 115332 |
@@ -12728,7 +12728,7 @@
 | 92716 | emna | — | — | 151682 |
 | 92717 | emo | — | — | 38478 |
 | 92718 | emoi | — | — | 132983 |
-| 92719 | emoji | — | — | 40891 |
+| 92719 | emoji | — | emoji | 40891 |
 | 92720 | emojis | — | — | 46293 |
 | 92721 | emoluments | — | — | 243068 |
 | 92722 | emon | — | — | 123219 |
@@ -12810,7 +12810,7 @@
 | 92798 | emparées | — | — | 80798 |
 | 92799 | emparés | — | — | 29988 |
 | 92800 | empathe | — | — | 210655 |
-| 92801 | empathie | — | — | 13346 |
+| 92801 | empathie | — | empati | 13346 |
 | 92802 | empathique | — | — | 40892 |
 | 92803 | empathiques | — | — | 95332 |
 | 92804 | empathy | — | — | 190796 |
@@ -12848,7 +12848,7 @@
 | 92836 | empesée | — | — | 192903 |
 | 92837 | empesées | — | — | 229993 |
 | 92838 | empesés | — | — | 262277 |
-| 92839 | emphase | — | — | 26195 |
+| 92839 | emphase | — | stres | 26195 |
 | 92840 | emphases | — | — | 229994 |
 | 92841 | emphasis | — | — | 136004 |
 | 92842 | emphatique | — | — | 71337 |
@@ -12880,7 +12880,7 @@
 | 92868 | empilement | — | — | 44052 |
 | 92869 | empilements | — | — | 127257 |
 | 92870 | empilent | — | — | 63576 |
-| 92871 | empiler | — | — | 40402 |
+| 92871 | empiler | — | tumpukan | 40402 |
 | 92872 | empiles | — | — | 222445 |
 | 92873 | empilez | — | — | 219962 |
 | 92874 | empilé | — | — | 77289 |
@@ -12901,7 +12901,7 @@
 | 92889 | empiricus | — | — | 145135 |
 | 92890 | empirie | — | — | 251177 |
 | 92891 | empiriocriticisme | — | — | 279924 |
-| 92892 | empirique | — | — | 22134 |
+| 92892 | empirique | — | empiris | 22134 |
 | 92893 | empiriquement | — | — | 49091 |
 | 92894 | empiriques | — | — | 31317 |
 | 92895 | empirisme | — | — | 56601 |
@@ -13035,10 +13035,10 @@
 | 93023 | empoisonnait | — | — | 117891 |
 | 93024 | empoisonnant | — | — | 92260 |
 | 93025 | empoisonne | — | — | 32999 |
-| 93026 | empoisonnement | — | — | 17859 |
+| 93026 | empoisonnement | — | keracunan | 17859 |
 | 93027 | empoisonnements | — | — | 61490 |
 | 93028 | empoisonnent | — | — | 50305 |
-| 93029 | empoisonner | — | — | 25145 |
+| 93029 | empoisonner | — | meracuni | 25145 |
 | 93030 | empoisonnera | — | — | 210657 |
 | 93031 | empoisonnerait | — | — | 227493 |
 | 93032 | empoisonneur | — | — | 89271 |
@@ -13144,7 +13144,7 @@
 | 93132 | emprisonnement | — | hukuman penjara | 8257 |
 | 93133 | emprisonnements | — | — | 74633 |
 | 93134 | emprisonnent | — | — | 80804 |
-| 93135 | emprisonner | — | — | 25146 |
+| 93135 | emprisonner | — | memenjarakan | 25146 |
 | 93136 | emprisonnez | — | — | 203873 |
 | 93137 | emprisonnèrent | — | — | 243071 |
 | 93138 | emprisonné | — | — | 13786 |
@@ -13170,7 +13170,7 @@
 | 93158 | emprunterons | — | — | 156806 |
 | 93159 | emprunteront | — | — | 111553 |
 | 93160 | empruntes | — | — | 65129 |
-| 93161 | emprunteur | — | — | 21214 |
+| 93161 | emprunteur | — | peminjam | 21214 |
 | 93162 | emprunteurs | — | — | 36079 |
 | 93163 | emprunteuse | — | — | 243072 |
 | 93164 | empruntez | — | — | 61491 |
@@ -13402,7 +13402,7 @@
 | 93390 | encausse | — | — | 72918 |
 | 93391 | encaustique | — | — | 117894 |
 | 93392 | ence | — | — | 112780 |
-| 93393 | enceint | — | — | 94324 |
+| 93393 | enceint | — | hamil | 94324 |
 | 93394 | enceinte | — | — | 2258 |
 | 93395 | enceintes | — | — | 9830 |
 | 93396 | enceints | — | — | 295709 |
@@ -13432,7 +13432,7 @@
 | 93420 | encerclement | — | — | 50309 |
 | 93421 | encerclements | — | — | 289259 |
 | 93422 | encerclent | — | — | 51504 |
-| 93423 | encercler | — | — | 41430 |
+| 93423 | encercler | — | lingkaran | 41430 |
 | 93424 | encerclez | — | — | 298949 |
 | 93425 | encerclèrent | — | — | 195042 |
 | 93426 | encerclé | — | — | 29177 |
@@ -13760,7 +13760,7 @@
 | 93748 | enculerai | — | — | 270961 |
 | 93749 | enculerie | — | — | 130085 |
 | 93750 | encules | — | — | 104349 |
-| 93751 | enculeur | — | — | 87344 |
+| 93751 | enculeur | — | atas | 87344 |
 | 93752 | enculeurs | — | — | 165514 |
 | 93753 | enculeuse | — | — | 219966 |
 | 93754 | enculeuses | — | — | 292456 |
@@ -13780,7 +13780,7 @@
 | 93768 | encyclopedie | — | — | 89276 |
 | 93769 | encyclopædia | — | — | 134516 |
 | 93770 | encyclopédia | — | — | 219967 |
-| 93771 | encyclopédie | — | — | 11752 |
+| 93771 | encyclopédie | — | ensiklopedia | 11752 |
 | 93772 | encyclopédies | — | — | 44054 |
 | 93773 | encyclopédique | — | — | 31320 |
 | 93774 | encyclopédiques | — | — | 82602 |
@@ -13951,7 +13951,7 @@
 | 93939 | endorment | — | — | 49691 |
 | 93940 | endormes | — | — | 224999 |
 | 93941 | endormez | — | — | 91271 |
-| 93942 | endormi | — | — | 10681 |
+| 93942 | endormi | — | terbengkalai | 10681 |
 | 93943 | endormie | — | — | 14655 |
 | 93944 | endormies | — | — | 62229 |
 | 93945 | endormir | — | — | 9166 |
@@ -14021,14 +14021,14 @@
 | 94009 | ends | — | — | 12154 |
 | 94010 | endu | — | — | 186657 |
 | 94011 | enduction | — | — | 131510 |
-| 94012 | enduire | — | — | 55950 |
+| 94012 | enduire | — | plester | 55950 |
 | 94013 | enduis | — | — | 190805 |
 | 94014 | enduisaient | — | — | 256683 |
 | 94015 | enduisait | — | — | 240411 |
 | 94016 | enduisant | — | — | 180852 |
 | 94017 | enduisent | — | — | 158460 |
 | 94018 | enduisez | — | — | 188717 |
-| 94019 | enduit | — | — | 20618 |
+| 94019 | enduit | — | plester | 20618 |
 | 94020 | enduite | — | — | 58608 |
 | 94021 | enduites | — | — | 78160 |
 | 94022 | enduits | — | — | 37997 |
@@ -14207,7 +14207,7 @@
 | 94195 | enfield | — | — | 84444 |
 | 94196 | enfiin | — | — | 132991 |
 | 94197 | enfila | — | — | 77294 |
-| 94198 | enfilade | — | — | 45151 |
+| 94198 | enfilade | — | benang | 45151 |
 | 94199 | enfilades | — | — | 127269 |
 | 94200 | enfilage | — | — | 142088 |
 | 94201 | enfilai | — | — | 225002 |
@@ -14242,7 +14242,7 @@
 | 94230 | enflammant | — | — | 104352 |
 | 94231 | enflamme | — | — | 21527 |
 | 94232 | enflamment | — | — | 45739 |
-| 94233 | enflammer | — | — | 21528 |
+| 94233 | enflammer | — | membakar | 21528 |
 | 94234 | enflammera | — | — | 132992 |
 | 94235 | enflammerait | — | — | 186661 |
 | 94236 | enflammeront | — | — | 215285 |
@@ -14256,7 +14256,7 @@
 | 94244 | enflammés | — | — | 37029 |
 | 94245 | enfle | — | — | 40406 |
 | 94246 | enflent | — | — | 73791 |
-| 94247 | enfler | — | — | 37999 |
+| 94247 | enfler | — | membengkak | 37999 |
 | 94248 | enflera | — | — | 273973 |
 | 94249 | enfleurage | — | — | 245703 |
 | 94250 | enflure | — | — | 25148 |
@@ -14317,7 +14317,7 @@
 | 94305 | enfourchant | — | — | 161884 |
 | 94306 | enfourche | — | — | 84445 |
 | 94307 | enfourchent | — | — | 210666 |
-| 94308 | enfourcher | — | — | 84446 |
+| 94308 | enfourcher | — | tunggangan | 84446 |
 | 94309 | enfourchez | — | — | 186662 |
 | 94310 | enfourché | — | — | 117900 |
 | 94311 | enfourna | — | — | 286147 |
@@ -14598,7 +14598,7 @@
 | 94586 | engrain | — | — | 227499 |
 | 94587 | engrainer | — | — | 262287 |
 | 94588 | engrainé | — | — | 259504 |
-| 94589 | engrais | — | — | 11380 |
+| 94589 | engrais | — | pupuk | 11380 |
 | 94590 | engraissage | — | — | 289270 |
 | 94591 | engraissant | — | — | 210668 |
 | 94592 | engraisse | — | — | 62230 |
@@ -14978,7 +14978,7 @@
 | 94966 | ennuyer | — | — | 13141 |
 | 94967 | ennuyeuse | — | — | 29559 |
 | 94968 | ennuyeuses | — | — | 49694 |
-| 94969 | ennuyeux | — | — | 13788 |
+| 94969 | ennuyeux | — | datar | 13788 |
 | 94970 | ennuyez | — | — | 51510 |
 | 94971 | ennuyons | — | — | 190814 |
 | 94972 | ennuyé | — | — | 22768 |
@@ -15112,7 +15112,7 @@
 | 95100 | enraye | — | — | 87349 |
 | 95101 | enrayement | — | — | 273981 |
 | 95102 | enrayent | — | — | 195051 |
-| 95103 | enrayer | — | — | 22421 |
+| 95103 | enrayer | — | selai | 22421 |
 | 95104 | enrayera | — | — | 276970 |
 | 95105 | enrayé | — | — | 66620 |
 | 95106 | enrayée | — | — | 66621 |
@@ -15249,7 +15249,7 @@
 | 95237 | enrôlement | — | — | 42993 |
 | 95238 | enrôlements | — | — | 153301 |
 | 95239 | enrôlent | — | — | 119193 |
-| 95240 | enrôler | — | — | 30860 |
+| 95240 | enrôler | — | rekrut | 30860 |
 | 95241 | enrôlez | — | — | 298960 |
 | 95242 | enrôlèrent | — | — | 256696 |
 | 95243 | enrôlé | — | — | 34778 |
@@ -15345,7 +15345,7 @@
 | 95333 | ensemencement | — | — | 62232 |
 | 95334 | ensemencements | — | — | 163733 |
 | 95335 | ensemencent | — | — | 265169 |
-| 95336 | ensemencer | — | — | 86297 |
+| 95336 | ensemencer | — | biji | 86297 |
 | 95337 | ensemencé | — | — | 98578 |
 | 95338 | ensemencée | — | — | 163734 |
 | 95339 | ensemencées | — | — | 153302 |
@@ -15404,7 +15404,7 @@
 | 95392 | ensoleille | — | — | 149985 |
 | 95393 | ensoleillement | — | — | 27979 |
 | 95394 | ensoleiller | — | — | 146739 |
-| 95395 | ensoleillé | — | — | 20065 |
+| 95395 | ensoleillé | — | cerah | 20065 |
 | 95396 | ensoleillée | — | — | 24481 |
 | 95397 | ensoleillées | — | — | 38962 |
 | 95398 | ensoleillés | — | — | 48543 |
@@ -15468,7 +15468,7 @@
 | 95456 | entachant | — | — | 160168 |
 | 95457 | entache | — | — | 65140 |
 | 95458 | entachent | — | — | 109147 |
-| 95459 | entacher | — | — | 57260 |
+| 95459 | entacher | — | mar | 57260 |
 | 95460 | entachera | — | — | 232621 |
 | 95461 | entacherait | — | — | 217641 |
 | 95462 | entaché | — | — | 36559 |
@@ -15642,7 +15642,7 @@
 | 95630 | enthousiasmée | — | — | 88345 |
 | 95631 | enthousiasmées | — | — | 268010 |
 | 95632 | enthousiasmés | — | — | 86298 |
-| 95633 | enthousiaste | — | — | 11939 |
+| 95633 | enthousiaste | — | antusias | 11939 |
 | 95634 | enthousiastes | — | — | 20918 |
 | 95635 | enthoven | — | — | 70531 |
 | 95636 | enthusiasm | — | — | 163738 |
@@ -15715,7 +15715,7 @@
 | 95703 | entonner | — | — | 63589 |
 | 95704 | entonnera | — | — | 262292 |
 | 95705 | entonneront | — | — | 262293 |
-| 95706 | entonnoir | — | — | 33403 |
+| 95706 | entonnoir | — | corong | 33403 |
 | 95707 | entonnoirs | — | — | 92274 |
 | 95708 | entonné | — | — | 67399 |
 | 95709 | entonnée | — | — | 127276 |
@@ -15817,7 +15817,7 @@
 | 95805 | entrainerait | — | — | 72927 |
 | 95806 | entraineront | — | — | 173072 |
 | 95807 | entraines | — | — | 94331 |
-| 95808 | entraineur | — | — | 15585 |
+| 95808 | entraineur | — | pelatih | 15585 |
 | 95809 | entraineurs | — | — | 46836 |
 | 95810 | entraineuse | — | — | 199433 |
 | 95811 | entrainez | — | — | 105520 |
@@ -15847,7 +15847,7 @@
 | 95835 | entravaient | — | — | 136020 |
 | 95836 | entravait | — | — | 119195 |
 | 95837 | entravant | — | — | 72156 |
-| 95838 | entrave | — | — | 14869 |
+| 95838 | entrave | — | halangan | 14869 |
 | 95839 | entravent | — | — | 40409 |
 | 95840 | entraver | — | — | 21846 |
 | 95841 | entravera | — | — | 137576 |
@@ -16027,11 +16027,11 @@
 | 96015 | entrepreneurial | — | — | 42994 |
 | 96016 | entrepreneuriale | — | — | 41438 |
 | 96017 | entrepreneuriales | — | — | 76436 |
-| 96018 | entrepreneuriat | — | — | 15828 |
+| 96018 | entrepreneuriat | — | kewirausahaan | 15828 |
 | 96019 | entrepreneuriaux | — | — | 119196 |
 | 96020 | entrepreneurs | — | — | 5566 |
 | 96021 | entrepreneurship | — | — | 63590 |
-| 96022 | entrepreneuse | — | — | 68132 |
+| 96022 | entrepreneuse | — | wirausaha | 68132 |
 | 96023 | entrepreneuses | — | — | 119197 |
 | 96024 | entreprenez | — | — | 96420 |
 | 96025 | entreprenne | — | — | 115345 |
@@ -16045,7 +16045,7 @@
 | 96033 | entreprises | — | — | 616 |
 | 96034 | entreprit | — | — | 25844 |
 | 96035 | entreprîmes | — | — | 289284 |
-| 96036 | entrepôt | — | — | 10520 |
+| 96036 | entrepôt | — | gudang | 10520 |
 | 96037 | entrepôts | — | — | 16058 |
 | 96038 | entrer | — | masuk | 1368 |
 | 96039 | entrera | — | — | 17620 |
@@ -16225,7 +16225,7 @@
 | 96213 | envahi | — | — | 10684 |
 | 96214 | envahie | — | — | 22769 |
 | 96215 | envahies | — | — | 52151 |
-| 96216 | envahir | — | — | 11558 |
+| 96216 | envahir | — | menginvasi | 11558 |
 | 96217 | envahira | — | — | 105523 |
 | 96218 | envahiraient | — | — | 188741 |
 | 96219 | envahirait | — | — | 182773 |
@@ -16312,7 +16312,7 @@
 | 96300 | enviait | — | — | 105524 |
 | 96301 | envie | — | — | 500 |
 | 96302 | envient | — | — | 46840 |
-| 96303 | envier | — | — | 17862 |
+| 96303 | envier | — | cemburu | 17862 |
 | 96304 | enviera | — | — | 225013 |
 | 96305 | envieraient | — | — | 163744 |
 | 96306 | envierait | — | — | 199436 |
@@ -16320,7 +16320,7 @@
 | 96308 | envies | — | — | 9497 |
 | 96309 | envieuse | — | — | 87356 |
 | 96310 | envieuses | — | — | 127281 |
-| 96311 | envieux | — | — | 29996 |
+| 96311 | envieux | — | iri | 29996 |
 | 96312 | enviez | — | — | 100907 |
 | 96313 | enville | — | — | 208398 |
 | 96314 | envions | — | — | 184751 |
@@ -16422,7 +16422,7 @@
 | 96410 | envols | — | — | 116607 |
 | 96411 | envolèrent | — | — | 130101 |
 | 96412 | envolé | — | — | 24114 |
-| 96413 | envolée | — | — | 23754 |
+| 96413 | envolée | — | penerbangan | 23754 |
 | 96414 | envolées | — | — | 35639 |
 | 96415 | envolés | — | — | 40898 |
 | 96416 | envore | — | — | 289288 |
@@ -17068,7 +17068,7 @@
 | 97056 | ergonomiquement | — | — | 279955 |
 | 97057 | ergonomiques | — | — | 82614 |
 | 97058 | ergostérol | — | — | 243101 |
-| 97059 | ergot | — | — | 62239 |
+| 97059 | ergot | — | taji | 62239 |
 | 97060 | ergotamine | — | — | 232635 |
 | 97061 | ergote | — | — | 203898 |
 | 97062 | ergoter | — | — | 100912 |
@@ -17199,7 +17199,7 @@
 | 97187 | ermita | — | — | 210681 |
 | 97188 | ermitage | — | — | 28772 |
 | 97189 | ermitages | — | — | 120483 |
-| 97190 | ermite | — | — | 22138 |
+| 97190 | ermite | — | resi | 22138 |
 | 97191 | ermites | — | — | 52155 |
 | 97192 | ermont | — | — | 54685 |
 | 97193 | ern | — | — | 110360 |
@@ -17280,7 +17280,7 @@
 | 97268 | erratiques | — | — | 59353 |
 | 97269 | erratum | — | — | 57263 |
 | 97270 | errazuriz | — | — | 265184 |
-| 97271 | erre | — | — | 26888 |
+| 97271 | erre | — | er | 26888 |
 | 97272 | errement | — | — | 248427 |
 | 97273 | errements | — | — | 34785 |
 | 97274 | errent | — | — | 44613 |
@@ -17431,9 +17431,9 @@
 | 97419 | escada | — | — | 117922 |
 | 97420 | escadre | — | — | 18930 |
 | 97421 | escadres | — | — | 60804 |
-| 97422 | escadrille | — | — | 32585 |
+| 97422 | escadrille | — | penerbangan | 32585 |
 | 97423 | escadrilles | — | — | 68893 |
-| 97424 | escadron | — | — | 16817 |
+| 97424 | escadron | — | skuat | 16817 |
 | 97425 | escadrons | — | — | 23756 |
 | 97426 | escaffre | — | — | 286179 |
 | 97427 | escaflowne | — | — | 148356 |
@@ -17447,7 +17447,7 @@
 | 97435 | escaladant | — | — | 66630 |
 | 97436 | escalade | — | panjat tebing | 7703 |
 | 97437 | escaladent | — | — | 86304 |
-| 97438 | escalader | — | — | 26203 |
+| 97438 | escalader | — | memanjat | 26203 |
 | 97439 | escalades | — | — | 84455 |
 | 97440 | escaladeur | — | — | 210683 |
 | 97441 | escaladeurs | — | — | 270997 |
@@ -17500,7 +17500,7 @@
 | 97488 | escande | — | — | 90286 |
 | 97489 | escanor | — | — | 259526 |
 | 97490 | escap | — | — | 230029 |
-| 97491 | escapade | — | — | 22139 |
+| 97491 | escapade | — | petualangan | 22139 |
 | 97492 | escapades | — | — | 39908 |
 | 97493 | escape | — | — | 24483 |
 | 97494 | escaped | — | — | 256711 |
@@ -17579,7 +17579,7 @@
 | 97567 | esclaffer | — | — | 117923 |
 | 97568 | esclaffé | — | — | 292494 |
 | 97569 | esclaibes | — | — | 276987 |
-| 97570 | esclandre | — | — | 63597 |
+| 97570 | esclandre | — | skandal | 63597 |
 | 97571 | esclandres | — | — | 178916 |
 | 97572 | esclangon | — | — | 197298 |
 | 97573 | esclans | — | — | 273992 |
@@ -17654,7 +17654,7 @@
 | 97642 | escota | — | — | 177005 |
 | 97643 | escoto | — | — | 289300 |
 | 97644 | escots | — | — | 222485 |
-| 97645 | escouade | — | — | 22140 |
+| 97645 | escouade | — | skuat | 22140 |
 | 97646 | escouades | — | — | 59354 |
 | 97647 | escoublac | — | — | 94340 |
 | 97648 | escoubleau | — | — | 237823 |
@@ -17672,7 +17672,7 @@
 | 97660 | escribano | — | — | 240447 |
 | 97661 | escribe | — | — | 292499 |
 | 97662 | escribir | — | — | 208407 |
-| 97663 | escrime | — | — | 15097 |
+| 97663 | escrime | — | anggar | 15097 |
 | 97664 | escriment | — | — | 235246 |
 | 97665 | escrimer | — | — | 192939 |
 | 97666 | escrimeur | — | — | 89292 |
@@ -18011,7 +18011,7 @@
 | 97999 | espr | — | — | 177011 |
 | 98000 | espre | — | — | 273997 |
 | 98001 | espressione | — | — | 286187 |
-| 98002 | espresso | — | — | 40904 |
+| 98002 | espresso | — | espresso | 40904 |
 | 98003 | espressos | — | — | 208412 |
 | 98004 | espri | — | — | 201620 |
 | 98005 | espris | — | — | 180879 |
@@ -18108,9 +18108,9 @@
 | 98096 | esquissa | — | — | 87361 |
 | 98097 | esquissait | — | — | 146750 |
 | 98098 | esquissant | — | — | 71355 |
-| 98099 | esquisse | — | — | 18397 |
+| 98099 | esquisse | — | sketsa | 18397 |
 | 98100 | esquissent | — | — | 100917 |
-| 98101 | esquisser | — | — | 40905 |
+| 98101 | esquisser | — | sketsa | 40905 |
 | 98102 | esquissera | — | — | 289309 |
 | 98103 | esquisses | — | — | 27257 |
 | 98104 | esquissé | — | — | 40906 |
@@ -18221,7 +18221,7 @@
 | 98209 | essaïdi | — | — | 182784 |
 | 98210 | essaïon | — | — | 225035 |
 | 98211 | essca | — | — | 133008 |
-| 98212 | esse | — | — | 52747 |
+| 98212 | esse | — | es | 52747 |
 | 98213 | essebsi | — | — | 51516 |
 | 98214 | essec | — | — | 35641 |
 | 98215 | esseiller | — | — | 286189 |
@@ -18300,7 +18300,7 @@
 | 98288 | essorage | — | — | 91285 |
 | 98289 | essorant | — | — | 248440 |
 | 98290 | essore | — | — | 124537 |
-| 98291 | essorer | — | — | 81714 |
+| 98291 | essorer | — | peras | 81714 |
 | 98292 | essoreuse | — | — | 105532 |
 | 98293 | essoreuses | — | — | 240455 |
 | 98294 | essors | — | — | 225036 |
@@ -18315,7 +18315,7 @@
 | 98303 | essoufflement | — | — | 39910 |
 | 98304 | essoufflements | — | — | 184763 |
 | 98305 | essoufflent | — | — | 116612 |
-| 98306 | essouffler | — | — | 60806 |
+| 98306 | essouffler | — | angin | 60806 |
 | 98307 | essoufflera | — | — | 251211 |
 | 98308 | essoufflé | — | — | 36566 |
 | 98309 | essoufflée | — | — | 52748 |
@@ -18462,7 +18462,7 @@
 | 98450 | esten | — | — | 161908 |
 | 98451 | estense | — | — | 253886 |
 | 98452 | estepona | — | — | 174994 |
-| 98453 | ester | — | — | 34786 |
+| 98453 | ester | — | ester | 34786 |
 | 98454 | estera | — | — | 225038 |
 | 98455 | esterel | — | — | 72936 |
 | 98456 | esterhazy | — | — | 77304 |
@@ -18581,7 +18581,7 @@
 | 98569 | estlà | — | — | 177015 |
 | 98570 | esto | — | — | 94342 |
 | 98571 | estoc | — | — | 69754 |
-| 98572 | estocade | — | — | 80823 |
+| 98572 | estocade | — | dorongan | 80823 |
 | 98573 | estocades | — | — | 292516 |
 | 98574 | estoient | — | — | 102036 |
 | 98575 | estoile | — | — | 140619 |
@@ -18611,7 +18611,7 @@
 | 98599 | eston | — | — | 184766 |
 | 98600 | estonia | — | — | 143601 |
 | 98601 | estonian | — | — | 295771 |
-| 98602 | estonie | — | — | 18398 |
+| 98602 | estonie | — | estonia | 18398 |
 | 98603 | estonien | — | — | 44064 |
 | 98604 | estonienne | — | — | 75567 |
 | 98605 | estoniennes | — | — | 190832 |
@@ -19199,7 +19199,7 @@
 | 99187 | eucharis | — | — | 171121 |
 | 99188 | euchariste | — | — | 271020 |
 | 99189 | eucharistia | — | — | 262327 |
-| 99190 | eucharistie | — | — | 25850 |
+| 99190 | eucharistie | — | ekaristi | 25850 |
 | 99191 | eucharistique | — | — | 38974 |
 | 99192 | eucharistiques | — | — | 102041 |
 | 99193 | eucher | — | — | 131527 |

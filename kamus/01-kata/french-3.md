@@ -164,9 +164,9 @@
 | 40152 | burea | — | — | 264685 |
 | 40153 | bureau | — | — | 719 |
 | 40154 | bureaucracy | — | — | 212541 |
-| 40155 | bureaucrate | — | — | 59207 |
+| 40155 | bureaucrate | — | birokrat | 59207 |
 | 40156 | bureaucrates | — | — | 36460 |
-| 40157 | bureaucratie | — | — | 18082 |
+| 40157 | bureaucratie | — | birokrasi | 18082 |
 | 40158 | bureaucraties | — | — | 106488 |
 | 40159 | bureaucratique | — | — | 28299 |
 | 40160 | bureaucratiquement | — | — | 242634 |
@@ -547,7 +547,7 @@
 | 40535 | butembo | — | — | 120246 |
 | 40536 | butent | — | — | 53882 |
 | 40537 | buteo | — | — | 184417 |
-| 40538 | buter | — | — | 15299 |
+| 40538 | buter | — | membunuh | 15299 |
 | 40539 | butera | — | — | 99482 |
 | 40540 | buteront | — | — | 208011 |
 | 40541 | butes | — | — | 93120 |
@@ -834,7 +834,7 @@
 | 40822 | bâbord | — | — | 40814 |
 | 40823 | bâbur | — | — | 295171 |
 | 40824 | bâchage | — | — | 163398 |
-| 40825 | bâche | — | — | 27907 |
+| 40825 | bâche | — | terpal | 27907 |
 | 40826 | bâcher | — | — | 104132 |
 | 40827 | bâches | — | — | 41886 |
 | 40828 | bâché | — | — | 111355 |
@@ -856,7 +856,7 @@
 | 40844 | bâillement | — | — | 62100 |
 | 40845 | bâillements | — | — | 96218 |
 | 40846 | bâillent | — | — | 219590 |
-| 40847 | bâiller | — | — | 88149 |
+| 40847 | bâiller | — | menguap | 88149 |
 | 40848 | bâilles-tu | — | — | 301154 |
 | 40849 | bâillon | — | — | 41325 |
 | 40850 | bâillonne | — | — | 141851 |
@@ -904,7 +904,7 @@
 | 40892 | bâtisse | — | — | 19115 |
 | 40893 | bâtissent | — | — | 56488 |
 | 40894 | bâtisses | — | — | 38871 |
-| 40895 | bâtisseur | — | — | 38394 |
+| 40895 | bâtisseur | — | pembangun | 38394 |
 | 40896 | bâtisseurs | — | — | 29905 |
 | 40897 | bâtisseuse | — | — | 186331 |
 | 40898 | bâtissez | — | — | 113862 |
@@ -1068,7 +1068,7 @@
 | 41056 | béer | — | — | 219592 |
 | 41057 | bées | — | — | 172703 |
 | 41058 | bégaie | — | — | 71201 |
-| 41059 | bégaiement | — | — | 51384 |
+| 41059 | bégaiement | — | gagap | 51384 |
 | 41060 | bégaiements | — | — | 144887 |
 | 41061 | bégaient | — | — | 267505 |
 | 41062 | béganne | — | — | 242650 |
@@ -1098,7 +1098,7 @@
 | 41086 | béguelin | — | — | 242651 |
 | 41087 | bégueule | — | — | 125684 |
 | 41088 | bégueules | — | — | 273443 |
-| 41089 | béguin | — | — | 33325 |
+| 41089 | béguin | — | gebetan | 33325 |
 | 41090 | béguinage | — | — | 79775 |
 | 41091 | béguinages | — | — | 149704 |
 | 41092 | béguine | — | — | 151424 |
@@ -1209,7 +1209,7 @@
 | 41197 | béninoise | — | — | 57139 |
 | 41198 | béninoises | — | — | 118978 |
 | 41199 | bénins | — | — | 58478 |
-| 41200 | bénir | — | — | 29095 |
+| 41200 | bénir | — | berkat | 29095 |
 | 41201 | bénira | — | — | 108928 |
 | 41202 | bénirai | — | — | 132731 |
 | 41203 | béniront | — | — | 168854 |
@@ -1220,7 +1220,7 @@
 | 41208 | bénissent | — | — | 70381 |
 | 41209 | bénissez | — | — | 67222 |
 | 41210 | bénissons | — | — | 121598 |
-| 41211 | bénit | — | — | 33326 |
+| 41211 | bénit | — | keramat | 33326 |
 | 41212 | bénite | — | — | 28301 |
 | 41213 | bénites | — | — | 148075 |
 | 41214 | bénitier | — | — | 52006 |
@@ -1363,7 +1363,7 @@
 | 41351 | bétaïne | — | — | 172706 |
 | 41352 | béte | — | — | 166998 |
 | 41353 | béteille | — | — | 205752 |
-| 41354 | bétel | — | — | 99487 |
+| 41354 | bétel | — | sirih | 99487 |
 | 41355 | bételgeuse | — | — | 122983 |
 | 41356 | béthancourt | — | — | 227059 |
 | 41357 | béthanie | — | — | 62788 |
@@ -1407,7 +1407,7 @@
 | 41395 | bétés | — | — | 242658 |
 | 41396 | bévacizumab | — | — | 259033 |
 | 41397 | béville | — | — | 203468 |
-| 41398 | bévue | — | — | 49582 |
+| 41398 | bévue | — | perjalanan | 49582 |
 | 41399 | bévues | — | — | 71989 |
 | 41400 | bévéra | — | — | 199061 |
 | 41401 | bézard | — | — | 126987 |
@@ -1436,7 +1436,7 @@
 | 41424 | bêlements | — | — | 154672 |
 | 41425 | bêlent | — | — | 192550 |
 | 41426 | bêler | — | — | 137285 |
-| 41427 | bêta | — | — | 13740 |
+| 41427 | bêta | — | beta | 13740 |
 | 41428 | bêtabloquant | — | — | 227060 |
 | 41429 | bêtabloquants | — | — | 118980 |
 | 41430 | bêtacarotène | — | — | 291917 |
@@ -1592,7 +1592,7 @@
 | 41580 | cabanne | — | — | 120249 |
 | 41581 | cabannes | — | — | 83356 |
 | 41582 | cabano | — | — | 148076 |
-| 41583 | cabanon | — | — | 39332 |
+| 41583 | cabanon | — | gubuk | 39332 |
 | 41584 | cabanons | — | — | 88150 |
 | 41585 | cabans | — | — | 192554 |
 | 41586 | cabantous | — | — | 261830 |
@@ -1748,7 +1748,7 @@
 | 41736 | cacanne | — | — | 264701 |
 | 41737 | cacao | — | — | 13288 |
 | 41738 | cacaos | — | — | 149706 |
-| 41739 | cacaoyer | — | — | 81545 |
+| 41739 | cacaoyer | — | kakao | 81545 |
 | 41740 | cacaoyers | — | — | 116383 |
 | 41741 | cacaoyère | — | — | 264702 |
 | 41742 | cacaoyères | — | — | 237352 |
@@ -1807,7 +1807,7 @@
 | 41795 | cachetonne | — | — | 282469 |
 | 41796 | cachetons | — | — | 92087 |
 | 41797 | cachets | — | — | 23346 |
-| 41798 | cachette | — | — | 13741 |
+| 41798 | cachette | — | menimbun | 13741 |
 | 41799 | cachettes | — | — | 47325 |
 | 41800 | cacheté | — | — | 110152 |
 | 41801 | cachetée | — | — | 108933 |
@@ -2139,7 +2139,7 @@
 | 42127 | caféiculture | — | — | 288781 |
 | 42128 | caféier | — | — | 80655 |
 | 42129 | caféiers | — | — | 87171 |
-| 42130 | caféine | — | — | 21475 |
+| 42130 | caféine | — | kafein | 21475 |
 | 42131 | caféiné | — | — | 256226 |
 | 42132 | caféinée | — | — | 259040 |
 | 42133 | caféinées | — | — | 276445 |
@@ -2150,7 +2150,7 @@
 | 42138 | cafét | — | — | 146446 |
 | 42139 | cafétaria | — | — | 247938 |
 | 42140 | caféteria | — | — | 176639 |
-| 42141 | cafétéria | — | — | 25084 |
+| 42141 | cafétéria | — | kantin | 25084 |
 | 42142 | cafétérias | — | — | 97296 |
 | 42143 | caféïne | — | — | 227065 |
 | 42144 | cag | — | — | 89114 |
@@ -2269,7 +2269,7 @@
 | 42257 | caillault | — | — | 291925 |
 | 42258 | caillaux | — | — | 67226 |
 | 42259 | caillavet | — | — | 110153 |
-| 42260 | caille | — | — | 22697 |
+| 42260 | caille | — | puyuh | 22697 |
 | 42261 | cailleau | — | — | 115130 |
 | 42262 | cailleaux | — | — | 245266 |
 | 42263 | caillebotis | — | — | 116386 |
@@ -2441,7 +2441,7 @@
 | 42429 | calamites | — | — | 253411 |
 | 42430 | calamiteuse | — | — | 55198 |
 | 42431 | calamiteuses | — | — | 126993 |
-| 42432 | calamiteux | — | — | 50199 |
+| 42432 | calamiteux | — | malang | 50199 |
 | 42433 | calamity | — | — | 77152 |
 | 42434 | calamité | — | — | 38873 |
 | 42435 | calamités | — | — | 44515 |
@@ -2452,7 +2452,7 @@
 | 42440 | calanche | — | — | 259043 |
 | 42441 | calandra | — | — | 116389 |
 | 42442 | calandrage | — | — | 253412 |
-| 42443 | calandre | — | — | 33328 |
+| 42443 | calandre | — | kalender | 33328 |
 | 42444 | calandrelli | — | — | 291930 |
 | 42445 | calandres | — | — | 143330 |
 | 42446 | calandreta | — | — | 232205 |
@@ -2697,9 +2697,9 @@
 | 42685 | califa | — | — | 264712 |
 | 42686 | califale | — | — | 234755 |
 | 42687 | califano | — | — | 161597 |
-| 42688 | califat | — | — | 22365 |
+| 42688 | califat | — | khilafah | 22365 |
 | 42689 | califats | — | — | 190471 |
-| 42690 | calife | — | — | 25085 |
+| 42690 | calife | — | khalifah | 25085 |
 | 42691 | califes | — | — | 57143 |
 | 42692 | california | — | — | 25086 |
 | 42693 | californian | — | — | 184431 |
@@ -2926,7 +2926,7 @@
 | 42914 | calor | — | — | 92090 |
 | 42915 | calore | — | — | 222054 |
 | 42916 | calori | — | — | 184433 |
-| 42917 | calorie | — | — | 57780 |
+| 42917 | calorie | — | kalori | 57780 |
 | 42918 | calories | — | — | 11335 |
 | 42919 | calorifique | — | — | 58484 |
 | 42920 | calorifiques | — | — | 144894 |
@@ -3015,7 +3015,7 @@
 | 43003 | calvinus | — | — | 210276 |
 | 43004 | calvisius | — | — | 291939 |
 | 43005 | calvisson | — | — | 125692 |
-| 43006 | calvitie | — | — | 32918 |
+| 43006 | calvitie | — | botak | 32918 |
 | 43007 | calvière | — | — | 237365 |
 | 43008 | calvo | — | — | 67971 |
 | 43009 | calvus | — | — | 170812 |
@@ -3062,7 +3062,7 @@
 | 43050 | camaldules | — | — | 143335 |
 | 43051 | camara | — | — | 26817 |
 | 43052 | camarade | — | kamerad | 7290 |
-| 43053 | camaraderie | — | — | 32920 |
+| 43053 | camaraderie | — | persahabatan | 32920 |
 | 43054 | camaraderies | — | — | 163417 |
 | 43055 | camarades | — | — | 4570 |
 | 43056 | camarasa | — | — | 219605 |
@@ -3120,7 +3120,7 @@
 | 43108 | cambium | — | — | 126998 |
 | 43109 | camblanes | — | — | 234760 |
 | 43110 | cambo | — | — | 76271 |
-| 43111 | cambodge | — | — | 12111 |
+| 43111 | cambodge | — | kamboja | 12111 |
 | 43112 | cambodgien | — | — | 43414 |
 | 43113 | cambodgienne | — | — | 51391 |
 | 43114 | cambodgiennes | — | — | 78926 |
@@ -3161,7 +3161,7 @@
 | 43149 | cambriolait | — | — | 279438 |
 | 43150 | cambriole | — | — | 91113 |
 | 43151 | cambriolent | — | — | 156477 |
-| 43152 | cambrioler | — | — | 31689 |
+| 43152 | cambrioler | — | rampok | 31689 |
 | 43153 | cambrioleur | — | — | 24752 |
 | 43154 | cambrioleurs | — | — | 29099 |
 | 43155 | cambrioleuse | — | — | 151436 |
@@ -3189,7 +3189,7 @@
 | 43177 | camdeborde | — | — | 180526 |
 | 43178 | camden | — | — | 37416 |
 | 43179 | camdessus | — | — | 138834 |
-| 43180 | came | — | — | 17327 |
+| 43180 | came | — | jung | 17327 |
 | 43181 | cameca | — | — | 298435 |
 | 43182 | cameco | — | — | 259047 |
 | 43183 | camel | — | — | 40816 |
@@ -3345,7 +3345,7 @@
 | 43333 | campage | — | — | 264718 |
 | 43334 | campagna | — | — | 76272 |
 | 43335 | campagnac | — | — | 178597 |
-| 43336 | campagnard | — | — | 41331 |
+| 43336 | campagnard | — | desa | 41331 |
 | 43337 | campagnarde | — | — | 55200 |
 | 43338 | campagnardes | — | — | 107719 |
 | 43339 | campagnards | — | — | 51392 |
@@ -3525,7 +3525,7 @@
 | 43513 | camélidés | — | — | 131271 |
 | 43514 | camélinat | — | — | 227081 |
 | 43515 | caméline | — | — | 224562 |
-| 43516 | caméléon | — | — | 25419 |
+| 43516 | caméléon | — | bunglon | 25419 |
 | 43517 | caméléons | — | — | 70387 |
 | 43518 | caméo | — | — | 70388 |
 | 43519 | caméos | — | — | 124306 |
@@ -3632,7 +3632,7 @@
 | 43620 | canards | — | — | 13104 |
 | 43621 | canardé | — | — | 210278 |
 | 43622 | canarelli | — | — | 176648 |
-| 43623 | canari | — | — | 42899 |
+| 43623 | canari | — | kenari | 42899 |
 | 43624 | canaria | — | — | 67976 |
 | 43625 | canarias | — | — | 159873 |
 | 43626 | canarie | — | — | 102988 |
@@ -3660,11 +3660,11 @@
 | 43648 | canavese | — | — | 201247 |
 | 43649 | canayens | — | — | 259049 |
 | 43650 | canayer | — | — | 201248 |
-| 43651 | canberra | — | — | 47333 |
+| 43651 | canberra | — | canberra | 47333 |
 | 43652 | canby | — | — | 210279 |
 | 43653 | canc | — | — | 242685 |
 | 43654 | cancale | — | — | 59945 |
-| 43655 | cancan | — | — | 55850 |
+| 43655 | cancan | — | gosip | 55850 |
 | 43656 | cancane | — | — | 219609 |
 | 43657 | cancaner | — | — | 208041 |
 | 43658 | cancans | — | — | 81552 |
@@ -3814,9 +3814,9 @@
 | 43802 | canestrini | — | — | 253422 |
 | 43803 | canet | — | — | 25778 |
 | 43804 | canete | — | — | 239998 |
-| 43805 | caneton | — | — | 95165 |
+| 43805 | caneton | — | itik | 95165 |
 | 43806 | canetons | — | — | 78010 |
-| 43807 | canette | — | — | 23037 |
+| 43807 | canette | — | kaleng | 23037 |
 | 43808 | canettes | — | — | 24046 |
 | 43809 | canetti | — | — | 84279 |
 | 43810 | caneva | — | — | 188368 |
@@ -3876,7 +3876,7 @@
 | 43864 | canisy | — | — | 151442 |
 | 43865 | canitie | — | — | 288796 |
 | 43866 | canitrot | — | — | 201252 |
-| 43867 | caniveau | — | — | 29910 |
+| 43867 | caniveau | — | got | 29910 |
 | 43868 | caniveaux | — | — | 66486 |
 | 43869 | canivet | — | — | 104148 |
 | 43870 | canivez | — | — | 259051 |
@@ -3915,7 +3915,7 @@
 | 43903 | cannelles | — | — | 295192 |
 | 43904 | cannelloni | — | — | 135746 |
 | 43905 | cannellonis | — | — | 140356 |
-| 43906 | cannelure | — | — | 93129 |
+| 43906 | cannelure | — | suling | 93129 |
 | 43907 | cannelures | — | — | 69587 |
 | 43908 | cannelé | — | — | 81553 |
 | 43909 | cannelée | — | — | 85166 |
@@ -3929,13 +3929,13 @@
 | 43917 | cannette | — | — | 55201 |
 | 43918 | cannettes | — | — | 61367 |
 | 43919 | cannibal | — | — | 78930 |
-| 43920 | cannibale | — | — | 36004 |
+| 43920 | cannibale | — | kanibal | 36004 |
 | 43921 | cannibales | — | — | 35555 |
 | 43922 | cannibalisation | — | — | 158185 |
 | 43923 | cannibalise | — | — | 208043 |
 | 43924 | cannibalisent | — | — | 250747 |
 | 43925 | cannibaliser | — | — | 117650 |
-| 43926 | cannibalisme | — | — | 35121 |
+| 43926 | cannibalisme | — | kanibalisme | 35121 |
 | 43927 | cannibalisé | — | — | 210281 |
 | 43928 | cannibals | — | — | 227083 |
 | 43929 | canning | — | — | 45626 |
@@ -4118,7 +4118,7 @@
 | 44106 | cantimpré | — | — | 167016 |
 | 44107 | cantin | — | — | 61370 |
 | 44108 | cantina | — | — | 76275 |
-| 44109 | cantine | — | — | 10472 |
+| 44109 | cantine | — | kantin | 10472 |
 | 44110 | cantines | — | — | 24754 |
 | 44111 | cantinflas | — | — | 194720 |
 | 44112 | cantini | — | — | 149724 |
@@ -4182,7 +4182,7 @@
 | 44170 | canudo | — | — | 214881 |
 | 44171 | canudos | — | — | 279452 |
 | 44172 | canuel | — | — | 82457 |
-| 44173 | canular | — | — | 22088 |
+| 44173 | canular | — | hoaks | 22088 |
 | 44174 | canulars | — | — | 50796 |
 | 44175 | canule | — | — | 71206 |
 | 44176 | canules | — | — | 129868 |
@@ -4277,7 +4277,7 @@
 | 44265 | capdevielle | — | — | 96228 |
 | 44266 | capdevila | — | — | 229590 |
 | 44267 | capdeville | — | — | 135750 |
-| 44268 | cape | — | — | 10287 |
+| 44268 | cape | — | tanjung | 10287 |
 | 44269 | capeau | — | — | 285670 |
 | 44270 | capeb | — | — | 92097 |
 | 44271 | capece | — | — | 270511 |
@@ -4323,7 +4323,7 @@
 | 44311 | capilaire | — | — | 270512 |
 | 44312 | capilano | — | — | 253424 |
 | 44313 | capilla | — | — | 174651 |
-| 44314 | capillaire | — | — | 21783 |
+| 44314 | capillaire | — | kapiler | 21783 |
 | 44315 | capillairement | — | — | 205772 |
 | 44316 | capillaires | — | — | 25780 |
 | 44317 | capillaria | — | — | 298446 |
@@ -4351,7 +4351,7 @@
 | 44339 | capitalisable | — | — | 234774 |
 | 44340 | capitalisables | — | — | 237376 |
 | 44341 | capitalisant | — | — | 80663 |
-| 44342 | capitalisation | — | — | 16777 |
+| 44342 | capitalisation | — | kapitalisasi | 16777 |
 | 44343 | capitalisations | — | — | 84281 |
 | 44344 | capitalise | — | — | 73616 |
 | 44345 | capitalisent | — | — | 143344 |
@@ -4360,7 +4360,7 @@
 | 44348 | capitalisme | — | kapitalisme | 7418 |
 | 44349 | capitalismes | — | — | 176655 |
 | 44350 | capitalist | — | — | 151444 |
-| 44351 | capitaliste | — | — | 11336 |
+| 44351 | capitaliste | — | kapitalis | 11336 |
 | 44352 | capitalistes | — | — | 17046 |
 | 44353 | capitalistique | — | — | 68742 |
 | 44354 | capitalistiques | — | — | 127004 |
@@ -4451,20 +4451,20 @@
 | 44439 | caponata | — | — | 282500 |
 | 44440 | capone | — | — | 35556 |
 | 44441 | caponnière | — | — | 199084 |
-| 44442 | caporal | — | — | 15046 |
+| 44442 | caporal | — | kopral | 15046 |
 | 44443 | caporale | — | — | 137301 |
 | 44444 | caporali | — | — | 227087 |
 | 44445 | caporalisme | — | — | 176656 |
 | 44446 | caporaux | — | — | 75399 |
 | 44447 | caporetto | — | — | 184445 |
 | 44448 | capos | — | — | 154693 |
-| 44449 | capot | — | — | 15538 |
+| 44449 | capot | — | kap | 15538 |
 | 44450 | capotage | — | — | 137302 |
 | 44451 | capotais | — | — | 245288 |
 | 44452 | capotait | — | — | 199085 |
 | 44453 | capote | — | — | 14608 |
 | 44454 | capotent | — | — | 186357 |
-| 44455 | capoter | — | — | 37906 |
+| 44455 | capoter | — | penyu | 37906 |
 | 44456 | capotes | — | — | 25781 |
 | 44457 | capots | — | — | 83360 |
 | 44458 | capoté | — | — | 55854 |
@@ -4521,7 +4521,7 @@
 | 44509 | caprica | — | — | 85168 |
 | 44510 | capricci | — | — | 229594 |
 | 44511 | capriccio | — | — | 122993 |
-| 44512 | caprice | — | — | 17815 |
+| 44512 | caprice | — | miring | 17815 |
 | 44513 | caprices | — | — | 18881 |
 | 44514 | capricieuse | — | — | 31241 |
 | 44515 | capricieusement | — | — | 276467 |
@@ -4557,7 +4557,7 @@
 | 44545 | capstone | — | — | 276469 |
 | 44546 | capsulaire | — | — | 176658 |
 | 44547 | capsulaires | — | — | 279455 |
-| 44548 | capsule | — | — | 10823 |
+| 44548 | capsule | — | kapsul | 10823 |
 | 44549 | capsules | — | — | 15793 |
 | 44550 | capt | — | — | 48451 |
 | 44551 | capt'ain | — | — | 210282 |
@@ -4648,9 +4648,9 @@
 | 44636 | capuano | — | — | 121613 |
 | 44637 | capuccino | — | — | 112582 |
 | 44638 | capuce | — | — | 240009 |
-| 44639 | capuche | — | — | 19116 |
+| 44639 | capuche | — | kap | 19116 |
 | 44640 | capuches | — | — | 84284 |
-| 44641 | capuchon | — | — | 29102 |
+| 44641 | capuchon | — | kap | 29102 |
 | 44642 | capuchons | — | — | 97306 |
 | 44643 | capucin | — | — | 42414 |
 | 44644 | capucine | — | — | 37907 |
@@ -4789,7 +4789,7 @@
 | 44777 | caradisiac | — | — | 217248 |
 | 44778 | caradoc | — | — | 154694 |
 | 44779 | carafa | — | — | 108948 |
-| 44780 | carafe | — | — | 35124 |
+| 44780 | carafe | — | kendi | 35124 |
 | 44781 | carafes | — | — | 78931 |
 | 44782 | caraffa | — | — | 141873 |
 | 44783 | carafon | — | — | 212582 |
@@ -4815,7 +4815,7 @@
 | 44803 | carambole | — | — | 131276 |
 | 44804 | caramboles | — | — | 285673 |
 | 44805 | carambouille | — | — | 291961 |
-| 44806 | caramel | — | — | 13292 |
+| 44806 | caramel | — | karamel | 13292 |
 | 44807 | caramella | — | — | 245294 |
 | 44808 | caramelo | — | — | 234778 |
 | 44809 | caramels | — | — | 63471 |
@@ -4848,7 +4848,7 @@
 | 44836 | carassin | — | — | 285674 |
 | 44837 | carassius | — | — | 253425 |
 | 44838 | carasso | — | — | 88161 |
-| 44839 | carat | — | — | 50798 |
+| 44839 | carat | — | karat | 50798 |
 | 44840 | carathéodory | — | — | 250759 |
 | 44841 | carati | — | — | 229597 |
 | 44842 | caratini | — | — | 232224 |
@@ -4964,7 +4964,7 @@
 | 44952 | carburait | — | — | 208050 |
 | 44953 | carburant | — | bahan bakar | 5862 |
 | 44954 | carburants | — | — | 17567 |
-| 44955 | carburateur | — | — | 38880 |
+| 44955 | carburateur | — | karburator | 38880 |
 | 44956 | carburateurs | — | — | 67979 |
 | 44957 | carburation | — | — | 84287 |
 | 44958 | carbure | — | — | 30772 |
@@ -5026,7 +5026,7 @@
 | 45014 | cardamome | — | — | 64987 |
 | 45015 | cardamomes | — | — | 270521 |
 | 45016 | cardamone | — | — | 180537 |
-| 45017 | cardan | — | — | 49591 |
+| 45017 | cardan | — | gimbal | 49591 |
 | 45018 | cardano | — | — | 186362 |
 | 45019 | cardans | — | — | 131280 |
 | 45020 | cardarelli | — | — | 282505 |
@@ -5035,7 +5035,7 @@
 | 45023 | cardassienne | — | — | 205777 |
 | 45024 | cardassiens | — | — | 188374 |
 | 45025 | cardboard | — | — | 84288 |
-| 45026 | carde | — | — | 80665 |
+| 45026 | carde | — | kartu | 80665 |
 | 45027 | cardell | — | — | 113885 |
 | 45028 | cardelli | — | — | 219620 |
 | 45029 | cardellini | — | — | 267550 |
@@ -5100,7 +5100,7 @@
 | 45088 | cardiothoracique | — | — | 234779 |
 | 45089 | cardiotonique | — | — | 288813 |
 | 45090 | cardiotoniques | — | — | 276474 |
-| 45091 | cardiovasculaire | — | — | 32922 |
+| 45091 | cardiovasculaire | — | kardiovaskular | 32922 |
 | 45092 | cardiovasculaires | — | — | 27911 |
 | 45093 | cardiovascular | — | — | 154695 |
 | 45094 | cardioversion | — | — | 219623 |
@@ -5154,7 +5154,7 @@
 | 45142 | carement | — | — | 222066 |
 | 45143 | caren | — | — | 165220 |
 | 45144 | carena | — | — | 196900 |
-| 45145 | carence | — | — | 15794 |
+| 45145 | carence | — | kekurangan | 15794 |
 | 45146 | carences | — | — | 21165 |
 | 45147 | carenco | — | — | 159888 |
 | 45148 | carency | — | — | 194724 |
@@ -5205,7 +5205,7 @@
 | 45193 | carf | — | — | 219626 |
 | 45194 | carfax | — | — | 149729 |
 | 45195 | carga | — | — | 270526 |
-| 45196 | cargaison | — | — | 16520 |
+| 45196 | cargaison | — | kargo | 16520 |
 | 45197 | cargaisons | — | — | 36948 |
 | 45198 | cargill | — | — | 79787 |
 | 45199 | carglass | — | — | 64989 |
@@ -5216,7 +5216,7 @@
 | 45204 | cargèse | — | — | 93136 |
 | 45205 | carhaix | — | — | 36006 |
 | 45206 | carhartt | — | — | 122999 |
-| 45207 | cari | — | — | 62114 |
+| 45207 | cari | — | kari | 62114 |
 | 45208 | caria | — | — | 196903 |
 | 45209 | carias | — | — | 253429 |
 | 45210 | cariatide | — | — | 168885 |
@@ -5240,9 +5240,9 @@
 | 45228 | caricaturales | — | — | 77158 |
 | 45229 | caricaturant | — | — | 83362 |
 | 45230 | caricaturaux | — | — | 59951 |
-| 45231 | caricature | — | — | 11908 |
+| 45231 | caricature | — | karikatur | 11908 |
 | 45232 | caricaturent | — | — | 132752 |
-| 45233 | caricaturer | — | — | 57790 |
+| 45233 | caricaturer | — | karikatur | 57790 |
 | 45234 | caricatures | — | — | 19118 |
 | 45235 | caricaturiste | — | — | 40819 |
 | 45236 | caricaturistes | — | — | 58489 |
@@ -5594,7 +5594,7 @@
 | 45582 | carotidienne | — | — | 148090 |
 | 45583 | carottage | — | — | 108957 |
 | 45584 | carottages | — | — | 134281 |
-| 45585 | carotte | — | — | 13294 |
+| 45585 | carotte | — | wortel | 13294 |
 | 45586 | carotter | — | — | 205782 |
 | 45587 | carottes | — | — | 11526 |
 | 45588 | carottier | — | — | 291973 |
@@ -5639,7 +5639,7 @@
 | 45627 | carpes | — | — | 45061 |
 | 45628 | carpet | — | — | 57793 |
 | 45629 | carpets | — | — | 149734 |
-| 45630 | carpette | — | — | 60677 |
+| 45630 | carpette | — | tikar | 60677 |
 | 45631 | carpettes | — | — | 115141 |
 | 45632 | carpi | — | — | 105311 |
 | 45633 | carpiagne | — | — | 208059 |
@@ -5776,7 +5776,7 @@
 | 45764 | carrossables | — | — | 113888 |
 | 45765 | carrossage | — | — | 151448 |
 | 45766 | carrosse | — | — | 27540 |
-| 45767 | carrosserie | — | — | 14364 |
+| 45767 | carrosserie | — | karoseri | 14364 |
 | 45768 | carrosseries | — | — | 52649 |
 | 45769 | carrosses | — | — | 67240 |
 | 45770 | carrossier | — | — | 50802 |
@@ -5842,7 +5842,7 @@
 | 45830 | carte | — | — | 685 |
 | 45831 | carteaux | — | — | 140364 |
 | 45832 | carteggio | — | — | 227100 |
-| 45833 | cartel | — | — | 14611 |
+| 45833 | cartel | — | kartel | 14611 |
 | 45834 | cartellier | — | — | 214891 |
 | 45835 | cartellisation | — | — | 270528 |
 | 45836 | cartels | — | — | 27541 |
@@ -5979,7 +5979,7 @@
 | 45967 | carzaniga | — | — | 273495 |
 | 45968 | carzou | — | — | 285680 |
 | 45969 | carème | — | — | 229611 |
-| 45970 | carène | — | — | 43420 |
+| 45970 | carène | — | karina | 43420 |
 | 45971 | carènes | — | — | 123005 |
 | 45972 | caré | — | — | 182464 |
 | 45973 | carélie | — | — | 91121 |
@@ -6240,7 +6240,7 @@
 | 46228 | cassereau | — | — | 261886 |
 | 46229 | casserez | — | — | 237393 |
 | 46230 | cassero | — | — | 295212 |
-| 46231 | casserole | — | — | 14835 |
+| 46231 | casserole | — | panci | 14835 |
 | 46232 | casseroles | — | — | 16778 |
 | 46233 | casserolier | — | — | 295213 |
 | 46234 | casserolle | — | — | 192592 |
@@ -6250,7 +6250,7 @@
 | 46238 | casses | — | — | 19120 |
 | 46239 | cassese | — | — | 273497 |
 | 46240 | casset | — | — | 201277 |
-| 46241 | cassette | — | — | 14365 |
+| 46241 | cassette | — | kaset | 14365 |
 | 46242 | cassettes | — | — | 23038 |
 | 46243 | casseur | — | — | 48454 |
 | 46244 | casseurs | — | — | 19121 |
@@ -6356,7 +6356,7 @@
 | 46344 | castañeda | — | — | 182468 |
 | 46345 | castaño | — | — | 217260 |
 | 46346 | castaños | — | — | 247966 |
-| 46347 | caste | — | — | 16018 |
+| 46347 | caste | — | kasta | 16018 |
 | 46348 | casteau | — | — | 151450 |
 | 46349 | casteele | — | — | 240023 |
 | 46350 | casteels | — | — | 232237 |
@@ -6676,7 +6676,7 @@
 | 46664 | catapultée | — | — | 205791 |
 | 46665 | catapultés | — | — | 174674 |
 | 46666 | cataract | — | — | 174675 |
-| 46667 | cataracte | — | — | 38882 |
+| 46667 | cataracte | — | katarak | 38882 |
 | 46668 | cataractes | — | — | 42905 |
 | 46669 | cataraqui | — | — | 201282 |
 | 46670 | catarella | — | — | 276488 |
@@ -6811,7 +6811,7 @@
 | 46799 | cathy | — | — | 18089 |
 | 46800 | cathèdre | — | — | 222081 |
 | 46801 | cathé | — | — | 93146 |
-| 46802 | cathédral | — | — | 81561 |
+| 46802 | cathédral | — | katedral | 81561 |
 | 46803 | cathédrale | — | katedral | 4833 |
 | 46804 | cathédrales | — | — | 21479 |
 | 46805 | cathédraux | — | — | 212600 |
@@ -7236,7 +7236,7 @@
 | 47224 | caver | — | — | 250774 |
 | 47225 | cavern | — | — | 161619 |
 | 47226 | caverna | — | — | 199109 |
-| 47227 | caverne | — | — | 16267 |
+| 47227 | caverne | — | gua | 16267 |
 | 47228 | cavernes | — | — | 21167 |
 | 47229 | caverneuse | — | — | 101874 |
 | 47230 | caverneuses | — | — | 210299 |
@@ -7271,7 +7271,7 @@
 | 47259 | cavitation | — | — | 94182 |
 | 47260 | cavite | — | — | 156496 |
 | 47261 | cavity | — | — | 224589 |
-| 47262 | cavité | — | — | 15541 |
+| 47262 | cavité | — | soket | 15541 |
 | 47263 | cavités | — | — | 17332 |
 | 47264 | cavo | — | — | 168905 |
 | 47265 | cavour | — | — | 51403 |
@@ -7767,7 +7767,7 @@
 | 47755 | cellulo | — | — | 180553 |
 | 47756 | celluloid | — | — | 224596 |
 | 47757 | cellulos | — | — | 237405 |
-| 47758 | cellulose | — | — | 27544 |
+| 47758 | cellulose | — | selulosa | 27544 |
 | 47759 | celluloses | — | — | 212615 |
 | 47760 | cellulosique | — | — | 112599 |
 | 47761 | cellulosiques | — | — | 128466 |
@@ -7782,7 +7782,7 @@
 | 47770 | cels | — | — | 124324 |
 | 47771 | celsa | — | — | 87183 |
 | 47772 | celse | — | — | 89144 |
-| 47773 | celsius | — | — | 30335 |
+| 47773 | celsius | — | celsius | 30335 |
 | 47774 | celso | — | — | 62800 |
 | 47775 | celsus | — | — | 134299 |
 | 47776 | celt | — | — | 125718 |
@@ -7851,9 +7851,9 @@
 | 47839 | cendre | — | abu | 22367 |
 | 47840 | cendres | — | — | 7294 |
 | 47841 | cendreux | — | — | 285707 |
-| 47842 | cendrier | — | — | 31695 |
+| 47842 | cendrier | — | asbak | 31695 |
 | 47843 | cendriers | — | — | 59963 |
-| 47844 | cendrillon | — | — | 18337 |
+| 47844 | cendrillon | — | cinderella | 18337 |
 | 47845 | cendrillons | — | — | 194742 |
 | 47846 | cendrine | — | — | 104159 |
 | 47847 | cendré | — | — | 42906 |
@@ -7965,11 +7965,11 @@
 | 47953 | centilitre | — | — | 217274 |
 | 47954 | centilitres | — | — | 95178 |
 | 47955 | centim | — | — | 214913 |
-| 47956 | centime | — | — | 16525 |
+| 47956 | centime | — | sen | 16525 |
 | 47957 | centimes | — | — | 8530 |
 | 47958 | centimetre | — | — | 212617 |
 | 47959 | centimetres | — | — | 127025 |
-| 47960 | centimètre | — | — | 21788 |
+| 47960 | centimètre | — | sentimeter | 21788 |
 | 47961 | centimètres | — | — | 7169 |
 | 47962 | centimétrique | — | — | 143366 |
 | 47963 | centimétriques | — | — | 201292 |
@@ -8244,7 +8244,7 @@
 | 48232 | ceris | — | — | 194745 |
 | 48233 | cerisaie | — | — | 92115 |
 | 48234 | cerisay | — | — | 273519 |
-| 48235 | cerise | — | — | 11167 |
+| 48235 | cerise | — | ceri | 11167 |
 | 48236 | cerises | — | — | 18609 |
 | 48237 | cerisier | — | — | 31247 |
 | 48238 | cerisiers | — | — | 35562 |
@@ -8263,7 +8263,7 @@
 | 48251 | cernan | — | — | 232256 |
 | 48252 | cernant | — | — | 125720 |
 | 48253 | cernay | — | — | 58495 |
-| 48254 | cerne | — | — | 42421 |
+| 48254 | cerne | — | lingkaran | 42421 |
 | 48255 | cerneau | — | — | 240037 |
 | 48256 | cerneaux | — | — | 149747 |
 | 48257 | cernent | — | — | 84300 |
@@ -8338,7 +8338,7 @@
 | 48326 | certificates | — | — | 199116 |
 | 48327 | certificateur | — | — | 94183 |
 | 48328 | certificateurs | — | — | 134301 |
-| 48329 | certification | — | — | 11910 |
+| 48329 | certification | — | pengesahan | 11910 |
 | 48330 | certifications | — | — | 25089 |
 | 48331 | certificative | — | — | 232257 |
 | 48332 | certificats | — | — | 12702 |
@@ -8674,7 +8674,7 @@
 | 48662 | chabasse | — | — | 282549 |
 | 48663 | chabat | — | — | 45636 |
 | 48664 | chabaud | — | — | 82473 |
-| 48665 | chabbat | — | — | 76293 |
+| 48665 | chabbat | — | sabat | 76293 |
 | 48666 | chabbert | — | — | 163452 |
 | 48667 | chabbi | — | — | 196935 |
 | 48668 | chabert | — | — | 46748 |
@@ -8809,7 +8809,7 @@
 | 48797 | chagriné | — | — | 86163 |
 | 48798 | chagrinée | — | — | 129890 |
 | 48799 | chagrinés | — | — | 214919 |
-| 48800 | chah | — | — | 46749 |
+| 48800 | chah | — | syah | 46749 |
 | 48801 | chahada | — | — | 135778 |
 | 48802 | chahbi | — | — | 217280 |
 | 48803 | chahdortt | — | — | 276516 |
@@ -8906,7 +8906,7 @@
 | 48894 | chakma | — | — | 279485 |
 | 48895 | chako | — | — | 292011 |
 | 48896 | chakotay | — | — | 127034 |
-| 48897 | chakra | — | — | 38886 |
+| 48897 | chakra | — | cakra | 38886 |
 | 48898 | chakrabarti | — | — | 219650 |
 | 48899 | chakrabarty | — | — | 245330 |
 | 48900 | chakram | — | — | 259091 |
@@ -8925,7 +8925,7 @@
 | 48913 | chalampé | — | — | 222095 |
 | 48914 | chalan | — | — | 295246 |
 | 48915 | chalancon | — | — | 227132 |
-| 48916 | chaland | — | — | 41892 |
+| 48916 | chaland | — | pelanggan | 41892 |
 | 48917 | chalande | — | — | 270562 |
 | 48918 | chalandise | — | — | 82474 |
 | 48919 | chalandon | — | — | 71213 |
@@ -8970,10 +8970,10 @@
 | 48958 | chalette | — | — | 168917 |
 | 48959 | chaleu | — | — | 259094 |
 | 48960 | chaleur | — | — | 2109 |
-| 48961 | chaleureuse | — | — | 22368 |
+| 48961 | chaleureuse | — | hangat | 22368 |
 | 48962 | chaleureusement | — | — | 21789 |
 | 48963 | chaleureuses | — | — | 46750 |
-| 48964 | chaleureux | — | — | 12116 |
+| 48964 | chaleureux | — | hangat | 12116 |
 | 48965 | chaleurs | — | — | 16780 |
 | 48966 | chaley | — | — | 234813 |
 | 48967 | chalezeule | — | — | 282553 |
@@ -9008,7 +9008,7 @@
 | 48996 | challenge | — | tantangan | 5131 |
 | 48997 | challengeant | — | — | 273528 |
 | 48998 | challenged | — | — | 253468 |
-| 48999 | challenger | — | — | 17571 |
+| 48999 | challenger | — | menantang | 17571 |
 | 49000 | challengers | — | — | 55864 |
 | 49001 | challenges | — | — | 17816 |
 | 49002 | challengeur | — | — | 256298 |
@@ -9086,8 +9086,8 @@
 | 49074 | chamallow | — | — | 78024 |
 | 49075 | chamallows | — | — | 85187 |
 | 49076 | chamalo | — | — | 298502 |
-| 49077 | chaman | — | — | 40316 |
-| 49078 | chamane | — | — | 52657 |
+| 49077 | chaman | — | dukun | 40316 |
+| 49078 | chamane | — | dukun | 52657 |
 | 49079 | chamanes | — | — | 94186 |
 | 49080 | chamanique | — | — | 78025 |
 | 49081 | chamaniques | — | — | 87185 |
@@ -9197,7 +9197,7 @@
 | 49185 | chambrun | — | — | 111388 |
 | 49186 | chambry | — | — | 123015 |
 | 49187 | chambré | — | — | 72011 |
-| 49188 | chambrée | — | — | 62124 |
+| 49188 | chambrée | — | barak | 62124 |
 | 49189 | chambrées | — | — | 105327 |
 | 49190 | chambrés | — | — | 180559 |
 | 49191 | chambure | — | — | 188407 |
@@ -9208,14 +9208,14 @@
 | 49196 | chambésy | — | — | 234816 |
 | 49197 | chamdo | — | — | 250789 |
 | 49198 | chame | — | — | 261914 |
-| 49199 | chameau | — | — | 19716 |
+| 49199 | chameau | — | unta | 19716 |
 | 49200 | chameaux | — | — | 27545 |
 | 49201 | chamechaude | — | — | 237417 |
 | 49202 | chameleon | — | — | 105328 |
 | 49203 | chamelet | — | — | 282557 |
 | 49204 | chamelier | — | — | 161631 |
 | 49205 | chameliers | — | — | 132782 |
-| 49206 | chamelle | — | — | 84302 |
+| 49206 | chamelle | — | unta | 84302 |
 | 49207 | chamelles | — | — | 182481 |
 | 49208 | chamerot | — | — | 214925 |
 | 49209 | chameroy | — | — | 98408 |
@@ -9408,7 +9408,7 @@
 | 49396 | chanceler | — | — | 100711 |
 | 49397 | chancelier | — | kanselir | 8531 |
 | 49398 | chanceliers | — | — | 78940 |
-| 49399 | chancelière | — | — | 29917 |
+| 49399 | chancelière | — | kanselir | 29917 |
 | 49400 | chancelle | — | — | 85189 |
 | 49401 | chancellent | — | — | 208083 |
 | 49402 | chancellerie | — | — | 18340 |
@@ -9438,7 +9438,7 @@
 | 49426 | chandeleur | — | — | 52022 |
 | 49427 | chandelier | — | — | 35565 |
 | 49428 | chandeliers | — | — | 45065 |
-| 49429 | chandelle | — | — | 17053 |
+| 49429 | chandelle | — | lilin | 17053 |
 | 49430 | chandelles | — | — | 26473 |
 | 49431 | chandernagor | — | — | 91130 |
 | 49432 | chandi | — | — | 270569 |
@@ -9572,7 +9572,7 @@
 | 49560 | chant'ouest | — | — | 285732 |
 | 49561 | chanta | — | — | 53259 |
 | 49562 | chantaco | — | — | 229640 |
-| 49563 | chantage | — | — | 11169 |
+| 49563 | chantage | — | pemerasan | 11169 |
 | 49564 | chantages | — | — | 83370 |
 | 49565 | chantai | — | — | 217283 |
 | 49566 | chantaient | — | — | 32930 |
@@ -9676,7 +9676,7 @@
 | 49664 | chaon | — | — | 203527 |
 | 49665 | chaos | — | — | 5441 |
 | 49666 | chaotic | — | — | 135785 |
-| 49667 | chaotique | — | — | 17572 |
+| 49667 | chaotique | — | berantakan | 17572 |
 | 49668 | chaotiques | — | — | 43426 |
 | 49669 | chaotix | — | — | 245339 |
 | 49670 | chaou | — | — | 250794 |
@@ -9734,7 +9734,7 @@
 | 49722 | chapelain | — | — | 34217 |
 | 49723 | chapelaine | — | — | 248003 |
 | 49724 | chapelains | — | — | 88179 |
-| 49725 | chapelet | — | — | 25785 |
+| 49725 | chapelet | — | rosario | 25785 |
 | 49726 | chapelets | — | — | 65001 |
 | 49727 | chapelier | — | — | 38406 |
 | 49728 | chapeliers | — | — | 105331 |
@@ -9764,7 +9764,7 @@
 | 49752 | chapier | — | — | 245340 |
 | 49753 | chapin | — | — | 93158 |
 | 49754 | chapiron | — | — | 143374 |
-| 49755 | chapiteau | — | — | 17817 |
+| 49755 | chapiteau | — | kapital | 17817 |
 | 49756 | chapiteaux | — | — | 23689 |
 | 49757 | chapitrage | — | — | 292020 |
 | 49758 | chapitre | — | — | 2207 |
@@ -9992,7 +9992,7 @@
 | 49980 | charhon | — | — | 267595 |
 | 49981 | chari | — | — | 59970 |
 | 49982 | chari'a | — | — | 234828 |
-| 49983 | charia | — | — | 16527 |
+| 49983 | charia | — | syariat | 16527 |
 | 49984 | charice | — | — | 267596 |
 | 49985 | chariclée | — | — | 222105 |
 | 49986 | charie | — | — | 167051 |
@@ -10001,7 +10001,7 @@
 | 49989 | charif | — | — | 113905 |
 | 49990 | charing | — | — | 110185 |
 | 49991 | charinus | — | — | 282564 |
-| 49992 | chariot | — | — | 12118 |
+| 49992 | chariot | — | kereta | 12118 |
 | 49993 | chariots | — | — | 19418 |
 | 49994 | chariotte | — | — | 285737 |
 | 49995 | charis | — | — | 165247 |
@@ -10164,7 +10164,7 @@
 | 50152 | charniere | — | — | 201306 |
 | 50153 | charniers | — | — | 62130 |
 | 50154 | charnizay | — | — | 224618 |
-| 50155 | charnière | — | — | 17055 |
+| 50155 | charnière | — | engsel | 17055 |
 | 50156 | charnières | — | — | 45639 |
 | 50157 | charnley | — | — | 256304 |
 | 50158 | charnock | — | — | 288865 |
@@ -10229,7 +10229,7 @@
 | 50217 | charretière | — | — | 128474 |
 | 50218 | charretières | — | — | 237425 |
 | 50219 | charreton | — | — | 153076 |
-| 50220 | charrette | — | — | 24421 |
+| 50220 | charrette | — | kereta | 24421 |
 | 50221 | charrettes | — | — | 45641 |
 | 50222 | charretées | — | — | 217289 |
 | 50223 | charreyron | — | — | 295259 |
@@ -10240,7 +10240,7 @@
 | 50228 | charriant | — | — | 112611 |
 | 50229 | charrie | — | — | 47346 |
 | 50230 | charrient | — | — | 98413 |
-| 50231 | charrier | — | — | 34703 |
+| 50231 | charrier | — | rusuk | 34703 |
 | 50232 | charries | — | — | 261922 |
 | 50233 | charrin | — | — | 153077 |
 | 50234 | charriot | — | — | 94189 |
@@ -10310,7 +10310,7 @@
 | 50298 | charybde | — | — | 77165 |
 | 50299 | charzat | — | — | 267601 |
 | 50300 | charès | — | — | 208087 |
-| 50301 | chas | — | — | 51409 |
+| 50301 | chas | — | mata | 51409 |
 | 50302 | chascun | — | — | 184481 |
 | 50303 | chase | — | — | 15544 |
 | 50304 | chasen | — | — | 174698 |
@@ -10601,7 +10601,7 @@
 | 50589 | chaudhuri | — | — | 276535 |
 | 50590 | chaudiere | — | — | 140384 |
 | 50591 | chaudieres | — | — | 212636 |
-| 50592 | chaudière | — | — | 10476 |
+| 50592 | chaudière | — | ember | 10476 |
 | 50593 | chaudières | — | — | 21790 |
 | 50594 | chaudoir | — | — | 167056 |
 | 50595 | chaudon | — | — | 156522 |
@@ -10717,7 +10717,7 @@
 | 50705 | chaussegros | — | — | 151472 |
 | 50706 | chaussent | — | — | 110190 |
 | 50707 | chaussepied | — | — | 288869 |
-| 50708 | chausser | — | — | 46193 |
+| 50708 | chausser | — | sepatu | 46193 |
 | 50709 | chausses | — | — | 66507 |
 | 50710 | chaussette | — | — | 20873 |
 | 50711 | chaussettes | — | — | 8532 |
@@ -10773,7 +10773,7 @@
 | 50761 | chauvot | — | — | 292029 |
 | 50762 | chauvy | — | — | 282574 |
 | 50763 | chauvé | — | — | 227148 |
-| 50764 | chaux | — | — | 12309 |
+| 50764 | chaux | — | kapur | 12309 |
 | 50765 | chauzy | — | — | 170851 |
 | 50766 | chav | — | — | 219668 |
 | 50767 | chava | — | — | 140385 |
@@ -10908,7 +10908,7 @@
 | 50896 | cheaper | — | — | 168932 |
 | 50897 | cheapo | — | — | 292031 |
 | 50898 | cheapside | — | — | 201310 |
-| 50899 | cheat | — | — | 50215 |
+| 50899 | cheat | — | selingkuh | 50215 |
 | 50900 | cheatcode | — | — | 282578 |
 | 50901 | cheater | — | — | 143381 |
 | 50902 | cheaters | — | — | 135795 |
@@ -10941,7 +10941,7 @@
 | 50929 | checke | — | — | 87193 |
 | 50930 | checked | — | — | 119019 |
 | 50931 | checkent | — | — | 292032 |
-| 50932 | checker | — | — | 36960 |
+| 50932 | checker | — | periksa | 36960 |
 | 50933 | checkers | — | — | 99522 |
 | 50934 | checkez | — | — | 95186 |
 | 50935 | checkin | — | — | 232279 |
@@ -11021,7 +11021,7 @@
 | 51009 | chehalis | — | — | 292033 |
 | 51010 | chei | — | — | 186409 |
 | 51011 | cheick | — | — | 53906 |
-| 51012 | cheik | — | — | 46194 |
+| 51012 | cheik | — | syekh | 46194 |
 | 51013 | cheika | — | — | 159914 |
 | 51014 | cheikh | — | — | 12120 |
 | 51015 | cheikha | — | — | 146494 |
@@ -11066,7 +11066,7 @@
 | 51054 | chelon | — | — | 214945 |
 | 51055 | chelone | — | — | 298519 |
 | 51056 | chelonia | — | — | 237431 |
-| 51057 | chelou | — | — | 16270 |
+| 51057 | chelou | — | mencurigakan | 16270 |
 | 51058 | cheloue | — | — | 98416 |
 | 51059 | cheloues | — | — | 143382 |
 | 51060 | chelous | — | — | 42427 |
@@ -11135,7 +11135,7 @@
 | 51123 | chemises | — | — | 11341 |
 | 51124 | chemisette | — | — | 71220 |
 | 51125 | chemisettes | — | — | 129899 |
-| 51126 | chemisier | — | — | 30338 |
+| 51126 | chemisier | — | blus | 30338 |
 | 51127 | chemisiers | — | — | 89152 |
 | 51128 | chemist | — | — | 201312 |
 | 51129 | chemistry | — | — | 68000 |
@@ -11281,7 +11281,7 @@
 | 51269 | chercheur | — | peneliti | 5748 |
 | 51270 | chercheure | — | — | 86168 |
 | 51271 | chercheurs | — | — | 2920 |
-| 51272 | chercheuse | — | — | 19719 |
+| 51272 | chercheuse | — | peneliti | 19719 |
 | 51273 | chercheuses | — | — | 53907 |
 | 51274 | cherchez | — | — | 4334 |
 | 51275 | cherchiez | — | — | 41896 |
@@ -11432,8 +11432,8 @@
 | 51420 | chevaleresque | — | — | 36015 |
 | 51421 | chevaleresques | — | — | 82479 |
 | 51422 | chevaleret | — | — | 154729 |
-| 51423 | chevalerie | — | — | 26826 |
-| 51424 | chevalet | — | — | 31699 |
+| 51423 | chevalerie | — | kepahlawanan | 26826 |
+| 51424 | chevalet | — | jembatan | 31699 |
 | 51425 | chevalets | — | — | 84308 |
 | 51426 | chevalier | — | ksatria | 3451 |
 | 51427 | chevaliers | — | — | 7170 |
@@ -11488,7 +11488,7 @@
 | 51476 | chevelu | — | — | 26477 |
 | 51477 | chevelue | — | — | 110194 |
 | 51478 | chevelues | — | — | 264793 |
-| 51479 | chevelure | — | — | 14836 |
+| 51479 | chevelure | — | rambut | 14836 |
 | 51480 | chevelures | — | — | 83377 |
 | 51481 | chevelus | — | — | 83378 |
 | 51482 | chevenement | — | — | 172756 |
@@ -11502,7 +11502,7 @@
 | 51490 | chevet | — | — | 11171 |
 | 51491 | chevetogne | — | — | 186416 |
 | 51492 | chevets | — | — | 108977 |
-| 51493 | cheveu | — | — | 15546 |
+| 51493 | cheveu | — | rambut | 15546 |
 | 51494 | cheveux | — | rambut | 1138 |
 | 51495 | chevignard | — | — | 264794 |
 | 51496 | chevignon | — | — | 143386 |
@@ -11609,7 +11609,7 @@
 | 51597 | chhhh | — | — | 264795 |
 | 51598 | chhht | — | — | 288877 |
 | 51599 | chhnang | — | — | 288878 |
-| 51600 | chi | — | — | 11172 |
+| 51600 | chi | — | qi | 11172 |
 | 51601 | chi'ite | — | — | 256322 |
 | 51602 | chi'ites | — | — | 240064 |
 | 51603 | chia | — | — | 49603 |
@@ -11714,7 +11714,7 @@
 | 51702 | chicha | — | — | 51410 |
 | 51703 | chicharito | — | — | 93167 |
 | 51704 | chichas | — | — | 149767 |
-| 51705 | chiche | — | — | 26828 |
+| 51705 | chiche | — | pelit | 26828 |
 | 51706 | chichement | — | — | 76306 |
 | 51707 | chichen | — | — | 148123 |
 | 51708 | chiches | — | — | 37915 |
@@ -11814,7 +11814,7 @@
 | 51802 | chiffes | — | — | 131299 |
 | 51803 | chifflet | — | — | 86170 |
 | 51804 | chiffoleau | — | — | 184489 |
-| 51805 | chiffon | — | — | 22370 |
+| 51805 | chiffon | — | lap | 22370 |
 | 51806 | chiffonnade | — | — | 234849 |
 | 51807 | chiffonnait | — | — | 232287 |
 | 51808 | chiffonne | — | — | 59974 |
@@ -11836,7 +11836,7 @@
 | 51824 | chiffrait | — | — | 100723 |
 | 51825 | chiffrant | — | — | 88190 |
 | 51826 | chiffre | — | — | 1896 |
-| 51827 | chiffrement | — | — | 22094 |
+| 51827 | chiffrement | — | enkripsi | 22094 |
 | 51828 | chiffrements | — | — | 224633 |
 | 51829 | chiffrent | — | — | 63482 |
 | 51830 | chiffrer | — | — | 24423 |
@@ -11979,7 +11979,7 @@
 | 51967 | chimiokines | — | — | 259119 |
 | 51968 | chimioprophylaxie | — | — | 282587 |
 | 51969 | chimios | — | — | 159917 |
-| 51970 | chimiothérapie | — | — | 24761 |
+| 51970 | chimiothérapie | — | kemoterapi | 24761 |
 | 51971 | chimiothérapies | — | — | 94195 |
 | 51972 | chimique | — | — | 4930 |
 | 51973 | chimiquement | — | — | 35131 |
@@ -11991,14 +11991,14 @@
 | 51979 | chimo | — | — | 237435 |
 | 51980 | chimoio | — | — | 279523 |
 | 51981 | chimp | — | — | 192624 |
-| 51982 | chimpanzé | — | — | 38893 |
+| 51982 | chimpanzé | — | simpanse | 38893 |
 | 51983 | chimpanzés | — | — | 32934 |
 | 51984 | chimu | — | — | 282588 |
 | 51985 | chimulus | — | — | 270583 |
 | 51986 | chimène | — | — | 52029 |
 | 51987 | chimère | — | — | 25093 |
 | 51988 | chimères | — | — | 29922 |
-| 51989 | chimérique | — | — | 55222 |
+| 51989 | chimérique | — | gila | 55222 |
 | 51990 | chimériques | — | — | 92122 |
 | 51991 | chimú | — | — | 298531 |
 | 51992 | chin | — | — | 29923 |
@@ -12109,7 +12109,7 @@
 | 52097 | chipping | — | — | 127049 |
 | 52098 | chippo | — | — | 224637 |
 | 52099 | chippy | — | — | 261943 |
-| 52100 | chips | — | — | 11173 |
+| 52100 | chips | — | keripik | 11173 |
 | 52101 | chipset | — | — | 72820 |
 | 52102 | chipsets | — | — | 129902 |
 | 52103 | chiptune | — | — | 182500 |
@@ -12287,7 +12287,7 @@
 | 52275 | chlorates | — | — | 210345 |
 | 52276 | chloration | — | — | 132796 |
 | 52277 | chlordécone | — | — | 65008 |
-| 52278 | chlore | — | — | 17819 |
+| 52278 | chlore | — | klorin | 17819 |
 | 52279 | chlorella | — | — | 167070 |
 | 52280 | chlorhexidine | — | — | 184495 |
 | 52281 | chlorhydrate | — | — | 68004 |
@@ -12321,7 +12321,7 @@
 | 52309 | chlorpromazine | — | — | 104174 |
 | 52310 | chlorpyrifos | — | — | 261949 |
 | 52311 | chlorpyriphos | — | — | 295286 |
-| 52312 | chlorure | — | — | 22371 |
+| 52312 | chlorure | — | klorida | 22371 |
 | 52313 | chlorures | — | — | 78952 |
 | 52314 | chloré | — | — | 105342 |
 | 52315 | chlorée | — | — | 95190 |
@@ -12552,7 +12552,7 @@
 | 52540 | chopant | — | — | 273569 |
 | 52541 | chopard | — | — | 64231 |
 | 52542 | chopart | — | — | 267622 |
-| 52543 | chope | — | — | 24424 |
+| 52543 | chope | — | mok | 24424 |
 | 52544 | chopent | — | — | 81576 |
 | 52545 | choper | — | — | 12905 |
 | 52546 | chopera | — | — | 261950 |
@@ -12649,7 +12649,7 @@
 | 52637 | chorégies | — | — | 113914 |
 | 52638 | chorégraphe | — | — | 18885 |
 | 52639 | chorégraphes | — | — | 46202 |
-| 52640 | chorégraphie | — | — | 18095 |
+| 52640 | chorégraphie | — | koreografi | 18095 |
 | 52641 | chorégraphier | — | — | 135808 |
 | 52642 | chorégraphies | — | — | 34224 |
 | 52643 | chorégraphique | — | — | 36477 |
@@ -12736,7 +12736,7 @@
 | 52724 | chouinard | — | — | 57169 |
 | 52725 | chouine | — | — | 75423 |
 | 52726 | chouinent | — | — | 137342 |
-| 52727 | chouiner | — | — | 53911 |
+| 52727 | chouiner | — | merengek | 53911 |
 | 52728 | chouineurs | — | — | 214965 |
 | 52729 | chouiné | — | — | 261952 |
 | 52730 | chouk | — | — | 253511 |
@@ -12786,7 +12786,7 @@
 | 52774 | chouy | — | — | 295290 |
 | 52775 | chouya | — | — | 199150 |
 | 52776 | chouzy | — | — | 250818 |
-| 52777 | chouïa | — | — | 65011 |
+| 52777 | chouïa | — | as | 65011 |
 | 52778 | chovet | — | — | 205839 |
 | 52779 | chow | — | — | 28704 |
 | 52780 | chowchilla | — | — | 285772 |
@@ -12893,7 +12893,7 @@
 | 52881 | christlichen | — | — | 159921 |
 | 52882 | christman | — | — | 259134 |
 | 52883 | christmann | — | — | 208104 |
-| 52884 | christmas | — | — | 26150 |
+| 52884 | christmas | — | natal | 26150 |
 | 52885 | christnacht | — | — | 270590 |
 | 52886 | christo | — | — | 44534 |
 | 52887 | christobal | — | — | 224643 |
@@ -12975,7 +12975,7 @@
 | 52963 | chromophore | — | — | 276561 |
 | 52964 | chromophores | — | — | 229667 |
 | 52965 | chromos | — | — | 151479 |
-| 52966 | chromosome | — | — | 33345 |
+| 52966 | chromosome | — | kromosom | 33345 |
 | 52967 | chromosomes | — | — | 25424 |
 | 52968 | chromosomique | — | — | 71222 |
 | 52969 | chromosomiques | — | — | 78030 |
@@ -13019,9 +13019,9 @@
 | 53007 | chronographia | — | — | 267627 |
 | 53008 | chronographie | — | — | 182505 |
 | 53009 | chronological | — | — | 222139 |
-| 53010 | chronologie | — | — | 11343 |
+| 53010 | chronologie | — | kronologi | 11343 |
 | 53011 | chronologies | — | — | 85201 |
-| 53012 | chronologique | — | — | 13109 |
+| 53012 | chronologique | — | kronologis | 13109 |
 | 53013 | chronologiquement | — | — | 37428 |
 | 53014 | chronologiques | — | — | 44535 |
 | 53015 | chronologiste | — | — | 298541 |
@@ -13050,7 +13050,7 @@
 | 53038 | chrys | — | — | 143396 |
 | 53039 | chrysacier | — | — | 237444 |
 | 53040 | chrysale | — | — | 253515 |
-| 53041 | chrysalide | — | — | 49017 |
+| 53041 | chrysalide | — | kepompong | 49017 |
 | 53042 | chrysalides | — | — | 82483 |
 | 53043 | chrysalis | — | — | 123035 |
 | 53044 | chrysanthemum | — | — | 182506 |
@@ -13272,7 +13272,7 @@
 | 53260 | chymiques | — | — | 224647 |
 | 53261 | chymotrypsine | — | — | 292059 |
 | 53262 | chyna | — | — | 97336 |
-| 53263 | chypre | — | — | 11720 |
+| 53263 | chypre | — | siprus | 11720 |
 | 53264 | chypriote | — | — | 36478 |
 | 53265 | chypriotes | — | — | 47907 |
 | 53266 | chyz | — | — | 237447 |
@@ -13282,7 +13282,7 @@
 | 53270 | châble | — | — | 240075 |
 | 53271 | châh | — | — | 158251 |
 | 53272 | châine | — | — | 256340 |
-| 53273 | châle | — | — | 32512 |
+| 53273 | châle | — | syal | 32512 |
 | 53274 | châles | — | — | 72823 |
 | 53275 | châlet | — | — | 128489 |
 | 53276 | châlets | — | — | 196968 |
@@ -13294,9 +13294,9 @@
 | 53282 | châlons | — | — | 19722 |
 | 53283 | châlus | — | — | 146508 |
 | 53284 | chân | — | — | 261961 |
-| 53285 | châsse | — | — | 46755 |
+| 53285 | châsse | — | pegangan | 46755 |
 | 53286 | châsses | — | — | 117705 |
-| 53287 | châssis | — | — | 11001 |
+| 53287 | châssis | — | sasis | 11001 |
 | 53288 | chât | — | — | 168947 |
 | 53289 | châtaigne | — | — | 43432 |
 | 53290 | châtaigner | — | — | 174716 |
@@ -13337,7 +13337,7 @@
 | 53325 | châteaux | — | — | 8987 |
 | 53326 | châtel | — | — | 33766 |
 | 53327 | châtelaillon | — | — | 111403 |
-| 53328 | châtelain | — | — | 25096 |
+| 53328 | châtelain | — | tuan | 25096 |
 | 53329 | châtelaine | — | — | 51412 |
 | 53330 | châtelaines | — | — | 229669 |
 | 53331 | châtelains | — | — | 64233 |
@@ -13468,7 +13468,7 @@
 | 53456 | chéri | — | — | 5967 |
 | 53457 | chérie | — | — | 4837 |
 | 53458 | chéries | — | — | 42917 |
-| 53459 | chérif | — | — | 32093 |
+| 53459 | chérif | — | syarif | 32093 |
 | 53460 | chérifa | — | — | 217311 |
 | 53461 | chérifien | — | — | 67267 |
 | 53462 | chérifienne | — | — | 132804 |
@@ -13521,7 +13521,7 @@
 | 53509 | chêne | — | ek | 8227 |
 | 53510 | chênedollé | — | — | 203559 |
 | 53511 | chênehutte | — | — | 279537 |
-| 53512 | chênes | — | — | 17820 |
+| 53512 | chênes | — | ek | 17820 |
 | 53513 | chênevert | — | — | 205844 |
 | 53514 | chênée | — | — | 143398 |
 | 53515 | chêque | — | — | 288898 |
@@ -13634,7 +13634,7 @@
 | 53622 | cicadelle | — | — | 119027 |
 | 53623 | cicadelles | — | — | 194782 |
 | 53624 | cicala | — | — | 227173 |
-| 53625 | cicatrice | — | — | 17060 |
+| 53625 | cicatrice | — | parut | 17060 |
 | 53626 | cicatrices | — | — | 14372 |
 | 53627 | cicatriciel | — | — | 90139 |
 | 53628 | cicatricielle | — | — | 176713 |
@@ -13647,7 +13647,7 @@
 | 53635 | cicatrisation | — | — | 30783 |
 | 53636 | cicatrise | — | — | 68008 |
 | 53637 | cicatrisent | — | — | 105349 |
-| 53638 | cicatriser | — | — | 46205 |
+| 53638 | cicatriser | — | parut | 46205 |
 | 53639 | cicatrisera | — | — | 212665 |
 | 53640 | cicatrises | — | — | 270598 |
 | 53641 | cicatrisé | — | — | 78957 |
@@ -13696,7 +13696,7 @@
 | 53684 | cicé | — | — | 119028 |
 | 53685 | cicéri | — | — | 288903 |
 | 53686 | cicéro | — | — | 240080 |
-| 53687 | cicéron | — | — | 23696 |
+| 53687 | cicéron | — | cicero | 23696 |
 | 53688 | cicérone | — | — | 208107 |
 | 53689 | cid | — | — | 26831 |
 | 53690 | cida | — | — | 212666 |
@@ -13782,7 +13782,7 @@
 | 53770 | cigars | — | — | 248043 |
 | 53771 | cigeo | — | — | 120296 |
 | 53772 | cigna | — | — | 219683 |
-| 53773 | cigogne | — | — | 37918 |
+| 53773 | cigogne | — | bangau | 37918 |
 | 53774 | cigognes | — | — | 45077 |
 | 53775 | cigoli | — | — | 270601 |
 | 53776 | cigref | — | — | 144928 |
@@ -13824,7 +13824,7 @@
 | 53812 | ciliés | — | — | 137348 |
 | 53813 | cilla | — | — | 103020 |
 | 53814 | cille | — | — | 141904 |
-| 53815 | ciller | — | — | 65779 |
+| 53815 | ciller | — | mengedipkan | 65779 |
 | 53816 | cillessen | — | — | 148132 |
 | 53817 | cillian | — | — | 98420 |
 | 53818 | cilly | — | — | 137349 |
@@ -13997,7 +13997,7 @@
 | 53985 | cintra | — | — | 113921 |
 | 53986 | cintrage | — | — | 115182 |
 | 53987 | cintrat | — | — | 192634 |
-| 53988 | cintre | — | — | 25789 |
+| 53988 | cintre | — | gantungan | 25789 |
 | 53989 | cintrer | — | — | 167081 |
 | 53990 | cintres | — | — | 48465 |
 | 53991 | cintré | — | — | 57811 |
@@ -14301,11 +14301,11 @@
 | 54289 | cisac | — | — | 264818 |
 | 54290 | cisaillage | — | — | 245388 |
 | 54291 | cisaillant | — | — | 276584 |
-| 54292 | cisaille | — | — | 72824 |
-| 54293 | cisaillement | — | — | 46757 |
+| 54292 | cisaille | — | memotong | 72824 |
+| 54293 | cisaillement | — | memotong | 46757 |
 | 54294 | cisaillements | — | — | 178664 |
 | 54295 | cisailler | — | — | 159928 |
-| 54296 | cisailles | — | — | 92128 |
+| 54296 | cisailles | — | memotong | 92128 |
 | 54297 | cisaillé | — | — | 174728 |
 | 54298 | cisaillée | — | — | 298550 |
 | 54299 | cisaillés | — | — | 273588 |
@@ -14317,7 +14317,7 @@
 | 54305 | cisco | — | — | 22708 |
 | 54306 | cise | — | — | 138880 |
 | 54307 | ciseau | — | — | 28315 |
-| 54308 | ciseaux | — | — | 14170 |
+| 54308 | ciseaux | — | gunting | 14170 |
 | 54309 | ciselage | — | — | 270604 |
 | 54310 | ciselant | — | — | 282613 |
 | 54311 | ciseler | — | — | 107754 |
@@ -14461,14 +14461,14 @@
 | 54449 | citronelle | — | — | 168956 |
 | 54450 | citronellol | — | — | 273589 |
 | 54451 | citronnade | — | — | 116446 |
-| 54452 | citronnelle | — | — | 56515 |
+| 54452 | citronnelle | — | serai | 56515 |
 | 54453 | citronnier | — | — | 78035 |
 | 54454 | citronniers | — | — | 80688 |
 | 54455 | citronné | — | — | 104180 |
 | 54456 | citronnée | — | — | 96263 |
 | 54457 | citronnées | — | — | 217321 |
 | 54458 | citrons | — | — | 29111 |
-| 54459 | citrouille | — | — | 26833 |
+| 54459 | citrouille | — | labu | 26833 |
 | 54460 | citrouilles | — | — | 43434 |
 | 54461 | citroën | — | — | 12517 |
 | 54462 | citrulline | — | — | 201335 |
@@ -14529,7 +14529,7 @@
 | 54517 | civet | — | — | 66515 |
 | 54518 | civets | — | — | 212677 |
 | 54519 | civetta | — | — | 292078 |
-| 54520 | civette | — | — | 89159 |
+| 54520 | civette | — | musang | 89159 |
 | 54521 | civettes | — | — | 172774 |
 | 54522 | civeyrac | — | — | 285788 |
 | 54523 | civi | — | — | 84314 |
@@ -14747,7 +14747,7 @@
 | 54735 | clamps | — | — | 222147 |
 | 54736 | clams | — | — | 107759 |
 | 54737 | clamse | — | — | 151497 |
-| 54738 | clamser | — | — | 92130 |
+| 54738 | clamser | — | menguak | 92130 |
 | 54739 | clamsé | — | — | 222148 |
 | 54740 | clamé | — | — | 57813 |
 | 54741 | clamée | — | — | 232315 |
@@ -14860,7 +14860,7 @@
 | 54848 | claridge | — | — | 91143 |
 | 54849 | clarifiant | — | — | 99535 |
 | 54850 | clarificateur | — | — | 285789 |
-| 54851 | clarification | — | — | 24765 |
+| 54851 | clarification | — | kliring | 24765 |
 | 54852 | clarifications | — | — | 62812 |
 | 54853 | clarifie | — | — | 43435 |
 | 54854 | clarifient | — | — | 123044 |
@@ -15082,7 +15082,7 @@
 | 55070 | clavaires | — | — | 298558 |
 | 55071 | clavairoly | — | — | 190569 |
 | 55072 | claval | — | — | 199176 |
-| 55073 | clavardage | — | — | 83387 |
+| 55073 | clavardage | — | obrolan | 83387 |
 | 55074 | clavarder | — | — | 199177 |
 | 55075 | clavaria | — | — | 264825 |
 | 55076 | clavata | — | — | 222153 |
@@ -15152,7 +15152,7 @@
 | 55140 | clca | — | — | 222155 |
 | 55141 | cle | — | — | 26151 |
 | 55142 | clea | — | — | 71230 |
-| 55143 | clean | — | — | 11722 |
+| 55143 | clean | — | bersih | 11722 |
 | 55144 | cleanance | — | — | 288919 |
 | 55145 | cleaner | — | — | 83388 |
 | 55146 | cleaners | — | — | 203575 |
@@ -15362,7 +15362,7 @@
 | 55350 | clignancourt | — | — | 54570 |
 | 55351 | clignant | — | — | 100729 |
 | 55352 | cligne | — | — | 53918 |
-| 55353 | clignement | — | — | 74536 |
+| 55353 | clignement | — | mengedipkan | 74536 |
 | 55354 | clignements | — | — | 141914 |
 | 55355 | clignent | — | — | 141915 |
 | 55356 | cligner | — | — | 54571 |
@@ -15381,7 +15381,7 @@
 | 55369 | clignotement | — | — | 106552 |
 | 55370 | clignotements | — | — | 205854 |
 | 55371 | clignotent | — | — | 69612 |
-| 55372 | clignoter | — | — | 65781 |
+| 55372 | clignoter | — | mengedipkan | 65781 |
 | 55373 | clignoté | — | — | 242783 |
 | 55374 | cligné | — | — | 72829 |
 | 55375 | cligès | — | — | 203578 |
@@ -15414,7 +15414,7 @@
 | 55402 | climatisées | — | — | 81584 |
 | 55403 | climatisés | — | — | 68013 |
 | 55404 | climato | — | — | 66518 |
-| 55405 | climatologie | — | — | 44538 |
+| 55405 | climatologie | — | klimatologi | 44538 |
 | 55406 | climatologique | — | — | 121661 |
 | 55407 | climatologiques | — | — | 81585 |
 | 55408 | climatologue | — | — | 58513 |
@@ -15562,7 +15562,7 @@
 | 55550 | cloc | — | — | 161664 |
 | 55551 | cloch | — | — | 279554 |
 | 55552 | clochait | — | — | 65784 |
-| 55553 | clochard | — | — | 23698 |
+| 55553 | clochard | — | gelandangan | 23698 |
 | 55554 | clocharde | — | — | 94204 |
 | 55555 | clochardes | — | — | 259156 |
 | 55556 | clochardisation | — | — | 192645 |
@@ -15640,7 +15640,7 @@
 | 55628 | cloots | — | — | 172780 |
 | 55629 | clop | — | — | 140412 |
 | 55630 | clopant | — | — | 156552 |
-| 55631 | clope | — | — | 12705 |
+| 55631 | clope | — | rokok | 12705 |
 | 55632 | cloper | — | — | 172781 |
 | 55633 | clopes | — | — | 17334 |
 | 55634 | clopidogrel | — | — | 199182 |
@@ -15707,7 +15707,7 @@
 | 55695 | clotures | — | — | 237471 |
 | 55696 | cloturé | — | — | 167089 |
 | 55697 | clotûre | — | — | 180592 |
-| 55698 | clou | — | — | 11915 |
+| 55698 | clou | — | paku | 11915 |
 | 55699 | cloua | — | — | 219695 |
 | 55700 | clouage | — | — | 172782 |
 | 55701 | clouait | — | — | 154750 |
@@ -16217,7 +16217,7 @@
 | 56205 | cocardière | — | — | 234895 |
 | 56206 | cocards | — | — | 267660 |
 | 56207 | cocas | — | — | 194800 |
-| 56208 | cocasse | — | — | 32097 |
+| 56208 | cocasse | — | kocak | 32097 |
 | 56209 | cocasserie | — | — | 140414 |
 | 56210 | cocasseries | — | — | 298574 |
 | 56211 | cocasses | — | — | 49613 |
@@ -16506,7 +16506,7 @@
 | 56494 | coercion | — | — | 224675 |
 | 56495 | coercitif | — | — | 61404 |
 | 56496 | coercitifs | — | — | 100733 |
-| 56497 | coercition | — | — | 36969 |
+| 56497 | coercition | — | paksaan | 36969 |
 | 56498 | coercitions | — | — | 279562 |
 | 56499 | coercitive | — | — | 60694 |
 | 56500 | coercitives | — | — | 55230 |
@@ -16642,7 +16642,7 @@
 | 56630 | cogne | — | — | 18617 |
 | 56631 | cognement | — | — | 229689 |
 | 56632 | cognent | — | — | 56521 |
-| 56633 | cogner | — | — | 19725 |
+| 56633 | cogner | — | pukul | 19725 |
 | 56634 | cognera | — | — | 217338 |
 | 56635 | cognes | — | — | 74542 |
 | 56636 | cognet | — | — | 128501 |
@@ -16677,7 +16677,7 @@
 | 56665 | cognos | — | — | 203592 |
 | 56666 | cogny | — | — | 163501 |
 | 56667 | cogné | — | — | 26481 |
-| 56668 | cognée | — | — | 50819 |
+| 56668 | cognée | — | kapak | 50819 |
 | 56669 | cognées | — | — | 212696 |
 | 56670 | cognés | — | — | 237482 |
 | 56671 | cogolin | — | — | 62815 |
@@ -16730,7 +16730,7 @@
 | 56718 | cohérant | — | — | 242793 |
 | 56719 | cohérence | — | — | 6691 |
 | 56720 | cohérences | — | — | 148153 |
-| 56721 | cohérent | — | — | 10660 |
+| 56721 | cohérent | — | konsisten | 10660 |
 | 56722 | cohérente | — | — | 13305 |
 | 56723 | cohérentes | — | — | 32515 |
 | 56724 | cohérents | — | — | 29932 |
@@ -16757,9 +16757,9 @@
 | 56745 | coiffante | — | — | 184519 |
 | 56746 | coiffants | — | — | 205866 |
 | 56747 | coiffard | — | — | 165292 |
-| 56748 | coiffe | — | — | 18618 |
+| 56748 | coiffe | — | kafan | 18618 |
 | 56749 | coiffent | — | — | 85214 |
-| 56750 | coiffer | — | — | 24431 |
+| 56750 | coiffer | — | sisir | 24431 |
 | 56751 | coiffera | — | — | 227203 |
 | 56752 | coiffes | — | — | 51419 |
 | 56753 | coiffeur | — | — | 11177 |
@@ -17009,7 +17009,7 @@
 | 56997 | collaborant | — | — | 47914 |
 | 56998 | collaborateur | — | kolaborator | 9640 |
 | 56999 | collaborateurs | — | — | 5750 |
-| 57000 | collaboratif | — | — | 24432 |
+| 57000 | collaboratif | — | kolaboratif | 24432 |
 | 57001 | collaboratifs | — | — | 47353 |
 | 57002 | collaboration | — | — | 2498 |
 | 57003 | collaborationnisme | — | — | 184520 |
@@ -17432,7 +17432,7 @@
 | 57420 | coloniale | — | — | 8683 |
 | 57421 | coloniales | — | — | 17339 |
 | 57422 | colonialism | — | — | 151504 |
-| 57423 | colonialisme | — | — | 20293 |
+| 57423 | colonialisme | — | kolonialisme | 20293 |
 | 57424 | colonialiste | — | — | 45082 |
 | 57425 | colonialistes | — | — | 59248 |
 | 57426 | colonialité | — | — | 273628 |
@@ -17493,7 +17493,7 @@
 | 57481 | coloraient | — | — | 282641 |
 | 57482 | colorait | — | — | 242804 |
 | 57483 | colorama | — | — | 250859 |
-| 57484 | colorant | — | — | 25103 |
+| 57484 | colorant | — | pewarna | 25103 |
 | 57485 | colorante | — | — | 117727 |
 | 57486 | colorantes | — | — | 112637 |
 | 57487 | colorants | — | — | 27552 |
@@ -17824,7 +17824,7 @@
 | 57812 | comblerait | — | — | 105367 |
 | 57813 | comblerez | — | — | 285815 |
 | 57814 | combleront | — | — | 127085 |
-| 57815 | combles | — | — | 25436 |
+| 57815 | combles | — | loteng | 25436 |
 | 57816 | combleux | — | — | 219717 |
 | 57817 | comblez | — | — | 87213 |
 | 57818 | comblons | — | — | 219718 |
@@ -17857,7 +17857,7 @@
 | 57845 | combustibilité | — | — | 298596 |
 | 57846 | combustible | — | — | 10832 |
 | 57847 | combustibles | — | — | 19422 |
-| 57848 | combustion | — | — | 10661 |
+| 57848 | combustion | — | pembakaran | 10661 |
 | 57849 | combustions | — | — | 109002 |
 | 57850 | comby | — | — | 132833 |
 | 57851 | comcast | — | — | 64243 |
@@ -17973,7 +17973,7 @@
 | 57961 | comixology | — | — | 182529 |
 | 57962 | comle | — | — | 115197 |
 | 57963 | comm | — | — | 11005 |
-| 57964 | comma | — | — | 59984 |
+| 57964 | comma | — | koma | 59984 |
 | 57965 | commagène | — | — | 194807 |
 | 57966 | commaille | — | — | 259180 |
 | 57967 | comman | — | — | 77187 |
@@ -18012,7 +18012,7 @@
 | 58000 | commandeurs | — | — | 65024 |
 | 58001 | commandez | — | — | 22379 |
 | 58002 | commandiez | — | — | 184524 |
-| 58003 | commanditaire | — | — | 24058 |
+| 58003 | commanditaire | — | sponsor | 24058 |
 | 58004 | commanditaires | — | — | 26484 |
 | 58005 | commandite | — | — | 38423 |
 | 58006 | commanditent | — | — | 259182 |
@@ -18022,7 +18022,7 @@
 | 58010 | commanditée | — | — | 69618 |
 | 58011 | commanditées | — | — | 120310 |
 | 58012 | commandités | — | — | 84325 |
-| 58013 | commando | — | — | 14376 |
+| 58013 | commando | — | komando | 14376 |
 | 58014 | commandons | — | — | 79825 |
 | 58015 | commandos | — | — | 25437 |
 | 58016 | commands | — | — | 158272 |
@@ -18161,7 +18161,7 @@
 | 58149 | commercants | — | — | 90155 |
 | 58150 | commerce | — | — | 942 |
 | 58151 | commercent | — | — | 110220 |
-| 58152 | commercer | — | — | 37436 |
+| 58152 | commercer | — | berdagang | 37436 |
 | 58153 | commerces | — | — | 5346 |
 | 58154 | commerci | — | — | 245420 |
 | 58155 | commercial | — | — | 2297 |
@@ -18178,7 +18178,7 @@
 | 58166 | commercialisations | — | — | 259184 |
 | 58167 | commercialise | — | — | 22380 |
 | 58168 | commercialisent | — | — | 65026 |
-| 58169 | commercialiser | — | — | 23054 |
+| 58169 | commercialiser | — | memasarkan | 23054 |
 | 58170 | commercialisera | — | — | 148162 |
 | 58171 | commercialiseront | — | — | 298599 |
 | 58172 | commercialisme | — | — | 282647 |
@@ -18209,7 +18209,7 @@
 | 58197 | commettaient | — | — | 79826 |
 | 58198 | commettais | — | — | 161676 |
 | 58199 | commettait | — | — | 65791 |
-| 58200 | commettant | — | — | 36026 |
+| 58200 | commettant | — | konstituen | 36026 |
 | 58201 | commettants | — | — | 90156 |
 | 58202 | commette | — | — | 57181 |
 | 58203 | commettent | — | — | 21484 |
@@ -18372,7 +18372,7 @@
 | 58360 | communicate | — | — | 176744 |
 | 58361 | communicateur | — | — | 49615 |
 | 58362 | communicateurs | — | — | 86184 |
-| 58363 | communicatif | — | — | 51423 |
+| 58363 | communicatif | — | viral | 51423 |
 | 58364 | communicatifs | — | — | 135835 |
 | 58365 | communicating | — | — | 279575 |
 | 58366 | communicatio | — | — | 298602 |
@@ -18453,7 +18453,7 @@
 | 58441 | commutativité | — | — | 178690 |
 | 58442 | commute | — | — | 100743 |
 | 58443 | commutent | — | — | 227220 |
-| 58444 | commuter | — | — | 89168 |
+| 58444 | commuter | — | mengalihkan | 89168 |
 | 58445 | commuters | — | — | 298603 |
 | 58446 | commuté | — | — | 121674 |
 | 58447 | commutée | — | — | 203609 |
@@ -18462,7 +18462,7 @@
 | 58450 | commuée | — | — | 60704 |
 | 58451 | commuées | — | — | 161680 |
 | 58452 | commynes | — | — | 105371 |
-| 58453 | commère | — | — | 45086 |
+| 58453 | commère | — | cepu | 45086 |
 | 58454 | commères | — | — | 53279 |
 | 58455 | commé | — | — | 203610 |
 | 58456 | commémoraient | — | — | 229703 |
@@ -18477,7 +18477,7 @@
 | 58465 | commémoratives | — | — | 50235 |
 | 58466 | commémore | — | — | 33349 |
 | 58467 | commémorent | — | — | 72036 |
-| 58468 | commémorer | — | — | 23361 |
+| 58468 | commémorer | — | memperingati | 23361 |
 | 58469 | commémorera | — | — | 180609 |
 | 58470 | commémorons | — | — | 117732 |
 | 58471 | commémoré | — | — | 58521 |
@@ -18650,7 +18650,7 @@
 | 58638 | comparée | — | — | 12122 |
 | 58639 | comparées | — | — | 27931 |
 | 58640 | comparés | — | — | 21177 |
-| 58641 | compas | — | — | 22715 |
+| 58641 | compas | — | jangka | 22715 |
 | 58642 | compass | — | — | 68774 |
 | 58643 | compassion | — | — | 8387 |
 | 58644 | compassionate | — | — | 267683 |
@@ -18662,7 +18662,7 @@
 | 58650 | compat | — | — | 250873 |
 | 58651 | compati | — | — | 134345 |
 | 58652 | compatibility | — | — | 205880 |
-| 58653 | compatibilité | — | — | 18347 |
+| 58653 | compatibilité | — | kompatibilitas | 18347 |
 | 58654 | compatibilités | — | — | 98437 |
 | 58655 | compatible | — | — | 7174 |
 | 58656 | compatibles | — | — | 12522 |
@@ -18751,7 +18751,7 @@
 | 58739 | compilant | — | — | 68025 |
 | 58740 | compilateur | — | — | 41350 |
 | 58741 | compilateurs | — | — | 68775 |
-| 58742 | compilation | — | — | 11181 |
+| 58742 | compilation | — | kompilasi | 11181 |
 | 58743 | compilations | — | — | 39840 |
 | 58744 | compile | — | — | 32946 |
 | 58745 | compiled | — | — | 159953 |
@@ -18847,7 +18847,7 @@
 | 58835 | compliance | — | — | 67282 |
 | 58836 | compliant | — | — | 153123 |
 | 58837 | complicated | — | — | 107779 |
-| 58838 | complication | — | — | 24059 |
+| 58838 | complication | — | komplikasi | 24059 |
 | 58839 | complications | — | — | 10662 |
 | 58840 | complice | — | kaki tangan | 7175 |
 | 58841 | complices | — | — | 9467 |
@@ -18897,7 +18897,7 @@
 | 58885 | complotant | — | — | 163516 |
 | 58886 | complote | — | — | 59987 |
 | 58887 | complotent | — | — | 71240 |
-| 58888 | comploter | — | — | 54581 |
+| 58888 | comploter | — | alur | 54581 |
 | 58889 | comploteur | — | — | 138901 |
 | 58890 | comploteurs | — | — | 78049 |
 | 58891 | complotez | — | — | 256385 |
@@ -18956,7 +18956,7 @@
 | 58944 | complétions | — | — | 264861 |
 | 58945 | complétive | — | — | 176749 |
 | 58946 | complétons | — | — | 110225 |
-| 58947 | complétude | — | — | 65029 |
+| 58947 | complétude | — | kelengkapan | 65029 |
 | 58948 | complétèrent | — | — | 180613 |
 | 58949 | complété | — | — | 9145 |
 | 58950 | complétée | — | — | 15059 |
@@ -18979,7 +18979,7 @@
 | 58967 | comportant | — | — | 9810 |
 | 58968 | comporte | — | — | 3378 |
 | 58969 | comportement | — | — | 1937 |
-| 58970 | comportemental | — | — | 52047 |
+| 58970 | comportemental | — | perilaku | 52047 |
 | 58971 | comportementale | — | — | 30349 |
 | 58972 | comportementales | — | — | 37932 |
 | 58973 | comportementalisme | — | — | 180614 |
@@ -19008,7 +19008,7 @@
 | 58996 | composais | — | — | 146547 |
 | 58997 | composait | — | — | 24768 |
 | 58998 | composant | — | — | 9303 |
-| 58999 | composante | — | — | 10488 |
+| 58999 | composante | — | fakultas | 10488 |
 | 59000 | composantes | — | — | 9304 |
 | 59001 | composants | — | — | 8388 |
 | 59002 | compose | — | — | 5236 |
@@ -19042,7 +19042,7 @@
 | 59030 | compositrices | — | — | 135839 |
 | 59031 | compositum | — | — | 248087 |
 | 59032 | composons | — | — | 149798 |
-| 59033 | compost | — | — | 25104 |
+| 59033 | compost | — | kompos | 25104 |
 | 59034 | compostable | — | — | 127094 |
 | 59035 | compostables | — | — | 89172 |
 | 59036 | compostage | — | — | 35585 |
@@ -19119,10 +19119,10 @@
 | 59107 | compress | — | — | 264863 |
 | 59108 | compressa | — | — | 159957 |
 | 59109 | compressant | — | — | 188474 |
-| 59110 | compresse | — | — | 43444 |
+| 59110 | compresse | — | kompres | 43444 |
 | 59111 | compressed | — | — | 203613 |
 | 59112 | compressent | — | — | 203614 |
-| 59113 | compresser | — | — | 57183 |
+| 59113 | compresser | — | kompres | 57183 |
 | 59114 | compresses | — | — | 43984 |
 | 59115 | compresseur | — | — | 21180 |
 | 59116 | compresseurs | — | — | 44541 |
@@ -19131,7 +19131,7 @@
 | 59119 | compressibles | — | — | 125773 |
 | 59120 | compressif | — | — | 119056 |
 | 59121 | compressifs | — | — | 199200 |
-| 59122 | compression | — | — | 11535 |
+| 59122 | compression | — | kompresi | 11535 |
 | 59123 | compressions | — | — | 37439 |
 | 59124 | compressive | — | — | 180615 |
 | 59125 | compressor | — | — | 212710 |
@@ -19145,7 +19145,7 @@
 | 59133 | comprimant | — | — | 104205 |
 | 59134 | comprime | — | — | 55879 |
 | 59135 | compriment | — | — | 138904 |
-| 59136 | comprimer | — | — | 52673 |
+| 59136 | comprimer | — | remas | 52673 |
 | 59137 | comprimes | — | — | 184529 |
 | 59138 | comprimez | — | — | 264864 |
 | 59139 | comprimé | — | — | 15312 |
@@ -19173,7 +19173,7 @@
 | 59161 | compromettra | — | — | 131345 |
 | 59162 | compromettraient | — | — | 199201 |
 | 59163 | compromettrait | — | — | 74552 |
-| 59164 | compromettre | — | — | 14379 |
+| 59164 | compromettre | — | kompromi | 14379 |
 | 59165 | compromettront | — | — | 256386 |
 | 59166 | compromis | — | kompromi | 4338 |
 | 59167 | compromise | — | — | 21488 |
@@ -19184,7 +19184,7 @@
 | 59172 | compromit | — | — | 237504 |
 | 59173 | compréhensible | — | — | 12123 |
 | 59174 | compréhensibles | — | — | 36974 |
-| 59175 | compréhensif | — | — | 28716 |
+| 59175 | compréhensif | — | pengertian | 28716 |
 | 59176 | compréhensifs | — | — | 47359 |
 | 59177 | compréhension | — | — | 4339 |
 | 59178 | compréhensions | — | — | 97359 |
@@ -19213,7 +19213,7 @@
 | 59201 | comptable | — | akuntan | 6381 |
 | 59202 | comptablement | — | — | 131346 |
 | 59203 | comptables | — | — | 11536 |
-| 59204 | comptage | — | — | 22716 |
+| 59204 | comptage | — | komputasi | 22716 |
 | 59205 | comptages | — | — | 66526 |
 | 59206 | comptai | — | — | 182535 |
 | 59207 | comptaient | — | — | 19728 |
@@ -19305,7 +19305,7 @@
 | 59293 | compétions | — | — | 167106 |
 | 59294 | compétiteur | — | — | 33775 |
 | 59295 | compétiteurs | — | — | 26486 |
-| 59296 | compétitif | — | — | 13112 |
+| 59296 | compétitif | — | kompetitif | 13112 |
 | 59297 | compétitifs | — | — | 19132 |
 | 59298 | compétition | — | — | 1856 |
 | 59299 | compétitionne | — | — | 212712 |
@@ -19370,7 +19370,7 @@
 | 59358 | comyn | — | — | 208149 |
 | 59359 | comère | — | — | 240118 |
 | 59360 | comères | — | — | 250877 |
-| 59361 | comète | — | — | 12707 |
+| 59361 | comète | — | komet | 12707 |
 | 59362 | comètes | — | — | 26156 |
 | 59363 | comé | — | — | 153124 |
 | 59364 | comédia | — | — | 138907 |
@@ -19432,7 +19432,7 @@
 | 59420 | concassés | — | — | 106565 |
 | 59421 | concaténation | — | — | 107784 |
 | 59422 | concaténer | — | — | 229708 |
-| 59423 | concave | — | — | 39843 |
+| 59423 | concave | — | cekung | 39843 |
 | 59424 | concaves | — | — | 71241 |
 | 59425 | concavité | — | — | 119057 |
 | 59426 | conccurence | — | — | 224693 |
@@ -19457,7 +19457,7 @@
 | 59445 | concentrait | — | — | 47362 |
 | 59446 | concentrant | — | — | 24061 |
 | 59447 | concentrate | — | — | 240120 |
-| 59448 | concentrateur | — | — | 90163 |
+| 59448 | concentrateur | — | hub | 90163 |
 | 59449 | concentrateurs | — | — | 154770 |
 | 59450 | concentration | — | konsentrasi | 3597 |
 | 59451 | concentrationnaire | — | — | 73663 |
@@ -19509,7 +19509,7 @@
 | 59497 | conceptualisée | — | — | 144953 |
 | 59498 | conceptualisés | — | — | 279582 |
 | 59499 | conceptualité | — | — | 253578 |
-| 59500 | conceptuel | — | — | 26487 |
+| 59500 | conceptuel | — | konseptual | 26487 |
 | 59501 | conceptuelle | — | — | 35587 |
 | 59502 | conceptuellement | — | — | 77189 |
 | 59503 | conceptuelles | — | — | 57184 |
@@ -19563,7 +19563,7 @@
 | 59551 | concerto | — | — | 20297 |
 | 59552 | concertos | — | — | 45662 |
 | 59553 | concerts | — | — | 4060 |
-| 59554 | concerté | — | — | 37935 |
+| 59554 | concerté | — | sengaja | 37935 |
 | 59555 | concertée | — | — | 30794 |
 | 59556 | concertées | — | — | 63496 |
 | 59557 | concertés | — | — | 57826 |
@@ -19668,7 +19668,7 @@
 | 59656 | concluaient | — | — | 91163 |
 | 59657 | concluais | — | — | 180618 |
 | 59658 | concluait | — | — | 31705 |
-| 59659 | concluant | — | — | 18893 |
+| 59659 | concluant | — | memadai | 18893 |
 | 59660 | concluante | — | — | 37442 |
 | 59661 | concluantes | — | — | 53282 |
 | 59662 | concluants | — | — | 38428 |
@@ -19810,7 +19810,7 @@
 | 59798 | concubin | — | — | 60707 |
 | 59799 | concubinage | — | — | 42443 |
 | 59800 | concubinages | — | — | 245431 |
-| 59801 | concubine | — | — | 35588 |
+| 59801 | concubine | — | selir | 35588 |
 | 59802 | concubines | — | — | 55237 |
 | 59803 | concubins | — | — | 80704 |
 | 59804 | concue | — | — | 131350 |
@@ -19991,9 +19991,9 @@
 | 59979 | condoleances | — | — | 170886 |
 | 59980 | condoleeza | — | — | 240126 |
 | 59981 | condoleezza | — | — | 95214 |
-| 59982 | condoléance | — | — | 99555 |
+| 59982 | condoléance | — | simpati | 99555 |
 | 59983 | condoléances | — | — | 11348 |
-| 59984 | condom | — | — | 36488 |
+| 59984 | condom | — | kondom | 36488 |
 | 59985 | condominas | — | — | 240127 |
 | 59986 | condominium | — | — | 66528 |
 | 59987 | condominiums | — | — | 99556 |

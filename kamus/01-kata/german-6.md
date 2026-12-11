@@ -58,7 +58,7 @@
 | 100046 | coris | — | — | 569061 |
 | 100047 | corium | — | — | 224084 |
 | 100048 | coriums | — | — | 540040 |
-| 100049 | cork | — | — | 60059 |
+| 100049 | cork | — | gabus | 60059 |
 | 100050 | corker | — | — | 252240 |
 | 100051 | corks | — | — | 591739 |
 | 100052 | corkscrew | — | — | 512350 |
@@ -723,9 +723,9 @@
 | 100711 | countrysängerin | — | — | 341022 |
 | 100712 | countrywide | — | — | 327875 |
 | 100713 | counts | — | — | 137506 |
-| 100714 | county | — | — | 11977 |
+| 100714 | county | — | kabupaten | 11977 |
 | 100715 | countys | — | — | 145348 |
-| 100716 | coup | — | — | 16289 |
+| 100716 | coup | — | kudeta | 16289 |
 | 100717 | coupable | — | — | 449454 |
 | 100718 | coupe | — | — | 32743 |
 | 100719 | couper | — | — | 311110 |
@@ -748,7 +748,7 @@
 | 100736 | coupé | — | — | 20725 |
 | 100737 | coupés | — | — | 73855 |
 | 100738 | cour | — | — | 61825 |
-| 100739 | courage | — | — | 22154 |
+| 100739 | courage | — | keberanian | 22154 |
 | 100740 | courageous | — | — | 492514 |
 | 100741 | couragiert | — | — | 111106 |
 | 100742 | couragierte | — | — | 101805 |
@@ -825,7 +825,7 @@
 | 100813 | couscous | — | — | 53235 |
 | 100814 | cousin | — | sepupu | 9137 |
 | 100815 | cousinchen | — | — | 218079 |
-| 100816 | cousine | — | — | 10948 |
+| 100816 | cousine | — | sepupu | 10948 |
 | 100817 | cousinen | — | — | 42116 |
 | 100818 | cousins | — | — | 22552 |
 | 100819 | cousteau | — | — | 126307 |
@@ -2923,7 +2923,7 @@
 | 102911 | cäcilienverein | — | — | 364151 |
 | 102912 | cäcilienvereins | — | — | 449476 |
 | 102913 | cämmerer | — | — | 364152 |
-| 102914 | cäsar | — | — | 18744 |
+| 102914 | cäsar | — | caesar | 18744 |
 | 102915 | cäsarea | — | — | 218096 |
 | 102916 | cäsaren | — | — | 193386 |
 | 102917 | cäsarismus | — | — | 584026 |
@@ -3109,7 +3109,7 @@
 | 103097 | dachbegrünungen | — | — | 437741 |
 | 103098 | dachbereich | — | — | 147320 |
 | 103099 | dachbinder | — | — | 354880 |
-| 103100 | dachboden | — | — | 16858 |
+| 103100 | dachboden | — | loteng | 16858 |
 | 103101 | dachbodens | — | — | 218098 |
 | 103102 | dachbox | — | — | 114310 |
 | 103103 | dachboxen | — | — | 455366 |
@@ -3156,7 +3156,7 @@
 | 103144 | dachgauben | — | — | 155711 |
 | 103145 | dachgebälk | — | — | 265688 |
 | 103146 | dachgepäckträger | — | — | 162250 |
-| 103147 | dachgeschoss | — | — | 18745 |
+| 103147 | dachgeschoss | — | loteng | 18745 |
 | 103148 | dachgeschossausbau | — | — | 364156 |
 | 103149 | dachgeschossbewohner | — | — | 455367 |
 | 103150 | dachgeschosse | — | — | 239400 |
@@ -3214,7 +3214,7 @@
 | 103202 | dachreparatur | — | — | 332226 |
 | 103203 | dachreparaturen | — | — | 599379 |
 | 103204 | dachrestaurant | — | — | 467507 |
-| 103205 | dachrinne | — | — | 86843 |
+| 103205 | dachrinne | — | talang | 86843 |
 | 103206 | dachrinnen | — | — | 104831 |
 | 103207 | dachräume | — | — | 540082 |
 | 103208 | dachräumen | — | — | 554361 |
@@ -3264,7 +3264,7 @@
 | 103252 | dachstühle | — | — | 143319 |
 | 103253 | dachstühlen | — | — | 345580 |
 | 103254 | dachsysteme | — | — | 561666 |
-| 103255 | dacht | — | — | 22929 |
+| 103255 | dacht | — | sumbu | 22929 |
 | 103256 | dachte | — | — | 623 |
 | 103257 | dachteil | — | — | 455369 |
 | 103258 | dachteile | — | — | 415152 |
@@ -3982,7 +3982,7 @@
 | 103970 | damasio | — | — | 287592 |
 | 103971 | damaskinos | — | — | 437751 |
 | 103972 | damaskios | — | — | 437752 |
-| 103973 | damaskus | — | — | 14717 |
+| 103973 | damaskus | — | damaskus | 14717 |
 | 103974 | damaskuserlebnis | — | — | 599387 |
 | 103975 | damaso | — | — | 378769 |
 | 103976 | damast | — | — | 109545 |
@@ -5705,7 +5705,7 @@
 | 105693 | datensammlern | — | — | 540118 |
 | 105694 | datensammlung | — | — | 53238 |
 | 105695 | datensammlungen | — | — | 141374 |
-| 105696 | datensatz | — | — | 32746 |
+| 105696 | datensatz | — | rekor | 32746 |
 | 105697 | datensatzes | — | — | 139397 |
 | 105698 | datenschatz | — | — | 378781 |
 | 105699 | datenschleuder | — | — | 525970 |
@@ -5903,7 +5903,7 @@
 | 105891 | datierten | — | — | 59148 |
 | 105892 | datierter | — | — | 233187 |
 | 105893 | datiertes | — | — | 236396 |
-| 105894 | datierung | — | — | 15243 |
+| 105894 | datierung | — | penanggalan | 15243 |
 | 105895 | datierungen | — | — | 90726 |
 | 105896 | datierungsmethoden | — | — | 479796 |
 | 105897 | datin | — | — | 388797 |
@@ -6754,7 +6754,7 @@
 | 106742 | debattierclub | — | — | 157856 |
 | 106743 | debattierclubs | — | — | 323685 |
 | 106744 | debattiere | — | — | 420708 |
-| 106745 | debattieren | — | — | 33784 |
+| 106745 | debattieren | — | debat | 33784 |
 | 106746 | debattierens | — | — | 561702 |
 | 106747 | debattierer | — | — | 461398 |
 | 106748 | debattierklub | — | — | 283817 |
@@ -6923,7 +6923,7 @@
 | 106911 | dechamps | — | — | 327912 |
 | 106912 | dechanei | — | — | 576491 |
 | 106913 | dechangeman | — | — | 393857 |
-| 106914 | dechant | — | — | 47728 |
+| 106914 | dechant | — | dekan | 47728 |
 | 106915 | dechanten | — | — | 133674 |
 | 106916 | dechbetten | — | — | 499129 |
 | 106917 | dechema | — | — | 147335 |
@@ -7063,7 +7063,7 @@
 | 107051 | decklagen | — | — | 533201 |
 | 107052 | deckmantel | — | — | 28404 |
 | 107053 | deckmäntelchen | — | — | 168998 |
-| 107054 | deckname | — | — | 60936 |
+| 107054 | deckname | — | alias | 60936 |
 | 107055 | decknamen | — | — | 40791 |
 | 107056 | deckoffizier | — | — | 499133 |
 | 107057 | deckoffiziere | — | — | 547453 |
@@ -7478,7 +7478,7 @@
 | 107466 | defiziente | — | — | 614936 |
 | 107467 | defizienten | — | — | 359477 |
 | 107468 | defizienz | — | — | 336630 |
-| 107469 | defizit | — | — | 16566 |
+| 107469 | defizit | — | defisit | 16566 |
 | 107470 | defizitabbau | — | — | 547459 |
 | 107471 | defizite | — | — | 15750 |
 | 107472 | defiziten | — | — | 60937 |
@@ -7689,7 +7689,7 @@
 | 107677 | dehmer | — | — | 364192 |
 | 107678 | dehms | — | — | 455411 |
 | 107679 | dehn | — | — | 65649 |
-| 107680 | dehnbar | — | — | 79644 |
+| 107680 | dehnbar | — | elastis | 79644 |
 | 107681 | dehnbare | — | — | 185798 |
 | 107682 | dehnbarem | — | — | 449516 |
 | 107683 | dehnbaren | — | — | 159988 |
@@ -7743,7 +7743,7 @@
 | 107731 | dehydriert | — | — | 94716 |
 | 107732 | dehydrierte | — | — | 332261 |
 | 107733 | dehydrierten | — | — | 473728 |
-| 107734 | dehydrierung | — | — | 90729 |
+| 107734 | dehydrierung | — | dehidrasi | 90729 |
 | 107735 | dehydroepiandrosteron | — | — | 512447 |
 | 107736 | dehydrogenase | — | — | 141383 |
 | 107737 | dehydrogenasen | — | — | 525994 |
@@ -7781,7 +7781,7 @@
 | 107769 | deichmüller | — | — | 420719 |
 | 107770 | deichs | — | — | 327922 |
 | 107771 | deichschutz | — | — | 547463 |
-| 107772 | deichsel | — | — | 76134 |
+| 107772 | deichsel | — | balok | 76134 |
 | 107773 | deichseln | — | — | 180777 |
 | 107774 | deichsler | — | — | 479819 |
 | 107775 | deichstrasse | — | — | 193410 |
@@ -7981,7 +7981,7 @@
 | 107969 | deklamieren | — | — | 196013 |
 | 107970 | deklamiert | — | — | 206783 |
 | 107971 | deklamierte | — | — | 319493 |
-| 107972 | deklaration | — | — | 36034 |
+| 107972 | deklaration | — | deklarasi | 36034 |
 | 107973 | deklarationen | — | — | 149446 |
 | 107974 | deklarationspflicht | — | — | 319494 |
 | 107975 | deklarativ | — | — | 388813 |
@@ -8213,9 +8213,9 @@
 | 108201 | delegationsreisen | — | — | 455416 |
 | 108202 | delegierbar | — | — | 540149 |
 | 108203 | delegiere | — | — | 409708 |
-| 108204 | delegieren | — | — | 48481 |
+| 108204 | delegieren | — | wakil | 48481 |
 | 108205 | delegiert | — | — | 46980 |
-| 108206 | delegierte | — | — | 25360 |
+| 108206 | delegierte | — | wakil | 25360 |
 | 108207 | delegierten | — | — | 15492 |
 | 108208 | delegiertenkonferenz | — | — | 178393 |
 | 108209 | delegiertenstimmen | — | — | 171269 |
@@ -8225,7 +8225,7 @@
 | 108213 | delegiertenversammlung | — | — | 62762 |
 | 108214 | delegiertenversammlungen | — | — | 364195 |
 | 108215 | delegiertenwahl | — | — | 614942 |
-| 108216 | delegierter | — | — | 59151 |
+| 108216 | delegierter | — | wakil | 59151 |
 | 108217 | delegierung | — | — | 221047 |
 | 108218 | delegitimation | — | — | 547471 |
 | 108219 | delegitimieren | — | — | 242593 |
@@ -8276,7 +8276,7 @@
 | 108264 | delgardo | — | — | 461425 |
 | 108265 | delhaize | — | — | 299175 |
 | 108266 | delhey | — | — | 554420 |
-| 108267 | delhi | — | — | 19403 |
+| 108267 | delhi | — | delhi | 19403 |
 | 108268 | delhis | — | — | 159992 |
 | 108269 | delhoven | — | — | 561720 |
 | 108270 | deli | — | — | 78491 |
@@ -8482,7 +8482,7 @@
 | 108470 | delsin | — | — | 519333 |
 | 108471 | delstern | — | — | 540150 |
 | 108472 | delt | — | — | 303082 |
-| 108473 | delta | — | — | 11978 |
+| 108473 | delta | — | kuala | 11978 |
 | 108474 | deltagebiet | — | — | 607118 |
 | 108475 | deltamuskel | — | — | 327926 |
 | 108476 | deltas | — | — | 83247 |
@@ -8582,7 +8582,7 @@
 | 108570 | dementen | — | — | 76137 |
 | 108571 | dementer | — | — | 227150 |
 | 108572 | dementgegen | — | — | 291374 |
-| 108573 | dementi | — | — | 56498 |
+| 108573 | dementi | — | penyangkalan | 56498 |
 | 108574 | dementia | — | — | 124529 |
 | 108575 | dementiell | — | — | 327927 |
 | 108576 | dementielle | — | — | 576522 |
@@ -8758,7 +8758,7 @@
 | 108746 | demoiselles | — | — | 255654 |
 | 108747 | demokr | — | — | 388822 |
 | 108748 | demokra | — | — | 345618 |
-| 108749 | demokrat | — | — | 21069 |
+| 108749 | demokrat | — | demokrat | 21069 |
 | 108750 | demokraten | — | — | 6861 |
 | 108751 | demokrati | — | — | 262282 |
 | 108752 | demokratia | — | — | 492610 |
@@ -8808,7 +8808,7 @@
 | 108796 | demokratieverdrossenheit | — | — | 576526 |
 | 108797 | demokratieverständnis | — | — | 43514 |
 | 108798 | demokratieverständnisses | — | — | 443620 |
-| 108799 | demokratin | — | — | 93333 |
+| 108799 | demokratin | — | demokrat | 93333 |
 | 108800 | demokratinnen | — | — | 280069 |
 | 108801 | demokratisch | — | — | 9483 |
 | 108802 | demokratische | — | — | 4651 |
@@ -8824,7 +8824,7 @@
 | 108812 | demokratisiert | — | — | 162280 |
 | 108813 | demokratisierte | — | — | 584097 |
 | 108814 | demokratisierten | — | — | 569164 |
-| 108815 | demokratisierung | — | — | 28864 |
+| 108815 | demokratisierung | — | demokratisasi | 28864 |
 | 108816 | demokratisierungsprozess | — | — | 198659 |
 | 108817 | demokratisierungsprozesse | — | — | 461430 |
 | 108818 | demokratisierungsprozesses | — | — | 479827 |
@@ -8991,7 +8991,7 @@
 | 108979 | demütigt | — | — | 85677 |
 | 108980 | demütigte | — | — | 166757 |
 | 108981 | demütigten | — | — | 350195 |
-| 108982 | demütigung | — | — | 24522 |
+| 108982 | demütigung | — | penghinaan | 24522 |
 | 108983 | demütigungen | — | — | 55638 |
 | 108984 | den | — | — | 10 |
 | 108985 | den's | — | — | 233203 |
@@ -9144,7 +9144,7 @@
 | 109132 | denkendorfer | — | — | 393877 |
 | 109133 | denkens | — | — | 16568 |
 | 109134 | denkensweise | — | — | 607125 |
-| 109135 | denker | — | — | 13722 |
+| 109135 | denker | — | pemikir | 13722 |
 | 109136 | denkerin | — | — | 242597 |
 | 109137 | denkerinnen | — | — | 378805 |
 | 109138 | denkerisch | — | — | 584102 |
@@ -9460,7 +9460,7 @@
 | 109448 | denunziationen | — | — | 149451 |
 | 109449 | denunziatorischen | — | — | 505605 |
 | 109450 | denunziere | — | — | 561732 |
-| 109451 | denunzieren | — | — | 44815 |
+| 109451 | denunzieren | — | mempengaruhi | 44815 |
 | 109452 | denunziert | — | — | 39554 |
 | 109453 | denunzierte | — | — | 162283 |
 | 109454 | denunzierten | — | — | 262288 |
@@ -9485,10 +9485,10 @@
 | 109473 | denzler | — | — | 139409 |
 | 109474 | denzlingen | — | — | 106432 |
 | 109475 | denzlinger | — | — | 409720 |
-| 109476 | deo | — | — | 17154 |
+| 109476 | deo | — | deodoran | 17154 |
 | 109477 | deodat | — | — | 569173 |
 | 109478 | deodatus | — | — | 499163 |
-| 109479 | deodorant | — | — | 97477 |
+| 109479 | deodorant | — | deodoran | 97477 |
 | 109480 | deodorants | — | — | 215231 |
 | 109481 | deodoro | — | — | 443624 |
 | 109482 | deok | — | — | 311154 |
@@ -9584,7 +9584,7 @@
 | 109572 | deponierung | — | — | 139410 |
 | 109573 | deponieverordnung | — | — | 519342 |
 | 109574 | deport | — | — | 388832 |
-| 109575 | deportation | — | — | 29305 |
+| 109575 | deportation | — | deportasi | 29305 |
 | 109576 | deportationen | — | — | 62763 |
 | 109577 | deportations | — | — | 449530 |
 | 109578 | deportationszug | — | — | 327938 |
@@ -9735,7 +9735,7 @@
 | 109723 | derartiges | — | — | 20727 |
 | 109724 | deras | — | — | 519345 |
 | 109725 | deray | — | — | 561735 |
-| 109726 | derb | — | — | 41457 |
+| 109726 | derb | — | asin | 41457 |
 | 109727 | derbe | — | — | 19745 |
 | 109728 | derbem | — | — | 230111 |
 | 109729 | derben | — | — | 41458 |
@@ -9830,7 +9830,7 @@
 | 109818 | dering | — | — | 404368 |
 | 109819 | deringer | — | — | 209542 |
 | 109820 | deripaska | — | — | 262293 |
-| 109821 | derivat | — | — | 56500 |
+| 109821 | derivat | — | turunan | 56500 |
 | 109822 | derivate | — | — | 27943 |
 | 109823 | derivatehandel | — | — | 319512 |
 | 109824 | derivatemarkt | — | — | 533230 |
@@ -9985,7 +9985,7 @@
 | 109973 | derwelt | — | — | 299180 |
 | 109974 | derwent | — | — | 336646 |
 | 109975 | derwesten | — | — | 204008 |
-| 109976 | derwisch | — | — | 80850 |
+| 109976 | derwisch | — | darwis | 80850 |
 | 109977 | derwische | — | — | 160001 |
 | 109978 | derwischen | — | — | 354940 |
 | 109979 | derwischs | — | — | 533231 |
@@ -10311,7 +10311,7 @@
 | 110299 | desk | — | — | 51591 |
 | 110300 | deskjet | — | — | 236423 |
 | 110301 | deskription | — | — | 272801 |
-| 110302 | deskriptiv | — | — | 73869 |
+| 110302 | deskriptiv | — | deskriptif | 73869 |
 | 110303 | deskriptive | — | — | 79650 |
 | 110304 | deskriptiven | — | — | 101826 |
 | 110305 | deskriptiver | — | — | 242601 |
@@ -10672,7 +10672,7 @@
 | 110660 | detektiert | — | — | 82014 |
 | 110661 | detektierte | — | — | 584124 |
 | 110662 | detektierten | — | — | 393893 |
-| 110663 | detektion | — | — | 86861 |
+| 110663 | detektion | — | deteksi | 86861 |
 | 110664 | detektiv | — | — | 18748 |
 | 110665 | detektivarbeit | — | — | 122734 |
 | 110666 | detektivbüro | — | — | 201386 |
@@ -10692,7 +10692,7 @@
 | 110680 | detektivromans | — | — | 607148 |
 | 110681 | detektivs | — | — | 100341 |
 | 110682 | detektivspiel | — | — | 341110 |
-| 110683 | detektor | — | — | 40796 |
+| 110683 | detektor | — | detektor | 40796 |
 | 110684 | detektoren | — | — | 62766 |
 | 110685 | detektors | — | — | 188356 |
 | 110686 | detel | — | — | 499178 |
@@ -10882,7 +10882,7 @@
 | 110870 | deustchen | — | — | 512489 |
 | 110871 | deustchland | — | — | 455436 |
 | 110872 | deuster | — | — | 265733 |
-| 110873 | deut | — | — | 21436 |
+| 110873 | deut | — | duit | 21436 |
 | 110874 | deutbar | — | — | 276416 |
 | 110875 | deutbare | — | — | 437819 |
 | 110876 | deutbaren | — | — | 540182 |
@@ -11261,7 +11261,7 @@
 | 111249 | devins | — | — | 467575 |
 | 111250 | devious | — | — | 327952 |
 | 111251 | devis | — | — | 227164 |
-| 111252 | devise | — | — | 18426 |
+| 111252 | devise | — | slogan | 18426 |
 | 111253 | devisen | — | — | 22937 |
 | 111254 | devisenbeschaffung | — | — | 505622 |
 | 111255 | devisenbeschränkungen | — | — | 607153 |
@@ -11437,7 +11437,7 @@
 | 111425 | dezentralisierten | — | — | 180791 |
 | 111426 | dezentralisierter | — | — | 354952 |
 | 111427 | dezentralisiertes | — | — | 467577 |
-| 111428 | dezentralisierung | — | — | 46986 |
+| 111428 | dezentralisierung | — | desentralisasi | 46986 |
 | 111429 | dezentralität | — | — | 180792 |
 | 111430 | dezentrierung | — | — | 455439 |
 | 111431 | dezenz | — | — | 327954 |
@@ -11717,7 +11717,7 @@
 | 111705 | diagonalspieler | — | — | 547523 |
 | 111706 | diagoras | — | — | 323721 |
 | 111707 | diagram | — | — | 145382 |
-| 111708 | diagramm | — | — | 16860 |
+| 111708 | diagramm | — | diagram | 16860 |
 | 111709 | diagramma | — | — | 599477 |
 | 111710 | diagramme | — | — | 36602 |
 | 111711 | diagrammen | — | — | 64671 |
@@ -11994,7 +11994,7 @@
 | 111982 | diashow | — | — | 66634 |
 | 111983 | diashows | — | — | 287643 |
 | 111984 | diaspor | — | — | 467583 |
-| 111985 | diaspora | — | — | 28407 |
+| 111985 | diaspora | — | diaspora | 28407 |
 | 111986 | diasporagemeinde | — | — | 599482 |
 | 111987 | diasporagemeinden | — | — | 409737 |
 | 111988 | diasporas | — | — | 561762 |
@@ -12172,7 +12172,7 @@
 | 112160 | dichtheitsprüfungen | — | — | 554463 |
 | 112161 | dichtigkeit | — | — | 93338 |
 | 112162 | dichtigkeitsprüfung | — | — | 437832 |
-| 112163 | dichtkunst | — | — | 54820 |
+| 112163 | dichtkunst | — | puisi | 54820 |
 | 112164 | dichtl | — | — | 212349 |
 | 112165 | dichtlippe | — | — | 554464 |
 | 112166 | dichtmachen | — | — | 62769 |
@@ -12445,7 +12445,7 @@
 | 112433 | diebesguts | — | — | 473777 |
 | 112434 | diebestour | — | — | 239455 |
 | 112435 | diebeszug | — | — | 554472 |
-| 112436 | diebin | — | — | 56502 |
+| 112436 | diebin | — | pencuri | 56502 |
 | 112437 | diebinnen | — | — | 354961 |
 | 112438 | diebisch | — | — | 121011 |
 | 112439 | diebische | — | — | 104855 |
@@ -12548,7 +12548,7 @@
 | 112536 | diekmeier | — | — | 100345 |
 | 112537 | dieks | — | — | 540199 |
 | 112538 | diel | — | — | 101830 |
-| 112539 | diele | — | — | 39556 |
+| 112539 | diele | — | koridor | 39556 |
 | 112540 | dielectric | — | — | 409741 |
 | 112541 | dielektrika | — | — | 252296 |
 | 112542 | dielektrikum | — | — | 135598 |
@@ -12784,7 +12784,7 @@
 | 112772 | dienstjubiläum | — | — | 83257 |
 | 112773 | dienstjubiläums | — | — | 315301 |
 | 112774 | dienstklasse | — | — | 332292 |
-| 112775 | dienstkleidung | — | — | 92075 |
+| 112775 | dienstkleidung | — | seragam | 92075 |
 | 112776 | dienstkräfte | — | — | 345641 |
 | 112777 | dienstl | — | — | 341122 |
 | 112778 | dienstlei | — | — | 554473 |
@@ -12794,7 +12794,7 @@
 | 112782 | dienstleisterin | — | — | 319535 |
 | 112783 | dienstleistern | — | — | 46987 |
 | 112784 | dienstleisters | — | — | 93339 |
-| 112785 | dienstleistung | — | — | 10592 |
+| 112785 | dienstleistung | — | jawa | 10592 |
 | 112786 | dienstleistungen | — | — | 5326 |
 | 112787 | dienstleistungs | — | — | 55648 |
 | 112788 | dienstleistungsanbieter | — | — | 303114 |
@@ -12872,7 +12872,7 @@
 | 112860 | dienstleitungen | — | — | 315303 |
 | 112861 | dienstleute | — | — | 169019 |
 | 112862 | dienstleuten | — | — | 350228 |
-| 112863 | dienstlich | — | — | 41464 |
+| 112863 | dienstlich | — | resmi | 41464 |
 | 112864 | dienstliche | — | — | 51598 |
 | 112865 | dienstlichem | — | — | 345643 |
 | 112866 | dienstlichen | — | — | 42818 |
@@ -13382,7 +13382,7 @@
 | 113370 | differdinger | — | — | 615025 |
 | 113371 | difference | — | — | 48490 |
 | 113372 | differences | — | — | 80854 |
-| 113373 | different | — | — | 24922 |
+| 113373 | different | — | beda | 24922 |
 | 113374 | differente | — | — | 280102 |
 | 113375 | differenten | — | — | 319540 |
 | 113376 | differentia | — | — | 373845 |
@@ -13469,7 +13469,7 @@
 | 113457 | differenzierteste | — | — | 584167 |
 | 113458 | differenziertesten | — | — | 499203 |
 | 113459 | differenziertheit | — | — | 139419 |
-| 113460 | differenzierung | — | — | 14980 |
+| 113460 | differenzierung | — | turunan | 14980 |
 | 113461 | differenzierungen | — | — | 74990 |
 | 113462 | differenzierungs | — | — | 432054 |
 | 113463 | differenzierungsfähigkeit | — | — | 486232 |
@@ -13739,7 +13739,7 @@
 | 113727 | diktate | — | — | 112715 |
 | 113728 | diktaten | — | — | 236437 |
 | 113729 | diktatfrieden | — | — | 540213 |
-| 113730 | diktator | — | — | 11365 |
+| 113730 | diktator | — | diktator | 11365 |
 | 113731 | diktatoren | — | — | 26208 |
 | 113732 | diktatorin | — | — | 287656 |
 | 113733 | diktatorisch | — | — | 84484 |
@@ -13761,7 +13761,7 @@
 | 113749 | diktiert | — | — | 27946 |
 | 113750 | diktierte | — | — | 68619 |
 | 113751 | diktierten | — | — | 115999 |
-| 113752 | diktion | — | — | 66637 |
+| 113752 | diktion | — | diksi | 66637 |
 | 113753 | diktum | — | — | 106441 |
 | 113754 | diktums | — | — | 561779 |
 | 113755 | dikussion | — | — | 547556 |
@@ -14027,7 +14027,7 @@
 | 114015 | dinda | — | — | 473794 |
 | 114016 | dindo | — | — | 540219 |
 | 114017 | dindorf | — | — | 319544 |
-| 114018 | dine | — | — | 79658 |
+| 114018 | dine | — | dalam | 79658 |
 | 114019 | dineen | — | — | 341131 |
 | 114020 | diner | — | — | 29805 |
 | 114021 | dinere | — | — | 432059 |
@@ -14086,8 +14086,8 @@
 | 114074 | dingolfinger | — | — | 299217 |
 | 114075 | dingolshausen | — | — | 215249 |
 | 114076 | dingos | — | — | 206811 |
-| 114077 | dings | — | — | 24924 |
-| 114078 | dingsbums | — | — | 89472 |
+| 114077 | dings | — | anu | 24924 |
+| 114078 | dingsbums | — | anu | 89472 |
 | 114079 | dingsda | — | — | 112716 |
 | 114080 | dingt | — | — | 378849 |
 | 114081 | dingungen | — | — | 607192 |
@@ -14141,13 +14141,13 @@
 | 114129 | dinners | — | — | 117647 |
 | 114130 | dinnershow | — | — | 236438 |
 | 114131 | dinning | — | — | 607194 |
-| 114132 | dino | — | — | 17156 |
+| 114132 | dino | — | dinosaurus | 17156 |
 | 114133 | dinoflagellaten | — | — | 307129 |
 | 114134 | dinopark | — | — | 492670 |
 | 114135 | dinorah | — | — | 443675 |
 | 114136 | dinos | — | — | 46252 |
 | 114137 | dinosaur | — | — | 137545 |
-| 114138 | dinosaurier | — | — | 14981 |
+| 114138 | dinosaurier | — | dinosaurus | 14981 |
 | 114139 | dinosaurierart | — | — | 547562 |
 | 114140 | dinosaurierknochen | — | — | 327973 |
 | 114141 | dinosauriern | — | — | 64673 |
@@ -14308,9 +14308,9 @@
 | 114296 | diplomacy | — | — | 137546 |
 | 114297 | diplomand | — | — | 364239 |
 | 114298 | diplomanden | — | — | 185819 |
-| 114299 | diplomarbeit | — | — | 21070 |
+| 114299 | diplomarbeit | — | disertasi | 21070 |
 | 114300 | diplomarbeiten | — | — | 98888 |
-| 114301 | diplomat | — | — | 19407 |
+| 114301 | diplomat | — | diplomat | 19407 |
 | 114302 | diplomata | — | — | 236439 |
 | 114303 | diplomatarium | — | — | 540225 |
 | 114304 | diplomate | — | — | 383851 |
@@ -14335,7 +14335,7 @@
 | 114323 | diplomatiegeschichte | — | — | 561787 |
 | 114324 | diplomatik | — | — | 135603 |
 | 114325 | diplomatiker | — | — | 443677 |
-| 114326 | diplomatin | — | — | 77333 |
+| 114326 | diplomatin | — | diplomat | 77333 |
 | 114327 | diplomatinnen | — | — | 584179 |
 | 114328 | diplomatique | — | — | 131820 |
 | 114329 | diplomatisch | — | — | 29311 |
@@ -14847,7 +14847,7 @@
 | 114835 | diska | — | — | 561790 |
 | 114836 | diskant | — | — | 100350 |
 | 114837 | disken | — | — | 492681 |
-| 114838 | diskette | — | — | 49283 |
+| 114838 | diskette | — | disket | 49283 |
 | 114839 | disketten | — | — | 50879 |
 | 114840 | diskettenlaufwerk | — | — | 178426 |
 | 114841 | diskettenlaufwerke | — | — | 499221 |
@@ -14889,9 +14889,9 @@
 | 114877 | diskreditiert | — | — | 37814 |
 | 114878 | diskreditierte | — | — | 209569 |
 | 114879 | diskreditierten | — | — | 242629 |
-| 114880 | diskreditierung | — | — | 82019 |
+| 114880 | diskreditierung | — | pemakzulan | 82019 |
 | 114881 | diskreditierungen | — | — | 554503 |
-| 114882 | diskrepanz | — | — | 23339 |
+| 114882 | diskrepanz | — | kesenjangan | 23339 |
 | 114883 | diskrepanzen | — | — | 62775 |
 | 114884 | diskret | — | — | 16014 |
 | 114885 | diskrete | — | — | 25365 |
@@ -15166,7 +15166,7 @@
 | 115154 | dispose | — | — | 455470 |
 | 115155 | disposed | — | — | 461487 |
 | 115156 | dispositio | — | — | 354983 |
-| 115157 | disposition | — | — | 15494 |
+| 115157 | disposition | — | penjadwalan | 15494 |
 | 115158 | dispositionen | — | — | 100351 |
 | 115159 | dispositions | — | — | 359526 |
 | 115160 | dispositionsfonds | — | — | 599519 |
@@ -15200,7 +15200,7 @@
 | 115188 | disputierte | — | — | 323740 |
 | 115189 | disputs | — | — | 209570 |
 | 115190 | disq | — | — | 239479 |
-| 115191 | disqualifikation | — | — | 68622 |
+| 115191 | disqualifikation | — | diskualifikasi | 68622 |
 | 115192 | disqualifikationen | — | — | 437869 |
 | 115193 | disqualifiziere | — | — | 576601 |
 | 115194 | disqualifizieren | — | — | 82020 |
@@ -15666,14 +15666,14 @@
 | 115654 | diversi | — | — | 269301 |
 | 115655 | diversification | — | — | 479902 |
 | 115656 | diversified | — | — | 332306 |
-| 115657 | diversifikation | — | — | 57397 |
+| 115657 | diversifikation | — | diversifikasi | 57397 |
 | 115658 | diversifizieren | — | — | 96158 |
 | 115659 | diversifiziert | — | — | 114337 |
 | 115660 | diversifizierte | — | — | 131825 |
 | 115661 | diversifizierten | — | — | 129978 |
 | 115662 | diversifizierter | — | — | 307137 |
 | 115663 | diversifiziertes | — | — | 218159 |
-| 115664 | diversifizierung | — | — | 60949 |
+| 115664 | diversifizierung | — | diversifikasi | 60949 |
 | 115665 | diversion | — | — | 98895 |
 | 115666 | diversions | — | — | 437875 |
 | 115667 | diversis | — | — | 311204 |
@@ -16148,7 +16148,7 @@
 | 116136 | docherty | — | — | 336682 |
 | 116137 | dochmal | — | — | 378869 |
 | 116138 | dochow | — | — | 599530 |
-| 116139 | docht | — | — | 69679 |
+| 116139 | docht | — | sumbu | 69679 |
 | 116140 | dochte | — | — | 221079 |
 | 116141 | dochten | — | — | 455482 |
 | 116142 | dochter | — | — | 242635 |
@@ -16407,7 +16407,7 @@
 | 116395 | doitsu | — | — | 255697 |
 | 116396 | doivent | — | — | 599533 |
 | 116397 | doj | — | — | 227192 |
-| 116398 | dojo | — | — | 53250 |
+| 116398 | dojo | — | dojo | 53250 |
 | 116399 | dojos | — | — | 252314 |
 | 116400 | dok | — | — | 44196 |
 | 116401 | doka | — | — | 188383 |
@@ -16440,7 +16440,7 @@
 | 116428 | doktorandin | — | — | 82025 |
 | 116429 | doktorandinnen | — | — | 252315 |
 | 116430 | doktorant | — | — | 512548 |
-| 116431 | doktorarbeit | — | — | 16569 |
+| 116431 | doktorarbeit | — | disertasi | 16569 |
 | 116432 | doktorarbeiten | — | — | 89478 |
 | 116433 | doktorat | — | — | 94734 |
 | 116434 | doktorate | — | — | 499240 |
@@ -16475,7 +16475,7 @@
 | 116463 | doktorvater | — | — | 83271 |
 | 116464 | doktorvaters | — | — | 319570 |
 | 116465 | doktorwürde | — | — | 103383 |
-| 116466 | doktrin | — | — | 27949 |
+| 116466 | doktrin | — | doktrin | 27949 |
 | 116467 | doktrinen | — | — | 139432 |
 | 116468 | doktrinär | — | — | 455485 |
 | 116469 | doktrinäre | — | — | 399136 |
@@ -16560,7 +16560,7 @@
 | 116548 | dokumentes | — | — | 97492 |
 | 116549 | dokumentierbar | — | — | 449592 |
 | 116550 | dokumentiere | — | — | 98900 |
-| 116551 | dokumentieren | — | — | 11151 |
+| 116551 | dokumentieren | — | dokumen | 11151 |
 | 116552 | dokumentierende | — | — | 467624 |
 | 116553 | dokumentierenden | — | — | 399137 |
 | 116554 | dokumentierst | — | — | 388895 |
@@ -16926,7 +16926,7 @@
 | 116914 | dominicus | — | — | 96159 |
 | 116915 | dominie | — | — | 591948 |
 | 116916 | dominiere | — | — | 196048 |
-| 116917 | dominieren | — | — | 13044 |
+| 116917 | dominieren | — | pemerintahan | 13044 |
 | 116918 | dominierend | — | — | 76158 |
 | 116919 | dominierende | — | — | 27950 |
 | 116920 | dominierendem | — | — | 486264 |
@@ -16971,7 +16971,7 @@
 | 116959 | dominis | — | — | 319571 |
 | 116960 | dominium | — | — | 185832 |
 | 116961 | dominiums | — | — | 615075 |
-| 116962 | domino | — | — | 23340 |
+| 116962 | domino | — | domino | 23340 |
 | 116963 | domino's | — | — | 209580 |
 | 116964 | dominoeffekt | — | — | 139435 |
 | 116965 | dominoes | — | — | 345680 |
@@ -17014,7 +17014,7 @@
 | 117002 | domkapitularen | — | — | 599540 |
 | 117003 | domkapitulars | — | — | 499248 |
 | 117004 | domke | — | — | 135611 |
-| 117005 | domkirche | — | — | 72853 |
+| 117005 | domkirche | — | katedral | 72853 |
 | 117006 | domkirchen | — | — | 492703 |
 | 117007 | domkloster | — | — | 479912 |
 | 117008 | domkreuzgang | — | — | 415288 |
@@ -17116,7 +17116,7 @@
 | 117104 | domviertel | — | — | 519415 |
 | 117105 | domvikar | — | — | 180816 |
 | 117106 | domwache | — | — | 576631 |
-| 117107 | domäne | — | — | 22940 |
+| 117107 | domäne | — | ranah | 22940 |
 | 117108 | domänen | — | — | 46259 |
 | 117109 | domänenamt | — | — | 437888 |
 | 117110 | domänencontroller | — | — | 327995 |
@@ -17425,7 +17425,7 @@
 | 117413 | donnerte | — | — | 77342 |
 | 117414 | donnerten | — | — | 180817 |
 | 117415 | donnervogel | — | — | 350253 |
-| 117416 | donnerwetter | — | — | 43526 |
+| 117416 | donnerwetter | — | baris | 43526 |
 | 117417 | donnerwort | — | — | 443702 |
 | 117418 | donnes | — | — | 561833 |
 | 117419 | donnez | — | — | 492706 |
@@ -17461,7 +17461,7 @@
 | 117449 | donth | — | — | 399148 |
 | 117450 | dontnod | — | — | 512561 |
 | 117451 | donum | — | — | 117653 |
-| 117452 | donut | — | — | 40177 |
+| 117452 | donut | — | donat | 40177 |
 | 117453 | donuts | — | — | 34891 |
 | 117454 | dony | — | — | 526102 |
 | 117455 | donya | — | — | 479917 |
@@ -17518,7 +17518,7 @@
 | 117506 | doot | — | — | 280121 |
 | 117507 | dop | — | — | 88177 |
 | 117508 | dopa | — | — | 107984 |
-| 117509 | dopamin | — | — | 45527 |
+| 117509 | dopamin | — | dopamin | 45527 |
 | 117510 | dopaminagonisten | — | — | 432088 |
 | 117511 | dopamine | — | — | 364261 |
 | 117512 | dopaminerge | — | — | 369036 |
@@ -17786,7 +17786,7 @@
 | 117774 | doppelmitgliedschaften | — | — | 373890 |
 | 117775 | doppelmoderation | — | — | 409785 |
 | 117776 | doppelmonarchie | — | — | 162319 |
-| 117777 | doppelmoral | — | — | 22166 |
+| 117777 | doppelmoral | — | kemunafikan | 22166 |
 | 117778 | doppelmord | — | — | 51601 |
 | 117779 | doppelmordes | — | — | 227197 |
 | 117780 | doppelmords | — | — | 399152 |
@@ -17982,7 +17982,7 @@
 | 117970 | doppelverglasung | — | — | 221090 |
 | 117971 | doppelverhältnis | — | — | 437898 |
 | 117972 | doppelversicherung | — | — | 443707 |
-| 117973 | doppelvierer | — | — | 64679 |
+| 117973 | doppelvierer | — | empat | 64679 |
 | 117974 | doppelvoltigieren | — | — | 512566 |
 | 117975 | doppelvorstellung | — | — | 512567 |
 | 117976 | doppelwagen | — | — | 399153 |
@@ -18004,7 +18004,7 @@
 | 117992 | doppelwirkung | — | — | 499259 |
 | 117993 | doppelwährung | — | — | 443708 |
 | 117994 | doppelzentner | — | — | 193456 |
-| 117995 | doppelzimmer | — | — | 37187 |
+| 117995 | doppelzimmer | — | kembar | 37187 |
 | 117996 | doppelzimmern | — | — | 185834 |
 | 117997 | doppelzug | — | — | 576645 |
 | 117998 | doppelzweier | — | — | 78504 |
@@ -18035,7 +18035,7 @@
 | 118023 | dops | — | — | 519430 |
 | 118024 | dopsch | — | — | 196055 |
 | 118025 | dopt | — | — | 291433 |
-| 118026 | dor | — | — | 34334 |
+| 118026 | dor | — | gerbang | 34334 |
 | 118027 | dora | — | — | 22561 |
 | 118028 | dorabella | — | — | 227200 |
 | 118029 | dorada | — | — | 183286 |
@@ -18361,7 +18361,7 @@
 | 118349 | dormitzer | — | — | 561844 |
 | 118350 | dorms | — | — | 576651 |
 | 118351 | dormund | — | — | 599556 |
-| 118352 | dorn | — | — | 12408 |
+| 118352 | dorn | — | duri | 12408 |
 | 118353 | dorna | — | — | 215265 |
 | 118354 | dornach | — | — | 66643 |
 | 118355 | dornacher | — | — | 303160 |
@@ -18625,7 +18625,7 @@
 | 118613 | dosierten | — | — | 139444 |
 | 118614 | dosierter | — | — | 204045 |
 | 118615 | dosiertes | — | — | 227205 |
-| 118616 | dosierung | — | — | 21441 |
+| 118616 | dosierung | — | dosis | 21441 |
 | 118617 | dosierungen | — | — | 74998 |
 | 118618 | dosierungsanweisungen | — | — | 576656 |
 | 118619 | dosimeter | — | — | 221095 |
@@ -18858,7 +18858,7 @@
 | 118846 | downloadcode | — | — | 569282 |
 | 118847 | downloade | — | — | 201409 |
 | 118848 | downloaded | — | — | 303164 |
-| 118849 | downloaden | — | — | 19094 |
+| 118849 | downloaden | — | mengunduh | 19094 |
 | 118850 | downloader | — | — | 128104 |
 | 118851 | downloadet | — | — | 388911 |
 | 118852 | downloadgeschwindigkeit | — | — | 332326 |
@@ -18961,7 +18961,7 @@
 | 118949 | drac | — | — | 185841 |
 | 118950 | dracaena | — | — | 206831 |
 | 118951 | drach | — | — | 119347 |
-| 118952 | drache | — | — | 13947 |
+| 118952 | drache | — | naga | 13947 |
 | 118953 | drachen | — | — | 7715 |
 | 118954 | drachenauge | — | — | 486287 |
 | 118955 | drachenbaum | — | — | 265777 |
@@ -19102,7 +19102,7 @@
 | 119090 | dragon's | — | — | 139445 |
 | 119091 | dragonball | — | — | 73883 |
 | 119092 | dragonballs | — | — | 287686 |
-| 119093 | dragoner | — | — | 44827 |
+| 119093 | dragoner | — | dragon | 44827 |
 | 119094 | dragonern | — | — | 145406 |
 | 119095 | dragonerregiment | — | — | 215267 |
 | 119096 | dragonerregiments | — | — | 399158 |
@@ -19139,7 +19139,7 @@
 | 119127 | drahn | — | — | 399160 |
 | 119128 | drahnsdorf | — | — | 355012 |
 | 119129 | drahotta | — | — | 499269 |
-| 119130 | draht | — | — | 10217 |
+| 119130 | draht | — | kawat | 10217 |
 | 119131 | drahtauslöser | — | — | 591982 |
 | 119132 | drahtbrücke | — | — | 499270 |
 | 119133 | drahtbügel | — | — | 280132 |
@@ -19170,7 +19170,7 @@
 | 119158 | drahtkorb | — | — | 373899 |
 | 119159 | drahtkäfig | — | — | 569289 |
 | 119160 | drahtkörbe | — | — | 449610 |
-| 119161 | drahtlos | — | — | 60088 |
+| 119161 | drahtlos | — | nirkabel | 60088 |
 | 119162 | drahtlose | — | — | 57399 |
 | 119163 | drahtlosem | — | — | 280133 |
 | 119164 | drahtlosen | — | — | 72860 |
@@ -19200,7 +19200,7 @@
 | 119188 | drahtwürmer | — | — | 569290 |
 | 119189 | drahtzaun | — | — | 188393 |
 | 119190 | drahtziehen | — | — | 547621 |
-| 119191 | drahtzieher | — | — | 35439 |
+| 119191 | drahtzieher | — | dalang | 35439 |
 | 119192 | drahtzieherei | — | — | 299245 |
 | 119193 | drahtzieherin | — | — | 355013 |
 | 119194 | drahtziehern | — | — | 224178 |
@@ -19209,7 +19209,7 @@
 | 119197 | drahtzäune | — | — | 467655 |
 | 119198 | drai | — | — | 492721 |
 | 119199 | drain | — | — | 55659 |
-| 119200 | drainage | — | — | 54041 |
+| 119200 | drainage | — | drainase | 54041 |
 | 119201 | drainagen | — | — | 128106 |
 | 119202 | drainagerohr | — | — | 591983 |
 | 119203 | drainagerohre | — | — | 526131 |
@@ -19246,7 +19246,7 @@
 | 119234 | drakonischen | — | — | 98905 |
 | 119235 | drakonischer | — | — | 311231 |
 | 119236 | drakula | — | — | 449611 |
-| 119237 | drall | — | — | 92089 |
+| 119237 | drall | — | montok | 92089 |
 | 119238 | dralle | — | — | 101849 |
 | 119239 | drallen | — | — | 245796 |
 | 119240 | dralles | — | — | 479935 |
@@ -19342,7 +19342,7 @@
 | 119330 | drangs | — | — | 311233 |
 | 119331 | drangsal | — | — | 100354 |
 | 119332 | drangsale | — | — | 393968 |
-| 119333 | drangsalieren | — | — | 82034 |
+| 119333 | drangsalieren | — | menganiaya | 82034 |
 | 119334 | drangsaliert | — | — | 54825 |
 | 119335 | drangsalierte | — | — | 350264 |
 | 119336 | drangsalierten | — | — | 303166 |
@@ -19398,7 +19398,7 @@
 | 119386 | drassburg | — | — | 467657 |
 | 119387 | drassl | — | — | 492724 |
 | 119388 | drastik | — | — | 171318 |
-| 119389 | drastisch | — | — | 10397 |
+| 119389 | drastisch | — | drastis | 10397 |
 | 119390 | drastische | — | — | 23342 |
 | 119391 | drastischem | — | — | 409804 |
 | 119392 | drastischen | — | — | 28415 |
@@ -19552,7 +19552,7 @@
 | 119540 | dread | — | — | 114348 |
 | 119541 | dreadful | — | — | 166797 |
 | 119542 | dreadlock | — | — | 295353 |
-| 119543 | dreadlocks | — | — | 68628 |
+| 119543 | dreadlocks | — | gimbal | 68628 |
 | 119544 | dreadnought | — | — | 173657 |
 | 119545 | dreadnoughts | — | — | 319582 |
 | 119546 | dreads | — | — | 109578 |
@@ -19763,7 +19763,7 @@
 | 119751 | drehkraft | — | — | 404445 |
 | 119752 | drehkran | — | — | 512591 |
 | 119753 | drehkranz | — | — | 328011 |
-| 119754 | drehkreuz | — | — | 56510 |
+| 119754 | drehkreuz | — | hub | 56510 |
 | 119755 | drehkreuze | — | — | 139447 |
 | 119756 | drehkreuzen | — | — | 218179 |
 | 119757 | drehkreuzes | — | — | 512592 |
@@ -19815,7 +19815,7 @@
 | 119803 | drehrunden | — | — | 512593 |
 | 119804 | drehs | — | — | 70732 |
 | 119805 | drehschalter | — | — | 236468 |
-| 119806 | drehscheibe | — | — | 34337 |
+| 119806 | drehscheibe | — | hub | 34337 |
 | 119807 | drehscheiben | — | — | 131835 |
 | 119808 | drehschemel | — | — | 420823 |
 | 119809 | drehschieber | — | — | 336702 |
@@ -19839,7 +19839,7 @@
 | 119827 | drehstrommotoren | — | — | 233260 |
 | 119828 | drehstromnetz | — | — | 341180 |
 | 119829 | drehstromsystem | — | — | 547637 |
-| 119830 | drehstuhl | — | — | 96164 |
+| 119830 | drehstuhl | — | bubut | 96164 |
 | 119831 | drehstühle | — | — | 512594 |
 | 119832 | dreht | — | — | 2866 |
 | 119833 | drehtag | — | — | 55660 |
@@ -19931,7 +19931,7 @@
 | 119919 | dreidimensionales | — | — | 90751 |
 | 119920 | dreidimensionalität | — | — | 155772 |
 | 119921 | dreie | — | — | 449617 |
-| 119922 | dreieck | — | — | 10954 |
+| 119922 | dreieck | — | segitiga | 10954 |
 | 119923 | dreiecke | — | — | 40179 |
 | 119924 | dreiecken | — | — | 76162 |
 | 119925 | dreieckes | — | — | 415308 |
@@ -19978,7 +19978,7 @@
 | 119966 | dreieinhalbtausend | — | — | 443737 |
 | 119967 | dreieinige | — | — | 388916 |
 | 119968 | dreieinigen | — | — | 196066 |
-| 119969 | dreieinigkeit | — | — | 84499 |
+| 119969 | dreieinigkeit | — | tritunggal | 84499 |
 | 119970 | dreieinigkeitskirche | — | — | 206835 |
 | 119971 | dreieinviertel | — | — | 576678 |
 | 119972 | dreien | — | — | 22167 |

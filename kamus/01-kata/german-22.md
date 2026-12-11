@@ -67,7 +67,7 @@
 | 420055 | putrajaya | — | — | 529744 |
 | 420056 | putrescin | — | — | 603285 |
 | 420057 | puts | — | — | 110317 |
-| 420058 | putsch | — | — | 12704 |
+| 420058 | putsch | — | kudeta | 12704 |
 | 420059 | putsche | — | — | 167879 |
 | 420060 | putschen | — | — | 116786 |
 | 420061 | putschenden | — | — | 536741 |
@@ -104,7 +104,7 @@
 | 420092 | putty | — | — | 154663 |
 | 420093 | putu | — | — | 407051 |
 | 420094 | putumayo | — | — | 371357 |
-| 420095 | putz | — | — | 14320 |
+| 420095 | putz | — | plester | 14320 |
 | 420096 | putzaktion | — | — | 371358 |
 | 420097 | putzar | — | — | 434942 |
 | 420098 | putzarbeiten | — | — | 210905 |
@@ -204,7 +204,7 @@
 | 420192 | puzzel | — | — | 509097 |
 | 420193 | puzzeln | — | — | 129018 |
 | 420194 | puzzelt | — | — | 502425 |
-| 420195 | puzzle | — | — | 17617 |
+| 420195 | puzzle | — | tebakan | 17617 |
 | 420196 | puzzlen | — | — | 264007 |
 | 420197 | puzzler | — | — | 588043 |
 | 420198 | puzzles | — | — | 48888 |
@@ -256,7 +256,7 @@
 | 420244 | pyhrnautobahn | — | — | 558087 |
 | 420245 | pyhrnbahn | — | — | 334465 |
 | 420246 | pyin | — | — | 610992 |
-| 420247 | pyjama | — | — | 33530 |
+| 420247 | pyjama | — | piyama | 33530 |
 | 420248 | pyjamahose | — | — | 343417 |
 | 420249 | pyjamaparty | — | — | 174799 |
 | 420250 | pyjamas | — | — | 87488 |
@@ -765,12 +765,12 @@
 | 420753 | püppchen | — | — | 70188 |
 | 420754 | püppi | — | — | 129020 |
 | 420755 | pürckhauer | — | — | 515959 |
-| 420756 | püree | — | — | 70189 |
+| 420756 | püree | — | pure | 70189 |
 | 420757 | pürees | — | — | 509104 |
 | 420758 | pürgen | — | — | 366605 |
 | 420759 | pürgg | — | — | 522691 |
 | 420760 | püriere | — | — | 558098 |
-| 420761 | pürieren | — | — | 79054 |
+| 420761 | pürieren | — | pure | 79054 |
 | 420762 | pürierstab | — | — | 150449 |
 | 420763 | püriert | — | — | 127190 |
 | 420764 | pürierte | — | — | 187095 |
@@ -846,7 +846,7 @@
 | 420834 | qes | — | — | 334470 |
 | 420835 | qgis | — | — | 381358 |
 | 420836 | qhubeka | — | — | 446527 |
-| 420837 | qi | — | — | 30506 |
+| 420837 | qi | — | qi | 30506 |
 | 420838 | qia | — | — | 543857 |
 | 420839 | qiagen | — | — | 274588 |
 | 420840 | qian | — | — | 134632 |
@@ -895,7 +895,7 @@
 | 420883 | quack | — | — | 72297 |
 | 420884 | quacken | — | — | 619294 |
 | 420885 | quackenbush | — | — | 529756 |
-| 420886 | quacksalber | — | — | 66129 |
+| 420886 | quacksalber | — | dukun | 66129 |
 | 420887 | quacksalberei | — | — | 202735 |
 | 420888 | quacksalbern | — | — | 285760 |
 | 420889 | quacksalbers | — | — | 595713 |
@@ -910,7 +910,7 @@
 | 420898 | quaddeln | — | — | 174801 |
 | 420899 | quade | — | — | 113496 |
 | 420900 | quaden | — | — | 181993 |
-| 420901 | quader | — | — | 55210 |
+| 420901 | quader | — | balok | 55210 |
 | 420902 | quaderbau | — | — | 434951 |
 | 420903 | quaderer | — | — | 330112 |
 | 420904 | quaderförmig | — | — | 603296 |
@@ -930,9 +930,9 @@
 | 420918 | quadra | — | — | 158912 |
 | 420919 | quadragesimo | — | — | 330114 |
 | 420920 | quadrangle | — | — | 440763 |
-| 420921 | quadrant | — | — | 63211 |
+| 420921 | quadrant | — | kuadran | 63211 |
 | 420922 | quadranten | — | — | 41114 |
-| 420923 | quadrat | — | — | 17620 |
+| 420923 | quadrat | — | persegi | 17620 |
 | 420924 | quadrata | — | — | 271044 |
 | 420925 | quadrate | — | — | 38085 |
 | 420926 | quadraten | — | — | 69151 |
@@ -1137,7 +1137,7 @@
 | 421125 | qualifiziertes | — | — | 53623 |
 | 421126 | qualifizierteste | — | — | 309210 |
 | 421127 | qualifiziertesten | — | — | 234844 |
-| 421128 | qualifizierung | — | — | 22328 |
+| 421128 | qualifizierung | — | kualifikasi | 22328 |
 | 421129 | qualifizierungen | — | — | 150452 |
 | 421130 | qualifizierungs | — | — | 200017 |
 | 421131 | qualifizierungsangebot | — | — | 572855 |
@@ -1362,7 +1362,7 @@
 | 421350 | quallen | — | — | 51999 |
 | 421351 | quallenart | — | — | 550983 |
 | 421352 | qualli | — | — | 470765 |
-| 421353 | qualm | — | — | 39849 |
+| 421353 | qualm | — | asap | 39849 |
 | 421354 | qualme | — | — | 611011 |
 | 421355 | qualmen | — | — | 71259 |
 | 421356 | qualmend | — | — | 550984 |
@@ -1479,7 +1479,7 @@
 | 421467 | quantisiert | — | — | 529763 |
 | 421468 | quantisierte | — | — | 529764 |
 | 421469 | quantisierung | — | — | 225677 |
-| 421470 | quantitativ | — | — | 31485 |
+| 421470 | quantitativ | — | kuantitatif | 31485 |
 | 421471 | quantitative | — | — | 24318 |
 | 421472 | quantitativem | — | — | 543870 |
 | 421473 | quantitativen | — | — | 39850 |
@@ -1498,7 +1498,7 @@
 | 421486 | quantrill | — | — | 250638 |
 | 421487 | quantrills | — | — | 509113 |
 | 421488 | quants | — | — | 381366 |
-| 421489 | quantum | — | — | 22329 |
+| 421489 | quantum | — | kuantitas | 22329 |
 | 421490 | quantz | — | — | 170104 |
 | 421491 | quanz | — | — | 321619 |
 | 421492 | quanzhou | — | — | 611012 |
@@ -1510,7 +1510,7 @@
 | 421498 | quaranta | — | — | 376345 |
 | 421499 | quarante | — | — | 330119 |
 | 421500 | quarantine | — | — | 371365 |
-| 421501 | quarantäne | — | — | 17289 |
+| 421501 | quarantäne | — | karantina | 17289 |
 | 421502 | quarantänelager | — | — | 502437 |
 | 421503 | quarantänemassnahmen | — | — | 309213 |
 | 421504 | quarantänen | — | — | 476802 |
@@ -1632,7 +1632,7 @@
 | 421620 | quartärs | — | — | 260609 |
 | 421621 | quartärstruktur | — | — | 558109 |
 | 421622 | quarum | — | — | 483043 |
-| 421623 | quarz | — | — | 28623 |
+| 421623 | quarz | — | kuarsa | 28623 |
 | 421624 | quarzadern | — | — | 558110 |
 | 421625 | quarzdiorit | — | — | 495893 |
 | 421626 | quarze | — | — | 228609 |
@@ -2008,11 +2008,11 @@
 | 421996 | querfinanziert | — | — | 417995 |
 | 421997 | querfinanzierung | — | — | 274601 |
 | 421998 | querfinger | — | — | 603319 |
-| 421999 | querflöte | — | — | 51194 |
+| 421999 | querflöte | — | suling | 51194 |
 | 422000 | querflöten | — | — | 174805 |
 | 422001 | querflötistin | — | — | 495895 |
 | 422002 | querflügel | — | — | 502440 |
-| 422003 | querformat | — | — | 88778 |
+| 422003 | querformat | — | lanskap | 88778 |
 | 422004 | querformatige | — | — | 565546 |
 | 422005 | querformatigen | — | — | 543875 |
 | 422006 | querfortsatz | — | — | 536768 |
@@ -2210,7 +2210,7 @@
 | 422198 | quesnel | — | — | 412537 |
 | 422199 | quesnoy | — | — | 347954 |
 | 422200 | queso | — | — | 197357 |
-| 422201 | quest | — | — | 17290 |
+| 422201 | quest | — | pencarian | 17290 |
 | 422202 | questa | — | — | 129024 |
 | 422203 | queste | — | — | 222622 |
 | 422204 | questen | — | — | 213767 |
@@ -2250,7 +2250,7 @@
 | 422238 | quetzalcoatl | — | — | 257271 |
 | 422239 | quetzdölsdorf | — | — | 595731 |
 | 422240 | quetzen | — | — | 565550 |
-| 422241 | queue | — | — | 48090 |
+| 422241 | queue | — | ki | 48090 |
 | 422242 | queues | — | — | 136531 |
 | 422243 | queuing | — | — | 550994 |
 | 422244 | quevedo | — | — | 158919 |
@@ -2417,7 +2417,7 @@
 | 422405 | quintanilla | — | — | 522708 |
 | 422406 | quintano | — | — | 522709 |
 | 422407 | quintas | — | — | 325836 |
-| 422408 | quinte | — | — | 80230 |
+| 422408 | quinte | — | kelima | 80230 |
 | 422409 | quintel | — | — | 565552 |
 | 422410 | quinten | — | — | 116793 |
 | 422411 | quintenzirkel | — | — | 325837 |
@@ -2523,7 +2523,7 @@
 | 422511 | quiver | — | — | 476813 |
 | 422512 | quix | — | — | 305120 |
 | 422513 | quixote | — | — | 72302 |
-| 422514 | quiz | — | — | 13607 |
+| 422514 | quiz | — | kuis | 13607 |
 | 422515 | quizduell | — | — | 54412 |
 | 422516 | quizfrage | — | — | 152542 |
 | 422517 | quizfragen | — | — | 136532 |
@@ -2640,7 +2640,7 @@
 | 422628 | quälender | — | — | 165591 |
 | 422629 | quälendes | — | — | 305122 |
 | 422630 | quäler | — | — | 376357 |
-| 422631 | quälerei | — | — | 70193 |
+| 422631 | quälerei | — | kejahatan | 70193 |
 | 422632 | quälereien | — | — | 152543 |
 | 422633 | quälgeist | — | — | 179616 |
 | 422634 | quälgeister | — | — | 216668 |
@@ -2717,7 +2717,7 @@
 | 422705 | rabattcodes | — | — | 174806 |
 | 422706 | rabattcoupon | — | — | 551001 |
 | 422707 | rabattcoupons | — | — | 509125 |
-| 422708 | rabatte | — | — | 16990 |
+| 422708 | rabatte | — | perbatasan | 16990 |
 | 422709 | rabatten | — | — | 49700 |
 | 422710 | rabattes | — | — | 495906 |
 | 422711 | rabattgesetz | — | — | 572876 |
@@ -2986,7 +2986,7 @@
 | 422974 | racist | — | — | 92697 |
 | 422975 | rack | — | — | 45876 |
 | 422976 | racke | — | — | 338908 |
-| 422977 | racker | — | — | 49701 |
+| 422977 | racker | — | bajingan | 49701 |
 | 422978 | rackern | — | — | 118480 |
 | 422979 | rackert | — | — | 225686 |
 | 422980 | rackerte | — | — | 423634 |
@@ -3029,7 +3029,7 @@
 | 423017 | radanhänger | — | — | 495910 |
 | 423018 | radant | — | — | 588071 |
 | 423019 | radantrieb | — | — | 529779 |
-| 423020 | radar | — | — | 11470 |
+| 423020 | radar | — | radar | 11470 |
 | 423021 | radaranlage | — | — | 177220 |
 | 423022 | radaranlagen | — | — | 150460 |
 | 423023 | radarantenne | — | — | 412549 |
@@ -3133,7 +3133,7 @@
 | 423121 | radeks | — | — | 418004 |
 | 423122 | radel | — | — | 140454 |
 | 423123 | radele | — | — | 483057 |
-| 423124 | radeln | — | — | 23909 |
+| 423124 | radeln | — | bersepeda | 23909 |
 | 423125 | radelnd | — | — | 509132 |
 | 423126 | radelnde | — | — | 361887 |
 | 423127 | radelnden | — | — | 386349 |
@@ -3172,13 +3172,13 @@
 | 423160 | radex | — | — | 483060 |
 | 423161 | radfahr | — | — | 144321 |
 | 423162 | radfahrausbildung | — | — | 396473 |
-| 423163 | radfahren | — | — | 11877 |
+| 423163 | radfahren | — | sepeda | 11877 |
 | 423164 | radfahrende | — | — | 123669 |
 | 423165 | radfahrenden | — | — | 216674 |
 | 423166 | radfahrens | — | — | 216675 |
 | 423167 | radfahrer | — | pesepeda | 4790 |
 | 423168 | radfahrerbrücke | — | — | 515995 |
-| 423169 | radfahrerin | — | — | 43161 |
+| 423169 | radfahrerin | — | pesepeda | 43161 |
 | 423170 | radfahrerinnen | — | — | 200023 |
 | 423171 | radfahrern | — | — | 28625 |
 | 423172 | radfahrers | — | — | 110325 |
@@ -3232,7 +3232,7 @@
 | 423220 | radiata | — | — | 228616 |
 | 423221 | radiate | — | — | 551008 |
 | 423222 | radiatio | — | — | 452466 |
-| 423223 | radiation | — | — | 72304 |
+| 423223 | radiation | — | radiasi | 72304 |
 | 423224 | radiations | — | — | 619336 |
 | 423225 | radiative | — | — | 343433 |
 | 423226 | radiator | — | — | 152547 |
@@ -3256,8 +3256,8 @@
 | 423244 | radien | — | — | 72305 |
 | 423245 | radier | — | — | 386350 |
 | 423246 | radieren | — | — | 136534 |
-| 423247 | radierer | — | — | 95432 |
-| 423248 | radiergummi | — | — | 76719 |
+| 423247 | radierer | — | penghapus | 95432 |
+| 423248 | radiergummi | — | penghapus | 76719 |
 | 423249 | radiergummis | — | — | 154671 |
 | 423250 | radiernadel | — | — | 489433 |
 | 423251 | radiert | — | — | 123670 |
@@ -3266,7 +3266,7 @@
 | 423254 | radierten | — | — | 588074 |
 | 423255 | radierung | — | — | 53626 |
 | 423256 | radierungen | — | — | 47324 |
-| 423257 | radieschen | — | — | 46604 |
+| 423257 | radieschen | — | lobak | 46604 |
 | 423258 | radig | — | — | 343434 |
 | 423259 | radii | — | — | 423637 |
 | 423260 | radik | — | — | 446556 |
@@ -3279,7 +3279,7 @@
 | 423267 | radikalen | — | — | 8251 |
 | 423268 | radikalenerlass | — | — | 208174 |
 | 423269 | radikalenerlasses | — | — | 558123 |
-| 423270 | radikaler | — | — | 20547 |
+| 423270 | radikaler | — | radikal | 20547 |
 | 423271 | radikalere | — | — | 94023 |
 | 423272 | radikaleren | — | — | 94024 |
 | 423273 | radikalerer | — | — | 386351 |
@@ -3304,7 +3304,7 @@
 | 423292 | radikalislamische | — | — | 228617 |
 | 423293 | radikalislamischen | — | — | 158927 |
 | 423294 | radikalislamistischen | — | — | 588075 |
-| 423295 | radikalismus | — | — | 49702 |
+| 423295 | radikalismus | — | radikalisme | 49702 |
 | 423296 | radikalität | — | — | 45878 |
 | 423297 | radikalkur | — | — | 247353 |
 | 423298 | radikalliberale | — | — | 551011 |
@@ -3325,7 +3325,7 @@
 | 423313 | radio | — | — | 1721 |
 | 423314 | radioactive | — | — | 111899 |
 | 423315 | radioactivity | — | — | 489435 |
-| 423316 | radioaktiv | — | — | 43162 |
+| 423316 | radioaktiv | — | radioaktif | 43162 |
 | 423317 | radioaktive | — | — | 27692 |
 | 423318 | radioaktivem | — | — | 81379 |
 | 423319 | radioaktiven | — | — | 25972 |
@@ -3503,7 +3503,7 @@
 | 423491 | radiusköpfchen | — | — | 543897 |
 | 423492 | radivoj | — | — | 595741 |
 | 423493 | radivoje | — | — | 509135 |
-| 423494 | radix | — | — | 80233 |
+| 423494 | radix | — | radikal | 80233 |
 | 423495 | radiär | — | — | 458434 |
 | 423496 | radiästhesie | — | — | 352590 |
 | 423497 | radja | — | — | 338912 |
@@ -3536,7 +3536,7 @@
 | 423524 | radlauf | — | — | 264031 |
 | 423525 | radle | — | — | 194731 |
 | 423526 | radlenker | — | — | 572886 |
-| 423527 | radler | — | — | 14561 |
+| 423527 | radler | — | pesepeda | 14561 |
 | 423528 | radlerhose | — | — | 244183 |
 | 423529 | radlerhosen | — | — | 357250 |
 | 423530 | radlerin | — | — | 165593 |
@@ -3610,7 +3610,7 @@
 | 423598 | radreise | — | — | 197363 |
 | 423599 | radreisen | — | — | 184550 |
 | 423600 | radrennbahn | — | — | 152548 |
-| 423601 | radrennen | — | — | 52824 |
+| 423601 | radrennen | — | sepeda | 52824 |
 | 423602 | radrennens | — | — | 219576 |
 | 423603 | radrennfahrer | — | — | 113503 |
 | 423604 | radrennfahrerin | — | — | 489438 |
@@ -3642,7 +3642,7 @@
 | 423630 | radschuhe | — | — | 509137 |
 | 423631 | radschutzstreifen | — | — | 522726 |
 | 423632 | radspieler | — | — | 289548 |
-| 423633 | radsport | — | — | 18916 |
+| 423633 | radsport | — | sepeda | 18916 |
 | 423634 | radsportabteilung | — | — | 330136 |
 | 423635 | radsportbekleidung | — | — | 289549 |
 | 423636 | radsportclub | — | — | 434974 |
@@ -3836,13 +3836,13 @@
 | 423824 | raffinade | — | — | 452471 |
 | 423825 | raffination | — | — | 182008 |
 | 423826 | raffinement | — | — | 250654 |
-| 423827 | raffinerie | — | — | 36307 |
+| 423827 | raffinerie | — | kilang | 36307 |
 | 423828 | raffinerien | — | — | 58679 |
 | 423829 | raffinesse | — | — | 49703 |
 | 423830 | raffinessen | — | — | 132767 |
 | 423831 | raffington | — | — | 595743 |
 | 423832 | raffinieren | — | — | 250655 |
-| 423833 | raffiniert | — | — | 27261 |
+| 423833 | raffiniert | — | lihai | 27261 |
 | 423834 | raffinierte | — | — | 38692 |
 | 423835 | raffiniertem | — | — | 192205 |
 | 423836 | raffinierten | — | — | 51197 |
@@ -3902,7 +3902,7 @@
 | 423890 | ragazzo | — | — | 366629 |
 | 423891 | ragdoll | — | — | 371386 |
 | 423892 | rage | — | — | 16991 |
-| 423893 | ragen | — | — | 21958 |
+| 423893 | ragen | — | proyek | 21958 |
 | 423894 | ragend | — | — | 334489 |
 | 423895 | ragende | — | — | 134637 |
 | 423896 | ragenden | — | — | 101063 |
@@ -4268,7 +4268,7 @@
 | 424256 | raitz | — | — | 228620 |
 | 424257 | raiz | — | — | 588088 |
 | 424258 | raj | — | — | 57808 |
-| 424259 | raja | — | — | 35741 |
+| 424259 | raja | — | raja | 35741 |
 | 424260 | rajab | — | — | 330145 |
 | 424261 | rajada | — | — | 418012 |
 | 424262 | rajah | — | — | 187107 |
@@ -4451,12 +4451,12 @@
 | 424439 | ralswiek | — | — | 222637 |
 | 424440 | raluca | — | — | 334491 |
 | 424441 | ram | — | — | 8566 |
-| 424442 | rama | — | — | 31970 |
+| 424442 | rama | — | rama | 31970 |
 | 424443 | ramachandran | — | — | 423653 |
 | 424444 | ramackers | — | — | 429171 |
 | 424445 | ramada | — | — | 87499 |
 | 424446 | ramadama | — | — | 509143 |
-| 424447 | ramadan | — | — | 26392 |
+| 424447 | ramadan | — | ramadan | 26392 |
 | 424448 | ramadani | — | — | 231731 |
 | 424449 | ramadans | — | — | 210927 |
 | 424450 | ramadi | — | — | 237923 |
@@ -4649,7 +4649,7 @@
 | 424637 | ramsays | — | — | 313268 |
 | 424638 | ramsbeck | — | — | 321643 |
 | 424639 | ramsberg | — | — | 264037 |
-| 424640 | ramsch | — | — | 56085 |
+| 424640 | ramsch | — | jung | 56085 |
 | 424641 | ramschladen | — | — | 357263 |
 | 424642 | ramschläden | — | — | 489446 |
 | 424643 | ramschniveau | — | — | 489447 |
@@ -4817,7 +4817,7 @@
 | 424805 | randoll | — | — | 440803 |
 | 424806 | randolph | — | — | 39252 |
 | 424807 | randolphs | — | — | 452483 |
-| 424808 | random | — | — | 11680 |
+| 424808 | random | — | acak | 11680 |
 | 424809 | randomhouse | — | — | 446573 |
 | 424810 | randomised | — | — | 407097 |
 | 424811 | randomisiert | — | — | 167895 |
@@ -4931,7 +4931,7 @@
 | 424919 | rangeschafft | — | — | 489453 |
 | 424920 | rangetraut | — | — | 293359 |
 | 424921 | rangezogen | — | — | 572904 |
-| 424922 | rangfolge | — | — | 39853 |
+| 424922 | rangfolge | — | peringkat | 39853 |
 | 424923 | rangfolgen | — | — | 371396 |
 | 424924 | ranggen | — | — | 619367 |
 | 424925 | ranghohe | — | — | 111903 |
@@ -5047,7 +5047,7 @@
 | 425035 | rankhilfen | — | — | 565584 |
 | 425036 | rankin | — | — | 73345 |
 | 425037 | rankine | — | — | 241045 |
-| 425038 | ranking | — | — | 10490 |
+| 425038 | ranking | — | peringkat | 10490 |
 | 425039 | rankingfaktoren | — | — | 330149 |
 | 425040 | rankings | — | — | 32480 |
 | 425041 | rankingshow | — | — | 446575 |
@@ -5198,7 +5198,7 @@
 | 425186 | rapgruppe | — | — | 529804 |
 | 425187 | raph | — | — | 189675 |
 | 425188 | rapha | — | — | 163392 |
-| 425189 | raphael | — | — | 14068 |
+| 425189 | raphael | — | rafael | 14068 |
 | 425190 | raphaela | — | — | 118487 |
 | 425191 | raphaels | — | — | 189676 |
 | 425192 | raphaelsklinik | — | — | 476835 |
@@ -5489,7 +5489,7 @@
 | 425477 | rasierapparate | — | — | 313270 |
 | 425478 | rasiercreme | — | — | 170116 |
 | 425479 | rasiere | — | — | 56924 |
-| 425480 | rasieren | — | — | 15372 |
+| 425480 | rasieren | — | cukur | 15372 |
 | 425481 | rasierens | — | — | 580376 |
 | 425482 | rasierer | — | — | 35742 |
 | 425483 | rasierern | — | — | 338927 |
@@ -5670,10 +5670,10 @@
 | 425658 | rassismusvorwurf | — | — | 440812 |
 | 425659 | rassismusvorwürfe | — | — | 189678 |
 | 425660 | rassismusvorwürfen | — | — | 267588 |
-| 425661 | rassist | — | — | 17621 |
+| 425661 | rassist | — | rasis | 17621 |
 | 425662 | rassisten | — | — | 12922 |
 | 425663 | rassistenpack | — | — | 376385 |
-| 425664 | rassistin | — | — | 88786 |
+| 425664 | rassistin | — | rasis | 88786 |
 | 425665 | rassistinnen | — | — | 325865 |
 | 425666 | rassistisch | — | — | 10673 |
 | 425667 | rassistische | — | — | 12706 |
@@ -5709,7 +5709,7 @@
 | 425697 | rastede | — | — | 83858 |
 | 425698 | rasteder | — | — | 429176 |
 | 425699 | rastelli | — | — | 386367 |
-| 425700 | rasten | — | — | 25973 |
+| 425700 | rasten | — | halte | 25973 |
 | 425701 | rastenberg | — | — | 177231 |
 | 425702 | rastenburg | — | — | 165600 |
 | 425703 | rastend | — | — | 495937 |
@@ -5815,7 +5815,7 @@
 | 425803 | rates | — | — | 8868 |
 | 425804 | ratesendung | — | — | 495938 |
 | 425805 | rateshow | — | — | 407111 |
-| 425806 | ratespiel | — | — | 87506 |
+| 425806 | ratespiel | — | kuis | 87506 |
 | 425807 | ratespiele | — | — | 222645 |
 | 425808 | ratespielen | — | — | 464579 |
 | 425809 | ratet | — | — | 32481 |
@@ -5938,7 +5938,7 @@
 | 425926 | ratingverfahren | — | — | 429180 |
 | 425927 | ratio | — | — | 20550 |
 | 425928 | ration | — | — | 56086 |
-| 425929 | rational | — | — | 16142 |
+| 425929 | rational | — | rasional | 16142 |
 | 425930 | rationale | — | — | 18246 |
 | 425931 | rationalem | — | — | 125445 |
 | 425932 | rationalen | — | — | 21604 |
@@ -5950,7 +5950,7 @@
 | 425938 | rationalisiert | — | — | 108768 |
 | 425939 | rationalisierte | — | — | 376387 |
 | 425940 | rationalisierten | — | — | 361916 |
-| 425941 | rationalisierung | — | — | 49705 |
+| 425941 | rationalisierung | — | rasionalisasi | 49705 |
 | 425942 | rationalisierungen | — | — | 158934 |
 | 425943 | rationalisierungs | — | — | 257290 |
 | 425944 | rationalisierungsdruck | — | — | 595768 |
@@ -6120,11 +6120,11 @@
 | 426108 | ratsweg | — | — | 452496 |
 | 426109 | ratszimmer | — | — | 458467 |
 | 426110 | ratt | — | — | 213779 |
-| 426111 | rattan | — | — | 86255 |
+| 426111 | rattan | — | rotan | 86255 |
 | 426112 | rattanmöbel | — | — | 551051 |
 | 426113 | rattay | — | — | 189679 |
 | 426114 | rattazzi | — | — | 522763 |
-| 426115 | ratte | — | — | 16425 |
+| 426115 | ratte | — | tikus | 16425 |
 | 426116 | rattelschneck | — | — | 470814 |
 | 426117 | rattelsdorf | — | — | 247368 |
 | 426118 | ratten | — | — | 10113 |
@@ -6181,7 +6181,7 @@
 | 426169 | rattus | — | — | 210936 |
 | 426170 | ratu | — | — | 458468 |
 | 426171 | ratushny | — | — | 580387 |
-| 426172 | ratz | — | — | 62281 |
+| 426172 | ratz | — | tikus | 62281 |
 | 426173 | ratzdorf | — | — | 396501 |
 | 426174 | ratze | — | — | 274625 |
 | 426175 | ratzeburg | — | — | 52004 |
@@ -6205,7 +6205,7 @@
 | 426193 | ratzka | — | — | 446587 |
 | 426194 | ratzke | — | — | 325870 |
 | 426195 | ratzmann | — | — | 257291 |
-| 426196 | rau | — | — | 13165 |
+| 426196 | rau | — | kasar | 13165 |
 | 426197 | raub | — | — | 10114 |
 | 426198 | raubach | — | — | 281972 |
 | 426199 | raubal | — | — | 483085 |
@@ -6223,7 +6223,7 @@
 | 426211 | raubeinige | — | — | 371407 |
 | 426212 | raubeinigen | — | — | 391451 |
 | 426213 | raubeiniger | — | — | 440817 |
-| 426214 | rauben | — | — | 16143 |
+| 426214 | rauben | — | rampok | 16143 |
 | 426215 | raubend | — | — | 213781 |
 | 426216 | raubende | — | — | 452497 |
 | 426217 | raubenden | — | — | 305141 |
@@ -6306,7 +6306,7 @@
 | 426294 | rauchbombe | — | — | 154687 |
 | 426295 | rauchbomben | — | — | 150472 |
 | 426296 | rauchdichte | — | — | 611088 |
-| 426297 | rauche | — | — | 17623 |
+| 426297 | rauche | — | rokok | 17623 |
 | 426298 | rauchen | — | — | 3243 |
 | 426299 | rauchenberger | — | — | 321652 |
 | 426300 | rauchend | — | — | 75535 |
@@ -6477,7 +6477,7 @@
 | 426465 | raufeisen | — | — | 334507 |
 | 426466 | raufen | — | — | 51200 |
 | 426467 | raufer | — | — | 440819 |
-| 426468 | rauferei | — | — | 86256 |
+| 426468 | rauferei | — | tawuran | 86256 |
 | 426469 | raufereien | — | — | 121887 |
 | 426470 | rauff | — | — | 338939 |
 | 426471 | rauffahren | — | — | 317498 |
@@ -7608,7 +7608,7 @@
 | 427596 | reaktivierungen | — | — | 418041 |
 | 427597 | reaktivität | — | — | 101069 |
 | 427598 | reaktivpanzerung | — | — | 285805 |
-| 427599 | reaktor | — | — | 20231 |
+| 427599 | reaktor | — | reaktor | 20231 |
 | 427600 | reaktoranlage | — | — | 522776 |
 | 427601 | reaktorbau | — | — | 611097 |
 | 427602 | reaktorbehälter | — | — | 407125 |
@@ -7670,7 +7670,7 @@
 | 427658 | realignment | — | — | 580406 |
 | 427659 | realinvestitionen | — | — | 595784 |
 | 427660 | realis | — | — | 347979 |
-| 427661 | realisation | — | — | 60506 |
+| 427661 | realisation | — | realisasi | 60506 |
 | 427662 | realisationen | — | — | 361926 |
 | 427663 | realisationsprinzip | — | — | 509183 |
 | 427664 | realisator | — | — | 418044 |
@@ -7966,7 +7966,7 @@
 | 427954 | rebellierten | — | — | 125452 |
 | 427955 | rebellin | — | — | 91412 |
 | 427956 | rebellinnen | — | — | 588133 |
-| 427957 | rebellion | — | — | 15373 |
+| 427957 | rebellion | — | pemberontakan | 15373 |
 | 427958 | rebellionen | — | — | 167906 |
 | 427959 | rebellions | — | — | 565615 |
 | 427960 | rebellious | — | — | 429200 |
@@ -8433,7 +8433,7 @@
 | 428421 | rechtfertigt | — | — | 12707 |
 | 428422 | rechtfertigte | — | — | 41125 |
 | 428423 | rechtfertigten | — | — | 107191 |
-| 428424 | rechtfertigung | — | — | 11057 |
+| 428424 | rechtfertigung | — | alibi | 11057 |
 | 428425 | rechtfertigungen | — | — | 68094 |
 | 428426 | rechtfertigungs | — | — | 371416 |
 | 428427 | rechtfertigungsdruck | — | — | 254004 |
@@ -8605,7 +8605,7 @@
 | 428593 | rechtsbüchern | — | — | 565625 |
 | 428594 | rechtsbündig | — | — | 352631 |
 | 428595 | rechtsbürgerlichen | — | — | 452521 |
-| 428596 | rechtschaffen | — | — | 76731 |
+| 428596 | rechtschaffen | — | lurus | 76731 |
 | 428597 | rechtschaffend | — | — | 558180 |
 | 428598 | rechtschaffende | — | — | 381416 |
 | 428599 | rechtschaffenden | — | — | 347984 |
@@ -9497,7 +9497,7 @@
 | 429485 | redakteurinnen | — | — | 154696 |
 | 429486 | redakteurs | — | — | 82617 |
 | 429487 | redaktion | — | ruang redaksi | 3886 |
-| 429488 | redaktionell | — | — | 48899 |
+| 429488 | redaktionell | — | editorial | 48899 |
 | 429489 | redaktionelle | — | — | 31019 |
 | 429490 | redaktionellem | — | — | 325890 |
 | 429491 | redaktionellen | — | — | 39859 |
@@ -9805,7 +9805,7 @@
 | 429793 | reduit | — | — | 142397 |
 | 429794 | reduits | — | — | 386398 |
 | 429795 | reduktase | — | — | 200059 |
-| 429796 | reduktion | — | — | 10310 |
+| 429796 | reduktion | — | reduksi | 10310 |
 | 429797 | reduktionen | — | — | 108778 |
 | 429798 | reduktionismus | — | — | 200060 |
 | 429799 | reduktionistisch | — | — | 366672 |
@@ -9889,7 +9889,7 @@
 | 429877 | reel | — | — | 57814 |
 | 429878 | reele | — | — | 412617 |
 | 429879 | reeling | — | — | 338970 |
-| 429880 | reell | — | — | 82620 |
+| 429880 | reell | — | riil | 82620 |
 | 429881 | reelle | — | — | 33535 |
 | 429882 | reellem | — | — | 551097 |
 | 429883 | reellen | — | — | 34077 |
@@ -10816,7 +10816,7 @@
 | 430804 | regenschauer | — | — | 39262 |
 | 430805 | regenschauern | — | — | 120207 |
 | 430806 | regenschauers | — | — | 423701 |
-| 430807 | regenschirm | — | — | 25546 |
+| 430807 | regenschirm | — | payung | 25546 |
 | 430808 | regenschirme | — | — | 63220 |
 | 430809 | regenschirmen | — | — | 138504 |
 | 430810 | regenschirms | — | — | 278251 |
@@ -10829,7 +10829,7 @@
 | 430817 | regenstauf | — | — | 85070 |
 | 430818 | regenstein | — | — | 154702 |
 | 430819 | regensturm | — | — | 361947 |
-| 430820 | regent | — | — | 29068 |
+| 430820 | regent | — | wali | 29068 |
 | 430821 | regent's | — | — | 309267 |
 | 430822 | regentag | — | — | 108782 |
 | 430823 | regentage | — | — | 83872 |
@@ -10841,7 +10841,7 @@
 | 430829 | regenten | — | — | 29069 |
 | 430830 | regentenbau | — | — | 401821 |
 | 430831 | regenthal | — | — | 595825 |
-| 430832 | regentin | — | — | 56095 |
+| 430832 | regentin | — | wali | 56095 |
 | 430833 | regentinnen | — | — | 429222 |
 | 430834 | regentonne | — | — | 150487 |
 | 430835 | regentonnen | — | — | 285823 |
@@ -11291,7 +11291,7 @@
 | 431279 | regimekritischen | — | — | 228648 |
 | 431280 | regimekritischer | — | — | 458525 |
 | 431281 | regimen | — | — | 68097 |
-| 431282 | regiment | — | — | 10312 |
+| 431282 | regiment | — | resimen | 10312 |
 | 431283 | regimente | — | — | 200067 |
 | 431284 | regimenten | — | — | 502537 |
 | 431285 | regimenter | — | — | 31491 |
@@ -11714,7 +11714,7 @@
 | 431702 | reglementierungen | — | — | 138506 |
 | 431703 | reglements | — | — | 88810 |
 | 431704 | reglen | — | — | 470880 |
-| 431705 | regler | — | — | 30515 |
+| 431705 | regler | — | gubernur | 30515 |
 | 431706 | reglern | — | — | 125465 |
 | 431707 | reglers | — | — | 132785 |
 | 431708 | regli | — | — | 343492 |
@@ -11735,7 +11735,7 @@
 | 431723 | regnaud | — | — | 558220 |
 | 431724 | regnault | — | — | 192233 |
 | 431725 | regne | — | — | 205437 |
-| 431726 | regnen | — | — | 14564 |
+| 431726 | regnen | — | hujan | 14564 |
 | 431727 | regner | — | — | 92715 |
 | 431728 | regnerisch | — | — | 58691 |
 | 431729 | regnerische | — | — | 104126 |
@@ -11853,7 +11853,7 @@
 | 431841 | regulierbarer | — | — | 452554 |
 | 431842 | regulierbarkeit | — | — | 595841 |
 | 431843 | reguliere | — | — | 321690 |
-| 431844 | regulieren | — | — | 19568 |
+| 431844 | regulieren | — | memerintah | 19568 |
 | 431845 | regulierend | — | — | 116823 |
 | 431846 | regulierende | — | — | 146406 |
 | 431847 | regulierenden | — | — | 165624 |
@@ -11885,7 +11885,7 @@
 | 431873 | regulierungswut | — | — | 321691 |
 | 431874 | regulis | — | — | 470882 |
 | 431875 | regulus | — | — | 118513 |
-| 431876 | regulär | — | — | 17294 |
+| 431876 | regulär | — | beraturan | 17294 |
 | 431877 | reguläre | — | — | 13613 |
 | 431878 | regulärem | — | — | 148433 |
 | 431879 | regulären | — | — | 8416 |
@@ -11907,7 +11907,7 @@
 | 431895 | rehab | — | — | 110347 |
 | 431896 | rehabeam | — | — | 309277 |
 | 431897 | rehabilitanden | — | — | 241069 |
-| 431898 | rehabilitation | — | — | 16146 |
+| 431898 | rehabilitation | — | rehabilitasi | 16146 |
 | 431899 | rehabilitationen | — | — | 483142 |
 | 431900 | rehabilitations | — | — | 148434 |
 | 431901 | rehabilitationsbehandlung | — | — | 543985 |
@@ -12072,7 +12072,7 @@
 | 432060 | reibstein | — | — | 352657 |
 | 432061 | reibsteine | — | — | 603436 |
 | 432062 | reibt | — | — | 24328 |
-| 432063 | reibung | — | — | 26839 |
+| 432063 | reibung | — | gesekan | 26839 |
 | 432064 | reibungen | — | — | 120211 |
 | 432065 | reibungs | — | — | 274662 |
 | 432066 | reibungsarm | — | — | 580459 |
@@ -12416,7 +12416,7 @@
 | 432404 | reichskammergericht | — | — | 104129 |
 | 432405 | reichskammergerichts | — | — | 189702 |
 | 432406 | reichskanzlei | — | — | 65169 |
-| 432407 | reichskanzler | — | — | 23918 |
+| 432407 | reichskanzler | — | kanselir | 23918 |
 | 432408 | reichskanzleramt | — | — | 423713 |
 | 432409 | reichskanzlerplatz | — | — | 558233 |
 | 432410 | reichskanzlers | — | — | 82629 |
@@ -12604,7 +12604,7 @@
 | 432592 | reichstagswahl | — | — | 107202 |
 | 432593 | reichstagswahlen | — | — | 88813 |
 | 432594 | reichstagung | — | — | 572987 |
-| 432595 | reichstaler | — | — | 94046 |
+| 432595 | reichstaler | — | ringgit | 94046 |
 | 432596 | reichstalern | — | — | 184579 |
 | 432597 | reichstaller | — | — | 603445 |
 | 432598 | reichste | — | — | 28161 |
@@ -13079,7 +13079,7 @@
 | 433067 | reinet | — | — | 595853 |
 | 433068 | reinette | — | — | 213814 |
 | 433069 | reinfahren | — | — | 113530 |
-| 433070 | reinfall | — | — | 51214 |
+| 433070 | reinfall | — | kekecewaan | 51214 |
 | 433071 | reinfalle | — | — | 241077 |
 | 433072 | reinfallen | — | — | 52008 |
 | 433073 | reinfeiern | — | — | 313315 |
@@ -13122,7 +13122,7 @@
 | 433110 | reingeguckt | — | — | 94047 |
 | 433111 | reingehauen | — | — | 70210 |
 | 433112 | reingehe | — | — | 330206 |
-| 433113 | reingehen | — | — | 37497 |
+| 433113 | reingehen | — | masuk | 37497 |
 | 433114 | reingeholt | — | — | 95464 |
 | 433115 | reingehst | — | — | 357320 |
 | 433116 | reingeht | — | — | 64186 |
@@ -13362,7 +13362,7 @@
 | 433350 | reinknien | — | — | 271114 |
 | 433351 | reinkniet | — | — | 483153 |
 | 433352 | reinkomme | — | — | 167928 |
-| 433353 | reinkommen | — | — | 22753 |
+| 433353 | reinkommen | — | masuk | 22753 |
 | 433354 | reinkommst | — | — | 202781 |
 | 433355 | reinkommt | — | — | 25548 |
 | 433356 | reinkopieren | — | — | 357325 |
@@ -13753,7 +13753,7 @@
 | 433741 | reisegeld | — | — | 154715 |
 | 433742 | reisegenehmigung | — | — | 321714 |
 | 433743 | reisegenehmigungen | — | — | 470901 |
-| 433744 | reisegepäck | — | — | 74437 |
+| 433744 | reisegepäck | — | bagasi | 74437 |
 | 433745 | reisegepäcks | — | — | 407175 |
 | 433746 | reisegepäckversicherung | — | — | 595861 |
 | 433747 | reisegeschichte | — | — | 476912 |
@@ -13875,7 +13875,7 @@
 | 433863 | reisepapiere | — | — | 366701 |
 | 433864 | reisepartner | — | — | 130926 |
 | 433865 | reisepartnerin | — | — | 595863 |
-| 433866 | reisepass | — | — | 19234 |
+| 433866 | reisepass | — | paspor | 19234 |
 | 433867 | reisepasses | — | — | 111931 |
 | 433868 | reiseplan | — | — | 102599 |
 | 433869 | reiseplaner | — | — | 573005 |
@@ -13947,7 +13947,7 @@
 | 433935 | reisetagebücher | — | — | 231772 |
 | 433936 | reisetagebüchern | — | — | 396556 |
 | 433937 | reisetagen | — | — | 391509 |
-| 433938 | reisetasche | — | — | 52011 |
+| 433938 | reisetasche | — | koper | 52011 |
 | 433939 | reisetaschen | — | — | 123701 |
 | 433940 | reiseteam | — | — | 603460 |
 | 433941 | reiseteil | — | — | 381463 |
@@ -14005,7 +14005,7 @@
 | 433993 | reisezeitraum | — | — | 418094 |
 | 433994 | reisezentren | — | — | 357331 |
 | 433995 | reisezentrum | — | — | 90109 |
-| 433996 | reiseziel | — | — | 21964 |
+| 433996 | reiseziel | — | destinasi | 21964 |
 | 433997 | reiseziele | — | — | 48111 |
 | 433998 | reisezielen | — | — | 152586 |
 | 433999 | reiseziels | — | — | 376448 |
@@ -14286,7 +14286,7 @@
 | 434274 | reits | — | — | 115186 |
 | 434275 | reitsamer | — | — | 603462 |
 | 434276 | reitsch | — | — | 189713 |
-| 434277 | reitschule | — | — | 67106 |
+| 434277 | reitschule | — | bundaran | 67106 |
 | 434278 | reitschulen | — | — | 435066 |
 | 434279 | reitschuster | — | — | 205446 |
 | 434280 | reitschüler | — | — | 321718 |
@@ -14311,7 +14311,7 @@
 | 434299 | reitter | — | — | 140481 |
 | 434300 | reitterer | — | — | 334558 |
 | 434301 | reittherapie | — | — | 278271 |
-| 434302 | reittier | — | — | 95466 |
+| 434302 | reittier | — | tunggangan | 95466 |
 | 434303 | reittiere | — | — | 156800 |
 | 434304 | reittieren | — | — | 391514 |
 | 434305 | reitturnier | — | — | 111934 |
@@ -14393,7 +14393,7 @@
 | 434381 | reizung | — | — | 58694 |
 | 434382 | reizungen | — | — | 75550 |
 | 434383 | reizverarbeitung | — | — | 496026 |
-| 434384 | reizvoll | — | — | 26400 |
+| 434384 | reizvoll | — | menarik | 26400 |
 | 434385 | reizvolle | — | — | 36315 |
 | 434386 | reizvollem | — | — | 412664 |
 | 434387 | reizvollen | — | — | 48112 |
@@ -14490,7 +14490,7 @@
 | 434478 | rekonstruierter | — | — | 325921 |
 | 434479 | rekonstruiertes | — | — | 361972 |
 | 434480 | rekonstruierung | — | — | 529914 |
-| 434481 | rekonstruktion | — | — | 13840 |
+| 434481 | rekonstruktion | — | rekonstruksi | 13840 |
 | 434482 | rekonstruktionen | — | — | 67108 |
 | 434483 | rekonstruktions | — | — | 483167 |
 | 434484 | rekonstruktionsarbeiten | — | — | 446661 |
@@ -14617,12 +14617,12 @@
 | 434605 | rekreation | — | — | 371466 |
 | 434606 | rekristallisation | — | — | 334559 |
 | 434607 | rekristallisiert | — | — | 522853 |
-| 434608 | rekrut | — | — | 76745 |
+| 434608 | rekrut | — | rekrut | 76745 |
 | 434609 | rekruten | — | — | 21967 |
 | 434610 | rekrutenausbildung | — | — | 476923 |
 | 434611 | rekrutenschule | — | — | 179663 |
 | 434612 | rekrutiere | — | — | 202787 |
-| 434613 | rekrutieren | — | — | 25982 |
+| 434613 | rekrutieren | — | rekrut | 25982 |
 | 434614 | rekrutierenden | — | — | 595875 |
 | 434615 | rekrutierer | — | — | 317557 |
 | 434616 | rekrutiert | — | — | 23542 |
@@ -14663,7 +14663,7 @@
 | 434651 | rektorinnen | — | — | 440890 |
 | 434652 | rektors | — | — | 56100 |
 | 434653 | rektoskopie | — | — | 573016 |
-| 434654 | rektum | — | — | 69179 |
+| 434654 | rektum | — | rektum | 69179 |
 | 434655 | rektumkarzinom | — | — | 386440 |
 | 434656 | rektums | — | — | 339011 |
 | 434657 | rektus | — | — | 509263 |
@@ -15737,7 +15737,7 @@
 | 435725 | renovierten | — | — | 41796 |
 | 435726 | renovierter | — | — | 282039 |
 | 435727 | renoviertes | — | — | 192247 |
-| 435728 | renovierung | — | — | 11473 |
+| 435728 | renovierung | — | renovasi | 11473 |
 | 435729 | renovierungen | — | — | 47342 |
 | 435730 | renovierungs | — | — | 116836 |
 | 435731 | renovierungsarbeiten | — | — | 35760 |
@@ -15953,7 +15953,7 @@
 | 435941 | rentnerdasein | — | — | 334566 |
 | 435942 | rentnerehepaar | — | — | 352678 |
 | 435943 | rentnergeneration | — | — | 396574 |
-| 435944 | rentnerin | — | — | 26403 |
+| 435944 | rentnerin | — | pensiunan | 26403 |
 | 435945 | rentnerinnen | — | — | 83883 |
 | 435946 | rentnerleben | — | — | 371476 |
 | 435947 | rentnern | — | — | 38700 |
@@ -16194,7 +16194,7 @@
 | 436182 | repond | — | — | 496054 |
 | 436183 | reponiert | — | — | 435086 |
 | 436184 | report | — | — | 6677 |
-| 436185 | reportage | — | — | 11880 |
+| 436185 | reportage | — | laporan | 11880 |
 | 436186 | reportagefotografie | — | — | 376462 |
 | 436187 | reportagen | — | — | 17629 |
 | 436188 | reportagereihe | — | — | 330230 |
@@ -16202,7 +16202,7 @@
 | 436190 | reported | — | — | 150507 |
 | 436191 | reporten | — | — | 90118 |
 | 436192 | reporter | — | jurnalis | 5381 |
-| 436193 | reporterin | — | — | 20236 |
+| 436193 | reporterin | — | jurnalis | 20236 |
 | 436194 | reporterinnen | — | — | 174854 |
 | 436195 | reportern | — | — | 41137 |
 | 436196 | reporterpreis | — | — | 558269 |
@@ -16326,12 +16326,12 @@
 | 436314 | repros | — | — | 435088 |
 | 436315 | reprotechnik | — | — | 536926 |
 | 436316 | reprä | — | — | 595903 |
-| 436317 | repräsentant | — | — | 24332 |
+| 436317 | repräsentant | — | wakil | 24332 |
 | 436318 | repräsentanten | — | — | 16995 |
 | 436319 | repräsentantenhaus | — | — | 33541 |
 | 436320 | repräsentantenhauses | — | — | 85084 |
 | 436321 | repräsentantenversammlung | — | — | 458578 |
-| 436322 | repräsentantin | — | — | 83885 |
+| 436322 | repräsentantin | — | wakil | 83885 |
 | 436323 | repräsentantinnen | — | — | 234926 |
 | 436324 | repräsentanz | — | — | 59630 |
 | 436325 | repräsentanzen | — | — | 192251 |
@@ -16353,7 +16353,7 @@
 | 436341 | repräsentationssystem | — | — | 529937 |
 | 436342 | repräsentationszwecke | — | — | 588247 |
 | 436343 | repräsentationszwecken | — | — | 371481 |
-| 436344 | repräsentativ | — | — | 19571 |
+| 436344 | repräsentativ | — | prestisius | 19571 |
 | 436345 | repräsentativbefragung | — | — | 330234 |
 | 436346 | repräsentative | — | — | 14073 |
 | 436347 | repräsentativem | — | — | 301286 |
@@ -16435,7 +16435,7 @@
 | 436423 | repulse | — | — | 407203 |
 | 436424 | repulsion | — | — | 285855 |
 | 436425 | reputable | — | — | 470932 |
-| 436426 | reputation | — | — | 21606 |
+| 436426 | reputation | — | reputasi | 21606 |
 | 436427 | reputationen | — | — | 516152 |
 | 436428 | reputations | — | — | 464682 |
 | 436429 | reputationsmanagement | — | — | 244245 |
@@ -16533,7 +16533,7 @@
 | 436521 | reserl | — | — | 282046 |
 | 436522 | reserpin | — | — | 321729 |
 | 436523 | reserva | — | — | 101090 |
-| 436524 | reservat | — | — | 35169 |
+| 436524 | reservat | — | pesanan | 35169 |
 | 436525 | reservata | — | — | 573038 |
 | 436526 | reservate | — | — | 110352 |
 | 436527 | reservaten | — | — | 129068 |
@@ -16588,7 +16588,7 @@
 | 436576 | reserveübung | — | — | 565733 |
 | 436577 | reservier | — | — | 197415 |
 | 436578 | reserviere | — | — | 115193 |
-| 436579 | reservieren | — | — | 18919 |
+| 436579 | reservieren | — | pesan | 18919 |
 | 436580 | reservierst | — | — | 446680 |
 | 436581 | reserviert | — | — | 10314 |
 | 436582 | reservierte | — | — | 69180 |
@@ -16596,7 +16596,7 @@
 | 436584 | reservierter | — | — | 161162 |
 | 436585 | reserviertes | — | — | 361983 |
 | 436586 | reserviertheit | — | — | 216728 |
-| 436587 | reservierung | — | — | 21607 |
+| 436587 | reservierung | — | pesanan | 21607 |
 | 436588 | reservierungen | — | — | 35170 |
 | 436589 | reservierungs | — | — | 244247 |
 | 436590 | reservierungspflicht | — | — | 357351 |
@@ -16791,7 +16791,7 @@
 | 436779 | resozialisation | — | — | 516155 |
 | 436780 | resozialisieren | — | — | 260705 |
 | 436781 | resozialisiert | — | — | 194789 |
-| 436782 | resozialisierung | — | — | 64190 |
+| 436782 | resozialisierung | — | rehabilitasi | 64190 |
 | 436783 | resozialisierungsmassnahmen | — | — | 529942 |
 | 436784 | resp | — | — | 24706 |
 | 436785 | respawn | — | — | 154722 |
@@ -16903,7 +16903,7 @@
 | 436891 | ressl | — | — | 588255 |
 | 436892 | ressler | — | — | 163439 |
 | 436893 | ressmann | — | — | 440913 |
-| 436894 | ressort | — | — | 22339 |
+| 436894 | ressort | — | portofolio | 22339 |
 | 436895 | ressortabstimmung | — | — | 386456 |
 | 436896 | ressortchef | — | — | 205464 |
 | 436897 | ressortchefin | — | — | 551174 |
@@ -17169,7 +17169,7 @@
 | 437157 | restriktion | — | — | 116839 |
 | 437158 | restriktionen | — | — | 35171 |
 | 437159 | restriktionsenzyme | — | — | 509297 |
-| 437160 | restriktiv | — | — | 62298 |
+| 437160 | restriktiv | — | ketat | 62298 |
 | 437161 | restriktive | — | — | 45197 |
 | 437162 | restriktiven | — | — | 52015 |
 | 437163 | restriktiver | — | — | 90120 |
@@ -17349,7 +17349,7 @@
 | 437337 | retikuläre | — | — | 297351 |
 | 437338 | retikulären | — | — | 429273 |
 | 437339 | retin | — | — | 603495 |
-| 437340 | retina | — | — | 38097 |
+| 437340 | retina | — | retina | 38097 |
 | 437341 | retinaculum | — | — | 361995 |
 | 437342 | retinae | — | — | 401883 |
 | 437343 | retinal | — | — | 237978 |
@@ -17458,9 +17458,9 @@
 | 437446 | rettenmaier | — | — | 247415 |
 | 437447 | rettenmeier | — | — | 565742 |
 | 437448 | rettens | — | — | 580528 |
-| 437449 | retter | — | — | 11684 |
+| 437449 | retter | — | juruselamat | 11684 |
 | 437450 | retterath | — | — | 418125 |
-| 437451 | retterin | — | — | 71283 |
+| 437451 | retterin | — | juruselamat | 71283 |
 | 437452 | retterinnen | — | — | 595921 |
 | 437453 | rettern | — | — | 115197 |
 | 437454 | retterode | — | — | 470945 |
@@ -17473,7 +17473,7 @@
 | 437461 | rettete | — | — | 12709 |
 | 437462 | retteten | — | — | 36319 |
 | 437463 | retti | — | — | 348046 |
-| 437464 | rettich | — | — | 52839 |
+| 437464 | rettich | — | lobak | 52839 |
 | 437465 | rettiche | — | — | 216735 |
 | 437466 | rettig | — | — | 68107 |
 | 437467 | retting | — | — | 452609 |
@@ -17485,7 +17485,7 @@
 | 437473 | rettung | — | — | 4883 |
 | 437474 | rettungen | — | — | 154724 |
 | 437475 | rettungs | — | — | 46626 |
-| 437476 | rettungsaktion | — | — | 35172 |
+| 437476 | rettungsaktion | — | penyelamatan | 35172 |
 | 437477 | rettungsaktionen | — | — | 102607 |
 | 437478 | rettungsanker | — | — | 125479 |
 | 437479 | rettungsanstalt | — | — | 376469 |
@@ -17496,7 +17496,7 @@
 | 437484 | rettungsausrüstung | — | — | 509302 |
 | 437485 | rettungsbemühungen | — | — | 386462 |
 | 437486 | rettungsboje | — | — | 429276 |
-| 437487 | rettungsboot | — | — | 53635 |
+| 437487 | rettungsboot | — | sekoci | 53635 |
 | 437488 | rettungsboote | — | — | 72326 |
 | 437489 | rettungsbooten | — | — | 146429 |
 | 437490 | rettungsbootes | — | — | 348047 |
@@ -17602,7 +17602,7 @@
 | 437590 | rettungsring | — | — | 85088 |
 | 437591 | rettungsringe | — | — | 174863 |
 | 437592 | rettungsringen | — | — | 412686 |
-| 437593 | rettungssanitäter | — | — | 37500 |
+| 437593 | rettungssanitäter | — | paramedis | 37500 |
 | 437594 | rettungssanitäterin | — | — | 418128 |
 | 437595 | rettungssanitätern | — | — | 228677 |
 | 437596 | rettungssatz | — | — | 317578 |
@@ -18016,7 +18016,7 @@
 | 438004 | revoke | — | — | 489587 |
 | 438005 | revol | — | — | 423767 |
 | 438006 | revolt | — | — | 167943 |
-| 438007 | revolte | — | — | 28166 |
+| 438007 | revolte | — | pemberontakan | 28166 |
 | 438008 | revolten | — | — | 94058 |
 | 438009 | revoltieren | — | — | 163445 |
 | 438010 | revoltierende | — | — | 391540 |
@@ -18241,7 +18241,7 @@
 | 438229 | rezeptive | — | — | 278295 |
 | 438230 | rezeptiven | — | — | 257349 |
 | 438231 | rezeptiver | — | — | 544047 |
-| 438232 | rezeptor | — | — | 41801 |
+| 438232 | rezeptor | — | reseptor | 41801 |
 | 438233 | rezeptoragonisten | — | — | 588273 |
 | 438234 | rezeptorantagonisten | — | — | 476961 |
 | 438235 | rezeptoren | — | — | 29566 |
@@ -18257,7 +18257,7 @@
 | 438245 | rezepts | — | — | 182060 |
 | 438246 | rezeptsammlung | — | — | 222711 |
 | 438247 | rezeptsammlungen | — | — | 440929 |
-| 438248 | rezeptur | — | — | 36320 |
+| 438248 | rezeptur | — | resep | 36320 |
 | 438249 | rezepturen | — | — | 76750 |
 | 438250 | rezeptvorschlag | — | — | 412693 |
 | 438251 | rezeptvorschläge | — | — | 325945 |
@@ -18314,7 +18314,7 @@
 | 438302 | rezitatoren | — | — | 366742 |
 | 438303 | rezitatorin | — | — | 401892 |
 | 438304 | rezitiere | — | — | 418137 |
-| 438305 | rezitieren | — | — | 66153 |
+| 438305 | rezitieren | — | hafal | 66153 |
 | 438306 | rezitiert | — | — | 65172 |
 | 438307 | rezitierte | — | — | 110359 |
 | 438308 | rezitierten | — | — | 250720 |
@@ -18338,7 +18338,7 @@
 | 438326 | rfef | — | — | 516173 |
 | 438327 | rfen | — | — | 386470 |
 | 438328 | rfi | — | — | 170159 |
-| 438329 | rfid | — | — | 34083 |
+| 438329 | rfid | — | rfid | 34083 |
 | 438330 | rfnisse | — | — | 496069 |
 | 438331 | rfo | — | — | 470955 |
 | 438332 | rfte | — | — | 603507 |
@@ -18678,7 +18678,7 @@
 | 438666 | rhetoric | — | — | 170161 |
 | 438667 | rhetorica | — | — | 293425 |
 | 438668 | rhetorical | — | — | 401894 |
-| 438669 | rhetorik | — | — | 10117 |
+| 438669 | rhetorik | — | retorika | 10117 |
 | 438670 | rhetoriken | — | — | 502603 |
 | 438671 | rhetoriker | — | — | 121905 |
 | 438672 | rhetoriklehrer | — | — | 580542 |
@@ -18924,7 +18924,7 @@
 | 438912 | riaa | — | — | 317588 |
 | 438913 | riace | — | — | 278301 |
 | 438914 | riachuelo | — | — | 611230 |
-| 438915 | riad | — | — | 39269 |
+| 438915 | riad | — | riyadh | 39269 |
 | 438916 | riadh | — | — | 446694 |
 | 438917 | riads | — | — | 357359 |
 | 438918 | riahi | — | — | 321744 |
@@ -19157,7 +19157,7 @@
 | 439145 | richterschaft | — | — | 170163 |
 | 439146 | richterschen | — | — | 580548 |
 | 439147 | richterskala | — | — | 110362 |
-| 439148 | richterspruch | — | — | 87541 |
+| 439148 | richterspruch | — | penghakiman | 87541 |
 | 439149 | richterspruchs | — | — | 376485 |
 | 439150 | richterstelle | — | — | 440938 |
 | 439151 | richterstellen | — | — | 231793 |
@@ -19208,7 +19208,7 @@
 | 439196 | richtiggestellt | — | — | 148458 |
 | 439197 | richtigkeit | — | — | 10315 |
 | 439198 | richtigste | — | — | 386476 |
-| 439199 | richtigstellen | — | — | 83890 |
+| 439199 | richtigstellen | — | tepat | 83890 |
 | 439200 | richtigstellt | — | — | 516184 |
 | 439201 | richtigstellung | — | — | 48116 |
 | 439202 | richtigstellungen | — | — | 142427 |
@@ -19635,7 +19635,7 @@
 | 439623 | riemchen | — | — | 189736 |
 | 439624 | riemchensandalen | — | — | 595945 |
 | 439625 | riemelt | — | — | 301305 |
-| 439626 | riemen | — | — | 20911 |
+| 439626 | riemen | — | sabuk | 20911 |
 | 439627 | riemenantrieb | — | — | 187174 |
 | 439628 | riemens | — | — | 170165 |
 | 439629 | riemenscheibe | — | — | 174873 |
@@ -19683,7 +19683,7 @@
 | 439671 | rier | — | — | 274704 |
 | 439672 | riera | — | — | 381512 |
 | 439673 | rieren | — | — | 418148 |
-| 439674 | ries | — | — | 21968 |
+| 439674 | ries | — | rim | 21968 |
 | 439675 | riesa | — | — | 41143 |
 | 439676 | riesaer | — | — | 136578 |
 | 439677 | riesbach | — | — | 371509 |
@@ -20005,7 +20005,7 @@
 | 439993 | rifampicin | — | — | 208240 |
 | 439994 | rifat | — | — | 194803 |
 | 439995 | rife | — | — | 362012 |
-| 439996 | riff | — | — | 27713 |
+| 439996 | riff | — | terumbu | 27713 |
 | 439997 | riffe | — | — | 69186 |
 | 439998 | riffel | — | — | 170166 |
 | 439999 | riffelblech | — | — | 458610 |

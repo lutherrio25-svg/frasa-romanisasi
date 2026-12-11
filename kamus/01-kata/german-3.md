@@ -46,7 +46,7 @@
 | 40034 | ausnahmsweise | — | — | 7981 |
 | 40035 | ausname | — | — | 539333 |
 | 40036 | ausnehme | — | — | 425750 |
-| 40037 | ausnehmen | — | — | 33730 |
+| 40037 | ausnehmen | — | kecuali | 33730 |
 | 40038 | ausnehmend | — | — | 84333 |
 | 40039 | ausnehmung | — | — | 358956 |
 | 40040 | ausnehmungen | — | — | 425751 |
@@ -163,7 +163,7 @@
 | 40151 | ausrastern | — | — | 323246 |
 | 40152 | ausrastet | — | — | 68508 |
 | 40153 | ausrastete | — | — | 323247 |
-| 40154 | ausrauben | — | — | 31208 |
+| 40154 | ausrauben | — | mok | 31208 |
 | 40155 | ausraubt | — | — | 223791 |
 | 40156 | ausraubte | — | — | 358957 |
 | 40157 | ausraubten | — | — | 302627 |
@@ -231,7 +231,7 @@
 | 40219 | ausreisten | — | — | 560848 |
 | 40220 | ausreiten | — | — | 106234 |
 | 40221 | ausreitet | — | — | 532456 |
-| 40222 | ausreizen | — | — | 90591 |
+| 40222 | ausreizen | — | susu | 90591 |
 | 40223 | ausreizt | — | — | 265362 |
 | 40224 | ausreizung | — | — | 518585 |
 | 40225 | ausrenken | — | — | 454764 |
@@ -293,8 +293,8 @@
 | 40281 | ausruhten | — | — | 473095 |
 | 40282 | ausrupfen | — | — | 349661 |
 | 40283 | ausrustung | — | — | 368464 |
-| 40284 | ausrutschen | — | — | 80728 |
-| 40285 | ausrutscher | — | — | 31681 |
+| 40284 | ausrutschen | — | terpeleset | 80728 |
+| 40285 | ausrutscher | — | perjalanan | 31681 |
 | 40286 | ausrutschern | — | — | 251904 |
 | 40287 | ausrutschers | — | — | 518588 |
 | 40288 | ausrutscht | — | — | 98737 |
@@ -313,7 +313,7 @@
 | 40301 | ausrückte | — | — | 327421 |
 | 40302 | ausrückten | — | — | 378245 |
 | 40303 | ausrückungen | — | — | 504839 |
-| 40304 | ausrüsten | — | — | 57298 |
+| 40304 | ausrüsten | — | penawaran | 57298 |
 | 40305 | ausrüster | — | — | 61740 |
 | 40306 | ausrüstern | — | — | 448821 |
 | 40307 | ausrüsters | — | — | 448822 |
@@ -335,7 +335,7 @@
 | 40323 | ausrüstungsteilen | — | — | 491913 |
 | 40324 | auss | — | — | 41402 |
 | 40325 | aussa | — | — | 182977 |
-| 40326 | aussaat | — | — | 42057 |
+| 40326 | aussaat | — | biji | 42057 |
 | 40327 | aussaaten | — | — | 327422 |
 | 40328 | aussackung | — | — | 294827 |
 | 40329 | aussackungen | — | — | 255295 |
@@ -434,7 +434,7 @@
 | 40422 | ausscheider | — | — | 294828 |
 | 40423 | ausscheidet | — | — | 51506 |
 | 40424 | ausscheidung | — | — | 40728 |
-| 40425 | ausscheidungen | — | — | 58161 |
+| 40425 | ausscheidungen | — | tahi | 58161 |
 | 40426 | ausscheidungs | — | — | 363695 |
 | 40427 | ausscheidungsfahren | — | — | 414598 |
 | 40428 | ausscheidungskampf | — | — | 383272 |
@@ -632,7 +632,7 @@
 | 40620 | ausschwärmen | — | — | 124351 |
 | 40621 | ausschwärmten | — | — | 575709 |
 | 40622 | ausschöpfe | — | — | 598618 |
-| 40623 | ausschöpfen | — | — | 32675 |
+| 40623 | ausschöpfen | — | susu | 32675 |
 | 40624 | ausschöpft | — | — | 133478 |
 | 40625 | ausschöpfte | — | — | 420104 |
 | 40626 | ausschöpften | — | — | 539337 |
@@ -1185,7 +1185,7 @@
 | 41173 | ausserwissenschaftliche | — | — | 539345 |
 | 41174 | ausserwissenschaftlichen | — | — | 539346 |
 | 41175 | aussetze | — | — | 188097 |
-| 41176 | aussetzen | — | — | 12812 |
+| 41176 | aussetzen | — | mengabaikan | 12812 |
 | 41177 | aussetzenden | — | — | 485497 |
 | 41178 | aussetzens | — | — | 498426 |
 | 41179 | aussetzer | — | — | 45441 |
@@ -1207,7 +1207,7 @@
 | 41195 | aussichtsfenster | — | — | 553661 |
 | 41196 | aussichtshügel | — | — | 504846 |
 | 41197 | aussichtskanzel | — | — | 358962 |
-| 41198 | aussichtslos | — | — | 22892 |
+| 41198 | aussichtslos | — | kebelet | 22892 |
 | 41199 | aussichtslose | — | — | 80729 |
 | 41200 | aussichtslosen | — | — | 58162 |
 | 41201 | aussichtsloser | — | — | 107792 |
@@ -1323,7 +1323,7 @@
 | 41311 | ausspricht | — | — | 16529 |
 | 41312 | ausspringenden | — | — | 460782 |
 | 41313 | ausspritzen | — | — | 485500 |
-| 41314 | ausspruch | — | — | 27009 |
+| 41314 | ausspruch | — | pepatah | 27009 |
 | 41315 | ausspruches | — | — | 614023 |
 | 41316 | ausspruchs | — | — | 265368 |
 | 41317 | aussprächen | — | — | 473104 |
@@ -1332,7 +1332,7 @@
 | 41320 | ausspucken | — | — | 69568 |
 | 41321 | ausspuckt | — | — | 84339 |
 | 41322 | ausspuckte | — | — | 255304 |
-| 41323 | ausspähen | — | — | 61743 |
+| 41323 | ausspähen | — | pramuka | 61743 |
 | 41324 | ausspähens | — | — | 575719 |
 | 41325 | ausspäht | — | — | 420107 |
 | 41326 | ausspähte | — | — | 590975 |
@@ -1398,7 +1398,7 @@
 | 41386 | ausstechformen | — | — | 498429 |
 | 41387 | ausstecken | — | — | 272427 |
 | 41388 | ausstehe | — | — | 454779 |
-| 41389 | ausstehen | — | — | 24871 |
+| 41389 | ausstehen | — | berdiri | 24871 |
 | 41390 | ausstehend | — | — | 193119 |
 | 41391 | ausstehende | — | — | 50805 |
 | 41392 | ausstehenden | — | — | 36531 |
@@ -1423,12 +1423,12 @@
 | 41411 | aussteigt | — | — | 54726 |
 | 41412 | ausstell | — | — | 354438 |
 | 41413 | ausstelle | — | — | 272428 |
-| 41414 | ausstellen | — | — | 15984 |
+| 41414 | ausstellen | — | pameran | 15984 |
 | 41415 | ausstellende | — | — | 168764 |
 | 41416 | ausstellenden | — | — | 103202 |
 | 41417 | ausstellender | — | — | 598632 |
 | 41418 | ausstellens | — | — | 575720 |
-| 41419 | aussteller | — | — | 14177 |
+| 41419 | aussteller | — | penarik | 14177 |
 | 41420 | ausstellerin | — | — | 349675 |
 | 41421 | ausstellerinnen | — | — | 327427 |
 | 41422 | ausstellern | — | — | 40114 |
@@ -1535,7 +1535,7 @@
 | 41523 | ausstellungsstrasse | — | — | 298733 |
 | 41524 | ausstellungsstände | — | — | 525273 |
 | 41525 | ausstellungsständen | — | — | 539350 |
-| 41526 | ausstellungsstück | — | — | 79527 |
+| 41526 | ausstellungsstück | — | pameran | 79527 |
 | 41527 | ausstellungsstücke | — | — | 48402 |
 | 41528 | ausstellungsstücken | — | — | 103203 |
 | 41529 | ausstellungssäle | — | — | 498431 |
@@ -1559,7 +1559,7 @@
 | 41547 | ausstellungszwecken | — | — | 414607 |
 | 41548 | ausstempeln | — | — | 294839 |
 | 41549 | aussterbe | — | — | 466919 |
-| 41550 | aussterben | — | — | 12178 |
+| 41550 | aussterben | — | kepunahan | 12178 |
 | 41551 | aussterbende | — | — | 100193 |
 | 41552 | aussterbenden | — | — | 127899 |
 | 41553 | aussterbender | — | — | 409095 |
@@ -1739,7 +1739,7 @@
 | 41727 | austenitischen | — | — | 363698 |
 | 41728 | austenitischer | — | — | 614032 |
 | 41729 | austens | — | — | 203736 |
-| 41730 | auster | — | — | 48403 |
+| 41730 | auster | — | tiram | 48403 |
 | 41731 | austerity | — | — | 185524 |
 | 41732 | austerität | — | — | 89317 |
 | 41733 | austeritätsmassnahmen | — | — | 553672 |
@@ -1893,7 +1893,7 @@
 | 41881 | austrocknet | — | — | 97333 |
 | 41882 | austrocknete | — | — | 279626 |
 | 41883 | austrockneten | — | — | 454782 |
-| 41884 | austrocknung | — | — | 53943 |
+| 41884 | austrocknung | — | dehidrasi | 53943 |
 | 41885 | austrofaschismus | — | — | 145157 |
 | 41886 | austrofaschisten | — | — | 568364 |
 | 41887 | austrofaschistischen | — | — | 368472 |
@@ -1979,14 +1979,14 @@
 | 41967 | auswahlverfahren | — | — | 33733 |
 | 41968 | auswahlverfahrens | — | — | 162010 |
 | 41969 | auswalzen | — | — | 431385 |
-| 41970 | auswanderer | — | — | 26154 |
+| 41970 | auswanderer | — | ekspatriat | 26154 |
 | 41971 | auswandererfamilie | — | — | 553676 |
 | 41972 | auswandererhaus | — | — | 306660 |
 | 41973 | auswanderern | — | — | 81870 |
 | 41974 | auswanderers | — | — | 294844 |
 | 41975 | auswandererschiffe | — | — | 560863 |
 | 41976 | auswanderin | — | — | 479128 |
-| 41977 | auswandern | — | — | 19709 |
+| 41977 | auswandern | — | ekspatriat | 19709 |
 | 41978 | auswandernden | — | — | 437192 |
 | 41979 | auswandert | — | — | 190655 |
 | 41980 | auswanderte | — | — | 137289 |
@@ -2035,7 +2035,7 @@
 | 42023 | ausweichbewegung | — | — | 314834 |
 | 42024 | ausweichbewegungen | — | — | 319043 |
 | 42025 | ausweiche | — | — | 195720 |
-| 42026 | ausweichen | — | — | 10572 |
+| 42026 | ausweichen | — | menghindar | 10572 |
 | 42027 | ausweichend | — | — | 62660 |
 | 42028 | ausweichende | — | — | 135380 |
 | 42029 | ausweichenden | — | — | 206470 |
@@ -2084,7 +2084,7 @@
 | 42072 | ausweisdokumente | — | — | 164216 |
 | 42073 | ausweisdokumenten | — | — | 279629 |
 | 42074 | ausweise | — | — | 25311 |
-| 42075 | ausweisen | — | — | 16530 |
+| 42075 | ausweisen | — | ekspatriat | 16530 |
 | 42076 | ausweises | — | — | 73754 |
 | 42077 | ausweisfunktion | — | — | 532477 |
 | 42078 | ausweisinhaber | — | — | 388258 |
@@ -2101,7 +2101,7 @@
 | 42089 | ausweispflicht | — | — | 103206 |
 | 42090 | ausweiss | — | — | 398460 |
 | 42091 | ausweist | — | — | 44123 |
-| 42092 | ausweisung | — | — | 17118 |
+| 42092 | ausweisung | — | deportasi | 17118 |
 | 42093 | ausweisungen | — | — | 119145 |
 | 42094 | ausweisungsbefehl | — | — | 442964 |
 | 42095 | ausweisungsrecht | — | — | 583237 |
@@ -2163,7 +2163,7 @@
 | 42151 | auswirkt | — | — | 17119 |
 | 42152 | auswirkte | — | — | 73755 |
 | 42153 | auswirkten | — | — | 129779 |
-| 42154 | auswirkung | — | — | 11960 |
+| 42154 | auswirkung | — | implikasi | 11960 |
 | 42155 | auswirkungen | — | — | 2457 |
 | 42156 | auswischen | — | — | 72708 |
 | 42157 | auswringen | — | — | 201115 |
@@ -2656,7 +2656,7 @@
 | 42644 | auti | — | — | 590989 |
 | 42645 | auticon | — | — | 532481 |
 | 42646 | autism | — | — | 182985 |
-| 42647 | autismus | — | — | 19369 |
+| 42647 | autismus | — | autisme | 19369 |
 | 42648 | autist | — | — | 58164 |
 | 42649 | autisten | — | — | 39490 |
 | 42650 | autistic | — | — | 209246 |
@@ -3207,7 +3207,7 @@
 | 43195 | auton | — | — | 398473 |
 | 43196 | autonarr | — | — | 298741 |
 | 43197 | autonarren | — | — | 614045 |
-| 43198 | autonom | — | — | 22120 |
+| 43198 | autonom | — | otonom | 22120 |
 | 43199 | autonoma | — | — | 425777 |
 | 43200 | autonome | — | — | 13248 |
 | 43201 | autonomem | — | — | 261913 |
@@ -3216,7 +3216,7 @@
 | 43204 | autonomes | — | — | 30219 |
 | 43205 | autonomia | — | — | 388265 |
 | 43206 | autonomic | — | — | 363708 |
-| 43207 | autonomie | — | — | 12383 |
+| 43207 | autonomie | — | otonomi | 12383 |
 | 43208 | autonomiebehörde | — | — | 100195 |
 | 43209 | autonomiebestrebungen | — | — | 214915 |
 | 43210 | autonomiebewegung | — | — | 373283 |
@@ -3348,7 +3348,7 @@
 | 43336 | autorisierten | — | — | 73761 |
 | 43337 | autorisierter | — | — | 159783 |
 | 43338 | autorisiertes | — | — | 223801 |
-| 43339 | autorisierung | — | — | 63588 |
+| 43339 | autorisierung | — | otorisasi | 63588 |
 | 43340 | autorisierungen | — | — | 511744 |
 | 43341 | autorisierungs | — | — | 525293 |
 | 43342 | autoritarismus | — | — | 106247 |
@@ -3357,7 +3357,7 @@
 | 43345 | autoritative | — | — | 258554 |
 | 43346 | autoritativen | — | — | 251914 |
 | 43347 | autoritativer | — | — | 583249 |
-| 43348 | autoritär | — | — | 37744 |
+| 43348 | autoritär | — | otoriter | 37744 |
 | 43349 | autoritäre | — | — | 28353 |
 | 43350 | autoritärem | — | — | 217815 |
 | 43351 | autoritären | — | — | 22894 |
@@ -3520,7 +3520,7 @@
 | 43508 | autrichiens | — | — | 546701 |
 | 43509 | autrum | — | — | 504876 |
 | 43510 | autry | — | — | 345142 |
-| 43511 | autsch | — | — | 20365 |
+| 43511 | autsch | — | aduh | 20365 |
 | 43512 | autschbach | — | — | 437207 |
 | 43513 | autschi | — | — | 414622 |
 | 43514 | autumn | — | — | 58165 |
@@ -4022,7 +4022,7 @@
 | 44010 | axpo | — | — | 114162 |
 | 44011 | axs | — | — | 546710 |
 | 44012 | axstedt | — | — | 393349 |
-| 44013 | axt | — | — | 11549 |
+| 44013 | axt | — | kapak | 11549 |
 | 44014 | axthelm | — | — | 279640 |
 | 44015 | axthieb | — | — | 420129 |
 | 44016 | axthiebe | — | — | 491945 |
@@ -4396,7 +4396,7 @@
 | 44384 | baatz | — | — | 242281 |
 | 44385 | baaz | — | — | 525308 |
 | 44386 | bab | — | — | 21754 |
-| 44387 | baba | — | — | 21042 |
+| 44387 | baba | — | sampai | 21042 |
 | 44388 | babacan | — | — | 345149 |
 | 44389 | babacar | — | — | 268904 |
 | 44390 | babadag | — | — | 511750 |
@@ -4423,9 +4423,9 @@
 | 44411 | babbo | — | — | 340643 |
 | 44412 | babboe | — | — | 598672 |
 | 44413 | babcock | — | — | 101670 |
-| 44414 | babe | — | — | 14408 |
+| 44414 | babe | — | bayi | 14408 |
 | 44415 | babeck | — | — | 614061 |
-| 44416 | babel | — | — | 37746 |
+| 44416 | babel | — | babel | 37746 |
 | 44417 | babelfisch | — | — | 409123 |
 | 44418 | babelon | — | — | 454800 |
 | 44419 | babels | — | — | 310720 |
@@ -4553,7 +4553,7 @@
 | 44541 | babyleiche | — | — | 155535 |
 | 44542 | babyleichen | — | — | 591012 |
 | 44543 | babyleicht | — | — | 546713 |
-| 44544 | babylon | — | — | 16259 |
+| 44544 | babylon | — | babel | 16259 |
 | 44545 | babylone | — | — | 442984 |
 | 44546 | babylonia | — | — | 425784 |
 | 44547 | babylonian | — | — | 248640 |
@@ -4682,9 +4682,9 @@
 | 44670 | bachelier | — | — | 345154 |
 | 44671 | bachelor | — | — | 3612 |
 | 44672 | bachelor's | — | — | 473135 |
-| 44673 | bachelorabschluss | — | — | 79534 |
+| 44673 | bachelorabschluss | — | sarjana | 79534 |
 | 44674 | bachelorabsolventen | — | — | 268907 |
-| 44675 | bachelorarbeit | — | — | 23295 |
+| 44675 | bachelorarbeit | — | disertasi | 23295 |
 | 44676 | bachelorarbeiten | — | — | 170994 |
 | 44677 | bachelorette | — | — | 58166 |
 | 44678 | bachelorprüfung | — | — | 532503 |
@@ -4818,7 +4818,7 @@
 | 44806 | backdoors | — | — | 306680 |
 | 44807 | backdraft | — | — | 331788 |
 | 44808 | backdrop | — | — | 614068 |
-| 44809 | backe | — | — | 18388 |
+| 44809 | backe | — | pipi | 18388 |
 | 44810 | backeberg | — | — | 491955 |
 | 44811 | backed | — | — | 126153 |
 | 44812 | backeigenschaften | — | — | 539382 |
@@ -5543,7 +5543,7 @@
 | 45531 | bahadur | — | — | 232881 |
 | 45532 | bahai | — | — | 153376 |
 | 45533 | bahama | — | — | 122550 |
-| 45534 | bahamas | — | — | 27011 |
+| 45534 | bahamas | — | bahama | 27011 |
 | 45535 | bahamut | — | — | 345163 |
 | 45536 | bahar | — | — | 115814 |
 | 45537 | bahari | — | — | 340648 |
@@ -5810,7 +5810,7 @@
 | 45798 | bahnstadt | — | — | 212038 |
 | 45799 | bahnstation | — | — | 40117 |
 | 45800 | bahnstationen | — | — | 100203 |
-| 45801 | bahnsteig | — | — | 13249 |
+| 45801 | bahnsteig | — | peron | 13249 |
 | 45802 | bahnsteigdach | — | — | 583285 |
 | 45803 | bahnsteigdächer | — | — | 553713 |
 | 45804 | bahnsteige | — | — | 44128 |
@@ -5881,7 +5881,7 @@
 | 45869 | bahoz | — | — | 448885 |
 | 45870 | bahr | — | — | 23297 |
 | 45871 | bahra | — | — | 245437 |
-| 45872 | bahrain | — | — | 23698 |
+| 45872 | bahrain | — | bahrain | 23698 |
 | 45873 | bahrainer | — | — | 448886 |
 | 45874 | bahrainische | — | — | 368505 |
 | 45875 | bahrainischen | — | — | 373311 |
@@ -6170,7 +6170,7 @@
 | 46158 | baktrische | — | — | 504906 |
 | 46159 | baktrischen | — | — | 327458 |
 | 46160 | baktus | — | — | 454818 |
-| 46161 | baku | — | — | 35391 |
+| 46161 | baku | — | baku | 35391 |
 | 46162 | bakuba | — | — | 425801 |
 | 46163 | bakuer | — | — | 553718 |
 | 46164 | bakufu | — | — | 276039 |
@@ -6373,7 +6373,7 @@
 | 46361 | balgten | — | — | 442996 |
 | 46362 | balhae | — | — | 323283 |
 | 46363 | balhorn | — | — | 159801 |
-| 46364 | bali | — | — | 20042 |
+| 46364 | bali | — | bali | 20042 |
 | 46365 | balia | — | — | 442997 |
 | 46366 | balian | — | — | 143139 |
 | 46367 | balibar | — | — | 226834 |
@@ -6480,7 +6480,7 @@
 | 46468 | ballack | — | — | 59986 |
 | 46469 | ballacks | — | — | 575777 |
 | 46470 | ballad | — | — | 127908 |
-| 46471 | ballade | — | — | 19374 |
+| 46471 | ballade | — | balada | 19374 |
 | 46472 | balladen | — | — | 23699 |
 | 46473 | balladensänger | — | — | 454823 |
 | 46474 | ballades | — | — | 568420 |
@@ -6527,7 +6527,7 @@
 | 46515 | ballei | — | — | 178168 |
 | 46516 | balleien | — | — | 354476 |
 | 46517 | balleis | — | — | 431438 |
-| 46518 | ballen | — | — | 31684 |
+| 46518 | ballen | — | bal | 31684 |
 | 46519 | ballena | — | — | 349725 |
 | 46520 | ballenberg | — | — | 251933 |
 | 46521 | ballendat | — | — | 575779 |
@@ -6572,7 +6572,7 @@
 | 46560 | ballestrem | — | — | 283433 |
 | 46561 | ballet | — | — | 43464 |
 | 46562 | ballets | — | — | 153381 |
-| 46563 | ballett | — | — | 12579 |
+| 46563 | ballett | — | balet | 12579 |
 | 46564 | ballettabend | — | — | 298763 |
 | 46565 | ballettakademie | — | — | 454824 |
 | 46566 | ballettaufführung | — | — | 310736 |
@@ -6672,7 +6672,7 @@
 | 46660 | ballnähe | — | — | 532526 |
 | 46661 | ballo | — | — | 206496 |
 | 46662 | ballod | — | — | 553722 |
-| 46663 | ballon | — | — | 15988 |
+| 46663 | ballon | — | balon | 15988 |
 | 46664 | ballondilatation | — | — | 368515 |
 | 46665 | ballone | — | — | 137310 |
 | 46666 | ballonen | — | — | 255325 |
@@ -7017,7 +7017,7 @@
 | 47005 | banalisieren | — | — | 466973 |
 | 47006 | banalisiert | — | — | 310740 |
 | 47007 | banalisierung | — | — | 190682 |
-| 47008 | banalität | — | — | 59987 |
+| 47008 | banalität | — | klise | 59987 |
 | 47009 | banalitäten | — | — | 81878 |
 | 47010 | banalste | — | — | 319084 |
 | 47011 | banalsten | — | — | 245444 |
@@ -7026,7 +7026,7 @@
 | 47014 | bananafishbones | — | — | 473163 |
 | 47015 | bananarama | — | — | 409153 |
 | 47016 | bananas | — | — | 119159 |
-| 47017 | banane | — | — | 12813 |
+| 47017 | banane | — | pisang | 12813 |
 | 47018 | bananen | — | — | 11341 |
 | 47019 | bananenanbau | — | — | 560924 |
 | 47020 | bananenbaum | — | — | 473164 |
@@ -7312,13 +7312,13 @@
 | 47300 | banff | — | — | 124366 |
 | 47301 | banfi | — | — | 437239 |
 | 47302 | banfield | — | — | 139209 |
-| 47303 | bang | — | — | 10007 |
+| 47303 | bang | — | cemas | 10007 |
 | 47304 | banga | — | — | 283438 |
 | 47305 | bangala | — | — | 598697 |
 | 47306 | bangalore | — | — | 64574 |
 | 47307 | bangalter | — | — | 546742 |
 | 47308 | bangbang | — | — | 575783 |
-| 47309 | bange | — | — | 17120 |
+| 47309 | bange | — | cemas | 17120 |
 | 47310 | banged | — | — | 314870 |
 | 47311 | bangel | — | — | 363746 |
 | 47312 | bangem | — | — | 302670 |
@@ -7341,16 +7341,16 @@
 | 47329 | banging | — | — | 298770 |
 | 47330 | bangka | — | — | 518655 |
 | 47331 | bangkirai | — | — | 518656 |
-| 47332 | bangkok | — | — | 11753 |
+| 47332 | bangkok | — | bangkok | 11753 |
 | 47333 | bangkoker | — | — | 248656 |
 | 47334 | bangkoks | — | — | 120860 |
 | 47335 | bangla | — | — | 188120 |
-| 47336 | bangladesch | — | — | 19057 |
+| 47336 | bangladesch | — | bangladesh | 19057 |
 | 47337 | bangladescher | — | — | 368520 |
 | 47338 | bangladeschi | — | — | 591041 |
 | 47339 | bangladeschischen | — | — | 539413 |
 | 47340 | bangladeschs | — | — | 157647 |
-| 47341 | bangladesh | — | — | 53161 |
+| 47341 | bangladesh | — | bangladesh | 53161 |
 | 47342 | bangle | — | — | 511778 |
 | 47343 | bangles | — | — | 217834 |
 | 47344 | bango | — | — | 398504 |
@@ -7483,7 +7483,7 @@
 | 47471 | bankenwesen | — | — | 183010 |
 | 47472 | bankenwesens | — | — | 504922 |
 | 47473 | bankenzentrum | — | — | 553736 |
-| 47474 | banker | — | — | 16532 |
+| 47474 | banker | — | bankir | 16532 |
 | 47475 | bankerin | — | — | 149248 |
 | 47476 | bankerl | — | — | 261933 |
 | 47477 | bankern | — | — | 85549 |
@@ -7531,7 +7531,7 @@
 | 47519 | bankhäusern | — | — | 291007 |
 | 47520 | banki | — | — | 598699 |
 | 47521 | bankia | — | — | 431450 |
-| 47522 | bankier | — | — | 29756 |
+| 47522 | bankier | — | bankir | 29756 |
 | 47523 | bankiers | — | — | 37750 |
 | 47524 | bankiersfamilie | — | — | 209270 |
 | 47525 | bankiersfrau | — | — | 437242 |
@@ -7539,7 +7539,7 @@
 | 47527 | bankierstochter | — | — | 420148 |
 | 47528 | bankiervereinigung | — | — | 302671 |
 | 47529 | bankinformationen | — | — | 511781 |
-| 47530 | banking | — | — | 12580 |
+| 47530 | banking | — | perbankan | 12580 |
 | 47531 | bankings | — | — | 203754 |
 | 47532 | bankinstitut | — | — | 183011 |
 | 47533 | bankinstitute | — | — | 203755 |
@@ -7851,7 +7851,7 @@
 | 47839 | baracca | — | — | 575789 |
 | 47840 | barach | — | — | 553741 |
 | 47841 | barack | — | — | 17763 |
-| 47842 | baracke | — | — | 37117 |
+| 47842 | baracke | — | barak | 37117 |
 | 47843 | baracken | — | — | 34275 |
 | 47844 | barackenlager | — | — | 223825 |
 | 47845 | barackensiedlung | — | — | 378302 |
@@ -7940,7 +7940,7 @@
 | 47928 | barbarin | — | — | 212047 |
 | 47929 | barbarina | — | — | 291010 |
 | 47930 | barbarino | — | — | 265404 |
-| 47931 | barbarisch | — | — | 49200 |
+| 47931 | barbarisch | — | biadab | 49200 |
 | 47932 | barbarische | — | — | 65546 |
 | 47933 | barbarischen | — | — | 53951 |
 | 47934 | barbarischer | — | — | 109409 |
@@ -8379,7 +8379,7 @@
 | 48367 | barmherzigen | — | — | 38340 |
 | 48368 | barmherziger | — | — | 104706 |
 | 48369 | barmherziges | — | — | 431462 |
-| 48370 | barmherzigkeit | — | — | 18392 |
+| 48370 | barmherzigkeit | — | pinta | 18392 |
 | 48371 | barmittel | — | — | 139217 |
 | 48372 | barmitteln | — | — | 245451 |
 | 48373 | barmixer | — | — | 363753 |
@@ -8518,7 +8518,7 @@
 | 48506 | barold | — | — | 479194 |
 | 48507 | barolo | — | — | 159809 |
 | 48508 | barom | — | — | 518667 |
-| 48509 | barometer | — | — | 29757 |
+| 48509 | barometer | — | barometer | 29757 |
 | 48510 | barometers | — | — | 232897 |
 | 48511 | barometrische | — | — | 283449 |
 | 48512 | barometrischen | — | — | 294886 |
@@ -8587,7 +8587,7 @@
 | 48575 | barreda | — | — | 373333 |
 | 48576 | barreiro | — | — | 294888 |
 | 48577 | barreiros | — | — | 511791 |
-| 48578 | barrel | — | — | 32684 |
+| 48578 | barrel | — | barel | 32684 |
 | 48579 | barrelhouse | — | — | 354487 |
 | 48580 | barrell | — | — | 583314 |
 | 48581 | barrels | — | — | 149251 |
@@ -8675,7 +8675,7 @@
 | 48663 | barsac | — | — | 437255 |
 | 48664 | barsani | — | — | 242293 |
 | 48665 | barsbüttel | — | — | 183016 |
-| 48666 | barsch | — | — | 40731 |
+| 48666 | barsch | — | kakap | 40731 |
 | 48667 | barschaft | — | — | 193155 |
 | 48668 | barsche | — | — | 78373 |
 | 48669 | barscheck | — | — | 443025 |
@@ -8966,7 +8966,7 @@
 | 48954 | basalzellen | — | — | 525354 |
 | 48955 | basalzellkarzinom | — | — | 388307 |
 | 48956 | basan | — | — | 345198 |
-| 48957 | basar | — | — | 33738 |
+| 48957 | basar | — | pasar | 33738 |
 | 48958 | basara | — | — | 287282 |
 | 48959 | basarab | — | — | 539430 |
 | 48960 | basare | — | — | 162040 |
@@ -8998,7 +8998,7 @@
 | 48986 | basdorf | — | — | 198429 |
 | 48987 | basdorfer | — | — | 583320 |
 | 48988 | base | — | — | 9298 |
-| 48989 | baseball | — | — | 14180 |
+| 48989 | baseball | — | bisbol | 14180 |
 | 48990 | baseballcap | — | — | 276061 |
 | 48991 | baseballcaps | — | — | 437259 |
 | 48992 | baseballer | — | — | 236119 |
@@ -9439,7 +9439,7 @@
 | 49427 | bassinplatz | — | — | 467001 |
 | 49428 | bassins | — | — | 137323 |
 | 49429 | bassinstrument | — | — | 491996 |
-| 49430 | bassist | — | — | 28356 |
+| 49430 | bassist | — | basis | 28356 |
 | 49431 | bassisten | — | — | 51513 |
 | 49432 | bassistin | — | — | 162042 |
 | 49433 | bassklarinette | — | — | 141199 |
@@ -9889,7 +9889,7 @@
 | 49877 | bauanzeige | — | — | 598733 |
 | 49878 | bauarbeit | — | — | 354491 |
 | 49879 | bauarbeiten | — | — | 5538 |
-| 49880 | bauarbeiter | — | — | 18067 |
+| 49880 | bauarbeiter | — | pembangun | 18067 |
 | 49881 | bauarbeitern | — | — | 76020 |
 | 49882 | bauarbeiters | — | — | 272468 |
 | 49883 | bauart | — | — | 18068 |
@@ -10080,7 +10080,7 @@
 | 50068 | bauchseite | — | — | 71682 |
 | 50069 | bauchseiten | — | — | 575824 |
 | 50070 | bauchspeck | — | — | 153395 |
-| 50071 | bauchspeicheldrüse | — | — | 45461 |
+| 50071 | bauchspeicheldrüse | — | pankreas | 45461 |
 | 50072 | bauchspeicheldrüsen | — | — | 229816 |
 | 50073 | bauchspeicheldrüsenentzündung | — | — | 345203 |
 | 50074 | bauchspeicheldrüsenkrebs | — | — | 112543 |
@@ -10513,7 +10513,7 @@
 | 50501 | baugrundstücks | — | — | 245464 |
 | 50502 | baugrunduntersuchung | — | — | 448933 |
 | 50503 | baugrunduntersuchungen | — | — | 398536 |
-| 50504 | baugruppe | — | — | 62672 |
+| 50504 | baugruppe | — | perakitan | 62672 |
 | 50505 | baugruppen | — | — | 43466 |
 | 50506 | baugruppenträger | — | — | 583339 |
 | 50507 | baugrösse | — | — | 147154 |
@@ -10685,7 +10685,7 @@
 | 50673 | bauler | — | — | 331830 |
 | 50674 | bauleute | — | — | 104711 |
 | 50675 | bauleuten | — | — | 248677 |
-| 50676 | baulich | — | — | 33740 |
+| 50676 | baulich | — | struktural | 33740 |
 | 50677 | bauliche | — | — | 17122 |
 | 50678 | baulichem | — | — | 359035 |
 | 50679 | baulichen | — | — | 17764 |
@@ -10776,7 +10776,7 @@
 | 50764 | baumdiagramm | — | — | 492009 |
 | 50765 | baume | — | — | 57317 |
 | 50766 | baumechanik | — | — | 525370 |
-| 50767 | baumeister | — | — | 13921 |
+| 50767 | baumeister | — | pembangun | 13921 |
 | 50768 | baumeisterarbeiten | — | — | 403827 |
 | 50769 | baumeisterin | — | — | 420183 |
 | 50770 | baumeistern | — | — | 135410 |
@@ -10934,7 +10934,7 @@
 | 50922 | baumsorten | — | — | 414695 |
 | 50923 | baumspitze | — | — | 345210 |
 | 50924 | baumspitzen | — | — | 349762 |
-| 50925 | baumstamm | — | — | 31214 |
+| 50925 | baumstamm | — | batang | 31214 |
 | 50926 | baumstammes | — | — | 268939 |
 | 50927 | baumstamms | — | — | 373350 |
 | 50928 | baumstammwerfen | — | — | 460860 |
@@ -11806,7 +11806,7 @@
 | 51794 | beachteten | — | — | 39502 |
 | 51795 | beachteter | — | — | 151311 |
 | 51796 | beachtetes | — | — | 117480 |
-| 51797 | beachtlich | — | — | 24876 |
+| 51797 | beachtlich | — | hebat | 24876 |
 | 51798 | beachtliche | — | — | 20045 |
 | 51799 | beachtlichem | — | — | 139228 |
 | 51800 | beachtlichen | — | — | 29262 |
@@ -11854,7 +11854,7 @@
 | 51842 | beam | — | — | 38926 |
 | 51843 | beaman | — | — | 310767 |
 | 51844 | beame | — | — | 504970 |
-| 51845 | beamen | — | — | 56433 |
+| 51845 | beamen | — | balok | 56433 |
 | 51846 | beamer | — | — | 22128 |
 | 51847 | beamern | — | — | 232915 |
 | 51848 | beamers | — | — | 272482 |
@@ -11907,7 +11907,7 @@
 | 51895 | beamtenstatusgesetz | — | — | 388331 |
 | 51896 | beamtenstelle | — | — | 291036 |
 | 51897 | beamtenstellen | — | — | 261959 |
-| 51898 | beamtentum | — | — | 90615 |
+| 51898 | beamtentum | — | birokrasi | 90615 |
 | 51899 | beamtentums | — | — | 209294 |
 | 51900 | beamtenverbände | — | — | 591102 |
 | 51901 | beamtenverhältnis | — | — | 70631 |
@@ -11926,7 +11926,7 @@
 | 51914 | beamtinnen | — | — | 65555 |
 | 51915 | beamtstg | — | — | 232916 |
 | 51916 | beamtvg | — | — | 319121 |
-| 51917 | bean | — | — | 32179 |
+| 51917 | bean | — | kacang | 32179 |
 | 51918 | beanbags | — | — | 473205 |
 | 51919 | beane | — | — | 331844 |
 | 51920 | beangelt | — | — | 583357 |
@@ -11937,7 +11937,7 @@
 | 51925 | beanscom | — | — | 258606 |
 | 51926 | beanspruchbarkeit | — | — | 467029 |
 | 51927 | beanspruche | — | — | 114185 |
-| 51928 | beanspruchen | — | — | 15216 |
+| 51928 | beanspruchen | — | stres | 15216 |
 | 51929 | beanspruchend | — | — | 614175 |
 | 51930 | beanspruchende | — | — | 425854 |
 | 51931 | beanspruchenden | — | — | 373355 |
@@ -12112,7 +12112,7 @@
 | 52100 | beatmungen | — | — | 479232 |
 | 52101 | beatmungs | — | — | 448950 |
 | 52102 | beatmungsbeutel | — | — | 310769 |
-| 52103 | beatmungsgerät | — | — | 96014 |
+| 52103 | beatmungsgerät | — | penggemar | 96014 |
 | 52104 | beatmungsgeräte | — | — | 217856 |
 | 52105 | beatmungsgeräten | — | — | 403840 |
 | 52106 | beatmungsgerätes | — | — | 606445 |
@@ -12599,9 +12599,9 @@
 | 52587 | bedauerliche | — | — | 66551 |
 | 52588 | bedauerlichen | — | — | 78382 |
 | 52589 | bedauerlicher | — | — | 59081 |
-| 52590 | bedauerlicherweise | — | — | 33212 |
+| 52590 | bedauerlicherweise | — | sayangnya | 33212 |
 | 52591 | bedauerliches | — | — | 242311 |
-| 52592 | bedauern | — | — | 10009 |
+| 52592 | bedauern | — | penyesalan | 10009 |
 | 52593 | bedauernd | — | — | 109423 |
 | 52594 | bedauernde | — | — | 363781 |
 | 52595 | bedauernden | — | — | 431505 |
@@ -12667,7 +12667,7 @@
 | 52655 | bedenkenträger | — | — | 188133 |
 | 52656 | bedenkenträgern | — | — | 485618 |
 | 52657 | bedenket | — | — | 473215 |
-| 52658 | bedenklich | — | — | 11964 |
+| 52658 | bedenklich | — | kritis | 11964 |
 | 52659 | bedenkliche | — | — | 42071 |
 | 52660 | bedenklichem | — | — | 327501 |
 | 52661 | bedenklichen | — | — | 66552 |
@@ -12691,7 +12691,7 @@
 | 52679 | bedeute | — | — | 19376 |
 | 52680 | bedeuted | — | — | 220774 |
 | 52681 | bedeuten | — | berarti | 2412 |
-| 52682 | bedeutend | — | — | 10574 |
+| 52682 | bedeutend | — | berarti | 10574 |
 | 52683 | bedeutende | — | — | 5764 |
 | 52684 | bedeutendem | — | — | 107826 |
 | 52685 | bedeutenden | — | — | 7984 |
@@ -12768,7 +12768,7 @@
 | 52756 | bedeutungsverschiebung | — | — | 306731 |
 | 52757 | bedeutungsverschiebungen | — | — | 492026 |
 | 52758 | bedeutungsvielfalt | — | — | 546810 |
-| 52759 | bedeutungsvoll | — | — | 85555 |
+| 52759 | bedeutungsvoll | — | berarti | 85555 |
 | 52760 | bedeutungsvolle | — | — | 104718 |
 | 52761 | bedeutungsvollen | — | — | 145190 |
 | 52762 | bedeutungsvoller | — | — | 180564 |
@@ -12802,7 +12802,7 @@
 | 52790 | bedienenden | — | — | 131660 |
 | 52791 | bedienender | — | — | 525397 |
 | 52792 | bedienendes | — | — | 403847 |
-| 52793 | bediener | — | — | 89341 |
+| 52793 | bediener | — | pembantu | 89341 |
 | 52794 | bedienerfreundlich | — | — | 561001 |
 | 52795 | bedienerfreundlichkeit | — | — | 454880 |
 | 52796 | bedienerin | — | — | 498548 |
@@ -12822,7 +12822,7 @@
 | 52810 | bedienst | — | — | 85556 |
 | 52811 | bedienstete | — | — | 37755 |
 | 52812 | bediensteten | — | — | 26584 |
-| 52813 | bediensteter | — | — | 96017 |
+| 52813 | bediensteter | — | pembantu | 96017 |
 | 52814 | bediensystem | — | — | 409202 |
 | 52815 | bedient | — | — | 3918 |
 | 52816 | bedientasten | — | — | 598772 |
@@ -12945,7 +12945,7 @@
 | 52933 | bedrucktes | — | — | 133508 |
 | 52934 | bedruckung | — | — | 345223 |
 | 52935 | bedränge | — | — | 414712 |
-| 52936 | bedrängen | — | — | 42758 |
+| 52936 | bedrängen | — | menganiaya | 42758 |
 | 52937 | bedrängend | — | — | 359052 |
 | 52938 | bedrängende | — | — | 336264 |
 | 52939 | bedrängenden | — | — | 319129 |
@@ -13134,7 +13134,7 @@
 | 53122 | beeinsprucht | — | — | 532597 |
 | 53123 | beeinträchtig | — | — | 310774 |
 | 53124 | beeinträchtige | — | — | 143163 |
-| 53125 | beeinträchtigen | — | — | 14694 |
+| 53125 | beeinträchtigen | — | mar | 14694 |
 | 53126 | beeinträchtigend | — | — | 327508 |
 | 53127 | beeinträchtigende | — | — | 268954 |
 | 53128 | beeinträchtigenden | — | — | 261964 |
@@ -13216,7 +13216,7 @@
 | 53204 | beerdigt | — | — | 18397 |
 | 53205 | beerdigte | — | — | 185581 |
 | 53206 | beerdigten | — | — | 166528 |
-| 53207 | beerdigung | — | — | 11343 |
+| 53207 | beerdigung | — | pemakaman | 11343 |
 | 53208 | beerdigungen | — | — | 37756 |
 | 53209 | beerdigungs | — | — | 306736 |
 | 53210 | beerdigungsfeier | — | — | 393430 |
@@ -13225,7 +13225,7 @@
 | 53213 | beerdigungsunternehmen | — | — | 546817 |
 | 53214 | beerdigungsunternehmer | — | — | 575849 |
 | 53215 | beerdigungszeremonie | — | — | 378357 |
-| 53216 | beere | — | — | 59996 |
+| 53216 | beere | — | beri | 59996 |
 | 53217 | beeren | — | — | 15468 |
 | 53218 | beerenauslese | — | — | 345224 |
 | 53219 | beerenfrüchte | — | — | 310775 |
@@ -13259,7 +13259,7 @@
 | 53247 | beest | — | — | 393431 |
 | 53248 | beesten | — | — | 327510 |
 | 53249 | beeston | — | — | 525401 |
-| 53250 | beet | — | — | 37126 |
+| 53250 | beet | — | perbatasan | 37126 |
 | 53251 | beete | — | — | 32688 |
 | 53252 | beeteinfassungen | — | — | 323326 |
 | 53253 | beeten | — | — | 73779 |
@@ -13434,7 +13434,7 @@
 | 53422 | befestigungswerke | — | — | 276075 |
 | 53423 | befestigungswerken | — | — | 614196 |
 | 53424 | befeuchte | — | — | 363786 |
-| 53425 | befeuchten | — | — | 88038 |
+| 53425 | befeuchten | — | basah | 88038 |
 | 53426 | befeuchter | — | — | 539472 |
 | 53427 | befeuchtet | — | — | 84370 |
 | 53428 | befeuchtete | — | — | 291046 |
@@ -13520,7 +13520,7 @@
 | 53508 | befohlene | — | — | 198440 |
 | 53509 | befohlenen | — | — | 159821 |
 | 53510 | befolge | — | — | 104720 |
-| 53511 | befolgen | — | — | 14412 |
+| 53511 | befolgen | — | melekat | 14412 |
 | 53512 | befolgende | — | — | 532603 |
 | 53513 | befolgst | — | — | 209301 |
 | 53514 | befolgt | — | — | 17125 |
@@ -13641,7 +13641,7 @@
 | 53629 | befriedetes | — | — | 420213 |
 | 53630 | befriedige | — | — | 114189 |
 | 53631 | befriedigen | — | — | 13023 |
-| 53632 | befriedigend | — | — | 21759 |
+| 53632 | befriedigend | — | memuaskan | 21759 |
 | 53633 | befriedigende | — | — | 50024 |
 | 53634 | befriedigendem | — | — | 306742 |
 | 53635 | befriedigenden | — | — | 78383 |
@@ -13652,10 +13652,10 @@
 | 53640 | befriedigendste | — | — | 539476 |
 | 53641 | befriedigendsten | — | — | 568521 |
 | 53642 | befriedigst | — | — | 420214 |
-| 53643 | befriedigt | — | — | 16538 |
+| 53643 | befriedigt | — | puas | 16538 |
 | 53644 | befriedigte | — | — | 83145 |
 | 53645 | befriedigten | — | — | 206538 |
-| 53646 | befriedigung | — | — | 17768 |
+| 53646 | befriedigung | — | gratifikasi | 17768 |
 | 53647 | befriedigungen | — | — | 498555 |
 | 53648 | befriedung | — | — | 57322 |
 | 53649 | befristen | — | — | 178200 |
@@ -13687,7 +13687,7 @@
 | 53675 | befugniss | — | — | 598781 |
 | 53676 | befugnisse | — | — | 18071 |
 | 53677 | befugnissen | — | — | 65559 |
-| 53678 | befugt | — | — | 24488 |
+| 53678 | befugt | — | berhak | 24488 |
 | 53679 | befugte | — | — | 149263 |
 | 53680 | befugten | — | — | 131664 |
 | 53681 | befugter | — | — | 403850 |
@@ -13711,7 +13711,7 @@
 | 53699 | befundung | — | — | 217862 |
 | 53700 | befähige | — | — | 310778 |
 | 53701 | befähigen | — | — | 43469 |
-| 53702 | befähigt | — | — | 27445 |
+| 53702 | befähigt | — | mahir | 27445 |
 | 53703 | befähigte | — | — | 78384 |
 | 53704 | befähigten | — | — | 143167 |
 | 53705 | befähigter | — | — | 327514 |
@@ -13731,7 +13731,7 @@
 | 53719 | beförderer | — | — | 112549 |
 | 53720 | beförderern | — | — | 492033 |
 | 53721 | beförderers | — | — | 485626 |
-| 53722 | befördern | — | — | 12581 |
+| 53722 | befördern | — | kereta | 12581 |
 | 53723 | befördernde | — | — | 310779 |
 | 53724 | befördernden | — | — | 276080 |
 | 53725 | befördert | — | — | 6982 |
@@ -13800,7 +13800,7 @@
 | 53788 | befürworteten | — | — | 62679 |
 | 53789 | befürwortung | — | — | 59997 |
 | 53790 | befürwortungen | — | — | 561019 |
-| 53791 | beg | — | — | 37758 |
+| 53791 | beg | — | bey | 37758 |
 | 53792 | bega | — | — | 91954 |
 | 53793 | begab | — | — | 13253 |
 | 53794 | begaben | — | — | 30227 |
@@ -13905,7 +13905,7 @@
 | 53893 | begehende | — | — | 414717 |
 | 53894 | begehenden | — | — | 393435 |
 | 53895 | begehn | — | — | 302712 |
-| 53896 | begehr | — | — | 98770 |
+| 53896 | begehr | — | minta | 98770 |
 | 53897 | begehre | — | — | 71693 |
 | 53898 | begehren | — | — | 18400 |
 | 53899 | begehrende | — | — | 349782 |
@@ -14030,7 +14030,7 @@
 | 54018 | beglaubigten | — | — | 110974 |
 | 54019 | beglaubigter | — | — | 175748 |
 | 54020 | beglaubigtes | — | — | 345227 |
-| 54021 | beglaubigung | — | — | 83146 |
+| 54021 | beglaubigung | — | akreditasi | 83146 |
 | 54022 | beglaubigungen | — | — | 195769 |
 | 54023 | beglaubigungsschreiben | — | — | 180570 |
 | 54024 | beglaubigungsschreibens | — | — | 448965 |
@@ -14183,11 +14183,11 @@
 | 54171 | begnadetes | — | — | 492036 |
 | 54172 | begnadetsten | — | — | 414719 |
 | 54173 | begnadige | — | — | 614203 |
-| 54174 | begnadigen | — | — | 90623 |
+| 54174 | begnadigen | — | grasi | 90623 |
 | 54175 | begnadigt | — | — | 34282 |
 | 54176 | begnadigte | — | — | 141216 |
 | 54177 | begnadigten | — | — | 268957 |
-| 54178 | begnadigung | — | — | 34283 |
+| 54178 | begnadigung | — | grasi | 34283 |
 | 54179 | begnadigungen | — | — | 171025 |
 | 54180 | begnadigungsgesuch | — | — | 414720 |
 | 54181 | begnadigungsrecht | — | — | 331857 |
@@ -14255,7 +14255,7 @@
 | 54243 | begreift | — | — | 16262 |
 | 54244 | begrenz | — | — | 420217 |
 | 54245 | begrenze | — | — | 195771 |
-| 54246 | begrenzen | — | — | 13024 |
+| 54246 | begrenzen | — | pembatasan | 13024 |
 | 54247 | begrenzend | — | — | 393440 |
 | 54248 | begrenzende | — | — | 155563 |
 | 54249 | begrenzenden | — | — | 131666 |
@@ -14268,7 +14268,7 @@
 | 54256 | begrenzter | — | — | 33742 |
 | 54257 | begrenztes | — | — | 44761 |
 | 54258 | begrenztheit | — | — | 109427 |
-| 54259 | begrenzung | — | — | 11130 |
+| 54259 | begrenzung | — | pembatasan | 11130 |
 | 54260 | begrenzungen | — | — | 50821 |
 | 54261 | begrenzungs | — | — | 498558 |
 | 54262 | begrenzungsfläche | — | — | 606475 |
@@ -14299,7 +14299,7 @@
 | 54287 | begriffsabgrenzung | — | — | 345230 |
 | 54288 | begriffsanalyse | — | — | 336269 |
 | 54289 | begriffsarbeit | — | — | 591127 |
-| 54290 | begriffsbestimmung | — | — | 98773 |
+| 54290 | begriffsbestimmung | — | definisi | 98773 |
 | 54291 | begriffsbestimmungen | — | — | 78385 |
 | 54292 | begriffsbildung | — | — | 139234 |
 | 54293 | begriffsbildungen | — | — | 302716 |
@@ -14341,7 +14341,7 @@
 | 54329 | begruendung | — | — | 485635 |
 | 54330 | begruessen | — | — | 561023 |
 | 54331 | begruesst | — | — | 583393 |
-| 54332 | begräbnis | — | — | 22901 |
+| 54332 | begräbnis | — | pemakaman | 22901 |
 | 54333 | begräbnisfeier | — | — | 306747 |
 | 54334 | begräbnisfeierlichkeiten | — | — | 409215 |
 | 54335 | begräbniskosten | — | — | 236146 |
@@ -14391,7 +14391,7 @@
 | 54379 | begründungspflicht | — | — | 302717 |
 | 54380 | begründungszusammenhang | — | — | 349785 |
 | 54381 | begrünen | — | — | 106282 |
-| 54382 | begrünt | — | — | 96024 |
+| 54382 | begrünt | — | rimbun | 96024 |
 | 54383 | begrünte | — | — | 103244 |
 | 54384 | begrüntem | — | — | 511846 |
 | 54385 | begrünten | — | — | 97374 |
@@ -14446,14 +14446,14 @@
 | 54434 | begum | — | — | 188142 |
 | 54435 | begun | — | — | 226864 |
 | 54436 | begutachte | — | — | 373376 |
-| 54437 | begutachten | — | — | 26587 |
+| 54437 | begutachten | — | survei | 26587 |
 | 54438 | begutachtende | — | — | 473225 |
 | 54439 | begutachtenden | — | — | 460889 |
 | 54440 | begutachter | — | — | 258620 |
 | 54441 | begutachtet | — | — | 33744 |
 | 54442 | begutachtete | — | — | 77220 |
 | 54443 | begutachteten | — | — | 137341 |
-| 54444 | begutachtung | — | — | 20696 |
+| 54444 | begutachtung | — | penilaian | 20696 |
 | 54445 | begutachtungen | — | — | 149268 |
 | 54446 | begutachtungs | — | — | 448975 |
 | 54447 | begutachtungsentwurf | — | — | 454900 |
@@ -14492,7 +14492,7 @@
 | 54480 | behaarten | — | — | 37128 |
 | 54481 | behaarter | — | — | 124384 |
 | 54482 | behaartes | — | — | 201155 |
-| 54483 | behaarung | — | — | 50026 |
+| 54483 | behaarung | — | bulu | 50026 |
 | 54484 | behaftet | — | — | 30231 |
 | 54485 | behaftete | — | — | 162054 |
 | 54486 | behafteten | — | — | 120876 |
@@ -14506,7 +14506,7 @@
 | 54494 | behaglichen | — | — | 109429 |
 | 54495 | behaglicher | — | — | 171026 |
 | 54496 | behagliches | — | — | 141219 |
-| 54497 | behaglichkeit | — | — | 64584 |
+| 54497 | behaglichkeit | — | kenyamanan | 64584 |
 | 54498 | behagt | — | — | 77221 |
 | 54499 | behagte | — | — | 143169 |
 | 54500 | behaim | — | — | 151320 |
@@ -14686,7 +14686,7 @@
 | 54674 | beharken | — | — | 291050 |
 | 54675 | beharkten | — | — | 583395 |
 | 54676 | beharre | — | — | 166534 |
-| 54677 | beharren | — | — | 27897 |
+| 54677 | beharren | — | bersikeras | 27897 |
 | 54678 | beharrend | — | — | 561027 |
 | 54679 | beharrenden | — | — | 485639 |
 | 54680 | beharrens | — | — | 460892 |
@@ -14854,7 +14854,7 @@
 | 54842 | beherzigte | — | — | 265437 |
 | 54843 | beherzigten | — | — | 505003 |
 | 54844 | beherzigung | — | — | 363792 |
-| 54845 | beherzt | — | — | 50027 |
+| 54845 | beherzt | — | bernyali | 50027 |
 | 54846 | beherzte | — | — | 106284 |
 | 54847 | beherztem | — | — | 345234 |
 | 54848 | beherzten | — | — | 84373 |
@@ -15114,7 +15114,7 @@
 | 55102 | behören | — | — | 437302 |
 | 55103 | behüt | — | — | 212085 |
 | 55104 | behüte | — | — | 69586 |
-| 55105 | behüten | — | — | 78388 |
+| 55105 | behüten | — | layang | 78388 |
 | 55106 | behütend | — | — | 583403 |
 | 55107 | behütenden | — | — | 591135 |
 | 55108 | behüter | — | — | 314945 |
@@ -15156,7 +15156,7 @@
 | 55144 | beichler | — | — | 403862 |
 | 55145 | beichlingen | — | — | 232932 |
 | 55146 | beicht | — | — | 190712 |
-| 55147 | beichte | — | — | 21761 |
+| 55147 | beichte | — | pengakuan | 21761 |
 | 55148 | beichten | — | — | 38350 |
 | 55149 | beichtende | — | — | 539492 |
 | 55150 | beichtenden | — | — | 546840 |
@@ -15264,7 +15264,7 @@
 | 55252 | beifügung | — | — | 145199 |
 | 55253 | beifügungen | — | — | 546841 |
 | 55254 | beig | — | — | 242321 |
-| 55255 | beigabe | — | — | 69588 |
+| 55255 | beigabe | — | lauk | 69588 |
 | 55256 | beigaben | — | — | 64585 |
 | 55257 | beigbeder | — | — | 340716 |
 | 55258 | beige | — | — | 20047 |
@@ -15306,7 +15306,7 @@
 | 55294 | beigemischt | — | — | 60002 |
 | 55295 | beigemischte | — | — | 532615 |
 | 55296 | beigemischten | — | — | 431528 |
-| 55297 | beigen | — | — | 81896 |
+| 55297 | beigen | — | tumpukan | 81896 |
 | 55298 | beigeordnet | — | — | 157668 |
 | 55299 | beigeordnete | — | — | 76033 |
 | 55300 | beigeordneten | — | — | 58181 |
@@ -15372,10 +15372,10 @@
 | 55360 | beikommen | — | — | 93242 |
 | 55361 | beikommt | — | — | 363798 |
 | 55362 | beikost | — | — | 188145 |
-| 55363 | beil | — | — | 24074 |
+| 55363 | beil | — | kapak | 24074 |
 | 55364 | beiladung | — | — | 201162 |
 | 55365 | beilag | — | — | 217871 |
-| 55366 | beilage | — | — | 14413 |
+| 55366 | beilage | — | lauk | 14413 |
 | 55367 | beilagen | — | — | 27898 |
 | 55368 | beilagenhinweis | — | — | 378377 |
 | 55369 | beilagensalat | — | — | 460896 |
@@ -15588,7 +15588,7 @@
 | 55576 | beirer | — | — | 319144 |
 | 55577 | beirren | — | — | 37131 |
 | 55578 | beirrt | — | — | 553807 |
-| 55579 | beirut | — | — | 21399 |
+| 55579 | beirut | — | beirut | 21399 |
 | 55580 | beiruter | — | — | 226874 |
 | 55581 | beiruts | — | — | 232936 |
 | 55582 | beiräte | — | — | 81897 |
@@ -15739,7 +15739,7 @@
 | 55727 | beistandspflicht | — | — | 236150 |
 | 55728 | beistandsverpflichtung | — | — | 525428 |
 | 55729 | beistehe | — | — | 505009 |
-| 55730 | beistehen | — | — | 38353 |
+| 55730 | beistehen | — | bantu | 38353 |
 | 55731 | beistehenden | — | — | 368576 |
 | 55732 | beisteht | — | — | 141223 |
 | 55733 | beistellen | — | — | 460898 |
@@ -15851,7 +15851,7 @@
 | 55839 | beitreiben | — | — | 454908 |
 | 55840 | beitreibung | — | — | 239166 |
 | 55841 | beitrete | — | — | 279709 |
-| 55842 | beitreten | — | — | 15993 |
+| 55842 | beitreten | — | sambung | 15993 |
 | 55843 | beitretenden | — | — | 553808 |
 | 55844 | beitritt | — | akresi | 9300 |
 | 55845 | beitritte | — | — | 223866 |
@@ -15946,7 +15946,7 @@
 | 55934 | bejagt | — | — | 122582 |
 | 55935 | bejagung | — | — | 90626 |
 | 55936 | bejahe | — | — | 294929 |
-| 55937 | bejahen | — | — | 44767 |
+| 55937 | bejahen | — | ya | 44767 |
 | 55938 | bejahend | — | — | 175757 |
 | 55939 | bejahende | — | — | 261975 |
 | 55940 | bejahenden | — | — | 349794 |
@@ -16113,7 +16113,7 @@
 | 56101 | bekl | — | — | 153412 |
 | 56102 | beklag | — | — | 323342 |
 | 56103 | beklage | — | — | 85563 |
-| 56104 | beklagen | — | — | 10194 |
+| 56104 | beklagen | — | menangisi | 10194 |
 | 56105 | beklagenden | — | — | 420233 |
 | 56106 | beklagenswert | — | — | 153413 |
 | 56107 | beklagenswerte | — | — | 188154 |
@@ -16121,7 +16121,7 @@
 | 56109 | beklagenswerter | — | — | 449003 |
 | 56110 | beklagst | — | — | 175761 |
 | 56111 | beklagt | — | — | 10930 |
-| 56112 | beklagte | — | — | 10011 |
+| 56112 | beklagte | — | tergugat | 10011 |
 | 56113 | beklagten | — | — | 12388 |
 | 56114 | beklagtenseite | — | — | 485652 |
 | 56115 | beklagter | — | — | 145202 |
@@ -16148,7 +16148,7 @@
 | 56136 | bekleideten | — | — | 56434 |
 | 56137 | bekleideter | — | — | 201165 |
 | 56138 | bekleidetes | — | — | 454912 |
-| 56139 | bekleidung | — | — | 14697 |
+| 56139 | bekleidung | — | jajaran | 14697 |
 | 56140 | bekleidungen | — | — | 242326 |
 | 56141 | bekleidungs | — | — | 104727 |
 | 56142 | bekleidungsartikel | — | — | 443093 |
@@ -16177,7 +16177,7 @@
 | 56165 | bekleidungsunternehmen | — | — | 276094 |
 | 56166 | bekleidungsvorschriften | — | — | 203791 |
 | 56167 | bekleidungszubehör | — | — | 553811 |
-| 56168 | beklemmend | — | — | 76037 |
+| 56168 | beklemmend | — | canggung | 76037 |
 | 56169 | beklemmende | — | — | 74879 |
 | 56170 | beklemmenden | — | — | 115840 |
 | 56171 | beklemmender | — | — | 190716 |
@@ -16189,10 +16189,10 @@
 | 56177 | beklommenheit | — | — | 232937 |
 | 56178 | beklopfen | — | — | 409231 |
 | 56179 | beklopft | — | — | 511858 |
-| 56180 | bekloppt | — | — | 21049 |
+| 56180 | bekloppt | — | gila | 21049 |
 | 56181 | bekloppte | — | — | 38931 |
 | 56182 | bekloppten | — | — | 42077 |
-| 56183 | bekloppter | — | — | 73787 |
+| 56183 | bekloppter | — | gila | 73787 |
 | 56184 | beklopptes | — | — | 166541 |
 | 56185 | bekloppteste | — | — | 591152 |
 | 56186 | beklopptesten | — | — | 291061 |
@@ -16328,13 +16328,13 @@
 | 56316 | belagere | — | — | 606494 |
 | 56317 | belagerer | — | — | 101695 |
 | 56318 | belagerern | — | — | 239170 |
-| 56319 | belagern | — | — | 44768 |
+| 56319 | belagern | — | mengepung | 44768 |
 | 56320 | belagernden | — | — | 388358 |
 | 56321 | belagert | — | — | 28358 |
 | 56322 | belagerte | — | — | 58186 |
 | 56323 | belagerten | — | — | 37133 |
 | 56324 | belagerter | — | — | 546850 |
-| 56325 | belagerung | — | — | 14187 |
+| 56325 | belagerung | — | pengepungan | 14187 |
 | 56326 | belagerungen | — | — | 98777 |
 | 56327 | belagerungs | — | — | 331874 |
 | 56328 | belagerungsarmee | — | — | 454914 |
@@ -16365,7 +16365,7 @@
 | 56353 | belan | — | — | 420237 |
 | 56354 | belana | — | — | 409232 |
 | 56355 | beland | — | — | 511859 |
-| 56356 | belang | — | — | 33746 |
+| 56356 | belang | — | relevansi | 33746 |
 | 56357 | belangbar | — | — | 467050 |
 | 56358 | belange | — | — | 10931 |
 | 56359 | belangen | — | — | 17127 |
@@ -16508,7 +16508,7 @@
 | 56496 | belebtesten | — | — | 239172 |
 | 56497 | belebtheit | — | — | 454920 |
 | 56498 | belebtschlamm | — | — | 409233 |
-| 56499 | belebung | — | — | 29265 |
+| 56499 | belebung | — | animasi | 29265 |
 | 56500 | belebungsbecken | — | — | 261977 |
 | 56501 | belecke | — | — | 168813 |
 | 56502 | belecken | — | — | 398581 |
@@ -16714,7 +16714,7 @@
 | 56702 | belgie | — | — | 327536 |
 | 56703 | belgien | — | belgia | 3842 |
 | 56704 | belgiens | — | — | 33219 |
-| 56705 | belgier | — | — | 16838 |
+| 56705 | belgier | — | belgia | 16838 |
 | 56706 | belgierin | — | — | 127931 |
 | 56707 | belgierinnen | — | — | 242327 |
 | 56708 | belgiern | — | — | 84376 |
@@ -16723,7 +16723,7 @@
 | 56711 | belginum | — | — | 431541 |
 | 56712 | belgiojoso | — | — | 505016 |
 | 56713 | belgique | — | — | 63605 |
-| 56714 | belgisch | — | — | 73789 |
+| 56714 | belgisch | — | belgia | 73789 |
 | 56715 | belgische | — | — | 15221 |
 | 56716 | belgischem | — | — | 188159 |
 | 56717 | belgischen | — | — | 11758 |
@@ -16893,7 +16893,7 @@
 | 56881 | bellegarde | — | — | 162067 |
 | 56882 | bellelay | — | — | 414736 |
 | 56883 | bellemare | — | — | 398584 |
-| 56884 | bellen | — | — | 13927 |
+| 56884 | bellen | — | menggonggong | 13927 |
 | 56885 | bellenberg | — | — | 248708 |
 | 56886 | bellend | — | — | 201169 |
 | 56887 | bellende | — | — | 157673 |
@@ -17016,7 +17016,7 @@
 | 57004 | beloh | — | — | 591160 |
 | 57005 | belohn | — | — | 393457 |
 | 57006 | belohne | — | — | 110981 |
-| 57007 | belohnen | — | — | 18405 |
+| 57007 | belohnen | — | menghadiahkan | 18405 |
 | 57008 | belohnend | — | — | 393458 |
 | 57009 | belohnst | — | — | 393459 |
 | 57010 | belohnt | — | — | 7695 |
@@ -17100,7 +17100,7 @@
 | 57088 | belustigt | — | — | 52341 |
 | 57089 | belustigte | — | — | 245498 |
 | 57090 | belustigten | — | — | 359073 |
-| 57091 | belustigung | — | — | 45467 |
+| 57091 | belustigung | — | hiburan | 45467 |
 | 57092 | belustigungen | — | — | 258635 |
 | 57093 | belutschen | — | — | 437316 |
 | 57094 | belutschistan | — | — | 185593 |
@@ -17164,7 +17164,7 @@
 | 57152 | belügen | — | — | 31222 |
 | 57153 | belügst | — | — | 287324 |
 | 57154 | belügt | — | — | 52342 |
-| 57155 | bem | — | — | 39514 |
+| 57155 | bem | — | pohon | 39514 |
 | 57156 | bema | — | — | 168816 |
 | 57157 | bemal | — | — | 525440 |
 | 57158 | bemale | — | — | 251988 |
@@ -17254,7 +17254,7 @@
 | 57242 | bemisst | — | — | 46919 |
 | 57243 | bemitleide | — | — | 100228 |
 | 57244 | bemitleiden | — | — | 63606 |
-| 57245 | bemitleidenswert | — | — | 91961 |
+| 57245 | bemitleidenswert | — | payah | 91961 |
 | 57246 | bemitleidenswerte | — | — | 173426 |
 | 57247 | bemitleidenswerten | — | — | 157675 |
 | 57248 | bemitleidenswerter | — | — | 393461 |
@@ -17325,11 +17325,11 @@
 | 57313 | benachbartes | — | — | 117495 |
 | 57314 | benachrichtig | — | — | 561058 |
 | 57315 | benachrichtige | — | — | 209321 |
-| 57316 | benachrichtigen | — | — | 23707 |
+| 57316 | benachrichtigen | — | memberitahu | 23707 |
 | 57317 | benachrichtigt | — | — | 24076 |
 | 57318 | benachrichtigte | — | — | 135438 |
 | 57319 | benachrichtigten | — | — | 276103 |
-| 57320 | benachrichtigung | — | — | 18406 |
+| 57320 | benachrichtigung | — | notifikasi | 18406 |
 | 57321 | benachrichtigungen | — | — | 25729 |
 | 57322 | benachrichtigungs | — | — | 183054 |
 | 57323 | benachrichtigungskarte | — | — | 195790 |
@@ -17566,7 +17566,7 @@
 | 57554 | benehmens | — | — | 109435 |
 | 57555 | benehmt | — | — | 115846 |
 | 57556 | beneide | — | — | 22133 |
-| 57557 | beneiden | — | — | 28359 |
+| 57557 | beneiden | — | cemburu | 28359 |
 | 57558 | beneidenswert | — | — | 72734 |
 | 57559 | beneidenswerte | — | — | 162070 |
 | 57560 | beneidenswerten | — | — | 175764 |
@@ -17640,7 +17640,7 @@
 | 57628 | bengals | — | — | 109437 |
 | 57629 | bengaluru | — | — | 485664 |
 | 57630 | bengasi | — | — | 77229 |
-| 57631 | bengel | — | — | 31691 |
+| 57631 | bengel | — | bajingan | 31691 |
 | 57632 | bengelchen | — | — | 553824 |
 | 57633 | bengele | — | — | 473261 |
 | 57634 | bengeln | — | — | 420245 |
@@ -17799,7 +17799,7 @@
 | 57787 | benommenen | — | — | 398595 |
 | 57788 | benommenheit | — | — | 93249 |
 | 57789 | benoni | — | — | 279716 |
-| 57790 | benoten | — | — | 86751 |
+| 57790 | benoten | — | kelas | 86751 |
 | 57791 | benotet | — | — | 64591 |
 | 57792 | benotete | — | — | 349803 |
 | 57793 | benoteten | — | — | 363810 |
@@ -18273,7 +18273,7 @@
 | 58261 | bequemerweise | — | — | 276110 |
 | 58262 | bequemes | — | — | 46192 |
 | 58263 | bequemlich | — | — | 561067 |
-| 58264 | bequemlichkeit | — | — | 17771 |
+| 58264 | bequemlichkeit | — | kenyamanan | 17771 |
 | 58265 | bequemlichkeiten | — | — | 109440 |
 | 58266 | bequemlichkeitsgründen | — | — | 614260 |
 | 58267 | bequemste | — | — | 79559 |
@@ -18497,7 +18497,7 @@
 | 58485 | berauschenden | — | — | 83154 |
 | 58486 | berauschender | — | — | 143180 |
 | 58487 | berauschendes | — | — | 157679 |
-| 58488 | berauscht | — | — | 46193 |
+| 58488 | berauscht | — | tinggi | 46193 |
 | 58489 | berauschte | — | — | 178216 |
 | 58490 | berauschten | — | — | 178217 |
 | 58491 | berauschter | — | — | 393471 |
@@ -18784,7 +18784,7 @@
 | 58772 | bereitstehenden | — | — | 106299 |
 | 58773 | bereitsteht | — | — | 104733 |
 | 58774 | bereitstelle | — | — | 298849 |
-| 58775 | bereitstellen | — | — | 16542 |
+| 58775 | bereitstellen | — | penawaran | 16542 |
 | 58776 | bereitsteller | — | — | 479290 |
 | 58777 | bereitstellt | — | — | 40132 |
 | 58778 | bereitstellte | — | — | 151342 |
@@ -18899,7 +18899,7 @@
 | 58887 | bergankunft | — | — | 157681 |
 | 58888 | berganza | — | — | 331893 |
 | 58889 | bergarbeit | — | — | 561076 |
-| 58890 | bergarbeiter | — | — | 40748 |
+| 58890 | bergarbeiter | — | penambang | 40748 |
 | 58891 | bergarbeiterbewegung | — | — | 591184 |
 | 58892 | bergarbeiterfamilie | — | — | 591185 |
 | 58893 | bergarbeitergewerkschaft | — | — | 498603 |
@@ -18923,7 +18923,7 @@
 | 58911 | bergbach | — | — | 226887 |
 | 58912 | bergbahn | — | — | 70645 |
 | 58913 | bergbahnen | — | — | 63608 |
-| 58914 | bergbau | — | — | 11349 |
+| 58914 | bergbau | — | pertambangan | 11349 |
 | 58915 | bergbauaktivitäten | — | — | 553840 |
 | 58916 | bergbauarbeiter | — | — | 492081 |
 | 58917 | bergbaubehörde | — | — | 568584 |
@@ -19261,7 +19261,7 @@
 | 59249 | berglöwen | — | — | 236168 |
 | 59250 | bergmaier | — | — | 505035 |
 | 59251 | bergman | — | — | 45471 |
-| 59252 | bergmann | — | — | 10765 |
+| 59252 | bergmann | — | penambang | 10765 |
 | 59253 | bergmannes | — | — | 302751 |
 | 59254 | bergmannkiez | — | — | 420266 |
 | 59255 | bergmanns | — | — | 98784 |
@@ -19508,7 +19508,7 @@
 | 59496 | bergweiler | — | — | 327558 |
 | 59497 | bergwelt | — | — | 62684 |
 | 59498 | bergwelten | — | — | 226890 |
-| 59499 | bergwerk | — | — | 27015 |
+| 59499 | bergwerk | — | tambang | 27015 |
 | 59500 | bergwerke | — | — | 44146 |
 | 59501 | bergwerken | — | — | 57329 |
 | 59502 | bergwerkes | — | — | 212108 |
@@ -19600,12 +19600,12 @@
 | 59588 | berichtetet | — | — | 553849 |
 | 59589 | berichthaus | — | — | 598847 |
 | 59590 | berichtige | — | — | 185605 |
-| 59591 | berichtigen | — | — | 40133 |
+| 59591 | berichtigen | — | tepat | 40133 |
 | 59592 | berichtigt | — | — | 40749 |
 | 59593 | berichtigte | — | — | 157683 |
 | 59594 | berichtigten | — | — | 261999 |
 | 59595 | berichtigter | — | — | 479298 |
-| 59596 | berichtigung | — | — | 24887 |
+| 59596 | berichtigung | — | koreksi | 24887 |
 | 59597 | berichtigungen | — | — | 122594 |
 | 59598 | berichts | — | — | 20375 |
 | 59599 | berichtsband | — | — | 359087 |
@@ -19809,7 +19809,7 @@
 | 59797 | bermes | — | — | 276114 |
 | 59798 | bermoll | — | — | 518765 |
 | 59799 | bermondsey | — | — | 388394 |
-| 59800 | bermuda | — | — | 35994 |
+| 59800 | bermuda | — | bermuda | 35994 |
 | 59801 | bermudadreieck | — | — | 137363 |
 | 59802 | bermudas | — | — | 74889 |
 | 59803 | bermudashorts | — | — | 398619 |
@@ -19989,7 +19989,7 @@
 | 59977 | bernsmann | — | — | 460934 |
 | 59978 | bernsmeier | — | — | 591199 |
 | 59979 | bernstadt | — | — | 188167 |
-| 59980 | bernstein | — | — | 15997 |
+| 59980 | bernstein | — | amber | 15997 |
 | 59981 | bernsteinaugen | — | — | 409258 |
 | 59982 | bernsteine | — | — | 414764 |
 | 59983 | bernsteiner | — | — | 345262 |

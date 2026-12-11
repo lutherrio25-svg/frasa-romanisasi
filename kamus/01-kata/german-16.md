@@ -94,7 +94,7 @@
 | 300082 | krönchen | — | — | 95140 |
 | 300083 | kröncke | — | — | 370451 |
 | 300084 | kröne | — | — | 231086 |
-| 300085 | krönen | — | — | 36785 |
+| 300085 | krönen | — | mahkota | 36785 |
 | 300086 | krönende | — | — | 108451 |
 | 300087 | krönenden | — | — | 64004 |
 | 300088 | krönender | — | — | 103815 |
@@ -142,7 +142,7 @@
 | 300130 | krössin | — | — | 594200 |
 | 300131 | krössner | — | — | 494618 |
 | 300132 | krösus | — | — | 78837 |
-| 300133 | kröte | — | — | 32391 |
+| 300133 | kröte | — | katak | 32391 |
 | 300134 | kröten | — | — | 28535 |
 | 300135 | krötenwanderung | — | — | 231088 |
 | 300136 | kröterich | — | — | 494619 |
@@ -351,7 +351,7 @@
 | 300339 | kubschütz | — | — | 351611 |
 | 300340 | kubu | — | — | 351612 |
 | 300341 | kubuntu | — | — | 152121 |
-| 300342 | kubus | — | — | 43744 |
+| 300342 | kubus | — | kubus | 43744 |
 | 300343 | kuby | — | — | 150077 |
 | 300344 | kuc | — | — | 296466 |
 | 300345 | kucera | — | — | 189100 |
@@ -577,7 +577,7 @@
 | 300565 | kugelhammer | — | — | 549606 |
 | 300566 | kugelhaufen | — | — | 351614 |
 | 300567 | kugelhähne | — | — | 563993 |
-| 300568 | kugelig | — | — | 68960 |
+| 300568 | kugelig | — | bulat | 68960 |
 | 300569 | kugelige | — | — | 88558 |
 | 300570 | kugeligen | — | — | 95141 |
 | 300571 | kugeliger | — | — | 300416 |
@@ -663,7 +663,7 @@
 | 300651 | kuhlage | — | — | 308365 |
 | 300652 | kuhlau | — | — | 356340 |
 | 300653 | kuhlbrodt | — | — | 213182 |
-| 300654 | kuhle | — | — | 57658 |
+| 300654 | kuhle | — | lubang | 57658 |
 | 300655 | kuhlemann | — | — | 292568 |
 | 300656 | kuhlen | — | — | 87229 |
 | 300657 | kuhlendahl | — | — | 563995 |
@@ -796,7 +796,7 @@
 | 300784 | kulina | — | — | 535377 |
 | 300785 | kulinaria | — | — | 338040 |
 | 300786 | kulinarik | — | — | 72105 |
-| 300787 | kulinarisch | — | — | 39149 |
+| 300787 | kulinarisch | — | kuliner | 39149 |
 | 300788 | kulinarische | — | — | 20835 |
 | 300789 | kulinarischem | — | — | 191720 |
 | 300790 | kulinarischen | — | — | 25485 |
@@ -1075,7 +1075,7 @@
 | 301063 | kultureinrichtung | — | — | 140061 |
 | 301064 | kultureinrichtungen | — | — | 57660 |
 | 301065 | kulturelemente | — | — | 342530 |
-| 301066 | kulturell | — | — | 12898 |
+| 301066 | kulturell | — | kultural | 12898 |
 | 301067 | kulturelle | — | — | 4328 |
 | 301068 | kulturellem | — | — | 55928 |
 | 301069 | kulturellen | — | — | 4770 |
@@ -1550,7 +1550,7 @@
 | 301538 | kulturübergreifend | — | — | 338046 |
 | 301539 | kulturübergreifende | — | — | 342532 |
 | 301540 | kulturübergreifenden | — | — | 390428 |
-| 301541 | kultus | — | — | 41679 |
+| 301541 | kultus | — | sekte | 41679 |
 | 301542 | kultusamt | — | — | 375354 |
 | 301543 | kultusgemeinde | — | — | 55056 |
 | 301544 | kultusgemeinden | — | — | 243539 |
@@ -1925,7 +1925,7 @@
 | 301913 | kundry | — | — | 184033 |
 | 301914 | kundschaft | — | — | 14020 |
 | 301915 | kundschaften | — | — | 196862 |
-| 301916 | kundschafter | — | — | 64963 |
+| 301916 | kundschafter | — | pramuka | 64963 |
 | 301917 | kundschafterin | — | — | 406004 |
 | 301918 | kundschaftern | — | — | 308370 |
 | 301919 | kundschaftet | — | — | 521393 |
@@ -2231,7 +2231,7 @@
 | 302219 | kunsthandels | — | — | 219011 |
 | 302220 | kunsthandlung | — | — | 125090 |
 | 302221 | kunsthandlungen | — | — | 411425 |
-| 302222 | kunsthandwerk | — | — | 27632 |
+| 302222 | kunsthandwerk | — | kerajinan | 27632 |
 | 302223 | kunsthandwerke | — | — | 422488 |
 | 302224 | kunsthandwerker | — | — | 51854 |
 | 302225 | kunsthandwerkerin | — | — | 356349 |
@@ -2345,7 +2345,7 @@
 | 302333 | kunstlos | — | — | 445435 |
 | 302334 | kunstlose | — | — | 617646 |
 | 302335 | kunstmagazin | — | — | 231098 |
-| 302336 | kunstmaler | — | — | 91156 |
+| 302336 | kunstmaler | — | pelukis | 91156 |
 | 302337 | kunstmalerei | — | — | 390434 |
 | 302338 | kunstmalerin | — | — | 270367 |
 | 302339 | kunstmalers | — | — | 320777 |
@@ -2889,7 +2889,7 @@
 | 302877 | kupp | — | — | 225108 |
 | 302878 | kuppa | — | — | 333621 |
 | 302879 | kuppe | — | — | 39150 |
-| 302880 | kuppel | — | — | 14281 |
+| 302880 | kuppel | — | kubah | 14281 |
 | 302881 | kuppelachse | — | — | 609467 |
 | 302882 | kuppelachsen | — | — | 571393 |
 | 302883 | kuppelartig | — | — | 586538 |
@@ -2932,7 +2932,7 @@
 | 302920 | kuppinger | — | — | 507746 |
 | 302921 | kuppler | — | — | 103827 |
 | 302922 | kupplerin | — | — | 150088 |
-| 302923 | kupplung | — | — | 23859 |
+| 302923 | kupplung | — | kopling | 23859 |
 | 302924 | kupplungen | — | — | 65943 |
 | 302925 | kupplungs | — | — | 333622 |
 | 302926 | kupplungshebel | — | — | 501177 |
@@ -3055,7 +3055,7 @@
 | 303043 | kurdin | — | — | 189111 |
 | 303044 | kurdinnen | — | — | 167484 |
 | 303045 | kurdirektor | — | — | 204864 |
-| 303046 | kurdisch | — | — | 39730 |
+| 303046 | kurdisch | — | kurdi | 39730 |
 | 303047 | kurdische | — | — | 18846 |
 | 303048 | kurdischen | — | — | 18531 |
 | 303049 | kurdischer | — | — | 45055 |
@@ -3080,7 +3080,7 @@
 | 303068 | kureten | — | — | 463333 |
 | 303069 | kurf | — | — | 390441 |
 | 303070 | kurfess | — | — | 411439 |
-| 303071 | kurfürst | — | — | 18186 |
+| 303071 | kurfürst | — | pemilih | 18186 |
 | 303072 | kurfürsten | — | — | 14512 |
 | 303073 | kurfürstenallee | — | — | 428083 |
 | 303074 | kurfürstenbad | — | — | 556707 |
@@ -3181,7 +3181,7 @@
 | 303169 | kurkonzert | — | — | 365665 |
 | 303170 | kurkonzerte | — | — | 333627 |
 | 303171 | kurkova | — | — | 308377 |
-| 303172 | kurkuma | — | — | 69991 |
+| 303172 | kurkuma | — | kunyit | 69991 |
 | 303173 | kurköln | — | — | 162927 |
 | 303174 | kurkölnische | — | — | 292586 |
 | 303175 | kurkölnischen | — | — | 219017 |
@@ -3957,7 +3957,7 @@
 | 303945 | kushners | — | — | 609485 |
 | 303946 | kusi | — | — | 507754 |
 | 303947 | kusin | — | — | 347083 |
-| 303948 | kusine | — | — | 83620 |
+| 303948 | kusine | — | sepupu | 83620 |
 | 303949 | kusinen | — | — | 292590 |
 | 303950 | kuske | — | — | 191734 |
 | 303951 | kuskus | — | — | 288851 |
@@ -4106,7 +4106,7 @@
 | 304094 | kuw | — | — | 451361 |
 | 304095 | kuwabara | — | — | 457261 |
 | 304096 | kuwahara | — | — | 556721 |
-| 304097 | kuwait | — | — | 29947 |
+| 304097 | kuwait | — | kuwait | 29947 |
 | 304098 | kuwaiter | — | — | 463345 |
 | 304099 | kuwaiti | — | — | 380408 |
 | 304100 | kuwaitis | — | — | 439663 |
@@ -4386,7 +4386,7 @@
 | 304374 | kächele | — | — | 300445 |
 | 304375 | käding | — | — | 375382 |
 | 304376 | käerjeng | — | — | 494657 |
-| 304377 | käfer | — | — | 10084 |
+| 304377 | käfer | — | kumbang | 10084 |
 | 304378 | käferart | — | — | 356367 |
 | 304379 | käferarten | — | — | 222040 |
 | 304380 | käferbiss | — | — | 609494 |
@@ -4547,7 +4547,7 @@
 | 304535 | kämt | — | — | 475670 |
 | 304536 | kändler | — | — | 292595 |
 | 304537 | känel | — | — | 390454 |
-| 304538 | känguru | — | — | 25488 |
+| 304538 | känguru | — | kanguru | 25488 |
 | 304539 | känguruh | — | — | 103830 |
 | 304540 | känguruhs | — | — | 256671 |
 | 304541 | kängurus | — | — | 48757 |
@@ -4782,7 +4782,7 @@
 | 304770 | köchern | — | — | 556726 |
 | 304771 | köchers | — | — | 601849 |
 | 304772 | köchert | — | — | 501201 |
-| 304773 | köchin | — | — | 21541 |
+| 304773 | köchin | — | koki | 21541 |
 | 304774 | köchinnen | — | — | 106913 |
 | 304775 | köchl | — | — | 351639 |
 | 304776 | köchli | — | — | 601850 |
@@ -4798,10 +4798,10 @@
 | 304786 | köckritz | — | — | 300452 |
 | 304787 | köckte | — | — | 406030 |
 | 304788 | ködel | — | — | 390456 |
-| 304789 | köder | — | — | 21897 |
+| 304789 | köder | — | umpan | 21897 |
 | 304790 | köderfisch | — | — | 395505 |
 | 304791 | köderfische | — | — | 507760 |
-| 304792 | ködern | — | — | 43039 |
+| 304792 | ködern | — | umpan | 43039 |
 | 304793 | köders | — | — | 312454 |
 | 304794 | ködert | — | — | 189128 |
 | 304795 | köderte | — | — | 356369 |
@@ -4955,7 +4955,7 @@
 | 304943 | königinstrasse | — | — | 380416 |
 | 304944 | königinwitwe | — | — | 325002 |
 | 304945 | königl | — | — | 42333 |
-| 304946 | königlich | — | — | 16951 |
+| 304946 | königlich | — | kerajaan | 16951 |
 | 304947 | königliche | — | — | 8699 |
 | 304948 | königlichem | — | — | 88569 |
 | 304949 | königlichen | — | — | 6059 |
@@ -5138,7 +5138,7 @@
 | 305126 | königssee | — | — | 55059 |
 | 305127 | königssees | — | — | 481770 |
 | 305128 | königssitz | — | — | 325004 |
-| 305129 | königssohn | — | — | 74241 |
+| 305129 | königssohn | — | pangeran | 74241 |
 | 305130 | königssohnes | — | — | 463350 |
 | 305131 | königssohns | — | — | 451368 |
 | 305132 | königsspiel | — | — | 475679 |
@@ -5201,7 +5201,7 @@
 | 305189 | königszeit | — | — | 196885 |
 | 305190 | königszelt | — | — | 514644 |
 | 305191 | königszug | — | — | 564054 |
-| 305192 | königtum | — | — | 51079 |
+| 305192 | königtum | — | kerajaan | 51079 |
 | 305193 | königtums | — | — | 97943 |
 | 305194 | königtümer | — | — | 501204 |
 | 305195 | köninger | — | — | 463352 |
@@ -5295,7 +5295,7 @@
 | 305283 | köprülü | — | — | 494664 |
 | 305284 | kör | — | — | 148016 |
 | 305285 | körbaer | — | — | 586559 |
-| 305286 | körbchen | — | — | 30424 |
+| 305286 | körbchen | — | cangkir | 30424 |
 | 305287 | körbchengrösse | — | — | 84842 |
 | 305288 | körbchengrössen | — | — | 488163 |
 | 305289 | körbchens | — | — | 411456 |
@@ -5549,7 +5549,7 @@
 | 305537 | körpers | — | — | 6525 |
 | 305538 | körperscanner | — | — | 184046 |
 | 305539 | körperschaden | — | — | 521443 |
-| 305540 | körperschaft | — | — | 24639 |
+| 305540 | körperschaft | — | badan | 24639 |
 | 305541 | körperschaften | — | — | 30925 |
 | 305542 | körperschaftlich | — | — | 586562 |
 | 305543 | körperschaftliche | — | — | 586563 |
@@ -5742,10 +5742,10 @@
 | 305730 | køge | — | — | 507772 |
 | 305731 | kü | — | — | 130560 |
 | 305732 | kübeck | — | — | 351650 |
-| 305733 | kübel | — | — | 36201 |
+| 305733 | kübel | — | ember | 36201 |
 | 305734 | kübelberg | — | — | 463360 |
 | 305735 | kübelböck | — | — | 578801 |
-| 305736 | kübeln | — | — | 71061 |
+| 305736 | kübeln | — | muntah | 71061 |
 | 305737 | kübelpflanze | — | — | 380423 |
 | 305738 | kübelpflanzen | — | — | 179184 |
 | 305739 | kübels | — | — | 488170 |
@@ -5868,7 +5868,7 @@
 | 305856 | küchenschelle | — | — | 273912 |
 | 305857 | küchenschellen | — | — | 601870 |
 | 305858 | küchenschlacht | — | — | 225121 |
-| 305859 | küchenschrank | — | — | 86050 |
+| 305859 | küchenschrank | — | lemari | 86050 |
 | 305860 | küchenschränke | — | — | 145997 |
 | 305861 | küchenschränken | — | — | 422519 |
 | 305862 | küchenschublade | — | — | 375396 |
@@ -6472,7 +6472,7 @@
 | 306460 | kürassiere | — | — | 154253 |
 | 306461 | kürassieren | — | — | 316645 |
 | 306462 | kürassierregiment | — | — | 360929 |
-| 306463 | kürbis | — | — | 17893 |
+| 306463 | kürbis | — | labu | 17893 |
 | 306464 | kürbisausstellung | — | — | 601879 |
 | 306465 | kürbisbrot | — | — | 578812 |
 | 306466 | kürbiscremesuppe | — | — | 385334 |
@@ -6862,7 +6862,7 @@
 | 306850 | labien | — | — | 273917 |
 | 306851 | labienus | — | — | 312470 |
 | 306852 | labii | — | — | 594294 |
-| 306853 | labil | — | — | 53485 |
+| 306853 | labil | — | labil | 53485 |
 | 306854 | labile | — | — | 83623 |
 | 306855 | labilen | — | — | 77694 |
 | 306856 | labiler | — | — | 118189 |
@@ -6903,7 +6903,7 @@
 | 306891 | laboratorien | — | — | 51859 |
 | 306892 | laboratories | — | — | 93776 |
 | 306893 | laboratorio | — | — | 273918 |
-| 306894 | laboratorium | — | — | 32915 |
+| 306894 | laboratorium | — | laboratorium | 32915 |
 | 306895 | laboratoriums | — | — | 110036 |
 | 306896 | laboratoriumsdiagnostik | — | — | 601885 |
 | 306897 | laboratoriumsmedizin | — | — | 253331 |
@@ -7037,7 +7037,7 @@
 | 307025 | labute | — | — | 507795 |
 | 307026 | labview | — | — | 316649 |
 | 307027 | laby | — | — | 375409 |
-| 307028 | labyrinth | — | — | 14515 |
+| 307028 | labyrinth | — | labirin | 14515 |
 | 307029 | labyrinthartig | — | — | 617712 |
 | 307030 | labyrinthartige | — | — | 528339 |
 | 307031 | labyrinthartigen | — | — | 406047 |
@@ -7285,7 +7285,7 @@
 | 307273 | lactobacillus | — | — | 150096 |
 | 307274 | lacton | — | — | 253333 |
 | 307275 | lactone | — | — | 385343 |
-| 307276 | lactose | — | — | 71062 |
+| 307276 | lactose | — | laktosa | 71062 |
 | 307277 | lactoseintoleranz | — | — | 351661 |
 | 307278 | lactuca | — | — | 219041 |
 | 307279 | lactulose | — | — | 351662 |
@@ -7808,7 +7808,7 @@
 | 307796 | lagerhalter | — | — | 219047 |
 | 307797 | lagerhaltung | — | — | 62096 |
 | 307798 | lagerhaltungskosten | — | — | 356393 |
-| 307799 | lagerhaus | — | — | 29467 |
+| 307799 | lagerhaus | — | gudang | 29467 |
 | 307800 | lagerhauses | — | — | 165141 |
 | 307801 | lagerhausstrasse | — | — | 549682 |
 | 307802 | lagerhelfer | — | — | 365700 |
@@ -7890,7 +7890,7 @@
 | 307878 | lagerten | — | — | 42338 |
 | 307879 | lagertha | — | — | 578835 |
 | 307880 | lagertor | — | — | 219048 |
-| 307881 | lagerung | — | — | 11645 |
+| 307881 | lagerung | — | stratifikasi | 11645 |
 | 307882 | lagerungen | — | — | 210399 |
 | 307883 | lagerungs | — | — | 316659 |
 | 307884 | lagerungsbedingungen | — | — | 375415 |
@@ -7996,7 +7996,7 @@
 | 307984 | lahmann | — | — | 181567 |
 | 307985 | lahmarschig | — | — | 300475 |
 | 307986 | lahme | — | — | 43752 |
-| 307987 | lahmen | — | — | 50367 |
+| 307987 | lahmen | — | pincang | 50367 |
 | 307988 | lahmende | — | — | 390487 |
 | 307989 | lahmenden | — | — | 390488 |
 | 307990 | lahmer | — | — | 99360 |
@@ -8261,7 +8261,7 @@
 | 308249 | laktierenden | — | — | 288878 |
 | 308250 | lakto | — | — | 494687 |
 | 308251 | laktobazillen | — | — | 308413 |
-| 308252 | laktose | — | — | 41005 |
+| 308252 | laktose | — | laktosa | 41005 |
 | 308253 | laktosefrei | — | — | 142006 |
 | 308254 | laktosefreie | — | — | 158542 |
 | 308255 | laktosefreien | — | — | 285047 |
@@ -8752,7 +8752,7 @@
 | 308740 | landegewicht | — | — | 594321 |
 | 308741 | landegg | — | — | 535470 |
 | 308742 | landehilfe | — | — | 609550 |
-| 308743 | landei | — | — | 66918 |
+| 308743 | landei | — | kampungan | 66918 |
 | 308744 | landeier | — | — | 136204 |
 | 308745 | landeiern | — | — | 481801 |
 | 308746 | landeigentum | — | — | 488199 |
@@ -9089,7 +9089,7 @@
 | 309077 | landeshistoriker | — | — | 400805 |
 | 309078 | landeshochschulgesetz | — | — | 316665 |
 | 309079 | landeshochschulgesetzes | — | — | 535472 |
-| 309080 | landeshoheit | — | — | 83626 |
+| 309080 | landeshoheit | — | kedaulatan | 83626 |
 | 309081 | landesholding | — | — | 411484 |
 | 309082 | landeshundegesetz | — | — | 501248 |
 | 309083 | landeshut | — | — | 228099 |
@@ -9703,7 +9703,7 @@
 | 309691 | landgräflich | — | — | 422555 |
 | 309692 | landgräfliche | — | — | 308426 |
 | 309693 | landgräflichen | — | — | 199552 |
-| 309694 | landgut | — | — | 42342 |
+| 309694 | landgut | — | vila | 42342 |
 | 309695 | landgutes | — | — | 196903 |
 | 309696 | landguts | — | — | 288885 |
 | 309697 | landgänge | — | — | 213227 |
@@ -9712,7 +9712,7 @@
 | 309700 | landgütern | — | — | 207664 |
 | 309701 | landhandel | — | — | 181572 |
 | 309702 | landhandels | — | — | 469580 |
-| 309703 | landhaus | — | — | 15067 |
+| 309703 | landhaus | — | vila | 15067 |
 | 309704 | landhauses | — | — | 116519 |
 | 309705 | landhausgarten | — | — | 586629 |
 | 309706 | landhausmode | — | — | 601917 |
@@ -10329,7 +10329,7 @@
 | 310317 | landvogtes | — | — | 390510 |
 | 310318 | landvogts | — | — | 216125 |
 | 310319 | landvoigt | — | — | 351692 |
-| 310320 | landvolk | — | — | 76524 |
+| 310320 | landvolk | — | petani | 76524 |
 | 310321 | landvolkbewegung | — | — | 316674 |
 | 310322 | landvolkes | — | — | 338121 |
 | 310323 | landvolks | — | — | 234261 |
@@ -10340,7 +10340,7 @@
 | 310328 | landwasser | — | — | 194273 |
 | 310329 | landweg | — | — | 52670 |
 | 310330 | landwege | — | — | 196904 |
-| 310331 | landwehr | — | — | 28546 |
+| 310331 | landwehr | — | milisi | 28546 |
 | 310332 | landwehrbataillon | — | — | 586638 |
 | 310333 | landwehren | — | — | 194274 |
 | 310334 | landwehrgraben | — | — | 601923 |
@@ -11284,7 +11284,7 @@
 | 311272 | laola | — | — | 169714 |
 | 311273 | laomedon | — | — | 416997 |
 | 311274 | laon | — | — | 102312 |
-| 311275 | laos | — | — | 31886 |
+| 311275 | laos | — | laos | 31886 |
 | 311276 | laoten | — | — | 333683 |
 | 311277 | laotisch | — | — | 395559 |
 | 311278 | laotische | — | — | 250076 |
@@ -11549,7 +11549,7 @@
 | 311537 | lascaris | — | — | 463413 |
 | 311538 | lascaux | — | — | 202244 |
 | 311539 | lascelles | — | — | 256719 |
-| 311540 | lasch | — | — | 51089 |
+| 311540 | lasch | — | pemalas | 51089 |
 | 311541 | lascha | — | — | 329316 |
 | 311542 | lasche | — | — | 53492 |
 | 311543 | laschen | — | — | 62104 |
@@ -11893,7 +11893,7 @@
 | 311881 | lateinern | — | — | 312507 |
 | 311882 | lateinformation | — | — | 390521 |
 | 311883 | lateinformationen | — | — | 549730 |
-| 311884 | lateinisch | — | — | 18190 |
+| 311884 | lateinisch | — | romawi | 18190 |
 | 311885 | lateinische | — | — | 12052 |
 | 311886 | lateinischem | — | — | 202246 |
 | 311887 | lateinischen | — | — | 9026 |
@@ -11919,7 +11919,7 @@
 | 311907 | latency | — | — | 237376 |
 | 311908 | latendorf | — | — | 300505 |
 | 311909 | latenight | — | — | 162954 |
-| 311910 | latent | — | — | 31888 |
+| 311910 | latent | — | laten | 31888 |
 | 311911 | latente | — | — | 39739 |
 | 311912 | latentem | — | — | 308439 |
 | 311913 | latenten | — | — | 54281 |
@@ -12117,7 +12117,7 @@
 | 312105 | latvian | — | — | 385388 |
 | 312106 | latvijas | — | — | 370546 |
 | 312107 | latwerge | — | — | 428164 |
-| 312108 | latz | — | — | 64024 |
+| 312108 | latz | — | oto | 64024 |
 | 312109 | latza | — | — | 222099 |
 | 312110 | latzel | — | — | 169720 |
 | 312111 | latzen | — | — | 501279 |
@@ -12307,7 +12307,7 @@
 | 312295 | lauerer | — | — | 292636 |
 | 312296 | lauerjäger | — | — | 578895 |
 | 312297 | lauermann | — | — | 325068 |
-| 312298 | lauern | — | — | 22682 |
+| 312298 | lauern | — | mangsa | 22682 |
 | 312299 | lauernd | — | — | 172057 |
 | 312300 | lauernde | — | — | 162958 |
 | 312301 | lauernden | — | — | 110050 |
@@ -12464,7 +12464,7 @@
 | 312452 | laufnummer | — | — | 549734 |
 | 312453 | laufnähe | — | — | 400830 |
 | 312454 | laufpartner | — | — | 445519 |
-| 312455 | laufpass | — | — | 99375 |
+| 312455 | laufpass | — | kapak | 99375 |
 | 312456 | laufpause | — | — | 400831 |
 | 312457 | laufpensum | — | — | 347140 |
 | 312458 | laufplanke | — | — | 594373 |
@@ -12906,7 +12906,7 @@
 | 312894 | lautlichen | — | — | 240481 |
 | 312895 | lautlicher | — | — | 586668 |
 | 312896 | lautlingen | — | — | 202252 |
-| 312897 | lautlos | — | — | 21902 |
+| 312897 | lautlos | — | masih | 21902 |
 | 312898 | lautlose | — | — | 87259 |
 | 312899 | lautlosem | — | — | 571529 |
 | 312900 | lautlosen | — | — | 116533 |
@@ -13045,7 +13045,7 @@
 | 313033 | lavelle | — | — | 219073 |
 | 313034 | lavelsloh | — | — | 501290 |
 | 313035 | laven | — | — | 138162 |
-| 313036 | lavendel | — | — | 33447 |
+| 313036 | lavendel | — | lavender | 33447 |
 | 313037 | lavendelblau | — | — | 507870 |
 | 313038 | lavendelblüten | — | — | 365742 |
 | 313039 | lavendelduft | — | — | 253367 |
@@ -13334,7 +13334,7 @@
 | 313322 | leakage | — | — | 266900 |
 | 313323 | leake | — | — | 140094 |
 | 313324 | leaked | — | — | 207683 |
-| 313325 | leaken | — | — | 83637 |
+| 313325 | leaken | — | bocor | 83637 |
 | 313326 | leaker | — | — | 172061 |
 | 313327 | leakey | — | — | 270430 |
 | 313328 | leaking | — | — | 422593 |
@@ -13729,7 +13729,7 @@
 | 313717 | lebensgrossen | — | — | 75330 |
 | 313718 | lebensgrosser | — | — | 246790 |
 | 313719 | lebensgrosses | — | — | 207684 |
-| 313720 | lebensgrundlage | — | — | 37386 |
+| 313720 | lebensgrundlage | — | penghidupan | 37386 |
 | 313721 | lebensgrundlagen | — | — | 55945 |
 | 313722 | lebensgrösse | — | — | 93791 |
 | 313723 | lebensgüter | — | — | 586678 |
@@ -14187,7 +14187,7 @@
 | 314175 | lebensumwelt | — | — | 277557 |
 | 314176 | lebensunfähig | — | — | 240489 |
 | 314177 | lebensunfähige | — | — | 556824 |
-| 314178 | lebensunterhalt | — | — | 11841 |
+| 314178 | lebensunterhalt | — | penghidupan | 11841 |
 | 314179 | lebensunterhaltes | — | — | 165172 |
 | 314180 | lebensunterhalts | — | — | 93796 |
 | 314181 | lebensunterhaltskosten | — | — | 586685 |
@@ -14390,7 +14390,7 @@
 | 314378 | lebewesen | — | — | 8849 |
 | 314379 | lebewesens | — | — | 93798 |
 | 314380 | lebewohl | — | — | 57677 |
-| 314381 | lebhaft | — | — | 20844 |
+| 314381 | lebhaft | — | pintar | 20844 |
 | 314382 | lebhafte | — | — | 26328 |
 | 314383 | lebhaftem | — | — | 165177 |
 | 314384 | lebhaften | — | — | 32400 |
@@ -14512,7 +14512,7 @@
 | 314500 | lechzten | — | — | 395579 |
 | 314501 | lecithin | — | — | 123360 |
 | 314502 | lecithine | — | — | 300526 |
-| 314503 | leck | — | — | 11842 |
+| 314503 | leck | — | bocor | 11842 |
 | 314504 | lecka | — | — | 428192 |
 | 314505 | leckage | — | — | 114853 |
 | 314506 | leckagen | — | — | 167530 |
@@ -14859,7 +14859,7 @@
 | 314847 | leerkassetten | — | — | 578921 |
 | 314848 | leerkaufen | — | — | 370569 |
 | 314849 | leerkosten | — | — | 417024 |
-| 314850 | leerlauf | — | — | 35066 |
+| 314850 | leerlauf | — | netral | 35066 |
 | 314851 | leerlaufdrehzahl | — | — | 240491 |
 | 314852 | leerlaufen | — | — | 270436 |
 | 314853 | leerlaufs | — | — | 507893 |
@@ -14894,7 +14894,7 @@
 | 314882 | leerstehender | — | — | 237392 |
 | 314883 | leerstehendes | — | — | 118213 |
 | 314884 | leersteht | — | — | 365751 |
-| 314885 | leerstelle | — | — | 97966 |
+| 314885 | leerstelle | — | spasi | 97966 |
 | 314886 | leerstellen | — | — | 91177 |
 | 314887 | leerstetten | — | — | 333711 |
 | 314888 | leerstände | — | — | 108489 |
@@ -14909,7 +14909,7 @@
 | 314897 | leerverkäufe | — | — | 156434 |
 | 314898 | leerverkäufen | — | — | 225164 |
 | 314899 | leerverkäufer | — | — | 237393 |
-| 314900 | leerzeichen | — | — | 28089 |
+| 314900 | leerzeichen | — | spasi | 28089 |
 | 314901 | leerzeile | — | — | 234281 |
 | 314902 | leerzeilen | — | — | 292655 |
 | 314903 | leerzeiten | — | — | 406115 |
@@ -15064,7 +15064,7 @@
 | 315052 | legendi | — | — | 136224 |
 | 315053 | legendre | — | — | 138170 |
 | 315054 | legends | — | — | 23863 |
-| 315055 | legendär | — | — | 21903 |
+| 315055 | legendär | — | legendaris | 21903 |
 | 315056 | legendäre | — | — | 14286 |
 | 315057 | legendärem | — | — | 165180 |
 | 315058 | legendären | — | — | 11427 |
@@ -15125,7 +15125,7 @@
 | 315113 | legija | — | — | 451464 |
 | 315114 | legimitation | — | — | 564179 |
 | 315115 | legio | — | — | 123364 |
-| 315116 | legion | — | — | 15329 |
+| 315116 | legion | — | legiun | 15329 |
 | 315117 | legionella | — | — | 375478 |
 | 315118 | legionellen | — | — | 54288 |
 | 315119 | legionellose | — | — | 370570 |
@@ -15162,7 +15162,7 @@
 | 315150 | legitima | — | — | 433917 |
 | 315151 | legitimacy | — | — | 333713 |
 | 315152 | legitimate | — | — | 253377 |
-| 315153 | legitimation | — | — | 15842 |
+| 315153 | legitimation | — | mandat | 15842 |
 | 315154 | legitimationen | — | — | 351722 |
 | 315155 | legitimations | — | — | 406116 |
 | 315156 | legitimationsbasis | — | — | 457350 |
@@ -15180,7 +15180,7 @@
 | 315168 | legitimes | — | — | 62113 |
 | 315169 | legitimierbar | — | — | 494754 |
 | 315170 | legitimiere | — | — | 296553 |
-| 315171 | legitimieren | — | — | 31414 |
+| 315171 | legitimieren | — | mandat | 31414 |
 | 315172 | legitimierende | — | — | 494755 |
 | 315173 | legitimierenden | — | — | 457351 |
 | 315174 | legitimiert | — | — | 22684 |
@@ -15525,7 +15525,7 @@
 | 315513 | lehrerausbildung | — | — | 52678 |
 | 315514 | lehrerband | — | — | 260013 |
 | 315515 | lehrerbedarf | — | — | 390550 |
-| 315516 | lehrerberuf | — | — | 71081 |
+| 315516 | lehrerberuf | — | pengajaran | 71081 |
 | 315517 | lehrerberufs | — | — | 325096 |
 | 315518 | lehrerbibliothek | — | — | 422608 |
 | 315519 | lehrerbildner | — | — | 556836 |
@@ -15735,7 +15735,7 @@
 | 315723 | lehrmädchen | — | — | 240497 |
 | 315724 | lehrnen | — | — | 586706 |
 | 315725 | lehrperson | — | — | 78864 |
-| 315726 | lehrpersonal | — | — | 73189 |
+| 315726 | lehrpersonal | — | fakultas | 73189 |
 | 315727 | lehrpersonals | — | — | 228125 |
 | 315728 | lehrpersonen | — | — | 63061 |
 | 315729 | lehrpfad | — | — | 93803 |
@@ -15795,13 +15795,13 @@
 | 315783 | lehrstoff | — | — | 95178 |
 | 315784 | lehrstoffes | — | — | 333721 |
 | 315785 | lehrstoffs | — | — | 411551 |
-| 315786 | lehrstuhl | — | — | 15331 |
+| 315786 | lehrstuhl | — | departemen | 15331 |
 | 315787 | lehrstuhles | — | — | 316710 |
 | 315788 | lehrstuhlinhaber | — | — | 114855 |
 | 315789 | lehrstuhlinhaberin | — | — | 521539 |
 | 315790 | lehrstuhls | — | — | 51873 |
 | 315791 | lehrstuhlvertretung | — | — | 445559 |
-| 315792 | lehrstunde | — | — | 55074 |
+| 315792 | lehrstunde | — | pelajaran | 55074 |
 | 315793 | lehrstunden | — | — | 167534 |
 | 315794 | lehrstätte | — | — | 296556 |
 | 315795 | lehrstätten | — | — | 385423 |
@@ -15827,7 +15827,7 @@
 | 315815 | lehrtexte | — | — | 481883 |
 | 315816 | lehrtherapeut | — | — | 617823 |
 | 315817 | lehrtradition | — | — | 400851 |
-| 315818 | lehrtätigkeit | — | — | 42348 |
+| 315818 | lehrtätigkeit | — | pengajaran | 42348 |
 | 315819 | lehrtätigkeiten | — | — | 234287 |
 | 315820 | lehrunterlagen | — | — | 586708 |
 | 315821 | lehrveranstaltung | — | — | 87267 |
@@ -16075,7 +16075,7 @@
 | 316063 | leicht | — | — | 463 |
 | 316064 | leichtathlet | — | — | 82403 |
 | 316065 | leichtathleten | — | — | 48768 |
-| 316066 | leichtathletik | — | — | 10649 |
+| 316066 | leichtathletik | — | atletik | 10649 |
 | 316067 | leichtathletikabteilung | — | — | 165184 |
 | 316068 | leichtathletikanlage | — | — | 256736 |
 | 316069 | leichtathletikanlagen | — | — | 463457 |
@@ -16176,7 +16176,7 @@
 | 316164 | leichtherzig | — | — | 395594 |
 | 316165 | leichthin | — | — | 202265 |
 | 316166 | leichthändig | — | — | 507908 |
-| 316167 | leichtigkeit | — | — | 11210 |
+| 316167 | leichtigkeit | — | fasilitas | 11210 |
 | 316168 | leichtindustrie | — | — | 154288 |
 | 316169 | leichtketten | — | — | 463458 |
 | 316170 | leichtkontakt | — | — | 347164 |
@@ -16302,7 +16302,7 @@
 | 316290 | leidingen | — | — | 594405 |
 | 316291 | leidinger | — | — | 156437 |
 | 316292 | leidl | — | — | 270450 |
-| 316293 | leidlich | — | — | 59472 |
+| 316293 | leidlich | — | cantik | 59472 |
 | 316294 | leidliche | — | — | 338162 |
 | 316295 | leidlichen | — | — | 481892 |
 | 316296 | leidlicher | — | — | 609647 |
@@ -16434,7 +16434,7 @@
 | 316422 | leila | — | — | 40378 |
 | 316423 | leilani | — | — | 270451 |
 | 316424 | leilas | — | — | 342636 |
-| 316425 | leim | — | — | 22687 |
+| 316425 | leim | — | lem | 22687 |
 | 316426 | leimann | — | — | 542584 |
 | 316427 | leimbach | — | — | 68972 |
 | 316428 | leimbacher | — | — | 300547 |
@@ -16442,7 +16442,7 @@
 | 316430 | leimbinder | — | — | 564193 |
 | 316431 | leime | — | — | 237403 |
 | 316432 | leimeister | — | — | 338164 |
-| 316433 | leimen | — | — | 59473 |
+| 316433 | leimen | — | lem | 59473 |
 | 316434 | leimener | — | — | 488266 |
 | 316435 | leimental | — | — | 320876 |
 | 316436 | leimer | — | — | 231168 |
@@ -16655,7 +16655,7 @@
 | 316643 | leistbarer | — | — | 277570 |
 | 316644 | leistbares | — | — | 148050 |
 | 316645 | leistbarkeit | — | — | 556849 |
-| 316646 | leiste | — | — | 13344 |
+| 316646 | leiste | — | baki | 13344 |
 | 316647 | leistelle | — | — | 439762 |
 | 316648 | leisten | — | — | 1339 |
 | 316649 | leistenbereich | — | — | 338170 |
@@ -17312,7 +17312,7 @@
 | 317300 | leitschienen | — | — | 347174 |
 | 317301 | leitschnur | — | — | 417053 |
 | 317302 | leitschuh | — | — | 316723 |
-| 317303 | leitspruch | — | — | 62114 |
+| 317303 | leitspruch | — | slogan | 62114 |
 | 317304 | leitsprüche | — | — | 564206 |
 | 317305 | leitstand | — | — | 167537 |
 | 317306 | leitstelle | — | — | 30933 |
@@ -17475,7 +17475,7 @@
 | 317463 | lekt | — | — | 542595 |
 | 317464 | lektin | — | — | 494777 |
 | 317465 | lektine | — | — | 308475 |
-| 317466 | lektion | — | — | 13345 |
+| 317466 | lektion | — | pelajaran | 13345 |
 | 317467 | lektionar | — | — | 292675 |
 | 317468 | lektionen | — | — | 30435 |
 | 317469 | lektor | — | — | 31892 |
@@ -17755,7 +17755,7 @@
 | 317743 | lenia | — | — | 494782 |
 | 317744 | lenie | — | — | 445576 |
 | 317745 | lenihan | — | — | 370592 |
-| 317746 | lenin | — | — | 14798 |
+| 317746 | lenin | — | lenin | 14798 |
 | 317747 | lenina | — | — | 260020 |
 | 317748 | leninallee | — | — | 451488 |
 | 317749 | lenindenkmal | — | — | 528473 |
@@ -17972,7 +17972,7 @@
 | 317960 | lenzhahn | — | — | 602022 |
 | 317961 | lenzi | — | — | 320891 |
 | 317962 | lenzin | — | — | 556864 |
-| 317963 | lenzing | — | — | 92485 |
+| 317963 | lenzing | — | maret | 92485 |
 | 317964 | lenzinger | — | — | 488279 |
 | 317965 | lenzinghausen | — | — | 300556 |
 | 317966 | lenzkirch | — | — | 121595 |
@@ -18742,7 +18742,7 @@
 | 318730 | lesergruppe | — | — | 521571 |
 | 318731 | lesergruppen | — | — | 617866 |
 | 318732 | leserichtung | — | — | 243629 |
-| 318733 | leserin | — | — | 38621 |
+| 318733 | leserin | — | pembaca | 38621 |
 | 318734 | lesering | — | — | 370602 |
 | 318735 | leserinnen | — | — | 27187 |
 | 318736 | leserinteresse | — | — | 501353 |
@@ -18793,7 +18793,7 @@
 | 318781 | lesesteine | — | — | 428230 |
 | 318782 | lesesteinen | — | — | 463480 |
 | 318783 | lesesteinhaufen | — | — | 507943 |
-| 318784 | lesestoff | — | — | 40380 |
+| 318784 | lesestoff | — | bacaan | 40380 |
 | 318785 | lesestoffe | — | — | 602035 |
 | 318786 | lesestrategien | — | — | 395615 |
 | 318787 | lesestube | — | — | 617867 |
@@ -18981,7 +18981,7 @@
 | 318969 | lette | — | — | 64032 |
 | 318970 | letten | — | — | 45753 |
 | 318971 | lettenbauer | — | — | 521573 |
-| 318972 | letter | — | — | 29003 |
+| 318972 | letter | — | huruf | 29003 |
 | 318973 | lettera | — | — | 202281 |
 | 318974 | letterari | — | — | 609681 |
 | 318975 | letteraria | — | — | 347186 |
@@ -19008,14 +19008,14 @@
 | 318996 | lettieri | — | — | 342654 |
 | 318997 | lettin | — | — | 204944 |
 | 318998 | letting | — | — | 156446 |
-| 318999 | lettisch | — | — | 70027 |
+| 318999 | lettisch | — | latvia | 70027 |
 | 319000 | lettische | — | — | 53502 |
 | 319001 | lettischem | — | — | 609682 |
 | 319002 | lettischen | — | — | 43757 |
 | 319003 | lettischer | — | — | 169739 |
 | 319004 | lettisches | — | — | 445584 |
 | 319005 | lettl | — | — | 338179 |
-| 319006 | lettland | — | — | 14027 |
+| 319006 | lettland | — | latvia | 14027 |
 | 319007 | lettlands | — | — | 80038 |
 | 319008 | lettmann | — | — | 240509 |
 | 319009 | lettner | — | — | 114862 |
@@ -19113,7 +19113,7 @@
 | 319101 | letztwilligen | — | — | 270467 |
 | 319102 | letztwilliger | — | — | 617871 |
 | 319103 | letztwöchigen | — | — | 609684 |
-| 319104 | leu | — | — | 41692 |
+| 319104 | leu | — | singa | 41692 |
 | 319105 | leuba | — | — | 380542 |
 | 319106 | leubas | — | — | 564234 |
 | 319107 | leube | — | — | 143999 |
@@ -19150,7 +19150,7 @@
 | 319138 | leuchtenberger | — | — | 390578 |
 | 319139 | leuchtenbergring | — | — | 333739 |
 | 319140 | leuchtenburg | — | — | 156447 |
-| 319141 | leuchtend | — | — | 21179 |
+| 319141 | leuchtend | — | berkilau | 21179 |
 | 319142 | leuchtende | — | — | 19524 |
 | 319143 | leuchtendem | — | — | 105359 |
 | 319144 | leuchtenden | — | — | 19856 |
@@ -19179,7 +19179,7 @@
 | 319167 | leuchtgeschosse | — | — | 501361 |
 | 319168 | leuchtgranaten | — | — | 507954 |
 | 319169 | leuchtkasten | — | — | 451493 |
-| 319170 | leuchtkraft | — | — | 44400 |
+| 319170 | leuchtkraft | — | kilau | 44400 |
 | 319171 | leuchtkugel | — | — | 204947 |
 | 319172 | leuchtkugeln | — | — | 134330 |
 | 319173 | leuchtkäfer | — | — | 210445 |
@@ -19279,7 +19279,7 @@
 | 319267 | leugnet | — | — | 23867 |
 | 319268 | leugnete | — | — | 70028 |
 | 319269 | leugneten | — | — | 132463 |
-| 319270 | leugnung | — | — | 41693 |
+| 319270 | leugnung | — | penyangkalan | 41693 |
 | 319271 | leuk | — | — | 110072 |
 | 319272 | leukas | — | — | 417071 |
 | 319273 | leuke | — | — | 528483 |
@@ -19380,7 +19380,7 @@
 | 319368 | leutkirch | — | — | 51876 |
 | 319369 | leutkircher | — | — | 243633 |
 | 319370 | leutloff | — | — | 542615 |
-| 319371 | leutnant | — | — | 10448 |
+| 319371 | leutnant | — | letnan | 10448 |
 | 319372 | leutnante | — | — | 451497 |
 | 319373 | leutnants | — | — | 75333 |
 | 319374 | leutner | — | — | 119908 |
@@ -19425,7 +19425,7 @@
 | 319413 | levana | — | — | 210447 |
 | 319414 | levander | — | — | 406162 |
 | 319415 | levant | — | — | 121599 |
-| 319416 | levante | — | — | 36805 |
+| 319416 | levante | — | syam | 36805 |
 | 319417 | levantiner | — | — | 385454 |
 | 319418 | levantinische | — | — | 422643 |
 | 319419 | levantinischen | — | — | 304481 |
@@ -19548,7 +19548,7 @@
 | 319536 | levys | — | — | 260031 |
 | 319537 | levé | — | — | 481935 |
 | 319538 | levée | — | — | 385457 |
-| 319539 | lew | — | — | 33453 |
+| 319539 | lew | — | lev | 33453 |
 | 319540 | lewa | — | — | 91190 |
 | 319541 | lewada | — | — | 296589 |
 | 319542 | lewald | — | — | 108497 |
@@ -19626,7 +19626,7 @@
 | 319614 | lexikographischen | — | — | 300570 |
 | 319615 | lexikographischer | — | — | 617876 |
 | 319616 | lexikologie | — | — | 213266 |
-| 319617 | lexikon | — | — | 10280 |
+| 319617 | lexikon | — | ensiklopedia | 10280 |
 | 319618 | lexikonartikel | — | — | 253401 |
 | 319619 | lexikoneintrag | — | — | 351754 |
 | 319620 | lexikoneinträge | — | — | 514799 |
@@ -19800,7 +19800,7 @@
 | 319788 | libanios | — | — | 225179 |
 | 319789 | libanius | — | — | 609695 |
 | 319790 | libano | — | — | 594440 |
-| 319791 | libanon | — | — | 10281 |
+| 319791 | libanon | — | lebanon | 10281 |
 | 319792 | libanonkrieg | — | — | 281349 |
 | 319793 | libanonkrieges | — | — | 564244 |
 | 319794 | libanons | — | — | 106946 |
@@ -19817,7 +19817,7 @@
 | 319805 | libel | — | — | 351756 |
 | 319806 | libell | — | — | 549805 |
 | 319807 | libella | — | — | 417077 |
-| 319808 | libelle | — | — | 49560 |
+| 319808 | libelle | — | capung | 49560 |
 | 319809 | libellen | — | — | 54295 |
 | 319810 | libellenart | — | — | 586759 |
 | 319811 | libellenarten | — | — | 312560 |
@@ -19856,7 +19856,7 @@
 | 319844 | liberalisierungs | — | — | 535625 |
 | 319845 | liberalisierungspolitik | — | — | 507960 |
 | 319846 | liberalism | — | — | 162994 |
-| 319847 | liberalismus | — | — | 14800 |
+| 319847 | liberalismus | — | liberalisme | 14800 |
 | 319848 | liberalist | — | — | 428240 |
 | 319849 | liberalistische | — | — | 542619 |
 | 319850 | liberalistischen | — | — | 514800 |
@@ -19882,7 +19882,7 @@
 | 319870 | liberec | — | — | 87277 |
 | 319871 | liberhaupt | — | — | 617882 |
 | 319872 | liberi | — | — | 162995 |
-| 319873 | liberia | — | — | 28090 |
+| 319873 | liberia | — | liberia | 28090 |
 | 319874 | liberianer | — | — | 243637 |
 | 319875 | liberianische | — | — | 184112 |
 | 319876 | liberianischen | — | — | 148059 |
@@ -19936,7 +19936,7 @@
 | 319924 | libia | — | — | 347194 |
 | 319925 | libidinöse | — | — | 501368 |
 | 319926 | libidinösen | — | — | 445590 |
-| 319927 | libido | — | — | 38004 |
+| 319927 | libido | — | libido | 38004 |
 | 319928 | libidoverlust | — | — | 329394 |
 | 319929 | libin | — | — | 469692 |
 | 319930 | libitum | — | — | 148060 |

@@ -94,7 +94,7 @@
 | 200082 | geschwisterwagen | — | — | 592968 |
 | 200083 | geschwitz | — | — | 320083 |
 | 200084 | geschwitzt | — | — | 50968 |
-| 200085 | geschwollen | — | — | 32316 |
+| 200085 | geschwollen | — | membengkak | 32316 |
 | 200086 | geschwollene | — | — | 54926 |
 | 200087 | geschwollenem | — | — | 369677 |
 | 200088 | geschwollenen | — | — | 67753 |
@@ -104,7 +104,7 @@
 | 200092 | geschwommene | — | — | 500085 |
 | 200093 | geschwommenen | — | — | 355595 |
 | 200094 | geschworen | — | — | 23802 |
-| 200095 | geschworene | — | — | 77488 |
+| 200095 | geschworene | — | juri | 77488 |
 | 200096 | geschworenen | — | — | 29872 |
 | 200097 | geschworenenbank | — | — | 394654 |
 | 200098 | geschworenengericht | — | — | 123031 |
@@ -124,7 +124,7 @@
 | 200112 | geschwungenen | — | — | 40901 |
 | 200113 | geschwungener | — | — | 128356 |
 | 200114 | geschwungenes | — | — | 204418 |
-| 200115 | geschwurbel | — | — | 57527 |
+| 200115 | geschwurbel | — | ocehan | 57527 |
 | 200116 | geschwächelt | — | — | 315911 |
 | 200117 | geschwächt | — | — | 14244 |
 | 200118 | geschwächte | — | — | 56634 |
@@ -145,7 +145,7 @@
 | 200133 | geschwärzten | — | — | 143620 |
 | 200134 | geschwärzter | — | — | 394655 |
 | 200135 | geschwärztes | — | — | 520304 |
-| 200136 | geschwätz | — | — | 20125 |
+| 200136 | geschwätz | — | ocehan | 20125 |
 | 200137 | geschwätze | — | — | 280609 |
 | 200138 | geschwätzes | — | — | 468458 |
 | 200139 | geschwätzig | — | — | 128357 |
@@ -190,7 +190,7 @@
 | 200178 | geschäftigkeit | — | — | 128358 |
 | 200179 | geschäftigste | — | — | 592970 |
 | 200180 | geschäftigsten | — | — | 379538 |
-| 200181 | geschäftlich | — | — | 28482 |
+| 200181 | geschäftlich | — | komersial | 28482 |
 | 200182 | geschäftliche | — | — | 24171 |
 | 200183 | geschäftlichem | — | — | 207195 |
 | 200184 | geschäftlichen | — | — | 21844 |
@@ -235,7 +235,7 @@
 | 200223 | geschäftsbedingung | — | — | 513448 |
 | 200224 | geschäftsbedingungen | — | — | 44291 |
 | 200225 | geschäftsbeginn | — | — | 487059 |
-| 200226 | geschäftsbereich | — | — | 19468 |
+| 200226 | geschäftsbereich | — | portofolio | 19468 |
 | 200227 | geschäftsbereiche | — | — | 47839 |
 | 200228 | geschäftsbereichen | — | — | 83431 |
 | 200229 | geschäftsbereiches | — | — | 196415 |
@@ -615,7 +615,7 @@
 | 200603 | geschönten | — | — | 145656 |
 | 200604 | geschönter | — | — | 600559 |
 | 200605 | geschöntes | — | — | 585235 |
-| 200606 | geschöpf | — | — | 26694 |
+| 200606 | geschöpf | — | makhluk | 26694 |
 | 200607 | geschöpfe | — | — | 27115 |
 | 200608 | geschöpfen | — | — | 78671 |
 | 200609 | geschöpfes | — | — | 262793 |
@@ -637,7 +637,7 @@
 | 200625 | geschüttet | — | — | 38496 |
 | 200626 | geschüttete | — | — | 548515 |
 | 200627 | geschütteten | — | — | 562751 |
-| 200628 | geschütz | — | — | 27570 |
+| 200628 | geschütz | — | pistol | 27570 |
 | 200629 | geschützbatterien | — | — | 450333 |
 | 200630 | geschützbedienung | — | — | 548516 |
 | 200631 | geschützdonner | — | — | 291942 |
@@ -738,7 +738,7 @@
 | 200726 | gesellschafterbeschluss | — | — | 299774 |
 | 200727 | gesellschafterdarlehen | — | — | 215630 |
 | 200728 | gesellschafterebene | — | — | 520310 |
-| 200729 | gesellschafterin | — | — | 60198 |
+| 200729 | gesellschafterin | — | mitra | 60198 |
 | 200730 | gesellschafterinnen | — | — | 324295 |
 | 200731 | gesellschafterkreis | — | — | 299775 |
 | 200732 | gesellschafterliste | — | — | 462294 |
@@ -1286,7 +1286,7 @@
 | 201274 | gesinnte | — | — | 60199 |
 | 201275 | gesinnten | — | — | 47840 |
 | 201276 | gesinnter | — | — | 133973 |
-| 201277 | gesinnung | — | — | 11616 |
+| 201277 | gesinnung | — | etos | 11616 |
 | 201278 | gesinnungen | — | — | 81009 |
 | 201279 | gesinnungs | — | — | 212739 |
 | 201280 | gesinnungsdiktatur | — | — | 315923 |
@@ -1354,7 +1354,7 @@
 | 201342 | gespaart | — | — | 513461 |
 | 201343 | gespachtelt | — | — | 193782 |
 | 201344 | gespag | — | — | 394668 |
-| 201345 | gespalten | — | — | 13537 |
+| 201345 | gespalten | — | belah | 13537 |
 | 201346 | gespaltene | — | — | 46383 |
 | 201347 | gespaltenem | — | — | 227584 |
 | 201348 | gespaltenen | — | — | 56638 |
@@ -1367,7 +1367,7 @@
 | 201355 | gespammt | — | — | 121298 |
 | 201356 | gespamt | — | — | 243065 |
 | 201357 | gespan | — | — | 444457 |
-| 201358 | gespann | — | — | 29874 |
+| 201358 | gespann | — | tim | 29874 |
 | 201359 | gespanne | — | — | 81011 |
 | 201360 | gespannen | — | — | 151809 |
 | 201361 | gespannes | — | — | 416015 |
@@ -1659,7 +1659,7 @@
 | 201647 | gessnerallee | — | — | 196421 |
 | 201648 | gessners | — | — | 355606 |
 | 201649 | gesso | — | — | 332873 |
-| 201650 | gest | — | — | 19472 |
+| 201650 | gest | — | ragi | 19472 |
 | 201651 | gesta | — | — | 76331 |
 | 201652 | gestade | — | — | 114565 |
 | 201653 | gestaden | — | — | 183610 |
@@ -1884,7 +1884,7 @@
 | 201872 | gesteigerten | — | — | 40907 |
 | 201873 | gesteigerter | — | — | 82196 |
 | 201874 | gesteigertes | — | — | 78679 |
-| 201875 | gestein | — | — | 16337 |
+| 201875 | gestein | — | bebatuan | 16337 |
 | 201876 | gesteine | — | — | 30353 |
 | 201877 | gesteinen | — | — | 47844 |
 | 201878 | gesteinigt | — | — | 72994 |
@@ -2186,7 +2186,7 @@
 | 202174 | geständige | — | — | 230590 |
 | 202175 | geständigen | — | — | 204428 |
 | 202176 | geständiger | — | — | 438677 |
-| 202177 | geständnis | — | — | 12010 |
+| 202177 | geständnis | — | pengakuan | 12010 |
 | 202178 | geständniss | — | — | 513464 |
 | 202179 | geständnisse | — | — | 41575 |
 | 202180 | geständnissen | — | — | 106664 |
@@ -2634,7 +2634,7 @@
 | 202622 | gesät | — | — | 33340 |
 | 202623 | gesäte | — | — | 384524 |
 | 202624 | gesäten | — | — | 259417 |
-| 202625 | gesättigt | — | — | 43639 |
+| 202625 | gesättigt | — | jenuh | 43639 |
 | 202626 | gesättigte | — | — | 66780 |
 | 202627 | gesättigtem | — | — | 548536 |
 | 202628 | gesättigten | — | — | 69834 |
@@ -2901,7 +2901,7 @@
 | 202889 | getretener | — | — | 227590 |
 | 202890 | getretenes | — | — | 369695 |
 | 202891 | getretten | — | — | 421556 |
-| 202892 | getreu | — | — | 21128 |
+| 202892 | getreu | — | setia | 21128 |
 | 202893 | getreue | — | — | 75156 |
 | 202894 | getreuen | — | — | 44952 |
 | 202895 | getreuer | — | — | 111363 |
@@ -3139,7 +3139,7 @@
 | 203127 | getöteter | — | — | 90949 |
 | 203128 | getötetes | — | — | 421557 |
 | 203129 | getüftelt | — | — | 111364 |
-| 203130 | getümmel | — | — | 44953 |
+| 203130 | getümmel | — | tawuran | 44953 |
 | 203131 | getümmels | — | — | 487086 |
 | 203132 | getüncht | — | — | 173992 |
 | 203133 | getünchte | — | — | 233696 |
@@ -3238,7 +3238,7 @@
 | 203226 | gewahlt | — | — | 374583 |
 | 203227 | gewahr | — | — | 66782 |
 | 203228 | gewahren | — | — | 230598 |
-| 203229 | gewahrsam | — | — | 18473 |
+| 203229 | gewahrsam | — | penahanan | 18473 |
 | 203230 | gewahrsams | — | — | 374584 |
 | 203231 | gewahrsamszelle | — | — | 506640 |
 | 203232 | gewahrsein | — | — | 249506 |
@@ -3378,7 +3378,7 @@
 | 203366 | gewaltstrukturen | — | — | 562778 |
 | 203367 | gewaltszenen | — | — | 147676 |
 | 203368 | gewalttat | — | — | 43640 |
-| 203369 | gewalttaten | — | — | 20787 |
+| 203369 | gewalttaten | — | kekerasan | 20787 |
 | 203370 | gewalttäter | — | — | 31812 |
 | 203371 | gewalttätern | — | — | 97708 |
 | 203372 | gewalttäters | — | — | 570218 |
@@ -3389,7 +3389,7 @@
 | 203377 | gewalttätiger | — | — | 48637 |
 | 203378 | gewalttätiges | — | — | 121304 |
 | 203379 | gewalttätigkeit | — | — | 54932 |
-| 203380 | gewalttätigkeiten | — | — | 67761 |
+| 203380 | gewalttätigkeiten | — | kekerasan | 67761 |
 | 203381 | gewalttätigste | — | — | 506642 |
 | 203382 | gewalttätigsten | — | — | 249507 |
 | 203383 | gewaltverbot | — | — | 207206 |
@@ -3421,7 +3421,7 @@
 | 203409 | gewalztem | — | — | 427172 |
 | 203410 | gewalzten | — | — | 259424 |
 | 203411 | gewalzter | — | — | 493551 |
-| 203412 | gewand | — | — | 13539 |
+| 203412 | gewand | — | pakaian | 13539 |
 | 203413 | gewande | — | — | 124823 |
 | 203414 | gewandelt | — | — | 16912 |
 | 203415 | gewandelte | — | — | 191322 |
@@ -3452,7 +3452,7 @@
 | 203440 | gewandten | — | — | 121306 |
 | 203441 | gewandter | — | — | 153886 |
 | 203442 | gewandtes | — | — | 438685 |
-| 203443 | gewandtheit | — | — | 93559 |
+| 203443 | gewandtheit | — | ketangkasan | 93559 |
 | 203444 | gewandung | — | — | 109797 |
 | 203445 | gewandungen | — | — | 332881 |
 | 203446 | gewankt | — | — | 303705 |
@@ -3533,7 +3533,7 @@
 | 203521 | geweckte | — | — | 288220 |
 | 203522 | geweckten | — | — | 246215 |
 | 203523 | gewedelt | — | — | 209948 |
-| 203524 | gewehr | — | — | 11183 |
+| 203524 | gewehr | — | senapan | 11183 |
 | 203525 | gewehre | — | — | 20128 |
 | 203526 | gewehren | — | — | 37903 |
 | 203527 | gewehres | — | — | 209949 |
@@ -3562,7 +3562,7 @@
 | 203550 | geweht | — | — | 67762 |
 | 203551 | geweidet | — | — | 311764 |
 | 203552 | geweigert | — | — | 21486 |
-| 203553 | geweih | — | — | 47847 |
+| 203553 | geweih | — | tanduk | 47847 |
 | 203554 | geweihe | — | — | 121307 |
 | 203555 | geweihen | — | — | 227596 |
 | 203556 | geweihs | — | — | 399862 |
@@ -3739,7 +3739,7 @@
 | 203727 | gewerbezweig | — | — | 450364 |
 | 203728 | gewerbezweige | — | — | 405167 |
 | 203729 | gewerbl | — | — | 233699 |
-| 203730 | gewerblich | — | — | 33342 |
+| 203730 | gewerblich | — | komersial | 33342 |
 | 203731 | gewerbliche | — | — | 16622 |
 | 203732 | gewerblichem | — | — | 239895 |
 | 203733 | gewerblichen | — | — | 12641 |
@@ -3891,7 +3891,7 @@
 | 203879 | gewichtheber | — | — | 56645 |
 | 203880 | gewichtheberin | — | — | 291958 |
 | 203881 | gewichthebern | — | — | 444482 |
-| 203882 | gewichtig | — | — | 93561 |
+| 203882 | gewichtig | — | kubur | 93561 |
 | 203883 | gewichtige | — | — | 41579 |
 | 203884 | gewichtigen | — | — | 62903 |
 | 203885 | gewichtiger | — | — | 59297 |
@@ -4260,7 +4260,7 @@
 | 204248 | gewittrige | — | — | 616235 |
 | 204249 | gewittrigen | — | — | 577650 |
 | 204250 | gewitzelt | — | — | 156032 |
-| 204251 | gewitzt | — | — | 97714 |
+| 204251 | gewitzt | — | lihai | 97714 |
 | 204252 | gewitzte | — | — | 176372 |
 | 204253 | gewitzten | — | — | 199054 |
 | 204254 | gewitzter | — | — | 186194 |
@@ -4371,7 +4371,7 @@
 | 204359 | gewussten | — | — | 600590 |
 | 204360 | gewust | — | — | 276951 |
 | 204361 | gewzungen | — | — | 487103 |
-| 204362 | gewächs | — | — | 61086 |
+| 204362 | gewächs | — | tumbuhan | 61086 |
 | 204363 | gewächse | — | — | 50975 |
 | 204364 | gewächsen | — | — | 114572 |
 | 204365 | gewächses | — | — | 332889 |
@@ -4442,7 +4442,7 @@
 | 204430 | gewärmten | — | — | 421564 |
 | 204431 | gewärtig | — | — | 262817 |
 | 204432 | gewärtigen | — | — | 227599 |
-| 204433 | gewäsch | — | — | 73001 |
+| 204433 | gewäsch | — | ocehan | 73001 |
 | 204434 | gewässer | — | — | 9347 |
 | 204435 | gewässerabschnitt | — | — | 487104 |
 | 204436 | gewässerabschnitte | — | — | 534224 |
@@ -4558,7 +4558,7 @@
 | 204546 | gewürge | — | — | 364909 |
 | 204547 | gewürgt | — | — | 60207 |
 | 204548 | gewürm | — | — | 147680 |
-| 204549 | gewürz | — | — | 37904 |
+| 204549 | gewürz | — | bumbu | 37904 |
 | 204550 | gewürze | — | — | 17855 |
 | 204551 | gewürzen | — | — | 30356 |
 | 204552 | gewürzes | — | — | 379579 |
@@ -4882,7 +4882,7 @@
 | 204870 | ghalib | — | — | 273332 |
 | 204871 | gham | — | — | 534233 |
 | 204872 | ghan | — | — | 227602 |
-| 204873 | ghana | — | — | 13763 |
+| 204873 | ghana | — | ghana | 13763 |
 | 204874 | ghanaer | — | — | 77506 |
 | 204875 | ghanaische | — | — | 145672 |
 | 204876 | ghanaischen | — | — | 105094 |
@@ -5383,7 +5383,7 @@
 | 205371 | giftgrüne | — | — | 307699 |
 | 205372 | giftgrünen | — | — | 303726 |
 | 205373 | gifthauch | — | — | 593029 |
-| 205374 | giftig | — | — | 17197 |
+| 205374 | giftig | — | beracun | 17197 |
 | 205375 | giftige | — | — | 21848 |
 | 205376 | giftigem | — | — | 132096 |
 | 205377 | giftigen | — | — | 24177 |
@@ -5397,7 +5397,7 @@
 | 205385 | gifting | — | — | 379581 |
 | 205386 | giftinjektion | — | — | 456244 |
 | 205387 | giftkapsel | — | — | 593030 |
-| 205388 | giftköder | — | — | 99125 |
+| 205388 | giftköder | — | umpan | 99125 |
 | 205389 | giftködern | — | — | 432896 |
 | 205390 | giftküche | — | — | 506664 |
 | 205391 | giftliste | — | — | 593031 |
@@ -5991,7 +5991,7 @@
 | 205979 | girlande | — | — | 119611 |
 | 205980 | girlanden | — | — | 62905 |
 | 205981 | girlband | — | — | 209960 |
-| 205982 | girlfriend | — | — | 65808 |
+| 205982 | girlfriend | — | pacar | 65808 |
 | 205983 | girlfriends | — | — | 269805 |
 | 205984 | girlgroup | — | — | 227609 |
 | 205985 | girlgroups | — | — | 474666 |
@@ -6171,9 +6171,9 @@
 | 206159 | gitarrenvirtuosen | — | — | 500136 |
 | 206160 | gitarrespiel | — | — | 570253 |
 | 206161 | gitarrespielen | — | — | 186201 |
-| 206162 | gitarrist | — | — | 16338 |
+| 206162 | gitarrist | — | gitaris | 16338 |
 | 206163 | gitarristen | — | — | 25830 |
-| 206164 | gitarristin | — | — | 88362 |
+| 206164 | gitarristin | — | gitaris | 88362 |
 | 206165 | gitb | — | — | 555532 |
 | 206166 | gite | — | — | 252796 |
 | 206167 | github | — | — | 41582 |
@@ -6361,7 +6361,7 @@
 | 206349 | gladenbach | — | — | 67768 |
 | 206350 | gladenbacher | — | — | 156044 |
 | 206351 | glades | — | — | 230611 |
-| 206352 | gladiator | — | — | 45647 |
+| 206352 | gladiator | — | gladiator | 45647 |
 | 206353 | gladiatoren | — | — | 55786 |
 | 206354 | gladiatorenkampf | — | — | 337312 |
 | 206355 | gladiatorenkämpfe | — | — | 181175 |
@@ -6876,7 +6876,7 @@
 | 206864 | glattweg | — | — | 307717 |
 | 206865 | glattzentrum | — | — | 541246 |
 | 206866 | glatz | — | — | 54156 |
-| 206867 | glatze | — | — | 18148 |
+| 206867 | glatze | — | botak | 18148 |
 | 206868 | glatzeder | — | — | 183637 |
 | 206869 | glatzel | — | — | 111372 |
 | 206870 | glatzen | — | — | 63866 |
@@ -7133,7 +7133,7 @@
 | 207121 | gleichalt | — | — | 421597 |
 | 207122 | gleichalten | — | — | 493584 |
 | 207123 | gleichaltrig | — | — | 191334 |
-| 207124 | gleichaltrige | — | — | 47850 |
+| 207124 | gleichaltrige | — | sebaya | 47850 |
 | 207125 | gleichaltrigen | — | — | 27577 |
 | 207126 | gleichaltriger | — | — | 139757 |
 | 207127 | gleichaltriges | — | — | 389604 |
@@ -7167,7 +7167,7 @@
 | 207155 | gleichberechtigten | — | — | 46388 |
 | 207156 | gleichberechtigter | — | — | 76341 |
 | 207157 | gleichberechtigtes | — | — | 111373 |
-| 207158 | gleichberechtigung | — | — | 10056 |
+| 207158 | gleichberechtigung | — | kesamaan | 10056 |
 | 207159 | gleichberechtigungsgesetz | — | — | 500146 |
 | 207160 | gleichberg | — | — | 355633 |
 | 207161 | gleichberge | — | — | 427203 |
@@ -7206,7 +7206,7 @@
 | 207194 | gleichfarbiger | — | — | 456267 |
 | 207195 | gleichfarbiges | — | — | 600622 |
 | 207196 | gleichfeld | — | — | 555546 |
-| 207197 | gleichförmig | — | — | 90960 |
+| 207197 | gleichförmig | — | seragam | 90960 |
 | 207198 | gleichförmige | — | — | 128390 |
 | 207199 | gleichförmigen | — | — | 135903 |
 | 207200 | gleichförmiger | — | — | 236875 |
@@ -7234,11 +7234,11 @@
 | 207222 | gleichgesinnt | — | — | 360152 |
 | 207223 | gleichgesinnte | — | — | 27120 |
 | 207224 | gleichgesinnten | — | — | 24179 |
-| 207225 | gleichgesinnter | — | — | 85859 |
+| 207225 | gleichgesinnter | — | pedoman | 85859 |
 | 207226 | gleichgestaltet | — | — | 500147 |
 | 207227 | gleichgestalteten | — | — | 534273 |
 | 207228 | gleichgestellt | — | — | 24580 |
-| 207229 | gleichgestellte | — | — | 97718 |
+| 207229 | gleichgestellte | — | sederajat | 97718 |
 | 207230 | gleichgestellten | — | — | 116258 |
 | 207231 | gleichgestellter | — | — | 230616 |
 | 207232 | gleichgetan | — | — | 421598 |
@@ -7283,13 +7283,13 @@
 | 207271 | gleichgrossen | — | — | 243082 |
 | 207272 | gleichgrosser | — | — | 577679 |
 | 207273 | gleichgut | — | — | 438720 |
-| 207274 | gleichgültig | — | — | 16063 |
+| 207274 | gleichgültig | — | pemalas | 16063 |
 | 207275 | gleichgültige | — | — | 174005 |
 | 207276 | gleichgültigen | — | — | 139759 |
 | 207277 | gleichgültiger | — | — | 162614 |
 | 207278 | gleichgültiges | — | — | 324333 |
 | 207279 | gleichgültigkeit | — | — | 21850 |
-| 207280 | gleichheit | — | — | 12643 |
+| 207280 | gleichheit | — | kesamaan | 12643 |
 | 207281 | gleichheiten | — | — | 555549 |
 | 207282 | gleichheits | — | — | 513524 |
 | 207283 | gleichheitsgebot | — | — | 307722 |
@@ -7389,7 +7389,7 @@
 | 207377 | gleichseitigen | — | — | 156048 |
 | 207378 | gleichseitiges | — | — | 218564 |
 | 207379 | gleichsetze | — | — | 374618 |
-| 207380 | gleichsetzen | — | — | 43644 |
+| 207380 | gleichsetzen | — | mengidentifikasi | 43644 |
 | 207381 | gleichsetzt | — | — | 65809 |
 | 207382 | gleichsetzte | — | — | 207219 |
 | 207383 | gleichsetzten | — | — | 324334 |
@@ -7447,7 +7447,7 @@
 | 207435 | gleichteilen | — | — | 616268 |
 | 207436 | gleichtun | — | — | 116260 |
 | 207437 | gleichtut | — | — | 555551 |
-| 207438 | gleichung | — | — | 13314 |
+| 207438 | gleichung | — | persamaan | 13314 |
 | 207439 | gleichungen | — | — | 23411 |
 | 207440 | gleichungssystem | — | — | 117912 |
 | 207441 | gleichungssysteme | — | — | 128392 |
@@ -7608,7 +7608,7 @@
 | 207596 | gleitkommazahlen | — | — | 416061 |
 | 207597 | gleitlager | — | — | 132103 |
 | 207598 | gleitlagern | — | — | 288238 |
-| 207599 | gleitmittel | — | — | 69844 |
+| 207599 | gleitmittel | — | pelumas | 69844 |
 | 207600 | gleitpfad | — | — | 570270 |
 | 207601 | gleitreibung | — | — | 374620 |
 | 207602 | gleitringdichtung | — | — | 616273 |
@@ -7879,7 +7879,7 @@
 | 207867 | glitches | — | — | 188736 |
 | 207868 | glitsch | — | — | 364927 |
 | 207869 | glitschen | — | — | 487131 |
-| 207870 | glitschig | — | — | 85860 |
+| 207870 | glitschig | — | licin | 85860 |
 | 207871 | glitschige | — | — | 143640 |
 | 207872 | glitschigen | — | — | 137842 |
 | 207873 | glitschiger | — | — | 364928 |
@@ -7933,7 +7933,7 @@
 | 207921 | globalisierte | — | — | 117913 |
 | 207922 | globalisierten | — | — | 42249 |
 | 207923 | globalisierter | — | — | 311796 |
-| 207924 | globalisierung | — | — | 10428 |
+| 207924 | globalisierung | — | globalisasi | 10428 |
 | 207925 | globalisierungs | — | — | 269815 |
 | 207926 | globalisierungsgegner | — | — | 158194 |
 | 207927 | globalisierungsgegnern | — | — | 500153 |
@@ -8124,7 +8124,7 @@
 | 208112 | gloriosus | — | — | 303746 |
 | 208113 | glorious | — | — | 106680 |
 | 208114 | glorius | — | — | 405216 |
-| 208115 | glorreich | — | — | 73008 |
+| 208115 | glorreich | — | gemilang | 73008 |
 | 208116 | glorreiche | — | — | 36695 |
 | 208117 | glorreichen | — | — | 30857 |
 | 208118 | glorreicher | — | — | 111375 |
@@ -8173,7 +8173,7 @@
 | 208161 | glottisschlag | — | — | 389614 |
 | 208162 | glotz | — | — | 69846 |
 | 208163 | glotzaugen | — | — | 369734 |
-| 208164 | glotze | — | — | 33347 |
+| 208164 | glotze | — | televisi | 33347 |
 | 208165 | glotzen | — | — | 43645 |
 | 208166 | glotzenden | — | — | 520390 |
 | 208167 | glotzer | — | — | 379598 |
@@ -8252,7 +8252,7 @@
 | 208240 | glukokortikoide | — | — | 236880 |
 | 208241 | glukokortikoiden | — | — | 259448 |
 | 208242 | glukoneogenese | — | — | 462361 |
-| 208243 | glukose | — | — | 47111 |
+| 208243 | glukose | — | glukosa | 47111 |
 | 208244 | glukoseaufnahme | — | — | 520391 |
 | 208245 | glukosekonzentration | — | — | 616286 |
 | 208246 | glukoselösung | — | — | 500155 |
@@ -8274,7 +8274,7 @@
 | 208262 | gluringen | — | — | 570278 |
 | 208263 | glurns | — | — | 249535 |
 | 208264 | gluschkow | — | — | 462362 |
-| 208265 | glut | — | — | 27121 |
+| 208265 | glut | — | bara | 27121 |
 | 208266 | glutaeus | — | — | 555561 |
 | 208267 | glutamat | — | — | 49408 |
 | 208268 | glutamate | — | — | 432917 |
@@ -8360,7 +8360,7 @@
 | 208348 | glänz | — | — | 374630 |
 | 208349 | glänze | — | — | 139761 |
 | 208350 | glänzen | — | — | 15798 |
-| 208351 | glänzend | — | — | 12014 |
+| 208351 | glänzend | — | pintar | 12014 |
 | 208352 | glänzende | — | — | 17199 |
 | 208353 | glänzendem | — | — | 79832 |
 | 208354 | glänzenden | — | — | 19809 |
@@ -8402,7 +8402,7 @@
 | 208390 | glättli | — | — | 230621 |
 | 208391 | glättung | — | — | 89669 |
 | 208392 | glättungen | — | — | 608253 |
-| 208393 | gläubig | — | — | 26702 |
+| 208393 | gläubig | — | agamis | 26702 |
 | 208394 | gläubige | — | — | 14766 |
 | 208395 | gläubigem | — | — | 616288 |
 | 208396 | gläubigen | — | — | 8521 |
@@ -8752,7 +8752,7 @@
 | 208740 | gnadenkapelle | — | — | 176389 |
 | 208741 | gnadenkirche | — | — | 188740 |
 | 208742 | gnadenlehre | — | — | 332920 |
-| 208743 | gnadenlos | — | — | 13985 |
+| 208743 | gnadenlos | — | sadis | 13985 |
 | 208744 | gnadenlose | — | — | 55792 |
 | 208745 | gnadenlosem | — | — | 421620 |
 | 208746 | gnadenlosen | — | — | 73012 |
@@ -8888,7 +8888,7 @@
 | 208876 | gnüchtel | — | — | 513551 |
 | 208877 | go | — | — | 3101 |
 | 208878 | go's | — | — | 369740 |
-| 208879 | goa | — | — | 30361 |
+| 208879 | goa | — | goa | 30361 |
 | 208880 | goa'uld | — | — | 230623 |
 | 208881 | goal | — | — | 30858 |
 | 208882 | goalball | — | — | 541273 |
@@ -9459,7 +9459,7 @@
 | 209447 | goldi | — | — | 174016 |
 | 209448 | goldie | — | — | 59304 |
 | 209449 | goldies | — | — | 266278 |
-| 209450 | goldig | — | — | 57545 |
+| 209450 | goldig | — | imut | 57545 |
 | 209451 | goldige | — | — | 212771 |
 | 209452 | goldigen | — | — | 196446 |
 | 209453 | goldiger | — | — | 295883 |
@@ -9709,7 +9709,7 @@
 | 209697 | golfclub | — | — | 48652 |
 | 209698 | golfclubs | — | — | 90968 |
 | 209699 | golfe | — | — | 141712 |
-| 209700 | golfen | — | — | 46391 |
+| 209700 | golfen | — | golf | 46391 |
 | 209701 | golfer | — | — | 30362 |
 | 209702 | golferin | — | — | 252806 |
 | 209703 | golferinnen | — | — | 299820 |
@@ -9939,7 +9939,7 @@
 | 209927 | gondal | — | — | 520408 |
 | 209928 | gondar | — | — | 269825 |
 | 209929 | gondek | — | — | 427232 |
-| 209930 | gondel | — | — | 33902 |
+| 209930 | gondel | — | gondola | 33902 |
 | 209931 | gondelbahn | — | — | 108227 |
 | 209932 | gondelbahnen | — | — | 364942 |
 | 209933 | gondelfahrt | — | — | 243101 |
@@ -9973,7 +9973,7 @@
 | 209961 | goneril | — | — | 416088 |
 | 209962 | gonesse | — | — | 487161 |
 | 209963 | gonfaloniere | — | — | 246249 |
-| 209964 | gong | — | — | 21134 |
+| 209964 | gong | — | gong | 21134 |
 | 209965 | gonga | — | — | 500180 |
 | 209966 | gongen | — | — | 468551 |
 | 209967 | gongs | — | — | 135909 |
@@ -10384,7 +10384,7 @@
 | 210372 | gossamer | — | — | 307747 |
 | 210373 | gossau | — | — | 77519 |
 | 210374 | gossdorf | — | — | 450423 |
-| 210375 | gosse | — | — | 44298 |
+| 210375 | gosse | — | talang | 44298 |
 | 210376 | gossec | — | — | 562866 |
 | 210377 | gossel | — | — | 259456 |
 | 210378 | gosselck | — | — | 416090 |
@@ -10614,7 +10614,7 @@
 | 210602 | gotteslästerlich | — | — | 320163 |
 | 210603 | gotteslästerliche | — | — | 379616 |
 | 210604 | gotteslästerlichen | — | — | 379617 |
-| 210605 | gotteslästerung | — | — | 58404 |
+| 210605 | gotteslästerung | — | hujatan | 58404 |
 | 210606 | gotteslästerungen | — | — | 295895 |
 | 210607 | gottesman | — | — | 555590 |
 | 210608 | gottesmann | — | — | 162628 |
@@ -10725,7 +10725,7 @@
 | 210713 | gottlieber | — | — | 608284 |
 | 210714 | gottliebs | — | — | 369761 |
 | 210715 | gottlob | — | — | 28032 |
-| 210716 | gottlos | — | — | 77520 |
+| 210716 | gottlos | — | keparat | 77520 |
 | 210717 | gottlose | — | — | 60220 |
 | 210718 | gottlosen | — | — | 49413 |
 | 210719 | gottloser | — | — | 156059 |
@@ -10876,7 +10876,7 @@
 | 210864 | gouverneur | — | gubernur | 7741 |
 | 210865 | gouverneure | — | — | 65811 |
 | 210866 | gouverneuren | — | — | 160345 |
-| 210867 | gouverneurin | — | — | 83455 |
+| 210867 | gouverneurin | — | gubernur | 83455 |
 | 210868 | gouverneurs | — | — | 33349 |
 | 210869 | gouverneursamt | — | — | 295896 |
 | 210870 | gouverneurspalast | — | — | 346381 |
@@ -11468,7 +11468,7 @@
 | 211456 | grafin | — | — | 541303 |
 | 211457 | grafing | — | — | 67776 |
 | 211458 | grafinger | — | — | 303760 |
-| 211459 | grafisch | — | — | 33350 |
+| 211459 | grafisch | — | grafis | 33350 |
 | 211460 | grafische | — | — | 23813 |
 | 211461 | grafischem | — | — | 438760 |
 | 211462 | grafischen | — | — | 34410 |
@@ -11482,7 +11482,7 @@
 | 211470 | grafling | — | — | 360181 |
 | 211471 | grafrath | — | — | 167125 |
 | 211472 | grafs | — | — | 139767 |
-| 211473 | grafschaft | — | — | 13768 |
+| 211473 | grafschaft | — | kabupaten | 13768 |
 | 211474 | grafschaften | — | — | 55795 |
 | 211475 | grafschafter | — | — | 84669 |
 | 211476 | grafschaftsmuseum | — | — | 513579 |
@@ -11661,7 +11661,7 @@
 | 211649 | granarius | — | — | 585370 |
 | 211650 | granat | — | — | 65813 |
 | 211651 | granata | — | — | 468570 |
-| 211652 | granatapfel | — | — | 61984 |
+| 211652 | granatapfel | — | delima | 61984 |
 | 211653 | granatapfelbaum | — | — | 541310 |
 | 211654 | granatapfels | — | — | 320170 |
 | 211655 | granatapfelsaft | — | — | 303761 |
@@ -11912,7 +11912,7 @@
 | 211900 | grapen | — | — | 416108 |
 | 211901 | grapes | — | — | 181199 |
 | 211902 | grapevine | — | — | 280683 |
-| 211903 | graph | — | — | 27583 |
+| 211903 | graph | — | grafik | 27583 |
 | 211904 | graphe | — | — | 616345 |
 | 211905 | graphem | — | — | 224631 |
 | 211906 | grapheme | — | — | 259471 |
@@ -12023,7 +12023,7 @@
 | 212011 | grashorn | — | — | 527197 |
 | 212012 | grashänge | — | — | 487181 |
 | 212013 | grashügel | — | — | 332946 |
-| 212014 | grashüpfer | — | — | 90972 |
+| 212014 | grashüpfer | — | belalang | 90972 |
 | 212015 | grashüpfern | — | — | 399949 |
 | 212016 | grasig | — | — | 562889 |
 | 212017 | grasige | — | — | 332947 |
@@ -12318,7 +12318,7 @@
 | 212306 | grausameren | — | — | 480816 |
 | 212307 | grausameres | — | — | 577735 |
 | 212308 | grausames | — | — | 51734 |
-| 212309 | grausamkeit | — | — | 20788 |
+| 212309 | grausamkeit | — | kejahatan | 20788 |
 | 212310 | grausamkeiten | — | — | 37284 |
 | 212311 | grausamst | — | — | 562894 |
 | 212312 | grausamste | — | — | 88381 |
@@ -12487,7 +12487,7 @@
 | 212475 | grawe | — | — | 96371 |
 | 212476 | grawert | — | — | 269838 |
 | 212477 | grawitz | — | — | 256203 |
-| 212478 | gray | — | — | 16065 |
+| 212478 | gray | — | gray | 16065 |
 | 212479 | gray's | — | — | 311820 |
 | 212480 | graydon | — | — | 292014 |
 | 212481 | grayling | — | — | 328601 |
@@ -12729,7 +12729,7 @@
 | 212717 | greider | — | — | 284488 |
 | 212718 | greiderer | — | — | 548648 |
 | 212719 | greie | — | — | 450447 |
-| 212720 | greif | — | — | 22229 |
+| 212720 | greif | — | griffin | 22229 |
 | 212721 | greifarm | — | — | 174026 |
 | 212722 | greifarme | — | — | 324362 |
 | 212723 | greifarmen | — | — | 462406 |
@@ -12760,7 +12760,7 @@
 | 212748 | greifensee | — | — | 130243 |
 | 212749 | greifenstein | — | — | 105107 |
 | 212750 | greifensteiner | — | — | 328603 |
-| 212751 | greifer | — | — | 66802 |
+| 212751 | greifer | — | cakar | 66802 |
 | 212752 | greifern | — | — | 249563 |
 | 212753 | greifers | — | — | 394760 |
 | 212754 | greiff | — | — | 124853 |
@@ -12864,7 +12864,7 @@
 | 212852 | gremiensitzungen | — | — | 307764 |
 | 212853 | greminger | — | — | 374668 |
 | 212854 | gremio | — | — | 246263 |
-| 212855 | gremium | — | — | 14769 |
+| 212855 | gremium | — | panel | 14769 |
 | 212856 | gremiums | — | — | 42942 |
 | 212857 | gremlin | — | — | 199088 |
 | 212858 | gremlins | — | — | 141720 |
@@ -12999,7 +12999,7 @@
 | 212987 | grenzfestungen | — | — | 364961 |
 | 212988 | grenzfluss | — | — | 97729 |
 | 212989 | grenzflusses | — | — | 389659 |
-| 212990 | grenzfläche | — | — | 93587 |
+| 212990 | grenzfläche | — | antarmuka | 93587 |
 | 212991 | grenzflächen | — | — | 105109 |
 | 212992 | grenzflächenaktive | — | — | 541327 |
 | 212993 | grenzflächenforschung | — | — | 500215 |
@@ -13192,7 +13192,7 @@
 | 213180 | grenzwalls | — | — | 548655 |
 | 213181 | grenzweg | — | — | 134014 |
 | 213182 | grenzwelten | — | — | 585387 |
-| 213183 | grenzwert | — | — | 21494 |
+| 213183 | grenzwert | — | limit | 21494 |
 | 213184 | grenzwerte | — | — | 17515 |
 | 213185 | grenzwerten | — | — | 67782 |
 | 213186 | grenzwertes | — | — | 130246 |
@@ -13519,7 +13519,7 @@
 | 213507 | griezmann | — | — | 85871 |
 | 213508 | grif | — | — | 303774 |
 | 213509 | griff | — | — | 2323 |
-| 213510 | griffbereit | — | — | 41586 |
+| 213510 | griffbereit | — | terjangkau | 41586 |
 | 213511 | griffbrett | — | — | 100591 |
 | 213512 | griffbretts | — | — | 577746 |
 | 213513 | griffe | — | — | 31822 |
@@ -13764,7 +13764,7 @@
 | 213752 | grinda | — | — | 450460 |
 | 213753 | grindcore | — | — | 199091 |
 | 213754 | grinde | — | — | 307773 |
-| 213755 | grindel | — | — | 54162 |
+| 213755 | grindel | — | balok | 54162 |
 | 213756 | grindelallee | — | — | 410609 |
 | 213757 | grindelberg | — | — | 480838 |
 | 213758 | grindelhof | — | — | 360193 |
@@ -14063,7 +14063,7 @@
 | 214051 | grolier | — | — | 534366 |
 | 214052 | grolig | — | — | 570344 |
 | 214053 | grolimund | — | — | 616391 |
-| 214054 | groll | — | — | 22637 |
+| 214054 | groll | — | amarah | 22637 |
 | 214055 | grolland | — | — | 328612 |
 | 214056 | grolle | — | — | 171685 |
 | 214057 | grollen | — | — | 65814 |
@@ -14573,7 +14573,7 @@
 | 214561 | grossherzigen | — | — | 259484 |
 | 214562 | grossherziger | — | — | 256213 |
 | 214563 | grossherzigkeit | — | — | 174034 |
-| 214564 | grossherzog | — | — | 32328 |
+| 214564 | grossherzog | — | adipati | 32328 |
 | 214565 | grossherzogin | — | — | 71953 |
 | 214566 | grossherzogl | — | — | 337379 |
 | 214567 | grossherzoglich | — | — | 79845 |
@@ -15177,7 +15177,7 @@
 | 215165 | grott | — | — | 500234 |
 | 215166 | grotta | — | — | 174036 |
 | 215167 | grottaferrata | — | — | 421684 |
-| 215168 | grotte | — | — | 31334 |
+| 215168 | grotte | — | gua | 31334 |
 | 215169 | grotten | — | — | 63879 |
 | 215170 | grottenbahn | — | — | 513625 |
 | 215171 | grottenhof | — | — | 444582 |
@@ -15266,7 +15266,7 @@
 | 215254 | grte | — | — | 600734 |
 | 215255 | gru | — | — | 47117 |
 | 215256 | grua | — | — | 421686 |
-| 215257 | grub | — | — | 26705 |
+| 215257 | grub | — | tambang | 26705 |
 | 215258 | grubach | — | — | 384626 |
 | 215259 | grubauer | — | — | 252834 |
 | 215260 | grubb | — | — | 199101 |
@@ -15621,7 +15621,7 @@
 | 215609 | grundgerät | — | — | 364989 |
 | 215610 | grundgerüst | — | — | 51740 |
 | 215611 | grundgerüste | — | — | 616407 |
-| 215612 | grundgesamtheit | — | — | 54949 |
+| 215612 | grundgesamtheit | — | populasi | 54949 |
 | 215613 | grundgesamtheiten | — | — | 292031 |
 | 215614 | grundgeschichte | — | — | 562931 |
 | 215615 | grundgeschwindigkeit | — | — | 520485 |
@@ -15974,7 +15974,7 @@
 | 215962 | grundsatzpapier | — | — | 236925 |
 | 215963 | grundsatzpositionen | — | — | 527237 |
 | 215964 | grundsatzproblem | — | — | 600741 |
-| 215965 | grundsatzprogramm | — | — | 54950 |
+| 215965 | grundsatzprogramm | — | platform | 54950 |
 | 215966 | grundsatzprogramme | — | — | 562944 |
 | 215967 | grundsatzprogramms | — | — | 259488 |
 | 215968 | grundsatzrede | — | — | 97737 |
@@ -17734,7 +17734,7 @@
 | 217722 | guastalla | — | — | 252844 |
 | 217723 | guat | — | — | 78704 |
 | 217724 | guate | — | — | 369810 |
-| 217725 | guatemala | — | — | 26287 |
+| 217725 | guatemala | — | guatemala | 26287 |
 | 217726 | guatemalas | — | — | 158234 |
 | 217727 | guatemalteken | — | — | 474787 |
 | 217728 | guatemaltekische | — | — | 307790 |
@@ -17871,7 +17871,7 @@
 | 217859 | guerdat | — | — | 191381 |
 | 217860 | guericke | — | — | 68808 |
 | 217861 | guerickes | — | — | 480885 |
-| 217862 | guerilla | — | — | 28036 |
+| 217862 | guerilla | — | gerilya | 28036 |
 | 217863 | guerillabewegung | — | — | 384644 |
 | 217864 | guerillabewegungen | — | — | 608382 |
 | 217865 | guerillaführer | — | — | 474792 |
@@ -18231,7 +18231,7 @@
 | 218219 | gummiartige | — | — | 303809 |
 | 218220 | gummiartigen | — | — | 277027 |
 | 218221 | gummiball | — | — | 160374 |
-| 218222 | gummiband | — | — | 68809 |
+| 218222 | gummiband | — | elastis | 68809 |
 | 218223 | gummibaum | — | — | 156084 |
 | 218224 | gummibelag | — | — | 585460 |
 | 218225 | gummibereifung | — | — | 438825 |
@@ -18334,7 +18334,7 @@
 | 218322 | gummizüge | — | — | 474798 |
 | 218323 | gummy | — | — | 360233 |
 | 218324 | gumo | — | — | 394806 |
-| 218325 | gump | — | — | 67790 |
+| 218325 | gump | — | melompat | 67790 |
 | 218326 | gumpe | — | — | 450512 |
 | 218327 | gumpel | — | — | 320209 |
 | 218328 | gumpelstadt | — | — | 416160 |
@@ -18616,7 +18616,7 @@
 | 218604 | gurtung | — | — | 593190 |
 | 218605 | gurtweil | — | — | 266337 |
 | 218606 | gurtzeug | — | — | 230682 |
-| 218607 | guru | — | — | 23817 |
+| 218607 | guru | — | guru | 23817 |
 | 218608 | guruma | — | — | 534422 |
 | 218609 | gurung | — | — | 299881 |
 | 218610 | gurus | — | — | 75180 |
@@ -18684,7 +18684,7 @@
 | 218672 | gusswaren | — | — | 493718 |
 | 218673 | gusswerk | — | — | 215722 |
 | 218674 | gussy | — | — | 555665 |
-| 218675 | gust | — | — | 92311 |
+| 218675 | gust | — | rasa | 92311 |
 | 218676 | gusta | — | — | 147720 |
 | 218677 | gustaf | — | — | 47859 |
 | 218678 | gustafs | — | — | 520510 |
@@ -18986,7 +18986,7 @@
 | 218974 | gutsfrau | — | — | 562977 |
 | 218975 | gutsgebäude | — | — | 527271 |
 | 218976 | gutsgelände | — | — | 541419 |
-| 218977 | gutshaus | — | — | 78709 |
+| 218977 | gutshaus | — | vila | 78709 |
 | 218978 | gutshauses | — | — | 249596 |
 | 218979 | gutsherr | — | — | 73036 |
 | 218980 | gutsherren | — | — | 96392 |
@@ -19584,7 +19584,7 @@
 | 219572 | gästegruppe | — | — | 555673 |
 | 219573 | gästegruppen | — | — | 450528 |
 | 219574 | gästehandtücher | — | — | 527282 |
-| 219575 | gästehaus | — | — | 29406 |
+| 219575 | gästehaus | — | pesanggrahan | 29406 |
 | 219576 | gästehauses | — | — | 186256 |
 | 219577 | gästehäuser | — | — | 145733 |
 | 219578 | gästehäusern | — | — | 266345 |
@@ -19782,7 +19782,7 @@
 | 219770 | gönne | — | — | 21854 |
 | 219771 | gönnen | — | — | 8025 |
 | 219772 | gönnenwein | — | — | 360237 |
-| 219773 | gönner | — | — | 25448 |
+| 219773 | gönner | — | pemberi | 25448 |
 | 219774 | gönnerhaft | — | — | 111417 |
 | 219775 | gönnerhafte | — | — | 456387 |
 | 219776 | gönnerhaften | — | — | 405300 |

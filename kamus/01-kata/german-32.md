@@ -124,7 +124,7 @@
 | 620112 | überlagernde | — | — | 211802 |
 | 620113 | überlagernden | — | — | 166307 |
 | 620114 | überlagernder | — | — | 466504 |
-| 620115 | überlagert | — | — | 32129 |
+| 620115 | überlagert | — | tertutup | 32129 |
 | 620116 | überlagerte | — | — | 142964 |
 | 620117 | überlagerten | — | — | 145012 |
 | 620118 | überlagerter | — | — | 425415 |
@@ -187,7 +187,7 @@
 | 620175 | überlastungen | — | — | 120704 |
 | 620176 | überlastungsanzeige | — | — | 582698 |
 | 620177 | überlastungsschäden | — | — | 491472 |
-| 620178 | überlauf | — | — | 74772 |
+| 620178 | überlauf | — | bibir | 74772 |
 | 620179 | überlaufbecken | — | — | 272187 |
 | 620180 | überlaufen | — | — | 22860 |
 | 620181 | überlaufende | — | — | 331476 |
@@ -205,9 +205,9 @@
 | 620193 | überlebbar | — | — | 582699 |
 | 620194 | überlebe | — | — | 51458 |
 | 620195 | überleben | — | — | 3536 |
-| 620196 | überlebende | — | — | 13899 |
+| 620196 | überlebende | — | penyintas | 13899 |
 | 620197 | überlebenden | — | — | 10549 |
-| 620198 | überlebender | — | — | 44060 |
+| 620198 | überlebender | — | penyintas | 44060 |
 | 620199 | überlebendes | — | — | 279369 |
 | 620200 | überlebens | — | — | 52246 |
 | 620201 | überlebensbedingungen | — | — | 605772 |
@@ -301,7 +301,7 @@
 | 620289 | überleiter | — | — | 538858 |
 | 620290 | überleitet | — | — | 153214 |
 | 620291 | überleitete | — | — | 382944 |
-| 620292 | überleitung | — | — | 44061 |
+| 620292 | überleitung | — | rekonsiliasi | 44061 |
 | 620293 | überleitungen | — | — | 168613 |
 | 620294 | überleitungs | — | — | 582701 |
 | 620295 | überleitungsgesetz | — | — | 387898 |
@@ -440,7 +440,7 @@
 | 620428 | übernachtet | — | — | 22076 |
 | 620429 | übernachtete | — | — | 66448 |
 | 620430 | übernachteten | — | — | 80629 |
-| 620431 | übernachtung | — | — | 22861 |
+| 620431 | übernachtung | — | akomodasi | 22861 |
 | 620432 | übernachtungen | — | — | 18669 |
 | 620433 | übernachtungs | — | — | 200925 |
 | 620434 | übernachtungsangebot | — | — | 553163 |
@@ -627,7 +627,7 @@
 | 620615 | überraschendem | — | — | 164050 |
 | 620616 | überraschenden | — | — | 20334 |
 | 620617 | überraschender | — | — | 33153 |
-| 620618 | überraschenderweise | — | — | 28304 |
+| 620618 | überraschenderweise | — | kejutan | 28304 |
 | 620619 | überraschendes | — | — | 40055 |
 | 620620 | überraschendste | — | — | 242064 |
 | 620621 | überraschendsten | — | — | 168617 |
@@ -729,7 +729,7 @@
 | 620717 | überrennt | — | — | 182811 |
 | 620718 | überrepräsentation | — | — | 382947 |
 | 620719 | überrepräsentiert | — | — | 73656 |
-| 620720 | überrest | — | — | 89222 |
+| 620720 | überrest | — | residu | 89222 |
 | 620721 | überreste | — | — | 13445 |
 | 620722 | überresten | — | — | 40056 |
 | 620723 | überriesen | — | — | 567905 |
@@ -791,7 +791,7 @@
 | 620779 | überschiessenden | — | — | 220519 |
 | 620780 | überschiessender | — | — | 425419 |
 | 620781 | überschlafen | — | — | 393000 |
-| 620782 | überschlag | — | — | 73657 |
+| 620782 | überschlag | — | salto | 73657 |
 | 620783 | überschlage | — | — | 272191 |
 | 620784 | überschlagen | — | — | 25673 |
 | 620785 | überschlagend | — | — | 393001 |
@@ -879,7 +879,7 @@
 | 620867 | überschwemmte | — | — | 86656 |
 | 620868 | überschwemmten | — | — | 81779 |
 | 620869 | überschwemmter | — | — | 598102 |
-| 620870 | überschwemmung | — | — | 38292 |
+| 620870 | überschwemmung | — | banjir | 38292 |
 | 620871 | überschwemmungen | — | — | 20005 |
 | 620872 | überschwemmungs | — | — | 472737 |
 | 620873 | überschwemmungsbereich | — | — | 532033 |
@@ -987,7 +987,7 @@
 | 620975 | übersetzenden | — | — | 265150 |
 | 620976 | übersetzens | — | — | 192943 |
 | 620977 | übersetzer | — | — | 6719 |
-| 620978 | übersetzerin | — | — | 42688 |
+| 620978 | übersetzerin | — | penerjemah | 42688 |
 | 620979 | übersetzerinnen | — | — | 232658 |
 | 620980 | übersetzerische | — | — | 448439 |
 | 620981 | übersetzern | — | — | 80631 |
@@ -1071,7 +1071,7 @@
 | 621059 | übersiedelung | — | — | 127761 |
 | 621060 | übersiedler | — | — | 175551 |
 | 621061 | übersiedlern | — | — | 393004 |
-| 621062 | übersiedlung | — | — | 50743 |
+| 621062 | übersiedlung | — | relokasi | 50743 |
 | 621063 | übersiedlungen | — | — | 436822 |
 | 621064 | übersiehst | — | — | 119000 |
 | 621065 | übersieht | — | — | 25272 |
@@ -1134,7 +1134,7 @@
 | 621122 | überstaatliche | — | — | 286994 |
 | 621123 | überstaatlichen | — | — | 298459 |
 | 621124 | überstaatlicher | — | — | 518171 |
-| 621125 | überstand | — | — | 33691 |
+| 621125 | überstand | — | bos | 33691 |
 | 621126 | überstanden | — | — | 9798 |
 | 621127 | überstandene | — | — | 232660 |
 | 621128 | überstandenem | — | — | 275763 |
@@ -1152,7 +1152,7 @@
 | 621140 | überstehst | — | — | 124229 |
 | 621141 | übersteht | — | — | 33154 |
 | 621142 | übersteige | — | — | 159621 |
-| 621143 | übersteigen | — | — | 19683 |
+| 621143 | übersteigen | — | melampaui | 19683 |
 | 621144 | übersteigende | — | — | 187913 |
 | 621145 | übersteigenden | — | — | 131513 |
 | 621146 | übersteigender | — | — | 532040 |
@@ -1356,7 +1356,7 @@
 | 621344 | übertrat | — | — | 131514 |
 | 621345 | übertraten | — | — | 214695 |
 | 621346 | übertreffe | — | — | 147002 |
-| 621347 | übertreffen | — | — | 16237 |
+| 621347 | übertreffen | — | melampaui | 16237 |
 | 621348 | übertreffende | — | — | 382955 |
 | 621349 | übertreffenden | — | — | 327155 |
 | 621350 | übertreib | — | — | 42689 |
@@ -1597,7 +1597,7 @@
 | 621585 | überwindung | — | — | 14674 |
 | 621586 | überwindungen | — | — | 598113 |
 | 621587 | überwinterer | — | — | 460393 |
-| 621588 | überwintern | — | — | 31644 |
+| 621588 | überwintern | — | hibernasi | 31644 |
 | 621589 | überwinternd | — | — | 511299 |
 | 621590 | überwinternde | — | — | 298465 |
 | 621591 | überwinternden | — | — | 220521 |
@@ -1627,7 +1627,7 @@
 | 621615 | überwältig | — | — | 567911 |
 | 621616 | überwältige | — | — | 518176 |
 | 621617 | überwältigen | — | — | 32130 |
-| 621618 | überwältigend | — | — | 23265 |
+| 621618 | überwältigend | — | kewalahan | 23265 |
 | 621619 | überwältigende | — | — | 31178 |
 | 621620 | überwältigendem | — | — | 235867 |
 | 621621 | überwältigenden | — | — | 39445 |
@@ -1886,7 +1886,7 @@
 | 621874 | übungsphase | — | — | 322964 |
 | 621875 | übungsphasen | — | — | 567914 |
 | 621876 | übungsplan | — | — | 372936 |
-| 621877 | übungsplatz | — | — | 81780 |
+| 621877 | übungsplatz | — | kisaran | 81780 |
 | 621878 | übungsplatzes | — | — | 344838 |
 | 621879 | übungsplätze | — | — | 298468 |
 | 621880 | übungsplätzen | — | — | 398097 |
@@ -1973,7 +1973,7 @@
 | 621961 | ünterstützt | — | — | 575197 |
 | 621962 | ünver | — | — | 442633 |
 | 621963 | üplingen | — | — | 553177 |
-| 621964 | üppig | — | — | 23266 |
+| 621964 | üppig | — | flamboyan | 23266 |
 | 621965 | üppige | — | — | 30682 |
 | 621966 | üppigem | — | — | 122413 |
 | 621967 | üppigen | — | — | 26961 |

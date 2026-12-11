@@ -571,7 +571,7 @@
 | 320559 | lieb | — | — | 2692 |
 | 320560 | lieba | — | — | 501377 |
 | 320561 | liebau | — | — | 134336 |
-| 320562 | liebchen | — | — | 64991 |
+| 320562 | liebchen | — | tercinta | 64991 |
 | 320563 | liebchens | — | — | 542629 |
 | 320564 | liebden | — | — | 351767 |
 | 320565 | liebe | — | — | 292 |
@@ -593,10 +593,10 @@
 | 320581 | liebenberger | — | — | 406169 |
 | 320582 | liebenburg | — | — | 263443 |
 | 320583 | liebend | — | — | 18539 |
-| 320584 | liebende | — | — | 25064 |
+| 320584 | liebende | — | kekasih | 25064 |
 | 320585 | liebendem | — | — | 428247 |
 | 320586 | liebenden | — | — | 21181 |
-| 320587 | liebender | — | — | 60360 |
+| 320587 | liebender | — | kekasih | 60360 |
 | 320588 | liebendes | — | — | 138186 |
 | 320589 | liebeneiner | — | — | 433970 |
 | 320590 | liebenfels | — | — | 189196 |
@@ -928,7 +928,7 @@
 | 320916 | liebl | — | — | 134339 |
 | 320917 | lieblein | — | — | 356474 |
 | 320918 | liebler | — | — | 270479 |
-| 320919 | lieblich | — | — | 36220 |
+| 320919 | lieblich | — | manis | 36220 |
 | 320920 | liebliche | — | — | 43054 |
 | 320921 | lieblichem | — | — | 361056 |
 | 320922 | lieblichen | — | — | 52686 |
@@ -1372,7 +1372,7 @@
 | 321360 | liedstrophen | — | — | 457407 |
 | 321361 | liedsänger | — | — | 417099 |
 | 321362 | liedsätze | — | — | 428254 |
-| 321363 | liedtext | — | — | 78869 |
+| 321363 | liedtext | — | lirik | 78869 |
 | 321364 | liedtexte | — | — | 71092 |
 | 321365 | liedtexten | — | — | 114868 |
 | 321366 | liedtexter | — | — | 481958 |
@@ -1785,7 +1785,7 @@
 | 321773 | lifo | — | — | 260041 |
 | 321774 | lifou | — | — | 594459 |
 | 321775 | lifschitz | — | — | 385473 |
-| 321776 | lift | — | — | 18193 |
+| 321776 | lift | — | lift | 18193 |
 | 321777 | lifta | — | — | 481961 |
 | 321778 | liftanlage | — | — | 288938 |
 | 321779 | liftanlagen | — | — | 144010 |
@@ -1981,7 +1981,7 @@
 | 321969 | likedeeler | — | — | 433982 |
 | 321970 | likelihood | — | — | 140127 |
 | 321971 | likely | — | — | 103880 |
-| 321972 | liken | — | — | 38622 |
+| 321972 | liken | — | suka | 38622 |
 | 321973 | likeness | — | — | 556898 |
 | 321974 | likens | — | — | 240526 |
 | 321975 | liker | — | — | 273993 |
@@ -2028,7 +2028,7 @@
 | 322016 | liliane | — | — | 82419 |
 | 322017 | lilias | — | — | 439821 |
 | 322018 | lilibet | — | — | 488326 |
-| 322019 | lilie | — | — | 38005 |
+| 322019 | lilie | — | lili | 38005 |
 | 322020 | lilien | — | — | 20181 |
 | 322021 | lilienberg | — | — | 433983 |
 | 322022 | liliencron | — | — | 125150 |
@@ -2154,7 +2154,7 @@
 | 322142 | limesmuseum | — | — | 312579 |
 | 322143 | limesstrasse | — | — | 325147 |
 | 322144 | limestone | — | — | 189206 |
-| 322145 | limette | — | — | 71096 |
+| 322145 | limette | — | kapur | 71096 |
 | 322146 | limetten | — | — | 92495 |
 | 322147 | limettensaft | — | — | 136247 |
 | 322148 | limettenöl | — | — | 617910 |
@@ -2178,7 +2178,7 @@
 | 322166 | limites | — | — | 207716 |
 | 322167 | limiti | — | — | 578994 |
 | 322168 | limitiere | — | — | 578995 |
-| 322169 | limitieren | — | — | 95195 |
+| 322169 | limitieren | — | pembatasan | 95195 |
 | 322170 | limitierend | — | — | 380563 |
 | 322171 | limitierende | — | — | 189207 |
 | 322172 | limitierenden | — | — | 296602 |
@@ -2222,7 +2222,7 @@
 | 322210 | limonade | — | — | 32925 |
 | 322211 | limonaden | — | — | 78872 |
 | 322212 | limoncello | — | — | 186681 |
-| 322213 | limone | — | — | 92496 |
+| 322213 | limone | — | kapur | 92496 |
 | 322214 | limonen | — | — | 119912 |
 | 322215 | limonensaft | — | — | 375536 |
 | 322216 | limonit | — | — | 222150 |
@@ -2384,7 +2384,7 @@
 | 322372 | linderhof | — | — | 156460 |
 | 322373 | linderman | — | — | 481971 |
 | 322374 | lindermann | — | — | 406185 |
-| 322375 | lindern | — | — | 18540 |
+| 322375 | lindern | — | melegakan | 18540 |
 | 322376 | lindernd | — | — | 256770 |
 | 322377 | lindernde | — | — | 256771 |
 | 322378 | lindernden | — | — | 375537 |
@@ -2457,7 +2457,7 @@
 | 322445 | lindtner | — | — | 400904 |
 | 322446 | lindwedel | — | — | 338199 |
 | 322447 | lindweiler | — | — | 395643 |
-| 322448 | lindwurm | — | — | 95199 |
+| 322448 | lindwurm | — | cacing | 95199 |
 | 322449 | lindwurms | — | — | 422675 |
 | 322450 | lindwurmstrasse | — | — | 266944 |
 | 322451 | lindwürmer | — | — | 428263 |
@@ -3136,7 +3136,7 @@
 | 323124 | lippenpiercing | — | — | 469722 |
 | 323125 | lippenrot | — | — | 296615 |
 | 323126 | lippens | — | — | 333768 |
-| 323127 | lippenstift | — | — | 20852 |
+| 323127 | lippenstift | — | lipstik | 20852 |
 | 323128 | lippenstifte | — | — | 100838 |
 | 323129 | lippenstiften | — | — | 320931 |
 | 323130 | lippenstifts | — | — | 463510 |
@@ -3252,7 +3252,7 @@
 | 323240 | liquidierung | — | — | 78874 |
 | 323241 | liquidierungen | — | — | 508002 |
 | 323242 | liquidity | — | — | 296617 |
-| 323243 | liquidität | — | — | 25494 |
+| 323243 | liquidität | — | likuiditas | 25494 |
 | 323244 | liquiditäts | — | — | 222154 |
 | 323245 | liquiditätsbedarf | — | — | 395649 |
 | 323246 | liquiditätsengpass | — | — | 406195 |
@@ -3290,7 +3290,7 @@
 | 323278 | liquorraum | — | — | 451524 |
 | 323279 | liquors | — | — | 325157 |
 | 323280 | lir | — | — | 150152 |
-| 323281 | lira | — | — | 31895 |
+| 323281 | lira | — | lira | 31895 |
 | 323282 | lire | — | — | 38008 |
 | 323283 | liren | — | — | 488343 |
 | 323284 | liri | — | — | 395650 |
@@ -3454,7 +3454,7 @@
 | 323442 | listete | — | — | 81221 |
 | 323443 | listeten | — | — | 400913 |
 | 323444 | listhof | — | — | 488348 |
-| 323445 | listig | — | — | 63071 |
+| 323445 | listig | — | lihai | 63071 |
 | 323446 | listige | — | — | 96609 |
 | 323447 | listigen | — | — | 113260 |
 | 323448 | listiger | — | — | 144020 |
@@ -4427,7 +4427,7 @@
 | 324415 | lobel | — | — | 347217 |
 | 324416 | lobelia | — | — | 231199 |
 | 324417 | lobelien | — | — | 542675 |
-| 324418 | loben | — | — | 10450 |
+| 324418 | loben | — | pujian | 10450 |
 | 324419 | lobend | — | — | 41696 |
 | 324420 | lobende | — | — | 49569 |
 | 324421 | lobenden | — | — | 99406 |
@@ -4737,7 +4737,7 @@
 | 324725 | loder | — | — | 130610 |
 | 324726 | loderbach | — | — | 457442 |
 | 324727 | loderer | — | — | 207729 |
-| 324728 | lodern | — | — | 89889 |
+| 324728 | lodern | — | kobaran | 89889 |
 | 324729 | lodernd | — | — | 365839 |
 | 324730 | lodernde | — | — | 119917 |
 | 324731 | loderndem | — | — | 501422 |
@@ -4868,17 +4868,17 @@
 | 324856 | logarithmischer | — | — | 308529 |
 | 324857 | logarithmisches | — | — | 501424 |
 | 324858 | logarithms | — | — | 617951 |
-| 324859 | logarithmus | — | — | 83664 |
+| 324859 | logarithmus | — | logaritma | 83664 |
 | 324860 | logarithmusfunktion | — | — | 514865 |
 | 324861 | logau | — | — | 225215 |
-| 324862 | logbuch | — | — | 31896 |
+| 324862 | logbuch | — | jurnal | 31896 |
 | 324863 | logbucheintrag | — | — | 422698 |
 | 324864 | logbuchs | — | — | 556932 |
 | 324865 | logbücher | — | — | 167565 |
 | 324866 | logbüchern | — | — | 370647 |
 | 324867 | logdatei | — | — | 356491 |
 | 324868 | logdateien | — | — | 274010 |
-| 324869 | loge | — | — | 20507 |
+| 324869 | loge | — | kotak | 20507 |
 | 324870 | logemann | — | — | 237444 |
 | 324871 | logement | — | — | 202312 |
 | 324872 | logen | — | — | 35076 |
@@ -5017,7 +5017,7 @@
 | 325005 | logopädinnen | — | — | 564313 |
 | 325006 | logopädische | — | — | 274012 |
 | 325007 | logopädischen | — | — | 375565 |
-| 325008 | logos | — | — | 14030 |
+| 325008 | logos | — | firman | 14030 |
 | 325009 | logotherapie | — | — | 189218 |
 | 325010 | logothetis | — | — | 445641 |
 | 325011 | logport | — | — | 469737 |
@@ -5126,7 +5126,7 @@
 | 325114 | lohneinkommen | — | — | 292731 |
 | 325115 | lohnempfänger | — | — | 240544 |
 | 325116 | lohnen | — | — | 10282 |
-| 325117 | lohnend | — | — | 53506 |
+| 325117 | lohnend | — | sepadan | 53506 |
 | 325118 | lohnende | — | — | 55963 |
 | 325119 | lohnenden | — | — | 108514 |
 | 325120 | lohnender | — | — | 105373 |
@@ -5495,11 +5495,11 @@
 | 325483 | lokomotiva | — | — | 617956 |
 | 325484 | lokomotivbau | — | — | 329432 |
 | 325485 | lokomotivbetrieb | — | — | 609762 |
-| 325486 | lokomotive | — | — | 23481 |
+| 325486 | lokomotive | — | lokomotif | 23481 |
 | 325487 | lokomotiven | — | — | 30939 |
 | 325488 | lokomotivfabrik | — | — | 325178 |
 | 325489 | lokomotivfabriken | — | — | 609763 |
-| 325490 | lokomotivführer | — | — | 47233 |
+| 325490 | lokomotivführer | — | insinyur | 47233 |
 | 325491 | lokomotivführern | — | — | 514872 |
 | 325492 | lokomotivführers | — | — | 246850 |
 | 325493 | lokomotivschuppen | — | — | 434014 |
@@ -6133,7 +6133,7 @@
 | 326121 | losgelassenheit | — | — | 488377 |
 | 326122 | losgelaufen | — | — | 119924 |
 | 326123 | losgelegt | — | — | 83667 |
-| 326124 | losgelöst | — | — | 26773 |
+| 326124 | losgelöst | — | bercerai | 26773 |
 | 326125 | losgelöste | — | — | 174457 |
 | 326126 | losgelösten | — | — | 202318 |
 | 326127 | losgelöster | — | — | 365845 |
@@ -6199,7 +6199,7 @@
 | 326187 | loslösen | — | — | 119925 |
 | 326188 | loslöst | — | — | 475865 |
 | 326189 | loslöste | — | — | 482008 |
-| 326190 | loslösung | — | — | 45764 |
+| 326190 | loslösung | — | detasemen | 45764 |
 | 326191 | losmachen | — | — | 113268 |
 | 326192 | losmann | — | — | 617965 |
 | 326193 | losmarschieren | — | — | 292736 |
@@ -6273,7 +6273,7 @@
 | 326261 | lostrommel | — | — | 176859 |
 | 326262 | lostöpfe | — | — | 240548 |
 | 326263 | lostöpfen | — | — | 514879 |
-| 326264 | losung | — | — | 37399 |
+| 326264 | losung | — | slogan | 37399 |
 | 326265 | losungen | — | — | 71106 |
 | 326266 | losungswort | — | — | 184136 |
 | 326267 | losurdo | — | — | 385514 |
@@ -6287,7 +6287,7 @@
 | 326275 | loswurde | — | — | 285166 |
 | 326276 | loswurden | — | — | 579042 |
 | 326277 | losziehe | — | — | 579043 |
-| 326278 | losziehen | — | — | 74274 |
+| 326278 | losziehen | — | memulai | 74274 |
 | 326279 | loszieht | — | — | 199626 |
 | 326280 | losziehung | — | — | 514880 |
 | 326281 | loszog | — | — | 191815 |
@@ -6318,7 +6318,7 @@
 | 326306 | loszutreten | — | — | 219127 |
 | 326307 | loszuwerden | — | — | 14802 |
 | 326308 | loszuziehen | — | — | 163017 |
-| 326309 | lot | — | — | 14295 |
+| 326309 | lot | — | timbal | 14295 |
 | 326310 | lota | — | — | 181625 |
 | 326311 | lotabweichung | — | — | 617970 |
 | 326312 | lotabweichungen | — | — | 463542 |
@@ -6346,7 +6346,7 @@
 | 326334 | lothes | — | — | 469749 |
 | 326335 | lothian | — | — | 325183 |
 | 326336 | lothr | — | — | 571677 |
-| 326337 | lothringen | — | — | 18195 |
+| 326337 | lothringen | — | lorraine | 18195 |
 | 326338 | lothringens | — | — | 108517 |
 | 326339 | lothringer | — | — | 92508 |
 | 326340 | lothringern | — | — | 457463 |
@@ -6684,7 +6684,7 @@
 | 326672 | loyales | — | — | 240550 |
 | 326673 | loyalist | — | — | 501445 |
 | 326674 | loyalisten | — | — | 146061 |
-| 326675 | loyalität | — | — | 13582 |
+| 326675 | loyalität | — | kesetiaan | 13582 |
 | 326676 | loyalitäten | — | — | 121625 |
 | 326677 | loyalitäts | — | — | 380593 |
 | 326678 | loyalitätsbekundungen | — | — | 549882 |
@@ -7204,7 +7204,7 @@
 | 327192 | luftaustausch | — | — | 121628 |
 | 327193 | luftaustritt | — | — | 501452 |
 | 327194 | luftbad | — | — | 196979 |
-| 327195 | luftballon | — | — | 39171 |
+| 327195 | luftballon | — | balon | 39171 |
 | 327196 | luftballone | — | — | 365852 |
 | 327197 | luftballons | — | — | 19528 |
 | 327198 | luftballonwettbewerb | — | — | 501453 |
@@ -7945,7 +7945,7 @@
 | 327933 | lumdatal | — | — | 535726 |
 | 327934 | lume | — | — | 347240 |
 | 327935 | lumea | — | — | 549894 |
-| 327936 | lumen | — | — | 28559 |
+| 327936 | lumen | — | lumen | 28559 |
 | 327937 | lumens | — | — | 380607 |
 | 327938 | lumer | — | — | 475885 |
 | 327939 | lumet | — | — | 329448 |
@@ -7993,7 +7993,7 @@
 | 327981 | lumpas | — | — | 609800 |
 | 327982 | lumpazivagabundus | — | — | 316796 |
 | 327983 | lumpe | — | — | 243683 |
-| 327984 | lumpen | — | — | 25498 |
+| 327984 | lumpen | — | lap | 25498 |
 | 327985 | lumpenball | — | — | 475889 |
 | 327986 | lumpengesindel | — | — | 365860 |
 | 327987 | lumpenhund | — | — | 528572 |
@@ -8102,7 +8102,7 @@
 | 328090 | lungenembolien | — | — | 256801 |
 | 328091 | lungenemphysem | — | — | 169785 |
 | 328092 | lungenemphysems | — | — | 594548 |
-| 328093 | lungenentzündung | — | — | 20854 |
+| 328093 | lungenentzündung | — | pneumonia | 20854 |
 | 328094 | lungenentzündungen | — | — | 121629 |
 | 328095 | lungenenzian | — | — | 542713 |
 | 328096 | lungenerkrankung | — | — | 95215 |
@@ -8277,7 +8277,7 @@
 | 328265 | lur | — | — | 277624 |
 | 328266 | lura | — | — | 469769 |
 | 328267 | lurati | — | — | 579071 |
-| 328268 | lurch | — | — | 73203 |
+| 328268 | lurch | — | amfibi | 73203 |
 | 328269 | lurche | — | — | 150167 |
 | 328270 | lurchen | — | — | 361119 |
 | 328271 | lurchi | — | — | 189231 |
@@ -8403,7 +8403,7 @@
 | 328391 | lustknabe | — | — | 176866 |
 | 328392 | lustknaben | — | — | 253453 |
 | 328393 | lustlager | — | — | 618003 |
-| 328394 | lustlos | — | — | 46504 |
+| 328394 | lustlos | — | pemalas | 46504 |
 | 328395 | lustlose | — | — | 234359 |
 | 328396 | lustlosen | — | — | 207744 |
 | 328397 | lustloser | — | — | 385533 |
@@ -8439,7 +8439,7 @@
 | 328427 | lustspiels | — | — | 189232 |
 | 328428 | luststeigerung | — | — | 308557 |
 | 328429 | lusttropfen | — | — | 194353 |
-| 328430 | lustvoll | — | — | 47968 |
+| 328430 | lustvoll | — | sensual | 47968 |
 | 328431 | lustvolle | — | — | 65992 |
 | 328432 | lustvollem | — | — | 521669 |
 | 328433 | lustvollen | — | — | 95217 |
@@ -8590,7 +8590,7 @@
 | 328578 | luwa | — | — | 508078 |
 | 328579 | luwak | — | — | 395693 |
 | 328580 | luwischen | — | — | 535733 |
-| 328581 | lux | — | — | 14031 |
+| 328581 | lux | — | lux | 14031 |
 | 328582 | luxair | — | — | 156490 |
 | 328583 | luxation | — | — | 146069 |
 | 328584 | luxationen | — | — | 288977 |
@@ -9008,7 +9008,7 @@
 | 328996 | lynwood | — | — | 365876 |
 | 328997 | lynx | — | — | 65993 |
 | 328998 | lynyrd | — | — | 231214 |
-| 328999 | lyon | — | — | 14296 |
+| 328999 | lyon | — | lyon | 14296 |
 | 329000 | lyondellbasell | — | — | 594563 |
 | 329001 | lyonel | — | — | 148087 |
 | 329002 | lyoner | — | — | 81228 |
@@ -9556,7 +9556,7 @@
 | 329544 | läs | — | — | 365880 |
 | 329545 | läse | — | — | 219140 |
 | 329546 | läsen | — | — | 292755 |
-| 329547 | läsion | — | — | 91207 |
+| 329547 | läsion | — | lesi | 91207 |
 | 329548 | läsionen | — | — | 52698 |
 | 329549 | läsker | — | — | 618026 |
 | 329550 | läss | — | — | 256807 |
@@ -9589,7 +9589,7 @@
 | 329577 | lästerlichen | — | — | 488413 |
 | 329578 | lästermaul | — | — | 312631 |
 | 329579 | lästermäuler | — | — | 400978 |
-| 329580 | lästern | — | — | 30942 |
+| 329580 | lästern | — | menghujat | 30942 |
 | 329581 | lästerst | — | — | 463582 |
 | 329582 | lästert | — | — | 53512 |
 | 329583 | lästerte | — | — | 191830 |
@@ -9608,7 +9608,7 @@
 | 329596 | lätitia | — | — | 347252 |
 | 329597 | lätsch | — | — | 488415 |
 | 329598 | lätta | — | — | 508083 |
-| 329599 | lätzchen | — | — | 96624 |
+| 329599 | lätzchen | — | oto | 96624 |
 | 329600 | läu | — | — | 556987 |
 | 329601 | läubli | — | — | 422737 |
 | 329602 | läuf | — | — | 494921 |
@@ -9945,7 +9945,7 @@
 | 329933 | löschten | — | — | 93830 |
 | 329934 | löschtrupp | — | — | 564369 |
 | 329935 | löschtrupps | — | — | 488420 |
-| 329936 | löschung | — | — | 20855 |
+| 329936 | löschung | — | penghapusan | 20855 |
 | 329937 | löschungen | — | — | 88613 |
 | 329938 | löschungsanspruch | — | — | 428327 |
 | 329939 | löschungsantrag | — | — | 469787 |
@@ -9973,7 +9973,7 @@
 | 329961 | löschzügen | — | — | 365888 |
 | 329962 | löschübung | — | — | 594583 |
 | 329963 | löse | — | — | 23875 |
-| 329964 | lösegeld | — | — | 28094 |
+| 329964 | lösegeld | — | tebusan | 28094 |
 | 329965 | lösegelder | — | — | 237472 |
 | 329966 | lösegeldern | — | — | 564370 |
 | 329967 | lösegeldes | — | — | 189238 |
@@ -10372,7 +10372,7 @@
 | 330360 | lüftl | — | — | 586874 |
 | 330361 | lüftlmalerei | — | — | 542741 |
 | 330362 | lüftner | — | — | 325213 |
-| 330363 | lüftung | — | — | 29965 |
+| 330363 | lüftung | — | ventilasi | 29965 |
 | 330364 | lüftungen | — | — | 266988 |
 | 330365 | lüftungs | — | — | 128781 |
 | 330366 | lüftungsanlage | — | — | 73207 |
@@ -10430,8 +10430,8 @@
 | 330418 | lügens | — | — | 199645 |
 | 330419 | lüger | — | — | 361140 |
 | 330420 | lügerei | — | — | 184150 |
-| 330421 | lügner | — | — | 12470 |
-| 330422 | lügnerin | — | — | 55970 |
+| 330421 | lügner | — | pembohong | 12470 |
+| 330422 | lügnerin | — | pembohong | 55970 |
 | 330423 | lügnerisch | — | — | 556994 |
 | 330424 | lügnerische | — | — | 347256 |
 | 330425 | lügnerischen | — | — | 370689 |
@@ -11079,7 +11079,7 @@
 | 331067 | machtlosen | — | — | 116570 |
 | 331068 | machtloser | — | — | 300637 |
 | 331069 | machtloses | — | — | 475926 |
-| 331070 | machtlosigkeit | — | — | 70038 |
+| 331070 | machtlosigkeit | — | impotensi | 70038 |
 | 331071 | machtmechanismen | — | — | 457513 |
 | 331072 | machtmensch | — | — | 156503 |
 | 331073 | machtmenschen | — | — | 146079 |
@@ -11532,7 +11532,7 @@
 | 331520 | maestra | — | — | 246874 |
 | 331521 | maestre | — | — | 400996 |
 | 331522 | maestri | — | — | 202346 |
-| 331523 | maestro | — | — | 23487 |
+| 331523 | maestro | — | maestro | 23487 |
 | 331524 | maestros | — | — | 158622 |
 | 331525 | maestà | — | — | 514946 |
 | 331526 | maeterlinck | — | — | 179265 |
@@ -11616,7 +11616,7 @@
 | 331604 | magazinsendung | — | — | 406273 |
 | 331605 | magazinsendungen | — | — | 457521 |
 | 331606 | magazinwagen | — | — | 618054 |
-| 331607 | magd | — | — | 27197 |
+| 331607 | magd | — | pembantu | 27197 |
 | 331608 | magda | — | — | 29968 |
 | 331609 | magdala | — | — | 105388 |
 | 331610 | magdalen | — | — | 234371 |
@@ -11744,7 +11744,7 @@
 | 331732 | magenwand | — | — | 213333 |
 | 331733 | magenweh | — | — | 549934 |
 | 331734 | magenwände | — | — | 451599 |
-| 331735 | mager | — | — | 20857 |
+| 331735 | mager | — | kurus | 20857 |
 | 331736 | magerbeton | — | — | 542755 |
 | 331737 | magere | — | — | 32929 |
 | 331738 | magerem | — | — | 160794 |
@@ -11795,7 +11795,7 @@
 | 331783 | maggus | — | — | 528625 |
 | 331784 | maggy | — | — | 123408 |
 | 331785 | magh | — | — | 508110 |
-| 331786 | maghreb | — | — | 40391 |
+| 331786 | maghreb | — | maghrib | 40391 |
 | 331787 | maghrebiner | — | — | 469800 |
 | 331788 | maghrebinische | — | — | 411681 |
 | 331789 | maghrebinischen | — | — | 260111 |
@@ -11902,7 +11902,7 @@
 | 331890 | maglione | — | — | 571748 |
 | 331891 | maglite | — | — | 434064 |
 | 331892 | magloire | — | — | 457525 |
-| 331893 | magma | — | — | 39175 |
+| 331893 | magma | — | magma | 39175 |
 | 331894 | magmakammer | — | — | 312653 |
 | 331895 | magmar | — | — | 422760 |
 | 331896 | magmas | — | — | 210502 |
@@ -11929,7 +11929,7 @@
 | 331917 | magnes | — | — | 246877 |
 | 331918 | magnesia | — | — | 113284 |
 | 331919 | magnesit | — | — | 165243 |
-| 331920 | magnesium | — | — | 21186 |
+| 331920 | magnesium | — | magnesium | 21186 |
 | 331921 | magnesiumcarbonat | — | — | 266995 |
 | 331922 | magnesiumchlorid | — | — | 216216 |
 | 331923 | magnesiumgehalt | — | — | 434065 |
@@ -11983,7 +11983,7 @@
 | 331971 | magnetisierten | — | — | 356551 |
 | 331972 | magnetisierung | — | — | 121637 |
 | 331973 | magnetism | — | — | 288992 |
-| 331974 | magnetismus | — | — | 52702 |
+| 331974 | magnetismus | — | magnetik | 52702 |
 | 331975 | magnetit | — | — | 106979 |
 | 331976 | magnetite | — | — | 557013 |
 | 331977 | magnetkarte | — | — | 308583 |
@@ -12119,7 +12119,7 @@
 | 332107 | mahabad | — | — | 253482 |
 | 332108 | mahabharata | — | — | 202350 |
 | 332109 | mahaffey | — | — | 482052 |
-| 332110 | mahagoni | — | — | 58557 |
+| 332110 | mahagoni | — | mahoni | 58557 |
 | 332111 | mahagoniholz | — | — | 288994 |
 | 332112 | mahagonny | — | — | 169796 |
 | 332113 | mahagony | — | — | 406279 |
@@ -12354,7 +12354,7 @@
 | 332342 | maichinger | — | — | 602191 |
 | 332343 | maico | — | — | 174479 |
 | 332344 | maicon | — | — | 347275 |
-| 332345 | maid | — | — | 34502 |
+| 332345 | maid | — | gadis | 34502 |
 | 332346 | maida | — | — | 174480 |
 | 332347 | maidan | — | — | 43063 |
 | 332348 | maidana | — | — | 417191 |
@@ -12795,7 +12795,7 @@
 | 332783 | majka | — | — | 231233 |
 | 332784 | majkowski | — | — | 594609 |
 | 332785 | majlis | — | — | 237485 |
-| 332786 | majo | — | — | 66946 |
+| 332786 | majo | — | mayones | 66946 |
 | 332787 | majoe | — | — | 222199 |
 | 332788 | majolika | — | — | 179270 |
 | 332789 | majoliken | — | — | 385569 |
@@ -12943,7 +12943,7 @@
 | 332931 | makkabäern | — | — | 618068 |
 | 332932 | makkabäus | — | — | 316827 |
 | 332933 | makkah | — | — | 602198 |
-| 332934 | makkaroni | — | — | 88619 |
+| 332934 | makkaroni | — | makaroni | 88619 |
 | 332935 | makki | — | — | 508121 |
 | 332936 | makkum | — | — | 549943 |
 | 332937 | makler | — | — | 12250 |
@@ -13105,7 +13105,7 @@
 | 333093 | malapane | — | — | 494964 |
 | 333094 | malaparte | — | — | 234374 |
 | 333095 | malarbeiten | — | — | 609864 |
-| 333096 | malaria | — | — | 19866 |
+| 333096 | malaria | — | malaria | 19866 |
 | 333097 | malariabekämpfung | — | — | 564409 |
 | 333098 | malariae | — | — | 528634 |
 | 333099 | malariaerkrankung | — | — | 602200 |
@@ -13140,7 +13140,7 @@
 | 333128 | malayische | — | — | 288999 |
 | 333129 | malayischen | — | — | 197007 |
 | 333130 | malayischer | — | — | 514961 |
-| 333131 | malaysia | — | — | 10838 |
+| 333131 | malaysia | — | malaysia | 10838 |
 | 333132 | malaysian | — | — | 114897 |
 | 333133 | malaysias | — | — | 92529 |
 | 333134 | malaysien | — | — | 281433 |
@@ -13198,7 +13198,7 @@
 | 333186 | maleck | — | — | 557034 |
 | 333187 | malecki | — | — | 285223 |
 | 333188 | malecón | — | — | 380654 |
-| 333189 | malediven | — | — | 29492 |
+| 333189 | malediven | — | maladewa | 29492 |
 | 333190 | maledivische | — | — | 342751 |
 | 333191 | maledivischen | — | — | 370710 |
 | 333192 | maleen | — | — | 225260 |
@@ -13408,7 +13408,7 @@
 | 333396 | mallards | — | — | 263513 |
 | 333397 | mallarmé | — | — | 202357 |
 | 333398 | mallarmés | — | — | 401018 |
-| 333399 | malle | — | — | 30945 |
+| 333399 | malle | — | gila | 30945 |
 | 333400 | mallei | — | — | 571768 |
 | 333401 | mallek | — | — | 445713 |
 | 333402 | mallen | — | — | 475950 |
@@ -13537,7 +13537,7 @@
 | 333525 | malstunde | — | — | 609870 |
 | 333526 | malstunden | — | — | 514973 |
 | 333527 | malt | — | — | 12905 |
-| 333528 | malta | — | — | 11847 |
+| 333528 | malta | — | malta | 11847 |
 | 333529 | maltais | — | — | 594616 |
 | 333530 | maltas | — | — | 118258 |
 | 333531 | maltatal | — | — | 390694 |
@@ -13845,7 +13845,7 @@
 | 333833 | managergehälter | — | — | 92530 |
 | 333834 | managergehältern | — | — | 184168 |
 | 333835 | managerial | — | — | 274061 |
-| 333836 | managerin | — | — | 26780 |
+| 333836 | managerin | — | manajer | 26780 |
 | 333837 | managerinnen | — | — | 121642 |
 | 333838 | managerkrankheit | — | — | 549958 |
 | 333839 | managermagazin | — | — | 488465 |
@@ -14177,12 +14177,12 @@
 | 334165 | manfried | — | — | 207770 |
 | 334166 | manfrotto | — | — | 270542 |
 | 334167 | mang | — | — | 66004 |
-| 334168 | manga | — | — | 10093 |
+| 334168 | manga | — | manga | 10093 |
 | 334169 | mangaka | — | — | 100857 |
 | 334170 | mangal | — | — | 207771 |
 | 334171 | mangala | — | — | 289012 |
 | 334172 | mangalore | — | — | 333864 |
-| 334173 | mangan | — | — | 39178 |
+| 334173 | mangan | — | mangan | 39178 |
 | 334174 | manganerz | — | — | 292777 |
 | 334175 | manganerze | — | — | 557045 |
 | 334176 | manganese | — | — | 338298 |
@@ -14334,7 +14334,7 @@
 | 334322 | manif | — | — | 586936 |
 | 334323 | manifest | — | — | 15079 |
 | 334324 | manifesta | — | — | 174492 |
-| 334325 | manifestation | — | — | 45093 |
+| 334325 | manifestation | — | manifestasi | 45093 |
 | 334326 | manifestationen | — | — | 83683 |
 | 334327 | manifestations | — | — | 270543 |
 | 334328 | manifeste | — | — | 75358 |
@@ -14365,7 +14365,7 @@
 | 334353 | manikürt | — | — | 535805 |
 | 334354 | manikürte | — | — | 406304 |
 | 334355 | manikürten | — | — | 308598 |
-| 334356 | manila | — | — | 27201 |
+| 334356 | manila | — | manila | 27201 |
 | 334357 | manilas | — | — | 300647 |
 | 334358 | manilius | — | — | 321006 |
 | 334359 | manilla | — | — | 285229 |
@@ -14379,7 +14379,7 @@
 | 334367 | manipel | — | — | 274063 |
 | 334368 | manipulanten | — | — | 528645 |
 | 334369 | manipulate | — | — | 528646 |
-| 334370 | manipulation | — | — | 11028 |
+| 334370 | manipulation | — | manipulasi | 11028 |
 | 334371 | manipulationen | — | — | 21912 |
 | 334372 | manipulations | — | — | 210520 |
 | 334373 | manipulationsmöglichkeiten | — | — | 333867 |
@@ -14469,7 +14469,7 @@
 | 334457 | manmohan | — | — | 237489 |
 | 334458 | mann | — | suami | 166 |
 | 334459 | mann's | — | — | 216234 |
-| 334460 | manna | — | — | 69004 |
+| 334460 | manna | — | mana | 69004 |
 | 334461 | mannack | — | — | 482072 |
 | 334462 | mannagetta | — | — | 445723 |
 | 334463 | mannai | — | — | 549959 |
@@ -14613,7 +14613,7 @@
 | 334601 | mannschaftskameradin | — | — | 333870 |
 | 334602 | mannschaftskameradinnen | — | — | 469829 |
 | 334603 | mannschaftskampf | — | — | 202361 |
-| 334604 | mannschaftskapitän | — | — | 56805 |
+| 334604 | mannschaftskapitän | — | kapten | 56805 |
 | 334605 | mannschaftskapitäne | — | — | 521743 |
 | 334606 | mannschaftskapitänin | — | — | 365920 |
 | 334607 | mannschaftskapitäns | — | — | 457564 |
@@ -14896,7 +14896,7 @@
 | 334884 | mantooth | — | — | 528653 |
 | 334885 | mantova | — | — | 246894 |
 | 334886 | mantovani | — | — | 246895 |
-| 334887 | mantra | — | — | 32413 |
+| 334887 | mantra | — | mantra | 32413 |
 | 334888 | mantraartig | — | — | 380671 |
 | 334889 | mantrailer | — | — | 197016 |
 | 334890 | mantrailing | — | — | 289015 |
@@ -14920,7 +14920,7 @@
 | 334908 | manuelas | — | — | 296677 |
 | 334909 | manuele | — | — | 356577 |
 | 334910 | manuelito | — | — | 542788 |
-| 334911 | manuell | — | — | 13136 |
+| 334911 | manuell | — | panduan | 13136 |
 | 334912 | manuella | — | — | 469832 |
 | 334913 | manuelle | — | — | 25501 |
 | 334914 | manuellem | — | — | 189257 |
@@ -14957,7 +14957,7 @@
 | 334945 | manuscriptum | — | — | 296679 |
 | 334946 | manuscrit | — | — | 231244 |
 | 334947 | manuscrits | — | — | 184175 |
-| 334948 | manuskript | — | — | 12471 |
+| 334948 | manuskript | — | naskah | 12471 |
 | 334949 | manuskripte | — | — | 25502 |
 | 334950 | manuskripten | — | — | 60374 |
 | 334951 | manuskriptes | — | — | 163044 |
@@ -15002,7 +15002,7 @@
 | 334990 | manä | — | — | 618091 |
 | 334991 | manès | — | — | 501540 |
 | 334992 | mané | — | — | 83688 |
-| 334993 | manöver | — | — | 14034 |
+| 334993 | manöver | — | manuver | 14034 |
 | 334994 | manövergebiet | — | — | 618092 |
 | 334995 | manöverkritik | — | — | 333874 |
 | 334996 | manövern | — | — | 55977 |
@@ -15419,7 +15419,7 @@
 | 335407 | margarethä | — | — | 401039 |
 | 335408 | margarets | — | — | 169812 |
 | 335409 | margarida | — | — | 406312 |
-| 335410 | margarine | — | — | 32414 |
+| 335410 | margarine | — | margarin | 32414 |
 | 335411 | margarinefabrik | — | — | 528661 |
 | 335412 | margarinen | — | — | 494994 |
 | 335413 | margarit | — | — | 333878 |
@@ -15768,7 +15768,7 @@
 | 335756 | marigold | — | — | 144058 |
 | 335757 | marigolds | — | — | 549968 |
 | 335758 | marigot | — | — | 385592 |
-| 335759 | marihuana | — | — | 14035 |
+| 335759 | marihuana | — | ganja | 14035 |
 | 335760 | marihuanakonsum | — | — | 586950 |
 | 335761 | marihuanas | — | — | 347301 |
 | 335762 | marii | — | — | 501553 |
@@ -15928,7 +15928,7 @@
 | 335916 | mariologische | — | — | 618101 |
 | 335917 | mariomaker | — | — | 549972 |
 | 335918 | marion | — | — | 7915 |
-| 335919 | marionette | — | — | 28566 |
+| 335919 | marionette | — | boneka | 28566 |
 | 335920 | marionetten | — | — | 31903 |
 | 335921 | marionettenbühne | — | — | 417223 |
 | 335922 | marionettenregierung | — | — | 267023 |
@@ -15968,7 +15968,7 @@
 | 335956 | maritain | — | — | 304579 |
 | 335957 | marital | — | — | 401041 |
 | 335958 | mariti | — | — | 494999 |
-| 335959 | maritim | — | — | 35665 |
+| 335959 | maritim | — | kelautan | 35665 |
 | 335960 | maritima | — | — | 114905 |
 | 335961 | maritimae | — | — | 586953 |
 | 335962 | maritime | — | — | 26781 |
@@ -16288,7 +16288,7 @@
 | 336276 | markierter | — | — | 106989 |
 | 336277 | markiertes | — | — | 216239 |
 | 336278 | markiertheit | — | — | 542808 |
-| 336279 | markierung | — | — | 17909 |
+| 336279 | markierung | — | bendera | 17909 |
 | 336280 | markierungen | — | — | 24258 |
 | 336281 | markierungs | — | — | 428388 |
 | 336282 | markierungsarbeiten | — | — | 495007 |
@@ -17027,7 +17027,7 @@
 | 337015 | marohn | — | — | 351911 |
 | 337016 | maroilles | — | — | 564459 |
 | 337017 | marois | — | — | 528681 |
-| 337018 | marokkaner | — | — | 30948 |
+| 337018 | marokkaner | — | maroko | 30948 |
 | 337019 | marokkanerin | — | — | 267030 |
 | 337020 | marokkanern | — | — | 154359 |
 | 337021 | marokkaners | — | — | 439970 |
@@ -17166,7 +17166,7 @@
 | 337154 | marschalck | — | — | 274077 |
 | 337155 | marschalk | — | — | 179281 |
 | 337156 | marschalkenzimmern | — | — | 451654 |
-| 337157 | marschall | — | — | 17570 |
+| 337157 | marschall | — | marsekal | 17570 |
 | 337158 | marschallamt | — | — | 428393 |
 | 337159 | marschalle | — | — | 579195 |
 | 337160 | marschallin | — | — | 142100 |
@@ -17190,7 +17190,7 @@
 | 337178 | marschgruppe | — | — | 564460 |
 | 337179 | marschier | — | — | 351915 |
 | 337180 | marschiere | — | — | 163055 |
-| 337181 | marschieren | — | — | 12677 |
+| 337181 | marschieren | — | maret | 12677 |
 | 337182 | marschierend | — | — | 390735 |
 | 337183 | marschierende | — | — | 219170 |
 | 337184 | marschierenden | — | — | 165266 |
@@ -17214,7 +17214,7 @@
 | 337202 | marschlieder | — | — | 411733 |
 | 337203 | marschlins | — | — | 385606 |
 | 337204 | marschländer | — | — | 586971 |
-| 337205 | marschmusik | — | — | 66010 |
+| 337205 | marschmusik | — | maret | 66010 |
 | 337206 | marschner | — | — | 92542 |
 | 337207 | marschners | — | — | 417239 |
 | 337208 | marschnerstrasse | — | — | 501569 |
@@ -17914,7 +17914,7 @@
 | 337902 | maschinerien | — | — | 385614 |
 | 337903 | maschineschreiben | — | — | 550001 |
 | 337904 | maschinisierung | — | — | 411744 |
-| 337905 | maschinist | — | — | 71122 |
+| 337905 | maschinist | — | insinyur | 71122 |
 | 337906 | maschinisten | — | — | 75367 |
 | 337907 | maschio | — | — | 380695 |
 | 337908 | maschka | — | — | 321037 |
@@ -17952,7 +17952,7 @@
 | 337940 | maserati | — | — | 38019 |
 | 337941 | maseratis | — | — | 316867 |
 | 337942 | masereel | — | — | 274083 |
-| 337943 | masern | — | — | 18866 |
+| 337943 | masern | — | campak | 18866 |
 | 337944 | masernausbruch | — | — | 579209 |
 | 337945 | masernepidemie | — | — | 401054 |
 | 337946 | masernerkrankung | — | — | 469868 |
@@ -18022,7 +18022,7 @@
 | 338010 | maskentheater | — | — | 422810 |
 | 338011 | maskenträger | — | — | 169817 |
 | 338012 | maskenzug | — | — | 501577 |
-| 338013 | maskerade | — | — | 57705 |
+| 338013 | maskerade | — | menyamar | 57705 |
 | 338014 | maskeraden | — | — | 202374 |
 | 338015 | maskes | — | — | 618127 |
 | 338016 | maskieren | — | — | 108546 |
@@ -18040,7 +18040,7 @@
 | 338028 | maskottchens | — | — | 243742 |
 | 338029 | masks | — | — | 165269 |
 | 338030 | masku | — | — | 428399 |
-| 338031 | maskulin | — | — | 32934 |
+| 338031 | maskulin | — | maskulin | 32934 |
 | 338032 | maskulina | — | — | 189274 |
 | 338033 | maskuline | — | — | 69010 |
 | 338034 | maskulinem | — | — | 602254 |
@@ -18133,7 +18133,7 @@
 | 338121 | massageöle | — | — | 579212 |
 | 338122 | massai | — | — | 89916 |
 | 338123 | massaka | — | — | 475995 |
-| 338124 | massaker | — | — | 10456 |
+| 338124 | massaker | — | pembantaian | 10456 |
 | 338125 | massakern | — | — | 72170 |
 | 338126 | massakers | — | — | 57706 |
 | 338127 | massakrieren | — | — | 111686 |
@@ -18667,7 +18667,7 @@
 | 338655 | masszahlen | — | — | 231269 |
 | 338656 | massé | — | — | 579223 |
 | 338657 | masséna | — | — | 370749 |
-| 338658 | mast | — | — | 16396 |
+| 338658 | mast | — | tiang | 16396 |
 | 338659 | masta | — | — | 216254 |
 | 338660 | mastaba | — | — | 289036 |
 | 338661 | mastabas | — | — | 457601 |
@@ -18692,7 +18692,7 @@
 | 338680 | masterabschlüsse | — | — | 351928 |
 | 338681 | masterabschlüssen | — | — | 564478 |
 | 338682 | masterabsolventen | — | — | 365951 |
-| 338683 | masterarbeit | — | — | 22301 |
+| 338683 | masterarbeit | — | disertasi | 22301 |
 | 338684 | masterarbeiten | — | — | 130660 |
 | 338685 | masterbating | — | — | 174505 |
 | 338686 | masterbation | — | — | 296707 |
@@ -18708,7 +18708,7 @@
 | 338696 | masterkurs | — | — | 356609 |
 | 338697 | masterlehrgang | — | — | 550007 |
 | 338698 | masterman | — | — | 422817 |
-| 338699 | mastermind | — | — | 66012 |
+| 338699 | mastermind | — | dalang | 66012 |
 | 338700 | masterminds | — | — | 274087 |
 | 338701 | mastern | — | — | 181675 |
 | 338702 | masterpass | — | — | 351929 |
@@ -19055,7 +19055,7 @@
 | 339043 | materiebegriff | — | — | 445775 |
 | 339044 | materiedichte | — | — | 564484 |
 | 339045 | materiel | — | — | 292814 |
-| 339046 | materiell | — | — | 30452 |
+| 339046 | materiell | — | fisik | 30452 |
 | 339047 | materielle | — | — | 16959 |
 | 339048 | materiellem | — | — | 114914 |
 | 339049 | materiellen | — | — | 15846 |
@@ -19126,7 +19126,7 @@
 | 339114 | mathematikaufgaben | — | — | 395791 |
 | 339115 | mathematikbuch | — | — | 434122 |
 | 339116 | mathematikdidaktik | — | — | 308628 |
-| 339117 | mathematiker | — | — | 15081 |
+| 339117 | mathematiker | — | matematikawan | 15081 |
 | 339118 | mathematikerin | — | — | 121653 |
 | 339119 | mathematikerinnen | — | — | 390751 |
 | 339120 | mathematikern | — | — | 77745 |
@@ -19342,7 +19342,7 @@
 | 339330 | matscher | — | — | 406348 |
 | 339331 | matschi | — | — | 550014 |
 | 339332 | matschie | — | — | 181679 |
-| 339333 | matschig | — | — | 48787 |
+| 339333 | matschig | — | berlumpur | 48787 |
 | 339334 | matschige | — | — | 134397 |
 | 339335 | matschigem | — | — | 587004 |
 | 339336 | matschigen | — | — | 130662 |
@@ -19384,7 +19384,7 @@
 | 339372 | mattarella | — | — | 312706 |
 | 339373 | mattauch | — | — | 395794 |
 | 339374 | mattausch | — | — | 253517 |
-| 339375 | matte | — | — | 14805 |
+| 339375 | matte | — | tikar | 14805 |
 | 339376 | mattea | — | — | 329530 |
 | 339377 | mattei | — | — | 121654 |
 | 339378 | matteis | — | — | 285261 |
@@ -19463,7 +19463,7 @@
 | 339451 | matthys | — | — | 342793 |
 | 339452 | matthä | — | — | 365959 |
 | 339453 | matthäi | — | — | 123426 |
-| 339454 | matthäus | — | — | 11219 |
+| 339454 | matthäus | — | matius | 11219 |
 | 339455 | matthäusevangelium | — | — | 146113 |
 | 339456 | matthäusevangeliums | — | — | 281463 |
 | 339457 | matthäusgemeinde | — | — | 406353 |

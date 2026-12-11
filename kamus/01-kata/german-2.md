@@ -16,7 +16,7 @@
 | 20004 | ango | — | — | 318906 |
 | 20005 | angoisse | — | — | 553418 |
 | 20006 | angol | — | — | 511526 |
-| 20007 | angola | — | — | 33174 |
+| 20007 | angola | — | angola | 33174 |
 | 20008 | angolaner | — | — | 272317 |
 | 20009 | angolanische | — | — | 245308 |
 | 20010 | angolanischen | — | — | 188007 |
@@ -24,7 +24,7 @@
 | 20012 | angolas | — | — | 173283 |
 | 20013 | angolo | — | — | 575441 |
 | 20014 | angor | — | — | 368309 |
-| 20015 | angora | — | — | 87969 |
+| 20015 | angora | — | ankara | 87969 |
 | 20016 | angorakaninchen | — | — | 403564 |
 | 20017 | angorakatze | — | — | 393182 |
 | 20018 | angorawolle | — | — | 437032 |
@@ -116,7 +116,7 @@
 | 20104 | angriffsleistung | — | — | 518403 |
 | 20105 | angriffslinie | — | — | 275882 |
 | 20106 | angriffslust | — | — | 159700 |
-| 20107 | angriffslustig | — | — | 87970 |
+| 20107 | angriffslustig | — | agresif | 87970 |
 | 20108 | angriffslustige | — | — | 306522 |
 | 20109 | angriffslustigen | — | — | 258432 |
 | 20110 | angriffslustiger | — | — | 344993 |
@@ -341,7 +341,7 @@
 | 20329 | anhaltischer | — | — | 590726 |
 | 20330 | anhaltisches | — | — | 575446 |
 | 20331 | anhalts | — | — | 36510 |
-| 20332 | anhaltspunkt | — | — | 24465 |
+| 20332 | anhaltspunkt | — | petunjuk | 24465 |
 | 20333 | anhaltspunkte | — | — | 13009 |
 | 20334 | anhaltspunkten | — | — | 119073 |
 | 20335 | anhaltswerte | — | — | 294713 |
@@ -441,7 +441,7 @@
 | 20429 | anhängender | — | — | 532259 |
 | 20430 | anhänger | — | — | 2160 |
 | 20431 | anhängerbetrieb | — | — | 378099 |
-| 20432 | anhängerin | — | — | 71628 |
+| 20432 | anhängerin | — | pendukung | 71628 |
 | 20433 | anhängerinnen | — | — | 119074 |
 | 20434 | anhängerkupplung | — | — | 74818 |
 | 20435 | anhängerkupplungen | — | — | 442791 |
@@ -459,7 +459,7 @@
 | 20447 | anhängiger | — | — | 403568 |
 | 20448 | anhängiges | — | — | 363551 |
 | 20449 | anhängigkeit | — | — | 340488 |
-| 20450 | anhänglich | — | — | 60809 |
+| 20450 | anhänglich | — | setia | 60809 |
 | 20451 | anhängliche | — | — | 203638 |
 | 20452 | anhänglichen | — | — | 290849 |
 | 20453 | anhänglicher | — | — | 209159 |
@@ -472,7 +472,7 @@
 | 20460 | anhängung | — | — | 575451 |
 | 20461 | anhätte | — | — | 575452 |
 | 20462 | anhäufeln | — | — | 425592 |
-| 20463 | anhäufen | — | — | 65501 |
+| 20463 | anhäufen | — | tumpukan | 65501 |
 | 20464 | anhäufenden | — | — | 466723 |
 | 20465 | anhäuft | — | — | 155439 |
 | 20466 | anhäufte | — | — | 318909 |
@@ -565,7 +565,7 @@
 | 20553 | animateuren | — | — | 560621 |
 | 20554 | animateurin | — | — | 383114 |
 | 20555 | animateurs | — | — | 590727 |
-| 20556 | animation | — | — | 13010 |
+| 20556 | animation | — | animasi | 13010 |
 | 20557 | animationen | — | — | 26560 |
 | 20558 | animations | — | — | 80683 |
 | 20559 | animationsabenteuer | — | — | 532261 |
@@ -681,7 +681,7 @@
 | 20669 | ankackt | — | — | 466726 |
 | 20670 | ankam | — | — | 12801 |
 | 20671 | ankamen | — | — | 22878 |
-| 20672 | ankara | — | — | 10747 |
+| 20672 | ankara | — | ankara | 10747 |
 | 20673 | ankaras | — | — | 115727 |
 | 20674 | ankas | — | — | 504651 |
 | 20675 | ankauf | — | — | 14165 |
@@ -692,12 +692,12 @@
 | 20680 | ankaufspreise | — | — | 485303 |
 | 20681 | ankauft | — | — | 298597 |
 | 20682 | ankaufte | — | — | 287120 |
-| 20683 | anke | — | — | 16244 |
+| 20683 | anke | — | mentega | 16244 |
 | 20684 | ankel | — | — | 606034 |
 | 20685 | ankele | — | — | 582991 |
 | 20686 | anken | — | — | 431171 |
 | 20687 | ankenbrand | — | — | 363552 |
-| 20688 | anker | — | — | 10748 |
+| 20688 | anker | — | jangkar | 10748 |
 | 20689 | ankerbrot | — | — | 378101 |
 | 20690 | ankerbrotfabrik | — | — | 613738 |
 | 20691 | ankerherz | — | — | 454574 |
@@ -740,7 +740,7 @@
 | 20728 | anklagebehörde | — | — | 133416 |
 | 20729 | anklageerhebung | — | — | 98696 |
 | 20730 | anklagekammer | — | — | 255194 |
-| 20731 | anklagen | — | — | 20671 |
+| 20731 | anklagen | — | menuduh | 20671 |
 | 20732 | anklagend | — | — | 153280 |
 | 20733 | anklagende | — | — | 294717 |
 | 20734 | anklagenden | — | — | 206373 |
@@ -749,7 +749,7 @@
 | 20737 | anklagepunkte | — | — | 73702 |
 | 20738 | anklagepunkten | — | — | 79489 |
 | 20739 | anklagerede | — | — | 525040 |
-| 20740 | anklageschrift | — | — | 44092 |
+| 20740 | anklageschrift | — | dakwaan | 44092 |
 | 20741 | anklageschriften | — | — | 203639 |
 | 20742 | anklageverfahren | — | — | 460592 |
 | 20743 | anklageverlesung | — | — | 193026 |
@@ -1044,7 +1044,7 @@
 | 21032 | anlaufadresse | — | — | 606040 |
 | 21033 | anlaufbahn | — | — | 546468 |
 | 21034 | anlaufe | — | — | 318914 |
-| 21035 | anlaufen | — | — | 32659 |
+| 21035 | anlaufen | — | kabut | 32659 |
 | 21036 | anlaufende | — | — | 195628 |
 | 21037 | anlaufenden | — | — | 133420 |
 | 21038 | anlaufes | — | — | 532264 |
@@ -1091,7 +1091,7 @@
 | 21079 | anlegerschutz | — | — | 147068 |
 | 21080 | anlegerschutzes | — | — | 349531 |
 | 21081 | anlegesteg | — | — | 214805 |
-| 21082 | anlegestelle | — | — | 59940 |
+| 21082 | anlegestelle | — | dermaga | 59940 |
 | 21083 | anlegestellen | — | — | 141095 |
 | 21084 | anlegst | — | — | 89271 |
 | 21085 | anlegt | — | — | 25295 |
@@ -1109,7 +1109,7 @@
 | 21097 | anlehnungen | — | — | 198317 |
 | 21098 | anlehnungsbedürftig | — | — | 560632 |
 | 21099 | anleiern | — | — | 265260 |
-| 21100 | anleihe | — | — | 19040 |
+| 21100 | anleihe | — | pinjaman | 19040 |
 | 21101 | anleihebedingungen | — | — | 279508 |
 | 21102 | anleihefonds | — | — | 532265 |
 | 21103 | anleihegläubiger | — | — | 298603 |
@@ -1173,7 +1173,7 @@
 | 21161 | anliess | — | — | 349532 |
 | 21162 | anliker | — | — | 327285 |
 | 21163 | anlocke | — | — | 504655 |
-| 21164 | anlocken | — | — | 32144 |
+| 21164 | anlocken | — | umpan | 32144 |
 | 21165 | anlockt | — | — | 64531 |
 | 21166 | anlockte | — | — | 166398 |
 | 21167 | anlockten | — | — | 290853 |
@@ -1331,7 +1331,7 @@
 | 21319 | anmuth | — | — | 373106 |
 | 21320 | anmuthige | — | — | 560637 |
 | 21321 | anmuthigen | — | — | 539115 |
-| 21322 | anmutig | — | — | 40700 |
+| 21322 | anmutig | — | cantik | 40700 |
 | 21323 | anmutige | — | — | 68455 |
 | 21324 | anmutigem | — | — | 568154 |
 | 21325 | anmutigen | — | — | 77139 |
@@ -1812,7 +1812,7 @@
 | 21800 | anpassungsvermögen | — | — | 403579 |
 | 21801 | anpassungszeit | — | — | 460604 |
 | 21802 | anpatzen | — | — | 272323 |
-| 21803 | anpeilen | — | — | 85488 |
+| 21803 | anpeilen | — | rumah | 85488 |
 | 21804 | anpeilt | — | — | 217706 |
 | 21805 | anpeilte | — | — | 590741 |
 | 21806 | anpfeifen | — | — | 518410 |
@@ -1837,7 +1837,7 @@
 | 21825 | anprangerte | — | — | 155443 |
 | 21826 | anprangerten | — | — | 261805 |
 | 21827 | anprangerung | — | — | 239007 |
-| 21828 | anpreisen | — | — | 73706 |
+| 21828 | anpreisen | — | mengiklankan | 73706 |
 | 21829 | anpreist | — | — | 110877 |
 | 21830 | anpreisung | — | — | 245315 |
 | 21831 | anpreisungen | — | — | 217707 |
@@ -1860,7 +1860,7 @@
 | 21848 | anquatscht | — | — | 448648 |
 | 21849 | anquetil | — | — | 226721 |
 | 21850 | anr | — | — | 153288 |
-| 21851 | anrainer | — | — | 64532 |
+| 21851 | anrainer | — | penghuni | 64532 |
 | 21852 | anrainergemeinden | — | — | 349537 |
 | 21853 | anrainern | — | — | 170916 |
 | 21854 | anrainerstaaten | — | — | 90549 |
@@ -1890,7 +1890,7 @@
 | 21878 | anrechte | — | — | 223699 |
 | 21879 | anrechten | — | — | 498232 |
 | 21880 | anrechts | — | — | 485315 |
-| 21881 | anrede | — | — | 22102 |
+| 21881 | anrede | — | alamat | 22102 |
 | 21882 | anredeform | — | — | 223700 |
 | 21883 | anredeformen | — | — | 398290 |
 | 21884 | anreden | — | — | 42034 |
@@ -1924,7 +1924,7 @@
 | 21912 | anreicherungsanlage | — | — | 485316 |
 | 21913 | anreicherungsanlagen | — | — | 613756 |
 | 21914 | anreihung | — | — | 354283 |
-| 21915 | anreise | — | — | 13012 |
+| 21915 | anreise | — | perjalanan | 13012 |
 | 21916 | anreisekosten | — | — | 491721 |
 | 21917 | anreisemöglichkeiten | — | — | 590744 |
 | 21918 | anreisen | — | — | 27860 |
@@ -1939,7 +1939,7 @@
 | 21927 | anreiste | — | — | 188018 |
 | 21928 | anreisten | — | — | 161934 |
 | 21929 | anreiten | — | — | 294723 |
-| 21930 | anreiz | — | — | 14396 |
+| 21930 | anreiz | — | insentif | 14396 |
 | 21931 | anreize | — | — | 15715 |
 | 21932 | anreizen | — | — | 66491 |
 | 21933 | anreizes | — | — | 363563 |
@@ -2093,7 +2093,7 @@
 | 22081 | ansbert | — | — | 532275 |
 | 22082 | ansch | — | — | 373111 |
 | 22083 | anschaffe | — | — | 298605 |
-| 22084 | anschaffen | — | — | 20024 |
+| 22084 | anschaffen | — | pembelian | 20024 |
 | 22085 | anschaffst | — | — | 431187 |
 | 22086 | anschafft | — | — | 126096 |
 | 22087 | anschaffte | — | — | 245316 |
@@ -2341,12 +2341,12 @@
 | 22329 | anschreibens | — | — | 349541 |
 | 22330 | anschreibst | — | — | 182912 |
 | 22331 | anschreibt | — | — | 103145 |
-| 22332 | anschreien | — | — | 34805 |
+| 22332 | anschreien | — | berteriak | 34805 |
 | 22333 | anschreit | — | — | 94537 |
 | 22334 | anschrie | — | — | 198322 |
 | 22335 | anschrieb | — | — | 290862 |
 | 22336 | anschrien | — | — | 478957 |
-| 22337 | anschrift | — | — | 18050 |
+| 22337 | anschrift | — | alamat | 18050 |
 | 22338 | anschriften | — | — | 73707 |
 | 22339 | anschub | — | — | 153289 |
 | 22340 | anschubfinanzierung | — | — | 129712 |
@@ -2358,7 +2358,7 @@
 | 22346 | anschutz | — | — | 242178 |
 | 22347 | anschweigen | — | — | 239010 |
 | 22348 | anschweissen | — | — | 368331 |
-| 22349 | anschwellen | — | — | 49161 |
+| 22349 | anschwellen | — | membengkak | 49161 |
 | 22350 | anschwellend | — | — | 525056 |
 | 22351 | anschwellende | — | — | 185454 |
 | 22352 | anschwellenden | — | — | 166402 |
@@ -2424,7 +2424,7 @@
 | 22412 | ansermet | — | — | 393194 |
 | 22413 | ansetzbar | — | — | 539125 |
 | 22414 | ansetze | — | — | 178075 |
-| 22415 | ansetzen | — | — | 13240 |
+| 22415 | ansetzen | — | menjadwalkan | 13240 |
 | 22416 | ansetzend | — | — | 448651 |
 | 22417 | ansetzende | — | — | 226725 |
 | 22418 | ansetzenden | — | — | 203646 |
@@ -2681,7 +2681,7 @@
 | 22669 | ansteck | — | — | 431190 |
 | 22670 | anstecke | — | — | 203647 |
 | 22671 | anstecken | — | — | 21379 |
-| 22672 | ansteckend | — | — | 20347 |
+| 22672 | ansteckend | — | viral | 20347 |
 | 22673 | ansteckende | — | — | 47621 |
 | 22674 | ansteckendem | — | — | 448654 |
 | 22675 | ansteckenden | — | — | 65508 |
@@ -2695,7 +2695,7 @@
 | 22683 | ansteckt | — | — | 78321 |
 | 22684 | ansteckte | — | — | 214809 |
 | 22685 | ansteckten | — | — | 408941 |
-| 22686 | ansteckung | — | — | 31194 |
+| 22686 | ansteckung | — | infeksi | 31194 |
 | 22687 | ansteckungen | — | — | 117389 |
 | 22688 | ansteckungs | — | — | 553445 |
 | 22689 | ansteckungseffekte | — | — | 598408 |
@@ -2716,7 +2716,7 @@
 | 22704 | anstehendes | — | — | 151209 |
 | 22705 | ansteht | — | — | 21380 |
 | 22706 | ansteige | — | — | 373116 |
-| 22707 | ansteigen | — | — | 17103 |
+| 22707 | ansteigen | — | bertambah | 17103 |
 | 22708 | ansteigend | — | — | 53122 |
 | 22709 | ansteigende | — | — | 46149 |
 | 22710 | ansteigendem | — | — | 195637 |
@@ -2734,7 +2734,7 @@
 | 22722 | anstellt | — | — | 26983 |
 | 22723 | anstellte | — | — | 86695 |
 | 22724 | anstellten | — | — | 149170 |
-| 22725 | anstellung | — | — | 12165 |
+| 22725 | anstellung | — | pekerjaan | 12165 |
 | 22726 | anstellungen | — | — | 90552 |
 | 22727 | anstellungs | — | — | 613767 |
 | 22728 | anstellungsbedingungen | — | — | 272328 |
@@ -2848,7 +2848,7 @@
 | 22836 | anstupst | — | — | 613768 |
 | 22837 | ansturm | — | — | 22105 |
 | 22838 | ansturms | — | — | 211927 |
-| 22839 | anständig | — | — | 11749 |
+| 22839 | anständig | — | baik | 11749 |
 | 22840 | anständige | — | — | 16520 |
 | 22841 | anständigem | — | — | 229660 |
 | 22842 | anständigen | — | — | 21740 |
@@ -3006,7 +3006,7 @@
 | 22994 | antenna | — | — | 155446 |
 | 22995 | antennaria | — | — | 498244 |
 | 22996 | antennas | — | — | 454599 |
-| 22997 | antenne | — | — | 14169 |
+| 22997 | antenne | — | antena | 14169 |
 | 22998 | antennen | — | — | 22487 |
 | 22999 | antennenanlage | — | — | 272329 |
 | 23000 | antennenanlagen | — | — | 265275 |
@@ -3112,7 +3112,7 @@
 | 23100 | anthropologe | — | — | 86696 |
 | 23101 | anthropologen | — | — | 66492 |
 | 23102 | anthropological | — | — | 201026 |
-| 23103 | anthropologie | — | — | 19045 |
+| 23103 | anthropologie | — | antropologi | 19045 |
 | 23104 | anthropologin | — | — | 117392 |
 | 23105 | anthropologisch | — | — | 133427 |
 | 23106 | anthropologische | — | — | 60814 |
@@ -3194,7 +3194,7 @@
 | 23182 | antibiotikaresistenz | — | — | 203648 |
 | 23183 | antibiotikaresistenzen | — | — | 157572 |
 | 23184 | antibiotikatherapie | — | — | 195639 |
-| 23185 | antibiotikum | — | — | 45425 |
+| 23185 | antibiotikum | — | antibiotik | 45425 |
 | 23186 | antibiotikums | — | — | 188023 |
 | 23187 | antibiotisch | — | — | 201027 |
 | 23188 | antibiotische | — | — | 107740 |
@@ -3310,7 +3310,7 @@
 | 23298 | antifranzösische | — | — | 373120 |
 | 23299 | antifranzösischen | — | — | 345010 |
 | 23300 | antiga | — | — | 478965 |
-| 23301 | antigen | — | — | 53913 |
+| 23301 | antigen | — | antigen | 53913 |
 | 23302 | antigene | — | — | 80693 |
 | 23303 | antigenen | — | — | 157573 |
 | 23304 | antigenes | — | — | 583021 |
@@ -3366,7 +3366,7 @@
 | 23354 | antijüdische | — | — | 127839 |
 | 23355 | antijüdischen | — | — | 117393 |
 | 23356 | antijüdischer | — | — | 193039 |
-| 23357 | antik | — | — | 34251 |
+| 23357 | antik | — | antik | 34251 |
 | 23358 | antikapitalismus | — | — | 145101 |
 | 23359 | antikapitalisten | — | — | 425606 |
 | 23360 | antikapitalistisch | — | — | 161938 |
@@ -4273,7 +4273,7 @@
 | 24261 | anwende | — | — | 109336 |
 | 24262 | anwenden | — | — | 6838 |
 | 24263 | anwendenden | — | — | 466756 |
-| 24264 | anwender | — | — | 18051 |
+| 24264 | anwender | — | pengguna | 18051 |
 | 24265 | anwenderbericht | — | — | 368341 |
 | 24266 | anwenderfreundlich | — | — | 606080 |
 | 24267 | anwendergruppe | — | — | 460630 |
@@ -4387,7 +4387,7 @@
 | 24375 | anwendungszwecke | — | — | 290871 |
 | 24376 | anwerbe | — | — | 478974 |
 | 24377 | anwerbeabkommen | — | — | 245327 |
-| 24378 | anwerben | — | — | 45426 |
+| 24378 | anwerben | — | mempekerjakan | 45426 |
 | 24379 | anwerber | — | — | 173303 |
 | 24380 | anwerbestopp | — | — | 345014 |
 | 24381 | anwerbeversuche | — | — | 403600 |
@@ -4446,7 +4446,7 @@
 | 24434 | anwälte | — | — | 7106 |
 | 24435 | anwälten | — | — | 21029 |
 | 24436 | anwälteverein | — | — | 532298 |
-| 24437 | anwältin | — | — | 17104 |
+| 24437 | anwältin | — | pengacara | 17104 |
 | 24438 | anwältinnen | — | — | 133430 |
 | 24439 | anwärmen | — | — | 211936 |
 | 24440 | anwärter | — | — | 21381 |
@@ -4594,7 +4594,7 @@
 | 24582 | anzieht | — | — | 20027 |
 | 24583 | anziehung | — | — | 32150 |
 | 24584 | anziehungs | — | — | 419958 |
-| 24585 | anziehungskraft | — | — | 20675 |
+| 24585 | anziehungskraft | — | magnetik | 20675 |
 | 24586 | anziehungskräfte | — | — | 251832 |
 | 24587 | anziehungspunkt | — | — | 48370 |
 | 24588 | anziehungspunkte | — | — | 135324 |
@@ -4693,7 +4693,7 @@
 | 24681 | anzugsjacke | — | — | 606084 |
 | 24682 | anzugsmoment | — | — | 485342 |
 | 24683 | anzugtasche | — | — | 583043 |
-| 24684 | anzugträger | — | — | 71637 |
+| 24684 | anzugträger | — | setelan | 71637 |
 | 24685 | anzugträgern | — | — | 229670 |
 | 24686 | anzugucken | — | — | 47624 |
 | 24687 | anzuhaben | — | — | 193042 |
@@ -4915,12 +4915,12 @@
 | 24903 | anzündkamin | — | — | 504695 |
 | 24904 | anzündung | — | — | 408962 |
 | 24905 | análisis | — | — | 425622 |
-| 24906 | anämie | — | — | 48371 |
+| 24906 | anämie | — | anemia | 48371 |
 | 24907 | anämien | — | — | 232799 |
 | 24908 | anämisch | — | — | 223714 |
 | 24909 | anämische | — | — | 460634 |
 | 24910 | anämischen | — | — | 454617 |
-| 24911 | anästhesie | — | — | 29240 |
+| 24911 | anästhesie | — | anestesi | 29240 |
 | 24912 | anästhesieabteilung | — | — | 575516 |
 | 24913 | anästhesien | — | — | 498263 |
 | 24914 | anästhesiepflege | — | — | 590771 |
@@ -5055,7 +5055,7 @@
 | 25043 | apassionata | — | — | 275910 |
 | 25044 | apat | — | — | 532302 |
 | 25045 | apathie | — | — | 54706 |
-| 25046 | apathisch | — | — | 59945 |
+| 25046 | apathisch | — | apatis | 59945 |
 | 25047 | apathische | — | — | 294740 |
 | 25048 | apathischen | — | — | 239023 |
 | 25049 | apathogen | — | — | 613805 |
@@ -5400,7 +5400,7 @@
 | 25388 | apostat | — | — | 306555 |
 | 25389 | apostata | — | — | 327320 |
 | 25390 | apostaten | — | — | 159717 |
-| 25391 | apostel | — | — | 13015 |
+| 25391 | apostel | — | rasul | 13015 |
 | 25392 | apostelakten | — | — | 613810 |
 | 25393 | apostelamt | — | — | 298626 |
 | 25394 | apostelfiguren | — | — | 336077 |
@@ -5555,7 +5555,7 @@
 | 25543 | appelieren | — | — | 363599 |
 | 25544 | appeliert | — | — | 349568 |
 | 25545 | appelius | — | — | 425626 |
-| 25546 | appell | — | — | 12372 |
+| 25546 | appell | — | absen | 12372 |
 | 25547 | appellando | — | — | 454628 |
 | 25548 | appellant | — | — | 398325 |
 | 25549 | appellate | — | — | 442845 |
@@ -5691,7 +5691,7 @@
 | 25679 | applicazione | — | — | 583056 |
 | 25680 | applied | — | — | 35361 |
 | 25681 | applies | — | — | 255226 |
-| 25682 | applikation | — | — | 22883 |
+| 25682 | applikation | — | aplikasi | 22883 |
 | 25683 | applikationen | — | — | 33719 |
 | 25684 | applikations | — | — | 290881 |
 | 25685 | applikationsentwickler | — | — | 532310 |
@@ -5944,7 +5944,7 @@
 | 25932 | aquarii | — | — | 472967 |
 | 25933 | aquaris | — | — | 185469 |
 | 25934 | aquaristik | — | — | 62630 |
-| 25935 | aquarium | — | — | 17399 |
+| 25935 | aquarium | — | akuarium | 17399 |
 | 25936 | aquariums | — | — | 84301 |
 | 25937 | aquariumwasser | — | — | 613818 |
 | 25938 | aquarius | — | — | 59948 |
@@ -6610,7 +6610,7 @@
 | 26598 | arbeitseinsätzen | — | — | 182932 |
 | 26599 | arbeitseinteilung | — | — | 327332 |
 | 26600 | arbeitsende | — | — | 195657 |
-| 26601 | arbeitsentgelt | — | — | 66498 |
+| 26601 | arbeitsentgelt | — | gaji | 66498 |
 | 26602 | arbeitsentgelte | — | — | 251838 |
 | 26603 | arbeitsentgeltes | — | — | 460645 |
 | 26604 | arbeitsentgelts | — | — | 161956 |
@@ -6680,7 +6680,7 @@
 | 26668 | arbeitsgegenstand | — | — | 583074 |
 | 26669 | arbeitsgelegenheit | — | — | 211949 |
 | 26670 | arbeitsgelegenheiten | — | — | 164161 |
-| 26671 | arbeitsgemeinschaft | — | — | 10562 |
+| 26671 | arbeitsgemeinschaft | — | konsorsium | 10562 |
 | 26672 | arbeitsgemeinschaften | — | — | 40705 |
 | 26673 | arbeitsgenehmigung | — | — | 161958 |
 | 26674 | arbeitsgenehmigungen | — | — | 349572 |
@@ -7538,7 +7538,7 @@
 | 27526 | archangelsk | — | — | 139156 |
 | 27527 | archaologie | — | — | 485369 |
 | 27528 | archbishop | — | — | 283327 |
-| 27529 | arche | — | — | 15453 |
+| 27529 | arche | — | bahtera | 15453 |
 | 27530 | archegonien | — | — | 363611 |
 | 27531 | archelaos | — | — | 223724 |
 | 27532 | archelaus | — | — | 606134 |
@@ -7595,7 +7595,7 @@
 | 27583 | archimedische | — | — | 214836 |
 | 27584 | archimedischen | — | — | 195663 |
 | 27585 | archip | — | — | 388144 |
-| 27586 | archipel | — | — | 40096 |
+| 27586 | archipel | — | kepulauan | 40096 |
 | 27587 | archipelago | — | — | 298647 |
 | 27588 | archipelagus | — | — | 414501 |
 | 27589 | archipele | — | — | 398338 |
@@ -7637,7 +7637,7 @@
 | 27625 | architektenvertrag | — | — | 398340 |
 | 27626 | architektenwettbewerb | — | — | 86703 |
 | 27627 | architektenwettbewerbs | — | — | 265301 |
-| 27628 | architektin | — | — | 34808 |
+| 27628 | architektin | — | arsitek | 34808 |
 | 27629 | architektinnen | — | — | 193051 |
 | 27630 | architektonik | — | — | 302559 |
 | 27631 | architektonisch | — | — | 33184 |
@@ -7833,13 +7833,13 @@
 | 27821 | archytas | — | — | 255237 |
 | 27822 | archäo | — | — | 403630 |
 | 27823 | archäolog | — | — | 511601 |
-| 27824 | archäologe | — | — | 40097 |
+| 27824 | archäologe | — | arkeolog | 40097 |
 | 27825 | archäologen | — | — | 19048 |
 | 27826 | archäologenteam | — | — | 479003 |
 | 27827 | archäologie | — | — | 15201 |
 | 27828 | archäologiemuseum | — | — | 318952 |
 | 27829 | archäologiepark | — | — | 491787 |
-| 27830 | archäologin | — | — | 93183 |
+| 27830 | archäologin | — | arkeolog | 93183 |
 | 27831 | archäologinnen | — | — | 568214 |
 | 27832 | archäologisch | — | — | 73715 |
 | 27833 | archäologische | — | — | 22489 |
@@ -8220,7 +8220,7 @@
 | 28208 | argwohn | — | — | 48380 |
 | 28209 | argwohns | — | — | 454644 |
 | 28210 | argwöhnen | — | — | 201056 |
-| 28211 | argwöhnisch | — | — | 59951 |
+| 28211 | argwöhnisch | — | curiga | 59951 |
 | 28212 | argwöhnische | — | — | 314747 |
 | 28213 | argwöhnischen | — | — | 275928 |
 | 28214 | argwöhnischer | — | — | 408985 |
@@ -8281,7 +8281,7 @@
 | 28269 | arider | — | — | 485375 |
 | 28270 | arides | — | — | 583097 |
 | 28271 | aridität | — | — | 583098 |
-| 28272 | arie | — | — | 23684 |
+| 28272 | arie | — | aria | 23684 |
 | 28273 | arieh | — | — | 363615 |
 | 28274 | ariel | — | — | 26141 |
 | 28275 | ariela | — | — | 560721 |
@@ -8385,7 +8385,7 @@
 | 28373 | aristodemos | — | — | 393243 |
 | 28374 | aristogeiton | — | — | 583100 |
 | 28375 | aristokles | — | — | 504730 |
-| 28376 | aristokrat | — | — | 84307 |
+| 28376 | aristokrat | — | bangsawan | 84307 |
 | 28377 | aristokraten | — | — | 53134 |
 | 28378 | aristokratie | — | — | 46877 |
 | 28379 | aristokratien | — | — | 560724 |
@@ -8486,7 +8486,7 @@
 | 28474 | arkane | — | — | 217741 |
 | 28475 | arkanen | — | — | 398348 |
 | 28476 | arkani | — | — | 310620 |
-| 28477 | arkansas | — | — | 46878 |
+| 28477 | arkansas | — | arkansas | 46878 |
 | 28478 | arkanum | — | — | 310621 |
 | 28479 | arkas | — | — | 265309 |
 | 28480 | arke | — | — | 378149 |
@@ -8518,7 +8518,7 @@
 | 28506 | arks | — | — | 606155 |
 | 28507 | arkt | — | — | 393246 |
 | 28508 | arktik | — | — | 403639 |
-| 28509 | arktis | — | — | 21384 |
+| 28509 | arktis | — | arktik | 21384 |
 | 28510 | arktisch | — | — | 229696 |
 | 28511 | arktische | — | — | 63554 |
 | 28512 | arktischem | — | — | 479009 |
@@ -8578,7 +8578,7 @@
 | 28566 | arm | — | — | 1477 |
 | 28567 | arma | — | — | 47632 |
 | 28568 | armack | — | — | 220659 |
-| 28569 | armada | — | — | 42724 |
+| 28569 | armada | — | armada | 42724 |
 | 28570 | armadale | — | — | 354329 |
 | 28571 | armadas | — | — | 373176 |
 | 28572 | armadillo | — | — | 198350 |
@@ -8621,7 +8621,7 @@
 | 28609 | armaturentafel | — | — | 255240 |
 | 28610 | armaturenträger | — | — | 398349 |
 | 28611 | armatus | — | — | 290899 |
-| 28612 | armband | — | — | 16821 |
+| 28612 | armband | — | gelang | 16821 |
 | 28613 | armbandes | — | — | 323165 |
 | 28614 | armbands | — | — | 331677 |
 | 28615 | armbanduhr | — | — | 30201 |
@@ -8724,7 +8724,7 @@
 | 28712 | armenia | — | — | 168728 |
 | 28713 | armeniaca | — | — | 425659 |
 | 28714 | armenian | — | — | 198351 |
-| 28715 | armenien | — | — | 15978 |
+| 28715 | armenien | — | armenia | 15978 |
 | 28716 | armeniens | — | — | 93186 |
 | 28717 | armenier | — | — | 21745 |
 | 28718 | armenierin | — | — | 283333 |
@@ -8850,7 +8850,7 @@
 | 28838 | armschwingen | — | — | 294758 |
 | 28839 | armseelig | — | — | 226756 |
 | 28840 | armseelige | — | — | 546560 |
-| 28841 | armselig | — | — | 25301 |
+| 28841 | armselig | — | buruk | 25301 |
 | 28842 | armselige | — | — | 42725 |
 | 28843 | armseligen | — | — | 50790 |
 | 28844 | armseliger | — | — | 85503 |
@@ -9070,7 +9070,7 @@
 | 29058 | arolsen | — | — | 42727 |
 | 29059 | arolser | — | — | 258475 |
 | 29060 | arom | — | — | 437104 |
-| 29061 | aroma | — | — | 20030 |
+| 29061 | aroma | — | menikmati | 20030 |
 | 29062 | aromahopfen | — | — | 373182 |
 | 29063 | aromantisch | — | — | 460671 |
 | 29064 | aromapflege | — | — | 245353 |
@@ -9164,7 +9164,7 @@
 | 29152 | arran | — | — | 220660 |
 | 29153 | arrange | — | — | 358865 |
 | 29154 | arranged | — | — | 164170 |
-| 29155 | arrangement | — | — | 20350 |
+| 29155 | arrangement | — | jajaran | 20350 |
 | 29156 | arrangements | — | — | 19698 |
 | 29157 | arranger | — | — | 420005 |
 | 29158 | arrangeur | — | — | 87987 |
@@ -9181,7 +9181,7 @@
 | 29169 | arrangiertes | — | — | 314752 |
 | 29170 | arras | — | — | 63556 |
 | 29171 | arrau | — | — | 314753 |
-| 29172 | array | — | — | 38324 |
+| 29172 | array | — | jajaran | 38324 |
 | 29173 | arraylist | — | — | 568226 |
 | 29174 | arrays | — | — | 69546 |
 | 29175 | arre | — | — | 383188 |
@@ -9331,7 +9331,7 @@
 | 29319 | arschkrampen | — | — | 190593 |
 | 29320 | arschkrebs | — | — | 613872 |
 | 29321 | arschkriechen | — | — | 178107 |
-| 29322 | arschkriecher | — | — | 68471 |
+| 29322 | arschkriecher | — | penjilat | 68471 |
 | 29323 | arschkriecherei | — | — | 173323 |
 | 29324 | arschl | — | — | 354340 |
 | 29325 | arschlecken | — | — | 104650 |
@@ -9429,7 +9429,7 @@
 | 29417 | artec | — | — | 236015 |
 | 29418 | artefact | — | — | 327355 |
 | 29419 | artefacts | — | — | 606167 |
-| 29420 | artefakt | — | — | 41389 |
+| 29420 | artefakt | — | artefak | 41389 |
 | 29421 | artefakte | — | — | 27864 |
 | 29422 | artefakten | — | — | 64545 |
 | 29423 | artefaktes | — | — | 393255 |
@@ -9448,7 +9448,7 @@
 | 29436 | artemide | — | — | 403651 |
 | 29437 | artemidor | — | — | 388165 |
 | 29438 | artemio | — | — | 383192 |
-| 29439 | artemis | — | — | 30705 |
+| 29439 | artemis | — | artemis | 30705 |
 | 29440 | artemisia | — | — | 78334 |
 | 29441 | artemisinin | — | — | 327356 |
 | 29442 | artemision | — | — | 306577 |
@@ -9478,7 +9478,7 @@
 | 29466 | artenreichtum | — | — | 122498 |
 | 29467 | artenreichtums | — | — | 403652 |
 | 29468 | artenrückgang | — | — | 532355 |
-| 29469 | artenschutz | — | — | 28337 |
+| 29469 | artenschutz | — | konservasi | 28337 |
 | 29470 | artenschutzabkommen | — | — | 298666 |
 | 29471 | artenschutzabkommens | — | — | 473009 |
 | 29472 | artenschutzes | — | — | 119103 |
@@ -9683,7 +9683,7 @@
 | 29671 | artikulierten | — | — | 161968 |
 | 29672 | artikulierter | — | — | 442880 |
 | 29673 | artikulierung | — | — | 560732 |
-| 29674 | artillerie | — | — | 12168 |
+| 29674 | artillerie | — | artileri | 12168 |
 | 29675 | artillerieabteilung | — | — | 546573 |
 | 29676 | artillerieangriff | — | — | 363624 |
 | 29677 | artillerieangriffe | — | — | 539210 |
@@ -10169,17 +10169,17 @@
 | 30157 | aschegehalt | — | — | 368385 |
 | 30158 | aschehaufen | — | — | 383199 |
 | 30159 | aschekreuz | — | — | 546580 |
-| 30160 | aschen | — | — | 79504 |
+| 30160 | aschen | — | abu | 79504 |
 | 30161 | aschenbach | — | — | 115765 |
 | 30162 | aschenbachs | — | — | 437113 |
 | 30163 | aschenbahn | — | — | 195677 |
-| 30164 | aschenbecher | — | — | 29242 |
+| 30164 | aschenbecher | — | asbak | 29242 |
 | 30165 | aschenbechern | — | — | 268813 |
 | 30166 | aschenbechers | — | — | 431266 |
 | 30167 | aschenbeck | — | — | 403660 |
 | 30168 | aschenberg | — | — | 331689 |
 | 30169 | aschenbrenner | — | — | 98717 |
-| 30170 | aschenbrödel | — | — | 57277 |
+| 30170 | aschenbrödel | — | cinderella | 57277 |
 | 30171 | aschenbrödels | — | — | 473016 |
 | 30172 | aschendorf | — | — | 153315 |
 | 30173 | aschendorfer | — | — | 460682 |
@@ -10189,7 +10189,7 @@
 | 30177 | aschenkegel | — | — | 613891 |
 | 30178 | aschenkreuz | — | — | 398365 |
 | 30179 | aschenplatz | — | — | 454672 |
-| 30180 | aschenputtel | — | — | 42728 |
+| 30180 | aschenputtel | — | cinderella | 42728 |
 | 30181 | aschenputtels | — | — | 287177 |
 | 30182 | aschenwald | — | — | 454673 |
 | 30183 | aschepartikel | — | — | 568238 |
@@ -10288,7 +10288,7 @@
 | 30276 | aseptische | — | — | 201068 |
 | 30277 | aseptischen | — | — | 232811 |
 | 30278 | aser | — | — | 336109 |
-| 30279 | aserbaidschan | — | — | 23283 |
+| 30279 | aserbaidschan | — | azerbaijan | 23283 |
 | 30280 | aserbaidschaner | — | — | 122499 |
 | 30281 | aserbaidschanisch | — | — | 175667 |
 | 30282 | aserbaidschanische | — | — | 182948 |
@@ -10678,7 +10678,7 @@
 | 30666 | aspöck | — | — | 409009 |
 | 30667 | asq | — | — | 539221 |
 | 30668 | asquith | — | — | 180490 |
-| 30669 | asr | — | — | 66507 |
+| 30669 | asr | — | asar | 66507 |
 | 30670 | asra | — | — | 302575 |
 | 30671 | asriel | — | — | 473018 |
 | 30672 | asrock | — | — | 173329 |
@@ -10994,7 +10994,7 @@
 | 30982 | astel | — | — | 466823 |
 | 30983 | astellas | — | — | 414524 |
 | 30984 | asten | — | — | 68479 |
-| 30985 | aster | — | — | 67476 |
+| 30985 | aster | — | aster | 67476 |
 | 30986 | asteraceae | — | — | 373196 |
 | 30987 | asteras | — | — | 272380 |
 | 30988 | asteria | — | — | 368395 |
@@ -11029,7 +11029,7 @@
 | 31017 | asthenie | — | — | 431276 |
 | 31018 | asthenische | — | — | 479035 |
 | 31019 | asthetik | — | — | 532372 |
-| 31020 | asthma | — | — | 18055 |
+| 31020 | asthma | — | asma | 18055 |
 | 31021 | asthmaanfall | — | — | 127856 |
 | 31022 | asthmaanfalls | — | — | 575605 |
 | 31023 | asthmaanfälle | — | — | 290919 |
@@ -11122,7 +11122,7 @@
 | 31110 | astrologe | — | — | 100166 |
 | 31111 | astrologen | — | — | 69550 |
 | 31112 | astrologia | — | — | 575606 |
-| 31113 | astrologie | — | — | 24052 |
+| 31113 | astrologie | — | astrologi | 24052 |
 | 31114 | astrologin | — | — | 166435 |
 | 31115 | astrologisch | — | — | 220669 |
 | 31116 | astrologische | — | — | 97309 |
@@ -11143,7 +11143,7 @@
 | 31131 | astronautin | — | — | 86713 |
 | 31132 | astronautinnen | — | — | 546592 |
 | 31133 | astronauts | — | — | 454683 |
-| 31134 | astronom | — | — | 43447 |
+| 31134 | astronom | — | astronom | 43447 |
 | 31135 | astronomen | — | — | 24053 |
 | 31136 | astronomer | — | — | 590845 |
 | 31137 | astronomia | — | — | 272381 |
@@ -11228,7 +11228,7 @@
 | 31216 | asya | — | — | 223741 |
 | 31217 | asyl | — | — | 5104 |
 | 31218 | asylanspruch | — | — | 203684 |
-| 31219 | asylant | — | — | 61728 |
+| 31219 | asylant | — | pengungsi | 61728 |
 | 31220 | asylanten | — | — | 18056 |
 | 31221 | asylantenflut | — | — | 568245 |
 | 31222 | asylantenheim | — | — | 101626 |
@@ -11529,7 +11529,7 @@
 | 31517 | atemnot | — | — | 33189 |
 | 31518 | atemnotsyndrom | — | — | 414527 |
 | 31519 | atemorgane | — | — | 403667 |
-| 31520 | atempause | — | — | 56404 |
+| 31520 | atempause | — | napas | 56404 |
 | 31521 | atempausen | — | — | 211972 |
 | 31522 | atemprobleme | — | — | 110908 |
 | 31523 | atemproblemen | — | — | 265324 |
@@ -11589,7 +11589,7 @@
 | 31577 | atemwiderstand | — | — | 606194 |
 | 31578 | atemzentrum | — | — | 306589 |
 | 31579 | atemzentrums | — | — | 460694 |
-| 31580 | atemzug | — | — | 16823 |
+| 31580 | atemzug | — | napas | 16823 |
 | 31581 | atemzuge | — | — | 498327 |
 | 31582 | atemzüge | — | — | 64546 |
 | 31583 | atemzügen | — | — | 157600 |
@@ -11654,7 +11654,7 @@
 | 31642 | athenaios | — | — | 251864 |
 | 31643 | athenas | — | — | 363631 |
 | 31644 | athenatempel | — | — | 532383 |
-| 31645 | athene | — | — | 48386 |
+| 31645 | athene | — | athena | 48386 |
 | 31646 | athener | — | — | 27865 |
 | 31647 | athenern | — | — | 185488 |
 | 31648 | athenes | — | — | 294785 |
@@ -11687,11 +11687,11 @@
 | 31675 | athletica | — | — | 590855 |
 | 31676 | athletico | — | — | 180496 |
 | 31677 | athletics | — | — | 83085 |
-| 31678 | athletik | — | — | 55528 |
+| 31678 | athletik | — | atletik | 55528 |
 | 31679 | athletiker | — | — | 420026 |
 | 31680 | athletiktrainer | — | — | 170948 |
 | 31681 | athletiktraining | — | — | 298681 |
-| 31682 | athletin | — | — | 50792 |
+| 31682 | athletin | — | atlet | 50792 |
 | 31683 | athletinnen | — | — | 42733 |
 | 31684 | athletisch | — | — | 77162 |
 | 31685 | athletische | — | — | 93193 |
@@ -11775,7 +11775,7 @@
 | 31763 | atlantischen | — | — | 30206 |
 | 31764 | atlantischer | — | — | 166439 |
 | 31765 | atlantisches | — | — | 327376 |
-| 31766 | atlas | — | — | 11334 |
+| 31766 | atlas | — | atlas | 11334 |
 | 31767 | atlasgebirge | — | — | 206423 |
 | 31768 | atlasgebirges | — | — | 383211 |
 | 31769 | atlasses | — | — | 409017 |
@@ -11853,7 +11853,7 @@
 | 31841 | atolle | — | — | 185489 |
 | 31842 | atollen | — | — | 255257 |
 | 31843 | atolls | — | — | 211974 |
-| 31844 | atom | — | — | 10563 |
+| 31844 | atom | — | atom | 10563 |
 | 31845 | atomabkommen | — | — | 86714 |
 | 31846 | atomabkommens | — | — | 340564 |
 | 31847 | atomangriff | — | — | 310645 |
@@ -12208,7 +12208,7 @@
 | 32196 | attentatsversuch | — | — | 193076 |
 | 32197 | attentatsversuche | — | — | 383214 |
 | 32198 | attente | — | — | 454690 |
-| 32199 | attention | — | — | 44108 |
+| 32199 | attention | — | siap | 44108 |
 | 32200 | attentismus | — | — | 546602 |
 | 32201 | attentive | — | — | 568256 |
 | 32202 | attentäter | — | — | 11335 |
@@ -12316,7 +12316,7 @@
 | 32304 | attraverso | — | — | 354363 |
 | 32305 | attribuieren | — | — | 590862 |
 | 32306 | attribuiert | — | — | 437131 |
-| 32307 | attribut | — | — | 26570 |
+| 32307 | attribut | — | atribut | 26570 |
 | 32308 | attribute | — | — | 21032 |
 | 32309 | attributed | — | — | 302589 |
 | 32310 | attributen | — | — | 44109 |
@@ -12384,7 +12384,7 @@
 | 32372 | até | — | — | 363637 |
 | 32373 | atü | — | — | 236037 |
 | 32374 | au | — | — | 2352 |
-| 32375 | aua | — | — | 10754 |
+| 32375 | aua | — | aduh | 10754 |
 | 32376 | auas | — | — | 511647 |
 | 32377 | aub | — | — | 65521 |
 | 32378 | auba | — | — | 161978 |
@@ -12499,7 +12499,7 @@
 | 32487 | audience | — | — | 57282 |
 | 32488 | audiences | — | — | 251866 |
 | 32489 | audiencia | — | — | 268828 |
-| 32490 | audienz | — | — | 28800 |
+| 32490 | audienz | — | penonton | 28800 |
 | 32491 | audienzen | — | — | 155489 |
 | 32492 | audienzhalle | — | — | 378181 |
 | 32493 | audienzsaal | — | — | 226773 |
@@ -12605,7 +12605,7 @@
 | 32593 | auditorio | — | — | 373206 |
 | 32594 | auditorische | — | — | 479053 |
 | 32595 | auditorischen | — | — | 349610 |
-| 32596 | auditorium | — | — | 35366 |
+| 32596 | auditorium | — | auditorium | 35366 |
 | 32597 | auditoriums | — | — | 211976 |
 | 32598 | auditors | — | — | 261859 |
 | 32599 | auditory | — | — | 298686 |
@@ -12880,7 +12880,7 @@
 | 32868 | aufbrausender | — | — | 287197 |
 | 32869 | aufbrausendes | — | — | 336128 |
 | 32870 | aufbreche | — | — | 294789 |
-| 32871 | aufbrechen | — | — | 15458 |
+| 32871 | aufbrechen | — | berangkat | 15458 |
 | 32872 | aufbrechende | — | — | 331706 |
 | 32873 | aufbrechenden | — | — | 242233 |
 | 32874 | aufbrechens | — | — | 560759 |
@@ -12920,7 +12920,7 @@
 | 32908 | aufdampfen | — | — | 454698 |
 | 32909 | aufdas | — | — | 358907 |
 | 32910 | aufdecke | — | — | 431296 |
-| 32911 | aufdecken | — | — | 22493 |
+| 32911 | aufdecken | — | papar | 22493 |
 | 32912 | aufdecker | — | — | 166446 |
 | 32913 | aufdeckt | — | — | 57286 |
 | 32914 | aufdeckte | — | — | 106210 |
@@ -13077,7 +13077,7 @@
 | 33065 | auferstandenen | — | — | 57289 |
 | 33066 | auferstandener | — | — | 302590 |
 | 33067 | auferstehe | — | — | 546611 |
-| 33068 | auferstehen | — | — | 38326 |
+| 33068 | auferstehen | — | bangkit | 38326 |
 | 33069 | auferstehenden | — | — | 409026 |
 | 33070 | auferstehn | — | — | 518522 |
 | 33071 | aufersteht | — | — | 170954 |
@@ -13116,7 +13116,7 @@
 | 33104 | auffahrung | — | — | 466843 |
 | 33105 | auffalle | — | — | 198370 |
 | 33106 | auffallen | — | — | 12375 |
-| 33107 | auffallend | — | — | 13461 |
+| 33107 | auffallend | — | flamboyan | 13461 |
 | 33108 | auffallende | — | — | 60829 |
 | 33109 | auffallendem | — | — | 268830 |
 | 33110 | auffallenden | — | — | 68484 |
@@ -13157,7 +13157,7 @@
 | 33145 | auffassung | — | — | 4725 |
 | 33146 | auffassungen | — | — | 22495 |
 | 33147 | auffassungs | — | — | 613930 |
-| 33148 | auffassungsgabe | — | — | 72688 |
+| 33148 | auffassungsgabe | — | kecerdikan | 72688 |
 | 33149 | auffassungsunterschiede | — | — | 340567 |
 | 33150 | auffassungsvermögen | — | — | 354372 |
 | 33151 | auffasung | — | — | 363646 |
@@ -13195,7 +13195,7 @@
 | 33183 | aufflammt | — | — | 211978 |
 | 33184 | aufflammte | — | — | 279580 |
 | 33185 | aufflammten | — | — | 340568 |
-| 33186 | auffliegen | — | — | 37720 |
+| 33186 | auffliegen | — | siram | 37720 |
 | 33187 | auffliegende | — | — | 546613 |
 | 33188 | auffliegenden | — | — | 491838 |
 | 33189 | auffliegt | — | — | 64551 |
@@ -13256,7 +13256,7 @@
 | 33244 | auffälligeres | — | — | 546614 |
 | 33245 | auffälligerweise | — | — | 268832 |
 | 33246 | auffälliges | — | — | 35367 |
-| 33247 | auffälligkeit | — | — | 97318 |
+| 33247 | auffälligkeit | — | tunggangan | 97318 |
 | 33248 | auffälligkeiten | — | — | 31202 |
 | 33249 | auffälligste | — | — | 65523 |
 | 33250 | auffälligsten | — | — | 56410 |
@@ -13267,7 +13267,7 @@
 | 33255 | auffängt | — | — | 95979 |
 | 33256 | aufführbar | — | — | 431301 |
 | 33257 | aufführe | — | — | 236044 |
-| 33258 | aufführen | — | — | 18696 |
+| 33258 | aufführen | — | menafsirkan | 18696 |
 | 33259 | aufführenden | — | — | 318990 |
 | 33260 | aufführst | — | — | 129745 |
 | 33261 | aufführt | — | — | 38328 |
@@ -13325,7 +13325,7 @@
 | 33313 | aufgabenfeldes | — | — | 437138 |
 | 33314 | aufgabenformate | — | — | 532397 |
 | 33315 | aufgabenfülle | — | — | 553573 |
-| 33316 | aufgabengebiet | — | — | 42736 |
+| 33316 | aufgabengebiet | — | tugas | 42736 |
 | 33317 | aufgabengebiete | — | — | 94555 |
 | 33318 | aufgabengebieten | — | — | 193083 |
 | 33319 | aufgabengebietes | — | — | 327384 |
@@ -13812,7 +13812,7 @@
 | 33800 | aufgerichteter | — | — | 248586 |
 | 33801 | aufgerichtetes | — | — | 479060 |
 | 33802 | aufgerieben | — | — | 60830 |
-| 33803 | aufgerissen | — | — | 21748 |
+| 33803 | aufgerissen | — | rusak | 21748 |
 | 33804 | aufgerissene | — | — | 109366 |
 | 33805 | aufgerissenem | — | — | 248587 |
 | 33806 | aufgerissenen | — | — | 74837 |
@@ -14166,7 +14166,7 @@
 | 34154 | aufgriffen | — | — | 151248 |
 | 34155 | aufgrund | — | — | 563 |
 | 34156 | aufgrunddessen | — | — | 319003 |
-| 34157 | aufguss | — | — | 58142 |
+| 34157 | aufguss | — | infus | 58142 |
 | 34158 | aufgusses | — | — | 403689 |
 | 34159 | aufgäbe | — | — | 310656 |
 | 34160 | aufgäben | — | — | 398403 |
@@ -14198,7 +14198,7 @@
 | 34186 | aufhebbar | — | — | 473045 |
 | 34187 | aufhebe | — | — | 182956 |
 | 34188 | aufhebeln | — | — | 203699 |
-| 34189 | aufheben | — | — | 10756 |
+| 34189 | aufheben | — | simpan | 10756 |
 | 34190 | aufhebende | — | — | 518535 |
 | 34191 | aufhebens | — | — | 63567 |
 | 34192 | aufhebt | — | — | 53143 |
@@ -14276,7 +14276,7 @@
 | 34264 | aufhängt | — | — | 59040 |
 | 34265 | aufhängte | — | — | 248590 |
 | 34266 | aufhängten | — | — | 368422 |
-| 34267 | aufhängung | — | — | 49180 |
+| 34267 | aufhängung | — | suspensi | 49180 |
 | 34268 | aufhängungen | — | — | 193085 |
 | 34269 | aufhäufen | — | — | 314791 |
 | 34270 | aufhäuser | — | — | 153334 |
@@ -14342,7 +14342,7 @@
 | 34330 | aufklär | — | — | 575645 |
 | 34331 | aufklärbar | — | — | 511658 |
 | 34332 | aufkläre | — | — | 358916 |
-| 34333 | aufklären | — | — | 10376 |
+| 34333 | aufklären | — | pramuka | 10376 |
 | 34334 | aufklärend | — | — | 155499 |
 | 34335 | aufklärende | — | — | 157605 |
 | 34336 | aufklärenden | — | — | 188070 |
@@ -14842,7 +14842,7 @@
 | 34830 | aufopferungsvoller | — | — | 358923 |
 | 34831 | aufpasse | — | — | 137261 |
 | 34832 | aufpassen | — | — | 5105 |
-| 34833 | aufpasser | — | — | 53929 |
+| 34833 | aufpasser | — | sipir | 53929 |
 | 34834 | aufpasserin | — | — | 268842 |
 | 34835 | aufpassern | — | — | 349627 |
 | 34836 | aufpassers | — | — | 598560 |
@@ -14865,7 +14865,7 @@
 | 34853 | aufploppt | — | — | 279587 |
 | 34854 | aufplustern | — | — | 236051 |
 | 34855 | aufplustert | — | — | 466856 |
-| 34856 | aufpolieren | — | — | 71652 |
+| 34856 | aufpolieren | — | gosok | 71652 |
 | 34857 | aufpoliert | — | — | 101640 |
 | 34858 | aufpolierte | — | — | 287207 |
 | 34859 | aufpolierten | — | — | 479067 |
@@ -14890,7 +14890,7 @@
 | 34878 | aufpreispflichtigen | — | — | 425709 |
 | 34879 | aufpressen | — | — | 511665 |
 | 34880 | aufprägen | — | — | 539276 |
-| 34881 | aufpumpen | — | — | 85518 |
+| 34881 | aufpumpen | — | pompa | 85518 |
 | 34882 | aufpumpt | — | — | 518542 |
 | 34883 | aufpusten | — | — | 460730 |
 | 34884 | aufputsch | — | — | 606221 |
@@ -14983,7 +14983,7 @@
 | 34971 | aufreisen | — | — | 504791 |
 | 34972 | aufreiss | — | — | 532414 |
 | 34973 | aufreisse | — | — | 383230 |
-| 34974 | aufreissen | — | — | 21749 |
+| 34974 | aufreissen | — | lukis | 21749 |
 | 34975 | aufreissend | — | — | 553594 |
 | 34976 | aufreissenden | — | — | 473056 |
 | 34977 | aufreisser | — | — | 139177 |
@@ -15038,7 +15038,7 @@
 | 35026 | aufruft | — | — | 29248 |
 | 35027 | aufrufzahlen | — | — | 425710 |
 | 35028 | aufruhen | — | — | 504792 |
-| 35029 | aufruhr | — | — | 14951 |
+| 35029 | aufruhr | — | pemberontakan | 14951 |
 | 35030 | aufruhrs | — | — | 100177 |
 | 35031 | aufrunden | — | — | 164185 |
 | 35032 | aufrundung | — | — | 504793 |
@@ -15048,7 +15048,7 @@
 | 35036 | aufräumarbeit | — | — | 560786 |
 | 35037 | aufräumarbeiten | — | — | 47641 |
 | 35038 | aufräume | — | — | 211982 |
-| 35039 | aufräumen | — | — | 10913 |
+| 35039 | aufräumen | — | bersih | 10913 |
 | 35040 | aufräumens | — | — | 448770 |
 | 35041 | aufräumer | — | — | 294799 |
 | 35042 | aufräumst | — | — | 314797 |
@@ -15089,7 +15089,7 @@
 | 35077 | aufrüttelte | — | — | 473057 |
 | 35078 | aufs | — | — | 957 |
 | 35079 | aufsage | — | — | 539281 |
-| 35080 | aufsagen | — | — | 53144 |
+| 35080 | aufsagen | — | hafal | 53144 |
 | 35081 | aufsagt | — | — | 239073 |
 | 35082 | aufsagte | — | — | 354384 |
 | 35083 | aufsah | — | — | 206442 |
@@ -15147,7 +15147,7 @@
 | 35135 | aufschiebung | — | — | 190620 |
 | 35136 | aufschien | — | — | 373223 |
 | 35137 | aufschiessen | — | — | 294800 |
-| 35138 | aufschlag | — | — | 19702 |
+| 35138 | aufschlag | — | servis | 19702 |
 | 35139 | aufschlage | — | — | 239075 |
 | 35140 | aufschlagen | — | — | 22113 |
 | 35141 | aufschlagende | — | — | 383232 |
@@ -15164,7 +15164,7 @@
 | 35152 | aufschliessen | — | — | 37724 |
 | 35153 | aufschliesst | — | — | 151251 |
 | 35154 | aufschliessung | — | — | 188073 |
-| 35155 | aufschlitzen | — | — | 93202 |
+| 35155 | aufschlitzen | — | mengiris | 93202 |
 | 35156 | aufschlitzt | — | — | 336145 |
 | 35157 | aufschlitzte | — | — | 298701 |
 | 35158 | aufschloss | — | — | 155503 |
@@ -15414,7 +15414,7 @@
 | 35402 | aufsprühen | — | — | 275971 |
 | 35403 | aufspulen | — | — | 546631 |
 | 35404 | aufspürbar | — | — | 539284 |
-| 35405 | aufspüren | — | — | 27871 |
+| 35405 | aufspüren | — | melacak | 27871 |
 | 35406 | aufspürt | — | — | 135360 |
 | 35407 | aufspürte | — | — | 214873 |
 | 35408 | aufspürten | — | — | 349630 |
@@ -15464,7 +15464,7 @@
 | 35452 | aufsteht | — | — | 33195 |
 | 35453 | aufstehzeit | — | — | 525192 |
 | 35454 | aufsteige | — | — | 272395 |
-| 35455 | aufsteigen | — | — | 11954 |
+| 35455 | aufsteigen | — | naik | 11954 |
 | 35456 | aufsteigend | — | — | 47642 |
 | 35457 | aufsteigende | — | — | 42049 |
 | 35458 | aufsteigendem | — | — | 236054 |
@@ -15671,7 +15671,7 @@
 | 35659 | auftaktturnier | — | — | 460733 |
 | 35660 | auftaktveranstaltung | — | — | 52311 |
 | 35661 | auftaktveranstaltungen | — | — | 606233 |
-| 35662 | auftanken | — | — | 60834 |
+| 35662 | auftanken | — | gas | 60834 |
 | 35663 | auftat | — | — | 141145 |
 | 35664 | auftaten | — | — | 232835 |
 | 35665 | auftau | — | — | 473062 |
@@ -15694,7 +15694,7 @@
 | 35682 | auftaute | — | — | 479075 |
 | 35683 | aufteilbar | — | — | 442920 |
 | 35684 | aufteile | — | — | 393300 |
-| 35685 | aufteilen | — | — | 20357 |
+| 35685 | aufteilen | — | belah | 20357 |
 | 35686 | aufteilt | — | — | 60835 |
 | 35687 | aufteilte | — | — | 220686 |
 | 35688 | aufteilten | — | — | 182965 |
@@ -16351,7 +16351,7 @@
 | 36339 | aufzäumen | — | — | 310672 |
 | 36340 | aufzüge | — | — | 28804 |
 | 36341 | aufzügen | — | — | 43455 |
-| 36342 | aug | — | — | 10916 |
+| 36342 | aug | — | mata | 10916 |
 | 36343 | auga | — | — | 583178 |
 | 36344 | augapfel | — | — | 59966 |
 | 36345 | augapfels | — | — | 175693 |
@@ -16384,7 +16384,7 @@
 | 36372 | augenblicke | — | — | 17114 |
 | 36373 | augenblicken | — | — | 35970 |
 | 36374 | augenblickes | — | — | 331734 |
-| 36375 | augenblicklich | — | — | 22115 |
+| 36375 | augenblicklich | — | instan | 22115 |
 | 36376 | augenblickliche | — | — | 114145 |
 | 36377 | augenblicklichen | — | — | 98729 |
 | 36378 | augenblicklicher | — | — | 323214 |
@@ -16392,7 +16392,7 @@
 | 36380 | augenblicks | — | — | 51499 |
 | 36381 | augenblicksversagen | — | — | 431325 |
 | 36382 | augenblinzeln | — | — | 583179 |
-| 36383 | augenbraue | — | — | 41395 |
+| 36383 | augenbraue | — | alis | 41395 |
 | 36384 | augenbrauen | — | — | 14952 |
 | 36385 | augenbrauenstift | — | — | 306619 |
 | 36386 | augenbraun | — | — | 525203 |
@@ -16499,7 +16499,7 @@
 | 36487 | augenreizung | — | — | 511676 |
 | 36488 | augenreizungen | — | — | 331735 |
 | 36489 | augenring | — | — | 331736 |
-| 36490 | augenringe | — | — | 67483 |
+| 36490 | augenringe | — | lingkaran | 67483 |
 | 36491 | augenringen | — | — | 173352 |
 | 36492 | augenroll | — | — | 198381 |
 | 36493 | augenrollen | — | — | 84323 |
@@ -16558,7 +16558,7 @@
 | 36546 | augenzittern | — | — | 409049 |
 | 36547 | augenzucken | — | — | 504808 |
 | 36548 | augenzwinkern | — | — | 38334 |
-| 36549 | augenzwinkernd | — | — | 74847 |
+| 36549 | augenzwinkernd | — | jenaka | 74847 |
 | 36550 | augenzwinkernde | — | — | 220689 |
 | 36551 | augenzwinkernden | — | — | 223775 |
 | 36552 | augenzwinkernder | — | — | 393304 |
@@ -16719,7 +16719,7 @@
 | 36707 | aujourd'hui | — | — | 103187 |
 | 36708 | auk | — | — | 206449 |
 | 36709 | aukrug | — | — | 135365 |
-| 36710 | auktion | — | — | 12576 |
+| 36710 | auktion | — | lelang | 12576 |
 | 36711 | auktionator | — | — | 72698 |
 | 36712 | auktionatoren | — | — | 306622 |
 | 36713 | auktionators | — | — | 283375 |
@@ -16750,7 +16750,7 @@
 | 36738 | auktorialen | — | — | 229737 |
 | 36739 | auktorialer | — | — | 378213 |
 | 36740 | aul | — | — | 143097 |
-| 36741 | aula | — | — | 17408 |
+| 36741 | aula | — | aula | 17408 |
 | 36742 | aulae | — | — | 575669 |
 | 36743 | aulandschaft | — | — | 546639 |
 | 36744 | aulbach | — | — | 345091 |
@@ -16944,7 +16944,7 @@
 | 36932 | ausartung | — | — | 485453 |
 | 36933 | ausatemluft | — | — | 354405 |
 | 36934 | ausatme | — | — | 575674 |
-| 36935 | ausatmen | — | — | 31675 |
+| 36935 | ausatmen | — | kedaluwarsa | 31675 |
 | 36936 | ausatmend | — | — | 606246 |
 | 36937 | ausatmens | — | — | 473070 |
 | 36938 | ausatmet | — | — | 214884 |
@@ -17025,9 +17025,9 @@
 | 37013 | ausbeissen | — | — | 147116 |
 | 37014 | ausbeisst | — | — | 560808 |
 | 37015 | ausbelichtung | — | — | 590926 |
-| 37016 | ausbessern | — | — | 54723 |
+| 37016 | ausbessern | — | tepat | 54723 |
 | 37017 | ausbessert | — | — | 336158 |
-| 37018 | ausbesserung | — | — | 89301 |
+| 37018 | ausbesserung | — | perbaikan | 89301 |
 | 37019 | ausbesserungen | — | — | 100182 |
 | 37020 | ausbesserungs | — | — | 454733 |
 | 37021 | ausbesserungsarbeiten | — | — | 115789 |
@@ -17374,7 +17374,7 @@
 | 37362 | ausbrannte | — | — | 153346 |
 | 37363 | ausbrannten | — | — | 448792 |
 | 37364 | ausbreche | — | — | 268860 |
-| 37365 | ausbrechen | — | — | 19050 |
+| 37365 | ausbrechen | — | meletus | 19050 |
 | 37366 | ausbrechende | — | — | 195700 |
 | 37367 | ausbrechenden | — | — | 107776 |
 | 37368 | ausbrechender | — | — | 409055 |
@@ -17427,7 +17427,7 @@
 | 37415 | ausbuchen | — | — | 504815 |
 | 37416 | ausbuchstabieren | — | — | 532432 |
 | 37417 | ausbuchstabiert | — | — | 373240 |
-| 37418 | ausbuchtung | — | — | 95987 |
+| 37418 | ausbuchtung | — | reses | 95987 |
 | 37419 | ausbuchtungen | — | — | 147117 |
 | 37420 | ausbuchung | — | — | 454736 |
 | 37421 | ausbuddeln | — | — | 115791 |
@@ -17462,7 +17462,7 @@
 | 37450 | ausdachte | — | — | 168753 |
 | 37451 | ausdachten | — | — | 373241 |
 | 37452 | ausdampfen | — | — | 403713 |
-| 37453 | ausdauer | — | — | 12809 |
+| 37453 | ausdauer | — | kegigihan | 12809 |
 | 37454 | ausdauerbelastung | — | — | 553631 |
 | 37455 | ausdauerbereich | — | — | 403714 |
 | 37456 | ausdauereinheiten | — | — | 590934 |
@@ -17494,7 +17494,7 @@
 | 37482 | ausdehnt | — | — | 59048 |
 | 37483 | ausdehnte | — | — | 95988 |
 | 37484 | ausdehnten | — | — | 209221 |
-| 37485 | ausdehnung | — | — | 11121 |
+| 37485 | ausdehnung | — | ekstensi | 11121 |
 | 37486 | ausdehnungen | — | — | 217786 |
 | 37487 | ausdehnungsgefäss | — | — | 466882 |
 | 37488 | ausdehnungskoeffizient | — | — | 420081 |
@@ -17619,7 +17619,7 @@
 | 37607 | auseinanderentwickeln | — | — | 613980 |
 | 37608 | auseinanderentwickelt | — | — | 298715 |
 | 37609 | auseinanderentwicklung | — | — | 460751 |
-| 37610 | auseinanderfallen | — | — | 79523 |
+| 37610 | auseinanderfallen | — | memisahkan | 79523 |
 | 37611 | auseinanderfallenden | — | — | 539306 |
 | 37612 | auseinanderfalten | — | — | 431338 |
 | 37613 | auseinanderfiel | — | — | 268864 |
@@ -17727,7 +17727,7 @@
 | 37715 | ausfahrbaren | — | — | 193107 |
 | 37716 | ausfahrbarer | — | — | 414581 |
 | 37717 | ausfahrbares | — | — | 575685 |
-| 37718 | ausfahren | — | — | 39480 |
+| 37718 | ausfahren | — | proyek | 39480 |
 | 37719 | ausfahrende | — | — | 272406 |
 | 37720 | ausfahrenden | — | — | 203718 |
 | 37721 | ausfahrer | — | — | 539308 |
@@ -18515,7 +18515,7 @@
 | 38503 | ausgelagerten | — | — | 122524 |
 | 38504 | ausgelagerter | — | — | 378231 |
 | 38505 | ausgelagertes | — | — | 590945 |
-| 38506 | ausgelassen | — | — | 12173 |
+| 38506 | ausgelassen | — | gay | 12173 |
 | 38507 | ausgelassene | — | — | 53150 |
 | 38508 | ausgelassenem | — | — | 302619 |
 | 38509 | ausgelassenen | — | — | 68502 |
@@ -18588,7 +18588,7 @@
 | 38576 | ausgeloste | — | — | 290958 |
 | 38577 | ausgelosten | — | — | 195706 |
 | 38578 | ausgelotet | — | — | 89304 |
-| 38579 | ausgelutscht | — | — | 90587 |
+| 38579 | ausgelutscht | — | basi | 90587 |
 | 38580 | ausgelutschte | — | — | 195707 |
 | 38581 | ausgelutschten | — | — | 178140 |
 | 38582 | ausgelutschtes | — | — | 388232 |
@@ -18922,7 +18922,7 @@
 | 38910 | ausgestopften | — | — | 109383 |
 | 38911 | ausgestopfter | — | — | 214895 |
 | 38912 | ausgestopftes | — | — | 279606 |
-| 38913 | ausgestorben | — | — | 17755 |
+| 38913 | ausgestorben | — | punah | 17755 |
 | 38914 | ausgestorbene | — | — | 78352 |
 | 38915 | ausgestorbenen | — | — | 64558 |
 | 38916 | ausgestorbener | — | — | 209230 |
@@ -18932,7 +18932,7 @@
 | 38920 | ausgestossenen | — | — | 77179 |
 | 38921 | ausgestossener | — | — | 185516 |
 | 38922 | ausgestossenes | — | — | 420092 |
-| 38923 | ausgestrahlt | — | — | 11957 |
+| 38923 | ausgestrahlt | — | siaran | 11957 |
 | 38924 | ausgestrahlte | — | — | 98733 |
 | 38925 | ausgestrahlten | — | — | 67488 |
 | 38926 | ausgestrahlter | — | — | 425742 |
@@ -18988,7 +18988,7 @@
 | 38976 | ausgetrickst | — | — | 65535 |
 | 38977 | ausgetrieben | — | — | 64559 |
 | 38978 | ausgetriebenen | — | — | 539320 |
-| 38979 | ausgetrocknet | — | — | 44743 |
+| 38979 | ausgetrocknet | — | kering | 44743 |
 | 38980 | ausgetrocknete | — | — | 106228 |
 | 38981 | ausgetrockneten | — | — | 91920 |
 | 38982 | ausgetrockneter | — | — | 232849 |
@@ -19346,7 +19346,7 @@
 | 39334 | aushäusig | — | — | 553644 |
 | 39335 | aushöhlen | — | — | 85528 |
 | 39336 | aushöhlt | — | — | 272413 |
-| 39337 | aushöhlung | — | — | 63580 |
+| 39337 | aushöhlung | — | reses | 63580 |
 | 39338 | aushöhlungen | — | — | 279608 |
 | 39339 | ausi | — | — | 613997 |
 | 39340 | ausjudiziert | — | — | 485474 |
@@ -19365,7 +19365,7 @@
 | 39353 | auskennt | — | — | 19367 |
 | 39354 | auskiesung | — | — | 460763 |
 | 39355 | auskippen | — | — | 258538 |
-| 39356 | ausklammern | — | — | 91923 |
+| 39356 | ausklammern | — | kecuali | 91923 |
 | 39357 | ausklammert | — | — | 147123 |
 | 39358 | ausklammerte | — | — | 511713 |
 | 39359 | ausklammerung | — | — | 201106 |
@@ -19395,7 +19395,7 @@
 | 39383 | auskochen | — | — | 178145 |
 | 39384 | auskolkungen | — | — | 498407 |
 | 39385 | auskomme | — | — | 139187 |
-| 39386 | auskommen | — | — | 11339 |
+| 39386 | auskommen | — | penghidupan | 11339 |
 | 39387 | auskommende | — | — | 518579 |
 | 39388 | auskommenden | — | — | 546662 |
 | 39389 | auskommst | — | — | 272414 |
@@ -19408,7 +19408,7 @@
 | 39396 | auskoppelung | — | — | 340604 |
 | 39397 | auskopplung | — | — | 115800 |
 | 39398 | auskopplungen | — | — | 314819 |
-| 39399 | auskosten | — | — | 60843 |
+| 39399 | auskosten | — | menikmati | 60843 |
 | 39400 | auskostend | — | — | 525239 |
 | 39401 | auskostet | — | — | 290965 |
 | 39402 | auskostete | — | — | 485476 |
@@ -19675,7 +19675,7 @@
 | 39663 | auslastung | — | — | 14176 |
 | 39664 | auslastungen | — | — | 306637 |
 | 39665 | auslastungsgrad | — | — | 261898 |
-| 39666 | auslauf | — | — | 34270 |
+| 39666 | auslauf | — | bibir | 34270 |
 | 39667 | auslaufbauwerk | — | — | 614002 |
 | 39668 | auslaufbereich | — | — | 466900 |
 | 39669 | auslaufe | — | — | 383265 |
@@ -19754,7 +19754,7 @@
 | 39742 | ausleihbar | — | — | 290967 |
 | 39743 | ausleihbaren | — | — | 498414 |
 | 39744 | ausleihe | — | — | 38914 |
-| 39745 | ausleihen | — | — | 15207 |
+| 39745 | ausleihen | — | pinjaman | 15207 |
 | 39746 | ausleiher | — | — | 420099 |
 | 39747 | ausleihfrist | — | — | 546667 |
 | 39748 | ausleihgebühr | — | — | 606281 |
@@ -19770,7 +19770,7 @@
 | 39758 | auslenkung | — | — | 147124 |
 | 39759 | auslenkungen | — | — | 319033 |
 | 39760 | auslesbar | — | — | 431359 |
-| 39761 | auslese | — | — | 35377 |
+| 39761 | auslese | — | elite | 35377 |
 | 39762 | auslesen | — | — | 31207 |
 | 39763 | ausleseprozess | — | — | 437180 |
 | 39764 | ausleseverfahren | — | — | 539331 |
@@ -19791,7 +19791,7 @@
 | 39779 | ausliefert | — | — | 65538 |
 | 39780 | auslieferte | — | — | 162002 |
 | 39781 | auslieferten | — | — | 294825 |
-| 39782 | auslieferung | — | — | 11959 |
+| 39782 | auslieferung | — | ekstradisi | 11959 |
 | 39783 | auslieferungen | — | — | 81868 |
 | 39784 | auslieferungs | — | — | 261899 |
 | 39785 | auslieferungsabkommen | — | — | 126133 |

@@ -68,7 +68,7 @@
 | 80056 | briller | — | — | 272617 |
 | 80057 | brilli | — | — | 319299 |
 | 80058 | brilliance | — | — | 180664 |
-| 80059 | brilliant | — | — | 34312 |
+| 80059 | brilliant | — | pintar | 34312 |
 | 80060 | brilliante | — | — | 101756 |
 | 80061 | brillianten | — | — | 159906 |
 | 80062 | brillianter | — | — | 180665 |
@@ -187,7 +187,7 @@
 | 80175 | bris | — | — | 212206 |
 | 80176 | brisa | — | — | 467264 |
 | 80177 | brisach | — | — | 393647 |
-| 80178 | brisant | — | — | 32718 |
+| 80178 | brisant | — | peledak | 32718 |
 | 80179 | brisante | — | — | 37784 |
 | 80180 | brisantem | — | — | 443330 |
 | 80181 | brisanten | — | — | 47709 |
@@ -232,7 +232,7 @@
 | 80220 | britannias | — | — | 583712 |
 | 80221 | britannica | — | — | 122641 |
 | 80222 | britannicus | — | — | 242449 |
-| 80223 | britannien | — | — | 35409 |
+| 80223 | britannien | — | britania | 35409 |
 | 80224 | britanniens | — | — | 100278 |
 | 80225 | britannier | — | — | 287464 |
 | 80226 | britanniern | — | — | 599094 |
@@ -247,7 +247,7 @@
 | 80235 | brith | — | — | 426083 |
 | 80236 | britin | — | — | 46949 |
 | 80237 | britinnen | — | — | 171139 |
-| 80238 | britisch | — | — | 23719 |
+| 80238 | britisch | — | inggris | 23719 |
 | 80239 | britische | — | — | 3474 |
 | 80240 | britischem | — | — | 53208 |
 | 80241 | britischen | — | — | 3415 |
@@ -511,7 +511,7 @@
 | 80499 | brokeback | — | — | 104773 |
 | 80500 | brokeloh | — | — | 599099 |
 | 80501 | broken | — | — | 24901 |
-| 80502 | broker | — | — | 15738 |
+| 80502 | broker | — | pialang | 15738 |
 | 80503 | brokerage | — | — | 258752 |
 | 80504 | brokerfirma | — | — | 532871 |
 | 80505 | brokerhaus | — | — | 455145 |
@@ -520,7 +520,7 @@
 | 80508 | brokes | — | — | 614560 |
 | 80509 | brokhausen | — | — | 599100 |
 | 80510 | brokken | — | — | 455146 |
-| 80511 | brokkoli | — | — | 29286 |
+| 80511 | brokkoli | — | brokoli | 29286 |
 | 80512 | brokmann | — | — | 512113 |
 | 80513 | brokmeier | — | — | 409441 |
 | 80514 | broks | — | — | 505275 |
@@ -786,7 +786,7 @@
 | 80774 | broschierten | — | — | 568841 |
 | 80775 | broschur | — | — | 103298 |
 | 80776 | broschuren | — | — | 599111 |
-| 80777 | broschüre | — | — | 11140 |
+| 80777 | broschüre | — | brosur | 11140 |
 | 80778 | broschüren | — | — | 24512 |
 | 80779 | broschürenreihe | — | — | 576177 |
 | 80780 | brosda | — | — | 368761 |
@@ -1057,7 +1057,7 @@
 | 81045 | bruchstellen | — | — | 135496 |
 | 81046 | bruchstrasse | — | — | 178297 |
 | 81047 | bruchstrich | — | — | 409444 |
-| 81048 | bruchstück | — | — | 81950 |
+| 81048 | bruchstück | — | fragmen | 81950 |
 | 81049 | bruchstücke | — | — | 33241 |
 | 81050 | bruchstücken | — | — | 86791 |
 | 81051 | bruchstückhaft | — | — | 86792 |
@@ -1067,7 +1067,7 @@
 | 81055 | bruchstücks | — | — | 614568 |
 | 81056 | brucht | — | — | 255497 |
 | 81057 | bruchtal | — | — | 262105 |
-| 81058 | bruchteil | — | — | 14973 |
+| 81058 | bruchteil | — | pecahan | 14973 |
 | 81059 | bruchteile | — | — | 86793 |
 | 81060 | bruchteilen | — | — | 122647 |
 | 81061 | bruchteils | — | — | 409445 |
@@ -1189,7 +1189,7 @@
 | 81177 | brugada | — | — | 414944 |
 | 81178 | bruger | — | — | 568848 |
 | 81179 | bruges | — | — | 168905 |
-| 81180 | brugg | — | — | 60899 |
+| 81180 | brugg | — | jembatan | 60899 |
 | 81181 | brugge | — | — | 226996 |
 | 81182 | bruggen | — | — | 145283 |
 | 81183 | brugger | — | — | 46224 |
@@ -1269,7 +1269,7 @@
 | 81257 | brummten | — | — | 295115 |
 | 81258 | brummton | — | — | 262106 |
 | 81259 | brummund | — | — | 554109 |
-| 81260 | brun | — | — | 46952 |
+| 81260 | brun | — | cokelat | 46952 |
 | 81261 | bruna | — | — | 90692 |
 | 81262 | brunau | — | — | 248852 |
 | 81263 | brunauer | — | — | 383590 |
@@ -1286,7 +1286,7 @@
 | 81274 | brundle | — | — | 157768 |
 | 81275 | brundorf | — | — | 561346 |
 | 81276 | brundtland | — | — | 248853 |
-| 81277 | brune | — | — | 64629 |
+| 81277 | brune | — | cokelat | 64629 |
 | 81278 | bruneau | — | — | 302895 |
 | 81279 | bruneck | — | — | 78439 |
 | 81280 | brunecker | — | — | 306917 |
@@ -2121,7 +2121,7 @@
 | 82109 | brüggli | — | — | 591504 |
 | 82110 | brügmann | — | — | 183159 |
 | 82111 | brüh | — | — | 217982 |
-| 82112 | brühe | — | — | 22919 |
+| 82112 | brühe | — | kaldu | 22919 |
 | 82113 | brüheim | — | — | 583741 |
 | 82114 | brühen | — | — | 122650 |
 | 82115 | brühend | — | — | 591505 |
@@ -2547,7 +2547,7 @@
 | 82535 | buchhaim | — | — | 525702 |
 | 82536 | buchhalde | — | — | 525703 |
 | 82537 | buchhalter | — | — | 21417 |
-| 82538 | buchhalterin | — | — | 69637 |
+| 82538 | buchhalterin | — | akuntan | 69637 |
 | 82539 | buchhalterinnen | — | — | 561363 |
 | 82540 | buchhalterisch | — | — | 227009 |
 | 82541 | buchhalterische | — | — | 206664 |
@@ -2635,7 +2635,7 @@
 | 82623 | buchloer | — | — | 583747 |
 | 82624 | buchloh | — | — | 276238 |
 | 82625 | buchläden | — | — | 80804 |
-| 82626 | buchmacher | — | — | 42104 |
+| 82626 | buchmacher | — | bandar | 42104 |
 | 82627 | buchmacherei | — | — | 378605 |
 | 82628 | buchmachern | — | — | 133597 |
 | 82629 | buchmachers | — | — | 340887 |
@@ -2701,9 +2701,9 @@
 | 82689 | buchrollen | — | — | 539820 |
 | 82690 | buchrucker | — | — | 532889 |
 | 82691 | buchrücken | — | — | 97425 |
-| 82692 | buchs | — | — | 18081 |
+| 82692 | buchs | — | kotak | 18081 |
 | 82693 | buchsammlung | — | — | 525705 |
-| 82694 | buchsbaum | — | — | 98824 |
+| 82694 | buchsbaum | — | kotak | 98824 |
 | 82695 | buchsbaumhecke | — | — | 606781 |
 | 82696 | buchsbaumhecken | — | — | 388597 |
 | 82697 | buchsbaumholz | — | — | 519041 |
@@ -2723,7 +2723,7 @@
 | 82711 | buchspenden | — | — | 388598 |
 | 82712 | buchst | — | — | 55600 |
 | 82713 | buchstab | — | — | 279900 |
-| 82714 | buchstabe | — | — | 12594 |
+| 82714 | buchstabe | — | huruf | 12594 |
 | 82715 | buchstaben | — | — | 3924 |
 | 82716 | buchstabencode | — | — | 519042 |
 | 82717 | buchstabendreher | — | — | 255511 |
@@ -2748,7 +2748,7 @@
 | 82736 | buchstabier | — | — | 242460 |
 | 82737 | buchstabieralphabet | — | — | 606782 |
 | 82738 | buchstabiere | — | — | 239298 |
-| 82739 | buchstabieren | — | — | 53995 |
+| 82739 | buchstabieren | — | mengeja | 53995 |
 | 82740 | buchstabiert | — | — | 84425 |
 | 82741 | buchstabiertafel | — | — | 498854 |
 | 82742 | buchstabierte | — | — | 319317 |
@@ -2873,7 +2873,7 @@
 | 82861 | buckau | — | — | 107891 |
 | 82862 | buckauer | — | — | 345436 |
 | 82863 | bucke | — | — | 378606 |
-| 82864 | buckel | — | — | 21779 |
+| 82864 | buckel | — | bungkuk | 21779 |
 | 82865 | buckelig | — | — | 340889 |
 | 82866 | buckelige | — | — | 291210 |
 | 82867 | buckeligen | — | — | 291211 |
@@ -3163,7 +3163,7 @@
 | 83151 | bufett | — | — | 512152 |
 | 83152 | buff | — | — | 46956 |
 | 83153 | buffa | — | — | 147253 |
-| 83154 | buffalo | — | — | 21418 |
+| 83154 | buffalo | — | kerbau | 21418 |
 | 83155 | buffalora | — | — | 532899 |
 | 83156 | buffalos | — | — | 188252 |
 | 83157 | buffen | — | — | 217985 |
@@ -3547,7 +3547,7 @@
 | 83535 | bumblebee | — | — | 122660 |
 | 83536 | bumbry | — | — | 426122 |
 | 83537 | bumbum | — | — | 236296 |
-| 83538 | bumerang | — | — | 50858 |
+| 83538 | bumerang | — | bumerang | 50858 |
 | 83539 | bumerangeffekt | — | — | 599147 |
 | 83540 | bumerangs | — | — | 236297 |
 | 83541 | bumi | — | — | 431767 |
@@ -4543,7 +4543,7 @@
 | 84531 | bunkeranlagen | — | — | 220925 |
 | 84532 | bunkerbau | — | — | 479547 |
 | 84533 | bunkermuseum | — | — | 368796 |
-| 84534 | bunkern | — | — | 40775 |
+| 84534 | bunkern | — | menimbun | 40775 |
 | 84535 | bunkers | — | — | 97426 |
 | 84536 | bunkert | — | — | 217991 |
 | 84537 | bunkerten | — | — | 599156 |
@@ -5223,7 +5223,7 @@
 | 85211 | burschel | — | — | 223998 |
 | 85212 | burschen | — | — | 11571 |
 | 85213 | burschenherrlichkeit | — | — | 547196 |
-| 85214 | burschenschaft | — | — | 27027 |
+| 85214 | burschenschaft | — | beasiswa | 27027 |
 | 85215 | burschenschaften | — | — | 46960 |
 | 85216 | burschenschafter | — | — | 52390 |
 | 85217 | burschenschaftern | — | — | 262135 |
@@ -5579,7 +5579,7 @@
 | 85567 | bussgewand | — | — | 606825 |
 | 85568 | bussgottesdienst | — | — | 473523 |
 | 85569 | busshuttle | — | — | 276252 |
-| 85570 | bussi | — | — | 48446 |
+| 85570 | bussi | — | ciuman | 48446 |
 | 85571 | bussigny | — | — | 449289 |
 | 85572 | bussiness | — | — | 532928 |
 | 85573 | bussinger | — | — | 512185 |
@@ -5693,7 +5693,7 @@
 | 85681 | butjadingen | — | — | 145298 |
 | 85682 | butjadinger | — | — | 498878 |
 | 85683 | butkus | — | — | 276254 |
-| 85684 | butler | — | — | 12188 |
+| 85684 | butler | — | pelayan | 12188 |
 | 85685 | butlern | — | — | 539849 |
 | 85686 | butlerow | — | — | 532930 |
 | 85687 | butlers | — | — | 78447 |
@@ -6287,7 +6287,7 @@
 | 86275 | bärig | — | — | 359317 |
 | 86276 | bärige | — | — | 539857 |
 | 86277 | bärigen | — | — | 568914 |
-| 86278 | bärin | — | — | 81961 |
+| 86278 | bärin | — | beruang | 81961 |
 | 86279 | bärinnen | — | — | 299022 |
 | 86280 | bärisch | — | — | 315133 |
 | 86281 | bärlach | — | — | 455200 |
@@ -6423,7 +6423,7 @@
 | 86411 | béziers | — | — | 201296 |
 | 86412 | bête | — | — | 206688 |
 | 86413 | bío | — | — | 443395 |
-| 86414 | bö | — | — | 70685 |
+| 86414 | bö | — | hembusan | 70685 |
 | 86415 | böb | — | — | 287493 |
 | 86416 | böbel | — | — | 354767 |
 | 86417 | böbing | — | — | 255526 |
@@ -6538,7 +6538,7 @@
 | 86526 | böhmes | — | — | 206689 |
 | 86527 | böhmi | — | — | 74948 |
 | 86528 | böhmig | — | — | 512196 |
-| 86529 | böhmisch | — | — | 55606 |
+| 86529 | böhmisch | — | ceko | 55606 |
 | 86530 | böhmische | — | — | 28845 |
 | 86531 | böhmischem | — | — | 302928 |
 | 86532 | böhmischen | — | — | 17145 |
@@ -6746,7 +6746,7 @@
 | 86734 | börsenkursen | — | — | 310999 |
 | 86735 | börsenkurses | — | — | 479584 |
 | 86736 | börsenkürzel | — | — | 561424 |
-| 86737 | börsenmakler | — | — | 96101 |
+| 86737 | börsenmakler | — | pialang | 96101 |
 | 86738 | börsenmaklern | — | — | 576244 |
 | 86739 | börsenmaklers | — | — | 327757 |
 | 86740 | börsenmarkt | — | — | 519087 |
@@ -7129,7 +7129,7 @@
 | 87117 | büeler | — | — | 306949 |
 | 87118 | büfett | — | — | 70687 |
 | 87119 | büfetts | — | — | 368818 |
-| 87120 | büffel | — | — | 33769 |
+| 87120 | büffel | — | kerbau | 33769 |
 | 87121 | büffelfleisch | — | — | 461211 |
 | 87122 | büffelherde | — | — | 299030 |
 | 87123 | büffelherden | — | — | 315138 |
@@ -7149,13 +7149,13 @@
 | 87137 | büffett | — | — | 532950 |
 | 87138 | büg | — | — | 554179 |
 | 87139 | büge | — | — | 283686 |
-| 87140 | bügel | — | — | 30260 |
+| 87140 | bügel | — | gantungan | 30260 |
 | 87141 | bügelbild | — | — | 291235 |
 | 87142 | bügelbilder | — | — | 287499 |
 | 87143 | bügelbrett | — | — | 112627 |
 | 87144 | bügelbretter | — | — | 568924 |
 | 87145 | bügele | — | — | 512203 |
-| 87146 | bügeleisen | — | — | 42799 |
+| 87146 | bügeleisen | — | setrika | 42799 |
 | 87147 | bügeleisens | — | — | 345466 |
 | 87148 | bügelfalte | — | — | 173539 |
 | 87149 | bügelfalten | — | — | 265612 |
@@ -7401,13 +7401,13 @@
 | 87389 | bümpliz | — | — | 157791 |
 | 87390 | bün | — | — | 269145 |
 | 87391 | bünau | — | — | 218013 |
-| 87392 | bündchen | — | — | 62734 |
+| 87392 | bündchen | — | manset | 62734 |
 | 87393 | bündchens | — | — | 532956 |
 | 87394 | bünde | — | — | 28387 |
-| 87395 | bündel | — | — | 20392 |
+| 87395 | bündel | — | bundel | 20392 |
 | 87396 | bündele | — | — | 512208 |
 | 87397 | bündelfunk | — | — | 364040 |
-| 87398 | bündeln | — | — | 20393 |
+| 87398 | bündeln | — | bundel | 20393 |
 | 87399 | bündelpfeiler | — | — | 606841 |
 | 87400 | bündels | — | — | 195923 |
 | 87401 | bündelt | — | — | 45496 |
@@ -7669,7 +7669,7 @@
 | 87657 | bürgerliche | — | — | 10017 |
 | 87658 | bürgerlichem | — | — | 59131 |
 | 87659 | bürgerlichen | — | — | 6738 |
-| 87660 | bürgerlicher | — | — | 28848 |
+| 87660 | bürgerlicher | — | jelata | 28848 |
 | 87661 | bürgerliches | — | — | 32220 |
 | 87662 | bürgerlichkeit | — | — | 97434 |
 | 87663 | bürgerliste | — | — | 68584 |
@@ -7805,7 +7805,7 @@
 | 87793 | bürgerstammtisch | — | — | 479592 |
 | 87794 | bürgerstand | — | — | 373637 |
 | 87795 | bürgerstatus | — | — | 473540 |
-| 87796 | bürgersteig | — | — | 22924 |
+| 87796 | bürgersteig | — | trotoar | 22924 |
 | 87797 | bürgersteige | — | — | 74952 |
 | 87798 | bürgersteigen | — | — | 117586 |
 | 87799 | bürgersteiges | — | — | 539879 |
@@ -7977,7 +7977,7 @@
 | 87965 | bürokram | — | — | 212239 |
 | 87966 | bürokrat | — | — | 117588 |
 | 87967 | bürokraten | — | — | 37790 |
-| 87968 | bürokratie | — | — | 12190 |
+| 87968 | bürokratie | — | birokrasi | 12190 |
 | 87969 | bürokratieabbau | — | — | 85632 |
 | 87970 | bürokratieabbaus | — | — | 606852 |
 | 87971 | bürokratieaufwand | — | — | 323571 |
@@ -8070,8 +8070,8 @@
 | 88058 | bürst | — | — | 606853 |
 | 88059 | bürstadt | — | — | 61807 |
 | 88060 | bürstchen | — | — | 498901 |
-| 88061 | bürste | — | — | 27926 |
-| 88062 | bürsten | — | — | 34869 |
+| 88061 | bürste | — | sikat | 27926 |
+| 88062 | bürsten | — | menyikat | 34869 |
 | 88063 | bürstenbinder | — | — | 332114 |
 | 88064 | bürstenfabrik | — | — | 539883 |
 | 88065 | bürstenhaarschnitt | — | — | 393712 |
@@ -8093,7 +8093,7 @@
 | 88081 | büsch | — | — | 114265 |
 | 88082 | büschdorf | — | — | 568936 |
 | 88083 | büsche | — | — | 27927 |
-| 88084 | büschel | — | — | 64641 |
+| 88084 | büschel | — | gugus | 64641 |
 | 88085 | büschelberger | — | — | 576259 |
 | 88086 | büschelig | — | — | 319355 |
 | 88087 | büscheln | — | — | 115940 |
@@ -8390,7 +8390,7 @@
 | 88378 | caeruleus | — | — | 383649 |
 | 88379 | caes | — | — | 242498 |
 | 88380 | caesalpinia | — | — | 467337 |
-| 88381 | caesar | — | — | 14428 |
+| 88381 | caesar | — | caesar | 14428 |
 | 88382 | caesar's | — | — | 269150 |
 | 88383 | caesare | — | — | 415010 |
 | 88384 | caesarea | — | — | 79604 |
@@ -8417,7 +8417,7 @@
 | 88405 | cafehaus | — | — | 532974 |
 | 88406 | cafer | — | — | 265618 |
 | 88407 | cafes | — | — | 54005 |
-| 88408 | cafeteria | — | — | 22548 |
+| 88408 | cafeteria | — | kantin | 22548 |
 | 88409 | cafeterias | — | — | 393715 |
 | 88410 | cafeterien | — | — | 287507 |
 | 88411 | cafeteros | — | — | 539889 |
@@ -9155,7 +9155,7 @@
 | 89143 | campin | — | — | 485973 |
 | 89144 | campina | — | — | 291249 |
 | 89145 | campinas | — | — | 178319 |
-| 89146 | camping | — | — | 20717 |
+| 89146 | camping | — | perkemahan | 20717 |
 | 89147 | campingausflug | — | — | 291250 |
 | 89148 | campingausrüstung | — | — | 206707 |
 | 89149 | campingbereich | — | — | 505368 |
@@ -9284,7 +9284,7 @@
 | 89272 | canaveral | — | — | 81964 |
 | 89273 | canavese | — | — | 547249 |
 | 89274 | canazei | — | — | 455228 |
-| 89275 | canberra | — | — | 63656 |
+| 89275 | canberra | — | canberra | 63656 |
 | 89276 | canby | — | — | 209458 |
 | 89277 | cancale | — | — | 315160 |
 | 89278 | cancan | — | — | 143281 |
@@ -9645,7 +9645,7 @@
 | 89633 | capaul | — | — | 388656 |
 | 89634 | capcom | — | — | 69649 |
 | 89635 | capdepera | — | — | 188277 |
-| 89636 | cape | — | — | 16281 |
+| 89636 | cape | — | tanjung | 16281 |
 | 89637 | capecitabin | — | — | 415021 |
 | 89638 | capek | — | — | 252172 |
 | 89639 | capel | — | — | 323582 |
@@ -9925,7 +9925,7 @@
 | 89913 | caraman | — | — | 498921 |
 | 89914 | caramba | — | — | 153539 |
 | 89915 | carambolage | — | — | 473555 |
-| 89916 | caramel | — | — | 88114 |
+| 89916 | caramel | — | karamel | 88114 |
 | 89917 | caramelle | — | — | 583849 |
 | 89918 | caramello | — | — | 505381 |
 | 89919 | caran | — | — | 299055 |
@@ -10115,7 +10115,7 @@
 | 90103 | carga | — | — | 554209 |
 | 90104 | cargill | — | — | 143285 |
 | 90105 | carglass | — | — | 109512 |
-| 90106 | cargo | — | — | 24101 |
+| 90106 | cargo | — | kargo | 24101 |
 | 90107 | cargobike | — | — | 473559 |
 | 90108 | cargobikes | — | — | 576288 |
 | 90109 | cargobull | — | — | 306970 |
@@ -11696,7 +11696,7 @@
 | 91684 | cellisten | — | — | 83212 |
 | 91685 | cellistin | — | — | 92028 |
 | 91686 | cellitinnen | — | — | 220966 |
-| 91687 | cello | — | — | 19397 |
+| 91687 | cello | — | selo | 19397 |
 | 91688 | cellobiose | — | — | 492410 |
 | 91689 | cellobogen | — | — | 561502 |
 | 91690 | cellokonzert | — | — | 155675 |
@@ -11732,7 +11732,7 @@
 | 91720 | cels | — | — | 291269 |
 | 91721 | celsa | — | — | 368857 |
 | 91722 | celsi | — | — | 479629 |
-| 91723 | celsius | — | — | 10389 |
+| 91723 | celsius | — | celsius | 10389 |
 | 91724 | celso | — | — | 188283 |
 | 91725 | celsum | — | — | 583883 |
 | 91726 | celsus | — | — | 139349 |
@@ -12347,7 +12347,7 @@
 | 92335 | chakers | — | — | 393747 |
 | 92336 | chako | — | — | 404211 |
 | 92337 | chakotay | — | — | 332146 |
-| 92338 | chakra | — | — | 81970 |
+| 92338 | chakra | — | cakra | 81970 |
 | 92339 | chakrabarti | — | — | 359361 |
 | 92340 | chakrabarty | — | — | 492416 |
 | 92341 | chakraborty | — | — | 426212 |
@@ -12474,8 +12474,8 @@
 | 92462 | chamounix | — | — | 583899 |
 | 92463 | champ | — | — | 24513 |
 | 92464 | champa | — | — | 279956 |
-| 92465 | champagne | — | — | 33774 |
-| 92466 | champagner | — | — | 13037 |
+| 92465 | champagne | — | sampanye | 33774 |
+| 92466 | champagner | — | sampanye | 13037 |
 | 92467 | champagnerempfang | — | — | 591636 |
 | 92468 | champagnerflasche | — | — | 203945 |
 | 92469 | champagnerflaschen | — | — | 279957 |
@@ -12517,7 +12517,7 @@
 | 92505 | chamrousse | — | — | 539934 |
 | 92506 | chams | — | — | 350066 |
 | 92507 | chamsin | — | — | 461275 |
-| 92508 | chamäleon | — | — | 46964 |
+| 92508 | chamäleon | — | bunglon | 46964 |
 | 92509 | chamäleons | — | — | 101782 |
 | 92510 | chan | — | — | 12401 |
 | 92511 | chan's | — | — | 547290 |
@@ -12672,7 +12672,7 @@
 | 92660 | chaoten | — | — | 32736 |
 | 92661 | chaotic | — | — | 224045 |
 | 92662 | chaotin | — | — | 449364 |
-| 92663 | chaotisch | — | — | 19398 |
+| 92663 | chaotisch | — | berantakan | 19398 |
 | 92664 | chaotische | — | — | 37796 |
 | 92665 | chaotischem | — | — | 393751 |
 | 92666 | chaotischen | — | — | 32737 |
@@ -12788,7 +12788,7 @@
 | 92776 | charakteristik | — | — | 33775 |
 | 92777 | charakteristika | — | — | 36021 |
 | 92778 | charakteristiken | — | — | 84443 |
-| 92779 | charakteristikum | — | — | 66608 |
+| 92779 | charakteristikum | — | fitur | 66608 |
 | 92780 | charakteristisch | — | — | 14975 |
 | 92781 | charakteristische | — | — | 18739 |
 | 92782 | charakteristischem | — | — | 180716 |
@@ -12921,7 +12921,7 @@
 | 92909 | chariots | — | — | 378684 |
 | 92910 | charis | — | — | 151434 |
 | 92911 | charisius | — | — | 193342 |
-| 92912 | charisma | — | — | 24908 |
+| 92912 | charisma | — | karisma | 24908 |
 | 92913 | charismas | — | — | 262177 |
 | 92914 | charismatiker | — | — | 212265 |
 | 92915 | charismatisch | — | — | 61817 |
@@ -12942,7 +12942,7 @@
 | 92930 | charities | — | — | 258838 |
 | 92931 | chariton | — | — | 368863 |
 | 92932 | charitonow | — | — | 505418 |
-| 92933 | charity | — | — | 20719 |
+| 92933 | charity | — | amal | 20719 |
 | 92934 | charité | — | — | 20071 |
 | 92935 | charivari | — | — | 103329 |
 | 92936 | charkiv | — | — | 576321 |
@@ -13006,7 +13006,7 @@
 | 92994 | charlène | — | — | 201325 |
 | 92995 | charm | — | — | 53224 |
 | 92996 | charmaine | — | — | 190858 |
-| 92997 | charmant | — | — | 13717 |
+| 92997 | charmant | — | cantik | 13717 |
 | 92998 | charmante | — | — | 30765 |
 | 92999 | charmantem | — | — | 265646 |
 | 93000 | charmanten | — | — | 36022 |
@@ -13147,7 +13147,7 @@
 | 93135 | chassidischen | — | — | 193346 |
 | 93136 | chassidischer | — | — | 467391 |
 | 93137 | chassidismus | — | — | 198595 |
-| 93138 | chassis | — | — | 33776 |
+| 93138 | chassis | — | sasis | 33776 |
 | 93139 | chassot | — | — | 383687 |
 | 93140 | chassé | — | — | 420589 |
 | 93141 | chastain | — | — | 157805 |
@@ -13198,7 +13198,7 @@
 | 93186 | chatroulette | — | — | 126296 |
 | 93187 | chaträume | — | — | 302976 |
 | 93188 | chaträumen | — | — | 340976 |
-| 93189 | chats | — | — | 17785 |
+| 93189 | chats | — | kucing | 17785 |
 | 93190 | chatschaturjan | — | — | 295180 |
 | 93191 | chatsecure | — | — | 554247 |
 | 93192 | chatsworth | — | — | 166699 |
@@ -13317,7 +13317,7 @@
 | 93305 | cheap | — | — | 65623 |
 | 93306 | cheaper | — | — | 224051 |
 | 93307 | cheapside | — | — | 599254 |
-| 93308 | cheat | — | — | 56482 |
+| 93308 | cheat | — | selingkuh | 56482 |
 | 93309 | cheatday | — | — | 359369 |
 | 93310 | cheated | — | — | 479653 |
 | 93311 | cheaten | — | — | 109518 |
@@ -13677,7 +13677,7 @@
 | 93665 | chemotherapeutikum | — | — | 332160 |
 | 93666 | chemotherapeutische | — | — | 561527 |
 | 93667 | chemotherapeutischen | — | — | 486032 |
-| 93668 | chemotherapie | — | — | 23329 |
+| 93668 | chemotherapie | — | kemoterapi | 23329 |
 | 93669 | chemotherapien | — | — | 164377 |
 | 93670 | chemotherapy | — | — | 302980 |
 | 93671 | chempark | — | — | 188285 |
@@ -13859,7 +13859,7 @@
 | 93847 | cheyres | — | — | 354823 |
 | 93848 | chez | — | — | 39545 |
 | 93849 | chhattisgarh | — | — | 299081 |
-| 93850 | chi | — | — | 13942 |
+| 93850 | chi | — | qi | 13942 |
 | 93851 | chia | — | — | 49264 |
 | 93852 | chiado | — | — | 420597 |
 | 93853 | chiaki | — | — | 201328 |
@@ -14132,7 +14132,7 @@
 | 94120 | chinaschilf | — | — | 409571 |
 | 94121 | chinaseuche | — | — | 591662 |
 | 94122 | chinaski | — | — | 568995 |
-| 94123 | chinatown | — | — | 50078 |
+| 94123 | chinatown | — | pecinan | 50078 |
 | 94124 | chinatowns | — | — | 323609 |
 | 94125 | chincha | — | — | 519170 |
 | 94126 | chinchilla | — | — | 107919 |
@@ -14350,7 +14350,7 @@
 | 94338 | chlodwigs | — | — | 227059 |
 | 94339 | chloe | — | — | 28392 |
 | 94340 | chloes | — | — | 262182 |
-| 94341 | chlor | — | — | 22150 |
+| 94341 | chlor | — | klorin | 22150 |
 | 94342 | chlorakne | — | — | 498966 |
 | 94343 | chloralhydrat | — | — | 255579 |
 | 94344 | chlorambucil | — | — | 449386 |
@@ -14380,7 +14380,7 @@
 | 94368 | chlorhexidin | — | — | 306997 |
 | 94369 | chlorhuhn | — | — | 193354 |
 | 94370 | chlorhühnchen | — | — | 131764 |
-| 94371 | chlorid | — | — | 45503 |
+| 94371 | chlorid | — | klorida | 45503 |
 | 94372 | chloride | — | — | 162211 |
 | 94373 | chloriden | — | — | 340987 |
 | 94374 | chloridgehalt | — | — | 561544 |
@@ -14455,7 +14455,7 @@
 | 94443 | chocobo | — | — | 245676 |
 | 94444 | chocolade | — | — | 265655 |
 | 94445 | chocoladen | — | — | 505430 |
-| 94446 | chocolat | — | — | 66611 |
+| 94446 | chocolat | — | coklat | 66611 |
 | 94447 | chocolate | — | — | 34325 |
 | 94448 | chocolaterie | — | — | 224055 |
 | 94449 | chocolates | — | — | 461293 |
@@ -14650,7 +14650,7 @@
 | 94638 | choreo | — | — | 101789 |
 | 94639 | choreograf | — | — | 76104 |
 | 94640 | choreografen | — | — | 93305 |
-| 94641 | choreografie | — | — | 38970 |
+| 94641 | choreografie | — | koreografi | 38970 |
 | 94642 | choreografien | — | — | 77297 |
 | 94643 | choreografieren | — | — | 409578 |
 | 94644 | choreografiert | — | — | 178338 |
@@ -14663,7 +14663,7 @@
 | 94651 | choreografischen | — | — | 299086 |
 | 94652 | choreograph | — | — | 85650 |
 | 94653 | choreographen | — | — | 100304 |
-| 94654 | choreographie | — | — | 26192 |
+| 94654 | choreographie | — | koreografi | 26192 |
 | 94655 | choreographien | — | — | 84445 |
 | 94656 | choreographieren | — | — | 415059 |
 | 94657 | choreographiert | — | — | 178339 |
@@ -15001,7 +15001,7 @@
 | 94989 | christis | — | — | 473612 |
 | 94990 | christkatholische | — | — | 398938 |
 | 94991 | christkatholischen | — | — | 269192 |
-| 94992 | christkind | — | — | 33777 |
+| 94992 | christkind | — | sinterklas | 33777 |
 | 94993 | christkindchen | — | — | 486045 |
 | 94994 | christkinder | — | — | 492444 |
 | 94995 | christkindes | — | — | 340993 |
@@ -15165,7 +15165,7 @@
 | 95153 | chromolithographie | — | — | 455290 |
 | 95154 | chromophor | — | — | 332172 |
 | 95155 | chromophore | — | — | 467421 |
-| 95156 | chromosom | — | — | 41443 |
+| 95156 | chromosom | — | kromosom | 41443 |
 | 95157 | chromosomal | — | — | 233137 |
 | 95158 | chromosomale | — | — | 206735 |
 | 95159 | chromosomalen | — | — | 230025 |
@@ -15208,7 +15208,7 @@
 | 95196 | chroniker | — | — | 415067 |
 | 95197 | chronique | — | — | 131766 |
 | 95198 | chroniques | — | — | 233138 |
-| 95199 | chronisch | — | — | 14203 |
+| 95199 | chronisch | — | kronis | 14203 |
 | 95200 | chronische | — | — | 14976 |
 | 95201 | chronischem | — | — | 80825 |
 | 95202 | chronischen | — | — | 14429 |
@@ -15232,10 +15232,10 @@
 | 95220 | chronographie | — | — | 498978 |
 | 95221 | chronologia | — | — | 512290 |
 | 95222 | chronological | — | — | 354825 |
-| 95223 | chronologie | — | — | 21428 |
+| 95223 | chronologie | — | kronologi | 21428 |
 | 95224 | chronologien | — | — | 311071 |
 | 95225 | chronologique | — | — | 388699 |
-| 95226 | chronologisch | — | — | 23725 |
+| 95226 | chronologisch | — | kronologis | 23725 |
 | 95227 | chronologische | — | — | 50079 |
 | 95228 | chronologischen | — | — | 68595 |
 | 95229 | chronologischer | — | — | 52402 |
@@ -15510,7 +15510,7 @@
 | 95498 | cicek | — | — | 461308 |
 | 95499 | cicely | — | — | 269195 |
 | 95500 | cicer | — | — | 350087 |
-| 95501 | cicero | — | — | 16562 |
+| 95501 | cicero | — | cicero | 16562 |
 | 95502 | cicerone | — | — | 153561 |
 | 95503 | ciceronis | — | — | 220985 |
 | 95504 | ciceros | — | — | 79620 |
@@ -16334,7 +16334,7 @@
 | 96322 | claytons | — | — | 302998 |
 | 96323 | cle | — | — | 168962 |
 | 96324 | clea | — | — | 104807 |
-| 96325 | clean | — | — | 14713 |
+| 96325 | clean | — | bersih | 14713 |
 | 96326 | cleander | — | — | 393773 |
 | 96327 | cleane | — | — | 443496 |
 | 96328 | cleanen | — | — | 218055 |
@@ -16351,7 +16351,7 @@
 | 96339 | clearasil | — | — | 201334 |
 | 96340 | cleared | — | — | 291302 |
 | 96341 | clearer | — | — | 498991 |
-| 96342 | clearing | — | — | 65630 |
+| 96342 | clearing | — | kliring | 65630 |
 | 96343 | clearinghouse | — | — | 315204 |
 | 96344 | clearings | — | — | 606963 |
 | 96345 | clearingstelle | — | — | 143302 |
@@ -16721,7 +16721,7 @@
 | 96709 | clovis | — | — | 103345 |
 | 96710 | clow | — | — | 512307 |
 | 96711 | clowes | — | — | 269199 |
-| 96712 | clown | — | — | 11362 |
+| 96712 | clown | — | badut | 11362 |
 | 96713 | clowndoctors | — | — | 554284 |
 | 96714 | clownerie | — | — | 171224 |
 | 96715 | clownerien | — | — | 455301 |
@@ -16832,7 +16832,7 @@
 | 96820 | clusium | — | — | 561577 |
 | 96821 | clusius | — | — | 215175 |
 | 96822 | cluss | — | — | 212291 |
-| 96823 | cluster | — | — | 20401 |
+| 96823 | cluster | — | gugus | 20401 |
 | 96824 | clusteranalyse | — | — | 218059 |
 | 96825 | clusterbildung | — | — | 364104 |
 | 96826 | clusterbomben | — | — | 443503 |
@@ -17069,7 +17069,7 @@
 | 97057 | cocks | — | — | 94693 |
 | 97058 | cocksucker | — | — | 492472 |
 | 97059 | cocksucking | — | — | 455305 |
-| 97060 | cocktail | — | — | 13487 |
+| 97060 | cocktail | — | koktail | 13487 |
 | 97061 | cocktailabend | — | — | 547344 |
 | 97062 | cocktailbar | — | — | 80831 |
 | 97063 | cocktailbars | — | — | 383722 |
@@ -17252,7 +17252,7 @@
 | 97240 | coffeehouse | — | — | 505462 |
 | 97241 | coffeeshop | — | — | 81977 |
 | 97242 | coffeeshops | — | — | 122704 |
-| 97243 | coffein | — | — | 77302 |
+| 97243 | coffein | — | kafein | 77302 |
 | 97244 | coffey | — | — | 115968 |
 | 97245 | coffin | — | — | 124495 |
 | 97246 | coffman | — | — | 303000 |
@@ -17553,7 +17553,7 @@
 | 97541 | collider | — | — | 171227 |
 | 97542 | collie | — | — | 63660 |
 | 97543 | collien | — | — | 198608 |
-| 97544 | collier | — | — | 37165 |
+| 97544 | collier | — | kalung | 37165 |
 | 97545 | collier's | — | — | 359405 |
 | 97546 | colliers | — | — | 128047 |
 | 97547 | colliery | — | — | 398957 |
@@ -17826,7 +17826,7 @@
 | 97814 | combines | — | — | 404257 |
 | 97815 | combining | — | — | 255598 |
 | 97816 | combino | — | — | 368894 |
-| 97817 | combo | — | — | 22151 |
+| 97817 | combo | — | grup | 22151 |
 | 97818 | comboni | — | — | 258858 |
 | 97819 | combos | — | — | 106407 |
 | 97820 | combourg | — | — | 512325 |
@@ -18285,7 +18285,7 @@
 | 98273 | complexes | — | — | 173576 |
 | 98274 | complexity | — | — | 133642 |
 | 98275 | complexo | — | — | 327856 |
-| 98276 | compliance | — | — | 25753 |
+| 98276 | compliance | — | kepatuhan | 25753 |
 | 98277 | compliant | — | — | 319427 |
 | 98278 | complicated | — | — | 124497 |
 | 98279 | complication | — | — | 299104 |
@@ -19818,7 +19818,7 @@
 | 99806 | copien | — | — | 492501 |
 | 99807 | copier | — | — | 437706 |
 | 99808 | copies | — | — | 183228 |
-| 99809 | copilot | — | — | 78471 |
+| 99809 | copilot | — | kopilot | 78471 |
 | 99810 | copiloten | — | — | 137498 |
 | 99811 | copilotin | — | — | 437707 |
 | 99812 | coping | — | — | 109537 |

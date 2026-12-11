@@ -70,7 +70,7 @@
 | 400058 | pfadenhauer | — | — | 274457 |
 | 400059 | pfades | — | — | 88738 |
 | 400060 | pfadfinden | — | — | 412351 |
-| 400061 | pfadfinder | — | — | 20534 |
+| 400061 | pfadfinder | — | pramuka | 20534 |
 | 400062 | pfadfinderarbeit | — | — | 406875 |
 | 400063 | pfadfinderbewegung | — | — | 274458 |
 | 400064 | pfadfinderbund | — | — | 401575 |
@@ -225,7 +225,7 @@
 | 400213 | pfandweise | — | — | 317307 |
 | 400214 | pfann | — | — | 222515 |
 | 400215 | pfannberg | — | — | 452260 |
-| 400216 | pfanne | — | — | 10306 |
+| 400216 | pfanne | — | pan | 10306 |
 | 400217 | pfannekuchen | — | — | 228515 |
 | 400218 | pfannen | — | — | 32974 |
 | 400219 | pfannenberg | — | — | 250540 |
@@ -279,7 +279,7 @@
 | 400267 | pfarrdienst | — | — | 247243 |
 | 400268 | pfarrdorf | — | — | 161026 |
 | 400269 | pfarre | — | — | 31948 |
-| 400270 | pfarrei | — | — | 14058 |
+| 400270 | pfarrei | — | paroki | 14058 |
 | 400271 | pfarreien | — | — | 30492 |
 | 400272 | pfarreiengemeinschaft | — | — | 70147 |
 | 400273 | pfarreiengemeinschaften | — | — | 428957 |
@@ -763,7 +763,7 @@
 | 400751 | pfifferlinge | — | — | 110265 |
 | 400752 | pfifferlingen | — | — | 163294 |
 | 400753 | pfiffi | — | — | 495686 |
-| 400754 | pfiffig | — | — | 56898 |
+| 400754 | pfiffig | — | lihai | 56898 |
 | 400755 | pfiffige | — | — | 75474 |
 | 400756 | pfiffigen | — | — | 101022 |
 | 400757 | pfiffiger | — | — | 130832 |
@@ -854,7 +854,7 @@
 | 400842 | pfizer | — | — | 35716 |
 | 400843 | pfizers | — | — | 508879 |
 | 400844 | pflag | — | — | 366430 |
-| 400845 | pflanz | — | — | 85016 |
+| 400845 | pflanz | — | tumbuhan | 85016 |
 | 400846 | pflanzabstand | — | — | 557842 |
 | 400847 | pflanzaktion | — | — | 177149 |
 | 400848 | pflanzaktionen | — | — | 476583 |
@@ -1057,7 +1057,7 @@
 | 401045 | pflanzkübel | — | — | 192110 |
 | 401046 | pflanzkübeln | — | — | 391250 |
 | 401047 | pflanzl | — | — | 376207 |
-| 401048 | pflanzlich | — | — | 59582 |
+| 401048 | pflanzlich | — | herbal | 59582 |
 | 401049 | pflanzliche | — | — | 25531 |
 | 401050 | pflanzlichem | — | — | 136473 |
 | 401051 | pflanzlichen | — | — | 25532 |
@@ -1556,7 +1556,7 @@
 | 401544 | pflieger | — | — | 189578 |
 | 401545 | pflimlin | — | — | 543618 |
 | 401546 | pflitsch | — | — | 334326 |
-| 401547 | pflock | — | — | 93968 |
+| 401547 | pflock | — | hub | 93968 |
 | 401548 | pflog | — | — | 434753 |
 | 401549 | pflug | — | — | 32459 |
 | 401550 | pflugbeil | — | — | 208082 |
@@ -1813,7 +1813,7 @@
 | 401801 | phallische | — | — | 260500 |
 | 401802 | phallischen | — | — | 270930 |
 | 401803 | phalloides | — | — | 529518 |
-| 401804 | phallus | — | — | 58650 |
+| 401804 | phallus | — | lingga | 58650 |
 | 401805 | phallussymbol | — | — | 219474 |
 | 401806 | pham | — | — | 128971 |
 | 401807 | phan | — | — | 104054 |
@@ -1826,7 +1826,7 @@
 | 401814 | phanpy | — | — | 515742 |
 | 401815 | phantasia | — | — | 216543 |
 | 401816 | phantasialand | — | — | 87456 |
-| 401817 | phantasie | — | — | 10667 |
+| 401817 | phantasie | — | fantasi | 10667 |
 | 401818 | phantasiebild | — | — | 595496 |
 | 401819 | phantasiegebilde | — | — | 423414 |
 | 401820 | phantasiegestalten | — | — | 580035 |
@@ -1850,7 +1850,7 @@
 | 401838 | phantasiert | — | — | 108713 |
 | 401839 | phantasierte | — | — | 343286 |
 | 401840 | phantasiestücke | — | — | 550762 |
-| 401841 | phantasievoll | — | — | 98155 |
+| 401841 | phantasievoll | — | fantastis | 98155 |
 | 401842 | phantasievolle | — | — | 69125 |
 | 401843 | phantasievollen | — | — | 102530 |
 | 401844 | phantasievoller | — | — | 208087 |
@@ -1872,7 +1872,7 @@
 | 401860 | phantasterei | — | — | 325713 |
 | 401861 | phantastereien | — | — | 189580 |
 | 401862 | phantastica | — | — | 543624 |
-| 401863 | phantastik | — | — | 69126 |
+| 401863 | phantastik | — | fantasi | 69126 |
 | 401864 | phantastisch | — | — | 31950 |
 | 401865 | phantastische | — | — | 25963 |
 | 401866 | phantastischem | — | — | 228524 |
@@ -1900,7 +1900,7 @@
 | 401888 | phantásien | — | — | 489198 |
 | 401889 | phaon | — | — | 396290 |
 | 401890 | phar | — | — | 361712 |
-| 401891 | pharao | — | — | 22735 |
+| 401891 | pharao | — | firaun | 22735 |
 | 401892 | pharaoh | — | — | 163300 |
 | 401893 | pharaoh's | — | — | 603058 |
 | 401894 | pharaohs | — | — | 208088 |
@@ -1917,7 +1917,7 @@
 | 401905 | phare | — | — | 213673 |
 | 401906 | pharell | — | — | 253868 |
 | 401907 | phares | — | — | 446348 |
-| 401908 | pharisäer | — | — | 60463 |
+| 401908 | pharisäer | — | farisi | 60463 |
 | 401909 | pharisäern | — | — | 208089 |
 | 401910 | pharisäers | — | — | 401582 |
 | 401911 | pharisäertum | — | — | 458237 |
@@ -2000,7 +2000,7 @@
 | 401988 | pharmazeutischen | — | — | 34572 |
 | 401989 | pharmazeutischer | — | — | 102531 |
 | 401990 | pharmazeutisches | — | — | 181922 |
-| 401991 | pharmazie | — | — | 31951 |
+| 401991 | pharmazie | — | farmasi | 31951 |
 | 401992 | pharmaziegeschichte | — | — | 543627 |
 | 401993 | pharmaziestudenten | — | — | 522476 |
 | 401994 | pharmaziestudium | — | — | 325714 |
@@ -2641,7 +2641,7 @@
 | 402629 | photoshop | — | — | 15102 |
 | 402630 | photoshoppen | — | — | 163304 |
 | 402631 | photosphäre | — | — | 210831 |
-| 402632 | photosynthese | — | — | 43132 |
+| 402632 | photosynthese | — | fotosintesis | 43132 |
 | 402633 | photosynthesis | — | — | 440589 |
 | 402634 | photosynthetisch | — | — | 428978 |
 | 402635 | photosynthetische | — | — | 464321 |
@@ -2820,7 +2820,7 @@
 | 402808 | physiological | — | — | 172382 |
 | 402809 | physiologie | — | — | 20535 |
 | 402810 | physiologique | — | — | 610764 |
-| 402811 | physiologisch | — | — | 57780 |
+| 402811 | physiologisch | — | fisiologis | 57780 |
 | 402812 | physiologische | — | — | 35133 |
 | 402813 | physiologischem | — | — | 489209 |
 | 402814 | physiologischen | — | — | 34573 |
@@ -2838,7 +2838,7 @@
 | 402826 | physiotherapeutische | — | — | 152469 |
 | 402827 | physiotherapeutischen | — | — | 216550 |
 | 402828 | physiotherapeutischer | — | — | 406901 |
-| 402829 | physiotherapie | — | — | 30495 |
+| 402829 | physiotherapie | — | fisioterapi | 30495 |
 | 402830 | physiotherapiepraxis | — | — | 289415 |
 | 402831 | physiotherapieschule | — | — | 543641 |
 | 402832 | physique | — | — | 92665 |
@@ -2880,7 +2880,7 @@
 | 402868 | phänome | — | — | 470556 |
 | 402869 | phänomen | — | fenomena | 4692 |
 | 402870 | phänomena | — | — | 587838 |
-| 402871 | phänomenal | — | — | 36291 |
+| 402871 | phänomenal | — | fenomenal | 36291 |
 | 402872 | phänomenale | — | — | 80197 |
 | 402873 | phänomenalem | — | — | 495705 |
 | 402874 | phänomenalen | — | — | 72271 |
@@ -2959,7 +2959,7 @@
 | 402947 | pianistischen | — | — | 219480 |
 | 402948 | pianistischer | — | — | 412378 |
 | 402949 | pianistisches | — | — | 565289 |
-| 402950 | piano | — | — | 12082 |
+| 402950 | piano | — | piano | 12082 |
 | 402951 | pianobar | — | — | 386171 |
 | 402952 | pianobegleitung | — | — | 587840 |
 | 402953 | pianoforte | — | — | 62245 |
@@ -3141,7 +3141,7 @@
 | 403129 | pickt | — | — | 81346 |
 | 403130 | pickte | — | — | 216553 |
 | 403131 | pickten | — | — | 260504 |
-| 403132 | pickup | — | — | 28610 |
+| 403132 | pickup | — | pikap | 28610 |
 | 403133 | pickups | — | — | 95382 |
 | 403134 | pickwick | — | — | 125377 |
 | 403135 | pickwickier | — | — | 325721 |
@@ -3308,7 +3308,7 @@
 | 403296 | piepte | — | — | 297133 |
 | 403297 | piepton | — | — | 148341 |
 | 403298 | pieptöne | — | — | 376221 |
-| 403299 | pier | — | — | 19559 |
+| 403299 | pier | — | dermaga | 19559 |
 | 403300 | piera | — | — | 343298 |
 | 403301 | pierangelo | — | — | 619038 |
 | 403302 | pierbach | — | — | 434773 |
@@ -3519,7 +3519,7 @@
 | 403507 | piii | — | — | 565297 |
 | 403508 | piis | — | — | 391273 |
 | 403509 | pijper | — | — | 391274 |
-| 403510 | pik | — | — | 41094 |
+| 403510 | pik | — | sekop | 41094 |
 | 403511 | pika | — | — | 148343 |
 | 403512 | pikachu | — | — | 34574 |
 | 403513 | pikachus | — | — | 357089 |
@@ -3692,7 +3692,7 @@
 | 403680 | pillbox | — | — | 313126 |
 | 403681 | pille | — | — | 9393 |
 | 403682 | pillemann | — | — | 446360 |
-| 403683 | pillen | — | — | 13828 |
+| 403683 | pillen | — | ekstasi | 13828 |
 | 403684 | pillendose | — | — | 401597 |
 | 403685 | pillendreher | — | — | 274481 |
 | 403686 | pillenform | — | — | 278080 |
@@ -3965,7 +3965,7 @@
 | 403953 | pingarten | — | — | 595519 |
 | 403954 | pinge | — | — | 240935 |
 | 403955 | pingel | — | — | 134591 |
-| 403956 | pingelig | — | — | 56045 |
+| 403956 | pingelig | — | rewel | 56045 |
 | 403957 | pingelige | — | — | 396309 |
 | 403958 | pingeligen | — | — | 376228 |
 | 403959 | pingeliger | — | — | 343300 |
@@ -4021,7 +4021,7 @@
 | 404009 | pinke | — | — | 43135 |
 | 404010 | pinkel | — | — | 57783 |
 | 404011 | pinkelbecken | — | — | 595520 |
-| 404012 | pinkeln | — | — | 15104 |
+| 404012 | pinkeln | — | kencing | 15104 |
 | 404013 | pinkelnde | — | — | 343301 |
 | 404014 | pinkelnden | — | — | 619054 |
 | 404015 | pinkelpause | — | — | 125382 |
@@ -4085,7 +4085,7 @@
 | 404073 | pinnwände | — | — | 216562 |
 | 404074 | pinnwänden | — | — | 371244 |
 | 404075 | pino | — | — | 49672 |
-| 404076 | pinocchio | — | — | 41769 |
+| 404076 | pinocchio | — | pinokio | 41769 |
 | 404077 | pinocchios | — | — | 317337 |
 | 404078 | pinoccio | — | — | 495723 |
 | 404079 | pinochet | — | — | 58656 |
@@ -4251,7 +4251,7 @@
 | 404239 | pipette | — | — | 95386 |
 | 404240 | pipetten | — | — | 154604 |
 | 404241 | pipettieren | — | — | 489235 |
-| 404242 | pipi | — | — | 26821 |
+| 404242 | pipi | — | pipis | 26821 |
 | 404243 | pipiens | — | — | 366464 |
 | 404244 | pipifax | — | — | 228532 |
 | 404245 | pipilotti | — | — | 352439 |
@@ -4278,7 +4278,7 @@
 | 404266 | pippins | — | — | 165518 |
 | 404267 | pippis | — | — | 386181 |
 | 404268 | pippo | — | — | 134592 |
-| 404269 | pips | — | — | 83819 |
+| 404269 | pips | — | biji | 83819 |
 | 404270 | pipsi | — | — | 595526 |
 | 404271 | pique | — | — | 101026 |
 | 404272 | piquer | — | — | 603085 |
@@ -4343,7 +4343,7 @@
 | 404331 | piratensender | — | — | 199952 |
 | 404332 | piratentum | — | — | 550788 |
 | 404333 | piratenüberfälle | — | — | 619056 |
-| 404334 | piraterie | — | — | 40452 |
+| 404334 | piraterie | — | pembajakan | 40452 |
 | 404335 | pirates | — | — | 38074 |
 | 404336 | pirath | — | — | 572641 |
 | 404337 | piratin | — | — | 102539 |
@@ -4490,10 +4490,10 @@
 | 404478 | pissa | — | — | 412393 |
 | 404479 | pissarro | — | — | 150395 |
 | 404480 | pissarros | — | — | 565314 |
-| 404481 | pisse | — | — | 23520 |
+| 404481 | pisse | — | pipis | 23520 |
 | 404482 | pissecker | — | — | 502253 |
 | 404483 | pissed | — | — | 107146 |
-| 404484 | pissen | — | — | 16134 |
+| 404484 | pissen | — | kencing | 16134 |
 | 404485 | pisser | — | — | 32463 |
 | 404486 | pissern | — | — | 412394 |
 | 404487 | pissfotze | — | — | 595529 |
@@ -4801,7 +4801,7 @@
 | 404789 | pjatigorsk | — | — | 285663 |
 | 404790 | pjler | — | — | 278085 |
 | 404791 | pjotr | — | — | 59587 |
-| 404792 | pjöngjang | — | — | 41770 |
+| 404792 | pjöngjang | — | pyongyang | 41770 |
 | 404793 | pjöngjangs | — | — | 343307 |
 | 404794 | pka | — | — | 174733 |
 | 404795 | pke | — | — | 181932 |
@@ -5134,7 +5134,7 @@
 | 405122 | planitzer | — | — | 386195 |
 | 405123 | plank | — | — | 55191 |
 | 405124 | plankammer | — | — | 565317 |
-| 405125 | planke | — | — | 82575 |
+| 405125 | planke | — | papan | 82575 |
 | 405126 | planken | — | — | 48068 |
 | 405127 | plankenfels | — | — | 515780 |
 | 405128 | plankenhorn | — | — | 508923 |
@@ -5148,7 +5148,7 @@
 | 405136 | planks | — | — | 352449 |
 | 405137 | plankstadt | — | — | 179539 |
 | 405138 | plankstetten | — | — | 199954 |
-| 405139 | plankton | — | — | 48864 |
+| 405139 | plankton | — | plankton | 48864 |
 | 405140 | planktonische | — | — | 452314 |
 | 405141 | planktonischen | — | — | 352450 |
 | 405142 | planktons | — | — | 343313 |
@@ -5204,7 +5204,7 @@
 | 405192 | plant | — | — | 4115 |
 | 405193 | planta | — | — | 81349 |
 | 405194 | plantae | — | — | 240940 |
-| 405195 | plantage | — | — | 29054 |
+| 405195 | plantage | — | perkebunan | 29054 |
 | 405196 | plantagen | — | — | 34046 |
 | 405197 | plantagenarbeiter | — | — | 301105 |
 | 405198 | plantagenbesitzer | — | — | 144262 |
@@ -5919,7 +5919,7 @@
 | 405907 | platzhoff | — | — | 357117 |
 | 405908 | platzhälfte | — | — | 423453 |
 | 405909 | platziere | — | — | 96762 |
-| 405910 | platzieren | — | — | 12276 |
+| 405910 | platzieren | — | menempatkan | 12276 |
 | 405911 | platzierst | — | — | 247270 |
 | 405912 | platziert | — | — | 9226 |
 | 405913 | platzierte | — | — | 25965 |
@@ -6245,7 +6245,7 @@
 | 406233 | plenardebatte | — | — | 285674 |
 | 406234 | plenardebatten | — | — | 386210 |
 | 406235 | plenarprotokoll | — | — | 293239 |
-| 406236 | plenarsaal | — | — | 55192 |
+| 406236 | plenarsaal | — | dewan | 55192 |
 | 406237 | plenarsaals | — | — | 289440 |
 | 406238 | plenarsitzung | — | — | 66113 |
 | 406239 | plenarsitzungen | — | — | 123630 |
@@ -6467,7 +6467,7 @@
 | 406455 | plosiv | — | — | 412406 |
 | 406456 | plosive | — | — | 396334 |
 | 406457 | ploss | — | — | 163313 |
-| 406458 | plot | — | — | 18903 |
+| 406458 | plot | — | alur | 18903 |
 | 406459 | plotho | — | — | 347851 |
 | 406460 | plotin | — | — | 118450 |
 | 406461 | plotins | — | — | 194669 |
@@ -6606,7 +6606,7 @@
 | 406594 | plutarchus | — | — | 619094 |
 | 406595 | plutarco | — | — | 301114 |
 | 406596 | pluteus | — | — | 412407 |
-| 406597 | pluto | — | — | 30006 |
+| 406597 | pluto | — | pluto | 30006 |
 | 406598 | plutokraten | — | — | 317358 |
 | 406599 | plutokratie | — | — | 197305 |
 | 406600 | pluton | — | — | 202668 |
@@ -6729,7 +6729,7 @@
 | 406717 | plündereien | — | — | 515798 |
 | 406718 | plünderer | — | — | 68067 |
 | 406719 | plünderern | — | — | 144265 |
-| 406720 | plündern | — | — | 23119 |
+| 406720 | plündern | — | menjarah | 23119 |
 | 406721 | plündernd | — | — | 144266 |
 | 406722 | plündernde | — | — | 281867 |
 | 406723 | plündernden | — | — | 216576 |
@@ -6800,7 +6800,7 @@
 | 406788 | pneumologischen | — | — | 572673 |
 | 406789 | pneumonia | — | — | 321515 |
 | 406790 | pneumoniae | — | — | 161058 |
-| 406791 | pneumonie | — | — | 83824 |
+| 406791 | pneumonie | — | pneumonia | 83824 |
 | 406792 | pneumonien | — | — | 231632 |
 | 406793 | pneumonitis | — | — | 381248 |
 | 406794 | pneumophila | — | — | 565339 |
@@ -6998,7 +6998,7 @@
 | 406986 | poelvoorde | — | — | 572676 |
 | 406987 | poelzig | — | — | 228544 |
 | 406988 | poelzigs | — | — | 587891 |
-| 406989 | poem | — | — | 58659 |
+| 406989 | poem | — | syair | 58659 |
 | 406990 | poema | — | — | 189601 |
 | 406991 | poemas | — | — | 440629 |
 | 406992 | poemata | — | — | 366488 |
@@ -7021,7 +7021,7 @@
 | 407009 | poeschke | — | — | 550822 |
 | 407010 | poeschl | — | — | 470604 |
 | 407011 | poesia | — | — | 121835 |
-| 407012 | poesie | — | — | 10106 |
+| 407012 | poesie | — | puisi | 10106 |
 | 407013 | poesiealben | — | — | 297157 |
 | 407014 | poesiealbum | — | — | 108726 |
 | 407015 | poesiefestival | — | — | 502287 |
@@ -7453,10 +7453,10 @@
 | 407441 | poleis | — | — | 165528 |
 | 407442 | polemarchos | — | — | 536598 |
 | 407443 | polemica | — | — | 529589 |
-| 407444 | polemik | — | — | 14835 |
+| 407444 | polemik | — | polemik | 14835 |
 | 407445 | polemiken | — | — | 120133 |
 | 407446 | polemiker | — | — | 205329 |
-| 407447 | polemisch | — | — | 42434 |
+| 407447 | polemisch | — | polemik | 42434 |
 | 407448 | polemische | — | — | 60474 |
 | 407449 | polemischen | — | — | 64144 |
 | 407450 | polemischer | — | — | 105577 |
@@ -7516,7 +7516,7 @@
 | 407504 | polidoro | — | — | 495747 |
 | 407505 | polier | — | — | 55194 |
 | 407506 | poliere | — | — | 192135 |
-| 407507 | polieren | — | — | 28615 |
+| 407507 | polieren | — | gosok | 28615 |
 | 407508 | polierer | — | — | 313153 |
 | 407509 | poliermaschine | — | — | 412414 |
 | 407510 | poliermaschinen | — | — | 452336 |
@@ -7541,7 +7541,7 @@
 | 407529 | poliker | — | — | 536600 |
 | 407530 | poliklinik | — | — | 39832 |
 | 407531 | polikliniken | — | — | 199959 |
-| 407532 | polin | — | — | 43145 |
+| 407532 | polin | — | kutub | 43145 |
 | 407533 | polina | — | — | 95399 |
 | 407534 | polinas | — | — | 580097 |
 | 407535 | polini | — | — | 550827 |
@@ -7703,7 +7703,7 @@
 | 407691 | politisierte | — | — | 152485 |
 | 407692 | politisierten | — | — | 184483 |
 | 407693 | politisierter | — | — | 508950 |
-| 407694 | politisierung | — | — | 56054 |
+| 407694 | politisierung | — | politisasi | 56054 |
 | 407695 | politk | — | — | 146337 |
 | 407696 | politkarriere | — | — | 401633 |
 | 407697 | politker | — | — | 120134 |
@@ -7737,7 +7737,7 @@
 | 407725 | polittheater | — | — | 529592 |
 | 407726 | politthriller | — | — | 167838 |
 | 407727 | politthrillers | — | — | 543688 |
-| 407728 | politur | — | — | 71229 |
+| 407728 | politur | — | poles | 71229 |
 | 407729 | polituren | — | — | 366491 |
 | 407730 | polity | — | — | 208115 |
 | 407731 | politycki | — | — | 317365 |
@@ -7786,7 +7786,7 @@
 | 407774 | polizeibataillon | — | — | 495750 |
 | 407775 | polizeibeamte | — | — | 20224 |
 | 407776 | polizeibeamten | — | — | 23525 |
-| 407777 | polizeibeamter | — | — | 34053 |
+| 407777 | polizeibeamter | — | polisi | 34053 |
 | 407778 | polizeibeamtin | — | — | 121838 |
 | 407779 | polizeibeamtinnen | — | — | 257196 |
 | 407780 | polizeibedienstete | — | — | 464376 |
@@ -8452,7 +8452,7 @@
 | 408440 | polylog | — | — | 440646 |
 | 408441 | polylux | — | — | 293258 |
 | 408442 | polymechaniker | — | — | 263943 |
-| 408443 | polymer | — | — | 43146 |
+| 408443 | polymer | — | polimer | 43146 |
 | 408444 | polymerase | — | — | 108730 |
 | 408445 | polymerasekettenreaktion | — | — | 406948 |
 | 408446 | polymerasen | — | — | 301124 |
@@ -9135,7 +9135,7 @@
 | 409123 | popularkultur | — | — | 543702 |
 | 409124 | popularmusik | — | — | 150407 |
 | 409125 | popularphilosophie | — | — | 610841 |
-| 409126 | population | — | — | 16418 |
+| 409126 | population | — | populasi | 16418 |
 | 409127 | populationen | — | — | 31476 |
 | 409128 | populations | — | — | 140403 |
 | 409129 | populationsbiologie | — | — | 619128 |
@@ -9166,7 +9166,7 @@
 | 409154 | populum | — | — | 244110 |
 | 409155 | populus | — | — | 74400 |
 | 409156 | populusque | — | — | 508965 |
-| 409157 | populär | — | — | 11050 |
+| 409157 | populär | — | populer | 11050 |
 | 409158 | populäre | — | — | 18238 |
 | 409159 | populärem | — | — | 330018 |
 | 409160 | populären | — | — | 17281 |
@@ -9220,7 +9220,7 @@
 | 409208 | porcus | — | — | 543704 |
 | 409209 | pordenone | — | — | 194675 |
 | 409210 | pordoi | — | — | 464391 |
-| 409211 | pore | — | — | 85024 |
+| 409211 | pore | — | pori | 85024 |
 | 409212 | poreba | — | — | 464392 |
 | 409213 | porec | — | — | 179560 |
 | 409214 | poremba | — | — | 587909 |
@@ -9409,7 +9409,7 @@
 | 409397 | portele | — | — | 343345 |
 | 409398 | portella | — | — | 557958 |
 | 409399 | portemonaie | — | — | 219505 |
-| 409400 | portemonnaie | — | — | 16705 |
+| 409400 | portemonnaie | — | dompet | 16705 |
 | 409401 | portemonnaies | — | — | 111866 |
 | 409402 | porten | — | — | 99592 |
 | 409403 | porteous | — | — | 434835 |
@@ -9424,7 +9424,7 @@
 | 409412 | portet | — | — | 401645 |
 | 409413 | porteur | — | — | 572711 |
 | 409414 | portfolien | — | — | 396358 |
-| 409415 | portfolio | — | — | 11242 |
+| 409415 | portfolio | — | portofolio | 11242 |
 | 409416 | portfolioanalyse | — | — | 595584 |
 | 409417 | portfolioarbeit | — | — | 522555 |
 | 409418 | portfoliomanagement | — | — | 187050 |
@@ -9486,7 +9486,7 @@
 | 409474 | portlets | — | — | 550854 |
 | 409475 | portman | — | — | 72280 |
 | 409476 | portmann | — | — | 81355 |
-| 409477 | portmonee | — | — | 66117 |
+| 409477 | portmonee | — | dompet | 66117 |
 | 409478 | portmonees | — | — | 565379 |
 | 409479 | portmonnaie | — | — | 208122 |
 | 409480 | portner | — | — | 225622 |
@@ -9513,7 +9513,7 @@
 | 409501 | portos | — | — | 105579 |
 | 409502 | portovenere | — | — | 603145 |
 | 409503 | portr | — | — | 391317 |
-| 409504 | portrait | — | — | 14555 |
+| 409504 | portrait | — | potret | 14555 |
 | 409505 | portraitaufnahmen | — | — | 522556 |
 | 409506 | portraitfoto | — | — | 305031 |
 | 409507 | portraitfotografie | — | — | 250581 |
@@ -9763,7 +9763,7 @@
 | 409751 | positionen | — | — | 3300 |
 | 409752 | positiones | — | — | 482913 |
 | 409753 | positioniere | — | — | 172404 |
-| 409754 | positionieren | — | — | 16136 |
+| 409754 | positionieren | — | layang | 16136 |
 | 409755 | positioniergenauigkeit | — | — | 464394 |
 | 409756 | positionierst | — | — | 515828 |
 | 409757 | positioniert | — | — | 14556 |
@@ -10106,7 +10106,7 @@
 | 410094 | posti | — | — | 401651 |
 | 410095 | postident | — | — | 118457 |
 | 410096 | postiere | — | — | 580143 |
-| 410097 | postieren | — | — | 99596 |
+| 410097 | postieren | — | stasiun | 99596 |
 | 410098 | postiert | — | — | 47314 |
 | 410099 | postierte | — | — | 152495 |
 | 410100 | postierten | — | — | 138457 |
@@ -10421,7 +10421,7 @@
 | 410409 | potentialtopf | — | — | 543723 |
 | 410410 | potentialunterschied | — | — | 489297 |
 | 410411 | potentiel | — | — | 361780 |
-| 410412 | potentiell | — | — | 20898 |
+| 410412 | potentiell | — | potensi | 20898 |
 | 410413 | potentielle | — | — | 13603 |
 | 410414 | potentiellem | — | — | 237855 |
 | 410415 | potentiellen | — | — | 14557 |
@@ -10445,7 +10445,7 @@
 | 410433 | potenzialentfaltung | — | — | 619154 |
 | 410434 | potenzials | — | — | 95404 |
 | 410435 | potenzialwachstum | — | — | 619155 |
-| 410436 | potenziell | — | — | 21234 |
+| 410436 | potenziell | — | potensi | 21234 |
 | 410437 | potenzielle | — | — | 14316 |
 | 410438 | potenziellem | — | — | 263956 |
 | 410439 | potenziellen | — | — | 15367 |
@@ -10811,7 +10811,7 @@
 | 410799 | prachtstück | — | — | 67067 |
 | 410800 | prachtstücke | — | — | 199972 |
 | 410801 | prachtstücken | — | — | 565392 |
-| 410802 | prachtvoll | — | — | 48873 |
+| 410802 | prachtvoll | — | gemilang | 48873 |
 | 410803 | prachtvolle | — | — | 41774 |
 | 410804 | prachtvollem | — | — | 313169 |
 | 410805 | prachtvollen | — | — | 41775 |
@@ -10926,7 +10926,7 @@
 | 410914 | pragae | — | — | 515843 |
 | 410915 | pragal | — | — | 565396 |
 | 410916 | pragensis | — | — | 406966 |
-| 410917 | prager | — | — | 14067 |
+| 410917 | prager | — | praha | 14067 |
 | 410918 | pragern | — | — | 550873 |
 | 410919 | pragers | — | — | 572735 |
 | 410920 | pragfriedhof | — | — | 343356 |
@@ -10937,7 +10937,7 @@
 | 410925 | pragmatiker | — | — | 80213 |
 | 410926 | pragmatikerin | — | — | 482926 |
 | 410927 | pragmatikern | — | — | 515844 |
-| 410928 | pragmatisch | — | — | 24309 |
+| 410928 | pragmatisch | — | pragmatis | 24309 |
 | 410929 | pragmatische | — | — | 28617 |
 | 410930 | pragmatischem | — | — | 381280 |
 | 410931 | pragmatischen | — | — | 41103 |
@@ -10957,7 +10957,7 @@
 | 410945 | prahalad | — | — | 580153 |
 | 410946 | prahl | — | — | 88759 |
 | 410947 | prahle | — | — | 330029 |
-| 410948 | prahlen | — | — | 38078 |
+| 410948 | prahlen | — | uap | 38078 |
 | 410949 | prahlend | — | — | 603167 |
 | 410950 | prahler | — | — | 293272 |
 | 410951 | prahlerei | — | — | 92678 |
@@ -11008,7 +11008,7 @@
 | 410996 | praktikantinnen | — | — | 120145 |
 | 410997 | praktikas | — | — | 253920 |
 | 410998 | praktiken | — | — | 11243 |
-| 410999 | praktiker | — | — | 25534 |
+| 410999 | praktiker | — | praktisi | 25534 |
 | 411000 | praktikerin | — | — | 529636 |
 | 411001 | praktikerinnen | — | — | 366515 |
 | 411002 | praktikern | — | — | 98178 |
@@ -11041,7 +11041,7 @@
 | 411029 | praktischsten | — | — | 170056 |
 | 411030 | praktizierbar | — | — | 550875 |
 | 411031 | praktiziere | — | — | 92679 |
-| 411032 | praktizieren | — | — | 18908 |
+| 411032 | praktizieren | — | praktik | 18908 |
 | 411033 | praktizierend | — | — | 381282 |
 | 411034 | praktizierende | — | — | 62260 |
 | 411035 | praktizierenden | — | — | 67068 |
@@ -11691,7 +11691,7 @@
 | 411679 | preisgruppe | — | — | 396380 |
 | 411680 | preisgruppen | — | — | 482934 |
 | 411681 | preisgründen | — | — | 470652 |
-| 411682 | preisgünstig | — | — | 52809 |
+| 411682 | preisgünstig | — | murah | 52809 |
 | 411683 | preisgünstige | — | — | 67071 |
 | 411684 | preisgünstigem | — | — | 357161 |
 | 411685 | preisgünstigen | — | — | 102550 |
@@ -11780,7 +11780,7 @@
 | 411768 | preisregionen | — | — | 458324 |
 | 411769 | preisregulierung | — | — | 313182 |
 | 411770 | preisregulierungen | — | — | 509000 |
-| 411771 | preisrichter | — | — | 72283 |
+| 411771 | preisrichter | — | juri | 72283 |
 | 411772 | preisrichterin | — | — | 470655 |
 | 411773 | preisrichtern | — | — | 228566 |
 | 411774 | preisrisiko | — | — | 572744 |
@@ -11907,7 +11907,7 @@
 | 411895 | preisvorteile | — | — | 216607 |
 | 411896 | preisvorteilen | — | — | 502331 |
 | 411897 | preiswerk | — | — | 281894 |
-| 411898 | preiswert | — | — | 19562 |
+| 411898 | preiswert | — | murah | 19562 |
 | 411899 | preiswerte | — | — | 36878 |
 | 411900 | preiswertem | — | — | 260550 |
 | 411901 | preiswerten | — | — | 51993 |
@@ -11940,7 +11940,7 @@
 | 411928 | prekarisierung | — | — | 163337 |
 | 411929 | prekarität | — | — | 210863 |
 | 411930 | prekop | — | — | 515852 |
-| 411931 | prekär | — | — | 38683 |
+| 411931 | prekär | — | nice | 38683 |
 | 411932 | prekäre | — | — | 31958 |
 | 411933 | prekären | — | — | 29543 |
 | 411934 | prekärer | — | — | 74404 |
@@ -12198,7 +12198,7 @@
 | 412186 | presseartikel | — | — | 86224 |
 | 412187 | presseartikeln | — | — | 244120 |
 | 412188 | presseattaché | — | — | 429061 |
-| 412189 | presseaussendung | — | — | 91382 |
+| 412189 | presseaussendung | — | siaran | 91382 |
 | 412190 | presseaussendungen | — | — | 247296 |
 | 412191 | presseausweis | — | — | 79036 |
 | 412192 | presseausweise | — | — | 325768 |
@@ -12231,7 +12231,7 @@
 | 412219 | pressedruck | — | — | 440690 |
 | 412220 | presseecho | — | — | 172415 |
 | 412221 | presseempfang | — | — | 595609 |
-| 412222 | presseerklärung | — | — | 41777 |
+| 412222 | presseerklärung | — | siaran | 41777 |
 | 412223 | presseerklärungen | — | — | 205349 |
 | 412224 | presseerzeugnis | — | — | 406976 |
 | 412225 | presseerzeugnisse | — | — | 202690 |
@@ -12283,13 +12283,13 @@
 | 412271 | pressemarkt | — | — | 482939 |
 | 412272 | pressematerial | — | — | 357164 |
 | 412273 | pressemedien | — | — | 550890 |
-| 412274 | pressemeldung | — | — | 31477 |
+| 412274 | pressemeldung | — | siaran | 31477 |
 | 412275 | pressemeldungen | — | — | 48074 |
 | 412276 | pressemeute | — | — | 297201 |
 | 412277 | pressemitteilung | — | siaran | 5604 |
 | 412278 | pressemitteilungen | — | — | 25537 |
 | 412279 | pressemittelung | — | — | 619182 |
-| 412280 | pressen | — | — | 15882 |
+| 412280 | pressen | — | remas | 15882 |
 | 412281 | pressenachrichten | — | — | 565413 |
 | 412282 | pressend | — | — | 557982 |
 | 412283 | pressenden | — | — | 515861 |
@@ -12623,7 +12623,7 @@
 | 412611 | prick | — | — | 123645 |
 | 412612 | prickel | — | — | 595613 |
 | 412613 | prickeln | — | — | 80216 |
-| 412614 | prickelnd | — | — | 45169 |
+| 412614 | prickelnd | — | bersoda | 45169 |
 | 412615 | prickelnde | — | — | 69141 |
 | 412616 | prickelndem | — | — | 557987 |
 | 412617 | prickelnden | — | — | 123646 |
@@ -12637,7 +12637,7 @@
 | 412625 | pricktest | — | — | 489319 |
 | 412626 | priddat | — | — | 317400 |
 | 412627 | priddy | — | — | 371303 |
-| 412628 | pride | — | — | 23904 |
+| 412628 | pride | — | kebanggaan | 23904 |
 | 412629 | prideaux | — | — | 293284 |
 | 412630 | prides | — | — | 572750 |
 | 412631 | pridie | — | — | 565420 |
@@ -12802,8 +12802,8 @@
 | 412790 | primarstufe | — | — | 105596 |
 | 412791 | primary | — | — | 46588 |
 | 412792 | primarärzte | — | — | 619189 |
-| 412793 | primas | — | — | 74405 |
-| 412794 | primat | — | — | 48876 |
+| 412793 | primas | — | primata | 74405 |
+| 412794 | primat | — | primata | 48876 |
 | 412795 | primate | — | — | 213722 |
 | 412796 | primaten | — | — | 39240 |
 | 412797 | primatenarten | — | — | 452378 |
@@ -13188,7 +13188,7 @@
 | 413176 | priska | — | — | 116769 |
 | 413177 | priskos | — | — | 543759 |
 | 413178 | prism | — | — | 49686 |
-| 413179 | prisma | — | — | 32987 |
+| 413179 | prisma | — | prisma | 32987 |
 | 413180 | prismas | — | — | 231670 |
 | 413181 | prismatic | — | — | 330057 |
 | 413182 | prismatisch | — | — | 334414 |
@@ -13312,7 +13312,7 @@
 | 413300 | privatclubs | — | — | 580188 |
 | 413301 | privatdarlehen | — | — | 330058 |
 | 413302 | privatdetektei | — | — | 281901 |
-| 413303 | privatdetektiv | — | — | 43845 |
+| 413303 | privatdetektiv | — | detektif | 43845 |
 | 413304 | privatdetektive | — | — | 115128 |
 | 413305 | privatdetektiven | — | — | 381298 |
 | 413306 | privatdetektivin | — | — | 177185 |
@@ -13798,7 +13798,7 @@
 | 413786 | probekörper | — | — | 343372 |
 | 413787 | probekörpern | — | — | 543767 |
 | 413788 | probekörpers | — | — | 619202 |
-| 413789 | probelauf | — | — | 79038 |
+| 413789 | probelauf | — | gladi | 79038 |
 | 413790 | probelesen | — | — | 334419 |
 | 413791 | probeliegen | — | — | 225647 |
 | 413792 | probelm | — | — | 263975 |
@@ -14697,7 +14697,7 @@
 | 414685 | produktzyklen | — | — | 352514 |
 | 414686 | produktzyklus | — | — | 529662 |
 | 414687 | produktübersicht | — | — | 260569 |
-| 414688 | produzent | — | — | 10670 |
+| 414688 | produzent | — | pabrikan | 10670 |
 | 414689 | produzenten | — | — | 7476 |
 | 414690 | produzentenallianz | — | — | 423537 |
 | 414691 | produzentenduo | — | — | 603219 |
@@ -14707,7 +14707,7 @@
 | 414695 | produzentenpreise | — | — | 482969 |
 | 414696 | produzentenrente | — | — | 452392 |
 | 414697 | produzententeam | — | — | 361820 |
-| 414698 | produzentin | — | — | 42441 |
+| 414698 | produzentin | — | pabrikan | 42441 |
 | 414699 | produzentinnen | — | — | 253942 |
 | 414700 | produzier | — | — | 338856 |
 | 414701 | produzierbar | — | — | 502363 |
@@ -14769,7 +14769,7 @@
 | 414757 | profesionell | — | — | 423539 |
 | 414758 | profesionelle | — | — | 440713 |
 | 414759 | profesor | — | — | 357183 |
-| 414760 | profess | — | — | 96778 |
+| 414760 | profess | — | profesi | 96778 |
 | 414761 | professbuch | — | — | 580219 |
 | 414762 | professen | — | — | 417944 |
 | 414763 | professer | — | — | 452394 |
@@ -14777,7 +14777,7 @@
 | 414765 | professeurs | — | — | 401690 |
 | 414766 | professi | — | — | 610920 |
 | 414767 | professio | — | — | 219537 |
-| 414768 | profession | — | — | 36882 |
+| 414768 | profession | — | profesi | 36882 |
 | 414769 | professional | — | — | 16139 |
 | 414770 | professionale | — | — | 338857 |
 | 414771 | professionalisieren | — | — | 123649 |
@@ -15205,7 +15205,7 @@
 | 415193 | programmierbarkeit | — | — | 376302 |
 | 415194 | programmiercode | — | — | 401696 |
 | 415195 | programmiere | — | — | 75510 |
-| 415196 | programmieren | — | — | 12491 |
+| 415196 | programmieren | — | pemrograman | 12491 |
 | 415197 | programmierens | — | — | 170079 |
 | 415198 | programmierer | — | — | 16419 |
 | 415199 | programmiererfahrung | — | — | 381309 |
@@ -15236,7 +15236,7 @@
 | 415224 | programmiertes | — | — | 247314 |
 | 415225 | programmierumgebung | — | — | 271011 |
 | 415226 | programmierumgebungen | — | — | 565454 |
-| 415227 | programmierung | — | — | 15109 |
+| 415227 | programmierung | — | pemrograman | 15109 |
 | 415228 | programmierungen | — | — | 192167 |
 | 415229 | programmierwerkzeug | — | — | 271012 |
 | 415230 | programminformationen | — | — | 515896 |
@@ -15375,7 +15375,7 @@
 | 415363 | prohaska | — | — | 85041 |
 | 415364 | prohibit | — | — | 580227 |
 | 415365 | prohibited | — | — | 213732 |
-| 415366 | prohibition | — | — | 41780 |
+| 415366 | prohibition | — | larangan | 41780 |
 | 415367 | prohibitions | — | — | 458358 |
 | 415368 | prohibitionszeit | — | — | 464450 |
 | 415369 | prohibitiv | — | — | 366550 |
@@ -15529,7 +15529,7 @@
 | 415517 | projektingenieur | — | — | 138469 |
 | 415518 | projektinitiator | — | — | 572785 |
 | 415519 | projektinitiatoren | — | — | 565460 |
-| 415520 | projektion | — | — | 18912 |
+| 415520 | projektion | — | proyeksi | 18912 |
 | 415521 | projektionen | — | — | 36883 |
 | 415522 | projektions | — | — | 202706 |
 | 415523 | projektionsapparat | — | — | 603228 |
@@ -15580,7 +15580,7 @@
 | 415568 | projektname | — | — | 257226 |
 | 415569 | projektnamen | — | — | 174771 |
 | 415570 | projektnummer | — | — | 391364 |
-| 415571 | projektor | — | — | 36884 |
+| 415571 | projektor | — | proyektor | 36884 |
 | 415572 | projektorchester | — | — | 417948 |
 | 415573 | projektoren | — | — | 67079 |
 | 415574 | projektorganisation | — | — | 140427 |
@@ -15705,7 +15705,7 @@
 | 415693 | prokesch | — | — | 305066 |
 | 415694 | prokids | — | — | 558038 |
 | 415695 | prokla | — | — | 240998 |
-| 415696 | proklamation | — | — | 34060 |
+| 415696 | proklamation | — | proklamasi | 34060 |
 | 415697 | proklamationen | — | — | 181973 |
 | 415698 | proklamiere | — | — | 470695 |
 | 415699 | proklamieren | — | — | 96781 |
@@ -15838,7 +15838,7 @@
 | 415826 | promethazin | — | — | 281918 |
 | 415827 | prometheische | — | — | 550925 |
 | 415828 | prometheischen | — | — | 587996 |
-| 415829 | prometheus | — | — | 25540 |
+| 415829 | prometheus | — | prometheus | 25540 |
 | 415830 | promethium | — | — | 502380 |
 | 415831 | promi | — | — | 11459 |
 | 415832 | promibacken | — | — | 522633 |
@@ -15950,7 +15950,7 @@
 | 415938 | promovierte | — | — | 23529 |
 | 415939 | promovierten | — | — | 90073 |
 | 415940 | promovierter | — | — | 54404 |
-| 415941 | prompt | — | — | 12703 |
+| 415941 | prompt | — | cepat | 12703 |
 | 415942 | prompte | — | — | 81367 |
 | 415943 | prompten | — | — | 237878 |
 | 415944 | prompter | — | — | 216628 |
@@ -16097,7 +16097,7 @@
 | 416085 | prophase | — | — | 452411 |
 | 416086 | prophecies | — | — | 338868 |
 | 416087 | prophecy | — | — | 80220 |
-| 416088 | prophet | — | — | 13365 |
+| 416088 | prophet | — | nabi | 13365 |
 | 416089 | prophetae | — | — | 502382 |
 | 416090 | prophetarum | — | — | 543797 |
 | 416091 | prophete | — | — | 301178 |
@@ -16155,8 +16155,8 @@
 | 416143 | proponent | — | — | 317430 |
 | 416144 | proponenten | — | — | 192172 |
 | 416145 | propontis | — | — | 396419 |
-| 416146 | proportion | — | — | 83842 |
-| 416147 | proportional | — | — | 19905 |
+| 416146 | proportion | — | proporsi | 83842 |
+| 416147 | proportional | — | proporsional | 19905 |
 | 416148 | proportionale | — | — | 125416 |
 | 416149 | proportionalen | — | — | 146367 |
 | 416150 | proportionaler | — | — | 338869 |
@@ -16255,7 +16255,7 @@
 | 416243 | prorussischen | — | — | 110304 |
 | 416244 | prorussischer | — | — | 205363 |
 | 416245 | pros | — | — | 44495 |
-| 416246 | prosa | — | — | 15369 |
+| 416246 | prosa | — | prosa | 15369 |
 | 416247 | prosaarbeiten | — | — | 434898 |
 | 416248 | prosaautor | — | — | 529686 |
 | 416249 | prosaband | — | — | 305073 |
@@ -16389,7 +16389,7 @@
 | 416377 | prostaglandin | — | — | 177196 |
 | 416378 | prostaglandine | — | — | 181975 |
 | 416379 | prostaglandinen | — | — | 352530 |
-| 416380 | prostata | — | — | 27258 |
+| 416380 | prostata | — | prostat | 27258 |
 | 416381 | prostataerkrankungen | — | — | 610933 |
 | 416382 | prostatagewebe | — | — | 529689 |
 | 416383 | prostatahyperplasie | — | — | 267523 |
@@ -16422,7 +16422,7 @@
 | 416410 | prostituierter | — | — | 222595 |
 | 416411 | prostitute | — | — | 321582 |
 | 416412 | prostitutes | — | — | 522644 |
-| 416413 | prostitution | — | — | 12283 |
+| 416413 | prostitution | — | prostitusi | 12283 |
 | 416414 | prostitutions | — | — | 334438 |
 | 416415 | prostitutionsgesetz | — | — | 192174 |
 | 416416 | prostitutionsgesetzes | — | — | 543801 |
@@ -16471,7 +16471,7 @@
 | 416459 | protegierten | — | — | 289502 |
 | 416460 | protegé | — | — | 144302 |
 | 416461 | protegés | — | — | 357196 |
-| 416462 | protein | — | — | 11461 |
+| 416462 | protein | — | protein | 11461 |
 | 416463 | proteinabbau | — | — | 536696 |
 | 416464 | proteinanteil | — | — | 309179 |
 | 416465 | proteinase | — | — | 446486 |
@@ -16549,13 +16549,13 @@
 | 416537 | protesta | — | — | 470705 |
 | 416538 | protestaktion | — | — | 50475 |
 | 416539 | protestaktionen | — | — | 58669 |
-| 416540 | protestant | — | — | 48882 |
+| 416540 | protestant | — | protestan | 48882 |
 | 416541 | protestante | — | — | 396424 |
 | 416542 | protestanten | — | — | 15110 |
 | 416543 | protestantenverein | — | — | 595659 |
 | 416544 | protestantes | — | — | 536698 |
 | 416545 | protestantin | — | — | 158896 |
-| 416546 | protestantisch | — | — | 57797 |
+| 416546 | protestantisch | — | protestan | 57797 |
 | 416547 | protestantische | — | — | 24313 |
 | 416548 | protestantischem | — | — | 301182 |
 | 416549 | protestantischen | — | — | 16987 |
@@ -16704,7 +16704,7 @@
 | 416692 | protokollnotiz | — | — | 244143 |
 | 416693 | protokolls | — | — | 37482 |
 | 416694 | protomen | — | — | 619244 |
-| 416695 | proton | — | — | 45872 |
+| 416695 | proton | — | proton | 45872 |
 | 416696 | protonema | — | — | 580245 |
 | 416697 | protonen | — | — | 46594 |
 | 416698 | protonenpumpe | — | — | 610938 |
@@ -16956,7 +16956,7 @@
 | 416944 | provocateurs | — | — | 321588 |
 | 416945 | provocation | — | — | 572797 |
 | 416946 | provocative | — | — | 550935 |
-| 416947 | provokant | — | — | 38687 |
+| 416947 | provokant | — | provokatif | 38687 |
 | 416948 | provokante | — | — | 51996 |
 | 416949 | provokantem | — | — | 588011 |
 | 416950 | provokanten | — | — | 68078 |
@@ -16967,7 +16967,7 @@
 | 416955 | provokateuren | — | — | 267528 |
 | 416956 | provokateurin | — | — | 603244 |
 | 416957 | provokateurs | — | — | 522651 |
-| 416958 | provokation | — | — | 13366 |
+| 416958 | provokation | — | provokasi | 13366 |
 | 416959 | provokationen | — | — | 29547 |
 | 416960 | provokationstest | — | — | 417959 |
 | 416961 | provokationstests | — | — | 595663 |
@@ -16981,7 +16981,7 @@
 | 416969 | provost | — | — | 184520 |
 | 416970 | provozier | — | — | 464470 |
 | 416971 | provoziere | — | — | 154656 |
-| 416972 | provozieren | — | — | 11873 |
+| 416972 | provozieren | — | menentang | 11873 |
 | 416973 | provozierend | — | — | 70178 |
 | 416974 | provozierende | — | — | 85047 |
 | 416975 | provozierenden | — | — | 115139 |
@@ -17058,7 +17058,7 @@
 | 417046 | prozentrechnen | — | — | 412492 |
 | 417047 | prozentrechnung | — | — | 127179 |
 | 417048 | prozents | — | — | 309183 |
-| 417049 | prozentsatz | — | — | 15371 |
+| 417049 | prozentsatz | — | persentase | 15371 |
 | 417050 | prozentsatzes | — | — | 202711 |
 | 417051 | prozentsätze | — | — | 130871 |
 | 417052 | prozentsätzen | — | — | 260588 |
@@ -17181,7 +17181,7 @@
 | 417169 | prozessmodells | — | — | 509068 |
 | 417170 | prozessoptimierung | — | — | 101047 |
 | 417171 | prozessoptimierungen | — | — | 509069 |
-| 417172 | prozessor | — | — | 15883 |
+| 417172 | prozessor | — | prosesor | 15883 |
 | 417173 | prozessordnung | — | — | 237888 |
 | 417174 | prozessordnungen | — | — | 407022 |
 | 417175 | prozessoren | — | — | 24314 |
@@ -17404,7 +17404,7 @@
 | 417392 | präbichl | — | — | 423578 |
 | 417393 | präbiotika | — | — | 522657 |
 | 417394 | präboreal | — | — | 588015 |
-| 417395 | prächtig | — | — | 14839 |
+| 417395 | prächtig | — | flamboyan | 14839 |
 | 417396 | prächtige | — | — | 23126 |
 | 417397 | prächtigem | — | — | 146370 |
 | 417398 | prächtigen | — | — | 19906 |
@@ -17428,7 +17428,7 @@
 | 417416 | prädikant | — | — | 181978 |
 | 417417 | prädikanten | — | — | 138476 |
 | 417418 | prädikantin | — | — | 595669 |
-| 417419 | prädikat | — | — | 16140 |
+| 417419 | prädikat | — | predikat | 16140 |
 | 417420 | prädikate | — | — | 107167 |
 | 417421 | prädikaten | — | — | 219550 |
 | 417422 | prädikatenlogik | — | — | 202715 |
@@ -17466,7 +17466,7 @@
 | 417454 | präfekt | — | — | 44498 |
 | 417455 | präfekten | — | — | 54406 |
 | 417456 | präfektin | — | — | 434913 |
-| 417457 | präfektur | — | — | 43849 |
+| 417457 | präfektur | — | prefektur | 43849 |
 | 417458 | präfekturen | — | — | 144306 |
 | 417459 | präfekturpolizei | — | — | 572808 |
 | 417460 | präfekturverwaltung | — | — | 572809 |
@@ -17479,7 +17479,7 @@
 | 417467 | präferierte | — | — | 121861 |
 | 417468 | präferierten | — | — | 127180 |
 | 417469 | präfiguration | — | — | 565483 |
-| 417470 | präfix | — | — | 41111 |
+| 417470 | präfix | — | awalan | 41111 |
 | 417471 | präfixe | — | — | 121862 |
 | 417472 | präfixen | — | — | 253952 |
 | 417473 | präfixes | — | — | 391380 |
@@ -17555,13 +17555,13 @@
 | 417543 | präliminarfrieden | — | — | 482997 |
 | 417544 | präliminarien | — | — | 309186 |
 | 417545 | präludien | — | — | 134620 |
-| 417546 | präludium | — | — | 70181 |
+| 417546 | präludium | — | pendahuluan | 70181 |
 | 417547 | präludiums | — | — | 446499 |
 | 417548 | prämedikation | — | — | 366569 |
 | 417549 | prämenstruelle | — | — | 376322 |
 | 417550 | prämenstruellen | — | — | 343395 |
 | 417551 | prämenstruelles | — | — | 423579 |
-| 417552 | prämie | — | — | 14318 |
+| 417552 | prämie | — | premi | 14318 |
 | 417553 | prämien | — | — | 15111 |
 | 417554 | prämienberechnung | — | — | 580258 |
 | 417555 | prämieneinnahmen | — | — | 253954 |
@@ -17614,7 +17614,7 @@
 | 417602 | präparanden | — | — | 482999 |
 | 417603 | präparandenanstalt | — | — | 464480 |
 | 417604 | präparandenschule | — | — | 572813 |
-| 417605 | präparat | — | — | 25970 |
+| 417605 | präparat | — | persiapan | 25970 |
 | 417606 | präparate | — | — | 21594 |
 | 417607 | präparaten | — | — | 48884 |
 | 417608 | präparates | — | — | 130873 |
@@ -17854,7 +17854,7 @@
 | 417842 | prättigau | — | — | 219554 |
 | 417843 | prättigauer | — | — | 495856 |
 | 417844 | prätur | — | — | 278168 |
-| 417845 | prävalenz | — | — | 47320 |
+| 417845 | prävalenz | — | prevalensi | 47320 |
 | 417846 | prävalenzen | — | — | 423584 |
 | 417847 | prävalenzrate | — | — | 580260 |
 | 417848 | prävalenzraten | — | — | 610952 |
@@ -17906,7 +17906,7 @@
 | 417894 | präventivwirkung | — | — | 610953 |
 | 417895 | präz | — | — | 529706 |
 | 417896 | präzedenz | — | — | 237891 |
-| 417897 | präzedenzfall | — | — | 39244 |
+| 417897 | präzedenzfall | — | preseden | 39244 |
 | 417898 | präzedenzfälle | — | — | 108753 |
 | 417899 | präzedenzfällen | — | — | 278170 |
 | 417900 | präzeptor | — | — | 202718 |
@@ -18147,7 +18147,7 @@
 | 418135 | prüfungsaufgabe | — | — | 343398 |
 | 418136 | prüfungsaufgaben | — | — | 121863 |
 | 418137 | prüfungsauftrag | — | — | 381333 |
-| 418138 | prüfungsausschuss | — | — | 81372 |
+| 418138 | prüfungsausschuss | — | juri | 81372 |
 | 418139 | prüfungsausschusses | — | — | 129011 |
 | 418140 | prüfungsausschüsse | — | — | 289515 |
 | 418141 | prüfungsausschüssen | — | — | 347928 |
@@ -18285,11 +18285,11 @@
 | 418273 | prügelattacke | — | — | 121864 |
 | 418274 | prügelbock | — | — | 610964 |
 | 418275 | prügele | — | — | 483011 |
-| 418276 | prügelei | — | — | 34066 |
+| 418276 | prügelei | — | tawuran | 34066 |
 | 418277 | prügeleien | — | — | 79048 |
 | 418278 | prügelknabe | — | — | 156759 |
 | 418279 | prügelknaben | — | — | 165571 |
-| 418280 | prügeln | — | — | 15607 |
+| 418280 | prügeln | — | siput | 15607 |
 | 418281 | prügelnd | — | — | 458388 |
 | 418282 | prügelnde | — | — | 161098 |
 | 418283 | prügelnden | — | — | 167873 |
@@ -18331,7 +18331,7 @@
 | 418319 | psal | — | — | 572824 |
 | 418320 | psalm | — | — | 18913 |
 | 418321 | psalme | — | — | 278171 |
-| 418322 | psalmen | — | — | 34585 |
+| 418322 | psalmen | — | mazmur | 34585 |
 | 418323 | psalmenbuch | — | — | 366581 |
 | 418324 | psalmengesang | — | — | 580271 |
 | 418325 | psalmes | — | — | 522669 |
@@ -18465,8 +18465,8 @@
 | 418453 | psychen | — | — | 412509 |
 | 418454 | psyches | — | — | 412510 |
 | 418455 | psychiat | — | — | 543823 |
-| 418456 | psychiater | — | — | 10309 |
-| 418457 | psychiaterin | — | — | 58673 |
+| 418456 | psychiater | — | psikiater | 10309 |
+| 418457 | psychiaterin | — | psikiater | 58673 |
 | 418458 | psychiatern | — | — | 90078 |
 | 418459 | psychiaters | — | — | 96784 |
 | 418460 | psychiatr | — | — | 476773 |
@@ -18548,7 +18548,7 @@
 | 418536 | psycholinguistische | — | — | 543825 |
 | 418537 | psycholinguistischen | — | — | 550954 |
 | 418538 | psycholog | — | — | 200005 |
-| 418539 | psychologe | — | — | 15608 |
+| 418539 | psychologe | — | psikolog | 15608 |
 | 418540 | psychologen | — | — | 12492 |
 | 418541 | psychological | — | — | 71253 |
 | 418542 | psychologie | — | psikologi | 4266 |
@@ -18559,10 +18559,10 @@
 | 418547 | psychologiestudium | — | — | 142359 |
 | 418548 | psychologiestudiums | — | — | 522672 |
 | 418549 | psychologieunterricht | — | — | 603262 |
-| 418550 | psychologin | — | — | 22326 |
+| 418550 | psychologin | — | psikolog | 22326 |
 | 418551 | psychologinnen | — | — | 142360 |
 | 418552 | psychologique | — | — | 446507 |
-| 418553 | psychologisch | — | — | 18243 |
+| 418553 | psychologisch | — | psikologis | 18243 |
 | 418554 | psychologische | — | — | 9230 |
 | 418555 | psychologischem | — | — | 165575 |
 | 418556 | psychologischen | — | — | 13164 |
@@ -18594,7 +18594,7 @@
 | 418582 | psychoonkologischen | — | — | 580274 |
 | 418583 | psychopat | — | — | 529721 |
 | 418584 | psychopaten | — | — | 216646 |
-| 418585 | psychopath | — | — | 32474 |
+| 418585 | psychopath | — | psikopat | 32474 |
 | 418586 | psychopathen | — | — | 25132 |
 | 418587 | psychopathia | — | — | 407030 |
 | 418588 | psychopathie | — | — | 130877 |
@@ -19110,7 +19110,7 @@
 | 419098 | pugs | — | — | 572838 |
 | 419099 | pugsley | — | — | 371352 |
 | 419100 | pugwash | — | — | 529728 |
-| 419101 | puh | — | — | 10488 |
+| 419101 | puh | — | ha | 10488 |
 | 419102 | puhdys | — | — | 83847 |
 | 419103 | puhh | — | — | 125427 |
 | 419104 | puhhh | — | — | 205380 |
@@ -19280,7 +19280,7 @@
 | 419268 | pulswelle | — | — | 619272 |
 | 419269 | pulswerte | — | — | 572840 |
 | 419270 | pulswärmer | — | — | 301202 |
-| 419271 | pult | — | — | 29550 |
+| 419271 | pult | — | panel | 29550 |
 | 419272 | pultdach | — | — | 108757 |
 | 419273 | pultdächer | — | — | 330106 |
 | 419274 | pultdächern | — | — | 401724 |
@@ -19370,9 +19370,9 @@
 | 419358 | pumpanlagen | — | — | 417978 |
 | 419359 | pumpbetrieb | — | — | 529736 |
 | 419360 | pumpbrunnen | — | — | 407042 |
-| 419361 | pumpe | — | — | 13606 |
+| 419361 | pumpe | — | pompa | 13606 |
 | 419362 | pumped | — | — | 317448 |
-| 419363 | pumpen | — | — | 11677 |
+| 419363 | pumpen | — | pompa | 11677 |
 | 419364 | pumpenanlage | — | — | 347934 |
 | 419365 | pumpenanlagen | — | — | 458396 |
 | 419366 | pumpenbau | — | — | 580288 |
@@ -19405,7 +19405,7 @@
 | 419393 | pumpkin | — | — | 76715 |
 | 419394 | pumpkins | — | — | 271034 |
 | 419395 | pumpleistung | — | — | 200009 |
-| 419396 | pumps | — | — | 26831 |
+| 419396 | pumps | — | pompa | 26831 |
 | 419397 | pumpspeicher | — | — | 167877 |
 | 419398 | pumpspeicherkraftwerk | — | — | 150444 |
 | 419399 | pumpspeicherkraftwerke | — | — | 148388 |
@@ -19758,7 +19758,7 @@
 | 419746 | puppenspiel | — | — | 67084 |
 | 419747 | puppenspiele | — | — | 285753 |
 | 419748 | puppenspielen | — | — | 417982 |
-| 419749 | puppenspieler | — | — | 40469 |
+| 419749 | puppenspieler | — | dalang | 40469 |
 | 419750 | puppenspielerin | — | — | 181990 |
 | 419751 | puppenspielern | — | — | 301204 |
 | 419752 | puppenspielers | — | — | 260603 |
@@ -19779,7 +19779,7 @@
 | 419767 | puppis | — | — | 301206 |
 | 419768 | pupplinger | — | — | 522678 |
 | 419769 | puppy | — | — | 79051 |
-| 419770 | pups | — | — | 70185 |
+| 419770 | pups | — | kentut | 70185 |
 | 419771 | pupse | — | — | 357221 |
 | 419772 | pupsen | — | — | 113491 |
 | 419773 | pupsi | — | — | 216657 |

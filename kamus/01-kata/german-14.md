@@ -81,8 +81,8 @@
 | 260069 | interieur | — | — | 33407 |
 | 260070 | interieure | — | — | 514159 |
 | 260071 | interieurs | — | — | 81110 |
-| 260072 | interim | — | — | 39112 |
-| 260073 | interimistisch | — | — | 96484 |
+| 260072 | interim | — | sementara | 39112 |
+| 260073 | interimistisch | — | peralihan | 96484 |
 | 260074 | interimistische | — | — | 186410 |
 | 260075 | interimistischen | — | — | 186411 |
 | 260076 | interimistischer | — | — | 253052 |
@@ -888,12 +888,12 @@
 | 260876 | into | — | — | 11829 |
 | 260877 | intolerable | — | — | 578256 |
 | 260878 | intolerance | — | — | 390067 |
-| 260879 | intolerant | — | — | 42289 |
+| 260879 | intolerant | — | intoleran | 42289 |
 | 260880 | intolerante | — | — | 78773 |
 | 260881 | intoleranten | — | — | 92386 |
 | 260882 | intoleranter | — | — | 186415 |
 | 260883 | intolerantes | — | — | 527776 |
-| 260884 | intoleranz | — | — | 19836 |
+| 260884 | intoleranz | — | intoleransi | 19836 |
 | 260885 | intoleranzen | — | — | 324705 |
 | 260886 | intolleranz | — | — | 259729 |
 | 260887 | intonateur | — | — | 570883 |
@@ -1077,7 +1077,7 @@
 | 261065 | intuitionismus | — | — | 300151 |
 | 261066 | intuitionistische | — | — | 450939 |
 | 261067 | intuitionistischen | — | — | 370150 |
-| 261068 | intuitiv | — | — | 20476 |
+| 261068 | intuitiv | — | intuitif | 20476 |
 | 261069 | intuitive | — | — | 51795 |
 | 261070 | intuitivem | — | — | 333317 |
 | 261071 | intuitiven | — | — | 64906 |
@@ -1167,7 +1167,7 @@
 | 261155 | invent | — | — | 204686 |
 | 261156 | inventa | — | — | 280976 |
 | 261157 | inventaire | — | — | 230880 |
-| 261158 | inventar | — | — | 15308 |
+| 261158 | inventar | — | inventaris | 15308 |
 | 261159 | inventarbuch | — | — | 593716 |
 | 261160 | inventare | — | — | 116401 |
 | 261161 | inventaren | — | — | 288603 |
@@ -1198,7 +1198,7 @@
 | 261186 | inventor | — | — | 100688 |
 | 261187 | inventories | — | — | 445051 |
 | 261188 | inventory | — | — | 88494 |
-| 261189 | inventur | — | — | 40318 |
+| 261189 | inventur | — | inventaris | 40318 |
 | 261190 | inventurdifferenzen | — | — | 608925 |
 | 261191 | inventuren | — | — | 259731 |
 | 261192 | inventurliste | — | — | 534910 |
@@ -1430,7 +1430,7 @@
 | 261418 | investmentvermögen | — | — | 253062 |
 | 261419 | investmentzertifikate | — | — | 445052 |
 | 261420 | investmentzertifikaten | — | — | 593721 |
-| 261421 | investor | — | — | 10075 |
+| 261421 | investor | — | investor | 10075 |
 | 261422 | investor's | — | — | 601305 |
 | 261423 | investoren | — | — | 5705 |
 | 261424 | investorengruppe | — | — | 97838 |
@@ -1599,7 +1599,7 @@
 | 261587 | iom | — | — | 87168 |
 | 261588 | iomega | — | — | 494177 |
 | 261589 | iommi | — | — | 277270 |
-| 261590 | ion | — | — | 21875 |
+| 261590 | ion | — | ion | 21875 |
 | 261591 | iona | — | — | 97839 |
 | 261592 | ionas | — | — | 563488 |
 | 261593 | ione | — | — | 224900 |
@@ -1778,7 +1778,7 @@
 | 261766 | ipr | — | — | 167318 |
 | 261767 | iprax | — | — | 439265 |
 | 261768 | iprg | — | — | 433421 |
-| 261769 | ips | — | — | 34448 |
+| 261769 | ips | — | icu | 34448 |
 | 261770 | ipsa | — | — | 194064 |
 | 261771 | ipsas | — | — | 481328 |
 | 261772 | ipsc | — | — | 288605 |
@@ -1893,7 +1893,7 @@
 | 261881 | irdischer | — | — | 103724 |
 | 261882 | irdisches | — | — | 97840 |
 | 261883 | irdning | — | — | 230885 |
-| 261884 | ire | — | — | 22663 |
+| 261884 | ire | — | irlandia | 22663 |
 | 261885 | ireen | — | — | 118084 |
 | 261886 | irek | — | — | 356033 |
 | 261887 | ireland | — | — | 35037 |
@@ -1985,7 +1985,7 @@
 | 261973 | irie | — | — | 130420 |
 | 261974 | irig | — | — | 270123 |
 | 261975 | irigaray | — | — | 328927 |
-| 261976 | irin | — | — | 97841 |
+| 261976 | irin | — | irlandia | 97841 |
 | 261977 | irina | — | — | 18508 |
 | 261978 | irinas | — | — | 270124 |
 | 261979 | iring | — | — | 164983 |
@@ -1995,7 +1995,7 @@
 | 261983 | irion | — | — | 224903 |
 | 261984 | iris | — | — | 7594 |
 | 261985 | irisblende | — | — | 230886 |
-| 261986 | irisch | — | — | 45013 |
+| 261986 | irisch | — | irlandia | 45013 |
 | 261987 | irische | — | — | 17876 |
 | 261988 | irischem | — | — | 134159 |
 | 261989 | irischen | — | — | 15054 |
@@ -2190,7 +2190,7 @@
 | 262178 | irreparable | — | — | 118085 |
 | 262179 | irreparablen | — | — | 105233 |
 | 262180 | irreparabler | — | — | 263147 |
-| 262181 | irrer | — | — | 28512 |
+| 262181 | irrer | — | gila | 28512 |
 | 262182 | irres | — | — | 61156 |
 | 262183 | irresein | — | — | 422116 |
 | 262184 | irresistible | — | — | 304104 |
@@ -2251,7 +2251,7 @@
 | 262239 | irrläufer | — | — | 162788 |
 | 262240 | irrsee | — | — | 284790 |
 | 262241 | irrsinn | — | — | 20155 |
-| 262242 | irrsinnig | — | — | 45703 |
+| 262242 | irrsinnig | — | kebelet | 45703 |
 | 262243 | irrsinnige | — | — | 82310 |
 | 262244 | irrsinnigen | — | — | 84753 |
 | 262245 | irrsinniger | — | — | 199350 |
@@ -2591,7 +2591,7 @@
 | 262579 | isla | — | — | 43706 |
 | 262580 | islah | — | — | 405670 |
 | 262581 | islam | — | islam | 2137 |
-| 262582 | islamabad | — | — | 63957 |
+| 262582 | islamabad | — | islamabad | 63957 |
 | 262583 | islambild | — | — | 487717 |
 | 262584 | islamdebatte | — | — | 475217 |
 | 262585 | islamexperte | — | — | 390089 |
@@ -2613,7 +2613,7 @@
 | 262601 | islamic | — | — | 52626 |
 | 262602 | islamica | — | — | 563496 |
 | 262603 | islamique | — | — | 494191 |
-| 262604 | islamisch | — | — | 28062 |
+| 262604 | islamisch | — | islam | 28062 |
 | 262605 | islamische | — | — | 7897 |
 | 262606 | islamischem | — | — | 84757 |
 | 262607 | islamischen | — | — | 5356 |
@@ -3755,7 +3755,7 @@
 | 263743 | jacket | — | — | 47906 |
 | 263744 | jacketkronen | — | — | 549173 |
 | 263745 | jackets | — | — | 84759 |
-| 263746 | jackett | — | — | 47907 |
+| 263746 | jackett | — | jas | 47907 |
 | 263747 | jacketts | — | — | 124996 |
 | 263748 | jacketttasche | — | — | 593748 |
 | 263749 | jackfrucht | — | — | 365340 |
@@ -3855,7 +3855,7 @@
 | 263843 | jada | — | — | 123222 |
 | 263844 | jadakiss | — | — | 500768 |
 | 263845 | jadassohn | — | — | 270132 |
-| 263846 | jade | — | — | 18827 |
+| 263846 | jade | — | giok | 18827 |
 | 263847 | jadebay | — | — | 456856 |
 | 263848 | jadebusen | — | — | 160552 |
 | 263849 | jadebusens | — | — | 500769 |
@@ -4161,7 +4161,7 @@
 | 264149 | jagt | — | — | 13107 |
 | 264150 | jagte | — | — | 24610 |
 | 264151 | jagten | — | — | 40323 |
-| 264152 | jaguar | — | — | 17879 |
+| 264152 | jaguar | — | jaguar | 17879 |
 | 264153 | jaguare | — | — | 181393 |
 | 264154 | jaguaren | — | — | 439275 |
 | 264155 | jaguaribe | — | — | 570932 |
@@ -4752,7 +4752,7 @@
 | 264740 | jakobswegen | — | — | 556232 |
 | 264741 | jakobsweges | — | — | 224916 |
 | 264742 | jakobswegs | — | — | 234008 |
-| 264743 | jakobus | — | — | 35601 |
+| 264743 | jakobus | — | yakobus | 35601 |
 | 264744 | jakobusbrief | — | — | 356052 |
 | 264745 | jakobusgesellschaft | — | — | 534948 |
 | 264746 | jakobuskirche | — | — | 164998 |
@@ -4806,7 +4806,7 @@
 | 264794 | jallohs | — | — | 385030 |
 | 264795 | jallow | — | — | 380073 |
 | 264796 | jalon | — | — | 617107 |
-| 264797 | jalousie | — | — | 77620 |
+| 264797 | jalousie | — | buta | 77620 |
 | 264798 | jalousien | — | — | 45706 |
 | 264799 | jaloux | — | — | 337761 |
 | 264800 | jalsa | — | — | 351342 |
@@ -4820,7 +4820,7 @@
 | 264808 | jamaica | — | — | 45015 |
 | 264809 | jamaican | — | — | 179020 |
 | 264810 | jamaicensis | — | — | 593763 |
-| 264811 | jamaika | — | — | 13557 |
+| 264811 | jamaika | — | jamaika | 13557 |
 | 264812 | jamaikaner | — | — | 75248 |
 | 264813 | jamaikanerin | — | — | 328940 |
 | 264814 | jamaikanern | — | — | 427716 |
@@ -4887,7 +4887,7 @@
 | 264875 | jamme | — | — | 263159 |
 | 264876 | jammeh | — | — | 445073 |
 | 264877 | jammen | — | — | 124998 |
-| 264878 | jammer | — | — | 22667 |
+| 264878 | jammer | — | celaka | 22667 |
 | 264879 | jammere | — | — | 136061 |
 | 264880 | jammerei | — | — | 204704 |
 | 264881 | jammerer | — | — | 549183 |
@@ -5356,7 +5356,7 @@
 | 265344 | jaskolka | — | — | 586059 |
 | 265345 | jaskulla | — | — | 570944 |
 | 265346 | jasmila | — | — | 462951 |
-| 265347 | jasmin | — | — | 14500 |
+| 265347 | jasmin | — | melati | 14500 |
 | 265348 | jasmina | — | — | 108360 |
 | 265349 | jasminblüten | — | — | 514219 |
 | 265350 | jasmine | — | — | 35602 |
@@ -5955,7 +5955,7 @@
 | 265943 | jemappes | — | — | 578306 |
 | 265944 | jembke | — | — | 481355 |
 | 265945 | jemehr | — | — | 456879 |
-| 265946 | jemen | — | — | 13780 |
+| 265946 | jemen | — | yaman | 13780 |
 | 265947 | jemeniten | — | — | 132295 |
 | 265948 | jemenitisch | — | — | 494237 |
 | 265949 | jemenitische | — | — | 88506 |
@@ -6124,10 +6124,10 @@
 | 266112 | jered | — | — | 556246 |
 | 266113 | jerem | — | — | 405696 |
 | 266114 | jeremi | — | — | 541978 |
-| 266115 | jeremia | — | — | 68887 |
+| 266115 | jeremia | — | yeremia | 68887 |
 | 266116 | jeremiae | — | — | 494238 |
 | 266117 | jeremiah | — | — | 58467 |
-| 266118 | jeremias | — | — | 44343 |
+| 266118 | jeremias | — | yeremia | 44343 |
 | 266119 | jeremie | — | — | 270150 |
 | 266120 | jeremies | — | — | 346811 |
 | 266121 | jeremy | — | — | 15557 |
@@ -6212,7 +6212,7 @@
 | 266200 | jesagt | — | — | 450991 |
 | 266201 | jesaia | — | — | 375103 |
 | 266202 | jesaias | — | — | 333345 |
-| 266203 | jesaja | — | — | 39699 |
+| 266203 | jesaja | — | yesaya | 39699 |
 | 266204 | jesajabuch | — | — | 601363 |
 | 266205 | jesajas | — | — | 292323 |
 | 266206 | jesberg | — | — | 156262 |
@@ -6549,7 +6549,7 @@
 | 266537 | jigsaws | — | — | 433451 |
 | 266538 | jigzaw | — | — | 259762 |
 | 266539 | jih | — | — | 215931 |
-| 266540 | jihad | — | — | 41644 |
+| 266540 | jihad | — | jihad | 41644 |
 | 266541 | jihadi | — | — | 243377 |
 | 266542 | jihadismus | — | — | 292330 |
 | 266543 | jihadist | — | — | 240238 |
@@ -6750,7 +6750,7 @@
 | 266738 | jobausschreibungen | — | — | 608987 |
 | 266739 | jobaussichten | — | — | 176635 |
 | 266740 | jobbe | — | — | 328956 |
-| 266741 | jobben | — | — | 75255 |
+| 266741 | jobben | — | pekerjaan | 75255 |
 | 266742 | jobber | — | — | 91081 |
 | 266743 | jobbern | — | — | 385054 |
 | 266744 | jobbeschreibung | — | — | 145877 |
@@ -6854,7 +6854,7 @@
 | 266842 | jockenhövel | — | — | 563550 |
 | 266843 | jockers | — | — | 507343 |
 | 266844 | jocketa | — | — | 593794 |
-| 266845 | jockey | — | — | 47909 |
+| 266845 | jockey | — | joki | 47909 |
 | 266846 | jockeys | — | — | 139944 |
 | 266847 | jockgrim | — | — | 221869 |
 | 266848 | jockisch | — | — | 375106 |
@@ -6950,7 +6950,7 @@
 | 266938 | jogg | — | — | 422161 |
 | 266939 | jogge | — | — | 109950 |
 | 266940 | joggeli | — | — | 194080 |
-| 266941 | joggen | — | — | 13781 |
+| 266941 | joggen | — | joging | 13781 |
 | 266942 | joggend | — | — | 556259 |
 | 266943 | jogger | — | — | 35604 |
 | 266944 | joggerin | — | — | 88510 |
@@ -6986,7 +6986,7 @@
 | 266974 | jogos | — | — | 521019 |
 | 266975 | jogurt | — | — | 113124 |
 | 266976 | jogurts | — | — | 608988 |
-| 266977 | joh | — | — | 21525 |
+| 266977 | joh | — | yohanes | 21525 |
 | 266978 | joha | — | — | 342272 |
 | 266979 | joham | — | — | 469108 |
 | 266980 | johan | — | — | 17543 |
@@ -7392,7 +7392,7 @@
 | 267380 | jordanes | — | — | 176640 |
 | 267381 | jordani | — | — | 586086 |
 | 267382 | jordanian | — | — | 259766 |
-| 267383 | jordanien | — | — | 15820 |
+| 267383 | jordanien | — | yordania | 15820 |
 | 267384 | jordaniens | — | — | 121456 |
 | 267385 | jordanier | — | — | 139947 |
 | 267386 | jordanisch | — | — | 253094 |
@@ -7604,7 +7604,7 @@
 | 267592 | jouffroy | — | — | 427741 |
 | 267593 | jouissance | — | — | 534974 |
 | 267594 | joukowsky | — | — | 601383 |
-| 267595 | joule | — | — | 55883 |
+| 267595 | joule | — | joule | 55883 |
 | 267596 | joules | — | — | 312173 |
 | 267597 | jounalisten | — | — | 500808 |
 | 267598 | joung | — | — | 312174 |
@@ -7646,7 +7646,7 @@
 | 267634 | journalistik | — | — | 62051 |
 | 267635 | journalistin | — | — | 9893 |
 | 267636 | journalistinnen | — | — | 43003 |
-| 267637 | journalistisch | — | — | 40325 |
+| 267637 | journalistisch | — | jurnalistik | 40325 |
 | 267638 | journalistische | — | — | 18829 |
 | 267639 | journalistischem | — | — | 246562 |
 | 267640 | journalistischen | — | — | 23838 |
@@ -7964,7 +7964,7 @@
 | 267952 | judaisten | — | — | 405712 |
 | 267953 | judaistik | — | — | 202043 |
 | 267954 | judaistische | — | — | 541996 |
-| 267955 | judas | — | — | 20161 |
+| 267955 | judas | — | yudas | 20161 |
 | 267956 | judasbaum | — | — | 534981 |
 | 267957 | judasbrief | — | — | 514248 |
 | 267958 | judaskuss | — | — | 439308 |
@@ -8098,7 +8098,7 @@
 | 268086 | judith | — | — | 10076 |
 | 268087 | juditha | — | — | 380102 |
 | 268088 | judiths | — | — | 160565 |
-| 268089 | judo | — | — | 20162 |
+| 268089 | judo | — | judo | 20162 |
 | 268090 | judoabteilung | — | — | 351363 |
 | 268091 | judoclub | — | — | 296273 |
 | 268092 | judohalle | — | — | 549222 |
@@ -8468,7 +8468,7 @@
 | 268456 | jugendleitern | — | — | 400435 |
 | 268457 | jugendleiters | — | — | 475282 |
 | 268458 | jugendleitung | — | — | 300208 |
-| 268459 | jugendlich | — | — | 19167 |
+| 268459 | jugendlich | — | muda | 19167 |
 | 268460 | jugendliche | — | — | 2088 |
 | 268461 | jugendlichem | — | — | 85986 |
 | 268462 | jugendlichen | — | — | 2472 |
@@ -8479,7 +8479,7 @@
 | 268467 | jugendlicher | — | — | 8205 |
 | 268468 | jugendlicheren | — | — | 542003 |
 | 268469 | jugendliches | — | — | 70998 |
-| 268470 | jugendlichkeit | — | — | 88513 |
+| 268470 | jugendlichkeit | — | pemuda | 88513 |
 | 268471 | jugendliebe | — | — | 48712 |
 | 268472 | jugendliga | — | — | 145881 |
 | 268473 | jugendligen | — | — | 563572 |
@@ -8764,7 +8764,7 @@
 | 268752 | jugendwort | — | — | 61164 |
 | 268753 | jugendwörter | — | — | 246568 |
 | 268754 | jugendzahnpflege | — | — | 375123 |
-| 268755 | jugendzeit | — | — | 33949 |
+| 268755 | jugendzeit | — | pemuda | 33949 |
 | 268756 | jugendzeiten | — | — | 259774 |
 | 268757 | jugendzeitschrift | — | — | 194088 |
 | 268758 | jugendzeitschriften | — | — | 253106 |
@@ -8801,7 +8801,7 @@
 | 268789 | jugoslavije | — | — | 422176 |
 | 268790 | jugoslawe | — | — | 277304 |
 | 268791 | jugoslawen | — | — | 84775 |
-| 268792 | jugoslawien | — | — | 14780 |
+| 268792 | jugoslawien | — | yugoslavia | 14780 |
 | 268793 | jugoslawienkrieg | — | — | 237176 |
 | 268794 | jugoslawienkriege | — | — | 316383 |
 | 268795 | jugoslawienkrieges | — | — | 542008 |
@@ -9126,7 +9126,7 @@
 | 269114 | jungfraujoch | — | — | 188999 |
 | 269115 | jungfrawen | — | — | 521045 |
 | 269116 | jungfreisinnigen | — | — | 296278 |
-| 269117 | jungfräulich | — | — | 76461 |
+| 269117 | jungfräulich | — | perawan | 76461 |
 | 269118 | jungfräuliche | — | — | 76462 |
 | 269119 | jungfräulichem | — | — | 475288 |
 | 269120 | jungfräulichen | — | — | 83551 |
@@ -9565,7 +9565,7 @@
 | 269553 | juristin | — | — | 31860 |
 | 269554 | juristinnen | — | — | 141880 |
 | 269555 | juristinnenbund | — | — | 549241 |
-| 269556 | juristisch | — | — | 12037 |
+| 269556 | juristisch | — | legal | 12037 |
 | 269557 | juristische | — | — | 7026 |
 | 269558 | juristischem | — | — | 116428 |
 | 269559 | juristischen | — | — | 8206 |
@@ -10004,7 +10004,7 @@
 | 269992 | jäkel | — | — | 143843 |
 | 269993 | jäkle | — | — | 494283 |
 | 269994 | jämlitz | — | — | 439327 |
-| 269995 | jämmerlich | — | — | 36170 |
+| 269995 | jämmerlich | — | payah | 36170 |
 | 269996 | jämmerliche | — | — | 74175 |
 | 269997 | jämmerlichen | — | — | 72059 |
 | 269998 | jämmerlicher | — | — | 99262 |
@@ -10114,9 +10114,9 @@
 | 270102 | jüdel | — | — | 586116 |
 | 270103 | jüden | — | — | 337805 |
 | 270104 | jüdenstrasse | — | — | 253113 |
-| 270105 | jüdin | — | — | 27163 |
+| 270105 | jüdin | — | yahudi | 27163 |
 | 270106 | jüdinnen | — | — | 57624 |
-| 270107 | jüdisch | — | — | 17221 |
+| 270107 | jüdisch | — | yahudi | 17221 |
 | 270108 | jüdische | — | — | 4582 |
 | 270109 | jüdischem | — | — | 61167 |
 | 270110 | jüdischen | — | — | 3498 |
@@ -10158,7 +10158,7 @@
 | 270146 | jüngers | — | — | 105250 |
 | 270147 | jüngerschaft | — | — | 263186 |
 | 270148 | jüngersdorf | — | — | 586117 |
-| 270149 | jüngling | — | — | 28516 |
+| 270149 | jüngling | — | bibit | 28516 |
 | 270150 | jünglinge | — | — | 47914 |
 | 270151 | jünglingen | — | — | 224944 |
 | 270152 | jünglings | — | — | 114742 |
@@ -10483,7 +10483,7 @@
 | 270471 | kabu | — | — | 439331 |
 | 270472 | kabuff | — | — | 158415 |
 | 270473 | kabuki | — | — | 114744 |
-| 270474 | kabul | — | — | 18168 |
+| 270474 | kabul | — | kabul | 18168 |
 | 270475 | kabuler | — | — | 249868 |
 | 270476 | kabuls | — | — | 167361 |
 | 270477 | kabupaten | — | — | 609037 |
@@ -11034,7 +11034,7 @@
 | 271022 | kaiphas | — | — | 213055 |
 | 271023 | kairat | — | — | 586132 |
 | 271024 | kairlindach | — | — | 514283 |
-| 271025 | kairo | — | — | 10819 |
+| 271025 | kairo | — | kairo | 10819 |
 | 271026 | kairoer | — | — | 97859 |
 | 271027 | kairos | — | — | 66879 |
 | 271028 | kairouan | — | — | 328986 |
@@ -11104,7 +11104,7 @@
 | 271092 | kaiserl | — | — | 149999 |
 | 271093 | kaiserlautern | — | — | 385081 |
 | 271094 | kaiserlei | — | — | 169577 |
-| 271095 | kaiserlich | — | — | 49504 |
+| 271095 | kaiserlich | — | imperial | 49504 |
 | 271096 | kaiserliche | — | — | 14502 |
 | 271097 | kaiserlichem | — | — | 174259 |
 | 271098 | kaiserlichen | — | — | 9016 |
@@ -11184,7 +11184,7 @@
 | 271172 | kaisertreue | — | — | 243393 |
 | 271173 | kaisertreuen | — | — | 259790 |
 | 271174 | kaisertreuer | — | — | 507392 |
-| 271175 | kaisertum | — | — | 55021 |
+| 271175 | kaisertum | — | kekaisaran | 55021 |
 | 271176 | kaisertums | — | — | 93700 |
 | 271177 | kaiserturm | — | — | 571014 |
 | 271178 | kaiserurkunde | — | — | 514286 |
@@ -11225,7 +11225,7 @@
 | 271213 | kaj | — | — | 91086 |
 | 271214 | kaja | — | — | 77631 |
 | 271215 | kajagoogoo | — | — | 422202 |
-| 271216 | kajak | — | — | 23044 |
+| 271216 | kajak | — | kayak | 23044 |
 | 271217 | kajakfahren | — | — | 213058 |
 | 271218 | kajakfahrer | — | — | 253119 |
 | 271219 | kajaks | — | — | 114746 |
@@ -11242,7 +11242,7 @@
 | 271230 | kajsa | — | — | 196698 |
 | 271231 | kajuja | — | — | 571016 |
 | 271232 | kajütboot | — | — | 451035 |
-| 271233 | kajüte | — | — | 67878 |
+| 271233 | kajüte | — | kabin | 67878 |
 | 271234 | kajüten | — | — | 288655 |
 | 271235 | kak | — | — | 96513 |
 | 271236 | kaka | — | — | 68897 |
@@ -11341,7 +11341,7 @@
 | 271329 | kalauer | — | — | 64923 |
 | 271330 | kalauern | — | — | 308162 |
 | 271331 | kalavryta | — | — | 380124 |
-| 271332 | kalb | — | — | 17223 |
+| 271332 | kalb | — | betis | 17223 |
 | 271333 | kalba | — | — | 337815 |
 | 271334 | kalbach | — | — | 114747 |
 | 271335 | kalbacher | — | — | 351390 |
@@ -11500,7 +11500,7 @@
 | 271488 | kalff | — | — | 304168 |
 | 271489 | kalgan | — | — | 521066 |
 | 271490 | kalgoorlie | — | — | 304169 |
-| 271491 | kali | — | — | 24226 |
+| 271491 | kali | — | kali | 24226 |
 | 271492 | kaliba | — | — | 507400 |
 | 271493 | kaliban | — | — | 609051 |
 | 271494 | kaliber | — | — | 13783 |
@@ -11521,9 +11521,9 @@
 | 271509 | kalicki | — | — | 535029 |
 | 271510 | kalidasa | — | — | 549262 |
 | 271511 | kalidünger | — | — | 445146 |
-| 271512 | kalif | — | — | 55024 |
+| 271512 | kalif | — | khalifah | 55024 |
 | 271513 | kalifa | — | — | 346845 |
-| 271514 | kalifat | — | — | 30904 |
+| 271514 | kalifat | — | khilafah | 30904 |
 | 271515 | kalifats | — | — | 87190 |
 | 271516 | kalifeldspat | — | — | 351393 |
 | 271517 | kalifen | — | — | 47187 |
@@ -11734,7 +11734,7 @@
 | 271722 | kalkstrasse | — | — | 521070 |
 | 271723 | kalktuff | — | — | 221890 |
 | 271724 | kalkuhl | — | — | 337818 |
-| 271725 | kalkulation | — | — | 24614 |
+| 271725 | kalkulation | — | penghitungan | 24614 |
 | 271726 | kalkulationen | — | — | 69941 |
 | 271727 | kalkulations | — | — | 487804 |
 | 271728 | kalkulationsbasis | — | — | 586145 |
@@ -11777,7 +11777,7 @@
 | 271765 | kalkwerk | — | — | 196700 |
 | 271766 | kalkwerke | — | — | 253123 |
 | 271767 | kalköfen | — | — | 273724 |
-| 271768 | kalkül | — | — | 21158 |
+| 271768 | kalkül | — | kalkulus | 21158 |
 | 271769 | kalküle | — | — | 270180 |
 | 271770 | kalkülen | — | — | 380129 |
 | 271771 | kalküls | — | — | 199388 |
@@ -12130,7 +12130,7 @@
 | 272118 | kambium | — | — | 240275 |
 | 272119 | kambli | — | — | 487813 |
 | 272120 | kambly | — | — | 375149 |
-| 272121 | kambodscha | — | — | 20818 |
+| 272121 | kambodscha | — | kamboja | 20818 |
 | 272122 | kambodschaner | — | — | 171906 |
 | 272123 | kambodschanern | — | — | 609054 |
 | 272124 | kambodschanisch | — | — | 433522 |
@@ -12158,7 +12158,7 @@
 | 272146 | kamehameha | — | — | 150003 |
 | 272147 | kamei | — | — | 270186 |
 | 272148 | kameke | — | — | 277324 |
-| 272149 | kamel | — | — | 28067 |
+| 272149 | kamel | — | unta | 28067 |
 | 272150 | kamele | — | — | 32886 |
 | 272151 | kamelen | — | — | 71005 |
 | 272152 | kamelfleisch | — | — | 487814 |
@@ -13075,7 +13075,7 @@
 | 273063 | kanari | — | — | 469177 |
 | 273064 | kanarien | — | — | 196711 |
 | 273065 | kanariengelb | — | — | 405752 |
-| 273066 | kanarienvogel | — | — | 71007 |
+| 273066 | kanarienvogel | — | kenari | 71007 |
 | 273067 | kanarienvogels | — | — | 390169 |
 | 273068 | kanarienvögel | — | — | 99271 |
 | 273069 | kanarienvögeln | — | — | 240281 |
@@ -13268,7 +13268,7 @@
 | 273256 | kannibalisieren | — | — | 215966 |
 | 273257 | kannibalisiert | — | — | 380140 |
 | 273258 | kannibalisierung | — | — | 370239 |
-| 273259 | kannibalismus | — | — | 49506 |
+| 273259 | kannibalismus | — | kanibalisme | 49506 |
 | 273260 | kannibalistische | — | — | 316412 |
 | 273261 | kannibalistischen | — | — | 320546 |
 | 273262 | kannich | — | — | 288663 |
@@ -13299,7 +13299,7 @@
 | 273287 | kanon | — | — | 22265 |
 | 273288 | kanonade | — | — | 162828 |
 | 273289 | kanonbildung | — | — | 422226 |
-| 273290 | kanone | — | — | 18832 |
+| 273290 | kanone | — | meriam | 18832 |
 | 273291 | kanonen | — | — | 13110 |
 | 273292 | kanonenbahn | — | — | 494333 |
 | 273293 | kanonenboot | — | — | 125019 |
@@ -13415,7 +13415,7 @@
 | 273403 | kantigkeit | — | — | 400494 |
 | 273404 | kantilene | — | — | 277333 |
 | 273405 | kantilenen | — | — | 329009 |
-| 273406 | kantine | — | — | 17225 |
+| 273406 | kantine | — | kantin | 17225 |
 | 273407 | kantinen | — | — | 52631 |
 | 273408 | kantinenessen | — | — | 179052 |
 | 273409 | kantiran | — | — | 514308 |
@@ -13976,7 +13976,7 @@
 | 273964 | kapitel | — | — | 2890 |
 | 273965 | kapiteleinteilung | — | — | 475329 |
 | 273966 | kapitelhaus | — | — | 356128 |
-| 273967 | kapitell | — | — | 99272 |
+| 273967 | kapitell | — | kapital | 99272 |
 | 273968 | kapitelle | — | — | 92414 |
 | 273969 | kapitellen | — | — | 126767 |
 | 273970 | kapitells | — | — | 253129 |
@@ -14007,7 +14007,7 @@
 | 273995 | kapitulationsurkunde | — | — | 342334 |
 | 273996 | kapitulationsverhandlungen | — | — | 507423 |
 | 273997 | kapituliere | — | — | 356130 |
-| 273998 | kapitulieren | — | — | 43010 |
+| 273998 | kapitulieren | — | menyerah | 43010 |
 | 273999 | kapitulierenden | — | — | 617247 |
 | 274000 | kapituliert | — | — | 40331 |
 | 274001 | kapitulierte | — | — | 109966 |
@@ -14067,7 +14067,7 @@
 | 274055 | kappadokischen | — | — | 308184 |
 | 274056 | kappadozien | — | — | 617249 |
 | 274057 | kappas | — | — | 281065 |
-| 274058 | kappe | — | — | 16088 |
+| 274058 | kappe | — | topi | 16088 |
 | 274059 | kappel | — | — | 44350 |
 | 274060 | kappelberg | — | — | 292372 |
 | 274061 | kappelen | — | — | 445175 |
@@ -14163,7 +14163,7 @@
 | 274151 | kaputtes | — | — | 42303 |
 | 274152 | kaputtgefahren | — | — | 494344 |
 | 274153 | kaputtgegangen | — | — | 95090 |
-| 274154 | kaputtgehen | — | — | 71010 |
+| 274154 | kaputtgehen | — | patah | 71010 |
 | 274155 | kaputtgeht | — | — | 150008 |
 | 274156 | kaputtgelacht | — | — | 356134 |
 | 274157 | kaputtgemacht | — | — | 74185 |
@@ -14179,7 +14179,7 @@
 | 274167 | kaputtzumachen | — | — | 130460 |
 | 274168 | kaputze | — | — | 218865 |
 | 274169 | kaputzenpulli | — | — | 578410 |
-| 274170 | kapuze | — | — | 22266 |
+| 274170 | kapuze | — | kap | 22266 |
 | 274171 | kapuzen | — | — | 64925 |
 | 274172 | kapuzenjacke | — | — | 87193 |
 | 274173 | kapuzenjacken | — | — | 346856 |
@@ -14282,7 +14282,7 @@
 | 274270 | karambolagen | — | — | 356135 |
 | 274271 | karamchand | — | — | 578414 |
 | 274272 | karamel | — | — | 130462 |
-| 274273 | karamell | — | — | 40333 |
+| 274273 | karamell | — | karamel | 40333 |
 | 274274 | karamellbonbons | — | — | 370247 |
 | 274275 | karamellcreme | — | — | 463031 |
 | 274276 | karamellen | — | — | 469192 |
@@ -14302,7 +14302,7 @@
 | 274290 | karans | — | — | 481440 |
 | 274291 | karansebesch | — | — | 609079 |
 | 274292 | karantanien | — | — | 333411 |
-| 274293 | karaoke | — | — | 28974 |
+| 274293 | karaoke | — | karaoke | 28974 |
 | 274294 | karaokebar | — | — | 411155 |
 | 274295 | karapetjan | — | — | 609080 |
 | 274296 | karas | — | — | 51815 |
@@ -14312,11 +14312,11 @@
 | 274300 | karasin | — | — | 416690 |
 | 274301 | karasjok | — | — | 507428 |
 | 274302 | karasu | — | — | 237201 |
-| 274303 | karat | — | — | 28520 |
+| 274303 | karat | — | karat | 28520 |
 | 274304 | karatajew | — | — | 469194 |
 | 274305 | karatas | — | — | 542091 |
 | 274306 | karataş | — | — | 563641 |
-| 274307 | karate | — | — | 14013 |
+| 274307 | karate | — | karate | 14013 |
 | 274308 | karateabteilung | — | — | 400506 |
 | 274309 | karateclub | — | — | 556347 |
 | 274310 | karatedo | — | — | 586177 |
@@ -14516,7 +14516,7 @@
 | 274504 | karfreitagsprozession | — | — | 288671 |
 | 274505 | karfunkel | — | — | 186466 |
 | 274506 | karfunkelstein | — | — | 563648 |
-| 274507 | karg | — | — | 38568 |
+| 274507 | karg | — | tandus | 38568 |
 | 274508 | karge | — | — | 48718 |
 | 274509 | kargel | — | — | 351418 |
 | 274510 | kargem | — | — | 273747 |
@@ -14564,7 +14564,7 @@
 | 274552 | karig | — | — | 370254 |
 | 274553 | karikari | — | — | 521098 |
 | 274554 | karikative | — | — | 535066 |
-| 274555 | karikatur | — | — | 15561 |
+| 274555 | karikatur | — | karikatur | 15561 |
 | 274556 | karikaturen | — | — | 23459 |
 | 274557 | karikaturenpreis | — | — | 578416 |
 | 274558 | karikaturenstreit | — | — | 475333 |
@@ -14846,7 +14846,7 @@
 | 274834 | karney | — | — | 475338 |
 | 274835 | karni | — | — | 549292 |
 | 274836 | karnick | — | — | 609091 |
-| 274837 | karnickel | — | — | 92417 |
+| 274837 | karnickel | — | kelinci | 92417 |
 | 274838 | karnies | — | — | 593892 |
 | 274839 | karnik | — | — | 593893 |
 | 274840 | karnin | — | — | 249901 |
@@ -14904,7 +14904,7 @@
 | 274892 | karos | — | — | 83563 |
 | 274893 | karosse | — | — | 89787 |
 | 274894 | karossen | — | — | 150010 |
-| 274895 | karosserie | — | — | 21528 |
+| 274895 | karosserie | — | karoseri | 21528 |
 | 274896 | karosseriebau | — | — | 152038 |
 | 274897 | karosseriebauer | — | — | 202069 |
 | 274898 | karosseriedesign | — | — | 427803 |
@@ -14920,7 +14920,7 @@
 | 274908 | karosseriewerkstatt | — | — | 385108 |
 | 274909 | karotin | — | — | 181443 |
 | 274910 | karotis | — | — | 243410 |
-| 274911 | karotte | — | — | 37968 |
+| 274911 | karotte | — | wortel | 37968 |
 | 274912 | karotten | — | — | 19505 |
 | 274913 | karottengemüse | — | — | 609093 |
 | 274914 | karottenkuchen | — | — | 256520 |
@@ -14979,7 +14979,7 @@
 | 274967 | karre | — | — | 18512 |
 | 274968 | karree | — | — | 67883 |
 | 274969 | karrees | — | — | 234059 |
-| 274970 | karren | — | — | 17546 |
+| 274970 | karren | — | kereta | 17546 |
 | 274971 | karrenbauer | — | — | 37969 |
 | 274972 | karrenbauers | — | — | 514323 |
 | 274973 | karrenberg | — | — | 270192 |
@@ -15113,7 +15113,7 @@
 | 275101 | karstwasser | — | — | 578419 |
 | 275102 | karstädt | — | — | 266672 |
 | 275103 | karsunke | — | — | 494356 |
-| 275104 | kart | — | — | 16089 |
+| 275104 | kart | — | kereta | 16089 |
 | 275105 | karta | — | — | 292382 |
 | 275106 | kartal | — | — | 224969 |
 | 275107 | kartanin | — | — | 400511 |
@@ -15121,7 +15121,7 @@
 | 275109 | kartausen | — | — | 494357 |
 | 275110 | kartbahn | — | — | 139968 |
 | 275111 | karte | — | — | 1148 |
-| 275112 | kartei | — | — | 47188 |
+| 275112 | kartei | — | berkas | 47188 |
 | 275113 | karteien | — | — | 176670 |
 | 275114 | karteikarte | — | — | 119785 |
 | 275115 | karteikarten | — | — | 56730 |
@@ -15131,7 +15131,7 @@
 | 275119 | karteileiche | — | — | 308193 |
 | 275120 | karteileichen | — | — | 156295 |
 | 275121 | kartel | — | — | 475342 |
-| 275122 | kartell | — | — | 23460 |
+| 275122 | kartell | — | kartel | 23460 |
 | 275123 | kartellabsprachen | — | — | 346868 |
 | 275124 | kartellamt | — | — | 58477 |
 | 275125 | kartellamtes | — | — | 451077 |
@@ -15308,7 +15308,7 @@
 | 275296 | kartli | — | — | 405772 |
 | 275297 | kartmann | — | — | 445185 |
 | 275298 | kartnig | — | — | 400514 |
-| 275299 | kartoffel | — | — | 11201 |
+| 275299 | kartoffel | — | kentang | 11201 |
 | 275300 | kartoffelacker | — | — | 243412 |
 | 275301 | kartoffelanbau | — | — | 210271 |
 | 275302 | kartoffelauflauf | — | — | 230961 |
@@ -15490,7 +15490,7 @@
 | 275478 | kasachische | — | — | 118112 |
 | 275479 | kasachischen | — | — | 67885 |
 | 275480 | kasachischer | — | — | 296320 |
-| 275481 | kasachstan | — | — | 19506 |
+| 275481 | kasachstan | — | kazakhstan | 19506 |
 | 275482 | kasachstans | — | — | 134202 |
 | 275483 | kasack | — | — | 160592 |
 | 275484 | kasacks | — | — | 514332 |
@@ -15611,7 +15611,7 @@
 | 275599 | kasimir | — | — | 42305 |
 | 275600 | kasimirs | — | — | 237207 |
 | 275601 | kasing | — | — | 475349 |
-| 275602 | kasino | — | — | 36174 |
+| 275602 | kasino | — | kasino | 36174 |
 | 275603 | kasinos | — | — | 68906 |
 | 275604 | kasinostrasse | — | — | 411171 |
 | 275605 | kasischke | — | — | 593904 |
@@ -15771,7 +15771,7 @@
 | 275759 | kassenvertrag | — | — | 527941 |
 | 275760 | kassenverwalter | — | — | 365441 |
 | 275761 | kassenverwaltung | — | — | 375177 |
-| 275762 | kassenwart | — | — | 69947 |
+| 275762 | kassenwart | — | bendahara | 69947 |
 | 275763 | kassenwartes | — | — | 360674 |
 | 275764 | kassenwartin | — | — | 266673 |
 | 275765 | kassenwarts | — | — | 527942 |
@@ -15790,7 +15790,7 @@
 | 275778 | kasserole | — | — | 593906 |
 | 275779 | kasserolle | — | — | 165038 |
 | 275780 | kasserollen | — | — | 469215 |
-| 275781 | kassette | — | — | 24228 |
+| 275781 | kassette | — | kaset | 24228 |
 | 275782 | kassetten | — | — | 30399 |
 | 275783 | kassettendeck | — | — | 249908 |
 | 275784 | kassettendecke | — | — | 189019 |
@@ -15804,11 +15804,11 @@
 | 275792 | kassian | — | — | 237208 |
 | 275793 | kassiber | — | — | 256526 |
 | 275794 | kassie | — | — | 370260 |
-| 275795 | kassier | — | — | 51818 |
+| 275795 | kassier | — | bendahara | 51818 |
 | 275796 | kassiere | — | — | 72070 |
 | 275797 | kassieren | — | — | 11835 |
 | 275798 | kassierer | — | — | 16365 |
-| 275799 | kassiererin | — | — | 20164 |
+| 275799 | kassiererin | — | kasir | 20164 |
 | 275800 | kassiererinnen | — | — | 126776 |
 | 275801 | kassierern | — | — | 266674 |
 | 275802 | kassierers | — | — | 194119 |
@@ -15861,7 +15861,7 @@
 | 275849 | kastanienweg | — | — | 365443 |
 | 275850 | kastanienwälder | — | — | 439389 |
 | 275851 | kastberger | — | — | 445189 |
-| 275852 | kaste | — | — | 44353 |
+| 275852 | kaste | — | kasta | 44353 |
 | 275853 | kasteel | — | — | 439390 |
 | 275854 | kasteien | — | — | 237209 |
 | 275855 | kastein | — | — | 500905 |
@@ -16065,7 +16065,7 @@
 | 276053 | katapultierte | — | — | 126780 |
 | 276054 | katapultierten | — | — | 316438 |
 | 276055 | katapults | — | — | 549310 |
-| 276056 | katar | — | — | 15313 |
+| 276056 | katar | — | qatar | 15313 |
 | 276057 | katara | — | — | 183911 |
 | 276058 | katarakt | — | — | 84786 |
 | 276059 | katarakte | — | — | 300253 |
@@ -16262,7 +16262,7 @@
 | 276250 | katheder | — | — | 165041 |
 | 276251 | kathedra | — | — | 263214 |
 | 276252 | kathedral | — | — | 333421 |
-| 276253 | kathedrale | — | — | 13784 |
+| 276253 | kathedrale | — | katedral | 13784 |
 | 276254 | kathedralen | — | — | 54242 |
 | 276255 | kathedralkapitel | — | — | 507458 |
 | 276256 | kathedralkirche | — | — | 224973 |
@@ -16314,7 +16314,7 @@
 | 276302 | katholen | — | — | 221909 |
 | 276303 | katholicismus | — | — | 549313 |
 | 276304 | katholieke | — | — | 469218 |
-| 276305 | katholik | — | — | 27167 |
+| 276305 | katholik | — | katolik | 27167 |
 | 276306 | katholiken | — | — | 7765 |
 | 276307 | katholikenrat | — | — | 593915 |
 | 276308 | katholikentag | — | — | 77641 |
@@ -16322,7 +16322,7 @@
 | 276310 | katholikentagen | — | — | 346878 |
 | 276311 | katholikentages | — | — | 183912 |
 | 276312 | katholikentags | — | — | 246616 |
-| 276313 | katholikin | — | — | 79949 |
+| 276313 | katholikin | — | katolik | 79949 |
 | 276314 | katholikinnen | — | — | 312240 |
 | 276315 | katholikos | — | — | 230965 |
 | 276316 | katholisch | — | — | 13111 |
@@ -16626,7 +16626,7 @@
 | 276614 | kauderwelsch | — | — | 49509 |
 | 276615 | kaue | — | — | 93708 |
 | 276616 | kauebene | — | — | 542118 |
-| 276617 | kauen | — | — | 21881 |
+| 276617 | kauen | — | kunyah | 21881 |
 | 276618 | kauend | — | — | 169598 |
 | 276619 | kauende | — | — | 370274 |
 | 276620 | kauenden | — | — | 400526 |
@@ -16992,7 +16992,7 @@
 | 276980 | kautionszahlung | — | — | 451097 |
 | 276981 | kautokeino | — | — | 481470 |
 | 276982 | kautsch | — | — | 324809 |
-| 276983 | kautschuk | — | — | 35046 |
+| 276983 | kautschuk | — | karet | 35046 |
 | 276984 | kautschukbaum | — | — | 487862 |
 | 276985 | kautschukbäume | — | — | 549328 |
 | 276986 | kautschuke | — | — | 563674 |
@@ -17250,9 +17250,9 @@
 | 277238 | keats | — | — | 87198 |
 | 277239 | keb | — | — | 134206 |
 | 277240 | keba | — | — | 300263 |
-| 277241 | kebab | — | — | 46457 |
+| 277241 | kebab | — | kebab | 46457 |
 | 277242 | kebabs | — | — | 266683 |
-| 277243 | kebap | — | — | 78801 |
+| 277243 | kebap | — | kebab | 78801 |
 | 277244 | kebbel | — | — | 535104 |
 | 277245 | kebede | — | — | 360690 |
 | 277246 | kebekus | — | — | 102224 |
@@ -17528,7 +17528,7 @@
 | 277516 | keijo | — | — | 500921 |
 | 277517 | keikaku | — | — | 427828 |
 | 277518 | keiko | — | — | 102226 |
-| 277519 | keil | — | — | 15826 |
+| 277519 | keil | — | tumpukan | 15826 |
 | 277520 | keila | — | — | 463063 |
 | 277521 | keilabsatz | — | — | 118118 |
 | 277522 | keilabsätze | — | — | 494379 |
@@ -17579,7 +17579,7 @@
 | 277567 | keilte | — | — | 527964 |
 | 277568 | keilwerth | — | — | 475362 |
 | 277569 | keilwitz | — | — | 521124 |
-| 277570 | keim | — | — | 18835 |
+| 277570 | keim | — | kuman | 18835 |
 | 277571 | keimbahn | — | — | 243425 |
 | 277572 | keimbelastung | — | — | 266686 |
 | 277573 | keimbildung | — | — | 263221 |
@@ -17870,7 +17870,7 @@
 | 277858 | kellmünz | — | — | 312252 |
 | 277859 | kellner | — | pelayan | 9364 |
 | 277860 | kellnerei | — | — | 451105 |
-| 277861 | kellnerin | — | — | 27620 |
+| 277861 | kellnerin | — | pelayan | 27620 |
 | 277862 | kellnerinnen | — | — | 91102 |
 | 277863 | kellnerjob | — | — | 514365 |
 | 277864 | kellnern | — | — | 56736 |
@@ -17952,7 +17952,7 @@
 | 277940 | kelton | — | — | 324815 |
 | 277941 | keltsch | — | — | 400537 |
 | 277942 | kelty | — | — | 542134 |
-| 277943 | kelvin | — | — | 32378 |
+| 277943 | kelvin | — | kelvin | 32378 |
 | 277944 | kelz | — | — | 218878 |
 | 277945 | kelze | — | — | 571102 |
 | 277946 | kelzenberg | — | — | 456992 |
@@ -18098,7 +18098,7 @@
 | 278086 | kengeter | — | — | 296341 |
 | 278087 | kengo | — | — | 316452 |
 | 278088 | keni | — | — | 563689 |
-| 278089 | kenia | — | — | 12457 |
+| 278089 | kenia | — | kenya | 12457 |
 | 278090 | kenianer | — | — | 63973 |
 | 278091 | kenianerin | — | — | 189028 |
 | 278092 | kenianerinnen | — | — | 542138 |
@@ -18592,7 +18592,7 @@
 | 278580 | kerndämmung | — | — | 586238 |
 | 278581 | kerne | — | — | 20822 |
 | 278582 | kerneigenschaften | — | — | 601523 |
-| 278583 | kernel | — | — | 28978 |
+| 278583 | kernel | — | kernel | 28978 |
 | 278584 | kernelement | — | — | 103761 |
 | 278585 | kernelemente | — | — | 128608 |
 | 278586 | kernelementen | — | — | 405802 |
@@ -18893,7 +18893,7 @@
 | 278881 | kerygma | — | — | 204761 |
 | 278882 | kerz | — | — | 240310 |
 | 278883 | kerzchen | — | — | 475378 |
-| 278884 | kerze | — | — | 12234 |
+| 278884 | kerze | — | lilin | 12234 |
 | 278885 | kerzel | — | — | 329059 |
 | 278886 | kerzen | — | — | 8534 |
 | 278887 | kerzenbeleuchtung | — | — | 507491 |
@@ -19134,7 +19134,7 @@
 | 279122 | kettenglied | — | — | 202096 |
 | 279123 | kettenglieder | — | — | 147923 |
 | 279124 | kettengliedern | — | — | 281094 |
-| 279125 | kettenhemd | — | — | 97873 |
+| 279125 | kettenhemd | — | zirah | 97873 |
 | 279126 | kettenhemden | — | — | 196737 |
 | 279127 | kettenhofweg | — | — | 427850 |
 | 279128 | kettenhund | — | — | 189032 |
@@ -19387,7 +19387,7 @@
 | 279375 | khair | — | — | 400549 |
 | 279376 | khajiit | — | — | 521138 |
 | 279377 | khajuraho | — | — | 433594 |
-| 279378 | khaki | — | — | 59405 |
+| 279378 | khaki | — | kaki | 59405 |
 | 279379 | khakifarbene | — | — | 400550 |
 | 279380 | khakifarbenen | — | — | 356163 |
 | 279381 | khakis | — | — | 563702 |
@@ -19659,7 +19659,7 @@
 | 279647 | kieber | — | — | 360708 |
 | 279648 | kieberer | — | — | 527988 |
 | 279649 | kiebingen | — | — | 365474 |
-| 279650 | kiebitz | — | — | 95104 |
+| 279650 | kiebitz | — | kepo | 95104 |
 | 279651 | kiebitzberg | — | — | 514386 |
 | 279652 | kiebitze | — | — | 181454 |
 | 279653 | kiebitzen | — | — | 346904 |
@@ -19854,7 +19854,7 @@
 | 279842 | kiersper | — | — | 469254 |
 | 279843 | kierst | — | — | 342372 |
 | 279844 | kiersten | — | — | 571127 |
-| 279845 | kies | — | — | 18515 |
+| 279845 | kies | — | kerikil | 18515 |
 | 279846 | kiesabbau | — | — | 128614 |
 | 279847 | kiesabbaus | — | — | 439424 |
 | 279848 | kiesablagerungen | — | — | 609161 |
@@ -19868,7 +19868,7 @@
 | 279856 | kiesbänken | — | — | 360710 |
 | 279857 | kieschke | — | — | 521141 |
 | 279858 | kiese | — | — | 150024 |
-| 279859 | kiesel | — | — | 36759 |
+| 279859 | kiesel | — | kerikil | 36759 |
 | 279860 | kieselalge | — | — | 601544 |
 | 279861 | kieselalgen | — | — | 191637 |
 | 279862 | kieselbach | — | — | 174292 |

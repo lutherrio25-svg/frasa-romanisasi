@@ -248,7 +248,7 @@
 | 280236 | kimmy | — | — | 91105 |
 | 280237 | kimo | — | — | 183930 |
 | 280238 | kimon | — | — | 174296 |
-| 280239 | kimono | — | — | 56739 |
+| 280239 | kimono | — | kimono | 56739 |
 | 280240 | kimonos | — | — | 139986 |
 | 280241 | kimpel | — | — | 186488 |
 | 280242 | kimpolung | — | — | 475395 |
@@ -738,7 +738,7 @@
 | 280726 | kindermusicals | — | — | 312273 |
 | 280727 | kindermusik | — | — | 234087 |
 | 280728 | kindermusiktheater | — | — | 494411 |
-| 280729 | kindermädchen | — | — | 41656 |
+| 280729 | kindermädchen | — | pengasuh | 41656 |
 | 280730 | kindermädchens | — | — | 266707 |
 | 280731 | kindermärchen | — | — | 181459 |
 | 280732 | kindermöbel | — | — | 342380 |
@@ -1265,7 +1265,7 @@
 | 281253 | kinks | — | — | 95109 |
 | 281254 | kinky | — | — | 66890 |
 | 281255 | kinley | — | — | 273782 |
-| 281256 | kinn | — | — | 14274 |
+| 281256 | kinn | — | dagu | 14274 |
 | 281257 | kinna | — | — | 451139 |
 | 281258 | kinnaman | — | — | 439441 |
 | 281259 | kinnan | — | — | 601563 |
@@ -2340,13 +2340,13 @@
 | 282328 | kirschbaumholz | — | — | 270237 |
 | 282329 | kirschbaums | — | — | 337893 |
 | 282330 | kirschberg | — | — | 351488 |
-| 282331 | kirschblüte | — | — | 93718 |
+| 282331 | kirschblüte | — | sakura | 93718 |
 | 282332 | kirschblüten | — | — | 82349 |
 | 282333 | kirschblütenfest | — | — | 202107 |
 | 282334 | kirschblütenzeit | — | — | 528025 |
 | 282335 | kirschbäume | — | — | 105275 |
 | 282336 | kirschbäumen | — | — | 189039 |
-| 282337 | kirsche | — | — | 28523 |
+| 282337 | kirsche | — | ceri | 28523 |
 | 282338 | kirschen | — | — | 22272 |
 | 282339 | kirschenallee | — | — | 475421 |
 | 282340 | kirschenbaum | — | — | 380219 |
@@ -2874,7 +2874,7 @@
 | 282862 | klammerbeutel | — | — | 411232 |
 | 282863 | klammere | — | — | 116460 |
 | 282864 | klammergriff | — | — | 296368 |
-| 282865 | klammern | — | — | 11014 |
+| 282865 | klammern | — | cakar | 11014 |
 | 282866 | klammernd | — | — | 395318 |
 | 282867 | klammernde | — | — | 609206 |
 | 282868 | klammernden | — | — | 549398 |
@@ -3158,7 +3158,7 @@
 | 283146 | klapptür | — | — | 494440 |
 | 283147 | klapptüren | — | — | 457057 |
 | 283148 | klaproth | — | — | 167413 |
-| 283149 | klaps | — | — | 55907 |
+| 283149 | klaps | — | tamparan | 55907 |
 | 283150 | klapse | — | — | 52638 |
 | 283151 | klapsen | — | — | 370331 |
 | 283152 | klapsmühle | — | — | 147935 |
@@ -3459,7 +3459,7 @@
 | 283447 | klassierten | — | — | 210300 |
 | 283448 | klassierung | — | — | 179089 |
 | 283449 | klassierungen | — | — | 469302 |
-| 283450 | klassifikation | — | — | 21885 |
+| 283450 | klassifikation | — | klasifikasi | 21885 |
 | 283451 | klassifikationen | — | — | 91110 |
 | 283452 | klassifikations | — | — | 463126 |
 | 283453 | klassifikationsgesellschaften | — | — | 514432 |
@@ -3482,7 +3482,7 @@
 | 283470 | klassifizierten | — | — | 108411 |
 | 283471 | klassifizierter | — | — | 320613 |
 | 283472 | klassifiziertes | — | — | 494441 |
-| 283473 | klassifizierung | — | — | 23468 |
+| 283473 | klassifizierung | — | klasifikasi | 23468 |
 | 283474 | klassifizierungen | — | — | 121498 |
 | 283475 | klassifizierungs | — | — | 578521 |
 | 283476 | klassifizierungssystem | — | — | 333478 |
@@ -3529,14 +3529,14 @@
 | 283517 | klastischen | — | — | 360749 |
 | 283518 | klat | — | — | 457059 |
 | 283519 | klatovy | — | — | 270244 |
-| 283520 | klatsch | — | — | 21532 |
+| 283520 | klatsch | — | gosip | 21532 |
 | 283521 | klatschbase | — | — | 507544 |
 | 283522 | klatschbasen | — | — | 507545 |
 | 283523 | klatschblatt | — | — | 284917 |
 | 283524 | klatschblätter | — | — | 213106 |
 | 283525 | klatschblättern | — | — | 385174 |
 | 283526 | klatsche | — | — | 23051 |
-| 283527 | klatschen | — | — | 12459 |
+| 283527 | klatschen | — | menampar | 12459 |
 | 283528 | klatschend | — | — | 169615 |
 | 283529 | klatschende | — | — | 266724 |
 | 283530 | klatschenden | — | — | 266725 |
@@ -3581,7 +3581,7 @@
 | 283569 | klaudia | — | — | 79968 |
 | 283570 | klaudius | — | — | 333479 |
 | 283571 | klaudy | — | — | 300311 |
-| 283572 | klaue | — | — | 37357 |
+| 283572 | klaue | — | cakar | 37357 |
 | 283573 | klauen | — | — | 6908 |
 | 283574 | klauenglied | — | — | 617383 |
 | 283575 | klauenkupplung | — | — | 571163 |
@@ -3599,7 +3599,7 @@
 | 283587 | klausch | — | — | 342408 |
 | 283588 | klausdorf | — | — | 221935 |
 | 283589 | klause | — | — | 68924 |
-| 283590 | klausel | — | — | 15831 |
+| 283590 | klausel | — | syarat | 15831 |
 | 283591 | klauseln | — | — | 31867 |
 | 283592 | klausen | — | — | 74200 |
 | 283593 | klausenberg | — | — | 312291 |
@@ -3619,7 +3619,7 @@
 | 283607 | klausjürgen | — | — | 370333 |
 | 283608 | klausmann | — | — | 202113 |
 | 283609 | klausmeier | — | — | 535167 |
-| 283610 | klausner | — | — | 96536 |
+| 283610 | klausner | — | resi | 96536 |
 | 283611 | klausnerin | — | — | 528042 |
 | 283612 | klausners | — | — | 494445 |
 | 283613 | klausnitzer | — | — | 253201 |
@@ -3798,7 +3798,7 @@
 | 283786 | klebelsberg | — | — | 266728 |
 | 283787 | klebemasse | — | — | 416760 |
 | 283788 | klebemittel | — | — | 263251 |
-| 283789 | kleben | — | — | 10078 |
+| 283789 | kleben | — | melekat | 10078 |
 | 283790 | klebend | — | — | 281124 |
 | 283791 | klebende | — | — | 231004 |
 | 283792 | klebenden | — | — | 225009 |
@@ -3807,7 +3807,7 @@
 | 283795 | klebepistole | — | — | 395325 |
 | 283796 | klebepunkte | — | — | 542205 |
 | 283797 | klebepunkten | — | — | 494450 |
-| 283798 | kleber | — | — | 16944 |
+| 283798 | kleber | — | lem | 16944 |
 | 283799 | klebereiweiss | — | — | 320618 |
 | 283800 | kleberg | — | — | 439471 |
 | 283801 | klebern | — | — | 333482 |
@@ -3831,7 +3831,7 @@
 | 283819 | klebold | — | — | 451164 |
 | 283820 | klebow | — | — | 481547 |
 | 283821 | klebreis | — | — | 174309 |
-| 283822 | klebrig | — | — | 37978 |
+| 283822 | klebrig | — | lengket | 37978 |
 | 283823 | klebrige | — | — | 53463 |
 | 283824 | klebrigem | — | — | 281125 |
 | 283825 | klebrigen | — | — | 53464 |
@@ -3843,7 +3843,7 @@
 | 283831 | klebsiella | — | — | 234103 |
 | 283832 | klebsiellen | — | — | 445261 |
 | 283833 | klebst | — | — | 99299 |
-| 283834 | klebstoff | — | — | 38580 |
+| 283834 | klebstoff | — | lem | 38580 |
 | 283835 | klebstoffe | — | — | 83581 |
 | 283836 | klebstoffen | — | — | 162865 |
 | 283837 | klebstoffes | — | — | 445262 |
@@ -3869,7 +3869,7 @@
 | 283857 | klecksen | — | — | 288727 |
 | 283858 | kleckst | — | — | 586299 |
 | 283859 | kleditzsch | — | — | 500968 |
-| 283860 | klee | — | — | 19171 |
+| 283860 | klee | — | semanggi | 19171 |
 | 283861 | kleearten | — | — | 405848 |
 | 283862 | kleebank | — | — | 411244 |
 | 283863 | kleeberg | — | — | 106860 |
@@ -3923,7 +3923,7 @@
 | 283911 | kleiderablage | — | — | 594015 |
 | 283912 | kleiderausgabe | — | — | 457063 |
 | 283913 | kleiderauswahl | — | — | 535175 |
-| 283914 | kleiderbügel | — | — | 68926 |
+| 283914 | kleiderbügel | — | gantungan | 68926 |
 | 283915 | kleiderbügeln | — | — | 316486 |
 | 283916 | kleiderbürste | — | — | 463130 |
 | 283917 | kleidercontainer | — | — | 463131 |
@@ -4377,7 +4377,7 @@
 | 284365 | kleinlein | — | — | 308252 |
 | 284366 | kleinleipisch | — | — | 542210 |
 | 284367 | kleinlibellen | — | — | 578531 |
-| 284368 | kleinlich | — | — | 33953 |
+| 284368 | kleinlich | — | rewel | 33953 |
 | 284369 | kleinliche | — | — | 128635 |
 | 284370 | kleinlichen | — | — | 140000 |
 | 284371 | kleinlicher | — | — | 216017 |
@@ -4683,7 +4683,7 @@
 | 284671 | klemmbrett | — | — | 100749 |
 | 284672 | klemmbretter | — | — | 395331 |
 | 284673 | klemme | — | — | 30405 |
-| 284674 | klemmen | — | — | 28979 |
+| 284674 | klemmen | — | remas | 28979 |
 | 284675 | klemmende | — | — | 370338 |
 | 284676 | klemmenden | — | — | 411254 |
 | 284677 | klemmenspannung | — | — | 390275 |
@@ -4966,7 +4966,7 @@
 | 284954 | klien | — | — | 106863 |
 | 284955 | klieneberger | — | — | 578539 |
 | 284956 | klient | — | — | 35051 |
-| 284957 | klientel | — | — | 17550 |
+| 284957 | klientel | — | pelanggan | 17550 |
 | 284958 | klientelismus | — | — | 240347 |
 | 284959 | klientelpartei | — | — | 457072 |
 | 284960 | klientelpolitik | — | — | 93723 |
@@ -5206,7 +5206,7 @@
 | 285194 | klimatisierung | — | — | 89808 |
 | 285195 | klimatologe | — | — | 296383 |
 | 285196 | klimatologen | — | — | 240351 |
-| 285197 | klimatologie | — | — | 99301 |
+| 285197 | klimatologie | — | klimatologi | 99301 |
 | 285198 | klimatologisch | — | — | 494462 |
 | 285199 | klimatologische | — | — | 253210 |
 | 285200 | klimatologischen | — | — | 292461 |
@@ -5296,7 +5296,7 @@
 | 285284 | klingande | — | — | 380252 |
 | 285285 | klingbeil | — | — | 62074 |
 | 285286 | klingberg | — | — | 196766 |
-| 285287 | klinge | — | — | 10440 |
+| 285287 | klinge | — | bilah | 10440 |
 | 285288 | klingeberg | — | — | 535194 |
 | 285289 | klingebiel | — | — | 213115 |
 | 285290 | klingel | — | — | 20490 |
@@ -5443,7 +5443,7 @@
 | 285431 | klinikvorstand | — | — | 475461 |
 | 285432 | klinikärzte | — | — | 263258 |
 | 285433 | klinikärzten | — | — | 469322 |
-| 285434 | klinisch | — | — | 25039 |
+| 285434 | klinisch | — | klinis | 25039 |
 | 285435 | klinische | — | — | 11202 |
 | 285436 | klinischem | — | — | 266740 |
 | 285437 | klinischen | — | — | 13566 |
@@ -5499,7 +5499,7 @@
 | 285487 | klip | — | — | 259869 |
 | 285488 | klipp | — | — | 39719 |
 | 285489 | klippan | — | — | 375247 |
-| 285490 | klippe | — | — | 25875 |
+| 285490 | klippe | — | tebing | 25875 |
 | 285491 | klippel | — | — | 160641 |
 | 285492 | klippen | — | — | 21534 |
 | 285493 | klippeneck | — | — | 416773 |
@@ -5890,7 +5890,7 @@
 | 285878 | klotsch | — | — | 563804 |
 | 285879 | klotten | — | — | 145940 |
 | 285880 | klotter | — | — | 351508 |
-| 285881 | klotz | — | — | 20491 |
+| 285881 | klotz | — | balok | 20491 |
 | 285882 | klotzbach | — | — | 266747 |
 | 285883 | klotzbücher | — | — | 351509 |
 | 285884 | klotze | — | — | 542223 |
@@ -5949,7 +5949,7 @@
 | 285937 | kluckhohn | — | — | 342420 |
 | 285938 | kludas | — | — | 617415 |
 | 285939 | klueting | — | — | 380257 |
-| 285940 | kluft | — | — | 20825 |
+| 285940 | kluft | — | jurang | 20825 |
 | 285941 | kluften | — | — | 375249 |
 | 285942 | kluftern | — | — | 277402 |
 | 285943 | kluftinger | — | — | 171953 |
@@ -5982,7 +5982,7 @@
 | 285970 | klumm | — | — | 542225 |
 | 285971 | klump | — | — | 96540 |
 | 285972 | klumpe | — | — | 356218 |
-| 285973 | klumpen | — | — | 29451 |
+| 285973 | klumpen | — | bacot | 29451 |
 | 285974 | klumpenbildung | — | — | 556475 |
 | 285975 | klumpenrisiken | — | — | 433653 |
 | 285976 | klumpenrisiko | — | — | 202128 |
@@ -6047,7 +6047,7 @@
 | 286035 | kläfft | — | — | 171954 |
 | 286036 | kläffte | — | — | 586330 |
 | 286037 | kläger | — | penggugat | 8845 |
-| 286038 | klägerin | — | — | 20166 |
+| 286038 | klägerin | — | penggugat | 20166 |
 | 286039 | klägerinnen | — | — | 171955 |
 | 286040 | klägerische | — | — | 380259 |
 | 286041 | klägerischen | — | — | 221939 |
@@ -6096,7 +6096,7 @@
 | 286084 | klärteiche | — | — | 500986 |
 | 286085 | klärteichen | — | — | 535207 |
 | 286086 | klärten | — | — | 97890 |
-| 286087 | klärung | — | — | 11419 |
+| 286087 | klärung | — | kliring | 11419 |
 | 286088 | klärungen | — | — | 174320 |
 | 286089 | klärungs | — | — | 427916 |
 | 286090 | klärungsbedarf | — | — | 123281 |
@@ -6216,7 +6216,7 @@
 | 286204 | kmet | — | — | 405872 |
 | 286205 | kmi | — | — | 333502 |
 | 286206 | kmo | — | — | 427917 |
-| 286207 | kmu | — | — | 20826 |
+| 286207 | kmu | — | ukm | 20826 |
 | 286208 | kmu's | — | — | 329110 |
 | 286209 | kmus | — | — | 76485 |
 | 286210 | kna | — | — | 92430 |
@@ -6307,7 +6307,7 @@
 | 286295 | knaggen | — | — | 270258 |
 | 286296 | knak | — | — | 346952 |
 | 286297 | knake | — | — | 351511 |
-| 286298 | knall | — | — | 11015 |
+| 286298 | knall | — | dentuman | 11015 |
 | 286299 | knallbonbon | — | — | 360776 |
 | 286300 | knallbonbons | — | — | 329111 |
 | 286301 | knallbunt | — | — | 204793 |
@@ -6506,7 +6506,7 @@
 | 286494 | knebelverträge | — | — | 249959 |
 | 286495 | knebelverträgen | — | — | 385190 |
 | 286496 | knebl | — | — | 601624 |
-| 286497 | knecht | — | — | 16092 |
+| 286497 | knecht | — | pembantu | 16092 |
 | 286498 | knechte | — | — | 36767 |
 | 286499 | knechtel | — | — | 292472 |
 | 286500 | knechten | — | — | 40344 |
@@ -6535,7 +6535,7 @@
 | 286523 | kneif | — | — | 165075 |
 | 286524 | kneife | — | — | 216028 |
 | 286525 | kneifel | — | — | 181482 |
-| 286526 | kneifen | — | — | 45727 |
+| 286526 | kneifen | — | mencubit | 45727 |
 | 286527 | kneifer | — | — | 196772 |
 | 286528 | kneifst | — | — | 300331 |
 | 286529 | kneift | — | — | 64941 |
@@ -6689,7 +6689,7 @@
 | 286677 | knielanges | — | — | 380272 |
 | 286678 | knieling | — | — | 422351 |
 | 286679 | knielingen | — | — | 218920 |
-| 286680 | knien | — | — | 13337 |
+| 286680 | knien | — | berlutut | 13337 |
 | 286681 | kniend | — | — | 63014 |
 | 286682 | kniende | — | — | 150044 |
 | 286683 | knienden | — | — | 114791 |
@@ -6750,7 +6750,7 @@
 | 286738 | kniffeln | — | — | 617425 |
 | 286739 | kniffen | — | — | 130497 |
 | 286740 | kniffka | — | — | 390295 |
-| 286741 | knifflig | — | — | 55036 |
+| 286741 | knifflig | — | nice | 55036 |
 | 286742 | knifflige | — | — | 64942 |
 | 286743 | kniffligen | — | — | 99306 |
 | 286744 | kniffliger | — | — | 147950 |
@@ -7044,7 +7044,7 @@
 | 287032 | knokke | — | — | 304269 |
 | 287033 | knol | — | — | 346960 |
 | 287034 | knoll | — | — | 34465 |
-| 287035 | knolle | — | — | 45728 |
+| 287035 | knolle | — | umbi | 45728 |
 | 287036 | knollen | — | — | 43020 |
 | 287037 | knollenblätterpilz | — | — | 202131 |
 | 287038 | knollenblätterpilze | — | — | 427926 |
@@ -7144,7 +7144,7 @@
 | 287132 | knotenkunde | — | — | 304271 |
 | 287133 | knotenlinie | — | — | 507581 |
 | 287134 | knotenlöserin | — | — | 416783 |
-| 287135 | knotenpunkt | — | — | 35054 |
+| 287135 | knotenpunkt | — | hub | 35054 |
 | 287136 | knotenpunkte | — | — | 69965 |
 | 287137 | knotenpunkten | — | — | 88541 |
 | 287138 | knotenpunktes | — | — | 243463 |
@@ -7196,7 +7196,7 @@
 | 287184 | knuddelig | — | — | 266753 |
 | 287185 | knuddelige | — | — | 390299 |
 | 287186 | knuddeligen | — | — | 308266 |
-| 287187 | knuddeln | — | — | 59420 |
+| 287187 | knuddeln | — | berpelukan | 59420 |
 | 287188 | knuddels | — | — | 183955 |
 | 287189 | knuddelt | — | — | 266754 |
 | 287190 | knuddelte | — | — | 609255 |
@@ -7257,7 +7257,7 @@
 | 287245 | knust | — | — | 105287 |
 | 287246 | knut | — | — | 20492 |
 | 287247 | knutbühren | — | — | 535223 |
-| 287248 | knute | — | — | 95116 |
+| 287248 | knute | — | cambuk | 95116 |
 | 287249 | knuth | — | — | 83590 |
 | 287250 | knuts | — | — | 221947 |
 | 287251 | knutsch | — | — | 158467 |
@@ -7399,7 +7399,7 @@
 | 287387 | koaguliert | — | — | 463168 |
 | 287388 | koagulopathie | — | — | 416786 |
 | 287389 | koal | — | — | 494485 |
-| 287390 | koala | — | — | 55037 |
+| 287390 | koala | — | koala | 55037 |
 | 287391 | koalabär | — | — | 395350 |
 | 287392 | koalabären | — | — | 356228 |
 | 287393 | koalas | — | — | 82356 |
@@ -7693,7 +7693,7 @@
 | 287681 | kochte | — | — | 36184 |
 | 287682 | kochten | — | — | 82357 |
 | 287683 | kochtipps | — | — | 481591 |
-| 287684 | kochtopf | — | — | 51063 |
+| 287684 | kochtopf | — | ketel | 51063 |
 | 287685 | kochtöpfe | — | — | 116470 |
 | 287686 | kochtöpfen | — | — | 202134 |
 | 287687 | kochunterricht | — | — | 400620 |
@@ -7879,7 +7879,7 @@
 | 287867 | kofelgschroa | — | — | 528094 |
 | 287868 | kofer | — | — | 481592 |
 | 287869 | koff | — | — | 342433 |
-| 287870 | koffein | — | — | 20168 |
+| 287870 | koffein | — | kafein | 20168 |
 | 287871 | koffeinentzug | — | — | 609267 |
 | 287872 | koffeinfrei | — | — | 346970 |
 | 287873 | koffeinfreie | — | — | 463174 |
@@ -7904,7 +7904,7 @@
 | 287892 | kofferpacken | — | — | 156333 |
 | 287893 | kofferradio | — | — | 218924 |
 | 287894 | kofferradios | — | — | 422363 |
-| 287895 | kofferraum | — | — | 12664 |
+| 287895 | kofferraum | — | bagasi | 12664 |
 | 287896 | kofferraumboden | — | — | 365535 |
 | 287897 | kofferraumdeckel | — | — | 158469 |
 | 287898 | kofferraumes | — | — | 578571 |
@@ -8088,7 +8088,7 @@
 | 288076 | kohlenhandel | — | — | 411291 |
 | 288077 | kohlenhandlung | — | — | 457100 |
 | 288078 | kohlenhof | — | — | 571214 |
-| 288079 | kohlenhydrat | — | — | 88543 |
+| 288079 | kohlenhydrat | — | karbohidrat | 88543 |
 | 288080 | kohlenhydratanteil | — | — | 439500 |
 | 288081 | kohlenhydratarm | — | — | 270274 |
 | 288082 | kohlenhydratarme | — | — | 411292 |
@@ -8403,7 +8403,7 @@
 | 288391 | kokereien | — | — | 237264 |
 | 288392 | kokereigas | — | — | 411298 |
 | 288393 | kokert | — | — | 507602 |
-| 288394 | kokett | — | — | 79975 |
+| 288394 | kokett | — | genit | 79975 |
 | 288395 | kokette | — | — | 199466 |
 | 288396 | koketten | — | — | 171964 |
 | 288397 | koketter | — | — | 463179 |
@@ -8438,7 +8438,7 @@
 | 288426 | kokosinseln | — | — | 333510 |
 | 288427 | kokoskuchen | — | — | 463182 |
 | 288428 | kokosmakronen | — | — | 528101 |
-| 288429 | kokosmilch | — | — | 68932 |
+| 288429 | kokosmilch | — | santan | 68932 |
 | 288430 | kokosnuss | — | — | 30917 |
 | 288431 | kokosnussmilch | — | — | 342440 |
 | 288432 | kokosnusspalmen | — | — | 494500 |
@@ -8700,7 +8700,7 @@
 | 288688 | kollegienkirche | — | — | 337960 |
 | 288689 | kollegin | — | — | 7179 |
 | 288690 | kolleginnen | — | — | 10825 |
-| 288691 | kollegium | — | — | 21535 |
+| 288691 | kollegium | — | fakultas | 21535 |
 | 288692 | kollegiums | — | — | 55920 |
 | 288693 | kollegs | — | — | 64946 |
 | 288694 | kollegstufe | — | — | 342444 |
@@ -8788,7 +8788,7 @@
 | 288776 | kollinen | — | — | 463186 |
 | 288777 | kolling | — | — | 288767 |
 | 288778 | kollinger | — | — | 563850 |
-| 288779 | kollision | — | — | 17885 |
+| 288779 | kollision | — | gebetan | 17885 |
 | 288780 | kollisionen | — | — | 45040 |
 | 288781 | kollisions | — | — | 324891 |
 | 288782 | kollisionserkennung | — | — | 542257 |
@@ -8903,7 +8903,7 @@
 | 288891 | kolonialisiert | — | — | 266763 |
 | 288892 | kolonialisierten | — | — | 356237 |
 | 288893 | kolonialisierung | — | — | 72086 |
-| 288894 | kolonialismus | — | — | 28074 |
+| 288894 | kolonialismus | — | kolonialisme | 28074 |
 | 288895 | kolonialist | — | — | 507607 |
 | 288896 | kolonialisten | — | — | 136133 |
 | 288897 | kolonialistisch | — | — | 400629 |
@@ -9082,12 +9082,12 @@
 | 289070 | kolumbianischen | — | — | 40345 |
 | 289071 | kolumbianischer | — | — | 109991 |
 | 289072 | kolumbianisches | — | — | 256590 |
-| 289073 | kolumbien | — | — | 11203 |
+| 289073 | kolumbien | — | kolombia | 11203 |
 | 289074 | kolumbiens | — | — | 49522 |
 | 289075 | kolumbus | — | — | 35624 |
 | 289076 | kolumbusplatz | — | — | 445316 |
 | 289077 | kolumna | — | — | 284946 |
-| 289078 | kolumne | — | — | 12892 |
+| 289078 | kolumne | — | kolom | 12892 |
 | 289079 | kolumnen | — | — | 35625 |
 | 289080 | kolumnentitel | — | — | 427946 |
 | 289081 | kolumnist | — | — | 36188 |
@@ -9099,7 +9099,7 @@
 | 289087 | kolz | — | — | 494508 |
 | 289088 | kolzow | — | — | 521232 |
 | 289089 | kom | — | — | 25876 |
-| 289090 | koma | — | — | 11420 |
+| 289090 | koma | — | koma | 11420 |
 | 289091 | komachi | — | — | 300346 |
 | 289092 | komalschek | — | — | 469361 |
 | 289093 | koman | — | — | 380288 |
@@ -9144,7 +9144,7 @@
 | 289132 | kombilohn | — | — | 469363 |
 | 289133 | kombilösung | — | — | 179108 |
 | 289134 | kombimodell | — | — | 427947 |
-| 289135 | kombinat | — | — | 64947 |
+| 289135 | kombinat | — | kombinasi | 64947 |
 | 289136 | kombinate | — | — | 202145 |
 | 289137 | kombinaten | — | — | 292487 |
 | 289138 | kombinates | — | — | 213135 |
@@ -9183,14 +9183,14 @@
 | 289171 | kombinierbaren | — | — | 324894 |
 | 289172 | kombinierbarkeit | — | — | 300348 |
 | 289173 | kombiniere | — | — | 67902 |
-| 289174 | kombinieren | — | — | 14018 |
+| 289174 | kombinieren | — | kombinasi | 14018 |
 | 289175 | kombinierende | — | — | 351529 |
 | 289176 | kombinierenden | — | — | 296401 |
 | 289177 | kombinierer | — | — | 48736 |
 | 289178 | kombinierern | — | — | 457113 |
 | 289179 | kombinierst | — | — | 186527 |
 | 289180 | kombiniert | — | — | 7902 |
-| 289181 | kombinierte | — | — | 22276 |
+| 289181 | kombinierte | — | kombinasi | 22276 |
 | 289182 | kombiniertem | — | — | 270285 |
 | 289183 | kombinierten | — | — | 24628 |
 | 289184 | kombinierter | — | — | 73147 |
@@ -9223,7 +9223,7 @@
 | 289211 | komentar | — | — | 329132 |
 | 289212 | komentare | — | — | 390324 |
 | 289213 | komers | — | — | 609283 |
-| 289214 | komet | — | — | 24234 |
+| 289214 | komet | — | komet | 24234 |
 | 289215 | kometa | — | — | 609284 |
 | 289216 | kometen | — | — | 16093 |
 | 289217 | kometenbahnen | — | — | 617462 |
@@ -9236,7 +9236,7 @@
 | 289224 | kometenkerns | — | — | 427949 |
 | 289225 | kometenschweif | — | — | 277420 |
 | 289226 | kometensonde | — | — | 304287 |
-| 289227 | komfort | — | — | 15058 |
+| 289227 | komfort | — | kenyamanan | 15058 |
 | 289228 | komfortabel | — | — | 23848 |
 | 289229 | komfortabelste | — | — | 385207 |
 | 289230 | komfortabelsten | — | — | 370360 |
@@ -9299,7 +9299,7 @@
 | 289287 | komité | — | — | 542263 |
 | 289288 | komiyama | — | — | 601652 |
 | 289289 | komm | — | — | 1010 |
-| 289290 | komma | — | — | 14277 |
+| 289290 | komma | — | koma | 14277 |
 | 289291 | kommafehler | — | — | 240371 |
 | 289292 | kommagene | — | — | 380292 |
 | 289293 | kommandant | — | — | 7319 |
@@ -9391,7 +9391,7 @@
 | 289379 | komme | — | — | 1175 |
 | 289380 | kommem | — | — | 284949 |
 | 289381 | kommen | — | datang | 174 |
-| 289382 | kommend | — | — | 11421 |
+| 289382 | kommend | — | segera | 11421 |
 | 289383 | kommende | — | — | 5248 |
 | 289384 | kommendem | — | — | 108424 |
 | 289385 | kommenden | — | — | 2091 |
@@ -9462,7 +9462,7 @@
 | 289450 | kommerzialisierten | — | — | 281175 |
 | 289451 | kommerzialisierung | — | — | 42318 |
 | 289452 | kommerzialrat | — | — | 199470 |
-| 289453 | kommerziell | — | — | 22674 |
+| 289453 | kommerziell | — | komersial | 22674 |
 | 289454 | kommerzielle | — | — | 14788 |
 | 289455 | kommerziellem | — | — | 165087 |
 | 289456 | kommerziellen | — | — | 13567 |
@@ -9488,7 +9488,7 @@
 | 289476 | kommissarbefehl | — | — | 405899 |
 | 289477 | kommissare | — | — | 28526 |
 | 289478 | kommissaren | — | — | 91123 |
-| 289479 | kommissariat | — | — | 59426 |
+| 289479 | kommissariat | — | komisariat | 59426 |
 | 289480 | kommissariate | — | — | 266769 |
 | 289481 | kommissariaten | — | — | 521236 |
 | 289482 | kommissariates | — | — | 563861 |
@@ -9887,7 +9887,7 @@
 | 289875 | kommunikationsziel | — | — | 563867 |
 | 289876 | kommunikationsziele | — | — | 360809 |
 | 289877 | kommunikationsüberwachung | — | — | 556533 |
-| 289878 | kommunikativ | — | — | 43729 |
+| 289878 | kommunikativ | — | komunikatif | 43729 |
 | 289879 | kommunikative | — | — | 34468 |
 | 289880 | kommunikativem | — | — | 395370 |
 | 289881 | kommunikativen | — | — | 47928 |
@@ -9911,7 +9911,7 @@
 | 289899 | kommuniques | — | — | 617473 |
 | 289900 | kommuniqué | — | — | 109994 |
 | 289901 | kommuniqués | — | — | 270293 |
-| 289902 | kommunismus | — | — | 10273 |
+| 289902 | kommunismus | — | komunisme | 10273 |
 | 289903 | kommunismusforschung | — | — | 416809 |
 | 289904 | kommunist | — | — | 20493 |
 | 289905 | kommunisten | — | — | 7459 |
@@ -10019,7 +10019,7 @@
 | 290007 | kompaktwagens | — | — | 556535 |
 | 290008 | kompaktwissen | — | — | 514503 |
 | 290009 | kompalla | — | — | 528128 |
-| 290010 | kompanie | — | — | 13568 |
+| 290010 | kompanie | — | kompi | 13568 |
 | 290011 | kompaniechef | — | — | 113181 |
 | 290012 | kompaniechefs | — | — | 288774 |
 | 290013 | kompaniefeldwebel | — | — | 400646 |
@@ -10058,7 +10058,7 @@
 | 290046 | kompassnadeln | — | — | 457121 |
 | 290047 | kompassrose | — | — | 469367 |
 | 290048 | kompatibel | — | — | 16371 |
-| 290049 | kompatibilität | — | — | 36768 |
+| 290049 | kompatibilität | — | kompatibilitas | 36768 |
 | 290050 | kompatibilitätsgründen | — | — | 609293 |
 | 290051 | kompatibilitätsmodus | — | — | 225033 |
 | 290052 | kompatibilitätsprobleme | — | — | 308281 |
@@ -10179,10 +10179,10 @@
 | 290167 | kompett | — | — | 571244 |
 | 290168 | kompf | — | — | 617477 |
 | 290169 | kompi | — | — | 571245 |
-| 290170 | kompilation | — | — | 72090 |
+| 290170 | kompilation | — | kompilasi | 72090 |
 | 290171 | kompilationen | — | — | 202146 |
 | 290172 | kompilator | — | — | 288777 |
-| 290173 | kompilieren | — | — | 97903 |
+| 290173 | kompilieren | — | kompilasi | 97903 |
 | 290174 | kompiliert | — | — | 81162 |
 | 290175 | kompilierte | — | — | 228005 |
 | 290176 | kompilierten | — | — | 281179 |
@@ -10278,7 +10278,7 @@
 | 290266 | komplexmittel | — | — | 617478 |
 | 290267 | komplexverbindung | — | — | 563870 |
 | 290268 | komplexverbindungen | — | — | 263280 |
-| 290269 | komplikation | — | — | 47201 |
+| 290269 | komplikation | — | komplikasi | 47201 |
 | 290270 | komplikationen | — | — | 12461 |
 | 290271 | komplikationsfrei | — | — | 601661 |
 | 290272 | komplikationslos | — | — | 199473 |
@@ -10314,7 +10314,7 @@
 | 290302 | kompliziertheit | — | — | 169636 |
 | 290303 | komplizin | — | — | 63989 |
 | 290304 | komplizinnen | — | — | 312349 |
-| 290305 | komplott | — | — | 37362 |
+| 290305 | komplott | — | alur | 37362 |
 | 290306 | komplotte | — | — | 237270 |
 | 290307 | komplotten | — | — | 528131 |
 | 290308 | komplotts | — | — | 136143 |
@@ -10387,7 +10387,7 @@
 | 290375 | kompositorisches | — | — | 207585 |
 | 290376 | kompositum | — | — | 119825 |
 | 290377 | kompositums | — | — | 360819 |
-| 290378 | kompost | — | — | 36769 |
+| 290378 | kompost | — | kompos | 36769 |
 | 290379 | kompostanlage | — | — | 617481 |
 | 290380 | komposte | — | — | 507617 |
 | 290381 | komposter | — | — | 360820 |
@@ -10413,7 +10413,7 @@
 | 290401 | kompressibilität | — | — | 304297 |
 | 290402 | kompressible | — | — | 494517 |
 | 290403 | kompressiblen | — | — | 514510 |
-| 290404 | kompression | — | — | 32898 |
+| 290404 | kompression | — | kompresi | 32898 |
 | 290405 | kompressionen | — | — | 246680 |
 | 290406 | kompressions | — | — | 210329 |
 | 290407 | kompressionsdruck | — | — | 501034 |
@@ -10430,7 +10430,7 @@
 | 290418 | kompressormotor | — | — | 395375 |
 | 290419 | kompressors | — | — | 179116 |
 | 290420 | komprimierbar | — | — | 501035 |
-| 290421 | komprimieren | — | — | 82363 |
+| 290421 | komprimieren | — | kompres | 82363 |
 | 290422 | komprimierende | — | — | 617482 |
 | 290423 | komprimiert | — | — | 38588 |
 | 290424 | komprimierte | — | — | 77667 |
@@ -10438,7 +10438,7 @@
 | 290426 | komprimierten | — | — | 97905 |
 | 290427 | komprimierter | — | — | 95122 |
 | 290428 | komprimiertes | — | — | 249974 |
-| 290429 | komprimierung | — | — | 97906 |
+| 290429 | komprimierung | — | kompresi | 97906 |
 | 290430 | kompromis | — | — | 231041 |
 | 290431 | kompromiss | — | — | 7768 |
 | 290432 | kompromissangebot | — | — | 469370 |
@@ -10472,7 +10472,7 @@
 | 290460 | kompromissvorschlag | — | — | 126816 |
 | 290461 | kompromissvorschläge | — | — | 356246 |
 | 290462 | kompromissvorschlägen | — | — | 556542 |
-| 290463 | kompromittieren | — | — | 95123 |
+| 290463 | kompromittieren | — | kompromi | 95123 |
 | 290464 | kompromittierend | — | — | 395376 |
 | 290465 | kompromittierende | — | — | 147965 |
 | 290466 | kompromittierenden | — | — | 176723 |
@@ -10619,7 +10619,7 @@
 | 290607 | kondoliert | — | — | 342461 |
 | 290608 | kondolierte | — | — | 365560 |
 | 290609 | kondolierten | — | — | 586376 |
-| 290610 | kondom | — | — | 16373 |
+| 290610 | kondom | — | kondom | 16373 |
 | 290611 | kondomautomaten | — | — | 514512 |
 | 290612 | kondome | — | — | 17556 |
 | 290613 | kondomen | — | — | 58493 |
@@ -10752,7 +10752,7 @@
 | 290740 | konfidenzintervalls | — | — | 457130 |
 | 290741 | konfidenzniveau | — | — | 365562 |
 | 290742 | konfig | — | — | 578614 |
-| 290743 | konfiguration | — | — | 20494 |
+| 290743 | konfiguration | — | konfigurasi | 20494 |
 | 290744 | konfigurationen | — | — | 56752 |
 | 290745 | konfigurations | — | — | 300360 |
 | 290746 | konfigurationsdatei | — | — | 196799 |
@@ -10795,14 +10795,14 @@
 | 290783 | konfis | — | — | 218939 |
 | 290784 | konfiskation | — | — | 216041 |
 | 290785 | konfiskationen | — | — | 445327 |
-| 290786 | konfiszieren | — | — | 75295 |
+| 290786 | konfiszieren | — | menyita | 75295 |
 | 290787 | konfisziert | — | — | 35627 |
 | 290788 | konfiszierte | — | — | 138103 |
 | 290789 | konfiszierten | — | — | 125062 |
 | 290790 | konfiszierter | — | — | 535254 |
 | 290791 | konfisziertes | — | — | 514513 |
 | 290792 | konfiszierung | — | — | 152091 |
-| 290793 | konfitüre | — | — | 79981 |
+| 290793 | konfitüre | — | selai | 79981 |
 | 290794 | konfitüren | — | — | 143906 |
 | 290795 | konflikt | — | — | 3170 |
 | 290796 | konfliktanalyse | — | — | 457131 |
@@ -10918,7 +10918,7 @@
 | 290906 | konformistisch | — | — | 405907 |
 | 290907 | konformistische | — | — | 427962 |
 | 290908 | konformistischen | — | — | 427963 |
-| 290909 | konformität | — | — | 51838 |
+| 290909 | konformität | — | kepatuhan | 51838 |
 | 290910 | konformitätsbewertung | — | — | 300362 |
 | 290911 | konformitätsbewertungsverfahren | — | — | 451239 |
 | 290912 | konformitätsdruck | — | — | 342463 |
@@ -10954,7 +10954,7 @@
 | 290942 | konfuzianismus | — | — | 96547 |
 | 290943 | konfuzius | — | — | 40994 |
 | 290944 | konföderalismus | — | — | 427964 |
-| 290945 | konföderation | — | — | 50338 |
+| 290945 | konföderation | — | konfederasi | 50338 |
 | 290946 | konföderationen | — | — | 204806 |
 | 290947 | konföderierte | — | — | 179119 |
 | 290948 | konföderierten | — | — | 68939 |
@@ -11173,7 +11173,7 @@
 | 291161 | konjunkturzyklus | — | — | 216043 |
 | 291162 | konk | — | — | 451246 |
 | 291163 | konkatenation | — | — | 594097 |
-| 291164 | konkav | — | — | 63025 |
+| 291164 | konkav | — | cekung | 63025 |
 | 291165 | konkave | — | — | 113182 |
 | 291166 | konkaven | — | — | 118152 |
 | 291167 | konkaver | — | — | 324904 |
@@ -11233,7 +11233,7 @@
 | 291221 | konkretismus | — | — | 521255 |
 | 291222 | konkubinat | — | — | 183977 |
 | 291223 | konkubinats | — | — | 451247 |
-| 291224 | konkubine | — | — | 89819 |
+| 291224 | konkubine | — | selir | 89819 |
 | 291225 | konkubinen | — | — | 134242 |
 | 291226 | konkupiszenz | — | — | 563882 |
 | 291227 | konkurenten | — | — | 346987 |
@@ -11256,7 +11256,7 @@
 | 291244 | konkurrenzen | — | — | 100767 |
 | 291245 | konkurrenzfirma | — | — | 304304 |
 | 291246 | konkurrenzfirmen | — | — | 405911 |
-| 291247 | konkurrenzfähig | — | — | 32385 |
+| 291247 | konkurrenzfähig | — | kompetitif | 32385 |
 | 291248 | konkurrenzfähige | — | — | 119827 |
 | 291249 | konkurrenzfähigen | — | — | 132391 |
 | 291250 | konkurrenzfähiger | — | — | 160663 |
@@ -11456,11 +11456,11 @@
 | 291444 | konsequenzlos | — | — | 263291 |
 | 291445 | konservation | — | — | 395391 |
 | 291446 | konservatismus | — | — | 41668 |
-| 291447 | konservativ | — | — | 12240 |
+| 291447 | konservativ | — | konservatif | 12240 |
 | 291448 | konservative | — | konservatif | 6910 |
 | 291449 | konservativem | — | — | 156345 |
 | 291450 | konservativen | — | — | 5249 |
-| 291451 | konservativer | — | — | 20169 |
+| 291451 | konservativer | — | konservatif | 20169 |
 | 291452 | konservativere | — | — | 174340 |
 | 291453 | konservativeren | — | — | 174341 |
 | 291454 | konservativeres | — | — | 586388 |
@@ -11499,7 +11499,7 @@
 | 291487 | konservierten | — | — | 130511 |
 | 291488 | konservierter | — | — | 346994 |
 | 291489 | konserviertes | — | — | 300364 |
-| 291490 | konservierung | — | — | 39725 |
+| 291490 | konservierung | — | konservasi | 39725 |
 | 291491 | konservierungs | — | — | 253235 |
 | 291492 | konservierungsarbeiten | — | — | 549505 |
 | 291493 | konservierungsmassnahmen | — | — | 556550 |
@@ -11521,7 +11521,7 @@
 | 291509 | konsistenten | — | — | 114809 |
 | 291510 | konsistenter | — | — | 160665 |
 | 291511 | konsistentes | — | — | 162889 |
-| 291512 | konsistenz | — | — | 16096 |
+| 291512 | konsistenz | — | konsistensi | 16096 |
 | 291513 | konsistenzen | — | — | 333533 |
 | 291514 | konsistorial | — | — | 365566 |
 | 291515 | konsistorialpräsident | — | — | 390340 |
@@ -11550,7 +11550,7 @@
 | 291538 | konsolidierte | — | — | 93737 |
 | 291539 | konsolidierten | — | — | 99323 |
 | 291540 | konsolidierter | — | — | 351542 |
-| 291541 | konsolidierung | — | — | 21536 |
+| 291541 | konsolidierung | — | konsolidasi | 21536 |
 | 291542 | konsolidierungen | — | — | 234150 |
 | 291543 | konsolidierungs | — | — | 346995 |
 | 291544 | konsolidierungskreis | — | — | 390341 |
@@ -11577,7 +11577,7 @@
 | 291565 | konsortialpartner | — | — | 457139 |
 | 291566 | konsortialvertrag | — | — | 385222 |
 | 291567 | konsortien | — | — | 138105 |
-| 291568 | konsortium | — | — | 29454 |
+| 291568 | konsortium | — | konsorsium | 29454 |
 | 291569 | konsortiums | — | — | 93738 |
 | 291570 | konspiration | — | — | 111581 |
 | 291571 | konspirativ | — | — | 134244 |
@@ -11594,7 +11594,7 @@
 | 291582 | konstablerwache | — | — | 183979 |
 | 291583 | konstans | — | — | 445333 |
 | 291584 | konstant | — | — | 5582 |
-| 291585 | konstante | — | — | 13569 |
+| 291585 | konstante | — | konstanta | 13569 |
 | 291586 | konstantem | — | — | 79986 |
 | 291587 | konstanten | — | — | 18526 |
 | 291588 | konstanter | — | — | 32386 |
@@ -11612,7 +11612,7 @@
 | 291600 | konstantinische | — | — | 218944 |
 | 291601 | konstantinischen | — | — | 174342 |
 | 291602 | konstantinischer | — | — | 514521 |
-| 291603 | konstantinopel | — | — | 17887 |
+| 291603 | konstantinopel | — | konstantinopel | 17887 |
 | 291604 | konstantinopeler | — | — | 549506 |
 | 291605 | konstantinopels | — | — | 105298 |
 | 291606 | konstantinopler | — | — | 411321 |
@@ -11758,7 +11758,7 @@
 | 291746 | konstruktionszeichnung | — | — | 304308 |
 | 291747 | konstruktionszeichnungen | — | — | 181502 |
 | 291748 | konstruktionsänderungen | — | — | 400655 |
-| 291749 | konstruktiv | — | — | 15564 |
+| 291749 | konstruktiv | — | struktural | 15564 |
 | 291750 | konstruktive | — | — | 13120 |
 | 291751 | konstruktivem | — | — | 189078 |
 | 291752 | konstruktiven | — | — | 19513 |
@@ -11778,7 +11778,7 @@
 | 291766 | konstruktoren | — | — | 351544 |
 | 291767 | konstrukts | — | — | 167441 |
 | 291768 | konstruktvalidität | — | — | 463215 |
-| 291769 | konsul | — | — | 21537 |
+| 291769 | konsul | — | konsul | 21537 |
 | 291770 | konsular | — | — | 316542 |
 | 291771 | konsularabteilung | — | — | 411323 |
 | 291772 | konsularbeamte | — | — | 469379 |
@@ -11789,7 +11789,7 @@
 | 291777 | konsularische | — | — | 130513 |
 | 291778 | konsularischen | — | — | 121523 |
 | 291779 | konsularischer | — | — | 308297 |
-| 291780 | konsulat | — | — | 21888 |
+| 291780 | konsulat | — | konsulat | 21888 |
 | 291781 | konsulate | — | — | 64951 |
 | 291782 | konsulaten | — | — | 126818 |
 | 291783 | konsulates | — | — | 337979 |
@@ -11801,7 +11801,7 @@
 | 291789 | konsuln | — | — | 63026 |
 | 291790 | konsuls | — | — | 74218 |
 | 291791 | konsultant | — | — | 427970 |
-| 291792 | konsultation | — | — | 46470 |
+| 291792 | konsultation | — | konsultasi | 46470 |
 | 291793 | konsultationen | — | — | 55045 |
 | 291794 | konsultations | — | — | 433697 |
 | 291795 | konsultationsprozess | — | — | 365567 |
@@ -11879,7 +11879,7 @@
 | 291867 | konsumierbare | — | — | 463219 |
 | 291868 | konsumierbaren | — | — | 507630 |
 | 291869 | konsumiere | — | — | 116481 |
-| 291870 | konsumieren | — | — | 18842 |
+| 291870 | konsumieren | — | serap | 18842 |
 | 291871 | konsumierende | — | — | 266778 |
 | 291872 | konsumierenden | — | — | 225044 |
 | 291873 | konsumierens | — | — | 481631 |
@@ -12323,7 +12323,7 @@
 | 292311 | kontraindiziert | — | — | 110000 |
 | 292312 | kontraintuitiv | — | — | 370381 |
 | 292313 | kontrak | — | — | 617510 |
-| 292314 | kontrakt | — | — | 36771 |
+| 292314 | kontrakt | — | kontrak | 36771 |
 | 292315 | kontraktarbeiter | — | — | 542294 |
 | 292316 | kontrakte | — | — | 86031 |
 | 292317 | kontrakten | — | — | 207593 |
@@ -12331,7 +12331,7 @@
 | 292319 | kontraktile | — | — | 365571 |
 | 292320 | kontraktilen | — | — | 433701 |
 | 292321 | kontraktilität | — | — | 457148 |
-| 292322 | kontraktion | — | — | 63028 |
+| 292322 | kontraktion | — | kontraksi | 63028 |
 | 292323 | kontraktionen | — | — | 108433 |
 | 292324 | kontraktionskraft | — | — | 507636 |
 | 292325 | kontraktlogistik | — | — | 218951 |
@@ -12581,7 +12581,7 @@
 | 292569 | kontrollzwecken | — | — | 356266 |
 | 292570 | kontrollüberzeugung | — | — | 390351 |
 | 292571 | kontron | — | — | 246687 |
-| 292572 | kontrovers | — | — | 15834 |
+| 292572 | kontrovers | — | kontroversial | 15834 |
 | 292573 | kontroverse | — | — | 12667 |
 | 292574 | kontroversem | — | — | 617511 |
 | 292575 | kontroversen | — | — | 16664 |
@@ -12615,7 +12615,7 @@
 | 292603 | konturlosen | — | — | 556568 |
 | 292604 | kontusion | — | — | 463225 |
 | 292605 | konung | — | — | 507641 |
-| 292606 | konus | — | — | 93740 |
+| 292606 | konus | — | kerucut | 93740 |
 | 292607 | konv | — | — | 469391 |
 | 292608 | konvektion | — | — | 67906 |
 | 292609 | konvektions | — | — | 563901 |
@@ -12704,7 +12704,7 @@
 | 292692 | konvertierbarer | — | — | 617512 |
 | 292693 | konvertierbarkeit | — | — | 475538 |
 | 292694 | konvertiere | — | — | 231053 |
-| 292695 | konvertieren | — | — | 29937 |
+| 292695 | konvertieren | — | mengubah | 29937 |
 | 292696 | konvertierer | — | — | 521270 |
 | 292697 | konvertierst | — | — | 501065 |
 | 292698 | konvertiert | — | — | 29938 |
@@ -12822,7 +12822,7 @@
 | 292810 | konzeptfahrzeuge | — | — | 463227 |
 | 292811 | konzeptideen | — | — | 617513 |
 | 292812 | konzeption | — | — | 9367 |
-| 292813 | konzeptionell | — | — | 41671 |
+| 292813 | konzeptionell | — | konseptual | 41671 |
 | 292814 | konzeptionelle | — | — | 44371 |
 | 292815 | konzeptionellen | — | — | 59430 |
 | 292816 | konzeptioneller | — | — | 136149 |
@@ -13233,8 +13233,8 @@
 | 293221 | kooperationsvorhaben | — | — | 528164 |
 | 293222 | kooperationswillen | — | — | 507649 |
 | 293223 | kooperationszentrum | — | — | 601692 |
-| 293224 | kooperativ | — | — | 30920 |
-| 293225 | kooperative | — | — | 32904 |
+| 293224 | kooperativ | — | koperasi | 30920 |
+| 293225 | kooperative | — | koperasi | 32904 |
 | 293226 | kooperativem | — | — | 304313 |
 | 293227 | kooperativen | — | — | 37365 |
 | 293228 | kooperativer | — | — | 77672 |
@@ -13305,9 +13305,9 @@
 | 293293 | koordinative | — | — | 145961 |
 | 293294 | koordinativen | — | — | 176733 |
 | 293295 | koordinativer | — | — | 463238 |
-| 293296 | koordinator | — | — | 27178 |
+| 293296 | koordinator | — | koordinator | 27178 |
 | 293297 | koordinatoren | — | — | 103791 |
-| 293298 | koordinatorin | — | — | 65932 |
+| 293298 | koordinatorin | — | koordinator | 65932 |
 | 293299 | koordinatorinnen | — | — | 281198 |
 | 293300 | koordinators | — | — | 202155 |
 | 293301 | koordiniere | — | — | 221973 |
@@ -13472,7 +13472,7 @@
 | 293460 | kopfkapsel | — | — | 281201 |
 | 293461 | kopfkino | — | — | 43737 |
 | 293462 | kopfkinos | — | — | 617525 |
-| 293463 | kopfkissen | — | — | 27629 |
+| 293463 | kopfkissen | — | bantal | 27629 |
 | 293464 | kopfkissenbezug | — | — | 320703 |
 | 293465 | kopfkissens | — | — | 501073 |
 | 293466 | kopfklinik | — | — | 563907 |
@@ -13626,7 +13626,7 @@
 | 293614 | kopier | — | — | 82370 |
 | 293615 | kopierbar | — | — | 300368 |
 | 293616 | kopiere | — | — | 57651 |
-| 293617 | kopieren | — | — | 10640 |
+| 293617 | kopieren | — | salin | 10640 |
 | 293618 | kopierende | — | — | 521275 |
 | 293619 | kopierenden | — | — | 542307 |
 | 293620 | kopierens | — | — | 304318 |
@@ -13767,7 +13767,7 @@
 | 293755 | korak | — | — | 324921 |
 | 293756 | koral | — | — | 481643 |
 | 293757 | korall | — | — | 246690 |
-| 293758 | koralle | — | — | 62081 |
+| 293758 | koralle | — | karang | 62081 |
 | 293759 | korallen | — | — | 32905 |
 | 293760 | korallenarten | — | — | 370397 |
 | 293761 | korallenbleiche | — | — | 281204 |
@@ -13926,7 +13926,7 @@
 | 293914 | korhonen | — | — | 320706 |
 | 293915 | kori | — | — | 263302 |
 | 293916 | korian | — | — | 385244 |
-| 293917 | koriander | — | — | 52652 |
+| 293917 | koriander | — | ketumbar | 52652 |
 | 293918 | koriandergrün | — | — | 457163 |
 | 293919 | koriandersamen | — | — | 445351 |
 | 293920 | koriath | — | — | 535291 |
@@ -13955,10 +13955,10 @@
 | 293943 | koritnica | — | — | 609345 |
 | 293944 | korittke | — | — | 199491 |
 | 293945 | korjaken | — | — | 445353 |
-| 293946 | kork | — | — | 42320 |
+| 293946 | kork | — | gabus | 42320 |
 | 293947 | korkeiche | — | — | 273846 |
 | 293948 | korkeichen | — | — | 263303 |
-| 293949 | korken | — | — | 37985 |
+| 293949 | korken | — | gabus | 37985 |
 | 293950 | korkens | — | — | 542311 |
 | 293951 | korkenzieher | — | — | 79993 |
 | 293952 | korkenzieherlocken | — | — | 507656 |
@@ -14124,7 +14124,7 @@
 | 294112 | korpiklaani | — | — | 246693 |
 | 294113 | korpo | — | — | 416841 |
 | 294114 | korpora | — | — | 213155 |
-| 294115 | korporal | — | — | 68943 |
+| 294115 | korporal | — | kopral | 68943 |
 | 294116 | korporale | — | — | 277449 |
 | 294117 | korporals | — | — | 439558 |
 | 294118 | korporalschaft | — | — | 375308 |
@@ -14232,12 +14232,12 @@
 | 294220 | korrepetitor | — | — | 228022 |
 | 294221 | korrepetitorin | — | — | 411342 |
 | 294222 | korres | — | — | 375310 |
-| 294223 | korrespondent | — | — | 20172 |
+| 294223 | korrespondent | — | koresponden | 20172 |
 | 294224 | korrespondenten | — | — | 29939 |
 | 294225 | korrespondentenberichte | — | — | 494557 |
 | 294226 | korrespondentenbüro | — | — | 501081 |
 | 294227 | korrespondentennetz | — | — | 528178 |
-| 294228 | korrespondentin | — | — | 62082 |
+| 294228 | korrespondentin | — | koresponden | 62082 |
 | 294229 | korrespondentinnen | — | — | 556582 |
 | 294230 | korrespondenz | — | — | 17890 |
 | 294231 | korrespondenzanalyse | — | — | 586418 |
@@ -14258,7 +14258,7 @@
 | 294246 | korrespondierte | — | — | 116488 |
 | 294247 | korrespondierten | — | — | 237291 |
 | 294248 | korri | — | — | 617539 |
-| 294249 | korridor | — | — | 20496 |
+| 294249 | korridor | — | koridor | 20496 |
 | 294250 | korridore | — | — | 56758 |
 | 294251 | korridoren | — | — | 113190 |
 | 294252 | korridors | — | — | 76499 |
@@ -14539,8 +14539,8 @@
 | 294527 | kosmann | — | — | 308312 |
 | 294528 | kosmas | — | — | 156360 |
 | 294529 | kosmehl | — | — | 586427 |
-| 294530 | kosmetik | — | — | 15321 |
-| 294531 | kosmetika | — | — | 42322 |
+| 294530 | kosmetik | — | kosmetik | 15321 |
+| 294531 | kosmetika | — | kosmetik | 42322 |
 | 294532 | kosmetikabteilung | — | — | 333553 |
 | 294533 | kosmetikartikel | — | — | 111588 |
 | 294534 | kosmetikartikeln | — | — | 288796 |
@@ -14613,7 +14613,7 @@
 | 294601 | kosmopolitischer | — | — | 273849 |
 | 294602 | kosmopolitisches | — | — | 316560 |
 | 294603 | kosmopolitismus | — | — | 183998 |
-| 294604 | kosmos | — | — | 12462 |
+| 294604 | kosmos | — | kosmos | 12462 |
 | 294605 | koso | — | — | 277452 |
 | 294606 | kosok | — | — | 451276 |
 | 294607 | kosova | — | — | 116492 |
@@ -14663,7 +14663,7 @@
 | 294651 | kostadinov | — | — | 601714 |
 | 294652 | kostal | — | — | 234169 |
 | 294653 | kostas | — | — | 78824 |
-| 294654 | kostbar | — | — | 25882 |
+| 294654 | kostbar | — | berharga | 25882 |
 | 294655 | kostbare | — | — | 21173 |
 | 294656 | kostbarem | — | — | 176740 |
 | 294657 | kostbaren | — | — | 25481 |
@@ -14853,7 +14853,7 @@
 | 294841 | kostenpauschalen | — | — | 601718 |
 | 294842 | kostenpfl | — | — | 542328 |
 | 294843 | kostenpflicht | — | — | 316561 |
-| 294844 | kostenpflichtig | — | — | 29940 |
+| 294844 | kostenpflichtig | — | berbayar | 29940 |
 | 294845 | kostenpflichtige | — | — | 39143 |
 | 294846 | kostenpflichtigem | — | — | 563927 |
 | 294847 | kostenpflichtigen | — | — | 50347 |
@@ -14985,12 +14985,12 @@
 | 294973 | koston | — | — | 578667 |
 | 294974 | kostov | — | — | 445364 |
 | 294975 | kostpreis | — | — | 563930 |
-| 294976 | kostprobe | — | — | 37987 |
+| 294976 | kostprobe | — | sampel | 37987 |
 | 294977 | kostproben | — | — | 87219 |
 | 294978 | kostroma | — | — | 207604 |
 | 294979 | kostrzewa | — | — | 416855 |
 | 294980 | kostrzyn | — | — | 296435 |
-| 294981 | kostspielig | — | — | 34472 |
+| 294981 | kostspielig | — | mahal | 34472 |
 | 294982 | kostspielige | — | — | 42326 |
 | 294983 | kostspieligem | — | — | 601719 |
 | 294984 | kostspieligen | — | — | 56759 |
@@ -15073,7 +15073,7 @@
 | 295061 | kotes | — | — | 400681 |
 | 295062 | kotet | — | — | 563932 |
 | 295063 | kotext | — | — | 380335 |
-| 295064 | kotflügel | — | — | 37988 |
+| 295064 | kotflügel | — | sayap | 37988 |
 | 295065 | kotflügeln | — | — | 169653 |
 | 295066 | kotflügels | — | — | 445367 |
 | 295067 | kotflügelverbreiterungen | — | — | 445368 |
@@ -15158,7 +15158,7 @@
 | 295146 | kotys | — | — | 243503 |
 | 295147 | kotz | — | — | 33432 |
 | 295148 | kotzbrocken | — | — | 76500 |
-| 295149 | kotze | — | — | 23853 |
+| 295149 | kotze | — | muntah | 23853 |
 | 295150 | kotzebue | — | — | 79996 |
 | 295151 | kotzebues | — | — | 259917 |
 | 295152 | kotzen | — | muntah | 6655 |
@@ -15479,7 +15479,7 @@
 | 295467 | kraftleistungen | — | — | 469422 |
 | 295468 | kraftlinie | — | — | 521304 |
 | 295469 | kraftlinien | — | — | 256624 |
-| 295470 | kraftlos | — | — | 47934 |
+| 295470 | kraftlos | — | pingsan | 47934 |
 | 295471 | kraftlose | — | — | 253261 |
 | 295472 | kraftlosen | — | — | 218977 |
 | 295473 | kraftloser | — | — | 329181 |
@@ -15640,7 +15640,7 @@
 | 295628 | kragarme | — | — | 457179 |
 | 295629 | kragarmen | — | — | 578670 |
 | 295630 | krage | — | — | 218978 |
-| 295631 | kragen | — | — | 10444 |
+| 295631 | kragen | — | kerah | 10444 |
 | 295632 | kragenbär | — | — | 395428 |
 | 295633 | kragenbären | — | — | 488065 |
 | 295634 | kragenlose | — | — | 521309 |
@@ -15706,7 +15706,7 @@
 | 295694 | krakau | — | — | 20173 |
 | 295695 | krakauer | — | — | 56761 |
 | 295696 | krakaus | — | — | 243506 |
-| 295697 | krake | — | — | 52655 |
+| 295697 | krake | — | gurita | 52655 |
 | 295698 | krakeelen | — | — | 196830 |
 | 295699 | krakeeler | — | — | 356290 |
 | 295700 | krakeelt | — | — | 365597 |
@@ -15733,7 +15733,7 @@
 | 295721 | kralj | — | — | 333563 |
 | 295722 | krall | — | — | 74227 |
 | 295723 | kralle | — | — | 51844 |
-| 295724 | krallen | — | — | 18844 |
+| 295724 | krallen | — | cakar | 18844 |
 | 295725 | krallenaffen | — | — | 488066 |
 | 295726 | krallenartigen | — | — | 542336 |
 | 295727 | krallenfrosch | — | — | 542337 |
@@ -16101,7 +16101,7 @@
 | 296089 | krankenzimmern | — | — | 365601 |
 | 296090 | krankenzimmers | — | — | 428018 |
 | 296091 | krankenzusatzversicherung | — | — | 380343 |
-| 296092 | kranker | — | — | 15568 |
+| 296092 | kranker | — | pasien | 15568 |
 | 296093 | krankes | — | — | 29942 |
 | 296094 | krankeste | — | — | 380344 |
 | 296095 | krankfeiern | — | — | 333569 |
@@ -16150,7 +16150,7 @@
 | 296138 | krankheitserregend | — | — | 563945 |
 | 296139 | krankheitserregende | — | — | 351569 |
 | 296140 | krankheitserregenden | — | — | 370416 |
-| 296141 | krankheitserreger | — | — | 37989 |
+| 296141 | krankheitserreger | — | patogen | 37989 |
 | 296142 | krankheitserregern | — | — | 81172 |
 | 296143 | krankheitserregers | — | — | 312398 |
 | 296144 | krankheitserscheinungen | — | — | 216059 |
@@ -16341,7 +16341,7 @@
 | 296329 | krastev | — | — | 422431 |
 | 296330 | kraszewski | — | — | 439579 |
 | 296331 | krat | — | — | 390385 |
-| 296332 | krater | — | — | 22281 |
+| 296332 | krater | — | kawah | 22281 |
 | 296333 | kraterboden | — | — | 342496 |
 | 296334 | kratere | — | — | 507677 |
 | 296335 | kraterherde | — | — | 542343 |
@@ -16451,7 +16451,7 @@
 | 296439 | krausser | — | — | 246704 |
 | 296440 | kraussmaffei | — | — | 501110 |
 | 296441 | krausz | — | — | 263311 |
-| 296442 | kraut | — | — | 15065 |
+| 296442 | kraut | — | herba | 15065 |
 | 296443 | krauter | — | — | 128675 |
 | 296444 | krautes | — | — | 347035 |
 | 296445 | krautfäule | — | — | 390388 |
@@ -16497,7 +16497,7 @@
 | 296485 | kravis | — | — | 296445 |
 | 296486 | kravitz | — | — | 78828 |
 | 296487 | krawagna | — | — | 528203 |
-| 296488 | krawall | — | — | 31399 |
+| 296488 | krawall | — | baris | 31399 |
 | 296489 | krawallbrüder | — | — | 333571 |
 | 296490 | krawalle | — | — | 33961 |
 | 296491 | krawallen | — | — | 45051 |
@@ -16508,7 +16508,7 @@
 | 296496 | krawallos | — | — | 457187 |
 | 296497 | krawalls | — | — | 514562 |
 | 296498 | krawalltouristen | — | — | 549550 |
-| 296499 | krawatte | — | — | 15323 |
+| 296499 | krawatte | — | dasi | 15323 |
 | 296500 | krawatten | — | — | 36195 |
 | 296501 | krawattenknoten | — | — | 284986 |
 | 296502 | krawattennadel | — | — | 213167 |
@@ -16600,7 +16600,7 @@
 | 296588 | kreativworkshops | — | — | 594163 |
 | 296589 | kreativzentrum | — | — | 296446 |
 | 296590 | kreator | — | — | 111594 |
-| 296591 | kreatur | — | — | 21893 |
+| 296591 | kreatur | — | makhluk | 21893 |
 | 296592 | kreaturen | — | — | 19847 |
 | 296593 | kreatürliche | — | — | 556612 |
 | 296594 | kreatürlichen | — | — | 463267 |
@@ -16881,7 +16881,7 @@
 | 296869 | kreditmärkten | — | — | 445387 |
 | 296870 | kreditmöglichkeiten | — | — | 521326 |
 | 296871 | kreditnachfrage | — | — | 240406 |
-| 296872 | kreditnehmer | — | — | 43029 |
+| 296872 | kreditnehmer | — | peminjam | 43029 |
 | 296873 | kreditnehmern | — | — | 171993 |
 | 296874 | kreditnehmers | — | — | 123306 |
 | 296875 | kreditor | — | — | 416874 |
@@ -17015,7 +17015,7 @@
 | 297003 | kreienbühl | — | — | 380354 |
 | 297004 | kreiensen | — | — | 126835 |
 | 297005 | kreiere | — | — | 116498 |
-| 297006 | kreieren | — | — | 21538 |
+| 297006 | kreieren | — | menciptakan | 21538 |
 | 297007 | kreierst | — | — | 338018 |
 | 297008 | kreiert | — | — | 19848 |
 | 297009 | kreierte | — | — | 44373 |
@@ -17128,7 +17128,7 @@
 | 297116 | kreiseigenen | — | — | 270333 |
 | 297117 | kreiseinteilung | — | — | 360861 |
 | 297118 | kreiseinzelmeisterschaften | — | — | 528213 |
-| 297119 | kreisel | — | — | 26320 |
+| 297119 | kreisel | — | bundaran | 26320 |
 | 297120 | kreiselachse | — | — | 586455 |
 | 297121 | kreiselegge | — | — | 571319 |
 | 297122 | kreiselförmig | — | — | 535341 |
@@ -17170,7 +17170,7 @@
 | 297158 | kreisfreier | — | — | 507683 |
 | 297159 | kreisfreiheit | — | — | 308337 |
 | 297160 | kreisfrequenz | — | — | 216066 |
-| 297161 | kreisförmig | — | — | 52658 |
+| 297161 | kreisförmig | — | bundar | 52658 |
 | 297162 | kreisförmige | — | — | 67913 |
 | 297163 | kreisförmigem | — | — | 351578 |
 | 297164 | kreisförmigen | — | — | 63035 |
@@ -17434,7 +17434,7 @@
 | 297422 | kreisvereinigung | — | — | 281224 |
 | 297423 | kreisvereins | — | — | 342501 |
 | 297424 | kreisverfassung | — | — | 360865 |
-| 297425 | kreisverkehr | — | — | 20834 |
+| 297425 | kreisverkehr | — | bundaran | 20834 |
 | 297426 | kreisverkehre | — | — | 100782 |
 | 297427 | kreisverkehren | — | — | 273863 |
 | 297428 | kreisverkehrs | — | — | 150069 |
@@ -17532,7 +17532,7 @@
 | 297520 | kremnitzer | — | — | 439588 |
 | 297521 | kremp | — | — | 204834 |
 | 297522 | krempe | — | — | 87225 |
-| 297523 | krempel | — | — | 44374 |
+| 297523 | krempel | — | jung | 44374 |
 | 297524 | krempeln | — | — | 128677 |
 | 297525 | krempelt | — | — | 106887 |
 | 297526 | krempelte | — | — | 191707 |
@@ -17584,7 +17584,7 @@
 | 297572 | kreons | — | — | 457201 |
 | 297573 | kreosot | — | — | 385268 |
 | 297574 | krepier | — | — | 433739 |
-| 297575 | krepieren | — | — | 69984 |
+| 297575 | krepieren | — | menguak | 69984 |
 | 297576 | krepiert | — | — | 86037 |
 | 297577 | krepierte | — | — | 433740 |
 | 297578 | krepierten | — | — | 451300 |
@@ -18071,7 +18071,7 @@
 | 298059 | kriegerdenkmälern | — | — | 395447 |
 | 298060 | kriegerehrenmal | — | — | 342506 |
 | 298061 | kriegergedächtniskapelle | — | — | 395448 |
-| 298062 | kriegerin | — | — | 55051 |
+| 298062 | kriegerin | — | pendekar | 55051 |
 | 298063 | kriegerinnen | — | — | 130534 |
 | 298064 | kriegerisch | — | — | 103804 |
 | 298065 | kriegerische | — | — | 40358 |
@@ -18883,7 +18883,7 @@
 | 298871 | krin | — | — | 617599 |
 | 298872 | kring | — | — | 181538 |
 | 298873 | kringe | — | — | 231078 |
-| 298874 | kringel | — | — | 86039 |
+| 298874 | kringel | — | gulungan | 86039 |
 | 298875 | kringelein | — | — | 563969 |
 | 298876 | kringelig | — | — | 243527 |
 | 298877 | kringeln | — | — | 184023 |
@@ -19055,7 +19055,7 @@
 | 299043 | krisenzeiten | — | — | 41677 |
 | 299044 | krisenzentrum | — | — | 243528 |
 | 299045 | krish | — | — | 181540 |
-| 299046 | krishna | — | — | 41678 |
+| 299046 | krishna | — | kresna | 41678 |
 | 299047 | krishnamurti | — | — | 300403 |
 | 299048 | krishnan | — | — | 333591 |
 | 299049 | krishnas | — | — | 184025 |
@@ -19224,7 +19224,7 @@
 | 299212 | kritikaster | — | — | 475609 |
 | 299213 | kritiken | — | — | 16378 |
 | 299214 | kritiker | — | kritik | 4251 |
-| 299215 | kritikerin | — | — | 67915 |
+| 299215 | kritikerin | — | kritik | 67915 |
 | 299216 | kritikerinnen | — | — | 140051 |
 | 299217 | kritikerliebling | — | — | 617604 |
 | 299218 | kritikerlob | — | — | 405985 |
@@ -19307,14 +19307,14 @@
 | 299295 | krneta | — | — | 609415 |
 | 299296 | kro | — | — | 128684 |
 | 299297 | kroat | — | — | 228049 |
-| 299298 | kroate | — | — | 47209 |
+| 299298 | kroate | — | kroasia | 47209 |
 | 299299 | kroaten | — | — | 21894 |
 | 299300 | kroatien | — | kroasia | 6657 |
 | 299301 | kroatiens | — | — | 51848 |
 | 299302 | kroatin | — | — | 196847 |
 | 299303 | kroatinnen | — | — | 422460 |
 | 299304 | kroation | — | — | 571347 |
-| 299305 | kroatisch | — | — | 42331 |
+| 299305 | kroatisch | — | kroasia | 42331 |
 | 299306 | kroatische | — | — | 29944 |
 | 299307 | kroatischem | — | — | 422461 |
 | 299308 | kroatischen | — | — | 24239 |
@@ -19378,7 +19378,7 @@
 | 299366 | kroketten | — | — | 92459 |
 | 299367 | kroki | — | — | 481698 |
 | 299368 | kroko | — | — | 106892 |
-| 299369 | krokodil | — | — | 22677 |
+| 299369 | krokodil | — | buaya | 22677 |
 | 299370 | krokodile | — | — | 39146 |
 | 299371 | krokodilen | — | — | 80006 |
 | 299372 | krokodilfarm | — | — | 507705 |
@@ -19548,7 +19548,7 @@
 | 299536 | kroos | — | — | 26322 |
 | 299537 | krop | — | — | 405989 |
 | 299538 | kropatschek | — | — | 578719 |
-| 299539 | kropf | — | — | 51071 |
+| 299539 | kropf | — | gondok | 51071 |
 | 299540 | kropfbildung | — | — | 601785 |
 | 299541 | kropfes | — | — | 488110 |
 | 299542 | kropff | — | — | 316589 |
@@ -19653,7 +19653,7 @@
 | 299641 | kruminsch | — | — | 586491 |
 | 299642 | krumke | — | — | 316590 |
 | 299643 | krumlov | — | — | 300406 |
-| 299644 | krumm | — | — | 23858 |
+| 299644 | krumm | — | bengkok | 23858 |
 | 299645 | krummacher | — | — | 145977 |
 | 299646 | krummau | — | — | 308356 |
 | 299647 | krummbach | — | — | 469472 |
@@ -19759,7 +19759,7 @@
 | 299747 | kruyt | — | — | 521366 |
 | 299748 | kruz | — | — | 556652 |
 | 299749 | kruzianer | — | — | 411399 |
-| 299750 | kruzifix | — | — | 39147 |
+| 299750 | kruzifix | — | salib | 39147 |
 | 299751 | kruzifixe | — | — | 105316 |
 | 299752 | kruzifixen | — | — | 273874 |
 | 299753 | kruzifixes | — | — | 281239 |
@@ -19807,7 +19807,7 @@
 | 299795 | kryptogramm | — | — | 370447 |
 | 299796 | kryptograph | — | — | 390412 |
 | 299797 | kryptographen | — | — | 411400 |
-| 299798 | kryptographie | — | — | 68959 |
+| 299798 | kryptographie | — | kriptografi | 68959 |
 | 299799 | kryptographisch | — | — | 292565 |
 | 299800 | kryptographische | — | — | 191717 |
 | 299801 | kryptographischen | — | — | 246718 |
@@ -19856,7 +19856,7 @@
 | 299844 | krása | — | — | 488114 |
 | 299845 | krä | — | — | 481707 |
 | 299846 | krächz | — | — | 609426 |
-| 299847 | krächzen | — | — | 95139 |
+| 299847 | krächzen | — | menguak | 95139 |
 | 299848 | krächzend | — | — | 253286 |
 | 299849 | krächzende | — | — | 320757 |
 | 299850 | krächzenden | — | — | 300407 |

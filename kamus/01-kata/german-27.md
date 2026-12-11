@@ -64,7 +64,7 @@
 | 520052 | teague | — | — | 150757 |
 | 520053 | teahouse | — | — | 604556 |
 | 520054 | teak | — | — | 109002 |
-| 520055 | teakholz | — | — | 96997 |
+| 520055 | teakholz | — | jati | 96997 |
 | 520056 | teal | — | — | 125708 |
 | 520057 | teal'c | — | — | 620724 |
 | 520058 | team | — | tim | 484 |
@@ -273,7 +273,7 @@
 | 520261 | techni | — | — | 214214 |
 | 520262 | technic | — | — | 110546 |
 | 520263 | technica | — | — | 150759 |
-| 520264 | technical | — | — | 32566 |
+| 520264 | technical | — | teknis | 32566 |
 | 520265 | technically | — | — | 392207 |
 | 520266 | technician | — | — | 244685 |
 | 520267 | technick | — | — | 510235 |
@@ -661,7 +661,7 @@
 | 520649 | teestunden | — | — | 612263 |
 | 520650 | teesy | — | — | 251190 |
 | 520651 | teet | — | — | 430082 |
-| 520652 | teetasse | — | — | 99835 |
+| 520652 | teetasse | — | cawan | 99835 |
 | 520653 | teetassen | — | — | 146679 |
 | 520654 | teeth | — | — | 107406 |
 | 520655 | teetisch | — | — | 339635 |
@@ -800,7 +800,7 @@
 | 520788 | teien | — | — | 397294 |
 | 520789 | teifel | — | — | 537875 |
 | 520790 | teifi | — | — | 545050 |
-| 520791 | teig | — | — | 12519 |
+| 520791 | teig | — | adonan | 12519 |
 | 520792 | teigboden | — | — | 530928 |
 | 520793 | teigbällchen | — | — | 471815 |
 | 520794 | teige | — | — | 123941 |
@@ -825,7 +825,7 @@
 | 520813 | teigtasche | — | — | 293915 |
 | 520814 | teigtaschen | — | — | 72449 |
 | 520815 | teigware | — | — | 581548 |
-| 520816 | teigwaren | — | — | 67238 |
+| 520816 | teigwaren | — | pasta | 67238 |
 | 520817 | teii | — | — | 523765 |
 | 520818 | teik | — | — | 537876 |
 | 520819 | teike | — | — | 530929 |
@@ -874,7 +874,7 @@
 | 520862 | teilbd | — | — | 286382 |
 | 520863 | teilbecken | — | — | 581549 |
 | 520864 | teilbelastung | — | — | 604565 |
-| 520865 | teilbereich | — | — | 38770 |
+| 520865 | teilbereich | — | seksi | 38770 |
 | 520866 | teilbereiche | — | — | 43271 |
 | 520867 | teilbereichen | — | — | 46703 |
 | 520868 | teilbereiches | — | — | 447443 |
@@ -935,7 +935,7 @@
 | 520923 | teilentfernung | — | — | 517084 |
 | 520924 | teilentladungen | — | — | 441733 |
 | 520925 | teilenummer | — | — | 326514 |
-| 520926 | teiler | — | — | 39336 |
+| 520926 | teiler | — | pembagi | 39336 |
 | 520927 | teilerfolg | — | — | 94248 |
 | 520928 | teilerfolge | — | — | 200464 |
 | 520929 | teilerfolgen | — | — | 566744 |
@@ -1243,7 +1243,7 @@
 | 521231 | teilstudie | — | — | 367412 |
 | 521232 | teilstudien | — | — | 459443 |
 | 521233 | teilstudium | — | — | 612273 |
-| 521234 | teilstück | — | — | 27332 |
+| 521234 | teilstück | — | seksi | 27332 |
 | 521235 | teilstücke | — | — | 75714 |
 | 521236 | teilstücken | — | — | 125711 |
 | 521237 | teilstückes | — | — | 268116 |
@@ -1262,7 +1262,7 @@
 | 521250 | teilthemen | — | — | 435924 |
 | 521251 | teilton | — | — | 424561 |
 | 521252 | teiltöne | — | — | 278785 |
-| 521253 | teilung | — | — | 10516 |
+| 521253 | teilung | — | divisi | 10516 |
 | 521254 | teilungen | — | — | 70342 |
 | 521255 | teilungs | — | — | 441740 |
 | 521256 | teilungserklärung | — | — | 200468 |
@@ -1642,7 +1642,7 @@
 | 521630 | telekom | — | — | 3308 |
 | 521631 | telekomanbieter | — | — | 559243 |
 | 521632 | telekomkonzern | — | — | 413447 |
-| 521633 | telekommunikation | — | — | 21660 |
+| 521633 | telekommunikation | — | telekomunikasi | 21660 |
 | 521634 | telekommunikations | — | — | 76911 |
 | 521635 | telekommunikationsanbieter | — | — | 122127 |
 | 521636 | telekommunikationsanbietern | — | — | 232193 |
@@ -1742,7 +1742,7 @@
 | 521730 | teleostei | — | — | 372175 |
 | 521731 | telepath | — | — | 322310 |
 | 521732 | telepathen | — | — | 261150 |
-| 521733 | telepathie | — | — | 57075 |
+| 521733 | telepathie | — | telepati | 57075 |
 | 521734 | telepathin | — | — | 497001 |
 | 521735 | telepathisch | — | — | 150764 |
 | 521736 | telepathische | — | — | 161486 |
@@ -1806,7 +1806,7 @@
 | 521794 | teletubbies | — | — | 165955 |
 | 521795 | teleutosporen | — | — | 517095 |
 | 521796 | televisa | — | — | 335196 |
-| 521797 | television | — | — | 49802 |
+| 521797 | television | — | televisi | 49802 |
 | 521798 | televisions | — | — | 552127 |
 | 521799 | televisión | — | — | 596917 |
 | 521800 | televisor | — | — | 523774 |
@@ -2323,7 +2323,7 @@
 | 522311 | tendenziösen | — | — | 115415 |
 | 522312 | tendenziöser | — | — | 232198 |
 | 522313 | tendenzschutz | — | — | 459457 |
-| 522314 | tender | — | — | 49000 |
+| 522314 | tender | — | tender | 49000 |
 | 522315 | tenderloin | — | — | 326519 |
 | 522316 | tenderlokomotive | — | — | 552137 |
 | 522317 | tenderlokomotiven | — | — | 503456 |
@@ -2531,7 +2531,7 @@
 | 522519 | tenochtitlán | — | — | 465545 |
 | 522520 | tenofovir | — | — | 441753 |
 | 522521 | tenon | — | — | 589313 |
-| 522522 | tenor | — | — | 11074 |
+| 522522 | tenor | — | dorongan | 11074 |
 | 522523 | tenorblockflöte | — | — | 620757 |
 | 522524 | tenore | — | — | 251201 |
 | 522525 | tenorhorn | — | — | 163725 |
@@ -2653,7 +2653,7 @@
 | 522641 | tepper | — | — | 131178 |
 | 522642 | teppich | — | karpet | 5624 |
 | 522643 | teppichbelag | — | — | 453442 |
-| 522644 | teppichboden | — | — | 62434 |
+| 522644 | teppichboden | — | karpet | 62434 |
 | 522645 | teppichbodens | — | — | 477781 |
 | 522646 | teppichböden | — | — | 175183 |
 | 522647 | teppiche | — | — | 22019 |
@@ -2804,7 +2804,7 @@
 | 522792 | terminabsprache | — | — | 125716 |
 | 522793 | terminabsprachen | — | — | 257798 |
 | 522794 | terminabstimmung | — | — | 282561 |
-| 522795 | terminal | — | — | 10702 |
+| 522795 | terminal | — | terminal | 10702 |
 | 522796 | terminalbetreiber | — | — | 523786 |
 | 522797 | terminale | — | — | 123949 |
 | 522798 | terminalen | — | — | 112161 |
@@ -2821,7 +2821,7 @@
 | 522809 | terminate | — | — | 510267 |
 | 522810 | terminated | — | — | 581570 |
 | 522811 | termination | — | — | 182402 |
-| 522812 | terminator | — | — | 28214 |
+| 522812 | terminator | — | terminator | 28214 |
 | 522813 | terminatoren | — | — | 286401 |
 | 522814 | terminators | — | — | 353362 |
 | 522815 | terminbuch | — | — | 552149 |
@@ -2904,7 +2904,7 @@
 | 522892 | terminsuche | — | — | 545072 |
 | 522893 | termintreue | — | — | 226169 |
 | 522894 | terminum | — | — | 596938 |
-| 522895 | terminus | — | — | 28688 |
+| 522895 | terminus | — | istilah | 28688 |
 | 522896 | terminvereinbarung | — | — | 75720 |
 | 522897 | terminvereinbarungen | — | — | 297865 |
 | 522898 | terminvergabe | — | — | 113756 |
@@ -2977,7 +2977,7 @@
 | 522965 | terraform | — | — | 581571 |
 | 522966 | terraformen | — | — | 566768 |
 | 522967 | terraforming | — | — | 127485 |
-| 522968 | terrain | — | — | 14879 |
+| 522968 | terrain | — | medan | 14879 |
 | 522969 | terrains | — | — | 105859 |
 | 522970 | terrakotta | — | — | 78077 |
 | 522971 | terrakottafiguren | — | — | 596940 |
@@ -3098,7 +3098,7 @@
 | 523086 | territet | — | — | 589323 |
 | 523087 | territoire | — | — | 177599 |
 | 523088 | territoires | — | — | 372186 |
-| 523089 | territorial | — | — | 56205 |
+| 523089 | territorial | — | teritorial | 56205 |
 | 523090 | territorialansprüche | — | — | 382206 |
 | 523091 | territorialarmee | — | — | 552152 |
 | 523092 | territorialbesitz | — | — | 581576 |
@@ -3269,7 +3269,7 @@
 | 523257 | tertio | — | — | 517109 |
 | 523258 | tertium | — | — | 235352 |
 | 523259 | tertius | — | — | 142666 |
-| 523260 | tertiär | — | — | 68245 |
+| 523260 | tertiär | — | tersier | 68245 |
 | 523261 | tertiärbereich | — | — | 604604 |
 | 523262 | tertiäre | — | — | 98414 |
 | 523263 | tertiärem | — | — | 441758 |
@@ -3300,7 +3300,7 @@
 | 523288 | terwilliger | — | — | 471840 |
 | 523289 | terwitte | — | — | 589325 |
 | 523290 | tery | — | — | 545081 |
-| 523291 | terz | — | — | 56207 |
+| 523291 | terz | — | ketiga | 56207 |
 | 523292 | terza | — | — | 244706 |
 | 523293 | terzaghi | — | — | 418938 |
 | 523294 | terzani | — | — | 545082 |
@@ -3562,7 +3562,7 @@
 | 523550 | testobjekt | — | — | 161491 |
 | 523551 | testobjekte | — | — | 254518 |
 | 523552 | testorf | — | — | 326529 |
-| 523553 | testosteron | — | — | 23978 |
+| 523553 | testosteron | — | testosteron | 23978 |
 | 523554 | testosterone | — | — | 203140 |
 | 523555 | testosteronmangel | — | — | 566782 |
 | 523556 | testosteronproduktion | — | — | 523790 |
@@ -3684,7 +3684,7 @@
 | 523672 | teta | — | — | 205838 |
 | 523673 | tetani | — | — | 424581 |
 | 523674 | tetanie | — | — | 418943 |
-| 523675 | tetanus | — | — | 49806 |
+| 523675 | tetanus | — | tetanus | 49806 |
 | 523676 | tetanusimpfung | — | — | 372188 |
 | 523677 | tetanustoxin | — | — | 510277 |
 | 523678 | tetas | — | — | 424582 |
@@ -4338,7 +4338,7 @@
 | 524326 | textueller | — | — | 372196 |
 | 524327 | textum | — | — | 552167 |
 | 524328 | textumfang | — | — | 471851 |
-| 524329 | textur | — | — | 34131 |
+| 524329 | textur | — | tekstur | 34131 |
 | 524330 | textura | — | — | 244712 |
 | 524331 | texture | — | — | 122135 |
 | 524332 | texturen | — | — | 45283 |
@@ -4424,7 +4424,7 @@
 | 524412 | thadeusz | — | — | 177606 |
 | 524413 | thaer | — | — | 125719 |
 | 524414 | thaers | — | — | 435959 |
-| 524415 | thai | — | — | 12747 |
+| 524415 | thai | — | thai | 12747 |
 | 524416 | thaibox | — | — | 552168 |
 | 524417 | thaiboxen | — | — | 177607 |
 | 524418 | thaiboxer | — | — | 484134 |
@@ -4432,11 +4432,11 @@
 | 524420 | thail | — | — | 471853 |
 | 524421 | thailand | — | — | 6088 |
 | 524422 | thailands | — | — | 39959 |
-| 524423 | thailänder | — | — | 78079 |
+| 524423 | thailänder | — | thai | 78079 |
 | 524424 | thailänderin | — | — | 182411 |
 | 524425 | thailänderinnen | — | — | 447492 |
 | 524426 | thailändern | — | — | 447493 |
-| 524427 | thailändisch | — | — | 79240 |
+| 524427 | thailändisch | — | thai | 79240 |
 | 524428 | thailändische | — | — | 40558 |
 | 524429 | thailändischem | — | — | 372198 |
 | 524430 | thailändischen | — | — | 38192 |
@@ -4700,7 +4700,7 @@
 | 524688 | theatergruppen | — | — | 110559 |
 | 524689 | theatergänger | — | — | 397334 |
 | 524690 | theaterhalle | — | — | 545102 |
-| 524691 | theaterhaus | — | — | 78082 |
+| 524691 | theaterhaus | — | teater | 78082 |
 | 524692 | theaterhauses | — | — | 367442 |
 | 524693 | theaterhochschule | — | — | 309848 |
 | 524694 | theaterhäuser | — | — | 339667 |
@@ -4994,7 +4994,7 @@
 | 524982 | theistischen | — | — | 286425 |
 | 524983 | thek | — | — | 197784 |
 | 524984 | theka | — | — | 339668 |
-| 524985 | theke | — | — | 15924 |
+| 524985 | theke | — | loket | 15924 |
 | 524986 | theken | — | — | 87703 |
 | 524987 | thekenbereich | — | — | 392248 |
 | 524988 | thekla | — | — | 52957 |
@@ -5023,7 +5023,7 @@
 | 525011 | thematic | — | — | 244720 |
 | 525012 | thematik | — | — | 8441 |
 | 525013 | thematiken | — | — | 78084 |
-| 525014 | thematisch | — | — | 14104 |
+| 525014 | thematisch | — | aktual | 14104 |
 | 525015 | thematische | — | — | 27335 |
 | 525016 | thematischem | — | — | 297875 |
 | 525017 | thematischen | — | — | 31090 |
@@ -5041,7 +5041,7 @@
 | 525029 | themawechsel | — | — | 165962 |
 | 525030 | themba | — | — | 435963 |
 | 525031 | thembu | — | — | 581601 |
-| 525032 | theme | — | — | 18620 |
+| 525032 | theme | — | tema | 18620 |
 | 525033 | themed | — | — | 322338 |
 | 525034 | themel | — | — | 344188 |
 | 525035 | themen | — | — | 973 |
@@ -6064,7 +6064,7 @@
 | 526052 | thoogondu | — | — | 620808 |
 | 526053 | thop | — | — | 477813 |
 | 526054 | thor | — | — | 13404 |
-| 526055 | thora | — | — | 58839 |
+| 526055 | thora | — | taurat | 58839 |
 | 526056 | thoracic | — | — | 271636 |
 | 526057 | thoracica | — | — | 322344 |
 | 526058 | thoracicus | — | — | 387175 |
@@ -6312,7 +6312,7 @@
 | 526300 | thronerbin | — | — | 293948 |
 | 526301 | thronerhebung | — | — | 620811 |
 | 526302 | thrones | — | — | 17677 |
-| 526303 | thronfolge | — | — | 48209 |
+| 526303 | thronfolge | — | suksesi | 48209 |
 | 526304 | thronfolgegesetz | — | — | 523837 |
 | 526305 | thronfolger | — | — | 29129 |
 | 526306 | thronfolgerecht | — | — | 574108 |
@@ -6696,7 +6696,7 @@
 | 526684 | tiberio | — | — | 286432 |
 | 526685 | tiberiu | — | — | 357962 |
 | 526686 | tiberium | — | — | 286433 |
-| 526687 | tiberius | — | — | 33608 |
+| 526687 | tiberius | — | tiberius | 33608 |
 | 526688 | tibers | — | — | 290177 |
 | 526689 | tiberufer | — | — | 435978 |
 | 526690 | tibesti | — | — | 268141 |
@@ -6753,7 +6753,7 @@
 | 526741 | ticinum | — | — | 612325 |
 | 526742 | tick | — | — | 18622 |
 | 526743 | ticke | — | — | 118746 |
-| 526744 | ticken | — | — | 18300 |
+| 526744 | ticken | — | mengetik | 18300 |
 | 526745 | tickende | — | — | 67249 |
 | 526746 | tickenden | — | — | 155027 |
 | 526747 | ticker | — | — | 12320 |
@@ -7775,7 +7775,7 @@
 | 527763 | tiggy | — | — | 523859 |
 | 527764 | tigh | — | — | 471880 |
 | 527765 | tighe | — | — | 424627 |
-| 527766 | tight | — | — | 40562 |
+| 527766 | tight | — | ketat | 40562 |
 | 527767 | tighte | — | — | 503511 |
 | 527768 | tighten | — | — | 523860 |
 | 527769 | tighter | — | — | 447530 |
@@ -8068,7 +8068,7 @@
 | 528056 | timoteo | — | — | 297899 |
 | 528057 | timothee | — | — | 471883 |
 | 528058 | timotheos | — | — | 244735 |
-| 528059 | timotheus | — | — | 65314 |
+| 528059 | timotheus | — | timotius | 65314 |
 | 528060 | timotheusbrief | — | — | 418982 |
 | 528061 | timothy | — | — | 26466 |
 | 528062 | timothys | — | — | 545150 |
@@ -8173,7 +8173,7 @@
 | 528161 | tint | — | — | 326553 |
 | 528162 | tinta | — | — | 251224 |
 | 528163 | tintagel | — | — | 413519 |
-| 528164 | tinte | — | — | 15647 |
+| 528164 | tinte | — | tinta | 15647 |
 | 528165 | tintelnot | — | — | 604676 |
 | 528166 | tinten | — | — | 85252 |
 | 528167 | tintenfass | — | — | 117068 |
@@ -8240,7 +8240,7 @@
 | 528228 | tippelskirch | — | — | 377220 |
 | 528229 | tippelt | — | — | 157146 |
 | 528230 | tippelte | — | — | 503514 |
-| 528231 | tippen | — | — | 10876 |
+| 528231 | tippen | — | mengetik | 10876 |
 | 528232 | tippend | — | — | 510334 |
 | 528233 | tippens | — | — | 531003 |
 | 528234 | tipper | — | — | 105874 |
@@ -8536,7 +8536,7 @@
 | 528524 | tisza | — | — | 161504 |
 | 528525 | tit | — | — | 28218 |
 | 528526 | tita | — | — | 129348 |
-| 528527 | titan | — | — | 12958 |
+| 528527 | titan | — | titanium | 12958 |
 | 528528 | titanat | — | — | 517180 |
 | 528529 | titandioxid | — | — | 131199 |
 | 528530 | titane | — | — | 477834 |
@@ -8762,7 +8762,7 @@
 | 528750 | titulo | — | — | 335244 |
 | 528751 | titulus | — | — | 235385 |
 | 528752 | titurel | — | — | 211397 |
-| 528753 | titus | — | — | 21663 |
+| 528753 | titus | — | titus | 21663 |
 | 528754 | titusbogen | — | — | 413525 |
 | 528755 | titusbrief | — | — | 620837 |
 | 528756 | tituschki | — | — | 581649 |
@@ -9441,7 +9441,7 @@
 | 529429 | tokuma | — | — | 471898 |
 | 529430 | tokunaga | — | — | 367477 |
 | 529431 | tokushima | — | — | 453516 |
-| 529432 | tokyo | — | — | 12752 |
+| 529432 | tokyo | — | tokyo | 12752 |
 | 529433 | tokyopop | — | — | 177626 |
 | 529434 | tokyos | — | — | 305781 |
 | 529435 | tokyoter | — | — | 377227 |
@@ -9661,7 +9661,7 @@
 | 529649 | tomasson | — | — | 424642 |
 | 529650 | tomasz | — | — | 56212 |
 | 529651 | tomaszewski | — | — | 200506 |
-| 529652 | tomate | — | — | 21666 |
+| 529652 | tomate | — | tomat | 21666 |
 | 529653 | tomaten | — | — | 7646 |
 | 529654 | tomatenketchup | — | — | 268162 |
 | 529655 | tomatenmark | — | — | 51339 |
@@ -9817,7 +9817,7 @@
 | 529805 | tonarchiv | — | — | 545176 |
 | 529806 | tonari | — | — | 484189 |
 | 529807 | tonarm | — | — | 297907 |
-| 529808 | tonart | — | — | 37580 |
+| 529808 | tonart | — | kunci | 37580 |
 | 529809 | tonarten | — | — | 70355 |
 | 529810 | tonartwechsel | — | — | 424645 |
 | 529811 | tonaufnahme | — | — | 92906 |
@@ -9873,7 +9873,7 @@
 | 529861 | toneffekten | — | — | 490588 |
 | 529862 | tonelli | — | — | 286452 |
 | 529863 | tonen | — | — | 148782 |
-| 529864 | toner | — | — | 59775 |
+| 529864 | toner | — | toner | 59775 |
 | 529865 | tonerde | — | — | 94269 |
 | 529866 | tonerden | — | — | 523889 |
 | 529867 | tonerkartuschen | — | — | 344225 |
@@ -9976,7 +9976,7 @@
 | 529964 | tonks | — | — | 203168 |
 | 529965 | tonkugeln | — | — | 604705 |
 | 529966 | tonkuhle | — | — | 497095 |
-| 529967 | tonkunst | — | — | 75733 |
+| 529967 | tonkunst | — | musik | 75733 |
 | 529968 | tonköpfe | — | — | 531020 |
 | 529969 | tonkünstler | — | — | 92908 |
 | 529970 | tonkünstlerfest | — | — | 597024 |
@@ -10358,7 +10358,7 @@
 | 530346 | topniveau | — | — | 286455 |
 | 530347 | topo | — | — | 112182 |
 | 530348 | topografia | — | — | 589406 |
-| 530349 | topografie | — | — | 57950 |
+| 530349 | topografie | — | topografi | 57950 |
 | 530350 | topografien | — | — | 453521 |
 | 530351 | topografisch | — | — | 251236 |
 | 530352 | topografische | — | — | 140752 |
@@ -10382,7 +10382,7 @@
 | 530370 | topol | — | — | 217157 |
 | 530371 | topolino | — | — | 161512 |
 | 530372 | topological | — | — | 559364 |
-| 530373 | topologie | — | — | 72456 |
+| 530373 | topologie | — | topologi | 72456 |
 | 530374 | topologien | — | — | 257845 |
 | 530375 | topologieoptimierung | — | — | 612380 |
 | 530376 | topologisch | — | — | 241580 |
@@ -10397,7 +10397,7 @@
 | 530385 | toponymie | — | — | 353419 |
 | 530386 | topor | — | — | 581668 |
 | 530387 | topos | — | — | 59778 |
-| 530388 | topp | — | — | 49008 |
+| 530388 | topp | — | atas | 49008 |
 | 530389 | toppe | — | — | 367479 |
 | 530390 | topped | — | — | 620855 |
 | 530391 | toppel | — | — | 447559 |
@@ -10471,7 +10471,7 @@
 | 530459 | toque | — | — | 367481 |
 | 530460 | toques | — | — | 531030 |
 | 530461 | tor | — | — | 1316 |
-| 530462 | tora | — | — | 27768 |
+| 530462 | tora | — | taurat | 27768 |
 | 530463 | torabschluss | — | — | 136859 |
 | 530464 | torabschlüsse | — | — | 357992 |
 | 530465 | torabschlüssen | — | — | 477849 |
@@ -10710,7 +10710,7 @@
 | 530698 | torn | — | — | 102848 |
 | 530699 | torna | — | — | 241582 |
 | 530700 | tornabuoni | — | — | 377241 |
-| 530701 | tornado | — | — | 20956 |
+| 530701 | tornado | — | tornado | 20956 |
 | 530702 | tornados | — | — | 35243 |
 | 530703 | tornatore | — | — | 597044 |
 | 530704 | tornau | — | — | 205869 |
@@ -10736,16 +10736,16 @@
 | 530724 | toro | — | — | 30100 |
 | 530725 | torok | — | — | 453525 |
 | 530726 | toron | — | — | 477856 |
-| 530727 | toronto | — | — | 15144 |
+| 530727 | toronto | — | toronto | 15144 |
 | 530728 | torontos | — | — | 177631 |
 | 530729 | toros | — | — | 105879 |
 | 530730 | torp | — | — | 170494 |
-| 530731 | torpedieren | — | — | 67256 |
+| 530731 | torpedieren | — | torpedo | 67256 |
 | 530732 | torpediert | — | — | 54546 |
 | 530733 | torpedierte | — | — | 286460 |
 | 530734 | torpedierten | — | — | 367483 |
 | 530735 | torpedierung | — | — | 335259 |
-| 530736 | torpedo | — | — | 37582 |
+| 530736 | torpedo | — | torpedo | 37582 |
 | 530737 | torpedoboot | — | — | 217160 |
 | 530738 | torpedoboote | — | — | 150787 |
 | 530739 | torpedobooten | — | — | 282613 |
@@ -11192,7 +11192,7 @@
 | 531180 | totenweg | — | — | 453529 |
 | 531181 | totenwelt | — | — | 278844 |
 | 531182 | totenzettel | — | — | 297919 |
-| 531183 | toter | — | — | 11710 |
+| 531183 | toter | — | korban | 11710 |
 | 531184 | toternst | — | — | 313986 |
 | 531185 | totes | — | — | 25600 |
 | 531186 | totet | — | — | 407982 |
@@ -11253,17 +11253,17 @@
 | 531241 | totreden | — | — | 589416 |
 | 531242 | tots | — | — | 282618 |
 | 531243 | totschiessen | — | — | 220078 |
-| 531244 | totschlag | — | — | 19961 |
+| 531244 | totschlag | — | pembunuhan | 19961 |
 | 531245 | totschlagargument | — | — | 125741 |
 | 531246 | totschlagargumente | — | — | 503539 |
 | 531247 | totschlage | — | — | 531044 |
-| 531248 | totschlagen | — | — | 55350 |
+| 531248 | totschlagen | — | membunuh | 55350 |
 | 531249 | totschlages | — | — | 301847 |
 | 531250 | totschlags | — | — | 45292 |
 | 531251 | totschlug | — | — | 581681 |
 | 531252 | totschlugen | — | — | 574167 |
 | 531253 | totschläge | — | — | 503540 |
-| 531254 | totschläger | — | — | 78094 |
+| 531254 | totschläger | — | pembunuh | 78094 |
 | 531255 | totschlägern | — | — | 436014 |
 | 531256 | totschlägt | — | — | 293967 |
 | 531257 | totschnig | — | — | 589417 |
@@ -11601,7 +11601,7 @@
 | 531589 | tourne | — | — | 313988 |
 | 531590 | tourneau | — | — | 574177 |
 | 531591 | tournedos | — | — | 465643 |
-| 531592 | tournee | — | — | 12960 |
+| 531592 | tournee | — | tur | 12960 |
 | 531593 | tourneen | — | — | 52124 |
 | 531594 | tourneeprogramm | — | — | 604722 |
 | 531595 | tourneesieg | — | — | 589420 |
@@ -11706,11 +11706,11 @@
 | 531694 | toxikologischen | — | — | 115434 |
 | 531695 | toxikologischer | — | — | 286466 |
 | 531696 | toxikologisches | — | — | 436019 |
-| 531697 | toxin | — | — | 73490 |
+| 531697 | toxin | — | toksin | 73490 |
 | 531698 | toxine | — | — | 64327 |
 | 531699 | toxinen | — | — | 157156 |
 | 531700 | toxins | — | — | 220083 |
-| 531701 | toxisch | — | — | 38196 |
+| 531701 | toxisch | — | beracun | 38196 |
 | 531702 | toxische | — | — | 30581 |
 | 531703 | toxischem | — | — | 353432 |
 | 531704 | toxischen | — | — | 41899 |
@@ -11819,7 +11819,7 @@
 | 531807 | trachsel | — | — | 301855 |
 | 531808 | trachselwald | — | — | 301856 |
 | 531809 | trachsler | — | — | 344238 |
-| 531810 | tracht | — | — | 14883 |
+| 531810 | tracht | — | kostum | 14883 |
 | 531811 | trachte | — | — | 163744 |
 | 531812 | trachten | — | — | 19962 |
 | 531813 | trachtenberg | — | — | 397385 |
@@ -12112,7 +12112,7 @@
 | 532100 | tragekorb | — | — | 397387 |
 | 532101 | tragelehn | — | — | 377256 |
 | 532102 | tragen | — | — | 742 |
-| 532103 | tragend | — | — | 62451 |
+| 532103 | tragend | — | bantalan | 62451 |
 | 532104 | tragende | — | — | 17987 |
 | 532105 | tragendem | — | — | 339720 |
 | 532106 | tragenden | — | — | 25203 |
@@ -12134,7 +12134,7 @@
 | 532122 | trageweise | — | — | 244755 |
 | 532123 | tragezeit | — | — | 180048 |
 | 532124 | tragfedern | — | — | 484207 |
-| 532125 | tragfläche | — | — | 79262 |
+| 532125 | tragfläche | — | sayap | 79262 |
 | 532126 | tragflächen | — | — | 65321 |
 | 532127 | tragflächenboot | — | — | 497119 |
 | 532128 | tragflügel | — | — | 220088 |
@@ -12170,7 +12170,7 @@
 | 532158 | tragikomödien | — | — | 453537 |
 | 532159 | tragique | — | — | 397388 |
 | 532160 | tragiques | — | — | 574181 |
-| 532161 | tragisch | — | — | 12322 |
+| 532161 | tragisch | — | tragis | 12322 |
 | 532162 | tragische | — | — | 16760 |
 | 532163 | tragischem | — | — | 152903 |
 | 532164 | tragischen | — | — | 15402 |
@@ -12294,7 +12294,7 @@
 | 532282 | trainergeschäft | — | — | 301861 |
 | 532283 | trainergespann | — | — | 150798 |
 | 532284 | trainergespanns | — | — | 517229 |
-| 532285 | trainerin | — | — | 20958 |
+| 532285 | trainerin | — | pelatih | 20958 |
 | 532286 | trainerinnen | — | — | 76924 |
 | 532287 | trainerjahr | — | — | 413559 |
 | 532288 | trainerjob | — | — | 223163 |
@@ -12581,7 +12581,7 @@
 | 532569 | traktanden | — | — | 197813 |
 | 532570 | traktandenliste | — | — | 382290 |
 | 532571 | traktandum | — | — | 392309 |
-| 532572 | traktat | — | — | 49817 |
+| 532572 | traktat | — | risalah | 49817 |
 | 532573 | traktate | — | — | 102852 |
 | 532574 | traktaten | — | — | 200518 |
 | 532575 | traktates | — | — | 367495 |
@@ -12597,7 +12597,7 @@
 | 532585 | traktions | — | — | 382291 |
 | 532586 | traktionsbatterie | — | — | 574183 |
 | 532587 | traktionskontrolle | — | — | 133078 |
-| 532588 | traktor | — | — | 15403 |
+| 532588 | traktor | — | traktor | 15403 |
 | 532589 | traktoren | — | — | 25205 |
 | 532590 | traktorenhersteller | — | — | 497123 |
 | 532591 | traktorenwerk | — | — | 362739 |
@@ -12620,7 +12620,7 @@
 | 532608 | tralla | — | — | 453539 |
 | 532609 | trallala | — | — | 184990 |
 | 532610 | tralles | — | — | 309894 |
-| 532611 | tram | — | — | 18302 |
+| 532611 | tram | — | trem | 18302 |
 | 532612 | trama | — | — | 367497 |
 | 532613 | tramadol | — | — | 144703 |
 | 532614 | tramal | — | — | 477873 |
@@ -12704,7 +12704,7 @@
 | 532692 | tranh | — | — | 436027 |
 | 532693 | trani | — | — | 182451 |
 | 532694 | tranig | — | — | 453541 |
-| 532695 | trank | — | — | 11908 |
+| 532695 | trank | — | minuman | 11908 |
 | 532696 | tranken | — | — | 27772 |
 | 532697 | trankes | — | — | 339729 |
 | 532698 | trankgasse | — | — | 271681 |
@@ -12731,7 +12731,7 @@
 | 532719 | transactional | — | — | 441837 |
 | 532720 | transactions | — | — | 61545 |
 | 532721 | transaero | — | — | 612413 |
-| 532722 | transaktion | — | — | 18303 |
+| 532722 | transaktion | — | transaksi | 18303 |
 | 532723 | transaktionale | — | — | 322387 |
 | 532724 | transaktionalen | — | — | 424670 |
 | 532725 | transaktionen | — | — | 16186 |
@@ -12800,7 +12800,7 @@
 | 532788 | transdisziplinäres | — | — | 477876 |
 | 532789 | transducer | — | — | 309896 |
 | 532790 | transduktion | — | — | 344243 |
-| 532791 | transe | — | — | 31098 |
+| 532791 | transe | — | banci | 31098 |
 | 532792 | transeamus | — | — | 531064 |
 | 532793 | transehe | — | — | 620893 |
 | 532794 | transen | — | — | 36962 |
@@ -12929,7 +12929,7 @@
 | 532917 | transfusionsgesetz | — | — | 523921 |
 | 532918 | transfusionsmedizin | — | — | 187567 |
 | 532919 | transgen | — | — | 362741 |
-| 532920 | transgender | — | — | 24387 |
+| 532920 | transgender | — | transgender | 24387 |
 | 532921 | transgendern | — | — | 211421 |
 | 532922 | transgene | — | — | 192633 |
 | 532923 | transgenen | — | — | 192634 |
@@ -12955,7 +12955,7 @@
 | 532943 | transienten | — | — | 195170 |
 | 532944 | transienter | — | — | 589438 |
 | 532945 | transilvania | — | — | 293981 |
-| 532946 | transistor | — | — | 52965 |
+| 532946 | transistor | — | transistor | 52965 |
 | 532947 | transistoren | — | — | 57956 |
 | 532948 | transistorisierten | — | — | 597063 |
 | 532949 | transistorradio | — | — | 238460 |
@@ -13316,7 +13316,7 @@
 | 533304 | transportmethode | — | — | 612421 |
 | 533305 | transportminister | — | — | 241601 |
 | 533306 | transportministerium | — | — | 305810 |
-| 533307 | transportmittel | — | — | 28695 |
+| 533307 | transportmittel | — | kendaraan | 28695 |
 | 533308 | transportmitteln | — | — | 117084 |
 | 533309 | transportmittels | — | — | 244762 |
 | 533310 | transportmöglichkeit | — | — | 159315 |
@@ -13435,7 +13435,7 @@
 | 533423 | transversum | — | — | 372260 |
 | 533424 | transversus | — | — | 268183 |
 | 533425 | transvestismus | — | — | 436035 |
-| 533426 | transvestit | — | — | 94272 |
+| 533426 | transvestit | — | banci | 94272 |
 | 533427 | transvestite | — | — | 597070 |
 | 533428 | transvestiten | — | — | 57092 |
 | 533429 | transvestitismus | — | — | 387236 |
@@ -13538,7 +13538,7 @@
 | 533526 | trasporti | — | — | 523929 |
 | 533527 | trasporto | — | — | 589446 |
 | 533528 | trass | — | — | 286482 |
-| 533529 | trasse | — | — | 15404 |
+| 533529 | trasse | — | koridor | 15404 |
 | 533530 | trassem | — | — | 490626 |
 | 533531 | trassen | — | — | 49818 |
 | 533532 | trassenbau | — | — | 441843 |
@@ -13565,9 +13565,9 @@
 | 533553 | tratest | — | — | 531077 |
 | 533554 | tration | — | — | 620905 |
 | 533555 | tratnik | — | — | 477886 |
-| 533556 | tratsch | — | — | 47471 |
+| 533556 | tratsch | — | gosip | 47471 |
 | 533557 | tratsche | — | — | 538010 |
-| 533558 | tratschen | — | — | 87719 |
+| 533558 | tratschen | — | gosip | 87719 |
 | 533559 | tratscht | — | — | 348715 |
 | 533560 | tratschtante | — | — | 589448 |
 | 533561 | tratschten | — | — | 523930 |
@@ -13612,7 +13612,7 @@
 | 533600 | traubenwein | — | — | 497132 |
 | 533601 | traubenwickler | — | — | 348716 |
 | 533602 | traubenzone | — | — | 574193 |
-| 533603 | traubenzucker | — | — | 62455 |
+| 533603 | traubenzucker | — | glukosa | 62455 |
 | 533604 | trauberg | — | — | 497133 |
 | 533605 | traubig | — | — | 322399 |
 | 533606 | traubige | — | — | 353452 |
@@ -13743,7 +13743,7 @@
 | 533731 | traulich | — | — | 305812 |
 | 533732 | traulsen | — | — | 477888 |
 | 533733 | traum | — | — | 1583 |
-| 533734 | trauma | — | — | 10877 |
+| 533734 | trauma | — | trauma | 10877 |
 | 533735 | traumabehandlung | — | — | 552280 |
 | 533736 | traumabewältigung | — | — | 408003 |
 | 533737 | traumafolgen | — | — | 477889 |
@@ -13973,7 +13973,7 @@
 | 533961 | traurigeres | — | — | 214282 |
 | 533962 | traurigerweise | — | — | 62456 |
 | 533963 | trauriges | — | — | 21297 |
-| 533964 | traurigkeit | — | — | 17030 |
+| 533964 | traurigkeit | — | kesedihan | 17030 |
 | 533965 | traurigkeiten | — | — | 531087 |
 | 533966 | traurigsein | — | — | 339740 |
 | 533967 | traurigste | — | — | 51343 |
@@ -13992,7 +13992,7 @@
 | 533980 | trausti | — | — | 419032 |
 | 533981 | traut | — | — | 7953 |
 | 533982 | trautchen | — | — | 620911 |
-| 533983 | traute | — | — | 21298 |
+| 533983 | traute | — | botol | 21298 |
 | 533984 | trautem | — | — | 559405 |
 | 533985 | trauten | — | — | 34138 |
 | 533986 | trautenau | — | — | 172865 |
@@ -14020,7 +14020,7 @@
 | 534008 | trautvetter | — | — | 208674 |
 | 534009 | trautwein | — | — | 94273 |
 | 534010 | trautz | — | — | 377271 |
-| 534011 | trauung | — | — | 19626 |
+| 534011 | trauung | — | pernikahan | 19626 |
 | 534012 | trauungen | — | — | 54551 |
 | 534013 | trauungs | — | — | 517245 |
 | 534014 | trauungszeremonie | — | — | 264671 |
@@ -14174,7 +14174,7 @@
 | 534162 | trechtingshausen | — | — | 232247 |
 | 534163 | treck | — | — | 73493 |
 | 534164 | trecken | — | — | 471950 |
-| 534165 | trecker | — | — | 44599 |
+| 534165 | trecker | — | traktor | 44599 |
 | 534166 | treckerfahrer | — | — | 397405 |
 | 534167 | treckerfreunde | — | — | 620914 |
 | 534168 | treckern | — | — | 330953 |
@@ -14302,7 +14302,7 @@
 | 534290 | treibet | — | — | 597077 |
 | 534291 | treibgas | — | — | 226217 |
 | 534292 | treibgase | — | — | 559409 |
-| 534293 | treibgut | — | — | 98434 |
+| 534293 | treibgut | — | sarah | 98434 |
 | 534294 | treibhaus | — | — | 69342 |
 | 534295 | treibhauseffekt | — | — | 60647 |
 | 534296 | treibhauseffektes | — | — | 353459 |
@@ -14713,14 +14713,14 @@
 | 534701 | tresckow | — | — | 146727 |
 | 534702 | trese | — | — | 581718 |
 | 534703 | treseburg | — | — | 353460 |
-| 534704 | tresen | — | — | 20959 |
+| 534704 | tresen | — | loket | 20959 |
 | 534705 | tresens | — | — | 372273 |
 | 534706 | tresh | — | — | 335282 |
 | 534707 | treshold | — | — | 559415 |
 | 534708 | treske | — | — | 477904 |
 | 534709 | treskow | — | — | 190117 |
 | 534710 | treskowallee | — | — | 382310 |
-| 534711 | tresor | — | — | 16762 |
+| 534711 | tresor | — | brankas | 16762 |
 | 534712 | tresore | — | — | 82840 |
 | 534713 | tresoren | — | — | 148803 |
 | 534714 | tresorknacker | — | — | 531104 |
@@ -14774,7 +14774,7 @@
 | 534762 | tretner | — | — | 581721 |
 | 534763 | tretow | — | — | 604769 |
 | 534764 | tretrad | — | — | 436042 |
-| 534765 | tretroller | — | — | 85262 |
+| 534765 | tretroller | — | skuter | 85262 |
 | 534766 | tretrollern | — | — | 436043 |
 | 534767 | tretschok | — | — | 523951 |
 | 534768 | tretten | — | — | 175227 |
@@ -14939,7 +14939,7 @@
 | 534927 | triana | — | — | 275280 |
 | 534928 | triandra | — | — | 490645 |
 | 534929 | trianel | — | — | 190118 |
-| 534930 | triangel | — | — | 63370 |
+| 534930 | triangel | — | segitiga | 63370 |
 | 534931 | triangeln | — | — | 322411 |
 | 534932 | triangle | — | — | 73496 |
 | 534933 | triangles | — | — | 419041 |
@@ -15017,7 +15017,7 @@
 | 535005 | tribur | — | — | 408014 |
 | 535006 | tribus | — | — | 50617 |
 | 535007 | tribuswinkel | — | — | 309903 |
-| 535008 | tribut | — | — | 17339 |
+| 535008 | tribut | — | upeti | 17339 |
 | 535009 | tributa | — | — | 559418 |
 | 535010 | tribute | — | — | 21299 |
 | 535011 | tributeband | — | — | 581726 |
@@ -15068,7 +15068,7 @@
 | 535056 | trichoptera | — | — | 545241 |
 | 535057 | trichotillomanie | — | — | 408016 |
 | 535058 | tricht | — | — | 597082 |
-| 535059 | trichter | — | — | 27343 |
+| 535059 | trichter | — | corong | 27343 |
 | 535060 | trichterbecher | — | — | 552293 |
 | 535061 | trichterbecherkultur | — | — | 358014 |
 | 535062 | trichterbrust | — | — | 297944 |
@@ -15087,7 +15087,7 @@
 | 535075 | trick | — | — | 5291 |
 | 535076 | trickaufnahmen | — | — | 353462 |
 | 535077 | trickbetrug | — | — | 155062 |
-| 535078 | trickbetrüger | — | — | 62458 |
+| 535078 | trickbetrüger | — | penipu | 62458 |
 | 535079 | trickbetrügerin | — | — | 297945 |
 | 535080 | trickbetrügern | — | — | 282631 |
 | 535081 | trickdieb | — | — | 115443 |
@@ -15337,7 +15337,7 @@
 | 535325 | trigonale | — | — | 322412 |
 | 535326 | trigonalen | — | — | 301887 |
 | 535327 | trigonella | — | — | 413586 |
-| 535328 | trigonometrie | — | — | 90306 |
+| 535328 | trigonometrie | — | trigonometri | 90306 |
 | 535329 | trigonometrische | — | — | 134970 |
 | 535330 | trigonometrischen | — | — | 127516 |
 | 535331 | trigonometrischer | — | — | 322413 |
@@ -15385,7 +15385,7 @@
 | 535373 | trillern | — | — | 117089 |
 | 535374 | trillernde | — | — | 566932 |
 | 535375 | trillernden | — | — | 620929 |
-| 535376 | trillerpfeife | — | — | 70369 |
+| 535376 | trillerpfeife | — | peluit | 70369 |
 | 535377 | trillerpfeifen | — | — | 115444 |
 | 535378 | trillert | — | — | 447611 |
 | 535379 | trillfingen | — | — | 182463 |
@@ -15527,7 +15527,7 @@
 | 535515 | trinkgefässen | — | — | 397418 |
 | 535516 | trinkgelage | — | — | 123983 |
 | 535517 | trinkgelagen | — | — | 261225 |
-| 535518 | trinkgeld | — | — | 14109 |
+| 535518 | trinkgeld | — | ujung | 14109 |
 | 535519 | trinkgelder | — | — | 81579 |
 | 535520 | trinkgeldern | — | — | 232256 |
 | 535521 | trinkgeldes | — | — | 318244 |
@@ -15738,7 +15738,7 @@
 | 535726 | triss | — | — | 275286 |
 | 535727 | trissenaar | — | — | 477917 |
 | 535728 | trissino | — | — | 424699 |
-| 535729 | trist | — | — | 55356 |
+| 535729 | trist | — | sedih | 55356 |
 | 535730 | trista | — | — | 559428 |
 | 535731 | tristach | — | — | 523967 |
 | 535732 | tristan | — | — | 16765 |
@@ -15844,7 +15844,7 @@
 | 535832 | triumphgeheul | — | — | 477918 |
 | 535833 | triumphgeschrei | — | — | 465685 |
 | 535834 | triumphiere | — | — | 430203 |
-| 535835 | triumphieren | — | — | 53751 |
+| 535835 | triumphieren | — | kemenangan | 53751 |
 | 535836 | triumphierend | — | — | 72463 |
 | 535837 | triumphierende | — | — | 192640 |
 | 535838 | triumphierenden | — | — | 170520 |
@@ -15991,7 +15991,7 @@
 | 535979 | trockenhaube | — | — | 264679 |
 | 535980 | trockenhauben | — | — | 581738 |
 | 535981 | trockenhefe | — | — | 146733 |
-| 535982 | trockenheit | — | — | 18623 |
+| 535982 | trockenheit | — | kekeringan | 18623 |
 | 535983 | trockenkammer | — | — | 408026 |
 | 535984 | trockenkammern | — | — | 484245 |
 | 535985 | trockenkupplung | — | — | 574221 |
@@ -16060,7 +16060,7 @@
 | 536048 | trocki | — | — | 372288 |
 | 536049 | trockne | — | — | 53752 |
 | 536050 | trocknem | — | — | 597092 |
-| 536051 | trocknen | — | — | 10878 |
+| 536051 | trocknen | — | kering | 10878 |
 | 536052 | trocknend | — | — | 314011 |
 | 536053 | trocknende | — | — | 195181 |
 | 536054 | trocknenden | — | — | 205891 |
@@ -16141,7 +16141,7 @@
 | 536129 | troitzsch | — | — | 459585 |
 | 536130 | troizen | — | — | 358021 |
 | 536131 | troj | — | — | 531125 |
-| 536132 | troja | — | — | 28697 |
+| 536132 | troja | — | troya | 28697 |
 | 536133 | trojahn | — | — | 318250 |
 | 536134 | trojan | — | — | 75742 |
 | 536135 | trojaner | — | — | 21668 |
@@ -16162,12 +16162,12 @@
 | 536150 | trok | — | — | 597094 |
 | 536151 | trokar | — | — | 297952 |
 | 536152 | troknen | — | — | 589484 |
-| 536153 | troll | — | — | 12325 |
+| 536153 | troll | — | troll | 12325 |
 | 536154 | trollaccount | — | — | 175235 |
 | 536155 | trollarmee | — | — | 309913 |
 | 536156 | trollblume | — | — | 424706 |
 | 536157 | trolle | — | — | 15649 |
-| 536158 | trollen | — | — | 28223 |
+| 536158 | trollen | — | troll | 28223 |
 | 536159 | trollenhagen | — | — | 377289 |
 | 536160 | troller | — | — | 203202 |
 | 536161 | trollerei | — | — | 254590 |
@@ -16412,7 +16412,7 @@
 | 536400 | tropics | — | — | 326620 |
 | 536401 | tropiques | — | — | 552312 |
 | 536402 | tropis | — | — | 620952 |
-| 536403 | tropisch | — | — | 72464 |
+| 536403 | tropisch | — | tropis | 72464 |
 | 536404 | tropische | — | — | 27774 |
 | 536405 | tropischem | — | — | 170524 |
 | 536406 | tropischen | — | — | 17032 |
@@ -16512,7 +16512,7 @@
 | 536500 | trotti | — | — | 523974 |
 | 536501 | trottier | — | — | 545257 |
 | 536502 | trottmann | — | — | 581746 |
-| 536503 | trottoir | — | — | 81580 |
+| 536503 | trottoir | — | trotoar | 81580 |
 | 536504 | trottoirs | — | — | 235427 |
 | 536505 | trotts | — | — | 471971 |
 | 536506 | trotwood | — | — | 497171 |
@@ -16526,7 +16526,7 @@
 | 536514 | trotzdessen | — | — | 190124 |
 | 536515 | trotze | — | — | 155066 |
 | 536516 | trotzem | — | — | 182468 |
-| 536517 | trotzen | — | — | 26892 |
+| 536517 | trotzen | — | menerjang | 26892 |
 | 536518 | trotzend | — | — | 251257 |
 | 536519 | trotzende | — | — | 566941 |
 | 536520 | trotzenden | — | — | 436056 |
@@ -16756,10 +16756,10 @@
 | 536744 | trundle | — | — | 362765 |
 | 536745 | trung | — | — | 244773 |
 | 536746 | truninger | — | — | 566946 |
-| 536747 | trunk | — | — | 38199 |
+| 536747 | trunk | — | minuman | 38199 |
 | 536748 | trunke | — | — | 477929 |
 | 536749 | trunkelsberg | — | — | 597100 |
-| 536750 | trunken | — | — | 94281 |
+| 536750 | trunken | — | mabuk | 94281 |
 | 536751 | trunkenbold | — | — | 110591 |
 | 536752 | trunkenbolde | — | — | 192642 |
 | 536753 | trunkenbolden | — | — | 503615 |
@@ -16786,7 +16786,7 @@
 | 536774 | trup | — | — | 220120 |
 | 536775 | trupbach | — | — | 559435 |
 | 536776 | truper | — | — | 552321 |
-| 536777 | trupp | — | — | 24388 |
+| 536777 | trupp | — | tentara | 24388 |
 | 536778 | truppe | — | tentara | 5625 |
 | 536779 | truppen | — | — | 2842 |
 | 536780 | truppenabzug | — | — | 159330 |
@@ -16874,7 +16874,7 @@
 | 536862 | trusheim | — | — | 436060 |
 | 536863 | truss | — | — | 144717 |
 | 536864 | trussardi | — | — | 182470 |
-| 536865 | trust | — | — | 17686 |
+| 536865 | trust | — | trust | 17686 |
 | 536866 | truste | — | — | 620958 |
 | 536867 | trusted | — | — | 80442 |
 | 536868 | trustee | — | — | 208692 |
@@ -17194,7 +17194,7 @@
 | 537182 | trötschel | — | — | 620961 |
 | 537183 | trööt | — | — | 268203 |
 | 537184 | trøndelag | — | — | 348739 |
-| 537185 | trüb | — | — | 35841 |
+| 537185 | trüb | — | keruh | 35841 |
 | 537186 | trübau | — | — | 175240 |
 | 537187 | trübbach | — | — | 348740 |
 | 537188 | trübe | — | — | 33614 |
@@ -17240,7 +17240,7 @@
 | 537228 | trügerischer | — | — | 175241 |
 | 537229 | trügerisches | — | — | 185010 |
 | 537230 | trügt | — | — | 41908 |
-| 537231 | trümmer | — | — | 21302 |
+| 537231 | trümmer | — | serpihan | 21302 |
 | 537232 | trümmerberg | — | — | 362771 |
 | 537233 | trümmerberge | — | — | 453590 |
 | 537234 | trümmerbeseitigung | — | — | 517272 |
@@ -17326,21 +17326,21 @@
 | 537314 | tscharnke | — | — | 566951 |
 | 537315 | tscharre | — | — | 264685 |
 | 537316 | tschars | — | — | 604796 |
-| 537317 | tschau | — | — | 52130 |
+| 537317 | tschau | — | sampai | 52130 |
 | 537318 | tschauner | — | — | 138800 |
 | 537319 | tsche | — | — | 150816 |
 | 537320 | tscheboksary | — | — | 581755 |
 | 537321 | tschebull | — | — | 589499 |
 | 537322 | tschebyscheff | — | — | 402733 |
 | 537323 | tschech | — | — | 112199 |
-| 537324 | tscheche | — | — | 43295 |
+| 537324 | tscheche | — | ceko | 43295 |
 | 537325 | tschechei | — | — | 98442 |
 | 537326 | tschechen | — | — | 18306 |
 | 537327 | tschechien | — | — | 6569 |
 | 537328 | tschechiens | — | — | 69349 |
-| 537329 | tschechin | — | — | 90310 |
+| 537329 | tschechin | — | ceko | 90310 |
 | 537330 | tschechinnen | — | — | 223186 |
-| 537331 | tschechisch | — | — | 29630 |
+| 537331 | tschechisch | — | ceko | 29630 |
 | 537332 | tschechische | — | — | 12524 |
 | 537333 | tschechischem | — | — | 200545 |
 | 537334 | tschechischen | — | — | 11290 |
@@ -17608,7 +17608,7 @@
 | 537596 | tuatha | — | — | 322433 |
 | 537597 | tuats | — | — | 441876 |
 | 537598 | tub | — | — | 78105 |
-| 537599 | tuba | — | — | 31100 |
+| 537599 | tuba | — | tuba | 31100 |
 | 537600 | tubach | — | — | 531143 |
 | 537601 | tubae | — | — | 531144 |
 | 537602 | tubal | — | — | 195190 |
@@ -17617,7 +17617,7 @@
 | 537605 | tubaspieler | — | — | 392338 |
 | 537606 | tubbs | — | — | 200547 |
 | 537607 | tubby | — | — | 261240 |
-| 537608 | tube | — | — | 15406 |
+| 537608 | tube | — | tabung | 15406 |
 | 537609 | tubeclash | — | — | 490684 |
 | 537610 | tubeheads | — | — | 402736 |
 | 537611 | tubeless | — | — | 195191 |
@@ -17633,7 +17633,7 @@
 | 537621 | tuberkel | — | — | 190126 |
 | 537622 | tuberkeln | — | — | 223189 |
 | 537623 | tuberkulin | — | — | 339772 |
-| 537624 | tuberkulose | — | — | 19629 |
+| 537624 | tuberkulose | — | tuberkulosis | 19629 |
 | 537625 | tuberkulosebakterien | — | — | 620968 |
 | 537626 | tuberkuloseerkrankung | — | — | 459598 |
 | 537627 | tuberkuloseerreger | — | — | 604803 |
@@ -17896,7 +17896,7 @@
 | 537884 | tulodziecki | — | — | 566964 |
 | 537885 | tulp | — | — | 436069 |
 | 537886 | tulpa | — | — | 286515 |
-| 537887 | tulpe | — | — | 55358 |
+| 537887 | tulpe | — | tulip | 55358 |
 | 537888 | tulpen | — | — | 34141 |
 | 537889 | tulpenbaum | — | — | 180065 |
 | 537890 | tulpenblüte | — | — | 510463 |
@@ -18124,7 +18124,7 @@
 | 538112 | tunnelkette | — | — | 597116 |
 | 538113 | tunnellänge | — | — | 566968 |
 | 538114 | tunnellösung | — | — | 326625 |
-| 538115 | tunneln | — | — | 41240 |
+| 538115 | tunneln | — | pala | 41240 |
 | 538116 | tunnelnetz | — | — | 620973 |
 | 538117 | tunnelofen | — | — | 552336 |
 | 538118 | tunnelpatin | — | — | 441884 |
@@ -18223,7 +18223,7 @@
 | 538211 | turbie | — | — | 620976 |
 | 538212 | turbin | — | — | 523988 |
 | 538213 | turbinata | — | — | 589514 |
-| 538214 | turbine | — | — | 21303 |
+| 538214 | turbine | — | turbin | 21303 |
 | 538215 | turbinen | — | — | 32573 |
 | 538216 | turbinenanlage | — | — | 372307 |
 | 538217 | turbinenantrieb | — | — | 453605 |
@@ -18796,7 +18796,7 @@
 | 538784 | tuto | — | — | 251268 |
 | 538785 | tutor | — | — | 45299 |
 | 538786 | tutoren | — | — | 70375 |
-| 538787 | tutorial | — | — | 21304 |
+| 538787 | tutorial | — | tutorial | 21304 |
 | 538788 | tutorials | — | — | 31101 |
 | 538789 | tutorien | — | — | 142704 |
 | 538790 | tutorin | — | — | 205901 |
@@ -19098,7 +19098,7 @@
 | 539086 | typaldos | — | — | 517304 |
 | 539087 | typberatung | — | — | 477954 |
 | 539088 | typbezeichnung | — | — | 305854 |
-| 539089 | type | — | — | 12753 |
+| 539089 | type | — | mengetik | 12753 |
 | 539090 | typed | — | — | 597130 |
 | 539091 | typen | — | — | 1926 |
 | 539092 | typenbezeichnung | — | — | 117100 |
@@ -19155,7 +19155,7 @@
 | 539143 | typischem | — | — | 91678 |
 | 539144 | typischen | — | — | 4702 |
 | 539145 | typischer | — | — | 11501 |
-| 539146 | typischerweise | — | — | 17342 |
+| 539146 | typischerweise | — | khususnya | 17342 |
 | 539147 | typisches | — | — | 12525 |
 | 539148 | typischste | — | — | 305855 |
 | 539149 | typischsten | — | — | 238487 |
@@ -19188,7 +19188,7 @@
 | 539176 | typograph | — | — | 326633 |
 | 539177 | typographen | — | — | 362791 |
 | 539178 | typographia | — | — | 358046 |
-| 539179 | typographie | — | — | 82843 |
+| 539179 | typographie | — | tipografi | 82843 |
 | 539180 | typographisch | — | — | 223200 |
 | 539181 | typographische | — | — | 166001 |
 | 539182 | typographischen | — | — | 200552 |
@@ -19213,7 +19213,7 @@
 | 539201 | typs | — | — | 15929 |
 | 539202 | typsache | — | — | 531165 |
 | 539203 | typschiff | — | — | 604820 |
-| 539204 | typus | — | — | 20962 |
+| 539204 | typus | — | mengetik | 20962 |
 | 539205 | typusart | — | — | 290256 |
 | 539206 | typveränderung | — | — | 453621 |
 | 539207 | typzulassung | — | — | 559455 |
@@ -19285,7 +19285,7 @@
 | 539273 | tyrrhenischen | — | — | 170536 |
 | 539274 | tyrs | — | — | 484266 |
 | 539275 | tyrtaios | — | — | 524003 |
-| 539276 | tyrus | — | — | 92929 |
+| 539276 | tyrus | — | ban | 92929 |
 | 539277 | tyrwhitt | — | — | 257898 |
 | 539278 | tys | — | — | 314035 |
 | 539279 | tysabri | — | — | 453622 |
@@ -19384,8 +19384,8 @@
 | 539372 | tänzelte | — | — | 192652 |
 | 539373 | tänzelten | — | — | 477957 |
 | 539374 | tänzen | — | — | 40572 |
-| 539375 | tänzer | — | — | 10883 |
-| 539376 | tänzerin | — | — | 15651 |
+| 539375 | tänzer | — | penari | 10883 |
+| 539376 | tänzerin | — | penari | 15651 |
 | 539377 | tänzerinnen | — | — | 26894 |
 | 539378 | tänzerisch | — | — | 118784 |
 | 539379 | tänzerische | — | — | 87733 |
@@ -19741,7 +19741,7 @@
 | 539729 | törns | — | — | 261256 |
 | 539730 | törnt | — | — | 264698 |
 | 539731 | törring | — | — | 238493 |
-| 539732 | törtchen | — | — | 57961 |
+| 539732 | törtchen | — | tar | 57961 |
 | 539733 | törten | — | — | 453630 |
 | 539734 | törzburg | — | — | 574264 |
 | 539735 | török | — | — | 177671 |
@@ -19768,7 +19768,7 @@
 | 539756 | tötliche | — | — | 309938 |
 | 539757 | tötlichen | — | — | 353504 |
 | 539758 | tötlicher | — | — | 538080 |
-| 539759 | tötung | — | — | 10704 |
+| 539759 | tötung | — | membunuh | 10704 |
 | 539760 | tötungen | — | — | 46715 |
 | 539761 | tötungs | — | — | 232278 |
 | 539762 | tötungsabsicht | — | — | 120494 |
@@ -19780,7 +19780,7 @@
 | 539768 | tötungsart | — | — | 377333 |
 | 539769 | tötungsarten | — | — | 477963 |
 | 539770 | tötungsbefehl | — | — | 510476 |
-| 539771 | tötungsdelikt | — | — | 52132 |
+| 539771 | tötungsdelikt | — | pembunuhan | 52132 |
 | 539772 | tötungsdelikte | — | — | 82846 |
 | 539773 | tötungsdelikten | — | — | 129379 |
 | 539774 | tötungsdeliktes | — | — | 305858 |
@@ -19908,7 +19908,7 @@
 | 539896 | türckischen | — | — | 484273 |
 | 539897 | türdichtungen | — | — | 517309 |
 | 539898 | türdrücker | — | — | 344286 |
-| 539899 | türe | — | — | 11909 |
+| 539899 | türe | — | pintu | 11909 |
 | 539900 | türeingang | — | — | 490704 |
 | 539901 | türen | — | pintu | 3190 |
 | 539902 | türenbau | — | — | 232279 |

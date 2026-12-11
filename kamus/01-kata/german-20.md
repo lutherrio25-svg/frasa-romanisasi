@@ -124,7 +124,7 @@
 | 380112 | nykøbing | — | — | 281711 |
 | 380113 | nyland | — | — | 186930 |
 | 380114 | nylander | — | — | 250433 |
-| 380115 | nylon | — | — | 19553 |
+| 380115 | nylon | — | nilon | 19553 |
 | 380116 | nylonfaden | — | — | 536318 |
 | 380117 | nylonfetisch | — | — | 470317 |
 | 380118 | nylonfäden | — | — | 557576 |
@@ -644,7 +644,7 @@
 | 380632 | nötigt | — | — | 50432 |
 | 380633 | nötigte | — | — | 92622 |
 | 380634 | nötigten | — | — | 197210 |
-| 380635 | nötigung | — | — | 20210 |
+| 380635 | nötigung | — | paksaan | 20210 |
 | 380636 | nötigungen | — | — | 184361 |
 | 380637 | nötsch | — | — | 260374 |
 | 380638 | nötscher | — | — | 423212 |
@@ -724,7 +724,7 @@
 | 380712 | nüscht | — | — | 58626 |
 | 380713 | nüss | — | — | 529241 |
 | 380714 | nüsschen | — | — | 90011 |
-| 380715 | nüsse | — | — | 11864 |
+| 380715 | nüsse | — | jung | 11864 |
 | 380716 | nüssel | — | — | 321348 |
 | 380717 | nüssen | — | — | 36856 |
 | 380718 | nüsser | — | — | 343125 |
@@ -1481,7 +1481,7 @@
 | 381469 | oberhofmeisterin | — | — | 247115 |
 | 381470 | oberhofprediger | — | — | 237712 |
 | 381471 | oberhofs | — | — | 347661 |
-| 381472 | oberhoheit | — | — | 65100 |
+| 381472 | oberhoheit | — | kedaulatan | 65100 |
 | 381473 | oberhohenberg | — | — | 417639 |
 | 381474 | oberhollabrunn | — | — | 476389 |
 | 381475 | oberhollenzer | — | — | 488977 |
@@ -1548,7 +1548,7 @@
 | 381536 | oberkellner | — | — | 108648 |
 | 381537 | oberkellners | — | — | 482604 |
 | 381538 | oberkessach | — | — | 618718 |
-| 381539 | oberkiefer | — | — | 45141 |
+| 381539 | oberkiefer | — | rahang | 45141 |
 | 381540 | oberkieferknochen | — | — | 482605 |
 | 381541 | oberkiefern | — | — | 587560 |
 | 381542 | oberkiefers | — | — | 118397 |
@@ -1932,7 +1932,7 @@
 | 381920 | oberscheinfeld | — | — | 304872 |
 | 381921 | oberscheld | — | — | 247122 |
 | 381922 | oberschelp | — | — | 219369 |
-| 381923 | oberschenkel | — | — | 12693 |
+| 381923 | oberschenkel | — | paha | 12693 |
 | 381924 | oberschenkelarterie | — | — | 476397 |
 | 381925 | oberschenkelbereich | — | — | 557597 |
 | 381926 | oberschenkelbeschwerden | — | — | 550533 |
@@ -1954,7 +1954,7 @@
 | 381942 | oberschenkelumfang | — | — | 618728 |
 | 381943 | oberschenkelverletzung | — | — | 216446 |
 | 381944 | oberschenkelzerrung | — | — | 250443 |
-| 381945 | oberschicht | — | — | 20526 |
+| 381945 | oberschicht | — | elite | 20526 |
 | 381946 | oberschichten | — | — | 189497 |
 | 381947 | oberschiedsrichter | — | — | 334192 |
 | 381948 | oberschlau | — | — | 452104 |
@@ -2134,7 +2134,7 @@
 | 382122 | obertauern | — | — | 110215 |
 | 382123 | obertaufkirchen | — | — | 412169 |
 | 382124 | oberteich | — | — | 371073 |
-| 382125 | oberteil | — | — | 21222 |
+| 382125 | oberteil | — | atas | 21222 |
 | 382126 | oberteile | — | — | 63156 |
 | 382127 | oberteilen | — | — | 177079 |
 | 382128 | oberteils | — | — | 260391 |
@@ -2489,7 +2489,7 @@
 | 382477 | obligations | — | — | 216447 |
 | 382478 | obligato | — | — | 595240 |
 | 382479 | obligatoire | — | — | 464120 |
-| 382480 | obligatorisch | — | — | 28123 |
+| 382480 | obligatorisch | — | wajib | 28123 |
 | 382481 | obligatorische | — | — | 22317 |
 | 382482 | obligatorischem | — | — | 338615 |
 | 382483 | obligatorischen | — | — | 22726 |
@@ -2616,7 +2616,7 @@
 | 382604 | observator | — | — | 250446 |
 | 382605 | observatorien | — | — | 140330 |
 | 382606 | observatorio | — | — | 334197 |
-| 382607 | observatorium | — | — | 41081 |
+| 382607 | observatorium | — | observatorium | 41081 |
 | 382608 | observatoriums | — | — | 93933 |
 | 382609 | observatory | — | — | 81307 |
 | 382610 | observe | — | — | 207993 |
@@ -2656,7 +2656,7 @@
 | 382644 | obskursten | — | — | 610499 |
 | 382645 | obsolescence | — | — | 440405 |
 | 382646 | obsoleszenz | — | — | 91331 |
-| 382647 | obsolet | — | — | 28124 |
+| 382647 | obsolet | — | usang | 28124 |
 | 382648 | obsoleta | — | — | 572388 |
 | 382649 | obsolete | — | — | 127087 |
 | 382650 | obsoleten | — | — | 216448 |
@@ -2906,8 +2906,8 @@
 | 382894 | ochratoxin | — | — | 602813 |
 | 382895 | ochre | — | — | 610502 |
 | 382896 | ochroleuca | — | — | 396155 |
-| 382897 | ochs | — | — | 35118 |
-| 382898 | ochse | — | — | 37453 |
+| 382897 | ochs | — | lembu | 35118 |
+| 382898 | ochse | — | lembu | 37453 |
 | 382899 | ochsen | — | — | 25953 |
 | 382900 | ochsenauge | — | — | 381052 |
 | 382901 | ochsenaugen | — | — | 446152 |
@@ -3607,7 +3607,7 @@
 | 383595 | offenbahrung | — | — | 412189 |
 | 383596 | offenbar | — | manifes | 1065 |
 | 383597 | offenbare | — | — | 76645 |
-| 383598 | offenbaren | — | — | 17930 |
+| 383598 | offenbaren | — | papar | 17930 |
 | 383599 | offenbarende | — | — | 618751 |
 | 383600 | offenbarenden | — | — | 482640 |
 | 383601 | offenbarer | — | — | 225489 |
@@ -3616,7 +3616,7 @@
 | 383604 | offenbart | — | — | 10473 |
 | 383605 | offenbarte | — | — | 28126 |
 | 383606 | offenbarten | — | — | 66090 |
-| 383607 | offenbarung | — | — | 13821 |
+| 383607 | offenbarung | — | wahyu | 13821 |
 | 383608 | offenbarungen | — | — | 67034 |
 | 383609 | offenbarungs | — | — | 423238 |
 | 383610 | offenbarungseid | — | — | 86163 |
@@ -3794,7 +3794,7 @@
 | 383782 | offers | — | — | 128920 |
 | 383783 | offert | — | — | 142251 |
 | 383784 | offerta | — | — | 356946 |
-| 383785 | offerte | — | — | 30480 |
+| 383785 | offerte | — | tawaran | 30480 |
 | 383786 | offerten | — | — | 57756 |
 | 383787 | offertorien | — | — | 423240 |
 | 383788 | offertorium | — | — | 199869 |
@@ -4135,7 +4135,7 @@
 | 384123 | ohlstadt | — | — | 205229 |
 | 384124 | ohlstedt | — | — | 434562 |
 | 384125 | ohly | — | — | 128921 |
-| 384126 | ohm | — | — | 25954 |
+| 384126 | ohm | — | ohm | 25954 |
 | 384127 | ohmacht | — | — | 352266 |
 | 384128 | ohmae | — | — | 557619 |
 | 384129 | ohman | — | — | 257075 |
@@ -4178,7 +4178,7 @@
 | 384166 | ohngefähr | — | — | 482645 |
 | 384167 | ohnhin | — | — | 515544 |
 | 384168 | ohni | — | — | 121779 |
-| 384169 | ohnmacht | — | — | 15353 |
+| 384169 | ohnmacht | — | pingsan | 15353 |
 | 384170 | ohnmachten | — | — | 522279 |
 | 384171 | ohnmachts | — | — | 565059 |
 | 384172 | ohnmachtsanfall | — | — | 263801 |
@@ -4257,7 +4257,7 @@
 | 384245 | ohrenärzte | — | — | 366289 |
 | 384246 | ohres | — | — | 99526 |
 | 384247 | ohrfeige | — | — | 23107 |
-| 384248 | ohrfeigen | — | — | 44463 |
+| 384248 | ohrfeigen | — | menampar | 44463 |
 | 384249 | ohrfeigt | — | — | 142253 |
 | 384250 | ohrfeigte | — | — | 216458 |
 | 384251 | ohrgehänge | — | — | 417668 |
@@ -4474,7 +4474,7 @@
 | 384462 | okkultistische | — | — | 464144 |
 | 384463 | okkultistischen | — | — | 366294 |
 | 384464 | okkupanten | — | — | 208008 |
-| 384465 | okkupation | — | — | 55164 |
+| 384465 | okkupation | — | pendudukan | 55164 |
 | 384466 | okkupationsarmee | — | — | 550555 |
 | 384467 | okkupationspolitik | — | — | 423248 |
 | 384468 | okkupationszeit | — | — | 464145 |
@@ -4573,7 +4573,7 @@
 | 384561 | oktogonalen | — | — | 423249 |
 | 384562 | oktogons | — | — | 401439 |
 | 384563 | oktopoden | — | — | 458056 |
-| 384564 | oktopus | — | — | 69098 |
+| 384564 | oktopus | — | gurita | 69098 |
 | 384565 | oktopusse | — | — | 366296 |
 | 384566 | oktroyieren | — | — | 406743 |
 | 384567 | oktroyiert | — | — | 297004 |
@@ -4599,7 +4599,7 @@
 | 384587 | okw | — | — | 86166 |
 | 384588 | okwui | — | — | 434569 |
 | 384589 | oky | — | — | 550556 |
-| 384590 | okzident | — | — | 84988 |
+| 384590 | okzident | — | barat | 84988 |
 | 384591 | okzidentale | — | — | 610522 |
 | 384592 | okzidentalen | — | — | 446173 |
 | 384593 | okzidents | — | — | 334208 |
@@ -4884,7 +4884,7 @@
 | 384872 | olio | — | — | 160977 |
 | 384873 | oliphant | — | — | 247143 |
 | 384874 | olis | — | — | 361587 |
-| 384875 | oliv | — | — | 71199 |
+| 384875 | oliv | — | zaitun | 71199 |
 | 384876 | oliva | — | — | 76649 |
 | 384877 | olivacea | — | — | 406744 |
 | 384878 | olivaer | — | — | 213590 |
@@ -4892,7 +4892,7 @@
 | 384880 | olivares | — | — | 179465 |
 | 384881 | olivas | — | — | 423253 |
 | 384882 | olivbraun | — | — | 446178 |
-| 384883 | olive | — | — | 31938 |
+| 384883 | olive | — | zaitun | 31938 |
 | 384884 | oliveira | — | — | 65105 |
 | 384885 | oliveiras | — | — | 502048 |
 | 384886 | oliven | — | — | 19888 |
@@ -5185,7 +5185,7 @@
 | 385173 | omaheke | — | — | 347687 |
 | 385174 | omalu | — | — | 482653 |
 | 385175 | omama | — | — | 240824 |
-| 385176 | oman | — | — | 34035 |
+| 385176 | oman | — | oman | 34035 |
 | 385177 | omani | — | — | 536385 |
 | 385178 | omanis | — | — | 572423 |
 | 385179 | omanische | — | — | 423255 |
@@ -5209,7 +5209,7 @@
 | 385197 | ombudsfrau | — | — | 202566 |
 | 385198 | ombudsleute | — | — | 458064 |
 | 385199 | ombudsman | — | — | 263804 |
-| 385200 | ombudsmann | — | — | 80162 |
+| 385200 | ombudsmann | — | ombudsman | 80162 |
 | 385201 | ombudsmannes | — | — | 515556 |
 | 385202 | ombudsmanns | — | — | 376080 |
 | 385203 | ombudsperson | — | — | 489008 |
@@ -5246,7 +5246,7 @@
 | 385234 | omfg | — | — | 136429 |
 | 385235 | omg | — | — | 15866 |
 | 385236 | omgus | — | — | 325586 |
-| 385237 | omi | — | — | 22728 |
+| 385237 | omi | — | nenek | 22728 |
 | 385238 | omicron | — | — | 304891 |
 | 385239 | omics | — | — | 610529 |
 | 385240 | omid | — | — | 116712 |
@@ -6024,7 +6024,7 @@
 | 386012 | opernhaften | — | — | 317213 |
 | 386013 | opernhafter | — | — | 489021 |
 | 386014 | opernhandlung | — | — | 557638 |
-| 386015 | opernhaus | — | — | 28129 |
+| 386015 | opernhaus | — | opera | 28129 |
 | 386016 | opernhauses | — | — | 88716 |
 | 386017 | opernhäuser | — | — | 93941 |
 | 386018 | opernhäusern | — | — | 110223 |
@@ -6484,7 +6484,7 @@
 | 386472 | optimi | — | — | 281748 |
 | 386473 | optimierbar | — | — | 434584 |
 | 386474 | optimiere | — | — | 257087 |
-| 386475 | optimieren | — | — | 14308 |
+| 386475 | optimieren | — | mengoptimalkan | 14308 |
 | 386476 | optimierende | — | — | 396180 |
 | 386477 | optimierenden | — | — | 401454 |
 | 386478 | optimierer | — | — | 277984 |
@@ -6638,7 +6638,7 @@
 | 386626 | orakelstätte | — | — | 543424 |
 | 386627 | orakelt | — | — | 267350 |
 | 386628 | orakelte | — | — | 334221 |
-| 386629 | oral | — | — | 16126 |
+| 386629 | oral | — | lisan | 16126 |
 | 386630 | oralb | — | — | 470367 |
 | 386631 | oralchirurgie | — | — | 376100 |
 | 386632 | orale | — | — | 39813 |
@@ -7467,7 +7467,7 @@
 | 387455 | organismische | — | — | 361604 |
 | 387456 | organismischen | — | — | 458081 |
 | 387457 | organisms | — | — | 247162 |
-| 387458 | organismus | — | — | 12274 |
+| 387458 | organismus | — | organisme | 12274 |
 | 387459 | organist | — | — | 28130 |
 | 387460 | organista | — | — | 550580 |
 | 387461 | organisten | — | — | 39814 |
@@ -7536,7 +7536,7 @@
 | 387524 | orgasmic | — | — | 579840 |
 | 387525 | orgasmisch | — | — | 440453 |
 | 387526 | orgasms | — | — | 225508 |
-| 387527 | orgasmus | — | — | 10475 |
+| 387527 | orgasmus | — | orgasme | 10475 |
 | 387528 | orgasmusfähigkeit | — | — | 515588 |
 | 387529 | orgastische | — | — | 482677 |
 | 387530 | orgastischen | — | — | 618813 |
@@ -7663,7 +7663,7 @@
 | 387651 | oriel | — | — | 434605 |
 | 387652 | orien | — | — | 440454 |
 | 387653 | oriens | — | — | 202581 |
-| 387654 | orient | — | — | 11865 |
+| 387654 | orient | — | timur | 11865 |
 | 387655 | oriental | — | — | 41756 |
 | 387656 | orientale | — | — | 91336 |
 | 387657 | orientalen | — | — | 158821 |
@@ -7729,7 +7729,7 @@
 | 387717 | orientierungsjahr | — | — | 536416 |
 | 387718 | orientierungskurs | — | — | 366324 |
 | 387719 | orientierungslauf | — | — | 125327 |
-| 387720 | orientierungslos | — | — | 52773 |
+| 387720 | orientierungslos | — | tersesat | 52773 |
 | 387721 | orientierungslose | — | — | 293123 |
 | 387722 | orientierungslosen | — | — | 260424 |
 | 387723 | orientierungsloser | — | — | 529318 |
@@ -7772,7 +7772,7 @@
 | 387760 | orifice | — | — | 557655 |
 | 387761 | oriflamme | — | — | 406765 |
 | 387762 | orig | — | — | 32964 |
-| 387763 | origami | — | — | 61333 |
+| 387763 | origami | — | origami | 61333 |
 | 387764 | origanum | — | — | 267357 |
 | 387765 | origen | — | — | 197240 |
 | 387766 | origenes | — | — | 91337 |
@@ -7965,7 +7965,7 @@
 | 387953 | originator | — | — | 371119 |
 | 387954 | originaux | — | — | 423282 |
 | 387955 | origine | — | — | 62219 |
-| 387956 | originell | — | — | 18569 |
+| 387956 | originell | — | jenaka | 18569 |
 | 387957 | originelle | — | — | 25112 |
 | 387958 | originellem | — | — | 297038 |
 | 387959 | originellen | — | — | 31458 |
@@ -8297,7 +8297,7 @@
 | 388285 | orthmann | — | — | 197243 |
 | 388286 | ortho | — | — | 93944 |
 | 388287 | orthodontie | — | — | 557659 |
-| 388288 | orthodox | — | — | 51160 |
+| 388288 | orthodox | — | ortodoks | 51160 |
 | 388289 | orthodoxe | — | — | 21581 |
 | 388290 | orthodoxem | — | — | 281760 |
 | 388291 | orthodoxen | — | — | 15595 |
@@ -8811,7 +8811,7 @@
 | 388799 | osaft | — | — | 434614 |
 | 388800 | osage | — | — | 150350 |
 | 388801 | osagen | — | — | 529340 |
-| 388802 | osaka | — | — | 30000 |
+| 388802 | osaka | — | osaka | 30000 |
 | 388803 | osaki | — | — | 489052 |
 | 388804 | osako | — | — | 73296 |
 | 388805 | osama | — | — | 32447 |
@@ -8943,7 +8943,7 @@
 | 388931 | oslebshauser | — | — | 579852 |
 | 388932 | osler | — | — | 250477 |
 | 388933 | oslip | — | — | 376114 |
-| 388934 | oslo | — | — | 14832 |
+| 388934 | oslo | — | oslo | 14832 |
 | 388935 | osloer | — | — | 81321 |
 | 388936 | oslofjord | — | — | 321401 |
 | 388937 | oslos | — | — | 177106 |
@@ -9283,7 +9283,7 @@
 | 389271 | osterfeld | — | — | 91342 |
 | 389272 | osterfelder | — | — | 321405 |
 | 389273 | osterferien | — | — | 31460 |
-| 389274 | osterfest | — | — | 38667 |
+| 389274 | osterfest | — | paskah | 38667 |
 | 389275 | osterfeste | — | — | 536430 |
 | 389276 | osterfestes | — | — | 177108 |
 | 389277 | osterfestival | — | — | 458105 |
@@ -9846,7 +9846,7 @@
 | 389834 | ostwestlich | — | — | 458114 |
 | 389835 | ostwestlicher | — | — | 361621 |
 | 389836 | ostwig | — | — | 434631 |
-| 389837 | ostwind | — | — | 47290 |
+| 389837 | ostwind | — | timur | 47290 |
 | 389838 | ostwinde | — | — | 366344 |
 | 389839 | ostwinden | — | — | 618850 |
 | 389840 | ostwinds | — | — | 602893 |
@@ -9905,7 +9905,7 @@
 | 389893 | otakar | — | — | 172342 |
 | 389894 | otake | — | — | 572470 |
 | 389895 | otaki | — | — | 543470 |
-| 389896 | otaku | — | — | 99536 |
+| 389896 | otaku | — | otaku | 99536 |
 | 389897 | otakus | — | — | 267368 |
 | 389898 | otamendi | — | — | 595342 |
 | 389899 | otan | — | — | 234680 |
@@ -10616,7 +10616,7 @@
 | 390604 | oxfort | — | — | 406784 |
 | 390605 | oxhoft | — | — | 550619 |
 | 390606 | oxi | — | — | 205263 |
-| 390607 | oxid | — | — | 68045 |
+| 390607 | oxid | — | oksida | 68045 |
 | 390608 | oxidantien | — | — | 464208 |
 | 390609 | oxidase | — | — | 253800 |
 | 390610 | oxidation | — | — | 48045 |
@@ -10749,7 +10749,7 @@
 | 390737 | ozma | — | — | 423310 |
 | 390738 | ozo | — | — | 536442 |
 | 390739 | ozokerit | — | — | 587676 |
-| 390740 | ozon | — | — | 33506 |
+| 390740 | ozon | — | ozon | 33506 |
 | 390741 | ozona | — | — | 423311 |
 | 390742 | ozonabbau | — | — | 412253 |
 | 390743 | ozonbelastung | — | — | 412254 |
@@ -11254,7 +11254,7 @@
 | 391242 | pagnol | — | — | 343202 |
 | 391243 | pago | — | — | 87433 |
 | 391244 | pagoda | — | — | 267376 |
-| 391245 | pagode | — | — | 62225 |
+| 391245 | pagode | — | pagoda | 62225 |
 | 391246 | pagoden | — | — | 104034 |
 | 391247 | pagodenburg | — | — | 489080 |
 | 391248 | pagos | — | — | 502114 |
@@ -11451,7 +11451,7 @@
 | 391439 | pako | — | — | 417732 |
 | 391440 | paks | — | — | 121799 |
 | 391441 | pakse | — | — | 412263 |
-| 391442 | pakt | — | — | 13359 |
+| 391442 | pakt | — | perjanjian | 13359 |
 | 391443 | pakte | — | — | 148299 |
 | 391444 | pakten | — | — | 470419 |
 | 391445 | paktes | — | — | 56880 |
@@ -11604,7 +11604,7 @@
 | 391592 | paleta | — | — | 557709 |
 | 391593 | paletot | — | — | 366359 |
 | 391594 | paletta | — | — | 412266 |
-| 391595 | palette | — | — | 14054 |
+| 391595 | palette | — | kisaran | 14054 |
 | 391596 | paletten | — | — | 29044 |
 | 391597 | palettenweise | — | — | 285580 |
 | 391598 | paletti | — | — | 88724 |
@@ -11924,7 +11924,7 @@
 | 391912 | paläozän | — | — | 476501 |
 | 391913 | paläste | — | — | 36281 |
 | 391914 | palästen | — | — | 60446 |
-| 391915 | palästina | — | — | 10664 |
+| 391915 | palästina | — | palestina | 10664 |
 | 391916 | palästinafrage | — | — | 428877 |
 | 391917 | palästinakonflikt | — | — | 557713 |
 | 391918 | palästinas | — | — | 46568 |
@@ -12019,7 +12019,7 @@
 | 392007 | panajotis | — | — | 529377 |
 | 392008 | panalpina | — | — | 476502 |
 | 392009 | panam | — | — | 197259 |
-| 392010 | panama | — | — | 14545 |
+| 392010 | panama | — | panama | 14545 |
 | 392011 | panamaer | — | — | 257110 |
 | 392012 | panamahut | — | — | 464223 |
 | 392013 | panamaische | — | — | 321421 |
@@ -12077,7 +12077,7 @@
 | 392065 | pancsova | — | — | 602932 |
 | 392066 | pancuronium | — | — | 610621 |
 | 392067 | pand | — | — | 557715 |
-| 392068 | panda | — | — | 19212 |
+| 392068 | panda | — | panda | 19212 |
 | 392069 | pandabär | — | — | 167770 |
 | 392070 | pandabären | — | — | 136448 |
 | 392071 | pandamaske | — | — | 550634 |
@@ -12091,7 +12091,7 @@
 | 392079 | pandekten | — | — | 216495 |
 | 392080 | pandel | — | — | 428878 |
 | 392081 | pandemic | — | — | 205271 |
-| 392082 | pandemie | — | — | 15359 |
+| 392082 | pandemie | — | pandemi | 15359 |
 | 392083 | pandemien | — | — | 136449 |
 | 392084 | pandemieplan | — | — | 557716 |
 | 392085 | pandemische | — | — | 406797 |
@@ -12266,7 +12266,7 @@
 | 392254 | pankratiuskirche | — | — | 412274 |
 | 392255 | pankratz | — | — | 234696 |
 | 392256 | pankraz | — | — | 123601 |
-| 392257 | pankreas | — | — | 83800 |
+| 392257 | pankreas | — | pankreas | 83800 |
 | 392258 | pankreasgang | — | — | 522372 |
 | 392259 | pankreasinsuffizienz | — | — | 304920 |
 | 392260 | pankreaskarzinom | — | — | 270859 |
@@ -12964,7 +12964,7 @@
 | 392952 | pappbecher | — | — | 90032 |
 | 392953 | pappbechern | — | — | 222481 |
 | 392954 | pappdeckel | — | — | 446256 |
-| 392955 | pappe | — | — | 20530 |
+| 392955 | pappe | — | karton | 20530 |
 | 392956 | pappeinband | — | — | 452198 |
 | 392957 | pappel | — | — | 59572 |
 | 392958 | pappelallee | — | — | 113426 |
@@ -13118,8 +13118,8 @@
 | 393106 | paracord | — | — | 158835 |
 | 393107 | paracycling | — | — | 406803 |
 | 393108 | parada | — | — | 250498 |
-| 393109 | parade | — | — | 11455 |
-| 393110 | paradebeispiel | — | — | 33510 |
+| 393109 | parade | — | parade | 11455 |
+| 393110 | paradebeispiel | — | pedoman | 33510 |
 | 393111 | paradebeispiele | — | — | 231549 |
 | 393112 | paradedisziplin | — | — | 179501 |
 | 393113 | paradedisziplinen | — | — | 543511 |
@@ -13167,7 +13167,7 @@
 | 393155 | paradiesvögeln | — | — | 329922 |
 | 393156 | paradiesäpfel | — | — | 610635 |
 | 393157 | paradigm | — | — | 170000 |
-| 393158 | paradigma | — | — | 38670 |
+| 393158 | paradigma | — | paradigma | 38670 |
 | 393159 | paradigmas | — | — | 156689 |
 | 393160 | paradigmatisch | — | — | 189542 |
 | 393161 | paradigmatische | — | — | 244021 |
@@ -13188,7 +13188,7 @@
 | 393176 | parador | — | — | 181895 |
 | 393177 | paradores | — | — | 572507 |
 | 393178 | paradorn | — | — | 579908 |
-| 393179 | paradox | — | — | 15873 |
+| 393179 | paradox | — | paradoks | 15873 |
 | 393180 | paradoxa | — | — | 132669 |
 | 393181 | paradoxe | — | — | 51164 |
 | 393182 | paradoxen | — | — | 91351 |
@@ -13197,7 +13197,7 @@
 | 393185 | paradoxes | — | — | 138412 |
 | 393186 | paradoxie | — | — | 140361 |
 | 393187 | paradoxien | — | — | 108683 |
-| 393188 | paradoxon | — | — | 30996 |
+| 393188 | paradoxon | — | paradoks | 30996 |
 | 393189 | paradoxons | — | — | 179502 |
 | 393190 | paradoxum | — | — | 440502 |
 | 393191 | paradoxus | — | — | 366363 |
@@ -13228,7 +13228,7 @@
 | 393216 | paragraphenreiter | — | — | 550650 |
 | 393217 | paragraphenzeichen | — | — | 529401 |
 | 393218 | paragraphs | — | — | 376149 |
-| 393219 | paraguay | — | — | 27249 |
+| 393219 | paraguay | — | paraguay | 27249 |
 | 393220 | paraguayer | — | — | 274406 |
 | 393221 | paraguayische | — | — | 317260 |
 | 393222 | paraguayischen | — | — | 247197 |
@@ -13254,7 +13254,7 @@
 | 393242 | parallelaktion | — | — | 401524 |
 | 393243 | parallelbetrieb | — | — | 186987 |
 | 393244 | paralleldimension | — | — | 515646 |
-| 393245 | parallele | — | — | 16411 |
+| 393245 | parallele | — | paralel | 16411 |
 | 393246 | parallelem | — | — | 257119 |
 | 393247 | parallelen | — | — | 9219 |
 | 393248 | parallelenaxiom | — | — | 352335 |
@@ -13382,8 +13382,8 @@
 | 393370 | paraneoplastisches | — | — | 529408 |
 | 393371 | parang | — | — | 482746 |
 | 393372 | paranoia | — | — | 25114 |
-| 393373 | paranoid | — | — | 22323 |
-| 393374 | paranoide | — | — | 64126 |
+| 393373 | paranoid | — | paranoid | 22323 |
+| 393374 | paranoide | — | paranoid | 64126 |
 | 393375 | paranoiden | — | — | 71209 |
 | 393376 | paranoider | — | — | 99544 |
 | 393377 | paranoides | — | — | 231553 |
@@ -13431,7 +13431,7 @@
 | 393419 | paras | — | — | 167776 |
 | 393420 | parasailing | — | — | 213631 |
 | 393421 | parascha | — | — | 304928 |
-| 393422 | parasit | — | — | 34565 |
+| 393422 | parasit | — | parasit | 34565 |
 | 393423 | parasite | — | — | 132671 |
 | 393424 | parasiten | — | — | 14546 |
 | 393425 | parasitenbefall | — | — | 208048 |
@@ -13594,12 +13594,12 @@
 | 393582 | parforcehorn | — | — | 557741 |
 | 393583 | parforcejagd | — | — | 401525 |
 | 393584 | parforceritt | — | — | 361643 |
-| 393585 | parfum | — | — | 20887 |
+| 393585 | parfum | — | parfum | 20887 |
 | 393586 | parfumerie | — | — | 357017 |
 | 393587 | parfumeur | — | — | 278023 |
 | 393588 | parfumeurs | — | — | 550654 |
 | 393589 | parfums | — | — | 67042 |
-| 393590 | parfüm | — | — | 19555 |
+| 393590 | parfüm | — | parfum | 19555 |
 | 393591 | parfüme | — | — | 325655 |
 | 393592 | parfümen | — | — | 550655 |
 | 393593 | parfümerie | — | — | 56039 |
@@ -14347,7 +14347,7 @@
 | 394335 | parteigründers | — | — | 482757 |
 | 394336 | parteigründung | — | — | 146285 |
 | 394337 | parteigründungen | — | — | 396237 |
-| 394338 | parteigänger | — | — | 68050 |
+| 394338 | parteigänger | — | pendukung | 68050 |
 | 394339 | parteigängern | — | — | 208051 |
 | 394340 | parteihaus | — | — | 522397 |
 | 394341 | parteiherrschaft | — | — | 482758 |
@@ -14362,7 +14362,7 @@
 | 394350 | parteiinternen | — | — | 60448 |
 | 394351 | parteiinterner | — | — | 210792 |
 | 394352 | parteiinternes | — | — | 536469 |
-| 394353 | parteiisch | — | — | 56883 |
+| 394353 | parteiisch | — | parsial | 56883 |
 | 394354 | parteiische | — | — | 130818 |
 | 394355 | parteiischen | — | — | 161009 |
 | 394356 | parteiischer | — | — | 274420 |
@@ -14443,7 +14443,7 @@
 | 394431 | parteipositionen | — | — | 508809 |
 | 394432 | parteiposten | — | — | 602964 |
 | 394433 | parteipresse | — | — | 304933 |
-| 394434 | parteiprogramm | — | — | 34044 |
+| 394434 | parteiprogramm | — | platform | 34044 |
 | 394435 | parteiprogramme | — | — | 115068 |
 | 394436 | parteiprogrammen | — | — | 237776 |
 | 394437 | parteiprogrammes | — | — | 565187 |
@@ -14646,7 +14646,7 @@
 | 394634 | partido | — | — | 108686 |
 | 394635 | partidos | — | — | 529423 |
 | 394636 | partie | — | — | 3959 |
-| 394637 | partiell | — | — | 35710 |
+| 394637 | partiell | — | parsial | 35710 |
 | 394638 | partielle | — | — | 39820 |
 | 394639 | partiellem | — | — | 386103 |
 | 394640 | partiellen | — | — | 54374 |
@@ -14844,7 +14844,7 @@
 | 394832 | partnerstadt | — | — | 43828 |
 | 394833 | partnerstädte | — | — | 72257 |
 | 394834 | partnerstädten | — | — | 116730 |
-| 394835 | partnersuche | — | — | 30490 |
+| 394835 | partnersuche | — | kencan | 30490 |
 | 394836 | partnersuchende | — | — | 289372 |
 | 394837 | partnertausch | — | — | 127119 |
 | 394838 | partnertreffen | — | — | 618921 |
@@ -14999,7 +14999,7 @@
 | 394987 | parz | — | — | 216510 |
 | 394988 | parzany | — | — | 452215 |
 | 394989 | parzefall | — | — | 543538 |
-| 394990 | parzelle | — | — | 41763 |
+| 394990 | parzelle | — | petak | 41763 |
 | 394991 | parzellen | — | — | 29045 |
 | 394992 | parzellenstrasse | — | — | 572527 |
 | 394993 | parzellenweise | — | — | 565196 |
@@ -15032,7 +15032,7 @@
 | 395020 | pasarán | — | — | 529428 |
 | 395021 | pasca | — | — | 434690 |
 | 395022 | pascagoula | — | — | 376162 |
-| 395023 | pascal | — | — | 10303 |
+| 395023 | pascal | — | pascal | 10303 |
 | 395024 | pascale | — | — | 74384 |
 | 395025 | pascalis | — | — | 565197 |
 | 395026 | pascals | — | — | 148308 |
@@ -15135,7 +15135,7 @@
 | 395123 | pasr | — | — | 417767 |
 | 395124 | pass | — | paspor | 2244 |
 | 395125 | passa | — | — | 167781 |
-| 395126 | passabel | — | — | 49661 |
+| 395126 | passabel | — | baik | 49661 |
 | 395127 | passable | — | — | 85006 |
 | 395128 | passablem | — | — | 470462 |
 | 395129 | passablen | — | — | 99549 |
@@ -15309,7 +15309,7 @@
 | 395297 | passierbare | — | — | 406825 |
 | 395298 | passierbaren | — | — | 396244 |
 | 395299 | passierbarkeit | — | — | 557759 |
-| 395300 | passiere | — | — | 73306 |
+| 395300 | passiere | — | terjadi | 73306 |
 | 395301 | passieren | — | terjadi | 1369 |
 | 395302 | passierend | — | — | 313073 |
 | 395303 | passierende | — | — | 228485 |
@@ -15458,7 +15458,7 @@
 | 395446 | passé | — | — | 51166 |
 | 395447 | passübergang | — | — | 376166 |
 | 395448 | past | — | — | 22733 |
-| 395449 | pasta | — | — | 16698 |
+| 395449 | pasta | — | pasta | 16698 |
 | 395450 | pastafari | — | — | 329937 |
 | 395451 | pastafaris | — | — | 489117 |
 | 395452 | pastagericht | — | — | 618931 |
@@ -15816,7 +15816,7 @@
 | 395804 | pathologen | — | — | 68053 |
 | 395805 | pathologic | — | — | 440525 |
 | 395806 | pathological | — | — | 289379 |
-| 395807 | pathologie | — | — | 25117 |
+| 395807 | pathologie | — | patologi | 25117 |
 | 395808 | pathologien | — | — | 192091 |
 | 395809 | pathologin | — | — | 189556 |
 | 395810 | pathologique | — | — | 508819 |
@@ -15923,7 +15923,7 @@
 | 395911 | patientenzimmern | — | — | 440529 |
 | 395912 | patientenzufriedenheit | — | — | 199914 |
 | 395913 | patientia | — | — | 376172 |
-| 395914 | patientin | — | — | 10305 |
+| 395914 | patientin | — | pasien | 10305 |
 | 395915 | patientinnen | — | — | 23114 |
 | 395916 | patients | — | — | 80181 |
 | 395917 | patil | — | — | 278044 |
@@ -16031,7 +16031,7 @@
 | 396019 | patriotic | — | — | 317277 |
 | 396020 | patriotin | — | — | 189557 |
 | 396021 | patriotique | — | — | 543552 |
-| 396022 | patriotisch | — | — | 47299 |
+| 396022 | patriotisch | — | patriotik | 47299 |
 | 396023 | patriotische | — | — | 28137 |
 | 396024 | patriotischem | — | — | 240888 |
 | 396025 | patriotischen | — | — | 33513 |
@@ -16153,7 +16153,7 @@
 | 396141 | patrón | — | — | 309017 |
 | 396142 | pats | — | — | 111829 |
 | 396143 | patsch | — | — | 102511 |
-| 396144 | patsche | — | — | 80182 |
+| 396144 | patsche | — | selai | 80182 |
 | 396145 | patschehändchen | — | — | 565204 |
 | 396146 | patscheider | — | — | 536490 |
 | 396147 | patschen | — | — | 219443 |
@@ -16376,7 +16376,7 @@
 | 396364 | pausbäckige | — | — | 464265 |
 | 396365 | pausbäckigen | — | — | 428917 |
 | 396366 | pausch | — | — | 127122 |
-| 396367 | pauschal | — | — | 12080 |
+| 396367 | pauschal | — | selimut | 12080 |
 | 396368 | pauschalabgabe | — | — | 489127 |
 | 396369 | pauschalangebot | — | — | 263875 |
 | 396370 | pauschalangebote | — | — | 189559 |
@@ -16885,7 +16885,7 @@
 | 396873 | peda | — | — | 464270 |
 | 396874 | pedagogical | — | — | 452226 |
 | 396875 | pedagogy | — | — | 452227 |
-| 396876 | pedal | — | — | 29048 |
+| 396876 | pedal | — | pedal | 29048 |
 | 396877 | pedalantrieb | — | — | 602995 |
 | 396878 | pedale | — | — | 31943 |
 | 396879 | pedalen | — | — | 75469 |
@@ -16900,7 +16900,7 @@
 | 396888 | pedant | — | — | 115079 |
 | 396889 | pedanten | — | — | 192096 |
 | 396890 | pedanterie | — | — | 161017 |
-| 396891 | pedantisch | — | — | 71214 |
+| 396891 | pedantisch | — | teliti | 71214 |
 | 396892 | pedantische | — | — | 210801 |
 | 396893 | pedantischen | — | — | 260471 |
 | 396894 | pedantischer | — | — | 281812 |
@@ -17098,7 +17098,7 @@
 | 397086 | peilstein | — | — | 260473 |
 | 397087 | peilt | — | — | 66101 |
 | 397088 | peilte | — | — | 253841 |
-| 397089 | peilung | — | — | 95372 |
+| 397089 | peilung | — | bantalan | 95372 |
 | 397090 | peilungen | — | — | 257139 |
 | 397091 | peilz | — | — | 338718 |
 | 397092 | pein | — | — | 46577 |
@@ -17173,7 +17173,7 @@
 | 397161 | peiting | — | — | 80184 |
 | 397162 | peitinger | — | — | 334291 |
 | 397163 | peitsch | — | — | 152443 |
-| 397164 | peitsche | — | — | 20215 |
+| 397164 | peitsche | — | cambuk | 20215 |
 | 397165 | peitschen | — | — | 40441 |
 | 397166 | peitschend | — | — | 610697 |
 | 397167 | peitschende | — | — | 338719 |
@@ -17388,7 +17388,7 @@
 | 397376 | peluso | — | — | 417785 |
 | 397377 | pelvic | — | — | 347796 |
 | 397378 | pelvis | — | — | 317286 |
-| 397379 | pelz | — | — | 17937 |
+| 397379 | pelz | — | bulu | 17937 |
 | 397380 | pelzbesatz | — | — | 274441 |
 | 397381 | pelzchen | — | — | 452232 |
 | 397382 | pelze | — | — | 52789 |
@@ -17560,7 +17560,7 @@
 | 397548 | penetranz | — | — | 136462 |
 | 397549 | penetrate | — | — | 417786 |
 | 397550 | penetrating | — | — | 489140 |
-| 397551 | penetration | — | — | 39823 |
+| 397551 | penetration | — | penetrasi | 39823 |
 | 397552 | penetrations | — | — | 529458 |
 | 397553 | penetrationstest | — | — | 529459 |
 | 397554 | penetrationstests | — | — | 502194 |
@@ -17589,14 +17589,14 @@
 | 397577 | penhs | — | — | 543571 |
 | 397578 | peni | — | — | 357041 |
 | 397579 | penia | — | — | 412327 |
-| 397580 | penibel | — | — | 39221 |
+| 397580 | penibel | — | rewel | 39221 |
 | 397581 | penibelst | — | — | 440545 |
 | 397582 | penible | — | — | 132681 |
 | 397583 | peniblen | — | — | 253847 |
 | 397584 | penibler | — | — | 216520 |
 | 397585 | peniche | — | — | 263884 |
 | 397586 | penicillamin | — | — | 440546 |
-| 397587 | penicillin | — | — | 51978 |
+| 397587 | penicillin | — | penisilin | 51978 |
 | 397588 | penicilline | — | — | 263885 |
 | 397589 | penicillinen | — | — | 587755 |
 | 397590 | penicillins | — | — | 329951 |
@@ -17647,14 +17647,14 @@
 | 397635 | pennant | — | — | 343248 |
 | 397636 | pennata | — | — | 428933 |
 | 397637 | penndorf | — | — | 297097 |
-| 397638 | penne | — | — | 54380 |
+| 397638 | penne | — | tidur | 54380 |
 | 397639 | pennebaker | — | — | 434719 |
 | 397640 | pennekamp | — | — | 381173 |
 | 397641 | pennel | — | — | 529462 |
 | 397642 | pennell | — | — | 222504 |
-| 397643 | pennen | — | — | 26815 |
+| 397643 | pennen | — | tidur | 26815 |
 | 397644 | pennenfeld | — | — | 446302 |
-| 397645 | penner | — | — | 15598 |
+| 397645 | penner | — | gelandangan | 15598 |
 | 397646 | pennern | — | — | 152447 |
 | 397647 | penners | — | — | 213652 |
 | 397648 | pennetta | — | — | 274444 |
@@ -17780,7 +17780,7 @@
 | 397768 | pensionszimmer | — | — | 366401 |
 | 397769 | pensionszusage | — | — | 281820 |
 | 397770 | pensionszusagen | — | — | 309025 |
-| 397771 | pensionär | — | — | 92655 |
+| 397771 | pensionär | — | pensiunan | 92655 |
 | 397772 | pensionäre | — | — | 76675 |
 | 397773 | pensionären | — | — | 213653 |
 | 397774 | pensionärin | — | — | 495653 |
@@ -18107,7 +18107,7 @@
 | 398095 | perfekteste | — | — | 152452 |
 | 398096 | perfektesten | — | — | 270902 |
 | 398097 | perfektibilität | — | — | 572567 |
-| 398098 | perfektion | — | — | 17272 |
+| 398098 | perfektion | — | kesempurnaan | 17272 |
 | 398099 | perfektioniere | — | — | 565221 |
 | 398100 | perfektionieren | — | — | 61354 |
 | 398101 | perfektioniert | — | — | 39222 |
@@ -18199,7 +18199,7 @@
 | 398187 | perga | — | — | 489147 |
 | 398188 | pergamenische | — | — | 618971 |
 | 398189 | pergamenischen | — | — | 381179 |
-| 398190 | pergament | — | — | 43831 |
+| 398190 | pergament | — | perkamen | 43831 |
 | 398191 | pergamentartig | — | — | 543577 |
 | 398192 | pergamentartige | — | — | 610704 |
 | 398193 | pergamentartigen | — | — | 489148 |
@@ -18413,7 +18413,7 @@
 | 398401 | perkutanen | — | — | 352379 |
 | 398402 | perkutaner | — | — | 595450 |
 | 398403 | perky | — | — | 247230 |
-| 398404 | perl | — | — | 32970 |
+| 398404 | perl | — | mutiara | 32970 |
 | 398405 | perla | — | — | 85010 |
 | 398406 | perlach | — | — | 146306 |
 | 398407 | perlacher | — | — | 174711 |
@@ -18719,7 +18719,7 @@
 | 398707 | persicum | — | — | 412340 |
 | 398708 | persicus | — | — | 464288 |
 | 398709 | persie | — | — | 111836 |
-| 398710 | persien | — | — | 24298 |
+| 398710 | persien | — | persia | 24298 |
 | 398711 | persiens | — | — | 110260 |
 | 398712 | persiflage | — | — | 60455 |
 | 398713 | persiflagen | — | — | 321460 |
@@ -19372,7 +19372,7 @@
 | 399360 | pertussis | — | — | 138425 |
 | 399361 | perty | — | — | 489166 |
 | 399362 | pertz | — | — | 225564 |
-| 399363 | peru | — | — | 11867 |
+| 399363 | peru | — | peru | 11867 |
 | 399364 | peruana | — | — | 423389 |
 | 399365 | peruaner | — | — | 73312 |
 | 399366 | peruanerin | — | — | 381187 |
@@ -19509,14 +19509,14 @@
 | 399497 | pesos | — | — | 51172 |
 | 399498 | pesquet | — | — | 550735 |
 | 399499 | pessac | — | — | 495669 |
-| 399500 | pessach | — | — | 93964 |
+| 399500 | pessach | — | paskah | 93964 |
 | 399501 | pessachfest | — | — | 250533 |
 | 399502 | pessachfestes | — | — | 470513 |
 | 399503 | pessar | — | — | 366422 |
 | 399504 | pessel | — | — | 489170 |
 | 399505 | pesser | — | — | 495670 |
 | 399506 | pessimismus | — | — | 40446 |
-| 399507 | pessimist | — | — | 62239 |
+| 399507 | pessimist | — | pesimis | 62239 |
 | 399508 | pessimisten | — | — | 67055 |
 | 399509 | pessimistisch | — | — | 31946 |
 | 399510 | pessimistische | — | — | 85011 |
@@ -19826,7 +19826,7 @@
 | 399814 | petrographisch | — | — | 428950 |
 | 399815 | petrographische | — | — | 247240 |
 | 399816 | petrographischen | — | — | 274456 |
-| 399817 | petrol | — | — | 85013 |
+| 399817 | petrol | — | itik | 85013 |
 | 399818 | petrolether | — | — | 458219 |
 | 399819 | petroleum | — | — | 32971 |
 | 399820 | petroleumlampe | — | — | 194644 |

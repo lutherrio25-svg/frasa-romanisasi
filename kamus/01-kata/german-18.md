@@ -295,12 +295,12 @@
 | 340283 | maynes | — | — | 542858 |
 | 340284 | maynooth | — | — | 457614 |
 | 340285 | mayntz | — | — | 246917 |
-| 340286 | mayo | — | — | 20860 |
+| 340286 | mayo | — | mayones | 20860 |
 | 340287 | mayol | — | — | 316883 |
 | 340288 | mayombe | — | — | 488536 |
 | 340289 | mayon | — | — | 338329 |
 | 340290 | mayonaise | — | — | 194401 |
-| 340291 | mayonnaise | — | — | 36813 |
+| 340291 | mayonnaise | — | mayones | 36813 |
 | 340292 | mayonnaisen | — | — | 550036 |
 | 340293 | mayor | — | — | 52714 |
 | 340294 | mayoral | — | — | 296716 |
@@ -870,7 +870,7 @@
 | 340858 | mechanical | — | — | 80079 |
 | 340859 | mechanics | — | — | 95246 |
 | 340860 | mechanicus | — | — | 333916 |
-| 340861 | mechanik | — | — | 12678 |
+| 340861 | mechanik | — | mekanika | 12678 |
 | 340862 | mechaniken | — | — | 77749 |
 | 340863 | mechaniker | — | — | 16678 |
 | 340864 | mechanikerin | — | — | 231284 |
@@ -879,7 +879,7 @@
 | 340867 | mechanikern | — | — | 125193 |
 | 340868 | mechanikers | — | — | 163072 |
 | 340869 | mechanikus | — | — | 274100 |
-| 340870 | mechanisch | — | — | 17576 |
+| 340870 | mechanisch | — | mekanis | 17576 |
 | 340871 | mechanische | — | — | 10287 |
 | 340872 | mechanischem | — | — | 119966 |
 | 340873 | mechanischen | — | — | 13807 |
@@ -1133,7 +1133,7 @@
 | 341121 | medialität | — | — | 165278 |
 | 341122 | mediamarkt | — | — | 31907 |
 | 341123 | mediamonkey | — | — | 557121 |
-| 341124 | median | — | — | 28568 |
+| 341124 | median | — | median | 28568 |
 | 341125 | mediana | — | — | 267058 |
 | 341126 | medianalter | — | — | 325298 |
 | 341127 | mediane | — | — | 146122 |
@@ -1637,7 +1637,7 @@
 | 341625 | medigene | — | — | 176910 |
 | 341626 | medii | — | — | 123435 |
 | 341627 | medikalisierung | — | — | 325302 |
-| 341628 | medikament | — | — | 10653 |
+| 341628 | medikament | — | obat | 10653 |
 | 341629 | medikamente | — | — | 4180 |
 | 341630 | medikamenten | — | — | 11849 |
 | 341631 | medikamentenabhängige | — | — | 521818 |
@@ -1682,7 +1682,7 @@
 | 341670 | medimax | — | — | 207808 |
 | 341671 | medimops | — | — | 325303 |
 | 341672 | medin | — | — | 390777 |
-| 341673 | medina | — | — | 34516 |
+| 341673 | medina | — | madinah | 34516 |
 | 341674 | medinah | — | — | 521820 |
 | 341675 | medinait | — | — | 571869 |
 | 341676 | medinas | — | — | 375710 |
@@ -1741,7 +1741,7 @@
 | 341729 | meditatives | — | — | 142115 |
 | 341730 | meditec | — | — | 184203 |
 | 341731 | mediterana | — | — | 579269 |
-| 341732 | mediterran | — | — | 82458 |
+| 341732 | mediterran | — | mediterania | 82458 |
 | 341733 | mediterrane | — | — | 49588 |
 | 341734 | mediterranea | — | — | 237531 |
 | 341735 | mediterranean | — | — | 116601 |
@@ -1794,7 +1794,7 @@
 | 341782 | medizincontrolling | — | — | 292834 |
 | 341783 | mediziner | — | dokter | 6403 |
 | 341784 | medizinerausbildung | — | — | 370773 |
-| 341785 | medizinerin | — | — | 73231 |
+| 341785 | medizinerin | — | dokter | 73231 |
 | 341786 | medizinerinnen | — | — | 231294 |
 | 341787 | medizinern | — | — | 37414 |
 | 341788 | mediziners | — | — | 95248 |
@@ -1818,7 +1818,7 @@
 | 341806 | medizinhistorisches | — | — | 375711 |
 | 341807 | medizini | — | — | 434147 |
 | 341808 | medizininformatik | — | — | 329547 |
-| 341809 | medizinisch | — | — | 11221 |
+| 341809 | medizinisch | — | medis | 11221 |
 | 341810 | medizinische | — | — | 4032 |
 | 341811 | medizinischem | — | — | 65024 |
 | 341812 | medizinischen | — | — | 4331 |
@@ -1968,7 +1968,7 @@
 | 341956 | meerbrassen | — | — | 463695 |
 | 341957 | meerbusch | — | — | 42374 |
 | 341958 | meerbuscher | — | — | 289057 |
-| 341959 | meerbusen | — | — | 87329 |
+| 341959 | meerbusen | — | teluk | 87329 |
 | 341960 | meerbusens | — | — | 222240 |
 | 341961 | meerdorf | — | — | 469911 |
 | 341962 | meere | — | — | 18203 |
@@ -1978,7 +1978,7 @@
 | 341966 | meereisbedeckung | — | — | 550059 |
 | 341967 | meereises | — | — | 260157 |
 | 341968 | meeren | — | — | 39181 |
-| 341969 | meerenge | — | — | 53529 |
+| 341969 | meerenge | — | selat | 53529 |
 | 341970 | meerengen | — | — | 158660 |
 | 341971 | meeres | — | — | 14531 |
 | 341972 | meeresablagerungen | — | — | 356642 |
@@ -2915,7 +2915,7 @@
 | 342903 | meiko | — | — | 199697 |
 | 342904 | meil | — | — | 160826 |
 | 342905 | meiland | — | — | 579278 |
-| 342906 | meile | — | — | 15343 |
+| 342906 | meile | — | mil | 15343 |
 | 342907 | meilen | — | — | 6788 |
 | 342908 | meilenhofen | — | — | 495076 |
 | 342909 | meilenlange | — | — | 557137 |
@@ -2930,7 +2930,7 @@
 | 342918 | meilenweite | — | — | 564531 |
 | 342919 | meilenweiter | — | — | 370778 |
 | 342920 | meilenwerk | — | — | 469924 |
-| 342921 | meiler | — | — | 76574 |
+| 342921 | meiler | — | reaktor | 76574 |
 | 342922 | meilern | — | — | 267071 |
 | 342923 | meilers | — | — | 296737 |
 | 342924 | meilhac | — | — | 445813 |
@@ -3369,7 +3369,7 @@
 | 343357 | meisterspion | — | — | 375723 |
 | 343358 | meisterst | — | — | 347354 |
 | 343359 | meisterstreich | — | — | 550083 |
-| 343360 | meisterstück | — | — | 34000 |
+| 343360 | meisterstück | — | mahakarya | 34000 |
 | 343361 | meisterstücke | — | — | 148127 |
 | 343362 | meisterstücken | — | — | 440027 |
 | 343363 | meisterstücks | — | — | 515091 |
@@ -3466,7 +3466,7 @@
 | 343454 | mekel | — | — | 440030 |
 | 343455 | mekhissi | — | — | 535905 |
 | 343456 | meki | — | — | 542902 |
-| 343457 | mekka | — | — | 20188 |
+| 343457 | mekka | — | makkah | 20188 |
 | 343458 | mekkaner | — | — | 300711 |
 | 343459 | mekkanische | — | — | 508233 |
 | 343460 | mekkanischen | — | — | 296742 |
@@ -3752,7 +3752,7 @@
 | 343740 | melkanlage | — | — | 564544 |
 | 343741 | melkart | — | — | 434166 |
 | 343742 | melke | — | — | 213393 |
-| 343743 | melken | — | — | 26783 |
+| 343743 | melken | — | susu | 26783 |
 | 343744 | melkende | — | — | 579289 |
 | 343745 | melkendorf | — | — | 333932 |
 | 343746 | melker | — | — | 105421 |
@@ -3895,7 +3895,7 @@
 | 343883 | melolontha | — | — | 428461 |
 | 343884 | melon | — | — | 128817 |
 | 343885 | melone | — | — | 29016 |
-| 343886 | melonen | — | — | 41036 |
+| 343886 | melonen | — | melon | 41036 |
 | 343887 | melonenkerne | — | — | 609988 |
 | 343888 | melongena | — | — | 618195 |
 | 343889 | meloni | — | — | 385653 |
@@ -3949,7 +3949,7 @@
 | 343937 | melzl | — | — | 312731 |
 | 343938 | melzner | — | — | 550090 |
 | 343939 | meléndez | — | — | 571897 |
-| 343940 | mem | — | — | 34003 |
+| 343940 | mem | — | meme | 34003 |
 | 343941 | mema | — | — | 440034 |
 | 343942 | memantin | — | — | 542910 |
 | 343943 | member | — | — | 20189 |
@@ -3959,13 +3959,13 @@
 | 343947 | members | — | — | 45101 |
 | 343948 | membership | — | — | 107006 |
 | 343949 | membra | — | — | 370781 |
-| 343950 | membran | — | — | 24262 |
+| 343950 | membran | — | membran | 24262 |
 | 343951 | membrana | — | — | 243767 |
 | 343952 | membranacea | — | — | 422865 |
 | 343953 | membranaceus | — | — | 602330 |
 | 343954 | membranartig | — | — | 579292 |
 | 343955 | membranartigen | — | — | 528793 |
-| 343956 | membrane | — | — | 76576 |
+| 343956 | membrane | — | membran | 76576 |
 | 343957 | membranen | — | — | 54325 |
 | 343958 | membranes | — | — | 325320 |
 | 343959 | membranfilter | — | — | 476039 |
@@ -3987,7 +3987,7 @@
 | 343975 | membri | — | — | 594758 |
 | 343976 | membrum | — | — | 594759 |
 | 343977 | memc | — | — | 535911 |
-| 343978 | meme | — | — | 12062 |
+| 343978 | meme | — | meme | 12062 |
 | 343979 | memed | — | — | 422867 |
 | 343980 | memel | — | — | 48790 |
 | 343981 | memeler | — | — | 292849 |
@@ -4004,7 +4004,7 @@
 | 343992 | memetik | — | — | 417304 |
 | 343993 | memleben | — | — | 246945 |
 | 343994 | memling | — | — | 207816 |
-| 343995 | memme | — | — | 78911 |
+| 343995 | memme | — | isap | 78911 |
 | 343996 | memmel | — | — | 263578 |
 | 343997 | memmelsdorf | — | — | 105422 |
 | 343998 | memmen | — | — | 128818 |
@@ -4038,7 +4038,7 @@
 | 344026 | memorbuch | — | — | 542911 |
 | 344027 | memoria | — | — | 53532 |
 | 344028 | memoriae | — | — | 144080 |
-| 344029 | memorial | — | — | 25505 |
+| 344029 | memorial | — | jurnal | 25505 |
 | 344030 | memoriale | — | — | 333933 |
 | 344031 | memorialis | — | — | 571899 |
 | 344032 | memorials | — | — | 216284 |
@@ -4305,7 +4305,7 @@
 | 344293 | menoikeus | — | — | 602333 |
 | 344294 | menon | — | — | 111700 |
 | 344295 | menons | — | — | 602334 |
-| 344296 | menopause | — | — | 66025 |
+| 344296 | menopause | — | menopause | 66025 |
 | 344297 | menor | — | — | 256885 |
 | 344298 | menora | — | — | 194419 |
 | 344299 | menorah | — | — | 329568 |
@@ -4319,7 +4319,7 @@
 | 344307 | menrad | — | — | 296751 |
 | 344308 | menrath | — | — | 434171 |
 | 344309 | mens | — | — | 37416 |
-| 344310 | mensa | — | — | 14810 |
+| 344310 | mensa | — | kantin | 14810 |
 | 344311 | mensae | — | — | 428466 |
 | 344312 | mensaessen | — | — | 321095 |
 | 344313 | mensagebäude | — | — | 515096 |
@@ -4731,7 +4731,7 @@
 | 344719 | menswear | — | — | 535920 |
 | 344720 | ment | — | — | 125204 |
 | 344721 | menta | — | — | 321097 |
-| 344722 | mental | — | — | 12474 |
+| 344722 | mental | — | mental | 12474 |
 | 344723 | mentalcoach | — | — | 325327 |
 | 344724 | mentale | — | — | 18205 |
 | 344725 | mentalem | — | — | 207823 |
@@ -5677,7 +5677,7 @@
 | 345665 | messermacher | — | — | 434187 |
 | 345666 | messermann | — | — | 380762 |
 | 345667 | messermord | — | — | 476053 |
-| 345668 | messern | — | — | 25080 |
+| 345668 | messern | — | pisau | 25080 |
 | 345669 | messerrücken | — | — | 380763 |
 | 345670 | messers | — | — | 38025 |
 | 345671 | messerscharf | — | — | 84913 |
@@ -5777,7 +5777,7 @@
 | 345765 | messianischer | — | — | 338367 |
 | 345766 | messianismus | — | — | 231315 |
 | 345767 | messianität | — | — | 451729 |
-| 345768 | messias | — | — | 17912 |
+| 345768 | messias | — | mesias | 17912 |
 | 345769 | messiasse | — | — | 508275 |
 | 345770 | messidor | — | — | 428480 |
 | 345771 | messie | — | — | 107013 |
@@ -6389,7 +6389,7 @@
 | 346377 | metamorphic | — | — | 550121 |
 | 346378 | metamorphite | — | — | 281498 |
 | 346379 | metamorphiten | — | — | 528825 |
-| 346380 | metamorphose | — | — | 39777 |
+| 346380 | metamorphose | — | metamorfosis | 39777 |
 | 346381 | metamorphosen | — | — | 55105 |
 | 346382 | metamorphoses | — | — | 325335 |
 | 346383 | metamorphosiert | — | — | 428485 |
@@ -6414,7 +6414,7 @@
 | 346402 | metaphysicae | — | — | 618224 |
 | 346403 | metaphysical | — | — | 333948 |
 | 346404 | metaphysics | — | — | 237554 |
-| 346405 | metaphysik | — | — | 27662 |
+| 346405 | metaphysik | — | metafisika | 27662 |
 | 346406 | metaphysiker | — | — | 234438 |
 | 346407 | metaphysikkritik | — | — | 564568 |
 | 346408 | metaphysisch | — | — | 125209 |
@@ -6492,12 +6492,12 @@
 | 346480 | meteo | — | — | 144090 |
 | 346481 | meteogroup | — | — | 172172 |
 | 346482 | meteomedia | — | — | 285300 |
-| 346483 | meteor | — | — | 34521 |
+| 346483 | meteor | — | meteor | 34521 |
 | 346484 | meteora | — | — | 158672 |
 | 346485 | meteore | — | — | 118298 |
 | 346486 | meteoren | — | — | 197049 |
 | 346487 | meteorismus | — | — | 434192 |
-| 346488 | meteorit | — | — | 52719 |
+| 346488 | meteorit | — | meteorit | 52719 |
 | 346489 | meteorite | — | — | 210576 |
 | 346490 | meteoriten | — | — | 33472 |
 | 346491 | meteoriteneinschlag | — | — | 197050 |
@@ -6515,7 +6515,7 @@
 | 346503 | meteorologen | — | — | 49593 |
 | 346504 | meteorologica | — | — | 618227 |
 | 346505 | meteorological | — | — | 172173 |
-| 346506 | meteorologie | — | — | 31429 |
+| 346506 | meteorologie | — | meteorologi | 31429 |
 | 346507 | meteorologin | — | — | 237555 |
 | 346508 | meteorologisch | — | — | 136311 |
 | 346509 | meteorologische | — | — | 47253 |
@@ -6567,7 +6567,7 @@
 | 346555 | methadonprogramm | — | — | 495123 |
 | 346556 | methamphetamin | — | — | 83710 |
 | 346557 | methamphetamine | — | — | 296766 |
-| 346558 | methan | — | — | 26786 |
+| 346558 | methan | — | metana | 26786 |
 | 346559 | methana | — | — | 482209 |
 | 346560 | methanausstoss | — | — | 535943 |
 | 346561 | methanbildung | — | — | 579322 |
@@ -6615,7 +6615,7 @@
 | 346603 | methodenwechsel | — | — | 550124 |
 | 346604 | methodenwissen | — | — | 434196 |
 | 346605 | methodi | — | — | 610034 |
-| 346606 | methodik | — | — | 14812 |
+| 346606 | methodik | — | metodologi | 14812 |
 | 346607 | methodiken | — | — | 189322 |
 | 346608 | methodiker | — | — | 366023 |
 | 346609 | methodios | — | — | 380769 |
@@ -6635,7 +6635,7 @@
 | 346623 | methodius | — | — | 184233 |
 | 346624 | methodo | — | — | 222258 |
 | 346625 | methodological | — | — | 312750 |
-| 346626 | methodologie | — | — | 67976 |
+| 346626 | methodologie | — | metodologi | 67976 |
 | 346627 | methodologien | — | — | 375754 |
 | 346628 | methodologies | — | — | 571936 |
 | 346629 | methodologisch | — | — | 231318 |
@@ -7154,7 +7154,7 @@
 | 347142 | miasta | — | — | 342854 |
 | 347143 | miasto | — | — | 451744 |
 | 347144 | miata | — | — | 356681 |
-| 347145 | miau | — | — | 45787 |
+| 347145 | miau | — | meong | 45787 |
 | 347146 | miauen | — | — | 96651 |
 | 347147 | miauend | — | — | 557184 |
 | 347148 | miaut | — | — | 95265 |
@@ -7356,7 +7356,7 @@
 | 347344 | michéle | — | — | 370802 |
 | 347345 | mici | — | — | 610044 |
 | 347346 | micipsa | — | — | 618235 |
-| 347347 | mick | — | — | 19195 |
+| 347347 | mick | — | pipi | 19195 |
 | 347348 | mickael | — | — | 321116 |
 | 347349 | mickan | — | — | 451747 |
 | 347350 | mickaël | — | — | 380780 |
@@ -7881,7 +7881,7 @@
 | 347869 | mietzeit | — | — | 199716 |
 | 347870 | mietzen | — | — | 370808 |
 | 347871 | mietzi | — | — | 535958 |
-| 347872 | mietzins | — | — | 86108 |
+| 347872 | mietzins | — | sewa | 86108 |
 | 347873 | mietzinse | — | — | 370809 |
 | 347874 | mietzinsen | — | — | 333956 |
 | 347875 | mietzinses | — | — | 222266 |
@@ -7891,7 +7891,7 @@
 | 347879 | mieux | — | — | 191899 |
 | 347880 | miev | — | — | 277744 |
 | 347881 | miez | — | — | 89933 |
-| 347882 | mieze | — | — | 53537 |
+| 347882 | mieze | — | cewek | 53537 |
 | 347883 | miezekatze | — | — | 163093 |
 | 347884 | miezekatzen | — | — | 296776 |
 | 347885 | miezen | — | — | 75383 |
@@ -8030,7 +8030,7 @@
 | 348018 | migrierte | — | — | 351987 |
 | 348019 | migrierten | — | — | 240642 |
 | 348020 | migros | — | — | 31913 |
-| 348021 | migräne | — | — | 18209 |
+| 348021 | migräne | — | migrain | 18209 |
 | 348022 | migräneanfall | — | — | 225322 |
 | 348023 | migräneanfälle | — | — | 267101 |
 | 348024 | migräneanfällen | — | — | 495142 |
@@ -8173,7 +8173,7 @@
 | 348161 | mikrobielles | — | — | 342864 |
 | 348162 | mikrobiologe | — | — | 205083 |
 | 348163 | mikrobiologen | — | — | 167637 |
-| 348164 | mikrobiologie | — | — | 43782 |
+| 348164 | mikrobiologie | — | mikrobiologi | 43782 |
 | 348165 | mikrobiologin | — | — | 270629 |
 | 348166 | mikrobiologisch | — | — | 228278 |
 | 348167 | mikrobiologische | — | — | 95267 |
@@ -8298,7 +8298,7 @@
 | 348286 | mikrosekunde | — | — | 422906 |
 | 348287 | mikrosekunden | — | — | 222269 |
 | 348288 | mikrosievert | — | — | 300740 |
-| 348289 | mikroskop | — | — | 25920 |
+| 348289 | mikroskop | — | mikroskop | 25920 |
 | 348290 | mikroskope | — | — | 91251 |
 | 348291 | mikroskopen | — | — | 144098 |
 | 348292 | mikroskopie | — | — | 62166 |
@@ -8574,7 +8574,7 @@
 | 348562 | milchwirtschaftlichen | — | — | 342867 |
 | 348563 | milchzahn | — | — | 172181 |
 | 348564 | milchziegen | — | — | 587118 |
-| 348565 | milchzucker | — | — | 80093 |
+| 348565 | milchzucker | — | laktosa | 80093 |
 | 348566 | milchzähne | — | — | 100888 |
 | 348567 | milchzähnen | — | — | 253567 |
 | 348568 | mild | — | — | 17913 |
@@ -8896,7 +8896,7 @@
 | 348884 | militärinternierten | — | — | 521898 |
 | 348885 | militärintervention | — | — | 114943 |
 | 348886 | militärinterventionen | — | — | 256907 |
-| 348887 | militärisch | — | — | 11032 |
+| 348887 | militärisch | — | militer | 11032 |
 | 348888 | militärische | — | — | 5483 |
 | 348889 | militärischem | — | — | 62168 |
 | 348890 | militärischen | — | — | 5252 |
@@ -9114,7 +9114,7 @@
 | 349102 | milium | — | — | 564611 |
 | 349103 | milius | — | — | 300747 |
 | 349104 | milivoje | — | — | 422915 |
-| 349105 | miliz | — | — | 17914 |
+| 349105 | miliz | — | milisi | 17914 |
 | 349106 | milizarmee | — | — | 370822 |
 | 349107 | milizen | — | — | 20192 |
 | 349108 | milizenführer | — | — | 304659 |
@@ -9198,7 +9198,7 @@
 | 349186 | milliampere | — | — | 260204 |
 | 349187 | milliamperestunden | — | — | 321129 |
 | 349188 | milliard | — | — | 329604 |
-| 349189 | milliarde | — | — | 10460 |
+| 349189 | milliarde | — | miliar | 10460 |
 | 349190 | milliarden | — | — | 1678 |
 | 349191 | milliardenaufträge | — | — | 501692 |
 | 349192 | milliardenbereich | — | — | 205088 |
@@ -9351,10 +9351,10 @@
 | 349339 | millionste | — | — | 130685 |
 | 349340 | millionstel | — | — | 132532 |
 | 349341 | millionsten | — | — | 142141 |
-| 349342 | millionär | — | — | 12681 |
+| 349342 | millionär | — | jutawan | 12681 |
 | 349343 | millionäre | — | — | 27209 |
 | 349344 | millionären | — | — | 77767 |
-| 349345 | millionärin | — | — | 95269 |
+| 349345 | millionärin | — | jutawan | 95269 |
 | 349346 | millionärs | — | — | 92565 |
 | 349347 | millionärsfamilie | — | — | 594830 |
 | 349348 | millionärsgattin | — | — | 528861 |
@@ -9668,10 +9668,10 @@
 | 349656 | minderheitsvotum | — | — | 501699 |
 | 349657 | minderj | — | — | 550154 |
 | 349658 | minderjährig | — | — | 32421 |
-| 349659 | minderjährige | — | — | 12475 |
+| 349659 | minderjährige | — | anak | 12475 |
 | 349660 | minderjährigem | — | — | 463771 |
 | 349661 | minderjährigen | — | — | 12257 |
-| 349662 | minderjähriger | — | — | 34522 |
+| 349662 | minderjähriger | — | anak | 34522 |
 | 349663 | minderjähriges | — | — | 150233 |
 | 349664 | minderjährigkeit | — | — | 111713 |
 | 349665 | minderkosten | — | — | 594834 |
@@ -9691,7 +9691,7 @@
 | 349679 | mindert | — | — | 35098 |
 | 349680 | minderte | — | — | 165318 |
 | 349681 | minderten | — | — | 253577 |
-| 349682 | minderung | — | — | 27210 |
+| 349682 | minderung | — | kontraksi | 27210 |
 | 349683 | minderungen | — | — | 243795 |
 | 349684 | minderungsziele | — | — | 508313 |
 | 349685 | minderversorgung | — | — | 515156 |
@@ -10325,7 +10325,7 @@
 | 350313 | ministerieller | — | — | 184251 |
 | 350314 | ministerien | — | — | 13141 |
 | 350315 | ministerii | — | — | 385716 |
-| 350316 | ministerin | — | — | 12911 |
+| 350316 | ministerin | — | menteri | 12911 |
 | 350317 | ministerinnen | — | — | 96661 |
 | 350318 | ministerio | — | — | 134429 |
 | 350319 | ministerium | — | kementerian | 4260 |
@@ -10602,7 +10602,7 @@
 | 350590 | minuth | — | — | 380806 |
 | 350591 | minuti | — | — | 325367 |
 | 350592 | minutissima | — | — | 579362 |
-| 350593 | minutiös | — | — | 65038 |
+| 350593 | minutiös | — | teliti | 65038 |
 | 350594 | minutiöse | — | — | 191912 |
 | 350595 | minutiösen | — | — | 240667 |
 | 350596 | minutiöser | — | — | 300757 |
@@ -10615,7 +10615,7 @@
 | 350603 | minx | — | — | 174536 |
 | 350604 | minya | — | — | 289121 |
 | 350605 | minz | — | — | 102403 |
-| 350606 | minze | — | — | 32422 |
+| 350606 | minze | — | mint | 32422 |
 | 350607 | minzen | — | — | 304671 |
 | 350608 | minzig | — | — | 457706 |
 | 350609 | minzsosse | — | — | 610085 |
@@ -10982,7 +10982,7 @@
 | 350970 | misenum | — | — | 370841 |
 | 350971 | miser | — | — | 395897 |
 | 350972 | misera | — | — | 333978 |
-| 350973 | miserabel | — | — | 30958 |
+| 350973 | miserabel | — | laknat | 30958 |
 | 350974 | miserabelsten | — | — | 521930 |
 | 350975 | miserable | — | — | 53540 |
 | 350976 | miserablem | — | — | 347423 |
@@ -11053,7 +11053,7 @@
 | 351041 | miss | — | — | 4970 |
 | 351042 | missa | — | — | 51915 |
 | 351043 | missachte | — | — | 160855 |
-| 351044 | missachten | — | — | 29507 |
+| 351044 | missachten | — | mengabaikan | 29507 |
 | 351045 | missachtend | — | — | 375792 |
 | 351046 | missachtenden | — | — | 618280 |
 | 351047 | missachtest | — | — | 366056 |
@@ -11084,7 +11084,7 @@
 | 351072 | missbilligungen | — | — | 602420 |
 | 351073 | missbrauch | — | penyalahgunaan | 5253 |
 | 351074 | missbrauche | — | — | 89940 |
-| 351075 | missbrauchen | — | — | 15849 |
+| 351075 | missbrauchen | — | menyalahgunakan | 15849 |
 | 351076 | missbrauchende | — | — | 470019 |
 | 351077 | missbrauchenden | — | — | 395899 |
 | 351078 | missbraucher | — | — | 338398 |
@@ -11205,7 +11205,7 @@
 | 351193 | misshandelten | — | — | 78923 |
 | 351194 | misshandelter | — | — | 300762 |
 | 351195 | misshandeltes | — | — | 356715 |
-| 351196 | misshandlung | — | — | 26790 |
+| 351196 | misshandlung | — | penganiayaan | 26790 |
 | 351197 | misshandlungen | — | — | 29022 |
 | 351198 | misshandlungsvorwürfe | — | — | 422939 |
 | 351199 | misshelligkeiten | — | — | 186801 |
@@ -11220,7 +11220,7 @@
 | 351208 | missio | — | — | 83721 |
 | 351209 | mission | — | — | 2239 |
 | 351210 | missionale | — | — | 618282 |
-| 351211 | missionar | — | — | 32425 |
+| 351211 | missionar | — | misionaris | 32425 |
 | 351212 | missionare | — | — | 28572 |
 | 351213 | missionaren | — | — | 75389 |
 | 351214 | missionaries | — | — | 528891 |
@@ -11301,7 +11301,7 @@
 | 351289 | missis | — | — | 207847 |
 | 351290 | mississauga | — | — | 457713 |
 | 351291 | mississipi | — | — | 602423 |
-| 351292 | mississippi | — | — | 20194 |
+| 351292 | mississippi | — | mississippi | 20194 |
 | 351293 | mississippis | — | — | 207848 |
 | 351294 | missklang | — | — | 222283 |
 | 351295 | missklänge | — | — | 488648 |
@@ -11338,7 +11338,7 @@
 | 351326 | misson | — | — | 385731 |
 | 351327 | missoni | — | — | 234463 |
 | 351328 | missoula | — | — | 134432 |
-| 351329 | missouri | — | — | 23081 |
+| 351329 | missouri | — | missouri | 23081 |
 | 351330 | missouris | — | — | 356716 |
 | 351331 | missraten | — | — | 142150 |
 | 351332 | missratene | — | — | 123465 |
@@ -11357,7 +11357,7 @@
 | 351345 | misstand | — | — | 428522 |
 | 351346 | misston | — | — | 361301 |
 | 351347 | misstraue | — | — | 123466 |
-| 351348 | misstrauen | — | — | 10654 |
+| 351348 | misstrauen | — | ketidakpercayaan | 10654 |
 | 351349 | misstrauens | — | — | 73247 |
 | 351350 | misstrauensantrag | — | — | 71149 |
 | 351351 | misstrauensanträge | — | — | 380811 |
@@ -11402,7 +11402,7 @@
 | 351390 | missverständlicher | — | — | 333982 |
 | 351391 | missverständliches | — | — | 508326 |
 | 351392 | missverständlichkeit | — | — | 501711 |
-| 351393 | missverständnis | — | — | 11438 |
+| 351393 | missverständnis | — | kesalahpahaman | 11438 |
 | 351394 | missverständniss | — | — | 219239 |
 | 351395 | missverständnisse | — | — | 17252 |
 | 351396 | missverständnissen | — | — | 32942 |
@@ -12326,7 +12326,7 @@
 | 352314 | mitmarschieren | — | — | 128838 |
 | 352315 | mitmarschiert | — | — | 174543 |
 | 352316 | mitmeister | — | — | 557236 |
-| 352317 | mitmensch | — | — | 78925 |
+| 352317 | mitmensch | — | tetangga | 78925 |
 | 352318 | mitmenschen | — | — | 9207 |
 | 352319 | mitmenschlich | — | — | 417383 |
 | 352320 | mitmenschliche | — | — | 312800 |
@@ -12693,7 +12693,7 @@
 | 352681 | mittelbahnsteig | — | — | 225340 |
 | 352682 | mittelbairischen | — | — | 536023 |
 | 352683 | mittelband | — | — | 445878 |
-| 352684 | mittelbar | — | — | 29510 |
+| 352684 | mittelbar | — | bekas | 29510 |
 | 352685 | mittelbare | — | — | 55116 |
 | 352686 | mittelbaren | — | — | 83725 |
 | 352687 | mittelbarer | — | — | 126986 |
@@ -13263,7 +13263,7 @@
 | 353251 | mitteltafel | — | — | 277765 |
 | 353252 | mitteltal | — | — | 296812 |
 | 353253 | mittelte | — | — | 528913 |
-| 353254 | mittelteil | — | — | 34525 |
+| 353254 | mittelteil | — | pinggang | 34525 |
 | 353255 | mittelteile | — | — | 395916 |
 | 353256 | mittelteils | — | — | 222295 |
 | 353257 | mitteltemperatur | — | — | 176951 |
@@ -13406,7 +13406,7 @@
 | 353394 | mittheilungen | — | — | 80104 |
 | 353395 | mitti | — | — | 445885 |
 | 353396 | mittich | — | — | 451798 |
-| 353397 | mittig | — | — | 18873 |
+| 353397 | mittig | — | sentral | 18873 |
 | 353398 | mittige | — | — | 158699 |
 | 353399 | mittigem | — | — | 463812 |
 | 353400 | mittigen | — | — | 123477 |
@@ -14329,7 +14329,7 @@
 | 354317 | modellier | — | — | 417404 |
 | 354318 | modellierbar | — | — | 564672 |
 | 354319 | modelliere | — | — | 536035 |
-| 354320 | modellieren | — | — | 41727 |
+| 354320 | modellieren | — | model | 41727 |
 | 354321 | modellierende | — | — | 536036 |
 | 354322 | modellierenden | — | — | 536037 |
 | 354323 | modellierens | — | — | 501743 |
@@ -14340,7 +14340,7 @@
 | 354328 | modellierten | — | — | 120001 |
 | 354329 | modellierter | — | — | 482296 |
 | 354330 | modelliertes | — | — | 557257 |
-| 354331 | modellierung | — | — | 25923 |
+| 354331 | modellierung | — | pemodelan | 25923 |
 | 354332 | modellierungen | — | — | 150244 |
 | 354333 | modellierungs | — | — | 417405 |
 | 354334 | modellierungsmethoden | — | — | 587174 |
@@ -14429,7 +14429,7 @@
 | 354417 | modelvertrag | — | — | 390870 |
 | 354418 | modelwettbewerb | — | — | 451812 |
 | 354419 | modeläden | — | — | 457746 |
-| 354420 | modem | — | — | 25090 |
+| 354420 | modem | — | modem | 25090 |
 | 354421 | modemacher | — | — | 197084 |
 | 354422 | modemacherin | — | — | 572023 |
 | 354423 | modemachern | — | — | 602459 |
@@ -14933,7 +14933,7 @@
 | 354921 | mohikaner | — | — | 116639 |
 | 354922 | mohinder | — | — | 434282 |
 | 354923 | mohini | — | — | 422983 |
-| 354924 | mohl | — | — | 91266 |
+| 354924 | mohl | — | makanan | 91266 |
 | 354925 | mohlberg | — | — | 401183 |
 | 354926 | mohler | — | — | 146172 |
 | 354927 | mohlsdorf | — | — | 210616 |
@@ -14961,7 +14961,7 @@
 | 354949 | moho | — | — | 417413 |
 | 354950 | moholy | — | — | 138303 |
 | 354951 | mohorn | — | — | 543063 |
-| 354952 | mohr | — | — | 14814 |
+| 354952 | mohr | — | negro | 14814 |
 | 354953 | mohra | — | — | 501753 |
 | 354954 | mohrbach | — | — | 411904 |
 | 354955 | mohren | — | — | 56831 |
@@ -15078,7 +15078,7 @@
 | 355066 | moks | — | — | 618343 |
 | 355067 | moksha | — | — | 342915 |
 | 355068 | moku | — | — | 528930 |
-| 355069 | mol | — | — | 19876 |
+| 355069 | mol | — | mol | 19876 |
 | 355070 | mola | — | — | 73255 |
 | 355071 | moland | — | — | 325391 |
 | 355072 | molander | — | — | 366090 |
@@ -15157,7 +15157,7 @@
 | 355145 | molekularphysik | — | — | 602466 |
 | 355146 | molekularsieb | — | — | 557262 |
 | 355147 | molekularstruktur | — | — | 237589 |
-| 355148 | molekül | — | — | 29023 |
+| 355148 | molekül | — | molekul | 29023 |
 | 355149 | moleküle | — | — | 19541 |
 | 355150 | molekülen | — | — | 38639 |
 | 355151 | molekülgruppen | — | — | 543068 |
@@ -15241,7 +15241,7 @@
 | 355229 | molkereiwesen | — | — | 618347 |
 | 355230 | molkereiwirtschaft | — | — | 602467 |
 | 355231 | molko | — | — | 434289 |
-| 355232 | moll | — | — | 11035 |
+| 355232 | moll | — | anak | 11035 |
 | 355233 | molla | — | — | 176962 |
 | 355234 | mollah | — | — | 515233 |
 | 355235 | mollard | — | — | 390876 |
@@ -15452,7 +15452,7 @@
 | 355440 | monaldi | — | — | 385766 |
 | 355441 | monalisa | — | — | 289157 |
 | 355442 | monar | — | — | 375822 |
-| 355443 | monarch | — | — | 28575 |
+| 355443 | monarch | — | raja | 28575 |
 | 355444 | monarchen | — | — | 25091 |
 | 355445 | monarchfalter | — | — | 228320 |
 | 355446 | monarchia | — | — | 338440 |
@@ -15592,7 +15592,7 @@
 | 355580 | monatsrhythmus | — | — | 375824 |
 | 355581 | monatsrückblick | — | — | 237591 |
 | 355582 | monatsschr | — | — | 457757 |
-| 355583 | monatsschrift | — | — | 43088 |
+| 355583 | monatsschrift | — | bulanan | 43088 |
 | 355584 | monatsstatistik | — | — | 451822 |
 | 355585 | monatstag | — | — | 434293 |
 | 355586 | monatstakt | — | — | 572034 |
@@ -15810,7 +15810,7 @@
 | 355798 | monets | — | — | 152305 |
 | 355799 | monetta | — | — | 482309 |
 | 355800 | monette | — | — | 587191 |
-| 355801 | monetär | — | — | 95284 |
+| 355801 | monetär | — | moneter | 95284 |
 | 355802 | monetäre | — | — | 46533 |
 | 355803 | monetären | — | — | 49614 |
 | 355804 | monetärer | — | — | 144122 |
@@ -15841,7 +15841,7 @@
 | 355829 | mongodb | — | — | 274193 |
 | 355830 | mongol | — | — | 222310 |
 | 355831 | mongole | — | — | 121703 |
-| 355832 | mongolei | — | — | 27217 |
+| 355832 | mongolei | — | mongolia | 27217 |
 | 355833 | mongolen | — | — | 35105 |
 | 355834 | mongolenherrschaft | — | — | 482310 |
 | 355835 | mongolensturm | — | — | 411912 |
@@ -16073,7 +16073,7 @@
 | 356061 | monophysitische | — | — | 610152 |
 | 356062 | monophysitischen | — | — | 395931 |
 | 356063 | monophysitismus | — | — | 342925 |
-| 356064 | monopol | — | — | 16683 |
+| 356064 | monopol | — | monopoli | 16683 |
 | 356065 | monopolare | — | — | 515240 |
 | 356066 | monopolaren | — | — | 470060 |
 | 356067 | monopolartige | — | — | 380848 |
@@ -16104,7 +16104,7 @@
 | 356092 | monopolstellung | — | — | 52730 |
 | 356093 | monopolstellungen | — | — | 329657 |
 | 356094 | monopolunternehmen | — | — | 445913 |
-| 356095 | monopoly | — | — | 34527 |
+| 356095 | monopoly | — | monopoli | 34527 |
 | 356096 | monoprix | — | — | 572044 |
 | 356097 | monopräparate | — | — | 550225 |
 | 356098 | monopson | — | — | 594909 |
@@ -16737,7 +16737,7 @@
 | 356725 | moorwerder | — | — | 602482 |
 | 356726 | moorwiese | — | — | 543088 |
 | 356727 | moorwiesen | — | — | 342931 |
-| 356728 | moos | — | — | 14815 |
+| 356728 | moos | — | lumut | 14815 |
 | 356729 | moosach | — | — | 61282 |
 | 356730 | moosacher | — | — | 277788 |
 | 356731 | moosarten | — | — | 370884 |
@@ -17032,7 +17032,7 @@
 | 357020 | mordechai | — | — | 83733 |
 | 357021 | mordechais | — | — | 579459 |
 | 357022 | mordek | — | — | 488702 |
-| 357023 | morden | — | — | 11445 |
+| 357023 | morden | — | pukul | 11445 |
 | 357024 | mordend | — | — | 132555 |
 | 357025 | mordende | — | — | 121709 |
 | 357026 | mordenden | — | — | 113345 |
@@ -17225,7 +17225,7 @@
 | 357213 | morgendliches | — | — | 189375 |
 | 357214 | morgends | — | — | 179355 |
 | 357215 | morgendunst | — | — | 528957 |
-| 357216 | morgendämmerung | — | — | 39790 |
+| 357216 | morgendämmerung | — | fajar | 39790 |
 | 357217 | morgenecho | — | — | 361335 |
 | 357218 | morgenessen | — | — | 543092 |
 | 357219 | morgeneyer | — | — | 579464 |
@@ -17237,7 +17237,7 @@
 | 357225 | morgenglanz | — | — | 395944 |
 | 357226 | morgengottesdienst | — | — | 488704 |
 | 357227 | morgengrau | — | — | 610162 |
-| 357228 | morgengrauen | — | — | 26792 |
+| 357228 | morgengrauen | — | fajar | 26792 |
 | 357229 | morgengrauens | — | — | 594918 |
 | 357230 | morgengruss | — | — | 202450 |
 | 357231 | morgengymnastik | — | — | 308744 |
@@ -17514,7 +17514,7 @@
 | 357502 | morphogenetische | — | — | 347472 |
 | 357503 | morphogenetischen | — | — | 370892 |
 | 357504 | morphological | — | — | 263658 |
-| 357505 | morphologie | — | — | 33480 |
+| 357505 | morphologie | — | morfologi | 33480 |
 | 357506 | morphologisch | — | — | 65054 |
 | 357507 | morphologische | — | — | 56836 |
 | 357508 | morphologischen | — | — | 56002 |
@@ -17563,7 +17563,7 @@
 | 357551 | morsbacher | — | — | 536069 |
 | 357552 | morsbachtal | — | — | 528961 |
 | 357553 | morsbroich | — | — | 142173 |
-| 357554 | morsch | — | — | 66989 |
+| 357554 | morsch | — | busuk | 66989 |
 | 357555 | morschach | — | — | 329666 |
 | 357556 | morsche | — | — | 86121 |
 | 357557 | morscheck | — | — | 594921 |
@@ -17709,7 +17709,7 @@
 | 357697 | mosaisch | — | — | 395948 |
 | 357698 | mosaische | — | — | 300805 |
 | 357699 | mosaischen | — | — | 184274 |
-| 357700 | mosambik | — | — | 43093 |
+| 357700 | mosambik | — | mozambik | 43093 |
 | 357701 | mosambikaner | — | — | 189380 |
 | 357702 | mosambikanische | — | — | 356766 |
 | 357703 | mosambikanischen | — | — | 256952 |
@@ -17769,7 +17769,7 @@
 | 357757 | moscovici | — | — | 160876 |
 | 357758 | moscow | — | — | 66046 |
 | 357759 | mosdorf | — | — | 543106 |
-| 357760 | mose | — | — | 15583 |
+| 357760 | mose | — | musa | 15583 |
 | 357761 | mosebach | — | — | 140246 |
 | 357762 | mosel | — | — | 15346 |
 | 357763 | moselaner | — | — | 501779 |
@@ -17839,7 +17839,7 @@
 | 357827 | moskaus | — | — | 34016 |
 | 357828 | moskautreue | — | — | 495224 |
 | 357829 | moskautreuen | — | — | 411929 |
-| 357830 | moskito | — | — | 89954 |
+| 357830 | moskito | — | nyamuk | 89954 |
 | 357831 | moskitonetz | — | — | 163126 |
 | 357832 | moskitonetze | — | — | 234490 |
 | 357833 | moskitonetzen | — | — | 385780 |
@@ -17902,10 +17902,10 @@
 | 357890 | mossner | — | — | 587233 |
 | 357891 | mosso | — | — | 243841 |
 | 357892 | mossos | — | — | 495225 |
-| 357893 | mossul | — | — | 27218 |
+| 357893 | mossul | — | mosul | 27218 |
 | 357894 | mossuls | — | — | 440151 |
 | 357895 | mossy | — | — | 528969 |
-| 357896 | most | — | — | 11224 |
+| 357896 | most | — | harus | 11224 |
 | 357897 | mostafa | — | — | 243842 |
 | 357898 | mostaganem | — | — | 610173 |
 | 357899 | mostar | — | — | 87365 |
@@ -17937,7 +17937,7 @@
 | 357925 | mostviertels | — | — | 451844 |
 | 357926 | mostviertler | — | — | 260255 |
 | 357927 | mostyn | — | — | 434325 |
-| 357928 | mosul | — | — | 67996 |
+| 357928 | mosul | — | mosul | 67996 |
 | 357929 | mosuo | — | — | 406516 |
 | 357930 | moszkowicz | — | — | 347474 |
 | 357931 | moszkowski | — | — | 385781 |
@@ -18173,7 +18173,7 @@
 | 358161 | motorgeräusche | — | — | 184277 |
 | 358162 | motorgetriebene | — | — | 428580 |
 | 358163 | motorgetriebenen | — | — | 356770 |
-| 358164 | motorhaube | — | — | 21564 |
+| 358164 | motorhaube | — | kap | 21564 |
 | 358165 | motorhauben | — | — | 134457 |
 | 358166 | motorhead | — | — | 543115 |
 | 358167 | motorhome | — | — | 321189 |
@@ -18298,7 +18298,7 @@
 | 358286 | motorraum | — | — | 60403 |
 | 358287 | motorraums | — | — | 428582 |
 | 358288 | motorrettungsboot | — | — | 434330 |
-| 358289 | motorroller | — | — | 42382 |
+| 358289 | motorroller | — | skuter | 42382 |
 | 358290 | motorrollern | — | — | 234494 |
 | 358291 | motorrollers | — | — | 380858 |
 | 358292 | motorräder | — | — | 15088 |
@@ -18927,7 +18927,7 @@
 | 358915 | muffy | — | — | 366111 |
 | 358916 | mufl | — | — | 579487 |
 | 358917 | mufon | — | — | 457782 |
-| 358918 | mufti | — | — | 71165 |
+| 358918 | mufti | — | mufti | 71165 |
 | 358919 | muftis | — | — | 370900 |
 | 358920 | mug | — | — | 107039 |
 | 358921 | muga | — | — | 274212 |
@@ -19070,7 +19070,7 @@
 | 359058 | mulchsaat | — | — | 501791 |
 | 359059 | mulchschicht | — | — | 587248 |
 | 359060 | mulda | — | — | 375866 |
-| 359061 | mulde | — | — | 26355 |
+| 359061 | mulde | — | lubang | 26355 |
 | 359062 | mulden | — | — | 60405 |
 | 359063 | muldenförmige | — | — | 536084 |
 | 359064 | muldenförmigen | — | — | 528985 |
@@ -19435,7 +19435,7 @@
 | 359423 | mumford | — | — | 91283 |
 | 359424 | mumi | — | — | 579496 |
 | 359425 | mumia | — | — | 184283 |
-| 359426 | mumie | — | — | 34530 |
+| 359426 | mumie | — | mumi | 34530 |
 | 359427 | mumien | — | — | 45805 |
 | 359428 | mumienbinden | — | — | 572078 |
 | 359429 | mumifizieren | — | — | 451852 |
@@ -19463,7 +19463,7 @@
 | 359451 | mummys | — | — | 594945 |
 | 359452 | mumok | — | — | 148186 |
 | 359453 | mumpf | — | — | 390910 |
-| 359454 | mumpitz | — | — | 78942 |
+| 359454 | mumpitz | — | babat | 78942 |
 | 359455 | mumps | — | — | 71166 |
 | 359456 | mums | — | — | 138312 |
 | 359457 | mumtaz | — | — | 338464 |
@@ -19551,7 +19551,7 @@
 | 359539 | mundgerechten | — | — | 488730 |
 | 359540 | mundgeruch | — | — | 42383 |
 | 359541 | mundgesundheit | — | — | 304732 |
-| 359542 | mundharmonika | — | — | 36255 |
+| 359542 | mundharmonika | — | harmonika | 36255 |
 | 359543 | mundharmonikas | — | — | 222323 |
 | 359544 | mundharmonikaspiel | — | — | 495243 |
 | 359545 | mundharmonikaspieler | — | — | 317022 |
@@ -19892,10 +19892,10 @@
 | 359880 | murli | — | — | 550280 |
 | 359881 | murmann | — | — | 152322 |
 | 359882 | murmansk | — | — | 105464 |
-| 359883 | murmel | — | — | 60408 |
+| 359883 | murmel | — | kelereng | 60408 |
 | 359884 | murmelbahn | — | — | 228336 |
 | 359885 | murmele | — | — | 385804 |
-| 359886 | murmeln | — | — | 35681 |
+| 359886 | murmeln | — | bergumam | 35681 |
 | 359887 | murmelnd | — | — | 154444 |
 | 359888 | murmelnde | — | — | 451859 |
 | 359889 | murmelnden | — | — | 370908 |
@@ -19938,7 +19938,7 @@
 | 359926 | murrbahn | — | — | 488735 |
 | 359927 | murre | — | — | 417457 |
 | 359928 | murrell | — | — | 515274 |
-| 359929 | murren | — | — | 44439 |
+| 359929 | murren | — | merajuk | 44439 |
 | 359930 | murrend | — | — | 304736 |
 | 359931 | murrenden | — | — | 463878 |
 | 359932 | murrer | — | — | 451860 |

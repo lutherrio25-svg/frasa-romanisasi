@@ -26,7 +26,7 @@
 | 460014 | schleimdrüsen | — | — | 418351 |
 | 460015 | schleime | — | — | 202875 |
 | 460016 | schleimen | — | — | 121956 |
-| 460017 | schleimer | — | — | 91497 |
+| 460017 | schleimer | — | penjilat | 91497 |
 | 460018 | schleimerei | — | — | 489822 |
 | 460019 | schleimfluss | — | — | 423988 |
 | 460020 | schleimhaut | — | — | 45907 |
@@ -84,7 +84,7 @@
 | 460072 | schlemihls | — | — | 402079 |
 | 460073 | schlemm | — | — | 165720 |
 | 460074 | schlemme | — | — | 339204 |
-| 460075 | schlemmen | — | — | 49746 |
+| 460075 | schlemmen | — | pesta | 49746 |
 | 460076 | schlemmer | — | — | 48131 |
 | 460077 | schlemmerei | — | — | 202877 |
 | 460078 | schlemmereien | — | — | 362155 |
@@ -243,7 +243,7 @@
 | 460231 | schleupner | — | — | 516439 |
 | 460232 | schleuse | — | — | 15900 |
 | 460233 | schleusegrund | — | — | 339205 |
-| 460234 | schleusen | — | — | 24344 |
+| 460234 | schleusen | — | corong | 24344 |
 | 460235 | schleusenanlage | — | — | 362157 |
 | 460236 | schleusenanlagen | — | — | 446874 |
 | 460237 | schleusenbau | — | — | 603785 |
@@ -474,8 +474,8 @@
 | 460462 | schlimpfhof | — | — | 603790 |
 | 460463 | schlindwein | — | — | 366946 |
 | 460464 | schling | — | — | 192336 |
-| 460465 | schlinge | — | — | 25559 |
-| 460466 | schlingel | — | — | 43880 |
+| 460465 | schlinge | — | jerat | 25559 |
+| 460466 | schlingel | — | bajingan | 43880 |
 | 460467 | schlingen | — | — | 52872 |
 | 460468 | schlingensief | — | — | 77949 |
 | 460469 | schlingensiefs | — | — | 247552 |
@@ -503,7 +503,7 @@
 | 460491 | schlippenbach | — | — | 244384 |
 | 460492 | schlipps | — | — | 496331 |
 | 460493 | schliprüthen | — | — | 477184 |
-| 460494 | schlips | — | — | 39285 |
+| 460494 | schlips | — | dasi | 39285 |
 | 460495 | schlipse | — | — | 238094 |
 | 460496 | schlipsträger | — | — | 264248 |
 | 460497 | schlisske | — | — | 596193 |
@@ -543,12 +543,12 @@
 | 460531 | schlittschuhläufer | — | — | 202880 |
 | 460532 | schlittschuhläufern | — | — | 471205 |
 | 460533 | schlittschuhverleih | — | — | 619888 |
-| 460534 | schlitz | — | — | 21621 |
+| 460534 | schlitz | — | mengiris | 21621 |
 | 460535 | schlitzauge | — | — | 396787 |
 | 460536 | schlitzaugen | — | — | 105712 |
 | 460537 | schlitzberger | — | — | 611499 |
 | 460538 | schlitze | — | — | 45909 |
-| 460539 | schlitzen | — | — | 56988 |
+| 460539 | schlitzen | — | mengiris | 56988 |
 | 460540 | schlitzer | — | — | 132873 |
 | 460541 | schlitzes | — | — | 264249 |
 | 460542 | schlitzförmig | — | — | 441157 |
@@ -751,7 +751,7 @@
 | 460739 | schlosswirt | — | — | 596200 |
 | 460740 | schlosswirtschaft | — | — | 596201 |
 | 460741 | schlossähnlichen | — | — | 573325 |
-| 460742 | schlot | — | — | 83934 |
+| 460742 | schlot | — | cerobong | 83934 |
 | 460743 | schlote | — | — | 110404 |
 | 460744 | schloten | — | — | 211092 |
 | 460745 | schloter | — | — | 458832 |
@@ -1057,7 +1057,7 @@
 | 461045 | schlusston | — | — | 429499 |
 | 461046 | schlusstrich | — | — | 566042 |
 | 461047 | schlussveranstaltung | — | — | 362165 |
-| 461048 | schlussverkauf | — | — | 92760 |
+| 461048 | schlussverkauf | — | penjualan | 92760 |
 | 461049 | schlussverkäufe | — | — | 509564 |
 | 461050 | schlussvers | — | — | 309459 |
 | 461051 | schlussverse | — | — | 489835 |
@@ -1124,7 +1124,7 @@
 | 461112 | schläger | — | — | 11480 |
 | 461113 | schlägerbande | — | — | 516445 |
 | 461114 | schlägerbanden | — | — | 293565 |
-| 461115 | schlägerei | — | — | 14852 |
+| 461115 | schlägerei | — | tawuran | 14852 |
 | 461116 | schlägereien | — | — | 32505 |
 | 461117 | schlägerhaltung | — | — | 544338 |
 | 461118 | schlägerin | — | — | 452838 |
@@ -1148,7 +1148,7 @@
 | 461136 | schlämmen | — | — | 244387 |
 | 461137 | schlämmer | — | — | 213946 |
 | 461138 | schlämmkreide | — | — | 471212 |
-| 461139 | schlängeln | — | — | 82690 |
+| 461139 | schlängeln | — | ular | 82690 |
 | 461140 | schlängelnd | — | — | 418357 |
 | 461141 | schlängelnde | — | — | 271263 |
 | 461142 | schlängelnden | — | — | 271264 |
@@ -1412,7 +1412,7 @@
 | 461400 | schlüsselzuweisungen | — | — | 219755 |
 | 461401 | schlüsselübergabe | — | — | 73390 |
 | 461402 | schlüssen | — | — | 60550 |
-| 461403 | schlüssig | — | — | 25163 |
+| 461403 | schlüssig | — | memadai | 25163 |
 | 461404 | schlüssige | — | — | 52040 |
 | 461405 | schlüssigen | — | — | 77951 |
 | 461406 | schlüssiger | — | — | 125537 |
@@ -1547,7 +1547,7 @@
 | 461535 | schmarotzen | — | — | 142489 |
 | 461536 | schmarotzende | — | — | 352875 |
 | 461537 | schmarotzenden | — | — | 371689 |
-| 461538 | schmarotzer | — | — | 28181 |
+| 461538 | schmarotzer | — | parasit | 28181 |
 | 461539 | schmarotzern | — | — | 144458 |
 | 461540 | schmarotzertum | — | — | 371690 |
 | 461541 | schmarotzt | — | — | 219757 |
@@ -1623,7 +1623,7 @@
 | 461611 | schmeichelte | — | — | 127305 |
 | 461612 | schmeichelten | — | — | 348236 |
 | 461613 | schmeichle | — | — | 197514 |
-| 461614 | schmeichler | — | — | 88867 |
+| 461614 | schmeichler | — | penjilat | 88867 |
 | 461615 | schmeichlerisch | — | — | 580816 |
 | 461616 | schmeichlerischen | — | — | 596213 |
 | 461617 | schmeichlern | — | — | 489843 |
@@ -1662,7 +1662,7 @@
 | 461650 | schmelzbar | — | — | 464927 |
 | 461651 | schmelzbereich | — | — | 603807 |
 | 461652 | schmelzbetrieb | — | — | 611504 |
-| 461653 | schmelze | — | — | 35188 |
+| 461653 | schmelze | — | melebur | 35188 |
 | 461654 | schmelzeisen | — | — | 423998 |
 | 461655 | schmelzen | — | — | 14581 |
 | 461656 | schmelzend | — | — | 282221 |
@@ -2012,7 +2012,7 @@
 | 462000 | schmiedel | — | — | 88868 |
 | 462001 | schmiedemeister | — | — | 189827 |
 | 462002 | schmiedemeisters | — | — | 566057 |
-| 462003 | schmieden | — | — | 19585 |
+| 462003 | schmieden | — | pemalsuan | 19585 |
 | 462004 | schmiedens | — | — | 362172 |
 | 462005 | schmieder | — | — | 71313 |
 | 462006 | schmiederer | — | — | 366956 |
@@ -2088,7 +2088,7 @@
 | 462076 | schmierkäse | — | — | 509580 |
 | 462077 | schmierlappen | — | — | 321898 |
 | 462078 | schmierläuse | — | — | 619905 |
-| 462079 | schmiermittel | — | — | 67140 |
+| 462079 | schmiermittel | — | pelumas | 67140 |
 | 462080 | schmiermitteln | — | — | 297505 |
 | 462081 | schmiermittels | — | — | 483468 |
 | 462082 | schmiernippel | — | — | 489847 |
@@ -2183,7 +2183,7 @@
 | 462171 | schmoll | — | — | 56132 |
 | 462172 | schmollack | — | — | 471224 |
 | 462173 | schmolle | — | — | 205562 |
-| 462174 | schmollen | — | — | 83937 |
+| 462174 | schmollen | — | merajuk | 83937 |
 | 462175 | schmollend | — | — | 148547 |
 | 462176 | schmollende | — | — | 418367 |
 | 462177 | schmollenden | — | — | 509582 |
@@ -2314,14 +2314,14 @@
 | 462302 | schmuggelei | — | — | 471227 |
 | 462303 | schmuggelgeschäft | — | — | 611511 |
 | 462304 | schmuggelgut | — | — | 391727 |
-| 462305 | schmuggeln | — | — | 34626 |
+| 462305 | schmuggeln | — | bajakan | 34626 |
 | 462306 | schmuggelrouten | — | — | 471228 |
 | 462307 | schmuggels | — | — | 177386 |
 | 462308 | schmuggelt | — | — | 66181 |
 | 462309 | schmuggelte | — | — | 94106 |
 | 462310 | schmuggelten | — | — | 146496 |
 | 462311 | schmuggelware | — | — | 159071 |
-| 462312 | schmuggler | — | — | 39898 |
+| 462312 | schmuggler | — | penyelundup | 39898 |
 | 462313 | schmugglerbande | — | — | 357517 |
 | 462314 | schmugglerin | — | — | 429509 |
 | 462315 | schmugglern | — | — | 118580 |
@@ -2655,7 +2655,7 @@
 | 462643 | schnauss | — | — | 366957 |
 | 462644 | schnautze | — | — | 184690 |
 | 462645 | schnauz | — | — | 156904 |
-| 462646 | schnauzbart | — | — | 71314 |
+| 462646 | schnauzbart | — | kumis | 71314 |
 | 462647 | schnauzbartträger | — | — | 502867 |
 | 462648 | schnauzbärte | — | — | 441174 |
 | 462649 | schnauzbärtige | — | — | 471231 |
@@ -2663,7 +2663,7 @@
 | 462651 | schnauze | — | — | 8257 |
 | 462652 | schnauzen | — | — | 132881 |
 | 462653 | schnauzenspitze | — | — | 231915 |
-| 462654 | schnauzer | — | — | 56990 |
+| 462654 | schnauzer | — | kumis | 56990 |
 | 462655 | schnauzt | — | — | 231916 |
 | 462656 | schnauzte | — | — | 334761 |
 | 462657 | schne | — | — | 107271 |
@@ -2753,7 +2753,7 @@
 | 462741 | schneedruck | — | — | 297510 |
 | 462742 | schneeengel | — | — | 509591 |
 | 462743 | schneeeule | — | — | 301455 |
-| 462744 | schneefall | — | — | 28182 |
+| 462744 | schneefall | — | salju | 28182 |
 | 462745 | schneefallgrenze | — | — | 118584 |
 | 462746 | schneefalls | — | — | 142494 |
 | 462747 | schneefanggitter | — | — | 516466 |
@@ -2917,7 +2917,7 @@
 | 462905 | schneeweisses | — | — | 264262 |
 | 462906 | schneewind | — | — | 424008 |
 | 462907 | schneewitchen | — | — | 429516 |
-| 462908 | schneewittchen | — | — | 25995 |
+| 462908 | schneewittchen | — | salju | 25995 |
 | 462909 | schneewittchens | — | — | 219766 |
 | 462910 | schneewittchensarg | — | — | 573354 |
 | 462911 | schneewolken | — | — | 381728 |
@@ -2927,7 +2927,7 @@
 | 462915 | schneggen | — | — | 483475 |
 | 462916 | schnei | — | — | 211103 |
 | 462917 | schneibel | — | — | 619920 |
-| 462918 | schneid | — | — | 26421 |
+| 462918 | schneid | — | botol | 26421 |
 | 462919 | schneidbar | — | — | 464942 |
 | 462920 | schneidbrenner | — | — | 222825 |
 | 462921 | schneidbrennern | — | — | 596222 |
@@ -2967,7 +2967,7 @@
 | 462955 | schneiderhan | — | — | 182156 |
 | 462956 | schneiderhandwerk | — | — | 271274 |
 | 462957 | schneiderheinze | — | — | 424009 |
-| 462958 | schneiderin | — | — | 45217 |
+| 462958 | schneiderin | — | penjahit | 45217 |
 | 462959 | schneiderinnen | — | — | 144461 |
 | 462960 | schneiderkunst | — | — | 339218 |
 | 462961 | schneiderlehre | — | — | 297511 |
@@ -2977,7 +2977,7 @@
 | 462965 | schneidermeister | — | — | 138582 |
 | 462966 | schneidermeisterin | — | — | 435341 |
 | 462967 | schneidermeisters | — | — | 381730 |
-| 462968 | schneidern | — | — | 63259 |
+| 462968 | schneidern | — | penjahit | 63259 |
 | 462969 | schneiderpuppe | — | — | 293577 |
 | 462970 | schneiderpuppen | — | — | 611522 |
 | 462971 | schneiders | — | — | 39900 |
@@ -3024,7 +3024,7 @@
 | 463012 | schneidwerkzeuge | — | — | 286023 |
 | 463013 | schneidwerkzeugen | — | — | 402098 |
 | 463014 | schneie | — | — | 502870 |
-| 463015 | schneien | — | — | 41160 |
+| 463015 | schneien | — | salju | 41160 |
 | 463016 | schneier | — | — | 168030 |
 | 463017 | schneifel | — | — | 441179 |
 | 463018 | schneise | — | — | 64221 |
@@ -3111,7 +3111,7 @@
 | 463099 | schnellgerichte | — | — | 424011 |
 | 463100 | schnellhardt | — | — | 544363 |
 | 463101 | schnellhefter | — | — | 238107 |
-| 463102 | schnelligkeit | — | — | 15622 |
+| 463102 | schnelligkeit | — | kelajuan | 15622 |
 | 463103 | schnelligkeits | — | — | 551437 |
 | 463104 | schnelligkeitstraining | — | — | 558586 |
 | 463105 | schnellimbiss | — | — | 132882 |
@@ -3360,13 +3360,13 @@
 | 463348 | schnittmassnahmen | — | — | 412912 |
 | 463349 | schnittmaterial | — | — | 603824 |
 | 463350 | schnittmeister | — | — | 477212 |
-| 463351 | schnittmenge | — | — | 52875 |
+| 463351 | schnittmenge | — | persimpangan | 52875 |
 | 463352 | schnittmengen | — | — | 69232 |
-| 463353 | schnittmuster | — | — | 68145 |
+| 463353 | schnittmuster | — | pola | 68145 |
 | 463354 | schnittmustern | — | — | 343718 |
 | 463355 | schnittplatz | — | — | 418379 |
 | 463356 | schnittprogramm | — | — | 225886 |
-| 463357 | schnittpunkt | — | — | 39286 |
+| 463357 | schnittpunkt | — | persimpangan | 39286 |
 | 463358 | schnittpunkte | — | — | 75599 |
 | 463359 | schnittpunkten | — | — | 219767 |
 | 463360 | schnittpunktes | — | — | 407452 |
@@ -3376,7 +3376,7 @@
 | 463364 | schnittschutz | — | — | 530234 |
 | 463365 | schnittschutzhose | — | — | 464947 |
 | 463366 | schnittspuren | — | — | 371709 |
-| 463367 | schnittstelle | — | — | 13849 |
+| 463367 | schnittstelle | — | antarmuka | 13849 |
 | 463368 | schnittstellen | — | — | 22773 |
 | 463369 | schnittstellenbeschreibung | — | — | 611525 |
 | 463370 | schnittstellenmanagement | — | — | 441182 |
@@ -3546,7 +3546,7 @@
 | 463534 | schnurlostelefon | — | — | 573358 |
 | 463535 | schnurlostelefone | — | — | 611529 |
 | 463536 | schnurr | — | — | 79131 |
-| 463537 | schnurrbart | — | — | 28183 |
+| 463537 | schnurrbart | — | kumis | 28183 |
 | 463538 | schnurrbarts | — | — | 418382 |
 | 463539 | schnurrbärte | — | — | 179758 |
 | 463540 | schnurrbärten | — | — | 330427 |
@@ -3604,7 +3604,7 @@
 | 463592 | schnöggersburg | — | — | 412915 |
 | 463593 | schnöll | — | — | 402103 |
 | 463594 | schnöring | — | — | 551439 |
-| 463595 | schnörkel | — | — | 80312 |
+| 463595 | schnörkel | — | gulungan | 80312 |
 | 463596 | schnörkellos | — | — | 118587 |
 | 463597 | schnörkellose | — | — | 192353 |
 | 463598 | schnörkellosem | — | — | 611530 |
@@ -3659,7 +3659,7 @@
 | 463647 | schnürungen | — | — | 530239 |
 | 463648 | schnüss | — | — | 418383 |
 | 463649 | schnütgen | — | — | 159076 |
-| 463650 | scho | — | — | 12094 |
+| 463650 | scho | — | sudah | 12094 |
 | 463651 | schoa | — | — | 161279 |
 | 463652 | schoaf | — | — | 418384 |
 | 463653 | schoah | — | — | 163529 |
@@ -4108,7 +4108,7 @@
 | 464096 | schorndorfer | — | — | 159078 |
 | 464097 | schorno | — | — | 471249 |
 | 464098 | schornsheim | — | — | 228819 |
-| 464099 | schornstein | — | — | 24345 |
+| 464099 | schornstein | — | cerobong | 24345 |
 | 464100 | schornsteinbrand | — | — | 289795 |
 | 464101 | schornsteine | — | — | 55272 |
 | 464102 | schornsteinen | — | — | 95523 |
@@ -4676,7 +4676,7 @@
 | 464664 | schreibwarenhandlung | — | — | 429534 |
 | 464665 | schreibwarenhändler | — | — | 458872 |
 | 464666 | schreibwarenladen | — | — | 177391 |
-| 464667 | schreibweise | — | — | 13176 |
+| 464667 | schreibweise | — | notasi | 13176 |
 | 464668 | schreibweisen | — | — | 48144 |
 | 464669 | schreibwerkstatt | — | — | 85133 |
 | 464670 | schreibwerkstätten | — | — | 222832 |
@@ -4711,7 +4711,7 @@
 | 464699 | schreihälsen | — | — | 241222 |
 | 464700 | schreikrampf | — | — | 326127 |
 | 464701 | schreikrämpfe | — | — | 502883 |
-| 464702 | schrein | — | — | 21975 |
+| 464702 | schrein | — | kabinet | 21975 |
 | 464703 | schreine | — | — | 77961 |
 | 464704 | schreinemakers | — | — | 247582 |
 | 464705 | schreinen | — | — | 170251 |
@@ -4738,7 +4738,7 @@
 | 464726 | schreit | — | — | 5950 |
 | 464727 | schreitbagger | — | — | 458873 |
 | 464728 | schreite | — | — | 80314 |
-| 464729 | schreiten | — | — | 25996 |
+| 464729 | schreiten | — | berjalan | 25996 |
 | 464730 | schreitend | — | — | 200217 |
 | 464731 | schreitende | — | — | 168036 |
 | 464732 | schreitenden | — | — | 159082 |
@@ -4805,7 +4805,7 @@
 | 464793 | schrifften | — | — | 154826 |
 | 464794 | schrifsteller | — | — | 418398 |
 | 464795 | schrift | — | — | 3745 |
-| 464796 | schriftart | — | — | 27729 |
+| 464796 | schriftart | — | fon | 27729 |
 | 464797 | schriftarten | — | — | 42495 |
 | 464798 | schriftauslegung | — | — | 208357 |
 | 464799 | schriftband | — | — | 146503 |
@@ -4889,7 +4889,7 @@
 | 464877 | schriftquellen | — | — | 140568 |
 | 464878 | schriftreform | — | — | 603841 |
 | 464879 | schriftreihe | — | — | 424027 |
-| 464880 | schriftrolle | — | — | 79135 |
+| 464880 | schriftrolle | — | gulungan | 79135 |
 | 464881 | schriftrollen | — | — | 80315 |
 | 464882 | schriftsatz | — | — | 76799 |
 | 464883 | schriftsatzes | — | — | 317784 |
@@ -5064,7 +5064,7 @@
 | 465052 | schromm | — | — | 471257 |
 | 465053 | schrooten | — | — | 588610 |
 | 465054 | schropp | — | — | 138587 |
-| 465055 | schrot | — | — | 57863 |
+| 465055 | schrot | — | makanan | 57863 |
 | 465056 | schrote | — | — | 286039 |
 | 465057 | schroten | — | — | 165738 |
 | 465058 | schrotflinte | — | — | 53664 |
@@ -5260,7 +5260,7 @@
 | 465248 | schtschedrin | — | — | 458877 |
 | 465249 | schu | — | — | 41161 |
 | 465250 | schua | — | — | 464969 |
-| 465251 | schub | — | — | 17004 |
+| 465251 | schub | — | dorongan | 17004 |
 | 465252 | schuba | — | — | 200221 |
 | 465253 | schubabschaltung | — | — | 371725 |
 | 465254 | schubach | — | — | 357536 |
@@ -5301,7 +5301,7 @@
 | 465289 | schubkarre | — | — | 58742 |
 | 465290 | schubkarren | — | — | 92773 |
 | 465291 | schubkasten | — | — | 496383 |
-| 465292 | schubkraft | — | — | 83943 |
+| 465292 | schubkraft | — | dorongan | 83943 |
 | 465293 | schubkräfte | — | — | 293594 |
 | 465294 | schubkästen | — | — | 412936 |
 | 465295 | schublade | — | laci | 8736 |
@@ -5313,7 +5313,7 @@
 | 465301 | schubmodul | — | — | 386670 |
 | 465302 | schubotz | — | — | 558619 |
 | 465303 | schubring | — | — | 219778 |
-| 465304 | schubs | — | — | 69236 |
+| 465304 | schubs | — | dorong | 69236 |
 | 465305 | schubschiff | — | — | 489874 |
 | 465306 | schubse | — | — | 156912 |
 | 465307 | schubsen | — | — | 30539 |
@@ -5539,7 +5539,7 @@
 | 465527 | schulanlagen | — | — | 551461 |
 | 465528 | schulanmeldung | — | — | 293596 |
 | 465529 | schulanstalten | — | — | 509616 |
-| 465530 | schularbeit | — | — | 80321 |
+| 465530 | schularbeit | — | pelajaran | 80321 |
 | 465531 | schularbeiten | — | — | 73395 |
 | 465532 | schulareal | — | — | 418404 |
 | 465533 | schularick | — | — | 489875 |
@@ -5761,7 +5761,7 @@
 | 465749 | schuldfähig | — | — | 102668 |
 | 465750 | schuldfähigkeit | — | — | 82701 |
 | 465751 | schuldgefängnis | — | — | 407465 |
-| 465752 | schuldgefühl | — | — | 81457 |
+| 465752 | schuldgefühl | — | kesalahan | 81457 |
 | 465753 | schuldgefühle | — | — | 33022 |
 | 465754 | schuldgefühlen | — | — | 61450 |
 | 465755 | schuldgefühls | — | — | 483503 |
@@ -5778,7 +5778,7 @@
 | 465766 | schuldienst | — | — | 57866 |
 | 465767 | schuldienstes | — | — | 603850 |
 | 465768 | schuldig | — | — | 4433 |
-| 465769 | schuldige | — | — | 27731 |
+| 465769 | schuldige | — | pelaku | 27731 |
 | 465770 | schuldigen | — | — | 17005 |
 | 465771 | schuldiger | — | — | 75604 |
 | 465772 | schuldigern | — | — | 260868 |
@@ -5833,7 +5833,7 @@
 | 465821 | schuldscheindarlehen | — | — | 182162 |
 | 465822 | schuldscheine | — | — | 92775 |
 | 465823 | schuldscheinen | — | — | 293600 |
-| 465824 | schuldspruch | — | — | 58744 |
+| 465824 | schuldspruch | — | vonis | 58744 |
 | 465825 | schuldspruchs | — | — | 297528 |
 | 465826 | schuldsprüche | — | — | 286043 |
 | 465827 | schuldsprüchen | — | — | 402124 |
@@ -6536,7 +6536,7 @@
 | 466524 | schultüte | — | — | 70266 |
 | 466525 | schultüten | — | — | 156917 |
 | 466526 | schulumfeld | — | — | 424052 |
-| 466527 | schulung | — | — | 12724 |
+| 466527 | schulung | — | pendidikan | 12724 |
 | 466528 | schulungen | — | — | 19930 |
 | 466529 | schulungs | — | — | 101156 |
 | 466530 | schulungsangebot | — | — | 435370 |
@@ -6707,7 +6707,7 @@
 | 466695 | schummel | — | — | 154835 |
 | 466696 | schummelei | — | — | 200230 |
 | 466697 | schummeleien | — | — | 305402 |
-| 466698 | schummeln | — | — | 41832 |
+| 466698 | schummeln | — | selingkuh | 41832 |
 | 466699 | schummelsoftware | — | — | 516500 |
 | 466700 | schummelt | — | — | 121974 |
 | 466701 | schummelte | — | — | 386679 |
@@ -6728,7 +6728,7 @@
 | 466716 | schumy | — | — | 471266 |
 | 466717 | schun | — | — | 238131 |
 | 466718 | schunck | — | — | 174981 |
-| 466719 | schund | — | — | 39290 |
+| 466719 | schund | — | babat | 39290 |
 | 466720 | schundblatt | — | — | 187284 |
 | 466721 | schunder | — | — | 386680 |
 | 466722 | schundliteratur | — | — | 228832 |
@@ -6756,7 +6756,7 @@
 | 466744 | schupp | — | — | 82706 |
 | 466745 | schuppan | — | — | 140573 |
 | 466746 | schuppanzigh | — | — | 371740 |
-| 466747 | schuppe | — | — | 96905 |
+| 466747 | schuppe | — | sisik | 96905 |
 | 466748 | schuppen | — | — | 9940 |
 | 466749 | schuppenartig | — | — | 362208 |
 | 466750 | schuppenartige | — | — | 458895 |
@@ -7105,7 +7105,7 @@
 | 467093 | schutzhäftling | — | — | 544408 |
 | 467094 | schutzhäftlinge | — | — | 407474 |
 | 467095 | schutzhäuser | — | — | 523216 |
-| 467096 | schutzhülle | — | — | 48933 |
+| 467096 | schutzhülle | — | selongsong | 48933 |
 | 467097 | schutzhüllen | — | — | 163542 |
 | 467098 | schutzhütte | — | — | 68150 |
 | 467099 | schutzhütten | — | — | 118595 |
@@ -7406,7 +7406,7 @@
 | 467394 | schwachsinniges | — | — | 211125 |
 | 467395 | schwachsinnigkeit | — | — | 603874 |
 | 467396 | schwachsinns | — | — | 112025 |
-| 467397 | schwachstelle | — | — | 26424 |
+| 467397 | schwachstelle | — | kerentanan | 26424 |
 | 467398 | schwachstellen | — | — | 23566 |
 | 467399 | schwachstellenanalyse | — | — | 297532 |
 | 467400 | schwachstrom | — | — | 260877 |
@@ -7579,7 +7579,7 @@
 | 467567 | schwangerschaft | — | kehamilan | 6079 |
 | 467568 | schwangerschaften | — | — | 38129 |
 | 467569 | schwangerschafts | — | — | 94125 |
-| 467570 | schwangerschaftsabbruch | — | — | 44546 |
+| 467570 | schwangerschaftsabbruch | — | aborsi | 44546 |
 | 467571 | schwangerschaftsabbruches | — | — | 551486 |
 | 467572 | schwangerschaftsabbruchs | — | — | 156923 |
 | 467573 | schwangerschaftsabbrüche | — | — | 77967 |
@@ -8601,7 +8601,7 @@
 | 468589 | schwelk | — | — | 551495 |
 | 468590 | schwell | — | — | 271308 |
 | 468591 | schwellbrunn | — | — | 573406 |
-| 468592 | schwelle | — | — | 12941 |
+| 468592 | schwelle | — | ambang | 12941 |
 | 468593 | schwellen | — | bengkak, membengkak | 31052 |
 | 468594 | schwellenangst | — | — | 330466 |
 | 468595 | schwellenbach | — | — | 619989 |
@@ -9013,7 +9013,7 @@
 | 469001 | schwertwal | — | — | 424074 |
 | 469002 | schwertwale | — | — | 348286 |
 | 469003 | schwerverbrechen | — | — | 238144 |
-| 469004 | schwerverbrecher | — | — | 51255 |
+| 469004 | schwerverbrecher | — | narapidana | 51255 |
 | 469005 | schwerverbrechern | — | — | 219796 |
 | 469006 | schwerverkehr | — | — | 101164 |
 | 469007 | schwerverkehrs | — | — | 441238 |
@@ -9027,7 +9027,7 @@
 | 469015 | schwerverwundeten | — | — | 317819 |
 | 469016 | schwerwasser | — | — | 313569 |
 | 469017 | schwerwasserreaktor | — | — | 509652 |
-| 469018 | schwerwiegend | — | — | 40514 |
+| 469018 | schwerwiegend | — | serius | 40514 |
 | 469019 | schwerwiegende | — | — | 21978 |
 | 469020 | schwerwiegendem | — | — | 458925 |
 | 469021 | schwerwiegenden | — | — | 26426 |
@@ -9178,7 +9178,7 @@
 | 469166 | schwierigerer | — | — | 330472 |
 | 469167 | schwierigeres | — | — | 159099 |
 | 469168 | schwieriges | — | — | 18600 |
-| 469169 | schwierigkeit | — | — | 13177 |
+| 469169 | schwierigkeit | — | kesukaran | 13177 |
 | 469170 | schwierigkeiten | — | — | 2392 |
 | 469171 | schwierigkeits | — | — | 596297 |
 | 469172 | schwierigkeitsgrad | — | — | 26427 |
@@ -9377,7 +9377,7 @@
 | 469365 | schwindelgefühl | — | — | 98293 |
 | 469366 | schwindelgefühle | — | — | 172613 |
 | 469367 | schwindelgefühlen | — | — | 339267 |
-| 469368 | schwindelig | — | — | 29091 |
+| 469368 | schwindelig | — | pusing | 29091 |
 | 469369 | schwindeln | — | — | 136671 |
 | 469370 | schwindelnde | — | — | 235098 |
 | 469371 | schwindelnden | — | — | 424080 |
@@ -9398,7 +9398,7 @@
 | 469386 | schwindlerin | — | — | 334815 |
 | 469387 | schwindlern | — | — | 334816 |
 | 469388 | schwindlers | — | — | 502930 |
-| 469389 | schwindlig | — | — | 47388 |
+| 469389 | schwindlig | — | pusing | 47388 |
 | 469390 | schwindlige | — | — | 580912 |
 | 469391 | schwindligen | — | — | 446972 |
 | 469392 | schwindling | — | — | 558660 |
@@ -9498,7 +9498,7 @@
 | 469486 | schwitz | — | — | 91525 |
 | 469487 | schwitzbad | — | — | 260889 |
 | 469488 | schwitzbäder | — | — | 603904 |
-| 469489 | schwitze | — | — | 43214 |
+| 469489 | schwitze | — | keringat | 43214 |
 | 469490 | schwitzen | — | — | 10685 |
 | 469491 | schwitzend | — | — | 105726 |
 | 469492 | schwitzende | — | — | 129174 |
@@ -9608,7 +9608,7 @@
 | 469596 | schwuppdiwupp | — | — | 148575 |
 | 469597 | schwupps | — | — | 57001 |
 | 469598 | schwups | — | — | 74483 |
-| 469599 | schwur | — | — | 29092 |
+| 469599 | schwur | — | sumpah | 29092 |
 | 469600 | schwurbel | — | — | 172615 |
 | 469601 | schwurbelei | — | — | 441243 |
 | 469602 | schwurbeln | — | — | 247610 |
@@ -9630,7 +9630,7 @@
 | 469618 | schwurs | — | — | 250904 |
 | 469619 | schwusos | — | — | 558664 |
 | 469620 | schwuz | — | — | 343761 |
-| 469621 | schwyz | — | — | 25567 |
+| 469621 | schwyz | — | swiss | 25567 |
 | 469622 | schwyzer | — | — | 82714 |
 | 469623 | schwyzerdütsch | — | — | 179785 |
 | 469624 | schwyzern | — | — | 558665 |
@@ -9681,7 +9681,7 @@
 | 469669 | schwächlichen | — | — | 156931 |
 | 469670 | schwächlicher | — | — | 219800 |
 | 469671 | schwächliches | — | — | 362227 |
-| 469672 | schwächling | — | — | 92779 |
+| 469672 | schwächling | — | pecundang | 92779 |
 | 469673 | schwächlinge | — | — | 132905 |
 | 469674 | schwächlingen | — | — | 418430 |
 | 469675 | schwächst | — | — | 418431 |
@@ -9692,7 +9692,7 @@
 | 469680 | schwächt | — | — | 25169 |
 | 469681 | schwächte | — | — | 58752 |
 | 469682 | schwächten | — | — | 101169 |
-| 469683 | schwächung | — | — | 28186 |
+| 469683 | schwächung | — | kemunduran | 28186 |
 | 469684 | schwächungen | — | — | 429583 |
 | 469685 | schwägalp | — | — | 330474 |
 | 469686 | schwäger | — | — | 182172 |
@@ -9723,7 +9723,7 @@
 | 469711 | schwänze | — | — | 14081 |
 | 469712 | schwänzeln | — | — | 573417 |
 | 469713 | schwänzeltanz | — | — | 603907 |
-| 469714 | schwänzen | — | — | 23567 |
+| 469714 | schwänzen | — | membolos | 23567 |
 | 469715 | schwänzer | — | — | 396856 |
 | 469716 | schwänzt | — | — | 94129 |
 | 469717 | schwänzte | — | — | 228857 |
@@ -9776,7 +9776,7 @@
 | 469764 | schwärzungen | — | — | 264299 |
 | 469765 | schwätz | — | — | 321945 |
 | 469766 | schwätza | — | — | 566157 |
-| 469767 | schwätzchen | — | — | 85145 |
+| 469767 | schwätzchen | — | obrolan | 85145 |
 | 469768 | schwätze | — | — | 231947 |
 | 469769 | schwätzen | — | — | 86338 |
 | 469770 | schwätzer | — | — | 45224 |
@@ -9821,7 +9821,7 @@
 | 469809 | schynige | — | — | 558668 |
 | 469810 | schã | — | — | 219801 |
 | 469811 | schä | — | — | 222852 |
-| 469812 | schäbig | — | — | 32003 |
+| 469812 | schäbig | — | receh | 32003 |
 | 469813 | schäbige | — | — | 65221 |
 | 469814 | schäbigem | — | — | 573419 |
 | 469815 | schäbigen | — | — | 57002 |
@@ -9885,7 +9885,7 @@
 | 469873 | schädelöffnung | — | — | 566159 |
 | 469874 | schäden | — | — | 3388 |
 | 469875 | schädige | — | — | 197552 |
-| 469876 | schädigen | — | — | 20258 |
+| 469876 | schädigen | — | melecehkan | 20258 |
 | 469877 | schädigend | — | — | 102677 |
 | 469878 | schädigende | — | — | 92784 |
 | 469879 | schädigenden | — | — | 102678 |
@@ -9905,7 +9905,7 @@
 | 469893 | schädl | — | — | 551506 |
 | 469894 | schädle | — | — | 313576 |
 | 469895 | schädler | — | — | 105728 |
-| 469896 | schädlich | — | — | 11889 |
+| 469896 | schädlich | — | berbahaya | 11889 |
 | 469897 | schädliche | — | — | 23944 |
 | 469898 | schädlichem | — | — | 222853 |
 | 469899 | schädlichen | — | — | 23945 |
@@ -9916,7 +9916,7 @@
 | 469904 | schädlichkeit | — | — | 77971 |
 | 469905 | schädlichste | — | — | 339270 |
 | 469906 | schädlichsten | — | — | 235101 |
-| 469907 | schädling | — | — | 57003 |
+| 469907 | schädling | — | pes | 57003 |
 | 469908 | schädlinge | — | — | 31054 |
 | 469909 | schädlingen | — | — | 67155 |
 | 469910 | schädlings | — | — | 163550 |
@@ -10007,7 +10007,7 @@
 | 469995 | schändet | — | — | 123806 |
 | 469996 | schändete | — | — | 293623 |
 | 469997 | schändeten | — | — | 267838 |
-| 469998 | schändlich | — | — | 57870 |
+| 469998 | schändlich | — | memalukan | 57870 |
 | 469999 | schändliche | — | — | 80326 |
 | 470000 | schändlichem | — | — | 502935 |
 | 470001 | schändlichen | — | — | 90178 |
@@ -10043,7 +10043,7 @@
 | 470031 | schärfebereich | — | — | 509663 |
 | 470032 | schärfeebene | — | — | 367024 |
 | 470033 | schärfegrad | — | — | 502936 |
-| 470034 | schärfen | — | — | 28187 |
+| 470034 | schärfen | — | mengasah | 28187 |
 | 470035 | schärfentiefe | — | — | 121987 |
 | 470036 | schärfer | — | — | 21626 |
 | 470037 | schärfere | — | — | 29583 |
@@ -10073,7 +10073,7 @@
 | 470061 | schät | — | — | 558670 |
 | 470062 | schätz | — | — | 61458 |
 | 470063 | schätzbar | — | — | 293624 |
-| 470064 | schätzchen | — | — | 27734 |
+| 470064 | schätzchen | — | sayang | 27734 |
 | 470065 | schätzchens | — | — | 566163 |
 | 470066 | schätze | — | — | 3584 |
 | 470067 | schätzel | — | — | 238149 |
@@ -10118,7 +10118,7 @@
 | 470106 | schäufele | — | — | 132906 |
 | 470107 | schäuferla | — | — | 588676 |
 | 470108 | schäume | — | — | 113624 |
-| 470109 | schäumen | — | — | 70267 |
+| 470109 | schäumen | — | busa | 70267 |
 | 470110 | schäumend | — | — | 238150 |
 | 470111 | schäumende | — | — | 140584 |
 | 470112 | schäumenden | — | — | 159105 |
@@ -10357,7 +10357,7 @@
 | 470345 | schönheitspreise | — | — | 509667 |
 | 470346 | schönheitsprodukte | — | — | 402173 |
 | 470347 | schönheitsreparaturen | — | — | 134771 |
-| 470348 | schönheitssalon | — | — | 90181 |
+| 470348 | schönheitssalon | — | salon | 90181 |
 | 470349 | schönheitssalons | — | — | 317825 |
 | 470350 | schönheitsschlaf | — | — | 98298 |
 | 470351 | schönheitssinn | — | — | 452915 |
@@ -10932,7 +10932,7 @@
 | 470920 | schützengesellschaften | — | — | 274915 |
 | 470921 | schützengilde | — | — | 108868 |
 | 470922 | schützengilden | — | — | 362237 |
-| 470923 | schützengraben | — | — | 57874 |
+| 470923 | schützengraben | — | palung | 57874 |
 | 470924 | schützengrabens | — | — | 483552 |
 | 470925 | schützengräben | — | — | 53673 |
 | 470926 | schützenhalle | — | — | 108869 |
@@ -11325,7 +11325,7 @@
 | 471313 | scrollbalken | — | — | 566175 |
 | 471314 | scrollbar | — | — | 580940 |
 | 471315 | scrolle | — | — | 110433 |
-| 471316 | scrollen | — | — | 26430 |
+| 471316 | scrollen | — | gulungan | 26430 |
 | 471317 | scroller | — | — | 580941 |
 | 471318 | scrolling | — | — | 144487 |
 | 471319 | scrollrad | — | — | 496450 |
@@ -11728,17 +11728,17 @@
 | 471716 | sechstausender | — | — | 509684 |
 | 471717 | sechstbeste | — | — | 424102 |
 | 471718 | sechstbesten | — | — | 596318 |
-| 471719 | sechste | — | — | 10130 |
+| 471719 | sechste | — | keenam | 10130 |
 | 471720 | sechsteiler | — | — | 465029 |
 | 471721 | sechsteilige | — | — | 116915 |
 | 471722 | sechsteiligen | — | — | 187304 |
 | 471723 | sechsteiliges | — | — | 496459 |
-| 471724 | sechstel | — | — | 57010 |
+| 471724 | sechstel | — | keenam | 57010 |
 | 471725 | sechsteln | — | — | 566182 |
 | 471726 | sechstem | — | — | 297552 |
 | 471727 | sechsten | — | — | 6310 |
 | 471728 | sechstens | — | — | 152715 |
-| 471729 | sechster | — | — | 22362 |
+| 471729 | sechster | — | keenam | 22362 |
 | 471730 | sechstes | — | — | 49757 |
 | 471731 | sechstgrösste | — | — | 163553 |
 | 471732 | sechstgrössten | — | — | 309517 |
@@ -11837,7 +11837,7 @@
 | 471825 | secondaires | — | — | 465030 |
 | 471826 | secondary | — | — | 80331 |
 | 471827 | seconde | — | — | 138604 |
-| 471828 | secondhand | — | — | 66208 |
+| 471828 | secondhand | — | bekas | 66208 |
 | 471829 | secondhandladen | — | — | 339283 |
 | 471830 | secondhandläden | — | — | 509685 |
 | 471831 | secondhandshop | — | — | 611632 |
@@ -12174,7 +12174,7 @@
 | 472162 | seegfrörne | — | — | 496466 |
 | 472163 | seegmüller | — | — | 502960 |
 | 472164 | seegraben | — | — | 412997 |
-| 472165 | seegras | — | — | 94134 |
+| 472165 | seegras | — | lamun | 94134 |
 | 472166 | seegrasspinnerei | — | — | 530326 |
 | 472167 | seegraswiesen | — | — | 424109 |
 | 472168 | seegrehna | — | — | 588701 |
@@ -12396,7 +12396,7 @@
 | 472384 | seelinger | — | — | 391789 |
 | 472385 | seelingstädt | — | — | 447001 |
 | 472386 | seelisberg | — | — | 200253 |
-| 472387 | seelisch | — | — | 24351 |
+| 472387 | seelisch | — | mental | 24351 |
 | 472388 | seelische | — | — | 17966 |
 | 472389 | seelischem | — | — | 189860 |
 | 472390 | seelischen | — | — | 20927 |
@@ -12750,7 +12750,7 @@
 | 472738 | segeberger | — | — | 102686 |
 | 472739 | segebergs | — | — | 611649 |
 | 472740 | segebrecht | — | — | 293648 |
-| 472741 | segel | — | — | 12300 |
+| 472741 | segel | — | layar | 12300 |
 | 472742 | segelanweisungen | — | — | 496468 |
 | 472743 | segelausbildung | — | — | 580963 |
 | 472744 | segelboot | — | — | 47397 |
@@ -12884,7 +12884,7 @@
 | 472872 | segimer | — | — | 596330 |
 | 472873 | segl | — | — | 267851 |
 | 472874 | segle | — | — | 216874 |
-| 472875 | segler | — | — | 20928 |
+| 472875 | segler | — | walet | 20928 |
 | 472876 | seglerhaus | — | — | 516573 |
 | 472877 | seglerin | — | — | 254239 |
 | 472878 | seglerinnen | — | — | 367045 |
@@ -13174,7 +13174,7 @@
 | 473162 | seich | — | — | 250918 |
 | 473163 | seiche | — | — | 271329 |
 | 473164 | seiches | — | — | 418465 |
-| 473165 | seicht | — | — | 56142 |
+| 473165 | seicht | — | dangkal | 56142 |
 | 473166 | seichte | — | — | 52057 |
 | 473167 | seichtem | — | — | 247624 |
 | 473168 | seichten | — | — | 54481 |
@@ -13185,7 +13185,7 @@
 | 473173 | seid | — | — | 798 |
 | 473174 | seid's | — | — | 172632 |
 | 473175 | seida | — | — | 402203 |
-| 473176 | seide | — | — | 14083 |
+| 473176 | seide | — | sutra | 14083 |
 | 473177 | seidel | — | — | 18273 |
 | 473178 | seidelbast | — | — | 170284 |
 | 473179 | seidelmann | — | — | 200256 |
@@ -13315,7 +13315,7 @@
 | 473303 | seif | — | — | 107295 |
 | 473304 | seifart | — | — | 371784 |
 | 473305 | seifarth | — | — | 418467 |
-| 473306 | seife | — | — | 12728 |
+| 473306 | seife | — | sabun | 12728 |
 | 473307 | seifen | — | — | 32004 |
 | 473308 | seifenblase | — | — | 73406 |
 | 473309 | seifenblasen | — | — | 48155 |
@@ -13393,7 +13393,7 @@
 | 473381 | seil | — | tali | 10688 |
 | 473382 | seilacher | — | — | 402205 |
 | 473383 | seilbagger | — | — | 483583 |
-| 473384 | seilbahn | — | — | 18274 |
+| 473384 | seilbahn | — | gondola | 18274 |
 | 473385 | seilbahnanlagen | — | — | 502969 |
 | 473386 | seilbahnbau | — | — | 516577 |
 | 473387 | seilbahnen | — | — | 55284 |
@@ -13898,7 +13898,7 @@
 | 473886 | sekret | — | — | 58761 |
 | 473887 | sekretaerin | — | — | 402210 |
 | 473888 | sekretar | — | — | 205610 |
-| 473889 | sekretariat | — | — | 21266 |
+| 473889 | sekretariat | — | sekretariat | 21266 |
 | 473890 | sekretariate | — | — | 228880 |
 | 473891 | sekretariaten | — | — | 334854 |
 | 473892 | sekretariates | — | — | 357604 |
@@ -13909,7 +13909,7 @@
 | 473897 | sekreten | — | — | 231972 |
 | 473898 | sekretes | — | — | 596342 |
 | 473899 | sekretin | — | — | 580984 |
-| 473900 | sekretion | — | — | 95551 |
+| 473900 | sekretion | — | sekresi | 95551 |
 | 473901 | sekretorische | — | — | 407532 |
 | 473902 | sekretorischen | — | — | 343785 |
 | 473903 | sekrets | — | — | 309531 |
@@ -13921,7 +13921,7 @@
 | 473909 | sekretärinnen | — | — | 59694 |
 | 473910 | sekretärs | — | — | 79153 |
 | 473911 | seks | — | — | 104226 |
-| 473912 | sekt | — | — | 11892 |
+| 473912 | sekt | — | sampanye | 11892 |
 | 473913 | sektbar | — | — | 381824 |
 | 473914 | sektchen | — | — | 267860 |
 | 473915 | sekte | — | — | 14085 |
@@ -14035,7 +14035,7 @@
 | 474023 | sekundierte | — | — | 271332 |
 | 474024 | sekundogenitur | — | — | 452954 |
 | 474025 | sekundschritten | — | — | 551550 |
-| 474026 | sekundär | — | — | 27290 |
+| 474026 | sekundär | — | sekunder | 27290 |
 | 474027 | sekundäranalyse | — | — | 544486 |
 | 474028 | sekundärbahnen | — | — | 580986 |
 | 474029 | sekundärdaten | — | — | 418477 |
@@ -14152,7 +14152,7 @@
 | 474140 | selbstaussagen | — | — | 362262 |
 | 474141 | selbstausschaltung | — | — | 509706 |
 | 474142 | selbstbau | — | — | 107297 |
-| 474143 | selbstbedienung | — | — | 63280 |
+| 474143 | selbstbedienung | — | swalayan | 63280 |
 | 474144 | selbstbedienungs | — | — | 202945 |
 | 474145 | selbstbedienungskassen | — | — | 544488 |
 | 474146 | selbstbedienungsladen | — | — | 99730 |
@@ -14951,7 +14951,7 @@
 | 474939 | selbstüberhebung | — | — | 530358 |
 | 474940 | selbstüberhöhung | — | — | 362272 |
 | 474941 | selbstüberprüfung | — | — | 458976 |
-| 474942 | selbstüberschätzung | — | — | 43220 |
+| 474942 | selbstüberschätzung | — | keangkuhan | 43220 |
 | 474943 | selbstüberwachung | — | — | 250934 |
 | 474944 | selbstüberwindung | — | — | 219820 |
 | 474945 | selbsverständlich | — | — | 429636 |
@@ -15153,7 +15153,7 @@
 | 475141 | sellentin | — | — | 603969 |
 | 475142 | seller | — | — | 72381 |
 | 475143 | sellerhausen | — | — | 274936 |
-| 475144 | sellerie | — | — | 38144 |
+| 475144 | sellerie | — | seledri | 38144 |
 | 475145 | sellering | — | — | 90193 |
 | 475146 | sellers | — | — | 83965 |
 | 475147 | selles | — | — | 502986 |
@@ -15244,7 +15244,7 @@
 | 475232 | seltsamere | — | — | 267868 |
 | 475233 | seltsameren | — | — | 509714 |
 | 475234 | seltsameres | — | — | 544500 |
-| 475235 | seltsamerweise | — | — | 30543 |
+| 475235 | seltsamerweise | — | anehnya | 30543 |
 | 475236 | seltsames | — | — | 20570 |
 | 475237 | seltsamkeit | — | — | 228887 |
 | 475238 | seltsamkeiten | — | — | 175017 |
@@ -15285,7 +15285,7 @@
 | 475273 | semang | — | — | 580999 |
 | 475274 | semantic | — | — | 102698 |
 | 475275 | semantics | — | — | 175018 |
-| 475276 | semantik | — | — | 29102 |
+| 475276 | semantik | — | semantik | 29102 |
 | 475277 | semantiken | — | — | 339300 |
 | 475278 | semantisch | — | — | 58765 |
 | 475279 | semantische | — | — | 39910 |
@@ -15547,7 +15547,7 @@
 | 475535 | senatoren | — | — | 19589 |
 | 475536 | senatorenposten | — | — | 465063 |
 | 475537 | senatorenstand | — | — | 465064 |
-| 475538 | senatorin | — | — | 32522 |
+| 475538 | senatorin | — | senator | 32522 |
 | 475539 | senatorinnen | — | — | 330528 |
 | 475540 | senatorische | — | — | 282315 |
 | 475541 | senatorischen | — | — | 179813 |
@@ -15748,7 +15748,7 @@
 | 475736 | senecura | — | — | 588751 |
 | 475737 | senefelder | — | — | 189873 |
 | 475738 | senefelderstrasse | — | — | 477334 |
-| 475739 | senegal | — | — | 25570 |
+| 475739 | senegal | — | senegal | 25570 |
 | 475740 | senegalensis | — | — | 348338 |
 | 475741 | senegalese | — | — | 99734 |
 | 475742 | senegalesen | — | — | 129184 |
@@ -15832,8 +15832,8 @@
 | 475820 | seni | — | — | 144504 |
 | 475821 | senia | — | — | 620067 |
 | 475822 | senigallia | — | — | 396906 |
-| 475823 | senil | — | — | 81478 |
-| 475824 | senile | — | — | 80340 |
+| 475823 | senil | — | pikun | 81478 |
+| 475824 | senile | — | pikun | 80340 |
 | 475825 | senilen | — | — | 87598 |
 | 475826 | seniler | — | — | 120324 |
 | 475827 | senilis | — | — | 339305 |
@@ -16080,7 +16080,7 @@
 | 476068 | sensburg | — | — | 74498 |
 | 476069 | sensburger | — | — | 620072 |
 | 476070 | sense | — | — | 16735 |
-| 476071 | sensei | — | — | 51268 |
+| 476071 | sensei | — | sensei | 51268 |
 | 476072 | senseless | — | — | 523309 |
 | 476073 | sensemann | — | — | 523310 |
 | 476074 | sensemble | — | — | 558730 |
@@ -16098,7 +16098,7 @@
 | 476086 | sensex | — | — | 396909 |
 | 476087 | senshi | — | — | 293660 |
 | 476088 | sensi | — | — | 144506 |
-| 476089 | sensibel | — | — | 16438 |
+| 476089 | sensibel | — | baper | 16438 |
 | 476090 | sensibelchen | — | — | 113642 |
 | 476091 | sensibelste | — | — | 278532 |
 | 476092 | sensibelsten | — | — | 170294 |
@@ -16244,7 +16244,7 @@
 | 476232 | seon | — | — | 152732 |
 | 476233 | seong | — | — | 121998 |
 | 476234 | seos | — | — | 260924 |
-| 476235 | seoul | — | — | 16736 |
+| 476235 | seoul | — | seoul | 16736 |
 | 476236 | seouler | — | — | 418497 |
 | 476237 | seouls | — | — | 257538 |
 | 476238 | sep | — | — | 13627 |
@@ -16253,7 +16253,7 @@
 | 476241 | sepalen | — | — | 216901 |
 | 476242 | sepang | — | — | 95556 |
 | 476243 | separable | — | — | 367071 |
-| 476244 | separat | — | — | 15388 |
+| 476244 | separat | — | memisahkan | 15388 |
 | 476245 | separata | — | — | 566228 |
 | 476246 | separatabdruck | — | — | 343806 |
 | 476247 | separatdruck | — | — | 305467 |
@@ -16733,7 +16733,7 @@
 | 476721 | serius | — | — | 509729 |
 | 476722 | serizawa | — | — | 297573 |
 | 476723 | serizit | — | — | 471366 |
-| 476724 | seriös | — | — | 12505 |
+| 476724 | seriös | — | serius | 12505 |
 | 476725 | seriöse | — | — | 15126 |
 | 476726 | seriösem | — | — | 219829 |
 | 476727 | seriösen | — | — | 19593 |
@@ -16790,7 +16790,7 @@
 | 476778 | serotina | — | — | 293664 |
 | 476779 | serotinus | — | — | 530385 |
 | 476780 | serotonergen | — | — | 537409 |
-| 476781 | serotonin | — | — | 44553 |
+| 476781 | serotonin | — | serotonin | 44553 |
 | 476782 | serotonins | — | — | 523318 |
 | 476783 | serotoninspiegel | — | — | 348342 |
 | 476784 | serotoninsyndrom | — | — | 581022 |
@@ -16865,7 +16865,7 @@
 | 476853 | sertürner | — | — | 381847 |
 | 476854 | serubbabel | — | — | 413050 |
 | 476855 | serug | — | — | 603981 |
-| 476856 | serum | — | — | 19934 |
+| 476856 | serum | — | serum | 19934 |
 | 476857 | serumalbumin | — | — | 544515 |
 | 476858 | serumkonzentration | — | — | 447045 |
 | 476859 | serumkonzentrationen | — | — | 490006 |
@@ -17042,7 +17042,7 @@
 | 477030 | serviertochter | — | — | 458991 |
 | 477031 | serviervorschlag | — | — | 134794 |
 | 477032 | servierwagen | — | — | 194949 |
-| 477033 | serviette | — | — | 52064 |
+| 477033 | serviette | — | serbet | 52064 |
 | 477034 | servietten | — | — | 41843 |
 | 477035 | serviettenknödel | — | — | 496513 |
 | 477036 | serviettenring | — | — | 537412 |
@@ -18004,7 +18004,7 @@
 | 477992 | shamir | — | — | 282326 |
 | 477993 | shamisen | — | — | 429660 |
 | 477994 | shamo | — | — | 530394 |
-| 477995 | shampoo | — | — | 19257 |
+| 477995 | shampoo | — | sampo | 19257 |
 | 477996 | shampooflasche | — | — | 603998 |
 | 477997 | shampooflaschen | — | — | 471373 |
 | 477998 | shampoonieren | — | — | 523338 |
@@ -18429,7 +18429,7 @@
 | 478417 | shields | — | — | 80343 |
 | 478418 | shiff | — | — | 413061 |
 | 478419 | shiffrin | — | — | 122008 |
-| 478420 | shift | — | — | 25174 |
+| 478420 | shift | — | shift | 25174 |
 | 478421 | shifted | — | — | 396922 |
 | 478422 | shiften | — | — | 588782 |
 | 478423 | shifter | — | — | 192415 |
@@ -18647,7 +18647,7 @@
 | 478635 | shitty | — | — | 131064 |
 | 478636 | shiu | — | — | 413067 |
 | 478637 | shiv | — | — | 244479 |
-| 478638 | shiva | — | — | 41848 |
+| 478638 | shiva | — | siwa | 41848 |
 | 478639 | shivaji | — | — | 537428 |
 | 478640 | shivas | — | — | 225938 |
 | 478641 | shiver | — | — | 238193 |
@@ -18738,7 +18738,7 @@
 | 478726 | shopify | — | — | 197591 |
 | 478727 | shoplifters | — | — | 581046 |
 | 478728 | shoppe | — | — | 200280 |
-| 478729 | shoppen | — | — | 12101 |
+| 478729 | shoppen | — | belanja | 12101 |
 | 478730 | shopper | — | — | 60577 |
 | 478731 | shopperin | — | — | 509760 |
 | 478732 | shoppern | — | — | 558755 |
@@ -19091,7 +19091,7 @@
 | 479079 | sibirica | — | — | 205629 |
 | 479080 | sibiricum | — | — | 496537 |
 | 479081 | sibiricus | — | — | 471389 |
-| 479082 | sibirien | — | — | 17318 |
+| 479082 | sibirien | — | siberia | 17318 |
 | 479083 | sibiriens | — | — | 70280 |
 | 479084 | sibirier | — | — | 496538 |
 | 479085 | sibirisch | — | — | 413073 |
@@ -19396,7 +19396,7 @@
 | 479384 | sicherheitslinie | — | — | 447068 |
 | 479385 | sicherheitslösung | — | — | 509770 |
 | 479386 | sicherheitslösungen | — | — | 177443 |
-| 479387 | sicherheitslücke | — | — | 29586 |
+| 479387 | sicherheitslücke | — | kerentanan | 29586 |
 | 479388 | sicherheitslücken | — | — | 23949 |
 | 479389 | sicherheitsmanagement | — | — | 184757 |
 | 479390 | sicherheitsmanagements | — | — | 435491 |

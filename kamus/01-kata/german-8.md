@@ -656,16 +656,16 @@
 | 140644 | enkelchen | — | — | 227308 |
 | 140645 | enkele | — | — | 540527 |
 | 140646 | enkelgeneration | — | — | 291564 |
-| 140647 | enkelin | — | — | 15507 |
+| 140647 | enkelin | — | cucu | 15507 |
 | 140648 | enkelinnen | — | — | 114415 |
-| 140649 | enkelkind | — | — | 55699 |
+| 140649 | enkelkind | — | cucu | 55699 |
 | 140650 | enkelkinder | — | — | 28437 |
 | 140651 | enkelkindern | — | — | 69722 |
 | 140652 | enkelkindes | — | — | 269451 |
 | 140653 | enkelmann | — | — | 204137 |
 | 140654 | enkeln | — | — | 32785 |
 | 140655 | enkels | — | — | 57436 |
-| 140656 | enkelsohn | — | — | 83318 |
+| 140656 | enkelsohn | — | cucu | 83318 |
 | 140657 | enkelsohnes | — | — | 562084 |
 | 140658 | enkelsöhne | — | — | 259090 |
 | 140659 | enkeltochter | — | — | 63737 |
@@ -899,7 +899,7 @@
 | 140887 | entamoeba | — | — | 426634 |
 | 140888 | entangled | — | — | 505974 |
 | 140889 | entarten | — | — | 209684 |
-| 140890 | entartet | — | — | 54854 |
+| 140890 | entartet | — | bajingan | 54854 |
 | 140891 | entartete | — | — | 46289 |
 | 140892 | entarteten | — | — | 92135 |
 | 140893 | entarteter | — | — | 121103 |
@@ -934,7 +934,7 @@
 | 140922 | entbieten | — | — | 252444 |
 | 140923 | entbietet | — | — | 284048 |
 | 140924 | entbinde | — | — | 221204 |
-| 140925 | entbinden | — | — | 47758 |
+| 140925 | entbinden | — | kelahiran | 47758 |
 | 140926 | entbindet | — | — | 63738 |
 | 140927 | entbindung | — | — | 36077 |
 | 140928 | entbindungen | — | — | 137632 |
@@ -977,7 +977,7 @@
 | 140965 | entbündelung | — | — | 519663 |
 | 140966 | entbürokratisieren | — | — | 562087 |
 | 140967 | entbürokratisierung | — | — | 183384 |
-| 140968 | entchen | — | — | 79718 |
+| 140968 | entchen | — | itik | 79718 |
 | 140969 | entchristlichung | — | — | 421023 |
 | 140970 | entd | — | — | 455692 |
 | 140971 | entdeck | — | — | 272976 |
@@ -988,7 +988,7 @@
 | 140976 | entdeckenden | — | — | 259095 |
 | 140977 | entdeckendes | — | — | 319731 |
 | 140978 | entdeckens | — | — | 303297 |
-| 140979 | entdecker | — | — | 20419 |
+| 140979 | entdecker | — | penjelajah | 20419 |
 | 140980 | entdeckerdrang | — | — | 569530 |
 | 140981 | entdeckerfreude | — | — | 252446 |
 | 140982 | entdeckergeist | — | — | 323904 |
@@ -1013,7 +1013,7 @@
 | 141001 | entdeckungsfahrten | — | — | 215361 |
 | 141002 | entdeckungsgeschichte | — | — | 212473 |
 | 141003 | entdeckungslust | — | — | 592237 |
-| 141004 | entdeckungsreise | — | — | 42165 |
+| 141004 | entdeckungsreise | — | eksplorasi | 42165 |
 | 141005 | entdeckungsreisen | — | — | 106509 |
 | 141006 | entdeckungsreisende | — | — | 599797 |
 | 141007 | entdeckungsreisenden | — | — | 467870 |
@@ -1287,7 +1287,7 @@
 | 141275 | entfärbung | — | — | 295478 |
 | 141276 | entführ | — | — | 480137 |
 | 141277 | entführe | — | — | 135682 |
-| 141278 | entführen | — | — | 17807 |
+| 141278 | entführen | — | menculik | 17807 |
 | 141279 | entführer | — | — | 28879 |
 | 141280 | entführerin | — | — | 467872 |
 | 141281 | entführern | — | — | 90803 |
@@ -1369,7 +1369,7 @@
 | 141357 | entgegenkamen | — | — | 198775 |
 | 141358 | entgegenkomme | — | — | 303301 |
 | 141359 | entgegenkommen | — | — | 20093 |
-| 141360 | entgegenkommend | — | — | 69726 |
+| 141360 | entgegenkommend | — | patuh | 69726 |
 | 141361 | entgegenkommende | — | — | 82084 |
 | 141362 | entgegenkommendem | — | — | 599800 |
 | 141363 | entgegenkommenden | — | — | 52467 |
@@ -1433,7 +1433,7 @@
 | 141421 | entgegenwerfen | — | — | 355174 |
 | 141422 | entgegenwirft | — | — | 499501 |
 | 141423 | entgegenwirke | — | — | 540533 |
-| 141424 | entgegenwirken | — | — | 25780 |
+| 141424 | entgegenwirken | — | menentang | 25780 |
 | 141425 | entgegenwirkende | — | — | 480138 |
 | 141426 | entgegenwirkenden | — | — | 592242 |
 | 141427 | entgegenwirkt | — | — | 89523 |
@@ -1455,11 +1455,11 @@
 | 141443 | entgegenzutreten | — | — | 40828 |
 | 141444 | entgegenzuwirken | — | — | 20745 |
 | 141445 | entgegne | — | — | 245913 |
-| 141446 | entgegnen | — | — | 53293 |
+| 141446 | entgegnen | — | loket | 53293 |
 | 141447 | entgegnet | — | — | 36642 |
 | 141448 | entgegnete | — | — | 25391 |
 | 141449 | entgegneten | — | — | 242770 |
-| 141450 | entgegnung | — | — | 85736 |
+| 141450 | entgegnung | — | jawaban | 85736 |
 | 141451 | entgegnungen | — | — | 276592 |
 | 141452 | entgehe | — | — | 183386 |
 | 141453 | entgehen | — | kabur | 6994 |
@@ -1509,7 +1509,7 @@
 | 141497 | entgiftende | — | — | 336870 |
 | 141498 | entgiftenden | — | — | 526380 |
 | 141499 | entgiftet | — | — | 128180 |
-| 141500 | entgiftung | — | — | 56540 |
+| 141500 | entgiftung | — | detoksifikasi | 56540 |
 | 141501 | entgiftungs | — | — | 480140 |
 | 141502 | entgiftungsfunktion | — | — | 615400 |
 | 141503 | entging | — | — | 31755 |
@@ -1603,7 +1603,7 @@
 | 141591 | enthusiasmus | — | — | 22584 |
 | 141592 | enthusiast | — | — | 78552 |
 | 141593 | enthusiasten | — | — | 44865 |
-| 141594 | enthusiastisch | — | — | 42167 |
+| 141594 | enthusiastisch | — | antusias | 42167 |
 | 141595 | enthusiastische | — | — | 112794 |
 | 141596 | enthusiastischem | — | — | 505979 |
 | 141597 | enthusiastischen | — | — | 108045 |
@@ -1814,7 +1814,7 @@
 | 141802 | entlastete | — | — | 109641 |
 | 141803 | entlasteten | — | — | 166873 |
 | 141804 | entlasteter | — | — | 540537 |
-| 141805 | entlastung | — | — | 10787 |
+| 141805 | entlastung | — | rehabilitasi | 10787 |
 | 141806 | entlastungen | — | — | 71829 |
 | 141807 | entlastungs | — | — | 276594 |
 | 141808 | entlastungsangebote | — | — | 540538 |
@@ -1845,13 +1845,13 @@
 | 141833 | entlebuch | — | — | 135685 |
 | 141834 | entlebucher | — | — | 276595 |
 | 141835 | entledige | — | — | 315494 |
-| 141836 | entledigen | — | — | 38422 |
+| 141836 | entledigen | — | parit | 38422 |
 | 141837 | entledigt | — | — | 53295 |
 | 141838 | entledigte | — | — | 117723 |
 | 141839 | entledigten | — | — | 209688 |
 | 141840 | entledigung | — | — | 599807 |
 | 141841 | entleere | — | — | 409975 |
-| 141842 | entleeren | — | — | 44224 |
+| 141842 | entleeren | — | kosong | 44224 |
 | 141843 | entleert | — | — | 40830 |
 | 141844 | entleerte | — | — | 151607 |
 | 141845 | entleerten | — | — | 178516 |
@@ -1881,7 +1881,7 @@
 | 141869 | entleiher | — | — | 157967 |
 | 141870 | entleihers | — | — | 480144 |
 | 141871 | entleihungen | — | — | 212479 |
-| 141872 | entlein | — | — | 86917 |
+| 141872 | entlein | — | itik | 86917 |
 | 141873 | entlich | — | — | 117724 |
 | 141874 | entlieben | — | — | 461732 |
 | 141875 | entlief | — | — | 432296 |
@@ -2073,7 +2073,7 @@
 | 142061 | entreissen | — | — | 35464 |
 | 142062 | entreisst | — | — | 77389 |
 | 142063 | entremont | — | — | 336879 |
-| 142064 | entrepreneur | — | — | 71830 |
+| 142064 | entrepreneur | — | wirausaha | 71830 |
 | 142065 | entrepreneure | — | — | 227311 |
 | 142066 | entrepreneuren | — | — | 547871 |
 | 142067 | entrepreneurial | — | — | 193544 |
@@ -2775,7 +2775,7 @@
 | 142763 | entsteinen | — | — | 467885 |
 | 142764 | entsteint | — | — | 461739 |
 | 142765 | entsteinte | — | — | 554825 |
-| 142766 | entstellen | — | — | 78554 |
+| 142766 | entstellen | — | parut | 78554 |
 | 142767 | entstellend | — | — | 421035 |
 | 142768 | entstellende | — | — | 291577 |
 | 142769 | entstellenden | — | — | 319739 |
@@ -2811,7 +2811,7 @@
 | 142799 | enttabuisierung | — | — | 221215 |
 | 142800 | enttaeuscht | — | — | 233389 |
 | 142801 | enttaeuschung | — | — | 592251 |
-| 142802 | enttarnen | — | — | 69728 |
+| 142802 | enttarnen | — | papar | 69728 |
 | 142803 | enttarnt | — | — | 28880 |
 | 142804 | enttarnte | — | — | 183394 |
 | 142805 | enttarnten | — | — | 272982 |
@@ -2879,7 +2879,7 @@
 | 142867 | entweihten | — | — | 280260 |
 | 142868 | entweihung | — | — | 145483 |
 | 142869 | entweltlichung | — | — | 369236 |
-| 142870 | entwenden | — | — | 59207 |
+| 142870 | entwenden | — | mencuri | 59207 |
 | 142871 | entwendet | — | — | 17808 |
 | 142872 | entwendete | — | — | 71831 |
 | 142873 | entwendeten | — | — | 63741 |
@@ -3396,7 +3396,7 @@
 | 143384 | entzugssymptomen | — | — | 554839 |
 | 143385 | entzugssyndrom | — | — | 455705 |
 | 143386 | entzugstherapie | — | — | 505997 |
-| 143387 | entzwei | — | — | 59209 |
+| 143387 | entzwei | — | terlepas | 59209 |
 | 143388 | entzweien | — | — | 103459 |
 | 143389 | entzweigerissen | — | — | 569561 |
 | 143390 | entzweireissen | — | — | 576923 |
@@ -3406,7 +3406,7 @@
 | 143394 | entzweiung | — | — | 196177 |
 | 143395 | entzöge | — | — | 547886 |
 | 143396 | entzögen | — | — | 384088 |
-| 143397 | entzücken | — | — | 45563 |
+| 143397 | entzücken | — | mempesona | 45563 |
 | 143398 | entzückend | — | — | 54863 |
 | 143399 | entzückende | — | — | 56544 |
 | 143400 | entzückenden | — | — | 75039 |
@@ -3427,7 +3427,7 @@
 | 143415 | entzündbarer | — | — | 328168 |
 | 143416 | entzündbares | — | — | 474064 |
 | 143417 | entzünde | — | — | 196178 |
-| 143418 | entzünden | — | — | 27970 |
+| 143418 | entzünden | — | membakar | 27970 |
 | 143419 | entzündet | — | — | 16589 |
 | 143420 | entzündete | — | — | 34358 |
 | 143421 | entzündetem | — | — | 584520 |
@@ -3567,7 +3567,7 @@
 | 143555 | enzyklika | — | — | 66692 |
 | 143556 | enzykliken | — | — | 280266 |
 | 143557 | enzyklopaedie | — | — | 607522 |
-| 143558 | enzyklopädie | — | — | 23368 |
+| 143558 | enzyklopädie | — | ensiklopedia | 23368 |
 | 143559 | enzyklopädien | — | — | 100406 |
 | 143560 | enzyklopädisch | — | — | 280267 |
 | 143561 | enzyklopädische | — | — | 180909 |
@@ -3577,7 +3577,7 @@
 | 143565 | enzyklopädisches | — | — | 183397 |
 | 143566 | enzyklopädist | — | — | 512825 |
 | 143567 | enzyklopädisten | — | — | 218300 |
-| 143568 | enzym | — | — | 27971 |
+| 143568 | enzym | — | enzim | 27971 |
 | 143569 | enzymaktivität | — | — | 204150 |
 | 143570 | enzymaktivitäten | — | — | 562113 |
 | 143571 | enzymatic | — | — | 526396 |
@@ -4278,7 +4278,7 @@
 | 144266 | erbauend | — | — | 364457 |
 | 144267 | erbauende | — | — | 374099 |
 | 144268 | erbauenden | — | — | 389118 |
-| 144269 | erbauer | — | — | 32791 |
+| 144269 | erbauer | — | pembangun | 32791 |
 | 144270 | erbauerin | — | — | 438156 |
 | 144271 | erbauern | — | — | 178531 |
 | 144272 | erbauers | — | — | 131917 |
@@ -4409,7 +4409,7 @@
 | 144397 | erbhöfe | — | — | 323924 |
 | 144398 | erbieten | — | — | 394183 |
 | 144399 | erbil | — | — | 75042 |
-| 144400 | erbin | — | — | 29826 |
+| 144400 | erbin | — | pewaris | 29826 |
 | 144401 | erbinformation | — | — | 164558 |
 | 144402 | erbinformationen | — | — | 245933 |
 | 144403 | erbinnen | — | — | 196184 |
@@ -4417,7 +4417,7 @@
 | 144405 | erbitte | — | — | 62819 |
 | 144406 | erbitten | — | — | 38427 |
 | 144407 | erbittern | — | — | 415528 |
-| 144408 | erbittert | — | — | 51647 |
+| 144408 | erbittert | — | pahit | 51647 |
 | 144409 | erbitterte | — | — | 55705 |
 | 144410 | erbittertem | — | — | 245934 |
 | 144411 | erbitterten | — | — | 34361 |
@@ -4437,7 +4437,7 @@
 | 144425 | erbland | — | — | 311394 |
 | 144426 | erblande | — | — | 160120 |
 | 144427 | erblanden | — | — | 224296 |
-| 144428 | erblassen | — | — | 97554 |
+| 144428 | erblassen | — | pucat | 97554 |
 | 144429 | erblasser | — | — | 57444 |
 | 144430 | erblasserin | — | — | 249177 |
 | 144431 | erblassern | — | — | 607539 |
@@ -4950,7 +4950,7 @@
 | 144938 | erdkröten | — | — | 233399 |
 | 144939 | erdkrümmung | — | — | 178535 |
 | 144940 | erdkugel | — | — | 89530 |
-| 144941 | erdkunde | — | — | 28440 |
+| 144941 | erdkunde | — | geografi | 28440 |
 | 144942 | erdkundelehrer | — | — | 236576 |
 | 144943 | erdkundeunterricht | — | — | 164560 |
 | 144944 | erdkundliches | — | — | 512845 |
@@ -5015,7 +5015,7 @@
 | 145003 | erdnüsse | — | — | 36648 |
 | 145004 | erdnüssen | — | — | 70788 |
 | 145005 | erdo | — | — | 71833 |
-| 145006 | erdoberfläche | — | — | 22585 |
+| 145006 | erdoberfläche | — | lantai | 22585 |
 | 145007 | erdoel | — | — | 399395 |
 | 145008 | erdofans | — | — | 547902 |
 | 145009 | erdofen | — | — | 486545 |
@@ -5046,7 +5046,7 @@
 | 145034 | erdraum | — | — | 432328 |
 | 145035 | erdre | — | — | 526418 |
 | 145036 | erdregionen | — | — | 607544 |
-| 145037 | erdreich | — | — | 24946 |
+| 145037 | erdreich | — | tanah | 24946 |
 | 145038 | erdreiches | — | — | 299408 |
 | 145039 | erdreichs | — | — | 185941 |
 | 145040 | erdreiste | — | — | 592280 |
@@ -5302,7 +5302,7 @@
 | 145290 | erem | — | — | 576953 |
 | 145291 | eremenko | — | — | 415534 |
 | 145292 | eremias | — | — | 461761 |
-| 145293 | eremit | — | — | 76208 |
+| 145293 | eremit | — | resi | 76208 |
 | 145294 | eremita | — | — | 273000 |
 | 145295 | eremitage | — | — | 82092 |
 | 145296 | eremiten | — | — | 71835 |
@@ -6270,7 +6270,7 @@
 | 146258 | erheitert | — | — | 76211 |
 | 146259 | erheiterte | — | — | 212501 |
 | 146260 | erheiterten | — | — | 341361 |
-| 146261 | erheiterung | — | — | 60130 |
+| 146261 | erheiterung | — | hiburan | 60130 |
 | 146262 | erhelle | — | — | 276619 |
 | 146263 | erhellen | — | — | 42176 |
 | 146264 | erhellend | — | — | 66695 |
@@ -6415,7 +6415,7 @@
 | 146403 | erhältst | — | — | 30310 |
 | 146404 | erhäng | — | — | 492998 |
 | 146405 | erhänge | — | — | 291598 |
-| 146406 | erhängen | — | — | 42854 |
+| 146406 | erhängen | — | leher | 42854 |
 | 146407 | erhängt | — | — | 32264 |
 | 146408 | erhängte | — | — | 97561 |
 | 146409 | erhängten | — | — | 218314 |
@@ -6709,7 +6709,7 @@
 | 146697 | erkennst | — | — | 16882 |
 | 146698 | erkennt | — | — | 2680 |
 | 146699 | erkenntis | — | — | 526443 |
-| 146700 | erkenntlich | — | — | 46295 |
+| 146700 | erkenntlich | — | bersyukur | 46295 |
 | 146701 | erkenntlichkeit | — | — | 355214 |
 | 146702 | erkenntnis | — | — | 4228 |
 | 146703 | erkenntnise | — | — | 576963 |
@@ -7398,14 +7398,14 @@
 | 147386 | erläutert | — | — | 5219 |
 | 147387 | erläuterte | — | — | 19435 |
 | 147388 | erläuterten | — | — | 44872 |
-| 147389 | erläuterung | — | — | 18445 |
+| 147389 | erläuterung | — | penjelasan | 18445 |
 | 147390 | erläuterungen | — | — | 13058 |
 | 147391 | erläuterungsbericht | — | — | 291603 |
 | 147392 | erläuterungstafeln | — | — | 615474 |
 | 147393 | erläuterungstext | — | — | 449881 |
-| 147394 | erlös | — | — | 17466 |
+| 147394 | erlös | — | pendapatan | 17466 |
 | 147395 | erlösche | — | — | 303347 |
-| 147396 | erlöschen | — | — | 32795 |
+| 147396 | erlöschen | — | kedaluwarsa | 32795 |
 | 147397 | erlöschens | — | — | 350484 |
 | 147398 | erlöscht | — | — | 291604 |
 | 147399 | erlöse | — | — | 20099 |
@@ -7415,7 +7415,7 @@
 | 147403 | erlösenden | — | — | 96231 |
 | 147404 | erlösender | — | — | 364478 |
 | 147405 | erlösendes | — | — | 359755 |
-| 147406 | erlöser | — | — | 23768 |
+| 147406 | erlöser | — | juruselamat | 23768 |
 | 147407 | erlöserin | — | — | 249192 |
 | 147408 | erlöserkirche | — | — | 73934 |
 | 147409 | erlösers | — | — | 63748 |
@@ -7443,7 +7443,7 @@
 | 147431 | ermahnt | — | — | 29831 |
 | 147432 | ermahnte | — | — | 63749 |
 | 147433 | ermahnten | — | — | 259131 |
-| 147434 | ermahnung | — | — | 49325 |
+| 147434 | ermahnung | — | teguran | 49325 |
 | 147435 | ermahnungen | — | — | 78564 |
 | 147436 | ermakova | — | — | 599875 |
 | 147437 | erman | — | — | 117743 |
@@ -7593,7 +7593,7 @@
 | 147581 | ermoeglicht | — | — | 394215 |
 | 147582 | ermoglicht | — | — | 276632 |
 | 147583 | ermorde | — | — | 287861 |
-| 147584 | ermorden | — | — | 16593 |
+| 147584 | ermorden | — | membunuh | 16593 |
 | 147585 | ermordert | — | — | 239625 |
 | 147586 | ermordest | — | — | 562167 |
 | 147587 | ermordet | — | — | 4312 |
@@ -7601,7 +7601,7 @@
 | 147589 | ermordeten | — | — | 16033 |
 | 147590 | ermordeter | — | — | 101938 |
 | 147591 | ermordetes | — | — | 540596 |
-| 147592 | ermordung | — | — | 10604 |
+| 147592 | ermordung | — | membunuh | 10604 |
 | 147593 | ermordungen | — | — | 171424 |
 | 147594 | ermotti | — | — | 461788 |
 | 147595 | ermreuth | — | — | 284082 |
@@ -7635,7 +7635,7 @@
 | 147623 | ermutigung | — | — | 41511 |
 | 147624 | ermutigungen | — | — | 255865 |
 | 147625 | ermächtige | — | — | 221241 |
-| 147626 | ermächtigen | — | — | 93430 |
+| 147626 | ermächtigen | — | mandat | 93430 |
 | 147627 | ermächtigt | — | — | 29343 |
 | 147628 | ermächtigte | — | — | 98973 |
 | 147629 | ermächtigten | — | — | 151623 |
@@ -7671,7 +7671,7 @@
 | 147659 | ermöglichung | — | — | 68676 |
 | 147660 | ermüdbarkeit | — | — | 328185 |
 | 147661 | ermüde | — | — | 328186 |
-| 147662 | ermüden | — | — | 72905 |
+| 147662 | ermüden | — | kelelahan | 72905 |
 | 147663 | ermüdend | — | — | 37849 |
 | 147664 | ermüdende | — | — | 164574 |
 | 147665 | ermüdenden | — | — | 153723 |
@@ -7680,7 +7680,7 @@
 | 147668 | ermüdet | — | — | 60996 |
 | 147669 | ermüdete | — | — | 245948 |
 | 147670 | ermüdeten | — | — | 242791 |
-| 147671 | ermüdung | — | — | 54075 |
+| 147671 | ermüdung | — | kelelahan | 54075 |
 | 147672 | ermüdungs | — | — | 499558 |
 | 147673 | ermüdungsbruch | — | — | 224307 |
 | 147674 | ermüdungserscheinungen | — | — | 104952 |
@@ -7788,7 +7788,7 @@
 | 147776 | erniedrigten | — | — | 145497 |
 | 147777 | erniedrigter | — | — | 299423 |
 | 147778 | erniedrigtes | — | — | 404663 |
-| 147779 | erniedrigung | — | — | 37220 |
+| 147779 | erniedrigung | — | penghinaan | 37220 |
 | 147780 | erniedrigungen | — | — | 124637 |
 | 147781 | ernies | — | — | 480203 |
 | 147782 | ernis | — | — | 584565 |
@@ -7900,7 +7900,7 @@
 | 147888 | erntemenge | — | — | 155857 |
 | 147889 | erntemengen | — | — | 224308 |
 | 147890 | erntemethoden | — | — | 599879 |
-| 147891 | ernten | — | — | 11790 |
+| 147891 | ernten | — | panen | 11790 |
 | 147892 | erntenden | — | — | 540600 |
 | 147893 | ernter | — | — | 426686 |
 | 147894 | erntereif | — | — | 245950 |
@@ -8146,7 +8146,7 @@
 | 148134 | erotikthriller | — | — | 512877 |
 | 148135 | erotikum | — | — | 291610 |
 | 148136 | erotique | — | — | 493015 |
-| 148137 | erotisch | — | — | 27530 |
+| 148137 | erotisch | — | erotis | 27530 |
 | 148138 | erotische | — | — | 12846 |
 | 148139 | erotischem | — | — | 206966 |
 | 148140 | erotischen | — | — | 24545 |
@@ -8182,7 +8182,7 @@
 | 148170 | erpressbar | — | — | 68679 |
 | 148171 | erpressbarkeit | — | — | 262489 |
 | 148172 | erpresse | — | — | 404671 |
-| 148173 | erpressen | — | — | 21093 |
+| 148173 | erpressen | — | pemerasan | 21093 |
 | 148174 | erpresser | — | — | 37850 |
 | 148175 | erpresserbrief | — | — | 164576 |
 | 148176 | erpresserbriefe | — | — | 421082 |
@@ -8197,7 +8197,7 @@
 | 148185 | erpresst | — | — | 20424 |
 | 148186 | erpresste | — | — | 101941 |
 | 148187 | erpressten | — | — | 119445 |
-| 148188 | erpressung | — | — | 14997 |
+| 148188 | erpressung | — | pemerasan | 14997 |
 | 148189 | erpressungen | — | — | 88238 |
 | 148190 | erpressungs | — | — | 249198 |
 | 148191 | erpressungsfall | — | — | 493016 |
@@ -8247,7 +8247,7 @@
 | 148235 | errat | — | — | 506056 |
 | 148236 | errata | — | — | 169153 |
 | 148237 | errate | — | — | 135701 |
-| 148238 | erraten | — | — | 15510 |
+| 148238 | erraten | — | menebak | 15510 |
 | 148239 | erratenden | — | — | 486565 |
 | 148240 | erratet | — | — | 180927 |
 | 148241 | errathen | — | — | 449883 |
@@ -8562,7 +8562,7 @@
 | 148550 | ersatzschlüssel | — | — | 109651 |
 | 148551 | ersatzschule | — | — | 276636 |
 | 148552 | ersatzschulen | — | — | 303351 |
-| 148553 | ersatzspieler | — | — | 55709 |
+| 148553 | ersatzspieler | — | pengganti | 55709 |
 | 148554 | ersatzspielerin | — | — | 265944 |
 | 148555 | ersatzspielerinnen | — | — | 533624 |
 | 148556 | ersatzspielern | — | — | 323952 |
@@ -8630,7 +8630,7 @@
 | 148618 | erschaffers | — | — | 399415 |
 | 148619 | erschaffst | — | — | 259138 |
 | 148620 | erschafft | — | — | 32266 |
-| 148621 | erschaffung | — | — | 35479 |
+| 148621 | erschaffung | — | penciptaan | 35479 |
 | 148622 | erschallen | — | — | 98975 |
 | 148623 | erschallet | — | — | 438191 |
 | 148624 | erschallt | — | — | 92166 |
@@ -8809,7 +8809,7 @@
 | 148797 | erschrickst | — | — | 394225 |
 | 148798 | erschrickt | — | — | 49327 |
 | 148799 | erschrieben | — | — | 592327 |
-| 148800 | erschrocken | — | — | 13506 |
+| 148800 | erschrocken | — | kaget | 13506 |
 | 148801 | erschrockene | — | — | 183412 |
 | 148802 | erschrockenen | — | — | 188516 |
 | 148803 | erschrockener | — | — | 295524 |
@@ -8862,7 +8862,7 @@
 | 148850 | erschöpften | — | — | 67668 |
 | 148851 | erschöpfter | — | — | 173765 |
 | 148852 | erschöpftes | — | — | 299427 |
-| 148853 | erschöpfung | — | — | 17468 |
+| 148853 | erschöpfung | — | kelelahan | 17468 |
 | 148854 | erschöpfungs | — | — | 512885 |
 | 148855 | erschöpfungsdepression | — | — | 547936 |
 | 148856 | erschöpfungsgrundsatz | — | — | 455760 |
@@ -8956,7 +8956,7 @@
 | 148944 | ersparnisbildung | — | — | 519724 |
 | 148945 | ersparnisgründen | — | — | 576985 |
 | 148946 | ersparniss | — | — | 461803 |
-| 148947 | ersparnisse | — | — | 22966 |
+| 148947 | ersparnisse | — | tabungan | 22966 |
 | 148948 | ersparnissen | — | — | 72908 |
 | 148949 | ersparst | — | — | 131931 |
 | 148950 | erspart | — | — | 8655 |
@@ -9064,7 +9064,7 @@
 | 149052 | erstaunlichem | — | — | 185960 |
 | 149053 | erstaunlichen | — | — | 27531 |
 | 149054 | erstaunlicher | — | — | 28888 |
-| 149055 | erstaunlicherweise | — | — | 29345 |
+| 149055 | erstaunlicherweise | — | kejutan | 29345 |
 | 149056 | erstaunliches | — | — | 41514 |
 | 149057 | erstaunlichste | — | — | 141513 |
 | 149058 | erstaunlichsten | — | — | 112810 |
@@ -9116,9 +9116,9 @@
 | 149104 | erstdrucken | — | — | 443970 |
 | 149105 | erstdrucks | — | — | 303354 |
 | 149106 | erste | — | — | 240 |
-| 149107 | erstechen | — | — | 84555 |
+| 149107 | erstechen | — | tikam | 84555 |
 | 149108 | erstehe | — | — | 315546 |
-| 149109 | erstehen | — | — | 34932 |
+| 149109 | erstehen | — | pembelian | 34932 |
 | 149110 | ersteher | — | — | 364488 |
 | 149111 | erstehilfe | — | — | 526475 |
 | 149112 | erstehn | — | — | 540613 |
@@ -9171,11 +9171,11 @@
 | 149159 | erstentwurf | — | — | 345915 |
 | 149160 | erster | — | — | 719 |
 | 149161 | ersterben | — | — | 341375 |
-| 149162 | erstere | — | — | 21094 |
+| 149162 | erstere | — | terdahulu | 21094 |
 | 149163 | ersterem | — | — | 42858 |
 | 149164 | ersteren | — | — | 36655 |
-| 149165 | ersterer | — | — | 41515 |
-| 149166 | ersteres | — | — | 21455 |
+| 149165 | ersterer | — | terdahulu | 41515 |
+| 149166 | ersteres | — | terdahulu | 21455 |
 | 149167 | ersterfassung | — | — | 584582 |
 | 149168 | erstern | — | — | 252491 |
 | 149169 | ersters | — | — | 599892 |
@@ -9215,7 +9215,7 @@
 | 149203 | ersticht | — | — | 65713 |
 | 149204 | erstick | — | — | 147481 |
 | 149205 | ersticke | — | — | 72909 |
-| 149206 | ersticken | — | — | 14999 |
+| 149206 | ersticken | — | lembap | 14999 |
 | 149207 | erstickend | — | — | 201537 |
 | 149208 | erstickende | — | — | 242799 |
 | 149209 | erstickenden | — | — | 224313 |
@@ -9249,7 +9249,7 @@
 | 149237 | erstinvestition | — | — | 576990 |
 | 149238 | erstirbt | — | — | 198810 |
 | 149239 | erstis | — | — | 178544 |
-| 149240 | erstklassig | — | — | 27078 |
+| 149240 | erstklassig | — | berkualitas | 27078 |
 | 149241 | erstklassige | — | — | 25789 |
 | 149242 | erstklassigem | — | — | 185961 |
 | 149243 | erstklassigen | — | — | 33834 |
@@ -9347,7 +9347,7 @@
 | 149335 | erstrebe | — | — | 399421 |
 | 149336 | erstreben | — | — | 155860 |
 | 149337 | erstrebende | — | — | 533633 |
-| 149338 | erstrebenswert | — | — | 36084 |
+| 149338 | erstrebenswert | — | sepadan | 36084 |
 | 149339 | erstrebenswerte | — | — | 104958 |
 | 149340 | erstrebenswerten | — | — | 218328 |
 | 149341 | erstrebenswerter | — | — | 166895 |
@@ -9435,7 +9435,7 @@
 | 149423 | erstürmung | — | — | 51659 |
 | 149424 | ersuch | — | — | 239632 |
 | 149425 | ersuche | — | — | 68686 |
-| 149426 | ersuchen | — | — | 27532 |
+| 149426 | ersuchen | — | minta | 27532 |
 | 149427 | ersuchenden | — | — | 345917 |
 | 149428 | ersuchens | — | — | 295525 |
 | 149429 | ersucht | — | — | 37223 |
@@ -9562,7 +9562,7 @@
 | 149550 | ertrank | — | — | 51660 |
 | 149551 | ertranken | — | — | 68687 |
 | 149552 | ertrinke | — | — | 89543 |
-| 149553 | ertrinken | — | — | 13508 |
+| 149553 | ertrinken | — | menenggelamkan | 13508 |
 | 149554 | ertrinkende | — | — | 133809 |
 | 149555 | ertrinkenden | — | — | 108068 |
 | 149556 | ertrinkender | — | — | 242801 |
@@ -9592,7 +9592,7 @@
 | 149580 | erträgt | — | — | 30312 |
 | 149581 | ertränk | — | — | 364490 |
 | 149582 | ertränke | — | — | 176133 |
-| 149583 | ertränken | — | — | 47772 |
+| 149583 | ertränken | — | tenggelam | 47772 |
 | 149584 | ertränkt | — | — | 49328 |
 | 149585 | ertränkte | — | — | 180930 |
 | 149586 | ertränkten | — | — | 259144 |
@@ -9639,7 +9639,7 @@
 | 149627 | eruierung | — | — | 493026 |
 | 149628 | erung | — | — | 242802 |
 | 149629 | erungen | — | — | 443974 |
-| 149630 | eruption | — | — | 43570 |
+| 149630 | eruption | — | erupsi | 43570 |
 | 149631 | eruptionen | — | — | 62829 |
 | 149632 | eruptions | — | — | 432377 |
 | 149633 | eruptiv | — | — | 284093 |
@@ -9675,7 +9675,7 @@
 | 149663 | erwachsene | — | dewasa | 3092 |
 | 149664 | erwachsenem | — | — | 130070 |
 | 149665 | erwachsenen | — | — | 3627 |
-| 149666 | erwachsenenalter | — | — | 29834 |
+| 149666 | erwachsenenalter | — | dewasa | 29834 |
 | 149667 | erwachsenenalters | — | — | 287870 |
 | 149668 | erwachsenenarbeit | — | — | 607586 |
 | 149669 | erwachsenenbereich | — | — | 137664 |
@@ -9706,7 +9706,7 @@
 | 149694 | erwachsenenunterhaltung | — | — | 404686 |
 | 149695 | erwachsenenwelt | — | — | 122870 |
 | 149696 | erwachsenenwindeln | — | — | 607589 |
-| 149697 | erwachsener | — | — | 10792 |
+| 149697 | erwachsener | — | dewasa | 10792 |
 | 149698 | erwachsenere | — | — | 291618 |
 | 149699 | erwachseneren | — | — | 404687 |
 | 149700 | erwachsenes | — | — | 79738 |
@@ -9967,7 +9967,7 @@
 | 149955 | erwerbung | — | — | 89544 |
 | 149956 | erwerbungen | — | — | 88243 |
 | 149957 | erwidere | — | — | 106530 |
-| 149958 | erwidern | — | — | 30313 |
+| 149958 | erwidern | — | jawab | 30313 |
 | 149959 | erwidernd | — | — | 499579 |
 | 149960 | erwiderst | — | — | 512897 |
 | 149961 | erwidert | — | — | 24954 |
@@ -10057,7 +10057,7 @@
 | 150045 | erwähne | — | — | 24955 |
 | 150046 | erwähnen | — | menyebut | 4567 |
 | 150047 | erwähnens | — | — | 554909 |
-| 150048 | erwähnenswert | — | — | 21819 |
+| 150048 | erwähnenswert | — | terkenal | 21819 |
 | 150049 | erwähnenswerte | — | — | 108069 |
 | 150050 | erwähnenswerten | — | — | 169158 |
 | 150051 | erwähnenswerter | — | — | 323958 |
@@ -10100,7 +10100,7 @@
 | 150088 | erwünschtheit | — | — | 224317 |
 | 150089 | erwürfeln | — | — | 584595 |
 | 150090 | erwürge | — | — | 139553 |
-| 150091 | erwürgen | — | — | 57455 |
+| 150091 | erwürgen | — | mencekik | 57455 |
 | 150092 | erwürgt | — | — | 42180 |
 | 150093 | erwürgte | — | — | 157992 |
 | 150094 | erwürgten | — | — | 273026 |
@@ -10133,7 +10133,7 @@
 | 150121 | erythrozyten | — | — | 69742 |
 | 150122 | erythrozytenkonzentrat | — | — | 533639 |
 | 150123 | eryx | — | — | 332546 |
-| 150124 | erz | — | — | 23374 |
+| 150124 | erz | — | bijih | 23374 |
 | 150125 | erza | — | — | 262499 |
 | 150126 | erzabbau | — | — | 299434 |
 | 150127 | erzabt | — | — | 164585 |
@@ -10206,7 +10206,7 @@
 | 150194 | erzeugendensystem | — | — | 584599 |
 | 150195 | erzeugender | — | — | 374149 |
 | 150196 | erzeugendes | — | — | 455769 |
-| 150197 | erzeuger | — | — | 24138 |
+| 150197 | erzeuger | — | pabrikan | 24138 |
 | 150198 | erzeugerbetriebe | — | — | 615512 |
 | 150199 | erzeugergemeinschaft | — | — | 215392 |
 | 150200 | erzeugergemeinschaften | — | — | 299435 |
@@ -10328,7 +10328,7 @@
 | 150316 | erziehungsberatung | — | — | 112815 |
 | 150317 | erziehungsberatungsstelle | — | — | 252497 |
 | 150318 | erziehungsberatungsstellen | — | — | 303362 |
-| 150319 | erziehungsberechtigte | — | — | 97567 |
+| 150319 | erziehungsberechtigte | — | wali | 97567 |
 | 150320 | erziehungsberechtigten | — | — | 45575 |
 | 150321 | erziehungsberechtigter | — | — | 173771 |
 | 150322 | erziehungsbereich | — | — | 399429 |
@@ -10695,7 +10695,7 @@
 | 150683 | erörtert | — | — | 20428 |
 | 150684 | erörterte | — | — | 93439 |
 | 150685 | erörterten | — | — | 109656 |
-| 150686 | erörterung | — | — | 32797 |
+| 150686 | erörterung | — | diskusi | 32797 |
 | 150687 | erörterungen | — | — | 83334 |
 | 150688 | erörterungstermin | — | — | 166901 |
 | 150689 | erörterungstermins | — | — | 461815 |
@@ -10757,7 +10757,7 @@
 | 150745 | escargot | — | — | 512904 |
 | 150746 | escarpe | — | — | 540628 |
 | 150747 | escarpment | — | — | 486587 |
-| 150748 | esch | — | — | 22194 |
+| 150748 | esch | — | ladang | 22194 |
 | 150749 | escha | — | — | 443989 |
 | 150750 | eschach | — | — | 103478 |
 | 150751 | eschacher | — | — | 443990 |
@@ -11146,7 +11146,7 @@
 | 151134 | espressi | — | — | 230313 |
 | 151135 | espressione | — | — | 404701 |
 | 151136 | espressivo | — | — | 224320 |
-| 151137 | espresso | — | — | 16597 |
+| 151137 | espresso | — | espresso | 16597 |
 | 151138 | espressobar | — | — | 486592 |
 | 151139 | espressokanne | — | — | 562198 |
 | 151140 | espressokocher | — | — | 421099 |
@@ -11189,7 +11189,7 @@
 | 151177 | essanfälle | — | — | 438209 |
 | 151178 | essaouira | — | — | 206986 |
 | 151179 | essarts | — | — | 506084 |
-| 151180 | essay | — | — | 10233 |
+| 151180 | essay | — | esai | 10233 |
 | 151181 | essayband | — | — | 218339 |
 | 151182 | essaybände | — | — | 584607 |
 | 151183 | essayer | — | — | 584608 |
@@ -11297,7 +11297,7 @@
 | 151285 | essentially | — | — | 188527 |
 | 151286 | essentials | — | — | 83335 |
 | 151287 | essentiel | — | — | 233427 |
-| 151288 | essentiell | — | — | 30314 |
+| 151288 | essentiell | — | esensial | 30314 |
 | 151289 | essentielle | — | — | 45576 |
 | 151290 | essentiellem | — | — | 615521 |
 | 151291 | essentiellen | — | — | 52482 |
@@ -11307,7 +11307,7 @@
 | 151295 | essenwein | — | — | 379126 |
 | 151296 | essenz | — | — | 21820 |
 | 151297 | essenzen | — | — | 88247 |
-| 151298 | essenziell | — | — | 47777 |
+| 151298 | essenziell | — | esensial | 47777 |
 | 151299 | essenzielle | — | — | 92172 |
 | 151300 | essenziellen | — | — | 130074 |
 | 151301 | essenzieller | — | — | 137669 |
@@ -11333,7 +11333,7 @@
 | 151321 | essid | — | — | 499591 |
 | 151322 | essie | — | — | 119455 |
 | 151323 | essien | — | — | 336935 |
-| 151324 | essig | — | — | 15263 |
+| 151324 | essig | — | cuka | 15263 |
 | 151325 | essigbakterien | — | — | 554921 |
 | 151326 | essigbaum | — | — | 526497 |
 | 151327 | essige | — | — | 315561 |
@@ -11457,7 +11457,7 @@
 | 151445 | estenfeld | — | — | 212524 |
 | 151446 | estense | — | — | 389169 |
 | 151447 | estepona | — | — | 273035 |
-| 151448 | ester | — | — | 34366 |
+| 151448 | ester | — | ester | 34366 |
 | 151449 | estera | — | — | 607611 |
 | 151450 | esterase | — | — | 319785 |
 | 151451 | esterasen | — | — | 432392 |
@@ -11504,7 +11504,7 @@
 | 151492 | esting | — | — | 355253 |
 | 151493 | estis | — | — | 421104 |
 | 151494 | estl | — | — | 486594 |
-| 151495 | estland | — | — | 14228 |
+| 151495 | estland | — | estonia | 14228 |
 | 151496 | estlands | — | — | 80917 |
 | 151497 | estler | — | — | 506088 |
 | 151498 | estländische | — | — | 341389 |
@@ -11544,7 +11544,7 @@
 | 151532 | estrellas | — | — | 369287 |
 | 151533 | estrellita | — | — | 461822 |
 | 151534 | estremadura | — | — | 269510 |
-| 151535 | estrich | — | — | 56560 |
+| 151535 | estrich | — | loteng | 56560 |
 | 151536 | estricharbeiten | — | — | 384133 |
 | 151537 | estrichboden | — | — | 474128 |
 | 151538 | estriche | — | — | 276656 |
@@ -11718,7 +11718,7 @@
 | 151706 | eth | — | — | 18767 |
 | 151707 | ethan | — | — | 26242 |
 | 151708 | ethanal | — | — | 584617 |
-| 151709 | ethanol | — | — | 31762 |
+| 151709 | ethanol | — | etanol | 31762 |
 | 151710 | ethanols | — | — | 432396 |
 | 151711 | ethans | — | — | 149587 |
 | 151712 | ethel | — | — | 49330 |
@@ -12088,8 +12088,8 @@
 | 152076 | euchar | — | — | 438220 |
 | 152077 | eucharist | — | — | 562205 |
 | 152078 | eucharistia | — | — | 467955 |
-| 152079 | eucharistie | — | — | 39024 |
-| 152080 | eucharistiefeier | — | — | 84560 |
+| 152079 | eucharistie | — | ekaristi | 39024 |
+| 152080 | eucharistiefeier | — | ekaristi | 84560 |
 | 152081 | eucharistiefeiern | — | — | 404714 |
 | 152082 | eucharistische | — | — | 128216 |
 | 152083 | eucharistischen | — | — | 100428 |
@@ -12789,7 +12789,7 @@
 | 152777 | eutelsat | — | — | 131948 |
 | 152778 | euteneuer | — | — | 410077 |
 | 152779 | eutenhofen | — | — | 584633 |
-| 152780 | euter | — | — | 44878 |
+| 152780 | euter | — | ambing | 44878 |
 | 152781 | euterentzündung | — | — | 562216 |
 | 152782 | eutergesundheit | — | — | 607632 |
 | 152783 | eutern | — | — | 224329 |
@@ -12869,7 +12869,7 @@
 | 152857 | evaluationsverfahren | — | — | 547988 |
 | 152858 | evaluative | — | — | 512926 |
 | 152859 | evaluatoren | — | — | 506099 |
-| 152860 | evaluieren | — | — | 56562 |
+| 152860 | evaluieren | — | survei | 56562 |
 | 152861 | evaluiert | — | — | 49333 |
 | 152862 | evaluierte | — | — | 269519 |
 | 152863 | evaluierten | — | — | 315567 |
@@ -12915,7 +12915,7 @@
 | 152903 | evangeliorum | — | — | 369300 |
 | 152904 | evangelisation | — | — | 139566 |
 | 152905 | evangelisationen | — | — | 569653 |
-| 152906 | evangelisch | — | — | 15001 |
+| 152906 | evangelisch | — | protestan | 15001 |
 | 152907 | evangelische | — | — | 5903 |
 | 152908 | evangelischem | — | — | 191102 |
 | 152909 | evangelischen | — | — | 3785 |
@@ -12931,7 +12931,7 @@
 | 152919 | evangelistensymbolen | — | — | 467961 |
 | 152920 | evangelistische | — | — | 311452 |
 | 152921 | evangelistischen | — | — | 350526 |
-| 152922 | evangelium | — | — | 15264 |
+| 152922 | evangelium | — | injil | 15264 |
 | 152923 | evangeliums | — | — | 34367 |
 | 152924 | evangelos | — | — | 151644 |
 | 152925 | evangile | — | — | 455797 |
@@ -13418,7 +13418,7 @@
 | 153406 | excentric | — | — | 599946 |
 | 153407 | except | — | — | 85761 |
 | 153408 | exceptio | — | — | 455804 |
-| 153409 | exception | — | — | 97572 |
+| 153409 | exception | — | pengecualian | 97572 |
 | 153410 | exceptional | — | — | 191104 |
 | 153411 | exceptionalism | — | — | 499602 |
 | 153412 | exceptionally | — | — | 562229 |
@@ -13720,7 +13720,7 @@
 | 153708 | existenzgefährdenden | — | — | 499603 |
 | 153709 | existenzgefährdung | — | — | 280341 |
 | 153710 | existenzgrund | — | — | 307371 |
-| 153711 | existenzgrundlage | — | — | 53310 |
+| 153711 | existenzgrundlage | — | penghidupan | 53310 |
 | 153712 | existenzgrundlagen | — | — | 273052 |
 | 153713 | existenzgründer | — | — | 49336 |
 | 153714 | existenzgründerinnen | — | — | 449940 |
@@ -13781,7 +13781,7 @@
 | 153769 | exit | — | — | 21458 |
 | 153770 | exits | — | — | 198826 |
 | 153771 | exitstrategie | — | — | 526527 |
-| 153772 | exitus | — | — | 97574 |
+| 153772 | exitus | — | kematian | 97574 |
 | 153773 | exkanzler | — | — | 592384 |
 | 153774 | exkl | — | — | 68699 |
 | 153775 | exklave | — | — | 31765 |
@@ -13904,7 +13904,7 @@
 | 153892 | exotik | — | — | 94834 |
 | 153893 | exotin | — | — | 345953 |
 | 153894 | exotique | — | — | 599953 |
-| 153895 | exotisch | — | — | 32802 |
+| 153895 | exotisch | — | eksotis | 32802 |
 | 153896 | exotische | — | — | 17816 |
 | 153897 | exotischem | — | — | 206995 |
 | 153898 | exotischen | — | — | 25795 |
@@ -14198,7 +14198,7 @@
 | 154186 | explor | — | — | 461856 |
 | 154187 | explora | — | — | 444018 |
 | 154188 | explorado | — | — | 577041 |
-| 154189 | exploration | — | — | 39602 |
+| 154189 | exploration | — | eksplorasi | 39602 |
 | 154190 | explorationen | — | — | 245973 |
 | 154191 | explorations | — | — | 158009 |
 | 154192 | explorationsarbeiten | — | — | 540660 |
@@ -14246,7 +14246,7 @@
 | 154234 | explosionsschutzes | — | — | 592391 |
 | 154235 | explosionsstelle | — | — | 506114 |
 | 154236 | explosionszeichnung | — | — | 486628 |
-| 154237 | explosiv | — | — | 44234 |
+| 154237 | explosiv | — | peledak | 44234 |
 | 154238 | explosive | — | — | 36656 |
 | 154239 | explosivem | — | — | 379148 |
 | 154240 | explosiven | — | — | 56568 |
@@ -14305,7 +14305,7 @@
 | 154293 | exporterlöse | — | — | 215418 |
 | 154294 | exporterlösen | — | — | 493065 |
 | 154295 | exportes | — | — | 394267 |
-| 154296 | exporteur | — | — | 62837 |
+| 154296 | exporteur | — | eksportir | 62837 |
 | 154297 | exporteure | — | — | 73951 |
 | 154298 | exporteuren | — | — | 198832 |
 | 154299 | exporteurs | — | — | 389189 |
@@ -14326,7 +14326,7 @@
 | 154314 | exporthafen | — | — | 554963 |
 | 154315 | exporthandel | — | — | 394269 |
 | 154316 | exportiere | — | — | 299458 |
-| 154317 | exportieren | — | — | 22196 |
+| 154317 | exportieren | — | mengekspor | 22196 |
 | 154318 | exportierende | — | — | 359804 |
 | 154319 | exportierenden | — | — | 230325 |
 | 154320 | exportierender | — | — | 512942 |
@@ -14613,7 +14613,7 @@
 | 154601 | extrakte | — | — | 65726 |
 | 154602 | extrakten | — | — | 100438 |
 | 154603 | extraktes | — | — | 255902 |
-| 154604 | extraktion | — | — | 47053 |
+| 154604 | extraktion | — | ekstraksi | 47053 |
 | 154605 | extraktionen | — | — | 239667 |
 | 154606 | extraktions | — | — | 328231 |
 | 154607 | extraktionsmittel | — | — | 389192 |
@@ -14748,7 +14748,7 @@
 | 154736 | extremismusklausel | — | — | 359806 |
 | 154737 | extremismusprävention | — | — | 432423 |
 | 154738 | extremismustheorie | — | — | 359807 |
-| 154739 | extremist | — | — | 70809 |
+| 154739 | extremist | — | ekstremis | 70809 |
 | 154740 | extremisten | — | — | 10970 |
 | 154741 | extremistengruppe | — | — | 379157 |
 | 154742 | extremistengruppen | — | — | 499613 |
@@ -14761,7 +14761,7 @@
 | 154749 | extremities | — | — | 599964 |
 | 154750 | extremity | — | — | 592400 |
 | 154751 | extremität | — | — | 83342 |
-| 154752 | extremitäten | — | — | 32804 |
+| 154752 | extremitäten | — | anggota | 32804 |
 | 154753 | extremkletterer | — | — | 384159 |
 | 154754 | extremo | — | — | 96248 |
 | 154755 | extremposition | — | — | 404745 |
@@ -14848,7 +14848,7 @@
 | 154836 | exzenter | — | — | 176154 |
 | 154837 | exzenterwelle | — | — | 607651 |
 | 154838 | exzentrik | — | — | 176155 |
-| 154839 | exzentriker | — | — | 96249 |
+| 154839 | exzentriker | — | miring | 96249 |
 | 154840 | exzentrikerin | — | — | 404746 |
 | 154841 | exzentrikern | — | — | 540666 |
 | 154842 | exzentrikers | — | — | 480265 |
@@ -15045,7 +15045,7 @@
 | 155033 | fabeck | — | — | 480268 |
 | 155034 | fabel | — | — | 37226 |
 | 155035 | fabeldichter | — | — | 255904 |
-| 155036 | fabelhaft | — | — | 26656 |
+| 155036 | fabelhaft | — | menakjubkan | 26656 |
 | 155037 | fabelhafte | — | — | 33844 |
 | 155038 | fabelhaftem | — | — | 548008 |
 | 155039 | fabelhaften | — | — | 46311 |
@@ -15057,7 +15057,7 @@
 | 155045 | fabeltiere | — | — | 269529 |
 | 155046 | fabeltieren | — | — | 461866 |
 | 155047 | fabelwelt | — | — | 415626 |
-| 155048 | fabelwesen | — | — | 40848 |
+| 155048 | fabelwesen | — | makhluk | 40848 |
 | 155049 | fabelwesens | — | — | 480269 |
 | 155050 | fabelzeit | — | — | 506126 |
 | 155051 | faber | — | — | 18450 |
@@ -15192,7 +15192,7 @@
 | 155180 | fabrizi | — | — | 255906 |
 | 155181 | fabrizia | — | — | 369316 |
 | 155182 | fabriziere | — | — | 486635 |
-| 155183 | fabrizieren | — | — | 67677 |
+| 155183 | fabrizieren | — | manufaktur | 67677 |
 | 155184 | fabrizierst | — | — | 562249 |
 | 155185 | fabriziert | — | — | 50165 |
 | 155186 | fabrizierte | — | — | 139572 |
@@ -15315,7 +15315,7 @@
 | 155303 | fachartikeln | — | — | 164602 |
 | 155304 | facharzt | — | — | 14738 |
 | 155305 | facharztanerkennung | — | — | 350544 |
-| 155306 | facharztausbildung | — | — | 79745 |
+| 155306 | facharztausbildung | — | kependudukan | 79745 |
 | 155307 | facharztes | — | — | 204198 |
 | 155308 | facharztgruppen | — | — | 512958 |
 | 155309 | facharztpraxen | — | — | 269533 |
@@ -15520,7 +15520,7 @@
 | 155508 | fachhochschulabschluss | — | — | 269535 |
 | 155509 | fachhochschulabsolventen | — | — | 350547 |
 | 155510 | fachhochschulausbildung | — | — | 554976 |
-| 155511 | fachhochschule | — | — | 13062 |
+| 155511 | fachhochschule | — | kampus | 13062 |
 | 155512 | fachhochschulen | — | — | 29839 |
 | 155513 | fachhochschulreife | — | — | 48550 |
 | 155514 | fachhochschulstudium | — | — | 276676 |
@@ -15545,7 +15545,7 @@
 | 155533 | fachinspektor | — | — | 599974 |
 | 155534 | fachinstitut | — | — | 355274 |
 | 155535 | fachinstitute | — | — | 540675 |
-| 155536 | fachjargon | — | — | 79746 |
+| 155536 | fachjargon | — | jargon | 79746 |
 | 155537 | fachjournal | — | — | 112829 |
 | 155538 | fachjournale | — | — | 577058 |
 | 155539 | fachjournalen | — | — | 291648 |
@@ -15636,7 +15636,7 @@
 | 155624 | fachleuten | — | — | 20104 |
 | 155625 | fachlexika | — | — | 506134 |
 | 155626 | fachlexikon | — | — | 328243 |
-| 155627 | fachlich | — | — | 15004 |
+| 155627 | fachlich | — | teknis | 15004 |
 | 155628 | fachliche | — | — | 16315 |
 | 155629 | fachlichem | — | — | 173793 |
 | 155630 | fachlichen | — | — | 19440 |
@@ -15668,7 +15668,7 @@
 | 155656 | fachmittelschule | — | — | 519793 |
 | 155657 | fachmänner | — | — | 133830 |
 | 155658 | fachmännern | — | — | 394280 |
-| 155659 | fachmännisch | — | — | 54089 |
+| 155659 | fachmännisch | — | ahli | 54089 |
 | 155660 | fachmännische | — | — | 103489 |
 | 155661 | fachmännischem | — | — | 449953 |
 | 155662 | fachmännischen | — | — | 119469 |
@@ -15848,7 +15848,7 @@
 | 155836 | fachwarte | — | — | 410098 |
 | 155837 | fachwechsel | — | — | 355277 |
 | 155838 | fachweiterbildung | — | — | 341414 |
-| 155839 | fachwelt | — | — | 42190 |
+| 155839 | fachwelt | — | profesi | 42190 |
 | 155840 | fachwerk | — | — | 32270 |
 | 155841 | fachwerkarchitektur | — | — | 615583 |
 | 155842 | fachwerkbalken | — | — | 426749 |
@@ -15908,7 +15908,7 @@
 | 155896 | fachwörtern | — | — | 364540 |
 | 155897 | fachzahnarzt | — | — | 374192 |
 | 155898 | fachzeichnen | — | — | 506138 |
-| 155899 | fachzeitschrift | — | — | 25796 |
+| 155899 | fachzeitschrift | — | jurnal | 25796 |
 | 155900 | fachzeitschriften | — | — | 33847 |
 | 155901 | fachzeitung | — | — | 209742 |
 | 155902 | fachzeitungen | — | — | 384166 |
@@ -15960,7 +15960,7 @@
 | 155948 | facit | — | — | 191115 |
 | 155949 | facius | — | — | 280358 |
 | 155950 | fack | — | — | 46315 |
-| 155951 | fackel | — | — | 22593 |
+| 155951 | fackel | — | obor | 22593 |
 | 155952 | fackellauf | — | — | 176158 |
 | 155953 | fackellaufs | — | — | 499624 |
 | 155954 | fackellicht | — | — | 474172 |
@@ -16023,7 +16023,7 @@
 | 156011 | faculté | — | — | 201575 |
 | 156012 | facultés | — | — | 562255 |
 | 156013 | facundo | — | — | 233448 |
-| 156014 | fad | — | — | 35489 |
+| 156014 | fad | — | tumpul | 35489 |
 | 156015 | fada | — | — | 519795 |
 | 156016 | fadda | — | — | 607667 |
 | 156017 | faddejew | — | — | 461872 |
@@ -16149,7 +16149,7 @@
 | 156137 | fahigkeiten | — | — | 295562 |
 | 156138 | fahim | — | — | 215429 |
 | 156139 | fahimi | — | — | 108085 |
-| 156140 | fahl | — | — | 75067 |
+| 156140 | fahl | — | pucat | 75067 |
 | 156141 | fahlberg | — | — | 399481 |
 | 156142 | fahlbusch | — | — | 141531 |
 | 156143 | fahle | — | — | 109673 |
@@ -16351,7 +16351,7 @@
 | 156339 | fahrerhaus | — | — | 85769 |
 | 156340 | fahrerhauses | — | — | 410106 |
 | 156341 | fahrerhäuser | — | — | 461876 |
-| 156342 | fahrerin | — | — | 27535 |
+| 156342 | fahrerin | — | sopir | 27535 |
 | 156343 | fahrerinnen | — | — | 62842 |
 | 156344 | fahrerisch | — | — | 332587 |
 | 156345 | fahrerische | — | — | 374198 |
@@ -16444,7 +16444,7 @@
 | 156432 | fahrgeschäfte | — | — | 70813 |
 | 156433 | fahrgeschäften | — | — | 112835 |
 | 156434 | fahrgeschäfts | — | — | 438260 |
-| 156435 | fahrgestell | — | — | 46317 |
+| 156435 | fahrgestell | — | sasis | 46317 |
 | 156436 | fahrgestelle | — | — | 169184 |
 | 156437 | fahrgestellen | — | — | 345975 |
 | 156438 | fahrgestellnummer | — | — | 121157 |
@@ -16463,7 +16463,7 @@
 | 156451 | fahrinfo | — | — | 438261 |
 | 156452 | fahringer | — | — | 548019 |
 | 156453 | fahrion | — | — | 324004 |
-| 156454 | fahrkarte | — | — | 20755 |
+| 156454 | fahrkarte | — | tiket | 20755 |
 | 156455 | fahrkarten | — | — | 24552 |
 | 156456 | fahrkartenausgabe | — | — | 374200 |
 | 156457 | fahrkartenautomat | — | — | 164606 |
@@ -16500,7 +16500,7 @@
 | 156488 | fahrlicht | — | — | 461877 |
 | 156489 | fahrlinie | — | — | 444035 |
 | 156490 | fahrländer | — | — | 287910 |
-| 156491 | fahrlässig | — | — | 18117 |
+| 156491 | fahrlässig | — | ceroboh | 18117 |
 | 156492 | fahrlässige | — | — | 32805 |
 | 156493 | fahrlässigem | — | — | 311474 |
 | 156494 | fahrlässigen | — | — | 48553 |
@@ -16597,10 +16597,10 @@
 | 156585 | fahrradergometer | — | — | 236622 |
 | 156586 | fahrrades | — | — | 90839 |
 | 156587 | fahrradfabrik | — | — | 399486 |
-| 156588 | fahrradfahren | — | — | 30811 |
+| 156588 | fahrradfahren | — | sepeda | 30811 |
 | 156589 | fahrradfahrens | — | — | 421145 |
-| 156590 | fahrradfahrer | — | — | 19775 |
-| 156591 | fahrradfahrerin | — | — | 98999 |
+| 156590 | fahrradfahrer | — | pesepeda | 19775 |
+| 156591 | fahrradfahrerin | — | pesepeda | 98999 |
 | 156592 | fahrradfahrern | — | — | 88254 |
 | 156593 | fahrradfahrers | — | — | 432441 |
 | 156594 | fahrradfahrt | — | — | 499630 |
@@ -16748,7 +16748,7 @@
 | 156736 | fahrsaison | — | — | 461880 |
 | 156737 | fahrschacht | — | — | 599986 |
 | 156738 | fahrschalter | — | — | 426759 |
-| 156739 | fahrschein | — | — | 39605 |
+| 156739 | fahrschein | — | tiket | 39605 |
 | 156740 | fahrscheinautomaten | — | — | 215434 |
 | 156741 | fahrscheine | — | — | 66706 |
 | 156742 | fahrscheinen | — | — | 259191 |
@@ -16791,7 +16791,7 @@
 | 156779 | fahrstrassen | — | — | 207002 |
 | 156780 | fahrstrecke | — | — | 94839 |
 | 156781 | fahrstrecken | — | — | 249240 |
-| 156782 | fahrstreifen | — | — | 28449 |
+| 156782 | fahrstreifen | — | jalur | 28449 |
 | 156783 | fahrstreifens | — | — | 291660 |
 | 156784 | fahrstreifenwechsel | — | — | 224346 |
 | 156785 | fahrstrom | — | — | 374206 |
@@ -17116,7 +17116,7 @@
 | 157104 | fai | — | — | 69758 |
 | 157105 | faia | — | — | 345982 |
 | 157106 | faial | — | — | 332592 |
-| 157107 | faible | — | — | 37857 |
+| 157107 | faible | — | kelemahan | 37857 |
 | 157108 | faibles | — | — | 426764 |
 | 157109 | faid | — | — | 355288 |
 | 157110 | faidherbe | — | — | 426765 |
@@ -17589,7 +17589,7 @@
 | 157577 | falls | — | — | 659 |
 | 157578 | fallsammlung | — | — | 410118 |
 | 157579 | fallschaden | — | — | 512984 |
-| 157580 | fallschirm | — | — | 27536 |
+| 157580 | fallschirm | — | parasut | 27536 |
 | 157581 | fallschirmabsprung | — | — | 468013 |
 | 157582 | fallschirme | — | — | 104977 |
 | 157583 | fallschirmen | — | — | 141536 |
@@ -17732,7 +17732,7 @@
 | 157720 | faltboote | — | — | 415644 |
 | 157721 | faltdach | — | — | 201584 |
 | 157722 | falte | — | — | 39606 |
-| 157723 | falten | — | — | 10607 |
+| 157723 | falten | — | lipat | 10607 |
 | 157724 | faltenbalg | — | — | 295575 |
 | 157725 | faltenbau | — | — | 562281 |
 | 157726 | faltenbehandlung | — | — | 153746 |
@@ -18919,7 +18919,7 @@
 | 158907 | farbenfabriken | — | — | 284147 |
 | 158908 | farbenfreude | — | — | 399510 |
 | 158909 | farbenfreudige | — | — | 607701 |
-| 158910 | farbenfroh | — | — | 50169 |
+| 158910 | farbenfroh | — | gay | 50169 |
 | 158911 | farbenfrohe | — | — | 46320 |
 | 158912 | farbenfrohem | — | — | 513003 |
 | 158913 | farbenfrohen | — | — | 41522 |
@@ -19336,7 +19336,7 @@
 | 159324 | farmteams | — | — | 519839 |
 | 159325 | farmville | — | — | 147512 |
 | 159326 | farmwirtschaft | — | — | 584712 |
-| 159327 | farn | — | — | 60146 |
+| 159327 | farn | — | paku | 60146 |
 | 159328 | farnarten | — | — | 615640 |
 | 159329 | farnbach | — | — | 592459 |
 | 159330 | farnbacher | — | — | 577117 |
@@ -19509,12 +19509,12 @@
 | 159497 | faschismusforschung | — | — | 461907 |
 | 159498 | faschismustheorie | — | — | 384189 |
 | 159499 | faschismustheorien | — | — | 548062 |
-| 159500 | faschist | — | — | 28453 |
+| 159500 | faschist | — | fasis | 28453 |
 | 159501 | faschisten | — | — | 10044 |
 | 159502 | faschistenführer | — | — | 540717 |
 | 159503 | faschistenpack | — | — | 455859 |
 | 159504 | faschistin | — | — | 196255 |
-| 159505 | faschistisch | — | — | 47061 |
+| 159505 | faschistisch | — | fasis | 47061 |
 | 159506 | faschistische | — | — | 21461 |
 | 159507 | faschistischem | — | — | 196256 |
 | 159508 | faschistischen | — | — | 16316 |
@@ -19525,7 +19525,7 @@
 | 159513 | faschistoiden | — | — | 94844 |
 | 159514 | faschistoider | — | — | 455860 |
 | 159515 | faschistoides | — | — | 328268 |
-| 159516 | fascho | — | — | 44885 |
+| 159516 | fascho | — | fasis | 44885 |
 | 159517 | faschoda | — | — | 364570 |
 | 159518 | faschos | — | — | 29348 |
 | 159519 | fascht | — | — | 379202 |
@@ -19557,7 +19557,7 @@
 | 159545 | faselt | — | — | 58328 |
 | 159546 | faselte | — | — | 221303 |
 | 159547 | fasen | — | — | 242848 |
-| 159548 | faser | — | — | 26659 |
+| 159548 | faser | — | serat | 26659 |
 | 159549 | faseranteil | — | — | 607709 |
 | 159550 | faserbeton | — | — | 486663 |
 | 159551 | faserbündel | — | — | 224361 |
@@ -19758,7 +19758,7 @@
 | 159746 | faste | — | — | 97588 |
 | 159747 | fasteleer | — | — | 513011 |
 | 159748 | fastelovend | — | — | 155881 |
-| 159749 | fasten | — | — | 15008 |
+| 159749 | fasten | — | puasa | 15008 |
 | 159750 | fastenaktion | — | — | 218371 |
 | 159751 | fastenau | — | — | 592464 |
 | 159752 | fastenbrechen | — | — | 130094 |
@@ -19863,7 +19863,7 @@
 | 159851 | fat | — | — | 16318 |
 | 159852 | fata | — | — | 44886 |
 | 159853 | fatah | — | — | 44239 |
-| 159854 | fatal | — | — | 17477 |
+| 159854 | fatal | — | fatal | 17477 |
 | 159855 | fatale | — | — | 24146 |
 | 159856 | fatalem | — | — | 486668 |
 | 159857 | fatalen | — | — | 36664 |
@@ -19952,7 +19952,7 @@
 | 159940 | fatu | — | — | 332607 |
 | 159941 | fatum | — | — | 188560 |
 | 159942 | fatuma | — | — | 584724 |
-| 159943 | fatwa | — | — | 77417 |
+| 159943 | fatwa | — | fatwa | 77417 |
 | 159944 | fatwas | — | — | 209761 |
 | 159945 | fatz | — | — | 141542 |
 | 159946 | fatzer | — | — | 207015 |

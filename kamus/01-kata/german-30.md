@@ -268,7 +268,7 @@
 | 580256 | walentowski | — | — | 589968 |
 | 580257 | waleri | — | — | 93029 |
 | 580258 | walerij | — | — | 314271 |
-| 580259 | wales | — | — | 13665 |
+| 580259 | wales | — | wales | 13665 |
 | 580260 | walesa | — | — | 190319 |
 | 580261 | waleska | — | — | 582211 |
 | 580262 | waleskowski | — | — | 517733 |
@@ -313,7 +313,7 @@
 | 580301 | walimex | — | — | 241824 |
 | 580302 | walis | — | — | 419403 |
 | 580303 | walisch | — | — | 298205 |
-| 580304 | waliser | — | — | 59848 |
+| 580304 | waliser | — | wales | 59848 |
 | 580305 | waliserin | — | — | 372623 |
 | 580306 | walisern | — | — | 408364 |
 | 580307 | walisers | — | — | 478359 |
@@ -1173,7 +1173,7 @@
 | 581161 | wandschirme | — | — | 478363 |
 | 581162 | wandschmuck | — | — | 131383 |
 | 581163 | wandschneider | — | — | 137033 |
-| 581164 | wandschrank | — | — | 69436 |
+| 581164 | wandschrank | — | kabinet | 69436 |
 | 581165 | wandschränke | — | — | 238705 |
 | 581166 | wandschränken | — | — | 397769 |
 | 581167 | wandse | — | — | 408376 |
@@ -1231,7 +1231,7 @@
 | 581219 | wanga | — | — | 286768 |
 | 581220 | wanganui | — | — | 552755 |
 | 581221 | wangari | — | — | 290500 |
-| 581222 | wange | — | — | 16220 |
+| 581222 | wange | — | pipi | 16220 |
 | 581223 | wangel | — | — | 349045 |
 | 581224 | wangelin | — | — | 344560 |
 | 581225 | wangels | — | — | 582225 |
@@ -1325,7 +1325,7 @@
 | 581313 | wansner | — | — | 612989 |
 | 581314 | wanst | — | — | 129529 |
 | 581315 | wanstead | — | — | 612990 |
-| 581316 | want | — | — | 11727 |
+| 581316 | want | — | kafan | 11727 |
 | 581317 | wanted | — | — | 26508 |
 | 581318 | wanten | — | — | 180214 |
 | 581319 | wanting | — | — | 217402 |
@@ -1936,7 +1936,7 @@
 | 581924 | wartenbergs | — | — | 504037 |
 | 581925 | wartenburg | — | — | 140908 |
 | 581926 | wartend | — | — | 53818 |
-| 581927 | wartende | — | — | 54629 |
+| 581927 | wartende | — | pelayan | 54629 |
 | 581928 | wartenden | — | — | 34734 |
 | 581929 | wartender | — | — | 241836 |
 | 581930 | wartendes | — | — | 387594 |
@@ -2048,7 +2048,7 @@
 | 582036 | warwitz | — | — | 559911 |
 | 582037 | wary | — | — | 524408 |
 | 582038 | warz | — | — | 448029 |
-| 582039 | warze | — | — | 65400 |
+| 582039 | warze | — | kutil | 65400 |
 | 582040 | warzecha | — | — | 367857 |
 | 582041 | warzen | — | — | 39401 |
 | 582042 | warzenenten | — | — | 582238 |
@@ -2068,7 +2068,7 @@
 | 582056 | was | — | apa | 44 |
 | 582057 | was'n | — | — | 67366 |
 | 582058 | wasa | — | — | 99983 |
-| 582059 | wasabi | — | — | 69437 |
+| 582059 | wasabi | — | wasabi | 69437 |
 | 582060 | wasag | — | — | 552767 |
 | 582061 | wasaplatz | — | — | 517748 |
 | 582062 | wasat | — | — | 524409 |
@@ -2395,7 +2395,7 @@
 | 582383 | wasserbäder | — | — | 510900 |
 | 582384 | wasserbälle | — | — | 419421 |
 | 582385 | wasserböcke | — | — | 574735 |
-| 582386 | wasserbüffel | — | — | 93038 |
+| 582386 | wasserbüffel | — | kerbau | 93038 |
 | 582387 | wasserbüffeln | — | — | 271967 |
 | 582388 | wasserbüffels | — | — | 559918 |
 | 582389 | wasserchemie | — | — | 290503 |
@@ -2750,7 +2750,7 @@
 | 582738 | wassermasse | — | — | 282927 |
 | 582739 | wassermassen | — | — | 41973 |
 | 582740 | wassermeister | — | — | 504047 |
-| 582741 | wassermelone | — | — | 42646 |
+| 582741 | wassermelone | — | semangka | 42646 |
 | 582742 | wassermelonen | — | — | 72547 |
 | 582743 | wassermenge | — | — | 46063 |
 | 582744 | wassermengen | — | — | 68357 |
@@ -3683,7 +3683,7 @@
 | 583671 | webedia | — | — | 436466 |
 | 583672 | webel | — | — | 173071 |
 | 583673 | webels | — | — | 567489 |
-| 583674 | weben | — | — | 37645 |
+| 583674 | weben | — | menenun | 37645 |
 | 583675 | webens | — | — | 298233 |
 | 583676 | webentwickler | — | — | 94397 |
 | 583677 | webentwicklung | — | — | 80540 |
@@ -3731,7 +3731,7 @@
 | 583719 | webhoster | — | — | 195377 |
 | 583720 | webhosting | — | — | 82933 |
 | 583721 | webicht | — | — | 597673 |
-| 583722 | webinar | — | — | 40627 |
+| 583722 | webinar | — | webinar | 40627 |
 | 583723 | webinare | — | — | 79384 |
 | 583724 | webinaren | — | — | 214517 |
 | 583725 | webinars | — | — | 185215 |
@@ -3906,7 +3906,7 @@
 | 583894 | wechselhafter | — | — | 254847 |
 | 583895 | wechselhaftes | — | — | 245022 |
 | 583896 | wechselhaftigkeit | — | — | 382687 |
-| 583897 | wechseljahre | — | — | 56304 |
+| 583897 | wechseljahre | — | menopause | 56304 |
 | 583898 | wechseljahren | — | — | 79385 |
 | 583899 | wechseljahresbeschwerden | — | — | 454030 |
 | 583900 | wechselkennzeichen | — | — | 387614 |
@@ -4354,14 +4354,14 @@
 | 584342 | wegezeiten | — | — | 387620 |
 | 584343 | wegezoll | — | — | 261506 |
 | 584344 | wegfahre | — | — | 198050 |
-| 584345 | wegfahren | — | — | 35296 |
+| 584345 | wegfahren | — | berangkat | 35296 |
 | 584346 | wegfahrenden | — | — | 504068 |
 | 584347 | wegfahrsperre | — | — | 124135 |
 | 584348 | wegfahrsperren | — | — | 382690 |
 | 584349 | wegfahrt | — | — | 344585 |
 | 584350 | wegfall | — | — | 14651 |
 | 584351 | wegfalle | — | — | 258150 |
-| 584352 | wegfallen | — | — | 20310 |
+| 584352 | wegfallen | — | menggugurkan | 20310 |
 | 584353 | wegfallend | — | — | 613024 |
 | 584354 | wegfallende | — | — | 170708 |
 | 584355 | wegfallenden | — | — | 135133 |
@@ -4577,7 +4577,7 @@
 | 584565 | wegklicken | — | — | 135135 |
 | 584566 | wegknallen | — | — | 621561 |
 | 584567 | wegkomme | — | — | 286787 |
-| 584568 | wegkommen | — | — | 35297 |
+| 584568 | wegkommen | — | jalan | 35297 |
 | 584569 | wegkommst | — | — | 268458 |
 | 584570 | wegkommt | — | — | 59854 |
 | 584571 | wegkratzen | — | — | 403112 |
@@ -4634,7 +4634,7 @@
 | 584622 | wegnahme | — | — | 87845 |
 | 584623 | wegnahmen | — | — | 217416 |
 | 584624 | wegnehme | — | — | 190334 |
-| 584625 | wegnehmen | — | — | 11102 |
+| 584625 | wegnehmen | — | jalur | 11102 |
 | 584626 | wegner | — | — | 26509 |
 | 584627 | wegners | — | — | 268459 |
 | 584628 | wegnetz | — | — | 448054 |
@@ -4696,7 +4696,7 @@
 | 584684 | wegscheide | — | — | 161725 |
 | 584685 | wegscheider | — | — | 93043 |
 | 584686 | wegscheuchen | — | — | 574766 |
-| 584687 | wegschicken | — | — | 69441 |
+| 584687 | wegschicken | — | pengusiran | 69441 |
 | 584688 | wegschickt | — | — | 211645 |
 | 584689 | wegschickte | — | — | 403114 |
 | 584690 | wegschieben | — | — | 89137 |
@@ -4745,7 +4745,7 @@
 | 584733 | wegstiess | — | — | 552792 |
 | 584734 | wegstirbt | — | — | 229380 |
 | 584735 | wegstossen | — | — | 177860 |
-| 584736 | wegstrecke | — | — | 43360 |
+| 584736 | wegstrecke | — | rute | 43360 |
 | 584737 | wegstrecken | — | — | 117220 |
 | 584738 | wegstreckenzähler | — | — | 510926 |
 | 584739 | wegstreichen | — | — | 298238 |
@@ -4792,7 +4792,7 @@
 | 584780 | wegwerf | — | — | 85378 |
 | 584781 | wegwerfartikel | — | — | 397791 |
 | 584782 | wegwerfe | — | — | 161726 |
-| 584783 | wegwerfen | — | — | 15432 |
+| 584783 | wegwerfen | — | buang | 15432 |
 | 584784 | wegwerfende | — | — | 484721 |
 | 584785 | wegwerfgesellschaft | — | — | 103007 |
 | 584786 | wegwerfkultur | — | — | 353817 |
@@ -4819,7 +4819,7 @@
 | 584807 | wegzensiert | — | — | 314302 |
 | 584808 | wegzerren | — | — | 430642 |
 | 584809 | wegziehe | — | — | 392705 |
-| 584810 | wegziehen | — | — | 30152 |
+| 584810 | wegziehen | — | menculik | 30152 |
 | 584811 | wegzieht | — | — | 109176 |
 | 584812 | wegzog | — | — | 168475 |
 | 584813 | wegzogen | — | — | 235660 |
@@ -4924,7 +4924,7 @@
 | 584912 | wehinger | — | — | 238719 |
 | 584913 | wehking | — | — | 275560 |
 | 584914 | wehklage | — | — | 294319 |
-| 584915 | wehklagen | — | — | 77022 |
+| 584915 | wehklagen | — | mendesah | 77022 |
 | 584916 | wehklagend | — | — | 387626 |
 | 584917 | wehklagt | — | — | 524444 |
 | 584918 | wehl | — | — | 168477 |
@@ -4967,7 +4967,7 @@
 | 584955 | wehningen | — | — | 621566 |
 | 584956 | wehnsen | — | — | 517774 |
 | 584957 | wehowsky | — | — | 510931 |
-| 584958 | wehr | — | — | 10722 |
+| 584958 | wehr | — | pertahanan | 10722 |
 | 584959 | wehra | — | — | 302183 |
 | 584960 | wehranlage | — | — | 135138 |
 | 584961 | wehranlagen | — | — | 153107 |
@@ -5232,7 +5232,7 @@
 | 585220 | weichbrodt | — | — | 363116 |
 | 585221 | weichböden | — | — | 510936 |
 | 585222 | weiche | — | wesel | 9274 |
-| 585223 | weichei | — | — | 42648 |
+| 585223 | weichei | — | pecundang | 42648 |
 | 585224 | weicheier | — | — | 46783 |
 | 585225 | weicheiern | — | — | 235664 |
 | 585226 | weicheisen | — | — | 491100 |
@@ -5514,7 +5514,7 @@
 | 585502 | weigert | — | — | 12979 |
 | 585503 | weigerte | — | — | 15951 |
 | 585504 | weigerten | — | — | 37028 |
-| 585505 | weigerung | — | — | 24422 |
+| 585505 | weigerung | — | penolakan | 24422 |
 | 585506 | weigerungen | — | — | 590041 |
 | 585507 | weigh | — | — | 436483 |
 | 585508 | weigheim | — | — | 282942 |
@@ -5550,7 +5550,7 @@
 | 585538 | weihenstephan | — | — | 66393 |
 | 585539 | weihenstephaner | — | — | 200773 |
 | 585540 | weihenzell | — | — | 567506 |
-| 585541 | weiher | — | — | 20312 |
+| 585541 | weiher | — | kolam | 20312 |
 | 585542 | weiherberg | — | — | 621572 |
 | 585543 | weiherede | — | — | 582276 |
 | 585544 | weiherer | — | — | 392715 |
@@ -5733,7 +5733,7 @@
 | 585721 | weihnachtslieds | — | — | 621573 |
 | 585722 | weihnachtslotterie | — | — | 524459 |
 | 585723 | weihnachtsmahl | — | — | 425103 |
-| 585724 | weihnachtsmann | — | — | 12779 |
+| 585724 | weihnachtsmann | — | sinterklas | 12779 |
 | 585725 | weihnachtsmannes | — | — | 163936 |
 | 585726 | weihnachtsmannkostüm | — | — | 286795 |
 | 585727 | weihnachtsmannmütze | — | — | 460046 |
@@ -5884,7 +5884,7 @@
 | 585872 | weilende | — | — | 168480 |
 | 585873 | weilenden | — | — | 103009 |
 | 585874 | weilenmann | — | — | 340069 |
-| 585875 | weiler | — | — | 15677 |
+| 585875 | weiler | — | kampung | 15677 |
 | 585876 | weilerbach | — | — | 279177 |
 | 585877 | weilerer | — | — | 545813 |
 | 585878 | weilern | — | — | 131399 |
@@ -6746,7 +6746,7 @@
 | 586734 | weitaus | — | — | 5872 |
 | 586735 | weitbekannten | — | — | 597709 |
 | 586736 | weitberühmten | — | — | 466184 |
-| 586737 | weitblick | — | — | 35300 |
+| 586737 | weitblick | — | kecerdikan | 35300 |
 | 586738 | weitblicke | — | — | 574793 |
 | 586739 | weitblickend | — | — | 302198 |
 | 586740 | weitblickende | — | — | 545823 |
@@ -7154,7 +7154,7 @@
 | 587142 | weiterverbunden | — | — | 574795 |
 | 587143 | weitervererben | — | — | 326938 |
 | 587144 | weitervererbt | — | — | 135147 |
-| 587145 | weiterverfolgen | — | — | 79394 |
+| 587145 | weiterverfolgen | — | mengikuti | 79394 |
 | 587146 | weiterverfolgt | — | — | 64442 |
 | 587147 | weiterverfolgte | — | — | 408439 |
 | 587148 | weiterverfolgung | — | — | 248213 |
@@ -7425,7 +7425,7 @@
 | 587413 | weiz | — | — | 44660 |
 | 587414 | weize | — | — | 377674 |
 | 587415 | weizel | — | — | 318565 |
-| 587416 | weizen | — | — | 10898 |
+| 587416 | weizen | — | gandum | 10898 |
 | 587417 | weizenallergie | — | — | 436501 |
 | 587418 | weizenanbau | — | — | 340082 |
 | 587419 | weizenbaum | — | — | 223425 |
@@ -7452,7 +7452,7 @@
 | 587440 | weizenkörner | — | — | 294335 |
 | 587441 | weizenkörnern | — | — | 497650 |
 | 587442 | weizenmalz | — | — | 538512 |
-| 587443 | weizenmehl | — | — | 60734 |
+| 587443 | weizenmehl | — | terigu | 60734 |
 | 587444 | weizenmischbrot | — | — | 613057 |
 | 587445 | weizenpreis | — | — | 363133 |
 | 587446 | weizenpreise | — | — | 460061 |
@@ -7741,7 +7741,7 @@
 | 587729 | welpenschule | — | — | 466200 |
 | 587730 | welpenschutz | — | — | 175434 |
 | 587731 | welper | — | — | 195393 |
-| 587732 | wels | — | — | 15170 |
+| 587732 | wels | — | lele | 15170 |
 | 587733 | welsbach | — | — | 206126 |
 | 587734 | welsberg | — | — | 211660 |
 | 587735 | welsby | — | — | 517803 |
@@ -8181,7 +8181,7 @@
 | 588169 | weltlauf | — | — | 504107 |
 | 588170 | weltleitmesse | — | — | 170717 |
 | 588171 | weltleitwährung | — | — | 621603 |
-| 588172 | weltlich | — | — | 77033 |
+| 588172 | weltlich | — | sekuler | 77033 |
 | 588173 | weltliche | — | — | 20638 |
 | 588174 | weltlichem | — | — | 187783 |
 | 588175 | weltlichen | — | — | 19006 |
@@ -8339,7 +8339,7 @@
 | 588327 | weltrat | — | — | 235683 |
 | 588328 | weltrates | — | — | 545841 |
 | 588329 | weltrats | — | — | 582312 |
-| 588330 | weltraum | — | — | 11728 |
+| 588330 | weltraum | — | antariksa | 11728 |
 | 588331 | weltraumabenteuer | — | — | 314322 |
 | 588332 | weltraumaffen | — | — | 448087 |
 | 588333 | weltraumagentur | — | — | 245041 |
@@ -8393,7 +8393,7 @@
 | 588381 | weltregierung | — | — | 56311 |
 | 588382 | weltregion | — | — | 200785 |
 | 588383 | weltregionen | — | — | 104502 |
-| 588384 | weltreich | — | — | 77035 |
+| 588384 | weltreich | — | imperium | 77035 |
 | 588385 | weltreiche | — | — | 232507 |
 | 588386 | weltreichen | — | — | 582314 |
 | 588387 | weltreiches | — | — | 177873 |
@@ -8762,7 +8762,7 @@
 | 588750 | wendtland | — | — | 349110 |
 | 588751 | wendtorf | — | — | 524494 |
 | 588752 | wendts | — | — | 180230 |
-| 588753 | wendung | — | — | 16223 |
+| 588753 | wendung | — | ungkapan | 16223 |
 | 588754 | wendungen | — | — | 25640 |
 | 588755 | wendy | — | — | 29180 |
 | 588756 | wendy's | — | — | 220382 |
@@ -8937,7 +8937,7 @@
 | 588925 | werbeabteilung | — | — | 146908 |
 | 588926 | werbeagentur | — | — | 22841 |
 | 588927 | werbeagenturen | — | — | 62540 |
-| 588928 | werbeaktion | — | — | 70471 |
+| 588928 | werbeaktion | — | promosi | 70471 |
 | 588929 | werbeaktionen | — | — | 127669 |
 | 588930 | werbeaktivitäten | — | — | 298263 |
 | 588931 | werbeangebote | — | — | 397820 |
@@ -9131,7 +9131,7 @@
 | 589119 | werbepartnern | — | — | 175437 |
 | 589120 | werbepause | — | — | 74720 |
 | 589121 | werbepausen | — | — | 112337 |
-| 589122 | werbeplakat | — | — | 80548 |
+| 589122 | werbeplakat | — | baliho | 80548 |
 | 589123 | werbeplakate | — | — | 99996 |
 | 589124 | werbeplakaten | — | — | 170721 |
 | 589125 | werbeplan | — | — | 545852 |
@@ -9179,10 +9179,10 @@
 | 589167 | werbeslogans | — | — | 157366 |
 | 589168 | werbesong | — | — | 232511 |
 | 589169 | werbespiel | — | — | 484774 |
-| 589170 | werbespot | — | — | 22441 |
+| 589170 | werbespot | — | iklan | 22441 |
 | 589171 | werbespots | — | — | 28751 |
 | 589172 | werbesprache | — | — | 302211 |
-| 589173 | werbespruch | — | — | 84177 |
+| 589173 | werbespruch | — | slogan | 84177 |
 | 589174 | werbesprüche | — | — | 251526 |
 | 589175 | werbesprüchen | — | — | 436516 |
 | 589176 | werbestrategen | — | — | 538533 |
@@ -9190,7 +9190,7 @@
 | 589178 | werbestrategien | — | — | 282959 |
 | 589179 | werbestudio | — | — | 613075 |
 | 589180 | werbesystem | — | — | 582326 |
-| 589181 | werbetafel | — | — | 95818 |
+| 589181 | werbetafel | — | baliho | 95818 |
 | 589182 | werbetafeln | — | — | 104506 |
 | 589183 | werbetassen | — | — | 552841 |
 | 589184 | werbetechnik | — | — | 306186 |
@@ -9374,7 +9374,7 @@
 | 589362 | werfet | — | — | 510981 |
 | 589363 | werff | — | — | 302213 |
 | 589364 | werfring | — | — | 310240 |
-| 589365 | werft | — | — | 10356 |
+| 589365 | werft | — | galangan | 10356 |
 | 589366 | werftanlagen | — | — | 460085 |
 | 589367 | werftarbeiter | — | — | 144907 |
 | 589368 | werftarbeitern | — | — | 472427 |
@@ -10396,7 +10396,7 @@
 | 590384 | wesnina | — | — | 392751 |
 | 590385 | wesolowski | — | — | 517830 |
 | 590386 | wesp | — | — | 298271 |
-| 590387 | wespe | — | — | 37037 |
+| 590387 | wespe | — | tawon | 37037 |
 | 590388 | wespen | — | — | 22053 |
 | 590389 | wespenart | — | — | 448114 |
 | 590390 | wespenarten | — | — | 430683 |
@@ -10530,7 +10530,7 @@
 | 590518 | westdeutschlands | — | — | 98573 |
 | 590519 | westdorf | — | — | 552854 |
 | 590520 | westdt | — | — | 306193 |
-| 590521 | weste | — | — | 12549 |
+| 590521 | weste | — | rompi | 12549 |
 | 590522 | westecke | — | — | 419497 |
 | 590523 | westeifel | — | — | 335691 |
 | 590524 | westeinfahrt | — | — | 472445 |
@@ -11052,7 +11052,7 @@
 | 591040 | westwood | — | — | 60740 |
 | 591041 | westwoods | — | — | 590125 |
 | 591042 | westworld | — | — | 91788 |
-| 591043 | westwärts | — | — | 45356 |
+| 591043 | westwärts | — | barat | 45356 |
 | 591044 | westzipfel | — | — | 524514 |
 | 591045 | westzone | — | — | 403158 |
 | 591046 | westzonen | — | — | 129558 |
@@ -11141,7 +11141,7 @@
 | 591129 | wettbewerbsfilmen | — | — | 590127 |
 | 591130 | wettbewerbsfragen | — | — | 560028 |
 | 591131 | wettbewerbsfreiheit | — | — | 510997 |
-| 591132 | wettbewerbsfähig | — | — | 42655 |
+| 591132 | wettbewerbsfähig | — | kompetitif | 42655 |
 | 591133 | wettbewerbsfähige | — | — | 107597 |
 | 591134 | wettbewerbsfähigen | — | — | 131411 |
 | 591135 | wettbewerbsfähiger | — | — | 115590 |
@@ -11590,7 +11590,7 @@
 | 591578 | wettspielen | — | — | 286824 |
 | 591579 | wettstein | — | — | 93054 |
 | 591580 | wettstetten | — | — | 504149 |
-| 591581 | wettstreit | — | — | 27827 |
+| 591581 | wettstreit | — | permainan | 27827 |
 | 591582 | wettstreite | — | — | 403170 |
 | 591583 | wettstreiten | — | — | 353866 |
 | 591584 | wettstreiter | — | — | 466235 |
@@ -11826,7 +11826,7 @@
 | 591814 | whiskeyglas | — | — | 613109 |
 | 591815 | whiskeys | — | — | 151028 |
 | 591816 | whiskies | — | — | 560045 |
-| 591817 | whisky | — | — | 11308 |
+| 591817 | whisky | — | wiski | 11308 |
 | 591818 | whiskyflasche | — | — | 349142 |
 | 591819 | whiskyflaschen | — | — | 552868 |
 | 591820 | whiskyglas | — | — | 214562 |
@@ -12064,7 +12064,7 @@
 | 592052 | wichtigstens | — | — | 574853 |
 | 592053 | wichtigster | — | — | 21707 |
 | 592054 | wichtigstes | — | — | 22054 |
-| 592055 | wichtigtuer | — | — | 60743 |
+| 592055 | wichtigtuer | — | kepo | 60743 |
 | 592056 | wichtigtuerei | — | — | 175448 |
 | 592057 | wichtigtuerisch | — | — | 261543 |
 | 592058 | wichtigtuerische | — | — | 460126 |
@@ -12197,7 +12197,7 @@
 | 592185 | widergespiegelt | — | — | 94413 |
 | 592186 | widergibt | — | — | 392773 |
 | 592187 | widerhaken | — | — | 80555 |
-| 592188 | widerhall | — | — | 72561 |
+| 592188 | widerhall | — | gema | 72561 |
 | 592189 | widerhallen | — | — | 198079 |
 | 592190 | widerhallend | — | — | 414050 |
 | 592191 | widerhallt | — | — | 344641 |
@@ -12383,7 +12383,7 @@
 | 592371 | widerstandsbewegung | — | — | 58043 |
 | 592372 | widerstandsbewegungen | — | — | 203427 |
 | 592373 | widerstandsformen | — | — | 377717 |
-| 592374 | widerstandsfähig | — | — | 43370 |
+| 592374 | widerstandsfähig | — | tegar | 43370 |
 | 592375 | widerstandsfähige | — | — | 112351 |
 | 592376 | widerstandsfähigem | — | — | 310257 |
 | 592377 | widerstandsfähigen | — | — | 101477 |
@@ -12405,7 +12405,7 @@
 | 592393 | widerstandskraft | — | — | 64449 |
 | 592394 | widerstandskreis | — | — | 511012 |
 | 592395 | widerstandskräfte | — | — | 254896 |
-| 592396 | widerstandskämpfer | — | — | 38269 |
+| 592396 | widerstandskämpfer | — | resistor | 38269 |
 | 592397 | widerstandskämpferin | — | — | 157375 |
 | 592398 | widerstandskämpferinnen | — | — | 403178 |
 | 592399 | widerstandskämpfern | — | — | 131418 |
@@ -12457,7 +12457,7 @@
 | 592445 | widerständiger | — | — | 353873 |
 | 592446 | widerständiges | — | — | 335707 |
 | 592447 | widerständigkeit | — | — | 235698 |
-| 592448 | widerständler | — | — | 93058 |
+| 592448 | widerständler | — | resistor | 93058 |
 | 592449 | widerständlern | — | — | 248240 |
 | 592450 | widert | — | — | 56318 |
 | 592451 | widerte | — | — | 358452 |
@@ -12467,7 +12467,7 @@
 | 592455 | widerwille | — | — | 206138 |
 | 592456 | widerwillen | — | — | 78209 |
 | 592457 | widerwillens | — | — | 442354 |
-| 592458 | widerwillig | — | — | 31151 |
+| 592458 | widerwillig | — | enggan | 31151 |
 | 592459 | widerwillige | — | — | 258191 |
 | 592460 | widerwilligen | — | — | 353874 |
 | 592461 | widerwilliger | — | — | 382745 |
@@ -12628,7 +12628,7 @@
 | 592616 | wiederaufarbeitung | — | — | 166214 |
 | 592617 | wiederaufarbeitungsanlage | — | — | 223449 |
 | 592618 | wiederaufarbeitungsanlagen | — | — | 382747 |
-| 592619 | wiederaufbau | — | — | 10725 |
+| 592619 | wiederaufbau | — | rekonstruksi | 10725 |
 | 592620 | wiederaufbauarbeit | — | — | 436543 |
 | 592621 | wiederaufbauarbeiten | — | — | 331293 |
 | 592622 | wiederaufbauen | — | — | 131420 |
@@ -12760,7 +12760,7 @@
 | 592748 | wiedereingeführten | — | — | 545904 |
 | 592749 | wiedereingesetzt | — | — | 275596 |
 | 592750 | wiedereingestellt | — | — | 567596 |
-| 592751 | wiedereingliederung | — | — | 48299 |
+| 592751 | wiedereingliederung | — | rehabilitasi | 48299 |
 | 592752 | wiedereinlösung | — | — | 448135 |
 | 592753 | wiedereinmal | — | — | 120631 |
 | 592754 | wiedereinnahme | — | — | 454110 |
@@ -12771,7 +12771,7 @@
 | 592759 | wiedereinschalten | — | — | 353877 |
 | 592760 | wiedereinschaltung | — | — | 574858 |
 | 592761 | wiedereinsetzen | — | — | 232526 |
-| 592762 | wiedereinsetzung | — | — | 65414 |
+| 592762 | wiedereinsetzung | — | rehabilitasi | 65414 |
 | 592763 | wiedereinsetzungsantrag | — | — | 582368 |
 | 592764 | wiedereinsteiger | — | — | 117241 |
 | 592765 | wiedereinsteigerinnen | — | — | 408494 |
@@ -12880,7 +12880,7 @@
 | 592868 | wiedergaben | — | — | 117242 |
 | 592869 | wiedergabequalität | — | — | 419517 |
 | 592870 | wiedergebe | — | — | 170735 |
-| 592871 | wiedergeben | — | — | 18019 |
+| 592871 | wiedergeben | — | menafsirkan | 18019 |
 | 592872 | wiedergeboren | — | — | 43372 |
 | 592873 | wiedergeborene | — | — | 173095 |
 | 592874 | wiedergeborenen | — | — | 180244 |
@@ -12960,7 +12960,7 @@
 | 592948 | wiederherstellt | — | — | 113960 |
 | 592949 | wiederherstellte | — | — | 190370 |
 | 592950 | wiederherstellten | — | — | 408496 |
-| 592951 | wiederherstellung | — | — | 11104 |
+| 592951 | wiederherstellung | — | rehabilitasi | 11104 |
 | 592952 | wiederherstellungen | — | — | 372720 |
 | 592953 | wiederherstellungs | — | — | 331295 |
 | 592954 | wiederherstellungsarbeiten | — | — | 294372 |
@@ -13842,7 +13842,7 @@
 | 593830 | wildente | — | — | 146926 |
 | 593831 | wildenten | — | — | 198089 |
 | 593832 | wildenwart | — | — | 448146 |
-| 593833 | wilder | — | — | 10541 |
+| 593833 | wilder | — | biadab | 10541 |
 | 593834 | wildere | — | — | 208943 |
 | 593835 | wilderei | — | — | 67387 |
 | 593836 | wilderen | — | — | 220407 |
@@ -14282,7 +14282,7 @@
 | 594270 | willensstarke | — | — | 200801 |
 | 594271 | willensstarken | — | — | 241915 |
 | 594272 | willensstarker | — | — | 538591 |
-| 594273 | willensstärke | — | — | 82951 |
+| 594273 | willensstärke | — | resolusi | 82951 |
 | 594274 | willensvollstrecker | — | — | 574876 |
 | 594275 | willensäusserung | — | — | 226496 |
 | 594276 | willensäusserungen | — | — | 484829 |
@@ -14578,7 +14578,7 @@
 | 594566 | wimmle | — | — | 511044 |
 | 594567 | wimp | — | — | 254914 |
 | 594568 | wimpassing | — | — | 275606 |
-| 594569 | wimpel | — | — | 60746 |
+| 594569 | wimpel | — | panji | 60746 |
 | 594570 | wimpelketten | — | — | 419541 |
 | 594571 | wimpeln | — | — | 200803 |
 | 594572 | wimper | — | — | 41984 |
@@ -14587,7 +14587,7 @@
 | 594575 | wimpergen | — | — | 538594 |
 | 594576 | wimpern | — | — | 24426 |
 | 594577 | wimpernkranz | — | — | 582386 |
-| 594578 | wimpernschlag | — | — | 93064 |
+| 594578 | wimpernschlag | — | mengedipkan | 93064 |
 | 594579 | wimpernschlags | — | — | 538595 |
 | 594580 | wimperntusche | — | — | 80565 |
 | 594581 | wimpernverlängerung | — | — | 138989 |
@@ -14689,7 +14689,7 @@
 | 594677 | windelwechsel | — | — | 442375 |
 | 594678 | windelwechseln | — | — | 322794 |
 | 594679 | windelweich | — | — | 200804 |
-| 594680 | winden | — | — | 22845 |
+| 594680 | winden | — | ular | 22845 |
 | 594681 | windend | — | — | 294383 |
 | 594682 | windende | — | — | 226498 |
 | 594683 | windenden | — | — | 214570 |
@@ -15182,7 +15182,7 @@
 | 595170 | winschermann | — | — | 613142 |
 | 595171 | winschoten | — | — | 538603 |
 | 595172 | winsel | — | — | 567624 |
-| 595173 | winseln | — | — | 91791 |
+| 595173 | winseln | — | merengek | 91791 |
 | 595174 | winselnd | — | — | 254919 |
 | 595175 | winselnde | — | — | 460154 |
 | 595176 | winselnden | — | — | 403199 |
@@ -15986,7 +15986,7 @@
 | 595974 | wirkungstreffer | — | — | 340139 |
 | 595975 | wirkungsverlust | — | — | 478493 |
 | 595976 | wirkungsverstärkung | — | — | 442387 |
-| 595977 | wirkungsvoll | — | — | 25653 |
+| 595977 | wirkungsvoll | — | efektif | 25653 |
 | 595978 | wirkungsvolle | — | — | 46793 |
 | 595979 | wirkungsvollem | — | — | 517882 |
 | 595980 | wirkungsvollen | — | — | 70485 |
@@ -16662,7 +16662,7 @@
 | 596650 | wirtschaftswissenschaft | — | — | 46795 |
 | 596651 | wirtschaftswissenschaften | — | — | 20642 |
 | 596652 | wirtschaftswissenschafter | — | — | 358475 |
-| 596653 | wirtschaftswissenschaftler | — | — | 37043 |
+| 596653 | wirtschaftswissenschaftler | — | ekonom | 37043 |
 | 596654 | wirtschaftswissenschaftlerin | — | — | 226510 |
 | 596655 | wirtschaftswissenschaftlern | — | — | 170755 |
 | 596656 | wirtschaftswissenschaftlers | — | — | 340143 |
@@ -16697,7 +16697,7 @@
 | 596685 | wirtsfamilie | — | — | 358476 |
 | 596686 | wirtsfrau | — | — | 419556 |
 | 596687 | wirtsgarten | — | — | 392804 |
-| 596688 | wirtshaus | — | — | 19012 |
+| 596688 | wirtshaus | — | kedai | 19012 |
 | 596689 | wirtshausbesuch | — | — | 567638 |
 | 596690 | wirtshause | — | — | 590194 |
 | 596691 | wirtshauses | — | — | 153155 |
@@ -16883,7 +16883,7 @@
 | 596871 | wissenschaflter | — | — | 472503 |
 | 596872 | wissenschaft | — | — | 1734 |
 | 596873 | wissenschaften | — | — | 5098 |
-| 596874 | wissenschafter | — | — | 58953 |
+| 596874 | wissenschafter | — | ilmuwan | 58953 |
 | 596875 | wissenschafterin | — | — | 472504 |
 | 596876 | wissenschafterinnen | — | — | 208956 |
 | 596877 | wissenschaftern | — | — | 200816 |
@@ -16891,7 +16891,7 @@
 | 596879 | wissenschaftl | — | — | 95835 |
 | 596880 | wissenschaftler | — | ilmuwan | 3006 |
 | 596881 | wissenschaftlergruppe | — | — | 484852 |
-| 596882 | wissenschaftlerin | — | — | 34192 |
+| 596882 | wissenschaftlerin | — | ilmuwan | 34192 |
 | 596883 | wissenschaftlerinnen | — | — | 46796 |
 | 596884 | wissenschaftlern | — | — | 12984 |
 | 596885 | wissenschaftlers | — | — | 55453 |
@@ -17429,7 +17429,7 @@
 | 597417 | witwenstand | — | — | 597836 |
 | 597418 | witwenverbrennung | — | — | 448178 |
 | 597419 | witwenversorgung | — | — | 590207 |
-| 597420 | witwer | — | — | 37659 |
+| 597420 | witwer | — | duda | 37659 |
 | 597421 | witwern | — | — | 454154 |
 | 597422 | witwerrente | — | — | 310287 |
 | 597423 | witwerrenten | — | — | 582424 |
@@ -17630,7 +17630,7 @@
 | 597618 | wochenbettbetreuung | — | — | 442405 |
 | 597619 | wochenbettdepression | — | — | 327000 |
 | 597620 | wochenbetts | — | — | 597838 |
-| 597621 | wochenblatt | — | — | 33670 |
+| 597621 | wochenblatt | — | mingguan | 33670 |
 | 597622 | wochenblattes | — | — | 220423 |
 | 597623 | wochenblatts | — | — | 261577 |
 | 597624 | wochenblick | — | — | 161766 |
@@ -17757,7 +17757,7 @@
 | 597745 | wochenweise | — | — | 149014 |
 | 597746 | wochenzeitschrift | — | — | 137077 |
 | 597747 | wochenzeitschriften | — | — | 466294 |
-| 597748 | wochenzeitung | — | — | 29187 |
+| 597748 | wochenzeitung | — | mingguan | 29187 |
 | 597749 | wochenzeitungen | — | — | 120648 |
 | 597750 | wochenziel | — | — | 582430 |
 | 597751 | wocher | — | — | 322818 |
@@ -17778,7 +17778,7 @@
 | 597766 | wodehouse | — | — | 290595 |
 | 597767 | woden | — | — | 382795 |
 | 597768 | wodin | — | — | 545966 |
-| 597769 | wodka | — | — | 14921 |
+| 597769 | wodka | — | vodka | 14921 |
 | 597770 | wodkaflasche | — | — | 190388 |
 | 597771 | wodkaflaschen | — | — | 478506 |
 | 597772 | wodkas | — | — | 248267 |
@@ -17852,7 +17852,7 @@
 | 597840 | wohlauf | — | — | 42657 |
 | 597841 | wohlbach | — | — | 448184 |
 | 597842 | wohlbedacht | — | — | 408540 |
-| 597843 | wohlbefinden | — | — | 15685 |
+| 597843 | wohlbefinden | — | kesejahteraan | 15685 |
 | 597844 | wohlbefindens | — | — | 80572 |
 | 597845 | wohlbegründet | — | — | 372756 |
 | 597846 | wohlbegründete | — | — | 310294 |
@@ -17895,7 +17895,7 @@
 | 597883 | wohlen | — | — | 60750 |
 | 597884 | wohlenberg | — | — | 283023 |
 | 597885 | wohler | — | — | 25254 |
-| 597886 | wohlergehen | — | — | 19666 |
+| 597886 | wohlergehen | — | kesejahteraan | 19666 |
 | 597887 | wohlergehens | — | — | 157404 |
 | 597888 | wohlergehn | — | — | 560113 |
 | 597889 | wohlers | — | — | 133286 |
@@ -17906,7 +17906,7 @@
 | 597894 | wohlerzogener | — | — | 340153 |
 | 597895 | wohlerzogenes | — | — | 497777 |
 | 597896 | wohles | — | — | 298313 |
-| 597897 | wohlfahrt | — | — | 19319 |
+| 597897 | wohlfahrt | — | kesejahteraan | 19319 |
 | 597898 | wohlfahrts | — | — | 118928 |
 | 597899 | wohlfahrtsamt | — | — | 294408 |
 | 597900 | wohlfahrtsausschuss | — | — | 245092 |
@@ -18032,7 +18032,7 @@
 | 598020 | wohlgetan | — | — | 254941 |
 | 598021 | wohlgethan | — | — | 574918 |
 | 598022 | wohlhaben | — | — | 436607 |
-| 598023 | wohlhabend | — | — | 33671 |
+| 598023 | wohlhabend | — | berkecukupan | 33671 |
 | 598024 | wohlhabende | — | — | 25655 |
 | 598025 | wohlhabendem | — | — | 306252 |
 | 598026 | wohlhabenden | — | — | 19667 |
@@ -18143,7 +18143,7 @@
 | 598131 | wohltätigen | — | — | 56328 |
 | 598132 | wohltätiger | — | — | 166233 |
 | 598133 | wohltätiges | — | — | 254942 |
-| 598134 | wohltätigkeit | — | — | 52214 |
+| 598134 | wohltätigkeit | — | amal | 52214 |
 | 598135 | wohltätigkeiten | — | — | 517902 |
 | 598136 | wohltätigkeits | — | — | 151056 |
 | 598137 | wohltätigkeitsaktion | — | — | 497780 |
@@ -18155,7 +18155,7 @@
 | 598143 | wohltätigkeitsfest | — | — | 613173 |
 | 598144 | wohltätigkeitsgala | — | — | 545971 |
 | 598145 | wohltätigkeitskonzert | — | — | 265035 |
-| 598146 | wohltätigkeitsorganisation | — | — | 93073 |
+| 598146 | wohltätigkeitsorganisation | — | amal | 93073 |
 | 598147 | wohltätigkeitsorganisationen | — | — | 133288 |
 | 598148 | wohltätigkeitsprojekt | — | — | 472518 |
 | 598149 | wohltätigkeitsprojekte | — | — | 605507 |
@@ -18797,7 +18797,7 @@
 | 598785 | wojwode | — | — | 590223 |
 | 598786 | wojwoden | — | — | 414096 |
 | 598787 | wojwodina | — | — | 484879 |
-| 598788 | wok | — | — | 41313 |
+| 598788 | wok | — | wajan | 41313 |
 | 598789 | wokalek | — | — | 314393 |
 | 598790 | woke | — | — | 67393 |
 | 598791 | woken | — | — | 335757 |
@@ -19087,7 +19087,7 @@
 | 599075 | wolkenkratzern | — | — | 91804 |
 | 599076 | wolkenkratzers | — | — | 161769 |
 | 599077 | wolkenkuckucksheim | — | — | 170773 |
-| 599078 | wolkenlos | — | — | 63464 |
+| 599078 | wolkenlos | — | cerah | 63464 |
 | 599079 | wolkenlose | — | — | 241940 |
 | 599080 | wolkenlosem | — | — | 206172 |
 | 599081 | wolkenlosen | — | — | 113977 |
@@ -19113,7 +19113,7 @@
 | 599101 | wolker | — | — | 335759 |
 | 599102 | wolkersdorf | — | — | 163981 |
 | 599103 | wolkersdorfer | — | — | 484884 |
-| 599104 | wolkig | — | — | 60752 |
+| 599104 | wolkig | — | berawan | 60752 |
 | 599105 | wolkige | — | — | 177914 |
 | 599106 | wolkigem | — | — | 511081 |
 | 599107 | wolkigen | — | — | 195439 |
@@ -19132,7 +19132,7 @@
 | 599120 | wollastonit | — | — | 283029 |
 | 599121 | wollbach | — | — | 198113 |
 | 599122 | wollbrandshausen | — | — | 517914 |
-| 599123 | wolldecke | — | — | 77052 |
+| 599123 | wolldecke | — | selimut | 77052 |
 | 599124 | wolldecken | — | — | 124173 |
 | 599125 | wolle | — | wol | 2554 |
 | 599126 | wollein | — | — | 436620 |
@@ -19708,7 +19708,7 @@
 | 599696 | wortbild | — | — | 524608 |
 | 599697 | wortbilder | — | — | 403235 |
 | 599698 | wortbildern | — | — | 491252 |
-| 599699 | wortbildung | — | — | 94428 |
+| 599699 | wortbildung | — | morfologi | 94428 |
 | 599700 | wortbildungen | — | — | 286875 |
 | 599701 | wortbildungslehre | — | — | 605526 |
 | 599702 | wortbruch | — | — | 103045 |
@@ -19861,7 +19861,7 @@
 | 599849 | wortspielerei | — | — | 306266 |
 | 599850 | wortspielereien | — | — | 220431 |
 | 599851 | wortspiels | — | — | 302293 |
-| 599852 | wortstamm | — | — | 98597 |
+| 599852 | wortstamm | — | tema | 98597 |
 | 599853 | wortstammes | — | — | 484892 |
 | 599854 | wortstark | — | — | 425219 |
 | 599855 | wortstellung | — | — | 107611 |
