@@ -58,9 +58,23 @@ Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 
 **Sumber data — semua keyless (tanpa API key, tanpa layanan berbayar):**
 
-| Sumber | Dipakai untuk |
-|---|---|
-| **Genius** — `genius.com/api/search` (tanpa token) + halaman lagu publik | mengambil pasangan **lirik asli** + **romanisasi manusia** `(Romanized)` sebagai patokan ukur; filter terjemahan/cover/varian ikut berlaku |
+| Sumber | Dipakai untuk | Lisensi |
+|---|---|---|
+| **Genius** — `genius.com/api/search` (tanpa token) + halaman lagu publik | pasangan **lirik asli** + **romanisasi manusia** `(Romanized)` = patokan bench; filter terjemahan/cover/varian ikut berlaku | konten publik (dikutip sebagai rujukan ukur) |
+| **Wiktionary** via [kaikki.org](https://kaikki.org) raw-wiktextract | kandidat padanan Indonesia (hub EN→X, sense-aligned) · gloss EN · **POS** 1,2jt rekaman · daftar **Swadesh** 207 konsep | CC BY-SA 4.0 |
+| **Tatoeba** bulk export | 893 kalimat ber-ID + **kunci jawaban bench terjemahan** (49 pasangan IND) | CC BY 2.0 FR |
+| **wordfreq 3.1.1** | frekuensi 14 bahasa → urutan bank `Frek` (Tier 1/2/3) | Apache-2.0 |
+| **TNC** (Thai National Corpus, via PyThaiNLP) | frekuensi Thai (wordfreq tak punya `th`) — 106.122 kata | CC0-1.0 |
+| **UCD 18.0.0** (Unicode) | `kamus/00-karakter/`: 7 kelas karakter, 2.247 titik angka, P\*/S\*, 12 jebakan | Unicode License |
+| **CLDR** | 77 set digit lokal + pemformatan angka lokal | Unicode License |
+| **Sensus AS 2010** (publik) | 162.254 marga → label `nama` | domain publik |
+| **GeoNames** | 352.290 kota + wilayah + negara → label `toponim` | CC BY 4.0 |
+| **KBBI** (Daring) | koreksi ejaan Indonesia (mis. `pensel→pensil`) — rujukan manual | — |
+| **korpus nama PyThaiNLP** | label `nama` bahasa Thai | Apache-2.0 |
+
+Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/01-kata/sumber-kata.md`,
+`kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-arti.md`,
+`kamus/04-tata-bahasa/sumber-tata-bahasa.md`.
 
 **Tools (skrip di repo ini):**
 
