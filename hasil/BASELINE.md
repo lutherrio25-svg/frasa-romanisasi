@@ -1,5 +1,8 @@
 # Baseline — angka sebelum/sesudah tool romanisasi terpasang
 
+> Catatan 2026-12-11: angka di bawah = titik waktu pemilihan backend (6-Des).
+> Angka terkini semua bahasa + mesin terjemahan: `hasil/bench-kamus/LAPORAN.md`.
+
 Angka "SEBELUM" = era pipeline murni `anyascii` (tercatat dari run awal
 `bench_tool.py` & `run_all.py`,6-Des2026). Angka "SESUDAH" = tool menang
 benchmark sudah masuk `song-id/lirik.py::_aksara_ke_roman`.

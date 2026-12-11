@@ -23,7 +23,7 @@ Output mentah: `rom-a.log` · `rom-b.log` · `arti.md` · `cakupan-pos.md` · `s
 | 04 label jenis | **283.636** (nama 222.237 · toponim 53.981 · kata+X 7.333 · merek 85) | ✅ cocok |
 | 05 cakupan | T1 46,9–96,2% · total 77–100% (15 bahasa) | ✅ idempoten |
 | 00-02 struktur | batas 49.999 ✓ · nomor 1..N utuh 15/15 · kredensial 0 | ✅ |
-| Bank | 3.085.881 baris · Rom 1.773.213 · Arti 3.532 · kalimat 893 | ✅ |
+| Bank | 3.085.881 baris · Rom 1.773.247 · Arti 25.850 · kalimat 893 (kini, setelah regen+panen) | ✅ |
 | Mesin 15 bahasa | Latin 8/8 utuh · non-Latin 7/7 · diakritik 3/3 | ✅ |
 
 ## 2. Temuan yang SUDAH diperbaiki (2026-12-11)

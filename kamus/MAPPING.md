@@ -26,7 +26,7 @@ Aturan lintas lapisan (**identik di README tiap lapisan**):
 | `angka/` (4 file) | **2.247 titik** (Nd770/Nl562/No915) dalam **119 blok** · **77 set digit** (68 lokal+9 umum =78 CLDR−hanidec) · romawi/pecahan/berlingkaran ·19 pemisah ·10 pola tanggal (ISO8601) · UCD18.0.0 |
 | `simbol/` (4 file) | **P\*=860** (Po643·Ps80·Pe78·Pd27·Pi12·Pf10·Pc10) · **S\*=8760** (So7561·Sm1005·Sk127·Sc67) ·24 gaya kutip · emoji per blok · UCD 18.0.0 (scan ulang; 16.0.0 lama = 855/8514) |
 
-### `01-kata/` — 16 fondasi + **165 file bank** (urut abjad + `Frek`; maks 20.000/file) · **3.085.881 baris**: **Romanisasi terisi 1.773.213** (output mesin `../xx.py` — 7 bahasa non-Latin + vi/tr mode-latin) · **Arti terisi 25.850** (padanan `03-arti-dan-bukti`; sisa `—` menyusul) — bank terjemahan tanpa LLM
+### `01-kata/` — 16 fondasi + **165 file bank** (urut abjad + `Frek`; maks 20.000/file) · **3.085.881 baris**: **Romanisasi terisi 1.773.247** (output mesin `../xx.py` — 7 bahasa non-Latin + vi/tr mode-latin) · **Arti terisi 25.850** (padanan `03-arti-dan-bukti`; sisa `—` menyusul) — bank terjemahan tanpa LLM
 | Kelompok | File | Isi |
 |---|---|---|
 | Fondasi | `README.md` · `sumber-kata.md` · `kandidat-dan-keputusan.md` | Aturan4 · kerangka Swadesh (json ms/tl/tet/vi) · provenance bank4 bahasa · **antrean verifikasi42** (mentah) · format keputusan |
