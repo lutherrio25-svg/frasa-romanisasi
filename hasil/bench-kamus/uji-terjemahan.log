@@ -11,20 +11,20 @@
         mesin   : saya akan tidak membeli buku ini
         manusia : Saya tidak akan membeli buku ini.   (recall 1.00 prec 1.00)
 [th] sumber : โอ๊ย! เขาเป็นอะไร ทำไมเดินกะเผลกแบบนั้น?
-        mesin   : aduh ! dia kena apa mengapa jalan cupu desain itu ?
-        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.22 prec 0.22)
+        mesin   : aduh ! dia kena apa mengapa jalan cupu begitu ?
+        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.33 prec 0.38)
 [th] sumber : ช่วยแปลสิ่งที่เขาพูดให้ฉันหน่อย
-        mesin   : bantu terjemah benda yang dia kata beri saya sedikit
-        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.25 prec 0.22)
+        mesin   : bantu terjemah benda yang dia kata beri saya
+        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.25 prec 0.25)
 [th] sumber : คุณพูดแบบนั้นหมายความว่าอะไร?
-        mesin   : kamu kata desain itu maikwamwa apa ?
-        manusia : Apa maksudmu berkata begitu?   (recall 0.25 prec 0.17)
+        mesin   : kamu kata begitu maksudnya apa ?
+        manusia : Apa maksudmu berkata begitu?   (recall 0.50 prec 0.40)
 [th] sumber : เด็กคนนั้นพูดได้เร็วมาก
         mesin   : muda orang itu kata boleh dini sangat
         manusia : Anak itu cepat bisa ngomong.   (recall 0.20 prec 0.14)
 [th] sumber : เขาเพิ่งออกไปเมื่อกี้นี้
-        mesin   : dia phoeng jalan keluar pergi mueakini
-        manusia : Dia barusan pergi.   (recall 0.67 prec 0.33)
+        mesin   : dia baru jalan keluar pergi barusan
+        manusia : Dia barusan pergi.   (recall 1.00 prec 0.50)
 [th] sumber : เขาย้ายที่อยู่บ่อย เพราะงานของเขาไม่แน่นอน
         mesin   : dia pindah alamat sering karena kerjaan rumah andi dia tidak tentu
         manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.40 prec 0.36)
@@ -59,7 +59,7 @@
         mesin   : ini teman kita
         manusia : Ini temanku.   (recall 0.50 prec 0.33)
 [th] sumber : ขอเบอร์หน่อย
-        mesin   : minta angka sedikit
+        mesin   : minta angka
         manusia : Nomor teleponmu berapa?   (recall 0.00 prec 0.00)
 [th] sumber : ดิฉันอยากรู้
         mesin   : saya yakru
@@ -155,8 +155,8 @@ hi   n=4 · recall 0.425 · prec 0.256 · cocok-persis 0
 ja   n=1 · recall 0.000 · prec 0.000 · cocok-persis 0
 ko   n=5 · recall 0.580 · prec 0.700 · cocok-persis 0
 ms   n=9 · recall 0.621 · prec 0.604 · cocok-persis 0
-th   n=24 · recall 0.408 · prec 0.335 · cocok-persis 0
+th   n=24 · recall 0.437 · prec 0.359 · cocok-persis 0
 tl   n=2 · recall 0.556 · prec 0.477 · cocok-persis 0
 vi   n=1 · recall 0.333 · prec 0.250 · cocok-persis 0
 zh   n=2 · recall 0.300 · prec 0.125 · cocok-persis 0
-TOTAL n=49 · recall 0.456 · prec 0.404 · cocok-persis 0
+TOTAL n=49 · recall 0.471 · prec 0.416 · cocok-persis 0
