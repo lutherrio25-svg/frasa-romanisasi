@@ -18,7 +18,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 | [`tagalog.md`](tagalog.md) | **Tagalog** (tl): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`vietnamese.md`](vietnamese.md) | **Vietnamese** (vi): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`japanese.md`](japanese.md) | **Japanese** (ja): 49 kalimat Tatoeba (CC BY2.0, ID atribusi) |
-| [`chinese.md`](chinese.md) | **Chinese** (zh): 38 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`chinese.md`](chinese.md) | **Chinese** (zh): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`english.md`](english.md) | **English** (en): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`russian.md`](russian.md) | **Russian** (ru): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`korean.md`](korean.md) | **Korean** (ko): 46 kalimat Tatoeba (CC BY2.0, ID atribusi) |
@@ -42,7 +42,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 > `../xx.py` per baris = data uji baca lirik untuk mesin romanisasi lokal.
 
 ## Cakupan kosakata vs `01-kata` (audit silang 2026-12-10)
-- **3.202 / 3.204 kata unik kalimat (99,94%) ada di `01-kata`** — 13 bahasa LUNAS 100%
+- **3.202 / 3.204 kata unik kalimat (99,02% (audit ulang 2026-12-11: 5.764/5.821 token)) ada di `01-kata`** — 13 bahasa LUNAS 100%
 - 2 pengecualian jujur = **typo di sumber Tatoeba** (`dictionnary` en · `nar` tr tercatat di
   kategori misspellings Wiktionary) — sengaja TIDAK dimasukkan kamus
 - 382 kata dari kalimat ditambahkan ke aliran `01-kata` (penanda sumber Tatoeba, CC BY2.0+ID)

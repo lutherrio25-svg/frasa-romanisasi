@@ -29,7 +29,7 @@ penutur menang atas isi saat verifikasi.
 | [`vietnamese.md`](vietnamese.md) | **Vietnamese** (bank (lemma+frasa)) | 349 | 349 |
 | [`english-uk.md`](english-uk.md) | **English (UK)** (catatan, 20 padanan khas) | 20 | 20 |
 
-| [`padanan-kalimat-tatoeba.md`](padanan-kalimat-tatoeba.md) | **Padanan kalimat ber-ID** (Tatoeba, CC BY 2.0 FR) — 411 kalimat berpasangan (ind 49 · eng 362), jarak 1–3 | — | — |
+| [`padanan-kalimat-tatoeba.md`](padanan-kalimat-tatoeba.md) | **Padanan kalimat ber-ID** (Tatoeba, CC BY 2.0 FR) — 363 baris berpasangan (ind 49 · eng 314; rekap '411' menghitung ketersediaan IND+ENG terpisah), jarak 1–3 | — | — |
 | [`sumber-arti.md`](sumber-arti.md) | **Fondasi**: sumber padanan + koreksi KBBI + batas jujur | — | — |
 
 ## 4. Alignmen Tatoeba (2026-12-10)

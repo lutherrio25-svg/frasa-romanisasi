@@ -71,12 +71,24 @@
   ],
   "diff": [
     {
-      "recall": 0.955,
-      "precision": 0.955,
+      "recall": 0.919,
+      "precision": 0.953,
       "kata_manusia": 300,
       "top_hilang": [
         [
+          "rose",
+          5
+        ],
+        [
           "ttakajiman",
+          1
+        ],
+        [
+          "post",
+          1
+        ],
+        [
+          "bridge",
           1
         ],
         [
@@ -93,6 +105,10 @@
         ],
         [
           "kkeunnaeya",
+          1
+        ],
+        [
+          "outro",
           1
         ]
       ],
@@ -118,7 +134,7 @@
           1
         ]
       ],
-      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rose, Jennie, Jisoo & Lisa]\nHa, how you",
+      "cuplikan_lokal": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakhajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie & Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\nHa, how you like that? (Woo)\nYou gon' like that,",
       "cuplikan_manusia": "[Verse 2: Lisa]\nYour girl need it all and that's a hundred\nBaek gae junge baek nae mokseul wonhae\nKarma come and get some\nTtakajiman eojjeol su eopjana\nWhat's up? I'm right back\nBangasoereul cock back\nPlain Jane get hijacked, don't like me?\nThen tell me how you like that, like that\n[Pre-Chorus: Jennie, Jisoo]\nDeo kamkamhan igose shine like the stars\nGeu misoreul ttimyeo I'll kiss you goodbye\nSilkeot biuseora kkoljoeunikka\nIje neohui hana dul set\n[Chorus: Rosé, Jennie, Jisoo, Lisa]\nHa, how you li",
       "ref": "manusia",
       "lagu": "BLACKPINK - How You Like That (Romanized)",
@@ -394,7 +410,7 @@
           1
         ]
       ],
-      "cuplikan_lokal": "[Verse 2: Soyeon]\nS.Y.\nI don't wanna play this ping-pong\nI would rather film a TikTok\nYour mom raised you as a prince\nBut this is queendom, right?\nI like dancing, I love my friends\nSometimes, we swear without cigarettes\nI like to \"eh\" on drinking whiskey\nI won't change it, what the hell?\n[Pre-Chorus: Shuhua, Miyeon, Soyeon]\nMichin cheogira malhae, what's the loss to me? Yeah\nSajeongeopsi ssibeurago you're lost to me, yeah (To me, yeah)\nSarang geukkat geo ttawi nae nune nunmul han bangul eorimeop",
+      "cuplikan_lokal": "[Verse 2: Soyeon]\nS.Y.​\nI don't wanna play this ping-pong\nI would rather film a TikTok\nYour mom raised you as a prince\nBut this is queendom, right?\nI like dancing, I love my friends\nSometimes, we swear without cigarettes\nI like to \"eh\" on drinking whiskey\nI won't change it, what the hell?\n[Pre-Chorus: Shuhua, Miyeon, Soyeon]\nMichin cheogira malhae, what's the loss to me? Yeah\nSajeongeopsi ssibeurago you're lost to me, yeah (To me, yeah)\nSarang geukkat geo ttawi nae nune nunmul han bangul eorimeo",
       "cuplikan_manusia": "[Verse 2: Soyeon]\nS.Y.​\nI don't wanna play this ping-pong\nI would rather film a TikTok\nYour mom raised you as a prince\nBut this is queendom, right?\nI like dancing, I love my friends\nSometimes, we swear without cigarettes\nI like to \"eh\" on drinking whiskey\nI won't change it, what the hell?\n[Pre-Chorus: Shuhua, Miyeon, Soyeon]\nMichin cheogira malhae, what's the loss to me? Yeah\nSajeongeopsi ssibeurago you're lost to me, yeah (To me, yeah)\nSarang geukkat geo ttawi nae nune nunmul han bangul eorimeo",
       "ref": "manusia",
       "lagu": "(G)I-DLE - TOMBOY (Romanized)",
@@ -458,9 +474,9 @@
     "jumlah_ref_manusia": 6,
     "jumlah_ref_lokal_otomatis": 0,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.944,
-    "precision_rata2": 0.893,
-    "recall_manusia_rata2": 0.944,
+    "recall_rata2": 0.938,
+    "precision_rata2": 0.892,
+    "recall_manusia_rata2": 0.938,
     "kata_hilang_paling_sering": [
       [
         "op",
@@ -477,6 +493,10 @@
       [
         "bap",
         6
+      ],
+      [
+        "rose",
+        5
       ],
       [
         "yes",
@@ -503,6 +523,14 @@
         1
       ],
       [
+        "post",
+        1
+      ],
+      [
+        "bridge",
+        1
+      ],
+      [
         "ileun",
         1
       ],
@@ -516,6 +544,10 @@
       ],
       [
         "kkeunnaeya",
+        1
+      ],
+      [
+        "outro",
         1
       ],
       [
@@ -544,22 +576,6 @@
       ],
       [
         "eomneun",
-        1
-      ],
-      [
-        "immaseda",
-        1
-      ],
-      [
-        "manjokaji",
-        1
-      ],
-      [
-        "pogihalkka",
-        1
-      ],
-      [
-        "bwa",
         1
       ]
     ]

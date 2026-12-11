@@ -71,114 +71,12 @@
   ],
   "diff": [
     {
-      "recall": 0.594,
-      "precision": 0.731,
+      "recall": 1.0,
+      "precision": 1.0,
       "kata_manusia": 211,
-      "top_hilang": [
-        [
-          "na",
-          12
-        ],
-        [
-          "f",
-          6
-        ],
-        [
-          "nd",
-          6
-        ],
-        [
-          "kk",
-          6
-        ],
-        [
-          "ran",
-          6
-        ],
-        [
-          "y",
-          6
-        ],
-        [
-          "lan",
-          6
-        ],
-        [
-          "c",
-          6
-        ],
-        [
-          "karan",
-          6
-        ],
-        [
-          "s",
-          5
-        ],
-        [
-          "ocag",
-          4
-        ],
-        [
-          "kucag",
-          4
-        ],
-        [
-          "cag",
-          4
-        ],
-        [
-          "z",
-          3
-        ],
-        [
-          "yor",
-          2
-        ]
-      ],
-      "top_lebih": [
-        [
-          "findikkiran",
-          6
-        ],
-        [
-          "yilani",
-          6
-        ],
-        [
-          "cikaran",
-          6
-        ],
-        [
-          "ocagina",
-          4
-        ],
-        [
-          "kucagina",
-          4
-        ],
-        [
-          "sicagina",
-          4
-        ],
-        [
-          "arsiz",
-          2
-        ],
-        [
-          "takmis",
-          1
-        ],
-        [
-          "adamini",
-          1
-        ],
-        [
-          "catlatiyor",
-          1
-        ]
-      ],
-      "cuplikan_lokal": "[Arka Nakarat]\nOcagina dustum, yavru\nKucagina dustum, yavru\nSicagina dustum, yavru\nEl aman\nOcagina dustum, yavru\nKucagina dustum, yavru\nSicagina dustum, yavru\nEl aman\n[Bolum]\nTakmis koluna elin adamini\nBeni orta yerimden catlatiyor\nAgzinda sakizi sisirip sisirip\nArsiz arsiz patlatiyor\n[On Nakarat]\nBiz boyle mi gorduk babamizdan?\nEle gune rezil olduk\nYeni adet gelmis eski koye, vah\nDostlar mahvolduk\n[Nakarat]\nSeni gidi findikkiran\nYilani deliginden cikaran\nKaderim, puskullu belam\nYakalarsam (Muck",
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Arka Nakarat]\nOcağına düştüm, yavru\nKucağına düştüm, yavru\nSıcağına düştüm, yavru\nEl aman\nOcağına düştüm, yavru\nKucağına düştüm, yavru\nSıcağına düştüm, yavru\nEl aman\n[Bölüm]\nTakmış koluna elin adamını\nBeni orta yerimden çatlatıyor\nAğzında sakızı şişirip şişirip\nArsız arsız patlatıyor\n[Ön Nakarat]\nBiz böyle mi gördük babamızdan?\nEle güne rezil olduk\nYeni âdet gelmiş eski köye, vah\nDostlar mahvolduk\n[Nakarat]\nSeni gidi fındıkkıran\nYılanı deliğinden çıkaran\nKaderim, püsküllü belam\nYakalarsam (Muck",
       "cuplikan_manusia": "[Arka Nakarat]\nOcagına dustum, yavru\nKucagına dustum, yavru\nSıcagına dustum, yavru\nEl aman\nOcagına dustum, yavru\nKucagına dustum, yavru\nSıcagına dustum, yavru\nEl aman\n[Bolum]\nTakmıs koluna elin adamını\nBeni orta yerimden catlatıyor\nAgzında sakızı sisirip sisirip\nArsız arsız patlatıyor\n[On Nakarat]\nBiz boyle mi gorduk babamızdan?\nEle gune rezil olduk\nYeni adet gelmis eski koye, vah\nDostlar mahvolduk\n[Nakarat]\nSeni gidi fındıkkıran\nYılanı deliginden cıkaran\nKaderim, puskullu belam\nYakalarsam (Muck",
       "lagu": "Şımarık",
       "asli_judul": "Şımarık"
@@ -189,251 +87,51 @@
       "kata_manusia": 156,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[Pre-Chorus]\nAngel, I wake up\nAnd live my dreams\nEndlessly\nCrazy for you\n[Chorus]\nCan you feel the rhythm in my heart?\nThe beat's going dum tek tek\nAlways out it like there's no limit\nFeels like there's no way back\nCan you feel the rhythm in my heart?\nThe beat's going dum tek tek\nAlways out it like there's no limit\nFeels like there's no way back\n[Interlude]\nCan you feel the rhythm in my heart?\n[Chorus]\nCan you feel the rhythm in my heart?\nThe beat's going dum tek tek\nAlways louder like there's n",
+      "cuplikan_lokal": "[Pre-Chorus]\nAngel, I wake up\nAnd live my dreams\nEndlessly\nCrazy for you\n[Chorus]\nCan you feel the rhythm in my heart?\nThe beat's going düm tek tek\nAlways out it like there's no limit\nFeels like there's no way back\nCan you feel the rhythm in my heart?\nThe beat's going düm tek tek\nAlways out it like there's no limit\nFeels like there's no way back\n[Interlude]\nCan you feel the rhythm in my heart?\n[Chorus]\nCan you feel the rhythm in my heart?\nThe beat's going düm tek tek\nAlways louder like there's n",
       "cuplikan_manusia": "[Pre-Chorus]\nAngel, I wake up\nAnd live my dreams\nEndlessly\nCrazy for you\n[Chorus]\nCan you feel the rhythm in my heart?\nThe beat's going dum tek tek\nAlways out it like there's no limit\nFeels like there's no way back\nCan you feel the rhythm in my heart?\nThe beat's going dum tek tek\nAlways out it like there's no limit\nFeels like there's no way back\n[Interlude]\nCan you feel the rhythm in my heart?\n[Chorus]\nCan you feel the rhythm in my heart?\nThe beat's going dum tek tek\nAlways louder like there's n",
       "lagu": "Düm Tek Tek",
       "asli_judul": "Düm Tek Tek"
     },
     {
-      "recall": 0.677,
-      "precision": 0.778,
+      "recall": 1.0,
+      "precision": 1.0,
       "kata_manusia": 136,
-      "top_hilang": [
-        [
-          "m",
-          8
-        ],
-        [
-          "vard",
-          6
-        ],
-        [
-          "baskas",
-          4
-        ],
-        [
-          "n",
-          4
-        ],
-        [
-          "anl",
-          4
-        ],
-        [
-          "yor",
-          4
-        ],
-        [
-          "l",
-          3
-        ],
-        [
-          "sazlar",
-          2
-        ],
-        [
-          "rmaklar",
-          2
-        ],
-        [
-          "cak",
-          2
-        ],
-        [
-          "taslar",
-          2
-        ],
-        [
-          "karn",
-          2
-        ],
-        [
-          "ac",
-          2
-        ],
-        [
-          "kt",
-          2
-        ],
-        [
-          "nas",
-          1
-        ]
-      ],
-      "top_lebih": [
-        [
-          "vardi",
-          6
-        ],
-        [
-          "baskasin",
-          4
-        ],
-        [
-          "anliyor",
-          4
-        ],
-        [
-          "sazlarim",
-          2
-        ],
-        [
-          "irmaklarim",
-          2
-        ],
-        [
-          "cakil",
-          2
-        ],
-        [
-          "taslarim",
-          2
-        ],
-        [
-          "karnim",
-          2
-        ],
-        [
-          "acikti",
-          2
-        ],
-        [
-          "nasil",
-          1
-        ]
-      ],
-      "cuplikan_lokal": "[Enstrumantal & Geri Vokal]\n[Bolum 2]\nGulumse, hadi gulumse bulutlar gitsin\nYoksa ben nasil yenilenirim?\nHadi gulumse\nBelki sehre bir film gelir\nSazlarim vardi, irmaklarim vardi\nCakil taslarim vardi benim\nAma sen baskasin, anliyor musun?\nBaskasin\nSazlarim vardi, irmaklarim vardi\nCakil taslarim vardi benim\nAma sen baskasin, anliyor musun?\nBaskasin\n[Nakarat]\nTut ki karnim acikti, anneme kustum\nTum sehir bana kuskun\nBir kedim bile yok, anliyor musun?\nHadi gulumse\nTut ki karnim acikti, anneme kustum",
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Enstrümantal & Geri Vokal]\n[Bölüm 2]\nGülümse, hadi gülümse bulutlar gitsin\nYoksa ben nasıl yenilenirim?\nHadi gülümse\nBelki şehre bir film gelir\nSazlarım vardı, ırmaklarım vardı\nÇakıl taşlarım vardı benim\nAma sen başkasın, anlıyor musun?\nBaşkasın\nSazlarım vardı, ırmaklarım vardı\nÇakıl taşlarım vardı benim\nAma sen başkasın, anlıyor musun?\nBaşkasın\n[Nakarat]\nTut ki karnım acıktı, anneme küstüm\nTüm şehir bana küskün\nBir kedim bile yok, anlıyor musun?\nHadi gülümse\nTut ki karnım acıktı, anneme küstüm",
       "cuplikan_manusia": "[Enstrumantal & Geri Vokal]\n[Bolum 2]\nGulumse, hadi gulumse bulutlar gitsin\nYoksa ben nasıl yenilenirim?\nHadi gulumse\nBelki sehre bir film gelir\nSazlarım vardı, ırmaklarım vardı\nCakıl taslarım vardı benim\nAma sen baskasın, anlıyor musun?\nBaskasın\nSazlarım vardı, ırmaklarım vardı\nCakıl taslarım vardı benim\nAma sen baskasın, anlıyor musun?\nBaskasın\n[Nakarat]\nTut ki karnım acıktı, anneme kustum\nTum sehir bana kuskun\nBir kedim bile yok, anlıyor musun?\nHadi gulumse\nTut ki karnım acıktı, anneme kustum",
       "lagu": "Gülümse",
       "asli_judul": "Gülümse"
     },
     {
-      "recall": 0.72,
-      "precision": 0.818,
+      "recall": 1.0,
+      "precision": 1.0,
       "kata_manusia": 33,
-      "top_hilang": [
-        [
-          "k",
-          3
-        ],
-        [
-          "yamet",
-          2
-        ],
-        [
-          "z",
-          1
-        ],
-        [
-          "yaratt",
-          1
-        ],
-        [
-          "n",
-          1
-        ],
-        [
-          "sallan",
-          1
-        ],
-        [
-          "r",
-          1
-        ]
-      ],
-      "top_lebih": [
-        [
-          "kiyamet",
-          2
-        ],
-        [
-          "kiz",
-          1
-        ],
-        [
-          "yarattin",
-          1
-        ],
-        [
-          "sallanir",
-          1
-        ]
-      ],
-      "cuplikan_lokal": "[Nakarat]\nFelaket, bu kiz bi' afet, bi' afet\nGozun gozume degse kopar kiyamet, kiyamet\nYarattin dunyamda zelzele, hala sallanir bu hergele\nKaybettim kalbimi ben yine, ah, felaket, felaket",
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Nakarat]\nFelaket, bu kız bi' afet, bi' afet\nGözün gözüme değse kopar kıyamet, kıyamet\nYarattın dünyamda zelzele, hâlâ sallanır bu hergele\nKaybettim kalbimi ben yine, ah, felaket, felaket",
       "cuplikan_manusia": "[Nakarat]\nFelaket, bu kız bi' afet, bi' afet\nGozun gozume degse kopar kıyamet, kıyamet\nYarattın dunyamda zelzele, hala sallanır bu hergele\nKaybettim kalbimi ben yine, ah, felaket, felaket",
       "lagu": "Felaket",
       "asli_judul": "Felaket"
     },
     {
-      "recall": 0.722,
-      "precision": 0.867,
+      "recall": 1.0,
+      "precision": 1.0,
       "kata_manusia": 37,
-      "top_hilang": [
-        [
-          "b",
-          2
-        ],
-        [
-          "rak",
-          2
-        ],
-        [
-          "yabanc",
-          2
-        ],
-        [
-          "y",
-          2
-        ],
-        [
-          "m",
-          2
-        ]
-      ],
-      "top_lebih": [
-        [
-          "birak",
-          2
-        ],
-        [
-          "yabanciyim",
-          2
-        ]
-      ],
-      "cuplikan_lokal": "[Enstrumantal Ara]\n[Nakarat]\nBeni benimle birak\nBeni benimle bu cehennemde\nRuhum senden cok uzak\nYabanciyim senin cennetine\nBeni benimle birak\nBeni benimle bu cehennemde\nRuhum senden cok uzak\nYabanciyim senin cennetine",
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "[Enstrümantal Ara]\n[Nakarat]\nBeni benimle bırak\nBeni benimle bu cehennemde\nRuhum senden çok uzak\nYabancıyım senin cennetine\nBeni benimle bırak\nBeni benimle bu cehennemde\nRuhum senden çok uzak\nYabancıyım senin cennetine",
       "cuplikan_manusia": "[Enstrumantal Ara]\n[Nakarat]\nBeni benimle bırak\nBeni benimle bu cehennemde\nRuhum senden cok uzak\nYabancıyım senin cennetine\nBeni benimle bırak\nBeni benimle bu cehennemde\nRuhum senden cok uzak\nYabancıyım senin cennetine",
       "lagu": "Beni Benimle Bırak",
       "asli_judul": "Beni Benimle Bırak"
     },
     {
-      "recall": 0.714,
-      "precision": 0.909,
+      "recall": 1.0,
+      "precision": 1.0,
       "kata_manusia": 32,
-      "top_hilang": [
-        [
-          "k",
-          2
-        ],
-        [
-          "r",
-          2
-        ],
-        [
-          "lmas",
-          2
-        ],
-        [
-          "n",
-          2
-        ]
-      ],
-      "top_lebih": [
-        [
-          "kirilmasin",
-          2
-        ]
-      ],
-      "cuplikan_lokal": "Kirilmasin diye durur kalbim\nUsul usul bedeni asar ask\nAsk olmez biz oluruz\nKirilmasin diye durur kalbim\nUsul usul bedeni asar ask\nAsk olmez biz oluruz",
+      "top_hilang": [],
+      "top_lebih": [],
+      "cuplikan_lokal": "Kırılmasın diye durur kalbim\nUsul usul bedeni aşar aşk\nAşk ölmez biz ölürüz\nKırılmasın diye durur kalbim\nUsul usul bedeni aşar aşk\nAşk ölmez biz ölürüz",
       "cuplikan_manusia": "Kırılmasın diye durur kalbim\nUsul usul bedeni asar ask\nAsk olmez biz oluruz\nKırılmasın diye durur kalbim\nUsul usul bedeni asar ask\nAsk olmez biz oluruz",
       "lagu": "Aşk Ölmez, Biz Ölürüz",
       "asli_judul": "Aşk Ölmez, Biz Ölürüz"
@@ -454,111 +152,10 @@
     "jumlah_ref_manusia": 0,
     "jumlah_ref_lokal_otomatis": 6,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.738,
-    "precision_rata2": 0.85,
+    "recall_rata2": 1.0,
+    "precision_rata2": 1.0,
     "recall_manusia_rata2": null,
-    "kata_hilang_paling_sering": [
-      [
-        "na",
-        12
-      ],
-      [
-        "m",
-        10
-      ],
-      [
-        "y",
-        8
-      ],
-      [
-        "n",
-        7
-      ],
-      [
-        "f",
-        6
-      ],
-      [
-        "nd",
-        6
-      ],
-      [
-        "kk",
-        6
-      ],
-      [
-        "ran",
-        6
-      ],
-      [
-        "lan",
-        6
-      ],
-      [
-        "c",
-        6
-      ],
-      [
-        "karan",
-        6
-      ],
-      [
-        "yor",
-        6
-      ],
-      [
-        "vard",
-        6
-      ],
-      [
-        "s",
-        5
-      ],
-      [
-        "k",
-        5
-      ],
-      [
-        "ocag",
-        4
-      ],
-      [
-        "kucag",
-        4
-      ],
-      [
-        "cag",
-        4
-      ],
-      [
-        "z",
-        4
-      ],
-      [
-        "baskas",
-        4
-      ],
-      [
-        "anl",
-        4
-      ],
-      [
-        "l",
-        3
-      ],
-      [
-        "r",
-        3
-      ],
-      [
-        "sazlar",
-        2
-      ],
-      [
-        "rmaklar",
-        2
-      ]
-    ]
+    "kata_hilang_paling_sering": []
   },
   "fetch_gagal": []
 }

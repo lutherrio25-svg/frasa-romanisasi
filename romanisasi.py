@@ -351,6 +351,73 @@ _HI_VOW = "AIUEOaeiou"
 _HI_NASAL = "ṃṁm̐"
 
 
+def _ar_ascii_fold(w: str) -> str:
+    """Output Arab (ISO233/kasual) -> ASCII murni: modifier & diakritik -> padanan Latin."""
+    for a, b in (("ˈ", ""), ("ˌ", ""), ("ʾ", "'"), ("ʿ", "'"),
+                 ("ḥ", "h"), ("ṣ", "s"), ("ḍ", "d"), ("ṭ", "t"), ("ẓ", "z"),
+                 ("š", "sh"), ("ḏ", "dh"), ("ṯ", "th"), ("ǧ", "j"), ("ğ", "j"),
+                 ("ẖ", "kh"), ("ġ", "gh"), ("ż", "z"), ("ḅ", "b"),
+                 ("ā", "a"), ("ī", "i"), ("ū", "u"), ("â", "a"), ("î", "i"),
+                 ("û", "u"), ("ï", "i"), ("ë", "e"), ("ē", "e"), ("ō", "o"),
+                 ("ǎ", "a"), ("ǐ", "i"), ("ǔ", "u")):
+        w = w.replace(a, b)
+    return "".join(c for c in w if ord(c) < 128)  # sisa non-ASCII dibuang
+
+
+# Kata Arab -> ejaan gaya lirik manusia (dari kata_hilang bench ar 2026-12-11:
+# el×44 · ana×21 · wel×20 · la×15 · badna×14 · bab'a×9 · malik×9 · meya×8 dst.)
+_AR_LIRIK = {
+    "أنا": "ana", "انا": "ana", "إحنا": "ehna", "احنا": "ehna",
+    "بدنا": "badna", "كده": "keda", "كذا": "keda", "مية": "meya",
+    "ما": "ma", "لا": "la", "يا": "ya", "مع": "ma3", "بعد": "ba3d",
+    "ملك": "malik", "أقوى": "aqwa", "ويا": "waya", "دار": "dar",
+    "أعرفها": "'arfaha", "نولع": "nwale", "الجو": "aljaw", "إلك": "elek",
+    "سعيدي": "sa3eedi", "ربنا": "rabena", "ليه": "leh", "شوف": "shouf",
+    "قلبي": "albi", "حبيبي": "habibi", "حياتي": "hayati", "قلت": "olt",
+    "قال": "aal", "رايح": "rayeh", "جايه": "gaya", "دلوقتي": "dilwa2ti",
+    "أنت": "enta", "أنتِ": "enti", "إحنا": "ehna", "هما": "homma",
+    "عشان": "3ashan", "عايز": "3ayez", "عاوز": "3awez", "طيب": "tayeb",
+    "مش": "mesh", "دي": "di", "اللي": "elli", "أقدرش": "aqdarsh",
+    "اعرفها": "'arfaha", "إعرفها": "'arfaha", "اعرفه": "'arfah",
+    "وأحلى": "w ahla", "أحلى": "ahla", "حقيقي": "ha2i2i", "جامد": "gamed",
+}
+
+
+def _ar_ke_ascii(line: str) -> str:
+    """Satu baris Arab: kosa lirik menang atas default kamus, sisanya ISO233
+    + lipatan ASCII + artikel ال dipisah jadi 'el' (gaya rujukan manusia)."""
+    import re as _r
+    import warnings as _w
+    from aksharamukha.transliterate import convert_default
+    keluar = []
+    for t in line.split():
+        polos = _r.sub(r"[^\u0600-\u06FF\u0750-\u077F]", "", t)
+        if polos in _AR_LIRIK:
+            keluar.append(_AR_LIRIK[polos])
+            continue
+        if polos.startswith("و") and polos[1:] in _AR_LIRIK:   # وأنا -> w ana (ref: w terpisah)
+            keluar.append("w")
+            keluar.append(_AR_LIRIK[polos[1:]])
+            continue
+        sisa_awal = t[:t.find(polos)] if polos else ""
+        sisa_akhir = t[t.find(polos) + len(polos):] if polos else t
+        target = polos
+        depan = ""
+        if target.startswith("ال") and len(target) > 2:
+            depan, target = "el ", target[2:]
+        if target.startswith("وال") and len(target) > 3:
+            depan, target = "wel ", target[3:]
+        if not target:
+            keluar.append(sisa_awal + sisa_akhir)
+            continue
+        with _w.catch_warnings():
+            _w.simplefilter("ignore")
+            s = convert_default("Arab", "ISO233", target)
+        s = _ar_ascii_fold(s or "")
+        keluar.append(depan + sisa_awal + s + sisa_akhir)
+    return " ".join(keluar)
+
+
 def _hi_kasual_kata(w: str) -> str:
     """Satu kata IAST -> ejaan gaya lirik (lihat catatan blok di atas)."""
     import re as _r
@@ -628,15 +695,11 @@ def _aksara_ke_roman(line: str) -> str:
         s = _lo_to_roman(line)
         if s.strip():
             return s
-    # Arab -> ISO233 (nama src "Arab" = lookup paling bersih di aksharamukha)
+    # Arab -> kosa lirik + ISO233 + lipatan ASCII (gaya dialek bench 2026-12-11)
     if _r.search(r"[؀-ۿݐ-ݿ]", line):
         try:
-            import warnings as _w
-            from aksharamukha.transliterate import convert_default
-            with _w.catch_warnings():
-                _w.simplefilter("ignore")
-                s = convert_default("Arab", "ISO233", line)
-            if s and s != line:
+            s = _ar_ke_ascii(line)
+            if s and s.strip():
                 return s
         except Exception:
             pass

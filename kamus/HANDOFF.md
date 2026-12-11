@@ -8,10 +8,10 @@
 | Lapisan | Status | Isi |
 |---|---|---|
 | `00-karakter/` | ✅ SELESAI | 19 file · 60 aksara · 2.247 titik angka/119 blok · **P\* 860 / S\* 8.760 (UCD 18.0.0)** · `batas-kelas-karakter.md` (7 kelas + 12 jebakan) · **4 file `daftar-lengkap*`** (keluaran parser UCD 18.0.0: L\* 158.172 · M\* 2.580 · N\* 2.247 · P\*+S\* 9.620 · Z\* 19 · C\*) |
-| `01-kata/` | ✅ SELESAI (aliran penuh) | 16 fondasi + **165 file bank** (abjad + `Frek`; maks 20.000/file) · **3.085.881 baris** — **Romanisasi 1.773.214** (mesin xx.py) + **Arti 3.532** (sumber 03) terisi; format baris: `| № | Kata | Romanisasi | Arti | Frek |`
-| `02-kalimat/` | ✅ SELESAI (+romanisasi) | 18 file · **893 kalimat · 15 bahasa** = 743 Tatoeba (CC BY2.0+ID) + 150 disusun · **kolom Romanisasi (mesin) di seluruh 893 baris** (data uji baca lirik) · cakupan kosakata vs 01-kata 99,94% (3.202/3.204; 2 sisanya typo sumber) |
-| `03-arti-dan-bukti/` | ✅ SELESAI (+alignmen) | 16 file · 3.522 padanan + 411 pasangan kalimat ber-ID + **339 padanan/gloss alignmen (jarak 1)** + **1.919 kandidat (jarak 2–3, perlu verifikasi penutur)** · kolom Ucapan (romanisasi mesin) · KBBI diterapkan · audit lolos |
-| `04-tata-bahasa/` | ✅ (+label jenis +POS massal) | 17 dok + **15 `label-<lang>.json`** · POS Swadesh 3.105 · partikel/konjungsi 2.017 · ragam · **label jenis 283.636 token** · **mesin/pos 1.021.339 token (ja/zh/th 100%)** + tier Frek — bank 3 jt token terklasifikasi utk terjemahan |
+| `01-kata/` | ✅ SELESAI (aliran penuh) | 16 fondasi + **165 file bank** (abjad + `Frek`; maks 20.000/file) · **3.085.881 baris** — **Romanisasi 1.773.213** (mesin xx.py) + **Arti 3.532** (sumber 03) terisi; format baris: `| № | Kata | Romanisasi | Arti | Frek |`
+| `02-kalimat/` | ✅ SELESAI (+romanisasi) | 18 file · **893 kalimat · 15 bahasa** = 743 Tatoeba (CC BY2.0+ID) + 150 disusun · **kolom Romanisasi (mesin) di seluruh 893 baris** (`—` = identik/utuh bahasa Latin) · cakupan kosakata vs 01-kata 99,02% (audit ulang 2026-12-11: 5.764/5.821 token; sisanya elisi+typo sumber) |
+| `03-arti-dan-bukti/` | ✅ SELESAI (+alignmen) | 16 file · 3.522 padanan + 363 baris pasangan kalimat ber-ID (49 ind · 314 eng) + **339 padanan/gloss alignmen (jarak 1)** + **1.919 kandidat (jarak 2–3, perlu verifikasi penutur)** · kolom Ucapan (romanisasi mesin) · KBBI diterapkan · audit lolos |
+| `04-tata-bahasa/` | ✅ (+label jenis +POS massal) | 17 dok + **15 `label-<lang>.json`** · POS Swadesh 3.105 · partikel/konjungsi 2.017 · ragam · **label jenis 283.636 token** · **mesin/pos 1.208.636 token (ja/zh/th 100% · en 62%)** + tier Frek — bank 3 jt token terklasifikasi utk terjemahan |
 
 ## 2. PERUBAHAN PENTING SESI INI — jangan dilawan
 
@@ -116,7 +116,7 @@
              · P* 860 (643+80+78+27+12+10+10) · S* 8.760 (7.561+1.005+127+67)
              — UCD 18.0.0 · 60 aksara · 77 set digit
 01-kata    : 16 fondasi + 165 file bank · 3.085.881 baris
-             · Rom 1.773.214 · Arti 3.532 · abjad + Frek · maks 20.000/file
+             · Rom 1.773.213 · Arti 3.532 · abjad + Frek · maks 20.000/file
              · Swadesh 206/207 + daftar lengkap kata (wordfreq penuh / TNC th;
              raksasa = 50.000 teratas) · bank lemma ms370 tl386 vi272
              · en-uk 103+65=168 (glosarium; frekuensi = english.md)

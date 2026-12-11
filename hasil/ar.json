@@ -75,11 +75,11 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 68,
+      "kata_manusia": 54,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[ʾllʾzmẗ]\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʿʾk qlby\nWʾllh wlʾ bnsʾk\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʾlyš ġyrk ḥbyb qlby\nYʾ ˈʾḥlỳ mlʾk\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʿʾk qlby\nWʾllh wlʾ bnsʾk\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʾlyš ġyrk ḥbyb qlby\nYʾ ˈʾḥlỳ mlʾk",
-      "cuplikan_manusia": "[ʾllʾzmẗ]\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʿʾk qlby\nWʾllh wlʾ bnsʾk\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʾlyš ġyrk ḥbyb qlby\nYʾ ˈʾḥlỳ mlʾk\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʿʾk qlby\nWʾllh wlʾ bnsʾk\nMʿʾk qlby\nWblʾš tġyb ʿny btwḥšny\nMʾlyš ġyrk ḥbyb qlby\nYʾ ˈʾḥlỳ mlʾk",
+      "cuplikan_lokal": "El [l'zm]\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM''k albi\nWel lh w la bns'k\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM'lysh ghyrk hbyb albi\nYa ahla ml'k\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM''k albi\nWel lh w la bns'k\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM'lysh ghyrk hbyb albi\nYa ahla ml'k",
+      "cuplikan_manusia": "El [l'zm]\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM''k albi\nWel lh w la bns'k\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM'lysh ghyrk hbyb albi\nYa ahla ml'k\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM''k albi\nWel lh w la bns'k\nM''k albi\nWbl'sh tghyb 'ny btwhshny\nM'lysh ghyrk hbyb albi\nYa ahla ml'k",
       "ref": "lokal-otomatis",
       "lagu": "Maak Alby - معاك قلبي",
       "asli_judul": "Maak Alby - معاك قلبي"
@@ -87,63 +87,27 @@
     {
       "recall": 1.0,
       "precision": 1.0,
-      "kata_manusia": 175,
+      "kata_manusia": 200,
       "top_hilang": [],
       "top_lebih": [],
-      "cuplikan_lokal": "[Pre-Chorus]\nBut don't despair and never lose hope\n'Cause Allah is always by your side\n[Chorus]\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nYou'll find your way\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nYou'll find your way\n[Instrumental Break]\n[Bridge]\nTurn to Allah\nHe's never far away\nPut your trust in Him, raise your hands and pray\nʾâh, yʾ ʾllh\nGuide my steps, don't let me go astray\nYou're the only one who can show me the way\nShow me the way, show me the way\nShow me the way\n[Chorus]\nˌʾn šʾ¦ ʾllh\nˌʾn ",
-      "cuplikan_manusia": "[Pre-Chorus]\nBut don't despair and never lose hope\n'Cause Allah is always by your side\n[Chorus]\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nYou'll find your way\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nˌʾn šʾ¦ ʾllh\nYou'll find your way\n[Instrumental Break]\n[Bridge]\nTurn to Allah\nHe's never far away\nPut your trust in Him, raise your hands and pray\nʾâh, yʾ ʾllh\nGuide my steps, don't let me go astray\nYou're the only one who can show me the way\nShow me the way, show me the way\nShow me the way\n[Chorus]\nˌʾn šʾ¦ ʾllh\nˌʾn ",
+      "cuplikan_lokal": "[Pre-Chorus]\nBut don't despair and never lose hope\n'Cause Allah is always by your side\n[Chorus]\n'n sh' el lh\n'n sh' el lh\n'n sh' el lh\nYou'll find your way\n'n sh' el lh\n'n sh' el lh\n'n sh' el lh\nYou'll find your way\n[Instrumental Break]\n[Bridge]\nTurn to Allah\nHe's never far away\nPut your trust in Him, raise your hands and pray\n'ah, ya el lh\nGuide my steps, don't let me go astray\nYou're the only one who can show me the way\nShow me the way, show me the way\nShow me the way\n[Chorus]\n'n sh' el lh\n'n ",
+      "cuplikan_manusia": "[Pre-Chorus]\nBut don't despair and never lose hope\n'Cause Allah is always by your side\n[Chorus]\n'n sh' el lh\n'n sh' el lh\n'n sh' el lh\nYou'll find your way\n'n sh' el lh\n'n sh' el lh\n'n sh' el lh\nYou'll find your way\n[Instrumental Break]\n[Bridge]\nTurn to Allah\nHe's never far away\nPut your trust in Him, raise your hands and pray\n'ah, ya el lh\nGuide my steps, don't let me go astray\nYou're the only one who can show me the way\nShow me the way, show me the way\nShow me the way\n[Chorus]\n'n sh' el lh\n'n ",
       "ref": "lokal-otomatis",
       "lagu": "Insha Allah - إن شاء الله",
       "asli_judul": "Insha Allah - إن شاء الله"
     },
     {
-      "recall": 0.01,
-      "precision": 0.01,
+      "recall": 0.137,
+      "precision": 0.14,
       "kata_manusia": 318,
       "top_hilang": [
-        [
-          "el",
-          44
-        ],
-        [
-          "wel",
-          20
-        ],
-        [
-          "meya",
-          8
-        ],
-        [
-          "sa3eedi",
-          7
-        ],
         [
           "3a",
           6
         ],
         [
-          "keda",
-          6
-        ],
-        [
-          "ehna",
-          6
-        ],
-        [
-          "waya",
-          6
-        ],
-        [
           "ba3d",
           6
-        ],
-        [
-          "aqwa",
-          6
-        ],
-        [
-          "di",
-          5
         ],
         [
           "oom",
@@ -160,59 +124,95 @@
         [
           "eskandarani",
           4
+        ],
+        [
+          "hagi",
+          4
+        ],
+        [
+          "sohagi",
+          4
+        ],
+        [
+          "qenawi",
+          4
+        ],
+        [
+          "sinawi",
+          4
+        ],
+        [
+          "mahallawi",
+          4
+        ],
+        [
+          "elly",
+          4
+        ],
+        [
+          "nouba",
+          4
+        ],
+        [
+          "gemal",
+          4
+        ],
+        [
+          "donya",
+          4
         ]
       ],
       "top_lebih": [
         [
-          "l",
-          21
+          "'",
+          6
         ],
         [
-          "wy",
-          18
+          "lm",
+          6
         ],
         [
-          "b",
-          11
+          "b'd",
+          6
         ],
         [
-          "m",
-          11
+          "qwm",
+          4
         ],
         [
-          "d",
-          10
+          "n'dy",
+          4
         ],
         [
-          "dy",
-          9
+          "s'ydy",
+          4
         ],
         [
-          "h",
-          8
+          "shb'b",
+          4
         ],
         [
-          "n",
-          8
+          "'skndr'ny",
+          4
         ],
         [
-          "gy",
-          8
+          "h'jy",
+          4
         ],
         [
-          "myt",
-          8
+          "swh'jy",
+          4
         ]
       ],
-      "cuplikan_lokal": "[ʾlmqṭʿ ʾlṯʾny]\nBḥyry mnwfy ˈʾw dmyʾṭy\nDwl ˈʾqrbly mn ˌʾẖwʾty\nḤlʾyb ˈʾhl wqrʾyb\nTnʾdylhm rwḥ\nWˈʾktr ḥʾǧẗ fyhʾ myzẗ\nNšwf ḥbʾybnʾ fy ʾlǧyzẗ\nYʾ mrḥb, ˈʾlf ẖṭwẗ ʿzyzẗ\nBnʾs mṭrwḥ\n[ʾllʾzmẗ]\nQwm nʾdy ʿ ʾlṣʿydy wˌʾbn ˈʾẖwk ʾlbwr sʿydy\nWʾlšbʾb ʾlˌʾskndrʾny, ʾllmẗ dy lmẗ rǧʾl\nWˈʾnʾ hʾǧy mʿ ʾlswhʾǧy wʾlqnʾwy wʾlsynʾwy\nWʾlmḥlʾwy ʾlly myẗ myẗ wʾlnwbẗ ʾlǧumʾl\nMʾ twṣyš ʾlswʾysẗ, ʾldnyʾ hʾyṣẗ kdh kdh\nWʾlˌʾsmʾʿlʾwyẗ yʾmʾ kʾdwʾ ʾlʿdʾ\nKlmny ʿ ʾlšrʾqwẗ, wˌʾḥnʾ wyʾ bʿḍ ˈʾqwỳ\nWˌʾḥnʾ wyʾ bʿḍ ˈʾqwỳ wˈʾmlnʾ kbyr\n[ʾlmqṭʿ",
+      "cuplikan_lokal": "El [mqt' el th'ny]\nBhyry mnwfy 'w dmy'ty\nDwl 'qrbly mn 'khw'ty\nHl'yb 'hl wqr'yb\nTn'dylhm rwh\nW'ktr h'j fyh' myz\nNshwf hb'ybn' fy el jyz\nYa mrhb, 'lf khtw 'zyz\nBn's mtrwh\nEl [l'zm]\nQwm n'dy ' el s'ydy w'bn 'khwk el bwr sa3eedi\nWel shb'b el 'skndr'ny, el lm di lm rj'l\nW ana h'jy ma3 el swh'jy wel qn'wy wel syn'wy\nWel mhl'wy elli meya meya wel nwb el jum'l\nMa twsysh el sw'ys, el dny' h'ys keda keda\nWel 'sm''l'wy y'm' k'dw' el 'd'\nKlmny ' el shr'qw, w ehna waya b'd aqwa\nW ehna waya b'd aqwa w'mln' k",
       "cuplikan_manusia": "[El-Mat'a' El-Tani]\nBehēri Menoufi aw Demyati\nDol aqrabli men ekh wati\nHalaib ahl w-araayeb\nTenadilehom rooh\nW aktar haga feha meeza\nNeshof habayebna fel-Geeza\nYa marhab, alf khotwa 3azeeza\nBe-nas Matrouh\n[El-Lazma]\nOom nadi 3a el-Sa3eedi w-ebn akhook el-Bor Sa3eedi\nW-el-shabab el-Eskandarani, el-lamma di lammat regaal\nW-ana hagi ma3 el-Sohagi wel-Qenawi wel-Sinawi\nWel-Mahallawi elly meya meya wel-Nouba el-gemal\nMa tewasseesh el-Sawaysa, el-donya hayyasa keda keda\nWel-Isma3laweya yama kado el-3a",
       "ref": "manusia",
       "lagu": "Hussain Al Jassmi - Boushret Kheir | حسين الجسمي - بشرة خير (Romanized",
       "asli_judul": "Boushret Kheir - بشرة خير"
     },
     {
-      "recall": 0.049,
-      "precision": 0.053,
+      "recall": 0.122,
+      "precision": 0.139,
       "kata_manusia": 152,
       "top_hilang": [
         [
@@ -220,23 +220,11 @@
           14
         ],
         [
-          "nwale",
-          8
-        ],
-        [
-          "aljaw",
-          8
-        ],
-        [
           "yarayt",
           7
         ],
         [
           "elek",
-          6
-        ],
-        [
-          "ana",
           6
         ],
         [
@@ -264,6 +252,10 @@
           4
         ],
         [
+          "ah",
+          4
+        ],
+        [
           "waljawi",
           3
         ],
@@ -274,39 +266,35 @@
         [
           "nes",
           3
+        ],
+        [
+          "har",
+          3
+        ],
+        [
+          "letlo",
+          3
         ]
       ],
       "top_lebih": [
         [
-          "bd",
+          "bdn'",
           15
         ],
         [
-          "lgw",
-          11
+          "el",
+          14
         ],
         [
-          "y",
-          10
-        ],
-        [
-          "nhn",
+          "nhn'",
           9
         ],
         [
-          "lbyt",
+          "byt",
           8
         ],
         [
-          "w",
-          8
-        ],
-        [
-          "nwl",
-          8
-        ],
-        [
-          "ryt",
+          "y'ryt",
           7
         ],
         [
@@ -314,40 +302,36 @@
           6
         ],
         [
-          "ndy",
+          "ndy'",
           6
+        ],
+        [
+          "drb",
+          6
+        ],
+        [
+          "w",
+          6
+        ],
+        [
+          "ywl'n'",
+          3
         ]
       ],
-      "cuplikan_lokal": "[ʾllʾzmẗ]\nQlk ˈʾnʾ yʾryt nḍyʿ drb ʾlbyt\nQlk ˈʾnʾ yʾryt nḍyʿ drb ʾlbyt\nWʾlbyt yḍyʿnʾ\nBd꞉nʾ nwlʿ ʾlǧw wʾlǧw ywlʿnʾ\nNshr lṭlwʿ ʾlḍw nḥnʾ wʾlly mʿnʾ\nBd꞉nʾ nwlʿ ʾlǧw\n(yʾ lyly yʾ lyly yʾ lyl)\nBd꞉nʾ nwlʿ ʾlǧw\nBd꞉nʾ nwlʿ ʾlǧw\nBd꞉nʾ nwlʿ ʾlǧw\n[ʾlmqṭʿ ʾlṯʾny]\nNḥnʾ wshrʾnyn mʾ tsˈʾl nḥnʾ myn\nʾâh nḥnʾ wshrʾnyn mʾ tsˈʾl nḥnʾ myn\nBd꞉nʾ nrqṣ, bd꞉nʾ nġny, bd꞉nʾ nbqỳ mbswṭyn\nNḥnʾ wshrʾnyn (ʾâh) mʾ tsˈʾl nḥnʾ myn\nBd꞉nʾ nrqṣ, bd꞉nʾ nġny, bd꞉nʾ nbqỳ mbswṭyn\n[ʾllʾzmẗ]\nQlk ˈʾnʾ yʾryt (yʾryt) nḍyʿ drb ʾlbyt\nQlk ˈʾnʾ y",
+      "cuplikan_lokal": "El [l'zm]\nQlk ana y'ryt ndy' drb el byt\nQlk ana y'ryt ndy' drb el byt\nWel byt ydy'n'\nBdn' nwale aljaw w aljaw ywl'n'\nNshr ltlw' el dw nhn' w elli m'n'\nBdn' nwale aljaw\nYa lyly ya lyly ya lyl)\nBdn' nwale aljaw\nBdn' nwale aljaw\nBdn' nwale aljaw\nEl [mqt' el th'ny]\nNhn' wshr'nyn ma ts'l nhn' myn\n'ah nhn' wshr'nyn ma ts'l nhn' myn\nBdn' nrqs, bdn' nghny, bdn' nbq mbswtyn\nNhn' wshr'nyn ('ah) ma ts'l nhn' myn\nBdn' nrqs, bdn' nghny, bdn' nbq mbswtyn\nEl [l'zm]\nQlk ana y'ryt (y'ryt) ndy' drb el byt\nQlk ana",
       "cuplikan_manusia": "[Chorus]\nElek ana yarayt, enbayi dar balbayt\nElek ana yarayt, enbayi dar balbayt\nWalbayti diyena\n[Post-Chorus]\nBadna nwale aljaw, waljawi walena\nNes-har letlo aldaw nahana wally mena\nBadna nwale aljaw (Ya, li-li-ya, li-li-ya-lil)\nBadna nwale aljaw\nBadna nwale aljaw\nBadna nwale aljaw\n[Verse 2]\nNahanaw sahranin, ma tes-al nahana min\nNahanaw sahranin, ma tes-al nahana min\nBadna nur-es, badna n-khani, badna nib-ah mubsutin\nNahanaw sahranin (ah) ma tes-al nahana min\nBadna nur-es, badna n-khani, badna",
       "ref": "manusia",
       "lagu": "Nancy Ajram - Badna Nwalee El Jaw - بدنا نولع الجو (Romanized)",
       "asli_judul": "Badna Nwalee El Jaw - بدنا نولع الجو"
     },
     {
-      "recall": 0.0,
-      "precision": 0.0,
+      "recall": 0.085,
+      "precision": 0.109,
       "kata_manusia": 154,
       "top_hilang": [
         [
-          "ana",
-          13
-        ],
-        [
           "'arfaha",
           8
-        ],
-        [
-          "ma",
-          6
-        ],
-        [
-          "mesh",
-          6
-        ],
-        [
-          "aqdarsh",
-          5
         ],
         [
           "ghera",
@@ -355,10 +339,6 @@
         ],
         [
           "wa'mel",
-          5
-        ],
-        [
-          "elli",
           5
         ],
         [
@@ -388,65 +368,81 @@
         [
           "tareeqit",
           3
+        ],
+        [
+          "hubbak",
+          3
+        ],
+        [
+          "leya",
+          3
+        ],
+        [
+          "'alaya",
+          3
+        ],
+        [
+          "wla",
+          3
+        ],
+        [
+          "fag'ani",
+          3
         ]
       ],
       "top_lebih": [
         [
-          "h",
-          14
-        ],
-        [
-          "n",
-          11
-        ],
-        [
-          "w",
-          8
-        ],
-        [
-          "rf",
-          8
-        ],
-        [
-          "ly",
+          "''rf'h'",
           6
         ],
         [
-          "ml",
-          6
-        ],
-        [
-          "ms",
-          6
-        ],
-        [
-          "m",
+          "ghyr",
           5
         ],
         [
-          "gyr",
+          "''yz'h'",
           5
         ],
         [
-          "lly",
-          5
+          "'qwlk",
+          4
+        ],
+        [
+          "el",
+          3
+        ],
+        [
+          "ly'",
+          3
+        ],
+        [
+          "'w",
+          3
+        ],
+        [
+          "'ly'",
+          3
+        ],
+        [
+          "'yny'",
+          3
+        ],
+        [
+          "w''ml",
+          3
         ]
       ],
-      "cuplikan_lokal": "[ʾllʾzmẗ]\nMʾ ˈʾqdrš ˈʾqwlk ġyr kl ṭryqẗ ḥbk lyʾ\nˈʾw ġyr ʿlyʾ wlʾ fǧˈʾny fy mrẗ whʾtly hdyẗ\nWˌʾmlʾ ʿynyʾ wˌʾʿml ḥʾǧẗ ˈʾnʾ mš ʿʾrfʾhʾ\nˌʾmlʾ ʿynyʾ wˌʾʿml ḥʾǧẗ ˈʾnʾ mš ʿʾrfʾhʾ (ˈʾnʾ mš ʿʾrfʾhʾ)\nMʾ ˈʾqdrš ˈʾqwlk ḥly ʾldnyʾ fy ʿyny wġyr fyʾ\nLw mhmʾ knt qryb mny wknt qryb lyʾ\nMʾ ˈʾqdrš ˈʾqwlk škl ḥyʾtnʾ ʾlly ˈʾnʾ ʿʾyzʾhʾ (ʾlly ˈʾnʾ ʿʾyzʾhʾ)\nMʾ tʿrf lwḥdk škl ḥyʾtnʾ ʾlly ˈʾnʾ ʿʾyzʾhʾ\nMʾ ˈʾqdrš ˈʾqwlk ġyr kl ṭryqẗ ḥbk lyʾ\nˈʾw ġyr ʿlyʾ (ˈʾw ġyr ʿlyʾ) mrẗ whʾtly hdyẗ\nWˌʾmlʾ ʿynyʾ wˈʾʿml ḥʾǧẗ ˈʾnʾ mš ʿʾrfʾh",
+      "cuplikan_lokal": "El [l'zm]\nMa aqdarsh 'qwlk ghyr kl tryq hbk ly'\n'w ghyr 'ly' w la fj'ny fy mr wh'tly hdy\nW'ml' 'yny' w''ml h'j ana mesh ''rf'h'\n'ml' 'yny' w''ml h'j ana mesh ''rf'h' ana mesh ''rf'h')\nMa aqdarsh 'qwlk hly el dny' fy 'yny wghyr fy'\nLw mhm' knt qryb mny wknt qryb ly'\nMa aqdarsh 'qwlk shkl hy'tn' elli ana ''yz'h' elli ana ''yz'h')\nMa t'rf lwhdk shkl hy'tn' elli ana ''yz'h'\nMa aqdarsh 'qwlk ghyr kl tryq hbk ly'\n'w ghyr 'ly' ('w ghyr 'ly') mr wh'tly hdy\nW'ml' 'yny' w''ml h'j ana mesh ''rf'h' ana mesh",
       "cuplikan_manusia": "[Chorus]\nMa aqdarsh a'ulak ghaeera kul tareeqit hubbak leya\nAou ghera 'alaya wla fag'ani fi mara we hatli hedeya\nWemla 'enaya wa'mel haga ana mesh 'arfaha\nEmla 'enaya wa'mel haga ana mesh 'arfaha (Ana mesh 'arfaha)\nMa aqdarsh aqulak hali al-dunya fai 'eny we ghayar feya\nLaw mahma kunt qurayb meny we kunt qurayb leya\nMa aqdarsh aqulak shakl hayatna elli ana 'ayzaha (Elli ana 'ayzaha)\nMa te'raf lewahdk shakl hayatna elli ana 'ayzaha\nMa aqdarsh a'ulak ghaeera kul tareeqit hubbak leya\nAou ghera 'ala",
       "ref": "manusia",
       "lagu": "Nancy Ajram - نانسي عجرم - Fi Hagat - في حاجات (Romanized)",
       "asli_judul": "Fi Hagat - في حاجات"
     },
     {
-      "recall": 0.636,
-      "precision": 0.664,
+      "recall": 0.686,
+      "precision": 0.709,
       "kata_manusia": 296,
       "top_hilang": [
-        [
-          "la",
-          15
-        ],
         [
           "bab'a",
           9
@@ -464,15 +460,7 @@
           9
         ],
         [
-          "ana",
-          2
-        ],
-        [
           "ba'eit",
-          2
-        ],
-        [
-          "ya",
           2
         ],
         [
@@ -496,41 +484,41 @@
           1
         ],
         [
-          "habibi",
+          "'alab",
           1
         ],
         [
-          "'alab",
+          "kayani",
+          1
+        ],
+        [
+          "fe",
+          1
+        ],
+        [
+          "thawany",
+          1
+        ],
+        [
+          "naseeny",
           1
         ]
       ],
       "top_lebih": [
         [
-          "n",
-          14
+          "l'",
+          10
         ],
         [
-          "bbqy",
+          "bbq",
           9
         ],
         [
-          "lmlk",
+          "mlk",
           9
         ],
         [
-          "wl",
-          3
-        ],
-        [
-          "s",
-          2
-        ],
-        [
-          "ny",
-          2
-        ],
-        [
-          "y",
+          "wl'",
           2
         ],
         [
@@ -542,19 +530,31 @@
           1
         ],
         [
-          "hbyby",
+          "3ashan",
+          1
+        ],
+        [
+          "qlb",
+          1
+        ],
+        [
+          "ky'ny",
+          1
+        ],
+        [
+          "fy",
           1
         ]
       ],
-      "cuplikan_lokal": "[Part 2: Mohamed Ramadan]\nSihrt lyly (lʾ, lʾ, lʾ, lʾ, lʾ)\nʿšʾn ḥbyby (wlʾ, lʾ, lʾ, lʾ, lʾ)\nQlb kyʾny\nˈʾnʾ fy ṯwʾny bqyt nʾsyny (wlʾ, lʾ, lʾ, lʾ, lʾ)\nWbqit tshr ṭwl ʾllyl\nKl dqyqẗ bwḥšhʾ\nTnkšny wbnkšhʾ\nTzʿl mny ˈʾṣʾlḥhʾ\nʿmry mʾ ˈʾbʿd wlʾ ˈʾsybk yʾ ʾlly mḥlyly ʿyšty\nYʾ qmry ʿlšʾn wˈʾnʾ ǧnbk bbqỳ ʾlmlk ˈʾnʾ\nPistoleta, sie macht pow, pow, pow, pow, pow, pow, pow, pow, pow (Ah, bbqỳ ʾlmlk ˈʾnʾ)\nSitzt du mit mir, rauchst Ot, Ot, Ot, Ot, Ot, Ot, Ot, Ot (Ah, bbqỳ ʾlmlk ˈʾnʾ)\nSuper Soaker, sie macht pop,",
+      "cuplikan_lokal": "[Part 2: Mohamed Ramadan]\nSihrt lyly (l', l', l', l', la\n3ashan habibi (wl', l', l', l', la\nQlb ky'ny\nAna fy thw'ny bqyt n'syny (wl', l', l', l', la\nWbqit tshr twl el lyl\nKl dqyq bwhshh'\nTnkshny wbnkshh'\nTz'l mny 's'lhh'\n'mry ma 'b'd w la 'sybk ya elli mhlyly 'yshty\nYa qmry 'lsh'n w ana jnbk bbq el mlk ana\nPistoleta, sie macht pow, pow, pow, pow, pow, pow, pow, pow, pow (Ah, bbq el mlk ana\nSitzt du mit mir, rauchst Ot, Ot, Ot, Ot, Ot, Ot, Ot, Ot (Ah, bbq el mlk ana\nSuper Soaker, sie macht pop, p",
       "cuplikan_manusia": "[Part 2: Mohamed Ramadan]\nSehirt leily (La, la, la, la, la)\n'Ashan Habibi (W la, la, la, la, la)\n'Alab kayani\nAna fe thawany ba'eit naseeny (W la, la, la, la, la)\nWe ba'eit teshar tul el leil\nKul de'ee'a bawhashha\nTinkushni w bankushha\nTez'al menny asalehha\n'Omri ma 'ab'ed wala asybak ya elly  mehalily 'eshty\nYa 'amari 'alashan wa ana ganbak bab'a al-malik 'ana\n[Hook: Olexesh, Mohamed Ramadan & MC L da Vinte]\nPistoleta, sie macht pow, pow, pow, pow, pow, pow, pow, pow, pow (Ah, bab'a al-malik 'a",
       "ref": "manusia",
       "lagu": "Olexesh, MC L da Vinte & Mohamed Ramadan - محمد رمضان - Pow Pow Pow (R",
       "asli_judul": "Pow Pow Pow"
     },
     {
-      "recall": 0.0,
-      "precision": 0.0,
+      "recall": 0.136,
+      "precision": 0.158,
       "kata_manusia": 26,
       "top_hilang": [
         [
@@ -563,10 +563,6 @@
         ],
         [
           "law",
-          2
-        ],
-        [
-          "ma",
           2
         ],
         [
@@ -587,10 +583,6 @@
         ],
         [
           "is",
-          1
-        ],
-        [
-          "hayati",
           1
         ],
         [
@@ -616,51 +608,59 @@
         [
           "a",
           1
+        ],
+        [
+          "sibb",
+          1
+        ],
+        [
+          "iyyidik",
+          1
         ]
       ],
       "top_lebih": [
-        [
-          "m",
-          3
-        ],
         [
           "lw",
           2
         ],
         [
-          "k",
+          "ghyrk",
           2
         ],
         [
-          "gyrk",
-          2
-        ],
-        [
-          "ll",
+          "el",
           1
         ],
         [
-          "zmt",
+          "l'zm",
           1
         ],
         [
-          "ms",
+          "mesh",
           1
         ],
         [
-          "h",
+          "h'ysh",
           1
         ],
         [
-          "ys",
+          "m''k",
           1
         ],
         [
-          "hy",
+          "yfrqlysh",
+          1
+        ],
+        [
+          "mn",
+          1
+        ],
+        [
+          "msthyl",
           1
         ]
       ],
-      "cuplikan_lokal": "[ʾllʾzmẗ]\nLw mš hʿyš ḥyʾty mʿʾk\nMʾ yfrqlyš lw mn ġyrk\nMstḥyl ˈʾsyb ˌʾydyk wˈʾnsʾk\nDh ˈʾnʾ mʾ lyš ḥbyb ġyrk",
+      "cuplikan_lokal": "El [l'zm]\nLw mesh h'ysh hayati m''k\nMa yfrqlysh lw mn ghyrk\nMsthyl 'syb 'ydyk w'ns'k\nDh ana ma lysh hbyb ghyrk",
       "cuplikan_manusia": "[Chorus]\nWa-law mis ha-is hayati maʿak\nMa yifriq-lis law min gayrik\nMustahil a-sibb iyyidik wa-ansak\nDa ana millis habibi gayrik",
       "ref": "manusia",
       "lagu": "TUL8TE - Leh Benkhaby - ليه بنخبي ومش بنقول (Romanized)",
@@ -712,26 +712,10 @@
     "jumlah_ref_manusia": 6,
     "jumlah_ref_lokal_otomatis": 2,
     "jumlah_lewati": 2,
-    "recall_rata2": 0.456,
-    "precision_rata2": 0.46,
-    "recall_manusia_rata2": 0.275,
+    "recall_rata2": 0.515,
+    "precision_rata2": 0.526,
+    "recall_manusia_rata2": 0.353,
     "kata_hilang_paling_sering": [
-      [
-        "el",
-        44
-      ],
-      [
-        "ana",
-        21
-      ],
-      [
-        "wel",
-        20
-      ],
-      [
-        "la",
-        15
-      ],
       [
         "badna",
         14
@@ -753,28 +737,8 @@
         9
       ],
       [
-        "meya",
-        8
-      ],
-      [
-        "nwale",
-        8
-      ],
-      [
-        "aljaw",
-        8
-      ],
-      [
         "'arfaha",
         8
-      ],
-      [
-        "ma",
-        8
-      ],
-      [
-        "sa3eedi",
-        7
       ],
       [
         "yarayt",
@@ -785,23 +749,7 @@
         6
       ],
       [
-        "keda",
-        6
-      ],
-      [
-        "ehna",
-        6
-      ],
-      [
-        "waya",
-        6
-      ],
-      [
         "ba3d",
-        6
-      ],
-      [
-        "aqwa",
         6
       ],
       [
@@ -815,6 +763,58 @@
       [
         "dar",
         6
+      ],
+      [
+        "balbayt",
+        6
+      ],
+      [
+        "nahana",
+        6
+      ],
+      [
+        "chorus",
+        5
+      ],
+      [
+        "ghera",
+        5
+      ],
+      [
+        "wa'mel",
+        5
+      ],
+      [
+        "oom",
+        4
+      ],
+      [
+        "nadi",
+        4
+      ],
+      [
+        "shabab",
+        4
+      ],
+      [
+        "eskandarani",
+        4
+      ],
+      [
+        "hagi",
+        4
+      ],
+      [
+        "sohagi",
+        4
+      ],
+      [
+        "qenawi",
+        4
+      ],
+      [
+        "sinawi",
+        4
       ]
     ]
   },
