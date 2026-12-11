@@ -686,6 +686,12 @@ def _romanize_local(text: str) -> str:
         if s.startswith("[") and s.endswith("]") and not _re.search(r"[^\x00-\x7F]", line):
             out.append(line)
             continue
+        # Bahasa Latin (id/ms/tl/vi/tr/fr/de/en dst): romanisasi = IDENTIK.
+        # Jangan disentuh anyascii — diakritiknya ter-stripping (über->uber, yêu->yeu,
+        # Işık->Isik). Sesuai cakupan 15 bahasa kamus (2026-12-11).
+        if all(unicodedata.name(c, "").startswith("LATIN") or not c.isalpha() for c in line):
+            out.append(line)
+            continue
         if has_kana and _re.search(r"[぀-鿿]", line):
             # pipeline akurat (fugashi + tabel Hepburn); pykakasi = cadangan
             try:

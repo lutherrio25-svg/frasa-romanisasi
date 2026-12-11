@@ -22,8 +22,8 @@
 | ru: transliterate ISO9/GOST | 0.851 / 0.795 | |
 | hi: aksharamukha IAST + pasca-proses kasual (`_hi_kasual_kata`) | 0.884 / 0.988 | IAST baku DITOLAK (0.207) |
 | th: pythainlp RTGS per-kata | 0.551 / 0.559 | segmentasi = kunci |
-| my: kamus+tata suku TULIS SENDIRI (`_my_to_roman`) | recall 0.149 vs anyascii 0.040 | kunci: pemisah batas suku |
-| lo: peta Lao→Thai + RTGS (`_lo_to_roman`) | 25/31 uji rujukan | bench Genius menunggu data |
+| my: kamus+tata suku TULIS SENDIRI (`_my_to_roman`) | recall 0.149 vs anyascii 0.040 | kunci: pemisah batas suku · **runner my.py DIHAPUS 2026-12-11** (di luar 15 bahasa kamus; fungsi mesin tetap) |
+| lo: peta Lao→Thai + RTGS (`_lo_to_roman`) | 25/31 uji rujukan | bench Genius menunggu data · **runner lo.py DIHAPUS 2026-12-11** (di luar 15 bahasa kamus; fungsi mesin tetap) |
 | ar: aksharamukha ISO233 | 0.275 / 0.383 | TERENDAH — gap gaya, kandidat perbaikan |
 | vi/tr: mode `latin` pass-through | 0.948/0.950 · 0.738/0.850 | |
 
