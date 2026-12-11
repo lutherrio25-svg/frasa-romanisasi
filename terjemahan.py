@@ -362,7 +362,7 @@ def muat(kode):
     d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
     if os.path.isdir(d):
         for f in sorted(os.listdir(d)):
-            if f.startswith("padanan-kandidat-%s-" % nama) and f.endswith(".jsonl"):
+            if (f.startswith("padanan-kandidat-%s-" % nama) or f.startswith("kandidat-online-%s-" % nama)) and f.endswith(".jsonl"):
                 for ln in io.open(os.path.join(d, f), encoding="utf-8").read().splitlines():
                     try:
                         r = json.loads(ln)
@@ -439,8 +439,8 @@ def _en2id():
 def _cari_online(kode, kunci_kata):
     """Kaskade resolver online -> padanan Indonesia; cache permanen."""
     global _CACHE_ONLINE
-    if os.environ.get("TERJEMAH_ONLINE", "1") == "0":
-        return None
+    _daring = os.environ.get("TERJEMAH_ONLINE", "1") != "0"
+    # cache = DATA OFFLINE (hasil belajar) — tetap dipakai walau jaringan mati
     jalur = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin", "online-cache.json")
     if _CACHE_ONLINE is None:
         try:
@@ -454,6 +454,8 @@ def _cari_online(kode, kunci_kata):
     kata = urllib.parse.quote(kunci_kata)
     # 1) Wiktionary {{t|id|...}}
     try:
+        if not _daring:
+            raise RuntimeError("offline")
         url = ("https://en.wiktionary.org/w/api.php?action=parse&page="
                + kata + "&prop=wikitext&format=json&redirects=1")
         with urllib.request.urlopen(url, timeout=6) as r:
@@ -685,10 +687,15 @@ def _reorder(kode, kata):
     return kata
 
 
-def _nbest(kata, titik, beam=24):
-    """Beam search: titik = [(pos, opsi_kata)] -> kombinasi paling lancar (LM)."""
+def _skor_seq(c):
+    w = [x[1] for x in c if x[1]]
+    return skor_kelancaran(w) / max(len(w), 1)
+
+
+def _nbest(kata, titik, beam=24, atas=5):
+    """Beam search: titik = [(pos, opsi_kata)] -> TOP-M sekuens paling lancar."""
     if not titik:
-        return kata
+        return [kata]
     base = [list(x) for x in kata]
     kandidat = [base]
     for pos, opsi in titik:
@@ -698,12 +705,9 @@ def _nbest(kata, titik, beam=24):
                 c = [x[:] for x in b]
                 c[pos][1] = o
                 baru.append(c)
-        def _sk(c):
-            w = [x[1] for x in c if x[1]]
-            return skor_kelancaran(w) / max(len(w), 1)
-        baru.sort(key=_sk, reverse=True)
+        baru.sort(key=_skor_seq, reverse=True)
         kandidat = baru[:beam]
-    return [tuple(x) for x in kandidat[0]]
+    return [[tuple(x) for x in c] for c in kandidat[:atas]]
 
 
 def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
@@ -764,6 +768,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             if pro and target == "en":
                 pro = PRONOMINA_EN.get(pro, pro)
             if pro:                              # kelas tutup: padanan pronomina baku
+                pasangan = {"saya": "aku", "aku": "saya", "kamu": "Anda", "kita": "kami"}
+                if target == "id" and pro in pasangan:
+                    titik.append((len(kata), [pro, pasangan[pro]]))
                 kata.append(("kata ganti", pro))
                 i += 1
                 continue
@@ -781,6 +788,10 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             if any(v in NEG.get(kode, ()) for v in varian):
                 g_berikut = gols[i + 1] if i + 1 < len(gols) else None
                 _neg = "not" if target == "en" else ("bukan" if g_berikut == "kata benda" else "tidak")
+                if target == "id":
+                    alt = ["tidak", "bukan"]
+                    opsi_n = [_neg] + [x for x in alt if x != _neg]
+                    titik.append((len(kata), opsi_n[:2]))
                 kata.append(("kata keterangan", _neg))
                 i += 1
                 continue
@@ -812,9 +823,14 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             kata.append((g or "lain", _pilih_an))
             _KONTEKS[:] = [_pilih_an]
             i += 1
-        if titik and target == "id":
-            kata = _nbest(kata, titik)
-        kata = _reorder(kode, kata)
+        if target == "id" and titik:
+            kandidat_kal = []
+            for sek in _nbest(kata, titik, atas=5):
+                kandidat_kal.append(_reorder(kode, [list(x) for x in sek]))
+                kandidat_kal.append([list(x) for x in sek])   # urutan polos ikut berkompetisi
+            kata = max(kandidat_kal, key=_skor_seq)
+        else:
+            kata = _reorder(kode, kata)
         keluar.append(" ".join(x[1] for x in kata if x[1]))
     return "\n".join(x for x in keluar if x)
 
