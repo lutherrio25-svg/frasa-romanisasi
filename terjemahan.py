@@ -609,6 +609,27 @@ def _reorder(kode, kata):
     return kata
 
 
+def _nbest(kata, titik, beam=24):
+    """Beam search: titik = [(pos, opsi_kata)] -> kombinasi paling lancar (LM)."""
+    if not titik:
+        return kata
+    base = [list(x) for x in kata]
+    kandidat = [base]
+    for pos, opsi in titik:
+        baru = []
+        for b in kandidat:
+            for o in opsi:
+                c = [x[:] for x in b]
+                c[pos][1] = o
+                baru.append(c)
+        def _sk(c):
+            w = [x[1] for x in c if x[1]]
+            return skor_kelancaran(w) / max(len(w), 1)
+        baru.sort(key=_sk, reverse=True)
+        kandidat = baru[:beam]
+    return [tuple(x) for x in kandidat[0]]
+
+
 def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
@@ -629,6 +650,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             gols = _tag(kode, toks) if toks else []
             lemmas = [None] * len(toks)
         kata = []
+        titik = []
         frasa = FRASA.get(kode, {})
         maks = max((len(kk) for kk in frasa), default=1)
         i = 0
@@ -686,15 +708,32 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 kata.append(("kata keterangan", _neg))
                 i += 1
                 continue
-            p = None
+            opsi = []
             for v in varian:         # lookup: bentuk penuh dulu, lalu hasil kupasan
-                p = _pilih_en(kode, v, g) if target == "en" else _pilih(kode, v, g)
-                if p:
-                    break
-            _pilih_an = p if p else romanisasi_baris(kn or t, kode)
+                q = _pilih_en(kode, v, g) if target == "en" else _pilih(kode, v, g)
+                if q and q not in opsi:
+                    opsi.append(q)
+            bank_k, _, kand_k, pil_k, _, _ = muat(kode)
+            for v in varian:         # alternatif: kandidat lain + arti (utk N-best)
+                for c in kand_k.get(v, [])[:4]:
+                    cc = _bersih_kandidat(c)
+                    if cc and cc not in opsi:
+                        opsi.append(cc)
+                ar = bank_k.get(v, ("", ""))[1]
+                if ar and ar != "\u2014":
+                    ar = _bersih_kandidat(ar)
+                    if ar and ar not in opsi:
+                        opsi.append(ar)
+            if not opsi:
+                opsi = [romanisasi_baris(kn or t, kode)]
+            if target == "id" and len(opsi) > 1:
+                titik.append((len(kata), opsi[:4]))
+            _pilih_an = opsi[0]
             kata.append((g or "lain", _pilih_an))
             _KONTEKS[:] = [_pilih_an]
             i += 1
+        if titik and target == "id":
+            kata = _nbest(kata, titik)
         kata = _reorder(kode, kata)
         keluar.append(" ".join(x[1] for x in kata if x[1]))
     return "\n".join(x for x in keluar if x)
