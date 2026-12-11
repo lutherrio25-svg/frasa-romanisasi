@@ -31,7 +31,8 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 
 ## Aturan fase ini (identik dengan `00-karakter/README.md` & `01-kata/README.md`)
 1. **MENTAH, tanpa terjemahan** — hanya teks kalimat asli + ID; padanan
-   Indonesia = lapisan `03-arti-dan-bukti` (menyusul).
+   Indonesia = lapisan `03-arti-dan-bukti` (✅ kini terisi: 3.522 padanan sah
+   + `mesin/` 800.816 kandidat).
 2. **Sumber + lisensi wajib** — Tatoeba CC BY2.0 FR; atribusi per kalimat
    via ID (`tatoeba.org/sentences/<id>`).
 3. **Verifikasi programatik** — jumlah per file dihitung dari data unduhan.
@@ -56,5 +57,6 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 
 ## Status
 - ✅17 file bahasa + pola + sumber ditulis (2026-12-10)
-- ⏳5 bahasa lokal tanpa Tatoeba → kandidat: UDHR/korpora lokal (menyusul)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` · pola rinci → `04-tata-bahasa`
+- ~~5 bahasa lokal tanpa Tatoeba~~ **dihapus dari lingkup** (javanese/sunda/
+  bugis/makassar/musi/betawi/osing — permintaan operator 2026-12-10)
+- ✅ Terjemahan kalimat → `03-arti-dan-bukti` · pola rinci → `04-tata-bahasa`

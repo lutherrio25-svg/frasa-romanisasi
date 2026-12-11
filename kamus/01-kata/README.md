@@ -68,7 +68,7 @@ mengelompokkan — **tanpa terjemahan** (arti baru di lapisan berikutnya).
 - ✅ Sumber + lisensi terdokumentasi (`sumber-kata.md`) — semua angka diverifikasi
 - ⏳ Antrean **42** menunggu konfirmasi penutur (tl/filipino · tet/timor-leste)
 - ⏳ **Frekuensi untuk penambahan bank**: wordfreq kini jadi sumber frekuensi
-  (16 bahasa asli) — korpus panjang per bahasa untuk coverage lirik = menyusul
+  (16 bahasa asli) — uji cakupan lirik kini ada di [`../05-perluasan-frekuensi/penilai_cakupan.py`](../05-perluasan-frekuensi/) (T1 menutup 47–96% token lirik)
 - ✅ Lapisan `02-kalimat` selesai (lihat `../02-kalimat/` — 743 kalimat · 15 bahasa; jv/su ikut dihapus)
 - ✅ `indonesian.md` (2026-12-10): id saja — bahasa lokal DIPISAH lalu **DIHAPUS** atas permintaan operator (jv/su 2026-12-10)
 - ✅ `japanese.md` (2026-12-10): Swadesh206 + wordfreq ja100 (asli) — non-Latin pertama di lapisan kata

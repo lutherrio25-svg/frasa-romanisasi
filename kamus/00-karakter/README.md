@@ -31,4 +31,4 @@ Fase BASIC paling awal: **murni menulis, membaca, mengelompokkan karakter** —
 ## Status
 - ✅ `huruf/` selesai (2026-12-10) · ✅ `angka/` selesai (2026-12-10) · ✅ `simbol/` selesai (2026-12-10)
 - ⏳ Item `perlu verifikasi` tercatat di tiap README (mis.7 set digit kawasan, konvensi kutip `ms`, edisi ISO8601)
-- ⏳ Belum dikerjakan: lapisan `01-kata`, `02-kalimat` (mentah menyusul)
+- ✅ Seluruh lapisan **00–05 kini terisi** (status 2026-12-11) — peta lengkap: [`../MAPPING.md`](../MAPPING.md)

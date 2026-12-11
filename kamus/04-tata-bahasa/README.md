@@ -7,7 +7,7 @@ label POS = penata urutan kata · tabel partikel = pembuang penanda · ragam = r
 Selain itu: **klasifikasi jenis kata** (kata/nama/merek) = tugas lapisan ini.
 
 ## Isi
-- **`mesin/pos-<lang>-N.jsonl` (30 file)** — **1.208.636 rekaman POS** (yang tercakup dari 3.085.881 token bank)
+- **`mesin/pos-<lang>-N.jsonl` (34 file)** — **1.208.636 rekaman POS** (yang tercakup dari 3.085.881 token bank)
   (2026-12-11): Wiktionary (kaikki) + fallback tagger offline (unidic·jieba·PyThaiNLP).
   Format: `{"kata", "pos": [mentah], "golongan": [kata benda/kerja/sifat/dst], "sumber"}`.
   Coverage: **ja/zh/th 100%** · **en 62% (187.297 — kaikki 2026-12-11)** · hi 51% · ko 46% · vi 43% · fr 40% · id 39% · ru 33% ·
@@ -29,4 +29,5 @@ Selain itu: **klasifikasi jenis kata** (kata/nama/merek) = tugas lapisan ini.
 
 ## Status
 - ✅ POS Swadesh + partikel + ragam selesai (2026-12-10)
-- ⏳ Perluasan POS ke bank kata (Wiktionary POS kategori + Unidic/jieba/PyThaiNLP) → menyusul
+- ✅ Perluasan POS ke bank kata **SELESAI** — 1.208.636 rekaman (`mesin/`,
+  Wiktionary + Unidic/jieba/PyThaiNLP; ja/zh/th 100% · en 62%)

@@ -49,4 +49,6 @@ penutur menang atas isi saat verifikasi.
 - ⏳ Verifikasi penutur: antrean **42** → [`../01-kata/kandidat-dan-keputusan.md`](../01-kata/kandidat-dan-keputusan.md)
 - ✅ Alignmen Tatoeba: 339 sah + 1.919 kandidat (2026-12-10)
 - ⏳ Verifikasi 1.919 kandidat alignmen oleh penutur → `../01-kata/kandidat-dan-keputusan.md`
-- ⏳ Perluasan leksikal besar (Wiktionary/kaikki pipeline) → menyusul
+- ✅ Perluasan leksikal BESAR berjalan: `mesin/` 800.816 kandidat kaikki v2
+  (recall 78% / tunggal 79%) + **6 daftar verifikasi penutur**
+  (`verifikasi-<kode>-multi-sense.md`) utk bahasa di bawah ambang >80%
