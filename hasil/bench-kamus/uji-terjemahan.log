@@ -1,0 +1,162 @@
+# Uji mesin terjemahan TANPA LLM (rute bank kata) vs terjemahan manusia
+# kunci jawaban: padanan-kalimat-tatoeba.md baris (ind) · 49 pasangan
+
+[th] sumber : ผมไม่รู้ว่าเขาอยู่ที่ไหน
+        mesin   : saya tidak tahu bahwa dia di mana
+        manusia : Aku tidak tahu dia di mana.   (recall 0.83 prec 0.71)
+[th] sumber : ฉันจะไม่ซื้อหนังสือเล่มนี่
+        mesin   : saya akan tidak membeli buku ini
+        manusia : Saya tidak akan membeli buku ini.   (recall 1.00 prec 1.00)
+[th] sumber : ผมจะไม่ซื้อหนังสือเล่มนี่
+        mesin   : saya akan tidak membeli buku ini
+        manusia : Saya tidak akan membeli buku ini.   (recall 1.00 prec 1.00)
+[th] sumber : โอ๊ย! เขาเป็นอะไร ทำไมเดินกะเผลกแบบนั้น?
+        mesin   : aduh ! dia kena apa mengapa jalan cupu desain itu ?
+        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.22 prec 0.22)
+[th] sumber : ช่วยแปลสิ่งที่เขาพูดให้ฉันหน่อย
+        mesin   : bantu terjemah benda yang dia kata beri saya
+        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.25 prec 0.25)
+[th] sumber : คุณพูดแบบนั้นหมายความว่าอะไร?
+        mesin   : kamu kata desain itu maikwamwa apa ?
+        manusia : Apa maksudmu berkata begitu?   (recall 0.25 prec 0.17)
+[th] sumber : เด็กคนนั้นพูดได้เร็วมาก
+        mesin   : anak itu kata boleh dini sangat
+        manusia : Anak itu cepat bisa ngomong.   (recall 0.40 prec 0.33)
+[th] sumber : เขาเพิ่งออกไปเมื่อกี้นี้
+        mesin   : dia phoeng jalan keluar terlalu mueakini
+        manusia : Dia barusan pergi.   (recall 0.33 prec 0.17)
+[th] sumber : เขาย้ายที่อยู่บ่อย เพราะงานของเขาไม่แน่นอน
+        mesin   : dia pindah alamat sering karena kerjaan rumah andi dia tidak tentu
+        manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.40 prec 0.36)
+[th] sumber : รองเท้าคู่นี้ทนทาน เพราะทำจากหนังแท้
+        mesin   : sepatu ini thanathan karena buat berangkat kulit tulen
+        manusia : Sepatu ini tahan lama karena terbuat dari kulit asli.   (recall 0.44 prec 0.50)
+[th] sumber : อย่าเหวี่ยงมีดนั้นต่อหน้าฉัน
+        mesin   : jangan gips pisau itu tona saya
+        manusia : Jangan mainin pisau itu di depan gue.   (recall 0.43 prec 0.50)
+[th] sumber : เด็กผู้หญิงเหล่านั้นสวมชุดประจำชาติคาดาซาน
+        mesin   : gadis elanan suam nasional kha da san
+        manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.00 prec 0.00)
+[th] sumber : ถ้ามีอาการบวมน้ำ ต้องไปรับการรักษา
+        mesin   : kalau punya gejala buamnam seharusnya terlalu menerima pengobatan
+        manusia : Kalau seseorang bengkak karena cairan, harus segera berobat.   (recall 0.12 prec 0.12)
+[th] sumber : พวกเขากำลังกำหนดวันที่จัดงานแต่งงานของพวกเขา
+        mesin   : mereka kekuatan kamnt tanggal chat pernikahan rumah andi mereka
+        manusia : Mereka lagi nentuin tanggal nikahan mereka.   (recall 0.50 prec 0.33)
+[th] sumber : ฉันสังเกตว่าโต๊ะมีความมั่นคงกว่าเก้าอี้
+        mesin   : saya sangketwa meja punya khwammankng daripada kursi
+        manusia : Gue perhatiin mejanya lebih stabil daripada kursinya.   (recall 0.14 prec 0.14)
+[th] sumber : นี่คือเพื่อนของดิฉัน
+        mesin   : ini ada teman rumah andi saya
+        manusia : Ini temanku.   (recall 0.50 prec 0.17)
+[th] sumber : นี่คือเพื่อนของผม
+        mesin   : ini ada teman rumah andi saya
+        manusia : Ini temanku.   (recall 0.50 prec 0.17)
+[th] sumber : นี่เพื่อนผม
+        mesin   : ini teman saya
+        manusia : Ini temanku.   (recall 0.50 prec 0.33)
+[th] sumber : นี่เพื่อนเรา
+        mesin   : ini teman kami ( exclusive )
+        manusia : Ini temanku.   (recall 0.50 prec 0.25)
+[th] sumber : ขอเบอร์หน่อย
+        mesin   : minta angka
+        manusia : Nomor teleponmu berapa?   (recall 0.00 prec 0.00)
+[th] sumber : ดิฉันอยากรู้
+        mesin   : saya yakru
+        manusia : Aku ingin tahu.   (recall 0.00 prec 0.00)
+[th] sumber : ผมอยากรู้
+        mesin   : saya yakru
+        manusia : Aku ingin tahu.   (recall 0.00 prec 0.00)
+[th] sumber : คุณอายุเท่าไร
+        mesin   : kamu usia berapa
+        manusia : Umur kamu berapa?   (recall 0.67 prec 0.67)
+[th] sumber : ผมชื่อทอมครับ
+        mesin   : saya nama thom
+        manusia : Nama saya Tom.   (recall 0.67 prec 0.67)
+[ja] sumber : この仕事はたいへんだ。
+        mesin   : ini kerjaan taihen ada titik
+        manusia : Pekerjaan itu sangat sulit.   (recall 0.00 prec 0.00)
+[zh] sumber : 这本字典不太好。
+        mesin   : zhe ben zheben kamus bu tai hao butaihao bu taihao butai hao 。
+        manusia : Kamus ini tidak begitu bagus.   (recall 0.20 prec 0.08)
+[zh] sumber : 我昨晚睡了八个小时。
+        mesin   : saya zuo wan zuowan tidur le ba ge bage xiao shi xiaoshi 。
+        manusia : Kemarin saya tidur delapan jam.   (recall 0.40 prec 0.17)
+[ko] sumber : 저는 유대인입니다.
+        mesin   : jeoneun yudaeinipnida
+        manusia : Saya beragama Yahudi.   (recall 0.00 prec 0.00)
+[ko] sumber : 타마젝은 조상들의 언어이다.
+        mesin   : tamajegeun josangdeurui eoneoida
+        manusia : Tamajeq adalah bahasa para leluhur.   (recall 0.00 prec 0.00)
+[ko] sumber : 너는 사과를 좋아합니다.
+        mesin   : neoneun sagwareul joahapnida
+        manusia : Kamu suka apel.   (recall 0.00 prec 0.00)
+[ko] sumber : 이 책을 안 살 거예요.
+        mesin   : daging 이 chaegeul tidak geoyeyo
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.17 prec 0.20)
+[ko] sumber : 우리는 매년 올리브 오일을 산다.
+        mesin   : urineun maenyeon zaitun oireul sanda
+        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.17 prec 0.20)
+[ar] sumber : أنا توم.
+        mesin   : saya bawang putih
+        manusia : Nama saya Tom.   (recall 0.33 prec 0.33)
+[hi] sumber : स्टोर कितने बजे बंद होता है?
+        mesin   : hai stor berapa baje tertutup hota
+        manusia : Jam berapa toko itu tutup?   (recall 0.20 prec 0.17)
+[hi] sumber : मेरी आत्मा आकाश में है।
+        mesin   : mariam hantu langit dalam hai.
+        manusia : Jiwaku di angkasa.   (recall 0.00 prec 0.00)
+[hi] sumber : तेरे कम्प्यूटर का पासवर्ड क्या है?
+        mesin   : tere hai kampyutar apa kata sandi apa
+        manusia : Apa kata sandi komputermu?   (recall 0.75 prec 0.43)
+[hi] sumber : तुम्हारे कम्प्यूटर का पासवर्ड क्या है?
+        mesin   : tumhare hai kampyutar apa kata sandi apa
+        manusia : Apa kata sandi komputermu?   (recall 0.75 prec 0.43)
+[vi] sumber : Ông từ đâu đến?
+        mesin   : bung sejak mana ke
+        manusia : Kamu dari mana?   (recall 0.33 prec 0.25)
+[tl] sumber : Nasa kahon sa ilalim ng mesa ang aso.
+        mesin   : Nasa kotak di ilalim rumah andi meja si anjing
+        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.44 prec 0.44)
+[tl] sumber : Ang aso ay nasa kahon sa ilalim ng mesa.
+        mesin   : nasa si anjing aduh kotak di ilalim rumah andi meja
+        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.44 prec 0.40)
+[ms] sumber : Gadis-gadis itu berpakaian baju tradisi Kadazan.
+        mesin   : gadis gadis itu berpakaian baju tradisional Kadazan
+        manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.57 prec 0.57)
+[ms] sumber : Ronald masih bujang.
+        mesin   : Ronald masih tembang
+        manusia : Ronald masih jomblo.   (recall 0.67 prec 0.67)
+[ms] sumber : Jika seseorang mengidap penyakit beri-beri dia mestilah mendapatkan rawatan.
+        mesin   : jika seseorang mengidap penyakit beri beri dia mestilah mendapatkan perawatan
+        manusia : Kalau seseorang bengkak karena cairan, harus segera berobat.   (recall 0.12 prec 0.10)
+[ms] sumber : Kita mesti berhati-hati apabila menyeberangi jalan raya.
+        mesin   : kita mesti berhati hati apabila menyeberangi jalan agung
+        manusia : Kita harus berhati-hati saat menyeberang jalan.   (recall 0.57 prec 0.50)
+[ms] sumber : Kalau kita orang yang jujur tentunya mendapat ramai kawan.
+        mesin   : kalau kita orang yang jujur tentunya mendapat sibuk teman
+        manusia : Kalau kita jujur, pasti punya banyak teman.   (recall 0.57 prec 0.44)
+[ms] sumber : Mereka menentukan tarikh perkahwinan mereka.
+        mesin   : mereka menentukan tanggal pernikahan mereka
+        manusia : Mereka lagi nentuin tanggal nikahan mereka.   (recall 0.50 prec 0.60)
+[ms] sumber : Semua pakaian saya yang cantik musnah sama sekali setelah rumah kami terbakar.
+        mesin   : semua pakaian saya yang indah musnah sama sekali setelah rumah kami terbakar
+        manusia : Semua pakaian saya yang cantik ikut musnah saat rumah kami terbakar.   (recall 0.73 prec 0.67)
+[ms] sumber : Nama mereka sama.
+        mesin   : nama mereka sama
+        manusia : Nama mereka sama.   (recall 1.00 prec 1.00)
+[ms] sumber : Mereka suka bernyanyi bersama.
+        mesin   : mereka suka bernyanyi bersama
+        manusia : Mereka suka bernyanyi bersama.   (recall 1.00 prec 1.00)
+
+=== REKAP ===
+ar   n=1 · recall 0.333 · prec 0.333 · cocok-persis 0
+hi   n=4 · recall 0.425 · prec 0.256 · cocok-persis 0
+ja   n=1 · recall 0.000 · prec 0.000 · cocok-persis 0
+ko   n=5 · recall 0.067 · prec 0.080 · cocok-persis 0
+ms   n=9 · recall 0.637 · prec 0.617 · cocok-persis 0
+th   n=24 · recall 0.403 · prec 0.336 · cocok-persis 0
+tl   n=2 · recall 0.444 · prec 0.422 · cocok-persis 0
+vi   n=1 · recall 0.333 · prec 0.250 · cocok-persis 0
+zh   n=2 · recall 0.300 · prec 0.125 · cocok-persis 0
+TOTAL n=49 · recall 0.400 · prec 0.341 · cocok-persis 0

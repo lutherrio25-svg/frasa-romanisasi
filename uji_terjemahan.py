@@ -1,0 +1,60 @@
+# -*- coding: utf-8 -*-
+"""Bench mesin terjemahan TANPA LLM vs terjemahan manusia (Tatoeba ber-ID).
+Kunci jawaban: 03/padanan-kalimat-tatoeba.md baris ber-pasangan (ind).
+Metrik: recall/precision token Indonesia (multiset) + cocok-persis.
+Keluaran: hasil/bench-kamus/uji-terjemahan.log
+Pakai: python uji_terjemahan.py"""
+import io, os, re
+from collections import Counter
+from terjemahan import terjemahkan
+
+F = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/padanan-kalimat-tatoeba.md"
+LOG = "C:/Users/STAR Corps/Documents/frasa/hasil/bench-kamus/uji-terjemahan.log"
+KODE = {"Thai": "th", "Japanese": "ja", "Chinese": "zh", "Korean": "ko", "Arabic": "ar",
+        "Hindi": "hi", "Turkish": "tr", "Vietnamese": "vi", "Tagalog": "tl",
+        "Malay": "ms", "Russian": "ru", "French": "fr", "German": "de",
+        "English": "en", "Indonesian": "id"}
+tok = lambda s: Counter(w.lower() for w in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE))
+
+baris = io.open(F, encoding="utf-8").read().splitlines()
+kode = None
+uji = []
+for ln in baris:
+    m = re.match(r"^## \d+\. (\w+)", ln)
+    if m:
+        nama = m.group(1)
+        kode = KODE.get(nama)
+        continue
+    if not ln.startswith("|") or "(ind)" not in ln or kode in (None, "id", "en"):
+        continue
+    sel = [c.strip() for c in ln.strip().strip("|").split("|")]
+    if len(sel) >= 5 and sel[0].isdigit():
+        uji.append((kode, sel[1], sel[3]))
+print("pasangan (ind) terbaca: %d" % len(uji), flush=True)
+
+keluaran = ["# Uji mesin terjemahan TANPA LLM (rute bank kata) vs terjemahan manusia",
+            "# kunci jawaban: padanan-kalimat-tatoeba.md baris (ind) · %d pasangan" % len(uji), ""]
+per = {}
+tot_r = tot_p = tot_sama = tot_n = 0
+for kode, src, ref in uji:
+    out = terjemahkan(src, kode)
+    a, b = tok(out), tok(ref)
+    irs = sum((a & b).values())
+    r = irs / max(sum(b.values()), 1)
+    p = irs / max(sum(a.values()), 1)
+    sama = int(out.strip().lower() == ref.strip().lower())
+    n, sr, sp, ss = per.get(kode, (0, 0.0, 0.0, 0))
+    per[kode] = (n + 1, sr + r, sp + p, ss + sama)
+    tot_r += r; tot_p += p; tot_sama += sama; tot_n += 1
+    keluaran.append("[%s] sumber : %s" % (kode, src))
+    keluaran.append("        mesin   : %s" % out)
+    keluaran.append("        manusia : %s   (recall %.2f prec %.2f%s)" % (ref, r, p, " · PERSIS" if sama else ""))
+
+keluaran += ["", "=== REKAP ==="]
+for kode in sorted(per):
+    n, sr, sp, ss = per[kode]
+    keluaran.append("%-4s n=%d · recall %.3f · prec %.3f · cocok-persis %d" % (kode, n, sr / n, sp / n, ss))
+keluaran.append("TOTAL n=%d · recall %.3f · prec %.3f · cocok-persis %d" % (tot_n, tot_r / max(tot_n, 1), tot_p / max(tot_n, 1), tot_sama))
+io.open(LOG, "w", encoding="utf-8", newline="\n").write("\n".join(keluaran) + "\n")
+print("\n".join(keluaran[-15:]))
+print("->", LOG)
