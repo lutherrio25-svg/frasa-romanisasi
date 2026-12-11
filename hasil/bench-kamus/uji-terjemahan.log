@@ -74,8 +74,8 @@
         mesin   : saya nama thom
         manusia : Nama saya Tom.   (recall 0.67 prec 0.67)
 [ja] sumber : この仕事はたいへんだ。
-        mesin   : ini pekerjaan taihen titik
-        manusia : Pekerjaan itu sangat sulit.   (recall 0.25 prec 0.25)
+        mesin   : ini pekerjaan sangat
+        manusia : Pekerjaan itu sangat sulit.   (recall 0.50 prec 0.67)
 [zh] sumber : 这本字典不太好。
         mesin   : zhe ben zheben kamus bu tai hao butaihao bu taihao butai hao 。
         manusia : Kamus ini tidak begitu bagus.   (recall 0.20 prec 0.08)
@@ -419,305 +419,305 @@
         mesin   : konser boleh bagaimana beberapa
         manusia : Konsernya bagaimana?   (recall 0.50 prec 0.25)
 [ja] sumber : 笑いが止まらない。
-        mesin   : tomara tawa titik
-        manusia : Aku tidak bisa berhenti tertawa.   (recall 0.00 prec 0.00)
+        mesin   : berhenti tawa
+        manusia : Aku tidak bisa berhenti tertawa.   (recall 0.20 prec 0.50)
 [ja] sumber : この仕事はたいへんだ。
-        mesin   : ini pekerjaan taihen titik
-        manusia : Pekerjaan itu sangat sulit.   (recall 0.25 prec 0.25)
+        mesin   : ini pekerjaan sangat
+        manusia : Pekerjaan itu sangat sulit.   (recall 0.50 prec 0.67)
 [ja] sumber : 財布を失くしました。
-        mesin   : nakushi dompet titik
-        manusia : Saya kehilangan dompet saya.   (recall 0.25 prec 0.33)
+        mesin   : hilang dompet
+        manusia : Saya kehilangan dompet saya.   (recall 0.25 prec 0.50)
 [ja] sumber : 私はユダヤ人です。
-        mesin   : saya yudea titik
-        manusia : Saya beragama Yahudi.   (recall 0.33 prec 0.33)
+        mesin   : saya yudea
+        manusia : Saya beragama Yahudi.   (recall 0.33 prec 0.50)
 [ja] sumber : 甘い飲み物は飲まない方が良いでしょう。
-        mesin   : noma manis minuman orang baik titik
-        manusia : Sebaiknya hindari minum minuman manis.   (recall 0.40 prec 0.33)
+        mesin   : minum manis minuman orang baik
+        manusia : Sebaiknya hindari minum minuman manis.   (recall 0.60 prec 0.60)
 [ja] sumber : 本を読む時間なんてないよ。
-        mesin   : baca buku waktu tidak titik
-        manusia : Aku tidak punya waktu untuk membaca buku.   (recall 0.43 prec 0.60)
+        mesin   : baca buku waktu tidak
+        manusia : Aku tidak punya waktu untuk membaca buku.   (recall 0.43 prec 0.75)
 [ja] sumber : チケットは無料です。
-        mesin   : karcis gratis titik
-        manusia : Tiketnya gratis.   (recall 0.50 prec 0.33)
+        mesin   : karcis gratis
+        manusia : Tiketnya gratis.   (recall 0.50 prec 0.50)
 [ja] sumber : りんごが好き。
-        mesin   : ringo suki titik
-        manusia : Kamu suka apel.   (recall 0.00 prec 0.00)
+        mesin   : apel suki
+        manusia : Kamu suka apel.   (recall 0.33 prec 0.50)
 [ja] sumber : 果物は売らない。
-        mesin   : ura buah titik
-        manusia : Mereka tidak menjual buah.   (recall 0.25 prec 0.33)
+        mesin   : jual buah
+        manusia : Mereka tidak menjual buah.   (recall 0.25 prec 0.50)
 [ja] sumber : 月にはうさぎがいますか。
-        mesin   : i bulan usagi titik
-        manusia : Apakah di bulan ada kelinci?   (recall 0.20 prec 0.25)
+        mesin   : punya bulan kelinci
+        manusia : Apakah di bulan ada kelinci?   (recall 0.40 prec 0.67)
 [ja] sumber : この本は買わないよ。
-        mesin   : kawa ini buku titik
-        manusia : Saya tidak akan membeli buku ini.   (recall 0.33 prec 0.50)
+        mesin   : membeli ini buku
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 1.00)
 [ja] sumber : ドイツ語の単語がなぜあんなに長いのか、知りたいですか？
-        mesin   : shiri jerman kata kata mengapa anna panjang 、 tanda tanya
-        manusia : Ingin tahu kenapa kosakata bahasa Jerman sepanjang itu?   (recall 0.12 prec 0.11)
+        mesin   : tahu jerman kata kata mengapa anna panjang
+        manusia : Ingin tahu kenapa kosakata bahasa Jerman sepanjang itu?   (recall 0.25 prec 0.29)
 [ja] sumber : 大学には教室も寮もあります。
-        mesin   : ari universitas ruang kelas asrama titik
-        manusia : Universitas memiliki ruang kelas dan juga asrama.   (recall 0.57 prec 0.67)
+        mesin   : punya universitas ruang kelas asrama
+        manusia : Universitas memiliki ruang kelas dan juga asrama.   (recall 0.57 prec 0.80)
 [ja] sumber : 会議室で死んだゴキブリを見つけた。
-        mesin   : mitsuke pertemuan shin kecoak titik
-        manusia : Saya menemukan seekor kecoa mati di dalam ruang rapat.   (recall 0.00 prec 0.00)
+        mesin   : menemukan pertemuan mati kecoak
+        manusia : Saya menemukan seekor kecoa mati di dalam ruang rapat.   (recall 0.22 prec 0.50)
 [ja] sumber : 何歳ですか？
-        mesin   : apa tanda tanya
+        mesin   : apa
         manusia : Kamu umur berapa?   (recall 0.00 prec 0.00)
 [ja] sumber : この本はすごい。
-        mesin   : ini buku keren titik
-        manusia : Buku ini bagus.   (recall 0.67 prec 0.50)
+        mesin   : ini buku besar
+        manusia : Buku ini bagus.   (recall 0.67 prec 0.67)
 [ja] sumber : ホテルに行きたい。
-        mesin   : iki hotel titik
-        manusia : Aku ingin pergi ke sebuah hotel.   (recall 0.17 prec 0.33)
+        mesin   : pergi hotel
+        manusia : Aku ingin pergi ke sebuah hotel.   (recall 0.33 prec 1.00)
 [ja] sumber : トムは何も聞かなかった。
-        mesin   : kika tomu apa titik
+        mesin   : dengar tomu apa
         manusia : Tom tidak mendengar apapun.   (recall 0.00 prec 0.00)
 [ja] sumber : 私たちは過去に戻ることはできない。
-        mesin   : saya deki masa lalu balik juga dikenal sebagai titik
-        manusia : Kita tidak bisa kembali ke masa lalu.   (recall 0.29 prec 0.22)
+        mesin   : saya boleh masa lalu balik hal
+        manusia : Kita tidak bisa kembali ke masa lalu.   (recall 0.29 prec 0.33)
 [ja] sumber : くたばれ、畜生野郎！
-        mesin   : persetan 、 sialan! bangsat !
+        mesin   : persetan sialan! bangsat
         manusia : Mati sana, bangsat!   (recall 0.33 prec 0.33)
 [ja] sumber : 今朝は寒いじゃないですか。
-        mesin   : pagi hari ini dingin tidak titik
-        manusia : Pagi hari ini dingin atau tidak?   (recall 0.83 prec 0.83)
+        mesin   : pagi hari ini dingin tidak
+        manusia : Pagi hari ini dingin atau tidak?   (recall 0.83 prec 1.00)
 [ja] sumber : なにその顔？
-        mesin   : apa si muka tanda tanya
+        mesin   : apa bagian muka
         manusia : Kenapa mukamu gitu?   (recall 0.00 prec 0.00)
 [ja] sumber : 私の趣味はスキーをすることです。
-        mesin   : saya buat kegemaran sukii juga dikenal sebagai titik
-        manusia : Hobi saya bermain ski.   (recall 0.25 prec 0.12)
+        mesin   : saya buat kegemaran suki hal
+        manusia : Hobi saya bermain ski.   (recall 0.25 prec 0.20)
 [ja] sumber : 友達で誰もラテン語が話せません。
-        mesin   : hanase teman siapa raten kata titik
+        mesin   : bicara teman siapa ra ten kata
         manusia : Di antara teman-temanku, tidak ada yang bisa berbahasa Latin.   (recall 0.10 prec 0.17)
 [ja] sumber : 私は歌手じゃありません。
-        mesin   : saya ari penyanyi titik
-        manusia : Aku bukan penyanyi.   (recall 0.33 prec 0.25)
+        mesin   : saya punya penyanyi
+        manusia : Aku bukan penyanyi.   (recall 0.33 prec 0.33)
 [ja] sumber : 彼女と市場に行きたいです。
-        mesin   : dia iki pasar titik
-        manusia : Saya mau ke pasar bersama pacar saya.   (recall 0.14 prec 0.25)
+        mesin   : dia pergi pasar
+        manusia : Saya mau ke pasar bersama pacar saya.   (recall 0.14 prec 0.33)
 [ja] sumber : 彼女の名前はルシフェラ。
-        mesin   : dia nama rushifera titik
+        mesin   : dia nama rushifera
         manusia : Namanya Lucifera.   (recall 0.00 prec 0.00)
 [ja] sumber : 昨日は全然勉強しなかった。
-        mesin   : shi kemarin sama sekali belajar titik
-        manusia : Aku sama sekali tidak belajar kemarin.   (recall 0.67 prec 0.67)
+        mesin   : buat kemarin sama sekali belajar
+        manusia : Aku sama sekali tidak belajar kemarin.   (recall 0.67 prec 0.80)
 [ja] sumber : 私たちはオーストラリアで出会いました。
-        mesin   : saya pertemuan australia titik
-        manusia : Kami bertemu di Australia.   (recall 0.25 prec 0.25)
+        mesin   : saya pertemuan australia
+        manusia : Kami bertemu di Australia.   (recall 0.25 prec 0.33)
 [ja] sumber : 今日はその本を買う。
-        mesin   : membeli hari ini si buku titik
-        manusia : Kamu akan membeli buku itu hari ini.   (recall 0.57 prec 0.67)
+        mesin   : membeli hari ini bagian buku
+        manusia : Kamu akan membeli buku itu hari ini.   (recall 0.57 prec 0.80)
 [ja] sumber : 何時まで？
-        mesin   : apa jam tanda tanya
-        manusia : Sampai jam berapa?   (recall 0.33 prec 0.25)
+        mesin   : apa saat
+        manusia : Sampai jam berapa?   (recall 0.00 prec 0.00)
 [ja] sumber : 古い。
-        mesin   : lama titik
+        mesin   : lama
         manusia : Tua.   (recall 0.00 prec 0.00)
 [ja] sumber : すごい。
-        mesin   : keren titik
-        manusia : Wah, keren.   (recall 0.50 prec 0.50)
+        mesin   : besar
+        manusia : Wah, keren.   (recall 0.00 prec 0.00)
 [ja] sumber : これが私の人生です。
-        mesin   : ini saya kehidupan titik
+        mesin   : ini saya kehidupan
         manusia : Itu adalah kehidupanku.   (recall 0.00 prec 0.00)
 [ja] sumber : 食べたら、まずは歯を磨く。
-        mesin   : menyikat tabe 、 mazu gigi titik
-        manusia : Setelah makan, hal pertama yang aku lakukan adalah menggosok gigi.   (recall 0.10 prec 0.20)
+        mesin   : menyikat makan pertama gigi
+        manusia : Setelah makan, hal pertama yang aku lakukan adalah menggosok gigi.   (recall 0.30 prec 0.75)
 [ja] sumber : 友達になりたいです。
-        mesin   : nari teman titik
+        mesin   : menjadi teman
         manusia : Aku sangat ingin jadi temanmu.   (recall 0.00 prec 0.00)
 [ja] sumber : 正しい？
-        mesin   : benar tanda tanya
+        mesin   : benar
         manusia : Sudah betul?   (recall 0.00 prec 0.00)
 [ja] sumber : これも正しい。
-        mesin   : ini benar titik
-        manusia : Ini juga betul.   (recall 0.33 prec 0.33)
+        mesin   : ini benar
+        manusia : Ini juga betul.   (recall 0.33 prec 0.50)
 [ja] sumber : 京都は大阪ほど大きくない。
-        mesin   : kyoto osaka ookiku tidak titik
-        manusia : Kyoto tidak seluas Osaka.   (recall 0.75 prec 0.60)
+        mesin   : kyoto osaka besar tidak
+        manusia : Kyoto tidak seluas Osaka.   (recall 0.75 prec 0.75)
 [ja] sumber : バゲットです。
-        mesin   : bagetto titik
+        mesin   : ba getto
         manusia : Aku sebuah baget.   (recall 0.00 prec 0.00)
 [ja] sumber : 英語は難しくないよ。
-        mesin   : bahasa inggris muzukashiku tidak titik
-        manusia : Bahasa Inggris tidaklah sulit.   (recall 0.50 prec 0.40)
+        mesin   : bahasa inggris sulit tidak
+        manusia : Bahasa Inggris tidaklah sulit.   (recall 0.75 prec 0.75)
 [ja] sumber : エスペラントの最初の本が1887年7月26日に出版されたことを記念し、毎年世界中で「エスペラントの日」が祝われています。
-        mesin   : i esuperanto perdana buku 1887 tahun 7 bulan 26 penerbitan sa juga dikenal sebagai ji nian jinian shi 、 tahunan dunia tanda petik esuperanto hari tanda petik iwawa titik
+        mesin   : punya e su pera n to perdana buku 1887 tahun 7 bulan 26 penerbitan buat hal ki nen buat tahunan dunia e su pera n to hari merayakan
         manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.21 prec 0.16)
 [ja] sumber : 日本語は最も美しい言語の一つです。
-        mesin   : jepang kata paling indah bahasa satu titik
-        manusia : Bahasa Jepang adalah salah satu bahasa terindah.   (recall 0.43 prec 0.43)
+        mesin   : jepang kata paling indah bahasa satu
+        manusia : Bahasa Jepang adalah salah satu bahasa terindah.   (recall 0.43 prec 0.50)
 [ja] sumber : 全部バレたらどうしよう？
-        mesin   : shiyou seluruh bare bagaimana tanda tanya
-        manusia : Bagaimana jika semuanya ketahuan?   (recall 0.25 prec 0.17)
+        mesin   : buat seluruh bocor bagaimana
+        manusia : Bagaimana jika semuanya ketahuan?   (recall 0.25 prec 0.25)
 [ja] sumber : その本は白い。
-        mesin   : si buku putih titik
-        manusia : Buku itu putih.   (recall 0.67 prec 0.50)
+        mesin   : bagian buku putih
+        manusia : Buku itu putih.   (recall 0.67 prec 0.67)
 [ja] sumber : トムは過去にここで働いていた。
-        mesin   : tomu masa lalu sini i hatarai titik
-        manusia : Tom dulu bekerja di sini.   (recall 0.20 prec 0.14)
+        mesin   : tomu masa lalu di sini punya bekerja
+        manusia : Tom dulu bekerja di sini.   (recall 0.60 prec 0.43)
 [ja] sumber : 英語の先生はゲイです。
-        mesin   : bahasa inggris sensei gay titik
-        manusia : Guru bahasa Inggrisku gay.   (recall 0.50 prec 0.40)
+        mesin   : bahasa inggris sensei gay
+        manusia : Guru bahasa Inggrisku gay.   (recall 0.50 prec 0.50)
 [ja] sumber : トムはメアリーより12歳年上だよ。
-        mesin   : tomu mariam 12 nian shang titik
+        mesin   : tomu mariam 12 toshiue
         manusia : Tom lebih tua 12 tahun daripada Mary.   (recall 0.00 prec 0.00)
 [ja] sumber : 紙でできるものは燃えやすい。
-        mesin   : moe kertas boleh mono titik
-        manusia : Barang yang terbuat dari kertas mudah terbakar.   (recall 0.14 prec 0.20)
+        mesin   : bakar kertas boleh benda
+        manusia : Barang yang terbuat dari kertas mudah terbakar.   (recall 0.14 prec 0.25)
 [ja] sumber : 疲れた。帰っていい？
-        mesin   : kae kelelahan titik baik tanda tanya
+        mesin   : kaeru kelelahan baik
         manusia : Aku capek. Boleh pulang enggak?   (recall 0.00 prec 0.00)
 [ja] sumber : この計画は大成功だった。
-        mesin   : ini rencana keberhasilan titik
-        manusia : Rencana ini sukses besar.   (recall 0.50 prec 0.50)
+        mesin   : ini rencana keberhasilan
+        manusia : Rencana ini sukses besar.   (recall 0.50 prec 0.67)
 [ja] sumber : このイベントはビアンや他のLGBTQ+の人たちも参加できます。
-        mesin   : deki ini kejadian bian lain LGBTQ + manusia keikutsertaan titik
-        manusia : Acara ini dapat diikuti oleh lesbian dan orang-orang LGBTQ+ lainnya.   (recall 0.18 prec 0.22)
+        mesin   : boleh ini kejadian bi an lain LGBTQ orang keikutsertaan
+        manusia : Acara ini dapat diikuti oleh lesbian dan orang-orang LGBTQ+ lainnya.   (recall 0.27 prec 0.33)
 [ja] sumber : この家はマレーシアとインドネシアの国境の近くにあります。
-        mesin   : ari ini rumah malaysia indonesia padan dekat titik
-        manusia : Rumah ini berada dekat perbatasan Malaysia–Indonesia.   (recall 0.71 prec 0.62)
+        mesin   : punya ini rumah malaysia indonesia padan dekat
+        manusia : Rumah ini berada dekat perbatasan Malaysia–Indonesia.   (recall 0.71 prec 0.71)
 [ja] sumber : リビングはインドネシアにあり、台所はマレーシアにあります。
-        mesin   : ari ruang keluarga indonesia 、 dapur malaysia ari titik
-        manusia : Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia.   (recall 0.40 prec 0.50)
+        mesin   : punya ruang keluarga indonesia dapur malaysia punya
+        manusia : Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia.   (recall 0.40 prec 0.57)
 [ja] sumber : 僕はここにいない。
-        mesin   : saya i sini titik
-        manusia : Aku tidak berada di sini.   (recall 0.20 prec 0.25)
+        mesin   : saya punya di sini
+        manusia : Aku tidak berada di sini.   (recall 0.40 prec 0.50)
 [ja] sumber : 十時間眠った。
-        mesin   : nemu sepuluh waktu titik
-        manusia : Aku tidur sepuluh jam.   (recall 0.25 prec 0.25)
+        mesin   : tidur sepuluh waktu
+        manusia : Aku tidur sepuluh jam.   (recall 0.50 prec 0.67)
 [ja] sumber : ここには何があったの？
-        mesin   : sini a apa tanda tanya
-        manusia : Di sini sebelumnya ada apa?   (recall 0.40 prec 0.40)
+        mesin   : di sini punya apa
+        manusia : Di sini sebelumnya ada apa?   (recall 0.60 prec 0.75)
 [ja] sumber : 明後日は月曜日です。
-        mesin   : lusa senin hari titik
-        manusia : Lusa hari Senin.   (recall 1.00 prec 0.75)
+        mesin   : lusa senin hari
+        manusia : Lusa hari Senin.   (recall 1.00 prec 1.00)
 [ja] sumber : なんて素敵な朝なの！
-        mesin   : keren pagi !
+        mesin   : keren pagi
         manusia : Sungguh pagi yang indah!   (recall 0.25 prec 0.50)
 [ja] sumber : ホテルで働いています。
-        mesin   : i hotel hatarai titik
-        manusia : Aku bekerja di hotel.   (recall 0.25 prec 0.25)
+        mesin   : punya hotel bekerja
+        manusia : Aku bekerja di hotel.   (recall 0.50 prec 0.67)
 [ja] sumber : 何曜日生まれ？
-        mesin   : he yao heyao hari umare tanda tanya
-        manusia : Kamu lahir hari apa?   (recall 0.25 prec 0.14)
+        mesin   : nan you hari umare
+        manusia : Kamu lahir hari apa?   (recall 0.25 prec 0.25)
 [ja] sumber : それって、ロシア語？
-        mesin   : itu 、 rusia kata tanda tanya
-        manusia : Itu bahasa Rusia?   (recall 0.67 prec 0.40)
+        mesin   : itu rusia kata
+        manusia : Itu bahasa Rusia?   (recall 0.67 prec 0.67)
 [ja] sumber : また会えるか分からないけど、今は「またね」と言ったほうがいい。
-        mesin   : i lagi aeru bun kara 、 sekarang tanda petik lagi tanda petik hou baik titik
-        manusia : Walaupun kita tidak tahu apakah akan berjumpa lagi, sebaiknya sekarang kita berkata "sampai jumpa".   (recall 0.14 prec 0.14)
+        mesin   : kata lagi bertemu memahami sekarang lagi orang baik
+        manusia : Walaupun kita tidak tahu apakah akan berjumpa lagi, sebaiknya sekarang kita berkata "sampai jumpa".   (recall 0.14 prec 0.25)
 [ja] sumber : 「今何時？早く寝よう」「けど、あなたも寝ていないよね」
-        mesin   : tanda petik sekarang kapan tanda tanya dini neyou tanda petik tanda petik kecuali 、 kamu i qin tanda petik
-        manusia : "Sekarang sudah jam berapa? Ayo cepat tidur." "Tapi kamu sendiri juga masih bangun, kan?"   (recall 0.14 prec 0.11)
+        mesin   : sekarang kapan dini baring kecuali kamu punya baring
+        manusia : "Sekarang sudah jam berapa? Ayo cepat tidur." "Tapi kamu sendiri juga masih bangun, kan?"   (recall 0.14 prec 0.25)
 [ja] sumber : 夜中にメッセージしないで。
-        mesin   : shi ye zhong yezhong pesan titik
-        manusia : Jangan mengirim pesan di tengah malam.   (recall 0.17 prec 0.17)
+        mesin   : buat yo naka pesan
+        manusia : Jangan mengirim pesan di tengah malam.   (recall 0.17 prec 0.25)
 [ja] sumber : 会社で給料が一番高い人は、一番少ない仕事しかしません。
-        mesin   : shi perusahaan gaji paling tinggi manusia 、 paling sedikit pekerjaan titik
-        manusia : Orang yang gajinya paling tinggi di perusahaan adalah yang kerjanya paling sedikit.   (recall 0.42 prec 0.50)
+        mesin   : buat perusahaan gaji paling tinggi orang paling sedikit pekerjaan
+        manusia : Orang yang gajinya paling tinggi di perusahaan adalah yang kerjanya paling sedikit.   (recall 0.50 prec 0.67)
 [ja] sumber : トムはピザを買って家に帰った。
-        mesin   : kae tomu piza ka rumah titik
-        manusia : Tom membeli piza lalu pulang ke rumah.   (recall 0.29 prec 0.33)
+        mesin   : kaeru tomu piza membeli rumah
+        manusia : Tom membeli piza lalu pulang ke rumah.   (recall 0.43 prec 0.60)
 [ja] sumber : あなたのシャツは汚い。
-        mesin   : kamu baju kotor titik
-        manusia : Kemejamu kotor.   (recall 0.50 prec 0.25)
+        mesin   : kamu baju kotor
+        manusia : Kemejamu kotor.   (recall 0.50 prec 0.33)
 [ja] sumber : このスイカはニンニクの味がする。
-        mesin   : buat ini semangka ninniku rasa titik
-        manusia : Semangka ini rasanya seperti bawang putih.   (recall 0.33 prec 0.33)
+        mesin   : buat ini semangka bawang putih rasa
+        manusia : Semangka ini rasanya seperti bawang putih.   (recall 0.67 prec 0.67)
 [ja] sumber : 最近友だちのプロジェクトを手伝っています。
-        mesin   : i baru saja tomodachi proyek tetsuda titik
-        manusia : Akhir-akhir ini aku membantu proyek temanku.   (recall 0.14 prec 0.14)
+        mesin   : punya baru saja teman proyek bantu
+        manusia : Akhir-akhir ini aku membantu proyek temanku.   (recall 0.14 prec 0.17)
 [ja] sumber : あら！彼に何があったんですか？足を引きずって歩いています。
-        mesin   : ups ! dia i apa a tanda tanya kaki hikizu arui titik
-        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.11 prec 0.09)
+        mesin   : ups dia punya apa kaki hikizuru jalan punya
+        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.11 prec 0.12)
 [ja] sumber : 彼の言っていることを訳してもらえますか？
-        mesin   : dia morae i punya juga dikenal sebagai yakushi tanda tanya
-        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.12 prec 0.10)
+        mesin   : dia moraeru kata punya hal terjemah
+        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.12 prec 0.17)
 [ja] sumber : そう言うとはどういう意味ですか？
-        mesin   : iu benar kata bagaimana makna tanda tanya
+        mesin   : kata benar bagaimana kata makna
         manusia : Apa maksudmu berkata begitu?   (recall 0.00 prec 0.00)
 [ja] sumber : その子はカダザン語がとても上手です。
-        mesin   : si anak kadazan kata sangat shang shou titik
-        manusia : Anak itu lancar ngomong bahasa Kadazan.   (recall 0.33 prec 0.25)
+        mesin   : bagian anak kadazan kata sangat jouzu
+        manusia : Anak itu lancar ngomong bahasa Kadazan.   (recall 0.33 prec 0.33)
 [ja] sumber : その子は早くから話せるようになった。
-        mesin   : na si anak dini hanaseru hai titik
-        manusia : Anak itu cepat bisa ngomong.   (recall 0.20 prec 0.14)
+        mesin   : menjadi bagian anak dini bicara tuan
+        manusia : Anak itu cepat bisa ngomong.   (recall 0.20 prec 0.17)
 [ja] sumber : あなたのお父さんが、「もし私の息子に会ったら、家に帰るように伝えてください」と言っていました。
-        mesin   : kamu i bapa 、 tanda petik moshi saya putra kai 、 rumah balik hai tsutae kudasai tanda petik i titik
-        manusia : Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo.   (recall 0.06 prec 0.06)
+        mesin   : kamu punya bapa kalau saya putra bertemu rumah balik tuan tsutaeru beri kata
+        manusia : Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo.   (recall 0.12 prec 0.15)
 [ja] sumber : 死んだ魚が水面に浮かんできた。
-        mesin   : ki shin ikan shui mian shuimian ukan titik
-        manusia : Ikan yang mati mengapung ke permukaan air.   (recall 0.14 prec 0.12)
+        mesin   : datang mati ikan suimen apung
+        manusia : Ikan yang mati mengapung ke permukaan air.   (recall 0.29 prec 0.40)
 [ja] sumber : ここって、いつも寒いね。
-        mesin   : sini 、 kapan dingin titik
-        manusia : Di sini selalu dingin, ya.   (recall 0.40 prec 0.50)
+        mesin   : di sini kapan dingin
+        manusia : Di sini selalu dingin, ya.   (recall 0.60 prec 0.75)
 [ja] sumber : みんな急いで外に出た。
-        mesin   : semua orang chu isoi wai titik
-        manusia : Semua orang bergegas keluar.   (recall 0.50 prec 0.33)
+        mesin   : semua orang jalan keluar isogu soto
+        manusia : Semua orang bergegas keluar.   (recall 0.75 prec 0.50)
 [ja] sumber : 一昨日、友達が遊びに来てくれた。
-        mesin   : kure yi zuo hari 、 teman permainan lai titik
-        manusia : Kemarin dulu, teman-temanku datang berkunjung.   (recall 0.17 prec 0.12)
+        mesin   : beri issaku hari teman main datang
+        manusia : Kemarin dulu, teman-temanku datang berkunjung.   (recall 0.33 prec 0.33)
 [ja] sumber : トムの手は汚れている。
-        mesin   : punya tomu tangan yogore titik
-        manusia : Tangan Tom kotor.   (recall 0.33 prec 0.20)
+        mesin   : punya tomu tangan yogoreru
+        manusia : Tangan Tom kotor.   (recall 0.33 prec 0.25)
 [ja] sumber : もう一度聞きます。あなたのお父さんは誰ですか？
-        mesin   : sudah satu derajat titik kamu kiki bapa siapa tanda tanya
-        manusia : Saya tanya sekali lagi: ayah Anda siapa?   (recall 0.29 prec 0.20)
+        mesin   : sudah satu derajat kamu dengar bapa siapa
+        manusia : Saya tanya sekali lagi: ayah Anda siapa?   (recall 0.14 prec 0.14)
 [ja] sumber : 子供たちは、時計の読み方を習っています。
-        mesin   : i anak 、 jam cara baca nara titik
-        manusia : Anak-anak sedang belajar membaca jam.   (recall 0.33 prec 0.29)
+        mesin   : punya anak jam baca belajar
+        manusia : Anak-anak sedang belajar membaca jam.   (recall 0.50 prec 0.60)
 [ja] sumber : 彼は今さっき出て行った。
-        mesin   : dia i imasakki chu titik
-        manusia : Dia barusan pergi.   (recall 0.33 prec 0.20)
+        mesin   : dia pergi ima sakki jalan keluar
+        manusia : Dia barusan pergi.   (recall 0.67 prec 0.33)
 [ja] sumber : 彼はたった今出かけた。
-        mesin   : dia dekake tatta sekarang titik
+        mesin   : dia de kakeru tatta sekarang
         manusia : Dia barusan pergi.   (recall 0.33 prec 0.20)
 [ja] sumber : 彼は仕事が不安定なので、よく引っ越しをする。
-        mesin   : dia buat pekerjaan stabilitas 、 sering relokasi titik
-        manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.20 prec 0.29)
+        mesin   : dia buat pekerjaan stabilitas sumur relokasi
+        manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.10 prec 0.17)
 [ja] sumber : この靴は本革で作られているので丈夫です。
-        mesin   : punya ini sepatu ben ge benge tsukura zhang fu zhangfu titik
-        manusia : Sepatu ini tahan lama karena terbuat dari kulit asli.   (recall 0.22 prec 0.18)
+        mesin   : punya ini sepatu hon ga wa masak joubu
+        manusia : Sepatu ini tahan lama karena terbuat dari kulit asli.   (recall 0.22 prec 0.25)
 [ja] sumber : 私の前でそのナイフを振り回さないでください。
-        mesin   : saya kudasai hadapan si pisau furimawasa titik
-        manusia : Jangan mainin pisau itu di depan gue.   (recall 0.14 prec 0.14)
+        mesin   : saya beri hadapan bagian pisau furimawasu
+        manusia : Jangan mainin pisau itu di depan gue.   (recall 0.14 prec 0.17)
 [ja] sumber : 木を形作るのは簡単ではない。
-        mesin   : bentuk pohon jian dan tidak titik
+        mesin   : bentuk pohon kantan tidak
         manusia : Nggak mudah ngebentuk kayu.   (recall 0.00 prec 0.00)
 [ja] sumber : いい子ね！
-        mesin   : baik anak !
+        mesin   : baik anak
         manusia : Anak pintar!   (recall 0.50 prec 0.50)
 [ja] sumber : 夢見たんだけど、忘れちゃった。
-        mesin   : wasure meng jian mengjian 、 titik
+        mesin   : lupa bermimpi
         manusia : Aku punya mimpi, tapi aku sudah susah mengingatnya lagi.   (recall 0.00 prec 0.00)
 [ja] sumber : これからは、もう肉を食べない。
-        mesin   : ini tabe 、 sudah daging titik
-        manusia : Aku tidak akan memakan daging lagi.   (recall 0.17 prec 0.20)
+        mesin   : ini makan sudah daging
+        manusia : Aku tidak akan memakan daging lagi.   (recall 0.17 prec 0.25)
 [ja] sumber : その女の子たちはカダザンの伝統衣装を着ている。
-        mesin   : punya si anak perempuan kadazan adat kostum zhe titik
-        manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.14 prec 0.11)
+        mesin   : punya bagian anak perempuan kadazan adat kostum kiru
+        manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.14 prec 0.12)
 [ja] sumber : ロナルドはまだ独身です。
-        mesin   : ronarudo masih sol titik
+        mesin   : ro narudo masih sol
         manusia : Ronald masih jomblo.   (recall 0.33 prec 0.25)
 [ja] sumber : トムの青い車は黄色ではない。
-        mesin   : tomu biru mobil kuning tidak titik
-        manusia : Mobil biru Tom tidak kuning.   (recall 0.80 prec 0.67)
+        mesin   : tomu biru mobil kuning tidak
+        manusia : Mobil biru Tom tidak kuning.   (recall 0.80 prec 0.80)
 [ja] sumber : 暑くて寝られない。クーラーをつけずにはいられない。
-        mesin   : i atsuku qin titik pengkondisi udara tsuke titik
-        manusia : Ini sangat panas sampai aku tidak bisa tidur tanpa pendingin ruangan yang menyala.   (recall 0.00 prec 0.00)
+        mesin   : punya panas baring pengkondisi udara menghidupkan
+        manusia : Ini sangat panas sampai aku tidak bisa tidur tanpa pendingin ruangan yang menyala.   (recall 0.08 prec 0.17)
 [ja] sumber : むくみ（浮腫）がある場合は、必ず治療を受けなければならない。
-        mesin   : nara mukumi ( edema ) punya chang he changhe 、 kanarazu penanganan boti titik
+        mesin   : menjadi edema edema punya baai kanarazu penanganan menerima
         manusia : Kalau seseorang bengkak karena cairan, harus segera berobat.   (recall 0.00 prec 0.00)
 [ja] sumber : 正直でいれば、きっとたくさん友達ができる。
-        mesin   : boleh jujur ire 、 kitto takusan teman titik
-        manusia : Kalau kita jujur, pasti punya banyak teman.   (recall 0.29 prec 0.29)
+        mesin   : boleh jujur punya kitto banyak teman
+        manusia : Kalau kita jujur, pasti punya banyak teman.   (recall 0.57 prec 0.67)
 [ja] sumber : 彼らは結婚式の日取りを決めている。
-        mesin   : dia punya pernikahan rumus hidori kime titik
+        mesin   : dia punya pernikahan rumus hidori kimeru
         manusia : Mereka lagi nentuin tanggal nikahan mereka.   (recall 0.00 prec 0.00)
 [ja] sumber : 私の美しい服は、家が燃えたときにすべて失われた。
-        mesin   : saya ushinawa indah pakaian 、 rumah moe toki subete titik
-        manusia : Semua pakaian saya yang cantik ikut musnah saat rumah kami terbakar.   (recall 0.27 prec 0.33)
+        mesin   : saya hilang indah pakaian rumah bakar saat semua
+        manusia : Semua pakaian saya yang cantik ikut musnah saat rumah kami terbakar.   (recall 0.45 prec 0.62)
 [zh] sumber : 这本字典不太好。
         mesin   : zhe ben zheben kamus bu tai hao butaihao bu taihao butai hao 。
         manusia : Kamus ini tidak begitu bagus.   (recall 0.20 prec 0.08)
@@ -4024,7 +4024,7 @@ ar   n=101 · recall 0.271 · prec 0.258 · cocok-persis 0
 de   n=100 · recall 0.350 · prec 0.286 · cocok-persis 0
 fr   n=100 · recall 0.322 · prec 0.219 · cocok-persis 0
 hi   n=104 · recall 0.344 · prec 0.263 · cocok-persis 0
-ja   n=101 · recall 0.271 · prec 0.255 · cocok-persis 0
+ja   n=101 · recall 0.323 · prec 0.392 · cocok-persis 0
 ko   n=105 · recall 0.344 · prec 0.381 · cocok-persis 0
 ms   n=109 · recall 0.109 · prec 0.105 · cocok-persis 0
 ru   n=100 · recall 0.136 · prec 0.136 · cocok-persis 0
@@ -4033,4 +4033,4 @@ tl   n=102 · recall 0.436 · prec 0.398 · cocok-persis 13
 tr   n=100 · recall 0.258 · prec 0.295 · cocok-persis 0
 vi   n=101 · recall 0.387 · prec 0.287 · cocok-persis 0
 zh   n=102 · recall 0.188 · prec 0.112 · cocok-persis 0
-TOTAL n=1339 · recall 0.293 · prec 0.255 · cocok-persis 13
+TOTAL n=1339 · recall 0.297 · prec 0.266 · cocok-persis 13

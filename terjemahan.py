@@ -46,6 +46,15 @@ PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
     "ar": {"أنا": "saya", "انا": "saya", "أنت": "kamu", "أنتَ": "kamu",
            "هو": "dia", "هي": "dia", "نحن": "kita", "هم": "mereka"},
 }
+# Kurasi sense kata lirik paling umum (pengetahuan bahasa, bukan dari baris uji) —
+# menang atas kandidat/kurasi bila keduanya sense-nya salah utk konteks lirik.
+KATA_BAKU = {
+    "ja": {"事": "hal", "こと": "hal", "独り": "sendiri", "熱": "hangat",
+           "心": "hati", "気持ち": "perasaan", "涙": "air mata", "夢": "mimpi",
+           "愛": "cinta", "時": "saat", "今日": "hari ini", "明日": "besok",
+           "人": "orang", "瞳": "mata", "空": "langit", "花": "bunga"},
+    "th": {"หัวใจ": "hati", "ความรัก": "cinta", "น้ำตา": "air mata"},
+}
 PRONOMINA = {                            # fakta linguistik: penstabil POS konteks
     "th": {"ผม", "ฉัน", "เธอ", "เขา", "เรา", "คุณ", "กู", "หนู", "ดิฉัน", "พี่", "น้อง"},
     "ja": {"私", "わたし", "僕", "俺", "あなた", "君", "彼", "彼女", "我々", "みんな"},
@@ -141,6 +150,43 @@ def _ko_baca(baris):
         gol = [_KO_POS.get((t.tag or "").split("/")[0].split("+")[0]) for t in ts]
         lem = [norm(t.lemma or t.form) for t in ts]
         return toks, gol, lem
+    except Exception:
+        return None
+
+
+_TAGGER_JA = None
+_JA_POS = {"名詞": "kata benda", "代名詞": "kata ganti",
+           "動詞": "kata kerja", "形容詞": "kata sifat", "形状詞": "kata sifat",
+           "副詞": "kata keterangan", "助詞": "partikel", "助動詞": "partikel",
+           "接尾辞": "partikel", "接頭辞": "partikel", "記号": "partikel",
+           "補助記号": "partikel", "空白": "partikel", "接続詞": "kata sambung",
+           "感動詞": "kata seru", "連体詞": "kata penunjuk"}
+
+
+def _hiragana(s):
+    return "".join(chr(ord(c) - 0x60) if 0x30A1 <= ord(c) <= 0x30F6 else c for c in (s or ""))
+
+
+def _ja_baca(baris):
+    """Jepang via fugashi: (toks, gol, lemma, kana-hiragana) — selaras per token.
+    kanaBase = bacaan bentuk dasar (ナレル -> なれる) = kunci lookup lemma yang
+    selama ini hilang (kasus 慣れても -> 'nare')."""
+    global _TAGGER_JA
+    if _TAGGER_JA is None:
+        try:
+            from fugashi import Tagger
+            _TAGGER_JA = Tagger()
+        except Exception:
+            _TAGGER_JA = False
+    if not _TAGGER_JA:
+        return None
+    try:
+        ws = [w for w in _TAGGER_JA(baris) if w.surface.strip()]
+        toks = [w.surface for w in ws]
+        gols = [_JA_POS.get(w.feature.pos1) for w in ws]
+        lem = [(w.feature.lemma or "").split("-")[0] or w.surface for w in ws]
+        kana = [_hiragana(w.feature.kanaBase or w.feature.kana) for w in ws]
+        return toks, gols, lem, kana
     except Exception:
         return None
 
@@ -335,9 +381,13 @@ def terjemahkan(teks: str, kode: str) -> str:
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     keluar = []
     for baris in teks.splitlines():
+        kana2 = [None]
         ko = _ko_baca(baris) if kode == "ko" else None
+        ja = _ja_baca(baris) if kode == "ja" else None
         if ko:
             toks, gols, lemmas = ko
+        elif ja:
+            toks, gols, lemmas, kana2 = ja
         else:
             toks = tokenisasi(kode, baris)
             gols = _tag(kode, toks) if toks else []
@@ -360,7 +410,8 @@ def terjemahkan(teks: str, kode: str) -> str:
             t = toks[i]
             k = _kunci(kode, t)
             lem = lemmas[i] if i < len(lemmas) else None
-            varian = ([lem] if lem else []) + (_varian_ko(k) if kode == "ko" else [k])
+            kn = kana2[i] if i < len(kana2) else None
+            varian = ([lem] if lem else []) + ([kn] if kn else []) + (_varian_ko(k) if kode == "ko" else [k])
             varian = [v for v in dict.fromkeys(varian) if v]
             g = gols[i]
             if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
@@ -382,6 +433,12 @@ def terjemahkan(teks: str, kode: str) -> str:
                 continue
             if any(v in PRONOMINA.get(kode, ()) for v in varian):
                 g = "kata ganti"     # penstabil: pronomina selalu kata ganti di lirik
+            baku = next((KATA_BAKU.get(kode, {}).get(v) for v in varian
+                         if v in KATA_BAKU.get(kode, {})), None)
+            if baku:
+                kata.append((g or "lain", baku))
+                i += 1
+                continue
             if any(v in NEG.get(kode, ()) for v in varian):
                 g_berikut = gols[i + 1] if i + 1 < len(gols) else None
                 kata.append(("kata keterangan", "bukan" if g_berikut == "kata benda" else "tidak"))
@@ -392,7 +449,7 @@ def terjemahkan(teks: str, kode: str) -> str:
                 p = _pilih(kode, v, g)
                 if p:
                     break
-            kata.append((g or "lain", p if p else romanisasi_baris(t, kode)))
+            kata.append((g or "lain", p if p else romanisasi_baris(kn or t, kode)))
             i += 1
         kata = _reorder(kode, kata)
         keluar.append(" ".join(x[1] for x in kata if x[1]))

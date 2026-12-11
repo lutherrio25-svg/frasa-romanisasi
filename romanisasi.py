@@ -64,7 +64,7 @@ _M_BEFORE = "ばびぶべぼまみむめもぱぴぷぺぽ"
 # aux yang LEBAS (tidak menempel ke kata sebelumnya): "nemureru darou", "itsu nara"
 # Bacaan gaya LIRIK menang atas default kamus Unidic (明日 -> アス di kamus,
 # tetapi lagu menyanyikan "Ashita"). Tambah entri di sini bila ada laporan lain.
-_BACAAN_LIRIK = {"明日": "アシタ"}
+_BACAAN_LIRIK = {"明日": "アシタ", "君": "キミ"}   # 君: nanori 'kun' salah -> kimi (ulasan-escort 2026-12-11)
 
 _AUX_FREE = {"だろう", "なら", "よう", "べし", "まい", "かろう",
              "でしょう", "でし", "かね", "がてら", "つつ", "なり"}
