@@ -19,7 +19,7 @@ from pathlib import Path
 import common
 
 BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "ar", "hi", "th", "vi", "tr",
-                "ms", "tl"]   # 11 runner = bahasa kamus (km/lo/my/tet DIHAPUS 2026-12-11: di luar 15 bahasa kamus)
+                "tl"]   # 10 runner (km/lo/my/tet DIHAPUS: di luar kamus · ms DIHAPUS 2026-12-11: Latin polos, tak ada yang diromanisasi)
 HASIL_DIR = Path(__file__).resolve().parent / "hasil"
 
 

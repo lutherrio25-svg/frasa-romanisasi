@@ -4,7 +4,8 @@
 > Angka terkini semua bahasa + mesin terjemahan: `hasil/bench-kamus/LAPORAN.md`.
 
 Angka "SEBELUM" = era pipeline murni `anyascii` (tercatat dari run awal
-`bench_tool.py` & `run_all.py`,6-Des2026). Angka "SESUDAH" = tool menang
+`bench_tool.py` & `run_all.py`, 6-Des-2026; file `ringkasan_baseline_anyascii.json`
+yang disebut di bawah sudah dihapus — arsip di git history). Angka "SESUDAH" = tool menang
 benchmark sudah masuk `song-id/lirik.py::_aksara_ke_roman`.
 
 | Bahasa | Backend | SEBELUM | SESUDAH | Delta | Keputusan |

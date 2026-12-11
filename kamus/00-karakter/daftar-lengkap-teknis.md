@@ -1,6 +1,6 @@
 # Daftar Lengkap · TEKNIS (kelas `Z*` + `C*)
 
-> **Sumber**: *The Unicode Standard* — UCD **18.0.0** (`UnicodeData.txt`, `Blocks.txt`) — diunduh + diparse 2026-12-10. **Seluruh karakter di bawah keluaran parser**, bukan ditulis tangan. Aturan kelas: [`../batas-kelas-karakter.md`](../batas-kelas-karakter.md).
+> **Sumber**: *The Unicode Standard* — UCD **18.0.0** (`UnicodeData.txt`, `Blocks.txt`) — diunduh + diparse 2026-12-10. **Seluruh karakter di bawah keluaran parser**, bukan ditulis tangan. Aturan kelas: [`../batas-kelas-karakter.md`](batas-kelas-karakter.md).
 
 ## 1. Pemisah `Z*` — lengkap (kecil)
 

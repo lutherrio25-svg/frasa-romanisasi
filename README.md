@@ -143,7 +143,7 @@ anyascii, pykakasi).
   kolom "Recall MANUSIA"**, kolom "Recall (campur)" mengandung ref buatan.
 - Token dinormalkan (diakritik dibuang) — pinyin bertanda nada tetap terukur
 - Hasil per bahasa: `hasil/<kode>.json` · gabungan: `hasil/ringkasan.json`
-  + `hasil/ringkasan.md` (keluaran — **tertimpa tiap run**; pelajaran yang
+  (keluaran — **tertimpa tiap run**; pelajaran yang
   bertahan hidup ditulis di field `pelajaran` pada file bahasa)
 
 ## Strategi
