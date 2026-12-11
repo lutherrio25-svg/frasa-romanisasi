@@ -218,7 +218,7 @@
 | 240206 | hinterglemm | — | — | 99193 |
 | 240207 | hintergliedmassen | — | — | 292170 |
 | 240208 | hintergruende | — | — | 346594 |
-| 240209 | hintergrund | — | — | 1146 |
+| 240209 | hintergrund | — | tanah | 1146 |
 | 240210 | hintergrundartikel | — | — | 296093 |
 | 240211 | hintergrundbeleuchtung | — | — | 118008 |
 | 240212 | hintergrundbericht | — | — | 196575 |
@@ -279,7 +279,7 @@
 | 240267 | hinterhauptsbein | — | — | 307958 |
 | 240268 | hinterhaus | — | — | 83503 |
 | 240269 | hinterhauses | — | — | 307959 |
-| 240270 | hinterher | — | — | 3102 |
+| 240270 | hinterher | — | setelah | 3102 |
 | 240271 | hinterherfahren | — | — | 193958 |
 | 240272 | hinterherfährt | — | — | 548946 |
 | 240273 | hinterhergefahren | — | — | 277157 |
@@ -1538,7 +1538,7 @@
 | 241526 | histórica | — | — | 355903 |
 | 241527 | histórico | — | — | 405495 |
 | 241528 | histörchen | — | — | 266468 |
-| 241529 | hit | — | — | 5461 |
+| 241529 | hit | — | hari ini | 5461 |
 | 241530 | hita | — | — | 421925 |
 | 241531 | hitachi | — | — | 59351 |
 | 241532 | hitalbum | — | — | 570666 |
@@ -1621,7 +1621,7 @@
 | 241609 | hitz | — | — | 68854 |
 | 241610 | hitzacker | — | — | 105180 |
 | 241611 | hitzdraht | — | — | 520760 |
-| 241612 | hitze | — | — | 3647 |
+| 241612 | hitze | — | panas | 3647 |
 | 241613 | hitzebedingt | — | — | 616777 |
 | 241614 | hitzebehandlung | — | — | 351165 |
 | 241615 | hitzebelastung | — | — | 433232 |
@@ -3470,7 +3470,7 @@
 | 243458 | hochwürdigsten | — | — | 324588 |
 | 243459 | hochwürdigster | — | — | 439086 |
 | 243460 | hochwürgen | — | — | 585788 |
-| 243461 | hochzeit | — | — | 2645 |
+| 243461 | hochzeit | — | pernikahan | 2645 |
 | 243462 | hochzeiten | — | — | 13323 |
 | 243463 | hochzeiter | — | — | 270015 |
 | 243464 | hochzeitfeier | — | — | 585789 |
@@ -3957,7 +3957,7 @@
 | 243945 | hoffmeyer | — | — | 224805 |
 | 243946 | hoffn | — | — | 578069 |
 | 243947 | hoffner | — | — | 249743 |
-| 243948 | hoffnung | — | — | 1271 |
+| 243948 | hoffnung | — | harapan | 1271 |
 | 243949 | hoffnungen | — | — | 6768 |
 | 243950 | hoffnungs | — | — | 169476 |
 | 243951 | hoffnungsfroh | — | — | 145801 |
@@ -6093,7 +6093,7 @@
 | 246081 | homosex | — | — | 280892 |
 | 246082 | homosexual | — | — | 240118 |
 | 246083 | homosexuality | — | — | 307997 |
-| 246084 | homosexualität | — | — | 8526 |
+| 246084 | homosexualität | — | homoseksualitas | 8526 |
 | 246085 | homosexuel | — | — | 616839 |
 | 246086 | homosexuell | — | — | 8198 |
 | 246087 | homosexuelle | — | — | 10068 |
@@ -6193,7 +6193,7 @@
 | 246181 | hong | — | — | 13099 |
 | 246182 | hongar | — | — | 541724 |
 | 246183 | hongi | — | — | 389941 |
-| 246184 | hongkong | — | — | 8527 |
+| 246184 | hongkong | — | hong kong | 8527 |
 | 246185 | hongkonger | — | — | 61135 |
 | 246186 | hongkongern | — | — | 549013 |
 | 246187 | hongkongs | — | — | 77576 |
@@ -6204,7 +6204,7 @@
 | 246192 | hongs | — | — | 333208 |
 | 246193 | hongzhi | — | — | 300073 |
 | 246194 | honi | — | — | 273570 |
-| 246195 | honig | — | — | 6277 |
+| 246195 | honig | — | madu | 6277 |
 | 246196 | honigbaum | — | — | 585830 |
 | 246197 | honigberg | — | — | 374943 |
 | 246198 | honigberger | — | — | 541725 |
@@ -7080,7 +7080,7 @@
 | 247068 | hoschen | — | — | 410908 |
 | 247069 | hoscher | — | — | 520822 |
 | 247070 | hoschi | — | — | 444903 |
-| 247071 | hose | — | — | 2883 |
+| 247071 | hose | — | celana | 2883 |
 | 247072 | hosea | — | — | 114678 |
 | 247073 | hoseas | — | — | 494032 |
 | 247074 | hosein | — | — | 384894 |
@@ -7263,7 +7263,7 @@
 | 247251 | hotdogs | — | — | 76416 |
 | 247252 | hote | — | — | 273580 |
 | 247253 | hotei | — | — | 384895 |
-| 247254 | hotel | — | — | 1008 |
+| 247254 | hotel | — | hotel | 1008 |
 | 247255 | hotelangebot | — | — | 481195 |
 | 247256 | hotelangestellte | — | — | 218738 |
 | 247257 | hotelangestellten | — | — | 199273 |
@@ -7864,7 +7864,7 @@
 | 247852 | hubscher | — | — | 360435 |
 | 247853 | hubsches | — | — | 416459 |
 | 247854 | hubschmid | — | — | 324620 |
-| 247855 | hubschrauber | — | — | 7021 |
+| 247855 | hubschrauber | — | helikopter | 7021 |
 | 247856 | hubschrauberabsturz | — | — | 171809 |
 | 247857 | hubschrauberbesatzung | — | — | 462778 |
 | 247858 | hubschrauberbesatzungen | — | — | 608767 |
@@ -8804,7 +8804,7 @@
 | 248792 | hungen | — | — | 69904 |
 | 248793 | hungenberg | — | — | 342142 |
 | 248794 | hungener | — | — | 578124 |
-| 248795 | hunger | — | — | 2748 |
+| 248795 | hunger | — | lapar | 2748 |
 | 248796 | hungerast | — | — | 541758 |
 | 248797 | hungerbach | — | — | 514006 |
 | 248798 | hungerbekämpfung | — | — | 616878 |
@@ -9173,7 +9173,7 @@
 | 249161 | hustadt | — | — | 346668 |
 | 249162 | huste | — | — | 96455 |
 | 249163 | hustedt | — | — | 199286 |
-| 249164 | husten | — | — | 9885 |
+| 249164 | husten | — | batuk | 9885 |
 | 249165 | hustenanfall | — | — | 121414 |
 | 249166 | hustenanfälle | — | — | 266515 |
 | 249167 | hustenanfällen | — | — | 410928 |
@@ -9208,7 +9208,7 @@
 | 249196 | husung | — | — | 405571 |
 | 249197 | huszti | — | — | 215855 |
 | 249198 | husák | — | — | 527632 |
-| 249199 | hut | — | — | 3228 |
+| 249199 | hut | — | topi | 3228 |
 | 249200 | huta | — | — | 227811 |
 | 249201 | hutablage | — | — | 176552 |
 | 249202 | hutband | — | — | 342148 |
@@ -9628,7 +9628,7 @@
 | 249616 | hygge | — | — | 224837 |
 | 249617 | hygiea | — | — | 346672 |
 | 249618 | hygieia | — | — | 270058 |
-| 249619 | hygiene | — | — | 9520 |
+| 249619 | hygiene | — | kebersihan | 9520 |
 | 249620 | hygieneanforderungen | — | — | 374967 |
 | 249621 | hygieneartikel | — | — | 77580 |
 | 249622 | hygieneartikeln | — | — | 204634 |
@@ -10559,7 +10559,7 @@
 | 250547 | häss | — | — | 346678 |
 | 250548 | hässig | — | — | 266524 |
 | 250549 | hässler | — | — | 114686 |
-| 250550 | hässlich | — | — | 6641 |
+| 250550 | hässlich | — | odoh | 6641 |
 | 250551 | hässliche | — | — | 12227 |
 | 250552 | hässlichem | — | — | 201971 |
 | 250553 | hässlichen | — | — | 15550 |
@@ -10614,7 +10614,7 @@
 | 250602 | häufenden | — | — | 174187 |
 | 250603 | häufender | — | — | 601173 |
 | 250604 | häufi | — | — | 316256 |
-| 250605 | häufig | — | — | 768 |
+| 250605 | häufig | — | sering | 768 |
 | 250606 | häufige | — | — | 13100 |
 | 250607 | häufigem | — | — | 77582 |
 | 250608 | häufigen | — | — | 17530 |
@@ -10788,7 +10788,7 @@
 | 250776 | höchlich | — | — | 427600 |
 | 250777 | höchs | — | — | 320404 |
 | 250778 | höchsmann | — | — | 494071 |
-| 250779 | höchst | — | — | 4245 |
+| 250779 | höchst | — | teratas | 4245 |
 | 250780 | höchstadt | — | — | 45007 |
 | 250781 | höchstadter | — | — | 259675 |
 | 250782 | höchstalter | — | — | 124959 |
@@ -10825,7 +10825,7 @@
 | 250813 | höchstem | — | — | 17531 |
 | 250814 | höchsten | — | — | 2232 |
 | 250815 | höchstenbach | — | — | 556052 |
-| 250816 | höchstens | — | — | 3364 |
+| 250816 | höchstens | — | kecuali | 3364 |
 | 250817 | höchstentwickelte | — | — | 374978 |
 | 250818 | höchstentwickelten | — | — | 351248 |
 | 250819 | höchster | — | — | 8032 |
@@ -11009,7 +11009,7 @@
 | 250997 | höflers | — | — | 507190 |
 | 250998 | höfles | — | — | 444951 |
 | 250999 | höfli | — | — | 534799 |
-| 251000 | höflich | — | — | 8528 |
+| 251000 | höflich | — | sopan | 8528 |
 | 251001 | höfliche | — | — | 44332 |
 | 251002 | höflichem | — | — | 370075 |
 | 251003 | höflichen | — | — | 63932 |
@@ -11190,12 +11190,12 @@
 | 251178 | höhenzügen | — | — | 167288 |
 | 251179 | höhenänderung | — | — | 500629 |
 | 251180 | höhenänderungen | — | — | 601180 |
-| 251181 | höhepunkt | — | — | 4168 |
+| 251181 | höhepunkt | — | orgasme | 4168 |
 | 251182 | höhepunkte | — | — | 18157 |
 | 251183 | höhepunkten | — | — | 42987 |
 | 251184 | höhepunktes | — | — | 246485 |
 | 251185 | höhepunkts | — | — | 246486 |
-| 251186 | höher | — | — | 1603 |
+| 251186 | höher | — | atas | 1603 |
 | 251187 | höherbewertung | — | — | 494077 |
 | 251188 | höherdimensionalen | — | — | 462812 |
 | 251189 | höhere | — | — | 1826 |
@@ -11948,7 +11948,7 @@
 | 251936 | hüftumfang | — | — | 355972 |
 | 251937 | hüftverletzung | — | — | 266535 |
 | 251938 | hüge | — | — | 570779 |
-| 251939 | hügel | — | — | 6051 |
+| 251939 | hügel | — | bukit | 6051 |
 | 251940 | hügelchen | — | — | 296175 |
 | 251941 | hügelgelände | — | — | 578157 |
 | 251942 | hügelgrab | — | — | 230846 |
@@ -12084,7 +12084,7 @@
 | 252072 | hüll | — | — | 181347 |
 | 252073 | hüllblätter | — | — | 215868 |
 | 252074 | hüllblättern | — | — | 422036 |
-| 252075 | hülle | — | — | 8840 |
+| 252075 | hülle | — | selongsong | 8840 |
 | 252076 | hüllen | — | — | 19833 |
 | 252077 | hüllenlos | — | — | 186383 |
 | 252078 | hüllenlose | — | — | 487617 |
@@ -12230,7 +12230,7 @@
 | 252218 | hür | — | — | 288543 |
 | 252219 | hürbel | — | — | 360464 |
 | 252220 | hürben | — | — | 556073 |
-| 252221 | hürde | — | — | 9522 |
+| 252221 | hürde | — | rintangan | 9522 |
 | 252222 | hürden | — | — | 10258 |
 | 252223 | hürdenlauf | — | — | 87144 |
 | 252224 | hürdenläufer | — | — | 270073 |
@@ -12794,7 +12794,7 @@
 | 252782 | icx | — | — | 324659 |
 | 252783 | icy | — | — | 132249 |
 | 252784 | icz | — | — | 351266 |
-| 252785 | id | — | — | 5134 |
+| 252785 | id | — | kartu identitas | 5134 |
 | 252786 | id's | — | — | 324660 |
 | 252787 | ida | — | — | 15552 |
 | 252788 | idaea | — | — | 308038 |
@@ -12815,7 +12815,7 @@
 | 252803 | iddin | — | — | 593615 |
 | 252804 | ide | — | — | 32357 |
 | 252805 | idea | — | — | 25017 |
-| 252806 | ideal | — | — | 4578 |
+| 252806 | ideal | — | ideal | 4578 |
 | 252807 | idealbedingungen | — | — | 240161 |
 | 252808 | idealbesetzung | — | — | 183834 |
 | 252809 | idealbild | — | — | 65875 |
@@ -12887,7 +12887,7 @@
 | 252875 | ideas | — | — | 36731 |
 | 252876 | ideation | — | — | 439183 |
 | 252877 | idec | — | — | 333256 |
-| 252878 | idee | — | — | 513 |
+| 252878 | idee | — | ide | 513 |
 | 252879 | ideell | — | — | 75230 |
 | 252880 | ideelle | — | — | 57607 |
 | 252881 | ideellem | — | — | 450863 |
@@ -12986,7 +12986,7 @@
 | 252974 | identifizierbares | — | — | 384943 |
 | 252975 | identifizierbarkeit | — | — | 337660 |
 | 252976 | identifiziere | — | — | 59365 |
-| 252977 | identifizieren | — | — | 5242 |
+| 252977 | identifizieren | — | mengidentifikasi | 5242 |
 | 252978 | identifizierende | — | — | 164957 |
 | 252979 | identifizierenden | — | — | 212963 |
 | 252980 | identifizierst | — | — | 147832 |
@@ -13085,7 +13085,7 @@
 | 253073 | ideologeme | — | — | 427621 |
 | 253074 | ideologen | — | — | 37948 |
 | 253075 | ideological | — | — | 273610 |
-| 253076 | ideologie | — | — | 6387 |
+| 253076 | ideologie | — | ideologi | 6387 |
 | 253077 | ideologiefrei | — | — | 186386 |
 | 253078 | ideologiefreie | — | — | 284736 |
 | 253079 | ideologiefreien | — | — | 444969 |
@@ -13512,7 +13512,7 @@
 | 253500 | ignored | — | — | 342175 |
 | 253501 | ignorier | — | — | 39687 |
 | 253502 | ignoriere | — | — | 25019 |
-| 253503 | ignorieren | — | — | 4956 |
+| 253503 | ignorieren | — | mengabaikan | 4956 |
 | 253504 | ignorierend | — | — | 160511 |
 | 253505 | ignorierende | — | — | 395079 |
 | 253506 | ignorierenden | — | — | 433352 |
@@ -13659,7 +13659,7 @@
 | 253647 | ihv | — | — | 141839 |
 | 253648 | ihw | — | — | 405606 |
 | 253649 | ihwe | — | — | 541824 |
-| 253650 | ii | — | — | 491 |
+| 253650 | ii | — | dalam | 491 |
 | 253651 | iia | — | — | 77589 |
 | 253652 | iiasa | — | — | 320424 |
 | 253653 | iib | — | — | 99222 |
@@ -14209,7 +14209,7 @@
 | 254197 | ilzstadt | — | — | 514089 |
 | 254198 | ilztal | — | — | 416506 |
 | 254199 | ilztalbahn | — | — | 342181 |
-| 254200 | im | — | — | 17 |
+| 254200 | im | — | di dalam | 17 |
 | 254201 | ima | — | — | 62969 |
 | 254202 | imac | — | — | 54212 |
 | 254203 | imacs | — | — | 169515 |
@@ -14509,7 +14509,7 @@
 | 254497 | immenstedt | — | — | 570803 |
 | 254498 | immenstädter | — | — | 292252 |
 | 254499 | immensum | — | — | 608848 |
-| 254500 | immer | — | — | 73 |
+| 254500 | immer | — | selalu | 73 |
 | 254501 | immerath | — | — | 169519 |
 | 254502 | immerdar | — | — | 85959 |
 | 254503 | immerfall | — | — | 601215 |
@@ -15577,7 +15577,7 @@
 | 255565 | indel | — | — | 616973 |
 | 255566 | indeland | — | — | 284753 |
 | 255567 | indelhausen | — | — | 601231 |
-| 255568 | indem | — | — | 885 |
+| 255568 | indem | — | kena | 885 |
 | 255569 | indemann | — | — | 616974 |
 | 255570 | indemnity | — | — | 342191 |
 | 255571 | indemnität | — | — | 320442 |
@@ -15650,7 +15650,7 @@
 | 255638 | indiana | — | — | 19494 |
 | 255639 | indianapolis | — | — | 53427 |
 | 255640 | indianas | — | — | 422064 |
-| 255641 | indianer | — | — | 8200 |
+| 255641 | indianer | — | indian | 8200 |
 | 255642 | indianerdorf | — | — | 215880 |
 | 255643 | indianerehrenwort | — | — | 375026 |
 | 255644 | indianerfriedhof | — | — | 601232 |
@@ -15715,7 +15715,7 @@
 | 255703 | indie | — | — | 13778 |
 | 255704 | indieband | — | — | 514107 |
 | 255705 | indiegogo | — | — | 136034 |
-| 255706 | indien | — | — | 3167 |
+| 255706 | indien | — | india | 3167 |
 | 255707 | indienfahrt | — | — | 593653 |
 | 255708 | indienhilfe | — | — | 556110 |
 | 255709 | indienne | — | — | 534842 |
@@ -16033,7 +16033,7 @@
 | 256021 | industrialization | — | — | 450888 |
 | 256022 | industriall | — | — | 494124 |
 | 256023 | industrials | — | — | 410983 |
-| 256024 | industrie | — | — | 1539 |
+| 256024 | industrie | — | industri | 1539 |
 | 256025 | industrieabfall | — | — | 570823 |
 | 256026 | industrieabfälle | — | — | 280941 |
 | 256027 | industrieabfällen | — | — | 390027 |
@@ -16480,7 +16480,7 @@
 | 256468 | infektiologen | — | — | 450894 |
 | 256469 | infektiologie | — | — | 113096 |
 | 256470 | infektiologische | — | — | 469021 |
-| 256471 | infektion | — | — | 7450 |
+| 256471 | infektion | — | infeksi | 7450 |
 | 256472 | infektionen | — | — | 10072 |
 | 256473 | infektions | — | — | 114704 |
 | 256474 | infektionsabteilung | — | — | 433375 |
@@ -16716,7 +16716,7 @@
 | 256704 | infokasten | — | — | 312100 |
 | 256705 | infokrieg | — | — | 422073 |
 | 256706 | infoladen | — | — | 240183 |
-| 256707 | infolge | — | — | 4495 |
+| 256707 | infolge | — | akibat | 4495 |
 | 256708 | infolgedessen | — | — | 18823 |
 | 256709 | infoline | — | — | 445003 |
 | 256710 | infomappe | — | — | 456773 |
@@ -17280,7 +17280,7 @@
 | 257268 | ingenhoven | — | — | 237118 |
 | 257269 | ingenia | — | — | 520936 |
 | 257270 | ingenico | — | — | 570846 |
-| 257271 | ingenieur | — | — | 6052 |
+| 257271 | ingenieur | — | insinyur | 6052 |
 | 257272 | ingenieurakademie | — | — | 570847 |
 | 257273 | ingenieurausbildung | — | — | 270105 |
 | 257274 | ingenieurbau | — | — | 81105 |
@@ -17501,7 +17501,7 @@
 | 257489 | inhaliert | — | — | 61155 |
 | 257490 | inhalierte | — | — | 270107 |
 | 257491 | inhalierten | — | — | 375044 |
-| 257492 | inhalt | — | — | 1336 |
+| 257492 | inhalt | — | daftar isi | 1336 |
 | 257493 | inhalte | — | — | 2749 |
 | 257494 | inhalteanbieter | — | — | 308073 |
 | 257495 | inhalten | — | — | 9176 |
@@ -17942,8 +17942,8 @@
 | 257930 | inmarsat | — | — | 199330 |
 | 257931 | inmates | — | — | 534869 |
 | 257932 | inmer | — | — | 280955 |
-| 257933 | inmitten | — | — | 6900 |
-| 257934 | inn | — | — | 8201 |
+| 257933 | inmitten | — | di tengah | 6900 |
+| 257934 | inn | — | rumah inap | 8201 |
 | 257935 | inna | — | — | 72037 |
 | 257936 | innamorato | — | — | 556133 |
 | 257937 | innan | — | — | 456788 |
@@ -17968,7 +17968,7 @@
 | 257956 | innehielten | — | — | 527732 |
 | 257957 | innehält | — | — | 179001 |
 | 257958 | innem | — | — | 304077 |
-| 257959 | innen | — | — | 1540 |
+| 257959 | innen | — | dalam | 1540 |
 | 257960 | innenangriff | — | — | 191551 |
 | 257961 | innenanlage | — | — | 578228 |
 | 257962 | innenansicht | — | — | 109923 |
@@ -18081,7 +18081,7 @@
 | 258069 | innenmauer | — | — | 514133 |
 | 258070 | innenmauern | — | — | 593669 |
 | 258071 | innenmeniskus | — | — | 284770 |
-| 258072 | innenminister | — | — | 6053 |
+| 258072 | innenminister | — | menteri dalam negeri | 6053 |
 | 258073 | innenministerien | — | — | 199332 |
 | 258074 | innenministerin | — | — | 85966 |
 | 258075 | innenministerium | — | — | 11198 |
@@ -18150,7 +18150,7 @@
 | 258138 | innenspiegel | — | — | 186406 |
 | 258139 | innenspieler | — | — | 541880 |
 | 258140 | innenstaatssekretär | — | — | 169529 |
-| 258141 | innenstadt | — | — | 3287 |
+| 258141 | innenstadt | — | pusat kota | 3287 |
 | 258142 | innenstadtbereich | — | — | 78768 |
 | 258143 | innenstadtbereiche | — | — | 520945 |
 | 258144 | innenstadtbereichen | — | — | 487679 |
@@ -18254,7 +18254,7 @@
 | 258242 | innergemeinschaftlichen | — | — | 176595 |
 | 258243 | innergemeinschaftlicher | — | — | 456795 |
 | 258244 | innergesellschaftlichen | — | — | 462887 |
-| 258245 | innerhalb | — | — | 565 |
+| 258245 | innerhalb | — | dalam | 565 |
 | 258246 | innerhofer | — | — | 147847 |
 | 258247 | inneringen | — | — | 333297 |
 | 258248 | innerislamische | — | — | 514134 |
@@ -18801,7 +18801,7 @@
 | 258789 | insheim | — | — | 266583 |
 | 258790 | insich | — | — | 416553 |
 | 258791 | inside | — | — | 14263 |
-| 258792 | insider | — | — | 9709 |
+| 258792 | insider | — | orang dalam | 9709 |
 | 258793 | insiderbericht | — | — | 570860 |
 | 258794 | insidergeschäfte | — | — | 308082 |
 | 258795 | insidergeschäften | — | — | 411014 |
@@ -19040,7 +19040,7 @@
 | 259028 | installierbar | — | — | 270114 |
 | 259029 | installierbare | — | — | 570863 |
 | 259030 | installiere | — | — | 51792 |
-| 259031 | installieren | — | — | 7896 |
+| 259031 | installieren | — | memasang | 7896 |
 | 259032 | installierende | — | — | 400343 |
 | 259033 | installierenden | — | — | 360526 |
 | 259034 | installierst | — | — | 118071 |
@@ -19641,7 +19641,7 @@
 | 259629 | intelli | — | — | 411023 |
 | 259630 | intelligence | — | — | 22257 |
 | 259631 | intelligencer | — | — | 586003 |
-| 259632 | intelligent | — | — | 8202 |
+| 259632 | intelligent | — | pintar | 8202 |
 | 259633 | intelligente | — | — | 10260 |
 | 259634 | intelligentem | — | — | 106807 |
 | 259635 | intelligenten | — | — | 19495 |
@@ -19882,7 +19882,7 @@
 | 259870 | interesiert | — | — | 333307 |
 | 259871 | interess | — | — | 324697 |
 | 259872 | interessan | — | — | 481309 |
-| 259873 | interessant | — | — | 1301 |
+| 259873 | interessant | — | menarik | 1301 |
 | 259874 | interessante | — | — | 2376 |
 | 259875 | interessantem | — | — | 106809 |
 | 259876 | interessanten | — | — | 6511 |
@@ -20003,7 +20003,7 @@
 | 259991 | interessierenden | — | — | 132277 |
 | 259992 | interessiern | — | — | 462903 |
 | 259993 | interessierst | — | — | 29914 |
-| 259994 | interessiert | — | — | 1106 |
+| 259994 | interessiert | — | tertarik | 1106 |
 | 259995 | interessiert's | — | — | 69924 |
 | 259996 | interessierte | — | — | 5243 |
 | 259997 | interessiertem | — | — | 375060 |

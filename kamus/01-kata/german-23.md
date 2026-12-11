@@ -752,7 +752,7 @@
 | 440740 | rishon | — | — | 285881 |
 | 440741 | risi | — | — | 138526 |
 | 440742 | risiken | — | — | 4267 |
-| 440743 | risiko | — | — | 1870 |
+| 440743 | risiko | — | risiko | 1870 |
 | 440744 | risikoabschätzung | — | — | 163455 |
 | 440745 | risikoabschätzungen | — | — | 544085 |
 | 440746 | risikoabsicherung | — | — | 231801 |
@@ -1087,7 +1087,7 @@
 | 441075 | ritten | — | — | 38704 |
 | 441076 | rittenberg | — | — | 348070 |
 | 441077 | rittenhouse | — | — | 289652 |
-| 441078 | ritter | — | — | 3302 |
+| 441078 | ritter | — | ksatria | 3302 |
 | 441079 | ritterakademie | — | — | 208247 |
 | 441080 | ritterbach | — | — | 216751 |
 | 441081 | ritterbrüder | — | — | 509346 |
@@ -1578,7 +1578,7 @@
 | 441566 | roboris | — | — | 558335 |
 | 441567 | robos | — | — | 289658 |
 | 441568 | robot | — | — | 27716 |
-| 441569 | roboter | — | — | 4603 |
+| 441569 | roboter | — | robot | 4603 |
 | 441570 | roboterarm | — | — | 148469 |
 | 441571 | roboterarme | — | — | 309336 |
 | 441572 | roboterarmee | — | — | 496110 |
@@ -1706,7 +1706,7 @@
 | 441694 | rochusstrasse | — | — | 429314 |
 | 441695 | rocinha | — | — | 440966 |
 | 441696 | rocio | — | — | 271150 |
-| 441697 | rock | — | — | 2147 |
+| 441697 | rock | — | rok | 2147 |
 | 441698 | rock'n | — | — | 74447 |
 | 441699 | rock'n'heim | — | — | 452648 |
 | 441700 | rock'n'popmuseum | — | — | 619600 |
@@ -2835,7 +2835,7 @@
 | 442823 | rollst | — | — | 118539 |
 | 442824 | rollsteine | — | — | 588329 |
 | 442825 | rollsteinen | — | — | 470997 |
-| 442826 | rollstuhl | — | — | 9932 |
+| 442826 | rollstuhl | — | kursi roda | 9932 |
 | 442827 | rollstuhlbasketball | — | — | 136589 |
 | 442828 | rollstuhlbasketballer | — | — | 558345 |
 | 442829 | rollstuhlfahrer | — | — | 28637 |
@@ -2880,8 +2880,8 @@
 | 442868 | rolshoven | — | — | 458641 |
 | 442869 | roly | — | — | 429324 |
 | 442870 | rolán | — | — | 357383 |
-| 442871 | rom | — | — | 1682 |
-| 442872 | roma | — | — | 6938 |
+| 442871 | rom | — | roma | 1682 |
+| 442872 | roma | — | rom | 6938 |
 | 442873 | romadur | — | — | 619615 |
 | 442874 | romae | — | — | 154753 |
 | 442875 | romagna | — | — | 54439 |
@@ -2895,7 +2895,7 @@
 | 442883 | romains | — | — | 174888 |
 | 442884 | romainville | — | — | 558346 |
 | 442885 | romam | — | — | 471000 |
-| 442886 | roman | — | — | 1795 |
+| 442886 | roman | — | novel | 1795 |
 | 442887 | romana | — | — | 36326 |
 | 442888 | romanadaption | — | — | 435147 |
 | 442889 | romanae | — | — | 174889 |
@@ -3007,7 +3007,7 @@
 | 442995 | romanticism | — | — | 317617 |
 | 442996 | romantico | — | — | 580605 |
 | 442997 | romantics | — | — | 477008 |
-| 442998 | romantik | — | — | 8075 |
+| 442998 | romantik | — | romantisisme | 8075 |
 | 442999 | romantika | — | — | 509373 |
 | 443000 | romantiker | — | — | 25153 |
 | 443001 | romantikerin | — | — | 179702 |
@@ -3786,7 +3786,7 @@
 | 443774 | rosowski | — | — | 325985 |
 | 443775 | rospigliosi | — | — | 458650 |
 | 443776 | rosport | — | — | 278326 |
-| 443777 | ross | — | — | 6425 |
+| 443777 | ross | — | kuda | 6425 |
 | 443778 | rossa | — | — | 82650 |
 | 443779 | rossach | — | — | 418197 |
 | 443780 | rossacher | — | — | 348097 |
@@ -4105,7 +4105,7 @@
 | 444093 | rotchina | — | — | 348099 |
 | 444094 | rotdorn | — | — | 458656 |
 | 444095 | rotdrossel | — | — | 595993 |
-| 444096 | rote | — | — | 1837 |
+| 444096 | rote | — | merah | 1837 |
 | 444097 | rotebühlplatz | — | — | 317628 |
 | 444098 | rotebühlstrasse | — | — | 366795 |
 | 444099 | rotec | — | — | 558352 |
@@ -4128,7 +4128,7 @@
 | 444116 | rotenstein | — | — | 502662 |
 | 444117 | rotenturmstrasse | — | — | 289677 |
 | 444118 | rotenzimmern | — | — | 565839 |
-| 444119 | roter | — | — | 6681 |
+| 444119 | roter | — | merah | 6681 |
 | 444120 | rotermund | — | — | 167962 |
 | 444121 | roters | — | — | 152627 |
 | 444122 | rotert | — | — | 401939 |
@@ -4651,7 +4651,7 @@
 | 444639 | roussos | — | — | 309349 |
 | 444640 | roussy | — | — | 440988 |
 | 444641 | rout | — | — | 386509 |
-| 444642 | route | — | — | 5161 |
+| 444642 | route | — | rute | 5161 |
 | 444643 | routen | — | — | 14848 |
 | 444644 | routenberechnung | — | — | 596001 |
 | 444645 | routenbeschreibung | — | — | 366801 |
@@ -4666,7 +4666,7 @@
 | 444654 | routenvorschläge | — | — | 496148 |
 | 444655 | routenwahl | — | — | 401943 |
 | 444656 | routenänderung | — | — | 544124 |
-| 444657 | router | — | — | 9582 |
+| 444657 | router | — | penghala | 9582 |
 | 444658 | routerfreiheit | — | — | 343578 |
 | 444659 | routern | — | — | 72336 |
 | 444660 | routers | — | — | 90137 |
@@ -4808,7 +4808,7 @@
 | 444796 | roy | — | — | 8570 |
 | 444797 | roy's | — | — | 530031 |
 | 444798 | roya | — | — | 184629 |
-| 444799 | royal | — | — | 6305 |
+| 444799 | royal | — | kerajaan | 6305 |
 | 444800 | royalbeef | — | — | 502669 |
 | 444801 | royalblau | — | — | 211025 |
 | 444802 | royale | — | — | 17301 |
@@ -5296,14 +5296,14 @@
 | 445284 | ruete | — | — | 362055 |
 | 445285 | ruetz | — | — | 172527 |
 | 445286 | rueyres | — | — | 278338 |
-| 445287 | ruf | — | — | 2246 |
+| 445287 | ruf | — | reputasi | 2246 |
 | 445288 | rufa | — | — | 130966 |
 | 445289 | rufach | — | — | 516262 |
 | 445290 | rufbereitschaft | — | — | 99665 |
 | 445291 | rufbus | — | — | 205498 |
 | 445292 | rufbusse | — | — | 321787 |
 | 445293 | rufe | — | — | 6799 |
-| 445294 | rufen | — | — | 2436 |
+| 445294 | rufen | — | berteriak | 2436 |
 | 445295 | rufend | — | — | 110379 |
 | 445296 | rufende | — | — | 247469 |
 | 445297 | rufenden | — | — | 161201 |
@@ -5442,7 +5442,7 @@
 | 445430 | ruhemasse | — | — | 305256 |
 | 445431 | ruhemodus | — | — | 194821 |
 | 445432 | ruhemöglichkeiten | — | — | 603615 |
-| 445433 | ruhen | — | — | 8076 |
+| 445433 | ruhen | — | beristirahat | 8076 |
 | 445434 | ruhend | — | — | 76765 |
 | 445435 | ruhende | — | — | 55249 |
 | 445436 | ruhendem | — | — | 285923 |
@@ -5476,7 +5476,7 @@
 | 445464 | ruhesessel | — | — | 435173 |
 | 445465 | ruhesitz | — | — | 213872 |
 | 445466 | ruhestadium | — | — | 509392 |
-| 445467 | ruhestand | — | — | 6075 |
+| 445467 | ruhestand | — | pensiun | 6075 |
 | 445468 | ruhestandes | — | — | 177315 |
 | 445469 | ruhestands | — | — | 174901 |
 | 445470 | ruhestandsalter | — | — | 537028 |
@@ -5510,7 +5510,7 @@
 | 445498 | ruhezustand | — | — | 70227 |
 | 445499 | ruhfus | — | — | 418208 |
 | 445500 | ruhi | — | — | 282120 |
-| 445501 | ruhig | — | — | 1429 |
+| 445501 | ruhig | — | tenteram | 1429 |
 | 445502 | ruhigbleiben | — | — | 537029 |
 | 445503 | ruhige | — | — | 8875 |
 | 445504 | ruhigem | — | — | 52852 |
@@ -5573,7 +5573,7 @@
 | 445561 | ruhollah | — | — | 362057 |
 | 445562 | ruhpolding | — | — | 55250 |
 | 445563 | ruhpoldinger | — | — | 339087 |
-| 445564 | ruhr | — | — | 7624 |
+| 445564 | ruhr | — | disentri | 7624 |
 | 445565 | ruhrallee | — | — | 362058 |
 | 445566 | ruhrbahn | — | — | 343585 |
 | 445567 | ruhrbarone | — | — | 219670 |
@@ -6121,7 +6121,7 @@
 | 446109 | rumän | — | — | 293461 |
 | 446110 | rumäne | — | — | 43187 |
 | 446111 | rumänen | — | — | 19917 |
-| 446112 | rumänien | — | — | 5498 |
+| 446112 | rumänien | — | rumania | 5498 |
 | 446113 | rumäniendeutsche | — | — | 352753 |
 | 446114 | rumäniendeutschen | — | — | 257388 |
 | 446115 | rumäniendeutscher | — | — | 611317 |
@@ -6219,7 +6219,7 @@
 | 446207 | rundflügen | — | — | 301345 |
 | 446208 | rundform | — | — | 352754 |
 | 446209 | rundfrage | — | — | 530047 |
-| 446210 | rundfunk | — | — | 7214 |
+| 446210 | rundfunk | — | siaran | 7214 |
 | 446211 | rundfunkabgabe | — | — | 391602 |
 | 446212 | rundfunkanbieter | — | — | 418217 |
 | 446213 | rundfunkansprache | — | — | 228717 |
@@ -6849,7 +6849,7 @@
 | 446837 | russin | — | — | 28643 |
 | 446838 | russinen | — | — | 241140 |
 | 446839 | russinnen | — | — | 77914 |
-| 446840 | russisch | — | — | 5849 |
+| 446840 | russisch | — | rusia | 5849 |
 | 446841 | russische | — | — | 2105 |
 | 446842 | russischem | — | — | 35771 |
 | 446843 | russischen | — | — | 1872 |
@@ -6873,7 +6873,7 @@
 | 446861 | russkogo | — | — | 588376 |
 | 446862 | russkoje | — | — | 509404 |
 | 446863 | russl | — | — | 326003 |
-| 446864 | russland | — | — | 848 |
+| 446864 | russland | — | rusia | 848 |
 | 446865 | russlandbild | — | — | 396662 |
 | 446866 | russlanddeutsche | — | — | 74450 |
 | 446867 | russlanddeutschen | — | — | 65185 |
@@ -6968,7 +6968,7 @@
 | 446956 | rutesheim | — | — | 115226 |
 | 446957 | rutger | — | — | 123737 |
 | 446958 | rutgers | — | — | 129102 |
-| 446959 | ruth | — | — | 7937 |
+| 446959 | ruth | — | rut | 7937 |
 | 446960 | rutha | — | — | 619677 |
 | 446961 | ruthard | — | — | 247478 |
 | 446962 | ruthardt | — | — | 225804 |
@@ -7720,7 +7720,7 @@
 | 447708 | röllshausen | — | — | 458698 |
 | 447709 | rölz | — | — | 407316 |
 | 447710 | röm | — | — | 32492 |
-| 447711 | römer | — | — | 6189 |
+| 447711 | römer | — | romawi | 6189 |
 | 447712 | römerbad | — | — | 211043 |
 | 447713 | römerbauten | — | — | 596042 |
 | 447714 | römerberg | — | — | 70229 |
@@ -8322,7 +8322,7 @@
 | 448310 | rückgabetyp | — | — | 502707 |
 | 448311 | rückgabewert | — | — | 197456 |
 | 448312 | rückgabewerte | — | — | 441026 |
-| 448313 | rückgang | — | — | 7628 |
+| 448313 | rückgang | — | kemunduran | 7628 |
 | 448314 | rückganges | — | — | 317658 |
 | 448315 | rückgangs | — | — | 77918 |
 | 448316 | rückgebaut | — | — | 144411 |
@@ -8540,7 +8540,7 @@
 | 448528 | rückschrittlichkeit | — | — | 537066 |
 | 448529 | rückschritts | — | — | 516295 |
 | 448530 | rückschwung | — | — | 401985 |
-| 448531 | rückseite | — | — | 7215 |
+| 448531 | rückseite | — | belakang | 7215 |
 | 448532 | rückseiten | — | — | 83910 |
 | 448533 | rückseitig | — | — | 96849 |
 | 448534 | rückseitige | — | — | 189769 |
@@ -8600,7 +8600,7 @@
 | 448588 | rücksprüngen | — | — | 588393 |
 | 448589 | rückspülung | — | — | 516298 |
 | 448590 | rückst | — | — | 225809 |
-| 448591 | rückstand | — | — | 7629 |
+| 448591 | rückstand | — | residu | 7629 |
 | 448592 | rückstande | — | — | 401986 |
 | 448593 | rückstandes | — | — | 95493 |
 | 448594 | rückstands | — | — | 130981 |
@@ -8648,7 +8648,7 @@
 | 448636 | rücktransport | — | — | 80277 |
 | 448637 | rücktransporte | — | — | 537068 |
 | 448638 | rücktransports | — | — | 573179 |
-| 448639 | rücktritt | — | — | 4795 |
+| 448639 | rücktritt | — | pengunduran diri | 4795 |
 | 448640 | rücktrittbremse | — | — | 264187 |
 | 448641 | rücktritte | — | — | 91468 |
 | 448642 | rücktritten | — | — | 138545 |
@@ -8771,7 +8771,7 @@
 | 448759 | rückzahlungsverpflichtung | — | — | 396679 |
 | 448760 | rückzahlungsverpflichtungen | — | — | 544187 |
 | 448761 | rückzieher | — | — | 35180 |
-| 448762 | rückzug | — | — | 5949 |
+| 448762 | rückzug | — | mundur | 5949 |
 | 448763 | rückzuge | — | — | 588396 |
 | 448764 | rückzuges | — | — | 146458 |
 | 448765 | rückzugs | — | — | 59647 |
@@ -9212,7 +9212,7 @@
 | 449200 | saakaschwili | — | — | 129109 |
 | 449201 | saakaschwilis | — | — | 489705 |
 | 449202 | saake | — | — | 441034 |
-| 449203 | saal | — | — | 5077 |
+| 449203 | saal | — | aula | 5077 |
 | 449204 | saalach | — | — | 197460 |
 | 449205 | saalachtal | — | — | 362086 |
 | 449206 | saalartigen | — | — | 611349 |
@@ -9728,7 +9728,7 @@
 | 449716 | sachleistungen | — | — | 47360 |
 | 449717 | sachleistungsprinzip | — | — | 391631 |
 | 449718 | sachlexikon | — | — | 580675 |
-| 449719 | sachlich | — | — | 8078 |
+| 449719 | sachlich | — | faktual | 8078 |
 | 449720 | sachliche | — | — | 13376 |
 | 449721 | sachlichem | — | — | 222768 |
 | 449722 | sachlichen | — | — | 18259 |
@@ -10116,7 +10116,7 @@
 | 450104 | safariparks | — | — | 611359 |
 | 450105 | safaris | — | — | 136612 |
 | 450106 | safawiden | — | — | 317674 |
-| 450107 | safe | — | — | 6683 |
+| 450107 | safe | — | brankas | 6683 |
 | 450108 | safecall | — | — | 523031 |
 | 450109 | safed | — | — | 228741 |
 | 450110 | safeguard | — | — | 386543 |
@@ -10474,7 +10474,7 @@
 | 450462 | sair | — | — | 496225 |
 | 450463 | saira | — | — | 502732 |
 | 450464 | sais | — | — | 77924 |
-| 450465 | saison | — | — | 724 |
+| 450465 | saison | — | musim | 724 |
 | 450466 | saisonabhängig | — | — | 339133 |
 | 450467 | saisonabhängigen | — | — | 611362 |
 | 450468 | saisonabschluss | — | — | 59650 |
@@ -11742,7 +11742,7 @@
 | 451730 | sammellust | — | — | 544229 |
 | 451731 | sammelmappe | — | — | 301393 |
 | 451732 | sammelmappen | — | — | 386551 |
-| 451733 | sammeln | — | — | 2703 |
+| 451733 | sammeln | — | mengumpulkan | 2703 |
 | 451734 | sammelname | — | — | 446804 |
 | 451735 | sammelnamen | — | — | 423903 |
 | 451736 | sammelnd | — | — | 458737 |
@@ -11946,7 +11946,7 @@
 | 451934 | samsonow | — | — | 321832 |
 | 451935 | samsons | — | — | 205528 |
 | 451936 | samst | — | — | 371607 |
-| 451937 | samstag | — | — | 970 |
+| 451937 | samstag | — | sabtu | 970 |
 | 451938 | samstagabend | — | — | 13620 |
 | 451939 | samstagabende | — | — | 516336 |
 | 451940 | samstagabenden | — | — | 418265 |
@@ -11982,7 +11982,7 @@
 | 451970 | samsungs | — | — | 61439 |
 | 451971 | samswegen | — | — | 489736 |
 | 451972 | samsø | — | — | 619751 |
-| 451973 | samt | — | — | 4048 |
+| 451973 | samt | — | beludru | 4048 |
 | 451974 | samtag | — | — | 551324 |
 | 451975 | samtartig | — | — | 477094 |
 | 451976 | samtartige | — | — | 544232 |
@@ -12442,7 +12442,7 @@
 | 452430 | sanfft | — | — | 537112 |
 | 452431 | sanfilippo | — | — | 386557 |
 | 452432 | sanford | — | — | 83918 |
-| 452433 | sanft | — | — | 6800 |
+| 452433 | sanft | — | rendah hati | 6800 |
 | 452434 | sanfte | — | — | 12718 |
 | 452435 | sanftem | — | — | 79114 |
 | 452436 | sanften | — | — | 17306 |
@@ -13556,7 +13556,7 @@
 | 453544 | satsang | — | — | 458756 |
 | 453545 | satsuki | — | — | 244348 |
 | 453546 | satsuma | — | — | 189791 |
-| 453547 | satt | — | — | 6192 |
+| 453547 | satt | — | kenyang | 6192 |
 | 453548 | satta | — | — | 274786 |
 | 453549 | sattar | — | — | 309403 |
 | 453550 | sattdampf | — | — | 471116 |
@@ -13751,7 +13751,7 @@
 | 453739 | satzteilen | — | — | 352811 |
 | 453740 | satzteils | — | — | 588463 |
 | 453741 | satztypen | — | — | 464864 |
-| 453742 | satzung | — | — | 9408 |
+| 453742 | satzung | — | anggaran rumah tangga | 9408 |
 | 453743 | satzungen | — | — | 40502 |
 | 453744 | satzungs | — | — | 260805 |
 | 453745 | satzungsbeschluss | — | — | 278402 |
@@ -13785,7 +13785,7 @@
 | 453773 | saub | — | — | 477120 |
 | 453774 | saubach | — | — | 334709 |
 | 453775 | saubande | — | — | 231865 |
-| 453776 | sauber | — | — | 2770 |
+| 453776 | sauber | — | bersih | 2770 |
 | 453777 | saubere | — | — | 9750 |
 | 453778 | sauberem | — | — | 64210 |
 | 453779 | sauberen | — | — | 16430 |
@@ -14113,7 +14113,7 @@
 | 454101 | saumweber | — | — | 477122 |
 | 454102 | saumweg | — | — | 407383 |
 | 454103 | saumässig | — | — | 96864 |
-| 454104 | sauna | — | — | 7631 |
+| 454104 | sauna | — | sauna | 7631 |
 | 454105 | saunaanlage | — | — | 558475 |
 | 454106 | saunaanlagen | — | — | 573244 |
 | 454107 | saunabad | — | — | 381662 |
@@ -14743,7 +14743,7 @@
 | 454731 | schabte | — | — | 516375 |
 | 454732 | schabten | — | — | 580736 |
 | 454733 | schabus | — | — | 271219 |
-| 454734 | schach | — | — | 7352 |
+| 454734 | schach | — | catur | 7352 |
 | 454735 | schachabteilung | — | — | 321854 |
 | 454736 | schacharit | — | — | 603724 |
 | 454737 | schachaufgaben | — | — | 489766 |
@@ -14902,7 +14902,7 @@
 | 454890 | schadek | — | — | 537142 |
 | 454891 | schadel | — | — | 309411 |
 | 454892 | schadeleben | — | — | 247519 |
-| 454893 | schaden | — | — | 1313 |
+| 454893 | schaden | — | melecehkan | 1313 |
 | 454894 | schadenabwicklung | — | — | 313468 |
 | 454895 | schadenbegrenzung | — | — | 483389 |
 | 454896 | schadenberg | — | — | 580737 |
@@ -15214,7 +15214,7 @@
 | 455202 | schaffte | — | — | 5384 |
 | 455203 | schafften | — | — | 15620 |
 | 455204 | schaffts | — | — | 112000 |
-| 455205 | schaffung | — | — | 7482 |
+| 455205 | schaffung | — | penciptaan | 7482 |
 | 455206 | schaffy | — | — | 619798 |
 | 455207 | schafgarbe | — | — | 105695 |
 | 455208 | schafgarben | — | — | 565969 |
@@ -15726,7 +15726,7 @@
 | 455714 | schanda | — | — | 596132 |
 | 455715 | schandau | — | — | 77934 |
 | 455716 | schandauer | — | — | 305329 |
-| 455717 | schande | — | — | 5078 |
+| 455717 | schande | — | malu | 5078 |
 | 455718 | schandelah | — | — | 352827 |
 | 455719 | schanden | — | — | 254157 |
 | 455720 | schander | — | — | 435275 |
@@ -16026,7 +16026,7 @@
 | 456014 | schattberg | — | — | 452785 |
 | 456015 | schattdorf | — | — | 250810 |
 | 456016 | schatte | — | — | 321864 |
-| 456017 | schatten | — | — | 2535 |
+| 456017 | schatten | — | bayangan | 2535 |
 | 456018 | schattenarmee | — | — | 483400 |
 | 456019 | schattenbanken | — | — | 211076 |
 | 456020 | schattenbereich | — | — | 477139 |
@@ -16191,7 +16191,7 @@
 | 456179 | schatzung | — | — | 260815 |
 | 456180 | schatzungen | — | — | 558505 |
 | 456181 | schatzwechsel | — | — | 611446 |
-| 456182 | schau | — | — | 929 |
+| 456182 | schau | — | pertunjukan | 929 |
 | 456183 | schau'n | — | — | 90153 |
 | 456184 | schau's | — | — | 129134 |
 | 456185 | schauanlage | — | — | 496276 |
@@ -16441,7 +16441,7 @@
 | 456429 | schauseil | — | — | 429448 |
 | 456430 | schauseite | — | — | 156877 |
 | 456431 | schauseiten | — | — | 429449 |
-| 456432 | schauspiel | — | — | 8079 |
+| 456432 | schauspiel | — | drama | 8079 |
 | 456433 | schauspielagentur | — | — | 446840 |
 | 456434 | schauspielakademie | — | — | 429450 |
 | 456435 | schauspielarbeit | — | — | 619823 |
@@ -16809,7 +16809,7 @@
 | 456797 | scheidt | — | — | 60544 |
 | 456798 | scheidter | — | — | 516400 |
 | 456799 | scheidtweiler | — | — | 402062 |
-| 456800 | scheidung | — | — | 6687 |
+| 456800 | scheidung | — | perceraian | 6687 |
 | 456801 | scheidungen | — | — | 48129 |
 | 456802 | scheidungs | — | — | 177369 |
 | 456803 | scheidungsantrag | — | — | 225857 |
@@ -16975,7 +16975,7 @@
 | 456963 | scheissding | — | — | 208316 |
 | 456964 | scheissdinger | — | — | 366910 |
 | 456965 | scheissdreck | — | — | 23935 |
-| 456966 | scheisse | — | — | 627 |
+| 456966 | scheisse | — | tahi | 627 |
 | 456967 | scheissegal | — | — | 11253 |
 | 456968 | scheissehaufen | — | — | 588507 |
 | 456969 | scheissen | — | — | 14578 |
@@ -17036,7 +17036,7 @@
 | 457024 | scheitere | — | — | 69217 |
 | 457025 | scheiterhaufen | — | — | 27726 |
 | 457026 | scheiterhaufens | — | — | 293533 |
-| 457027 | scheitern | — | — | 4119 |
+| 457027 | scheitern | — | gagal | 4119 |
 | 457028 | scheiternde | — | — | 238075 |
 | 457029 | scheiternden | — | — | 200174 |
 | 457030 | scheiternder | — | — | 544297 |
@@ -17600,7 +17600,7 @@
 | 457588 | schicha | — | — | 371657 |
 | 457589 | schichau | — | — | 326082 |
 | 457590 | schicho | — | — | 371658 |
-| 457591 | schicht | — | — | 4978 |
+| 457591 | schicht | — | giliran | 4978 |
 | 457592 | schichtarbeit | — | — | 58728 |
 | 457593 | schichtarbeiter | — | — | 91488 |
 | 457594 | schichtarbeitern | — | — | 396756 |
@@ -17613,7 +17613,7 @@
 | 457601 | schichtdickenmessung | — | — | 483418 |
 | 457602 | schichtdienst | — | — | 56984 |
 | 457603 | schichte | — | — | 146482 |
-| 457604 | schichten | — | — | 5610 |
+| 457604 | schichten | — | tumpukan | 5610 |
 | 457605 | schichtende | — | — | 192319 |
 | 457606 | schichtenfolge | — | — | 172565 |
 | 457607 | schichtenfolgen | — | — | 588514 |
@@ -17878,7 +17878,7 @@
 | 457866 | schiedsverfahren | — | — | 80300 |
 | 457867 | schiedsverfahrens | — | — | 313486 |
 | 457868 | schiedt | — | — | 396758 |
-| 457869 | schief | — | — | 4189 |
+| 457869 | schief | — | bengkok | 4189 |
 | 457870 | schiefbahn | — | — | 197501 |
 | 457871 | schiefe | — | — | 32500 |
 | 457872 | schiefelbein | — | — | 317736 |
@@ -18930,7 +18930,7 @@
 | 458918 | schirl | — | — | 566014 |
 | 458919 | schirling | — | — | 352854 |
 | 458920 | schirlitz | — | — | 496311 |
-| 458921 | schirm | — | — | 9240 |
+| 458921 | schirm | — | payung | 9240 |
 | 458922 | schirmacher | — | — | 267787 |
 | 458923 | schirmakazien | — | — | 596175 |
 | 458924 | schirmann | — | — | 471187 |
@@ -19180,7 +19180,7 @@
 | 459168 | schlaeger | — | — | 402076 |
 | 459169 | schlaegt | — | — | 168015 |
 | 459170 | schlaepfer | — | — | 588541 |
-| 459171 | schlaf | — | — | 2438 |
+| 459171 | schlaf | — | tidur | 2438 |
 | 459172 | schlafabteil | — | — | 396774 |
 | 459173 | schlafanzug | — | — | 30536 |
 | 459174 | schlafanzughose | — | — | 381702 |
@@ -19750,7 +19750,7 @@
 | 459738 | schlattmann | — | — | 551404 |
 | 459739 | schlattner | — | — | 483439 |
 | 459740 | schlattstall | — | — | 603779 |
-| 459741 | schlau | — | — | 5163 |
+| 459741 | schlau | — | lihai | 5163 |
 | 459742 | schlauberger | — | — | 116880 |
 | 459743 | schlaubetal | — | — | 202873 |
 | 459744 | schlaubi | — | — | 202874 |

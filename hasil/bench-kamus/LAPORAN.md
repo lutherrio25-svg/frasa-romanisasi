@@ -48,3 +48,20 @@ Output mentah: `rom-a.log` · `rom-b.log` · `arti.md` · `cakupan-pos.md` · `s
 
 - Tidak ada commit dari subagent; `song-id`/`songid-mobile` tidak disentuh
 - `hasil/ko.json` & `hasil/tr.json` termodifikasi oleh runner bench (perilaku desain `simpan()`)
+
+## 5. Mesin terjemahan (rute bank kata, TANPA LLM) — 2026-12-11
+
+`terjemahan.py` + `uji_terjemahan.py` (49 pasangan Tatoeba ber-ID = kunci jawaban).
+
+| Versi | recall | precision | Lever |
+|---|---|---|---|
+| v1 | 0,362 | 0,295 | kata-per-kata |
+| v2 | 0,403 | 0,331 | POS-sense · negasi · reorder |
+| v4 | 0,393 | 0,330 | frasa/kolokasi tutup-kelas |
+| v5 | 0,400 | 0,341 | prioritas kurasi bank |
+| +vi F2 +kupas ko | 0,414 | 0,349 | filter F2 (vi 80,0%) |
+| **+Kiwi morfologi ko** | **0,453** | **0,385** | kiwipiepy 0.25.1 (sudah terpasang) |
+
+Contoh: '너는 사과를 좋아합니다' -> 'kamu suka apel' (recall 1,00) · ko 0,167->0,547.
+Deterministik (urutan prioritas POS tetap, bukan iterasi set). Gap sisa: th multi-sense
+(0,408) · nama dalam konteks · sampel kecil (n=1 per bahasa sebagian).

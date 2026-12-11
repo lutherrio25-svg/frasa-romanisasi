@@ -75,7 +75,7 @@
 | 160063 | fauser | — | — | 104982 |
 | 160064 | fausse | — | — | 315616 |
 | 160065 | fausses | — | — | 486669 |
-| 160066 | faust | — | — | 4746 |
+| 160066 | faust | — | tinju | 4746 |
 | 160067 | fausta | — | — | 180969 |
 | 160068 | faustabwehr | — | — | 266015 |
 | 160069 | faustball | — | — | 67681 |
@@ -175,7 +175,7 @@
 | 160163 | favorisierter | — | — | 280386 |
 | 160164 | favorisiertes | — | — | 291684 |
 | 160165 | favorisierung | — | — | 474215 |
-| 160166 | favorit | — | — | 7581 |
+| 160166 | favorit | — | favorit | 7581 |
 | 160167 | favorita | — | — | 307406 |
 | 160168 | favorite | — | — | 33303 |
 | 160169 | favoriten | — | — | 6874 |
@@ -271,7 +271,7 @@
 | 160259 | façon | — | — | 153755 |
 | 160260 | fba | — | — | 135744 |
 | 160261 | fbas | — | — | 474217 |
-| 160262 | fbi | — | — | 8980 |
+| 160262 | fbi | — | fbi | 8980 |
 | 160263 | fbis | — | — | 394312 |
 | 160264 | fbo | — | — | 295595 |
 | 160265 | fbu | — | — | 359857 |
@@ -317,7 +317,7 @@
 | 160305 | feathers | — | — | 124670 |
 | 160306 | featherstone | — | — | 188562 |
 | 160307 | feats | — | — | 421184 |
-| 160308 | feature | — | — | 9681 |
+| 160308 | feature | — | fitur | 9681 |
 | 160309 | featured | — | — | 112840 |
 | 160310 | featuren | — | — | 287939 |
 | 160311 | features | — | — | 11598 |
@@ -336,7 +336,7 @@
 | 160324 | febribus | — | — | 584727 |
 | 160325 | febrile | — | — | 577131 |
 | 160326 | febris | — | — | 455867 |
-| 160327 | februar | — | — | 782 |
+| 160327 | februar | — | februari | 782 |
 | 160328 | februarausgabe | — | — | 519851 |
 | 160329 | februarheft | — | — | 569737 |
 | 160330 | februarhälfte | — | — | 415669 |
@@ -1006,7 +1006,7 @@
 | 160994 | feidman | — | — | 186012 |
 | 160995 | feie | — | — | 204223 |
 | 160996 | feien | — | — | 332617 |
-| 160997 | feier | — | — | 3347 |
+| 160997 | feier | — | pesta | 3347 |
 | 160998 | feierabend | — | — | 8169 |
 | 160999 | feierabendbier | — | — | 82119 |
 | 161000 | feierabendbierchen | — | — | 374247 |
@@ -1052,7 +1052,7 @@
 | 161040 | feierstunde | — | — | 47793 |
 | 161041 | feierstunden | — | — | 212563 |
 | 161042 | feiert | — | — | 3427 |
-| 161043 | feiertag | — | — | 8814 |
+| 161043 | feiertag | — | liburan | 8814 |
 | 161044 | feiertage | — | — | 10413 |
 | 161045 | feiertagen | — | — | 13064 |
 | 161046 | feiertages | — | — | 141548 |
@@ -1815,7 +1815,7 @@
 | 161803 | felisa | — | — | 455877 |
 | 161804 | felisch | — | — | 421198 |
 | 161805 | feliu | — | — | 474235 |
-| 161806 | felix | — | — | 3153 |
+| 161806 | felix | — | felix | 3153 |
 | 161807 | felixdorf | — | — | 438320 |
 | 161808 | felixmüller | — | — | 236638 |
 | 161809 | felixsee | — | — | 474236 |
@@ -1825,7 +1825,7 @@
 | 161813 | felke | — | — | 186016 |
 | 161814 | felkel | — | — | 432497 |
 | 161815 | felker | — | — | 432498 |
-| 161816 | fell | — | — | 8508 |
+| 161816 | fell | — | bulu | 8508 |
 | 161817 | fella | — | — | 100459 |
 | 161818 | fellach | — | — | 486685 |
 | 161819 | fellachen | — | — | 379220 |
@@ -1927,7 +1927,7 @@
 | 161915 | felsche | — | — | 461927 |
 | 161916 | felscher | — | — | 555042 |
 | 161917 | felscherinow | — | — | 600053 |
-| 161918 | felsen | — | — | 6265 |
+| 161918 | felsen | — | tebing | 6265 |
 | 161919 | felsenau | — | — | 607740 |
 | 161920 | felsenbein | — | — | 332628 |
 | 161921 | felsenbeins | — | — | 615681 |
@@ -2140,7 +2140,7 @@
 | 162128 | feminisierung | — | — | 160171 |
 | 162129 | feminism | — | — | 76246 |
 | 162130 | feminismen | — | — | 533766 |
-| 162131 | feminismus | — | — | 9855 |
+| 162131 | feminismus | — | feminisme | 9855 |
 | 162132 | feminist | — | — | 42874 |
 | 162133 | feministen | — | — | 45590 |
 | 162134 | feministin | — | — | 26662 |
@@ -2474,7 +2474,7 @@
 | 162462 | feride | — | — | 468074 |
 | 162463 | feridun | — | — | 121176 |
 | 162464 | ferie | — | — | 295612 |
-| 162465 | ferien | — | — | 4850 |
+| 162465 | ferien | — | reses | 4850 |
 | 162466 | ferienabenteuer | — | — | 533769 |
 | 162467 | ferienaktion | — | — | 369375 |
 | 162468 | ferienaktionen | — | — | 410158 |
@@ -2952,9 +2952,9 @@
 | 162940 | fernsehe | — | — | 171487 |
 | 162941 | fernsehempfang | — | — | 143505 |
 | 162942 | fernsehempfänger | — | — | 346035 |
-| 162943 | fernsehen | — | — | 1569 |
+| 162943 | fernsehen | — | televisi | 1569 |
 | 162944 | fernsehens | — | — | 24961 |
-| 162945 | fernseher | — | — | 3556 |
+| 162945 | fernseher | — | televisi | 3556 |
 | 162946 | fernsehereignis | — | — | 493151 |
 | 162947 | fernseherfahrung | — | — | 615694 |
 | 162948 | fernseherlebnis | — | — | 584764 |
@@ -3362,7 +3362,7 @@
 | 163350 | ferte | — | — | 569776 |
 | 163351 | ferti | — | — | 307425 |
 | 163352 | fertich | — | — | 307426 |
-| 163353 | fertig | — | — | 766 |
+| 163353 | fertig | — | matang | 766 |
 | 163354 | fertigarzneimittel | — | — | 196268 |
 | 163355 | fertigarzneimitteln | — | — | 374267 |
 | 163356 | fertigbau | — | — | 201608 |
@@ -3647,7 +3647,7 @@
 | 163635 | festbühne | — | — | 584773 |
 | 163636 | festdrehen | — | — | 607756 |
 | 163637 | festdrücken | — | — | 499707 |
-| 163638 | feste | — | — | 3278 |
+| 163638 | feste | — | cakrawala | 3278 |
 | 163639 | festegestellt | — | — | 506233 |
 | 163640 | festeinband | — | — | 493158 |
 | 163641 | festeinstellung | — | — | 249275 |
@@ -3782,7 +3782,7 @@
 | 163770 | festhalle | — | — | 47065 |
 | 163771 | festhallen | — | — | 311522 |
 | 163772 | festhalte | — | — | 77426 |
-| 163773 | festhalten | — | — | 5222 |
+| 163773 | festhalten | — | melekat | 5222 |
 | 163774 | festhaltend | — | — | 359887 |
 | 163775 | festhaltenden | — | — | 526648 |
 | 163776 | festhaltens | — | — | 287959 |
@@ -4097,7 +4097,7 @@
 | 164085 | feststellbarer | — | — | 280402 |
 | 164086 | feststellbremse | — | — | 158049 |
 | 164087 | feststelle | — | — | 76254 |
-| 164088 | feststellen | — | — | 3632 |
+| 164088 | feststellen | — | mewujudkan | 3632 |
 | 164089 | feststellenden | — | — | 468089 |
 | 164090 | feststellst | — | — | 97600 |
 | 164091 | feststellt | — | — | 19781 |
@@ -4863,7 +4863,7 @@
 | 164851 | feuerwanzen | — | — | 486716 |
 | 164852 | feuerwasser | — | — | 193632 |
 | 164853 | feuerwechsel | — | — | 506240 |
-| 164854 | feuerwehr | — | — | 2570 |
+| 164854 | feuerwehr | — | dinas pemadam kebakaran | 2570 |
 | 164855 | feuerwehralarmierung | — | — | 513056 |
 | 164856 | feuerwehrangehörige | — | — | 221331 |
 | 164857 | feuerwehrangehörigen | — | — | 198883 |
@@ -4974,7 +4974,7 @@
 | 164962 | feuerwehrzufahrten | — | — | 341478 |
 | 164963 | feuerwehrübung | — | — | 262577 |
 | 164964 | feuerwehrübungen | — | — | 555081 |
-| 164965 | feuerwerk | — | — | 8659 |
+| 164965 | feuerwerk | — | kembang api | 8659 |
 | 164966 | feuerwerke | — | — | 63776 |
 | 164967 | feuerwerken | — | — | 137704 |
 | 164968 | feuerwerker | — | — | 119495 |
@@ -5376,7 +5376,7 @@
 | 165364 | fie | — | — | 60152 |
 | 165365 | fiebach | — | — | 474272 |
 | 165366 | fiebelkorn | — | — | 426848 |
-| 165367 | fieber | — | — | 5680 |
+| 165367 | fieber | — | demam | 5680 |
 | 165368 | fieberanfall | — | — | 332653 |
 | 165369 | fieberanfälle | — | — | 615730 |
 | 165370 | fieberbläschen | — | — | 499726 |
@@ -5861,7 +5861,7 @@
 | 165849 | fillon | — | — | 70826 |
 | 165850 | fills | — | — | 280411 |
 | 165851 | filly | — | — | 207050 |
-| 165852 | film | — | — | 475 |
+| 165852 | film | — | film | 475 |
 | 165853 | filma | — | — | 600110 |
 | 165854 | filmabend | — | — | 63781 |
 | 165855 | filmabende | — | — | 183480 |
@@ -6581,14 +6581,14 @@
 | 166569 | financiers | — | — | 158063 |
 | 166570 | financing | — | — | 171502 |
 | 166571 | financière | — | — | 311540 |
-| 166572 | finanz | — | — | 8660 |
+| 166572 | finanz | — | keuangan | 8660 |
 | 166573 | finanza | — | — | 242896 |
 | 166574 | finanzabteilung | — | — | 92201 |
 | 166575 | finanzabteilungen | — | — | 421251 |
 | 166576 | finanzaffäre | — | — | 444131 |
 | 166577 | finanzagenten | — | — | 607793 |
 | 166578 | finanzagentur | — | — | 178616 |
-| 166579 | finanzamt | — | — | 8816 |
+| 166579 | finanzamt | — | kantor pelayanan pajak | 8816 |
 | 166580 | finanzamtes | — | — | 80942 |
 | 166581 | finanzamts | — | — | 94861 |
 | 166582 | finanzanalyse | — | — | 198892 |
@@ -6689,7 +6689,7 @@
 | 166677 | finanzdisziplin | — | — | 592537 |
 | 166678 | finanze | — | — | 555099 |
 | 166679 | finanzelite | — | — | 201618 |
-| 166680 | finanzen | — | — | 4316 |
+| 166680 | finanzen | — | keuangan | 4316 |
 | 166681 | finanzentscheidungen | — | — | 480370 |
 | 166682 | finanzentwicklung | — | — | 415721 |
 | 166683 | finanzer | — | — | 426857 |
@@ -6952,7 +6952,7 @@
 | 166940 | finanzmathematische | — | — | 513083 |
 | 166941 | finanzmathematischen | — | — | 493193 |
 | 166942 | finanzmetropole | — | — | 266054 |
-| 166943 | finanzminister | — | — | 9331 |
+| 166943 | finanzminister | — | menteri keuangan | 9331 |
 | 166944 | finanzministerien | — | — | 369412 |
 | 166945 | finanzministerin | — | — | 128257 |
 | 166946 | finanzministerium | — | — | 20761 |
@@ -7185,7 +7185,7 @@
 | 167173 | findelkinder | — | — | 218401 |
 | 167174 | findelkindern | — | — | 526690 |
 | 167175 | findelkindes | — | — | 461979 |
-| 167176 | finden | — | — | 219 |
+| 167176 | finden | — | menemukan | 219 |
 | 167177 | finden's | — | — | 143518 |
 | 167178 | findend | — | — | 379260 |
 | 167179 | findende | — | — | 100477 |
@@ -7255,7 +7255,7 @@
 | 167243 | fingal | — | — | 236668 |
 | 167244 | finge | — | — | 242899 |
 | 167245 | fingen | — | — | 17826 |
-| 167246 | finger | — | — | 1780 |
+| 167246 | finger | — | jari | 1780 |
 | 167247 | fingerabdruck | — | — | 23779 |
 | 167248 | fingerabdruckdaten | — | — | 577205 |
 | 167249 | fingerabdruckleser | — | — | 461980 |
@@ -7315,7 +7315,7 @@
 | 167303 | fingerlinge | — | — | 432558 |
 | 167304 | fingerlos | — | — | 562401 |
 | 167305 | fingerlose | — | — | 474289 |
-| 167306 | fingern | — | — | 6627 |
+| 167306 | fingern | — | colmek | 6627 |
 | 167307 | fingernagel | — | kuku | 61029 |
 | 167308 | fingernagels | — | — | 399574 |
 | 167309 | fingernägel | — | — | 24964 |
@@ -7480,7 +7480,7 @@
 | 167468 | finnischer | — | — | 61918 |
 | 167469 | finnisches | — | — | 131979 |
 | 167470 | finnish | — | — | 164643 |
-| 167471 | finnland | — | — | 6142 |
+| 167471 | finnland | — | finlandia | 6142 |
 | 167472 | finnlandisierung | — | — | 526694 |
 | 167473 | finnlands | — | — | 46328 |
 | 167474 | finnlines | — | — | 600131 |
@@ -8006,12 +8006,12 @@
 | 167994 | fischel | — | — | 178620 |
 | 167995 | fischelbach | — | — | 615763 |
 | 167996 | fischeln | — | — | 130119 |
-| 167997 | fischen | — | — | 8981 |
+| 167997 | fischen | — | memancing | 8981 |
 | 167998 | fischend | — | — | 569830 |
 | 167999 | fischenich | — | — | 186046 |
 | 168000 | fischens | — | — | 319886 |
 | 168001 | fischenthal | — | — | 569831 |
-| 168002 | fischer | — | — | 1956 |
+| 168002 | fischer | — | nelayan | 1956 |
 | 168003 | fischer's | — | — | 450057 |
 | 168004 | fischerauer | — | — | 432565 |
 | 168005 | fischerbach | — | — | 259250 |
@@ -8379,7 +8379,7 @@
 | 168367 | fitmacher | — | — | 394377 |
 | 168368 | fitna | — | — | 350645 |
 | 168369 | fitne | — | — | 600151 |
-| 168370 | fitness | — | — | 5223 |
+| 168370 | fitness | — | kebugaran | 5223 |
 | 168371 | fitnessangebot | — | — | 577224 |
 | 168372 | fitnessangebote | — | — | 455947 |
 | 168373 | fitnessarmband | — | — | 212589 |
@@ -10428,7 +10428,7 @@
 | 170416 | fluchhafen | — | — | 432587 |
 | 170417 | fluchs | — | — | 164654 |
 | 170418 | fluchst | — | — | 236681 |
-| 170419 | flucht | — | — | 2319 |
+| 170419 | flucht | — | kabur | 2319 |
 | 170420 | fluchtartig | — | — | 65752 |
 | 170421 | fluchtartigen | — | — | 480413 |
 | 170422 | fluchtauto | — | — | 126487 |
@@ -10536,7 +10536,7 @@
 | 170524 | fluffiger | — | — | 215502 |
 | 170525 | fluffiges | — | — | 533852 |
 | 170526 | fluffy | — | — | 83382 |
-| 170527 | flug | — | — | 2571 |
+| 170527 | flug | — | penerbangan | 2571 |
 | 170528 | flugabwehr | — | — | 108119 |
 | 170529 | flugabwehrgeschütze | — | — | 455961 |
 | 170530 | flugabwehrkanone | — | — | 519959 |
@@ -12203,7 +12203,7 @@
 | 172191 | folgemonate | — | — | 615823 |
 | 172192 | folgemonaten | — | — | 218423 |
 | 172193 | folgemonats | — | — | 307483 |
-| 172194 | folgen | — | — | 533 |
+| 172194 | folgen | — | kepatuhan | 533 |
 | 172195 | folgenabschätzung | — | — | 212607 |
 | 172196 | folgenabwägung | — | — | 493257 |
 | 172197 | folgenbeseitigungsanspruch | — | — | 506307 |
@@ -12534,7 +12534,7 @@
 | 172522 | fondo | — | — | 147553 |
 | 172523 | fondor | — | — | 384292 |
 | 172524 | fondpassagiere | — | — | 350674 |
-| 172525 | fonds | — | — | 4748 |
+| 172525 | fonds | — | dana | 4748 |
 | 172526 | fondsanbieter | — | — | 288017 |
 | 172527 | fondsanlage | — | — | 519987 |
 | 172528 | fondsanleger | — | — | 569874 |
@@ -12763,8 +12763,8 @@
 | 172751 | fordert | — | — | 1819 |
 | 172752 | forderte | — | — | 4571 |
 | 172753 | forderten | — | — | 12210 |
-| 172754 | forderung | — | — | 2944 |
-| 172755 | forderungen | — | — | 2945 |
+| 172754 | forderung | — | permintaan | 2944 |
+| 172755 | forderungen | — | piutang | 2945 |
 | 172756 | forderungs | — | — | 350677 |
 | 172757 | forderungsabtretung | — | — | 394421 |
 | 172758 | forderungsausfall | — | — | 369452 |
@@ -13006,7 +13006,7 @@
 | 172994 | formby | — | — | 548237 |
 | 172995 | forme | — | — | 69781 |
 | 172996 | formed | — | — | 135780 |
-| 172997 | formel | — | — | 2320 |
+| 172997 | formel | — | rumus | 2320 |
 | 172998 | formelement | — | — | 555174 |
 | 172999 | formelemente | — | — | 295688 |
 | 173000 | formelementen | — | — | 450108 |
@@ -13832,7 +13832,7 @@
 | 173820 | forsythia | — | — | 513160 |
 | 173821 | forsythie | — | — | 291796 |
 | 173822 | forsythien | — | — | 221379 |
-| 173823 | fort | — | — | 1357 |
+| 173823 | fort | — | benteng | 1357 |
 | 173824 | fortab | — | — | 577298 |
 | 173825 | fortaleza | — | — | 72936 |
 | 173826 | fortan | — | — | 8172 |
@@ -14158,7 +14158,7 @@
 | 174146 | fortschrittspartei | — | — | 85792 |
 | 174147 | fortsetzbar | — | — | 486808 |
 | 174148 | fortsetze | — | — | 160207 |
-| 174149 | fortsetzen | — | — | 9332 |
+| 174149 | fortsetzen | — | melanjutkan | 9332 |
 | 174150 | fortsetzend | — | — | 364687 |
 | 174151 | fortsetzende | — | — | 399645 |
 | 174152 | fortsetzenden | — | — | 284242 |
@@ -14166,7 +14166,7 @@
 | 174154 | fortsetzt | — | — | 30327 |
 | 174155 | fortsetzte | — | — | 48586 |
 | 174156 | fortsetzten | — | — | 84596 |
-| 174157 | fortsetzung | — | — | 4390 |
+| 174157 | fortsetzung | — | sekuel | 4390 |
 | 174158 | fortsetzungen | — | — | 37874 |
 | 174159 | fortsetzungs | — | — | 369469 |
 | 174160 | fortsetzungsband | — | — | 548248 |
@@ -14853,7 +14853,7 @@
 | 174841 | frageformen | — | — | 592641 |
 | 174842 | fragekarten | — | — | 526778 |
 | 174843 | fragekatalog | — | — | 369476 |
-| 174844 | fragen | — | — | 295 |
+| 174844 | fragen | — | tanya | 295 |
 | 174845 | fragend | — | — | 41538 |
 | 174846 | fragende | — | — | 71894 |
 | 174847 | fragendem | — | — | 379320 |
@@ -14980,7 +14980,7 @@
 | 174968 | fraktale | — | — | 108131 |
 | 174969 | fraktalen | — | — | 212614 |
 | 174970 | fraktaler | — | — | 555195 |
-| 174971 | fraktion | — | — | 3154 |
+| 174971 | fraktion | — | faksi | 3154 |
 | 174972 | fraktionelle | — | — | 506342 |
 | 174973 | fraktionellen | — | — | 555196 |
 | 174974 | fraktionen | — | — | 10049 |
@@ -15404,7 +15404,7 @@
 | 175392 | frantzius | — | — | 526786 |
 | 175393 | frantzösischen | — | — | 455996 |
 | 175394 | franui | — | — | 600236 |
-| 175395 | franz | — | — | 1358 |
+| 175395 | franz | — | fransiskus | 1358 |
 | 175396 | franza | — | — | 242939 |
 | 175397 | franzbach | — | — | 533895 |
 | 175398 | franzberg | — | — | 584918 |
@@ -15455,7 +15455,7 @@
 | 175443 | franziskanischer | — | — | 324147 |
 | 175444 | franziskas | — | — | 224432 |
 | 175445 | franzisko | — | — | 303530 |
-| 175446 | franziskus | — | — | 9504 |
+| 175446 | franziskus | — | fransiskus | 9504 |
 | 175447 | franziskuskirche | — | — | 432633 |
 | 175448 | franziskusweg | — | — | 399659 |
 | 175449 | franzius | — | — | 233546 |
@@ -16386,7 +16386,7 @@
 | 176374 | freidhof | — | — | 384323 |
 | 176375 | freidorf | — | — | 315737 |
 | 176376 | freidrehen | — | — | 584932 |
-| 176377 | freie | — | — | 1201 |
+| 176377 | freie | — | bebas | 1201 |
 | 176378 | freieinheiten | — | — | 399664 |
 | 176379 | freiem | — | — | 9157 |
 | 176380 | freien | — | — | 1079 |
@@ -16402,7 +16402,7 @@
 | 176390 | freiensteinau | — | — | 201653 |
 | 176391 | freienwalde | — | — | 83390 |
 | 176392 | freienwalder | — | — | 284257 |
-| 176393 | freier | — | — | 3349 |
+| 176393 | freier | — | perayu | 3349 |
 | 176394 | freiere | — | — | 114495 |
 | 176395 | freieren | — | — | 114496 |
 | 176396 | freierer | — | — | 332722 |
@@ -17025,7 +17025,7 @@
 | 177013 | freistösse | — | — | 85801 |
 | 177014 | freistössen | — | — | 246097 |
 | 177015 | freit | — | — | 139652 |
-| 177016 | freitag | — | — | 1003 |
+| 177016 | freitag | — | jumat | 1003 |
 | 177017 | freitagabend | — | — | 13522 |
 | 177018 | freitagabende | — | — | 540908 |
 | 177019 | freitagabenden | — | — | 493307 |
@@ -17040,7 +17040,7 @@
 | 177028 | freitagnachmittag | — | — | 43608 |
 | 177029 | freitagnachmittags | — | — | 533908 |
 | 177030 | freitagnacht | — | — | 88300 |
-| 177031 | freitags | — | — | 9505 |
+| 177031 | freitags | — | jumat | 9505 |
 | 177032 | freitagsausgabe | — | — | 369495 |
 | 177033 | freitagsgebet | — | — | 106600 |
 | 177034 | freitagsgebete | — | — | 462070 |
@@ -17319,7 +17319,7 @@
 | 177307 | frem | — | — | 221397 |
 | 177308 | fremantle | — | — | 233554 |
 | 177309 | frembde | — | — | 555222 |
-| 177310 | fremd | — | — | 6756 |
+| 177310 | fremd | — | luar negeri | 6756 |
 | 177311 | fremdanbieter | — | — | 569931 |
 | 177312 | fremdarbeiter | — | — | 121220 |
 | 177313 | fremdarbeitern | — | — | 299608 |
@@ -17347,7 +17347,7 @@
 | 177335 | fremdbild | — | — | 198948 |
 | 177336 | fremdbilder | — | — | 364707 |
 | 177337 | fremdblut | — | — | 438475 |
-| 177338 | fremde | — | — | 3350 |
+| 177338 | fremde | — | orang asing | 3350 |
 | 177339 | fremdeinflüsse | — | — | 555223 |
 | 177340 | fremdeinflüssen | — | — | 607927 |
 | 177341 | fremdeinschätzung | — | — | 303542 |
@@ -17405,7 +17405,7 @@
 | 177393 | fremdenwesen | — | — | 266126 |
 | 177394 | fremdenzimmer | — | — | 122953 |
 | 177395 | fremdenzimmern | — | — | 307512 |
-| 177396 | fremder | — | — | 7868 |
+| 177396 | fremder | — | orang asing | 7868 |
 | 177397 | fremderfahrung | — | — | 468214 |
 | 177398 | fremdes | — | — | 18459 |
 | 177399 | fremdesten | — | — | 607930 |
@@ -17612,7 +17612,7 @@
 | 177600 | frequentierung | — | — | 198949 |
 | 177601 | frequentis | — | — | 607934 |
 | 177602 | frequently | — | — | 169260 |
-| 177603 | frequenz | — | — | 9158 |
+| 177603 | frequenz | — | frekuensi | 9158 |
 | 177604 | frequenzabhängig | — | — | 355441 |
 | 177605 | frequenzabhängige | — | — | 410303 |
 | 177606 | frequenzabhängigen | — | — | 421366 |
@@ -17719,8 +17719,8 @@
 | 177707 | fressbares | — | — | 526810 |
 | 177708 | fressbuden | — | — | 415808 |
 | 177709 | fresschen | — | — | 218439 |
-| 177710 | fresse | — | — | 4851 |
-| 177711 | fressen | — | — | 5338 |
+| 177710 | fresse | — | bacot | 4851 |
+| 177711 | fressen | — | makan | 5338 |
 | 177712 | fressend | — | — | 350707 |
 | 177713 | fressende | — | — | 124737 |
 | 177714 | fressenden | — | — | 130138 |
@@ -17899,7 +17899,7 @@
 | 177887 | freundorfer | — | — | 303548 |
 | 177888 | freunds | — | — | 100507 |
 | 177889 | freundsberg | — | — | 468219 |
-| 177890 | freundschaft | — | — | 2872 |
+| 177890 | freundschaft | — | persahabatan | 2872 |
 | 177891 | freundschaften | — | — | 11799 |
 | 177892 | freundschaftlich | — | — | 29853 |
 | 177893 | freundschaftliche | — | — | 29365 |
@@ -18904,7 +18904,7 @@
 | 178892 | fristwahrend | — | — | 584973 |
 | 178893 | fristwahrung | — | — | 394477 |
 | 178894 | fristüberschreitung | — | — | 506389 |
-| 178895 | frisur | — | — | 9335 |
+| 178895 | frisur | — | gaya rambut | 9335 |
 | 178896 | frisuren | — | — | 21466 |
 | 178897 | frisurentrends | — | — | 526820 |
 | 178898 | frisé | — | — | 426968 |
@@ -19035,7 +19035,7 @@
 | 179023 | frogner | — | — | 555246 |
 | 179024 | frogs | — | — | 90887 |
 | 179025 | frogster | — | — | 540934 |
-| 179026 | froh | — | — | 1328 |
+| 179026 | froh | — | senang | 1328 |
 | 179027 | frohberg | — | — | 224451 |
 | 179028 | frohbotschaft | — | — | 233561 |
 | 179029 | frohburg | — | — | 126514 |
@@ -19634,7 +19634,7 @@
 | 179622 | frunden | — | — | 291833 |
 | 179623 | frundsberg | — | — | 198956 |
 | 179624 | frunse | — | — | 410321 |
-| 179625 | frust | — | — | 9687 |
+| 179625 | frust | — | frustrasi | 9687 |
 | 179626 | frustabbau | — | — | 374413 |
 | 179627 | frustbewältigung | — | — | 280487 |
 | 179628 | frustes | — | — | 480507 |
@@ -19758,7 +19758,7 @@
 | 179746 | fröher | — | — | 513221 |
 | 179747 | fröhle | — | — | 379369 |
 | 179748 | fröhler | — | — | 374416 |
-| 179749 | fröhlich | — | — | 5799 |
+| 179749 | fröhlich | — | senang | 5799 |
 | 179750 | fröhliche | — | — | 12005 |
 | 179751 | fröhlichem | — | — | 124744 |
 | 179752 | fröhlichen | — | — | 14749 |
@@ -19831,7 +19831,7 @@
 | 179819 | frü | — | — | 176246 |
 | 179820 | frücht | — | — | 311632 |
 | 179821 | früchtchen | — | — | 61045 |
-| 179822 | früchte | — | — | 5034 |
+| 179822 | früchte | — | buah | 5034 |
 | 179823 | früchtebrot | — | — | 176247 |
 | 179824 | früchtekorb | — | — | 319961 |
 | 179825 | früchtekuchen | — | — | 438497 |
@@ -19960,7 +19960,7 @@
 | 179948 | frühislamische | — | — | 600292 |
 | 179949 | frühislamischen | — | — | 384348 |
 | 179950 | frühislamischer | — | — | 540943 |
-| 179951 | frühjahr | — | — | 2683 |
+| 179951 | frühjahr | — | musim semi | 2683 |
 | 179952 | frühjahre | — | — | 584987 |
 | 179953 | frühjahres | — | — | 252649 |
 | 179954 | frühjahrs | — | — | 42214 |

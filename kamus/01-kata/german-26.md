@@ -610,7 +610,7 @@
 | 500598 | stehlampen | — | — | 261051 |
 | 500599 | stehle | — | — | 38171 |
 | 500600 | stehleiter | — | — | 343983 |
-| 500601 | stehlen | — | — | 9593 |
+| 500601 | stehlen | — | mencuri | 9593 |
 | 500602 | stehlende | — | — | 483869 |
 | 500603 | stehlenden | — | — | 367237 |
 | 500604 | stehlens | — | — | 407752 |
@@ -706,7 +706,7 @@
 | 500694 | steigerbar | — | — | 309706 |
 | 500695 | steigere | — | — | 71372 |
 | 500696 | steigerlied | — | — | 297748 |
-| 500697 | steigern | — | — | 5285 |
+| 500697 | steigern | — | bandingkan | 5285 |
 | 500698 | steigernd | — | — | 235246 |
 | 500699 | steigernde | — | — | 168176 |
 | 500700 | steigernden | — | — | 154957 |
@@ -1613,7 +1613,7 @@
 | 501601 | stelltest | — | — | 413280 |
 | 501602 | stellung | — | — | 2662 |
 | 501603 | stellungen | — | — | 11274 |
-| 501604 | stellungnahme | — | — | 5508 |
+| 501604 | stellungnahme | — | pernyataan | 5508 |
 | 501605 | stellungnahmen | — | — | 15636 |
 | 501606 | stellungs | — | — | 301682 |
 | 501607 | stellungsbau | — | — | 559013 |
@@ -2396,7 +2396,7 @@
 | 502384 | stetiges | — | — | 76866 |
 | 502385 | stetigförderer | — | — | 510052 |
 | 502386 | stetigkeit | — | — | 94208 |
-| 502387 | stets | — | — | 1281 |
+| 502387 | stets | — | selalu | 1281 |
 | 502388 | stetson | — | — | 115352 |
 | 502389 | stett | — | — | 282447 |
 | 502390 | stettbach | — | — | 407761 |
@@ -3311,7 +3311,7 @@
 | 503299 | stiefbruder | — | — | 64287 |
 | 503300 | stiefbruders | — | — | 382049 |
 | 503301 | stiefbrüder | — | — | 286283 |
-| 503302 | stiefel | — | — | 7806 |
+| 503302 | stiefel | — | bot | 7806 |
 | 503303 | stiefelabsatz | — | — | 372018 |
 | 503304 | stiefelchen | — | — | 228994 |
 | 503305 | stiefelette | — | — | 129266 |
@@ -3547,7 +3547,7 @@
 | 503535 | stiftsstrasse | — | — | 589095 |
 | 503536 | stiftstrasse | — | — | 228997 |
 | 503537 | stiftszelt | — | — | 551909 |
-| 503538 | stiftung | — | — | 1765 |
+| 503538 | stiftung | — | yayasan | 1765 |
 | 503539 | stiftungen | — | — | 12510 |
 | 503540 | stiftungs | — | — | 104292 |
 | 503541 | stiftungsarbeit | — | — | 226074 |
@@ -3740,7 +3740,7 @@
 | 503728 | stillberaterin | — | — | 471633 |
 | 503729 | stillberatung | — | — | 397149 |
 | 503730 | stilldauer | — | — | 566529 |
-| 503731 | stille | — | — | 4194 |
+| 503731 | stille | — | diam! | 4194 |
 | 503732 | stilleben | — | — | 81528 |
 | 503733 | stillebens | — | — | 581330 |
 | 503734 | stillegen | — | — | 235261 |
@@ -4061,7 +4061,7 @@
 | 504049 | stimmtraining | — | — | 339513 |
 | 504050 | stimmts | — | — | 35818 |
 | 504051 | stimmumfang | — | — | 235262 |
-| 504052 | stimmung | — | — | 1877 |
+| 504052 | stimmung | — | penalaan | 1877 |
 | 504053 | stimmungen | — | — | 21644 |
 | 504054 | stimmungs | — | — | 107360 |
 | 504055 | stimmungsabhängig | — | — | 612032 |
@@ -4272,7 +4272,7 @@
 | 504260 | stirling | — | — | 60607 |
 | 504261 | stirlingmotor | — | — | 418766 |
 | 504262 | stirlings | — | — | 407776 |
-| 504263 | stirn | — | — | 6203 |
+| 504263 | stirn | — | dahi | 6203 |
 | 504264 | stirnband | — | — | 68214 |
 | 504265 | stirnbein | — | — | 163664 |
 | 504266 | stirnbeins | — | — | 377020 |
@@ -4445,7 +4445,7 @@
 | 504433 | stockheimer | — | — | 232120 |
 | 504434 | stockhiebe | — | — | 353217 |
 | 504435 | stockhieben | — | — | 465357 |
-| 504436 | stockholm | — | — | 8433 |
+| 504436 | stockholm | — | stockholm | 8433 |
 | 504437 | stockholmer | — | — | 45257 |
 | 504438 | stockholms | — | — | 115363 |
 | 504439 | stockhorn | — | — | 344006 |
@@ -4545,7 +4545,7 @@
 | 504533 | stoewer | — | — | 362509 |
 | 504534 | stof | — | — | 353221 |
 | 504535 | stofer | — | — | 523593 |
-| 504536 | stoff | — | — | 2836 |
+| 504536 | stoff | — | zat | 2836 |
 | 504537 | stoffart | — | — | 441560 |
 | 504538 | stoffarten | — | — | 441561 |
 | 504539 | stoffaustausch | — | — | 238317 |
@@ -4950,7 +4950,7 @@
 | 504938 | stoppelkamp | — | — | 397160 |
 | 504939 | stoppelmarkt | — | — | 326411 |
 | 504940 | stoppeln | — | — | 88951 |
-| 504941 | stoppen | — | — | 3896 |
+| 504941 | stoppen | — | berhenti | 3896 |
 | 504942 | stoppenberg | — | — | 362512 |
 | 504943 | stoppenden | — | — | 537689 |
 | 504944 | stopper | — | — | 86410 |
@@ -5304,7 +5304,7 @@
 | 505292 | strafcharakter | — | — | 496826 |
 | 505293 | strafdrohung | — | — | 205746 |
 | 505294 | strafdrohungen | — | — | 367278 |
-| 505295 | strafe | — | — | 2481 |
+| 505295 | strafe | — | hukuman | 2481 |
 | 505296 | strafecke | — | — | 290053 |
 | 505297 | strafecken | — | — | 516923 |
 | 505298 | strafeinheit | — | — | 589118 |
@@ -5699,7 +5699,7 @@
 | 505687 | strahltriebwerke | — | — | 344017 |
 | 505688 | strahltriebwerken | — | — | 581350 |
 | 505689 | strahlturbinen | — | — | 620478 |
-| 505690 | strahlung | — | — | 7944 |
+| 505690 | strahlung | — | radiasi | 7944 |
 | 505691 | strahlungen | — | — | 86413 |
 | 505692 | strahlungs | — | — | 214151 |
 | 505693 | strahlungsabsorption | — | — | 530727 |
@@ -5793,7 +5793,7 @@
 | 505781 | strampler | — | — | 60609 |
 | 505782 | stran | — | — | 257712 |
 | 505783 | strana | — | — | 301707 |
-| 505784 | strand | — | — | 2908 |
+| 505784 | strand | — | pantai | 2908 |
 | 505785 | strandabschnitt | — | — | 136799 |
 | 505786 | strandabschnitte | — | — | 293830 |
 | 505787 | strandabschnitten | — | — | 392074 |
@@ -6467,7 +6467,7 @@
 | 506455 | strategen | — | — | 39936 |
 | 506456 | strategia | — | — | 551944 |
 | 506457 | strategic | — | — | 59742 |
-| 506458 | strategie | — | — | 2909 |
+| 506458 | strategie | — | strategi | 2909 |
 | 506459 | strategieabteilung | — | — | 589127 |
 | 506460 | strategieberater | — | — | 286300 |
 | 506461 | strategieberatung | — | — | 190004 |
@@ -7255,7 +7255,7 @@
 | 507243 | stresemanns | — | — | 241456 |
 | 507244 | stresemannstrasse | — | — | 98373 |
 | 507245 | stresow | — | — | 203076 |
-| 507246 | stress | — | — | 2611 |
+| 507246 | stress | — | stres | 2611 |
 | 507247 | stressabbau | — | — | 118699 |
 | 507248 | stressanfälligkeit | — | — | 596724 |
 | 507249 | stressantwort | — | — | 537709 |
@@ -8170,7 +8170,7 @@
 | 508158 | struk | — | — | 447337 |
 | 508159 | strukt | — | — | 566584 |
 | 508160 | struktogramm | — | — | 573894 |
-| 508161 | struktur | — | — | 2910 |
+| 508161 | struktur | — | struktur | 2910 |
 | 508162 | struktura | — | — | 523637 |
 | 508163 | strukturale | — | — | 339544 |
 | 508164 | strukturalen | — | — | 435780 |
@@ -9214,7 +9214,7 @@
 | 509202 | stug | — | — | 353256 |
 | 509203 | stuga | — | — | 530783 |
 | 509204 | stuggi | — | — | 268056 |
-| 509205 | stuhl | — | — | 4055 |
+| 509205 | stuhl | — | kursi | 4055 |
 | 509206 | stuhlbein | — | — | 200414 |
 | 509207 | stuhlbeine | — | — | 197729 |
 | 509208 | stuhlbeinen | — | — | 429966 |
@@ -9472,7 +9472,7 @@
 | 509460 | sturla | — | — | 344045 |
 | 509461 | sturlese | — | — | 362550 |
 | 509462 | sturluson | — | — | 353257 |
-| 509463 | sturm | — | — | 2482 |
+| 509463 | sturm | — | badai | 2482 |
 | 509464 | sturma | — | — | 447351 |
 | 509465 | sturmabteilung | — | — | 131143 |
 | 509466 | sturmabzeichen | — | — | 544937 |
@@ -9580,7 +9580,7 @@
 | 509568 | sturt | — | — | 503326 |
 | 509569 | sturtevant | — | — | 305669 |
 | 509570 | sturtz | — | — | 465405 |
-| 509571 | sturz | — | — | 6810 |
+| 509571 | sturz | — | kamber | 6810 |
 | 509572 | sturzbach | — | — | 214164 |
 | 509573 | sturzbecher | — | — | 471686 |
 | 509574 | sturzbesoffen | — | — | 241473 |
@@ -10104,7 +10104,7 @@
 | 510092 | störeffekte | — | — | 496886 |
 | 510093 | störeinflüsse | — | — | 229038 |
 | 510094 | störeinflüssen | — | — | 429973 |
-| 510095 | stören | — | — | 4275 |
+| 510095 | stören | — | menyusup | 4275 |
 | 510096 | störend | — | — | 19610 |
 | 510097 | störende | — | — | 34664 |
 | 510098 | störendem | — | — | 318061 |
@@ -10379,7 +10379,7 @@
 | 510367 | stürmen | — | — | 11496 |
 | 510368 | stürmende | — | — | 275136 |
 | 510369 | stürmenden | — | — | 192546 |
-| 510370 | stürmer | — | — | 7228 |
+| 510370 | stürmer | — | penyerang | 7228 |
 | 510371 | stürmerfoul | — | — | 459339 |
 | 510372 | stürmerin | — | — | 131147 |
 | 510373 | stürmerinnen | — | — | 537743 |
@@ -10410,7 +10410,7 @@
 | 510398 | stürze | — | — | 27321 |
 | 510399 | stürzebecher | — | — | 537744 |
 | 510400 | stürzelberg | — | — | 397210 |
-| 510401 | stürzen | — | — | 6205 |
+| 510401 | stürzen | — | kudeta | 6205 |
 | 510402 | stürzenberger | — | — | 104317 |
 | 510403 | stürzend | — | — | 483981 |
 | 510404 | stürzende | — | — | 200420 |
@@ -10821,7 +10821,7 @@
 | 510809 | substantivische | — | — | 544950 |
 | 510810 | substantivischen | — | — | 581414 |
 | 510811 | substantivs | — | — | 192552 |
-| 510812 | substanz | — | — | 7064 |
+| 510812 | substanz | — | zat | 7064 |
 | 510813 | substanzbegriff | — | — | 510140 |
 | 510814 | substanzbesteuerung | — | — | 530803 |
 | 510815 | substanzen | — | — | 8436 |
@@ -11068,7 +11068,7 @@
 | 511056 | suchdiensten | — | — | 459347 |
 | 511057 | suchdienstes | — | — | 305675 |
 | 511058 | suchdol | — | — | 604436 |
-| 511059 | suche | — | — | 655 |
+| 511059 | suche | — | pencarian | 655 |
 | 511060 | sucheingabe | — | — | 604437 |
 | 511061 | suchen | — | — | 541 |
 | 511062 | suchend | — | — | 54525 |
@@ -11171,7 +11171,7 @@
 | 511159 | suchte | — | — | 4608 |
 | 511160 | suchteam | — | — | 465424 |
 | 511161 | suchteams | — | — | 348572 |
-| 511162 | suchten | — | — | 7640 |
+| 511162 | suchten | — | maratonton | 7640 |
 | 511163 | suchtentwicklung | — | — | 544957 |
 | 511164 | suchterkrankung | — | — | 179970 |
 | 511165 | suchterkrankungen | — | — | 146652 |
@@ -11833,8 +11833,8 @@
 | 511821 | summarum | — | — | 78059 |
 | 511822 | summary | — | — | 43941 |
 | 511823 | summation | — | — | 214172 |
-| 511824 | summe | — | — | 2838 |
-| 511825 | summen | — | — | 8589 |
+| 511824 | summe | — | keseluruhan | 2838 |
+| 511825 | summen | — | dengung | 8589 |
 | 511826 | summenbildung | — | — | 471711 |
 | 511827 | summend | — | — | 136818 |
 | 511828 | summende | — | — | 182348 |
@@ -12094,7 +12094,7 @@
 | 512082 | supan | — | — | 150730 |
 | 512083 | supancic | — | — | 589187 |
 | 512084 | supe | — | — | 223085 |
-| 512085 | super | — | — | 526 |
+| 512085 | super | — | amat | 526 |
 | 512086 | superabsorber | — | — | 516989 |
 | 512087 | superagent | — | — | 387045 |
 | 512088 | superagenten | — | — | 392124 |
@@ -13581,7 +13581,7 @@
 | 513569 | sympathisanten | — | — | 23183 |
 | 513570 | sympathisantin | — | — | 264551 |
 | 513571 | sympathisantinnen | — | — | 510171 |
-| 513572 | sympathisch | — | — | 7947 |
+| 513572 | sympathisch | — | nice | 7947 |
 | 513573 | sympathische | — | — | 19953 |
 | 513574 | sympathischem | — | — | 282512 |
 | 513575 | sympathischen | — | — | 22012 |
@@ -13788,7 +13788,7 @@
 | 513776 | syndizierten | — | — | 407847 |
 | 513777 | syndizierung | — | — | 566653 |
 | 513778 | syndram | — | — | 596815 |
-| 513779 | syndrom | — | — | 9068 |
+| 513779 | syndrom | — | sindrom | 9068 |
 | 513780 | syndrome | — | — | 43944 |
 | 513781 | syndromen | — | — | 148725 |
 | 513782 | syndromes | — | — | 318080 |
@@ -13976,7 +13976,7 @@
 | 513964 | syrian | — | — | 90261 |
 | 513965 | syriana | — | — | 430015 |
 | 513966 | syrie | — | — | 161449 |
-| 513967 | syrien | — | — | 2059 |
+| 513967 | syrien | — | suriah | 2059 |
 | 513968 | syrienkonflikt | — | — | 217086 |
 | 513969 | syrienkrieg | — | — | 104326 |
 | 513970 | syrienkrise | — | — | 471735 |
@@ -14016,7 +14016,7 @@
 | 514004 | syste | — | — | 604472 |
 | 514005 | systec | — | — | 503369 |
 | 514006 | systel | — | — | 413387 |
-| 514007 | system | — | — | 640 |
+| 514007 | system | — | sistem | 640 |
 | 514008 | systema | — | — | 98388 |
 | 514009 | systemabsturz | — | — | 275164 |
 | 514010 | systemadmin | — | — | 620638 |
@@ -14039,7 +14039,7 @@
 | 514027 | systematiken | — | — | 235303 |
 | 514028 | systematiker | — | — | 229058 |
 | 514029 | systematis | — | — | 430017 |
-| 514030 | systematisch | — | — | 7362 |
+| 514030 | systematisch | — | sistematis | 7362 |
 | 514031 | systematische | — | — | 10339 |
 | 514032 | systematischem | — | — | 200432 |
 | 514033 | systematischen | — | — | 16752 |
@@ -14321,7 +14321,7 @@
 | 514309 | szemere | — | — | 510178 |
 | 514310 | szemle | — | — | 471738 |
 | 514311 | szenarien | — | — | 12745 |
-| 514312 | szenario | — | — | 9255 |
+| 514312 | szenario | — | skenario | 9255 |
 | 514313 | szenarioanalyse | — | — | 544982 |
 | 514314 | szenarios | — | — | 67230 |
 | 514315 | szenariotechnik | — | — | 459379 |
@@ -14613,7 +14613,7 @@
 | 514601 | sänftenträger | — | — | 392148 |
 | 514602 | sänge | — | — | 229061 |
 | 514603 | sängen | — | — | 251143 |
-| 514604 | sänger | — | — | 3187 |
+| 514604 | sänger | — | penyanyi | 3187 |
 | 514605 | sängerbund | — | — | 125694 |
 | 514606 | sängerbundes | — | — | 154993 |
 | 514607 | sängerbunds | — | — | 581462 |
@@ -14627,7 +14627,7 @@
 | 514615 | sängergruppe | — | — | 387075 |
 | 514616 | sängerhalle | — | — | 309793 |
 | 514617 | sängerheim | — | — | 413389 |
-| 514618 | sängerin | — | — | 5509 |
+| 514618 | sängerin | — | penyanyi | 5509 |
 | 514619 | sängerinnen | — | — | 25589 |
 | 514620 | sängerisch | — | — | 377112 |
 | 514621 | sängerische | — | — | 290100 |
@@ -15091,7 +15091,7 @@
 | 515079 | südabschnitt | — | — | 301759 |
 | 515080 | südachse | — | — | 530854 |
 | 515081 | südafghanistan | — | — | 566674 |
-| 515082 | südafrika | — | — | 5621 |
+| 515082 | südafrika | — | afrika selatan | 5621 |
 | 515083 | südafrikaner | — | — | 38187 |
 | 515084 | südafrikanerin | — | — | 211330 |
 | 515085 | südafrikanern | — | — | 190039 |
@@ -15107,7 +15107,7 @@
 | 515095 | südallee | — | — | 424495 |
 | 515096 | südalpen | — | — | 165928 |
 | 515097 | südalpinen | — | — | 503382 |
-| 515098 | südamerika | — | — | 8438 |
+| 515098 | südamerika | — | amerika selatan | 8438 |
 | 515099 | südamerikaner | — | — | 81547 |
 | 515100 | südamerikanerin | — | — | 382135 |
 | 515101 | südamerikanerinnen | — | — | 484027 |
@@ -15205,7 +15205,7 @@
 | 515193 | südeifel | — | — | 205794 |
 | 515194 | südeingang | — | — | 129312 |
 | 515195 | südekum | — | — | 286342 |
-| 515196 | süden | — | — | 2195 |
+| 515196 | süden | — | selatan | 2195 |
 | 515197 | südende | — | — | 81548 |
 | 515198 | südengland | — | — | 88966 |
 | 515199 | südenglands | — | — | 402548 |
@@ -15333,7 +15333,7 @@
 | 515321 | südkirchen | — | — | 309798 |
 | 515322 | südkontinent | — | — | 503384 |
 | 515323 | südkopf | — | — | 413398 |
-| 515324 | südkorea | — | — | 8591 |
+| 515324 | südkorea | — | korea selatan | 8591 |
 | 515325 | südkoreaner | — | — | 39330 |
 | 515326 | südkoreanerin | — | — | 214190 |
 | 515327 | südkoreanerinnen | — | — | 604492 |
@@ -15360,7 +15360,7 @@
 | 515348 | südlager | — | — | 581476 |
 | 515349 | südland | — | — | 348603 |
 | 515350 | südlibanon | — | — | 229067 |
-| 515351 | südlich | — | — | 5397 |
+| 515351 | südlich | — | selatan | 5397 |
 | 515352 | südliche | — | — | 16183 |
 | 515353 | südlichem | — | — | 161455 |
 | 515354 | südlichen | — | — | 5860 |
@@ -15631,7 +15631,7 @@
 | 515619 | südwestdeutschland | — | — | 91640 |
 | 515620 | südwestdeutschlands | — | — | 217088 |
 | 515621 | südwestecke | — | — | 150740 |
-| 515622 | südwesten | — | — | 9597 |
+| 515622 | südwesten | — | barat daya | 9597 |
 | 515623 | südwestende | — | — | 496935 |
 | 515624 | südwestengland | — | — | 377120 |
 | 515625 | südwestens | — | — | 140711 |
@@ -15765,7 +15765,7 @@
 | 515753 | sümpfen | — | — | 48994 |
 | 515754 | sünching | — | — | 293884 |
 | 515755 | sünd | — | — | 131160 |
-| 515756 | sünde | — | — | 7810 |
+| 515756 | sünde | — | dosa | 7810 |
 | 515757 | sünden | — | — | 9598 |
 | 515758 | sündenbabel | — | — | 407871 |
 | 515759 | sündenbekenntnis | — | — | 377121 |
@@ -16200,7 +16200,7 @@
 | 516188 | tabledance | — | — | 177576 |
 | 516189 | tabler | — | — | 459405 |
 | 516190 | tables | — | — | 69318 |
-| 516191 | tablet | — | — | 6084 |
+| 516191 | tablet | — | komputer tablet | 6084 |
 | 516192 | tabletcomputer | — | — | 244664 |
 | 516193 | tabletcomputern | — | — | 559186 |
 | 516194 | tabletop | — | — | 76901 |
@@ -17256,7 +17256,7 @@
 | 517244 | taksim | — | — | 67236 |
 | 517245 | taksimplatz | — | — | 441696 |
 | 517246 | taksin | — | — | 382157 |
-| 517247 | takt | — | — | 7230 |
+| 517247 | takt | — | ukur | 7230 |
 | 517248 | taktart | — | — | 271578 |
 | 517249 | taktarten | — | — | 226142 |
 | 517250 | takte | — | — | 31562 |
@@ -17278,7 +17278,7 @@
 | 517266 | taktierte | — | — | 424529 |
 | 517267 | taktige | — | — | 552068 |
 | 517268 | taktigen | — | — | 604522 |
-| 517269 | taktik | — | — | 7497 |
+| 517269 | taktik | — | taktik | 7497 |
 | 517270 | taktikanalyse | — | — | 530880 |
 | 517271 | taktiken | — | — | 32561 |
 | 517272 | taktiker | — | — | 98397 |
@@ -17333,7 +17333,7 @@
 | 517321 | takumi | — | — | 131164 |
 | 517322 | takuya | — | — | 211339 |
 | 517323 | takács | — | — | 326495 |
-| 517324 | tal | — | — | 4442 |
+| 517324 | tal | — | lembah | 4442 |
 | 517325 | tala | — | — | 144650 |
 | 517326 | talaat | — | — | 330829 |
 | 517327 | talab | — | — | 348618 |
@@ -17506,7 +17506,7 @@
 | 517494 | talita | — | — | 257773 |
 | 517495 | talitha | — | — | 413416 |
 | 517496 | taljen | — | — | 596856 |
-| 517497 | talk | — | — | 7363 |
+| 517497 | talk | — | talk | 7363 |
 | 517498 | talkau | — | — | 510205 |
 | 517499 | talke | — | — | 261131 |
 | 517500 | talked | — | — | 208598 |
@@ -18130,7 +18130,7 @@
 | 518118 | tany | — | — | 453395 |
 | 518119 | tanya | — | — | 46700 |
 | 518120 | tanyas | — | — | 459420 |
-| 518121 | tanz | — | — | 3393 |
+| 518121 | tanz | — | tari | 3393 |
 | 518122 | tanzabend | — | — | 102810 |
 | 518123 | tanzabende | — | — | 179994 |
 | 518124 | tanzabenden | — | — | 335171 |
@@ -18182,7 +18182,7 @@
 | 518170 | tanzeinlagen | — | — | 105851 |
 | 518171 | tanzelemente | — | — | 517055 |
 | 518172 | tanzelementen | — | — | 545019 |
-| 518173 | tanzen | — | — | 3188 |
+| 518173 | tanzen | — | menari | 3188 |
 | 518174 | tanzenberg | — | — | 453397 |
 | 518175 | tanzend | — | — | 53733 |
 | 518176 | tanzende | — | — | 39956 |
@@ -18597,7 +18597,7 @@
 | 518585 | tarieren | — | — | 372146 |
 | 518586 | tariert | — | — | 465495 |
 | 518587 | tarierung | — | — | 573999 |
-| 518588 | tarif | — | — | 9257 |
+| 518588 | tarif | — | langganan | 9257 |
 | 518589 | tarifa | — | — | 125702 |
 | 518590 | tarifabschluss | — | — | 110541 |
 | 518591 | tarifabschlüsse | — | — | 220034 |
@@ -19246,7 +19246,7 @@
 | 519234 | tatoos | — | — | 152866 |
 | 519235 | tatopfer | — | — | 275200 |
 | 519236 | tator | — | — | 471793 |
-| 519237 | tatort | — | — | 3394 |
+| 519237 | tatort | — | tempat kejadian perkara | 3394 |
 | 519238 | tatortarbeit | — | — | 510222 |
 | 519239 | tatortbegehung | — | — | 596881 |
 | 519240 | tatorte | — | — | 58827 |
@@ -19304,7 +19304,7 @@
 | 519292 | tatsuta | — | — | 604546 |
 | 519293 | tatsuya | — | — | 113745 |
 | 519294 | tatsäch | — | — | 254495 |
-| 519295 | tatsächlich | — | — | 641 |
+| 519295 | tatsächlich | — | sebenarnya | 641 |
 | 519296 | tatsächliche | — | — | 7811 |
 | 519297 | tatsächlichem | — | — | 102811 |
 | 519298 | tatsächlichen | — | — | 6440 |
@@ -19579,7 +19579,7 @@
 | 519567 | taufbuch | — | — | 192589 |
 | 519568 | taufbücher | — | — | 620715 |
 | 519569 | taufdatum | — | — | 387120 |
-| 519570 | taufe | — | — | 8897 |
+| 519570 | taufe | — | baptis | 8897 |
 | 519571 | taufeintrag | — | — | 435899 |
 | 519572 | taufen | — | — | 21657 |
 | 519573 | taufengel | — | — | 372155 |
@@ -19904,7 +19904,7 @@
 | 519892 | taxer | — | — | 620719 |
 | 519893 | taxes | — | — | 120442 |
 | 519894 | taxham | — | — | 339629 |
-| 519895 | taxi | — | — | 5178 |
+| 519895 | taxi | — | taksi | 5178 |
 | 519896 | taxibetrieb | — | — | 441722 |
 | 519897 | taxibetriebe | — | — | 537863 |
 | 519898 | taxibranche | — | — | 309820 |

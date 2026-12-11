@@ -161,7 +161,7 @@
 | 600149 | wucherzinsen | — | — | 238793 |
 | 600150 | wuchner | — | — | 472537 |
 | 600151 | wuchrer | — | — | 605532 |
-| 600152 | wuchs | — | — | 5750 |
+| 600152 | wuchs | — | pertumbuhan | 5750 |
 | 600153 | wuchsbedingungen | — | — | 454184 |
 | 600154 | wuchsen | — | — | 20644 |
 | 600155 | wuchses | — | — | 248290 |
@@ -428,7 +428,7 @@
 | 600416 | wunderschon | — | — | 261595 |
 | 600417 | wunderschone | — | — | 275643 |
 | 600418 | wunderschonen | — | — | 590243 |
-| 600419 | wunderschön | — | — | 4132 |
+| 600419 | wunderschön | — | anggun | 4132 |
 | 600420 | wunderschöne | — | — | 6105 |
 | 600421 | wunderschönem | — | — | 146947 |
 | 600422 | wunderschönen | — | — | 7088 |
@@ -743,7 +743,7 @@
 | 600731 | wurschteln | — | — | 322831 |
 | 600732 | wurschtelt | — | — | 397918 |
 | 600733 | wurschtigkeit | — | — | 538657 |
-| 600734 | wurst | — | — | 5752 |
+| 600734 | wurst | — | sosis | 5752 |
 | 600735 | wurstaufschnitt | — | — | 538658 |
 | 600736 | wurstbrot | — | — | 127700 |
 | 600737 | wurstbrote | — | — | 425225 |
@@ -844,7 +844,7 @@
 | 600832 | wurzellosen | — | — | 425229 |
 | 600833 | wurzellosigkeit | — | — | 517938 |
 | 600834 | wurzelmasse | — | — | 372783 |
-| 600835 | wurzeln | — | — | 4066 |
+| 600835 | wurzeln | — | akar | 4066 |
 | 600836 | wurzelnd | — | — | 511104 |
 | 600837 | wurzelnde | — | — | 238798 |
 | 600838 | wurzelnden | — | — | 258233 |
@@ -1142,7 +1142,7 @@
 | 601130 | wählenden | — | — | 53844 |
 | 601131 | wählender | — | — | 392841 |
 | 601132 | wählens | — | — | 268566 |
-| 601133 | wähler | — | — | 2403 |
+| 601133 | wähler | — | pemilih | 2403 |
 | 601134 | wähleranteil | — | — | 177920 |
 | 601135 | wähleranteile | — | — | 497813 |
 | 601136 | wählerauftrag | — | — | 182733 |
@@ -1661,7 +1661,7 @@
 | 601649 | wöbke | — | — | 392844 |
 | 601650 | wöch | — | — | 331363 |
 | 601651 | wöchentl | — | — | 192882 |
-| 601652 | wöchentlich | — | — | 7254 |
+| 601652 | wöchentlich | — | mingguan | 7254 |
 | 601653 | wöchentliche | — | — | 19322 |
 | 601654 | wöchentlichem | — | — | 220438 |
 | 601655 | wöchentlichen | — | — | 17075 |
@@ -1948,7 +1948,7 @@
 | 601936 | würd'gen | — | — | 582486 |
 | 601937 | würd'ger | — | — | 517951 |
 | 601938 | würd's | — | — | 45364 |
-| 601939 | würde | — | — | 128 |
+| 601939 | würde | — | martabat | 128 |
 | 601940 | würdelos | — | — | 100036 |
 | 601941 | würdelose | — | — | 314414 |
 | 601942 | würdelosen | — | — | 331365 |
@@ -3142,7 +3142,7 @@
 | 603130 | yodo | — | — | 466355 |
 | 603131 | yoel | — | — | 372800 |
 | 603132 | yog | — | — | 327025 |
-| 603133 | yoga | — | — | 7968 |
+| 603133 | yoga | — | yoga | 7968 |
 | 603134 | yogahose | — | — | 335785 |
 | 603135 | yogakurs | — | — | 177927 |
 | 603136 | yogakurse | — | — | 372801 |
@@ -3795,7 +3795,7 @@
 | 603783 | zahlbruckner | — | — | 517976 |
 | 603784 | zahle | — | — | 7522 |
 | 603785 | zahleiche | — | — | 546044 |
-| 603786 | zahlen | — | — | 595 |
+| 603786 | zahlen | — | membayar | 595 |
 | 603787 | zahlenakrobatik | — | — | 621805 |
 | 603788 | zahlenangabe | — | — | 363259 |
 | 603789 | zahlenangaben | — | — | 139012 |
@@ -3914,7 +3914,7 @@
 | 603902 | zahlte | — | — | 16228 |
 | 603903 | zahlten | — | — | 31163 |
 | 603904 | zahlts | — | — | 258253 |
-| 603905 | zahlung | — | — | 5753 |
+| 603905 | zahlung | — | pembayaran | 5753 |
 | 603906 | zahlungen | — | — | 8465 |
 | 603907 | zahlungs | — | — | 101504 |
 | 603908 | zahlungsabwickler | — | — | 460230 |
@@ -4079,7 +4079,7 @@
 | 604067 | zahna | — | — | 157429 |
 | 604068 | zahnabdrücke | — | — | 531873 |
 | 604069 | zahnartige | — | — | 605577 |
-| 604070 | zahnarzt | — | — | 8611 |
+| 604070 | zahnarzt | — | dokter gigi | 8611 |
 | 604071 | zahnarztangst | — | — | 275668 |
 | 604072 | zahnarztbesuch | — | — | 151077 |
 | 604073 | zahnarztbesuche | — | — | 403279 |
@@ -4853,7 +4853,7 @@
 | 604841 | zaume | — | — | 425269 |
 | 604842 | zaumseil | — | — | 442476 |
 | 604843 | zaumzeug | — | — | 110774 |
-| 604844 | zaun | — | — | 6330 |
+| 604844 | zaun | — | pagar | 6330 |
 | 604845 | zaunanlage | — | — | 314441 |
 | 604846 | zaunanlagen | — | — | 484941 |
 | 604847 | zaunbau | — | — | 298356 |
@@ -5134,7 +5134,7 @@
 | 605122 | zehm | — | — | 331388 |
 | 605123 | zehme | — | — | 546070 |
 | 605124 | zehmen | — | — | 340221 |
-| 605125 | zehn | — | — | 690 |
+| 605125 | zehn | — | sepuluh | 690 |
 | 605126 | zehna | — | — | 517996 |
 | 605127 | zehnagel | — | — | 621822 |
 | 605128 | zehnbändige | — | — | 448261 |
@@ -5360,7 +5360,7 @@
 | 605348 | zeichenzahl | — | — | 497869 |
 | 605349 | zeichn | — | — | 306285 |
 | 605350 | zeichne | — | — | 23658 |
-| 605351 | zeichnen | — | — | 4206 |
+| 605351 | zeichnen | — | lukis | 4206 |
 | 605352 | zeichnend | — | — | 294461 |
 | 605353 | zeichnende | — | — | 279290 |
 | 605354 | zeichnenden | — | — | 223519 |
@@ -5445,7 +5445,7 @@
 | 605433 | zeilarn | — | — | 302330 |
 | 605434 | zeilberg | — | — | 538707 |
 | 605435 | zeilberger | — | — | 511152 |
-| 605436 | zeile | — | — | 7376 |
+| 605436 | zeile | — | baris | 7376 |
 | 605437 | zeileis | — | — | 590325 |
 | 605438 | zeilen | — | — | 6221 |
 | 605439 | zeilenabstand | — | — | 137101 |
@@ -5628,7 +5628,7 @@
 | 605616 | zeiteinteilung | — | — | 80590 |
 | 605617 | zeitel | — | — | 442489 |
 | 605618 | zeitempfinden | — | — | 241983 |
-| 605619 | zeiten | — | — | 827 |
+| 605619 | zeiten | — | jaman | 827 |
 | 605620 | zeitenfolge | — | — | 472595 |
 | 605621 | zeitenlauf | — | — | 597930 |
 | 605622 | zeitentwicklung | — | — | 497870 |
@@ -5813,7 +5813,7 @@
 | 605801 | zeitleiste | — | — | 89183 |
 | 605802 | zeitleisten | — | — | 382849 |
 | 605803 | zeitler | — | — | 81730 |
-| 605804 | zeitlich | — | — | 5978 |
+| 605804 | zeitlich | — | kronologis | 5978 |
 | 605805 | zeitliche | — | — | 12138 |
 | 605806 | zeitlichem | — | — | 106077 |
 | 605807 | zeitlichen | — | — | 12558 |
@@ -5920,7 +5920,7 @@
 | 605908 | zeitraubenden | — | — | 125983 |
 | 605909 | zeitraubender | — | — | 283086 |
 | 605910 | zeitraubendes | — | — | 314449 |
-| 605911 | zeitraum | — | — | 2495 |
+| 605911 | zeitraum | — | masa | 2495 |
 | 605912 | zeitraume | — | — | 553021 |
 | 605913 | zeitraumes | — | — | 70503 |
 | 605914 | zeitraums | — | — | 32624 |
@@ -5962,7 +5962,7 @@
 | 605950 | zeitschnellste | — | — | 597934 |
 | 605951 | zeitschnellsten | — | — | 368035 |
 | 605952 | zeitschr | — | — | 209000 |
-| 605953 | zeitschrift | — | — | 2671 |
+| 605953 | zeitschrift | — | majalah | 2671 |
 | 605954 | zeitschriften | — | — | 6716 |
 | 605955 | zeitschriftenabonnements | — | — | 460249 |
 | 605956 | zeitschriftenartikel | — | — | 144969 |
@@ -6685,7 +6685,7 @@
 | 606673 | zensor | — | — | 75888 |
 | 606674 | zensoren | — | — | 89187 |
 | 606675 | zensors | — | — | 306296 |
-| 606676 | zensur | — | — | 8298 |
+| 606676 | zensur | — | penyensoran | 8298 |
 | 606677 | zensurbalken | — | — | 531897 |
 | 606678 | zensurbehörde | — | — | 151083 |
 | 606679 | zensurbehörden | — | — | 254995 |
@@ -6723,7 +6723,7 @@
 | 606711 | zentiliter | — | — | 349251 |
 | 606712 | zentimenter | — | — | 524677 |
 | 606713 | zentimer | — | — | 597957 |
-| 606714 | zentimeter | — | — | 4543 |
+| 606714 | zentimeter | — | sentimeter | 4543 |
 | 606715 | zentimeterbereich | — | — | 575000 |
 | 606716 | zentimeterdick | — | — | 560230 |
 | 606717 | zentimeterdicke | — | — | 546090 |
@@ -6743,7 +6743,7 @@
 | 606731 | zentnerweise | — | — | 368042 |
 | 606732 | zentr | — | — | 149049 |
 | 606733 | zentra | — | — | 245133 |
-| 606734 | zentral | — | — | 5876 |
+| 606734 | zentral | — | sentral | 5876 |
 | 606735 | zentralabitur | — | — | 151084 |
 | 606736 | zentralabiturs | — | — | 511162 |
 | 606737 | zentralabteilung | — | — | 241986 |
@@ -6819,7 +6819,7 @@
 | 606807 | zentraldepot | — | — | 484970 |
 | 606808 | zentraldienst | — | — | 597960 |
 | 606809 | zentraldirektion | — | — | 258261 |
-| 606810 | zentrale | — | — | 2207 |
+| 606810 | zentrale | — | kantor pusat | 2207 |
 | 606811 | zentralebene | — | — | 497880 |
 | 606812 | zentraleinheit | — | — | 175496 |
 | 606813 | zentraleinkauf | — | — | 397978 |
@@ -7439,7 +7439,7 @@
 | 607427 | zernitz | — | — | 275688 |
 | 607428 | zernsdorf | — | — | 226553 |
 | 607429 | zernsee | — | — | 621847 |
-| 607430 | zero | — | — | 9276 |
+| 607430 | zero | — | nol | 9276 |
 | 607431 | zeroes | — | — | 318695 |
 | 607432 | zeros | — | — | 217524 |
 | 607433 | zerowaste | — | — | 377832 |
@@ -7678,7 +7678,7 @@
 | 607666 | zerstörbare | — | — | 382861 |
 | 607667 | zerstörbaren | — | — | 518035 |
 | 607668 | zerstöre | — | — | 32625 |
-| 607669 | zerstören | — | — | 3985 |
+| 607669 | zerstören | — | puing | 3985 |
 | 607670 | zerstörend | — | — | 166262 |
 | 607671 | zerstörende | — | — | 149054 |
 | 607672 | zerstörenden | — | — | 151087 |
@@ -7697,13 +7697,13 @@
 | 607685 | zerstörern | — | — | 146963 |
 | 607686 | zerstörers | — | — | 214630 |
 | 607687 | zerstörst | — | — | 81736 |
-| 607688 | zerstört | — | — | 1772 |
+| 607688 | zerstört | — | rusak | 1772 |
 | 607689 | zerstörte | — | — | 12359 |
 | 607690 | zerstörtem | — | — | 238830 |
 | 607691 | zerstörten | — | — | 12789 |
 | 607692 | zerstörter | — | — | 82988 |
 | 607693 | zerstörtes | — | — | 73626 |
-| 607694 | zerstörung | — | — | 4623 |
+| 607694 | zerstörung | — | penghancuran | 4623 |
 | 607695 | zerstörungen | — | — | 28764 |
 | 607696 | zerstörungs | — | — | 298378 |
 | 607697 | zerstörungsfrei | — | — | 265086 |
@@ -7858,7 +7858,7 @@
 | 607846 | zett | — | — | 98616 |
 | 607847 | zetta | — | — | 504315 |
 | 607848 | zettabyte | — | — | 340244 |
-| 607849 | zettel | — | — | 6222 |
+| 607849 | zettel | — | not | 6222 |
 | 607850 | zettel's | — | — | 387810 |
 | 607851 | zettelchen | — | — | 84212 |
 | 607852 | zettelkasten | — | — | 203487 |
@@ -7889,7 +7889,7 @@
 | 607877 | zeuchfeld | — | — | 504316 |
 | 607878 | zeuchs | — | — | 560240 |
 | 607879 | zeug | — | — | 2251 |
-| 607880 | zeuge | — | — | 5192 |
+| 607880 | zeuge | — | saksi | 5192 |
 | 607881 | zeugen | — | — | 2252 |
 | 607882 | zeugenangaben | — | — | 484979 |
 | 607883 | zeugenanhörung | — | — | 613292 |
@@ -8615,7 +8615,7 @@
 | 608603 | ziemke | — | — | 258267 |
 | 608604 | zieml | — | — | 419653 |
 | 608605 | ziemlic | — | — | 538730 |
-| 608606 | ziemlich | — | — | 544 |
+| 608606 | ziemlich | — | cantik | 544 |
 | 608607 | ziemliche | — | — | 20646 |
 | 608608 | ziemlichem | — | — | 272116 |
 | 608609 | ziemlichen | — | — | 37663 |
@@ -8771,7 +8771,7 @@
 | 608759 | ziga | — | — | 265091 |
 | 608760 | zigan | — | — | 567787 |
 | 608761 | zigarettchen | — | — | 387820 |
-| 608762 | zigarette | — | — | 7827 |
+| 608762 | zigarette | — | rokok | 7827 |
 | 608763 | zigaretten | — | — | 6106 |
 | 608764 | zigarettenanzünder | — | — | 149057 |
 | 608765 | zigarettenasche | — | — | 377845 |
@@ -9527,7 +9527,7 @@
 | 609515 | zirkumpolar | — | — | 511187 |
 | 609516 | zirkumpolaren | — | — | 531927 |
 | 609517 | zirkumzision | — | — | 211763 |
-| 609518 | zirkus | — | — | 9096 |
+| 609518 | zirkus | — | sirkus | 9096 |
 | 609519 | zirkusarena | — | — | 597986 |
 | 609520 | zirkusartist | — | — | 349276 |
 | 609521 | zirkusartisten | — | — | 226562 |
@@ -9861,7 +9861,7 @@
 | 609849 | zivilgouverneur | — | — | 497921 |
 | 609850 | zivilingenieur | — | — | 255022 |
 | 609851 | zivilingenieure | — | — | 582587 |
-| 609852 | zivilisation | — | — | 8771 |
+| 609852 | zivilisation | — | peradaban | 8771 |
 | 609853 | zivilisationen | — | — | 42672 |
 | 609854 | zivilisations | — | — | 286933 |
 | 609855 | zivilisationsbruch | — | — | 223543 |
@@ -11153,7 +11153,7 @@
 | 611141 | zuflüstern | — | — | 155335 |
 | 611142 | zuflüstert | — | — | 286948 |
 | 611143 | zuflüsterte | — | — | 372859 |
-| 611144 | zufolge | — | — | 3198 |
+| 611144 | zufolge | — | menurut | 3198 |
 | 611145 | zufolgen | — | — | 466438 |
 | 611146 | zufrie | — | — | 392921 |
 | 611147 | zufriede | — | — | 546138 |
@@ -11199,7 +11199,7 @@
 | 611187 | zufährt | — | — | 258281 |
 | 611188 | zufälle | — | — | 22456 |
 | 611189 | zufällen | — | — | 81747 |
-| 611190 | zufällig | — | — | 2450 |
+| 611190 | zufällig | — | acak | 2450 |
 | 611191 | zufällige | — | — | 18658 |
 | 611192 | zufälligem | — | — | 327082 |
 | 611193 | zufälligen | — | — | 19672 |
@@ -11405,7 +11405,7 @@
 | 611393 | zugehörigen | — | — | 12994 |
 | 611394 | zugehöriger | — | — | 72599 |
 | 611395 | zugehöriges | — | — | 149067 |
-| 611396 | zugehörigkeit | — | — | 9098 |
+| 611396 | zugehörigkeit | — | afiliasi | 9098 |
 | 611397 | zugehörigkeiten | — | — | 114003 |
 | 611398 | zugehörigkeitsgefühl | — | — | 135221 |
 | 611399 | zugehört | — | — | 18028 |
@@ -11772,7 +11772,7 @@
 | 611760 | zugreisende | — | — | 226571 |
 | 611761 | zugreisenden | — | — | 392925 |
 | 611762 | zugrichtung | — | — | 129615 |
-| 611763 | zugriff | — | — | 4818 |
+| 611763 | zugriff | — | akses | 4818 |
 | 611764 | zugriffe | — | — | 45380 |
 | 611765 | zugriffen | — | — | 100052 |
 | 611766 | zugriffs | — | — | 84216 |
@@ -11922,7 +11922,7 @@
 | 611910 | zuhauen | — | — | 232612 |
 | 611911 | zuhauf | — | — | 44049 |
 | 611912 | zuhaus | — | — | 66423 |
-| 611913 | zuhause | — | — | 1406 |
+| 611913 | zuhause | — | rumah | 1406 |
 | 611914 | zuhausebleiben | — | — | 419683 |
 | 611915 | zuhauses | — | — | 115652 |
 | 611916 | zuheizer | — | — | 613349 |
@@ -11945,7 +11945,7 @@
 | 611933 | zuhängen | — | — | 466444 |
 | 611934 | zuhör | — | — | 478630 |
 | 611935 | zuhöre | — | — | 82996 |
-| 611936 | zuhören | — | — | 6717 |
+| 611936 | zuhören | — | dengarkan | 6717 |
 | 611937 | zuhörend | — | — | 419684 |
 | 611938 | zuhörende | — | — | 261647 |
 | 611939 | zuhörenden | — | — | 157451 |
@@ -12181,7 +12181,7 @@
 | 612169 | zukönnen | — | — | 340281 |
 | 612170 | zukünfte | — | — | 209025 |
 | 612171 | zukünften | — | — | 524726 |
-| 612172 | zukünftig | — | — | 6968 |
+| 612172 | zukünftig | — | masa depan | 6968 |
 | 612173 | zukünftige | — | — | 6969 |
 | 612174 | zukünftigem | — | — | 151107 |
 | 612175 | zukünftigen | — | — | 6970 |
@@ -12291,7 +12291,7 @@
 | 612279 | zulernen | — | — | 153190 |
 | 612280 | zulesen | — | — | 268626 |
 | 612281 | zuleta | — | — | 546150 |
-| 612282 | zuletzt | — | — | 1097 |
+| 612282 | zuletzt | — | terakhir | 1097 |
 | 612283 | zuletzte | — | — | 511209 |
 | 612284 | zulfikar | — | — | 590403 |
 | 612285 | zulfiqar | — | — | 478632 |
@@ -12438,7 +12438,7 @@
 | 612426 | zune | — | — | 275718 |
 | 612427 | zunehme | — | — | 95864 |
 | 612428 | zunehmen | — | — | 12996 |
-| 612429 | zunehmend | — | — | 2854 |
+| 612429 | zunehmend | — | inkremental | 2854 |
 | 612430 | zunehmende | — | — | 8772 |
 | 612431 | zunehmendem | — | — | 21001 |
 | 612432 | zunehmenden | — | — | 9792 |
@@ -13732,7 +13732,7 @@
 | 613720 | zusammengestaucht | — | — | 214661 |
 | 613721 | zusammengesteckt | — | — | 135232 |
 | 613722 | zusammengesteckten | — | — | 575094 |
-| 613723 | zusammengestellt | — | — | 6718 |
+| 613723 | zusammengestellt | — | senyawa | 6718 |
 | 613724 | zusammengestellte | — | — | 46817 |
 | 613725 | zusammengestellten | — | — | 49118 |
 | 613726 | zusammengestellter | — | — | 255040 |
@@ -14490,7 +14490,7 @@
 | 614478 | zuschüttung | — | — | 318741 |
 | 614479 | zuse | — | — | 83001 |
 | 614480 | zusehe | — | — | 146977 |
-| 614481 | zusehen | — | — | 7379 |
+| 614481 | zusehen | — | menonton | 7379 |
 | 614482 | zusehend | — | — | 268637 |
 | 614483 | zusehende | — | — | 567842 |
 | 614484 | zusehenden | — | — | 403364 |
@@ -14714,7 +14714,7 @@
 | 614702 | zustupf | — | — | 582631 |
 | 614703 | zustände | — | — | 5979 |
 | 614704 | zuständen | — | — | 18660 |
-| 614705 | zuständig | — | — | 2925 |
+| 614705 | zuständig | — | kompeten | 2925 |
 | 614706 | zuständige | — | — | 7380 |
 | 614707 | zuständigem | — | — | 327106 |
 | 614708 | zuständigen | — | — | 4819 |
@@ -14747,7 +14747,7 @@
 | 614735 | zusätze | — | — | 31171 |
 | 614736 | zusätzen | — | — | 61667 |
 | 614737 | zusätzl | — | — | 211777 |
-| 614738 | zusätzlich | — | — | 1195 |
+| 614738 | zusätzlich | — | ekstra | 1195 |
 | 614739 | zusätzliche | — | — | 2497 |
 | 614740 | zusätzlichem | — | — | 46099 |
 | 614741 | zusätzlichen | — | — | 4718 |
@@ -14846,7 +14846,7 @@
 | 614834 | zuverdienstgrenzen | — | — | 491426 |
 | 614835 | zuverkaufen | — | — | 472687 |
 | 614836 | zuverl | — | — | 245183 |
-| 614837 | zuverlässig | — | — | 8120 |
+| 614837 | zuverlässig | — | setia | 8120 |
 | 614838 | zuverlässige | — | — | 17080 |
 | 614839 | zuverlässigem | — | — | 335873 |
 | 614840 | zuverlässigen | — | — | 24837 |
@@ -15135,7 +15135,7 @@
 | 615123 | zwahlen | — | — | 408682 |
 | 615124 | zwahr | — | — | 322926 |
 | 615125 | zwan | — | — | 211781 |
-| 615126 | zwang | — | — | 5524 |
+| 615126 | zwang | — | paksaan | 5524 |
 | 615127 | zwange | — | — | 425365 |
 | 615128 | zwangen | — | — | 25263 |
 | 615129 | zwanges | — | — | 180342 |
@@ -15325,7 +15325,7 @@
 | 615313 | zwangswirtschaft | — | — | 448366 |
 | 615314 | zwanni | — | — | 187888 |
 | 615315 | zwanzger | — | — | 425366 |
-| 615316 | zwanzig | — | — | 5001 |
+| 615316 | zwanzig | — | dua puluh | 5001 |
 | 615317 | zwanziger | — | — | 21002 |
 | 615318 | zwanzigerjahre | — | — | 211783 |
 | 615319 | zwanzigerjahren | — | — | 198195 |
@@ -15355,7 +15355,7 @@
 | 615343 | zway | — | — | 531982 |
 | 615344 | zwayer | — | — | 127743 |
 | 615345 | zwe | — | — | 94471 |
-| 615346 | zweck | — | — | 1887 |
+| 615346 | zweck | — | tujuan | 1887 |
 | 615347 | zweckbau | — | — | 157468 |
 | 615348 | zweckbauten | — | — | 198196 |
 | 615349 | zweckbestimmt | — | — | 478658 |
@@ -15375,7 +15375,7 @@
 | 615363 | zwecke | — | — | 3318 |
 | 615364 | zweckehe | — | — | 248356 |
 | 615365 | zweckel | — | — | 182790 |
-| 615366 | zwecken | — | — | 9622 |
+| 615366 | zwecken | — | paku payung | 9622 |
 | 615367 | zweckentfremden | — | — | 146984 |
 | 615368 | zweckentfremdet | — | — | 52235 |
 | 615369 | zweckentfremdete | — | — | 327110 |
@@ -15431,7 +15431,7 @@
 | 615419 | zweckrational | — | — | 598037 |
 | 615420 | zweckrationalen | — | — | 590447 |
 | 615421 | zweckrationalität | — | — | 392954 |
-| 615422 | zwecks | — | — | 9099 |
+| 615422 | zwecks | — | terhadap | 9099 |
 | 615423 | zwecksetzung | — | — | 290697 |
 | 615424 | zwecksetzungen | — | — | 460331 |
 | 615425 | zweckursache | — | — | 598038 |
@@ -15524,7 +15524,7 @@
 | 615512 | zweieinhalbtausend | — | — | 258303 |
 | 615513 | zweieinviertel | — | — | 414248 |
 | 615514 | zweien | — | — | 28296 |
-| 615515 | zweier | — | — | 3764 |
+| 615515 | zweier | — | dua | 3764 |
 | 615516 | zweierbeziehung | — | — | 187889 |
 | 615517 | zweierbeziehungen | — | — | 302400 |
 | 615518 | zweierbob | — | — | 109252 |
@@ -16748,10 +16748,10 @@
 | 616736 | zwischenwirten | — | — | 511254 |
 | 616737 | zwischenwände | — | — | 139049 |
 | 616738 | zwischenwänden | — | — | 322935 |
-| 616739 | zwischenzeit | — | — | 7829 |
+| 616739 | zwischenzeit | — | sementara | 7829 |
 | 616740 | zwischenzeiten | — | — | 151119 |
 | 616741 | zwischenzeitig | — | — | 203521 |
-| 616742 | zwischenzeitlich | — | — | 7381 |
+| 616742 | zwischenzeitlich | — | sementara | 7381 |
 | 616743 | zwischenzeitliche | — | — | 66438 |
 | 616744 | zwischenzeitlichem | — | — | 258311 |
 | 616745 | zwischenzeitlichen | — | — | 40660 |
@@ -16813,7 +16813,7 @@
 | 616801 | zwängte | — | — | 166296 |
 | 616802 | zwängten | — | — | 251671 |
 | 616803 | zwätzen | — | — | 286968 |
-| 616804 | zwölf | — | — | 1977 |
+| 616804 | zwölf | — | dua belas | 1977 |
 | 616805 | zwölfaxing | — | — | 310417 |
 | 616806 | zwölfe | — | — | 192925 |
 | 616807 | zwölfeinhalb | — | — | 209050 |
@@ -17542,7 +17542,7 @@
 | 617530 | ägir | — | — | 598066 |
 | 617531 | ägis | — | — | 454336 |
 | 617532 | ägypt | — | — | 248371 |
-| 617533 | ägypten | — | — | 4289 |
+| 617533 | ägypten | — | mesir | 4289 |
 | 617534 | ägyptenland | — | — | 368127 |
 | 617535 | ägyptenreise | — | — | 436792 |
 | 617536 | ägyptens | — | — | 20329 |
@@ -17629,7 +17629,7 @@
 | 617617 | älskar | — | — | 598067 |
 | 617618 | ält | — | — | 177976 |
 | 617619 | älte | — | — | 403391 |
-| 617620 | älter | — | — | 3072 |
+| 617620 | älter | — | lebih tua | 3072 |
 | 617621 | ältere | — | — | 2303 |
 | 617622 | älterem | — | — | 86651 |
 | 617623 | älteren | — | — | 2304 |
@@ -17639,7 +17639,7 @@
 | 617627 | ältern | — | — | 153209 |
 | 617628 | älterwerden | — | — | 58081 |
 | 617629 | älterwerdens | — | — | 203527 |
-| 617630 | älteste | — | — | 5194 |
+| 617630 | älteste | — | tetua | 5194 |
 | 617631 | ältestem | — | — | 141014 |
 | 617632 | ältesten | — | — | 4545 |
 | 617633 | ältestenkreis | — | — | 448398 |
@@ -17910,7 +17910,7 @@
 | 617898 | ärztezeitung | — | — | 265134 |
 | 617899 | ärztezentrum | — | — | 251672 |
 | 617900 | ärztezimmer | — | — | 478681 |
-| 617901 | ärztin | — | — | 8774 |
+| 617901 | ärztin | — | dokter | 8774 |
 | 617902 | ärztinnen | — | — | 40053 |
 | 617903 | ärztl | — | — | 203531 |
 | 617904 | ärztlich | — | — | 33683 |
@@ -18312,7 +18312,7 @@
 | 618300 | öffent | — | — | 159610 |
 | 618301 | öffentl | — | — | 56355 |
 | 618302 | öffentli | — | — | 294545 |
-| 618303 | öffentlich | — | — | 1588 |
+| 618303 | öffentlich | — | umum | 1588 |
 | 618304 | öffentliche | — | — | 1626 |
 | 618305 | öffentlichem | — | — | 25266 |
 | 618306 | öffentlichen | — | — | 956 |
@@ -18358,7 +18358,7 @@
 | 618346 | öffnet | — | — | 3535 |
 | 618347 | öffnete | — | — | 8468 |
 | 618348 | öffneten | — | — | 25267 |
-| 618349 | öffnung | — | — | 6455 |
+| 618349 | öffnung | — | mulut | 6455 |
 | 618350 | öffnungen | — | — | 21724 |
 | 618351 | öffnungs | — | — | 122403 |
 | 618352 | öffnungsdruck | — | — | 511270 |
@@ -18968,10 +18968,10 @@
 | 618956 | östermalm | — | — | 363356 |
 | 618957 | österr | — | — | 27396 |
 | 618958 | österrei | — | — | 382938 |
-| 618959 | österreich | — | — | 519 |
+| 618959 | österreich | — | austria | 519 |
 | 618960 | österreiche | — | — | 621999 |
 | 618961 | österreichen | — | — | 504416 |
-| 618962 | österreicher | — | — | 3691 |
+| 618962 | österreicher | — | austria | 3691 |
 | 618963 | österreicherin | — | — | 42008 |
 | 618964 | österreicherinnen | — | — | 52243 |
 | 618965 | österreichern | — | — | 29708 |
@@ -19184,7 +19184,7 @@
 | 619172 | überaktiven | — | — | 425405 |
 | 619173 | überaktivität | — | — | 294555 |
 | 619174 | überal | — | — | 220515 |
-| 619175 | überall | — | — | 728 |
+| 619175 | überall | — | di mana-mana | 728 |
 | 619176 | überalles | — | — | 408714 |
 | 619177 | überallher | — | — | 195538 |
 | 619178 | überallhin | — | — | 63498 |
@@ -19552,7 +19552,7 @@
 | 619540 | überfallartige | — | — | 283167 |
 | 619541 | überfallartigen | — | — | 261684 |
 | 619542 | überfalle | — | — | 149094 |
-| 619543 | überfallen | — | — | 7527 |
+| 619543 | überfallen | — | menginvasi | 7527 |
 | 619544 | überfallene | — | — | 306388 |
 | 619545 | überfallenen | — | — | 180360 |
 | 619546 | überfalles | — | — | 419747 |
@@ -19603,7 +19603,7 @@
 | 619591 | überflügelte | — | — | 155363 |
 | 619592 | überflügelten | — | — | 358636 |
 | 619593 | überflügen | — | — | 349360 |
-| 619594 | überflüssig | — | — | 7383 |
+| 619594 | überflüssig | — | gabut | 7383 |
 | 619595 | überflüssige | — | — | 26957 |
 | 619596 | überflüssigem | — | — | 245201 |
 | 619597 | überflüssigen | — | — | 33150 |
@@ -19690,7 +19690,7 @@
 | 619678 | überfüttert | — | — | 294558 |
 | 619679 | überfütterung | — | — | 349361 |
 | 619680 | übergab | — | — | 11533 |
-| 619681 | übergabe | — | — | 8614 |
+| 619681 | übergabe | — | serah terima | 8614 |
 | 619682 | übergaben | — | — | 40666 |
 | 619683 | übergabeort | — | — | 302426 |
 | 619684 | übergabeprotokoll | — | — | 198217 |
@@ -19704,7 +19704,7 @@
 | 619692 | übergabeverfahren | — | — | 613440 |
 | 619693 | übergabevertrag | — | — | 425412 |
 | 619694 | übergabezeremonie | — | — | 511286 |
-| 619695 | übergang | — | — | 4918 |
+| 619695 | übergang | — | gradasi | 4918 |
 | 619696 | übergange | — | — | 322951 |
 | 619697 | übergangen | — | — | 29203 |
 | 619698 | übergangene | — | — | 382942 |

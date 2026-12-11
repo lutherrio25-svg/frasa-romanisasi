@@ -90,7 +90,7 @@
 | 340078 | maxim | — | — | 16111 |
 | 340079 | maxim's | — | — | 365963 |
 | 340080 | maxima | — | — | 45098 |
-| 340081 | maximal | — | — | 2693 |
+| 340081 | maximal | — | maksimal | 2693 |
 | 340082 | maximalalter | — | — | 333912 |
 | 340083 | maximalanzahl | — | — | 445789 |
 | 340084 | maximalarbeitszeit | — | — | 406355 |
@@ -1004,7 +1004,7 @@
 | 340992 | mecum | — | — | 333917 |
 | 340993 | med | — | — | 7466 |
 | 340994 | meda | — | — | 160820 |
-| 340995 | medaille | — | — | 6667 |
+| 340995 | medaille | — | medali | 6667 |
 | 340996 | medaillen | — | — | 10094 |
 | 340997 | medaillenanwärter | — | — | 501611 |
 | 340998 | medaillenausbeute | — | — | 602300 |
@@ -1792,7 +1792,7 @@
 | 341780 | medizinbücher | — | — | 521821 |
 | 341781 | medizincheck | — | — | 84902 |
 | 341782 | medizincontrolling | — | — | 292834 |
-| 341783 | mediziner | — | — | 6403 |
+| 341783 | mediziner | — | dokter | 6403 |
 | 341784 | medizinerausbildung | — | — | 370773 |
 | 341785 | medizinerin | — | — | 73231 |
 | 341786 | medizinerinnen | — | — | 231294 |
@@ -2329,7 +2329,7 @@
 | 342317 | meherer | — | — | 618173 |
 | 342318 | meherere | — | — | 571876 |
 | 342319 | mehi | — | — | 501623 |
-| 342320 | mehl | — | — | 9556 |
+| 342320 | mehl | — | tepung | 9556 |
 | 342321 | mehlbeere | — | — | 361235 |
 | 342322 | mehlbeeren | — | — | 571877 |
 | 342323 | mehlberg | — | — | 609967 |
@@ -2455,7 +2455,7 @@
 | 342443 | mehrentheils | — | — | 618174 |
 | 342444 | mehrer | — | — | 41033 |
 | 342445 | mehrerau | — | — | 260163 |
-| 342446 | mehrere | — | — | 464 |
+| 342446 | mehrere | — | multipel | 464 |
 | 342447 | mehreren | — | — | 1151 |
 | 342448 | mehrerer | — | — | 5480 |
 | 342449 | mehreres | — | — | 231300 |
@@ -2533,7 +2533,7 @@
 | 342521 | mehrgängige | — | — | 469917 |
 | 342522 | mehrgängigen | — | — | 338349 |
 | 342523 | mehrgängiges | — | — | 308645 |
-| 342524 | mehrheit | — | — | 1547 |
+| 342524 | mehrheit | — | mayoritas | 1547 |
 | 342525 | mehrheiten | — | — | 20187 |
 | 342526 | mehrheitlich | — | — | 8553 |
 | 342527 | mehrheitliche | — | — | 132510 |
@@ -2953,7 +2953,7 @@
 | 342941 | meimers | — | — | 594751 |
 | 342942 | meimersdorf | — | — | 476036 |
 | 342943 | meimsheim | — | — | 508225 |
-| 342944 | mein | — | — | 114 |
+| 342944 | mein | — | saya | 114 |
 | 342945 | mein's | — | — | 36815 |
 | 342946 | meina | — | — | 194412 |
 | 342947 | meinardus | — | — | 225297 |
@@ -2981,7 +2981,7 @@
 | 342969 | meinel | — | — | 74302 |
 | 342970 | meinelt | — | — | 428453 |
 | 342971 | meinem | — | — | 315 |
-| 342972 | meinen | — | — | 267 |
+| 342972 | meinen | — | berarti | 267 |
 | 342973 | meinend | — | — | 602319 |
 | 342974 | meinenden | — | — | 508226 |
 | 342975 | meinens | — | — | 380737 |
@@ -3322,7 +3322,7 @@
 | 343310 | meistersaal | — | — | 445819 |
 | 343311 | meistersaison | — | — | 184214 |
 | 343312 | meistersang | — | — | 535904 |
-| 343313 | meisterschaft | — | — | 4332 |
+| 343313 | meisterschaft | — | kejuaraan | 4332 |
 | 343314 | meisterschaften | — | — | 8224 |
 | 343315 | meisterschafts | — | — | 83702 |
 | 343316 | meisterschaftsanwärter | — | — | 515090 |
@@ -3616,7 +3616,7 @@
 | 343604 | meldegänger | — | — | 312729 |
 | 343605 | meldeliste | — | — | 128816 |
 | 343606 | meldelisten | — | — | 347359 |
-| 343607 | melden | — | — | 1753 |
+| 343607 | melden | — | laporan | 1753 |
 | 343608 | meldende | — | — | 488565 |
 | 343609 | meldenden | — | — | 250244 |
 | 343610 | meldepflicht | — | — | 43073 |
@@ -3848,7 +3848,7 @@
 | 343836 | melodia | — | — | 256880 |
 | 343837 | melodic | — | — | 103927 |
 | 343838 | melodica | — | — | 240621 |
-| 343839 | melodie | — | — | 7037 |
+| 343839 | melodie | — | melodi | 7037 |
 | 343840 | melodiebildung | — | — | 434167 |
 | 343841 | melodiebögen | — | — | 267074 |
 | 343842 | melodieen | — | — | 618194 |
@@ -4497,7 +4497,7 @@
 | 344485 | menschenraubes | — | — | 528802 |
 | 344486 | menschenraubs | — | — | 557152 |
 | 344487 | menschenrecht | — | — | 25077 |
-| 344488 | menschenrechte | — | — | 4776 |
+| 344488 | menschenrechte | — | hak asasi manusia | 4776 |
 | 344489 | menschenrechten | — | — | 25916 |
 | 344490 | menschenrechtes | — | — | 557153 |
 | 344491 | menschenrechtler | — | — | 59510 |
@@ -4677,7 +4677,7 @@
 | 344665 | menschleben | — | — | 564551 |
 | 344666 | menschlein | — | — | 121667 |
 | 344667 | menschli | — | — | 316908 |
-| 344668 | menschlich | — | — | 7780 |
+| 344668 | menschlich | — | manusia | 7780 |
 | 344669 | menschliche | — | — | 3577 |
 | 344670 | menschlichem | — | — | 36817 |
 | 344671 | menschlichen | — | — | 3375 |
@@ -4686,7 +4686,7 @@
 | 344674 | menschlicheren | — | — | 329573 |
 | 344675 | menschlicheres | — | — | 411808 |
 | 344676 | menschliches | — | — | 12063 |
-| 344677 | menschlichkeit | — | — | 9203 |
+| 344677 | menschlichkeit | — | humanisme | 9203 |
 | 344678 | menschlichste | — | — | 225301 |
 | 344679 | menschlichsten | — | — | 370786 |
 | 344680 | menschlischen | — | — | 602337 |
@@ -5151,7 +5151,7 @@
 | 345139 | merkelsche | — | — | 361264 |
 | 345140 | merkelschen | — | — | 186774 |
 | 345141 | merkelt | — | — | 501647 |
-| 345142 | merken | — | — | 3048 |
+| 345142 | merken | — | markus | 3048 |
 | 345143 | merken's | — | — | 618205 |
 | 345144 | merkenbach | — | — | 463731 |
 | 345145 | merkende | — | — | 428475 |
@@ -5623,7 +5623,7 @@
 | 345611 | messelhausen | — | — | 587075 |
 | 345612 | messels | — | — | 579308 |
 | 345613 | messemer | — | — | 417324 |
-| 345614 | messen | — | — | 3880 |
+| 345614 | messen | — | ukur | 3880 |
 | 345615 | messend | — | — | 515109 |
 | 345616 | messende | — | — | 78916 |
 | 345617 | messenden | — | — | 76581 |
@@ -5651,7 +5651,7 @@
 | 345639 | messepremiere | — | — | 469951 |
 | 345640 | messeprogramm | — | — | 528815 |
 | 345641 | messepublikum | — | — | 618210 |
-| 345642 | messer | — | — | 2590 |
+| 345642 | messer | — | pisau | 2590 |
 | 345643 | messerangreifer | — | — | 476052 |
 | 345644 | messerangriff | — | — | 75379 |
 | 345645 | messerangriffe | — | — | 186778 |
@@ -5929,7 +5929,7 @@
 | 345917 | messuhr | — | — | 285296 |
 | 345918 | messuhren | — | — | 482202 |
 | 345919 | messumformer | — | — | 296763 |
-| 345920 | messung | — | — | 6530 |
+| 345920 | messung | — | ukur | 6530 |
 | 345921 | messungen | — | — | 9908 |
 | 345922 | messungenauigkeit | — | — | 508277 |
 | 345923 | messungenauigkeiten | — | — | 501659 |
@@ -6053,7 +6053,7 @@
 | 346041 | metalhead | — | — | 361267 |
 | 346042 | metalheads | — | — | 138271 |
 | 346043 | metalist | — | — | 246955 |
-| 346044 | metall | — | — | 4333 |
+| 346044 | metall | — | logam | 4333 |
 | 346045 | metalla | — | — | 587081 |
 | 346046 | metallabfälle | — | — | 550116 |
 | 346047 | metallanteil | — | — | 488584 |
@@ -7014,7 +7014,7 @@
 | 347002 | mexikanischen | — | — | 16113 |
 | 347003 | mexikanischer | — | — | 48794 |
 | 347004 | mexikanisches | — | — | 74307 |
-| 347005 | mexiko | — | — | 3806 |
+| 347005 | mexiko | — | meksiko | 3806 |
 | 347006 | mexikoplatz | — | — | 256897 |
 | 347007 | mexikos | — | — | 30459 |
 | 347008 | mexique | — | — | 422893 |
@@ -7693,12 +7693,12 @@
 | 347681 | mietbelastung | — | — | 361279 |
 | 347682 | mietbremse | — | — | 528849 |
 | 347683 | mietdauer | — | — | 167635 |
-| 347684 | miete | — | — | 3508 |
+| 347684 | miete | — | sewa | 3508 |
 | 347685 | mieteinheiten | — | — | 434210 |
 | 347686 | mieteinkünfte | — | — | 385694 |
 | 347687 | mieteinnahmen | — | — | 53536 |
 | 347688 | mietek | — | — | 495136 |
-| 347689 | mieten | — | — | 4259 |
+| 347689 | mieten | — | sewa | 4259 |
 | 347690 | mietende | — | — | 495137 |
 | 347691 | mietendeckel | — | — | 70063 |
 | 347692 | mietenpolitik | — | — | 535956 |
@@ -8108,7 +8108,7 @@
 | 348096 | mikat | — | — | 234447 |
 | 348097 | mikawa | — | — | 370811 |
 | 348098 | mikayla | — | — | 411844 |
-| 348099 | mike | — | — | 4034 |
+| 348099 | mike | — | mik | 4034 |
 | 348100 | mike's | — | — | 237563 |
 | 348101 | mikel | — | — | 100885 |
 | 348102 | miker | — | — | 602387 |
@@ -8406,7 +8406,7 @@
 | 348394 | milborn | — | — | 296781 |
 | 348395 | milbradt | — | — | 184241 |
 | 348396 | milburn | — | — | 304654 |
-| 348397 | milch | — | — | 2477 |
+| 348397 | milch | — | susu | 2477 |
 | 348398 | milchabsonderung | — | — | 422908 |
 | 348399 | milchallergie | — | — | 618249 |
 | 348400 | milchalternativen | — | — | 587117 |
@@ -9791,7 +9791,7 @@
 | 349779 | mindestlaufzeiten | — | — | 610077 |
 | 349780 | mindestleistung | — | — | 267114 |
 | 349781 | mindestleistungen | — | — | 488635 |
-| 349782 | mindestlohn | — | — | 6066 |
+| 349782 | mindestlohn | — | upah minimum | 6066 |
 | 349783 | mindestlohnes | — | — | 158686 |
 | 349784 | mindestlohngesetz | — | — | 179328 |
 | 349785 | mindestlohngesetzes | — | — | 440080 |
@@ -10245,7 +10245,7 @@
 | 350233 | minimize | — | — | 406441 |
 | 350234 | minimo | — | — | 390838 |
 | 350235 | minimoys | — | — | 304665 |
-| 350236 | minimum | — | — | 9381 |
+| 350236 | minimum | — | kuantum | 9381 |
 | 350237 | minimums | — | — | 240663 |
 | 350238 | minimundus | — | — | 366048 |
 | 350239 | minimus | — | — | 181713 |
@@ -10277,7 +10277,7 @@
 | 350265 | minispiel | — | — | 142147 |
 | 350266 | minispiele | — | — | 116622 |
 | 350267 | minispielen | — | — | 296792 |
-| 350268 | minister | — | — | 2184 |
+| 350268 | minister | — | menteri | 2184 |
 | 350269 | ministeramt | — | — | 87347 |
 | 350270 | ministeramtes | — | — | 602413 |
 | 350271 | ministeranklage | — | — | 321135 |
@@ -10328,7 +10328,7 @@
 | 350316 | ministerin | — | — | 12911 |
 | 350317 | ministerinnen | — | — | 96661 |
 | 350318 | ministerio | — | — | 134429 |
-| 350319 | ministerium | — | — | 4260 |
+| 350319 | ministerium | — | kementerian | 4260 |
 | 350320 | ministeriums | — | — | 11437 |
 | 350321 | ministeriumsmitarbeiter | — | — | 564632 |
 | 350322 | ministeriumssprecher | — | — | 213416 |
@@ -10555,7 +10555,7 @@
 | 350543 | minuetto | — | — | 528878 |
 | 350544 | minuit | — | — | 267119 |
 | 350545 | minunten | — | — | 521922 |
-| 350546 | minus | — | — | 5936 |
+| 350546 | minus | — | dikurangi | 5936 |
 | 350547 | minusbereich | — | — | 144105 |
 | 350548 | minusgeschäft | — | — | 176939 |
 | 350549 | minusgrade | — | — | 126978 |
@@ -11082,7 +11082,7 @@
 | 351070 | missbilligten | — | — | 267124 |
 | 351071 | missbilligung | — | — | 81261 |
 | 351072 | missbilligungen | — | — | 602420 |
-| 351073 | missbrauch | — | — | 5253 |
+| 351073 | missbrauch | — | penyalahgunaan | 5253 |
 | 351074 | missbrauche | — | — | 89940 |
 | 351075 | missbrauchen | — | — | 15849 |
 | 351076 | missbrauchende | — | — | 470019 |
@@ -11510,7 +11510,7 @@
 | 351498 | mitar | — | — | 333983 |
 | 351499 | mitarb | — | — | 58580 |
 | 351500 | mitarbei | — | — | 292900 |
-| 351501 | mitarbeit | — | — | 7916 |
+| 351501 | mitarbeit | — | kerja sama | 7916 |
 | 351502 | mitarbeite | — | — | 260221 |
 | 351503 | mitarbeiten | — | — | 28573 |
 | 351504 | mitarbeitende | — | — | 56826 |
@@ -12010,7 +12010,7 @@
 | 351998 | mitgleid | — | — | 602431 |
 | 351999 | mitgleider | — | — | 406459 |
 | 352000 | mitglie | — | — | 267130 |
-| 352001 | mitglied | — | — | 1209 |
+| 352001 | mitglied | — | anggota | 1209 |
 | 352002 | mitgliede | — | — | 202422 |
 | 352003 | mitglieder | — | — | 820 |
 | 352004 | mitgliederabstimmung | — | — | 440096 |
@@ -12094,7 +12094,7 @@
 | 352082 | mitgliedsbetriebe | — | — | 142152 |
 | 352083 | mitgliedsbetrieben | — | — | 222291 |
 | 352084 | mitgliedsbuch | — | — | 440097 |
-| 352085 | mitgliedschaft | — | — | 5147 |
+| 352085 | mitgliedschaft | — | keanggotaan | 5147 |
 | 352086 | mitgliedschaften | — | — | 43082 |
 | 352087 | mitgliedschaftlich | — | — | 482273 |
 | 352088 | mitgliedschafts | — | — | 508330 |
@@ -12558,7 +12558,7 @@
 | 352546 | mittach | — | — | 488658 |
 | 352547 | mittag | — | — | 3954 |
 | 352548 | mittage | — | — | 594866 |
-| 352549 | mittagessen | — | — | 5254 |
+| 352549 | mittagessen | — | makan siang | 5254 |
 | 352550 | mittagessens | — | — | 125229 |
 | 352551 | mittagpause | — | — | 587158 |
 | 352552 | mittags | — | — | 8555 |
@@ -12608,7 +12608,7 @@
 | 352596 | mittbach | — | — | 572003 |
 | 352597 | mittdreissiger | — | — | 169855 |
 | 352598 | mittdreissigerin | — | — | 417386 |
-| 352599 | mitte | — | — | 625 |
+| 352599 | mitte | — | pusat | 625 |
 | 352600 | mittegrossefehn | — | — | 338415 |
 | 352601 | mitteil | — | — | 618302 |
 | 352602 | mitteilbar | — | — | 495170 |
@@ -12638,7 +12638,7 @@
 | 352626 | mitteilungspflichten | — | — | 304681 |
 | 352627 | mitteilungszentrale | — | — | 417387 |
 | 352628 | mitteis | — | — | 312803 |
-| 352629 | mittel | — | — | 1180 |
+| 352629 | mittel | — | sumber daya | 1180 |
 | 352630 | mittelabfluss | — | — | 445876 |
 | 352631 | mittelabflüsse | — | — | 618303 |
 | 352632 | mittelabschnitt | — | — | 125230 |
@@ -12650,7 +12650,7 @@
 | 352638 | mittelalt | — | — | 300771 |
 | 352639 | mittelalte | — | — | 213428 |
 | 352640 | mittelalten | — | — | 150239 |
-| 352641 | mittelalter | — | — | 4035 |
+| 352641 | mittelalter | — | abad pertengahan | 4035 |
 | 352642 | mittelalterarchäologie | — | — | 463806 |
 | 352643 | mittelalterband | — | — | 618304 |
 | 352644 | mittelalterfest | — | — | 134437 |
@@ -13113,7 +13113,7 @@
 | 353101 | mittelrisalit | — | — | 216314 |
 | 353102 | mittelrisalits | — | — | 610108 |
 | 353103 | mittelrussland | — | — | 610109 |
-| 353104 | mittels | — | — | 2185 |
+| 353104 | mittels | — | kena | 2185 |
 | 353105 | mittelsaal | — | — | 508338 |
 | 353106 | mittelsachsen | — | — | 84929 |
 | 353107 | mittelsatz | — | — | 213433 |
@@ -13367,7 +13367,7 @@
 | 353355 | mittermayr | — | — | 300779 |
 | 353356 | mittermeier | — | — | 64076 |
 | 353357 | mittermüller | — | — | 417394 |
-| 353358 | mitternacht | — | — | 5832 |
+| 353358 | mitternacht | — | tengah malam | 5832 |
 | 353359 | mitternachts | — | — | 100902 |
 | 353360 | mitternachtsblau | — | — | 385746 |
 | 353361 | mitternachtseinlage | — | — | 521950 |
@@ -13414,7 +13414,7 @@
 | 353402 | mittiges | — | — | 557246 |
 | 353403 | mittl | — | — | 234466 |
 | 353404 | mittler | — | — | 27214 |
-| 353405 | mittlere | — | — | 4592 |
+| 353405 | mittlere | — | pertengahan | 4592 |
 | 353406 | mittlerem | — | — | 47998 |
 | 353407 | mittleren | — | — | 3175 |
 | 353408 | mittlerer | — | — | 12683 |
@@ -13461,7 +13461,7 @@
 | 353449 | mittweida | — | — | 63114 |
 | 353450 | mittweidaer | — | — | 434267 |
 | 353451 | mittwinter | — | — | 463813 |
-| 353452 | mittwoch | — | — | 1679 |
+| 353452 | mittwoch | — | hari rabu | 1679 |
 | 353453 | mittwochabend | — | — | 23883 |
 | 353454 | mittwochabends | — | — | 347439 |
 | 353455 | mittwochausgabe | — | — | 440105 |
@@ -14016,7 +14016,7 @@
 | 354004 | mobilisten | — | — | 270656 |
 | 354005 | mobilitaet | — | — | 356736 |
 | 354006 | mobility | — | — | 33477 |
-| 354007 | mobilität | — | — | 7195 |
+| 354007 | mobilität | — | mobilitas | 7195 |
 | 354008 | mobilitäten | — | — | 618328 |
 | 354009 | mobilitäts | — | — | 125235 |
 | 354010 | mobilitätsangebot | — | — | 422970 |
@@ -14756,7 +14756,7 @@
 | 354744 | modulsystem | — | — | 312815 |
 | 354745 | modulus | — | — | 281554 |
 | 354746 | modum | — | — | 250300 |
-| 354747 | modus | — | — | 4336 |
+| 354747 | modus | — | modus | 4336 |
 | 354748 | modusänderung | — | — | 610135 |
 | 354749 | mody | — | — | 347451 |
 | 354750 | modèle | — | — | 334008 |
@@ -14905,7 +14905,7 @@
 | 354893 | mohammad | — | — | 38637 |
 | 354894 | mohammadi | — | — | 285348 |
 | 354895 | mohammads | — | — | 536044 |
-| 354896 | mohammed | — | — | 9031 |
+| 354896 | mohammed | — | muhammad | 9031 |
 | 354897 | mohammedaner | — | — | 95281 |
 | 354898 | mohammedanern | — | — | 417411 |
 | 354899 | mohammedanische | — | — | 181728 |
@@ -15373,7 +15373,7 @@
 | 355361 | momboye | — | — | 610146 |
 | 355362 | mome | — | — | 375820 |
 | 355363 | momen | — | — | 352036 |
-| 355364 | moment | — | — | 614 |
+| 355364 | moment | — | saat | 614 |
 | 355365 | momentan | — | — | 2141 |
 | 355366 | momentane | — | — | 24666 |
 | 355367 | momentanem | — | — | 228319 |
@@ -15457,7 +15457,7 @@
 | 355445 | monarchfalter | — | — | 228320 |
 | 355446 | monarchia | — | — | 338440 |
 | 355447 | monarchianismus | — | — | 618352 |
-| 355448 | monarchie | — | — | 9911 |
+| 355448 | monarchie | — | monarki | 9911 |
 | 355449 | monarchien | — | — | 64080 |
 | 355450 | monarchin | — | — | 102415 |
 | 355451 | monarchisch | — | — | 231354 |
@@ -15498,7 +15498,7 @@
 | 355486 | monastischer | — | — | 370876 |
 | 355487 | monastisches | — | — | 557267 |
 | 355488 | monastère | — | — | 602469 |
-| 355489 | monat | — | — | 842 |
+| 355489 | monat | — | bulan | 842 |
 | 355490 | monate | — | — | 737 |
 | 355491 | monatelang | — | — | 13147 |
 | 355492 | monatelange | — | — | 65048 |
@@ -15515,7 +15515,7 @@
 | 355503 | monatiger | — | — | 98058 |
 | 355504 | monatiges | — | — | 148177 |
 | 355505 | monatl | — | — | 107032 |
-| 355506 | monatlich | — | — | 5148 |
+| 355506 | monatlich | — | bulanan | 5148 |
 | 355507 | monatliche | — | — | 13811 |
 | 355508 | monatlichem | — | — | 186820 |
 | 355509 | monatlichen | — | — | 12684 |
@@ -15883,7 +15883,7 @@
 | 355871 | moniert | — | — | 60397 |
 | 355872 | monierte | — | — | 91271 |
 | 355873 | monierten | — | — | 194458 |
-| 355874 | monika | — | — | 7917 |
+| 355874 | monika | — | monika | 7917 |
 | 355875 | monikas | — | — | 237594 |
 | 355876 | monilia | — | — | 508368 |
 | 355877 | moniliformis | — | — | 572040 |
@@ -16184,7 +16184,7 @@
 | 356172 | monsta | — | — | 370880 |
 | 356173 | monstab | — | — | 457764 |
 | 356174 | monstein | — | — | 440136 |
-| 356175 | monster | — | — | 4509 |
+| 356175 | monster | — | monster | 4509 |
 | 356176 | monstera | — | — | 256938 |
 | 356177 | monstercat | — | — | 422995 |
 | 356178 | monsterchen | — | — | 281564 |
@@ -16238,7 +16238,7 @@
 | 356226 | montafon | — | — | 64082 |
 | 356227 | montafoner | — | — | 205119 |
 | 356228 | montafons | — | — | 572045 |
-| 356229 | montag | — | — | 1112 |
+| 356229 | montag | — | senin | 1112 |
 | 356230 | montagabend | — | — | 23086 |
 | 356231 | montagabends | — | — | 347460 |
 | 356232 | montagausgabe | — | — | 528942 |
@@ -17001,7 +17001,7 @@
 | 356989 | morcles | — | — | 618379 |
 | 356990 | morcote | — | — | 352052 |
 | 356991 | morczinietz | — | — | 602487 |
-| 356992 | mord | — | — | 2382 |
+| 356992 | mord | — | pembunuhan | 2382 |
 | 356993 | mordabsicht | — | — | 270669 |
 | 356994 | mordabsichten | — | — | 380855 |
 | 356995 | mordaktion | — | — | 342934 |
@@ -17807,7 +17807,7 @@
 | 357795 | mosern | — | — | 191952 |
 | 357796 | mosers | — | — | 140247 |
 | 357797 | mosert | — | — | 285363 |
-| 357798 | moses | — | — | 9730 |
+| 357798 | moses | — | musa | 9730 |
 | 357799 | mosetter | — | — | 572064 |
 | 357800 | mosey | — | — | 579471 |
 | 357801 | mosfet | — | — | 179357 |
@@ -17991,10 +17991,10 @@
 | 357979 | motion | — | — | 16969 |
 | 357980 | motionen | — | — | 308752 |
 | 357981 | motions | — | — | 270677 |
-| 357982 | motiv | — | — | 3955 |
+| 357982 | motiv | — | tema | 3955 |
 | 357983 | motiva | — | — | 488715 |
 | 357984 | motivated | — | — | 411931 |
-| 357985 | motivation | — | — | 3735 |
+| 357985 | motivation | — | motivasi | 3735 |
 | 357986 | motivational | — | — | 334024 |
 | 357987 | motivationale | — | — | 267167 |
 | 357988 | motivationalen | — | — | 312829 |
@@ -18221,7 +18221,7 @@
 | 358209 | motorproblemen | — | — | 428581 |
 | 358210 | motorpsycho | — | — | 618396 |
 | 358211 | motorpumpe | — | — | 602506 |
-| 358212 | motorrad | — | — | 4682 |
+| 358212 | motorrad | — | sepeda motor | 4682 |
 | 358213 | motorradausstellung | — | — | 508391 |
 | 358214 | motorradbau | — | — | 463862 |
 | 358215 | motorradbekleidung | — | — | 385785 |
@@ -19655,7 +19655,7 @@
 | 359643 | munin | — | — | 216346 |
 | 359644 | munir | — | — | 150261 |
 | 359645 | munis | — | — | 380865 |
-| 359646 | munition | — | — | 7919 |
+| 359646 | munition | — | amunisi | 7919 |
 | 359647 | munitionen | — | — | 594949 |
 | 359648 | munitioniert | — | — | 587254 |
 | 359649 | munitions | — | — | 125252 |

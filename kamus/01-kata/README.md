@@ -13,7 +13,10 @@ mengelompokkan — **tanpa terjemahan** (arti baru di lapisan berikutnya).
 > peringkat frekuensi korpus asli · **maks 20.000 baris/file** · nomor lanjut, **tanpa potong**.
 > Format baris bank: `| № | Kata | Romanisasi | Arti | Frek |` — **Romanisasi** = output mesin
 > `../xx.py` (1.773.214 baris terisi; bahasa Latin murni = `—`/mode-latin) · **Arti** = padanan
-> Indonesia dari `../03-arti-dan-bukti/` (3.532 terisi, sisa `—` menyusul). Isi bank = kata + nama
+> Indonesia dari `../03-arti-dan-bukti/` (**14.262 terisi**: 3.532 padanan sah + **10.730 hasil
+> pengisian Tier-1 2026-12-11** (9.978 + 752 vi filter-F2) dari kandidat TUNGGAL kaikki — hanya bahasa ber-akurasi
+> kandidat-tunggal ≥80% (ru/de/zh/fr/ko/ja/hi), Frek ≤10.000; th/tl/vi/tr/ms/ar DITAHAN
+> (di bawah ambang; alat: `../kamus-terjemahan/isi_arti.py`), sisa `—` menyusul). Isi bank = kata + nama
 > + merek + toponim **tanpa pemisahan jenis** — label jenis kini tersedia di [`../04-tata-bahasa/label-<lang>.json`](../04-tata-bahasa/) (283.636 token berlabel).
 
 | File | Isi |

@@ -286,7 +286,7 @@
 | 620274 | überlegenswert | — | — | 192939 |
 | 620275 | überlegs | — | — | 192940 |
 | 620276 | überlegst | — | — | 43403 |
-| 620277 | überlegt | — | — | 3537 |
+| 620277 | überlegt | — | sengaja | 3537 |
 | 620278 | überlegte | — | — | 23672 |
 | 620279 | überlegtem | — | — | 408723 |
 | 620280 | überlegten | — | — | 49948 |
@@ -621,8 +621,8 @@
 | 620609 | überrannten | — | — | 170842 |
 | 620610 | überrasch | — | — | 151126 |
 | 620611 | überrasche | — | — | 86655 |
-| 620612 | überraschen | — | — | 6225 |
-| 620613 | überraschend | — | — | 3404 |
+| 620612 | überraschen | — | mengejutkan | 6225 |
+| 620613 | überraschend | — | kejutan | 3404 |
 | 620614 | überraschende | — | — | 15440 |
 | 620615 | überraschendem | — | — | 164050 |
 | 620616 | überraschenden | — | — | 20334 |
@@ -637,7 +637,7 @@
 | 620625 | überraschten | — | — | 48338 |
 | 620626 | überraschter | — | — | 101551 |
 | 620627 | überraschtes | — | — | 226615 |
-| 620628 | überraschung | — | — | 2926 |
+| 620628 | überraschung | — | kejutan | 2926 |
 | 620629 | überraschungen | — | — | 9280 |
 | 620630 | überraschungs | — | — | 61680 |
 | 620631 | überraschungsaktion | — | — | 622020 |
@@ -833,7 +833,7 @@
 | 620821 | überschreibung | — | — | 206260 |
 | 620822 | überschreibungen | — | — | 466511 |
 | 620823 | überschreite | — | — | 77095 |
-| 620824 | überschreiten | — | — | 9281 |
+| 620824 | überschreiten | — | melampaui | 9281 |
 | 620825 | überschreitend | — | — | 310433 |
 | 620826 | überschreitende | — | — | 217591 |
 | 620827 | überschreitenden | — | — | 217592 |
@@ -847,7 +847,7 @@
 | 620835 | überschrieben | — | — | 24446 |
 | 620836 | überschriebene | — | — | 275762 |
 | 620837 | überschriebenen | — | — | 238909 |
-| 620838 | überschrift | — | — | 8470 |
+| 620838 | überschrift | — | sari berita | 8470 |
 | 620839 | überschriften | — | — | 23263 |
 | 620840 | überschritt | — | — | 40668 |
 | 620841 | überschritten | — | — | 6107 |
@@ -1289,7 +1289,7 @@
 | 621277 | übertragenes | — | — | 286995 |
 | 621278 | übertrager | — | — | 217597 |
 | 621279 | übertragt | — | — | 168622 |
-| 621280 | übertragung | — | — | 4460 |
+| 621280 | übertragung | — | siaran | 4460 |
 | 621281 | übertragungen | — | — | 22078 |
 | 621282 | übertragungs | — | — | 141024 |
 | 621283 | übertragungsanlage | — | — | 466516 |
@@ -1572,7 +1572,7 @@
 | 621560 | überwesen | — | — | 518175 |
 | 621561 | überwiege | — | — | 192946 |
 | 621562 | überwiegen | — | — | 15700 |
-| 621563 | überwiegend | — | — | 3075 |
+| 621563 | überwiegend | — | sebagian besar | 3075 |
 | 621564 | überwiegende | — | — | 14673 |
 | 621565 | überwiegendem | — | — | 235866 |
 | 621566 | überwiegenden | — | — | 22466 |
@@ -1587,7 +1587,7 @@
 | 621575 | überwindbare | — | — | 387909 |
 | 621576 | überwindbaren | — | — | 498034 |
 | 621577 | überwinde | — | — | 87931 |
-| 621578 | überwinden | — | — | 5981 |
+| 621578 | überwinden | — | mengatasi | 5981 |
 | 621579 | überwindende | — | — | 177990 |
 | 621580 | überwindenden | — | — | 192947 |
 | 621581 | überwindendes | — | — | 372931 |
@@ -1776,7 +1776,7 @@
 | 621764 | üblicher | — | — | 31645 |
 | 621765 | üblichere | — | — | 372934 |
 | 621766 | üblicheren | — | — | 485107 |
-| 621767 | üblicherweise | — | — | 6972 |
+| 621767 | üblicherweise | — | biasanya | 6972 |
 | 621768 | übliches | — | — | 54676 |
 | 621769 | üblichkeit | — | — | 436827 |
 | 621770 | üblichkeiten | — | — | 598116 |
@@ -1796,7 +1796,7 @@
 | 621784 | übrigen | — | — | 2116 |
 | 621785 | übrigend | — | — | 546244 |
 | 621786 | übrigends | — | — | 70532 |
-| 621787 | übrigens | — | — | 701 |
+| 621787 | übrigens | — | ngomong ngomong | 701 |
 | 621788 | übriger | — | — | 265155 |
 | 621789 | übriges | — | — | 29207 |
 | 621790 | übriggeblieben | — | — | 61683 |

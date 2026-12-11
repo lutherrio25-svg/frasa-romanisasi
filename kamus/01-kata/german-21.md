@@ -545,7 +545,7 @@
 | 400533 | pferch | — | — | 163291 |
 | 400534 | pferche | — | — | 406882 |
 | 400535 | pferchen | — | — | 216532 |
-| 400536 | pferd | — | — | 2977 |
+| 400536 | pferd | — | kuda | 2977 |
 | 400537 | pferdchen | — | — | 65128 |
 | 400538 | pferde | — | — | 3112 |
 | 400539 | pferdeanhänger | — | — | 184445 |
@@ -862,8 +862,8 @@
 | 400850 | pflanzbar | — | — | 595482 |
 | 400851 | pflanzbeet | — | — | 412357 |
 | 400852 | pflanzbeete | — | — | 565265 |
-| 400853 | pflanze | — | — | 5376 |
-| 400854 | pflanzen | — | — | 2102 |
+| 400853 | pflanze | — | tumbuhan | 5376 |
+| 400854 | pflanzen | — | tanam | 2102 |
 | 400855 | pflanzenanatomie | — | — | 396283 |
 | 400856 | pflanzenanbau | — | — | 412358 |
 | 400857 | pflanzenart | — | — | 85017 |
@@ -1262,7 +1262,7 @@
 | 401250 | pflegemodelle | — | — | 603051 |
 | 401251 | pflegemutter | — | — | 80194 |
 | 401252 | pflegemütter | — | — | 595489 |
-| 401253 | pflegen | — | — | 5723 |
+| 401253 | pflegen | — | merawat | 5723 |
 | 401254 | pflegend | — | — | 257160 |
 | 401255 | pflegende | — | — | 40448 |
 | 401256 | pflegenden | — | — | 39230 |
@@ -1408,7 +1408,7 @@
 | 401396 | pflegtest | — | — | 619014 |
 | 401397 | pfleiderer | — | — | 87455 |
 | 401398 | pflich | — | — | 565267 |
-| 401399 | pflicht | — | — | 2245 |
+| 401399 | pflicht | — | tanggung jawab | 2245 |
 | 401400 | pflichtabgabe | — | — | 476589 |
 | 401401 | pflichtangaben | — | — | 250545 |
 | 401402 | pflichtangebot | — | — | 281839 |
@@ -2020,7 +2020,7 @@
 | 402008 | pharyngis | — | — | 423417 |
 | 402009 | pharyngitis | — | — | 297126 |
 | 402010 | pharynx | — | — | 184452 |
-| 402011 | phase | — | — | 2334 |
+| 402011 | phase | — | fase | 2334 |
 | 402012 | phased | — | — | 309060 |
 | 402013 | phaselis | — | — | 502233 |
 | 402014 | phasen | — | — | 6924 |
@@ -2196,7 +2196,7 @@
 | 402184 | philip | — | — | 7787 |
 | 402185 | philipe | — | — | 257164 |
 | 402186 | philipon | — | — | 595500 |
-| 402187 | philipp | — | — | 2532 |
+| 402187 | philipp | — | filipus | 2532 |
 | 402188 | philippa | — | — | 75479 |
 | 402189 | philippe | — | — | 12697 |
 | 402190 | philippen | — | — | 371224 |
@@ -2210,7 +2210,7 @@
 | 402198 | philippin | — | — | 417826 |
 | 402199 | philippina | — | — | 352414 |
 | 402200 | philippine | — | — | 98157 |
-| 402201 | philippinen | — | — | 9572 |
+| 402201 | philippinen | — | filipina | 9572 |
 | 402202 | philippinenburg | — | — | 580039 |
 | 402203 | philippinenhof | — | — | 529525 |
 | 402204 | philippiner | — | — | 163302 |
@@ -2767,7 +2767,7 @@
 | 402755 | physics | — | — | 57779 |
 | 402756 | physicum | — | — | 543640 |
 | 402757 | physicus | — | — | 253876 |
-| 402758 | physik | — | — | 3663 |
+| 402758 | physik | — | fisika | 3663 |
 | 402759 | physika | — | — | 508901 |
 | 402760 | physikal | — | — | 357079 |
 | 402761 | physikalisch | — | — | 20218 |
@@ -2878,7 +2878,7 @@
 | 402866 | phänologische | — | — | 357080 |
 | 402867 | phänologischen | — | — | 386170 |
 | 402868 | phänome | — | — | 470556 |
-| 402869 | phänomen | — | — | 4692 |
+| 402869 | phänomen | — | fenomena | 4692 |
 | 402870 | phänomena | — | — | 587838 |
 | 402871 | phänomenal | — | — | 36291 |
 | 402872 | phänomenale | — | — | 80197 |
@@ -3803,7 +3803,7 @@
 | 403791 | piltz | — | — | 172385 |
 | 403792 | pilum | — | — | 270943 |
 | 403793 | pilus | — | — | 550781 |
-| 403794 | pilz | — | — | 9739 |
+| 403794 | pilz | — | jamur | 9739 |
 | 403795 | pilzart | — | — | 216559 |
 | 403796 | pilzarten | — | — | 123622 |
 | 403797 | pilzbefall | — | — | 98160 |
@@ -4932,7 +4932,7 @@
 | 404920 | plait | — | — | 285664 |
 | 404921 | plak | — | — | 361740 |
 | 404922 | plaka | — | — | 267444 |
-| 404923 | plakat | — | — | 8067 |
+| 404923 | plakat | — | plakat | 8067 |
 | 404924 | plakataktion | — | — | 138443 |
 | 404925 | plakataktionen | — | — | 476624 |
 | 404926 | plakatausstellung | — | — | 357103 |
@@ -5019,7 +5019,7 @@
 | 405007 | planckstrasse | — | — | 482871 |
 | 405008 | plancus | — | — | 274493 |
 | 405009 | plandaten | — | — | 396320 |
-| 405010 | plane | — | — | 8865 |
+| 405010 | plane | — | terpal | 8865 |
 | 405011 | planegg | — | — | 76688 |
 | 405012 | planegger | — | — | 305007 |
 | 405013 | planen | — | — | 3516 |
@@ -5713,7 +5713,7 @@
 | 405701 | platschen | — | — | 205321 |
 | 405702 | platscher | — | — | 317349 |
 | 405703 | platscht | — | — | 412400 |
-| 405704 | platt | — | — | 8562 |
+| 405704 | platt | — | kempes | 8562 |
 | 405705 | platta | — | — | 334346 |
 | 405706 | plattdeutsch | — | — | 41096 |
 | 405707 | plattdeutsche | — | — | 63189 |
@@ -6897,7 +6897,7 @@
 | 406885 | podbielski | — | — | 270962 |
 | 406886 | podbielskiallee | — | — | 587890 |
 | 406887 | podbielskistrasse | — | — | 434807 |
-| 406888 | podcast | — | — | 6072 |
+| 406888 | podcast | — | siniar | 6072 |
 | 406889 | podcasten | — | — | 347856 |
 | 406890 | podcaster | — | — | 107152 |
 | 406891 | podcasterin | — | — | 391299 |
@@ -7224,7 +7224,7 @@
 | 407212 | poivre | — | — | 361754 |
 | 407213 | pok | — | — | 144268 |
 | 407214 | poka | — | — | 309104 |
-| 407215 | pokal | — | — | 4039 |
+| 407215 | pokal | — | cangkir | 4039 |
 | 407216 | pokalabend | — | — | 347858 |
 | 407217 | pokalaus | — | — | 240958 |
 | 407218 | pokalbegegnung | — | — | 391303 |
@@ -7332,7 +7332,7 @@
 | 407320 | pokémons | — | — | 281871 |
 | 407321 | pokéstop | — | — | 508946 |
 | 407322 | pokéstops | — | — | 423464 |
-| 407323 | pol | — | — | 5603 |
+| 407323 | pol | — | kutub | 5603 |
 | 407324 | pola | — | — | 68068 |
 | 407325 | polabischen | — | — | 603114 |
 | 407326 | polacca | — | — | 610814 |
@@ -7447,7 +7447,7 @@
 | 407435 | polders | — | — | 334358 |
 | 407436 | poldi | — | — | 46582 |
 | 407437 | poldis | — | — | 470607 |
-| 407438 | pole | — | — | 8717 |
+| 407438 | pole | — | polandia | 8717 |
 | 407439 | poledance | — | — | 285683 |
 | 407440 | polei | — | — | 543685 |
 | 407441 | poleis | — | — | 165528 |
@@ -7468,7 +7468,7 @@
 | 407456 | polemon | — | — | 278100 |
 | 407457 | polemonium | — | — | 361758 |
 | 407458 | polemos | — | — | 619106 |
-| 407459 | polen | — | — | 1580 |
+| 407459 | polen | — | polandia | 1580 |
 | 407460 | polenböller | — | — | 202675 |
 | 407461 | polenfeldzug | — | — | 197308 |
 | 407462 | polenmarkt | — | — | 321520 |
@@ -7748,7 +7748,7 @@
 | 407736 | polivka | — | — | 343328 |
 | 407737 | poliz | — | — | 429024 |
 | 407738 | polize | — | — | 305024 |
-| 407739 | polizei | — | — | 341 |
+| 407739 | polizei | — | polisi | 341 |
 | 407740 | polizeiabschnitt | — | — | 610822 |
 | 407741 | polizeiabsperrung | — | — | 177176 |
 | 407742 | polizeiabsperrungen | — | — | 423471 |
@@ -8093,7 +8093,7 @@
 | 408081 | polizey | — | — | 293255 |
 | 408082 | polizia | — | — | 202676 |
 | 408083 | poliziano | — | — | 313155 |
-| 408084 | polizist | — | — | 3812 |
+| 408084 | polizist | — | polisi | 3812 |
 | 408085 | polizisten | — | — | 1646 |
 | 408086 | polizistenmord | — | — | 138448 |
 | 408087 | polizistenmorde | — | — | 580111 |
@@ -8905,7 +8905,7 @@
 | 408893 | pooja | — | — | 270973 |
 | 408894 | pook | — | — | 263948 |
 | 408895 | pookie | — | — | 495766 |
-| 408896 | pool | — | — | 5265 |
+| 408896 | pool | — | kolam renang | 5265 |
 | 408897 | poolanlage | — | — | 557953 |
 | 408898 | poolbar | — | — | 338810 |
 | 408899 | poolbereich | — | — | 321533 |
@@ -9258,7 +9258,7 @@
 | 409246 | pornic | — | — | 557955 |
 | 409247 | pornichet | — | — | 603144 |
 | 409248 | pornme | — | — | 515822 |
-| 409249 | porno | — | — | 3960 |
+| 409249 | porno | — | porno | 3960 |
 | 409250 | pornobalken | — | — | 366505 |
 | 409251 | pornobilder | — | — | 213702 |
 | 409252 | pornobranche | — | — | 197316 |
@@ -9384,7 +9384,7 @@
 | 409372 | portagen | — | — | 565377 |
 | 409373 | portail | — | — | 522554 |
 | 409374 | portait | — | — | 595583 |
-| 409375 | portal | — | — | 3665 |
+| 409375 | portal | — | portal | 3665 |
 | 409376 | portalbau | — | — | 550852 |
 | 409377 | portalbetreiber | — | — | 376265 |
 | 409378 | portale | — | — | 17939 |
@@ -9529,7 +9529,7 @@
 | 409517 | portrat | — | — | 334375 |
 | 409518 | portrayal | — | — | 580134 |
 | 409519 | portrayed | — | — | 557961 |
-| 409520 | porträt | — | — | 8412 |
+| 409520 | porträt | — | potret | 8412 |
 | 409521 | porträtaufnahme | — | — | 619133 |
 | 409522 | porträtaufnahmen | — | — | 216597 |
 | 409523 | porträtbild | — | — | 338816 |
@@ -9573,7 +9573,7 @@
 | 409561 | portug | — | — | 172401 |
 | 409562 | portugais | — | — | 508973 |
 | 409563 | portugaise | — | — | 470628 |
-| 409564 | portugal | — | — | 4429 |
+| 409564 | portugal | — | portugal | 4429 |
 | 409565 | portugalete | — | — | 391318 |
 | 409566 | portugall | — | — | 347879 |
 | 409567 | portugalow | — | — | 522557 |
@@ -9755,7 +9755,7 @@
 | 409743 | positi | — | — | 285696 |
 | 409744 | positif | — | — | 338818 |
 | 409745 | positio | — | — | 244111 |
-| 409746 | position | — | — | 1183 |
+| 409746 | position | — | tempat | 1183 |
 | 409747 | positional | — | — | 406958 |
 | 409748 | positionell | — | — | 423486 |
 | 409749 | positionelle | — | — | 434838 |
@@ -10010,7 +10010,7 @@
 | 409998 | postenschacher | — | — | 208126 |
 | 409999 | postenvergabe | — | — | 434839 |
 | 410000 | posteo | — | — | 130855 |
-| 410001 | poster | — | — | 8563 |
+| 410001 | poster | — | poster | 8563 |
 | 410002 | posterausstellung | — | — | 396366 |
 | 410003 | posterboy | — | — | 293265 |
 | 410004 | posterbuch | — | — | 381271 |
@@ -10405,7 +10405,7 @@
 | 410393 | potenteste | — | — | 550864 |
 | 410394 | potentesten | — | — | 458313 |
 | 410395 | potentia | — | — | 253918 |
-| 410396 | potential | — | — | 7050 |
+| 410396 | potential | — | potensi | 7050 |
 | 410397 | potentialanalyse | — | — | 381275 |
 | 410398 | potentialausgleich | — | — | 357150 |
 | 410399 | potentialdifferenz | — | — | 231657 |
@@ -10921,7 +10921,7 @@
 | 410909 | praetur | — | — | 587938 |
 | 410910 | praevention | — | — | 572734 |
 | 410911 | praevia | — | — | 274529 |
-| 410912 | prag | — | — | 5070 |
+| 410912 | prag | — | praha | 5070 |
 | 410913 | praga | — | — | 172410 |
 | 410914 | pragae | — | — | 515843 |
 | 410915 | pragal | — | — | 565396 |
@@ -11013,7 +11013,7 @@
 | 411001 | praktikerinnen | — | — | 366515 |
 | 411002 | praktikern | — | — | 98178 |
 | 411003 | praktikers | — | — | 381281 |
-| 411004 | praktikum | — | — | 6542 |
+| 411004 | praktikum | — | praktikum | 6542 |
 | 411005 | praktikums | — | — | 52807 |
 | 411006 | praktikumsbericht | — | — | 386246 |
 | 411007 | praktikumsbetrieb | — | — | 529637 |
@@ -11027,7 +11027,7 @@
 | 411015 | praktikumstag | — | — | 289465 |
 | 411016 | praktikumszeit | — | — | 391336 |
 | 411017 | praktis | — | — | 595601 |
-| 411018 | praktisch | — | — | 1968 |
+| 411018 | praktisch | — | praktis | 1968 |
 | 411019 | praktische | — | — | 4264 |
 | 411020 | praktischem | — | — | 71239 |
 | 411021 | praktischen | — | — | 5493 |
@@ -11540,7 +11540,7 @@
 | 411528 | preiner | — | — | 401670 |
 | 411529 | preinfalk | — | — | 386254 |
 | 411530 | preining | — | — | 253925 |
-| 411531 | preis | — | — | 571 |
+| 411531 | preis | — | harga | 571 |
 | 411532 | preisabschlag | — | — | 222571 |
 | 411533 | preisabschläge | — | — | 458322 |
 | 411534 | preisabschlägen | — | — | 470648 |
@@ -11621,7 +11621,7 @@
 | 411609 | preiselbeermarmelade | — | — | 543741 |
 | 411610 | preisempfehlung | — | — | 167853 |
 | 411611 | preisempfehlungen | — | — | 313180 |
-| 411612 | preisen | — | — | 4789 |
+| 411612 | preisen | — | pujian | 4789 |
 | 411613 | preisend | — | — | 470650 |
 | 411614 | preisendanz | — | — | 289467 |
 | 411615 | preisende | — | — | 580164 |
@@ -11996,7 +11996,7 @@
 | 411984 | premieres | — | — | 489309 |
 | 411985 | premierleutnant | — | — | 343361 |
 | 411986 | premierlieutenant | — | — | 476712 |
-| 411987 | premierminister | — | — | 8866 |
+| 411987 | premierminister | — | perdana menteri | 8866 |
 | 411988 | premierministerin | — | — | 37478 |
 | 411989 | premierministern | — | — | 366522 |
 | 411990 | premierministers | — | — | 47315 |
@@ -12006,7 +12006,7 @@
 | 411994 | premio | — | — | 81361 |
 | 411995 | premise | — | — | 165544 |
 | 411996 | premises | — | — | 260552 |
-| 411997 | premium | — | — | 5266 |
+| 411997 | premium | — | premi | 5266 |
 | 411998 | premiumaccount | — | — | 543748 |
 | 411999 | premiumanbieter | — | — | 489310 |
 | 412000 | premiumbereich | — | — | 330042 |
@@ -12286,7 +12286,7 @@
 | 412274 | pressemeldung | — | — | 31477 |
 | 412275 | pressemeldungen | — | — | 48074 |
 | 412276 | pressemeute | — | — | 297201 |
-| 412277 | pressemitteilung | — | — | 5604 |
+| 412277 | pressemitteilung | — | siaran | 5604 |
 | 412278 | pressemitteilungen | — | — | 25537 |
 | 412279 | pressemittelung | — | — | 619182 |
 | 412280 | pressen | — | — | 15882 |
@@ -12521,7 +12521,7 @@
 | 412509 | preuss | — | — | 18909 |
 | 412510 | preussag | — | — | 202692 |
 | 412511 | preusse | — | — | 43843 |
-| 412512 | preussen | — | — | 3445 |
+| 412512 | preussen | — | prusia | 3445 |
 | 412513 | preussenelektra | — | — | 338844 |
 | 412514 | preussenhafen | — | — | 572749 |
 | 412515 | preussenkönig | — | — | 154639 |
@@ -12768,7 +12768,7 @@
 | 412756 | prillwitz | — | — | 240984 |
 | 412757 | prilly | — | — | 423518 |
 | 412758 | prim | — | — | 58666 |
-| 412759 | prima | — | — | 4693 |
+| 412759 | prima | — | besar | 4693 |
 | 412760 | primaballerina | — | — | 140419 |
 | 412761 | primacom | — | — | 334412 |
 | 412762 | primacy | — | — | 352504 |
@@ -12890,7 +12890,7 @@
 | 412878 | primus | — | — | 25123 |
 | 412879 | primzahl | — | — | 71244 |
 | 412880 | primzahlen | — | — | 56061 |
-| 412881 | primär | — | — | 6182 |
+| 412881 | primär | — | pokok | 6182 |
 | 412882 | primärbedarf | — | — | 565423 |
 | 412883 | primärbehandlung | — | — | 619191 |
 | 412884 | primärdaten | — | — | 285716 |
@@ -13038,7 +13038,7 @@
 | 413026 | printwerbung | — | — | 317407 |
 | 413027 | printz | — | — | 189627 |
 | 413028 | printzen | — | — | 301158 |
-| 413029 | prinz | — | — | 2900 |
+| 413029 | prinz | — | pangeran | 2900 |
 | 413030 | prinzbach | — | — | 267499 |
 | 413031 | prinzchen | — | — | 330054 |
 | 413032 | prinze | — | — | 210868 |
@@ -13077,7 +13077,7 @@
 | 413065 | prinzi | — | — | 610899 |
 | 413066 | prinzing | — | — | 253933 |
 | 413067 | prinzinger | — | — | 305052 |
-| 413068 | prinzip | — | — | 1917 |
+| 413068 | prinzip | — | prinsip | 1917 |
 | 413069 | prinzipal | — | — | 82588 |
 | 413070 | prinzipale | — | — | 338847 |
 | 413071 | prinzipalen | — | — | 565428 |
@@ -13151,7 +13151,7 @@
 | 413139 | prioritär | — | — | 152514 |
 | 413140 | prioritäre | — | — | 225642 |
 | 413141 | prioritären | — | — | 228575 |
-| 413142 | priorität | — | — | 7473 |
+| 413142 | priorität | — | prioritas | 7473 |
 | 413143 | prioritäten | — | — | 12084 |
 | 413144 | prioritätenliste | — | — | 74406 |
 | 413145 | prioritätensetzung | — | — | 95411 |
@@ -13889,7 +13889,7 @@
 | 413877 | probier | — | — | 12085 |
 | 413878 | probier's | — | — | 53609 |
 | 413879 | probiere | — | — | 16137 |
-| 413880 | probieren | — | — | 3740 |
+| 413880 | probieren | — | mencicipi | 3740 |
 | 413881 | probieren's | — | — | 285720 |
 | 413882 | probierens | — | — | 429074 |
 | 413883 | probierer | — | — | 509024 |
@@ -13915,7 +13915,7 @@
 | 413903 | probl | — | — | 210877 |
 | 413904 | proble | — | — | 244128 |
 | 413905 | probleem | — | — | 565438 |
-| 413906 | problem | — | — | 359 |
+| 413906 | problem | — | masalah | 359 |
 | 413907 | problema | — | — | 113475 |
 | 413908 | problemabfälle | — | — | 558008 |
 | 413909 | problemanalyse | — | — | 142346 |
@@ -15404,7 +15404,7 @@
 | 415392 | projectors | — | — | 603225 |
 | 415393 | projects | — | — | 46590 |
 | 415394 | projek | — | — | 343380 |
-| 415395 | projekt | — | — | 893 |
+| 415395 | projekt | — | proyek | 893 |
 | 415396 | projektablauf | — | — | 305064 |
 | 415397 | projektabschluss | — | — | 225655 |
 | 415398 | projektabwicklung | — | — | 250615 |
@@ -15999,7 +15999,7 @@
 | 415987 | proofs | — | — | 237879 |
 | 415988 | proost | — | — | 587998 |
 | 415989 | prop | — | — | 64157 |
-| 415990 | propaganda | — | — | 4040 |
+| 415990 | propaganda | — | propaganda | 4040 |
 | 415991 | propagandaabteilung | — | — | 274560 |
 | 415992 | propagandaaktion | — | — | 458364 |
 | 415993 | propagandaaktionen | — | — | 476751 |
@@ -17035,7 +17035,7 @@
 | 417023 | prozedurales | — | — | 550936 |
 | 417024 | prozeduren | — | — | 56075 |
 | 417025 | prozen | — | — | 343392 |
-| 417026 | prozent | — | — | 492 |
+| 417026 | prozent | — | persen | 492 |
 | 417027 | prozentangabe | — | — | 321589 |
 | 417028 | prozentangaben | — | — | 158897 |
 | 417029 | prozentanteil | — | — | 174785 |
@@ -17735,7 +17735,7 @@
 | 417723 | präsid | — | — | 603251 |
 | 417724 | präside | — | — | 423581 |
 | 417725 | präsiden | — | — | 278166 |
-| 417726 | präsident | — | — | 894 |
+| 417726 | präsident | — | presiden | 894 |
 | 417727 | präsidenten | — | — | 2146 |
 | 417728 | präsidentenamt | — | — | 48885 |
 | 417729 | präsidentenamtes | — | — | 271026 |
@@ -17766,7 +17766,7 @@
 | 417754 | präsidentielle | — | — | 321594 |
 | 417755 | präsidentiellen | — | — | 241012 |
 | 417756 | präsidentielles | — | — | 509074 |
-| 417757 | präsidentin | — | — | 8723 |
+| 417757 | präsidentin | — | presiden | 8723 |
 | 417758 | präsidentinnen | — | — | 194710 |
 | 417759 | präsidentschaft | — | — | 18579 |
 | 417760 | präsidentschaften | — | — | 330094 |
@@ -18045,7 +18045,7 @@
 | 418033 | prüfe | — | — | 23127 |
 | 418034 | prüfeinrichtung | — | — | 386299 |
 | 418035 | prüfeinrichtungen | — | — | 352542 |
-| 418036 | prüfen | — | — | 2700 |
+| 418036 | prüfen | — | membuktikan | 2700 |
 | 418037 | prüfend | — | — | 140434 |
 | 418038 | prüfende | — | — | 113486 |
 | 418039 | prüfendem | — | — | 495859 |
@@ -18471,7 +18471,7 @@
 | 418459 | psychiaters | — | — | 96784 |
 | 418460 | psychiatr | — | — | 476773 |
 | 418461 | psychiatric | — | — | 136516 |
-| 418462 | psychiatrie | — | — | 7930 |
+| 418462 | psychiatrie | — | rumah sakit jiwa | 7930 |
 | 418463 | psychiatriegeschichte | — | — | 610967 |
 | 418464 | psychiatrien | — | — | 144309 |
 | 418465 | psychiatriepatient | — | — | 470727 |
@@ -18488,7 +18488,7 @@
 | 418476 | psychic | — | — | 146372 |
 | 418477 | psychical | — | — | 376329 |
 | 418478 | psychiker | — | — | 558070 |
-| 418479 | psychisch | — | — | 7790 |
+| 418479 | psychisch | — | mental | 7790 |
 | 418480 | psychische | — | — | 6547 |
 | 418481 | psychischem | — | — | 152530 |
 | 418482 | psychischen | — | — | 7791 |
@@ -18551,7 +18551,7 @@
 | 418539 | psychologe | — | — | 15608 |
 | 418540 | psychologen | — | — | 12492 |
 | 418541 | psychological | — | — | 71253 |
-| 418542 | psychologie | — | — | 4266 |
+| 418542 | psychologie | — | psikologi | 4266 |
 | 418543 | psychologieprofessor | — | — | 247327 |
 | 418544 | psychologiestudent | — | — | 464488 |
 | 418545 | psychologiestudenten | — | — | 371344 |
@@ -18813,7 +18813,7 @@
 | 418801 | publigroupe | — | — | 361854 |
 | 418802 | publik | — | — | 25133 |
 | 418803 | publika | — | — | 440747 |
-| 418804 | publikation | — | — | 8724 |
+| 418804 | publikation | — | terbitan | 8724 |
 | 418805 | publikationen | — | — | 7792 |
 | 418806 | publikations | — | — | 202722 |
 | 418807 | publikationsdatum | — | — | 536726 |
@@ -19502,7 +19502,7 @@
 | 419490 | punkrocker | — | — | 244160 |
 | 419491 | punks | — | — | 30505 |
 | 419492 | punkszene | — | — | 228601 |
-| 419493 | punkt | — | — | 822 |
+| 419493 | punkt | — | titik | 822 |
 | 419494 | punktabstand | — | — | 619276 |
 | 419495 | punktabstände | — | — | 550961 |
 | 419496 | punktabzug | — | — | 71255 |

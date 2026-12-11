@@ -67,7 +67,7 @@
 | 520055 | teakholz | — | — | 96997 |
 | 520056 | teal | — | — | 125708 |
 | 520057 | teal'c | — | — | 620724 |
-| 520058 | team | — | — | 484 |
+| 520058 | team | — | tim | 484 |
 | 520059 | teamarbeit | — | — | 30573 |
 | 520060 | teamarbeiter | — | — | 545043 |
 | 520061 | teamarzt | — | — | 172813 |
@@ -300,7 +300,7 @@
 | 520288 | technikeinsatz | — | — | 353341 |
 | 520289 | techniken | — | — | 8269 |
 | 520290 | technikentwicklung | — | — | 282546 |
-| 520291 | techniker | — | — | 6696 |
+| 520291 | techniker | — | teknisi | 6696 |
 | 520292 | technikerausbildung | — | — | 402593 |
 | 520293 | technikerin | — | — | 159266 |
 | 520294 | technikerinnen | — | — | 353342 |
@@ -361,7 +361,7 @@
 | 520349 | techniques | — | — | 74594 |
 | 520350 | technis | — | — | 612261 |
 | 520351 | technisat | — | — | 278782 |
-| 520352 | technisch | — | — | 3589 |
+| 520352 | technisch | — | teknis | 3589 |
 | 520353 | technische | — | — | 1923 |
 | 520354 | technischem | — | — | 38190 |
 | 520355 | technischen | — | — | 1800 |
@@ -745,7 +745,7 @@
 | 520733 | tei | — | — | 63350 |
 | 520734 | teia | — | — | 435915 |
 | 520735 | teiber | — | — | 559235 |
-| 520736 | teich | — | — | 9599 |
+| 520736 | teich | — | kolam | 9599 |
 | 520737 | teicha | — | — | 566739 |
 | 520738 | teichalm | — | — | 407906 |
 | 520739 | teichanlage | — | — | 180009 |
@@ -915,7 +915,7 @@
 | 520903 | teildisziplin | — | — | 157119 |
 | 520904 | teildisziplinen | — | — | 129327 |
 | 520905 | teildruck | — | — | 330854 |
-| 520906 | teile | — | — | 993 |
+| 520906 | teile | — | ekstasi | 993 |
 | 520907 | teilefertigung | — | — | 290140 |
 | 520908 | teileigentum | — | — | 241526 |
 | 520909 | teileigentümer | — | — | 367408 |
@@ -1282,7 +1282,7 @@
 | 521270 | teilw | — | — | 75715 |
 | 521271 | teilwahlen | — | — | 552120 |
 | 521272 | teilweis | — | — | 537882 |
-| 521273 | teilweise | — | — | 851 |
+| 521273 | teilweise | — | parsial | 851 |
 | 521274 | teilweisem | — | — | 203135 |
 | 521275 | teilweisen | — | — | 33603 |
 | 521276 | teilweiser | — | — | 57074 |
@@ -1537,7 +1537,7 @@
 | 521525 | telefonnetzes | — | — | 282556 |
 | 521526 | telefonnr | — | — | 581552 |
 | 521527 | telefonnumer | — | — | 330858 |
-| 521528 | telefonnummer | — | — | 5959 |
+| 521528 | telefonnummer | — | nomor telepon | 5959 |
 | 521529 | telefonnummern | — | — | 26033 |
 | 521530 | telefono | — | — | 435926 |
 | 521531 | telefonrechnung | — | — | 94251 |
@@ -2203,7 +2203,7 @@
 | 522191 | templiner | — | — | 146690 |
 | 522192 | templo | — | — | 211363 |
 | 522193 | templum | — | — | 214223 |
-| 522194 | tempo | — | — | 4351 |
+| 522194 | tempo | — | tempo | 4351 |
 | 522195 | tempoangaben | — | — | 589309 |
 | 522196 | tempoarbeit | — | — | 510261 |
 | 522197 | tempobereich | — | — | 604586 |
@@ -2312,7 +2312,7 @@
 | 522300 | tendencies | — | — | 278794 |
 | 522301 | tendency | — | — | 238405 |
 | 522302 | tendentiell | — | — | 235346 |
-| 522303 | tendenz | — | — | 4443 |
+| 522303 | tendenz | — | kecenderungan | 4443 |
 | 522304 | tendenzen | — | — | 10701 |
 | 522305 | tendenziell | — | — | 13866 |
 | 522306 | tendenzielle | — | — | 200472 |
@@ -2438,7 +2438,7 @@
 | 522426 | tennie | — | — | 581564 |
 | 522427 | tennigkeit | — | — | 596926 |
 | 522428 | tennille | — | — | 545064 |
-| 522429 | tennis | — | — | 4985 |
+| 522429 | tennis | — | tenis | 4985 |
 | 522430 | tennisabteilung | — | — | 134928 |
 | 522431 | tennisakademie | — | — | 435941 |
 | 522432 | tennisanlage | — | — | 94254 |
@@ -2651,7 +2651,7 @@
 | 522639 | teppanyaki | — | — | 503459 |
 | 522640 | teppe | — | — | 447467 |
 | 522641 | tepper | — | — | 131178 |
-| 522642 | teppich | — | — | 5624 |
+| 522642 | teppich | — | karpet | 5624 |
 | 522643 | teppichbelag | — | — | 453442 |
 | 522644 | teppichboden | — | — | 62434 |
 | 522645 | teppichbodens | — | — | 477781 |
@@ -3136,7 +3136,7 @@
 | 523124 | terro | — | — | 447473 |
 | 523125 | terroir | — | — | 120448 |
 | 523126 | terroirs | — | — | 382207 |
-| 523127 | terror | — | — | 4444 |
+| 523127 | terror | — | kengerian | 4444 |
 | 523128 | terrorabwehr | — | — | 90281 |
 | 523129 | terrorakt | — | — | 73480 |
 | 523130 | terrorakte | — | — | 98411 |
@@ -3186,7 +3186,7 @@
 | 523174 | terrorisierten | — | — | 211365 |
 | 523175 | terrorisierung | — | — | 309836 |
 | 523176 | terrorism | — | — | 91653 |
-| 523177 | terrorismus | — | — | 8751 |
+| 523177 | terrorismus | — | terorisme | 8751 |
 | 523178 | terrorismusabwehr | — | — | 261161 |
 | 523179 | terrorismusabwehrzentrum | — | — | 430103 |
 | 523180 | terrorismusbekämpfung | — | — | 63357 |
@@ -3344,7 +3344,7 @@
 | 523332 | tesis | — | — | 517110 |
 | 523333 | teska | — | — | 397321 |
 | 523334 | teske | — | — | 146696 |
-| 523335 | tesla | — | — | 8752 |
+| 523335 | tesla | — | tesla | 8752 |
 | 523336 | teslas | — | — | 98415 |
 | 523337 | teslaspule | — | — | 596948 |
 | 523338 | tesler | — | — | 484118 |
@@ -3451,7 +3451,7 @@
 | 523439 | tested | — | — | 197778 |
 | 523440 | testeinrichtungen | — | — | 596951 |
 | 523441 | testeinsatz | — | — | 387157 |
-| 523442 | testen | — | — | 3396 |
+| 523442 | testen | — | mencobai | 3396 |
 | 523443 | testende | — | — | 264621 |
 | 523444 | testenden | — | — | 211368 |
 | 523445 | testens | — | — | 264622 |
@@ -3810,7 +3810,7 @@
 | 523798 | teuchern | — | — | 223134 |
 | 523799 | teuchert | — | — | 98417 |
 | 523800 | teucrium | — | — | 282567 |
-| 523801 | teuer | — | — | 2196 |
+| 523801 | teuer | — | mahal | 2196 |
 | 523802 | teuere | — | — | 65308 |
 | 523803 | teueren | — | — | 98418 |
 | 523804 | teuerer | — | — | 69330 |
@@ -4613,7 +4613,7 @@
 | 524601 | theano | — | — | 362670 |
 | 524602 | theas | — | — | 214234 |
 | 524603 | theat | — | — | 596964 |
-| 524604 | theater | — | — | 1582 |
+| 524604 | theater | — | teater | 1582 |
 | 524605 | theaterabend | — | — | 138767 |
 | 524606 | theaterabende | — | — | 275219 |
 | 524607 | theaterabenden | — | — | 552171 |
@@ -5324,7 +5324,7 @@
 | 525312 | theoretikerinnen | — | — | 353378 |
 | 525313 | theoretikern | — | — | 140739 |
 | 525314 | theoretikers | — | — | 313944 |
-| 525315 | theoretisch | — | — | 4896 |
+| 525315 | theoretisch | — | teoretis | 4896 |
 | 525316 | theoretische | — | — | 8898 |
 | 525317 | theoretischem | — | — | 125724 |
 | 525318 | theoretischen | — | — | 11077 |
@@ -5335,7 +5335,7 @@
 | 525323 | theoretisierung | — | — | 465580 |
 | 525324 | theoria | — | — | 214237 |
 | 525325 | theorica | — | — | 604636 |
-| 525326 | theorie | — | — | 2021 |
+| 525326 | theorie | — | teori | 2021 |
 | 525327 | theorieansatz | — | — | 517132 |
 | 525328 | theorieansätze | — | — | 275226 |
 | 525329 | theorieansätzen | — | — | 620798 |
@@ -5394,7 +5394,7 @@
 | 525382 | therapeutischer | — | — | 55344 |
 | 525383 | therapeutisches | — | — | 61529 |
 | 525384 | therapia | — | — | 589345 |
-| 525385 | therapie | — | — | 2840 |
+| 525385 | therapie | — | terapi | 2840 |
 | 525386 | therapieabbruch | — | — | 484137 |
 | 525387 | therapieangebot | — | — | 254531 |
 | 525388 | therapieangebote | — | — | 184953 |
@@ -5991,7 +5991,7 @@
 | 525979 | thomanerchors | — | — | 552188 |
 | 525980 | thomann | — | — | 57945 |
 | 525981 | thomapyrin | — | — | 545118 |
-| 525982 | thomas | — | — | 740 |
+| 525982 | thomas | — | tomas | 740 |
 | 525983 | thomasberg | — | — | 241547 |
 | 525984 | thomasberger | — | — | 353386 |
 | 525985 | thomaschristen | — | — | 392259 |
@@ -6246,7 +6246,7 @@
 | 526234 | thrice | — | — | 566818 |
 | 526235 | thrift | — | — | 184960 |
 | 526236 | thrill | — | — | 71400 |
-| 526237 | thriller | — | — | 9071 |
+| 526237 | thriller | — | mencekam | 9071 |
 | 526238 | thrillerautor | — | — | 530982 |
 | 526239 | thrillern | — | — | 165967 |
 | 526240 | thrillers | — | — | 113764 |
@@ -6899,7 +6899,7 @@
 | 526887 | tiefdunkel | — | — | 596988 |
 | 526888 | tiefdunkle | — | — | 357963 |
 | 526889 | tiefdunklen | — | — | 402649 |
-| 526890 | tiefe | — | — | 2542 |
+| 526890 | tiefe | — | kedalaman | 2542 |
 | 526891 | tiefebene | — | — | 57082 |
 | 526892 | tiefebenen | — | — | 278817 |
 | 526893 | tiefel | — | — | 477821 |
@@ -7736,7 +7736,7 @@
 | 527724 | tige | — | — | 110569 |
 | 527725 | tigellinus | — | — | 297898 |
 | 527726 | tigen | — | — | 86464 |
-| 527727 | tiger | — | — | 6566 |
+| 527727 | tiger | — | harimau | 6566 |
 | 527728 | tiger's | — | — | 552211 |
 | 527729 | tigerauge | — | — | 223144 |
 | 527730 | tigerente | — | — | 261194 |
@@ -7949,7 +7949,7 @@
 | 527937 | tilten | — | — | 387191 |
 | 527938 | tilting | — | — | 471881 |
 | 527939 | tilton | — | — | 367468 |
-| 527940 | tim | — | — | 3309 |
+| 527940 | tim | — | timotius | 3309 |
 | 527941 | tim's | — | — | 597000 |
 | 527942 | tima | — | — | 229132 |
 | 527943 | timaeus | — | — | 238434 |
@@ -8049,7 +8049,7 @@
 | 528037 | timmy | — | — | 41228 |
 | 528038 | timmys | — | — | 326552 |
 | 528039 | timna | — | — | 278826 |
-| 528040 | timo | — | — | 7500 |
+| 528040 | timo | — | timotius | 7500 |
 | 528041 | timofej | — | — | 484171 |
 | 528042 | timofejew | — | — | 430139 |
 | 528043 | timofejewitsch | — | — | 471882 |
@@ -8353,7 +8353,7 @@
 | 528341 | tisbe | — | — | 552220 |
 | 528342 | tisc | — | — | 545156 |
 | 528343 | tiscali | — | — | 447538 |
-| 528344 | tisch | — | — | 1216 |
+| 528344 | tisch | — | meja | 1216 |
 | 528345 | tischa | — | — | 612345 |
 | 528346 | tischardt | — | — | 517176 |
 | 528347 | tischaufsteller | — | — | 187541 |
@@ -8563,7 +8563,7 @@
 | 528551 | titanweiss | — | — | 459514 |
 | 528552 | titanzink | — | — | 545160 |
 | 528553 | tite | — | — | 155031 |
-| 528554 | titel | — | — | 684 |
+| 528554 | titel | — | judul | 684 |
 | 528555 | titelambitionen | — | — | 402659 |
 | 528556 | titelangaben | — | — | 484178 |
 | 528557 | titelanwärter | — | — | 187543 |
@@ -8996,7 +8996,7 @@
 | 528984 | tocotronic | — | — | 71407 |
 | 528985 | tocqueville | — | — | 144688 |
 | 528986 | tocquevilles | — | — | 612357 |
-| 528987 | tod | — | — | 576 |
+| 528987 | tod | — | kematian | 576 |
 | 528988 | tod's | — | — | 362709 |
 | 528989 | toda | — | — | 127505 |
 | 528990 | todai | — | — | 503521 |
@@ -9155,7 +9155,7 @@
 | 529143 | todessterns | — | — | 177624 |
 | 529144 | todesstille | — | — | 447545 |
 | 529145 | todesstoss | — | — | 47466 |
-| 529146 | todesstrafe | — | — | 8595 |
+| 529146 | todesstrafe | — | hukuman mati | 8595 |
 | 529147 | todesstrafen | — | — | 91661 |
 | 529148 | todesstrahl | — | — | 552231 |
 | 529149 | todesstrahlen | — | — | 301840 |
@@ -9424,7 +9424,7 @@
 | 529412 | tokiko | — | — | 604698 |
 | 529413 | tokimune | — | — | 523884 |
 | 529414 | tokina | — | — | 305780 |
-| 529415 | tokio | — | — | 7233 |
+| 529415 | tokio | — | tokyo | 7233 |
 | 529416 | tokios | — | — | 94265 |
 | 529417 | tokioter | — | — | 67253 |
 | 529418 | tokita | — | — | 517190 |
@@ -9531,7 +9531,7 @@
 | 529519 | tollan | — | — | 497092 |
 | 529520 | tolldreiste | — | — | 612367 |
 | 529521 | tolldreisten | — | — | 545173 |
-| 529522 | tolle | — | — | 1282 |
+| 529522 | tolle | — | jambul | 1282 |
 | 529523 | tollem | — | — | 43959 |
 | 529524 | tollen | — | — | 2841 |
 | 529525 | tollens | — | — | 326566 |
@@ -10213,7 +10213,7 @@
 | 530201 | tootsie | — | — | 241578 |
 | 530202 | toowoomba | — | — | 382270 |
 | 530203 | tooze | — | — | 517203 |
-| 530204 | top | — | — | 952 |
+| 530204 | top | — | atas | 952 |
 | 530205 | topa | — | — | 447557 |
 | 530206 | topact | — | — | 559359 |
 | 530207 | topadresse | — | — | 297911 |
@@ -11021,7 +11021,7 @@
 | 531009 | totaaaal | — | — | 537986 |
 | 531010 | totaaal | — | — | 402680 |
 | 531011 | totaal | — | — | 523898 |
-| 531012 | total | — | — | 994 |
+| 531012 | total | — | mutlak | 994 |
 | 531013 | totalabriss | — | — | 581675 |
 | 531014 | totalabsturz | — | — | 402681 |
 | 531015 | totalausfall | — | — | 52963 |
@@ -11416,7 +11416,7 @@
 | 531404 | tourism | — | — | 62449 |
 | 531405 | tourisme | — | — | 180043 |
 | 531406 | tourismo | — | — | 232229 |
-| 531407 | tourismus | — | — | 3968 |
+| 531407 | tourismus | — | pariwisata | 3968 |
 | 531408 | tourismusabgabe | — | — | 238452 |
 | 531409 | tourismusagentur | — | — | 510372 |
 | 531410 | tourismusamt | — | — | 353429 |
@@ -12092,7 +12092,7 @@
 | 532080 | tragbarkeit | — | — | 238456 |
 | 532081 | tragblatt | — | — | 436024 |
 | 532082 | tragblätter | — | — | 459557 |
-| 532083 | trage | — | — | 4446 |
+| 532083 | trage | — | brankar | 4446 |
 | 532084 | tragedauer | — | — | 238457 |
 | 532085 | tragedia | — | — | 275264 |
 | 532086 | tragedie | — | — | 339719 |
@@ -12232,7 +12232,7 @@
 | 532220 | tragzeit | — | — | 177634 |
 | 532221 | tragédie | — | — | 339721 |
 | 532222 | tragöde | — | — | 531057 |
-| 532223 | tragödie | — | — | 7648 |
+| 532223 | tragödie | — | tragedi | 7648 |
 | 532224 | tragödien | — | — | 31574 |
 | 532225 | tragödiendichter | — | — | 301860 |
 | 532226 | tragödin | — | — | 322383 |
@@ -12271,7 +12271,7 @@
 | 532259 | trainee | — | — | 45996 |
 | 532260 | traineeprogramm | — | — | 293975 |
 | 532261 | trainees | — | — | 120477 |
-| 532262 | trainer | — | — | 1283 |
+| 532262 | trainer | — | pelatih | 1283 |
 | 532263 | trainerakademie | — | — | 372252 |
 | 532264 | traineramt | — | — | 74620 |
 | 532265 | trainerarbeit | — | — | 339722 |
@@ -12334,7 +12334,7 @@
 | 532322 | trainierbar | — | — | 301863 |
 | 532323 | trainierbarkeit | — | — | 523913 |
 | 532324 | trainiere | — | — | 28219 |
-| 532325 | trainieren | — | — | 5180 |
+| 532325 | trainieren | — | olahraga | 5180 |
 | 532326 | trainierende | — | — | 192631 |
 | 532327 | trainierenden | — | — | 187565 |
 | 532328 | trainierst | — | — | 63366 |
@@ -12725,7 +12725,7 @@
 | 532713 | tranquillo | — | — | 168299 |
 | 532714 | tranquillus | — | — | 436028 |
 | 532715 | tranquilo | — | — | 387229 |
-| 532716 | trans | — | — | 9601 |
+| 532716 | trans | — | transgender | 9601 |
 | 532717 | transact | — | — | 322386 |
 | 532718 | transaction | — | — | 97019 |
 | 532719 | transactional | — | — | 441837 |
@@ -12877,7 +12877,7 @@
 | 532865 | transfiniten | — | — | 538000 |
 | 532866 | transform | — | — | 101316 |
 | 532867 | transforma | — | — | 620895 |
-| 532868 | transformation | — | — | 9427 |
+| 532868 | transformation | — | transformasi | 9427 |
 | 532869 | transformational | — | — | 335271 |
 | 532870 | transformationale | — | — | 465649 |
 | 532871 | transformationalen | — | — | 566906 |
@@ -13120,7 +13120,7 @@
 | 533108 | transparentes | — | — | 80434 |
 | 533109 | transparentpapier | — | — | 214278 |
 | 533110 | transparents | — | — | 484216 |
-| 533111 | transparenz | — | — | 5862 |
+| 533111 | transparenz | — | transparansi | 5862 |
 | 533112 | transparenzanforderungen | — | — | 497128 |
 | 533113 | transparenzbericht | — | — | 232239 |
 | 533114 | transparenzberichte | — | — | 523923 |
@@ -13629,7 +13629,7 @@
 | 533617 | traudl | — | — | 80435 |
 | 533618 | traue | — | — | 10145 |
 | 533619 | trauen | — | — | 5510 |
-| 533620 | trauer | — | — | 5401 |
+| 533620 | trauer | — | kesedihan | 5401 |
 | 533621 | trauerakt | — | — | 326600 |
 | 533622 | traueransprache | — | — | 490629 |
 | 533623 | traueranzeige | — | — | 136864 |
@@ -13963,7 +13963,7 @@
 | 533951 | traupe | — | — | 471947 |
 | 533952 | traure | — | — | 497137 |
 | 533953 | traurede | — | — | 510404 |
-| 533954 | traurig | — | — | 1881 |
+| 533954 | traurig | — | sedih | 1881 |
 | 533955 | traurige | — | — | 6567 |
 | 533956 | traurigem | — | — | 118770 |
 | 533957 | traurigen | — | — | 13649 |
@@ -14241,7 +14241,7 @@
 | 534229 | trefflichste | — | — | 382306 |
 | 534230 | trefflichsten | — | — | 545231 |
 | 534231 | treffling | — | — | 397410 |
-| 534232 | treffpunkt | — | — | 7954 |
+| 534232 | treffpunkt | — | tongkrongan | 7954 |
 | 534233 | treffpunkte | — | — | 58849 |
 | 534234 | treffpunkten | — | — | 148800 |
 | 534235 | treffpunktes | — | — | 290217 |
@@ -14284,7 +14284,7 @@
 | 534272 | treibe | — | — | 28221 |
 | 534273 | treibeis | — | — | 184999 |
 | 534274 | treibel | — | — | 197823 |
-| 534275 | treiben | — | — | 2992 |
+| 534275 | treiben | — | apung | 2992 |
 | 534276 | treiben's | — | — | 545233 |
 | 534277 | treibend | — | — | 84079 |
 | 534278 | treibende | — | — | 19965 |
@@ -14463,7 +14463,7 @@
 | 534451 | trenchtown | — | — | 620919 |
 | 534452 | trencin | — | — | 382307 |
 | 534453 | trenck | — | — | 134967 |
-| 534454 | trend | — | — | 2775 |
+| 534454 | trend | — | pasang surut | 2775 |
 | 534455 | trendall | — | — | 490641 |
 | 534456 | trendanalyse | — | — | 254585 |
 | 534457 | trendanalysen | — | — | 382308 |
@@ -14573,7 +14573,7 @@
 | 534561 | trennte | — | — | 17031 |
 | 534562 | trenntechnik | — | — | 581717 |
 | 534563 | trennten | — | — | 16761 |
-| 534564 | trennung | — | — | 3450 |
+| 534564 | trennung | — | segregasi | 3450 |
 | 534565 | trennungen | — | — | 50616 |
 | 534566 | trennungs | — | — | 129370 |
 | 534567 | trennungsangst | — | — | 238465 |
@@ -14639,7 +14639,7 @@
 | 534627 | treppchen | — | — | 55354 |
 | 534628 | treppchenplatz | — | — | 382309 |
 | 534629 | treppchenplätze | — | — | 552290 |
-| 534630 | treppe | — | — | 4806 |
+| 534630 | treppe | — | tangga | 4806 |
 | 534631 | treppelweg | — | — | 574210 |
 | 534632 | treppen | — | — | 11078 |
 | 534633 | treppenabgang | — | — | 275278 |
@@ -15153,7 +15153,7 @@
 | 535141 | triduum | — | — | 335286 |
 | 535142 | tridymit | — | — | 419043 |
 | 535143 | trie | — | — | 168304 |
-| 535144 | trieb | — | — | 9430 |
+| 535144 | trieb | — | mata | 9430 |
 | 535145 | triebabfuhr | — | — | 531115 |
 | 535146 | triebachse | — | — | 413585 |
 | 535147 | triebachsen | — | — | 477908 |
@@ -15498,7 +15498,7 @@
 | 535486 | trinkbecher | — | — | 104378 |
 | 535487 | trinkbechern | — | — | 503598 |
 | 535488 | trinkbrunnen | — | — | 104379 |
-| 535489 | trinke | — | — | 6568 |
+| 535489 | trinke | — | minum | 6568 |
 | 535490 | trinken | — | minum, meminum | 1432 |
 | 535491 | trinkend | — | — | 113791 |
 | 535492 | trinkende | — | — | 134972 |
@@ -15588,7 +15588,7 @@
 | 535576 | trinktemperatur | — | — | 275285 |
 | 535577 | trinkverhalten | — | — | 150812 |
 | 535578 | trinkwalder | — | — | 424697 |
-| 535579 | trinkwasser | — | — | 9768 |
+| 535579 | trinkwasser | — | air minum | 9768 |
 | 535580 | trinkwasseranlage | — | — | 453572 |
 | 535581 | trinkwasseranlagen | — | — | 459580 |
 | 535582 | trinkwasseraufbereitung | — | — | 175231 |
@@ -15653,7 +15653,7 @@
 | 535641 | trios | — | — | 36970 |
 | 535642 | triosonate | — | — | 229166 |
 | 535643 | triosonaten | — | — | 318245 |
-| 535644 | trip | — | — | 8753 |
+| 535644 | trip | — | perjalanan | 8753 |
 | 535645 | tripada | — | — | 318246 |
 | 535646 | tripadvisor | — | — | 70371 |
 | 535647 | tripartita | — | — | 339752 |
@@ -15822,7 +15822,7 @@
 | 535810 | trium | — | — | 223177 |
 | 535811 | triumf | — | — | 447615 |
 | 535812 | triumpf | — | — | 170519 |
-| 535813 | triumph | — | — | 9259 |
+| 535813 | triumph | — | kemenangan | 9259 |
 | 535814 | triumphal | — | — | 165993 |
 | 535815 | triumphale | — | — | 113793 |
 | 535816 | triumphalem | — | — | 612453 |
@@ -16355,7 +16355,7 @@
 | 536343 | tropf | — | — | 34678 |
 | 536344 | tropfbewässerung | — | — | 604789 |
 | 536345 | tropfe | — | — | 195184 |
-| 536346 | tropfen | — | — | 5184 |
+| 536346 | tropfen | — | bocor | 5184 |
 | 536347 | tropfenbildung | — | — | 523971 |
 | 536348 | tropfend | — | — | 402728 |
 | 536349 | tropfende | — | — | 172876 |
@@ -16787,7 +16787,7 @@
 | 536775 | trupbach | — | — | 559435 |
 | 536776 | truper | — | — | 552321 |
 | 536777 | trupp | — | — | 24388 |
-| 536778 | truppe | — | — | 5625 |
+| 536778 | truppe | — | tentara | 5625 |
 | 536779 | truppen | — | — | 2842 |
 | 536780 | truppenabzug | — | — | 159330 |
 | 536781 | truppenabzugs | — | — | 510447 |
@@ -17038,7 +17038,7 @@
 | 537026 | trällerten | — | — | 490676 |
 | 537027 | tränchen | — | — | 101323 |
 | 537028 | träne | — | — | 21301 |
-| 537029 | tränen | — | — | 3592 |
+| 537029 | tränen | — | menangis | 3592 |
 | 537030 | tränenausbruch | — | — | 604794 |
 | 537031 | tränenbein | — | — | 597105 |
 | 537032 | tränende | — | — | 182473 |
@@ -18373,7 +18373,7 @@
 | 538361 | turlington | — | — | 294017 |
 | 538362 | turlock | — | — | 372308 |
 | 538363 | turlough | — | — | 620983 |
-| 538364 | turm | — | — | 4807 |
+| 538364 | turm | — | menara | 4807 |
 | 538365 | turma | — | — | 503636 |
 | 538366 | turmair | — | — | 447640 |
 | 538367 | turmalin | — | — | 107451 |
@@ -18512,7 +18512,7 @@
 | 538500 | turnhose | — | — | 353491 |
 | 538501 | turnhosen | — | — | 523993 |
 | 538502 | turnhout | — | — | 185019 |
-| 538503 | turnier | — | — | 2993 |
+| 538503 | turnier | — | tunggang serasi | 2993 |
 | 538504 | turnierablauf | — | — | 453609 |
 | 538505 | turnierauftakt | — | — | 531154 |
 | 538506 | turnierbaum | — | — | 465718 |
@@ -19150,7 +19150,7 @@
 | 539138 | typikon | — | — | 589525 |
 | 539139 | typing | — | — | 211443 |
 | 539140 | typis | — | — | 131230 |
-| 539141 | typisch | — | — | 3452 |
+| 539141 | typisch | — | generik | 3452 |
 | 539142 | typische | — | — | 3970 |
 | 539143 | typischem | — | — | 91678 |
 | 539144 | typischen | — | — | 4702 |
@@ -19352,7 +19352,7 @@
 | 539340 | tägiger | — | — | 94285 |
 | 539341 | tägiges | — | — | 113799 |
 | 539342 | tägl | — | — | 72467 |
-| 539343 | täglich | — | — | 1317 |
+| 539343 | täglich | — | harian | 1317 |
 | 539344 | tägliche | — | — | 7068 |
 | 539345 | täglichem | — | — | 91680 |
 | 539346 | täglichen | — | — | 5292 |
@@ -19888,7 +19888,7 @@
 | 539876 | tüpfelchen | — | — | 47478 |
 | 539877 | tüpfelhyänen | — | — | 471995 |
 | 539878 | tüpker | — | — | 545298 |
-| 539879 | tür | — | — | 1043 |
+| 539879 | tür | — | pintu | 1043 |
 | 539880 | türangel | — | — | 459620 |
 | 539881 | türangeln | — | — | 430239 |
 | 539882 | türbalken | — | — | 538082 |
@@ -19910,7 +19910,7 @@
 | 539898 | türdrücker | — | — | 344286 |
 | 539899 | türe | — | — | 11909 |
 | 539900 | türeingang | — | — | 490704 |
-| 539901 | türen | — | — | 3190 |
+| 539901 | türen | — | pintu | 3190 |
 | 539902 | türenbau | — | — | 232279 |
 | 539903 | türenknallen | — | — | 510478 |
 | 539904 | türenschlagen | — | — | 574266 |
@@ -19944,7 +19944,7 @@
 | 539932 | türkeistämmige | — | — | 214305 |
 | 539933 | türkeistämmigen | — | — | 229175 |
 | 539934 | türkeiurlaub | — | — | 397460 |
-| 539935 | türken | — | — | 3825 |
+| 539935 | türken | — | jagung | 3825 |
 | 539936 | türkenbelagerung | — | — | 123993 |
 | 539937 | türkenbund | — | — | 441896 |
 | 539938 | türkeneinfälle | — | — | 604832 |
@@ -19980,7 +19980,7 @@
 | 539968 | türkisblaue | — | — | 290260 |
 | 539969 | türkisblauen | — | — | 282664 |
 | 539970 | türkisblaues | — | — | 497200 |
-| 539971 | türkisch | — | — | 8443 |
+| 539971 | türkisch | — | turki | 8443 |
 | 539972 | türkische | — | — | 3971 |
 | 539973 | türkischem | — | — | 45302 |
 | 539974 | türkischen | — | — | 3122 |

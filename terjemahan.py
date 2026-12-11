@@ -73,6 +73,85 @@ def _kunci(kode, w):
     return w
 
 
+_URUT_POS = ["kata ganti", "kata kerja", "kata sifat", "kata benda", "kata keterangan",
+             "kata bilangan", "kata depan", "kata sambung", "kata bantu", "partikel",
+             "imbuhan", "kata bunyi", "frasa", "lainnya"]
+
+
+_PARTIKEL_KO = ["에서는", "에게서", "으로는", "이라는", "라는", "에서", "에게", "한테",
+                "으로", "로서", "마다", "부터", "까지", "처럼", "보다", "이나",
+                "은", "는", "이", "가", "을", "를", "에", "의", "와", "과",
+                "랑", "이랑", "도", "만", "로"]
+_AKHIRAN_KO = ["습니다", "입니다", "합니다", "됩니다", "였습니다", "아요", "어요",
+               "해요", "예요", "이에요", "였다", "았다", "었다", "한다", "된다",
+               "였다", "인다", "한다", "다", "ㄴ다", "는다"]
+
+
+_KIWI = None
+_KO_POS = {"NP": "kata ganti", "NNG": "kata benda", "NNP": "kata benda",
+           "NNB": "kata benda", "NR": "kata bilangan", "VV": "kata kerja",
+           "VA": "kata sifat", "MM": "kata penunjuk", "MAG": "kata keterangan",
+           "MAJ": "kata keterangan", "IC": "kata seru", "XR": "kata dasar",
+           "VX": "kata bantu", "SW": "lainnya", "SL": "lainnya",
+           # partikel/kopula/akhiran = penanda struktural -> 'partikel' (dibuang)
+           "JKS": "partikel", "JKC": "partikel", "JKG": "partikel", "JKO": "partikel",
+           "JKB": "partikel", "JKV": "partikel", "JKQ": "partikel", "JX": "partikel",
+           "JC": "partikel", "EP": "partikel", "EF": "partikel", "EC": "partikel",
+           "ETN": "partikel", "ETM": "partikel", "VCP": "partikel", "VCN": "partikel",
+           "XPN": "imbuhan", "XSN": "imbuhan", "XSV": "imbuhan", "XSA": "imbuhan"}
+
+
+def _ko_baca(baris):
+    """Ko via Kiwi (analyzer morfologi): (toks, gol, lemma) — None bila tak ada."""
+    global _KIWI
+    if _KIWI is None:
+        try:
+            from kiwipiepy import Kiwi
+            _KIWI = Kiwi()
+        except Exception:
+            _KIWI = False
+    if not _KIWI:
+        return None
+    try:
+        ts = [t for t in _KIWI.tokenize(baris) if t.form.strip()]
+        toks = [t.form for t in ts]
+        gol = [_KO_POS.get((t.tag or "").split("/")[0].split("+")[0]) for t in ts]
+        lem = [norm(t.lemma or t.form) for t in ts]
+        return toks, gol, lem
+    except Exception:
+        return None
+
+
+def _varian_ko(k):
+    """Kupas partikel & akhiran Korea -> kandidat lemma utk lookup bank."""
+    hasil = [k]
+    for p in _PARTIKEL_KO:
+        if k.endswith(p) and len(k) > len(p) + 1:
+            hasil.append(k[:-len(p)])
+            break
+    for a in sorted(_AKHIRAN_KO, key=len, reverse=True):
+        if k.endswith(a) and len(k) > len(a) + 1:
+            hasil.append(k[:-len(a)])
+            break
+    if len(hasil) > 1:
+        for a in sorted(_AKHIRAN_KO, key=len, reverse=True):
+            if hasil[-1].endswith(a) and len(hasil[-1]) > len(a) + 1:
+                hasil.append(hasil[-1][:-len(a)])
+                break
+    dilihat, unik = set(), []
+    for v in hasil:
+        if v not in dilihat:
+            dilihat.add(v); unik.append(v)
+    return unik[:4]
+
+
+def _gol_urut(gset):
+    """Deterministik: pilih golongan dengan prioritas tetap (bukan iterasi set)."""
+    if not gset:
+        return None
+    return min(gset, key=lambda g: _URUT_POS.index(g) if g in _URUT_POS else 99)
+
+
 def muat(kode):
     """(bank, label, kandidat, pos, pos_id) utk satu bahasa; di-cache."""
     if kode in _CACHE:
@@ -178,7 +257,7 @@ def _tag(kode, tokens):
     except Exception:
         pass
     bank, label, kandidat, pos, pos_id = muat(kode)
-    return [g or next(iter(pos.get(_kunci(kode, x), set()) or ()), None) for g, x in zip(gol, tokens)]
+    return [g or _gol_urut(pos.get(_kunci(kode, x))) for g, x in zip(gol, tokens)]
 
 
 def _pilih(kode, k, g):
@@ -223,11 +302,13 @@ def terjemahkan(teks: str, kode: str) -> str:
     bank, label, kandidat, pos, pos_id = muat(kode)
     keluar = []
     for baris in teks.splitlines():
-        toks = tokenisasi(kode, baris)
-        if not toks:
-            keluar.append(baris)
-            continue
-        gols = _tag(kode, toks)
+        ko = _ko_baca(baris) if kode == "ko" else None
+        if ko:
+            toks, gols, lemmas = ko
+        else:
+            toks = tokenisasi(kode, baris)
+            gols = _tag(kode, toks) if toks else []
+            lemmas = [None] * len(toks)
         kata = []
         frasa = FRASA.get(kode, {})
         maks = max((len(kk) for kk in frasa), default=1)
@@ -245,7 +326,10 @@ def terjemahkan(teks: str, kode: str) -> str:
                 continue
             t = toks[i]
             k = _kunci(kode, t)
-            if label.get(k) in JANGAN_TERJEMAH:
+            lem = lemmas[i] if i < len(lemmas) else None
+            varian = ([lem] if lem else []) + (_varian_ko(k) if kode == "ko" else [k])
+            varian = [v for v in dict.fromkeys(varian) if v]
+            if any(label.get(v) in JANGAN_TERJEMAH for v in varian):
                 kata.append(("lain", t))
                 i += 1
                 continue
@@ -253,14 +337,18 @@ def terjemahkan(teks: str, kode: str) -> str:
             if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
                 i += 1
                 continue            # penanda struktural (は/を/เล่ม/的): buang, bukan diterjemahkan
-            if k in PRONOMINA.get(kode, ()):
+            if any(v in PRONOMINA.get(kode, ()) for v in varian):
                 g = "kata ganti"     # penstabil: pronomina selalu kata ganti di lirik
-            if k in NEG.get(kode, ()):
+            if any(v in NEG.get(kode, ()) for v in varian):
                 g_berikut = gols[i + 1] if i + 1 < len(gols) else None
                 kata.append(("kata keterangan", "bukan" if g_berikut == "kata benda" else "tidak"))
                 i += 1
                 continue
-            p = _pilih(kode, k, g)
+            p = None
+            for v in varian:         # lookup: bentuk penuh dulu, lalu hasil kupasan
+                p = _pilih(kode, v, g)
+                if p:
+                    break
             kata.append((g or "lain", p if p else romanisasi_baris(t, kode)))
             i += 1
         kata = _reorder(kode, kata)

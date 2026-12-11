@@ -22,7 +22,7 @@
 | 180010 | frühklassizistischen | — | — | 493340 |
 | 180011 | frühkritik | — | — | 584989 |
 | 180012 | frühlicht | — | — | 480512 |
-| 180013 | frühling | — | — | 4232 |
+| 180013 | frühling | — | musim semi | 4232 |
 | 180014 | frühlinge | — | — | 399688 |
 | 180015 | frühlings | — | — | 19132 |
 | 180016 | frühlingsabend | — | — | 201667 |
@@ -206,7 +206,7 @@
 | 180194 | frühstuck | — | — | 355455 |
 | 180195 | frühstudium | — | — | 584995 |
 | 180196 | frühstunden | — | — | 432675 |
-| 180197 | frühstück | — | — | 2517 |
+| 180197 | frühstück | — | sarapan | 2517 |
 | 180198 | frühstücke | — | — | 61046 |
 | 180199 | frühstücken | — | — | 15011 |
 | 180200 | frühstücks | — | — | 50947 |
@@ -329,7 +329,7 @@
 | 180317 | fuca | — | — | 533950 |
 | 180318 | fuchen | — | — | 548310 |
 | 180319 | fuchida | — | — | 584998 |
-| 180320 | fuchs | — | — | 4574 |
+| 180320 | fuchs | — | rubah | 4574 |
 | 180321 | fuchsbandwurm | — | — | 209846 |
 | 180322 | fuchsbandwurms | — | — | 526838 |
 | 180323 | fuchsbau | — | — | 88309 |
@@ -751,7 +751,7 @@
 | 180739 | funda | — | — | 111306 |
 | 180740 | fundacion | — | — | 444259 |
 | 180741 | fundación | — | — | 204324 |
-| 180742 | fundament | — | — | 9337 |
+| 180742 | fundament | — | yayasan | 9337 |
 | 180743 | fundamenta | — | — | 204325 |
 | 180744 | fundamental | — | — | 25811 |
 | 180745 | fundamentalanalyse | — | — | 209849 |
@@ -1566,7 +1566,7 @@
 | 181554 | fusilli | — | — | 269681 |
 | 181555 | fusing | — | — | 520102 |
 | 181556 | fusio | — | — | 444269 |
-| 181557 | fusion | — | — | 7003 |
+| 181557 | fusion | — | penggabungan | 7003 |
 | 181558 | fusionen | — | — | 40239 |
 | 181559 | fusionieren | — | — | 40240 |
 | 181560 | fusionierenden | — | — | 493352 |
@@ -1596,7 +1596,7 @@
 | 181584 | fusionsvertrag | — | — | 221425 |
 | 181585 | fusionswelle | — | — | 456055 |
 | 181586 | fuso | — | — | 207107 |
-| 181587 | fuss | — | — | 1266 |
+| 181587 | fuss | — | kaki | 1266 |
 | 181588 | fussabdruck | — | — | 35509 |
 | 181589 | fussabdrucks | — | — | 224462 |
 | 181590 | fussabdrücke | — | — | 67719 |
@@ -2206,7 +2206,7 @@
 | 182194 | futur | — | — | 44912 |
 | 182195 | futura | — | — | 72949 |
 | 182196 | futurama | — | — | 61940 |
-| 182197 | future | — | — | 8821 |
+| 182197 | future | — | kontrak berjangka | 8821 |
 | 182198 | future's | — | — | 607982 |
 | 182199 | futurelab | — | — | 577412 |
 | 182200 | futures | — | — | 40875 |
@@ -2285,7 +2285,7 @@
 | 182273 | fächeln | — | — | 212651 |
 | 182274 | fächelt | — | — | 324192 |
 | 182275 | fächelte | — | — | 364738 |
-| 182276 | fächer | — | — | 7736 |
+| 182276 | fächer | — | kipas | 7736 |
 | 182277 | fächerangebot | — | — | 299637 |
 | 182278 | fächerartig | — | — | 259323 |
 | 182279 | fächerartige | — | — | 592751 |
@@ -2339,7 +2339,7 @@
 | 182327 | fähigeren | — | — | 341609 |
 | 182328 | fähiges | — | — | 105037 |
 | 182329 | fähigkeit | — | — | 4161 |
-| 182330 | fähigkeiten | — | — | 3027 |
+| 182330 | fähigkeiten | — | sumber daya | 3027 |
 | 182331 | fähigkeits | — | — | 438521 |
 | 182332 | fähigkeitslücke | — | — | 555283 |
 | 182333 | fähigkeitsprofil | — | — | 569997 |
@@ -2422,8 +2422,8 @@
 | 182410 | fäll | — | — | 147587 |
 | 182411 | fällanden | — | — | 432694 |
 | 182412 | fällarbeiten | — | — | 394505 |
-| 182413 | fälle | — | — | 1634 |
-| 182414 | fällen | — | — | 1233 |
+| 182413 | fälle | — | gerimis | 1634 |
+| 182414 | fällen | — | menghibahkan | 1233 |
 | 182415 | fällende | — | — | 577415 |
 | 182416 | fällenden | — | — | 315785 |
 | 182417 | fällig | — | — | 7871 |
@@ -2927,7 +2927,7 @@
 | 182915 | fördertöpfen | — | — | 374439 |
 | 182916 | fördertürme | — | — | 273217 |
 | 182917 | fördertürmen | — | — | 462122 |
-| 182918 | förderung | — | — | 1991 |
+| 182918 | förderung | — | promosi | 1991 |
 | 182919 | förderungen | — | — | 20769 |
 | 182920 | förderungs | — | — | 218467 |
 | 182921 | förderungsbedarf | — | — | 570006 |
@@ -3389,10 +3389,10 @@
 | 183377 | füle | — | — | 410357 |
 | 183378 | füll | — | — | 52523 |
 | 183379 | fülldruck | — | — | 513263 |
-| 183380 | fülle | — | — | 8178 |
+| 183380 | fülle | — | jajaran | 8178 |
 | 183381 | fülleborn | — | — | 389425 |
 | 183382 | füllemann | — | — | 592765 |
-| 183383 | füllen | — | — | 5036 |
+| 183383 | füllen | — | anak kuda | 5036 |
 | 183384 | füllenbach | — | — | 456067 |
 | 183385 | füllend | — | — | 341617 |
 | 183386 | füllende | — | — | 239804 |
@@ -3596,7 +3596,7 @@
 | 183584 | fünftbeste | — | — | 256047 |
 | 183585 | fünftbesten | — | — | 456069 |
 | 183586 | fünftbester | — | — | 513267 |
-| 183587 | fünfte | — | — | 5909 |
+| 183587 | fünfte | — | kelima | 5909 |
 | 183588 | fünfteiler | — | — | 486901 |
 | 183589 | fünfteilig | — | — | 506453 |
 | 183590 | fünfteilige | — | — | 171562 |
@@ -4582,7 +4582,7 @@
 | 184570 | galeotto | — | — | 389436 |
 | 184571 | galera | — | — | 262697 |
 | 184572 | galeria | — | — | 38474 |
-| 184573 | galerie | — | — | 3559 |
+| 184573 | galerie | — | galeri | 3559 |
 | 184574 | galeriebesitzer | — | — | 541002 |
 | 184575 | galeriebesucher | — | — | 534007 |
 | 184576 | galeriebilder | — | — | 311659 |
@@ -5359,13 +5359,13 @@
 | 185347 | ganymeds | — | — | 520149 |
 | 185348 | ganz | — | — | 100 |
 | 185349 | ganza | — | — | 384386 |
-| 185350 | ganze | — | — | 284 |
+| 185350 | ganze | — | utuh | 284 |
 | 185351 | ganzem | — | — | 15014 |
 | 185352 | ganzen | — | — | 345 |
 | 185353 | ganzenmüller | — | — | 273235 |
 | 185354 | ganzer | — | — | 7005 |
 | 185355 | ganzert | — | — | 405032 |
-| 185356 | ganzes | — | — | 2266 |
+| 185356 | ganzes | — | koma | 2266 |
 | 185357 | ganzfeld | — | — | 499949 |
 | 185358 | ganzfigur | — | — | 506470 |
 | 185359 | ganzfigurige | — | — | 480560 |
@@ -5488,7 +5488,7 @@
 | 185476 | garachico | — | — | 468307 |
 | 185477 | garade | — | — | 585069 |
 | 185478 | garados | — | — | 227511 |
-| 185479 | garage | — | — | 6270 |
+| 185479 | garage | — | garasi | 6270 |
 | 185480 | garageband | — | — | 233601 |
 | 185481 | garagen | — | — | 27553 |
 | 185482 | garagenanlage | — | — | 541013 |
@@ -5527,7 +5527,7 @@
 | 185515 | garantenpflicht | — | — | 427026 |
 | 185516 | garantenstellung | — | — | 221445 |
 | 185517 | garanti | — | — | 389442 |
-| 185518 | garantie | — | — | 6377 |
+| 185518 | garantie | — | garansi | 6377 |
 | 185519 | garantieansprüche | — | — | 415880 |
 | 185520 | garantiebedingungen | — | — | 394534 |
 | 185521 | garantieerklärung | — | — | 181071 |
@@ -6198,7 +6198,7 @@
 | 186186 | garçon | — | — | 151766 |
 | 186187 | garçonne | — | — | 468322 |
 | 186188 | garçons | — | — | 288118 |
-| 186189 | gas | — | — | 2370 |
+| 186189 | gas | — | gas | 2370 |
 | 186190 | gasa | — | — | 438556 |
 | 186191 | gasag | — | — | 143572 |
 | 186192 | gasalarm | — | — | 230510 |
@@ -6587,7 +6587,7 @@
 | 186575 | gastgebende | — | — | 128319 |
 | 186576 | gastgebenden | — | — | 90904 |
 | 186577 | gastgebender | — | — | 499966 |
-| 186578 | gastgeber | — | — | 5910 |
+| 186578 | gastgeber | — | tuan rumah | 5910 |
 | 186579 | gastgeberfamilie | — | — | 432730 |
 | 186580 | gastgeberin | — | — | 34964 |
 | 186581 | gastgeberinnen | — | — | 88318 |
@@ -6949,7 +6949,7 @@
 | 186937 | gattersäge | — | — | 513306 |
 | 186938 | gatti | — | — | 121240 |
 | 186939 | gattiker | — | — | 337190 |
-| 186940 | gattin | — | — | 9507 |
+| 186940 | gattin | — | istri | 9507 |
 | 186941 | gattinara | — | — | 394550 |
 | 186942 | gattinger | — | — | 246143 |
 | 186943 | gattinnen | — | — | 122984 |
@@ -6957,7 +6957,7 @@
 | 186945 | gatto | — | — | 193723 |
 | 186946 | gattopardo | — | — | 450224 |
 | 186947 | gattringer | — | — | 462165 |
-| 186948 | gattung | — | — | 5687 |
+| 186948 | gattung | — | genus | 5687 |
 | 186949 | gattungen | — | — | 11804 |
 | 186950 | gattungs | — | — | 218486 |
 | 186951 | gattungsbegriff | — | — | 167029 |
@@ -7239,7 +7239,7 @@
 | 187227 | gawron | — | — | 499974 |
 | 187228 | gawronski | — | — | 592820 |
 | 187229 | gax | — | — | 577474 |
-| 187230 | gay | — | — | 9160 |
+| 187230 | gay | — | gay | 9160 |
 | 187231 | gaya | — | — | 128322 |
 | 187232 | gayatri | — | — | 252692 |
 | 187233 | gayboy | — | — | 499975 |
@@ -7610,7 +7610,7 @@
 | 187598 | gebiert | — | — | 72962 |
 | 187599 | gebiet | — | — | 1237 |
 | 187600 | gebiete | — | — | 3560 |
-| 187601 | gebieten | — | — | 3786 |
+| 187601 | gebieten | — | aba-aba | 3786 |
 | 187602 | gebietend | — | — | 181079 |
 | 187603 | gebietende | — | — | 350783 |
 | 187604 | gebietenden | — | — | 355512 |
@@ -7709,7 +7709,7 @@
 | 187697 | gebinde | — | — | 92245 |
 | 187698 | gebinden | — | — | 178696 |
 | 187699 | gebirg | — | — | 171573 |
-| 187700 | gebirge | — | — | 7738 |
+| 187700 | gebirge | — | kisaran | 7738 |
 | 187701 | gebirgen | — | — | 53351 |
 | 187702 | gebirges | — | — | 25819 |
 | 187703 | gebirgig | — | — | 176287 |
@@ -7891,7 +7891,7 @@
 | 187879 | gebootet | — | — | 147614 |
 | 187880 | gebor'n | — | — | 324214 |
 | 187881 | gebore | — | — | 328459 |
-| 187882 | geboren | — | — | 1267 |
+| 187882 | geboren | — | lahir | 1267 |
 | 187883 | geborene | — | — | 7874 |
 | 187884 | geborenen | — | — | 13526 |
 | 187885 | geborener | — | — | 33875 |
@@ -8022,7 +8022,7 @@
 | 188010 | gebrauchswerten | — | — | 526928 |
 | 188011 | gebrauchszweck | — | — | 592828 |
 | 188012 | gebrauchsüberlassung | — | — | 299686 |
-| 188013 | gebraucht | — | — | 2038 |
+| 188013 | gebraucht | — | bekas | 2038 |
 | 188014 | gebrauchte | — | — | 12428 |
 | 188015 | gebrauchtem | — | — | 224493 |
 | 188016 | gebrauchten | — | — | 14238 |
@@ -8075,7 +8075,7 @@
 | 188063 | gebrieft | — | — | 173921 |
 | 188064 | gebrmg | — | — | 541041 |
 | 188065 | gebro | — | — | 541042 |
-| 188066 | gebrochen | — | — | 4391 |
+| 188066 | gebrochen | — | rusak | 4391 |
 | 188067 | gebrochene | — | — | 25428 |
 | 188068 | gebrochenem | — | — | 38479 |
 | 188069 | gebrochenen | — | — | 20772 |
@@ -8263,7 +8263,7 @@
 | 188251 | geburtsstätten | — | — | 350785 |
 | 188252 | geburtsszene | — | — | 374476 |
 | 188253 | geburtstadt | — | — | 577490 |
-| 188254 | geburtstag | — | — | 1389 |
+| 188254 | geburtstag | — | ulang tahun | 1389 |
 | 188255 | geburtstage | — | — | 21475 |
 | 188256 | geburtstagen | — | — | 44921 |
 | 188257 | geburtstages | — | — | 29859 |
@@ -8529,7 +8529,7 @@
 | 188517 | gebüh | — | — | 548402 |
 | 188518 | gebühr | — | — | 8517 |
 | 188519 | gebühre | — | — | 108165 |
-| 188520 | gebühren | — | — | 4318 |
+| 188520 | gebühren | — | membayar | 4318 |
 | 188521 | gebührenabrechnung | — | — | 608046 |
 | 188522 | gebührenaufkommen | — | — | 486953 |
 | 188523 | gebührenbefreiung | — | — | 332798 |
@@ -8835,7 +8835,7 @@
 | 188823 | gedenkbücher | — | — | 585112 |
 | 188824 | gedenkdienst | — | — | 204368 |
 | 188825 | gedenke | — | — | 41552 |
-| 188826 | gedenken | — | — | 5561 |
+| 188826 | gedenken | — | memperingati | 5561 |
 | 188827 | gedenkend | — | — | 608050 |
 | 188828 | gedenkens | — | — | 56616 |
 | 188829 | gedenket | — | — | 233626 |
@@ -9059,7 +9059,7 @@
 | 189047 | geduckter | — | — | 276868 |
 | 189048 | gedudel | — | — | 105053 |
 | 189049 | geduftet | — | — | 256076 |
-| 189050 | geduld | — | — | 4234 |
+| 189050 | geduld | — | kesabaran | 4234 |
 | 189051 | gedulde | — | — | 178704 |
 | 189052 | gedulden | — | — | 30338 |
 | 189053 | geduldet | — | — | 16608 |
@@ -9300,7 +9300,7 @@
 | 189288 | gefaengnis | — | — | 212677 |
 | 189289 | gefagt | — | — | 499991 |
 | 189290 | gefahndet | — | — | 61950 |
-| 189291 | gefahr | — | — | 943 |
+| 189291 | gefahr | — | bahaya | 943 |
 | 189292 | gefahren | — | — | 1419 |
 | 189293 | gefahrenabwehr | — | — | 37258 |
 | 189294 | gefahrenanalyse | — | — | 291880 |
@@ -9407,7 +9407,7 @@
 | 189395 | gefal | — | — | 384418 |
 | 189396 | gefall | — | — | 173930 |
 | 189397 | gefalle | — | — | 33330 |
-| 189398 | gefallen | — | — | 858 |
+| 189398 | gefallen | — | suka | 858 |
 | 189399 | gefallende | — | — | 600421 |
 | 189400 | gefallene | — | — | 28913 |
 | 189401 | gefallenem | — | — | 462189 |
@@ -9429,8 +9429,8 @@
 | 189417 | gefaltetes | — | — | 171577 |
 | 189418 | gefalzt | — | — | 249424 |
 | 189419 | gefalzten | — | — | 421462 |
-| 189420 | gefangen | — | — | 3787 |
-| 189421 | gefangene | — | — | 8822 |
+| 189420 | gefangen | — | dijebak | 3787 |
+| 189421 | gefangene | — | tahanan | 8822 |
 | 189422 | gefangenem | — | — | 374483 |
 | 189423 | gefangenen | — | — | 5911 |
 | 189424 | gefangenenaustausch | — | — | 100532 |
@@ -10173,7 +10173,7 @@
 | 190161 | gefügtes | — | — | 570096 |
 | 190162 | gefüh | — | — | 389477 |
 | 190163 | gefühl | — | — | 720 |
-| 190164 | gefühle | — | — | 2267 |
+| 190164 | gefühle | — | perasaan | 2267 |
 | 190165 | gefühlen | — | — | 8518 |
 | 190166 | gefühles | — | — | 513338 |
 | 190167 | gefühlig | — | — | 500001 |
@@ -10546,7 +10546,7 @@
 | 190534 | gegensei | — | — | 585133 |
 | 190535 | gegenseite | — | — | 14471 |
 | 190536 | gegenseiten | — | — | 410411 |
-| 190537 | gegenseitig | — | — | 3031 |
+| 190537 | gegenseitig | — | timbal balik | 3031 |
 | 190538 | gegenseitige | — | — | 12632 |
 | 190539 | gegenseitigem | — | — | 37888 |
 | 190540 | gegenseitigen | — | — | 13527 |
@@ -10664,7 +10664,7 @@
 | 190652 | gegenvorstellung | — | — | 218498 |
 | 190653 | gegenvorstellungen | — | — | 555380 |
 | 190654 | gegenw | — | — | 239835 |
-| 190655 | gegenwart | — | — | 2950 |
+| 190655 | gegenwart | — | kala kini | 2950 |
 | 190656 | gegenwarten | — | — | 534074 |
 | 190657 | gegenwarts | — | — | 191276 |
 | 190658 | gegenwartsanalyse | — | — | 608068 |
@@ -10723,7 +10723,7 @@
 | 190711 | gegenzüge | — | — | 360067 |
 | 190712 | gegenäusserung | — | — | 350795 |
 | 190713 | gegenöffentlichkeit | — | — | 139695 |
-| 190714 | gegenüber | — | — | 430 |
+| 190714 | gegenüber | — | terhadap | 430 |
 | 190715 | gegenübergestanden | — | — | 114535 |
 | 190716 | gegenübergestellt | — | — | 36111 |
 | 190717 | gegenübergestellten | — | — | 513346 |
@@ -10922,7 +10922,7 @@
 | 190910 | gehag | — | — | 456126 |
 | 190911 | gehagelt | — | — | 160271 |
 | 190912 | gehakt | — | — | 183571 |
-| 190913 | gehalt | — | — | 3282 |
+| 190913 | gehalt | — | gaji | 3282 |
 | 190914 | gehalte | — | — | 71915 |
 | 190915 | gehalten | — | — | 1360 |
 | 190916 | gehaltene | — | — | 20119 |
@@ -11731,7 +11731,7 @@
 | 191719 | gehölzgruppen | — | — | 506528 |
 | 191720 | gehölzschnitt | — | — | 450257 |
 | 191721 | gehölzstreifen | — | — | 520215 |
-| 191722 | gehör | — | — | 8992 |
+| 191722 | gehör | — | pendengaran | 8992 |
 | 191723 | gehörbildung | — | — | 160273 |
 | 191724 | gehöre | — | — | 5913 |
 | 191725 | gehören | — | — | 747 |
@@ -12701,7 +12701,7 @@
 | 192689 | gelasianum | — | — | 585152 |
 | 192690 | gelasius | — | — | 221489 |
 | 192691 | gelass | — | — | 364810 |
-| 192692 | gelassen | — | — | 2133 |
+| 192692 | gelassen | — | tenteram | 2133 |
 | 192693 | gelassene | — | — | 75136 |
 | 192694 | gelassenem | — | — | 480626 |
 | 192695 | gelassenen | — | — | 68764 |
@@ -13223,7 +13223,7 @@
 | 193211 | gelegenen | — | — | 5565 |
 | 193212 | gelegener | — | — | 54916 |
 | 193213 | gelegenes | — | — | 42914 |
-| 193214 | gelegenheit | — | — | 1669 |
+| 193214 | gelegenheit | — | kesempatan | 1669 |
 | 193215 | gelegenheiten | — | — | 11390 |
 | 193216 | gelegenheits | — | — | 130194 |
 | 193217 | gelegenheitsarbeit | — | — | 337231 |
@@ -13442,8 +13442,8 @@
 | 193430 | gelichteten | — | — | 480636 |
 | 193431 | gelida | — | — | 616125 |
 | 193432 | gelieben | — | — | 384444 |
-| 193433 | geliebt | — | — | 5566 |
-| 193434 | geliebte | — | — | 7877 |
+| 193433 | geliebt | — | tercinta | 5566 |
+| 193434 | geliebte | — | kekasih | 7877 |
 | 193435 | geliebtem | — | — | 364815 |
 | 193436 | geliebten | — | — | 6883 |
 | 193437 | geliebter | — | — | 22622 |
@@ -13484,7 +13484,7 @@
 | 193472 | gelindeste | — | — | 474547 |
 | 193473 | geling | — | — | 346252 |
 | 193474 | gelinge | — | — | 64801 |
-| 193475 | gelingen | — | — | 5688 |
+| 193475 | gelingen | — | berhasil | 5688 |
 | 193476 | gelingende | — | — | 111332 |
 | 193477 | gelingenden | — | — | 137796 |
 | 193478 | gelingender | — | — | 284356 |
@@ -13671,7 +13671,7 @@
 | 193659 | gelähmten | — | — | 90922 |
 | 193660 | gelähmter | — | — | 167058 |
 | 193661 | gelähmtes | — | — | 548456 |
-| 193662 | gelände | — | — | 2638 |
+| 193662 | gelände | — | medan | 2638 |
 | 193663 | geländeabschnitt | — | — | 534098 |
 | 193664 | geländeabschnitte | — | — | 592896 |
 | 193665 | geländearbeiten | — | — | 415949 |
@@ -14512,7 +14512,7 @@
 | 194500 | gemer | — | — | 562677 |
 | 194501 | gemerkt | — | — | 4857 |
 | 194502 | gemert | — | — | 341706 |
-| 194503 | gemessen | — | — | 4236 |
+| 194503 | gemessen | — | kubur | 4236 |
 | 194504 | gemessene | — | — | 33334 |
 | 194505 | gemessenem | — | — | 399799 |
 | 194506 | gemessenen | — | — | 29865 |
@@ -14834,7 +14834,7 @@
 | 194822 | gemütvoll | — | — | 562681 |
 | 194823 | gemütvolle | — | — | 548462 |
 | 194824 | gemütvollen | — | — | 534119 |
-| 194825 | gen | — | — | 4660 |
+| 194825 | gen | — | gen | 4660 |
 | 194826 | gena | — | — | 105066 |
 | 194827 | genabschnitte | — | — | 600488 |
 | 194828 | genacht | — | — | 480649 |
@@ -15057,7 +15057,7 @@
 | 195045 | gener | — | — | 201731 |
 | 195046 | genera | — | — | 54922 |
 | 195047 | generación | — | — | 527004 |
-| 195048 | general | — | — | 1573 |
+| 195048 | general | — | jenderal | 1573 |
 | 195049 | general's | — | — | 500042 |
 | 195050 | generalabonnement | — | — | 487007 |
 | 195051 | generalabrechnung | — | — | 324258 |
@@ -15311,7 +15311,7 @@
 | 195299 | generated | — | — | 89640 |
 | 195300 | generating | — | — | 259382 |
 | 195301 | generatio | — | — | 243036 |
-| 195302 | generation | — | — | 1748 |
+| 195302 | generation | — | generasi | 1748 |
 | 195303 | generational | — | — | 415968 |
 | 195304 | generatione | — | — | 320053 |
 | 195305 | generationelle | — | — | 541115 |
@@ -15470,7 +15470,7 @@
 | 195458 | genexperiment | — | — | 592915 |
 | 195459 | genexpression | — | — | 130201 |
 | 195460 | genezareth | — | — | 121273 |
-| 195461 | genf | — | — | 6145 |
+| 195461 | genf | — | jenewa | 6145 |
 | 195462 | genfer | — | — | 11178 |
 | 195463 | genfern | — | — | 493485 |
 | 195464 | genfersee | — | — | 114548 |
@@ -15493,7 +15493,7 @@
 | 195481 | genheit | — | — | 600495 |
 | 195482 | geni | — | — | 193760 |
 | 195483 | genia | — | — | 139712 |
-| 195484 | genial | — | — | 5125 |
+| 195484 | genial | — | brilian | 5125 |
 | 195485 | geniale | — | — | 12434 |
 | 195486 | genialem | — | — | 224538 |
 | 195487 | genialen | — | — | 17500 |
@@ -15904,7 +15904,7 @@
 | 195892 | genuesische | — | — | 227566 |
 | 195893 | genuesischen | — | — | 153863 |
 | 195894 | genuesischer | — | — | 480660 |
-| 195895 | genug | — | — | 368 |
+| 195895 | genug | — | cukup | 368 |
 | 195896 | genuge | — | — | 474572 |
 | 195897 | genugen | — | — | 520263 |
 | 195898 | genugend | — | — | 432820 |
@@ -16021,7 +16021,7 @@
 | 196009 | genüg | — | — | 427114 |
 | 196010 | genüge | — | — | 15531 |
 | 196011 | genügen | — | — | 10244 |
-| 196012 | genügend | — | — | 2686 |
+| 196012 | genügend | — | baik | 2686 |
 | 196013 | genügende | — | — | 92267 |
 | 196014 | genügendem | — | — | 311725 |
 | 196015 | genügenden | — | — | 132067 |
@@ -16268,7 +16268,7 @@
 | 196256 | geordneteren | — | — | 600505 |
 | 196257 | geordnetes | — | — | 75142 |
 | 196258 | georeferenzierung | — | — | 562705 |
-| 196259 | georg | — | — | 1785 |
+| 196259 | georg | — | georgius | 1785 |
 | 196260 | george | — | — | 2134 |
 | 196261 | george's | — | — | 153864 |
 | 196262 | georgen | — | — | 21840 |
@@ -16678,7 +16678,7 @@
 | 196666 | geputzter | — | — | 548483 |
 | 196667 | geputztes | — | — | 555445 |
 | 196668 | gepuzzelt | — | — | 474578 |
-| 196669 | gepäck | — | — | 6035 |
+| 196669 | gepäck | — | bagasi | 6035 |
 | 196670 | gepäckabfertigung | — | — | 243048 |
 | 196671 | gepäckablage | — | — | 186164 |
 | 196672 | gepäckablagen | — | — | 320060 |
@@ -17394,7 +17394,7 @@
 | 197382 | gerillte | — | — | 384479 |
 | 197383 | gerillten | — | — | 346277 |
 | 197384 | gerin | — | — | 295828 |
-| 197385 | gering | — | — | 3224 |
+| 197385 | gering | — | kecil | 3224 |
 | 197386 | geringas | — | — | 374534 |
 | 197387 | geringe | — | — | 4014 |
 | 197388 | geringelt | — | — | 130209 |
@@ -17485,7 +17485,7 @@
 | 197473 | geripptes | — | — | 324273 |
 | 197474 | geris | — | — | 592933 |
 | 197475 | gerisch | — | — | 262772 |
-| 197476 | gerissen | — | — | 6497 |
+| 197476 | gerissen | — | lihai | 6497 |
 | 197477 | gerissene | — | — | 62891 |
 | 197478 | gerissenem | — | — | 394639 |
 | 197479 | gerissenen | — | — | 61075 |
@@ -17637,7 +17637,7 @@
 | 197625 | germteig | — | — | 410476 |
 | 197626 | germund | — | — | 534156 |
 | 197627 | germán | — | — | 291920 |
-| 197628 | gern | — | — | 583 |
+| 197628 | gern | — | suka | 583 |
 | 197629 | gernach | — | — | 600521 |
 | 197630 | gernand | — | — | 520282 |
 | 197631 | gernandt | — | — | 315884 |
@@ -19018,7 +19018,7 @@
 | 199006 | gescheh | — | — | 415997 |
 | 199007 | gescheh'n | — | — | 149760 |
 | 199008 | geschehe | — | — | 26693 |
-| 199009 | geschehen | — | — | 1420 |
+| 199009 | geschehen | — | terjadi | 1420 |
 | 199010 | geschehende | — | — | 577589 |
 | 199011 | geschehene | — | — | 47102 |
 | 199012 | geschehenen | — | — | 93545 |
@@ -19313,7 +19313,7 @@
 | 199301 | geschicklichkeitsspielen | — | — | 291934 |
 | 199302 | geschicklichkeitsübungen | — | — | 468454 |
 | 199303 | geschicks | — | — | 153872 |
-| 199304 | geschickt | — | — | 1997 |
+| 199304 | geschickt | — | mahir | 1997 |
 | 199305 | geschickte | — | — | 26281 |
 | 199306 | geschicktem | — | — | 249483 |
 | 199307 | geschickten | — | — | 40257 |
@@ -19590,7 +19590,7 @@
 | 199578 | geschlitzter | — | — | 513437 |
 | 199579 | geschloss | — | — | 577610 |
 | 199580 | geschlosse | — | — | 570184 |
-| 199581 | geschlossen | — | — | 1574 |
+| 199581 | geschlossen | — | tertutup | 1574 |
 | 199582 | geschlossene | — | — | 7153 |
 | 199583 | geschlossenem | — | — | 37268 |
 | 199584 | geschlossenen | — | — | 5567 |
@@ -19624,7 +19624,7 @@
 | 199612 | geschlürft | — | — | 207189 |
 | 199613 | geschm | — | — | 444443 |
 | 199614 | geschmachtet | — | — | 493516 |
-| 199615 | geschmack | — | — | 2371 |
+| 199615 | geschmack | — | rasa | 2371 |
 | 199616 | geschmacke | — | — | 450325 |
 | 199617 | geschmackes | — | — | 218532 |
 | 199618 | geschmacklich | — | — | 31807 |

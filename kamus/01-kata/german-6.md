@@ -823,7 +823,7 @@
 | 100811 | courvoisier | — | — | 201347 |
 | 100812 | cous | — | — | 198624 |
 | 100813 | couscous | — | — | 53235 |
-| 100814 | cousin | — | — | 9137 |
+| 100814 | cousin | — | sepupu | 9137 |
 | 100815 | cousinchen | — | — | 218079 |
 | 100816 | cousine | — | — | 10948 |
 | 100817 | cousinen | — | — | 42116 |
@@ -3031,7 +3031,7 @@
 | 103019 | dabbur | — | — | 239397 |
 | 103020 | dabe | — | — | 112680 |
 | 103021 | dabehalten | — | — | 239398 |
-| 103022 | dabei | — | — | 147 |
+| 103022 | dabei | — | permainan | 147 |
 | 103023 | dabeibleiben | — | — | 171245 |
 | 103024 | dabeigeblieben | — | — | 492541 |
 | 103025 | dabeigehabt | — | — | 233176 |
@@ -3729,7 +3729,7 @@
 | 103717 | daim | — | — | 149429 |
 | 103718 | daimagüler | — | — | 364161 |
 | 103719 | daimer | — | — | 486143 |
-| 103720 | daimler | — | — | 8341 |
+| 103720 | daimler | — | mercy | 8341 |
 | 103721 | daimlerchrysler | — | — | 131785 |
 | 103722 | daimlers | — | — | 183245 |
 | 103723 | daimlerstrasse | — | — | 185777 |
@@ -3963,7 +3963,7 @@
 | 103951 | damaligen | — | — | 3088 |
 | 103952 | damaliger | — | — | 22930 |
 | 103953 | damaliges | — | — | 82000 |
-| 103954 | damals | — | — | 414 |
+| 103954 | damals | — | saat itu | 414 |
 | 103955 | daman | — | — | 350150 |
 | 103956 | damanhur | — | — | 378768 |
 | 103957 | damann | — | — | 561675 |
@@ -4355,7 +4355,7 @@
 | 104343 | dan | — | — | 4300 |
 | 104344 | dan's | — | — | 404322 |
 | 104345 | dana | — | — | 16290 |
-| 104346 | danach | — | — | 405 |
+| 104346 | danach | — | lalu | 405 |
 | 104347 | danae | — | — | 124521 |
 | 104348 | danaer | — | — | 614883 |
 | 104349 | danaergeschenk | — | — | 492562 |
@@ -4789,7 +4789,7 @@
 | 104777 | daras | — | — | 437761 |
 | 104778 | darat | — | — | 614887 |
 | 104779 | darau | — | — | 280046 |
-| 104780 | darauf | — | — | 264 |
+| 104780 | darauf | — | setelah | 264 |
 | 104781 | darauff | — | — | 248955 |
 | 104782 | darauffolgend | — | — | 203993 |
 | 104783 | darauffolgende | — | — | 54815 |
@@ -4977,7 +4977,7 @@
 | 104965 | darlegungen | — | — | 107945 |
 | 104966 | darlegungs | — | — | 212323 |
 | 104967 | darlegungslast | — | — | 269238 |
-| 104968 | darlehen | — | — | 9839 |
+| 104968 | darlehen | — | pinjaman | 9839 |
 | 104969 | darlehens | — | — | 57390 |
 | 104970 | darlehensantrag | — | — | 467522 |
 | 104971 | darlehensaufnahme | — | — | 341055 |
@@ -5016,7 +5016,7 @@
 | 105004 | darlings | — | — | 171252 |
 | 105005 | darlington | — | — | 135574 |
 | 105006 | darlton | — | — | 307073 |
-| 105007 | darm | — | — | 8495 |
+| 105007 | darm | — | usus | 8495 |
 | 105008 | darmabschnitt | — | — | 354902 |
 | 105009 | darmabschnitte | — | — | 431974 |
 | 105010 | darmabschnitten | — | — | 547427 |
@@ -5371,7 +5371,7 @@
 | 105359 | dasleben | — | — | 505566 |
 | 105360 | dasn | — | — | 303066 |
 | 105361 | dasp | — | — | 554386 |
-| 105362 | dass | — | — | 27 |
+| 105362 | dass | — | bahwa | 27 |
 | 105363 | dassa | — | — | 431979 |
 | 105364 | dassault | — | — | 88154 |
 | 105365 | dassd | — | — | 166740 |
@@ -5907,7 +5907,7 @@
 | 105895 | datierungen | — | — | 90726 |
 | 105896 | datierungsmethoden | — | — | 479796 |
 | 105897 | datin | — | — | 388797 |
-| 105898 | dating | — | — | 6740 |
+| 105898 | dating | — | kencan | 6740 |
 | 105899 | datingplattform | — | — | 341064 |
 | 105900 | datingportalen | — | — | 404335 |
 | 105901 | datings | — | — | 276387 |
@@ -6744,7 +6744,7 @@
 | 106732 | debatin | — | — | 291364 |
 | 106733 | debating | — | — | 307083 |
 | 106734 | debattanten | — | — | 584067 |
-| 106735 | debatte | — | — | 2361 |
+| 106735 | debatte | — | debat | 2361 |
 | 106736 | debatten | — | — | 8646 |
 | 106737 | debattenbeitrag | — | — | 162270 |
 | 106738 | debattenbeiträge | — | — | 295268 |
@@ -6841,7 +6841,7 @@
 | 106829 | debuts | — | — | 345602 |
 | 106830 | deby | — | — | 455403 |
 | 106831 | debye | — | — | 145367 |
-| 106832 | debüt | — | — | 6483 |
+| 106832 | debüt | — | debut | 6483 |
 | 106833 | debütalbum | — | — | 37176 |
 | 106834 | debütalbums | — | — | 175965 |
 | 106835 | debütant | — | — | 82004 |
@@ -7444,7 +7444,7 @@
 | 107432 | definitely | — | — | 126325 |
 | 107433 | definiten | — | — | 373797 |
 | 107434 | definitheit | — | — | 378792 |
-| 107435 | definition | — | — | 3212 |
+| 107435 | definition | — | definisi | 3212 |
 | 107436 | definitione | — | — | 540134 |
 | 107437 | definitionem | — | — | 80845 |
 | 107438 | definitionen | — | — | 14206 |
@@ -8762,7 +8762,7 @@
 | 108750 | demokraten | — | — | 6861 |
 | 108751 | demokrati | — | — | 262282 |
 | 108752 | demokratia | — | — | 492610 |
-| 108753 | demokratie | — | — | 1446 |
+| 108753 | demokratie | — | demokrasi | 1446 |
 | 108754 | demokratieabbau | — | — | 252281 |
 | 108755 | demokratieabgabe | — | — | 404362 |
 | 108756 | demokratiebegriff | — | — | 373811 |
@@ -8894,7 +8894,7 @@
 | 108882 | demonstratoren | — | — | 455422 |
 | 108883 | demonstrators | — | — | 420727 |
 | 108884 | demonstriere | — | — | 96142 |
-| 108885 | demonstrieren | — | — | 6365 |
+| 108885 | demonstrieren | — | pameran | 6365 |
 | 108886 | demonstrierend | — | — | 373815 |
 | 108887 | demonstrierende | — | — | 100335 |
 | 108888 | demonstrierenden | — | — | 74983 |
@@ -9612,7 +9612,7 @@
 | 109600 | depository | — | — | 276404 |
 | 109601 | deposits | — | — | 147345 |
 | 109602 | depositum | — | — | 162285 |
-| 109603 | depot | — | — | 9840 |
+| 109603 | depot | — | depot | 9840 |
 | 109604 | depotbank | — | — | 135587 |
 | 109605 | depotbanken | — | — | 350201 |
 | 109606 | depoteröffnung | — | — | 443626 |
@@ -9654,7 +9654,7 @@
 | 109642 | depressa | — | — | 299178 |
 | 109643 | depressed | — | — | 336642 |
 | 109644 | depressing | — | — | 561734 |
-| 109645 | depression | — | — | 6741 |
+| 109645 | depression | — | depresi | 6741 |
 | 109646 | depressionen | — | — | 7856 |
 | 109647 | depressions | — | — | 169009 |
 | 109648 | depressionsbehandlung | — | — | 607130 |
@@ -10554,7 +10554,7 @@
 | 110542 | detachierten | — | — | 519352 |
 | 110543 | detachment | — | — | 295289 |
 | 110544 | detag | — | — | 569183 |
-| 110545 | detail | — | — | 4384 |
+| 110545 | detail | — | rinci | 4384 |
 | 110546 | detailanalyse | — | — | 359495 |
 | 110547 | detailanalysen | — | — | 540174 |
 | 110548 | detailangaben | — | — | 258925 |
@@ -10936,7 +10936,7 @@
 | 110924 | deutlichstes | — | — | 388844 |
 | 110925 | deuts | — | — | 221056 |
 | 110926 | deutsc | — | — | 265734 |
-| 110927 | deutsch | — | — | 458 |
+| 110927 | deutsch | — | bahasa jerman | 458 |
 | 110928 | deutschalnd | — | — | 393896 |
 | 110929 | deutschamerikaner | — | — | 255670 |
 | 110930 | deutschamerikanische | — | — | 373832 |
@@ -11002,7 +11002,7 @@
 | 110990 | deutschl | — | — | 171280 |
 | 110991 | deutschla | — | — | 547512 |
 | 110992 | deutschlan | — | — | 269277 |
-| 110993 | deutschland | — | — | 133 |
+| 110993 | deutschland | — | jerman | 133 |
 | 110994 | deutschland's | — | — | 190938 |
 | 110995 | deutschlandachter | — | — | 569188 |
 | 110996 | deutschlandaufenthalt | — | — | 473762 |
@@ -11404,7 +11404,7 @@
 | 111392 | deza | — | — | 227165 |
 | 111393 | deze | — | — | 258932 |
 | 111394 | dezem | — | — | 591885 |
-| 111395 | dezember | — | — | 733 |
+| 111395 | dezember | — | desember | 733 |
 | 111396 | dezemberausgabe | — | — | 315292 |
 | 111397 | dezemberheft | — | — | 576565 |
 | 111398 | dezemberhälfte | — | — | 368993 |
@@ -11656,7 +11656,7 @@
 | 111644 | diaghilew | — | — | 540190 |
 | 111645 | diagn | — | — | 614997 |
 | 111646 | diagne | — | — | 173619 |
-| 111647 | diagnose | — | — | 5115 |
+| 111647 | diagnose | — | diagnosis | 5115 |
 | 111648 | diagnosed | — | — | 455440 |
 | 111649 | diagnosedaten | — | — | 499183 |
 | 111650 | diagnosefindung | — | — | 404380 |
@@ -12092,7 +12092,7 @@
 | 112080 | dichroismus | — | — | 561763 |
 | 112081 | dichroitische | — | — | 547530 |
 | 112082 | dichroitischen | — | — | 584146 |
-| 112083 | dicht | — | — | 2864 |
+| 112083 | dicht | — | kedap | 2864 |
 | 112084 | dichtauf | — | — | 393906 |
 | 112085 | dichtbebauten | — | — | 554462 |
 | 112086 | dichtbesiedelte | — | — | 409740 |
@@ -12426,7 +12426,7 @@
 | 112414 | die | — | itu | 1 |
 | 112415 | die's | — | — | 50114 |
 | 112416 | dieaussenseiter | — | — | 492644 |
-| 112417 | dieb | — | — | 9484 |
+| 112417 | dieb | — | pencuri | 9484 |
 | 112418 | diebach | — | — | 160005 |
 | 112419 | diebe | — | — | 10951 |
 | 112420 | diebel | — | — | 303111 |
@@ -12459,7 +12459,7 @@
 | 112447 | diebolt | — | — | 607179 |
 | 112448 | diebs | — | — | 248990 |
 | 112449 | diebsgut | — | — | 437837 |
-| 112450 | diebstahl | — | — | 6018 |
+| 112450 | diebstahl | — | pencurian | 6018 |
 | 112451 | diebstahles | — | — | 354962 |
 | 112452 | diebstahls | — | — | 28408 |
 | 112453 | diebstahlsanzeige | — | — | 505640 |
@@ -12636,7 +12636,7 @@
 | 112624 | dienstabzeichen | — | — | 311177 |
 | 112625 | dienstadel | — | — | 378836 |
 | 112626 | dienstadt | — | — | 547537 |
-| 112627 | dienstag | — | — | 1852 |
+| 112627 | dienstag | — | hari selasa | 1852 |
 | 112628 | dienstagabend | — | — | 24921 |
 | 112629 | dienstagabends | — | — | 378837 |
 | 112630 | dienstage | — | — | 173627 |
@@ -13101,7 +13101,7 @@
 | 113089 | diesdorfer | — | — | 345647 |
 | 113090 | diese | — | ini | 75 |
 | 113091 | diesee | — | — | 479875 |
-| 113092 | diesel | — | — | 4474 |
+| 113092 | diesel | — | mesin diesel | 4474 |
 | 113093 | dieselabgase | — | — | 287650 |
 | 113094 | dieselabgasen | — | — | 409745 |
 | 113095 | dieselaffäre | — | — | 204024 |
@@ -13577,7 +13577,7 @@
 | 113565 | digipak | — | — | 252299 |
 | 113566 | digit | — | — | 94729 |
 | 113567 | digita | — | — | 547551 |
-| 113568 | digital | — | — | 4003 |
+| 113568 | digital | — | digital | 4003 |
 | 113569 | digitalagentur | — | — | 443668 |
 | 113570 | digitalanzeige | — | — | 262309 |
 | 113571 | digitalanzeigen | — | — | 591910 |
@@ -13897,7 +13897,7 @@
 | 113885 | dimdi | — | — | 209564 |
 | 113886 | dime | — | — | 104859 |
 | 113887 | dimenhydrinat | — | — | 426395 |
-| 113888 | dimension | — | — | 6862 |
+| 113888 | dimension | — | matra | 6862 |
 | 113889 | dimensional | — | — | 98886 |
 | 113890 | dimensionale | — | — | 89471 |
 | 113891 | dimensionalen | — | — | 74991 |
@@ -14465,7 +14465,7 @@
 | 114453 | direito | — | — | 432062 |
 | 114454 | direitos | — | — | 607197 |
 | 114455 | direk | — | — | 198676 |
-| 114456 | direkt | — | — | 371 |
+| 114456 | direkt | — | langsung | 371 |
 | 114457 | direktabnahme | — | — | 124541 |
 | 114458 | direktanbindung | — | — | 479890 |
 | 114459 | direktanlage | — | — | 554498 |
@@ -14963,7 +14963,7 @@
 | 114951 | diskus | — | — | 32758 |
 | 114952 | diskusion | — | — | 139426 |
 | 114953 | diskusionen | — | — | 230139 |
-| 114954 | diskussion | — | — | 1354 |
+| 114954 | diskussion | — | diskusi | 1354 |
 | 114955 | diskussionen | — | — | 3849 |
 | 114956 | diskussions | — | — | 72849 |
 | 114957 | diskussionsabend | — | — | 160015 |
@@ -15130,7 +15130,7 @@
 | 115118 | displaced | — | — | 124544 |
 | 115119 | displacement | — | — | 164459 |
 | 115120 | displacements | — | — | 533280 |
-| 115121 | display | — | — | 7415 |
+| 115121 | display | — | layar | 7415 |
 | 115122 | displayauflösung | — | — | 540229 |
 | 115123 | displaybruch | — | — | 519398 |
 | 115124 | displayed | — | — | 388883 |
@@ -15252,7 +15252,7 @@
 | 115240 | disserta | — | — | 554506 |
 | 115241 | dissertanten | — | — | 426404 |
 | 115242 | dissertatio | — | — | 135606 |
-| 115243 | dissertation | — | — | 7416 |
+| 115243 | dissertation | — | disertasi | 7416 |
 | 115244 | dissertationen | — | — | 36606 |
 | 115245 | dissertationes | — | — | 291414 |
 | 115246 | dissertations | — | — | 242630 |
@@ -15323,7 +15323,7 @@
 | 115311 | distans | — | — | 399124 |
 | 115312 | distant | — | — | 114336 |
 | 115313 | distante | — | — | 615054 |
-| 115314 | distanz | — | — | 4652 |
+| 115314 | distanz | — | jarak | 4652 |
 | 115315 | distanzen | — | — | 21792 |
 | 115316 | distanziere | — | — | 51600 |
 | 115317 | distanzieren | — | — | 15249 |
@@ -15749,7 +15749,7 @@
 | 115737 | divise | — | — | 420782 |
 | 115738 | divisi | — | — | 554509 |
 | 115739 | divisio | — | — | 311205 |
-| 115740 | division | — | — | 7568 |
+| 115740 | division | — | divisi | 7568 |
 | 115741 | divisional | — | — | 319564 |
 | 115742 | divisione | — | — | 245773 |
 | 115743 | divisionen | — | — | 27947 |
@@ -15818,7 +15818,7 @@
 | 115806 | diário | — | — | 239481 |
 | 115807 | diä | — | — | 409769 |
 | 115808 | diärese | — | — | 607218 |
-| 115809 | diät | — | — | 8150 |
+| 115809 | diät | — | emolumen | 8150 |
 | 115810 | diätassistent | — | — | 505682 |
 | 115811 | diätassistenten | — | — | 236448 |
 | 115812 | diätassistentin | — | — | 245774 |
@@ -16653,7 +16653,7 @@
 | 116641 | doliwa | — | — | 576624 |
 | 116642 | doll | — | — | 13043 |
 | 116643 | dolla | — | — | 218164 |
-| 116644 | dollar | — | — | 979 |
+| 116644 | dollar | — | dolar | 979 |
 | 116645 | dollard | — | — | 291422 |
 | 116646 | dollarkurs | — | — | 183278 |
 | 116647 | dollarkurses | — | — | 554517 |
@@ -16752,7 +16752,7 @@
 | 116740 | dolz | — | — | 443694 |
 | 116741 | dolzer | — | — | 303143 |
 | 116742 | dolzhenko | — | — | 505696 |
-| 116743 | dom | — | — | 4838 |
+| 116743 | dom | — | katedral | 4838 |
 | 116744 | doma | — | — | 173647 |
 | 116745 | domagk | — | — | 258952 |
 | 116746 | domagkstrasse | — | — | 533293 |
@@ -17177,7 +17177,7 @@
 | 117165 | donatos | — | — | 599542 |
 | 117166 | donats | — | — | 499251 |
 | 117167 | donatus | — | — | 106448 |
-| 117168 | donau | — | — | 5434 |
+| 117168 | donau | — | donau | 5434 |
 | 117169 | donauabschnitt | — | — | 607236 |
 | 117170 | donauabwärts | — | — | 315341 |
 | 117171 | donauarm | — | — | 526096 |
@@ -17403,7 +17403,7 @@
 | 117391 | donnerskirchen | — | — | 307152 |
 | 117392 | donnersmarck | — | — | 145399 |
 | 117393 | donnerst | — | — | 242642 |
-| 117394 | donnerstag | — | — | 1809 |
+| 117394 | donnerstag | — | kamis | 1809 |
 | 117395 | donnerstagabend | — | — | 25368 |
 | 117396 | donnerstagabends | — | — | 467630 |
 | 117397 | donnerstagausgabe | — | — | 467631 |
@@ -17948,7 +17948,7 @@
 | 117936 | doppelsystem | — | — | 437896 |
 | 117937 | doppelsäulen | — | — | 449605 |
 | 117938 | doppelt | — | — | 2865 |
-| 117939 | doppelte | — | — | 5116 |
+| 117939 | doppelte | — | ganda | 5116 |
 | 117940 | doppelteam | — | — | 576643 |
 | 117941 | doppeltem | — | — | 46260 |
 | 117942 | doppelten | — | — | 9140 |
@@ -18583,7 +18583,7 @@
 | 118571 | dosbox | — | — | 249021 |
 | 118572 | dosch | — | — | 188390 |
 | 118573 | doschd | — | — | 526120 |
-| 118574 | dose | — | — | 8151 |
+| 118574 | dose | — | kaleng | 8151 |
 | 118575 | dosen | — | — | 8345 |
 | 118576 | dosenbach | — | — | 584245 |
 | 118577 | dosenbeatz | — | — | 50881 |
@@ -18730,7 +18730,7 @@
 | 118718 | doubek | — | — | 455514 |
 | 118719 | doubeln | — | — | 355009 |
 | 118720 | doubelte | — | — | 526121 |
-| 118721 | double | — | — | 8798 |
+| 118721 | double | — | kembaran | 8798 |
 | 118722 | doublebass | — | — | 492716 |
 | 118723 | doublecheck | — | — | 295346 |
 | 118724 | doubleclick | — | — | 383907 |
@@ -19252,7 +19252,7 @@
 | 119240 | dralles | — | — | 479935 |
 | 119241 | dralon | — | — | 584262 |
 | 119242 | dram | — | — | 104874 |
-| 119243 | drama | — | — | 3780 |
+| 119243 | drama | — | drama | 3780 |
 | 119244 | dramamine | — | — | 519446 |
 | 119245 | dramaqueen | — | — | 233259 |
 | 119246 | dramas | — | — | 36053 |
@@ -19414,7 +19414,7 @@
 | 119402 | drau | — | — | 34336 |
 | 119403 | draudt | — | — | 519450 |
 | 119404 | drauen | — | — | 303167 |
-| 119405 | drauf | — | — | 717 |
+| 119405 | drauf | — | tinggi | 717 |
 | 119406 | draufdrücken | — | — | 272851 |
 | 119407 | draufdrückt | — | — | 554553 |
 | 119408 | draufgabe | — | — | 209588 |
@@ -19603,7 +19603,7 @@
 | 119591 | drechslerei | — | — | 283902 |
 | 119592 | drechslermeister | — | — | 345703 |
 | 119593 | drechslers | — | — | 369060 |
-| 119594 | dreck | — | — | 4004 |
+| 119594 | dreck | — | ampas | 4004 |
 | 119595 | dreckarbeit | — | — | 505736 |
 | 119596 | drecker | — | — | 359562 |
 | 119597 | dreckhaufen | — | — | 443728 |

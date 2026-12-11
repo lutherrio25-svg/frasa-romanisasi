@@ -128,7 +128,7 @@
 | 220116 | gülte | — | — | 555676 |
 | 220117 | gültekin | — | — | 324409 |
 | 220118 | gülten | — | — | 218610 |
-| 220119 | gültig | — | — | 6273 |
+| 220119 | gültig | — | valid | 6273 |
 | 220120 | gültige | — | — | 11402 |
 | 220121 | gültigem | — | — | 112990 |
 | 220122 | gültigen | — | — | 8831 |
@@ -330,7 +330,7 @@
 | 220318 | gütel | — | — | 585484 |
 | 220319 | güten | — | — | 351002 |
 | 220320 | gütenbach | — | — | 227680 |
-| 220321 | güter | — | — | 5810 |
+| 220321 | güter | — | barang-barang | 5810 |
 | 220322 | güterabfertigung | — | — | 389716 |
 | 220323 | güterabwägung | — | — | 156091 |
 | 220324 | güterangebot | — | — | 570422 |
@@ -471,7 +471,7 @@
 | 220459 | główny | — | — | 577809 |
 | 220460 | gū | — | — | 593209 |
 | 220461 | h'ghar | — | — | 410661 |
-| 220462 | ha | — | — | 1711 |
+| 220462 | ha | — | ha | 1711 |
 | 220463 | ha'm | — | — | 303830 |
 | 220464 | haa | — | — | 105118 |
 | 220465 | haaa | — | — | 224673 |
@@ -532,7 +532,7 @@
 | 220520 | haardorf | — | — | 520533 |
 | 220521 | haardt | — | — | 132145 |
 | 220522 | haardter | — | — | 600802 |
-| 220523 | haare | — | — | 1960 |
+| 220523 | haare | — | rambut | 1960 |
 | 220524 | haarefärben | — | — | 341895 |
 | 220525 | haaren | — | — | 5697 |
 | 220526 | haarener | — | — | 456394 |
@@ -750,7 +750,7 @@
 | 220738 | habelt | — | — | 252864 |
 | 220739 | habem | — | — | 158248 |
 | 220740 | habemus | — | — | 134035 |
-| 220741 | haben | — | — | 50 |
+| 220741 | haben | — | punya | 50 |
 | 220742 | haben's | — | — | 26289 |
 | 220743 | habend | — | — | 147732 |
 | 220744 | habende | — | — | 204500 |
@@ -1026,7 +1026,7 @@
 | 221014 | hackenschmidt | — | — | 288323 |
 | 221015 | hackentrick | — | — | 369834 |
 | 221016 | hackepeter | — | — | 183693 |
-| 221017 | hacker | — | — | 8027 |
+| 221017 | hacker | — | peretas | 8027 |
 | 221018 | hackerangriff | — | — | 65825 |
 | 221019 | hackerangriffe | — | — | 105123 |
 | 221020 | hackerangriffen | — | — | 134037 |
@@ -1475,7 +1475,7 @@
 | 221463 | haftbar | — | — | 33909 |
 | 221464 | haftbarkeit | — | — | 199134 |
 | 221465 | haftbedingungen | — | — | 60238 |
-| 221466 | haftbefehl | — | — | 9878 |
+| 221466 | haftbefehl | — | surat perintah | 9878 |
 | 221467 | haftbefehle | — | — | 43654 |
 | 221468 | haftbefehlen | — | — | 145737 |
 | 221469 | haftbefehls | — | — | 78713 |
@@ -1556,7 +1556,7 @@
 | 221544 | haftsumme | — | — | 468676 |
 | 221545 | haftunfähig | — | — | 433056 |
 | 221546 | haftunfähigkeit | — | — | 555695 |
-| 221547 | haftung | — | — | 9171 |
+| 221547 | haftung | — | adhesi | 9171 |
 | 221548 | haftungen | — | — | 130276 |
 | 221549 | haftungs | — | — | 193869 |
 | 221550 | haftungsanspruch | — | — | 480924 |
@@ -1778,7 +1778,7 @@
 | 221766 | hague | — | — | 54170 |
 | 221767 | haguenau | — | — | 280751 |
 | 221768 | hah | — | — | 27128 |
-| 221769 | haha | — | — | 3438 |
+| 221769 | haha | — | wkwkwk | 3438 |
 | 221770 | hahaa | — | — | 78714 |
 | 221771 | hahaaa | — | — | 585506 |
 | 221772 | hahah | — | — | 60239 |
@@ -2171,7 +2171,7 @@
 | 222159 | halasz | — | — | 400028 |
 | 222160 | halawa | — | — | 456414 |
 | 222161 | halay | — | — | 513697 |
-| 222162 | halb | — | — | 1786 |
+| 222162 | halb | — | setengah | 1786 |
 | 222163 | halbach | — | — | 68815 |
 | 222164 | halbachs | — | — | 500309 |
 | 222165 | halbachse | — | — | 256245 |
@@ -2352,7 +2352,7 @@
 | 222340 | halbierung | — | — | 54957 |
 | 222341 | halbig | — | — | 174069 |
 | 222342 | halbindianer | — | — | 570446 |
-| 222343 | halbinsel | — | — | 7744 |
+| 222343 | halbinsel | — | semenanjung | 7744 |
 | 222344 | halbinseln | — | — | 132155 |
 | 222345 | halbitaliener | — | — | 577827 |
 | 222346 | halbjahr | — | — | 10059 |
@@ -2814,7 +2814,7 @@
 | 222802 | hallburg | — | — | 520559 |
 | 222803 | halldor | — | — | 337432 |
 | 222804 | halldór | — | — | 421763 |
-| 222805 | halle | — | — | 1422 |
+| 222805 | halle | — | aula | 1422 |
 | 222806 | halleck | — | — | 394843 |
 | 222807 | halleffekt | — | — | 541464 |
 | 222808 | hallein | — | — | 49421 |
@@ -3181,7 +3181,7 @@
 | 223169 | halswirbelsäulen | — | — | 563024 |
 | 223170 | halswunde | — | — | 351035 |
 | 223171 | halsöffnung | — | — | 520562 |
-| 223172 | halt | — | — | 361 |
+| 223172 | halt | — | halte | 361 |
 | 223173 | halt's | — | — | 66814 |
 | 223174 | haltbar | — | — | 13995 |
 | 223175 | haltbare | — | — | 55825 |
@@ -3261,7 +3261,7 @@
 | 223249 | haltestangen | — | — | 215737 |
 | 223250 | haltestation | — | — | 346471 |
 | 223251 | haltestationen | — | — | 480941 |
-| 223252 | haltestelle | — | — | 7013 |
+| 223252 | haltestelle | — | halte bus | 7013 |
 | 223253 | haltestellen | — | — | 15036 |
 | 223254 | haltestellenbereich | — | — | 541466 |
 | 223255 | haltestellenschild | — | — | 506867 |
@@ -3301,7 +3301,7 @@
 | 223289 | haltrich | — | — | 570458 |
 | 223290 | halts | — | — | 29409 |
 | 223291 | haltstelle | — | — | 324431 |
-| 223292 | haltung | — | — | 2470 |
+| 223292 | haltung | — | bantalan | 2470 |
 | 223293 | haltungen | — | — | 29410 |
 | 223294 | haltungs | — | — | 145740 |
 | 223295 | haltungsbedingungen | — | — | 73045 |
@@ -3403,7 +3403,7 @@
 | 223391 | hamburg | — | — | 522 |
 | 223392 | hamburgensien | — | — | 513707 |
 | 223393 | hamburgensis | — | — | 416216 |
-| 223394 | hamburger | — | — | 2043 |
+| 223394 | hamburger | — | hamburger | 2043 |
 | 223395 | hamburgerbrötchen | — | — | 593248 |
 | 223396 | hamburgerin | — | — | 117964 |
 | 223397 | hamburgerinnen | — | — | 181243 |
@@ -3517,7 +3517,7 @@
 | 223505 | hammelstein | — | — | 474836 |
 | 223506 | hammen | — | — | 288343 |
 | 223507 | hammenstedt | — | — | 493766 |
-| 223508 | hammer | — | — | 3164 |
+| 223508 | hammer | — | palu | 3164 |
 | 223509 | hammerau | — | — | 570461 |
 | 223510 | hammerbach | — | — | 303855 |
 | 223511 | hammerbacher | — | — | 249615 |
@@ -3843,7 +3843,7 @@
 | 223831 | handelfmeter | — | — | 143693 |
 | 223832 | handelingen | — | — | 506877 |
 | 223833 | handelmann | — | — | 513710 |
-| 223834 | handeln | — | — | 1495 |
+| 223834 | handeln | — | berdagang | 1495 |
 | 223835 | handelnd | — | — | 109843 |
 | 223836 | handelnde | — | — | 47127 |
 | 223837 | handelnden | — | — | 28939 |
@@ -4814,7 +4814,7 @@
 | 224802 | handweiser | — | — | 324444 |
 | 224803 | handwerck | — | — | 520579 |
 | 224804 | handwerg | — | — | 527345 |
-| 224805 | handwerk | — | — | 5047 |
+| 224805 | handwerk | — | kerajinan | 5047 |
 | 224806 | handwerke | — | — | 82243 |
 | 224807 | handwerken | — | — | 99164 |
 | 224808 | handwerker | — | — | 5458 |
@@ -5053,7 +5053,7 @@
 | 225041 | hanft | — | — | 295975 |
 | 225042 | hanfverband | — | — | 199156 |
 | 225043 | hanföl | — | — | 230713 |
-| 225044 | hang | — | — | 7745 |
+| 225044 | hang | — | lereng | 7745 |
 | 225045 | hanga | — | — | 374762 |
 | 225046 | hangabwärts | — | — | 227696 |
 | 225047 | hangar | — | — | 35554 |
@@ -5195,7 +5195,7 @@
 | 225183 | hannen | — | — | 204529 |
 | 225184 | hanner | — | — | 303870 |
 | 225185 | hannerl | — | — | 280770 |
-| 225186 | hannes | — | — | 8373 |
+| 225186 | hannes | — | dongkrak | 8373 |
 | 225187 | hannesried | — | — | 616560 |
 | 225188 | hannesschläger | — | — | 438894 |
 | 225189 | hannewald | — | — | 487336 |
@@ -5261,7 +5261,7 @@
 | 225249 | hanreich | — | — | 410706 |
 | 225250 | hanrieder | — | — | 394859 |
 | 225251 | hanriot | — | — | 585556 |
-| 225252 | hans | — | — | 906 |
+| 225252 | hans | — | yohanes | 906 |
 | 225253 | hansa | — | — | 14484 |
 | 225254 | hansaallee | — | — | 337450 |
 | 225255 | hansalinie | — | — | 389763 |
@@ -5868,7 +5868,7 @@
 | 225856 | harmonic | — | — | 160404 |
 | 225857 | harmonica | — | — | 218643 |
 | 225858 | harmonics | — | — | 438898 |
-| 225859 | harmonie | — | — | 8834 |
+| 225859 | harmonie | — | keselarasan | 8834 |
 | 225860 | harmoniebedürfnis | — | — | 320265 |
 | 225861 | harmoniebedürftig | — | — | 400059 |
 | 225862 | harmoniefolgen | — | — | 487342 |
@@ -6661,7 +6661,7 @@
 | 226649 | haspinger | — | — | 394873 |
 | 226650 | haspo | — | — | 585576 |
 | 226651 | hasret | — | — | 616580 |
-| 226652 | hass | — | — | 2522 |
+| 226652 | hass | — | kebencian | 2522 |
 | 226653 | hassa | — | — | 307849 |
 | 226654 | hassall | — | — | 520603 |
 | 226655 | hassan | — | — | 16923 |
@@ -7056,7 +7056,7 @@
 | 227044 | haues | — | — | 600881 |
 | 227045 | hauf | — | — | 74092 |
 | 227046 | haufe | — | — | 34418 |
-| 227047 | haufen | — | — | 3493 |
+| 227047 | haufen | — | tumpukan | 3493 |
 | 227048 | haufendorf | — | — | 351055 |
 | 227049 | haufendörfer | — | — | 570501 |
 | 227050 | haufens | — | — | 123117 |
@@ -8023,7 +8023,7 @@
 | 228011 | hauptstab | — | — | 555780 |
 | 228012 | hauptstabes | — | — | 541520 |
 | 228013 | hauptstadion | — | — | 462562 |
-| 228014 | hauptstadt | — | — | 2228 |
+| 228014 | hauptstadt | — | ibu kota | 2228 |
 | 228015 | hauptstadtbüro | — | — | 333062 |
 | 228016 | hauptstadtbüros | — | — | 480986 |
 | 228017 | hauptstadtclub | — | — | 167200 |
@@ -8414,7 +8414,7 @@
 | 228402 | hausarztzentrierte | — | — | 548830 |
 | 228403 | hausarztzentrierten | — | — | 527381 |
 | 228404 | hausaufgabe | — | — | 36142 |
-| 228405 | hausaufgaben | — | — | 7309 |
+| 228405 | hausaufgaben | — | pekerjaan rumah | 7309 |
 | 228406 | hausaufgabenbetreuung | — | — | 84700 |
 | 228407 | hausaufgabenheft | — | — | 199170 |
 | 228408 | hausaufgabenhilfe | — | — | 171731 |
@@ -9932,7 +9932,7 @@
 | 229920 | hebelwerk | — | — | 506940 |
 | 229921 | hebelwerkzeug | — | — | 600916 |
 | 229922 | hebelwirkung | — | — | 113023 |
-| 229923 | heben | — | — | 5459 |
+| 229923 | heben | — | angkat | 5459 |
 | 229924 | hebend | — | — | 351074 |
 | 229925 | hebende | — | — | 450619 |
 | 229926 | hebenden | — | — | 374810 |
@@ -11831,7 +11831,7 @@
 | 231819 | heinos | — | — | 438967 |
 | 231820 | heinr | — | — | 164886 |
 | 231821 | heinreich | — | — | 468789 |
-| 231822 | heinrich | — | — | 1858 |
+| 231822 | heinrich | — | henry | 1858 |
 | 231823 | heinrichau | — | — | 374827 |
 | 231824 | heinrichplatz | — | — | 233848 |
 | 231825 | heinrichs | — | — | 16069 |
@@ -11878,7 +11878,7 @@
 | 231866 | heintzenberg | — | — | 577950 |
 | 231867 | heintzmann | — | — | 450643 |
 | 231868 | heiny | — | — | 365104 |
-| 231869 | heinz | — | — | 1824 |
+| 231869 | heinz | — | henry | 1824 |
 | 231870 | heinze | — | — | 35010 |
 | 231871 | heinzel | — | — | 106733 |
 | 231872 | heinzelmann | — | — | 79879 |
@@ -12308,7 +12308,7 @@
 | 232296 | hekmatyar | — | — | 608559 |
 | 232297 | hekou | — | — | 616658 |
 | 232298 | heks | — | — | 230753 |
-| 232299 | hektar | — | — | 5698 |
+| 232299 | hektar | — | hektare | 5698 |
 | 232300 | hektare | — | — | 299973 |
 | 232301 | hektaren | — | — | 117988 |
 | 232302 | hektarertrag | — | — | 416302 |
@@ -12840,7 +12840,7 @@
 | 232828 | helly | — | — | 128462 |
 | 232829 | hellyer | — | — | 456537 |
 | 232830 | hellzapoppin | — | — | 438980 |
-| 232831 | helm | — | — | 6047 |
+| 232831 | helm | — | helm | 6047 |
 | 232832 | helma | — | — | 66826 |
 | 232833 | helman | — | — | 288410 |
 | 232834 | helmand | — | — | 156140 |
@@ -13433,7 +13433,7 @@
 | 233421 | henriques | — | — | 221712 |
 | 233422 | henriquez | — | — | 259585 |
 | 233423 | henris | — | — | 167222 |
-| 233424 | henry | — | — | 3360 |
+| 233424 | henry | — | henry | 3360 |
 | 233425 | henry's | — | — | 351095 |
 | 233426 | henryk | — | — | 31348 |
 | 233427 | henrys | — | — | 81067 |
@@ -13555,7 +13555,7 @@
 | 233543 | hepting | — | — | 527447 |
 | 233544 | heptner | — | — | 493886 |
 | 233545 | hepworth | — | — | 196548 |
-| 233546 | her | — | — | 449 |
+| 233546 | her | — | yang lalu | 449 |
 | 233547 | hera | — | — | 34424 |
 | 233548 | herab | — | — | 11408 |
 | 233549 | herabblicken | — | — | 183746 |
@@ -13988,7 +13988,7 @@
 | 233976 | herausfordert | — | — | 61121 |
 | 233977 | herausforderte | — | — | 116315 |
 | 233978 | herausforderten | — | — | 284622 |
-| 233979 | herausforderung | — | — | 3564 |
+| 233979 | herausforderung | — | tantangan | 3564 |
 | 233980 | herausforderungen | — | — | 5699 |
 | 233981 | herausforderungsmodus | — | — | 520681 |
 | 233982 | herausfuhr | — | — | 303914 |
@@ -14586,7 +14586,7 @@
 | 234574 | herbrum | — | — | 541595 |
 | 234575 | herbs | — | — | 178909 |
 | 234576 | herbsleben | — | — | 284625 |
-| 234577 | herbst | — | — | 1496 |
+| 234577 | herbst | — | musim gugur | 1496 |
 | 234578 | herbstabend | — | — | 167227 |
 | 234579 | herbstabende | — | — | 555842 |
 | 234580 | herbstadt | — | — | 416315 |
@@ -15655,7 +15655,7 @@
 | 235643 | herrli | — | — | 481056 |
 | 235644 | herrliberg | — | — | 199210 |
 | 235645 | herrliberger | — | — | 570590 |
-| 235646 | herrlich | — | — | 5048 |
+| 235646 | herrlich | — | gemilang | 5048 |
 | 235647 | herrliche | — | — | 11193 |
 | 235648 | herrlichem | — | — | 45681 |
 | 235649 | herrlichen | — | — | 11817 |
@@ -15800,7 +15800,7 @@
 | 235788 | herrschender | — | — | 87126 |
 | 235789 | herrschendes | — | — | 360333 |
 | 235790 | herrschens | — | — | 416323 |
-| 235791 | herrscher | — | — | 7311 |
+| 235791 | herrscher | — | penguasa | 7311 |
 | 235792 | herrscherbild | — | — | 384792 |
 | 235793 | herrscherdynastie | — | — | 400139 |
 | 235794 | herrscherfamilie | — | — | 134089 |
@@ -16613,7 +16613,7 @@
 | 236601 | hervorquellenden | — | — | 507015 |
 | 236602 | hervorquillt | — | — | 439021 |
 | 236603 | hervorragen | — | — | 128467 |
-| 236604 | hervorragend | — | — | 5351 |
+| 236604 | hervorragend | — | unggul | 5351 |
 | 236605 | hervorragende | — | — | 7592 |
 | 236606 | hervorragendem | — | — | 77561 |
 | 236607 | hervorragenden | — | — | 10810 |
@@ -16927,7 +16927,7 @@
 | 236915 | herzlein | — | — | 481070 |
 | 236916 | herzleistung | — | — | 277142 |
 | 236917 | herzlia | — | — | 333136 |
-| 236918 | herzlich | — | — | 2960 |
+| 236918 | herzlich | — | sirup | 2960 |
 | 236919 | herzliche | — | — | 16639 |
 | 236920 | herzlichem | — | — | 134092 |
 | 236921 | herzlichen | — | — | 4241 |
@@ -16978,7 +16978,7 @@
 | 236966 | herzner | — | — | 333137 |
 | 236967 | herznote | — | — | 240068 |
 | 236968 | herzo | — | — | 284642 |
-| 236969 | herzog | — | — | 3565 |
+| 236969 | herzog | — | adipati | 3565 |
 | 236970 | herzogau | — | — | 481073 |
 | 236971 | herzoge | — | — | 162701 |
 | 236972 | herzogen | — | — | 162702 |
@@ -17434,7 +17434,7 @@
 | 237422 | hetzbach | — | — | 324539 |
 | 237423 | hetzblatt | — | — | 128469 |
 | 237424 | hetzdorf | — | — | 243218 |
-| 237425 | hetze | — | — | 8838 |
+| 237425 | hetze | — | ujaran kebencian | 8838 |
 | 237426 | hetzel | — | — | 108285 |
 | 237427 | hetzen | — | — | 13550 |
 | 237428 | hetzend | — | — | 608622 |
@@ -18120,7 +18120,7 @@
 | 238108 | hieraus | — | — | 19487 |
 | 238109 | hierax | — | — | 608628 |
 | 238110 | hierbehalten | — | — | 288449 |
-| 238111 | hierbei | — | — | 2001 |
+| 238111 | hierbei | — | dengan ini | 2001 |
 | 238112 | hierbleibe | — | — | 433196 |
 | 238113 | hierbleiben | — | — | 48685 |
 | 238114 | hierbleibt | — | — | 410829 |
@@ -18157,7 +18157,7 @@
 | 238145 | hierlassen | — | — | 277148 |
 | 238146 | hierling | — | — | 507039 |
 | 238147 | hierländer | — | — | 405461 |
-| 238148 | hiermit | — | — | 3942 |
+| 238148 | hiermit | — | dengan ini | 3942 |
 | 238149 | hiern | — | — | 601022 |
 | 238150 | hiernach | — | — | 32864 |
 | 238151 | hierneben | — | — | 601023 |
@@ -18255,7 +18255,7 @@
 | 238243 | higgins | — | — | 30380 |
 | 238244 | higginson | — | — | 474975 |
 | 238245 | higgs | — | — | 55848 |
-| 238246 | high | — | — | 2230 |
+| 238246 | high | — | tinggi | 2230 |
 | 238247 | higham | — | — | 493927 |
 | 238248 | highball | — | — | 360347 |
 | 238249 | highballs | — | — | 493928 |
@@ -18519,7 +18519,7 @@
 | 238507 | hilfloses | — | — | 113044 |
 | 238508 | hilflosesten | — | — | 507047 |
 | 238509 | hilflosigkeit | — | — | 25456 |
-| 238510 | hilfreich | — | — | 4242 |
+| 238510 | hilfreich | — | instrumental | 4242 |
 | 238511 | hilfreiche | — | — | 23432 |
 | 238512 | hilfreichen | — | — | 50279 |
 | 238513 | hilfreicher | — | — | 47879 |
@@ -19453,7 +19453,7 @@
 | 239441 | hindustani | — | — | 328783 |
 | 239442 | hindutempel | — | — | 405478 |
 | 239443 | hine | — | — | 191471 |
-| 239444 | hinein | — | — | 2688 |
+| 239444 | hinein | — | dalam | 2688 |
 | 239445 | hineinarbeiten | — | — | 433209 |
 | 239446 | hineinbegeben | — | — | 292162 |
 | 239447 | hineinbeissen | — | — | 351154 |

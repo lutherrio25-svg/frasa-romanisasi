@@ -291,7 +291,7 @@
 | 460279 | schlichemtal | — | — | 441152 |
 | 460280 | schlichen | — | — | 51244 |
 | 460281 | schlicher | — | — | 471202 |
-| 460282 | schlicht | — | — | 4345 |
+| 460282 | schlicht | — | dataran | 4345 |
 | 460283 | schlichte | — | — | 15901 |
 | 460284 | schlichtegroll | — | — | 334745 |
 | 460285 | schlichtem | — | — | 99702 |
@@ -1576,7 +1576,7 @@
 | 461564 | schme | — | — | 502854 |
 | 461565 | schmeck | — | — | 116886 |
 | 461566 | schmecke | — | — | 55269 |
-| 461567 | schmecken | — | — | 4979 |
+| 461567 | schmecken | — | rasa | 4979 |
 | 461568 | schmeckenbecher | — | — | 317756 |
 | 461569 | schmeckend | — | — | 330414 |
 | 461570 | schmeckende | — | — | 102655 |
@@ -1741,7 +1741,7 @@
 | 461729 | schmerzempfindlichkeit | — | — | 211095 |
 | 461730 | schmerzempfindung | — | — | 250848 |
 | 461731 | schmerzempfindungen | — | — | 407442 |
-| 461732 | schmerzen | — | — | 2390 |
+| 461732 | schmerzen | — | melukai | 2390 |
 | 461733 | schmerzend | — | — | 386644 |
 | 461734 | schmerzende | — | — | 75596 |
 | 461735 | schmerzendem | — | — | 452845 |
@@ -3037,7 +3037,7 @@
 | 463025 | schneizlreuth | — | — | 313529 |
 | 463026 | schnekenburger | — | — | 446901 |
 | 463027 | schnel | — | — | 192349 |
-| 463028 | schnell | — | — | 276 |
+| 463028 | schnell | — | dengan cepat | 276 |
 | 463029 | schnella | — | — | 544360 |
 | 463030 | schnellabschaltung | — | — | 371704 |
 | 463031 | schnelladen | — | — | 596227 |
@@ -3399,7 +3399,7 @@
 | 463387 | schnitzarbeit | — | — | 309473 |
 | 463388 | schnitzarbeiten | — | — | 244399 |
 | 463389 | schnitze | — | — | 168034 |
-| 463390 | schnitzel | — | — | 9048 |
+| 463390 | schnitzel | — | kutlet | 9048 |
 | 463391 | schnitzelbank | — | — | 343719 |
 | 463392 | schnitzelbrötchen | — | — | 580834 |
 | 463393 | schnitzelchen | — | — | 588588 |
@@ -3679,7 +3679,7 @@
 | 463667 | schoch | — | — | 62337 |
 | 463668 | schochow | — | — | 496362 |
 | 463669 | schochwitz | — | — | 464950 |
-| 463670 | schock | — | — | 5164 |
+| 463670 | schock | — | kejutan | 5164 |
 | 463671 | schockartig | — | — | 418385 |
 | 463672 | schockbehandlung | — | — | 371710 |
 | 463673 | schockbilder | — | — | 107273 |
@@ -3956,7 +3956,7 @@
 | 463944 | schomma | — | — | 603831 |
 | 463945 | schommer | — | — | 213956 |
 | 463946 | schommers | — | — | 282237 |
-| 463947 | schon | — | — | 58 |
+| 463947 | schon | — | sudah | 58 |
 | 463948 | schonach | — | — | 104205 |
 | 463949 | schonau | — | — | 381742 |
 | 463950 | schonberg | — | — | 321914 |
@@ -4134,7 +4134,7 @@
 | 464122 | schoschonen | — | — | 326124 |
 | 464123 | schose | — | — | 381744 |
 | 464124 | schoser | — | — | 366971 |
-| 464125 | schoss | — | — | 4887 |
+| 464125 | schoss | — | pangkuan | 4887 |
 | 464126 | schosse | — | — | 140564 |
 | 464127 | schossen | — | — | 19587 |
 | 464128 | schosser | — | — | 264268 |
@@ -4227,7 +4227,7 @@
 | 464215 | schottisches | — | — | 108850 |
 | 464216 | schottky | — | — | 165736 |
 | 464217 | schottlaender | — | — | 386657 |
-| 464218 | schottland | — | — | 7484 |
+| 464218 | schottland | — | skotlandia | 7484 |
 | 464219 | schottlands | — | — | 34629 |
 | 464220 | schottler | — | — | 424022 |
 | 464221 | schottländer | — | — | 250870 |
@@ -4640,7 +4640,7 @@
 | 464628 | schreibtechnik | — | — | 352903 |
 | 464629 | schreibtechniken | — | — | 566090 |
 | 464630 | schreibtipps | — | — | 530249 |
-| 464631 | schreibtisch | — | — | 4888 |
+| 464631 | schreibtisch | — | biro | 4888 |
 | 464632 | schreibtischarbeit | — | — | 152691 |
 | 464633 | schreibtische | — | — | 64224 |
 | 464634 | schreibtischen | — | — | 102664 |
@@ -5304,7 +5304,7 @@
 | 465292 | schubkraft | — | — | 83943 |
 | 465293 | schubkräfte | — | — | 293594 |
 | 465294 | schubkästen | — | — | 412936 |
-| 465295 | schublade | — | — | 8736 |
+| 465295 | schublade | — | laci | 8736 |
 | 465296 | schubladen | — | — | 18267 |
 | 465297 | schubladendenken | — | — | 102665 |
 | 465298 | schubladisiert | — | — | 530260 |
@@ -5385,7 +5385,7 @@
 | 465373 | schuftete | — | — | 182159 |
 | 465374 | schufteten | — | — | 202904 |
 | 465375 | schug | — | — | 131033 |
-| 465376 | schuh | — | — | 6194 |
+| 465376 | schuh | — | sepatu | 6194 |
 | 465377 | schuhabdruck | — | — | 424035 |
 | 465378 | schuhabdrücke | — | — | 317790 |
 | 465379 | schuhablage | — | — | 352911 |
@@ -6043,7 +6043,7 @@
 | 466031 | schulischer | — | — | 63265 |
 | 466032 | schulisches | — | — | 138590 |
 | 466033 | schulitz | — | — | 477237 |
-| 466034 | schuljahr | — | — | 7219 |
+| 466034 | schuljahr | — | tahun ajaran | 7219 |
 | 466035 | schuljahre | — | — | 56996 |
 | 466036 | schuljahren | — | — | 70265 |
 | 466037 | schuljahres | — | — | 24347 |
@@ -7374,7 +7374,7 @@
 | 467362 | schwabstedt | — | — | 309502 |
 | 467363 | schwabstrasse | — | — | 156921 |
 | 467364 | schwabthal | — | — | 509637 |
-| 467365 | schwach | — | — | 2984 |
+| 467365 | schwach | — | lemah | 2984 |
 | 467366 | schwachbrüstig | — | — | 483520 |
 | 467367 | schwachbrüstigen | — | — | 603873 |
 | 467368 | schwache | — | — | 6308 |
@@ -7567,7 +7567,7 @@
 | 467555 | schwangauer | — | — | 412955 |
 | 467556 | schwange | — | — | 187289 |
 | 467557 | schwangen | — | — | 91517 |
-| 467558 | schwanger | — | — | 5166 |
+| 467558 | schwanger | — | hamil | 5166 |
 | 467559 | schwangere | — | — | 10684 |
 | 467560 | schwangeren | — | — | 18941 |
 | 467561 | schwangerenberatung | — | — | 330455 |
@@ -7576,7 +7576,7 @@
 | 467564 | schwangerer | — | — | 94124 |
 | 467565 | schwangeres | — | — | 182165 |
 | 467566 | schwangern | — | — | 596272 |
-| 467567 | schwangerschaft | — | — | 6079 |
+| 467567 | schwangerschaft | — | kehamilan | 6079 |
 | 467568 | schwangerschaften | — | — | 38129 |
 | 467569 | schwangerschafts | — | — | 94125 |
 | 467570 | schwangerschaftsabbruch | — | — | 44546 |
@@ -7807,7 +7807,7 @@
 | 467795 | schwarzdorn | — | — | 293611 |
 | 467796 | schwarzdrossel | — | — | 464990 |
 | 467797 | schwarzdruck | — | — | 407483 |
-| 467798 | schwarze | — | — | 1551 |
+| 467798 | schwarze | — | negro | 1551 |
 | 467799 | schwarzeck | — | — | 603883 |
 | 467800 | schwarzelühr | — | — | 424066 |
 | 467801 | schwarzem | — | — | 13626 |
@@ -7839,7 +7839,7 @@
 | 467827 | schwarzensee | — | — | 516514 |
 | 467828 | schwarzenstein | — | — | 228842 |
 | 467829 | schwarzenviertel | — | — | 471275 |
-| 467830 | schwarzer | — | — | 3746 |
+| 467830 | schwarzer | — | negro | 3746 |
 | 467831 | schwarzerde | — | — | 202918 |
 | 467832 | schwarzerdeböden | — | — | 611590 |
 | 467833 | schwarzerden | — | — | 289819 |
@@ -7986,7 +7986,7 @@
 | 467974 | schwarztönen | — | — | 580897 |
 | 467975 | schwarzviolett | — | — | 558642 |
 | 467976 | schwarzw | — | — | 566126 |
-| 467977 | schwarzwald | — | — | 7485 |
+| 467977 | schwarzwald | — | hutan hitam | 7485 |
 | 467978 | schwarzwaldbahn | — | — | 132900 |
 | 467979 | schwarzwalde | — | — | 516517 |
 | 467980 | schwarzwaldes | — | — | 83951 |
@@ -8108,7 +8108,7 @@
 | 468096 | schweda | — | — | 241238 |
 | 468097 | schwede | — | — | 16730 |
 | 468098 | schwedelbach | — | — | 619978 |
-| 468099 | schweden | — | — | 1796 |
+| 468099 | schweden | — | swedia | 1796 |
 | 468100 | schwedenbombe | — | — | 376719 |
 | 468101 | schwedenbomben | — | — | 286059 |
 | 468102 | schwedenbrücke | — | — | 537302 |
@@ -8245,7 +8245,7 @@
 | 468233 | schweigemarsch | — | — | 194916 |
 | 468234 | schweigeminute | — | — | 41164 |
 | 468235 | schweigeminuten | — | — | 225905 |
-| 468236 | schweigen | — | — | 2985 |
+| 468236 | schweigen | — | diam! | 2985 |
 | 468237 | schweigend | — | — | 27283 |
 | 468238 | schweigende | — | — | 52879 |
 | 468239 | schweigendem | — | — | 343747 |
@@ -8531,7 +8531,7 @@
 | 468519 | schweitz | — | — | 313565 |
 | 468520 | schweitzer | — | — | 18599 |
 | 468521 | schweitzers | — | — | 165751 |
-| 468522 | schweiz | — | — | 670 |
+| 468522 | schweiz | — | swiss | 670 |
 | 468523 | schweize | — | — | 588656 |
 | 468524 | schweizer | — | — | 1276 |
 | 468525 | schweizerbahnen | — | — | 523234 |
@@ -8953,7 +8953,7 @@
 | 468941 | schwerstverletzt | — | — | 458924 |
 | 468942 | schwerstverletzte | — | — | 446964 |
 | 468943 | schwerstverletzten | — | — | 357568 |
-| 468944 | schwert | — | — | 5728 |
+| 468944 | schwert | — | pedang | 5728 |
 | 468945 | schwertadel | — | — | 566142 |
 | 468946 | schwertarm | — | — | 471293 |
 | 468947 | schwertat | — | — | 611602 |
@@ -9217,7 +9217,7 @@
 | 469205 | schwimmart | — | — | 580911 |
 | 469206 | schwimmarten | — | — | 566149 |
 | 469207 | schwimmausbildung | — | — | 348289 |
-| 469208 | schwimmbad | — | — | 9589 |
+| 469208 | schwimmbad | — | kolam renang | 9589 |
 | 469209 | schwimmbadbau | — | — | 282269 |
 | 469210 | schwimmbadbesuch | — | — | 179783 |
 | 469211 | schwimmbades | — | — | 144482 |
@@ -9645,7 +9645,7 @@
 | 469633 | schwäbischer | — | — | 51256 |
 | 469634 | schwäbisches | — | — | 66204 |
 | 469635 | schwäbl | — | — | 412972 |
-| 469636 | schwäche | — | — | 5851 |
+| 469636 | schwäche | — | kelemahan | 5851 |
 | 469637 | schwächeanfall | — | — | 65220 |
 | 469638 | schwächeanfalls | — | — | 558666 |
 | 469639 | schwächeanfälle | — | — | 301500 |
@@ -10325,7 +10325,7 @@
 | 470313 | schönheide | — | — | 131045 |
 | 470314 | schönheider | — | — | 267839 |
 | 470315 | schönheim | — | — | 446975 |
-| 470316 | schönheit | — | — | 3061 |
+| 470316 | schönheit | — | ketampanan | 3061 |
 | 470317 | schönheiten | — | — | 24729 |
 | 470318 | schönheits | — | — | 54476 |
 | 470319 | schönheitsbehandlungen | — | — | 489926 |
@@ -11610,7 +11610,7 @@
 | 471598 | secharja | — | — | 573434 |
 | 471599 | sechehaye | — | — | 588698 |
 | 471600 | secher | — | — | 348305 |
-| 471601 | sechs | — | — | 616 |
+| 471601 | sechs | — | enam | 616 |
 | 471602 | sechsachteltakt | — | — | 502952 |
 | 471603 | sechsbeinigen | — | — | 509682 |
 | 471604 | sechsblättrige | — | — | 620022 |
@@ -13468,7 +13468,7 @@
 | 473456 | seina | — | — | 386730 |
 | 473457 | seind | — | — | 267859 |
 | 473458 | seindt | — | — | 371789 |
-| 473459 | seine | — | — | 93 |
+| 473459 | seine | — | seine | 93 |
 | 473460 | seinem | — | — | 209 |
 | 473461 | seinen | — | — | 169 |
 | 473462 | seiner | — | — | 139 |
@@ -14098,11 +14098,11 @@
 | 474086 | selba | — | — | 264331 |
 | 474087 | selbach | — | — | 104228 |
 | 474088 | selbdritt | — | — | 184734 |
-| 474089 | selbe | — | — | 5168 |
+| 474089 | selbe | — | sama | 5168 |
 | 474090 | selbeck | — | — | 429626 |
 | 474091 | selbem | — | — | 102695 |
 | 474092 | selben | — | — | 1651 |
-| 474093 | selber | — | — | 714 |
+| 474093 | selber | — | diri | 714 |
 | 474094 | selberbasteln | — | — | 465050 |
 | 474095 | selberbauen | — | — | 187320 |
 | 474096 | selberg | — | — | 544487 |
@@ -14120,7 +14120,7 @@
 | 474108 | selbmann | — | — | 187321 |
 | 474109 | selbs | — | — | 66212 |
 | 474110 | selbsständig | — | — | 489969 |
-| 474111 | selbst | — | — | 119 |
+| 474111 | selbst | — | sendiri | 119 |
 | 474112 | selbstabholer | — | — | 112045 |
 | 474113 | selbstabholung | — | — | 107296 |
 | 474114 | selbstachtung | — | — | 43896 |
@@ -14582,7 +14582,7 @@
 | 474570 | selbstmitleids | — | — | 386744 |
 | 474571 | selbstmitteilung | — | — | 489976 |
 | 474572 | selbstmontage | — | — | 435433 |
-| 474573 | selbstmord | — | — | 6805 |
+| 474573 | selbstmord | — | bunuh diri | 6805 |
 | 474574 | selbstmordabsicht | — | — | 477324 |
 | 474575 | selbstmordabsichten | — | — | 214004 |
 | 474576 | selbstmordanschlag | — | — | 76821 |
@@ -14941,7 +14941,7 @@
 | 474929 | selbstzünder | — | — | 182186 |
 | 474930 | selbstzündung | — | — | 367058 |
 | 474931 | selbstähnlichkeit | — | — | 343791 |
-| 474932 | selbständig | — | — | 9943 |
+| 474932 | selbständig | — | merdeka | 9943 |
 | 474933 | selbständige | — | — | 11065 |
 | 474934 | selbständigem | — | — | 274935 |
 | 474935 | selbständigen | — | — | 13386 |
@@ -15319,7 +15319,7 @@
 | 475307 | semer | — | — | 441287 |
 | 475308 | semeraro | — | — | 544504 |
 | 475309 | semerenko | — | — | 465060 |
-| 475310 | semester | — | — | 6561 |
+| 475310 | semester | — | semester | 6561 |
 | 475311 | semesteranfang | — | — | 509716 |
 | 475312 | semesterarbeit | — | — | 216892 |
 | 475313 | semesterarbeiten | — | — | 413028 |
@@ -15362,7 +15362,7 @@
 | 475350 | seminaire | — | — | 588748 |
 | 475351 | seminal | — | — | 581002 |
 | 475352 | seminalis | — | — | 537383 |
-| 475353 | seminar | — | — | 5500 |
+| 475353 | seminar | — | seminari | 5500 |
 | 475354 | seminara | — | — | 596368 |
 | 475355 | seminaranbieter | — | — | 326197 |
 | 475356 | seminarangebot | — | — | 381833 |
@@ -15537,12 +15537,12 @@
 | 475525 | senad | — | — | 192406 |
 | 475526 | senar | — | — | 352983 |
 | 475527 | senarclens | — | — | 407549 |
-| 475528 | senat | — | — | 4269 |
+| 475528 | senat | — | senat | 4269 |
 | 475529 | senate | — | — | 57882 |
 | 475530 | senaten | — | — | 214009 |
 | 475531 | senates | — | — | 83967 |
 | 475532 | senato | — | — | 424143 |
-| 475533 | senator | — | — | 7222 |
+| 475533 | senator | — | senator | 7222 |
 | 475534 | senatore | — | — | 530366 |
 | 475535 | senatoren | — | — | 19589 |
 | 475536 | senatorenposten | — | — | 465063 |
@@ -16342,7 +16342,7 @@
 | 476330 | septe | — | — | 216902 |
 | 476331 | septem | — | — | 132925 |
 | 476332 | septemb | — | — | 489996 |
-| 476333 | september | — | — | 555 |
+| 476333 | september | — | september | 555 |
 | 476334 | septemberausgabe | — | — | 362279 |
 | 476335 | septemberhälfte | — | — | 244462 |
 | 476336 | septembermorgen | — | — | 381840 |
@@ -16490,7 +16490,7 @@
 | 476478 | serbest | — | — | 435455 |
 | 476479 | serbia | — | — | 192408 |
 | 476480 | serbian | — | — | 238182 |
-| 476481 | serbien | — | — | 7355 |
+| 476481 | serbien | — | serbia | 7355 |
 | 476482 | serbiens | — | — | 46657 |
 | 476483 | serbin | — | — | 177428 |
 | 476484 | serbinnen | — | — | 413046 |
@@ -17427,7 +17427,7 @@
 | 477415 | sewerin | — | — | 381853 |
 | 477416 | sewing | — | — | 148602 |
 | 477417 | sewol | — | — | 435469 |
-| 477418 | sex | — | — | 681 |
+| 477418 | sex | — | seks | 681 |
 | 477419 | sexabenteuer | — | — | 96920 |
 | 477420 | sexaffäre | — | — | 386763 |
 | 477421 | sexakt | — | — | 503009 |
@@ -17645,7 +17645,7 @@
 | 477633 | sexualisierung | — | — | 101194 |
 | 477634 | sexualitaet | — | — | 424161 |
 | 477635 | sexuality | — | — | 163575 |
-| 477636 | sexualität | — | — | 8427 |
+| 477636 | sexualität | — | seks | 8427 |
 | 477637 | sexualitäten | — | — | 244472 |
 | 477638 | sexualkontakt | — | — | 334872 |
 | 477639 | sexualkontakte | — | — | 264350 |
@@ -17724,7 +17724,7 @@
 | 477712 | sexx | — | — | 225931 |
 | 477713 | sexxy | — | — | 452990 |
 | 477714 | sexxygirl | — | — | 611710 |
-| 477715 | sexy | — | — | 3062 |
+| 477715 | sexy | — | seksi | 3062 |
 | 477716 | sexyer | — | — | 257554 |
 | 477717 | sexyness | — | — | 278540 |
 | 477718 | sey | — | — | 62359 |
@@ -18743,7 +18743,7 @@
 | 478731 | shopperin | — | — | 509760 |
 | 478732 | shoppern | — | — | 558755 |
 | 478733 | shoppers | — | — | 429668 |
-| 478734 | shopping | — | — | 9243 |
+| 478734 | shopping | — | belanja | 9243 |
 | 478735 | shoppingcenter | — | — | 83973 |
 | 478736 | shoppingcentern | — | — | 418515 |
 | 478737 | shoppingcenters | — | — | 573528 |
@@ -18829,7 +18829,7 @@
 | 478817 | shouts | — | — | 293675 |
 | 478818 | shove | — | — | 396926 |
 | 478819 | shovel | — | — | 194959 |
-| 478820 | show | — | — | 1277 |
+| 478820 | show | — | pertunjukan | 1277 |
 | 478821 | showa | — | — | 238194 |
 | 478822 | showact | — | — | 322029 |
 | 478823 | showacts | — | — | 274952 |
@@ -19981,7 +19981,7 @@
 | 479969 | siebeldingen | — | — | 371852 |
 | 479970 | siebels | — | — | 216922 |
 | 479971 | siebelt | — | — | 516649 |
-| 479972 | sieben | — | — | 866 |
+| 479972 | sieben | — | tujuh | 866 |
 | 479973 | siebenarmige | — | — | 391852 |
 | 479974 | siebenarmigen | — | — | 348360 |
 | 479975 | siebenarmiger | — | — | 611735 |

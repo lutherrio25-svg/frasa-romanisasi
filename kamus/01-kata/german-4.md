@@ -658,7 +658,7 @@
 | 60646 | berufszweiges | — | — | 473295 |
 | 60647 | beruft | — | — | 14191 |
 | 60648 | berufundfamilie | — | — | 323370 |
-| 60649 | berufung | — | — | 4557 |
+| 60649 | berufung | — | banding | 4557 |
 | 60650 | berufungen | — | — | 52348 |
 | 60651 | berufungs | — | — | 217895 |
 | 60652 | berufungsantrag | — | — | 302762 |
@@ -871,7 +871,7 @@
 | 60859 | besa | — | — | 195817 |
 | 60860 | besage | — | — | 198470 |
 | 60861 | besagen | — | — | 29270 |
-| 60862 | besagt | — | — | 8486 |
+| 60862 | besagt | — | tersebut | 8486 |
 | 60863 | besagte | — | — | 18074 |
 | 60864 | besagtem | — | — | 48423 |
 | 60865 | besagten | — | — | 17129 |
@@ -918,7 +918,7 @@
 | 60906 | besatzes | — | — | 598862 |
 | 60907 | besatzfische | — | — | 568602 |
 | 60908 | besatzmassnahmen | — | — | 340756 |
-| 60909 | besatzung | — | — | 7989 |
+| 60909 | besatzung | — | pendudukan | 7989 |
 | 60910 | besatzungen | — | — | 42772 |
 | 60911 | besatzungs | — | — | 206572 |
 | 60912 | besatzungsarmee | — | — | 212115 |
@@ -1040,7 +1040,7 @@
 | 61028 | besche | — | — | 393492 |
 | 61029 | bescheid | — | — | 2791 |
 | 61030 | bescheide | — | — | 34846 |
-| 61031 | bescheiden | — | — | 9474 |
+| 61031 | bescheiden | — | rendah hati | 9474 |
 | 61032 | bescheidene | — | — | 23708 |
 | 61033 | bescheidenem | — | — | 81914 |
 | 61034 | bescheidenen | — | — | 16841 |
@@ -1086,7 +1086,7 @@
 | 61074 | bescherten | — | — | 78399 |
 | 61075 | bescherung | — | — | 42085 |
 | 61076 | bescherungen | — | — | 449046 |
-| 61077 | bescheuert | — | — | 7848 |
+| 61077 | bescheuert | — | gila | 7848 |
 | 61078 | bescheuerte | — | — | 28826 |
 | 61079 | bescheuerten | — | — | 38360 |
 | 61080 | bescheuerter | — | — | 60011 |
@@ -1147,7 +1147,7 @@
 | 61135 | beschirmt | — | — | 180596 |
 | 61136 | beschirmte | — | — | 553869 |
 | 61137 | beschiss | — | — | 62690 |
-| 61138 | beschissen | — | — | 9475 |
+| 61138 | beschissen | — | murahan | 9475 |
 | 61139 | beschissene | — | — | 15473 |
 | 61140 | beschissenem | — | — | 223889 |
 | 61141 | beschissenen | — | — | 19069 |
@@ -1232,7 +1232,7 @@
 | 61220 | beschlossener | — | — | 252010 |
 | 61221 | beschlossenes | — | — | 166562 |
 | 61222 | beschlug | — | — | 359108 |
-| 61223 | beschluss | — | — | 3772 |
+| 61223 | beschluss | — | keputusan | 3772 |
 | 61224 | beschlussantrag | — | — | 298860 |
 | 61225 | beschlusse | — | — | 467087 |
 | 61226 | beschlussempfehlung | — | — | 78400 |
@@ -1336,7 +1336,7 @@
 | 61324 | beschreibst | — | — | 55576 |
 | 61325 | beschreibstoff | — | — | 388406 |
 | 61326 | beschreibt | — | — | 2507 |
-| 61327 | beschreibung | — | — | 2030 |
+| 61327 | beschreibung | — | deskripsi | 2030 |
 | 61328 | beschreibungen | — | — | 12391 |
 | 61329 | beschreibungs | — | — | 479315 |
 | 61330 | beschreibungssprache | — | — | 314972 |
@@ -1378,7 +1378,7 @@
 | 61366 | beschränkende | — | — | 354563 |
 | 61367 | beschränkenden | — | — | 336313 |
 | 61368 | beschränkst | — | — | 414772 |
-| 61369 | beschränkt | — | — | 3844 |
+| 61369 | beschränkt | — | terbatas | 3844 |
 | 61370 | beschränkte | — | — | 14963 |
 | 61371 | beschränktem | — | — | 107843 |
 | 61372 | beschränkten | — | — | 20379 |
@@ -1417,7 +1417,7 @@
 | 61405 | beschwatzt | — | — | 443130 |
 | 61406 | beschweigen | — | — | 492110 |
 | 61407 | beschwer | — | — | 38938 |
-| 61408 | beschwerde | — | — | 6734 |
+| 61408 | beschwerde | — | daging sapi | 6734 |
 | 61409 | beschwerdeabteilung | — | — | 409265 |
 | 61410 | beschwerdeausschuss | — | — | 242356 |
 | 61411 | beschwerdeausschusses | — | — | 460948 |
@@ -1715,7 +1715,7 @@
 | 61703 | beseitet | — | — | 614310 |
 | 61704 | beseitig | — | — | 505063 |
 | 61705 | beseitige | — | — | 147186 |
-| 61706 | beseitigen | — | — | 6985 |
+| 61706 | beseitigen | — | kapak | 6985 |
 | 61707 | beseitigende | — | — | 454973 |
 | 61708 | beseitigenden | — | — | 443134 |
 | 61709 | beseitiger | — | — | 614311 |
@@ -1763,7 +1763,7 @@
 | 61751 | besessenheiten | — | — | 614312 |
 | 61752 | besetz | — | — | 248744 |
 | 61753 | besetze | — | — | 159845 |
-| 61754 | besetzen | — | — | 7550 |
+| 61754 | besetzen | — | urukan | 7550 |
 | 61755 | besetzende | — | — | 168833 |
 | 61756 | besetzenden | — | — | 120891 |
 | 61757 | besetzer | — | — | 53968 |
@@ -1776,7 +1776,7 @@
 | 61764 | besetzter | — | — | 63612 |
 | 61765 | besetztes | — | — | 46924 |
 | 61766 | besetztzeichen | — | — | 336317 |
-| 61767 | besetzung | — | — | 4641 |
+| 61767 | besetzung | — | pendudukan | 4641 |
 | 61768 | besetzungen | — | — | 35997 |
 | 61769 | besetzungs | — | — | 393503 |
 | 61770 | besetzungscouch | — | — | 518790 |
@@ -2011,12 +2011,12 @@
 | 61999 | besonderen | — | — | 1699 |
 | 62000 | besonderer | — | — | 3997 |
 | 62001 | besonderes | — | — | 2164 |
-| 62002 | besonderheit | — | — | 8638 |
+| 62002 | besonderheit | — | fitur | 8638 |
 | 62003 | besonderheiten | — | — | 7551 |
 | 62004 | besonderm | — | — | 473303 |
 | 62005 | besondern | — | — | 85579 |
 | 62006 | besonderns | — | — | 575935 |
-| 62007 | besonders | — | — | 303 |
+| 62007 | besonders | — | lebih-lebih | 303 |
 | 62008 | besonderst | — | — | 149294 |
 | 62009 | besonderste | — | — | 505068 |
 | 62010 | besondersten | — | — | 454975 |
@@ -2165,7 +2165,7 @@
 | 62153 | bessen | — | — | 310820 |
 | 62154 | bessenbach | — | — | 248752 |
 | 62155 | bessenich | — | — | 539583 |
-| 62156 | besser | — | — | 196 |
+| 62156 | besser | — | lebih baik | 196 |
 | 62157 | bessere | — | — | 1525 |
 | 62158 | besserem | — | — | 34850 |
 | 62159 | besseren | — | — | 2311 |
@@ -2247,7 +2247,7 @@
 | 62235 | bestallter | — | — | 532671 |
 | 62236 | bestallung | — | — | 137371 |
 | 62237 | bestallungsurkunde | — | — | 443143 |
-| 62238 | bestand | — | — | 1891 |
+| 62238 | bestand | — | kegigihan | 1891 |
 | 62239 | bestandaufnahme | — | — | 319185 |
 | 62240 | bestande | — | — | 279750 |
 | 62241 | bestanden | — | — | 3998 |
@@ -2323,7 +2323,7 @@
 | 62311 | bestandszahlen | — | — | 226902 |
 | 62312 | bestandsänderungen | — | — | 553880 |
 | 62313 | bestandsübersicht | — | — | 420302 |
-| 62314 | bestandteil | — | — | 3773 |
+| 62314 | bestandteil | — | konstituen | 3773 |
 | 62315 | bestandteile | — | — | 10385 |
 | 62316 | bestandteilen | — | — | 34851 |
 | 62317 | bestandteils | — | — | 212124 |
@@ -2434,9 +2434,9 @@
 | 62422 | besteh | — | — | 133537 |
 | 62423 | besteh'n | — | — | 553881 |
 | 62424 | bestehe | — | — | 9826 |
-| 62425 | bestehen | — | — | 1165 |
+| 62425 | bestehen | — | berdiri | 1165 |
 | 62426 | bestehenbleiben | — | — | 363841 |
-| 62427 | bestehend | — | — | 6238 |
+| 62427 | bestehend | — | adanya | 6238 |
 | 62428 | bestehende | — | — | 3774 |
 | 62429 | bestehendem | — | — | 85581 |
 | 62430 | bestehenden | — | — | 3082 |
@@ -2501,7 +2501,7 @@
 | 62489 | bestellten | — | — | 20052 |
 | 62490 | bestellter | — | — | 89364 |
 | 62491 | bestelltes | — | — | 120893 |
-| 62492 | bestellung | — | — | 5894 |
+| 62492 | bestellung | — | pesanan | 5894 |
 | 62493 | bestellungen | — | — | 12392 |
 | 62494 | bestellungs | — | — | 437358 |
 | 62495 | bestellungseingang | — | — | 532675 |
@@ -2725,7 +2725,7 @@
 | 62713 | bestreitbar | — | — | 276125 |
 | 62714 | bestreitbarkeit | — | — | 449065 |
 | 62715 | bestreite | — | — | 49221 |
-| 62716 | bestreiten | — | — | 8324 |
+| 62716 | bestreiten | — | pungkir | 8324 |
 | 62717 | bestreitens | — | — | 546918 |
 | 62718 | bestreitest | — | — | 272537 |
 | 62719 | bestreitet | — | — | 13026 |
@@ -2871,7 +2871,7 @@
 | 62859 | besuchbar | — | — | 54760 |
 | 62860 | besuchbares | — | — | 511915 |
 | 62861 | besuche | — | — | 6239 |
-| 62862 | besuchen | — | — | 1742 |
+| 62862 | besuchen | — | kunjung | 1742 |
 | 62863 | besuchende | — | — | 232966 |
 | 62864 | besuchenden | — | — | 137373 |
 | 62865 | besuchenswert | — | — | 272538 |
@@ -3105,7 +3105,7 @@
 | 63093 | betelgeuse | — | — | 340769 |
 | 63094 | betelnuss | — | — | 420310 |
 | 63095 | betelnüsse | — | — | 583506 |
-| 63096 | beten | — | — | 6849 |
+| 63096 | beten | — | berdoa | 6849 |
 | 63097 | betenbrunn | — | — | 591236 |
 | 63098 | betend | — | — | 90654 |
 | 63099 | betende | — | — | 100236 |
@@ -3215,7 +3215,7 @@
 | 63203 | betone | — | — | 46925 |
 | 63204 | betonelemente | — | — | 269007 |
 | 63205 | betonelementen | — | — | 354574 |
-| 63206 | betonen | — | — | 7122 |
+| 63206 | betonen | — | stres | 7122 |
 | 63207 | betonend | — | — | 314978 |
 | 63208 | betonende | — | — | 323393 |
 | 63209 | betonenden | — | — | 310824 |
@@ -3358,7 +3358,7 @@
 | 63346 | betrachteten | — | — | 22908 |
 | 63347 | betrachteter | — | — | 363847 |
 | 63348 | betrachtetes | — | — | 420313 |
-| 63349 | betrachtung | — | — | 6850 |
+| 63349 | betrachtung | — | spekulasi | 6850 |
 | 63350 | betrachtungen | — | — | 20382 |
 | 63351 | betrachtungs | — | — | 354576 |
 | 63352 | betrachtungsabstand | — | — | 420314 |
@@ -3373,7 +3373,7 @@
 | 63361 | betraf | — | — | 17420 |
 | 63362 | betrafen | — | — | 31699 |
 | 63363 | betraft | — | — | 336329 |
-| 63364 | betrag | — | — | 3703 |
+| 63364 | betrag | — | jumlah | 3703 |
 | 63365 | betrage | — | — | 37138 |
 | 63366 | betragen | — | — | 6355 |
 | 63367 | betragende | — | — | 443155 |
@@ -4143,7 +4143,7 @@
 | 64131 | betrugsvorwürfe | — | — | 155584 |
 | 64132 | betrugsvorwürfen | — | — | 373452 |
 | 64133 | betrugt | — | — | 467116 |
-| 64134 | betrunken | — | — | 5659 |
+| 64134 | betrunken | — | mabuk | 5659 |
 | 64135 | betrunkene | — | — | 17422 |
 | 64136 | betrunkenem | — | — | 141245 |
 | 64137 | betrunkenen | — | — | 21054 |
@@ -4613,7 +4613,7 @@
 | 64601 | beurteilt | — | — | 10577 |
 | 64602 | beurteilte | — | — | 50837 |
 | 64603 | beurteilten | — | — | 67521 |
-| 64604 | beurteilung | — | — | 7699 |
+| 64604 | beurteilung | — | evaluasi | 7699 |
 | 64605 | beurteilungen | — | — | 43483 |
 | 64606 | beurteilungs | — | — | 336335 |
 | 64607 | beurteilungsbogen | — | — | 505090 |
@@ -4644,7 +4644,7 @@
 | 64632 | beuster | — | — | 215028 |
 | 64633 | beusts | — | — | 546937 |
 | 64634 | beut | — | — | 229877 |
-| 64635 | beute | — | — | 5016 |
+| 64635 | beute | — | mangsa | 5016 |
 | 64636 | beuteanteil | — | — | 498658 |
 | 64637 | beutefang | — | — | 232972 |
 | 64638 | beutefische | — | — | 598907 |
@@ -4813,7 +4813,7 @@
 | 64801 | bevölkerten | — | — | 54763 |
 | 64802 | bevölkerter | — | — | 467123 |
 | 64803 | bevölkertes | — | — | 258664 |
-| 64804 | bevölkerung | — | — | 806 |
+| 64804 | bevölkerung | — | populasi | 806 |
 | 64805 | bevölkerungen | — | — | 47694 |
 | 64806 | bevölkerungs | — | — | 80770 |
 | 64807 | bevölkerungsabnahme | — | — | 368645 |
@@ -4989,7 +4989,7 @@
 | 64977 | bewegbare | — | — | 498662 |
 | 64978 | bewegbaren | — | — | 467125 |
 | 64979 | bewege | — | — | 20055 |
-| 64980 | bewegen | — | — | 1893 |
+| 64980 | bewegen | — | tersentuh | 1893 |
 | 64981 | bewegend | — | — | 38363 |
 | 64982 | bewegende | — | — | 23309 |
 | 64983 | bewegendem | — | — | 455010 |
@@ -5214,7 +5214,7 @@
 | 65202 | beweinte | — | — | 359135 |
 | 65203 | beweinten | — | — | 511950 |
 | 65204 | beweinung | — | — | 178243 |
-| 65205 | beweis | — | — | 2257 |
+| 65205 | beweis | — | bukti | 2257 |
 | 65206 | beweisantrag | — | — | 171078 |
 | 65207 | beweisantritt | — | — | 492140 |
 | 65208 | beweisanträge | — | — | 153443 |
@@ -5381,7 +5381,7 @@
 | 65369 | bewertbar | — | — | 262026 |
 | 65370 | bewertbare | — | — | 455012 |
 | 65371 | bewerte | — | — | 32194 |
-| 65372 | bewerten | — | — | 5318 |
+| 65372 | bewerten | — | triase | 5318 |
 | 65373 | bewertend | — | — | 409300 |
 | 65374 | bewertende | — | — | 190756 |
 | 65375 | bewertenden | — | — | 151366 |
@@ -5394,7 +5394,7 @@
 | 65382 | bewerteten | — | — | 32195 |
 | 65383 | bewerteter | — | — | 223914 |
 | 65384 | bewertetes | — | — | 349857 |
-| 65385 | bewertung | — | — | 3470 |
+| 65385 | bewertung | — | penilaian | 3470 |
 | 65386 | bewertungen | — | — | 9127 |
 | 65387 | bewertungs | — | — | 137379 |
 | 65388 | bewertungsabschlag | — | — | 583535 |
@@ -5680,7 +5680,7 @@
 | 65668 | bewährtes | — | — | 42779 |
 | 65669 | bewährteste | — | — | 492148 |
 | 65670 | bewährtesten | — | — | 269021 |
-| 65671 | bewährung | — | — | 8326 |
+| 65671 | bewährung | — | pelepasan bersyarat | 8326 |
 | 65672 | bewährungen | — | — | 359138 |
 | 65673 | bewährungs | — | — | 215034 |
 | 65674 | bewährungsauflage | — | — | 258667 |
@@ -5828,7 +5828,7 @@
 | 65816 | bezahldiensten | — | — | 546951 |
 | 65817 | bezahldienstes | — | — | 388439 |
 | 65818 | bezahle | — | — | 14967 |
-| 65819 | bezahlen | — | — | 1409 |
+| 65819 | bezahlen | — | membayar | 1409 |
 | 65820 | bezahlende | — | — | 223917 |
 | 65821 | bezahlenden | — | — | 168847 |
 | 65822 | bezahlens | — | — | 209352 |
@@ -5884,7 +5884,7 @@
 | 65872 | beze | — | — | 388440 |
 | 65873 | bezeichen | — | — | 279778 |
 | 65874 | bezeichne | — | — | 27909 |
-| 65875 | bezeichnen | — | — | 2725 |
+| 65875 | bezeichnen | — | menamai | 2725 |
 | 65876 | bezeichnend | — | — | 16266 |
 | 65877 | bezeichnende | — | — | 111012 |
 | 65878 | bezeichnenden | — | — | 85588 |
@@ -6274,7 +6274,7 @@
 | 66262 | bezold | — | — | 129851 |
 | 66263 | bezos | — | — | 49226 |
 | 66264 | bezueglich | — | — | 287385 |
-| 66265 | bezug | — | — | 1563 |
+| 66265 | bezug | — | abonemen | 1563 |
 | 66266 | bezuge | — | — | 431620 |
 | 66267 | bezuges | — | — | 159860 |
 | 66268 | bezuglich | — | — | 561161 |
@@ -6556,7 +6556,7 @@
 | 66544 | bibbiena | — | — | 398662 |
 | 66545 | bibbo | — | — | 511961 |
 | 66546 | bibby | — | — | 295012 |
-| 66547 | bibel | — | — | 3705 |
+| 66547 | bibel | — | alkitab | 3705 |
 | 66548 | bibelanstalt | — | — | 359145 |
 | 66549 | bibelarbeit | — | — | 236201 |
 | 66550 | bibelarbeiten | — | — | 368653 |
@@ -7215,7 +7215,7 @@
 | 67203 | bienz | — | — | 575991 |
 | 67204 | bienzle | — | — | 295015 |
 | 67205 | biep | — | — | 193230 |
-| 67206 | bier | — | — | 1226 |
+| 67206 | bier | — | bir | 1226 |
 | 67207 | bierabend | — | — | 561182 |
 | 67208 | bierabsatz | — | — | 217924 |
 | 67209 | bieranstich | — | — | 340796 |
@@ -10069,7 +10069,7 @@
 | 70057 | bischleben | — | — | 388476 |
 | 70058 | bischler | — | — | 349897 |
 | 70059 | bischmisheim | — | — | 157725 |
-| 70060 | bischof | — | — | 3472 |
+| 70060 | bischof | — | uskup | 3472 |
 | 70061 | bischofberger | — | — | 141264 |
 | 70062 | bischofe | — | — | 388477 |
 | 70063 | bischofes | — | — | 437421 |
@@ -10269,11 +10269,11 @@
 | 70257 | bisque | — | — | 614402 |
 | 70258 | bisquit | — | — | 373510 |
 | 70259 | bisquits | — | — | 583589 |
-| 70260 | biss | — | — | 9649 |
+| 70260 | biss | — | gigit | 9649 |
 | 70261 | bissal | — | — | 137400 |
 | 70262 | bissau | — | — | 103279 |
 | 70263 | bissche | — | — | 258688 |
-| 70264 | bisschen | — | — | 472 |
+| 70264 | bisschen | — | tungau | 472 |
 | 70265 | bisschop | — | — | 403999 |
 | 70266 | bisse | — | — | 52366 |
 | 70267 | bissegger | — | — | 547018 |
@@ -10428,7 +10428,7 @@
 | 70416 | bittenfeld | — | — | 101727 |
 | 70417 | bittenfelder | — | — | 512007 |
 | 70418 | bittens | — | — | 373513 |
-| 70419 | bitter | — | — | 6126 |
+| 70419 | bitter | — | pahit | 6126 |
 | 70420 | bitterarm | — | — | 368688 |
 | 70421 | bitterarme | — | — | 449148 |
 | 70422 | bitterarmen | — | — | 279811 |
@@ -11217,7 +11217,7 @@
 | 71205 | blattzellen | — | — | 336383 |
 | 71206 | blatz | — | — | 201228 |
 | 71207 | blatzheim | — | — | 198509 |
-| 71208 | blau | — | — | 1807 |
+| 71208 | blau | — | biru | 1807 |
 | 71209 | blaualge | — | — | 561228 |
 | 71210 | blaualgen | — | — | 96060 |
 | 71211 | blauanteil | — | — | 336384 |
@@ -11793,7 +11793,7 @@
 | 71781 | blickdichte | — | — | 340826 |
 | 71782 | blickdichten | — | — | 287418 |
 | 71783 | blicke | — | — | 6358 |
-| 71784 | blicken | — | — | 4933 |
+| 71784 | blicken | — | pandangi | 4933 |
 | 71785 | blickend | — | — | 100258 |
 | 71786 | blickende | — | — | 175835 |
 | 71787 | blickenden | — | — | 149333 |
@@ -11871,7 +11871,7 @@
 | 71859 | blimlinger | — | — | 349915 |
 | 71860 | blimp | — | — | 193250 |
 | 71861 | blin | — | — | 171100 |
-| 71862 | blind | — | — | 4142 |
+| 71862 | blind | — | buta | 4142 |
 | 71863 | blindbewerbungen | — | — | 568725 |
 | 71864 | blinddarm | — | — | 44776 |
 | 71865 | blinddarmdurchbruch | — | — | 388491 |
@@ -12359,7 +12359,7 @@
 | 72347 | blonay | — | — | 131702 |
 | 72348 | blond | — | — | 12818 |
 | 72349 | blondchen | — | — | 133560 |
-| 72350 | blonde | — | — | 8329 |
+| 72350 | blonde | — | pirang | 8329 |
 | 72351 | blondeau | — | — | 283584 |
 | 72352 | blondeel | — | — | 492220 |
 | 72353 | blondel | — | — | 139287 |
@@ -13339,7 +13339,7 @@
 | 73327 | blöcken | — | — | 26596 |
 | 73328 | blöcker | — | — | 265523 |
 | 73329 | blöd | — | — | 2730 |
-| 73330 | blöde | — | — | 5769 |
+| 73330 | blöde | — | tumpul | 5769 |
 | 73331 | blödel | — | — | 236240 |
 | 73332 | blödelei | — | — | 245570 |
 | 73333 | blödeleien | — | — | 255453 |
@@ -13739,7 +13739,7 @@
 | 73727 | bochumern | — | — | 568743 |
 | 73728 | bochums | — | — | 115897 |
 | 73729 | bocian | — | — | 443254 |
-| 73730 | bock | — | — | 2731 |
+| 73730 | bock | — | kambing | 2731 |
 | 73731 | bocka | — | — | 368713 |
 | 73732 | bockau | — | — | 461064 |
 | 73733 | bockbier | — | — | 145260 |
@@ -14108,7 +14108,7 @@
 | 74096 | bodenschätzen | — | — | 72770 |
 | 74097 | bodenschätzung | — | — | 388515 |
 | 74098 | bodensdorf | — | — | 420425 |
-| 74099 | bodensee | — | — | 7407 |
+| 74099 | bodensee | — | danau konstanz | 7407 |
 | 74100 | bodenseebecken | — | — | 554023 |
 | 74101 | bodenseegebiet | — | — | 217951 |
 | 74102 | bodenseegürtelbahn | — | — | 547064 |
@@ -14415,7 +14415,7 @@
 | 74403 | boge | — | — | 193263 |
 | 74404 | bogedain | — | — | 554031 |
 | 74405 | bogel | — | — | 239250 |
-| 74406 | bogen | — | — | 4735 |
+| 74406 | bogen | — | busur | 4735 |
 | 74407 | bogenartig | — | — | 614473 |
 | 74408 | bogenbau | — | — | 383525 |
 | 74409 | bogenbauer | — | — | 420429 |
@@ -15124,7 +15124,7 @@
 | 75112 | bombax | — | — | 485842 |
 | 75113 | bombay | — | — | 32711 |
 | 75114 | bombays | — | — | 467225 |
-| 75115 | bombe | — | — | 6011 |
+| 75115 | bombe | — | bom | 6011 |
 | 75116 | bombeck | — | — | 443270 |
 | 75117 | bombelles | — | — | 409391 |
 | 75118 | bombelli | — | — | 473424 |
@@ -15518,7 +15518,7 @@
 | 75506 | bonté | — | — | 404042 |
 | 75507 | bonucci | — | — | 276204 |
 | 75508 | bonum | — | — | 114240 |
-| 75509 | bonus | — | — | 4143 |
+| 75509 | bonus | — | insentif | 4143 |
 | 75510 | bonusaktionen | — | — | 193272 |
 | 75511 | bonuscard | — | — | 461082 |
 | 75512 | bonuscode | — | — | 295068 |
@@ -15852,7 +15852,7 @@
 | 75840 | borck | — | — | 162142 |
 | 75841 | borcke | — | — | 258726 |
 | 75842 | borco | — | — | 449203 |
-| 75843 | bord | — | — | 2677 |
+| 75843 | bord | — | rak | 2677 |
 | 75844 | borda | — | — | 233026 |
 | 75845 | bordarzt | — | — | 383538 |
 | 75846 | bordas | — | — | 404047 |
@@ -16445,7 +16445,7 @@
 | 76433 | bosques | — | — | 295075 |
 | 76434 | bosquet | — | — | 298962 |
 | 76435 | bosra | — | — | 359226 |
-| 76436 | boss | — | — | 5020 |
+| 76436 | boss | — | bos | 5020 |
 | 76437 | bossa | — | — | 64615 |
 | 76438 | bossangoa | — | — | 431702 |
 | 76439 | bossanova | — | — | 332038 |
@@ -17032,7 +17032,7 @@
 | 77020 | bowser | — | — | 92004 |
 | 77021 | bowsers | — | — | 310930 |
 | 77022 | bowyer | — | — | 388544 |
-| 77023 | box | — | — | 3546 |
+| 77023 | box | — | kotak | 3546 |
 | 77024 | boxabteilung | — | — | 420452 |
 | 77025 | boxberg | — | — | 55590 |
 | 77026 | boxberger | — | — | 166629 |
@@ -17045,7 +17045,7 @@
 | 77033 | boxdorf | — | — | 336420 |
 | 77034 | boxe | — | — | 114241 |
 | 77035 | boxed | — | — | 212185 |
-| 77036 | boxen | — | — | 6012 |
+| 77036 | boxen | — | tinju | 6012 |
 | 77037 | boxenanlage | — | — | 498780 |
 | 77038 | boxenausfahrt | — | — | 547102 |
 | 77039 | boxencrew | — | — | 378566 |
@@ -18317,7 +18317,7 @@
 | 78305 | braunbuch | — | — | 327694 |
 | 78306 | braunbär | — | — | 101752 |
 | 78307 | braunbären | — | — | 81946 |
-| 78308 | braune | — | — | 6853 |
+| 78308 | braune | — | cokelat | 6853 |
 | 78309 | brauneberg | — | — | 467251 |
 | 78310 | brauneck | — | — | 126253 |
 | 78311 | brauneder | — | — | 245589 |
@@ -18934,7 +18934,7 @@
 | 78922 | breitblättrigen | — | — | 363971 |
 | 78923 | breitblättriges | — | — | 614533 |
 | 78924 | breitbrunn | — | — | 173505 |
-| 78925 | breite | — | — | 1850 |
+| 78925 | breite | — | lebar | 1850 |
 | 78926 | breitem | — | — | 37150 |
 | 78927 | breiten | — | — | 3335 |
 | 78928 | breitenarbeit | — | — | 518999 |
@@ -19174,7 +19174,7 @@
 | 79162 | bremse | — | — | 12187 |
 | 79163 | bremseffekt | — | — | 539765 |
 | 79164 | bremseingriff | — | — | 539766 |
-| 79165 | bremsen | — | — | 6360 |
+| 79165 | bremsen | — | rem | 6360 |
 | 79166 | bremsend | — | — | 233057 |
 | 79167 | bremsende | — | — | 236270 |
 | 79168 | bremsenden | — | — | 229949 |
@@ -19504,7 +19504,7 @@
 | 79492 | bresinsky | — | — | 547126 |
 | 79493 | breskens | — | — | 404084 |
 | 79494 | bresl | — | — | 606738 |
-| 79495 | breslau | — | — | 9478 |
+| 79495 | breslau | — | wrocław | 9478 |
 | 79496 | breslauer | — | — | 25739 |
 | 79497 | breslaus | — | — | 195892 |
 | 79498 | bresler | — | — | 272614 |
@@ -19554,7 +19554,7 @@
 | 79542 | bretsch | — | — | 319296 |
 | 79543 | bretscher | — | — | 220900 |
 | 79544 | bretschneider | — | — | 64624 |
-| 79545 | brett | — | — | 7554 |
+| 79545 | brett | — | rak | 7554 |
 | 79546 | brettach | — | — | 576151 |
 | 79547 | brettanomyces | — | — | 547128 |
 | 79548 | brettchen | — | — | 103295 |
@@ -19783,7 +19783,7 @@
 | 79771 | briedel | — | — | 388578 |
 | 79772 | brieden | — | — | 315084 |
 | 79773 | briedis | — | — | 539776 |
-| 79774 | brief | — | — | 1596 |
+| 79774 | brief | — | surat | 1596 |
 | 79775 | briefadel | — | — | 614548 |
 | 79776 | briefaktion | — | — | 426080 |
 | 79777 | briefausgabe | — | — | 576157 |

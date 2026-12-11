@@ -40,7 +40,7 @@
 | 560028 | verhällt | — | — | 517527 |
 | 560029 | verhält | — | — | 6321 |
 | 560030 | verhältni | — | — | 589742 |
-| 560031 | verhältnis | — | — | 1802 |
+| 560031 | verhältnis | — | rasio | 1802 |
 | 560032 | verhältnisbestimmung | — | — | 302040 |
 | 560033 | verhältnise | — | — | 574505 |
 | 560034 | verhältnismässig | — | — | 9079 |
@@ -323,7 +323,7 @@
 | 560311 | verkaterte | — | — | 430425 |
 | 560312 | verkaterten | — | — | 258015 |
 | 560313 | verkau | — | — | 382507 |
-| 560314 | verkauf | — | — | 2024 |
+| 560314 | verkauf | — | penjualan | 2024 |
 | 560315 | verkaufbar | — | — | 326787 |
 | 560316 | verkaufbare | — | — | 545521 |
 | 560317 | verkaufbaren | — | — | 490895 |
@@ -559,7 +559,7 @@
 | 560547 | verkaufter | — | — | 90371 |
 | 560548 | verkauftes | — | — | 170621 |
 | 560549 | verkaufzahlen | — | — | 597357 |
-| 560550 | verkehr | — | — | 1467 |
+| 560550 | verkehr | — | lalu lintas | 1467 |
 | 560551 | verkehre | — | — | 68312 |
 | 560552 | verkehren | — | — | 16477 |
 | 560553 | verkehrende | — | — | 182572 |
@@ -1366,7 +1366,7 @@
 | 561354 | verkuppelte | — | — | 478157 |
 | 561355 | verkäufe | — | — | 17351 |
 | 561356 | verkäufen | — | — | 39995 |
-| 561357 | verkäufer | — | — | 5295 |
+| 561357 | verkäufer | — | penjual | 5295 |
 | 561358 | verkäuferin | — | — | 17700 |
 | 561359 | verkäuferinnen | — | — | 67322 |
 | 561360 | verkäufermarkt | — | — | 348906 |
@@ -1484,7 +1484,7 @@
 | 561472 | verlaengert | — | — | 294167 |
 | 561473 | verlaengerung | — | — | 459809 |
 | 561474 | verlaesst | — | — | 387435 |
-| 561475 | verlag | — | — | 1468 |
+| 561475 | verlag | — | penerbit | 1468 |
 | 561476 | verlage | — | — | 11090 |
 | 561477 | verlagen | — | — | 23626 |
 | 561478 | verlagere | — | — | 211546 |
@@ -1687,7 +1687,7 @@
 | 561675 | verlegbar | — | — | 430439 |
 | 561676 | verlege | — | — | 94336 |
 | 561677 | verlegearbeiten | — | — | 442090 |
-| 561678 | verlegen | — | — | 6323 |
+| 561678 | verlegen | — | lupa | 6323 |
 | 561679 | verlegende | — | — | 430440 |
 | 561680 | verlegenden | — | — | 344430 |
 | 561681 | verlegene | — | — | 244902 |
@@ -1801,7 +1801,7 @@
 | 561789 | verletzlichkeit | — | — | 59815 |
 | 561790 | verletzlichkeiten | — | — | 559674 |
 | 561791 | verletzlichsten | — | — | 279025 |
-| 561792 | verletzt | — | — | 1219 |
+| 561792 | verletzt | — | melukai | 1219 |
 | 561793 | verletzte | — | — | 5186 |
 | 561794 | verletztem | — | — | 127594 |
 | 561795 | verletzten | — | — | 7370 |
@@ -1911,7 +1911,7 @@
 | 561899 | verlierende | — | — | 322569 |
 | 561900 | verlierenden | — | — | 248084 |
 | 561901 | verlierens | — | — | 279026 |
-| 561902 | verlierer | — | — | 7244 |
+| 561902 | verlierer | — | pecundang | 7244 |
 | 561903 | verliererin | — | — | 129458 |
 | 561904 | verliererinnen | — | — | 286643 |
 | 561905 | verliererliste | — | — | 612772 |
@@ -1991,7 +1991,7 @@
 | 561979 | verlor | — | — | 2668 |
 | 561980 | verlor'n | — | — | 235549 |
 | 561981 | verlore | — | — | 348909 |
-| 561982 | verloren | — | — | 698 |
+| 561982 | verloren | — | tersesat | 698 |
 | 561983 | verlorene | — | — | 9781 |
 | 561984 | verlorenem | — | — | 55404 |
 | 561985 | verlorenen | — | — | 9611 |
@@ -2049,7 +2049,7 @@
 | 562037 | verlustbringende | — | — | 408231 |
 | 562038 | verlustbringenden | — | — | 408232 |
 | 562039 | verlustbringer | — | — | 538295 |
-| 562040 | verluste | — | — | 4812 |
+| 562040 | verluste | — | tol | 4812 |
 | 562041 | verlusten | — | — | 15416 |
 | 562042 | verlusterfahrung | — | — | 589760 |
 | 562043 | verlusterfahrungen | — | — | 408233 |
@@ -2120,7 +2120,7 @@
 | 562108 | verlängernde | — | — | 392534 |
 | 562109 | verlängernden | — | — | 387439 |
 | 562110 | verlängerst | — | — | 367715 |
-| 562111 | verlängert | — | — | 3903 |
+| 562111 | verlängert | — | memanjang | 3903 |
 | 562112 | verlängerte | — | — | 16483 |
 | 562113 | verlängertem | — | — | 140835 |
 | 562114 | verlängerten | — | — | 22426 |
@@ -2366,7 +2366,7 @@
 | 562354 | vermiete | — | — | 69399 |
 | 562355 | vermieten | — | — | 11510 |
 | 562356 | vermietenden | — | — | 459813 |
-| 562357 | vermieter | — | — | 6095 |
+| 562357 | vermieter | — | tuan tanah | 6095 |
 | 562358 | vermieterin | — | — | 33103 |
 | 562359 | vermieterinnen | — | — | 524200 |
 | 562360 | vermietern | — | — | 50656 |
@@ -2417,7 +2417,7 @@
 | 562405 | vermischungen | — | — | 206017 |
 | 562406 | vermiss | — | — | 54595 |
 | 562407 | vermisse | — | — | 5867 |
-| 562408 | vermissen | — | — | 5633 |
+| 562408 | vermissen | — | merindukan | 5633 |
 | 562409 | vermisst | — | — | 3250 |
 | 562410 | vermisste | — | — | 14634 |
 | 562411 | vermisstem | — | — | 172984 |
@@ -2439,7 +2439,7 @@
 | 562427 | vermittelbaren | — | — | 238611 |
 | 562428 | vermittelbarkeit | — | — | 447866 |
 | 562429 | vermittele | — | — | 192740 |
-| 562430 | vermitteln | — | — | 3974 |
+| 562430 | vermitteln | — | kompromi | 3974 |
 | 562431 | vermittelnd | — | — | 129460 |
 | 562432 | vermittelnde | — | — | 80501 |
 | 562433 | vermittelnden | — | — | 92986 |
@@ -2866,7 +2866,7 @@
 | 562854 | verni | — | — | 589766 |
 | 562855 | vernich | — | — | 185114 |
 | 562856 | vernichte | — | — | 75795 |
-| 562857 | vernichten | — | — | 8283 |
+| 562857 | vernichten | — | puing | 8283 |
 | 562858 | vernichtend | — | — | 42609 |
 | 562859 | vernichtende | — | — | 56273 |
 | 562860 | vernichtenden | — | — | 61586 |
@@ -3062,7 +3062,7 @@
 | 563050 | verpackten | — | — | 66351 |
 | 563051 | verpackter | — | — | 195293 |
 | 563052 | verpacktes | — | — | 135058 |
-| 563053 | verpackung | — | — | 9968 |
+| 563053 | verpackung | — | kemasan | 9968 |
 | 563054 | verpackungen | — | — | 21687 |
 | 563055 | verpackungs | — | — | 118854 |
 | 563056 | verpackungsabfall | — | — | 621268 |
@@ -3327,7 +3327,7 @@
 | 563315 | verrat | — | — | 11300 |
 | 563316 | verrat's | — | — | 286649 |
 | 563317 | verrate | — | — | 23223 |
-| 563318 | verraten | — | — | 3827 |
+| 563318 | verraten | — | mengkhianati | 3827 |
 | 563319 | verratene | — | — | 220250 |
 | 563320 | verratenen | — | — | 275441 |
 | 563321 | verrates | — | — | 172989 |
@@ -3432,7 +3432,7 @@
 | 563420 | verrill | — | — | 286651 |
 | 563421 | verringen | — | — | 559692 |
 | 563422 | verringere | — | — | 163860 |
-| 563423 | verringern | — | — | 9082 |
+| 563423 | verringern | — | lebih sedikit | 9082 |
 | 563424 | verringernden | — | — | 567253 |
 | 563425 | verringerst | — | — | 408247 |
 | 563426 | verringert | — | — | 8114 |
@@ -3541,7 +3541,7 @@
 | 563529 | verrücke | — | — | 612784 |
 | 563530 | verrücken | — | — | 133176 |
 | 563531 | verrückt | — | — | 3400 |
-| 563532 | verrückte | — | — | 7962 |
+| 563532 | verrückte | — | tak waras | 7962 |
 | 563533 | verrücktem | — | — | 226349 |
 | 563534 | verrückten | — | — | 12766 |
 | 563535 | verrückter | — | — | 19648 |
@@ -3615,7 +3615,7 @@
 | 563603 | versammelter | — | — | 97108 |
 | 563604 | versammle | — | — | 235560 |
 | 563605 | versammlg | — | — | 436278 |
-| 563606 | versammlung | — | — | 4200 |
+| 563606 | versammlung | — | pertemuan | 4200 |
 | 563607 | versammlungen | — | — | 14635 |
 | 563608 | versammlungs | — | — | 87799 |
 | 563609 | versammlungsbeginn | — | — | 605079 |
@@ -3855,7 +3855,7 @@
 | 563843 | verschiebungsstrom | — | — | 621275 |
 | 563844 | verschied | — | — | 109126 |
 | 563845 | verschiede | — | — | 110665 |
-| 563846 | verschieden | — | — | 6577 |
+| 563846 | verschieden | — | beda | 6577 |
 | 563847 | verschiedenartig | — | — | 148906 |
 | 563848 | verschiedenartige | — | — | 72515 |
 | 563849 | verschiedenartigen | — | — | 87801 |
@@ -4988,7 +4988,7 @@
 | 564976 | versinnbildlichten | — | — | 524226 |
 | 564977 | versinnbildlichung | — | — | 282816 |
 | 564978 | versio | — | — | 358255 |
-| 564979 | version | — | — | 1285 |
+| 564979 | version | — | versi | 1285 |
 | 564980 | versione | — | — | 279043 |
 | 564981 | versionen | — | — | 5967 |
 | 564982 | versionierung | — | — | 275451 |
@@ -5334,7 +5334,7 @@
 | 565322 | verspäteten | — | — | 38232 |
 | 565323 | verspäteter | — | — | 64389 |
 | 565324 | verspätetes | — | — | 125851 |
-| 565325 | verspätung | — | — | 7246 |
+| 565325 | verspätung | — | keterlambatan | 7246 |
 | 565326 | verspätungen | — | — | 14636 |
 | 565327 | verspätungszuschlag | — | — | 442112 |
 | 565328 | verspüre | — | — | 36436 |
@@ -5359,7 +5359,7 @@
 | 565347 | verstaendnis | — | — | 344452 |
 | 565348 | verstaerkt | — | — | 459837 |
 | 565349 | verstan | — | — | 268348 |
-| 565350 | verstand | — | — | 2618 |
+| 565350 | verstand | — | kewarasan | 2618 |
 | 565351 | verstande | — | — | 109132 |
 | 565352 | verstanden | — | — | 1047 |
 | 565353 | verstandene | — | — | 69403 |
@@ -5674,7 +5674,7 @@
 | 565662 | verständliches | — | — | 84138 |
 | 565663 | verständlichkeit | — | — | 50662 |
 | 565664 | verständlichste | — | — | 531437 |
-| 565665 | verständnis | — | — | 2025 |
+| 565665 | verständnis | — | pengertian | 2025 |
 | 565666 | verständnisfrage | — | — | 163865 |
 | 565667 | verständnisfragen | — | — | 173000 |
 | 565668 | verständnishilfe | — | — | 574557 |
@@ -6177,7 +6177,7 @@
 | 566165 | verteilten | — | — | 16208 |
 | 566166 | verteilter | — | — | 98518 |
 | 566167 | verteiltes | — | — | 112273 |
-| 566168 | verteilung | — | — | 4708 |
+| 566168 | verteilung | — | alokasi kursi | 4708 |
 | 566169 | verteilungen | — | — | 70434 |
 | 566170 | verteilungs | — | — | 182593 |
 | 566171 | verteilungsanlagen | — | — | 478196 |
@@ -6678,7 +6678,7 @@
 | 566666 | vertretbares | — | — | 175343 |
 | 566667 | vertretbarkeit | — | — | 244931 |
 | 566668 | vertrete | — | — | 23633 |
-| 566669 | vertreten | — | — | 1402 |
+| 566669 | vertreten | — | penawaran | 1402 |
 | 566670 | vertretend | — | — | 339937 |
 | 566671 | vertretende | — | — | 110672 |
 | 566672 | vertretenden | — | — | 81655 |
@@ -6687,7 +6687,7 @@
 | 566675 | vertretenen | — | — | 16486 |
 | 566676 | vertretener | — | — | 261400 |
 | 566677 | vertretenes | — | — | 567294 |
-| 566678 | vertreter | — | — | 1621 |
+| 566678 | vertreter | — | wakil | 1621 |
 | 566679 | vertreterbesuch | — | — | 442124 |
 | 566680 | vertreterin | — | — | 25229 |
 | 566681 | vertreterinnen | — | — | 46761 |
@@ -6982,7 +6982,7 @@
 | 566970 | verunzieren | — | — | 559729 |
 | 566971 | verunziert | — | — | 335519 |
 | 566972 | verursache | — | — | 67340 |
-| 566973 | verursachen | — | — | 6098 |
+| 566973 | verursachen | — | menyebabkan | 6098 |
 | 566974 | verursachend | — | — | 447906 |
 | 566975 | verursachende | — | — | 129476 |
 | 566976 | verursachenden | — | — | 115538 |
@@ -7542,7 +7542,7 @@
 | 567530 | verwechselbare | — | — | 545604 |
 | 567531 | verwechselbarkeit | — | — | 582072 |
 | 567532 | verwechsele | — | — | 214443 |
-| 567533 | verwechseln | — | — | 8758 |
+| 567533 | verwechseln | — | salah paham | 8758 |
 | 567534 | verwechselst | — | — | 51389 |
 | 567535 | verwechselt | — | — | 8453 |
 | 567536 | verwechselte | — | — | 71482 |
@@ -7621,7 +7621,7 @@
 | 567609 | verweinten | — | — | 387484 |
 | 567610 | verweis | — | — | 10159 |
 | 567611 | verweise | — | — | 13884 |
-| 567612 | verweisen | — | — | 7249 |
+| 567612 | verweisen | — | mengarahkan | 7249 |
 | 567613 | verweisend | — | — | 314203 |
 | 567614 | verweisende | — | — | 223334 |
 | 567615 | verweisenden | — | — | 217338 |
@@ -7766,7 +7766,7 @@
 | 567754 | verwey | — | — | 220275 |
 | 567755 | verweyen | — | — | 235574 |
 | 567756 | verwickeln | — | — | 48263 |
-| 567757 | verwickelt | — | — | 9085 |
+| 567757 | verwickelt | — | rumit | 9085 |
 | 567758 | verwickelte | — | — | 71483 |
 | 567759 | verwickelten | — | — | 86545 |
 | 567760 | verwickelter | — | — | 271887 |
@@ -7812,7 +7812,7 @@
 | 567800 | verwirklich | — | — | 447913 |
 | 567801 | verwirklichbar | — | — | 597437 |
 | 567802 | verwirkliche | — | — | 136991 |
-| 567803 | verwirklichen | — | — | 9615 |
+| 567803 | verwirklichen | — | mewujudkan | 9615 |
 | 567804 | verwirklichende | — | — | 490956 |
 | 567805 | verwirklichenden | — | — | 510746 |
 | 567806 | verwirklichst | — | — | 436314 |
@@ -8116,7 +8116,7 @@
 | 568104 | verzettelten | — | — | 424967 |
 | 568105 | verzettelung | — | — | 472230 |
 | 568106 | verzich | — | — | 531459 |
-| 568107 | verzicht | — | — | 7078 |
+| 568107 | verzicht | — | penghapusan | 7078 |
 | 568108 | verzichtbar | — | — | 90395 |
 | 568109 | verzichtbare | — | — | 392575 |
 | 568110 | verzichtbaren | — | — | 442133 |
@@ -8212,7 +8212,7 @@
 | 568200 | verzweifelnde | — | — | 510751 |
 | 568201 | verzweifelnden | — | — | 442134 |
 | 568202 | verzweifelst | — | — | 490959 |
-| 568203 | verzweifelt | — | — | 5635 |
+| 568203 | verzweifelt | — | kebelet | 5635 |
 | 568204 | verzweifelte | — | — | 19000 |
 | 568205 | verzweifeltem | — | — | 314207 |
 | 568206 | verzweifelten | — | — | 21332 |
@@ -8221,7 +8221,7 @@
 | 568209 | verzweifeltsten | — | — | 524257 |
 | 568210 | verzweifelung | — | — | 226377 |
 | 568211 | verzweifle | — | — | 99964 |
-| 568212 | verzweiflung | — | — | 7964 |
+| 568212 | verzweiflung | — | putus asa | 7964 |
 | 568213 | verzweiflungsakt | — | — | 490960 |
 | 568214 | verzweiflungsschrei | — | — | 524258 |
 | 568215 | verzweiflungstat | — | — | 107543 |
@@ -8320,7 +8320,7 @@
 | 568308 | veränderten | — | — | 11093 |
 | 568309 | veränderter | — | — | 29668 |
 | 568310 | verändertes | — | — | 49065 |
-| 568311 | veränderung | — | — | 3456 |
+| 568311 | veränderung | — | alterasi | 3456 |
 | 568312 | veränderungen | — | — | 2549 |
 | 568313 | veränderungs | — | — | 226378 |
 | 568314 | veränderungsbedarf | — | — | 318445 |
@@ -8929,7 +8929,7 @@
 | 568917 | videla | — | — | 286681 |
 | 568918 | videlicet | — | — | 567321 |
 | 568919 | videnskabernes | — | — | 497462 |
-| 568920 | video | — | — | 620 |
+| 568920 | video | — | video | 620 |
 | 568921 | video's | — | — | 358279 |
 | 568922 | videoabend | — | — | 424976 |
 | 568923 | videoanalyse | — | — | 142811 |
@@ -9216,7 +9216,7 @@
 | 569204 | viegas | — | — | 612836 |
 | 569205 | viegeln | — | — | 589831 |
 | 569206 | viegener | — | — | 503920 |
-| 569207 | vieh | — | — | 9971 |
+| 569207 | vieh | — | saham | 9971 |
 | 569208 | viehauftrieb | — | — | 612837 |
 | 569209 | viehauser | — | — | 621331 |
 | 569210 | viehbacher | — | — | 582092 |
@@ -9306,7 +9306,7 @@
 | 569294 | vieja | — | — | 220285 |
 | 569295 | viejas | — | — | 436326 |
 | 569296 | viejo | — | — | 129487 |
-| 569297 | viel | — | — | 97 |
+| 569297 | viel | — | banyak | 97 |
 | 569298 | vielank | — | — | 621336 |
 | 569299 | vielarmige | — | — | 597457 |
 | 569300 | vielau | — | — | 597458 |
@@ -9532,7 +9532,7 @@
 | 569520 | vielvölkerstaates | — | — | 264867 |
 | 569521 | vielvölkerstaats | — | — | 510759 |
 | 569522 | vielweiberei | — | — | 173012 |
-| 569523 | vielzahl | — | — | 4357 |
+| 569523 | vielzahl | — | banyak sekali | 4357 |
 | 569524 | vielzahn | — | — | 484564 |
 | 569525 | vielzeller | — | — | 436328 |
 | 569526 | vielzellern | — | — | 621341 |
@@ -9864,7 +9864,7 @@
 | 569852 | viertbeste | — | — | 190272 |
 | 569853 | viertbesten | — | — | 314221 |
 | 569854 | viertbester | — | — | 290439 |
-| 569855 | vierte | — | — | 3594 |
+| 569855 | vierte | — | keempat | 3594 |
 | 569856 | vierteile | — | — | 517619 |
 | 569857 | vierteilen | — | — | 159454 |
 | 569858 | vierteiler | — | — | 226384 |
@@ -10078,7 +10078,7 @@
 | 570066 | vietkong | — | — | 306053 |
 | 570067 | vietmannsdorf | — | — | 497473 |
 | 570068 | vietminh | — | — | 314223 |
-| 570069 | vietnam | — | — | 7508 |
+| 570069 | vietnam | — | vietnam | 7508 |
 | 570070 | vietnamese | — | — | 94360 |
 | 570071 | vietnamesen | — | — | 37633 |
 | 570072 | vietnamesin | — | — | 140866 |
@@ -11179,7 +11179,7 @@
 | 571167 | vitalzeichen | — | — | 314233 |
 | 571168 | vitam | — | — | 155188 |
 | 571169 | vitamalz | — | — | 497484 |
-| 571170 | vitamin | — | — | 8909 |
+| 571170 | vitamin | — | vitamin | 8909 |
 | 571171 | vitamina | — | — | 538358 |
 | 571172 | vitaminbedarf | — | — | 567348 |
 | 571173 | vitaminbomben | — | — | 490984 |
@@ -11432,7 +11432,7 @@
 | 571420 | vizepremiers | — | — | 517644 |
 | 571421 | vizepräs | — | — | 466045 |
 | 571422 | vizepräses | — | — | 339975 |
-| 571423 | vizepräsident | — | — | 8760 |
+| 571423 | vizepräsident | — | wakil presiden | 8760 |
 | 571424 | vizepräsidenten | — | — | 22042 |
 | 571425 | vizepräsidentin | — | — | 25626 |
 | 571426 | vizepräsidentinnen | — | — | 392601 |
@@ -12873,7 +12873,7 @@
 | 572861 | vollerwerbslandwirte | — | — | 574634 |
 | 572862 | volles | — | — | 11096 |
 | 572863 | volley | — | — | 46045 |
-| 572864 | volleyball | — | — | 9616 |
+| 572864 | volleyball | — | bola voli | 9616 |
 | 572865 | volleyballabteilung | — | — | 200722 |
 | 572866 | volleyballclub | — | — | 413889 |
 | 572867 | volleyballdamen | — | — | 621399 |
@@ -13018,7 +13018,7 @@
 | 573006 | vollkoffer | — | — | 264881 |
 | 573007 | vollkomen | — | — | 503956 |
 | 573008 | vollkomme | — | — | 531518 |
-| 573009 | vollkommen | — | — | 1729 |
+| 573009 | vollkommen | — | sempurna | 1729 |
 | 573010 | vollkommend | — | — | 491007 |
 | 573011 | vollkommende | — | — | 589881 |
 | 573012 | vollkommene | — | — | 26499 |
@@ -14153,7 +14153,7 @@
 | 574141 | vorbereich | — | — | 436374 |
 | 574142 | vorbereit | — | — | 254786 |
 | 574143 | vorbereite | — | — | 73571 |
-| 574144 | vorbereiten | — | — | 5406 |
+| 574144 | vorbereiten | — | bersiap-siap | 5406 |
 | 574145 | vorbereitend | — | — | 166151 |
 | 574146 | vorbereitende | — | — | 52182 |
 | 574147 | vorbereitenden | — | — | 49890 |
@@ -14168,7 +14168,7 @@
 | 574156 | vorbereiteten | — | — | 26501 |
 | 574157 | vorbereiteter | — | — | 161681 |
 | 574158 | vorbereitetes | — | — | 129500 |
-| 574159 | vorbereitung | — | — | 2782 |
+| 574159 | vorbereitung | — | persiapan | 2782 |
 | 574160 | vorbereitungen | — | — | 6711 |
 | 574161 | vorbereitungs | — | — | 107559 |
 | 574162 | vorbereitungsarbeit | — | — | 241788 |
@@ -14633,7 +14633,7 @@
 | 574621 | vorfand | — | — | 69421 |
 | 574622 | vorfanden | — | — | 94373 |
 | 574623 | vorfeier | — | — | 425019 |
-| 574624 | vorfeld | — | — | 5093 |
+| 574624 | vorfeld | — | apron | 5093 |
 | 574625 | vorfelde | — | — | 517676 |
 | 574626 | vorfelder | — | — | 232436 |
 | 574627 | vorfeldes | — | — | 403010 |
@@ -14712,7 +14712,7 @@
 | 574700 | vorgabe | — | — | 17060 |
 | 574701 | vorgaben | — | — | 5299 |
 | 574702 | vorgabezeit | — | — | 472286 |
-| 574703 | vorgang | — | — | 6581 |
+| 574703 | vorgang | — | kejadian | 6581 |
 | 574704 | vorgange | — | — | 524322 |
 | 574705 | vorganges | — | — | 166155 |
 | 574706 | vorgangs | — | — | 47527 |
@@ -14836,7 +14836,7 @@
 | 574824 | vorgehensmodelle | — | — | 275503 |
 | 574825 | vorgehensmodellen | — | — | 478296 |
 | 574826 | vorgehensmodells | — | — | 453938 |
-| 574827 | vorgehensweise | — | — | 9784 |
+| 574827 | vorgehensweise | — | kebijakan | 9784 |
 | 574828 | vorgehensweisen | — | — | 40018 |
 | 574829 | vorgeherrscht | — | — | 286732 |
 | 574830 | vorgehst | — | — | 258096 |
@@ -14947,7 +14947,7 @@
 | 574935 | vorgeschobener | — | — | 148931 |
 | 574936 | vorgeschobenes | — | — | 232438 |
 | 574937 | vorgeschossen | — | — | 254791 |
-| 574938 | vorgeschrieben | — | — | 9617 |
+| 574938 | vorgeschrieben | — | wajib | 9617 |
 | 574939 | vorgeschriebene | — | — | 21699 |
 | 574940 | vorgeschriebenem | — | — | 241794 |
 | 574941 | vorgeschriebenen | — | — | 16490 |
@@ -15072,7 +15072,7 @@
 | 575060 | vorgstellt | — | — | 567402 |
 | 575061 | vorgänge | — | — | 9272 |
 | 575062 | vorgängen | — | — | 24813 |
-| 575063 | vorgänger | — | — | 4995 |
+| 575063 | vorgänger | — | pendahulu | 4995 |
 | 575064 | vorgängeralben | — | — | 335571 |
 | 575065 | vorgängeralbum | — | — | 294256 |
 | 575066 | vorgängerband | — | — | 335572 |
@@ -15379,7 +15379,7 @@
 | 575367 | vorkolonialen | — | — | 331180 |
 | 575368 | vorkommando | — | — | 524328 |
 | 575369 | vorkomme | — | — | 72537 |
-| 575370 | vorkommen | — | — | 3530 |
+| 575370 | vorkommen | — | keterjadian | 3530 |
 | 575371 | vorkommend | — | — | 168446 |
 | 575372 | vorkommende | — | — | 29674 |
 | 575373 | vorkommendem | — | — | 531547 |
@@ -15429,7 +15429,7 @@
 | 575417 | vorladung | — | — | 43348 |
 | 575418 | vorladungen | — | — | 129510 |
 | 575419 | vorlag | — | — | 29168 |
-| 575420 | vorlage | — | — | 3907 |
+| 575420 | vorlage | — | templat | 3907 |
 | 575421 | vorlagebeschluss | — | — | 275507 |
 | 575422 | vorlagefrage | — | — | 447977 |
 | 575423 | vorlagen | — | — | 8910 |
@@ -15569,7 +15569,7 @@
 | 575557 | vorläufers | — | — | 190299 |
 | 575558 | vorläufersubstanzen | — | — | 538402 |
 | 575559 | vorläuferzellen | — | — | 232442 |
-| 575560 | vorläufig | — | — | 8761 |
+| 575560 | vorläufig | — | tentatif | 8761 |
 | 575561 | vorläufige | — | — | 12775 |
 | 575562 | vorläufigem | — | — | 200733 |
 | 575563 | vorläufigen | — | — | 12543 |
@@ -15801,7 +15801,7 @@
 | 575789 | vorranggebiet | — | — | 358324 |
 | 575790 | vorranggebiete | — | — | 187731 |
 | 575791 | vorranggebieten | — | — | 363050 |
-| 575792 | vorrangig | — | — | 9972 |
+| 575792 | vorrangig | — | sebagian besar | 9972 |
 | 575793 | vorrangige | — | — | 52186 |
 | 575794 | vorrangigem | — | — | 524330 |
 | 575795 | vorrangigen | — | — | 78173 |
@@ -16117,10 +16117,10 @@
 | 576105 | vorsitz | — | — | 9089 |
 | 576106 | vorsitze | — | — | 264906 |
 | 576107 | vorsitzen | — | — | 238676 |
-| 576108 | vorsitzende | — | — | 4201 |
+| 576108 | vorsitzende | — | ketua | 4201 |
 | 576109 | vorsitzendem | — | — | 58020 |
 | 576110 | vorsitzenden | — | — | 5094 |
-| 576111 | vorsitzender | — | — | 2398 |
+| 576111 | vorsitzender | — | ketua | 2398 |
 | 576112 | vorsitzendes | — | — | 408340 |
 | 576113 | vorsitzer | — | — | 258107 |
 | 576114 | vorsitzes | — | — | 120586 |
@@ -16233,7 +16233,7 @@
 | 576221 | vorstadttheater | — | — | 436392 |
 | 576222 | vorstadtweiber | — | — | 430559 |
 | 576223 | vorstag | — | — | 367812 |
-| 576224 | vorstand | — | — | 2716 |
+| 576224 | vorstand | — | dewan komisaris | 2716 |
 | 576225 | vorstande | — | — | 484631 |
 | 576226 | vorstanden | — | — | 232444 |
 | 576227 | vorstandes | — | — | 15426 |
@@ -16327,7 +16327,7 @@
 | 576315 | vorstellbarer | — | — | 302133 |
 | 576316 | vorstellbares | — | — | 408343 |
 | 576317 | vorstelle | — | — | 22044 |
-| 576318 | vorstellen | — | — | 1093 |
+| 576318 | vorstellen | — | bayangkan | 1093 |
 | 576319 | vorstellend | — | — | 170677 |
 | 576320 | vorstellende | — | — | 582158 |
 | 576321 | vorstellenden | — | — | 582159 |
@@ -16468,7 +16468,7 @@
 | 576456 | vortr | — | — | 392633 |
 | 576457 | vortrab | — | — | 510834 |
 | 576458 | vortraege | — | — | 372584 |
-| 576459 | vortrag | — | — | 2717 |
+| 576459 | vortrag | — | kuliah | 2717 |
 | 576460 | vortrage | — | — | 200738 |
 | 576461 | vortragekreuz | — | — | 419369 |
 | 576462 | vortragen | — | — | 22045 |
@@ -16684,7 +16684,7 @@
 | 576672 | vorwiderstand | — | — | 226410 |
 | 576673 | vorwiderstände | — | — | 545708 |
 | 576674 | vorwiegen | — | — | 459958 |
-| 576675 | vorwiegend | — | — | 4905 |
+| 576675 | vorwiegend | — | sebagian besar | 4905 |
 | 576676 | vorwiegende | — | — | 235621 |
 | 576677 | vorwiegenden | — | — | 363060 |
 | 576678 | vorwiegender | — | — | 447989 |
@@ -16787,7 +16787,7 @@
 | 576775 | vorzeigte | — | — | 314255 |
 | 576776 | vorzeit | — | — | 44015 |
 | 576777 | vorzeiten | — | — | 254806 |
-| 576778 | vorzeitig | — | — | 8912 |
+| 576778 | vorzeitig | — | prematur | 8912 |
 | 576779 | vorzeitige | — | — | 22046 |
 | 576780 | vorzeitigem | — | — | 131364 |
 | 576781 | vorzeitigen | — | — | 22434 |
@@ -17775,7 +17775,7 @@
 | 577763 | wachdienste | — | — | 254809 |
 | 577764 | wachdiensten | — | — | 567424 |
 | 577765 | wachdienstes | — | — | 326887 |
-| 577766 | wache | — | — | 8290 |
+| 577766 | wache | — | pelindung | 8290 |
 | 577767 | wachem | — | — | 153081 |
 | 577768 | wachen | — | — | 10718 |
 | 577769 | wachenbrunn | — | — | 567425 |
@@ -17948,7 +17948,7 @@
 | 577936 | wachstube | — | — | 157325 |
 | 577937 | wachstuben | — | — | 387556 |
 | 577938 | wachstuch | — | — | 175391 |
-| 577939 | wachstum | — | — | 3128 |
+| 577939 | wachstum | — | pertumbuhan | 3128 |
 | 577940 | wachstums | — | — | 18648 |
 | 577941 | wachstumsalter | — | — | 517704 |
 | 577942 | wachstumsaussichten | — | — | 244986 |
@@ -18286,7 +18286,7 @@
 | 578274 | wafern | — | — | 279128 |
 | 578275 | wafers | — | — | 387558 |
 | 578276 | waff | — | — | 195356 |
-| 578277 | waffe | — | — | 3129 |
+| 578277 | waffe | — | senjata | 3129 |
 | 578278 | waffel | — | — | 29171 |
 | 578279 | waffeleisen | — | — | 67360 |
 | 578280 | waffeln | — | — | 19004 |
@@ -19300,7 +19300,7 @@
 | 579288 | wahnwitziger | — | — | 322695 |
 | 579289 | wahnwitziges | — | — | 484657 |
 | 579290 | wahoo | — | — | 175399 |
-| 579291 | wahr | — | — | 1319 |
+| 579291 | wahr | — | benar | 1319 |
 | 579292 | wahrburg | — | — | 466113 |
 | 579293 | wahre | — | — | 2203 |
 | 579294 | wahrem | — | — | 113918 |
@@ -19340,7 +19340,7 @@
 | 579328 | wahrhaftigkeit | — | — | 53036 |
 | 579329 | wahrhaftigste | — | — | 524375 |
 | 579330 | wahrhaftigsten | — | — | 517724 |
-| 579331 | wahrheit | — | — | 953 |
+| 579331 | wahrheit | — | kebenaran | 953 |
 | 579332 | wahrheiten | — | — | 15430 |
 | 579333 | wahrheits | — | — | 98547 |
 | 579334 | wahrheitsanspruch | — | — | 117204 |

@@ -102,7 +102,7 @@
 | 89 | aarhus | — | — | 70278 |
 | 90 | aaricia | — | — | 242268 |
 | 91 | aarne | — | — | 276041 |
-| 92 | aaron | — | — | 9432 |
+| 92 | aaron | — | harun | 9432 |
 | 93 | aarons | — | — | 159620 |
 | 94 | aaronson | — | — | 143126 |
 | 95 | aarp | — | — | 214537 |
@@ -272,7 +272,7 @@
 | 259 | abattrai | — | — | 216888 |
 | 260 | abattraient | — | — | 212213 |
 | 261 | abattrait | — | — | 146202 |
-| 262 | abattre | — | — | 8356 |
+| 262 | abattre | — | menjagal | 8356 |
 | 263 | abattront | — | — | 151171 |
 | 264 | abattu | — | — | 6811 |
 | 265 | abattue | — | — | 22050 |
@@ -361,7 +361,7 @@
 | 348 | abby | — | — | 29037 |
 | 349 | abbâs | — | — | 125482 |
 | 350 | abbès | — | — | 41812 |
-| 351 | abbé | — | — | 3898 |
+| 351 | abbé | — | abas | 3898 |
 | 352 | abbécourt | — | — | 250351 |
 | 353 | abbés | — | — | 25369 |
 | 354 | abc | — | — | 13936 |
@@ -750,7 +750,7 @@
 | 737 | abolissez | — | — | 207727 |
 | 738 | abolissons | — | — | 122799 |
 | 739 | abolit | — | — | 33276 |
-| 740 | abolition | — | — | 7803 |
+| 740 | abolition | — | abolisi | 7803 |
 | 741 | abolitionnisme | — | — | 131064 |
 | 742 | abolitionniste | — | — | 56413 |
 | 743 | abolitionnistes | — | — | 59839 |
@@ -787,7 +787,7 @@
 | 774 | abonn | — | — | 172406 |
 | 775 | abonnant | — | — | 69472 |
 | 776 | abonne | — | — | 32863 |
-| 777 | abonnement | — | — | 4557 |
+| 777 | abonnement | — | abonemen | 4557 |
 | 778 | abonnements | — | — | 10091 |
 | 779 | abonnent | — | — | 101694 |
 | 780 | abonner | — | — | 15503 |
@@ -1080,7 +1080,7 @@
 | 1067 | abscons | — | — | 69473 |
 | 1068 | absconse | — | — | 149466 |
 | 1069 | absconses | — | — | 184126 |
-| 1070 | absence | — | — | 1178 |
+| 1070 | absence | — | ketidakhadiran | 1178 |
 | 1071 | absences | — | — | 16230 |
 | 1072 | absent | — | — | 5631 |
 | 1073 | absenta | — | — | 294735 |
@@ -1249,7 +1249,7 @@
 | 1236 | abundance | — | — | 182163 |
 | 1237 | abundant | — | — | 291467 |
 | 1238 | abundantia | — | — | 276052 |
-| 1239 | abus | — | — | 2796 |
+| 1239 | abus | — | penyalahgunaan | 2796 |
 | 1240 | abusa | — | — | 196565 |
 | 1241 | abusaient | — | — | 118801 |
 | 1242 | abusais | — | — | 184128 |
@@ -1396,7 +1396,7 @@
 | 1383 | académicien | — | — | 26769 |
 | 1384 | académicienne | — | — | 112380 |
 | 1385 | académiciens | — | — | 36867 |
-| 1386 | académie | — | — | 2104 |
+| 1386 | académie | — | akademi | 2104 |
 | 1387 | académies | — | — | 20525 |
 | 1388 | académique | — | — | 8059 |
 | 1389 | académiquement | — | — | 128205 |
@@ -1547,13 +1547,13 @@
 | 1534 | acceptait | — | — | 24001 |
 | 1535 | acceptance | — | — | 88016 |
 | 1536 | acceptant | — | — | 13706 |
-| 1537 | acceptation | — | — | 8060 |
+| 1537 | acceptation | — | akseptasi | 8060 |
 | 1538 | acceptations | — | — | 128206 |
 | 1539 | accepte | — | — | 2396 |
 | 1540 | accepted | — | — | 87028 |
 | 1541 | acceptee | — | — | 207732 |
 | 1542 | acceptent | — | — | 8509 |
-| 1543 | accepter | — | — | 1751 |
+| 1543 | accepter | — | menerima | 1751 |
 | 1544 | acceptera | — | — | 20249 |
 | 1545 | accepterai | — | — | 37844 |
 | 1546 | accepteraient | — | — | 41255 |
@@ -1619,7 +1619,7 @@
 | 1606 | accid | — | — | 282086 |
 | 1607 | acciden | — | — | 244913 |
 | 1608 | accidens | — | — | 178327 |
-| 1609 | accident | — | — | 1365 |
+| 1609 | accident | — | kecelakaan | 1365 |
 | 1610 | accidental | — | — | 224208 |
 | 1611 | accidentalité | — | — | 117482 |
 | 1612 | accidentally | — | — | 291471 |
@@ -1736,10 +1736,10 @@
 | 1723 | accompagnatrices | — | — | 114946 |
 | 1724 | accompagne | — | — | 3814 |
 | 1725 | accompagnee | — | — | 200949 |
-| 1726 | accompagnement | — | — | 6670 |
+| 1726 | accompagnement | — | lauk | 6670 |
 | 1727 | accompagnements | — | — | 51302 |
 | 1728 | accompagnent | — | — | 10094 |
-| 1729 | accompagner | — | — | 3815 |
+| 1729 | accompagner | — | jalan | 3815 |
 | 1730 | accompagnera | — | — | 24361 |
 | 1731 | accompagnerai | — | — | 80525 |
 | 1732 | accompagneraient | — | — | 163162 |
@@ -2068,7 +2068,7 @@
 | 2055 | accueillie | — | — | 15019 |
 | 2056 | accueillies | — | — | 27872 |
 | 2057 | accueillions | — | — | 267151 |
-| 2058 | accueillir | — | — | 2742 |
+| 2058 | accueillir | — | menyambut | 2742 |
 | 2059 | accueillirent | — | — | 81419 |
 | 2060 | accueillis | — | — | 12670 |
 | 2061 | accueillit | — | — | 31176 |
@@ -2134,7 +2134,7 @@
 | 2121 | accuse | — | — | 4821 |
 | 2122 | accused | — | — | 135527 |
 | 2123 | accusent | — | — | 13709 |
-| 2124 | accuser | — | — | 7804 |
+| 2124 | accuser | — | menuduh | 7804 |
 | 2125 | accusera | — | — | 50707 |
 | 2126 | accuserai | — | — | 178333 |
 | 2127 | accuseraient | — | — | 170572 |
@@ -2150,7 +2150,7 @@
 | 2137 | accusions | — | — | 239622 |
 | 2138 | accusons | — | — | 75275 |
 | 2139 | accusèrent | — | — | 95030 |
-| 2140 | accusé | — | — | 3053 |
+| 2140 | accusé | — | terdakwa | 3053 |
 | 2141 | accusée | — | — | 11316 |
 | 2142 | accusées | — | — | 31177 |
 | 2143 | accusés | — | — | 8063 |
@@ -2163,7 +2163,7 @@
 | 2150 | accèderont | — | — | 176378 |
 | 2151 | accèdes | — | — | 107546 |
 | 2152 | accèpte | — | — | 264297 |
-| 2153 | accès | — | — | 734 |
+| 2153 | accès | — | akses | 734 |
 | 2154 | accèsd | — | — | 203156 |
 | 2155 | accé | — | — | 221746 |
 | 2156 | accéda | — | — | 82328 |
@@ -2173,7 +2173,7 @@
 | 2160 | accédant | — | — | 38334 |
 | 2161 | accédants | — | — | 66386 |
 | 2162 | accéde | — | — | 236988 |
-| 2163 | accéder | — | — | 3362 |
+| 2163 | accéder | — | akses | 3362 |
 | 2164 | accédera | — | — | 89972 |
 | 2165 | accéderaient | — | — | 294744 |
 | 2166 | accéderait | — | — | 180247 |
@@ -2295,8 +2295,8 @@
 | 2282 | acharnées | — | — | 77892 |
 | 2283 | acharnés | — | — | 33689 |
 | 2284 | acharya | — | — | 205468 |
-| 2285 | achat | — | — | 1682 |
-| 2286 | achats | — | — | 4380 |
+| 2285 | achat | — | pembelian | 1682 |
+| 2286 | achats | — | barang belanjaan | 4380 |
 | 2287 | achaz | — | — | 182172 |
 | 2288 | achaïe | — | — | 80530 |
 | 2289 | achcar | — | — | 285219 |
@@ -2345,13 +2345,13 @@
 | 2332 | achete | — | — | 22331 |
 | 2333 | achetee | — | — | 184133 |
 | 2334 | achetent | — | — | 57056 |
-| 2335 | acheter | — | — | 751 |
+| 2335 | acheter | — | membeli | 751 |
 | 2336 | achetera | — | — | 149469 |
 | 2337 | acheterai | — | — | 100555 |
 | 2338 | acheterais | — | — | 118806 |
 | 2339 | acheteront | — | — | 250370 |
 | 2340 | achetes | — | — | 68644 |
-| 2341 | acheteur | — | — | 8064 |
+| 2341 | acheteur | — | pembeli | 8064 |
 | 2342 | acheteurs | — | — | 9274 |
 | 2343 | acheteuse | — | — | 59850 |
 | 2344 | acheteuses | — | — | 140135 |
@@ -2508,7 +2508,7 @@
 | 2495 | acidulées | — | — | 84150 |
 | 2496 | acidulés | — | — | 105142 |
 | 2497 | acie | — | — | 157959 |
-| 2498 | acier | — | — | 3899 |
+| 2498 | acier | — | baja | 3899 |
 | 2499 | acieries | — | — | 276057 |
 | 2500 | aciers | — | — | 32440 |
 | 2501 | acigné | — | — | 157960 |
@@ -2683,7 +2683,7 @@
 | 2670 | acquéreurs | — | — | 22054 |
 | 2671 | acquéreuse | — | — | 203159 |
 | 2672 | acquérez | — | — | 198754 |
-| 2673 | acquérir | — | — | 4822 |
+| 2673 | acquérir | — | pembelian | 4822 |
 | 2674 | acquérons | — | — | 178337 |
 | 2675 | acquêt | — | — | 221748 |
 | 2676 | acquêts | — | — | 90997 |
@@ -3039,7 +3039,7 @@
 | 3026 | adalia | — | — | 182176 |
 | 3027 | adaline | — | — | 126808 |
 | 3028 | adalric | — | — | 285225 |
-| 3029 | adam | — | — | 3513 |
+| 3029 | adam | — | adam | 3513 |
 | 3030 | adam's | — | — | 137094 |
 | 3031 | adama | — | — | 19967 |
 | 3032 | adamant | — | — | 207738 |
@@ -3097,7 +3097,7 @@
 | 3084 | adaptee | — | — | 209997 |
 | 3085 | adaptees | — | — | 242291 |
 | 3086 | adaptent | — | — | 21742 |
-| 3087 | adapter | — | — | 3957 |
+| 3087 | adapter | — | penjahit | 3957 |
 | 3088 | adaptera | — | — | 59855 |
 | 3089 | adapterai | — | — | 186091 |
 | 3090 | adapteraient | — | — | 239628 |
@@ -3112,7 +3112,7 @@
 | 3099 | adaptive | — | — | 95033 |
 | 3100 | adaptons | — | — | 100560 |
 | 3101 | adaptèrent | — | — | 203164 |
-| 3102 | adapté | — | — | 3900 |
+| 3102 | adapté | — | teradaptasi | 3900 |
 | 3103 | adaptée | — | — | 6814 |
 | 3104 | adaptées | — | — | 11145 |
 | 3105 | adaptés | — | — | 8962 |
@@ -3339,7 +3339,7 @@
 | 3326 | adhéré | — | — | 22333 |
 | 3327 | adhésif | — | — | 29856 |
 | 3328 | adhésifs | — | — | 53170 |
-| 3329 | adhésion | — | — | 5538 |
+| 3329 | adhésion | — | keanggotaan | 5538 |
 | 3330 | adhésions | — | — | 35070 |
 | 3331 | adhésive | — | — | 76151 |
 | 3332 | adhésives | — | — | 94010 |
@@ -3431,7 +3431,7 @@
 | 3418 | adjoindra | — | — | 164978 |
 | 3419 | adjoindre | — | — | 36870 |
 | 3420 | adjoins | — | — | 279058 |
-| 3421 | adjoint | — | — | 3243 |
+| 3421 | adjoint | — | deputi | 3243 |
 | 3422 | adjointe | — | — | 14331 |
 | 3423 | adjointes | — | — | 76152 |
 | 3424 | adjoints | — | — | 13074 |
@@ -3606,7 +3606,7 @@
 | 3593 | admissibilité | — | — | 32441 |
 | 3594 | admissible | — | — | 20252 |
 | 3595 | admissibles | — | — | 24368 |
-| 3596 | admission | — | — | 8359 |
+| 3596 | admission | — | akseptasi | 8359 |
 | 3597 | admissions | — | — | 30283 |
 | 3598 | admit | — | — | 52548 |
 | 3599 | admittance | — | — | 242295 |
@@ -3632,16 +3632,16 @@
 | 3619 | adnot | — | — | 194422 |
 | 3620 | adnr | — | — | 288383 |
 | 3621 | adnées | — | — | 231806 |
-| 3622 | ado | — | — | 6574 |
+| 3622 | ado | — | remaja | 6574 |
 | 3623 | adobe | — | — | 26420 |
 | 3624 | adobes | — | — | 282101 |
 | 3625 | adobo | — | — | 261492 |
 | 3626 | adoc | — | — | 182178 |
 | 3627 | adocia | — | — | 239633 |
 | 3628 | adol | — | — | 207740 |
-| 3629 | adolescence | — | — | 7153 |
+| 3629 | adolescence | — | adolesens | 7153 |
 | 3630 | adolescences | — | — | 261493 |
-| 3631 | adolescent | — | — | 6575 |
+| 3631 | adolescent | — | remaja | 6575 |
 | 3632 | adolescente | — | — | 11317 |
 | 3633 | adolescentes | — | — | 21125 |
 | 3634 | adolescents | — | — | 6258 |
@@ -3717,14 +3717,14 @@
 | 3704 | adoptiez | — | — | 178346 |
 | 3705 | adoptif | — | — | 28249 |
 | 3706 | adoptifs | — | — | 40756 |
-| 3707 | adoption | — | — | 3817 |
+| 3707 | adoption | — | adopsi | 3817 |
 | 3708 | adoptions | — | — | 47821 |
 | 3709 | adoptive | — | — | 28637 |
 | 3710 | adoptives | — | — | 116217 |
 | 3711 | adoptons | — | — | 69476 |
 | 3712 | adoptèrent | — | — | 61290 |
-| 3713 | adopté | — | — | 3054 |
-| 3714 | adoptée | — | — | 5738 |
+| 3713 | adopté | — | anak angkat | 3054 |
+| 3714 | adoptée | — | anak angkat | 5738 |
 | 3715 | adoptées | — | — | 15021 |
 | 3716 | adoptés | — | — | 16237 |
 | 3717 | ador | — | — | 96079 |
@@ -3841,9 +3841,9 @@
 | 3828 | adressais | — | — | 71103 |
 | 3829 | adressait | — | — | 26087 |
 | 3830 | adressant | — | — | 13940 |
-| 3831 | adresse | — | — | 920 |
+| 3831 | adresse | — | alamat | 920 |
 | 3832 | adressent | — | — | 16238 |
-| 3833 | adresser | — | — | 5632 |
+| 3833 | adresser | — | alamat | 5632 |
 | 3834 | adressera | — | — | 41260 |
 | 3835 | adresserai | — | — | 92995 |
 | 3836 | adresseraient | — | — | 234410 |
@@ -3936,7 +3936,7 @@
 | 3923 | adulescents | — | — | 198762 |
 | 3924 | adulis | — | — | 261494 |
 | 3925 | adult | — | — | 36400 |
-| 3926 | adulte | — | — | 3167 |
+| 3926 | adulte | — | dewasa | 3167 |
 | 3927 | adultere | — | — | 91004 |
 | 3928 | adulteres | — | — | 279061 |
 | 3929 | adultes | — | — | 2910 |
@@ -4319,7 +4319,7 @@
 | 4306 | affairaient | — | — | 102835 |
 | 4307 | affairait | — | — | 100567 |
 | 4308 | affairant | — | — | 152831 |
-| 4309 | affaire | — | — | 499 |
+| 4309 | affaire | — | pekerjaan | 499 |
 | 4310 | affairement | — | — | 219316 |
 | 4311 | affairent | — | — | 67130 |
 | 4312 | affairer | — | — | 96082 |
@@ -4656,7 +4656,7 @@
 | 4643 | affreuse | — | — | 18849 |
 | 4644 | affreusement | — | — | 31179 |
 | 4645 | affreuses | — | — | 37352 |
-| 4646 | affreux | — | — | 8513 |
+| 4646 | affreux | — | menakutkan | 8513 |
 | 4647 | affreville | — | — | 298000 |
 | 4648 | affriolant | — | — | 159650 |
 | 4649 | affriolante | — | — | 135539 |
@@ -4675,7 +4675,7 @@
 | 4662 | affrontement | — | — | 10262 |
 | 4663 | affrontements | — | — | 11880 |
 | 4664 | affrontent | — | — | 12486 |
-| 4665 | affronter | — | — | 3958 |
+| 4665 | affronter | — | jurit malam | 3958 |
 | 4666 | affrontera | — | — | 27136 |
 | 4667 | affronterai | — | — | 161367 |
 | 4668 | affronteraient | — | — | 192301 |
@@ -4753,7 +4753,7 @@
 | 4740 | afghanes | — | — | 53174 |
 | 4741 | afghani | — | — | 125506 |
 | 4742 | afghanis | — | — | 210005 |
-| 4743 | afghanistan | — | — | 6480 |
+| 4743 | afghanistan | — | afghanistan | 6480 |
 | 4744 | afghano | — | — | 207748 |
 | 4745 | afghans | — | — | 25374 |
 | 4746 | afh | — | — | 159651 |
@@ -4996,7 +4996,7 @@
 | 4983 | agdal | — | — | 111223 |
 | 4984 | agdam | — | — | 231818 |
 | 4985 | agde | — | — | 25375 |
-| 4986 | age | — | — | 3744 |
+| 4986 | age | — | balok | 3744 |
 | 4987 | ageas | — | — | 138626 |
 | 4988 | aged | — | — | 100570 |
 | 4989 | agee | — | — | 86003 |
@@ -5048,7 +5048,7 @@
 | 5035 | agenouillés | — | — | 78801 |
 | 5036 | agenre | — | — | 237008 |
 | 5037 | agens | — | — | 231819 |
-| 5038 | agent | — | — | 1752 |
+| 5038 | agent | — | agen | 1752 |
 | 5039 | agente | — | — | 33697 |
 | 5040 | agentes | — | — | 101708 |
 | 5041 | agentivité | — | — | 163180 |
@@ -5445,9 +5445,9 @@
 | 5432 | agresseuse | — | — | 219326 |
 | 5433 | agresseuses | — | — | 261509 |
 | 5434 | agressez | — | — | 128228 |
-| 5435 | agressif | — | — | 9437 |
+| 5435 | agressif | — | agresif | 9437 |
 | 5436 | agressifs | — | — | 17534 |
-| 5437 | agression | — | — | 4228 |
+| 5437 | agression | — | agresi | 4228 |
 | 5438 | agressions | — | — | 7398 |
 | 5439 | agressive | — | — | 12081 |
 | 5440 | agressivement | — | — | 58400 |
@@ -5486,7 +5486,7 @@
 | 5473 | agricultur | — | — | 264327 |
 | 5474 | agricultura | — | — | 152841 |
 | 5475 | agricultural | — | — | 55769 |
-| 5476 | agriculture | — | — | 1753 |
+| 5476 | agriculture | — | pertanian | 1753 |
 | 5477 | agricultures | — | — | 63380 |
 | 5478 | agride | — | — | 264328 |
 | 5479 | agrif | — | — | 135546 |
@@ -5567,7 +5567,7 @@
 | 5554 | agré | — | — | 140148 |
 | 5555 | agréa | — | — | 186105 |
 | 5556 | agréabilité | — | — | 178360 |
-| 5557 | agréable | — | — | 2438 |
+| 5557 | agréable | — | nice | 2438 |
 | 5558 | agréablement | — | — | 15760 |
 | 5559 | agréables | — | — | 11691 |
 | 5560 | agréait | — | — | 253066 |
@@ -5769,7 +5769,7 @@
 | 5756 | ahmar | — | — | 107560 |
 | 5757 | ahmarani | — | — | 219327 |
 | 5758 | ahmat | — | — | 157981 |
-| 5759 | ahmed | — | — | 8664 |
+| 5759 | ahmed | — | ahmad | 8664 |
 | 5760 | ahmedabad | — | — | 103988 |
 | 5761 | ahmedou | — | — | 244941 |
 | 5762 | ahmet | — | — | 45000 |
@@ -5910,7 +5910,7 @@
 | 5897 | aigaliers | — | — | 273092 |
 | 5898 | aige | — | — | 298011 |
 | 5899 | aight | — | — | 253073 |
-| 5900 | aigle | — | — | 8964 |
+| 5900 | aigle | — | elang | 8964 |
 | 5901 | aiglefin | — | — | 161377 |
 | 5902 | aiglemont | — | — | 168640 |
 | 5903 | aigles | — | — | 16496 |
@@ -6030,7 +6030,7 @@
 | 6017 | aikins | — | — | 279072 |
 | 6018 | aikman | — | — | 285248 |
 | 6019 | aiko | — | — | 66401 |
-| 6020 | ail | — | — | 9277 |
+| 6020 | ail | — | bawang putih | 9277 |
 | 6021 | aila | — | — | 138632 |
 | 6022 | ailante | — | — | 210011 |
 | 6023 | aile | — | sayap | 4559 |
@@ -6086,7 +6086,7 @@
 | 6073 | ailés | — | — | 52554 |
 | 6074 | aim | — | — | 34641 |
 | 6075 | aima | — | — | 64899 |
-| 6076 | aimable | — | — | 9278 |
+| 6076 | aimable | — | ramah | 9278 |
 | 6077 | aimablement | — | — | 51941 |
 | 6078 | aimables | — | — | 27880 |
 | 6079 | aimai | — | — | 91958 |
@@ -6171,7 +6171,7 @@
 | 6158 | ainis | — | — | 255859 |
 | 6159 | aino | — | — | 172434 |
 | 6160 | ains | — | — | 47829 |
-| 6161 | ainsi | — | — | 121 |
+| 6161 | ainsi | — | begitu | 121 |
 | 6162 | ainsley | — | — | 112404 |
 | 6163 | ainslie | — | — | 125512 |
 | 6164 | ainssi | — | — | 210012 |
@@ -6217,7 +6217,7 @@
 | 6204 | aird | — | — | 157982 |
 | 6205 | airdrie | — | — | 138634 |
 | 6206 | airdrop | — | — | 159660 |
-| 6207 | aire | — | — | 5540 |
+| 6207 | aire | — | kawasan | 5540 |
 | 6208 | airedale | — | — | 264334 |
 | 6209 | airelle | — | — | 95051 |
 | 6210 | airelles | — | — | 75285 |
@@ -6950,7 +6950,7 @@
 | 6937 | alberoni | — | — | 132559 |
 | 6938 | albers | — | — | 97186 |
 | 6939 | albert | — | — | 3516 |
-| 6940 | alberta | — | — | 7527 |
+| 6940 | alberta | — | alberta | 7527 |
 | 6941 | albertacce | — | — | 250414 |
 | 6942 | albertain | — | — | 41263 |
 | 6943 | albertaine | — | — | 63384 |
@@ -7034,7 +7034,7 @@
 | 7021 | albufera | — | — | 168650 |
 | 7022 | albuféra | — | — | 234443 |
 | 7023 | albula | — | — | 203194 |
-| 7024 | album | — | — | 1065 |
+| 7024 | album | — | album | 1065 |
 | 7025 | albumen | — | — | 114963 |
 | 7026 | albumine | — | — | 64121 |
 | 7027 | albumines | — | — | 221778 |
@@ -7397,7 +7397,7 @@
 | 7384 | alexanderplatz | — | — | 89992 |
 | 7385 | alexandr | — | — | 76163 |
 | 7386 | alexandra | — | — | 11882 |
-| 7387 | alexandre | — | — | 2397 |
+| 7387 | alexandre | — | iskandar | 2397 |
 | 7388 | alexandrescu | — | — | 298025 |
 | 7389 | alexandrette | — | — | 106365 |
 | 7390 | alexandri | — | — | 132564 |
@@ -7576,7 +7576,7 @@
 | 7563 | algéria | — | — | 244956 |
 | 7564 | algérianiste | — | — | 194448 |
 | 7565 | algérianité | — | — | 229293 |
-| 7566 | algérie | — | — | 1536 |
+| 7566 | algérie | — | aljazair | 1536 |
 | 7567 | algérien | — | — | 5223 |
 | 7568 | algérienne | — | — | 7401 |
 | 7569 | algériennes | — | — | 22057 |
@@ -7606,7 +7606,7 @@
 | 7593 | aliance | — | — | 198784 |
 | 7594 | aliant | — | — | 172449 |
 | 7595 | alianza | — | — | 110002 |
-| 7596 | alias | — | — | 8666 |
+| 7596 | alias | — | juga dikenal sebagai | 8666 |
 | 7597 | aliasing | — | — | 156246 |
 | 7598 | aliassime | — | — | 188108 |
 | 7599 | alibaba | — | — | 41264 |
@@ -7708,7 +7708,7 @@
 | 7695 | alimentations | — | — | 71115 |
 | 7696 | alimente | — | — | 13943 |
 | 7697 | alimentent | — | — | 21440 |
-| 7698 | alimenter | — | — | 7528 |
+| 7698 | alimenter | — | memberi makan | 7528 |
 | 7699 | alimentera | — | — | 84170 |
 | 7700 | alimenteraient | — | — | 229295 |
 | 7701 | alimenterait | — | — | 132565 |
@@ -7861,7 +7861,7 @@
 | 7848 | alladin | — | — | 200988 |
 | 7849 | allafrica | — | — | 219351 |
 | 7850 | allag | — | — | 214587 |
-| 7851 | allah | — | — | 7285 |
+| 7851 | allah | — | allah | 7285 |
 | 7852 | allahabad | — | — | 131106 |
 | 7853 | allahou | — | — | 83264 |
 | 7854 | allahu | — | — | 63388 |
@@ -7962,7 +7962,7 @@
 | 7949 | alleluïa | — | — | 298031 |
 | 7950 | allem | — | — | 91015 |
 | 7951 | allema | — | — | 291538 |
-| 7952 | allemagne | — | — | 700 |
+| 7952 | allemagne | — | jerman | 700 |
 | 7953 | allemagnes | — | — | 118827 |
 | 7954 | alleman | — | — | 121456 |
 | 7955 | allemand | — | — | 1274 |
@@ -8024,7 +8024,7 @@
 | 8011 | alley | — | — | 40255 |
 | 8012 | alleyn | — | — | 184167 |
 | 8013 | alleyne | — | — | 294817 |
-| 8014 | allez | — | — | 462 |
+| 8014 | allez | — | ayo | 462 |
 | 8015 | allgemeine | — | — | 49515 |
 | 8016 | allgemeinen | — | — | 144714 |
 | 8017 | allgemeiner | — | — | 258712 |
@@ -8050,7 +8050,7 @@
 | 8037 | allied | — | — | 64122 |
 | 8038 | allien | — | — | 196609 |
 | 8039 | allient | — | — | 30724 |
-| 8040 | allier | — | — | 8667 |
+| 8040 | allier | — | sekutu | 8667 |
 | 8041 | alliera | — | — | 114970 |
 | 8042 | allierait | — | — | 184168 |
 | 8043 | allieront | — | — | 144715 |
@@ -8079,7 +8079,7 @@
 | 8066 | allièrent | — | — | 134089 |
 | 8067 | allières | — | — | 224256 |
 | 8068 | alliès | — | — | 196610 |
-| 8069 | allié | — | — | 6261 |
+| 8069 | allié | — | sekutu | 6261 |
 | 8070 | alliée | — | — | 14813 |
 | 8071 | alliées | — | — | 17537 |
 | 8072 | alliés | — | — | 3364 |
@@ -8095,7 +8095,7 @@
 | 8082 | allocab | — | — | 121458 |
 | 8083 | allocataire | — | — | 70297 |
 | 8084 | allocataires | — | — | 40256 |
-| 8085 | allocation | — | — | 8199 |
+| 8085 | allocation | — | alokasi | 8199 |
 | 8086 | allocations | — | — | 8965 |
 | 8087 | allochtone | — | — | 156251 |
 | 8088 | allochtones | — | — | 101719 |
@@ -8313,7 +8313,7 @@
 | 8300 | alléché | — | — | 112418 |
 | 8301 | alléchée | — | — | 224259 |
 | 8302 | alléchés | — | — | 134090 |
-| 8303 | allée | — | — | 3901 |
+| 8303 | allée | — | gang | 3901 |
 | 8304 | allées | — | — | 10097 |
 | 8305 | allégation | — | — | 36413 |
 | 8306 | allégations | — | — | 14578 |
@@ -8537,7 +8537,7 @@
 | 8524 | alper | — | — | 138647 |
 | 8525 | alpers | — | — | 247659 |
 | 8526 | alpert | — | — | 100583 |
-| 8527 | alpes | — | — | 2743 |
+| 8527 | alpes | — | alpen | 2743 |
 | 8528 | alpesmaritimes | — | — | 134091 |
 | 8529 | alpestre | — | — | 78814 |
 | 8530 | alpestres | — | — | 116233 |
@@ -8616,7 +8616,7 @@
 | 8603 | alrs | — | — | 237041 |
 | 8604 | als | — | — | 22667 |
 | 8605 | alsa | — | — | 80560 |
-| 8606 | alsace | — | — | 3962 |
+| 8606 | alsace | — | alsace | 3962 |
 | 8607 | alsacien | — | — | 16749 |
 | 8608 | alsacienne | — | — | 23311 |
 | 8609 | alsaciennes | — | — | 48953 |
@@ -8871,7 +8871,7 @@
 | 8858 | alumineux | — | — | 250435 |
 | 8859 | aluminique | — | — | 285278 |
 | 8860 | aluminiques | — | — | 276125 |
-| 8861 | aluminium | — | — | 7028 |
+| 8861 | aluminium | — | aluminium | 7028 |
 | 8862 | aluminiums | — | — | 234464 |
 | 8863 | aluminothermie | — | — | 282144 |
 | 8864 | aluminum | — | — | 100585 |
@@ -8996,7 +8996,7 @@
 | 8983 | aléa | — | — | 35505 |
 | 8984 | aléandre | — | — | 298044 |
 | 8985 | aléas | — | — | 16750 |
-| 8986 | aléatoire | — | — | 8515 |
+| 8986 | aléatoire | — | acak | 8515 |
 | 8987 | aléatoirement | — | — | 33702 |
 | 8988 | aléatoires | — | — | 18305 |
 | 8989 | alémanie | — | — | 264362 |
@@ -9554,7 +9554,7 @@
 | 9541 | amenda | — | — | 279110 |
 | 9542 | amendable | — | — | 244973 |
 | 9543 | amendant | — | — | 126834 |
-| 9544 | amende | — | — | 3437 |
+| 9544 | amende | — | denda | 3437 |
 | 9545 | amendement | — | — | 6063 |
 | 9546 | amendements | — | — | 11502 |
 | 9547 | amendent | — | — | 152865 |
@@ -9802,7 +9802,7 @@
 | 9789 | amiot | — | — | 72714 |
 | 9790 | amir | — | — | 16244 |
 | 9791 | amira | — | — | 47269 |
-| 9792 | amiral | — | — | 5853 |
+| 9792 | amiral | — | laksamana | 5853 |
 | 9793 | amirale | — | — | 126836 |
 | 9794 | amirat | — | — | 237054 |
 | 9795 | amirault | — | — | 214609 |
@@ -9827,7 +9827,7 @@
 | 9814 | amitier | — | — | 104003 |
 | 9815 | amities | — | — | 122836 |
 | 9816 | amitiè | — | — | 231887 |
-| 9817 | amitié | — | — | 2248 |
+| 9817 | amitié | — | persahabatan | 2248 |
 | 9818 | amitiée | — | — | 180292 |
 | 9819 | amitiés | — | — | 12489 |
 | 9820 | amitriptyline | — | — | 212288 |
@@ -9963,7 +9963,7 @@
 | 9950 | amoncèlent | — | — | 267225 |
 | 9951 | among | — | — | 41268 |
 | 9952 | amongst | — | — | 190213 |
-| 9953 | amont | — | — | 6816 |
+| 9953 | amont | — | hulu | 6816 |
 | 9954 | amontillado | — | — | 201000 |
 | 9955 | amontons | — | — | 264370 |
 | 9956 | amonts | — | — | 282161 |
@@ -10058,10 +10058,10 @@
 | 10045 | amouretti | — | — | 291554 |
 | 10046 | amoureu | — | — | 231888 |
 | 10047 | amoureus | — | — | 242341 |
-| 10048 | amoureuse | — | — | 3365 |
+| 10048 | amoureuse | — | kekasih | 3365 |
 | 10049 | amoureusement | — | — | 47271 |
 | 10050 | amoureuses | — | — | 15281 |
-| 10051 | amoureux | — | — | 1969 |
+| 10051 | amoureux | — | kekasih | 1969 |
 | 10052 | amouroux | — | — | 104008 |
 | 10053 | amours | — | — | 7156 |
 | 10054 | amoussou | — | — | 159683 |
@@ -10237,7 +10237,7 @@
 | 10224 | amstellodamois | — | — | 166795 |
 | 10225 | amstelveen | — | — | 267226 |
 | 10226 | amster | — | — | 219369 |
-| 10227 | amsterdam | — | — | 6358 |
+| 10227 | amsterdam | — | amsterdam | 6358 |
 | 10228 | amstetten | — | — | 250449 |
 | 10229 | amstrad | — | — | 91020 |
 | 10230 | amstramgram | — | — | 270136 |
@@ -10398,7 +10398,7 @@
 | 10385 | aménageables | — | — | 143169 |
 | 10386 | aménageait | — | — | 247672 |
 | 10387 | aménageant | — | — | 77066 |
-| 10388 | aménagement | — | — | 3439 |
+| 10388 | aménagement | — | aransemen | 3439 |
 | 10389 | aménagements | — | — | 9945 |
 | 10390 | aménagent | — | — | 97199 |
 | 10391 | aménageons | — | — | 231890 |
@@ -10423,7 +10423,7 @@
 | 10410 | améric | — | — | 144727 |
 | 10411 | américa | — | — | 54484 |
 | 10412 | américai | — | — | 255893 |
-| 10413 | américain | — | — | 683 |
+| 10413 | américain | — | orang amerika | 683 |
 | 10414 | américaine | — | — | 1017 |
 | 10415 | américaines | — | — | 3440 |
 | 10416 | américains | — | — | 1136 |
@@ -10570,9 +10570,9 @@
 | 10557 | analysait | — | — | 66412 |
 | 10558 | analysant | — | — | 22063 |
 | 10559 | analysants | — | — | 291565 |
-| 10560 | analyse | — | — | 981 |
+| 10560 | analyse | — | analisis | 981 |
 | 10561 | analysent | — | — | 32024 |
-| 10562 | analyser | — | — | 5333 |
+| 10562 | analyser | — | menelaah | 5333 |
 | 10563 | analysera | — | — | 69493 |
 | 10564 | analyserai | — | — | 174439 |
 | 10565 | analyserait | — | — | 182220 |
@@ -10868,7 +10868,7 @@
 | 10855 | ancêtre | — | — | 13079 |
 | 10856 | ancêtres | — | — | 5740 |
 | 10857 | ancône | — | — | 50132 |
-| 10858 | and | — | — | 805 |
+| 10858 | and | — | dan | 805 |
 | 10859 | anda | — | — | 69495 |
 | 10860 | andahuaylas | — | — | 244991 |
 | 10861 | andain | — | — | 170621 |
@@ -11114,7 +11114,7 @@
 | 11101 | andrás | — | — | 168666 |
 | 11102 | andrássy | — | — | 250458 |
 | 11103 | andrès | — | — | 67154 |
-| 11104 | andré | — | — | 2011 |
+| 11104 | andré | — | andreas | 2011 |
 | 11105 | andréa | — | — | 29863 |
 | 11106 | andréane | — | — | 180299 |
 | 11107 | andréani | — | — | 125535 |
@@ -11147,7 +11147,7 @@
 | 11134 | anecdocte | — | — | 276153 |
 | 11135 | anecdoctes | — | — | 285306 |
 | 11136 | anecdota | — | — | 231898 |
-| 11137 | anecdote | — | — | 9792 |
+| 11137 | anecdote | — | anekdot | 9792 |
 | 11138 | anecdotes | — | — | 9443 |
 | 11139 | anecdotique | — | — | 20846 |
 | 11140 | anecdotiquement | — | — | 156271 |
@@ -11327,7 +11327,7 @@
 | 11314 | anglade | — | — | 45571 |
 | 11315 | anglai | — | — | 250460 |
 | 11316 | anglais | — | — | 449 |
-| 11317 | anglaise | — | — | 3168 |
+| 11317 | anglaise | — | orang inggris | 3168 |
 | 11318 | anglaises | — | — | 10981 |
 | 11319 | anglards | — | — | 242353 |
 | 11320 | anglars | — | — | 186144 |
@@ -11338,7 +11338,7 @@
 | 11325 | angles | — | — | 7663 |
 | 11326 | anglesey | — | — | 170626 |
 | 11327 | anglet | — | — | 35959 |
-| 11328 | angleterre | — | — | 1180 |
+| 11328 | angleterre | — | inggris | 1180 |
 | 11329 | angleton | — | — | 285308 |
 | 11330 | angletterre | — | — | 159688 |
 | 11331 | angleur | — | — | 122845 |
@@ -11586,7 +11586,7 @@
 | 11573 | animated | — | — | 112436 |
 | 11574 | animateur | — | — | 5954 |
 | 11575 | animateurs | — | — | 10803 |
-| 11576 | animation | — | — | 3310 |
+| 11576 | animation | — | animasi | 3310 |
 | 11577 | animations | — | — | 11151 |
 | 11578 | animator | — | — | 154507 |
 | 11579 | animatrice | — | — | 14583 |
@@ -11597,7 +11597,7 @@
 | 11584 | animatroniques | — | — | 161413 |
 | 11585 | animau | — | — | 261562 |
 | 11586 | animaux | — | — | 1094 |
-| 11587 | anime | — | — | 5432 |
+| 11587 | anime | — | anime | 5432 |
 | 11588 | animeaux | — | — | 188127 |
 | 11589 | animee | — | — | 172486 |
 | 11590 | animeland | — | — | 192350 |
@@ -11623,7 +11623,7 @@
 | 11610 | animus | — | — | 70302 |
 | 11611 | animæ | — | — | 294853 |
 | 11612 | animèrent | — | — | 186146 |
-| 11613 | animé | — | — | 4743 |
+| 11613 | animé | — | anime | 4743 |
 | 11614 | animée | — | — | 8360 |
 | 11615 | animées | — | — | 18858 |
 | 11616 | animés | — | — | 8361 |
@@ -11764,7 +11764,7 @@
 | 11751 | annaëlle | — | — | 221819 |
 | 11752 | anne | — | — | 2056 |
 | 11753 | anne's | — | — | 214620 |
-| 11754 | anneau | — | — | 6065 |
+| 11754 | anneau | — | cincin | 6065 |
 | 11755 | anneaux | — | — | 8362 |
 | 11756 | annebault | — | — | 198813 |
 | 11757 | annecdote | — | — | 176442 |
@@ -11956,7 +11956,7 @@
 | 11943 | annualité | — | — | 201016 |
 | 11944 | annually | — | — | 258746 |
 | 11945 | annuario | — | — | 184206 |
-| 11946 | annuel | — | — | 3586 |
+| 11946 | annuel | — | tahunan | 3586 |
 | 11947 | annuelle | — | — | 4130 |
 | 11948 | annuellement | — | — | 10268 |
 | 11949 | annuelles | — | — | 10269 |
@@ -11973,13 +11973,13 @@
 | 11960 | annulait | — | — | 65677 |
 | 11961 | annulant | — | — | 40261 |
 | 11962 | annulata | — | — | 242356 |
-| 11963 | annulation | — | — | 6917 |
+| 11963 | annulation | — | pembatalan | 6917 |
 | 11964 | annulations | — | — | 39293 |
 | 11965 | annulatus | — | — | 261567 |
 | 11966 | annule | — | — | 10099 |
 | 11967 | annulee | — | — | 258747 |
 | 11968 | annulent | — | — | 36891 |
-| 11969 | annuler | — | — | 5634 |
+| 11969 | annuler | — | membatalkan | 5634 |
 | 11970 | annulera | — | — | 76173 |
 | 11971 | annulerai | — | — | 253120 |
 | 11972 | annuleraient | — | — | 196631 |
@@ -12263,7 +12263,7 @@
 | 12250 | antennaire | — | — | 207797 |
 | 12251 | antennaires | — | — | 210053 |
 | 12252 | antennas | — | — | 261570 |
-| 12253 | antenne | — | — | 5334 |
+| 12253 | antenne | — | antena | 5334 |
 | 12254 | antennes | — | — | 10100 |
 | 12255 | antenor | — | — | 214624 |
 | 12256 | anteo | — | — | 291590 |
@@ -12821,7 +12821,7 @@
 | 12808 | antiquitez | — | — | 174450 |
 | 12809 | antiquities | — | — | 138671 |
 | 12810 | antiquity | — | — | 116245 |
-| 12811 | antiquité | — | — | 6166 |
+| 12811 | antiquité | — | antikuitas | 6166 |
 | 12812 | antiquités | — | — | 13716 |
 | 12813 | antiquo | — | — | 255921 |
 | 12814 | antiquorum | — | — | 156283 |
@@ -13284,7 +13284,7 @@
 | 13271 | aozora | — | — | 294871 |
 | 13272 | aoùt | — | — | 294872 |
 | 13273 | aoû | — | — | 97209 |
-| 13274 | août | — | — | 567 |
+| 13274 | août | — | agustus | 567 |
 | 13275 | aoûtats | — | — | 267251 |
 | 13276 | aoûtiens | — | — | 124154 |
 | 13277 | aoüt | — | — | 207807 |
@@ -13772,7 +13772,7 @@
 | 13759 | apparaîtra | — | — | 23318 |
 | 13760 | apparaîtraient | — | — | 96122 |
 | 13761 | apparaîtrait | — | — | 55147 |
-| 13762 | apparaître | — | — | 4385 |
+| 13762 | apparaître | — | muncul | 4385 |
 | 13763 | apparaîtrez | — | — | 247697 |
 | 13764 | apparaîtrons | — | — | 264405 |
 | 13765 | apparaîtront | — | — | 41275 |
@@ -13842,7 +13842,7 @@
 | 13829 | appartenaient | — | — | 19092 |
 | 13830 | appartenais | — | — | 82359 |
 | 13831 | appartenait | — | — | 7403 |
-| 13832 | appartenance | — | — | 7032 |
+| 13832 | appartenance | — | keanggotaan | 7032 |
 | 13833 | appartenances | — | — | 50733 |
 | 13834 | appartenant | — | — | 3905 |
 | 13835 | appartenants | — | — | 261587 |
@@ -13908,7 +13908,7 @@
 | 13895 | appears | — | — | 104025 |
 | 13896 | appeau | — | — | 96123 |
 | 13897 | appeaux | — | — | 112443 |
-| 13898 | appel | — | — | 672 |
+| 13898 | appel | — | banding | 672 |
 | 13899 | appela | — | — | 23319 |
 | 13900 | appelai | — | — | 120121 |
 | 13901 | appelaient | — | — | 16501 |
@@ -14297,7 +14297,7 @@
 | 14284 | approaching | — | — | 255931 |
 | 14285 | approbateur | — | — | 105186 |
 | 14286 | approbateurs | — | — | 172511 |
-| 14287 | approbation | — | — | 7033 |
+| 14287 | approbation | — | persetujuan | 7033 |
 | 14288 | approbations | — | — | 64146 |
 | 14289 | approch | — | — | 261590 |
 | 14290 | approcha | — | — | 24715 |
@@ -14310,9 +14310,9 @@
 | 14297 | approchante | — | — | 146275 |
 | 14298 | approchantes | — | — | 201031 |
 | 14299 | approchants | — | — | 184223 |
-| 14300 | approche | — | — | 1343 |
+| 14300 | approche | — | akses | 1343 |
 | 14301 | approchent | — | — | 15773 |
-| 14302 | approcher | — | — | 6066 |
+| 14302 | approcher | — | dekat | 6066 |
 | 14303 | approchera | — | — | 55791 |
 | 14304 | approcherai | — | — | 214652 |
 | 14305 | approcheraient | — | — | 146276 |
@@ -14366,7 +14366,7 @@
 | 14353 | appropries | — | — | 158027 |
 | 14354 | appropriez | — | — | 172513 |
 | 14355 | approprièrent | — | — | 219400 |
-| 14356 | approprié | — | — | 7405 |
+| 14356 | approprié | — | sesuai | 7405 |
 | 14357 | appropriée | — | — | 12297 |
 | 14358 | appropriées | — | — | 18310 |
 | 14359 | appropriés | — | — | 17304 |
@@ -14402,7 +14402,7 @@
 | 14389 | approvisionnait | — | — | 104027 |
 | 14390 | approvisionnant | — | — | 101740 |
 | 14391 | approvisionne | — | — | 50141 |
-| 14392 | approvisionnement | — | — | 7158 |
+| 14392 | approvisionnement | — | penawaran | 7158 |
 | 14393 | approvisionnements | — | — | 22672 |
 | 14394 | approvisionnent | — | — | 63397 |
 | 14395 | approvisionner | — | — | 21134 |
@@ -14446,7 +14446,7 @@
 | 14433 | appréciative | — | — | 237099 |
 | 14434 | apprécie | — | — | 3818 |
 | 14435 | apprécient | — | — | 12680 |
-| 14436 | apprécier | — | — | 3661 |
+| 14436 | apprécier | — | menikmati | 3661 |
 | 14437 | appréciera | — | — | 28648 |
 | 14438 | apprécierai | — | — | 104028 |
 | 14439 | apprécieraient | — | — | 75309 |
@@ -14515,7 +14515,7 @@
 | 14502 | appt | — | — | 107602 |
 | 14503 | appu | — | — | 205546 |
 | 14504 | appuhn | — | — | 288497 |
-| 14505 | appui | — | — | 2691 |
+| 14505 | appui | — | tunjangan | 2691 |
 | 14506 | appuie | — | — | 4323 |
 | 14507 | appuient | — | — | 13947 |
 | 14508 | appuiera | — | — | 47284 |
@@ -14615,7 +14615,7 @@
 | 14602 | aprè | — | — | 97214 |
 | 14603 | aprèm | — | — | 34660 |
 | 14604 | aprème | — | — | 188147 |
-| 14605 | après | — | — | 66 |
+| 14605 | après | — | setelah | 66 |
 | 14606 | aprèsmidi | — | — | 226814 |
 | 14607 | apré | — | — | 141715 |
 | 14608 | aprécie | — | — | 178407 |
@@ -14809,7 +14809,7 @@
 | 14796 | aquæ | — | — | 298102 |
 | 14797 | aquérir | — | — | 221834 |
 | 14798 | aquí | — | — | 93029 |
-| 14799 | ar | — | — | 7945 |
+| 14799 | ar | — | agregasi | 7945 |
 | 14800 | ara | — | — | 28649 |
 | 14801 | arab | — | — | 21760 |
 | 14802 | araba | — | — | 112447 |
@@ -15060,7 +15060,7 @@
 | 15047 | arbis | — | — | 214662 |
 | 15048 | arbiter | — | — | 159706 |
 | 15049 | arbitra | — | — | 184232 |
-| 15050 | arbitrage | — | — | 6919 |
+| 15050 | arbitrage | — | arbitrase | 6919 |
 | 15051 | arbitrages | — | — | 31195 |
 | 15052 | arbitragistes | — | — | 285355 |
 | 15053 | arbitraire | — | — | 9796 |
@@ -15160,7 +15160,7 @@
 | 15147 | arbutus | — | — | 166834 |
 | 15148 | arby | — | — | 149541 |
 | 15149 | arbèles | — | — | 234512 |
-| 15150 | arc | — | — | 3113 |
+| 15150 | arc | — | busur | 3113 |
 | 15151 | arca | — | — | 67914 |
 | 15152 | arcachon | — | — | 24385 |
 | 15153 | arcad | — | — | 196651 |
@@ -15272,7 +15272,7 @@
 | 15259 | archevèque | — | — | 210070 |
 | 15260 | archevêché | — | — | 27147 |
 | 15261 | archevêchés | — | — | 137155 |
-| 15262 | archevêque | — | — | 6265 |
+| 15262 | archevêque | — | uskup agung | 6265 |
 | 15263 | archevêques | — | — | 31639 |
 | 15264 | archi | — | — | 16248 |
 | 15265 | archiac | — | — | 102875 |
@@ -15311,7 +15311,7 @@
 | 15298 | archimonde | — | — | 261596 |
 | 15299 | archimède | — | — | 37868 |
 | 15300 | archinard | — | — | 131140 |
-| 15301 | archipel | — | — | 8670 |
+| 15301 | archipel | — | kepulauan | 8670 |
 | 15302 | archipelago | — | — | 190258 |
 | 15303 | archipels | — | — | 51338 |
 | 15304 | archipenko | — | — | 288508 |
@@ -15322,7 +15322,7 @@
 | 15309 | archis | — | — | 112449 |
 | 15310 | archit | — | — | 170649 |
 | 15311 | architect | — | — | 69507 |
-| 15312 | architecte | — | — | 4649 |
+| 15312 | architecte | — | arsitek | 4649 |
 | 15313 | architectes | — | — | 8205 |
 | 15314 | architectonique | — | — | 81466 |
 | 15315 | architectoniques | — | — | 116253 |
@@ -15353,7 +15353,7 @@
 | 15340 | archived | — | — | 180326 |
 | 15341 | archivent | — | — | 250502 |
 | 15342 | archiver | — | — | 64921 |
-| 15343 | archives | — | — | 2292 |
+| 15343 | archives | — | arsip | 2292 |
 | 15344 | archivi | — | — | 198832 |
 | 15345 | archiving | — | — | 288509 |
 | 15346 | archivio | — | — | 87068 |
@@ -15677,7 +15677,7 @@
 | 15664 | argentin | — | — | 8517 |
 | 15665 | argentina | — | — | 55150 |
 | 15666 | argentinas | — | — | 188156 |
-| 15667 | argentine | — | — | 4046 |
+| 15667 | argentine | — | argentina | 4046 |
 | 15668 | argentines | — | — | 53197 |
 | 15669 | argentino | — | — | 113741 |
 | 15670 | argentinos | — | — | 172520 |
@@ -16123,7 +16123,7 @@
 | 16110 | armatus | — | — | 212344 |
 | 16111 | armbruster | — | — | 122867 |
 | 16112 | armchair | — | — | 146287 |
-| 16113 | arme | — | — | 1718 |
+| 16113 | arme | — | senjata | 1718 |
 | 16114 | armed | — | — | 99398 |
 | 16115 | armee | — | — | 30733 |
 | 16116 | armees | — | — | 106397 |
@@ -16155,7 +16155,7 @@
 | 16142 | armerina | — | — | 196662 |
 | 16143 | armero | — | — | 104034 |
 | 16144 | armeront | — | — | 245041 |
-| 16145 | armes | — | — | 806 |
+| 16145 | armes | — | lambang | 806 |
 | 16146 | armet | — | — | 182253 |
 | 16147 | armez | — | — | 55152 |
 | 16148 | armfelt | — | — | 180330 |
@@ -16255,7 +16255,7 @@
 | 16242 | arnaldur | — | — | 170658 |
 | 16243 | arnaldus | — | — | 245042 |
 | 16244 | arnaquant | — | — | 237120 |
-| 16245 | arnaque | — | — | 7406 |
+| 16245 | arnaque | — | scam | 7406 |
 | 16246 | arnaquent | — | — | 94064 |
 | 16247 | arnaquer | — | — | 25059 |
 | 16248 | arnaques | — | — | 22067 |
@@ -16497,7 +16497,7 @@
 | 16484 | arrachement | — | — | 57088 |
 | 16485 | arrachements | — | — | 159714 |
 | 16486 | arrachent | — | — | 27506 |
-| 16487 | arracher | — | — | 6363 |
+| 16487 | arracher | — | bersusah payah | 6363 |
 | 16488 | arrachera | — | — | 82375 |
 | 16489 | arracherai | — | — | 131145 |
 | 16490 | arracheraient | — | — | 184243 |
@@ -16586,7 +16586,7 @@
 | 16573 | arreridj | — | — | 168697 |
 | 16574 | arres | — | — | 294908 |
 | 16575 | arrest | — | — | 61316 |
-| 16576 | arrestation | — | — | 4745 |
+| 16576 | arrestation | — | penahanan | 4745 |
 | 16577 | arrestations | — | — | 12682 |
 | 16578 | arreste | — | — | 282223 |
 | 16579 | arrested | — | — | 73551 |
@@ -16665,7 +16665,7 @@
 | 16652 | arrivait | — | — | 5636 |
 | 16653 | arrival | — | — | 61317 |
 | 16654 | arrivals | — | — | 163247 |
-| 16655 | arrivant | — | — | 6068 |
+| 16655 | arrivant | — | kedatangan | 6068 |
 | 16656 | arrivante | — | — | 144755 |
 | 16657 | arrivantes | — | — | 156304 |
 | 16658 | arrivants | — | — | 17308 |
@@ -16706,7 +16706,7 @@
 | 16693 | arrivée | — | — | 808 |
 | 16694 | arrivées | — | — | 9282 |
 | 16695 | arrivés | — | — | 3662 |
-| 16696 | arrière | — | — | 939 |
+| 16696 | arrière | — | belakang | 939 |
 | 16697 | arrières | — | — | 13272 |
 | 16698 | arriération | — | — | 115007 |
 | 16699 | arriére | — | — | 71917 |
@@ -16744,7 +16744,7 @@
 | 16731 | arrondissait | — | — | 180336 |
 | 16732 | arrondissant | — | — | 108825 |
 | 16733 | arrondisse | — | — | 273198 |
-| 16734 | arrondissement | — | — | 2914 |
+| 16734 | arrondissement | — | arondisemen | 2914 |
 | 16735 | arrondissements | — | — | 10987 |
 | 16736 | arrondissent | — | — | 101757 |
 | 16737 | arrondissez | — | — | 178425 |
@@ -16815,7 +16815,7 @@
 | 16802 | arrétés | — | — | 151275 |
 | 16803 | arrê | — | — | 128281 |
 | 16804 | arrêre | — | — | 285377 |
-| 16805 | arrêt | — | — | 1276 |
+| 16805 | arrêt | — | keputusan | 1276 |
 | 16806 | arrêta | — | — | 19988 |
 | 16807 | arrêtai | — | — | 112459 |
 | 16808 | arrêtaient | — | — | 28652 |
@@ -16845,7 +16845,7 @@
 | 16832 | arrêtte | — | — | 255960 |
 | 16833 | arrêtâmes | — | — | 242410 |
 | 16834 | arrêtèrent | — | — | 56447 |
-| 16835 | arrêté | — | — | 982 |
+| 16835 | arrêté | — | anggaran rumah tangga | 982 |
 | 16836 | arrêtée | — | — | 6578 |
 | 16837 | arrêtées | — | — | 14821 |
 | 16838 | arrêtés | — | — | 4746 |
@@ -16861,7 +16861,7 @@
 | 16848 | arse | — | — | 159716 |
 | 16849 | arseg | — | — | 285378 |
 | 16850 | arsen | — | — | 99404 |
-| 16851 | arsenal | — | — | 5017 |
+| 16851 | arsenal | — | arsenal | 5017 |
 | 16852 | arsenault | — | — | 44472 |
 | 16853 | arsenaux | — | — | 46696 |
 | 16854 | arsene | — | — | 118860 |
@@ -16899,7 +16899,7 @@
 | 16886 | arséniure | — | — | 122871 |
 | 16887 | arséniures | — | — | 285379 |
 | 16888 | arsénié | — | — | 237128 |
-| 16889 | art | — | — | 420 |
+| 16889 | art | — | seni | 420 |
 | 16890 | art's | — | — | 288524 |
 | 16891 | arta | — | — | 100615 |
 | 16892 | artaban | — | — | 113747 |
@@ -17076,7 +17076,7 @@
 | 17063 | artigues | — | — | 84201 |
 | 17064 | artikel | — | — | 125561 |
 | 17065 | artikodin | — | — | 165055 |
-| 17066 | artillerie | — | — | 5336 |
+| 17066 | artillerie | — | artileri | 5336 |
 | 17067 | artilleries | — | — | 101758 |
 | 17068 | artillery | — | — | 182261 |
 | 17069 | artilleur | — | — | 43371 |
@@ -17112,7 +17112,7 @@
 | 17099 | artistic | — | — | 117536 |
 | 17100 | artistica | — | — | 226834 |
 | 17101 | artistico | — | — | 140203 |
-| 17102 | artistique | — | — | 2915 |
+| 17102 | artistique | — | seniah | 2915 |
 | 17103 | artistiquement | — | — | 48962 |
 | 17104 | artistiques | — | — | 7407 |
 | 17105 | artists | — | — | 46143 |
@@ -17324,7 +17324,7 @@
 | 17311 | arêtiers | — | — | 203278 |
 | 17312 | arôme | — | — | 29876 |
 | 17313 | arômes | — | — | 18587 |
-| 17314 | as | — | — | 122 |
+| 17314 | as | — | as | 122 |
 | 17315 | asa | — | — | 34164 |
 | 17316 | asaad | — | — | 217024 |
 | 17317 | asab | — | — | 253160 |
@@ -17413,7 +17413,7 @@
 | 17400 | ascendants | — | — | 31645 |
 | 17401 | ascendens | — | — | 282229 |
 | 17402 | ascending | — | — | 144762 |
-| 17403 | ascenseur | — | — | 6818 |
+| 17403 | ascenseur | — | lift | 6818 |
 | 17404 | ascenseurs | — | — | 19683 |
 | 17405 | ascension | — | — | 7162 |
 | 17406 | ascensionnel | — | — | 77937 |
@@ -17623,7 +17623,7 @@
 | 17610 | asic | — | — | 76188 |
 | 17611 | asics | — | — | 46697 |
 | 17612 | aside | — | — | 135601 |
-| 17613 | asie | — | — | 2439 |
+| 17613 | asie | — | asia | 2439 |
 | 17614 | asien | — | — | 221860 |
 | 17615 | asiento | — | — | 219421 |
 | 17616 | asier | — | — | 144764 |
@@ -17947,13 +17947,13 @@
 | 17934 | assasins | — | — | 224343 |
 | 17935 | assasiné | — | — | 207840 |
 | 17936 | assassi | — | — | 152900 |
-| 17937 | assassin | — | — | 8973 |
+| 17937 | assassin | — | pembunuh | 8973 |
 | 17938 | assassin's | — | — | 27509 |
 | 17939 | assassina | — | — | 87078 |
 | 17940 | assassinaient | — | — | 188174 |
 | 17941 | assassinait | — | — | 124177 |
 | 17942 | assassinant | — | — | 78850 |
-| 17943 | assassinat | — | — | 5225 |
+| 17943 | assassinat | — | pembunuhan | 5225 |
 | 17944 | assassination | — | — | 95079 |
 | 17945 | assassinats | — | — | 17550 |
 | 17946 | assassine | — | — | 24725 |
@@ -17975,7 +17975,7 @@
 | 17962 | assathiany | — | — | 291655 |
 | 17963 | assault | — | — | 41848 |
 | 17964 | assaults | — | — | 192390 |
-| 17965 | assaut | — | — | 4924 |
+| 17965 | assaut | — | awitan | 4924 |
 | 17966 | assauts | — | — | 18588 |
 | 17967 | assavoir | — | — | 176479 |
 | 17968 | assay | — | — | 174478 |
@@ -18093,7 +18093,7 @@
 | 18080 | asseyez | — | — | 37379 |
 | 18081 | asseyions | — | — | 239761 |
 | 18082 | asseyons | — | — | 72738 |
-| 18083 | assez | — | — | 230 |
+| 18083 | assez | — | cukup | 230 |
 | 18084 | asshole | — | — | 101762 |
 | 18085 | assholes | — | — | 198853 |
 | 18086 | assi | — | — | 52586 |
@@ -18181,7 +18181,7 @@
 | 18168 | assirent | — | — | 138692 |
 | 18169 | assis | — | — | 3170 |
 | 18170 | assiscle | — | — | 267288 |
-| 18171 | assise | — | — | 4747 |
+| 18171 | assise | — | yayasan | 4747 |
 | 18172 | assises | — | — | 6484 |
 | 18173 | assisi | — | — | 128288 |
 | 18174 | assisse | — | — | 172539 |
@@ -18193,7 +18193,7 @@
 | 18180 | assistais | — | — | 73555 |
 | 18181 | assistait | — | — | 30300 |
 | 18182 | assistanat | — | — | 34165 |
-| 18183 | assistance | — | — | 3367 |
+| 18183 | assistance | — | penonton | 3367 |
 | 18184 | assistances | — | — | 51342 |
 | 18185 | assistant | — | — | 4824 |
 | 18186 | assistante | — | — | 8818 |
@@ -18279,7 +18279,7 @@
 | 18266 | associatif | — | — | 16251 |
 | 18267 | associatifs | — | — | 27890 |
 | 18268 | associatio | — | — | 226846 |
-| 18269 | association | — | — | 684 |
+| 18269 | association | — | persatuan | 684 |
 | 18270 | associationnisme | — | — | 182265 |
 | 18271 | associations | — | — | 2249 |
 | 18272 | associative | — | — | 20853 |
@@ -18489,7 +18489,7 @@
 | 18476 | assuraient | — | — | 35087 |
 | 18477 | assurais | — | — | 137177 |
 | 18478 | assurait | — | — | 16508 |
-| 18479 | assurance | — | — | 1462 |
+| 18479 | assurance | — | asuransi | 1462 |
 | 18480 | assurancechômage | — | — | 237143 |
 | 18481 | assurances | — | — | 4650 |
 | 18482 | assurancetourix | — | — | 156316 |
@@ -18523,7 +18523,7 @@
 | 18510 | assurland | — | — | 234545 |
 | 18511 | assurons | — | — | 41284 |
 | 18512 | assurèrent | — | — | 81475 |
-| 18513 | assuré | — | — | 3114 |
+| 18513 | assuré | — | yakin | 3114 |
 | 18514 | assurée | — | — | 5956 |
 | 18515 | assurées | — | — | 20854 |
 | 18516 | assurément | — | — | 9450 |
@@ -18842,7 +18842,7 @@
 | 18829 | asyndète | — | — | 247735 |
 | 18830 | asystolie | — | — | 128293 |
 | 18831 | así | — | — | 122882 |
-| 18832 | at | — | — | 4047 |
+| 18832 | at | — | a bundar | 4047 |
 | 18833 | ata | — | — | 44478 |
 | 18834 | ataa | — | — | 229384 |
 | 18835 | atabek | — | — | 291663 |
@@ -19026,7 +19026,7 @@
 | 19013 | athus | — | — | 154558 |
 | 19014 | athèna | — | — | 298139 |
 | 19015 | athène | — | — | 166858 |
-| 19016 | athènes | — | — | 6920 |
+| 19016 | athènes | — | athena | 6920 |
 | 19017 | athé | — | — | 81476 |
 | 19018 | athée | — | — | 16004 |
 | 19019 | athées | — | — | 20542 |
@@ -19108,7 +19108,7 @@
 | 19095 | atlantistes | — | — | 120144 |
 | 19096 | atlanto | — | — | 226855 |
 | 19097 | atlaoui | — | — | 237148 |
-| 19098 | atlas | — | — | 9625 |
+| 19098 | atlas | — | atlas | 9625 |
 | 19099 | atle | — | — | 217037 |
 | 19100 | atlee | — | — | 194526 |
 | 19101 | atleti | — | — | 104043 |
@@ -19340,7 +19340,7 @@
 | 19327 | attaquaient | — | — | 41853 |
 | 19328 | attaquais | — | — | 90036 |
 | 19329 | attaquait | — | — | 30738 |
-| 19330 | attaquant | — | — | 4925 |
+| 19330 | attaquant | — | maju | 4925 |
 | 19331 | attaquante | — | — | 63410 |
 | 19332 | attaquantes | — | — | 129744 |
 | 19333 | attaquants | — | — | 17553 |
@@ -19521,7 +19521,7 @@
 | 19508 | attentatoire | — | — | 81478 |
 | 19509 | attentatoires | — | — | 101767 |
 | 19510 | attentats | — | — | 4132 |
-| 19511 | attente | — | — | 2398 |
+| 19511 | attente | — | harapan | 2398 |
 | 19512 | attentent | — | — | 113760 |
 | 19513 | attenter | — | — | 59893 |
 | 19514 | attentes | — | — | 4748 |
@@ -19576,7 +19576,7 @@
 | 19563 | atterriront | — | — | 147958 |
 | 19564 | atterris | — | — | 76193 |
 | 19565 | atterrisage | — | — | 245068 |
-| 19566 | atterrissage | — | — | 9122 |
+| 19566 | atterrissage | — | pendaratan | 9122 |
 | 19567 | atterrissages | — | — | 55798 |
 | 19568 | atterrissaient | — | — | 165066 |
 | 19569 | atterrissais | — | — | 298144 |
@@ -19669,7 +19669,7 @@
 | 19656 | attirions | — | — | 298145 |
 | 19657 | attirons | — | — | 78854 |
 | 19658 | attirèrent | — | — | 79710 |
-| 19659 | attiré | — | — | 5744 |
+| 19659 | attiré | — | parsial | 5744 |
 | 19660 | attirée | — | — | 16510 |
 | 19661 | attirées | — | — | 34166 |
 | 19662 | attirés | — | — | 15286 |
@@ -19733,7 +19733,7 @@
 | 19720 | attrapant | — | — | 64159 |
 | 19721 | attrape | — | — | 10810 |
 | 19722 | attrapent | — | — | 47852 |
-| 19723 | attraper | — | — | 7410 |
+| 19723 | attraper | — | tangkap | 7410 |
 | 19724 | attrapera | — | — | 118875 |
 | 19725 | attraperai | — | — | 192405 |
 | 19726 | attraperais | — | — | 282248 |
@@ -19750,7 +19750,7 @@
 | 19737 | attrapper | — | — | 102888 |
 | 19738 | attrappé | — | — | 182273 |
 | 19739 | attrapèrent | — | — | 201064 |
-| 19740 | attrapé | — | — | 8820 |
+| 19740 | attrapé | — | dijebak | 8820 |
 | 19741 | attrapée | — | — | 63412 |
 | 19742 | attrapées | — | — | 126873 |
 | 19743 | attrapés | — | — | 45588 |
@@ -19771,7 +19771,7 @@
 | 19758 | attribuant | — | — | 27156 |
 | 19759 | attribue | — | — | 8207 |
 | 19760 | attribuent | — | — | 23327 |
-| 19761 | attribuer | — | — | 7811 |
+| 19761 | attribuer | — | atribut | 7811 |
 | 19762 | attribuera | — | — | 70324 |
 | 19763 | attribuerai | — | — | 205584 |
 | 19764 | attribueraient | — | — | 285397 |
@@ -19787,7 +19787,7 @@
 | 19774 | attribute | — | — | 176495 |
 | 19775 | attributed | — | — | 180349 |
 | 19776 | attributes | — | — | 194529 |
-| 19777 | attribution | — | — | 6270 |
+| 19777 | attribution | — | akuan | 6270 |
 | 19778 | attributions | — | — | 16766 |
 | 19779 | attributive | — | — | 210108 |
 | 19780 | attributs | — | — | 13953 |

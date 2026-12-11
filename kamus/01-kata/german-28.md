@@ -94,7 +94,7 @@
 | 540082 | tüssling | — | — | 205909 |
 | 540083 | tüt | — | — | 170540 |
 | 540084 | tütchen | — | — | 46717 |
-| 540085 | tüte | — | — | 9260 |
+| 540085 | tüte | — | karung | 9260 |
 | 540086 | tüten | — | — | 16768 |
 | 540087 | tütensuppe | — | — | 203219 |
 | 540088 | tütensuppen | — | — | 229176 |
@@ -631,7 +631,7 @@
 | 540619 | uferwegen | — | — | 621008 |
 | 540620 | uferzone | — | — | 192654 |
 | 540621 | uferzonen | — | — | 220145 |
-| 540622 | uff | — | — | 8598 |
+| 540622 | uff | — | ha | 8598 |
 | 540623 | uff'm | — | — | 574275 |
 | 540624 | uffa | — | — | 581798 |
 | 540625 | uffbasse | — | — | 282671 |
@@ -948,7 +948,7 @@
 | 540936 | ukra | — | — | 510483 |
 | 540937 | ukrain | — | — | 152930 |
 | 540938 | ukraina | — | — | 177677 |
-| 540939 | ukraine | — | — | 2485 |
+| 540939 | ukraine | — | ukraina | 2485 |
 | 540940 | ukrainekonflikt | — | — | 163768 |
 | 540941 | ukrainekrieg | — | — | 387285 |
 | 540942 | ukrainekrise | — | — | 163769 |
@@ -1329,7 +1329,7 @@
 | 541317 | ulzera | — | — | 166013 |
 | 541318 | ulzeration | — | — | 497222 |
 | 541319 | ulzerationen | — | — | 335326 |
-| 541320 | um | — | — | 49 |
+| 541320 | um | — | terhadap | 49 |
 | 541321 | uma | — | — | 52973 |
 | 541322 | umag | — | — | 200563 |
 | 541323 | umami | — | — | 105902 |
@@ -1373,7 +1373,7 @@
 | 541361 | umba | — | — | 436099 |
 | 541362 | umbach | — | — | 134987 |
 | 541363 | umbanda | — | — | 397474 |
-| 541364 | umbau | — | — | 4899 |
+| 541364 | umbau | — | perestroika | 4899 |
 | 541365 | umbauarbeiten | — | — | 35845 |
 | 541366 | umbaubar | — | — | 372333 |
 | 541367 | umbaue | — | — | 604844 |
@@ -1606,7 +1606,7 @@
 | 541594 | umfassungsmauer | — | — | 123997 |
 | 541595 | umfassungsmauern | — | — | 161558 |
 | 541596 | umfassungswände | — | — | 436102 |
-| 541597 | umfeld | — | — | 2614 |
+| 541597 | umfeld | — | lingkungan | 2614 |
 | 541598 | umfeldbedingungen | — | — | 453648 |
 | 541599 | umfelder | — | — | 257911 |
 | 541600 | umfeldern | — | — | 182491 |
@@ -1649,7 +1649,7 @@
 | 541637 | umformung | — | — | 81590 |
 | 541638 | umformungen | — | — | 175256 |
 | 541639 | umformverfahren | — | — | 472011 |
-| 541640 | umfrage | — | — | 3191 |
+| 541640 | umfrage | — | survei | 3191 |
 | 541641 | umfragebogen | — | — | 597163 |
 | 541642 | umfragedaten | — | — | 190139 |
 | 541643 | umfrageergebnis | — | — | 148824 |
@@ -1840,7 +1840,7 @@
 | 541828 | umgehängt | — | — | 102873 |
 | 541829 | umgehängten | — | — | 335328 |
 | 541830 | umgehört | — | — | 80454 |
-| 541831 | umgekehrt | — | — | 3398 |
+| 541831 | umgekehrt | — | juga sebaliknya | 3398 |
 | 541832 | umgekehrte | — | — | 29635 |
 | 541833 | umgekehrtem | — | — | 232290 |
 | 541834 | umgekehrten | — | — | 32579 |
@@ -2732,7 +2732,7 @@
 | 542720 | umsetzt | — | — | 26048 |
 | 542721 | umsetzte | — | — | 75754 |
 | 542722 | umsetzten | — | — | 55364 |
-| 542723 | umsetzung | — | — | 2843 |
+| 542723 | umsetzung | — | realisasi | 2843 |
 | 542724 | umsetzungen | — | — | 45307 |
 | 542725 | umsetzungs | — | — | 309955 |
 | 542726 | umsetzungsfrist | — | — | 326661 |
@@ -2880,7 +2880,7 @@
 | 542868 | umstrahlt | — | — | 424763 |
 | 542869 | umstricken | — | — | 472020 |
 | 542870 | umstrickt | — | — | 408096 |
-| 542871 | umstritten | — | — | 7654 |
+| 542871 | umstritten | — | kontroversial | 7654 |
 | 542872 | umstrittene | — | — | 14113 |
 | 542873 | umstrittenem | — | — | 200575 |
 | 542874 | umstrittenen | — | — | 14617 |
@@ -3040,7 +3040,7 @@
 | 543028 | umwehrungen | — | — | 503688 |
 | 543029 | umweht | — | — | 142719 |
 | 543030 | umwehte | — | — | 339798 |
-| 543031 | umwelt | — | — | 1928 |
+| 543031 | umwelt | — | lingkungan | 1928 |
 | 543032 | umweltabgabe | — | — | 621030 |
 | 543033 | umweltabgaben | — | — | 581819 |
 | 543034 | umweltabkommen | — | — | 517344 |
@@ -3324,7 +3324,7 @@
 | 543312 | umweltschonendere | — | — | 472026 |
 | 543313 | umweltschonendes | — | — | 497242 |
 | 543314 | umweltschule | — | — | 192667 |
-| 543315 | umweltschutz | — | — | 7957 |
+| 543315 | umweltschutz | — | konservasi | 7957 |
 | 543316 | umweltschutzabteilung | — | — | 604868 |
 | 543317 | umweltschutzamt | — | — | 402784 |
 | 543318 | umweltschutzauflagen | — | — | 314068 |
@@ -3641,7 +3641,7 @@
 | 543629 | umändert | — | — | 419110 |
 | 543630 | umänderung | — | — | 372345 |
 | 543631 | umöglich | — | — | 621038 |
-| 543632 | un | — | — | 1401 |
+| 543632 | un | — | pbb | 1401 |
 | 543633 | una | — | — | 17992 |
 | 543634 | unab | — | — | 200581 |
 | 543635 | unabdingbar | — | — | 24392 |
@@ -3663,7 +3663,7 @@
 | 543651 | unabhaengigkeit | — | — | 465775 |
 | 543652 | unabhangig | — | — | 589582 |
 | 543653 | unabhangigkeit | — | — | 612560 |
-| 543654 | unabhängig | — | — | 1801 |
+| 543654 | unabhängig | — | merdeka | 1801 |
 | 543655 | unabhängige | — | — | 5512 |
 | 543656 | unabhängigem | — | — | 208732 |
 | 543657 | unabhängigen | — | — | 6573 |
@@ -3671,7 +3671,7 @@
 | 543659 | unabhängigere | — | — | 344305 |
 | 543660 | unabhängigeren | — | — | 574313 |
 | 543661 | unabhängiges | — | — | 23202 |
-| 543662 | unabhängigkeit | — | — | 4703 |
+| 543662 | unabhängigkeit | — | kemerdekaan | 4703 |
 | 543663 | unabhängigkeits | — | — | 175265 |
 | 543664 | unabhängigkeitsbefürworter | — | — | 358092 |
 | 543665 | unabhängigkeitsbestrebungen | — | — | 127536 |
@@ -4267,11 +4267,11 @@
 | 544255 | unbeirrte | — | — | 597191 |
 | 544256 | unbek | — | — | 305894 |
 | 544257 | unbekann | — | — | 612570 |
-| 544258 | unbekannt | — | — | 3972 |
-| 544259 | unbekannte | — | — | 4704 |
+| 544258 | unbekannt | — | tak diketahui | 3972 |
+| 544259 | unbekannte | — | tak diketahui | 4704 |
 | 544260 | unbekanntem | — | — | 47488 |
 | 544261 | unbekannten | — | — | 4808 |
-| 544262 | unbekannter | — | — | 9073 |
+| 544262 | unbekannter | — | tak diketahui | 9073 |
 | 544263 | unbekanntere | — | — | 107469 |
 | 544264 | unbekannteren | — | — | 122187 |
 | 544265 | unbekannterer | — | — | 574317 |
@@ -5093,7 +5093,7 @@
 | 545081 | unemployed | — | — | 339805 |
 | 545082 | unemployment | — | — | 177695 |
 | 545083 | unen | — | — | 314080 |
-| 545084 | unendlich | — | — | 4986 |
+| 545084 | unendlich | — | nirbatas | 4986 |
 | 545085 | unendliche | — | — | 13652 |
 | 545086 | unendlichem | — | — | 182501 |
 | 545087 | unendlichen | — | — | 20604 |
@@ -5422,7 +5422,7 @@
 | 545410 | unfairness | — | — | 257934 |
 | 545411 | unfaithful | — | — | 567048 |
 | 545412 | unfal | — | — | 545356 |
-| 545413 | unfall | — | — | 1655 |
+| 545413 | unfall | — | kecelakaan | 1655 |
 | 545414 | unfallanalyse | — | — | 441947 |
 | 545415 | unfallanzeige | — | — | 459666 |
 | 545416 | unfallaufnahme | — | — | 124015 |
@@ -6752,7 +6752,7 @@
 | 546740 | unifikation | — | — | 574345 |
 | 546741 | unifil | — | — | 157209 |
 | 546742 | uniflora | — | — | 348803 |
-| 546743 | uniform | — | — | 7959 |
+| 546743 | uniform | — | seragam | 7959 |
 | 546744 | uniforme | — | — | 150852 |
 | 546745 | uniformen | — | — | 14621 |
 | 546746 | uniformer | — | — | 314091 |
@@ -7253,7 +7253,7 @@
 | 547241 | unkeusche | — | — | 331032 |
 | 547242 | unkeuschen | — | — | 465814 |
 | 547243 | unkeuschheit | — | — | 226270 |
-| 547244 | unklar | — | — | 4534 |
+| 547244 | unklar | — | takbenda | 4534 |
 | 547245 | unklare | — | — | 38207 |
 | 547246 | unklarem | — | — | 192680 |
 | 547247 | unklaren | — | — | 27783 |
@@ -7513,7 +7513,7 @@
 | 547501 | unmissverständlicher | — | — | 241671 |
 | 547502 | unmissverständliches | — | — | 326688 |
 | 547503 | unmit | — | — | 268254 |
-| 547504 | unmittelbar | — | — | 2198 |
+| 547504 | unmittelbar | — | seketika | 2198 |
 | 547505 | unmittelbare | — | — | 12121 |
 | 547506 | unmittelbarem | — | — | 81605 |
 | 547507 | unmittelbaren | — | — | 9434 |
@@ -7644,7 +7644,7 @@
 | 547632 | unnützen | — | — | 53771 |
 | 547633 | unnützer | — | — | 101358 |
 | 547634 | unnützes | — | — | 65339 |
-| 547635 | uno | — | — | 7237 |
+| 547635 | uno | — | pbb | 7237 |
 | 547636 | unodc | — | — | 282716 |
 | 547637 | unofficial | — | — | 382417 |
 | 547638 | unold | — | — | 170570 |
@@ -7939,7 +7939,7 @@
 | 547927 | unruhefaktor | — | — | 574361 |
 | 547928 | unruheherd | — | — | 217239 |
 | 547929 | unruheherde | — | — | 372383 |
-| 547930 | unruhen | — | — | 9773 |
+| 547930 | unruhen | — | gangguan | 9773 |
 | 547931 | unruhestand | — | — | 353553 |
 | 547932 | unruhestifter | — | — | 69373 |
 | 547933 | unruhestifterin | — | — | 597231 |
@@ -7964,7 +7964,7 @@
 | 547952 | unrühmlichen | — | — | 133128 |
 | 547953 | unrühmlicher | — | — | 453698 |
 | 547954 | unrühmliches | — | — | 235484 |
-| 547955 | uns | — | — | 83 |
+| 547955 | uns | — | as | 83 |
 | 547956 | uns're | — | — | 98467 |
 | 547957 | uns'rem | — | — | 510545 |
 | 547958 | uns'ren | — | — | 589621 |
@@ -8368,7 +8368,7 @@
 | 548356 | unteilbares | — | — | 232318 |
 | 548357 | unteilbarkeit | — | — | 180104 |
 | 548358 | untem | — | — | 589625 |
-| 548359 | unten | — | — | 802 |
+| 548359 | unten | — | lantai bawah | 802 |
 | 548360 | untendrunter | — | — | 208748 |
 | 548361 | untendurch | — | — | 510550 |
 | 548362 | untenehmen | — | — | 604911 |
@@ -8624,7 +8624,7 @@
 | 548612 | unterdrückten | — | — | 26481 |
 | 548613 | unterdrückter | — | — | 81608 |
 | 548614 | unterdrücktes | — | — | 144769 |
-| 548615 | unterdrückung | — | — | 8899 |
+| 548615 | unterdrückung | — | represi | 8899 |
 | 548616 | unterdrückungen | — | — | 392430 |
 | 548617 | unterdrückungs | — | — | 331046 |
 | 548618 | unterdrückungsapparat | — | — | 510551 |
@@ -8743,7 +8743,7 @@
 | 548731 | unterfütterten | — | — | 478036 |
 | 548732 | unterfütterung | — | — | 235489 |
 | 548733 | unterg | — | — | 589626 |
-| 548734 | untergang | — | — | 5865 |
+| 548734 | untergang | — | kematian | 5865 |
 | 548735 | untergange | — | — | 314105 |
 | 548736 | untergangen | — | — | 335374 |
 | 548737 | unterganges | — | — | 257953 |
@@ -9166,7 +9166,7 @@
 | 549154 | unterkriechen | — | — | 447729 |
 | 549155 | unterkriegen | — | — | 27784 |
 | 549156 | unterkulm | — | — | 278953 |
-| 549157 | unterkunft | — | — | 6318 |
+| 549157 | unterkunft | — | akomodasi | 6318 |
 | 549158 | unterkunfts | — | — | 177717 |
 | 549159 | unterkunftsgebäude | — | — | 322492 |
 | 549160 | unterkunftshaus | — | — | 567077 |
@@ -9193,7 +9193,7 @@
 | 549181 | unterkünften | — | — | 27785 |
 | 549182 | unterlag | — | — | 10520 |
 | 549183 | unterlage | — | — | 28710 |
-| 549184 | unterlagen | — | — | 3755 |
+| 549184 | unterlagen | — | dokumen | 3755 |
 | 549185 | unterlagenbehörde | — | — | 453705 |
 | 549186 | unterlagernde | — | — | 567079 |
 | 549187 | unterlagernden | — | — | 326703 |
@@ -10022,7 +10022,7 @@
 | 550010 | unterscheidbarer | — | — | 362862 |
 | 550011 | unterscheidbarkeit | — | — | 155115 |
 | 550012 | unterscheide | — | — | 39363 |
-| 550013 | unterscheiden | — | — | 2446 |
+| 550013 | unterscheiden | — | memisahkan | 2446 |
 | 550014 | unterscheidende | — | — | 148863 |
 | 550015 | unterscheidenden | — | — | 168355 |
 | 550016 | unterscheidender | — | — | 362863 |
@@ -10054,7 +10054,7 @@
 | 550042 | unterschichtenfernsehen | — | — | 402821 |
 | 550043 | unterschieben | — | — | 98474 |
 | 550044 | unterschiebt | — | — | 318329 |
-| 550045 | unterschied | — | — | 1189 |
+| 550045 | unterschied | — | perbedaan | 1189 |
 | 550046 | unterschiede | — | — | 2777 |
 | 550047 | unterschieden | — | — | 5866 |
 | 550048 | unterschiedene | — | — | 241681 |
@@ -10063,7 +10063,7 @@
 | 550051 | unterschiedet | — | — | 335384 |
 | 550052 | unterschiedl | — | — | 497286 |
 | 550053 | unterschiedli | — | — | 339832 |
-| 550054 | unterschiedlich | — | — | 2997 |
+| 550054 | unterschiedlich | — | beda | 2997 |
 | 550055 | unterschiedliche | — | — | 2112 |
 | 550056 | unterschiedlichem | — | — | 30603 |
 | 550057 | unterschiedlichen | — | — | 2151 |
@@ -10113,7 +10113,7 @@
 | 550101 | unterschrank | — | — | 146777 |
 | 550102 | unterschreib | — | — | 68289 |
 | 550103 | unterschreibe | — | — | 31111 |
-| 550104 | unterschreiben | — | — | 4989 |
+| 550104 | unterschreiben | — | abonemen | 4989 |
 | 550105 | unterschreibenden | — | — | 503749 |
 | 550106 | unterschreiber | — | — | 424816 |
 | 550107 | unterschreibst | — | — | 104415 |
@@ -10315,7 +10315,7 @@
 | 550303 | unterstützendes | — | — | 144777 |
 | 550304 | unterstützenswert | — | — | 97071 |
 | 550305 | unterstützenswerte | — | — | 465839 |
-| 550306 | unterstützer | — | — | 8447 |
+| 550306 | unterstützer | — | pendukung | 8447 |
 | 550307 | unterstützergruppe | — | — | 301980 |
 | 550308 | unterstützergruppen | — | — | 447739 |
 | 550309 | unterstützerin | — | — | 92957 |
@@ -10666,7 +10666,7 @@
 | 550654 | unterwasserwelten | — | — | 402826 |
 | 550655 | unterweg | — | — | 413723 |
 | 550656 | unterweger | — | — | 142751 |
-| 550657 | unterwegs | — | — | 870 |
+| 550657 | unterwegs | — | sedang di jalan | 870 |
 | 550658 | unterwegssein | — | — | 200610 |
 | 550659 | unterwegsseins | — | — | 497297 |
 | 550660 | unterweid | — | — | 581890 |
@@ -11773,7 +11773,7 @@
 | 551761 | unzählbare | — | — | 275361 |
 | 551762 | unzählbaren | — | — | 310011 |
 | 551763 | unzählig | — | — | 117136 |
-| 551764 | unzählige | — | — | 7367 |
+| 551764 | unzählige | — | nirbatas | 7367 |
 | 551765 | unzähligen | — | — | 11507 |
 | 551766 | unzähliger | — | — | 58883 |
 | 551767 | unzähliges | — | — | 484392 |
@@ -11957,7 +11957,7 @@
 | 551945 | upr | — | — | 195261 |
 | 551946 | upright | — | — | 275362 |
 | 551947 | uprising | — | — | 223263 |
-| 551948 | ups | — | — | 6815 |
+| 551948 | ups | — | ups | 6815 |
 | 551949 | upsala | — | — | 235503 |
 | 551950 | upsaliensis | — | — | 442000 |
 | 551951 | upscaling | — | — | 503764 |
@@ -12420,7 +12420,7 @@
 | 552408 | urkräften | — | — | 503772 |
 | 552409 | urks | — | — | 430341 |
 | 552410 | urkund | — | — | 490817 |
-| 552411 | urkunde | — | — | 5963 |
+| 552411 | urkunde | — | instrumen | 5963 |
 | 552412 | urkunden | — | — | 8900 |
 | 552413 | urkundenabschriften | — | — | 621154 |
 | 552414 | urkundenarchiv | — | — | 567107 |
@@ -12800,7 +12800,7 @@
 | 552788 | ursprünge | — | — | 24786 |
 | 552789 | ursprüngen | — | — | 56256 |
 | 552790 | ursprüngl | — | — | 238560 |
-| 552791 | ursprünglich | — | — | 1929 |
+| 552791 | ursprünglich | — | orisinal | 1929 |
 | 552792 | ursprüngliche | — | — | 5404 |
 | 552793 | ursprünglichem | — | — | 102909 |
 | 552794 | ursprünglichen | — | — | 3756 |
@@ -12849,7 +12849,7 @@
 | 552837 | urte | — | — | 166070 |
 | 552838 | urteil | — | — | 1618 |
 | 552839 | urteile | — | — | 9265 |
-| 552840 | urteilen | — | — | 8277 |
+| 552840 | urteilen | — | mengadili | 8277 |
 | 552841 | urteilend | — | — | 335410 |
 | 552842 | urteilende | — | — | 353593 |
 | 552843 | urteilenden | — | — | 235507 |
@@ -12997,7 +12997,7 @@
 | 552985 | urängsten | — | — | 612667 |
 | 552986 | uräus | — | — | 453745 |
 | 552987 | uräusschlange | — | — | 503776 |
-| 552988 | usa | — | — | 382 |
+| 552988 | usa | — | as | 382 |
 | 552989 | usaaf | — | — | 392467 |
 | 552990 | usability | — | — | 41927 |
 | 552991 | usable | — | — | 397561 |
@@ -13024,7 +13024,7 @@
 | 553012 | usar | — | — | 348838 |
 | 553013 | usareur | — | — | 472108 |
 | 553014 | usas | — | — | 490828 |
-| 553015 | usb | — | — | 7073 |
+| 553015 | usb | — | usb | 7073 |
 | 553016 | usbeck | — | — | 367643 |
 | 553017 | usbek | — | — | 517428 |
 | 553018 | usbeke | — | — | 251340 |
@@ -14317,7 +14317,7 @@
 | 554305 | varians | — | — | 413758 |
 | 554306 | variant | — | — | 57986 |
 | 554307 | varianta | — | — | 517447 |
-| 554308 | variante | — | — | 2665 |
+| 554308 | variante | — | varian | 2665 |
 | 554309 | varianten | — | — | 4536 |
 | 554310 | variantenmanagement | — | — | 524129 |
 | 554311 | variantenreich | — | — | 161610 |
@@ -15314,7 +15314,7 @@
 | 555302 | vene | — | — | 41931 |
 | 555303 | venecia | — | — | 589702 |
 | 555304 | venedey | — | — | 268310 |
-| 555305 | venedig | — | — | 6319 |
+| 555305 | venedig | — | venesia | 6319 |
 | 555306 | venediger | — | — | 168377 |
 | 555307 | venedigergruppe | — | — | 552492 |
 | 555308 | venedigs | — | — | 53783 |
@@ -15782,7 +15782,7 @@
 | 555770 | veranstalten | — | — | 9436 |
 | 555771 | veranstaltende | — | — | 241707 |
 | 555772 | veranstaltenden | — | — | 136946 |
-| 555773 | veranstalter | — | — | 5742 |
+| 555773 | veranstalter | — | pembawa acara | 5742 |
 | 555774 | veranstalterangaben | — | — | 353618 |
 | 555775 | veranstaltergemeinschaft | — | — | 305963 |
 | 555776 | veranstalterin | — | — | 109108 |
@@ -15797,7 +15797,7 @@
 | 555785 | veranstalteten | — | — | 24792 |
 | 555786 | veranstalteter | — | — | 372446 |
 | 555787 | veranstaltetes | — | — | 335432 |
-| 555788 | veranstaltung | — | — | 1844 |
+| 555788 | veranstaltung | — | kejadian | 1844 |
 | 555789 | veranstaltungen | — | — | 1619 |
 | 555790 | veranstaltungs | — | — | 60675 |
 | 555791 | veranstaltungsabend | — | — | 574461 |
@@ -15905,7 +15905,7 @@
 | 555893 | verantwortete | — | — | 70416 |
 | 555894 | verantworteten | — | — | 125822 |
 | 555895 | verantwortl | — | — | 235524 |
-| 555896 | verantwortlich | — | — | 1379 |
+| 555896 | verantwortlich | — | bertanggung jawab | 1379 |
 | 555897 | verantwortliche | — | — | 12123 |
 | 555898 | verantwortlichem | — | — | 217284 |
 | 555899 | verantwortlichen | — | — | 3826 |
@@ -15913,7 +15913,7 @@
 | 555901 | verantwortliches | — | — | 124057 |
 | 555902 | verantwortlichkeit | — | — | 28242 |
 | 555903 | verantwortlichkeiten | — | — | 46743 |
-| 555904 | verantwortung | — | — | 1515 |
+| 555904 | verantwortung | — | tanggung jawab | 1515 |
 | 555905 | verantwortungen | — | — | 92971 |
 | 555906 | verantwortungs | — | — | 148881 |
 | 555907 | verantwortungsbereich | — | — | 55392 |
@@ -15964,7 +15964,7 @@
 | 555952 | verarbeitbare | — | — | 567152 |
 | 555953 | verarbeitbarkeit | — | — | 217285 |
 | 555954 | verarbeite | — | — | 82883 |
-| 555955 | verarbeiten | — | — | 8755 |
+| 555955 | verarbeiten | — | proses | 8755 |
 | 555956 | verarbeitende | — | — | 61572 |
 | 555957 | verarbeitendem | — | — | 604999 |
 | 555958 | verarbeitenden | — | — | 41263 |
@@ -16645,9 +16645,9 @@
 | 556633 | verborgt | — | — | 442051 |
 | 556634 | verborum | — | — | 261351 |
 | 556635 | verbos | — | — | 559624 |
-| 556636 | verbot | — | — | 2712 |
+| 556636 | verbot | — | larangan | 2712 |
 | 556637 | verbote | — | — | 14361 |
-| 556638 | verboten | — | — | 2063 |
+| 556638 | verboten | — | dilarang | 2063 |
 | 556639 | verbotene | — | — | 14629 |
 | 556640 | verbotenem | — | — | 172960 |
 | 556641 | verbotenen | — | — | 16472 |
@@ -16690,12 +16690,12 @@
 | 556678 | verbrannter | — | — | 98492 |
 | 556679 | verbranntes | — | — | 105944 |
 | 556680 | verbraten | — | — | 71458 |
-| 556681 | verbrauch | — | — | 7504 |
+| 556681 | verbrauch | — | konsumsi | 7504 |
 | 556682 | verbrauche | — | — | 82884 |
 | 556683 | verbrauchen | — | — | 16196 |
 | 556684 | verbrauchende | — | — | 358204 |
 | 556685 | verbrauchenden | — | — | 392496 |
-| 556686 | verbraucher | — | — | 4810 |
+| 556686 | verbraucher | — | konsumen | 4810 |
 | 556687 | verbraucherangelegenheiten | — | — | 538242 |
 | 556688 | verbraucheraufklärung | — | — | 453792 |
 | 556689 | verbraucherausgaben | — | — | 552514 |
@@ -16902,7 +16902,7 @@
 | 556890 | verbreiterungen | — | — | 257998 |
 | 556891 | verbreitest | — | — | 89058 |
 | 556892 | verbreitesten | — | — | 442056 |
-| 556893 | verbreitet | — | — | 2295 |
+| 556893 | verbreitet | — | umum | 2295 |
 | 556894 | verbreitete | — | — | 8279 |
 | 556895 | verbreitetem | — | — | 271824 |
 | 556896 | verbreiteten | — | — | 10345 |
@@ -17393,7 +17393,7 @@
 | 557381 | verdienender | — | — | 261357 |
 | 557382 | verdiener | — | — | 97092 |
 | 557383 | verdienern | — | — | 298075 |
-| 557384 | verdienst | — | — | 5631 |
+| 557384 | verdienst | — | gurun | 5631 |
 | 557385 | verdienstabzeichen | — | — | 290366 |
 | 557386 | verdienstausfall | — | — | 79334 |
 | 557387 | verdienstausfalls | — | — | 453799 |
@@ -17735,11 +17735,11 @@
 | 557723 | vereinbarten | — | — | 11720 |
 | 557724 | vereinbarter | — | — | 112248 |
 | 557725 | vereinbartes | — | — | 163836 |
-| 557726 | vereinbarung | — | — | 5185 |
+| 557726 | vereinbarung | — | perjanjian | 5185 |
 | 557727 | vereinbarungen | — | — | 11295 |
 | 557728 | vereinbarungsgemäss | — | — | 152990 |
 | 557729 | vereine | — | — | 2998 |
-| 557730 | vereinen | — | — | 4902 |
+| 557730 | vereinen | — | menyatukan | 4902 |
 | 557731 | vereinende | — | — | 344394 |
 | 557732 | vereinenden | — | — | 413789 |
 | 557733 | vereines | — | — | 33095 |
@@ -18175,7 +18175,7 @@
 | 558163 | verfahrbare | — | — | 612732 |
 | 558164 | verfahrbaren | — | — | 453807 |
 | 558165 | verfahre | — | — | 157255 |
-| 558166 | verfahren | — | — | 1090 |
+| 558166 | verfahren | — | metode | 1090 |
 | 558167 | verfahrene | — | — | 152992 |
 | 558168 | verfahrenen | — | — | 148885 |
 | 558169 | verfahrener | — | — | 597342 |
@@ -18273,7 +18273,7 @@
 | 558261 | verfall | — | — | 12533 |
 | 558262 | verfalldatum | — | — | 353632 |
 | 558263 | verfalle | — | — | 84120 |
-| 558264 | verfallen | — | — | 9776 |
+| 558264 | verfallen | — | kedaluwarsa | 9776 |
 | 558265 | verfallende | — | — | 157257 |
 | 558266 | verfallenden | — | — | 131299 |
 | 558267 | verfallender | — | — | 459780 |
@@ -18822,7 +18822,7 @@
 | 558810 | verföhnt | — | — | 261365 |
 | 558811 | verfü | — | — | 200663 |
 | 558812 | verfüg | — | — | 238594 |
-| 558813 | verfügbar | — | — | 3126 |
+| 558813 | verfügbar | — | siap pakai | 3126 |
 | 558814 | verfügbare | — | — | 18995 |
 | 558815 | verfügbarem | — | — | 135045 |
 | 558816 | verfügbaren | — | — | 10348 |
@@ -18842,7 +18842,7 @@
 | 558830 | verfügt | — | — | 2915 |
 | 558831 | verfügte | — | — | 14895 |
 | 558832 | verfügten | — | — | 23621 |
-| 558833 | verfügung | — | — | 933 |
+| 558833 | verfügung | — | ordonansi | 933 |
 | 558834 | verfügungen | — | — | 42596 |
 | 558835 | verfügungs | — | — | 392509 |
 | 558836 | verfügungsanspruch | — | — | 574492 |
@@ -19008,7 +19008,7 @@
 | 558996 | vergebener | — | — | 140827 |
 | 558997 | vergebenes | — | — | 413799 |
 | 558998 | vergebens | — | — | 16476 |
-| 558999 | vergeblich | — | — | 7505 |
+| 558999 | vergeblich | — | sia-sia | 7505 |
 | 559000 | vergebliche | — | — | 65361 |
 | 559001 | vergeblichem | — | — | 367690 |
 | 559002 | vergeblichen | — | — | 41269 |
@@ -19031,7 +19031,7 @@
 | 559019 | vergeh | — | — | 305983 |
 | 559020 | vergeh'n | — | — | 484472 |
 | 559021 | vergehe | — | — | 129448 |
-| 559022 | vergehen | — | — | 6443 |
+| 559022 | vergehen | — | lenyap | 6443 |
 | 559023 | vergehende | — | — | 358215 |
 | 559024 | vergehenden | — | — | 254710 |
 | 559025 | vergehens | — | — | 57125 |
@@ -19085,7 +19085,7 @@
 | 559073 | vergesen | — | — | 419227 |
 | 559074 | vergess | — | — | 40593 |
 | 559075 | vergesse | — | — | 10709 |
-| 559076 | vergessen | — | — | 592 |
+| 559076 | vergessen | — | lupa | 592 |
 | 559077 | vergessend | — | — | 282776 |
 | 559078 | vergessene | — | — | 19294 |
 | 559079 | vergessenem | — | — | 408202 |
@@ -19970,7 +19970,7 @@
 | 559958 | verhinderbar | — | — | 339898 |
 | 559959 | verhindere | — | — | 54587 |
 | 559960 | verhinderer | — | — | 261374 |
-| 559961 | verhindern | — | — | 1434 |
+| 559961 | verhindern | — | mencegah | 1434 |
 | 559962 | verhindernde | — | — | 348893 |
 | 559963 | verhindernden | — | — | 430421 |
 | 559964 | verhinderst | — | — | 161624 |

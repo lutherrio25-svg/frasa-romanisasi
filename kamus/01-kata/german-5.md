@@ -41,7 +41,7 @@
 | 80029 | brillantschliff | — | — | 431734 |
 | 80030 | brillanz | — | — | 54787 |
 | 80031 | brillat | — | — | 310957 |
-| 80032 | brille | — | — | 4380 |
+| 80032 | brille | — | kacamata | 4380 |
 | 80033 | brillen | — | — | 16271 |
 | 80034 | brillenbären | — | — | 547132 |
 | 80035 | brillenbügel | — | — | 437527 |
@@ -809,7 +809,7 @@
 | 80797 | brost | — | — | 141300 |
 | 80798 | brosz | — | — | 265574 |
 | 80799 | broszat | — | — | 137443 |
-| 80800 | brot | — | — | 2509 |
+| 80800 | brot | — | roti | 2509 |
 | 80801 | brotaufstrich | — | — | 61795 |
 | 80802 | brotaufstriche | — | — | 173512 |
 | 80803 | brotaufstrichen | — | — | 363985 |
@@ -1930,7 +1930,7 @@
 | 81918 | bröseln | — | — | 220911 |
 | 81919 | bröselt | — | — | 220912 |
 | 81920 | bröselte | — | — | 614581 |
-| 81921 | brötchen | — | — | 6736 |
+| 81921 | brötchen | — | roti gulung | 6736 |
 | 81922 | brötchengeber | — | — | 336448 |
 | 81923 | brötchenhälfte | — | — | 532882 |
 | 81924 | brötchenhälften | — | — | 388592 |
@@ -1966,7 +1966,7 @@
 | 81954 | brück | — | — | 36016 |
 | 81955 | brückberg | — | — | 485897 |
 | 81956 | brückchen | — | — | 420487 |
-| 81957 | brücke | — | — | 1986 |
+| 81957 | brücke | — | jembatan | 1986 |
 | 81958 | brückel | — | — | 368769 |
 | 81959 | brücken | — | — | 5321 |
 | 81960 | brückenabriss | — | — | 492324 |
@@ -2468,7 +2468,7 @@
 | 82456 | bucheli | — | — | 345433 |
 | 82457 | buchempfehlung | — | — | 117567 |
 | 82458 | buchempfehlungen | — | — | 122653 |
-| 82459 | buchen | — | — | 6013 |
+| 82459 | buchen | — | pesan | 6013 |
 | 82460 | buchenau | — | — | 72793 |
 | 82461 | buchenauer | — | — | 315101 |
 | 82462 | buchenbach | — | — | 220919 |
@@ -2566,7 +2566,7 @@
 | 82554 | buchhandels | — | — | 35411 |
 | 82555 | buchhandelskette | — | — | 276237 |
 | 82556 | buchhandelsketten | — | — | 599134 |
-| 82557 | buchhandlung | — | — | 9652 |
+| 82557 | buchhandlung | — | toko buku | 9652 |
 | 82558 | buchhandlungen | — | — | 32213 |
 | 82559 | buchhaus | — | — | 258767 |
 | 82560 | buchheide | — | — | 532887 |
@@ -2766,7 +2766,7 @@
 | 82754 | buchstützen | — | — | 272628 |
 | 82755 | buchsuche | — | — | 262118 |
 | 82756 | buchsweiler | — | — | 327730 |
-| 82757 | bucht | — | — | 7556 |
+| 82757 | bucht | — | teluk | 7556 |
 | 82758 | buchta | — | — | 166653 |
 | 82759 | buchtage | — | — | 532890 |
 | 82760 | buchtal | — | — | 319318 |
@@ -2949,7 +2949,7 @@
 | 82937 | budai | — | — | 323542 |
 | 82938 | budak | — | — | 378608 |
 | 82939 | budan | — | — | 519044 |
-| 82940 | budapest | — | — | 8332 |
+| 82940 | budapest | — | budapest | 8332 |
 | 82941 | budapester | — | — | 40773 |
 | 82942 | budapesti | — | — | 437551 |
 | 82943 | budapests | — | — | 223986 |
@@ -3392,7 +3392,7 @@
 | 83380 | bulgaria | — | — | 126271 |
 | 83381 | bulgarian | — | — | 236294 |
 | 83382 | bulgaricus | — | — | 398817 |
-| 83383 | bulgarien | — | — | 7557 |
+| 83383 | bulgarien | — | bulgaria | 7557 |
 | 83384 | bulgariens | — | — | 49244 |
 | 83385 | bulgarin | — | — | 124460 |
 | 83386 | bulgarinnen | — | — | 349994 |
@@ -3936,11 +3936,11 @@
 | 83924 | bundeskammer | — | — | 193306 |
 | 83925 | bundeskaninchenschau | — | — | 606799 |
 | 83926 | bundeskanzlei | — | — | 147258 |
-| 83927 | bundeskanzler | — | — | 7994 |
+| 83927 | bundeskanzler | — | kanselir | 7994 |
 | 83928 | bundeskanzleramt | — | — | 27471 |
 | 83929 | bundeskanzleramtes | — | — | 109498 |
 | 83930 | bundeskanzleramts | — | — | 114256 |
-| 83931 | bundeskanzlerin | — | — | 8641 |
+| 83931 | bundeskanzlerin | — | kanselir | 8641 |
 | 83932 | bundeskanzlern | — | — | 336458 |
 | 83933 | bundeskanzlerplatz | — | — | 614605 |
 | 83934 | bundeskanzlers | — | — | 44786 |
@@ -3971,7 +3971,7 @@
 | 83959 | bundeslade | — | — | 90695 |
 | 83960 | bundeslagebild | — | — | 420505 |
 | 83961 | bundeslager | — | — | 404129 |
-| 83962 | bundesland | — | — | 6127 |
+| 83962 | bundesland | — | negara bagian | 6127 |
 | 83963 | bundeslandes | — | — | 26185 |
 | 83964 | bundeslands | — | — | 139322 |
 | 83965 | bundeslandwirtschaftsminister | — | — | 145288 |
@@ -4178,7 +4178,7 @@
 | 84166 | bundesreform | — | — | 420508 |
 | 84167 | bundesregelung | — | — | 606804 |
 | 84168 | bundesregie | — | — | 512167 |
-| 84169 | bundesregierung | — | — | 1851 |
+| 84169 | bundesregierung | — | pemerintah federal | 1851 |
 | 84170 | bundesregierungen | — | — | 111058 |
 | 84171 | bundesreisekostengesetz | — | — | 599152 |
 | 84172 | bundesrepublik | — | — | 2564 |
@@ -5721,7 +5721,7 @@
 | 85709 | buttenhausen | — | — | 258794 |
 | 85710 | buttenheim | — | — | 159922 |
 | 85711 | buttenwiesen | — | — | 302924 |
-| 85712 | butter | — | — | 4833 |
+| 85712 | butter | — | mentega | 4833 |
 | 85713 | butterberg | — | — | 291230 |
 | 85714 | butterberge | — | — | 479565 |
 | 85715 | butterbier | — | — | 299019 |
@@ -6068,7 +6068,7 @@
 | 86056 | bächtold | — | — | 212228 |
 | 86057 | bäck | — | — | 143270 |
 | 86058 | bäckchen | — | — | 141318 |
-| 86059 | bäcker | — | — | 7996 |
+| 86059 | bäcker | — | tukang roti | 7996 |
 | 86060 | bäckerberuf | — | — | 606831 |
 | 86061 | bäckerei | — | — | 10205 |
 | 86062 | bäckereibetrieb | — | — | 404153 |
@@ -6191,7 +6191,7 @@
 | 86179 | bänsch | — | — | 209444 |
 | 86180 | bänziger | — | — | 279917 |
 | 86181 | bäppler | — | — | 525751 |
-| 86182 | bär | — | — | 6855 |
+| 86182 | bär | — | beruang | 6855 |
 | 86183 | bära | — | — | 378637 |
 | 86184 | bäratal | — | — | 576237 |
 | 86185 | bärbeissig | — | — | 409505 |
@@ -7202,7 +7202,7 @@
 | 87190 | bühlstrasse | — | — | 576248 |
 | 87191 | bühmann | — | — | 437589 |
 | 87192 | bühn | — | — | 272654 |
-| 87193 | bühne | — | — | 1953 |
+| 87193 | bühne | — | babak | 1953 |
 | 87194 | bühnemann | — | — | 568925 |
 | 87195 | bühnen | — | — | 10206 |
 | 87196 | bühnenabstinenz | — | — | 505350 |
@@ -7638,7 +7638,7 @@
 | 87626 | bürgerkontakt | — | — | 479590 |
 | 87627 | bürgerkonto | — | — | 539875 |
 | 87628 | bürgerkonvent | — | — | 583812 |
-| 87629 | bürgerkrieg | — | — | 5773 |
+| 87629 | bürgerkrieg | — | perang saudara | 5773 |
 | 87630 | bürgerkriege | — | — | 54003 |
 | 87631 | bürgerkriegen | — | — | 79600 |
 | 87632 | bürgerkrieges | — | — | 39539 |
@@ -7676,7 +7676,7 @@
 | 87664 | bürgerlisten | — | — | 291238 |
 | 87665 | bürgermedaille | — | — | 107903 |
 | 87666 | bürgermedien | — | — | 383641 |
-| 87667 | bürgermeister | — | — | 1527 |
+| 87667 | bürgermeister | — | wali kota | 1527 |
 | 87668 | bürgermeisteramt | — | — | 53214 |
 | 87669 | bürgermeisteramtes | — | — | 218016 |
 | 87670 | bürgermeisteramts | — | — | 443410 |
@@ -9204,7 +9204,7 @@
 | 89192 | campt | — | — | 279935 |
 | 89193 | campten | — | — | 532985 |
 | 89194 | campum | — | — | 539898 |
-| 89195 | campus | — | — | 6739 |
+| 89195 | campus | — | kampus | 6739 |
 | 89196 | campusbahn | — | — | 498913 |
 | 89197 | campusfest | — | — | 568943 |
 | 89198 | campusgelände | — | — | 306963 |
@@ -9422,7 +9422,7 @@
 | 89410 | cannabinoide | — | — | 119267 |
 | 89411 | cannabinoiden | — | — | 224025 |
 | 89412 | cannabinum | — | — | 561470 |
-| 89413 | cannabis | — | — | 7558 |
+| 89413 | cannabis | — | ganja | 7558 |
 | 89414 | cannabisagentur | — | — | 319365 |
 | 89415 | cannabisanbau | — | — | 561471 |
 | 89416 | cannabisblüten | — | — | 229998 |
@@ -11815,7 +11815,7 @@
 | 91803 | censura | — | — | 443461 |
 | 91804 | censure | — | — | 473578 |
 | 91805 | census | — | — | 66606 |
-| 91806 | cent | — | — | 3336 |
+| 91806 | cent | — | sen | 3336 |
 | 91807 | centa | — | — | 230007 |
 | 91808 | centar | — | — | 388671 |
 | 91809 | centaur | — | — | 173560 |
@@ -12525,7 +12525,7 @@
 | 92513 | chanan | — | — | 415044 |
 | 92514 | chananja | — | — | 492418 |
 | 92515 | chanat | — | — | 599244 |
-| 92516 | chance | — | — | 704 |
+| 92516 | chance | — | kesempatan | 704 |
 | 92517 | chancel | — | — | 449362 |
 | 92518 | chancelier | — | — | 467381 |
 | 92519 | chancellerie | — | — | 591638 |
@@ -13333,7 +13333,7 @@
 | 93321 | checa | — | — | 404219 |
 | 93322 | checco | — | — | 492424 |
 | 93323 | chechik | — | — | 302977 |
-| 93324 | check | — | — | 5021 |
+| 93324 | check | — | pemeriksaan | 5021 |
 | 93325 | check's | — | — | 224052 |
 | 93326 | checkbox | — | — | 122683 |
 | 93327 | checkboxen | — | — | 283727 |
@@ -13662,7 +13662,7 @@
 | 93650 | chemist | — | — | 295184 |
 | 93651 | chemistry | — | — | 60052 |
 | 93652 | chemists | — | — | 332159 |
-| 93653 | chemnitz | — | — | 4645 |
+| 93653 | chemnitz | — | chemnitz | 4645 |
 | 93654 | chemnitzer | — | — | 19085 |
 | 93655 | chemnitzerin | — | — | 327814 |
 | 93656 | chemnitzern | — | — | 398920 |
@@ -13901,7 +13901,7 @@
 | 93889 | chibok | — | — | 212270 |
 | 93890 | chic | — | — | 24515 |
 | 93891 | chica | — | — | 69655 |
-| 93892 | chicago | — | — | 5545 |
+| 93892 | chicago | — | chicago | 5545 |
 | 93893 | chicagoer | — | — | 64646 |
 | 93894 | chicagoland | — | — | 568993 |
 | 93895 | chicagos | — | — | 93304 |
@@ -15066,7 +15066,7 @@
 | 95054 | christopeit | — | — | 455289 |
 | 95055 | christoper | — | — | 378707 |
 | 95056 | christopf | — | — | 492445 |
-| 95057 | christoph | — | — | 2416 |
+| 95057 | christoph | — | kristofer | 2416 |
 | 95058 | christophe | — | — | 36586 |
 | 95059 | christophel | — | — | 606940 |
 | 95060 | christophen | — | — | 547317 |
@@ -15926,7 +15926,7 @@
 | 95914 | citterio | — | — | 479678 |
 | 95915 | citti | — | — | 283742 |
 | 95916 | città | — | — | 107925 |
-| 95917 | city | — | — | 1954 |
+| 95917 | city | — | pusat kota | 1954 |
 | 95918 | city's | — | — | 341000 |
 | 95919 | citybahn | — | — | 383715 |
 | 95920 | citybasket | — | — | 561567 |
@@ -16083,7 +16083,7 @@
 | 96071 | clamp | — | — | 93310 |
 | 96072 | clamps | — | — | 473623 |
 | 96073 | clams | — | — | 467427 |
-| 96074 | clan | — | — | 9479 |
+| 96074 | clan | — | klan | 9479 |
 | 96075 | clanchef | — | — | 307004 |
 | 96076 | clanchefs | — | — | 409594 |
 | 96077 | clancy | — | — | 70700 |
@@ -16467,7 +16467,7 @@
 | 96455 | clevelands | — | — | 404249 |
 | 96456 | cleven | — | — | 245682 |
 | 96457 | clevenger | — | — | 512305 |
-| 96458 | clever | — | — | 9835 |
+| 96458 | clever | — | lihai | 9835 |
 | 96459 | cleverbot | — | — | 139362 |
 | 96460 | clevere | — | — | 26195 |
 | 96461 | cleverem | — | — | 473628 |
@@ -16692,7 +16692,7 @@
 | 96680 | clotten | — | — | 591701 |
 | 96681 | clotz | — | — | 505453 |
 | 96682 | clou | — | — | 38387 |
-| 96683 | cloud | — | — | 5777 |
+| 96683 | cloud | — | awan | 5777 |
 | 96684 | cloudbasierte | — | — | 233148 |
 | 96685 | cloudbuster | — | — | 473634 |
 | 96686 | cloudcomputing | — | — | 426246 |
@@ -16913,7 +16913,7 @@
 | 96901 | cnsa | — | — | 492467 |
 | 96902 | cny | — | — | 583951 |
 | 96903 | coa | — | — | 86825 |
-| 96904 | coach | — | — | 5209 |
+| 96904 | coach | — | pelatih | 5209 |
 | 96905 | coache | — | — | 404252 |
 | 96906 | coachee | — | — | 248915 |
 | 96907 | coachees | — | — | 373706 |
@@ -17111,7 +17111,7 @@
 | 97099 | codd | — | — | 233149 |
 | 97100 | codde | — | — | 599301 |
 | 97101 | coddington | — | — | 437678 |
-| 97102 | code | — | — | 2360 |
+| 97102 | code | — | kitab undang-undang | 2360 |
 | 97103 | codeanalyse | — | — | 583954 |
 | 97104 | codebase | — | — | 547345 |
 | 97105 | codebasis | — | — | 307012 |
@@ -17892,7 +17892,7 @@
 | 97880 | comforts | — | — | 319424 |
 | 97881 | comfy | — | — | 295213 |
 | 97882 | comi | — | — | 431902 |
-| 97883 | comic | — | — | 5546 |
+| 97883 | comic | — | komik | 5546 |
 | 97884 | comica | — | — | 404258 |
 | 97885 | comicadaption | — | — | 499009 |
 | 97886 | comical | — | — | 473645 |
@@ -18136,7 +18136,7 @@
 | 98124 | communists | — | — | 332194 |
 | 98125 | communitas | — | — | 393787 |
 | 98126 | communities | — | — | 25751 |
-| 98127 | community | — | — | 2679 |
+| 98127 | community | — | komunitas | 2679 |
 | 98128 | communitys | — | — | 52408 |
 | 98129 | communitytreffen | — | — | 336556 |
 | 98130 | communität | — | — | 265673 |
@@ -18386,7 +18386,7 @@
 | 98374 | compute | — | — | 135549 |
 | 98375 | computec | — | — | 350105 |
 | 98376 | computed | — | — | 398966 |
-| 98377 | computer | — | — | 1778 |
+| 98377 | computer | — | komputer | 1778 |
 | 98378 | computerabteilung | — | — | 499018 |
 | 98379 | computeralgebra | — | — | 505478 |
 | 98380 | computeranalyse | — | — | 533097 |
@@ -19384,7 +19384,7 @@
 | 99372 | contagious | — | — | 420650 |
 | 99373 | contain | — | — | 195973 |
 | 99374 | contained | — | — | 180743 |
-| 99375 | container | — | — | 8339 |
+| 99375 | container | — | kontainer | 8339 |
 | 99376 | containerbahnhof | — | — | 486095 |
 | 99377 | containerbau | — | — | 525889 |
 | 99378 | containerbrücke | — | — | 519222 |
@@ -19714,7 +19714,7 @@
 | 99702 | cookson | — | — | 190893 |
 | 99703 | cooktown | — | — | 426284 |
 | 99704 | cooky | — | — | 212303 |
-| 99705 | cool | — | — | 1325 |
+| 99705 | cool | — | keren | 1325 |
 | 99706 | coola | — | — | 533110 |
 | 99707 | coolangatta | — | — | 499042 |
 | 99708 | cooldown | — | — | 311101 |

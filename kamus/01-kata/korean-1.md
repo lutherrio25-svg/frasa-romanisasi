@@ -48,10 +48,10 @@
 | 35 | 가가 | gaga | — | 13117 |
 | 36 | 가감 | gagam | — | 19587 |
 | 37 | 가게 | gage | — | 2067 |
-| 38 | 가격 | gagyeok | — | 462 |
+| 38 | 가격 | gagyeok | harga | 462 |
 | 39 | 가격대 | gagyeokdae | — | 20133 |
 | 40 | 가결 | gagyeol | — | 14778 |
-| 41 | 가계 | gagye | — | 5774 |
+| 41 | 가계 | gagye | genealogi | 5774 |
 | 42 | 가고 | gago | — | 26815 |
 | 43 | 가곡 | gagok | — | 19588 |
 | 44 | 가공 | gagong | — | 2948 |
@@ -66,13 +66,13 @@
 | 53 | 가까워 | gakkawo | — | 6960 |
 | 54 | 가까워졌 | gakkawojyeot | — | 21612 |
 | 55 | 가까웠 | gakkawot | — | 11978 |
-| 56 | 가까이 | gakkai | — | 1881 |
+| 56 | 가까이 | gakkai | dekat | 1881 |
 | 57 | 가깝 | gakkap | — | 3231 |
 | 58 | 가꾸 | gakku | — | 12740 |
 | 59 | 가끔 | gakkeum | — | 1108 |
 | 60 | 가나 | gana | — | 18306 |
 | 61 | 가나안 | ganaan | — | 19589 |
-| 62 | 가난 | ganan | — | 3461 |
+| 62 | 가난 | ganan | kemiskinan | 3461 |
 | 63 | 가네 | gane | — | 13303 |
 | 64 | 가넷 | ganet | — | 19590 |
 | 65 | 가느다란 | ganeudaran | — | 26459 |
@@ -83,7 +83,7 @@
 | 70 | 가다듬 | gadadeum | — | 18559 |
 | 71 | 가닥 | gadak | — | 12916 |
 | 72 | 가담 | gadam | — | 9395 |
-| 73 | 가도 | gado | — | 5569 |
+| 73 | 가도 | gado | jalan raya | 5569 |
 | 74 | 가독 | gadok | — | 19591 |
 | 75 | 가동 | gadong | — | 3778 |
 | 76 | 가두 | gadu | — | 8974 |
@@ -149,7 +149,7 @@
 | 136 | 가모 | gamo | — | 24047 |
 | 137 | 가문 | gamun | — | 3398 |
 | 138 | 가뭄 | gamum | — | 11434 |
-| 139 | 가미 | gami | — | 9523 |
+| 139 | 가미 | gami | penambahan | 9523 |
 | 140 | 가발 | gabal | — | 10914 |
 | 141 | 가방 | gabang | — | 2190 |
 | 142 | 가벼운 | gabyeoun | — | 5029 |
@@ -167,7 +167,7 @@
 | 154 | 가상 | gasang | — | 2949 |
 | 155 | 가상현실 | gasanghyeonsil | — | 22499 |
 | 156 | 가석방 | gaseokbang | — | 18307 |
-| 157 | 가설 | gaseol | — | 7190 |
+| 157 | 가설 | gaseol | hipotesis | 7190 |
 | 158 | 가성 | gaseong | — | 14125 |
 | 159 | 가세 | gase | — | 8843 |
 | 160 | 가셔서 | gasyeoseo | — | 15256 |
@@ -176,13 +176,13 @@
 | 163 | 가소 | gaso | — | 17818 |
 | 164 | 가속 | gasok | — | 5472 |
 | 165 | 가속기 | gasokgi | — | 21895 |
-| 166 | 가솔린 | gasolrin | — | 8578 |
-| 167 | 가수 | gasu | — | 1051 |
-| 168 | 가스 | gaseu | — | 1985 |
+| 166 | 가솔린 | gasolrin | bensin | 8578 |
+| 167 | 가수 | gasu | penyanyi | 1051 |
+| 168 | 가스 | gaseu | gas | 1985 |
 | 169 | 가슴 | gaseum | payudara | 944 |
 | 170 | 가슴살 | gaseumsal | — | 20997 |
 | 171 | 가습기 | gaseupgi | — | 20404 |
-| 172 | 가시 | gasi | — | 3524 |
+| 172 | 가시 | gasi | duri | 3524 |
 | 173 | 가식 | gasik | — | 15712 |
 | 174 | 가신 | gasin | — | 7532 |
 | 175 | 가실 | gasil | — | 8579 |
@@ -204,16 +204,16 @@
 | 191 | 가우 | gau | — | 23716 |
 | 192 | 가운 | gaun | — | 10736 |
 | 193 | 가운데 | gaunde | — | 831 |
-| 194 | 가위 | gawi | — | 8443 |
+| 194 | 가위 | gawi | gunting | 8443 |
 | 195 | 가위바위보 | gawibawibo | — | 24049 |
-| 196 | 가을 | gaeul | — | 1882 |
+| 196 | 가을 | gaeul | musim gugur | 1882 |
 | 197 | 가의 | gaui | — | 24695 |
 | 198 | 가이 | gai | — | 13119 |
 | 199 | 가이드 | gaideu | — | 5111 |
 | 200 | 가이드라인 | gaideurain | — | 18561 |
 | 201 | 가이아 | gaia | — | 23717 |
 | 202 | 가인 | gain | — | 9396 |
-| 203 | 가입 | gaip | — | 1109 |
+| 203 | 가입 | gaip | akresi | 1109 |
 | 204 | 가입자 | gaipja | — | 14563 |
 | 205 | 가장 | gajang | — | 191 |
 | 206 | 가재 | gajae | — | 19025 |
@@ -246,7 +246,7 @@
 | 233 | 가졌 | gajyeot | — | 1659 |
 | 234 | 가족 | gajok | — | 357 |
 | 235 | 가주 | gaju | — | 14126 |
-| 236 | 가죽 | gajuk | — | 4707 |
+| 236 | 가죽 | gajuk | kulit | 4707 |
 | 237 | 가중 | gajung | — | 11613 |
 | 238 | 가즈 | gajeu | — | 20716 |
 | 239 | 가증 | gajeung | — | 22500 |
@@ -264,10 +264,10 @@
 | 251 | 가책 | gachaek | — | 25383 |
 | 252 | 가처분 | gacheobun | — | 24349 |
 | 253 | 가천 | gacheon | — | 26463 |
-| 254 | 가축 | gachuk | — | 6720 |
+| 254 | 가축 | gachuk | saham | 6720 |
 | 255 | 가출 | gachul | — | 11269 |
 | 256 | 가치 | gachi | — | 984 |
-| 257 | 가치관 | gachigwan | — | 8705 |
+| 257 | 가치관 | gachigwan | sistem nilai | 8705 |
 | 258 | 가칭 | gaching | — | 15478 |
 | 259 | 가타 | gata | — | 14779 |
 | 260 | 가택 | gataek | — | 22810 |
@@ -284,20 +284,20 @@
 | 271 | 가한 | gahan | — | 20405 |
 | 272 | 가할 | gahal | — | 18562 |
 | 273 | 가해 | gahae | — | 7647 |
-| 274 | 가해자 | gahaeja | — | 5947 |
+| 274 | 가해자 | gahaeja | pelaku | 5947 |
 | 275 | 가했 | gahaet | — | 15029 |
 | 276 | 가호 | gaho | — | 18310 |
 | 277 | 가혹 | gahok | — | 8043 |
 | 278 | 가희 | gahui | — | 25037 |
 | 279 | 가히 | gahi | — | 19594 |
 | 280 | 각 | gak | — | 486 |
-| 281 | 각각 | gakgak | — | 962 |
+| 281 | 각각 | gakgak | sama | 962 |
 | 282 | 각계 | gakgye | — | 20135 |
 | 283 | 각광 | gakgwang | — | 16611 |
 | 284 | 각국 | gakguk | — | 4630 |
 | 285 | 각급 | gakgeup | — | 23427 |
 | 286 | 각기 | gakgi | — | 6721 |
-| 287 | 각도 | gakdo | — | 4869 |
+| 287 | 각도 | gakdo | sudut | 4869 |
 | 288 | 각료 | gakryo | — | 20136 |
 | 289 | 각막 | gakmak | — | 17356 |
 | 290 | 각별 | gakbyeol | — | 15922 |
@@ -313,7 +313,7 @@
 | 300 | 각주 | gakju | — | 13120 |
 | 301 | 각지 | gakji | — | 7533 |
 | 302 | 각질 | gakjil | — | 20137 |
-| 303 | 각하 | gakha | — | 9825 |
+| 303 | 각하 | gakha | perdana menteri | 9825 |
 | 304 | 간 | gan | hati | 214 |
 | 305 | 간간히 | ganganhi | — | 16384 |
 | 306 | 간격 | gangyeok | — | 4942 |
@@ -332,7 +332,7 @@
 | 319 | 간략 | ganryak | — | 10275 |
 | 320 | 간밤 | ganbam | — | 22811 |
 | 321 | 간병인 | ganbyeongin | — | 25385 |
-| 322 | 간부 | ganbu | — | 4794 |
+| 322 | 간부 | ganbu | pezina | 4794 |
 | 323 | 간사 | gansa | — | 9687 |
 | 324 | 간사이 | gansai | — | 15479 |
 | 325 | 간선 | ganseon | — | 21616 |
@@ -355,12 +355,12 @@
 | 342 | 간지러워 | ganjireowo | — | 24351 |
 | 343 | 간직 | ganjik | — | 5386 |
 | 344 | 간질 | ganjil | — | 12183 |
-| 345 | 간첩 | gancheop | — | 8706 |
+| 345 | 간첩 | gancheop | mata-mata | 8706 |
 | 346 | 간청 | gancheong | — | 15258 |
 | 347 | 간토 | ganto | — | 10126 |
 | 348 | 간통 | gantong | — | 17605 |
 | 349 | 간파 | ganpa | — | 15923 |
-| 350 | 간판 | ganpan | — | 7781 |
+| 350 | 간판 | ganpan | baliho | 7781 |
 | 351 | 간편 | ganpyeon | — | 10571 |
 | 352 | 간행 | ganhaeng | — | 16864 |
 | 353 | 간행물 | ganhaengmul | — | 16865 |
@@ -414,7 +414,7 @@
 | 401 | 갈치 | galchi | — | 20999 |
 | 402 | 갈피 | galpi | — | 21897 |
 | 403 | 갉아먹 | galgameok | — | 22174 |
-| 404 | 감 | gam | — | 699 |
+| 404 | 감 | gam | kesemek | 699 |
 | 405 | 감각 | gamgak | — | 2950 |
 | 406 | 감겨 | gamgyeo | — | 22501 |
 | 407 | 감격 | gamgyeok | — | 9975 |
@@ -456,16 +456,16 @@
 | 443 | 감싼 | gamssan | — | 24353 |
 | 444 | 감안 | gaman | — | 7534 |
 | 445 | 감압 | gamap | — | 23721 |
-| 446 | 감염 | gamyeom | — | 1986 |
+| 446 | 감염 | gamyeom | infeksi | 1986 |
 | 447 | 감염병 | gamyeombyeong | — | 15030 |
 | 448 | 감염자 | gamyeomja | — | 14369 |
 | 449 | 감옥 | gamok | — | 3834 |
 | 450 | 감응 | gameung | — | 21313 |
-| 451 | 감자 | gamja | — | 3835 |
+| 451 | 감자 | gamja | kentang | 3835 |
 | 452 | 감자튀김 | gamjatwigim | — | 15031 |
 | 453 | 감전 | gamjeon | — | 22813 |
 | 454 | 감점 | gamjeom | — | 21898 |
-| 455 | 감정 | gamjeong | — | 1010 |
+| 455 | 감정 | gamjeong | emosi | 1010 |
 | 456 | 감지 | gamji | — | 3976 |
 | 457 | 감지기 | gamjigi | — | 21001 |
 | 458 | 감찰 | gamchal | — | 8303 |
@@ -490,7 +490,7 @@
 | 477 | 갑부 | gapbu | — | 20408 |
 | 478 | 갑상선 | gapsangseon | — | 18311 |
 | 479 | 갑시다 | gapsida | — | 6834 |
-| 480 | 갑옷 | gabot | — | 8846 |
+| 480 | 갑옷 | gabot | zirah | 8846 |
 | 481 | 갑자기 | gapjagi | — | 1052 |
 | 482 | 갑작 | gapjak | — | 8847 |
 | 483 | 갑작스러운 | gapjakseureoun | — | 19027 |
@@ -543,9 +543,9 @@
 | 530 | 강변 | gangbyeon | — | 7783 |
 | 531 | 강북 | gangbuk | — | 7927 |
 | 532 | 강북구 | gangbukgu | — | 11615 |
-| 533 | 강사 | gangsa | — | 3903 |
+| 533 | 강사 | gangsa | dosen | 3903 |
 | 534 | 강산 | gangsan | — | 16613 |
-| 535 | 강서 | gangseo | — | 7419 |
+| 535 | 강서 | gangseo | jiangxi | 7419 |
 | 536 | 강서구 | gangseogu | — | 6612 |
 | 537 | 강성 | gangseong | — | 13307 |
 | 538 | 강세 | gangse | — | 12358 |
@@ -558,13 +558,13 @@
 | 545 | 강약 | gangyak | — | 24356 |
 | 546 | 강연 | gangyeon | — | 5290 |
 | 547 | 강연회 | gangyeonhoe | — | 15480 |
-| 548 | 강요 | gangyo | — | 3282 |
+| 548 | 강요 | gangyo | pemerasan | 3282 |
 | 549 | 강우 | gangu | — | 14568 |
 | 550 | 강우량 | ganguryang | — | 21002 |
 | 551 | 강원 | gangwon | — | 3599 |
 | 552 | 강원도 | gangwondo | — | 3399 |
 | 553 | 강원랜드 | gangwonraendeu | — | 7784 |
-| 554 | 강의 | gangui | — | 2105 |
+| 554 | 강의 | gangui | kuliah | 2105 |
 | 555 | 강의실 | ganguisil | — | 12359 |
 | 556 | 강인 | gangin | — | 8304 |
 | 557 | 강자 | gangja | — | 9101 |
@@ -574,13 +574,13 @@
 | 561 | 강점기 | gangjeomgi | — | 8158 |
 | 562 | 강정 | gangjeong | — | 15716 |
 | 563 | 강정호 | gangjeongho | — | 18312 |
-| 564 | 강제 | gangje | — | 1718 |
-| 565 | 강조 | gangjo | — | 2222 |
+| 564 | 강제 | gangje | paksaan | 1718 |
+| 565 | 강조 | gangjo | stres | 2222 |
 | 566 | 강좌 | gangjwa | — | 6962 |
 | 567 | 강직 | gangjik | — | 25041 |
 | 568 | 강진 | gangjin | — | 8582 |
 | 569 | 강진군 | gangjingun | — | 25749 |
-| 570 | 강철 | gangcheol | — | 4944 |
+| 570 | 강철 | gangcheol | baja | 4944 |
 | 571 | 강추 | gangchu | — | 12185 |
 | 572 | 강타 | gangta | — | 10276 |
 | 573 | 강탈 | gangtal | — | 11272 |
@@ -619,9 +619,9 @@
 | 606 | 개개 | gaegae | — | 19596 |
 | 607 | 개개인 | gaegaein | — | 12360 |
 | 608 | 개고기 | gaegogi | — | 24052 |
-| 609 | 개관 | gaegwan | — | 7649 |
+| 609 | 개관 | gaegwan | survei | 7649 |
 | 610 | 개교 | gaegyo | — | 12742 |
-| 611 | 개구리 | gaeguri | — | 6613 |
+| 611 | 개구리 | gaeguri | kodok | 6613 |
 | 612 | 개구쟁이 | gaegujaengi | — | 24700 |
 | 613 | 개국 | gaeguk | — | 2951 |
 | 614 | 개그 | gaegeu | — | 6614 |
@@ -631,7 +631,7 @@
 | 618 | 개기 | gaegi | — | 12186 |
 | 619 | 개나리 | gaenari | — | 22178 |
 | 620 | 개년 | gaenyeon | — | 11982 |
-| 621 | 개념 | gaenyeom | — | 1110 |
+| 621 | 개념 | gaenyeom | konsep | 1110 |
 | 622 | 개당 | gaedang | — | 23118 |
 | 623 | 개똥 | gaettong | — | 18065 |
 | 624 | 개량 | gaeryang | — | 8583 |
@@ -641,7 +641,7 @@
 | 628 | 개막식 | gaemaksik | — | 9977 |
 | 629 | 개막전 | gaemakjeon | — | 10919 |
 | 630 | 개명 | gaemyeong | — | 11436 |
-| 631 | 개미 | gaemi | — | 6723 |
+| 631 | 개미 | gaemi | semut | 6723 |
 | 632 | 개발 | gaebal | — | 432 |
 | 633 | 개발자 | gaebalja | — | 4945 |
 | 634 | 개방 | gaebang | — | 3525 |
@@ -660,7 +660,7 @@
 | 647 | 개수 | gaesu | — | 7299 |
 | 648 | 개시 | gaesi | — | 3781 |
 | 649 | 개신 | gaesin | — | 16159 |
-| 650 | 개신교 | gaesingyo | — | 9249 |
+| 650 | 개신교 | gaesingyo | protestantisme | 9249 |
 | 651 | 개업 | gaeeop | — | 11983 |
 | 652 | 개연 | gaeyeon | — | 16160 |
 | 653 | 개요 | gaeyo | — | 6213 |
@@ -669,7 +669,7 @@
 | 656 | 개원 | gaewon | — | 9398 |
 | 657 | 개월 | gaewol | — | 924 |
 | 658 | 개의 | gaeui | — | 15260 |
-| 659 | 개인 | gaein | — | 535 |
+| 659 | 개인 | gaein | orang | 535 |
 | 660 | 개인기 | gaeingi | — | 24053 |
 | 661 | 개인사 | gaeinsa | — | 25042 |
 | 662 | 개인전 | gaeinjeon | — | 8045 |
@@ -681,7 +681,7 @@
 | 668 | 개정 | gaejeong | — | 2069 |
 | 669 | 개정안 | gaejeongan | — | 8159 |
 | 670 | 개정판 | gaejeongpan | — | 19319 |
-| 671 | 개조 | gaejo | — | 5670 |
+| 671 | 개조 | gaejo | renovasi | 5670 |
 | 672 | 개종 | gaejong | — | 7785 |
 | 673 | 개진 | gaejin | — | 23119 |
 | 674 | 개척 | gaecheok | — | 5776 |
@@ -713,17 +713,17 @@
 | 700 | 객석 | gaekseok | — | 16161 |
 | 701 | 객실 | gaeksil | — | 9103 |
 | 702 | 객원 | gaegwon | — | 19597 |
-| 703 | 객체 | gaekche | — | 6835 |
+| 703 | 객체 | gaekche | objek | 6835 |
 | 704 | 갠 | gaen | — | 17821 |
 | 705 | 갤 | gael | — | 5291 |
 | 706 | 갤러거 | gaelreogeo | — | 19598 |
-| 707 | 갤러리 | gaelreori | — | 2406 |
+| 707 | 갤러리 | gaelreori | galeri | 2406 |
 | 708 | 갤럭시 | gaelreoksi | — | 2786 |
 | 709 | 갤런 | gaelreon | — | 24703 |
 | 710 | 갭 | gaep | — | 11273 |
 | 711 | 갯 | gaet | — | 12743 |
 | 712 | 갯벌 | gaetbeol | — | 18066 |
-| 713 | 갱 | gaeng | — | 6615 |
+| 713 | 갱 | gaeng | lombong | 6615 |
 | 714 | 갱년기 | gaengnyeongi | — | 23723 |
 | 715 | 갱단 | gaengdan | — | 26094 |
 | 716 | 갱스터 | gaengseuteo | — | 21316 |
@@ -755,8 +755,8 @@
 | 742 | 거든요 | geodeunyo | — | 1336 |
 | 743 | 거들 | geodeul | — | 15261 |
 | 744 | 거듭 | geodeup | — | 4547 |
-| 745 | 거래 | georae | — | 1179 |
-| 746 | 거래소 | georaeso | — | 5778 |
+| 745 | 거래 | georae | perdagangan | 1179 |
+| 746 | 거래소 | georaeso | bursa | 5778 |
 | 747 | 거래처 | georaecheo | — | 20415 |
 | 748 | 거려 | georyeo | — | 8445 |
 | 749 | 거렸 | georyeot | — | 19860 |
@@ -780,7 +780,7 @@
 | 767 | 거북 | geobuk | — | 7194 |
 | 768 | 거북이 | geobugi | — | 13121 |
 | 769 | 거사 | geosa | — | 19322 |
-| 770 | 거세 | geose | — | 7650 |
+| 770 | 거세 | geose | pengebirian | 7650 |
 | 771 | 거센 | geosen | — | 17822 |
 | 772 | 거스 | geoseu | — | 10277 |
 | 773 | 거스르 | geoseureu | — | 18067 |
@@ -788,19 +788,19 @@
 | 775 | 거슬리 | geoseulri | — | 12744 |
 | 776 | 거시 | geosi | — | 10574 |
 | 777 | 거시기 | geosigi | — | 13925 |
-| 778 | 거실 | geosil | — | 5474 |
+| 778 | 거실 | geosil | ruang keluarga | 5474 |
 | 779 | 거액 | geoaek | — | 11275 |
 | 780 | 거야 | geoya | — | 13122 |
 | 781 | 거역 | geoyeok | — | 19323 |
 | 782 | 거예요 | geoyeyo | — | 26820 |
 | 783 | 거요 | geoyo | — | 18314 |
-| 784 | 거울 | geoul | — | 2952 |
+| 784 | 거울 | geoul | cermin | 2952 |
 | 785 | 거위 | geowi | — | 16616 |
 | 786 | 거유 | geoyu | — | 26095 |
 | 787 | 거의 | geoui | — | 488 |
 | 788 | 거인 | geoin | — | 3904 |
 | 789 | 거장 | geojang | — | 14370 |
-| 790 | 거절 | geojeol | — | 2267 |
+| 790 | 거절 | geojeol | penolakan | 2267 |
 | 791 | 거점 | geojeom | — | 5877 |
 | 792 | 거제 | geoje | — | 6405 |
 | 793 | 거제시 | geojesi | — | 15720 |
@@ -808,9 +808,9 @@
 | 795 | 거주자 | geojuja | — | 7420 |
 | 796 | 거주지 | geojuji | — | 9525 |
 | 797 | 거즈 | geojeu | — | 23121 |
-| 798 | 거지 | geoji | — | 4320 |
+| 798 | 거지 | geoji | pengemis | 4320 |
 | 799 | 거진 | geojin | — | 25043 |
-| 800 | 거짓 | geojit | — | 3075 |
+| 800 | 거짓 | geojit | salah | 3075 |
 | 801 | 거짓말 | geojitmal | — | 1559 |
 | 802 | 거참 | geocham | — | 21902 |
 | 803 | 거창 | geochang | — | 8161 |
@@ -829,12 +829,12 @@
 | 816 | 거품 | geopum | — | 6123 |
 | 817 | 거하 | geoha | — | 13309 |
 | 818 | 거행 | geohaeng | — | 11985 |
-| 819 | 걱정 | geokjeong | — | 645 |
+| 819 | 걱정 | geokjeong | kekhawatiran | 645 |
 | 820 | 걱정하지마 | geokjeonghajima | — | 24057 |
 | 821 | 건 | geon | — | 123 |
 | 822 | 건가 | geonga | — | 1150 |
 | 823 | 건가요 | geongayo | — | 2454 |
-| 824 | 건강 | geongang | — | 945 |
+| 824 | 건강 | geongang | kesehatan | 945 |
 | 825 | 건과 | geongwa | — | 23432 |
 | 826 | 건국 | geonguk | — | 6616 |
 | 827 | 건국대 | geongukdae | — | 10920 |
@@ -878,13 +878,13 @@
 | 865 | 건전지 | geonjeonji | — | 18318 |
 | 866 | 건져 | geonjyeo | — | 18568 |
 | 867 | 건졌 | geonjyeot | — | 25754 |
-| 868 | 건조 | geonjo | — | 3124 |
+| 868 | 건조 | geonjo | desikasi | 3124 |
 | 869 | 건조기 | geonjogi | — | 16618 |
 | 870 | 건지 | geonji | — | 1337 |
 | 871 | 건진 | geonjin | — | 15484 |
 | 872 | 건초 | geoncho | — | 23434 |
 | 873 | 건축 | geonchuk | — | 1806 |
-| 874 | 건축가 | geonchukga | — | 7421 |
+| 874 | 건축가 | geonchukga | arsitek | 7421 |
 | 875 | 건축물 | geonchukmul | — | 4708 |
 | 876 | 건축사 | geonchuksa | — | 20143 |
 | 877 | 건축학 | geonchukhak | — | 19324 |
@@ -928,7 +928,7 @@
 | 915 | 걸으며 | georeumyeo | — | 24704 |
 | 916 | 걸으면 | georeumyeon | — | 18811 |
 | 917 | 걸으면서 | georeumyeonseo | — | 20719 |
-| 918 | 걸음 | georeum | — | 4394 |
+| 918 | 걸음 | georeum | langkah | 4394 |
 | 919 | 걸음걸이 | georeumgeori | — | 23124 |
 | 920 | 걸음마 | georeumma | — | 24359 |
 | 921 | 걸이 | geori | — | 18320 |
@@ -939,7 +939,7 @@
 | 926 | 걸치 | geolchi | — | 10433 |
 | 927 | 걸친 | geolchin | — | 6214 |
 | 928 | 걸프 | geolpeu | — | 20720 |
-| 929 | 검 | geom | — | 1053 |
+| 929 | 검 | geom | pedang | 1053 |
 | 930 | 검거 | geomgeo | — | 8709 |
 | 931 | 검단 | geomdan | — | 17611 |
 | 932 | 검도 | geomdo | — | 20721 |
@@ -954,8 +954,8 @@
 | 941 | 검수 | geomsu | — | 19325 |
 | 942 | 검술 | geomsul | — | 18812 |
 | 943 | 검역 | geomyeok | — | 19326 |
-| 944 | 검열 | geomyeol | — | 8585 |
-| 945 | 검은색 | geomeunsaek | — | 6215 |
+| 944 | 검열 | geomyeol | penyensoran | 8585 |
+| 945 | 검은색 | geomeunsaek | hitam | 6215 |
 | 946 | 검정 | geomjeong | hitam | 4238 |
 | 947 | 검정고시 | geomjeonggosi | — | 18069 |
 | 948 | 검증 | geomjeung | — | 1916 |
@@ -965,7 +965,7 @@
 | 952 | 검찰청 | geomchalcheong | — | 9526 |
 | 953 | 검출 | geomchul | — | 8980 |
 | 954 | 검토 | geomto | — | 3125 |
-| 955 | 겁 | geop | — | 2953 |
+| 955 | 겁 | geop | takut | 2953 |
 | 956 | 겁나 | geopna | — | 4709 |
 | 957 | 겁내 | geopnae | — | 16162 |
 | 958 | 겁니까 | geopnikka | — | 5475 |
@@ -991,7 +991,7 @@
 | 978 | 게스트 | geseuteu | — | 3601 |
 | 979 | 게시 | gesi | — | 4395 |
 | 980 | 게시물 | gesimul | — | 11437 |
-| 981 | 게시판 | gesipan | — | 5031 |
+| 981 | 게시판 | gesipan | papan pengumuman | 5031 |
 | 982 | 게양 | geyang | — | 22819 |
 | 983 | 게요 | geyo | — | 1429 |
 | 984 | 게으르 | geeureu | — | 18570 |
@@ -1007,7 +1007,7 @@
 | 994 | 게이트웨이 | geiteuwei | — | 21005 |
 | 995 | 게인 | gein | — | 24705 |
 | 996 | 게일 | geil | — | 16619 |
-| 997 | 게임 | geim | — | 138 |
+| 997 | 게임 | geim | permainan | 138 |
 | 998 | 게임기 | geimgi | — | 12548 |
 | 999 | 게임즈 | geimjeu | — | 10130 |
 | 1000 | 게자리 | gejari | — | 25044 |
@@ -1015,19 +1015,19 @@
 | 1002 | 게재 | gejae | — | 5878 |
 | 1003 | 겐 | gen | — | 4047 |
 | 1004 | 겐지 | genji | — | 7651 |
-| 1005 | 겔 | gel | — | 8162 |
+| 1005 | 겔 | gel | gel | 8162 |
 | 1006 | 겜 | gem | — | 8848 |
 | 1007 | 겟 | get | — | 3233 |
 | 1008 | 겠 | get | — | 62 |
 | 1009 | 겠죠 | getjyo | — | 21906 |
-| 1010 | 겨 | gyeo | — | 5672 |
+| 1010 | 겨 | gyeo | dedak | 5672 |
 | 1011 | 겨냥 | gyeonyang | — | 9692 |
 | 1012 | 겨누 | gyeonu | — | 18813 |
 | 1013 | 겨드랑 | gyeodeurang | — | 21907 |
 | 1014 | 겨드랑이 | gyeodeurangi | — | 25045 |
 | 1015 | 겨루 | gyeoru | — | 15485 |
-| 1016 | 겨우 | gyeou | — | 2787 |
-| 1017 | 겨울 | gyeoul | — | 1339 |
+| 1016 | 겨우 | gyeou | hanya | 2787 |
+| 1017 | 겨울 | gyeoul | musim dingin | 1339 |
 | 1018 | 겨울철 | gyeoulcheol | — | 15927 |
 | 1019 | 겨자 | gyeoja | — | 22182 |
 | 1020 | 격 | gyeok | — | 3526 |
@@ -1107,19 +1107,19 @@
 | 1094 | 결전 | gyeoljeon | — | 18070 |
 | 1095 | 결절 | gyeoljeol | — | 18814 |
 | 1096 | 결점 | gyeoljeom | — | 11438 |
-| 1097 | 결정 | gyeoljeong | — | 380 |
+| 1097 | 결정 | gyeoljeong | keputusan | 380 |
 | 1098 | 결정체 | gyeoljeongche | — | 21008 |
 | 1099 | 결제 | gyeolje | — | 2707 |
 | 1100 | 결집 | gyeoljip | — | 14784 |
 | 1101 | 결코 | gyeolko | — | 3007 |
 | 1102 | 결탁 | gyeoltak | — | 22185 |
 | 1103 | 결투 | gyeoltu | — | 13311 |
-| 1104 | 결핍 | gyeolpip | — | 9107 |
-| 1105 | 결함 | gyeolham | — | 5389 |
+| 1104 | 결핍 | gyeolpip | kekurangan | 9107 |
+| 1105 | 결함 | gyeolham | cacat | 5389 |
 | 1106 | 결합 | gyeolhap | — | 2223 |
 | 1107 | 결핵 | gyeolhaek | — | 10131 |
 | 1108 | 결혼 | gyeolhon | — | 557 |
-| 1109 | 결혼식 | gyeolhonsik | — | 3905 |
+| 1109 | 결혼식 | gyeolhonsik | pernikahan | 3905 |
 | 1110 | 결혼식장 | gyeolhonsikjang | — | 20417 |
 | 1111 | 겸 | gyeom | — | 1087 |
 | 1112 | 겸비 | gyeombi | — | 15928 |
@@ -1141,7 +1141,7 @@
 | 1128 | 경계선 | gyeonggyeseon | — | 9828 |
 | 1129 | 경고 | gyeonggo | — | 2455 |
 | 1130 | 경과 | gyeonggwa | — | 5673 |
-| 1131 | 경관 | gyeonggwan | — | 3978 |
+| 1131 | 경관 | gyeonggwan | lanskap | 3978 |
 | 1132 | 경구 | gyeonggu | — | 17612 |
 | 1133 | 경기 | gyeonggi | — | 381 |
 | 1134 | 경기도 | gyeonggido | — | 1395 |
@@ -1155,16 +1155,16 @@
 | 1142 | 경동 | gyeongdong | — | 23127 |
 | 1143 | 경락 | gyeongrak | — | 26471 |
 | 1144 | 경량 | gyeongryang | — | 12922 |
-| 1145 | 경력 | gyeongryeok | — | 2151 |
+| 1145 | 경력 | gyeongryeok | karier | 2151 |
 | 1146 | 경련 | gyeongryeon | — | 14131 |
 | 1147 | 경례 | gyeongrye | — | 20144 |
-| 1148 | 경로 | gyeongro | — | 2708 |
+| 1148 | 경로 | gyeongro | rute | 2708 |
 | 1149 | 경로당 | gyeongrodang | — | 25758 |
 | 1150 | 경륜 | gyeongryun | — | 11279 |
 | 1151 | 경리 | gyeongri | — | 11439 |
 | 1152 | 경마 | gyeongma | — | 2749 |
 | 1153 | 경마장 | gyeongmajang | — | 12748 |
-| 1154 | 경매 | gyeongmae | — | 6725 |
+| 1154 | 경매 | gyeongmae | lelang | 6725 |
 | 1155 | 경멸 | gyeongmyeol | — | 10132 |
 | 1156 | 경미 | gyeongmi | — | 13508 |
 | 1157 | 경민 | gyeongmin | — | 20145 |
@@ -1196,7 +1196,7 @@
 | 1183 | 경악 | gyeongak | — | 12364 |
 | 1184 | 경연 | gyeongyeon | — | 6309 |
 | 1185 | 경영 | gyeongyeong | — | 1581 |
-| 1186 | 경영자 | gyeongyeongja | — | 7195 |
+| 1186 | 경영자 | gyeongyeongja | manajer | 7195 |
 | 1187 | 경영진 | gyeongyeongjin | — | 12749 |
 | 1188 | 경영학 | gyeongyeonghak | — | 7196 |
 | 1189 | 경외 | gyeongoe | — | 24363 |
@@ -1219,7 +1219,7 @@
 | 1206 | 경전 | gyeongjeon | — | 11106 |
 | 1207 | 경전철 | gyeongjeoncheol | — | 26473 |
 | 1208 | 경정 | gyeongjeong | — | 11281 |
-| 1209 | 경제 | gyeongje | — | 489 |
+| 1209 | 경제 | gyeongje | ekonomi | 489 |
 | 1210 | 경제력 | gyeongjeryeok | — | 14785 |
 | 1211 | 경제자유구역 | gyeongjejayuguyeok | — | 26100 |
 | 1212 | 경제학 | gyeongjehak | — | 6127 |
@@ -1232,24 +1232,24 @@
 | 1219 | 경직 | gyeongjik | — | 12923 |
 | 1220 | 경진 | gyeongjin | — | 17613 |
 | 1221 | 경질 | gyeongjil | — | 14371 |
-| 1222 | 경찰 | gyeongchal | — | 653 |
-| 1223 | 경찰관 | gyeongchalgwan | — | 5390 |
+| 1222 | 경찰 | gyeongchal | polisi | 653 |
+| 1223 | 경찰관 | gyeongchalgwan | polisi | 5390 |
 | 1224 | 경찰국 | gyeongchalguk | — | 19865 |
 | 1225 | 경찰대 | gyeongchaldae | — | 24365 |
-| 1226 | 경찰서 | gyeongchalseo | — | 3076 |
+| 1226 | 경찰서 | gyeongchalseo | kantor polisi | 3076 |
 | 1227 | 경찰차 | gyeongchalcha | — | 15929 |
 | 1228 | 경찰청 | gyeongchalcheong | — | 4947 |
 | 1229 | 경청 | gyeongcheong | — | 16388 |
 | 1230 | 경추 | gyeongchu | — | 23128 |
 | 1231 | 경축 | gyeongchuk | — | 17363 |
-| 1232 | 경치 | gyeongchi | — | 8586 |
+| 1232 | 경치 | gyeongchi | pemandangan | 8586 |
 | 1233 | 경쾌 | gyeongkwae | — | 13723 |
 | 1234 | 경품 | gyeongpum | — | 11616 |
 | 1235 | 경학 | gyeonghak | — | 21908 |
 | 1236 | 경합 | gyeonghap | — | 15930 |
-| 1237 | 경향 | gyeonghyang | — | 2834 |
+| 1237 | 경향 | gyeonghyang | kecenderungan | 2834 |
 | 1238 | 경향신문 | gyeonghyangsinmun | — | 9693 |
-| 1239 | 경험 | gyeongheom | — | 1181 |
+| 1239 | 경험 | gyeongheom | pengalaman | 1181 |
 | 1240 | 경험담 | gyeongheomdam | — | 19032 |
 | 1241 | 경험자 | gyeongheomja | — | 24061 |
 | 1242 | 경험치 | gyeongheomchi | — | 20724 |
@@ -1265,14 +1265,14 @@
 | 1252 | 곁에 | gyeote | — | 26823 |
 | 1253 | 계 | gye | — | 358 |
 | 1254 | 계간 | gyegan | — | 24062 |
-| 1255 | 계곡 | gyegok | — | 4321 |
-| 1256 | 계급 | gyegeup | — | 4048 |
-| 1257 | 계기 | gyegi | — | 1950 |
+| 1255 | 계곡 | gyegok | lembah | 4321 |
+| 1256 | 계급 | gyegeup | kelas | 4048 |
+| 1257 | 계기 | gyegi | instrumen | 1950 |
 | 1258 | 계기판 | gyegipan | — | 23728 |
-| 1259 | 계단 | gyedan | — | 3172 |
+| 1259 | 계단 | gyedan | tangga | 3172 |
 | 1260 | 계도 | gyedo | — | 21626 |
 | 1261 | 계동 | gyedong | — | 23129 |
-| 1262 | 계란 | gyeran | — | 4550 |
+| 1262 | 계란 | gyeran | telur | 4550 |
 | 1263 | 계략 | gyeryak | — | 14786 |
 | 1264 | 계량 | gyeryang | — | 16620 |
 | 1265 | 계로 | gyero | — | 26474 |
@@ -1293,11 +1293,11 @@
 | 1280 | 계셔 | gyesyeo | — | 12550 |
 | 1281 | 계셔서 | gyesyeoseo | — | 16389 |
 | 1282 | 계셨 | gyesyeot | — | 5196 |
-| 1283 | 계속 | gyesok | — | 300 |
+| 1283 | 계속 | gyesok | masih | 300 |
 | 1284 | 계수 | gyesu | — | 8166 |
-| 1285 | 계승 | gyeseung | — | 6619 |
+| 1285 | 계승 | gyeseung | faktorial | 6619 |
 | 1286 | 계승자 | gyeseungja | — | 23130 |
-| 1287 | 계시 | gyesi | — | 1396 |
+| 1287 | 계시 | gyesi | wahyu | 1396 |
 | 1288 | 계시록 | gyesirok | — | 12750 |
 | 1289 | 계신 | gyesin | — | 2224 |
 | 1290 | 계신가 | gyesinga | — | 23729 |
@@ -1307,7 +1307,7 @@
 | 1294 | 계실 | gyesil | — | 5949 |
 | 1295 | 계십니까 | gyesipnikka | — | 15487 |
 | 1296 | 계십니다 | gyesipnida | — | 7538 |
-| 1297 | 계약 | gyeyak | — | 869 |
+| 1297 | 계약 | gyeyak | kontrak | 869 |
 | 1298 | 계약금 | gyeyakgeum | — | 13314 |
 | 1299 | 계약서 | gyeyakseo | — | 6727 |
 | 1300 | 계약자 | gyeyakja | — | 15931 |
@@ -1316,18 +1316,18 @@
 | 1303 | 계양구 | gyeyanggu | — | 18571 |
 | 1304 | 계엄 | gyeeom | — | 19330 |
 | 1305 | 계엄령 | gyeeomryeong | — | 16165 |
-| 1306 | 계열 | gyeyeol | — | 3077 |
+| 1306 | 계열 | gyeyeol | seri | 3077 |
 | 1307 | 계열사 | gyeyeolsa | — | 6528 |
 | 1308 | 계원 | gyewon | — | 25047 |
 | 1309 | 계장 | gyejang | — | 14574 |
-| 1310 | 계절 | gyejeol | — | 4049 |
+| 1310 | 계절 | gyejeol | musim | 4049 |
 | 1311 | 계정 | gyejeong | — | 2561 |
 | 1312 | 계좌 | gyejwa | — | 2897 |
 | 1313 | 계주 | gyeju | — | 19605 |
 | 1314 | 계집 | gyejip | — | 25395 |
 | 1315 | 계측 | gyecheuk | — | 22186 |
 | 1316 | 계층 | gyecheung | — | 4174 |
-| 1317 | 계통 | gyetong | — | 8587 |
+| 1317 | 계통 | gyetong | sistem | 8587 |
 | 1318 | 계파 | gyepa | — | 13509 |
 | 1319 | 계피 | gyepi | — | 22822 |
 | 1320 | 계획 | gyehoek | — | 359 |
@@ -1362,7 +1362,7 @@
 | 1349 | 고뇌 | gonoe | — | 14133 |
 | 1350 | 고니 | goni | — | 17827 |
 | 1351 | 고단 | godan | — | 19035 |
-| 1352 | 고대 | godae | — | 2750 |
+| 1352 | 고대 | godae | antikuitas | 2750 |
 | 1353 | 고대사 | godaesa | — | 21323 |
 | 1354 | 고덕 | godeok | — | 23441 |
 | 1355 | 고도 | godo | — | 2899 |
@@ -1374,18 +1374,18 @@
 | 1361 | 고딕 | godik | — | 13927 |
 | 1362 | 고라 | gora | — | 20146 |
 | 1363 | 고랑 | gorang | — | 25760 |
-| 1364 | 고래 | gorae | — | 4871 |
+| 1364 | 고래 | gorae | ikan paus | 4871 |
 | 1365 | 고려 | goryeo | — | 925 |
 | 1366 | 고려대 | goryeodae | — | 6620 |
 | 1367 | 고려인 | goryeoin | — | 19868 |
 | 1368 | 고령 | goryeong | — | 6216 |
 | 1369 | 고령군 | goryeonggun | — | 25761 |
-| 1370 | 고로 | goro | — | 7425 |
+| 1370 | 고로 | goro | tanur tiup | 7425 |
 | 1371 | 고루 | goru | — | 16390 |
 | 1372 | 고르 | goreu | — | 3173 |
 | 1373 | 고른 | goreun | — | 7197 |
 | 1374 | 고름 | goreum | — | 22188 |
-| 1375 | 고리 | gori | — | 4551 |
+| 1375 | 고리 | gori | bakul | 4551 |
 | 1376 | 고릴라 | gorilra | — | 12366 |
 | 1377 | 고립 | gorip | — | 6408 |
 | 1378 | 고마 | goma | — | 8983 |
@@ -1393,7 +1393,7 @@
 | 1380 | 고마울 | gomaul | — | 25396 |
 | 1381 | 고마움 | gomaum | — | 13726 |
 | 1382 | 고마워 | gomawo | — | 985 |
-| 1383 | 고마워요 | gomawoyo | — | 1055 |
+| 1383 | 고마워요 | gomawoyo | terima kasih | 1055 |
 | 1384 | 고마웠 | gomawot | — | 6964 |
 | 1385 | 고막 | gomak | — | 21627 |
 | 1386 | 고만 | goman | — | 20725 |
@@ -1407,9 +1407,9 @@
 | 1394 | 고물 | gomul | — | 23133 |
 | 1395 | 고미 | gomi | — | 25049 |
 | 1396 | 고민 | gomin | — | 1112 |
-| 1397 | 고발 | gobal | — | 3783 |
+| 1397 | 고발 | gobal | penuduhan | 3783 |
 | 1398 | 고배 | gobae | — | 22824 |
-| 1399 | 고백 | gobaek | — | 3078 |
+| 1399 | 고백 | gobaek | pengakuan | 3078 |
 | 1400 | 고법 | gobeop | — | 21910 |
 | 1401 | 고베 | gobe | — | 4798 |
 | 1402 | 고부 | gobu | — | 18572 |
@@ -1434,10 +1434,10 @@
 | 1421 | 고소장 | gosojang | — | 24064 |
 | 1422 | 고속 | gosok | — | 4799 |
 | 1423 | 고속도 | gosokdo | — | 6728 |
-| 1424 | 고속도로 | gosokdoro | — | 7198 |
+| 1424 | 고속도로 | gosokdoro | jalan bebas hambatan terkendali | 7198 |
 | 1425 | 고속버스 | gosokbeoseu | — | 17108 |
 | 1426 | 고속철 | gosokcheol | — | 23442 |
-| 1427 | 고수 | gosu | — | 5033 |
+| 1427 | 고수 | gosu | ketumbar | 5033 |
 | 1428 | 고스 | goseu | — | 17109 |
 | 1429 | 고스란히 | goseuranhi | — | 15036 |
 | 1430 | 고스톱 | goseutop | — | 11284 |
@@ -1456,7 +1456,7 @@
 | 1443 | 고약 | goyak | — | 23732 |
 | 1444 | 고양 | goyang | — | 4635 |
 | 1445 | 고양시 | goyangsi | — | 8311 |
-| 1446 | 고양이 | goyangi | — | 1340 |
+| 1446 | 고양이 | goyangi | kucing | 1340 |
 | 1447 | 고어 | goeo | — | 14134 |
 | 1448 | 고여 | goyeo | — | 22190 |
 | 1449 | 고열 | goyeol | — | 15932 |
@@ -1480,7 +1480,7 @@
 | 1467 | 고인 | goin | — | 6529 |
 | 1468 | 고인돌 | goindol | — | 21012 |
 | 1469 | 고자 | goja | — | 1269 |
-| 1470 | 고작 | gojak | — | 4800 |
+| 1470 | 고작 | gojak | hanya | 4800 |
 | 1471 | 고장 | gojang | — | 3906 |
 | 1472 | 고장나 | gojangna | — | 15488 |
 | 1473 | 고장난 | gojangnan | — | 15489 |
@@ -1488,13 +1488,13 @@
 | 1475 | 고전 | gojeon | — | 3529 |
 | 1476 | 고정 | gojeong | — | 2152 |
 | 1477 | 고제 | goje | — | 13727 |
-| 1478 | 고조 | gojo | — | 7426 |
+| 1478 | 고조 | gojo | pasang naik | 7426 |
 | 1479 | 고조선 | gojoseon | — | 22511 |
 | 1480 | 고졸 | gojol | — | 22512 |
 | 1481 | 고종 | gojong | — | 11109 |
 | 1482 | 고주파 | gojupa | — | 23733 |
 | 1483 | 고증 | gojeung | — | 15490 |
-| 1484 | 고지 | goji | — | 4175 |
+| 1484 | 고지 | goji | dataran tinggi | 4175 |
 | 1485 | 고지서 | gojiseo | — | 21628 |
 | 1486 | 고질 | gojil | — | 20726 |
 | 1487 | 고질라 | gojilra | — | 23443 |
@@ -1539,7 +1539,7 @@
 | 1526 | 고환 | gohwan | — | 15491 |
 | 1527 | 고흐 | goheu | — | 13728 |
 | 1528 | 고흥 | goheung | — | 15264 |
-| 1529 | 곡 | gok | — | 646 |
+| 1529 | 곡 | gok | melodi | 646 |
 | 1530 | 곡면 | gokmyeon | — | 24368 |
 | 1531 | 곡물 | gokmul | — | 10437 |
 | 1532 | 곡선 | gokseon | — | 7300 |
@@ -1550,8 +1550,8 @@
 | 1537 | 곤경 | gongyeong | — | 17111 |
 | 1538 | 곤란 | gonran | — | 3401 |
 | 1539 | 곤잘레스 | gonjalreseu | — | 22827 |
-| 1540 | 곤충 | gonchung | — | 7428 |
-| 1541 | 곧 | got | — | 785 |
+| 1540 | 곤충 | gonchung | serangga | 7428 |
+| 1541 | 곧 | got | segera | 785 |
 | 1542 | 곧바로 | gotbaro | — | 4801 |
 | 1543 | 곧이어 | godieo | — | 22192 |
 | 1544 | 곧잘 | gotjal | — | 20147 |
@@ -1570,35 +1570,35 @@
 | 1557 | 골라서 | golraseo | — | 11991 |
 | 1558 | 골라야 | golraya | — | 20419 |
 | 1559 | 골랐 | golrat | — | 10279 |
-| 1560 | 골목 | golmok | — | 7199 |
+| 1560 | 골목 | golmok | gang | 7199 |
 | 1561 | 골목길 | golmokgil | — | 19037 |
 | 1562 | 골문 | golmun | — | 25762 |
-| 1563 | 골반 | golban | — | 7656 |
+| 1563 | 골반 | golban | tulang pinggang | 7656 |
 | 1564 | 골수 | golsu | — | 11287 |
 | 1565 | 골인 | gorin | — | 24065 |
 | 1566 | 골자 | golja | — | 17614 |
-| 1567 | 골절 | goljeol | — | 8712 |
+| 1567 | 골절 | goljeol | fraktur | 8712 |
 | 1568 | 골짜기 | goljjagi | — | 12367 |
 | 1569 | 골치 | golchi | — | 14789 |
 | 1570 | 골칫거리 | golchitgeori | — | 22193 |
 | 1571 | 골키퍼 | golkipeo | — | 11992 |
-| 1572 | 골프 | golpeu | — | 3838 |
+| 1572 | 골프 | golpeu | golf | 3838 |
 | 1573 | 골프장 | golpeujang | — | 12189 |
 | 1574 | 골프채 | golpeuchae | — | 24369 |
 | 1575 | 곪 | gom | — | 26101 |
-| 1576 | 곰 | gom | — | 3008 |
+| 1576 | 곰 | gom | beruang | 3008 |
 | 1577 | 곰돌이 | gomdori | — | 21324 |
 | 1578 | 곰팡 | gompang | — | 15936 |
 | 1579 | 곰팡이 | gompangi | — | 17112 |
 | 1580 | 곱 | gop | — | 4239 |
 | 1581 | 곱씹 | gopssip | — | 19870 |
 | 1582 | 곱창 | gopchang | — | 17366 |
-| 1583 | 곳 | got | — | 175 |
+| 1583 | 곳 | got | tempat | 175 |
 | 1584 | 곳곳 | gotgot | — | 5293 |
 | 1585 | 공 | gong | — | 722 |
-| 1586 | 공간 | gonggan | — | 786 |
+| 1586 | 공간 | gonggan | ruang | 786 |
 | 1587 | 공갈 | gonggal | — | 21013 |
-| 1588 | 공감 | gonggam | — | 2407 |
+| 1588 | 공감 | gonggam | empati | 2407 |
 | 1589 | 공감대 | gonggamdae | — | 19038 |
 | 1590 | 공개 | gonggae | — | 418 |
 | 1591 | 공격 | gonggyeok | — | 595 |
@@ -1616,37 +1616,37 @@
 | 1603 | 공교 | gonggyo | — | 18072 |
 | 1604 | 공교육 | gonggyoyuk | — | 23735 |
 | 1605 | 공구 | gonggu | — | 5294 |
-| 1606 | 공군 | gonggun | — | 5295 |
+| 1606 | 공군 | gonggun | angkatan udara | 5295 |
 | 1607 | 공군기지 | gonggungiji | — | 25764 |
 | 1608 | 공권력 | gonggwonryeok | — | 14375 |
 | 1609 | 공금 | gonggeum | — | 26476 |
-| 1610 | 공급 | gonggeup | — | 1919 |
+| 1610 | 공급 | gonggeup | penawaran | 1919 |
 | 1611 | 공급원 | gonggeubwon | — | 25765 |
 | 1612 | 공급자 | gonggeupja | — | 16392 |
 | 1613 | 공기 | gonggi | — | 1920 |
 | 1614 | 공기업 | gonggieop | — | 10438 |
-| 1615 | 공단 | gongdan | — | 4398 |
+| 1615 | 공단 | gongdan | satin | 4398 |
 | 1616 | 공대 | gongdae | — | 8168 |
 | 1617 | 공덕 | gongdeok | — | 15038 |
 | 1618 | 공동 | gongdong | — | 902 |
 | 1619 | 공동묘지 | gongdongmyoji | — | 17830 |
-| 1620 | 공동체 | gongdongche | — | 3403 |
+| 1620 | 공동체 | gongdongche | komunitas | 3403 |
 | 1621 | 공들여 | gongdeuryeo | — | 26102 |
 | 1622 | 공략 | gongryak | — | 4322 |
-| 1623 | 공로 | gongro | — | 8169 |
+| 1623 | 공로 | gongro | jalan raya | 8169 |
 | 1624 | 공로상 | gongrosang | — | 25766 |
 | 1625 | 공론 | gongron | — | 9250 |
-| 1626 | 공룡 | gongryong | — | 4872 |
+| 1626 | 공룡 | gongryong | dinosaurus | 4872 |
 | 1627 | 공립 | gongrip | — | 8449 |
 | 1628 | 공명 | gongmyeong | — | 10579 |
-| 1629 | 공모 | gongmo | — | 7200 |
+| 1629 | 공모 | gongmo | kolusi | 7200 |
 | 1630 | 공모전 | gongmojeon | — | 8850 |
 | 1631 | 공무 | gongmu | — | 10133 |
 | 1632 | 공무원 | gongmuwon | — | 2029 |
 | 1633 | 공문 | gongmun | — | 14376 |
 | 1634 | 공문서 | gongmunseo | — | 23445 |
 | 1635 | 공방 | gongbang | — | 6037 |
-| 1636 | 공백 | gongbaek | — | 6729 |
+| 1636 | 공백 | gongbaek | spasi | 6729 |
 | 1637 | 공백기 | gongbaekgi | — | 17831 |
 | 1638 | 공범 | gongbeom | — | 12368 |
 | 1639 | 공법 | gongbeop | — | 11618 |
@@ -1657,9 +1657,9 @@
 | 1644 | 공사비 | gongsabi | — | 26103 |
 | 1645 | 공사장 | gongsajang | — | 19606 |
 | 1646 | 공산 | gongsan | — | 9979 |
-| 1647 | 공산당 | gongsandang | — | 7539 |
-| 1648 | 공산주의 | gongsanjuui | — | 8713 |
-| 1649 | 공산주의자 | gongsanjuuija | — | 9109 |
+| 1647 | 공산당 | gongsandang | partai komunis | 7539 |
+| 1648 | 공산주의 | gongsanjuui | komunisme | 8713 |
+| 1649 | 공산주의자 | gongsanjuuija | merah | 9109 |
 | 1650 | 공상 | gongsang | — | 11110 |
 | 1651 | 공생 | gongsaeng | — | 16393 |
 | 1652 | 공석 | gongseok | — | 11993 |
@@ -1677,7 +1677,7 @@
 | 1664 | 공약 | gongyak | — | 3174 |
 | 1665 | 공양 | gongyang | — | 18574 |
 | 1666 | 공언 | gongeon | — | 19871 |
-| 1667 | 공업 | gongeop | — | 5571 |
+| 1667 | 공업 | gongeop | industri | 5571 |
 | 1668 | 공여 | gongyeo | — | 16623 |
 | 1669 | 공연 | gongyeon | — | 586 |
 | 1670 | 공연장 | gongyeonjang | — | 5880 |
@@ -1685,10 +1685,10 @@
 | 1672 | 공예 | gongye | — | 7658 |
 | 1673 | 공예품 | gongyepum | — | 15492 |
 | 1674 | 공용 | gongyong | — | 7430 |
-| 1675 | 공원 | gongwon | — | 723 |
+| 1675 | 공원 | gongwon | taman | 723 |
 | 1676 | 공유 | gongyu | — | 1113 |
 | 1677 | 공유기 | gongyugi | — | 24709 |
-| 1678 | 공익 | gongik | — | 6128 |
+| 1678 | 공익 | gongik | kebaikan bersama | 6128 |
 | 1679 | 공인 | gongin | — | 4176 |
 | 1680 | 공자 | gongja | — | 8591 |
 | 1681 | 공작 | gongjak | — | 4636 |
@@ -1698,17 +1698,17 @@
 | 1685 | 공저 | gongjeo | — | 21015 |
 | 1686 | 공적 | gongjeok | — | 13731 |
 | 1687 | 공전 | gongjeon | — | 16624 |
-| 1688 | 공정 | gongjeong | — | 2623 |
+| 1688 | 공정 | gongjeong | keadilan | 2623 |
 | 1689 | 공제 | gongje | — | 14577 |
 | 1690 | 공조 | gongjo | — | 7788 |
-| 1691 | 공존 | gongjon | — | 8170 |
+| 1691 | 공존 | gongjon | koeksistensi | 8170 |
 | 1692 | 공주 | gongju | — | 1270 |
 | 1693 | 공주시 | gongjusi | — | 19039 |
 | 1694 | 공중 | gongjung | — | 3530 |
 | 1695 | 공증 | gongjeung | — | 21016 |
 | 1696 | 공지 | gongji | — | 2666 |
 | 1697 | 공지영 | gongjiyeong | — | 25053 |
-| 1698 | 공직 | gongjik | — | 6217 |
+| 1698 | 공직 | gongjik | pejabat publik | 6217 |
 | 1699 | 공직자 | gongjikja | — | 10439 |
 | 1700 | 공진 | gongjin | — | 26477 |
 | 1701 | 공짜 | gongjja | — | 4240 |
@@ -1718,10 +1718,10 @@
 | 1705 | 공천 | gongcheon | — | 6730 |
 | 1706 | 공청회 | gongcheonghoe | — | 20420 |
 | 1707 | 공터 | gongteo | — | 18817 |
-| 1708 | 공통 | gongtong | — | 3784 |
+| 1708 | 공통 | gongtong | umum | 3784 |
 | 1709 | 공통점 | gongtongjeom | — | 6129 |
 | 1710 | 공판 | gongpan | — | 11288 |
-| 1711 | 공평 | gongpyeong | — | 6622 |
+| 1711 | 공평 | gongpyeong | keadilan | 6622 |
 | 1712 | 공포 | gongpo | — | 2225 |
 | 1713 | 공포감 | gongpogam | — | 24066 |
 | 1714 | 공포심 | gongposim | — | 23738 |
@@ -1735,8 +1735,8 @@
 | 1722 | 공허 | gongheo | — | 9110 |
 | 1723 | 공헌 | gongheon | — | 4241 |
 | 1724 | 공화 | gonghwa | — | 6130 |
-| 1725 | 공화국 | gonghwaguk | — | 4177 |
-| 1726 | 공황 | gonghwang | — | 8312 |
+| 1725 | 공화국 | gonghwaguk | republik | 4177 |
+| 1726 | 공황 | gonghwang | kepanikan | 8312 |
 | 1727 | 공회 | gonghoe | — | 22828 |
 | 1728 | 공효진 | gonghyojin | — | 25398 |
 | 1729 | 공휴일 | gonghyuil | — | 8171 |
@@ -1744,7 +1744,7 @@
 | 1731 | 과 | gwa | dan | 28 |
 | 1732 | 과감 | gwagam | — | 12752 |
 | 1733 | 과감히 | gwagamhi | — | 24067 |
-| 1734 | 과거 | gwageo | — | 769 |
+| 1734 | 과거 | gwageo | masa lalu | 769 |
 | 1735 | 과거사 | gwageosa | — | 14578 |
 | 1736 | 과격 | gwagyeok | — | 9980 |
 | 1737 | 과금 | gwageum | — | 16167 |
@@ -1776,12 +1776,12 @@
 | 1763 | 과오 | gwao | — | 21018 |
 | 1764 | 과외 | gwaoe | — | 8852 |
 | 1765 | 과육 | gwayuk | — | 24372 |
-| 1766 | 과일 | gwail | — | 3285 |
+| 1766 | 과일 | gwail | buah | 3285 |
 | 1767 | 과잉 | gwaing | — | 7659 |
 | 1768 | 과자 | gwaja | — | 4948 |
 | 1769 | 과장 | gwajang | — | 1663 |
 | 1770 | 과정 | gwajeong | — | 518 |
-| 1771 | 과제 | gwaje | — | 2226 |
+| 1771 | 과제 | gwaje | masalah | 2226 |
 | 1772 | 과즙 | gwajeup | — | 26478 |
 | 1773 | 과천 | gwacheon | — | 8313 |
 | 1774 | 과천시 | gwacheonsi | — | 20421 |
@@ -1791,22 +1791,22 @@
 | 1778 | 과학 | gwahak | — | 701 |
 | 1779 | 과학관 | gwahakgwan | — | 20422 |
 | 1780 | 과학부 | gwahakbu | — | 15729 |
-| 1781 | 과학자 | gwahakja | — | 3009 |
+| 1781 | 과학자 | gwahakja | ilmuwan | 3009 |
 | 1782 | 과한 | gwahan | — | 15493 |
 | 1783 | 곽 | gwak | — | 4949 |
 | 1784 | 관 | gwan | — | 788 |
-| 1785 | 관객 | gwangaek | — | 2752 |
+| 1785 | 관객 | gwangaek | penonton | 2752 |
 | 1786 | 관건 | gwangeon | — | 21019 |
 | 1787 | 관계 | gwangye | — | 389 |
 | 1788 | 관계없이 | gwangyeeopsi | — | 9111 |
 | 1789 | 관계자 | gwangyeja | — | 3467 |
 | 1790 | 관공서 | gwangongseo | — | 15265 |
-| 1791 | 관광 | gwangwang | — | 2227 |
+| 1791 | 관광 | gwangwang | pariwisata | 2227 |
 | 1792 | 관광객 | gwangwanggaek | — | 5478 |
 | 1793 | 관광공사 | gwangwanggongsa | — | 22196 |
 | 1794 | 관광지 | gwangwangji | — | 5675 |
 | 1795 | 관내 | gwannae | — | 10440 |
-| 1796 | 관념 | gwannyeom | — | 6038 |
+| 1796 | 관념 | gwannyeom | konsep | 6038 |
 | 1797 | 관대 | gwandae | — | 8592 |
 | 1798 | 관동 | gwandong | — | 16625 |
 | 1799 | 관두 | gwandu | — | 15266 |
@@ -1815,7 +1815,7 @@
 | 1802 | 관련 | gwanryeon | — | 382 |
 | 1803 | 관련자 | gwanryeonja | — | 11619 |
 | 1804 | 관례 | gwanrye | — | 12753 |
-| 1805 | 관료 | gwanryo | — | 7540 |
+| 1805 | 관료 | gwanryo | birokrat | 7540 |
 | 1806 | 관리 | gwanri | — | 570 |
 | 1807 | 관리국 | gwanriguk | — | 19040 |
 | 1808 | 관리법 | gwanribeop | — | 15730 |
@@ -1832,7 +1832,7 @@
 | 1819 | 관상동맥 | gwansangdongmaek | — | 19607 |
 | 1820 | 관서 | gwanseo | — | 17368 |
 | 1821 | 관성 | gwanseong | — | 17369 |
-| 1822 | 관세 | gwanse | — | 9252 |
+| 1822 | 관세 | gwanse | bea | 9252 |
 | 1823 | 관세청 | gwansecheong | — | 24373 |
 | 1824 | 관습 | gwanseup | — | 8986 |
 | 1825 | 관심 | gwansim | — | 612 |
@@ -1849,19 +1849,19 @@
 | 1836 | 관장 | gwanjang | — | 4802 |
 | 1837 | 관저 | gwanjeo | — | 18818 |
 | 1838 | 관전 | gwanjeon | — | 13732 |
-| 1839 | 관절 | gwanjeol | — | 7789 |
+| 1839 | 관절 | gwanjeol | sendi | 7789 |
 | 1840 | 관절염 | gwanjeoryeom | — | 16394 |
-| 1841 | 관점 | gwanjeom | — | 2836 |
+| 1841 | 관점 | gwanjeom | sudut pandang | 2836 |
 | 1842 | 관제 | gwanje | — | 8173 |
 | 1843 | 관조 | gwanjo | — | 26105 |
-| 1844 | 관중 | gwanjung | — | 7202 |
+| 1844 | 관중 | gwanjung | penonton | 7202 |
 | 1845 | 관중석 | gwanjungseok | — | 22197 |
 | 1846 | 관직 | gwanjik | — | 18326 |
-| 1847 | 관찰 | gwanchal | — | 2624 |
+| 1847 | 관찰 | gwanchal | pengamatan | 2624 |
 | 1848 | 관찰자 | gwanchalja | — | 21631 |
 | 1849 | 관철 | gwancheol | — | 15268 |
 | 1850 | 관청 | gwancheong | — | 15938 |
-| 1851 | 관측 | gwancheuk | — | 4243 |
+| 1851 | 관측 | gwancheuk | pengamatan | 4243 |
 | 1852 | 관측소 | gwancheukso | — | 18819 |
 | 1853 | 관통 | gwantong | — | 5393 |
 | 1854 | 관하 | gwanha | — | 4803 |
@@ -1873,7 +1873,7 @@
 | 1860 | 관현악단 | gwanhyeonakdan | — | 25399 |
 | 1861 | 괄호 | gwalho | — | 13931 |
 | 1862 | 괌 | gwam | — | 9532 |
-| 1863 | 광 | gwang | — | 2408 |
+| 1863 | 광 | gwang | cahaya | 2408 |
 | 1864 | 광경 | gwanggyeong | — | 7932 |
 | 1865 | 광고 | gwanggo | — | 770 |
 | 1866 | 광고주 | gwanggoju | — | 13127 |
@@ -1881,17 +1881,17 @@
 | 1868 | 광교 | gwanggyo | — | 11289 |
 | 1869 | 광기 | gwanggi | — | 10441 |
 | 1870 | 광년 | gwangnyeon | — | 20732 |
-| 1871 | 광대 | gwangdae | — | 4553 |
+| 1871 | 광대 | gwangdae | badut | 4553 |
 | 1872 | 광동 | gwangdong | — | 17114 |
 | 1873 | 광란 | gwangran | — | 17615 |
-| 1874 | 광명 | gwangmyeong | — | 5572 |
+| 1874 | 광명 | gwangmyeong | lampu | 5572 |
 | 1875 | 광명시 | gwangmyeongsi | — | 16395 |
 | 1876 | 광물 | gwangmul | — | 10135 |
 | 1877 | 광범위 | gwangbeomwi | — | 4711 |
 | 1878 | 광복 | gwangbok | — | 7933 |
 | 1879 | 광복절 | gwangbokjeol | — | 11803 |
-| 1880 | 광부 | gwangbu | — | 5197 |
-| 1881 | 광산 | gwangsan | — | 4400 |
+| 1880 | 광부 | gwangbu | penambang | 5197 |
+| 1881 | 광산 | gwangsan | tambang | 4400 |
 | 1882 | 광산구 | gwangsangu | — | 21326 |
 | 1883 | 광석 | gwangseok | — | 21913 |
 | 1884 | 광선 | gwangseon | — | 11112 |
@@ -1908,7 +1908,7 @@
 | 1895 | 광우병 | gwangubyeong | — | 17115 |
 | 1896 | 광원 | gwangwon | — | 17616 |
 | 1897 | 광인 | gwangin | — | 23740 |
-| 1898 | 광장 | gwangjang | — | 2268 |
+| 1898 | 광장 | gwangjang | lapangan | 2268 |
 | 1899 | 광저우 | gwangjeou | — | 12754 |
 | 1900 | 광주 | gwangju | — | 1114 |
 | 1901 | 광주광역시 | gwangjugwangyeoksi | — | 13511 |
@@ -1917,7 +1917,7 @@
 | 1904 | 광진구 | gwangjingu | — | 9830 |
 | 1905 | 광채 | gwangchae | — | 25054 |
 | 1906 | 광택 | gwangtaek | — | 15494 |
-| 1907 | 광학 | gwanghak | — | 8050 |
+| 1907 | 광학 | gwanghak | optika | 8050 |
 | 1908 | 광합성 | gwanghapseong | — | 23137 |
 | 1909 | 광해 | gwanghae | — | 24375 |
 | 1910 | 광해군 | gwanghaegun | — | 21020 |
@@ -1967,7 +1967,7 @@
 | 1954 | 교구장 | gyogujang | — | 26107 |
 | 1955 | 교내 | gyonae | — | 9401 |
 | 1956 | 교단 | gyodan | — | 5950 |
-| 1957 | 교대 | gyodae | — | 5479 |
+| 1957 | 교대 | gyodae | giliran | 5479 |
 | 1958 | 교도 | gyodo | — | 11804 |
 | 1959 | 교도관 | gyodogwan | — | 16396 |
 | 1960 | 교도소 | gyodoso | — | 5951 |
@@ -1976,7 +1976,7 @@
 | 1963 | 교란 | gyoran | — | 9981 |
 | 1964 | 교량 | gyoryang | — | 12928 |
 | 1965 | 교류 | gyoryu | — | 1807 |
-| 1966 | 교리 | gyori | — | 3343 |
+| 1966 | 교리 | gyori | doktrin | 3343 |
 | 1967 | 교만 | gyoman | — | 17617 |
 | 1968 | 교묘 | gyomyo | — | 12552 |
 | 1969 | 교무 | gyomu | — | 19334 |
@@ -2000,13 +2000,13 @@
 | 1987 | 교습 | gyoseup | — | 18576 |
 | 1988 | 교시 | gyosi | — | 11621 |
 | 1989 | 교신 | gyosin | — | 11805 |
-| 1990 | 교실 | gyosil | — | 2753 |
+| 1990 | 교실 | gyosil | ruang kelas | 2753 |
 | 1991 | 교양 | gyoyang | — | 4637 |
 | 1992 | 교역 | gyoyeok | — | 8314 |
 | 1993 | 교외 | gyooe | — | 11113 |
 | 1994 | 교우 | gyou | — | 11997 |
 | 1995 | 교원 | gyowon | — | 6530 |
-| 1996 | 교육 | gyoyuk | — | 360 |
+| 1996 | 교육 | gyoyuk | pendidikan | 360 |
 | 1997 | 교육감 | gyoyukgam | — | 6839 |
 | 1998 | 교육법 | gyoyukbeop | — | 16628 |
 | 1999 | 교육부 | gyoyukbu | — | 5198 |
@@ -2028,10 +2028,10 @@
 | 2015 | 교직 | gyojik | — | 15041 |
 | 2016 | 교직원 | gyojigwon | — | 11806 |
 | 2017 | 교차 | gyocha | — | 6410 |
-| 2018 | 교차로 | gyocharo | — | 9698 |
+| 2018 | 교차로 | gyocharo | persimpangan | 9698 |
 | 2019 | 교착 | gyochak | — | 17370 |
 | 2020 | 교체 | gyoche | — | 1987 |
-| 2021 | 교토 | gyoto | — | 7791 |
+| 2021 | 교토 | gyoto | kyoto | 7791 |
 | 2022 | 교통 | gyotong | — | 1460 |
 | 2023 | 교통량 | gyotongryang | — | 20151 |
 | 2024 | 교통부 | gyotongbu | — | 7203 |
@@ -2046,7 +2046,7 @@
 | 2033 | 교향곡 | gyohyanggok | — | 15495 |
 | 2034 | 교향악단 | gyohyangakdan | — | 17619 |
 | 2035 | 교화 | gyohwa | — | 16629 |
-| 2036 | 교환 | gyohwan | — | 1778 |
+| 2036 | 교환 | gyohwan | pertukaran | 1778 |
 | 2037 | 교활 | gyohwal | — | 17118 |
 | 2038 | 교황 | gyohwang | — | 3723 |
 | 2039 | 교황청 | gyohwangcheong | — | 16397 |
@@ -2063,7 +2063,7 @@
 | 2050 | 구구단 | gugudan | — | 17371 |
 | 2051 | 구국 | guguk | — | 18073 |
 | 2052 | 구균 | gugyun | — | 16630 |
-| 2053 | 구글 | gugeul | — | 1398 |
+| 2053 | 구글 | gugeul | google | 1398 |
 | 2054 | 구금 | gugeum | — | 9403 |
 | 2055 | 구급 | gugeup | — | 18329 |
 | 2056 | 구급대 | gugeupdae | — | 19336 |
@@ -2073,11 +2073,11 @@
 | 2060 | 구내 | gunae | — | 21632 |
 | 2061 | 구단 | gudan | — | 5296 |
 | 2062 | 구덩이 | gudeongi | — | 15940 |
-| 2063 | 구도 | gudo | — | 4401 |
-| 2064 | 구독 | gudok | — | 6411 |
+| 2063 | 구도 | gudo | komposisi | 4401 |
+| 2064 | 구독 | gudok | abonemen | 6411 |
 | 2065 | 구독자 | gudokja | — | 11622 |
 | 2066 | 구동 | gudong | — | 6131 |
-| 2067 | 구두 | gudu | — | 4244 |
+| 2067 | 구두 | gudu | lisan | 4244 |
 | 2068 | 구들 | gudeul | — | 25057 |
 | 2069 | 구라 | gura | — | 8315 |
 | 2070 | 구려 | guryeo | — | 7087 |
@@ -2089,31 +2089,31 @@
 | 2076 | 구류 | guryu | — | 25770 |
 | 2077 | 구르 | gureu | — | 8987 |
 | 2078 | 구름 | gureum | awan | 3175 |
-| 2079 | 구리 | guri | — | 3724 |
+| 2079 | 구리 | guri | tembaga | 3724 |
 | 2080 | 구리시 | gurisi | — | 15043 |
 | 2081 | 구린 | gurin | — | 13318 |
 | 2082 | 구립 | gurip | — | 22831 |
 | 2083 | 구마 | guma | — | 9982 |
 | 2084 | 구마모토 | gumamoto | — | 22199 |
 | 2085 | 구만 | guman | — | 3839 |
-| 2086 | 구매 | gumae | — | 963 |
+| 2086 | 구매 | gumae | pembelian | 963 |
 | 2087 | 구매자 | gumaeja | — | 10445 |
-| 2088 | 구멍 | gumeong | — | 3176 |
+| 2088 | 구멍 | gumeong | lubang | 3176 |
 | 2089 | 구면 | gumyeon | — | 22516 |
 | 2090 | 구명 | gumyeong | — | 18820 |
 | 2091 | 구문 | gumun | — | 15044 |
-| 2092 | 구미 | gumi | — | 4114 |
+| 2092 | 구미 | gumi | barat | 4114 |
 | 2093 | 구미시 | gumisi | — | 17119 |
 | 2094 | 구미호 | gumiho | — | 18074 |
 | 2095 | 구민 | gumin | — | 17833 |
 | 2096 | 구박 | gubak | — | 24377 |
-| 2097 | 구별 | gubyeol | — | 4638 |
+| 2097 | 구별 | gubyeol | diskriminasi | 4638 |
 | 2098 | 구부 | gubu | — | 14581 |
 | 2099 | 구분 | gubun | — | 1623 |
 | 2100 | 구비 | gubi | — | 9983 |
-| 2101 | 구사 | gusa | — | 4554 |
+| 2101 | 구사 | gusa | aba-aba | 4554 |
 | 2102 | 구상 | gusang | — | 4712 |
-| 2103 | 구석 | guseok | — | 4873 |
+| 2103 | 구석 | guseok | sudut | 4873 |
 | 2104 | 구석구석 | guseokguseok | — | 13319 |
 | 2105 | 구석기 | guseokgi | — | 22200 |
 | 2106 | 구설수 | guseolsu | — | 25771 |
@@ -2125,7 +2125,7 @@
 | 2112 | 구술 | gusul | — | 24073 |
 | 2113 | 구스 | guseu | — | 12555 |
 | 2114 | 구스타브 | guseutabeu | — | 16872 |
-| 2115 | 구슬 | guseul | — | 7431 |
+| 2115 | 구슬 | guseul | kelereng | 7431 |
 | 2116 | 구시 | gusi | — | 19872 |
 | 2117 | 구식 | gusik | — | 13128 |
 | 2118 | 구실 | gusil | — | 8594 |
@@ -2143,7 +2143,7 @@
 | 2130 | 구웠 | guwot | — | 22832 |
 | 2131 | 구이 | gui | — | 7541 |
 | 2132 | 구인 | guin | — | 10744 |
-| 2133 | 구입 | guip | — | 1989 |
+| 2133 | 구입 | guip | pembelian | 1989 |
 | 2134 | 구장 | gujang | — | 8052 |
 | 2135 | 구전 | gujeon | — | 21328 |
 | 2136 | 구절 | gujeol | — | 6731 |
@@ -2162,7 +2162,7 @@
 | 2149 | 구천 | gucheon | — | 25772 |
 | 2150 | 구청 | gucheong | — | 4875 |
 | 2151 | 구청장 | gucheongjang | — | 10926 |
-| 2152 | 구체 | guche | — | 2710 |
+| 2152 | 구체 | guche | bola | 2710 |
 | 2153 | 구축 | guchuk | — | 2030 |
 | 2154 | 구출 | guchul | — | 6132 |
 | 2155 | 구치 | guchi | — | 17620 |
@@ -2179,7 +2179,7 @@
 | 2166 | 구해준 | guhaejun | — | 23742 |
 | 2167 | 구했 | guhaet | — | 8174 |
 | 2168 | 구현 | guhyeon | — | 3344 |
-| 2169 | 구형 | guhyeong | — | 8316 |
+| 2169 | 구형 | guhyeong | persegi panjang | 8316 |
 | 2170 | 구호 | guho | — | 5676 |
 | 2171 | 구획 | guhoek | — | 14381 |
 | 2172 | 국 | guk | — | 1152 |
@@ -2192,7 +2192,7 @@
 | 2179 | 국교 | gukgyo | — | 19874 |
 | 2180 | 국군 | gukgun | — | 8595 |
 | 2181 | 국기 | gukgi | — | 8317 |
-| 2182 | 국내 | guknae | — | 808 |
+| 2182 | 국내 | guknae | dalam negeri | 808 |
 | 2183 | 국내선 | guknaeseon | — | 18577 |
 | 2184 | 국내외 | guknaeoe | — | 5677 |
 | 2185 | 국당 | gukdang | — | 4115 |
@@ -2206,7 +2206,7 @@
 | 2193 | 국무총리 | gukmuchongri | — | 7204 |
 | 2194 | 국문 | gukmun | — | 13129 |
 | 2195 | 국문학 | gukmunhak | — | 18330 |
-| 2196 | 국물 | gukmul | — | 7935 |
+| 2196 | 국물 | gukmul | kaldu | 7935 |
 | 2197 | 국민 | gukmin | — | 478 |
 | 2198 | 국민당 | gukmindang | — | 18822 |
 | 2199 | 국민대 | gukmindae | — | 16873 |
@@ -2230,15 +2230,15 @@
 | 2217 | 국소 | gukso | — | 14582 |
 | 2218 | 국수 | guksu | — | 7434 |
 | 2219 | 국악 | gugak | — | 6965 |
-| 2220 | 국어 | gugeo | — | 3469 |
+| 2220 | 국어 | gugeo | bahasa korea | 3469 |
 | 2221 | 국영 | gugyeong | — | 11447 |
-| 2222 | 국왕 | gugwang | — | 7435 |
+| 2222 | 국왕 | gugwang | raja | 7435 |
 | 2223 | 국외 | gugoe | — | 9404 |
 | 2224 | 국유 | gugyu | — | 19337 |
 | 2225 | 국익 | gugik | — | 24718 |
 | 2226 | 국인 | gugin | — | 23743 |
 | 2227 | 국자 | gukja | — | 22202 |
-| 2228 | 국장 | gukjang | — | 1808 |
+| 2228 | 국장 | gukjang | lambang | 1808 |
 | 2229 | 국적 | gukjeok | — | 4804 |
 | 2230 | 국전 | gukjeon | — | 23451 |
 | 2231 | 국정 | gukjeong | — | 3126 |
@@ -2262,7 +2262,7 @@
 | 2249 | 군 | gun | — | 139 |
 | 2250 | 군기 | gungi | — | 14793 |
 | 2251 | 군내 | gunnae | — | 25775 |
-| 2252 | 군단 | gundan | — | 8053 |
+| 2252 | 군단 | gundan | legiun | 8053 |
 | 2253 | 군대 | gundae | — | 1341 |
 | 2254 | 군데 | gunde | — | 5480 |
 | 2255 | 군도 | gundo | — | 14583 |
@@ -2288,7 +2288,7 @@
 | 2275 | 군장 | gunjang | — | 22517 |
 | 2276 | 군정 | gunjeong | — | 12930 |
 | 2277 | 군주 | gunju | — | 6531 |
-| 2278 | 군중 | gunjung | — | 7792 |
+| 2278 | 군중 | gunjung | kawanan | 7792 |
 | 2279 | 군집 | gunjip | — | 19046 |
 | 2280 | 군청 | guncheong | — | 10580 |
 | 2281 | 군체 | gunche | — | 26480 |
@@ -2321,7 +2321,7 @@
 | 2308 | 굶주리 | gumjuri | — | 26113 |
 | 2309 | 굶주린 | gumjurin | — | 22518 |
 | 2310 | 굶주림 | gumjurim | — | 17836 |
-| 2311 | 굽 | gup | — | 3840 |
+| 2311 | 굽 | gup | kuku | 3840 |
 | 2312 | 굿 | gut | — | 3234 |
 | 2313 | 굿맨 | gutmaen | — | 26114 |
 | 2314 | 굿모닝 | gutmoning | — | 10137 |
@@ -2336,7 +2336,7 @@
 | 2323 | 궁리 | gungri | — | 17122 |
 | 2324 | 궁수 | gungsu | — | 22519 |
 | 2325 | 궁예 | gungye | — | 15734 |
-| 2326 | 궁전 | gungjeon | — | 5678 |
+| 2326 | 궁전 | gungjeon | istana | 5678 |
 | 2327 | 궁정 | gungjeong | — | 24380 |
 | 2328 | 궁중 | gungjung | — | 13320 |
 | 2329 | 궁지 | gungji | — | 14586 |
@@ -2348,7 +2348,7 @@
 | 2335 | 권능 | gwonneung | — | 16876 |
 | 2336 | 권력 | gwonryeok | — | 1745 |
 | 2337 | 권력자 | gwonryeokja | — | 12557 |
-| 2338 | 권리 | gwonri | — | 1430 |
+| 2338 | 권리 | gwonri | hak | 1430 |
 | 2339 | 권법 | gwonbeop | — | 25059 |
 | 2340 | 권세 | gwonse | — | 14587 |
 | 2341 | 권역 | gwonyeok | — | 8452 |
@@ -2358,9 +2358,9 @@
 | 2345 | 권유 | gwonyu | — | 6840 |
 | 2346 | 권익 | gwonik | — | 11115 |
 | 2347 | 권장 | gwonjang | — | 6732 |
-| 2348 | 권총 | gwonchong | — | 8054 |
+| 2348 | 권총 | gwonchong | pistol | 8054 |
 | 2349 | 권투 | gwontu | — | 10283 |
-| 2350 | 권한 | gwonhan | — | 2155 |
+| 2350 | 권한 | gwonhan | mandat | 2155 |
 | 2351 | 권해 | gwonhae | — | 20738 |
 | 2352 | 권했 | gwonhaet | — | 19338 |
 | 2353 | 권혁수 | gwonhyeoksu | — | 25401 |
@@ -2382,7 +2382,7 @@
 | 2369 | 귀속 | gwisok | — | 10447 |
 | 2370 | 귀순 | gwisun | — | 25402 |
 | 2371 | 귀신 | gwisin | — | 3664 |
-| 2372 | 귀여운 | gwiyeoun | — | 3079 |
+| 2372 | 귀여운 | gwiyeoun | imut | 3079 |
 | 2373 | 귀여움 | gwiyeoum | — | 22203 |
 | 2374 | 귀여워 | gwiyeowo | — | 8176 |
 | 2375 | 귀여웠 | gwiyeowot | — | 18334 |
@@ -2403,10 +2403,10 @@
 | 2390 | 규격 | gyugyeok | — | 6133 |
 | 2391 | 규명 | gyumyeong | — | 4640 |
 | 2392 | 규모 | gyumo | — | 904 |
-| 2393 | 규범 | gyubeom | — | 7936 |
+| 2393 | 규범 | gyubeom | norma | 7936 |
 | 2394 | 규슈 | gyusyu | — | 18825 |
 | 2395 | 규약 | gyuyak | — | 13933 |
-| 2396 | 규율 | gyuyul | — | 9112 |
+| 2396 | 규율 | gyuyul | disiplin | 9112 |
 | 2397 | 규정 | gyujeong | — | 1295 |
 | 2398 | 규제 | gyuje | — | 3665 |
 | 2399 | 규칙 | gyuchik | — | 1431 |
@@ -2417,14 +2417,14 @@
 | 2404 | 균열 | gyunyeol | — | 12191 |
 | 2405 | 균일 | gyunil | — | 14384 |
 | 2406 | 균형 | gyunhyeong | — | 3080 |
-| 2407 | 귤 | gyul | — | 9986 |
+| 2407 | 귤 | gyul | jeruk keprok | 9986 |
 | 2408 | 그 | geu | itu | 32 |
 | 2409 | 그간 | geugan | — | 8319 |
 | 2410 | 그거 | geugeo | — | 559 |
 | 2411 | 그건 | geugeon | — | 1184 |
 | 2412 | 그걸 | geugeol | — | 1318 |
 | 2413 | 그걸로 | geugeolro | — | 5300 |
-| 2414 | 그것 | geugeot | — | 339 |
+| 2414 | 그것 | geugeot | itu | 339 |
 | 2415 | 그게 | geuge | — | 771 |
 | 2416 | 그곳 | geugot | — | 1846 |
 | 2417 | 그깟 | geukkat | — | 23453 |
@@ -2438,7 +2438,7 @@
 | 2425 | 그녀는 | geunyeoneun | — | 26827 |
 | 2426 | 그놈 | geunom | — | 6841 |
 | 2427 | 그는 | geuneun | — | 26828 |
-| 2428 | 그늘 | geuneul | — | 9537 |
+| 2428 | 그늘 | geuneul | bayangan | 9537 |
 | 2429 | 그니까 | geunikka | — | 5955 |
 | 2430 | 그니깐 | geunikkan | — | 16633 |
 | 2431 | 그다지 | geudaji | — | 5199 |
@@ -2450,7 +2450,7 @@
 | 2437 | 그들이 | geudeuri | — | 26830 |
 | 2438 | 그따위 | geuttawi | — | 23747 |
 | 2439 | 그딴 | geuttan | — | 8715 |
-| 2440 | 그때 | geuttae | — | 832 |
+| 2440 | 그때 | geuttae | saat itu | 832 |
 | 2441 | 그땐 | geuttaen | — | 10746 |
 | 2442 | 그라 | geura | — | 5483 |
 | 2443 | 그라나다 | geuranada | — | 24721 |
@@ -2464,23 +2464,23 @@
 | 2451 | 그랑 | geurang | — | 17838 |
 | 2452 | 그랑프리 | geurangpeuri | — | 14385 |
 | 2453 | 그래 | geurae | — | 613 |
-| 2454 | 그래도 | geuraedo | — | 560 |
+| 2454 | 그래도 | geuraedo | namun | 560 |
 | 2455 | 그래두 | geuraedu | — | 22204 |
 | 2456 | 그래라 | geuraera | — | 25404 |
 | 2457 | 그래미 | geuraemi | — | 25060 |
-| 2458 | 그래서 | geuraeseo | — | 324 |
+| 2458 | 그래서 | geuraeseo | jadi | 324 |
 | 2459 | 그래서인지 | geuraeseoinji | — | 25061 |
 | 2460 | 그래야 | geuraeya | — | 4116 |
 | 2461 | 그래야지 | geuraeyaji | — | 20154 |
 | 2462 | 그래요 | geuraeyo | — | 2667 |
 | 2463 | 그래퍼 | geuraepeo | — | 20426 |
-| 2464 | 그래프 | geuraepeu | — | 3785 |
+| 2464 | 그래프 | geuraepeu | grafik | 3785 |
 | 2465 | 그래피 | geuraepi | — | 23749 |
-| 2466 | 그래픽 | geuraepik | — | 3346 |
+| 2466 | 그래픽 | geuraepik | grafika | 3346 |
 | 2467 | 그랜드 | geuraendeu | — | 3011 |
 | 2468 | 그랜저 | geuraenjeo | — | 26484 |
 | 2469 | 그랜트 | geuraenteu | — | 8177 |
-| 2470 | 그램 | geuraem | — | 2031 |
+| 2470 | 그램 | geuraem | gram | 2031 |
 | 2471 | 그랬 | geuraet | — | 1115 |
 | 2472 | 그랬었 | geuraesseot | — | 15050 |
 | 2473 | 그랬었어 | geuraesseosseo | — | 26831 |
@@ -2520,7 +2520,7 @@
 | 2507 | 그려진다 | geuryeojinda | — | 22521 |
 | 2508 | 그렸 | geuryeot | — | 5882 |
 | 2509 | 그로스 | geuroseu | — | 26487 |
-| 2510 | 그루 | geuru | — | 7437 |
+| 2510 | 그루 | geuru | batang | 7437 |
 | 2511 | 그루브 | geurubeu | — | 18335 |
 | 2512 | 그룹 | geurup | — | 614 |
 | 2513 | 그름 | geureum | — | 19047 |
@@ -2542,12 +2542,12 @@
 | 2529 | 그리움 | geurium | — | 10581 |
 | 2530 | 그리워 | geuriwo | — | 6039 |
 | 2531 | 그리웠 | geuriwot | — | 25778 |
-| 2532 | 그리핀 | geuripin | — | 9255 |
+| 2532 | 그리핀 | geuripin | griffin | 9255 |
 | 2533 | 그린 | geurin | — | 1235 |
 | 2534 | 그린다 | geurinda | — | 12000 |
 | 2535 | 그릴 | geuril | — | 5395 |
 | 2536 | 그림 | geurim | — | 741 |
-| 2537 | 그림자 | geurimja | — | 3786 |
+| 2537 | 그림자 | geurimja | bayangan | 3786 |
 | 2538 | 그림책 | geurimchaek | — | 15051 |
 | 2539 | 그립 | geurip | — | 5200 |
 | 2540 | 그만 | geuman | — | 1153 |
@@ -2581,7 +2581,7 @@
 | 2568 | 그친 | geuchin | — | 21635 |
 | 2569 | 그토록 | geutorok | — | 9832 |
 | 2570 | 그해 | geuhae | — | 3787 |
-| 2571 | 극 | geuk | — | 1625 |
+| 2571 | 극 | geuk | kutub | 1625 |
 | 2572 | 극기 | geukgi | — | 22522 |
 | 2573 | 극단 | geukdan | — | 4118 |
 | 2574 | 극단주의 | geukdanjuui | — | 22523 |
@@ -2596,7 +2596,7 @@
 | 2583 | 극성 | geukseong | — | 13934 |
 | 2584 | 극소수 | geuksosu | — | 14795 |
 | 2585 | 극심 | geuksim | — | 6969 |
-| 2586 | 극우 | geugu | — | 9405 |
+| 2586 | 극우 | geugu | ekstrem kanan | 9405 |
 | 2587 | 극작가 | geukjakga | — | 22835 |
 | 2588 | 극장 | geukjang | — | 2840 |
 | 2589 | 극장판 | geukjangpan | — | 5120 |
@@ -2604,19 +2604,19 @@
 | 2591 | 극치 | geukchi | — | 20155 |
 | 2592 | 극한 | geukhan | — | 6623 |
 | 2593 | 극히 | geukhi | — | 7938 |
-| 2594 | 근 | geun | — | 3081 |
+| 2594 | 근 | geun | kati | 3081 |
 | 2595 | 근간 | geungan | — | 13935 |
 | 2596 | 근거 | geungeo | — | 1952 |
 | 2597 | 근거리 | geungeori | — | 10284 |
 | 2598 | 근거지 | geungeoji | — | 19048 |
 | 2599 | 근교 | geungyo | — | 11627 |
-| 2600 | 근대 | geundae | — | 3534 |
+| 2600 | 근대 | geundae | bit merah | 3534 |
 | 2601 | 근데 | geunde | — | 340 |
 | 2602 | 근디 | geundi | — | 21916 |
 | 2603 | 근래 | geunrae | — | 10138 |
 | 2604 | 근력 | geunryeok | — | 18336 |
 | 2605 | 근로 | geunro | — | 7660 |
-| 2606 | 근로자 | geunroja | — | 7089 |
+| 2606 | 근로자 | geunroja | buruh | 7089 |
 | 2607 | 근면 | geunmyeon | — | 22206 |
 | 2608 | 근무 | geunmu | — | 1461 |
 | 2609 | 근무자 | geunmuja | — | 24723 |
@@ -2632,7 +2632,7 @@
 | 2619 | 근심 | geunsim | — | 12001 |
 | 2620 | 근원 | geunwon | — | 7205 |
 | 2621 | 근위 | geunwi | — | 17124 |
-| 2622 | 근육 | geunyuk | — | 2841 |
+| 2622 | 근육 | geunyuk | otot | 2841 |
 | 2623 | 근육통 | geunyuktong | — | 19877 |
 | 2624 | 근절 | geunjeol | — | 12192 |
 | 2625 | 근접 | geunjeop | — | 5575 |
@@ -2641,7 +2641,7 @@
 | 2628 | 근황 | geunhwang | — | 13516 |
 | 2629 | 글 | geul | — | 410 |
 | 2630 | 글귀 | geulgwi | — | 13736 |
-| 2631 | 글꼴 | geulkkol | — | 9406 |
+| 2631 | 글꼴 | geulkkol | fon | 9406 |
 | 2632 | 글라스 | geulraseu | — | 11448 |
 | 2633 | 글래머 | geulraemeo | — | 23145 |
 | 2634 | 글래스 | geulraeseu | — | 11449 |
@@ -2660,9 +2660,9 @@
 | 2647 | 글쎄 | geulsse | — | 4714 |
 | 2648 | 글쓰기 | geulsseugi | — | 8989 |
 | 2649 | 글쓴이 | geulsseuni | — | 13517 |
-| 2650 | 글씨 | geulssi | — | 3472 |
+| 2650 | 글씨 | geulssi | huruf | 3472 |
 | 2651 | 글씨체 | geulssiche | — | 23750 |
-| 2652 | 글자 | geulja | — | 2458 |
+| 2652 | 글자 | geulja | huruf | 2458 |
 | 2653 | 긁 | geuk | — | 5576 |
 | 2654 | 금 | geum | — | 1319 |
 | 2655 | 금강 | geumgang | — | 8597 |
@@ -2675,11 +2675,11 @@
 | 2662 | 금단 | geumdan | — | 16636 |
 | 2663 | 금동 | geumdong | — | 15944 |
 | 2664 | 금리 | geumri | — | 10749 |
-| 2665 | 금메달 | geummedal | — | 4805 |
+| 2665 | 금메달 | geummedal | medali emas | 4805 |
 | 2666 | 금메달리스트 | geummedalriseuteu | — | 26119 |
 | 2667 | 금물 | geummul | — | 19339 |
-| 2668 | 금발 | geumbal | — | 4715 |
-| 2669 | 금방 | geumbang | — | 2842 |
+| 2668 | 금발 | geumbal | pirang | 4715 |
+| 2669 | 금방 | geumbang | segera | 2842 |
 | 2670 | 금붕어 | geumbungeo | — | 19049 |
 | 2671 | 금빛 | geumbit | — | 15737 |
 | 2672 | 금사 | geumsa | — | 26489 |
@@ -2689,14 +2689,14 @@
 | 2676 | 금서 | geumseo | — | 19879 |
 | 2677 | 금성 | geumseong | — | 15053 |
 | 2678 | 금세 | geumse | — | 14386 |
-| 2679 | 금속 | geumsok | — | 2790 |
+| 2679 | 금속 | geumsok | logam | 2790 |
 | 2680 | 금수 | geumsu | — | 18337 |
 | 2681 | 금식 | geumsik | — | 22836 |
 | 2682 | 금액 | geumaek | — | 3347 |
 | 2683 | 금연 | geumyeon | — | 10927 |
 | 2684 | 금오 | geumo | — | 24078 |
 | 2685 | 금요 | geumyo | — | 12559 |
-| 2686 | 금요일 | geumyoil | — | 3235 |
+| 2686 | 금요일 | geumyoil | jumat | 3235 |
 | 2687 | 금욕 | geumyok | — | 16404 |
 | 2688 | 금융 | geumyung | — | 1990 |
 | 2689 | 금일 | geumil | — | 13321 |
@@ -2714,7 +2714,7 @@
 | 2701 | 금하 | geumha | — | 18339 |
 | 2702 | 금호 | geumho | — | 9407 |
 | 2703 | 금화 | geumhwa | — | 12004 |
-| 2704 | 급 | geup | — | 597 |
+| 2704 | 급 | geup | kelas | 597 |
 | 2705 | 급감 | geupgam | — | 18828 |
 | 2706 | 급격 | geupgyeok | — | 7661 |
 | 2707 | 급격히 | geupgyeokhi | — | 7304 |
@@ -2752,7 +2752,7 @@
 | 2739 | 기 | gi | — | 30 |
 | 2740 | 기가 | giga | — | 16637 |
 | 2741 | 기각 | gigak | — | 5484 |
-| 2742 | 기간 | gigan | — | 631 |
+| 2742 | 기간 | gigan | masa | 631 |
 | 2743 | 기간제 | giganje | — | 22837 |
 | 2744 | 기갑 | gigap | — | 25779 |
 | 2745 | 기강 | gigang | — | 17839 |
@@ -2773,7 +2773,7 @@
 | 2760 | 기국 | giguk | — | 19613 |
 | 2761 | 기권 | gigwon | — | 18079 |
 | 2762 | 기근 | gigeun | — | 19050 |
-| 2763 | 기금 | gigeum | — | 5034 |
+| 2763 | 기금 | gigeum | dana | 5034 |
 | 2764 | 기기 | gigi | — | 3012 |
 | 2765 | 기꺼이 | gikkeoi | — | 7939 |
 | 2766 | 기껏 | gikkeot | — | 13937 |
@@ -2805,7 +2805,7 @@
 | 2792 | 기다림 | gidarim | — | 15054 |
 | 2793 | 기다립니다 | gidaripnida | — | 12757 |
 | 2794 | 기단 | gidan | — | 18831 |
-| 2795 | 기대 | gidae | — | 587 |
+| 2795 | 기대 | gidae | harapan | 587 |
 | 2796 | 기대감 | gidaegam | — | 13132 |
 | 2797 | 기대치 | gidaechi | — | 24724 |
 | 2798 | 기댈 | gidael | — | 19341 |
@@ -2813,7 +2813,7 @@
 | 2800 | 기도회 | gidohoe | — | 22840 |
 | 2801 | 기독 | gidok | — | 12194 |
 | 2802 | 기독교 | gidokgyo | — | 1991 |
-| 2803 | 기동 | gidong | — | 9540 |
+| 2803 | 기동 | gidong | manuver | 9540 |
 | 2804 | 기동대 | gidongdae | — | 20430 |
 | 2805 | 기둥 | gidung | — | 5485 |
 | 2806 | 기득 | gideuk | — | 10286 |
@@ -2823,7 +2823,7 @@
 | 2810 | 기려 | giryeo | — | 23457 |
 | 2811 | 기력 | giryeok | — | 17126 |
 | 2812 | 기로 | giro | — | 17626 |
-| 2813 | 기록 | girok | — | 419 |
+| 2813 | 기록 | girok | rekor | 419 |
 | 2814 | 기록물 | girokmul | — | 15739 |
 | 2815 | 기록부 | girokbu | — | 26492 |
 | 2816 | 기뢰 | giroe | — | 16170 |
@@ -2847,7 +2847,7 @@
 | 2834 | 기물 | gimul | — | 23458 |
 | 2835 | 기미 | gimi | — | 7796 |
 | 2836 | 기민 | gimin | — | 24387 |
-| 2837 | 기밀 | gimil | — | 7797 |
+| 2837 | 기밀 | gimil | kerahasiaan | 7797 |
 | 2838 | 기반 | giban | — | 1088 |
 | 2839 | 기발 | gibal | — | 12005 |
 | 2840 | 기법 | gibeop | — | 3605 |
@@ -2883,7 +2883,7 @@
 | 2870 | 기선 | giseon | — | 19882 |
 | 2871 | 기성 | giseong | — | 7438 |
 | 2872 | 기세 | gise | — | 6843 |
-| 2873 | 기소 | giso | — | 3288 |
+| 2873 | 기소 | giso | dakwaan | 3288 |
 | 2874 | 기수 | gisu | — | 8178 |
 | 2875 | 기숙 | gisuk | — | 16171 |
 | 2876 | 기숙사 | gisuksa | — | 5036 |
@@ -2910,8 +2910,8 @@
 | 2897 | 기억나 | gieokna | — | 6412 |
 | 2898 | 기억력 | gieokryeok | — | 8854 |
 | 2899 | 기업 | gieop | — | 509 |
-| 2900 | 기업가 | gieopga | — | 9541 |
-| 2901 | 기업인 | gieobin | — | 8455 |
+| 2900 | 기업가 | gieopga | wirausaha | 9541 |
+| 2901 | 기업인 | gieobin | wirausaha | 8455 |
 | 2902 | 기업체 | gieopche | — | 17375 |
 | 2903 | 기에 | gie | — | 2563 |
 | 2904 | 기여 | giyeo | — | 1154 |
@@ -2925,7 +2925,7 @@
 | 2912 | 기용 | giyong | — | 13324 |
 | 2913 | 기우 | giu | — | 21026 |
 | 2914 | 기운 | giun | — | 3236 |
-| 2915 | 기울 | giul | — | 5956 |
+| 2915 | 기울 | giul | dedak | 5956 |
 | 2916 | 기울기 | giulgi | — | 20741 |
 | 2917 | 기울어진 | giureojin | — | 22841 |
 | 2918 | 기울여 | giuryeo | — | 14144 |
@@ -2939,12 +2939,12 @@
 | 2926 | 기입 | giip | — | 17843 |
 | 2927 | 기자 | gija | — | 871 |
 | 2928 | 기자단 | gijadan | — | 22529 |
-| 2929 | 기장 | gijang | — | 4954 |
+| 2929 | 기장 | gijang | kapten | 4954 |
 | 2930 | 기장군 | gijanggun | — | 20431 |
 | 2931 | 기재 | gijae | — | 3473 |
 | 2932 | 기저 | gijeo | — | 17127 |
 | 2933 | 기저귀 | gijeogwi | — | 10586 |
-| 2934 | 기적 | gijeok | — | 2843 |
+| 2934 | 기적 | gijeok | mukjizat | 2843 |
 | 2935 | 기전 | gijeon | — | 12562 |
 | 2936 | 기절 | gijeol | — | 4641 |
 | 2937 | 기점 | gijeom | — | 9113 |
@@ -2953,7 +2953,7 @@
 | 2940 | 기조 | gijo | — | 12935 |
 | 2941 | 기존 | gijon | — | 1155 |
 | 2942 | 기종 | gijong | — | 5487 |
-| 2943 | 기준 | gijun | — | 479 |
+| 2943 | 기준 | gijun | standar | 479 |
 | 2944 | 기준점 | gijunjeom | — | 24388 |
 | 2945 | 기즈 | gijeu | — | 24389 |
 | 2946 | 기증 | gijeung | — | 5037 |
@@ -2964,10 +2964,10 @@
 | 2951 | 기차 | gicha | — | 3535 |
 | 2952 | 기차역 | gichayeok | — | 12375 |
 | 2953 | 기체 | giche | — | 9114 |
-| 2954 | 기초 | gicho | — | 1692 |
+| 2954 | 기초 | gicho | dasar | 1692 |
 | 2955 | 기총 | gichong | — | 24079 |
 | 2956 | 기치 | gichi | — | 13133 |
-| 2957 | 기침 | gichim | — | 7305 |
+| 2957 | 기침 | gichim | batuk | 7305 |
 | 2958 | 기타 | gita | — | 946 |
 | 2959 | 기타리스트 | gitariseuteu | — | 17377 |
 | 2960 | 기탁 | gitak | — | 25411 |
@@ -2990,12 +2990,12 @@
 | 2977 | 기형 | gihyeong | — | 11118 |
 | 2978 | 기호 | giho | — | 5202 |
 | 2979 | 기혼 | gihon | — | 19614 |
-| 2980 | 기회 | gihoe | — | 656 |
+| 2980 | 기회 | gihoe | kesempatan | 656 |
 | 2981 | 기획 | gihoek | — | 1089 |
 | 2982 | 기획사 | gihoeksa | — | 9115 |
-| 2983 | 기후 | gihu | — | 2564 |
+| 2983 | 기후 | gihu | iklim | 2564 |
 | 2984 | 기흥 | giheung | — | 17630 |
-| 2985 | 긴 | gin | — | 332 |
+| 2985 | 긴 | gin | jauh | 332 |
 | 2986 | 긴가 | ginga | — | 22530 |
 | 2987 | 긴급 | gingeup | — | 2956 |
 | 2988 | 긴다 | ginda | — | 18341 |
@@ -3114,7 +3114,7 @@
 | 3101 | 김진표 | gimjinpyo | — | 19052 |
 | 3102 | 김천 | gimcheon | — | 8179 |
 | 3103 | 김천시 | gimcheonsi | — | 25787 |
-| 3104 | 김치 | gimchi | — | 3843 |
+| 3104 | 김치 | gimchi | kimci | 3843 |
 | 3105 | 김치찌개 | gimchijjigae | — | 20434 |
 | 3106 | 김태균 | gimtaegyun | — | 24081 |
 | 3107 | 김태우 | gimtaeu | — | 23151 |
@@ -3147,16 +3147,16 @@
 | 3134 | 깁 | gip | — | 9116 |
 | 3135 | 깁스 | gipseu | — | 16642 |
 | 3136 | 깁슨 | gipseun | — | 19053 |
-| 3137 | 깃 | git | — | 7662 |
+| 3137 | 깃 | git | bulu | 7662 |
 | 3138 | 깃든 | gitdeun | — | 20436 |
-| 3139 | 깃발 | gitbal | — | 6315 |
+| 3139 | 깃발 | gitbal | bendera | 6315 |
 | 3140 | 깃털 | gitteol | bulu | 9258 |
 | 3141 | 깅 | ging | — | 12376 |
 | 3142 | 깊 | gip | — | 1211 |
 | 3143 | 깊숙 | gipsuk | — | 17847 |
 | 3144 | 깊숙이 | gipsugi | — | 13739 |
 | 3145 | 깊숙히 | gipsukhi | — | 21926 |
-| 3146 | 깊이 | gipi | — | 3014 |
+| 3146 | 깊이 | gipi | kedalaman | 3014 |
 | 3147 | 까 | kka | — | 350 |
 | 3148 | 까꿍 | kkakkung | — | 21336 |
 | 3149 | 까다로운 | kkadaroun | — | 13326 |
@@ -3225,7 +3225,7 @@
 | 3212 | 꺼려 | kkeoryeo | — | 17379 |
 | 3213 | 꺼리 | kkeori | — | 12938 |
 | 3214 | 꺼야 | kkeoya | — | 8180 |
-| 3215 | 꺼져 | kkeojyeo | — | 4557 |
+| 3215 | 꺼져 | kkeojyeo | pergi! | 4557 |
 | 3216 | 꺼져라 | kkeojyeora | — | 24398 |
 | 3217 | 꺼졌 | kkeojyeot | — | 17129 |
 | 3218 | 꺼진 | kkeojin | — | 23153 |
@@ -3234,7 +3234,7 @@
 | 3221 | 꺾이 | kkeokki | — | 18834 |
 | 3222 | 껀 | kkeon | — | 7093 |
 | 3223 | 껄 | kkeol | — | 6971 |
-| 3224 | 껌 | kkeom | — | 8181 |
+| 3224 | 껌 | kkeom | permen karet | 8181 |
 | 3225 | 껍니다 | kkeopnida | — | 17130 |
 | 3226 | 껍데기 | kkeopdegi | — | 11631 |
 | 3227 | 껍질 | kkeopjil | — | 5302 |
@@ -3265,7 +3265,7 @@
 | 3252 | 꼬투리 | kkoturi | — | 26129 |
 | 3253 | 꼭 | kkok | — | 464 |
 | 3254 | 꼭꼭 | kkokkkok | — | 18084 |
-| 3255 | 꼭대기 | kkokdaegi | — | 7094 |
+| 3255 | 꼭대기 | kkokdaegi | atas | 7094 |
 | 3256 | 꼭두각시 | kkokdugaksi | — | 13940 |
 | 3257 | 꼭지 | kkokji | — | 14146 |
 | 3258 | 꼰 | kkon | — | 16644 |
@@ -3297,11 +3297,11 @@
 | 3284 | 꽃받침 | kkotbatchim | — | 16406 |
 | 3285 | 꽃밭 | kkotbat | — | 20438 |
 | 3286 | 꽃뱀 | kkotbaem | — | 25067 |
-| 3287 | 꽃잎 | kkochip | — | 8717 |
+| 3287 | 꽃잎 | kkochip | mahkota bunga | 8717 |
 | 3288 | 꽃집 | kkotjip | — | 15279 |
 | 3289 | 꽉 | kkwak | — | 2793 |
 | 3290 | 꽝 | kkwang | — | 8856 |
-| 3291 | 꽤 | kkwae | — | 1342 |
+| 3291 | 꽤 | kkwae | sumur | 1342 |
 | 3292 | 꾀 | kkoe | — | 7942 |
 | 3293 | 꾸 | kku | — | 2900 |
 | 3294 | 꾸러기 | kkureogi | — | 18584 |
@@ -3319,7 +3319,7 @@
 | 3306 | 꾸짖 | kkujit | — | 18585 |
 | 3307 | 꾹 | kkuk | — | 19054 |
 | 3308 | 꾼 | kkun | — | 1720 |
-| 3309 | 꿀 | kkul | — | 4248 |
+| 3309 | 꿀 | kkul | madu | 4248 |
 | 3310 | 꿀꺽 | kkulkkeok | — | 21646 |
 | 3311 | 꿀꿀 | kkulkkul | — | 21647 |
 | 3312 | 꿀벌 | kkulbeol | — | 15056 |
@@ -3341,7 +3341,7 @@
 | 3328 | 끄덕 | kkeudeok | — | 14595 |
 | 3329 | 끄떡 | kkeutteok | — | 23465 |
 | 3330 | 끄집어내 | kkeujibeonae | — | 23155 |
-| 3331 | 끈 | kkeun | — | 2902 |
+| 3331 | 끈 | kkeun | tali sepatu | 2902 |
 | 3332 | 끈기 | kkeungi | — | 17132 |
 | 3333 | 끈끈 | kkeunkkeun | — | 23156 |
 | 3334 | 끈다 | kkeunda | — | 16176 |
@@ -3443,9 +3443,9 @@
 | 3430 | 나르 | nareu | — | 8322 |
 | 3431 | 나른 | nareun | — | 20165 |
 | 3432 | 나름 | nareum | — | 2565 |
-| 3433 | 나리 | nari | — | 3845 |
+| 3433 | 나리 | nari | lili | 3845 |
 | 3434 | 나리타 | narita | — | 19617 |
-| 3435 | 나마 | nama | — | 6317 |
+| 3435 | 나마 | nama | roma | 6317 |
 | 3436 | 나머지 | nameoji | — | 1400 |
 | 3437 | 나머진 | nameojin | — | 21031 |
 | 3438 | 나모 | namo | — | 23762 |
@@ -3469,9 +3469,9 @@
 | 3456 | 나쁜 | nappeun | — | 1493 |
 | 3457 | 나쁠 | nappeul | — | 13742 |
 | 3458 | 나쁨 | nappeum | — | 20748 |
-| 3459 | 나사 | nasa | — | 8719 |
+| 3459 | 나사 | nasa | sekrup | 8719 |
 | 3460 | 나사렛 | nasaret | — | 19353 |
-| 3461 | 나선 | naseon | — | 4249 |
+| 3461 | 나선 | naseon | pilin | 4249 |
 | 3462 | 나선다 | naseonda | — | 17381 |
 | 3463 | 나설 | naseol | — | 10590 |
 | 3464 | 나섰 | naseot | — | 5396 |
@@ -3525,7 +3525,7 @@
 | 3512 | 나이트클럽 | naiteukeulreop | — | 17635 |
 | 3513 | 나이팅게일 | naitinggeil | — | 25423 |
 | 3514 | 나이프 | naipeu | — | 12941 |
-| 3515 | 나인 | nain | — | 5681 |
+| 3515 | 나인 | nain | sembilan | 5681 |
 | 3516 | 나인뮤지스 | nainmyujiseu | — | 18835 |
 | 3517 | 나일강 | nailgang | — | 24399 |
 | 3518 | 나일론 | nailron | — | 12761 |
@@ -3563,7 +3563,7 @@
 | 3550 | 나태 | natae | — | 21652 |
 | 3551 | 나토 | nato | — | 14799 |
 | 3552 | 나트 | nateu | — | 24086 |
-| 3553 | 나트륨 | nateuryum | — | 9835 |
+| 3553 | 나트륨 | nateuryum | natrium | 9835 |
 | 3554 | 나팔 | napal | — | 13529 |
 | 3555 | 나폴레옹 | napolreong | — | 14150 |
 | 3556 | 나폴리 | napolri | — | 15061 |
@@ -3586,7 +3586,7 @@
 | 3573 | 낙타 | nakta | — | 11636 |
 | 3574 | 낙태 | naktae | — | 6415 |
 | 3575 | 낙하 | nakha | — | 10592 |
-| 3576 | 낙하산 | nakhasan | — | 9837 |
+| 3576 | 낙하산 | nakhasan | parasut | 9837 |
 | 3577 | 낙후 | nakhu | — | 22220 |
 | 3578 | 낚 | nak | — | 6134 |
 | 3579 | 낚시 | naksi | — | 4643 |
@@ -3604,7 +3604,7 @@
 | 3591 | 난로 | nanro | — | 25069 |
 | 3592 | 난리 | nanri | — | 3728 |
 | 3593 | 난무 | nanmu | — | 11813 |
-| 3594 | 난민 | nanmin | — | 5883 |
+| 3594 | 난민 | nanmin | pengungsi | 5883 |
 | 3595 | 난방 | nanbang | — | 12943 |
 | 3596 | 난사 | nansa | — | 13943 |
 | 3597 | 난생 | nansaeng | — | 13944 |
@@ -3648,10 +3648,10 @@
 | 3635 | 날조 | naljo | — | 15746 |
 | 3636 | 날지 | nalji | — | 15747 |
 | 3637 | 날짜 | naljja | — | 3015 |
-| 3638 | 날카로운 | nalkaroun | — | 8323 |
+| 3638 | 날카로운 | nalkaroun | tajam | 8323 |
 | 3639 | 날카롭 | nalkarop | — | 12567 |
 | 3640 | 낡 | nak | — | 5782 |
-| 3641 | 남 | nam | — | 194 |
+| 3641 | 남 | nam | selatan | 194 |
 | 3642 | 남강 | namgang | — | 21344 |
 | 3643 | 남겨 | namgyeo | — | 2362 |
 | 3644 | 남겨둔 | namgyeodun | — | 19889 |
@@ -3682,7 +3682,7 @@
 | 3669 | 남매 | nammae | — | 6417 |
 | 3670 | 남몰래 | nammolrae | — | 26500 |
 | 3671 | 남문 | nammun | — | 25794 |
-| 3672 | 남미 | nammi | — | 7666 |
+| 3672 | 남미 | nammi | amerika selatan | 7666 |
 | 3673 | 남발 | nambal | — | 15509 |
 | 3674 | 남방 | nambang | — | 11299 |
 | 3675 | 남부 | nambu | — | 3084 |
@@ -3697,13 +3697,13 @@
 | 3684 | 남신 | namsin | — | 20442 |
 | 3685 | 남아공 | namagong | — | 14800 |
 | 3686 | 남아메리카 | namamerika | — | 22221 |
-| 3687 | 남아프리카 | namapeurika | — | 9410 |
+| 3687 | 남아프리카 | namapeurika | afrika selatan | 9410 |
 | 3688 | 남양 | namyang | — | 11637 |
 | 3689 | 남양유업 | namyangyueop | — | 25070 |
 | 3690 | 남양주 | namyangju | — | 7799 |
 | 3691 | 남양주시 | namyangjusi | — | 14395 |
 | 3692 | 남여 | namyeo | — | 23160 |
-| 3693 | 남용 | namyong | — | 7547 |
+| 3693 | 남용 | namyong | penyalahgunaan | 7547 |
 | 3694 | 남우 | namu | — | 23161 |
 | 3695 | 남원 | namwon | — | 8184 |
 | 3696 | 남원시 | namwonsi | — | 21345 |
@@ -3718,7 +3718,7 @@
 | 3705 | 남중국해 | namjunggukhae | — | 24733 |
 | 3706 | 남지 | namji | — | 25426 |
 | 3707 | 남짓 | namjit | — | 14396 |
-| 3708 | 남쪽 | namjjok | — | 2795 |
+| 3708 | 남쪽 | namjjok | selatan | 2795 |
 | 3709 | 남창 | namchang | — | 24401 |
 | 3710 | 남초 | namcho | — | 13336 |
 | 3711 | 남측 | namcheuk | — | 14152 |
@@ -3728,10 +3728,10 @@
 | 3715 | 남편 | nampyeon | suami | 1237 |
 | 3716 | 남포동 | nampodong | — | 19618 |
 | 3717 | 남학생 | namhaksaeng | — | 8458 |
-| 3718 | 남한 | namhan | — | 5958 |
+| 3718 | 남한 | namhan | korea selatan | 5958 |
 | 3719 | 남한산성 | namhansanseong | — | 13530 |
 | 3720 | 남해안 | namhaean | — | 18839 |
-| 3721 | 납 | nap | — | 6734 |
+| 3721 | 납 | nap | timbal | 6734 |
 | 3722 | 납니다 | napnida | — | 5397 |
 | 3723 | 납득 | napdeuk | — | 7095 |
 | 3724 | 납부 | napbu | — | 9838 |
@@ -3739,7 +3739,7 @@
 | 3726 | 납세자 | napseja | — | 19619 |
 | 3727 | 납입 | nabip | — | 23162 |
 | 3728 | 납작 | napjak | — | 10291 |
-| 3729 | 납치 | napchi | — | 3178 |
+| 3729 | 납치 | napchi | penculikan | 3178 |
 | 3730 | 납치범 | napchibeom | — | 26502 |
 | 3731 | 납품 | nappum | — | 11815 |
 | 3732 | 낫 | nat | — | 1272 |
@@ -3765,7 +3765,7 @@
 | 3752 | 낯익 | nachik | — | 20445 |
 | 3753 | 낱말 | natmal | — | 14801 |
 | 3754 | 낳 | na | — | 1521 |
-| 3755 | 내 | nae | — | 50 |
+| 3755 | 내 | nae | saya | 50 |
 | 3756 | 내가 | naega | — | 26838 |
 | 3757 | 내각 | naegak | — | 8992 |
 | 3758 | 내거 | naegeo | — | 24734 |
@@ -3781,7 +3781,7 @@
 | 3768 | 내국 | naeguk | — | 21931 |
 | 3769 | 내기 | naegi | — | 5885 |
 | 3770 | 내꺼야 | naekkeoya | — | 14601 |
-| 3771 | 내내 | naenae | — | 2076 |
+| 3771 | 내내 | naenae | sepanjang | 2076 |
 | 3772 | 내년 | naenyeon | — | 3237 |
 | 3773 | 내놔 | naenwa | — | 7209 |
 | 3774 | 내놨 | naenwat | — | 17853 |
@@ -3831,7 +3831,7 @@
 | 3818 | 내보 | naebo | — | 17854 |
 | 3819 | 내보내 | naebonae | — | 6533 |
 | 3820 | 내보낼 | naebonael | — | 22848 |
-| 3821 | 내부 | naebu | — | 1238 |
+| 3821 | 내부 | naebu | dalam | 1238 |
 | 3822 | 내부자 | naebuja | — | 21036 |
 | 3823 | 내분 | naebun | — | 21933 |
 | 3824 | 내비 | naebi | — | 25071 |
@@ -3861,9 +3861,9 @@
 | 3848 | 내일 | naeil | — | 598 |
 | 3849 | 내일이 | naeiri | — | 26839 |
 | 3850 | 내자 | naeja | — | 12568 |
-| 3851 | 내장 | naejang | — | 4119 |
+| 3851 | 내장 | naejang | visera | 4119 |
 | 3852 | 내재 | naejae | — | 12199 |
-| 3853 | 내전 | naejeon | — | 9703 |
+| 3853 | 내전 | naejeon | perang saudara | 9703 |
 | 3854 | 내정 | naejeong | — | 11816 |
 | 3855 | 내조 | naejo | — | 25072 |
 | 3856 | 내주 | naeju | — | 5304 |
@@ -3909,7 +3909,7 @@
 | 3896 | 냉이 | naengi | — | 24091 |
 | 3897 | 냉장 | naengjang | — | 22849 |
 | 3898 | 냉장고 | naengjanggo | — | 3984 |
-| 3899 | 냉전 | naengjeon | — | 9122 |
+| 3899 | 냉전 | naengjeon | perang dingin | 9122 |
 | 3900 | 냉정 | naengjeong | — | 7944 |
 | 3901 | 냉철 | naengcheol | — | 18087 |
 | 3902 | 냉큼 | naengkeum | — | 23473 |
@@ -3926,10 +3926,10 @@
 | 3913 | 냐면 | nyamyeon | — | 5305 |
 | 3914 | 냔 | nyan | — | 11125 |
 | 3915 | 냠냠 | nyamnyam | — | 25074 |
-| 3916 | 냥 | nyang | — | 5959 |
+| 3916 | 냥 | nyang | tahil | 5959 |
 | 3917 | 너 | neo | kamu, engkau, kau, Anda | 143 |
 | 3918 | 너가 | neoga | — | 26840 |
-| 3919 | 너구리 | neoguri | — | 8721 |
+| 3919 | 너구리 | neoguri | anjing rakun | 8721 |
 | 3920 | 너그럽 | neogeureop | — | 26503 |
 | 3921 | 너는 | neoneun | — | 26841 |
 | 3922 | 너리 | neori | — | 20751 |
@@ -3994,7 +3994,7 @@
 | 3981 | 네거리 | negeori | — | 23165 |
 | 3982 | 네거티브 | negeotibeu | — | 18842 |
 | 3983 | 네놈 | nenom | — | 12766 |
-| 3984 | 네덜란드 | nedeolrandeu | — | 4881 |
+| 3984 | 네덜란드 | nedeolrandeu | belanda | 4881 |
 | 3985 | 네드 | nedeu | — | 20755 |
 | 3986 | 네모 | nemo | — | 12946 |
 | 3987 | 네모난 | nemonan | — | 24093 |
@@ -4018,8 +4018,8 @@
 | 4005 | 네임 | neim | — | 2627 |
 | 4006 | 네코 | neko | — | 14400 |
 | 4007 | 네크로 | nekeuro | — | 24741 |
-| 4008 | 네트 | neteu | — | 7801 |
-| 4009 | 네트워크 | neteuwokeu | — | 1584 |
+| 4008 | 네트 | neteu | jaring | 7801 |
+| 4009 | 네트워크 | neteuwokeu | jaringan | 1584 |
 | 4010 | 네티즌 | netijeun | — | 7945 |
 | 4011 | 넥 | nek | — | 9123 |
 | 4012 | 넥서스 | nekseoseu | — | 15065 |
@@ -4027,7 +4027,7 @@
 | 4014 | 넥스 | nekseu | — | 19895 |
 | 4015 | 넥스트 | nekseuteu | — | 12767 |
 | 4016 | 넥슨 | nekseun | — | 8462 |
-| 4017 | 넥타이 | nektai | — | 7802 |
+| 4017 | 넥타이 | nektai | dasi | 7802 |
 | 4018 | 넨 | nen | — | 4058 |
 | 4019 | 넬 | nel | — | 5887 |
 | 4020 | 넬리 | nelri | — | 24404 |
@@ -4037,7 +4037,7 @@
 | 4024 | 넵튠 | neptyun | — | 26136 |
 | 4025 | 넷 | net | empat | 2033 |
 | 4026 | 넷마블 | netmabeul | — | 11301 |
-| 4027 | 넷째 | netjjae | — | 8859 |
+| 4027 | 넷째 | netjjae | keempat | 8859 |
 | 4028 | 넷플릭스 | netpeulrikseu | — | 7440 |
 | 4029 | 녀 | nyeo | — | 2670 |
 | 4030 | 녀석 | nyeoseok | — | 1922 |
@@ -4046,7 +4046,7 @@
 | 4033 | 녕 | nyeong | — | 8327 |
 | 4034 | 녘 | nyeok | — | 17641 |
 | 4035 | 녜 | nye | — | 14604 |
-| 4036 | 노 | no | — | 658 |
+| 4036 | 노 | no | dayung | 658 |
 | 4037 | 노가다 | nogada | — | 25075 |
 | 4038 | 노고 | nogo | — | 17136 |
 | 4039 | 노골 | nogol | — | 10292 |
@@ -4055,21 +4055,21 @@
 | 4042 | 노노 | nono | — | 18843 |
 | 4043 | 노니 | noni | — | 11128 |
 | 4044 | 노동 | nodong | — | 1782 |
-| 4045 | 노동당 | nodongdang | — | 7096 |
+| 4045 | 노동당 | nodongdang | partai buruh | 7096 |
 | 4046 | 노동력 | nodongryeok | — | 11302 |
 | 4047 | 노동법 | nodongbeop | — | 24094 |
 | 4048 | 노동부 | nodongbu | — | 10142 |
-| 4049 | 노동자 | nodongja | — | 2193 |
-| 4050 | 노동조합 | nodongjohap | — | 5682 |
+| 4049 | 노동자 | nodongja | buruh | 2193 |
+| 4050 | 노동조합 | nodongjohap | serikat buruh | 5682 |
 | 4051 | 노동청 | nodongcheong | — | 25429 |
-| 4052 | 노드 | nodeu | — | 6625 |
+| 4052 | 노드 | nodeu | simpul | 6625 |
 | 4053 | 노라 | nora | — | 6846 |
-| 4054 | 노란 | noran | — | 6138 |
+| 4054 | 노란 | noran | kuning | 6138 |
 | 4055 | 노란색 | noransaek | — | 6320 |
 | 4056 | 노랑 | norang | kuning | 7097 |
 | 4057 | 노랗 | nora | — | 19896 |
 | 4058 | 노래 | norae | — | 403 |
-| 4059 | 노래방 | noraebang | — | 7308 |
+| 4059 | 노래방 | noraebang | karaoke | 7308 |
 | 4060 | 노랫말 | noraetmal | — | 23770 |
 | 4061 | 노량진 | noryangjin | — | 14156 |
 | 4062 | 노려 | noryeo | — | 8860 |
@@ -4081,7 +4081,7 @@
 | 4068 | 노루 | noru | — | 19897 |
 | 4069 | 노르 | noreu | — | 24742 |
 | 4070 | 노르망디 | noreumangdi | — | 22544 |
-| 4071 | 노르웨이 | noreuwei | — | 7441 |
+| 4071 | 노르웨이 | noreuwei | norwegia | 7441 |
 | 4072 | 노름 | noreum | — | 25430 |
 | 4073 | 노릇 | noreut | — | 7210 |
 | 4074 | 노리 | nori | — | 3846 |
@@ -4107,7 +4107,7 @@
 | 4094 | 노비 | nobi | — | 11129 |
 | 4095 | 노사 | nosa | — | 8993 |
 | 4096 | 노상 | nosang | — | 18844 |
-| 4097 | 노선 | noseon | — | 3291 |
+| 4097 | 노선 | noseon | rute | 3291 |
 | 4098 | 노숙 | nosuk | — | 7211 |
 | 4099 | 노숙자 | nosukja | — | 21935 |
 | 4100 | 노스 | noseu | — | 6737 |
@@ -4125,10 +4125,10 @@
 | 4112 | 노을 | noeul | — | 10940 |
 | 4113 | 노이 | noi | — | 12947 |
 | 4114 | 노이즈 | noijeu | — | 8463 |
-| 4115 | 노인 | noin | — | 2903 |
+| 4115 | 노인 | noin | pak tua | 2903 |
 | 4116 | 노자 | noja | — | 17643 |
 | 4117 | 노정 | nojeong | — | 21042 |
-| 4118 | 노조 | nojo | — | 4403 |
+| 4118 | 노조 | nojo | serikat buruh | 4403 |
 | 4119 | 노조미 | nojomi | — | 17137 |
 | 4120 | 노즈 | nojeu | — | 25076 |
 | 4121 | 노즐 | nojeul | — | 21936 |
@@ -4151,18 +4151,18 @@
 | 4138 | 노회 | nohoe | — | 21346 |
 | 4139 | 노회찬 | nohoechan | — | 11456 |
 | 4140 | 노후 | nohu | — | 10941 |
-| 4141 | 녹 | nok | — | 3085 |
-| 4142 | 녹색 | noksaek | — | 2845 |
+| 4141 | 녹 | nok | karat | 3085 |
+| 4142 | 녹색 | noksaek | hijau | 2845 |
 | 4143 | 녹색당 | noksaekdang | — | 18088 |
 | 4144 | 녹스 | nokseu | — | 11303 |
 | 4145 | 녹여 | nogyeo | — | 15513 |
-| 4146 | 녹음 | nogeum | — | 2364 |
+| 4146 | 녹음 | nogeum | rekaman | 2364 |
 | 4147 | 녹음기 | nogeumgi | — | 25077 |
 | 4148 | 녹음실 | nogeumsil | — | 21659 |
 | 4149 | 녹이 | nogi | — | 14157 |
 | 4150 | 녹조 | nokjo | — | 18089 |
 | 4151 | 녹지 | nokji | — | 17644 |
-| 4152 | 녹차 | nokcha | — | 8861 |
+| 4152 | 녹차 | nokcha | teh hijau | 8861 |
 | 4153 | 녹취 | nokchwi | — | 18845 |
 | 4154 | 녹화 | nokhwa | — | 5121 |
 | 4155 | 논 | non | — | 3292 |
@@ -4189,7 +4189,7 @@
 | 4176 | 놀라움 | nolraum | — | 17138 |
 | 4177 | 놀라워 | nolrawo | — | 22852 |
 | 4178 | 놀라웠 | nolrawot | — | 16188 |
-| 4179 | 놀란 | nolran | — | 7309 |
+| 4179 | 놀란 | nolran | tertakjub | 7309 |
 | 4180 | 놀랄 | nolral | — | 9125 |
 | 4181 | 놀랍 | nolrap | — | 2958 |
 | 4182 | 놀랐 | nolrat | — | 3016 |
@@ -4203,23 +4203,23 @@
 | 4190 | 놀음 | noreum | — | 22549 |
 | 4191 | 놀이 | nori | — | 1953 |
 | 4192 | 놀이터 | noriteo | — | 2904 |
-| 4193 | 놈 | nom | — | 754 |
+| 4193 | 놈 | nom | bung | 754 |
 | 4194 | 놉 | nop | — | 19057 |
 | 4195 | 놋 | not | — | 24747 |
 | 4196 | 농 | nong | — | 4121 |
 | 4197 | 농가 | nongga | — | 11642 |
 | 4198 | 농경 | nonggyeong | — | 20448 |
 | 4199 | 농경지 | nonggyeongji | — | 22853 |
-| 4200 | 농구 | nonggu | — | 1923 |
+| 4200 | 농구 | nonggu | bola basket | 1923 |
 | 4201 | 농단 | nongdan | — | 9705 |
 | 4202 | 농담 | nongdam | — | 3179 |
-| 4203 | 농도 | nongdo | — | 5783 |
+| 4203 | 농도 | nongdo | konsentrasi | 5783 |
 | 4204 | 농락 | nongrak | — | 23166 |
 | 4205 | 농림 | nongrim | — | 7098 |
 | 4206 | 농림부 | nongrimbu | — | 26137 |
-| 4207 | 농민 | nongmin | — | 4719 |
+| 4207 | 농민 | nongmin | petani | 4719 |
 | 4208 | 농부 | nongbu | — | 5784 |
-| 4209 | 농사 | nongsa | — | 6847 |
+| 4209 | 농사 | nongsa | pertanian | 6847 |
 | 4210 | 농산물 | nongsanmul | — | 9268 |
 | 4211 | 농성 | nongseong | — | 8056 |
 | 4212 | 농수산물 | nongsusanmul | — | 22854 |
@@ -4228,7 +4228,7 @@
 | 4215 | 농약 | nongyak | — | 15958 |
 | 4216 | 농어 | nongeo | — | 19899 |
 | 4217 | 농어촌 | nongeochon | — | 13141 |
-| 4218 | 농업 | nongeop | — | 2230 |
+| 4218 | 농업 | nongeop | pertanian | 2230 |
 | 4219 | 농작물 | nongjakmul | — | 12201 |
 | 4220 | 농장 | nongjang | — | 3239 |
 | 4221 | 농지 | nongji | — | 12014 |
@@ -4278,7 +4278,7 @@
 | 4265 | 누가 | nuga | — | 519 |
 | 4266 | 누구 | nugu | siapa | 404 |
 | 4267 | 누군 | nugun | — | 14608 |
-| 4268 | 누군가 | nugunga | — | 1344 |
+| 4268 | 누군가 | nugunga | seseorang | 1344 |
 | 4269 | 누군가의 | nugungaui | — | 25798 |
 | 4270 | 누군데 | nugunde | — | 14805 |
 | 4271 | 누군지 | nugunji | — | 4561 |
@@ -4292,7 +4292,7 @@
 | 4279 | 누렸 | nuryeot | — | 14401 |
 | 4280 | 누르 | nureu | — | 2628 |
 | 4281 | 누른 | nureun | — | 15066 |
-| 4282 | 누리 | nuri | — | 1810 |
+| 4282 | 누리 | nuri | dunia | 1810 |
 | 4283 | 누릴 | nuril | — | 13142 |
 | 4284 | 누명 | numyeong | — | 12015 |
 | 4285 | 누비 | nubi | — | 11819 |
@@ -4321,11 +4321,11 @@
 | 4308 | 눈뜨 | nuntteu | — | 22856 |
 | 4309 | 눈매 | nunmae | — | 18354 |
 | 4310 | 눈먼 | nunmeon | — | 21938 |
-| 4311 | 눈물 | nunmul | — | 2109 |
+| 4311 | 눈물 | nunmul | air mata | 2109 |
 | 4312 | 눈보라 | nunbora | — | 21660 |
 | 4313 | 눈부신 | nunbusin | — | 10596 |
 | 4314 | 눈빛 | nunbit | — | 4809 |
-| 4315 | 눈썹 | nunsseop | — | 6972 |
+| 4315 | 눈썹 | nunsseop | alis | 6972 |
 | 4316 | 눈알 | nunal | — | 12571 |
 | 4317 | 눈앞 | nunap | — | 4882 |
 | 4318 | 눈여겨 | nunyeogyeo | — | 20757 |
@@ -4354,10 +4354,10 @@
 | 4341 | 뉴시스 | nyusiseu | — | 16416 |
 | 4342 | 뉴어크 | nyueokeu | — | 23479 |
 | 4343 | 뉴올리언스 | nyuolrieonseu | — | 16896 |
-| 4344 | 뉴욕 | nyuyok | — | 1090 |
+| 4344 | 뉴욕 | nyuyok | new york | 1090 |
 | 4345 | 뉴욕주 | nyuyokju | — | 21349 |
 | 4346 | 뉴이스트 | nyuiseuteu | — | 24098 |
-| 4347 | 뉴저지 | nyujeoji | — | 7804 |
+| 4347 | 뉴저지 | nyujeoji | new jersey | 7804 |
 | 4348 | 뉴질랜드 | nyujilraendeu | — | 4562 |
 | 4349 | 뉴타운 | nyutaun | — | 20172 |
 | 4350 | 뉴턴 | nyuteon | — | 14609 |
@@ -4382,7 +4382,7 @@
 | 4369 | 느낀다 | neukkinda | — | 8863 |
 | 4370 | 느낀다고 | neukkindago | — | 20173 |
 | 4371 | 느낄 | neukkil | — | 2755 |
-| 4372 | 느낌 | neukkim | — | 647 |
+| 4372 | 느낌 | neukkim | perasaan | 647 |
 | 4373 | 느낌표 | neukkimpyo | — | 24406 |
 | 4374 | 느낍니다 | neukkipnida | — | 17647 |
 | 4375 | 느냐는 | neunyaneun | — | 13144 |
@@ -4393,7 +4393,7 @@
 | 4380 | 느슨 | neuseun | — | 12016 |
 | 4381 | 느와르 | neuwareu | — | 19360 |
 | 4382 | 느티나무 | neutinamu | — | 21939 |
-| 4383 | 늑대 | neukdae | — | 2796 |
+| 4383 | 늑대 | neukdae | serigala | 2796 |
 | 4384 | 늑대인간 | neukdaeingan | — | 26512 |
 | 4385 | 는 | neun | — | 2 |
 | 4386 | 는가 | neunga | — | 1157 |
@@ -4421,7 +4421,7 @@
 | 4408 | 는지라 | neunjira | — | 18090 |
 | 4409 | 는지요 | neunjiyo | — | 9841 |
 | 4410 | 는커녕 | neunkeonyeong | — | 19900 |
-| 4411 | 늘 | neul | — | 659 |
+| 4411 | 늘 | neul | selalu | 659 |
 | 4412 | 늘려 | neulryeo | — | 9271 |
 | 4413 | 늘려야 | neulryeoya | — | 23771 |
 | 4414 | 늘렸 | neulryeot | — | 13145 |
@@ -4507,7 +4507,7 @@
 | 4494 | 닉스 | nikseu | — | 7442 |
 | 4495 | 닉슨 | nikseun | — | 11647 |
 | 4496 | 닌 | nin | — | 5961 |
-| 4497 | 닌자 | ninja | — | 5684 |
+| 4497 | 닌자 | ninja | ninja | 5684 |
 | 4498 | 닌텐도 | nintendo | — | 8187 |
 | 4499 | 닐 | nil | — | 5685 |
 | 4500 | 닐스 | nilseu | — | 21047 |
@@ -4580,7 +4580,7 @@
 | 4567 | 다른지 | dareunji | — | 20762 |
 | 4568 | 다를 | dareul | — | 3986 |
 | 4569 | 다를까 | dareulkka | — | 18596 |
-| 4570 | 다름 | dareum | — | 5785 |
+| 4570 | 다름 | dareum | perbedaan | 5785 |
 | 4571 | 다름없 | dareumeop | — | 8058 |
 | 4572 | 다릅니다 | dareupnida | — | 9845 |
 | 4573 | 다리 | dari | tungkai | 789 |
@@ -4607,10 +4607,10 @@
 | 4594 | 다섯 | daseot | lima | 1627 |
 | 4595 | 다섯째 | daseotjjae | — | 11461 |
 | 4596 | 다소 | daso | — | 3404 |
-| 4597 | 다수 | dasu | — | 2035 |
-| 4598 | 다스 | daseu | — | 4884 |
+| 4597 | 다수 | dasu | mayoritas | 2035 |
+| 4598 | 다스 | daseu | lusin | 4884 |
 | 4599 | 다스릴 | daseuril | — | 23173 |
-| 4600 | 다시 | dasi | — | 164 |
+| 4600 | 다시 | dasi | lagi | 164 |
 | 4601 | 다시금 | dasigeum | — | 10296 |
 | 4602 | 다시마 | dasima | — | 25082 |
 | 4603 | 다신 | dasin | — | 9127 |
@@ -4638,7 +4638,7 @@
 | 4625 | 다이렉트 | dairekteu | — | 13751 |
 | 4626 | 다이버 | daibeo | — | 15515 |
 | 4627 | 다이브 | daibeu | — | 25436 |
-| 4628 | 다이빙 | daibing | — | 6848 |
+| 4628 | 다이빙 | daibing | penyelaman | 6848 |
 | 4629 | 다이소 | daiso | — | 17859 |
 | 4630 | 다이스 | daiseu | — | 15959 |
 | 4631 | 다이아 | daia | — | 10945 |
@@ -4670,14 +4670,14 @@
 | 4657 | 다친 | dachin | — | 8603 |
 | 4658 | 다칠 | dachil | — | 17651 |
 | 4659 | 다큐 | dakyu | — | 6974 |
-| 4660 | 다큐멘터리 | dakyumenteori | — | 6140 |
+| 4660 | 다큐멘터리 | dakyumenteori | film dokumenter | 6140 |
 | 4661 | 다크 | dakeu | — | 4723 |
 | 4662 | 다크니스 | dakeuniseu | — | 26141 |
 | 4663 | 다키 | daki | — | 19902 |
 | 4664 | 다투 | datu | — | 7444 |
-| 4665 | 다툼 | datum | — | 7551 |
+| 4665 | 다툼 | datum | percekcokan | 7551 |
 | 4666 | 다트 | dateu | — | 15960 |
-| 4667 | 다행 | dahaeng | — | 1320 |
+| 4667 | 다행 | dahaeng | keberuntungan | 1320 |
 | 4668 | 다행히 | dahaenghi | — | 4885 |
 | 4669 | 닥 | dak | — | 2320 |
 | 4670 | 닥쳐 | dakchyeo | — | 8604 |
@@ -4691,7 +4691,7 @@
 | 4678 | 단거리 | dangeori | — | 16419 |
 | 4679 | 단검 | dangeom | — | 19903 |
 | 4680 | 단결 | dangyeol | — | 10762 |
-| 4681 | 단계 | dangye | — | 1035 |
+| 4681 | 단계 | dangye | fase | 1035 |
 | 4682 | 단골 | dangol | — | 10946 |
 | 4683 | 단과 | dangwa | — | 11132 |
 | 4684 | 단국 | danguk | — | 11649 |
@@ -4704,7 +4704,7 @@
 | 4691 | 단단히 | dandanhi | — | 9846 |
 | 4692 | 단대 | dandae | — | 24101 |
 | 4693 | 단도 | dando | — | 22859 |
-| 4694 | 단독 | dandok | — | 1955 |
+| 4694 | 단독 | dandok | erisipelas | 1955 |
 | 4695 | 단두대 | dandudae | — | 24752 |
 | 4696 | 단락 | danrak | — | 15516 |
 | 4697 | 단련 | danryeon | — | 10298 |
@@ -4713,7 +4713,7 @@
 | 4700 | 단맛 | danmat | — | 15755 |
 | 4701 | 단면 | danmyeon | — | 9706 |
 | 4702 | 단발 | danbal | — | 12573 |
-| 4703 | 단백질 | danbaekjil | — | 3987 |
+| 4703 | 단백질 | danbaekjil | protein | 3987 |
 | 4704 | 단번 | danbeon | — | 15070 |
 | 4705 | 단부 | danbu | — | 18098 |
 | 4706 | 단비 | danbi | — | 14404 |
@@ -4721,16 +4721,16 @@
 | 4708 | 단색 | dansaek | — | 20175 |
 | 4709 | 단서 | danseo | — | 6420 |
 | 4710 | 단선 | danseon | — | 25438 |
-| 4711 | 단속 | dansok | — | 6141 |
+| 4711 | 단속 | dansok | penggrebekan | 6141 |
 | 4712 | 단수 | dansu | — | 17652 |
 | 4713 | 단순 | dansun | — | 1812 |
 | 4714 | 단순히 | dansunhi | — | 3609 |
 | 4715 | 단숨에 | dansume | — | 16420 |
-| 4716 | 단식 | dansik | — | 5042 |
+| 4716 | 단식 | dansik | puasa | 5042 |
 | 4717 | 단신 | dansin | — | 22558 |
 | 4718 | 단아 | dana | — | 18099 |
 | 4719 | 단양 | danyang | — | 10299 |
-| 4720 | 단어 | daneo | — | 1186 |
+| 4720 | 단어 | daneo | kata | 1186 |
 | 4721 | 단언 | daneon | — | 11650 |
 | 4722 | 단연 | danyeon | — | 13952 |
 | 4723 | 단열 | danyeol | — | 25803 |
@@ -4752,7 +4752,7 @@
 | 4739 | 단체장 | danchejang | — | 8188 |
 | 4740 | 단체전 | danchejeon | — | 14163 |
 | 4741 | 단추 | danchu | — | 6421 |
-| 4742 | 단축 | danchuk | — | 5964 |
+| 4742 | 단축 | danchuk | kontraksi | 5964 |
 | 4743 | 단축키 | danchukki | — | 22860 |
 | 4744 | 단층 | dancheung | — | 10765 |
 | 4745 | 단테 | dante | — | 12574 |
@@ -4769,7 +4769,7 @@
 | 4756 | 닫히 | dathi | — | 16653 |
 | 4757 | 닫힌 | dathin | — | 16901 |
 | 4758 | 달 | dal | bulan | 186 |
-| 4759 | 달걀 | dalgyal | — | 5965 |
+| 4759 | 달걀 | dalgyal | telur | 5965 |
 | 4760 | 달기 | dalgi | — | 18848 |
 | 4761 | 달까 | dalkka | — | 13953 |
 | 4762 | 달달 | daldal | — | 11652 |
@@ -4788,7 +4788,7 @@
 | 4775 | 달랑 | dalrang | — | 16902 |
 | 4776 | 달래 | dalrae | — | 5204 |
 | 4777 | 달랬 | dalraet | — | 17392 |
-| 4778 | 달러 | dalreo | — | 661 |
+| 4778 | 달러 | dalreo | dolar | 661 |
 | 4779 | 달려 | dalryeo | — | 3086 |
 | 4780 | 달려가 | dalryeoga | — | 6626 |
 | 4781 | 달려갈 | dalryeogal | — | 24411 |
@@ -4801,14 +4801,14 @@
 | 4788 | 달려온 | dalryeoon | — | 19065 |
 | 4789 | 달려와 | dalryeowa | — | 26517 |
 | 4790 | 달려왔 | dalryeowat | — | 16903 |
-| 4791 | 달력 | dalryeok | — | 6627 |
+| 4791 | 달력 | dalryeok | kalender | 6627 |
 | 4792 | 달렸 | dalryeot | — | 3848 |
 | 4793 | 달리 | dalri | — | 775 |
 | 4794 | 달린 | dalrin | — | 3788 |
 | 4795 | 달린다 | dalrinda | — | 12206 |
 | 4796 | 달릴 | dalril | — | 9847 |
 | 4797 | 달링 | dalring | — | 16421 |
-| 4798 | 달빛 | dalbit | — | 8605 |
+| 4798 | 달빛 | dalbit | cahaya bulan | 8605 |
 | 4799 | 달서구 | dalseogu | — | 17862 |
 | 4800 | 달성 | dalseong | — | 1494 |
 | 4801 | 달성군 | dalseonggun | — | 19628 |
@@ -4828,7 +4828,7 @@
 | 4815 | 닭고기 | dakgogi | — | 10947 |
 | 4816 | 닮 | dam | — | 2157 |
 | 4817 | 닳 | dal | — | 12022 |
-| 4818 | 담 | dam | — | 662 |
+| 4818 | 담 | dam | pagar | 662 |
 | 4819 | 담가 | damga | — | 18357 |
 | 4820 | 담겨 | damgyeo | — | 6048 |
 | 4821 | 담겼 | damgyeot | — | 25804 |
@@ -4849,7 +4849,7 @@
 | 4836 | 담아내 | damanae | — | 19904 |
 | 4837 | 담아낸 | damanaen | — | 24753 |
 | 4838 | 담양 | damyang | — | 11823 |
-| 4839 | 담요 | damyo | — | 6975 |
+| 4839 | 담요 | damyo | selimut | 6975 |
 | 4840 | 담임 | damim | — | 4887 |
 | 4841 | 담자 | damja | — | 23485 |
 | 4842 | 담장 | damjang | — | 11824 |
@@ -4873,7 +4873,7 @@
 | 4860 | 당구장 | danggujang | — | 25805 |
 | 4861 | 당국 | dangguk | — | 3789 |
 | 4862 | 당권 | danggwon | — | 22233 |
-| 4863 | 당근 | danggeun | — | 5687 |
+| 4863 | 당근 | danggeun | wortel | 5687 |
 | 4864 | 당기 | danggi | — | 5308 |
 | 4865 | 당김 | danggim | — | 23777 |
 | 4866 | 당나귀 | dangnagwi | — | 16422 |
@@ -4899,7 +4899,7 @@
 | 4886 | 당선인 | dangseonin | — | 19905 |
 | 4887 | 당선자 | dangseonja | — | 10456 |
 | 4888 | 당시 | dangsi | — | 589 |
-| 4889 | 당신 | dangsin | — | 264 |
+| 4889 | 당신 | dangsin | kamu | 264 |
 | 4890 | 당연 | dangyeon | — | 1402 |
 | 4891 | 당연히 | dangyeonhi | — | 1628 |
 | 4892 | 당원 | dangwon | — | 4326 |
@@ -4929,8 +4929,8 @@
 | 4916 | 당황 | danghwang | — | 3296 |
 | 4917 | 닻 | dat | — | 21666 |
 | 4918 | 닿 | da | — | 2321 |
-| 4919 | 대 | dae | — | 97 |
-| 4920 | 대가 | daega | — | 3018 |
+| 4919 | 대 | dae | tim | 97 |
+| 4920 | 대가 | daega | menghabiskan biaya | 3018 |
 | 4921 | 대가리 | daegari | — | 9548 |
 | 4922 | 대각선 | daegakseon | — | 18598 |
 | 4923 | 대강 | daegang | — | 6323 |
@@ -4950,14 +4950,14 @@
 | 4937 | 대구경북 | daegugyeongbuk | — | 18358 |
 | 4938 | 대구광역시 | daegugwangyeoksi | — | 14169 |
 | 4939 | 대구시 | daegusi | — | 14613 |
-| 4940 | 대국 | daeguk | — | 9549 |
+| 4940 | 대국 | daeguk | kekuatan besar | 9549 |
 | 4941 | 대국민 | daegukmin | — | 10601 |
 | 4942 | 대군 | daegun | — | 14406 |
 | 4943 | 대권 | daegwon | — | 13148 |
 | 4944 | 대극장 | daegeukjang | — | 21358 |
 | 4945 | 대금 | daegeum | — | 10000 |
 | 4946 | 대기 | daegi | — | 1495 |
-| 4947 | 대기실 | daegisil | — | 9849 |
+| 4947 | 대기실 | daegisil | ruang tunggu | 9849 |
 | 4948 | 대꾸 | daekku | — | 22559 |
 | 4949 | 대나 | daena | — | 25443 |
 | 4950 | 대나무 | daenamu | — | 8331 |
@@ -4980,7 +4980,7 @@
 | 4967 | 대도 | daedo | — | 11309 |
 | 4968 | 대동 | daedong | — | 12575 |
 | 4969 | 대동맥 | daedongmaek | — | 20455 |
-| 4970 | 대두 | daedu | — | 8606 |
+| 4970 | 대두 | daedu | kedelai | 8606 |
 | 4971 | 대등 | daedeung | — | 17393 |
 | 4972 | 대디 | daedi | — | 18599 |
 | 4973 | 대란 | daeran | — | 14171 |
@@ -4992,7 +4992,7 @@
 | 4979 | 대령 | daeryeong | — | 4565 |
 | 4980 | 대로 | daero | — | 520 |
 | 4981 | 대륙 | daeryuk | — | 4407 |
-| 4982 | 대리 | daeri | — | 2415 |
+| 4982 | 대리 | daeri | proksi | 2415 |
 | 4983 | 대리석 | daeriseok | — | 13954 |
 | 4984 | 대리인 | daeriin | — | 7212 |
 | 4985 | 대리점 | daerijeom | — | 15757 |
@@ -5001,7 +5001,7 @@
 | 4988 | 대마 | daema | — | 15289 |
 | 4989 | 대마도 | daemado | — | 17394 |
 | 4990 | 대마초 | daemacho | — | 14614 |
-| 4991 | 대만 | daeman | — | 2194 |
+| 4991 | 대만 | daeman | taiwan | 2194 |
 | 4992 | 대망 | daemang | — | 18600 |
 | 4993 | 대머리 | daemeori | — | 8607 |
 | 4994 | 대면 | daemyeon | — | 11133 |
@@ -5016,7 +5016,7 @@
 | 5003 | 대미지 | daemiji | — | 22863 |
 | 5004 | 대박 | daebak | — | 3667 |
 | 5005 | 대법관 | daebeopgwan | — | 9550 |
-| 5006 | 대법원 | daebeobwon | — | 4124 |
+| 5006 | 대법원 | daebeobwon | mahkamah agung | 4124 |
 | 5007 | 대법원장 | daebeobwonjang | — | 12025 |
 | 5008 | 대변 | daebyeon | — | 6422 |
 | 5009 | 대변인 | daebyeonin | — | 5787 |
@@ -5025,7 +5025,7 @@
 | 5012 | 대본 | daebon | — | 6142 |
 | 5013 | 대부 | daebu | — | 7672 |
 | 5014 | 대부분 | daebubun | — | 521 |
-| 5015 | 대북 | daebuk | — | 8866 |
+| 5015 | 대북 | daebuk | taipei | 8866 |
 | 5016 | 대분 | daebun | — | 26519 |
 | 5017 | 대비 | daebi | — | 1883 |
 | 5018 | 대비책 | daebichaek | — | 24413 |
@@ -5044,7 +5044,7 @@
 | 5031 | 대수 | daesu | — | 7101 |
 | 5032 | 대승 | daeseung | — | 15518 |
 | 5033 | 대시 | daesi | — | 13150 |
-| 5034 | 대신 | daesin | — | 616 |
+| 5034 | 대신 | daesin | menteri | 616 |
 | 5035 | 대안 | daean | — | 4645 |
 | 5036 | 대야 | daeya | — | 13342 |
 | 5037 | 대양 | daeyang | — | 18360 |
@@ -5061,7 +5061,7 @@
 | 5048 | 대요 | daeyo | — | 2848 |
 | 5049 | 대용 | daeyong | — | 13752 |
 | 5050 | 대용량 | daeyongryang | — | 16423 |
-| 5051 | 대우 | daeu | — | 3850 |
+| 5051 | 대우 | daeu | perlakuan | 3850 |
 | 5052 | 대웅 | daeung | — | 24754 |
 | 5053 | 대웅전 | daeungjeon | — | 23487 |
 | 5054 | 대원 | daewon | — | 3019 |
@@ -5084,18 +5084,18 @@
 | 5071 | 대장장이 | daejangjangi | — | 21049 |
 | 5072 | 대장정 | daejangjeong | — | 25086 |
 | 5073 | 대적 | daejeok | — | 11826 |
-| 5074 | 대전 | daejeon | — | 756 |
+| 5074 | 대전 | daejeon | elektrifikasi | 756 |
 | 5075 | 대전광역시 | daejeongwangyeoksi | — | 17396 |
 | 5076 | 대전시 | daejeonsi | — | 18361 |
-| 5077 | 대접 | daejeop | — | 5889 |
-| 5078 | 대조 | daejo | — | 7102 |
+| 5077 | 대접 | daejeop | traktir | 5889 |
+| 5078 | 대조 | daejo | pemeriksaan | 7102 |
 | 5079 | 대좌 | daejwa | — | 19364 |
 | 5080 | 대주 | daeju | — | 15072 |
 | 5081 | 대주교 | daejugyo | — | 17146 |
 | 5082 | 대주주 | daejuju | — | 16907 |
 | 5083 | 대중 | daejung | — | 1522 |
-| 5084 | 대중교통 | daejunggyotong | — | 9275 |
-| 5085 | 대지 | daeji | — | 6143 |
+| 5084 | 대중교통 | daejunggyotong | transportasi umum | 9275 |
+| 5085 | 대지 | daeji | darat | 6143 |
 | 5086 | 대지진 | daejijin | — | 8332 |
 | 5087 | 대진 | daejin | — | 15758 |
 | 5088 | 대차 | daecha | — | 16655 |
@@ -5120,14 +5120,14 @@
 | 5107 | 대칭 | daeching | — | 13537 |
 | 5108 | 대타 | daeta | — | 15073 |
 | 5109 | 대통 | daetong | — | 23176 |
-| 5110 | 대통령 | daetongryeong | — | 362 |
+| 5110 | 대통령 | daetongryeong | presiden | 362 |
 | 5111 | 대통령령 | daetongryeongryeong | — | 13956 |
 | 5112 | 대파 | daepa | — | 12951 |
 | 5113 | 대판 | daepan | — | 25446 |
 | 5114 | 대패 | daepae | — | 20179 |
 | 5115 | 대포 | daepo | — | 7447 |
 | 5116 | 대폭 | daepok | — | 6976 |
-| 5117 | 대표 | daepyo | — | 245 |
+| 5117 | 대표 | daepyo | wakil | 245 |
 | 5118 | 대표단 | daepyodan | — | 11464 |
 | 5119 | 대표부 | daepyobu | — | 21050 |
 | 5120 | 대표자 | daepyoja | — | 9552 |
@@ -5139,11 +5139,11 @@
 | 5126 | 대학가 | daehakga | — | 20180 |
 | 5127 | 대학교 | daehakgyo | — | 809 |
 | 5128 | 대학살 | daehaksal | — | 15519 |
-| 5129 | 대학생 | daehaksaeng | — | 2756 |
+| 5129 | 대학생 | daehaksaeng | mahasiswa | 2756 |
 | 5130 | 대학원 | daehagwon | — | 2673 |
 | 5131 | 대학원생 | daehagwonsaeng | — | 15520 |
 | 5132 | 대한 | daehan | — | 155 |
-| 5133 | 대한민국 | daehanminguk | — | 726 |
+| 5133 | 대한민국 | daehanminguk | republik korea | 726 |
 | 5134 | 대한제국 | daehanjeguk | — | 23177 |
 | 5135 | 대한체육회 | daehancheyukhoe | — | 20765 |
 | 5136 | 대한축구협회 | daehanchukguhyeophoe | — | 21360 |
@@ -5160,23 +5160,23 @@
 | 5147 | 대행사 | daehaengsa | — | 23178 |
 | 5148 | 대혁명 | daehyeokmyeong | — | 25807 |
 | 5149 | 대현 | daehyeon | — | 19909 |
-| 5150 | 대형 | daehyeong | — | 2113 |
+| 5150 | 대형 | daehyeong | formasi | 2113 |
 | 5151 | 대호 | daeho | — | 19910 |
 | 5152 | 대화 | daehwa | — | 702 |
 | 5153 | 대화방 | daehwabang | — | 9414 |
 | 5154 | 대회 | daehoe | — | 537 |
 | 5155 | 대회장 | daehoejang | — | 25447 |
-| 5156 | 댁 | daek | — | 6221 |
+| 5156 | 댁 | daek | rumah | 6221 |
 | 5157 | 댄 | daen | — | 3612 |
 | 5158 | 댄다 | daenda | — | 14410 |
-| 5159 | 댄서 | daenseo | — | 8333 |
-| 5160 | 댄스 | daenseu | — | 2272 |
+| 5159 | 댄서 | daenseo | penari | 8333 |
+| 5160 | 댄스 | daenseu | tari | 2272 |
 | 5161 | 댄싱 | daensing | — | 12207 |
 | 5162 | 댈 | dael | — | 7104 |
 | 5163 | 댈러스 | daelreoseu | — | 17655 |
 | 5164 | 댐 | daem | — | 4126 |
 | 5165 | 댓 | daet | — | 6144 |
-| 5166 | 댓글 | daetgeul | — | 2630 |
+| 5166 | 댓글 | daetgeul | komentar | 2630 |
 | 5167 | 댔 | daet | — | 6049 |
 | 5168 | 댕 | daeng | — | 20458 |
 | 5169 | 댕기 | daenggi | — | 18601 |
@@ -5221,7 +5221,7 @@
 | 5208 | 더치 | deochi | — | 23489 |
 | 5209 | 더킹 | deoking | — | 24416 |
 | 5210 | 더프 | deopeu | — | 24757 |
-| 5211 | 덕 | deok | — | 1884 |
+| 5211 | 덕 | deok | kebajikan | 1884 |
 | 5212 | 덕목 | deokmok | — | 23780 |
 | 5213 | 덕분 | deokbun | — | 1403 |
 | 5214 | 덕수궁 | deoksugung | — | 19913 |
@@ -5295,7 +5295,7 @@
 | 5282 | 데미지 | demiji | — | 9276 |
 | 5283 | 데바 | deba | — | 18852 |
 | 5284 | 데보라 | debora | — | 21669 |
-| 5285 | 데뷔 | debwi | — | 1119 |
+| 5285 | 데뷔 | debwi | debut | 1119 |
 | 5286 | 데뷔작 | debwijak | — | 17867 |
 | 5287 | 데브 | debeu | — | 17868 |
 | 5288 | 데비 | debi | — | 11312 |
@@ -5321,7 +5321,7 @@
 | 5308 | 데이지 | deiji | — | 12209 |
 | 5309 | 데이터 | deiteo | — | 1213 |
 | 5310 | 데이터베이스 | deiteobeiseu | — | 4328 |
-| 5311 | 데이트 | deiteu | — | 1345 |
+| 5311 | 데이트 | deiteu | kencan | 1345 |
 | 5312 | 데인 | dein | — | 16656 |
 | 5313 | 데일 | deil | — | 10604 |
 | 5314 | 데일리 | deilri | — | 2757 |
@@ -5333,12 +5333,12 @@
 | 5320 | 덱 | dek | — | 8190 |
 | 5321 | 덱스 | dekseu | — | 22562 |
 | 5322 | 덴 | den | — | 3477 |
-| 5323 | 덴마크 | denmakeu | — | 6629 |
+| 5323 | 덴마크 | denmakeu | denmark | 6629 |
 | 5324 | 덴버 | denbeo | — | 12386 |
 | 5325 | 델 | del | — | 3297 |
 | 5326 | 델라 | delra | — | 21671 |
 | 5327 | 델리 | delri | — | 12027 |
-| 5328 | 델타 | delta | — | 6851 |
+| 5328 | 델타 | delta | kuala | 6851 |
 | 5329 | 뎀 | dem | — | 15968 |
 | 5330 | 뎁 | dep | — | 10004 |
 | 5331 | 뎅 | deng | — | 19068 |
@@ -5355,25 +5355,25 @@
 | 5342 | 도구 | dogu | — | 2461 |
 | 5343 | 도금 | dogeum | — | 16190 |
 | 5344 | 도기 | dogi | — | 25810 |
-| 5345 | 도깨비 | dokkaebi | — | 8336 |
-| 5346 | 도끼 | dokki | — | 7675 |
+| 5345 | 도깨비 | dokkaebi | monster | 8336 |
+| 5346 | 도끼 | dokki | kapak | 7675 |
 | 5347 | 도나 | dona | — | 19069 |
 | 5348 | 도나텔로 | donatelro | — | 23492 |
 | 5349 | 도난 | donan | — | 7950 |
 | 5350 | 도날드 | donaldeu | — | 21361 |
 | 5351 | 도너츠 | doneocheu | — | 26523 |
 | 5352 | 도널드 | doneoldeu | — | 6325 |
-| 5353 | 도넛 | doneot | — | 8465 |
+| 5353 | 도넛 | doneot | donat | 8465 |
 | 5354 | 도는 | doneun | — | 7552 |
 | 5355 | 도니 | doni | — | 8062 |
 | 5356 | 도다리 | dodari | — | 23493 |
-| 5357 | 도달 | dodal | — | 2960 |
+| 5357 | 도달 | dodal | kedatangan | 2960 |
 | 5358 | 도당 | dodang | — | 10005 |
 | 5359 | 도대체 | dodaeche | — | 2158 |
 | 5360 | 도덕 | dodeok | — | 3730 |
 | 5361 | 도데체 | dodeche | — | 22238 |
 | 5362 | 도도 | dodo | — | 9851 |
-| 5363 | 도둑 | doduk | — | 8063 |
+| 5363 | 도둑 | doduk | pencuri | 8063 |
 | 5364 | 도둑놈 | doduknom | — | 20182 |
 | 5365 | 도둑맞 | dodukmat | — | 24418 |
 | 5366 | 도둑질 | dodukjil | — | 18104 |
@@ -5390,7 +5390,7 @@
 | 5377 | 도로 | doro | — | 1091 |
 | 5378 | 도로공사 | dorogongsa | — | 17656 |
 | 5379 | 도로시 | dorosi | — | 13539 |
-| 5380 | 도록 | dorok | — | 246 |
+| 5380 | 도록 | dorok | atlas | 246 |
 | 5381 | 도루 | doru | — | 7553 |
 | 5382 | 도르 | doreu | — | 6739 |
 | 5383 | 도리 | dori | — | 4409 |
@@ -5399,7 +5399,7 @@
 | 5386 | 도립 | dorip | — | 16424 |
 | 5387 | 도마 | doma | — | 10304 |
 | 5388 | 도마뱀 | domabaem | — | 12578 |
-| 5389 | 도망 | domang | — | 3128 |
+| 5389 | 도망 | domang | desersi | 3128 |
 | 5390 | 도망가 | domangga | — | 5044 |
 | 5391 | 도망간 | domanggan | — | 22563 |
 | 5392 | 도망갈 | domanggal | — | 20183 |
@@ -5409,7 +5409,7 @@
 | 5396 | 도망친 | domangchin | — | 17870 |
 | 5397 | 도맡 | domat | — | 19070 |
 | 5398 | 도매 | domae | — | 12580 |
-| 5399 | 도메인 | domein | — | 6425 |
+| 5399 | 도메인 | domein | ranah | 6425 |
 | 5400 | 도면 | domyeon | — | 12210 |
 | 5401 | 도모 | domo | — | 5583 |
 | 5402 | 도무지 | domuji | — | 11313 |
@@ -5421,7 +5421,7 @@
 | 5408 | 도민 | domin | — | 11467 |
 | 5409 | 도밍고 | dominggo | — | 23183 |
 | 5410 | 도박 | dobak | — | 4059 |
-| 5411 | 도발 | dobal | — | 7805 |
+| 5411 | 도발 | dobal | provokasi | 7805 |
 | 5412 | 도배 | dobae | — | 13151 |
 | 5413 | 도보 | dobo | — | 10605 |
 | 5414 | 도봉 | dobong | — | 12581 |
@@ -5438,11 +5438,11 @@
 | 5425 | 도수 | dosu | — | 16659 |
 | 5426 | 도스 | doseu | — | 10305 |
 | 5427 | 도슨 | doseun | — | 20767 |
-| 5428 | 도시 | dosi | — | 373 |
+| 5428 | 도시 | dosi | kota | 373 |
 | 5429 | 도시락 | dosirak | — | 6426 |
 | 5430 | 도시바 | dosiba | — | 26525 |
 | 5431 | 도식 | dosik | — | 19636 |
-| 5432 | 도심 | dosim | — | 6050 |
+| 5432 | 도심 | dosim | pusat kota | 6050 |
 | 5433 | 도안 | doan | — | 16192 |
 | 5434 | 도야 | doya | — | 18853 |
 | 5435 | 도약 | doyak | — | 10606 |
@@ -5470,19 +5470,19 @@
 | 5457 | 도장 | dojang | — | 4890 |
 | 5458 | 도저히 | dojeohi | — | 4566 |
 | 5459 | 도적 | dojeok | — | 15969 |
-| 5460 | 도전 | dojeon | — | 2114 |
+| 5460 | 도전 | dojeon | tantangan | 2114 |
 | 5461 | 도전자 | dojeonja | — | 25812 |
 | 5462 | 도정 | dojeong | — | 14415 |
 | 5463 | 도주 | doju | — | 10006 |
 | 5464 | 도중 | dojung | — | 3298 |
 | 5465 | 도지사 | dojisa | — | 14172 |
 | 5466 | 도진 | dojin | — | 19368 |
-| 5467 | 도착 | dochak | — | 948 |
+| 5467 | 도착 | dochak | kedatangan | 948 |
 | 5468 | 도처 | docheo | — | 16426 |
 | 5469 | 도청 | docheong | — | 5399 |
 | 5470 | 도출 | dochul | — | 11314 |
 | 5471 | 도치 | dochi | — | 22565 |
-| 5472 | 도쿄 | dokyo | — | 1885 |
+| 5472 | 도쿄 | dokyo | tokyo | 1885 |
 | 5473 | 도키 | doki | — | 19637 |
 | 5474 | 도킹 | doking | — | 17398 |
 | 5475 | 도타 | dota | — | 23784 |
@@ -5511,7 +5511,7 @@
 | 5498 | 독단 | dokdan | — | 17150 |
 | 5499 | 독도 | dokdo | — | 5492 |
 | 5500 | 독려 | dokryeo | — | 11316 |
-| 5501 | 독립 | dokrip | — | 1436 |
+| 5501 | 독립 | dokrip | kemerdekaan | 1436 |
 | 5502 | 독립군 | dokripgun | — | 15522 |
 | 5503 | 독립기념일 | dokripginyeomil | — | 22868 |
 | 5504 | 독립선언서 | dokripseoneonseo | — | 21952 |
@@ -5521,7 +5521,7 @@
 | 5508 | 독보 | dokbo | — | 12211 |
 | 5509 | 독사 | doksa | — | 15523 |
 | 5510 | 독살 | doksal | — | 13345 |
-| 5511 | 독서 | dokseo | — | 6051 |
+| 5511 | 독서 | dokseo | kemampuan membaca | 6051 |
 | 5512 | 독서실 | dokseosil | — | 18105 |
 | 5513 | 독설 | dokseol | — | 21055 |
 | 5514 | 독성 | dokseong | — | 6630 |
@@ -5532,14 +5532,14 @@
 | 5519 | 독신 | doksin | — | 18857 |
 | 5520 | 독실 | doksil | — | 16193 |
 | 5521 | 독약 | dogyak | — | 22869 |
-| 5522 | 독일 | dogil | — | 1058 |
+| 5522 | 독일 | dogil | jerman | 1058 |
 | 5523 | 독일군 | dogilgun | — | 8610 |
-| 5524 | 독일어 | dogireo | — | 8466 |
+| 5524 | 독일어 | dogireo | bahasa jerman | 8466 |
 | 5525 | 독일인 | dogirin | — | 12212 |
-| 5526 | 독자 | dokja | — | 2571 |
+| 5526 | 독자 | dokja | pembaca | 2571 |
 | 5527 | 독재 | dokjae | — | 4811 |
 | 5528 | 독재자 | dokjaeja | — | 11317 |
-| 5529 | 독점 | dokjeom | — | 4726 |
+| 5529 | 독점 | dokjeom | monopoli | 4726 |
 | 5530 | 독주 | dokju | — | 14618 |
 | 5531 | 독차지 | dokchaji | — | 20463 |
 | 5532 | 독창 | dokchang | — | 8868 |
@@ -5560,7 +5560,7 @@
 | 5547 | 돌 | dol | batu | 572 |
 | 5548 | 돌격 | dolgyeok | — | 7806 |
 | 5549 | 돌격대 | dolgyeokdae | — | 19919 |
-| 5550 | 돌고래 | dolgorae | — | 7314 |
+| 5550 | 돌고래 | dolgorae | lumba-lumba | 7314 |
 | 5551 | 돌기 | dolgi | — | 8995 |
 | 5552 | 돌돌 | doldol | — | 25813 |
 | 5553 | 돌려 | dolryeo | — | 1957 |
@@ -5617,7 +5617,7 @@
 | 5604 | 돌파구 | dolpagu | — | 17872 |
 | 5605 | 돌풍 | dolpung | — | 13540 |
 | 5606 | 돌핀 | dolpin | — | 16427 |
-| 5607 | 돔 | dom | — | 3022 |
+| 5607 | 돔 | dom | kubah | 3022 |
 | 5608 | 돕 | dop | — | 1725 |
 | 5609 | 돗 | dot | — | 19639 |
 | 5610 | 돗자리 | dotjari | — | 25815 |
@@ -5628,20 +5628,20 @@
 | 5615 | 동강 | donggang | — | 16909 |
 | 5616 | 동거 | donggeo | — | 6852 |
 | 5617 | 동결 | donggyeol | — | 6980 |
-| 5618 | 동경 | donggyeong | — | 6223 |
-| 5619 | 동계 | donggye | — | 4891 |
+| 5618 | 동경 | donggyeong | tokyo | 6223 |
+| 5619 | 동계 | donggye | musim dingin | 4891 |
 | 5620 | 동공 | donggong | — | 10769 |
 | 5621 | 동교 | donggyo | — | 22239 |
 | 5622 | 동교동 | donggyodong | — | 23495 |
-| 5623 | 동구 | donggu | — | 5493 |
+| 5623 | 동구 | donggu | eropa timur | 5493 |
 | 5624 | 동국 | dongguk | — | 8611 |
-| 5625 | 동굴 | donggul | — | 4183 |
+| 5625 | 동굴 | donggul | gua | 4183 |
 | 5626 | 동그라미 | donggeurami | — | 18603 |
 | 5627 | 동그란 | donggeuran | — | 18604 |
 | 5628 | 동그랗 | donggeura | — | 25449 |
 | 5629 | 동급 | donggeup | — | 10770 |
 | 5630 | 동급생 | donggeupsaeng | — | 22571 |
-| 5631 | 동기 | donggi | — | 2573 |
+| 5631 | 동기 | donggi | motivasi | 2573 |
 | 5632 | 동남 | dongnam | — | 11829 |
 | 5633 | 동남아 | dongnama | — | 10147 |
 | 5634 | 동남아시아 | dongnamasia | — | 11318 |
@@ -5674,20 +5674,20 @@
 | 5661 | 동민 | dongmin | — | 22572 |
 | 5662 | 동반 | dongban | — | 4812 |
 | 5663 | 동반자 | dongbanja | — | 9277 |
-| 5664 | 동방 | dongbang | — | 7216 |
+| 5664 | 동방 | dongbang | timur | 7216 |
 | 5665 | 동방신기 | dongbangsingi | — | 11471 |
 | 5666 | 동백 | dongbaek | — | 13959 |
 | 5667 | 동백꽃 | dongbaekkkot | — | 22872 |
 | 5668 | 동복 | dongbok | — | 21953 |
 | 5669 | 동봉 | dongbong | — | 18605 |
-| 5670 | 동부 | dongbu | — | 3540 |
+| 5670 | 동부 | dongbu | timur | 3540 |
 | 5671 | 동북 | dongbuk | — | 11319 |
 | 5672 | 동북부 | dongbukbu | — | 25450 |
 | 5673 | 동북아 | dongbuga | — | 15293 |
 | 5674 | 동사 | dongsa | — | 8065 |
 | 5675 | 동사무소 | dongsamuso | — | 22573 |
 | 5676 | 동산 | dongsan | — | 8869 |
-| 5677 | 동상 | dongsang | — | 5967 |
+| 5677 | 동상 | dongsang | radang dingin | 5967 |
 | 5678 | 동상이몽 | dongsangimong | — | 22873 |
 | 5679 | 동생 | dongsaeng | — | 727 |
 | 5680 | 동서 | dongseo | — | 7105 |
@@ -5695,7 +5695,7 @@
 | 5682 | 동석 | dongseok | — | 23496 |
 | 5683 | 동선 | dongseon | — | 11655 |
 | 5684 | 동성 | dongseong | — | 5494 |
-| 5685 | 동성애 | dongseongae | — | 5125 |
+| 5685 | 동성애 | dongseongae | homoseksualitas | 5125 |
 | 5686 | 동성애자 | dongseongaeja | — | 6854 |
 | 5687 | 동수 | dongsu | — | 24422 |
 | 5688 | 동승 | dongseung | — | 23497 |
@@ -5705,12 +5705,12 @@
 | 5692 | 동식물 | dongsikmul | — | 17874 |
 | 5693 | 동신 | dongsin | — | 23184 |
 | 5694 | 동심 | dongsim | — | 17404 |
-| 5695 | 동아 | donga | — | 6741 |
+| 5695 | 동아 | donga | asia timur | 6741 |
 | 5696 | 동아리 | dongari | — | 4727 |
-| 5697 | 동아시아 | dongasia | — | 6539 |
+| 5697 | 동아시아 | dongasia | asia timur | 6539 |
 | 5698 | 동아일보 | dongailbo | — | 8727 |
 | 5699 | 동안 | dongan | — | 225 |
-| 5700 | 동양 | dongyang | — | 3791 |
+| 5700 | 동양 | dongyang | timur | 3791 |
 | 5701 | 동양인 | dongyangin | — | 14619 |
 | 5702 | 동업 | dongeop | — | 19370 |
 | 5703 | 동업자 | dongeopja | — | 23787 |
@@ -5722,7 +5722,7 @@
 | 5709 | 동원 | dongwon | — | 3087 |
 | 5710 | 동위 | dongwi | — | 17658 |
 | 5711 | 동유럽 | dongyureop | — | 12583 |
-| 5712 | 동의 | dongui | — | 1437 |
+| 5712 | 동의 | dongui | persetujuan | 1437 |
 | 5713 | 동의서 | donguiseo | — | 16196 |
 | 5714 | 동의어 | donguieo | — | 25091 |
 | 5715 | 동이 | dongi | — | 10009 |
@@ -5745,7 +5745,7 @@
 | 5732 | 동족 | dongjok | — | 14175 |
 | 5733 | 동종 | dongjong | — | 13541 |
 | 5734 | 동주 | dongju | — | 21955 |
-| 5735 | 동지 | dongji | — | 4184 |
+| 5735 | 동지 | dongji | kamerad | 4184 |
 | 5736 | 동진 | dongjin | — | 22875 |
 | 5737 | 동질 | dongjil | — | 18365 |
 | 5738 | 동쪽 | dongjjok | — | 3129 |
@@ -5758,7 +5758,7 @@
 | 5745 | 동침 | dongchim | — | 25092 |
 | 5746 | 동탄 | dongtan | — | 8338 |
 | 5747 | 동태 | dongtae | — | 19372 |
-| 5748 | 동포 | dongpo | — | 9132 |
+| 5748 | 동포 | dongpo | kompatriot | 9132 |
 | 5749 | 동하 | dongha | — | 20465 |
 | 5750 | 동학 | donghak | — | 13754 |
 | 5751 | 동한 | donghan | — | 23788 |
@@ -5789,7 +5789,7 @@
 | 5776 | 됐으니 | dwaesseuni | — | 17875 |
 | 5777 | 됐으며 | dwaesseumyeo | — | 6855 |
 | 5778 | 되 | doe | — | 29 |
-| 5779 | 되게 | doege | — | 2159 |
+| 5779 | 되게 | doege | sumur | 2159 |
 | 5780 | 되돌 | doedol | — | 7954 |
 | 5781 | 되돌려 | doedolryeo | — | 10951 |
 | 5782 | 되돌릴 | doedolril | — | 16662 |
@@ -5829,7 +5829,7 @@
 | 5816 | 됩니까 | doepnikka | — | 10771 |
 | 5817 | 됩니다 | doepnida | — | 501 |
 | 5818 | 됬 | doet | — | 3407 |
-| 5819 | 두 | du | — | 98 |
+| 5819 | 두 | du | dua | 98 |
 | 5820 | 두각 | dugak | — | 15076 |
 | 5821 | 두근두근 | dugeundugeun | — | 10306 |
 | 5822 | 두기 | dugi | — | 23499 |
@@ -5875,7 +5875,7 @@
 | 5862 | 두툼 | dutum | — | 21675 |
 | 5863 | 두피 | dupi | — | 14417 |
 | 5864 | 둑 | duk | — | 5969 |
-| 5865 | 둔 | dun | — | 1924 |
+| 5865 | 둔 | dun | gumuk | 1924 |
 | 5866 | 둔갑 | dungap | — | 18109 |
 | 5867 | 둔다 | dunda | — | 7955 |
 | 5868 | 둔화 | dunhwa | — | 26531 |
@@ -5888,14 +5888,14 @@
 | 5875 | 둘러싸인 | dulreossain | — | 12960 |
 | 5876 | 둘러싼 | dulreossan | — | 4185 |
 | 5877 | 둘레 | dulre | — | 11656 |
-| 5878 | 둘째 | duljjae | — | 2633 |
+| 5878 | 둘째 | duljjae | kedua | 2633 |
 | 5879 | 둠 | dum | — | 8340 |
 | 5880 | 둡니다 | dupnida | — | 16913 |
 | 5881 | 둥 | dung | — | 6540 |
 | 5882 | 둥근 | dunggeun | — | 9555 |
 | 5883 | 둥글 | dunggeul | — | 9708 |
 | 5884 | 둥둥 | dungdung | — | 24112 |
-| 5885 | 둥지 | dungji | — | 6982 |
+| 5885 | 둥지 | dungji | sarang | 6982 |
 | 5886 | 둬 | dwo | — | 6225 |
 | 5887 | 둬라 | dwora | — | 26532 |
 | 5888 | 둬서 | dwoseo | — | 16914 |
@@ -5917,7 +5917,7 @@
 | 5904 | 뒤진 | dwijin | — | 20467 |
 | 5905 | 뒤집 | dwijip | — | 3613 |
 | 5906 | 뒤집어쓰 | dwijibeosseu | — | 22245 |
-| 5907 | 뒤쪽 | dwijjok | — | 6541 |
+| 5907 | 뒤쪽 | dwijjok | belakang | 6541 |
 | 5908 | 뒤쫓 | dwijjot | — | 17406 |
 | 5909 | 뒤쳐지 | dwichyeoji | — | 24765 |
 | 5910 | 뒤통수 | dwitongsu | — | 11475 |
@@ -5999,7 +5999,7 @@
 | 5986 | 드로 | deuro | — | 13755 |
 | 5987 | 드로이드 | deuroideu | — | 25455 |
 | 5988 | 드로잉 | deuroing | — | 10773 |
-| 5989 | 드론 | deuron | — | 6053 |
+| 5989 | 드론 | deuron | dron | 6053 |
 | 5990 | 드롭 | deurop | — | 10308 |
 | 5991 | 드루 | deuru | — | 7106 |
 | 5992 | 드루이드 | deuruideu | — | 25096 |
@@ -6028,7 +6028,7 @@
 | 6015 | 드와이트 | deuwaiteu | — | 18861 |
 | 6016 | 득 | deuk | — | 5045 |
 | 6017 | 득실 | deuksil | — | 18368 |
-| 6018 | 득점 | deukjeom | — | 4961 |
+| 6018 | 득점 | deukjeom | partitur | 4961 |
 | 6019 | 득표 | deukpyo | — | 14418 |
 | 6020 | 득표율 | deukpyoyul | — | 16199 |
 | 6021 | 든 | deun | — | 343 |
@@ -6126,11 +6126,11 @@
 | 6113 | 등 | deung | punggung | 84 |
 | 6114 | 등교 | deunggyo | — | 13544 |
 | 6115 | 등극 | deunggeuk | — | 8191 |
-| 6116 | 등급 | deunggeup | — | 1785 |
+| 6116 | 등급 | deunggeup | kelas | 1785 |
 | 6117 | 등기 | deunggi | — | 5047 |
 | 6118 | 등단 | deungdan | — | 14819 |
 | 6119 | 등대 | deungdae | — | 13545 |
-| 6120 | 등등 | deungdeung | — | 3352 |
+| 6120 | 등등 | deungdeung | dan sebagainya | 3352 |
 | 6121 | 등록 | deungrok | — | 1466 |
 | 6122 | 등록금 | deungrokgeum | — | 9420 |
 | 6123 | 등록번호 | deungrokbeonho | — | 20471 |
@@ -6167,7 +6167,7 @@
 | 6154 | 디스코 | diseuko | — | 17409 |
 | 6155 | 디스크 | diseukeu | — | 3302 |
 | 6156 | 디스토피아 | diseutopia | — | 26535 |
-| 6157 | 디스플레이 | diseupeulrei | — | 6054 |
+| 6157 | 디스플레이 | diseupeulrei | layar | 6054 |
 | 6158 | 디시 | disi | — | 11321 |
 | 6159 | 디아 | dia | — | 4962 |
 | 6160 | 디아나 | diana | — | 24427 |
@@ -6187,7 +6187,7 @@
 | 6174 | 디즈니 | dijeuni | — | 4259 |
 | 6175 | 디지 | diji | — | 12390 |
 | 6176 | 디지몬 | dijimon | — | 11657 |
-| 6177 | 디지털 | dijiteol | — | 1371 |
+| 6177 | 디지털 | dijiteol | digital | 1371 |
 | 6178 | 디카프리오 | dikapeurio | — | 25825 |
 | 6179 | 디터 | diteo | — | 24117 |
 | 6180 | 디테일 | diteil | — | 8614 |
@@ -6225,7 +6225,7 @@
 | 6212 | 따라갈 | ttaragal | — | 13546 |
 | 6213 | 따라갔 | ttaragat | — | 19374 |
 | 6214 | 따라붙 | ttarabut | — | 19073 |
-| 6215 | 따라서 | ttaraseo | — | 927 |
+| 6215 | 따라서 | ttaraseo | akibat | 927 |
 | 6216 | 따라야 | ttaraya | — | 10149 |
 | 6217 | 따라오 | ttarao | — | 9712 |
 | 6218 | 따라올 | ttaraol | — | 21064 |
@@ -6263,17 +6263,17 @@
 | 6250 | 딸려 | ttalryeo | — | 18371 |
 | 6251 | 딸린 | ttalrin | — | 14179 |
 | 6252 | 딸아이 | ttarai | — | 13757 |
-| 6253 | 땀 | ttam | — | 3023 |
+| 6253 | 땀 | ttam | keringat | 3023 |
 | 6254 | 땄 | ttat | — | 8194 |
 | 6255 | 땅 | ttang | — | 811 |
 | 6256 | 땅굴 | ttanggul | — | 23504 |
 | 6257 | 땅바닥 | ttangbadak | — | 22249 |
 | 6258 | 땅볼 | ttangbol | — | 25460 |
-| 6259 | 땅콩 | ttangkong | — | 8615 |
+| 6259 | 땅콩 | ttangkong | kacang tanah | 8615 |
 | 6260 | 땋 | tta | — | 18372 |
-| 6261 | 때 | ttae | — | 71 |
+| 6261 | 때 | ttae | jaman | 71 |
 | 6262 | 때는 | ttaeneun | — | 26851 |
-| 6263 | 때때로 | ttaettaero | — | 5790 |
+| 6263 | 때때로 | ttaettaero | kadang | 5790 |
 | 6264 | 때려 | ttaeryeo | — | 3851 |
 | 6265 | 때려서 | ttaeryeoseo | — | 25830 |
 | 6266 | 때렸 | ttaeryeot | — | 10957 |
@@ -6360,17 +6360,17 @@
 | 6347 | 뗏목 | ttetmok | — | 25832 |
 | 6348 | 뗐 | ttet | — | 18115 |
 | 6349 | 또 | tto | — | 152 |
-| 6350 | 또는 | ttoneun | — | 288 |
+| 6350 | 또는 | ttoneun | atau | 288 |
 | 6351 | 또라이 | ttorai | — | 10612 |
-| 6352 | 또래 | ttorae | — | 8470 |
+| 6352 | 또래 | ttorae | sebaya | 8470 |
 | 6353 | 또렷 | ttoryeot | — | 17660 |
 | 6354 | 또한 | ttohan | — | 277 |
 | 6355 | 똑 | ttok | — | 6635 |
 | 6356 | 똑같 | ttokgat | — | 1467 |
 | 6357 | 똑같이 | ttokgati | — | 3353 |
-| 6358 | 똑똑 | ttokttok | — | 3733 |
+| 6358 | 똑똑 | ttokttok | woi woi | 3733 |
 | 6359 | 똑똑히 | ttokttokhi | — | 17882 |
-| 6360 | 똑바로 | ttokbaro | — | 6227 |
+| 6360 | 똑바로 | ttokbaro | lurus | 6227 |
 | 6361 | 똘 | ttol | — | 17883 |
 | 6362 | 똘똘 | ttolttol | — | 15764 |
 | 6363 | 똥 | ttong | — | 2322 |
@@ -6471,11 +6471,11 @@
 | 6458 | 라떼 | ratte | — | 10959 |
 | 6459 | 라라 | rara | — | 6746 |
 | 6460 | 라리 | rari | — | 6228 |
-| 6461 | 라마 | rama | — | 8732 |
+| 6461 | 라마 | rama | roma | 8732 |
 | 6462 | 라메 | rame | — | 22580 |
 | 6463 | 라멘 | ramen | — | 13758 |
 | 6464 | 라며 | ramyeo | — | 1587 |
-| 6465 | 라면 | ramyeon | — | 391 |
+| 6465 | 라면 | ramyeon | mi instan | 391 |
 | 6466 | 라면서 | ramyeonseo | — | 4568 |
 | 6467 | 라미 | rami | — | 12035 |
 | 6468 | 라바 | raba | — | 12036 |
@@ -6510,9 +6510,9 @@
 | 6497 | 라이더 | raideo | — | 6636 |
 | 6498 | 라이드 | raideu | — | 12219 |
 | 6499 | 라이벌 | raibeol | — | 7679 |
-| 6500 | 라이브 | raibeu | — | 1372 |
-| 6501 | 라이브러리 | raibeureori | — | 6148 |
-| 6502 | 라이선스 | raiseonseu | — | 8616 |
+| 6500 | 라이브 | raibeu | langsung | 1372 |
+| 6501 | 라이브러리 | raibeureori | pustaka | 6148 |
+| 6502 | 라이선스 | raiseonseu | lisensi | 8616 |
 | 6503 | 라이센스 | raisenseu | — | 11835 |
 | 6504 | 라이스 | raiseu | — | 14421 |
 | 6505 | 라이어 | raieo | — | 23191 |
@@ -6537,7 +6537,7 @@
 | 6524 | 라일라 | railra | — | 26159 |
 | 6525 | 라일락 | railrak | — | 26538 |
 | 6526 | 라일리 | railri | — | 16201 |
-| 6527 | 라임 | raim | — | 8342 |
+| 6527 | 라임 | raim | kapur | 8342 |
 | 6528 | 라자 | raja | — | 20194 |
 | 6529 | 라즈 | rajeu | — | 13963 |
 | 6530 | 라즈베리 | rajeuberi | — | 19077 |
@@ -6560,7 +6560,7 @@
 | 6547 | 라피 | rapi | — | 21964 |
 | 6548 | 라흐 | raheu | — | 16667 |
 | 6549 | 라흐마니노프 | raheumaninopeu | — | 25465 |
-| 6550 | 락 | rak | — | 2512 |
+| 6550 | 락 | rak | musik rok | 2512 |
 | 6551 | 락스 | rakseu | — | 15767 |
 | 6552 | 란 | ran | — | 319 |
 | 6553 | 란다 | randa | — | 3917 |
@@ -6593,7 +6593,7 @@
 | 6580 | 래야 | raeya | — | 23506 |
 | 6581 | 래요 | raeyo | — | 2117 |
 | 6582 | 래이 | raei | — | 25102 |
-| 6583 | 래퍼 | raepeo | — | 4569 |
+| 6583 | 래퍼 | raepeo | raper | 4569 |
 | 6584 | 래핑 | raeping | — | 22582 |
 | 6585 | 랜 | raen | — | 4330 |
 | 6586 | 랜다 | raenda | — | 23192 |
@@ -6611,7 +6611,7 @@
 | 6598 | 램 | raem | — | 5128 |
 | 6599 | 램지 | raemji | — | 17885 |
 | 6600 | 램프 | raempeu | — | 6986 |
-| 6601 | 랩 | raep | — | 2574 |
+| 6601 | 랩 | raep | laboratorium | 2574 |
 | 6602 | 랩소디 | raepsodi | — | 22256 |
 | 6603 | 랩스 | raepseu | — | 25103 |
 | 6604 | 랩터 | raepteo | — | 21379 |
@@ -6621,7 +6621,7 @@
 | 6608 | 랬지 | raetji | — | 26160 |
 | 6609 | 랭 | raeng | — | 4964 |
 | 6610 | 랭크 | raengkeu | — | 6857 |
-| 6611 | 랭킹 | raengking | — | 3918 |
+| 6611 | 랭킹 | raengking | peringkat | 3918 |
 | 6612 | 랴 | rya | — | 6149 |
 | 6613 | 랴오닝 | ryaoning | — | 21680 |
 | 6614 | 량 | ryang | — | 2274 |
@@ -6639,7 +6639,7 @@
 | 6626 | 러쉬 | reoswi | — | 9858 |
 | 6627 | 러스 | reoseu | — | 7680 |
 | 6628 | 러시 | reosi | — | 10779 |
-| 6629 | 러시아 | reosia | — | 436 |
+| 6629 | 러시아 | reosia | rusia | 436 |
 | 6630 | 러시아어 | reosiaeo | — | 11479 |
 | 6631 | 러시아인 | reosiain | — | 13549 |
 | 6632 | 러시안 | reosian | — | 21681 |
@@ -6655,7 +6655,7 @@
 | 6642 | 런 | reon | — | 2161 |
 | 6643 | 런닝 | reonning | — | 16207 |
 | 6644 | 런닝맨 | reonningmaen | — | 11480 |
-| 6645 | 런던 | reondeon | — | 1850 |
+| 6645 | 런던 | reondeon | london | 1850 |
 | 6646 | 런지 | reonji | — | 14185 |
 | 6647 | 런처 | reoncheo | — | 25838 |
 | 6648 | 런타임 | reontaim | — | 21965 |
@@ -6704,12 +6704,12 @@
 | 6691 | 레슬러 | reseulreo | — | 17160 |
 | 6692 | 레슬리 | reseulri | — | 12780 |
 | 6693 | 레슬링 | reseulring | — | 12038 |
-| 6694 | 레시피 | resipi | — | 6858 |
+| 6694 | 레시피 | resipi | resep | 6858 |
 | 6695 | 레아 | rea | — | 13159 |
-| 6696 | 레알 | real | — | 4188 |
+| 6696 | 레알 | real | sumur | 4188 |
 | 6697 | 레어 | reeo | — | 16669 |
 | 6698 | 레예스 | reyeseu | — | 26161 |
-| 6699 | 레오 | reo | — | 5049 |
+| 6699 | 레오 | reo | leo | 5049 |
 | 6700 | 레오나르도 | reonareudo | — | 12965 |
 | 6701 | 레온 | reon | — | 10155 |
 | 6702 | 레옹 | reong | — | 23197 |
@@ -6733,7 +6733,7 @@
 | 6720 | 레이싱 | reising | — | 4729 |
 | 6721 | 레이아웃 | reiaut | — | 15771 |
 | 6722 | 레이어 | reieo | — | 8734 |
-| 6723 | 레이저 | reijeo | — | 4483 |
+| 6723 | 레이저 | reijeo | laser | 4483 |
 | 6724 | 레이지 | reiji | — | 21069 |
 | 6725 | 레이철 | reicheol | — | 18609 |
 | 6726 | 레이첼 | reichel | — | 10960 |
@@ -6762,7 +6762,7 @@
 | 6749 | 레진 | rejin | — | 12039 |
 | 6750 | 레츠 | recheu | — | 26162 |
 | 6751 | 레카 | reka | — | 25839 |
-| 6752 | 레코드 | rekodeu | — | 7219 |
+| 6752 | 레코드 | rekodeu | piringan hitam | 7219 |
 | 6753 | 레코딩 | rekoding | — | 18864 |
 | 6754 | 레크리에이션 | rekeurieisyeon | — | 25840 |
 | 6755 | 레터 | reteo | — | 8999 |
@@ -6772,7 +6772,7 @@
 | 6759 | 레퍼런스 | repeoreonseu | — | 20777 |
 | 6760 | 레퍼토리 | repeotori | — | 19647 |
 | 6761 | 레포트 | repoteu | — | 18117 |
-| 6762 | 레프 | repeu | — | 9720 |
+| 6762 | 레프 | repeu | lev | 9720 |
 | 6763 | 레프트 | repeuteu | — | 20479 |
 | 6764 | 레플리카 | repeulrika | — | 25107 |
 | 6765 | 렉서스 | rekseoseu | — | 18865 |
@@ -6808,7 +6808,7 @@
 | 6795 | 려오 | ryeoo | — | 3026 |
 | 6796 | 려지 | ryeoji | — | 12781 |
 | 6797 | 력 | ryeok | — | 1726 |
-| 6798 | 련 | ryeon | — | 5050 |
+| 6798 | 련 | ryeon | perasaan | 5050 |
 | 6799 | 련관 | ryeongwan | — | 23198 |
 | 6800 | 련만 | ryeonman | — | 23800 |
 | 6801 | 렬 | ryeol | — | 19925 |
@@ -6817,16 +6817,16 @@
 | 6804 | 렵니다 | ryeopnida | — | 24771 |
 | 6805 | 렷 | ryeot | — | 23199 |
 | 6806 | 렸 | ryeot | — | 8197 |
-| 6807 | 령 | ryeong | — | 4647 |
+| 6807 | 령 | ryeong | nol | 4647 |
 | 6808 | 령도 | ryeongdo | — | 23509 |
 | 6809 | 례 | rye | — | 6860 |
-| 6810 | 로 | ro | — | 22 |
+| 6810 | 로 | ro | dayung | 22 |
 | 6811 | 로건 | rogeon | — | 6861 |
-| 6812 | 로고 | rogo | — | 3409 |
+| 6812 | 로고 | rogo | logo | 3409 |
 | 6813 | 로구나 | roguna | — | 19378 |
 | 6814 | 로군 | rogun | — | 12393 |
 | 6815 | 로군요 | rogunyo | — | 16671 |
-| 6816 | 로그 | rogeu | — | 6987 |
+| 6816 | 로그 | rogeu | logaritma | 6987 |
 | 6817 | 로그아웃 | rogeuaut | — | 23510 |
 | 6818 | 로그인 | rogeuin | — | 7318 |
 | 6819 | 로널드 | roneoldeu | — | 19649 |
@@ -6863,7 +6863,7 @@
 | 6850 | 로버트 | robeoteu | — | 4130 |
 | 6851 | 로베르토 | robereuto | — | 24772 |
 | 6852 | 로보 | robo | — | 13352 |
-| 6853 | 로봇 | robot | — | 1995 |
+| 6853 | 로봇 | robot | robot | 1995 |
 | 6854 | 로부터 | robuteo | — | 633 |
 | 6855 | 로브 | robeu | — | 10780 |
 | 6856 | 로비 | robi | — | 5496 |
@@ -6908,7 +6908,7 @@
 | 6895 | 로컬 | rokeol | — | 13552 |
 | 6896 | 로케 | roke | — | 21072 |
 | 6897 | 로케이션 | rokeisyeon | — | 26546 |
-| 6898 | 로켓 | roket | — | 5210 |
+| 6898 | 로켓 | roket | roket | 5210 |
 | 6899 | 로코 | roko | — | 13353 |
 | 6900 | 로크 | rokeu | — | 12968 |
 | 6901 | 로키 | roki | — | 7959 |
@@ -6917,22 +6917,22 @@
 | 6904 | 로테이션 | roteisyeon | — | 24436 |
 | 6905 | 로펌 | ropeom | — | 18119 |
 | 6906 | 로페즈 | ropejeu | — | 22259 |
-| 6907 | 로프 | ropeu | — | 5794 |
+| 6907 | 로프 | ropeu | tali | 5794 |
 | 6908 | 로프트 | ropeuteu | — | 23201 |
-| 6909 | 록 | rok | — | 2674 |
+| 6909 | 록 | rok | karat | 2674 |
 | 6910 | 록산 | roksan | — | 22888 |
 | 6911 | 록스 | rokseu | — | 19926 |
 | 6912 | 록키 | rokki | — | 18120 |
-| 6913 | 론 | ron | — | 758 |
+| 6913 | 론 | ron | pinjaman | 758 |
 | 6914 | 론가 | ronga | — | 15082 |
 | 6915 | 론지 | ronji | — | 25110 |
-| 6916 | 롤 | rol | — | 1996 |
+| 6916 | 롤 | rol | wkwkwk | 1996 |
 | 6917 | 롤라 | rolra | — | 18121 |
 | 6918 | 롤러 | rolreo | — | 11147 |
 | 6919 | 롤러코스터 | rolreokoseuteo | — | 15300 |
 | 6920 | 롤리 | rolri | — | 19927 |
 | 6921 | 롤링 | rolring | — | 10015 |
-| 6922 | 롬 | rom | — | 4649 |
+| 6922 | 롬 | rom | rom | 4649 |
 | 6923 | 롭 | rop | — | 1060 |
 | 6924 | 롭스 | ropseu | — | 26164 |
 | 6925 | 롯 | rot | — | 8071 |
@@ -6968,7 +6968,7 @@
 | 6955 | 루수 | rusu | — | 13965 |
 | 6956 | 루스 | ruseu | — | 8740 |
 | 6957 | 루스벨트 | ruseubelteu | — | 19651 |
-| 6958 | 루시 | rusi | — | 6431 |
+| 6958 | 루시 | rusi | rus | 6431 |
 | 6959 | 루시아 | rusia | — | 21684 |
 | 6960 | 루시퍼 | rusipeo | — | 17886 |
 | 6961 | 루아 | rua | — | 23202 |
@@ -6996,8 +6996,8 @@
 | 6983 | 루퍼스 | rupeoseu | — | 26548 |
 | 6984 | 루퍼트 | rupeoteu | — | 20782 |
 | 6985 | 루프 | rupeu | — | 5694 |
-| 6986 | 루피 | rupi | — | 8072 |
-| 6987 | 룩 | ruk | — | 3617 |
+| 6986 | 루피 | rupi | rupee | 8072 |
+| 6987 | 룩 | ruk | benteng | 3617 |
 | 6988 | 룩셈부르크 | ruksembureukeu | — | 22586 |
 | 6989 | 룩스 | rukseu | — | 24123 |
 | 6990 | 룬 | run | — | 3672 |
@@ -7032,27 +7032,27 @@
 | 7019 | 름 | reum | — | 14191 |
 | 7020 | 릉 | reung | — | 6988 |
 | 7021 | 리 | ri | — | 363 |
-| 7022 | 리가 | riga | — | 8198 |
+| 7022 | 리가 | riga | riga | 8198 |
 | 7023 | 리거 | rigeo | — | 25844 |
-| 7024 | 리그 | rigeu | — | 1061 |
+| 7024 | 리그 | rigeu | liga | 1061 |
 | 7025 | 리기 | rigi | — | 26550 |
 | 7026 | 리나 | rina | — | 9561 |
 | 7027 | 리노 | rino | — | 9001 |
-| 7028 | 리눅스 | rinukseu | — | 7222 |
+| 7028 | 리눅스 | rinukseu | linux | 7222 |
 | 7029 | 리뉴 | rinyu | — | 8874 |
 | 7030 | 리니 | rini | — | 11663 |
 | 7031 | 리니지 | riniji | — | 19081 |
 | 7032 | 리다 | rida | — | 10017 |
 | 7033 | 리더 | rideo | — | 1925 |
 | 7034 | 리더스 | rideoseu | — | 20482 |
-| 7035 | 리더십 | rideosip | — | 7681 |
+| 7035 | 리더십 | rideosip | kepemimpinan | 7681 |
 | 7036 | 리도 | rido | — | 17888 |
 | 7037 | 리드 | rideu | — | 4062 |
-| 7038 | 리듬 | rideum | — | 4189 |
+| 7038 | 리듬 | rideum | ritme | 4189 |
 | 7039 | 리디 | ridi | — | 15303 |
 | 7040 | 리디아 | ridia | — | 15539 |
 | 7041 | 리딩 | riding | — | 13554 |
-| 7042 | 리라 | rira | — | 4261 |
+| 7042 | 리라 | rira | lira | 4261 |
 | 7043 | 리라는 | riraneun | — | 18866 |
 | 7044 | 리리 | riri | — | 13555 |
 | 7045 | 리마 | rima | — | 10465 |
@@ -7095,7 +7095,7 @@
 | 7082 | 리스 | riseu | — | 2514 |
 | 7083 | 리스본 | riseubon | — | 12395 |
 | 7084 | 리스크 | riseukeu | — | 12396 |
-| 7085 | 리스트 | riseuteu | — | 2039 |
+| 7085 | 리스트 | riseuteu | daftar | 2039 |
 | 7086 | 리시 | risi | — | 16440 |
 | 7087 | 리시버 | risibeo | — | 24124 |
 | 7088 | 리신 | risin | — | 24779 |
@@ -7135,7 +7135,7 @@
 | 7122 | 리처드 | richeodeu | — | 3303 |
 | 7123 | 리처드슨 | richeodeuseun | — | 25468 |
 | 7124 | 리츠 | richeu | — | 8876 |
-| 7125 | 리치 | richi | — | 5497 |
+| 7125 | 리치 | richi | leci | 5497 |
 | 7126 | 리치몬드 | richimondeu | — | 24438 |
 | 7127 | 리카 | rika | — | 9862 |
 | 7128 | 리카르도 | rikareudo | — | 19653 |
@@ -7147,8 +7147,8 @@
 | 7134 | 리퀴드 | rikwideu | — | 23511 |
 | 7135 | 리크 | rikeu | — | 15083 |
 | 7136 | 리키 | riki | — | 9426 |
-| 7137 | 리타 | rita | — | 6749 |
-| 7138 | 리터 | riteo | — | 5313 |
+| 7137 | 리타 | rita | altruisme | 6749 |
+| 7138 | 리터 | riteo | liter | 5313 |
 | 7139 | 리턴 | riteon | — | 14424 |
 | 7140 | 리턴즈 | riteonjeu | — | 12972 |
 | 7141 | 리투아니아 | rituania | — | 12397 |
@@ -7160,14 +7160,14 @@
 | 7147 | 리퍼블릭 | ripeobeulrik | — | 21383 |
 | 7148 | 리포 | ripo | — | 18124 |
 | 7149 | 리포터 | ripoteo | — | 11149 |
-| 7150 | 리포트 | ripoteu | — | 8200 |
+| 7150 | 리포트 | ripoteu | laporan | 8200 |
 | 7151 | 리프 | ripeu | — | 7960 |
 | 7152 | 리프트 | ripeuteu | — | 9721 |
 | 7153 | 리플 | ripeul | — | 14192 |
 | 7154 | 리피 | ripi | — | 26170 |
 | 7155 | 리필 | ripil | — | 15304 |
 | 7156 | 리핑 | riping | — | 19928 |
-| 7157 | 리허설 | riheoseol | — | 7450 |
+| 7157 | 리허설 | riheoseol | gladi | 7450 |
 | 7158 | 리호 | riho | — | 13558 |
 | 7159 | 릭 | rik | — | 2720 |
 | 7160 | 릭스 | rikseu | — | 12398 |
@@ -7184,14 +7184,14 @@
 | 7171 | 릴리 | rilri | — | 6332 |
 | 7172 | 릴리스 | rilriseu | — | 11841 |
 | 7173 | 릴리즈 | rilrijeu | — | 12040 |
-| 7174 | 림 | rim | — | 4064 |
+| 7174 | 림 | rim | roda | 4064 |
 | 7175 | 림프 | rimpeu | — | 17164 |
 | 7176 | 림프절 | rimpeujeol | — | 21077 |
 | 7177 | 림프종 | rimpeujong | — | 21078 |
 | 7178 | 립 | rip | — | 2800 |
 | 7179 | 립니 | ripni | — | 10467 |
 | 7180 | 립스 | ripseu | — | 19930 |
-| 7181 | 립스틱 | ripseutik | — | 9563 |
+| 7181 | 립스틱 | ripseutik | lipstik | 9563 |
 | 7182 | 릿 | rit | — | 4485 |
 | 7183 | 링 | ring | — | 1215 |
 | 7184 | 링거 | ringgeo | — | 15981 |
@@ -7199,7 +7199,7 @@
 | 7186 | 링스 | ringseu | — | 18612 |
 | 7187 | 링컨 | ringkeon | — | 7223 |
 | 7188 | 링크 | ringkeu | — | 875 |
-| 7189 | 마 | ma | — | 253 |
+| 7189 | 마 | ma | ubi | 253 |
 | 7190 | 마가 | maga | — | 15306 |
 | 7191 | 마가렛 | magaret | — | 14627 |
 | 7192 | 마감 | magam | — | 2418 |
@@ -7207,7 +7207,7 @@
 | 7194 | 마계 | magye | — | 20198 |
 | 7195 | 마고 | mago | — | 11664 |
 | 7196 | 마곡 | magok | — | 19654 |
-| 7197 | 마구 | magu | — | 6545 |
+| 7197 | 마구 | magu | kekang | 6545 |
 | 7198 | 마귀 | magwi | — | 11486 |
 | 7199 | 마그네슘 | mageunesyum | — | 12593 |
 | 7200 | 마기 | magi | — | 15540 |
@@ -7222,10 +7222,10 @@
 | 7209 | 마누 | manu | — | 17165 |
 | 7210 | 마누라 | manura | istri | 11150 |
 | 7211 | 마누엘 | manuel | — | 19931 |
-| 7212 | 마늘 | maneul | — | 8476 |
+| 7212 | 마늘 | maneul | bawang putih | 8476 |
 | 7213 | 마니 | mani | — | 7961 |
 | 7214 | 마니아 | mania | — | 13968 |
-| 7215 | 마닐라 | manilra | — | 6990 |
+| 7215 | 마닐라 | manilra | manila | 6990 |
 | 7216 | 마님 | manim | — | 15307 |
 | 7217 | 마다 | mada | — | 481 |
 | 7218 | 마다가스카르 | madagaseukareu | — | 24439 |
@@ -7239,7 +7239,7 @@
 | 7226 | 마드 | madeu | — | 11842 |
 | 7227 | 마드리드 | madeurideu | — | 7561 |
 | 7228 | 마들렌 | madeulren | — | 24128 |
-| 7229 | 마디 | madi | — | 3545 |
+| 7229 | 마디 | madi | kata | 3545 |
 | 7230 | 마땅 | mattang | — | 5498 |
 | 7231 | 마땅히 | mattanghi | — | 13560 |
 | 7232 | 마라 | mara | — | 6640 |
@@ -7252,14 +7252,14 @@
 | 7239 | 마룬 | marun | — | 26172 |
 | 7240 | 마르 | mareu | — | 5796 |
 | 7241 | 마르셀 | mareusel | — | 25113 |
-| 7242 | 마르코 | mareuko | — | 9722 |
+| 7242 | 마르코 | mareuko | markus | 9722 |
 | 7243 | 마르크 | mareukeu | — | 25847 |
 | 7244 | 마르크스 | mareukeuseu | — | 13161 |
 | 7245 | 마르크스주의 | mareukeuseujuui | — | 24129 |
 | 7246 | 마르타 | mareuta | — | 20199 |
 | 7247 | 마른 | mareun | — | 6864 |
 | 7248 | 마름 | mareum | — | 23206 |
-| 7249 | 마리 | mari | — | 1092 |
+| 7249 | 마리 | mari | ekor | 1092 |
 | 7250 | 마리나 | marina | — | 16212 |
 | 7251 | 마리아 | maria | — | 3739 |
 | 7252 | 마리안 | marian | — | 21384 |
@@ -7268,7 +7268,7 @@
 | 7255 | 마리화나 | marihwana | — | 17419 |
 | 7256 | 마린 | marin | — | 9863 |
 | 7257 | 마릴린 | marilrin | — | 21969 |
-| 7258 | 마마 | mama | — | 6334 |
+| 7258 | 마마 | mama | yang mulia | 6334 |
 | 7259 | 마모 | mamo | — | 14827 |
 | 7260 | 마모루 | mamoru | — | 25848 |
 | 7261 | 마무 | mamu | — | 12974 |
@@ -7353,7 +7353,7 @@
 | 7340 | 마이티 | maiti | — | 15542 |
 | 7341 | 마인 | main | — | 8620 |
 | 7342 | 마인드 | maindeu | — | 5499 |
-| 7343 | 마일 | mail | — | 4262 |
+| 7343 | 마일 | mail | mil | 4262 |
 | 7344 | 마일리지 | mailriji | — | 21386 |
 | 7345 | 마일스 | mailseu | — | 17169 |
 | 7346 | 마일즈 | mailjeu | — | 21387 |
@@ -7372,22 +7372,22 @@
 | 7359 | 마주칠 | majuchil | — | 23806 |
 | 7360 | 마중 | majung | — | 15543 |
 | 7361 | 마지 | maji | — | 10469 |
-| 7362 | 마지막 | majimak | — | 413 |
+| 7362 | 마지막 | majimak | terakhir | 413 |
 | 7363 | 마지막으로 | majimageuro | — | 26854 |
 | 7364 | 마진 | majin | — | 17667 |
 | 7365 | 마징가 | majingga | — | 25850 |
-| 7366 | 마차 | macha | — | 9003 |
+| 7366 | 마차 | macha | cikar | 9003 |
 | 7367 | 마찬가지 | machangaji | — | 1062 |
 | 7368 | 마찰 | machal | — | 8203 |
 | 7369 | 마천 | macheon | — | 21388 |
 | 7370 | 마쳐 | machyeo | — | 26552 |
 | 7371 | 마쳤 | machyeot | — | 5211 |
 | 7372 | 마초 | macho | — | 16929 |
-| 7373 | 마취 | machwi | — | 7451 |
+| 7373 | 마취 | machwi | anestesi | 7451 |
 | 7374 | 마취제 | machwije | — | 16930 |
 | 7375 | 마츠 | macheu | — | 11665 |
 | 7376 | 마츠리 | macheuri | — | 26173 |
-| 7377 | 마치 | machi | — | 928 |
+| 7377 | 마치 | machi | palu | 928 |
 | 7378 | 마친 | machin | — | 5212 |
 | 7379 | 마칠 | machil | — | 14194 |
 | 7380 | 마침 | machim | — | 4966 |
@@ -7395,15 +7395,15 @@
 | 7382 | 마침표 | machimpyo | — | 21083 |
 | 7383 | 마카 | maka | — | 11843 |
 | 7384 | 마카롱 | makarong | — | 17668 |
-| 7385 | 마카오 | makao | — | 5403 |
+| 7385 | 마카오 | makao | makau | 5403 |
 | 7386 | 마커 | makeo | — | 19934 |
 | 7387 | 마커스 | makeoseu | — | 14195 |
 | 7388 | 마케도니아 | makedonia | — | 24131 |
 | 7389 | 마케팅 | maketing | — | 3355 |
-| 7390 | 마켓 | maket | — | 4896 |
+| 7390 | 마켓 | maket | pasar | 4896 |
 | 7391 | 마코 | mako | — | 14829 |
 | 7392 | 마코토 | makoto | — | 8344 |
-| 7393 | 마크 | makeu | — | 1239 |
+| 7393 | 마크 | makeu | markus | 1239 |
 | 7394 | 마키 | maki | — | 6991 |
 | 7395 | 마타 | mata | — | 13561 |
 | 7396 | 마태 | matae | — | 25474 |
@@ -7418,14 +7418,14 @@
 | 7405 | 마틸다 | matilda | — | 19935 |
 | 7406 | 마포 | mapo | — | 7815 |
 | 7407 | 마포구 | mapogu | — | 7562 |
-| 7408 | 마피아 | mapia | — | 8477 |
+| 7408 | 마피아 | mapia | mafia | 8477 |
 | 7409 | 마하 | maha | — | 14196 |
 | 7410 | 마호 | maho | — | 26174 |
 | 7411 | 마흔 | maheun | — | 14830 |
-| 7412 | 막 | mak | — | 392 |
+| 7412 | 막 | mak | membran | 392 |
 | 7413 | 막강 | makgang | — | 9723 |
 | 7414 | 막걸리 | makgeolri | — | 12042 |
-| 7415 | 막내 | maknae | — | 5591 |
+| 7415 | 막내 | maknae | anak bungsu | 5591 |
 | 7416 | 막대 | makdae | — | 4133 |
 | 7417 | 막대기 | makdaegi | ranting | 13356 |
 | 7418 | 막론 | makron | — | 17669 |
@@ -7448,7 +7448,7 @@
 | 7435 | 막힌 | makhin | — | 9138 |
 | 7436 | 막힐 | makhil | — | 18380 |
 | 7437 | 막힘 | makhim | — | 25115 |
-| 7438 | 만 | man | — | 39 |
+| 7438 | 만 | man | teluk | 39 |
 | 7439 | 만국 | manguk | — | 13760 |
 | 7440 | 만기 | mangi | — | 17670 |
 | 7441 | 만끽 | mankkik | — | 15776 |
@@ -7513,7 +7513,7 @@
 | 7500 | 만화책 | manhwachaek | — | 10322 |
 | 7501 | 만회 | manhoe | — | 11152 |
 | 7502 | 많 | man | — | 107 |
-| 7503 | 많이 | mani | — | 203 |
+| 7503 | 많이 | mani | banyak | 203 |
 | 7504 | 맏 | mat | — | 7963 |
 | 7505 | 맏형 | mathyeong | — | 22892 |
 | 7506 | 말 | mal | — | 48 |
@@ -7530,11 +7530,11 @@
 | 7517 | 말랑말랑 | malrangmalrang | — | 26177 |
 | 7518 | 말러 | malreo | — | 23209 |
 | 7519 | 말레 | malre | — | 18381 |
-| 7520 | 말레이시아 | malreisia | — | 5501 |
+| 7520 | 말레이시아 | malreisia | malaysia | 5501 |
 | 7521 | 말려 | malryeo | — | 6643 |
 | 7522 | 말려들 | malryeodeul | — | 25117 |
 | 7523 | 말렸 | malryeot | — | 19383 |
-| 7524 | 말리 | malri | — | 4411 |
+| 7524 | 말리 | malri | melati | 4411 |
 | 7525 | 말린 | malrin | — | 10470 |
 | 7526 | 말릴 | malril | — | 20205 |
 | 7527 | 말문 | malmun | — | 18615 |
@@ -7546,7 +7546,7 @@
 | 7533 | 말소 | malso | — | 13565 |
 | 7534 | 말싸움 | malssaum | — | 20787 |
 | 7535 | 말썽 | malsseong | — | 17891 |
-| 7536 | 말씀 | malsseum | — | 574 |
+| 7536 | 말씀 | malsseum | firman | 574 |
 | 7537 | 말아먹 | marameok | — | 17892 |
 | 7538 | 말없이 | mareopsi | — | 17173 |
 | 7539 | 말자 | malja | — | 24133 |
@@ -7576,7 +7576,7 @@
 | 7563 | 맛있 | masit | — | 1121 |
 | 7564 | 맛집 | matjip | — | 3740 |
 | 7565 | 망 | mang | — | 2463 |
-| 7566 | 망가 | mangga | — | 9004 |
+| 7566 | 망가 | mangga | manga | 9004 |
 | 7567 | 망가져 | manggajyeo | — | 22893 |
 | 7568 | 망가졌 | manggajyeot | — | 21390 |
 | 7569 | 망가지 | manggaji | — | 12226 |
@@ -7603,7 +7603,7 @@
 | 7590 | 망정 | mangjeong | — | 22591 |
 | 7591 | 망쳐 | mangchyeo | — | 13762 |
 | 7592 | 망쳤 | mangchyeot | — | 17671 |
-| 7593 | 망치 | mangchi | — | 4967 |
+| 7593 | 망치 | mangchi | palu | 4967 |
 | 7594 | 망친 | mangchin | — | 15309 |
 | 7595 | 망칠 | mangchil | — | 21391 |
 | 7596 | 망토 | mangto | — | 8074 |
@@ -7645,7 +7645,7 @@
 | 7632 | 맡긴 | matgin | — | 16931 |
 | 7633 | 맡길 | matgil | — | 12783 |
 | 7634 | 매 | mae | — | 1216 |
-| 7635 | 매각 | maegak | — | 5132 |
+| 7635 | 매각 | maegak | divestasi | 5132 |
 | 7636 | 매개 | maegae | — | 9284 |
 | 7637 | 매개변수 | maegaebyeonsu | — | 18616 |
 | 7638 | 매개체 | maegaeche | — | 19661 |
@@ -7664,7 +7664,7 @@
 | 7651 | 매뉴얼 | maenyueol | — | 11489 |
 | 7652 | 매니 | maeni | — | 14629 |
 | 7653 | 매니아 | maenia | — | 7816 |
-| 7654 | 매니저 | maenijeo | — | 3090 |
+| 7654 | 매니저 | maenijeo | manajer | 3090 |
 | 7655 | 매니지먼트 | maenijimeonteu | — | 13358 |
 | 7656 | 매니큐어 | maenikyueo | — | 20490 |
 | 7657 | 매달 | maedal | — | 5798 |
@@ -7673,9 +7673,9 @@
 | 7660 | 매도 | maedo | — | 7323 |
 | 7661 | 매독 | maedok | — | 20788 |
 | 7662 | 매드 | maedeu | — | 9140 |
-| 7663 | 매듭 | maedeup | — | 9429 |
+| 7663 | 매듭 | maedeup | buhul | 9429 |
 | 7664 | 매디슨 | maediseun | — | 10471 |
-| 7665 | 매력 | maeryeok | — | 1406 |
+| 7665 | 매력 | maeryeok | karisma | 1406 |
 | 7666 | 매료 | maeryo | — | 14834 |
 | 7667 | 매리 | maeri | — | 14198 |
 | 7668 | 매립 | maerip | — | 15085 |
@@ -7699,12 +7699,12 @@
 | 7686 | 매운 | maeun | — | 9566 |
 | 7687 | 매운맛 | maeunmat | — | 25855 |
 | 7688 | 매월 | maewol | — | 11154 |
-| 7689 | 매일 | maeil | — | 744 |
+| 7689 | 매일 | maeil | harian | 744 |
 | 7690 | 매입 | maeip | — | 4573 |
 | 7691 | 매장 | maejang | — | 2420 |
 | 7692 | 매점 | maejeom | — | 13359 |
 | 7693 | 매정 | maejeong | — | 26554 |
-| 7694 | 매주 | maeju | — | 3132 |
+| 7694 | 매주 | maeju | mingguan | 3132 |
 | 7695 | 매직 | maejik | — | 4574 |
 | 7696 | 매진 | maejin | — | 7113 |
 | 7697 | 매질 | maejil | — | 21087 |
@@ -7718,8 +7718,8 @@
 | 7705 | 매콤 | maekom | — | 20491 |
 | 7706 | 매크로 | maekeuro | — | 11490 |
 | 7707 | 매킨토시 | maekintosi | — | 25478 |
-| 7708 | 매튜 | maetyu | — | 9725 |
-| 7709 | 매트 | maeteu | — | 7114 |
+| 7708 | 매튜 | maetyu | matius | 9725 |
+| 7709 | 매트 | maeteu | tikar | 7114 |
 | 7710 | 매트리스 | maeteuriseu | — | 12784 |
 | 7711 | 매트릭스 | maeteurikseu | — | 15086 |
 | 7712 | 매표소 | maepyoso | — | 21692 |
@@ -7731,7 +7731,7 @@
 | 7718 | 매회 | maehoe | — | 21394 |
 | 7719 | 맥 | maek | — | 2236 |
 | 7720 | 맥도날드 | maekdonaldeu | — | 9141 |
-| 7721 | 맥락 | maekrak | — | 5799 |
+| 7721 | 맥락 | maekrak | konteks | 5799 |
 | 7722 | 맥박 | maekbak | — | 22593 |
 | 7723 | 맥북 | maekbuk | — | 16681 |
 | 7724 | 맥스 | maekseu | — | 2761 |
@@ -7739,11 +7739,11 @@
 | 7726 | 맥시 | maeksi | — | 25479 |
 | 7727 | 맥심 | maeksim | — | 15779 |
 | 7728 | 맥아더 | maegadeo | — | 23808 |
-| 7729 | 맥주 | maekju | — | 2198 |
+| 7729 | 맥주 | maekju | bir | 2198 |
 | 7730 | 맥코이 | maekkoi | — | 26179 |
 | 7731 | 맥퀸 | maekkwin | — | 26555 |
 | 7732 | 맨 | maen | — | 856 |
-| 7733 | 맨날 | maennal | — | 4065 |
+| 7733 | 맨날 | maennal | harian | 4065 |
 | 7734 | 맨션 | maensyeon | — | 10158 |
 | 7735 | 맨체스터 | maencheseuteo | — | 10324 |
 | 7736 | 맨투맨 | maentumaen | — | 16932 |
@@ -7757,7 +7757,7 @@
 | 7744 | 맹 | maeng | — | 7564 |
 | 7745 | 맹렬 | maengryeol | — | 18128 |
 | 7746 | 맹목 | maengmok | — | 17424 |
-| 7747 | 맹세 | maengse | — | 7115 |
+| 7747 | 맹세 | maengse | sumpah | 7115 |
 | 7748 | 맹수 | maengsu | — | 16441 |
 | 7749 | 맹아 | maenga | — | 24785 |
 | 7750 | 맹인 | maengin | — | 18383 |
@@ -7829,7 +7829,7 @@
 | 7816 | 먼저 | meonjeo | — | 492 |
 | 7817 | 먼지 | meonji | debu | 3619 |
 | 7818 | 멀 | meol | — | 1589 |
-| 7819 | 멀리 | meolri | — | 1852 |
+| 7819 | 멀리 | meolri | panjang | 1852 |
 | 7820 | 멀린 | meolrin | — | 12596 |
 | 7821 | 멀미 | meolmi | — | 14632 |
 | 7822 | 멀쩡 | meoljjeong | — | 4731 |
@@ -7852,12 +7852,12 @@
 | 7839 | 멋졌 | meotjyeot | — | 11493 |
 | 7840 | 멋지 | meotji | — | 2123 |
 | 7841 | 멋진 | meotjin | — | 990 |
-| 7842 | 멍 | meong | — | 3620 |
+| 7842 | 멍 | meong | bonyok | 3620 |
 | 7843 | 멍게 | meongge | — | 24788 |
 | 7844 | 멍멍 | meongmeong | — | 26556 |
 | 7845 | 멍멍이 | meongmeongi | — | 20492 |
 | 7846 | 멍청 | meongcheong | — | 3548 |
-| 7847 | 멍청이 | meongcheongi | — | 7453 |
+| 7847 | 멍청이 | meongcheongi | bodoh | 7453 |
 | 7848 | 멍하니 | meonghani | — | 14835 |
 | 7849 | 멎 | meot | — | 10621 |
 | 7850 | 메 | me | — | 1094 |
@@ -7866,7 +7866,7 @@
 | 7853 | 메기 | megi | — | 13970 |
 | 7854 | 메뉴 | menyu | — | 3480 |
 | 7855 | 메뉴판 | menyupan | — | 22895 |
-| 7856 | 메달 | medal | — | 5893 |
+| 7856 | 메달 | medal | medali | 5893 |
 | 7857 | 메두사 | medusa | — | 17674 |
 | 7858 | 메드 | medeu | — | 17675 |
 | 7859 | 메들리 | medeulri | — | 18621 |
@@ -7888,8 +7888,8 @@
 | 7875 | 메릴 | meril | — | 25482 |
 | 7876 | 메릴랜드 | merilraendeu | — | 13765 |
 | 7877 | 메마른 | memareun | — | 24447 |
-| 7878 | 메모 | memo | — | 4819 |
-| 7879 | 메모리 | memori | — | 3305 |
+| 7878 | 메모 | memo | not | 4819 |
+| 7879 | 메모리 | memori | memori | 3305 |
 | 7880 | 메모리얼 | memorieol | — | 19664 |
 | 7881 | 메모리즈 | memorijeu | — | 25483 |
 | 7882 | 메모장 | memojang | — | 23811 |
@@ -7901,7 +7901,7 @@
 | 7888 | 메스 | meseu | — | 9727 |
 | 7889 | 메시 | mesi | — | 11330 |
 | 7890 | 메시아 | mesia | — | 18622 |
-| 7891 | 메시지 | mesiji | — | 1888 |
+| 7891 | 메시지 | mesiji | pesan | 1888 |
 | 7892 | 메신저 | mesinjeo | — | 7965 |
 | 7893 | 메아리 | meari | — | 16443 |
 | 7894 | 메오 | meo | — | 25124 |
@@ -7920,12 +7920,12 @@
 | 7907 | 메이플 | meipeul | — | 10472 |
 | 7908 | 메인 | mein | — | 1853 |
 | 7909 | 메인보드 | meinbodeu | — | 19941 |
-| 7910 | 메일 | meil | — | 2762 |
+| 7910 | 메일 | meil | surel | 2762 |
 | 7911 | 메카 | meka | — | 8746 |
 | 7912 | 메커니즘 | mekeonijeum | — | 10473 |
 | 7913 | 메타 | meta | — | 5593 |
 | 7914 | 메타데이터 | metadeiteo | — | 21974 |
-| 7915 | 메탈 | metal | — | 5696 |
+| 7915 | 메탈 | metal | logam | 5696 |
 | 7916 | 메토 | meto | — | 25858 |
 | 7917 | 메트 | meteu | — | 19092 |
 | 7918 | 메트로 | meteuro | — | 10622 |
@@ -7934,7 +7934,7 @@
 | 7921 | 멕 | mek | — | 12402 |
 | 7922 | 멕스 | mekseu | — | 26180 |
 | 7923 | 멕시칸 | meksikan | — | 25484 |
-| 7924 | 멕시코 | meksiko | — | 2909 |
+| 7924 | 멕시코 | meksiko | meksiko | 2909 |
 | 7925 | 멕시코시티 | meksikositi | — | 20210 |
 | 7926 | 멕시코인 | meksikoin | — | 20789 |
 | 7927 | 멘 | men | — | 2801 |
@@ -7944,12 +7944,12 @@
 | 7931 | 멘토링 | mentoring | — | 26557 |
 | 7932 | 멜 | mel | — | 2676 |
 | 7933 | 멜라니 | melrani | — | 22596 |
-| 7934 | 멜로디 | melrodi | — | 4733 |
+| 7934 | 멜로디 | melrodi | melodi | 4733 |
 | 7935 | 멜론 | melron | — | 7966 |
 | 7936 | 멜리사 | melrisa | — | 21089 |
 | 7937 | 멜버른 | melbeoreun | — | 18384 |
 | 7938 | 멤 | mem | — | 13971 |
-| 7939 | 멤버 | membeo | — | 876 |
+| 7939 | 멤버 | membeo | anggota | 876 |
 | 7940 | 멤버십 | membeosip | — | 16683 |
 | 7941 | 멤피스 | mempiseu | — | 14634 |
 | 7942 | 멧 | met | — | 12786 |
@@ -7959,7 +7959,7 @@
 | 7946 | 며칠 | myeochil | — | 2576 |
 | 7947 | 멱 | myeok | — | 23213 |
 | 7948 | 면 | myeon | kalau | 34 |
-| 7949 | 면담 | myeondam | — | 8206 |
+| 7949 | 면담 | myeondam | wawancara | 8206 |
 | 7950 | 면도 | myeondo | — | 10326 |
 | 7951 | 면도기 | myeondogi | — | 18130 |
 | 7952 | 면모 | myeonmo | — | 10161 |
@@ -7971,24 +7971,24 @@
 | 7958 | 면서 | myeonseo | — | 101 |
 | 7959 | 면세 | myeonse | — | 22265 |
 | 7960 | 면세점 | myeonsejeom | — | 10474 |
-| 7961 | 면역 | myeonyeok | — | 3996 |
+| 7961 | 면역 | myeonyeok | imunitas | 3996 |
 | 7962 | 면역력 | myeonyeokryeok | — | 17426 |
 | 7963 | 면장 | myeonjang | — | 20494 |
-| 7964 | 면적 | myeonjeok | — | 3621 |
+| 7964 | 면적 | myeonjeok | kawasan | 3621 |
 | 7965 | 면전 | myeonjeon | — | 16221 |
-| 7966 | 면접 | myeonjeop | — | 4412 |
+| 7966 | 면접 | myeonjeop | temu duga | 4412 |
 | 7967 | 면제 | myeonje | — | 6645 |
 | 7968 | 면죄부 | myeonjoebu | — | 20495 |
 | 7969 | 면책 | myeonchaek | — | 17679 |
 | 7970 | 면치 | myeonchi | — | 17680 |
-| 7971 | 면허 | myeonheo | — | 4651 |
+| 7971 | 면허 | myeonheo | lisensi | 4651 |
 | 7972 | 면허증 | myeonheojeung | — | 10623 |
 | 7973 | 면회 | myeonhoe | — | 15780 |
 | 7974 | 멸 | myeol | — | 9005 |
 | 7975 | 멸균 | myeolgyun | — | 26181 |
 | 7976 | 멸망 | myeolmang | — | 4652 |
 | 7977 | 멸시 | myeolsi | — | 16934 |
-| 7978 | 멸종 | myeoljong | — | 6646 |
+| 7978 | 멸종 | myeoljong | kepunahan | 6646 |
 | 7979 | 멸치 | myeolchi | — | 12597 |
 | 7980 | 명 | myeong | — | 106 |
 | 7981 | 명가 | myeongga | — | 22597 |
@@ -8003,7 +8003,7 @@
 | 7990 | 명랑 | myeongrang | — | 13972 |
 | 7991 | 명량 | myeongryang | — | 17178 |
 | 7992 | 명령 | myeongryeong | — | 1217 |
-| 7993 | 명령어 | myeongryeongeo | — | 9142 |
+| 7993 | 명령어 | myeongryeongeo | aba-aba | 9142 |
 | 7994 | 명료 | myeongryo | — | 14430 |
 | 7995 | 명리 | myeongri | — | 25486 |
 | 7996 | 명망 | myeongmang | — | 21695 |
@@ -8042,7 +8042,7 @@
 | 8029 | 명의 | myeongui | — | 5133 |
 | 8030 | 명이 | myeongi | — | 20211 |
 | 8031 | 명인 | myeongin | — | 13974 |
-| 8032 | 명작 | myeongjak | — | 9144 |
+| 8032 | 명작 | myeongjak | mahakarya | 9144 |
 | 8033 | 명장 | myeongjang | — | 17427 |
 | 8034 | 명장면 | myeongjangmyeon | — | 21696 |
 | 8035 | 명절 | myeongjeol | — | 4734 |
@@ -8052,12 +8052,12 @@
 | 8039 | 명지 | myeongji | — | 18624 |
 | 8040 | 명찰 | myeongchal | — | 23813 |
 | 8041 | 명창 | myeongchang | — | 23814 |
-| 8042 | 명칭 | myeongching | — | 3997 |
+| 8042 | 명칭 | myeongching | nama | 3997 |
 | 8043 | 명쾌 | myeongkwae | — | 19942 |
 | 8044 | 명탐정 | myeongtamjeong | — | 11333 |
 | 8045 | 명품 | myeongpum | — | 3411 |
 | 8046 | 명하 | myeongha | — | 11667 |
-| 8047 | 명함 | myeongham | — | 7566 |
+| 8047 | 명함 | myeongham | kartu nama | 7566 |
 | 8048 | 명호 | myeongho | — | 18625 |
 | 8049 | 명화 | myeonghwa | — | 18385 |
 | 8050 | 명확 | myeonghwak | — | 3674 |
@@ -8065,7 +8065,7 @@
 | 8052 | 명회 | myeonghoe | — | 12599 |
 | 8053 | 몇 | myeot | beberapa | 315 |
 | 8054 | 몇몇 | myeotmyeot | — | 2421 |
-| 8055 | 모 | mo | — | 969 |
+| 8055 | 모 | mo | sudut | 969 |
 | 8056 | 모가지 | mogaji | — | 21091 |
 | 8057 | 모건 | mogeon | — | 7226 |
 | 8058 | 모공 | mogong | — | 22266 |
@@ -8073,7 +8073,7 @@
 | 8060 | 모국 | moguk | — | 19666 |
 | 8061 | 모국어 | mogugeo | — | 17897 |
 | 8062 | 모금 | mogeum | — | 5134 |
-| 8063 | 모기 | mogi | — | 8209 |
+| 8063 | 모기 | mogi | nyamuk | 8209 |
 | 8064 | 모기지 | mogiji | — | 26561 |
 | 8065 | 모나 | mona | — | 22599 |
 | 8066 | 모나코 | monako | — | 16684 |
@@ -8086,13 +8086,13 @@
 | 8073 | 모닝 | moning | — | 6993 |
 | 8074 | 모더니즘 | modeonijeum | — | 22600 |
 | 8075 | 모던 | modeon | — | 7116 |
-| 8076 | 모델 | model | — | 600 |
+| 8076 | 모델 | model | model | 600 |
 | 8077 | 모델링 | modelring | — | 7454 |
 | 8078 | 모뎀 | modem | — | 24137 |
 | 8079 | 모독 | modok | — | 11845 |
 | 8080 | 모두 | modu | semua | 200 |
 | 8081 | 모듈 | modyul | — | 5405 |
-| 8082 | 모드 | modeu | — | 2199 |
+| 8082 | 모드 | modeu | modus | 2199 |
 | 8083 | 모든 | modeun | — | 166 |
 | 8084 | 모디 | modi | — | 22601 |
 | 8085 | 모라 | mora | — | 10624 |
@@ -8125,7 +8125,7 @@
 | 8112 | 모바일 | mobail | — | 1064 |
 | 8113 | 모발 | mobal | — | 21976 |
 | 8114 | 모방 | mobang | — | 8348 |
-| 8115 | 모범 | mobeom | — | 7117 |
+| 8115 | 모범 | mobeom | model | 7117 |
 | 8116 | 모비 | mobi | — | 17179 |
 | 8117 | 모빌 | mobil | — | 17180 |
 | 8118 | 모사 | mosa | — | 13569 |
@@ -8133,7 +8133,7 @@
 | 8120 | 모서리 | moseori | — | 10968 |
 | 8121 | 모성 | moseong | — | 22602 |
 | 8122 | 모성애 | moseongae | — | 25488 |
-| 8123 | 모세 | mose | — | 6336 |
+| 8123 | 모세 | mose | musa | 6336 |
 | 8124 | 모셔 | mosyeo | — | 8210 |
 | 8125 | 모션 | mosyeon | — | 6549 |
 | 8126 | 모셨 | mosyeot | — | 15546 |
@@ -8152,9 +8152,9 @@
 | 8139 | 모아야 | moaya | — | 19667 |
 | 8140 | 모았 | moat | — | 4488 |
 | 8141 | 모야 | moya | — | 19943 |
-| 8142 | 모양 | moyang | — | 970 |
+| 8142 | 모양 | moyang | bentuk | 970 |
 | 8143 | 모양새 | moyangsae | — | 18131 |
-| 8144 | 모어 | moeo | — | 9568 |
+| 8144 | 모어 | moeo | bahasa ibu | 9568 |
 | 8145 | 모에 | moe | — | 18626 |
 | 8146 | 모여 | moyeo | — | 3030 |
 | 8147 | 모여들 | moyeodeul | — | 14836 |
@@ -8172,8 +8172,8 @@
 | 8159 | 모이 | moi | — | 3853 |
 | 8160 | 모인 | moin | — | 6151 |
 | 8161 | 모일 | moil | — | 18386 |
-| 8162 | 모임 | moim | — | 2124 |
-| 8163 | 모자 | moja | — | 2162 |
+| 8162 | 모임 | moim | perkumpulan | 2124 |
+| 8163 | 모자 | moja | topi | 2162 |
 | 8164 | 모자라 | mojara | — | 6235 |
 | 8165 | 모자란 | mojaran | — | 15311 |
 | 8166 | 모자랄 | mojaral | — | 21977 |
@@ -8195,7 +8195,7 @@
 | 8182 | 모터쇼 | moteosyo | — | 11155 |
 | 8183 | 모터스 | moteoseu | — | 12788 |
 | 8184 | 모텔 | motel | — | 5595 |
-| 8185 | 모토 | moto | — | 6994 |
+| 8185 | 모토 | moto | semboyan | 6994 |
 | 8186 | 모퉁이 | motungi | — | 15985 |
 | 8187 | 모트 | moteu | — | 23216 |
 | 8188 | 모티 | moti | — | 25128 |
@@ -8210,7 +8210,7 @@
 | 8197 | 모형 | mohyeong | — | 4735 |
 | 8198 | 모호 | moho | — | 9569 |
 | 8199 | 목 | mok | leher | 910 |
-| 8200 | 목걸이 | mokgeori | — | 5697 |
+| 8200 | 목걸이 | mokgeori | kalung | 5697 |
 | 8201 | 목격 | mokgyeok | — | 4575 |
 | 8202 | 목격자 | mokgyeokja | — | 10162 |
 | 8203 | 목공 | mokgong | — | 20790 |
@@ -8227,17 +8227,17 @@
 | 8214 | 목매 | mokmae | — | 25861 |
 | 8215 | 목사 | moksa | — | 2200 |
 | 8216 | 목성 | mokseong | — | 21979 |
-| 8217 | 목소리 | moksori | — | 971 |
+| 8217 | 목소리 | moksori | suara | 971 |
 | 8218 | 목수 | moksu | — | 14839 |
 | 8219 | 목숨 | moksum | — | 2635 |
-| 8220 | 목요일 | mogyoil | — | 4576 |
+| 8220 | 목요일 | mogyoil | kamis | 4576 |
 | 8221 | 목욕 | mogyok | — | 5406 |
 | 8222 | 목욕탕 | mogyoktang | — | 11846 |
 | 8223 | 목자 | mokja | — | 12046 |
-| 8224 | 목장 | mokjang | — | 7325 |
-| 8225 | 목재 | mokjae | — | 7326 |
+| 8224 | 목장 | mokjang | padang rumput | 7325 |
+| 8225 | 목재 | mokjae | kayu | 7326 |
 | 8226 | 목적 | mokjeok | — | 813 |
-| 8227 | 목적지 | mokjeokji | — | 6064 |
+| 8227 | 목적지 | mokjeokji | destinasi | 6064 |
 | 8228 | 목조 | mokjo | — | 13165 |
 | 8229 | 목줄 | mokjul | — | 13166 |
 | 8230 | 목차 | mokcha | — | 19668 |
@@ -8250,13 +8250,13 @@
 | 8237 | 몫 | mok | — | 3306 |
 | 8238 | 몬 | mon | — | 2276 |
 | 8239 | 몬드 | mondeu | — | 22897 |
-| 8240 | 몬스터 | monseuteo | — | 3482 |
+| 8240 | 몬스터 | monseuteo | monster | 3482 |
 | 8241 | 몬타나 | montana | — | 22267 |
 | 8242 | 몬테 | monte | — | 14432 |
 | 8243 | 몬트 | monteu | — | 16445 |
 | 8244 | 몬트리올 | monteuriol | — | 19094 |
 | 8245 | 몬티 | monti | — | 19669 |
-| 8246 | 몰 | mol | — | 1346 |
+| 8246 | 몰 | mol | mol | 1346 |
 | 8247 | 몰두 | moldu | — | 9146 |
 | 8248 | 몰드 | moldeu | — | 26183 |
 | 8249 | 몰디브 | moldibeu | — | 11494 |
@@ -8289,7 +8289,7 @@
 | 8276 | 몸 | mom | — | 405 |
 | 8277 | 몸값 | momgap | — | 13767 |
 | 8278 | 몸뚱이 | momttungi | — | 22899 |
-| 8279 | 몸매 | mommae | — | 6065 |
+| 8279 | 몸매 | mommae | sosok | 6065 |
 | 8280 | 몸무게 | mommuge | — | 5802 |
 | 8281 | 몸부림 | momburim | — | 14840 |
 | 8282 | 몸살 | momsal | — | 16224 |
@@ -8314,7 +8314,7 @@
 | 8301 | 못지않 | motjian | — | 18134 |
 | 8302 | 몽 | mong | — | 3855 |
 | 8303 | 몽고메리 | monggomeri | — | 10970 |
-| 8304 | 몽골 | monggol | — | 5052 |
+| 8304 | 몽골 | monggol | mongolia | 5052 |
 | 8305 | 몽둥이 | mongdungi | — | 19096 |
 | 8306 | 몽땅 | mongttang | — | 12981 |
 | 8307 | 몽롱 | mongrong | — | 22900 |
@@ -8328,7 +8328,7 @@
 | 8315 | 묘기 | myogi | — | 24449 |
 | 8316 | 묘미 | myomi | — | 22604 |
 | 8317 | 묘비 | myobi | — | 19098 |
-| 8318 | 묘사 | myosa | — | 3483 |
+| 8318 | 묘사 | myosa | deskripsi | 3483 |
 | 8319 | 묘소 | myoso | — | 19671 |
 | 8320 | 묘역 | myoyeok | — | 19390 |
 | 8321 | 묘지 | myoji | — | 6436 |
@@ -8348,7 +8348,7 @@
 | 8335 | 무궁화 | mugunghwa | — | 11156 |
 | 8336 | 무근 | mugeun | — | 23817 |
 | 8337 | 무급 | mugeup | — | 25491 |
-| 8338 | 무기 | mugi | — | 1190 |
+| 8338 | 무기 | mugi | senjata | 1190 |
 | 8339 | 무기력 | mugiryeok | — | 10163 |
 | 8340 | 무나 | muna | — | 20496 |
 | 8341 | 무난 | munan | — | 10784 |
@@ -8366,11 +8366,11 @@
 | 8353 | 무니 | muni | — | 15090 |
 | 8354 | 무단 | mudan | — | 4822 |
 | 8355 | 무당 | mudang | — | 10785 |
-| 8356 | 무대 | mudae | — | 889 |
+| 8356 | 무대 | mudae | babak | 889 |
 | 8357 | 무더기 | mudeogi | — | 15315 |
 | 8358 | 무더운 | mudeoun | — | 11157 |
 | 8359 | 무더위 | mudeowi | — | 12790 |
-| 8360 | 무덤 | mudeom | — | 3622 |
+| 8360 | 무덤 | mudeom | kubur | 3622 |
 | 8361 | 무도 | mudo | — | 10972 |
 | 8362 | 무도회 | mudohoe | — | 15988 |
 | 8363 | 무드 | mudeu | — | 9731 |
@@ -8381,12 +8381,12 @@
 | 8368 | 무려 | muryeo | — | 3032 |
 | 8369 | 무력 | muryeok | — | 4489 |
 | 8370 | 무렵 | muryeop | — | 4653 |
-| 8371 | 무례 | murye | — | 5138 |
+| 8371 | 무례 | murye | ketidakhormatan | 5138 |
 | 8372 | 무료 | muryo | — | 575 |
 | 8373 | 무르 | mureu | — | 22902 |
 | 8374 | 무릅쓰 | mureupsseu | — | 13770 |
 | 8375 | 무릎 | mureup | lutut | 2201 |
-| 8376 | 무리 | muri | — | 1591 |
+| 8376 | 무리 | muri | kawanan | 1591 |
 | 8377 | 무리수 | murisu | — | 20212 |
 | 8378 | 무림 | murim | — | 18135 |
 | 8379 | 무마 | muma | — | 20213 |
@@ -8413,7 +8413,7 @@
 | 8400 | 무서워서 | museowoseo | — | 8749 |
 | 8401 | 무서워요 | museowoyo | — | 10164 |
 | 8402 | 무서웠 | museowot | — | 7327 |
-| 8403 | 무선 | museon | — | 4413 |
+| 8403 | 무선 | museon | penerima radio | 4413 |
 | 8404 | 무섭 | museop | — | 2163 |
 | 8405 | 무성 | museong | — | 10328 |
 | 8406 | 무속 | musok | — | 16688 |
@@ -8441,17 +8441,17 @@
 | 8428 | 무엇 | mueot | apa | 618 |
 | 8429 | 무역 | muyeok | — | 2001 |
 | 8430 | 무예 | muye | — | 14841 |
-| 8431 | 무용 | muyong | — | 5503 |
+| 8431 | 무용 | muyong | tari | 5503 |
 | 8432 | 무용수 | muyongsu | — | 13771 |
 | 8433 | 무용지물 | muyongjimul | — | 20498 |
 | 8434 | 무위 | muwi | — | 24794 |
 | 8435 | 무이 | mui | — | 13772 |
-| 8436 | 무인 | muin | — | 5895 |
+| 8436 | 무인 | muin | pendekar | 5895 |
 | 8437 | 무인기 | muingi | — | 18629 |
 | 8438 | 무인도 | muindo | — | 19391 |
 | 8439 | 무자 | muja | — | 19672 |
 | 8440 | 무자비 | mujabi | — | 12791 |
-| 8441 | 무작위 | mujagwi | — | 8211 |
+| 8441 | 무작위 | mujagwi | acak | 8211 |
 | 8442 | 무장 | mujang | — | 3134 |
 | 8443 | 무적 | mujeok | — | 14434 |
 | 8444 | 무전 | mujeon | — | 22606 |
@@ -8463,7 +8463,7 @@
 | 8450 | 무죄 | mujoe | — | 5596 |
 | 8451 | 무주 | muju | — | 8624 |
 | 8452 | 무주군 | mujugun | — | 23818 |
-| 8453 | 무지 | muji | — | 2853 |
+| 8453 | 무지 | muji | ketidaktahuan | 2853 |
 | 8454 | 무지개 | mujigae | — | 6869 |
 | 8455 | 무직 | mujik | — | 24144 |
 | 8456 | 무직자 | mujikja | — | 18388 |
@@ -8517,10 +8517,10 @@
 | 8504 | 문란 | munran | — | 13774 |
 | 8505 | 문맥 | munmaek | — | 13775 |
 | 8506 | 문맹 | munmaeng | — | 24454 |
-| 8507 | 문명 | munmyeong | — | 3744 |
+| 8507 | 문명 | munmyeong | peradaban | 3744 |
 | 8508 | 문물 | munmul | — | 17184 |
 | 8509 | 문방구 | munbanggu | — | 24455 |
-| 8510 | 문법 | munbeop | — | 5699 |
+| 8510 | 문법 | munbeop | tata bahasa | 5699 |
 | 8511 | 문사 | munsa | — | 24456 |
 | 8512 | 문서 | munseo | — | 1592 |
 | 8513 | 문수 | munsu | — | 25494 |
@@ -8538,7 +8538,7 @@
 | 8525 | 문재인 | munjaein | — | 1814 |
 | 8526 | 문전 | munjeon | — | 24795 |
 | 8527 | 문정 | munjeong | — | 15092 |
-| 8528 | 문제 | munje | — | 172 |
+| 8528 | 문제 | munje | masalah | 172 |
 | 8529 | 문제아 | munjea | — | 24457 |
 | 8530 | 문제점 | munjejeom | — | 5139 |
 | 8531 | 문제점을 | munjejeomeul | — | 26866 |
@@ -8553,16 +8553,16 @@
 | 8540 | 문체 | munche | — | 8750 |
 | 8541 | 문턱 | munteok | — | 15782 |
 | 8542 | 문파 | munpa | — | 25129 |
-| 8543 | 문학 | munhak | — | 1855 |
+| 8543 | 문학 | munhak | kesusasteraan | 1855 |
 | 8544 | 문학관 | munhakgwan | — | 17185 |
 | 8545 | 문학사 | munhaksa | — | 24458 |
 | 8546 | 문학상 | munhaksang | — | 8625 |
 | 8547 | 문학회 | munhakhoe | — | 25867 |
 | 8548 | 문항 | munhang | — | 13169 |
-| 8549 | 문헌 | munheon | — | 6437 |
+| 8549 | 문헌 | munheon | literatur | 6437 |
 | 8550 | 문형 | munhyeong | — | 26187 |
 | 8551 | 문호 | munho | — | 14639 |
-| 8552 | 문화 | munhwa | — | 365 |
+| 8552 | 문화 | munhwa | budaya | 365 |
 | 8553 | 문화부 | munhwabu | — | 21095 |
 | 8554 | 문화사 | munhwasa | — | 24796 |
 | 8555 | 문화원 | munhwawon | — | 11671 |
@@ -8606,10 +8606,10 @@
 | 8593 | 물려주 | mulryeoju | — | 12982 |
 | 8594 | 물렸 | mulryeot | — | 22904 |
 | 8595 | 물론 | mulron | — | 430 |
-| 8596 | 물류 | mulryu | — | 7972 |
-| 8597 | 물리 | mulri | — | 2082 |
+| 8596 | 물류 | mulryu | logistik | 7972 |
+| 8597 | 물리 | mulri | fisika | 2082 |
 | 8598 | 물리쳤 | mulrichyeot | — | 20795 |
-| 8599 | 물리학 | mulrihak | — | 6236 |
+| 8599 | 물리학 | mulrihak | fisika | 6236 |
 | 8600 | 물리학자 | mulrihakja | — | 10330 |
 | 8601 | 물린 | mulrin | — | 16939 |
 | 8602 | 물방울 | mulbangul | — | 12603 |
@@ -8683,15 +8683,15 @@
 | 8670 | 미 | mi | — | 301 |
 | 8671 | 미각 | migak | — | 17903 |
 | 8672 | 미개 | migae | — | 24461 |
-| 8673 | 미국 | miguk | — | 216 |
+| 8673 | 미국 | miguk | amerika serikat | 216 |
 | 8674 | 미국식 | miguksik | — | 15784 |
-| 8675 | 미국인 | migugin | — | 2724 |
+| 8675 | 미국인 | migugin | orang amerika | 2724 |
 | 8676 | 미군 | migun | — | 3484 |
 | 8677 | 미궁 | migung | — | 16449 |
 | 8678 | 미꾸라지 | mikkuraji | — | 24798 |
 | 8679 | 미끄러 | mikkeureo | — | 14842 |
 | 8680 | 미끄러져 | mikkeureojyeo | — | 26189 |
-| 8681 | 미끼 | mikki | — | 9431 |
+| 8681 | 미끼 | mikki | umpan | 9431 |
 | 8682 | 미나 | mina | — | 15552 |
 | 8683 | 미나리 | minari | — | 17904 |
 | 8684 | 미나미 | minami | — | 12407 |
@@ -8719,13 +8719,13 @@
 | 8706 | 미들 | mideul | — | 12408 |
 | 8707 | 미들급 | mideulgeup | — | 21984 |
 | 8708 | 미디 | midi | — | 13367 |
-| 8709 | 미디어 | midieo | — | 1593 |
+| 8709 | 미디어 | midieo | pers | 1593 |
 | 8710 | 미디엄 | midieom | — | 26190 |
-| 8711 | 미라 | mira | — | 7119 |
+| 8711 | 미라 | mira | mumi | 7119 |
 | 8712 | 미라클 | mirakeul | — | 13172 |
 | 8713 | 미란 | miran | — | 16450 |
 | 8714 | 미란다 | miranda | — | 13778 |
-| 8715 | 미래 | mirae | — | 857 |
+| 8715 | 미래 | mirae | masa depan | 857 |
 | 8716 | 미량 | miryang | — | 26568 |
 | 8717 | 미러 | mireo | — | 6153 |
 | 8718 | 미련 | miryeon | — | 10332 |
@@ -8745,7 +8745,7 @@
 | 8732 | 미백 | mibaek | — | 18878 |
 | 8733 | 미분 | mibun | — | 6997 |
 | 8734 | 미비 | mibi | — | 22268 |
-| 8735 | 미사 | misa | — | 6438 |
+| 8735 | 미사 | misa | misa | 6438 |
 | 8736 | 미사일 | misail | — | 2467 |
 | 8737 | 미사키 | misaki | — | 26191 |
 | 8738 | 미상 | misang | — | 5597 |
@@ -8754,7 +8754,7 @@
 | 8741 | 미샤 | misya | — | 22610 |
 | 8742 | 미선 | miseon | — | 25132 |
 | 8743 | 미성년 | miseongnyeon | — | 19675 |
-| 8744 | 미성년자 | miseongnyeonja | — | 6998 |
+| 8744 | 미성년자 | miseongnyeonja | anak | 6998 |
 | 8745 | 미성숙 | miseongsuk | — | 26192 |
 | 8746 | 미세 | mise | — | 6999 |
 | 8747 | 미세먼지 | misemeonji | — | 10977 |
@@ -8766,7 +8766,7 @@
 | 8753 | 미소년 | misonyeon | — | 24800 |
 | 8754 | 미수 | misu | — | 11848 |
 | 8755 | 미숙 | misuk | — | 9287 |
-| 8756 | 미술 | misul | — | 1856 |
+| 8756 | 미술 | misul | seni | 1856 |
 | 8757 | 미술가 | misulga | — | 21703 |
 | 8758 | 미술관 | misulgwan | — | 3485 |
 | 8759 | 미술사 | misulsa | — | 17187 |
@@ -8775,7 +8775,7 @@
 | 8762 | 미스 | miseu | — | 2963 |
 | 8763 | 미스코리아 | miseukoria | — | 18879 |
 | 8764 | 미스터 | miseuteo | — | 4193 |
-| 8765 | 미스터리 | miseuteori | — | 8212 |
+| 8765 | 미스터리 | miseuteori | misteri | 8212 |
 | 8766 | 미스테리 | miseuteri | — | 11337 |
 | 8767 | 미스트 | miseuteu | — | 10167 |
 | 8768 | 미스티 | miseuti | — | 25869 |
@@ -8789,14 +8789,14 @@
 | 8776 | 미싱 | mising | — | 20796 |
 | 8777 | 미쓰 | misseu | — | 9866 |
 | 8778 | 미아 | mia | — | 5141 |
-| 8779 | 미안 | mian | — | 839 |
+| 8779 | 미안 | mian | maaf | 839 |
 | 8780 | 미암 | miam | — | 10476 |
 | 8781 | 미야 | miya | — | 16228 |
 | 8782 | 미야기 | miyagi | — | 25870 |
 | 8783 | 미야와키 | miyawaki | — | 24146 |
 | 8784 | 미야자키 | miyajaki | — | 16694 |
-| 8785 | 미약 | miyak | — | 9732 |
-| 8786 | 미얀마 | miyanma | — | 8213 |
+| 8785 | 미약 | miyak | afrodisiak | 9732 |
+| 8786 | 미얀마 | miyanma | myanmar | 8213 |
 | 8787 | 미어 | mieo | — | 20500 |
 | 8788 | 미역 | miyeok | — | 14843 |
 | 8789 | 미연 | miyeon | — | 13779 |
@@ -8850,11 +8850,11 @@
 | 8837 | 미코 | miko | — | 12793 |
 | 8838 | 미쿠 | miku | — | 11849 |
 | 8839 | 미키 | miki | — | 6752 |
-| 8840 | 미터 | miteo | — | 1857 |
+| 8840 | 미터 | miteo | meter | 1857 |
 | 8841 | 미투 | mitu | — | 16451 |
 | 8842 | 미트 | miteu | — | 14844 |
 | 8843 | 미티 | miti | — | 15094 |
-| 8844 | 미팅 | miting | — | 3856 |
+| 8844 | 미팅 | miting | kencan buta | 3856 |
 | 8845 | 미포 | mipo | — | 15095 |
 | 8846 | 미프 | mipeu | — | 18632 |
 | 8847 | 미하엘 | mihael | — | 26569 |
@@ -8875,11 +8875,11 @@
 | 8862 | 민 | min | — | 1695 |
 | 8863 | 민가 | minga | — | 26195 |
 | 8864 | 민간 | mingan | — | 2725 |
-| 8865 | 민간인 | minganin | — | 7824 |
+| 8865 | 민간인 | minganin | warga sipil | 7824 |
 | 8866 | 민감 | mingam | — | 5700 |
 | 8867 | 민경 | mingyeong | — | 26196 |
 | 8868 | 민구 | mingu | — | 26197 |
-| 8869 | 민국 | minguk | — | 7684 |
+| 8869 | 민국 | minguk | republik | 7684 |
 | 8870 | 민낯 | minnat | — | 21406 |
 | 8871 | 민들레 | mindeulre | — | 12794 |
 | 8872 | 민망 | minmang | — | 10170 |
@@ -8889,7 +8889,7 @@
 | 8876 | 민법 | minbeop | — | 8626 |
 | 8877 | 민변 | minbyeon | — | 22611 |
 | 8878 | 민병대 | minbyeongdae | — | 20798 |
-| 8879 | 민사 | minsa | — | 7331 |
+| 8879 | 민사 | minsa | sipil | 7331 |
 | 8880 | 민생 | minsaeng | — | 10625 |
 | 8881 | 민서 | minseo | — | 23824 |
 | 8882 | 민선 | minseon | — | 9010 |
@@ -8908,9 +8908,9 @@
 | 8895 | 민정 | minjeong | — | 7685 |
 | 8896 | 민족 | minjok | — | 1529 |
 | 8897 | 민족주의 | minjokjuui | — | 12230 |
-| 8898 | 민주 | minju | — | 1276 |
+| 8898 | 민주 | minju | demokrasi | 1276 |
 | 8899 | 민주당 | minjudang | — | 1123 |
-| 8900 | 민주주의 | minjujuui | — | 2468 |
+| 8900 | 민주주의 | minjujuui | demokrasi | 2468 |
 | 8901 | 민준 | minjun | — | 25133 |
 | 8902 | 민중 | minjung | — | 4655 |
 | 8903 | 민지 | minji | — | 16943 |
@@ -8924,7 +8924,7 @@
 | 8911 | 믿겨 | mitgyeo | — | 23825 |
 | 8912 | 믿음 | mideum | — | 2369 |
 | 8913 | 밀 | mil | — | 1468 |
-| 8914 | 밀가루 | milgaru | — | 9150 |
+| 8914 | 밀가루 | milgaru | tepung | 9150 |
 | 8915 | 밀도 | mildo | — | 6551 |
 | 8916 | 밀라노 | milrano | — | 11161 |
 | 8917 | 밀란 | milran | — | 23218 |
@@ -8967,8 +8967,8 @@
 | 8954 | 밋 | mit | — | 9151 |
 | 8955 | 밋밋 | mitmit | — | 19679 |
 | 8956 | 밍 | ming | — | 2677 |
-| 8957 | 및 | mit | — | 140 |
-| 8958 | 밑 | mit | — | 1347 |
+| 8957 | 및 | mit | dan | 140 |
+| 8958 | 밑 | mit | bawah | 1347 |
 | 8959 | 밑바닥 | mitbadak | — | 12605 |
 | 8960 | 밑줄 | mitjul | — | 22909 |
 | 8961 | 바 | ba | — | 375 |
@@ -8995,10 +8995,10 @@
 | 8982 | 바뀔 | bakkwil | — | 7120 |
 | 8983 | 바뀜 | bakkwim | — | 21407 |
 | 8984 | 바나 | bana | — | 15320 |
-| 8985 | 바나나 | banana | — | 6649 |
+| 8985 | 바나나 | banana | pisang | 6649 |
 | 8986 | 바네사 | banesa | — | 20506 |
 | 8987 | 바느질 | baneujil | — | 14440 |
-| 8988 | 바늘 | baneul | — | 7002 |
+| 8988 | 바늘 | baneul | jarum | 7002 |
 | 8989 | 바니 | bani | — | 9152 |
 | 8990 | 바닐라 | banilra | — | 9733 |
 | 8991 | 바다 | bada | laut | 929 |
@@ -9038,9 +9038,9 @@
 | 9025 | 바르 | bareu | — | 2277 |
 | 9026 | 바르샤바 | bareusyaba | — | 20222 |
 | 9027 | 바르셀로나 | bareuselrona | — | 7826 |
-| 9028 | 바른 | bareun | — | 3357 |
+| 9028 | 바른 | bareun | kanan | 3357 |
 | 9029 | 바를 | bareul | — | 14644 |
-| 9030 | 바리 | bari | — | 6870 |
+| 9030 | 바리 | bari | kargo | 6870 |
 | 9031 | 바리스타 | bariseuta | — | 24149 |
 | 9032 | 바바 | baba | — | 8886 |
 | 9033 | 바바라 | babara | — | 12608 |
@@ -9054,7 +9054,7 @@
 | 9041 | 바빠서 | bappaseo | — | 7827 |
 | 9042 | 바빴 | bappat | — | 11674 |
 | 9043 | 바쁘 | bappeu | — | 3358 |
-| 9044 | 바쁜 | bappeun | — | 4580 |
+| 9044 | 바쁜 | bappeun | sibuk | 4580 |
 | 9045 | 바쁜데 | bappeunde | — | 15989 |
 | 9046 | 바쁠 | bappeul | — | 15098 |
 | 9047 | 바사 | basa | — | 24805 |
@@ -9090,7 +9090,7 @@
 | 9077 | 바이오 | baio | — | 5054 |
 | 9078 | 바이올렛 | baiolret | — | 15323 |
 | 9079 | 바이올리니스트 | baiolriniseuteu | — | 19952 |
-| 9080 | 바이올린 | baiolrin | — | 6871 |
+| 9080 | 바이올린 | baiolrin | biola | 6871 |
 | 9081 | 바이저 | baijeo | — | 13980 |
 | 9082 | 바이크 | baikeu | — | 12609 |
 | 9083 | 바이킹 | baiking | — | 9011 |
@@ -9100,7 +9100,7 @@
 | 9087 | 바인더 | baindeo | — | 26200 |
 | 9088 | 바자 | baja | — | 19953 |
 | 9089 | 바젤 | bajel | — | 26571 |
-| 9090 | 바지 | baji | — | 2637 |
+| 9090 | 바지 | baji | celana | 2637 |
 | 9091 | 바지락 | bajirak | — | 25134 |
 | 9092 | 바질 | bajil | — | 22615 |
 | 9093 | 바짝 | bajjak | — | 10336 |
@@ -9111,14 +9111,14 @@
 | 9098 | 바칠 | bachil | — | 14208 |
 | 9099 | 바칩니다 | bachipnida | — | 25873 |
 | 9100 | 바카 | baka | — | 13981 |
-| 9101 | 바카라 | bakara | — | 3549 |
+| 9101 | 바카라 | bakara | bakarat | 3549 |
 | 9102 | 바캉스 | bakangseu | — | 22270 |
 | 9103 | 바코드 | bakodeu | — | 16698 |
 | 9104 | 바쿠 | baku | — | 12051 |
 | 9105 | 바퀴 | bakwi | — | 4136 |
 | 9106 | 바퀴벌레 | bakwibeolre | — | 10980 |
 | 9107 | 바크 | bakeu | — | 22616 |
-| 9108 | 바탕 | batang | — | 1563 |
+| 9108 | 바탕 | batang | bawah | 1563 |
 | 9109 | 바텐더 | batendeo | — | 14849 |
 | 9110 | 바토 | bato | — | 24808 |
 | 9111 | 바톤 | baton | — | 26572 |
@@ -9127,7 +9127,7 @@
 | 9114 | 바하 | baha | — | 18143 |
 | 9115 | 바하마 | bahama | — | 23828 |
 | 9116 | 바흐 | baheu | — | 13174 |
-| 9117 | 박 | bak | — | 619 |
+| 9117 | 박 | bak | malam | 619 |
 | 9118 | 박격포 | bakgyeokpo | — | 23829 |
 | 9119 | 박근혜 | bakgeunhye | — | 1960 |
 | 9120 | 박대 | bakdae | — | 24150 |
@@ -9138,16 +9138,16 @@
 | 9125 | 박멸 | bakmyeol | — | 21408 |
 | 9126 | 박명수 | bakmyeongsu | — | 11675 |
 | 9127 | 박물 | bakmul | — | 26573 |
-| 9128 | 박물관 | bakmulgwan | — | 2083 |
+| 9128 | 박물관 | bakmulgwan | museum | 2083 |
 | 9129 | 박미선 | bakmiseon | — | 26574 |
 | 9130 | 박병호 | bakbyeongho | — | 21987 |
 | 9131 | 박보검 | bakbogeom | — | 20802 |
 | 9132 | 박보영 | bakboyeong | — | 22911 |
-| 9133 | 박사 | baksa | — | 877 |
+| 9133 | 박사 | baksa | doktor | 877 |
 | 9134 | 박살 | baksal | — | 6553 |
 | 9135 | 박상현 | baksanghyeon | — | 26201 |
 | 9136 | 박소현 | baksohyeon | — | 23523 |
-| 9137 | 박수 | baksu | — | 4334 |
+| 9137 | 박수 | baksu | tepuk tangan | 4334 |
 | 9138 | 박스 | bakseu | — | 2003 |
 | 9139 | 박스오피스 | bakseuopiseu | — | 19107 |
 | 9140 | 박시 | baksi | — | 19399 |
@@ -9194,7 +9194,7 @@
 | 9181 | 반가 | banga | — | 24152 |
 | 9182 | 반가운 | bangaun | — | 8889 |
 | 9183 | 반가워 | bangawo | — | 9012 |
-| 9184 | 반가워요 | bangawoyo | — | 6755 |
+| 9184 | 반가워요 | bangawoyo | senang berkenalan dengan anda | 6755 |
 | 9185 | 반가웠 | bangawot | — | 7828 |
 | 9186 | 반감 | bangam | — | 12412 |
 | 9187 | 반갑 | bangap | — | 4194 |
@@ -9206,7 +9206,7 @@
 | 9193 | 반공 | bangong | — | 18392 |
 | 9194 | 반구 | bangu | — | 25136 |
 | 9195 | 반군 | bangun | — | 9013 |
-| 9196 | 반기 | bangi | — | 9155 |
+| 9196 | 반기 | bangi | semester | 9155 |
 | 9197 | 반기문 | bangimun | — | 14646 |
 | 9198 | 반나절 | bannajeol | — | 16944 |
 | 9199 | 반납 | bannap | — | 10173 |
@@ -9217,8 +9217,8 @@
 | 9204 | 반대 | bandae | — | 745 |
 | 9205 | 반대파 | bandaepa | — | 26204 |
 | 9206 | 반대편 | bandaepyeon | — | 8627 |
-| 9207 | 반도 | bando | — | 9734 |
-| 9208 | 반도체 | bandoche | — | 6554 |
+| 9207 | 반도 | bando | semenanjung | 9734 |
+| 9208 | 반도체 | bandoche | semikonduktor | 6554 |
 | 9209 | 반동 | bandong | — | 11851 |
 | 9210 | 반드시 | bandeusi | — | 2004 |
 | 9211 | 반듯 | bandeut | — | 20804 |
@@ -9236,7 +9236,7 @@
 | 9223 | 반바지 | banbaji | — | 12610 |
 | 9224 | 반박 | banbak | — | 4656 |
 | 9225 | 반반 | banban | — | 14647 |
-| 9226 | 반발 | banbal | — | 4263 |
+| 9226 | 반발 | banbal | pemberontakan | 4263 |
 | 9227 | 반복 | banbok | — | 1961 |
 | 9228 | 반부 | banbu | — | 18635 |
 | 9229 | 반사 | bansa | — | 4490 |
@@ -9265,7 +9265,7 @@
 | 9252 | 반주 | banju | — | 12795 |
 | 9253 | 반죽 | banjuk | — | 10175 |
 | 9254 | 반증 | banjeung | — | 15556 |
-| 9255 | 반지 | banji | — | 3094 |
+| 9255 | 반지 | banji | cincin | 3094 |
 | 9256 | 반짝 | banjjak | — | 5142 |
 | 9257 | 반짝반짝 | banjjakbanjjak | — | 15326 |
 | 9258 | 반쪽 | banjjok | — | 11163 |
@@ -9298,11 +9298,11 @@
 | 9285 | 발 | bal | kaki | 692 |
 | 9286 | 발가락 | balgarak | — | 8215 |
 | 9287 | 발각 | balgak | — | 10176 |
-| 9288 | 발간 | balgan | — | 5143 |
+| 9288 | 발간 | balgan | terbitan | 5143 |
 | 9289 | 발걸음 | balgeoreum | — | 9869 |
-| 9290 | 발견 | balgyeon | — | 437 |
+| 9290 | 발견 | balgyeon | penemuan | 437 |
 | 9291 | 발광 | balgwang | — | 8485 |
-| 9292 | 발굴 | balgul | — | 3625 |
+| 9292 | 발굴 | balgul | ekshumasi | 3625 |
 | 9293 | 발권 | balgwon | — | 23222 |
 | 9294 | 발급 | balgeup | — | 6238 |
 | 9295 | 발기 | balgi | — | 9157 |
@@ -9316,10 +9316,10 @@
 | 9303 | 발동 | baldong | — | 8354 |
 | 9304 | 발등 | baldeung | — | 21410 |
 | 9305 | 발라 | balra | — | 6239 |
-| 9306 | 발라드 | balradeu | — | 9014 |
+| 9306 | 발라드 | balradeu | balada | 9014 |
 | 9307 | 발랄 | balral | — | 10337 |
 | 9308 | 발랐 | balrat | — | 17194 |
-| 9309 | 발레 | balre | — | 8216 |
+| 9309 | 발레 | balre | balet | 8216 |
 | 9310 | 발레단 | balredan | — | 19954 |
 | 9311 | 발레리 | balreri | — | 19955 |
 | 9312 | 발레리나 | balrerina | — | 24813 |
@@ -9328,13 +9328,13 @@
 | 9315 | 발렌타인데이 | balrentaindei | — | 13783 |
 | 9316 | 발령 | balryeong | — | 7686 |
 | 9317 | 발로 | balro | — | 23223 |
-| 9318 | 발리 | balri | — | 5598 |
+| 9318 | 발리 | balri | bali | 5598 |
 | 9319 | 발린 | balrin | — | 23224 |
 | 9320 | 발매 | balmae | — | 1890 |
 | 9321 | 발명 | balmyeong | — | 4337 |
 | 9322 | 발명가 | balmyeongga | — | 17195 |
 | 9323 | 발명품 | balmyeongpum | — | 11852 |
-| 9324 | 발목 | balmok | — | 4338 |
+| 9324 | 발목 | balmok | pergelangan kaki | 4338 |
 | 9325 | 발밑 | balmit | — | 24814 |
 | 9326 | 발바닥 | balbadak | — | 13984 |
 | 9327 | 발발 | balbal | — | 12413 |
@@ -9363,10 +9363,10 @@
 | 9350 | 발의 | barui | — | 7687 |
 | 9351 | 발자국 | baljaguk | — | 8890 |
 | 9352 | 발자취 | baljachwi | — | 18394 |
-| 9353 | 발작 | baljak | — | 7570 |
+| 9353 | 발작 | baljak | paroksismal | 7570 |
 | 9354 | 발전 | baljeon | — | 815 |
 | 9355 | 발전기 | baljeongi | — | 7332 |
-| 9356 | 발전소 | baljeonso | — | 4264 |
+| 9356 | 발전소 | baljeonso | pembangkit listrik | 4264 |
 | 9357 | 발정 | baljeong | — | 19111 |
 | 9358 | 발족 | baljok | — | 11853 |
 | 9359 | 발주 | balju | — | 10338 |
@@ -9387,7 +9387,7 @@
 | 9374 | 발하 | balha | — | 15327 |
 | 9375 | 발한 | balhan | — | 26205 |
 | 9376 | 발해 | balhae | — | 18149 |
-| 9377 | 발행 | balhaeng | — | 3136 |
+| 9377 | 발행 | balhaeng | penerbitan | 3136 |
 | 9378 | 발행인 | balhaengin | — | 16701 |
 | 9379 | 발현 | balhyeon | — | 8355 |
 | 9380 | 발화 | balhwa | — | 13575 |
@@ -9415,13 +9415,13 @@
 | 9402 | 밤비 | bambi | — | 19112 |
 | 9403 | 밤새 | bamsae | — | 5217 |
 | 9404 | 밤샘 | bamsaem | — | 20225 |
-| 9405 | 밤중 | bamjung | — | 8892 |
+| 9405 | 밤중 | bamjung | tengah malam | 8892 |
 | 9406 | 밤하늘 | bamhaneul | — | 10983 |
 | 9407 | 밥 | bap | — | 991 |
 | 9408 | 밥값 | bapgap | — | 21989 |
 | 9409 | 밥그릇 | bapgeureut | — | 19685 |
 | 9410 | 밥맛 | bapmat | — | 25138 |
-| 9411 | 밥상 | bapsang | — | 8486 |
+| 9411 | 밥상 | bapsang | meja | 8486 |
 | 9412 | 밥솥 | bapsot | — | 24815 |
 | 9413 | 밥통 | baptong | — | 24153 |
 | 9414 | 밧 | bat | — | 12986 |
@@ -9443,9 +9443,9 @@
 | 9430 | 방망이 | bangmangi | — | 17691 |
 | 9431 | 방면 | bangmyeon | — | 6341 |
 | 9432 | 방목 | bangmok | — | 26206 |
-| 9433 | 방문 | bangmun | — | 1299 |
+| 9433 | 방문 | bangmun | kunjungan | 1299 |
 | 9434 | 방문객 | bangmungaek | — | 8893 |
-| 9435 | 방문자 | bangmunja | — | 9871 |
+| 9435 | 방문자 | bangmunja | besuk | 9871 |
 | 9436 | 방방 | bangbang | — | 25506 |
 | 9437 | 방배동 | bangbaedong | — | 23226 |
 | 9438 | 방범 | bangbeom | — | 16946 |
@@ -9460,30 +9460,30 @@
 | 9447 | 방사성 | bangsaseong | — | 11340 |
 | 9448 | 방산 | bangsan | — | 16702 |
 | 9449 | 방석 | bangseok | — | 18150 |
-| 9450 | 방송 | bangsong | — | 302 |
+| 9450 | 방송 | bangsong | siaran | 302 |
 | 9451 | 방송국 | bangsongguk | — | 5805 |
 | 9452 | 방송사 | bangsongsa | — | 6068 |
 | 9453 | 방송인 | bangsongin | — | 11165 |
 | 9454 | 방수 | bangsu | — | 12797 |
-| 9455 | 방식 | bangsik | — | 620 |
+| 9455 | 방식 | bangsik | metode | 620 |
 | 9456 | 방심 | bangsim | — | 12052 |
 | 9457 | 방아쇠 | bangasoe | — | 22914 |
 | 9458 | 방안 | bangan | — | 4266 |
 | 9459 | 방앗간 | bangatgan | — | 16459 |
-| 9460 | 방어 | bangeo | — | 2577 |
+| 9460 | 방어 | bangeo | pertahanan | 2577 |
 | 9461 | 방어력 | bangeoryeok | — | 19957 |
 | 9462 | 방어선 | bangeoseon | — | 17909 |
 | 9463 | 방언 | bangeon | — | 11677 |
 | 9464 | 방역 | bangyeok | — | 13371 |
 | 9465 | 방영 | bangyeong | — | 4491 |
-| 9466 | 방울 | bangul | — | 6240 |
-| 9467 | 방위 | bangwi | — | 6650 |
+| 9466 | 방울 | bangul | gongseng | 6240 |
+| 9467 | 방위 | bangwi | mata angin | 6650 |
 | 9468 | 방위군 | bangwigun | — | 13175 |
 | 9469 | 방음 | bangeum | — | 19958 |
 | 9470 | 방자 | bangja | — | 24467 |
 | 9471 | 방재 | bangjae | — | 13176 |
 | 9472 | 방전 | bangjeon | — | 13576 |
-| 9473 | 방정식 | bangjeongsik | — | 9160 |
+| 9473 | 방정식 | bangjeongsik | persamaan | 9160 |
 | 9474 | 방제 | bangje | — | 21412 |
 | 9475 | 방조 | bangjo | — | 19113 |
 | 9476 | 방조제 | bangjoje | — | 24816 |
@@ -9497,7 +9497,7 @@
 | 9484 | 방출 | bangchul | — | 6342 |
 | 9485 | 방치 | bangchi | — | 5504 |
 | 9486 | 방침 | bangchim | — | 5982 |
-| 9487 | 방콕 | bangkok | — | 5320 |
+| 9487 | 방콕 | bangkok | bangkok | 5320 |
 | 9488 | 방탄 | bangtan | — | 12053 |
 | 9489 | 방탄복 | bangtanbok | — | 23527 |
 | 9490 | 방탄소년단 | bangtansonyeondan | — | 5806 |
@@ -9506,31 +9506,31 @@
 | 9493 | 방파제 | bangpaje | — | 16460 |
 | 9494 | 방패 | bangpae | — | 6154 |
 | 9495 | 방편 | bangpyeon | — | 21990 |
-| 9496 | 방학 | banghak | — | 4068 |
+| 9496 | 방학 | banghak | liburan | 4068 |
 | 9497 | 방한 | banghan | — | 12987 |
-| 9498 | 방해 | banghae | — | 2164 |
-| 9499 | 방향 | banghyang | — | 912 |
+| 9498 | 방해 | banghae | halangan | 2164 |
+| 9499 | 방향 | banghyang | arah | 912 |
 | 9500 | 방호 | bangho | — | 26207 |
 | 9501 | 방화 | banghwa | — | 13987 |
 | 9502 | 방화벽 | banghwabyeok | — | 13177 |
 | 9503 | 방황 | banghwang | — | 8757 |
 | 9504 | 밭 | bat | — | 5055 |
 | 9505 | 배 | bae | perut | 366 |
-| 9506 | 배경 | baegyeong | — | 972 |
-| 9507 | 배고파 | baegopa | — | 6556 |
+| 9506 | 배경 | baegyeong | latar | 972 |
+| 9507 | 배고파 | baegopa | saya lapar | 6556 |
 | 9508 | 배고프 | baegopeu | — | 5599 |
 | 9509 | 배고픈 | baegopeun | — | 12798 |
 | 9510 | 배고픔 | baegopeum | — | 15791 |
 | 9511 | 배관 | baegwan | — | 14443 |
 | 9512 | 배교 | baegyo | — | 25877 |
-| 9513 | 배구 | baegu | — | 3550 |
+| 9513 | 배구 | baegu | bola voli | 3550 |
 | 9514 | 배급 | baegeup | — | 9434 |
 | 9515 | 배급사 | baegeupsa | — | 23528 |
 | 9516 | 배기 | baegi | — | 12612 |
 | 9517 | 배꼽 | baekkop | — | 10790 |
 | 9518 | 배낭 | baenang | — | 11854 |
 | 9519 | 배너 | baeneo | — | 8894 |
-| 9520 | 배달 | baedal | — | 3487 |
+| 9520 | 배달 | baedal | ongkir | 3487 |
 | 9521 | 배달부 | baedalbu | — | 21106 |
 | 9522 | 배달원 | baedarwon | — | 22271 |
 | 9523 | 배당 | baedang | — | 4823 |
@@ -9564,7 +9564,7 @@
 | 9551 | 배아 | baea | — | 21710 |
 | 9552 | 배양 | baeyang | — | 9161 |
 | 9553 | 배역 | baeyeok | — | 6439 |
-| 9554 | 배열 | baeyeol | — | 6557 |
+| 9554 | 배열 | baeyeol | jajaran | 6557 |
 | 9555 | 배우 | baeu | — | 493 |
 | 9556 | 배우자 | baeuja | — | 5408 |
 | 9557 | 배운 | baeun | — | 3626 |
@@ -9598,7 +9598,7 @@
 | 9585 | 배포 | baepo | — | 2469 |
 | 9586 | 배합 | baehap | — | 16948 |
 | 9587 | 배회 | baehoe | — | 19403 |
-| 9588 | 배후 | baehu | — | 6440 |
+| 9588 | 배후 | baehu | belakang | 6440 |
 | 9589 | 백 | baek | — | 524 |
 | 9590 | 백경 | baekgyeong | — | 25879 |
 | 9591 | 백과 | baekgwa | — | 20809 |
@@ -9615,14 +9615,14 @@
 | 9602 | 백미 | baekmi | — | 21711 |
 | 9603 | 백발 | baekbal | — | 22273 |
 | 9604 | 백범 | baekbeom | — | 19404 |
-| 9605 | 백색 | baeksaek | — | 7004 |
+| 9605 | 백색 | baeksaek | putih | 7004 |
 | 9606 | 백서 | baekseo | — | 14445 |
 | 9607 | 백석 | baekseok | — | 19405 |
 | 9608 | 백설 | baekseol | — | 15330 |
 | 9609 | 백성 | baekseong | — | 3096 |
 | 9610 | 백수 | baeksu | — | 12614 |
-| 9611 | 백신 | baeksin | — | 4582 |
-| 9612 | 백악관 | baegakgwan | — | 6441 |
+| 9611 | 백신 | baeksin | vaksin | 4582 |
+| 9612 | 백악관 | baegakgwan | gedung putih | 6441 |
 | 9613 | 백야 | baegya | — | 18396 |
 | 9614 | 백업 | baegeop | — | 6872 |
 | 9615 | 백운 | baegun | — | 26208 |
@@ -9641,16 +9641,16 @@
 | 9628 | 백혈병 | baekhyeolbyeong | — | 12233 |
 | 9629 | 백호 | baekho | — | 16703 |
 | 9630 | 백화 | baekhwa | — | 26579 |
-| 9631 | 백화점 | baekhwajeom | — | 3097 |
+| 9631 | 백화점 | baekhwajeom | toko serba ada | 3097 |
 | 9632 | 밴 | baen | — | 4415 |
-| 9633 | 밴드 | baendeu | — | 1696 |
+| 9633 | 밴드 | baendeu | grup | 1696 |
 | 9634 | 밴쿠버 | baenkubeo | — | 9435 |
 | 9635 | 밸 | bael | — | 10177 |
 | 9636 | 밸런스 | baelreonseu | — | 9575 |
 | 9637 | 밸리 | baelri | — | 6343 |
 | 9638 | 밸브 | baelbeu | — | 9291 |
 | 9639 | 뱀 | baem | ular | 3245 |
-| 9640 | 뱀파이어 | baempaieo | — | 5321 |
+| 9640 | 뱀파이어 | baempaieo | vampir | 5321 |
 | 9641 | 뱃 | baet | — | 20811 |
 | 9642 | 뱃살 | baetsal | — | 17199 |
 | 9643 | 뱃속 | baetsok | — | 12054 |
@@ -9699,12 +9699,12 @@
 | 9686 | 버마 | beoma | — | 22916 |
 | 9687 | 버버리 | beobeori | — | 25881 |
 | 9688 | 버블 | beobeul | — | 8221 |
-| 9689 | 버섯 | beoseot | — | 5902 |
+| 9689 | 버섯 | beoseot | jamur | 5902 |
 | 9690 | 버스 | beoseu | — | 793 |
 | 9691 | 버스터 | beoseuteo | — | 6653 |
 | 9692 | 버스트 | beoseuteu | — | 24819 |
 | 9693 | 버시 | beosi | — | 23228 |
-| 9694 | 버전 | beojeon | — | 816 |
+| 9694 | 버전 | beojeon | versi | 816 |
 | 9695 | 버젓이 | beojeosi | — | 21712 |
 | 9696 | 버즈 | beojeu | — | 12417 |
 | 9697 | 버지니아 | beojinia | — | 7688 |
@@ -9714,7 +9714,7 @@
 | 9701 | 버클리 | beokeulri | — | 10479 |
 | 9702 | 버키 | beoki | — | 15103 |
 | 9703 | 버킷 | beokit | — | 12056 |
-| 9704 | 버터 | beoteo | — | 6241 |
+| 9704 | 버터 | beoteo | mentega | 6241 |
 | 9705 | 버터플라이 | beoteopeulrai | — | 24471 |
 | 9706 | 버텨 | beotyeo | — | 9874 |
 | 9707 | 버텼 | beotyeot | — | 16461 |
@@ -9761,7 +9761,7 @@
 | 9748 | 번화가 | beonhwaga | — | 19688 |
 | 9749 | 벌 | beol | — | 1095 |
 | 9750 | 벌거벗 | beolgeobeot | — | 21413 |
-| 9751 | 벌금 | beolgeum | — | 5702 |
+| 9751 | 벌금 | beolgeum | denda | 5702 |
 | 9752 | 벌금형 | beolgeumhyeong | — | 21109 |
 | 9753 | 벌꿀 | beolkkul | — | 24820 |
 | 9754 | 벌떡 | beoltteok | — | 23230 |
@@ -9771,7 +9771,7 @@
 | 9758 | 벌린 | beolrin | — | 19408 |
 | 9759 | 벌목 | beolmok | — | 18397 |
 | 9760 | 벌벌 | beolbeol | — | 17911 |
-| 9761 | 벌써 | beolsseo | — | 1038 |
+| 9761 | 벌써 | beolsseo | sudah | 1038 |
 | 9762 | 벌어져 | beoreojyeo | — | 23231 |
 | 9763 | 벌어졌 | beoreojyeot | — | 5145 |
 | 9764 | 벌어지 | beoreoji | — | 3309 |
@@ -9789,7 +9789,7 @@
 | 9776 | 벌칙 | beolchik | — | 15993 |
 | 9777 | 벌크 | beolkeu | — | 24472 |
 | 9778 | 벌판 | beolpan | — | 25142 |
-| 9779 | 범 | beom | — | 2278 |
+| 9779 | 범 | beom | harimau | 2278 |
 | 9780 | 범람 | beomram | — | 16230 |
 | 9781 | 범벅 | beombeok | — | 15564 |
 | 9782 | 범법 | beombeop | — | 26581 |
@@ -9820,10 +9820,10 @@
 | 9807 | 법사 | beopsa | — | 10792 |
 | 9808 | 법상 | beopsang | — | 21414 |
 | 9809 | 법석 | beopseok | — | 25513 |
-| 9810 | 법안 | beoban | — | 4268 |
+| 9810 | 법안 | beoban | rancangan undang-undang | 4268 |
 | 9811 | 법원 | beobwon | — | 1632 |
 | 9812 | 법의학 | beobuihak | — | 25883 |
-| 9813 | 법인 | beobin | — | 1816 |
+| 9813 | 법인 | beobin | badan hukum | 1816 |
 | 9814 | 법인세 | beobinse | — | 20229 |
 | 9815 | 법전 | beopjeon | — | 26211 |
 | 9816 | 법정 | beopjeong | — | 2678 |
@@ -9833,7 +9833,7 @@
 | 9820 | 법치 | beopchi | — | 19689 |
 | 9821 | 법치주의 | beopchijuui | — | 23839 |
 | 9822 | 법칙 | beopchik | — | 3679 |
-| 9823 | 법학 | beophak | — | 8629 |
+| 9823 | 법학 | beophak | yurisprudensi | 8629 |
 | 9824 | 법회 | beophoe | — | 25143 |
 | 9825 | 벗 | beot | — | 1564 |
 | 9826 | 벗겨 | beotgyeo | — | 8487 |
@@ -9843,12 +9843,12 @@
 | 9830 | 벗어났 | beoseonat | — | 13178 |
 | 9831 | 벙어리 | beongeori | — | 21110 |
 | 9832 | 벙커 | beongkeo | — | 10480 |
-| 9833 | 벚꽃 | beotkkot | — | 5808 |
+| 9833 | 벚꽃 | beotkkot | sakura | 5808 |
 | 9834 | 벚나무 | beotnamu | — | 25144 |
 | 9835 | 베 | be | — | 1013 |
 | 9836 | 베가 | bega | — | 13179 |
 | 9837 | 베가스 | begaseu | — | 10481 |
-| 9838 | 베개 | begae | — | 7123 |
+| 9838 | 베개 | begae | bantal | 7123 |
 | 9839 | 베네 | bene | — | 23530 |
 | 9840 | 베네딕트 | benedikteu | — | 14649 |
 | 9841 | 베네수엘라 | benesuelra | — | 12799 |
@@ -9867,7 +9867,7 @@
 | 9854 | 베르디 | bereudi | — | 23840 |
 | 9855 | 베르크 | bereukeu | — | 24156 |
 | 9856 | 베른 | bereun | — | 22275 |
-| 9857 | 베를린 | bereulrin | — | 3922 |
+| 9857 | 베를린 | bereulrin | berlin | 3922 |
 | 9858 | 베리 | beri | — | 3359 |
 | 9859 | 베베 | bebe | — | 20813 |
 | 9860 | 베스 | beseu | — | 5600 |
@@ -9880,8 +9880,8 @@
 | 9867 | 베이글 | beigeul | — | 17202 |
 | 9868 | 베이더 | beideo | — | 22276 |
 | 9869 | 베이루트 | beiruteu | — | 25145 |
-| 9870 | 베이비 | beibi | — | 4069 |
-| 9871 | 베이스 | beiseu | — | 3860 |
+| 9870 | 베이비 | beibi | bayi | 4069 |
+| 9871 | 베이스 | beiseu | kakap | 3860 |
 | 9872 | 베이스볼 | beiseubol | — | 24473 |
 | 9873 | 베이지 | beiji | — | 18641 |
 | 9874 | 베이직 | beijik | — | 10985 |
@@ -9895,11 +9895,11 @@
 | 9882 | 베일리 | beilri | — | 12418 |
 | 9883 | 베컴 | bekeom | — | 25515 |
 | 9884 | 베키 | beki | — | 21993 |
-| 9885 | 베타 | beta | — | 5809 |
+| 9885 | 베타 | beta | beta | 5809 |
 | 9886 | 베테랑 | beterang | — | 10986 |
 | 9887 | 베토벤 | betoben | — | 11343 |
 | 9888 | 베트 | beteu | — | 8488 |
-| 9889 | 베트남 | beteunam | — | 2085 |
+| 9889 | 베트남 | beteunam | vietnam | 2085 |
 | 9890 | 베티 | beti | — | 10341 |
 | 9891 | 베푸 | bepu | — | 15104 |
 | 9892 | 베푼 | bepun | — | 26212 |
@@ -9917,20 +9917,20 @@
 | 9904 | 벤처 | bencheo | — | 7459 |
 | 9905 | 벤쳐 | benchyeo | — | 18642 |
 | 9906 | 벤츠 | bencheu | — | 8081 |
-| 9907 | 벤치 | benchi | — | 8082 |
+| 9907 | 벤치 | benchi | bangku | 8082 |
 | 9908 | 벤투 | bentu | — | 17692 |
 | 9909 | 벤트 | benteu | — | 12615 |
 | 9910 | 벤틀리 | benteulri | — | 24822 |
 | 9911 | 벨 | bel | — | 2042 |
-| 9912 | 벨기에 | belgie | — | 6873 |
+| 9912 | 벨기에 | belgie | belgia | 6873 |
 | 9913 | 벨라 | belra | — | 8489 |
 | 9914 | 벨리 | belri | — | 16462 |
-| 9915 | 벨벳 | belbet | — | 8490 |
-| 9916 | 벨트 | belteu | — | 4739 |
+| 9915 | 벨벳 | belbet | beludru | 8490 |
+| 9916 | 벨트 | belteu | sabuk | 4739 |
 | 9917 | 벰 | bem | — | 26584 |
 | 9918 | 벳 | bet | — | 8630 |
 | 9919 | 벵 | beng | — | 17438 |
-| 9920 | 벼 | byeo | — | 8222 |
+| 9920 | 벼 | byeo | padi | 8222 |
 | 9921 | 벼락 | byeorak | — | 18152 |
 | 9922 | 벼랑 | byeorang | — | 15566 |
 | 9923 | 벼룩 | byeoruk | — | 25146 |
@@ -9939,7 +9939,7 @@
 | 9926 | 벼슬 | byeoseul | — | 13992 |
 | 9927 | 벽 | byeok | — | 1594 |
 | 9928 | 벽난로 | byeoknanro | — | 23841 |
-| 9929 | 벽돌 | byeokdol | — | 7975 |
+| 9929 | 벽돌 | byeokdol | batu bata | 7975 |
 | 9930 | 벽면 | byeokmyeon | — | 15567 |
 | 9931 | 벽지 | byeokji | — | 16463 |
 | 9932 | 벽화 | byeokhwa | — | 9440 |
@@ -9992,9 +9992,9 @@
 | 9979 | 변형 | byeonhyeong | — | 3552 |
 | 9980 | 변호 | byeonho | — | 6874 |
 | 9981 | 변호사 | byeonhosa | — | 1221 |
-| 9982 | 변호인 | byeonhoin | — | 8631 |
+| 9982 | 변호인 | byeonhoin | jaksa | 8631 |
 | 9983 | 변화 | byeonhwa | — | 858 |
-| 9984 | 변환 | byeonhwan | — | 3861 |
+| 9984 | 변환 | byeonhwan | transformasi | 3861 |
 | 9985 | 변희재 | byeonhuijae | — | 22921 |
 | 9986 | 별 | byeol | bintang | 309 |
 | 9987 | 별개 | byeolgae | — | 5903 |
@@ -10059,7 +10059,7 @@
 | 10046 | 보건복지부 | bogeonbokjibu | — | 13180 |
 | 10047 | 보건부 | bogeonbu | — | 26588 |
 | 10048 | 보건소 | bogeonso | — | 12059 |
-| 10049 | 보고서 | bogoseo | — | 2471 |
+| 10049 | 보고서 | bogoseo | laporan | 2471 |
 | 10050 | 보고회 | bogohoe | — | 18153 |
 | 10051 | 보관 | bogwan | — | 2328 |
 | 10052 | 보관소 | bogwanso | — | 16708 |
@@ -10088,7 +10088,7 @@
 | 10075 | 보답 | bodap | — | 6243 |
 | 10076 | 보더 | bodeo | — | 15568 |
 | 10077 | 보도 | bodo | — | 1222 |
-| 10078 | 보드 | bodeu | — | 4493 |
+| 10078 | 보드 | bodeu | panel | 4493 |
 | 10079 | 보드게임 | bodeugeim | — | 20233 |
 | 10080 | 보드카 | bodeuka | — | 21716 |
 | 10081 | 보듬 | bodeum | — | 17914 |
@@ -10096,7 +10096,7 @@
 | 10083 | 보디가드 | bodigadeu | — | 18886 |
 | 10084 | 보따리 | bottari | — | 21717 |
 | 10085 | 보라 | bora | — | 7232 |
-| 10086 | 보라색 | borasaek | — | 7690 |
+| 10086 | 보라색 | borasaek | ungu | 7690 |
 | 10087 | 보람 | boram | — | 7977 |
 | 10088 | 보령 | boryeong | — | 9295 |
 | 10089 | 보령시 | boryeongsi | — | 26589 |
@@ -10110,7 +10110,7 @@
 | 10097 | 보리 | bori | — | 7233 |
 | 10098 | 보리스 | boriseu | — | 14651 |
 | 10099 | 보문 | bomun | — | 23531 |
-| 10100 | 보물 | bomul | — | 3627 |
+| 10100 | 보물 | bomul | harta | 3627 |
 | 10101 | 보물찾기 | bomulchatgi | — | 26216 |
 | 10102 | 보미 | bomi | — | 21417 |
 | 10103 | 보배 | bobae | — | 15570 |
@@ -10120,7 +10120,7 @@
 | 10107 | 보부 | bobu | — | 20816 |
 | 10108 | 보비 | bobi | — | 21113 |
 | 10109 | 보사 | bosa | — | 18643 |
-| 10110 | 보살 | bosal | — | 6560 |
+| 10110 | 보살 | bosal | bodhisatwa | 6560 |
 | 10111 | 보살펴 | bosalpyeo | — | 22283 |
 | 10112 | 보살핌 | bosalpim | — | 18644 |
 | 10113 | 보상 | bosang | — | 2638 |
@@ -10132,7 +10132,7 @@
 | 10119 | 보소 | boso | — | 14214 |
 | 10120 | 보수 | bosu | — | 2005 |
 | 10121 | 보수당 | bosudang | — | 19693 |
-| 10122 | 보스 | boseu | — | 2329 |
+| 10122 | 보스 | boseu | bos | 2329 |
 | 10123 | 보스턴 | boseuteon | — | 5811 |
 | 10124 | 보스턴에 | boseuteone | — | 26872 |
 | 10125 | 보스턴에서 | boseuteoneseo | — | 26873 |
@@ -10183,8 +10183,8 @@
 | 10170 | 보잉 | boing | — | 13580 |
 | 10171 | 보장 | bojang | — | 1634 |
 | 10172 | 보전 | bojeon | — | 5219 |
-| 10173 | 보정 | bojeong | — | 5323 |
-| 10174 | 보조 | bojo | — | 2579 |
+| 10173 | 보정 | bojeong | koreksi | 5323 |
+| 10174 | 보조 | bojo | pembantu | 2579 |
 | 10175 | 보조금 | bojogeum | — | 10482 |
 | 10176 | 보조제 | bojoje | — | 22922 |
 | 10177 | 보존 | bojon | — | 2580 |
@@ -10202,16 +10202,16 @@
 | 10189 | 보태 | botae | — | 11681 |
 | 10190 | 보탬 | botaem | — | 21115 |
 | 10191 | 보톡스 | botokseu | — | 23533 |
-| 10192 | 보통 | botong | — | 1065 |
+| 10192 | 보통 | botong | biasanya | 1065 |
 | 10193 | 보트 | boteu | — | 4586 |
 | 10194 | 보편 | bopyeon | — | 4900 |
 | 10195 | 보행 | bohaeng | — | 12617 |
 | 10196 | 보행자 | bohaengja | — | 13793 |
-| 10197 | 보험 | boheom | — | 2280 |
+| 10197 | 보험 | boheom | asuransi | 2280 |
 | 10198 | 보험금 | boheomgeum | — | 18399 |
 | 10199 | 보험료 | boheomryo | — | 17443 |
 | 10200 | 보헤미안 | bohemian | — | 20235 |
-| 10201 | 보호 | boho | — | 679 |
+| 10201 | 보호 | boho | perlindungan | 679 |
 | 10202 | 보호관찰 | bohogwanchal | — | 23534 |
 | 10203 | 보호구역 | bohoguyeok | — | 15109 |
 | 10204 | 보호막 | bohomak | — | 18646 |
@@ -10226,11 +10226,11 @@
 | 10213 | 복귀 | bokgwi | — | 2966 |
 | 10214 | 복근 | bokgeun | — | 19967 |
 | 10215 | 복당 | bokdang | — | 18887 |
-| 10216 | 복도 | bokdo | — | 6759 |
+| 10216 | 복도 | bokdo | koridor | 6759 |
 | 10217 | 복리 | bokri | — | 21419 |
 | 10218 | 복면 | bokmyeon | — | 7126 |
 | 10219 | 복무 | bokmu | — | 4901 |
-| 10220 | 복부 | bokbu | — | 8357 |
+| 10220 | 복부 | bokbu | perut | 8357 |
 | 10221 | 복사 | boksa | — | 3629 |
 | 10222 | 복사본 | boksabon | — | 15794 |
 | 10223 | 복서 | bokseo | — | 20518 |
@@ -10246,15 +10246,15 @@
 | 10233 | 복역 | bogyeok | — | 13182 |
 | 10234 | 복용 | bogyong | — | 5057 |
 | 10235 | 복원 | bogwon | — | 3680 |
-| 10236 | 복음 | bogeum | — | 5813 |
+| 10236 | 복음 | bogeum | firman | 5813 |
 | 10237 | 복음서 | bogeumseo | — | 18400 |
 | 10238 | 복음주의 | bogeumjuui | — | 20820 |
 | 10239 | 복잡 | bokjap | — | 1635 |
-| 10240 | 복장 | bokjang | — | 5146 |
-| 10241 | 복제 | bokje | — | 4902 |
+| 10240 | 복장 | bokjang | kostum | 5146 |
+| 10241 | 복제 | bokje | duplikat | 4902 |
 | 10242 | 복제품 | bokjepum | — | 23844 |
-| 10243 | 복종 | bokjong | — | 8084 |
-| 10244 | 복지 | bokji | — | 1860 |
+| 10243 | 복종 | bokjong | kepatuhan | 8084 |
+| 10244 | 복지 | bokji | kesejahteraan | 1860 |
 | 10245 | 복직 | bokjik | — | 9443 |
 | 10246 | 복통 | boktong | — | 15996 |
 | 10247 | 복판 | bokpan | — | 10343 |
@@ -10272,7 +10272,7 @@
 | 10259 | 본관 | bongwan | — | 9018 |
 | 10260 | 본교 | bongyo | — | 10484 |
 | 10261 | 본국 | bonguk | — | 12419 |
-| 10262 | 본능 | bonneung | — | 5221 |
+| 10262 | 본능 | bonneung | naluri | 5221 |
 | 10263 | 본다 | bonda | — | 1962 |
 | 10264 | 본다고 | bondago | — | 9740 |
 | 10265 | 본다는 | bondaneun | — | 10631 |
@@ -10285,14 +10285,14 @@
 | 10272 | 본래 | bonrae | — | 4740 |
 | 10273 | 본론 | bonron | — | 17204 |
 | 10274 | 본명 | bonmyeong | — | 6444 |
-| 10275 | 본문 | bonmun | — | 6875 |
+| 10275 | 본문 | bonmun | teks | 6875 |
 | 10276 | 본받 | bonbat | — | 13184 |
 | 10277 | 본방 | bonbang | — | 14652 |
 | 10278 | 본보 | bonbo | — | 22923 |
 | 10279 | 본보기 | bonbogi | — | 16952 |
-| 10280 | 본부 | bonbu | — | 1278 |
+| 10280 | 본부 | bonbu | kantor pusat | 1278 |
 | 10281 | 본분 | bonbun | — | 19969 |
-| 10282 | 본사 | bonsa | — | 2423 |
+| 10282 | 본사 | bonsa | kantor pusat | 2423 |
 | 10283 | 본상 | bonsang | — | 19694 |
 | 10284 | 본색 | bonsaek | — | 20519 |
 | 10285 | 본서 | bonseo | — | 25521 |
@@ -10313,7 +10313,7 @@
 | 10300 | 본질 | bonjil | — | 3862 |
 | 10301 | 본청 | boncheong | — | 26590 |
 | 10302 | 본체 | bonche | — | 6445 |
-| 10303 | 본토 | bonto | — | 9166 |
+| 10303 | 본토 | bonto | daratan utama | 9166 |
 | 10304 | 본회 | bonhoe | — | 21721 |
 | 10305 | 본회의 | bonhoeui | — | 14855 |
 | 10306 | 볼 | bol | — | 208 |
@@ -10335,7 +10335,7 @@
 | 10322 | 볼일 | boril | — | 12619 |
 | 10323 | 볼지 | bolji | — | 24476 |
 | 10324 | 볼턴 | bolteon | — | 24477 |
-| 10325 | 볼트 | bolteu | — | 6344 |
+| 10325 | 볼트 | bolteu | volt | 6344 |
 | 10326 | 볼티모어 | boltimoeo | — | 12801 |
 | 10327 | 볼펜 | bolpen | — | 13794 |
 | 10328 | 봄 | bom | — | 1300 |
@@ -10352,17 +10352,17 @@
 | 10339 | 봉구 | bonggu | — | 21995 |
 | 10340 | 봉급 | bonggeup | — | 16710 |
 | 10341 | 봉기 | bonggi | — | 13581 |
-| 10342 | 봉사 | bongsa | — | 3187 |
+| 10342 | 봉사 | bongsa | jawa | 3187 |
 | 10343 | 봉사자 | bongsaja | — | 12991 |
 | 10344 | 봉산 | bongsan | — | 23845 |
-| 10345 | 봉쇄 | bongswae | — | 6244 |
+| 10345 | 봉쇄 | bongswae | blokade | 6244 |
 | 10346 | 봉수 | bongsu | — | 20822 |
 | 10347 | 봉안 | bongan | — | 23535 |
 | 10348 | 봉우리 | bonguri | — | 13994 |
 | 10349 | 봉인 | bongin | — | 8896 |
 | 10350 | 봉제 | bongje | — | 18401 |
 | 10351 | 봉준호 | bongjunho | — | 26218 |
-| 10352 | 봉지 | bongji | — | 8493 |
+| 10352 | 봉지 | bongji | tas | 8493 |
 | 10353 | 봉착 | bongchak | — | 25888 |
 | 10354 | 봉천 | bongcheon | — | 24828 |
 | 10355 | 봉투 | bongtu | — | 5705 |
@@ -10393,7 +10393,7 @@
 | 10380 | 뵐 | boel | — | 10797 |
 | 10381 | 뵙 | boep | — | 5506 |
 | 10382 | 부 | bu | — | 261 |
-| 10383 | 부가 | buga | — | 5983 |
+| 10383 | 부가 | buga | penambahan | 5983 |
 | 10384 | 부각 | bugak | — | 8897 |
 | 10385 | 부검 | bugeom | — | 12237 |
 | 10386 | 부결 | bugyeol | — | 15111 |
@@ -10416,16 +10416,16 @@
 | 10403 | 부녀 | bunyeo | — | 17206 |
 | 10404 | 부녀자 | bunyeoja | — | 25522 |
 | 10405 | 부다페스트 | budapeseuteu | — | 14857 |
-| 10406 | 부담 | budam | — | 1788 |
-| 10407 | 부당 | budang | — | 5325 |
-| 10408 | 부대 | budae | — | 1891 |
+| 10406 | 부담 | budam | membebani | 1788 |
+| 10407 | 부당 | budang | ketidakadilan | 5325 |
+| 10408 | 부대 | budae | legiun | 1891 |
 | 10409 | 부대원 | budaewon | — | 15112 |
 | 10410 | 부대장 | budaejang | — | 26592 |
 | 10411 | 부도 | budo | — | 8225 |
 | 10412 | 부도덕 | budodeok | — | 20823 |
 | 10413 | 부동 | budong | — | 14654 |
 | 10414 | 부동산 | budongsan | — | 3488 |
-| 10415 | 부두 | budu | — | 7461 |
+| 10415 | 부두 | budu | dermaga | 7461 |
 | 10416 | 부드러운 | budeureoun | — | 6071 |
 | 10417 | 부드러워 | budeureowo | — | 18154 |
 | 10418 | 부드럽 | budeureop | — | 4341 |
@@ -10486,13 +10486,13 @@
 | 10473 | 부산항 | busanhang | — | 18650 |
 | 10474 | 부상 | busang | — | 1862 |
 | 10475 | 부상자 | busangja | — | 9446 |
-| 10476 | 부서 | buseo | — | 3037 |
+| 10476 | 부서 | buseo | departemen | 3037 |
 | 10477 | 부서장 | buseojang | — | 19413 |
 | 10478 | 부서진 | buseojin | — | 17446 |
 | 10479 | 부설 | buseol | — | 12062 |
 | 10480 | 부셔 | busyeo | — | 12622 |
 | 10481 | 부속 | busok | — | 9447 |
-| 10482 | 부수 | busu | — | 4070 |
+| 10482 | 부수 | busu | radikal | 4070 |
 | 10483 | 부순 | busun | — | 26219 |
 | 10484 | 부술 | busul | — | 19414 |
 | 10485 | 부숴 | buswo | — | 9877 |
@@ -10500,7 +10500,7 @@
 | 10487 | 부스 | buseu | — | 2166 |
 | 10488 | 부스러기 | buseureogi | — | 16234 |
 | 10489 | 부스터 | buseuteo | — | 16956 |
-| 10490 | 부시 | busi | — | 5147 |
+| 10490 | 부시 | busi | samurai | 5147 |
 | 10491 | 부시장 | busijang | — | 13379 |
 | 10492 | 부식 | busik | — | 8762 |
 | 10493 | 부신 | busin | — | 21421 |
@@ -10514,7 +10514,7 @@
 | 10501 | 부어서 | bueoseo | — | 23537 |
 | 10502 | 부업 | bueop | — | 13996 |
 | 10503 | 부엉이 | bueongi | — | 18891 |
-| 10504 | 부엌 | bueok | — | 7235 |
+| 10504 | 부엌 | bueok | dapur | 7235 |
 | 10505 | 부여 | buyeo | — | 1729 |
 | 10506 | 부여군 | buyeogun | — | 26220 |
 | 10507 | 부역 | buyeok | — | 20523 |
@@ -10525,24 +10525,24 @@
 | 10512 | 부원 | buwon | — | 17447 |
 | 10513 | 부원장 | buwonjang | — | 19698 |
 | 10514 | 부위 | buwi | — | 3138 |
-| 10515 | 부유 | buyu | — | 6762 |
+| 10515 | 부유 | buyu | keberuntungan | 6762 |
 | 10516 | 부응 | bueung | — | 17208 |
 | 10517 | 부의장 | buuijang | — | 10345 |
 | 10518 | 부이 | bui | — | 16957 |
-| 10519 | 부인 | buin | — | 1014 |
+| 10519 | 부인 | buin | istri | 1014 |
 | 10520 | 부인과 | buingwa | — | 26594 |
 | 10521 | 부임 | buim | — | 9579 |
 | 10522 | 부자 | buja | — | 3038 |
 | 10523 | 부작 | bujak | — | 12802 |
-| 10524 | 부작용 | bujagyong | — | 4970 |
+| 10524 | 부작용 | bujagyong | efek samping | 4970 |
 | 10525 | 부잣집 | bujatjip | — | 13380 |
 | 10526 | 부장 | bujang | — | 2281 |
-| 10527 | 부재 | bujae | — | 6763 |
+| 10527 | 부재 | bujae | ketidakhadiran | 6763 |
 | 10528 | 부적 | bujeok | — | 12238 |
 | 10529 | 부적격 | bujeokgyeok | — | 25526 |
 | 10530 | 부적합 | bujeokhap | — | 17448 |
 | 10531 | 부전 | bujeon | — | 11862 |
-| 10532 | 부정 | bujeong | — | 1374 |
+| 10532 | 부정 | bujeong | ketidakadilan | 1374 |
 | 10533 | 부정맥 | bujeongmaek | — | 15997 |
 | 10534 | 부정부패 | bujeongbupae | — | 14217 |
 | 10535 | 부정확 | bujeonghwak | — | 19415 |
@@ -10578,12 +10578,12 @@
 | 10565 | 부친 | buchin | — | 6159 |
 | 10566 | 부케 | buke | — | 18404 |
 | 10567 | 부킹 | buking | — | 18405 |
-| 10568 | 부탁 | butak | — | 551 |
+| 10568 | 부탁 | butak | minta | 551 |
 | 10569 | 부탄 | butan | — | 22926 |
 | 10570 | 부터 | buteo | — | 102 |
 | 10571 | 부턴 | buteon | — | 8086 |
 | 10572 | 부턴가 | buteonga | — | 23539 |
-| 10573 | 부통령 | butongryeong | — | 9448 |
+| 10573 | 부통령 | butongryeong | wakil presiden | 9448 |
 | 10574 | 부트 | buteu | — | 17209 |
 | 10575 | 부티크 | butikeu | — | 26596 |
 | 10576 | 부팅 | buting | — | 13381 |
@@ -10597,7 +10597,7 @@
 | 10584 | 부합 | buhap | — | 9581 |
 | 10585 | 부호 | buho | — | 7009 |
 | 10586 | 부화 | buhwa | — | 24481 |
-| 10587 | 부활 | buhwal | — | 3188 |
+| 10587 | 부활 | buhwal | reanimasi | 3188 |
 | 10588 | 부활절 | buhwaljeol | — | 12421 |
 | 10589 | 부회장 | buhoejang | — | 4416 |
 | 10590 | 부흥 | buheung | — | 8087 |
@@ -10613,7 +10613,7 @@
 | 10600 | 북로 | bukro | — | 22927 |
 | 10601 | 북마크 | bukmakeu | — | 21998 |
 | 10602 | 북면 | bukmyeon | — | 26221 |
-| 10603 | 북미 | bukmi | — | 4742 |
+| 10603 | 북미 | bukmi | amerika utara | 4742 |
 | 10604 | 북방 | bukbang | — | 10180 |
 | 10605 | 북부 | bukbu | — | 2804 |
 | 10606 | 북상 | buksang | — | 21724 |
@@ -10627,10 +10627,10 @@
 | 10614 | 북위 | bugwi | — | 20241 |
 | 10615 | 북유럽 | bugyureop | — | 9169 |
 | 10616 | 북조선 | bukjoseon | — | 22626 |
-| 10617 | 북쪽 | bukjjok | — | 2424 |
+| 10617 | 북쪽 | bukjjok | utara | 2424 |
 | 10618 | 북촌 | bukchon | — | 24482 |
 | 10619 | 북측 | bukcheuk | — | 12422 |
-| 10620 | 북한 | bukhan | — | 1301 |
+| 10620 | 북한 | bukhan | korea utara | 1301 |
 | 10621 | 북한산 | bukhansan | — | 20526 |
 | 10622 | 분 | bun | — | 104 |
 | 10623 | 분간 | bungan | — | 23238 |
@@ -10651,8 +10651,8 @@
 | 10638 | 분대 | bundae | — | 13583 |
 | 10639 | 분란 | bunran | — | 23846 |
 | 10640 | 분량 | bunryang | — | 4662 |
-| 10641 | 분류 | bunryu | — | 2202 |
-| 10642 | 분리 | bunri | — | 1892 |
+| 10641 | 분류 | bunryu | klasifikasi | 2202 |
+| 10642 | 분리 | bunri | krisis | 1892 |
 | 10643 | 분리수거 | bunrisugeo | — | 24833 |
 | 10644 | 분립 | bunrip | — | 23239 |
 | 10645 | 분만 | bunman | — | 7694 |
@@ -10668,7 +10668,7 @@
 | 10655 | 분비물 | bunbimul | — | 25154 |
 | 10656 | 분사 | bunsa | — | 10635 |
 | 10657 | 분산 | bunsan | — | 4743 |
-| 10658 | 분석 | bunseok | — | 859 |
+| 10658 | 분석 | bunseok | analisis | 859 |
 | 10659 | 분석가 | bunseokga | — | 14451 |
 | 10660 | 분석기 | bunseokgi | — | 16000 |
 | 10661 | 분석법 | bunseokbeop | — | 24834 |
@@ -10681,9 +10681,9 @@
 | 10668 | 분야 | bunya | — | 1126 |
 | 10669 | 분양 | bunyang | — | 3416 |
 | 10670 | 분업 | buneop | — | 22628 |
-| 10671 | 분열 | bunyeol | — | 5326 |
+| 10671 | 분열 | bunyeol | belahan dada | 5326 |
 | 10672 | 분위 | bunwi | — | 20826 |
-| 10673 | 분위기 | bunwigi | — | 1223 |
+| 10673 | 분위기 | bunwigi | suasana | 1223 |
 | 10674 | 분유 | bunyu | — | 22928 |
 | 10675 | 분자 | bunja | — | 5904 |
 | 10676 | 분장 | bunjang | — | 8898 |
@@ -10696,7 +10696,7 @@
 | 10683 | 분파 | bunpa | — | 8763 |
 | 10684 | 분포 | bunpo | — | 5223 |
 | 10685 | 분하 | bunha | — | 24163 |
-| 10686 | 분할 | bunhal | — | 4903 |
+| 10686 | 분할 | bunhal | divisi | 4903 |
 | 10687 | 분해 | bunhae | — | 5224 |
 | 10688 | 분향소 | bunhyangso | — | 20242 |
 | 10689 | 분홍 | bunhong | — | 14452 |
@@ -10713,12 +10713,12 @@
 | 10700 | 불경기 | bulgyeonggi | — | 26598 |
 | 10701 | 불고기 | bulgogi | — | 12623 |
 | 10702 | 불과 | bulgwa | — | 2239 |
-| 10703 | 불교 | bulgyo | — | 3098 |
+| 10703 | 불교 | bulgyo | agama buddha | 3098 |
 | 10704 | 불구 | bulgu | — | 1697 |
 | 10705 | 불굴 | bulgul | — | 23540 |
 | 10706 | 불금 | bulgeum | — | 21120 |
 | 10707 | 불기소 | bulgiso | — | 21727 |
-| 10708 | 불길 | bulgil | — | 9171 |
+| 10708 | 불길 | bulgil | nyala | 9171 |
 | 10709 | 불꽃 | bulkkot | — | 4904 |
 | 10710 | 불꽃놀이 | bulkkotnori | — | 13796 |
 | 10711 | 불능 | bulneung | — | 9878 |
@@ -10740,7 +10740,7 @@
 | 10727 | 불려 | bulryeo | — | 10346 |
 | 10728 | 불렸 | bulryeot | — | 10181 |
 | 10729 | 불로 | bulro | — | 12239 |
-| 10730 | 불륜 | bulryun | — | 6655 |
+| 10730 | 불륜 | bulryun | zina | 6655 |
 | 10731 | 불리 | bulri | — | 1595 |
 | 10732 | 불린 | bulrin | — | 16235 |
 | 10733 | 불린다 | bulrinda | — | 9879 |
@@ -10768,7 +10768,7 @@
 | 10755 | 불순물 | bulsunmul | — | 23543 |
 | 10756 | 불시 | bulsi | — | 21121 |
 | 10757 | 불시착 | bulsichak | — | 20527 |
-| 10758 | 불신 | bulsin | — | 9172 |
+| 10758 | 불신 | bulsin | ketidakpercayaan | 9172 |
 | 10759 | 불쌍 | bulssang | — | 3490 |
 | 10760 | 불쌍히 | bulssanghi | — | 25894 |
 | 10761 | 불쑥 | bulssuk | — | 16001 |
@@ -10807,7 +10807,7 @@
 | 10794 | 불평 | bulpyeong | — | 8496 |
 | 10795 | 불포화 | bulpohwa | — | 25529 |
 | 10796 | 불합격 | bulhapgyeok | — | 18161 |
-| 10797 | 불행 | bulhaeng | — | 3681 |
+| 10797 | 불행 | bulhaeng | kesialan | 3681 |
 | 10798 | 불행히 | bulhaenghi | — | 17917 |
 | 10799 | 불허 | bulheo | — | 9743 |
 | 10800 | 불화 | bulhwa | — | 10347 |
@@ -10856,7 +10856,7 @@
 | 10843 | 브라우니 | beurauni | — | 17212 |
 | 10844 | 브라우닝 | beurauning | — | 25158 |
 | 10845 | 브라우저 | beuraujeo | — | 6160 |
-| 10846 | 브라운 | beuraun | — | 4197 |
+| 10846 | 브라운 | beuraun | cokelat | 4197 |
 | 10847 | 브라운관 | beuraungwan | — | 26600 |
 | 10848 | 브라이 | beurai | — | 26227 |
 | 10849 | 브라이스 | beuraiseu | — | 23245 |
@@ -10879,7 +10879,7 @@
 | 10866 | 브레드 | beuredeu | — | 19699 |
 | 10867 | 브레이 | beurei | — | 18411 |
 | 10868 | 브레이커 | beureikeo | — | 17697 |
-| 10869 | 브레이크 | beureikeu | — | 5411 |
+| 10869 | 브레이크 | beureikeu | rem | 5411 |
 | 10870 | 브레인 | beurein | — | 11508 |
 | 10871 | 브렉 | beurek | — | 15798 |
 | 10872 | 브렌다 | beurenda | — | 24484 |
@@ -10912,7 +10912,7 @@
 | 10899 | 브릭스 | beurikseu | — | 23544 |
 | 10900 | 브린 | beurin | — | 23246 |
 | 10901 | 브릿지 | beuritji | — | 9584 |
-| 10902 | 브이 | beui | — | 8359 |
+| 10902 | 브이 | beui | ve | 8359 |
 | 10903 | 븐 | beun | — | 15338 |
 | 10904 | 블 | beul | — | 1751 |
 | 10905 | 블라 | beulra | — | 12625 |
@@ -10925,8 +10925,8 @@
 | 10912 | 블랙리스트 | beulraekriseuteu | — | 14218 |
 | 10913 | 블랙박스 | beulraekbakseu | — | 18162 |
 | 10914 | 블랙베리 | beulraekberi | — | 19700 |
-| 10915 | 블랙잭 | beulraekjaek | — | 8497 |
-| 10916 | 블랙홀 | beulraekhol | — | 7128 |
+| 10915 | 블랙잭 | beulraekjaek | selikuran | 8497 |
+| 10916 | 블랙홀 | beulraekhol | lubang hitam | 7128 |
 | 10917 | 블러 | beulreo | — | 10183 |
 | 10918 | 블러드 | beulreodeu | — | 8360 |
 | 10919 | 블러디 | beulreodi | — | 24838 |
@@ -10938,9 +10938,9 @@
 | 10925 | 블레이크 | beulreikeu | — | 12805 |
 | 10926 | 블로 | beulro | — | 13585 |
 | 10927 | 블로거 | beulrogeo | — | 15117 |
-| 10928 | 블로그 | beulrogeu | — | 1348 |
+| 10928 | 블로그 | beulrogeu | blog | 1348 |
 | 10929 | 블로킹 | beulroking | — | 20828 |
-| 10930 | 블록 | beulrok | — | 3863 |
+| 10930 | 블록 | beulrok | balok | 3863 |
 | 10931 | 블록버스터 | beulrokbeoseuteo | — | 22288 |
 | 10932 | 블록체인 | beulrokchein | — | 18413 |
 | 10933 | 블루 | beulru | — | 2126 |
@@ -10962,30 +10962,30 @@
 | 10949 | 비고 | bigo | — | 21731 |
 | 10950 | 비관 | bigwan | — | 16715 |
 | 10951 | 비교 | bigyo | — | 539 |
-| 10952 | 비극 | bigeuk | — | 4001 |
+| 10952 | 비극 | bigeuk | tragedi | 4001 |
 | 10953 | 비기 | bigi | — | 15339 |
 | 10954 | 비긴 | bigin | — | 17213 |
 | 10955 | 비꼬 | bikko | — | 12067 |
 | 10956 | 비나 | bina | — | 14860 |
-| 10957 | 비난 | binan | — | 2283 |
+| 10957 | 비난 | binan | tuduhan | 2283 |
 | 10958 | 비너스 | bineoseu | — | 12993 |
 | 10959 | 비노 | bino | — | 23546 |
 | 10960 | 비뇨기과 | binyogigwa | — | 19123 |
-| 10961 | 비누 | binu | — | 7236 |
+| 10961 | 비누 | binu | sabun | 7236 |
 | 10962 | 비뉴 | binyu | — | 14658 |
 | 10963 | 비늘 | bineul | — | 19124 |
 | 10964 | 비니 | bini | — | 6246 |
 | 10965 | 비닐 | binil | — | 9298 |
-| 10966 | 비단 | bidan | — | 7462 |
+| 10966 | 비단 | bidan | sutra | 7462 |
 | 10967 | 비대 | bidae | — | 12806 |
 | 10968 | 비대칭 | bidaeching | — | 16003 |
 | 10969 | 비데 | bide | — | 21427 |
 | 10970 | 비둘기 | bidulgi | — | 7697 |
 | 10971 | 비드 | bideu | — | 22289 |
 | 10972 | 비들 | bideul | — | 24167 |
-| 10973 | 비디오 | bidio | — | 1596 |
+| 10973 | 비디오 | bidio | video | 1596 |
 | 10974 | 비뚤 | bittul | — | 21124 |
-| 10975 | 비례 | birye | — | 5412 |
+| 10975 | 비례 | birye | proporsi | 5412 |
 | 10976 | 비로소 | biroso | — | 7574 |
 | 10977 | 비록 | birok | — | 2640 |
 | 10978 | 비롯 | birot | — | 1192 |
@@ -11005,7 +11005,7 @@
 | 10992 | 비바람 | bibaram | — | 23547 |
 | 10993 | 비발디 | bibaldi | — | 26228 |
 | 10994 | 비밥 | bibap | — | 22001 |
-| 10995 | 비방 | bibang | — | 8498 |
+| 10995 | 비방 | bibang | defamasi | 8498 |
 | 10996 | 비버 | bibeo | — | 14454 |
 | 10997 | 비번 | bibeon | — | 15340 |
 | 10998 | 비범 | bibeom | — | 17214 |
@@ -11057,7 +11057,7 @@
 | 11044 | 비와 | biwa | — | 14455 |
 | 11045 | 비욘 | biyon | — | 9744 |
 | 11046 | 비욘세 | biyonse | — | 14659 |
-| 11047 | 비용 | biyong | — | 1817 |
+| 11047 | 비용 | biyong | menghabiskan biaya | 1817 |
 | 11048 | 비우 | biu | — | 8765 |
 | 11049 | 비운 | biun | — | 13801 |
 | 11050 | 비웃 | biut | — | 6348 |
@@ -11070,7 +11070,7 @@
 | 11057 | 비율 | biyul | — | 2284 |
 | 11058 | 비이 | bii | — | 24487 |
 | 11059 | 비인 | biin | — | 25161 |
-| 11060 | 비자 | bija | — | 6446 |
+| 11060 | 비자 | bija | visa | 6446 |
 | 11061 | 비장 | bijang | — | 8362 |
 | 11062 | 비전 | bijeon | — | 4072 |
 | 11063 | 비정 | bijeong | — | 24842 |
@@ -11096,13 +11096,13 @@
 | 11083 | 비켜라 | bikyeora | — | 26602 |
 | 11084 | 비키니 | bikini | — | 11510 |
 | 11085 | 비타 | bita | — | 12808 |
-| 11086 | 비타민 | bitamin | — | 4495 |
+| 11086 | 비타민 | bitamin | vitamin | 4495 |
 | 11087 | 비탄 | bitan | — | 20830 |
 | 11088 | 비터 | biteo | — | 22933 |
 | 11089 | 비토 | bito | — | 14002 |
 | 11090 | 비통 | bitong | — | 17919 |
 | 11091 | 비투비 | bitubi | — | 19974 |
-| 11092 | 비트 | biteu | — | 2679 |
+| 11092 | 비트 | biteu | bit merah | 2679 |
 | 11093 | 비트코인 | biteukoin | — | 12068 |
 | 11094 | 비틀 | biteul | — | 12069 |
 | 11095 | 비틀즈 | biteuljeu | — | 19418 |
@@ -11118,7 +11118,7 @@
 | 11105 | 비해 | bihae | — | 1818 |
 | 11106 | 비해서 | bihaeseo | — | 10036 |
 | 11107 | 비핵화 | bihaekhwa | — | 16965 |
-| 11108 | 비행 | bihaeng | — | 2285 |
+| 11108 | 비행 | bihaeng | penerbangan | 2285 |
 | 11109 | 비행기 | bihaenggi | — | 2521 |
 | 11110 | 비행사 | bihaengsa | — | 10992 |
 | 11111 | 비행선 | bihaengseon | — | 15119 |
@@ -11128,16 +11128,16 @@
 | 11115 | 비활성 | bihwalseong | — | 20534 |
 | 11116 | 빅 | bik | — | 1597 |
 | 11117 | 빅리그 | bikrigeu | — | 23249 |
-| 11118 | 빅뱅 | bikbaeng | — | 6877 |
+| 11118 | 빅뱅 | bikbaeng | ledakan dahsyat | 6877 |
 | 11119 | 빅스 | bikseu | — | 14003 |
 | 11120 | 빅터 | bikteo | — | 7010 |
 | 11121 | 빅토르 | biktoreu | — | 16239 |
 | 11122 | 빅토리 | biktori | — | 25898 |
 | 11123 | 빅토리아 | biktoria | — | 8364 |
-| 11124 | 빈 | bin | — | 1067 |
-| 11125 | 빈곤 | bingon | — | 8365 |
+| 11124 | 빈 | bin | wina | 1067 |
+| 11125 | 빈곤 | bingon | kemiskinan | 8365 |
 | 11126 | 빈다 | binda | — | 12628 |
-| 11127 | 빈도 | bindo | — | 8766 |
+| 11127 | 빈도 | bindo | frekuensi | 8766 |
 | 11128 | 빈민 | binmin | — | 17698 |
 | 11129 | 빈민가 | binminga | — | 23549 |
 | 11130 | 빈번 | binbeon | — | 11169 |
@@ -11155,11 +11155,11 @@
 | 11142 | 빈틈없이 | binteumeopsi | — | 25899 |
 | 11143 | 빈티지 | bintiji | — | 14221 |
 | 11144 | 빈혈 | binhyeol | — | 13382 |
-| 11145 | 빌 | bil | — | 1375 |
+| 11145 | 빌 | bil | rancangan undang-undang | 1375 |
 | 11146 | 빌더 | bildeo | — | 22934 |
 | 11147 | 빌드 | bildeu | — | 12070 |
 | 11148 | 빌딩 | bilding | — | 3189 |
-| 11149 | 빌라 | bilra | — | 6657 |
+| 11149 | 빌라 | bilra | vila | 6657 |
 | 11150 | 빌려 | bilryeo | — | 4002 |
 | 11151 | 빌려서 | bilryeoseo | — | 18654 |
 | 11152 | 빌렸 | bilryeot | — | 23251 |
@@ -11168,11 +11168,11 @@
 | 11155 | 빌린 | bilrin | — | 15342 |
 | 11156 | 빌릴 | bilril | — | 20831 |
 | 11157 | 빌미 | bilmi | — | 12997 |
-| 11158 | 빌보드 | bilbodeu | — | 5150 |
+| 11158 | 빌보드 | bilbodeu | baliho | 5150 |
 | 11159 | 빌어먹 | bireomeok | — | 14222 |
 | 11160 | 빔 | bim | — | 5906 |
 | 11161 | 빕 | bip | — | 7699 |
-| 11162 | 빗 | bit | — | 5225 |
+| 11162 | 빗 | bit | sisir | 5225 |
 | 11163 | 빗나가 | bitnaga | — | 26233 |
 | 11164 | 빗대 | bitdae | — | 18893 |
 | 11165 | 빗물 | bitmul | — | 15120 |
@@ -11192,8 +11192,8 @@
 | 11179 | 빙자 | bingja | — | 22004 |
 | 11180 | 빙판 | bingpan | — | 16717 |
 | 11181 | 빙하 | bingha | — | 11511 |
-| 11182 | 빚 | bit | — | 2805 |
-| 11183 | 빛 | bit | — | 931 |
+| 11182 | 빚 | bit | utang | 2805 |
+| 11183 | 빛 | bit | cahaya | 931 |
 | 11184 | 빛깔 | bitkkal | — | 11685 |
 | 11185 | 빛나 | bitna | — | 3491 |
 | 11186 | 빛난다 | bitnanda | — | 24489 |
@@ -11227,7 +11227,7 @@
 | 11214 | 빤히 | ppanhi | — | 17699 |
 | 11215 | 빨 | ppal | — | 2641 |
 | 11216 | 빨간 | ppalgan | — | 3311 |
-| 11217 | 빨간색 | ppalgansaek | — | 6562 |
+| 11217 | 빨간색 | ppalgansaek | merah | 6562 |
 | 11218 | 빨강 | ppalgang | merah | 6247 |
 | 11219 | 빨갛 | ppalga | — | 14456 |
 | 11220 | 빨개 | ppalgae | — | 25901 |
@@ -11238,13 +11238,13 @@
 | 11225 | 빨라요 | ppalrayo | — | 23853 |
 | 11226 | 빨랐 | ppalrat | — | 17452 |
 | 11227 | 빨랑 | ppalrang | — | 25534 |
-| 11228 | 빨래 | ppalrae | — | 7463 |
+| 11228 | 빨래 | ppalrae | binatu | 7463 |
 | 11229 | 빨려 | ppalryeo | — | 15580 |
-| 11230 | 빨리 | ppalri | — | 602 |
+| 11230 | 빨리 | ppalri | dengan cepat | 602 |
 | 11231 | 빨리빨리 | ppalrippalri | — | 14004 |
 | 11232 | 빨아먹 | pparameok | — | 17453 |
 | 11233 | 빨치산 | ppalchisan | — | 17700 |
-| 11234 | 빵 | ppang | — | 2044 |
+| 11234 | 빵 | ppang | roti | 2044 |
 | 11235 | 빵빵 | ppangppang | — | 12071 |
 | 11236 | 빵집 | ppangjip | — | 11865 |
 | 11237 | 빼 | ppae | — | 731 |
@@ -11263,10 +11263,10 @@
 | 11250 | 뺏겼 | ppaetgyeot | — | 26234 |
 | 11251 | 뺐 | ppaet | — | 10038 |
 | 11252 | 뺑소니 | ppaengsoni | — | 22635 |
-| 11253 | 뺨 | ppyam | — | 9300 |
+| 11253 | 뺨 | ppyam | pipi | 9300 |
 | 11254 | 뻑 | ppeok | — | 22636 |
 | 11255 | 뻔 | ppeon | — | 1863 |
-| 11256 | 뻔뻔 | ppeonppeon | — | 9585 |
+| 11256 | 뻔뻔 | ppeonppeon | pipi | 9585 |
 | 11257 | 뻔하 | ppeonha | — | 9586 |
 | 11258 | 뻔한 | ppeonhan | — | 11512 |
 | 11259 | 뻔했 | ppeonhaet | — | 16967 |
@@ -11280,7 +11280,7 @@
 | 11267 | 뼛속 | ppyeotsok | — | 19703 |
 | 11268 | 뽀 | ppo | — | 8499 |
 | 11269 | 뽀로로 | ppororo | — | 17922 |
-| 11270 | 뽀뽀 | ppoppo | — | 8091 |
+| 11270 | 뽀뽀 | ppoppo | ciuman | 8091 |
 | 11271 | 뽐내 | ppomnae | — | 11170 |
 | 11272 | 뽐뿌 | ppomppu | — | 25535 |
 | 11273 | 뽑 | ppop | — | 1636 |
@@ -11309,13 +11309,13 @@
 | 11296 | 삐걱 | ppigeok | — | 26236 |
 | 11297 | 삐딱 | ppittak | — | 25536 |
 | 11298 | 삐삐 | ppippi | — | 21733 |
-| 11299 | 사 | sa | — | 157 |
+| 11299 | 사 | sa | empat | 157 |
 | 11300 | 사가 | saga | — | 17923 |
 | 11301 | 사각 | sagak | — | 10641 |
 | 11302 | 사각지대 | sagakjidae | — | 22637 |
 | 11303 | 사각형 | sagakhyeong | — | 14223 |
 | 11304 | 사간 | sagan | — | 25537 |
-| 11305 | 사거리 | sageori | — | 6658 |
+| 11305 | 사거리 | sageori | persimpangan | 6658 |
 | 11306 | 사건 | sageon | — | 376 |
 | 11307 | 사격 | sagyeok | — | 3631 |
 | 11308 | 사격장 | sagyeokjang | — | 22935 |
@@ -11325,11 +11325,11 @@
 | 11312 | 사고가 | sagoga | — | 26874 |
 | 11313 | 사고방식 | sagobangsik | — | 11513 |
 | 11314 | 사공 | sagong | — | 16719 |
-| 11315 | 사과 | sagwa | — | 1164 |
+| 11315 | 사과 | sagwa | apel | 1164 |
 | 11316 | 사과나무 | sagwanamu | — | 25903 |
 | 11317 | 사과를 | sagwareul | — | 26875 |
 | 11318 | 사과문 | sagwamun | — | 15581 |
-| 11319 | 사관 | sagwan | — | 7237 |
+| 11319 | 사관 | sagwan | perwira | 7237 |
 | 11320 | 사교 | sagyo | — | 9748 |
 | 11321 | 사교육 | sagyoyuk | — | 20832 |
 | 11322 | 사구 | sagu | — | 18656 |
@@ -11340,7 +11340,7 @@
 | 11327 | 사기 | sagi | — | 2127 |
 | 11328 | 사기극 | sagigeuk | — | 24490 |
 | 11329 | 사기죄 | sagijoe | — | 24845 |
-| 11330 | 사나 | sana | — | 8092 |
+| 11330 | 사나 | sana | sana'a | 8092 |
 | 11331 | 사나운 | sanaun | — | 19704 |
 | 11332 | 사나이 | sanai | — | 7129 |
 | 11333 | 사납 | sanap | — | 25164 |
@@ -11353,12 +11353,12 @@
 | 11340 | 사다 | sada | — | 22639 |
 | 11341 | 사다리 | sadari | — | 4588 |
 | 11342 | 사다리타기 | sadaritagi | — | 17924 |
-| 11343 | 사단 | sadan | — | 2806 |
+| 11343 | 사단 | sadan | divisi | 2806 |
 | 11344 | 사담 | sadam | — | 17216 |
 | 11345 | 사당 | sadang | — | 5226 |
 | 11346 | 사대 | sadae | — | 21734 |
 | 11347 | 사대부 | sadaebu | — | 19975 |
-| 11348 | 사도 | sado | — | 5227 |
+| 11348 | 사도 | sado | rasul | 5227 |
 | 11349 | 사도행전 | sadohaengjeon | — | 25166 |
 | 11350 | 사돈 | sadon | — | 18168 |
 | 11351 | 사드 | sadeu | — | 5228 |
@@ -11393,17 +11393,17 @@
 | 11380 | 사로잡힌 | sarojaphin | — | 20833 |
 | 11381 | 사료 | saryo | — | 4496 |
 | 11382 | 사르 | sareu | — | 10487 |
-| 11383 | 사리 | sari | — | 7337 |
+| 11383 | 사리 | sari | sarira | 7337 |
 | 11384 | 사립 | sarip | — | 5706 |
 | 11385 | 사마 | sama | — | 7982 |
 | 11386 | 사마귀 | samagwi | — | 16475 |
 | 11387 | 사마라 | samara | — | 25540 |
-| 11388 | 사막 | samak | — | 3683 |
+| 11388 | 사막 | samak | gurun | 3683 |
 | 11389 | 사만 | saman | — | 23855 |
 | 11390 | 사만다 | samanda | — | 25541 |
 | 11391 | 사망 | samang | — | 1165 |
 | 11392 | 사망자 | samangja | — | 5707 |
-| 11393 | 사면 | samyeon | — | 5509 |
+| 11393 | 사면 | samyeon | grasi | 5509 |
 | 11394 | 사멸 | samyeol | — | 24170 |
 | 11395 | 사명 | samyeong | — | 5328 |
 | 11396 | 사모 | samo | — | 9881 |
@@ -11412,7 +11412,7 @@
 | 11399 | 사무 | samu | — | 3139 |
 | 11400 | 사무관 | samugwan | — | 16721 |
 | 11401 | 사무국 | samuguk | — | 10802 |
-| 11402 | 사무라이 | samurai | — | 9882 |
+| 11402 | 사무라이 | samurai | samurai | 9882 |
 | 11403 | 사무소 | samuso | — | 3864 |
 | 11404 | 사무실 | samusil | — | 2128 |
 | 11405 | 사무엘 | samuel | — | 9587 |
@@ -11436,12 +11436,12 @@
 | 11423 | 사병 | sabyeong | — | 23553 |
 | 11424 | 사보 | sabo | — | 14007 |
 | 11425 | 사복 | sabok | — | 17457 |
-| 11426 | 사본 | sabon | — | 7983 |
+| 11426 | 사본 | sabon | naskah | 7983 |
 | 11427 | 사부 | sabu | — | 7011 |
 | 11428 | 사비 | sabi | — | 9749 |
 | 11429 | 사사 | sasa | — | 12072 |
 | 11430 | 사살 | sasal | — | 8635 |
-| 11431 | 사상 | sasang | — | 1752 |
+| 11431 | 사상 | sasang | ide | 1752 |
 | 11432 | 사상가 | sasangga | — | 17458 |
 | 11433 | 사상자 | sasangja | — | 9174 |
 | 11434 | 사색 | sasaek | — | 18415 |
@@ -11456,21 +11456,21 @@
 | 11443 | 사세요 | saseyo | — | 10040 |
 | 11444 | 사셨 | sasyeot | — | 13590 |
 | 11445 | 사소 | saso | — | 4419 |
-| 11446 | 사수 | sasu | — | 7238 |
+| 11446 | 사수 | sasu | pemanah | 7238 |
 | 11447 | 사스 | saseu | — | 10995 |
 | 11448 | 사스케 | saseuke | — | 12631 |
-| 11449 | 사슬 | saseul | — | 8230 |
+| 11449 | 사슬 | saseul | rantai | 8230 |
 | 11450 | 사슴 | saseum | — | 5908 |
 | 11451 | 사시 | sasi | — | 14224 |
-| 11452 | 사신 | sasin | — | 8231 |
+| 11452 | 사신 | sasin | malaikat maut | 8231 |
 | 11453 | 사실 | sasil | — | 201 |
 | 11454 | 사심 | sasim | — | 16477 |
 | 11455 | 사악 | saak | — | 8768 |
-| 11456 | 사안 | saan | — | 7834 |
+| 11456 | 사안 | saan | dengki | 7834 |
 | 11457 | 사야카 | sayaka | — | 23554 |
-| 11458 | 사양 | sayang | — | 3632 |
+| 11458 | 사양 | sayang | spesifikasi | 3632 |
 | 11459 | 사업 | saeop | — | 525 |
-| 11460 | 사업가 | saeopga | — | 7575 |
+| 11460 | 사업가 | saeopga | wirausaha | 7575 |
 | 11461 | 사업단 | saeopdan | — | 15802 |
 | 11462 | 사업비 | saeopbi | — | 19705 |
 | 11463 | 사업소 | saeopso | — | 13805 |
@@ -11507,7 +11507,7 @@
 | 11494 | 사육 | sayuk | — | 9303 |
 | 11495 | 사은품 | saeunpum | — | 18171 |
 | 11496 | 사의 | saui | — | 10997 |
-| 11497 | 사이 | sai | — | 396 |
+| 11497 | 사이 | sai | antara | 396 |
 | 11498 | 사이공 | saigong | — | 16969 |
 | 11499 | 사이다 | saida | — | 9589 |
 | 11500 | 사이드 | saideu | — | 4420 |
@@ -11519,18 +11519,18 @@
 | 11506 | 사이사이 | saisai | — | 25543 |
 | 11507 | 사이언 | saieon | — | 21431 |
 | 11508 | 사이언스 | saieonseu | — | 9751 |
-| 11509 | 사이즈 | saijeu | — | 2425 |
+| 11509 | 사이즈 | saijeu | ukuran | 2425 |
 | 11510 | 사이코 | saiko | — | 11514 |
 | 11511 | 사이코패스 | saikopaeseu | — | 15344 |
 | 11512 | 사이클 | saikeul | — | 6659 |
 | 11513 | 사이클링 | saikeulring | — | 25544 |
 | 11514 | 사이토 | saito | — | 26607 |
-| 11515 | 사이트 | saiteu | — | 255 |
+| 11515 | 사이트 | saiteu | situs web | 255 |
 | 11516 | 사이판 | saipan | — | 20252 |
 | 11517 | 사이퍼 | saipeo | — | 23856 |
 | 11518 | 사인 | sain | — | 3193 |
 | 11519 | 사인회 | sainhoe | — | 16478 |
-| 11520 | 사임 | saim | — | 9752 |
+| 11520 | 사임 | saim | pengunduran diri | 9752 |
 | 11521 | 사자 | saja | — | 2807 |
 | 11522 | 사자자리 | sajajari | — | 22007 |
 | 11523 | 사장 | sajang | — | 1281 |
@@ -11539,14 +11539,14 @@
 | 11526 | 사전 | sajeon | — | 1753 |
 | 11527 | 사절 | sajeol | — | 13807 |
 | 11528 | 사절단 | sajeoldan | — | 15803 |
-| 11529 | 사정 | sajeong | — | 2287 |
+| 11529 | 사정 | sajeong | ejakulasi (ngecrot) | 2287 |
 | 11530 | 사정거리 | sajeonggeori | — | 23255 |
 | 11531 | 사제 | saje | — | 4973 |
 | 11532 | 사조 | sajo | — | 16479 |
 | 11533 | 사족 | sajok | — | 20253 |
 | 11534 | 사죄 | sajoe | — | 9591 |
-| 11535 | 사주 | saju | — | 8899 |
-| 11536 | 사지 | saji | — | 3802 |
+| 11535 | 사주 | saju | arak ular | 8899 |
+| 11536 | 사지 | saji | anggota | 3802 |
 | 11537 | 사직 | sajik | — | 10488 |
 | 11538 | 사직서 | sajikseo | — | 20254 |
 | 11539 | 사진 | sajin | — | 291 |
@@ -11559,16 +11559,16 @@
 | 11546 | 사채 | sachae | — | 19128 |
 | 11547 | 사천 | sacheon | — | 20255 |
 | 11548 | 사체 | sache | — | 10041 |
-| 11549 | 사촌 | sachon | — | 3194 |
+| 11549 | 사촌 | sachon | sepupu | 3194 |
 | 11550 | 사춘기 | sachungi | — | 8636 |
 | 11551 | 사출 | sachul | — | 24848 |
-| 11552 | 사치 | sachi | — | 8366 |
+| 11552 | 사치 | sachi | melewah | 8366 |
 | 11553 | 사칭 | saching | — | 14008 |
 | 11554 | 사카 | saka | — | 9883 |
 | 11555 | 사카모토 | sakamoto | — | 16722 |
 | 11556 | 사케 | sake | — | 26240 |
 | 11557 | 사쿠 | saku | — | 10643 |
-| 11558 | 사쿠라 | sakura | — | 6163 |
+| 11558 | 사쿠라 | sakura | sakura | 6163 |
 | 11559 | 사쿠라이 | sakurai | — | 21432 |
 | 11560 | 사쿠마 | sakuma | — | 20835 |
 | 11561 | 사키 | saki | — | 10644 |
@@ -11592,7 +11592,7 @@
 | 11579 | 사항 | sahang | — | 1224 |
 | 11580 | 사해 | sahae | — | 21434 |
 | 11581 | 사행 | sahaeng | — | 20836 |
-| 11582 | 사형 | sahyeong | — | 4746 |
+| 11582 | 사형 | sahyeong | hukuman mati | 4746 |
 | 11583 | 사형수 | sahyeongsu | — | 15346 |
 | 11584 | 사회 | sahoe | — | 317 |
 | 11585 | 사회과 | sahoegwa | — | 24849 |
@@ -11648,7 +11648,7 @@
 | 11635 | 산악 | sanak | — | 9175 |
 | 11636 | 산악회 | sanakhoe | — | 24493 |
 | 11637 | 산양 | sanyang | — | 22297 |
-| 11638 | 산업 | saneop | — | 794 |
+| 11638 | 산업 | saneop | industri | 794 |
 | 11639 | 산업단지 | saneopdanji | — | 9592 |
 | 11640 | 산업은행 | saneobeunhaeng | — | 25907 |
 | 11641 | 산업체 | saneopche | — | 19709 |
@@ -11715,10 +11715,10 @@
 | 11702 | 살아왔 | sarawat | — | 8769 |
 | 11703 | 살아요 | sarayo | — | 25171 |
 | 11704 | 살육 | saryuk | — | 16243 |
-| 11705 | 살인 | sarin | — | 1929 |
+| 11705 | 살인 | sarin | pembunuhan | 1929 |
 | 11706 | 살인마 | sarinma | — | 9176 |
 | 11707 | 살인범 | sarinbeom | — | 13387 |
-| 11708 | 살인자 | sarinja | — | 9177 |
+| 11708 | 살인자 | sarinja | pembunuh | 9177 |
 | 11709 | 살인죄 | sarinjoe | — | 19422 |
 | 11710 | 살짝 | saljjak | — | 2765 |
 | 11711 | 살찌 | saljji | — | 21436 |
@@ -11732,9 +11732,9 @@
 | 11719 | 살포 | salpo | — | 14865 |
 | 11720 | 살피 | salpi | — | 8501 |
 | 11721 | 살필 | salpil | — | 21437 |
-| 11722 | 살해 | salhae | — | 2288 |
-| 11723 | 삶 | sam | — | 526 |
-| 11724 | 삼 | sam | — | 472 |
+| 11722 | 살해 | salhae | pembunuhan | 2288 |
+| 11723 | 삶 | sam | hidup | 526 |
+| 11724 | 삼 | sam | tiga | 472 |
 | 11725 | 삼가 | samga | — | 8637 |
 | 11726 | 삼각 | samgak | — | 10043 |
 | 11727 | 삼각형 | samgakhyeong | — | 12427 |
@@ -11767,7 +11767,7 @@
 | 11754 | 삼켰 | samkyeot | — | 25909 |
 | 11755 | 삼킨 | samkin | — | 26243 |
 | 11756 | 삼풍 | sampung | — | 24175 |
-| 11757 | 삽 | sap | — | 8232 |
+| 11757 | 삽 | sap | pengki | 8232 |
 | 11758 | 삽니다 | sapnida | — | 13388 |
 | 11759 | 삽입 | sabip | — | 4198 |
 | 11760 | 삽질 | sapjil | — | 16481 |
@@ -11784,7 +11784,7 @@
 | 11771 | 상계동 | sanggyedong | — | 26244 |
 | 11772 | 상고 | sanggo | — | 12076 |
 | 11773 | 상공 | sanggong | — | 4976 |
-| 11774 | 상관 | sanggwan | — | 1819 |
+| 11774 | 상관 | sanggwan | bos | 1819 |
 | 11775 | 상관없 | sanggwaneop | — | 2914 |
 | 11776 | 상관없이 | sanggwaneopsi | — | 5984 |
 | 11777 | 상국 | sangguk | — | 14664 |
@@ -11792,7 +11792,7 @@
 | 11779 | 상근 | sanggeun | — | 20257 |
 | 11780 | 상금 | sanggeum | — | 5229 |
 | 11781 | 상급 | sanggeup | — | 11175 |
-| 11782 | 상기 | sanggi | — | 4906 |
+| 11782 | 상기 | sanggi | tersebut | 4906 |
 | 11783 | 상납 | sangnap | — | 22010 |
 | 11784 | 상냥 | sangnyang | — | 6660 |
 | 11785 | 상단 | sangdan | — | 5708 |
@@ -11812,7 +11812,7 @@
 | 11799 | 상록수 | sangroksu | — | 20544 |
 | 11800 | 상류 | sangryu | — | 9593 |
 | 11801 | 상류층 | sangryucheung | — | 16244 |
-| 11802 | 상륙 | sangryuk | — | 7838 |
+| 11802 | 상륙 | sangryuk | pendaratan | 7838 |
 | 11803 | 상륙작전 | sangryukjakjeon | — | 16727 |
 | 11804 | 상명 | sangmyeong | — | 22299 |
 | 11805 | 상무 | sangmu | — | 3492 |
@@ -11825,21 +11825,21 @@
 | 11812 | 상복 | sangbok | — | 26611 |
 | 11813 | 상봉 | sangbong | — | 11515 |
 | 11814 | 상부 | sangbu | — | 6447 |
-| 11815 | 상사 | sangsa | — | 3749 |
-| 11816 | 상상 | sangsang | — | 1244 |
-| 11817 | 상상력 | sangsangryeok | — | 9594 |
+| 11815 | 상사 | sangsa | bos | 3749 |
+| 11816 | 상상 | sangsang | imajinasi | 1244 |
+| 11817 | 상상력 | sangsangryeok | imajinasi | 9594 |
 | 11818 | 상상의 | sangsangui | — | 26879 |
 | 11819 | 상생 | sangsaeng | — | 18416 |
 | 11820 | 상선 | sangseon | — | 16972 |
 | 11821 | 상설 | sangseol | — | 12077 |
-| 11822 | 상세 | sangse | — | 3555 |
+| 11822 | 상세 | sangse | rinci | 3555 |
 | 11823 | 상세히 | sangsehi | — | 14866 |
 | 11824 | 상소 | sangso | — | 24853 |
 | 11825 | 상속 | sangsok | — | 5910 |
 | 11826 | 상속인 | sangsogin | — | 12429 |
 | 11827 | 상속자 | sangsokja | — | 18898 |
 | 11828 | 상쇄 | sangswae | — | 17927 |
-| 11829 | 상수 | sangsu | — | 9886 |
+| 11829 | 상수 | sangsu | konstanta | 9886 |
 | 11830 | 상수도 | sangsudo | — | 21740 |
 | 11831 | 상술 | sangsul | — | 19130 |
 | 11832 | 상습 | sangseup | — | 15124 |
@@ -11853,7 +11853,7 @@
 | 11840 | 상아 | sanga | — | 18417 |
 | 11841 | 상암 | sangam | — | 18418 |
 | 11842 | 상암동 | sangamdong | — | 18899 |
-| 11843 | 상어 | sangeo | — | 6564 |
+| 11843 | 상어 | sangeo | hiu | 6564 |
 | 11844 | 상업 | sangeop | — | 2915 |
 | 11845 | 상연 | sangyeon | — | 22302 |
 | 11846 | 상영 | sangyeong | — | 3750 |
@@ -11862,15 +11862,15 @@
 | 11849 | 상용 | sangyong | — | 8234 |
 | 11850 | 상용차 | sangyongcha | — | 19423 |
 | 11851 | 상우 | sangu | — | 19424 |
-| 11852 | 상원 | sangwon | — | 5510 |
+| 11852 | 상원 | sangwon | senat | 5510 |
 | 11853 | 상위 | sangwi | — | 2680 |
 | 11854 | 상응 | sangeung | — | 8770 |
-| 11855 | 상의 | sangui | — | 6448 |
+| 11855 | 상의 | sangui | konsultasi | 6448 |
 | 11856 | 상이 | sangi | — | 12811 |
 | 11857 | 상인 | sangin | — | 4498 |
 | 11858 | 상일 | sangil | — | 20545 |
 | 11859 | 상임 | sangim | — | 5152 |
-| 11860 | 상자 | sangja | — | 2475 |
+| 11860 | 상자 | sangja | kotak | 2475 |
 | 11861 | 상장 | sangjang | — | 5153 |
 | 11862 | 상점 | sangjeom | — | 6164 |
 | 11863 | 상정 | sangjeong | — | 8900 |
@@ -11879,7 +11879,7 @@
 | 11866 | 상주 | sangju | — | 5709 |
 | 11867 | 상주시 | sangjusi | — | 23261 |
 | 11868 | 상지 | sangji | — | 24496 |
-| 11869 | 상징 | sangjing | — | 2167 |
+| 11869 | 상징 | sangjing | lambang | 2167 |
 | 11870 | 상징물 | sangjingmul | — | 24177 |
 | 11871 | 상처 | sangcheo | — | 1500 |
 | 11872 | 상체 | sangche | — | 10805 |
@@ -11892,7 +11892,7 @@
 | 11879 | 상투 | sangtu | — | 18174 |
 | 11880 | 상트페테르부르크 | sangteupetereubureukeu | — | 24178 |
 | 11881 | 상파울루 | sangpaulru | — | 22304 |
-| 11882 | 상표 | sangpyo | — | 7013 |
+| 11882 | 상표 | sangpyo | merek dagang | 7013 |
 | 11883 | 상품 | sangpum | — | 1599 |
 | 11884 | 상품권 | sangpumgwon | — | 13390 |
 | 11885 | 상피 | sangpi | — | 23558 |
@@ -11905,7 +11905,7 @@
 | 11892 | 상했 | sanghaet | — | 13593 |
 | 11893 | 상향 | sanghyang | — | 9021 |
 | 11894 | 상현 | sanghyeon | — | 25172 |
-| 11895 | 상호 | sangho | — | 1754 |
+| 11895 | 상호 | sangho | umum | 1754 |
 | 11896 | 상화 | sanghwa | — | 26245 |
 | 11897 | 상환 | sanghwan | — | 11350 |
 | 11898 | 상황 | sanghwang | — | 406 |
@@ -11933,19 +11933,19 @@
 | 11920 | 새롭 | saerop | — | 3198 |
 | 11921 | 새만금 | saemangeum | — | 14227 |
 | 11922 | 새미 | saemi | — | 18658 |
-| 11923 | 새벽 | saebyeok | — | 2168 |
+| 11923 | 새벽 | saebyeok | fajar | 2168 |
 | 11924 | 새빨간 | saeppalgan | — | 24854 |
 | 11925 | 새삼 | saesam | — | 8235 |
 | 11926 | 새싹 | saessak | — | 14458 |
-| 11927 | 새우 | saeu | — | 5986 |
+| 11927 | 새우 | saeu | udang | 5986 |
 | 11928 | 새장 | saejang | — | 20546 |
 | 11929 | 새크라멘토 | saekeuramento | — | 24497 |
 | 11930 | 새하얀 | saehayan | — | 24498 |
-| 11931 | 새해 | saehae | — | 6072 |
-| 11932 | 색 | saek | — | 1016 |
+| 11931 | 새해 | saehae | tahun baru | 6072 |
+| 11932 | 색 | saek | warna | 1016 |
 | 11933 | 색감 | saekgam | — | 8771 |
 | 11934 | 색기 | saekgi | — | 19131 |
-| 11935 | 색깔 | saekkkal | — | 3140 |
+| 11935 | 색깔 | saekkkal | warna | 3140 |
 | 11936 | 색다른 | saekdareun | — | 9178 |
 | 11937 | 색상 | saeksang | — | 2809 |
 | 11938 | 색소 | saekso | — | 12246 |
@@ -11971,16 +11971,16 @@
 | 11958 | 샌즈 | saenjeu | — | 17463 |
 | 11959 | 샌프란시스코 | saenpeuransiseuko | — | 6073 |
 | 11960 | 샐 | sael | — | 12635 |
-| 11961 | 샐러드 | saelreodeu | — | 6449 |
+| 11961 | 샐러드 | saelreodeu | salad | 6449 |
 | 11962 | 샐리 | saelri | — | 10044 |
-| 11963 | 샘 | saem | — | 1894 |
+| 11963 | 샘 | saem | mata air | 1894 |
 | 11964 | 샘물 | saemmul | — | 21134 |
-| 11965 | 샘플 | saempeul | — | 3684 |
+| 11965 | 샘플 | saempeul | templat | 3684 |
 | 11966 | 샘플링 | saempeulring | — | 17219 |
 | 11967 | 샛 | saet | — | 23262 |
 | 11968 | 샛별 | saetbyeol | — | 21135 |
 | 11969 | 샜 | saet | — | 22642 |
-| 11970 | 생 | saeng | — | 397 |
+| 11970 | 생 | saeng | eko- | 397 |
 | 11971 | 생가 | saengga | — | 15807 |
 | 11972 | 생각 | saenggak | — | 91 |
 | 11973 | 생각하면 | saenggakhamyeon | — | 26882 |
@@ -11994,7 +11994,7 @@
 | 11981 | 생겨요 | saenggyeoyo | — | 24499 |
 | 11982 | 생겼 | saenggyeot | — | 975 |
 | 11983 | 생겼어요 | saenggyeosseoyo | — | 20547 |
-| 11984 | 생계 | saenggye | — | 7704 |
+| 11984 | 생계 | saenggye | penghidupan | 7704 |
 | 11985 | 생기 | saenggi | — | 976 |
 | 11986 | 생긴 | saenggin | — | 1895 |
 | 11987 | 생긴다 | saengginda | — | 7133 |
@@ -12011,16 +12011,16 @@
 | 11998 | 생리 | saengri | — | 5988 |
 | 11999 | 생리대 | saengridae | — | 15589 |
 | 12000 | 생리학 | saengrihak | — | 20259 |
-| 12001 | 생명 | saengmyeong | — | 1097 |
+| 12001 | 생명 | saengmyeong | hidup | 1097 |
 | 12002 | 생명력 | saengmyeongryeok | — | 16483 |
-| 12003 | 생명체 | saengmyeongche | — | 4827 |
+| 12003 | 생명체 | saengmyeongche | makhluk | 4827 |
 | 12004 | 생모 | saengmo | — | 22011 |
 | 12005 | 생물 | saengmul | — | 2916 |
 | 12006 | 생물체 | saengmulche | — | 20260 |
 | 12007 | 생물학 | saengmulhak | — | 5060 |
 | 12008 | 생물학자 | saengmulhakja | — | 21136 |
 | 12009 | 생사 | saengsa | — | 9595 |
-| 12010 | 생산 | saengsan | — | 795 |
+| 12010 | 생산 | saengsan | produksi | 795 |
 | 12011 | 생산량 | saengsanryang | — | 8368 |
 | 12012 | 생산력 | saengsanryeok | — | 23263 |
 | 12013 | 생산물 | saengsanmul | — | 24500 |
@@ -12039,12 +12039,12 @@
 | 12026 | 생애 | saengae | — | 4272 |
 | 12027 | 생업 | saengeop | — | 22643 |
 | 12028 | 생육 | saengyuk | — | 24179 |
-| 12029 | 생일 | saengil | — | 1637 |
+| 12029 | 생일 | saengil | ulang tahun | 1637 |
 | 12030 | 생일날 | saengilnal | — | 15590 |
 | 12031 | 생장 | saengjang | — | 25174 |
 | 12032 | 생전 | saengjeon | — | 8369 |
 | 12033 | 생존 | saengjon | — | 2583 |
-| 12034 | 생존자 | saengjonja | — | 6768 |
+| 12034 | 생존자 | saengjonja | penyintas | 6768 |
 | 12035 | 생중 | saengjung | — | 22012 |
 | 12036 | 생쥐 | saengjwi | — | 10045 |
 | 12037 | 생체 | saengche | — | 6074 |
@@ -12057,14 +12057,14 @@
 | 12044 | 생활관 | saenghwalgwan | — | 22644 |
 | 12045 | 생활비 | saenghwalbi | — | 12247 |
 | 12046 | 생후 | saenghu | — | 16247 |
-| 12047 | 샤 | sya | — | 1531 |
+| 12047 | 샤 | sya | syah | 1531 |
 | 12048 | 샤넬 | syanel | — | 13002 |
 | 12049 | 샤니 | syani | — | 25548 |
 | 12050 | 샤론 | syaron | — | 10999 |
 | 12051 | 샤샤 | syasya | — | 24857 |
 | 12052 | 샤오 | syao | — | 13391 |
 | 12053 | 샤오미 | syaomi | — | 19133 |
-| 12054 | 샤워 | syawo | — | 3039 |
+| 12054 | 샤워 | syawo | dus | 3039 |
 | 12055 | 샤워기 | syawogi | — | 19425 |
 | 12056 | 샤워실 | syawosil | — | 16977 |
 | 12057 | 샤이 | syai | — | 22013 |
@@ -12082,8 +12082,8 @@
 | 12069 | 샬롯 | syalrot | — | 12430 |
 | 12070 | 샴 | syam | — | 16484 |
 | 12071 | 샴페인 | syampein | — | 11516 |
-| 12072 | 샴푸 | syampu | — | 9451 |
-| 12073 | 샵 | syap | — | 1471 |
+| 12072 | 샴푸 | syampu | sampo | 9451 |
+| 12073 | 샵 | syap | tajam | 1471 |
 | 12074 | 샷 | syat | — | 3633 |
 | 12075 | 샷건 | syatgeon | — | 20838 |
 | 12076 | 샹 | syang | — | 7339 |
@@ -12091,13 +12091,13 @@
 | 12078 | 섀넌 | syaeneon | — | 23562 |
 | 12079 | 섀도 | syaedo | — | 19426 |
 | 12080 | 섀도우 | syaedou | — | 14012 |
-| 12081 | 서 | seo | — | 89 |
+| 12081 | 서 | seo | barat | 89 |
 | 12082 | 서가 | seoga | — | 17220 |
 | 12083 | 서강대 | seogangdae | — | 11872 |
 | 12084 | 서거 | seogeo | — | 14665 |
 | 12085 | 서경 | seogyeong | — | 14666 |
 | 12086 | 서교동 | seogyodong | — | 22645 |
-| 12087 | 서구 | seogu | — | 4004 |
+| 12087 | 서구 | seogu | eropa barat | 4004 |
 | 12088 | 서귀포 | seogwipo | — | 10647 |
 | 12089 | 서귀포시 | seogwiposi | — | 11176 |
 | 12090 | 서기 | seogi | — | 5710 |
@@ -12118,9 +12118,9 @@
 | 12105 | 서드 | seodeu | — | 14667 |
 | 12106 | 서든 | seodeun | — | 17705 |
 | 12107 | 서랍 | seorap | — | 11177 |
-| 12108 | 서로 | seoro | — | 527 |
-| 12109 | 서류 | seoryu | — | 2289 |
-| 12110 | 서른 | seoreun | — | 8640 |
+| 12108 | 서로 | seoro | saling | 527 |
+| 12109 | 서류 | seoryu | dokumen | 2289 |
+| 12110 | 서른 | seoreun | tiga puluh | 8640 |
 | 12111 | 서리 | seori | — | 8370 |
 | 12112 | 서린 | seorin | — | 20549 |
 | 12113 | 서막 | seomak | — | 19715 |
@@ -12131,8 +12131,8 @@
 | 12118 | 서민 | seomin | — | 5512 |
 | 12119 | 서밋 | seomit | — | 19134 |
 | 12120 | 서바이벌 | seobaibeol | — | 11001 |
-| 12121 | 서방 | seobang | — | 5711 |
-| 12122 | 서버 | seobeo | — | 2129 |
+| 12121 | 서방 | seobang | barat | 5711 |
+| 12122 | 서버 | seobeo | peladen | 2129 |
 | 12123 | 서번트 | seobeonteu | — | 23863 |
 | 12124 | 서부 | seobu | — | 3803 |
 | 12125 | 서북 | seobuk | — | 17465 |
@@ -12147,7 +12147,7 @@
 | 12134 | 서서 | seoseo | — | 20839 |
 | 12135 | 서서히 | seoseohi | — | 5911 |
 | 12136 | 서성 | seoseong | — | 17929 |
-| 12137 | 서술 | seosul | — | 5817 |
+| 12137 | 서술 | seosul | deskripsi | 5817 |
 | 12138 | 서스펜션 | seoseupensyeon | — | 15591 |
 | 12139 | 서스펜스 | seoseupenseu | — | 21745 |
 | 12140 | 서슴 | seoseum | — | 24180 |
@@ -12158,7 +12158,7 @@
 | 12145 | 서야 | seoya | — | 26250 |
 | 12146 | 서약 | seoyak | — | 11517 |
 | 12147 | 서약서 | seoyakseo | — | 24860 |
-| 12148 | 서양 | seoyang | — | 2810 |
+| 12148 | 서양 | seoyang | barat | 2810 |
 | 12149 | 서양식 | seoyangsik | — | 26251 |
 | 12150 | 서양인 | seoyangin | — | 18420 |
 | 12151 | 서연 | seoyeon | — | 11002 |
@@ -12185,11 +12185,11 @@
 | 12172 | 서장 | seojang | — | 4499 |
 | 12173 | 서재 | seojae | — | 10189 |
 | 12174 | 서적 | seojeok | — | 6165 |
-| 12175 | 서점 | seojeom | — | 6450 |
+| 12175 | 서점 | seojeom | toko buku | 6450 |
 | 12176 | 서정 | seojeong | — | 11688 |
 | 12177 | 서지 | seoji | — | 15127 |
 | 12178 | 서진 | seojin | — | 15593 |
-| 12179 | 서쪽 | seojjok | — | 3199 |
+| 12179 | 서쪽 | seojjok | barat | 3199 |
 | 12180 | 서천 | seocheon | — | 12638 |
 | 12181 | 서체 | seoche | — | 15350 |
 | 12182 | 서초 | seocho | — | 8236 |
@@ -12229,7 +12229,7 @@
 | 12216 | 석상 | seoksang | — | 14013 |
 | 12217 | 석실 | seoksil | — | 19980 |
 | 12218 | 석양 | seogyang | — | 13596 |
-| 12219 | 석유 | seogyu | — | 4273 |
+| 12219 | 석유 | seogyu | minyak bumi | 4273 |
 | 12220 | 석재 | seokjae | — | 24501 |
 | 12221 | 석조 | seokjo | — | 24181 |
 | 12222 | 석좌 | seokjwa | — | 21441 |
@@ -12244,22 +12244,22 @@
 | 12231 | 섞인 | seokkin | — | 8773 |
 | 12232 | 선 | seon | — | 292 |
 | 12233 | 선가 | seonga | — | 9596 |
-| 12234 | 선거 | seongeo | — | 796 |
+| 12234 | 선거 | seongeo | pemilihan | 796 |
 | 12235 | 선거관리위원회 | seongeogwanriwiwonhoe | — | 10190 |
-| 12236 | 선거구 | seongeogu | — | 6879 |
+| 12236 | 선거구 | seongeogu | daerah pemilihan | 6879 |
 | 12237 | 선거법 | seongeobeop | — | 8774 |
 | 12238 | 선거인단 | seongeoindan | — | 14014 |
 | 12239 | 선거일 | seongeoil | — | 20263 |
-| 12240 | 선고 | seongo | — | 2863 |
+| 12240 | 선고 | seongo | vonis | 2863 |
 | 12241 | 선곡 | seongok | — | 15128 |
 | 12242 | 선관위 | seongwanwi | — | 16249 |
 | 12243 | 선교 | seongyo | — | 5330 |
-| 12244 | 선교사 | seongyosa | — | 5513 |
+| 12244 | 선교사 | seongyosa | misionaris | 5513 |
 | 12245 | 선교회 | seongyohoe | — | 17466 |
 | 12246 | 선구 | seongu | — | 22646 |
 | 12247 | 선구자 | seonguja | — | 12814 |
 | 12248 | 선군 | seongun | — | 26617 |
-| 12249 | 선글라스 | seongeulraseu | — | 9452 |
+| 12249 | 선글라스 | seongeulraseu | kacamata hitam | 9452 |
 | 12250 | 선녀 | seonnyeo | — | 11518 |
 | 12251 | 선다 | seonda | — | 16013 |
 | 12252 | 선대 | seondae | — | 14462 |
@@ -12311,16 +12311,16 @@
 | 12298 | 선우 | seonu | — | 8371 |
 | 12299 | 선원 | seonwon | — | 6167 |
 | 12300 | 선유 | seonyu | — | 22014 |
-| 12301 | 선율 | seonyul | — | 9180 |
+| 12301 | 선율 | seonyul | melodi | 9180 |
 | 12302 | 선의 | seonui | — | 10047 |
 | 12303 | 선인 | seonin | — | 17224 |
 | 12304 | 선인장 | seoninjang | — | 17932 |
-| 12305 | 선임 | seonim | — | 3361 |
+| 12305 | 선임 | seonim | pemilihan | 3361 |
 | 12306 | 선입견 | seonipgyeon | — | 25176 |
 | 12307 | 선장 | seonjang | — | 5712 |
 | 12308 | 선재 | seonjae | — | 24182 |
 | 12309 | 선적 | seonjeok | — | 23265 |
-| 12310 | 선전 | seonjeon | — | 4908 |
+| 12310 | 선전 | seonjeon | propaganda | 4908 |
 | 12311 | 선점 | seonjeom | — | 10048 |
 | 12312 | 선정 | seonjeong | — | 977 |
 | 12313 | 선제 | seonje | — | 10049 |
@@ -12331,15 +12331,15 @@
 | 12318 | 선지 | seonji | — | 16980 |
 | 12319 | 선지자 | seonjija | — | 14463 |
 | 12320 | 선진 | seonjin | — | 6769 |
-| 12321 | 선진국 | seonjinguk | — | 8901 |
-| 12322 | 선착순 | seonchaksun | — | 9453 |
+| 12321 | 선진국 | seonjinguk | negara maju | 8901 |
+| 12322 | 선착순 | seonchaksun | siapa cepat | 9453 |
 | 12323 | 선착장 | seonchakjang | — | 12815 |
 | 12324 | 선창 | seonchang | — | 26254 |
 | 12325 | 선처 | seoncheo | — | 24502 |
 | 12326 | 선천 | seoncheon | — | 11354 |
 | 12327 | 선천성 | seoncheonseong | — | 17933 |
 | 12328 | 선체 | seonche | — | 10649 |
-| 12329 | 선출 | seonchul | — | 4077 |
+| 12329 | 선출 | seonchul | pemilihan | 4077 |
 | 12330 | 선크림 | seonkeurim | — | 19431 |
 | 12331 | 선택 | seontaek | — | 528 |
 | 12332 | 선택지 | seontaekji | — | 9454 |
@@ -12372,7 +12372,7 @@
 | 12359 | 설령 | seolryeong | — | 10809 |
 | 12360 | 설리 | seolri | — | 9598 |
 | 12361 | 설리번 | seolribeon | — | 16488 |
-| 12362 | 설립 | seolrip | — | 1566 |
+| 12362 | 설립 | seolrip | yayasan | 1566 |
 | 12363 | 설립자 | seolripja | — | 11005 |
 | 12364 | 설마 | seolma | — | 2584 |
 | 12365 | 설명 | seolmyeong | — | 623 |
@@ -12384,7 +12384,7 @@
 | 12371 | 설악산 | seoraksan | — | 19983 |
 | 12372 | 설원 | seorwon | — | 25912 |
 | 12373 | 설정 | seoljeong | — | 1018 |
-| 12374 | 설치 | seolchi | — | 577 |
+| 12374 | 설치 | seolchi | yayasan | 577 |
 | 12375 | 설탕 | seoltang | — | 4592 |
 | 12376 | 설파 | seolpa | — | 22649 |
 | 12377 | 설하 | seolha | — | 25913 |
@@ -12417,12 +12417,12 @@
 | 12404 | 성가대 | seonggadae | — | 22946 |
 | 12405 | 성격 | seonggyeok | — | 1246 |
 | 12406 | 성결 | seonggyeol | — | 18423 |
-| 12407 | 성경 | seonggyeong | — | 2371 |
+| 12407 | 성경 | seonggyeong | alkitab | 2371 |
 | 12408 | 성공 | seonggong | — | 541 |
 | 12409 | 성공회 | seonggonghoe | — | 16982 |
 | 12410 | 성과 | seonggwa | — | 2727 |
 | 12411 | 성곽 | seonggwak | — | 18179 |
-| 12412 | 성관계 | seonggwangye | — | 9889 |
+| 12412 | 성관계 | seonggwangye | seks | 9889 |
 | 12413 | 성교 | seonggyo | — | 14465 |
 | 12414 | 성교육 | seonggyoyuk | — | 14869 |
 | 12415 | 성구 | seonggu | — | 19722 |
@@ -12439,17 +12439,17 @@
 | 12426 | 성녀 | seongnyeo | — | 16015 |
 | 12427 | 성년 | seongnyeon | — | 19432 |
 | 12428 | 성능 | seongneung | — | 3200 |
-| 12429 | 성당 | seongdang | — | 4005 |
-| 12430 | 성대 | seongdae | — | 8902 |
+| 12429 | 성당 | seongdang | gereja | 4005 |
+| 12430 | 성대 | seongdae | pita suara | 8902 |
 | 12431 | 성덕 | seongdeok | — | 21141 |
 | 12432 | 성도 | seongdo | — | 6075 |
 | 12433 | 성동 | seongdong | — | 8903 |
 | 12434 | 성동구 | seongdonggu | — | 12432 |
-| 12435 | 성령 | seongryeong | — | 6452 |
+| 12435 | 성령 | seongryeong | roh kudus | 6452 |
 | 12436 | 성룡 | seongryong | — | 24862 |
 | 12437 | 성리학 | seongrihak | — | 25551 |
 | 12438 | 성립 | seongrip | — | 4828 |
-| 12439 | 성매매 | seongmaemae | — | 7467 |
+| 12439 | 성매매 | seongmaemae | prostitusi | 7467 |
 | 12440 | 성명 | seongmyeong | — | 5416 |
 | 12441 | 성명서 | seongmyeongseo | — | 9599 |
 | 12442 | 성모 | seongmo | — | 7841 |
@@ -12458,7 +12458,7 @@
 | 12445 | 성민 | seongmin | — | 17226 |
 | 12446 | 성배 | seongbae | — | 19433 |
 | 12447 | 성범죄 | seongbeomjoe | — | 10650 |
-| 12448 | 성벽 | seongbyeok | — | 9025 |
+| 12448 | 성벽 | seongbyeok | tembok | 9025 |
 | 12449 | 성별 | seongbyeol | — | 4143 |
 | 12450 | 성병 | seongbyeong | — | 16489 |
 | 12451 | 성부 | seongbu | — | 12642 |
@@ -12467,8 +12467,8 @@
 | 12454 | 성북동 | seongbukdong | — | 24863 |
 | 12455 | 성분 | seongbun | — | 3420 |
 | 12456 | 성불 | seongbul | — | 25177 |
-| 12457 | 성비 | seongbi | — | 9890 |
-| 12458 | 성사 | seongsa | — | 5604 |
+| 12457 | 성비 | seongbi | rasio jenis kelamin | 9890 |
+| 12458 | 성사 | seongsa | sakramen | 5604 |
 | 12459 | 성산 | seongsan | — | 14016 |
 | 12460 | 성상 | seongsang | — | 26258 |
 | 12461 | 성생활 | seongsaenghwal | — | 18901 |
@@ -12489,18 +12489,18 @@
 | 12476 | 성역 | seongyeok | — | 13005 |
 | 12477 | 성욕 | seongyok | — | 15352 |
 | 12478 | 성우 | seongu | — | 2130 |
-| 12479 | 성운 | seongun | — | 6352 |
+| 12479 | 성운 | seongun | nebula | 6352 |
 | 12480 | 성원 | seongwon | — | 7242 |
 | 12481 | 성읍 | seongeup | — | 18180 |
 | 12482 | 성의 | seongui | — | 14870 |
 | 12483 | 성인 | seongin | — | 1407 |
 | 12484 | 성자 | seongja | — | 9758 |
-| 12485 | 성장 | seongjang | — | 1193 |
+| 12485 | 성장 | seongjang | pertumbuhan | 1193 |
 | 12486 | 성장기 | seongjanggi | — | 14871 |
 | 12487 | 성재 | seongjae | — | 26259 |
-| 12488 | 성적 | seongjeok | — | 1472 |
+| 12488 | 성적 | seongjeok | erotis | 1472 |
 | 12489 | 성적표 | seongjeokpyo | — | 13598 |
-| 12490 | 성전 | seongjeon | — | 6771 |
+| 12490 | 성전 | seongjeon | jihad | 6771 |
 | 12491 | 성전환 | seongjeonhwan | — | 19434 |
 | 12492 | 성정 | seongjeong | — | 21142 |
 | 12493 | 성종 | seongjong | — | 4667 |
@@ -12509,7 +12509,7 @@
 | 12496 | 성지 | seongji | — | 5912 |
 | 12497 | 성직자 | seongjikja | — | 9026 |
 | 12498 | 성진 | seongjin | — | 16016 |
-| 12499 | 성질 | seongjil | — | 4421 |
+| 12499 | 성질 | seongjil | sifat | 4421 |
 | 12500 | 성찬 | seongchan | — | 23267 |
 | 12501 | 성찰 | seongchal | — | 13811 |
 | 12502 | 성채 | seongchae | — | 26619 |
@@ -12529,18 +12529,18 @@
 | 12516 | 성향 | seonghyang | — | 3141 |
 | 12517 | 성현 | seonghyeon | — | 10192 |
 | 12518 | 성형 | seonghyeong | — | 8372 |
-| 12519 | 성형외과 | seonghyeongoegwa | — | 8642 |
+| 12519 | 성형외과 | seonghyeongoegwa | bedah plastik | 8642 |
 | 12520 | 성호 | seongho | — | 13812 |
 | 12521 | 성화 | seonghwa | — | 9759 |
 | 12522 | 성환 | seonghwan | — | 22019 |
 | 12523 | 성황리 | seonghwangri | — | 24504 |
 | 12524 | 성회 | seonghoe | — | 18181 |
 | 12525 | 성훈 | seonghun | — | 21442 |
-| 12526 | 성희롱 | seonghuirong | — | 8094 |
+| 12526 | 성희롱 | seonghuirong | pelecehan seksual | 8094 |
 | 12527 | 세 | se | — | 180 |
 | 12528 | 세간 | segan | — | 12080 |
-| 12529 | 세계 | segye | — | 187 |
-| 12530 | 세계관 | segyegwan | — | 5062 |
+| 12529 | 세계 | segye | dunia | 187 |
+| 12530 | 세계관 | segyegwan | pandangan dunia | 5062 |
 | 12531 | 세계사 | segyesa | — | 15595 |
 | 12532 | 세계유산 | segyeyusan | — | 18661 |
 | 12533 | 세계인 | segyein | — | 16731 |
@@ -12558,14 +12558,14 @@
 | 12545 | 세뇌 | senoe | — | 12433 |
 | 12546 | 세뇨 | senyo | — | 24505 |
 | 12547 | 세단 | sedan | — | 12434 |
-| 12548 | 세대 | sedae | — | 1473 |
+| 12548 | 세대 | sedae | generasi | 1473 |
 | 12549 | 세도 | sedo | — | 22307 |
 | 12550 | 세라 | sera | — | 5515 |
 | 12551 | 세라믹 | seramik | — | 18426 |
 | 12552 | 세레 | sere | — | 14232 |
-| 12553 | 세력 | seryeok | — | 1896 |
+| 12553 | 세력 | seryeok | kekuasaan | 1896 |
 | 12554 | 세련 | seryeon | — | 8095 |
-| 12555 | 세례 | serye | — | 7578 |
+| 12555 | 세례 | serye | baptis | 7578 |
 | 12556 | 세로 | sero | — | 5418 |
 | 12557 | 세로토닌 | serotonin | — | 22947 |
 | 12558 | 세르 | sereu | — | 14017 |
@@ -12587,7 +12587,7 @@
 | 12574 | 세부 | sebu | — | 3805 |
 | 12575 | 세분 | sebun | — | 7706 |
 | 12576 | 세브 | sebeu | — | 13394 |
-| 12577 | 세븐 | sebeun | — | 4501 |
+| 12577 | 세븐 | sebeun | tujuh | 4501 |
 | 12578 | 세븐일레븐 | sebeunilrebeun | — | 16490 |
 | 12579 | 세비 | sebi | — | 21444 |
 | 12580 | 세비야 | sebiya | — | 24507 |
@@ -12632,7 +12632,7 @@
 | 12619 | 세인 | sein | — | 19436 |
 | 12620 | 세인트 | seinteu | — | 7468 |
 | 12621 | 세인트루이스 | seinteuruiseu | — | 12435 |
-| 12622 | 세일 | seil | — | 7243 |
+| 12622 | 세일 | seil | penjualan | 7243 |
 | 12623 | 세일러 | seilreo | — | 10051 |
 | 12624 | 세일즈 | seiljeu | — | 19726 |
 | 12625 | 세입 | seip | — | 25552 |
@@ -12642,7 +12642,7 @@
 | 12629 | 세정 | sejeong | — | 11360 |
 | 12630 | 세제 | seje | — | 10354 |
 | 12631 | 세조 | sejo | — | 21446 |
-| 12632 | 세종 | sejong | — | 2240 |
+| 12632 | 세종 | sejong | sejong | 2240 |
 | 12633 | 세종문화회관 | sejongmunhwahoegwan | — | 17936 |
 | 12634 | 세지 | seji | — | 24186 |
 | 12635 | 세차 | secha | — | 13813 |
@@ -12650,19 +12650,19 @@
 | 12637 | 세카 | seka | — | 25180 |
 | 12638 | 세컨드 | sekeondeu | — | 13600 |
 | 12639 | 세타 | seta | — | 25181 |
-| 12640 | 세탁 | setak | — | 7580 |
-| 12641 | 세탁기 | setakgi | — | 9600 |
+| 12640 | 세탁 | setak | binatu | 7580 |
+| 12641 | 세탁기 | setakgi | mesin cuci | 9600 |
 | 12642 | 세탁소 | setakso | — | 18662 |
 | 12643 | 세터 | seteo | — | 14233 |
 | 12644 | 세토 | seto | — | 19727 |
 | 12645 | 세트 | seteu | — | 1474 |
 | 12646 | 세팅 | seting | — | 8643 |
-| 12647 | 세포 | sepo | — | 2008 |
+| 12647 | 세포 | sepo | sel | 2008 |
 | 12648 | 섹 | sek | — | 7707 |
-| 12649 | 섹션 | seksyeon | — | 9891 |
+| 12649 | 섹션 | seksyeon | seksi | 9891 |
 | 12650 | 섹슈얼 | seksyueol | — | 17709 |
-| 12651 | 섹스 | sekseu | — | 1127 |
-| 12652 | 섹시 | seksi | — | 2331 |
+| 12651 | 섹스 | sekseu | seks | 1127 |
+| 12652 | 섹시 | seksi | seksi | 2331 |
 | 12653 | 섹시해 | seksihae | — | 15130 |
 | 12654 | 섹터 | sekteo | — | 15812 |
 | 12655 | 센 | sen | — | 2332 |
@@ -12670,25 +12670,25 @@
 | 12657 | 센스 | senseu | — | 5516 |
 | 12658 | 센치 | senchi | — | 22020 |
 | 12659 | 센타 | senta | — | 13601 |
-| 12660 | 센터 | senteo | — | 552 |
+| 12660 | 센터 | senteo | pusat | 552 |
 | 12661 | 센텀 | senteom | — | 18663 |
-| 12662 | 센트 | senteu | — | 6453 |
+| 12662 | 센트 | senteu | sen | 6453 |
 | 12663 | 센트럴 | senteureol | — | 7708 |
 | 12664 | 센티 | senti | — | 16018 |
 | 12665 | 센티넬 | sentinel | — | 23269 |
 | 12666 | 센티미터 | sentimiteo | — | 19728 |
-| 12667 | 셀 | sel | — | 2087 |
+| 12667 | 셀 | sel | sel | 2087 |
 | 12668 | 셀라 | selra | — | 18903 |
 | 12669 | 셀러 | selreo | — | 14669 |
 | 12670 | 셀렉 | selrek | — | 14466 |
 | 12671 | 셀린 | selrin | — | 21748 |
 | 12672 | 셀카 | selka | — | 9182 |
-| 12673 | 셀프 | selpeu | — | 5991 |
+| 12673 | 셀프 | selpeu | swalayan | 5991 |
 | 12674 | 셀피 | selpi | — | 20843 |
 | 12675 | 셈 | sem | — | 1567 |
 | 12676 | 셉 | sep | — | 9892 |
 | 12677 | 셋 | set | tiga | 1327 |
-| 12678 | 셋째 | setjjae | — | 4747 |
+| 12678 | 셋째 | setjjae | ketiga | 4747 |
 | 12679 | 셍 | seng | — | 18664 |
 | 12680 | 셔 | syeo | — | 1965 |
 | 12681 | 셔도 | syeodo | — | 3202 |
@@ -12719,17 +12719,17 @@
 | 12706 | 셰익스피어 | syeikseupieo | — | 9893 |
 | 12707 | 셰인 | syein | — | 19986 |
 | 12708 | 셰퍼드 | syepeodeu | — | 11522 |
-| 12709 | 셰프 | syepeu | — | 8373 |
+| 12709 | 셰프 | syepeu | koki | 8373 |
 | 12710 | 셴 | syen | — | 20265 |
 | 12711 | 셸 | syel | — | 15354 |
 | 12712 | 셸리 | syelri | — | 26263 |
-| 12713 | 소 | so | — | 318 |
+| 12713 | 소 | so | lembu | 318 |
 | 12714 | 소가 | soga | — | 26622 |
 | 12715 | 소각 | sogak | — | 14670 |
 | 12716 | 소감 | sogam | — | 4748 |
 | 12717 | 소개 | sogae | — | 861 |
 | 12718 | 소개서 | sogaeseo | — | 24867 |
-| 12719 | 소개팅 | sogaeting | — | 7135 |
+| 12719 | 소개팅 | sogaeting | kencan buta | 7135 |
 | 12720 | 소거 | sogeo | — | 19140 |
 | 12721 | 소견 | sogyeon | — | 11523 |
 | 12722 | 소고 | sogo | — | 12819 |
@@ -12761,8 +12761,8 @@
 | 12748 | 소대장 | sodaejang | — | 16985 |
 | 12749 | 소도 | sodo | — | 21749 |
 | 12750 | 소도시 | sodosi | — | 24508 |
-| 12751 | 소독 | sodok | — | 9028 |
-| 12752 | 소동 | sodong | — | 9457 |
+| 12751 | 소독 | sodok | desinfeksi | 9028 |
+| 12752 | 소동 | sodong | tawuran | 9457 |
 | 12753 | 소드 | sodeu | — | 14468 |
 | 12754 | 소득 | sodeuk | — | 3865 |
 | 12755 | 소득세 | sodeukse | — | 17228 |
@@ -12770,10 +12770,10 @@
 | 12757 | 소란 | soran | — | 9894 |
 | 12758 | 소량 | soryang | — | 7843 |
 | 12759 | 소련 | soryeon | — | 4078 |
-| 12760 | 소령 | soryeong | — | 6773 |
+| 12760 | 소령 | soryeong | mayor | 6773 |
 | 12761 | 소로 | soro | — | 19141 |
 | 12762 | 소르 | soreu | — | 14234 |
-| 12763 | 소름 | soreum | — | 5332 |
+| 12763 | 소름 | soreum | bulu kuduk | 5332 |
 | 12764 | 소리 | sori | — | 293 |
 | 12765 | 소리야 | soriya | — | 15132 |
 | 12766 | 소리쳤 | sorichyeot | — | 19729 |
@@ -12790,7 +12790,7 @@
 | 12777 | 소매치기 | somaechigi | — | 20844 |
 | 12778 | 소멸 | somyeol | — | 5606 |
 | 12779 | 소명 | somyeong | — | 13396 |
-| 12780 | 소모 | somo | — | 6881 |
+| 12780 | 소모 | somo | deplesi | 6881 |
 | 12781 | 소문 | somun | — | 2974 |
 | 12782 | 소문난 | somunnan | — | 16493 |
 | 12783 | 소문자 | somunja | — | 25183 |
@@ -12798,13 +12798,13 @@
 | 12785 | 소바 | soba | — | 16735 |
 | 12786 | 소박 | sobak | — | 9760 |
 | 12787 | 소방 | sobang | — | 4503 |
-| 12788 | 소방관 | sobanggwan | — | 7709 |
+| 12788 | 소방관 | sobanggwan | pemadam kebakaran | 7709 |
 | 12789 | 소방본부 | sobangbonbu | — | 22651 |
 | 12790 | 소방서 | sobangseo | — | 7710 |
 | 12791 | 소방차 | sobangcha | — | 16736 |
 | 12792 | 소방청 | sobangcheong | — | 26265 |
 | 12793 | 소변 | sobyeon | — | 7711 |
-| 12794 | 소비 | sobi | — | 2333 |
+| 12794 | 소비 | sobi | konsumsi | 2333 |
 | 12795 | 소비량 | sobiryang | — | 20552 |
 | 12796 | 소비에트 | sobieteu | — | 15813 |
 | 12797 | 소비자 | sobija | — | 3634 |
@@ -12815,17 +12815,17 @@
 | 12802 | 소생 | sosaeng | — | 6664 |
 | 12803 | 소서 | soseo | — | 3494 |
 | 12804 | 소설 | soseol | — | 1247 |
-| 12805 | 소설가 | soseolga | — | 7581 |
+| 12805 | 소설가 | soseolga | novelis | 7581 |
 | 12806 | 소성 | soseong | — | 25555 |
 | 12807 | 소세지 | soseji | — | 12083 |
 | 12808 | 소셜 | sosyeol | — | 5156 |
 | 12809 | 소소 | soso | — | 7844 |
 | 12810 | 소속 | sosok | — | 1248 |
-| 12811 | 소송 | sosong | — | 2334 |
+| 12811 | 소송 | sosong | litigasi | 2334 |
 | 12812 | 소송법 | sosongbeop | — | 13199 |
-| 12813 | 소수 | sosu | — | 3866 |
+| 12813 | 소수 | sosu | bilangan prima | 3866 |
 | 12814 | 소수자 | sosuja | — | 7342 |
-| 12815 | 소스 | soseu | — | 2170 |
+| 12815 | 소스 | soseu | saus | 2170 |
 | 12816 | 소시 | sosi | — | 11010 |
 | 12817 | 소시지 | sosiji | — | 10493 |
 | 12818 | 소식 | sosik | — | 1166 |
@@ -12865,14 +12865,14 @@
 | 12852 | 소장 | sojang | — | 2088 |
 | 12853 | 소장본 | sojangbon | — | 26267 |
 | 12854 | 소장품 | sojangpum | — | 19438 |
-| 12855 | 소재 | sojae | — | 1069 |
+| 12855 | 소재 | sojae | keberadaan | 1069 |
 | 12856 | 소재지 | sojaeji | — | 9458 |
 | 12857 | 소절 | sojeol | — | 24187 |
 | 12858 | 소정 | sojeong | — | 9307 |
 | 12859 | 소주 | soju | — | 6774 |
 | 12860 | 소중 | sojung | — | 1930 |
 | 12861 | 소중히 | sojunghi | — | 9183 |
-| 12862 | 소지 | soji | — | 5715 |
+| 12862 | 소지 | soji | jari kelingking | 5715 |
 | 12863 | 소지섭 | sojiseop | — | 26625 |
 | 12864 | 소지자 | sojija | — | 16251 |
 | 12865 | 소지품 | sojipum | — | 15133 |
@@ -12888,7 +12888,7 @@
 | 12875 | 소크라테스 | sokeurateseu | — | 18665 |
 | 12876 | 소타 | sota | — | 24188 |
 | 12877 | 소탕 | sotang | — | 15598 |
-| 12878 | 소통 | sotong | — | 2203 |
+| 12878 | 소통 | sotong | komunikasi | 2203 |
 | 12879 | 소파 | sopa | — | 5607 |
 | 12880 | 소포 | sopo | — | 12252 |
 | 12881 | 소품 | sopum | — | 5992 |
@@ -12898,7 +12898,7 @@
 | 12885 | 소프트 | sopeuteu | — | 2864 |
 | 12886 | 소프트웨어 | sopeuteuweeo | — | 1790 |
 | 12887 | 소피 | sopi | — | 8645 |
-| 12888 | 소피아 | sopia | — | 7016 |
+| 12888 | 소피아 | sopia | sofia | 7016 |
 | 12889 | 소학교 | sohakgyo | — | 24189 |
 | 12890 | 소행 | sohaeng | — | 9761 |
 | 12891 | 소행성 | sohaengseong | — | 16252 |
@@ -12907,11 +12907,11 @@
 | 12894 | 소호 | soho | — | 17229 |
 | 12895 | 소홀 | sohol | — | 15815 |
 | 12896 | 소홀히 | soholhi | — | 20268 |
-| 12897 | 소화 | sohwa | — | 3635 |
+| 12897 | 소화 | sohwa | pencernaan | 3635 |
 | 12898 | 소화기 | sohwagi | — | 13200 |
 | 12899 | 소환 | sohwan | — | 4144 |
 | 12900 | 소희 | sohui | — | 18666 |
-| 12901 | 속 | sok | — | 197 |
+| 12901 | 속 | sok | genus | 197 |
 | 12902 | 속국 | sokguk | — | 15816 |
 | 12903 | 속기 | sokgi | — | 16020 |
 | 12904 | 속내 | soknae | — | 22023 |
@@ -12927,7 +12927,7 @@
 | 12914 | 속살 | soksal | — | 24868 |
 | 12915 | 속상한 | soksanghan | — | 24869 |
 | 12916 | 속상해 | soksanghae | — | 16986 |
-| 12917 | 속성 | sokseong | — | 4749 |
+| 12917 | 속성 | sokseong | atribut | 4749 |
 | 12918 | 속셈 | soksem | — | 21751 |
 | 12919 | 속속 | soksok | — | 21451 |
 | 12920 | 속수무책 | soksumuchaek | — | 24510 |
@@ -12945,34 +12945,34 @@
 | 12932 | 속편 | sokpyeon | — | 14472 |
 | 12933 | 속히 | sokhi | — | 24190 |
 | 12934 | 손 | son | tangan | 234 |
-| 12935 | 손가락 | songarak | — | 1897 |
+| 12935 | 손가락 | songarak | jari | 1897 |
 | 12936 | 손금 | songeum | — | 23271 |
 | 12937 | 손길 | songil | — | 6882 |
 | 12938 | 손꼽 | sonkkop | — | 17937 |
 | 12939 | 손꼽히 | sonkkophi | — | 13399 |
 | 12940 | 손끝 | sonkkeut | — | 16021 |
-| 12941 | 손녀 | sonnyeo | — | 7712 |
+| 12941 | 손녀 | sonnyeo | cucu | 7712 |
 | 12942 | 손님 | sonnim | — | 4668 |
 | 12943 | 손대 | sondae | — | 12822 |
 | 12944 | 손등 | sondeung | — | 22310 |
 | 12945 | 손맛 | sonmat | — | 24512 |
-| 12946 | 손목 | sonmok | — | 4829 |
+| 12946 | 손목 | sonmok | pergelangan tangan | 4829 |
 | 12947 | 손목시계 | sonmoksigye | — | 24870 |
-| 12948 | 손바닥 | sonbadak | — | 7583 |
+| 12948 | 손바닥 | sonbadak | telapak tangan | 7583 |
 | 12949 | 손발 | sonbal | — | 12823 |
 | 12950 | 손보 | sonbo | — | 18667 |
-| 12951 | 손상 | sonsang | — | 2241 |
+| 12951 | 손상 | sonsang | trauma | 2241 |
 | 12952 | 손석희 | sonseokhui | — | 18668 |
 | 12953 | 손수 | sonsu | — | 13201 |
 | 12954 | 손수건 | sonsugeon | — | 13603 |
 | 12955 | 손쉽 | sonswip | — | 12253 |
-| 12956 | 손실 | sonsil | — | 3867 |
+| 12956 | 손실 | sonsil | tol | 3867 |
 | 12957 | 손아귀 | sonagwi | — | 24513 |
 | 12958 | 손안 | sonan | — | 22952 |
 | 12959 | 손예진 | sonyejin | — | 22652 |
 | 12960 | 손오공 | sonogong | — | 10494 |
 | 12961 | 손익 | sonik | — | 26268 |
-| 12962 | 손자 | sonja | — | 5064 |
+| 12962 | 손자 | sonja | cucu | 5064 |
 | 12963 | 손잡 | sonjap | — | 7987 |
 | 12964 | 손잡이 | sonjabi | — | 7469 |
 | 12965 | 손재주 | sonjaeju | — | 20554 |
@@ -12994,7 +12994,7 @@
 | 12981 | 솔리드 | solrideu | — | 18427 |
 | 12982 | 솔저 | soljeo | — | 19732 |
 | 12983 | 솔직 | soljik | — | 3423 |
-| 12984 | 솔직히 | soljikhi | — | 1568 |
+| 12984 | 솔직히 | soljikhi | sejujurnya | 1568 |
 | 12985 | 솔트 | solteu | — | 19733 |
 | 12986 | 솜 | som | — | 7988 |
 | 12987 | 솜사탕 | somsatang | — | 23566 |
@@ -13020,7 +13020,7 @@
 | 13007 | 송영길 | songyeonggil | — | 20555 |
 | 13008 | 송영무 | songyeongmu | — | 25557 |
 | 13009 | 송은이 | songeuni | — | 24514 |
-| 13010 | 송이 | songi | — | 7989 |
+| 13010 | 송이 | songi | jamur pinus | 7989 |
 | 13011 | 송장 | songjang | — | 20556 |
 | 13012 | 송전 | songjeon | — | 25186 |
 | 13013 | 송정 | songjeong | — | 17470 |
@@ -13039,7 +13039,7 @@
 | 13026 | 쇄골 | swaegol | — | 13202 |
 | 13027 | 쇄도 | swaedo | — | 19439 |
 | 13028 | 쇄신 | swaesin | — | 18429 |
-| 13029 | 쇠 | soe | — | 8376 |
+| 13029 | 쇠 | soe | besi | 8376 |
 | 13030 | 쇠고기 | soegogi | — | 10197 |
 | 13031 | 쇠사슬 | soesaseul | — | 21752 |
 | 13032 | 쇠약 | soeyak | — | 13400 |
@@ -13055,8 +13055,8 @@
 | 13042 | 쇼트트랙 | syoteuteuraek | — | 15135 |
 | 13043 | 쇼파 | syopa | — | 12824 |
 | 13044 | 쇼팽 | syopaeng | — | 19144 |
-| 13045 | 쇼핑 | syoping | — | 3424 |
-| 13046 | 쇼핑몰 | syopingmol | — | 4345 |
+| 13045 | 쇼핑 | syoping | belanja | 3424 |
+| 13046 | 쇼핑몰 | syopingmol | pusat perbelanjaan | 4345 |
 | 13047 | 숀 | syon | — | 7846 |
 | 13048 | 숄 | syol | — | 23275 |
 | 13049 | 숄더 | syoldeo | — | 23867 |
@@ -13070,7 +13070,7 @@
 | 13057 | 수강 | sugang | — | 5234 |
 | 13058 | 수개월 | sugaewol | — | 16025 |
 | 13059 | 수거 | sugeo | — | 16739 |
-| 13060 | 수건 | sugeon | — | 6077 |
+| 13060 | 수건 | sugeon | handuk | 6077 |
 | 13061 | 수경 | sugyeong | — | 20557 |
 | 13062 | 수계 | sugye | — | 22953 |
 | 13063 | 수고 | sugo | — | 2290 |
@@ -13092,11 +13092,11 @@
 | 13079 | 수놓 | suno | — | 21453 |
 | 13080 | 수뇌부 | sunoebu | — | 20269 |
 | 13081 | 수능 | suneung | — | 4145 |
-| 13082 | 수다 | suda | — | 4504 |
-| 13083 | 수단 | sudan | — | 2204 |
+| 13082 | 수다 | suda | obrolan | 4504 |
+| 13083 | 수단 | sudan | sudan | 2204 |
 | 13084 | 수달 | sudal | — | 11179 |
 | 13085 | 수당 | sudang | — | 8776 |
-| 13086 | 수도 | sudo | — | 1791 |
+| 13086 | 수도 | sudo | ibu kota | 1791 |
 | 13087 | 수도사 | sudosa | — | 24516 |
 | 13088 | 수도원 | sudowon | — | 12085 |
 | 13089 | 수도자 | sudoja | — | 26628 |
@@ -13111,11 +13111,11 @@
 | 13098 | 수레 | sure | — | 14473 |
 | 13099 | 수려 | suryeo | — | 18430 |
 | 13100 | 수력 | suryeok | — | 13203 |
-| 13101 | 수련 | suryeon | — | 5334 |
+| 13101 | 수련 | suryeon | bunga teratai | 5334 |
 | 13102 | 수렴 | suryeom | — | 7017 |
 | 13103 | 수렵 | suryeop | — | 23276 |
 | 13104 | 수령 | suryeong | — | 3931 |
-| 13105 | 수로 | suro | — | 8098 |
+| 13105 | 수로 | suro | jalan air | 8098 |
 | 13106 | 수록 | surok | — | 1820 |
 | 13107 | 수료 | suryo | — | 8099 |
 | 13108 | 수류탄 | suryutan | — | 13604 |
@@ -13125,7 +13125,7 @@
 | 13112 | 수립 | surip | — | 2812 |
 | 13113 | 수만 | suman | — | 9184 |
 | 13114 | 수많 | suman | — | 1792 |
-| 13115 | 수면 | sumyeon | — | 3040 |
+| 13115 | 수면 | sumyeon | tidur | 3040 |
 | 13116 | 수면제 | sumyeonje | — | 11881 |
 | 13117 | 수명 | sumyeong | — | 5066 |
 | 13118 | 수모 | sumo | — | 21149 |
@@ -13135,7 +13135,7 @@
 | 13122 | 수문 | sumun | — | 19440 |
 | 13123 | 수미 | sumi | — | 16026 |
 | 13124 | 수민 | sumin | — | 24191 |
-| 13125 | 수박 | subak | — | 9308 |
+| 13125 | 수박 | subak | semangka | 9308 |
 | 13126 | 수반 | suban | — | 8507 |
 | 13127 | 수발 | subal | — | 21754 |
 | 13128 | 수배 | subae | — | 11524 |
@@ -13155,8 +13155,8 @@
 | 13142 | 수산물 | susanmul | — | 11692 |
 | 13143 | 수산업 | susaneop | — | 25187 |
 | 13144 | 수상 | susang | — | 1019 |
-| 13145 | 수상자 | susangja | — | 5517 |
-| 13146 | 수색 | susaek | — | 5067 |
+| 13145 | 수상자 | susangja | pemenang | 5517 |
+| 13146 | 수색 | susaek | deteksi | 5067 |
 | 13147 | 수색대 | susaekdae | — | 21456 |
 | 13148 | 수서 | suseo | — | 13204 |
 | 13149 | 수석 | suseok | — | 2865 |
@@ -13170,8 +13170,8 @@
 | 13157 | 수송 | susong | — | 5993 |
 | 13158 | 수송기 | susonggi | — | 16496 |
 | 13159 | 수송선 | susongseon | — | 25188 |
-| 13160 | 수수 | susu | — | 6776 |
-| 13161 | 수수께끼 | susukkekki | — | 7136 |
+| 13160 | 수수 | susu | sorgum | 6776 |
+| 13161 | 수수께끼 | susukkekki | teka-teki | 7136 |
 | 13162 | 수수료 | susuryo | — | 7018 |
 | 13163 | 수순 | susun | — | 22024 |
 | 13164 | 수술 | susul | — | 1168 |
@@ -13179,7 +13179,7 @@
 | 13166 | 수스 | suseu | — | 14474 |
 | 13167 | 수습 | suseup | — | 5994 |
 | 13168 | 수시 | susi | — | 6454 |
-| 13169 | 수시로 | susiro | — | 8905 |
+| 13169 | 수시로 | susiro | sering | 8905 |
 | 13170 | 수식 | susik | — | 12647 |
 | 13171 | 수식어 | susigeo | — | 16027 |
 | 13172 | 수신 | susin | — | 5518 |
@@ -13195,7 +13195,7 @@
 | 13182 | 수양 | suyang | — | 18433 |
 | 13183 | 수어 | sueo | — | 19145 |
 | 13184 | 수억 | sueok | — | 18670 |
-| 13185 | 수업 | sueop | — | 1283 |
+| 13185 | 수업 | sueop | pelajaran | 1283 |
 | 13186 | 수업료 | sueopryo | — | 26629 |
 | 13187 | 수없이 | sueopsi | — | 11180 |
 | 13188 | 수여 | suyeo | — | 5519 |
@@ -13204,16 +13204,16 @@
 | 13191 | 수연 | suyeon | — | 15356 |
 | 13192 | 수열 | suyeol | — | 23569 |
 | 13193 | 수염 | suyeom | — | 4750 |
-| 13194 | 수영 | suyeong | — | 2975 |
-| 13195 | 수영복 | suyeongbok | — | 8906 |
-| 13196 | 수영장 | suyeongjang | — | 4593 |
+| 13194 | 수영 | suyeong | berenang | 2975 |
+| 13195 | 수영복 | suyeongbok | baju renang | 8906 |
+| 13196 | 수영장 | suyeongjang | kolam renang | 4593 |
 | 13197 | 수온 | suon | — | 17230 |
 | 13198 | 수완 | suwan | — | 18905 |
 | 13199 | 수요 | suyo | — | 2372 |
-| 13200 | 수요일 | suyoil | — | 4830 |
+| 13200 | 수요일 | suyoil | hari rabu | 4830 |
 | 13201 | 수용 | suyong | — | 2866 |
 | 13202 | 수용성 | suyongseong | — | 25924 |
-| 13203 | 수용소 | suyongso | — | 7585 |
+| 13203 | 수용소 | suyongso | kamp | 7585 |
 | 13204 | 수용자 | suyongja | — | 22653 |
 | 13205 | 수용체 | suyongche | — | 18434 |
 | 13206 | 수원 | suwon | — | 1409 |
@@ -13226,13 +13226,13 @@
 | 13213 | 수의 | suui | — | 18435 |
 | 13214 | 수의사 | suuisa | — | 15357 |
 | 13215 | 수이 | sui | — | 22315 |
-| 13216 | 수익 | suik | — | 3362 |
+| 13216 | 수익 | suik | pendapatan | 3362 |
 | 13217 | 수익금 | suikgeum | — | 15137 |
 | 13218 | 수인 | suin | — | 8100 |
 | 13219 | 수일 | suil | — | 22956 |
 | 13220 | 수임 | suim | — | 23869 |
 | 13221 | 수입 | suip | — | 2291 |
-| 13222 | 수자 | suja | — | 5236 |
+| 13222 | 수자 | suja | angka | 5236 |
 | 13223 | 수자원 | sujawon | — | 16990 |
 | 13224 | 수작 | sujak | — | 13403 |
 | 13225 | 수작업 | sujageop | — | 21755 |
@@ -13269,10 +13269,10 @@
 | 13256 | 수축 | suchuk | — | 5995 |
 | 13257 | 수출 | suchul | — | 3251 |
 | 13258 | 수출입 | suchurip | — | 18436 |
-| 13259 | 수치 | suchi | — | 2427 |
+| 13259 | 수치 | suchi | malu | 2427 |
 | 13260 | 수치심 | suchisim | — | 16030 |
 | 13261 | 수칙 | suchik | — | 21457 |
-| 13262 | 수컷 | sukeot | — | 6569 |
+| 13262 | 수컷 | sukeot | jantan | 6569 |
 | 13263 | 수탁 | sutak | — | 21151 |
 | 13264 | 수탈 | sutal | — | 23871 |
 | 13265 | 수탉 | sutak | — | 19736 |
@@ -13287,7 +13287,7 @@
 | 13274 | 수필 | supil | — | 14020 |
 | 13275 | 수하 | suha | — | 19737 |
 | 13276 | 수하물 | suhamul | — | 19441 |
-| 13277 | 수학 | suhak | — | 1821 |
+| 13277 | 수학 | suhak | matematika | 1821 |
 | 13278 | 수학여행 | suhagyeohaeng | — | 15601 |
 | 13279 | 수학자 | suhakja | — | 17473 |
 | 13280 | 수해 | suhae | — | 17231 |
@@ -13304,7 +13304,7 @@
 | 13291 | 수호자 | suhoja | — | 11525 |
 | 13292 | 수호천사 | suhocheonsa | — | 16498 |
 | 13293 | 수화 | suhwa | — | 14675 |
-| 13294 | 수확 | suhwak | — | 6665 |
+| 13294 | 수확 | suhwak | panen | 6665 |
 | 13295 | 수회 | suhoe | — | 22654 |
 | 13296 | 숙 | suk | — | 7713 |
 | 13297 | 숙고 | sukgo | — | 23873 |
@@ -13316,7 +13316,7 @@
 | 13303 | 숙박 | sukbak | — | 10813 |
 | 13304 | 숙부 | sukbu | — | 16991 |
 | 13305 | 숙성 | sukseong | — | 13820 |
-| 13306 | 숙소 | sukso | — | 4910 |
+| 13306 | 숙소 | sukso | akomodasi | 4910 |
 | 13307 | 숙식 | suksik | — | 25925 |
 | 13308 | 숙여 | sugyeo | — | 11693 |
 | 13309 | 숙원 | sugwon | — | 26271 |
@@ -13330,7 +13330,7 @@
 | 13317 | 숙청 | sukcheong | — | 8101 |
 | 13318 | 숙취 | sukchwi | — | 15138 |
 | 13319 | 순 | sun | — | 890 |
-| 13320 | 순간 | sungan | — | 606 |
+| 13320 | 순간 | sungan | saat | 606 |
 | 13321 | 순간순간 | sungansungan | — | 23874 |
 | 13322 | 순결 | sungyeol | — | 12254 |
 | 13323 | 순경 | sungyeong | — | 11181 |
@@ -13349,7 +13349,7 @@
 | 13336 | 순수 | sunsu | — | 2171 |
 | 13337 | 순순히 | sunsunhi | — | 16992 |
 | 13338 | 순식간 | sunsikgan | — | 5996 |
-| 13339 | 순위 | sunwi | — | 1129 |
+| 13339 | 순위 | sunwi | peringkat | 1129 |
 | 13340 | 순응 | suneung | — | 13822 |
 | 13341 | 순이익 | suniik | — | 25560 |
 | 13342 | 순자 | sunja | — | 20276 |
@@ -13385,7 +13385,7 @@
 | 13372 | 술잔 | suljan | — | 17940 |
 | 13373 | 술집 | suljip | — | 3752 |
 | 13374 | 술탄 | sultan | — | 19443 |
-| 13375 | 숨 | sum | — | 817 |
+| 13375 | 숨 | sum | napas | 817 |
 | 13376 | 숨겨 | sumgyeo | — | 8102 |
 | 13377 | 숨겨둔 | sumgyeodun | — | 25929 |
 | 13378 | 숨겨져 | sumgyeojyeo | — | 13606 |
@@ -13405,7 +13405,7 @@
 | 13392 | 숫자 | sutja | — | 1822 |
 | 13393 | 숭 | sung | — | 8240 |
 | 13394 | 숭고 | sunggo | — | 17941 |
-| 13395 | 숭배 | sungbae | — | 7714 |
+| 13395 | 숭배 | sungbae | sembah | 7714 |
 | 13396 | 숭실 | sungsil | — | 20277 |
 | 13397 | 숭실대 | sungsildae | — | 17474 |
 | 13398 | 숯 | sut | — | 17942 |
@@ -13416,7 +13416,7 @@
 | 13403 | 쉐이크 | sweikeu | — | 17232 |
 | 13404 | 쉐프 | swepeu | — | 18672 |
 | 13405 | 쉘 | swel | — | 10656 |
-| 13406 | 쉬 | swi | — | 562 |
+| 13406 | 쉬 | swi | pipis | 562 |
 | 13407 | 쉬셔야 | swisyeoya | — | 26884 |
 | 13408 | 쉬엄쉬엄 | swieomswieom | — | 25930 |
 | 13409 | 쉬우 | swiu | — | 24520 |
@@ -13446,7 +13446,7 @@
 | 13433 | 슈즈 | syujeu | — | 18186 |
 | 13434 | 슈타인 | syutain | — | 16502 |
 | 13435 | 슈터 | syuteo | — | 25190 |
-| 13436 | 슈트 | syuteu | — | 6887 |
+| 13436 | 슈트 | syuteu | setelan | 6887 |
 | 13437 | 슈팅 | syuting | — | 7848 |
 | 13438 | 슈퍼 | syupeo | — | 2172 |
 | 13439 | 슈퍼마켓 | syupeomaket | — | 13206 |
@@ -13493,7 +13493,7 @@
 | 13480 | 스리 | seuri | — | 4147 |
 | 13481 | 스리랑카 | seurirangka | — | 13406 |
 | 13482 | 스릴 | seuril | — | 11885 |
-| 13483 | 스릴러 | seurilreo | — | 8509 |
+| 13483 | 스릴러 | seurilreo | mencekam | 8509 |
 | 13484 | 스마 | seuma | — | 14878 |
 | 13485 | 스마일 | seumail | — | 10496 |
 | 13486 | 스마트 | seumateu | — | 2813 |
@@ -13507,7 +13507,7 @@
 | 13494 | 스몰 | seumol | — | 11886 |
 | 13495 | 스무 | seumu | — | 8381 |
 | 13496 | 스무디 | seumudi | — | 17943 |
-| 13497 | 스물 | seumul | — | 9312 |
+| 13497 | 스물 | seumul | dua puluh | 9312 |
 | 13498 | 스미 | seumi | — | 10497 |
 | 13499 | 스미스 | seumiseu | — | 5237 |
 | 13500 | 스바루 | seubaru | — | 15602 |
@@ -13520,11 +13520,11 @@
 | 13507 | 스완 | seuwan | — | 13609 |
 | 13508 | 스완지 | seuwanji | — | 24195 |
 | 13509 | 스왑 | seuwap | — | 23279 |
-| 13510 | 스웨덴 | seuweden | — | 4832 |
+| 13510 | 스웨덴 | seuweden | swedia | 4832 |
 | 13511 | 스웨터 | seuweteo | — | 16505 |
 | 13512 | 스웨트 | seuweteu | — | 24196 |
-| 13513 | 스위스 | seuwiseu | — | 4006 |
-| 13514 | 스위치 | seuwichi | — | 4979 |
+| 13513 | 스위스 | seuwiseu | swiss | 4006 |
+| 13514 | 스위치 | seuwichi | sakelar | 4979 |
 | 13515 | 스위트 | seuwiteu | — | 6172 |
 | 13516 | 스위프트 | seuwipeuteu | — | 14879 |
 | 13517 | 스윗 | seuwit | — | 15603 |
@@ -13548,22 +13548,22 @@
 | 13535 | 스캇 | seukat | — | 16257 |
 | 13536 | 스캐너 | seukaeneo | — | 14477 |
 | 13537 | 스캔 | seukaen | — | 4752 |
-| 13538 | 스캔들 | seukaendeul | — | 7716 |
-| 13539 | 스커트 | seukeoteu | — | 9461 |
+| 13538 | 스캔들 | seukaendeul | skandal | 7716 |
+| 13539 | 스커트 | seukeoteu | rok | 9461 |
 | 13540 | 스컬 | seukeol | — | 17713 |
 | 13541 | 스케이트 | seukeiteu | — | 11014 |
 | 13542 | 스케이트보드 | seukeiteubodeu | — | 25564 |
 | 13543 | 스케이팅 | seukeiting | — | 10498 |
 | 13544 | 스케이프 | seukeipeu | — | 22322 |
 | 13545 | 스케일 | seukeil | — | 9034 |
-| 13546 | 스케줄 | seukejul | — | 4833 |
-| 13547 | 스케치 | seukechi | — | 7991 |
+| 13546 | 스케줄 | seukejul | jadwal | 4833 |
+| 13547 | 스케치 | seukechi | sketsa | 7991 |
 | 13548 | 스케치북 | seukechibuk | — | 17234 |
 | 13549 | 스켈레톤 | seukelreton | — | 23878 |
 | 13550 | 스코 | seuko | — | 11182 |
-| 13551 | 스코어 | seukoeo | — | 4424 |
+| 13551 | 스코어 | seukoeo | partitur | 4424 |
 | 13552 | 스코트 | seukoteu | — | 24521 |
-| 13553 | 스코틀랜드 | seukoteulraendeu | — | 8908 |
+| 13553 | 스코틀랜드 | seukoteulraendeu | skotlandia | 8908 |
 | 13554 | 스코티 | seukoti | — | 19151 |
 | 13555 | 스코프 | seukopeu | — | 14882 |
 | 13556 | 스콘 | seukon | — | 20562 |
@@ -13578,7 +13578,7 @@
 | 13565 | 스크램블 | seukeuraembeul | — | 25193 |
 | 13566 | 스크랩 | seukeuraep | — | 18439 |
 | 13567 | 스크롤 | seukeurol | — | 13010 |
-| 13568 | 스크린 | seukeurin | — | 3425 |
+| 13568 | 스크린 | seukeurin | layar | 3425 |
 | 13569 | 스크립트 | seukeuripteu | — | 7586 |
 | 13570 | 스키 | seuki | — | 3101 |
 | 13571 | 스키너 | seukineo | — | 26277 |
@@ -13587,7 +13587,7 @@
 | 13574 | 스킨 | seukin | — | 4670 |
 | 13575 | 스킬 | seukil | — | 4148 |
 | 13576 | 스킵 | seukip | — | 14883 |
-| 13577 | 스타 | seuta | — | 624 |
+| 13577 | 스타 | seuta | bintang | 624 |
 | 13578 | 스타더스트 | seutadeoseuteu | — | 18907 |
 | 13579 | 스타드 | seutadeu | — | 15604 |
 | 13580 | 스타디움 | seutadium | — | 8778 |
@@ -13615,7 +13615,7 @@
 | 13602 | 스탠 | seutaen | — | 9462 |
 | 13603 | 스탠다드 | seutaendadeu | — | 15606 |
 | 13604 | 스탠더드 | seutaendeodeu | — | 24522 |
-| 13605 | 스탠드 | seutaendeu | — | 6357 |
+| 13605 | 스탠드 | seutaendeu | berdiri | 6357 |
 | 13606 | 스탠딩 | seutaending | — | 17944 |
 | 13607 | 스탠리 | seutaenri | — | 11015 |
 | 13608 | 스탠스 | seutaenseu | — | 19445 |
@@ -13664,12 +13664,12 @@
 | 13651 | 스톱 | seutop | — | 11183 |
 | 13652 | 스투 | seutu | — | 14022 |
 | 13653 | 스튜 | seutyu | — | 12086 |
-| 13654 | 스튜디오 | seutyudio | — | 2729 |
+| 13654 | 스튜디오 | seutyudio | apartemen studio | 2729 |
 | 13655 | 스튜어트 | seutyueoteu | — | 8649 |
 | 13656 | 스트라이커 | seuteuraikeo | — | 14678 |
 | 13657 | 스트라이크 | seuteuraikeu | — | 11696 |
 | 13658 | 스트라이프 | seuteuraipeu | — | 21154 |
-| 13659 | 스트레스 | seuteureseu | — | 2009 |
+| 13659 | 스트레스 | seuteureseu | stres | 2009 |
 | 13660 | 스트레이트 | seuteureiteu | — | 14023 |
 | 13661 | 스트레인지 | seuteureinji | — | 19447 |
 | 13662 | 스트레칭 | seuteureching | — | 11017 |
@@ -13679,7 +13679,7 @@
 | 13666 | 스트리 | seuteuri | — | 19152 |
 | 13667 | 스트리밍 | seuteuriming | — | 6358 |
 | 13668 | 스트리트 | seuteuriteu | — | 7139 |
-| 13669 | 스트림 | seuteurim | — | 9465 |
+| 13669 | 스트림 | seuteurim | anak sungai | 9465 |
 | 13670 | 스트립 | seuteurip | — | 10815 |
 | 13671 | 스트릿 | seuteurit | — | 17236 |
 | 13672 | 스트링 | seuteuring | — | 17945 |
@@ -13701,7 +13701,7 @@
 | 13688 | 스파 | seupa | — | 6778 |
 | 13689 | 스파게티 | seupageti | — | 12441 |
 | 13690 | 스파르타 | seupareuta | — | 21464 |
-| 13691 | 스파이 | seupai | — | 4911 |
+| 13691 | 스파이 | seupai | mata-mata | 4911 |
 | 13692 | 스파이더 | seupaideo | — | 12828 |
 | 13693 | 스파이더맨 | seupaideomaen | — | 10055 |
 | 13694 | 스파이크 | seupaikeu | — | 15822 |
@@ -13715,21 +13715,21 @@
 | 13702 | 스페 | seupe | — | 11186 |
 | 13703 | 스페셜 | seupesyeol | — | 2131 |
 | 13704 | 스페이스 | seupeiseu | — | 4276 |
-| 13705 | 스페인 | seupein | — | 2917 |
+| 13705 | 스페인 | seupein | spanyol | 2917 |
 | 13706 | 스페인어 | seupeineo | — | 5238 |
-| 13707 | 스펙 | seupek | — | 6889 |
+| 13707 | 스펙 | seupek | spesifikasi | 6889 |
 | 13708 | 스펙트럼 | seupekteureom | — | 8104 |
 | 13709 | 스펜서 | seupenseo | — | 10358 |
 | 13710 | 스펠 | seupel | — | 26634 |
 | 13711 | 스포일러 | seupoilreo | — | 16507 |
-| 13712 | 스포츠 | seupocheu | — | 542 |
+| 13712 | 스포츠 | seupocheu | olahraga | 542 |
 | 13713 | 스포츠서울 | seupocheuseoul | — | 24524 |
 | 13714 | 스포츠조선 | seupocheujoseon | — | 20564 |
 | 13715 | 스포츠카 | seupocheuka | — | 14886 |
 | 13716 | 스포츠토토 | seupocheutoto | — | 7589 |
 | 13717 | 스포트 | seupoteu | — | 19154 |
 | 13718 | 스포트라이트 | seupoteuraiteu | — | 22324 |
-| 13719 | 스폰서 | seuponseo | — | 8105 |
+| 13719 | 스폰서 | seuponseo | sponsor | 8105 |
 | 13720 | 스폰지 | seuponji | — | 14887 |
 | 13721 | 스푼 | seupun | — | 12258 |
 | 13722 | 스프 | seupeu | — | 6570 |
@@ -13749,7 +13749,7 @@
 | 13736 | 슨 | seun | — | 4753 |
 | 13737 | 슬 | seul | — | 2292 |
 | 13738 | 슬그머니 | seulgeumeoni | — | 26635 |
-| 13739 | 슬기 | seulgi | — | 9898 |
+| 13739 | 슬기 | seulgi | kebijaksanaan | 9898 |
 | 13740 | 슬라이더 | seulraideo | — | 20566 |
 | 13741 | 슬라이드 | seulraideu | — | 12259 |
 | 13742 | 슬라이딩 | seulraiding | — | 20567 |
@@ -13759,7 +13759,7 @@
 | 13746 | 슬러 | seulreo | — | 16260 |
 | 13747 | 슬럼프 | seulreompeu | — | 13408 |
 | 13748 | 슬로 | seulro | — | 11887 |
-| 13749 | 슬로건 | seulrogeon | — | 5820 |
+| 13749 | 슬로건 | seulrogeon | slogan | 5820 |
 | 13750 | 슬로바키아 | seulrobakia | — | 20568 |
 | 13751 | 슬로베니아 | seulrobenia | — | 18675 |
 | 13752 | 슬로우 | seulrou | — | 16996 |
@@ -13806,10 +13806,10 @@
 | 13793 | 승계 | seunggye | — | 9187 |
 | 13794 | 승급 | seunggeup | — | 20569 |
 | 13795 | 승기 | seunggi | — | 20853 |
-| 13796 | 승낙 | seungnak | — | 8651 |
+| 13796 | 승낙 | seungnak | persetujuan | 8651 |
 | 13797 | 승려 | seungryeo | — | 12443 |
 | 13798 | 승률 | seungryul | — | 11528 |
-| 13799 | 승리 | seungri | — | 1351 |
+| 13799 | 승리 | seungri | kemenangan | 1351 |
 | 13800 | 승리자 | seungrija | — | 21465 |
 | 13801 | 승마 | seungma | — | 10359 |
 | 13802 | 승무 | seungmu | — | 11889 |
@@ -13823,7 +13823,7 @@
 | 13810 | 승소 | seungso | — | 10360 |
 | 13811 | 승승장구 | seungseungjanggu | — | 17478 |
 | 13812 | 승용차 | seungyongcha | — | 9036 |
-| 13813 | 승인 | seungin | — | 1898 |
+| 13813 | 승인 | seungin | sanksi | 1898 |
 | 13814 | 승자 | seungja | — | 6890 |
 | 13815 | 승전 | seungjeon | — | 21466 |
 | 13816 | 승점 | seungjeom | — | 11188 |
@@ -13845,11 +13845,11 @@
 | 13832 | 시계 | sigye | — | 2477 |
 | 13833 | 시계탑 | sigyetap | — | 22962 |
 | 13834 | 시골 | sigol | — | 4754 |
-| 13835 | 시공 | sigong | — | 6000 |
+| 13835 | 시공 | sigong | ruang waktu | 6000 |
 | 13836 | 시공간 | sigonggan | — | 10361 |
 | 13837 | 시공사 | sigongsa | — | 23282 |
 | 13838 | 시구 | sigu | — | 11366 |
-| 13839 | 시국 | siguk | — | 8241 |
+| 13839 | 시국 | siguk | negara kota | 8241 |
 | 13840 | 시군 | sigun | — | 14888 |
 | 13841 | 시궁창 | sigungchang | — | 24877 |
 | 13842 | 시그 | sigeu | — | 9899 |
@@ -13857,7 +13857,7 @@
 | 13844 | 시그마 | sigeuma | — | 20854 |
 | 13845 | 시금치 | sigeumchi | — | 19448 |
 | 13846 | 시급 | sigeup | — | 6455 |
-| 13847 | 시기 | sigi | — | 993 |
+| 13847 | 시기 | sigi | musim | 993 |
 | 13848 | 시끄러 | sikkeureo | — | 20855 |
 | 13849 | 시끄러운 | sikkeureoun | — | 10819 |
 | 13850 | 시끄러워 | sikkeureowo | — | 13826 |
@@ -13876,7 +13876,7 @@
 | 13863 | 시늉 | sinyung | — | 21467 |
 | 13864 | 시는 | sineun | — | 21468 |
 | 13865 | 시니어 | sinieo | — | 10362 |
-| 13866 | 시다 | sida | — | 9467 |
+| 13866 | 시다 | sida | asam | 9467 |
 | 13867 | 시달렸 | sidalryeot | — | 15823 |
 | 13868 | 시당 | sidang | — | 9764 |
 | 13869 | 시대 | sidae | — | 466 |
@@ -13898,7 +13898,7 @@
 | 13885 | 시르 | sireu | — | 17947 |
 | 13886 | 시름 | sireum | — | 24879 |
 | 13887 | 시리 | siri | — | 9900 |
-| 13888 | 시리아 | siria | — | 5422 |
+| 13888 | 시리아 | siria | suriah | 5422 |
 | 13889 | 시리얼 | sirieol | — | 10499 |
 | 13890 | 시리우스 | siriuseu | — | 18442 |
 | 13891 | 시리즈 | sirijeu | — | 1099 |
@@ -13906,7 +13906,7 @@
 | 13893 | 시립 | sirip | — | 6079 |
 | 13894 | 시마 | sima | — | 7021 |
 | 13895 | 시메 | sime | — | 24198 |
-| 13896 | 시멘트 | simenteu | — | 7344 |
+| 13896 | 시멘트 | simenteu | semen | 7344 |
 | 13897 | 시모 | simo | — | 18910 |
 | 13898 | 시몬 | simon | — | 13411 |
 | 13899 | 시몬스 | simonseu | — | 20572 |
@@ -13917,8 +13917,8 @@
 | 13904 | 시뮬레이터 | simyulreiteo | — | 21157 |
 | 13905 | 시미 | simi | — | 20283 |
 | 13906 | 시미즈 | simijeu | — | 21758 |
-| 13907 | 시민 | simin | — | 891 |
-| 13908 | 시바 | siba | — | 6252 |
+| 13907 | 시민 | simin | warga kota | 891 |
+| 13908 | 시바 | siba | siwa | 6252 |
 | 13909 | 시발 | sibal | — | 8107 |
 | 13910 | 시발점 | sibaljeom | — | 19449 |
 | 13911 | 시방 | sibang | — | 15607 |
@@ -13936,7 +13936,7 @@
 | 13923 | 시상 | sisang | — | 6457 |
 | 13924 | 시상식 | sisangsik | — | 2918 |
 | 13925 | 시선 | siseon | — | 2293 |
-| 13926 | 시설 | siseol | — | 732 |
+| 13926 | 시설 | siseol | fasilitas | 732 |
 | 13927 | 시설물 | siseolmul | — | 14025 |
 | 13928 | 시세 | sise | — | 7992 |
 | 13929 | 시소 | siso | — | 21759 |
@@ -13977,7 +13977,7 @@
 | 13964 | 시인이었다 | siinieotda | — | 26885 |
 | 13965 | 시일 | siil | — | 11190 |
 | 13966 | 시자 | sija | — | 26283 |
-| 13967 | 시작 | sijak | — | 130 |
+| 13967 | 시작 | sijak | mulai | 130 |
 | 13968 | 시작점 | sijakjeom | — | 15144 |
 | 13969 | 시장 | sijang | — | 680 |
 | 13970 | 시저 | sijeo | — | 13208 |
@@ -14003,12 +14003,12 @@
 | 13990 | 시책 | sichaek | — | 22329 |
 | 13991 | 시청 | sicheong | — | 1284 |
 | 13992 | 시청각 | sicheonggak | — | 22330 |
-| 13993 | 시청자 | sicheongja | — | 4426 |
+| 13993 | 시청자 | sicheongja | pemirsa | 4426 |
 | 13994 | 시체 | siche | — | 3364 |
 | 13995 | 시초 | sicho | — | 14889 |
 | 13996 | 시추 | sichu | — | 19743 |
 | 13997 | 시카 | sika | — | 16510 |
-| 13998 | 시카고 | sikago | — | 3253 |
+| 13998 | 시카고 | sikago | chicago | 3253 |
 | 13999 | 시커먼 | sikeomeon | — | 23881 |
 | 14000 | 시켜 | sikyeo | — | 798 |
 | 14001 | 시켜서 | sikyeoseo | — | 6173 |
@@ -14031,7 +14031,7 @@
 | 14018 | 시터 | siteo | — | 13615 |
 | 14019 | 시트 | siteu | — | 5239 |
 | 14020 | 시트콤 | siteukom | — | 17481 |
-| 14021 | 시티 | siti | — | 1638 |
+| 14021 | 시티 | siti | kota | 1638 |
 | 14022 | 시티즌 | sitijeun | — | 18194 |
 | 14023 | 시파 | sipa | — | 18676 |
 | 14024 | 시판 | sipan | — | 11020 |
@@ -14054,7 +14054,7 @@
 | 14041 | 시효 | sihyo | — | 15361 |
 | 14042 | 시흥 | siheung | — | 6779 |
 | 14043 | 시흥시 | siheungsi | — | 10657 |
-| 14044 | 식 | sik | — | 563 |
+| 14044 | 식 | sik | ruas | 563 |
 | 14045 | 식감 | sikgam | — | 16514 |
 | 14046 | 식구 | sikgu | — | 6571 |
 | 14047 | 식기 | sikgi | — | 14680 |
@@ -14064,12 +14064,12 @@
 | 14051 | 식도 | sikdo | — | 15362 |
 | 14052 | 식량 | sikryang | — | 3869 |
 | 14053 | 식료품 | sikryopum | — | 12089 |
-| 14054 | 식물 | sikmul | — | 2374 |
+| 14054 | 식물 | sikmul | tumbuhan | 2374 |
 | 14055 | 식물원 | sikmurwon | — | 15363 |
 | 14056 | 식물학 | sikmulhak | — | 21159 |
 | 14057 | 식민 | sikmin | — | 11891 |
-| 14058 | 식민지 | sikminji | — | 6459 |
-| 14059 | 식별 | sikbyeol | — | 6255 |
+| 14058 | 식민지 | sikminji | koloni | 6459 |
+| 14059 | 식별 | sikbyeol | identifikasi | 6255 |
 | 14060 | 식별자 | sikbyeolja | — | 21160 |
 | 14061 | 식보 | sikbo | — | 23882 |
 | 14062 | 식비 | sikbi | — | 20285 |
@@ -14080,7 +14080,7 @@
 | 14067 | 식생활 | siksaenghwal | — | 21760 |
 | 14068 | 식성 | sikseong | — | 23576 |
 | 14069 | 식수 | siksu | — | 15824 |
-| 14070 | 식스 | sikseu | — | 6669 |
+| 14070 | 식스 | sikseu | enam | 6669 |
 | 14071 | 식신 | siksin | — | 25199 |
 | 14072 | 식욕 | sigyok | — | 10363 |
 | 14073 | 식용 | sigyong | — | 12446 |
@@ -14091,7 +14091,7 @@
 | 14078 | 식중독 | sikjungdok | — | 20286 |
 | 14079 | 식초 | sikcho | — | 15145 |
 | 14080 | 식탁 | siktak | — | 6670 |
-| 14081 | 식품 | sikpum | — | 2205 |
+| 14081 | 식품 | sikpum | bahan makanan | 2205 |
 | 14082 | 식혀 | sikhyeo | — | 25570 |
 | 14083 | 식회 | sikhoe | — | 23577 |
 | 14084 | 식후 | sikhu | — | 22656 |
@@ -14100,7 +14100,7 @@
 | 14087 | 신가 | singa | — | 7718 |
 | 14088 | 신간 | singan | — | 14891 |
 | 14089 | 신갈 | singal | — | 26638 |
-| 14090 | 신경 | singyeong | — | 994 |
+| 14090 | 신경 | singyeong | saraf | 994 |
 | 14091 | 신경망 | singyeongmang | — | 19451 |
 | 14092 | 신경외과 | singyeongoegwa | — | 18446 |
 | 14093 | 신경전 | singyeongjeon | — | 25571 |
@@ -14116,7 +14116,7 @@
 | 14103 | 신나 | sinna | — | 3932 |
 | 14104 | 신난다 | sinnanda | — | 16745 |
 | 14105 | 신났 | sinnat | — | 20575 |
-| 14106 | 신년 | sinnyeon | — | 9469 |
+| 14106 | 신년 | sinnyeon | tahun baru | 9469 |
 | 14107 | 신념 | sinnyeom | — | 4755 |
 | 14108 | 신다 | sinda | — | 4428 |
 | 14109 | 신다구요 | sindaguyo | — | 23284 |
@@ -14124,8 +14124,8 @@
 | 14111 | 신당동 | sindangdong | — | 24526 |
 | 14112 | 신대 | sindae | — | 9765 |
 | 14113 | 신데 | sinde | — | 10820 |
-| 14114 | 신데렐라 | sinderelra | — | 8910 |
-| 14115 | 신도 | sindo | — | 6893 |
+| 14114 | 신데렐라 | sinderelra | cinderella | 8910 |
+| 14115 | 신도 | sindo | shinto | 6893 |
 | 14116 | 신도림 | sindorim | — | 24880 |
 | 14117 | 신동 | sindong | — | 13209 |
 | 14118 | 신동아 | sindonga | — | 23285 |
@@ -14137,7 +14137,7 @@
 | 14124 | 신랄 | sinral | — | 23884 |
 | 14125 | 신랑 | sinrang | — | 7142 |
 | 14126 | 신령 | sinryeong | — | 15146 |
-| 14127 | 신뢰 | sinroe | — | 2010 |
+| 14127 | 신뢰 | sinroe | kepercayaan | 2010 |
 | 14128 | 신뢰도 | sinroedo | — | 17242 |
 | 14129 | 신림 | sinrim | — | 15825 |
 | 14130 | 신림동 | sinrimdong | — | 22332 |
@@ -14146,16 +14146,16 @@
 | 14133 | 신문 | sinmun | — | 1285 |
 | 14134 | 신문사 | sinmunsa | — | 8782 |
 | 14135 | 신민 | sinmin | — | 21761 |
-| 14136 | 신발 | sinbal | — | 2294 |
+| 14136 | 신발 | sinbal | sepatu | 2294 |
 | 14137 | 신변 | sinbyeon | — | 14027 |
 | 14138 | 신병 | sinbyeong | — | 12447 |
 | 14139 | 신보 | sinbo | — | 16515 |
 | 14140 | 신봉 | sinbong | — | 22657 |
 | 14141 | 신부 | sinbu | — | 2089 |
 | 14142 | 신부전 | sinbujeon | — | 22333 |
-| 14143 | 신분 | sinbun | — | 2867 |
-| 14144 | 신분증 | sinbunjeung | — | 7346 |
-| 14145 | 신비 | sinbi | — | 3254 |
+| 14143 | 신분 | sinbun | keadaan | 2867 |
+| 14144 | 신분증 | sinbunjeung | kartu identitas | 7346 |
+| 14145 | 신비 | sinbi | misteri | 3254 |
 | 14146 | 신비주의 | sinbijuui | — | 24203 |
 | 14147 | 신빙 | sinbing | — | 14892 |
 | 14148 | 신사 | sinsa | — | 3365 |
@@ -14169,7 +14169,7 @@
 | 14156 | 신성 | sinseong | — | 4009 |
 | 14157 | 신성일 | sinseongil | — | 23286 |
 | 14158 | 신세 | sinse | — | 6175 |
-| 14159 | 신세계 | sinsegye | — | 5821 |
+| 14159 | 신세계 | sinsegye | dunia baru | 5821 |
 | 14160 | 신세계백화점 | sinsegyebaekhwajeom | — | 24204 |
 | 14161 | 신속 | sinsok | — | 3870 |
 | 14162 | 신속히 | sinsokhi | — | 16746 |
@@ -14190,22 +14190,22 @@
 | 14177 | 신어 | sineo | — | 23886 |
 | 14178 | 신영 | sinyeong | — | 20576 |
 | 14179 | 신예 | sinye | — | 16999 |
-| 14180 | 신용 | sinyong | — | 2132 |
+| 14180 | 신용 | sinyong | kredit | 2132 |
 | 14181 | 신용카드 | sinyongkadeu | — | 9901 |
 | 14182 | 신우 | sinu | — | 20858 |
 | 14183 | 신원 | sinwon | — | 5719 |
-| 14184 | 신음 | sineum | — | 8108 |
+| 14184 | 신음 | sineum | mendesah | 8108 |
 | 14185 | 신의 | sinui | — | 14029 |
 | 14186 | 신이 | sini | — | 24527 |
 | 14187 | 신이시여 | sinisiyeo | — | 26886 |
 | 14188 | 신이치 | sinichi | — | 19157 |
 | 14189 | 신인 | sinin | — | 4082 |
 | 14190 | 신인왕 | sininwang | — | 24881 |
-| 14191 | 신임 | sinim | — | 5523 |
-| 14192 | 신입 | sinip | — | 3255 |
+| 14191 | 신임 | sinim | kepercayaan | 5523 |
+| 14192 | 신입 | sinip | anak baru | 3255 |
 | 14193 | 신자 | sinja | — | 4981 |
 | 14194 | 신작 | sinjak | — | 6001 |
-| 14195 | 신장 | sinjang | — | 2814 |
+| 14195 | 신장 | sinjang | ginjal | 2814 |
 | 14196 | 신재 | sinjae | — | 22026 |
 | 14197 | 신전 | sinjeon | — | 10658 |
 | 14198 | 신정 | sinjeong | — | 14030 |
@@ -14224,7 +14224,7 @@
 | 14211 | 신창 | sinchang | — | 17485 |
 | 14212 | 신천 | sincheon | — | 15364 |
 | 14213 | 신천지 | sincheonji | — | 6780 |
-| 14214 | 신청 | sincheong | — | 1070 |
+| 14214 | 신청 | sincheong | pendaftaran | 1070 |
 | 14215 | 신청서 | sincheongseo | — | 5240 |
 | 14216 | 신청자 | sincheongja | — | 19452 |
 | 14217 | 신체 | sinche | — | 2337 |
@@ -14247,11 +14247,11 @@
 | 14234 | 신호 | sinho | — | 1534 |
 | 14235 | 신호등 | sinhodeung | — | 19158 |
 | 14236 | 신호탄 | sinhotan | — | 21763 |
-| 14237 | 신혼 | sinhon | — | 4913 |
+| 14237 | 신혼 | sinhon | bulan madu | 4913 |
 | 14238 | 신화 | sinhwa | — | 1967 |
 | 14239 | 신흥 | sinheung | — | 9317 |
 | 14240 | 싣 | sit | — | 5720 |
-| 14241 | 실 | sil | — | 266 |
+| 14241 | 실 | sil | benang | 266 |
 | 14242 | 실감 | silgam | — | 7593 |
 | 14243 | 실격 | silgyeok | — | 16263 |
 | 14244 | 실과 | silgwa | — | 15608 |
@@ -14278,7 +14278,7 @@
 | 14265 | 실릴 | silril | — | 21163 |
 | 14266 | 실링 | silring | — | 16748 |
 | 14267 | 실마리 | silmari | — | 17487 |
-| 14268 | 실망 | silmang | — | 2868 |
+| 14268 | 실망 | silmang | kekecewaan | 2868 |
 | 14269 | 실망감 | silmanggam | — | 20859 |
 | 14270 | 실명 | silmyeong | — | 6460 |
 | 14271 | 실무 | silmu | — | 8109 |
@@ -14300,7 +14300,7 @@
 | 14287 | 실시간 | silsigan | — | 1899 |
 | 14288 | 실신 | silsin | — | 19746 |
 | 14289 | 실어 | sireo | — | 22660 |
-| 14290 | 실업 | sireop | — | 4914 |
+| 14290 | 실업 | sireop | pengangguran | 4914 |
 | 14291 | 실업자 | sireopja | — | 17488 |
 | 14292 | 실연 | siryeon | — | 18447 |
 | 14293 | 실외 | siroe | — | 18448 |
@@ -14322,10 +14322,10 @@
 | 14309 | 실증 | siljeung | — | 9767 |
 | 14310 | 실지 | silji | — | 11194 |
 | 14311 | 실직 | siljik | — | 17950 |
-| 14312 | 실질 | siljil | — | 3636 |
+| 14312 | 실질 | siljil | zat | 3636 |
 | 14313 | 실책 | silchaek | — | 16265 |
 | 14314 | 실천 | silcheon | — | 3496 |
-| 14315 | 실체 | silche | — | 5614 |
+| 14315 | 실체 | silche | zat | 5614 |
 | 14316 | 실추 | silchu | — | 22964 |
 | 14317 | 실컷 | silkeot | — | 8911 |
 | 14318 | 실크 | silkeu | — | 9041 |
@@ -14334,7 +14334,7 @@
 | 14321 | 실패 | silpae | — | 1100 |
 | 14322 | 실행 | silhaeng | — | 1931 |
 | 14323 | 실험 | silheom | — | 1101 |
-| 14324 | 실험실 | silheomsil | — | 6256 |
+| 14324 | 실험실 | silheomsil | laboratorium | 6256 |
 | 14325 | 실현 | silhyeon | — | 3559 |
 | 14326 | 실형 | silhyeong | — | 17715 |
 | 14327 | 실화 | silhwa | — | 7348 |
@@ -14350,10 +14350,10 @@
 | 14337 | 심도 | simdo | — | 17951 |
 | 14338 | 심란 | simran | — | 17489 |
 | 14339 | 심령 | simryeong | — | 15827 |
-| 14340 | 심리 | simri | — | 2919 |
+| 14340 | 심리 | simri | psikologi | 2919 |
 | 14341 | 심리전 | simrijeon | — | 23288 |
 | 14342 | 심리치료 | simrichiryo | — | 21469 |
-| 14343 | 심리학 | simrihak | — | 5722 |
+| 14343 | 심리학 | simrihak | psikologi | 5722 |
 | 14344 | 심리학자 | simrihakja | — | 12261 |
 | 14345 | 심문 | simmun | — | 8652 |
 | 14346 | 심미 | simmi | — | 22661 |
@@ -14375,7 +14375,7 @@
 | 14362 | 심신 | simsin | — | 9042 |
 | 14363 | 심실 | simsil | — | 25938 |
 | 14364 | 심심 | simsim | — | 6671 |
-| 14365 | 심야 | simya | — | 9319 |
+| 14365 | 심야 | simya | tengah malam | 9319 |
 | 14366 | 심연 | simyeon | — | 18197 |
 | 14367 | 심오 | simo | — | 15828 |
 | 14368 | 심의 | simui | — | 5425 |
@@ -14387,7 +14387,7 @@
 | 14374 | 심정지 | simjeongji | — | 18449 |
 | 14375 | 심즈 | simjeu | — | 25202 |
 | 14376 | 심지 | simji | — | 19160 |
-| 14377 | 심지어 | simjieo | — | 1569 |
+| 14377 | 심지어 | simjieo | bahkan | 1569 |
 | 14378 | 심천 | simcheon | — | 19993 |
 | 14379 | 심취 | simchwi | — | 18913 |
 | 14380 | 심층 | simcheung | — | 16038 |
@@ -14407,15 +14407,15 @@
 | 14394 | 심호흡 | simhoheup | — | 17952 |
 | 14395 | 심화 | simhwa | — | 8653 |
 | 14396 | 심히 | simhi | — | 15367 |
-| 14397 | 십 | sip | — | 407 |
+| 14397 | 십 | sip | sepuluh | 407 |
 | 14398 | 십계명 | sipgyemyeong | — | 22966 |
 | 14399 | 십니다 | sipnida | — | 2242 |
 | 14400 | 십자 | sipja | — | 19161 |
-| 14401 | 십자가 | sipjaga | — | 5336 |
+| 14401 | 십자가 | sipjaga | salib | 5336 |
 | 14402 | 십자군 | sipjagun | — | 15829 |
 | 14403 | 싯 | sit | — | 14032 |
 | 14404 | 싱 | sing | — | 2134 |
-| 14405 | 싱가포르 | singgaporeu | — | 3427 |
+| 14405 | 싱가포르 | singgaporeu | singapura | 3427 |
 | 14406 | 싱글 | singgeul | — | 2431 |
 | 14407 | 싱글즈 | singgeuljeu | — | 24530 |
 | 14408 | 싱싱 | singsing | — | 15150 |
@@ -14449,7 +14449,7 @@
 | 14436 | 싸인 | ssain | — | 8912 |
 | 14437 | 싹 | ssak | — | 5159 |
 | 14438 | 싹쓸이 | ssaksseuri | — | 24882 |
-| 14439 | 싼 | ssan | — | 4012 |
+| 14439 | 싼 | ssan | murah | 4012 |
 | 14440 | 쌀 | ssal | — | 2478 |
 | 14441 | 쌀국수 | ssalguksu | — | 19994 |
 | 14442 | 쌀밥 | ssalbap | — | 26286 |
@@ -14457,7 +14457,7 @@
 | 14444 | 쌌 | ssat | — | 20577 |
 | 14445 | 쌍 | ssang | — | 2732 |
 | 14446 | 쌍꺼풀 | ssangkkeopul | — | 26287 |
-| 14447 | 쌍둥이 | ssangdungi | — | 3560 |
+| 14447 | 쌍둥이 | ssangdungi | kembar | 3560 |
 | 14448 | 쌍방 | ssangbang | — | 12262 |
 | 14449 | 쌍용 | ssangyong | — | 10822 |
 | 14450 | 쌓 | ssa | — | 2586 |
@@ -14528,11 +14528,11 @@
 | 14515 | 쓰러지 | sseureoji | — | 7349 |
 | 14516 | 쓰러진 | sseureojin | — | 12450 |
 | 14517 | 쓰러질 | sseureojil | — | 17953 |
-| 14518 | 쓰레기 | sseuregi | — | 1867 |
+| 14518 | 쓰레기 | sseuregi | sampah | 1867 |
 | 14519 | 쓰레기장 | sseuregijang | — | 25573 |
 | 14520 | 쓰레기통 | sseuregitong | — | 9904 |
 | 14521 | 쓰려 | sseuryeo | — | 26642 |
-| 14522 | 쓰리 | sseuri | — | 6572 |
+| 14522 | 쓰리 | sseuri | tiga | 6572 |
 | 14523 | 쓰여 | sseuyeo | — | 7350 |
 | 14524 | 쓰여진 | sseuyeojin | — | 15369 |
 | 14525 | 쓰였 | sseuyeot | — | 8913 |
@@ -14570,7 +14570,7 @@
 | 14557 | 씨방 | ssibang | — | 18198 |
 | 14558 | 씨스타 | ssiseuta | — | 19163 |
 | 14559 | 씨알 | ssial | — | 14897 |
-| 14560 | 씨앗 | ssiat | — | 6896 |
+| 14560 | 씨앗 | ssiat | biji | 6896 |
 | 14561 | 씨엔블루 | ssienbeulru | — | 23892 |
 | 14562 | 씨티 | ssiti | — | 13015 |
 | 14563 | 씨팔 | ssipal | — | 24884 |
@@ -14589,11 +14589,11 @@
 | 14576 | 아가씨 | agassi | — | 1570 |
 | 14577 | 아고라 | agora | — | 25940 |
 | 14578 | 아구 | agu | — | 21474 |
-| 14579 | 아군 | agun | — | 7351 |
+| 14579 | 아군 | agun | sekutu | 7351 |
 | 14580 | 아귀 | agwi | — | 22970 |
 | 14581 | 아그네스 | ageuneseu | — | 21165 |
 | 14582 | 아그라 | ageura | — | 12092 |
-| 14583 | 아기 | agi | — | 1225 |
+| 14583 | 아기 | agi | bayi | 1225 |
 | 14584 | 아까 | akka | — | 1672 |
 | 14585 | 아까운 | akkaun | — | 15832 |
 | 14586 | 아까워 | akkawo | — | 22027 |
@@ -14604,10 +14604,10 @@
 | 14591 | 아낄 | akkil | — | 22028 |
 | 14592 | 아낌없이 | akkimeopsi | — | 18918 |
 | 14593 | 아나스타샤 | anaseutasya | — | 23893 |
-| 14594 | 아나운서 | anaunseo | — | 6179 |
+| 14594 | 아나운서 | anaunseo | penyiar | 6179 |
 | 14595 | 아나톨리 | anatolri | — | 25941 |
 | 14596 | 아낙 | anak | — | 18681 |
-| 14597 | 아날로그 | analrogeu | — | 7353 |
+| 14597 | 아날로그 | analrogeu | analog | 7353 |
 | 14598 | 아내 | anae | istri | 1021 |
 | 14599 | 아냐 | anya | — | 1102 |
 | 14600 | 아네 | ane | — | 19747 |
@@ -14616,7 +14616,7 @@
 | 14603 | 아녜요 | anyeyo | — | 9470 |
 | 14604 | 아노 | ano | — | 18453 |
 | 14605 | 아놀드 | anoldeu | — | 11701 |
-| 14606 | 아뇨 | anyo | — | 3754 |
+| 14606 | 아뇨 | anyo | tidak | 3754 |
 | 14607 | 아늑 | aneuk | — | 16752 |
 | 14608 | 아니 | ani | — | 66 |
 | 14609 | 아니메 | anime | — | 26643 |
@@ -14635,7 +14635,7 @@
 | 14622 | 아닙니다 | anipnida | — | 1287 |
 | 14623 | 아닙니다만 | anipnidaman | — | 26288 |
 | 14624 | 아다 | ada | — | 13016 |
-| 14625 | 아담 | adam | — | 4672 |
+| 14625 | 아담 | adam | adam | 4672 |
 | 14626 | 아담스 | adamseu | — | 17243 |
 | 14627 | 아더 | adeo | — | 22336 |
 | 14628 | 아데노신 | adenosin | — | 19164 |
@@ -14658,7 +14658,7 @@
 | 14645 | 아라키 | araki | — | 19748 |
 | 14646 | 아란 | aran | — | 20863 |
 | 14647 | 아람 | aram | — | 13211 |
-| 14648 | 아랍 | arap | — | 9043 |
+| 14648 | 아랍 | arap | arab | 9043 |
 | 14649 | 아랍어 | arabeo | — | 16268 |
 | 14650 | 아랍에미리트 | arabemiriteu | — | 19165 |
 | 14651 | 아랍인 | arabin | — | 23291 |
@@ -14669,17 +14669,17 @@
 | 14656 | 아래층 | araecheung | — | 17000 |
 | 14657 | 아랫 | araet | — | 11894 |
 | 14658 | 아레 | are | — | 25575 |
-| 14659 | 아레나 | arena | — | 6897 |
+| 14659 | 아레나 | arena | gelanggang | 6897 |
 | 14660 | 아레스 | areseu | — | 20579 |
 | 14661 | 아련 | aryeon | — | 18683 |
 | 14662 | 아로 | aro | — | 23292 |
 | 14663 | 아로마 | aroma | — | 13621 |
 | 14664 | 아론 | aron | — | 11025 |
 | 14665 | 아루 | aru | — | 21475 |
-| 14666 | 아르 | areu | — | 7354 |
+| 14666 | 아르 | areu | er | 7354 |
 | 14667 | 아르메니아 | areumenia | — | 19453 |
 | 14668 | 아르바이트 | areubaiteu | — | 8245 |
-| 14669 | 아르헨티나 | areuhentina | — | 7355 |
+| 14669 | 아르헨티나 | areuhentina | argentina | 7355 |
 | 14670 | 아름 | areum | — | 13212 |
 | 14671 | 아름다우 | areumdau | — | 14034 |
 | 14672 | 아름다운 | areumdaun | — | 1249 |
@@ -14701,7 +14701,7 @@
 | 14688 | 아마 | ama | — | 1250 |
 | 14689 | 아마도 | amado | — | 2588 |
 | 14690 | 아마존 | amajon | — | 7248 |
-| 14691 | 아마추어 | amachueo | — | 5242 |
+| 14691 | 아마추어 | amachueo | amatir | 5242 |
 | 14692 | 아만 | aman | — | 16518 |
 | 14693 | 아만다 | amanda | — | 15833 |
 | 14694 | 아머 | ameo | — | 18456 |
@@ -14709,7 +14709,7 @@
 | 14696 | 아메리카 | amerika | — | 6082 |
 | 14697 | 아메리카노 | amerikano | — | 16519 |
 | 14698 | 아메리칸 | amerikan | — | 7023 |
-| 14699 | 아멘 | amen | — | 9320 |
+| 14699 | 아멘 | amen | amin | 9320 |
 | 14700 | 아모 | amo | — | 19749 |
 | 14701 | 아모레 | amore | — | 19166 |
 | 14702 | 아몬 | amon | — | 26645 |
@@ -14730,7 +14730,7 @@
 | 14717 | 아미타불 | amitabul | — | 21476 |
 | 14718 | 아민 | amin | — | 22971 |
 | 14719 | 아바 | aba | — | 11895 |
-| 14720 | 아바타 | abata | — | 9321 |
+| 14720 | 아바타 | abata | avatar | 9321 |
 | 14721 | 아발론 | abalron | — | 22663 |
 | 14722 | 아버님 | abeonim | — | 6257 |
 | 14723 | 아버지 | abeoji | ayah | 467 |
@@ -14740,7 +14740,7 @@
 | 14727 | 아보카도 | abokado | — | 17494 |
 | 14728 | 아부 | abu | — | 10205 |
 | 14729 | 아부지 | abuji | — | 13213 |
-| 14730 | 아브라함 | abeuraham | — | 9044 |
+| 14730 | 아브라함 | abeuraham | abraham | 9044 |
 | 14731 | 아비 | abi | — | 10364 |
 | 14732 | 아빠 | appa | ayah | 799 |
 | 14733 | 아사 | asa | — | 10365 |
@@ -14775,7 +14775,7 @@
 | 14762 | 아슬아슬 | aseuraseul | — | 10662 |
 | 14763 | 아시 | asi | — | 6573 |
 | 14764 | 아시나 | asina | — | 25576 |
-| 14765 | 아시아 | asia | — | 1041 |
+| 14765 | 아시아 | asia | asia | 1041 |
 | 14766 | 아시아나항공 | asianahanggong | — | 19167 |
 | 14767 | 아시아인 | asiain | — | 19750 |
 | 14768 | 아시안 | asian | — | 2921 |
@@ -14786,7 +14786,7 @@
 | 14773 | 아씨 | assi | — | 10366 |
 | 14774 | 아아 | aa | — | 7854 |
 | 14775 | 아악 | aak | — | 11896 |
-| 14776 | 아야 | aya | — | 608 |
+| 14776 | 아야 | aya | aduh | 608 |
 | 14777 | 아야죠 | ayajyo | — | 20581 |
 | 14778 | 아역 | ayeok | — | 13829 |
 | 14779 | 아연 | ayeon | — | 10823 |
@@ -14812,9 +14812,9 @@
 | 14799 | 아이구 | aigu | — | 10502 |
 | 14800 | 아이다 | aida | — | 25943 |
 | 14801 | 아이덴티티 | aidentiti | — | 14684 |
-| 14802 | 아이돌 | aidol | — | 1968 |
+| 14802 | 아이돌 | aidol | idola | 1968 |
 | 14803 | 아이디 | aidi | — | 3639 |
-| 14804 | 아이디어 | aidieo | — | 2869 |
+| 14804 | 아이디어 | aidieo | ide | 2869 |
 | 14805 | 아이러니 | aireoni | — | 9322 |
 | 14806 | 아이리 | airi | — | 25204 |
 | 14807 | 아이리스 | airiseu | — | 11703 |
@@ -14822,7 +14822,7 @@
 | 14809 | 아이바 | aiba | — | 21477 |
 | 14810 | 아이보리 | aibori | — | 22031 |
 | 14811 | 아이비 | aibi | — | 10060 |
-| 14812 | 아이스 | aiseu | — | 5243 |
+| 14812 | 아이스 | aiseu | es krim | 5243 |
 | 14813 | 아이스크림 | aiseukeurim | — | 3809 |
 | 14814 | 아이스하키 | aiseuhaki | — | 14685 |
 | 14815 | 아이슬란드 | aiseulrandeu | — | 11374 |
@@ -14834,7 +14834,7 @@
 | 14821 | 아이즈 | aijeu | — | 8655 |
 | 14822 | 아이카 | aika | — | 25205 |
 | 14823 | 아이코 | aiko | — | 26647 |
-| 14824 | 아이콘 | aikon | — | 4204 |
+| 14824 | 아이콘 | aikon | ikon | 4204 |
 | 14825 | 아이쿠 | aiku | — | 22341 |
 | 14826 | 아이템 | aitem | — | 3366 |
 | 14827 | 아이튠즈 | aityunjeu | — | 12267 |
@@ -14845,7 +14845,7 @@
 | 14832 | 아인 | ain | — | 4594 |
 | 14833 | 아인슈타인 | ainsyutain | — | 11704 |
 | 14834 | 아일 | ail | — | 17956 |
-| 14835 | 아일랜드 | ailraendeu | — | 3810 |
+| 14835 | 아일랜드 | ailraendeu | irlandia | 3810 |
 | 14836 | 아임 | aim | — | 18684 |
 | 14837 | 아자 | aja | — | 14249 |
 | 14838 | 아작 | ajak | — | 25944 |
@@ -14853,7 +14853,7 @@
 | 14840 | 아저씨 | ajeossi | — | 1601 |
 | 14841 | 아제르바이잔 | ajereubaijan | — | 24886 |
 | 14842 | 아주 | aju | — | 503 |
-| 14843 | 아주머니 | ajumeoni | — | 8247 |
+| 14843 | 아주머니 | ajumeoni | puan | 8247 |
 | 14844 | 아줌마 | ajumma | — | 3102 |
 | 14845 | 아즈 | ajeu | — | 12268 |
 | 14846 | 아지 | aji | — | 4506 |
@@ -14871,7 +14871,7 @@
 | 14858 | 아침밥 | achimbap | — | 21770 |
 | 14859 | 아카 | aka | — | 9471 |
 | 14860 | 아카네 | akane | — | 22975 |
-| 14861 | 아카데미 | akademi | — | 3871 |
+| 14861 | 아카데미 | akademi | akademi | 3871 |
 | 14862 | 아카리 | akari | — | 16754 |
 | 14863 | 아카시 | akasi | — | 16041 |
 | 14864 | 아카시아 | akasia | — | 23897 |
@@ -14895,7 +14895,7 @@
 | 14882 | 아토 | ato | — | 18685 |
 | 14883 | 아토피 | atopi | — | 25946 |
 | 14884 | 아톰 | atom | — | 23898 |
-| 14885 | 아트 | ateu | — | 1757 |
+| 14885 | 아트 | ateu | seni | 1757 |
 | 14886 | 아트홀 | ateuhol | — | 10367 |
 | 14887 | 아틀라스 | ateulraseu | — | 18686 |
 | 14888 | 아틀란티스 | ateulrantiseu | — | 26290 |
@@ -14912,17 +14912,17 @@
 | 14899 | 아포 | apo | — | 14483 |
 | 14900 | 아폴로 | apolro | — | 11706 |
 | 14901 | 아프 | apeu | — | 1328 |
-| 14902 | 아프가니스탄 | apeuganiseutan | — | 8113 |
+| 14902 | 아프가니스탄 | apeuganiseutan | afghanistan | 8113 |
 | 14903 | 아프간 | apeugan | — | 14036 |
 | 14904 | 아프리카 | apeurika | — | 2480 |
-| 14905 | 아픈 | apeun | — | 2525 |
+| 14905 | 아픈 | apeun | melukai | 2525 |
 | 14906 | 아픈데 | apeunde | — | 17002 |
 | 14907 | 아플 | apeul | — | 6678 |
 | 14908 | 아픔 | apeum | — | 4595 |
 | 14909 | 아하 | aha | — | 1478 |
 | 14910 | 아함 | aham | — | 23295 |
 | 14911 | 아현 | ahyeon | — | 21771 |
-| 14912 | 아홉 | ahop | — | 4760 |
+| 14912 | 아홉 | ahop | sembilan | 4760 |
 | 14913 | 아휴 | ahyu | — | 11375 |
 | 14914 | 아흐메드 | aheumedeu | — | 20000 |
 | 14915 | 악 | ak | — | 2589 |
@@ -14937,14 +14937,14 @@
 | 14924 | 악령 | akryeong | — | 12835 |
 | 14925 | 악마 | akma | — | 2339 |
 | 14926 | 악명 | akmyeong | — | 10825 |
-| 14927 | 악몽 | akmong | — | 6462 |
-| 14928 | 악보 | akbo | — | 9612 |
+| 14927 | 악몽 | akmong | mimpi buruk | 6462 |
+| 14928 | 악보 | akbo | partitur | 9612 |
 | 14929 | 악사 | aksa | — | 19456 |
 | 14930 | 악성 | akseong | — | 7722 |
 | 14931 | 악세사리 | aksesari | — | 11376 |
 | 14932 | 악세서리 | akseseori | — | 21478 |
 | 14933 | 악센트 | aksenteu | — | 23296 |
-| 14934 | 악수 | aksu | — | 8248 |
+| 14934 | 악수 | aksu | jabat tangan | 8248 |
 | 14935 | 악순환 | aksunhwan | — | 22976 |
 | 14936 | 악어 | ageo | — | 9196 |
 | 14937 | 악역 | agyeok | — | 10663 |
@@ -14968,7 +14968,7 @@
 | 14955 | 안건 | angeon | — | 11377 |
 | 14956 | 안겨 | angyeo | — | 6083 |
 | 14957 | 안겼 | angyeot | — | 23584 |
-| 14958 | 안경 | angyeong | — | 3688 |
+| 14958 | 안경 | angyeong | kacamata | 3688 |
 | 14959 | 안과 | angwa | — | 26291 |
 | 14960 | 안구 | angu | — | 11195 |
 | 14961 | 안기 | angi | — | 16043 |
@@ -14995,14 +14995,14 @@
 | 14982 | 안드레 | andeure | — | 12271 |
 | 14983 | 안드레아 | andeurea | — | 13831 |
 | 14984 | 안드로메다 | andeuromeda | — | 21479 |
-| 14985 | 안드로이드 | andeuroideu | — | 3367 |
+| 14985 | 안드로이드 | andeuroideu | android | 3367 |
 | 14986 | 안락 | anrak | — | 13215 |
 | 14987 | 안락사 | anraksa | — | 17003 |
 | 14988 | 안료 | anryo | — | 25208 |
 | 14989 | 안마 | anma | — | 1900 |
 | 14990 | 안면 | anmyeon | — | 6783 |
 | 14991 | 안목 | anmok | — | 18922 |
-| 14992 | 안무 | anmu | — | 7024 |
+| 14992 | 안무 | anmu | koreografi | 7024 |
 | 14993 | 안무가 | anmuga | — | 19457 |
 | 14994 | 안방 | anbang | — | 8513 |
 | 14995 | 안보 | anbo | — | 4350 |
@@ -15020,7 +15020,7 @@
 | 15007 | 안식 | ansik | — | 14038 |
 | 15008 | 안식일 | ansigil | — | 20865 |
 | 15009 | 안식처 | ansikcheo | — | 21480 |
-| 15010 | 안심 | ansim | — | 2923 |
+| 15010 | 안심 | ansim | relief | 2923 |
 | 15011 | 안양 | anyang | — | 3498 |
 | 15012 | 안양시 | anyangsi | — | 14686 |
 | 15013 | 안위 | anwi | — | 18457 |
@@ -15033,7 +15033,7 @@
 | 15020 | 안정감 | anjeonggam | — | 22665 |
 | 15021 | 안젤라 | anjelra | — | 15372 |
 | 15022 | 안젤로 | anjelro | — | 20582 |
-| 15023 | 안주 | anju | — | 7595 |
+| 15023 | 안주 | anju | lauk | 7595 |
 | 15024 | 안중 | anjung | — | 17959 |
 | 15025 | 안중근 | anjunggeun | — | 8250 |
 | 15026 | 안지 | anji | — | 15617 |
@@ -15048,7 +15048,7 @@
 | 15035 | 안타까워 | antakkawo | — | 17005 |
 | 15036 | 안타깝 | antakkap | — | 3872 |
 | 15037 | 안타깝게도 | antakkapgedo | — | 26892 |
-| 15038 | 안테나 | antena | — | 7025 |
+| 15038 | 안테나 | antena | antena | 7025 |
 | 15039 | 안토니 | antoni | — | 21773 |
 | 15040 | 안토니오 | antonio | — | 9325 |
 | 15041 | 안토니우스 | antoniuseu | — | 16270 |
@@ -15063,18 +15063,18 @@
 | 15050 | 않습니까 | ansseupnikka | — | 26894 |
 | 15051 | 알 | al | telur | 80 |
 | 15052 | 알갱이 | algaengi | — | 25210 |
-| 15053 | 알고리즘 | algorijeum | — | 5160 |
+| 15053 | 알고리즘 | algorijeum | algoritme | 5160 |
 | 15054 | 알뜰 | altteul | — | 20583 |
-| 15055 | 알라 | alra | — | 6898 |
+| 15055 | 알라 | alra | allah | 6898 |
 | 15056 | 알라딘 | alradin | — | 6574 |
 | 15057 | 알란 | alran | — | 17960 |
 | 15058 | 알람 | alram | — | 7723 |
 | 15059 | 알래스카 | alraeseuka | — | 15834 |
-| 15060 | 알레르기 | alrereugi | — | 7724 |
+| 15060 | 알레르기 | alrereugi | alergi | 7724 |
 | 15061 | 알레한드로 | alrehandeuro | — | 20291 |
 | 15062 | 알렉 | alrek | — | 13017 |
 | 15063 | 알렉사 | alreksa | — | 19170 |
-| 15064 | 알렉산더 | alreksandeo | — | 7725 |
+| 15064 | 알렉산더 | alreksandeo | iskandar | 7725 |
 | 15065 | 알렉산드라 | alreksandeura | — | 26649 |
 | 15066 | 알렉산드리아 | alreksandeuria | — | 12656 |
 | 15067 | 알렉세이 | alreksei | — | 23586 |
@@ -15091,7 +15091,7 @@
 | 15078 | 알로에 | alroe | — | 21774 |
 | 15079 | 알록달록 | alrokdalrok | — | 20001 |
 | 15080 | 알루 | alru | — | 25947 |
-| 15081 | 알루미늄 | alruminyum | — | 7596 |
+| 15081 | 알루미늄 | alruminyum | aluminium | 7596 |
 | 15082 | 알리 | alri | — | 1969 |
 | 15083 | 알리바바 | alribaba | — | 22344 |
 | 15084 | 알리바이 | alribai | — | 26650 |
@@ -15103,7 +15103,7 @@
 | 15090 | 알마 | alma | — | 24211 |
 | 15091 | 알맞 | almat | — | 9472 |
 | 15092 | 알몸 | almom | — | 11897 |
-| 15093 | 알바 | alba | — | 3142 |
+| 15093 | 알바 | alba | pekerjaan | 3142 |
 | 15094 | 알바니아 | albania | — | 18203 |
 | 15095 | 알버트 | albeoteu | — | 14900 |
 | 15096 | 알선 | alseon | — | 17007 |
@@ -15162,16 +15162,16 @@
 | 15149 | 암컷 | amkeot | — | 7027 |
 | 15150 | 암튼 | amteun | — | 8385 |
 | 15151 | 암호 | amho | — | 2432 |
-| 15152 | 암흑 | amheuk | — | 7726 |
+| 15152 | 암흑 | amheuk | kegelapan | 7726 |
 | 15153 | 압 | ap | — | 3873 |
 | 15154 | 압구정 | apgujeong | — | 12098 |
 | 15155 | 압구정동 | apgujeongdong | — | 21482 |
 | 15156 | 압니다 | apnida | — | 26896 |
 | 15157 | 압도 | apdo | — | 4351 |
-| 15158 | 압력 | apryeok | — | 2976 |
+| 15158 | 압력 | apryeok | tekanan | 2976 |
 | 15159 | 압록강 | aprokgang | — | 22345 |
 | 15160 | 압류 | apryu | — | 12453 |
-| 15161 | 압박 | apbak | — | 3430 |
+| 15161 | 압박 | apbak | stres | 3430 |
 | 15162 | 압박감 | apbakgam | — | 17718 |
 | 15163 | 압수 | apsu | — | 8917 |
 | 15164 | 압수수색 | apsususaek | — | 13623 |
@@ -15184,7 +15184,7 @@
 | 15171 | 았었 | asseot | — | 5616 |
 | 15172 | 앙 | ang | — | 3935 |
 | 15173 | 앙리 | angri | — | 14902 |
-| 15174 | 앙상블 | angsangbeul | — | 8785 |
+| 15174 | 앙상블 | angsangbeul | ensambel | 8785 |
 | 15175 | 앙증맞 | angjeungmat | — | 22347 |
 | 15176 | 앙코르 | angkoreu | — | 14903 |
 | 15177 | 앙투안 | angtuan | — | 20293 |
@@ -15201,7 +15201,7 @@
 | 15188 | 앞바다 | apbada | — | 14253 |
 | 15189 | 앞발 | apbal | — | 23587 |
 | 15190 | 앞부분 | apbubun | — | 12837 |
-| 15191 | 앞서 | apseo | — | 2481 |
+| 15191 | 앞서 | apseo | dulu | 2481 |
 | 15192 | 앞선 | apseon | — | 11530 |
 | 15193 | 앞섰 | apseot | — | 20004 |
 | 15194 | 앞세워 | apsewo | — | 17246 |
@@ -15257,7 +15257,7 @@
 | 15244 | 애틀랜타 | aeteulraenta | — | 8656 |
 | 15245 | 애틋 | aeteut | — | 14039 |
 | 15246 | 애프터 | aepeuteo | — | 10368 |
-| 15247 | 애플 | aepeul | — | 3041 |
+| 15247 | 애플 | aepeul | apel | 3041 |
 | 15248 | 애플렉 | aepeulrek | — | 24213 |
 | 15249 | 애플리케이션 | aepeulrikeisyeon | — | 5827 |
 | 15250 | 애호 | aeho | — | 22667 |
@@ -15271,7 +15271,7 @@
 | 15258 | 액수 | aeksu | — | 10828 |
 | 15259 | 액자 | aekja | — | 5917 |
 | 15260 | 액정 | aekjeong | — | 8114 |
-| 15261 | 액체 | aekche | — | 5525 |
+| 15261 | 액체 | aekche | cairan | 5525 |
 | 15262 | 액트 | aekteu | — | 19172 |
 | 15263 | 액티브 | aektibeu | — | 10207 |
 | 15264 | 액화 | aekhwa | — | 22350 |
@@ -15293,7 +15293,7 @@
 | 15280 | 앨리스 | aelriseu | — | 3874 |
 | 15281 | 앨리슨 | aelriseun | — | 13624 |
 | 15282 | 앨버트 | aelbeoteu | — | 25214 |
-| 15283 | 앨범 | aelbeom | — | 579 |
+| 15283 | 앨범 | aelbeom | album | 579 |
 | 15284 | 앨빈 | aelbin | — | 20867 |
 | 15285 | 앰 | aem | — | 6260 |
 | 15286 | 앰버 | aembeo | — | 19173 |
@@ -15306,7 +15306,7 @@
 | 15293 | 앵그리 | aenggeuri | — | 22669 |
 | 15294 | 앵글 | aenggeul | — | 10829 |
 | 15295 | 앵무새 | aengmusae | — | 14040 |
-| 15296 | 앵커 | aengkeo | — | 6465 |
+| 15296 | 앵커 | aengkeo | penyiar | 6465 |
 | 15297 | 야 | ya | — | 64 |
 | 15298 | 야간 | yagan | — | 4507 |
 | 15299 | 야겠다 | yagetda | — | 6784 |
@@ -15314,7 +15314,7 @@
 | 15301 | 야고보 | yagobo | — | 26295 |
 | 15302 | 야곱 | yagop | — | 20584 |
 | 15303 | 야광 | yagwang | — | 22351 |
-| 15304 | 야구 | yagu | — | 997 |
+| 15304 | 야구 | yagu | bisbol | 997 |
 | 15305 | 야구단 | yagudan | — | 22352 |
 | 15306 | 야구부 | yagubu | — | 25949 |
 | 15307 | 야구장 | yagujang | — | 4431 |
@@ -15323,8 +15323,8 @@
 | 15310 | 야기 | yagi | — | 5526 |
 | 15311 | 야노 | yano | — | 22979 |
 | 15312 | 야단 | yadan | — | 25583 |
-| 15313 | 야당 | yadang | — | 3431 |
-| 15314 | 야동 | yadong | — | 8657 |
+| 15313 | 야당 | yadang | oposisi | 3431 |
+| 15314 | 야동 | yadong | porno | 8657 |
 | 15315 | 야드 | yadeu | — | 5527 |
 | 15316 | 야로 | yaro | — | 21484 |
 | 15317 | 야마 | yama | — | 13020 |
@@ -15334,12 +15334,12 @@
 | 15321 | 야마토 | yamato | — | 4206 |
 | 15322 | 야마하 | yamaha | — | 23902 |
 | 15323 | 야만 | yaman | — | 12658 |
-| 15324 | 야망 | yamang | — | 7359 |
+| 15324 | 야망 | yamang | ambisi | 7359 |
 | 15325 | 야사 | yasa | — | 15374 |
 | 15326 | 야산 | yasan | — | 22353 |
 | 15327 | 야생 | yasaeng | — | 4207 |
 | 15328 | 야성 | yaseong | — | 23299 |
-| 15329 | 야수 | yasu | — | 7727 |
+| 15329 | 야수 | yasu | buas | 7727 |
 | 15330 | 야스 | yaseu | — | 20869 |
 | 15331 | 야시 | yasi | — | 16526 |
 | 15332 | 야식 | yasik | — | 19460 |
@@ -15370,9 +15370,9 @@
 | 15357 | 야후 | yahu | — | 12274 |
 | 15358 | 야훼 | yahwe | — | 19756 |
 | 15359 | 약 | yak | — | 367 |
-| 15360 | 약간 | yakgan | — | 998 |
+| 15360 | 약간 | yakgan | sedikit | 998 |
 | 15361 | 약관 | yakgwan | — | 18459 |
-| 15362 | 약국 | yakguk | — | 6084 |
+| 15362 | 약국 | yakguk | apotek | 6084 |
 | 15363 | 약물 | yakmul | — | 2816 |
 | 15364 | 약사 | yaksa | — | 10063 |
 | 15365 | 약속 | yaksok | — | 999 |
@@ -15380,13 +15380,13 @@
 | 15367 | 약식 | yaksik | — | 18460 |
 | 15368 | 약자 | yakja | — | 4508 |
 | 15369 | 약재 | yakjae | — | 21169 |
-| 15370 | 약점 | yakjeom | — | 6006 |
+| 15370 | 약점 | yakjeom | kelemahan | 6006 |
 | 15371 | 약정 | yakjeong | — | 13216 |
 | 15372 | 약제 | yakje | — | 13626 |
 | 15373 | 약체 | yakche | — | 26296 |
 | 15374 | 약초 | yakcho | — | 16527 |
 | 15375 | 약칭 | yakching | — | 20870 |
-| 15376 | 약탈 | yaktal | — | 9613 |
+| 15376 | 약탈 | yaktal | menjarah | 9613 |
 | 15377 | 약품 | yakpum | — | 7858 |
 | 15378 | 약하 | yakha | — | 4986 |
 | 15379 | 약학 | yakhak | — | 15621 |
@@ -15413,10 +15413,10 @@
 | 15400 | 양고기 | yanggogi | — | 17010 |
 | 15401 | 양구 | yanggu | — | 13217 |
 | 15402 | 양국 | yangguk | — | 5246 |
-| 15403 | 양궁 | yanggung | — | 9198 |
+| 15403 | 양궁 | yanggung | panahan | 9198 |
 | 15404 | 양귀비 | yanggwibi | — | 22039 |
 | 15405 | 양극 | yanggeuk | — | 13834 |
-| 15406 | 양념 | yangnyeom | — | 8918 |
+| 15406 | 양념 | yangnyeom | bumbu | 8918 |
 | 15407 | 양당 | yangdang | — | 20871 |
 | 15408 | 양대 | yangdae | — | 10209 |
 | 15409 | 양덕 | yangdeok | — | 24214 |
@@ -15425,11 +15425,11 @@
 | 15412 | 양력 | yangryeok | — | 20008 |
 | 15413 | 양로원 | yangrowon | — | 23300 |
 | 15414 | 양립 | yangrip | — | 20009 |
-| 15415 | 양말 | yangmal | — | 6262 |
+| 15415 | 양말 | yangmal | kaus kaki | 6262 |
 | 15416 | 양면 | yangmyeon | — | 7997 |
 | 15417 | 양모 | yangmo | — | 24892 |
 | 15418 | 양민 | yangmin | — | 25584 |
-| 15419 | 양반 | yangban | — | 5725 |
+| 15419 | 양반 | yangban | suami | 5725 |
 | 15420 | 양방 | yangbang | — | 23903 |
 | 15421 | 양방향 | yangbanghyang | — | 14688 |
 | 15422 | 양배추 | yangbaechu | — | 12839 |
@@ -15439,17 +15439,17 @@
 | 15426 | 양부 | yangbu | — | 13418 |
 | 15427 | 양분 | yangbun | — | 16765 |
 | 15428 | 양사 | yangsa | — | 22354 |
-| 15429 | 양산 | yangsan | — | 3936 |
+| 15429 | 양산 | yangsan | parasol | 3936 |
 | 15430 | 양산시 | yangsansi | — | 26297 |
-| 15431 | 양상 | yangsang | — | 7028 |
+| 15431 | 양상 | yangsang | faset | 7028 |
 | 15432 | 양성 | yangseong | — | 2924 |
 | 15433 | 양성자 | yangseongja | — | 23904 |
 | 15434 | 양손 | yangson | — | 10505 |
 | 15435 | 양수 | yangsu | — | 9774 |
 | 15436 | 양승태 | yangseungtae | — | 22040 |
 | 15437 | 양시 | yangsi | — | 17249 |
-| 15438 | 양식 | yangsik | — | 2243 |
-| 15439 | 양심 | yangsim | — | 4083 |
+| 15438 | 양식 | yangsik | pola | 2243 |
+| 15439 | 양심 | yangsim | hati nurani | 4083 |
 | 15440 | 양아치 | yangachi | — | 12455 |
 | 15441 | 양양 | yangyang | — | 10210 |
 | 15442 | 양육 | yangyuk | — | 9045 |
@@ -15478,7 +15478,7 @@
 | 15465 | 양키스 | yangkiseu | — | 14255 |
 | 15466 | 양태 | yangtae | — | 20010 |
 | 15467 | 양털 | yangteol | — | 22355 |
-| 15468 | 양파 | yangpa | — | 6466 |
+| 15468 | 양파 | yangpa | bawang | 6466 |
 | 15469 | 양팔 | yangpal | — | 23906 |
 | 15470 | 양평 | yangpyeong | — | 7728 |
 | 15471 | 양평군 | yangpyeonggun | — | 18208 |
@@ -15488,12 +15488,12 @@
 | 15475 | 양호 | yangho | — | 7361 |
 | 15476 | 얕 | yat | — | 7475 |
 | 15477 | 얘 | yae | — | 863 |
-| 15478 | 얘기 | yaegi | — | 453 |
+| 15478 | 얘기 | yaegi | percakapan | 453 |
 | 15479 | 얘긴 | yaegin | — | 19463 |
 | 15480 | 얘긴데 | yaeginde | — | 23301 |
 | 15481 | 얘길 | yaegil | — | 7998 |
 | 15482 | 얜 | yaen | — | 11536 |
-| 15483 | 어 | eo | — | 16 |
+| 15483 | 어 | eo | ya | 16 |
 | 15484 | 어가 | eoga | — | 10064 |
 | 15485 | 어감 | eogam | — | 26654 |
 | 15486 | 어게인 | eogein | — | 17722 |
@@ -15517,7 +15517,7 @@
 | 15504 | 어두운 | eoduun | — | 3756 |
 | 15505 | 어두워 | eoduwo | — | 14042 |
 | 15506 | 어두워서 | eoduwoseo | — | 24893 |
-| 15507 | 어둠 | eodum | — | 3369 |
+| 15507 | 어둠 | eodum | gelap | 3369 |
 | 15508 | 어둡 | eodup | — | 7249 |
 | 15509 | 어드밴스 | eodeubaenseu | — | 22041 |
 | 15510 | 어드벤처 | eodeubencheo | — | 12103 |
@@ -15551,7 +15551,7 @@
 | 15538 | 어려운 | eoryeoun | — | 2048 |
 | 15539 | 어려운데 | eoryeounde | — | 22042 |
 | 15540 | 어려울 | eoryeoul | — | 7598 |
-| 15541 | 어려움 | eoryeoum | — | 4152 |
+| 15541 | 어려움 | eoryeoum | kesukaran | 4152 |
 | 15542 | 어려워 | eoryeowo | — | 4915 |
 | 15543 | 어려워서 | eoryeowoseo | — | 17962 |
 | 15544 | 어려워요 | eoryeowoyo | — | 18926 |
@@ -15571,7 +15571,7 @@
 | 15558 | 어리 | eori | — | 5618 |
 | 15559 | 어리둥절 | eoridungjeol | — | 20872 |
 | 15560 | 어리석 | eoriseok | — | 6363 |
-| 15561 | 어린 | eorin | — | 1289 |
+| 15561 | 어린 | eorin | kecil | 1289 |
 | 15562 | 어린아이 | eorinai | — | 10066 |
 | 15563 | 어린애 | eorinae | — | 8514 |
 | 15564 | 어린양 | eorinyang | — | 26298 |
@@ -15599,7 +15599,7 @@
 | 15586 | 어부 | eobu | — | 10067 |
 | 15587 | 어비스 | eobiseu | — | 20873 |
 | 15588 | 어색 | eosaek | — | 4279 |
-| 15589 | 어서 | eoseo | — | 113 |
+| 15589 | 어서 | eoseo | dengan cepat | 113 |
 | 15590 | 어선 | eoseon | — | 6900 |
 | 15591 | 어설프 | eoseolpeu | — | 21172 |
 | 15592 | 어설픈 | eoseolpeun | — | 19177 |
@@ -15611,7 +15611,7 @@
 | 15598 | 어쌔신 | eossaesin | — | 24539 |
 | 15599 | 어야 | eoya | — | 345 |
 | 15600 | 어야죠 | eoyajyo | — | 12456 |
-| 15601 | 어업 | eoeop | — | 8920 |
+| 15601 | 어업 | eoeop | penangkapan ikan | 8920 |
 | 15602 | 어여 | eoyeo | — | 15376 |
 | 15603 | 어여쁜 | eoyeoppeun | — | 20295 |
 | 15604 | 어용 | eoyong | — | 12457 |
@@ -15635,7 +15635,7 @@
 | 15622 | 어이없 | eoieop | — | 11539 |
 | 15623 | 어인 | eoin | — | 21778 |
 | 15624 | 어장 | eojang | — | 19465 |
-| 15625 | 어제 | eoje | — | 1071 |
+| 15625 | 어제 | eoje | kemarin | 1071 |
 | 15626 | 어젠 | eojen | — | 18210 |
 | 15627 | 어젯밤 | eojetbam | — | 12104 |
 | 15628 | 어조 | eojo | — | 16051 |
@@ -15662,7 +15662,7 @@
 | 15649 | 어쩐지 | eojjeonji | — | 8790 |
 | 15650 | 어쩔 | eojjeol | — | 1901 |
 | 15651 | 어쩜 | eojjeom | — | 6467 |
-| 15652 | 어찌 | eojji | — | 2433 |
+| 15652 | 어찌 | eojji | bagaimana | 2433 |
 | 15653 | 어찌나 | eojjina | — | 12660 |
 | 15654 | 어찌하 | eojjiha | — | 23907 |
 | 15655 | 어차피 | eochapi | — | 2591 |
@@ -15687,24 +15687,24 @@
 | 15674 | 억류 | eokryu | — | 15623 |
 | 15675 | 억만장자 | eokmanjangja | — | 16766 |
 | 15676 | 억불 | eokbul | — | 25591 |
-| 15677 | 억압 | eogap | — | 6181 |
+| 15677 | 억압 | eogap | represi | 6181 |
 | 15678 | 억양 | eogyang | — | 15157 |
 | 15679 | 억울 | eogul | — | 5726 |
 | 15680 | 억제 | eokje | — | 4674 |
 | 15681 | 억제제 | eokjeje | — | 13022 |
 | 15682 | 억지 | eokji | — | 4916 |
 | 15683 | 언 | eon | — | 2734 |
-| 15684 | 언급 | eongeup | — | 1132 |
+| 15684 | 언급 | eongeup | menyebut | 1132 |
 | 15685 | 언니 | eonni | — | 914 |
 | 15686 | 언닌 | eonnin | — | 24541 |
 | 15687 | 언더 | eondeo | — | 4597 |
 | 15688 | 언더그라운드 | eondeogeuraundeu | — | 25951 |
-| 15689 | 언덕 | eondeok | — | 3938 |
+| 15689 | 언덕 | eondeok | bukit | 3938 |
 | 15690 | 언데드 | eondedeu | — | 18927 |
 | 15691 | 언뜻 | eontteut | — | 22676 |
 | 15692 | 언론 | eonron | — | 1303 |
 | 15693 | 언론사 | eonronsa | — | 8516 |
-| 15694 | 언론인 | eonronin | — | 9776 |
+| 15694 | 언론인 | eonronin | koresponden | 9776 |
 | 15695 | 언리얼 | eonrieol | — | 22983 |
 | 15696 | 언사 | eonsa | — | 26299 |
 | 15697 | 언스 | eonseu | — | 5727 |
@@ -15714,7 +15714,7 @@
 | 15701 | 언어학 | eoneohak | — | 19466 |
 | 15702 | 언쟁 | eonjaeng | — | 23592 |
 | 15703 | 언제 | eonje | kapan | 443 |
-| 15704 | 언제나 | eonjena | — | 1196 |
+| 15704 | 언제나 | eonjena | selalu | 1196 |
 | 15705 | 언제인지도 | eonjeinjido | — | 26900 |
 | 15706 | 언젠가 | eonjenga | — | 2049 |
 | 15707 | 언젠간 | eonjengan | — | 7999 |
@@ -15735,7 +15735,7 @@
 | 15722 | 얼룩말 | eolrukmal | — | 24542 |
 | 15723 | 얼른 | eolreun | — | 1793 |
 | 15724 | 얼리 | eolri | — | 10664 |
-| 15725 | 얼마 | eolma | — | 864 |
+| 15725 | 얼마 | eolma | berapa | 864 |
 | 15726 | 얼마간 | eolmagan | — | 20297 |
 | 15727 | 얼마나 | eolmana | — | 580 |
 | 15728 | 얼스 | eolseu | — | 20591 |
@@ -15775,9 +15775,9 @@
 | 15762 | 엄호 | eomho | — | 18929 |
 | 15763 | 업 | eop | — | 1414 |
 | 15764 | 업계 | eopgye | — | 1379 |
-| 15765 | 업그레이드 | eopgeureideu | — | 5619 |
+| 15765 | 업그레이드 | eopgeureideu | memutakhirkan | 5619 |
 | 15766 | 업데이트 | eopdeiteu | — | 2527 |
-| 15767 | 업로드 | eoprodeu | — | 4837 |
+| 15767 | 업로드 | eoprodeu | unggah | 4837 |
 | 15768 | 업무 | eopmu | — | 1380 |
 | 15769 | 업소 | eopso | — | 4432 |
 | 15770 | 업자 | eopja | — | 6086 |
@@ -15797,7 +15797,7 @@
 | 15784 | 었 | eot | — | 25 |
 | 15785 | 었었 | eosseot | — | 5427 |
 | 15786 | 엉 | eong | — | 4598 |
-| 15787 | 엉덩이 | eongdeongi | — | 2483 |
+| 15787 | 엉덩이 | eongdeongi | bokong | 2483 |
 | 15788 | 엉뚱 | eongttung | — | 7600 |
 | 15789 | 엉망 | eongmang | — | 8388 |
 | 15790 | 엉망진창 | eongmangjinchang | — | 14910 |
@@ -15834,7 +15834,7 @@
 | 15821 | 에라 | era | — | 13630 |
 | 15822 | 에러 | ereo | — | 12662 |
 | 15823 | 에런 | ereon | — | 22677 |
-| 15824 | 에로 | ero | — | 8252 |
+| 15824 | 에로 | ero | erotis | 8252 |
 | 15825 | 에르 | ereu | — | 11902 |
 | 15826 | 에리 | eri | — | 9614 |
 | 15827 | 에리스 | eriseu | — | 21779 |
@@ -15862,7 +15862,7 @@
 | 15849 | 에서 | eseo | di | 18 |
 | 15850 | 에선 | eseon | — | 1044 |
 | 15851 | 에세이 | esei | — | 12462 |
-| 15852 | 에스 | eseu | — | 3432 |
+| 15852 | 에스 | eseu | es | 3432 |
 | 15853 | 에스더 | eseudeo | — | 18212 |
 | 15854 | 에스컬레이터 | eseukeolreiteo | — | 17726 |
 | 15855 | 에스코트 | eseukoteu | — | 26659 |
@@ -15876,10 +15876,10 @@
 | 15863 | 에어백 | eeobaek | — | 24544 |
 | 15864 | 에어컨 | eeokeon | — | 4433 |
 | 15865 | 에이 | ei | — | 3143 |
-| 15866 | 에이스 | eiseu | — | 3877 |
+| 15866 | 에이스 | eiseu | as | 3877 |
 | 15867 | 에이전시 | eijeonsi | — | 21176 |
 | 15868 | 에이전트 | eijeonteu | — | 8518 |
-| 15869 | 에이즈 | eijeu | — | 8921 |
+| 15869 | 에이즈 | eijeu | aids | 8921 |
 | 15870 | 에이지 | eiji | — | 16057 |
 | 15871 | 에이치 | eichi | — | 23595 |
 | 15872 | 에이커 | eikeo | — | 19180 |
@@ -15889,7 +15889,7 @@
 | 15876 | 에잇 | eit | — | 18214 |
 | 15877 | 에즈라 | ejeura | — | 18691 |
 | 15878 | 에지 | eji | — | 21780 |
-| 15879 | 에코 | eko | — | 9777 |
+| 15879 | 에코 | eko | gema | 9777 |
 | 15880 | 에콰도르 | ekwadoreu | — | 21781 |
 | 15881 | 에크 | ekeu | — | 26302 |
 | 15882 | 에탄올 | etanol | — | 17963 |
@@ -15898,7 +15898,7 @@
 | 15885 | 에펠 | epel | — | 20594 |
 | 15886 | 에프 | epeu | — | 7859 |
 | 15887 | 에피 | epi | — | 17012 |
-| 15888 | 에피소드 | episodeu | — | 4280 |
+| 15888 | 에피소드 | episodeu | episode | 4280 |
 | 15889 | 에픽 | epik | — | 16771 |
 | 15890 | 에픽하이 | epikhai | — | 22988 |
 | 15891 | 에필로그 | epilrogeu | — | 25220 |
@@ -15907,14 +15907,14 @@
 | 15894 | 엑셀 | eksel | — | 11713 |
 | 15895 | 엑소 | ekso | — | 11714 |
 | 15896 | 엑소시스트 | eksosiseuteu | — | 26660 |
-| 15897 | 엑스 | ekseu | — | 3690 |
+| 15897 | 엑스 | ekseu | mantan | 3690 |
 | 15898 | 엑스레이 | ekseurei | — | 12277 |
 | 15899 | 엑스맨 | ekseumaen | — | 14913 |
 | 15900 | 엑스터시 | ekseuteosi | — | 20300 |
 | 15901 | 엑스트라 | ekseuteura | — | 11903 |
 | 15902 | 엑스페리아 | ekseuperia | — | 24221 |
 | 15903 | 엑스포 | ekseupo | — | 8922 |
-| 15904 | 엔 | en | — | 218 |
+| 15904 | 엔 | en | yen | 218 |
 | 15905 | 엔가 | enga | — | 24222 |
 | 15906 | 엔드 | endeu | — | 8519 |
 | 15907 | 엔딩 | ending | — | 4015 |
@@ -15923,13 +15923,13 @@
 | 15910 | 엔젤 | enjel | — | 7251 |
 | 15911 | 엔조 | enjo | — | 23912 |
 | 15912 | 엔지 | enji | — | 22359 |
-| 15913 | 엔지니어 | enjinieo | — | 5428 |
+| 15913 | 엔지니어 | enjinieo | insinyur | 5428 |
 | 15914 | 엔지니어링 | enjinieoring | — | 11203 |
 | 15915 | 엔진 | enjin | — | 1381 |
 | 15916 | 엔카 | enka | — | 26661 |
 | 15917 | 엔터 | enteo | — | 2528 |
 | 15918 | 엔트리 | enteuri | — | 18931 |
-| 15919 | 엘 | el | — | 1733 |
+| 15919 | 엘 | el | el | 1733 |
 | 15920 | 엘도 | eldo | — | 22678 |
 | 15921 | 엘라 | elra | — | 10831 |
 | 15922 | 엘런 | elreon | — | 13631 |
@@ -15937,13 +15937,13 @@
 | 15924 | 엘레나 | elrena | — | 16772 |
 | 15925 | 엘렌 | elren | — | 11904 |
 | 15926 | 엘르 | elreu | — | 21491 |
-| 15927 | 엘리 | elri | — | 5071 |
-| 15928 | 엘리베이터 | elribeiteo | — | 4599 |
+| 15927 | 엘리 | elri | eli | 5071 |
+| 15928 | 엘리베이터 | elribeiteo | lift | 4599 |
 | 15929 | 엘리사 | elrisa | — | 20015 |
 | 15930 | 엘리스 | elriseu | — | 10370 |
 | 15931 | 엘리엇 | elrieot | — | 9910 |
-| 15932 | 엘리자베스 | elrijabeseu | — | 4353 |
-| 15933 | 엘리트 | elriteu | — | 7032 |
+| 15932 | 엘리자베스 | elrijabeseu | elisabet | 4353 |
+| 15933 | 엘리트 | elriteu | elite | 7032 |
 | 15934 | 엘베 | elbe | — | 25595 |
 | 15935 | 엘비스 | elbiseu | — | 11204 |
 | 15936 | 엘사 | elsa | — | 11715 |
@@ -15978,7 +15978,7 @@
 | 15965 | 여관 | yeogwan | — | 8924 |
 | 15966 | 여교사 | yeogyosa | — | 20876 |
 | 15967 | 여군 | yeogun | — | 20595 |
-| 15968 | 여권 | yeogwon | — | 4989 |
+| 15968 | 여권 | yeogwon | paspor | 4989 |
 | 15969 | 여기 | yeogi | di sini | 263 |
 | 15970 | 여기저기 | yeogijeogi | — | 4434 |
 | 15971 | 여긴 | yeogin | — | 4990 |
@@ -15991,7 +15991,7 @@
 | 15978 | 여당 | yeodang | — | 6087 |
 | 15979 | 여대 | yeodae | — | 9200 |
 | 15980 | 여대생 | yeodaesaeng | — | 10833 |
-| 15981 | 여덟 | yeodeol | — | 5429 |
+| 15981 | 여덟 | yeodeol | delapan | 5429 |
 | 15982 | 여도 | yeodo | — | 5729 |
 | 15983 | 여동생 | yeodongsaeng | — | 3144 |
 | 15984 | 여드름 | yeodeureum | — | 9911 |
@@ -16003,7 +16003,7 @@
 | 15990 | 여럿 | yeoreot | — | 9047 |
 | 15991 | 여력 | yeoryeok | — | 17964 |
 | 15992 | 여론 | yeoron | — | 3145 |
-| 15993 | 여름 | yeoreum | — | 878 |
+| 15993 | 여름 | yeoreum | musim panas | 878 |
 | 15994 | 여름날 | yeoreumnal | — | 20877 |
 | 15995 | 여름밤 | yeoreumbam | — | 19469 |
 | 15996 | 여름철 | yeoreumcheol | — | 14044 |
@@ -16015,7 +16015,7 @@
 | 16002 | 여미 | yeomi | — | 24895 |
 | 16003 | 여배우 | yeobaeu | — | 6263 |
 | 16004 | 여백 | yeobaek | — | 16529 |
-| 16005 | 여보 | yeobo | — | 8522 |
+| 16005 | 여보 | yeobo | sayang | 8522 |
 | 16006 | 여보세요 | yeoboseyo | — | 12842 |
 | 16007 | 여부 | yeobu | — | 2529 |
 | 16008 | 여분 | yeobun | — | 13632 |
@@ -16023,14 +16023,14 @@
 | 16010 | 여상 | yeosang | — | 24545 |
 | 16011 | 여생 | yeosaeng | — | 13838 |
 | 16012 | 여서 | yeoseo | — | 2817 |
-| 16013 | 여섯 | yeoseot | — | 2978 |
+| 16013 | 여섯 | yeoseot | enam | 2978 |
 | 16014 | 여성 | yeoseong | — | 296 |
 | 16015 | 여성주의 | yeoseongjuui | — | 17727 |
 | 16016 | 여소 | yeoso | — | 25596 |
 | 16017 | 여수 | yeosu | — | 4675 |
 | 16018 | 여수시 | yeosusi | — | 18463 |
 | 16019 | 여시 | yeosi | — | 19181 |
-| 16020 | 여신 | yeosin | — | 3563 |
+| 16020 | 여신 | yeosin | dewi | 3563 |
 | 16021 | 여신상 | yeosinsang | — | 25953 |
 | 16022 | 여실히 | yeosilhi | — | 26663 |
 | 16023 | 여심 | yeosim | — | 23913 |
@@ -16042,7 +16042,7 @@
 | 16029 | 여우 | yeou | — | 3204 |
 | 16030 | 여운 | yeoun | — | 9476 |
 | 16031 | 여울 | yeoul | — | 15840 |
-| 16032 | 여유 | yeoyu | — | 2736 |
+| 16032 | 여유 | yeoyu | ruang | 2736 |
 | 16033 | 여의 | yeoui | — | 13220 |
 | 16034 | 여의도 | yeouido | — | 3939 |
 | 16035 | 여인 | yeoin | — | 3564 |
@@ -16050,22 +16050,22 @@
 | 16037 | 여장 | yeojang | — | 12463 |
 | 16038 | 여전 | yeojeon | — | 7860 |
 | 16039 | 여전사 | yeojeonsa | — | 26303 |
-| 16040 | 여전히 | yeojeonhi | — | 1133 |
-| 16041 | 여정 | yeojeong | — | 5337 |
+| 16040 | 여전히 | yeojeonhi | masih | 1133 |
+| 16041 | 여정 | yeojeong | perjalanan | 5337 |
 | 16042 | 여제 | yeoje | — | 20017 |
 | 16043 | 여종 | yeojong | — | 17253 |
 | 16044 | 여주 | yeoju | — | 4917 |
 | 16045 | 여주인공 | yeojuingong | — | 13024 |
 | 16046 | 여중 | yeojung | — | 13420 |
 | 16047 | 여중생 | yeojungsaeng | — | 24546 |
-| 16048 | 여지 | yeoji | — | 4281 |
+| 16048 | 여지 | yeoji | leci | 4281 |
 | 16049 | 여지껏 | yeojikkeot | — | 21180 |
 | 16050 | 여직 | yeojik | — | 21181 |
-| 16051 | 여진 | yeojin | — | 7362 |
+| 16051 | 여진 | yeojin | gempa susulan | 7362 |
 | 16052 | 여쭈 | yeojju | — | 23304 |
 | 16053 | 여쭤 | yeojjwo | — | 11381 |
 | 16054 | 여차 | yeocha | — | 25597 |
-| 16055 | 여친 | yeochin | — | 5730 |
+| 16055 | 여친 | yeochin | pacar | 5730 |
 | 16056 | 여타 | yeota | — | 11717 |
 | 16057 | 여태 | yeotae | — | 5338 |
 | 16058 | 여태껏 | yeotaekkeot | — | 14045 |
@@ -16090,7 +16090,7 @@
 | 16077 | 역대 | yeokdae | — | 2091 |
 | 16078 | 역도 | yeokdo | — | 17013 |
 | 16079 | 역동 | yeokdong | — | 12464 |
-| 16080 | 역량 | yeokryang | — | 7145 |
+| 16080 | 역량 | yeokryang | kekuatan | 7145 |
 | 16081 | 역류 | yeokryu | — | 17254 |
 | 16082 | 역병 | yeokbyeong | — | 21182 |
 | 16083 | 역부족 | yeokbujok | — | 19182 |
@@ -16102,7 +16102,7 @@
 | 16089 | 역삼 | yeoksam | — | 18933 |
 | 16090 | 역삼동 | yeoksamdong | — | 16530 |
 | 16091 | 역서 | yeokseo | — | 18216 |
-| 16092 | 역설 | yeokseol | — | 7146 |
+| 16092 | 역설 | yeokseol | paradoks | 7146 |
 | 16093 | 역세 | yeokse | — | 12108 |
 | 16094 | 역습 | yeokseup | — | 14690 |
 | 16095 | 역시 | yeoksi | — | 474 |
@@ -16117,7 +16117,7 @@
 | 16104 | 역주행 | yeokjuhaeng | — | 25222 |
 | 16105 | 역풍 | yeokpung | — | 25598 |
 | 16106 | 역학 | yeokhak | — | 7147 |
-| 16107 | 역할 | yeokhal | — | 759 |
+| 16107 | 역할 | yeokhal | peranan | 759 |
 | 16108 | 역행 | yeokhaeng | — | 15161 |
 | 16109 | 엮 | yeok | — | 6088 |
 | 16110 | 엮이 | yeokki | — | 17728 |
@@ -16125,7 +16125,7 @@
 | 16112 | 연가 | yeonga | — | 20301 |
 | 16113 | 연간 | yeongan | — | 3940 |
 | 16114 | 연강 | yeongang | — | 26665 |
-| 16115 | 연결 | yeongyeol | — | 626 |
+| 16115 | 연결 | yeongyeol | pranala | 626 |
 | 16116 | 연경 | yeongyeong | — | 23597 |
 | 16117 | 연계 | yeongye | — | 4838 |
 | 16118 | 연고 | yeongo | — | 9328 |
@@ -16135,11 +16135,11 @@
 | 16122 | 연구관 | yeongugwan | — | 21183 |
 | 16123 | 연구비 | yeongubi | — | 21784 |
 | 16124 | 연구소 | yeonguso | — | 1758 |
-| 16125 | 연구실 | yeongusil | — | 5921 |
-| 16126 | 연구원 | yeonguwon | — | 2340 |
-| 16127 | 연구자 | yeonguja | — | 6681 |
-| 16128 | 연구회 | yeonguhoe | — | 9329 |
-| 16129 | 연극 | yeongeuk | — | 2979 |
+| 16125 | 연구실 | yeongusil | laboratorium | 5921 |
+| 16126 | 연구원 | yeonguwon | peneliti | 2340 |
+| 16127 | 연구자 | yeonguja | peneliti | 6681 |
+| 16128 | 연구회 | yeonguhoe | perkumpulan | 9329 |
+| 16129 | 연극 | yeongeuk | drama | 2979 |
 | 16130 | 연극배우 | yeongeukbaeu | — | 25955 |
 | 16131 | 연극제 | yeongeukje | — | 25599 |
 | 16132 | 연금 | yeongeum | — | 5163 |
@@ -16164,7 +16164,7 @@
 | 16151 | 연락처 | yeonrakcheo | — | 6468 |
 | 16152 | 연령 | yeonryeong | — | 4155 |
 | 16153 | 연례 | yeonrye | — | 18465 |
-| 16154 | 연료 | yeonryo | — | 2737 |
+| 16154 | 연료 | yeonryo | bahan bakar | 2737 |
 | 16155 | 연루 | yeonru | — | 6683 |
 | 16156 | 연립 | yeonrip | — | 19470 |
 | 16157 | 연마 | yeonma | — | 12664 |
@@ -16172,7 +16172,7 @@
 | 16159 | 연맹 | yeonmaeng | — | 4016 |
 | 16160 | 연면적 | yeonmyeonjeok | — | 18217 |
 | 16161 | 연명 | yeonmyeong | — | 14914 |
-| 16162 | 연못 | yeonmot | — | 9048 |
+| 16162 | 연못 | yeonmot | kolam | 9048 |
 | 16163 | 연민 | yeonmin | — | 12465 |
 | 16164 | 연발 | yeonbal | — | 20019 |
 | 16165 | 연방 | yeonbang | — | 2244 |
@@ -16191,9 +16191,9 @@
 | 16178 | 연성 | yeonseong | — | 14047 |
 | 16179 | 연세 | yeonse | — | 13025 |
 | 16180 | 연세대 | yeonsedae | — | 5339 |
-| 16181 | 연소 | yeonso | — | 7478 |
-| 16182 | 연속 | yeonsok | — | 1603 |
-| 16183 | 연쇄 | yeonswae | — | 5530 |
+| 16181 | 연소 | yeonso | pembakaran | 7478 |
+| 16182 | 연속 | yeonsok | mata rantai | 1603 |
+| 16183 | 연쇄 | yeonswae | mata rantai | 5530 |
 | 16184 | 연수 | yeonsu | — | 4763 |
 | 16185 | 연수구 | yeonsugu | — | 19183 |
 | 16186 | 연수원 | yeonsuwon | — | 12279 |
@@ -16204,10 +16204,10 @@
 | 16191 | 연시 | yeonsi | — | 26667 |
 | 16192 | 연식 | yeonsik | — | 26668 |
 | 16193 | 연신 | yeonsin | — | 12280 |
-| 16194 | 연안 | yeonan | — | 6902 |
+| 16194 | 연안 | yeonan | pantai | 6902 |
 | 16195 | 연애 | yeonae | — | 2484 |
 | 16196 | 연약 | yeonyak | — | 9615 |
-| 16197 | 연어 | yeoneo | — | 8524 |
+| 16197 | 연어 | yeoneo | bangbang | 8524 |
 | 16198 | 연연 | yeonyeon | — | 19184 |
 | 16199 | 연예 | yeonye | — | 3104 |
 | 16200 | 연예계 | yeonyegye | — | 11720 |
@@ -16216,7 +16216,7 @@
 | 16203 | 연우 | yeonu | — | 14259 |
 | 16204 | 연유 | yeonyu | — | 11721 |
 | 16205 | 연이 | yeoni | — | 5830 |
-| 16206 | 연인 | yeonin | — | 2768 |
+| 16206 | 연인 | yeonin | kekasih | 2768 |
 | 16207 | 연일 | yeonil | — | 12281 |
 | 16208 | 연임 | yeonim | — | 15163 |
 | 16209 | 연작 | yeonjak | — | 17255 |
@@ -16254,7 +16254,7 @@
 | 16241 | 연합 | yeonhap | — | 1701 |
 | 16242 | 연합군 | yeonhapgun | — | 9332 |
 | 16243 | 연합뉴스 | yeonhapnyuseu | — | 6903 |
-| 16244 | 연합회 | yeonhaphoe | — | 4991 |
+| 16244 | 연합회 | yeonhaphoe | kongres | 4991 |
 | 16245 | 연해주 | yeonhaeju | — | 22990 |
 | 16246 | 연행 | yeonhaeng | — | 9617 |
 | 16247 | 연호 | yeonho | — | 14048 |
@@ -16295,7 +16295,7 @@
 | 16282 | 열사 | yeolsa | — | 14692 |
 | 16283 | 열성 | yeolseong | — | 10834 |
 | 16284 | 열세 | yeolse | — | 17505 |
-| 16285 | 열쇠 | yeolsoe | — | 5341 |
+| 16285 | 열쇠 | yeolsoe | kunci | 5341 |
 | 16286 | 열심 | yeolsim | — | 12282 |
 | 16287 | 열심히 | yeolsimhi | — | 1329 |
 | 16288 | 열악 | yeorak | — | 11906 |
@@ -16312,7 +16312,7 @@
 | 16299 | 열화 | yeolhwa | — | 22682 |
 | 16300 | 열흘 | yeolheul | — | 10216 |
 | 16301 | 엷 | yeol | — | 26304 |
-| 16302 | 염 | yeom | — | 4511 |
+| 16302 | 염 | yeom | garam | 4511 |
 | 16303 | 염기 | yeomgi | — | 21787 |
 | 16304 | 염기서열 | yeomgiseoyeol | — | 24897 |
 | 16305 | 염두 | yeomdu | — | 10217 |
@@ -16357,7 +16357,7 @@
 | 16344 | 영광군 | yeonggwanggun | — | 21789 |
 | 16345 | 영구 | yeonggu | — | 4765 |
 | 16346 | 영국 | yeongguk | — | 933 |
-| 16347 | 영국인 | yeonggugin | — | 9202 |
+| 16347 | 영국인 | yeonggugin | orang inggris | 9202 |
 | 16348 | 영남 | yeongnam | — | 8391 |
 | 16349 | 영남대 | yeongnamdae | — | 15165 |
 | 16350 | 영덕 | yeongdeok | — | 8926 |
@@ -16398,13 +16398,13 @@
 | 16385 | 영양실조 | yeongyangsiljo | — | 24548 |
 | 16386 | 영양제 | yeongyangje | — | 22365 |
 | 16387 | 영양학 | yeongyanghak | — | 25602 |
-| 16388 | 영어 | yeongeo | — | 707 |
+| 16388 | 영어 | yeongeo | bahasa inggris | 707 |
 | 16389 | 영업 | yeongeop | — | 1304 |
 | 16390 | 영업소 | yeongeopso | — | 14051 |
-| 16391 | 영역 | yeongyeok | — | 1674 |
+| 16391 | 영역 | yeongyeok | kawasan | 1674 |
 | 16392 | 영영 | yeongyeong | — | 12467 |
 | 16393 | 영예 | yeongye | — | 8929 |
-| 16394 | 영웅 | yeongung | — | 2207 |
+| 16394 | 영웅 | yeongung | pahlawan | 2207 |
 | 16395 | 영원 | yeongwon | — | 2644 |
 | 16396 | 영원히 | yeongwonhi | — | 2208 |
 | 16397 | 영월 | yeongwol | — | 12112 |
@@ -16414,7 +16414,7 @@
 | 16401 | 영입 | yeongip | — | 5164 |
 | 16402 | 영자 | yeongja | — | 14916 |
 | 16403 | 영작 | yeongjak | — | 24229 |
-| 16404 | 영장 | yeongjang | — | 4436 |
+| 16404 | 영장 | yeongjang | surat perintah | 4436 |
 | 16405 | 영재 | yeongjae | — | 7730 |
 | 16406 | 영전 | yeongjeon | — | 25958 |
 | 16407 | 영접 | yeongjeop | — | 12468 |
@@ -16438,7 +16438,7 @@
 | 16425 | 영현 | yeonghyeon | — | 22047 |
 | 16426 | 영호 | yeongho | — | 13222 |
 | 16427 | 영혼 | yeonghon | — | 2012 |
-| 16428 | 영화 | yeonghwa | — | 248 |
+| 16428 | 영화 | yeonghwa | film | 248 |
 | 16429 | 영화관 | yeonghwagwan | — | 6577 |
 | 16430 | 영화배우 | yeonghwabaeu | — | 12666 |
 | 16431 | 영화사 | yeonghwasa | — | 12469 |
@@ -16453,7 +16453,7 @@
 | 16440 | 옆방 | yeopbang | — | 22367 |
 | 16441 | 옆집 | yeopjip | — | 7034 |
 | 16442 | 예 | ye | — | 236 |
-| 16443 | 예감 | yegam | — | 9618 |
+| 16443 | 예감 | yegam | firasat | 9618 |
 | 16444 | 예거 | yegeo | — | 19765 |
 | 16445 | 예견 | yegyeon | — | 13637 |
 | 16446 | 예고 | yego | — | 3044 |
@@ -16462,7 +16462,7 @@
 | 16449 | 예기 | yegi | — | 10510 |
 | 16450 | 예능 | yeneung | — | 2342 |
 | 16451 | 예대 | yedae | — | 25229 |
-| 16452 | 예루살렘 | yerusalrem | — | 5430 |
+| 16452 | 예루살렘 | yerusalrem | yerusalem | 5430 |
 | 16453 | 예리 | yeri | — | 10219 |
 | 16454 | 예림 | yerim | — | 25960 |
 | 16455 | 예매 | yemae | — | 6471 |
@@ -16484,7 +16484,7 @@
 | 16471 | 예뻤 | yeppeot | — | 13638 |
 | 16472 | 예쁘 | yeppeu | — | 1934 |
 | 16473 | 예쁘다 | yeppeuda | — | 17261 |
-| 16474 | 예쁜 | yeppeun | — | 1971 |
+| 16474 | 예쁜 | yeppeun | cantik | 1971 |
 | 16475 | 예쁜데 | yeppeunde | — | 18935 |
 | 16476 | 예사 | yesa | — | 20881 |
 | 16477 | 예산 | yesan | — | 2436 |
@@ -16496,7 +16496,7 @@
 | 16483 | 예성 | yeseong | — | 20882 |
 | 16484 | 예수 | yesu | — | 1759 |
 | 16485 | 예수교 | yesugyo | — | 17506 |
-| 16486 | 예술 | yesul | — | 801 |
+| 16486 | 예술 | yesul | seni | 801 |
 | 16487 | 예술가 | yesulga | — | 4282 |
 | 16488 | 예술단 | yesuldan | — | 25230 |
 | 16489 | 예술인 | yesurin | — | 20021 |
@@ -16506,10 +16506,10 @@
 | 16493 | 예습 | yeseup | — | 22994 |
 | 16494 | 예시 | yesi | — | 5249 |
 | 16495 | 예식 | yesik | — | 12667 |
-| 16496 | 예약 | yeyak | — | 1226 |
+| 16496 | 예약 | yeyak | pesanan | 1226 |
 | 16497 | 예언 | yeeon | — | 5073 |
 | 16498 | 예언자 | yeeonja | — | 11035 |
-| 16499 | 예외 | yeoe | — | 4156 |
+| 16499 | 예외 | yeoe | pengecualian | 4156 |
 | 16500 | 예용 | yeyong | — | 20022 |
 | 16501 | 예우 | yeu | — | 15168 |
 | 16502 | 예원 | yewon | — | 15629 |
@@ -16527,7 +16527,7 @@
 | 16514 | 예찬 | yechan | — | 20023 |
 | 16515 | 예천 | yecheon | — | 14494 |
 | 16516 | 예체능 | yecheneung | — | 18694 |
-| 16517 | 예측 | yecheuk | — | 2870 |
+| 16517 | 예측 | yecheuk | prediksi | 2870 |
 | 16518 | 예치 | yechi | — | 24232 |
 | 16519 | 예컨대 | yekeondae | — | 10835 |
 | 16520 | 예하 | yeha | — | 25603 |
@@ -16540,7 +16540,7 @@
 | 16527 | 옛날 | yetnal | — | 1760 |
 | 16528 | 옛말 | yetmal | — | 20603 |
 | 16529 | 옛적 | yetjeok | — | 17262 |
-| 16530 | 오 | o | — | 87 |
+| 16530 | 오 | o | lima | 87 |
 | 16531 | 오가 | oga | — | 4437 |
 | 16532 | 오감 | ogam | — | 21189 |
 | 16533 | 오갔 | ogat | — | 23599 |
@@ -16551,7 +16551,7 @@
 | 16538 | 오너 | oneo | — | 8525 |
 | 16539 | 오노 | ono | — | 13423 |
 | 16540 | 오노다 | onoda | — | 26671 |
-| 16541 | 오늘 | oneul | — | 158 |
+| 16541 | 오늘 | oneul | hari ini | 158 |
 | 16542 | 오늘날 | oneulnal | — | 2485 |
 | 16543 | 오니 | oni | — | 6366 |
 | 16544 | 오닐 | onil | — | 17508 |
@@ -16565,7 +16565,7 @@
 | 16552 | 오디 | odi | — | 9913 |
 | 16553 | 오디세이 | odisei | — | 22995 |
 | 16554 | 오디션 | odisyeon | — | 5431 |
-| 16555 | 오디오 | odio | — | 5165 |
+| 16555 | 오디오 | odio | audio | 5165 |
 | 16556 | 오딘 | odin | — | 11910 |
 | 16557 | 오뚜기 | ottugi | — | 16064 |
 | 16558 | 오라 | ora | — | 11386 |
@@ -16575,13 +16575,13 @@
 | 16562 | 오락가락 | orakgarak | — | 18468 |
 | 16563 | 오락실 | oraksil | — | 9619 |
 | 16564 | 오랑 | orang | — | 22050 |
-| 16565 | 오래 | orae | — | 681 |
+| 16565 | 오래 | orae | panjang | 681 |
 | 16566 | 오래가 | oraega | — | 16774 |
 | 16567 | 오래간만 | oraeganman | — | 23306 |
 | 16568 | 오래됐다 | oraedwaetda | — | 26903 |
 | 16569 | 오래오래 | oraeorae | — | 18469 |
 | 16570 | 오랜 | oraen | — | 2209 |
-| 16571 | 오랜만 | oraenman | — | 2770 |
+| 16571 | 오랜만 | oraenman | lama tidak berjumpa | 2770 |
 | 16572 | 오랫동안 | oraetdongan | — | 2486 |
 | 16573 | 오랫만 | oraetman | — | 20025 |
 | 16574 | 오레 | ore | — | 12669 |
@@ -16591,18 +16591,18 @@
 | 16578 | 오로라 | orora | — | 9620 |
 | 16579 | 오로지 | oroji | — | 6367 |
 | 16580 | 오롯 | orot | — | 20026 |
-| 16581 | 오류 | oryu | — | 3146 |
+| 16581 | 오류 | oryu | kesalahan | 3146 |
 | 16582 | 오르 | oreu | — | 1640 |
 | 16583 | 오르간 | oreugan | — | 20604 |
 | 16584 | 오른 | oreun | kanan | 4283 |
 | 16585 | 오른다 | oreunda | — | 10221 |
 | 16586 | 오른발 | oreunbal | — | 17509 |
-| 16587 | 오른손 | oreunson | — | 8253 |
+| 16587 | 오른손 | oreunson | tangan kanan | 8253 |
 | 16588 | 오른쪽 | oreunjjok | — | 1702 |
 | 16589 | 오른팔 | oreunpal | — | 13424 |
 | 16590 | 오른편 | oreunpyeon | — | 18937 |
 | 16591 | 오름 | oreum | — | 7601 |
-| 16592 | 오리 | ori | — | 3759 |
+| 16592 | 오리 | ori | bebek | 3759 |
 | 16593 | 오리건 | origeon | — | 24549 |
 | 16594 | 오리엔탈 | oriental | — | 25605 |
 | 16595 | 오리엔트 | orienteu | — | 24900 |
@@ -16614,7 +16614,7 @@
 | 16601 | 오마 | oma | — | 6905 |
 | 16602 | 오마이 | omai | — | 10666 |
 | 16603 | 오마이갓 | omaigat | — | 16776 |
-| 16604 | 오만 | oman | — | 5620 |
+| 16604 | 오만 | oman | oman | 5620 |
 | 16605 | 오메 | ome | — | 15630 |
 | 16606 | 오메가 | omega | — | 7732 |
 | 16607 | 오명 | omyeong | — | 22368 |
@@ -16629,7 +16629,7 @@
 | 16616 | 오바마 | obama | — | 6578 |
 | 16617 | 오버 | obeo | — | 2594 |
 | 16618 | 오버레이 | obeorei | — | 25231 |
-| 16619 | 오보 | obo | — | 9335 |
+| 16619 | 오보 | obo | disinformasi | 9335 |
 | 16620 | 오봉 | obong | — | 24550 |
 | 16621 | 오브 | obeu | — | 2926 |
 | 16622 | 오브라이언 | obeuraieon | — | 17730 |
@@ -16640,7 +16640,7 @@
 | 16627 | 오빤 | oppan | — | 13844 |
 | 16628 | 오사 | osa | — | 18696 |
 | 16629 | 오사무 | osamu | — | 18939 |
-| 16630 | 오사카 | osaka | — | 1935 |
+| 16630 | 오사카 | osaka | osaka | 1935 |
 | 16631 | 오산 | osan | — | 6906 |
 | 16632 | 오산시 | osansi | — | 22369 |
 | 16633 | 오색 | osaek | — | 23917 |
@@ -16658,7 +16658,7 @@
 | 16645 | 오스카 | oseuka | — | 7148 |
 | 16646 | 오스트 | oseuteu | — | 16065 |
 | 16647 | 오스트레일리아 | oseuteureilria | — | 16283 |
-| 16648 | 오스트리아 | oseuteuria | — | 6787 |
+| 16648 | 오스트리아 | oseuteuria | austria | 6787 |
 | 16649 | 오스틴 | oseutin | — | 11723 |
 | 16650 | 오슬로 | oseulro | — | 24901 |
 | 16651 | 오승환 | oseunghwan | — | 18697 |
@@ -16690,7 +16690,7 @@
 | 16677 | 오즈 | ojeu | — | 7480 |
 | 16678 | 오지 | oji | — | 7363 |
 | 16679 | 오지마 | ojima | — | 14497 |
-| 16680 | 오직 | ojik | — | 2379 |
+| 16680 | 오직 | ojik | hanya | 2379 |
 | 16681 | 오진 | ojin | — | 20027 |
 | 16682 | 오징어 | ojingeo | — | 7035 |
 | 16683 | 오차 | ocha | — | 12113 |
@@ -16698,9 +16698,9 @@
 | 16685 | 오창 | ochang | — | 20605 |
 | 16686 | 오카 | oka | — | 17968 |
 | 16687 | 오케스트라 | okeseuteura | — | 6265 |
-| 16688 | 오케이 | okei | — | 7862 |
+| 16688 | 오케이 | okei | oke | 7862 |
 | 16689 | 오코너 | okoneo | — | 22051 |
-| 16690 | 오크 | okeu | — | 7364 |
+| 16690 | 오크 | okeu | gergasi | 7364 |
 | 16691 | 오클라호마 | okeulrahoma | — | 20028 |
 | 16692 | 오클랜드 | okeulraendeu | — | 11037 |
 | 16693 | 오키 | oki | — | 8659 |
@@ -16710,14 +16710,14 @@
 | 16697 | 오타쿠 | otaku | — | 14053 |
 | 16698 | 오토 | oto | — | 4284 |
 | 16699 | 오토메 | otome | — | 25608 |
-| 16700 | 오토바이 | otobai | — | 6579 |
+| 16700 | 오토바이 | otobai | sepeda motor | 6579 |
 | 16701 | 오티스 | otiseu | — | 26308 |
 | 16702 | 오판 | opan | — | 26673 |
 | 16703 | 오퍼 | opeo | — | 21795 |
-| 16704 | 오페라 | opera | — | 5250 |
+| 16704 | 오페라 | opera | opera | 5250 |
 | 16705 | 오프 | opeu | — | 4438 |
 | 16706 | 오프닝 | opeuning | — | 4208 |
-| 16707 | 오프라인 | opeurain | — | 6266 |
+| 16707 | 오프라인 | opeurain | luring | 6266 |
 | 16708 | 오픈 | opeun | — | 1305 |
 | 16709 | 오피 | opi | — | 5432 |
 | 16710 | 오피셜 | opisyeol | — | 17510 |
@@ -16726,15 +16726,15 @@
 | 16713 | 오하 | oha | — | 14917 |
 | 16714 | 오하라 | ohara | — | 16066 |
 | 16715 | 오하이오 | ohaio | — | 15169 |
-| 16716 | 오해 | ohae | — | 2595 |
+| 16716 | 오해 | ohae | kesalahpahaman | 2595 |
 | 16717 | 오행 | ohaeng | — | 23308 |
 | 16718 | 오호 | oho | — | 12670 |
-| 16719 | 오후 | ohu | — | 779 |
+| 16719 | 오후 | ohu | sore | 779 |
 | 16720 | 오히려 | ohiryeo | — | 1972 |
-| 16721 | 옥 | ok | — | 4018 |
+| 16721 | 옥 | ok | giok | 4018 |
 | 16722 | 옥상 | oksang | — | 6473 |
 | 16723 | 옥션 | oksyeon | — | 12845 |
-| 16724 | 옥수수 | oksusu | — | 5621 |
+| 16724 | 옥수수 | oksusu | jagung | 5621 |
 | 16725 | 옥스퍼드 | okseupeodeu | — | 16285 |
 | 16726 | 옥스포드 | okseupodeu | — | 18698 |
 | 16727 | 옥시 | oksi | — | 15845 |
@@ -16818,8 +16818,8 @@
 | 16805 | 올려진 | olryeojin | — | 26675 |
 | 16806 | 올렸 | olryeot | — | 2210 |
 | 16807 | 올리 | olri | — | 1416 |
-| 16808 | 올리버 | olribeo | — | 7733 |
-| 16809 | 올리브 | olribeu | — | 6788 |
+| 16808 | 올리버 | olribeo | oliver | 7733 |
+| 16809 | 올리브 | olribeu | zaitun | 6788 |
 | 16810 | 올리브유 | olribeuyu | — | 23919 |
 | 16811 | 올리비아 | olribia | — | 14267 |
 | 16812 | 올린 | olrin | — | 3105 |
@@ -16858,12 +16858,12 @@
 | 16845 | 옵션 | opsyeon | — | 4995 |
 | 16846 | 옵스 | opseu | — | 25610 |
 | 16847 | 옵티머스 | optimeoseu | — | 10376 |
-| 16848 | 옷 | ot | — | 648 |
+| 16848 | 옷 | ot | pakaian | 648 |
 | 16849 | 옷감 | otgam | — | 22373 |
 | 16850 | 옷걸이 | otgeori | — | 21193 |
 | 16851 | 옷깃 | otgit | — | 22374 |
 | 16852 | 옷자락 | otjarak | — | 24234 |
-| 16853 | 옷장 | otjang | — | 7252 |
+| 16853 | 옷장 | otjang | lemari pakaian | 7252 |
 | 16854 | 옷차림 | otcharim | — | 12672 |
 | 16855 | 옹 | ong | — | 4918 |
 | 16856 | 옹기 | onggi | — | 25235 |
@@ -16888,8 +16888,8 @@
 | 16875 | 와이즈 | waijeu | — | 13643 |
 | 16876 | 와이키키 | waikiki | — | 26313 |
 | 16877 | 와이파이 | waipai | — | 7150 |
-| 16878 | 와이프 | waipeu | — | 8003 |
-| 16879 | 와인 | wain | — | 2487 |
+| 16878 | 와이프 | waipeu | istri | 8003 |
+| 16879 | 와인 | wain | anggur | 2487 |
 | 16880 | 와일더 | waildeo | — | 25237 |
 | 16881 | 와일드 | waildeu | — | 7864 |
 | 16882 | 와일드카드 | waildeukadeu | — | 23309 |
@@ -16916,7 +16916,7 @@
 | 16903 | 완두콩 | wandukong | — | 24553 |
 | 16904 | 완료 | wanryo | — | 1507 |
 | 16905 | 완만 | wanman | — | 14697 |
-| 16906 | 완벽 | wanbyeok | — | 952 |
+| 16906 | 완벽 | wanbyeok | kesempurnaan | 952 |
 | 16907 | 완벽히 | wanbyeokhi | — | 9781 |
 | 16908 | 완비 | wanbi | — | 14268 |
 | 16909 | 완성 | wanseong | — | 1331 |
@@ -16924,14 +16924,14 @@
 | 16911 | 완수 | wansu | — | 8794 |
 | 16912 | 완승 | wanseung | — | 21500 |
 | 16913 | 완장 | wanjang | — | 25964 |
-| 16914 | 완전 | wanjeon | — | 593 |
+| 16914 | 완전 | wanjeon | kesempurnaan | 593 |
 | 16915 | 완전체 | wanjeonche | — | 21195 |
-| 16916 | 완전히 | wanjeonhi | — | 1134 |
+| 16916 | 완전히 | wanjeonhi | sama sekali | 1134 |
 | 16917 | 완주 | wanju | — | 9914 |
 | 16918 | 완주군 | wanjugun | — | 18220 |
 | 16919 | 완충 | wanchung | — | 19193 |
 | 16920 | 완치 | wanchi | — | 11205 |
-| 16921 | 완화 | wanhwa | — | 5622 |
+| 16921 | 완화 | wanhwa | paliatif | 5622 |
 | 16922 | 왈 | wal | — | 6789 |
 | 16923 | 왈츠 | walcheu | — | 20608 |
 | 16924 | 왓 | wat | — | 8004 |
@@ -16942,11 +16942,11 @@
 | 16929 | 왔으나 | wasseuna | — | 14269 |
 | 16930 | 왔으니 | wasseuni | — | 14698 |
 | 16931 | 왔으며 | wasseumyeo | — | 9782 |
-| 16932 | 왕 | wang | — | 543 |
+| 16932 | 왕 | wang | raja | 543 |
 | 16933 | 왕가 | wangga | — | 16532 |
 | 16934 | 왕건 | wanggeon | — | 26316 |
-| 16935 | 왕관 | wanggwan | — | 8117 |
-| 16936 | 왕국 | wangguk | — | 2871 |
+| 16935 | 왕관 | wanggwan | mahkota | 8117 |
+| 16936 | 왕국 | wangguk | kerajaan | 2871 |
 | 16937 | 왕궁 | wanggung | — | 13847 |
 | 16938 | 왕권 | wanggwon | — | 15848 |
 | 16939 | 왕년 | wangnyeon | — | 26317 |
@@ -16961,11 +16961,11 @@
 | 16948 | 왕성 | wangseong | — | 9915 |
 | 16949 | 왕세자 | wangseja | — | 14055 |
 | 16950 | 왕시 | wangsi | — | 22998 |
-| 16951 | 왕실 | wangsil | — | 7865 |
+| 16951 | 왕실 | wangsil | keluarga kerajaan | 7865 |
 | 16952 | 왕십리 | wangsipri | — | 16780 |
 | 16953 | 왕위 | wangwi | — | 9052 |
 | 16954 | 왕인 | wangin | — | 23604 |
-| 16955 | 왕자 | wangja | — | 1538 |
+| 16955 | 왕자 | wangja | pangeran | 1538 |
 | 16956 | 왕전 | wangjeon | — | 19768 |
 | 16957 | 왕정 | wangjeong | — | 26318 |
 | 16958 | 왕조 | wangjo | — | 8118 |
@@ -16975,7 +16975,7 @@
 | 16962 | 왕후 | wanghu | — | 13848 |
 | 16963 | 왜 | wae | — | 114 |
 | 16964 | 왜간을 | waeganeul | — | 26906 |
-| 16965 | 왜곡 | waegok | — | 4285 |
+| 16965 | 왜곡 | waegok | kekerasan | 4285 |
 | 16966 | 왜구 | waegu | — | 21196 |
 | 16967 | 왜냐면 | waenyamyeon | — | 4209 |
 | 16968 | 왜냐하면 | waenyahamyeon | — | 3502 |
@@ -16992,11 +16992,11 @@
 | 16979 | 외관 | oegwan | — | 7735 |
 | 16980 | 외교 | oegyo | — | 2771 |
 | 16981 | 외교관 | oegyogwan | — | 11387 |
-| 16982 | 외교부 | oegyobu | — | 9622 |
+| 16982 | 외교부 | oegyobu | kementerian luar negeri | 9622 |
 | 16983 | 외교통상부 | oegyotongsangbu | — | 25611 |
 | 16984 | 외국 | oeguk | — | 1973 |
-| 16985 | 외국어 | oegugeo | — | 5075 |
-| 16986 | 외국인 | oegugin | — | 1508 |
+| 16985 | 외국어 | oegugeo | bahasa asing | 5075 |
+| 16986 | 외국인 | oegugin | orang asing | 1508 |
 | 16987 | 외노 | oeno | — | 24554 |
 | 16988 | 외대 | oedae | — | 23605 |
 | 16989 | 외도 | oedo | — | 14699 |
@@ -17050,24 +17050,24 @@
 | 17037 | 외할머니 | oehalmeoni | — | 18942 |
 | 17038 | 외할아버지 | oeharabeoji | — | 25238 |
 | 17039 | 외향 | oehyang | — | 24238 |
-| 17040 | 외형 | oehyeong | — | 8255 |
+| 17040 | 외형 | oehyeong | pandangi | 8255 |
 | 17041 | 외화 | oehwa | — | 12675 |
 | 17042 | 외환 | oehwan | — | 12290 |
 | 17043 | 왼 | oen | kiri | 23312 |
 | 17044 | 왼발 | oenbal | — | 15850 |
 | 17045 | 왼손 | oenson | — | 7366 |
 | 17046 | 왼손잡이 | oensonjabi | — | 17020 |
-| 17047 | 왼쪽 | oenjjok | — | 1604 |
+| 17047 | 왼쪽 | oenjjok | kiri | 1604 |
 | 17048 | 왼팔 | oenpal | — | 20609 |
 | 17049 | 왼편 | oenpyeon | — | 17734 |
 | 17050 | 요 | yo | — | 43 |
-| 17051 | 요가 | yoga | — | 6369 |
+| 17051 | 요가 | yoga | yoga | 6369 |
 | 17052 | 요강 | yogang | — | 24239 |
 | 17053 | 요거 | yogeo | — | 15633 |
 | 17054 | 요건 | yogeon | — | 6094 |
 | 17055 | 요것 | yogeot | — | 23921 |
 | 17056 | 요격 | yogyeok | — | 22056 |
-| 17057 | 요괴 | yogoe | — | 5076 |
+| 17057 | 요괴 | yogoe | ruh | 5076 |
 | 17058 | 요구 | yogu | — | 915 |
 | 17059 | 요구르트 | yogureuteu | — | 15387 |
 | 17060 | 요구사항 | yogusahang | — | 20610 |
@@ -17086,13 +17086,13 @@
 | 17073 | 요르단 | yoreudan | — | 13425 |
 | 17074 | 요리 | yori | — | 1135 |
 | 17075 | 요리법 | yoribeop | — | 22999 |
-| 17076 | 요리사 | yorisa | — | 7367 |
+| 17076 | 요리사 | yorisa | koki | 7367 |
 | 17077 | 요망 | yomang | — | 18222 |
 | 17078 | 요미 | yomi | — | 13033 |
 | 17079 | 요미우리 | yomiuri | — | 20307 |
-| 17080 | 요법 | yobeop | — | 5922 |
+| 17080 | 요법 | yobeop | terapi | 5922 |
 | 17081 | 요상한 | yosanghan | — | 26321 |
-| 17082 | 요새 | yosae | — | 2092 |
+| 17082 | 요새 | yosae | benteng | 2092 |
 | 17083 | 요샌 | yosaen | — | 22691 |
 | 17084 | 요서 | yoseo | — | 25966 |
 | 17085 | 요셉 | yosep | — | 9204 |
@@ -17106,7 +17106,7 @@
 | 17093 | 요요 | yoyo | — | 15634 |
 | 17094 | 요우 | you | — | 22375 |
 | 17095 | 요원 | yowon | — | 1828 |
-| 17096 | 요인 | yoin | — | 3693 |
+| 17096 | 요인 | yoin | faktor | 3693 |
 | 17097 | 요일 | yoil | — | 9917 |
 | 17098 | 요점 | yojeom | — | 17512 |
 | 17099 | 요정 | yojeong | — | 3258 |
@@ -17124,26 +17124,26 @@
 | 17111 | 요트 | yoteu | — | 8256 |
 | 17112 | 요하 | yoha | — | 12677 |
 | 17113 | 요하네스 | yohaneseu | — | 19769 |
-| 17114 | 요한 | yohan | — | 4210 |
+| 17114 | 요한 | yohan | yohanes | 4210 |
 | 17115 | 요한복음 | yohanbogeum | — | 22693 |
 | 17116 | 욕 | yok | — | 2738 |
 | 17117 | 욕구 | yokgu | — | 5433 |
 | 17118 | 욕망 | yokmang | — | 4439 |
 | 17119 | 욕먹 | yokmeok | — | 25239 |
 | 17120 | 욕설 | yokseol | — | 8528 |
-| 17121 | 욕실 | yoksil | — | 7484 |
+| 17121 | 욕실 | yoksil | kamar mandi | 7484 |
 | 17122 | 욕심 | yoksim | — | 4513 |
 | 17123 | 욕정 | yokjeong | — | 24904 |
-| 17124 | 욕조 | yokjo | — | 8119 |
+| 17124 | 욕조 | yokjo | bak mandi | 8119 |
 | 17125 | 욕조만 | yokjoman | — | 26907 |
 | 17126 | 욘 | yon | — | 8120 |
 | 17127 | 욜 | yol | — | 16782 |
 | 17128 | 욤 | yom | — | 18703 |
 | 17129 | 욥 | yop | — | 12473 |
 | 17130 | 용 | yong | — | 310 |
-| 17131 | 용감 | yonggam | — | 6791 |
+| 17131 | 용감 | yonggam | keberanian | 6791 |
 | 17132 | 용건 | yonggeon | — | 26680 |
-| 17133 | 용기 | yonggi | — | 2245 |
+| 17133 | 용기 | yonggi | keberanian | 2245 |
 | 17134 | 용납 | yongnap | — | 8006 |
 | 17135 | 용도 | yongdo | — | 3813 |
 | 17136 | 용돈 | yongdon | — | 11206 |
@@ -17153,11 +17153,11 @@
 | 17140 | 용모 | yongmo | — | 25240 |
 | 17141 | 용문 | yongmun | — | 24240 |
 | 17142 | 용법 | yongbeop | — | 18223 |
-| 17143 | 용병 | yongbyeong | — | 7867 |
+| 17143 | 용병 | yongbyeong | tentara bayaran | 7867 |
 | 17144 | 용사 | yongsa | — | 7368 |
 | 17145 | 용산 | yongsan | — | 4766 |
 | 17146 | 용산구 | yongsangu | — | 10377 |
-| 17147 | 용서 | yongseo | — | 3045 |
+| 17147 | 용서 | yongseo | grasi | 3045 |
 | 17148 | 용선 | yongseon | — | 25241 |
 | 17149 | 용성 | yongseong | — | 23314 |
 | 17150 | 용수 | yongsu | — | 11040 |
@@ -17183,12 +17183,12 @@
 | 17170 | 우 | u | — | 893 |
 | 17171 | 우가 | uga | — | 16535 |
 | 17172 | 우간다 | uganda | — | 21799 |
-| 17173 | 우기 | ugi | — | 9623 |
+| 17173 | 우기 | ugi | musim hujan | 9623 |
 | 17174 | 우니 | uni | — | 14271 |
 | 17175 | 우다 | uda | — | 24905 |
 | 17176 | 우대 | udae | — | 7369 |
 | 17177 | 우도 | udo | — | 14272 |
-| 17178 | 우동 | udong | — | 9339 |
+| 17178 | 우동 | udong | udon | 9339 |
 | 17179 | 우두머리 | udumeori | — | 11728 |
 | 17180 | 우드 | udeu | — | 4997 |
 | 17181 | 우디 | udi | — | 17513 |
@@ -17226,14 +17226,14 @@
 | 17213 | 우분투 | ubuntu | — | 20612 |
 | 17214 | 우비 | ubi | — | 25244 |
 | 17215 | 우사 | usa | — | 15172 |
-| 17216 | 우산 | usan | — | 5735 |
+| 17216 | 우산 | usan | payung | 5735 |
 | 17217 | 우상 | usang | — | 6685 |
 | 17218 | 우석 | useok | — | 15173 |
-| 17219 | 우선 | useon | — | 1734 |
+| 17219 | 우선 | useon | prioritas | 1734 |
 | 17220 | 우선시 | useonsi | — | 17266 |
 | 17221 | 우성 | useong | — | 12849 |
 | 17222 | 우세 | use | — | 9624 |
-| 17223 | 우수 | usu | — | 1136 |
+| 17223 | 우수 | usu | air hujan | 1136 |
 | 17224 | 우스 | useu | — | 7253 |
 | 17225 | 우스꽝 | useukkwang | — | 21504 |
 | 17226 | 우스운 | useuun | — | 21505 |
@@ -17250,7 +17250,7 @@
 | 17237 | 우어 | ueo | — | 19478 |
 | 17238 | 우엉 | ueong | — | 26324 |
 | 17239 | 우여곡절 | uyeogokjeol | — | 16536 |
-| 17240 | 우연 | uyeon | — | 5434 |
+| 17240 | 우연 | uyeon | kebetulan | 5434 |
 | 17241 | 우연히 | uyeonhi | — | 4086 |
 | 17242 | 우영 | uyeong | — | 25245 |
 | 17243 | 우와 | uwa | — | 4286 |
@@ -17261,11 +17261,11 @@
 | 17248 | 우월 | uwol | — | 9626 |
 | 17249 | 우월주의 | uwoljuui | — | 24561 |
 | 17250 | 우위 | uwi | — | 7370 |
-| 17251 | 우유 | uyu | — | 3569 |
+| 17251 | 우유 | uyu | susu | 3569 |
 | 17252 | 우의 | uui | — | 18945 |
 | 17253 | 우이 | ui | — | 13427 |
 | 17254 | 우익 | uik | — | 10227 |
-| 17255 | 우정 | ujeong | — | 3761 |
+| 17255 | 우정 | ujeong | persahabatan | 3761 |
 | 17256 | 우정사업본부 | ujeongsaeopbonbu | — | 25967 |
 | 17257 | 우주 | uju | — | 708 |
 | 17258 | 우주복 | ujubok | — | 21800 |
@@ -17277,14 +17277,14 @@
 | 17264 | 우지 | uji | — | 6268 |
 | 17265 | 우진 | ujin | — | 12291 |
 | 17266 | 우천 | ucheon | — | 23315 |
-| 17267 | 우체국 | ucheguk | — | 5435 |
+| 17267 | 우체국 | ucheguk | kantor pos | 5435 |
 | 17268 | 우측 | ucheuk | — | 5533 |
 | 17269 | 우치 | uchi | — | 8008 |
 | 17270 | 우크라 | ukeura | — | 11389 |
 | 17271 | 우크라이나 | ukeuraina | — | 19197 |
 | 17272 | 우타 | uta | — | 13850 |
 | 17273 | 우파 | upa | — | 9205 |
-| 17274 | 우편 | upyeon | — | 2597 |
+| 17274 | 우편 | upyeon | pos | 2597 |
 | 17275 | 우편물 | upyeonmul | — | 13851 |
 | 17276 | 우편번호 | upyeonbeonho | — | 22057 |
 | 17277 | 우표 | upyo | — | 9206 |
@@ -17296,7 +17296,7 @@
 | 17283 | 우회전 | uhoejeon | — | 16068 |
 | 17284 | 우후 | uhu | — | 14702 |
 | 17285 | 욱 | uk | — | 6095 |
-| 17286 | 운 | un | — | 1306 |
+| 17286 | 운 | un | keberuntungan | 1306 |
 | 17287 | 운다 | unda | — | 17267 |
 | 17288 | 운동 | undong | — | 457 |
 | 17289 | 운동가 | undongga | — | 6096 |
@@ -17308,7 +17308,7 @@
 | 17295 | 운명 | unmyeong | — | 2246 |
 | 17296 | 운반 | unban | — | 5736 |
 | 17297 | 운석 | unseok | — | 13646 |
-| 17298 | 운세 | unse | — | 9783 |
+| 17298 | 운세 | unse | horoskop | 9783 |
 | 17299 | 운송 | unsong | — | 4287 |
 | 17300 | 운수 | unsu | — | 9627 |
 | 17301 | 운영 | unyeong | — | 496 |
@@ -17321,7 +17321,7 @@
 | 17308 | 운전사 | unjeonsa | — | 10669 |
 | 17309 | 운전석 | unjeonseok | — | 16288 |
 | 17310 | 운전수 | unjeonsu | — | 24562 |
-| 17311 | 운전자 | unjeonja | — | 6909 |
+| 17311 | 운전자 | unjeonja | sopir | 6909 |
 | 17312 | 운정 | unjeong | — | 23923 |
 | 17313 | 운하 | unha | — | 12474 |
 | 17314 | 운항 | unhang | — | 5737 |
@@ -17343,7 +17343,7 @@
 | 17330 | 울산 | ulsan | — | 1642 |
 | 17331 | 울산광역시 | ulsangwangyeoksi | — | 22376 |
 | 17332 | 울산시 | ulsansi | — | 19479 |
-| 17333 | 울음 | ureum | — | 6910 |
+| 17333 | 울음 | ureum | lolong | 6910 |
 | 17334 | 울적 | uljeok | — | 25615 |
 | 17335 | 울주 | ulju | — | 21199 |
 | 17336 | 울주군 | uljugun | — | 23924 |
@@ -17398,7 +17398,7 @@
 | 17385 | 워싱턴 | wosingteon | — | 2819 |
 | 17386 | 워싱턴주 | wosingteonju | — | 24563 |
 | 17387 | 워즈 | wojeu | — | 4440 |
-| 17388 | 워치 | wochi | — | 3436 |
+| 17388 | 워치 | wochi | jam tangan | 3436 |
 | 17389 | 워커 | wokeo | — | 6580 |
 | 17390 | 워커힐 | wokeohil | — | 20889 |
 | 17391 | 워크 | wokeu | — | 6687 |
@@ -17441,13 +17441,13 @@
 | 17428 | 원론 | wonron | — | 21801 |
 | 17429 | 원료 | wonryo | — | 8662 |
 | 17430 | 원룸 | wonrum | — | 13036 |
-| 17431 | 원리 | wonri | — | 3260 |
+| 17431 | 원리 | wonri | prinsip | 3260 |
 | 17432 | 원만 | wonman | — | 14057 |
 | 17433 | 원망 | wonmang | — | 7371 |
 | 17434 | 원문 | wonmun | — | 7604 |
 | 17435 | 원반 | wonban | — | 24566 |
 | 17436 | 원법 | wonbeop | — | 20616 |
-| 17437 | 원본 | wonbon | — | 4212 |
+| 17437 | 원본 | wonbon | orisinal | 4212 |
 | 17438 | 원봉 | wonbong | — | 23612 |
 | 17439 | 원부 | wonbu | — | 18227 |
 | 17440 | 원빈 | wonbin | — | 22696 |
@@ -17465,7 +17465,7 @@
 | 17452 | 원수 | wonsu | — | 5835 |
 | 17453 | 원숭이 | wonsungi | — | 5535 |
 | 17454 | 원스 | wonseu | — | 15389 |
-| 17455 | 원시 | wonsi | — | 8663 |
+| 17455 | 원시 | wonsi | rabun dekat | 8663 |
 | 17456 | 원시인 | wonsiin | — | 25618 |
 | 17457 | 원심 | wonsim | — | 12292 |
 | 17458 | 원아 | wona | — | 24567 |
@@ -17479,11 +17479,11 @@
 | 17466 | 원음 | woneum | — | 22063 |
 | 17467 | 원이 | woni | — | 25247 |
 | 17468 | 원인 | wonin | — | 1382 |
-| 17469 | 원자 | wonja | — | 6911 |
+| 17469 | 원자 | wonja | atom | 6911 |
 | 17470 | 원자력 | wonjaryeok | — | 4769 |
 | 17471 | 원자로 | wonjaro | — | 10671 |
 | 17472 | 원자재 | wonjajae | — | 24243 |
-| 17473 | 원작 | wonjak | — | 3206 |
+| 17473 | 원작 | wonjak | orisinal | 3206 |
 | 17474 | 원작자 | wonjakja | — | 13230 |
 | 17475 | 원장 | wonjang | — | 2772 |
 | 17476 | 원전 | wonjeon | — | 4514 |
@@ -17494,14 +17494,14 @@
 | 17481 | 원조 | wonjo | — | 5536 |
 | 17482 | 원죄 | wonjoe | — | 23318 |
 | 17483 | 원주 | wonju | — | 4920 |
-| 17484 | 원주민 | wonjumin | — | 6792 |
+| 17484 | 원주민 | wonjumin | aborigin | 6792 |
 | 17485 | 원주시 | wonjusi | — | 18228 |
 | 17486 | 원진 | wonjin | — | 21200 |
 | 17487 | 원천 | woncheon | — | 7156 |
 | 17488 | 원청 | woncheong | — | 26687 |
 | 17489 | 원초 | woncho | — | 15638 |
 | 17490 | 원치 | wonchi | — | 7736 |
-| 17491 | 원칙 | wonchik | — | 2297 |
+| 17491 | 원칙 | wonchik | prinsip | 2297 |
 | 17492 | 원탁 | wontak | — | 20617 |
 | 17493 | 원통 | wontong | — | 14922 |
 | 17494 | 원투 | wontu | — | 21510 |
@@ -17523,14 +17523,14 @@
 | 17510 | 원회 | wonhoe | — | 21511 |
 | 17511 | 원흉 | wonhyung | — | 25970 |
 | 17512 | 월 | wol | — | 47 |
-| 17513 | 월간 | wolgan | — | 5738 |
+| 17513 | 월간 | wolgan | bulan | 5738 |
 | 17514 | 월경 | wolgyeong | — | 16072 |
 | 17515 | 월광 | wolgwang | — | 24244 |
-| 17516 | 월급 | wolgeup | — | 4515 |
+| 17516 | 월급 | wolgeup | gaji | 4515 |
 | 17517 | 월남 | wolnam | — | 12476 |
 | 17518 | 월동 | woldong | — | 25620 |
 | 17519 | 월드 | woldeu | — | 1001 |
-| 17520 | 월드컵 | woldeukeop | — | 2343 |
+| 17520 | 월드컵 | woldeukeop | piala dunia | 2343 |
 | 17521 | 월등 | woldeung | — | 25971 |
 | 17522 | 월등히 | woldeunghi | — | 26327 |
 | 17523 | 월리 | wolri | — | 21201 |
@@ -17542,7 +17542,7 @@
 | 17529 | 월스트리트 | wolseuteuriteu | — | 17517 |
 | 17530 | 월시 | wolsi | — | 23003 |
 | 17531 | 월식 | wolsik | — | 23004 |
-| 17532 | 월요일 | woryoil | — | 3320 |
+| 17532 | 월요일 | woryoil | senin | 3320 |
 | 17533 | 월요일이라고 | woryoirirago | — | 26909 |
 | 17534 | 월터 | wolteo | — | 8010 |
 | 17535 | 월트 | wolteu | — | 11548 |
@@ -17581,7 +17581,7 @@
 | 17568 | 웹 | wep | — | 760 |
 | 17569 | 웹스터 | wepseuteo | — | 20032 |
 | 17570 | 웹진 | wepjin | — | 14058 |
-| 17571 | 웹툰 | weptun | — | 3643 |
+| 17571 | 웹툰 | weptun | webtun | 3643 |
 | 17572 | 위 | wi | — | 119 |
 | 17573 | 위계 | wigye | — | 14502 |
 | 17574 | 위급 | wigeup | — | 13231 |
@@ -17604,7 +17604,7 @@
 | 17591 | 위법 | wibeop | — | 9345 |
 | 17592 | 위산 | wisan | — | 24245 |
 | 17593 | 위상 | wisang | — | 4998 |
-| 17594 | 위생 | wisaeng | — | 7372 |
+| 17594 | 위생 | wisaeng | kebersihan | 7372 |
 | 17595 | 위선 | wiseon | — | 11914 |
 | 17596 | 위성 | wiseong | — | 3207 |
 | 17597 | 위세 | wise | — | 24246 |
@@ -17613,19 +17613,19 @@
 | 17600 | 위시 | wisi | — | 11552 |
 | 17601 | 위아래 | wiarae | — | 13650 |
 | 17602 | 위안 | wian | — | 6372 |
-| 17603 | 위안부 | wianbu | — | 5077 |
+| 17603 | 위안부 | wianbu | wanita penghibur | 5077 |
 | 17604 | 위암 | wiam | — | 19199 |
 | 17605 | 위엄 | wieom | — | 11730 |
 | 17606 | 위업 | wieop | — | 20618 |
 | 17607 | 위원 | wiwon | — | 1354 |
-| 17608 | 위원장 | wiwonjang | — | 1254 |
+| 17608 | 위원장 | wiwonjang | ketua | 1254 |
 | 17609 | 위원회 | wiwonhoe | — | 594 |
 | 17610 | 위인 | wiin | — | 13854 |
-| 17611 | 위임 | wiim | — | 7255 |
+| 17611 | 위임 | wiim | mandat | 7255 |
 | 17612 | 위자료 | wijaryo | — | 21203 |
 | 17613 | 위장 | wijang | — | 4516 |
 | 17614 | 위젯 | wijet | — | 23005 |
-| 17615 | 위조 | wijo | — | 7040 |
+| 17615 | 위조 | wijo | pemalsuan | 7040 |
 | 17616 | 위주 | wiju | — | 2739 |
 | 17617 | 위즈 | wijeu | — | 11915 |
 | 17618 | 위증 | wijeung | — | 20311 |
@@ -17634,10 +17634,10 @@
 | 17621 | 위축 | wichuk | — | 12852 |
 | 17622 | 위츠 | wicheu | — | 23928 |
 | 17623 | 위층 | wicheung | — | 16538 |
-| 17624 | 위치 | wichi | — | 422 |
+| 17624 | 위치 | wichi | tempat | 422 |
 | 17625 | 위크 | wikeu | — | 8664 |
 | 17626 | 위클리 | wikeulri | — | 18710 |
-| 17627 | 위키 | wiki | — | 5837 |
+| 17627 | 위키 | wiki | wiki | 5837 |
 | 17628 | 위키백과 | wikibaekgwa | — | 17520 |
 | 17629 | 위탁 | witak | — | 4839 |
 | 17630 | 위태 | witae | — | 10228 |
@@ -17653,8 +17653,8 @@
 | 17640 | 위화감 | wihwagam | — | 25621 |
 | 17641 | 윅 | wik | — | 13429 |
 | 17642 | 윅스 | wikseu | — | 21512 |
-| 17643 | 윈 | win | — | 4441 |
-| 17644 | 윈도 | windo | — | 9346 |
+| 17643 | 윈 | win | wina | 4441 |
+| 17644 | 윈도 | windo | jendela | 9346 |
 | 17645 | 윈도우 | windou | — | 3208 |
 | 17646 | 윈드 | windeu | — | 11916 |
 | 17647 | 윈스턴 | winseuteon | — | 13430 |
@@ -17666,7 +17666,7 @@
 | 17653 | 윌리스 | wilriseu | — | 12293 |
 | 17654 | 윌리엄 | wilrieom | — | 5079 |
 | 17655 | 윌리엄스 | wilrieomseu | — | 7869 |
-| 17656 | 윌슨 | wilseun | — | 5171 |
+| 17656 | 윌슨 | wilseun | wilson | 5171 |
 | 17657 | 윔블던 | wimbeuldeon | — | 22697 |
 | 17658 | 윗 | wit | — | 4288 |
 | 17659 | 윗부분 | witbubun | — | 15851 |
@@ -17675,7 +17675,7 @@
 | 17662 | 윙 | wing | — | 3762 |
 | 17663 | 윙스 | wingseu | — | 14704 |
 | 17664 | 윙크 | wingkeu | — | 10072 |
-| 17665 | 유 | yu | — | 916 |
+| 17665 | 유 | yu | minyak | 916 |
 | 17666 | 유가 | yuga | — | 8795 |
 | 17667 | 유가족 | yugajok | — | 8259 |
 | 17668 | 유가증권 | yugajeunggwon | — | 20894 |
@@ -17694,9 +17694,9 @@
 | 17681 | 유교 | yugyo | — | 9210 |
 | 17682 | 유구 | yugu | — | 15852 |
 | 17683 | 유권 | yugwon | — | 20896 |
-| 17684 | 유권자 | yugwonja | — | 8125 |
+| 17684 | 유권자 | yugwonja | pemilih | 8125 |
 | 17685 | 유급 | yugeup | — | 17269 |
-| 17686 | 유기 | yugi | — | 3644 |
+| 17686 | 유기 | yugi | desersi | 3644 |
 | 17687 | 유기농 | yuginong | — | 14275 |
 | 17688 | 유기물 | yugimul | — | 18476 |
 | 17689 | 유기체 | yugiche | — | 14924 |
@@ -17717,16 +17717,16 @@
 | 17704 | 유니크 | yunikeu | — | 10673 |
 | 17705 | 유니클로 | yunikeulro | — | 22378 |
 | 17706 | 유니티 | yuniti | — | 23929 |
-| 17707 | 유니폼 | yunipom | — | 6271 |
+| 17707 | 유니폼 | yunipom | seragam | 6271 |
 | 17708 | 유닉스 | yunikseu | — | 21205 |
 | 17709 | 유닛 | yunit | — | 3106 |
-| 17710 | 유다 | yuda | — | 7157 |
-| 17711 | 유대 | yudae | — | 6099 |
+| 17710 | 유다 | yuda | yudas | 7157 |
+| 17711 | 유대 | yudae | yudea | 6099 |
 | 17712 | 유대감 | yudaegam | — | 20033 |
 | 17713 | 유대교 | yudaegyo | — | 14925 |
 | 17714 | 유대인 | yudaein | — | 5252 |
 | 17715 | 유대인입니다 | yudaeinipnida | — | 26910 |
-| 17716 | 유도 | yudo | — | 2740 |
+| 17716 | 유도 | yudo | judo | 2740 |
 | 17717 | 유독 | yudok | — | 6183 |
 | 17718 | 유동 | yudong | — | 7256 |
 | 17719 | 유두 | yudu | — | 16074 |
@@ -17736,17 +17736,17 @@
 | 17723 | 유랑 | yurang | — | 20312 |
 | 17724 | 유래 | yurae | — | 5625 |
 | 17725 | 유량 | yuryang | — | 21514 |
-| 17726 | 유럽 | yureop | — | 1026 |
+| 17726 | 유럽 | yureop | eropa | 1026 |
 | 17727 | 유레카 | yureka | — | 22379 |
 | 17728 | 유려 | yuryeo | — | 24247 |
 | 17729 | 유력 | yuryeok | — | 6010 |
 | 17730 | 유령 | yuryeong | — | 4213 |
 | 17731 | 유례 | yurye | — | 23006 |
-| 17732 | 유로 | yuro | — | 3763 |
+| 17732 | 유로 | yuro | euro | 3763 |
 | 17733 | 유로파 | yuropa | — | 11732 |
 | 17734 | 유료 | yuryo | — | 3503 |
 | 17735 | 유류 | yuryu | — | 23615 |
-| 17736 | 유리 | yuri | — | 1446 |
+| 17736 | 유리 | yuri | kaca | 1446 |
 | 17737 | 유리병 | yuribyeong | — | 25622 |
 | 17738 | 유리창 | yurichang | — | 12119 |
 | 17739 | 유린 | yurin | — | 11047 |
@@ -17775,14 +17775,14 @@
 | 17762 | 유부녀 | yubunyeo | — | 15854 |
 | 17763 | 유비 | yubi | — | 12477 |
 | 17764 | 유빈 | yubin | — | 26330 |
-| 17765 | 유사 | yusa | — | 1197 |
+| 17765 | 유사 | yusa | pasir isap | 1197 |
 | 17766 | 유사시 | yusasi | — | 22065 |
-| 17767 | 유산 | yusan | — | 3437 |
+| 17767 | 유산 | yusan | warisan | 3437 |
 | 17768 | 유산균 | yusangyun | — | 20313 |
 | 17769 | 유산소 | yusanso | — | 25973 |
 | 17770 | 유상 | yusang | — | 15394 |
 | 17771 | 유색 | yusaek | — | 23007 |
-| 17772 | 유서 | yuseo | — | 9347 |
+| 17772 | 유서 | yuseo | wasiat | 9347 |
 | 17773 | 유선 | yuseon | — | 9479 |
 | 17774 | 유성 | yuseong | — | 5838 |
 | 17775 | 유성구 | yuseonggu | — | 19483 |
@@ -17809,7 +17809,7 @@
 | 17796 | 유압 | yuap | — | 24248 |
 | 17797 | 유야 | yuya | — | 12295 |
 | 17798 | 유어 | yueo | — | 10516 |
-| 17799 | 유언 | yueon | — | 9784 |
+| 17799 | 유언 | yueon | wasiat | 9784 |
 | 17800 | 유언비어 | yueonbieo | — | 21515 |
 | 17801 | 유언장 | yueonjang | — | 23009 |
 | 17802 | 유업 | yueop | — | 22381 |
@@ -17841,14 +17841,14 @@
 | 17828 | 유적 | yujeok | — | 7373 |
 | 17829 | 유적지 | yujeokji | — | 11733 |
 | 17830 | 유전 | yujeon | — | 4442 |
-| 17831 | 유전자 | yujeonja | — | 2820 |
+| 17831 | 유전자 | yujeonja | gen | 2820 |
 | 17832 | 유전체 | yujeonche | — | 14277 |
 | 17833 | 유전학 | yujeonhak | — | 22067 |
 | 17834 | 유정 | yujeong | — | 7257 |
 | 17835 | 유제품 | yujepum | — | 19201 |
 | 17836 | 유조선 | yujoseon | — | 21207 |
 | 17837 | 유족 | yujok | — | 6373 |
-| 17838 | 유죄 | yujoe | — | 5627 |
+| 17838 | 유죄 | yujoe | kesalahan | 5627 |
 | 17839 | 유주 | yuju | — | 15639 |
 | 17840 | 유즈 | yujeu | — | 16289 |
 | 17841 | 유증 | yujeung | — | 26689 |
@@ -17858,7 +17858,7 @@
 | 17845 | 유창 | yuchang | — | 16075 |
 | 17846 | 유채 | yuchae | — | 20314 |
 | 17847 | 유천 | yucheon | — | 20620 |
-| 17848 | 유체 | yuche | — | 9632 |
+| 17848 | 유체 | yuche | fluida | 9632 |
 | 17849 | 유추 | yuchu | — | 14928 |
 | 17850 | 유출 | yuchul | — | 3814 |
 | 17851 | 유충 | yuchung | — | 18713 |
@@ -17888,7 +17888,7 @@
 | 17875 | 유한회사 | yuhanhoesa | — | 25975 |
 | 17876 | 유해 | yuhae | — | 5344 |
 | 17877 | 유해진 | yuhaejin | — | 25624 |
-| 17878 | 유행 | yuhaeng | — | 2773 |
+| 17878 | 유행 | yuhaeng | mode | 2773 |
 | 17879 | 유행어 | yuhaengeo | — | 14929 |
 | 17880 | 유현 | yuhyeon | — | 17523 |
 | 17881 | 유혈 | yuhyeol | — | 15640 |
@@ -17896,14 +17896,14 @@
 | 17883 | 유혹 | yuhok | — | 4159 |
 | 17884 | 유화 | yuhwa | — | 11735 |
 | 17885 | 유황 | yuhwang | — | 17027 |
-| 17886 | 유효 | yuhyo | — | 4087 |
+| 17886 | 유효 | yuhyo | valid | 4087 |
 | 17887 | 유후 | yuhu | — | 17524 |
 | 17888 | 유흥 | yuheung | — | 10229 |
 | 17889 | 유흥업소 | yuheungeopso | — | 15855 |
 | 17890 | 유희 | yuhui | — | 12122 |
 | 17891 | 유희열 | yuhuiyeol | — | 14061 |
 | 17892 | 유희왕 | yuhuiwang | — | 16541 |
-| 17893 | 육 | yuk | — | 2381 |
+| 17893 | 육 | yuk | enam | 2381 |
 | 17894 | 육각 | yukgak | — | 23617 |
 | 17895 | 육감 | yukgam | — | 21517 |
 | 17896 | 육개장 | yukgaejang | — | 21208 |
@@ -17930,7 +17930,7 @@
 | 17917 | 윤곽 | yungwak | — | 14930 |
 | 17918 | 윤기 | yungi | — | 12296 |
 | 17919 | 윤동주 | yundongju | — | 17525 |
-| 17920 | 윤리 | yunri | — | 3943 |
+| 17920 | 윤리 | yunri | etika | 3943 |
 | 17921 | 윤봉길 | yunbonggil | — | 24569 |
 | 17922 | 윤상 | yunsang | — | 26690 |
 | 17923 | 윤아 | yuna | — | 17974 |
@@ -17967,7 +17967,7 @@
 | 17954 | 으려는 | euryeoneun | — | 5345 |
 | 17955 | 으려다 | euryeoda | — | 25253 |
 | 17956 | 으려면 | euryeomyeon | — | 5255 |
-| 17957 | 으로 | euro | — | 19 |
+| 17957 | 으로 | euro | menganggap | 19 |
 | 17958 | 으로부터 | eurobuteo | — | 1073 |
 | 17959 | 으로선 | euroseon | — | 20621 |
 | 17960 | 으로써 | eurosseo | — | 895 |
@@ -18006,7 +18006,7 @@
 | 17993 | 으음 | eueum | — | 12297 |
 | 17994 | 으응 | eueung | — | 20898 |
 | 17995 | 윽 | euk | — | 14507 |
-| 17996 | 은 | eun | — | 9 |
+| 17996 | 은 | eun | perak | 9 |
 | 17997 | 은가 | eunga | — | 4216 |
 | 17998 | 은광 | eungwang | — | 25976 |
 | 17999 | 은근 | eungeun | — | 16543 |
@@ -18035,13 +18035,13 @@
 | 18022 | 은진 | eunjin | — | 25977 |
 | 18023 | 은총 | eunchong | — | 10517 |
 | 18024 | 은커녕 | eunkeonyeong | — | 26691 |
-| 18025 | 은퇴 | euntoe | — | 3150 |
+| 18025 | 은퇴 | euntoe | pensiun | 3150 |
 | 18026 | 은평 | eunpyeong | — | 15178 |
 | 18027 | 은평구 | eunpyeonggu | — | 10518 |
 | 18028 | 은폐 | eunpye | — | 9785 |
 | 18029 | 은하 | eunha | — | 3504 |
 | 18030 | 은하수 | eunhasu | — | 15179 |
-| 18031 | 은행 | eunhaeng | — | 1074 |
+| 18031 | 은행 | eunhaeng | bank | 1074 |
 | 18032 | 은행가 | eunhaengga | — | 21519 |
 | 18033 | 은행나무 | eunhaengnamu | — | 22069 |
 | 18034 | 은행원 | eunhaengwon | — | 23933 |
@@ -18057,32 +18057,32 @@
 | 18044 | 을지 | eulji | — | 1509 |
 | 18045 | 을지로 | euljiro | — | 17738 |
 | 18046 | 읊 | eup | — | 11050 |
-| 18047 | 음 | eum | — | 205 |
+| 18047 | 음 | eum | bunyi | 205 |
 | 18048 | 음경 | eumgyeong | — | 13235 |
 | 18049 | 음낭 | eumnang | — | 26692 |
 | 18050 | 음대 | eumdae | — | 15180 |
 | 18051 | 음란 | eumran | — | 10073 |
 | 18052 | 음란물 | eumranmul | — | 14706 |
 | 18053 | 음력 | eumryeok | — | 12298 |
-| 18054 | 음료 | eumryo | — | 2874 |
-| 18055 | 음료수 | eumryosu | — | 8012 |
+| 18054 | 음료 | eumryo | minuman | 2874 |
+| 18055 | 음료수 | eumryosu | minuman | 8012 |
 | 18056 | 음모 | eummo | — | 5438 |
 | 18057 | 음모론 | eummoron | — | 20900 |
 | 18058 | 음미 | eummi | — | 18951 |
-| 18059 | 음반 | eumban | — | 3439 |
+| 18059 | 음반 | eumban | piringan hitam | 3439 |
 | 18060 | 음색 | eumsaek | — | 9480 |
-| 18061 | 음성 | eumseong | — | 2438 |
+| 18061 | 음성 | eumseong | suara | 2438 |
 | 18062 | 음성군 | eumseonggun | — | 22702 |
 | 18063 | 음식 | eumsik | — | 917 |
 | 18064 | 음식물 | eumsikmul | — | 10845 |
 | 18065 | 음식점 | eumsikjeom | — | 8796 |
-| 18066 | 음악 | eumak | — | 544 |
+| 18066 | 음악 | eumak | musik | 544 |
 | 18067 | 음악가 | eumakga | — | 9786 |
 | 18068 | 음악상 | eumaksang | — | 23324 |
 | 18069 | 음악을 | eumageul | — | 26912 |
 | 18070 | 음악인 | eumagin | — | 22383 |
 | 18071 | 음악중심 | eumakjungsim | — | 19774 |
-| 18072 | 음악회 | eumakhoe | — | 5628 |
+| 18072 | 음악회 | eumakhoe | konser | 5628 |
 | 18073 | 음양 | eumyang | — | 24572 |
 | 18074 | 음영 | eumyeong | — | 23325 |
 | 18075 | 음원 | eumwon | — | 3815 |
@@ -18100,11 +18100,11 @@
 | 18087 | 읍니다 | eupnida | — | 13652 |
 | 18088 | 읍성 | eupseong | — | 19204 |
 | 18089 | 읍시다 | eupsida | — | 12683 |
-| 18090 | 응 | eung | — | 545 |
+| 18090 | 응 | eung | ya | 545 |
 | 18091 | 응고 | eunggo | — | 14281 |
 | 18092 | 응급 | eunggeup | — | 4840 |
 | 18093 | 응급실 | eunggeupsil | — | 7873 |
-| 18094 | 응답 | eungdap | — | 3046 |
+| 18094 | 응답 | eungdap | jawaban | 3046 |
 | 18095 | 응답자 | eungdapja | — | 23620 |
 | 18096 | 응력 | eungryeok | — | 14282 |
 | 18097 | 응모 | eungmo | — | 7375 |
@@ -18127,12 +18127,12 @@
 | 18114 | 의구심 | uigusim | — | 19205 |
 | 18115 | 의논 | uinon | — | 11391 |
 | 18116 | 의대 | uidae | — | 7158 |
-| 18117 | 의도 | uido | — | 2139 |
+| 18117 | 의도 | uido | niat | 2139 |
 | 18118 | 의령 | uiryeong | — | 18952 |
 | 18119 | 의례 | uirye | — | 15643 |
-| 18120 | 의뢰 | uiroe | — | 5346 |
+| 18120 | 의뢰 | uiroe | minta | 5346 |
 | 18121 | 의뢰인 | uiroein | — | 13040 |
-| 18122 | 의료 | uiryo | — | 1796 |
+| 18122 | 의료 | uiryo | layanan kesehatan | 1796 |
 | 18123 | 의료인 | uiryoin | — | 26332 |
 | 18124 | 의료진 | uiryojin | — | 13859 |
 | 18125 | 의류 | uiryu | — | 7159 |
@@ -18143,8 +18143,8 @@
 | 18130 | 의미 | uimi | — | 423 |
 | 18131 | 의병 | uibyeong | — | 19775 |
 | 18132 | 의복 | uibok | — | 14283 |
-| 18133 | 의사 | uisa | — | 682 |
-| 18134 | 의사소통 | uisasotong | — | 8126 |
+| 18133 | 의사 | uisa | dokter | 682 |
+| 18134 | 의사소통 | uisasotong | komunikasi | 8126 |
 | 18135 | 의상 | uisang | — | 2439 |
 | 18136 | 의석 | uiseok | — | 24918 |
 | 18137 | 의성 | uiseong | — | 16079 |
@@ -18170,9 +18170,9 @@
 | 18157 | 의정부시 | uijeongbusi | — | 25628 |
 | 18158 | 의제 | uije | — | 12125 |
 | 18159 | 의존 | uijon | — | 3765 |
-| 18160 | 의지 | uiji | — | 2216 |
+| 18160 | 의지 | uiji | hendak | 2216 |
 | 18161 | 의하 | uiha | — | 1678 |
-| 18162 | 의학 | uihak | — | 1607 |
+| 18162 | 의학 | uihak | kedokteran | 1607 |
 | 18163 | 의한 | uihan | — | 1479 |
 | 18164 | 의해 | uihae | — | 821 |
 | 18165 | 의해서 | uihaeseo | — | 4217 |
@@ -18221,7 +18221,7 @@
 | 18208 | 이남 | inam | — | 23327 |
 | 18209 | 이내 | inae | — | 3440 |
 | 18210 | 이너 | ineo | — | 14509 |
-| 18211 | 이념 | inyeom | — | 4601 |
+| 18211 | 이념 | inyeom | ideologi | 4601 |
 | 18212 | 이노 | ino | — | 11737 |
 | 18213 | 이노베이션 | inobeisyeon | — | 25979 |
 | 18214 | 이노우에 | inoue | — | 22703 |
@@ -18244,7 +18244,7 @@
 | 18231 | 이동식 | idongsik | — | 16292 |
 | 18232 | 이동욱 | idonguk | — | 17530 |
 | 18233 | 이동해 | idonghae | — | 18717 |
-| 18234 | 이드 | ideu | — | 6102 |
+| 18234 | 이드 | ideu | lebaran | 6102 |
 | 18235 | 이득 | ideuk | — | 5256 |
 | 18236 | 이듬해 | ideumhae | — | 9351 |
 | 18237 | 이등병 | ideungbyeong | — | 24919 |
@@ -18255,8 +18255,8 @@
 | 18242 | 이딴 | ittan | — | 10846 |
 | 18243 | 이때 | ittae | — | 1704 |
 | 18244 | 이라든지 | iradeunji | — | 18718 |
-| 18245 | 이라크 | irakeu | — | 4922 |
-| 18246 | 이란 | iran | — | 1761 |
+| 18245 | 이라크 | irakeu | irak | 4922 |
+| 18246 | 이란 | iran | iran | 1761 |
 | 18247 | 이랑 | irang | dan | 458 |
 | 18248 | 이래 | irae | — | 1539 |
 | 18249 | 이래도 | iraedo | — | 13436 |
@@ -18267,7 +18267,7 @@
 | 18254 | 이랜드 | iraendeu | — | 15183 |
 | 18255 | 이랬 | iraet | — | 5348 |
 | 18256 | 이러 | ireo | — | 346 |
-| 18257 | 이런 | ireon | — | 159 |
+| 18257 | 이런 | ireon | ini | 159 |
 | 18258 | 이럴 | ireol | — | 2344 |
 | 18259 | 이럼 | ireom | — | 13437 |
 | 18260 | 이렇 | ireo | — | 227 |
@@ -18276,7 +18276,7 @@
 | 18263 | 이력서 | iryeokseo | — | 11392 |
 | 18264 | 이례 | irye | — | 10519 |
 | 18265 | 이로운 | iroun | — | 24251 |
-| 18266 | 이론 | iron | — | 1356 |
+| 18266 | 이론 | iron | teori | 1356 |
 | 18267 | 이롭 | irop | — | 21806 |
 | 18268 | 이루 | iru | — | 762 |
 | 18269 | 이루어져 | irueojyeo | — | 4359 |
@@ -18309,7 +18309,7 @@
 | 18296 | 이리 | iri | — | 2140 |
 | 18297 | 이리스 | iriseu | — | 22705 |
 | 18298 | 이리저리 | irijeori | — | 9353 |
-| 18299 | 이마 | ima | — | 5172 |
+| 18299 | 이마 | ima | dahi | 5172 |
 | 18300 | 이마이 | imai | — | 24921 |
 | 18301 | 이마트 | imateu | — | 7874 |
 | 18302 | 이만희 | imanhui | — | 21210 |
@@ -18327,7 +18327,7 @@
 | 18314 | 이무 | imu | — | 25980 |
 | 18315 | 이문세 | imunse | — | 21211 |
 | 18316 | 이미 | imi | — | 424 |
-| 18317 | 이미지 | imiji | — | 1027 |
+| 18317 | 이미지 | imiji | gambar | 1027 |
 | 18318 | 이민 | imin | — | 4772 |
 | 18319 | 이민우 | iminu | — | 20317 |
 | 18320 | 이민자 | iminja | — | 7605 |
@@ -18340,9 +18340,9 @@
 | 18327 | 이방 | ibang | — | 18720 |
 | 18328 | 이방인 | ibangin | — | 9920 |
 | 18329 | 이버스 | ibeoseu | — | 23937 |
-| 18330 | 이번 | ibeon | — | 280 |
+| 18330 | 이번 | ibeon | ini | 280 |
 | 18331 | 이베이 | ibei | — | 17532 |
-| 18332 | 이벤트 | ibenteu | — | 934 |
+| 18332 | 이벤트 | ibenteu | kejadian | 934 |
 | 18333 | 이변 | ibyeon | — | 17276 |
 | 18334 | 이별 | ibyeol | — | 5083 |
 | 18335 | 이병헌 | ibyeongheon | — | 14284 |
@@ -18354,8 +18354,8 @@
 | 18341 | 이북 | ibuk | — | 12300 |
 | 18342 | 이분 | ibun | — | 3695 |
 | 18343 | 이분법 | ibunbeop | — | 23011 |
-| 18344 | 이불 | ibul | — | 6916 |
-| 18345 | 이브 | ibeu | — | 3570 |
+| 18344 | 이불 | ibul | selimut | 6916 |
+| 18345 | 이브 | ibeu | hava | 3570 |
 | 18346 | 이브닝 | ibeuning | — | 18232 |
 | 18347 | 이브스 | ibeuseu | — | 22073 |
 | 18348 | 이븐 | ibeun | — | 21809 |
@@ -18367,14 +18367,14 @@
 | 18354 | 이뻐요 | ippeoyo | — | 24575 |
 | 18355 | 이쁘 | ippeu | — | 5173 |
 | 18356 | 이쁜 | ippeun | — | 4602 |
-| 18357 | 이사 | isa | — | 1075 |
+| 18357 | 이사 | isa | relokasi | 1075 |
 | 18358 | 이사벨 | isabel | — | 12686 |
 | 18359 | 이사야 | isaya | — | 24576 |
 | 18360 | 이사장 | isajang | — | 2981 |
 | 18361 | 이삭 | isak | — | 12482 |
 | 18362 | 이산가족 | isangajok | — | 22706 |
 | 18363 | 이산화 | isanhwa | — | 8797 |
-| 18364 | 이상 | isang | — | 160 |
+| 18364 | 이상 | isang | ideal | 160 |
 | 18365 | 이상민 | isangmin | — | 19778 |
 | 18366 | 이상한 | isanghan | — | 26913 |
 | 18367 | 이색 | isaek | — | 10381 |
@@ -18396,7 +18396,7 @@
 | 18383 | 이순신 | isunsin | — | 8667 |
 | 18384 | 이슈 | isyu | — | 4088 |
 | 18385 | 이스 | iseu | — | 4678 |
-| 18386 | 이스라엘 | iseurael | — | 2687 |
+| 18386 | 이스라엘 | iseurael | israel | 2687 |
 | 18387 | 이스탄불 | iseutanbul | — | 12301 |
 | 18388 | 이스터 | iseuteo | — | 18480 |
 | 18389 | 이스트 | iseuteu | — | 5349 |
@@ -18439,7 +18439,7 @@
 | 18426 | 이영훈 | iyeonghun | — | 25984 |
 | 18427 | 이오 | io | — | 12853 |
 | 18428 | 이오리 | iori | — | 22708 |
-| 18429 | 이온 | ion | — | 4161 |
+| 18429 | 이온 | ion | ion | 4161 |
 | 18430 | 이와사키 | iwasaki | — | 24923 |
 | 18431 | 이완 | iwan | — | 14064 |
 | 18432 | 이왕 | iwang | — | 9789 |
@@ -18452,7 +18452,7 @@
 | 18439 | 이용자 | iyongja | — | 8128 |
 | 18440 | 이용한 | iyonghan | — | 18955 |
 | 18441 | 이우 | iu | — | 24577 |
-| 18442 | 이웃 | iut | — | 2598 |
+| 18442 | 이웃 | iut | tetangga | 2598 |
 | 18443 | 이웃집 | iutjip | — | 12483 |
 | 18444 | 이원 | iwon | — | 22709 |
 | 18445 | 이월 | iwol | — | 22710 |
@@ -18505,7 +18505,7 @@
 | 18492 | 이직 | ijik | — | 16787 |
 | 18493 | 이진 | ijin | — | 20906 |
 | 18494 | 이질 | ijil | — | 15400 |
-| 18495 | 이집트 | ijipteu | — | 3696 |
+| 18495 | 이집트 | ijipteu | mesir | 3696 |
 | 18496 | 이징 | ijing | — | 18482 |
 | 18497 | 이쪽 | ijjok | — | 3047 |
 | 18498 | 이찬 | ichan | — | 22390 |
@@ -18526,7 +18526,7 @@
 | 18513 | 이크 | ikeu | — | 10075 |
 | 18514 | 이클립스 | ikeulripseu | — | 20908 |
 | 18515 | 이킹 | iking | — | 26336 |
-| 18516 | 이타 | ita | — | 7041 |
+| 18516 | 이타 | ita | altruisme | 7041 |
 | 18517 | 이타치 | itachi | — | 24254 |
 | 18518 | 이탈 | ital | — | 5537 |
 | 18519 | 이탈리아 | italria | — | 2647 |
@@ -18550,7 +18550,7 @@
 | 18537 | 이프 | ipeu | — | 10523 |
 | 18538 | 이피 | ipi | — | 25987 |
 | 18539 | 이하 | iha | — | 1735 |
-| 18540 | 이해 | ihae | — | 459 |
+| 18540 | 이해 | ihae | pengertian | 459 |
 | 18541 | 이해관계 | ihaegwangye | — | 14285 |
 | 18542 | 이해를 | ihaereul | — | 26916 |
 | 18543 | 이해찬 | ihaechan | — | 11918 |
@@ -18558,16 +18558,16 @@
 | 18545 | 이현우 | ihyeonu | — | 23940 |
 | 18546 | 이현주 | ihyeonju | — | 24580 |
 | 18547 | 이호 | iho | — | 19495 |
-| 18548 | 이혼 | ihon | — | 2648 |
+| 18548 | 이혼 | ihon | perceraian | 2648 |
 | 18549 | 이혼녀 | ihonnyeo | — | 26337 |
 | 18550 | 이화 | ihwa | — | 10678 |
 | 18551 | 이화여대 | ihwayeodae | — | 10679 |
 | 18552 | 이회창 | ihoechang | — | 24581 |
 | 18553 | 이효리 | ihyori | — | 13862 |
-| 18554 | 이후 | ihu | — | 327 |
+| 18554 | 이후 | ihu | lalu | 327 |
 | 18555 | 익 | ik | — | 3697 |
 | 18556 | 익룡 | ikryong | — | 26338 |
-| 18557 | 익명 | ikmyeong | — | 5839 |
+| 18557 | 익명 | ikmyeong | pseudonim | 5839 |
 | 18558 | 익사 | iksa | — | 13046 |
 | 18559 | 익산 | iksan | — | 6918 |
 | 18560 | 익산시 | iksansi | — | 15857 |
@@ -18581,7 +18581,7 @@
 | 18568 | 익혔 | ikhyeot | — | 20040 |
 | 18569 | 익히 | ikhi | — | 10076 |
 | 18570 | 익힌 | ikhin | — | 20041 |
-| 18571 | 인 | in | — | 38 |
+| 18571 | 인 | in | orang | 38 |
 | 18572 | 인가 | inga | — | 445 |
 | 18573 | 인가요 | ingayo | — | 2094 |
 | 18574 | 인간 | ingan | — | 353 |
@@ -18600,9 +18600,9 @@
 | 18587 | 인공호흡 | ingonghoheup | — | 26339 |
 | 18588 | 인공호흡기 | ingonghoheupgi | — | 24925 |
 | 18589 | 인과 | ingwa | — | 8013 |
-| 18590 | 인구 | ingu | — | 1644 |
+| 18590 | 인구 | ingu | populasi | 1644 |
 | 18591 | 인구수 | ingusu | — | 23941 |
-| 18592 | 인권 | ingwon | — | 1830 |
+| 18592 | 인권 | ingwon | hak asasi manusia | 1830 |
 | 18593 | 인근 | ingeun | — | 2440 |
 | 18594 | 인기 | ingi | — | 953 |
 | 18595 | 인기가요 | ingigayo | — | 10848 |
@@ -18618,14 +18618,14 @@
 | 18605 | 인데요 | indeyo | — | 2013 |
 | 18606 | 인덱스 | indekseu | — | 13654 |
 | 18607 | 인도 | indo | — | 1290 |
-| 18608 | 인도네시아 | indonesia | — | 4025 |
+| 18608 | 인도네시아 | indonesia | indonesia | 4025 |
 | 18609 | 인도인 | indoin | — | 17979 |
 | 18610 | 인도주의 | indojuui | — | 18483 |
 | 18611 | 인디 | indi | — | 4923 |
 | 18612 | 인디고 | indigo | — | 22079 |
 | 18613 | 인디아나 | indiana | — | 23625 |
 | 18614 | 인디애나 | indiaena | — | 24255 |
-| 18615 | 인디언 | indieon | — | 8532 |
+| 18615 | 인디언 | indieon | indian | 8532 |
 | 18616 | 인라인 | inrain | — | 23626 |
 | 18617 | 인력 | inryeok | — | 4361 |
 | 18618 | 인류 | inryu | — | 1974 |
@@ -18637,7 +18637,7 @@
 | 18624 | 인문 | inmun | — | 6279 |
 | 18625 | 인문계 | inmungye | — | 26699 |
 | 18626 | 인문학 | inmunhak | — | 11054 |
-| 18627 | 인물 | inmul | — | 1291 |
+| 18627 | 인물 | inmul | sosok | 1291 |
 | 18628 | 인민 | inmin | — | 3816 |
 | 18629 | 인민공화국 | inmingonghwaguk | — | 14066 |
 | 18630 | 인민군 | inmingun | — | 14710 |
@@ -18664,7 +18664,7 @@
 | 18651 | 인쇄 | inswae | — | 3881 |
 | 18652 | 인쇄물 | inswaemul | — | 21811 |
 | 18653 | 인쇄소 | inswaeso | — | 24257 |
-| 18654 | 인수 | insu | — | 2983 |
+| 18654 | 인수 | insu | faktor | 2983 |
 | 18655 | 인순 | insun | — | 19213 |
 | 18656 | 인슐린 | insyulrin | — | 13439 |
 | 18657 | 인스 | inseu | — | 14936 |
@@ -18686,19 +18686,19 @@
 | 18673 | 인위 | inwi | — | 11556 |
 | 18674 | 인자 | inja | — | 6690 |
 | 18675 | 인장 | injang | — | 10077 |
-| 18676 | 인재 | injae | — | 5440 |
+| 18676 | 인재 | injae | bahan | 5440 |
 | 18677 | 인접 | injeop | — | 6280 |
 | 18678 | 인정 | injeong | — | 665 |
 | 18679 | 인제 | inje | — | 7259 |
 | 18680 | 인조 | injo | — | 8129 |
-| 18681 | 인종 | injong | — | 3768 |
+| 18681 | 인종 | injong | ras | 3768 |
 | 18682 | 인준 | injun | — | 14711 |
 | 18683 | 인증 | injeung | — | 1173 |
 | 18684 | 인증서 | injeungseo | — | 11738 |
 | 18685 | 인지 | inji | — | 369 |
 | 18686 | 인지도 | injido | — | 12689 |
 | 18687 | 인진 | injin | — | 18233 |
-| 18688 | 인질 | injil | — | 7609 |
+| 18688 | 인질 | injil | sandera | 7609 |
 | 18689 | 인척 | incheok | — | 9355 |
 | 18690 | 인천 | incheon | — | 683 |
 | 18691 | 인천광역시 | incheongwangyeoksi | — | 12129 |
@@ -18713,10 +18713,10 @@
 | 18700 | 인크레더블 | inkeuredeobeul | — | 22712 |
 | 18701 | 인터 | inteo | — | 4290 |
 | 18702 | 인터내셔널 | inteonaesyeoneol | — | 10078 |
-| 18703 | 인터넷 | inteonet | — | 483 |
+| 18703 | 인터넷 | inteonet | internet | 483 |
 | 18704 | 인터랙티브 | inteoraektibeu | — | 18957 |
-| 18705 | 인터뷰 | inteobyu | — | 1333 |
-| 18706 | 인터페이스 | inteopeiseu | — | 4681 |
+| 18705 | 인터뷰 | inteobyu | wawancara | 1333 |
+| 18706 | 인터페이스 | inteopeiseu | antarmuka | 4681 |
 | 18707 | 인턴 | inteon | — | 4841 |
 | 18708 | 인테리어 | interieo | — | 8668 |
 | 18709 | 인텔 | intel | — | 5840 |
@@ -18747,10 +18747,10 @@
 | 18734 | 일거리 | ilgeori | — | 20912 |
 | 18735 | 일격 | ilgyeok | — | 23331 |
 | 18736 | 일고 | ilgo | — | 19214 |
-| 18737 | 일곱 | ilgop | — | 3210 |
+| 18737 | 일곱 | ilgop | tujuh | 3210 |
 | 18738 | 일과 | ilgwa | — | 12304 |
 | 18739 | 일관 | ilgwan | — | 5630 |
-| 18740 | 일괄 | ilgwal | — | 6281 |
+| 18740 | 일괄 | ilgwal | tumpak | 6281 |
 | 18741 | 일광 | ilgwang | — | 18721 |
 | 18742 | 일구 | ilgu | — | 20318 |
 | 18743 | 일국 | ilguk | — | 25636 |
@@ -18769,7 +18769,7 @@
 | 18756 | 일라 | ilra | — | 24583 |
 | 18757 | 일라이 | ilrai | — | 23943 |
 | 18758 | 일러 | ilreo | — | 8261 |
-| 18759 | 일러스트 | ilreoseuteu | — | 6104 |
+| 18759 | 일러스트 | ilreoseuteu | ilustrasi | 6104 |
 | 18760 | 일러스트레이터 | ilreoseuteureiteo | — | 12305 |
 | 18761 | 일레븐 | ilrebeun | — | 14068 |
 | 18762 | 일렉트로 | ilrekteuro | — | 20628 |
@@ -18787,19 +18787,19 @@
 | 18774 | 일면 | ilmyeon | — | 20042 |
 | 18775 | 일명 | ilmyeong | — | 10524 |
 | 18776 | 일몰 | ilmol | — | 17741 |
-| 18777 | 일반 | ilban | — | 512 |
+| 18777 | 일반 | ilban | reguler | 512 |
 | 18778 | 일반인 | ilbanin | — | 3573 |
 | 18779 | 일방 | ilbang | — | 5538 |
 | 18780 | 일병 | ilbyeong | — | 13657 |
-| 18781 | 일보 | ilbo | — | 7042 |
-| 18782 | 일본 | ilbon | — | 228 |
+| 18781 | 일보 | ilbo | harian | 7042 |
+| 18782 | 일본 | ilbon | jepang | 228 |
 | 18783 | 일본식 | ilbonsik | — | 12690 |
-| 18784 | 일본어 | ilboneo | — | 2535 |
-| 18785 | 일본인 | ilbonin | — | 4090 |
-| 18786 | 일부 | ilbu | — | 609 |
+| 18784 | 일본어 | ilboneo | bahasa jepang | 2535 |
+| 18785 | 일본인 | ilbonin | orang jepang | 4090 |
+| 18786 | 일부 | ilbu | bagian | 609 |
 | 18787 | 일부러 | ilbureo | — | 3698 |
 | 18788 | 일부분 | ilbubun | — | 6582 |
-| 18789 | 일산 | ilsan | — | 3945 |
+| 18789 | 일산 | ilsan | parasol | 3945 |
 | 18790 | 일상 | ilsang | — | 1705 |
 | 18791 | 일색 | ilsaek | — | 25989 |
 | 18792 | 일생 | ilsaeng | — | 5175 |
@@ -18837,7 +18837,7 @@
 | 18824 | 일일이 | iriri | — | 10851 |
 | 18825 | 일임 | irim | — | 16789 |
 | 18826 | 일자 | ilja | — | 3882 |
-| 18827 | 일자리 | iljari | — | 4682 |
+| 18827 | 일자리 | iljari | pekerjaan | 4682 |
 | 18828 | 일전 | iljeon | — | 10383 |
 | 18829 | 일절 | iljeol | — | 14939 |
 | 18830 | 일정 | iljeong | — | 1256 |
@@ -18881,7 +18881,7 @@
 | 18868 | 임관 | imgwan | — | 16791 |
 | 18869 | 임금 | imgeum | — | 2441 |
 | 18870 | 임기 | imgi | — | 4362 |
-| 18871 | 임대 | imdae | — | 2774 |
+| 18871 | 임대 | imdae | sewa | 2774 |
 | 18872 | 임대료 | imdaeryo | — | 19497 |
 | 18873 | 임대차 | imdaecha | — | 17981 |
 | 18874 | 임마 | imma | — | 10852 |
@@ -18893,8 +18893,8 @@
 | 18880 | 임산부 | imsanbu | — | 8533 |
 | 18881 | 임상 | imsang | — | 3946 |
 | 18882 | 임상시험 | imsangsiheom | — | 15860 |
-| 18883 | 임시 | imsi | — | 3049 |
-| 18884 | 임신 | imsin | — | 2179 |
+| 18883 | 임시 | imsi | ad hoc | 3049 |
+| 18884 | 임신 | imsin | kehamilan | 2179 |
 | 18885 | 임실 | imsil | — | 13659 |
 | 18886 | 임야 | imya | — | 25266 |
 | 18887 | 임업 | imeop | — | 20915 |
@@ -18933,7 +18933,7 @@
 | 18920 | 입당 | ipdang | — | 14713 |
 | 18921 | 입대 | ipdae | — | 6484 |
 | 18922 | 입덧 | ipdeot | — | 26707 |
-| 18923 | 입력 | ipryeok | — | 2877 |
+| 18923 | 입력 | ipryeok | memasukkan | 2877 |
 | 18924 | 입맛 | ipmat | — | 6106 |
 | 18925 | 입맞춤 | ipmatchum | — | 19216 |
 | 18926 | 입문 | ipmun | — | 4443 |
@@ -18946,14 +18946,14 @@
 | 18933 | 입소 | ipso | — | 20629 |
 | 18934 | 입소문 | ipsomun | — | 23945 |
 | 18935 | 입수 | ipsu | — | 6583 |
-| 18936 | 입술 | ipsul | — | 4604 |
+| 18936 | 입술 | ipsul | bibir | 4604 |
 | 18937 | 입시 | ipsi | — | 4520 |
 | 18938 | 입안 | iban | — | 11744 |
-| 18939 | 입양 | ibyang | — | 4445 |
+| 18939 | 입양 | ibyang | adopsi | 4445 |
 | 18940 | 입영 | ibyeong | — | 25267 |
-| 18941 | 입원 | ibwon | — | 4292 |
+| 18941 | 입원 | ibwon | hospitalisasi | 4292 |
 | 18942 | 입자 | ipja | — | 4218 |
-| 18943 | 입장 | ipjang | — | 712 |
+| 18943 | 입장 | ipjang | akses | 712 |
 | 18944 | 입장권 | ipjanggwon | — | 14511 |
 | 18945 | 입장료 | ipjangryo | — | 15187 |
 | 18946 | 입점 | ipjeom | — | 16546 |
@@ -18988,13 +18988,13 @@
 | 18975 | 있을까 | isseulkka | — | 26925 |
 | 18976 | 있을지 | isseulji | — | 26926 |
 | 18977 | 잉 | ing | — | 3444 |
-| 18978 | 잉글랜드 | inggeulraendeu | — | 5926 |
+| 18978 | 잉글랜드 | inggeulraendeu | inggris | 5926 |
 | 18979 | 잉글리쉬 | inggeulriswi | — | 23946 |
 | 18980 | 잉글리시 | inggeulrisi | — | 23336 |
 | 18981 | 잉어 | ingeo | — | 19498 |
 | 18982 | 잉여 | ingyeo | — | 10528 |
 | 18983 | 잉카 | ingka | — | 25641 |
-| 18984 | 잉크 | ingkeu | — | 6919 |
+| 18984 | 잉크 | ingkeu | tinta | 6919 |
 | 18985 | 잉태 | ingtae | — | 16294 |
 | 18986 | 잊 | it | — | 781 |
 | 18987 | 잊어 | ijeo | — | 8130 |
@@ -19007,22 +19007,22 @@
 | 18994 | 자 | ja | — | 60 |
 | 18995 | 자가 | jaga | — | 7261 |
 | 18996 | 자가용 | jagayong | — | 18234 |
-| 18997 | 자각 | jagak | — | 8670 |
+| 18997 | 자각 | jagak | kesadaran | 8670 |
 | 18998 | 자갈 | jagal | — | 16295 |
 | 18999 | 자객 | jagaek | — | 26342 |
-| 19000 | 자격 | jagyeok | — | 1511 |
+| 19000 | 자격 | jagyeok | kualifikasi | 1511 |
 | 19001 | 자격시험 | jagyeoksiheom | — | 26343 |
 | 19002 | 자격증 | jagyeokjeung | — | 7379 |
 | 19003 | 자결 | jagyeol | — | 21219 |
 | 19004 | 자괴감 | jagoegam | — | 23016 |
 | 19005 | 자구 | jagu | — | 6186 |
-| 19006 | 자국 | jaguk | — | 3262 |
+| 19006 | 자국 | jaguk | jejak | 3262 |
 | 19007 | 자국민 | jagukmin | — | 21220 |
-| 19008 | 자궁 | jagung | — | 5176 |
+| 19008 | 자궁 | jagung | rahim | 5176 |
 | 19009 | 자그마 | jageuma | — | 17032 |
 | 19010 | 자그마치 | jageumachi | — | 26344 |
 | 19011 | 자극 | jageuk | — | 2930 |
-| 19012 | 자금 | jageum | — | 2298 |
+| 19012 | 자금 | jageum | dana | 2298 |
 | 19013 | 자급 | jageup | — | 22083 |
 | 19014 | 자급자족 | jageupjajok | — | 20320 |
 | 19015 | 자기 | jagi | — | 249 |
@@ -19031,9 +19031,9 @@
 | 19018 | 자기장 | jagijang | — | 15650 |
 | 19019 | 자긴 | jagin | — | 13444 |
 | 19020 | 자길 | jagil | — | 16547 |
-| 19021 | 자꾸 | jakku | — | 1706 |
+| 19021 | 자꾸 | jakku | resleting | 1706 |
 | 19022 | 자나 | jana | — | 17281 |
-| 19023 | 자네 | jane | — | 5004 |
+| 19023 | 자네 | jane | kamu | 5004 |
 | 19024 | 자넷 | janet | — | 19218 |
 | 19025 | 자녀 | janyeo | — | 2878 |
 | 19026 | 자니 | jani | — | 7262 |
@@ -19061,7 +19061,7 @@
 | 19048 | 자루 | jaru | — | 9058 |
 | 19049 | 자르 | jareu | — | 4219 |
 | 19050 | 자른 | jareun | — | 12307 |
-| 19051 | 자리 | jari | — | 446 |
+| 19051 | 자리 | jari | ruang | 446 |
 | 19052 | 자리매김 | jarimaegim | — | 13446 |
 | 19053 | 자립 | jarip | — | 10681 |
 | 19054 | 자릿수 | jaritsu | — | 16548 |
@@ -19086,28 +19086,28 @@
 | 19073 | 자본 | jabon | — | 3769 |
 | 19074 | 자본가 | jabonga | — | 15651 |
 | 19075 | 자본금 | jabongeum | — | 16083 |
-| 19076 | 자본주의 | jabonjuui | — | 4446 |
+| 19076 | 자본주의 | jabonjuui | kapitalisme | 4446 |
 | 19077 | 자본주의에 | jabonjuuie | — | 26929 |
 | 19078 | 자부 | jabu | — | 11395 |
 | 19079 | 자부심 | jabusim | — | 8401 |
 | 19080 | 자분 | jabun | — | 9357 |
-| 19081 | 자비 | jabi | — | 5352 |
+| 19081 | 자비 | jabi | pinta | 5352 |
 | 19082 | 자비스 | jabiseu | — | 26345 |
 | 19083 | 자사 | jasa | — | 5928 |
 | 19084 | 자산 | jasan | — | 3884 |
-| 19085 | 자살 | jasal | — | 1540 |
+| 19085 | 자살 | jasal | bunuh diri | 1540 |
 | 19086 | 자상 | jasang | — | 8799 |
 | 19087 | 자색 | jasaek | — | 26709 |
 | 19088 | 자생 | jasaeng | — | 11920 |
 | 19089 | 자서 | jaseo | — | 22714 |
 | 19090 | 자서전 | jaseojeon | — | 13447 |
 | 19091 | 자석 | jaseok | — | 7263 |
-| 19092 | 자선 | jaseon | — | 6920 |
+| 19092 | 자선 | jaseon | amal | 6920 |
 | 19093 | 자성 | jaseong | — | 15862 |
 | 19094 | 자세 | jase | — | 1174 |
 | 19095 | 자세히 | jasehi | — | 3575 |
 | 19096 | 자소 | jaso | — | 20630 |
-| 19097 | 자손 | jason | — | 8014 |
+| 19097 | 자손 | jason | keturunan | 8014 |
 | 19098 | 자수 | jasu | — | 5005 |
 | 19099 | 자시 | jasi | — | 14942 |
 | 19100 | 자식 | jasik | — | 1937 |
@@ -19129,7 +19129,7 @@
 | 19116 | 자외선 | jaoeseon | — | 10529 |
 | 19117 | 자요 | jayo | — | 5085 |
 | 19118 | 자용 | jayong | — | 23017 |
-| 19119 | 자원 | jawon | — | 1763 |
+| 19119 | 자원 | jawon | sumber daya | 1763 |
 | 19120 | 자위 | jawi | — | 9790 |
 | 19121 | 자위대 | jawidae | — | 25995 |
 | 19122 | 자유 | jayu | — | 513 |
@@ -19139,7 +19139,7 @@
 | 19126 | 자유분방 | jayubunbang | — | 22715 |
 | 19127 | 자유인 | jayuin | — | 20918 |
 | 19128 | 자유자재 | jayujajae | — | 15652 |
-| 19129 | 자유주의 | jayujuui | — | 7161 |
+| 19129 | 자유주의 | jayujuui | liberalisme | 7161 |
 | 19130 | 자율 | jayul | — | 4924 |
 | 19131 | 자음 | jaeum | — | 12486 |
 | 19132 | 자의 | jaui | — | 13048 |
@@ -19158,7 +19158,7 @@
 | 19145 | 자재 | jajae | — | 10235 |
 | 19146 | 자전 | jajeon | — | 11746 |
 | 19147 | 자전거 | jajeongeo | — | 3214 |
-| 19148 | 자정 | jajeong | — | 2932 |
+| 19148 | 자정 | jajeong | tengah malam | 2932 |
 | 19149 | 자제 | jaje | — | 5743 |
 | 19150 | 자조 | jajo | — | 26348 |
 | 19151 | 자존 | jajon | — | 9921 |
@@ -19166,12 +19166,12 @@
 | 19153 | 자주 | jaju | — | 937 |
 | 19154 | 자지 | jaji | — | 7612 |
 | 19155 | 자진 | jajin | — | 8672 |
-| 19156 | 자질 | jajil | — | 9358 |
+| 19156 | 자질 | jajil | watak | 9358 |
 | 19157 | 자책 | jachaek | — | 12131 |
 | 19158 | 자책점 | jachaekjeom | — | 16300 |
 | 19159 | 자처 | jacheo | — | 10682 |
 | 19160 | 자청 | jacheong | — | 20919 |
-| 19161 | 자체 | jache | — | 843 |
+| 19161 | 자체 | jache | fon | 843 |
 | 19162 | 자초 | jacho | — | 17745 |
 | 19163 | 자축 | jachuk | — | 17538 |
 | 19164 | 자취 | jachwi | — | 8015 |
@@ -19204,14 +19204,14 @@
 | 19191 | 자회사 | jahoesa | — | 6584 |
 | 19192 | 작 | jak | — | 335 |
 | 19193 | 작가 | jakga | — | 666 |
-| 19194 | 작곡 | jakgok | — | 4447 |
-| 19195 | 작곡가 | jakgokga | — | 5841 |
+| 19194 | 작곡 | jakgok | komposisi | 4447 |
+| 19195 | 작곡가 | jakgokga | komponis | 5841 |
 | 19196 | 작년 | jaknyeon | — | 1871 |
 | 19197 | 작동 | jakdong | — | 1905 |
 | 19198 | 작렬 | jakryeol | — | 23018 |
 | 19199 | 작명 | jakmyeong | — | 18237 |
 | 19200 | 작문 | jakmun | — | 19782 |
-| 19201 | 작물 | jakmul | — | 9922 |
+| 19201 | 작물 | jakmul | tembolok | 9922 |
 | 19202 | 작별 | jakbyeol | — | 11396 |
 | 19203 | 작사 | jaksa | — | 5842 |
 | 19204 | 작사가 | jaksaga | — | 23019 |
@@ -19229,10 +19229,10 @@
 | 19216 | 작인 | jagin | — | 16551 |
 | 19217 | 작자 | jakja | — | 9923 |
 | 19218 | 작작 | jakjak | — | 14944 |
-| 19219 | 작전 | jakjeon | — | 1448 |
+| 19219 | 작전 | jakjeon | operasi | 1448 |
 | 19220 | 작정 | jakjeong | — | 5006 |
 | 19221 | 작중 | jakjung | — | 15190 |
-| 19222 | 작품 | jakpum | — | 530 |
+| 19222 | 작품 | jakpum | karya | 530 |
 | 19223 | 작품상 | jakpumsang | — | 17035 |
 | 19224 | 작화 | jakhwa | — | 10385 |
 | 19225 | 잔 | jan | — | 1357 |
@@ -19251,13 +19251,13 @@
 | 19238 | 잔잔 | janjan | — | 11217 |
 | 19239 | 잔재 | janjae | — | 19500 |
 | 19240 | 잔존 | janjon | — | 19220 |
-| 19241 | 잔치 | janchi | — | 7613 |
+| 19241 | 잔치 | janchi | pesta | 7613 |
 | 19242 | 잔해 | janhae | — | 11057 |
 | 19243 | 잔혹 | janhok | — | 9059 |
 | 19244 | 잖 | jan | — | 1077 |
 | 19245 | 잖아 | jana | — | 639 |
 | 19246 | 잖아요 | janayo | — | 1608 |
-| 19247 | 잘 | jal | — | 82 |
+| 19247 | 잘 | jal | sumur | 82 |
 | 19248 | 잘나 | jalna | — | 17985 |
 | 19249 | 잘난 | jalnan | — | 9214 |
 | 19250 | 잘라 | jalra | — | 4364 |
@@ -19272,7 +19272,7 @@
 | 19259 | 잘못 | jalmot | — | 581 |
 | 19260 | 잘생긴 | jalsaenggin | — | 7876 |
 | 19261 | 잘츠부르크 | jalcheubureukeu | — | 25645 |
-| 19262 | 잠 | jam | — | 734 |
+| 19262 | 잠 | jam | tidur | 734 |
 | 19263 | 잠겨 | jamgyeo | — | 12132 |
 | 19264 | 잠겼 | jamgyeot | — | 22395 |
 | 19265 | 잠궈 | jamgwo | — | 24262 |
@@ -19280,14 +19280,14 @@
 | 19267 | 잠금장치 | jamgeumjangchi | — | 26351 |
 | 19268 | 잠기 | jamgi | — | 15191 |
 | 19269 | 잠긴 | jamgin | — | 15863 |
-| 19270 | 잠깐 | jamkkan | — | 1482 |
+| 19270 | 잠깐 | jamkkan | sebentar | 1482 |
 | 19271 | 잠꼬대 | jamkkodae | — | 24585 |
 | 19272 | 잠드 | jamdeu | — | 17986 |
 | 19273 | 잠든 | jamdeun | — | 9791 |
 | 19274 | 잠바 | jamba | — | 24931 |
 | 19275 | 잠복 | jambok | — | 15654 |
-| 19276 | 잠수 | jamsu | — | 8534 |
-| 19277 | 잠수함 | jamsuham | — | 5929 |
+| 19276 | 잠수 | jamsu | menyelam | 8534 |
+| 19277 | 잠수함 | jamsuham | kapal selam | 5929 |
 | 19278 | 잠시 | jamsi | — | 1078 |
 | 19279 | 잠식 | jamsik | — | 20631 |
 | 19280 | 잠실 | jamsil | — | 5744 |
@@ -19297,7 +19297,7 @@
 | 19284 | 잠자리 | jamjari | — | 7877 |
 | 19285 | 잠잠 | jamjam | — | 12856 |
 | 19286 | 잠재 | jamjae | — | 5541 |
-| 19287 | 잠재력 | jamjaeryeok | — | 9792 |
+| 19287 | 잠재력 | jamjaeryeok | potensi | 9792 |
 | 19288 | 잠적 | jamjeok | — | 22085 |
 | 19289 | 잠정 | jamjeong | — | 10236 |
 | 19290 | 잡 | jap | — | 209 |
@@ -19308,7 +19308,7 @@
 | 19295 | 잡음 | jabeum | — | 9215 |
 | 19296 | 잡이 | jabi | — | 20920 |
 | 19297 | 잡종 | japjong | — | 20048 |
-| 19298 | 잡지 | japji | — | 3263 |
+| 19298 | 잡지 | japji | majalah | 3263 |
 | 19299 | 잡지사 | japjisa | — | 23339 |
 | 19300 | 잡초 | japcho | — | 14292 |
 | 19301 | 잡혀 | japhyeo | — | 5843 |
@@ -19324,22 +19324,22 @@
 | 19311 | 잤 | jat | — | 2537 |
 | 19312 | 장 | jang | — | 241 |
 | 19313 | 장가 | jangga | — | 15192 |
-| 19314 | 장갑 | janggap | — | 4842 |
+| 19314 | 장갑 | janggap | sarung tangan | 4842 |
 | 19315 | 장갑차 | janggapcha | — | 20632 |
 | 19316 | 장강 | janggang | — | 25272 |
 | 19317 | 장거리 | janggeori | — | 6693 |
 | 19318 | 장고 | janggo | — | 23948 |
 | 19319 | 장과 | janggwa | — | 26711 |
-| 19320 | 장관 | janggwan | — | 1002 |
-| 19321 | 장교 | janggyo | — | 4926 |
+| 19320 | 장관 | janggwan | menteri | 1002 |
+| 19321 | 장교 | janggyo | perwira | 4926 |
 | 19322 | 장구 | janggu | — | 15404 |
 | 19323 | 장국 | jangguk | — | 23021 |
 | 19324 | 장군 | janggun | — | 2014 |
 | 19325 | 장근석 | janggeunseok | — | 25998 |
-| 19326 | 장기 | janggi | — | 1609 |
+| 19326 | 장기 | janggi | sogi | 1609 |
 | 19327 | 장기간 | janggigan | — | 8263 |
-| 19328 | 장난 | jangnan | — | 1292 |
-| 19329 | 장난감 | jangnangam | — | 4028 |
+| 19328 | 장난 | jangnan | kerjai | 1292 |
+| 19329 | 장난감 | jangnangam | mainan | 4028 |
 | 19330 | 장난꾸러기 | jangnankkureogi | — | 26712 |
 | 19331 | 장남 | jangnam | — | 9216 |
 | 19332 | 장내 | jangnae | — | 11058 |
@@ -19350,14 +19350,14 @@
 | 19337 | 장담 | jangdam | — | 8938 |
 | 19338 | 장대 | jangdae | — | 12487 |
 | 19339 | 장도 | jangdo | — | 20049 |
-| 19340 | 장래 | jangrae | — | 6485 |
+| 19340 | 장래 | jangrae | masa depan | 6485 |
 | 19341 | 장려 | jangryeo | — | 8939 |
 | 19342 | 장려상 | jangryeosang | — | 21533 |
 | 19343 | 장력 | jangryeok | — | 22086 |
-| 19344 | 장례 | jangrye | — | 6922 |
-| 19345 | 장례식 | jangryesik | — | 7162 |
+| 19344 | 장례 | jangrye | pemakaman | 6922 |
+| 19345 | 장례식 | jangryesik | pemakaman | 7162 |
 | 19346 | 장례식장 | jangryesikjang | — | 14293 |
-| 19347 | 장로 | jangro | — | 8016 |
+| 19347 | 장로 | jangro | tetua | 8016 |
 | 19348 | 장로교 | jangrogyo | — | 17747 |
 | 19349 | 장로교회 | jangrogyohoe | — | 18960 |
 | 19350 | 장로회 | jangrohoe | — | 14716 |
@@ -19366,11 +19366,11 @@
 | 19353 | 장마 | jangma | — | 13049 |
 | 19354 | 장막 | jangmak | — | 16794 |
 | 19355 | 장만 | jangman | — | 12133 |
-| 19356 | 장면 | jangmyeon | — | 1198 |
+| 19356 | 장면 | jangmyeon | tempat kejadian | 1198 |
 | 19357 | 장모 | jangmo | — | 15193 |
 | 19358 | 장모님 | jangmonim | — | 22717 |
 | 19359 | 장문 | jangmun | — | 17987 |
-| 19360 | 장미 | jangmi | — | 3885 |
+| 19360 | 장미 | jangmi | bunga mawar | 3885 |
 | 19361 | 장미꽃 | jangmikkot | — | 23629 |
 | 19362 | 장바구니 | jangbaguni | — | 21814 |
 | 19363 | 장발 | jangbal | — | 22087 |
@@ -19381,11 +19381,11 @@
 | 19368 | 장본인 | jangbonin | — | 13050 |
 | 19369 | 장부 | jangbu | — | 9482 |
 | 19370 | 장비 | jangbi | — | 1512 |
-| 19371 | 장사 | jangsa | — | 4029 |
+| 19371 | 장사 | jangsa | pemakaman | 4029 |
 | 19372 | 장상 | jangsang | — | 22088 |
 | 19373 | 장성 | jangseong | — | 8800 |
-| 19374 | 장소 | jangso | — | 880 |
-| 19375 | 장수 | jangsu | — | 4163 |
+| 19374 | 장소 | jangso | tempat | 880 |
+| 19375 | 장수 | jangsu | panjang umur | 4163 |
 | 19376 | 장수군 | jangsugun | — | 22398 |
 | 19377 | 장승 | jangseung | — | 19501 |
 | 19378 | 장시 | jangsi | — | 20050 |
@@ -19448,7 +19448,7 @@
 | 19435 | 재결합 | jaegyeolhap | — | 15656 |
 | 19436 | 재경 | jaegyeong | — | 20052 |
 | 19437 | 재계 | jaegye | — | 20634 |
-| 19438 | 재고 | jaego | — | 4844 |
+| 19438 | 재고 | jaego | inventaris | 4844 |
 | 19439 | 재규어 | jaegyueo | — | 14717 |
 | 19440 | 재기 | jaegi | — | 8801 |
 | 19441 | 재난 | jaenan | — | 3152 |
@@ -19460,7 +19460,7 @@
 | 19447 | 재량 | jaeryang | — | 15405 |
 | 19448 | 재력 | jaeryeok | — | 20053 |
 | 19449 | 재로 | jaero | — | 22089 |
-| 19450 | 재료 | jaeryo | — | 2538 |
+| 19450 | 재료 | jaeryo | bahan | 2538 |
 | 19451 | 재림 | jaerim | — | 13248 |
 | 19452 | 재목 | jaemok | — | 25274 |
 | 19453 | 재무 | jaemu | — | 4774 |
@@ -19485,7 +19485,7 @@
 | 19472 | 재생 | jaesaeng | — | 3051 |
 | 19473 | 재선 | jaeseon | — | 11560 |
 | 19474 | 재소자 | jaesoja | — | 25276 |
-| 19475 | 재수 | jaesu | — | 8403 |
+| 19475 | 재수 | jaesu | keberuntungan | 8403 |
 | 19476 | 재수없 | jaesueop | — | 14073 |
 | 19477 | 재스퍼 | jaeseupeo | — | 18239 |
 | 19478 | 재심 | jaesim | — | 10856 |
@@ -19503,12 +19503,12 @@
 | 19490 | 재임 | jaeim | — | 10530 |
 | 19491 | 재작년 | jaejaknyeon | — | 24587 |
 | 19492 | 재적 | jaejeok | — | 23023 |
-| 19493 | 재정 | jaejeong | — | 2539 |
+| 19493 | 재정 | jaejeong | keuangan | 2539 |
 | 19494 | 재정부 | jaejeongbu | — | 12859 |
 | 19495 | 재조명 | jaejomyeong | — | 24934 |
 | 19496 | 재조합 | jaejohap | — | 26355 |
 | 19497 | 재주 | jaeju | — | 10387 |
-| 19498 | 재즈 | jaejeu | — | 5845 |
+| 19498 | 재즈 | jaejeu | jaz | 5845 |
 | 19499 | 재직 | jaejik | — | 5745 |
 | 19500 | 재질 | jaejil | — | 6187 |
 | 19501 | 재차 | jaecha | — | 10857 |
@@ -19519,7 +19519,7 @@
 | 19506 | 재킷 | jaekit | — | 8265 |
 | 19507 | 재테크 | jaetekeu | — | 25277 |
 | 19508 | 재판 | jaepan | — | 1906 |
-| 19509 | 재판관 | jaepangwan | — | 7493 |
+| 19509 | 재판관 | jaepangwan | hakim | 7493 |
 | 19510 | 재판매 | jaepanmae | — | 21535 |
 | 19511 | 재판부 | jaepanbu | — | 10858 |
 | 19512 | 재판소 | jaepanso | — | 6694 |
@@ -19534,12 +19534,12 @@
 | 19521 | 재활 | jaehwal | — | 6585 |
 | 19522 | 재회 | jaehoe | — | 11922 |
 | 19523 | 재희 | jaehui | — | 26356 |
-| 19524 | 잭 | jaek | — | 1764 |
+| 19524 | 잭 | jaek | dongkrak | 1764 |
 | 19525 | 잭스 | jaekseu | — | 25999 |
 | 19526 | 잭슨 | jaekseun | — | 2744 |
 | 19527 | 잰 | jaen | — | 13449 |
 | 19528 | 잴 | jael | — | 23632 |
-| 19529 | 잼 | jaem | — | 7048 |
+| 19529 | 잼 | jaem | selai | 7048 |
 | 19530 | 잽 | jaep | — | 18727 |
 | 19531 | 쟁 | jaeng | — | 11219 |
 | 19532 | 쟁반 | jaengban | — | 22090 |
@@ -19557,14 +19557,14 @@
 | 19544 | 저거 | jeogeo | — | 2299 |
 | 19545 | 저건 | jeogeon | — | 5846 |
 | 19546 | 저걸 | jeogeol | — | 7380 |
-| 19547 | 저것 | jeogeot | — | 6378 |
+| 19547 | 저것 | jeogeot | itu | 6378 |
 | 19548 | 저게 | jeoge | — | 3947 |
 | 19549 | 저격 | jeogyeok | — | 8536 |
 | 19550 | 저격수 | jeogyeoksu | — | 14074 |
 | 19551 | 저고리 | jeogori | — | 22402 |
 | 19552 | 저급 | jeogeup | — | 17989 |
 | 19553 | 저기 | jeogi | di sana, di situ | 1645 |
-| 19554 | 저널 | jeoneol | — | 6924 |
+| 19554 | 저널 | jeoneol | jurnal | 6924 |
 | 19555 | 저널리스트 | jeoneolriseuteu | — | 15865 |
 | 19556 | 저널리즘 | jeoneolrijeum | — | 14718 |
 | 19557 | 저녁 | jeonyeok | — | 735 |
@@ -19594,7 +19594,7 @@
 | 19581 | 저스트 | jeoseuteu | — | 19226 |
 | 19582 | 저스티스 | jeoseutiseu | — | 24588 |
 | 19583 | 저스틴 | jeoseutin | — | 8538 |
-| 19584 | 저승 | jeoseung | — | 7381 |
+| 19584 | 저승 | jeoseung | akhirat | 7381 |
 | 19585 | 저어 | jeoeo | — | 19227 |
 | 19586 | 저온 | jeoon | — | 15866 |
 | 19587 | 저울 | jeoul | — | 21537 |
@@ -19603,12 +19603,12 @@
 | 19590 | 저작 | jeojak | — | 2984 |
 | 19591 | 저작권법 | jeojakgwonbeop | — | 22091 |
 | 19592 | 저작물 | jeojakmul | — | 13665 |
-| 19593 | 저장 | jeojang | — | 1542 |
+| 19593 | 저장 | jeojang | zhejiang | 1542 |
 | 19594 | 저장고 | jeojanggo | — | 23633 |
 | 19595 | 저절로 | jeojeolro | — | 8673 |
 | 19596 | 저조 | jeojo | — | 9061 |
 | 19597 | 저주 | jeoju | — | 4220 |
-| 19598 | 저지 | jeoji | — | 5008 |
+| 19598 | 저지 | jeoji | dataran rendah | 5008 |
 | 19599 | 저지르 | jeojireu | — | 7494 |
 | 19600 | 저지른 | jeojireun | — | 6925 |
 | 19601 | 저질 | jeojil | — | 14296 |
@@ -19616,10 +19616,10 @@
 | 19603 | 저질렀 | jeojilreot | — | 9636 |
 | 19604 | 저쩌 | jeojjeo | — | 18728 |
 | 19605 | 저쩌구 | jeojjeogu | — | 24935 |
-| 19606 | 저쪽 | jeojjok | — | 7049 |
-| 19607 | 저축 | jeochuk | — | 8539 |
+| 19606 | 저쪽 | jeojjok | sana | 7049 |
+| 19607 | 저축 | jeochuk | tabungan | 8539 |
 | 19608 | 저출산 | jeochulsan | — | 12694 |
-| 19609 | 저택 | jeotaek | — | 7382 |
+| 19609 | 저택 | jeotaek | wastu | 7382 |
 | 19610 | 저편 | jeopyeon | — | 17541 |
 | 19611 | 저하 | jeoha | — | 6011 |
 | 19612 | 저항 | jeohang | — | 2649 |
@@ -19656,11 +19656,11 @@
 | 19643 | 적어도 | jeogeodo | — | 2442 |
 | 19644 | 적외선 | jeogoeseon | — | 11562 |
 | 19645 | 적용 | jeogyong | — | 1257 |
-| 19646 | 적응 | jeogeung | — | 3264 |
+| 19646 | 적응 | jeogeung | adaptasi | 3264 |
 | 19647 | 적의 | jeogui | — | 21539 |
 | 19648 | 적인 | jeogin | — | 16302 |
 | 19649 | 적임자 | jeogimja | — | 19783 |
-| 19650 | 적자 | jeokja | — | 5931 |
+| 19650 | 적자 | jeokja | defisit | 5931 |
 | 19651 | 적재 | jeokjae | — | 17543 |
 | 19652 | 적절 | jeokjeol | — | 2822 |
 | 19653 | 적절했다 | jeokjeolhaetda | — | 26933 |
@@ -19694,7 +19694,7 @@
 | 19681 | 전교 | jeongyo | — | 11924 |
 | 19682 | 전교생 | jeongyosaeng | — | 21541 |
 | 19683 | 전교조 | jeongyojo | — | 14299 |
-| 19684 | 전구 | jeongu | — | 9637 |
+| 19684 | 전구 | jeongu | palagan | 9637 |
 | 19685 | 전국 | jeonguk | — | 719 |
 | 19686 | 전국구 | jeongukgu | — | 20056 |
 | 19687 | 전권 | jeongwon | — | 17748 |
@@ -19730,17 +19730,17 @@
 | 19717 | 전라북도 | jeonrabukdo | — | 8404 |
 | 19718 | 전락 | jeonrak | — | 9484 |
 | 19719 | 전래 | jeonrae | — | 8405 |
-| 19720 | 전략 | jeonryak | — | 1708 |
+| 19720 | 전략 | jeonryak | strategi | 1708 |
 | 19721 | 전량 | jeonryang | — | 16796 |
 | 19722 | 전력 | jeonryeok | — | 1543 |
 | 19723 | 전력망 | jeonryeokmang | — | 24937 |
 | 19724 | 전령 | jeonryeong | — | 17749 |
-| 19725 | 전례 | jeonrye | — | 8805 |
+| 19725 | 전례 | jeonrye | preseden | 8805 |
 | 19726 | 전류 | jeonryu | — | 6188 |
 | 19727 | 전리품 | jeonripum | — | 18730 |
 | 19728 | 전립선 | jeonripseon | — | 13668 |
 | 19729 | 전말 | jeonmal | — | 21542 |
-| 19730 | 전망 | jeonmang | — | 5443 |
+| 19730 | 전망 | jeonmang | visi | 5443 |
 | 19731 | 전망대 | jeonmangdae | — | 12311 |
 | 19732 | 전매 | jeonmae | — | 26358 |
 | 19733 | 전면 | jeonmyeon | — | 3445 |
@@ -19782,12 +19782,12 @@
 | 19769 | 전속 | jeonsok | — | 10240 |
 | 19770 | 전송 | jeonsong | — | 3052 |
 | 19771 | 전수 | jeonsu | — | 7163 |
-| 19772 | 전술 | jeonsul | — | 4606 |
+| 19772 | 전술 | jeonsul | taktik | 4606 |
 | 19773 | 전승 | jeonseung | — | 10687 |
-| 19774 | 전시 | jeonsi | — | 2015 |
+| 19774 | 전시 | jeonsi | televisi | 2015 |
 | 19775 | 전시관 | jeonsigwan | — | 10861 |
 | 19776 | 전시실 | jeonsisil | — | 14302 |
-| 19777 | 전시회 | jeonsihoe | — | 4031 |
+| 19777 | 전시회 | jeonsihoe | pameran | 4031 |
 | 19778 | 전신 | jeonsin | — | 3109 |
 | 19779 | 전압 | jeonap | — | 6797 |
 | 19780 | 전액 | jeonaek | — | 9485 |
@@ -19799,7 +19799,7 @@
 | 19786 | 전에 | jeone | — | 26934 |
 | 19787 | 전역 | jeonyeok | — | 3948 |
 | 19788 | 전열 | jeonyeol | — | 22725 |
-| 19789 | 전염 | jeonyeom | — | 9222 |
+| 19789 | 전염 | jeonyeom | infeksi | 9222 |
 | 19790 | 전염병 | jeonyeombyeong | — | 7050 |
 | 19791 | 전염성 | jeonyeomseong | — | 26718 |
 | 19792 | 전용 | jeonyong | — | 1977 |
@@ -19841,7 +19841,7 @@
 | 19828 | 전차 | jeoncha | — | 3577 |
 | 19829 | 전채 | jeonchae | — | 23950 |
 | 19830 | 전처 | jeoncheo | — | 17042 |
-| 19831 | 전철 | jeoncheol | — | 6926 |
+| 19831 | 전철 | jeoncheol | kereta api bawah tanah | 6926 |
 | 19832 | 전체 | jeonche | — | 641 |
 | 19833 | 전체주의 | jeonchejuui | — | 22726 |
 | 19834 | 전초 | jeoncho | — | 17750 |
@@ -19851,9 +19851,9 @@
 | 19838 | 전통 | jeontong | — | 1138 |
 | 19839 | 전통문화 | jeontongmunhwa | — | 17992 |
 | 19840 | 전투 | jeontu | — | 1681 |
-| 19841 | 전투기 | jeontugi | — | 6696 |
+| 19841 | 전투기 | jeontugi | pesawat tempur | 6696 |
 | 19842 | 전투력 | jeonturyeok | — | 16085 |
-| 19843 | 전파 | jeonpa | — | 3375 |
+| 19843 | 전파 | jeonpa | sinyal | 3375 |
 | 19844 | 전편 | jeonpyeon | — | 15406 |
 | 19845 | 전폭 | jeonpok | — | 16555 |
 | 19846 | 전하 | jeonha | — | 1647 |
@@ -19885,10 +19885,10 @@
 | 19872 | 절경 | jeolgyeong | — | 14305 |
 | 19873 | 절규 | jeolgyu | — | 16556 |
 | 19874 | 절기 | jeolgi | — | 17751 |
-| 19875 | 절단 | jeoldan | — | 6283 |
+| 19875 | 절단 | jeoldan | amputasi | 6283 |
 | 19876 | 절대 | jeoldae | — | 881 |
 | 19877 | 절대로 | jeoldaero | — | 3949 |
-| 19878 | 절도 | jeoldo | — | 9794 |
+| 19878 | 절도 | jeoldo | pencurian | 9794 |
 | 19879 | 절망 | jeolmang | — | 4685 |
 | 19880 | 절묘 | jeolmyo | — | 18242 |
 | 19881 | 절박 | jeolbak | — | 9795 |
@@ -19896,7 +19896,7 @@
 | 19883 | 절벽 | jeolbyeok | — | 7265 |
 | 19884 | 절실 | jeolsil | — | 9796 |
 | 19885 | 절실히 | jeolsilhi | — | 23637 |
-| 19886 | 절약 | jeoryak | — | 8542 |
+| 19886 | 절약 | jeoryak | tabungan | 8542 |
 | 19887 | 절연 | jeoryeon | — | 17752 |
 | 19888 | 절인 | jeorin | — | 22096 |
 | 19889 | 절임 | jeorim | — | 26719 |
@@ -19906,22 +19906,22 @@
 | 19893 | 절제술 | jeoljesul | — | 16557 |
 | 19894 | 절차 | jeolcha | — | 2443 |
 | 19895 | 절충 | jeolchung | — | 18731 |
-| 19896 | 절친 | jeolchin | — | 6107 |
+| 19896 | 절친 | jeolchin | sahabat | 6107 |
 | 19897 | 절판 | jeolpan | — | 25655 |
 | 19898 | 절하 | jeolha | — | 24267 |
 | 19899 | 절호 | jeolho | — | 21816 |
 | 19900 | 젊 | jeom | — | 1358 |
-| 19901 | 젊은이 | jeolmeuni | — | 4523 |
+| 19901 | 젊은이 | jeolmeuni | pemuda | 4523 |
 | 19902 | 젊음 | jeolmeum | — | 12313 |
 | 19903 | 점 | jeom | — | 305 |
 | 19904 | 점거 | jeomgeo | — | 12314 |
-| 19905 | 점검 | jeomgeom | — | 5445 |
-| 19906 | 점령 | jeomryeong | — | 5178 |
+| 19905 | 점검 | jeomgeom | pemeriksaan | 5445 |
+| 19906 | 점령 | jeomryeong | pendudukan | 5178 |
 | 19907 | 점막 | jeommak | — | 20326 |
 | 19908 | 점보 | jeombo | — | 20327 |
 | 19909 | 점성 | jeomseong | — | 17043 |
 | 19910 | 점수 | jeomsu | — | 2491 |
-| 19911 | 점심 | jeomsim | — | 1682 |
+| 19911 | 점심 | jeomsim | makan siang | 1682 |
 | 19912 | 점심때 | jeomsimttae | — | 24939 |
 | 19913 | 점원 | jeomwon | — | 12137 |
 | 19914 | 점유 | jeomyu | — | 5633 |
@@ -19935,18 +19935,18 @@
 | 19922 | 점토 | jeomto | — | 19505 |
 | 19923 | 점퍼 | jeompeo | — | 13869 |
 | 19924 | 점포 | jeompo | — | 8809 |
-| 19925 | 점프 | jeompeu | — | 4686 |
+| 19925 | 점프 | jeompeu | melompat | 4686 |
 | 19926 | 점하 | jeomha | — | 18243 |
 | 19927 | 점화 | jeomhwa | — | 16086 |
 | 19928 | 접 | jeop | — | 1683 |
 | 19929 | 접견 | jeopgyeon | — | 19230 |
 | 19930 | 접경 | jeopgyeong | — | 16798 |
-| 19931 | 접근 | jeopgeun | — | 1104 |
+| 19931 | 접근 | jeopgeun | akses | 1104 |
 | 19932 | 접니다 | jeopnida | — | 17993 |
 | 19933 | 접대 | jeopdae | — | 11565 |
 | 19934 | 접목 | jeopmok | — | 14948 |
 | 19935 | 접선 | jeopseon | — | 20637 |
-| 19936 | 접속 | jeopsok | — | 1798 |
+| 19936 | 접속 | jeopsok | sambung | 1798 |
 | 19937 | 접수 | jeopsu | — | 4092 |
 | 19938 | 접시 | jeopsi | — | 6587 |
 | 19939 | 접어들 | jeobeodeul | — | 11566 |
@@ -19956,7 +19956,7 @@
 | 19943 | 접지 | jeopji | — | 23344 |
 | 19944 | 접착 | jeopchak | — | 22727 |
 | 19945 | 접착제 | jeopchakje | — | 15867 |
-| 19946 | 접촉 | jeopchok | — | 2689 |
+| 19946 | 접촉 | jeopchok | penyentuhan | 2689 |
 | 19947 | 접한 | jeophan | — | 9929 |
 | 19948 | 접할 | jeophal | — | 17753 |
 | 19949 | 접합 | jeophap | — | 10533 |
@@ -19965,7 +19965,7 @@
 | 19952 | 접히 | jeophi | — | 24940 |
 | 19953 | 젓 | jeot | — | 17994 |
 | 19954 | 젓가락 | jeotgarak | — | 15868 |
-| 19955 | 정 | jeong | — | 764 |
+| 19955 | 정 | jeong | jangkar | 764 |
 | 19956 | 정가 | jeongga | — | 12315 |
 | 19957 | 정각 | jeonggak | — | 12863 |
 | 19958 | 정감 | jeonggam | — | 21231 |
@@ -19981,7 +19981,7 @@
 | 19968 | 정교회 | jeonggyohoe | — | 26002 |
 | 19969 | 정구 | jeonggu | — | 13452 |
 | 19970 | 정국 | jeongguk | — | 6284 |
-| 19971 | 정권 | jeonggwon | — | 1484 |
+| 19971 | 정권 | jeonggwon | rezim | 1484 |
 | 19972 | 정규 | jeonggyu | — | 2776 |
 | 19973 | 정규직 | jeonggyujik | — | 11568 |
 | 19974 | 정글 | jeonggeul | — | 4777 |
@@ -19990,7 +19990,7 @@
 | 19977 | 정년 | jeongnyeon | — | 15195 |
 | 19978 | 정녕 | jeongnyeong | — | 24941 |
 | 19979 | 정단 | jeongdan | — | 23639 |
-| 19980 | 정답 | jeongdap | — | 5087 |
+| 19980 | 정답 | jeongdap | solusi | 5087 |
 | 19981 | 정당 | jeongdang | — | 1572 |
 | 19982 | 정대 | jeongdae | — | 22097 |
 | 19983 | 정도 | jeongdo | — | 237 |
@@ -20001,11 +20001,11 @@
 | 19988 | 정량 | jeongryang | — | 16308 |
 | 19989 | 정력 | jeongryeok | — | 14950 |
 | 19990 | 정렬 | jeongryeol | — | 6488 |
-| 19991 | 정령 | jeongryeong | — | 7052 |
+| 19991 | 정령 | jeongryeong | ruh | 7052 |
 | 19992 | 정류장 | jeongryujang | — | 6489 |
 | 19993 | 정리 | jeongri | — | 825 |
 | 19994 | 정립 | jeongrip | — | 8406 |
-| 19995 | 정말 | jeongmal | — | 178 |
+| 19995 | 정말 | jeongmal | benar-benar | 178 |
 | 19996 | 정말로 | jeongmalro | — | 2540 |
 | 19997 | 정말인지 | jeongmarinji | — | 26937 |
 | 19998 | 정맥 | jeongmaek | — | 11059 |

@@ -369,7 +369,7 @@
 | 580357 | walküre | — | — | 48282 |
 | 580358 | walküren | — | — | 124130 |
 | 580359 | walkürenritt | — | — | 282911 |
-| 580360 | wall | — | — | 5639 |
+| 580360 | wall | — | tembok | 5639 |
 | 580361 | walla | — | — | 131378 |
 | 580362 | wallabies | — | — | 545759 |
 | 580363 | wallaby | — | — | 161707 |
@@ -776,7 +776,7 @@
 | 580764 | wanamaker | — | — | 245006 |
 | 580765 | wanchai | — | — | 552750 |
 | 580766 | wanckel | — | — | 531613 |
-| 580767 | wand | — | — | 1731 |
+| 580767 | wand | — | dinding | 1731 |
 | 580768 | wanda | — | — | 26507 |
 | 580769 | wandabschnitt | — | — | 589973 |
 | 580770 | wandabschnitte | — | — | 466126 |
@@ -934,7 +934,7 @@
 | 580922 | wandermusikanten | — | — | 621514 |
 | 580923 | wandermöglichkeiten | — | — | 198040 |
 | 580924 | wandermönch | — | — | 524397 |
-| 580925 | wandern | — | — | 4710 |
+| 580925 | wandern | — | jalan-jalan | 4710 |
 | 580926 | wandernadel | — | — | 363087 |
 | 580927 | wandernd | — | — | 153094 |
 | 580928 | wandernde | — | — | 65399 |
@@ -1351,7 +1351,7 @@
 | 581339 | wapnewski | — | — | 279150 |
 | 581340 | wapo | — | — | 146880 |
 | 581341 | wapp | — | — | 344562 |
-| 581342 | wappen | — | — | 9447 |
+| 581342 | wappen | — | lambang | 9447 |
 | 581343 | wappenbegründung | — | — | 597640 |
 | 581344 | wappenbeschreibung | — | — | 478364 |
 | 581345 | wappenbeschreibungen | — | — | 517740 |
@@ -1879,7 +1879,7 @@
 | 581867 | warsaw | — | — | 142852 |
 | 581868 | warsberg | — | — | 460014 |
 | 581869 | warsch | — | — | 211630 |
-| 581870 | warschau | — | — | 9448 |
+| 581870 | warschau | — | warsawa | 9448 |
 | 581871 | warschauer | — | — | 18652 |
 | 581872 | warschaus | — | — | 140907 |
 | 581873 | warscheinlich | — | — | 28274 |
@@ -2212,7 +2212,7 @@
 | 582200 | washer | — | — | 318521 |
 | 582201 | washi | — | — | 187756 |
 | 582202 | washing | — | — | 144880 |
-| 582203 | washington | — | — | 2669 |
+| 582203 | washington | — | washington | 2669 |
 | 582204 | washington's | — | — | 517751 |
 | 582205 | washingtoner | — | — | 46062 |
 | 582206 | washingtonplatz | — | — | 466140 |
@@ -3401,7 +3401,7 @@
 | 583389 | watson | — | — | 10896 |
 | 583390 | watsons | — | — | 137041 |
 | 583391 | watsu | — | — | 621545 |
-| 583392 | watt | — | — | 9974 |
+| 583392 | watt | — | watt | 9974 |
 | 583393 | wattboden | — | — | 590017 |
 | 583394 | watte | — | — | 38259 |
 | 583395 | watteau | — | — | 170702 |
@@ -3573,7 +3573,7 @@
 | 583561 | wdi | — | — | 430632 |
 | 583562 | wdo | — | — | 413969 |
 | 583563 | wdu | — | — | 254843 |
-| 583564 | we | — | — | 2923 |
+| 583564 | we | — | we | 2923 |
 | 583565 | we'd | — | — | 326919 |
 | 583566 | we'll | — | — | 68358 |
 | 583567 | we're | — | — | 35897 |
@@ -3687,7 +3687,7 @@
 | 583675 | webens | — | — | 298233 |
 | 583676 | webentwickler | — | — | 94397 |
 | 583677 | webentwicklung | — | — | 80540 |
-| 583678 | weber | — | — | 3458 |
+| 583678 | weber | — | weber | 3458 |
 | 583679 | weber's | — | — | 367871 |
 | 583680 | weberaufstand | — | — | 408406 |
 | 583681 | weberbach | — | — | 621548 |
@@ -3784,7 +3784,7 @@
 | 583772 | websaal | — | — | 531647 |
 | 583773 | webschnittstelle | — | — | 497613 |
 | 583774 | webschule | — | — | 408407 |
-| 583775 | webseite | — | — | 2494 |
+| 583775 | webseite | — | laman internt | 2494 |
 | 583776 | webseiten | — | — | 8291 |
 | 583777 | webseitenbesucher | — | — | 232485 |
 | 583778 | webseitenbetreiber | — | — | 170706 |
@@ -3852,7 +3852,7 @@
 | 583840 | wechner | — | — | 358377 |
 | 583841 | wechold | — | — | 472373 |
 | 583842 | wechs | — | — | 258147 |
-| 583843 | wechsel | — | — | 2115 |
+| 583843 | wechsel | — | wesel | 2115 |
 | 583844 | wechselabsichten | — | — | 497614 |
 | 583845 | wechselatmung | — | — | 582265 |
 | 583846 | wechselausstellung | — | — | 248189 |
@@ -4040,7 +4040,7 @@
 | 584028 | weckdienst | — | — | 251501 |
 | 584029 | wecke | — | — | 49092 |
 | 584030 | weckel | — | — | 484712 |
-| 584031 | wecken | — | — | 7252 |
+| 584031 | wecken | — | bangunkan | 7252 |
 | 584032 | weckend | — | — | 545793 |
 | 584033 | weckende | — | — | 504063 |
 | 584034 | weckenden | — | — | 510919 |
@@ -4895,7 +4895,7 @@
 | 584883 | wegzuzerren | — | — | 531662 |
 | 584884 | wegzuziehen | — | — | 72552 |
 | 584885 | wegzüge | — | — | 306158 |
-| 584886 | weh | — | — | 2399 |
+| 584886 | weh | — | celaka | 2399 |
 | 584887 | weh'n | — | — | 466166 |
 | 584888 | wehage | — | — | 552794 |
 | 584889 | wehbach | — | — | 504073 |
@@ -5220,7 +5220,7 @@
 | 585208 | weibsteufel | — | — | 466168 |
 | 585209 | weibsvolk | — | — | 198053 |
 | 585210 | weibull | — | — | 318548 |
-| 585211 | weich | — | — | 6328 |
+| 585211 | weich | — | lembut | 6328 |
 | 585212 | weichai | — | — | 567503 |
 | 585213 | weichardt | — | — | 248195 |
 | 585214 | weichart | — | — | 559944 |
@@ -5231,7 +5231,7 @@
 | 585219 | weichbodenmatte | — | — | 582274 |
 | 585220 | weichbrodt | — | — | 363116 |
 | 585221 | weichböden | — | — | 510936 |
-| 585222 | weiche | — | — | 9274 |
+| 585222 | weiche | — | wesel | 9274 |
 | 585223 | weichei | — | — | 42648 |
 | 585224 | weicheier | — | — | 46783 |
 | 585225 | weicheiern | — | — | 235664 |
@@ -5371,7 +5371,7 @@
 | 585359 | weidemanns | — | — | 590037 |
 | 585360 | weidemeyer | — | — | 613036 |
 | 585361 | weidemilch | — | — | 559945 |
-| 585362 | weiden | — | — | 9618 |
+| 585362 | weiden | — | padang rumput | 9618 |
 | 585363 | weidenarten | — | — | 377656 |
 | 585364 | weidenau | — | — | 182683 |
 | 585365 | weidenauer | — | — | 326930 |
@@ -5580,7 +5580,7 @@
 | 585568 | weihn | — | — | 413987 |
 | 585569 | weihnachen | — | — | 454055 |
 | 585570 | weihnacht | — | — | 29685 |
-| 585571 | weihnachten | — | — | 1933 |
+| 585571 | weihnachten | — | natal | 1933 |
 | 585572 | weihnachtet | — | — | 142860 |
 | 585573 | weihnachtfest | — | — | 605351 |
 | 585574 | weihnachtlich | — | — | 55438 |
@@ -6422,7 +6422,7 @@
 | 586410 | weishaar | — | — | 298252 |
 | 586411 | weishaupt | — | — | 64441 |
 | 586412 | weishaupts | — | — | 442294 |
-| 586413 | weisheit | — | — | 6826 |
+| 586413 | weisheit | — | kebijaksanaan | 6826 |
 | 586414 | weisheiten | — | — | 34181 |
 | 586415 | weisheitliche | — | — | 605365 |
 | 586416 | weisheitlichen | — | — | 517794 |
@@ -6511,7 +6511,7 @@
 | 586499 | weissdorn | — | — | 95810 |
 | 586500 | weissdorns | — | — | 524469 |
 | 586501 | weissdornweg | — | — | 559963 |
-| 586502 | weisse | — | — | 1689 |
+| 586502 | weisse | — | gandum | 1689 |
 | 586503 | weisseiche | — | — | 358412 |
 | 586504 | weissel | — | — | 419452 |
 | 586505 | weisselberg | — | — | 605367 |
@@ -6753,7 +6753,7 @@
 | 586741 | weitblickenden | — | — | 567529 |
 | 586742 | weitblickender | — | — | 484749 |
 | 586743 | weitbrecht | — | — | 190344 |
-| 586744 | weite | — | — | 3685 |
+| 586744 | weite | — | lebar | 3685 |
 | 586745 | weitefeld | — | — | 392725 |
 | 586746 | weitem | — | — | 5095 |
 | 586747 | weitemeier | — | — | 377666 |
@@ -7492,7 +7492,7 @@
 | 587480 | welcher | — | — | 761 |
 | 587481 | welchering | — | — | 531691 |
 | 587482 | welcherlei | — | — | 504100 |
-| 587483 | welches | — | — | 672 |
+| 587483 | welches | — | yang mana | 672 |
 | 587484 | welchs | — | — | 331272 |
 | 587485 | welck | — | — | 235679 |
 | 587486 | welcker | — | — | 94404 |
@@ -7847,7 +7847,7 @@
 | 587835 | weltbewusstsein | — | — | 497658 |
 | 587836 | weltbeziehung | — | — | 605379 |
 | 587837 | weltbezug | — | — | 466201 |
-| 587838 | weltbild | — | — | 8293 |
+| 587838 | weltbild | — | pandangan dunia | 8293 |
 | 587839 | weltbilder | — | — | 70468 |
 | 587840 | weltbildern | — | — | 173078 |
 | 587841 | weltbildes | — | — | 69446 |
@@ -8143,7 +8143,7 @@
 | 588131 | weltkonzerns | — | — | 286807 |
 | 588132 | weltkrebstag | — | — | 545838 |
 | 588133 | weltkreis | — | — | 349103 |
-| 588134 | weltkrieg | — | — | 2620 |
+| 588134 | weltkrieg | — | perang dunia | 2620 |
 | 588135 | weltkriege | — | — | 25247 |
 | 588136 | weltkriegen | — | — | 38829 |
 | 588137 | weltkrieges | — | — | 10537 |
@@ -8237,7 +8237,7 @@
 | 588225 | weltmeistermannschaft | — | — | 279189 |
 | 588226 | weltmeistern | — | — | 133253 |
 | 588227 | weltmeisters | — | — | 75845 |
-| 588228 | weltmeisterschaft | — | — | 6219 |
+| 588228 | weltmeisterschaft | — | piala dunia | 6219 |
 | 588229 | weltmeisterschaften | — | — | 19312 |
 | 588230 | weltmeisterschafts | — | — | 125927 |
 | 588231 | weltmeisterschaftsfinale | — | — | 466206 |
@@ -8536,7 +8536,7 @@
 | 588524 | weltweisen | — | — | 531704 |
 | 588525 | weltweiser | — | — | 430672 |
 | 588526 | weltweisheit | — | — | 245043 |
-| 588527 | weltweit | — | — | 1380 |
+| 588527 | weltweit | — | sedunia | 1380 |
 | 588528 | weltweite | — | — | 9275 |
 | 588529 | weltweitem | — | — | 157362 |
 | 588530 | weltweiten | — | — | 7967 |
@@ -8686,7 +8686,7 @@
 | 588674 | wendemarke | — | — | 298260 |
 | 588675 | wendemöglichkeit | — | — | 279197 |
 | 588676 | wendemöglichkeiten | — | — | 545847 |
-| 588677 | wenden | — | — | 3459 |
+| 588677 | wenden | — | berpaling | 3459 |
 | 588678 | wendenburg | — | — | 286808 |
 | 588679 | wendend | — | — | 298261 |
 | 588680 | wendende | — | — | 349109 |
@@ -9116,7 +9116,7 @@
 | 589104 | werbemöglichkeit | — | — | 531710 |
 | 589105 | werbemöglichkeiten | — | — | 124147 |
 | 589106 | werbemüll | — | — | 590096 |
-| 589107 | werben | — | — | 6446 |
+| 589107 | werben | — | mengiklankan | 6446 |
 | 589108 | werbend | — | — | 203417 |
 | 589109 | werbende | — | — | 98566 |
 | 589110 | werbenden | — | — | 90437 |
@@ -10226,7 +10226,7 @@
 | 590214 | wertvernichtung | — | — | 621633 |
 | 590215 | wertverzehr | — | — | 590112 |
 | 590216 | wertveränderungen | — | — | 491148 |
-| 590217 | wertvoll | — | — | 7516 |
+| 590217 | wertvoll | — | berharga | 7516 |
 | 590218 | wertvolle | — | — | 6103 |
 | 590219 | wertvollem | — | — | 98571 |
 | 590220 | wertvollen | — | — | 11520 |
@@ -10328,7 +10328,7 @@
 | 590316 | wesensänderung | — | — | 448113 |
 | 590317 | wesent | — | — | 597753 |
 | 590318 | wesentl | — | — | 613093 |
-| 590319 | wesentlich | — | — | 1518 |
+| 590319 | wesentlich | — | esensial | 1518 |
 | 590320 | wesentliche | — | — | 4816 |
 | 590321 | wesentlichem | — | — | 217442 |
 | 590322 | wesentlichen | — | — | 3004 |
@@ -10343,7 +10343,7 @@
 | 590331 | wesentlichster | — | — | 491149 |
 | 590332 | wesentlichstes | — | — | 574832 |
 | 590333 | wesenufer | — | — | 442341 |
-| 590334 | weser | — | — | 8294 |
+| 590334 | weser | — | weser | 8294 |
 | 590335 | weseraue | — | — | 567571 |
 | 590336 | weserbergland | — | — | 58042 |
 | 590337 | weserberglandes | — | — | 363153 |
@@ -10448,7 +10448,7 @@
 | 590436 | wessobrunner | — | — | 214555 |
 | 590437 | wesson | — | — | 104512 |
 | 590438 | wessum | — | — | 322761 |
-| 590439 | west | — | — | 2028 |
+| 590439 | west | — | barat | 2028 |
 | 590440 | westabfall | — | — | 597755 |
 | 590441 | westabhang | — | — | 275582 |
 | 590442 | westachse | — | — | 524508 |
@@ -10536,7 +10536,7 @@
 | 590524 | westeinfahrt | — | — | 472445 |
 | 590525 | westeingang | — | — | 264988 |
 | 590526 | westempore | — | — | 264989 |
-| 590527 | westen | — | — | 1557 |
+| 590527 | westen | — | barat | 1557 |
 | 590528 | westenberg | — | — | 403154 |
 | 590529 | westenberger | — | — | 264990 |
 | 590530 | westend | — | — | 34741 |
@@ -10846,7 +10846,7 @@
 | 590834 | westler | — | — | 97170 |
 | 590835 | westlern | — | — | 272017 |
 | 590836 | westley | — | — | 268507 |
-| 590837 | westlich | — | — | 7517 |
+| 590837 | westlich | — | barat | 7517 |
 | 590838 | westliche | — | — | 6329 |
 | 590839 | westlichem | — | — | 81700 |
 | 590840 | westlichen | — | — | 3316 |
@@ -11244,7 +11244,7 @@
 | 591232 | wettbwerb | — | — | 582352 |
 | 591233 | wettbüro | — | — | 57174 |
 | 591234 | wettbüros | — | — | 81701 |
-| 591235 | wette | — | — | 4714 |
+| 591235 | wette | — | taruh | 4714 |
 | 591236 | wetteifer | — | — | 335699 |
 | 591237 | wetteifern | — | — | 60741 |
 | 591238 | wetteifernd | — | — | 248234 |
@@ -11473,7 +11473,7 @@
 | 591461 | wettinger | — | — | 408477 |
 | 591462 | wettinische | — | — | 484797 |
 | 591463 | wettinischen | — | — | 254894 |
-| 591464 | wettkampf | — | — | 8458 |
+| 591464 | wettkampf | — | pertandingan | 8458 |
 | 591465 | wettkampfbecken | — | — | 511004 |
 | 591466 | wettkampfbedingungen | — | — | 208934 |
 | 591467 | wettkampfbeginn | — | — | 484798 |
@@ -12043,7 +12043,7 @@
 | 592031 | wichterich | — | — | 241900 |
 | 592032 | wichtermann | — | — | 545895 |
 | 592033 | wichti | — | — | 261542 |
-| 592034 | wichtig | — | — | 421 |
+| 592034 | wichtig | — | penting | 421 |
 | 592035 | wichtige | — | — | 1119 |
 | 592036 | wichtigem | — | — | 56316 |
 | 592037 | wichtigen | — | — | 1976 |
@@ -12607,7 +12607,7 @@
 | 592595 | wiedenroth | — | — | 430698 |
 | 592596 | wiedensahl | — | — | 226485 |
 | 592597 | wiedenzhausen | — | — | 605446 |
-| 592598 | wieder | — | — | 77 |
+| 592598 | wieder | — | lagi | 77 |
 | 592599 | wiederabdruck | — | — | 170734 |
 | 592600 | wiederabgedruckt | — | — | 272026 |
 | 592601 | wiederabstieg | — | — | 302245 |
@@ -13326,7 +13326,7 @@
 | 593314 | wiemers | — | — | 175456 |
 | 593315 | wiemeyer | — | — | 430700 |
 | 593316 | wiemken | — | — | 377725 |
-| 593317 | wien | — | — | 530 |
+| 593317 | wien | — | wina | 530 |
 | 593318 | wienacht | — | — | 574864 |
 | 593319 | wienand | — | — | 151035 |
 | 593320 | wienands | — | — | 430701 |
@@ -13607,7 +13607,7 @@
 | 593595 | wietzer | — | — | 425174 |
 | 593596 | wiever | — | — | 560060 |
 | 593597 | wieverfastelovend | — | — | 517867 |
-| 593598 | wieviel | — | — | 3686 |
+| 593598 | wieviel | — | berapa | 3686 |
 | 593599 | wieviele | — | — | 7082 |
 | 593600 | wievielen | — | — | 75857 |
 | 593601 | wievielte | — | — | 79411 |
@@ -13815,7 +13815,7 @@
 | 593803 | wilddieb | — | — | 235704 |
 | 593804 | wilddiebe | — | — | 279232 |
 | 593805 | wilddieben | — | — | 491181 |
-| 593806 | wilde | — | — | 4541 |
+| 593806 | wilde | — | biadab | 4541 |
 | 593807 | wildeboer | — | — | 484821 |
 | 593808 | wildeck | — | — | 175458 |
 | 593809 | wildecker | — | — | 265009 |
@@ -14373,7 +14373,7 @@
 | 594361 | willkomen | — | — | 367942 |
 | 594362 | willkomm | — | — | 113964 |
 | 594363 | willkomme | — | — | 318607 |
-| 594364 | willkommen | — | — | 1255 |
+| 594364 | willkommen | — | selamat datang | 1255 |
 | 594365 | willkommene | — | — | 24014 |
 | 594366 | willkommenen | — | — | 94420 |
 | 594367 | willkommener | — | — | 51428 |
@@ -14502,7 +14502,7 @@
 | 594490 | wilske | — | — | 511042 |
 | 594491 | wilsnack | — | — | 168517 |
 | 594492 | wilsnacker | — | — | 442372 |
-| 594493 | wilson | — | — | 7083 |
+| 594493 | wilson | — | wilson | 7083 |
 | 594494 | wilson's | — | — | 318610 |
 | 594495 | wilsons | — | — | 55450 |
 | 594496 | wilsonschen | — | — | 590158 |
@@ -15025,7 +15025,7 @@
 | 595013 | wink | — | — | 22446 |
 | 595014 | winke | — | — | 32113 |
 | 595015 | winkekatze | — | — | 504179 |
-| 595016 | winkel | — | — | 4913 |
+| 595016 | winkel | — | sudut | 4913 |
 | 595017 | winkelabstand | — | — | 326989 |
 | 595018 | winkeladvokat | — | — | 314367 |
 | 595019 | winkeladvokaten | — | — | 298299 |
@@ -15209,7 +15209,7 @@
 | 595197 | wint | — | — | 153153 |
 | 595198 | winte | — | — | 335722 |
 | 595199 | winteler | — | — | 367950 |
-| 595200 | winter | — | — | 1193 |
+| 595200 | winter | — | musim dingin | 1193 |
 | 595201 | winter's | — | — | 226504 |
 | 595202 | winterabend | — | — | 142895 |
 | 595203 | winterabende | — | — | 180254 |
@@ -15814,7 +15814,7 @@
 | 595802 | wirkleistung | — | — | 208952 |
 | 595803 | wirkli | — | — | 180256 |
 | 595804 | wirklic | — | — | 298301 |
-| 595805 | wirklich | — | — | 163 |
+| 595805 | wirklich | — | esensial | 163 |
 | 595806 | wirkliche | — | — | 6104 |
 | 595807 | wirklichem | — | — | 133280 |
 | 595808 | wirklichen | — | — | 7518 |
@@ -15862,7 +15862,7 @@
 | 595850 | wirkprinzipien | — | — | 268539 |
 | 595851 | wirkprofil | — | — | 567631 |
 | 595852 | wirkrichtung | — | — | 517881 |
-| 595853 | wirksam | — | — | 7519 |
+| 595853 | wirksam | — | efektif | 7519 |
 | 595854 | wirksame | — | — | 12982 |
 | 595855 | wirksamem | — | — | 261562 |
 | 595856 | wirksamen | — | — | 20641 |
@@ -16889,7 +16889,7 @@
 | 596877 | wissenschaftern | — | — | 200816 |
 | 596878 | wissenschafters | — | — | 605493 |
 | 596879 | wissenschaftl | — | — | 95835 |
-| 596880 | wissenschaftler | — | — | 3006 |
+| 596880 | wissenschaftler | — | ilmuwan | 3006 |
 | 596881 | wissenschaftlergruppe | — | — | 484852 |
 | 596882 | wissenschaftlerin | — | — | 34192 |
 | 596883 | wissenschaftlerinnen | — | — | 46796 |
@@ -16897,7 +16897,7 @@
 | 596885 | wissenschaftlers | — | — | 55453 |
 | 596886 | wissenschaftlerteam | — | — | 238778 |
 | 596887 | wissenschaftlerteams | — | — | 574903 |
-| 596888 | wissenschaftlich | — | — | 5303 |
+| 596888 | wissenschaftlich | — | ilmiah | 5303 |
 | 596889 | wissenschaftliche | — | — | 2853 |
 | 596890 | wissenschaftlichem | — | — | 47563 |
 | 596891 | wissenschaftlichen | — | — | 3007 |
@@ -17416,7 +17416,7 @@
 | 597404 | witty | — | — | 268548 |
 | 597405 | witu | — | — | 403215 |
 | 597406 | witwatersrand | — | — | 229433 |
-| 597407 | witwe | — | — | 7671 |
+| 597407 | witwe | — | janda | 7671 |
 | 597408 | witwen | — | — | 28757 |
 | 597409 | witwengeld | — | — | 531796 |
 | 597410 | witwenkasse | — | — | 531797 |
@@ -17468,7 +17468,7 @@
 | 597456 | witzhave | — | — | 524583 |
 | 597457 | witzhelden | — | — | 140950 |
 | 597458 | witzheldener | — | — | 504200 |
-| 597459 | witzig | — | — | 2401 |
+| 597459 | witzig | — | jenaka | 2401 |
 | 597460 | witzige | — | — | 13890 |
 | 597461 | witzigem | — | — | 340147 |
 | 597462 | witzigen | — | — | 24822 |
@@ -17548,7 +17548,7 @@
 | 597536 | wladiwostok | — | — | 53056 |
 | 597537 | wladlen | — | — | 590209 |
 | 597538 | wladyslaw | — | — | 149010 |
-| 597539 | wlan | — | — | 3982 |
+| 597539 | wlan | — | nirkabel | 3982 |
 | 597540 | wlans | — | — | 87870 |
 | 597541 | wlasak | — | — | 613167 |
 | 597542 | wlaschek | — | — | 331332 |
@@ -17653,7 +17653,7 @@
 | 597641 | wochenendbeziehung | — | — | 335748 |
 | 597642 | wochenenddienst | — | — | 229435 |
 | 597643 | wochenenddienste | — | — | 372754 |
-| 597644 | wochenende | — | — | 914 |
+| 597644 | wochenende | — | akhir pekan | 914 |
 | 597645 | wochenendeinkauf | — | — | 279250 |
 | 597646 | wochenenden | — | — | 11523 |
 | 597647 | wochenendes | — | — | 34751 |
@@ -17818,7 +17818,7 @@
 | 597806 | wofi | — | — | 430734 |
 | 597807 | wofuer | — | — | 175468 |
 | 597808 | wofur | — | — | 397888 |
-| 597809 | wofür | — | — | 3070 |
+| 597809 | wofür | — | untuk apa | 3070 |
 | 597810 | wog | — | — | 22846 |
 | 597811 | wogau | — | — | 414093 |
 | 597812 | woge | — | — | 77047 |
@@ -18338,7 +18338,7 @@
 | 598326 | wohnhaften | — | — | 106053 |
 | 598327 | wohnhafter | — | — | 306253 |
 | 598328 | wohnhalle | — | — | 425202 |
-| 598329 | wohnhaus | — | — | 8460 |
+| 598329 | wohnhaus | — | hunian | 8460 |
 | 598330 | wohnhausanlage | — | — | 161768 |
 | 598331 | wohnhausanlagen | — | — | 340157 |
 | 598332 | wohnhausbau | — | — | 377754 |
@@ -18828,7 +18828,7 @@
 | 598816 | woldt | — | — | 268557 |
 | 598817 | wole | — | — | 248277 |
 | 598818 | wolen | — | — | 306257 |
-| 598819 | wolf | — | — | 2206 |
+| 598819 | wolf | — | serigala | 2206 |
 | 598820 | wolf's | — | — | 331344 |
 | 598821 | wolfach | — | — | 67394 |
 | 598822 | wolfacher | — | — | 387738 |
@@ -18891,7 +18891,7 @@
 | 598879 | wolffschen | — | — | 491238 |
 | 598880 | wolffskeel | — | — | 372766 |
 | 598881 | wolffsohn | — | — | 118931 |
-| 598882 | wolfgang | — | — | 1404 |
+| 598882 | wolfgang | — | wolfgang | 1404 |
 | 598883 | wolfganger | — | — | 552944 |
 | 598884 | wolfgangs | — | — | 127696 |
 | 598885 | wolfgangsee | — | — | 72579 |
@@ -19134,7 +19134,7 @@
 | 599122 | wollbrandshausen | — | — | 517914 |
 | 599123 | wolldecke | — | — | 77052 |
 | 599124 | wolldecken | — | — | 124173 |
-| 599125 | wolle | — | — | 2554 |
+| 599125 | wolle | — | wol | 2554 |
 | 599126 | wollein | — | — | 436620 |
 | 599127 | wollek | — | — | 344684 |
 | 599128 | wollen | — | — | 175 |
@@ -19368,7 +19368,7 @@
 | 599356 | womo | — | — | 118933 |
 | 599357 | womoeglich | — | — | 419573 |
 | 599358 | womp | — | — | 484886 |
-| 599359 | womöglich | — | — | 4361 |
+| 599359 | womöglich | — | barangkali | 4361 |
 | 599360 | womöglichen | — | — | 531822 |
 | 599361 | won | — | — | 24824 |
 | 599362 | won't | — | — | 41988 |

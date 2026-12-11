@@ -137,7 +137,7 @@
 | 124 | aarne | — | — | 322967 |
 | 125 | aarnio | — | — | 560385 |
 | 126 | aaro | — | — | 582727 |
-| 127 | aaron | — | — | 9625 |
+| 127 | aaron | — | harun | 9625 |
 | 128 | aarons | — | — | 75922 |
 | 129 | aaronson | — | — | 279380 |
 | 130 | aarp | — | — | 504445 |
@@ -486,7 +486,7 @@
 | 473 | abbricht | — | — | 41349 |
 | 474 | abbringen | — | — | 25677 |
 | 475 | abbringt | — | — | 298473 |
-| 476 | abbruch | — | — | 8303 |
+| 476 | abbruch | — | penghancuran | 8303 |
 | 477 | abbrucharbeiten | — | — | 73661 |
 | 478 | abbruchbedingung | — | — | 372940 |
 | 479 | abbruchblutung | — | — | 553192 |
@@ -762,7 +762,7 @@
 | 749 | abende | — | — | 13449 |
 | 750 | abendempfang | — | — | 546251 |
 | 751 | abenden | — | — | 26538 |
-| 752 | abendessen | — | — | 5195 |
+| 752 | abendessen | — | makan malam | 5195 |
 | 753 | abendessens | — | — | 100082 |
 | 754 | abendessenszeit | — | — | 582734 |
 | 755 | abendfrieden | — | — | 258344 |
@@ -1060,7 +1060,7 @@
 | 1047 | abfahrende | — | — | 322977 |
 | 1048 | abfahrenden | — | — | 200938 |
 | 1049 | abfahrer | — | — | 214702 |
-| 1050 | abfahrt | — | — | 5982 |
+| 1050 | abfahrt | — | keberangkatan | 5982 |
 | 1051 | abfahrten | — | — | 33695 |
 | 1052 | abfahrts | — | — | 120714 |
 | 1053 | abfahrtslauf | — | — | 198229 |
@@ -1078,7 +1078,7 @@
 | 1065 | abfahrtszeiten | — | — | 90497 |
 | 1066 | abfahrtzeit | — | — | 393023 |
 | 1067 | abfahrtzeiten | — | — | 255092 |
-| 1068 | abfall | — | — | 8304 |
+| 1068 | abfall | — | sampah | 8304 |
 | 1069 | abfallart | — | — | 575213 |
 | 1070 | abfallarten | — | — | 331495 |
 | 1071 | abfallaufkommen | — | — | 358656 |
@@ -2561,7 +2561,7 @@
 | 2548 | abgrenzt | — | — | 58095 |
 | 2549 | abgrenzte | — | — | 192961 |
 | 2550 | abgrenzten | — | — | 287013 |
-| 2551 | abgrenzung | — | — | 8308 |
+| 2551 | abgrenzung | — | demarkasi | 8308 |
 | 2552 | abgrenzungen | — | — | 62585 |
 | 2553 | abgrenzungs | — | — | 436849 |
 | 2554 | abgrenzungsfragen | — | — | 538896 |
@@ -3072,7 +3072,7 @@
 | 3059 | ableckt | — | — | 354140 |
 | 3060 | ableckte | — | — | 518213 |
 | 3061 | ablege | — | — | 131529 |
-| 3062 | ablegen | — | — | 9285 |
+| 3062 | ablegen | — | meletakkan | 9285 |
 | 3063 | ablegenden | — | — | 567956 |
 | 3064 | ablegens | — | — | 582752 |
 | 3065 | ableger | — | — | 15704 |
@@ -3095,7 +3095,7 @@
 | 3082 | ablehnt | — | — | 16506 |
 | 3083 | ablehnte | — | — | 26963 |
 | 3084 | ablehnten | — | — | 48344 |
-| 3085 | ablehnung | — | — | 4920 |
+| 3085 | ablehnung | — | penolakan | 4920 |
 | 3086 | ablehnungen | — | — | 94494 |
 | 3087 | ablehnungs | — | — | 504469 |
 | 3088 | ablehnungsantrag | — | — | 605814 |
@@ -3515,7 +3515,7 @@
 | 3502 | abrackert | — | — | 485133 |
 | 3503 | abrafaxe | — | — | 192965 |
 | 3504 | abraha | — | — | 546280 |
-| 3505 | abraham | — | — | 9286 |
+| 3505 | abraham | — | abraham | 9286 |
 | 3506 | abrahamischen | — | — | 504473 |
 | 3507 | abrahamitische | — | — | 387944 |
 | 3508 | abrahamitischen | — | — | 182844 |
@@ -3655,7 +3655,7 @@
 | 3642 | abringt | — | — | 335935 |
 | 3643 | abrir | — | — | 605821 |
 | 3644 | abris | — | — | 419791 |
-| 3645 | abriss | — | — | 9105 |
+| 3645 | abriss | — | penghancuran | 9105 |
 | 3646 | abrissantrag | — | — | 598168 |
 | 3647 | abrissarbeiten | — | — | 119019 |
 | 3648 | abrissbagger | — | — | 582763 |
@@ -4373,7 +4373,7 @@
 | 4360 | abseitige | — | — | 187938 |
 | 4361 | abseitigen | — | — | 180383 |
 | 4362 | abseitiges | — | — | 460430 |
-| 4363 | abseits | — | — | 4627 |
+| 4363 | abseits | — | offside | 4627 |
 | 4364 | abseitsfalle | — | — | 182847 |
 | 4365 | abseitsposition | — | — | 238932 |
 | 4366 | abseitsregel | — | — | 223629 |
@@ -4423,7 +4423,7 @@
 | 4410 | absetzbewegung | — | — | 302452 |
 | 4411 | absetzbewegungen | — | — | 377984 |
 | 4412 | absetze | — | — | 235902 |
-| 4413 | absetzen | — | — | 8925 |
+| 4413 | absetzen | — | meletakkan | 8925 |
 | 4414 | absetzenden | — | — | 518226 |
 | 4415 | absetzens | — | — | 613518 |
 | 4416 | absetzer | — | — | 323004 |
@@ -4442,9 +4442,9 @@
 | 4429 | absicherung | — | — | 12567 |
 | 4430 | absicherungen | — | — | 117331 |
 | 4431 | absicherungsmassnahmen | — | — | 466561 |
-| 4432 | absicht | — | — | 2719 |
+| 4432 | absicht | — | niat | 2719 |
 | 4433 | absichten | — | — | 9982 |
-| 4434 | absichtlich | — | — | 6721 |
+| 4434 | absichtlich | — | sengaja | 6721 |
 | 4435 | absichtliche | — | — | 38865 |
 | 4436 | absichtlichem | — | — | 327180 |
 | 4437 | absichtlichen | — | — | 78286 |
@@ -4808,7 +4808,7 @@
 | 4795 | abstergo | — | — | 532094 |
 | 4796 | abstich | — | — | 261718 |
 | 4797 | absticht | — | — | 164075 |
-| 4798 | abstieg | — | — | 6590 |
+| 4798 | abstieg | — | demosi | 6590 |
 | 4799 | abstiege | — | — | 115697 |
 | 4800 | abstiegen | — | — | 129659 |
 | 4801 | abstieges | — | — | 248425 |
@@ -5077,7 +5077,7 @@
 | 5064 | absätze | — | — | 19684 |
 | 5065 | absätzen | — | — | 30689 |
 | 5066 | absäuft | — | — | 180388 |
-| 5067 | abt | — | — | 6722 |
+| 5067 | abt | — | abas | 6722 |
 | 5068 | abtanzen | — | — | 120726 |
 | 5069 | abtast | — | — | 454437 |
 | 5070 | abtasten | — | — | 53879 |
@@ -5612,7 +5612,7 @@
 | 5599 | abwesenden | — | — | 60791 |
 | 5600 | abwesender | — | — | 206291 |
 | 5601 | abwesendes | — | — | 478780 |
-| 5602 | abwesenheit | — | — | 7532 |
+| 5602 | abwesenheit | — | ketidakhadiran | 7532 |
 | 5603 | abwesenheiten | — | — | 139087 |
 | 5604 | abwesenheitsnotiz | — | — | 335957 |
 | 5605 | abwesenheitszeiten | — | — | 466575 |
@@ -6537,7 +6537,7 @@
 | 6524 | achst | — | — | 560458 |
 | 6525 | achstetten | — | — | 214725 |
 | 6526 | achsübersetzung | — | — | 598207 |
-| 6527 | acht | — | — | 854 |
+| 6527 | acht | — | delapan | 854 |
 | 6528 | achtal | — | — | 553266 |
 | 6529 | achtbar | — | — | 145043 |
 | 6530 | achtbare | — | — | 142994 |
@@ -6550,7 +6550,7 @@
 | 6537 | achtbeste | — | — | 538949 |
 | 6538 | achtbändige | — | — | 560460 |
 | 6539 | achtbändigen | — | — | 466581 |
-| 6540 | achte | — | — | 6592 |
+| 6540 | achte | — | kedelapan | 6592 |
 | 6541 | achteck | — | — | 135277 |
 | 6542 | achtecke | — | — | 567990 |
 | 6543 | achteckig | — | — | 206300 |
@@ -7158,7 +7158,7 @@
 | 7145 | adalhard | — | — | 335964 |
 | 7146 | adalimumab | — | — | 344894 |
 | 7147 | adaline | — | — | 331537 |
-| 7148 | adam | — | — | 3327 |
+| 7148 | adam | — | adam | 3327 |
 | 7149 | adam's | — | — | 255125 |
 | 7150 | adama | — | — | 100097 |
 | 7151 | adamah | — | — | 398159 |
@@ -7692,7 +7692,7 @@
 | 7679 | adlai | — | — | 251742 |
 | 7680 | adlatus | — | — | 198253 |
 | 7681 | adle | — | — | 605869 |
-| 7682 | adler | — | — | 4719 |
+| 7682 | adler | — | elang | 4719 |
 | 7683 | adlerauge | — | — | 127785 |
 | 7684 | adleraugen | — | — | 151152 |
 | 7685 | adlerberg | — | — | 436903 |
@@ -7977,7 +7977,7 @@
 | 7964 | adressbücher | — | — | 119033 |
 | 7965 | adressbüchern | — | — | 198256 |
 | 7966 | adressdaten | — | — | 137175 |
-| 7967 | adresse | — | — | 2211 |
+| 7967 | adresse | — | alamat | 2211 |
 | 7968 | adressen | — | — | 8777 |
 | 7969 | adressenliste | — | — | 272242 |
 | 7970 | adressenlisten | — | — | 546330 |
@@ -8756,7 +8756,7 @@
 | 8743 | afghanischen | — | — | 25691 |
 | 8744 | afghanischer | — | — | 46849 |
 | 8745 | afghanisches | — | — | 229593 |
-| 8746 | afghanistan | — | — | 3766 |
+| 8746 | afghanistan | — | afghanistan | 3766 |
 | 8747 | afghanistaneinsatz | — | — | 268703 |
 | 8748 | afghanistankrieg | — | — | 170877 |
 | 8749 | afghanistans | — | — | 42702 |
@@ -8913,7 +8913,7 @@
 | 8900 | afzal | — | — | 314614 |
 | 8901 | afzelius | — | — | 504546 |
 | 8902 | afö | — | — | 582823 |
-| 8903 | ag | — | — | 1196 |
+| 8903 | ag | — | perusahaan saham bersama | 1196 |
 | 8904 | ag's | — | — | 340401 |
 | 8905 | aga | — | — | 36496 |
 | 8906 | agada | — | — | 419842 |
@@ -9014,7 +9014,7 @@
 | 9001 | agenesie | — | — | 442694 |
 | 9002 | agenor | — | — | 166352 |
 | 9003 | agens | — | — | 120744 |
-| 9004 | agent | — | — | 7973 |
+| 9004 | agent | — | agen | 7973 |
 | 9005 | agente | — | — | 331552 |
 | 9006 | agenten | — | — | 8473 |
 | 9007 | agentenaustausch | — | — | 546337 |
@@ -9030,7 +9030,7 @@
 | 9017 | agentinnen | — | — | 209118 |
 | 9018 | agentis | — | — | 408826 |
 | 9019 | agents | — | — | 35943 |
-| 9020 | agentur | — | — | 4136 |
+| 9020 | agentur | — | kantor | 4136 |
 | 9021 | agenturbezirk | — | — | 442695 |
 | 9022 | agenturchef | — | — | 414357 |
 | 9023 | agenturchefin | — | — | 518279 |
@@ -9119,7 +9119,7 @@
 | 9106 | aggressionstraining | — | — | 605892 |
 | 9107 | aggressionstrieb | — | — | 575304 |
 | 9108 | aggressionsverhalten | — | — | 340402 |
-| 9109 | aggressiv | — | — | 6835 |
+| 9109 | aggressiv | — | agresif | 6835 |
 | 9110 | aggressive | — | — | 13906 |
 | 9111 | aggressivem | — | — | 84262 |
 | 9112 | aggressiven | — | — | 13681 |
@@ -9939,7 +9939,7 @@
 | 9926 | aidhausen | — | — | 340406 |
 | 9927 | aidid | — | — | 331561 |
 | 9928 | aidlingen | — | — | 139107 |
-| 9929 | aids | — | — | 8130 |
+| 9929 | aids | — | aids | 8130 |
 | 9930 | aidshilfe | — | — | 122441 |
 | 9931 | aidskranke | — | — | 373008 |
 | 9932 | aidskranken | — | — | 368232 |
@@ -10256,7 +10256,7 @@
 | 10243 | akadem | — | — | 139108 |
 | 10244 | akademi | — | — | 335988 |
 | 10245 | akademia | — | — | 223653 |
-| 10246 | akademie | — | — | 3199 |
+| 10246 | akademie | — | akademi | 3199 |
 | 10247 | akademieausgabe | — | — | 598267 |
 | 10248 | akademiebibliothek | — | — | 553307 |
 | 10249 | akademiedirektor | — | — | 310509 |
@@ -10707,7 +10707,7 @@
 | 10694 | aktg | — | — | 60798 |
 | 10695 | aktgemälde | — | — | 560505 |
 | 10696 | akti | — | — | 192988 |
-| 10697 | aktie | — | — | 5985 |
+| 10697 | aktie | — | saham | 5985 |
 | 10698 | aktiebolag | — | — | 466633 |
 | 10699 | aktiebolaget | — | — | 387990 |
 | 10700 | aktien | — | — | 2453 |
@@ -10941,7 +10941,7 @@
 | 10928 | aktionärsversammlung | — | — | 147040 |
 | 10929 | aktionärsversammlungen | — | — | 590626 |
 | 10930 | aktionärsvertreter | — | — | 272263 |
-| 10931 | aktiv | — | — | 1048 |
+| 10931 | aktiv | — | atas | 1048 |
 | 10932 | aktiva | — | — | 49969 |
 | 10933 | aktivator | — | — | 133383 |
 | 10934 | aktivatoren | — | — | 198269 |
@@ -11170,7 +11170,7 @@
 | 11157 | akzeleration | — | — | 298535 |
 | 11158 | akzelerationismus | — | — | 472838 |
 | 11159 | akzelerator | — | — | 331569 |
-| 11160 | akzent | — | — | 8474 |
+| 11160 | akzent | — | logat | 8474 |
 | 11161 | akzente | — | — | 13006 |
 | 11162 | akzenten | — | — | 52269 |
 | 11163 | akzentes | — | — | 414371 |
@@ -11674,7 +11674,7 @@
 | 11661 | albulabahn | — | — | 327224 |
 | 11662 | albulapass | — | — | 575335 |
 | 11663 | albulatal | — | — | 511412 |
-| 11664 | album | — | — | 1440 |
+| 11664 | album | — | album | 1440 |
 | 11665 | albumblatt | — | — | 383056 |
 | 11666 | albumcharts | — | — | 78296 |
 | 11667 | albumcover | — | — | 124262 |
@@ -12007,7 +12007,7 @@
 | 11994 | alexa | — | — | 12569 |
 | 11995 | alexan | — | — | 491623 |
 | 11996 | alexandar | — | — | 485219 |
-| 11997 | alexander | — | — | 1589 |
+| 11997 | alexander | — | iskandar | 1589 |
 | 11998 | alexander's | — | — | 431089 |
 | 11999 | alexanderfest | — | — | 560521 |
 | 12000 | alexandergeschichte | — | — | 590636 |
@@ -12280,7 +12280,7 @@
 | 12267 | alian | — | — | 504578 |
 | 12268 | aliana | — | — | 518326 |
 | 12269 | alianza | — | — | 195594 |
-| 12270 | alias | — | — | 9986 |
+| 12270 | alias | — | juga dikenal sebagai | 9986 |
 | 12271 | aliase | — | — | 182879 |
 | 12272 | aliases | — | — | 568044 |
 | 12273 | aliasing | — | — | 242133 |
@@ -12686,7 +12686,7 @@
 | 12673 | alleanza | — | — | 378044 |
 | 12674 | alledem | — | — | 22871 |
 | 12675 | alledings | — | — | 373034 |
-| 12676 | allee | — | — | 9291 |
+| 12676 | allee | — | arbor | 9291 |
 | 12677 | alleebaum | — | — | 460512 |
 | 12678 | alleebäume | — | — | 272274 |
 | 12679 | alleebäumen | — | — | 373035 |
@@ -12949,7 +12949,7 @@
 | 12936 | allerkleinste | — | — | 242139 |
 | 12937 | allerkleinsten | — | — | 114085 |
 | 12938 | allerkürzester | — | — | 511431 |
-| 12939 | allerlei | — | — | 8927 |
+| 12939 | allerlei | — | rampaian | 8927 |
 | 12940 | allerleirauh | — | — | 192999 |
 | 12941 | allerletzt | — | — | 283247 |
 | 12942 | allerletzte | — | — | 29222 |
@@ -13612,7 +13612,7 @@
 | 13599 | allzeithoch | — | — | 53892 |
 | 13600 | allzeithochs | — | — | 182884 |
 | 13601 | allzeittief | — | — | 327234 |
-| 13602 | allzu | — | — | 3201 |
+| 13602 | allzu | — | terlalu | 3201 |
 | 13603 | allzubald | — | — | 613647 |
 | 13604 | allzuferner | — | — | 518341 |
 | 13605 | allzugern | — | — | 436954 |
@@ -13824,7 +13824,7 @@
 | 13811 | alpe | — | — | 34794 |
 | 13812 | alpecin | — | — | 147048 |
 | 13813 | alpeiner | — | — | 524955 |
-| 13814 | alpen | — | — | 4921 |
+| 13814 | alpen | — | alpen | 4921 |
 | 13815 | alpena | — | — | 582891 |
 | 13816 | alpenbahn | — | — | 363498 |
 | 13817 | alpenbahnen | — | — | 408874 |
@@ -14129,7 +14129,7 @@
 | 14116 | alsina | — | — | 472865 |
 | 14117 | alsleben | — | — | 78301 |
 | 14118 | alsmann | — | — | 106165 |
-| 14119 | also | — | — | 95 |
+| 14119 | also | — | jadi | 95 |
 | 14120 | alsob | — | — | 185421 |
 | 14121 | alsogleich | — | — | 478879 |
 | 14122 | alsoo | — | — | 336013 |
@@ -14347,7 +14347,7 @@
 | 14334 | altdänischen | — | — | 560550 |
 | 14335 | altdöbern | — | — | 122449 |
 | 14336 | altdöberner | — | — | 448567 |
-| 14337 | alte | — | — | 470 |
+| 14337 | alte | — | ibu tua | 470 |
 | 14338 | altea | — | — | 182887 |
 | 14339 | alteburg | — | — | 265233 |
 | 14340 | alteburger | — | — | 368265 |
@@ -15457,7 +15457,7 @@
 | 15444 | alukoffer | — | — | 414402 |
 | 15445 | alum | — | — | 275855 |
 | 15446 | alumina | — | — | 414403 |
-| 15447 | aluminium | — | — | 8779 |
+| 15447 | aluminium | — | aluminium | 8779 |
 | 15448 | aluminiumblech | — | — | 203617 |
 | 15449 | aluminiumbleche | — | — | 419892 |
 | 15450 | aluminiumblechen | — | — | 518360 |
@@ -15785,7 +15785,7 @@
 | 15772 | amata | — | — | 173266 |
 | 15773 | amate | — | — | 425553 |
 | 15774 | amaterasu | — | — | 170899 |
-| 15775 | amateur | — | — | 6459 |
+| 15775 | amateur | — | amatir | 6459 |
 | 15776 | amateurastronom | — | — | 568081 |
 | 15777 | amateurastronomen | — | — | 294680 |
 | 15778 | amateuraufnahmen | — | — | 287091 |
@@ -16178,7 +16178,7 @@
 | 16165 | amerikahaus | — | — | 290823 |
 | 16166 | amerikalinie | — | — | 419898 |
 | 16167 | amerikan | — | — | 129699 |
-| 16168 | amerikaner | — | — | 2212 |
+| 16168 | amerikaner | — | orang amerika | 2212 |
 | 16169 | amerikanerin | — | — | 19690 |
 | 16170 | amerikanerinnen | — | — | 79483 |
 | 16171 | amerikanern | — | — | 13684 |
@@ -16749,7 +16749,7 @@
 | 16736 | amstel | — | — | 126079 |
 | 16737 | amstelveen | — | — | 398252 |
 | 16738 | amster | — | — | 553379 |
-| 16739 | amsterdam | — | — | 5416 |
+| 16739 | amsterdam | — | amsterdam | 5416 |
 | 16740 | amsterdamer | — | — | 38311 |
 | 16741 | amsterdammer | — | — | 560574 |
 | 16742 | amsterdams | — | — | 145078 |
@@ -17200,7 +17200,7 @@
 | 17187 | anakondas | — | — | 363528 |
 | 17188 | anakreon | — | — | 306508 |
 | 17189 | anakreontik | — | — | 539075 |
-| 17190 | anal | — | — | 7097 |
+| 17190 | anal | — | anal | 7097 |
 | 17191 | analbereich | — | — | 378073 |
 | 17192 | analcim | — | — | 354256 |
 | 17193 | analdehnung | — | — | 302513 |
@@ -17234,7 +17234,7 @@
 | 17221 | analkanals | — | — | 472894 |
 | 17222 | analkugel | — | — | 590697 |
 | 17223 | analkugeln | — | — | 437002 |
-| 17224 | analog | — | — | 6460 |
+| 17224 | analog | — | analog | 6460 |
 | 17225 | analoga | — | — | 119063 |
 | 17226 | analoge | — | — | 17097 |
 | 17227 | analogem | — | — | 147057 |
@@ -17325,7 +17325,7 @@
 | 17312 | analysezentrum | — | — | 485275 |
 | 17313 | analysierbar | — | — | 393159 |
 | 17314 | analysiere | — | — | 71620 |
-| 17315 | analysieren | — | — | 8475 |
+| 17315 | analysieren | — | menelaah | 8475 |
 | 17316 | analysierend | — | — | 414419 |
 | 17317 | analysierende | — | — | 190537 |
 | 17318 | analysierenden | — | — | 238994 |
@@ -17635,7 +17635,7 @@
 | 17622 | anbietende | — | — | 275872 |
 | 17623 | anbietenden | — | — | 190539 |
 | 17624 | anbietens | — | — | 546419 |
-| 17625 | anbieter | — | — | 2928 |
+| 17625 | anbieter | — | presenter | 2928 |
 | 17626 | anbieterin | — | — | 258423 |
 | 17627 | anbieterinnen | — | — | 460566 |
 | 17628 | anbietern | — | — | 12156 |
@@ -17653,7 +17653,7 @@
 | 17640 | anbiss | — | — | 425571 |
 | 17641 | anblasen | — | — | 119065 |
 | 17642 | anbleiben | — | — | 598349 |
-| 17643 | anblick | — | — | 5529 |
+| 17643 | anblick | — | pemandangan | 5529 |
 | 17644 | anblicke | — | — | 151196 |
 | 17645 | anblicken | — | — | 198300 |
 | 17646 | anblicks | — | — | 235960 |
@@ -17839,7 +17839,7 @@
 | 17826 | andera | — | — | 363531 |
 | 17827 | anderbeck | — | — | 511499 |
 | 17828 | anderbrügge | — | — | 340467 |
-| 17829 | andere | — | — | 158 |
+| 17829 | andere | — | lain | 158 |
 | 17830 | anderegg | — | — | 220610 |
 | 17831 | anderem | — | — | 642 |
 | 17832 | anderen | — | — | 132 |
@@ -18057,7 +18057,7 @@
 | 18044 | andreaes | — | — | 431152 |
 | 18045 | andreani | — | — | 363533 |
 | 18046 | andreanum | — | — | 504629 |
-| 18047 | andreas | — | — | 1520 |
+| 18047 | andreas | — | andreas | 1520 |
 | 18048 | andreasberg | — | — | 107722 |
 | 18049 | andreasberger | — | — | 388067 |
 | 18050 | andreasch | — | — | 414424 |
@@ -18162,7 +18162,7 @@
 | 18149 | androhten | — | — | 378081 |
 | 18150 | androhung | — | — | 22099 |
 | 18151 | androhungen | — | — | 187998 |
-| 18152 | android | — | — | 3328 |
+| 18152 | android | — | android | 3328 |
 | 18153 | androide | — | — | 155431 |
 | 18154 | androiden | — | — | 48363 |
 | 18155 | androidin | — | — | 590709 |
@@ -18407,7 +18407,7 @@
 | 18394 | anfan | — | — | 388070 |
 | 18395 | anfang | — | — | 429 |
 | 18396 | anfange | — | — | 18685 |
-| 18397 | anfangen | — | — | 1774 |
+| 18397 | anfangen | — | mulai | 1774 |
 | 18398 | anfangend | — | — | 331618 |
 | 18399 | anfangenden | — | — | 553397 |
 | 18400 | anfanger | — | — | 344985 |
@@ -18630,7 +18630,7 @@
 | 18617 | anfäng | — | — | 419916 |
 | 18618 | anfänge | — | — | 10743 |
 | 18619 | anfängen | — | — | 10744 |
-| 18620 | anfänger | — | — | 6461 |
+| 18620 | anfänger | — | pemula | 6461 |
 | 18621 | anfängerfehler | — | — | 68450 |
 | 18622 | anfängerfragen | — | — | 511512 |
 | 18623 | anfängerfreundlich | — | — | 460573 |
@@ -18812,7 +18812,7 @@
 | 18799 | angebotsvielfalt | — | — | 182898 |
 | 18800 | angebotsüberhang | — | — | 498206 |
 | 18801 | angebotsüberschuss | — | — | 575427 |
-| 18802 | angebracht | — | — | 3258 |
+| 18802 | angebracht | — | sesuai | 3258 |
 | 18803 | angebrachte | — | — | 29730 |
 | 18804 | angebrachtem | — | — | 340477 |
 | 18805 | angebrachten | — | — | 26133 |
@@ -19056,7 +19056,7 @@
 | 19043 | angehäuften | — | — | 139125 |
 | 19044 | angehäuftes | — | — | 393173 |
 | 19045 | angehöre | — | — | 78310 |
-| 19046 | angehören | — | — | 8929 |
+| 19046 | angehören | — | duduk | 8929 |
 | 19047 | angehörend | — | — | 220619 |
 | 19048 | angehörende | — | — | 124288 |
 | 19049 | angehörenden | — | — | 86688 |
@@ -19083,7 +19083,7 @@
 | 19070 | angekettete | — | — | 336043 |
 | 19071 | angeketteten | — | — | 245298 |
 | 19072 | angekippt | — | — | 532247 |
-| 19073 | angeklagt | — | — | 9108 |
+| 19073 | angeklagt | — | dituduh | 9108 |
 | 19074 | angeklagte | — | — | 10370 |
 | 19075 | angeklagtem | — | — | 491686 |
 | 19076 | angeklagten | — | — | 7391 |
@@ -19175,7 +19175,7 @@
 | 19162 | angele | — | — | 109326 |
 | 19163 | angeleckt | — | — | 398275 |
 | 19164 | angelegen | — | — | 195623 |
-| 19165 | angelegenheit | — | — | 4721 |
+| 19165 | angelegenheit | — | masalah | 4721 |
 | 19166 | angelegenheiten | — | — | 5419 |
 | 19167 | angelegentlich | — | — | 354268 |
 | 19168 | angelegt | — | — | 3408 |
@@ -19350,7 +19350,7 @@
 | 19337 | angemerkt | — | — | 24042 |
 | 19338 | angemerkten | — | — | 442785 |
 | 19339 | angemesse | — | — | 539091 |
-| 19340 | angemessen | — | — | 5308 |
+| 19340 | angemessen | — | sesuai | 5308 |
 | 19341 | angemessene | — | — | 9628 |
 | 19342 | angemessenem | — | — | 79486 |
 | 19343 | angemessenen | — | — | 13238 |
@@ -19374,7 +19374,7 @@
 | 19361 | angen | — | — | 145085 |
 | 19362 | angenagelt | — | — | 182903 |
 | 19363 | angenagt | — | — | 211904 |
-| 19364 | angenehm | — | — | 3990 |
+| 19364 | angenehm | — | senang berkenalan dengan anda | 3990 |
 | 19365 | angenehme | — | — | 7680 |
 | 19366 | angenehmem | — | — | 135316 |
 | 19367 | angenehmen | — | — | 9988 |

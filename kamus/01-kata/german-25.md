@@ -258,7 +258,7 @@
 | 480246 | siedlerverein | — | — | 435506 |
 | 480247 | siedlinghausen | — | — | 260948 |
 | 480248 | siedliska | — | — | 503035 |
-| 480249 | siedlung | — | — | 8738 |
+| 480249 | siedlung | — | permukiman | 8738 |
 | 480250 | siedlungen | — | — | 14332 |
 | 480251 | siedlungs | — | — | 70281 |
 | 480252 | siedlungsabfall | — | — | 334890 |
@@ -371,7 +371,7 @@
 | 480359 | siefke | — | — | 483646 |
 | 480360 | siefken | — | — | 483647 |
 | 480361 | siefkes | — | — | 257572 |
-| 480362 | sieg | — | — | 1040 |
+| 480362 | sieg | — | kemenangan | 1040 |
 | 480363 | siegal | — | — | 407598 |
 | 480364 | siegaue | — | — | 429689 |
 | 480365 | siegbach | — | — | 244487 |
@@ -412,7 +412,7 @@
 | 480400 | siegelung | — | — | 386784 |
 | 480401 | siegelwachs | — | — | 435508 |
 | 480402 | siegemund | — | — | 138634 |
-| 480403 | siegen | — | — | 3585 |
+| 480403 | siegen | — | menang | 3585 |
 | 480404 | siegenburg | — | — | 156972 |
 | 480405 | siegend | — | — | 274961 |
 | 480406 | siegende | — | — | 309566 |
@@ -656,7 +656,7 @@
 | 480644 | siemann | — | — | 182215 |
 | 480645 | siematic | — | — | 537448 |
 | 480646 | siemen | — | — | 150635 |
-| 480647 | siemens | — | — | 5614 |
+| 480647 | siemens | — | siemens | 5614 |
 | 480648 | siemensdamm | — | — | 530427 |
 | 480649 | siemensmeyer | — | — | 453016 |
 | 480650 | siemensstadt | — | — | 136709 |
@@ -1172,7 +1172,7 @@
 | 481160 | silbentrennung | — | — | 194969 |
 | 481161 | silbenzahl | — | — | 343838 |
 | 481162 | silbenzeichen | — | — | 376827 |
-| 481163 | silber | — | — | 2440 |
+| 481163 | silber | — | perak | 2440 |
 | 481164 | silberanteil | — | — | 537454 |
 | 481165 | silberarbeiten | — | — | 297608 |
 | 481166 | silberarbeiter | — | — | 447092 |
@@ -1594,7 +1594,7 @@
 | 481582 | silvertown | — | — | 503058 |
 | 481583 | silvery | — | — | 386795 |
 | 481584 | silves | — | — | 219858 |
-| 481585 | silvester | — | — | 8086 |
+| 481585 | silvester | — | malam tahun baru | 8086 |
 | 481586 | silvesterabend | — | — | 76833 |
 | 481587 | silvesterball | — | — | 282345 |
 | 481588 | silvesterböller | — | — | 558792 |
@@ -1758,7 +1758,7 @@
 | 481746 | simmt | — | — | 490048 |
 | 481747 | simnacher | — | — | 435521 |
 | 481748 | simo | — | — | 132938 |
-| 481749 | simon | — | — | 1973 |
+| 481749 | simon | — | simon | 1973 |
 | 481750 | simon's | — | — | 132939 |
 | 481751 | simona | — | — | 50551 |
 | 481752 | simonas | — | — | 343848 |
@@ -2402,7 +2402,7 @@
 | 482390 | sinnverlust | — | — | 441358 |
 | 482391 | sinnverwandt | — | — | 544598 |
 | 482392 | sinnverwandte | — | — | 530448 |
-| 482393 | sinnvoll | — | — | 2606 |
+| 482393 | sinnvoll | — | rasional | 2606 |
 | 482394 | sinnvolle | — | — | 9055 |
 | 482395 | sinnvollem | — | — | 165801 |
 | 482396 | sinnvollen | — | — | 18604 |
@@ -3153,7 +3153,7 @@
 | 483141 | skagway | — | — | 418559 |
 | 483142 | skai | — | — | 264385 |
 | 483143 | skal | — | — | 118636 |
-| 483144 | skala | — | — | 9056 |
+| 483144 | skala | — | eselon | 9056 |
 | 483145 | skalar | — | — | 165806 |
 | 483146 | skalare | — | — | 144539 |
 | 483147 | skalaren | — | — | 205640 |
@@ -3207,7 +3207,7 @@
 | 483195 | skamandros | — | — | 483671 |
 | 483196 | skan | — | — | 286151 |
 | 483197 | skanda | — | — | 516681 |
-| 483198 | skandal | — | — | 4436 |
+| 483198 | skandal | — | skandal | 4436 |
 | 483199 | skandalbank | — | — | 286152 |
 | 483200 | skandalbanker | — | — | 435537 |
 | 483201 | skandalbuch | — | — | 573584 |
@@ -3376,7 +3376,7 @@
 | 483364 | skeptikerin | — | — | 453051 |
 | 483365 | skeptikern | — | — | 95578 |
 | 483366 | skeptikers | — | — | 402291 |
-| 483367 | skeptisch | — | — | 7489 |
+| 483367 | skeptisch | — | agnostik | 7489 |
 | 483368 | skeptische | — | — | 56152 |
 | 483369 | skeptischem | — | — | 435541 |
 | 483370 | skeptischen | — | — | 61476 |
@@ -4856,7 +4856,7 @@
 | 484844 | soave | — | — | 208445 |
 | 484845 | sob | — | — | 88917 |
 | 484846 | soba | — | — | 159148 |
-| 484847 | sobald | — | — | 1154 |
+| 484847 | sobald | — | ketika | 1154 |
 | 484848 | sobalds | — | — | 282362 |
 | 484849 | sobalt | — | — | 596480 |
 | 484850 | sobanski | — | — | 558825 |
@@ -5073,7 +5073,7 @@
 | 485061 | sodoms | — | — | 322067 |
 | 485062 | sodomy | — | — | 530480 |
 | 485063 | soe | — | — | 69266 |
-| 485064 | soeben | — | — | 4271 |
+| 485064 | soeben | — | barusan | 4271 |
 | 485065 | soeder | — | — | 184784 |
 | 485066 | soeffner | — | — | 391891 |
 | 485067 | soeg | — | — | 566322 |
@@ -6229,7 +6229,7 @@
 | 486217 | sommeliers | — | — | 122024 |
 | 486218 | sommelière | — | — | 305535 |
 | 486219 | sommenhardt | — | — | 326269 |
-| 486220 | sommer | — | — | 682 |
+| 486220 | sommer | — | musim panas | 682 |
 | 486221 | sommerabend | — | — | 54499 |
 | 486222 | sommerabende | — | — | 129213 |
 | 486223 | sommerabenden | — | — | 187368 |
@@ -7685,7 +7685,7 @@
 | 487673 | sons | — | — | 24737 |
 | 487674 | sonsbeck | — | — | 118648 |
 | 487675 | sonsbecker | — | — | 471488 |
-| 487676 | sonst | — | — | 317 |
+| 487676 | sonst | — | kalau tidak | 317 |
 | 487677 | sonsten | — | — | 98325 |
 | 487678 | sonstig | — | — | 192448 |
 | 487679 | sonstige | — | — | 4192 |
@@ -7899,7 +7899,7 @@
 | 487887 | sorgeberechtigte | — | — | 357696 |
 | 487888 | sorgeberechtigten | — | — | 163608 |
 | 487889 | sorgeerklärung | — | — | 523444 |
-| 487890 | sorgen | — | — | 696 |
+| 487890 | sorgen | — | peduli | 696 |
 | 487891 | sorgenbrecher | — | — | 503110 |
 | 487892 | sorgend | — | — | 381936 |
 | 487893 | sorgende | — | — | 168124 |
@@ -8023,7 +8023,7 @@
 | 488011 | sorrow | — | — | 138657 |
 | 488012 | sorrows | — | — | 367160 |
 | 488013 | sorrry | — | — | 588908 |
-| 488014 | sorry | — | — | 1728 |
+| 488014 | sorry | — | maaf | 1728 |
 | 488015 | sors | — | — | 219886 |
 | 488016 | sorsum | — | — | 402331 |
 | 488017 | sort | — | — | 38741 |
@@ -8069,7 +8069,7 @@
 | 488057 | sortierung | — | — | 33045 |
 | 488058 | sortierungen | — | — | 313688 |
 | 488059 | sortierverfahren | — | — | 566359 |
-| 488060 | sortiment | — | — | 9947 |
+| 488060 | sortiment | — | kisaran | 9947 |
 | 488061 | sortimente | — | — | 83991 |
 | 488062 | sortimenten | — | — | 157007 |
 | 488063 | sortimenter | — | — | 471491 |
@@ -8723,7 +8723,7 @@
 | 488711 | sozialisierter | — | — | 537524 |
 | 488712 | sozialisierung | — | — | 46669 |
 | 488713 | sozialisierungskommission | — | — | 566367 |
-| 488714 | sozialismus | — | — | 5393 |
+| 488714 | sozialismus | — | sosialisme | 5393 |
 | 488715 | sozialist | — | — | 31537 |
 | 488716 | sozialisten | — | — | 10691 |
 | 488717 | sozialistenführer | — | — | 471498 |
@@ -9128,7 +9128,7 @@
 | 489116 | soziologen | — | — | 27306 |
 | 489117 | soziologentag | — | — | 447169 |
 | 489118 | soziologentages | — | — | 566371 |
-| 489119 | soziologie | — | — | 8431 |
+| 489119 | soziologie | — | sosiologi | 8431 |
 | 489120 | soziologien | — | — | 424265 |
 | 489121 | soziologieprofessor | — | — | 293726 |
 | 489122 | soziologiestudium | — | — | 348425 |
@@ -9397,7 +9397,7 @@
 | 489385 | spania | — | — | 604155 |
 | 489386 | spaniel | — | — | 78011 |
 | 489387 | spaniels | — | — | 348428 |
-| 489388 | spanien | — | — | 1761 |
+| 489388 | spanien | — | spanyol | 1761 |
 | 489389 | spanienkrieg | — | — | 537526 |
 | 489390 | spanienkämpfer | — | — | 216965 |
 | 489391 | spanienreise | — | — | 413165 |
@@ -9643,7 +9643,7 @@
 | 489631 | sparefroh | — | — | 523455 |
 | 489632 | spareinlage | — | — | 371915 |
 | 489633 | spareinlagen | — | — | 64261 |
-| 489634 | sparen | — | — | 1840 |
+| 489634 | sparen | — | menghemat | 1840 |
 | 489635 | sparenberg | — | — | 441429 |
 | 489636 | sparend | — | — | 197648 |
 | 489637 | sparende | — | — | 228940 |
@@ -10207,7 +10207,7 @@
 | 490195 | speech | — | — | 25579 |
 | 490196 | speeches | — | — | 214084 |
 | 490197 | speechless | — | — | 241353 |
-| 490198 | speed | — | — | 7638 |
+| 490198 | speed | — | kelajuan | 7638 |
 | 490199 | speedback | — | — | 523459 |
 | 490200 | speedball | — | — | 289956 |
 | 490201 | speedboat | — | — | 293734 |
@@ -10471,7 +10471,7 @@
 | 490459 | speiseleitung | — | — | 402347 |
 | 490460 | speiseleitungen | — | — | 573666 |
 | 490461 | speiselokal | — | — | 278605 |
-| 490462 | speisen | — | — | 7803 |
+| 490462 | speisen | — | santap | 7803 |
 | 490463 | speisenangebot | — | — | 195016 |
 | 490464 | speisenauswahl | — | — | 544692 |
 | 490465 | speisende | — | — | 381959 |
@@ -11288,7 +11288,7 @@
 | 491276 | spezielles | — | — | 13858 |
 | 491277 | speziellsten | — | — | 537546 |
 | 491278 | spezien | — | — | 353112 |
-| 491279 | spezies | — | — | 9421 |
+| 491279 | spezies | — | spesies | 9421 |
 | 491280 | speziesismus | — | — | 208477 |
 | 491281 | spezifik | — | — | 187385 |
 | 491282 | spezifika | — | — | 116961 |
@@ -11684,7 +11684,7 @@
 | 491672 | spieleportal | — | — | 544711 |
 | 491673 | spielepreis | — | — | 251025 |
 | 491674 | spieleprogrammierung | — | — | 490163 |
-| 491675 | spieler | — | — | 716 |
+| 491675 | spieler | — | pemain | 716 |
 | 491676 | spielerabgänge | — | — | 620285 |
 | 491677 | spieleranzahl | — | — | 222966 |
 | 491678 | spieleraum | — | — | 573685 |
@@ -12241,7 +12241,7 @@
 | 492229 | spielzeitbeginn | — | — | 566407 |
 | 492230 | spielzeiten | — | — | 32543 |
 | 492231 | spielzeiteröffnung | — | — | 424286 |
-| 492232 | spielzeug | — | — | 5394 |
+| 492232 | spielzeug | — | mainan | 5394 |
 | 492233 | spielzeugabteilung | — | — | 435625 |
 | 492234 | spielzeugauto | — | — | 177505 |
 | 492235 | spielzeugautos | — | — | 134836 |
@@ -12467,7 +12467,7 @@
 | 492455 | spinnentiere | — | — | 157024 |
 | 492456 | spinnentieren | — | — | 418646 |
 | 492457 | spinnenweben | — | — | 208482 |
-| 492458 | spinner | — | — | 8890 |
+| 492458 | spinner | — | gila | 8890 |
 | 492459 | spinnerei | — | — | 43917 |
 | 492460 | spinnereien | — | — | 83996 |
 | 492461 | spinnereistrasse | — | — | 516787 |
@@ -12774,7 +12774,7 @@
 | 492762 | spitzeltätigkeit | — | — | 397056 |
 | 492763 | spitzem | — | — | 57041 |
 | 492764 | spitzemberg | — | — | 483776 |
-| 492765 | spitzen | — | — | 6433 |
+| 492765 | spitzen | — | mengasah | 6433 |
 | 492766 | spitzenamt | — | — | 391969 |
 | 492767 | spitzenathleten | — | — | 203021 |
 | 492768 | spitzenausgleich | — | — | 551787 |
@@ -14114,7 +14114,7 @@
 | 494102 | spracheinstellungen | — | — | 305589 |
 | 494103 | sprachelemente | — | — | 267971 |
 | 494104 | sprachelementen | — | — | 496697 |
-| 494105 | sprachen | — | — | 1875 |
+| 494105 | sprachen | — | bahasa | 1875 |
 | 494106 | sprachendienst | — | — | 459176 |
 | 494107 | sprachenfolge | — | — | 376924 |
 | 494108 | sprachenfrage | — | — | 348462 |
@@ -14821,7 +14821,7 @@
 | 494809 | springendes | — | — | 235219 |
 | 494810 | springens | — | — | 235220 |
 | 494811 | springenschmid | — | — | 604233 |
-| 494812 | springer | — | — | 4981 |
+| 494812 | springer | — | kuda | 4981 |
 | 494813 | springergabel | — | — | 523503 |
 | 494814 | springerin | — | — | 182282 |
 | 494815 | springerinnen | — | — | 251043 |
@@ -15083,7 +15083,7 @@
 | 495071 | sprudler | — | — | 289986 |
 | 495072 | sprue | — | — | 376934 |
 | 495073 | sprueche | — | — | 140650 |
-| 495074 | sprung | — | — | 4982 |
+| 495074 | sprung | — | lompatan | 4982 |
 | 495075 | sprunganlage | — | — | 339457 |
 | 495076 | sprungantwort | — | — | 309661 |
 | 495077 | sprungartig | — | — | 588995 |
@@ -15162,7 +15162,7 @@
 | 495150 | sprösslings | — | — | 208494 |
 | 495151 | sprötze | — | — | 441485 |
 | 495152 | sprüch | — | — | 309663 |
-| 495153 | sprüche | — | — | 6945 |
+| 495153 | sprüche | — | amsal | 6945 |
 | 495154 | sprücheklopfer | — | — | 182284 |
 | 495155 | sprüchen | — | — | 19943 |
 | 495156 | sprüchlein | — | — | 159181 |
@@ -15845,7 +15845,7 @@
 | 495833 | staatenwelt | — | — | 208499 |
 | 495834 | staates | — | — | 3587 |
 | 495835 | staatl | — | — | 46674 |
-| 495836 | staatlich | — | — | 7359 |
+| 495836 | staatlich | — | dalam negeri | 7359 |
 | 495837 | staatliche | — | — | 3245 |
 | 495838 | staatlichem | — | — | 60595 |
 | 495839 | staatlichen | — | — | 3064 |
@@ -16377,7 +16377,7 @@
 | 496365 | staatsseite | — | — | 544773 |
 | 496366 | staatssekretariat | — | — | 80380 |
 | 496367 | staatssekretariats | — | — | 184834 |
-| 496368 | staatssekretär | — | — | 8584 |
+| 496368 | staatssekretär | — | menteri | 8584 |
 | 496369 | staatssekretäre | — | — | 52917 |
 | 496370 | staatssekretären | — | — | 134848 |
 | 496371 | staatssekretärin | — | — | 34650 |
@@ -16534,7 +16534,7 @@
 | 496522 | stabhochsprunganlage | — | — | 589009 |
 | 496523 | stabi | — | — | 140654 |
 | 496524 | stabiae | — | — | 516828 |
-| 496525 | stabil | — | — | 4892 |
+| 496525 | stabil | — | stabil | 4892 |
 | 496526 | stabile | — | — | 9590 |
 | 496527 | stabilem | — | — | 78028 |
 | 496528 | stabilen | — | — | 12740 |
@@ -17377,7 +17377,7 @@
 | 497365 | stadtrandlage | — | — | 386926 |
 | 497366 | stadtrandsiedlung | — | — | 278652 |
 | 497367 | stadtrandsiedlungen | — | — | 503206 |
-| 497368 | stadtrat | — | — | 6201 |
+| 497368 | stadtrat | — | dewan kota | 6201 |
 | 497369 | stadtrates | — | — | 37559 |
 | 497370 | stadtrats | — | — | 40533 |
 | 497371 | stadtratsbeschluss | — | — | 177525 |
@@ -17780,7 +17780,7 @@
 | 497768 | stah | — | — | 182292 |
 | 497769 | stahe | — | — | 424336 |
 | 497770 | stahel | — | — | 187416 |
-| 497771 | stahl | — | — | 3524 |
+| 497771 | stahl | — | baja | 3524 |
 | 497772 | stahlarbeiter | — | — | 142595 |
 | 497773 | stahlarbeitern | — | — | 523527 |
 | 497774 | stahlarmierung | — | — | 544788 |
@@ -18557,7 +18557,7 @@
 | 498545 | standaard | — | — | 362468 |
 | 498546 | standalone | — | — | 74550 |
 | 498547 | standar | — | — | 447256 |
-| 498548 | standard | — | — | 2017 |
+| 498548 | standard | — | standar | 2017 |
 | 498549 | standardabweichung | — | — | 57917 |
 | 498550 | standardabweichungen | — | — | 187418 |
 | 498551 | standardangebot | — | — | 362469 |
@@ -18966,7 +18966,7 @@
 | 498954 | standpoint | — | — | 392021 |
 | 498955 | standposition | — | — | 589048 |
 | 498956 | standpumpe | — | — | 537620 |
-| 498957 | standpunkt | — | — | 6808 |
+| 498957 | standpunkt | — | sudut pandang | 6808 |
 | 498958 | standpunkte | — | — | 18961 |
 | 498959 | standpunkten | — | — | 64277 |
 | 498960 | standpunktes | — | — | 132990 |
@@ -19015,7 +19015,7 @@
 | 499003 | stanfour | — | — | 496754 |
 | 499004 | stang | — | — | 87652 |
 | 499005 | stangassinger | — | — | 611972 |
-| 499006 | stange | — | — | 9250 |
+| 499006 | stange | — | slop | 9250 |
 | 499007 | stangel | — | — | 330683 |
 | 499008 | stangen | — | — | 21278 |
 | 499009 | stangenberg | — | — | 278660 |
@@ -19258,7 +19258,7 @@
 | 499246 | staring | — | — | 184844 |
 | 499247 | starinvestor | — | — | 197686 |
 | 499248 | staritz | — | — | 232097 |
-| 499249 | stark | — | — | 427 |
+| 499249 | stark | — | kuat | 427 |
 | 499250 | starkbaum | — | — | 510009 |
 | 499251 | starkbier | — | — | 132991 |
 | 499252 | starkbieranstich | — | — | 471593 |
@@ -19393,7 +19393,7 @@
 | 499381 | starspieler | — | — | 163647 |
 | 499382 | starstürmer | — | — | 418714 |
 | 499383 | starsystem | — | — | 453217 |
-| 499384 | start | — | — | 1042 |
+| 499384 | start | — | lepas landas | 1042 |
 | 499385 | startabbruch | — | — | 232099 |
 | 499386 | startac | — | — | 558994 |
 | 499387 | startadresse | — | — | 516859 |
@@ -19751,7 +19751,7 @@
 | 499739 | statistica | — | — | 330693 |
 | 499740 | statistical | — | — | 81516 |
 | 499741 | statistics | — | — | 56175 |
-| 499742 | statistik | — | — | 2610 |
+| 499742 | statistik | — | statistika | 2610 |
 | 499743 | statistikamt | — | — | 146616 |
 | 499744 | statistikamtes | — | — | 290017 |
 | 499745 | statistikamts | — | — | 611981 |
@@ -19797,7 +19797,7 @@
 | 499785 | stats | — | — | 47428 |
 | 499786 | statt | — | — | 298 |
 | 499787 | stattauto | — | — | 551865 |
-| 499788 | stattdessen | — | — | 2057 |
+| 499788 | stattdessen | — | malah | 2057 |
 | 499789 | statte | — | — | 140666 |
 | 499790 | stattegg | — | — | 275069 |
 | 499791 | statten | — | — | 33052 |
@@ -19808,7 +19808,7 @@
 | 499796 | stattfand | — | — | 9063 |
 | 499797 | stattfanden | — | — | 24751 |
 | 499798 | stattfinde | — | — | 74552 |
-| 499799 | stattfinden | — | — | 3391 |
+| 499799 | stattfinden | — | terjadi | 3391 |
 | 499800 | stattfindend | — | — | 465322 |
 | 499801 | stattfindende | — | — | 22381 |
 | 499802 | stattfindendem | — | — | 544813 |
@@ -19862,7 +19862,7 @@
 | 499850 | statuarisch | — | — | 551867 |
 | 499851 | statuarische | — | — | 418720 |
 | 499852 | statuarischen | — | — | 447271 |
-| 499853 | statue | — | — | 9761 |
+| 499853 | statue | — | patung | 9761 |
 | 499854 | statuen | — | — | 17326 |
 | 499855 | statuenbasis | — | — | 611982 |
 | 499856 | statuengruppe | — | — | 413260 |
@@ -19878,7 +19878,7 @@
 | 499866 | statur | — | — | 30074 |
 | 499867 | stature | — | — | 544815 |
 | 499868 | staturen | — | — | 544816 |
-| 499869 | status | — | — | 2442 |
+| 499869 | status | — | keadaan | 2442 |
 | 499870 | statusanzeige | — | — | 429875 |
 | 499871 | statusbar | — | — | 566490 |
 | 499872 | statusbericht | — | — | 122068 |

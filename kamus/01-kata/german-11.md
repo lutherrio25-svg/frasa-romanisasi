@@ -731,7 +731,7 @@
 | 200719 | gesellschafft | — | — | 141682 |
 | 200720 | gesellschaft | — | — | 424 |
 | 200721 | gesellschaften | — | — | 5690 |
-| 200722 | gesellschafter | — | — | 8826 |
+| 200722 | gesellschafter | — | mitra | 8826 |
 | 200723 | gesellschafteranteile | — | — | 307670 |
 | 200724 | gesellschafterausschuss | — | — | 562752 |
 | 200725 | gesellschafterausschusses | — | — | 534185 |
@@ -914,7 +914,7 @@
 | 200902 | geselschaft | — | — | 188717 |
 | 200903 | gesemann | — | — | 291945 |
 | 200904 | gesen | — | — | 527069 |
-| 200905 | gesendet | — | — | 7303 |
+| 200905 | gesendet | — | siaran | 7303 |
 | 200906 | gesendete | — | — | 102061 |
 | 200907 | gesendeten | — | — | 67755 |
 | 200908 | gesendeter | — | — | 480701 |
@@ -1071,7 +1071,7 @@
 | 201059 | gesetzgebenden | — | — | 69828 |
 | 201060 | gesetzgebender | — | — | 541172 |
 | 201061 | gesetzgebendes | — | — | 527070 |
-| 201062 | gesetzgeber | — | — | 7442 |
+| 201062 | gesetzgeber | — | legislator | 7442 |
 | 201063 | gesetzgeberisch | — | — | 259410 |
 | 201064 | gesetzgeberische | — | — | 112953 |
 | 201065 | gesetzgeberischen | — | — | 117890 |
@@ -1716,7 +1716,7 @@
 | 201704 | gestaltpsychologie | — | — | 215638 |
 | 201705 | gestalttheorie | — | — | 280618 |
 | 201706 | gestalttherapie | — | — | 117891 |
-| 201707 | gestaltung | — | — | 2875 |
+| 201707 | gestaltung | — | tata letak | 2875 |
 | 201708 | gestaltungen | — | — | 64819 |
 | 201709 | gestaltungs | — | — | 99112 |
 | 201710 | gestaltungsanspruch | — | — | 369686 |
@@ -1955,7 +1955,7 @@
 | 201943 | gester | — | — | 176360 |
 | 201944 | gesterding | — | — | 592987 |
 | 201945 | gesterkamp | — | — | 384518 |
-| 201946 | gestern | — | — | 584 |
+| 201946 | gestern | — | kemarin | 584 |
 | 201947 | gestes | — | — | 450345 |
 | 201948 | gestestet | — | — | 233689 |
 | 201949 | gesteuert | — | — | 9871 |
@@ -2280,7 +2280,7 @@
 | 202268 | gesundeten | — | — | 570213 |
 | 202269 | gesundgepflegt | — | — | 474631 |
 | 202270 | gesundh | — | — | 438680 |
-| 202271 | gesundheit | — | — | 1710 |
+| 202271 | gesundheit | — | kesehatan | 1710 |
 | 202272 | gesundheitlich | — | — | 19800 |
 | 202273 | gesundheitliche | — | — | 14245 |
 | 202274 | gesundheitlichem | — | — | 332876 |
@@ -2803,7 +2803,7 @@
 | 202791 | getraenk | — | — | 534207 |
 | 202792 | getraenke | — | — | 474636 |
 | 202793 | getrag | — | — | 246212 |
-| 202794 | getragen | — | — | 2642 |
+| 202794 | getragen | — | dibawa | 2642 |
 | 202795 | getragene | — | — | 21846 |
 | 202796 | getragenem | — | — | 291954 |
 | 202797 | getragenen | — | — | 27116 |
@@ -2825,7 +2825,7 @@
 | 202813 | getraut | — | — | 12863 |
 | 202814 | getraute | — | — | 224580 |
 | 202815 | getrauten | — | — | 276940 |
-| 202816 | getreide | — | — | 9346 |
+| 202816 | getreide | — | sereal | 9346 |
 | 202817 | getreideanbau | — | — | 167095 |
 | 202818 | getreideanteil | — | — | 555505 |
 | 202819 | getreideart | — | — | 221547 |
@@ -3226,7 +3226,7 @@
 | 203214 | gewackelt | — | — | 77499 |
 | 203215 | gewaehlt | — | — | 212747 |
 | 203216 | gewaehrt | — | — | 608199 |
-| 203217 | gewagt | — | — | 9698 |
+| 203217 | gewagt | — | berisiko | 9698 |
 | 203218 | gewagte | — | — | 37274 |
 | 203219 | gewagten | — | — | 60204 |
 | 203220 | gewagter | — | — | 103591 |
@@ -3317,7 +3317,7 @@
 | 203305 | gewaltherrschaft | — | — | 47846 |
 | 203306 | gewaltherrschaften | — | — | 506641 |
 | 203307 | gewaltherrscher | — | — | 230600 |
-| 203308 | gewaltig | — | — | 7304 |
+| 203308 | gewaltig | — | hebat | 7304 |
 | 203309 | gewaltige | — | — | 11619 |
 | 203310 | gewaltigem | — | — | 105090 |
 | 203311 | gewaltigen | — | — | 11182 |
@@ -3761,7 +3761,7 @@
 | 203749 | gewerken | — | — | 54149 |
 | 203750 | gewerkes | — | — | 520344 |
 | 203751 | gewerks | — | — | 369702 |
-| 203752 | gewerkschaft | — | — | 6886 |
+| 203752 | gewerkschaft | — | serikat buruh | 6886 |
 | 203753 | gewerkschaften | — | — | 5693 |
 | 203754 | gewerkschafter | — | — | 20130 |
 | 203755 | gewerkschafterin | — | — | 132091 |
@@ -4043,7 +4043,7 @@
 | 204031 | gewinneinbruch | — | — | 132092 |
 | 204032 | gewinneinbussen | — | — | 324314 |
 | 204033 | gewinneinkünfte | — | — | 534217 |
-| 204034 | gewinnen | — | — | 812 |
+| 204034 | gewinnen | — | menang | 812 |
 | 204035 | gewinnend | — | — | 201768 |
 | 204036 | gewinnende | — | — | 108208 |
 | 204037 | gewinnendem | — | — | 513486 |
@@ -4193,7 +4193,7 @@
 | 204181 | gewiss | — | — | 5694 |
 | 204182 | gewisse | — | — | 2041 |
 | 204183 | gewissem | — | — | 33343 |
-| 204184 | gewissen | — | — | 1601 |
+| 204184 | gewissen | — | hati nurani | 1601 |
 | 204185 | gewissenhaft | — | — | 24175 |
 | 204186 | gewissenhafte | — | — | 66786 |
 | 204187 | gewissenhaften | — | — | 106671 |
@@ -4306,7 +4306,7 @@
 | 204294 | gewohnheitsverbrecher | — | — | 215654 |
 | 204295 | gewohnlich | — | — | 562788 |
 | 204296 | gewohnliche | — | — | 548553 |
-| 204297 | gewohnt | — | — | 3161 |
+| 204297 | gewohnt | — | terbiasa | 3161 |
 | 204298 | gewohnte | — | — | 27574 |
 | 204299 | gewohntem | — | — | 151821 |
 | 204300 | gewohnten | — | — | 13982 |
@@ -4496,7 +4496,7 @@
 | 204484 | gewöhnlichste | — | — | 389584 |
 | 204485 | gewöhnlichsten | — | — | 276952 |
 | 204486 | gewöhnst | — | — | 126588 |
-| 204487 | gewöhnt | — | — | 5042 |
+| 204487 | gewöhnt | — | terbiasa | 5042 |
 | 204488 | gewöhnte | — | — | 94943 |
 | 204489 | gewöhnten | — | — | 111369 |
 | 204490 | gewöhnung | — | — | 46386 |
@@ -4834,7 +4834,7 @@
 | 204822 | geölten | — | — | 167103 |
 | 204823 | geölter | — | — | 188728 |
 | 204824 | geöltes | — | — | 427185 |
-| 204825 | geübt | — | — | 8828 |
+| 204825 | geübt | — | mahir | 8828 |
 | 204826 | geübte | — | — | 40912 |
 | 204827 | geübtem | — | — | 299793 |
 | 204828 | geübten | — | — | 61972 |
@@ -6118,7 +6118,7 @@
 | 206106 | gitanes | — | — | 239908 |
 | 206107 | gitano | — | — | 246232 |
 | 206108 | gitanos | — | — | 341794 |
-| 206109 | gitarre | — | — | 4576 |
+| 206109 | gitarre | — | gitar | 4576 |
 | 206110 | gitarren | — | — | 14479 |
 | 206111 | gitarrenakkorde | — | — | 399885 |
 | 206112 | gitarrenakkorden | — | — | 585290 |
@@ -7184,7 +7184,7 @@
 | 207172 | gleiche | — | — | 1007 |
 | 207173 | gleicheit | — | — | 577677 |
 | 207174 | gleichem | — | — | 13089 |
-| 207175 | gleichen | — | — | 721 |
+| 207175 | gleichen | — | sederajat | 721 |
 | 207176 | gleichenberg | — | — | 130234 |
 | 207177 | gleichenberger | — | — | 360151 |
 | 207178 | gleichend | — | — | 405208 |
@@ -7193,12 +7193,12 @@
 | 207181 | gleichenfeier | — | — | 585308 |
 | 207182 | gleichenstein | — | — | 462350 |
 | 207183 | gleichentags | — | — | 256179 |
-| 207184 | gleicher | — | — | 4664 |
+| 207184 | gleicher | — | sejawat | 4664 |
 | 207185 | gleichere | — | — | 593052 |
 | 207186 | gleichermassen | — | — | 6635 |
 | 207187 | gleicherweise | — | — | 249533 |
 | 207188 | gleiches | — | — | 7305 |
-| 207189 | gleichfalls | — | — | 9168 |
+| 207189 | gleichfalls | — | sama-sama | 9168 |
 | 207190 | gleichfarbig | — | — | 299804 |
 | 207191 | gleichfarbige | — | — | 212763 |
 | 207192 | gleichfarbigem | — | — | 534272 |
@@ -7471,7 +7471,7 @@
 | 207459 | gleichz | — | — | 427205 |
 | 207460 | gleichzeit | — | — | 160339 |
 | 207461 | gleichzeitg | — | — | 186212 |
-| 207462 | gleichzeitig | — | — | 660 |
+| 207462 | gleichzeitig | — | bersamaan | 660 |
 | 207463 | gleichzeitige | — | — | 23810 |
 | 207464 | gleichzeitigem | — | — | 45651 |
 | 207465 | gleichzeitigen | — | — | 28490 |
@@ -8474,7 +8474,7 @@
 | 208462 | glücklicheren | — | — | 93573 |
 | 208463 | glücklicherer | — | — | 416070 |
 | 208464 | glücklicheres | — | — | 147688 |
-| 208465 | glücklicherweise | — | — | 7159 |
+| 208465 | glücklicherweise | — | untungnya | 7159 |
 | 208466 | glückliches | — | — | 16913 |
 | 208467 | glücklichkeit | — | — | 273351 |
 | 208468 | glücklichmacher | — | — | 562840 |
@@ -8616,7 +8616,7 @@
 | 208604 | glückten | — | — | 246243 |
 | 208605 | glückverheissend | — | — | 468537 |
 | 208606 | glückverheissenden | — | — | 570281 |
-| 208607 | glückwunsch | — | — | 3436 |
+| 208607 | glückwunsch | — | selamat | 3436 |
 | 208608 | glückwunsche | — | — | 299807 |
 | 208609 | glückwunschkarte | — | — | 156054 |
 | 208610 | glückwunschkarten | — | — | 174010 |
@@ -10531,7 +10531,7 @@
 | 210519 | gottesbildes | — | — | 369758 |
 | 210520 | gottesboten | — | — | 585347 |
 | 210521 | gottesdiener | — | — | 266281 |
-| 210522 | gottesdienst | — | — | 6889 |
+| 210522 | gottesdienst | — | misa | 6889 |
 | 210523 | gottesdienstbesuch | — | — | 224621 |
 | 210524 | gottesdienstbesucher | — | — | 124844 |
 | 210525 | gottesdienstbesuchern | — | — | 259458 |
@@ -10873,7 +10873,7 @@
 | 210861 | gouvernement | — | — | 39656 |
 | 210862 | gouvernementalität | — | — | 280672 |
 | 210863 | gouvernements | — | — | 55793 |
-| 210864 | gouverneur | — | — | 7741 |
+| 210864 | gouverneur | — | gubernur | 7741 |
 | 210865 | gouverneure | — | — | 65811 |
 | 210866 | gouverneuren | — | — | 160345 |
 | 210867 | gouverneurin | — | — | 83455 |
@@ -10972,7 +10972,7 @@
 | 210960 | graal | — | — | 87067 |
 | 210961 | graalmann | — | — | 493629 |
 | 210962 | graap | — | — | 405233 |
-| 210963 | grab | — | — | 3864 |
+| 210963 | grab | — | kubur | 3864 |
 | 210964 | graba | — | — | 355666 |
 | 210965 | grabanlage | — | — | 135913 |
 | 210966 | grabanlagen | — | — | 153911 |
@@ -11232,7 +11232,7 @@
 | 211220 | gracq | — | — | 527188 |
 | 211221 | gracy | — | — | 548628 |
 | 211222 | graczyk | — | — | 500199 |
-| 211223 | grad | — | — | 882 |
+| 211223 | grad | — | derajat | 882 |
 | 211224 | grada | — | — | 427243 |
 | 211225 | gradac | — | — | 548629 |
 | 211226 | gradation | — | — | 236893 |
@@ -11421,7 +11421,7 @@
 | 211409 | graffunder | — | — | 541301 |
 | 211410 | grafica | — | — | 585366 |
 | 211411 | grafie | — | — | 474718 |
-| 211412 | grafik | — | — | 4577 |
+| 211412 | grafik | — | grafika | 4577 |
 | 211413 | grafikabteilung | — | — | 307757 |
 | 211414 | grafikausgabe | — | — | 421649 |
 | 211415 | grafikbüro | — | — | 600682 |
@@ -11571,7 +11571,7 @@
 | 211559 | graml | — | — | 196454 |
 | 211560 | gramlich | — | — | 149796 |
 | 211561 | gramling | — | — | 570316 |
-| 211562 | gramm | — | — | 5457 |
+| 211562 | gramm | — | gram | 5457 |
 | 211563 | gramma | — | — | 328594 |
 | 211564 | grammaire | — | — | 149797 |
 | 211565 | grammar | — | — | 34996 |
@@ -12203,7 +12203,7 @@
 | 212191 | gratzer | — | — | 164812 |
 | 212192 | gratzfeld | — | — | 541319 |
 | 212193 | gratzl | — | — | 421656 |
-| 212194 | grau | — | — | 4399 |
+| 212194 | grau | — | abu-abu | 4399 |
 | 212195 | grau'n | — | — | 427256 |
 | 212196 | grauabstufungen | — | — | 487184 |
 | 212197 | grauammer | — | — | 320172 |
@@ -12742,7 +12742,7 @@
 | 212730 | greifbarkeit | — | — | 416115 |
 | 212731 | greife | — | — | 18481 |
 | 212732 | greifelt | — | — | 548649 |
-| 212733 | greifen | — | — | 2810 |
+| 212733 | greifen | — | ambil | 2810 |
 | 212734 | greifenberg | — | — | 128402 |
 | 212735 | greifenberger | — | — | 527206 |
 | 212736 | greifenburg | — | — | 160353 |
@@ -13706,7 +13706,7 @@
 | 213694 | grimersum | — | — | 541335 |
 | 213695 | grimes | — | — | 52559 |
 | 213696 | grimlinghausen | — | — | 421673 |
-| 213697 | grimm | — | — | 8023 |
+| 213697 | grimm | — | amarah | 8023 |
 | 213698 | grimm's | — | — | 600708 |
 | 213699 | grimm'sche | — | — | 480836 |
 | 213700 | grimm'schen | — | — | 273377 |
@@ -15773,7 +15773,7 @@
 | 215761 | grundlastversorgung | — | — | 527234 |
 | 215762 | grundle | — | — | 379651 |
 | 215763 | grundlegen | — | — | 562940 |
-| 215764 | grundlegend | — | — | 8190 |
+| 215764 | grundlegend | — | rudimenter | 8190 |
 | 215765 | grundlegende | — | — | 6890 |
 | 215766 | grundlegendem | — | — | 186242 |
 | 215767 | grundlegenden | — | — | 10430 |
@@ -15950,7 +15950,7 @@
 | 215938 | grundsaetzlich | — | — | 269860 |
 | 215939 | grundsaniert | — | — | 188768 |
 | 215940 | grundsanierung | — | — | 164826 |
-| 215941 | grundsatz | — | — | 8191 |
+| 215941 | grundsatz | — | prinsip | 8191 |
 | 215942 | grundsatzabteilung | — | — | 346416 |
 | 215943 | grundsatzangelegenheiten | — | — | 410628 |
 | 215944 | grundsatzartikel | — | — | 433001 |
@@ -16006,7 +16006,7 @@
 | 215994 | grundschuld | — | — | 81034 |
 | 215995 | grundschulden | — | — | 224648 |
 | 215996 | grundschuldidaktik | — | — | 506777 |
-| 215997 | grundschule | — | — | 4098 |
+| 215997 | grundschule | — | sekolah dasar | 4098 |
 | 215998 | grundschulempfehlung | — | — | 207260 |
 | 215999 | grundschulen | — | — | 16345 |
 | 216000 | grundschulförderklasse | — | — | 493685 |
@@ -17205,7 +17205,7 @@
 | 217193 | gründonnerstag | — | — | 65821 |
 | 217194 | gründonnerstags | — | — | 456362 |
 | 217195 | gründstück | — | — | 562963 |
-| 217196 | gründung | — | — | 2957 |
+| 217196 | gründung | — | yayasan | 2957 |
 | 217197 | gründungen | — | — | 40921 |
 | 217198 | gründungs | — | — | 87083 |
 | 217199 | gründungsakt | — | — | 233771 |
@@ -17308,7 +17308,7 @@
 | 217296 | gründächer | — | — | 480878 |
 | 217297 | gründünger | — | — | 474777 |
 | 217298 | gründüngung | — | — | 158230 |
-| 217299 | grüne | — | — | 1421 |
+| 217299 | grüne | — | hijau | 1421 |
 | 217300 | grünebach | — | — | 384640 |
 | 217301 | grünebaum | — | — | 236931 |
 | 217302 | grüneberg | — | — | 112984 |
@@ -17334,7 +17334,7 @@
 | 217322 | grünenthal | — | — | 176432 |
 | 217323 | grünenwald | — | — | 277025 |
 | 217324 | grünenwört | — | — | 541392 |
-| 217325 | grüner | — | — | 7161 |
+| 217325 | grüner | — | hijau | 7161 |
 | 217326 | grünere | — | — | 230674 |
 | 217327 | grüneren | — | — | 262892 |
 | 217328 | grüneres | — | — | 410642 |
@@ -17777,7 +17777,7 @@
 | 217765 | gucke | — | — | 10431 |
 | 217766 | guckel | — | — | 616440 |
 | 217767 | guckelberger | — | — | 500256 |
-| 217768 | gucken | — | — | 2643 |
+| 217768 | gucken | — | pandangi | 2643 |
 | 217769 | guckend | — | — | 593179 |
 | 217770 | gucker | — | — | 112985 |
 | 217771 | guckert | — | — | 608381 |
@@ -18958,7 +18958,7 @@
 | 218946 | gutsch | — | — | 193854 |
 | 218947 | gutschalk | — | — | 480902 |
 | 218948 | gutsche | — | — | 126624 |
-| 218949 | gutschein | — | — | 5571 |
+| 218949 | gutschein | — | voucer | 5571 |
 | 218950 | gutscheinaktion | — | — | 555669 |
 | 218951 | gutscheinbuch | — | — | 266339 |
 | 218952 | gutscheincode | — | — | 26709 |
@@ -19248,7 +19248,7 @@
 | 219236 | gymnasii | — | — | 288312 |
 | 219237 | gymnasio | — | — | 384662 |
 | 219238 | gymnasion | — | — | 262902 |
-| 219239 | gymnasium | — | — | 2958 |
+| 219239 | gymnasium | — | gimnasium | 2958 |
 | 219240 | gymnasiums | — | — | 9349 |
 | 219241 | gymnasiumstrasse | — | — | 280735 |
 | 219242 | gymnastics | — | — | 160380 |
@@ -19518,7 +19518,7 @@
 | 219506 | gärtemperatur | — | — | 548733 |
 | 219507 | gärten | — | — | 6384 |
 | 219508 | gärtlein | — | — | 365015 |
-| 219509 | gärtner | — | — | 8524 |
+| 219509 | gärtner | — | tukang kebun | 8524 |
 | 219510 | gärtnerei | — | — | 33363 |
 | 219511 | gärtnereibesitzer | — | — | 506821 |
 | 219512 | gärtnereibetrieb | — | — | 474805 |
