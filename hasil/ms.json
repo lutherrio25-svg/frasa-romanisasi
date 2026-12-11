@@ -145,5 +145,6 @@
     "precision_rata2": 1.0,
     "recall_manusia_rata2": null,
     "kata_hilang_paling_sering": []
-  }
+  },
+  "fetch_gagal": []
 }

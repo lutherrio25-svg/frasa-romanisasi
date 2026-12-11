@@ -601,8 +601,15 @@ def _aksara_ke_roman(line: str) -> str:
         try:
             from pythainlp.tokenize import word_tokenize
             from pythainlp.transliterate import romanize as _rtgs
+            # BUGFIX 2026-12-10: NFKC mengurai SARA AM (ำ) jadi nikahit+aa (น้ำ->น้ํา)
+            # sehingga rtgs kehilangan akhiran nasal (น้ำ->na, seharusnya nam).
+            # Pulihkan pasangan U+0E4D U+0E32 -> U+0E33 sebelum tokenisasi.
+            line = _r.sub("ํา", "ำ", line)
             kata = word_tokenize(line)
             s = " ".join(_rtgs(k) for k in kata if k.strip())
+            # BUGFIX 2026-12-10: rtgs pythainlp kadang menyisakan karakter Thai
+            # (mis. 'karena' -> 'pheraะ') — buang sisa aksara Thai dari output Latin.
+            s = _r.sub("[฀-๿]+", "", s)
             s = unicodedata.normalize("NFD", s)
             s = "".join(c for c in s if not unicodedata.combining(c))
             if s.strip():

@@ -9,11 +9,11 @@ Tiga subperintah (offline, stdlib):
   1. extract  — ekstrak HANYA daftar `kata` dari bank.json ke file kerja
                 (penerjemah referensi tidak pernah membuka `arti`):
         python kamus-terjemahan/bench_kamus.py extract --bahasa ms
-        -> bank-kata/ms/_bench_kata.txt   (satu kata per baris)
+        -> kamus-terjemahan/bench/ms/_bench_kata.txt   (satu kata per baris)
 
   2. referensi — (dikerjakan MANUSIA/model di luar skrip; format:
                 `kata = arti` per baris, `?` = ragu, dihitung terpisah)
-                -> bank-kata/ms/_bench_referensi.txt
+                -> kamus-terjemahan/bench/ms/_bench_referensi.txt
 
   3. compare — bandingkan bank vs referensi buta:
         python kamus-terjemahan/bench_kamus.py compare --bahasa ms
@@ -25,11 +25,12 @@ buang spasi ganda -> strip. Ragam/sinonim TIDAK dianggap otomatis sama:
 semua beda dikeluarkan untuk review manual (klasifikasi: bank salah /
 referensi salah / sama-sama benar).
 
-Keluaran mesin-baca: bank-kata/<bahasa>/_bench_hasil.json
+Keluaran mesin-baca: kamus-terjemahan/bench/<bahasa>/_bench_hasil.json
 """
 from __future__ import annotations
 
 import argparse
+import io
 import json
 import re
 import sys
@@ -37,7 +38,16 @@ import unicodedata
 from pathlib import Path
 
 AKAR = Path(__file__).resolve().parent
-BANK = AKAR.parent / "bank-kata"          # frasa/bank-kata/<bahasa>/
+# bank-kata DIBUANG operator 2026-12-10 (file basi) — bank kini = kamus/01-kata
+# (bank kata urut abjad + kolom Romanisasi/Arti/Frek). Workspace bench = bench/<bahasa>/
+BANK = AKAR.parent / "kamus" / "01-kata"     # sumber kata+arti
+KERJA = AKAR / "bench"                        # kerja: kata/referensi/hasil
+JUMLAH_SAMPEL = 400                           # sampel per bahasa (urut Frek)
+# kode bench -> nama file bank 01-kata (file = nama bahasa internasional)
+KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
+             "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
+             "ru": "russian", "ko": "korean", "ar": "arabic", "tr": "turkish",
+             "fr": "french", "hi": "hindi", "de": "german"}
 
 TANDA_BACA = re.compile(r"[^\w\s]", re.UNICODE)
 SPASI = re.compile(r"\s+")
@@ -52,20 +62,35 @@ def normalisasi(teks: str) -> str:
 
 # ------------------------------------------------------------- extract ----
 def cmd_extract(bahasa: str) -> int:
-    jalur = BANK / bahasa / "bank.json"
-    if not jalur.is_file():
-        sys.exit(f"bank tidak ada: {jalur}")
-    dok = json.loads(jalur.read_text(encoding="utf-8"))
-    kata = [str(e.get("kata", "")).strip() for e in dok.get("kamus_dasar", [])]
-    kata = [k for k in kata if k]
-    keluar = BANK / bahasa / "_bench_kata.txt"
+    """Sampel kata dari bank 01-kata (yang PUNYA arti), urut Frek = prioritas uji.
+    Output TANPA arti — aman untuk penulis referensi buta."""
+    import glob as _g
+    baris_bank = []
+    for jalur in sorted(_g.glob(str(BANK / (KODE_FILE.get(bahasa, bahasa) + "-*.md")))):
+        for ln in io.open(jalur, encoding="utf-8").read().splitlines():
+            m = re.match(r"^\| (\d+) \| ([^|]+?) \| ([^|]*?) \| ([^|]*?) \| (\d+) \|$", ln)
+            if m and m.group(4).strip() not in ("\u2014", ""):
+                baris_bank.append((int(m.group(5)), m.group(2).strip()))
+    if not baris_bank:
+        sys.exit("bank 01-kata kosong/bermasalah utk %s (cek %s)" % (bahasa, BANK))
+    baris_bank.sort()
+    kata, terlihat = [], set()
+    for _, k in baris_bank:
+        if k.lower() in terlihat:
+            continue
+        terlihat.add(k.lower())
+        kata.append(k)
+        if len(kata) >= JUMLAH_SAMPEL:
+            break
+    KERJA.mkdir(parents=True, exist_ok=True)
+    keluar = KERJA / bahasa / "_bench_kata.txt"
+    keluar.parent.mkdir(parents=True, exist_ok=True)
     keluar.write_text("\n".join(kata) + "\n", encoding="utf-8")
-    print(f"{len(kata)} kata -> {keluar}")
-    print("(file ini TIDAK berisi `arti`; aman untuk penulis referensi buta)")
+    print("%d kata (urut Frek) -> %s" % (len(kata), keluar))
+    print("(file ini TIDAK berisi arti; aman untuk penulis referensi buta)")
     return 0
 
 
-# ------------------------------------------------------------ baca file ----
 def baca_referensi(jalur: Path) -> dict[str, str]:
     """Format: `kata = arti` per baris; `#` = komentar; `?` akhir = ragu."""
     hasil: dict[str, str] = {}
@@ -85,10 +110,16 @@ def baca_referensi(jalur: Path) -> dict[str, str]:
     return hasil
 
 
-def baca_bank(jalur: Path) -> dict[str, str]:
-    dok = json.loads(jalur.read_text(encoding="utf-8"))
-    return {str(e["kata"]).lower(): str(e["arti"]).strip()
-            for e in dok.get("kamus_dasar", [])}
+def baca_bank(bahasa: str) -> dict[str, str]:
+    """Kata + Arti dari bank 01-kata (kolom Arti; `—` dilewati)."""
+    import glob as _g
+    out: dict[str, str] = {}
+    for jalur in sorted(_g.glob(str(BANK / f"{KODE_FILE.get(bahasa, bahasa)}-*.md"))):
+        for ln in io.open(jalur, encoding="utf-8").read().splitlines():
+            m = re.match(r"^\| (\d+) \| ([^|]+?) \| ([^|]*?) \| ([^|]*?) \| (\d+) \|$", ln)
+            if m and m.group(4).strip() not in ("—", ""):
+                out[m.group(2).strip().lower()] = m.group(4).strip()
+    return out
 
 
 def ragu(nilai: str) -> bool:
@@ -97,14 +128,12 @@ def ragu(nilai: str) -> bool:
 
 # ------------------------------------------------------------- compare ----
 def cmd_compare(bahasa: str, ulang: bool = False) -> int:
-    jalur_bank = BANK / bahasa / "bank.json"
-    jalur_ref = BANK / bahasa / "_bench_referensi.txt"
-    if not jalur_bank.is_file():
-        sys.exit(f"bank tidak ada: {jalur_bank}")
+    jalur_ref = KERJA / bahasa / "_bench_referensi.txt"
+    bank = baca_bank(bahasa)
+    if not bank:
+        sys.exit(f"bank 01-kata tanpa arti utk {bahasa} (cek {BANK})")
     if not jalur_ref.is_file():
-        sys.exit(f"referensi tidak ada: {jalur_ref}  (jalankan fase B dulu)")
-
-    bank = baca_bank(jalur_bank)
+        sys.exit(f"referensi tidak ada: {jalur_ref}  (jalankan fase extract dulu)")
     ref = baca_referensi(jalur_ref)
 
     kunci_bank = set(bank)
@@ -161,7 +190,7 @@ def cmd_compare(bahasa: str, ulang: bool = False) -> int:
         "detail_beda": beda,
         "detail_hilang": hilang,
     }
-    keluar = BANK / bahasa / "_bench_hasil.json"
+    keluar = KERJA / bahasa / "_bench_hasil.json"
     keluar.write_text(json.dumps(hasil, ensure_ascii=False, indent=2),
                       encoding="utf-8")
 

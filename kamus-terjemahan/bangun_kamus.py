@@ -26,7 +26,10 @@ AKAR = Path(__file__).resolve().parent
 sys.path.insert(0, str(AKAR))
 from kamus_latin_id import kunci_urut  # noqa: E402, RUF100
 
-BANK = AKAR.parent / "bank-kata"          # frasa/bank-kata/<bahasa>/bank.json
+BANK = AKAR.parent / "bank-kata"          # DIBUANG operator 2026-12-10
+# ⚠️ GUARD: bank-kata TIDAK BOLEH dibangkitkan lagi (file basi, keputusan operator).
+# Bank kini = kamus/01-kata. Skrip ini dilumpuhkan sengaja.
+raise SystemExit("bank-kata dibuang operator 2026-12-10 — jangan dipulihkan; bank kini = kamus/01-kata (lihat kamus/01-kata/README.md)")
 SUMBER = AKAR / "sumber"
 TANGGAL = "2026-12-10"
 

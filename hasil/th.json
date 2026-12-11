@@ -74,15 +74,6 @@
       "lagu": "Kinkaworn - ซ้อมมีแฟน (trial) ft. bamm (Romanized)"
     },
     {
-      "baris": 40,
-      "kata_per_baris": 7.15,
-      "macron": 0,
-      "spasi_sebelum_tanda": 0,
-      "apostrof_curly": 0,
-      "awal_baris_kapital": 1.0,
-      "lagu": "FORTH - เทคะแนน (CANDIDATE) (Romanized)"
-    },
-    {
       "baris": 12,
       "kata_per_baris": 8.83,
       "macron": 0,
@@ -94,8 +85,8 @@
   ],
   "diff": [
     {
-      "recall": 0.412,
-      "precision": 0.355,
+      "recall": 0.425,
+      "precision": 0.362,
       "kata_manusia": 223,
       "top_hilang": [
         [
@@ -177,10 +168,6 @@
           5
         ],
         [
-          "kha",
-          4
-        ],
-        [
           "pai",
           4
         ],
@@ -199,9 +186,13 @@
         [
           "khwammai",
           3
+        ],
+        [
+          "emuen",
+          3
         ]
       ],
-      "cuplikan_lokal": "[Pre-Chorus: Krit, Krit & whateve, whateve]\nPheraะ pakati chan phut mai keng\nThoe k็ khangacha rap lae rurueang ni dikwa khain\nLae etupn thi chan mai phut arai (Ah)\nThi wan sueng rue kinchai yang khain khao\n[Chorus: Krit & whateve, Krit]\nPheraะ chan khit wa phe langrak thi mophai thoe nan\nMan khuancha mi dai khae phenng diao thaonan pho\nAkwa mi makkoenpai kha wan sueng dai\nAtcha tha hai khwammai noinng pai\nChendiaokap kha wa rak ak phut boi khrang\nKlua thoe cha mai rusuek sueng emuen mueakon\nThu",
+      "cuplikan_lokal": "[Pre-Chorus: Krit, Krit & whateve, whateve]\nPheraะ pakati chan phut mai keng\nThoe k็ khangacha rap lae rurueang ni dikwa khain\nLae etupn thi chan mai phut arai (Ah)\nThi wan sueng rue kinchai yang khain khao\n[Chorus: Krit & whateve, Krit]\nPheraะ chan khit wa phe langrak thi mophai thoe nan\nMan khuancha mi dai khae phenng diao thaonan pho\nAkwa mi makkoenpai khamwan sueng dai\nAtcha thamhai khwammai noinng pai\nChendiaokap kham wa rak ak phut boi khrang\nKlua thoe cha mai rusuek sueng emuen mueakon\nTh",
       "cuplikan_manusia": "[Chorus: Krit & whateve]\nPro chan kit wa pleng rak ti mop hai ter nan\nMan khuan ja mi dai khae pleng diao tao nan pho\nHak wa mi mak gern bpai kham wan seung dai dai\nAt ja tam hai kwam mai noi long bpai\n[Bridge: Krit & whateve]\nChen diao gap kam wa rak hak pud boi boi khrang\nGlua ter ja mai ruseuk seung meuan meua gon\nTeung mai koi dai pud bpai dtae wa khang nai jai\nKon kon ni rak ter mak gwa phu dai yak hai roo\n[Chorus: Krit & whateve]\nThat's the only one love song for you\nPleng ti chan khian ha",
       "ref": "manusia",
       "lagu": "Three Man Down - เพลงรัก (Love Song) (Romanized)",
@@ -209,7 +200,7 @@
     },
     {
       "recall": 0.6,
-      "precision": 0.677,
+      "precision": 0.672,
       "kata_manusia": 380,
       "top_hilang": [
         [
@@ -322,8 +313,8 @@
       "asli_judul": "ทัก (FIRST SIGHT)"
     },
     {
-      "recall": 0.671,
-      "precision": 0.671,
+      "recall": 0.699,
+      "precision": 0.699,
       "kata_manusia": 188,
       "top_hilang": [
         [
@@ -344,10 +335,6 @@
         ],
         [
           "tokpen",
-          2
-        ],
-        [
-          "chamloei",
           2
         ],
         [
@@ -385,6 +372,10 @@
         [
           "ueam",
           1
+        ],
+        [
+          "mue",
+          1
         ]
       ],
       "top_lebih": [
@@ -421,23 +412,23 @@
           2
         ],
         [
-          "loei",
+          "thukkrang",
           2
         ],
         [
-          "thukkrang",
+          "tonthi",
           2
         ]
       ],
-      "cuplikan_lokal": "[Instrumental Break]\n[Verse 2]\nPhueantnit thoe ang kan khae phiang ueammue\nLaeo bang thi chan k็ yakru tae mai yak tham\nTongthot dao lae tongthot sainm\nThi tha hai chan tong bo krak thoe\n[Chorus]\nLove, love I need somebody to love\nTae khon nan tong pen thoe\nPhaona hai thoe na rak kan\nRak laeo mai mi wan cha kot undo\nMi khae thoe only you\nAela chan cha rak thoe pai thukwan\n[Refrain]\nTakapen cha loei rak khun\nK็ khoen thukkrang tonthi khun yim ma\nChai man lala loi yak cha dathaiี phakphing\nCha hai",
+      "cuplikan_lokal": "[Instrumental Break]\n[Verse 2]\nPhueantnit thoe ang kan khae phiang ueammue\nLaeo bang thi chan k็ yakru tae mai yak tham\nTongthot dao lae tongthot sainm\nThi thamhai chan tong bo krak thoe\n[Chorus]\nLove, love I need somebody to love\nTae khon nan tong pen thoe\nPhaona hai thoe na rak kan\nRak laeo mai mi wan cha kot undo\nMi khae thoe only you\nAela chan cha rak thoe pai thukwan\n[Refrain]\nTakapen chamloei rak khun\nK็ khoen thukkrang tonthi khun yim ma\nChai man lala loi yak cha dathaiี phakphing\nCha hai",
       "cuplikan_manusia": "[Verse 3]\nPhuean sanit thoe hang kan khae phiang ueam mue\nLaeo bang thi chan ko yak ru taе mai yak tham\nTongthot dao lae tongthot sailom\nThi thamhai chan tong bok rak thoe\n[Pre-Chorus]\nLove, Lovе I need somebody to love\nTae khon nan tong pen thoe\nPhawana hai thoe na rak kan\nRak laeo mai mi wan cha kot Undo\nMi khae thoe Only you\nLae chan cha rak thoe pai thuk wan\n[Chorus]\nTokpen chamloei rak khun\nKo khoen thuk khrang ton thi khun yim ma\nChai man lala loi yak cha daithi phakphing\nCha hai chan mup ",
       "ref": "manusia",
       "lagu": "Gemini Norawit - เพลงรัก (Hook) (Romanized)",
       "asli_judul": "เพลงรัก (Hook)"
     },
     {
-      "recall": 0.695,
-      "precision": 0.745,
+      "recall": 0.678,
+      "precision": 0.741,
       "kata_manusia": 165,
       "top_hilang": [
         [
@@ -446,6 +437,10 @@
         ],
         [
           "ko",
+          4
+        ],
+        [
+          "khon",
           4
         ],
         [
@@ -495,10 +490,6 @@
         [
           "hoe",
           1
-        ],
-        [
-          "go",
-          1
         ]
       ],
       "top_lebih": [
@@ -523,7 +514,7 @@
           2
         ],
         [
-          "sakhan",
+          "khanasamkhan",
           2
         ],
         [
@@ -543,15 +534,15 @@
           2
         ]
       ],
-      "cuplikan_lokal": "[Pre-Chorus]\nKhuen thi dao sadasai swang\nThoe cha en chan thiyu trangani phuea thoe thaonan\nMai wa arai k็ mai wan kho khae thoe chueachai\n[Chorus]\nKhae mi thoe yu kap chan hai thoe nan dai ru\nMai wa thueng muearai mae cha klai thaorai\nWa thoe khue khon sakhan\n[Post-Chorus]\nLae tua chan mai dai khae wa pen khae konhin\nBok hai thukkn daiิn\nWa chan nihaela rak thoe chring\nK็ chan na khue konhin yu bon duangdao\n[Instrumental Bridge]\n[Pre-Chorus]\nKhuen thi dao sadasai swang\nThoe cha en chan thiyu tr",
+      "cuplikan_lokal": "[Pre-Chorus]\nKhuen thi dao sadasai swang\nThoe cha en chan thiyu trangani phuea thoe thaonan\nMai wa arai k็ mai wan kho khae thoe chueachai\n[Chorus]\nKhae mi thoe yu kap chan hai thoe nan dai ru\nMai wa thueng muearai mae cha klai thaorai\nWa thoe khue khanasamkhan\n[Post-Chorus]\nLae tua chan mai dai khae wa pen khae konhin\nBok hai thukkn daiิn\nWa chan nihaela rak thoe chring\nK็ chan na khue konhin yu bon duangdao\n[Instrumental Bridge]\n[Pre-Chorus]\nKhuen thi dao sadasai swang\nThoe cha en chan thiyu t",
       "cuplikan_manusia": "[Pre-Chorus]\nKhuen thi dao sotsal sawang\nThoe cha hen chan thiyu tronghi phuea thoe thaonan\nMaiwa arai ko mai wan kho khae thoe chueachai\n[Chorus]\nKhae mi thoe yu kap chan hai thoe nan dai ru maiwa thueng muearai mae cha klai thaorai wa thoe khue khon samkhan\nLae tua chan mal dal khae wa pen khae konhin\nBok hai thuk khon daiyin\nWa chan nilae rak thoe ching\nKo chan na khue konhin yu bon duangdao\n[Pre-Chorus]\nKhuen thi dao sotsal sawang\nHoe cha hen chan thiyu tronghi phuea thoe thaonan\nMaiwa arai ",
       "ref": "manusia",
       "lagu": "Fourth Nattawat - ก้อนหินกับดวงดาว (Rock and Star) (Romanized)",
       "asli_judul": "ก้อนหินกับดวงดาว (Rock & Star)"
     },
     {
-      "recall": 0.241,
-      "precision": 0.266,
+      "recall": 0.264,
+      "precision": 0.291,
       "kata_manusia": 246,
       "top_hilang": [
         [
@@ -629,10 +620,6 @@
           19
         ],
         [
-          "tha",
-          17
-        ],
-        [
           "bok",
           16
         ],
@@ -643,6 +630,10 @@
         [
           "k",
           14
+        ],
+        [
+          "tha",
+          13
         ],
         [
           "diao",
@@ -657,7 +648,7 @@
           10
         ]
       ],
-      "cuplikan_lokal": "[Refrain]\nChop tha penma yot dia dia don kot\nChop chuan ma khui baep khon ruchai\nYudi k็ chong ta chop khoi song yim ma\nEะ roem koenpai\n[Pre-Chorus]\nK็ baep wa kho noi men noi chak mai okhe\nTha ngi boi ngi boi chan roem khachai\nCha nap nueng thueng nueng tha yang kuanchai\nYa woi kan na\n[Chorus]\nK็ bok laeo na tuean laeo na len yangngi uachai cha\nChop mata mong ta chop khaoma kainchit kan\nNa yangngi na yangngi bok loei na rawangtua\nTha aotring sakwan diao haoา mai tuean\n[Bridge]\nTha mai khit arai",
+      "cuplikan_lokal": "[Refrain]\nChop tham penma yot dia dia don kot\nChop chuan ma khui baep khon ruchai\nYudi k็ chong ta chop khoi song yim ma\nEะ roem koenpai\n[Pre-Chorus]\nK็ baep wa kho noi men noi chak mai okhe\nTham ngi boi ngi boi chan roem khachai\nCha nap nueng thueng nueng tha yang kuanchai\nYa woi kan na\n[Chorus]\nK็ bok laeo na tuean laeo na len yangngi uachai cha\nChop mata mong ta chop khaoma kainchit kan\nNa yangngi na yangngi bok loei na rawangtua\nTha aotring sakwan diao haoา mai tuean\n[Bridge]\nTha mai khit ar",
       "cuplikan_manusia": "[Refrain]\nChoop tham bpen maa yoot dia dia doon koot\nChoop chuan maa khuy baep khon ruu cai\nYuu dii ko coong dtaa\nChoop khooy song yim maa\nE' rerm kern bpai\n[Pre-Chorus]\nKo baep waa khoo nooy men nooy chak mai ookhe\nTham ngii booy ngii booy chan rerm khaa cai\nCa nap neung theung neung\nThaa yang kuan cai, yaa wooy kan na\n[Chorus]\nKo book laew na dteuan laew na\nLen yang ngii hua cai chaa\nChoop maa dtaa moong dtaa\nChoop khao maa klai chit kan\nNaa yang ngii naa yang ngii\nBook ley na rawang dtua\nThaa",
       "ref": "manusia",
       "lagu": "Third - เตือนแล้วนะ (Love Warning) (Romanized)",
@@ -776,120 +767,6 @@
       "ref": "manusia",
       "lagu": "Kinkaworn - ซ้อมมีแฟน (trial) ft. bamm (Romanized)",
       "asli_judul": "ซ้อมมีแฟน (trial)"
-    },
-    {
-      "recall": 0.505,
-      "precision": 0.538,
-      "kata_manusia": 287,
-      "top_hilang": [
-        [
-          "ja",
-          12
-        ],
-        [
-          "ter",
-          9
-        ],
-        [
-          "chuay",
-          7
-        ],
-        [
-          "kae",
-          5
-        ],
-        [
-          "ha",
-          5
-        ],
-        [
-          "tay",
-          5
-        ],
-        [
-          "ka",
-          5
-        ],
-        [
-          "naen",
-          5
-        ],
-        [
-          "plao",
-          5
-        ],
-        [
-          "jai",
-          4
-        ],
-        [
-          "koi",
-          4
-        ],
-        [
-          "riak",
-          4
-        ],
-        [
-          "yo",
-          3
-        ],
-        [
-          "bai",
-          3
-        ],
-        [
-          "kue",
-          3
-        ]
-      ],
-      "top_lebih": [
-        [
-          "cha",
-          12
-        ],
-        [
-          "thoe",
-          9
-        ],
-        [
-          "chuai",
-          7
-        ],
-        [
-          "khoi",
-          5
-        ],
-        [
-          "khae",
-          5
-        ],
-        [
-          "e",
-          5
-        ],
-        [
-          "khanaen",
-          5
-        ],
-        [
-          "pela",
-          5
-        ],
-        [
-          "riakha",
-          4
-        ],
-        [
-          "k",
-          3
-        ]
-      ],
-      "cuplikan_lokal": "[Verse 2]\nKhwamsuk khong thoe na pen chutyuen lak\nNumber one nai chai khoi aochai thang yen lae chao\nYakdai arai k็ khae bok cha diao pe\nNayobai lak chring khue do everything you say\nAh, ah, cha pai nai say ma\nDiao chan rap pai song hai na\nPhrom rapfang lae kaepanha\nEvery time cha yu khang thoe thukwela\n[Pre-Chorus]\nTha chan cha kho okat\nLangasamakn pen khon nan khong thoe\n[Chorus]\nChuai metta lueak chan dai mai\nK็ cha khoi tamchai o e\nTwenty-four seven, phrom take care (Take care )\nCha khoi dul",
-      "cuplikan_manusia": "[Verse 2]\nKwam suk kong ter na pen jood yuen lak\nNumber one nai jai koy ao jai tang yen lae chao\nYak dai arai gor kae bok ja diaw pay\nNa-yo-bai lak lak jing jing kue do everything you say\nAh, ah, ja pai nai say ma\nDiaw chan rub pai song hai na\nProm rub fang lae gae pun ha\nEvery time ja yoo kang ter tuk way-la\n[Pre-Chorus]\nTha chan ja kor o gad\nLong sa-mak pen kon nan kong ter\n[Chorus]\nChuay metta leuak chan dai mai\nKor ja koi tam jai oh-eh\nTwenty-four seven, prom take care\nJa koi doo lae mai mee",
-      "ref": "manusia",
-      "lagu": "FORTH - เทคะแนน (CANDIDATE) (Romanized)",
-      "asli_judul": "เทคะแนน (CANDIDATE)"
     },
     {
       "recall": 0.421,
@@ -1024,29 +901,29 @@
       "alasan": "teks asli tidak ketemu"
     },
     {
+      "q": "FORTH เทคะแนน",
+      "alasan": "teks asli tidak ketemu"
+    },
+    {
       "q": "PtrpStudio ชอบเธออะ",
       "alasan": "teks asli tidak ketemu"
     }
   ],
   "agregat": {
-    "jumlah_lagu": 8,
-    "jumlah_ref_manusia": 8,
+    "jumlah_lagu": 7,
+    "jumlah_ref_manusia": 7,
     "jumlah_ref_lokal_otomatis": 0,
-    "jumlah_lewati": 5,
-    "recall_rata2": 0.545,
-    "precision_rata2": 0.557,
-    "recall_manusia_rata2": 0.545,
+    "jumlah_lewati": 6,
+    "recall_rata2": 0.558,
+    "precision_rata2": 0.567,
+    "recall_manusia_rata2": 0.558,
     "kata_hilang_paling_sering": [
       [
         "ter",
-        32
+        23
       ],
       [
         "plao",
-        25
-      ],
-      [
-        "ja",
         20
       ],
       [
@@ -1066,10 +943,6 @@
         11
       ],
       [
-        "kae",
-        10
-      ],
-      [
         "roo",
         9
       ],
@@ -1082,6 +955,10 @@
         9
       ],
       [
+        "ja",
+        8
+      ],
+      [
         "cai",
         8
       ],
@@ -1090,15 +967,7 @@
         7
       ],
       [
-        "go",
-        7
-      ],
-      [
         "thuk",
-        7
-      ],
-      [
-        "ha",
         7
       ],
       [
@@ -1110,15 +979,15 @@
         7
       ],
       [
-        "chuay",
-        7
-      ],
-      [
         "pud",
         6
       ],
       [
         "khao",
+        6
+      ],
+      [
+        "go",
         6
       ],
       [
@@ -1136,7 +1005,20 @@
       [
         "naa",
         6
+      ],
+      [
+        "pleng",
+        5
+      ],
+      [
+        "kae",
+        5
+      ],
+      [
+        "hak",
+        4
       ]
     ]
-  }
+  },
+  "fetch_gagal": []
 }
