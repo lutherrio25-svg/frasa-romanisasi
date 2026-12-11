@@ -56,8 +56,8 @@
         mesin   : ini teman saya
         manusia : Ini temanku.   (recall 0.50 prec 0.33)
 [th] sumber : นี่เพื่อนเรา
-        mesin   : ini teman kami ( exclusive )
-        manusia : Ini temanku.   (recall 0.50 prec 0.25)
+        mesin   : ini teman kita
+        manusia : Ini temanku.   (recall 0.50 prec 0.33)
 [th] sumber : ขอเบอร์หน่อย
         mesin   : minta angka sedikit
         manusia : Nomor teleponmu berapa?   (recall 0.00 prec 0.00)
@@ -83,20 +83,20 @@
         mesin   : saya zuo wan zuowan tidur le ba ge bage xiao shi xiaoshi 。
         manusia : Kemarin saya tidur delapan jam.   (recall 0.40 prec 0.17)
 [ko] sumber : 저는 유대인입니다.
-        mesin   : itu yahudi 이 .
-        manusia : Saya beragama Yahudi.   (recall 0.33 prec 0.33)
+        mesin   : saya yahudi .
+        manusia : Saya beragama Yahudi.   (recall 0.67 prec 1.00)
 [ko] sumber : 타마젝은 조상들의 언어이다.
-        mesin   : tamajek 은 leluhur bidang bahasa 이 .
-        manusia : Tamajeq adalah bahasa para leluhur.   (recall 0.40 prec 0.33)
+        mesin   : tamajek leluhur bidang bahasa .
+        manusia : Tamajeq adalah bahasa para leluhur.   (recall 0.40 prec 0.50)
 [ko] sumber : 너는 사과를 좋아합니다.
         mesin   : kamu suka apel .
         manusia : Kamu suka apel.   (recall 1.00 prec 1.00)
 [ko] sumber : 이 책을 안 살 거예요.
-        mesin   : membeli 이 buku tidak geo 이 .
-        manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 0.50)
+        mesin   : membeli 이 buku tidak geo .
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 0.60)
 [ko] sumber : 우리는 매년 올리브 오일을 산다.
-        mesin   : kami ( exclusive ) membeli maenyeon zaitun oil .
-        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.50 prec 0.50)
+        mesin   : kita membeli maenyeon zaitun oil .
+        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.33 prec 0.40)
 [ar] sumber : أنا توم.
         mesin   : saya bawang putih
         manusia : Nama saya Tom.   (recall 0.33 prec 0.33)
@@ -153,10 +153,10 @@
 ar   n=1 · recall 0.333 · prec 0.333 · cocok-persis 0
 hi   n=4 · recall 0.425 · prec 0.256 · cocok-persis 0
 ja   n=1 · recall 0.000 · prec 0.000 · cocok-persis 0
-ko   n=5 · recall 0.547 · prec 0.533 · cocok-persis 0
+ko   n=5 · recall 0.580 · prec 0.700 · cocok-persis 0
 ms   n=9 · recall 0.621 · prec 0.604 · cocok-persis 0
-th   n=24 · recall 0.408 · prec 0.332 · cocok-persis 0
+th   n=24 · recall 0.408 · prec 0.335 · cocok-persis 0
 tl   n=2 · recall 0.556 · prec 0.477 · cocok-persis 0
 vi   n=1 · recall 0.333 · prec 0.250 · cocok-persis 0
 zh   n=2 · recall 0.300 · prec 0.125 · cocok-persis 0
-TOTAL n=49 · recall 0.453 · prec 0.385 · cocok-persis 0
+TOTAL n=49 · recall 0.456 · prec 0.404 · cocok-persis 0

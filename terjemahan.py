@@ -28,7 +28,25 @@ SOV = {"ja", "ko", "tr", "hi"}      # sumber subjek-objek-verba -> Indonesia S-V
 VSO = {"ar", "tl"}                  # sumber verba-subjek-objek
 NEG = {"th": {"ไม่", "ไม่ใช่"}, "ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
 BUANG_STRUKTURAL = {"ja", "zh", "ko", "th"}   # partikel/klasifikasi tata bahasa
-PRONOMINA = {                              # fakta linguistik: penstabil POS konteks
+PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
+    "th": {"ผม": "saya", "ฉัน": "saya", "กู": "aku", "หนู": "saya", "ดิฉัน": "saya",
+           "เธอ": "kamu", "คุณ": "kamu", "พี่": "kakak", "น้อง": "adik",
+           "เขา": "dia", "เรา": "kita"},
+    "ja": {"私": "saya", "わたし": "saya", "僕": "saya", "俺": "aku",
+           "あなた": "kamu", "君": "kamu", "彼": "dia", "彼女": "dia",
+           "我々": "kita", "みんな": "semua orang"},
+    "zh": {"我": "saya", "你": "kamu", "您": "Anda", "他": "dia", "她": "dia",
+           "它": "dia", "我们": "kita", "你们": "kalian", "他们": "mereka",
+           "大家": "semua orang"},
+    "ko": {"나": "saya", "저": "saya", "너": "kamu", "당신": "kamu",
+           "그": "dia", "그녀": "dia", "우리": "kita", "저희": "kita",
+           "여러분": "semua orang"},
+    "hi": {"मैं": "saya", "तुम": "kamu", "आप": "Anda", "वह": "dia",
+           "हम": "kita", "वे": "mereka"},
+    "ar": {"أنا": "saya", "انا": "saya", "أنت": "kamu", "أنتَ": "kamu",
+           "هو": "dia", "هي": "dia", "نحن": "kita", "هم": "mereka"},
+}
+PRONOMINA = {                            # fakta linguistik: penstabil POS konteks
     "th": {"ผม", "ฉัน", "เธอ", "เขา", "เรา", "คุณ", "กู", "หนู", "ดิฉัน", "พี่", "น้อง"},
     "ja": {"私", "わたし", "僕", "俺", "あなた", "君", "彼", "彼女", "我々", "みんな"},
     "zh": {"我", "你", "您", "他", "她", "它", "我们", "你们", "他们", "大家"},
@@ -329,14 +347,21 @@ def terjemahkan(teks: str, kode: str) -> str:
             lem = lemmas[i] if i < len(lemmas) else None
             varian = ([lem] if lem else []) + (_varian_ko(k) if kode == "ko" else [k])
             varian = [v for v in dict.fromkeys(varian) if v]
+            g = gols[i]
+            if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
+                i += 1
+                continue            # penanda struktural (は/を/เล่ม/은/이): POS menang
+                                    # atas label nama (이=Lee, 은=Eun — homograf marga)
             if any(label.get(v) in JANGAN_TERJEMAH for v in varian):
                 kata.append(("lain", t))
                 i += 1
                 continue
-            g = gols[i]
-            if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
+            pro = next((PRONOMINA_ID[kode][v] for v in varian
+                        if v in PRONOMINA_ID.get(kode, {})), None)
+            if pro:                              # kelas tutup: padanan pronomina baku
+                kata.append(("kata ganti", pro))
                 i += 1
-                continue            # penanda struktural (は/を/เล่ม/的): buang, bukan diterjemahkan
+                continue
             if any(v in PRONOMINA.get(kode, ()) for v in varian):
                 g = "kata ganti"     # penstabil: pronomina selalu kata ganti di lirik
             if any(v in NEG.get(kode, ()) for v in varian):

@@ -60,7 +60,8 @@ Output mentah: `rom-a.log` · `rom-b.log` · `arti.md` · `cakupan-pos.md` · `s
 | v4 | 0,393 | 0,330 | frasa/kolokasi tutup-kelas |
 | v5 | 0,400 | 0,341 | prioritas kurasi bank |
 | +vi F2 +kupas ko | 0,414 | 0,349 | filter F2 (vi 80,0%) |
-| **+Kiwi morfologi ko** | **0,453** | **0,385** | kiwipiepy 0.25.1 (sudah terpasang) |
+| +Kiwi morfologi ko | 0,453 | 0,385 | kiwipiepy 0.25.1 (sudah terpasang) |
+| **+pronomina baku + POS>label** | **0,456** | **0,404** | 저->saya · 이/은 (marga Lee/Eun) vs partikel: POS menang |
 
 Contoh: '너는 사과를 좋아합니다' -> 'kamu suka apel' (recall 1,00) · ko 0,167->0,547.
 Deterministik (urutan prioritas POS tetap, bukan iterasi set). Gap sisa: th multi-sense
