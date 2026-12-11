@@ -48,7 +48,11 @@ for s in kalimat_sumber():
     bi.update(zip(w, w[1:]))
 # simpan yang berarti (buang bigram sekali muncul utk ukuran)
 uni_s = dict(uni.most_common(60000))
-bi_s = {"%s %s" % k: v for k, v in bi.items() if v >= 2}
+ambang = max(2, len(bi) // 300000)          # adaptif: korpus besar -> ambang ikut naik
+bi_s = {"%s %s" % k: v for k, v in bi.items() if v >= ambang}
+while len(bi_s) > 1500000:                   # batas ukuran model
+    ambang += 1
+    bi_s = {"%s %s" % k: v for k, v in bi.items() if v >= ambang}
 model = {"unigram": uni_s, "bigram": bi_s,
          "meta": {"sumber": "Tatoeba ind (CC BY 2.0 FR) + pasangan ber-ID 03",
                   "jumlah_unigram": len(uni), "jumlah_bigram": len(bi),

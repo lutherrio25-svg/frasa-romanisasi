@@ -97,6 +97,36 @@ def t_alat():
             raise AssertionError("%s exit %d: %s" % (cmd[0], r.returncode, r.stderr[-200:]))
 
 
+def t_kelancaran():
+    """Gate model bahasa: kalimat asli harus skor lebih tinggi dari kocokannya."""
+    import random, bz2
+    from terjemahan import skor_kelancaran
+    random.seed(7)
+    korpus = []
+    for f in os.listdir("kamus-terjemahan/korpus"):
+        if f.endswith(".bz2") and "ind" in f:
+            try:
+                for ln in bz2.open(os.path.join("kamus-terjemahan/korpus", f), "rt", encoding="utf-8"):
+                    sel = ln.rstrip().split(chr(9))
+                    if len(sel) >= 2: korpus.append(sel[-1])
+            except Exception:
+                pass
+    if len(korpus) < 100:
+        raise AssertionError("korpus terlalu kecil: %d" % len(korpus))
+    sampel = random.sample(korpus, 200)
+    benar = 0
+    n = 0
+    for s in sampel:
+        w = re.findall(r"[\w']+", s, flags=re.UNICODE)
+        if len(w) < 4: continue
+        n += 1
+        acak = w[:]; random.shuffle(acak)
+        if skor_kelancaran(w) > skor_kelancaran(acak): benar += 1
+    rasio = benar / max(n, 1)
+    if rasio < 0.65:
+        raise AssertionError("uji kocok %d/%d = %.0f%% < 65%%" % (benar, n, rasio * 100))
+
+
 def t_kredensial():
     pol = [r"sk-[A-Za-z0-9]{16,}", r"gho_[A-Za-z0-9]{20,}", r"AKIA[0-9A-Z]{16}"]
     for root, dirs, files in os.walk(KAMUS):
@@ -115,6 +145,7 @@ cek("terjemahan (ko/ms smoke)", t_terjemahan)
 cek("integritas bank (>=3.085.881 · batas 49.999 · rom/arti)", t_bank)
 cek("data wajib ada", t_data_wajib)
 cek("alat kelola (--dry/extract)", t_alat)
+cek("model kelancaran (uji kocok >=65%)", t_kelancaran)
 cek("kredensial nol", t_kredensial)
 print(("SEMUA HIJAU ✅" if not gagal else "GAGAL: %d" % len(gagal)))
 sys.exit(1 if gagal else 0)
