@@ -95,32 +95,32 @@
         mesin   : membeli 이 buku tidak geo .
         manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 0.60)
 [ko] sumber : 우리는 매년 올리브 오일을 산다.
-        mesin   : kita membeli maenyeon zaitun oil .
-        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.33 prec 0.40)
+        mesin   : kita membeli setiap tahun zaitun oil .
+        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.67 prec 0.67)
 [ar] sumber : أنا توم.
         mesin   : saya bawang putih
         manusia : Nama saya Tom.   (recall 0.33 prec 0.33)
 [hi] sumber : स्टोर कितने बजे बंद होता है?
-        mesin   : hai stor berapa baje tertutup hota
+        mesin   : adalah stor berapa baje tertutup terjadi
         manusia : Jam berapa toko itu tutup?   (recall 0.20 prec 0.17)
 [hi] sumber : मेरी आत्मा आकाश में है।
         mesin   : mariam jiwa langit dalam hai.
         manusia : Jiwaku di angkasa.   (recall 0.00 prec 0.00)
 [hi] sumber : तेरे कम्प्यूटर का पासवर्ड क्या है?
-        mesin   : tere hai kampyutar apa kata sandi apa
+        mesin   : tere adalah kampyutar apa kata sandi apa
         manusia : Apa kata sandi komputermu?   (recall 0.75 prec 0.43)
 [hi] sumber : तुम्हारे कम्प्यूटर का पासवर्ड क्या है?
-        mesin   : tumhare hai kampyutar apa kata sandi apa
+        mesin   : tumhare adalah kampyutar apa kata sandi apa
         manusia : Apa kata sandi komputermu?   (recall 0.75 prec 0.43)
 [vi] sumber : Ông từ đâu đến?
-        mesin   : kakek sejak mana datang
+        mesin   : kakek kata mana datang
         manusia : Kamu dari mana?   (recall 0.33 prec 0.25)
 [tl] sumber : Nasa kahon sa ilalim ng mesa ang aso.
-        mesin   : Nasa kotak di dalam ilalim rumah andi meja si anjing
-        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.56 prec 0.50)
+        mesin   : di kotak di dalam ilalim rumah andi meja si anjing
+        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.67 prec 0.60)
 [tl] sumber : Ang aso ay nasa kahon sa ilalim ng mesa.
-        mesin   : nasa si anjing ups kotak di dalam ilalim rumah andi meja
-        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.56 prec 0.45)
+        mesin   : di si anjing ups kotak di dalam ilalim rumah andi meja
+        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.67 prec 0.55)
 [ms] sumber : Gadis-gadis itu berpakaian baju tradisi Kadazan.
         mesin   : gadis gadis itu berpakaian baju tradisional Kadazan
         manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.57 prec 0.57)
@@ -440,8 +440,8 @@
         mesin   : karcis gratis
         manusia : Tiketnya gratis.   (recall 0.50 prec 0.50)
 [ja] sumber : りんごが好き。
-        mesin   : apel suki
-        manusia : Kamu suka apel.   (recall 0.33 prec 0.50)
+        mesin   : apel suka
+        manusia : Kamu suka apel.   (recall 0.67 prec 1.00)
 [ja] sumber : 果物は売らない。
         mesin   : jual buah
         manusia : Mereka tidak menjual buah.   (recall 0.25 prec 0.50)
@@ -599,8 +599,8 @@
         mesin   : punya hotel bekerja
         manusia : Aku bekerja di hotel.   (recall 0.50 prec 0.67)
 [ja] sumber : 何曜日生まれ？
-        mesin   : nan you hari umare
-        manusia : Kamu lahir hari apa?   (recall 0.25 prec 0.25)
+        mesin   : nan you hari lahir
+        manusia : Kamu lahir hari apa?   (recall 0.50 prec 0.50)
 [ja] sumber : それって、ロシア語？
         mesin   : itu rusia kata
         manusia : Itu bahasa Rusia?   (recall 0.67 prec 0.67)
@@ -617,8 +617,8 @@
         mesin   : buat perusahaan gaji paling tinggi orang paling sedikit pekerjaan
         manusia : Orang yang gajinya paling tinggi di perusahaan adalah yang kerjanya paling sedikit.   (recall 0.50 prec 0.67)
 [ja] sumber : トムはピザを買って家に帰った。
-        mesin   : kaeru tomu piza membeli rumah
-        manusia : Tom membeli piza lalu pulang ke rumah.   (recall 0.43 prec 0.60)
+        mesin   : kaeru tomu roti-pizza membeli rumah
+        manusia : Tom membeli piza lalu pulang ke rumah.   (recall 0.29 prec 0.33)
 [ja] sumber : あなたのシャツは汚い。
         mesin   : kamu baju kotor
         manusia : Kemejamu kotor.   (recall 0.50 prec 0.33)
@@ -731,11 +731,11 @@
         mesin   : saya zuo wan zuowan tidur le ba ge bage xiao shi xiaoshi 。
         manusia : Kemarin saya tidur delapan jam.   (recall 0.40 prec 0.17)
 [zh] sumber : 我好愛你。
-        mesin   : saya baik ai kamu 。
-        manusia : Aku cinta kamu.   (recall 0.33 prec 0.25)
+        mesin   : saya baik cinta kamu 。
+        manusia : Aku cinta kamu.   (recall 0.67 prec 0.50)
 [zh] sumber : 我好愛你！
-        mesin   : saya baik ai kamu !
-        manusia : Aku cinta kamu!   (recall 0.33 prec 0.25)
+        mesin   : saya baik cinta kamu !
+        manusia : Aku cinta kamu!   (recall 0.67 prec 0.50)
 [zh] sumber : 你好？
         mesin   : hai ?
         manusia : Halo?   (recall 0.00 prec 0.00)
@@ -752,23 +752,23 @@
         mesin   : men piao menpiao ya mian fei mianfei de 。
         manusia : Tiketnya gratis.   (recall 0.00 prec 0.00)
 [zh] sumber : 我沒有時間讀書。
-        mesin   : saya mei ada shi jian shijian du shu dushu 。
-        manusia : Aku tidak punya waktu untuk membaca buku.   (recall 0.00 prec 0.00)
+        mesin   : saya tidak ada shi jian shijian du shu dushu 。
+        manusia : Aku tidak punya waktu untuk membaca buku.   (recall 0.14 prec 0.11)
 [zh] sumber : 这封信明天会送达。
-        mesin   : ini feng xin fengxin ming tian mingtian hui song da songda 。
+        mesin   : ini feng xin fengxin ming tian mingtian bisa song da songda 。
         manusia : Surat itu akan sampai besok.   (recall 0.00 prec 0.00)
 [zh] sumber : 塔马杰克语是祖先的语言。
         mesin   : ta ma tama jie ke jieke yu shi yushi zu xian zuxian de yu yan yuyan 。
         manusia : Tamajeq adalah bahasa para leluhur.   (recall 0.00 prec 0.00)
 [zh] sumber : 表扬孩子很重要。
-        mesin   : biao yang biaoyang anak hen penting 。
+        mesin   : biao yang biaoyang anak sangat penting 。
         manusia : Memuji anak adalah hal yang penting.   (recall 0.50 prec 0.50)
 [zh] sumber : 月球上有兔子吗？
         mesin   : bulan shang ada tu zi tuzi ma ?
         manusia : Apakah di bulan ada kelinci?   (recall 0.40 prec 0.29)
 [zh] sumber : 我喜欢听术力口音乐。
-        mesin   : saya xi huan xihuan ting shu tingshu li kou likou yin yue yinyue 。
-        manusia : Aku suka mendengarkan musik Vocaloid.   (recall 0.00 prec 0.00)
+        mesin   : saya suka ting shu tingshu li kou likou yin yue yinyue 。
+        manusia : Aku suka mendengarkan musik Vocaloid.   (recall 0.20 prec 0.09)
 [zh] sumber : 我不會買這本書。
         mesin   : saya bu hui buhui mai zhe ben shu zhebenshu zhe benshu zheben shu 。
         manusia : Saya tidak akan membeli buku ini.   (recall 0.17 prec 0.08)
@@ -857,13 +857,13 @@
         mesin   : shao deng yi xia shaodengyixia shao dengyixia shaodeng yixia shaodengyi xia !
         manusia : Tunggu sebentar!   (recall 0.00 prec 0.00)
 [zh] sumber : 有时会和Tom一起做那个。
-        mesin   : you shi youshi hui dan Tom yi qi yiqi zuo itu 。
-        manusia : Kadang-kadang aku melakukan itu bersama Tom.   (recall 0.29 prec 0.18)
+        mesin   : you shi youshi bisa dan Tom yi qi yiqi melakukan itu 。
+        manusia : Kadang-kadang aku melakukan itu bersama Tom.   (recall 0.43 prec 0.27)
 [zh] sumber : 什么时候能买到（它）呢？
         mesin   : apa shi hou shihou neng mai dao ( dia ) ne ?
         manusia : Kapan bisa belinya?   (recall 0.00 prec 0.00)
 [zh] sumber : 他们在做什么呢？
-        mesin   : mereka dalam zuo apa ne ?
+        mesin   : mereka dalam melakukan apa ne ?
         manusia : Apa yang mereka lakukan?   (recall 0.50 prec 0.40)
 [zh] sumber : 寿司是日本料理。
         mesin   : shou si shousi ya ri ben liao li ribenliaoli ri benliaoli riben liaoli ribenliao li 。
@@ -881,7 +881,7 @@
         mesin   : saya jie de shu diu le diule 。
         manusia : Buku yang kupinjam hilang.   (recall 0.00 prec 0.00)
 [zh] sumber : 這碗湯的味道嚐起來很奇怪。
-        mesin   : zhe wan tang zhewantang zhe wantang zhewan tang de wei dao weidao chang qi lai hen qi guai qiguai 。
+        mesin   : zhe wan tang zhewantang zhe wantang zhewan tang de wei dao weidao chang qi lai sangat qi guai qiguai 。
         manusia : Sup ini rasanya aneh.   (recall 0.00 prec 0.00)
 [zh] sumber : 我要是知道，就會幫忙了。
         mesin   : saya yao shi yaoshi tahu , jiu hui bang mang bangmang le 。
@@ -893,10 +893,10 @@
         mesin   : dia guo qu guoqu zhu dalam he bian hebian 。
         manusia : Dia dulu tinggal di dekat sungai.   (recall 0.17 prec 0.11)
 [zh] sumber : 瑪莉問我們有沒有準備好。
-        mesin   : ma li wen maliwen ma liwen mali wen wo men women ada mei ada zhun bei zhunbei baik 。
+        mesin   : ma li wen maliwen ma liwen mali wen wo men women ada tidak ada zhun bei zhunbei baik 。
         manusia : Mary bertanya apakah kami sudah siap.   (recall 0.00 prec 0.00)
 [zh] sumber : 這碗湯嚐起來味道很奇怪。
-        mesin   : zhe wan zhewan tang chang qi lai wei dao weidao hen qi guai qiguai 。
+        mesin   : zhe wan zhewan tang chang qi lai wei dao weidao sangat qi guai qiguai 。
         manusia : Sup ini rasanya aneh.   (recall 0.00 prec 0.00)
 [zh] sumber : 天變黑了。
         mesin   : tian bian tianbian hitam le 。
@@ -917,7 +917,7 @@
         mesin   : kamu yao makan shen me shenme ?
         manusia : Kamu mau makan apa?   (recall 0.50 prec 0.33)
 [zh] sumber : 纸制品很容易着火。
-        mesin   : zhi zhi pin zhizhipin zhi zhipin zhizhi pin hen rong yi rongyi zhao huo zhaohuo 。
+        mesin   : zhi zhi pin zhizhipin zhi zhipin zhizhi pin sangat rong yi rongyi zhao huo zhaohuo 。
         manusia : Barang yang terbuat dari kertas mudah terbakar.   (recall 0.00 prec 0.00)
 [zh] sumber : 我养了一只小宠物。
         mesin   : wo yang woyang le yi zhi yizhi kecil chong wu chongwu 。
@@ -1031,8 +1031,8 @@
         mesin   : membeli 이 buku tidak geo .
         manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 0.60)
 [ko] sumber : 우리는 매년 올리브 오일을 산다.
-        mesin   : kita membeli maenyeon zaitun oil .
-        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.33 prec 0.40)
+        mesin   : kita membeli setiap tahun zaitun oil .
+        manusia : Kami membeli minyak zaitun setiap tahun.   (recall 0.67 prec 0.67)
 [ko] sumber : 이 요리 맛있네요.
         mesin   : 이 masakan enak .
         manusia : Masakan ini enak.   (recall 0.67 prec 0.67)
@@ -1040,13 +1040,13 @@
         mesin   : kopi terlalu jinha .
         manusia : Kopi ini terlalu kuat.   (recall 0.50 prec 0.67)
 [ko] sumber : 에스페란토의 날은 1887년 7월 26일 에스페란토에 관한 첫 번째 책이 출판된 것을 기념하여 매년 전 세계에서 기념됩니다.
-        mesin   : gwanha eseuperanto hari 1887 tahun 7 bulan 26 kerjaan eseuperanto cheot angka jjae buku penerbitan doe benda ginyeom ha maenyeon 전 dunia ginyeom doe .
-        manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.21 prec 0.19)
+        mesin   : gwanha eseuperanto hari 1887 tahun 7 bulan 26 kerjaan eseuperanto cheot angka jjae buku penerbitan doe benda ginyeom ha setiap tahun 전 dunia ginyeom doe .
+        manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.26 prec 0.23)
 [ko] sumber : 이 집은 말레이시아와 인도네시아 국경 근처에 있습니다.
-        mesin   : punya 이 rumah malaysia indonesia perbatasan lingkungan .
+        mesin   : punya 이 rumah malaysia Indonesia perbatasan lingkungan .
         manusia : Rumah ini berada dekat perbatasan Malaysia–Indonesia.   (recall 0.57 prec 0.57)
 [ko] sumber : 거실은 인도네시아에 있고, 부엌은 말레이시아에 있습니다.
-        mesin   : punya ruang keluarga indonesia , dapur malaysia punya .
+        mesin   : punya ruang keluarga Indonesia , dapur malaysia punya .
         manusia : Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia.   (recall 0.40 prec 0.57)
 [ko] sumber : 네, 괜찮아요.
         mesin   : empat , oke .
@@ -1058,14 +1058,14 @@
         mesin   : ambil angka bukan .
         manusia : Saya tidak tahan.   (recall 0.00 prec 0.00)
 [ko] sumber : 어머! 그 사람에게 무슨 일이 있었어요? 절뚝거리며 걷고 있어요.
-        mesin   : eomeo ! dia jeolttukgeori manusia museun kerjaan punya ? jalan punya .
-        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.00 prec 0.00)
+        mesin   : eomeo ! dia jeolttukgeori manusia apa kerjaan punya ? jalan punya .
+        manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.11 prec 0.11)
 [ko] sumber : 그 사람이 하는 말을 통역해 주세요.
         mesin   : dia buat manusia kata interpretasi ha beri .
         manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.12 prec 0.14)
 [ko] sumber : 그 말은 무슨 뜻이에요?
-        mesin   : dia kata museun arti ?
-        manusia : Apa maksudmu berkata begitu?   (recall 0.00 prec 0.00)
+        mesin   : dia kata apa arti ?
+        manusia : Apa maksudmu berkata begitu?   (recall 0.25 prec 0.25)
 [ko] sumber : 그 아이는 카다잔어를 정말 잘해요.
         mesin   : dia buat anak kadajaneo benar-benar sumur .
         manusia : Anak itu lancar ngomong bahasa Kadazan.   (recall 0.17 prec 0.14)
@@ -1076,11 +1076,11 @@
         mesin   : dia belajar anak kata dengan cepat mulai ha .
         manusia : Anak itu cepat bisa ngomong.   (recall 0.40 prec 0.25)
 [ko] sumber : 그는 방금 떠났다.
-        mesin   : dia mengabaikan banggeum .
-        manusia : Dia barusan pergi.   (recall 0.33 prec 0.33)
+        mesin   : dia mengabaikan baru saja .
+        manusia : Dia barusan pergi.   (recall 0.33 prec 0.25)
 [ko] sumber : 그 사람 방금 갔어.
-        mesin   : dia pergi manusia banggeum .
-        manusia : Dia barusan pergi.   (recall 0.67 prec 0.50)
+        mesin   : dia pergi manusia baru saja .
+        manusia : Dia barusan pergi.   (recall 0.67 prec 0.40)
 [ko] sumber : 그는 일이 일정하지 않아서 자주 이사를 다닌다.
         mesin   : dia dani kerjaan jadwal ha an sering relokasi .
         manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.20 prec 0.25)
@@ -1100,10 +1100,10 @@
         mesin   : ronaldeu masih mihon .
         manusia : Ronald masih jomblo.   (recall 0.33 prec 0.33)
 [ko] sumber : 부종이 있으면 반드시 치료를 받아야 한다.
-        mesin   : punya bujong bandeusi penanganan bat buat .
+        mesin   : punya bujong pasti penanganan bat buat .
         manusia : Kalau seseorang bengkak karena cairan, harus segera berobat.   (recall 0.00 prec 0.00)
 [ko] sumber : 우리가 정직하다면 분명히 많은 친구를 가질 것이다.
-        mesin   : kita punya jeongjik ha bunmyeonghi man teman benda .
+        mesin   : kita punya jeongjik ha jelas man teman benda .
         manusia : Kalau kita jujur, pasti punya banyak teman.   (recall 0.43 prec 0.38)
 [ko] sumber : 그들은 결혼식 날짜를 정하고 있다.
         mesin   : dia petik bidang pernikahan tanggal punya .
@@ -1169,8 +1169,8 @@
         mesin   : 1 bulan , 2 bulan , 3 bulan , 4 bulan , 5 bulan , 6 bulan , 7 bulan , 8 bulan , 9 bulan , 10 bulan , 11 bulan , 12 bulan .
         manusia : Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember.   (recall 0.00 prec 0.00)
 [ko] sumber : 오늘 무슨 요일이에요?
-        mesin   : hari ini museun yoil ?
-        manusia : Hari ini hari apa?   (recall 0.50 prec 0.50)
+        mesin   : hari ini apa yoil ?
+        manusia : Hari ini hari apa?   (recall 0.75 prec 0.75)
 [ko] sumber : 미안합니다.
         mesin   : maaf ha .
         manusia : Saya minta maaf.   (recall 0.33 prec 0.50)
@@ -1220,8 +1220,8 @@
         mesin   : jadi saya masih 지 geo .
         manusia : Itulah kenapa aku terus kalah.   (recall 0.00 prec 0.00)
 [ko] sumber : 이 물고기는 무슨 색이에요?
-        mesin   : 이 ikan museun warna ?
-        manusia : Ikan ini warnanya apa?   (recall 0.25 prec 0.25)
+        mesin   : 이 ikan apa warna ?
+        manusia : Ikan ini warnanya apa?   (recall 0.50 prec 0.50)
 [ko] sumber : 토성은 태양계에서 두 번째로 큰 행성이에요.
         mesin   : saturnus matahari dunia dua angka jjae besar planet .
         manusia : Saturnus adalah planet terbesar kedua di tata surya.   (recall 0.25 prec 0.25)
@@ -1382,11 +1382,11 @@
         mesin   : saya sendiri el dny'
         manusia : Akulah raja dunia.   (recall 0.00 prec 0.00)
 [ar] sumber : أريد أن أشتري تفاحًا.
-        mesin   : 'ryd bahwa 'shtry tf'h'
-        manusia : Aku ingin membeli apel.   (recall 0.00 prec 0.00)
+        mesin   : ingin bahwa 'shtry tf'h'
+        manusia : Aku ingin membeli apel.   (recall 0.25 prec 0.20)
 [ar] sumber : يُحتفل بـ "يوم الإسبرانتو" سنوياً في جميع أنحاء العالم إحياءً لذكرى صدور أول كتاب عن لغة الإسبرانتو في 26 يوليو 1887.
-        mesin   : yuhtfl dengan hari el 'sbr'ntw snwy' di dalam segenap 'nh' el ''lm animasi ldhkr sdwr pertama buku mengenai bahasa el 'sbr'ntw di dalam 26 juli 1887
-        manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.32 prec 0.23)
+        mesin   : yuhtfl dengan hari el 'sbr'ntw snwy' di dalam segenap 'nh' dunia animasi ldhkr sdwr pertama buku mengenai bahasa el 'sbr'ntw di dalam 26 juli 1887
+        manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.37 prec 0.28)
 [ar] sumber : أنا في أوهايو.
         mesin   : saya di dalam 'wh'yw
         manusia : Aku di Ohio.   (recall 0.33 prec 0.20)
@@ -1436,11 +1436,11 @@
         mesin   : hijau mengapa el nb't't lwnh'
         manusia : Mengapa tumbuhan berwarna hijau?   (recall 0.50 prec 0.29)
 [ar] sumber : أعمل كأمينة صندوق في سوبر ماركت.
-        mesin   : ''ml k'myn kotak di dalam swbr m'rkt
-        manusia : Aku bekerja sebagai kasir di supermarket.   (recall 0.17 prec 0.11)
+        mesin   : bekerja k'myn kotak di dalam swbr m'rkt
+        manusia : Aku bekerja sebagai kasir di supermarket.   (recall 0.33 prec 0.22)
 [ar] sumber : أعمل كأمين صندوق في سوبر ماركت.
-        mesin   : ''ml k'myn kotak di dalam swbr m'rkt
-        manusia : Aku bekerja sebagai kasir di supermarket.   (recall 0.17 prec 0.11)
+        mesin   : bekerja k'myn kotak di dalam swbr m'rkt
+        manusia : Aku bekerja sebagai kasir di supermarket.   (recall 0.33 prec 0.22)
 [ar] sumber : لا أحبّ الرمل.
         mesin   : cinta tidak el rml
         manusia : Aku tidak suka pasir.   (recall 0.25 prec 0.25)
@@ -1454,10 +1454,10 @@
         mesin   : nama bawang putih
         manusia : Tom adalah sebuah nama.   (recall 0.25 prec 0.33)
 [ar] sumber : لم يكن الإمتحان صعباً.
-        mesin   : mengapa ykn el 'mth'n s'b'
+        mesin   : mengapa menjadi el 'mth'n s'b'
         manusia : Ujiannya tidak sulit.   (recall 0.00 prec 0.00)
 [ar] sumber : الإمتحان لم يكن صعباً.
-        mesin   : mengapa el 'mth'n ykn s'b'
+        mesin   : mengapa el 'mth'n menjadi s'b'
         manusia : Ujiannya tidak sulit.   (recall 0.00 prec 0.00)
 [ar] sumber : هم رُحَّلٌ.
         mesin   : mereka pindah
@@ -1484,7 +1484,7 @@
         mesin   : saya ''rf tidak ini el bnt
         manusia : Aku tidak kenal anak perempuan ini.   (recall 0.33 prec 0.33)
 [ar] sumber : تدرس إبنتي في الخارج.
-        mesin   : tdrs 'bnty di dalam el kh'rj
+        mesin   : belajar 'bnty di dalam el kh'rj
         manusia : Anakku kuliah di luar negeri.   (recall 0.20 prec 0.14)
 [ar] sumber : من هو توم؟
         mesin   : siapa dia bawang putih
@@ -1505,7 +1505,7 @@
         mesin   : dia jmyl wdhky
         manusia : Dia cantik dan pintar.   (recall 0.25 prec 0.33)
 [ar] sumber : ليست حاملاً.
-        mesin   : lyst h'ml'
+        mesin   : bukan h'ml'
         manusia : Dia tidak hamil.   (recall 0.00 prec 0.00)
 [ar] sumber : سامح وانس.
         mesin   : memaafkan وانس
@@ -1523,14 +1523,14 @@
         mesin   : matahari siapa tshrq syam
         manusia : Matahari terbit dari timur.   (recall 0.25 prec 0.25)
 [ar] sumber : لنكن واضحين، تلك كانت فكرةُ توم، ليست فكرتي.
-        mesin   : لنكن w'dhyn itu k'nt pikir bawang putih lyst fkrty
-        manusia : Asal semua tahu, itu ide Tom bukan aku.   (recall 0.12 prec 0.09)
+        mesin   : لنكن w'dhyn itu k'nt pikir bawang putih bukan fkrty
+        manusia : Asal semua tahu, itu ide Tom bukan aku.   (recall 0.25 prec 0.18)
 [ar] sumber : أريد أن أذهب إلى المستشفى.
-        mesin   : 'ryd bahwa 'dhhb menjadi el mstshf
-        manusia : Aku ingin pergi ke rumah sakit.   (recall 0.00 prec 0.00)
+        mesin   : ingin bahwa 'dhhb menjadi el mstshf
+        manusia : Aku ingin pergi ke rumah sakit.   (recall 0.17 prec 0.17)
 [ar] sumber : أريد أن أذهب إلى السوق.
-        mesin   : 'ryd bahwa 'dhhb menjadi el swq
-        manusia : Aku ingin pergi ke pasar.   (recall 0.00 prec 0.00)
+        mesin   : ingin bahwa 'dhhb menjadi el swq
+        manusia : Aku ingin pergi ke pasar.   (recall 0.20 prec 0.17)
 [ar] sumber : أعتقد أنه خائف مني.
         mesin   : ''tqd 'nh takut sperma
         manusia : Aku rasa dia takut denganku.   (recall 0.20 prec 0.25)
@@ -1538,8 +1538,8 @@
         mesin   : tidak atas t'kyd' siapa benda el mwt
         manusia : Tidak ada yang lebih pasti daripada kematian.   (recall 0.14 prec 0.12)
 [ar] sumber : لماذا تتعلم اللغة البولندية؟
-        mesin   : tt'lm mengapa el lgh el bwlndy
-        manusia : Kenapa kamu belajar bahasa Polandia?   (recall 0.00 prec 0.00)
+        mesin   : belajar mengapa el lgh el bwlndy
+        manusia : Kenapa kamu belajar bahasa Polandia?   (recall 0.20 prec 0.17)
 [ar] sumber : لماذا تتعلمين اللغة التركية؟
         mesin   : tt'lmyn mengapa el lgh turki
         manusia : Kenapa kamu belajar bahasa Turki?   (recall 0.20 prec 0.17)
@@ -1547,11 +1547,11 @@
         mesin   : tdrsyn mengapa el lgh turki
         manusia : Kenapa kamu belajar bahasa Turki?   (recall 0.20 prec 0.20)
 [ar] sumber : لماذا تدرس اللغة التركية؟
-        mesin   : tdrs mengapa el lgh turki
-        manusia : Kenapa kamu belajar bahasa Turki?   (recall 0.20 prec 0.20)
+        mesin   : belajar mengapa el lgh turki
+        manusia : Kenapa kamu belajar bahasa Turki?   (recall 0.40 prec 0.40)
 [ar] sumber : لماذا تتعلم اللغة التركية؟
-        mesin   : tt'lm mengapa el lgh turki
-        manusia : Kenapa kamu belajar bahasa Turki?   (recall 0.20 prec 0.17)
+        mesin   : belajar mengapa el lgh turki
+        manusia : Kenapa kamu belajar bahasa Turki?   (recall 0.40 prec 0.40)
 [ar] sumber : لماذا تتعلمين اللغة العربية؟
         mesin   : tt'lmyn mengapa el lgh bahasa arab
         manusia : Mengapa kamu mempelajari bahasa Arab?   (recall 0.60 prec 0.43)
@@ -1559,13 +1559,13 @@
         mesin   : tdrsyn mengapa el lgh bahasa arab
         manusia : Mengapa kamu mempelajari bahasa Arab?   (recall 0.60 prec 0.50)
 [ar] sumber : لماذا تتعلم اللغة العربية؟
-        mesin   : tt'lm mengapa el lgh bahasa arab
-        manusia : Mengapa kamu mempelajari bahasa Arab?   (recall 0.60 prec 0.43)
+        mesin   : belajar mengapa el lgh bahasa arab
+        manusia : Mengapa kamu mempelajari bahasa Arab?   (recall 0.60 prec 0.50)
 [ar] sumber : لماذا تدرس اللغة العربية؟
-        mesin   : tdrs mengapa el lgh bahasa arab
+        mesin   : belajar mengapa el lgh bahasa arab
         manusia : Mengapa kamu mempelajari bahasa Arab?   (recall 0.60 prec 0.50)
 [ar] sumber : ليست الصحراء أرضا ميتة.
-        mesin   : lyst el shr' 'rd' myt
+        mesin   : bukan el shr' 'rd' myt
         manusia : Gurun bukanlah tanah yang mati.   (recall 0.00 prec 0.00)
 [ar] sumber : أنا لا آكل اللحم. أنا نباتية.
         mesin   : saya 'akl tidak el lhm saya nb'ty
@@ -1619,22 +1619,22 @@
         mesin   : saya lst reserse
         manusia : Aku bukan mata-mata.   (recall 0.00 prec 0.00)
 [hi] sumber : स्टोर कितने बजे बंद होता है?
-        mesin   : hai stor berapa baje tertutup hota
+        mesin   : adalah stor berapa baje tertutup terjadi
         manusia : Jam berapa toko itu tutup?   (recall 0.20 prec 0.17)
 [hi] sumber : मेरी आत्मा आकाश में है।
         mesin   : mariam jiwa langit dalam hai.
         manusia : Jiwaku di angkasa.   (recall 0.00 prec 0.00)
 [hi] sumber : तुम्हारे कम्प्यूटर का पासवर्ड क्या है?
-        mesin   : tumhare hai kampyutar apa kata sandi apa
+        mesin   : tumhare adalah kampyutar apa kata sandi apa
         manusia : Apa kata sandi komputermu?   (recall 0.75 prec 0.43)
 [hi] sumber : अरे! उसे क्या हुआ? वह लंगड़ाकर चल रहा है।
-        mesin   : are use raha apa hua dia langr̤akar chal hai.
+        mesin   : are use sedang apa hua dia langr̤akar chal hai.
         manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.11 prec 0.10)
 [hi] sumber : वह जो कह रहा है उसका अनुवाद मुझे बताइए।
-        mesin   : dia hai yang kah raha uska penerjemahan saya bataie.
+        mesin   : dia adalah yang kah sedang uska penerjemahan saya bataie.
         manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.25 prec 0.22)
 [hi] sumber : ऐसा कहने से आपका क्या मतलब है?
-        mesin   : jadi kahne dengan -mu hai apa arti
+        mesin   : jadi kahne dengan -mu adalah apa arti
         manusia : Apa maksudmu berkata begitu?   (recall 0.25 prec 0.14)
 [hi] sumber : वह बच्चा जल्दी बोलने लगा।
         mesin   : dia bolane anak segera laga.
@@ -1643,10 +1643,10 @@
         mesin   : dia gaya sekarang sekarang hai.
         manusia : Dia barusan pergi.   (recall 0.33 prec 0.20)
 [hi] sumber : वह अक्सर एक जगह से दूसरी जगह जाता रहता है क्योंकि उसका काम स्थायी नहीं है।
-        mesin   : dia hai sering satu tempat dengan dusari tempat jaata rahta karena uska kerjaan permanen tidak hai.
+        mesin   : dia adalah sering satu tempat dengan dusari tempat jaata sering karena uska kerjaan permanen tidak hai.
         manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.40 prec 0.25)
 [hi] sumber : यह जूता टिकाऊ है क्योंकि यह असली चमड़े से बना है।
-        mesin   : ini bana sepatu tikau hai karena ini riil chamr̤e dengan hai.
+        mesin   : ini bana sepatu tikau adalah karena ini riil chamr̤e dengan hai.
         manusia : Sepatu ini tahan lama karena terbuat dari kulit asli.   (recall 0.33 prec 0.25)
 [hi] sumber : मेरे सामने उस चाकू को मत लहराओ।
         mesin   : tambang maju us chaaku ko tidak lahrao.
@@ -1670,7 +1670,7 @@
         mesin   : dia saya kamus hai.
         manusia : Itu kamusku.   (recall 0.00 prec 0.00)
 [hi] sumber : शहद मीठा होता है।
-        mesin   : hota madu manis hai.
+        mesin   : terjadi madu manis hai.
         manusia : Madu itu manis.   (recall 0.67 prec 0.50)
 [hi] sumber : आप आज़ाद हैं।
         mesin   : Anda bebas hain.
@@ -1682,7 +1682,7 @@
         mesin   : saya rahti बोस्टन dalam hun.
         manusia : Saya tinggal di Boston.   (recall 0.25 prec 0.14)
 [hi] sumber : मैं बोस्टन में रहता हूँ।
-        mesin   : saya rahta बोस्टन dalam hun.
+        mesin   : saya sering बोस्टन dalam hun.
         manusia : Saya tinggal di Boston.   (recall 0.25 prec 0.14)
 [hi] sumber : वे नहीं मरेंगे।
         mesin   : mereka tidak marenge.
@@ -1718,70 +1718,70 @@
         mesin   : usne sendiri mulut jhanka.
         manusia : Dia menutupi mulutnya.   (recall 0.00 prec 0.00)
 [hi] sumber : यह रहा कमरा ८३९।
-        mesin   : ini raha bilik ८३९।
+        mesin   : ini sedang bilik ८३९।
         manusia : Ini kamar nomor 839.   (recall 0.33 prec 0.33)
 [hi] sumber : यह है कमरा ८३९।
-        mesin   : ini hai bilik ८३९।
+        mesin   : ini adalah bilik ८३९।
         manusia : Ini kamar nomor 839.   (recall 0.33 prec 0.33)
 [hi] sumber : शायद आपकी बात सही है!
-        mesin   : barangkali aapaki hai kata tepat
+        mesin   : barangkali aapaki adalah kata tepat
         manusia : Mungkin kamu benar.   (recall 0.00 prec 0.00)
 [hi] sumber : शायद तुम्हारी बात सही है!
-        mesin   : barangkali tumhari hai kata tepat
+        mesin   : barangkali tumhari adalah kata tepat
         manusia : Mungkin kamu benar.   (recall 0.00 prec 0.00)
 [hi] sumber : शायद आप सही हैं!
-        mesin   : barangkali Anda hain tepat
+        mesin   : barangkali Anda adalah tepat
         manusia : Mungkin kamu benar.   (recall 0.00 prec 0.00)
 [hi] sumber : शायद तुम सही हो!
-        mesin   : barangkali kamu ho tepat
+        mesin   : barangkali kamu menjadi tepat
         manusia : Mungkin kamu benar.   (recall 0.33 prec 0.25)
 [hi] sumber : यह मेरी ज़मीन है।
         mesin   : ini mariam tanah hai.
         manusia : Ini tanahku.   (recall 0.50 prec 0.25)
 [hi] sumber : आइसक्रीम तो सबको पसंद है।
-        mesin   : es krim jadi sabko pasnd hai.
-        manusia : Semua orang suka es krim.   (recall 0.40 prec 0.33)
+        mesin   : es krim jadi sabko suka hai.
+        manusia : Semua orang suka es krim.   (recall 0.60 prec 0.50)
 [hi] sumber : आइसक्रीम तो सबको पसंद होता है।
-        mesin   : hota es krim jadi sabko pasnd hai.
-        manusia : Semua orang suka es krim.   (recall 0.40 prec 0.29)
+        mesin   : terjadi es krim jadi sabko suka hai.
+        manusia : Semua orang suka es krim.   (recall 0.60 prec 0.43)
 [hi] sumber : उसे शक होने लगा।
         mesin   : use hone keraguan laga.
         manusia : Dia jadi mencurigakan.   (recall 0.00 prec 0.00)
 [hi] sumber : घर कहाँ है?
-        mesin   : hai rumah di mana
+        mesin   : adalah rumah di mana
         manusia : Di mana rumahnya?   (recall 0.67 prec 0.50)
 [hi] sumber : यह एक होटल है।
         mesin   : ini satu hotel hai.
         manusia : Ini hotel.   (recall 1.00 prec 0.50)
 [hi] sumber : आप चाय चाहते हैं?
-        mesin   : Anda hain teh chaahate
+        mesin   : Anda adalah teh chaahate
         manusia : Anda mau teh?   (recall 0.67 prec 0.50)
 [hi] sumber : वह आदमी कौन है?
-        mesin   : dia hai orang siapa
+        mesin   : dia adalah orang siapa
         manusia : Siapa orang itu?   (recall 0.67 prec 0.50)
 [hi] sumber : माँ, बिल्ली कहाँ है?
-        mesin   : hai mama kucing di mana
+        mesin   : adalah mama kucing di mana
         manusia : Ibu, kucingnya di mana?   (recall 0.50 prec 0.40)
 [hi] sumber : टॉम ने आपको क्यों फ़ोन किया?
         mesin   : tôma ne aapako kiya mengapa telepon
         manusia : Mengapa Tom menelepon Anda?   (recall 0.25 prec 0.17)
 [hi] sumber : मैं यहाँ रहता हूं।
-        mesin   : saya rahta di sini hun.
+        mesin   : saya sering di sini hun.
         manusia : Saya tinggal di sini.   (recall 0.75 prec 0.60)
 [hi] sumber : बहुत धन्यवाद!
         mesin   : banyak terima kasih
         manusia : Terima kasih banyak!   (recall 1.00 prec 1.00)
 [hi] sumber : वह आदमी क्या कर रहा है?
-        mesin   : dia hai orang apa pajak raha
+        mesin   : dia adalah orang apa pajak sedang
         manusia : Apa yang orang itu lakukan?   (recall 0.40 prec 0.33)
 [hi] sumber : मेरे तीसरे पति ने मुझे यह ख़रीद दिया।
         mesin   : tambang belanja teesare suami ne saya ini diya.
         manusia : Suami ketigaku membelikanku ini.   (recall 0.50 prec 0.25)
 [hi] sumber : तुम अब क्या पढ़ रही हो?
-        mesin   : kamu ho sekarang apa par̤h rahi
+        mesin   : kamu menjadi sekarang apa par̤h rahi
         manusia : Apa yang sedang kamu baca sekarang?   (recall 0.50 prec 0.43)
 [hi] sumber : तुम अब क्या पढ़ रहे हो?
-        mesin   : kamu ho sekarang apa par̤h rahe
+        mesin   : kamu menjadi sekarang apa par̤h rahe
         manusia : Apa yang sedang kamu baca sekarang?   (recall 0.50 prec 0.43)
 [hi] sumber : हमारे क्लास में चालीस छात्र हैं।
         mesin   : hamare kelas dalam empat puluh murid hain.
@@ -1796,11 +1796,11 @@
         mesin   : saya chaahata tahu hun.
         manusia : Aku ingin tahu.   (recall 0.33 prec 0.25)
 [hi] sumber : क्या आप ठीक हैं?
-        mesin   : apa Anda hain tepat
+        mesin   : apa Anda adalah tepat
         manusia : Kamu tidak apa-apa?   (recall 0.25 prec 0.25)
 [hi] sumber : मुझे टमाटर के साथ रोटी बहुत पसंद है।
-        mesin   : saya tomat ka bersama roti banyak pasnd hai.
-        manusia : Aku suka roti dengan tomat.   (recall 0.40 prec 0.25)
+        mesin   : saya tomat ka bersama roti banyak suka hai.
+        manusia : Aku suka roti dengan tomat.   (recall 0.60 prec 0.38)
 [hi] sumber : वह पुर्तगाल से है।
         mesin   : dia portugal dengan hai.
         manusia : Dia dari Portugal.   (recall 0.67 prec 0.50)
@@ -1826,7 +1826,7 @@
         mesin   : ini gambar ka warna indah hain.
         manusia : Gambar ini warnanya bagus.   (recall 0.50 prec 0.33)
 [hi] sumber : बचो! ट्रक आ रहा है!
-        mesin   : hai bacho truk a raha
+        mesin   : adalah bacho truk a sedang
         manusia : Awas! Ada truk lewat!   (recall 0.25 prec 0.20)
 [hi] sumber : वे जीत गये।
         mesin   : mereka kemenangan gaye.
@@ -1835,10 +1835,10 @@
         mesin   : ini mimpi hai.
         manusia : Ini mimpi.   (recall 1.00 prec 0.67)
 [hi] sumber : चाभियाँ हैं?
-        mesin   : hain chaabhiyan
+        mesin   : adalah chaabhiyan
         manusia : Ada kunci?   (recall 0.00 prec 0.00)
 [hi] sumber : चाभी है?
-        mesin   : hai chaabhi
+        mesin   : adalah chaabhi
         manusia : Ada kunci?   (recall 0.00 prec 0.00)
 [hi] sumber : यदि ऐसे स्थान पर झपकी लोगे तो सर्दी लग जाएगी।
         mesin   : lag jika aise tempat kecuali jhapki loge jadi musim dingin jaegi.
@@ -1847,7 +1847,7 @@
         mesin   : sakte kutte manushyon dengan juga cepat melaju hain.
         manusia : Anjing berlari lebih cepat dari manusia.   (recall 0.17 prec 0.12)
 [hi] sumber : यह कोई खिलौना नहीं है!
-        mesin   : ini hai beberapa mainan tidak
+        mesin   : ini adalah beberapa mainan tidak
         manusia : Ini bukan mainan!   (recall 0.67 prec 0.40)
 [hi] sumber : दक्षिण कोरिया उत्तर कोरिया से कहीं अधिक सुंदर है।
         mesin   : kahin selatan korea utara korea dengan banyak cantik hai.
@@ -1862,35 +1862,35 @@
         mesin   : uski pinggang patli hai.
         manusia : Dia punya pinggul yang ramping.   (recall 0.00 prec 0.00)
 [hi] sumber : जीवन एक रहस्य है।
-        mesin   : hidup satu rahasia hai.
-        manusia : Hidup adalah sebuah misteri.   (recall 0.25 prec 0.25)
+        mesin   : kehidupan satu rahasia hai.
+        manusia : Hidup adalah sebuah misteri.   (recall 0.00 prec 0.00)
 [hi] sumber : वह सुन्दर है।
         mesin   : dia indah hai.
         manusia : Dia cantik.   (recall 0.50 prec 0.33)
 [hi] sumber : यह बहुत अच्छी जगह है.
-        mesin   : ini hai banyak bagus tempat
+        mesin   : ini adalah banyak bagus tempat
         manusia : Ini tempat yang sangat bagus.   (recall 0.60 prec 0.60)
 [hi] sumber : वे क्या कर रहे हैं?
-        mesin   : mereka hain apa pajak rahe
+        mesin   : mereka adalah apa pajak rahe
         manusia : Apa yang mereka lakukan?   (recall 0.50 prec 0.40)
 [hi] sumber : तुम्हारा जवाब सही है।
         mesin   : -mu tepat jawaban hai.
         manusia : Jawabanmu benar.   (recall 0.00 prec 0.00)
 [hi] sumber : मुझे पता है कि तुम अमीर हो।
-        mesin   : saya hai alamat bahwa kamu kaya ho.
+        mesin   : saya adalah alamat bahwa kamu kaya ho.
         manusia : Aku tahu kamu kaya.   (recall 0.50 prec 0.29)
 [hi] sumber : उसकी किताबें पढ़ रहा हूँ।
-        mesin   : uski raha kitabein par̤h hun.
-        manusia : Aku sedang membaca buku-bukunya.   (recall 0.00 prec 0.00)
+        mesin   : uski sedang kitabein par̤h hun.
+        manusia : Aku sedang membaca buku-bukunya.   (recall 0.20 prec 0.17)
 [hi] sumber : "रेशम फिरिरी" एक बहुत लोकप्रिय नेपाली गीत है।
         mesin   : sutra phiriri satu banyak populer nepali lagu hai.
         manusia : Lagu Nepali "Resham Firiri" adalah lagu yang sangat populer.   (recall 0.33 prec 0.38)
 [hi] sumber : मुझे जापानी ट्रेनें बहुत पसंद हैं।
-        mesin   : saya jepang trenein banyak pasnd hain.
-        manusia : Saya sangat suka kereta api Jepang.   (recall 0.33 prec 0.33)
+        mesin   : saya jepang trenein banyak suka hain.
+        manusia : Saya sangat suka kereta api Jepang.   (recall 0.50 prec 0.50)
 [hi] sumber : मुझे नेपाल पसंद है ।
-        mesin   : saya hai nepal pasnd titik
-        manusia : Saya suka Nepal.   (recall 0.67 prec 0.40)
+        mesin   : saya adalah nepal suka titik
+        manusia : Saya suka Nepal.   (recall 1.00 prec 0.60)
 [hi] sumber : मैं कॉफी पीना चाहती हूँ।
         mesin   : saya chaahati kôphi minum hun.
         manusia : Saya ingin minum kopi   (recall 0.50 prec 0.40)
@@ -1907,7 +1907,7 @@
         mesin   : main bachche tôma ka bersama tidak chahate.
         manusia : Anak-anak itu tidak ingin bermain dengan Tom.   (recall 0.12 prec 0.14)
 [hi] sumber : पूछ क्यों रहे हो?
-        mesin   : ho puchh mengapa rahe
+        mesin   : menjadi puchh mengapa rahe
         manusia : Mengapa kamu bertanya?   (recall 0.33 prec 0.25)
 [hi] sumber : संदर्भ पर निर्भर करता है।
         mesin   : karta rujukan kecuali nirbhr hai.
@@ -1916,26 +1916,26 @@
         mesin   : lalu jadi masalah hai.
         manusia : Kemudian ada masalah ...   (recall 0.33 prec 0.25)
 [hi] sumber : वो मुझे लात मार रहा है।
-        mesin   : itu raha saya lat mar hai.
+        mesin   : itu sedang saya lat mar hai.
         manusia : Dia menendangku!   (recall 0.00 prec 0.00)
 [tr] sumber : Dokunmayın bana.
-        mesin   : Dokunmayın bana
+        mesin   : Dokunmayın kepada saya
         manusia : Jangan sentuh aku!   (recall 0.00 prec 0.00)
 [tr] sumber : Bana dokunmayın.
-        mesin   : Bana dokunmayın
+        mesin   : kepada saya dokunmayın
         manusia : Jangan sentuh aku!   (recall 0.00 prec 0.00)
 [tr] sumber : Dokunma bana!
-        mesin   : Dokunma bana
+        mesin   : Dokunma kepada saya
         manusia : Jangan sentuh aku!   (recall 0.00 prec 0.00)
 [tr] sumber : Dokunma bana.
-        mesin   : Dokunma bana
+        mesin   : Dokunma kepada saya
         manusia : Jangan sentuh aku!   (recall 0.00 prec 0.00)
 [tr] sumber : Aşk paradan daha önemlidir.
         mesin   : cinta paradan atas önemlidir
         manusia : Cinta lebih penting daripada uang.   (recall 0.20 prec 0.25)
 [tr] sumber : Ben senin adını biliyorum.
-        mesin   : saya biliyorum kamu adını
-        manusia : Aku tahu namamu.   (recall 0.00 prec 0.00)
+        mesin   : saya tahu kamu adını
+        manusia : Aku tahu namamu.   (recall 0.33 prec 0.25)
 [tr] sumber : Arabam var.
         mesin   : ada Arabam
         manusia : Saya memliki sebuah mobil.   (recall 0.00 prec 0.00)
@@ -1949,10 +1949,10 @@
         mesin   : saya langkah Lily
         manusia : Nama saya Lily.   (recall 0.67 prec 0.67)
 [tr] sumber : Sence bu yeşil mi mavi mi?
-        mesin   : Sence ini hijau mi biru mi
-        manusia : Menurutmu ini hijau atau biru?   (recall 0.60 prec 0.50)
+        mesin   : Sence ini hijau ? (partikel tanya) biru ? (partikel tanya)
+        manusia : Menurutmu ini hijau atau biru?   (recall 0.60 prec 0.38)
 [tr] sumber : Kim söyledi bunu sana?
-        mesin   : siapa söyledi bunu sana
+        mesin   : siapa söyledi ini kepadamu
         manusia : Siapa yang memberitahukanmu itu?   (recall 0.25 prec 0.25)
 [tr] sumber : Tom iyi bir insan.
         mesin   : Tom baik satu manusia
@@ -1976,29 +1976,29 @@
         mesin   : sedikit lapar değilim sebelum siang yemeği yedim
         manusia : Saya tidak lapar. Saya baru saja makan siang.   (recall 0.25 prec 0.29)
 [tr] sumber : Kocan ölmedi; hâlâ yaşıyor.
-        mesin   : Kocan ölmedi masih yaşıyor
-        manusia : Suamimu belum mati, dia masih hidup.   (recall 0.17 prec 0.25)
+        mesin   : Kocan ölmedi masih hidup
+        manusia : Suamimu belum mati, dia masih hidup.   (recall 0.33 prec 0.50)
 [tr] sumber : Sana nasıl yardımcı olabilirim?
-        mesin   : Sana bagaimana pembantu olabilirim
+        mesin   : kepadamu bagaimana pembantu olabilirim
         manusia : Ada yang bisa saya bantu?   (recall 0.00 prec 0.00)
 [tr] sumber : Sınıfımda yirmi beş öğrenci var.
         mesin   : ada Sınıfımda dua puluh lima murid
         manusia : Di kelasku ada dua puluh lima orang murid.   (recall 0.62 prec 0.83)
 [tr] sumber : Kahvaltını yaptın mi şimdiden?
-        mesin   : Kahvaltını yaptın mi şimdiden
+        mesin   : Kahvaltını yaptın ? (partikel tanya) şimdiden
         manusia : Kamu sudah sarapan?   (recall 0.00 prec 0.00)
 [tr] sumber : Bu kitabı kendi paramla aldım.
         mesin   : ini kitabı sendiri paramla aldım
         manusia : Aku membeli buku ini dengan uangku sendiri.   (recall 0.29 prec 0.40)
 [tr] sumber : Yeni müdür güvenilebilir, değil mi?
-        mesin   : baru kepala sekolah güvenilebilir tidak mi
-        manusia : Direktur yang baru bisa kita andalkan bukan?   (recall 0.14 prec 0.17)
+        mesin   : baru kepala sekolah güvenilebilir tidak ? (partikel tanya)
+        manusia : Direktur yang baru bisa kita andalkan bukan?   (recall 0.14 prec 0.14)
 [tr] sumber : Sizinle buluşmak istemiyorum.
-        mesin   : bertemu Sizinle istemiyorum
-        manusia : Aku tidak mau melihat kalian.   (recall 0.00 prec 0.00)
+        mesin   : bertemu Sizinle tidak ingin
+        manusia : Aku tidak mau melihat kalian.   (recall 0.20 prec 0.25)
 [tr] sumber : Sizi görmek istemiyorum.
-        mesin   : kalian lihat istemiyorum
-        manusia : Aku tidak mau melihat kalian.   (recall 0.20 prec 0.33)
+        mesin   : kalian lihat tidak ingin
+        manusia : Aku tidak mau melihat kalian.   (recall 0.40 prec 0.50)
 [tr] sumber : Ölü balık suyun yüzeyine yükseldi.
         mesin   : mati ikan suyun yüzeyine yükseldi
         manusia : Ikan yang mati mengapung ke permukaan air.   (recall 0.29 prec 0.40)
@@ -2009,11 +2009,11 @@
         mesin   : kamu berapa leher
         manusia : Seberapa tinggi kamu?   (recall 0.33 prec 0.33)
 [tr] sumber : Su olan yerde hayat vardır.
-        mesin   : olan air yerde hidup vardır
-        manusia : Di mana ada air, di situ ada hidup.   (recall 0.25 prec 0.40)
+        mesin   : olan air yerde kehidupan vardır
+        manusia : Di mana ada air, di situ ada hidup.   (recall 0.12 prec 0.20)
 [tr] sumber : Su varsa, hayat var.
-        mesin   : ada air varsa hidup
-        manusia : Di mana ada air, di situ ada hidup.   (recall 0.38 prec 0.75)
+        mesin   : ada air varsa kehidupan
+        manusia : Di mana ada air, di situ ada hidup.   (recall 0.25 prec 0.50)
 [tr] sumber : Buradasınız.
         mesin   : Buradasınız
         manusia : Kamu di sini.   (recall 0.00 prec 0.00)
@@ -2030,8 +2030,8 @@
         mesin   : kemarin okula satu-satunya saya geldim
         manusia : Kemarin hanya aku yang datang ke sekolah.   (recall 0.14 prec 0.17)
 [tr] sumber : Esperanto Günü, Esperanto üzerine yazılan ilk kitabın 26 Temmuz 1887'de yayımlanmasının yıl dönümünü kutlamak amacıyla her yıl dünya genelinde kutlanmaktadır.
-        mesin   : tahun Esperanto Günü Esperanto üzerine yazılan pertama kitabın 26 juli 1887 juga yayımlanmasının dönümünü merayakan amacıyla setiap tahun bumi genelinde kutlanmaktadır
-        manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.32 prec 0.32)
+        mesin   : tahun Esperanto Günü Esperanto üzerine yazılan pertama kitabın 26 juli 1887 juga yayımlanmasının dönümünü merayakan amacıyla setiap tahun dunia genelinde kutlanmaktadır
+        manusia : Hari Esperanto dirayakan setiap tahun di seluruh dunia untuk memperingati terbitnya buku pertama tentang bahasa Esperanto pada tanggal 26 Juli 1887.   (recall 0.37 prec 0.37)
 [tr] sumber : Bugün gelemem, çok meşgulüm.
         mesin   : hari ini gelemem banyak saya sibuk
         manusia : Hari ini aku tidak bisa datang, aku sangat sibuk.   (recall 0.33 prec 0.50)
@@ -2045,11 +2045,11 @@
         mesin   : hari ini 9 juli
         manusia : Hari ini tanggal 9 Juli.   (recall 0.75 prec 1.00)
 [tr] sumber : Ocak ayında doğdum.
-        mesin   : kompor ayında doğdum
-        manusia : Aku lahir pada bulan Januari.   (recall 0.00 prec 0.00)
+        mesin   : kompor ayında lahir
+        manusia : Aku lahir pada bulan Januari.   (recall 0.20 prec 0.33)
 [tr] sumber : Ocakta doğdum.
-        mesin   : Ocakta doğdum
-        manusia : Aku lahir pada bulan Januari.   (recall 0.00 prec 0.00)
+        mesin   : Ocakta lahir
+        manusia : Aku lahir pada bulan Januari.   (recall 0.20 prec 0.50)
 [tr] sumber : Yeni bir dil öğreniyorum.
         mesin   : baru satu lidah öğreniyorum
         manusia : Aku sedang belajar bahasa baru.   (recall 0.20 prec 0.25)
@@ -2129,8 +2129,8 @@
         mesin   : istiyorum İstirahat buat
         manusia : Aku ingin beristirahat.   (recall 0.00 prec 0.00)
 [tr] sumber : Tom bir fantezi dünyasında yaşıyor.
-        mesin   : Tom satu fantasi dünyasında yaşıyor
-        manusia : Tom hidup di dunia fantasi.   (recall 0.40 prec 0.40)
+        mesin   : Tom satu fantasi dünyasında hidup
+        manusia : Tom hidup di dunia fantasi.   (recall 0.60 prec 0.60)
 [tr] sumber : Bisikletin yok mu?
         mesin   : Bisikletin tidak buat
         manusia : Apakah kamu punya sepeda?   (recall 0.00 prec 0.00)
@@ -2159,8 +2159,8 @@
         mesin   : itu kamu odan
         manusia : Itu kamarmu.   (recall 0.50 prec 0.33)
 [tr] sumber : Bunu iç.
-        mesin   : Bunu dalam
-        manusia : Minum ini.   (recall 0.00 prec 0.00)
+        mesin   : ini dalam
+        manusia : Minum ini.   (recall 0.50 prec 0.50)
 [tr] sumber : Balık var.
         mesin   : ada ikan
         manusia : Ada ikan.   (recall 1.00 prec 1.00)
@@ -2198,14 +2198,14 @@
         mesin   : Işık söndürüldü
         manusia : Lampunya dimatikan.   (recall 0.00 prec 0.00)
 [tr] sumber : Bana bir bardak su lazım.
-        mesin   : Bana satu gelas air perlu
-        manusia : Aku butuh segelas air.   (recall 0.25 prec 0.20)
+        mesin   : kepada saya satu gelas air perlu
+        manusia : Aku butuh segelas air.   (recall 0.25 prec 0.17)
 [tr] sumber : Bana şeker lazım.
-        mesin   : Bana gula perlu
-        manusia : Aku butuh gula.   (recall 0.33 prec 0.33)
+        mesin   : kepada saya gula perlu
+        manusia : Aku butuh gula.   (recall 0.33 prec 0.25)
 [tr] sumber : Şeker bana lazım.
-        mesin   : gula bana perlu
-        manusia : Aku butuh gula.   (recall 0.33 prec 0.33)
+        mesin   : gula kepada saya perlu
+        manusia : Aku butuh gula.   (recall 0.33 prec 0.25)
 [tr] sumber : İsveççe konuşuyorum.
         mesin   : konuşuyorum bahasa swedia
         manusia : Aku berbicara bahasa Swedia.   (recall 0.50 prec 0.67)
@@ -2219,7 +2219,7 @@
         mesin   : ada Neye ihtiyacınız
         manusia : Kamu butuh apa?   (recall 0.00 prec 0.00)
 [vi] sumber : Ông từ đâu đến?
-        mesin   : kakek sejak mana datang
+        mesin   : kakek kata mana datang
         manusia : Kamu dari mana?   (recall 0.33 prec 0.25)
 [vi] sumber : Tôi là Lily.
         mesin   : saya setrika Lily
@@ -2231,14 +2231,14 @@
         mesin   : Tấm gambar ini berbicara naik kaus kaki menyeluruh
         manusia : Gambar ini menjelaskan semuanya.   (recall 0.50 prec 0.25)
 [vi] sumber : Trong vòng ba ngày, tôi đọc hết tiểu thuyết này từ đầu đến cuối.
-        mesin   : bening babak bapa hari saya baca tamat kencing teori ini sejak kepala datang cuối
-        manusia : Dalam waktu tiga hari, Saya membaca novel dari awal sampai akhir.   (recall 0.18 prec 0.14)
+        mesin   : bening babak bapa hari saya baca tamat kencing teori ini kata kepala datang akhir
+        manusia : Dalam waktu tiga hari, Saya membaca novel dari awal sampai akhir.   (recall 0.27 prec 0.21)
 [vi] sumber : Tom không bao giờ đến đây lần nào nữa.
-        mesin   : Tom tidak tas jam datang sini waktu yang mana nữa
-        manusia : Tom tidak pernah datang kesini lagi   (recall 0.50 prec 0.30)
+        mesin   : Tom tidak tas jam datang sini waktu yang mana lagi
+        manusia : Tom tidak pernah datang kesini lagi   (recall 0.67 prec 0.40)
 [vi] sumber : Tom không còn đến đây nữa.
-        mesin   : Tom tidak masih datang sini nữa
-        manusia : Tom tidak pernah datang kesini lagi   (recall 0.50 prec 0.50)
+        mesin   : Tom tidak masih datang sini lagi
+        manusia : Tom tidak pernah datang kesini lagi   (recall 0.67 prec 0.67)
 [vi] sumber : Đây là địa ngục à?
         mesin   : sini setrika địa ngục à
         manusia : Ini neraka?   (recall 0.00 prec 0.00)
@@ -2270,16 +2270,16 @@
         mesin   : maju đời ini ada bapa baik orang orang tahu menghitung dan orang tidak tahu menghitung
         manusia : Ada tiga jenis orang di dunia ini: yang bisa menghitung dan yang tidak.   (recall 0.46 prec 0.40)
 [vi] sumber : Chúng ta học được từ kinh nghiệm rằng đàn ông không bao giờ rút kinh nghiệm cả.
-        mesin   : Chúng saya belajar dapat sejak kinh nol bahwa kawanan kakek tidak tas jam hunus kinh nol menyeluruh
+        mesin   : mereka saya belajar dapat kata kinh nol bahwa kawanan kakek tidak tas jam hunus kinh nol menyeluruh
         manusia : Kita belajar dari pengalaman bahwa kita tidak pernah belajar apapun dari pengalaman.   (recall 0.25 prec 0.18)
 [vi] sumber : Nếu tôi biết thì đáng lẽ ra tôi đã giúp rồi.
         mesin   : kalau saya tahu kalau đáng lẽ datang saya sudah bantuan sudah
         manusia : Kalau saja aku tahu, aku sudah akan membantu.   (recall 0.38 prec 0.27)
 [vi] sumber : Tôi không biết anh ấy muốn gì.
-        mesin   : saya tidak tahu abang ấy mau apa
+        mesin   : saya tidak tahu abang itu mau apa
         manusia : Aku tidak tahu apa yang dia inginkan.   (recall 0.43 prec 0.43)
 [vi] sumber : Mặc dù Tom đã mệt, anh ấy vẫn làm việc.
-        mesin   : Mặc payung Tom sudah mệt abang ấy vẫn buat materi
+        mesin   : memakai payung Tom sudah mệt abang itu masih buat materi
         manusia : Walaupun Tom lelah, ia terus bekerja.   (recall 0.17 prec 0.10)
 [vi] sumber : Tôi rời đi trước khi bọn trẻ tỉnh giấc.
         mesin   : saya tinggal berjalan sebelum kapan bọn muda propinsi giấc
@@ -2291,17 +2291,17 @@
         mesin   : buku buku saya mượn sedang ada hilang
         manusia : Buku yang kupinjam hilang.   (recall 0.50 prec 0.29)
 [vi] sumber : Chiếc hộp này nặng hơn chiếc hộp kia.
-        mesin   : Chiếc kaleng ini berat daripada chiếc kaleng itu
-        manusia : Kotak ini lebih berat daripada yang itu.   (recall 0.57 prec 0.50)
+        mesin   : kaleng ini berat daripada kaleng itu
+        manusia : Kotak ini lebih berat daripada yang itu.   (recall 0.57 prec 0.67)
 [vi] sumber : Mary hỏi xem chúng tôi đã sẵn sàng chưa.
-        mesin   : mariam tanya menonton chúng saya sudah sẵn sàng belum
+        mesin   : mariam tanya menonton mereka saya sudah sẵn sàng belum
         manusia : Mary bertanya apakah kami sudah siap.   (recall 0.17 prec 0.11)
 [vi] sumber : Mỗi học sinh đọc một cuốn sách khác nhau.
         mesin   : setiap belajar melahirkan baca satu gulungan buku lain saling
         manusia : Setiap murid membaca buku yang berbeda.   (recall 0.33 prec 0.22)
 [vi] sumber : Đừng động vào con dao đấy.
-        mesin   : jangan gua masuk anak pisau đấy
-        manusia : Jangan sentuh pisau itu!   (recall 0.50 prec 0.33)
+        mesin   : jangan gua masuk anak pisau itu
+        manusia : Jangan sentuh pisau itu!   (recall 0.75 prec 0.50)
 [vi] sumber : Điều bạn nói đã làm mọi người ngạc nhiên.
         mesin   : pasal kamu berbicara sudah buat semua orang ngạc nhiên
         manusia : Yang kamu katakan mengejutkan semua orang.   (recall 0.50 prec 0.33)
@@ -2315,13 +2315,13 @@
         mesin   : saya menunggu bapa kata sudah
         manusia : Aku sudah menunggu selama tiga jam.   (recall 0.33 prec 0.40)
 [vi] sumber : Lúc tôi gọi thì khi đó anh ta vẫn ngủ.
-        mesin   : Lúc saya menelepon kalau kapan itu abang saya vẫn tidur
-        manusia : Dia masih tidur ketika aku menelepon.   (recall 0.33 prec 0.20)
+        mesin   : Lúc saya menelepon kalau kapan itu abang saya masih tidur
+        manusia : Dia masih tidur ketika aku menelepon.   (recall 0.50 prec 0.30)
 [vi] sumber : Anh ấy vẫn đang ngủ khi tôi gọi.
-        mesin   : abang ấy vẫn sedang tidur kapan saya menelepon
-        manusia : Dia masih tidur ketika aku menelepon.   (recall 0.33 prec 0.25)
+        mesin   : abang itu masih sedang tidur kapan saya menelepon
+        manusia : Dia masih tidur ketika aku menelepon.   (recall 0.50 prec 0.38)
 [vi] sumber : Cô ấy đã từng sống gần sông.
-        mesin   : bibi ấy sudah setiap hidup dekat sungai
+        mesin   : bibi itu sudah setiap hidup dekat sungai
         manusia : Dia dulu tinggal di dekat sungai.   (recall 0.33 prec 0.29)
 [vi] sumber : Ngày nào Tom cũng ăn cơm.
         mesin   : hari yang mana Tom juga makan beras
@@ -2375,7 +2375,7 @@
         mesin   : saya tidak ada kamu rakit
         manusia : Aku tidak punya teman.   (recall 0.25 prec 0.20)
 [vi] sumber : Má cô ấy đỏ lên.
-        mesin   : pipi bibi ấy merah naik
+        mesin   : pipi bibi itu merah naik
         manusia : Pipinya memerah.   (recall 0.00 prec 0.00)
 [vi] sumber : Tôi thức dậy mười phút trước.
         mesin   : saya bangun bangun sepuluh menit sebelum
@@ -2390,7 +2390,7 @@
         mesin   : kamu sudah mencuci kendaraan payung mangkok belum
         manusia : Sudahkah kau mencuci mobilnya?   (recall 0.25 prec 0.14)
 [vi] sumber : Bạn có chắc là cái này ăn được không đấy?
-        mesin   : kamu ada kuat setrika perempuan ini makan dapat tidak đấy
+        mesin   : kamu ada kuat setrika perempuan ini makan dapat tidak itu
         manusia : Kamu yakin ini bisa dimakan?   (recall 0.40 prec 0.20)
 [vi] sumber : Tôi đang ở đâu vậy?
         mesin   : saya sedang di dalam mana jadi
@@ -2429,8 +2429,8 @@
         mesin   : sini setrika satu te macan tutul
         manusia : Ini koran.   (recall 0.00 prec 0.00)
 [vi] sumber : Bạn đã làm gì vào cuối tuần?
-        mesin   : kamu sudah buat apa masuk cuối minggu
-        manusia : Apa yang kau lakukan di akhir pekan?   (recall 0.14 prec 0.14)
+        mesin   : kamu sudah buat apa masuk akhir minggu
+        manusia : Apa yang kau lakukan di akhir pekan?   (recall 0.29 prec 0.29)
 [vi] sumber : Bạn đã ăn gì rồi?
         mesin   : kamu sudah makan apa sudah
         manusia : Apa yang kau makan?   (recall 0.50 prec 0.40)
@@ -2456,7 +2456,7 @@
         mesin   : sini setrika tanduk kerbau menarik tanduk lembu
         manusia : Apakah ini tanduk kerbau atau sapi?   (recall 0.33 prec 0.29)
 [vi] sumber : Các cô gái đang mặc trang phục Kadazan.
-        mesin   : setiap bibi perempuan sedang mặc halaman phục Kadazan
+        mesin   : setiap bibi perempuan sedang memakai halaman phục Kadazan
         manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.14 prec 0.12)
 [vi] sumber : Tom là một cái tên.
         mesin   : Tom setrika satu perempuan nama
@@ -2489,16 +2489,16 @@
         mesin   : bendera raja setrika đam mê rumah andi saya
         manusia : Catur adalah kegemaranku.   (recall 0.00 prec 0.00)
 [vi] sumber : Tiếng La-tinh không có mạo từ.
-        mesin   : kata bagal tinh tidak ada mạo sejak
+        mesin   : kata bagal tinh tidak ada mạo kata
         manusia : Bahasa Latin tidak memiliki artikel.   (recall 0.20 prec 0.14)
 [vi] sumber : Chúng tôi làm gì cũng cần tiền.
-        mesin   : Chúng saya buat apa juga perlu uang
+        mesin   : mereka saya buat apa juga perlu uang
         manusia : Kita butuh uang untuk melakukan apapun.   (recall 0.17 prec 0.14)
 [vi] sumber : Tôi ăn gì cũng được, trừ hành tây ra.
         mesin   : saya makan apa juga dapat mengurangi bawang barat datang
         manusia : Aku bisa memakan apa saja kecuali bawang.   (recall 0.29 prec 0.22)
 [vi] sumber : Anh ấy luôn làm tôi ngạc nhiên.
-        mesin   : abang ấy selalu buat saya ngạc nhiên
+        mesin   : abang itu selalu buat saya ngạc nhiên
         manusia : Dia selalu membuatku terkejut.   (recall 0.25 prec 0.14)
 [vi] sumber : Dòng sông dâng nhanh vì mưa lớn.
         mesin   : arus sungai tawaran cepat sebab hujan besar
@@ -2510,7 +2510,7 @@
         mesin   : saya malas
         manusia : Saya malas.   (recall 1.00 prec 1.00)
 [vi] sumber : Chúng tôi đá bóng mỗi tuần một lần.
-        mesin   : Chúng saya batu bola setiap minggu satu waktu
+        mesin   : mereka saya batu bola setiap minggu satu waktu
         manusia : Kami bermain sepak bola seminggu sekali.   (recall 0.17 prec 0.12)
 [vi] sumber : Nước của tôi đâu rồi?
         mesin   : air rumah andi saya mana sudah
@@ -2522,50 +2522,50 @@
         mesin   : Hinalikan rumah andi Tom si kodok
         manusia : Tom mencium sang katak.   (recall 0.25 prec 0.17)
 [tl] sumber : Nasa kahon sa ilalim ng mesa ang aso.
-        mesin   : Nasa kotak di dalam ilalim rumah andi meja si anjing
-        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.56 prec 0.50)
+        mesin   : di kotak di dalam ilalim rumah andi meja si anjing
+        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.67 prec 0.60)
 [tl] sumber : Ang aso ay nasa kahon sa ilalim ng mesa.
-        mesin   : nasa si anjing ups kotak di dalam ilalim rumah andi meja
-        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.56 prec 0.45)
+        mesin   : di si anjing ups kotak di dalam ilalim rumah andi meja
+        manusia : Anjing itu ada di dalam kotak di bawah meja.   (recall 0.67 prec 0.55)
 [tl] sumber : Kaya kong kumanta.
-        mesin   : bernyanyi Kaya kong
-        manusia : Aku bisa menyanyi.   (recall 0.00 prec 0.00)
+        mesin   : bernyanyi Kaya aku
+        manusia : Aku bisa menyanyi.   (recall 0.33 prec 0.33)
 [tl] sumber : Alam ko na hindi susuko si Tom.
-        mesin   : tahu saya bahwa tidak susuko si Tom
-        manusia : Aku tahu Tom tidak akan menyerah.   (recall 0.50 prec 0.43)
+        mesin   : tahu saya bahwa tidak susuko Tom
+        manusia : Aku tahu Tom tidak akan menyerah.   (recall 0.50 prec 0.50)
 [tl] sumber : Hindi ako dito para magbakasyon.
-        mesin   : tidak aku sini untuk magbakasyon
-        manusia : Saya tidak berada di sini untuk berlibur.   (recall 0.43 prec 0.60)
+        mesin   : tidak aku sini untuk berlibur
+        manusia : Saya tidak berada di sini untuk berlibur.   (recall 0.57 prec 0.80)
 [tl] sumber : Hindi ako nandito para magbakasyon.
-        mesin   : tidak aku nandito untuk magbakasyon
-        manusia : Saya tidak berada di sini untuk berlibur.   (recall 0.29 prec 0.40)
+        mesin   : tidak aku nandito untuk berlibur
+        manusia : Saya tidak berada di sini untuk berlibur.   (recall 0.43 prec 0.60)
 [tl] sumber : Si Tom ay mas matangkad kaysa sa akin.
-        mesin   : Si Tom ups peng- daripada di dalam milikku tinggi
-        manusia : Tom lebih tinggi daripada aku.   (recall 0.60 prec 0.33)
+        mesin   : Tom ups peng- daripada di dalam milikku tinggi
+        manusia : Tom lebih tinggi daripada aku.   (recall 0.60 prec 0.38)
 [tl] sumber : Mas matangkad kaysa as akin si Tom.
-        mesin   : peng- daripada as milikku tinggi si Tom
-        manusia : Tom lebih tinggi daripada aku.   (recall 0.60 prec 0.43)
+        mesin   : peng- daripada as milikku tinggi Tom
+        manusia : Tom lebih tinggi daripada aku.   (recall 0.60 prec 0.50)
 [tl] sumber : Dati akong guro.
-        mesin   : lama akong guru
-        manusia : Aku dulu seorang guru.   (recall 0.25 prec 0.33)
+        mesin   : lama aku guru
+        manusia : Aku dulu seorang guru.   (recall 0.50 prec 0.67)
 [tl] sumber : Guro ako dati.
         mesin   : guru aku lama
         manusia : Aku dulu seorang guru.   (recall 0.50 prec 0.67)
 [tl] sumber : Siya ay nagsasalita.
-        mesin   : dia ups nagsasalita
-        manusia : Dia sedang berbicara.   (recall 0.33 prec 0.33)
+        mesin   : dia ups berbicara
+        manusia : Dia sedang berbicara.   (recall 0.67 prec 0.67)
 [tl] sumber : Nagsasalita siya.
-        mesin   : Nagsasalita dia
-        manusia : Dia sedang berbicara.   (recall 0.33 prec 0.50)
+        mesin   : berbicara dia
+        manusia : Dia sedang berbicara.   (recall 0.67 prec 1.00)
 [tl] sumber : Manigong bagong taon sa lahat.
         mesin   : Manigong bagong tahun di dalam semua
         manusia : Selamat Tahun Baru, semuanya.   (recall 0.25 prec 0.17)
 [tl] sumber : Gusto kong maging lobo.
-        mesin   : suka kong menjadi serigala
-        manusia : Aku ingin menjadi serigala.   (recall 0.50 prec 0.50)
+        mesin   : suka aku menjadi serigala
+        manusia : Aku ingin menjadi serigala.   (recall 0.75 prec 0.75)
 [tl] sumber : Nasa ilalim ng mesa ang kahon.
-        mesin   : Nasa ilalim rumah andi meja si kotak
-        manusia : Kotaknya ada di bawah meja.   (recall 0.20 prec 0.14)
+        mesin   : di ilalim rumah andi meja si kotak
+        manusia : Kotaknya ada di bawah meja.   (recall 0.40 prec 0.29)
 [tl] sumber : Ito ay pusa.
         mesin   : ini ups kucing
         manusia : Ini kucing.   (recall 1.00 prec 0.67)
@@ -2573,14 +2573,14 @@
         mesin   : kucing ini
         manusia : Ini kucing.   (recall 1.00 prec 1.00)
 [tl] sumber : Wala akong sinabi na masama.
-        mesin   : jahat tidak ada akong sinabi bahwa
-        manusia : Aku tidak bicara apapun yang buruk.   (recall 0.17 prec 0.17)
+        mesin   : jahat tidak ada aku sinabi bahwa
+        manusia : Aku tidak bicara apapun yang buruk.   (recall 0.33 prec 0.33)
 [tl] sumber : Wala akong sinabing masama.
-        mesin   : jahat tidak ada akong sinabing
-        manusia : Aku tidak bicara apapun yang buruk.   (recall 0.17 prec 0.20)
+        mesin   : jahat tidak ada aku sinabing
+        manusia : Aku tidak bicara apapun yang buruk.   (recall 0.33 prec 0.40)
 [tl] sumber : Alam ko na iiyak si Tom.
-        mesin   : tahu saya iiyak bahwa si Tom
-        manusia : Saya tahu Tom akan menangis.   (recall 0.60 prec 0.50)
+        mesin   : tahu saya iiyak bahwa Tom
+        manusia : Saya tahu Tom akan menangis.   (recall 0.60 prec 0.60)
 [tl] sumber : Kahit sino puwedeng magkamali.
         mesin   : Kahit siapa magkamali puwedeng
         manusia : Setiap orang bisa berbuat salah.   (recall 0.00 prec 0.00)
@@ -2597,7 +2597,7 @@
         mesin   : Nagaaral aku rumah andi español matahari matahari
         manusia : Aku belajar bahasa Spanyol setiap hari.   (recall 0.17 prec 0.14)
 [tl] sumber : Anong oras nagsasara ang tindahan?
-        mesin   : Anong jam nagsasara si toko
+        mesin   : apa jam nagsasara si toko
         manusia : Jam berapa toko itu tutup?   (recall 0.40 prec 0.40)
 [tl] sumber : Basyo ito.
         mesin   : kosong ini
@@ -2660,7 +2660,7 @@
         mesin   : Hinto
         manusia : Berhenti!   (recall 0.00 prec 0.00)
 [tl] sumber : mo
-        mesin   : mo
+        mesin   : 
         manusia : Kamu   (recall 0.00 prec 0.00)
 [tl] sumber : iyo
         mesin   : -mu
@@ -2738,16 +2738,16 @@
         mesin   : dia Umiiyak
         manusia : Dia sedang menangis.   (recall 0.33 prec 0.50)
 [tl] sumber : Akala mo kung sino ka!
-        mesin   : Akala mo jika siapa kamu
-        manusia : Kamu pikir kamu ini siapa?   (recall 0.40 prec 0.40)
+        mesin   : Akala jika siapa kamu
+        manusia : Kamu pikir kamu ini siapa?   (recall 0.40 prec 0.50)
 [tl] sumber : Naku! Bakit siya lumalakad nang paika-ika?
         mesin   : sialan! mengapa dia lumalakad nang paika ika
         manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.00 prec 0.00)
 [tl] sumber : Isalin mo sa akin ang sinasabi niya.
-        mesin   : Isalin mo di dalam milikku si sinasabi dia
-        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.12 prec 0.12)
+        mesin   : Isalin di dalam milikku si sinasabi dia
+        manusia : Tolong artiin apa yang dia bilang ke gue.   (recall 0.12 prec 0.14)
 [tl] sumber : Ano bang ibig mong sabihin diyan?
-        mesin   : apa cinta bang mong berkata sana
+        mesin   : apa cinta bang kamu berkata sana
         manusia : Apa maksudmu berkata begitu?   (recall 0.50 prec 0.33)
 [tl] sumber : Mahusay magsalita ng wikang Kadazan ang batang iyon.
         mesin   : Mahusay rumah andi wikang Kadazan si batang itu bicara
@@ -2756,11 +2756,11 @@
         mesin   : Maagang natutong si batang itu bicara
         manusia : Anak itu cepat bisa ngomong.   (recall 0.20 prec 0.17)
 [tl] sumber : Wala akong ideya kung anong gusto kong maging.
-        mesin   : suka tidak ada akong ideya jika anong kong menjadi
-        manusia : Aku tidak tahu aku ingin jadi apa.   (recall 0.14 prec 0.11)
+        mesin   : suka tidak ada aku ideya jika apa aku menjadi
+        manusia : Aku tidak tahu aku ingin jadi apa.   (recall 0.57 prec 0.44)
 [tl] sumber : Nagbilin ang tatay mo, “Kapag nakita mo ang anak ko, sabihin mong umuwi na siya.”
-        mesin   : Nagbilin si ayah mo berkata ketika gergaji mo si anak saya mong umuwi bahwa dia
-        manusia : Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo.   (recall 0.12 prec 0.13)
+        mesin   : Nagbilin si ayah ketika gergaji si anak saya berkata kamu umuwi bahwa dia
+        manusia : Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo.   (recall 0.12 prec 0.15)
 [tl] sumber : Malakas ang amoy ng buwang.
         mesin   : kuat si amoy rumah andi buwang
         manusia : Bawang putih mengeluarkan bau yang menyengat.   (recall 0.00 prec 0.00)
@@ -2768,8 +2768,8 @@
         mesin   : Kaaalis satu-satunya dia
         manusia : Dia barusan pergi.   (recall 0.33 prec 0.25)
 [tl] sumber : Dalhin mo ang mga baso sa kusina.
-        mesin   : mo ambil si mga gelas di dalam dapur
-        manusia : Bawa gelas itu ke dapur dong.   (recall 0.33 prec 0.25)
+        mesin   : ambil si mga gelas di dalam dapur
+        manusia : Bawa gelas itu ke dapur dong.   (recall 0.33 prec 0.29)
 [tl] sumber : Palipat-lipat siya ng tirahan dahil hindi permanente ang kanyang trabaho.
         mesin   : lipat dia Palipat rumah andi rumah karena tidak permanen si kanyang kerja
         manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.20 prec 0.17)
@@ -2801,8 +2801,8 @@
         mesin   : besar si keluarga kami
         manusia : Keluarga kami besar.   (recall 1.00 prec 0.75)
 [tl] sumber : Buksan mo ang pintong iyan.
-        mesin   : mo buka si pintong itu
-        manusia : Buka pintu itu.   (recall 0.67 prec 0.40)
+        mesin   : si pintong itu buka
+        manusia : Buka pintu itu.   (recall 0.67 prec 0.50)
 [tl] sumber : Buksan ninyo ang radyo.
         mesin   : kalian buka si peti bicara
         manusia : Nyalakan radionya.   (recall 0.00 prec 0.00)
@@ -2810,7 +2810,7 @@
         mesin   : kalian buka si peti bicara
         manusia : Nyalakan radionya.   (recall 0.00 prec 0.00)
 [tl] sumber : Huwag mong iwasiwas ang kutsilyo sa harap ko.
-        mesin   : mong iwasiwas si pisau di dalam harap saya jangan
+        mesin   : kamu iwasiwas si pisau di dalam harap saya jangan
         manusia : Jangan mainin pisau itu di depan gue.   (recall 0.43 prec 0.33)
 [tl] sumber : Hindi madaling hubugin ang kahoy.
         mesin   : tidak mudah hubugin si kayu
@@ -3128,40 +3128,40 @@
         mesin   : saya by predpochel pobyt' doma
         manusia : Aku lebih memilih tinggal di rumah.   (recall 0.00 prec 0.00)
 [ru] sumber : Мне надо заснуть.
-        mesin   : saya nado zasnut'
-        manusia : Aku harus pergi tidur.   (recall 0.00 prec 0.00)
+        mesin   : saya harus zasnut'
+        manusia : Aku harus pergi tidur.   (recall 0.25 prec 0.33)
 [ru] sumber : Добро пожаловать в девяностые.
         mesin   : harta pozhalovat' dalam devjanostye
         manusia : Selamat datang di tahun 90-an!   (recall 0.00 prec 0.00)
 [ru] sumber : То, что Вы говорите, — бессмыслица.
-        mesin   : itu apa kalian govorite bessmyslitsa
+        mesin   : itu apa kalian berkata bessmyslitsa
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.20)
 [ru] sumber : То, что Вы говорите, лишено смысла.
-        mesin   : itu apa kalian govorite lisheno smysla
+        mesin   : itu apa kalian berkata lisheno makna
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.17)
 [ru] sumber : То, что Вы говорите, не имеет смысла.
-        mesin   : itu apa kalian govorite tidak imeet smysla
+        mesin   : itu apa kalian berkata tidak imeet makna
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.29)
 [ru] sumber : То, что вы говорите, не имеет смысла.
-        mesin   : itu apa kalian govorite tidak imeet smysla
+        mesin   : itu apa kalian berkata tidak imeet makna
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.29)
 [ru] sumber : То, что вы говорите, — бессмыслица.
-        mesin   : itu apa kalian govorite bessmyslitsa
+        mesin   : itu apa kalian berkata bessmyslitsa
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.14 prec 0.20)
 [ru] sumber : То, что ты говоришь, — бессмыслица.
         mesin   : itu apa kamu govorish' bessmyslitsa
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.40)
 [ru] sumber : То, что ты говоришь, лишено смысла.
-        mesin   : itu apa kamu govorish' lisheno smysla
+        mesin   : itu apa kamu govorish' lisheno makna
         manusia : Yang kamu katakan itu tidak masuk akal.   (recall 0.29 prec 0.33)
 [ru] sumber : Лучше не пить сладких напитков.
         mesin   : Luchshe tidak minum sladkih napitkov
         manusia : Sebaiknya hindari minum minuman manis.   (recall 0.20 prec 0.20)
 [ru] sumber : Вы уже видели его жену?
-        mesin   : kalian sudah videli ego zhenu
+        mesin   : kalian sudah videli dia zhenu
         manusia : Sudahkah kamu melihat istrinya?   (recall 0.00 prec 0.00)
 [ru] sumber : Ты уже видел его жену?
-        mesin   : kamu sudah videl ego zhenu
+        mesin   : kamu sudah videl dia zhenu
         manusia : Sudahkah kamu melihat istrinya?   (recall 0.25 prec 0.20)
 [ru] sumber : Он мне друг, а не парень.
         mesin   : dia saya teman dan tidak paren'
@@ -3182,7 +3182,7 @@
         mesin   : saya tentang vashu itu laku samoe mogu kata
         manusia : Aku juga bisa mengatakan hal yang sama tentang kalian.   (recall 0.11 prec 0.12)
 [ru] sumber : Да, у меня есть велосипед.
-        mesin   : dan bekas menja makan velosiped
+        mesin   : dan bekas saya adalah velosiped
         manusia : Ya, aku punya sepeda.   (recall 0.00 prec 0.00)
 [ru] sumber : Завтра я пойду смотреть фильм.
         mesin   : Zavtra saya pojdu smotret' film
@@ -3191,7 +3191,7 @@
         mesin   : setelah moim domom stoit tserkov'
         manusia : Ada gereja di belakang rumahku.   (recall 0.00 prec 0.00)
 [ru] sumber : Стоматолог вырвал у меня зуб.
-        mesin   : Stomatolog vyrval bekas menja gigi
+        mesin   : Stomatolog vyrval bekas saya gigi
         manusia : Dokter gigi mencabut gigiku.   (recall 0.25 prec 0.20)
 [ru] sumber : Здесь тоже больно, когда я нажимаю?
         mesin   : di sini tozhe bol'no kapan saya nazhimaju
@@ -3200,23 +3200,23 @@
         mesin   : siapa ini atas foto
         manusia : Siapa itu yang di foto?   (recall 0.40 prec 0.50)
 [ru] sumber : Её убили?
-        mesin   : Ee ubili
-        manusia : Apakah dia dibunuh?   (recall 0.00 prec 0.00)
+        mesin   : dia ubili
+        manusia : Apakah dia dibunuh?   (recall 0.33 prec 0.50)
 [ru] sumber : Его убили?
-        mesin   : Ego ubili
-        manusia : Apakah dia dibunuh?   (recall 0.00 prec 0.00)
+        mesin   : dia ubili
+        manusia : Apakah dia dibunuh?   (recall 0.33 prec 0.50)
 [ru] sumber : Глубина пруда — три метра.
         mesin   : Glubina pruda tiga metra
         manusia : Kedalaman kolam tersebut tiga meter.   (recall 0.20 prec 0.25)
 [ru] sumber : Надо спрашивать, да?
-        mesin   : Nado sprashivat' dan
-        manusia : Aku harus bertanya, bukan?   (recall 0.00 prec 0.00)
+        mesin   : harus sprashivat' dan
+        manusia : Aku harus bertanya, bukan?   (recall 0.25 prec 0.33)
 [ru] sumber : Надо спросить, да?
-        mesin   : Nado sprosit' dan
-        manusia : Aku harus bertanya, bukan?   (recall 0.00 prec 0.00)
+        mesin   : harus sprosit' dan
+        manusia : Aku harus bertanya, bukan?   (recall 0.25 prec 0.33)
 [ru] sumber : Мне что, надо спрашивать?
-        mesin   : saya apa nado sprashivat'
-        manusia : Aku harus bertanya, bukan?   (recall 0.00 prec 0.00)
+        mesin   : saya apa harus sprashivat'
+        manusia : Aku harus bertanya, bukan?   (recall 0.25 prec 0.25)
 [ru] sumber : Газета где?
         mesin   : Gazeta di mana
         manusia : Korannya mana?   (recall 0.50 prec 0.33)
@@ -3230,22 +3230,22 @@
         mesin   : Dam tebe vyigrat' atas etot satu
         manusia : Aku akan membiarkan kamu menang untuk sekali ini.   (recall 0.00 prec 0.00)
 [ru] sumber : Меня зовут Людовико.
-        mesin   : Menja zovut Ljudoviko
+        mesin   : saya zovut Ljudoviko
         manusia : Namaku adalah Ludoviko.   (recall 0.00 prec 0.00)
 [ru] sumber : Я не хочу жениться, но хочу детей.
-        mesin   : saya tidak hochu zhenit'sja namun hochu detej
+        mesin   : saya tidak ingin zhenit'sja namun ingin detej
         manusia : Aku tidak mau menikah, tapi aku mau punya anak.   (recall 0.11 prec 0.12)
 [ru] sumber : Я не хочу замуж, но хочу детей.
-        mesin   : saya tidak hochu zamuzh namun hochu detej
+        mesin   : saya tidak ingin zamuzh namun ingin detej
         manusia : Aku tidak mau menikah, tapi aku mau punya anak.   (recall 0.11 prec 0.14)
 [ru] sumber : Она мне подруга, а не девушка.
         mesin   : dia saya podruga dan tidak pacar
         manusia : Dia temanku, bukan pacarku.   (recall 0.25 prec 0.17)
 [ru] sumber : Она моя подруга, а не девушка.
-        mesin   : dia moja podruga dan tidak pacar
+        mesin   : dia saya podruga dan tidak pacar
         manusia : Dia temanku, bukan pacarku.   (recall 0.25 prec 0.17)
 [ru] sumber : Моя учительница французского одного со мной возраста.
-        mesin   : Moja uchitel'nitsa frantsuzskogo odnogo so mnoj vozrasta
+        mesin   : saya uchitel'nitsa frantsuzskogo odnogo so mnoj vozrasta
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Мой преподаватель французского одного со мной возраста.
         mesin   : saya prepodavatel' frantsuzskogo odnogo so mnoj vozrasta
@@ -3260,16 +3260,16 @@
         mesin   : saya prepodavatel' perangkat lunak frantsuzskomu saya rovesnik
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моя преподавательница по французскому — моя ровесница.
-        mesin   : Moja prepodavatel'nitsa perangkat lunak frantsuzskomu moja rovesnitsa
+        mesin   : saya prepodavatel'nitsa perangkat lunak frantsuzskomu saya rovesnitsa
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моя учительница французского — моя ровесница.
-        mesin   : Moja uchitel'nitsa frantsuzskogo moja rovesnitsa
+        mesin   : saya uchitel'nitsa frantsuzskogo saya rovesnitsa
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Мой учитель французского — мой ровесник.
         mesin   : saya uchitel' frantsuzskogo saya rovesnik
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Моя преподавательница французского — моя ровесница.
-        mesin   : Moja prepodavatel'nitsa frantsuzskogo moja rovesnitsa
+        mesin   : saya prepodavatel'nitsa frantsuzskogo saya rovesnitsa
         manusia : Guru bahasa Prancisku usianya sama denganku.   (recall 0.00 prec 0.00)
 [ru] sumber : Мой преподаватель французского — мой ровесник.
         mesin   : saya prepodavatel' frantsuzskogo saya rovesnik
@@ -3287,19 +3287,19 @@
         mesin   : kamu horosho spala
         manusia : Apakah kamu tidur nyenyak?   (recall 0.25 prec 0.33)
 [ru] sumber : Мы не видели его больше десяти лет.
-        mesin   : kami ( exclusive ) tidak videli ego bol'she desjati tahun
+        mesin   : kami ( exclusive ) tidak videli dia bol'she desjati tahun
         manusia : Kami sudah tidak melihatnya selama sepuluh tahun.   (recall 0.43 prec 0.33)
 [ru] sumber : Это потому, что Вы не хотите быть одна.
-        mesin   : ini karena apa kalian tidak hotite ada odna
+        mesin   : ini karena apa kalian tidak hotite menjadi odna
         manusia : Itu karena kamu tidak ingin sendiri.   (recall 0.33 prec 0.25)
 [ru] sumber : Это потому, что Вы не хотите быть один.
-        mesin   : ini karena apa kalian tidak hotite ada satu
+        mesin   : ini karena apa kalian tidak hotite menjadi satu
         manusia : Itu karena kamu tidak ingin sendiri.   (recall 0.33 prec 0.25)
 [ru] sumber : Поблизости есть банкомат?
-        mesin   : Poblizosti makan bankomat
+        mesin   : Poblizosti adalah bankomat
         manusia : Apakah ada ATM di sekitar sini?   (recall 0.00 prec 0.00)
 [ru] sumber : Тут поблизости есть банкомат?
-        mesin   : di sini poblizosti makan bankomat
+        mesin   : di sini poblizosti adalah bankomat
         manusia : Apakah ada ATM di sekitar sini?   (recall 0.33 prec 0.40)
 [ru] sumber : Да и бог с ним.
         mesin   : dan dan tuhan sejak nim
@@ -3320,8 +3320,8 @@
         mesin   : saya zhdu apa kamu budesh' vovremja
         manusia : Aku ingin kamu selalu tepat waktu.   (recall 0.17 prec 0.17)
 [ru] sumber : Любовь важнее денег.
-        mesin   : amal vazhnee deneg
-        manusia : Cinta lebih penting daripada uang.   (recall 0.00 prec 0.00)
+        mesin   : cinta vazhnee deneg
+        manusia : Cinta lebih penting daripada uang.   (recall 0.20 prec 0.33)
 [ru] sumber : Дети любят играть в футбол.
         mesin   : Deti ljubjat main dalam futbol
         manusia : Anak-anak suka bermain sepak bola.   (recall 0.00 prec 0.00)
@@ -3332,16 +3332,16 @@
         mesin   : Пётр vljubilsja dalam devushku
         manusia : Peter jatuh cinta dengan gadis itu.   (recall 0.00 prec 0.00)
 [ru] sumber : Вы должны поехать без меня.
-        mesin   : kalian dolzhny poehat' tanpa menja
+        mesin   : kalian dolzhny poehat' tanpa saya
         manusia : Kalian harus pergi tanpa aku.   (recall 0.40 prec 0.40)
 [ru] sumber : Ты должен поехать без меня.
-        mesin   : kamu dolzhen poehat' tanpa menja
+        mesin   : kamu dolzhen poehat' tanpa saya
         manusia : Kalian harus pergi tanpa aku.   (recall 0.20 prec 0.20)
 [ru] sumber : Вы должны пойти без меня.
-        mesin   : kalian dolzhny pojti tanpa menja
+        mesin   : kalian dolzhny pojti tanpa saya
         manusia : Kalian harus pergi tanpa aku.   (recall 0.40 prec 0.40)
 [ru] sumber : Ты должен пойти без меня.
-        mesin   : kamu dolzhen pojti tanpa menja
+        mesin   : kamu dolzhen pojti tanpa saya
         manusia : Kalian harus pergi tanpa aku.   (recall 0.20 prec 0.20)
 [ru] sumber : Сделайте так, чтобы мы вами гордились.
         mesin   : Sdelajte ya chtoby kami ( exclusive ) kalian gordilis'
@@ -3353,17 +3353,17 @@
         mesin   : dalam latinskom jazyke tidak artiklej
         manusia : Dalam bahasa Latin, tidak ada artikel.   (recall 0.33 prec 0.40)
 [ru] sumber : До вокзала отсюда ехать десять минут.
-        mesin   : sebelum vokzala otsjuda ehat' desjat' minut
-        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.00 prec 0.00)
+        mesin   : sebelum vokzala otsjuda ehat' sepuluh menit
+        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : До станции отсюда ехать десять минут.
-        mesin   : sebelum stantsii otsjuda ehat' desjat' minut
-        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.00 prec 0.00)
+        mesin   : sebelum stantsii otsjuda ehat' sepuluh menit
+        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : До вокзала отсюда десять минут езды.
-        mesin   : sebelum vokzala otsjuda desjat' minut ezdy
-        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.00 prec 0.00)
+        mesin   : sebelum vokzala otsjuda sepuluh menit ezdy
+        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : До станции отсюда десять минут езды.
-        mesin   : sebelum stantsii otsjuda desjat' minut ezdy
-        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.00 prec 0.00)
+        mesin   : sebelum stantsii otsjuda sepuluh menit ezdy
+        manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.14 prec 0.17)
 [ru] sumber : Станция в десяти минутах езды отсюда.
         mesin   : Stantsija dalam desjati minutah ezdy otsjuda
         manusia : Stasiunnya berjarak 10 menit dari sini dengan kendaraan.   (recall 0.00 prec 0.00)
@@ -3377,7 +3377,7 @@
         mesin   : Arbuz bogat vodoj
         manusia : Semangka mengandung banyak air.   (recall 0.00 prec 0.00)
 [ru] sumber : Меня сейчас мало кто навещает.
-        mesin   : Menja sejchas sedikit siapa naveschaet
+        mesin   : saya sejchas sedikit siapa naveschaet
         manusia : Akhir-akhir ini, sedikit orang mengunjungiku.   (recall 0.17 prec 0.20)
 [ru] sumber : Он пытался разрезать мясо тупым ножом.
         mesin   : dia pytalsja razrezat' daging tupym nozhom
@@ -3386,7 +3386,7 @@
         mesin   : dia ochen' legko vyhodit dari sebja
         manusia : Dia sangat mudah marah.   (recall 0.25 prec 0.17)
 [ru] sumber : У меня три брата и три сестры.
-        mesin   : bekas menja tiga brata dan tiga sestry
+        mesin   : bekas saya tiga brata dan tiga sestry
         manusia : Aku punya tiga saudara laki-laki dan tiga saudara perempuan.   (recall 0.30 prec 0.43)
 [ru] sumber : Мне уже семьдесят лет.
         mesin   : saya sudah sem'desjat tahun
@@ -3413,14 +3413,14 @@
         mesin   : as troe brat'ev dan sester
         manusia : Kami tiga bersaudara.   (recall 0.00 prec 0.00)
 [ru] sumber : У меня та же проблема, что и у Тома.
-        mesin   : bekas menja itu laku problema apa dan bekas Toma
+        mesin   : bekas saya itu laku problema apa dan bekas Toma
         manusia : Aku punya masalah yang sama dengan Tom.   (recall 0.00 prec 0.00)
 [ru] sumber : У меня такая же проблема, как у Тома.
-        mesin   : bekas menja takaja laku problema seberapa bekas Toma
+        mesin   : bekas saya takaja laku problema seberapa bekas Toma
         manusia : Aku punya masalah yang sama dengan Tom.   (recall 0.00 prec 0.00)
 [fr] sumber : Tom est un vidéaste Web.
-        mesin   : Tom timur satu videografer Web
-        manusia : Tom adalah seorang YouTuber.   (recall 0.25 prec 0.20)
+        mesin   : Tom adalah satu videografer Web
+        manusia : Tom adalah seorang YouTuber.   (recall 0.50 prec 0.40)
 [fr] sumber : J'sais pas.
         mesin   : J sais langkah
         manusia : Gak tau.   (recall 0.00 prec 0.00)
@@ -3428,17 +3428,17 @@
         mesin   : Chais langkah
         manusia : Gak tau.   (recall 0.00 prec 0.00)
 [fr] sumber : Le lait est-il froid ?
-        mesin   : itu susu timur dia dingin
+        mesin   : itu susu adalah dia dingin
         manusia : Apakah susunya dingin?   (recall 0.33 prec 0.20)
 [fr] sumber : Oui, j'ai une bicyclette.
-        mesin   : ya j ai sebuah sepeda
-        manusia : Ya, aku punya sepeda.   (recall 0.50 prec 0.40)
+        mesin   : ya j punya sebuah sepeda
+        manusia : Ya, aku punya sepeda.   (recall 0.75 prec 0.60)
 [fr] sumber : Oui, j'ai un vélo.
-        mesin   : ya j ai satu sepeda
-        manusia : Ya, aku punya sepeda.   (recall 0.50 prec 0.40)
+        mesin   : ya j punya satu sepeda
+        manusia : Ya, aku punya sepeda.   (recall 0.75 prec 0.60)
 [fr] sumber : Demain, je vais aller voir un film.
-        mesin   : esok saya vais pergi lihat satu film
-        manusia : Besok aku akan pergi menonton film.   (recall 0.33 prec 0.29)
+        mesin   : esok saya akan pergi lihat satu film
+        manusia : Besok aku akan pergi menonton film.   (recall 0.50 prec 0.43)
 [fr] sumber : Demain, j'irai voir un film.
         mesin   : esok j irai lihat satu film
         manusia : Besok aku akan pergi menonton film.   (recall 0.17 prec 0.17)
@@ -3455,7 +3455,7 @@
         mesin   : saya mata
         manusia : Tai kerbau.   (recall 0.00 prec 0.00)
 [fr] sumber : Je n'ai pas besoin d'amis.
-        mesin   : saya km ai langkah keperluan d amis
+        mesin   : saya km punya langkah keperluan d amis
         manusia : Aku tidak butuh teman.   (recall 0.00 prec 0.00)
 [fr] sumber : Je ne connais rien de Linux.
         mesin   : saya tak connais nol tentang linux
@@ -3479,16 +3479,16 @@
         mesin   : dia kami ( exclusive ) tidak tersedia quittés kemarin
         manusia : Dia meninggal kemarin.   (recall 0.67 prec 0.29)
 [fr] sumber : Fais ce qu'il en coûte.
-        mesin   : Fais ini qu dia ke coûte
+        mesin   : melakukan ini qu dia ke coûte
         manusia : Lakukan apa pun yang diperlukan.   (recall 0.00 prec 0.00)
 [fr] sumber : Je suis duper.
-        mesin   : saya suis menipu
+        mesin   : saya adalah menipu
         manusia : Saya tersesat.   (recall 0.50 prec 0.33)
 [fr] sumber : C'est ma pote, pas ma copine.
-        mesin   : C timur saya sobat langkah saya pacar
+        mesin   : C adalah saya sobat langkah saya pacar
         manusia : Dia temanku, bukan pacarku.   (recall 0.00 prec 0.00)
 [fr] sumber : C'est mon amie, pas ma petite amie.
-        mesin   : C timur saya amie langkah saya petite amie
+        mesin   : C adalah saya amie langkah saya petite amie
         manusia : Dia temanku, bukan pacarku.   (recall 0.00 prec 0.00)
 [fr] sumber : Elles aiment aller au zoo.
         mesin   : mereka aiment pergi ke kebun binatang
@@ -3497,7 +3497,7 @@
         mesin   : terima kasih untuk nada sulit jerih
         manusia : Terima kasih atas kerja kerasmu.   (recall 0.40 prec 0.33)
 [fr] sumber : L'amour est plus important que l'argent.
-        mesin   : L cinta timur paling penting apa l perak
+        mesin   : L cinta adalah paling penting apa l perak
         manusia : Cinta lebih penting daripada uang.   (recall 0.40 prec 0.25)
 [fr] sumber : Les enfants aiment jouer au foot.
         mesin   : itu enfants aiment main ke sepak bola
@@ -3509,7 +3509,7 @@
         mesin   : kamu aimes itu pera
         manusia : Apakah kamu suka musik rap?   (recall 0.20 prec 0.25)
 [fr] sumber : Tom est un ouf.
-        mesin   : Tom timur satu ha
+        mesin   : Tom adalah satu ha
         manusia : Tom gila.   (recall 0.50 prec 0.25)
 [fr] sumber : Cimer !
         mesin   : Cimer
@@ -3530,40 +3530,40 @@
         mesin   : Lisez beberapa livres
         manusia : Bacalah buku!   (recall 0.00 prec 0.00)
 [fr] sumber : C'est un bon livre.
-        mesin   : C timur satu baik buku
+        mesin   : C adalah satu baik buku
         manusia : Buku ini bagus.   (recall 0.33 prec 0.20)
 [fr] sumber : J'ai besoin d'en avoir le cœur net.
-        mesin   : J ai keperluan d ke punya itu jantung bersih
+        mesin   : J punya keperluan d ke punya itu jantung bersih
         manusia : Aku perlu tahu secara pasti.   (recall 0.00 prec 0.00)
 [fr] sumber : Il s’énerve très facilement.
         mesin   : dia sakit énerve sangat facilement
         manusia : Dia sangat mudah marah.   (recall 0.50 prec 0.40)
 [fr] sumber : Combien de soldats sont morts pendant la Seconde Guerre mondiale ?
-        mesin   : berapa tentang soldats sont morts ketika itu detik perang mondiale
+        mesin   : berapa tentang soldats adalah morts ketika itu detik perang mondiale
         manusia : Berapa banyak tentara yang gugur pada Perang Dunia Kedua?   (recall 0.22 prec 0.20)
 [fr] sumber : As-tu déjà vu un arc-en-ciel ?
         mesin   : as kamu sudah vu satu busur ke langit
         manusia : Pernahkah kamu melihat pelangi?   (recall 0.25 prec 0.12)
 [fr] sumber : Je n'aime pas me compliquer la vie.
-        mesin   : saya km aime langkah saya compliquer itu hidup
+        mesin   : saya km mencintai langkah saya compliquer itu kehidupan
         manusia : Aku tidak suka mempersulit hidupku.   (recall 0.00 prec 0.00)
 [fr] sumber : Puis-je voir votre permis de conduire ?
         mesin   : lalu saya lihat kalian izin tentang mengemudi
         manusia : Boleh saya melihat SIM Anda?   (recall 0.20 prec 0.14)
 [fr] sumber : Pelé est la plus grande légende du football de tous les temps.
-        mesin   : Pelé timur itu paling besar legenda beberapa sepakbola tentang semua itu waktu
-        manusia : Pelé adalah legenda sepak bola terbesar sepanjang masa.   (recall 0.25 prec 0.17)
+        mesin   : Pelé adalah itu paling besar legenda beberapa sepakbola tentang semua itu waktu
+        manusia : Pelé adalah legenda sepak bola terbesar sepanjang masa.   (recall 0.38 prec 0.25)
 [fr] sumber : Je suis allergique aux poils de chat.
-        mesin   : saya suis allergique aux rambut tentang kucing
+        mesin   : saya adalah allergique aux rambut tentang kucing
         manusia : Aku alergi rambut kucing.   (recall 0.50 prec 0.29)
 [fr] sumber : À quelle heure le magasin ferme-t-il ?
         mesin   : di apa jam itu toko ladang t dia
         manusia : Jam berapa toko itu tutup?   (recall 0.60 prec 0.38)
 [fr] sumber : Je suis Lily.
-        mesin   : saya suis Lily
+        mesin   : saya adalah Lily
         manusia : Saya Lily.   (recall 1.00 prec 0.67)
 [fr] sumber : Elle est tombée amoureuse d'un avocat de renom.
-        mesin   : dia timur tombée kekasih d satu pengacara tentang renom
+        mesin   : dia adalah tombée kekasih d satu pengacara tentang renom
         manusia : Ia jatuh cinta dengan pengacara yang cakap.   (recall 0.14 prec 0.11)
 [fr] sumber : Tom ne m'a même pas demandé la permission.
         mesin   : Tom tak km tidak tersedia bahkan langkah demandé itu izin
@@ -3572,19 +3572,19 @@
         mesin   : Tom km tidak tersedia bahkan langkah demandé saya izin
         manusia : Tom bahkan tidak meminta izinku.   (recall 0.60 prec 0.33)
 [fr] sumber : Le billet est gratuit.
-        mesin   : itu karcis timur gratis
+        mesin   : itu karcis adalah gratis
         manusia : Tiketnya gratis.   (recall 0.50 prec 0.25)
 [fr] sumber : Je ne sais pas qui est un espion et qui ne l'est pas.
-        mesin   : saya tak sais langkah siapa timur satu mata-mata dan siapa tak l timur langkah
+        mesin   : saya tak sais langkah siapa adalah satu mata-mata dan siapa tak l adalah langkah
         manusia : Aku tidak tahu siapa yang mata-mata dan siapa yang bukan.   (recall 0.45 prec 0.33)
 [fr] sumber : Elle a beaucoup réfléchi avant de dire « oui ». Elle savait que sa belle-mère ferait de sa vie un véritable enfer.
-        mesin   : dia tidak tersedia banyak réfléchi hadapan tentang kata ya dia savait apa perusahaan saham bersama indah ibu ferait tentang perusahaan saham bersama hidup satu benar neraka
+        mesin   : dia tidak tersedia banyak réfléchi hadapan tentang kata ya dia savait apa perusahaan saham bersama indah ibu ferait tentang perusahaan saham bersama kehidupan satu benar neraka
         manusia : Dia berpikir panjang sebelum berkata "ya". Dia tahu bahwa ibu mertuanya akan menjadikan hidupnya bagai neraka.   (recall 0.31 prec 0.19)
 [fr] sumber : Il a préparé le déjeuner pour les invités.
         mesin   : dia tidak tersedia siap itu makan siang untuk itu invités
         manusia : Dia memasak makan siang untuk para tamu.   (recall 0.57 prec 0.40)
 [fr] sumber : Les billets sont gratuits.
-        mesin   : itu billets sont gratuits
+        mesin   : itu billets adalah gratuits
         manusia : Tiketnya gratis.   (recall 0.00 prec 0.00)
 [fr] sumber : Cet hôtel me plaît.
         mesin   : itu hotel saya plaît
@@ -3593,19 +3593,19 @@
         mesin   : dia était aveuglé lewat itu kebencian
         manusia : Ia dibutakan oleh kebencian.   (recall 0.25 prec 0.17)
 [fr] sumber : Quelle exoplanète est la plus proche de nous ?
-        mesin   : apa exoplanète timur itu paling dekat tentang kami ( exclusive )
+        mesin   : apa exoplanète adalah itu paling dekat tentang kami ( exclusive )
         manusia : Eksoplanet apa yang paling dekat dengan kita?   (recall 0.43 prec 0.33)
 [fr] sumber : Quelle est l'exoplanète la plus proche de nous ?
-        mesin   : apa timur l exoplanète itu paling dekat tentang kami ( exclusive )
+        mesin   : apa adalah l exoplanète itu paling dekat tentang kami ( exclusive )
         manusia : Apa eksoplanet yang paling dekat dengan kita?   (recall 0.43 prec 0.30)
 [fr] sumber : Après le rendez-vous avec le thérapeute, elle se sent maintenant soulagée.
         mesin   : setelah itu rendez kalian bersama itu thérapeute dia kalian sent sekarang soulagée
         manusia : Setelah pertemuan dengan terapis, kini dia merasa lega.   (recall 0.25 prec 0.17)
 [fr] sumber : Le tamajeq est la langue des ancêtres.
-        mesin   : itu tamajeq timur itu lidah beberapa ancêtres
-        manusia : Tamajeq adalah bahasa para leluhur.   (recall 0.20 prec 0.14)
+        mesin   : itu tamajeq adalah itu lidah beberapa ancêtres
+        manusia : Tamajeq adalah bahasa para leluhur.   (recall 0.40 prec 0.29)
 [fr] sumber : Il s'est fait prendre en flag'.
-        mesin   : dia sakit timur matang ambil ke bendera
+        mesin   : dia sakit adalah membuat ambil ke bendera
         manusia : Dia tertangkap basah.   (recall 0.33 prec 0.14)
 [fr] sumber : Tom a été pris en flag'.
         mesin   : Tom tidak tersedia musim panas pris ke bendera
@@ -3623,10 +3623,10 @@
         mesin   : dia tidak tersedia musim panas pris ke bendera
         manusia : Dia tertangkap basah.   (recall 0.33 prec 0.12)
 [fr] sumber : Malheureusement, je n'ai pas de billet.
-        mesin   : sayangnya saya km ai langkah tentang karcis
-        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.20 prec 0.14)
+        mesin   : sayangnya saya km punya langkah tentang karcis
+        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.40 prec 0.29)
 [fr] sumber : Fais belek !
-        mesin   : Fais belek
+        mesin   : melakukan belek
         manusia : Awas!   (recall 0.00 prec 0.00)
 [fr] sumber : La Russie a besoin d'un nouveau président.
         mesin   : itu rusia tidak tersedia keperluan d satu baru presiden
@@ -3641,8 +3641,8 @@
         mesin   : Tom était gegabah
         manusia : Tom ceroboh.   (recall 0.50 prec 0.33)
 [fr] sumber : Le serbe est une très belle langue.
-        mesin   : itu serbe timur sebuah sangat indah lidah
-        manusia : Bahasa Serbia adalah bahasa yang indah.   (recall 0.17 prec 0.14)
+        mesin   : itu serbe adalah sebuah sangat indah lidah
+        manusia : Bahasa Serbia adalah bahasa yang indah.   (recall 0.33 prec 0.29)
 [fr] sumber : Ils ont couché ensemble.
         mesin   : mereka ont sepeda berbaring bersama
         manusia : Mereka bercinta.   (recall 0.50 prec 0.20)
@@ -3656,19 +3656,19 @@
         mesin   : dia tidak tersedia itu yeux noirs
         manusia : Matanya hitam.   (recall 0.00 prec 0.00)
 [fr] sumber : Tes yeux sont noirs.
-        mesin   : Tes yeux sont noirs
+        mesin   : Tes yeux adalah noirs
         manusia : Matamu hitam.   (recall 0.00 prec 0.00)
 [fr] sumber : Vos yeux sont noirs.
-        mesin   : kalian yeux sont noirs
+        mesin   : kalian yeux adalah noirs
         manusia : Matanya hitam.   (recall 0.00 prec 0.00)
 [fr] sumber : Elle est ma copine.
-        mesin   : dia timur saya pacar
+        mesin   : dia adalah saya pacar
         manusia : Dia pacarku.   (recall 0.50 prec 0.25)
 [fr] sumber : Il a quatre-vingts balais.
         mesin   : dia tidak tersedia empat vingts balais
         manusia : Beliau berusia delapan puluh tahun.   (recall 0.00 prec 0.00)
 [fr] sumber : Ça fait 20 piges qu'il enseigne.
-        mesin   : itu matang 20 piges qu dia setelan
+        mesin   : itu membuat 20 piges qu dia setelan
         manusia : Ia sudah mengajar selama 20 tahun.   (recall 0.00 prec 0.00)
 [fr] sumber : Il a vingt berges.
         mesin   : dia tidak tersedia dua puluh berges
@@ -3680,49 +3680,49 @@
         mesin   : Capiche
         manusia : Mengerti?   (recall 0.00 prec 0.00)
 [fr] sumber : J'en ai assez.
-        mesin   : J ke ai cukup
+        mesin   : J ke punya cukup
         manusia : Aku muak.   (recall 0.00 prec 0.00)
 [fr] sumber : Ton mari n'est pas mort ; il vit encore.
-        mesin   : nada suami km timur langkah mati dia burung masih
+        mesin   : nada suami km adalah langkah mati dia burung masih
         manusia : Suamimu belum mati, dia masih hidup.   (recall 0.50 prec 0.33)
 [fr] sumber : Ton mari n'est pas mort ; il est encore vivant.
-        mesin   : nada suami km timur langkah mati dia timur masih hidup
+        mesin   : nada suami km adalah langkah mati dia adalah masih hidup
         manusia : Suamimu belum mati, dia masih hidup.   (recall 0.67 prec 0.40)
 [fr] sumber : Votre mari n'est pas mort ; il est encore vivant.
-        mesin   : kalian suami km timur langkah mati dia timur masih hidup
+        mesin   : kalian suami km adalah langkah mati dia adalah masih hidup
         manusia : Suamimu belum mati, dia masih hidup.   (recall 0.67 prec 0.40)
 [fr] sumber : Votre mari n'est pas mort ; il est encore en vie.
-        mesin   : kalian suami km timur langkah mati dia timur masih ke hidup
-        manusia : Suamimu belum mati, dia masih hidup.   (recall 0.67 prec 0.36)
-[fr] sumber : Votre mari n'est pas mort ; il est toujours en vie.
-        mesin   : kalian suami km timur langkah mati dia timur selalu ke hidup
+        mesin   : kalian suami km adalah langkah mati dia adalah masih ke kehidupan
         manusia : Suamimu belum mati, dia masih hidup.   (recall 0.50 prec 0.27)
+[fr] sumber : Votre mari n'est pas mort ; il est toujours en vie.
+        mesin   : kalian suami km adalah langkah mati dia adalah selalu ke kehidupan
+        manusia : Suamimu belum mati, dia masih hidup.   (recall 0.33 prec 0.18)
 [fr] sumber : Je n'ai pas faim. Je viens de déjeuner.
-        mesin   : saya km ai langkah lapar saya viens tentang makan siang
+        mesin   : saya km punya langkah lapar saya viens tentang makan siang
         manusia : Saya tidak lapar. Saya baru saja makan siang.   (recall 0.62 prec 0.50)
 [fr] sumber : Ton mari n'est pas mort ; il est toujours en vie.
-        mesin   : nada suami km timur langkah mati dia timur selalu ke hidup
-        manusia : Suamimu belum mati, dia masih hidup.   (recall 0.50 prec 0.27)
+        mesin   : nada suami km adalah langkah mati dia adalah selalu ke kehidupan
+        manusia : Suamimu belum mati, dia masih hidup.   (recall 0.33 prec 0.18)
 [fr] sumber : Il est parti il y a cinq minutes.
-        mesin   : dia timur partai dia situ tidak tersedia lima minutes
+        mesin   : dia adalah partai dia situ tidak tersedia lima minutes
         manusia : Dia pergi lima menit yang lalu.   (recall 0.33 prec 0.22)
 [fr] sumber : Leur père est russe.
-        mesin   : mereka ayah timur rusia
+        mesin   : mereka ayah adalah rusia
         manusia : Ayah mereka orang Rusia.   (recall 0.75 prec 0.75)
 [fr] sumber : Je ne vais pas acheter ce livre.
-        mesin   : saya tak vais langkah membeli ini buku
-        manusia : Saya tidak akan membeli buku ini.   (recall 0.67 prec 0.57)
+        mesin   : saya tak akan langkah membeli ini buku
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.83 prec 0.71)
 [fr] sumber : Je n'achèterai pas ce livre.
         mesin   : saya km achèterai langkah ini buku
         manusia : Saya tidak akan membeli buku ini.   (recall 0.50 prec 0.50)
 [fr] sumber : Je ne sais pas pourquoi je l'aime.
-        mesin   : saya tak sais langkah mengapa saya l aime
+        mesin   : saya tak sais langkah mengapa saya l mencintai
         manusia : Aku tak tahu mengapa aku mencintainya.   (recall 0.33 prec 0.25)
 [de] sumber : Ich lerne, Gitarre zu spielen.
         mesin   : saya lerne gitar terlalu main
         manusia : Aku belajar bermain gitar.   (recall 0.25 prec 0.20)
 [de] sumber : Gestern habe ich Schach gespielt.
-        mesin   : kemarin habe saya catur gespielt
+        mesin   : kemarin punya saya catur gespielt
         manusia : Kemarin aku bermain catur.   (recall 0.50 prec 0.40)
 [de] sumber : So etwas passiert oft vielmehr durch Zufall als durch Vorsatz.
         mesin   : sangat anu passiert sering vielmehr melalui kesempatan saat melalui resolusi
@@ -3731,10 +3731,10 @@
         mesin   : Rühr saya bukan menyala
         manusia : Jangan sentuh aku!   (recall 0.00 prec 0.00)
 [de] sumber : Vom Mond aus ist er zu sehen.
-        mesin   : Vom bulan mati ist dia terlalu lihat
+        mesin   : Vom bulan mati adalah dia terlalu lihat
         manusia : Dari Bulan pun terlihat.   (recall 0.25 prec 0.14)
 [de] sumber : Ich bin achtundzwanzig Jahre alt.
-        mesin   : saya bin dua puluh delapan Jahre lama
+        mesin   : saya adalah dua puluh delapan Jahre lama
         manusia : Umurku dua puluh delapan tahun.   (recall 0.60 prec 0.43)
 [de] sumber : Kinder spielen gerne Fußball.
         mesin   : Kinder main tolong sepakbola
@@ -3743,8 +3743,8 @@
         mesin   : Hast kamu sudah seine perempuan gesehen
         manusia : Sudahkah kamu melihat istrinya?   (recall 0.25 prec 0.17)
 [de] sumber : Ja, ich habe ein Fahrrad.
-        mesin   : ya saya habe satu sepeda
-        manusia : Ya, aku punya sepeda.   (recall 0.50 prec 0.40)
+        mesin   : ya saya punya satu sepeda
+        manusia : Ya, aku punya sepeda.   (recall 0.75 prec 0.60)
 [de] sumber : Morgen werde ich mir einen Film ansehen.
         mesin   : subuh werde saya kita einen film pandangi
         manusia : Besok aku akan pergi menonton film.   (recall 0.17 prec 0.14)
@@ -3773,7 +3773,7 @@
         mesin   : Wasch itu sayuran
         manusia : Cucilah sayurnya!   (recall 0.00 prec 0.00)
 [de] sumber : Liebe ist wichtiger als Geld.
-        mesin   : cinta ist wichtiger saat uang
+        mesin   : cinta adalah wichtiger saat uang
         manusia : Cinta lebih penting daripada uang.   (recall 0.40 prec 0.40)
 [de] sumber : Die Kinder spielen gerne Fußball.
         mesin   : itu Kinder main tolong sepakbola
@@ -3788,35 +3788,35 @@
         mesin   : dia liest bukan tolong
         manusia : Dia tidak suka membaca.   (recall 0.25 prec 0.25)
 [de] sumber : Freiheit hat keinen Preis.
-        mesin   : kebebasan hat keinen harga
+        mesin   : kebebasan punya keinen harga
         manusia : Kebebasan itu tidak ternilai harganya.   (recall 0.20 prec 0.25)
 [de] sumber : Die Freiheit ist unbezahlbar.
-        mesin   : itu kebebasan ist unbezahlbar
+        mesin   : itu kebebasan adalah unbezahlbar
         manusia : Kebebasan itu tidak ternilai harganya.   (recall 0.40 prec 0.50)
 [de] sumber : Latein hat keine Artikel.
-        mesin   : Latein hat tak satupun artikel
+        mesin   : Latein punya tak satupun artikel
         manusia : Bahasa Latin tidak memiliki artikel.   (recall 0.20 prec 0.20)
 [de] sumber : Lob sei Gott.
         mesin   : pujian sei tuhan
         manusia : Alhamdulillah.   (recall 0.00 prec 0.00)
 [de] sumber : Grüne Energie ist auch nicht so grün.
-        mesin   : hijau tenaga ist juga bukan sangat hijau
+        mesin   : hijau tenaga adalah juga bukan sangat hijau
         manusia : Energi hijau juga tidak sehijau itu.   (recall 0.33 prec 0.29)
 [de] sumber : Was machst du normalerweise?
         mesin   : apa machst kamu biasanya
         manusia : Apa yang biasanya kamu lakukan?   (recall 0.60 prec 0.75)
 [de] sumber : Pelé ist die größte Fußballlegende aller Zeiten.
-        mesin   : Pelé ist itu größte Fußballlegende aller jaman
-        manusia : Pelé adalah legenda sepak bola terbesar sepanjang masa.   (recall 0.12 prec 0.14)
+        mesin   : Pelé adalah itu größte Fußballlegende aller jaman
+        manusia : Pelé adalah legenda sepak bola terbesar sepanjang masa.   (recall 0.25 prec 0.29)
 [de] sumber : Ich heiße Lily.
         mesin   : saya heiße Lily
         manusia : Nama saya Lily.   (recall 0.67 prec 0.67)
 [de] sumber : Mein Name ist Lily.
-        mesin   : saya nama ist Lily
+        mesin   : saya nama adalah Lily
         manusia : Nama saya Lily.   (recall 1.00 prec 0.75)
 [de] sumber : Man kann uns hier sehen.
-        mesin   : satu kann as di sini lihat
-        manusia : Di sini mereka bisa melihat kita.   (recall 0.33 prec 0.33)
+        mesin   : satu bisa as di sini lihat
+        manusia : Di sini mereka bisa melihat kita.   (recall 0.50 prec 0.50)
 [de] sumber : Um wie viel Uhr schließt das Geschäft?
         mesin   : terhadap bagaimana banyak jam schließt itu toko
         manusia : Jam berapa toko itu tutup?   (recall 0.60 prec 0.43)
@@ -3824,28 +3824,28 @@
         mesin   : saya sehe deine Aura
         manusia : Aku melihat auramu.   (recall 0.00 prec 0.00)
 [de] sumber : Tom hat einen Bleistift und zwei Äpfel.
-        mesin   : Tom hat einen pensil dan dua Äpfel
-        manusia : Tom punya sebatang pensil dan dua buah apel.   (recall 0.50 prec 0.57)
+        mesin   : Tom punya einen pensil dan dua Äpfel
+        manusia : Tom punya sebatang pensil dan dua buah apel.   (recall 0.62 prec 0.71)
 [de] sumber : Damals sprach Tom kein Französisch.
         mesin   : saat itu sprach Tom sama sekali bahasa perancis
         manusia : Saat itu Tom tidak bisa berbahasa Prancis.   (recall 0.43 prec 0.38)
 [de] sumber : Ich bin ein Star.
-        mesin   : saya bin satu jalak
+        mesin   : saya adalah satu jalak
         manusia : Aku seorang bintang.   (recall 0.00 prec 0.00)
 [de] sumber : Der Schwan ist ein Vogel.
-        mesin   : itu angsa ist satu burung
-        manusia : Angsa adalah burung.   (recall 0.67 prec 0.40)
+        mesin   : itu angsa adalah satu burung
+        manusia : Angsa adalah burung.   (recall 1.00 prec 0.60)
 [de] sumber : Ein Schwan ist ein Vogel.
-        mesin   : satu angsa ist satu burung
-        manusia : Angsa adalah burung.   (recall 0.67 prec 0.40)
+        mesin   : satu angsa adalah satu burung
+        manusia : Angsa adalah burung.   (recall 1.00 prec 0.60)
 [de] sumber : Wir kaufen ein Sofa im Möbelhaus.
         mesin   : kami ( exclusive ) membeli satu sofa di dalam Möbelhaus
         manusia : Kita membeli sofa di toko perabot.   (recall 0.50 prec 0.38)
 [de] sumber : Er ist nach Südamerika geflogen, um auf den Aconcagua zu gehen.
-        mesin   : dia ist setelah amerika selatan geflogen terhadap atas itu Aconcagua terlalu jalan
+        mesin   : dia adalah setelah amerika selatan geflogen terhadap atas itu Aconcagua terlalu jalan
         manusia : Dia terbang ke Amerika Selatan untuk mendaki gunung Aconcagua.   (recall 0.44 prec 0.33)
 [de] sumber : Ich bin Lily.
-        mesin   : saya bin Lily
+        mesin   : saya adalah Lily
         manusia : Saya Lily.   (recall 1.00 prec 0.67)
 [de] sumber : Seine Eltern sagen, dass sie kein Schweinefleisch essen.
         mesin   : seine Eltern kata bahwa mereka sama sekali daging babi makan
@@ -3863,34 +3863,34 @@
         mesin   : kami ( exclusive ) harus bekerja
         manusia : Kita harus bekerja.   (recall 0.67 prec 0.50)
 [de] sumber : Das Ticket ist kostenlos.
-        mesin   : itu karcis ist gratis
+        mesin   : itu karcis adalah gratis
         manusia : Tiketnya gratis.   (recall 0.50 prec 0.25)
 [de] sumber : Ich weiß nicht, wer ein Spion ist und wer nicht.
-        mesin   : saya putih bukan siapa satu mata-mata ist dan siapa bukan
+        mesin   : saya putih bukan siapa satu mata-mata adalah dan siapa bukan
         manusia : Aku tidak tahu siapa yang mata-mata dan siapa yang bukan.   (recall 0.55 prec 0.55)
 [de] sumber : Bis wie spät kann man die Begrüßungsform „Guten Morgen!“ benutzen?
-        mesin   : di sebelah ... bagaimana terlambat kann satu itu Begrüßungsform Guten subuh memakai
-        manusia : Sampai kapan kita bisa menggunakan sapaan "Selamat pagi"?   (recall 0.00 prec 0.00)
+        mesin   : di sebelah ... bagaimana terlambat bisa satu itu Begrüßungsform Guten subuh memakai
+        manusia : Sampai kapan kita bisa menggunakan sapaan "Selamat pagi"?   (recall 0.12 prec 0.09)
 [de] sumber : Er arbeitete, arbeitete, arbeitete und starb.
         mesin   : dia arbeitete arbeitete arbeitete dan starb
         manusia : Dia bekerja, bekerja, bekerja, lalu meninggal.   (recall 0.17 prec 0.17)
 [de] sumber : Ist das deiner Meinung nach Grün oder Blau?
-        mesin   : Ist itu deiner opini setelah hijau atau biru
+        mesin   : adalah itu deiner opini setelah hijau atau biru
         manusia : Menurutmu ini hijau atau biru?   (recall 0.60 prec 0.38)
 [de] sumber : Was meinst du, ist das Grün oder Blau?
-        mesin   : apa meinst kamu ist itu hijau atau biru
+        mesin   : apa meinst kamu adalah itu hijau atau biru
         manusia : Menurutmu ini hijau atau biru?   (recall 0.60 prec 0.38)
 [de] sumber : Was meinst du, ist das grün oder blau?
-        mesin   : apa meinst kamu ist itu hijau atau biru
+        mesin   : apa meinst kamu adalah itu hijau atau biru
         manusia : Menurutmu ini hijau atau biru?   (recall 0.60 prec 0.38)
 [de] sumber : Ist das deiner Meinung nach grün oder blau?
-        mesin   : Ist itu deiner opini setelah hijau atau biru
+        mesin   : adalah itu deiner opini setelah hijau atau biru
         manusia : Menurutmu ini hijau atau biru?   (recall 0.60 prec 0.38)
 [de] sumber : Das Buch ist purpurrot.
-        mesin   : itu buku ist merah padam
+        mesin   : itu buku adalah merah padam
         manusia : Bukunya berwarna ungu.   (recall 0.00 prec 0.00)
 [de] sumber : Welcher Exoplanet ist uns am nächsten?
-        mesin   : yang mana Exoplanet ist as am nächsten
+        mesin   : yang mana Exoplanet adalah as am nächsten
         manusia : Apa eksoplanet yang paling dekat dengan kita?   (recall 0.14 prec 0.14)
 [de] sumber : Nach dem Termin mit dem Therapeuten fühlt sie sich jetzt beruhigt.
         mesin   : setelah ke tanggal bersama ke Therapeuten fühlt mereka sich sekarang beruhigt
@@ -3899,7 +3899,7 @@
         mesin   : saya dwigol kamu terlalu nol
         manusia : Aku tidak memaksamu melakukan apa pun.   (recall 0.00 prec 0.00)
 [de] sumber : Ist das deiner Meinung nach blau oder grün?
-        mesin   : Ist itu deiner opini setelah biru atau hijau
+        mesin   : adalah itu deiner opini setelah biru atau hijau
         manusia : Menurutmu ini hijau atau biru?   (recall 0.60 prec 0.38)
 [de] sumber : All dies geschieht aus Rache.
         mesin   : semua ini geschieht mati balas dendam
@@ -3929,46 +3929,46 @@
         mesin   : Tom hatte sebuah hipoglikemia
         manusia : Tom mengalami hipoglikemia.   (recall 0.67 prec 0.50)
 [de] sumber : Leider habe ich keinen Fahrschein.
-        mesin   : sayangnya habe saya keinen tiket
-        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.40 prec 0.40)
+        mesin   : sayangnya punya saya keinen tiket
+        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.60 prec 0.60)
 [de] sumber : Leider habe ich keine Eintrittskarte.
-        mesin   : sayangnya habe saya tak satupun karcis
-        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.20 prec 0.17)
+        mesin   : sayangnya punya saya tak satupun karcis
+        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.40 prec 0.33)
 [de] sumber : Wir sind drei Geschwister.
-        mesin   : kami ( exclusive ) sind tiga kakak
+        mesin   : kami ( exclusive ) adalah tiga kakak
         manusia : Kami tiga bersaudara.   (recall 0.67 prec 0.40)
 [de] sumber : Tom will sich nicht von Maria anfassen lassen.
-        mesin   : Tom will sich bukan tentang mariam menyentuh tinggal
-        manusia : Tom tidak ingin Mary menyentuhnya.   (recall 0.20 prec 0.12)
+        mesin   : Tom ingin sich bukan tentang mariam menyentuh tinggal
+        manusia : Tom tidak ingin Mary menyentuhnya.   (recall 0.40 prec 0.25)
 [de] sumber : Tom will nicht, daß Maria ihn anfaßt.
-        mesin   : Tom will bukan daß mariam ihn anfaßt
-        manusia : Tom tidak ingin Mary menyentuhnya.   (recall 0.20 prec 0.14)
+        mesin   : Tom ingin bukan daß mariam ihn anfaßt
+        manusia : Tom tidak ingin Mary menyentuhnya.   (recall 0.40 prec 0.29)
 [de] sumber : Auf einmal verschlechterte sich das Wetter.
         mesin   : atas einmal verschlechterte sich itu cuaca
         manusia : Tiba-tiba cuaca memburuk.   (recall 0.25 prec 0.17)
 [de] sumber : Diese Wohnungen sind speziell für junge Familien konzipiert.
-        mesin   : ini Wohnungen sind khusus untuk anak laki-laki Familien konzipiert
+        mesin   : ini Wohnungen adalah khusus untuk anak laki-laki Familien konzipiert
         manusia : Apartemen-apartemen ini didesain khusus untuk keluarga muda.   (recall 0.38 prec 0.30)
 [de] sumber : Leider habe ich keine Fahrkarte.
-        mesin   : sayangnya habe saya tak satupun tiket
-        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.40 prec 0.33)
+        mesin   : sayangnya punya saya tak satupun tiket
+        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.60 prec 0.50)
 [de] sumber : Leider habe ich kein Ticket.
-        mesin   : sayangnya habe saya sama sekali karcis
-        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.20 prec 0.17)
+        mesin   : sayangnya punya saya sama sekali karcis
+        manusia : Sayangnya, aku tidak punya tiket.   (recall 0.40 prec 0.33)
 [de] sumber : Russland braucht einen neuen Präsidenten.
         mesin   : rusia braucht einen neuen Präsidenten
         manusia : Rusia butuh presiden baru.   (recall 0.25 prec 0.20)
 [de] sumber : Ich kann nicht pieseln, wenn du mich anschaust.
-        mesin   : saya kann bukan pieseln ketika kamu saya anschaust
-        manusia : Aku tidak bisa kencing kalau kamu melihatku.   (recall 0.14 prec 0.12)
+        mesin   : saya bisa bukan pieseln ketika kamu saya anschaust
+        manusia : Aku tidak bisa kencing kalau kamu melihatku.   (recall 0.29 prec 0.25)
 [de] sumber : Ich habe nichts hinzugefügt.
-        mesin   : saya habe nol hinzugefügt
+        mesin   : saya punya nol hinzugefügt
         manusia : Aku tidak menambah apa-apa.   (recall 0.00 prec 0.00)
 [de] sumber : Ich sehe den Himmel.
         mesin   : saya sehe itu langit
         manusia : Saya melihat langit.   (recall 0.67 prec 0.50)
 [de] sumber : Wer ist seine Frau?
-        mesin   : siapa ist seine perempuan
+        mesin   : siapa adalah seine perempuan
         manusia : Siapa istrinya?   (recall 0.50 prec 0.25)
 [de] sumber : Er spricht perfekt Griechisch.
         mesin   : dia spricht sempurna yunani
@@ -3977,10 +3977,10 @@
         mesin   : kamu bist saya
         manusia : Kamu atau aku?   (recall 0.33 prec 0.33)
 [de] sumber : Otto ist acht und Anna zehn Jahre alt.
-        mesin   : Otto ist delapan dan Anna sepuluh Jahre lama
+        mesin   : Otto adalah delapan dan Anna sepuluh Jahre lama
         manusia : Otto umur delapan tahun, Anna sepuluh.   (recall 0.67 prec 0.50)
 [de] sumber : Otto ist acht Jahre alt und Anna zehn.
-        mesin   : Otto ist delapan Jahre lama dan Anna sepuluh
+        mesin   : Otto adalah delapan Jahre lama dan Anna sepuluh
         manusia : Otto umur delapan tahun, Anna sepuluh.   (recall 0.67 prec 0.50)
 [de] sumber : Warum brauchen Sie Kleingeld?
         mesin   : mengapa memerlukan mereka uang receh
@@ -3989,7 +3989,7 @@
         mesin   : mengapa braucht satu uang receh
         manusia : Kenapa kamu membutuhkan uang kembalian?   (recall 0.20 prec 0.20)
 [de] sumber : Mein Haus ist schmutzig.
-        mesin   : saya rumah ist kotor
+        mesin   : saya rumah adalah kotor
         manusia : Rumahku kotor.   (recall 0.50 prec 0.25)
 [de] sumber : Sie verkaufen kein Obst.
         mesin   : mereka jual sama sekali buah
@@ -3998,16 +3998,16 @@
         mesin   : kamu musst kamu kurang ke makan itu Hände cuci
         manusia : Kamu harus cuci tangan sebelum makan.   (recall 0.50 prec 0.33)
 [de] sumber : Tiere sind keine Menschen.
-        mesin   : Tiere sind tak satupun rakyat
+        mesin   : Tiere adalah tak satupun rakyat
         manusia : Binatang itu bukan manusia.   (recall 0.00 prec 0.00)
 [de] sumber : Ich habe keinen Hunger. Ich habe gerade zu Mittag gegessen.
-        mesin   : saya habe keinen lapar saya habe lurus terlalu siang gegessen
+        mesin   : saya punya keinen lapar saya punya lurus terlalu siang gegessen
         manusia : Saya tidak lapar. Saya baru saja makan siang.   (recall 0.50 prec 0.40)
 [de] sumber : Dieses Wörterbuch ist nicht sehr gut.
-        mesin   : ini kamus ist bukan sangat baik
+        mesin   : ini kamus adalah bukan sangat baik
         manusia : Kamus ini tidak begitu bagus.   (recall 0.40 prec 0.33)
 [de] sumber : Dein Mann ist nicht gestorben; er lebt noch.
-        mesin   : kamu suami ist bukan mati dia lebt masih
+        mesin   : kamu suami adalah bukan mati dia lebt masih
         manusia : Suamimu belum mati, dia masih hidup.   (recall 0.50 prec 0.38)
 [de] sumber : Ihr müsst arbeiten.
         mesin   : kalian müsst bekerja
@@ -4020,17 +4020,17 @@
         manusia : Saya tidak akan membeli buku ini.   (recall 0.67 prec 0.67)
 
 === REKAP ===
-ar   n=101 · recall 0.271 · prec 0.258 · cocok-persis 0
-de   n=100 · recall 0.350 · prec 0.286 · cocok-persis 0
-fr   n=100 · recall 0.322 · prec 0.219 · cocok-persis 0
-hi   n=104 · recall 0.344 · prec 0.263 · cocok-persis 0
-ja   n=101 · recall 0.323 · prec 0.392 · cocok-persis 0
-ko   n=105 · recall 0.344 · prec 0.381 · cocok-persis 0
+ar   n=101 · recall 0.288 · prec 0.273 · cocok-persis 0
+de   n=100 · recall 0.378 · prec 0.308 · cocok-persis 0
+fr   n=100 · recall 0.335 · prec 0.230 · cocok-persis 0
+hi   n=104 · recall 0.354 · prec 0.270 · cocok-persis 0
+ja   n=101 · recall 0.327 · prec 0.397 · cocok-persis 0
+ko   n=105 · recall 0.359 · prec 0.393 · cocok-persis 0
 ms   n=109 · recall 0.109 · prec 0.105 · cocok-persis 0
-ru   n=100 · recall 0.136 · prec 0.136 · cocok-persis 0
+ru   n=100 · recall 0.160 · prec 0.168 · cocok-persis 0
 th   n=114 · recall 0.389 · prec 0.323 · cocok-persis 0
-tl   n=102 · recall 0.436 · prec 0.398 · cocok-persis 13
-tr   n=100 · recall 0.258 · prec 0.295 · cocok-persis 0
-vi   n=101 · recall 0.387 · prec 0.287 · cocok-persis 0
-zh   n=102 · recall 0.188 · prec 0.112 · cocok-persis 0
-TOTAL n=1339 · recall 0.297 · prec 0.266 · cocok-persis 13
+tl   n=102 · recall 0.467 · prec 0.437 · cocok-persis 13
+tr   n=100 · recall 0.276 · prec 0.312 · cocok-persis 0
+vi   n=101 · recall 0.399 · prec 0.297 · cocok-persis 0
+zh   n=102 · recall 0.199 · prec 0.120 · cocok-persis 0
+TOTAL n=1339 · recall 0.311 · prec 0.279 · cocok-persis 13
