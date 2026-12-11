@@ -5,11 +5,11 @@
         mesin   : saya tidak tahu bahwa dia di mana
         manusia : Aku tidak tahu dia di mana.   (recall 0.83 prec 0.71)
 [th] sumber : ฉันจะไม่ซื้อหนังสือเล่มนี่
-        mesin   : saya akan tidak membeli buku ini
-        manusia : Saya tidak akan membeli buku ini.   (recall 1.00 prec 1.00)
+        mesin   : saya akan tidak membeli huruf ini
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.83 prec 0.83)
 [th] sumber : ผมจะไม่ซื้อหนังสือเล่มนี่
-        mesin   : saya akan tidak membeli buku ini
-        manusia : Saya tidak akan membeli buku ini.   (recall 1.00 prec 1.00)
+        mesin   : saya akan tidak membeli huruf ini
+        manusia : Saya tidak akan membeli buku ini.   (recall 0.83 prec 0.83)
 [th] sumber : โอ๊ย! เขาเป็นอะไร ทำไมเดินกะเผลกแบบนั้น?
         mesin   : aduh ! dia kena apa mengapa jalan cupu begitu ?
         manusia : Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu?   (recall 0.33 prec 0.38)
@@ -20,8 +20,8 @@
         mesin   : kamu kata begitu maksudnya apa ?
         manusia : Apa maksudmu berkata begitu?   (recall 0.50 prec 0.40)
 [th] sumber : เด็กคนนั้นพูดได้เร็วมาก
-        mesin   : muda orang itu kata boleh dini sangat
-        manusia : Anak itu cepat bisa ngomong.   (recall 0.20 prec 0.14)
+        mesin   : anak orang itu kata boleh cepat banyak
+        manusia : Anak itu cepat bisa ngomong.   (recall 0.60 prec 0.43)
 [th] sumber : เขาเพิ่งออกไปเมื่อกี้นี้
         mesin   : dia baru jalan keluar pergi barusan
         manusia : Dia barusan pergi.   (recall 1.00 prec 0.50)
@@ -29,13 +29,13 @@
         mesin   : dia pindah alamat sering karena kerjaan rumah andi dia tidak tentu
         manusia : Dia sering pindah-pindah tempat tinggal karena kerjanya nggak tetap.   (recall 0.40 prec 0.36)
 [th] sumber : รองเท้าคู่นี้ทนทาน เพราะทำจากหนังแท้
-        mesin   : sepatu rata ini thanathan karena buat berangkat kulit tulen
+        mesin   : sepatu rata ini thanathan karena buat nipah kulit tulen
         manusia : Sepatu ini tahan lama karena terbuat dari kulit asli.   (recall 0.44 prec 0.44)
 [th] sumber : อย่าเหวี่ยงมีดนั้นต่อหน้าฉัน
         mesin   : jangan gips pisau itu tona saya
         manusia : Jangan mainin pisau itu di depan gue.   (recall 0.43 prec 0.50)
 [th] sumber : เด็กผู้หญิงเหล่านั้นสวมชุดประจำชาติคาดาซาน
-        mesin   : gadis elanan suam seri nasional kha da san
+        mesin   : anak perempuan elanan suam seri nasional kha da san
         manusia : Cewek-cewek itu pakai baju tradisional Kadazan.   (recall 0.00 prec 0.00)
 [th] sumber : ถ้ามีอาการบวมน้ำ ต้องไปรับการรักษา
         mesin   : kalau punya gejala buamnam seharusnya pergi menerima pengobatan
@@ -74,8 +74,8 @@
         mesin   : saya nama thom
         manusia : Nama saya Tom.   (recall 0.67 prec 0.67)
 [ja] sumber : この仕事はたいへんだ。
-        mesin   : ini kerjaan taihen ada titik
-        manusia : Pekerjaan itu sangat sulit.   (recall 0.00 prec 0.00)
+        mesin   : ini pekerjaan taihen ada titik
+        manusia : Pekerjaan itu sangat sulit.   (recall 0.25 prec 0.20)
 [zh] sumber : 这本字典不太好。
         mesin   : zhe ben zheben kamus bu tai hao butaihao bu taihao butai hao 。
         manusia : Kamus ini tidak begitu bagus.   (recall 0.20 prec 0.08)
@@ -104,7 +104,7 @@
         mesin   : hai stor berapa baje tertutup hota
         manusia : Jam berapa toko itu tutup?   (recall 0.20 prec 0.17)
 [hi] sumber : मेरी आत्मा आकाश में है।
-        mesin   : mariam hantu langit dalam hai.
+        mesin   : mariam jiwa langit dalam hai.
         manusia : Jiwaku di angkasa.   (recall 0.00 prec 0.00)
 [hi] sumber : तेरे कम्प्यूटर का पासवर्ड क्या है?
         mesin   : tere hai kampyutar apa kata sandi apa
@@ -113,7 +113,7 @@
         mesin   : tumhare hai kampyutar apa kata sandi apa
         manusia : Apa kata sandi komputermu?   (recall 0.75 prec 0.43)
 [vi] sumber : Ông từ đâu đến?
-        mesin   : tuan kata mana datang
+        mesin   : kakek sejak mana datang
         manusia : Kamu dari mana?   (recall 0.33 prec 0.25)
 [tl] sumber : Nasa kahon sa ilalim ng mesa ang aso.
         mesin   : Nasa kotak di dalam ilalim rumah andi meja si anjing
@@ -128,19 +128,19 @@
         mesin   : Ronald masih tembang
         manusia : Ronald masih jomblo.   (recall 0.67 prec 0.67)
 [ms] sumber : Jika seseorang mengidap penyakit beri-beri dia mestilah mendapatkan rawatan.
-        mesin   : jika seseorang mengidap penyakit beri beri dia mestilah mendapatkan perawatan
+        mesin   : jika seseorang mengidap penyakit beri beri dia mestilah mendapatkan penanganan
         manusia : Kalau seseorang bengkak karena cairan, harus segera berobat.   (recall 0.12 prec 0.10)
 [ms] sumber : Kita mesti berhati-hati apabila menyeberangi jalan raya.
         mesin   : kita mesti berhati hati apabila menyeberangi jalan besar
         manusia : Kita harus berhati-hati saat menyeberang jalan.   (recall 0.57 prec 0.50)
 [ms] sumber : Kalau kita orang yang jujur tentunya mendapat ramai kawan.
-        mesin   : jika kita orang yang jujur tentunya mendapat sibuk teman
-        manusia : Kalau kita jujur, pasti punya banyak teman.   (recall 0.43 prec 0.33)
+        mesin   : jika kita orang yang jujur tentunya mendapat banyak teman
+        manusia : Kalau kita jujur, pasti punya banyak teman.   (recall 0.57 prec 0.44)
 [ms] sumber : Mereka menentukan tarikh perkahwinan mereka.
         mesin   : mereka menentukan tanggal pernikahan mereka
         manusia : Mereka lagi nentuin tanggal nikahan mereka.   (recall 0.50 prec 0.60)
 [ms] sumber : Semua pakaian saya yang cantik musnah sama sekali setelah rumah kami terbakar.
-        mesin   : semua pakaian saya yang indah musnah sama sekali setelah rumah kami terbakar
+        mesin   : seluruh pakaian saya yang cantik musnah sama sekali setelah rumah kami terbakar
         manusia : Semua pakaian saya yang cantik ikut musnah saat rumah kami terbakar.   (recall 0.73 prec 0.67)
 [ms] sumber : Nama mereka sama.
         mesin   : nama mereka sama
@@ -152,11 +152,11 @@
 === REKAP ===
 ar   n=1 · recall 0.333 · prec 0.333 · cocok-persis 0
 hi   n=4 · recall 0.425 · prec 0.256 · cocok-persis 0
-ja   n=1 · recall 0.000 · prec 0.000 · cocok-persis 0
+ja   n=1 · recall 0.250 · prec 0.200 · cocok-persis 0
 ko   n=5 · recall 0.580 · prec 0.700 · cocok-persis 0
-ms   n=9 · recall 0.621 · prec 0.604 · cocok-persis 0
-th   n=24 · recall 0.437 · prec 0.359 · cocok-persis 0
+ms   n=9 · recall 0.637 · prec 0.617 · cocok-persis 0
+th   n=24 · recall 0.440 · prec 0.357 · cocok-persis 0
 tl   n=2 · recall 0.556 · prec 0.477 · cocok-persis 0
 vi   n=1 · recall 0.333 · prec 0.250 · cocok-persis 0
 zh   n=2 · recall 0.300 · prec 0.125 · cocok-persis 0
-TOTAL n=49 · recall 0.471 · prec 0.416 · cocok-persis 0
+TOTAL n=49 · recall 0.480 · prec 0.421 · cocok-persis 0

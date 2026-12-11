@@ -196,6 +196,7 @@ def muat(kode):
                 for w in kata2:
                     label[_kunci(kode, w)] = jenis
     kandidat = {}
+    pilihan = {}
     pos = {}
     d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
     if os.path.isdir(d):
@@ -208,6 +209,8 @@ def muat(kode):
                         continue
                     if r.get("kandidat"):
                         kandidat[_kunci(kode, r["kata"])] = r["kandidat"]
+                    if r.get("terpilih"):
+                        pilihan[_kunci(kode, r["kata"])] = r["terpilih"]
     pd = os.path.join(KAMUS, "04-tata-bahasa", "mesin")
     pos_id = {}
     for f in sorted(os.listdir(pd)):
@@ -223,7 +226,7 @@ def muat(kode):
                 continue
             if r.get("golongan"):
                 target[_kunci(kode, r["kata"])] = set(r["golongan"])
-    _CACHE[kode] = (bank, label, kandidat, pos, pos_id)
+    _CACHE[kode] = (bank, label, kandidat, pilihan, pos, pos_id)
     return _CACHE[kode]
 
 
@@ -279,27 +282,33 @@ def _tag(kode, tokens):
                 gol = [peta.get(fl[:1]) for _, fl in hasil]
     except Exception:
         pass
-    bank, label, kandidat, pos, pos_id = muat(kode)
+    bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     return [g or _gol_urut(pos.get(_kunci(kode, x))) for g, x in zip(gol, tokens)]
 
 
 def _pilih(kode, k, g):
-    """Padanan terbaik utk kata ber-golongan POS sumber g (golongan Indonesia)."""
-    bank, label, kandidat, pos, pos_id = muat(kode)
+    """Padanan terbaik — hierarki bukti: arti bank (kurasi) >= terpilih (gloss-sense)
+    > kandidat POS-cocok > kandidat-1. Tagger POS bisa salah; jangan tinggalkan
+    arti sah hanya karena satu tebakan POS bertentangan bila bukti gloss
+    mendukung arti (kasus เด็ก: arti 'anak' nyaris diganti 'muda')."""
+    bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     arti = bank.get(k, ("", ""))[1]
     arti = "" if arti == "\u2014" else arti.split(",")[0].strip()
     kand = [str(c).split(",")[0].strip() for c in kandidat.get(k, [])]
-    if arti:                                         # 2a: arti sah bank bila tak ada konflik POS
-        g_id = pos_id.get(norm(arti), set())
-        if not g or not g_id or g in g_id:
-            return arti
-    if g and kand:                                   # 2b: kandidat POS-cocok (bank konflik POS)
+    ter = pilihan.get(k)
+    g_id = pos_id.get(norm(arti), set()) if arti else set()
+    konflik = bool(g and g_id and g not in g_id)
+    if arti and (not konflik or ter == arti):
+        return arti                              # arti sah menang (gloss setuju / tanpa konflik)
+    if ter and ter != arti:
+        return ter                               # bukti gloss menunjuk sense lain
+    if g and kand:                               # kandidat POS-cocok
         for c in kand:
             if g in pos_id.get(norm(c), set()):
                 return c
-    if kand:                                         # 2c: kandidat peringkat 1
+    if kand:
         return kand[0]
-    return arti or None                              # 2d: jaring pengaman
+    return arti or None
 
 
 def _reorder(kode, kata):
@@ -322,7 +331,7 @@ def _reorder(kode, kata):
 
 def terjemahkan(teks: str, kode: str) -> str:
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
-    bank, label, kandidat, pos, pos_id = muat(kode)
+    bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     keluar = []
     for baris in teks.splitlines():
         ko = _ko_baca(baris) if kode == "ko" else None

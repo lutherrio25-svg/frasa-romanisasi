@@ -394,7 +394,7 @@
 {"kata": "молчуном", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of молчу́н (molčún)"}
 {"kata": "молчуны", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative plural of молчу́н (molčún)"}
 {"kata": "молы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of мол (mol)"}
-{"kata": "моль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mol", "ngengat", "gegat"], "gloss_en": "clothes moth (Tineidae)"}
+{"kata": "моль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mol", "ngengat", "gegat"], "gloss_en": "clothes moth (Tineidae)", "terpilih": "ngengat"}
 {"kata": "мольба", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plea, request, entreaty, supplication"}
 {"kata": "мольба́", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["doa", "sembahyang", "salat", "solat"]}
 {"kata": "мольбам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of мольба́ (molʹbá)"}
@@ -493,7 +493,7 @@
 {"kata": "монастырями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of монасты́рь (monastýrʹ)"}
 {"kata": "монастырях", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of монасты́рь (monastýrʹ)"}
 {"kata": "монастырём", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of монасты́рь (monastýrʹ)"}
-{"kata": "монах", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rahib", "biksu"], "gloss_en": "monk"}
+{"kata": "монах", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rahib", "biksu"], "gloss_en": "monk", "terpilih": "rahib"}
 {"kata": "монаха", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of мона́х (monáx)"}
 {"kata": "монахам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of мона́х (monáx)"}
 {"kata": "монахами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of мона́х (monáx)"}
@@ -720,7 +720,7 @@
 {"kata": "монстер", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of монсте́ра (monstéra)"}
 {"kata": "монстера", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "monstera (plant of the genus Monstera, endemic to Central and South America, some species of which are commonly used as houseplants)"}
 {"kata": "монстеры", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of монсте́ра (monstéra):"}
-{"kata": "монстр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buas", "monster", "miring"], "gloss_en": "monster (a terrifying and dangerous creature)"}
+{"kata": "монстр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buas", "monster", "miring"], "gloss_en": "monster (a terrifying and dangerous creature)", "terpilih": "monster"}
 {"kata": "монстра", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of монстр (monstr)"}
 {"kata": "монстрам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of монстр (monstr)"}
 {"kata": "монстрами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of монстр (monstr)"}
@@ -818,7 +818,7 @@
 {"kata": "мораторий", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "moratorium"}
 {"kata": "мораторию", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of морато́рий (moratórij)"}
 {"kata": "моратория", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of морато́рий (moratórij)"}
-{"kata": "морг", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rumah mayat", "kamar mayat"], "gloss_en": "morgue"}
+{"kata": "морг", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rumah mayat", "kamar mayat"], "gloss_en": "morgue", "terpilih": "rumah mayat"}
 {"kata": "морга", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of морг (morg)"}
 {"kata": "морга́ние", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mengedipkan"]}
 {"kata": "морга́ть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mengedipkan"]}
@@ -1448,7 +1448,7 @@
 {"kata": "мотыльков", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative plural of мотылёк (motyljók)"}
 {"kata": "мотыльком", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of мотылёк (motyljók)"}
 {"kata": "мотыльку", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of мотылёк (motyljók)"}
-{"kata": "мотылёк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kupu-kupu", "rama-rama", "ngengat", "gegat"], "gloss_en": "moth (the small variety that swarms at night)"}
+{"kata": "мотылёк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kupu-kupu", "rama-rama", "ngengat", "gegat"], "gloss_en": "moth (the small variety that swarms at night)", "terpilih": "ngengat"}
 {"kata": "мотя", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "a diminutive, Motya, of the female given names Матрёна (Matrjóna) and Матильда (Matilʹda)"}
 {"kata": "мох", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lumut"], "gloss_en": "moss"}
 {"kata": "моха", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of мох (mox)"}
@@ -1530,7 +1530,7 @@
 {"kata": "мочой", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of моча́ (močá)"}
 {"kata": "мочу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "accusative singular of моча́ (močá)"}
 {"kata": "мочусь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular present indicative imperfective of мочи́ться (močítʹsja)"}
-{"kata": "мочь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["boleh", "dapat", "bisa"], "gloss_en": "can, be able to"}
+{"kata": "мочь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["boleh", "dapat", "bisa"], "gloss_en": "can, be able to", "terpilih": "boleh"}
 {"kata": "моше́нник", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["maling", "bajingan", "penipu", "pecundang"]}
 {"kata": "моше́нница", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["penipu", "bajingan", "pecundang"]}
 {"kata": "моше́нничать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["menipu", "mengecoh"]}
@@ -1694,7 +1694,7 @@
 {"kata": "мстителям", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of мсти́тель (mstítelʹ)"}
 {"kata": "мстителями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of мсти́тель (mstítelʹ)"}
 {"kata": "мстителях", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of мсти́тель (mstítelʹ)"}
-{"kata": "мстить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["balas dendam", "pembalasan"], "gloss_en": "to avenge, to revenge, to retaliate (to take vengeance)"}
+{"kata": "мстить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["balas dendam", "pembalasan"], "gloss_en": "to avenge, to revenge, to retaliate (to take vengeance)", "terpilih": "balas dendam"}
 {"kata": "мстишь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular present indicative imperfective of мстить (mstitʹ)"}
 {"kata": "мстя", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of мстить (mstitʹ)"}
 {"kata": "мстят", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of мстить (mstitʹ)"}
@@ -1735,7 +1735,7 @@
 {"kata": "му́чить impf or му́чать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nyeri", "sakit"]}
 {"kata": "муда", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of мудо́ (mudó):"}
 {"kata": "муда́к", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["goblok", "brengsek", "keparat", "palkon", "bedebah", "cukimai"]}
-{"kata": "мудак", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bajingan", "brengsek", "keparat"], "gloss_en": "horse's ass, asshole, dickhead"}
+{"kata": "мудак", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bajingan", "brengsek", "keparat"], "gloss_en": "horse's ass, asshole, dickhead", "terpilih": "brengsek"}
 {"kata": "мудака", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of муда́к (mudák)"}
 {"kata": "мудакам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of муда́к (mudák)"}
 {"kata": "мудаками", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of муда́к (mudák)"}
@@ -1792,7 +1792,7 @@
 {"kata": "мудрый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "wise"}
 {"kata": "мудрят", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of мудри́ть (mudrítʹ)"}
 {"kata": "мудями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of муде́ (mudé)"}
-{"kata": "муж", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pria", "laki-laki", "suami"], "gloss_en": "husband"}
+{"kata": "муж", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pria", "laki-laki", "suami"], "gloss_en": "husband", "terpilih": "suami"}
 {"kata": "муж и жена́", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["suami istri", "laki bini"]}
 {"kata": "мужа", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of муж (muž)"}
 {"kata": "мужам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of муж (muž)"}
@@ -2681,7 +2681,7 @@
 {"kata": "мыслишки", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of мысли́шка (myslíška):"}
 {"kata": "мыслишку", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "accusative singular of мысли́шка (myslíška)"}
 {"kata": "мыслишь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular present indicative imperfective of мы́слить (mýslitʹ)"}
-{"kata": "мысль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pikir", "fikir", "pikiran", "ide"], "gloss_en": "thought"}
+{"kata": "мысль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pikir", "fikir", "pikiran", "ide"], "gloss_en": "thought", "terpilih": "pikir"}
 {"kata": "мыслью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of мысль (myslʹ)"}
 {"kata": "мыслю", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular present indicative imperfective of мы́слить (mýslitʹ)"}
 {"kata": "мысля", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of мы́слить (mýslitʹ)"}
@@ -2774,7 +2774,7 @@
 {"kata": "мышцей", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of мы́шца (mýšca)"}
 {"kata": "мышцу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "accusative singular of мы́шца (mýšca)"}
 {"kata": "мышцы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of мы́шца (mýšca)"}
-{"kata": "мышь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tikus", "mouse komputer", "tetikus", "mencit"], "gloss_en": "mouse (animal)"}
+{"kata": "мышь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tikus", "mouse komputer", "tetikus", "mencit"], "gloss_en": "mouse (animal)", "terpilih": "tikus"}
 {"kata": "мышью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of мышь (myšʹ)"}
 {"kata": "мышьяк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "arsenic"}
 {"kata": "мышьяка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of мышья́к (myšʹják)"}
@@ -3024,7 +3024,7 @@
 {"kata": "мёрзнете", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person plural present indicative imperfective of мёрзнуть (mjórznutʹ)"}
 {"kata": "мёрзну", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular present indicative imperfective of мёрзнуть (mjórznutʹ)"}
 {"kata": "мёрзнут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of мёрзнуть (mjórznutʹ)"}
-{"kata": "мёрзнуть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["membeku", "membekukan", "beku"], "gloss_en": "to freeze, to feel cold"}
+{"kata": "мёрзнуть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["membeku", "membekukan", "beku"], "gloss_en": "to freeze, to feel cold", "terpilih": "membeku"}
 {"kata": "мёртв", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short masculine singular of мёртвый (mjórtvyj)"}
 {"kata": "мёртвая пе́тля", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["gelung", "simpal"]}
 {"kata": "мёртвая петля́", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["gelung", "simpal"]}
@@ -3036,7 +3036,7 @@
 {"kata": "мёртвому", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of мёртвый (mjórtvyj)"}
 {"kata": "мёртвы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short plural of мёртвый (mjórtvyj)"}
 {"kata": "мёртвые", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["meninggal", "meninggal dunia", "almarhum", "wafat", "mangkat", "almarhumah"], "gloss_en": "nominative plural of мёртвый (mjórtvyj)"}
-{"kata": "мёртвый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mati", "meninggal", "mayat", "jenazah", "batang", "meninggal dunia"], "gloss_en": "dead"}
+{"kata": "мёртвый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mati", "meninggal", "mayat", "jenazah", "batang", "meninggal dunia"], "gloss_en": "dead", "terpilih": "mati"}
 {"kata": "мёртвый час", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["siesta"]}
 {"kata": "мёртвый язы́к", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bahasa mati"]}
 {"kata": "мёртвым", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of мёртвый (mjórtvyj):"}
@@ -4647,7 +4647,7 @@
 {"kata": "надёжна", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short feminine singular of надёжный (nadjóžnyj)"}
 {"kata": "надёжно", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "reliably (in a reliable manner)"}
 {"kata": "надёжности", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of надёжность (nadjóžnostʹ):"}
-{"kata": "надёжность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["keselamatan", "keamanan", "reliabilitas", "keterandalan", "keandalan"], "gloss_en": "reliability; trustworthiness; dependability; security"}
+{"kata": "надёжность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["keselamatan", "keamanan", "reliabilitas", "keterandalan", "keandalan"], "gloss_en": "reliability; trustworthiness; dependability; security", "terpilih": "keselamatan"}
 {"kata": "надёжны", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short plural of надёжный (nadjóžnyj)"}
 {"kata": "надёжный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nyenyak", "lelap", "bunyi", "øresund", "brankas", "mengamankan"], "gloss_en": "reliable, dependable, trustworthy"}
 {"kata": "нае́вшийся", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kenyang"]}
@@ -5657,7 +5657,7 @@
 {"kata": "накупит", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular future indicative perfective of накупи́ть (nakupítʹ)"}
 {"kata": "накупить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to buy (a quantity of)"}
 {"kata": "накуплю", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular future indicative perfective of накупи́ть (nakupítʹ)"}
-{"kata": "нал", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tunai", "kontan", "kes"], "gloss_en": "clipping of нали́чные (nalíčnyje): cash, money"}
+{"kata": "нал", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tunai", "kontan", "kes"], "gloss_en": "clipping of нали́чные (nalíčnyje): cash, money", "terpilih": "kontan"}
 {"kata": "нала", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of нал (nal)"}
 {"kata": "нала́дка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["penalaan"]}
 {"kata": "налага́ть табу́", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pemali", "pantangan", "pantang"]}
@@ -5980,7 +5980,7 @@
 {"kata": "нальёт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular future indicative perfective of нали́ть (nalítʹ)"}
 {"kata": "нальёшь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular future indicative perfective of нали́ть (nalítʹ)"}
 {"kata": "наляжет", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular future indicative perfective of нале́чь (naléčʹ)"}
-{"kata": "налёт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["penggerebekan", "razia"], "gloss_en": "raid, foray, incursion (a sudden, rapid attack by a mobile force)"}
+{"kata": "налёт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["penggerebekan", "razia"], "gloss_en": "raid, foray, incursion (a sudden, rapid attack by a mobile force)", "terpilih": "penggerebekan"}
 {"kata": "налёта", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of налёт (naljót)"}
 {"kata": "налёте", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of налёт (naljót)"}
 {"kata": "налётов", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of налёт (naljót)"}
@@ -6201,7 +6201,7 @@
 {"kata": "намыливая", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of намы́ливать (namýlivatʹ)"}
 {"kata": "намылить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to soap, to soap up"}
 {"kata": "намюр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Namur (a city in Belgium)"}
-{"kata": "намёк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["alusi", "kiasan", "kilatan", "petunjuk", "wejang"], "gloss_en": "hint, suggestion"}
+{"kata": "намёк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["alusi", "kiasan", "kilatan", "petunjuk", "wejang"], "gloss_en": "hint, suggestion", "terpilih": "petunjuk"}
 {"kata": "намёка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of намёк (namjók)"}
 {"kata": "намёками", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of намёк (namjók)"}
 {"kata": "намёке", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of намёк (namjók)"}
@@ -6922,7 +6922,7 @@
 {"kata": "напряжёнка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "tense situation"}
 {"kata": "напряжённо", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "tensely"}
 {"kata": "напряжённости", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of напряжённость (naprjažónnostʹ):"}
-{"kata": "напряжённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tegangan", "voltase", "spaning"], "gloss_en": "tensity, tenseness, tension (psychological state)"}
+{"kata": "напряжённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tegangan", "voltase", "spaning"], "gloss_en": "tensity, tenseness, tension (psychological state)", "terpilih": "tegangan"}
 {"kata": "напряжённый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["intens"], "gloss_en": "past passive perfective participle of напря́чь (naprjáčʹ)"}
 {"kata": "напрямик", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "bluntly, point-blank (in a blunt manner)"}
 {"kata": "напрямую", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "bluntly, point-blank (in a blunt manner)"}
@@ -7620,7 +7620,7 @@
 {"kata": "насаживается", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular present indicative imperfective of наса́живаться (nasáživatʹsja)"}
 {"kata": "насаживал", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "masculine singular past indicative imperfective of наса́живать (nasáživatʹ)"}
 {"kata": "насаживали", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative imperfective of наса́живать (nasáživatʹ)"}
-{"kata": "насаживать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bura", "meludah", "ludah"], "gloss_en": "to get (on), to haft (on), to stick, to pin, to spit"}
+{"kata": "насаживать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bura", "meludah", "ludah"], "gloss_en": "to get (on), to haft (on), to stick, to pin, to spit", "terpilih": "bura"}
 {"kata": "насаживают", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of наса́живать (nasáživatʹ)"}
 {"kata": "насаживаются", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of наса́живаться (nasáživatʹsja)"}
 {"kata": "насажу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular future indicative perfective of насади́ть (nasadítʹ)"}
@@ -8244,7 +8244,7 @@
 {"kata": "настроишь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular future indicative perfective of настро́ить (nastróitʹ)"}
 {"kata": "настроишься", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular future indicative perfective of настро́иться (nastróitʹsja)"}
 {"kata": "настрой", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "mood, spirit"}
-{"kata": "настройка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["latar", "setelan"], "gloss_en": "adjustment, setting, setup, retrofitting, tuning, preference"}
+{"kata": "настройка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["latar", "setelan"], "gloss_en": "adjustment, setting, setup, retrofitting, tuning, preference", "terpilih": "latar"}
 {"kata": "настройкам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of настро́йка (nastrójka)"}
 {"kata": "настройками", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of настро́йка (nastrójka)"}
 {"kata": "настройках", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of настро́йка (nastrójka)"}
@@ -9354,7 +9354,7 @@
 {"kata": "нда", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative form of м-да́ (m-dá)"}
 {"kata": "нджамена", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "N'Djamena (the capital city of Chad)"}
 {"kata": "ндс", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["ppn"]}
-{"kata": "не", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tidak", "tak", "bukan", "in-", "jangan"], "gloss_en": "not, no, -n't, without"}
+{"kata": "не", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tidak", "tak", "bukan", "in-", "jangan"], "gloss_en": "not, no, -n't, without", "terpilih": "tidak"}
 {"kata": "не беспоко́йся", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["jangan khawatir"]}
 {"kata": "не беспоко́йтесь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["jangan khawatir"]}
 {"kata": "не волну́йся", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["jangan khawatir"]}
@@ -9960,7 +9960,7 @@
 {"kata": "неготовность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "unpreparedness, unreadiness"}
 {"kata": "неготовностью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of негото́вность (negotóvnostʹ)"}
 {"kata": "неготовый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "unready, unprepared"}
-{"kata": "негр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["negro", "penulis bayangan"], "gloss_en": "black (man); negro"}
+{"kata": "негр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["negro", "penulis bayangan"], "gloss_en": "black (man); negro", "terpilih": "negro"}
 {"kata": "негра", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of негр (negr)"}
 {"kata": "негра́мотность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buta aksara"]}
 {"kata": "негра́мотный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buta huruf", "tunaaksara", "niraksara", "bebal"]}
@@ -11180,7 +11180,7 @@
 {"kata": "ненадобность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "uselessness"}
 {"kata": "ненадобностью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of нена́добность (nenádobnostʹ)"}
 {"kata": "ненадолго", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "for a short while, not for long"}
-{"kata": "ненадёжный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rendah diri", "minder"], "gloss_en": "unreliable, insecure"}
+{"kata": "ненадёжный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rendah diri", "minder"], "gloss_en": "unreliable, insecure", "terpilih": "rendah diri"}
 {"kata": "ненадёжный расска́зчик", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pengisah lancung"]}
 {"kata": "ненадёжный расска́зчица", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pengisah lancung"]}
 {"kata": "ненаказу́емость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["impunitas"]}
@@ -11392,7 +11392,7 @@
 {"kata": "неопределённости", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of неопределённость (neopredeljónnostʹ):"}
 {"kata": "неопределённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "abeyance"}
 {"kata": "неопределённостью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of неопределённость (neopredeljónnostʹ)"}
-{"kata": "неопределённый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["indefinit", "taktakrif"], "gloss_en": "indefinite, uncertain, vague"}
+{"kata": "неопределённый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["indefinit", "taktakrif"], "gloss_en": "indefinite, uncertain, vague", "terpilih": "indefinit"}
 {"kata": "неопределённый интегра́л", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["integral tak tentu"]}
 {"kata": "неопровержимо", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "incontrovertibly; unassailably"}
 {"kata": "неопровержимый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["keras", "sulit", "sukar", "susah"], "gloss_en": "indisputable, irrefutable, incontrovertible, undeniable"}
@@ -12318,7 +12318,7 @@
 {"kata": "нестабильность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instability"}
 {"kata": "нестабильностью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of нестаби́льность (nestabílʹnostʹ)"}
 {"kata": "нестабильный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["volatilitas"], "gloss_en": "unstable"}
-{"kata": "нестандартный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["menurut pesanan", "khusus", "pribadi", "disesuaikan", "nonstandar", "tak baku"], "gloss_en": "nonstandard"}
+{"kata": "нестандартный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["menurut pesanan", "khusus", "pribadi", "disesuaikan", "nonstandar", "tak baku"], "gloss_en": "nonstandard", "terpilih": "nonstandar"}
 {"kata": "нестареющий", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Not aging; ageless."}
 {"kata": "нестерпима", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short feminine singular of нестерпи́мый (nesterpímyj)"}
 {"kata": "нестерпимо", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "unbearably"}
@@ -12821,7 +12821,7 @@
 {"kata": "нечто", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "something"}
 {"kata": "нечёткая ло́гика", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["logika samar", "logika kabur"]}
 {"kata": "нечёткий", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "indistinct, unsharp, fuzzy, blurred; illegible, difficult (of handwriting or a font)"}
-{"kata": "нечётный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["gasal", "ganjil"], "gloss_en": "odd (not divisible by two)"}
+{"kata": "нечётный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["gasal", "ganjil"], "gloss_en": "odd (not divisible by two)", "terpilih": "gasal"}
 {"kata": "нештатный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nonstaff, not part of staff, freelance, adjunct (about a worker)"}
 {"kata": "нешто", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "really?, is it possible?, indeed"}
 {"kata": "нешуточный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "serious, considerable, substantial"}
@@ -13093,7 +13093,7 @@
 {"kata": "никчемность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative spelling of никчёмность (nikčómnostʹ)"}
 {"kata": "никчемный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative spelling of никчёмный (nikčómnyj)"}
 {"kata": "никчёмность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "abstract noun of никчёмный (nikčómnyj): worthlessness, uselessness"}
-{"kata": "никчёмный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["(orang) brengsek", "sampah", "tidak berguna", "payah", "tercela", "hina"], "gloss_en": "worthless, useless, good for nothing"}
+{"kata": "никчёмный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["(orang) brengsek", "sampah", "tidak berguna", "payah", "tercela", "hina"], "gloss_en": "worthless, useless, good for nothing", "terpilih": "tidak berguna"}
 {"kata": "нил", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nil"], "gloss_en": "Nile (a large river in Africa, usually considered to be the longest river in the world; its basin covers Burundi, Rwanda, Tanzania, Kenya, Uganda, the Democratic Republic of the Congo, Ethiopia, Eritrea, South Sudan, Sudan, and Egypt, flowing north through Khartoum and Cairo into the Mediterranean Sea)"}
 {"kata": "нилин", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "a surname, Nilin"}
 {"kata": "нильский", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Nile"}
@@ -13178,7 +13178,7 @@
 {"kata": "нитрон", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "acrylic fiber"}
 {"kata": "ниту", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of нит (nit)"}
 {"kata": "ниты", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of нит (nit)"}
-{"kata": "нить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["benang", "petunjuk", "serat"], "gloss_en": "thread"}
+{"kata": "нить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["benang", "petunjuk", "serat"], "gloss_en": "thread", "terpilih": "benang"}
 {"kata": "нитью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of нить (nitʹ)"}
 {"kata": "нитям", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of нить (nitʹ)"}
 {"kata": "нитями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of нить (nitʹ)"}
@@ -13282,7 +13282,7 @@
 {"kata": "ниязов", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "a surname, Niyazov"}
 {"kata": "нко", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["n'ko"], "gloss_en": "non-commercial organisation, nonprofit organisation, NPO"}
 {"kata": "нло", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "UFO"}
-{"kata": "но", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kecuali", "tetapi", "tapi", "namun"], "gloss_en": "but, yet"}
+{"kata": "но", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kecuali", "tetapi", "tapi", "namun"], "gloss_en": "but, yet", "terpilih": "namun"}
 {"kata": "но́белевская пре́мия", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["hadiah nobel"]}
 {"kata": "но́вая гвине́я", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["papua", "pulau papua", "irian", "pulau irian", "nugini", "pulau nugini"]}
 {"kata": "но́вая зела́ндия", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["selandia baru", "new zealand"]}
@@ -13682,7 +13682,7 @@
 {"kata": "нолей", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of ноль (nolʹ)"}
 {"kata": "ноли", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of ноль (nolʹ)"}
 {"kata": "нолик", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "diminutive of ноль (nolʹ); a (little) zero"}
-{"kata": "ноль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nol", "kosong"], "gloss_en": "zero (0)"}
+{"kata": "ноль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nol", "kosong"], "gloss_en": "zero (0)", "terpilih": "nol"}
 {"kata": "нолю", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of ноль (nolʹ)"}
 {"kata": "ноля", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of ноль (nolʹ)"}
 {"kata": "нолям", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of ноль (nolʹ)"}
@@ -13909,7 +13909,7 @@
 {"kata": "нортумбрия", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Northumbria (an Anglo-Saxon kingdom in the Northeast of England; in full, Kingdom of Northumbria)"}
 {"kata": "нору", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "accusative singular of нора́ (norá)"}
 {"kata": "норы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of нора́ (norá)"}
-{"kata": "нос", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["stem", "hidung", "tanjung"], "gloss_en": "nose"}
+{"kata": "нос", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["stem", "hidung", "tanjung"], "gloss_en": "nose", "terpilih": "hidung"}
 {"kata": "носа", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of нос (nos)"}
 {"kata": "носам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of нос (nos)"}
 {"kata": "носами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of нос (nos)"}
@@ -14144,7 +14144,7 @@
 {"kata": "ночую", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular present indicative imperfective of ночева́ть (nočevátʹ)"}
 {"kata": "ночуют", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of ночева́ть (nočevátʹ)"}
 {"kata": "ночуя", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of ночева́ть (nočevátʹ)"}
-{"kata": "ночь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pagi", "subuh", "malam"], "gloss_en": "night, nighttime (period of time from sundown to sunup)"}
+{"kata": "ночь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pagi", "subuh", "malam"], "gloss_en": "night, nighttime (period of time from sundown to sunup)", "terpilih": "malam"}
 {"kata": "ночью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "at night, by night"}
 {"kata": "ночёвка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["malam"], "gloss_en": "overnight stay"}
 {"kata": "ночёвке", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative/prepositional singular of ночёвка (nočóvka)"}
@@ -14184,7 +14184,7 @@
 {"kata": "нра́виться", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["suka"]}
 {"kata": "нра́вственность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["moralitas", "sopan santun"]}
 {"kata": "нра́вственный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["akhlak", "susila"]}
-{"kata": "нрав", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tokoh", "karakter", "ciri-ciri", "watak"], "gloss_en": "character, temperament"}
+{"kata": "нрав", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tokoh", "karakter", "ciri-ciri", "watak"], "gloss_en": "character, temperament", "terpilih": "tokoh"}
 {"kata": "нрава", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of нрав (nrav)"}
 {"kata": "нравам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of нрав (nrav)"}
 {"kata": "нравами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of нрав (nrav)"}
@@ -14221,7 +14221,7 @@
 {"kata": "нраву", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of нрав (nrav)"}
 {"kata": "нравы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of нрав (nrav)"}
 {"kata": "нравятся", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of нра́виться (nrávitʹsja)"}
-{"kata": "ну", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["sekarang", "kini", "sumur"], "gloss_en": "well"}
+{"kata": "ну", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["sekarang", "kini", "sumur"], "gloss_en": "well", "terpilih": "sumur"}
 {"kata": "ну будет, будет; да ладно уж; чего уж там", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["cup cup"]}
 {"kata": "ну и ла́дно", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bodo amat", "bodo", "terserah", "masa bodoh"]}
 {"kata": "ну и что из того́?", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["terus apa", "lalu apa", "terus", "lalu"]}
@@ -14339,7 +14339,7 @@
 {"kata": "нулевой", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "zero"}
 {"kata": "нулей", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of нуль (nulʹ)"}
 {"kata": "нули", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative plural of нуль (nulʹ)"}
-{"kata": "нуль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nol", "kosong"], "gloss_en": "zero (0)"}
+{"kata": "нуль", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nol", "kosong"], "gloss_en": "zero (0)", "terpilih": "nol"}
 {"kata": "нулю", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of нуль (nulʹ)"}
 {"kata": "нуля", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of нуль (nulʹ)"}
 {"kata": "нулям", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of нуль (nulʹ)"}
@@ -14382,7 +14382,7 @@
 {"kata": "нуреев", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "a surname, Nureyev, notably borne by Rudolf Nureyev"}
 {"kata": "нури", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular imperative imperfective of нури́ть (nurítʹ)"}
 {"kata": "нурит", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular present indicative imperfective of нури́ть (nurítʹ)"}
-{"kata": "нут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kacang arab", "kacang kuda"], "gloss_en": "chickpea, garbanzo"}
+{"kata": "нут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kacang arab", "kacang kuda"], "gloss_en": "chickpea, garbanzo", "terpilih": "kacang arab"}
 {"kata": "нута", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of нут (nut)"}
 {"kata": "нуте", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of нут (nut)"}
 {"kata": "нуте́лла", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nutella"]}
@@ -14457,7 +14457,7 @@
 {"kata": "нытики", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative plural of ны́тик (nýtik)"}
 {"kata": "нытиков", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative plural of ны́тик (nýtik)"}
 {"kata": "нытиком", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of ны́тик (nýtik)"}
-{"kata": "ныть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["adu", "merajuk", "mengeluh"], "gloss_en": "to whimper, to whine, to yammer, to snivel, to bellyache, to cry (to complain peevishly)"}
+{"kata": "ныть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["adu", "merajuk", "mengeluh"], "gloss_en": "to whimper, to whine, to yammer, to snivel, to bellyache, to cry (to complain peevishly)", "terpilih": "adu"}
 {"kata": "нытье", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of нытьё (nytʹjó)"}
 {"kata": "нытью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of нытьё (nytʹjó)"}
 {"kata": "нытья", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of нытьё (nytʹjó)"}
@@ -16832,7 +16832,7 @@
 {"kata": "обносят", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of обноси́ть (obnosítʹ):"}
 {"kata": "обнуление", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nullification, zeroing out"}
 {"kata": "обнули́ться", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lenyap"]}
-{"kata": "обнулить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nol", "kosong"], "gloss_en": "to zeroize, to set to zero, to zero out"}
+{"kata": "обнулить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["nol", "kosong"], "gloss_en": "to zeroize, to set to zero, to zero out", "terpilih": "nol"}
 {"kata": "обнулять", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to zeroize, to set to zero, to zero out"}
 {"kata": "обнюхал", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "masculine singular past indicative perfective of обню́хать (obnjúxatʹ)"}
 {"kata": "обнюхала", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "feminine singular past indicative perfective of обню́хать (obnjúxatʹ)"}
@@ -17425,7 +17425,7 @@
 {"kata": "оборудовала", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "feminine singular past indicative imperfective/perfective of обору́довать (oborúdovatʹ)"}
 {"kata": "оборудовали", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative imperfective/perfective of обору́довать (oborúdovatʹ)"}
 {"kata": "оборудовало", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "neuter singular past indicative imperfective/perfective of обору́довать (oborúdovatʹ)"}
-{"kata": "оборудование", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["peralatan", "perlengkapan"], "gloss_en": "equipment, machinery, hardware"}
+{"kata": "оборудование", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["peralatan", "perlengkapan"], "gloss_en": "equipment, machinery, hardware", "terpilih": "peralatan"}
 {"kata": "оборудованием", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of обору́дование (oborúdovanije)"}
 {"kata": "оборудовании", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of обору́дование (oborúdovanije)"}
 {"kata": "оборудований", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of обору́дование (oborúdovanije)"}
@@ -18518,7 +18518,7 @@
 {"kata": "обуздала", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "feminine singular past indicative perfective of обузда́ть (obuzdátʹ)"}
 {"kata": "обуздали", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative perfective of обузда́ть (obuzdátʹ)"}
 {"kata": "обузданный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "past passive perfective participle of обузда́ть (obuzdátʹ)"}
-{"kata": "обуздать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kanstin", "kereb"], "gloss_en": "to curb, to bridle"}
+{"kata": "обуздать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kanstin", "kereb"], "gloss_en": "to curb, to bridle", "terpilih": "kanstin"}
 {"kata": "обуздывает", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular present indicative imperfective of обу́здывать (obúzdyvatʹ)"}
 {"kata": "обуздывать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to curb, to bridle"}
 {"kata": "обузе", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative/prepositional singular of обу́за (obúza)"}
@@ -20277,7 +20277,7 @@
 {"kata": "одарят", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural future indicative perfective of одари́ть (odarítʹ)"}
 {"kata": "одарять", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to give presents"}
 {"kata": "одарённости", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of одарённость (odarjónnostʹ):"}
-{"kata": "одарённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bakat", "talenta"], "gloss_en": "talent, aptitude, genius"}
+{"kata": "одарённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bakat", "talenta"], "gloss_en": "talent, aptitude, genius", "terpilih": "bakat"}
 {"kata": "одарённый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "past passive perfective participle of одари́ть (odarítʹ)"}
 {"kata": "одах", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of о́да (óda)"}
 {"kata": "оде", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative/prepositional singular of о́да (óda)"}
@@ -20603,7 +20603,7 @@
 {"kata": "однополчанином", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of однополча́нин (odnopolčánin)"}
 {"kata": "однополый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "unisexual"}
 {"kata": "однора́зовый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["sekali pakai"]}
-{"kata": "одноразовый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["habis pakai", "sekali pakai"], "gloss_en": "disposable"}
+{"kata": "одноразовый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["habis pakai", "sekali pakai"], "gloss_en": "disposable", "terpilih": "sekali pakai"}
 {"kata": "одноразовый подгузник", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["popok sekali pakai"]}
 {"kata": "одноро́дность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["keseragaman", "homogenitas"]}
 {"kata": "одноро́дный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["homogen"]}
@@ -24668,7 +24668,7 @@
 {"kata": "осведомлялся", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "masculine singular past indicative imperfective of осведомля́ться (osvedomljátʹsja)"}
 {"kata": "осведомлять", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to inform"}
 {"kata": "осведомлённости", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of осведомлённость (osvedomljónnostʹ):"}
-{"kata": "осведомлённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pengetahuan", "keawasan", "keengahan"], "gloss_en": "awareness (the state or quality of being aware of something)"}
+{"kata": "осведомлённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pengetahuan", "keawasan", "keengahan"], "gloss_en": "awareness (the state or quality of being aware of something)", "terpilih": "keawasan"}
 {"kata": "осведомлённый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["insaf"], "gloss_en": "past passive perfective participle of осве́домить (osvédomitʹ)"}
 {"kata": "освежает", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular present indicative imperfective of освежа́ть (osvežátʹ)"}
 {"kata": "освежала", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "feminine singular past indicative imperfective of освежа́ть (osvežátʹ)"}
@@ -26368,7 +26368,7 @@
 {"kata": "осыпям", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of о́сыпь (ósypʹ)"}
 {"kata": "осыпями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of о́сыпь (ósypʹ)"}
 {"kata": "осыпях", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of о́сыпь (ósypʹ)"}
-{"kata": "ось", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["poros", "aksis", "gandar", "pangsi"], "gloss_en": "axis"}
+{"kata": "ось", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["poros", "aksis", "gandar", "pangsi"], "gloss_en": "axis", "terpilih": "poros"}
 {"kata": "ось зла", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["poros kejahatan", "poros setan"]}
 {"kata": "осьмино́г", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["gurita"]}
 {"kata": "осьминог", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "octopus"}
@@ -26396,7 +26396,7 @@
 {"kata": "осями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of ось (osʹ)"}
 {"kata": "осях", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of ось (osʹ)"}
 {"kata": "осёл", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["keledai"], "gloss_en": "donkey, ass (animal)"}
-{"kata": "осётр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["setur", "sturjen"], "gloss_en": "sturgeon"}
+{"kata": "осётр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["setur", "sturjen"], "gloss_en": "sturgeon", "terpilih": "setur"}
 {"kata": "от", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "from, away from, of, with (in the following senses):"}
 {"kata": "от воро́т поворо́т", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["cempal", "lampin", "sarung masak"]}
 {"kata": "от и́мени", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["atas nama"]}
@@ -27185,7 +27185,7 @@
 {"kata": "отвязывать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to untie"}
 {"kata": "отвёз", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "masculine singular past indicative perfective of отвезти́ (otveztí)"}
 {"kata": "отвёл", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "masculine singular past indicative perfective of отвести́ (otvestí)"}
-{"kata": "отвёртка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["obeng", "drai", "miras vodka jeruk", "screwdriver"], "gloss_en": "screwdriver, turnscrew (tool)"}
+{"kata": "отвёртка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["obeng", "drai", "miras vodka jeruk", "screwdriver"], "gloss_en": "screwdriver, turnscrew (tool)", "terpilih": "obeng"}
 {"kata": "отвёртки", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of отвёртка (otvjórtka):"}
 {"kata": "отвёрткой", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of отвёртка (otvjórtka)"}
 {"kata": "отвёртку", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "accusative singular of отвёртка (otvjórtka)"}
@@ -28124,7 +28124,7 @@
 {"kata": "отключите", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of отключи́ть (otključítʹ):"}
 {"kata": "отключитесь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of отключи́ться (otključítʹsja):"}
 {"kata": "отключится", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular future indicative perfective of отключи́ться (otključítʹsja)"}
-{"kata": "отключить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["putus", "potong"], "gloss_en": "to cut off, to disconnect, to turn off, to switch off, to shut down"}
+{"kata": "отключить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["putus", "potong"], "gloss_en": "to cut off, to disconnect, to turn off, to switch off, to shut down", "terpilih": "potong"}
 {"kata": "отключиться", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to become disconnected, to switch off, to shut down"}
 {"kata": "отключишь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular future indicative perfective of отключи́ть (otključítʹ)"}
 {"kata": "отключишься", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular future indicative perfective of отключи́ться (otključítʹsja)"}
@@ -31345,9 +31345,9 @@
 {"kata": "отчуждения", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of отчужде́ние (otčuždénije):"}
 {"kata": "отчужденность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative spelling of отчуждённость (otčuždjónnostʹ)"}
 {"kata": "отчуждённости", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of отчуждённость (otčuždjónnostʹ):"}
-{"kata": "отчуждённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["alienasi", "keterasingan"], "gloss_en": "estrangement, alienation, estrangement, detachment (the state)"}
+{"kata": "отчуждённость", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["alienasi", "keterasingan"], "gloss_en": "estrangement, alienation, estrangement, detachment (the state)", "terpilih": "alienasi"}
 {"kata": "отчуждённый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "past passive perfective participle of отчуди́ть (otčudítʹ)"}
-{"kata": "отчёт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rekening", "akun", "pernyataan"], "gloss_en": "account, report"}
+{"kata": "отчёт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rekening", "akun", "pernyataan"], "gloss_en": "account, report", "terpilih": "rekening"}
 {"kata": "отчёта", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of отчёт (otčót)"}
 {"kata": "отчётам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of отчёт (otčót)"}
 {"kata": "отчётами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of отчёт (otčót)"}
@@ -31356,7 +31356,7 @@
 {"kata": "отчётливо", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "distinctly, clearly, audibly, legibly"}
 {"kata": "отчётливый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["khas"], "gloss_en": "distinct, clear"}
 {"kata": "отчётности", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of отчётность (otčótnostʹ):"}
-{"kata": "отчётность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["akuntabilitas", "tanggung gugat"], "gloss_en": "accountability (state of being accountable)"}
+{"kata": "отчётность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["akuntabilitas", "tanggung gugat"], "gloss_en": "accountability (state of being accountable)", "terpilih": "akuntabilitas"}
 {"kata": "отчётностью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of отчётность (otčótnostʹ)"}
 {"kata": "отчётный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "report, reported"}
 {"kata": "отчётов", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of отчёт (otčót)"}
@@ -31766,7 +31766,7 @@
 {"kata": "охватывала", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "feminine singular past indicative imperfective of охва́тывать (oxvátyvatʹ)"}
 {"kata": "охватывали", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative imperfective of охва́тывать (oxvátyvatʹ)"}
 {"kata": "охватывало", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "neuter singular past indicative imperfective of охва́тывать (oxvátyvatʹ)"}
-{"kata": "охватывать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["memeluk", "mendekap"], "gloss_en": "to embrace, to include"}
+{"kata": "охватывать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["memeluk", "mendekap"], "gloss_en": "to embrace, to include", "terpilih": "memeluk"}
 {"kata": "охватывают", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of охва́тывать (oxvátyvatʹ)"}
 {"kata": "охватывающий", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present active imperfective participle of охва́тывать (oxvátyvatʹ)"}
 {"kata": "охватывая", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of охва́тывать (oxvátyvatʹ)"}
@@ -32565,7 +32565,7 @@
 {"kata": "па́чкать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mengotori"]}
 {"kata": "па́чпорт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["paspor"]}
 {"kata": "па́шпорт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["paspor"]}
-{"kata": "паб", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pub", "bar"], "gloss_en": "bar, pub (often in a foreign context)"}
+{"kata": "паб", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pub", "bar"], "gloss_en": "bar, pub (often in a foreign context)", "terpilih": "bar"}
 {"kata": "паба", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of паб (pab)"}
 {"kata": "пабам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of паб (pab)"}
 {"kata": "пабами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of паб (pab)"}
@@ -32720,7 +32720,7 @@
 {"kata": "паевой", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "share, interest"}
 {"kata": "паек", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of па́йка (pájka)"}
 {"kata": "паем", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of пай (paj)"}
-{"kata": "паж", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["halaman", "laman"], "gloss_en": "page, pageboy"}
+{"kata": "паж", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["halaman", "laman"], "gloss_en": "page, pageboy", "terpilih": "halaman"}
 {"kata": "пажа", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of паж (paž)"}
 {"kata": "пажам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of паж (paž)"}
 {"kata": "пажами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of паж (paž)"}
@@ -33516,7 +33516,7 @@
 {"kata": "папулы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of па́пула (pápula):"}
 {"kata": "папы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of па́па (pápa):"}
 {"kata": "папье́-маше́", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bubur kertas"]}
-{"kata": "пар", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["uap", "kukus", "kukus uap"], "gloss_en": "steam, vapor"}
+{"kata": "пар", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["uap", "kukus", "kukus uap"], "gloss_en": "steam, vapor", "terpilih": "uap"}
 {"kata": "пара", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dua", "benda", "objek"], "gloss_en": "pair, couple"}
 {"kata": "пара́граф", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pasal", "artikel", "paragraf", "alinea"]}
 {"kata": "пара́д", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["parade"]}
@@ -34213,7 +34213,7 @@
 {"kata": "партнер", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative spelling of партнёр (partnjór)"}
 {"kata": "партнерский", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative spelling of партнёрский (partnjórskij)"}
 {"kata": "партнерство", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative spelling of партнёрство (partnjórstvo)"}
-{"kata": "партнёр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["partner", "mitra"], "gloss_en": "partner, associate"}
+{"kata": "партнёр", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["partner", "mitra"], "gloss_en": "partner, associate", "terpilih": "partner"}
 {"kata": "партнёр по се́ксу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["teman tapi mesra"]}
 {"kata": "партнёра", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of партнёр (partnjór)"}
 {"kata": "партнёрам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of партнёр (partnjór)"}
@@ -34225,12 +34225,12 @@
 {"kata": "партнёрский", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "partner, affiliate, partnership"}
 {"kata": "партнёрства", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of партнёрство (partnjórstvo):"}
 {"kata": "партнёрстве", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of партнёрство (partnjórstvo)"}
-{"kata": "партнёрство", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kemitraan", "perusahaan persekutuan"], "gloss_en": "partnership"}
+{"kata": "партнёрство", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kemitraan", "perusahaan persekutuan"], "gloss_en": "partnership", "terpilih": "kemitraan"}
 {"kata": "партнёрством", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of партнёрство (partnjórstvo)"}
 {"kata": "партнёрству", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of партнёрство (partnjórstvo)"}
 {"kata": "партнёру", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of партнёр (partnjór)"}
 {"kata": "партнёрш", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative plural of партнёрша (partnjórša)"}
-{"kata": "партнёрша", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["partner", "mitra"], "gloss_en": "female equivalent of партнёр (partnjór): female partner, associate (person united with another or others in an act, enterprise, or business; a partner or colleague)"}
+{"kata": "партнёрша", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["partner", "mitra"], "gloss_en": "female equivalent of партнёр (partnjór): female partner, associate (person united with another or others in an act, enterprise, or business; a partner or colleague)", "terpilih": "partner"}
 {"kata": "партнёрша по се́ксу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["teman tapi mesra"]}
 {"kata": "партнёрше", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative/prepositional singular of партнёрша (partnjórša)"}
 {"kata": "партнёршей", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of партнёрша (partnjórša)"}
@@ -34855,7 +34855,7 @@
 {"kata": "патрушев", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "a surname, Patrushev"}
 {"kata": "паттерн", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "pattern (intelligible arrangement which has a mathematical, geometric, statistical etc. relationship)"}
 {"kata": "пату", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of пат (pat)"}
-{"kata": "патч", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tambalan", "pelekat", "tampal", "tompok"], "gloss_en": "patch (piece of data intended to modify a computer file by replacing a part of it)"}
+{"kata": "патч", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tambalan", "pelekat", "tampal", "tompok"], "gloss_en": "patch (piece of data intended to modify a computer file by replacing a part of it)", "terpilih": "tambalan"}
 {"kata": "паты", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of пат (pat)"}
 {"kata": "пау́к", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["labah", "laba-laba"]}
 {"kata": "пау́к-скаку́н", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["laba-laba peloncat"]}
@@ -35105,7 +35105,7 @@
 {"kata": "паяцев", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative plural of пая́ц (pajác)"}
 {"kata": "паяцы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative plural of пая́ц (pajác)"}
 {"kata": "паяю", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular present indicative imperfective of пая́ть (pajátʹ)"}
-{"kata": "паёк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["catu", "jatah", "pelabur", "ransum"], "gloss_en": "ration, dietary allowance"}
+{"kata": "паёк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["catu", "jatah", "pelabur", "ransum"], "gloss_en": "ration, dietary allowance", "terpilih": "catu"}
 {"kata": "пво", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "air defense"}
 {"kata": "пдт", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pengendali jarak jauh"]}
 {"kata": "пду", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pengendali jarak jauh", "remot"]}
@@ -35351,7 +35351,7 @@
 {"kata": "пейнтбол", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "paintball (sport where players shoot each other with gelatin capsules filled with paint-like dye)"}
 {"kata": "пейнтбольный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "paintball"}
 {"kata": "пейте", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person plural imperative imperfective of пить (pitʹ)"}
-{"kata": "пек", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["anggul", "titinada", "tinggi nada", "nada"], "gloss_en": "pitch (dark, extremely viscous material made by distilling tar)"}
+{"kata": "пек", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["anggul", "titinada", "tinggi nada", "nada"], "gloss_en": "pitch (dark, extremely viscous material made by distilling tar)", "terpilih": "anggul"}
 {"kata": "пека", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of пек (pek)"}
 {"kata": "пека́рня", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["toko roti", "bakeri"]}
 {"kata": "пекан", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "pecan (Carya illinoinensis)"}
@@ -37439,8 +37439,8 @@
 {"kata": "перекрёстков", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of перекрёсток (perekrjóstok)"}
 {"kata": "перекрёстком", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of перекрёсток (perekrjóstok)"}
 {"kata": "перекрёстку", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of перекрёсток (perekrjóstok)"}
-{"kata": "перекрёстный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["silang", "salib", "tanda salib", "biak silang", "penyilangan"], "gloss_en": "cross-"}
-{"kata": "перекрёсток", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["persimpangan", "persilangan", "hub"], "gloss_en": "crossroad, road-crossing, carrefour, intersection"}
+{"kata": "перекрёстный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["silang", "salib", "tanda salib", "biak silang", "penyilangan"], "gloss_en": "cross-", "terpilih": "silang"}
+{"kata": "перекрёсток", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["persimpangan", "persilangan", "hub"], "gloss_en": "crossroad, road-crossing, carrefour, intersection", "terpilih": "persimpangan"}
 {"kata": "переку́с", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["camilan", "kudapan"]}
 {"kata": "переку́ска", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["camilan", "kudapan"]}
 {"kata": "переку́сывать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["camilan", "kudapan", "makanan ringan"]}
@@ -39804,7 +39804,7 @@
 {"kata": "песнопениям", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of песнопе́ние (pesnopénije)"}
 {"kata": "песнопениями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of песнопе́ние (pesnopénije)"}
 {"kata": "песнопениях", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of песнопе́ние (pesnopénije)"}
-{"kata": "песнь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lagu", "tembang", "kanto"], "gloss_en": "alternative form of пе́сня (pésnja): song"}
+{"kata": "песнь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lagu", "tembang", "kanto"], "gloss_en": "alternative form of пе́сня (pésnja): song", "terpilih": "lagu"}
 {"kata": "песнь пе́сней соломо́на", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kitab kidung agung", "kidung agung"]}
 {"kata": "песнью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of песнь (pesnʹ)"}
 {"kata": "песню", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "accusative singular of пе́сня (pésnja)"}
@@ -39851,7 +39851,7 @@
 {"kata": "пессимистов", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative plural of пессими́ст (pessimíst)"}
 {"kata": "пессимистом", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of пессими́ст (pessimíst)"}
 {"kata": "пессимисты", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative plural of пессими́ст (pessimíst)"}
-{"kata": "пест", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["alu", "antan"], "gloss_en": "pestle"}
+{"kata": "пест", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["alu", "antan"], "gloss_en": "pestle", "terpilih": "alu"}
 {"kata": "песта", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of пест (pest)"}
 {"kata": "песте", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of пест (pest)"}
 {"kata": "пестик", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "pestle, stamper"}
@@ -40049,7 +40049,7 @@
 {"kata": "петушком", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of петушо́к (petušók)"}
 {"kata": "петушку", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of петушо́к (petušók)"}
 {"kata": "петушок", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "diminutive of пету́х (petúx): (young) rooster"}
-{"kata": "петь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bernyanyi", "menyanyi", "berkicau"], "gloss_en": "to sing"}
+{"kata": "петь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bernyanyi", "menyanyi", "berkicau"], "gloss_en": "to sing", "terpilih": "bernyanyi"}
 {"kata": "петься", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "passive of петь (petʹ)"}
 {"kata": "петя", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "a diminutive, Petya, of the male given name Пётр (Pjotr), equivalent to English Pete"}
 {"kata": "пехо́та", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["infanteri"]}
@@ -40233,7 +40233,7 @@
 {"kata": "печься", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to bake"}
 {"kata": "печью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of печь (pečʹ)"}
 {"kata": "печём", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person plural present indicative imperfective of печь (pečʹ)"}
-{"kata": "печёнка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["hati", "hepar", "lever"], "gloss_en": "diminutive of пе́чень (péčenʹ): liver, especially as food"}
+{"kata": "печёнка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["hati", "hepar", "lever"], "gloss_en": "diminutive of пе́чень (péčenʹ): liver, especially as food", "terpilih": "hati"}
 {"kata": "печёнках", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of печёнка (pečónka)"}
 {"kata": "печёнки", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of печёнка (pečónka):"}
 {"kata": "печёнкой", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of печёнка (pečónka)"}
@@ -40526,7 +40526,7 @@
 {"kata": "пиздюком", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of пиздю́к (pizdjúk)"}
 {"kata": "пиздюку", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of пиздю́к (pizdjúk)"}
 {"kata": "пиздят", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of пизде́ть (pizdétʹ)"}
-{"kata": "пиздёж", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mengarut", "ngawur", "ngelantur", "ngomong gede", "omong besar", "berak sekebon"], "gloss_en": "shit, bullshit (deceitful statements, etc.)"}
+{"kata": "пиздёж", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mengarut", "ngawur", "ngelantur", "ngomong gede", "omong besar", "berak sekebon"], "gloss_en": "shit, bullshit (deceitful statements, etc.)", "terpilih": "mengarut"}
 {"kata": "пиит", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "poet"}
 {"kata": "пиита", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "poet"}
 {"kata": "пик", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["konferensi tingkat tinggi", "ktt"], "gloss_en": "peak"}
@@ -40585,7 +40585,7 @@
 {"kata": "пикнешь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular future indicative perfective of пи́кнуть (píknutʹ)"}
 {"kata": "пикни", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular imperative perfective of пи́кнуть (píknutʹ)"}
 {"kata": "пикни́к", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["botram", "piknik"]}
-{"kata": "пикник", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["berkelah", "makan angin", "piknik"], "gloss_en": "picnic (a meal eaten outdoors)"}
+{"kata": "пикник", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["berkelah", "makan angin", "piknik"], "gloss_en": "picnic (a meal eaten outdoors)", "terpilih": "berkelah"}
 {"kata": "пикника", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of пикни́к (pikník)"}
 {"kata": "пикниками", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of пикни́к (pikník)"}
 {"kata": "пикниках", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of пикни́к (pikník)"}
@@ -40848,7 +40848,7 @@
 {"kata": "пипл", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "people (sometimes used pejoratively)"}
 {"kata": "пиплы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of пипл (pipl)"}
 {"kata": "пипца", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of пипе́ц (pipéc)"}
-{"kata": "пир", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pesta", "banket", "andrawina"], "gloss_en": "feast, banquet"}
+{"kata": "пир", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pesta", "banket", "andrawina"], "gloss_en": "feast, banquet", "terpilih": "pesta"}
 {"kata": "пира", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of пир (pir)"}
 {"kata": "пира́т", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bajak laut"]}
 {"kata": "пира́тка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bajak laut"]}
@@ -41100,7 +41100,7 @@
 {"kata": "писек", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of пи́ська (písʹka)"}
 {"kata": "писем", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of письмо́ (pisʹmó)"}
 {"kata": "писец", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "copyist, penman, scribe, scrivener, writer"}
-{"kata": "писк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["cicit", "decit"], "gloss_en": "peep, chirp, squeak, cheep"}
+{"kata": "писк", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["cicit", "decit"], "gloss_en": "peep, chirp, squeak, cheep", "terpilih": "cicit"}
 {"kata": "писка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of писк (pisk)"}
 {"kata": "пискарь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "alternative form of песка́рь (peskárʹ)"}
 {"kata": "писке", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of писк (pisk)"}
@@ -41265,7 +41265,7 @@
 {"kata": "питомцем", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of пито́мец (pitómec)"}
 {"kata": "питомцу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of пито́мец (pitómec)"}
 {"kata": "питомцы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative plural of пито́мец (pitómec)"}
-{"kata": "питон", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["piton", "sanca", "sawa"], "gloss_en": "python (constricting snake)"}
+{"kata": "питон", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["piton", "sanca", "sawa"], "gloss_en": "python (constricting snake)", "terpilih": "piton"}
 {"kata": "питона", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive/accusative singular of пито́н (pitón)"}
 {"kata": "питонами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of пито́н (pitón)"}
 {"kata": "питоне", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of пито́н (pitón)"}
@@ -41276,13 +41276,13 @@
 {"kata": "питсбург", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Pittsburgh (a port city in Pennsylvania)"}
 {"kata": "питтак", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Pittacus"}
 {"kata": "питуита́рная железа́", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["hipofisis"]}
-{"kata": "пить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["minum", "minum-minum"], "gloss_en": "to drink"}
+{"kata": "пить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["minum", "minum-minum"], "gloss_en": "to drink", "terpilih": "minum"}
 {"kata": "питье", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of питьё (pitʹjó)"}
 {"kata": "питьева́я вода́", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["air minum"]}
 {"kata": "питьевой", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "drinking; potable"}
 {"kata": "питью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of питьё (pitʹjó)"}
 {"kata": "питья", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of питьё (pitʹjó):"}
-{"kata": "питьё", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["minuman", "peminuman"], "gloss_en": "drinking (the action of drinking fluid) (verbal noun of пить (pitʹ) (nomen actionis instantiae))"}
+{"kata": "питьё", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["minuman", "peminuman"], "gloss_en": "drinking (the action of drinking fluid) (verbal noun of пить (pitʹ) (nomen actionis instantiae))", "terpilih": "peminuman"}
 {"kata": "питьём", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of питьё (pitʹjó)"}
 {"kata": "пифаго́р", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pythagoras"]}
 {"kata": "пифагор", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Pythagoras"}
@@ -41602,7 +41602,7 @@
 {"kata": "пламенный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "flaming, fiery"}
 {"kata": "пламень", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "flame (also figurative, referring to emotions)"}
 {"kata": "пламя", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "flame"}
-{"kata": "план", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["peta", "map", "atlas", "desain", "rancangan", "proyek"], "gloss_en": "plan (set of intended actions), scheme"}
+{"kata": "план", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["peta", "map", "atlas", "desain", "rancangan", "proyek"], "gloss_en": "plan (set of intended actions), scheme", "terpilih": "rancangan"}
 {"kata": "план де́йствий", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["peta jalan"]}
 {"kata": "плана", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of план (plan)"}
 {"kata": "планам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of план (plan)"}
@@ -41928,7 +41928,7 @@
 {"kata": "плафоном", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of плафо́н (plafón)"}
 {"kata": "плафоны", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of плафо́н (plafón)"}
 {"kata": "плах", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of пла́ха (pláxa)"}
-{"kata": "плаха", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["balok", "blok", "menutupi", "menghalangi", "mencegah"], "gloss_en": "block of wood"}
+{"kata": "плаха", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["balok", "blok", "menutupi", "menghalangi", "mencegah"], "gloss_en": "block of wood", "terpilih": "balok"}
 {"kata": "плахами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of пла́ха (pláxa)"}
 {"kata": "плахе", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative/prepositional singular of пла́ха (pláxa)"}
 {"kata": "плахи", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of пла́ха (pláxa):"}
@@ -42322,7 +42322,7 @@
 {"kata": "пли", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "fire!"}
 {"kata": "пли́тка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kompor"]}
 {"kata": "пли́ца", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kayuh", "dayung"]}
-{"kata": "плиз", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["minta tolong", "tolong", "kumohon"], "gloss_en": "please"}
+{"kata": "плиз", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["minta tolong", "tolong", "kumohon"], "gloss_en": "please", "terpilih": "minta tolong"}
 {"kata": "плимут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Plymouth (a city in Devon, England)"}
 {"kata": "плинтус", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "skirting board, baseboard (panel between floor and interior wall)"}
 {"kata": "плинтуса", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of пли́нтус (plíntus)"}
@@ -42367,7 +42367,7 @@
 {"kata": "пло́хо сидя́щая оде́жда", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["orang canggung"]}
 {"kata": "пло́шка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mangkok", "mangkuk"]}
 {"kata": "пло́щадь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lapangan"]}
-{"kata": "плов", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["plov", "pilaf", "pullao"], "gloss_en": "pilaf, plov (dish)"}
+{"kata": "плов", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["plov", "pilaf", "pullao"], "gloss_en": "pilaf, plov (dish)", "terpilih": "plov"}
 {"kata": "плова", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of плов (plov)"}
 {"kata": "пловдив", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "Plovdiv (a city in Bulgaria)"}
 {"kata": "плове", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of плов (plov)"}
@@ -42382,7 +42382,7 @@
 {"kata": "пловцу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of плове́ц (plovéc)"}
 {"kata": "пловцы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative plural of плове́ц (plovéc)"}
 {"kata": "пловы", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nominative/accusative plural of плов (plov)"}
-{"kata": "плод", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buah", "janin", "hasil"], "gloss_en": "fruit (also figurative)"}
+{"kata": "плод", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buah", "janin", "hasil"], "gloss_en": "fruit (also figurative)", "terpilih": "buah"}
 {"kata": "плод ани́са", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["adas manis"]}
 {"kata": "плод стра́сти", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["markisa"]}
 {"kata": "плод хле́бного де́рева", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["sukun"]}
@@ -42584,7 +42584,7 @@
 {"kata": "площадями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of пло́щадь (plóščadʹ)"}
 {"kata": "площадях", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of пло́щадь (plóščadʹ)"}
 {"kata": "плу́нжер", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["piston", "seher", "torak"]}
-{"kata": "плуг", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bajak", "waluku"], "gloss_en": "plough, plow (usually a modern-type metal plough with a mouldboard, as distinguished from wooden соха́ (soxá) and simple wooden ра́ло (rálo))"}
+{"kata": "плуг", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bajak", "waluku"], "gloss_en": "plough, plow (usually a modern-type metal plough with a mouldboard, as distinguished from wooden соха́ (soxá) and simple wooden ра́ло (rálo))", "terpilih": "bajak"}
 {"kata": "плуга", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of плуг (plug)"}
 {"kata": "плугами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of плуг (plug)"}
 {"kata": "плуге", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional singular of плуг (plug)"}
@@ -42594,7 +42594,7 @@
 {"kata": "плугу", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of плуг (plug)"}
 {"kata": "плужников", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["petani", "peternak"]}
 {"kata": "плужный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plough, plow"}
-{"kata": "плут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["maling", "bajingan"], "gloss_en": "swindler, cheat, knave"}
+{"kata": "плут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["maling", "bajingan"], "gloss_en": "swindler, cheat, knave", "terpilih": "bajingan"}
 {"kata": "плута", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of плут (plut)"}
 {"kata": "плутает", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular present indicative imperfective of плута́ть (plutátʹ)"}
 {"kata": "плутал", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "masculine singular past indicative imperfective of плута́ть (plutátʹ)"}
@@ -42807,7 +42807,7 @@
 {"kata": "пнула", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "feminine singular past indicative perfective of пнуть (pnutʹ)"}
 {"kata": "пнули", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative perfective of пнуть (pnutʹ)"}
 {"kata": "пнут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural future indicative perfective of пнуть (pnutʹ)"}
-{"kata": "пнуть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tendang", "menendang", "menyepak"], "gloss_en": "to kick"}
+{"kata": "пнуть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tendang", "menendang", "menyepak"], "gloss_en": "to kick", "terpilih": "tendang"}
 {"kata": "пнх", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["persetan dengan dirimu sendiri"]}
 {"kata": "пню", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative singular of пень (penʹ)"}
 {"kata": "пня", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of пень (penʹ):"}
@@ -44247,7 +44247,7 @@
 {"kata": "повязали", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative perfective of повяза́ть (povjazátʹ)"}
 {"kata": "повязанный", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "past passive perfective participle of повяза́ть (povjazátʹ)"}
 {"kata": "повязать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to tie"}
-{"kata": "повязка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["barut", "balut", "balutan", "bebat", "bebatan"], "gloss_en": "bandage"}
+{"kata": "повязка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["barut", "balut", "balutan", "bebat", "bebatan"], "gloss_en": "bandage", "terpilih": "barut"}
 {"kata": "повязкам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of повя́зка (povjázka)"}
 {"kata": "повязками", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of повя́зка (povjázka)"}
 {"kata": "повязках", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of повя́зка (povjázka)"}
@@ -45789,7 +45789,7 @@
 {"kata": "подделать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to counterfeit, to falsify, to fake, to forge, to fabricate"}
 {"kata": "подделаю", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular future indicative perfective of подде́лать (poddélatʹ)"}
 {"kata": "поддели", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative perfective of подде́ть (poddétʹ)"}
-{"kata": "подделка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tiruan", "jiplakan", "salinan"], "gloss_en": "counterfeit, imitation; fake; forgery"}
+{"kata": "подделка", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tiruan", "jiplakan", "salinan"], "gloss_en": "counterfeit, imitation; fake; forgery", "terpilih": "tiruan"}
 {"kata": "подделкам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of подде́лка (poddélka)"}
 {"kata": "подделками", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of подде́лка (poddélka)"}
 {"kata": "подделках", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "prepositional plural of подде́лка (poddélka)"}
@@ -46408,7 +46408,7 @@
 {"kata": "подкрепляются", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of подкрепля́ться (podkrepljátʹsja)"}
 {"kata": "подкрепляя", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of подкрепля́ть (podkrepljátʹ)"}
 {"kata": "подкреплённый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "past passive perfective participle of подкрепи́ть (podkrepítʹ)"}
-{"kata": "подкуп", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["cangkok", "setek", "enten", "hasil pencangkokan"], "gloss_en": "bribery, subornation, graft"}
+{"kata": "подкуп", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["cangkok", "setek", "enten", "hasil pencangkokan"], "gloss_en": "bribery, subornation, graft", "terpilih": "cangkok"}
 {"kata": "подкупа", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of по́дкуп (pódkup)"}
 {"kata": "подкупа́ть", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["menyuap", "menyogok"]}
 {"kata": "подкупает", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular present indicative imperfective of подкупа́ть (podkupátʹ)"}
@@ -47187,7 +47187,7 @@
 {"kata": "подоспеют", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural future indicative perfective of подоспе́ть (podospétʹ)"}
 {"kata": "подострый", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "subacute"}
 {"kata": "подотчётности", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "inflection of подотчётность (podotčótnostʹ):"}
-{"kata": "подотчётность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["akuntabilitas", "tanggung gugat"], "gloss_en": "accountability (state of being accountable)"}
+{"kata": "подотчётность", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["akuntabilitas", "tanggung gugat"], "gloss_en": "accountability (state of being accountable)", "terpilih": "akuntabilitas"}
 {"kata": "подох", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short masculine singular past indicative perfective of подо́хнуть (podóxnutʹ)"}
 {"kata": "подохла", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short feminine singular past indicative perfective of подо́хнуть (podóxnutʹ)"}
 {"kata": "подохли", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "short plural past indicative perfective of подо́хнуть (podóxnutʹ)"}
@@ -47347,7 +47347,7 @@
 {"kata": "подписывающий", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present active imperfective participle of подпи́сывать (podpísyvatʹ)"}
 {"kata": "подписывая", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of подпи́сывать (podpísyvatʹ)"}
 {"kata": "подписываясь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "present adverbial imperfective participle of подпи́сываться (podpísyvatʹsja)"}
-{"kata": "подпись", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["paraf", "tanda tangan", "kuras"], "gloss_en": "signature"}
+{"kata": "подпись", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["paraf", "tanda tangan", "kuras"], "gloss_en": "signature", "terpilih": "paraf"}
 {"kata": "подписью", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of по́дпись (pódpisʹ)"}
 {"kata": "подписям", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of по́дпись (pódpisʹ)"}
 {"kata": "подписями", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of по́дпись (pódpisʹ)"}
@@ -48678,7 +48678,7 @@
 {"kata": "подходим", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person plural present indicative imperfective of подходи́ть (podxodítʹ)"}
 {"kata": "подходит", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person singular present indicative imperfective of подходи́ть (podxodítʹ)"}
 {"kata": "подходите", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person plural present indicative imperfective of подходи́ть (podxodítʹ)"}
-{"kata": "подходить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pertandingan", "korek api", "ram", "jala"], "gloss_en": "to fit (of an object, to match another object)"}
+{"kata": "подходить", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pertandingan", "korek api", "ram", "jala"], "gloss_en": "to fit (of an object, to match another object)", "terpilih": "pertandingan"}
 {"kata": "подходишь", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "second-person singular present indicative imperfective of подходи́ть (podxodítʹ)"}
 {"kata": "подходов", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive plural of подхо́д (podxód)"}
 {"kata": "подходом", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental singular of подхо́д (podxód)"}
@@ -48805,7 +48805,7 @@
 {"kata": "подчёркивал", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "masculine singular past indicative imperfective of подчёркивать (podčórkivatʹ)"}
 {"kata": "подчёркивала", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "feminine singular past indicative imperfective of подчёркивать (podčórkivatʹ)"}
 {"kata": "подчёркивали", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "plural past indicative imperfective of подчёркивать (podčórkivatʹ)"}
-{"kata": "подчёркивание", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["garis bawah", "underscore"], "gloss_en": "underline, emphasis"}
+{"kata": "подчёркивание", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["garis bawah", "underscore"], "gloss_en": "underline, emphasis", "terpilih": "garis bawah"}
 {"kata": "подчёркивать", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["menggarisbawahi"], "gloss_en": "to underline, to underscore"}
 {"kata": "подчёркиваю", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular present indicative imperfective of подчёркивать (podčórkivatʹ)"}
 {"kata": "подчёркивают", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural present indicative imperfective of подчёркивать (podčórkivatʹ)"}
@@ -49072,7 +49072,7 @@
 {"kata": "поеду", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "first-person singular future indicative perfective of пое́хать (pojéxatʹ)"}
 {"kata": "поедут", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural future indicative perfective of пое́хать (pojéxatʹ)"}
 {"kata": "поедят", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "third-person plural future indicative perfective of пое́сть (pojéstʹ)"}
-{"kata": "поезд", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kereta api", "kereta"], "gloss_en": "train, a line of connected railway cars"}
+{"kata": "поезд", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kereta api", "kereta"], "gloss_en": "train, a line of connected railway cars", "terpilih": "kereta api"}
 {"kata": "поезда", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "genitive singular of по́езд (pójezd)"}
 {"kata": "поездам", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "dative plural of по́езд (pójezd)"}
 {"kata": "поездами", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "instrumental plural of по́езд (pójezd)"}
