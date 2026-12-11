@@ -496,6 +496,21 @@ def _cari_online(kode, kunci_kata):
     return hasil
 
 
+_FREK_IND = None
+def _paling_lazim(kand):
+    """Di antara kandidat sepadan, pilih yang paling lazim dipakai bahasa Indonesia
+    (frekuensi korpus 1jt kalimat) — sinonim pilihan manusia cenderung kata umum."""
+    global _FREK_IND
+    if _FREK_IND is None:
+        try:
+            _FREK_IND = json.load(io.open(os.path.join(
+                os.path.dirname(os.path.abspath(__file__)),
+                "kamus-terjemahan", "mesin", "frek-ind.json"), encoding="utf-8"))
+        except Exception:
+            _FREK_IND = {}
+    return max(kand, key=lambda c: _FREK_IND.get(c.lower(), 0)) if kand else None
+
+
 def _rank_kand(kand, prev):
     """Pilih kandidat paling lancar setelah kata sebelumnya (bigram ID)."""
     if not kand:
@@ -504,12 +519,12 @@ def _rank_kand(kand, prev):
         return kand[0]
     m = _lm()
     if not m:
-        return kand[0]
+        return _paling_lazim(kand)
     bi = m["bigram"]
     def s(c):
         return bi.get("%s %s" % (prev.lower(), c.lower()), 0)
     terbaik = max(kand, key=s)
-    return terbaik if s(terbaik) > 0 else kand[0]
+    return terbaik if s(terbaik) > 0 else _paling_lazim(kand)
 
 
 _CACHE_EN = {}

@@ -39,7 +39,7 @@
 | 100027 | 敖闰 | ao run aorun | — | 211902 |
 | 100028 | 教 | jiao | — | 1086 |
 | 100029 | 教与学 | jiao yu xue jiaoyuxue jiao yuxue jiaoyu xue | — | 87837 |
-| 100030 | 教主 | jiao zhu jiaozhu | — | 11527 |
+| 100030 | 教主 | jiao zhu jiaozhu | uskup agung | 11527 |
 | 100031 | 教义 | jiao yi jiaoyi | — | 8443 |
 | 100032 | 教习 | jiao xi jiaoxi | — | 46507 |
 | 100033 | 教书 | jiao shu jiaoshu | — | 13324 |
@@ -50,7 +50,7 @@
 | 100038 | 教令 | jiao ling jiaoling | — | 61970 |
 | 100039 | 教仪 | jiao yi jiaoyi | — | 143209 |
 | 100040 | 教众 | jiao zhong jiaozhong | — | 47044 |
-| 100041 | 教会 | jiao hui jiaohui | — | 2600 |
+| 100041 | 教会 | jiao hui jiaohui | gereja | 2600 |
 | 100042 | 教会学校 | jiao hui xue xiao jiaohuixuexiao jiao huixuexiao jiaohui xuexiao jiaohuixue xiao | — | 76761 |
 | 100043 | 教体局 | jiao ti ju jiaotiju jiao tiju jiaoti ju | — | 158838 |
 | 100044 | 教你做 | jiao ni zuo jiaonizuo jiao nizuo jiaoni zuo | — | 98880 |
@@ -97,7 +97,7 @@
 | 100085 | 教学光盘 | jiao xue guang pan jiaoxueguangpan jiao xueguangpan jiaoxue guangpan jiaoxueguang pan | — | 193936 |
 | 100086 | 教学内容 | jiao xue nei rong jiaoxueneirong jiao xueneirong jiaoxue neirong jiaoxuenei rong | — | 45539 |
 | 100087 | 教学区 | jiao xue qu jiaoxuequ jiao xuequ jiaoxue qu | — | 100636 |
-| 100088 | 教学大楼 | jiao xue da lou jiaoxuedalou jiao xuedalou jiaoxue dalou jiaoxueda lou | — | 126464 |
+| 100088 | 教学大楼 | jiao xue da lou jiaoxuedalou jiao xuedalou jiaoxue dalou jiaoxueda lou | dewan | 126464 |
 | 100089 | 教学大纲 | jiao xue da gang jiaoxuedagang jiao xuedagang jiaoxue dagang jiaoxueda gang | — | 48654 |
 | 100090 | 教学实验 | jiao xue shi yan jiaoxueshiyan jiao xueshiyan jiaoxue shiyan jiaoxueshi yan | — | 98881 |
 | 100091 | 教学情况 | jiao xue qing kuang jiaoxueqingkuang jiao xueqingkuang jiaoxue qingkuang jiaoxueqing kuang | — | 154789 |
@@ -579,7 +579,7 @@
 | 100567 | 数不尽 | shu bu jin shubujin shu bujin shubu jin | — | 87840 |
 | 100568 | 数不清 | shu bu qing shubuqing shu buqing shubu qing | — | 27382 |
 | 100569 | 数不胜数 | shu bu sheng shu shubushengshu shu bushengshu shubu shengshu shubusheng shu | — | 37459 |
-| 100570 | 数个 | shu ge shuge | — | 9772 |
+| 100570 | 数个 | shu ge shuge | beberapa | 9772 |
 | 100571 | 数九 | shu jiu shujiu | — | 139426 |
 | 100572 | 数九寒天 | shu jiu han tian shujiuhantian shu jiuhantian shujiu hantian shujiuhan tian | — | 193941 |
 | 100573 | 数亩 | shu mu shumu | — | 164456 |
@@ -1072,7 +1072,7 @@
 | 101060 | 敲出 | qiao chu qiaochu | — | 87065 |
 | 101061 | 敲击 | qiao ji qiaoji | — | 32345 |
 | 101062 | 敲击声 | qiao ji sheng qiaojisheng qiao jisheng qiaoji sheng | — | 91211 |
-| 101063 | 敲响 | qiao xiang qiaoxiang | — | 20263 |
+| 101063 | 敲响 | qiao xiang qiaoxiang | membunyikan | 20263 |
 | 101064 | 敲响警钟 | qiao xiang jing zhong qiaoxiangjingzhong qiao xiangjingzhong qiaoxiang jingzhong qiaoxiangjing zhong | — | 92027 |
 | 101065 | 敲定 | qiao ding qiaoding | — | 26676 |
 | 101066 | 敲山震虎 | qiao shan zhen hu qiaoshanzhenhu qiao shanzhenhu qiaoshan zhenhu qiaoshanzhen hu | — | 170165 |
@@ -1215,7 +1215,7 @@
 | 101203 | 整改 | zheng gai zhenggai | — | 12522 |
 | 101204 | 整改意见 | zheng gai yi jian zhenggaiyijian zheng gaiyijian zhenggai yijian zhenggaiyi jian | — | 158849 |
 | 101205 | 整改措施 | zheng gai cuo shi zhenggaicuoshi zheng gaicuoshi zhenggai cuoshi zhenggaicuo shi | — | 160278 |
-| 101206 | 整数 | zheng shu zhengshu | — | 13326 |
+| 101206 | 整数 | zheng shu zhengshu | bilangan bulat | 13326 |
 | 101207 | 整数倍 | zheng shu bei zhengshubei zheng shubei zhengshu bei | — | 124287 |
 | 101208 | 整数关 | zheng shu guan zhengshuguan zheng shuguan zhengshu guan | — | 183016 |
 | 101209 | 整数型 | zheng shu xing zhengshuxing zheng shuxing zhengshu xing | — | 191657 |
@@ -1336,7 +1336,7 @@
 | 101324 | 敷布 | fu bu fubu | — | 179352 |
 | 101325 | 敷文 | fu wen fuwen | — | 205833 |
 | 101326 | 敷料 | fu liao fuliao | — | 74013 |
-| 101327 | 敷着 | fu zhe fuzhe | — | 180863 |
+| 101327 | 敷着 | fu zhe fuzhe | aposisi | 180863 |
 | 101328 | 敷脸 | fu lian fulian | — | 128712 |
 | 101329 | 敷药 | fu yao fuyao | — | 109099 |
 | 101330 | 敷衍 | fu yan fuyan | — | 20846 |
@@ -1655,7 +1655,7 @@
 | 101643 | 文斯基 | wen si ji wensiji wen siji wensi ji | — | 51413 |
 | 101644 | 文斯敦 | wen si dun wensidun wen sidun wensi dun | — | 121136 |
 | 101645 | 文斯顿 | wen si dun wensidun wen sidun wensi dun | — | 136947 |
-| 101646 | 文旦 | wen dan wendan | — | 115960 |
+| 101646 | 文旦 | wen dan wendan | jeruk bali | 115960 |
 | 101647 | 文昌 | wen chang wenchang | — | 23050 |
 | 101648 | 文昌县 | wen chang xian wenchangxian wen changxian wenchang xian | — | 139436 |
 | 101649 | 文昌宫 | wen chang gong wenchanggong wen changgong wenchang gong | — | 133472 |
@@ -1945,8 +1945,8 @@
 | 101933 | 斑纹 | ban wen banwen | — | 30775 |
 | 101934 | 斑羚 | ban ling banling | — | 109101 |
 | 101935 | 斑蝥 | ban mao banmao | — | 176199 |
-| 101936 | 斑马 | ban ma banma | — | 20265 |
-| 101937 | 斑马线 | ban ma xian banmaxian ban maxian banma xian | — | 39260 |
+| 101936 | 斑马 | ban ma banma | zebra | 20265 |
+| 101937 | 斑马线 | ban ma xian banmaxian ban maxian banma xian | lintasan | 39260 |
 | 101938 | 斑马鱼 | ban ma yu banmayu ban mayu banma yu | — | 135709 |
 | 101939 | 斑驳 | ban bo banbo | — | 40237 |
 | 101940 | 斑驳陆离 | ban bo lu li banboluli ban boluli banbo luli banbolu li | — | 180865 |
@@ -1997,7 +1997,7 @@
 | 101985 | 斗牛 | dou niu douniu | — | 19971 |
 | 101986 | 斗牛场 | dou niu chang douniuchang dou niuchang douniu chang | — | 86291 |
 | 101987 | 斗牛士 | dou niu shi douniushi dou niushi douniu shi | — | 58993 |
-| 101988 | 斗牛犬 | dou niu quan douniuquan dou niuquan douniu quan | — | 55993 |
+| 101988 | 斗牛犬 | dou niu quan douniuquan dou niuquan douniu quan | buldog | 55993 |
 | 101989 | 斗牛舞 | dou niu wu douniuwu dou niuwu douniu wu | — | 146915 |
 | 101990 | 斗狠 | dou hen douhen | — | 126475 |
 | 101991 | 斗私批修 | dou si pi xiu dousipixiu dou sipixiu dousi pixiu dousipi xiu | — | 165940 |
@@ -2045,7 +2045,7 @@
 | 102033 | 料酒 | liao jiu liaojiu | — | 61381 |
 | 102034 | 料量 | liao liang liaoliang | — | 127544 |
 | 102035 | 斛 | hu | — | 42554 |
-| 102036 | 斜 | xie | — | 9774 |
+| 102036 | 斜 | xie | garis miring | 9774 |
 | 102037 | 斜井 | xie jing xiejing | — | 102498 |
 | 102038 | 斜交 | xie jiao xiejiao | — | 121138 |
 | 102039 | 斜体 | xie ti xieti | — | 98893 |
@@ -2079,7 +2079,7 @@
 | 102067 | 斜睨 | xie ni xieni | — | 209596 |
 | 102068 | 斜纹 | xie wen xiewen | — | 68084 |
 | 102069 | 斜纹布 | xie wen bu xiewenbu xie wenbu xiewen bu | — | 199456 |
-| 102070 | 斜线 | xie xian xiexian | — | 44508 |
+| 102070 | 斜线 | xie xian xiexian | garis miring | 44508 |
 | 102071 | 斜肩 | xie jian xiejian | — | 118965 |
 | 102072 | 斜著 | xie zhu xiezhu | — | 164467 |
 | 102073 | 斜襟 | xie jin xiejin | — | 195045 |
@@ -2090,7 +2090,7 @@
 | 102078 | 斜路 | xie lu xielu | — | 108136 |
 | 102079 | 斜躺 | xie tang xietang | — | 131097 |
 | 102080 | 斜轧 | xie ya xieya | — | 196155 |
-| 102081 | 斜边 | xie bian xiebian | — | 70020 |
+| 102081 | 斜边 | xie bian xiebian | hipotenusa | 70020 |
 | 102082 | 斜长石 | xie chang shi xiechangshi xie changshi xiechang shi | — | 81875 |
 | 102083 | 斜阳 | xie yang xieyang | — | 66799 |
 | 102084 | 斜靠 | xie kao xiekao | — | 122177 |
@@ -2121,12 +2121,12 @@
 | 102109 | 斥资 | chi zi chizi | — | 21118 |
 | 102110 | 斥退 | chi tui chitui | — | 129947 |
 | 102111 | 斥骂 | chi ma chima | — | 71327 |
-| 102112 | 斧 | fu | — | 22031 |
+| 102112 | 斧 | fu | kapak | 22031 |
 | 102113 | 斧凿 | fu zao fuzao | — | 143225 |
 | 102114 | 斧劈 | fu pi fupi | — | 107168 |
-| 102115 | 斧头 | fu tou futou | — | 17038 |
+| 102115 | 斧头 | fu tou futou | kapak | 17038 |
 | 102116 | 斧头帮 | fu tou bang futoubang fu toubang futou bang | — | 132305 |
-| 102117 | 斧子 | fu zi fuzi | — | 53060 |
+| 102117 | 斧子 | fu zi fuzi | kapak | 53060 |
 | 102118 | 斧斤 | fu jin fujin | — | 212742 |
 | 102119 | 斧柄 | fu bing fubing | — | 168648 |
 | 102120 | 斧正 | fu zheng fuzheng | — | 174694 |
@@ -2191,7 +2191,7 @@
 | 102179 | 断掉 | duan diao duandiao | — | 39735 |
 | 102180 | 断掌 | duan zhang duanzhang | — | 95366 |
 | 102181 | 断断 | duan duan duanduan | — | 80385 |
-| 102182 | 断断续续 | duan duan xu xu duanduanxuxu duan duanxuxu duanduan xuxu duanduanxu xu | — | 25974 |
+| 102182 | 断断续续 | duan duan xu xu duanduanxuxu duan duanxuxu duanduan xuxu duanduanxu xu | diskontinuitas | 25974 |
 | 102183 | 断木 | duan mu duanmu | — | 206699 |
 | 102184 | 断机 | duan ji duanji | — | 198158 |
 | 102185 | 断枝 | duan zhi duanzhi | — | 156084 |
@@ -2245,7 +2245,7 @@
 | 102233 | 断言 | duan yan duanyan | — | 13127 |
 | 102234 | 断语 | duan yu duanyu | — | 156085 |
 | 102235 | 断路 | duan lu duanlu | — | 66146 |
-| 102236 | 断路器 | duan lu qi duanluqi duan luqi duanlu qi | — | 41124 |
+| 102236 | 断路器 | duan lu qi duanluqi duan luqi duanlu qi | sirkuit | 41124 |
 | 102237 | 断送 | duan song duansong | — | 37897 |
 | 102238 | 断金 | duan jin duanjin | — | 197052 |
 | 102239 | 断除 | duan chu duanchu | — | 110046 |
@@ -2655,7 +2655,7 @@
 | 102643 | 斯道夫 | si dao fu sidaofu si daofu sidao fu | — | 164475 |
 | 102644 | 斯里兰卡 | si li lan ka sililanka si lilanka sili lanka sililan ka | — | 9333 |
 | 102645 | 斯里兰卡人 | si li lan ka ren sililankaren si lilankaren sili lankaren sililan karen sililanka ren | — | 113906 |
-| 102646 | 斯里兰卡卢比 | si li lan ka lu bi sililankalubi si lilankalubi sili lankalubi sililan kalubi sililanka lubi sililankalu bi | — | 208761 |
+| 102646 | 斯里兰卡卢比 | si li lan ka lu bi sililankalubi si lilankalubi sili lankalubi sililan kalubi sililanka lubi sililankalu bi | rupee | 208761 |
 | 102647 | 斯里兰卡民主社会主义共和国 | si li lan ka min zhu she hui zhu yi gong he guo sililankaminzhushehuizhuyigongheguo si lilankaminzhushehuizhuyigongheguo sili lankaminzhushehuizhuyigongheguo sililan kaminzhushehuizhuyigongheguo sililanka minzhushehuizhuyigongheguo sililankamin zhushehuizhuyigongheguo sililankaminzhu shehuizhuyigongheguo sililankaminzhushe huizhuyigongheguo sililankaminzhushehui zhuyigongheguo sililankaminzhushehuizhu yigongheguo sililankaminzhushehuizhuyi gongheguo sililankaminzhushehuizhuyigong heguo sililankaminzhushehuizhuyigonghe guo | — | 199458 |
 | 102648 | 斯里巴加湾 | si li ba jia wan silibajiawan si libajiawan sili bajiawan siliba jiawan silibajia wan | — | 187248 |
 | 102649 | 斯里巴加湾市 | si li ba jia wan shi silibajiawanshi si libajiawanshi sili bajiawanshi siliba jiawanshi silibajia wanshi silibajiawan shi | — | 157410 |
@@ -2811,7 +2811,7 @@
 | 102799 | 新印象派 | xin yin xiang pai xinyinxiangpai xin yinxiangpai xinyin xiangpai xinyinxiang pai | — | 208762 |
 | 102800 | 新厂 | xin chang | — | 157411 |
 | 102801 | 新厂区 | xin chang qu xinchangqu xin changqu xinchang qu | — | 152146 |
-| 102802 | 新历 | xin li xinli | — | 140706 |
+| 102802 | 新历 | xin li xinli | kalender gregorius | 140706 |
 | 102803 | 新去处 | xin qu chu xinquchu xin quchu xinqu chu | — | 200594 |
 | 102804 | 新县 | xin xian xinxian | — | 49208 |
 | 102805 | 新发 | xin fa | — | 204342 |
@@ -2934,7 +2934,7 @@
 | 102922 | 新市镇 | xin shi zhen xinshizhen xin shizhen xinshi zhen | — | 54204 |
 | 102923 | 新帖 | xin tie xintie | — | 157413 |
 | 102924 | 新干县 | xin gan xian xinganxian xin ganxian xingan xian | — | 106255 |
-| 102925 | 新干线 | xin gan xian xinganxian xin ganxian xingan xian | — | 28129 |
+| 102925 | 新干线 | xin gan xian xinganxian xin ganxian xingan xian | peluru | 28129 |
 | 102926 | 新平 | xin ping xinping | — | 35273 |
 | 102927 | 新平县 | xin ping xian xinpingxian xin pingxian xinping xian | — | 149530 |
 | 102928 | 新平彝族傣族自治县 | xin ping yi zu dai zu zi zhi xian xinpingyizudaizuzizhixian xin pingyizudaizuzizhixian xinping yizudaizuzizhixian xinpingyi zudaizuzizhixian xinpingyizu daizuzizhixian xinpingyizudai zuzizhixian xinpingyizudaizu zizhixian xinpingyizudaizuzi zhixian xinpingyizudaizuzizhi xian | — | 174703 |
@@ -3029,7 +3029,7 @@
 | 103017 | 新景观 | xin jing guan xinjingguan xin jingguan xinjing guan | — | 140710 |
 | 103018 | 新曲 | xin qu xinqu | — | 30776 |
 | 103019 | 新月 | xin yue xinyue | — | 15564 |
-| 103020 | 新月形 | xin yue xing xinyuexing xin yuexing xinyue xing | — | 127550 |
+| 103020 | 新月形 | xin yue xing xinyuexing xin yuexing xinyue xing | bulan sabit | 127550 |
 | 103021 | 新月状 | xin yue zhuang xinyuezhuang xin yuezhuang xinyue zhuang | — | 208764 |
 | 103022 | 新朋 | xin peng xinpeng | — | 204344 |
 | 103023 | 新机 | xin ji xinji | — | 30777 |
@@ -3427,9 +3427,9 @@
 | 103415 | 方仙道 | fang xian dao fangxiandao fang xiandao fangxian dao | — | 206701 |
 | 103416 | 方以智 | fang yi zhi fangyizhi fang yizhi fangyi zhi | — | 91215 |
 | 103417 | 方伯谦 | fang bo qian fangboqian fang boqian fangbo qian | — | 143229 |
-| 103418 | 方位 | fang wei fangwei | — | 9624 |
+| 103418 | 方位 | fang wei fangwei | bagian | 9624 |
 | 103419 | 方位图 | fang wei tu fangweitu fang weitu fangwei tu | — | 134577 |
-| 103420 | 方位角 | fang wei jiao fangweijiao fang weijiao fangwei jiao | — | 68746 |
+| 103420 | 方位角 | fang wei jiao fangweijiao fang weijiao fangwei jiao | azimut | 68746 |
 | 103421 | 方位词 | fang wei ci fangweici fang weici fangwei ci | — | 192848 |
 | 103422 | 方便 | fang bian fangbian | — | 1872 |
 | 103423 | 方便之门 | fang bian zhi men fangbianzhimen fang bianzhimen fangbian zhimen fangbianzhi men | — | 70028 |
@@ -3475,7 +3475,7 @@
 | 103463 | 方圆 | fang yuan fangyuan | — | 20849 |
 | 103464 | 方圆十里 | fang yuan shi li fangyuanshili fang yuanshili fangyuan shili fangyuanshi li | — | 186188 |
 | 103465 | 方均根 | fang jun gen fangjungen fang jungen fangjun gen | — | 204347 |
-| 103466 | 方块 | fang kuai fangkuai | — | 19712 |
+| 103466 | 方块 | fang kuai fangkuai | kubus | 19712 |
 | 103467 | 方块字 | fang kuai zi fangkuaizi fang kuaizi fangkuai zi | — | 98043 |
 | 103468 | 方型 | fang xing fangxing | — | 73330 |
 | 103469 | 方城 | fang cheng fangcheng | — | 44510 |
@@ -3483,7 +3483,7 @@
 | 103471 | 方域 | fang yu fangyu | — | 173054 |
 | 103472 | 方塔 | fang ta fangta | — | 133484 |
 | 103473 | 方塘 | fang tang fangtang | — | 152151 |
-| 103474 | 方士 | fang shi fangshi | — | 40678 |
+| 103474 | 方士 | fang shi fangshi | alkimia | 40678 |
 | 103475 | 方声洞 | fang sheng dong fangshengdong fang shengdong fangsheng dong | — | 201953 |
 | 103476 | 方壶 | fang hu fanghu | — | 109108 |
 | 103477 | 方外纪 | fang wai ji fangwaiji fang waiji fangwai ji | — | 177712 |
@@ -3518,7 +3518,7 @@
 | 103506 | 方广寺 | fang guang si fangguangsi fang guangsi fangguang si | — | 123214 |
 | 103507 | 方庄 | fang zhuang fangzhuang | — | 87850 |
 | 103508 | 方式 | fang shi fangshi | metode | 276 |
-| 103509 | 方形 | fang xing fangxing | — | 17793 |
+| 103509 | 方形 | fang xing fangxing | kotak | 17793 |
 | 103510 | 方志 | fang zhi fangzhi | — | 28489 |
 | 103511 | 方志学 | fang zhi xue fangzhixue fang zhixue fangzhi xue | — | 167242 |
 | 103512 | 方志敏 | fang zhi min fangzhimin fang zhimin fangzhi min | — | 62555 |
@@ -3827,7 +3827,7 @@
 | 103815 | 旅客 | lv ke lvke | — | 3335 |
 | 103816 | 旅客列车 | lv ke lie che lvkelieche lv kelieche lvke lieche lvkelie che | — | 70683 |
 | 103817 | 旅客量 | lv ke liang lvkeliang lv keliang lvke liang | — | 143231 |
-| 103818 | 旅居 | lv ju lvju | — | 23398 |
+| 103818 | 旅居 | lv ju lvju | singgah | 23398 |
 | 103819 | 旅居海外 | lv ju hai wai lvjuhaiwai lv juhaiwai lvju haiwai lvjuhai wai | — | 104350 |
 | 103820 | 旅差费 | lv cha fei lvchafei lv chafei lvcha fei | — | 211917 |
 | 103821 | 旅店 | lv dian lvdian | — | 16782 |
@@ -3899,7 +3899,7 @@
 | 103887 | 旅顺 | lv shun lvshun | — | 26322 |
 | 103888 | 旅顺口 | lv shun kou lvshunkou lv shunkou lvshun kou | — | 49753 |
 | 103889 | 旅顺口区 | lv shun kou qu lvshunkouqu lv shunkouqu lvshun kouqu lvshunkou qu | — | 122190 |
-| 103890 | 旅馆 | lv guan lvguan | — | 3865 |
+| 103890 | 旅馆 | lv guan lvguan | hotel | 3865 |
 | 103891 | 旅馆业 | lv guan ye lvguanye lv guanye lvguan ye | — | 81133 |
 | 103892 | 旅馆老板 | lv guan lao ban lvguanlaoban lv guanlaoban lvguan laoban lvguanlao ban | — | 103454 |
 | 103893 | 旅鼠 | lv shu lvshu | — | 98902 |
@@ -3980,12 +3980,12 @@
 | 103968 | 旖 | yi | — | 136967 |
 | 103969 | 旖旎 | yi ni yini | — | 80395 |
 | 103970 | 旖旎风光 | yi ni feng guang yinifengguang yi nifengguang yini fengguang yinifeng guang | — | 177716 |
-| 103971 | 旗 | qi | — | 5885 |
+| 103971 | 旗 | qi | bendera | 5885 |
 | 103972 | 旗下 | qi xia qixia | — | 3399 |
 | 103973 | 旗主 | qi zhu qizhu | — | 94514 |
 | 103974 | 旗人 | qi ren qiren | — | 44513 |
 | 103975 | 旗号 | qi hao qihao | — | 14620 |
-| 103976 | 旗子 | qi zi qizi | — | 24358 |
+| 103976 | 旗子 | qi zi qizi | bendera | 24358 |
 | 103977 | 旗山 | qi shan qishan | — | 97177 |
 | 103978 | 旗帜 | qi zhi qizhi | — | 3930 |
 | 103979 | 旗帜性 | qi zhi xing qizhixing qi zhixing qizhi xing | — | 186189 |
@@ -4104,7 +4104,7 @@
 | 104092 | 无关大局 | wu guan da ju wuguandaju wu guandaju wuguan daju wuguanda ju | — | 185080 |
 | 104093 | 无关痛痒 | wu guan tong yang wuguantongyang wu guantongyang wuguan tongyang wuguantong yang | — | 43071 |
 | 104094 | 无关紧要 | wu guan jin yao wuguanjinyao wu guanjinyao wuguan jinyao wuguanjin yao | — | 13720 |
-| 104095 | 无兴趣 | wu xing qu wuxingqu wu xingqu wuxing qu | — | 112930 |
+| 104095 | 无兴趣 | wu xing qu wuxingqu wu xingqu wuxing qu | apati | 112930 |
 | 104096 | 无冕之王 | wu mian zhi wang wumianzhiwang wu mianzhiwang wumian zhiwang wumianzhi wang | — | 116974 |
 | 104097 | 无冤无仇 | wu yuan wu chou wuyuanwuchou wu yuanwuchou wuyuan wuchou wuyuanwu chou | — | 111962 |
 | 104098 | 无冬之夜 | wu dong zhi ye wudongzhiye wu dongzhiye wudong zhiye wudongzhi ye | — | 157424 |
@@ -4156,7 +4156,7 @@
 | 104144 | 无可避免 | wu ke bi mian wukebimian wu kebimian wuke bimian wukebi mian | — | 42559 |
 | 104145 | 无可限量 | wu ke xian liang wukexianliang wu kexianliang wuke xianliang wukexian liang | — | 123218 |
 | 104146 | 无可非议 | wu ke fei yi wukefeiyi wu kefeiyi wuke feiyi wukefei yi | — | 56000 |
-| 104147 | 无名 | wu ming wuming | — | 9178 |
+| 104147 | 无名 | wu ming wuming | kekaburan | 9178 |
 | 104148 | 无名之辈 | wu ming zhi bei wumingzhibei wu mingzhibei wuming zhibei wumingzhi bei | — | 85544 |
 | 104149 | 无名小卒 | wu ming xiao zu wumingxiaozu wu mingxiaozu wuming xiaozu wumingxiao zu | — | 39740 |
 | 104150 | 无名小辈 | wu ming xiao bei wumingxiaobei wu mingxiaobei wuming xiaobei wumingxiao bei | — | 152155 |
@@ -4337,7 +4337,7 @@
 | 104325 | 无把握 | wu ba wo wubawo wu bawo wuba wo | — | 127556 |
 | 104326 | 无担保 | wu dan bao wudanbao wu danbao wudan bao | — | 99810 |
 | 104327 | 无拘 | wu ju wuju | — | 207745 |
-| 104328 | 无拘无束 | wu ju wu shu wujuwushu wu juwushu wuju wushu wujuwu shu | — | 34840 |
+| 104328 | 无拘无束 | wu ju wu shu wujuwushu wu juwushu wuju wushu wujuwu shu | membiarkan | 34840 |
 | 104329 | 无拘束 | wu ju shu wujushu wu jushu wuju shu | — | 126485 |
 | 104330 | 无招胜 | wu zhao sheng wuzhaosheng wu zhaosheng wuzhao sheng | — | 192853 |
 | 104331 | 无损 | wu sun wusun | — | 19977 |
@@ -4464,7 +4464,7 @@
 | 104452 | 无烟 | wu yan wuyan | — | 53065 |
 | 104453 | 无烟日 | wu yan ri wuyanri wu yanri wuyan ri | — | 161760 |
 | 104454 | 无烟火药 | wu yan huo yao wuyanhuoyao wu yanhuoyao wuyan huoyao wuyanhuo yao | — | 128735 |
-| 104455 | 无烟煤 | wu yan mei wuyanmei wu yanmei wuyan mei | — | 69397 |
+| 104455 | 无烟煤 | wu yan mei wuyanmei wu yanmei wuyan mei | antrasit | 69397 |
 | 104456 | 无照 | wu zhao wuzhao | — | 43584 |
 | 104457 | 无照经营 | wu zhao jing ying wuzhaojingying wu zhaojingying wuzhao jingying wuzhaojing ying | — | 89459 |
 | 104458 | 无照驾驶 | wu zhao jia shi wuzhaojiashi wu zhaojiashi wuzhao jiashi wuzhaojia shi | — | 161761 |
@@ -4476,7 +4476,7 @@
 | 104464 | 无现金 | wu xian jin wuxianjin wu xianjin wuxian jin | — | 158865 |
 | 104465 | 无理 | wu li wuli | — | 12922 |
 | 104466 | 无理取闹 | wu li qu nao wuliqunao wu liqunao wuli qunao wuliqu nao | — | 40246 |
-| 104467 | 无理性 | wu li xing wulixing wu lixing wuli xing | — | 141980 |
+| 104467 | 无理性 | wu li xing wulixing wu lixing wuli xing | irasionalitas | 141980 |
 | 104468 | 无理数 | wu li shu wulishu wu lishu wuli shu | — | 60822 |
 | 104469 | 无理要求 | wu li yao qiu wuliyaoqiu wu liyaoqiu wuli yaoqiu wuliyao qiu | — | 99812 |
 | 104470 | 无瑕 | wu xia wuxia | — | 46517 |
@@ -4518,9 +4518,9 @@
 | 104506 | 无磷 | wu lin wulin | — | 185084 |
 | 104507 | 无礼 | wu li wuli | — | 12295 |
 | 104508 | 无礼地 | wu li di wulidi wu lidi wuli di | — | 177721 |
-| 104509 | 无神 | wu shen | — | 177722 |
-| 104510 | 无神论 | wu shen lun wushenlun wu shenlun wushen lun | — | 18054 |
-| 104511 | 无神论者 | wu shen lun zhe wushenlunzhe wu shenlunzhe wushen lunzhe wushenlun zhe | — | 28840 |
+| 104509 | 无神 | wu shen | ateisme | 177722 |
+| 104510 | 无神论 | wu shen lun wushenlun wu shenlun wushen lun | ateisme | 18054 |
+| 104511 | 无神论者 | wu shen lun zhe wushenlunzhe wu shenlunzhe wushen lunzhe wushenlun zhe | ateis | 28840 |
 | 104512 | 无票 | wu piao wupiao | — | 110053 |
 | 104513 | 无福 | wu fu wufu | — | 134581 |
 | 104514 | 无福消受 | wu fu xiao shou wufuxiaoshou wu fuxiaoshou wufu xiaoshou wufuxiao shou | — | 158867 |
@@ -4607,7 +4607,7 @@
 | 104595 | 无色 | wu se wuse | — | 19979 |
 | 104596 | 无色差 | wu se cha wusecha wu secha wuse cha | — | 183049 |
 | 104597 | 无节制 | wu jie zhi wujiezhi wu jiezhi wujie zhi | — | 58387 |
-| 104598 | 无花果 | wu hua guo wuhuaguo wu huaguo wuhua guo | — | 39266 |
+| 104598 | 无花果 | wu hua guo wuhuaguo wu huaguo wuhua guo | buah tin | 39266 |
 | 104599 | 无花果树 | wu hua guo shu wuhuaguoshu wu huaguoshu wuhua guoshu wuhuaguo shu | — | 106265 |
 | 104600 | 无芳草 | wu fang cao wufangcao wu fangcao wufang cao | — | 145634 |
 | 104601 | 无菌 | wu jun wujun | — | 40681 |
@@ -4627,7 +4627,7 @@
 | 104615 | 无角 | wu jiao wujiao | — | 121152 |
 | 104616 | 无解 | wu jie | — | 160299 |
 | 104617 | 无触点 | wu chu dian wuchudian wu chudian wuchu dian | — | 141981 |
-| 104618 | 无言 | wu yan wuyan | — | 15305 |
+| 104618 | 无言 | wu yan wuyan | berat mulut | 15305 |
 | 104619 | 无言以对 | wu yan yi dui wuyanyidui wu yanyidui wuyan yidui wuyanyi dui | — | 30779 |
 | 104620 | 无言歌 | wu yan ge wuyange wu yange wuyan ge | — | 183050 |
 | 104621 | 无计 | wu ji | — | 179378 |
@@ -4783,7 +4783,7 @@
 | 104771 | 日光浴 | ri guang yu riguangyu ri guangyu riguang yu | — | 35280 |
 | 104772 | 日光浴室 | ri guang yu shi riguangyushi ri guangyushi riguang yushi riguangyu shi | — | 179381 |
 | 104773 | 日光温室 | ri guang wen shi riguangwenshi ri guangwenshi riguang wenshi riguangwen shi | — | 157427 |
-| 104774 | 日光灯 | ri guang deng riguangdeng ri guangdeng riguang deng | — | 68096 |
+| 104774 | 日光灯 | ri guang deng riguangdeng ri guangdeng riguang deng | lampu neon | 68096 |
 | 104775 | 日入而息 | ri ru er xi riru'erxi ri ru'erxi riru erxi riru'er xi | — | 180889 |
 | 104776 | 日全蚀 | ri quan shi riquanshi ri quanshi riquan shi | — | 171611 |
 | 104777 | 日全食 | ri quan shi riquanshi ri quanshi riquan shi | — | 34025 |
@@ -4794,7 +4794,7 @@
 | 104782 | 日内瓦人 | ri nei wa ren rineiwaren ri neiwaren rinei waren rineiwa ren | — | 190569 |
 | 104783 | 日内瓦大学 | ri nei wa da xue rineiwadaxue ri neiwadaxue rinei wadaxue rineiwa daxue rineiwada xue | — | 85547 |
 | 104784 | 日内瓦湖 | ri nei wa hu rineiwahu ri neiwahu rinei wahu rineiwa hu | — | 112937 |
-| 104785 | 日冕 | ri mian rimian | — | 54796 |
+| 104785 | 日冕 | ri mian rimian | korona | 54796 |
 | 104786 | 日军 | ri jun rijun | — | 5130 |
 | 104787 | 日出 | ri chu richu | — | 8076 |
 | 104788 | 日出日落 | ri chu ri luo richuriluo ri churiluo richu riluo richuri luo | — | 105257 |
@@ -5003,7 +5003,7 @@
 | 104991 | 日航 | ri hang rihang | — | 54797 |
 | 104992 | 日莲 | ri lian rilian | — | 171612 |
 | 104993 | 日莲宗 | ri lian zong rilianzong ri lianzong rilian zong | — | 139460 |
-| 104994 | 日落 | ri luo riluo | — | 12732 |
+| 104994 | 日落 | ri luo riluo | matahari masuk | 12732 |
 | 104995 | 日落时分 | ri luo shi fen riluoshifen ri luoshifen riluo shifen riluoshi fen | — | 126488 |
 | 104996 | 日落而息 | ri luo er xi riluo'erxi ri luo'erxi riluo erxi riluo'er xi | — | 144426 |
 | 104997 | 日落西山 | ri luo xi shan riluoxishan ri luoxishan riluo xishan riluoxi shan | — | 113920 |
@@ -5020,7 +5020,7 @@
 | 105008 | 日记体 | ri ji ti rijiti ri jiti riji ti | — | 161762 |
 | 105009 | 日记帐 | ri ji zhang rijizhang ri jizhang riji zhang | — | 161763 |
 | 105010 | 日记本 | ri ji ben rijiben ri jiben riji ben | — | 64345 |
-| 105011 | 日记账 | ri ji zhang rijizhang ri jizhang riji zhang | — | 183057 |
+| 105011 | 日记账 | ri ji zhang rijizhang ri jizhang riji zhang | jurnal | 183057 |
 | 105012 | 日访问量 | ri fang wen liang rifangwenliang ri fangwenliang rifang wenliang rifangwen liang | — | 165957 |
 | 105013 | 日语 | ri yu riyu | — | 4455 |
 | 105014 | 日语学校 | ri yu xue xiao riyuxuexiao ri yuxuexiao riyu xuexiao riyuxue xiao | — | 154817 |
@@ -5073,7 +5073,7 @@
 | 105061 | 旧区 | jiu qu jiuqu | — | 96283 |
 | 105062 | 旧卡 | jiu ka jiuka | — | 183058 |
 | 105063 | 旧厂 | jiu chang jiuchang | — | 152164 |
-| 105064 | 旧历 | jiu li jiuli | — | 60824 |
+| 105064 | 旧历 | jiu li jiuli | kalender julius | 60824 |
 | 105065 | 旧县 | jiu xian jiuxian | — | 96284 |
 | 105066 | 旧友 | jiu you jiuyou | — | 64346 |
 | 105067 | 旧唐书 | jiu tang shu jiutangshu jiu tangshu jiutang shu | — | 108152 |
@@ -5176,7 +5176,7 @@
 | 105164 | 旨意 | zhi yi zhiyi | — | 16525 |
 | 105165 | 旨趣 | zhi qu zhiqu | — | 64347 |
 | 105166 | 早 | zao | — | 869 |
-| 105167 | 早上 | zao shang zaoshang | — | 1546 |
+| 105167 | 早上 | zao shang zaoshang | pagi | 1546 |
 | 105168 | 早上好 | zao shang hao zaoshanghao zao shanghao zaoshang hao | — | 12297 |
 | 105169 | 早中晚 | zao zhong wan zaozhongwan zao zhongwan zaozhong wan | — | 186195 |
 | 105170 | 早些 | zao xie zaoxie | — | 27006 |
@@ -5485,7 +5485,7 @@
 | 105473 | 时速 | shi su shisu | — | 10063 |
 | 105474 | 时逢 | shi feng shifeng | — | 105262 |
 | 105475 | 时针 | shi zhen shizhen | — | 42074 |
-| 105476 | 时钟 | shi zhong shizhong | — | 12106 |
+| 105476 | 时钟 | shi zhong shizhong | jam | 12106 |
 | 105477 | 时钟脉冲 | shi zhong mai chong shizhongmaichong shi zhongmaichong shizhong maichong shizhongmai chong | — | 152166 |
 | 105478 | 时长 | shi zhang | — | 122199 |
 | 105479 | 时间 | shi jian shijian | — | 119 |
@@ -5537,7 +5537,7 @@
 | 105525 | 旺地 | wang di wangdi | — | 140724 |
 | 105526 | 旺堆 | wang dui wangdui | — | 171616 |
 | 105527 | 旺夫 | wang fu wangfu | — | 150870 |
-| 105528 | 旺季 | wang ji wangji | — | 20575 |
+| 105528 | 旺季 | wang ji wangji | musiman | 20575 |
 | 105529 | 旺市 | wang shi wangshi | — | 189492 |
 | 105530 | 旺旺 | wang wang wangwang | — | 23058 |
 | 105531 | 旺气 | wang qi wangqi | — | 187260 |
@@ -5571,7 +5571,7 @@
 | 105559 | 昂起 | ang qi angqi | — | 99818 |
 | 105560 | 昂首 | ang shou angshou | — | 36569 |
 | 105561 | 昂首挺胸 | ang shou ting xiong angshoutingxiong ang shoutingxiong angshou tingxiong angshouting xiong | — | 64950 |
-| 105562 | 昂首阔步 | ang shou kuo bu angshoukuobu ang shoukuobu angshou kuobu angshoukuo bu | — | 56600 |
+| 105562 | 昂首阔步 | ang shou kuo bu angshoukuobu ang shoukuobu angshou kuobu angshoukuo bu | berjompak | 56600 |
 | 105563 | 昃 | ze | — | 122200 |
 | 105564 | 昄 | ban | — | 207749 |
 | 105565 | 昆 | kun | — | 13544 |
@@ -5613,7 +5613,7 @@
 | 105601 | 昆特 | kun te kunte | — | 65558 |
 | 105602 | 昆腔 | kun qiang kunqiang | — | 125410 |
 | 105603 | 昆腾 | kun teng kunteng | — | 108154 |
-| 105604 | 昆虫 | kun chong kunchong | — | 7947 |
+| 105604 | 昆虫 | kun chong kunchong | serangga | 7947 |
 | 105605 | 昆虫学 | kun chong xue kunchongxue kun chongxue kunchong xue | — | 72006 |
 | 105606 | 昆虫学家 | kun chong xue jia kunchongxuejia kun chongxuejia kunchong xuejia kunchongxue jia | — | 103462 |
 | 105607 | 昆虫记 | kun chong ji kunchongji kun chongji kunchong ji | — | 129973 |
@@ -5828,7 +5828,7 @@
 | 105816 | 明晨 | ming chen mingchen | — | 86310 |
 | 105817 | 明景泰 | ming jing tai mingjingtai ming jingtai mingjing tai | — | 206707 |
 | 105818 | 明晰 | ming xi mingxi | — | 27389 |
-| 105819 | 明智 | ming zhi mingzhi | — | 10230 |
+| 105819 | 明智 | ming zhi mingzhi | kedalaman | 10230 |
 | 105820 | 明智之举 | ming zhi zhi ju mingzhizhiju ming zhizhiju mingzhi zhiju mingzhizhi ju | — | 43076 |
 | 105821 | 明智光秀 | ming zhi guang xiu mingzhiguangxiu ming zhiguangxiu mingzhi guangxiu mingzhiguang xiu | — | 106268 |
 | 105822 | 明智地 | ming zhi di mingzhidi ming zhidi mingzhi di | — | 63723 |
@@ -5926,7 +5926,7 @@
 | 105914 | 明细账 | ming xi zhang mingxizhang ming xizhang mingxi zhang | — | 111969 |
 | 105915 | 明经科 | ming jing ke mingjingke ming jingke mingjing ke | — | 196170 |
 | 105916 | 明群礁 | ming qun jiao mingqunjiao ming qunjiao mingqun jiao | — | 204360 |
-| 105917 | 明胶 | ming jiao mingjiao | — | 70688 |
+| 105917 | 明胶 | ming jiao mingjiao | gelatin | 70688 |
 | 105918 | 明至清 | ming zhi qing mingzhiqing ming zhiqing mingzhi qing | — | 211926 |
 | 105919 | 明艳 | ming yan mingyan | — | 70689 |
 | 105920 | 明英宗 | ming ying zong mingyingzong ming yingzong mingying zong | — | 46524 |
@@ -6001,7 +6001,7 @@
 | 105989 | 易于控制 | yi yu kong zhi yiyukongzhi yi yukongzhi yiyu kongzhi yiyukong zhi | — | 160305 |
 | 105990 | 易京 | yi jing yijing | — | 211927 |
 | 105991 | 易传 | yi chuan yichuan | — | 89468 |
-| 105992 | 易位 | yi wei yiwei | — | 54801 |
+| 105992 | 易位 | yi wei yiwei | pemindahan | 54801 |
 | 105993 | 易使用 | yi shi yong yishiyong yi shiyong yishi yong | — | 165962 |
 | 105994 | 易俗 | yi su yisu | — | 163056 |
 | 105995 | 易俗社 | yi su she yisushe yi sushe yisu she | — | 163057 |
@@ -6127,7 +6127,7 @@
 | 106115 | 星区 | xing qu xingqu | — | 120038 |
 | 106116 | 星历 | xing li xingli | — | 98908 |
 | 106117 | 星历表 | xing li biao xinglibiao xing libiao xingli biao | — | 167257 |
-| 106118 | 星号 | xing hao xinghao | — | 45547 |
+| 106118 | 星号 | xing hao xinghao | berbintang | 45547 |
 | 106119 | 星团 | xing tuan xingtuan | — | 28494 |
 | 106120 | 星图 | xing tu xingtu | — | 49758 |
 | 106121 | 星型 | xing xing xingxing | — | 102514 |
@@ -6147,7 +6147,7 @@
 | 106135 | 星座号 | xing zuo hao xingzuohao xing zuohao xingzuo hao | — | 115981 |
 | 106136 | 星座图 | xing zuo tu xingzuotu xing zuotu xingzuo tu | — | 140727 |
 | 106137 | 星座网 | xing zuo wang xingzuowang xing zuowang xingzuo wang | — | 183072 |
-| 106138 | 星形 | xing xing xingxing | — | 56007 |
+| 106138 | 星形 | xing xing xingxing | bintang | 56007 |
 | 106139 | 星形线 | xing xing xian xingxingxian xing xingxian xingxing xian | — | 190575 |
 | 106140 | 星战 | xing zhan xingzhan | — | 42564 |
 | 106141 | 星报 | xing bao xingbao | — | 48139 |
@@ -6155,7 +6155,7 @@
 | 106143 | 星斗 | xing dou xingdou | — | 68753 |
 | 106144 | 星族 | xing zu xingzu | — | 70038 |
 | 106145 | 星旗 | xing qi xingqi | — | 161776 |
-| 106146 | 星星 | xing xing xingxing | — | 6712 |
+| 106146 | 星星 | xing xing xingxing | bintang | 6712 |
 | 106147 | 星星之火 | xing xing zhi huo xingxingzhihuo xing xingzhihuo xingxing zhihuo xingxingzhi huo | — | 58391 |
 | 106148 | 星星峡 | xing xing xia xingxingxia xing xingxia xingxing xia | — | 152171 |
 | 106149 | 星星点点 | xing xing dian dian xingxingdiandian xing xingdiandian xingxing diandian xingxingdian dian | — | 96290 |
@@ -6190,11 +6190,11 @@
 | 106178 | 星状 | xing zhuang xingzhuang | — | 108156 |
 | 106179 | 星球 | xing qiu xingqiu | — | 6280 |
 | 106180 | 星球大战 | xing qiu da zhan xingqiudazhan xing qiudazhan xingqiu dazhan xingqiuda zhan | — | 34849 |
-| 106181 | 星盘 | xing pan xingpan | — | 77480 |
+| 106181 | 星盘 | xing pan xingpan | astrolab | 77480 |
 | 106182 | 星相 | xing xiang xingxiang | — | 47598 |
 | 106183 | 星空 | xing kong xingkong | — | 10065 |
 | 106184 | 星等 | xing deng xingdeng | — | 31943 |
-| 106185 | 星系 | xing xi xingxi | — | 9467 |
+| 106185 | 星系 | xing xi xingxi | galaksi | 9467 |
 | 106186 | 星系团 | xing xi tuan xingxituan xing xituan xingxi tuan | — | 58392 |
 | 106187 | 星级 | xing ji xingji | — | 14159 |
 | 106188 | 星级宾馆 | xing ji bin guan xingjibinguan xing jibinguan xingji binguan xingjibin guan | — | 132327 |
@@ -6352,7 +6352,7 @@
 | 106340 | 春茶 | chun cha chuncha | — | 78948 |
 | 106341 | 春草 | chun cao chuncao | — | 74720 |
 | 106342 | 春荒 | chun huang chunhuang | — | 133498 |
-| 106343 | 春药 | chun yao chunyao | — | 22696 |
+| 106343 | 春药 | chun yao chunyao | afrodisiak | 22696 |
 | 106344 | 春蕾 | chun lei chunlei | — | 92821 |
 | 106345 | 春蕾计划 | chun lei ji hua chunleijihua chun leijihua chunlei jihua chunleiji hua | — | 153504 |
 | 106346 | 春蚕 | chun can chuncan | — | 89470 |
@@ -6508,7 +6508,7 @@
 | 106496 | 显微摄影 | xian wei she ying xianweisheying xian weisheying xianwei sheying xianweishe ying | — | 192862 |
 | 106497 | 显微照片 | xian wei zhao pian xianweizhaopian xian weizhaopian xianwei zhaopian xianweizhao pian | — | 212764 |
 | 106498 | 显微结构 | xian wei jie gou xianweijiegou xian weijiegou xianwei jiegou xianweijie gou | — | 191687 |
-| 106499 | 显微镜 | xian wei jing xianweijing xian weijing xianwei jing | — | 16785 |
+| 106499 | 显微镜 | xian wei jing xianweijing xian weijing xianwei jing | mikroskop | 16785 |
 | 106500 | 显性 | xian xing xianxing | — | 38819 |
 | 106501 | 显性化 | xian xing hua xianxinghua xian xinghua xianxing hua | — | 163059 |
 | 106502 | 显扬 | xian yang xianyang | — | 92823 |
@@ -6934,7 +6934,7 @@
 | 106922 | 普快 | pu kuai pukuai | — | 164503 |
 | 106923 | 普恩加莱 | pu en jia lai pu'enjialai pu enjialai pu'en jialai pu'enjia lai | — | 174727 |
 | 106924 | 普惠制 | pu hui zhi puhuizhi pu huizhi puhui zhi | — | 106272 |
-| 106925 | 普拉 | pu la pula | — | 11372 |
+| 106925 | 普拉 | pu la pula | pula | 11372 |
 | 106926 | 普拉东 | pu la dong puladong pu ladong pula dong | — | 189501 |
 | 106927 | 普拉东诺夫 | pu la dong nuo fu puladongnuofu pu ladongnuofu pula dongnuofu puladong nuofu puladongnuo fu | — | 212767 |
 | 106928 | 普拉亚 | pu la ya pulaya pu laya pula ya | — | 104359 |
@@ -7056,7 +7056,7 @@
 | 107044 | 普适性 | pu shi xing pushixing pu shixing pushi xing | — | 98914 |
 | 107045 | 普选 | pu xuan puxuan | — | 12108 |
 | 107046 | 普选权 | pu xuan quan puxuanquan pu xuanquan puxuan quan | — | 102520 |
-| 107047 | 普通 | pu tong putong | — | 1182 |
+| 107047 | 普通 | pu tong putong | kelaziman | 1182 |
 | 107048 | 普通中学 | pu tong zhong xue putongzhongxue pu tongzhongxue putong zhongxue putongzhong xue | — | 111976 |
 | 107049 | 普通人 | pu tong ren putongren pu tongren putong ren | — | 8878 |
 | 107050 | 普通人家 | pu tong ren jia putongrenjia pu tongrenjia putong renjia putongren jia | — | 144438 |
@@ -7085,7 +7085,7 @@
 | 107073 | 普通群众 | pu tong qun zhong putongqunzhong pu tongqunzhong putong qunzhong putongqun zhong | — | 134589 |
 | 107074 | 普通考试 | pu tong kao shi putongkaoshi pu tongkaoshi putong kaoshi putongkao shi | — | 189502 |
 | 107075 | 普通职工 | pu tong zhi gong putongzhigong pu tongzhigong putong zhigong putongzhi gong | — | 158881 |
-| 107076 | 普通股 | pu tong gu putonggu pu tonggu putong gu | — | 48145 |
+| 107076 | 普通股 | pu tong gu putonggu pu tonggu putong gu | saham biasa | 48145 |
 | 107077 | 普通舱 | pu tong cang putongcang pu tongcang putong cang | — | 204371 |
 | 107078 | 普通话 | pu tong hua putonghua pu tonghua putong hua | — | 7411 |
 | 107079 | 普通车 | pu tong che putongche pu tongche putong che | — | 123232 |
@@ -7151,7 +7151,7 @@
 | 107139 | 景县 | jing xian jingxian | — | 51425 |
 | 107140 | 景园 | jing yuan jingyuan | — | 90336 |
 | 107141 | 景天 | jing tian jingtian | — | 88657 |
-| 107142 | 景天科 | jing tian ke jingtianke jing tianke jingtian ke | — | 157448 |
+| 107142 | 景天科 | jing tian ke jingtianke jing tianke jingtian ke | crassulaceae | 157448 |
 | 107143 | 景天酸 | jing tian suan jingtiansuan jing tiansuan jingtian suan | — | 208787 |
 | 107144 | 景宁 | jing ning jingning | — | 78212 |
 | 107145 | 景宁畲族自治县 | jing ning she zu zi zhi xian jingningshezuzizhixian jing ningshezuzizhixian jingning shezuzizhixian jingningshe zuzizhixian jingningshezu zizhixian jingningshezuzi zhixian jingningshezuzizhi xian | — | 123234 |
@@ -7216,7 +7216,7 @@
 | 107204 | 晴儿 | qing er qing'er | — | 108167 |
 | 107205 | 晴到多云 | qing dao duo yun qingdaoduoyun qing daoduoyun qingdao duoyun qingdaoduo yun | — | 174730 |
 | 107206 | 晴和 | qing he qinghe | — | 94526 |
-| 107207 | 晴天 | qing tian qingtian | — | 18060 |
+| 107207 | 晴天 | qing tian qingtian | cerah | 18060 |
 | 107208 | 晴天霹雳 | qing tian pi li qingtianpili qing tianpili qingtian pili qingtianpi li | — | 39744 |
 | 107209 | 晴好 | qing hao qinghao | — | 96293 |
 | 107210 | 晴岚 | qing lan qinglan | — | 161787 |
@@ -7232,7 +7232,7 @@
 | 107220 | 晴隆 | qing long qinglong | — | 138272 |
 | 107221 | 晴隆县 | qing long xian qinglongxian qing longxian qinglong xian | — | 118996 |
 | 107222 | 晴雨伞 | qing yu san qingyusan qing yusan qingyu san | — | 190583 |
-| 107223 | 晴雨表 | qing yu biao qingyubiao qing yubiao qingyu biao | — | 72691 |
+| 107223 | 晴雨表 | qing yu biao qingyubiao qing yubiao qingyu biao | barometer | 72691 |
 | 107224 | 晴雯 | qing wen qingwen | — | 68106 |
 | 107225 | 晶 | jing | — | 24061 |
 | 107226 | 晶亮 | jing liang jingliang | — | 92826 |
@@ -7504,7 +7504,7 @@
 | 107492 | 暗巷 | an xiang anxiang | — | 114967 |
 | 107493 | 暗度陈仓 | an du chen cang anduchencang an duchencang andu chencang anduchen cang | — | 124314 |
 | 107494 | 暗弱 | an ruo anruo | — | 110066 |
-| 107495 | 暗影 | an ying anying | — | 31553 |
+| 107495 | 暗影 | an ying anying | umbra | 31553 |
 | 107496 | 暗恋 | an lian anlian | — | 18902 |
 | 107497 | 暗恋着 | an lian zhe anlianzhe an lianzhe anlian zhe | — | 114968 |
 | 107498 | 暗想 | an xiang anxiang | — | 90339 |
@@ -7613,7 +7613,7 @@
 | 107601 | 暮气 | mu qi muqi | — | 115986 |
 | 107602 | 暮气沉沉 | mu qi chen chen muqichenchen mu qichenchen muqi chenchen muqichen chen | — | 164510 |
 | 107603 | 暮秋 | mu qiu muqiu | — | 167264 |
-| 107604 | 暮色 | mu se muse | — | 50879 |
+| 107604 | 暮色 | mu se muse | senja | 50879 |
 | 107605 | 暮色苍茫 | mu se cang mang musecangmang mu secangmang muse cangmang musecang mang | — | 207759 |
 | 107606 | 暮霭 | mu ai mu'ai | — | 157452 |
 | 107607 | 暮鼓 | mu gu mugu | — | 168682 |
@@ -7679,7 +7679,7 @@
 | 107667 | 暴走族 | bao zou zu baozouzu bao zouzu baozou zu | — | 86316 |
 | 107668 | 暴起 | bao qi baoqi | — | 158887 |
 | 107669 | 暴跌 | bao die baodie | — | 19719 |
-| 107670 | 暴跳 | bao tiao baotiao | — | 142007 |
+| 107670 | 暴跳 | bao tiao baotiao | mengamuk | 142007 |
 | 107671 | 暴跳如雷 | bao tiao ru lei baotiaorulei bao tiaorulei baotiao rulei baotiaoru lei | — | 41137 |
 | 107672 | 暴躁 | bao zao baozao | — | 19982 |
 | 107673 | 暴雨 | bao yu baoyu | — | 7534 |
@@ -7770,7 +7770,7 @@
 | 107758 | 曲本 | qu ben quben | — | 192868 |
 | 107759 | 曲松 | qu song qusong | — | 114970 |
 | 107760 | 曲松县 | qu song xian qusongxian qu songxian qusong xian | — | 150887 |
-| 107761 | 曲柄 | qu bing qubing | — | 67479 |
+| 107761 | 曲柄 | qu bing qubing | engkol | 67479 |
 | 107762 | 曲棍 | qu gun qugun | — | 171629 |
 | 107763 | 曲棍球 | qu gun qiu qugunqiu qu gunqiu qugun qiu | — | 19720 |
 | 107764 | 曲棍球员 | qu gun qiu yuan qugunqiuyuan qu gunqiuyuan qugun qiuyuan qugunqiu yuan | — | 200629 |
@@ -7817,7 +7817,7 @@
 | 107805 | 曲解 | qu jie qujie | — | 20854 |
 | 107806 | 曲调 | qu diao qudiao | — | 19983 |
 | 107807 | 曲谱 | qu pu qupu | — | 57204 |
-| 107808 | 曲轴 | qu zhou quzhou | — | 57205 |
+| 107808 | 曲轴 | qu zhou quzhou | poros engkol | 57205 |
 | 107809 | 曲轴箱 | qu zhou xiang quzhouxiang qu zhouxiang quzhou xiang | — | 114971 |
 | 107810 | 曲酒 | qu jiu qujiu | — | 102526 |
 | 107811 | 曲阜 | qu fu qufu | — | 32356 |
@@ -8020,7 +8020,7 @@
 | 108008 | 曼谷 | man gu mangu | bangkok | 8218 |
 | 108009 | 曼谷人 | man gu ren manguren man guren mangu ren | — | 118999 |
 | 108010 | 曼谷市 | man gu shi mangushi man gushi mangu shi | — | 160321 |
-| 108011 | 曼陀林 | man tuo lin mantuolin man tuolin mantuo lin | — | 93652 |
+| 108011 | 曼陀林 | man tuo lin mantuolin man tuolin mantuo lin | mandolin | 93652 |
 | 108012 | 曼陀罗 | man tuo luo mantuoluo man tuoluo mantuo luo | — | 57781 |
 | 108013 | 曼陀罗花 | man tuo luo hua mantuoluohua man tuoluohua mantuo luohua mantuoluo hua | — | 129989 |
 | 108014 | 曼陀铃 | man tuo ling mantuoling man tuoling mantuo ling | — | 132344 |
@@ -8136,7 +8136,7 @@
 | 108124 | 最低水平 | zui di shui ping zuidishuiping zui dishuiping zuidi shuiping zuidishui ping | — | 101620 |
 | 108125 | 最低温 | zui di wen zuidiwen zui diwen zuidi wen | — | 112962 |
 | 108126 | 最低温度 | zui di wen du zuidiwendu zui diwendu zuidi wendu zuidiwen du | — | 96298 |
-| 108127 | 最低点 | zui di dian zuididian zui didian zuidi dian | — | 27393 |
+| 108127 | 最低点 | zui di dian zuididian zui didian zuidi dian | nadir | 27393 |
 | 108128 | 最低谷 | zui di gu zuidigu zui digu zuidi gu | — | 96299 |
 | 108129 | 最低限 | zui di xian zuidixian zui dixian zuidi xian | — | 113935 |
 | 108130 | 最低音 | zui di yin zuidiyin zui diyin zuidi yin | — | 207761 |
@@ -8175,7 +8175,7 @@
 | 108163 | 最妙 | zui miao zuimiao | — | 132347 |
 | 108164 | 最富 | zui fu zuifu | — | 41622 |
 | 108165 | 最小 | zui xiao zuixiao | — | 5507 |
-| 108166 | 最小值 | zui xiao zhi zuixiaozhi zui xiaozhi zuixiao zhi | — | 64356 |
+| 108166 | 最小值 | zui xiao zhi zuixiaozhi zui xiaozhi zuixiao zhi | minimum | 64356 |
 | 108167 | 最小化 | zui xiao hua zuixiaohua zui xiaohua zuixiao hua | — | 63122 |
 | 108168 | 最小限度 | zui xiao xian du zuixiaoxiandu zui xiaoxiandu zuixiao xiandu zuixiaoxian du | — | 132348 |
 | 108169 | 最少 | zui shao zuishao | — | 7293 |
@@ -8232,7 +8232,7 @@
 | 108220 | 最起码 | zui qi ma zuiqima zui qima zuiqi ma | — | 15807 |
 | 108221 | 最轻 | zui qing | — | 160323 |
 | 108222 | 最轻量级 | zui qing liang ji zuiqingliangji zui qingliangji zuiqing liangji zuiqingliang ji | — | 161791 |
-| 108223 | 最近 | zui jin zuijin | — | 648 |
+| 108223 | 最近 | zui jin zuijin | besok | 648 |
 | 108224 | 最远 | zui yuan zuiyuan | — | 17534 |
 | 108225 | 最远到 | zui yuan dao zuiyuandao zui yuandao zuiyuan dao | — | 206714 |
 | 108226 | 最迟 | zui chi zuichi | — | 41623 |
@@ -8274,7 +8274,7 @@
 | 108262 | 月亮泡 | yue liang pao yueliangpao yue liangpao yueliang pao | — | 193978 |
 | 108263 | 月亮神 | yue liang shen yueliangshen yue liangshen yueliang shen | — | 143254 |
 | 108264 | 月令 | yue ling yueling | — | 89475 |
-| 108265 | 月份 | yue fen yuefen | — | 2944 |
+| 108265 | 月份 | yue fen yuefen | bulan | 2944 |
 | 108266 | 月份牌 | yue fen pai yuefenpai yue fenpai yuefen pai | — | 153515 |
 | 108267 | 月余 | yue yu yueyu | — | 51966 |
 | 108268 | 月俸 | yue feng yuefeng | — | 204384 |
@@ -8333,7 +8333,7 @@
 | 108321 | 月牙形 | yue ya xing yueyaxing yue yaxing yueya xing | — | 94529 |
 | 108322 | 月牙泉 | yue ya quan yueyaquan yue yaquan yueya quan | — | 97197 |
 | 108323 | 月牙湖 | yue ya hu yueyahu yue yahu yueya hu | — | 124321 |
-| 108324 | 月球 | yue qiu yueqiu | — | 7949 |
+| 108324 | 月球 | yue qiu yueqiu | bulan | 7949 |
 | 108325 | 月球车 | yue qiu che yueqiuche yue qiuche yueqiu che | — | 116996 |
 | 108326 | 月琴 | yue qin yueqin | — | 76795 |
 | 108327 | 月白 | yue bai yuebai | — | 84850 |
@@ -8614,7 +8614,7 @@
 | 108602 | 有机硅 | you ji gui youjigui you jigui youji gui | — | 106278 |
 | 108603 | 有机磷 | you ji lin youjilin you jilin youji lin | — | 75421 |
 | 108604 | 有机肥 | you ji fei youjifei you jifei youji fei | — | 74727 |
-| 108605 | 有机肥料 | you ji fei liao youjifeiliao you jifeiliao youji feiliao youjifei liao | — | 98061 |
+| 108605 | 有机肥料 | you ji fei liao youjifeiliao you jifeiliao youji feiliao youjifei liao | pupuk organik | 98061 |
 | 108606 | 有机质 | you ji zhi youjizhi you jizhi youji zhi | — | 51967 |
 | 108607 | 有机酸 | you ji suan youjisuan you jisuan youji suan | — | 59003 |
 | 108608 | 有机颜料 | you ji yan liao youjiyanliao you jiyanliao youji yanliao youjiyan liao | — | 160325 |
@@ -8662,7 +8662,7 @@
 | 108650 | 有点累 | you dian lei youdianlei you dianlei youdian lei | — | 46530 |
 | 108651 | 有理 | you li youli | — | 12735 |
 | 108652 | 有理函数 | you li han shu youlihanshu you lihanshu youli hanshu youlihan shu | — | 132355 |
-| 108653 | 有理数 | you li shu youlishu you lishu youli shu | — | 51968 |
+| 108653 | 有理数 | you li shu youlishu you lishu youli shu | bilangan rasional | 51968 |
 | 108654 | 有理有据 | you li you ju youliyouju you liyouju youli youju youliyou ju | — | 57782 |
 | 108655 | 有生 | you sheng yousheng | — | 25019 |
 | 108656 | 有生之年 | you sheng zhi nian youshengzhinian you shengzhinian yousheng zhinian youshengzhi nian | — | 23062 |
@@ -8752,7 +8752,7 @@
 | 108740 | 有车族 | you che zu youchezu you chezu youche zu | — | 189512 |
 | 108741 | 有车有房 | you che you fang youcheyoufang you cheyoufang youche youfang youcheyou fang | — | 163072 |
 | 108742 | 有轨 | you gui yougui | — | 86322 |
-| 108743 | 有轨电车 | you gui dian che youguidianche you guidianche yougui dianche youguidian che | — | 44526 |
+| 108743 | 有轨电车 | you gui dian che youguidianche you guidianche yougui dianche youguidian che | trem | 44526 |
 | 108744 | 有输有赢 | you shu you ying youshuyouying you shuyouying youshu youying youshuyou ying | — | 163073 |
 | 108745 | 有过之 | you guo zhi youguozhi you guozhi youguo zhi | — | 196181 |
 | 108746 | 有过之无不及 | you guo zhi wu bu ji youguozhiwubuji you guozhiwubuji youguo zhiwubuji youguozhi wubuji youguozhiwu buji youguozhiwubu ji | — | 173100 |
@@ -8969,7 +8969,7 @@
 | 108957 | 朔日 | shuo ri shuori | — | 121171 |
 | 108958 | 朔月 | shuo yue shuoyue | — | 126501 |
 | 108959 | 朔望 | shuo wang shuowang | — | 87097 |
-| 108960 | 朔望月 | shuo wang yue shuowangyue shuo wangyue shuowang yue | — | 190596 |
+| 108960 | 朔望月 | shuo wang yue shuowangyue shuo wangyue shuowang yue | bulan | 190596 |
 | 108961 | 朔漠 | shuo mo shuomo | — | 135752 |
 | 108962 | 朔风 | shuo feng shuofeng | — | 135753 |
 | 108963 | 朕 | zhen | — | 7660 |
@@ -9229,7 +9229,7 @@
 | 109217 | 期末考 | qi mo kao qimokao qi mokao qimo kao | — | 55409 |
 | 109218 | 期末考试 | qi mo kao shi qimokaoshi qi mokaoshi qimo kaoshi qimokao shi | — | 45057 |
 | 109219 | 期末试卷 | qi mo shi juan qimoshijuan qi moshijuan qimo shijuan qimoshi juan | — | 183104 |
-| 109220 | 期权 | qi quan qiquan | — | 15808 |
+| 109220 | 期权 | qi quan qiquan | pilihan | 15808 |
 | 109221 | 期求 | qi qiu qiqiu | — | 170225 |
 | 109222 | 期满 | qi man qiman | — | 16031 |
 | 109223 | 期特码 | qi te ma qitema qi tema qite ma | — | 183105 |
@@ -9256,7 +9256,7 @@
 | 109244 | 朦胧 | meng long menglong | — | 23409 |
 | 109245 | 朦胧派 | meng long pai menglongpai meng longpai menglong pai | — | 163077 |
 | 109246 | 朦胧诗 | meng long shi menglongshi meng longshi menglong shi | — | 101623 |
-| 109247 | 木 | mu | — | 4395 |
+| 109247 | 木 | mu | kayu | 4395 |
 | 109248 | 木下 | mu xia muxia | — | 47064 |
 | 109249 | 木下惠 | mu xia hui muxiahui mu xiahui muxia hui | — | 180918 |
 | 109250 | 木业 | mu ye muye | — | 46532 |
@@ -9301,7 +9301,7 @@
 | 109289 | 木原 | mu yuan muyuan | — | 105284 |
 | 109290 | 木叶 | mu ye muye | — | 66170 |
 | 109291 | 木合 | mu he muhe | — | 92054 |
-| 109292 | 木吉他 | mu ji ta mujita mu jita muji ta | — | 110073 |
+| 109292 | 木吉他 | mu ji ta mujita mu jita muji ta | gitar akustik | 110073 |
 | 109293 | 木器 | mu qi muqi | — | 53658 |
 | 109294 | 木器厂 | mu qi chang muqichang mu qichang muqi chang | — | 160332 |
 | 109295 | 木土 | mu tu mutu | — | 143262 |
@@ -9312,7 +9312,7 @@
 | 109300 | 木塑 | mu su musu | — | 204391 |
 | 109301 | 木塞 | mu sai musai | — | 88665 |
 | 109302 | 木墙 | mu qiang muqiang | — | 142021 |
-| 109303 | 木头 | mu tou mutou | — | 9474 |
+| 109303 | 木头 | mu tou mutou | kayu | 9474 |
 | 109304 | 木头人 | mu tou ren mutouren mu touren mutou ren | — | 67484 |
 | 109305 | 木姜子 | mu jiang zi mujiangzi mu jiangzi mujiang zi | — | 142022 |
 | 109306 | 木婉清 | mu wan qing muwanqing mu wanqing muwan qing | — | 101624 |
@@ -9361,7 +9361,7 @@
 | 109349 | 木村拓哉 | mu cun tuo zai mucuntuozai mu cuntuozai mucun tuozai mucuntuo zai | — | 96303 |
 | 109350 | 木杖 | mu zhang muzhang | — | 143263 |
 | 109351 | 木条 | mu tiao mutiao | — | 65569 |
-| 109352 | 木板 | mu ban muban | — | 14848 |
+| 109352 | 木板 | mu ban muban | papan | 14848 |
 | 109353 | 木板墙 | mu ban qiang mubanqiang mu banqiang muban qiang | — | 209624 |
 | 109354 | 木板床 | mu ban chuang mubanchuang mu banchuang muban chuang | — | 176233 |
 | 109355 | 木板房 | mu ban fang mubanfang mu banfang muban fang | — | 154838 |
@@ -9467,7 +9467,7 @@
 | 109455 | 木豆 | mu dou mudou | — | 128765 |
 | 109456 | 木质 | mu zhi muzhi | — | 17046 |
 | 109457 | 木质素 | mu zhi su muzhisu mu zhisu muzhi su | — | 77485 |
-| 109458 | 木质部 | mu zhi bu muzhibu mu zhibu muzhi bu | — | 75426 |
+| 109458 | 木质部 | mu zhi bu muzhibu mu zhibu muzhi bu | xilem | 75426 |
 | 109459 | 木贼 | mu zei muzei | — | 80411 |
 | 109460 | 木车 | mu che muche | — | 176234 |
 | 109461 | 木轮 | mu lun mulun | — | 142023 |
@@ -9553,7 +9553,7 @@
 | 109541 | 未妥 | wei tuo weituo | — | 210779 |
 | 109542 | 未始 | wei shi weishi | — | 95396 |
 | 109543 | 未娶 | wei qu weiqu | — | 140748 |
-| 109544 | 未婚 | wei hun weihun | — | 13334 |
+| 109544 | 未婚 | wei hun weihun | perawan tua | 13334 |
 | 109545 | 未婚先孕 | wei hun xian yun weihunxianyun wei hunxianyun weihun xianyun weihunxian yun | — | 105285 |
 | 109546 | 未婚同居 | wei hun tong ju weihuntongju wei huntongju weihun tongju weihuntong ju | — | 171641 |
 | 109547 | 未婚夫 | wei hun fu weihunfu wei hunfu weihun fu | — | 23732 |
@@ -9703,7 +9703,7 @@
 | 109691 | 末年 | mo nian monian | — | 13547 |
 | 109692 | 末座 | mo zuo mozuo | — | 211943 |
 | 109693 | 末日 | mo ri mori | — | 9024 |
-| 109694 | 末日审判 | mo ri shen pan morishenpan mo rishenpan mori shenpan morishen pan | — | 145665 |
+| 109694 | 末日审判 | mo ri shen pan morishenpan mo rishenpan mori shenpan morishen pan | pengadilan terakhir | 145665 |
 | 109695 | 末日来临 | mo ri lai lin morilailin mo rilailin mori lailin morilai lin | — | 139478 |
 | 109696 | 末日浩劫 | mo ri hao jie morihaojie mo rihaojie mori haojie morihao jie | — | 165982 |
 | 109697 | 末期 | mo qi moqi | — | 9337 |
@@ -9928,7 +9928,7 @@
 | 109916 | 本署 | ben shu benshu | — | 138283 |
 | 109917 | 本职 | ben zhi benzhi | — | 32758 |
 | 109918 | 本职工作 | ben zhi gong zuo benzhigongzuo ben zhigongzuo benzhi gongzuo benzhigong zuo | — | 29201 |
-| 109919 | 本能 | ben neng benneng | — | 7535 |
+| 109919 | 本能 | ben neng benneng | naluri | 7535 |
 | 109920 | 本能寺 | ben neng si bennengsi ben nengsi benneng si | — | 56611 |
 | 109921 | 本能行为 | ben neng xing wei bennengxingwei ben nengxingwei benneng xingwei bennengxing wei | — | 170231 |
 | 109922 | 本舰 | ben jian benjian | — | 73346 |
@@ -10033,7 +10033,7 @@
 | 110021 | 朱华荣 | zhu hua rong zhuhuarong zhu huarong zhuhua rong | — | 139479 |
 | 110022 | 朱厚照 | zhu hou zhao zhuhouzhao zhu houzhao zhuhou zhao | — | 105289 |
 | 110023 | 朱友贞 | zhu you zhen zhuyouzhen zhu youzhen zhuyou zhen | — | 129998 |
-| 110024 | 朱古力 | zhu gu li zhuguli zhu guli zhugu li | — | 35713 |
+| 110024 | 朱古力 | zhu gu li zhuguli zhu guli zhugu li | cokelat | 35713 |
 | 110025 | 朱古达 | zhu gu da zhuguda zhu guda zhugu da | — | 180924 |
 | 110026 | 朱可夫 | zhu ke fu zhukefu zhu kefu zhuke fu | — | 56022 |
 | 110027 | 朱启钤 | zhu qi qian zhuqiqian zhu qiqian zhuqi qian | — | 103481 |
@@ -10251,7 +10251,7 @@
 | 110239 | 机关干部 | ji guan gan bu jiguanganbu ji guanganbu jiguan ganbu jiguangan bu | — | 50321 |
 | 110240 | 机关报 | ji guan bao jiguanbao ji guanbao jiguan bao | — | 27776 |
 | 110241 | 机关效能 | ji guan xiao neng jiguanxiaoneng ji guanxiaoneng jiguan xiaoneng jiguanxiao neng | — | 177763 |
-| 110242 | 机关枪 | ji guan qiang jiguanqiang ji guanqiang jiguan qiang | — | 35285 |
+| 110242 | 机关枪 | ji guan qiang jiguanqiang ji guanqiang jiguan qiang | senapan mesin | 35285 |
 | 110243 | 机关炮 | ji guan pao jiguanpao ji guanpao jiguan pao | — | 121176 |
 | 110244 | 机关算尽 | ji guan suan jin jiguansuanjin ji guansuanjin jiguan suanjin jiguansuan jin | — | 146972 |
 | 110245 | 机兵 | ji bing jibing | — | 139483 |
@@ -10310,7 +10310,7 @@
 | 110298 | 机宜 | ji yi jiyi | — | 94538 |
 | 110299 | 机密 | ji mi jimi | — | 5602 |
 | 110300 | 机密信息 | ji mi xin xi jimixinxi ji mixinxi jimi xinxi jimixin xi | — | 50886 |
-| 110301 | 机密性 | ji mi xing jimixing ji mixing jimi xing | — | 118014 |
+| 110301 | 机密性 | ji mi xing jimixing ji mixing jimi xing | sulit | 118014 |
 | 110302 | 机密文件 | ji mi wen jian jimiwenjian ji miwenjian jimi wenjian jimiwen jian | — | 27015 |
 | 110303 | 机密消息 | ji mi xiao xi jimixiaoxi ji mixiaoxi jimi xiaoxi jimixiao xi | — | 196189 |
 | 110304 | 机尾 | ji wei jiwei | — | 60223 |
@@ -10323,7 +10323,7 @@
 | 110311 | 机床设备 | ji chuang she bei jichuangshebei ji chuangshebei jichuang shebei jichuangshe bei | — | 168696 |
 | 110312 | 机床配件 | ji chuang pei jian jichuangpeijian ji chuangpeijian jichuang peijian jichuangpei jian | — | 210786 |
 | 110313 | 机床附件 | ji chuang fu jian jichuangfujian ji chuangfujian jichuang fujian jichuangfu jian | — | 177764 |
-| 110314 | 机库 | ji ku jiku | — | 41627 |
+| 110314 | 机库 | ji ku jiku | hangar | 41627 |
 | 110315 | 机座 | ji zuo jizuo | — | 87876 |
 | 110316 | 机徽 | ji hui jihui | — | 179416 |
 | 110317 | 机心 | ji xin jixin | — | 106285 |
@@ -10349,7 +10349,7 @@
 | 110337 | 机构名称 | ji gou ming cheng jigoumingcheng ji goumingcheng jigou mingcheng jigouming cheng | — | 113946 |
 | 110338 | 机构编制 | ji gou bian zhi jigoubianzhi ji goubianzhi jigou bianzhi jigoubian zhi | — | 68116 |
 | 110339 | 机构调整 | ji gou tiao zheng jigoutiaozheng ji goutiaozheng jigou tiaozheng jigoutiao zheng | — | 112972 |
-| 110340 | 机枪 | ji qiang jiqiang | — | 8331 |
+| 110340 | 机枪 | ji qiang jiqiang | senapan mesin | 8331 |
 | 110341 | 机枪兵 | ji qiang bing jiqiangbing ji qiangbing jiqiang bing | — | 204402 |
 | 110342 | 机枪手 | ji qiang shou jiqiangshou ji qiangshou jiqiang shou | — | 60224 |
 | 110343 | 机架 | ji jia jijia | — | 58408 |
@@ -10365,7 +10365,7 @@
 | 110353 | 机械功 | ji xie gong jixiegong ji xiegong jixie gong | — | 98072 |
 | 110354 | 机械加工 | ji xie jia gong jixiejiagong ji xiejiagong jixie jiagong jixiejia gong | — | 89485 |
 | 110355 | 机械动力 | ji xie dong li jixiedongli ji xiedongli jixie dongli jixiedong li | — | 143273 |
-| 110356 | 机械化 | ji xie hua jixiehua ji xiehua jixie hua | — | 8880 |
+| 110356 | 机械化 | ji xie hua jixiehua ji xiehua jixie hua | mekanisasi | 8880 |
 | 110357 | 机械厂 | ji xie chang jixiechang ji xiechang jixie chang | — | 29980 |
 | 110358 | 机械厅 | ji xie ting jixieting ji xieting jixie ting | — | 205865 |
 | 110359 | 机械唯物主义 | ji xie wei wu zhu yi jixieweiwuzhuyi ji xieweiwuzhuyi jixie weiwuzhuyi jixiewei wuzhuyi jixieweiwu zhuyi jixieweiwuzhu yi | — | 196190 |
@@ -10442,7 +10442,7 @@
 | 110430 | 机箱电源 | ji xiang dian yuan jixiangdianyuan ji xiangdianyuan jixiang dianyuan jixiangdian yuan | — | 198225 |
 | 110431 | 机系统 | ji xi tong jixitong ji xitong jixi tong | — | 68117 |
 | 110432 | 机组 | ji zu jizu | — | 9026 |
-| 110433 | 机组人员 | ji zu ren yuan jizurenyuan ji zurenyuan jizu renyuan jizuren yuan | — | 29573 |
+| 110433 | 机组人员 | ji zu ren yuan jizurenyuan ji zurenyuan jizu renyuan jizuren yuan | awak pesawat | 29573 |
 | 110434 | 机织 | ji zhi jizhi | — | 107205 |
 | 110435 | 机缘 | ji yuan jiyuan | — | 28502 |
 | 110436 | 机缘巧合 | ji yuan qiao he jiyuanqiaohe ji yuanqiaohe jiyuan qiaohe jiyuanqiao he | — | 78225 |
@@ -10455,7 +10455,7 @@
 | 110443 | 机能减退 | ji neng jian tui jinengjiantui ji nengjiantui jineng jiantui jinengjian tui | — | 134603 |
 | 110444 | 机能性 | ji neng xing jinengxing ji nengxing jineng xing | — | 114980 |
 | 110445 | 机腹 | ji fu jifu | — | 62005 |
-| 110446 | 机舱 | ji cang jicang | — | 22373 |
+| 110446 | 机舱 | ji cang jicang | kabin | 22373 |
 | 110447 | 机舱门 | ji cang men jicangmen ji cangmen jicang men | — | 195104 |
 | 110448 | 机芯 | ji xin jixin | — | 43087 |
 | 110449 | 机要 | ji yao jiyao | — | 37026 |
@@ -10482,7 +10482,7 @@
 | 110470 | 机车车辆 | ji che che liang jichecheliang ji checheliang jiche cheliang jicheche liang | — | 105292 |
 | 110471 | 机轮 | ji lun jilun | — | 88668 |
 | 110472 | 机软件 | ji ruan jian jiruanjian ji ruanjian jiruan jian | — | 198226 |
-| 110473 | 机轴 | ji zhou jizhou | — | 135762 |
+| 110473 | 机轴 | ji zhou jizhou | poros engkol | 135762 |
 | 110474 | 机载 | ji zai jizai | — | 45559 |
 | 110475 | 机载设备 | ji zai she bei jizaishebei ji zaishebei jizai shebei jizaishe bei | — | 124330 |
 | 110476 | 机载雷达 | ji zai lei da jizaileida ji zaileida jizai leida jizailei da | — | 164528 |
@@ -10518,7 +10518,7 @@
 | 110506 | 杀人犯 | sha ren fan sharenfan sha renfan sharen fan | — | 13138 |
 | 110507 | 杀人狂 | sha ren kuang sharenkuang sha renkuang sharen kuang | — | 68118 |
 | 110508 | 杀人罪 | sha ren zui sharenzui sha renzui sharen zui | — | 52531 |
-| 110509 | 杀人者 | sha ren zhe sharenzhe sha renzhe sharen zhe | — | 35714 |
+| 110509 | 杀人者 | sha ren zhe sharenzhe sha renzhe sharen zhe | pembunuh | 35714 |
 | 110510 | 杀人者死 | sha ren zhe si sharenzhesi sha renzhesi sharen zhesi sharenzhe si | — | 196191 |
 | 110511 | 杀人蜂 | sha ren feng sharenfeng sha renfeng sharen feng | — | 118015 |
 | 110512 | 杀人越货 | sha ren yue huo sharenyuehuo sha renyuehuo sharen yuehuo sharenyue huo | — | 114981 |
@@ -10541,7 +10541,7 @@
 | 110529 | 杀戒 | sha jie shajie | — | 75430 |
 | 110530 | 杀戮 | sha lu shalu | — | 8332 |
 | 110531 | 杀戮战场 | sha lu zhan chang shaluzhanchang sha luzhanchang shalu zhanchang shaluzhan chang | — | 119013 |
-| 110532 | 杀手 | sha shou shashou | — | 5038 |
+| 110532 | 杀手 | sha shou shashou | pembunuh | 5038 |
 | 110533 | 杀手锏 | sha shou jian shashoujian sha shoujian shashou jian | — | 36132 |
 | 110534 | 杀招 | sha zhao shazhao | — | 126512 |
 | 110535 | 杀掉 | sha diao shadiao | — | 10235 |
@@ -10624,14 +10624,14 @@
 | 110612 | 杂差 | za cha zacha | — | 140751 |
 | 110613 | 杂录 | za lu zalu | — | 73348 |
 | 110614 | 杂役 | za yi zayi | — | 59597 |
-| 110615 | 杂志 | za zhi zazhi | — | 1297 |
+| 110615 | 杂志 | za zhi zazhi | majalah | 1297 |
 | 110616 | 杂志架 | za zhi jia zazhijia za zhijia zazhi jia | — | 197086 |
 | 110617 | 杂志社 | za zhi she zazhishe za zhishe zazhi she | — | 18909 |
 | 110618 | 杂念 | za nian zanian | — | 38833 |
 | 110619 | 杂感 | za gan zagan | — | 68119 |
 | 110620 | 杂技 | za ji zaji | — | 20584 |
 | 110621 | 杂技团 | za ji tuan zajituan za jituan zaji tuan | — | 56613 |
-| 110622 | 杂技演员 | za ji yan yuan zajiyanyuan za jiyanyuan zaji yanyuan zajiyan yuan | — | 96305 |
+| 110622 | 杂技演员 | za ji yan yuan zajiyanyuan za jiyanyuan zaji yanyuan zajiyan yuan | akrobat | 96305 |
 | 110623 | 杂技节 | za ji jie zajijie za jijie zaji jie | — | 192881 |
 | 110624 | 杂技表演 | za ji biao yan zajibiaoyan za jibiaoyan zaji biaoyan zajibiao yan | — | 119014 |
 | 110625 | 杂拌 | za ban zaban | — | 163082 |
@@ -10656,7 +10656,7 @@
 | 110644 | 杂碎 | za sui zasui | — | 37913 |
 | 110645 | 杂种 | za zhong zazhong | — | 10401 |
 | 110646 | 杂种优势 | za zhong you shi zazhongyoushi za zhongyoushi zazhong youshi zazhongyou shi | — | 131137 |
-| 110647 | 杂种狗 | za zhong gou zazhonggou za zhonggou zazhong gou | — | 170236 |
+| 110647 | 杂种狗 | za zhong gou zazhonggou za zhonggou zazhong gou | kacukan | 170236 |
 | 110648 | 杂税 | za shui zashui | — | 109140 |
 | 110649 | 杂类 | za lei zalei | — | 164529 |
 | 110650 | 杂粮 | za liang zaliang | — | 36133 |
@@ -10677,7 +10677,7 @@
 | 110665 | 杂豆 | za dou zadou | — | 153532 |
 | 110666 | 杂货 | za huo zahuo | — | 24365 |
 | 110667 | 杂货商 | za huo shang zahuoshang za huoshang zahuo shang | — | 124331 |
-| 110668 | 杂货店 | za huo dian zahuodian za huodian zahuo dian | — | 17536 |
+| 110668 | 杂货店 | za huo dian zahuodian za huodian zahuo dian | pasar | 17536 |
 | 110669 | 杂货铺 | za huo pu zahuopu za huopu zahuo pu | — | 46538 |
 | 110670 | 杂质 | za zhi zazhi | — | 20856 |
 | 110671 | 杂费 | za fei zafei | — | 40257 |
@@ -11475,7 +11475,7 @@
 | 111463 | 李齐物 | li qi wu liqiwu li qiwu liqi wu | — | 180943 |
 | 111464 | 李齐贤 | li qi xian liqixian li qixian liqi xian | — | 164535 |
 | 111465 | 杏 | xing | — | 15310 |
-| 111466 | 杏仁 | xing ren xingren | — | 21413 |
+| 111466 | 杏仁 | xing ren xingren | badam | 21413 |
 | 111467 | 杏仁核 | xing ren he xingrenhe xing renhe xingren he | — | 123252 |
 | 111468 | 杏仁油 | xing ren you xingrenyou xing renyou xingren you | — | 188368 |
 | 111469 | 杏仁茶 | xing ren cha xingrencha xing rencha xingren cha | — | 154851 |
@@ -11566,7 +11566,7 @@
 | 111554 | 村村寨寨 | cun cun zhai zhai cuncunzhaizhai cun cunzhaizhai cuncun zhaizhai cuncunzhai zhai | — | 204424 |
 | 111555 | 村村通 | cun cun tong cuncuntong cun cuntong cuncun tong | — | 103486 |
 | 111556 | 村校 | cun xiao cunxiao | — | 170248 |
-| 111557 | 村民 | cun min cunmin | — | 3217 |
+| 111557 | 村民 | cun min cunmin | orang kampung | 3217 |
 | 111558 | 村民代表 | cun min dai biao cunmindaibiao cun mindaibiao cunmin daibiao cunmindai biao | — | 144457 |
 | 111559 | 村社 | cun she cunshe | — | 53665 |
 | 111560 | 村童 | cun tong cuntong | — | 161811 |
@@ -11585,8 +11585,8 @@
 | 111573 | 村雨 | cun yu cunyu | — | 109144 |
 | 111574 | 村霸 | cun ba cunba | — | 168708 |
 | 111575 | 村风 | cun feng cunfeng | — | 161812 |
-| 111576 | 杓 | biao | — | 45061 |
-| 111577 | 杓子 | biao zi biaozi | — | 192893 |
+| 111576 | 杓 | biao | senduk | 45061 |
+| 111577 | 杓子 | biao zi biaozi | senduk | 192893 |
 | 111578 | 杖 | zhang | — | 20585 |
 | 111579 | 杖刑 | zhang xing zhangxing | — | 150907 |
 | 111580 | 杙 | yi | — | 161813 |
@@ -11865,7 +11865,7 @@
 | 111853 | 来校 | lai xiao laixiao | — | 71357 |
 | 111854 | 来样加工 | lai yang jia gong laiyangjiagong lai yangjiagong laiyang jiagong laiyangjia gong | — | 177773 |
 | 111855 | 来水量 | lai shui liang laishuiliang lai shuiliang laishui liang | — | 146987 |
-| 111856 | 来源 | lai yuan laiyuan | — | 821 |
+| 111856 | 来源 | lai yuan laiyuan | rujukan | 821 |
 | 111857 | 来源不明 | lai yuan bu ming laiyuanbuming lai yuanbuming laiyuan buming laiyuanbu ming | — | 35718 |
 | 111858 | 来源于 | lai yuan yu laiyuanyu lai yuanyu laiyuan yu | — | 7296 |
 | 111859 | 来源国 | lai yuan guo laiyuanguo lai yuanguo laiyuan guo | — | 70709 |
@@ -12074,7 +12074,7 @@
 | 112062 | 杨柳岸 | yang liu an yangliu'an yang liu'an yangliu an | — | 195114 |
 | 112063 | 杨柳枝 | yang liu zhi yangliuzhi yang liuzhi yangliu zhi | — | 173127 |
 | 112064 | 杨柳树 | yang liu shu yangliushu yang liushu yangliu shu | — | 158928 |
-| 112065 | 杨柳科 | yang liu ke yangliuke yang liuke yangliu ke | — | 137022 |
+| 112065 | 杨柳科 | yang liu ke yangliuke yang liuke yangliu ke | salicaceae | 137022 |
 | 112066 | 杨柳镇 | yang liu zhen yangliuzhen yang liuzhen yangliu zhen | — | 179442 |
 | 112067 | 杨柳青 | yang liu qing yangliuqing yang liuqing yangliu qing | — | 70711 |
 | 112068 | 杨树 | yang shu yangshu | — | 40260 |
@@ -12225,7 +12225,7 @@
 | 112213 | 杰伊汉 | jie yi han jieyihan jie yihan jieyi han | — | 199500 |
 | 112214 | 杰佛逊 | jie fu xun jiefuxun jie fuxun jiefu xun | — | 63131 |
 | 112215 | 杰作 | jie zuo jiezuo | — | 12113 |
-| 112216 | 杰克 | jie ke jieke | — | 8455 |
+| 112216 | 杰克 | jie ke jieke | pekak | 8455 |
 | 112217 | 杰克森 | jie ke sen jiekesen jie kesen jieke sen | — | 22376 |
 | 112218 | 杰克逊 | jie ke xun jiekexun jie kexun jieke xun | — | 12737 |
 | 112219 | 杰兹卡兹甘 | jie zi ka zi gan jiezikazigan jie zikazigan jiezi kazigan jiezika zigan jiezikazi gan | — | 177782 |
@@ -12335,14 +12335,14 @@
 | 112323 | 松岭 | song ling songling | — | 82624 |
 | 112324 | 松川 | song chuan songchuan | — | 123257 |
 | 112325 | 松巴 | song ba songba | — | 79668 |
-| 112326 | 松开 | song kai songkai | — | 21127 |
+| 112326 | 松开 | song kai songkai | pelepasan | 21127 |
 | 112327 | 松弛 | song chi songchi | — | 27017 |
 | 112328 | 松弛下来 | song chi xia lai songchixialai song chixialai songchi xialai songchixia lai | — | 170256 |
 | 112329 | 松德赞 | song de zan songdezan song dezan songde zan | — | 179443 |
 | 112330 | 松快 | song kuai songkuai | — | 200666 |
 | 112331 | 松懈 | song xie songxie | — | 29986 |
 | 112332 | 松懈下来 | song xie xia lai songxiexialai song xiexialai songxie xialai songxiexia lai | — | 156129 |
-| 112333 | 松手 | song shou songshou | — | 21729 |
+| 112333 | 松手 | song shou songshou | membiarkan | 21729 |
 | 112334 | 松散 | song san songsan | — | 15083 |
 | 112335 | 松散地 | song san di songsandi song sandi songsan di | — | 157490 |
 | 112336 | 松散型 | song san xing songsanxing song sanxing songsan xing | — | 186233 |
@@ -12439,7 +12439,7 @@
 | 112427 | 松鹤楼 | song he lou songhelou song helou songhe lou | — | 124342 |
 | 112428 | 松鼠 | song shu songshu | — | 15571 |
 | 112429 | 松鼠猴 | song shu hou songshuhou song shuhou songshu hou | — | 168716 |
-| 112430 | 板 | ban | — | 2828 |
+| 112430 | 板 | ban | papan | 2828 |
 | 112431 | 板上钉钉 | ban shang ding ding banshangdingding ban shangdingding banshang dingding banshangding ding | — | 72708 |
 | 112432 | 板书 | ban shu banshu | — | 75433 |
 | 112433 | 板书设计 | ban shu she ji banshusheji ban shusheji banshu sheji banshushe ji | — | 191714 |
@@ -12455,10 +12455,10 @@
 | 112443 | 板垣 | ban yuan banyuan | — | 75434 |
 | 112444 | 板墙 | ban qiang banqiang | — | 174780 |
 | 112445 | 板壁 | ban bi banbi | — | 127588 |
-| 112446 | 板子 | ban zi banzi | — | 29987 |
+| 112446 | 板子 | ban zi banzi | papan | 29987 |
 | 112447 | 板层 | ban ceng banceng | — | 186235 |
 | 112448 | 板屋 | ban wu banwu | — | 127589 |
-| 112449 | 板岩 | ban yan banyan | — | 61410 |
+| 112449 | 板岩 | ban yan banyan | sabak | 61410 |
 | 112450 | 板带 | ban dai bandai | — | 180955 |
 | 112451 | 板床 | ban chuang banchuang | — | 153547 |
 | 112452 | 板式 | ban shi banshi | — | 46543 |
@@ -12525,7 +12525,7 @@
 | 112513 | 极了 | ji le jile | — | 6598 |
 | 112514 | 极佳 | ji jia jijia | — | 22045 |
 | 112515 | 极值 | ji zhi jizhi | — | 53669 |
-| 112516 | 极光 | ji guang jiguang | — | 23736 |
+| 112516 | 极光 | ji guang jiguang | aurora | 23736 |
 | 112517 | 极其 | ji qi jiqi | — | 3995 |
 | 112518 | 极其丰富 | ji qi feng fu jiqifengfu ji qifengfu jiqi fengfu jiqifeng fu | — | 113958 |
 | 112519 | 极其可怕 | ji qi ke pa jiqikepa ji qikepa jiqi kepa jiqike pa | — | 207791 |
@@ -12543,7 +12543,7 @@
 | 112531 | 极右 | ji you jiyou | — | 28145 |
 | 112532 | 极右派 | ji you pai jiyoupai ji youpai jiyou pai | — | 72710 |
 | 112533 | 极右翼 | ji you yi jiyouyi ji youyi jiyou yi | — | 34458 |
-| 112534 | 极品 | ji pin jipin | — | 7664 |
+| 112534 | 极品 | ji pin jipin | klasik | 7664 |
 | 112535 | 极品飞车 | ji pin fei che jipinfeiche ji pinfeiche jipin feiche jipinfei che | — | 73350 |
 | 112536 | 极圈 | ji quan jiquan | — | 92849 |
 | 112537 | 极地 | ji di jidi | — | 16038 |
@@ -12564,7 +12564,7 @@
 | 112552 | 极富 | ji fu jifu | — | 20586 |
 | 112553 | 极小 | ji xiao jixiao | — | 20280 |
 | 112554 | 极小值 | ji xiao zhi jixiaozhi ji xiaozhi jixiao zhi | — | 109146 |
-| 112555 | 极少 | ji shao jishao | — | 11377 |
+| 112555 | 极少 | ji shao jishao | sekelumit | 11377 |
 | 112556 | 极少数 | ji shao shu jishaoshu ji shaoshu jishao shu | — | 13140 |
 | 112557 | 极少数人 | ji shao shu ren jishaoshuren ji shaoshuren jishao shuren jishaoshu ren | — | 39288 |
 | 112558 | 极少量 | ji shao liang jishaoliang ji shaoliang jishao liang | — | 111046 |
@@ -12678,7 +12678,7 @@
 | 112666 | 枉杀 | wang sha wangsha | — | 173131 |
 | 112667 | 枉死 | wang si wangsi | — | 61411 |
 | 112668 | 枉法 | wang fa wangfa | — | 66179 |
-| 112669 | 枉然 | wang ran wangran | — | 40261 |
+| 112669 | 枉然 | wang ran wangran | sia-sia | 40261 |
 | 112670 | 枉费 | wang fei wangfei | — | 92851 |
 | 112671 | 枉费心机 | wang fei xin ji wangfeixinji wang feixinji wangfei xinji wangfeixin ji | — | 117016 |
 | 112672 | 枉顾 | wang gu wanggu | — | 138304 |
@@ -12701,9 +12701,9 @@
 | 112689 | 枕上 | zhen shang zhenshang | — | 65578 |
 | 112690 | 枕中书 | zhen zhong shu zhenzhongshu zhen zhongshu zhenzhong shu | — | 211961 |
 | 112691 | 枕叶 | zhen ye zhenye | — | 105298 |
-| 112692 | 枕头 | zhen tou zhentou | — | 9476 |
+| 112692 | 枕头 | zhen tou zhentou | bantal | 9476 |
 | 112693 | 枕头套 | zhen tou tao zhentoutao zhen toutao zhentou tao | — | 158932 |
-| 112694 | 枕套 | zhen tao zhentao | — | 70050 |
+| 112694 | 枕套 | zhen tao zhentao | kotak | 70050 |
 | 112695 | 枕巾 | zhen jin zhenjin | — | 130012 |
 | 112696 | 枕席 | zhen xi zhenxi | — | 133527 |
 | 112697 | 枕式 | zhen shi zhenshi | — | 158933 |
@@ -13030,7 +13030,7 @@
 | 113018 | 果树林 | guo shu lin guoshulin guo shulin guoshu lin | — | 198252 |
 | 113019 | 果核 | guo he guohe | — | 63743 |
 | 113020 | 果毅 | guo yi guoyi | — | 196210 |
-| 113021 | 果汁 | guo zhi guozhi | — | 14165 |
+| 113021 | 果汁 | guo zhi guozhi | jus | 14165 |
 | 113022 | 果汁机 | guo zhi ji guozhiji guo zhiji guozhi ji | — | 122242 |
 | 113023 | 果洛 | guo luo guoluo | — | 76809 |
 | 113024 | 果洛藏族自治州 | guo luo zang zu zi zhi zhou guoluozangzuzizhizhou guo luozangzuzizhizhou guoluo zangzuzizhizhou guoluozang zuzizhizhou guoluozangzu zizhizhou guoluozangzuzi zhizhou guoluozangzuzizhi zhou | — | 117018 |
@@ -13145,7 +13145,7 @@
 | 113133 | 枪击 | qiang ji qiangji | — | 7536 |
 | 113134 | 枪击案 | qiang ji an qiangji'an qiang ji'an qiangji an | — | 18070 |
 | 113135 | 枪刺 | qiang ci qiangci | — | 124346 |
-| 113136 | 枪口 | qiang kou qiangkou | — | 15813 |
+| 113136 | 枪口 | qiang kou qiangkou | muncung | 15813 |
 | 113137 | 枪口上 | qiang kou shang qiangkoushang qiang koushang qiangkou shang | — | 139510 |
 | 113138 | 枪响 | qiang xiang qiangxiang | — | 26342 |
 | 113139 | 枪声 | qiang sheng qiangsheng | — | 10886 |
@@ -13167,7 +13167,7 @@
 | 113155 | 枪支罪 | qiang zhi zui qiangzhizui qiang zhizui qiangzhi zui | — | 149584 |
 | 113156 | 枪术 | qiang shu qiangshu | — | 81907 |
 | 113157 | 枪机 | qiang ji qiangji | — | 103492 |
-| 113158 | 枪杀 | qiang sha qiangsha | — | 8712 |
+| 113158 | 枪杀 | qiang sha qiangsha | menembak | 8712 |
 | 113159 | 枪杀案 | qiang sha an qiangsha'an qiang sha'an qiangsha an | — | 61412 |
 | 113160 | 枪杆 | qiang gan qianggan | — | 51981 |
 | 113161 | 枪杆子 | qiang gan zi qiangganzi qiang ganzi qianggan zi | — | 43606 |
@@ -13180,14 +13180,14 @@
 | 113168 | 枪案 | qiang an qiang'an | — | 99847 |
 | 113169 | 枪械 | qiang xie qiangxie | — | 17290 |
 | 113170 | 枪榴弹 | qiang liu dan qiangliudan qiang liudan qiangliu dan | — | 56034 |
-| 113171 | 枪毙 | qiang bi qiangbi | — | 17291 |
+| 113171 | 枪毙 | qiang bi qiangbi | menembak | 17291 |
 | 113172 | 枪法 | qiang fa qiangfa | — | 27781 |
 | 113173 | 枪炮 | qiang pao qiangpao | — | 21732 |
 | 113174 | 枪炮声 | qiang pao sheng qiangpaosheng qiang paosheng qiangpao sheng | — | 116006 |
 | 113175 | 枪版 | qiang ban qiangban | — | 103493 |
 | 113176 | 枪眼 | qiang yan qiangyan | — | 81908 |
 | 113177 | 枪神 | qiang shen qiangshen | — | 77496 |
-| 113178 | 枪管 | qiang guan qiangguan | — | 25621 |
+| 113178 | 枪管 | qiang guan qiangguan | laras | 25621 |
 | 113179 | 枪膛 | qiang tang qiangtang | — | 53087 |
 | 113180 | 枪身 | qiang shen qiangshen | — | 58418 |
 | 113181 | 枪靶 | qiang ba qiangba | — | 171671 |
@@ -13446,7 +13446,7 @@
 | 113434 | 柔儿 | rou er rou'er | — | 138309 |
 | 113435 | 柔光 | rou guang rouguang | — | 183179 |
 | 113436 | 柔化 | rou hua rouhua | — | 126525 |
-| 113437 | 柔和 | rou he rouhe | — | 15085 |
+| 113437 | 柔和 | rou he rouhe | pelembutan | 15085 |
 | 113438 | 柔嘉 | rou jia roujia | — | 118032 |
 | 113439 | 柔声细语 | rou sheng xi yu roushengxiyu rou shengxiyu rousheng xiyu roushengxi yu | — | 161826 |
 | 113440 | 柔声道 | rou sheng dao roushengdao rou shengdao rousheng dao | — | 183180 |
@@ -13498,8 +13498,8 @@
 | 113486 | 柘荣 | zhe rong zherong | — | 122246 |
 | 113487 | 柘荣县 | zhe rong xian zherongxian zhe rongxian zherong xian | — | 115003 |
 | 113488 | 柙 | xia | — | 112981 |
-| 113489 | 柚 | you | — | 50894 |
-| 113490 | 柚子 | you zi youzi | — | 26346 |
+| 113489 | 柚 | you | jeruk bali | 50894 |
+| 113490 | 柚子 | you zi youzi | jeruk bali | 26346 |
 | 113491 | 柚子茶 | you zi cha youzicha you zicha youzi cha | — | 133533 |
 | 113492 | 柚木 | you mu youmu | — | 37030 |
 | 113493 | 柜 | gui | — | 11212 |
@@ -13539,7 +13539,7 @@
 | 113527 | 柠檬色 | ning meng se ningmengse ning mengse ningmeng se | — | 135780 |
 | 113528 | 柠檬茶 | ning meng cha ningmengcha ning mengcha ningmeng cha | — | 63747 |
 | 113529 | 柠檬草 | ning meng cao ningmengcao ning mengcao ningmeng cao | — | 130018 |
-| 113530 | 柠檬酸 | ning meng suan ningmengsuan ning mengsuan ningmeng suan | — | 41150 |
+| 113530 | 柠檬酸 | ning meng suan ningmengsuan ning mengsuan ningmeng suan | asam sitrat | 41150 |
 | 113531 | 柠檬酸钠 | ning meng suan na ningmengsuanna ning mengsuanna ningmeng suanna ningmengsuan na | — | 143290 |
 | 113532 | 柠檬黄 | ning meng huang ningmenghuang ning menghuang ningmeng huang | — | 84868 |
 | 113533 | 柢 | di | — | 68769 |
@@ -13588,7 +13588,7 @@
 | 113576 | 查户口 | cha hu kou chahukou cha hukou chahu kou | — | 143291 |
 | 113577 | 查房 | cha fang chafang | — | 65579 |
 | 113578 | 查扣 | cha kou chakou | — | 39762 |
-| 113579 | 查找 | cha zhao chazhao | — | 12928 |
+| 113579 | 查找 | cha zhao chazhao | pencarian | 12928 |
 | 113580 | 查找文件 | cha zhao wen jian chazhaowenjian cha zhaowenjian chazhao wenjian chazhaowen jian | — | 204447 |
 | 113581 | 查抄 | cha chao chachao | — | 40264 |
 | 113582 | 查报 | cha bao chabao | — | 135781 |
@@ -13759,7 +13759,7 @@
 | 113747 | 柱础 | zhu chu zhuchu | — | 116009 |
 | 113748 | 柱脚 | zhu jiao zhujiao | — | 160367 |
 | 113749 | 柱身 | zhu shen zhushen | — | 116010 |
-| 113750 | 柱面 | zhu mian zhumian | — | 81167 |
+| 113750 | 柱面 | zhu mian zhumian | silinder | 81167 |
 | 113751 | 柲 | bi | — | 180965 |
 | 113752 | 柳 | liu | dedalu | 9480 |
 | 113753 | 柳丁 | liu ding liuding | — | 84065 |
@@ -13776,7 +13776,7 @@
 | 113764 | 柳公权 | liu gong quan liugongquan liu gongquan liugong quan | — | 95411 |
 | 113765 | 柳北区 | liu bei qu liubeiqu liu beiqu liubei qu | — | 145695 |
 | 113766 | 柳南区 | liu nan qu liunanqu liu nanqu liunan qu | — | 140780 |
-| 113767 | 柳叶刀 | liu ye dao liuyedao liu yedao liuye dao | — | 74044 |
+| 113767 | 柳叶刀 | liu ye dao liuyedao liu yedao liuye dao | lanset | 74044 |
 | 113768 | 柳叶形 | liu ye xing liuyexing liu yexing liuye xing | — | 192904 |
 | 113769 | 柳叶眉 | liu ye mei liuyemei liu yemei liuye mei | — | 170270 |
 | 113770 | 柳叶菜 | liu ye cai liuyecai liu yecai liuye cai | — | 180966 |
@@ -14007,7 +14007,7 @@
 | 113995 | 标牌厂 | biao pai chang biaopaichang biao paichang biaopai chang | — | 183191 |
 | 113996 | 标牌机 | biao pai ji biaopaiji biao paiji biaopai ji | — | 183192 |
 | 113997 | 标王 | biao wang biaowang | — | 124351 |
-| 113998 | 标的 | biao di biaodi | — | 10070 |
+| 113998 | 标的 | biao di biaodi | sasaran | 10070 |
 | 113999 | 标的物 | biao di wu biaodiwu biao diwu biaodi wu | — | 72715 |
 | 114000 | 标的额 | biao di e biaodi'e biao di'e biaodi e | — | 132377 |
 | 114001 | 标目 | biao mu biaomu | — | 168728 |
@@ -14081,7 +14081,7 @@
 | 114069 | 树丛 | shu cong shucong | — | 25624 |
 | 114070 | 树人 | shu ren | — | 187315 |
 | 114071 | 树倒猢狲散 | shu dao hu sun san shudaohusunsan shu daohusunsan shudao husunsan shudaohu sunsan shudaohusun san | — | 171688 |
-| 114072 | 树冠 | shu guan shuguan | — | 53090 |
+| 114072 | 树冠 | shu guan shuguan | silara | 53090 |
 | 114073 | 树势 | shu shi shushi | — | 132379 |
 | 114074 | 树叶 | shu ye shuye | — | 16541 |
 | 114075 | 树叶子 | shu ye zi shuyezi shu yezi shuye zi | — | 149590 |
@@ -14117,7 +14117,7 @@
 | 114105 | 树根 | shu gen shugen | — | 32761 |
 | 114106 | 树桠 | shu ya shuya | — | 198263 |
 | 114107 | 树桩 | shu zhuang shuzhuang | — | 52539 |
-| 114108 | 树梢 | shu shao shushao | — | 45572 |
+| 114108 | 树梢 | shu shao shushao | silara | 45572 |
 | 114109 | 树欲静而风不止 | shu yu jing er feng bu zhi shuyujing'erfengbuzhi shu yujing'erfengbuzhi shuyu jing'erfengbuzhi shuyujing erfengbuzhi shuyujing'er fengbuzhi shuyujing'erfeng buzhi shuyujing'erfengbu zhi | — | 170272 |
 | 114110 | 树正气 | shu zheng qi shuzhengqi shu zhengqi shuzheng qi | — | 180969 |
 | 114111 | 树正沟 | shu zheng gou shuzhenggou shu zhenggou shuzheng gou | — | 202033 |
@@ -14161,7 +14161,7 @@
 | 114149 | 树轮 | shu lun shulun | — | 176267 |
 | 114150 | 树酯 | shu zhi shuzhi | — | 152227 |
 | 114151 | 树阴 | shu yin shuyin | — | 120082 |
-| 114152 | 树顶 | shu ding shuding | — | 77499 |
+| 114152 | 树顶 | shu ding shuding | silara | 77499 |
 | 114153 | 树顶上 | shu ding shang shudingshang shu dingshang shuding shang | — | 166013 |
 | 114154 | 树龄 | shu ling shuling | — | 44052 |
 | 114155 | 栓 | shuan | — | 34040 |
@@ -14174,8 +14174,8 @@
 | 114162 | 栖于 | qi yu qiyu | — | 148265 |
 | 114163 | 栖宿 | qi su qisu | — | 210823 |
 | 114164 | 栖居 | qi ju qiju | — | 70056 |
-| 114165 | 栖息 | qi xi qixi | — | 10238 |
-| 114166 | 栖息地 | qi xi di qixidi qi xidi qixi di | — | 17541 |
+| 114165 | 栖息 | qi xi qixi | bertengger | 10238 |
+| 114166 | 栖息地 | qi xi di qixidi qi xidi qixi di | habitat | 17541 |
 | 114167 | 栖息处 | qi xi chu qixichu qi xichu qixi chu | — | 125448 |
 | 114168 | 栖所 | qi suo qisuo | — | 163105 |
 | 114169 | 栖木 | qi mu qimu | — | 139516 |
@@ -14488,7 +14488,7 @@
 | 114476 | 核算成本 | he suan cheng ben hesuanchengben he suanchengben hesuan chengben hesuancheng ben | — | 210825 |
 | 114477 | 核糖 | he tang hetang | — | 56619 |
 | 114478 | 核糖体 | he tang ti hetangti he tangti hetang ti | — | 61414 |
-| 114479 | 核糖核酸 | he tang he suan hetanghesuan he tanghesuan hetang hesuan hetanghe suan | — | 62020 |
+| 114479 | 核糖核酸 | he tang he suan hetanghesuan he tanghesuan hetang hesuan hetanghe suan | asam ribonukleat | 62020 |
 | 114480 | 核素 | he su hesu | — | 57798 |
 | 114481 | 核网 | he wang hewang | — | 166014 |
 | 114482 | 核聚变 | he ju bian hejubian he jubian heju bian | — | 29581 |
@@ -14515,7 +14515,7 @@
 | 114503 | 核辐射 | he fu she hefushe he fushe hefu she | — | 29212 |
 | 114504 | 核配 | he pei hepei | — | 188386 |
 | 114505 | 核酶 | he mei hemei | — | 202035 |
-| 114506 | 核酸 | he suan hesuan | — | 20283 |
+| 114506 | 核酸 | he suan hesuan | asam deoksiribonukleat | 20283 |
 | 114507 | 核酸酶 | he suan mei hesuanmei he suanmei hesuan mei | — | 166015 |
 | 114508 | 核销 | he xiao hexiao | — | 59601 |
 | 114509 | 核销单 | he xiao dan hexiaodan he xiaodan hexiao dan | — | 198266 |
@@ -14596,7 +14596,7 @@
 | 114584 | 根舍 | gen she genshe | — | 142046 |
 | 114585 | 根艺 | gen yi genyi | — | 173152 |
 | 114586 | 根苗 | gen miao genmiao | — | 135787 |
-| 114587 | 根茎 | gen jing genjing | — | 38369 |
+| 114587 | 根茎 | gen jing genjing | rimpang | 38369 |
 | 114588 | 根茎叶 | gen jing ye genjingye gen jingye genjing ye | — | 177799 |
 | 114589 | 根茨 | gen ci genci | — | 187318 |
 | 114590 | 根蒂 | gen di gendi | — | 142047 |
@@ -14654,7 +14654,7 @@
 | 114642 | 格奥尔基 | ge ao er ji ge'ao'erji ge ao'erji ge'ao erji ge'ao'er ji | — | 112994 |
 | 114643 | 格威尔 | ge wei er gewei'er ge wei'er gewei er | — | 152231 |
 | 114644 | 格威特 | ge wei te geweite ge weite gewei te | — | 194008 |
-| 114645 | 格子 | ge zi gezi | — | 19444 |
+| 114645 | 格子 | ge zi gezi | kisi-kisi | 19444 |
 | 114646 | 格子呢 | ge zi ne gezine ge zine gezi ne | — | 160378 |
 | 114647 | 格子布 | ge zi bu gezibu ge zibu gezi bu | — | 189558 |
 | 114648 | 格子窗 | ge zi chuang gezichuang ge zichuang gezi chuang | — | 168736 |
@@ -14673,7 +14673,7 @@
 | 114661 | 格巴 | ge ba geba | — | 131160 |
 | 114662 | 格布哈 | ge bu ha gebuha ge buha gebu ha | — | 174799 |
 | 114663 | 格式 | ge shi geshi | — | 4233 |
-| 114664 | 格式化 | ge shi hua geshihua ge shihua geshi hua | — | 35722 |
+| 114664 | 格式化 | ge shi hua geshihua ge shihua geshi hua | format | 35722 |
 | 114665 | 格式文件 | ge shi wen jian geshiwenjian ge shiwenjian geshi wenjian geshiwen jian | — | 121195 |
 | 114666 | 格律 | ge lv gelv | — | 41152 |
 | 114667 | 格律诗 | ge lv shi gelvshi ge lvshi gelv shi | — | 137035 |
@@ -14805,7 +14805,7 @@
 | 114793 | 格西 | ge xi gexi | — | 104394 |
 | 114794 | 格言 | ge yan geyan | — | 17295 |
 | 114795 | 格语 | ge yu geyu | — | 180974 |
-| 114796 | 格调 | ge diao gediao | — | 19727 |
+| 114796 | 格调 | ge diao gediao | suasana | 19727 |
 | 114797 | 格调高雅 | ge diao gao ya gediaogaoya ge diaogaoya gediao gaoya gediaogao ya | — | 140788 |
 | 114798 | 格贝克 | ge bei ke gebeike ge beike gebei ke | — | 179461 |
 | 114799 | 格达 | ge da geda | — | 47074 |
@@ -14991,7 +14991,7 @@
 | 114979 | 桃李杯 | tao li bei taolibei tao libei taoli bei | — | 196214 |
 | 114980 | 桃李满天下 | tao li man tian xia taolimantianxia tao limantianxia taoli mantianxia taoliman tianxia taolimantian xia | — | 101636 |
 | 114981 | 桃林 | tao lin taolin | — | 85582 |
-| 114982 | 桃树 | tao shu taoshu | — | 53092 |
+| 114982 | 桃树 | tao shu taoshu | persik | 53092 |
 | 114983 | 桃核 | tao he taohe | — | 127602 |
 | 114984 | 桃江 | tao jiang taojiang | — | 83363 |
 | 114985 | 桃江县 | tao jiang xian taojiangxian tao jiangxian taojiang xian | — | 110097 |
@@ -15032,10 +15032,10 @@
 | 115020 | 桃谷六仙 | tao gu liu xian taoguliuxian tao guliuxian taogu liuxian taoguliu xian | — | 194013 |
 | 115021 | 桃酥 | tao su taosu | — | 171693 |
 | 115022 | 桄 | guang | — | 125453 |
-| 115023 | 桄榔 | guang lang guanglang | — | 186254 |
-| 115024 | 桅 | wei | — | 47620 |
+| 115023 | 桄榔 | guang lang guanglang | enau | 186254 |
+| 115024 | 桅 | wei | tiang | 47620 |
 | 115025 | 桅帆 | wei fan weifan | — | 154874 |
-| 115026 | 桅杆 | wei gan weigan | — | 37484 |
+| 115026 | 桅杆 | wei gan weigan | tiang | 37484 |
 | 115027 | 桅楼 | wei lou weilou | — | 164559 |
 | 115028 | 桅顶 | wei ding weiding | — | 202038 |
 | 115029 | 框 | kuang | — | 10072 |
@@ -15103,7 +15103,7 @@
 | 115091 | 桌上型 | zhuo shang xing zhuoshangxing zhuo shangxing zhuoshang xing | — | 44540 |
 | 115092 | 桌下 | zhuo xia zhuoxia | — | 57223 |
 | 115093 | 桌前 | zhuo qian zhuoqian | — | 33189 |
-| 115094 | 桌子 | zhuo zi zhuozi | — | 6936 |
+| 115094 | 桌子 | zhuo zi zhuozi | meja | 6936 |
 | 115095 | 桌子山 | zhuo zi shan zhuozishan zhuo zishan zhuozi shan | — | 145704 |
 | 115096 | 桌巾 | zhuo jin zhuojin | — | 93678 |
 | 115097 | 桌布 | zhuo bu zhuobu | — | 46550 |
@@ -15118,7 +15118,7 @@
 | 115106 | 桌脚 | zhuo jiao zhuojiao | — | 135789 |
 | 115107 | 桌腿 | zhuo tui zhuotui | — | 131164 |
 | 115108 | 桌边 | zhuo bian zhuobian | — | 54231 |
-| 115109 | 桌面 | zhuo mian zhuomian | — | 11058 |
+| 115109 | 桌面 | zhuo mian zhuomian | latar belakang | 11058 |
 | 115110 | 桌面上 | zhuo mian shang zhuomianshang zhuo mianshang zhuomian shang | — | 47621 |
 | 115111 | 桌面主题 | zhuo mian zhu ti zhuomianzhuti zhuo mianzhuti zhuomian zhuti zhuomianzhu ti | — | 173158 |
 | 115112 | 桌面图标 | zhuo mian tu biao zhuomiantubiao zhuo miantubiao zhuomian tubiao zhuomiantu biao | — | 160383 |
@@ -15277,7 +15277,7 @@
 | 115265 | 桡动脉 | rao dong mai raodongmai rao dongmai raodong mai | — | 163108 |
 | 115266 | 桡骨 | rao gu raogu | — | 90363 |
 | 115267 | 桢 | zhen | — | 67498 |
-| 115268 | 档 | dang | — | 4068 |
+| 115268 | 档 | dang | kereta api | 4068 |
 | 115269 | 档位 | dang wei dangwei | — | 64975 |
 | 115270 | 档名 | dang ming dangming | — | 120089 |
 | 115271 | 档子 | dang zi dangzi | — | 44054 |
@@ -15286,7 +15286,7 @@
 | 115274 | 档案 | dang an dang'an | — | 2185 |
 | 115275 | 档案夹 | dang an jia dang'anjia dang anjia dang'an jia | — | 143303 |
 | 115276 | 档案学 | dang an xue dang'anxue dang anxue dang'an xue | — | 62580 |
-| 115277 | 档案室 | dang an shi dang'anshi dang anshi dang'an shi | — | 57804 |
+| 115277 | 档案室 | dang an shi dang'anshi dang anshi dang'an shi | arsip | 57804 |
 | 115278 | 档案局 | dang an ju dang'anju dang anju dang'an ju | — | 53095 |
 | 115279 | 档案库 | dang an ku dang'anku dang anku dang'an ku | — | 70722 |
 | 115280 | 档案文件 | dang an wen jian dang'anwenjian dang anwenjian dang'an wenjian dang'anwen jian | — | 119040 |
@@ -15296,7 +15296,7 @@
 | 115284 | 档案管理 | dang an guan li dang'anguanli dang anguanli dang'an guanli dang'anguan li | — | 102564 |
 | 115285 | 档案袋 | dang an dai dang'andai dang andai dang'an dai | — | 128807 |
 | 115286 | 档案资料 | dang an zi liao dang'anziliao dang anziliao dang'an ziliao dang'anzi liao | — | 84877 |
-| 115287 | 档案馆 | dang an guan dang'anguan dang anguan dang'an guan | — | 21737 |
+| 115287 | 档案馆 | dang an guan dang'anguan dang anguan dang'an guan | arsip | 21737 |
 | 115288 | 档次 | dang ci dangci | — | 8458 |
 | 115289 | 桤 | qi | — | 80423 |
 | 115290 | 桤木 | qi mu qimu | — | 100697 |
@@ -15728,7 +15728,7 @@
 | 115716 | 梦幻泡影 | meng huan pao ying menghuanpaoying meng huanpaoying menghuan paoying menghuanpao ying | — | 148276 |
 | 115717 | 梦幻组合 | meng huan zu he menghuanzuhe meng huanzuhe menghuan zuhe menghuanzu he | — | 179468 |
 | 115718 | 梦幻般 | meng huan ban menghuanban meng huanban menghuan ban | — | 74748 |
-| 115719 | 梦想 | meng xiang mengxiang | — | 1734 |
+| 115719 | 梦想 | meng xiang mengxiang | impian | 1734 |
 | 115720 | 梦想家 | meng xiang jia mengxiangjia meng xiangjia mengxiang jia | — | 42579 |
 | 115721 | 梦想成真 | meng xiang cheng zhen mengxiangchengzhen meng xiangchengzhen mengxiang chengzhen mengxiangcheng zhen | — | 31167 |
 | 115722 | 梦想破灭 | meng xiang po mie mengxiangpomie meng xiangpomie mengxiang pomie mengxiangpo mie | — | 126537 |
@@ -15805,10 +15805,10 @@
 | 115793 | 梯 | ti | — | 21420 |
 | 115794 | 梯也尔 | ti ye er tiye'er ti ye'er tiye er | — | 92075 |
 | 115795 | 梯云 | ti yun tiyun | — | 126538 |
-| 115796 | 梯子 | ti zi tizi | — | 14853 |
-| 115797 | 梯度 | ti du tidu | — | 22383 |
+| 115796 | 梯子 | ti zi tizi | tangga | 14853 |
+| 115797 | 梯度 | ti du tidu | gradien | 22383 |
 | 115798 | 梯度方向 | ti du fang xiang tidufangxiang ti dufangxiang tidu fangxiang tidufang xiang | — | 206747 |
-| 115799 | 梯形 | ti xing tixing | — | 42581 |
+| 115799 | 梯形 | ti xing tixing | trapesium | 42581 |
 | 115800 | 梯形图 | ti xing tu tixingtu ti xingtu tixing tu | — | 183213 |
 | 115801 | 梯次 | ti ci tici | — | 48699 |
 | 115802 | 梯段 | ti duan tiduan | — | 183214 |
@@ -15868,7 +15868,7 @@
 | 115856 | 检举 | jian ju jianju | — | 13337 |
 | 115857 | 检举人 | jian ju ren jianjuren jian juren jianju ren | — | 97227 |
 | 115858 | 检举信 | jian ju xin jianjuxin jian juxin jianju xin | — | 132396 |
-| 115859 | 检修 | jian xiu jianxiu | — | 18359 |
+| 115859 | 检修 | jian xiu jianxiu | servis | 18359 |
 | 115860 | 检偏器 | jian pian qi jianpianqi jian pianqi jianpian qi | — | 190650 |
 | 115861 | 检出 | jian chu jianchu | — | 28507 |
 | 115862 | 检出率 | jian chu lv jianchulv jian chulv jianchu lv | — | 92864 |
@@ -15935,7 +15935,7 @@
 | 115923 | 检正 | jian zheng jianzheng | — | 210838 |
 | 115924 | 检波 | jian bo jianbo | — | 101644 |
 | 115925 | 检波器 | jian bo qi jianboqi jian boqi jianbo qi | — | 134634 |
-| 115926 | 检流计 | jian liu ji jianliuji jian liuji jianliu ji | — | 153571 |
+| 115926 | 检流计 | jian liu ji jianliuji jian liuji jianliu ji | galvanometer | 153571 |
 | 115927 | 检测 | jian ce jiance | — | 2830 |
 | 115928 | 检测仪 | jian ce yi jianceyi jian ceyi jiance yi | — | 86347 |
 | 115929 | 检测仪表 | jian ce yi biao jianceyibiao jian ceyibiao jiance yibiao jianceyi biao | — | 185136 |
@@ -15952,7 +15952,7 @@
 | 115940 | 检漏 | jian lou jianlou | — | 156147 |
 | 115941 | 检漏仪 | jian lou yi jianlouyi jian louyi jianlou yi | — | 177815 |
 | 115942 | 检点 | jian dian jiandian | — | 40695 |
-| 115943 | 检疫 | jian yi jianyi | — | 14854 |
+| 115943 | 检疫 | jian yi jianyi | karantina | 14854 |
 | 115944 | 检疫员 | jian yi yuan jianyiyuan jian yiyuan jianyi yuan | — | 171702 |
 | 115945 | 检疫局 | jian yi ju jianyiju jian yiju jianyi ju | — | 64977 |
 | 115946 | 检疫所 | jian yi suo jianyisuo jian yisuo jianyi suo | — | 174806 |
@@ -16017,10 +16017,10 @@
 | 116005 | 棉签 | mian qian mianqian | — | 78974 |
 | 116006 | 棉籽 | mian zi mianzi | — | 96320 |
 | 116007 | 棉籽油 | mian zi you mianziyou mian ziyou mianzi you | — | 116021 |
-| 116008 | 棉絮 | mian xu mianxu | — | 75448 |
+| 116008 | 棉絮 | mian xu mianxu | benang wol | 75448 |
 | 116009 | 棉纤维 | mian xian wei mianxianwei mian xianwei mianxian wei | — | 106316 |
 | 116010 | 棉纱 | mian sha miansha | — | 35723 |
-| 116011 | 棉纸 | mian zhi mianzhi | — | 86348 |
+| 116011 | 棉纸 | mian zhi mianzhi | kertas tisu | 86348 |
 | 116012 | 棉纺 | mian fang mianfang | — | 38845 |
 | 116013 | 棉纺业 | mian fang ye mianfangye mian fangye mianfang ye | — | 199526 |
 | 116014 | 棉纺厂 | mian fang chang mianfangchang mian fangchang mianfang chang | — | 87892 |
@@ -16034,7 +16034,7 @@
 | 116022 | 棉织厂 | mian zhi chang mianzhichang mian zhichang mianzhi chang | — | 174808 |
 | 116023 | 棉织品 | mian zhi pin mianzhipin mian zhipin mianzhi pin | — | 71365 |
 | 116024 | 棉织物 | mian zhi wu mianzhiwu mian zhiwu mianzhi wu | — | 131173 |
-| 116025 | 棉绒 | mian rong mianrong | — | 122255 |
+| 116025 | 棉绒 | mian rong mianrong | lin | 122255 |
 | 116026 | 棉胎 | mian tai miantai | — | 183219 |
 | 116027 | 棉花 | mian hua mianhua | — | 5604 |
 | 116028 | 棉花价格 | mian hua jia ge mianhuajiage mian huajiage mianhua jiage mianhuajia ge | — | 170285 |
@@ -16059,7 +16059,7 @@
 | 116047 | 棋圣战 | qi sheng zhan qishengzhan qi shengzhan qisheng zhan | — | 139529 |
 | 116048 | 棋坛 | qi tan qitan | — | 94555 |
 | 116049 | 棋士 | qi shi qishi | — | 59021 |
-| 116050 | 棋子 | qi zi qizi | — | 13550 |
+| 116050 | 棋子 | qi zi qizi | buah catur | 13550 |
 | 116051 | 棋室 | qi shi qishi | — | 208824 |
 | 116052 | 棋局 | qi ju qiju | — | 30793 |
 | 116053 | 棋布 | qi bu qibu | — | 113004 |
@@ -16145,7 +16145,7 @@
 | 116133 | 棕榈树 | zong lv shu zonglvshu zong lvshu zonglv shu | — | 40696 |
 | 116134 | 棕榈油 | zong lv you zonglvyou zong lvyou zonglv you | — | 44056 |
 | 116135 | 棕榈泉 | zong lv quan zonglvquan zong lvquan zonglv quan | — | 75451 |
-| 116136 | 棕榈科 | zong lv ke zonglvke zong lvke zonglv ke | — | 84077 |
+| 116136 | 棕榈科 | zong lv ke zonglvke zong lvke zonglv ke | arecaceae | 84077 |
 | 116137 | 棕毛 | zong mao zongmao | — | 127609 |
 | 116138 | 棕油 | zong you zongyou | — | 103504 |
 | 116139 | 棕熊 | zong xiong zongxiong | — | 57805 |
@@ -16240,12 +16240,12 @@
 | 116228 | 棱 | leng | — | 11542 |
 | 116229 | 棱台 | leng tai lengtai | — | 170286 |
 | 116230 | 棱形 | leng xing lengxing | — | 94556 |
-| 116231 | 棱柱 | leng zhu lengzhu | — | 112008 |
+| 116231 | 棱柱 | leng zhu lengzhu | prisma | 112008 |
 | 116232 | 棱柱体 | leng zhu ti lengzhuti leng zhuti lengzhu ti | — | 202053 |
 | 116233 | 棱线 | leng xian lengxian | — | 104405 |
 | 116234 | 棱角 | leng jiao lengjiao | — | 41155 |
 | 116235 | 棱角分明 | leng jiao fen ming lengjiaofenming leng jiaofenming lengjiao fenming lengjiaofen ming | — | 94557 |
-| 116236 | 棱锥 | leng zhui lengzhui | — | 90365 |
+| 116236 | 棱锥 | leng zhui lengzhui | limas | 90365 |
 | 116237 | 棱镜 | leng jing lengjing | — | 30399 |
 | 116238 | 棵 | ke | — | 12738 |
 | 116239 | 棵子 | ke zi kezi | — | 177819 |
@@ -16306,7 +16306,7 @@
 | 116294 | 植物所 | zhi wu suo zhiwusuo zhi wusuo zhiwu suo | — | 89512 |
 | 116295 | 植物检疫 | zhi wu jian yi zhiwujianyi zhi wujianyi zhiwu jianyi zhiwujian yi | — | 142058 |
 | 116296 | 植物毒素 | zhi wu du su zhiwudusu zhi wudusu zhiwu dusu zhiwudu su | — | 210842 |
-| 116297 | 植物油 | zhi wu you zhiwuyou zhi wuyou zhiwu you | — | 28857 |
+| 116297 | 植物油 | zhi wu you zhiwuyou zhi wuyou zhiwu you | minyak | 28857 |
 | 116298 | 植物界 | zhi wu jie zhiwujie zhi wujie zhiwu jie | — | 128819 |
 | 116299 | 植物病害 | zhi wu bing hai zhiwubinghai zhi wubinghai zhiwu binghai zhiwubing hai | — | 198280 |
 | 116300 | 植物病理 | zhi wu bing li zhiwubingli zhi wubingli zhiwu bingli zhiwubing li | — | 200695 |
@@ -16377,7 +16377,7 @@
 | 116365 | 椰油 | ye you yeyou | — | 88690 |
 | 116366 | 椰肉 | ye rou yerou | — | 120093 |
 | 116367 | 椰胡 | ye hu yehu | — | 177821 |
-| 116368 | 椰菜 | ye cai yecai | — | 112010 |
+| 116368 | 椰菜 | ye cai yecai | brokoli | 112010 |
 | 116369 | 椰蓉 | ye rong yerong | — | 154892 |
 | 116370 | 椰风 | ye feng yefeng | — | 144482 |
 | 116371 | 椴 | duan | — | 55422 |
@@ -16506,7 +16506,7 @@
 | 116494 | 楼凤阁 | lou feng ge loufengge lou fengge loufeng ge | — | 204490 |
 | 116495 | 楼前 | lou qian louqian | — | 61422 |
 | 116496 | 楼南光 | lou nan guang lounanguang lou nanguang lounan guang | — | 148281 |
-| 116497 | 楼台 | lou tai loutai | — | 74751 |
+| 116497 | 楼台 | lou tai loutai | menara | 74751 |
 | 116498 | 楼堂馆所 | lou tang guan suo loutangguansuo lou tangguansuo loutang guansuo loutangguan suo | — | 107231 |
 | 116499 | 楼头 | lou tou loutou | — | 148282 |
 | 116500 | 楼子 | lou zi louzi | — | 134637 |
@@ -16518,13 +16518,13 @@
 | 116506 | 楼底下 | lou di xia loudixia lou dixia loudi xia | — | 186262 |
 | 116507 | 楼座 | lou zuo louzuo | — | 104406 |
 | 116508 | 楼房 | lou fang loufang | — | 15317 |
-| 116509 | 楼板 | lou ban louban | — | 48167 |
+| 116509 | 楼板 | lou ban louban | lantai | 48167 |
 | 116510 | 楼梯 | lou ti louti | — | 6937 |
 | 116511 | 楼梯口 | lou ti kou loutikou lou tikou louti kou | — | 48168 |
 | 116512 | 楼梯平台 | lou ti ping tai loutipingtai lou tipingtai louti pingtai loutiping tai | — | 171705 |
 | 116513 | 楼梯扶手 | lou ti fu shou loutifushou lou tifushou louti fushou loutifu shou | — | 145717 |
 | 116514 | 楼梯间 | lou ti jian loutijian lou tijian louti jian | — | 59609 |
-| 116515 | 楼橹 | lou lu loulu | — | 194016 |
+| 116515 | 楼橹 | lou lu loulu | menara | 194016 |
 | 116516 | 楼盖 | lou gai lougai | — | 134638 |
 | 116517 | 楼盘 | lou pan loupan | — | 16794 |
 | 116518 | 楼空 | lou kong loukong | — | 142059 |
@@ -16540,7 +16540,7 @@
 | 116528 | 楼门 | lou men loumen | — | 95428 |
 | 116529 | 楼门口 | lou men kou loumenkou lou menkou loumen kou | — | 152239 |
 | 116530 | 楼间距 | lou jian ju loujianju lou jianju loujian ju | — | 183224 |
-| 116531 | 楼阁 | lou ge louge | — | 33192 |
+| 116531 | 楼阁 | lou ge louge | menara | 33192 |
 | 116532 | 楼阳生 | lou yang sheng louyangsheng lou yangsheng louyang sheng | — | 131176 |
 | 116533 | 楼面 | lou mian loumian | — | 47075 |
 | 116534 | 楼面地价 | lou mian di jia loumiandijia lou miandijia loumian dijia loumiandi jia | — | 174810 |
@@ -16580,7 +16580,7 @@
 | 116568 | 概算 | gai suan gaisuan | — | 51440 |
 | 116569 | 概莫能外 | gai mo neng wai gaimonengwai gai monengwai gaimo nengwai gaimoneng wai | — | 183225 |
 | 116570 | 概要 | gai yao gaiyao | — | 20285 |
-| 116571 | 概观 | gai guan gaiguan | — | 56038 |
+| 116571 | 概观 | gai guan gaiguan | ringkasan | 56038 |
 | 116572 | 概览 | gai lan gailan | — | 18360 |
 | 116573 | 概论 | gai lun gailun | — | 12302 |
 | 116574 | 概说 | gai shuo gaishuo | — | 111067 |
@@ -16679,7 +16679,7 @@
 | 116667 | 榴花 | liu hua liuhua | — | 113008 |
 | 116668 | 榴莲 | liu lian liulian | — | 37034 |
 | 116669 | 榴辉岩 | liu hui yan liuhuiyan liu huiyan liuhui yan | — | 212800 |
-| 116670 | 榴霰弹 | liu xian dan liuxiandan liu xiandan liuxian dan | — | 107232 |
+| 116670 | 榴霰弹 | liu xian dan liuxiandan liu xiandan liuxian dan | bom klaster | 107232 |
 | 116671 | 榷 | que | — | 58426 |
 | 116672 | 榻 | ta | — | 48702 |
 | 116673 | 榻榻米 | ta ta mi tatami ta tami tata mi | — | 56624 |
@@ -16910,7 +16910,7 @@
 | 116898 | 横向联合 | heng xiang lian he hengxianglianhe heng xianglianhe hengxiang lianhe hengxianglian he | — | 203063 |
 | 116899 | 横向联系 | heng xiang lian xi hengxianglianxi heng xianglianxi hengxiang lianxi hengxianglian xi | — | 163119 |
 | 116900 | 横吹 | heng chui hengchui | — | 158964 |
-| 116901 | 横坐标 | heng zuo biao hengzuobiao heng zuobiao hengzuo biao | — | 94559 |
+| 116901 | 横坐标 | heng zuo biao hengzuobiao heng zuobiao hengzuo biao | absis | 94559 |
 | 116902 | 横坑 | heng keng hengkeng | — | 154897 |
 | 116903 | 横头 | heng tou hengtou | — | 105319 |
 | 116904 | 横尸 | heng shi hengshi | — | 60846 |
@@ -17035,7 +17035,7 @@
 | 117023 | 樱内义雄 | ying nei yi xiong yingneiyixiong ying neiyixiong yingnei yixiong yingneiyi xiong | — | 183236 |
 | 117024 | 樱唇 | ying chun yingchun | — | 128827 |
 | 117025 | 樱木花道 | ying mu hua dao yingmuhuadao ying muhuadao yingmu huadao yingmuhua dao | — | 157522 |
-| 117026 | 樱桃 | ying tao yingtao | — | 11726 |
+| 117026 | 樱桃 | ying tao yingtao | ceri | 11726 |
 | 117027 | 樱桃园 | ying tao yuan yingtaoyuan ying taoyuan yingtao yuan | — | 87898 |
 | 117028 | 樱桃小口 | ying tao xiao kou yingtaoxiaokou ying taoxiaokou yingtao xiaokou yingtaoxiao kou | — | 154898 |
 | 117029 | 樱桃小嘴 | ying tao xiao zui yingtaoxiaozui ying taoxiaozui yingtao xiaozui yingtaoxiao zui | — | 152244 |
@@ -17088,7 +17088,7 @@
 | 117076 | 橐 | tuo | — | 37489 |
 | 117077 | 橓 | shun | — | 139534 |
 | 117078 | 橔 | dun | — | 211974 |
-| 117079 | 橘 | ju | — | 25990 |
+| 117079 | 橘 | ju | mandarin | 25990 |
 | 117080 | 橘子 | ju zi juzi | — | 11915 |
 | 117081 | 橘子水 | ju zi shui juzishui ju zishui juzi shui | — | 205891 |
 | 117082 | 橘子汁 | ju zi zhi juzizhi ju zizhi juzi zhi | — | 133549 |
@@ -17104,7 +17104,7 @@
 | 117092 | 橘黄色 | ju huang se juhuangse ju huangse juhuang se | — | 73367 |
 | 117093 | 橙 | cheng | — | 13727 |
 | 117094 | 橙子 | cheng zi chengzi | — | 37923 |
-| 117095 | 橙树 | cheng shu chengshu | — | 157523 |
+| 117095 | 橙树 | cheng shu chengshu | oren | 157523 |
 | 117096 | 橙汁 | cheng zhi chengzhi | — | 59024 |
 | 117097 | 橙皮 | cheng pi chengpi | — | 122260 |
 | 117098 | 橙红 | cheng hong chenghong | — | 105321 |
@@ -17152,7 +17152,7 @@
 | 117140 | 橡胶材料 | xiang jiao cai liao xiangjiaocailiao xiang jiaocailiao xiangjiao cailiao xiangjiaocai liao | — | 152247 |
 | 117141 | 橡胶板 | xiang jiao ban xiangjiaoban xiang jiaoban xiangjiao ban | — | 177829 |
 | 117142 | 橡胶林 | xiang jiao lin xiangjiaolin xiang jiaolin xiangjiao lin | — | 154900 |
-| 117143 | 橡胶树 | xiang jiao shu xiangjiaoshu xiang jiaoshu xiangjiao shu | — | 95430 |
+| 117143 | 橡胶树 | xiang jiao shu xiangjiaoshu xiang jiaoshu xiangjiao shu | para | 95430 |
 | 117144 | 橡胶球 | xiang jiao qiu xiangjiaoqiu xiang jiaoqiu xiangjiao qiu | — | 124364 |
 | 117145 | 橡胶管 | xiang jiao guan xiangjiaoguan xiang jiaoguan xiangjiao guan | — | 125468 |
 | 117146 | 橡胶轮胎 | xiang jiao lun tai xiangjiaoluntai xiang jiaoluntai xiangjiao luntai xiangjiaolun tai | — | 122261 |
@@ -17164,7 +17164,7 @@
 | 117152 | 橱子 | chu zi chuzi | — | 134645 |
 | 117153 | 橱柜 | chu gui chugui | — | 37924 |
 | 117154 | 橱柜门 | chu gui men chuguimen chu guimen chugui men | — | 183241 |
-| 117155 | 橱窗 | chu chuang chuchuang | — | 23423 |
+| 117155 | 橱窗 | chu chuang chuchuang | etalase | 23423 |
 | 117156 | 橹 | lu | — | 22708 |
 | 117157 | 橼 | yuan | — | 126546 |
 | 117158 | 橾 | shu | — | 58428 |
@@ -17178,7 +17178,7 @@
 | 117166 | 檀香 | tan xiang tanxiang | — | 46558 |
 | 117167 | 檀香山 | tan xiang shan tanxiangshan tan xiangshan tanxiang shan | — | 43615 |
 | 117168 | 檀香扇 | tan xiang shan tanxiangshan tan xiangshan tanxiang shan | — | 210850 |
-| 117169 | 檀香木 | tan xiang mu tanxiangmu tan xiangmu tanxiang mu | — | 77511 |
+| 117169 | 檀香木 | tan xiang mu tanxiangmu tan xiangmu tanxiang mu | kayu cendana | 77511 |
 | 117170 | 檄 | xi | — | 50898 |
 | 117171 | 檄书 | xi shu xishu | — | 211976 |
 | 117172 | 檄文 | xi wen xiwen | — | 34466 |
@@ -17187,7 +17187,7 @@
 | 117175 | 檐 | yan | — | 42584 |
 | 117176 | 檐下 | yan xia yanxia | — | 132405 |
 | 117177 | 檐前 | yan qian yanqian | — | 211977 |
-| 117178 | 檐口 | yan kou yankou | — | 147024 |
+| 117178 | 檐口 | yan kou yankou | renda | 147024 |
 | 117179 | 檐墙 | yan qiang yanqiang | — | 180987 |
 | 117180 | 檐头 | yan tou yantou | — | 174816 |
 | 117181 | 檐枋 | yan fang yanfang | — | 210851 |
@@ -17267,7 +17267,7 @@
 | 117255 | 次席 | ci xi cixi | — | 66199 |
 | 117256 | 次干路 | ci gan lu ciganlu ci ganlu cigan lu | — | 147026 |
 | 117257 | 次年 | ci nian cinian | — | 11916 |
-| 117258 | 次序 | ci xu cixu | — | 14174 |
+| 117258 | 次序 | ci xu cixu | urutan | 14174 |
 | 117259 | 次数 | ci shu cishu | — | 4959 |
 | 117260 | 次方 | ci fang cifang | — | 54836 |
 | 117261 | 次日 | ci ri ciri | — | 10073 |
@@ -17275,7 +17275,7 @@
 | 117263 | 次殖民地 | ci zhi min di cizhimindi ci zhimindi cizhi mindi cizhimin di | — | 198288 |
 | 117264 | 次氯酸 | ci lv suan cilvsuan ci lvsuan cilv suan | — | 142063 |
 | 117265 | 次氯酸盐 | ci lv suan yan cilvsuanyan ci lvsuanyan cilv suanyan cilvsuan yan | — | 198289 |
-| 117266 | 次氯酸钙 | ci lv suan gai cilvsuangai ci lvsuangai cilv suangai cilvsuan gai | — | 188406 |
+| 117266 | 次氯酸钙 | ci lv suan gai cilvsuangai ci lvsuangai cilv suangai cilvsuan gai | kaporit | 188406 |
 | 117267 | 次氯酸钠 | ci lv suan na cilvsuanna ci lvsuanna cilv suanna cilvsuan na | — | 113012 |
 | 117268 | 次测试 | ci ce shi ciceshi ci ceshi cice shi | — | 154902 |
 | 117269 | 次生 | ci sheng cisheng | — | 42103 |
@@ -17421,7 +17421,7 @@
 | 117409 | 欧华 | ou hua ouhua | — | 107234 |
 | 117410 | 欧司朗 | ou si lang ousilang ou silang ousi lang | — | 84082 |
 | 117411 | 欧塞尔 | ou sai er ousai'er ou sai'er ousai er | — | 125469 |
-| 117412 | 欧姆 | ou mu oumu | — | 48169 |
+| 117412 | 欧姆 | ou mu oumu | ohm | 48169 |
 | 117413 | 欧姆定律 | ou mu ding lv oumudinglv ou mudinglv oumu dinglv oumuding lv | — | 118046 |
 | 117414 | 欧姆电阻 | ou mu dian zu oumudianzu ou mudianzu oumu dianzu oumudian zu | — | 206756 |
 | 117415 | 欧姆计 | ou mu ji oumuji ou muji oumu ji | — | 190660 |
@@ -17619,7 +17619,7 @@
 | 117607 | 款型 | kuan xing kuanxing | — | 115034 |
 | 117608 | 款子 | kuan zi kuanzi | — | 102573 |
 | 117609 | 款客 | kuan ke kuanke | — | 192934 |
-| 117610 | 款式 | kuan shi kuanshi | — | 11543 |
+| 117610 | 款式 | kuan shi kuanshi | gaya | 11543 |
 | 117611 | 款待 | kuan dai kuandai | — | 17808 |
 | 117612 | 款款 | kuan kuan kuankuan | — | 65595 |
 | 117613 | 款步 | kuan bu kuanbu | — | 200703 |
@@ -17667,7 +17667,7 @@
 | 117655 | 歌会 | ge hui gehui | — | 47077 |
 | 117656 | 歌伴舞 | ge ban wu gebanwu ge banwu geban wu | — | 157533 |
 | 117657 | 歌儿 | ge er ge'er | — | 71369 |
-| 117658 | 歌剧 | ge ju geju | — | 7667 |
+| 117658 | 歌剧 | ge ju geju | opera | 7667 |
 | 117659 | 歌剧团 | ge ju tuan gejutuan ge jutuan geju tuan | — | 66202 |
 | 117660 | 歌剧舞剧院 | ge ju wu ju yuan gejuwujuyuan ge juwujuyuan geju wujuyuan gejuwu juyuan gejuwuju yuan | — | 132406 |
 | 117661 | 歌剧院 | ge ju yuan gejuyuan ge juyuan geju yuan | — | 18361 |
@@ -17708,7 +17708,7 @@
 | 117696 | 歌曲名称 | ge qu ming cheng gequmingcheng ge qumingcheng gequ mingcheng gequming cheng | — | 167302 |
 | 117697 | 歌曲排行 | ge qu pai hang gequpaihang ge qupaihang gequ paihang gequpai hang | — | 211979 |
 | 117698 | 歌曲歌词 | ge qu ge ci gequgeci ge qugeci gequ geci gequge ci | — | 156155 |
-| 117699 | 歌曲集 | ge qu ji gequji ge quji gequ ji | — | 113984 |
+| 117699 | 歌曲集 | ge qu ji gequji ge quji gequ ji | album | 113984 |
 | 117700 | 歌王 | ge wang gewang | — | 34865 |
 | 117701 | 歌者 | ge zhe gezhe | — | 47078 |
 | 117702 | 歌舞 | ge wu gewu | — | 11383 |
@@ -17770,7 +17770,7 @@
 | 117758 | 止痛 | zhi tong zhitong | — | 26691 |
 | 117759 | 止痛剂 | zhi tong ji zhitongji zhi tongji zhitong ji | — | 69432 |
 | 117760 | 止痛片 | zhi tong pian zhitongpian zhi tongpian zhitong pian | — | 99867 |
-| 117761 | 止痛药 | zhi tong yao zhitongyao zhi tongyao zhitong yao | — | 29993 |
+| 117761 | 止痛药 | zhi tong yao zhitongyao zhi tongyao zhitong yao | analgesik | 29993 |
 | 117762 | 止痛针 | zhi tong zhen zhitongzhen zhi tongzhen zhitong zhen | — | 189573 |
 | 117763 | 止蚀 | zhi shi zhishi | — | 108209 |
 | 117764 | 止血 | zhi xue zhixue | — | 25325 |
@@ -17829,7 +17829,7 @@
 | 117817 | 正兴 | zheng xing zhengxing | — | 111076 |
 | 117818 | 正典 | zheng dian zhengdian | — | 92872 |
 | 117819 | 正册 | zheng ce zhengce | — | 168760 |
-| 117820 | 正切 | zheng qie zhengqie | — | 92873 |
+| 117820 | 正切 | zheng qie zhengqie | tangen | 92873 |
 | 117821 | 正则 | zheng ze zhengze | — | 34866 |
 | 117822 | 正则奇点 | zheng ze qi dian zhengzeqidian zheng zeqidian zhengze qidian zhengzeqi dian | — | 204504 |
 | 117823 | 正则系综 | zheng ze xi zong zhengzexizong zheng zexizong zhengze xizong zhengzexi zong | — | 183253 |
@@ -17851,7 +17851,7 @@
 | 117839 | 正反手 | zheng fan shou zhengfanshou zheng fanshou zhengfan shou | — | 197114 |
 | 117840 | 正反方 | zheng fan fang zhengfanfang zheng fanfang zhengfan fang | — | 200704 |
 | 117841 | 正反面 | zheng fan mian zhengfanmian zheng fanmian zhengfan mian | — | 64981 |
-| 117842 | 正反馈 | zheng fan kui zhengfankui zheng fankui zhengfan kui | — | 123275 |
+| 117842 | 正反馈 | zheng fan kui zhengfankui zheng fankui zhengfan kui | regenerasi | 123275 |
 | 117843 | 正取生 | zheng qu sheng zhengqusheng zheng qusheng zhengqu sheng | — | 200705 |
 | 117844 | 正史 | zheng shi zhengshi | — | 44061 |
 | 117845 | 正右方 | zheng you fang zhengyoufang zheng youfang zhengyou fang | — | 206758 |
@@ -17917,7 +17917,7 @@
 | 117905 | 正式工 | zheng shi gong zhengshigong zheng shigong zhengshi gong | — | 153579 |
 | 117906 | 正式照会 | zheng shi zhao hui zhengshizhaohui zheng shizhaohui zhengshi zhaohui zhengshizhao hui | — | 208835 |
 | 117907 | 正式版 | zheng shi ban zhengshiban zheng shiban zhengshi ban | — | 27411 |
-| 117908 | 正弦 | zheng xian zhengxian | — | 45071 |
+| 117908 | 正弦 | zheng xian zhengxian | sinus | 45071 |
 | 117909 | 正弦曲线 | zheng xian qu xian zhengxianquxian zheng xianquxian zhengxian quxian zhengxianqu xian | — | 186269 |
 | 117910 | 正弦波 | zheng xian bo zhengxianbo zheng xianbo zhengxian bo | — | 88693 |
 | 117911 | 正当 | zheng dang zhengdang | — | 3588 |
@@ -17968,7 +17968,7 @@
 | 117956 | 正期班 | zheng qi ban zhengqiban zheng qiban zhengqi ban | — | 205897 |
 | 117957 | 正本 | zheng ben zhengben | — | 42585 |
 | 117958 | 正本清源 | zheng ben qing yuan zhengbenqingyuan zheng benqingyuan zhengben qingyuan zhengbenqing yuan | — | 74059 |
-| 117959 | 正极 | zheng ji zhengji | — | 48171 |
+| 117959 | 正极 | zheng ji zhengji | anode | 48171 |
 | 117960 | 正果 | zheng guo zhengguo | — | 46564 |
 | 117961 | 正格 | zheng ge zhengge | — | 174820 |
 | 117962 | 正桥 | zheng qiao zhengqiao | — | 94566 |
@@ -18015,7 +18015,7 @@
 | 118003 | 正畸 | zheng ji zhengji | — | 59618 |
 | 118004 | 正盐 | zheng yan zhengyan | — | 156159 |
 | 118005 | 正直者 | zheng zhi zhe zhengzhizhe zheng zhizhe zhengzhi zhe | — | 176288 |
-| 118006 | 正相反 | zheng xiang fan zhengxiangfan zheng xiangfan zhengxiang fan | — | 85589 |
+| 118006 | 正相反 | zheng xiang fan zhengxiangfan zheng xiangfan zhengxiang fan | kebalikan | 85589 |
 | 118007 | 正确 | zheng que zhengque | benar | 964 |
 | 118008 | 正确区分 | zheng que qu fen zhengquequfen zheng quequfen zhengque qufen zhengquequ fen | — | 167304 |
 | 118009 | 正确处理 | zheng que chu li zhengquechuli zheng quechuli zhengque chuli zhengquechu li | — | 94567 |
@@ -18091,7 +18091,7 @@
 | 118079 | 正酣 | zheng han zhenghan | — | 81187 |
 | 118080 | 正镶白旗 | zheng xiang bai qi zhengxiangbaiqi zheng xiangbaiqi zhengxiang baiqi zhengxiangbai qi | — | 104414 |
 | 118081 | 正长岩 | zheng zhang yan zhengzhangyan zheng zhangyan zhengzhang yan | — | 186270 |
-| 118082 | 正长石 | zheng chang shi zhengchangshi zheng changshi zhengchang shi | — | 158972 |
+| 118082 | 正长石 | zheng chang shi zhengchangshi zheng changshi zhengchang shi | ortoklas | 158972 |
 | 118083 | 正门 | zheng men zhengmen | — | 18914 |
 | 118084 | 正门口 | zheng men kou zhengmenkou zheng menkou zhengmen kou | — | 138338 |
 | 118085 | 正阳 | zheng yang zhengyang | — | 44063 |
@@ -18108,7 +18108,7 @@
 | 118096 | 正面教育 | zheng mian jiao yu zhengmianjiaoyu zheng mianjiaoyu zhengmian jiaoyu zhengmianjiao yu | — | 190664 |
 | 118097 | 正音 | zheng yin zhengyin | — | 92876 |
 | 118098 | 正题 | zheng ti zhengti | — | 38373 |
-| 118099 | 正餐 | zheng can zhengcan | — | 51993 |
+| 118099 | 正餐 | zheng can zhengcan | makan malam | 51993 |
 | 118100 | 正骨 | zheng gu zhenggu | — | 78982 |
 | 118101 | 正黄旗 | zheng huang qi zhenghuangqi zheng huangqi zhenghuang qi | — | 61429 |
 | 118102 | 此 | ci | — | 221 |
@@ -18651,7 +18651,7 @@
 | 118639 | 死亡事故 | si wang shi gu siwangshigu si wangshigu siwang shigu siwangshi gu | — | 119055 |
 | 118640 | 死亡威胁 | si wang wei xie siwangweixie si wangweixie siwang weixie siwangwei xie | — | 36589 |
 | 118641 | 死亡数 | si wang shu siwangshu si wangshu siwang shu | — | 120101 |
-| 118642 | 死亡率 | si wang lv siwanglv si wanglv siwang lv | — | 11216 |
+| 118642 | 死亡率 | si wang lv siwanglv si wanglv siwang lv | mortalitas | 11216 |
 | 118643 | 死亡线 | si wang xian siwangxian si wangxian siwang xian | — | 92087 |
 | 118644 | 死亡者 | si wang zhe siwangzhe si wangzhe siwang zhe | — | 95439 |
 | 118645 | 死亡证 | si wang zheng siwangzheng si wangzheng siwang zheng | — | 163127 |
@@ -18903,7 +18903,7 @@
 | 118891 | 残缺不全 | can que bu quan canquebuquan can quebuquan canque buquan canquebu quan | — | 43620 |
 | 118892 | 残羹 | can geng cangeng | — | 122276 |
 | 118893 | 残羹冷炙 | can geng leng zhi cangenglengzhi can genglengzhi cangeng lengzhi cangengleng zhi | — | 153584 |
-| 118894 | 残羹剩饭 | can geng sheng fan cangengshengfan can gengshengfan cangeng shengfan cangengsheng fan | — | 107237 |
+| 118894 | 残羹剩饭 | can geng sheng fan cangengshengfan can gengshengfan cangeng shengfan cangengsheng fan | sampah | 107237 |
 | 118895 | 残而不废 | can er bu fei can'erbufei can erbufei can'er bufei can'erbu fei | — | 177838 |
 | 118896 | 残联 | can lian canlian | — | 40276 |
 | 118897 | 残肢 | can zhi canzhi | — | 63761 |
@@ -18938,13 +18938,13 @@
 | 118926 | 殖产 | zhi chan zhichan | — | 179496 |
 | 118927 | 殖吸虫 | zhi xi chong zhixichong zhi xichong zhixi chong | — | 125475 |
 | 118928 | 殖民 | zhi min zhimin | — | 4151 |
-| 118929 | 殖民主义 | zhi min zhu yi zhiminzhuyi zhi minzhuyi zhimin zhuyi zhiminzhu yi | — | 19448 |
+| 118929 | 殖民主义 | zhi min zhu yi zhiminzhuyi zhi minzhuyi zhimin zhuyi zhiminzhu yi | kolonialisme | 19448 |
 | 118930 | 殖民主义者 | zhi min zhu yi zhe zhiminzhuyizhe zhi minzhuyizhe zhimin zhuyizhe zhiminzhu yizhe zhiminzhuyi zhe | — | 91258 |
 | 118931 | 殖民军 | zhi min jun zhiminjun zhi minjun zhimin jun | — | 106326 |
 | 118932 | 殖民化 | zhi min hua zhiminhua zhi minhua zhimin hua | — | 70073 |
 | 118933 | 殖民地 | zhi min di zhimindi zhi mindi zhimin di | — | 4398 |
 | 118934 | 殖民地化 | zhi min di hua zhimindihua zhi mindihua zhimin dihua zhimindi hua | — | 132412 |
-| 118935 | 殖民政策 | zhi min zheng ce zhiminzhengce zhi minzhengce zhimin zhengce zhiminzheng ce | — | 195141 |
+| 118935 | 殖民政策 | zhi min zheng ce zhiminzhengce zhi minzhengce zhimin zhengce zhiminzheng ce | kolonialisme | 195141 |
 | 118936 | 殖民统治 | zhi min tong zhi zhimintongzhi zhi mintongzhi zhimin tongzhi zhimintong zhi | — | 43105 |
 | 118937 | 殖民者 | zhi min zhe zhiminzhe zhi minzhe zhimin zhe | — | 13730 |
 | 118938 | 殚 | dan | — | 152257 |
@@ -19090,7 +19090,7 @@
 | 119078 | 母乳喂养 | mu ru wei yang muruweiyang mu ruweiyang muru weiyang muruwei yang | — | 83371 |
 | 119079 | 母亲 | mu qin muqin | ibu | 602 |
 | 119080 | 母亲河 | mu qin he muqinhe mu qinhe muqin he | — | 74066 |
-| 119081 | 母亲节 | mu qin jie muqinjie mu qinjie muqin jie | — | 28156 |
+| 119081 | 母亲节 | mu qin jie muqinjie mu qinjie muqin jie | hari ibu | 28156 |
 | 119082 | 母以子贵 | mu yi zi gui muyizigui mu yizigui muyi zigui muyizi gui | — | 192938 |
 | 119083 | 母仪天下 | mu yi tian xia muyitianxia mu yitianxia muyi tianxia muyitian xia | — | 147042 |
 | 119084 | 母体 | mu ti muti | — | 15089 |
@@ -19131,7 +19131,7 @@
 | 119119 | 母杨氏 | mu yang shi muyangshi mu yangshi muyang shi | — | 200714 |
 | 119120 | 母板 | mu ban muban | — | 195144 |
 | 119121 | 母树 | mu shu mushu | — | 98112 |
-| 119122 | 母校 | mu xiao muxiao | — | 22390 |
+| 119122 | 母校 | mu xiao muxiao | almamater | 22390 |
 | 119123 | 母株 | mu zhu muzhu | — | 119057 |
 | 119124 | 母核 | mu he muhe | — | 176299 |
 | 119125 | 母梁氏 | mu liang shi muliangshi mu liangshi muliang shi | — | 204516 |
@@ -19142,7 +19142,7 @@
 | 119130 | 母爱 | mu ai mu'ai | — | 28157 |
 | 119131 | 母片 | mu pian mupian | — | 158975 |
 | 119132 | 母版 | mu ban muban | — | 156169 |
-| 119133 | 母牛 | mu niu muniu | — | 36149 |
+| 119133 | 母牛 | mu niu muniu | lembu | 36149 |
 | 119134 | 母狗 | mu gou mugou | — | 10722 |
 | 119135 | 母狮 | mu shi mushi | — | 101654 |
 | 119136 | 母狼 | mu lang mulang | — | 70074 |
@@ -19224,7 +19224,7 @@
 | 119212 | 每句 | mei ju meiju | — | 64992 |
 | 119213 | 每句话 | mei ju hua meijuhua mei juhua meiju hua | — | 66210 |
 | 119214 | 每吨 | mei dun meidun | — | 43623 |
-| 119215 | 每周 | mei zhou meizhou | — | 3797 |
+| 119215 | 每周 | mei zhou meizhou | mingguan | 3797 |
 | 119216 | 每周三 | mei zhou san meizhousan mei zhousan meizhou san | — | 67509 |
 | 119217 | 每周五 | mei zhou wu meizhouwu mei zhouwu meizhou wu | — | 48712 |
 | 119218 | 每周六 | mei zhou liu meizhouliu mei zhouliu meizhou liu | — | 45587 |
@@ -19256,7 +19256,7 @@
 | 119244 | 每平方 | mei ping fang meipingfang mei pingfang meiping fang | — | 107240 |
 | 119245 | 每平方米 | mei ping fang mi meipingfangmi mei pingfangmi meiping fangmi meipingfang mi | — | 76833 |
 | 119246 | 每平米 | mei ping mi meipingmi mei pingmi meiping mi | — | 142076 |
-| 119247 | 每年 | mei nian meinian | — | 900 |
+| 119247 | 每年 | mei nian meinian | tahunan | 900 |
 | 119248 | 每张 | mei zhang meizhang | — | 19998 |
 | 119249 | 每当 | mei dang meidang | — | 4700 |
 | 119250 | 每户 | mei hu meihu | — | 21423 |
@@ -19575,7 +19575,7 @@
 | 119563 | 比荷 | bi he bihe | — | 147046 |
 | 119564 | 比萨 | bi sa bisa | — | 19730 |
 | 119565 | 比萨扬 | bi sa yang bisayang bi sayang bisa yang | — | 208842 |
-| 119566 | 比萨斜塔 | bi sa xie ta bisaxieta bi saxieta bisa xieta bisaxie ta | — | 113995 |
+| 119566 | 比萨斜塔 | bi sa xie ta bisaxieta bi saxieta bisa xieta bisaxie ta | menara pisa | 113995 |
 | 119567 | 比萨饼 | bi sa bing bisabing bi sabing bisa bing | — | 29589 |
 | 119568 | 比蒙 | bi meng bimeng | — | 132414 |
 | 119569 | 比表面 | bi biao mian bibiaomian bi biaomian bibiao mian | — | 117048 |
@@ -19660,7 +19660,7 @@
 | 119648 | 毕卡索 | bi ka suo bikasuo bi kasuo bika suo | — | 54240 |
 | 119649 | 毕天 | bi tian bitian | — | 200717 |
 | 119650 | 毕宿 | bi su bisu | — | 110113 |
-| 119651 | 毕宿五 | bi su wu bisuwu bi suwu bisu wu | — | 167312 |
+| 119651 | 毕宿五 | bi su wu bisuwu bi suwu bisu wu | aldebaran | 167312 |
 | 119652 | 毕尔巴 | bi er ba bi'erba bi erba bi'er ba | — | 135817 |
 | 119653 | 毕尔巴鄂 | bi er ba e bi'erba'e bi erba'e bi'er ba'e bi'erba e | — | 74759 |
 | 119654 | 毕师铎 | bi shi duo bishiduo bi shiduo bishi duo | — | 132416 |
@@ -19704,7 +19704,7 @@
 | 119692 | 毗湿奴 | pi shi nu pishinu pi shinu pishi nu | — | 56043 |
 | 119693 | 毗连 | pi lian pilian | — | 37495 |
 | 119694 | 毗连区 | pi lian qu pilianqu pi lianqu pilian qu | — | 88700 |
-| 119695 | 毗邻 | pi lin pilin | — | 13732 |
+| 119695 | 毗邻 | pi lin pilin | jiran | 13732 |
 | 119696 | 毘 | pi | — | 71378 |
 | 119697 | 毙 | bi | — | 12309 |
 | 119698 | 毙伤 | bi shang bishang | — | 71379 |
@@ -19771,7 +19771,7 @@
 | 119759 | 毛巾厂 | mao jin chang maojinchang mao jinchang maojin chang | — | 140817 |
 | 119760 | 毛巾架 | mao jin jia maojinjia mao jinjia maojin jia | — | 145732 |
 | 119761 | 毛巾被 | mao jin bei maojinbei mao jinbei maojin bei | — | 111087 |
-| 119762 | 毛布 | mao bu maobu | — | 127626 |
+| 119762 | 毛布 | mao bu maobu | bulu | 127626 |
 | 119763 | 毛延寿 | mao yan shou maoyanshou mao yanshou maoyan shou | — | 196240 |
 | 119764 | 毛戈平 | mao ge ping maogeping mao geping maoge ping | — | 211990 |
 | 119765 | 毛手毛脚 | mao shou mao jiao maoshoumaojiao mao shoumaojiao maoshou maojiao maoshoumao jiao | — | 71380 |
@@ -19789,10 +19789,10 @@
 | 119777 | 毛毛 | mao mao maomao | — | 18081 |
 | 119778 | 毛毛熊 | mao mao xiong maomaoxiong mao maoxiong maomao xiong | — | 204520 |
 | 119779 | 毛毛细雨 | mao mao xi yu maomaoxiyu mao maoxiyu maomao xiyu maomaoxi yu | — | 148298 |
-| 119780 | 毛毛虫 | mao mao chong maomaochong mao maochong maomao chong | — | 45589 |
+| 119780 | 毛毛虫 | mao mao chong maomaochong mao maochong maomao chong | ulat | 45589 |
 | 119781 | 毛毛躁躁 | mao mao zao zao maomaozaozao mao maozaozao maomao zaozao maomaozao zao | — | 192941 |
 | 119782 | 毛毛雨 | mao mao yu maomaoyu mao maoyu maomao yu | — | 74760 |
-| 119783 | 毛毡 | mao zhan maozhan | — | 51443 |
+| 119783 | 毛毡 | mao zhan maozhan | sakhlat | 51443 |
 | 119784 | 毛毡垫 | mao zhan dian maozhandian mao zhandian maozhan dian | — | 183274 |
 | 119785 | 毛毡苔 | mao zhan tai maozhantai mao zhantai maozhan tai | — | 168777 |
 | 119786 | 毛毯 | mao tan maotan | — | 27414 |
@@ -19861,21 +19861,21 @@
 | 119849 | 毛草 | mao cao maocao | — | 158977 |
 | 119850 | 毛莨 | mao lang maolang | — | 208845 |
 | 119851 | 毛蓝 | mao lan maolan | — | 183275 |
-| 119852 | 毛虫 | mao chong maochong | — | 49251 |
+| 119852 | 毛虫 | mao chong maochong | ulat | 49251 |
 | 119853 | 毛虾 | mao xia maoxia | — | 183276 |
 | 119854 | 毛蚴 | mao you maoyou | — | 210868 |
 | 119855 | 毛蚶 | mao han maohan | — | 131199 |
 | 119856 | 毛蛋 | mao dan maodan | — | 171725 |
 | 119857 | 毛蟹 | mao xie maoxie | — | 154920 |
 | 119858 | 毛血旺 | mao xue wang maoxuewang mao xuewang maoxue wang | — | 183277 |
-| 119859 | 毛衣 | mao yi maoyi | — | 20593 |
+| 119859 | 毛衣 | mao yi maoyi | baju panas | 20593 |
 | 119860 | 毛袜 | mao wa maowa | — | 208846 |
 | 119861 | 毛装 | mao zhuang maozhuang | — | 192942 |
 | 119862 | 毛裤 | mao ku maoku | — | 154921 |
 | 119863 | 毛诗 | mao shi maoshi | — | 96337 |
 | 119864 | 毛诗序 | mao shi xu maoshixu mao shixu maoshi xu | — | 173194 |
 | 119865 | 毛语录 | mao yu lu maoyulu mao yulu maoyu lu | — | 126559 |
-| 119866 | 毛豆 | mao dou maodou | — | 56638 |
+| 119866 | 毛豆 | mao dou maodou | kedelai | 56638 |
 | 119867 | 毛质 | mao zhi maozhi | — | 170312 |
 | 119868 | 毛贼 | mao zei maozei | — | 100715 |
 | 119869 | 毛躁 | mao zao maozao | — | 116039 |
@@ -19902,7 +19902,7 @@
 | 119890 | 毛鳞鱼 | mao lin yu maolinyu mao linyu maolin yu | — | 171726 |
 | 119891 | 毛鼠 | mao shu maoshu | — | 197125 |
 | 119892 | 毞 | pi | — | 171727 |
-| 119893 | 毡 | zhan | — | 30407 |
+| 119893 | 毡 | zhan | sakhlat | 30407 |
 | 119894 | 毡子 | zhan zi zhanzi | — | 121218 |
 | 119895 | 毡帐 | zhan zhang zhanzhang | — | 166050 |
 | 119896 | 毡帽 | zhan mao zhanmao | — | 85598 |
@@ -19936,8 +19936,8 @@
 | 119924 | 毫不退让 | hao bu tui rang haobutuirang hao butuirang haobu tuirang haobutui rang | — | 200718 |
 | 119925 | 毫不逊色 | hao bu xun se haobuxunse hao buxunse haobu xunse haobuxun se | — | 76137 |
 | 119926 | 毫伏 | hao fu haofu | — | 134665 |
-| 119927 | 毫克 | hao ke haoke | — | 15581 |
-| 119928 | 毫升 | hao sheng haosheng | — | 22056 |
+| 119927 | 毫克 | hao ke haoke | miligram | 15581 |
+| 119928 | 毫升 | hao sheng haosheng | mililiter | 22056 |
 | 119929 | 毫厘 | hao li haoli | — | 97240 |
 | 119930 | 毫厘不差 | hao li bu cha haolibucha hao libucha haoli bucha haolibu cha | — | 208848 |
 | 119931 | 毫发 | hao fa haofa | — | 37039 |
@@ -19948,7 +19948,7 @@
 | 119936 | 毫州 | hao zhou haozhou | — | 154922 |
 | 119937 | 毫州市 | hao zhou shi haozhoushi hao zhoushi haozhou shi | — | 204525 |
 | 119938 | 毫巴 | hao ba haoba | — | 125484 |
-| 119939 | 毫微米 | hao wei mi haoweimi hao weimi haowei mi | — | 167315 |
+| 119939 | 毫微米 | hao wei mi haoweimi hao weimi haowei mi | nanometer | 167315 |
 | 119940 | 毫无 | hao wu haowu | — | 2502 |
 | 119941 | 毫无二致 | hao wu er zhi haowu'erzhi hao wu'erzhi haowu erzhi haowu'er zhi | — | 101658 |
 | 119942 | 毫无价值 | hao wu jia zhi haowujiazhi hao wujiazhi haowu jiazhi haowujia zhi | — | 38376 |
@@ -19987,7 +19987,7 @@
 | 119975 | 毫毛 | hao mao haomao | — | 70078 |
 | 119976 | 毫瓦 | hao wa haowa | — | 116041 |
 | 119977 | 毫秒 | hao miao haomiao | — | 46569 |
-| 119978 | 毫米 | hao mi haomi | — | 3460 |
+| 119978 | 毫米 | hao mi haomi | milimeter | 3460 |
 | 119979 | 毫米汞柱 | hao mi gong zhu haomigongzhu hao migongzhu haomi gongzhu haomigong zhu | — | 100716 |
 | 119980 | 毫米波 | hao mi bo haomibo hao mibo haomi bo | — | 50344 |
 | 119981 | 毫针 | hao zhen haozhen | — | 194030 |
