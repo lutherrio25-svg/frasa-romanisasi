@@ -1,0 +1,24 @@
+# kandidat perluasan hi (top 50 dari lirik/kalimat sampel) — 1 batch kecil
+# kata = jumlah kemunculan di sampel
+स	32
+र	21
+सरर	6
+न	6
+रवानी	4
+लगाऊँ	3
+ख़यालों	2
+स्टोरियाँ	2
+मनाऊँ	2
+आशिक़ी	2
+होक	2
+रुहानी	1
+पाकीज़ा	1
+नूरानी	1
+चकोरियाँ	1
+सिहाई	1
+ओ	1
+ागन	1
+बुझे	1
+नशों	1
+नाशा	1
+घुलना	1

@@ -1,24 +1,60 @@
-# Lapisan2 — Kalimat (MENTAH, tanpa terjemahan)
+# Kalimat — Lapisan2 (MENTAH, tanpa terjemahan)
 
 **Pertanyaan: bagaimana kalimat tersusun — dan contoh kalimat aslinya apa?**
 
-Setelah huruf → angka → kata → **kalimat**. Masih MENTAH (tanpa
-terjemahan) — supaya struktur bahasa rapi sebelum lapisan terjemahan.
+Setelah huruf → angka → kata → **kalimat**. Aturan **identik dengan dua
+lapisan sebelumnya** ([`../karakter/README.md`](../00-karakter/README.md)): MENTAH
+tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 
-## Isi (per bahasa, saat dibangun)
-- **Pola kalimat dasar**: S-P-O (Indonesia/Latin), pola Jepang (S-O-V),
-  Korea (S-O-V), Arab (V-S-O), dll — dicatat sebagai struktur.
-- **Kalimat contoh asli** dari sumber berlisensi (mis. kalimat Swadesh/
-  penilaian linguistik, contoh dari kamus terbuka) — DISIMPAN APA ADANYA,
-  belum diterjemahkan.
-- **Pola dari lirik**: kalimat/frasa panjang khas lirik (refrain, panggilan)
-  yang sering muncul — kumpulan pola mentah.
-- **Partikel/kata penegas** pola kalimat (bahasa Jepang: よ/ね/さ;
-  Korea: 요/지; Thai: ครับ/คะ) — catat fungsi strukturalnya.
+## Isi folder
 
-## Aturan
-- MENTAH dulu: struktur + contoh ASLI tanpa padanan Indonesia
-  (terjemahan kalimat = lapisan `03-arti-dan-bukti` (menyusul)).
-- Sumber wajib dicatat + lisensi (contoh kalimat dari kamus terbuka =
-  atribusi; dari lirik = jangan menyalin lirik penuh — cukup pola/frasa
-  pendek sebagai contoh, atau catat polanya saja).
+| File | Isi |
+|---|---|
+| [`sumber-kalimat.md`](sumber-kalimat.md) | **Fondasi**: API Tatoeba (kode/urutan/filter — jujur), status sumber lain, larangan lirik penuh |
+| [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) | **Struktur**: peta urutan kata (S-P-O/S-O-V/V-S-O) 15 bahasa + partikel struktural |
+| [`kalimat-dari-kosakata.md`](kalimat-dari-kosakata.md) | **Disusun (orisinal)**: 150 kalimat sederhana · 15 bahasa — kata isi 100% dari [`../01-kata/`](../01-kata/) (referensi utama), rujukan № konsep terverifikasi |
+| [`indonesian.md`](indonesian.md) | **Indonesian** (id): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`malay.md`](malay.md) | **Malay** (ms): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`tagalog.md`](tagalog.md) | **Tagalog** (tl): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`vietnamese.md`](vietnamese.md) | **Vietnamese** (vi): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`japanese.md`](japanese.md) | **Japanese** (ja): 49 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`chinese.md`](chinese.md) | **Chinese** (zh): 38 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`english.md`](english.md) | **English** (en): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`russian.md`](russian.md) | **Russian** (ru): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`korean.md`](korean.md) | **Korean** (ko): 46 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`arabic.md`](arabic.md) | **Arabic** (ar): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`turkish.md`](turkish.md) | **Turkish** (tr): 49 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`french.md`](french.md) | **French** (fr): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`hindi.md`](hindi.md) | **Hindi** (hi): 49 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`thai.md`](thai.md) | **Thai** (th): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+| [`german.md`](german.md) | **German** (de): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
+
+## Aturan fase ini (identik dengan `00-karakter/README.md` & `01-kata/README.md`)
+1. **MENTAH, tanpa terjemahan** — hanya teks kalimat asli + ID; padanan
+   Indonesia = lapisan `03-arti-dan-bukti` (menyusul).
+2. **Sumber + lisensi wajib** — Tatoeba CC BY2.0 FR; atribusi per kalimat
+   via ID (`tatoeba.org/sentences/<id>`).
+3. **Verifikasi programatik** — jumlah per file dihitung dari data unduhan.
+4. **Lirik: JANGAN menyalin penuh** — cukup pola/frasa pendek (lihat
+   `sumber-kalimat.md` §2).
+
+> **Kolom Romanisasi (mesin)** ditambahkan ke seluruh 893 kalimat (2026-12-10) — output
+> `../xx.py` per baris = data uji baca lirik untuk mesin romanisasi lokal.
+
+## Cakupan kosakata vs `01-kata` (audit silang 2026-12-10)
+- **3.202 / 3.204 kata unik kalimat (99,94%) ada di `01-kata`** — 13 bahasa LUNAS 100%
+- 2 pengecualian jujur = **typo di sumber Tatoeba** (`dictionnary` en · `nar` tr tercatat di
+  kategori misspellings Wiktionary) — sengaja TIDAK dimasukkan kamus
+- 382 kata dari kalimat ditambahkan ke aliran `01-kata` (penanda sumber Tatoeba, CC BY2.0+ID)
+- Rujukan `kalimat-dari-kosakata.md`: **362/362 valid** vs fondasi `01-kata`
+
+## Rekap (terverifikasi programatik2026-12-10)
+- **893 kalimat total** · **15 bahasa** — Tatoeba **743** (jv/su dihapus atas
+  permintaan operator) + **150 disusun** dari kosakata `01-kata` (10/bahasa)
+- Tidak ada: **bug · mak · mui · bew · osi** (tak ada di Tatoeba — bukan lupa)
+- Sumber: **Tatoeba** (`sort=created` — urutan default membawa sampah pendek)
+
+## Status
+- ✅17 file bahasa + pola + sumber ditulis (2026-12-10)
+- ⏳5 bahasa lokal tanpa Tatoeba → kandidat: UDHR/korpora lokal (menyusul)
+- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` · pola rinci → `04-tata-bahasa`

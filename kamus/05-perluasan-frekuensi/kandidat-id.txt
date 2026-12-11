@@ -1,0 +1,2 @@
+# kandidat perluasan id (top 50 dari lirik/kalimat sampel) — 1 batch kecil
+# kata = jumlah kemunculan di sampel

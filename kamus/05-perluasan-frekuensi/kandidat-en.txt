@@ -1,0 +1,7 @@
+# kandidat perluasan en (top 50 dari lirik/kalimat sampel) — 1 batch kecil
+# kata = jumlah kemunculan di sampel
+m	5
+s	5
+t	3
+dictionnary	1
+ll	1

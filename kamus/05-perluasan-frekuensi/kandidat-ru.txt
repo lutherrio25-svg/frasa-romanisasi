@@ -1,0 +1,8 @@
+# kandidat perluasan ru (top 50 dari lirik/kalimat sampel) — 1 batch kecil
+# kata = jumlah kemunculan di sampel
+и	15
+стайлак	2
+бедланский	2
+н	1
+е	1
+блять	1
