@@ -661,6 +661,36 @@ def _pilih(kode, k, g):
     return arti or None
 
 
+def _akar_imbuhan(kode, k):
+    """Kandidat akar kata dari imbuhan Melayu/Tagalog (meN-/peN-/ber-/ter-/di-/
+    ke-/-kan/-i/-an; mag-/nag-/ma-/na-/-in). Morfologi terbukti utk ko & ru —
+    token berimbuhan tak cocok kamus kecuali dikupas ke kata dasar.
+    Semua prefiks yang cocok dicoba (me+mem+men...), lalu kombinasi sufiks —
+    'memakan' -> me+makan ✓, 'menuliskan' -> men+ulis+tulis ✓."""
+    if len(k) < 4:
+        return []
+    prefs = (("memper", "diper", "seper", "peny", "meny", "peng", "meng",
+              "pem", "mem", "pen", "men", "per", "ber", "ter", "di", "ke", "se", "me", "pe")
+             if kode == "ms" else
+             ("ipinaka", "pinaka", "nakipag", "makipag", "ipinag", "ipag", "ika",
+              "nag", "mag", "nak", "mak", "na", "ma", "pa", "i"))
+    sufs = ("nya", "lah", "kah", "pun", "kan", "an", "i") if kode == "ms" else ("hin", "an", "in", "ng", "na")
+    dasar = [k]
+    for pref in prefs:                       # SEMUA prefiks yang cocok, tanpa break
+        if k.startswith(pref) and len(k) - len(pref) >= 3:
+            sisa = k[len(pref):]
+            dasar.append(sisa)
+            if pref in ("mem", "men", "pem", "pen", "meny", "peny", "meng", "peng"):
+                for ch in "tdsjkgpb":        # konsonan awal yang terserap nasal
+                    dasar.append(ch + sisa)
+    for d in list(dasar):                    # kombinasi + sufiks
+        for suf in sufs:
+            if d.endswith(suf) and len(d) - len(suf) >= 3:
+                dasar.append(d[:-len(suf)])
+                break
+    return [d for d in dict.fromkeys(dasar) if d != k and len(d) >= 2]
+
+
 def _reorder(kode, kata):
     """Susun ke urutan Indonesia (S-V-O) — pola dari 02-kalimat/pola-kalimat-dunia:
     S-O-V (ja/ko/tr/hi) & V-S-O (ar) perlu geser verba; S-P-O sudah dekat.
@@ -755,9 +785,18 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 continue
             t = toks[i]
             k = _kunci(kode, t)
+            dup = False                       # reduplikasi Melayu: gadis-gadis, sama-sama
+            if kode in ("ms", "tl") and "-" in k:
+                bagian = k.split("-")
+                if len(bagian) == 2 and bagian[0] and bagian[0] == bagian[1]:
+                    dup = True
+                    k = bagian[0]
+                    t = k
             lem = lemmas[i] if i < len(lemmas) else None
             kn = kana2[i] if i < len(kana2) else None
             varian = ([lem] if lem else []) + ([kn] if kn else []) + (_varian_ko(k) if kode == "ko" else [k])
+            if kode in ("ms", "tl"):
+                varian += [_kunci(kode, a) for a in _akar_imbuhan(kode, k)]
             varian = [v for v in dict.fromkeys(varian) if v]
             g = gols[i]
             if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
@@ -829,6 +868,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 titik.append((len(kata), opsi[:4]))
             _pilih_an = opsi[0]
             kata.append((g or "lain", _pilih_an))
+            if dup:                           # reduplikasi: keluar dua kali (gadis gadis)
+                kata.append((g or "lain", _pilih_an))
             _KONTEKS[:] = [_pilih_an]
             i += 1
         if target == "id" and titik:
