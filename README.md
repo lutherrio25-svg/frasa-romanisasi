@@ -19,9 +19,8 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
    label jenis + POS 1,2jt rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 
-Catatan: Malay/Filipino/Portugis dll sudah alfabet Latin murni → tidak butuh romanisasi.
 
-## Bahasa (9 — persis aksara yang dideteksi pipeline)
+## Bahasa (10 runner bench — 8 aksara non-Latin + vi/tr/tl mode-latin)
 
 | File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench 2026-12-10) |
 |---|---|---|---|
@@ -34,6 +33,7 @@ Catatan: Malay/Filipino/Portugis dll sudah alfabet Latin murni → tidak butuh r
 | `th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0,558 / 0,567** (7 lagu) |
 | `vi.py` | Vietnam (Latin) | mode `latin` — **diakritik dipertahankan utuh** | **0.948 / 0.950** (5 lagu) |
 | `tr.py` | Turki (Latin) | mode `latin` | **0.738 / 0.850** (6 lagu) |
+| `tl.py` | Tagalog (Latin) | mode `latin` | **1.000 / 0.979** (6 lagu) |
 
 Backend per-aksara hanya dipasang **setelah menang benchmark vs manusia**
 (`bench_tool.py`) — bukan karena standarnya terdengar bagus.
