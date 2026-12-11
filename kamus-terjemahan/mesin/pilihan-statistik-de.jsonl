@@ -1,0 +1,934 @@
+{"kata": "abend", "pilihan": ["malam", "aku"]}
+{"kata": "abendessen", "pilihan": ["malam"]}
+{"kata": "abgenommen", "pilihan": ["teleponnya"]}
+{"kata": "abhängig", "pilihan": ["cuaca"]}
+{"kata": "acht", "pilihan": ["delapan"]}
+{"kata": "afrika", "pilihan": ["afrika"]}
+{"kata": "akzent", "pilihan": ["kental"]}
+{"kata": "alice", "pilihan": ["menyukai"]}
+{"kata": "allah", "pilihan": ["allah"]}
+{"kata": "alle", "pilihan": ["semua"]}
+{"kata": "alt", "pilihan": ["tahun"]}
+{"kata": "alte", "pilihan": ["di"]}
+{"kata": "alten", "pilihan": ["yang"]}
+{"kata": "am", "pilihan": ["di"]}
+{"kata": "amen", "pilihan": ["amin"]}
+{"kata": "amtssprachen", "pilihan": ["resmi"]}
+{"kata": "amulett", "pilihan": ["ini"]}
+{"kata": "anderes", "pilihan": ["ia"]}
+{"kata": "anfang", "pilihan": ["bagus"]}
+{"kata": "anfangen", "pilihan": ["memulai"]}
+{"kata": "angefangen", "pilihan": ["mulai"]}
+{"kata": "angekommen", "pilihan": ["sudah"]}
+{"kata": "angriff", "pilihan": ["serang"]}
+{"kata": "angst", "pilihan": ["takut", "kamu"]}
+{"kata": "anhalten", "pilihan": ["hentikan"]}
+{"kata": "anna", "pilihan": ["saya"]}
+{"kata": "anrufen", "pilihan": ["dia"]}
+{"kata": "antwort", "pilihan": ["jawaban"]}
+{"kata": "antworte", "pilihan": ["jawab"]}
+{"kata": "apfel", "pilihan": ["apel", "ini"]}
+{"kata": "arbeit", "pilihan": ["pekerjaan", "dia"]}
+{"kata": "arbeite", "pilihan": ["bekerja"]}
+{"kata": "arbeiten", "pilihan": ["bekerja"]}
+{"kata": "arbeitet", "pilihan": ["bekerja", "dia", "di"]}
+{"kata": "armbanduhr", "pilihan": ["tangan"]}
+{"kata": "arzt", "pilihan": ["dokter"]}
+{"kata": "asien", "pilihan": ["asia"]}
+{"kata": "atmet", "pilihan": ["tidak"]}
+{"kata": "attacke", "pilihan": ["serang"]}
+{"kata": "auch", "pilihan": ["juga"]}
+{"kata": "aufnehmen", "pilihan": ["terbang"]}
+{"kata": "aufstehen", "pilihan": ["berdiri"]}
+{"kata": "augen", "pilihan": ["matanya", "biru"]}
+{"kata": "august", "pilihan": ["wak"]}
+{"kata": "aus", "pilihan": ["dari"]}
+{"kata": "ausland", "pilihan": ["di"]}
+{"kata": "ausländer", "pilihan": ["asing"]}
+{"kata": "australien", "pilihan": ["australia"]}
+{"kata": "auszusprechen", "pilihan": ["diucapkan"]}
+{"kata": "auto", "pilihan": ["mobil"]}
+{"kata": "autoimmunkrankheit", "pilihan": ["kronis"]}
+{"kata": "autos", "pilihan": ["mobil"]}
+{"kata": "auweh", "pilihan": ["aduh"]}
+{"kata": "außer", "pilihan": ["kecuali"]}
+{"kata": "baby", "pilihan": ["itu"]}
+{"kata": "babys", "pilihan": ["bayi"]}
+{"kata": "badezimmer", "pilihan": ["mandi"]}
+{"kata": "bahnhof", "pilihan": ["stasiun"]}
+{"kata": "bananen", "pilihan": ["pisang"]}
+{"kata": "bank", "pilihan": ["bank", "dia", "bekerja", "di", "sebuah"]}
+{"kata": "baseball", "pilihan": ["bisbol", "bermain"]}
+{"kata": "bastard", "pilihan": ["sialan"]}
+{"kata": "baum", "pilihan": ["pohon"]}
+{"kata": "beantworten", "pilihan": ["anda"]}
+{"kata": "bedeutet", "pilihan": ["ini", "artinya", "apa"]}
+{"kata": "befindet", "pilihan": ["berada"]}
+{"kata": "begrüßen", "pilihan": ["menyalami"]}
+{"kata": "beide", "pilihan": ["keduanya"]}
+{"kata": "beim", "pilihan": ["di"]}
+{"kata": "beine", "pilihan": ["kaki"]}
+{"kata": "beißen", "pilihan": ["menggigit"]}
+{"kata": "bekannt", "pilihan": ["di", "juga"]}
+{"kata": "bekämpfung", "pilihan": ["laut"]}
+{"kata": "bereit", "pilihan": ["siap"]}
+{"kata": "bereits", "pilihan": ["sudah"]}
+{"kata": "berg", "pilihan": ["gunung"]}
+{"kata": "bergen", "pilihan": ["gunung"]}
+{"kata": "berühmte", "pilihan": ["terkenal"]}
+{"kata": "berühr", "pilihan": ["sentuhlah"]}
+{"kata": "besitzt", "pilihan": ["apakah"]}
+{"kata": "besser", "pilihan": ["baik", "lebih"]}
+{"kata": "beste", "pilihan": ["yang", "terbaik"]}
+{"kata": "bestellen", "pilihan": ["apa"]}
+{"kata": "besucht", "pilihan": ["kemarin"]}
+{"kata": "bett", "pilihan": ["setiap"]}
+{"kata": "bewerber", "pilihan": ["sebagai"]}
+{"kata": "bild", "pilihan": ["ini", "melukis"]}
+{"kata": "bill", "pilihan": ["bill"]}
+{"kata": "bin", "pilihan": ["aku"]}
+{"kata": "bis", "pilihan": ["sampai"]}
+{"kata": "bisschen", "pilihan": ["bahasa"]}
+{"kata": "bist", "pilihan": ["kamu"]}
+{"kata": "bitte", "pilihan": ["tolong"]}
+{"kata": "bitten", "pilihan": ["meminta"]}
+{"kata": "blau", "pilihan": ["biru"]}
+{"kata": "bleib", "pilihan": ["tinggallah"]}
+{"kata": "bleistift", "pilihan": ["pensil"]}
+{"kata": "blume", "pilihan": ["inilah"]}
+{"kata": "blumen", "pilihan": ["bunga"]}
+{"kata": "blut", "pilihan": ["darah"]}
+{"kata": "boston", "pilihan": ["boston", "di"]}
+{"kata": "brauche", "pilihan": ["aku", "membutuhkan", "butuh", "hanya"]}
+{"kata": "brauchst", "pilihan": ["kamu"]}
+{"kata": "braune", "pilihan": ["coklat"]}
+{"kata": "brief", "pilihan": ["surat", "menulis"]}
+{"kata": "briefe", "pilihan": ["tiga", "menulis", "surat", "aku"]}
+{"kata": "bringt", "pilihan": ["membawa"]}
+{"kata": "brot", "pilihan": ["roti", "membeli"]}
+{"kata": "bruder", "pilihan": ["laki"]}
+{"kata": "brüssel", "pilihan": ["brussel"]}
+{"kata": "buch", "pilihan": ["buku", "ini"]}
+{"kata": "buchstabieren", "pilihan": ["anda"]}
+{"kata": "bunt", "pilihan": ["warni"]}
+{"kata": "bunte", "pilihan": ["taman"]}
+{"kata": "bus", "pilihan": ["bus", "ini"]}
+{"kata": "bären", "pilihan": ["beruang"]}
+{"kata": "bücher", "pilihan": ["buku", "bukuku"]}
+{"kata": "büro", "pilihan": ["saya", "ada", "di"]}
+{"kata": "chance", "pilihan": ["kesempatan", "beri", "dia"]}
+{"kata": "chirurg", "pilihan": ["bedah"]}
+{"kata": "chronische", "pilihan": ["autoimun"]}
+{"kata": "computer", "pilihan": ["komputer"]}
+{"kata": "cousinen", "pilihan": ["sepupu"]}
+{"kata": "cousins", "pilihan": ["sepupu"]}
+{"kata": "da", "pilihan": ["di"]}
+{"kata": "danach", "pilihan": ["ia"]}
+{"kata": "dank", "pilihan": ["saya"]}
+{"kata": "danke", "pilihan": ["terima", "makasih", "kasih"]}
+{"kata": "darfst", "pilihan": ["kamu"]}
+{"kata": "deinem", "pilihan": ["di"]}
+{"kata": "denken", "pilihan": ["pikirkan"]}
+{"kata": "denkt", "pilihan": ["tom", "itu"]}
+{"kata": "deutsch", "pilihan": ["aku", "jerman", "berbahasa"]}
+{"kata": "deutsche", "pilihan": ["bahasa"]}
+{"kata": "deutschen", "pilihan": ["kata"]}
+{"kata": "deutschland", "pilihan": ["jerman"]}
+{"kata": "deutschsprachiges", "pilihan": ["berbahasa"]}
+{"kata": "dienstag", "pilihan": ["selasa", "hari"]}
+{"kata": "dies", "pilihan": ["ini"]}
+{"kata": "dieser", "pilihan": ["ini"]}
+{"kata": "dieses", "pilihan": ["ini"]}
+{"kata": "dinge", "pilihan": ["mahal"]}
+{"kata": "diskutieren", "pilihan": ["berdiskusi"]}
+{"kata": "diverser", "pilihan": ["laut"]}
+{"kata": "dj", "pilihan": ["dj"]}
+{"kata": "doktor", "pilihan": ["saya"]}
+{"kata": "donnerstag", "pilihan": ["kamis", "hari"]}
+{"kata": "dort", "pilihan": ["sana", "di"]}
+{"kata": "drache", "pilihan": ["layangnya"]}
+{"kata": "draußen", "pilihan": ["di", "luar"]}
+{"kata": "dreck", "pilihan": ["sampah"]}
+{"kata": "drei", "pilihan": ["tiga"]}
+{"kata": "dreiunddreißig", "pilihan": ["tiga"]}
+{"kata": "dreizehnte", "pilihan": ["ketiga"]}
+{"kata": "du", "pilihan": ["kamu"]}
+{"kata": "dumme", "pilihan": ["bodoh"]}
+{"kata": "dummkopf", "pilihan": ["bodoh"]}
+{"kata": "durcheinander", "pilihan": ["ia"]}
+{"kata": "dusche", "pilihan": ["mandi"]}
+{"kata": "ecke", "pilihan": ["sudut"]}
+{"kata": "eh", "pilihan": ["hah"]}
+{"kata": "ehefrau", "pilihan": ["istri", "tom"]}
+{"kata": "ehemann", "pilihan": ["suami"]}
+{"kata": "eier", "pilihan": ["kecuali"]}
+{"kata": "eilig", "pilihan": ["buru"]}
+{"kata": "einer", "pilihan": ["sebuah"]}
+{"kata": "einfach", "pilihan": ["tidak"]}
+{"kata": "einfache", "pilihan": ["yang"]}
+{"kata": "eingangstür", "pilihan": ["masuk"]}
+{"kata": "einheimischen", "pilihan": ["mencintai"]}
+{"kata": "einige", "pilihan": ["selama"]}
+{"kata": "eins", "pilihan": ["satu"]}
+{"kata": "einverstanden", "pilihan": ["dimengerti"]}
+{"kata": "eliza", "pilihan": ["eliza"]}
+{"kata": "eltern", "pilihan": ["orang", "tua", "tuanya"]}
+{"kata": "emotion", "pilihan": ["perasaan"]}
+{"kata": "endlich", "pilihan": ["saya"]}
+{"kata": "engel", "pilihan": ["saya"]}
+{"kata": "england", "pilihan": ["inggris"]}
+{"kata": "englisch", "pilihan": ["bahasa", "inggris"]}
+{"kata": "englischlehrerin", "pilihan": ["inggris"]}
+{"kata": "englischsprachigen", "pilihan": ["berbahasa"]}
+{"kata": "entführung", "pilihan": ["laut"]}
+{"kata": "entscheiden", "pilihan": ["memilih"]}
+{"kata": "er", "pilihan": ["dia"]}
+{"kata": "erklären", "pilihan": ["semuanya", "padamu"]}
+{"kata": "erklärte", "pilihan": ["menjelaskan"]}
+{"kata": "erschießt", "pilihan": ["menembak"]}
+{"kata": "erste", "pilihan": ["dialah", "cinta", "pertamaku"]}
+{"kata": "erwählte", "pilihan": ["ia"]}
+{"kata": "eröffnet", "pilihan": ["bulan"]}
+{"kata": "esperanto", "pilihan": ["esperanto", "bahasa"]}
+{"kata": "esse", "pilihan": ["makan", "suka", "aku", "tidak"]}
+{"kata": "essen", "pilihan": ["makan"]}
+{"kata": "etwas", "pilihan": ["sesuatu"]}
+{"kata": "eu", "pilihan": ["eropa"]}
+{"kata": "euch", "pilihan": ["kalian", "jam"]}
+{"kata": "eure", "pilihan": ["kalian", "musuh", "bahasa"]}
+{"kata": "europa", "pilihan": ["eropa"]}
+{"kata": "fahrer", "pilihan": ["yang"]}
+{"kata": "fahrrad", "pilihan": ["sepeda"]}
+{"kata": "fahrt", "pilihan": ["pergi"]}
+{"kata": "falsch", "pilihan": ["salah"]}
+{"kata": "falsche", "pilihan": ["yang"]}
+{"kata": "familie", "pilihan": ["di"]}
+{"kata": "fast", "pilihan": ["hampir"]}
+{"kata": "februar", "pilihan": ["februari"]}
+{"kata": "fein", "pilihan": ["baik"]}
+{"kata": "feinde", "pilihan": ["kalian"]}
+{"kata": "feminist", "pilihan": ["feminis"]}
+{"kata": "fern", "pilihan": ["tv", "menonton"]}
+{"kata": "ferngesehen", "pilihan": ["televisi"]}
+{"kata": "feuer", "pilihan": ["api"]}
+{"kata": "feuerwerk", "pilihan": ["api"]}
+{"kata": "film", "pilihan": ["film"]}
+{"kata": "finanziell", "pilihan": ["secara"]}
+{"kata": "finden", "pilihan": ["sekarang"]}
+{"kata": "fing", "pilihan": ["tu"]}
+{"kata": "fisch", "pilihan": ["ikan"]}
+{"kata": "fische", "pilihan": ["air"]}
+{"kata": "flasche", "pilihan": ["anggur"]}
+{"kata": "fleisch", "pilihan": ["daging", "saya"]}
+{"kata": "fliegen", "pilihan": ["terbang"]}
+{"kata": "flug", "pilihan": ["sekali"]}
+{"kata": "flughafen", "pilihan": ["bandara", "di"]}
+{"kata": "flugzeug", "pilihan": ["ini"]}
+{"kata": "flügel", "pilihan": ["tidak"]}
+{"kata": "folgt", "pilihan": ["ada"]}
+{"kata": "fotoalbum", "pilihan": ["tom"]}
+{"kata": "frage", "pilihan": ["pertanyaan"]}
+{"kata": "fragte", "pilihan": ["saya"]}
+{"kata": "frankreich", "pilihan": ["prancis"]}
+{"kata": "französin", "pilihan": ["prancis"]}
+{"kata": "französisch", "pilihan": ["bahasa", "prancis"]}
+{"kata": "französische", "pilihan": ["budaya"]}
+{"kata": "französisches", "pilihan": ["bahasa"]}
+{"kata": "frauen", "pilihan": ["wanita"]}
+{"kata": "freier", "pilihan": ["ia"]}
+{"kata": "freitag", "pilihan": ["jumat", "hari"]}
+{"kata": "fremdsprache", "pilihan": ["asing"]}
+{"kata": "fressen", "pilihan": ["makan", "anjing"]}
+{"kata": "freunde", "pilihan": ["teman"]}
+{"kata": "freunden", "pilihan": ["temanmu"]}
+{"kata": "frieden", "pilihan": ["perdamaian"]}
+{"kata": "frische", "pilihan": ["udara"]}
+{"kata": "frühling", "pilihan": ["musim"]}
+{"kata": "frühstückt", "pilihan": ["sedang"]}
+{"kata": "fuß", "pilihan": ["kaki"]}
+{"kata": "fußball", "pilihan": ["sepak"]}
+{"kata": "fällt", "pilihan": ["tumbang"]}
+{"kata": "fühlen", "pilihan": ["merasa"]}
+{"kata": "fünf", "pilihan": ["lima"]}
+{"kata": "gab", "pilihan": ["memberikan"]}
+{"kata": "galaxien", "pilihan": ["di"]}
+{"kata": "garten", "pilihan": ["di"]}
+{"kata": "geboren", "pilihan": ["lahir", "di", "oktober"]}
+{"kata": "geburtstag", "pilihan": ["ulang", "tahunku"]}
+{"kata": "gebäude", "pilihan": ["kyoto"]}
+{"kata": "gedichte", "pilihan": ["puisi"]}
+{"kata": "gefragt", "pilihan": ["kepadanya"]}
+{"kata": "gefunden", "pilihan": ["dia", "aku", "menemukan"]}
+{"kata": "gefährlich", "pilihan": ["berbahaya"]}
+{"kata": "gefällt", "pilihan": ["suka", "aku"]}
+{"kata": "gefühl", "pilihan": ["yang"]}
+{"kata": "gegessen", "pilihan": ["makan"]}
+{"kata": "geh", "pilihan": ["pergi", "jangan"]}
+{"kata": "gehe", "pilihan": ["pergi", "aku", "ke"]}
+{"kata": "geheilt", "pilihan": ["saya"]}
+{"kata": "geheimnis", "pilihan": ["kepadanya"]}
+{"kata": "gehen", "pilihan": ["pergi"]}
+{"kata": "gehst", "pilihan": ["kamu"]}
+{"kata": "gejammer", "pilihan": ["dengan"]}
+{"kata": "gekauft", "pilihan": ["membeli"]}
+{"kata": "gelb", "pilihan": ["kuning"]}
+{"kata": "geld", "pilihan": ["uang"]}
+{"kata": "gelernt", "pilihan": ["belajar", "bahasa"]}
+{"kata": "gelesen", "pilihan": ["saya", "membaca"]}
+{"kata": "gemalt", "pilihan": ["gambar"]}
+{"kata": "genannte", "pilihan": ["tersebut"]}
+{"kata": "genau", "pilihan": ["akurat"]}
+{"kata": "genug", "pilihan": ["cukup"]}
+{"kata": "georgiens", "pilihan": ["georgia"]}
+{"kata": "gerade", "pilihan": ["sedang"]}
+{"kata": "gerede", "pilihan": ["kosong"]}
+{"kata": "gern", "pilihan": ["suka"]}
+{"kata": "gerne", "pilihan": ["suka"]}
+{"kata": "geschichte", "pilihan": ["sejarah"]}
+{"kata": "geschlafen", "pilihan": ["dia", "tidur"]}
+{"kata": "geschrieben", "pilihan": ["surat"]}
+{"kata": "gespielt", "pilihan": ["bola", "itu"]}
+{"kata": "gesprochen", "pilihan": ["berbicara", "dengan"]}
+{"kata": "gestehe", "pilihan": ["mengakulah"]}
+{"kata": "gestern", "pilihan": ["kemarin"]}
+{"kata": "getan", "pilihan": ["boston"]}
+{"kata": "gewartet", "pilihan": ["jam"]}
+{"kata": "gib", "pilihan": ["berikan", "dia", "tolong", "kuncinya"]}
+{"kata": "giraffe", "pilihan": ["ini"]}
+{"kata": "gitarre", "pilihan": ["dengan"]}
+{"kata": "glaube", "pilihan": ["aku", "sepertinya"]}
+{"kata": "glauben", "pilihan": ["itu"]}
+{"kata": "glück", "pilihan": ["keberuntungan"]}
+{"kata": "glückszahl", "pilihan": ["keberuntunganku"]}
+{"kata": "golf", "pilihan": ["golf"]}
+{"kata": "gott", "pilihan": ["allah", "tuhan"]}
+{"kata": "grammatisch", "pilihan": ["secara"]}
+{"kata": "gras", "pilihan": ["rumput"]}
+{"kata": "gratulation", "pilihan": ["selamat"]}
+{"kata": "griechenland", "pilihan": ["yunani"]}
+{"kata": "groß", "pilihan": ["besar"]}
+{"kata": "große", "pilihan": ["besar"]}
+{"kata": "großes", "pilihan": ["yang", "besar"]}
+{"kata": "großvater", "pilihan": ["berusia", "saya"]}
+{"kata": "größte", "pilihan": ["kota", "adalah", "terbesar", "di"]}
+{"kata": "grün", "pilihan": ["hijau"]}
+{"kata": "gute", "pilihan": ["yang"]}
+{"kata": "guten", "pilihan": ["selamat"]}
+{"kata": "guter", "pilihan": ["yang"]}
+{"kata": "gäste", "pilihan": ["tamunya", "tamu"]}
+{"kata": "haare", "pilihan": ["rambutnya"]}
+{"kata": "habe", "pilihan": ["aku"]}
+{"kata": "habt", "pilihan": ["kalian", "punya", "apa", "apakah"]}
+{"kata": "hai", "pilihan": ["hiu"]}
+{"kata": "halb", "pilihan": ["setengah", "sekarang"]}
+{"kata": "hallo", "pilihan": ["halo", "hai"]}
+{"kata": "hals", "pilihan": ["panjang"]}
+{"kata": "hand", "pilihan": ["tangan"]}
+{"kata": "handschrift", "pilihan": ["ini", "tulisan"]}
+{"kata": "handschuhe", "pilihan": ["tangan"]}
+{"kata": "harfe", "pilihan": ["belajar"]}
+{"kata": "hass", "pilihan": ["kebencian"]}
+{"kata": "hast", "pilihan": ["kamu"]}
+{"kata": "hatte", "pilihan": ["ada"]}
+{"kata": "hauptstadt", "pilihan": ["kota", "ibu", "adalah"]}
+{"kata": "haus", "pilihan": ["rumah"]}
+{"kata": "hause", "pilihan": ["rumah", "di"]}
+{"kata": "he", "pilihan": ["eh"]}
+{"kata": "heilige", "pilihan": ["kitab"]}
+{"kata": "heiraten", "pilihan": ["ia"]}
+{"kata": "heiß", "pilihan": ["panas"]}
+{"kata": "heiße", "pilihan": ["namaku", "saya"]}
+{"kata": "heißen", "pilihan": ["nama"]}
+{"kata": "heißt", "pilihan": ["nama", "siapa"]}
+{"kata": "helsinki", "pilihan": ["helsinki"]}
+{"kata": "herrn", "pilihan": ["dengan"]}
+{"kata": "hervorragend", "pilihan": ["hebat"]}
+{"kata": "hier", "pilihan": ["sini", "di"]}
+{"kata": "hilfe", "pilihan": ["bantuan"]}
+{"kata": "hingehen", "pilihan": ["mana"]}
+{"kata": "hinter", "pilihan": ["di"]}
+{"kata": "hobby", "pilihan": ["hobi"]}
+{"kata": "hoffe", "pilihan": ["kuharap", "akan"]}
+{"kata": "hoffentlich", "pilihan": ["semoga"]}
+{"kata": "hoher", "pilihan": ["laut"]}
+{"kata": "hokkaidō", "pilihan": ["ke"]}
+{"kata": "hole", "pilihan": ["saya"]}
+{"kata": "hotel", "pilihan": ["hotel", "di"]}
+{"kata": "huhu", "pilihan": ["hai"]}
+{"kata": "hund", "pilihan": ["anjing"]}
+{"kata": "hunde", "pilihan": ["anjing"]}
+{"kata": "hundert", "pilihan": ["sampai"]}
+{"kata": "hunger", "pilihan": ["lapar", "aku"]}
+{"kata": "hungrig", "pilihan": ["lapar"]}
+{"kata": "hände", "pilihan": ["tangan"]}
+{"kata": "hätte", "pilihan": ["perlu"]}
+{"kata": "höre", "pilihan": ["mendengar"]}
+{"kata": "hörsch", "pilihan": ["dengarkan"]}
+{"kata": "hört", "pilihan": ["suka", "dia", "mendengarkan", "musik"]}
+{"kata": "hörte", "pilihan": ["mendengar"]}
+{"kata": "hübsch", "pilihan": ["cantiknya"]}
+{"kata": "ich", "pilihan": ["aku"]}
+{"kata": "idee", "pilihan": ["bagus"]}
+{"kata": "idiot", "pilihan": ["bodoh"]}
+{"kata": "ihr", "pilihan": ["kalian"]}
+{"kata": "ihrer", "pilihan": ["dia", "pekerjaan"]}
+{"kata": "im", "pilihan": ["di"]}
+{"kata": "immer", "pilihan": ["selalu"]}
+{"kata": "in", "pilihan": ["di"]}
+{"kata": "indonesisch", "pilihan": ["indonesia"]}
+{"kata": "indonesischen", "pilihan": ["laut"]}
+{"kata": "ins", "pilihan": ["pergi", "ke", "bioskop"]}
+{"kata": "interessant", "pilihan": ["menarik"]}
+{"kata": "interessantes", "pilihan": ["sangat"]}
+{"kata": "interview", "pilihan": ["wawancara", "anda"]}
+{"kata": "ire", "pilihan": ["irlandia"]}
+{"kata": "irin", "pilihan": ["irlandia"]}
+{"kata": "islams", "pilihan": ["islam"]}
+{"kata": "iss", "pilihan": ["makanlah"]}
+{"kata": "isst", "pilihan": ["makan"]}
+{"kata": "ja", "pilihan": ["ya"]}
+{"kata": "jack", "pilihan": ["jack"]}
+{"kata": "jahr", "pilihan": ["tahun"]}
+{"kata": "jahre", "pilihan": ["tahun"]}
+{"kata": "japan", "pilihan": ["jepang"]}
+{"kata": "japanisch", "pilihan": ["bahasa", "jepang", "belajar"]}
+{"kata": "japanische", "pilihan": ["anak", "sepanjang", "hari"]}
+{"kata": "jeden", "pilihan": ["setiap", "hari"]}
+{"kata": "jepp", "pilihan": ["yap"]}
+{"kata": "jetzt", "pilihan": ["sekarang"]}
+{"kata": "jim", "pilihan": ["jim"]}
+{"kata": "jung", "pilihan": ["muda"]}
+{"kata": "junge", "pilihan": ["laki"]}
+{"kata": "jungen", "pilihan": ["muda"]}
+{"kata": "jupiter", "pilihan": ["jupiter"]}
+{"kata": "jäger", "pilihan": ["tersebut"]}
+{"kata": "jüngerer", "pilihan": ["laki"]}
+{"kata": "kaffee", "pilihan": ["kopi"]}
+{"kata": "kalt", "pilihan": ["dingin"]}
+{"kata": "kam", "pilihan": ["datang"]}
+{"kata": "kamen", "pilihan": ["datang"]}
+{"kata": "kamera", "pilihan": ["kamera", "ini", "aku"]}
+{"kata": "kanadier", "pilihan": ["kanada"]}
+{"kata": "kanadierin", "pilihan": ["kanada"]}
+{"kata": "kann", "pilihan": ["tidak"]}
+{"kata": "kannst", "pilihan": ["kamu"]}
+{"kata": "kardiologen", "pilihan": ["jantung"]}
+{"kata": "kasachstan", "pilihan": ["kazakstan"]}
+{"kata": "katze", "pilihan": ["kucing"]}
+{"kata": "katzen", "pilihan": ["kucing"]}
+{"kata": "kauf", "pilihan": ["jangan", "belikan"]}
+{"kata": "kaufen", "pilihan": ["membeli"]}
+{"kata": "kauft", "pilihan": ["membeli"]}
+{"kata": "kaufte", "pilihan": ["membeli"]}
+{"kata": "keine", "pilihan": ["tidak"]}
+{"kata": "keinen", "pilihan": ["tidak"]}
+{"kata": "kenne", "pilihan": ["aku", "tidak", "kenal", "mengenal"]}
+{"kata": "kennen", "pilihan": ["kami", "mengenalnya"]}
+{"kata": "kennst", "pilihan": ["kamu", "kata"]}
+{"kata": "kikeriki", "pilihan": ["kukuruyuk"]}
+{"kata": "kind", "pilihan": ["anak"]}
+{"kata": "kinder", "pilihan": ["anak"]}
+{"kata": "kino", "pilihan": ["ke", "pergi", "bioskop"]}
+{"kata": "kirschbäume", "pilihan": ["pohon"]}
+{"kata": "kissen", "pilihan": ["bantal"]}
+{"kata": "klavier", "pilihan": ["piano"]}
+{"kata": "klein", "pilihan": ["kecil"]}
+{"kata": "kleines", "pilihan": ["kecil"]}
+{"kata": "koche", "pilihan": ["memasak"]}
+{"kata": "kochen", "pilihan": ["memasak"]}
+{"kata": "kocht", "pilihan": ["memasak"]}
+{"kata": "komm", "pilihan": ["datanglah", "ayo"]}
+{"kata": "komme", "pilihan": ["aku", "dari", "datang", "jangan"]}
+{"kata": "kommen", "pilihan": ["datang"]}
+{"kata": "kommst", "pilihan": ["kamu"]}
+{"kata": "kommt", "pilihan": ["datang"]}
+{"kata": "kondome", "pilihan": ["kondom"]}
+{"kata": "konfuzius", "pilihan": ["konfusius"]}
+{"kata": "konnte", "pilihan": ["tidak"]}
+{"kata": "kontinent", "pilihan": ["benua"]}
+{"kata": "koran", "pilihan": ["qur"]}
+{"kata": "korrekt", "pilihan": ["betul", "gramatik"]}
+{"kata": "krank", "pilihan": ["sakit", "dia"]}
+{"kata": "krankenhaus", "pilihan": ["rumah"]}
+{"kata": "krankheit", "pilihan": ["penyakit"]}
+{"kata": "kreditkarte", "pilihan": ["kreditmu"]}
+{"kata": "krieg", "pilihan": ["perang"]}
+{"kata": "kultur", "pilihan": ["prancis"]}
+{"kata": "kurz", "pilihan": ["pendek", "terlalu"]}
+{"kata": "kurze", "pilihan": ["rok"]}
+{"kata": "kyoto", "pilihan": ["tua"]}
+{"kata": "käse", "pilihan": ["sampah"]}
+{"kata": "kätzchen", "pilihan": ["anak"]}
+{"kata": "kätzisch", "pilihan": ["kucing"]}
+{"kata": "können", "pilihan": ["bisa"]}
+{"kata": "könnt", "pilihan": ["bisakah"]}
+{"kata": "könnten", "pilihan": ["tolong"]}
+{"kata": "küche", "pilihan": ["dapur", "di"]}
+{"kata": "kühlen", "pilihan": ["putih"]}
+{"kata": "küss", "pilihan": ["cium"]}
+{"kata": "lach", "pilihan": ["hahaha"]}
+{"kata": "lachst", "pilihan": ["kamu"]}
+{"kata": "lacht", "pilihan": ["jarang"]}
+{"kata": "land", "pilihan": ["negara", "besar"]}
+{"kata": "lange", "pilihan": ["berapa"]}
+{"kata": "langen", "pilihan": ["yang", "panjang"]}
+{"kata": "langsamer", "pilihan": ["pelan"]}
+{"kata": "larrys", "pilihan": ["rumah"]}
+{"kata": "larven", "pilihan": ["larva"]}
+{"kata": "lass", "pilihan": ["yuk", "mari"]}
+{"kata": "lasse", "pilihan": ["biarkan", "tinggalkan"]}
+{"kata": "laufe", "pilihan": ["berlari"]}
+{"kata": "laufen", "pilihan": ["bisa", "lebih"]}
+{"kata": "laune", "pilihan": ["hatiku"]}
+{"kata": "leben", "pilihan": ["hidup"]}
+{"kata": "lebt", "pilihan": ["tinggal", "di"]}
+{"kata": "leckeres", "pilihan": ["yang"]}
+{"kata": "leeres", "pilihan": ["omong"]}
+{"kata": "lehre", "pilihan": ["mengajar"]}
+{"kata": "lehrer", "pilihan": ["guru"]}
+{"kata": "lehrerin", "pilihan": ["guru"]}
+{"kata": "leichter", "pilihan": ["ringan"]}
+{"kata": "leid", "pilihan": ["maaf"]}
+{"kata": "leider", "pilihan": ["sayangnya", "sayang"]}
+{"kata": "lerne", "pilihan": ["belajar", "bahasa"]}
+{"kata": "lernen", "pilihan": ["belajar", "bahasa"]}
+{"kata": "lernst", "pilihan": ["kamu", "belajar", "bahasa"]}
+{"kata": "lernt", "pilihan": ["belajar", "bahasa"]}
+{"kata": "lese", "pilihan": ["membaca", "aku", "bukunya"]}
+{"kata": "lesen", "pilihan": ["membaca", "itu"]}
+{"kata": "letzten", "pilihan": ["australia"]}
+{"kata": "liebe", "pilihan": ["cinta", "aku", "sangat"]}
+{"kata": "lieben", "pilihan": ["negeri"]}
+{"kata": "lieber", "pilihan": ["suka", "lebih"]}
+{"kata": "lieblingsfarbe", "pilihan": ["kesukaanku"]}
+{"kata": "liebt", "pilihan": ["suka", "cinta"]}
+{"kata": "lies", "pilihan": ["baca", "bacalah"]}
+{"kata": "liest", "pilihan": ["membaca", "kamu"]}
+{"kata": "linkshänder", "pilihan": ["ya"]}
+{"kata": "liter", "pilihan": ["susu"]}
+{"kata": "los", "pilihan": ["pergi"]}
+{"kata": "louvre", "pilihan": ["louvre"]}
+{"kata": "luft", "pilihan": ["yang"]}
+{"kata": "lächeln", "pilihan": ["senyum"]}
+{"kata": "lächelt", "pilihan": ["selalu"]}
+{"kata": "länger", "pilihan": ["panjang"]}
+{"kata": "läuft", "pilihan": ["berlari", "larinya"]}
+{"kata": "machst", "pilihan": ["kamu"]}
+{"kata": "macht", "pilihan": ["yang"]}
+{"kata": "mag", "pilihan": ["suka", "tidak", "aku"]}
+{"kata": "magst", "pilihan": ["kamu", "suka"]}
+{"kata": "mahyong", "pilihan": ["untuk"]}
+{"kata": "mama", "pilihan": ["di", "ibu"]}
+{"kata": "maria", "pilihan": ["maria"]}
+{"kata": "marika", "pilihan": ["marika"]}
+{"kata": "markt", "pilihan": ["pasar"]}
+{"kata": "mary", "pilihan": ["mary"]}
+{"kata": "marys", "pilihan": ["laki"]}
+{"kata": "mathe", "pilihan": ["suka"]}
+{"kata": "maus", "pilihan": ["tikus"]}
+{"kata": "medikamentenallergie", "pilihan": ["obat"]}
+{"kata": "meditation", "pilihan": ["terbaik"]}
+{"kata": "merkwürdig", "pilihan": ["aneh"]}
+{"kata": "miau", "pilihan": ["meong"]}
+{"kata": "michael", "pilihan": ["saya"]}
+{"kata": "milch", "pilihan": ["susu", "minum"]}
+{"kata": "militärs", "pilihan": ["laut"]}
+{"kata": "mit", "pilihan": ["dengan"]}
+{"kata": "mittwoch", "pilihan": ["rabu", "hari"]}
+{"kata": "moderne", "pilihan": ["mebel"]}
+{"kata": "mohammed", "pilihan": ["allah"]}
+{"kata": "moin", "pilihan": ["halo"]}
+{"kata": "moldawien", "pilihan": ["moldova"]}
+{"kata": "moment", "pilihan": ["tunggu", "sebentar"]}
+{"kata": "mond", "pilihan": ["bulan"]}
+{"kata": "montag", "pilihan": ["senin", "hari"]}
+{"kata": "musik", "pilihan": ["musik"]}
+{"kata": "musikgeschmack", "pilihan": ["musik"]}
+{"kata": "muss", "pilihan": ["harus"]}
+{"kata": "musst", "pilihan": ["kamu", "harus"]}
+{"kata": "muttersprache", "pilihan": ["bahasa", "adalah"]}
+{"kata": "mädchen", "pilihan": ["itu", "gadih"]}
+{"kata": "möbel", "pilihan": ["modern"]}
+{"kata": "möchte", "pilihan": ["ingin"]}
+{"kata": "möchten", "pilihan": ["apa", "ingin"]}
+{"kata": "möchtest", "pilihan": ["pergi"]}
+{"kata": "mögen", "pilihan": ["itu"]}
+{"kata": "müde", "pilihan": ["lelah"]}
+{"kata": "müssen", "pilihan": ["harus"]}
+{"kata": "nach", "pilihan": ["ke"]}
+{"kata": "nachbarin", "pilihan": ["saya"]}
+{"kata": "name", "pilihan": ["nama"]}
+{"kata": "namen", "pilihan": ["nama"]}
+{"kata": "neben", "pilihan": ["di"]}
+{"kata": "nein", "pilihan": ["tidak"]}
+{"kata": "nennen", "pilihan": ["apapun"]}
+{"kata": "neptun", "pilihan": ["berwarna"]}
+{"kata": "neu", "pilihan": ["baru", "buku"]}
+{"kata": "neues", "pilihan": ["baru", "mobil"]}
+{"kata": "neun", "pilihan": ["sembilan"]}
+{"kata": "neunundneunzig", "pilihan": ["puluh"]}
+{"kata": "nicht", "pilihan": ["tidak"]}
+{"kata": "nichts", "pilihan": ["tidak"]}
+{"kata": "nie", "pilihan": ["pernah", "tidak"]}
+{"kata": "niederländisch", "pilihan": ["bahasa", "belanda"]}
+{"kata": "niemand", "pilihan": ["tidak", "yang"]}
+{"kata": "niemanden", "pilihan": ["siapa", "tidak"]}
+{"kata": "nimm", "pilihan": ["ambil"]}
+{"kata": "noch", "pilihan": ["masih"]}
+{"kata": "nochmal", "pilihan": ["lagi"]}
+{"kata": "nur", "pilihan": ["hanya"]}
+{"kata": "nächsten", "pilihan": ["bulan", "depan", "akan"]}
+{"kata": "oben", "pilihan": ["atas"]}
+{"kata": "oder", "pilihan": ["atau"]}
+{"kata": "oft", "pilihan": ["sering"]}
+{"kata": "ohne", "pilihan": ["tanpa"]}
+{"kata": "ok", "pilihan": ["dimengerti"]}
+{"kata": "oktober", "pilihan": ["oktober", "bulan", "pada"]}
+{"kata": "osaka", "pilihan": ["osaka"]}
+{"kata": "papa", "pilihan": ["ayah"]}
+{"kata": "paris", "pilihan": ["paris", "di"]}
+{"kata": "park", "pilihan": ["taman"]}
+{"kata": "parken", "pilihan": ["dilarang"]}
+{"kata": "party", "pilihan": ["berbeda"]}
+{"kata": "passagiere", "pilihan": ["orang"]}
+{"kata": "passiert", "pilihan": ["terjadi"]}
+{"kata": "perfekt", "pilihan": ["sempurna"]}
+{"kata": "perfekten", "pilihan": ["yang"]}
+{"kata": "person", "pilihan": ["satu"]}
+{"kata": "pferd", "pilihan": ["kuda"]}
+{"kata": "pferde", "pilihan": ["kuda"]}
+{"kata": "pilze", "pilihan": ["dan"]}
+{"kata": "pinguine", "pilihan": ["penguin"]}
+{"kata": "pizza", "pilihan": ["makan"]}
+{"kata": "planet", "pilihan": ["planet"]}
+{"kata": "polnisch", "pilihan": ["bahasa"]}
+{"kata": "problem", "pilihan": ["tidak"]}
+{"kata": "probleme", "pilihan": ["masalah"]}
+{"kata": "produkte", "pilihan": ["produk"]}
+{"kata": "professor", "pilihan": ["mengajar"]}
+{"kata": "psoriasis", "pilihan": ["psoriasis"]}
+{"kata": "radio", "pilihan": ["radio"]}
+{"kata": "rannte", "pilihan": ["berlari"]}
+{"kata": "raub", "pilihan": ["laut"]}
+{"kata": "raum", "pilihan": ["ini", "ruangan", "di"]}
+{"kata": "raupen", "pilihan": ["ulat", "kupu"]}
+{"kata": "recht", "pilihan": ["benar", "aku"]}
+{"kata": "rechte", "pilihan": ["tangan"]}
+{"kata": "rechts", "pilihan": ["kanan"]}
+{"kata": "reden", "pilihan": ["bicara", "anda"]}
+{"kata": "regenschirm", "pilihan": ["tom"]}
+{"kata": "regieren", "pilihan": ["kucing"]}
+{"kata": "regnet", "pilihan": ["hujan", "luar"]}
+{"kata": "regnete", "pilihan": ["sekali"]}
+{"kata": "reich", "pilihan": ["kaya", "menjadi"]}
+{"kata": "reichen", "pilihan": ["kaya"]}
+{"kata": "reis", "pilihan": ["nasi", "hari"]}
+{"kata": "reitet", "pilihan": ["gemar"]}
+{"kata": "rennt", "pilihan": ["berlari"]}
+{"kata": "repariert", "pilihan": ["perlu"]}
+{"kata": "respektieren", "pilihan": ["tom"]}
+{"kata": "richtig", "pilihan": ["betul"]}
+{"kata": "richtung", "pilihan": ["salah"]}
+{"kata": "riga", "pilihan": ["riga"]}
+{"kata": "rokn", "pilihan": ["laut"]}
+{"kata": "rot", "pilihan": ["merah"]}
+{"kata": "roter", "pilihan": ["tinta"]}
+{"kata": "rucksack", "pilihan": ["ini"]}
+{"kata": "russland", "pilihan": ["rusia"]}
+{"kata": "rußland", "pilihan": ["rusia"]}
+{"kata": "räder", "pilihan": ["roda"]}
+{"kata": "röcke", "pilihan": ["panjang", "pendek"]}
+{"kata": "sagenhaft", "pilihan": ["hebat"]}
+{"kata": "sagte", "pilihan": ["aku"]}
+{"kata": "sah", "pilihan": ["yang", "melihat"]}
+{"kata": "samstag", "pilihan": ["sabtu"]}
+{"kata": "sato", "pilihan": ["tn"]}
+{"kata": "satt", "pilihan": ["keluhanmu"]}
+{"kata": "satz", "pilihan": ["ini", "kalimat"]}
+{"kata": "sauberes", "pilihan": ["yang"]}
+{"kata": "saß", "pilihan": ["duduk"]}
+{"kata": "schach", "pilihan": ["bermain"]}
+{"kata": "schatz", "pilihan": ["sayang"]}
+{"kata": "schau", "pilihan": ["perhatikan"]}
+{"kata": "scheibenkleister", "pilihan": ["sialan"]}
+{"kata": "schieß", "pilihan": ["tembak"]}
+{"kata": "schießt", "pilihan": ["tembak"]}
+{"kata": "schlaf", "pilihan": ["tidur"]}
+{"kata": "schlafe", "pilihan": ["sedang"]}
+{"kata": "schlafen", "pilihan": ["tidur"]}
+{"kata": "schlafzimmer", "pilihan": ["tidur"]}
+{"kata": "schlecht", "pilihan": ["jelek"]}
+{"kata": "schlechter", "pilihan": ["pengemudi"]}
+{"kata": "schlief", "pilihan": ["tidur"]}
+{"kata": "schliefe", "pilihan": ["pura"]}
+{"kata": "schläft", "pilihan": ["masih", "tidur"]}
+{"kata": "schlägt", "pilihan": ["menyarankan"]}
+{"kata": "schlüssel", "pilihan": ["berikan", "dia", "kuncinya"]}
+{"kata": "schmeckt", "pilihan": ["itu"]}
+{"kata": "schmetterlingen", "pilihan": ["kupu"]}
+{"kata": "schnell", "pilihan": ["cepat"]}
+{"kata": "schneller", "pilihan": ["lebih", "berlari"]}
+{"kata": "schokolade", "pilihan": ["cokelat"]}
+{"kata": "schokomilch", "pilihan": ["susu"]}
+{"kata": "schon", "pilihan": ["sudah"]}
+{"kata": "schreib", "pilihan": ["jangan"]}
+{"kata": "schreibe", "pilihan": ["menulis", "aku", "sedang"]}
+{"kata": "schreibt", "pilihan": ["menulis"]}
+{"kata": "schrieb", "pilihan": ["menulis"]}
+{"kata": "schule", "pilihan": ["sekolah"]}
+{"kata": "schwanger", "pilihan": ["hamil"]}
+{"kata": "schwarz", "pilihan": ["hitam"]}
+{"kata": "schwarze", "pilihan": ["kucing", "hitam"]}
+{"kata": "schwein", "pilihan": ["makan", "seperti", "babi"]}
+{"kata": "schwenke", "pilihan": ["belok"]}
+{"kata": "schwer", "pilihan": ["sulit"]}
+{"kata": "schwester", "pilihan": ["saya"]}
+{"kata": "schwierig", "pilihan": ["sulit"]}
+{"kata": "schwierigkeiten", "pilihan": ["kesulitan"]}
+{"kata": "schwimme", "pilihan": ["suka", "berenang", "aku", "sangat"]}
+{"kata": "schwimmen", "pilihan": ["berenang"]}
+{"kata": "schwindlig", "pilihan": ["pusing"]}
+{"kata": "schwul", "pilihan": ["gay"]}
+{"kata": "schönste", "pilihan": ["cantik"]}
+{"kata": "sechs", "pilihan": ["enam"]}
+{"kata": "seekrank", "pilihan": ["laut"]}
+{"kata": "seestreitkräfte", "pilihan": ["laut"]}
+{"kata": "sehe", "pilihan": ["aku", "melihat"]}
+{"kata": "sehen", "pilihan": ["anda"]}
+{"kata": "seid", "pilihan": ["kalian", "di"]}
+{"kata": "seinem", "pilihan": ["sangat"]}
+{"kata": "selbst", "pilihan": ["sendiri", "yang"]}
+{"kata": "selten", "pilihan": ["tertawa"]}
+{"kata": "sers", "pilihan": ["halo"]}
+{"kata": "shampoo", "pilihan": ["sampo"]}
+{"kata": "sicher", "pilihan": ["yakin", "sini", "tentu"]}
+{"kata": "sie", "pilihan": ["dia"]}
+{"kata": "sieben", "pilihan": ["tujuh"]}
+{"kata": "sieh", "pilihan": ["lihat"]}
+{"kata": "siehst", "pilihan": ["apakah"]}
+{"kata": "sieht", "pilihan": ["terlihat"]}
+{"kata": "singe", "pilihan": ["suka", "aku", "bernyanyi", "selalu"]}
+{"kata": "singen", "pilihan": ["bernyanyi"]}
+{"kata": "singt", "pilihan": ["suka", "dia", "bernyanyi"]}
+{"kata": "sitzt", "pilihan": ["dia", "duduk", "di"]}
+{"kata": "solltest", "pilihan": ["harus"]}
+{"kata": "sommer", "pilihan": ["musim", "tom", "panas"]}
+{"kata": "sondern", "pilihan": ["di"]}
+{"kata": "sonne", "pilihan": ["matahari"]}
+{"kata": "sonntag", "pilihan": ["minggu"]}
+{"kata": "sonst", "pilihan": ["kamu"]}
+{"kata": "sowie", "pilihan": ["laut"]}
+{"kata": "spanisch", "pilihan": ["aku", "mulai", "belajar", "bahasa", "spanyol"]}
+{"kata": "spazieren", "pilihan": ["berjalan", "jalan", "hutan", "hari"]}
+{"kata": "spiel", "pilihan": ["mainkan", "bermainlah"]}
+{"kata": "spiele", "pilihan": ["bermain"]}
+{"kata": "spielt", "pilihan": ["bermain", "suka"]}
+{"kata": "spion", "pilihan": ["mata", "aku"]}
+{"kata": "spionin", "pilihan": ["mata"]}
+{"kata": "sprache", "pilihan": ["bahasa", "adalah"]}
+{"kata": "sprachen", "pilihan": ["bahasa"]}
+{"kata": "spreche", "pilihan": ["aku", "bisa", "bahasa"]}
+{"kata": "sprechen", "pilihan": ["berbicara"]}
+{"kata": "spricht", "pilihan": ["berbicara"]}
+{"kata": "stadt", "pilihan": ["kota"]}
+{"kata": "starb", "pilihan": ["meninggal"]}
+{"kata": "starken", "pilihan": ["sangat"]}
+{"kata": "stehen", "pilihan": ["berdiri"]}
+{"kata": "steigt", "pilihan": ["naik"]}
+{"kata": "sterben", "pilihan": ["mati"]}
+{"kata": "stimme", "pilihan": ["tom", "aku", "suara"]}
+{"kata": "stop", "pilihan": ["hentikan"]}
+{"kata": "stopp", "pilihan": ["berhenti"]}
+{"kata": "straße", "pilihan": ["ini", "jalan"]}
+{"kata": "strände", "pilihan": ["pantai"]}
+{"kata": "studiere", "pilihan": ["suka"]}
+{"kata": "studieren", "pilihan": ["belajar", "sejarah"]}
+{"kata": "stunden", "pilihan": ["selama"]}
+{"kata": "suba", "pilihan": ["mengagumkan"]}
+{"kata": "suchst", "pilihan": ["cari"]}
+{"kata": "sushi", "pilihan": ["enak"]}
+{"kata": "südkoreas", "pilihan": ["laut"]}
+{"kata": "tag", "pilihan": ["hari", "setiap"]}
+{"kata": "talent", "pilihan": ["dalam"]}
+{"kata": "tanz", "pilihan": ["menarilah"]}
+{"kata": "tanzt", "pilihan": ["kamu"]}
+{"kata": "taro", "pilihan": ["taro"]}
+{"kata": "tasche", "pilihan": ["ini"]}
+{"kata": "tausend", "pilihan": ["seribu"]}
+{"kata": "tee", "pilihan": ["teh"]}
+{"kata": "telefonnummer", "pilihan": ["teleponnya", "nomor", "dia", "memberikan", "saya"]}
+{"kata": "tennis", "pilihan": ["tenis"]}
+{"kata": "tennisspieler", "pilihan": ["tenis"]}
+{"kata": "teuer", "pilihan": ["mahal", "terlalu"]}
+{"kata": "teure", "pilihan": ["barang"]}
+{"kata": "thailand", "pilihan": ["thailand"]}
+{"kata": "theoretisch", "pilihan": ["secara"]}
+{"kata": "tief", "pilihan": ["dalam"]}
+{"kata": "tiere", "pilihan": ["binatang"]}
+{"kata": "tiflis", "pilihan": ["tbilisi"]}
+{"kata": "tinte", "pilihan": ["merah"]}
+{"kata": "tisch", "pilihan": ["meja"]}
+{"kata": "tod", "pilihan": ["kematian"]}
+{"kata": "tom", "pilihan": ["tom"]}
+{"kata": "toms", "pilihan": ["tom"]}
+{"kata": "total", "pilihan": ["benar"]}
+{"kata": "toten", "pilihan": ["mati"]}
+{"kata": "toter", "pilihan": ["yang"]}
+{"kata": "tourismus", "pilihan": ["turisme"]}
+{"kata": "treibt", "pilihan": ["melakukan"]}
+{"kata": "trinke", "pilihan": ["minum", "aku", "suka"]}
+{"kata": "trinken", "pilihan": ["minum", "tidak"]}
+{"kata": "trinkt", "pilihan": ["minum"]}
+{"kata": "trägt", "pilihan": ["sering"]}
+{"kata": "träumer", "pilihan": ["pemimpi"]}
+{"kata": "tschechisch", "pilihan": ["ceko"]}
+{"kata": "tschuldigung", "pilihan": ["maaf"]}
+{"kata": "tut", "pilihan": ["pura"]}
+{"kata": "täglich", "pilihan": ["sekali"]}
+{"kata": "tür", "pilihan": ["pintu"]}
+{"kata": "türkisch", "pilihan": ["turki", "belajar", "bahasa"]}
+{"kata": "uff", "pilihan": ["ih"]}
+{"kata": "uhr", "pilihan": ["pukul"]}
+{"kata": "ukrainisch", "pilihan": ["bahasa"]}
+{"kata": "umarmungen", "pilihan": ["pelukan"]}
+{"kata": "unabhängig", "pilihan": ["ekonomi"]}
+{"kata": "und", "pilihan": ["dan"]}
+{"kata": "unfall", "pilihan": ["kecelakaannya"]}
+{"kata": "ungar", "pilihan": ["hungaria"]}
+{"kata": "ungarin", "pilihan": ["hungaria"]}
+{"kata": "ungarisch", "pilihan": ["hungaria", "bahasa"]}
+{"kata": "universum", "pilihan": ["semesta"]}
+{"kata": "uns", "pilihan": ["kita"]}
+{"kata": "unserem", "pilihan": ["di"]}
+{"kata": "unter", "pilihan": ["di"]}
+{"kata": "unterrichtet", "pilihan": ["bahasa", "mengajar"]}
+{"kata": "verboten", "pilihan": ["parkir"]}
+{"kata": "verbrechen", "pilihan": ["laut"]}
+{"kata": "vergessen", "pilihan": ["lupa"]}
+{"kata": "verglichen", "pilihan": ["dia"]}
+{"kata": "verheiratet", "pilihan": ["menikah"]}
+{"kata": "verlassen", "pilihan": ["pergi"]}
+{"kata": "verliere", "pilihan": ["kalah"]}
+{"kata": "vermisse", "pilihan": ["rindu"]}
+{"kata": "verrückt", "pilihan": ["gila"]}
+{"kata": "verschiedenste", "pilihan": ["di"]}
+{"kata": "verstanden", "pilihan": ["mengerti"]}
+{"kata": "verstehe", "pilihan": ["aku", "bisa", "tidak"]}
+{"kata": "versteht", "pilihan": ["mengerti"]}
+{"kata": "versucht", "pilihan": ["mencoba"]}
+{"kata": "verzeihen", "pilihan": ["saya"]}
+{"kata": "vetter", "pilihan": ["sepupunya"]}
+{"kata": "viele", "pilihan": ["banyak"]}
+{"kata": "vielen", "pilihan": ["banyak"]}
+{"kata": "vielleicht", "pilihan": ["mungkin"]}
+{"kata": "vier", "pilihan": ["empat"]}
+{"kata": "viertel", "pilihan": ["sekarang", "jam", "kurang", "seperempat", "delapan"]}
+{"kata": "vierzig", "pilihan": ["empat"]}
+{"kata": "vogel", "pilihan": ["ini"]}
+{"kata": "vom", "pilihan": ["dari"]}
+{"kata": "vorgestern", "pilihan": ["hari"]}
+{"kata": "vorm", "pilihan": ["sebelum"]}
+{"kata": "väter", "pilihan": ["ayah"]}
+{"kata": "vögel", "pilihan": ["burungnya", "burung", "ini"]}
+{"kata": "wach", "pilihan": ["saya"]}
+{"kata": "wahrscheinlich", "pilihan": ["mungkin"]}
+{"kata": "wald", "pilihan": ["di", "hutan"]}
+{"kata": "wales", "pilihan": ["wales"]}
+{"kata": "wann", "pilihan": ["kapan"]}
+{"kata": "waren", "pilihan": ["di"]}
+{"kata": "warte", "pilihan": ["tunggu"]}
+{"kata": "wartest", "pilihan": ["apakah"]}
+{"kata": "wartet", "pilihan": ["menunggu"]}
+{"kata": "wartete", "pilihan": ["menunggu"]}
+{"kata": "warum", "pilihan": ["kenapa"]}
+{"kata": "was", "pilihan": ["apa"]}
+{"kata": "wasser", "pilihan": ["air"]}
+{"kata": "wassermelonen", "pilihan": ["semangka"]}
+{"kata": "weggehen", "pilihan": ["waktu"]}
+{"kata": "wein", "pilihan": ["anggur"]}
+{"kata": "weint", "pilihan": ["menangis", "dia"]}
+{"kata": "weiterer", "pilihan": ["laut"]}
+{"kata": "weiß", "pilihan": ["tahu"]}
+{"kata": "weiße", "pilihan": ["putih"]}
+{"kata": "weißt", "pilihan": ["kamu"]}
+{"kata": "weißwein", "pilihan": ["dingin"]}
+{"kata": "welche", "pilihan": ["apa"]}
+{"kata": "welchen", "pilihan": ["ia"]}
+{"kata": "welt", "pilihan": ["dunia"]}
+{"kata": "wenig", "pilihan": ["sedikit", "uang"]}
+{"kata": "wer", "pilihan": ["siapa"]}
+{"kata": "werde", "pilihan": ["akan"]}
+{"kata": "werdet", "pilihan": ["tidak"]}
+{"kata": "weswegen", "pilihan": ["mengapa"]}
+{"kata": "wetter", "pilihan": ["cuaca", "kepada"]}
+{"kata": "wichtig", "pilihan": ["penting"]}
+{"kata": "wichtiger", "pilihan": ["penting"]}
+{"kata": "widerlich", "pilihan": ["menjijikkan"]}
+{"kata": "wiederkommt", "pilihan": ["kembali"]}
+{"kata": "will", "pilihan": ["ingin"]}
+{"kata": "willst", "pilihan": ["kamu"]}
+{"kata": "wir", "pilihan": ["kami"]}
+{"kata": "wird", "pilihan": ["akan"]}
+{"kata": "wirklich", "pilihan": ["benar", "benarkah", "sungguh"]}
+{"kata": "wirst", "pilihan": ["akan"]}
+{"kata": "wissenschaftler", "pilihan": ["tidak", "seorang"]}
+{"kata": "wo", "pilihan": ["di", "mana"]}
+{"kata": "woche", "pilihan": ["minggu"]}
+{"kata": "wohin", "pilihan": ["pergi", "ke", "mana", "mau"]}
+{"kata": "wohne", "pilihan": ["tinggal", "di", "aku", "tidak"]}
+{"kata": "wohnen", "pilihan": ["tinggal", "di"]}
+{"kata": "wohnst", "pilihan": ["lama"]}
+{"kata": "wohnt", "pilihan": ["tinggal", "di"]}
+{"kata": "wolf", "pilihan": ["serigala", "tinggal"]}
+{"kata": "wollen", "pilihan": ["ingin", "tidak"]}
+{"kata": "wollte", "pilihan": ["ingin"]}
+{"kata": "wort", "pilihan": ["kata"]}
+{"kata": "wunderbar", "pilihan": ["hebat"]}
+{"kata": "wunsch", "pilihan": ["keinginan"]}
+{"kata": "wut", "pilihan": ["amarah"]}
+{"kata": "wähle", "pilihan": ["silakan"]}
+{"kata": "wählte", "pilihan": ["ia"]}
+{"kata": "wörter", "pilihan": ["kata", "bahasa"]}
+{"kata": "wörterbuch", "pilihan": ["kamus"]}
+{"kata": "yoga", "pilihan": ["hari"]}
+{"kata": "yokohama", "pilihan": ["yokohama"]}
+{"kata": "zahnarzt", "pilihan": ["gigi"]}
+{"kata": "zahnpasta", "pilihan": ["pasta"]}
+{"kata": "zehn", "pilihan": ["sepuluh"]}
+{"kata": "zeichen", "pilihan": ["ini"]}
+{"kata": "zeigen", "pilihan": ["sesuatu"]}
+{"kata": "zeit", "pilihan": ["waktu"]}
+{"kata": "zeitmaschine", "pilihan": ["waktu"]}
+{"kata": "zeitreisender", "pilihan": ["waktu"]}
+{"kata": "zeitung", "pilihan": ["koran"]}
+{"kata": "zieh", "pilihan": ["tarik"]}
+{"kata": "ziehen", "pilihan": ["tarik"]}
+{"kata": "ziemlich", "pilihan": ["sangat", "dengan"]}
+{"kata": "zimmer", "pilihan": ["di"]}
+{"kata": "zoll", "pilihan": ["douane"]}
+{"kata": "zucker", "pilihan": ["gula"]}
+{"kata": "zug", "pilihan": ["kereta"]}
+{"kata": "zugelassen", "pilihan": ["pelamar"]}
+{"kata": "zuhause", "pilihan": ["rumah"]}
+{"kata": "zuneigung", "pilihan": ["kasih"]}
+{"kata": "zur", "pilihan": ["ke"]}
+{"kata": "zurück", "pilihan": ["kembali"]}
+{"kata": "zusammen", "pilihan": ["bersama"]}
+{"kata": "zusammenarbeit", "pilihan": ["laut"]}
+{"kata": "zwanzigsten", "pilihan": ["puluh"]}
+{"kata": "zwei", "pilihan": ["dua"]}
+{"kata": "zweimal", "pilihan": ["dua"]}
+{"kata": "zweite", "pilihan": ["bahasa"]}
+{"kata": "zählen", "pilihan": ["seratus"]}
+{"kata": "ähnlich", "pilihan": ["ayahnya"]}
+{"kata": "älter", "pilihan": ["tua", "lebih"]}
+{"kata": "äpfel", "pilihan": ["apel", "ini"]}
+{"kata": "ärztin", "pilihan": ["dokter", "itu"]}
+{"kata": "äthiopien", "pilihan": ["etiopia"]}
+{"kata": "österreich", "pilihan": ["austria"]}
+{"kata": "übereingekommen", "pilihan": ["laut"]}
+{"kata": "überhaupt", "pilihan": ["sekali"]}
+{"kata": "übermorgen", "pilihan": ["hari"]}
+{"kata": "übersetze", "pilihan": ["terjemahkan"]}
+{"kata": "übersetzer", "pilihan": ["penerjemah"]}
+{"kata": "übersetzung", "pilihan": ["jermannya"]}

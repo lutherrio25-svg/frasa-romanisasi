@@ -497,6 +497,25 @@ def _cari_online(kode, kunci_kata):
 
 
 _FREK_IND = None
+_CACHE_STAT = {}
+def _STAT(kode):
+    """Pilihan kata statistik dari paralel tatoeba (p(r|s) peringkat, ID uji
+    dikecualikan) — preferensi terukur kata yang dipakai penerjemah manusia."""
+    if kode in _CACHE_STAT:
+        return _CACHE_STAT[kode]
+    h = {}
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                     "kamus-terjemahan", "mesin", "pilihan-statistik-%s.jsonl" % kode)
+    try:
+        for ln in io.open(p, encoding="utf-8"):
+            r = json.loads(ln)
+            h[norm(r["kata"])] = r["pilihan"]
+    except Exception:
+        pass
+    _CACHE_STAT[kode] = h
+    return h
+
+
 def _paling_lazim(kand):
     """Di antara kandidat sepadan, pilih yang paling lazim dipakai bahasa Indonesia
     (frekuensi korpus 1jt kalimat) — sinonim pilihan manusia cenderung kata umum."""
@@ -688,7 +707,9 @@ def _akar_imbuhan(kode, k):
             if d.endswith(suf) and len(d) - len(suf) >= 3:
                 dasar.append(d[:-len(suf)])
                 break
-    return [d for d in dict.fromkeys(dasar) if d != k and len(d) >= 2]
+    # akar terpanjang dulu: 'memakan' -> 'makan' (5) menang atas 'akan' (4)
+    return sorted((d for d in dict.fromkeys(dasar) if d != k and len(d) >= 2),
+                  key=lambda d: -len(d))
 
 
 def _reorder(kode, kata):
@@ -803,7 +824,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 i += 1
                 continue            # penanda struktural (は/を/เล่ม/은/이): POS menang
                                     # atas label nama (이=Lee, 은=Eun — homograf marga)
-            jenis = next((label.get(v) for v in varian if label.get(v) in JANGAN_TERJEMAH), None)
+            jenis = label.get(k) if label.get(k) in JANGAN_TERJEMAH else None
             if jenis:
                 gol = g or _gol_urut(pos.get(k))
                 if gol not in ("kata benda", "kata kerja", "kata sifat", "kata keterangan"):
@@ -864,8 +885,48 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     opsi = [daring]
                 else:
                     opsi = [romanisasi_baris(kn or t, kode)]
+            if target == "id":
+                st = None
+                for v in varian:
+                    if v in _STAT(kode):
+                        st = _STAT(kode)[v]
+                        break
+                if st:
+                    # pilihan statistik = jawaban (bukan sekadar urut) — gerbang
+                    # kelayakan: kata Indonesia lazim (frek-ind) agar sampah
+                    # alignment (toiletnya) tak ikut; yang lolos dkk.
+                    global _FREK_IND2
+                    try:
+                        _FREK_IND2
+                    except NameError:
+                        try:
+                            _FREK_IND2 = json.load(io.open(os.path.join(
+                                os.path.dirname(os.path.abspath(__file__)),
+                                "kamus-terjemahan", "mesin", "frek-ind.json"), encoding="utf-8"))
+                        except Exception:
+                            _FREK_IND2 = {}
+                    layak = [c for c in st[:3]
+                             if len(c) >= 2 and _FREK_IND2.get(c.lower(), 0) >= 50]
+                    if layak:
+                        konfirm = [c for c in layak if c in opsi]
+                        if konfirm:            # terkonfirmasi di kandidat -> urutkan
+                            for c in reversed(konfirm):
+                                opsi.remove(c)
+                                opsi.insert(0, c)
+                        elif not opsi:         # kosong -> ganti fallback transliterasi
+                            opsi = layak[:1]
             if target == "id" and len(opsi) > 1:
-                titik.append((len(kata), opsi[:4]))
+                # kunci ganda: arti bank + statistik manusia SEPAKAT -> jangan
+                # ditimpa N-best (kawan/teman). Tanpa statistik / berbeda ->
+                # N-best tetap bebas berkompetisi (sumber kenaikan hi +13 poin).
+                arti_bank = next((bank_k.get(v, ("", ""))[1] for v in varian
+                                 if bank_k.get(v, ("", ""))[1] not in ("", "\u2014")), "")
+                st_set = set()
+                for v in varian:
+                    st_set.update(_STAT(kode).get(v, []))
+                terkunci = bool(arti_bank and arti_bank in st_set)
+                if not terkunci:
+                    titik.append((len(kata), opsi[:4]))
             _pilih_an = opsi[0]
             kata.append((g or "lain", _pilih_an))
             if dup:                           # reduplikasi: keluar dua kali (gadis gadis)

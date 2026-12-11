@@ -27,3 +27,6 @@ hasil/ulasan-*.txt
 kamus-terjemahan/korpus/
 kamus-terjemahan/sumber/omw/
 *.zip
+kamus-terjemahan/sumber/tatoeba/
+kamus-terjemahan/korpus-paralel/
+kamus-terjemahan/sumber/tatoeba-export/
