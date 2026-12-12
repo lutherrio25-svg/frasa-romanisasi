@@ -84,7 +84,7 @@ def t_data_wajib():
     wajib = ["kamus/01-kata/README.md", "kamus/03-arti-dan-bukti/sumber-arti.md",
              "kamus/04-tata-bahasa/label-thai.json", "kamus/02-kalimat/pola-kalimat-dunia.md",
              "kamus/05-perluasan-frekuensi/laporan-cakupan.md",
-             "laboratorium/sumber/swadesh_wiktionary.json", "hasil/bench-kamus/LAPORAN.md"]
+             "laboratorium/sumber/swadesh_wiktionary.json"]
     for w in wajib:
         if not os.path.isfile(os.path.join(AKAR, w)):
             raise AssertionError("hilang: " + w)

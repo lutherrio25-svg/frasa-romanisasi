@@ -16,7 +16,7 @@
 |---|---|---|
 |0| **`00-karakter/`** ← induk kelas karakter | `huruf/` ✅ (60 aksara) · `angka/` ✅ (2.247 titik/119 blok) · `simbol/` ✅ (P*860·S*8760 (UCD 18.0.0)) + `batas-kelas-karakter.md` (peta7 kelas &12 jebakan) |
 |1| `01-kata/` ✅ | **16 bahasa** (semua internasional; lokal 0 — jv/su + 5 lain DIHAPUS operator) — Swadesh mentah + frekuensi wordfreq — TANPA padanan arti |
-|2| `02-kalimat/` ✅ | **893 kalimat · 15 bahasa** (Tatoeba CC BY2.0 + ID) + peta pola S-P-O/S-O-V/V-S-O — TANPA terjemahan |
+|2| `02-kalimat/` ✅ | **843 kalimat · 15 bahasa** (Tatoeba CC BY2.0 + ID) + peta pola S-P-O/S-O-V/V-S-O — TANPA terjemahan |
 
 ### FASE TERJEMAHAN & KEDALAMAN (✅ TERISI — lihat 03/04/05)
 | # | Folder | Isi |

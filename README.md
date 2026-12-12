@@ -88,7 +88,7 @@ Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 |---|---|---|
 | **Genius** — `genius.com/api/search` (tanpa token) + halaman lagu publik | pasangan **lirik asli** + **romanisasi manusia** `(Romanized)` = patokan bench; filter terjemahan/cover/varian ikut berlaku | konten publik (dikutip sebagai rujukan ukur) |
 | **Wiktionary** via [kaikki.org](https://kaikki.org) raw-wiktextract | kandidat padanan Indonesia (hub EN→X, sense-aligned) · gloss EN · **POS** 1,2jt rekaman · daftar **Swadesh** 207 konsep | CC BY-SA 4.0 |
-| **Tatoeba** bulk export | 893 kalimat ber-ID + **kunci jawaban bench terjemahan** (49 pasangan IND) | CC BY 2.0 FR |
+| **Tatoeba** bulk export | 843 kalimat ber-ID + **kunci jawaban bench terjemahan** (834 pasangan IND) | CC BY 2.0 FR |
 | **wordfreq 3.1.1** | frekuensi 8 bahasa → urutan bank `Frek` (Tier 1/2/3) | Apache-2.0 |
 | **TNC** (Thai National Corpus, via PyThaiNLP) | frekuensi Thai (wordfreq tak punya `th`) — 106.122 kata | CC0-1.0 |
 | **UCD 18.0.0** (Unicode) | `kamus/00-karakter/`: 7 kelas karakter, 2.247 titik angka, P\*/S\*, 12 jebakan | Unicode License |
@@ -99,7 +99,7 @@ Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 | **korpus nama PyThaiNLP** | label `nama` bahasa Thai | Apache-2.0 |
 
 Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/01-kata/sumber-kata.md`,
-`kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-arti.md`,
+`kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-(dihapus — arsip git)`,
 `kamus/04-tata-bahasa/sumber-tata-bahasa.md`.
 
 **Sumber daring saat runtime** (keyless): Wiktionary API (padanan + definisi) ·
@@ -116,7 +116,7 @@ CC BY 4.0 GeoNames, dst. pada tabel di atas); atribusi wajib saat redistribusi.
 |---|---|
 | `romanisasi.py` | **kamus utama** — mesin romanisasi lokal (dipanggil `song-id/lirik.py`) |
 | `terjemahan.py` | **mesin terjemahan** tanpa LLM — rute bank kata (label/frasa/POS/kaskade) |
-| `alat/uji_terjemahan.py` | bench terjemahan vs 49 pasangan Tatoeba ber-ID |
+| `alat/uji_terjemahan.py` | bench terjemahan vs 834 pasangan Tatoeba ber-ID |
 | `common.py` | harness ukur: cari entri Genius → ambil lirik → metrik recall/precision (lewat `_bersih_akhir` supaya paritas alur produksi) |
 | `bench_tool.py` | benchmark backend per-aksara baru vs pipeline sekarang (ko/ru/th/ar/hi) |
 | `run_all.py` | jalankan bench semua/sebagian bahasa → `hasil/` |

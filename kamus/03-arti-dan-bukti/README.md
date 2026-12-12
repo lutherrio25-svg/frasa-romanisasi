@@ -26,7 +26,7 @@ penutur menang atas isi saat verifikasi.
 | [`english-uk.md`](english-uk.md) | **English (UK)** (catatan, 20 padanan khas) | 20 | 20 |
 
 | [`padanan-kalimat-tatoeba.md`](padanan-kalimat-tatoeba.md) | **Padanan kalimat ber-ID** (Tatoeba, CC BY 2.0 FR) — 363 baris berpasangan (ind 49 · eng 314; rekap '411' menghitung ketersediaan IND+ENG terpisah), jarak 1–3 | — | — |
-| [`sumber-arti.md`](sumber-arti.md) | **Fondasi**: sumber padanan + koreksi KBBI + batas jujur | — | — |
+| [`sumber-(dihapus — arsip git)`](sumber-(dihapus — arsip git)) | **Fondasi**: sumber padanan + koreksi KBBI + batas jujur | — | — |
 
 ## 4. Alignmen Tatoeba (2026-12-10)
 - **339 padanan/gloss sah** (jarak 1, bukti ber-ID) + **1.919 kandidat jarak 2–3** ditandai **perlu verifikasi penutur** (kualitas campur — bukan padanan resmi)

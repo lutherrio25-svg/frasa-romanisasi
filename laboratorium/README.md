@@ -62,4 +62,4 @@ kunci bahasa (`--bahasa ms`) dipetakan otomatis ke file bank (`malay-*.md`).
 | Tatoeba bulk export | kunci jawaban kalimat | CC BY 2.0 FR |
 | wordfreq 3.1.1 + TNC (PyThaiNLP) | frekuensi bank | Apache-2.0 / CC0-1.0 |
 
-Semua angka kualitas terkini: `../hasil/bench-kamus/LAPORAN.md`.
+Semua angka kualitas terkini: `../hasil/bench-kamus/(dihapus — arsip git)`.
