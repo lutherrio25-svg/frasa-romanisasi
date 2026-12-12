@@ -44,3 +44,24 @@
 | uroman | 0.003 | 0.410 |
 | kini | 0.288 | 0.284 |
 
+
+
+## Gerbang resmi: rujukan GENIUS (bench_tool, fetch langsung 2026-12-12)
+
+Survei topic 'romanization' + 'transliteration' (976+186 repo) — semua kandidat
+diuji ulang terhadap rujukan Genius (angka resmi tiap bahasa berasal dari sini):
+
+| Bahasa | n | pipeline | kandidat | delta | vonis |
+|---|---|---|---|---|---|
+| zh | 1 | 0,628 | uroman 0,000 | -0,628 | pipeline MENANG — tidak diganti |
+| th | 7 | 0,558 | uroman 0,118 | -0,439 | pipeline MENANG — tidak diganti |
+| my | 2 | 0,161 | uroman 0,040 · aksh-iso 0,044 | -0,12 | pipeline MENANG — tidak diganti |
+| ru | 21* | 0,479* | iuliia-bgn 0,564* | +0,085 | iuliia MENANG — SUDAH DIPASANG |
+
+\*) ru diukur di korpus domain (21 lagu ber-romanisasi manusia luar Genius).
+
+PELAJARAN: angka my 0,720 lama = campuran ref lokal-otomatis (4/6 lagu);
+terhadap 2 ref MANUSIA asli = 0,161 — bacakan angka my apa adanya. F1-karakter
+di korpus domain menggoda (uroman zh 0,41) tapi rujukan domain penuh gaya
+berbeda + sampah; GATE-nya tetap Genius. Slugifier/IME/riset nama di topic =
+tidak relevan utk mutu romanisasi lirik. unihandecode GPL — gugur.
