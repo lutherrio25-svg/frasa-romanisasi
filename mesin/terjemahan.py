@@ -120,6 +120,13 @@ KATA_BAKU = {
            "노래": "lagu", "목소리": "suara", "말": "kata", "밤": "malam",
            "꿈": "mimpi"},
 }
+ISTILAH_EN = {"superhero": "pahlawan super", "girlfriend": "pacar", "boyfriend": "pacar",
+              "breakfast": "sarapan", "room": "kamar", "house": "rumah",
+              "school": "sekolah", "water": "air", "friend": "teman"}
+MILIK_EN = {"my": "saya", "your": "kamu", "his": "dia", "her": "dia",
+            "our": "kita", "their": "mereka"}
+VERBA_TUTUP_EN = {"want": "mau", "like": "suka", "need": "perlu", "be": "jadi",
+                  "can": "bisa", "will": "akan", "would": "akan", "makan": "makan"}
 PRONOMINA = {                            # fakta linguistik: penstabil POS konteks
     "th": {"ผม", "ฉัน", "เธอ", "เขา", "เรา", "คุณ", "กู", "หนู", "ดิฉัน", "พี่", "น้อง"},
     "ja": {"私", "わたし", "僕", "俺", "あなた", "君", "彼", "彼女", "我々", "みんな"},
@@ -132,7 +139,9 @@ PRONOMINA = {                            # fakta linguistik: penstabil POS konte
 FRASA = {
     # sumber=id -> istilah tetap utk target en (hukum pola target; tabel per-pair
     # penuh menyusul bersama matriks 14x14)
-    "id": {("luar", "angkasa"): "outer space", ("luar", "negeri"): "abroad",
+    "en": {},
+    "id": {("ingin",): "want", ("mau",): "want",          # ingin == mau
+           ("luar", "angkasa"): "outer space", ("luar", "negeri"): "abroad",
            ("air", "mata"): "tears", ("tangan", "kanan"): "right hand"},
     "th": {("อยู่", "ที่ไหน"): "di mana", ("ไม่", "รู้"): "tidak tahu",
            ("ไม่", "ได้"): "tidak", ("ไม่", "มี"): "tidak ada",
@@ -878,6 +887,39 @@ def _reorder(kode, kata, target="id"):
     return kata
 
 
+def _normalisasi_en(toks):
+    """Input bahasa Inggris: bentuk kolokial -> baku + buang kelas tutup yang
+    TIDAK ada padanannya di Indonesia [artikel a/an/the · kopula am/is/are —
+    Indonesia zero-kopula] · 'to' infinitif setelah modal dibuang."""
+    GABUNG = {"wanna": ["want", "to"], "gonna": ["going", "to"], "gotta": ["got", "to"],
+              "lemme": ["let", "me"], "gimme": ["give", "me"], "kinda": ["kind", "of"]}
+    BUANG = {"a", "an", "the", "am", "is", "are", "was", "were"}
+    MODAL = {"want", "going", "need", "like", "try", "got", "let", "can", "will"}
+    MILIK = {"my", "your", "his", "her", "our", "their"}   # posesif: 'my X' -> 'X my'
+    out = []
+    for w in toks:                             # lapis 1: ekspansi kolokial
+        out.extend(GABUNG.get(w.lower(), [w]))
+    saring = []                                # lapis 2: buang kelas tutup tak berpadan
+    for w in out:
+        lw = w.lower()
+        if lw in BUANG:
+            continue
+        if lw == "to" and saring and saring[-1].lower() in MODAL:
+            continue
+        saring.append(w)
+    out = []
+    i = 0
+    while i < len(saring):                     # lapis 3: posesif pasca-nomina
+        if saring[i].lower() in MILIK and i + 1 < len(saring):
+            out.append(saring[i + 1])
+            out.append(saring[i])
+            i += 2
+        else:
+            out.append(saring[i])
+            i += 1
+    return out
+
+
 def _poles_en(kalimat: str) -> str:
     """Pola OUTPUT bahasa Inggris (bagian hukum pola target): 'i' -> 'I',
     kapitalisasi awal kalimat, infinitif 'to' setelah want/need/like + verba."""
@@ -963,6 +1005,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             toks, gols, lemmas = ru
         else:
             toks = tokenisasi(kode, baris)
+            if kode == "en":
+                toks = _normalisasi_en(toks)
             gols = _tag(kode, toks) if toks else []
             lemmas = [None] * len(toks)
         kata = []
@@ -972,11 +1016,12 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         i = 0
         while i < len(toks):
             cocok = None
-            for L in range(min(maks, len(toks) - i), 0, -1):
-                kk = tuple(_kunci(kode, x) for x in toks[i:i + L])
-                if kk in frasa:
-                    cocok = (L, frasa[kk])
-                    break
+            if (kode == "id" and target == "en") or (kode == "en" and target == "id") or kode not in ("id", "en"):
+                for L in range(min(maks, len(toks) - i), 0, -1):
+                    kk = tuple(_kunci(kode, x) for x in toks[i:i + L])
+                    if kk in frasa:
+                        cocok = (L, frasa[kk])
+                        break
             if not cocok:
                 bel = _FRASA_BELAJAR(kode)
                 if bel:
@@ -1027,6 +1072,20 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 # sah (이/은) -> lanjut lookup seperti biasa
                 if not any(bank.get(v, ("", ""))[1] not in ("", "\u2014") for v in varian):
                     kata.append(("lain", romanisasi_baris(t, kode)))
+                    i += 1
+                    continue
+            if kode == "en":
+                lw = k.lower()
+                if lw in VERBA_TUTUP_EN:
+                    kata.append(("kata kerja", VERBA_TUTUP_EN[lw]))
+                    i += 1
+                    continue
+                if lw in ISTILAH_EN:
+                    kata.append(("kata benda", ISTILAH_EN[lw]))
+                    i += 1
+                    continue
+                if lw in MILIK_EN:
+                    kata.append(("kata ganti", MILIK_EN[lw]))
                     i += 1
                     continue
             pro = next((PRONOMINA_ID[kode][v] for v in varian
