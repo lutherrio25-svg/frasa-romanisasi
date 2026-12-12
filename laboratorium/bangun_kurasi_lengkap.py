@@ -320,7 +320,7 @@ jejak.append("- **04/frasa-umum.json**: +%d pasang frasa" % sum(len(v) for v in 
 
 # 05: kandidat perluasan 4 bahasa SEA
 for kode, kata in KANDIDAT_TXT.items():
-    p = os.path.join(K5, "kandidat-%s.txt" % kode)
+    p = os.path.join(K5, "kandidat-perluasan.md")   # file gabungan; bagian per bahasa
     dengan = []
     if os.path.isfile(p):
         dengan = [l.strip() for l in io.open(p, encoding="utf-8") if l.strip()]

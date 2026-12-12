@@ -29,7 +29,7 @@ def t_kompilasi():
     for folder in ("mesin", "runner", "alat", "laboratorium"):
         py += [os.path.join(AKAR, folder, f)
                for f in os.listdir(os.path.join(AKAR, folder)) if f.endswith(".py")]
-    py.append(os.path.join(KAMUS, "05-perluasan-frekuensi", "penilai_cakupan.py"))
+    py.append(os.path.join(AKAR, "laboratorium", "penilai_cakupan.py"))
     for p in py:
         subprocess.run([sys.executable, "-m", "py_compile", p], check=True, capture_output=True)
 
@@ -86,7 +86,7 @@ def t_data_wajib():
              "kamus/04-tata-bahasa/label-thai.json", "kamus/02-kalimat/pola-kalimat-dunia.md", "kamus/03-arti-dan-bukti/tetum.md",
              "kamus/03-arti-dan-bukti/khmer.md", "kamus/03-arti-dan-bukti/burmese.md",
              "kamus/03-arti-dan-bukti/lao.md",
-             "kamus/05-perluasan-frekuensi/laporan-cakupan.md",
+             "kamus/05-perluasan-frekuensi/kandidat-perluasan.md",
              "laboratorium/sumber/swadesh_wiktionary.json"]
     for w in wajib:
         if not os.path.isfile(os.path.join(AKAR, w)):

@@ -1,25 +1,14 @@
-# Lapisan 5 — Perluasan Frekuensi
+# 05 — Perluasan Frekuensi
 
-**Pertanyaan: kata ke berapa yang ditambahkan berikutnya?** — STATUS: ✅ ALAT JALAN (2026-12-11).
+**Peran**: antrian kerja & data pendukung perluasan bank `../01-kata/`.
 
-## Isi
-- `penilai_cakupan.py` — penilai cakupan bank `01-kata` terhadap teks nyata
-  (lirik Genius cache bench + kalimat `02-kalimat`), sekalian menghasilkan
-  **kandidat ekspansi** per bahasa. Tokenisasi per bahasa (pythainlp·fugashi·jieba·
-  generik M*), filter skrip (ad-lib Latin di lirik ko/ja/ar dibuang), harakat Arab
-  disamakan. Jalankan: `python penilai_cakupan.py [kode_bahasa]`
-- `laporan-cakupan.md` — tabel cakupan 12 bahasa (token · cakup · T1/T2/T3 · hilang)
-- `kandidat-<kode>.txt` — **kandidat perluasan**: kata paling sering di sampel yang
-  belum ada di bank (maks 50/bahasa = **1 batch kecil**)
+| Isi | Keterangan |
+|---|---|
+| `inventaris-<bahasa>.txt` (14) | **kata + Frek** utk 14 bahasa — sumber tier T1/T2/T3 & data Frek bank |
+| `kandidat-perluasan.md` | antrian kandidat per bahasa [sumber: penilai + kurasi asisten] — menunggu validasi/konfirmasi sebelum naik ke bank |
 
-## Temuan cakupan (2026-12-11)
-- **T1 (≤10.000 kata teratas) menutup 47–96% seluruh token lirik** — premis lapisan ini
-  benar: ekspansi mengikuti frekuensi > mengejar jumlah.
-- Cakupan total (audit lama, bahasa keluar lingkup dibuang): ru/en 97% · ms 96% ·
-  th 92% · vi 92% · tl 91% · ja 89% · zh 79% · ko 77% · km/lo/my/tet: inventaris
-  baru, cakupan menyusul setelah verifikasi.
-- Sisa kehilangan = ekor panjang + imbuhan (ko/zh terendah).
+**Alat**: `../../laboratorium/penilai_cakupan.py` [pabrik] — menghitung cakupan
+lirik per bahasa dari inventaris + menulis ulang bagiannya di
+`kandidat-perluasan.md`; laporan cakupan -> `../../hasil/bench-kamus/laporan-cakupan.md`.
 
-## Aturan
-- Ekspansi per batch kecil + verifikasi (jangan tambah 500 kata sekaligus tanpa uji).
-- Jalankan ulang `penilai_cakupan.py` setiap batch → angka cakupan jadi tolok ukur naik/turun.
+Tier: **T1** Frek ≤ 10.000 [inti lirik] · T2 ≤ 100.000 · T3 sisanya.

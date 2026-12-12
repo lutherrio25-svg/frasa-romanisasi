@@ -7,7 +7,7 @@ Sumber teks sampel:
   2. kamus/02-kalimat/<lang>.md (kalimat Tatoeba/susunan)
 Sumber Frek: kamus/05-perluasan-frekuensi/inventaris-<lang>.txt (kata + Frek penuh;
 bank 01-kata kini hanya baris berarti; tier T1 <= 10.000 / T2 <= 100.000 / T3).
-Keluaran: laporan-cakupan.md + kandidat-<kode>.txt (maks 50/bahasa = 1 batch kecil).
+Keluaran: hasil/bench-kamus/laporan-cakupan.md + 05/kandidat-perluasan.md [gabungan].
 
 Pakai: python penilai_cakupan.py            (semua bahasa)
        python penilai_cakupan.py th         (satu bahasa)
@@ -18,6 +18,23 @@ from collections import Counter
 KAMUS = "C:/Users/STAR Corps/Documents/frasa/kamus"
 CACHE = "C:/Users/STAR Corps/Documents/frasa/hasil/cache"
 DST = os.path.join(KAMUS, "05-perluasan-frekuensi")
+HASIL = "C:/Users/STAR Corps/Documents/frasa/hasil/bench-kamus"
+
+
+def _tulis_bagian(kode, kand):
+    """Perbarui SATU bagian bahasa di file gabungan kandidat-perluasan.md."""
+    path = os.path.join(DST, "kandidat-perluasan.md")
+    try:
+        t = io.open(path, encoding="utf-8").read()
+    except FileNotFoundError:
+        t = "# Kandidat perluasan\n"
+    bagian = "## " + kode + "\n\n" + "\n".join("- %s [%d]" % (w, n) for w, n in kand) + "\n\n"
+    pola = re.compile(r"(?ms)^## " + re.escape(kode) + r"\n.*?(?=^## |\Z)")
+    if pola.search(t):
+        t = pola.sub(bagian, t)
+    else:
+        t = t.rstrip("\n") + "\n\n" + bagian
+    io.open(path, "w", encoding="utf-8", newline="\n").write(t)
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
@@ -141,11 +158,7 @@ def main(pilih=None):
         pct = n_cakup * 100.0 / max(total, 1)
         hasil.append((kode, total, len(hit), pct, t1 * 100.0 / max(total, 1),
                       t2 * 100.0 / max(total, 1), t3 * 100.0 / max(total, 1), len(hilang)))
-        with io.open(os.path.join(DST, "kandidat-%s.txt" % kode), "w", encoding="utf-8", newline="\n") as f:
-            f.write("# kandidat perluasan %s (top 50 dari lirik/kalimat sampel) — 1 batch kecil\n" % kode)
-            f.write("# kata = jumlah kemunculan di sampel\n")
-            for w, n in kand:
-                f.write("%s\t%d\n" % (w, n))
+        _tulis_bagian(kode, kand)
         print("%-4s token %6d unik %5d · cakup %5.1f%% (T1 %.1f · T2 %.1f · T3 %.1f) · hilang unik %d"
               % (kode, total, len(hit), pct, t1 * 100.0 / max(total, 1), t2 * 100.0 / max(total, 1),
                  t3 * 100.0 / max(total, 1), len(hilang)), flush=True)
@@ -157,10 +170,11 @@ def main(pilih=None):
     for r in hasil:
         baris.append("| %s | %d | %d | %.1f%% | %.1f%% | %.1f%% | %.1f%% | %d |"
                      % (r[0], r[1], r[2], r[3], r[4], r[5], r[6], r[7]))
-    baris += ["", "Kandidat perluasan per bahasa: `kandidat-<kode>.txt` (maks 50 = 1 batch kecil;",
-              "aturan: tambah batch kecil + uji, jangan 500 sekaligus)."]
-    io.open(os.path.join(DST, "laporan-cakupan.md"), "w", encoding="utf-8", newline="\n").write("\n".join(baris) + "\n")
-    print("-> laporan-cakupan.md + kandidat-<kode>.txt")
+    baris += ["", "Kandidat perluasan per bahasa: `kamus/05/kandidat-perluasan.md` [file",
+              "gabungan; per bahasa, maks 50 = 1 batch kecil; aturan: tambah batch kecil",
+              "+ uji, jangan 500 sekaligus)."]
+    io.open(os.path.join(HASIL, "laporan-cakupan.md"), "w", encoding="utf-8", newline="\n").write("\n".join(baris) + "\n")
+    print("-> hasil/bench-kamus/laporan-cakupan.md + 05/kandidat-perluasan.md")
 
 if __name__ == "__main__":
     main(sys.argv[1] if len(sys.argv) > 1 else None)
