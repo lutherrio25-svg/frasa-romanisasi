@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""PANEN KANDIDAT LUAS th/jp/ko dari kaikki PENUH [lanjutan stream 'join v2
+"""PANEN KANDIDAT LUAS 7 BAHASA [th/jp/ko + zh/ru/ms/vi] dari kaikki [lanjutan stream 'join v2
 sejajar-sensi']: tiap kata di luar bank -> kandidat padanan Indonesia dari
 terjemahan EN + kata glosa via peta EN->ID, dengan glosa sbg bukti. Status
 PERLU VERIFIKASI [memang jalur luas — bukan bank]. DIBAGI maks 50.000 baris
@@ -41,7 +41,9 @@ def nomor_berikut(folder, pola):
     return n
 
 
-for nama, f_kaikki in (("thai", "Thai"), ("japanese", "Japanese"), ("korean", "Korean")):
+for nama, f_kaikki in (("thai", "Thai"), ("japanese", "Japanese"), ("korean", "Korean"),
+                       ("chinese", "Chinese"), ("russian", "Russian"),
+                       ("malay", "Malay"), ("vietnamese", "Vietnamese")):
     p = os.path.join(KJ, f_kaikki + ".jsonl")
     if not os.path.isfile(p):
         print("%s: sumber belum ada" % nama, flush=True)
