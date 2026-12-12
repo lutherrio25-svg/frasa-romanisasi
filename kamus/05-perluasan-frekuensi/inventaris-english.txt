@@ -2194,7 +2194,7 @@ actinomycin	240764
 actinomycosis	287138
 actio	101917
 action	536
-Action Man	999999
+action man	999999
 action's	80837
 actionable	27781
 actionaid	120164
@@ -31091,7 +31091,7 @@ boavista	174496
 boaz	49480
 bob	2262
 bob's	21017
-Bob's your uncle	999999
+bob's your uncle	999999
 boba	32321
 boba's	269961
 bobadilla	140297
@@ -47590,7 +47590,7 @@ chested	35980
 chester	9194
 chester's	66519
 chesterfield	24154
-Chesterfield sofa	999999
+chesterfield sofa	999999
 chesterfield's	212834
 chesterfields	197680
 chesterford	260170
@@ -97707,7 +97707,7 @@ fremont's	190775
 fren	51358
 frena	284554
 french	814
-French letter	999999
+french letter	999999
 french's	74866
 frenchay	160810
 frenched	241643
@@ -197672,7 +197672,7 @@ pakhtun	222390
 pakhtunkhwa	57710
 pakhtuns	242653
 paki	51552
-Paki shop	999999
+paki shop	999999
 paki's	289589
 pakington	171419
 pakis	92540
@@ -221693,7 +221693,7 @@ recyclers	84424
 recycles	58389
 recycling	9989
 red	461
-Red top	999999
+red top	999999
 red's	43266
 reda	74351
 redact	88450
@@ -223394,7 +223394,7 @@ releas	255528
 releasable	106552
 releasably	182576
 release	820
-Release on Licence	999999
+release on licence	999999
 release's	194192
 released	913
 releasedate	242905

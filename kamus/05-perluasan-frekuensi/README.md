@@ -4,7 +4,7 @@
 
 | Isi | Keterangan |
 |---|---|
-| `inventaris-<bahasa>.txt` (14) | **kata + Frek** untuk 14 bahasa (±1,5 juta baris) — sumber tier T1/T2/T3 & data Frek bank |
+| `inventaris-<bahasa>.txt` (14) | **kata + Frek** untuk 14 bahasa (**2.150.554 baris**, disegar dari kaikki penuh 2026-12-13) — sumber tier T1/T2/T3, data Frek bank, & kamus segmentasi km/lo/my |
 | `kandidat-perluasan.md` | antrian kandidat per bahasa [penilai + kurasi asisten] — menunggu validasi/konfirmasi sebelum naik ke bank |
 
 **Alat**: `../../laboratorium/penilai_cakupan.py` — menghitung cakupan lirik

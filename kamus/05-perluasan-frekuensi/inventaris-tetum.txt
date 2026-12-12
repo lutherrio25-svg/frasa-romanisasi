@@ -1,4 +1,5 @@
 a'at	186
+aat	999999
 abut	57
 ahi	167
 ahu	168
@@ -13,20 +14,25 @@ aman	43
 ami	4
 animál	44
 anin	163
-Appendix:Tetum Swadesh list	115
+appendix:tetum swadesh list	115
 asu	47
 aten	91
 atu	110
+au	999999
 badak	33
+bai	999999
 bainhira	14
 balu	19
 barak	18
 be'e	150
+bee	999999
 besik	197
 bo'ok	146
 bokon	194
 bokur	66
 boot	27
+boot sira	999999
+busa	999999
 dada	134
 dada iis	99
 dai	159
@@ -38,6 +44,7 @@ do'ok	198
 dodok	187
 du'ut	60
 dudu	135
+dun	999999
 ema	38
 fase	132
 fatuk	156
@@ -62,10 +69,13 @@ hamo'os	133
 hamri'ik	125
 han	93
 hanoin	104
+hare	999999
 hare'e	101
 hatene	103
+hemi	999999
 hemu	92
 ho	203
+ho?	999999
 hotu	17
 huu	98
 ibun	76
@@ -123,9 +133,11 @@ malirin	181
 mamuk	192
 manas	180
 mane	37
+manu	999999
 manu-rade	46
 manu-tolun	67
 maran	195
+mas	999999
 masin	155
 matan	74
 mate	109
@@ -138,6 +150,7 @@ mos	193
 mota	152
 muta	97
 mutin	175
+nada	999999
 nakonu	182
 namlele	143
 nanal	78
@@ -148,7 +161,9 @@ nehan	77
 neve	164
 nia	3
 no	204
+oan	999999
 oinsá	15
+onde	999999
 patpat	53
 ra'an	64
 rai-henek	157
@@ -157,6 +172,7 @@ rona	102
 ru'in	65
 rua	23
 saida	12
+saidá	999999
 samea	49
 se	205
 seluk	21
@@ -177,6 +193,7 @@ tanba	206
 tasak	191
 tasi	154
 tata	94
+tempu	999999
 tilun	73
 tinan	179
 toba	123
