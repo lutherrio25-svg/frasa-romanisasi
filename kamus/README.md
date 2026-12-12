@@ -1,7 +1,7 @@
 # Kamus — 7 lapisan data (00–06) untuk mesin romanisasi & terjemahan
 
-> **Status 2026-12-11: SEMUA lapisan terisi.** Bank 3.085.881 kata 15 bahasa
-> (Romanisasi 1.773.247 · Arti 25.850 sah + 800rb kandidat terkelola),
+> **Status 2026-12-11: SEMUA lapisan terisi.** Bank 110.613 kata 12 bahasa
+> (Romanisasi 68.852 · Arti 20.654 sah + 800rb kandidat terkelola),
 > mesin terjemahan tanpa LLM sudah berjalan (`../terjemahan.py`, bench
 > 0,471/0,416 vs terjemahan manusia), pipeline mutu `../laboratorium/perbarui_bank.py`
 > menjaga ambang >80% tiap batch.
@@ -16,7 +16,7 @@
 |---|---|---|
 |0| **`00-karakter/`** ← induk kelas karakter | `huruf/` ✅ (60 aksara) · `angka/` ✅ (2.247 titik/119 blok) · `simbol/` ✅ (P*860·S*8760 (UCD 18.0.0)) + `batas-kelas-karakter.md` (peta7 kelas &12 jebakan) |
 |1| `01-kata/` ✅ | **16 bahasa** (semua internasional; lokal 0 — jv/su + 5 lain DIHAPUS operator) — Swadesh mentah + frekuensi wordfreq — TANPA padanan arti |
-|2| `02-kalimat/` ✅ | **843 kalimat · 15 bahasa** (Tatoeba CC BY2.0 + ID) + peta pola S-P-O/S-O-V/V-S-O — TANPA terjemahan |
+|2| `02-kalimat/` ✅ | **495 kalimat · 12 bahasa** (Tatoeba CC BY2.0 + ID) + peta pola S-P-O/S-O-V/V-S-O — TANPA terjemahan |
 
 ### FASE TERJEMAHAN & KEDALAMAN (✅ TERISI — lihat 03/04/05)
 | # | Folder | Isi |

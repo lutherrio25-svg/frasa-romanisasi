@@ -11,8 +11,8 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 | File | Isi |
 |---|---|
 | [`sumber-kalimat.md`](sumber-kalimat.md) | **Fondasi**: API Tatoeba (kode/urutan/filter — jujur), status sumber lain, larangan lirik penuh |
-| [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) | **Struktur**: peta urutan kata (S-P-O/S-O-V/V-S-O) 15 bahasa + partikel struktural |
-| [`kalimat-dari-kosakata.md`](kalimat-dari-kosakata.md) | **Disusun (orisinal)**: 150 kalimat sederhana · 15 bahasa — kata isi 100% dari [`../01-kata/`](../01-kata/) (referensi utama), rujukan № konsep terverifikasi |
+| [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) | **Struktur**: peta urutan kata dunia (referensi lintas bahasa) + partikel struktural |
+| [`kalimat-dari-kosakata.md`](kalimat-dari-kosakata.md) | **Disusun (orisinal)**: 150 kalimat sederhana · bahasa lingkup — kata isi 100% dari [`../01-kata/`](../01-kata/) (referensi utama), rujukan № konsep terverifikasi |
 | [`indonesian.md`](indonesian.md) | **Indonesian** (id): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`malay.md`](malay.md) | **Malay** (ms): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`tagalog.md`](tagalog.md) | **Tagalog** (tl): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
@@ -35,7 +35,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 4. **Lirik: JANGAN menyalin penuh** — cukup pola/frasa pendek (lihat
    `sumber-kalimat.md` §2).
 
-> **Kolom Romanisasi (mesin)** ditambahkan ke seluruh 843 kalimat (2026-12-10) — output
+> **Kolom Romanisasi (mesin)** ditambahkan ke seluruh kalimat (2026-12-10) — output
 > `../xx.py` per baris = data uji baca lirik untuk mesin romanisasi lokal.
 
 ## Cakupan kosakata vs `01-kata` (audit silang 2026-12-10)
@@ -46,7 +46,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 - Rujukan `kalimat-dari-kosakata.md`: **362/362 valid** vs fondasi `01-kata`
 
 ## Rekap (terverifikasi programatik2026-12-10)
-- **843 kalimat total** · **12 bahasa** (ar dihapus 2026-12-11) — Tatoeba **743** (jv/su dihapus atas
+- **495 kalimat sumber (10 file bahasa) + 150 kalimat disusun** · 4 bahasa SEA menunggu data — Tatoeba (jv/su dihapus atas
   permintaan operator) + **150 disusun** dari kosakata `01-kata` (10/bahasa)
 - Tidak ada: **bug · mak · mui · bew · osi** (tak ada di Tatoeba — bukan lupa)
 - Sumber: **Tatoeba** (`sort=created` — urutan default membawa sampah pendek)

@@ -7,8 +7,8 @@ tanpa LLM. Semakin banyak korpus → semakin pintar mesin (jalur: tambah file
 korpus → jalankan `bangun_lm.py` → mesin langsung memakai hasilnya).
 
 ## Isi
-- `ngram-id.json` — model unigram+bigram (29.880 kalimat → 11.323 unigram ·
-  59.705 bigram; disimpan bigram berfrekuensi ≥2)
+- `ngram-id.json` — model unigram+bigram (korpus 1jt kalimat → **60.000 unigram ·
+  162.383 bigram**; disimpan bigram berfrekuensi ≥2)
 - Sumber korpus: **Tatoeba** kalimat Indonesia (CC BY 2.0 FR) + sisi IND
   pasangan ber-ID `03` — korpus mentah di `../laboratorium/korpus/`
 

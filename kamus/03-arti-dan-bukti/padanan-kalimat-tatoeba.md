@@ -7,27 +7,23 @@ Setiap baris membawa **ID Tatoeba** kedua sisi = jejak bukti (`tatoeba.org/sente
 Penanda **jarak**: 1 = terjemahan langsung · 2–3 = tak-langsung (kekuatan bukti lebih lemah).
 Kolom arti kalimat diizinkan di lapisan ini (aturan 03) — 02-kalimat tetap MENTAH.
 
-## Rekap (terverifikasi programatik)
+## Rekap (dibangun ulang dari isi aktual, 2026-12-12)
 
 | Bahasa | Kalimat | punya padanan IND | punya padanan ENG |
 |---|---|---|---|
-| `thai` | 50 | 24 | 41 |
-| `japanese` | 49 | 1 | 15 |
-| `chinese` | 50 | 2 | 29 |
-| `korean` | 46 | 5 | 33 |
-| `arabic` | 50 | 1 | 27 |
-| `hindi` | 49 | 4 | 48 |
-| `turkish` | 49 | 0 | 21 |
-| `russian` | 50 | 0 | 0 |
-| `vietnamese` | 50 | 1 | 50 |
-| `tagalog` | 50 | 2 | 48 |
-| `malay` | 50 | 9 | 50 |
-| `french` | 50 | 0 | 0 |
-| `german` | 50 | 0 | 0 |
-| `english` | 50 | 0 | 0 |
-| `indonesian` | 50 | 0 | 0 |
+| `chinese` | 129 | 102 | 0 |
+| `english` | 100 | 100 | 0 |
+| `japanese` | 116 | 101 | 0 |
+| `korean` | 133 | 105 | 0 |
+| `malay` | 150 | 109 | 0 |
+| `russian` | 100 | 100 | 0 |
+| `tagalog` | 148 | 102 | 0 |
+| `thai` | 131 | 114 | 0 |
+| `vietnamese` | 150 | 101 | 0 |
+| **TOTAL** | **1157** | **934** | **0** |
 
-**Total: 743 kalimat · 49 berpasangan Indonesia · 362 berpasangan Inggris**
+> Bahasa di luar lingkup (ar/hi/tr/fr/de) sudah dihapus dari file ini
+> (arsip di git) — rekap lama yang mencantumkannya = basi.
 
 ## 1. Thai
 

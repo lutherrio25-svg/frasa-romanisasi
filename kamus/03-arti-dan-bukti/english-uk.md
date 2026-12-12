@@ -1,7 +1,7 @@
 # English (UK) — Catatan padanan (lapisan 03)
 
 Glosarium istilah khas Inggris-Britania **berbagi padanan dengan [`english.md`](english.md)**
-— daftar lengkap istilah ada di [`../01-kata/english-uk.md`](../01-kata/english-uk.md)
+— daftar lengkap istilah ada di [`../01-kata/english-1.md`](../01-kata/english-1.md)
 (168 baris: 103 entri + pasangan istilah/ejaan vs AS).
 
 Padanan Indonesia untuk istilah khas-nya:

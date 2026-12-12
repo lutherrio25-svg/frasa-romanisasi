@@ -12,7 +12,7 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 | Sumber | Lisensi | Tautan |
 |---|---|---|
 | Wiktionary — daftar Swadesh Mandarin | CC BY-SA 4.0 | https://en.wiktionary.org/wiki/Module:Swadesh/data/cmn |
-| № konsep Swadesh (padanan Indonesia) | CC BY-SA 4.0 | [`../01-kata/chinese.md`](../01-kata/chinese.md) ↔ [`../01-kata/indonesian.md`](../01-kata/indonesian.md) |
+| № konsep Swadesh (padanan Indonesia) | CC BY-SA 4.0 | [`../01-kata/chinese-1.md`](../01-kata/chinese-1.md) ↔ [`../01-kata/indonesian-1.md`](../01-kata/indonesian-1.md) |
 
 ## 1. Kata Swadesh — 207 padanan (207 punya arti ✓)
 

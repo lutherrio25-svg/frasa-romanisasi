@@ -7,18 +7,18 @@ label POS = penata urutan kata · tabel partikel = pembuang penanda · ragam = r
 Selain itu: **klasifikasi jenis kata** (kata/nama/merek) = tugas lapisan ini.
 
 ## Isi
-- **`mesin/pos-<lang>-N.jsonl` (33 file)** — **850.124 rekaman POS** (yang tercakup dari 3.085.881 token bank)
+- **`mesin/pos-<lang>-N.jsonl` (24 file)** — **850.113 rekaman POS** (tercakup dari bank pra-ramping; POS km/lo/my/tet belum ada)
   (2026-12-11): Wiktionary (kaikki) + fallback tagger offline (unidic·jieba·PyThaiNLP).
   Format: `{"kata", "pos": [mentah], "golongan": [kata benda/kerja/sifat/dst], "sumber"}`.
-  Coverage: **ja/zh/th 100%** · en 62% (187.297) · hi 51% · ~~ar 10%~~ (ar dihapus dari lingkup) · ko 46% · vi 43% · fr 40% · id 39% · ru 33% ·
+  Coverage: **ja/zh/th 100%** · en 62% · ko 46% · vi 43% · id 39% · ru 33% · (hi/fr/ar keluar lingkup 2026-12-12) ·
   tl 29% · de/tr 24% · ms 20% · ar 10% (tanpa tagger offline untuk bahasa ini).
   Jenis (nama/toponim/merek) terpisah di `label-<lang>.json`.
-- **`label-<lang>.json` (15 file)** — peta mesin **jenis** untuk seluruh bank `01-kata`
-  (3.085.881 token): `nama` / `toponim` / `merek` = **jangan diterjemahkan** (cukup
+- **`label-<lang>.json` (13 file)** — peta mesin **jenis** untuk seluruh bank `01-kata`
+  (110.613 baris bank + inventaris): `nama` / `toponim` / `merek` = **jangan diterjemahkan** (cukup
   romanisasi) · `kata+<jenis>` = homograf dilindungi (terjemahkan sbg kata umum) ·
   tanpa label = kata umum. Tier frekuensi dari kolom `Frek`: T1 ≤10.000 (inti lirik)
-  · T2 ≤100.000 · T3 sisanya. **283.636 token terlabel** (2026-12-10).
-- 15 file per bahasa: POS Swadesh 207 (pengelompokan standar, 100% terlabel) +
+  · T2 ≤100.000 · T3 sisanya. **150.377 entri terlabel** (2026-12-12, +7.594 dari gloss/pos Wiktionary).
+- per bahasa: POS Swadesh 207 (pengelompokan standar, 100% terlabel) +
   tabel partikel/konjungsi/adposisi (Wiktionary kategori, CC BY-SA 4.0) + catatan ragam
 - [`sumber-tata-bahasa.md`](sumber-tata-bahasa.md) — fondasi sumber + lisensi
 

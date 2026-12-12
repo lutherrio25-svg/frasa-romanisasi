@@ -18,7 +18,7 @@ MENTAH tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 | Sumber | Isi | Lisensi |
 |---|---|---|
 | Kosakata [`../01-kata/`](../01-kata/) (Swadesh 207 + frekuensi) | seluruh kata isi — terverifikasi programatik ada di file 01-kata | ikuti sumber kata (CC BY-SA 4.0 Wiktionary · CC0 TNC · wordfreq) |
-| Penyusunan (orisinal, 2026-12-10) | **150 kalimat sederhana · 15 bahasa** (10/bahasa) | Apache-2.0 (ikuti lisensi repo) |
+| Penyusunan (orisinal, 2026-12-10) | **100 kalimat sederhana · 10 bahasa lingkup** (10/bahasa) | Apache-2.0 (ikuti lisensi repo) |
 
 ## 1. Indonesian (`id`) — S-P-O
 
@@ -140,37 +140,7 @@ MENTAH tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 | 9 | 물이 가깝다. | — | 150·물 197·가깝다 |
 | 10 | 이빨은 하얗다. | — | 77·이빨 175·하얗다 |
 
-## 9. Arabic (`ar`) — V-S-O
-
-| № | Kalimat (mentah) | Romanisasi (mesin) | Kata 01-kata (№·bentuk) |
-|---|---|---|
-| 1 | أنا أشربُ الماءَ. | — | 1·أنا 92·شرب 150·ماء |
-| 2 | الأمُّ تعطي الماءَ. | — | 42·أم 128·أعطى 150·ماء |
-| 3 | الكلبُ يأكلُ السمكَ. | — | 47·كلب 93·أكل 45·سمك |
-| 4 | أنا أرى الشمسَ. | — | 1·أنا 101·رأى 147·شمس |
-| 5 | الشمسُ حمراءُ. | — | 147·شمس 172·أحمر |
-| 6 | الليلُ أسودُ. | — | 177·ليل 176·أسود |
-| 7 | مَن جاءَ؟ | — | 11·من 122·جاء |
-| 8 | هو يعرفُ. | — | 3·هو 103·عرف |
-| 9 | الماءُ قريبٌ. | — | 150·ماء 197·قريب |
-| 10 | السنُّ أبيضُ. | — | 77·سن 175·أبيض |
-
-## 10. Hindi (`hi`) — S-O-V
-
-| № | Kalimat (mentah) | Romanisasi (mesin) | Kata 01-kata (№·bentuk) |
-|---|---|---|
-| 1 | मैं पानी पीता हूँ। | — | 1·मैं 150·पानी 92·पीना |
-| 2 | माता पानी देती है। | — | 42·माता 150·पानी 128·देना |
-| 3 | कुत्ता मछली खाता है। | — | 47·कुत्ता 45·मछली 93·खाना |
-| 4 | मैं सूरज देखता हूँ। | — | 1·मैं 147·सूरज 101·देखना |
-| 5 | सूरज लाल है। | — | 147·सूरज 172·लाल |
-| 6 | रात काली है। | — | 177·रात 176·काला |
-| 7 | कौन आता है? | — | 11·कौन 122·आना |
-| 8 | वह जानता है। | — | 3·वह 103·जानना |
-| 9 | पानी पास है। | — | 150·पानी 197·पास |
-| 10 | दाँत सफ़ेद हैं। | — | 77·दाँत 175·सफ़ेद |
-
-## 11. Russian (`ru`) — S-P-O + kasus
+## 9. Russian (`ru`) — S-P-O + kasus
 
 | № | Kalimat (mentah) | Romanisasi (mesin) | Kata 01-kata (№·bentuk) |
 |---|---|---|
@@ -185,52 +155,7 @@ MENTAH tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 | 9 | Вода близка. | — | 150·вода 197·близкий |
 | 10 | Зуб белый. | — | 77·зуб 175·белый |
 
-## 12. Turkish (`tr`) — S-O-V
-
-| № | Kalimat (mentah) | Romanisasi (mesin) | Kata 01-kata (№·bentuk) |
-|---|---|---|
-| 1 | Ben su içerim. | — | 1·ben 150·su 92·içmek |
-| 2 | Anne su verir. | — | 42·anne 150·su 128·vermek |
-| 3 | Köpek balık yer. | — | 47·köpek 45·balık 93·yemek |
-| 4 | Ben güneşi görürüm. | — | 1·ben 147·güneş 101·görmek |
-| 5 | Güneş kırmızı. | — | 147·güneş 172·kırmızı |
-| 6 | Gece kara. | — | 177·gece 176·kara |
-| 7 | Kim geliyor? | — | 11·kim 122·gelmek |
-| 8 | O bilir. | — | 3·o 103·bilmek |
-| 9 | Su yakın. | — | 150·su 197·yakın |
-| 10 | Diş beyaz. | — | 77·diş 175·beyaz |
-
-## 13. French (`fr`) — S-V-O
-
-| № | Kalimat (mentah) | Romanisasi (mesin) | Kata 01-kata (№·bentuk) |
-|---|---|---|
-| 1 | Je bois l'eau. | — | 1·je 92·boire 150·eau |
-| 2 | La mère donne l'eau. | — | 42·mère 128·donner 150·eau |
-| 3 | Le chien mange le poisson. | — | 47·chien 93·manger 45·poisson |
-| 4 | Je vois le soleil. | — | 1·je 101·voir 147·soleil |
-| 5 | Le soleil est rouge. | — | 147·soleil 172·rouge |
-| 6 | La nuit est noire. | — | 177·nuit 176·noir |
-| 7 | Qui vient ? | — | 11·qui 122·venir |
-| 8 | Il sait. | — | 3·il 103·savoir |
-| 9 | L'eau est près d'ici. | — | 150·eau 197·près |
-| 10 | La dent est blanche. | — | 77·dent 175·blanc |
-
-## 14. German (`de`) — S-V-O (V-2)
-
-| № | Kalimat (mentah) | Romanisasi (mesin) | Kata 01-kata (№·bentuk) |
-|---|---|---|
-| 1 | Ich trinke Wasser. | — | 1·ich 92·trinken 150·Wasser |
-| 2 | Die Mutter gibt Wasser. | — | 42·Mutter 128·geben 150·Wasser |
-| 3 | Der Hund isst Fisch. | — | 47·Hund 93·essen 45·Fisch |
-| 4 | Ich sehe die Sonne. | — | 1·ich 101·sehen 147·Sonne |
-| 5 | Die Sonne ist rot. | — | 147·Sonne 172·rot |
-| 6 | Die Nacht ist schwarz. | — | 177·Nacht 176·schwarz |
-| 7 | Wer kommt? | — | 11·wer 122·kommen |
-| 8 | Er weiß. | — | 3·er 103·wissen |
-| 9 | Das Wasser ist nah. | — | 150·Wasser 197·nah |
-| 10 | Der Zahn ist weiß. | — | 77·Zahn 175·weiß |
-
-## 15. English (`en`) — S-V-O
+## 10. English (`en`) — S-V-O
 
 | № | Kalimat (mentah) | Romanisasi (mesin) | Kata 01-kata (№·bentuk) |
 |---|---|---|
@@ -246,7 +171,7 @@ MENTAH tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 | 10 | The tooth is white. | — | 77·tooth 175·white |
 
 ## Rekap (terverifikasi programatik)
-- **150 kalimat** · **15 bahasa** · 10 kalimat/bahasa · pola = [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md)
+- **150 kalimat** · **10 bahasa lingkup** · 10 kalimat/bahasa · pola = [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md)
 - **Rujukan kata terverifikasi: 362** — SEMUA terbukti ada di `01-kata/<bahasa>.md`
 - English (UK): kalimat bersama `english.md` (kamus istilah khas = file sendiri)
 - Tanpa terjemahan ✓ — padanan arti = `03-arti-dan-bukti` (menyusul)

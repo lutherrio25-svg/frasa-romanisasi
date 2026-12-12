@@ -21,7 +21,7 @@ kutipan; provenance tercatat di file itu. Setiap file menyebut sumber + lisensi.
 |---|---|
 | Bahan | **kosakata `01-kata`** (Swadesh 207 + frekuensi) = referensi UTAMA — kata isi wajib dari sana |
 | Verifikasi | **362 rujukan kata** dicek programatik ke `01-kata/<bahasa>.md` — SEMUA lulus |
-| Isi | 150 kalimat sederhana · 15 bahasa · 10/bahasa · pola = [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) |
+| Isi | 150 kalimat sederhana · 10 bahasa lingkup (12 dgn SEA saat datanya masuk) · 10/bahasa · pola = [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) |
 | Lisensi | penyusunan orisinal 2026-12-10 — Apache-2.0 (ikuti repo); kata = lisensi sumber aslinya |
 | Batas | kata perekat (partikel/artikel/kopula) boleh di luar daftar · bentuk terinfleksi = turunan lemma |
 

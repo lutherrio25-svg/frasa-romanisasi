@@ -32,11 +32,11 @@
 | merek | Wiktionary kategori trademark | CC BY-SA 4.0 |
 | Proteksi homograf | kata yang kebetulan juga nama → tetap `kata` bila zipf ≥ 4,5 (th: TNC ≥ 50) | aturan internal |
 
-## Sumber POS massal (mesin/pos-<lang>-N.jsonl — 1.021.339 token)
+## Sumber POS massal (mesin/pos-<lang>-N.jsonl — 850.113 token)
 
 | Sumber | Cakupan | Lisensi |
 |---|---|---|
-| Wiktionary (kaikki raw-wiktextract, kolom `pos`) | 750rb+ kata bank (15 bahasa) | CC BY-SA 4.0 |
+| Wiktionary (kaikki raw-wiktextract, kolom `pos`) | 750rb+ kata bank (12 bahasa lingkup (POS 8 bahasa)) | CC BY-SA 4.0 |
 | fugashi/Unidic | fallback ja (→ 100%) | Apache-2.0 (Unidic: BSD-2/CC BY-SA 3.0) |
 | jieba (posseg) | fallback zh (→ 100%) | Apache-2.0 |
 | PyThaiNLP (pos_tag) | fallback th (→ 100%) | Apache-2.0 |
