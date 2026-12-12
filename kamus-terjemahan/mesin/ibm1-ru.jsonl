@@ -1,0 +1,1719 @@
+{"kata": "абсолютно", "pilihan": ["rapat", "mutlak"], "skor": [0.125, 0.125]}
+{"kata": "аварию", "pilihan": ["menyaksikan", "kecelakaannya"], "skor": [0.333, 0.333]}
+{"kata": "австралии", "pilihan": ["australia", "diambil"], "skor": [0.334, 0.167]}
+{"kata": "австралия", "pilihan": ["austria", "australia"], "skor": [0.333, 0.111]}
+{"kata": "австрия", "pilihan": ["austria", "australia"], "skor": [0.333, 0.111]}
+{"kata": "автобус", "pilihan": ["bus", "bisnya"], "skor": [0.466, 0.25]}
+{"kata": "автобусная", "pilihan": ["halte", "busnya", "dekat"], "skor": [0.143, 0.143, 0.071]}
+{"kata": "адвокат", "pilihan": ["pengacara"], "skor": [0.25]}
+{"kata": "адрес", "pilihan": ["alamatnya", "alamatmu"], "skor": [0.912, 0.333]}
+{"kata": "акулу", "pilihan": ["hiu"], "skor": [0.333]}
+{"kata": "алжире", "pilihan": ["aljazair", "dulu"], "skor": [0.2, 0.067]}
+{"kata": "алфавит", "pilihan": ["terdiri", "huruf", "abjad"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "аляске", "pilihan": ["alaska"], "skor": [0.25]}
+{"kata": "алё", "pilihan": ["halo"], "skor": [0.143]}
+{"kata": "аминь", "pilihan": ["amin"], "skor": [1.0]}
+{"kata": "ананас", "pilihan": ["nanas", "manis"], "skor": [0.5, 0.25]}
+{"kata": "ангел", "pilihan": ["malaikatku"], "skor": [0.333]}
+{"kata": "ангелов", "pilihan": ["malaikat", "para"], "skor": [0.333, 0.167]}
+{"kata": "английский", "pilihan": ["inggris"], "skor": [0.392]}
+{"kata": "английском", "pilihan": ["menu"], "skor": [0.25]}
+{"kata": "английскому", "pilihan": ["ajari"], "skor": [0.25]}
+{"kata": "антигуа", "pilihan": ["antigua"], "skor": [0.167]}
+{"kata": "антидепрессант", "pilihan": ["ginseng", "antidepresan", "alami"], "skor": [0.333, 0.333, 0.111]}
+{"kata": "арабский", "pilihan": ["arab", "terdiri", "huruf", "abjad"], "skor": [0.985, 0.091, 0.091, 0.091]}
+{"kata": "арбуз", "pilihan": ["semangka"], "skor": [0.748]}
+{"kata": "аргентины", "pilihan": ["argentina"], "skor": [0.25]}
+{"kata": "армении", "pilihan": ["armenia"], "skor": [0.167]}
+{"kata": "арфе", "pilihan": ["harpa"], "skor": [0.167]}
+{"kata": "атмосферы", "pilihan": ["atmosfer"], "skor": [0.25]}
+{"kata": "ау", "pilihan": ["aduh"], "skor": [0.333]}
+{"kata": "ауч", "pilihan": ["aduh"], "skor": [0.333]}
+{"kata": "африка", "pilihan": ["benua", "afrika"], "skor": [0.333, 0.111]}
+{"kata": "африке", "pilihan": ["afrika"], "skor": [0.332]}
+{"kata": "аэропорту", "pilihan": ["bandara"], "skor": [0.495]}
+{"kata": "бабушкой", "pilihan": ["nenekmu", "desa"], "skor": [0.125, 0.125]}
+{"kata": "багдаде", "pilihan": ["baghdad"], "skor": [0.25]}
+{"kata": "баксов", "pilihan": ["utang", "dolar"], "skor": [0.2, 0.2]}
+{"kata": "бананы", "pilihan": ["pisang"], "skor": [0.495]}
+{"kata": "банке", "pilihan": ["bank"], "skor": [0.371]}
+{"kata": "банковский", "pilihan": ["pegawai", "bank"], "skor": [0.125, 0.062]}
+{"kata": "бара", "pilihan": ["bar"], "skor": [0.25]}
+{"kata": "баскетбол", "pilihan": ["basket"], "skor": [0.167]}
+{"kata": "бегает", "pilihan": ["larinya"], "skor": [0.25]}
+{"kata": "бегать", "pilihan": ["berlari"], "skor": [0.1]}
+{"kata": "бегаю", "pilihan": ["berlari"], "skor": [0.125]}
+{"kata": "бегают", "pilihan": ["berlarian"], "skor": [0.25]}
+{"kata": "беги", "pilihan": ["lari"], "skor": [1.0]}
+{"kata": "беженцам", "pilihan": ["suaka", "politik", "pengungsi", "menolak"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "без", "pilihan": ["tanpa", "tawar", "diminum", "asli"], "skor": [0.769, 0.2, 0.2, 0.2]}
+{"kata": "бейсбол", "pilihan": ["bisbol"], "skor": [0.329]}
+{"kata": "бейсболист", "pilihan": ["profesional"], "skor": [0.333]}
+{"kata": "белая", "pilihan": ["mangkuknya", "putih", "berwarna"], "skor": [0.5, 0.358, 0.245]}
+{"kata": "белграде", "pilihan": ["beograd"], "skor": [0.25]}
+{"kata": "белл", "pilihan": ["penemu", "bell"], "skor": [0.167, 0.167]}
+{"kata": "белого", "pilihan": ["kutub", "beruang"], "skor": [0.2, 0.067]}
+{"kata": "белоруссии", "pilihan": ["belarus"], "skor": [0.333]}
+{"kata": "белоснежные", "pilihan": ["salju", "giginya"], "skor": [0.333, 0.222]}
+{"kata": "белые", "pilihan": ["putih", "gigiku", "mawar"], "skor": [0.263, 0.25, 0.143]}
+{"kata": "бензин", "pilihan": ["bensin"], "skor": [0.2]}
+{"kata": "беременна", "pilihan": ["hamil"], "skor": [0.5]}
+{"kata": "берлинскую", "pilihan": ["didirikan"], "skor": [0.167]}
+{"kata": "бесконечна", "pilihan": ["singkat", "abadi"], "skor": [0.2, 0.2]}
+{"kata": "бесплатно", "pilihan": ["secara", "gratis"], "skor": [0.25, 0.25]}
+{"kata": "беспокоить", "pilihan": ["mengganggunya"], "skor": [0.25]}
+{"kata": "беспричинную", "pilihan": ["sedih", "alasan"], "skor": [0.25, 0.25]}
+{"kata": "библиотеки", "pilihan": ["toko", "perpustakaan"], "skor": [0.2, 0.1]}
+{"kata": "библиотеку", "pilihan": ["perpustakaan"], "skor": [0.1]}
+{"kata": "билл", "pilihan": ["membawakan", "bill"], "skor": [0.2, 0.2]}
+{"kata": "бин", "pilihan": ["bin", "singapura"], "skor": [0.25, 0.083]}
+{"kata": "благодарю", "pilihan": ["berterima", "kasih"], "skor": [1.0, 0.2]}
+{"kata": "бледным", "pilihan": ["pucat"], "skor": [0.25]}
+{"kata": "блокнот", "pilihan": ["catatan"], "skor": [0.333]}
+{"kata": "блондинка", "pilihan": ["pirang", "berambut", "wanita"], "skor": [0.25, 0.25, 0.071]}
+{"kata": "блядь", "pilihan": ["sialan"], "skor": [0.5]}
+{"kata": "боевое", "pilihan": ["sumo", "seni", "diri", "bela"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "боимся", "pilihan": ["kebenaran"], "skor": [0.333]}
+{"kata": "боится", "pilihan": ["mati"], "skor": [0.167]}
+{"kata": "боишься", "pilihan": ["denganku", "takut"], "skor": [0.333, 0.062]}
+{"kata": "болен", "pilihan": ["sakit", "anakku"], "skor": [0.193, 0.167]}
+{"kata": "боли", "pilihan": ["nyeri"], "skor": [0.167]}
+{"kata": "болит", "pilihan": ["kepalaku", "punggungku", "perut"], "skor": [0.25, 0.2, 0.167]}
+{"kata": "больна", "pilihan": ["sakit", "perempuanku"], "skor": [0.191, 0.189]}
+{"kata": "больница", "pilihan": ["chicago"], "skor": [0.25]}
+{"kata": "большая", "pilihan": ["tikusnya", "besar", "kazakstan", "burungnya"], "skor": [0.5, 0.423, 0.25, 0.25]}
+{"kata": "больше", "pilihan": ["semi", "gugur", "basket", "mawar"], "skor": [0.167, 0.167, 0.167, 0.143]}
+{"kata": "большинства", "pilihan": ["sayap", "mayoritas"], "skor": [0.125, 0.125]}
+{"kata": "большинство", "pilihan": ["setidaknya", "sehari", "kebanyakan"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "большой", "pilihan": ["besar", "rumahmu", "hidung", "samudra"], "skor": [0.37, 0.333, 0.25, 0.2]}
+{"kata": "бостоне", "pilihan": ["boston"], "skor": [0.498]}
+{"kata": "боюсь", "pilihan": ["gempa", "bumi", "gak", "hantu"], "skor": [0.333, 0.333, 0.25, 0.062]}
+{"kata": "боялся", "pilihan": ["kehilangan"], "skor": [0.25]}
+{"kata": "бразилии", "pilihan": ["mengimpor", "brasil"], "skor": [0.2, 0.1]}
+{"kata": "бразильского", "pilihan": ["brasil", "bendera"], "skor": [0.056, 0.056]}
+{"kata": "брак", "pilihan": ["terhadap", "perjodohan", "pelanggaran", "hak"], "skor": [0.125, 0.125, 0.125, 0.125]}
+{"kata": "браслет", "pilihan": ["gelang"], "skor": [0.333]}
+{"kata": "брат", "pilihan": ["saudaraku", "kakak", "saudaranya", "badannya"], "skor": [0.333, 0.332, 0.25, 0.25]}
+{"kata": "брату", "pilihan": ["lakiku"], "skor": [0.083]}
+{"kata": "бред", "pilihan": ["sampah"], "skor": [0.25]}
+{"kata": "брехня́", "pilihan": ["tai", "kerbau"], "skor": [1.0, 0.5]}
+{"kata": "бриллиант", "pilihan": ["berlian"], "skor": [0.25]}
+{"kata": "бросил", "pilihan": ["berhenti"], "skor": [0.067]}
+{"kata": "буддизм", "pilihan": ["buddhisme", "bermula"], "skor": [0.25, 0.125]}
+{"kata": "будет", "pilihan": ["akan", "uangnya"], "skor": [0.111, 0.083]}
+{"kata": "будешь", "pilihan": ["supermarket"], "skor": [0.167]}
+{"kata": "буду", "pilihan": ["kamarku"], "skor": [0.067]}
+{"kata": "буйволицы", "pilihan": ["keju", "kerbau"], "skor": [0.167, 0.083]}
+{"kata": "букв", "pilihan": ["terdiri", "huruf", "abjad"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "бумаги", "pilihan": ["kertas"], "skor": [0.25]}
+{"kata": "бутылки", "pilihan": ["botol", "membawa", "kaca", "bir"], "skor": [0.492, 0.2, 0.2, 0.1]}
+{"kata": "бутылку", "pilihan": ["botol", "membuka", "leonor", "sampanye"], "skor": [0.493, 0.432, 0.25, 0.167]}
+{"kata": "бы", "pilihan": ["badan", "mencarikan", "dapatkah"], "skor": [0.2, 0.111, 0.111]}
+{"kata": "был", "pilihan": ["peringkat", "memperoleh", "pertamanya", "memakai"], "skor": [0.333, 0.333, 0.25, 0.25]}
+{"kata": "была", "pilihan": ["okonomiyakinya", "enak", "pertamamu", "diambil"], "skor": [0.25, 0.25, 0.167, 0.167]}
+{"kata": "были", "pilihan": ["bertahan"], "skor": [0.125]}
+{"kata": "было", "pilihan": ["menakutkan", "gambar"], "skor": [0.5, 0.143]}
+{"kata": "быстрее", "pilihan": ["kuat", "harimau", "berlari"], "skor": [0.2, 0.1, 0.1]}
+{"kata": "быстро", "pilihan": ["cepat", "larinya", "terbang"], "skor": [0.29, 0.25, 0.071]}
+{"kata": "быть", "pilihan": ["menjadi", "tidaklah", "semudah", "pangeran"], "skor": [0.27, 0.2, 0.2, 0.2]}
+{"kata": "важна", "pilihan": ["penting"], "skor": [0.495]}
+{"kata": "важнее", "pilihan": ["kesederhanaan", "kejelasan", "penting"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "вазу", "pilihan": ["vas"], "skor": [0.333]}
+{"kata": "вам", "pilihan": ["menyukai", "kadoku"], "skor": [0.25, 0.25]}
+{"kata": "вами", "pilihan": ["samping"], "skor": [0.25]}
+{"kata": "варианта", "pilihan": ["varian"], "skor": [0.333]}
+{"kata": "вас", "pilihan": ["mengundang", "terpikir", "berjumpa", "anda"], "skor": [0.333, 0.25, 0.25, 0.083]}
+{"kata": "вау", "pilihan": ["wow"], "skor": [1.0]}
+{"kata": "ваш", "pilihan": ["suami", "paman", "anda"], "skor": [0.333, 0.25, 0.125]}
+{"kata": "вашего", "pilihan": ["daftar", "anda"], "skor": [0.2, 0.057]}
+{"kata": "ваши", "pilihan": ["putri", "musuh"], "skor": [0.333, 0.167]}
+{"kata": "вдвое", "pilihan": ["populasi", "pensiun", "pemasukannya", "lipat"], "skor": [0.125, 0.125, 0.125, 0.125]}
+{"kata": "вегетарианка", "pilihan": ["vegetarian"], "skor": [0.359]}
+{"kata": "веду", "pilihan": ["mengemudikan"], "skor": [0.2]}
+{"kata": "вежливо", "pilihan": ["sopan", "menyapaku"], "skor": [0.1, 0.1]}
+{"kata": "велосипед", "pilihan": ["sepeda", "sepedamu", "sepedaku", "lakiku"], "skor": [0.997, 0.333, 0.333, 0.083]}
+{"kata": "венгерский", "pilihan": ["belajarlah", "hungaria", "indo", "eropa"], "skor": [0.333, 0.332, 0.25, 0.063]}
+{"kata": "венгр", "pilihan": ["hungaria"], "skor": [0.167]}
+{"kata": "венесуэла", "pilihan": ["venezuela"], "skor": [0.143]}
+{"kata": "вернулась", "pilihan": ["kembali"], "skor": [0.13]}
+{"kata": "вернули", "pilihan": ["mengembalikannya"], "skor": [0.333]}
+{"kata": "вернулся", "pilihan": ["kembali"], "skor": [0.13]}
+{"kata": "версия", "pilihan": ["versi", "resminya"], "skor": [0.25, 0.25]}
+{"kata": "верю", "pilihan": ["lain"], "skor": [0.125]}
+{"kata": "верёвка", "pilihan": ["talinya"], "skor": [0.5]}
+{"kata": "весна", "pilihan": ["semi", "gugur", "musim"], "skor": [0.167, 0.167, 0.111]}
+{"kata": "весь", "pilihan": ["seharian"], "skor": [0.125]}
+{"kata": "вечером", "pilihan": ["malam", "telepon", "menelepon", "sepuluh"], "skor": [0.674, 0.167, 0.111, 0.056]}
+{"kata": "вещей", "pilihan": ["barang"], "skor": [0.2]}
+{"kata": "взрослые", "pilihan": ["dewasa"], "skor": [0.2]}
+{"kata": "вид", "pilihan": ["pura"], "skor": [0.111]}
+{"kata": "видел", "pilihan": ["melihatnya", "menyaksikan", "kecelakaannya", "hiu"], "skor": [0.498, 0.333, 0.333, 0.333]}
+{"kata": "видеть", "pilihan": ["tas", "isinya", "buka"], "skor": [0.111, 0.111, 0.111]}
+{"kata": "видит", "pilihan": ["tikus", "kacamata"], "skor": [0.333, 0.167]}
+{"kata": "видишь", "pilihan": ["lihat", "mataku"], "skor": [0.333, 0.167]}
+{"kata": "вижу", "pilihan": ["kembang", "mejamu", "api", "bintang"], "skor": [0.333, 0.333, 0.111, 0.08]}
+{"kata": "википедию", "pilihan": ["wikipedia"], "skor": [0.25]}
+{"kata": "вилка", "pilihan": ["garpu", "plastik"], "skor": [0.965, 0.333]}
+{"kata": "винить", "pilihan": ["menyalahkan"], "skor": [0.2]}
+{"kata": "вино", "pilihan": ["anggur"], "skor": [0.957]}
+{"kata": "висит", "pilihan": ["menggantung", "kalender"], "skor": [0.25, 0.167]}
+{"kata": "вкусной", "pilihan": ["okonomiyakinya", "enak"], "skor": [0.25, 0.25]}
+{"kata": "вне", "pilihan": ["tampak"], "skor": [0.167]}
+{"kata": "внука", "pilihan": ["cucuku", "sayang"], "skor": [0.2, 0.067]}
+{"kata": "внуков", "pilihan": ["cucu"], "skor": [0.331]}
+{"kata": "внутреннее", "pilihan": ["pendarahan", "mengalami"], "skor": [0.25, 0.083]}
+{"kata": "внутри", "pilihan": ["tas", "isinya", "buka"], "skor": [0.111, 0.111, 0.111]}
+{"kata": "внутрь", "pilihan": ["masuk"], "skor": [0.167]}
+{"kata": "внучка", "pilihan": ["cucu"], "skor": [0.111]}
+{"kata": "во", "pilihan": ["jutaan", "smp", "semesta", "alam"], "skor": [0.25, 0.143, 0.125, 0.125]}
+{"kata": "вовремя", "pilihan": ["tepat"], "skor": [0.2]}
+{"kata": "вода", "pilihan": ["airnya", "air", "manis", "gelas"], "skor": [1.0, 0.413, 0.25, 0.25]}
+{"kata": "воде", "pilihan": ["hidup"], "skor": [0.073]}
+{"kata": "водить", "pilihan": ["menyetir", "mengemudi", "bisakah"], "skor": [0.333, 0.25, 0.167]}
+{"kata": "воду", "pilihan": ["air", "meminum", "mineral", "alami"], "skor": [0.198, 0.083, 0.083, 0.056]}
+{"kata": "воды", "pilihan": ["membawa", "menginginkan", "menguji", "kedalaman"], "skor": [0.2, 0.167, 0.143, 0.143]}
+{"kata": "водятся", "pilihan": ["berhantu"], "skor": [0.167]}
+{"kata": "возвели", "pilihan": ["didirikan"], "skor": [0.167]}
+{"kata": "воздух", "pilihan": ["udara", "kering", "segar", "udaranya"], "skor": [0.66, 0.333, 0.25, 0.2]}
+{"kata": "воздуха", "pilihan": ["udara"], "skor": [0.056]}
+{"kata": "возник", "pilihan": ["buddhisme", "bermula"], "skor": [0.25, 0.125]}
+{"kata": "возрасте", "pilihan": ["usia"], "skor": [0.056]}
+{"kata": "войдет", "pilihan": ["tercatat", "penemuan"], "skor": [0.2, 0.2]}
+{"kata": "волейбол", "pilihan": ["voli"], "skor": [0.2]}
+{"kata": "волк", "pilihan": ["serigala"], "skor": [0.125]}
+{"kata": "волка", "pilihan": ["serigala"], "skor": [0.167]}
+{"kata": "волосы", "pilihan": ["rambutnya", "sutra"], "skor": [0.861, 0.333]}
+{"kata": "вопрос", "pilihan": ["pertanyaannya", "pertanyaan", "pertanyaanmu", "menjawab"], "skor": [0.5, 0.436, 0.167, 0.167]}
+{"kata": "вопросы", "pilihan": ["pertanyaan", "lain", "bertanya"], "skor": [0.159, 0.125, 0.071]}
+{"kata": "вор", "pilihan": ["pencuri"], "skor": [1.0]}
+{"kata": "восемь", "pilihan": ["delapan", "bangunkan", "dunia", "meninggal"], "skor": [0.753, 0.25, 0.095, 0.08]}
+{"kata": "воскресенье", "pilihan": ["minggu", "sabtu", "ahad", "jumat"], "skor": [0.406, 0.195, 0.143, 0.056]}
+{"kata": "восьми", "pilihan": ["terdiri", "huruf", "abjad"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "вот", "pilihan": ["itulah"], "skor": [0.062]}
+{"kata": "вошёл", "pilihan": ["masuk"], "skor": [0.167]}
+{"kata": "враги", "pilihan": ["musuhmu", "musuh"], "skor": [0.333, 0.167]}
+{"kata": "врагов", "pilihan": ["musuhnya", "musuh", "membenci"], "skor": [0.25, 0.125, 0.083]}
+{"kata": "врач", "pilihan": ["dokter"], "skor": [0.457]}
+{"kata": "врачом", "pilihan": ["dokter"], "skor": [0.091]}
+{"kata": "вредно", "pilihan": ["berbahaya", "merokok"], "skor": [0.063, 0.062]}
+{"kata": "времени", "pilihan": ["waktu", "mengerjakan", "ku", "pr"], "skor": [0.543, 0.167, 0.167, 0.083]}
+{"kata": "все", "pilihan": ["semua", "olahraga", "membangun", "cuma"], "skor": [0.676, 0.333, 0.25, 0.2]}
+{"kata": "всегда", "pilihan": ["selalu", "sibuk", "menginap", "bersamaku"], "skor": [1.0, 0.32, 0.25, 0.2]}
+{"kata": "всего", "pilihan": ["awal", "akhir", "segalanya"], "skor": [0.167, 0.083, 0.083]}
+{"kata": "вселенная", "pilihan": ["misteri", "penuh", "semesta", "alam"], "skor": [0.333, 0.167, 0.167, 0.167]}
+{"kata": "вселенной", "pilihan": ["jutaan", "semesta", "alam"], "skor": [0.25, 0.125, 0.125]}
+{"kata": "вставать", "pilihan": ["bangun"], "skor": [0.125]}
+{"kata": "встретиться", "pilihan": ["beliau"], "skor": [0.062]}
+{"kata": "встрече", "pilihan": ["rapat", "mutlak"], "skor": [0.125, 0.125]}
+{"kata": "всё", "pilihan": ["menjual", "semua", "internet", "semuanya"], "skor": [0.329, 0.232, 0.199, 0.143]}
+{"kata": "вторая", "pilihan": ["kedua"], "skor": [0.05]}
+{"kata": "вторник", "pilihan": ["selasa", "ahad"], "skor": [0.912, 0.143]}
+{"kata": "втором", "pilihan": ["smp"], "skor": [0.143]}
+{"kata": "вторым", "pilihan": ["peringkat", "memperoleh", "kedua"], "skor": [0.333, 0.333, 0.067]}
+{"kata": "вчера", "pilihan": ["kemarin", "kutub", "menelepon", "sopan"], "skor": [0.956, 0.2, 0.111, 0.1]}
+{"kata": "вы", "pilihan": ["kalian", "kepadanya", "barunya", "andakah"], "skor": [0.636, 0.497, 0.333, 0.333]}
+{"kata": "выбрал", "pilihan": ["kupilih", "inilah"], "skor": [0.2, 0.1]}
+{"kata": "выбросить", "pilihan": ["membuang"], "skor": [0.125]}
+{"kata": "выглядишь", "pilihan": ["gagah", "pucat", "elegan"], "skor": [0.333, 0.25, 0.25]}
+{"kata": "выжить", "pilihan": ["bertahan"], "skor": [0.125]}
+{"kata": "вызывает", "pilihan": ["memanggil", "kepala"], "skor": [0.111, 0.111]}
+{"kata": "выиграли", "pilihan": ["piala", "memenangkan"], "skor": [0.25, 0.25]}
+{"kata": "выигрывает", "pilihan": ["menang", "tim"], "skor": [0.333, 0.167]}
+{"kata": "выключить", "pilihan": ["mematikan"], "skor": [0.25]}
+{"kata": "вылетел", "pilihan": ["pesawatnya", "landas", "lepas"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "выпил", "pilihan": ["kopiku", "meminum"], "skor": [0.25, 0.125]}
+{"kata": "вырастет", "pilihan": ["populasi", "lipat"], "skor": [0.125, 0.125]}
+{"kata": "высокий", "pilihan": ["tinggi", "badannya", "ramping", "setinggi"], "skor": [0.987, 0.25, 0.2, 0.167]}
+{"kata": "высыпаешься", "pilihan": ["cukup"], "skor": [0.1]}
+{"kata": "выучить", "pilihan": ["caranya", "suatu", "belajar", "bisakah"], "skor": [0.25, 0.166, 0.077, 0.05]}
+{"kata": "выход", "pilihan": ["keluarnya", "pintu", "lainnya", "adakah"], "skor": [0.5, 0.497, 0.333, 0.333]}
+{"kata": "выхода", "pilihan": ["pensiun", "pemasukannya", "berkurang", "setengah"], "skor": [0.125, 0.125, 0.125, 0.062]}
+{"kata": "выходить", "pilihan": ["kamarnya"], "skor": [0.143]}
+{"kata": "выходные", "pilihan": ["pekan", "akhir"], "skor": [0.167, 0.083]}
+{"kata": "вышел", "pilihan": ["bar"], "skor": [0.25]}
+{"kata": "вьют", "pilihan": ["membangun", "sarang"], "skor": [0.25, 0.083]}
+{"kata": "газету", "pilihan": ["koran"], "skor": [0.986]}
+{"kata": "галстук", "pilihan": ["dasi"], "skor": [0.25]}
+{"kata": "где", "pilihan": ["sakitnya", "hotelnya", "mana", "talinya"], "skor": [0.996, 0.995, 0.749, 0.5]}
+{"kata": "гей", "pilihan": ["gay"], "skor": [0.2]}
+{"kata": "германия", "pilihan": ["jerman", "terletak"], "skor": [0.33, 0.2]}
+{"kata": "герой", "pilihan": ["pahlawan"], "skor": [1.0]}
+{"kata": "гитаре", "pilihan": ["gitar"], "skor": [0.167]}
+{"kata": "гитару", "pilihan": ["gitarmu", "lamanya", "menjual"], "skor": [0.25, 0.2, 0.067]}
+{"kata": "глаголах", "pilihan": ["kerja"], "skor": [0.083]}
+{"kata": "глаз", "pilihan": ["lihat", "mataku"], "skor": [0.333, 0.167]}
+{"kata": "глаза", "pilihan": ["mataku"], "skor": [0.125]}
+{"kata": "глубину", "pilihan": ["menguji", "kedalaman"], "skor": [0.143, 0.143]}
+{"kata": "глуп", "pilihan": ["bodoh"], "skor": [0.167]}
+{"kata": "глупости", "pilihan": ["buang", "membuang", "berhentilah", "hal"], "skor": [0.2, 0.1, 0.1, 0.1]}
+{"kata": "гнезде", "pilihan": ["sarangnya"], "skor": [0.2]}
+{"kata": "гнездо", "pilihan": ["pohon", "sarang"], "skor": [0.125, 0.083]}
+{"kata": "гнёзда", "pilihan": ["membangun", "sarang"], "skor": [0.25, 0.083]}
+{"kata": "говорит", "pilihan": ["marco", "normal"], "skor": [0.25, 0.2]}
+{"kata": "говорите", "pilihan": ["padanya", "tahukan"], "skor": [0.25, 0.125]}
+{"kata": "говорить", "pilihan": ["sebaiknya"], "skor": [0.167]}
+{"kata": "говорю", "pilihan": ["cina", "ceko"], "skor": [0.2, 0.2]}
+{"kata": "говорят", "pilihan": ["jutawan", "dikatakan", "digunakan", "berhantu"], "skor": [0.25, 0.25, 0.167, 0.167]}
+{"kata": "год", "pilihan": ["bermula"], "skor": [0.25]}
+{"kata": "года", "pilihan": ["tanggal", "usia"], "skor": [0.095, 0.056]}
+{"kata": "году", "pilihan": ["didirikan", "kanker", "kakeknya", "populasi"], "skor": [0.167, 0.143, 0.143, 0.125]}
+{"kata": "голландский", "pilihan": ["belanda"], "skor": [0.497]}
+{"kata": "голова", "pilihan": ["kepalaku"], "skor": [0.25]}
+{"kata": "голоден", "pilihan": ["lapar"], "skor": [0.165]}
+{"kata": "голодная", "pilihan": ["kau", "lapar"], "skor": [0.091, 0.078]}
+{"kata": "голодный", "pilihan": ["lapar", "kau"], "skor": [0.148, 0.091]}
+{"kata": "голос", "pilihan": ["suara", "penyanyi"], "skor": [0.739, 0.167]}
+{"kata": "голубей", "pilihan": ["membunuh"], "skor": [0.167]}
+{"kata": "голубь", "pilihan": ["merpati", "simbol", "terbang"], "skor": [0.494, 0.333, 0.071]}
+{"kata": "гольф", "pilihan": ["golf", "pekan", "akhir"], "skor": [0.973, 0.167, 0.083]}
+{"kata": "гораздо", "pilihan": ["jauh"], "skor": [0.063]}
+{"kata": "горах", "pilihan": ["udaranya", "pegunungan", "bersih"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "гориллы", "pilihan": ["koko", "gorila", "betina"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "город", "pilihan": ["kota", "sparta", "sebuah", "singapura"], "skor": [0.416, 0.333, 0.132, 0.111]}
+{"kata": "города", "pilihan": ["populasi", "lipat", "kota"], "skor": [0.125, 0.125, 0.095]}
+{"kata": "городе", "pilihan": ["keluargaku", "keluarganya"], "skor": [0.2, 0.083]}
+{"kata": "горячий", "pilihan": ["panas"], "skor": [0.167]}
+{"kata": "государство", "pilihan": ["sekuler", "negara", "singapura"], "skor": [0.333, 0.22, 0.111]}
+{"kata": "готов", "pilihan": ["siap", "taro"], "skor": [0.583, 0.333]}
+{"kata": "готовит", "pilihan": ["memasak"], "skor": [0.05]}
+{"kata": "готовить", "pilihan": ["memasak"], "skor": [0.133]}
+{"kata": "готовлю", "pilihan": ["memasak"], "skor": [0.1]}
+{"kata": "готовы", "pilihan": ["siap"], "skor": [0.397]}
+{"kata": "грамматика", "pilihan": ["tata"], "skor": [0.988]}
+{"kata": "границей", "pilihan": ["negeri"], "skor": [0.055]}
+{"kata": "границу", "pilihan": ["itulah"], "skor": [0.062]}
+{"kata": "граничит", "pilihan": ["malaysia", "berbatasan"], "skor": [0.25, 0.25]}
+{"kata": "греции", "pilihan": ["yunani"], "skor": [0.167]}
+{"kata": "греция", "pilihan": ["italia", "yunani"], "skor": [0.083, 0.083]}
+{"kata": "гриб", "pilihan": ["dimakan", "jamur"], "skor": [0.333, 0.166]}
+{"kata": "грибов", "pilihan": ["semuanya"], "skor": [0.143]}
+{"kata": "грибы", "pilihan": ["jamur"], "skor": [0.166]}
+{"kata": "гривы", "pilihan": ["surai", "betina"], "skor": [0.25, 0.125]}
+{"kata": "громко", "pilihan": ["radionya", "keras", "suara"], "skor": [0.333, 0.167, 0.067]}
+{"kata": "грусть", "pilihan": ["sedih", "alasan"], "skor": [0.25, 0.25]}
+{"kata": "грязная", "pilihan": ["kotor", "mencucinya", "dinding"], "skor": [0.661, 0.111, 0.071]}
+{"kata": "грязный", "pilihan": ["kecilnya", "kotor", "kulkas"], "skor": [0.333, 0.111, 0.056]}
+{"kata": "губам", "pilihan": ["bibir"], "skor": [0.2]}
+{"kata": "губы", "pilihan": ["bibirmu"], "skor": [0.25]}
+{"kata": "гулять", "pilihan": ["berjalan", "jalan"], "skor": [0.656, 0.152]}
+{"kata": "да", "pilihan": ["ya", "iya", "mulut", "buaya"], "skor": [0.804, 0.333, 0.2, 0.2]}
+{"kata": "давно", "pilihan": ["sejak", "lama", "saling", "kapan"], "skor": [0.665, 0.658, 0.2, 0.111]}
+{"kata": "дагестана", "pilihan": ["makhachkala", "dagestan"], "skor": [0.333, 0.333]}
+{"kata": "даже", "pilihan": ["bahkan", "hakim", "mengenalnya", "sang"], "skor": [0.82, 0.333, 0.249, 0.167]}
+{"kata": "дай", "pilihan": ["berikan", "kuncinya", "gelasnya"], "skor": [0.981, 0.499, 0.333]}
+{"kata": "дал", "pilihan": ["memberiku", "garam", "nasihat"], "skor": [0.463, 0.25, 0.167]}
+{"kata": "два", "pilihan": ["telinga", "dua", "persegi", "papan"], "skor": [0.333, 0.332, 0.167, 0.167]}
+{"kata": "двадцати", "pilihan": ["terdiri", "huruf", "abjad"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "двадцатое", "pilihan": ["oktober", "tanggal"], "skor": [0.2, 0.067]}
+{"kata": "две", "pilihan": ["sayap", "mayoritas", "buah"], "skor": [0.125, 0.125, 0.05]}
+{"kata": "двенадцать", "pilihan": ["pukul", "belas"], "skor": [0.125, 0.1]}
+{"kata": "дверь", "pilihan": ["pintunya", "tertutup", "menutup", "pintu"], "skor": [0.983, 0.5, 0.167, 0.083]}
+{"kata": "дверью", "pilihan": ["pintu"], "skor": [0.062]}
+{"kata": "двумя", "pilihan": ["menguji", "kedalaman"], "skor": [0.143, 0.143]}
+{"kata": "двух", "pilihan": ["membunuh"], "skor": [0.167]}
+{"kata": "девочка", "pilihan": ["si", "gadis", "pemuda"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "девяносто", "pilihan": ["sembilan"], "skor": [0.167]}
+{"kata": "девять", "pilihan": ["sembilan"], "skor": [0.05]}
+{"kata": "дед", "pilihan": ["kanker", "kakeknya"], "skor": [0.143, 0.143]}
+{"kata": "дедушка", "pilihan": ["kakek", "nenekmu", "desa"], "skor": [0.978, 0.125, 0.125]}
+{"kata": "делается", "pilihan": ["tepung", "mayones"], "skor": [0.25, 0.25]}
+{"kata": "делаешь", "pilihan": ["bahagia", "gelap"], "skor": [0.333, 0.111]}
+{"kata": "делали", "pilihan": ["bertahan"], "skor": [0.125]}
+{"kata": "делать", "pilihan": ["mengerjakan", "ku", "uangnya", "pr"], "skor": [0.167, 0.167, 0.083, 0.083]}
+{"kata": "денег", "pilihan": ["uang", "cukup", "nasihat", "uangku"], "skor": [0.766, 0.512, 0.167, 0.125]}
+{"kata": "день", "pilihan": ["tahunku", "hari", "tahunmu", "sepanjang"], "skor": [0.488, 0.335, 0.333, 0.25]}
+{"kata": "деньгами", "pilihan": ["uangnya"], "skor": [0.083]}
+{"kata": "деньгах", "pilihan": ["memikirkan"], "skor": [0.2]}
+{"kata": "деньги", "pilihan": ["uangnya", "uangmu", "buang", "uang"], "skor": [0.25, 0.2, 0.2, 0.146]}
+{"kata": "дерева", "pilihan": ["kayu", "jati", "dibuat", "pohon"], "skor": [0.497, 0.167, 0.167, 0.125]}
+{"kata": "деревне", "pilihan": ["nenekmu", "desa"], "skor": [0.125, 0.125]}
+{"kata": "деревом", "pilihan": ["beristirahat", "bawah", "pohon"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "десяти", "pilihan": ["sepuluh"], "skor": [0.056]}
+{"kata": "десять", "pilihan": ["sepuluh", "sembilan"], "skor": [0.654, 0.05]}
+{"kata": "детей", "pilihan": ["anak"], "skor": [0.075]}
+{"kata": "дети", "pilihan": ["berlarian", "anak", "dewasa"], "skor": [0.25, 0.237, 0.2]}
+{"kata": "джек", "pilihan": ["jack"], "skor": [0.1]}
+{"kata": "джон", "pilihan": ["john"], "skor": [0.66]}
+{"kata": "джона", "pilihan": ["john"], "skor": [0.083]}
+{"kata": "джунглей", "pilihan": ["rimba"], "skor": [0.25]}
+{"kata": "диджей", "pilihan": ["dj"], "skor": [0.5]}
+{"kata": "дик", "pilihan": ["lintas", "dick", "mengalami"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "директор", "pilihan": ["memanggil", "kepala"], "skor": [0.111, 0.111]}
+{"kata": "длинная", "pilihan": ["terpanjang"], "skor": [0.249]}
+{"kata": "длинное", "pilihan": ["panjang"], "skor": [0.493]}
+{"kata": "длинные", "pilihan": ["panjang", "jalan"], "skor": [0.083, 0.067]}
+{"kata": "для", "pilihan": ["bagi", "bagiku", "tubuh", "empuk"], "skor": [0.987, 0.332, 0.332, 0.167]}
+{"kata": "днём", "pilihan": ["muiriel"], "skor": [0.25]}
+{"kata": "до", "pilihan": ["sampai", "hingga", "jumpa", "saudaraku"], "skor": [0.993, 0.985, 0.955, 0.333]}
+{"kata": "добавьте", "pilihan": ["tambahkan", "minyak"], "skor": [0.333, 0.111]}
+{"kata": "добро", "pilihan": ["wikipedia", "selamat", "tatoeba", "datang"], "skor": [0.25, 0.249, 0.167, 0.156]}
+{"kata": "дождь", "pilihan": ["hujan", "hujannya", "turun", "sayang"], "skor": [1.0, 0.992, 0.333, 0.083]}
+{"kata": "должен", "pilihan": ["haruskah", "utang", "dolar", "harus"], "skor": [0.25, 0.2, 0.2, 0.122]}
+{"kata": "должны", "pilihan": ["seharusnya", "peraturan", "dipatuhi", "bertahan"], "skor": [0.5, 0.333, 0.333, 0.125]}
+{"kata": "дом", "pilihan": ["rumahnya", "rumah", "rumahmu", "pojok"], "skor": [0.5, 0.355, 0.333, 0.25]}
+{"kata": "дома", "pilihan": ["rumah", "setengah", "keluarganya", "hal"], "skor": [0.338, 0.167, 0.1, 0.083]}
+{"kata": "домашним", "pilihan": ["nya", "pr"], "skor": [0.167, 0.083]}
+{"kata": "доме", "pilihan": ["barang", "berhantu", "penuh", "sarang"], "skor": [0.2, 0.167, 0.1, 0.067]}
+{"kata": "домой", "pilihan": ["pulang"], "skor": [0.997]}
+{"kata": "домом", "pilihan": ["rumahku", "belakang", "umum", "dekat"], "skor": [0.51, 0.25, 0.2, 0.071]}
+{"kata": "дорогая", "pilihan": ["mahal", "sayang", "hai", "untukku"], "skor": [0.192, 0.167, 0.167, 0.083]}
+{"kata": "дорогих", "pilihan": ["barang"], "skor": [0.2]}
+{"kata": "дорогое", "pilihan": ["zaitun"], "skor": [0.25]}
+{"kata": "дорогой", "pilihan": ["mahal", "berlian", "ponsel"], "skor": [0.291, 0.25, 0.1]}
+{"kata": "дорогу", "pilihan": ["menyeberang", "jalan"], "skor": [0.498, 0.087]}
+{"kata": "доске", "pilihan": ["persegi", "papan", "menggambar"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "достаточно", "pilihan": ["cukup"], "skor": [0.252]}
+{"kata": "доступ", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "доход", "pilihan": ["pensiun", "pemasukannya", "berkurang", "setengah"], "skor": [0.125, 0.125, 0.125, 0.062]}
+{"kata": "дочери", "pilihan": ["putri", "putriku", "perempuanku"], "skor": [0.333, 0.25, 0.062]}
+{"kata": "дочь", "pilihan": ["perempuanmu", "perempuanku", "anak"], "skor": [0.25, 0.189, 0.054]}
+{"kata": "дратути", "pilihan": ["halo"], "skor": [0.143]}
+{"kata": "друг", "pilihan": ["temanku", "saling", "bersamaku", "temanmu"], "skor": [0.26, 0.2, 0.2, 0.067]}
+{"kata": "друга", "pilihan": ["saling", "bernama", "barumu", "teman"], "skor": [0.2, 0.125, 0.067, 0.051]}
+{"kata": "другой", "pilihan": ["lainnya", "adakah", "keluar"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "дружелюбный", "pilihan": ["ramah"], "skor": [0.167]}
+{"kata": "дружу", "pilihan": ["gaptek"], "skor": [0.2]}
+{"kata": "друзей", "pilihan": ["jack"], "skor": [0.1]}
+{"kata": "друзья", "pilihan": ["teman", "antigua", "temanku"], "skor": [0.182, 0.167, 0.158]}
+{"kata": "друзьями", "pilihan": ["bermainlah", "temanmu", "teman"], "skor": [0.333, 0.133, 0.051]}
+{"kata": "дтп", "pilihan": ["lintas", "dick", "mengalami"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "думает", "pilihan": ["segalanya"], "skor": [0.1]}
+{"kata": "думаете", "pilihan": ["begitu", "pikir"], "skor": [0.125, 0.083]}
+{"kata": "думаешь", "pilihan": ["menurutmu", "memikirkan", "pikir", "pikirkan"], "skor": [0.2, 0.2, 0.184, 0.173]}
+{"kata": "думаю", "pilihan": ["pikir"], "skor": [0.056]}
+{"kata": "дурачок", "pilihan": ["bodoh"], "skor": [0.5]}
+{"kata": "душа", "pilihan": ["sastra"], "skor": [0.333]}
+{"kata": "дядя", "pilihan": ["paman", "pamanku", "membelikanku"], "skor": [0.25, 0.2, 0.2]}
+{"kata": "ебать", "pilihan": ["sialan"], "skor": [0.5]}
+{"kata": "европе", "pilihan": ["terletak", "italia", "yunani"], "skor": [0.2, 0.083, 0.083]}
+{"kata": "европеоидной", "pilihan": ["tersangkanya", "kaukasia"], "skor": [0.25, 0.25]}
+{"kata": "его", "pilihan": ["maafkanlah", "membuatnya", "miliknya", "bukunya"], "skor": [0.5, 0.498, 0.479, 0.475]}
+{"kata": "еда", "pilihan": ["makanan", "meksiko", "masakan", "asin"], "skor": [0.27, 0.25, 0.25, 0.25]}
+{"kata": "единственный", "pilihan": ["satunya", "kaulah", "kesempatannya", "satu"], "skor": [0.993, 0.5, 0.25, 0.126]}
+{"kata": "еду", "pilihan": ["italia"], "skor": [0.125]}
+{"kata": "еды", "pilihan": ["makanan"], "skor": [0.067]}
+{"kata": "едят", "pilihan": ["setidaknya", "sehari", "kebanyakan"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "ездит", "pilihan": ["menunggangi", "kalinya"], "skor": [0.143, 0.143]}
+{"kata": "ей", "pilihan": ["umurnya", "kepadanya", "gelang", "beri"], "skor": [0.499, 0.497, 0.333, 0.276]}
+{"kata": "ему", "pilihan": ["untuknya", "padanya", "memasakkannya", "sembilan"], "skor": [0.25, 0.25, 0.2, 0.167]}
+{"kata": "ес", "pilihan": ["uni", "resmi"], "skor": [0.2, 0.1]}
+{"kata": "если", "pilihan": ["jika", "kalau"], "skor": [0.894, 0.583]}
+{"kata": "ест", "pilihan": ["memakan", "biasanya", "bayam", "seminggu"], "skor": [0.496, 0.2, 0.2, 0.125]}
+{"kata": "естественно", "pilihan": ["alami"], "skor": [0.111]}
+{"kata": "есть", "pilihan": ["lainnya", "adakah", "kamus", "yoghurt"], "skor": [0.333, 0.333, 0.333, 0.25]}
+{"kata": "ещё", "pilihan": ["masih", "belum", "mengingatku", "bisnya"], "skor": [0.918, 0.66, 0.25, 0.25]}
+{"kata": "её", "pilihan": ["mengingatnya", "begitulah", "suaminya", "tetangganya"], "skor": [0.25, 0.25, 0.167, 0.167]}
+{"kata": "жак", "pilihan": ["jack"], "skor": [0.167]}
+{"kata": "жареной", "pilihan": ["sehat", "salad", "kentang", "goreng"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "жарко", "pilihan": ["panas", "yah"], "skor": [0.332, 0.167]}
+{"kata": "ждать", "pilihan": ["menunggu", "membuatmu", "lama"], "skor": [0.277, 0.25, 0.056]}
+{"kata": "ждёт", "pilihan": ["kereta", "api"], "skor": [0.333, 0.111]}
+{"kata": "ждёте", "pilihan": ["menulislah", "tunggu"], "skor": [0.167, 0.056]}
+{"kata": "ждёшь", "pilihan": ["nunggu", "bus"], "skor": [0.499, 0.254]}
+{"kata": "же", "pilihan": ["menulislah", "kan", "tunggu"], "skor": [0.167, 0.167, 0.056]}
+{"kata": "желудок", "pilihan": ["perut"], "skor": [0.167]}
+{"kata": "жена", "pilihan": ["istri", "istriku", "terkadang", "kedua"], "skor": [0.648, 0.499, 0.143, 0.05]}
+{"kata": "женат", "pilihan": ["menikah"], "skor": [0.125]}
+{"kata": "женился", "pilihan": ["menikah"], "skor": [0.489]}
+{"kata": "женой", "pilihan": ["istrimu"], "skor": [0.083]}
+{"kata": "жену", "pilihan": ["istrimu"], "skor": [0.125]}
+{"kata": "женщина", "pilihan": ["wanita", "perempuan", "tersangkanya", "kaukasia"], "skor": [0.417, 0.367, 0.25, 0.25]}
+{"kata": "женщины", "pilihan": ["mengubah", "wanita"], "skor": [0.333, 0.205]}
+{"kata": "жены", "pilihan": ["istri"], "skor": [0.188]}
+{"kata": "женьшень", "pilihan": ["ginseng", "antidepresan", "alami"], "skor": [0.333, 0.333, 0.111]}
+{"kata": "жива", "pilihan": ["kelima", "bebek"], "skor": [0.125, 0.125]}
+{"kata": "живет", "pilihan": ["serigala", "bangunan"], "skor": [0.125, 0.083]}
+{"kata": "животное", "pilihan": ["karnivor", "binatang", "hewan"], "skor": [0.333, 0.239, 0.125]}
+{"kata": "животные", "pilihan": ["hewan", "pemakan", "gajah", "binatang"], "skor": [0.75, 0.333, 0.25, 0.149]}
+{"kata": "живу", "pilihan": ["yokohama", "tbilisi", "moldova", "beograd"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "живут", "pilihan": ["sunda", "baghdad", "nenekmu", "desa"], "skor": [0.25, 0.25, 0.125, 0.125]}
+{"kata": "живём", "pilihan": ["tinggal"], "skor": [0.053]}
+{"kata": "живёт", "pilihan": ["wales", "istana", "keluargaku", "sang"], "skor": [0.25, 0.25, 0.2, 0.125]}
+{"kata": "жидкости", "pilihan": ["cairan"], "skor": [0.25]}
+{"kata": "жизни", "pilihan": ["padam", "lilin", "hidupku", "menunggangi"], "skor": [0.2, 0.2, 0.199, 0.143]}
+{"kata": "жизнь", "pilihan": ["kehidupan", "hidupku", "bahaya", "singkat"], "skor": [0.989, 0.295, 0.25, 0.2]}
+{"kata": "жил", "pilihan": ["bin", "singapura"], "skor": [0.25, 0.083]}
+{"kata": "жить", "pilihan": ["hidup", "tahan", "sendiri", "udara"], "skor": [0.413, 0.25, 0.135, 0.056]}
+{"kata": "жёлтое", "pilihan": ["kuning"], "skor": [0.083]}
+{"kata": "жёлтый", "pilihan": ["kuning", "brasil", "bendera"], "skor": [0.715, 0.056, 0.056]}
+{"kata": "за", "pilihan": ["negeri", "sarannya", "belakangku", "luar"], "skor": [0.883, 0.333, 0.333, 0.327]}
+{"kata": "забыл", "pilihan": ["lupa", "mematikan", "judul", "menelepon"], "skor": [0.521, 0.25, 0.2, 0.111]}
+{"kata": "забыли", "pilihan": ["menutup", "lupa"], "skor": [0.125, 0.111]}
+{"kata": "забыть", "pilihan": ["namanya", "melupakannya", "ingat"], "skor": [0.2, 0.2, 0.125]}
+{"kata": "заваривает", "pilihan": ["membuat"], "skor": [0.083]}
+{"kata": "завтра", "pilihan": ["esok", "besok", "tahunnya", "kerja"], "skor": [0.98, 0.929, 0.25, 0.167]}
+{"kata": "завтрак", "pilihan": ["sarapan", "memasakkannya"], "skor": [0.393, 0.2]}
+{"kata": "завтракает", "pilihan": ["menyarap"], "skor": [0.5]}
+{"kata": "завтрашнего", "pilihan": ["tunggulah", "pagi"], "skor": [0.25, 0.05]}
+{"kata": "заданием", "pilihan": ["nya", "pr"], "skor": [0.167, 0.083]}
+{"kata": "задать", "pilihan": ["bertanya"], "skor": [0.071]}
+{"kata": "заживо", "pilihan": ["memakanmu", "nyamuk"], "skor": [0.25, 0.083]}
+{"kata": "закрыл", "pilihan": ["menutup", "pintu"], "skor": [0.167, 0.083]}
+{"kata": "закрыта", "pilihan": ["tertutup"], "skor": [0.5]}
+{"kata": "закрыть", "pilihan": ["menutup"], "skor": [0.125]}
+{"kata": "заменгоф", "pilihan": ["zamenhof", "polandia", "lazarus"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "замке", "pilihan": ["istana", "sang"], "skor": [0.25, 0.125]}
+{"kata": "замужем", "pilihan": ["menikah"], "skor": [0.125]}
+{"kata": "замёрз", "pilihan": ["kedinginan"], "skor": [0.333]}
+{"kata": "замёрзла", "pilihan": ["kedinginan"], "skor": [0.333]}
+{"kata": "замёрзли", "pilihan": ["kedinginan"], "skor": [0.333]}
+{"kata": "занят", "pilihan": ["sibuk"], "skor": [0.149]}
+{"kata": "занята", "pilihan": ["sibuk"], "skor": [0.056]}
+{"kata": "занятно", "pilihan": ["menarik"], "skor": [0.2]}
+{"kata": "заняты", "pilihan": ["sibuk"], "skor": [0.083]}
+{"kata": "заплакал", "pilihan": ["hakim", "sang"], "skor": [0.333, 0.167]}
+{"kata": "заплесневел", "pilihan": ["berjamur"], "skor": [0.5]}
+{"kata": "запрета", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "засыпай", "pilihan": ["pergilah"], "skor": [0.5]}
+{"kata": "засыпайте", "pilihan": ["pergilah"], "skor": [0.5]}
+{"kata": "захода", "pilihan": ["terbenam"], "skor": [0.143]}
+{"kata": "зачем", "pilihan": ["sih", "loe", "stempel", "paspor"], "skor": [0.333, 0.333, 0.167, 0.167]}
+{"kata": "звезд", "pilihan": ["jutaan", "semesta", "alam"], "skor": [0.25, 0.125, 0.125]}
+{"kata": "звезда", "pilihan": ["bintang"], "skor": [0.397]}
+{"kata": "звонит", "pilihan": ["meneleponku"], "skor": [0.2]}
+{"kata": "звёзды", "pilihan": ["bintang"], "skor": [0.08]}
+{"kata": "здание", "pilihan": ["bangunan"], "skor": [0.125]}
+{"kata": "здании", "pilihan": ["bangunan"], "skor": [0.083]}
+{"kata": "здесь", "pilihan": ["sini", "tetaplah", "anjingku", "ingatkan"], "skor": [0.725, 0.332, 0.25, 0.2]}
+{"kata": "здоровья", "pilihan": ["tubuh", "berbahaya", "merokok"], "skor": [0.332, 0.063, 0.062]}
+{"kata": "здравствуйте", "pilihan": ["tatoeba"], "skor": [0.167]}
+{"kata": "здрасте", "pilihan": ["hai"], "skor": [0.333]}
+{"kata": "здрасьте", "pilihan": ["hai"], "skor": [0.333]}
+{"kata": "зелёная", "pilihan": ["hijau"], "skor": [0.167]}
+{"kata": "зелёный", "pilihan": ["hijau", "favorit", "brasil", "bendera"], "skor": [0.655, 0.25, 0.056, 0.056]}
+{"kata": "землетрясений", "pilihan": ["gempa", "bumi"], "skor": [0.333, 0.333]}
+{"kata": "зеркалом", "pilihan": ["cermin", "dirinya"], "skor": [0.125, 0.062]}
+{"kata": "зима", "pilihan": ["musim", "tiba", "dingin"], "skor": [0.111, 0.111, 0.067]}
+{"kata": "знает", "pilihan": ["venezuela", "segalanya"], "skor": [0.143, 0.1]}
+{"kata": "знаете", "pilihan": ["permisi"], "skor": [0.067]}
+{"kata": "знаешь", "pilihan": ["ketahui", "tahukah", "latin"], "skor": [0.333, 0.33, 0.167]}
+{"kata": "знаком", "pilihan": ["anakku"], "skor": [0.1]}
+{"kata": "знакомых", "pilihan": ["kenalan"], "skor": [0.25]}
+{"kata": "знал", "pilihan": ["jawabannya", "rencanaku", "kotak", "adikku"], "skor": [0.333, 0.167, 0.167, 0.167]}
+{"kata": "значение", "pilihan": ["makna", "cerita"], "skor": [0.25, 0.25]}
+{"kata": "значит", "pilihan": ["artinya"], "skor": [0.333]}
+{"kata": "знаю", "pilihan": ["mengenalnya", "kenal", "tetanggaku", "mudah"], "skor": [0.249, 0.212, 0.2, 0.2]}
+{"kata": "знают", "pilihan": ["saling", "penemu", "bell"], "skor": [0.2, 0.167, 0.167]}
+{"kata": "зовут", "pilihan": ["namaku", "nama", "kudamu", "hashimoto"], "skor": [0.868, 0.543, 0.498, 0.333]}
+{"kata": "зонт", "pilihan": ["payung"], "skor": [0.305]}
+{"kata": "зонтик", "pilihan": ["payung"], "skor": [0.119]}
+{"kata": "зрение", "pilihan": ["penglihatannya", "buruk"], "skor": [0.25, 0.071]}
+{"kata": "зрения", "pilihan": ["tampak"], "skor": [0.167]}
+{"kata": "зубами", "pilihan": ["leonor", "giginya"], "skor": [0.25, 0.083]}
+{"kata": "зубная", "pilihan": ["pasta", "gigi"], "skor": [0.25, 0.05]}
+{"kata": "зубы", "pilihan": ["salju", "gigiku", "giginya"], "skor": [0.333, 0.25, 0.222]}
+{"kata": "играет", "pilihan": ["lakinya", "pekan", "akhir", "boneka"], "skor": [0.2, 0.167, 0.083, 0.083]}
+{"kata": "играй", "pilihan": ["mainkan"], "skor": [0.5]}
+{"kata": "играйте", "pilihan": ["mainkan", "terbenam"], "skor": [0.5, 0.143]}
+{"kata": "играли", "pilihan": ["hoki", "seharian"], "skor": [0.167, 0.125]}
+{"kata": "играть", "pilihan": ["minecraft", "bermain", "voli", "gitar"], "skor": [0.25, 0.204, 0.2, 0.167]}
+{"kata": "играю", "pilihan": ["biola"], "skor": [0.25]}
+{"kata": "игрок", "pilihan": ["tim"], "skor": [0.1]}
+{"kata": "игрушки", "pilihan": ["kesukaannya"], "skor": [0.111]}
+{"kata": "игрушку", "pilihan": ["mainan", "anaknya"], "skor": [0.988, 0.064]}
+{"kata": "игры", "pilihan": ["permainan"], "skor": [0.333]}
+{"kata": "идеалист", "pilihan": ["idealis"], "skor": [0.5]}
+{"kata": "идеальна", "pilihan": ["sempurna"], "skor": [0.143]}
+{"kata": "идея", "pilihan": ["ide"], "skor": [0.333]}
+{"kata": "идиот", "pilihan": ["idiot"], "skor": [0.333]}
+{"kata": "идти", "pilihan": ["ikut", "bersamamu"], "skor": [0.167, 0.167]}
+{"kata": "идёт", "pilihan": ["perginya"], "skor": [0.333]}
+{"kata": "из", "pilihan": ["berasal", "terbuat", "dari", "kayu"], "skor": [1.0, 0.857, 0.521, 0.497]}
+{"kata": "известный", "pilihan": ["saudaranya", "terkenal", "kakaknya", "pemain"], "skor": [0.25, 0.25, 0.2, 0.125]}
+{"kata": "извиняюсь", "pilihan": ["maaf"], "skor": [0.25]}
+{"kata": "изобрёл", "pilihan": ["penemu", "bell"], "skor": [0.167, 0.167]}
+{"kata": "изучает", "pilihan": ["sovietolog", "dipelajari"], "skor": [0.333, 0.333]}
+{"kata": "изучать", "pilihan": ["belanda", "membosankan"], "skor": [0.497, 0.125]}
+{"kata": "изучаю", "pilihan": ["sardinia"], "skor": [0.25]}
+{"kata": "или", "pilihan": ["atau", "semenanjung"], "skor": [1.0, 0.25]}
+{"kata": "имени", "pilihan": ["daftar"], "skor": [0.2]}
+{"kata": "иметь", "pilihan": ["badan"], "skor": [0.2]}
+{"kata": "импортируют", "pilihan": ["mengimpor", "brasil"], "skor": [0.2, 0.1]}
+{"kata": "имя", "pilihan": ["lengkap", "lengkapmu", "namanya", "melupakannya"], "skor": [0.498, 0.25, 0.2, 0.2]}
+{"kata": "индии", "pilihan": ["buddhisme", "bermula", "india"], "skor": [0.25, 0.125, 0.053]}
+{"kata": "индоевропейский", "pilihan": ["indo", "eropa"], "skor": [0.25, 0.063]}
+{"kata": "индонезией", "pilihan": ["malaysia", "berbatasan"], "skor": [0.25, 0.25]}
+{"kata": "индонезии", "pilihan": ["indonesia", "sunda", "pulau"], "skor": [0.271, 0.25, 0.083]}
+{"kata": "индонезийская", "pilihan": ["menyukai", "makanan", "indonesia"], "skor": [0.25, 0.067, 0.061]}
+{"kata": "индонезийски", "pilihan": ["indonesia"], "skor": [0.09]}
+{"kata": "иногда", "pilihan": ["kadang", "terkadang", "perpustakaan"], "skor": [0.993, 0.143, 0.1]}
+{"kata": "иностранец", "pilihan": ["asing"], "skor": [0.1]}
+{"kata": "иностранка", "pilihan": ["asing"], "skor": [0.1]}
+{"kata": "иностранные", "pilihan": ["asing", "terlambat", "membosankan"], "skor": [0.269, 0.143, 0.125]}
+{"kata": "иностранный", "pilihan": ["caranya"], "skor": [0.25]}
+{"kata": "интересная", "pilihan": ["menarik"], "skor": [0.1]}
+{"kata": "интересно", "pilihan": ["heran"], "skor": [0.125]}
+{"kata": "интересный", "pilihan": ["menarik"], "skor": [0.29]}
+{"kata": "интернета", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "информация", "pilihan": ["informasi"], "skor": [0.333]}
+{"kata": "иокогаме", "pilihan": ["yokohama"], "skor": [0.25]}
+{"kata": "ирана", "pilihan": ["iran"], "skor": [0.25]}
+{"kata": "ирландский", "pilihan": ["irlandia"], "skor": [0.333]}
+{"kata": "искусство", "pilihan": ["sumo", "seni", "diri", "bela"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "испекла", "pilihan": ["membuatkanku", "kue"], "skor": [0.143, 0.143]}
+{"kata": "исправлено", "pilihan": ["bagus"], "skor": [0.167]}
+{"kata": "истории", "pilihan": ["makna", "cerita"], "skor": [0.25, 0.25]}
+{"kata": "историю", "pilihan": ["sejarah", "tercatat", "penemuan", "mengajar"], "skor": [0.979, 0.2, 0.2, 0.167]}
+{"kata": "италия", "pilihan": ["italia", "yunani"], "skor": [0.083, 0.083]}
+{"kata": "итальянскую", "pilihan": ["italia"], "skor": [0.125]}
+{"kata": "их", "pilihan": ["benci"], "skor": [0.2]}
+{"kata": "ищут", "pilihan": ["mencari"], "skor": [0.333]}
+{"kata": "йогурт", "pilihan": ["yoghurt"], "skor": [0.25]}
+{"kata": "каждой", "pilihan": ["masing", "benderanya"], "skor": [0.167, 0.167]}
+{"kata": "каждые", "pilihan": ["pekan", "akhir"], "skor": [0.167, 0.083]}
+{"kata": "каждый", "pilihan": ["setiap", "mendapat", "hadiah", "meneleponku"], "skor": [0.648, 0.25, 0.25, 0.2]}
+{"kata": "кажется", "pilihan": ["sepertinya"], "skor": [0.2]}
+{"kata": "кажешься", "pilihan": ["yakin"], "skor": [0.056]}
+{"kata": "казахстан", "pilihan": ["kazakstan"], "skor": [0.25]}
+{"kata": "как", "pilihan": ["bagaimana", "namamu", "kabarmu", "kudamu"], "skor": [0.752, 0.62, 0.498, 0.498]}
+{"kata": "какая", "pilihan": ["menang", "terpanjang", "tim"], "skor": [0.333, 0.249, 0.167]}
+{"kata": "какие", "pilihan": ["saja", "bertanya", "brasil", "bendera"], "skor": [0.208, 0.071, 0.056, 0.056]}
+{"kata": "каких", "pilihan": ["digunakan"], "skor": [0.167]}
+{"kata": "каково", "pilihan": ["makna", "cerita"], "skor": [0.25, 0.25]}
+{"kata": "какой", "pilihan": ["suatu", "nenekmu", "desa"], "skor": [0.166, 0.125, 0.125]}
+{"kata": "каком", "pilihan": ["adikmu"], "skor": [0.332]}
+{"kata": "календарь", "pilihan": ["menggantung", "kalender"], "skor": [0.25, 0.167]}
+{"kata": "календаря", "pilihan": ["muharam", "hijriah", "kalender"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "камбоджи", "pilihan": ["khmer", "kamboja", "resmi"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "камень", "pilihan": ["batunya", "keras"], "skor": [0.5, 0.25]}
+{"kata": "камеру", "pilihan": ["kamera"], "skor": [0.125]}
+{"kata": "камерун", "pilihan": ["kamerun"], "skor": [0.167]}
+{"kata": "канаде", "pilihan": ["digunakan"], "skor": [0.167]}
+{"kata": "карандаш", "pilihan": ["pensil", "pensilku"], "skor": [0.5, 0.25]}
+{"kata": "кардиологи", "pilihan": ["jantung"], "skor": [0.5]}
+{"kata": "кармане", "pilihan": ["kantongmu"], "skor": [0.2]}
+{"kata": "картина", "pilihan": ["museum", "lukisan", "louvre"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "картины", "pilihan": ["gambar"], "skor": [0.143]}
+{"kata": "картошки", "pilihan": ["sehat", "salad", "kentang", "goreng"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "карту", "pilihan": ["untukmu", "peta", "menggambar"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "карты", "pilihan": ["skala", "petanya"], "skor": [0.25, 0.25]}
+{"kata": "карьеру", "pilihan": ["menyanyi", "karirnya"], "skor": [0.2, 0.2]}
+{"kata": "кататься", "pilihan": ["ski"], "skor": [0.143]}
+{"kata": "кафе", "pilihan": ["kafenya"], "skor": [0.5]}
+{"kata": "квадрата", "pilihan": ["persegi", "papan", "menggambar"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "квартира", "pilihan": ["apartemennya", "gelap"], "skor": [0.25, 0.083]}
+{"kata": "киев", "pilihan": ["kiev", "ibukota", "ukraina"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "кино", "pilihan": ["bioskop", "ayo"], "skor": [0.5, 0.333]}
+{"kata": "китайски", "pilihan": ["cina"], "skor": [0.2]}
+{"kata": "классе", "pilihan": ["kelas", "adikmu", "smp"], "skor": [0.965, 0.332, 0.143]}
+{"kata": "клингонский", "pilihan": ["klingon"], "skor": [0.25]}
+{"kata": "ключ", "pilihan": ["kunciku"], "skor": [0.25]}
+{"kata": "ключи", "pilihan": ["kuncinya"], "skor": [0.499]}
+{"kata": "книга", "pilihan": ["bukuku", "buku", "biasa", "menarik"], "skor": [0.3, 0.243, 0.167, 0.1]}
+{"kata": "книги", "pilihan": ["kertas", "bukuku", "buku", "armenia"], "skor": [0.25, 0.199, 0.167, 0.167]}
+{"kata": "книгу", "pilihan": ["buku", "membaca", "baca", "membawakan"], "skor": [0.424, 0.361, 0.35, 0.2]}
+{"kata": "книжные", "pilihan": ["toko", "perpustakaan"], "skor": [0.2, 0.1]}
+{"kata": "ковре", "pilihan": ["karpet"], "skor": [0.167]}
+{"kata": "когда", "pilihan": ["kapan", "ketika", "turun", "tahunmu"], "skor": [0.889, 0.735, 0.333, 0.333]}
+{"kata": "коко", "pilihan": ["koko", "gorila", "betina"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "кокос", "pilihan": ["kelapa"], "skor": [0.5]}
+{"kata": "колеса", "pilihan": ["roda"], "skor": [0.25]}
+{"kata": "команда", "pilihan": ["menang", "tim"], "skor": [0.333, 0.167]}
+{"kata": "команде", "pilihan": ["tim"], "skor": [0.1]}
+{"kata": "комар", "pilihan": ["digigit", "nyamuk"], "skor": [0.498, 0.332]}
+{"kata": "комары", "pilihan": ["memakanmu", "nyamuk"], "skor": [0.25, 0.083]}
+{"kata": "комната", "pilihan": ["kamarku"], "skor": [0.333]}
+{"kata": "комнате", "pilihan": ["ruangan", "kamarmu", "yah", "sekitar"], "skor": [0.332, 0.25, 0.167, 0.167]}
+{"kata": "комнаты", "pilihan": ["kamarnya"], "skor": [0.143]}
+{"kata": "компания", "pilihan": ["samsung", "perusahaan", "korea"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "компьютер", "pilihan": ["komputerku", "komputernya", "berat", "rumit"], "skor": [0.333, 0.333, 0.333, 0.167]}
+{"kata": "компьютера", "pilihan": ["komputer"], "skor": [0.062]}
+{"kata": "компьютеры", "pilihan": ["komputer"], "skor": [0.062]}
+{"kata": "кондиционера", "pilihan": ["ac"], "skor": [0.25]}
+{"kata": "конец", "pilihan": ["awal", "akhir", "segalanya"], "skor": [0.167, 0.083, 0.083]}
+{"kata": "континент", "pilihan": ["benua", "afrika"], "skor": [0.333, 0.111]}
+{"kata": "корейская", "pilihan": ["samsung", "perusahaan", "korea"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "коробке", "pilihan": ["kotak"], "skor": [0.167]}
+{"kata": "король", "pilihan": ["raja", "rimba", "istana", "sang"], "skor": [0.988, 0.25, 0.25, 0.125]}
+{"kata": "коротка", "pilihan": ["singkat", "abadi"], "skor": [0.2, 0.2]}
+{"kata": "короткие", "pilihan": ["pendek", "rok", "kukuku"], "skor": [0.987, 0.25, 0.2]}
+{"kata": "космос", "pilihan": ["angkasa"], "skor": [0.2]}
+{"kata": "коснуться", "pilihan": ["langit"], "skor": [0.083]}
+{"kata": "кость", "pilihan": ["tulang"], "skor": [0.992]}
+{"kata": "кот", "pilihan": ["kucingku", "kucingmu"], "skor": [0.222, 0.199]}
+{"kata": "которая", "pilihan": ["ayam"], "skor": [0.143]}
+{"kata": "которое", "pilihan": ["punyaku"], "skor": [0.125]}
+{"kata": "который", "pilihan": ["suami", "punyaku", "terbang", "permisi"], "skor": [0.333, 0.125, 0.071, 0.067]}
+{"kata": "которых", "pilihan": ["bernama"], "skor": [0.125]}
+{"kata": "кофе", "pilihan": ["kopi", "kopiku", "merekomendasikan", "merek"], "skor": [1.0, 0.25, 0.2, 0.2]}
+{"kata": "кошек", "pilihan": ["kuat", "kucing", "harimau"], "skor": [0.2, 0.178, 0.1]}
+{"kata": "кошка", "pilihan": ["kucingku", "kucing", "kucingmu"], "skor": [0.222, 0.159, 0.067]}
+{"kata": "кошки", "pilihan": ["kucing"], "skor": [0.17]}
+{"kata": "крайней", "pilihan": ["setidaknya", "sehari", "kebanyakan"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "красив", "pilihan": ["irlandia"], "skor": [0.333]}
+{"kata": "красивая", "pilihan": ["indah"], "skor": [0.152]}
+{"kata": "красивее", "pilihan": ["john"], "skor": [0.083]}
+{"kata": "красивое", "pilihan": ["langitnya"], "skor": [0.333]}
+{"kata": "красивый", "pilihan": ["sulit", "namun", "indah", "tampan"], "skor": [0.2, 0.2, 0.164, 0.146]}
+{"kata": "красная", "pilihan": ["darah", "merah", "berwarna"], "skor": [0.5, 0.398, 0.056]}
+{"kata": "красные", "pilihan": ["merah", "burungnya", "mawar", "berwarna"], "skor": [0.398, 0.25, 0.143, 0.083]}
+{"kata": "красный", "pilihan": ["rumahnya", "merah"], "skor": [0.5, 0.05]}
+{"kata": "кровотечение", "pilihan": ["pendarahan", "mengalami"], "skor": [0.25, 0.083]}
+{"kata": "кровь", "pilihan": ["darah", "berwarna"], "skor": [0.5, 0.056]}
+{"kata": "кроме", "pilihan": ["kecuali", "semuanya"], "skor": [0.981, 0.143]}
+{"kata": "крыла", "pilihan": ["sayap", "mayoritas"], "skor": [0.125, 0.125]}
+{"kata": "кстати", "pilihan": ["omong"], "skor": [0.983]}
+{"kata": "кто", "pilihan": ["memecahkan", "siapa", "vas", "menyaksikan"], "skor": [0.499, 0.407, 0.333, 0.333]}
+{"kata": "ку", "pilihan": ["kukuruyuk"], "skor": [0.996]}
+{"kata": "куда", "pilihan": ["yuk", "gitu", "perginya", "ke"], "skor": [0.333, 0.333, 0.333, 0.077]}
+{"kata": "куклой", "pilihan": ["boneka"], "skor": [0.083]}
+{"kata": "куклу", "pilihan": ["boneka"], "skor": [0.083]}
+{"kata": "купается", "pilihan": ["mandi"], "skor": [0.25]}
+{"kata": "купил", "pilihan": ["membelikan", "membelikannya", "untuknya", "pamanku"], "skor": [0.987, 0.676, 0.25, 0.2]}
+{"kata": "купила", "pilihan": ["semuanya"], "skor": [0.143]}
+{"kata": "купить", "pilihan": ["mantel", "membeli", "memutuskan", "sweter"], "skor": [0.25, 0.186, 0.171, 0.167]}
+{"kata": "курение", "pilihan": ["berbahaya", "merokok"], "skor": [0.063, 0.062]}
+{"kata": "курить", "pilihan": ["merokok", "berhenti", "berbahaya", "tempat"], "skor": [0.75, 0.067, 0.063, 0.062]}
+{"kata": "курицу", "pilihan": ["ayam"], "skor": [0.143]}
+{"kata": "кухне", "pilihan": ["dapur", "mama", "pendapatmu", "memasak"], "skor": [0.498, 0.25, 0.167, 0.05]}
+{"kata": "кухня", "pilihan": ["menyukai", "makanan", "indonesia"], "skor": [0.25, 0.067, 0.061]}
+{"kata": "кхмерский", "pilihan": ["khmer", "kamboja", "resmi"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "лазарь", "pilihan": ["zamenhof", "polandia", "lazarus"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "лапы", "pilihan": ["sayap", "mayoritas"], "skor": [0.125, 0.125]}
+{"kata": "латынь", "pilihan": ["latin"], "skor": [0.167]}
+{"kata": "лев", "pilihan": ["singa", "karnivor", "rimba", "hewan"], "skor": [0.625, 0.333, 0.25, 0.125]}
+{"kata": "левой", "pilihan": ["kiri", "tangan"], "skor": [0.125, 0.083]}
+{"kata": "леонор", "pilihan": ["leonor", "giginya"], "skor": [0.25, 0.083]}
+{"kata": "лес", "pilihan": ["belakang", "hutan"], "skor": [0.25, 0.062]}
+{"kata": "лестница", "pilihan": ["jati", "dibuat", "tangga"], "skor": [0.167, 0.167, 0.056]}
+{"kata": "лестницы", "pilihan": ["tangga"], "skor": [0.083]}
+{"kata": "лесу", "pilihan": ["hutan", "terbenam", "serigala"], "skor": [0.375, 0.143, 0.125]}
+{"kata": "лет", "pilihan": ["berusia", "berumur", "umurmu", "usia"], "skor": [0.999, 0.982, 0.904, 0.563]}
+{"kata": "летает", "pilihan": ["terbang"], "skor": [0.071]}
+{"kata": "летают", "pilihan": ["terbang"], "skor": [0.25]}
+{"kata": "летел", "pilihan": ["tampak"], "skor": [0.167]}
+{"kata": "ли", "pilihan": ["mars"], "skor": [0.2]}
+{"kata": "либо", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "литературы", "pilihan": ["sastra"], "skor": [0.333]}
+{"kata": "лица", "pilihan": ["mukanya"], "skor": [0.2]}
+{"kata": "лишь", "pilihan": ["provokasi", "pihaknya", "hanyalah"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "лошади", "pilihan": ["kuda"], "skor": [0.119]}
+{"kata": "лошадь", "pilihan": ["kudanya", "kuda"], "skor": [0.995, 0.696]}
+{"kata": "лувре", "pilihan": ["museum", "lukisan", "louvre"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "луну", "pilihan": ["bintang"], "skor": [0.08]}
+{"kata": "луны", "pilihan": ["atmosfer"], "skor": [0.25]}
+{"kata": "лучшая", "pilihan": ["meditasi", "terbaik"], "skor": [0.333, 0.111]}
+{"kata": "лучше", "pilihan": ["baik", "pertamanya", "sebaiknya", "lebih"], "skor": [0.363, 0.25, 0.167, 0.099]}
+{"kata": "лучший", "pilihan": ["terbaik", "tim"], "skor": [0.655, 0.1]}
+{"kata": "лыжах", "pilihan": ["ski"], "skor": [0.143]}
+{"kata": "львиц", "pilihan": ["surai", "betina"], "skor": [0.25, 0.125]}
+{"kata": "львы", "pilihan": ["pemakan"], "skor": [0.333]}
+{"kata": "любимая", "pilihan": ["kesukaanku"], "skor": [0.125]}
+{"kata": "любимой", "pilihan": ["kesukaannya"], "skor": [0.111]}
+{"kata": "любимый", "pilihan": ["favorit", "kesukaanku"], "skor": [0.25, 0.125]}
+{"kata": "любит", "pilihan": ["tetapi", "senang", "menyayangi", "mencintaimu"], "skor": [0.987, 0.412, 0.25, 0.25]}
+{"kata": "любишь", "pilihan": ["voli", "italia", "suka"], "skor": [0.2, 0.125, 0.056]}
+{"kata": "люблю", "pilihan": ["segar", "matematika", "poker", "cucuku"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "любовь", "pilihan": ["cinta", "pertamamu", "pertamaku"], "skor": [0.497, 0.167, 0.062]}
+{"kata": "любят", "pilihan": ["olahraga"], "skor": [0.333]}
+{"kata": "люди", "pilihan": ["ramah", "orang", "udara"], "skor": [0.125, 0.1, 0.056]}
+{"kata": "лёгкие", "pilihan": ["ringan", "luka", "mengalami"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "лёд", "pilihan": ["es"], "skor": [0.25]}
+{"kata": "магазины", "pilihan": ["toko", "perpustakaan"], "skor": [0.2, 0.1]}
+{"kata": "майнкрафт", "pilihan": ["minecraft", "berhentilah"], "skor": [0.25, 0.125]}
+{"kata": "майонез", "pilihan": ["mayones"], "skor": [0.25]}
+{"kata": "малайзия", "pilihan": ["malaysia", "berbatasan"], "skor": [0.25, 0.25]}
+{"kata": "маленькая", "pilihan": ["mobilnya", "kecil", "apartemennya", "gelap"], "skor": [0.5, 0.284, 0.25, 0.083]}
+{"kata": "маленькие", "pilihan": ["kecil"], "skor": [0.283]}
+{"kata": "маленький", "pilihan": ["kecilnya", "kotor", "kulkas"], "skor": [0.333, 0.111, 0.056]}
+{"kata": "мальчик", "pilihan": ["si", "gadis", "pemuda"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "мама", "pilihan": ["ibumu", "mama", "membuatkanku", "kue"], "skor": [0.253, 0.25, 0.143, 0.143]}
+{"kata": "мамином", "pilihan": ["karpet"], "skor": [0.167]}
+{"kata": "маму", "pilihan": ["menyayangi"], "skor": [0.25]}
+{"kata": "марии", "pilihan": ["adik"], "skor": [0.05]}
+{"kata": "марко", "pilihan": ["marco"], "skor": [0.25]}
+{"kata": "марку", "pilihan": ["merekomendasikan", "merek"], "skor": [0.2, 0.2]}
+{"kata": "марсе", "pilihan": ["mars"], "skor": [0.2]}
+{"kata": "маске", "pilihan": ["mengenalinya"], "skor": [0.111]}
+{"kata": "маску", "pilihan": ["dikenali"], "skor": [0.143]}
+{"kata": "масла", "pilihan": ["tambahkan", "minyak"], "skor": [0.333, 0.111]}
+{"kata": "масло", "pilihan": ["minyak", "zaitun", "cairan"], "skor": [0.659, 0.25, 0.25]}
+{"kata": "масштаб", "pilihan": ["skala", "petanya"], "skor": [0.25, 0.25]}
+{"kata": "математику", "pilihan": ["matematika"], "skor": [0.25]}
+{"kata": "матери", "pilihan": ["ibunya"], "skor": [0.142]}
+{"kata": "матч", "pilihan": ["pertandingan"], "skor": [0.167]}
+{"kata": "мать", "pilihan": ["ibu", "argentina", "sedang", "ibumu"], "skor": [0.44, 0.25, 0.134, 0.114]}
+{"kata": "махачкала", "pilihan": ["makhachkala", "dagestan"], "skor": [0.333, 0.333]}
+{"kata": "машина", "pilihan": ["mobilku", "tersebut", "mobilnya", "mobilmu"], "skor": [0.503, 0.5, 0.5, 0.333]}
+{"kata": "машине", "pilihan": ["mobil"], "skor": [0.109]}
+{"kata": "машину", "pilihan": ["mobil", "mengemudikan", "memutuskan", "membeli"], "skor": [0.489, 0.2, 0.171, 0.129]}
+{"kata": "машины", "pilihan": ["buah"], "skor": [0.05]}
+{"kata": "мая", "pilihan": ["mei", "internasional", "buruh"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "медведь", "pilihan": ["beruang"], "skor": [0.664]}
+{"kata": "медведя", "pilihan": ["kutub", "beruang"], "skor": [0.2, 0.067]}
+{"kata": "медитация", "pilihan": ["meditasi", "terbaik"], "skor": [0.333, 0.111]}
+{"kata": "международный", "pilihan": ["mei", "internasional", "buruh"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "мексиканская", "pilihan": ["meksiko", "masakan"], "skor": [0.25, 0.25]}
+{"kata": "меню", "pilihan": ["menu"], "skor": [0.25]}
+{"kata": "меня", "pilihan": ["membuatku", "membunuhku", "membenciku", "dengarkan"], "skor": [1.0, 0.992, 0.967, 0.5]}
+{"kata": "меняться", "pilihan": ["berubah"], "skor": [0.25]}
+{"kata": "меняют", "pilihan": ["mengubah"], "skor": [0.333]}
+{"kata": "мере", "pilihan": ["setidaknya", "sehari", "kebanyakan"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "мертва", "pilihan": ["mati"], "skor": [0.25]}
+{"kata": "месте", "pilihan": ["parkir", "dilarang"], "skor": [0.2, 0.2]}
+{"kata": "месяц", "pilihan": ["muharam", "hijriah", "kalender"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "меч", "pilihan": ["pedang"], "skor": [0.333]}
+{"kata": "мечеть", "pilihan": ["masjid"], "skor": [0.5]}
+{"kata": "микроскоп", "pilihan": ["mikroskop"], "skor": [0.333]}
+{"kata": "миллионер", "pilihan": ["jutawan", "dikatakan"], "skor": [0.25, 0.25]}
+{"kata": "миллионы", "pilihan": ["jutaan", "semesta", "alam"], "skor": [0.25, 0.125, 0.125]}
+{"kata": "минералку", "pilihan": ["mineral", "menjual"], "skor": [0.167, 0.111]}
+{"kata": "минеральную", "pilihan": ["meminum", "mineral", "alami"], "skor": [0.083, 0.083, 0.056]}
+{"kata": "мир", "pilihan": ["mengubah", "ketenangan", "kedamaian"], "skor": [0.333, 0.2, 0.2]}
+{"kata": "мира", "pilihan": ["perdamaian", "simbol", "piala", "memenangkan"], "skor": [0.831, 0.333, 0.25, 0.25]}
+{"kata": "миска", "pilihan": ["mangkuknya"], "skor": [0.5]}
+{"kata": "младшая", "pilihan": ["adik", "perempuan"], "skor": [0.199, 0.06]}
+{"kata": "младшему", "pilihan": ["lakiku"], "skor": [0.083]}
+{"kata": "младший", "pilihan": ["adik"], "skor": [0.05]}
+{"kata": "мне", "pilihan": ["umurku", "memberitahukan", "padaku", "duanya"], "skor": [0.992, 0.988, 0.667, 0.499]}
+{"kata": "много", "pilihan": ["banyak", "kenalan", "tentangmu", "barang"], "skor": [0.663, 0.25, 0.2, 0.2]}
+{"kata": "мной", "pilihan": ["belakangku", "sampingku", "bersamaku", "duduk"], "skor": [0.333, 0.332, 0.2, 0.133]}
+{"kata": "мобильный", "pilihan": ["ponsel"], "skor": [0.1]}
+{"kata": "могли", "pilihan": ["mencarikan", "dapatkah", "tas", "isinya"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "могу", "pilihan": ["dapat", "pertanyaanmu", "menjawab", "langit"], "skor": [0.2, 0.167, 0.167, 0.083]}
+{"kata": "могут", "pilihan": ["udara"], "skor": [0.056]}
+{"kata": "моего", "pilihan": ["ayahku"], "skor": [0.121]}
+{"kata": "моей", "pilihan": ["anjingku", "padam", "lilin", "hidupku"], "skor": [0.25, 0.2, 0.2, 0.199]}
+{"kata": "моему", "pilihan": ["menurutku", "lakiku"], "skor": [0.498, 0.083]}
+{"kata": "можем", "pilihan": ["nanti", "bisakah"], "skor": [0.25, 0.062]}
+{"kata": "может", "pilihan": ["mungkin", "pun", "menyalahkan", "menurutmu"], "skor": [0.752, 0.209, 0.2, 0.2]}
+{"kata": "можешь", "pilihan": ["boleh", "kan", "duduk", "bisakah"], "skor": [0.992, 0.167, 0.067, 0.05]}
+{"kata": "мои", "pilihan": ["bukuku"], "skor": [0.199]}
+{"kata": "моим", "pilihan": ["belakang", "umum", "anakku", "hutan"], "skor": [0.25, 0.2, 0.1, 0.062]}
+{"kata": "моими", "pilihan": ["dekat"], "skor": [0.071]}
+{"kata": "моих", "pilihan": ["rencanaku", "adikku", "jack", "mengetahui"], "skor": [0.167, 0.167, 0.1, 0.083]}
+{"kata": "мой", "pilihan": ["kamulah", "milikku", "ayahku", "tehku"], "skor": [0.499, 0.394, 0.338, 0.333]}
+{"kata": "молдове", "pilihan": ["moldova"], "skor": [0.25]}
+{"kata": "молись", "pilihan": ["berdoalah"], "skor": [0.5]}
+{"kata": "молитесь", "pilihan": ["berdoalah"], "skor": [0.5]}
+{"kata": "молодой", "pilihan": ["pemuda", "muda"], "skor": [0.125, 0.095]}
+{"kata": "молока", "pilihan": ["susu", "perut", "keju", "kerbau"], "skor": [0.538, 0.167, 0.167, 0.083]}
+{"kata": "молоко", "pilihan": ["susunya", "susu", "nggak", "cangkir"], "skor": [0.992, 0.451, 0.167, 0.167]}
+{"kata": "мороженого", "pilihan": ["krim", "es"], "skor": [0.5, 0.25]}
+{"kata": "мост", "pilihan": ["jembatan"], "skor": [0.333]}
+{"kata": "мою", "pilihan": ["sepatu", "anjingnya", "memakan"], "skor": [0.25, 0.083, 0.063]}
+{"kata": "моя", "pilihan": ["ibuku", "istriku", "punyaku", "perempuanku"], "skor": [0.736, 0.499, 0.496, 0.356]}
+{"kata": "моё", "pilihan": ["hobiku", "jack", "punyaku"], "skor": [0.25, 0.167, 0.125]}
+{"kata": "муж", "pilihan": ["suami", "suamiku", "suaminya"], "skor": [0.333, 0.25, 0.167]}
+{"kata": "мужа", "pilihan": ["suaminya", "pipi"], "skor": [0.1, 0.1]}
+{"kata": "мужественно", "pilihan": ["gagah"], "skor": [0.333]}
+{"kata": "мужчина", "pilihan": ["pria"], "skor": [0.435]}
+{"kata": "музыка", "pilihan": ["musik", "malaikat", "para"], "skor": [0.666, 0.333, 0.167]}
+{"kata": "музыку", "pilihan": ["musik", "si", "gadis", "pemuda"], "skor": [0.329, 0.167, 0.167, 0.083]}
+{"kata": "муки", "pilihan": ["tepung"], "skor": [0.25]}
+{"kata": "мусор", "pilihan": ["sampah", "membuang"], "skor": [0.499, 0.125]}
+{"kata": "мусульманского", "pilihan": ["muharam", "hijriah", "kalender"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "мухаррам", "pilihan": ["muharam", "hijriah", "kalender"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "мы", "pilihan": ["london", "kami", "kita", "jantung"], "skor": [0.978, 0.685, 0.532, 0.5]}
+{"kata": "мышь", "pilihan": ["tikusnya", "tikus"], "skor": [0.5, 0.333]}
+{"kata": "мэри", "pilihan": ["mary", "mencium", "pipiku", "sekretaris"], "skor": [0.829, 0.25, 0.2, 0.167]}
+{"kata": "мюриэл", "pilihan": ["muiriel"], "skor": [0.25]}
+{"kata": "мягкая", "pilihan": ["empuk", "bantalmu"], "skor": [0.167, 0.167]}
+{"kata": "мясо", "pilihan": ["daging"], "skor": [0.21]}
+{"kata": "на", "pilihan": ["mendaki", "gunung", "fuji", "lihatlah"], "skor": [0.985, 0.985, 0.985, 0.932]}
+{"kata": "нагрей", "pilihan": ["hangatkan"], "skor": [0.5]}
+{"kata": "надеемся", "pilihan": ["sembuh"], "skor": [0.498]}
+{"kata": "надеюсь", "pilihan": ["semoga", "harap", "berhenti"], "skor": [1.0, 0.315, 0.067]}
+{"kata": "надо", "pilihan": ["harus", "memasakkannya", "ingat", "mencucinya"], "skor": [0.293, 0.2, 0.125, 0.111]}
+{"kata": "назад", "pilihan": ["lalu", "dunia", "meninggal"], "skor": [0.486, 0.095, 0.08]}
+{"kata": "название", "pilihan": ["judul"], "skor": [0.2]}
+{"kata": "найти", "pilihan": ["membantunya", "mencarikan", "dapatkah"], "skor": [0.25, 0.111, 0.111]}
+{"kata": "налево", "pilihan": ["terdiri", "huruf", "abjad"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "нам", "pilihan": ["mengembalikannya", "kepada", "butuh", "memperlihatkan"], "skor": [0.333, 0.247, 0.238, 0.2]}
+{"kata": "нами", "pilihan": ["ikut"], "skor": [0.167]}
+{"kata": "намного", "pilihan": ["john"], "skor": [0.083]}
+{"kata": "написал", "pilihan": ["suratnya", "telah", "kerja"], "skor": [0.333, 0.095, 0.083]}
+{"kata": "написано", "pilihan": ["ukraina", "ditulis"], "skor": [0.125, 0.125]}
+{"kata": "напиши", "pilihan": ["lengkapmu"], "skor": [0.25]}
+{"kata": "напишите", "pilihan": ["menulislah", "tunggu"], "skor": [0.167, 0.056]}
+{"kata": "напомни", "pilihan": ["ingatkan"], "skor": [0.2]}
+{"kata": "нарисовал", "pilihan": ["persegi", "papan", "menggambar"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "нарисую", "pilihan": ["untukmu", "peta", "menggambar"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "нарушения", "pilihan": ["terhadap", "perjodohan", "pelanggaran", "hak"], "skor": [0.125, 0.125, 0.125, 0.125]}
+{"kata": "нас", "pilihan": ["bertujuh", "mencari", "kita", "kami"], "skor": [0.5, 0.333, 0.07, 0.056]}
+{"kata": "население", "pilihan": ["populasi", "lipat"], "skor": [0.125, 0.125]}
+{"kata": "насколько", "pilihan": ["seserius"], "skor": [0.25]}
+{"kata": "настоящее", "pilihan": ["diminum", "asli", "gula"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "наступит", "pilihan": ["musim", "tiba", "dingin"], "skor": [0.111, 0.111, 0.067]}
+{"kata": "научите", "pilihan": ["ajari"], "skor": [0.25]}
+{"kata": "научиться", "pilihan": ["harpa"], "skor": [0.167]}
+{"kata": "находится", "pilihan": ["terletak", "museum", "lukisan", "louvre"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "находятся", "pilihan": ["italia", "yunani"], "skor": [0.083, 0.083]}
+{"kata": "нахожусь", "pilihan": ["dimana"], "skor": [0.25]}
+{"kata": "начал", "pilihan": ["mulai"], "skor": [0.151]}
+{"kata": "начала", "pilihan": ["mulai"], "skor": [0.107]}
+{"kata": "начало", "pilihan": ["awal", "akhir", "segalanya"], "skor": [0.167, 0.083, 0.083]}
+{"kata": "начался", "pilihan": ["turun"], "skor": [0.333]}
+{"kata": "начать", "pilihan": ["terlambat"], "skor": [0.143]}
+{"kata": "начинается", "pilihan": ["bermula"], "skor": [0.25]}
+{"kata": "наш", "pilihan": ["pojok"], "skor": [0.25]}
+{"kata": "наша", "pilihan": ["takdir", "kami"], "skor": [0.333, 0.07]}
+{"kata": "нашего", "pilihan": ["tampak"], "skor": [0.167]}
+{"kata": "нашей", "pilihan": ["halte", "busnya", "dekat"], "skor": [0.143, 0.143, 0.071]}
+{"kata": "нашла", "pilihan": ["menemukan"], "skor": [0.05]}
+{"kata": "нашёл", "pilihan": ["guntingnya", "lemari"], "skor": [0.25, 0.143]}
+{"kata": "не", "pilihan": ["jangan", "bukanlah", "bukan", "percaya"], "skor": [1.0, 1.0, 1.0, 0.997]}
+{"kata": "неба", "pilihan": ["langit"], "skor": [0.083]}
+{"kata": "небо", "pilihan": ["langitnya", "langit"], "skor": [0.333, 0.125]}
+{"kata": "небольшим", "pilihan": ["mencarikan", "dapatkah"], "skor": [0.111, 0.111]}
+{"kata": "небольшой", "pilihan": ["jembatan"], "skor": [0.333]}
+{"kata": "невролог", "pilihan": ["saraf"], "skor": [0.5]}
+{"kata": "невыносимо", "pilihan": ["tahan"], "skor": [0.25]}
+{"kata": "него", "pilihan": ["sepertinya", "bedah"], "skor": [0.2, 0.2]}
+{"kata": "недалеко", "pilihan": ["jauh", "halte", "busnya", "dekat"], "skor": [0.361, 0.143, 0.143, 0.071]}
+{"kata": "недели", "pilihan": ["minggu"], "skor": [0.107]}
+{"kata": "недель", "pilihan": ["program", "berjalan"], "skor": [0.167, 0.056]}
+{"kata": "неделю", "pilihan": ["seminggu"], "skor": [0.125]}
+{"kata": "ней", "pilihan": ["tentangnya"], "skor": [0.2]}
+{"kata": "некоторым", "pilihan": ["poin"], "skor": [0.125]}
+{"kata": "нелегко", "pilihan": ["mudah"], "skor": [0.2]}
+{"kata": "нельзя", "pilihan": ["parkir", "dilarang"], "skor": [0.2, 0.2]}
+{"kata": "немного", "pilihan": ["sedikit", "tambahkan", "tunggu", "sebentar"], "skor": [0.987, 0.333, 0.167, 0.167]}
+{"kata": "ненавидеть", "pilihan": ["membenci"], "skor": [0.222]}
+{"kata": "ненавидит", "pilihan": ["musuhnya", "musuh", "membenci"], "skor": [0.25, 0.125, 0.083]}
+{"kata": "ненавижу", "pilihan": ["benci", "membencimu"], "skor": [0.297, 0.25]}
+{"kata": "необходимо", "pilihan": ["rapat", "mutlak"], "skor": [0.125, 0.125]}
+{"kata": "неофициальная", "pilihan": ["versi", "resminya"], "skor": [0.25, 0.25]}
+{"kata": "несколько", "pilihan": ["beberapa", "tepat", "memperlihatkan", "ladang"], "skor": [0.833, 0.2, 0.2, 0.2]}
+{"kata": "нет", "pilihan": ["lelah", "surai", "atmosfer", "anjingku"], "skor": [0.333, 0.25, 0.25, 0.25]}
+{"kata": "неуверенным", "pilihan": ["yakin"], "skor": [0.056]}
+{"kata": "неё", "pilihan": ["piano"], "skor": [0.25]}
+{"kata": "ни", "pilihan": ["ataupun", "bir", "mengatakan", "gambar"], "skor": [0.99, 0.495, 0.167, 0.143]}
+{"kata": "нибудь", "pilihan": ["yuk", "gitu", "suatu"], "skor": [0.333, 0.333, 0.166]}
+{"kata": "низкий", "pilihan": ["rendah"], "skor": [0.143]}
+{"kata": "никогда", "pilihan": ["pernah", "mukanya", "menangis", "terlambat"], "skor": [0.333, 0.2, 0.147, 0.143]}
+{"kata": "никого", "pilihan": ["siapa"], "skor": [0.091]}
+{"kata": "никто", "pilihan": ["menyalahkan", "heran", "mengenalinya", "bangunan"], "skor": [0.2, 0.125, 0.111, 0.083]}
+{"kata": "нисколько", "pilihan": ["sama", "sekali"], "skor": [0.125, 0.1]}
+{"kata": "ничего", "pilihan": ["sebaiknya", "kacamata", "masa", "laci"], "skor": [0.167, 0.167, 0.143, 0.1]}
+{"kata": "но", "pilihan": ["tapi", "sulit", "namun", "sempurna"], "skor": [0.317, 0.2, 0.2, 0.143]}
+{"kata": "новая", "pilihan": ["pekerjaan", "baruku", "baru"], "skor": [0.168, 0.167, 0.108]}
+{"kata": "новенького", "pilihan": ["kabar"], "skor": [0.333]}
+{"kata": "нового", "pilihan": ["barumu"], "skor": [0.067]}
+{"kata": "новое", "pilihan": ["aturan"], "skor": [0.333]}
+{"kata": "новости", "pilihan": ["tadi", "berita"], "skor": [0.167, 0.167]}
+{"kata": "новую", "pilihan": ["baru", "mesin"], "skor": [0.367, 0.083]}
+{"kata": "новый", "pilihan": ["barunya", "andakah", "sekretaris", "baru"], "skor": [0.333, 0.333, 0.167, 0.146]}
+{"kata": "новых", "pilihan": ["pelajari"], "skor": [0.2]}
+{"kata": "ногами", "pilihan": ["menguji", "kedalaman"], "skor": [0.143, 0.143]}
+{"kata": "ногах", "pilihan": ["potong", "kakimu", "kuku"], "skor": [0.2, 0.2, 0.1]}
+{"kata": "ноготь", "pilihan": ["patah", "kuku"], "skor": [0.25, 0.125]}
+{"kata": "ногти", "pilihan": ["potong", "kukuku", "kakimu", "kuku"], "skor": [0.2, 0.2, 0.2, 0.1]}
+{"kata": "нож", "pilihan": ["pisau"], "skor": [0.25]}
+{"kata": "ножницы", "pilihan": ["guntingnya"], "skor": [0.25]}
+{"kata": "ноль", "pilihan": ["nol", "genap", "bilangan"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "номер", "pilihan": ["nomor", "teleponnya", "memberikan", "nomormu"], "skor": [0.413, 0.332, 0.332, 0.25]}
+{"kata": "норвегии", "pilihan": ["norwegia"], "skor": [0.333]}
+{"kata": "нормально", "pilihan": ["normal"], "skor": [0.2]}
+{"kata": "нос", "pilihan": ["mancung", "hidungnya", "hidung"], "skor": [0.498, 0.498, 0.25]}
+{"kata": "носит", "pilihan": ["dikenali"], "skor": [0.143]}
+{"kata": "носки", "pilihan": ["kaus", "kakinya", "ungu", "berwarna"], "skor": [0.333, 0.333, 0.083, 0.056]}
+{"kata": "нравится", "pilihan": ["kucingnya", "suka", "tulisanmu", "menyukai"], "skor": [0.498, 0.271, 0.25, 0.25]}
+{"kata": "нравятся", "pilihan": ["duanya", "penguin", "tanganmu", "rok"], "skor": [0.499, 0.333, 0.25, 0.25]}
+{"kata": "ну", "pilihan": ["jadi"], "skor": [0.221]}
+{"kata": "нужен", "pilihan": ["pengacara", "nomormu", "ketenangan", "kedamaian"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "нужна", "pilihan": ["bantuan", "perlu", "informasi", "memerlukan"], "skor": [0.499, 0.36, 0.333, 0.333]}
+{"kata": "нужно", "pilihan": ["butuhkan", "memperpendek", "artikelku", "membuang"], "skor": [0.332, 0.2, 0.2, 0.125]}
+{"kata": "нужны", "pilihan": ["membutuhkan", "uangmu"], "skor": [0.249, 0.2]}
+{"kata": "нём", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "об", "pilihan": ["armenia", "tentang"], "skor": [0.167, 0.162]}
+{"kata": "оба", "pilihan": ["kedua", "varian"], "skor": [0.397, 0.333]}
+{"kata": "обеда", "pilihan": ["ski"], "skor": [0.143]}
+{"kata": "обещание", "pilihan": ["janji"], "skor": [0.998]}
+{"kata": "обо", "pilihan": ["memikirkanku"], "skor": [0.111]}
+{"kata": "обожаю", "pilihan": ["ketika"], "skor": [0.083]}
+{"kata": "обратно", "pilihan": ["kembali"], "skor": [0.095]}
+{"kata": "обращайся", "pilihan": ["sama"], "skor": [0.25]}
+{"kata": "обувь", "pilihan": ["sepatu", "anjingnya", "memakan"], "skor": [0.25, 0.083, 0.063]}
+{"kata": "объединитесь", "pilihan": ["bersatulah"], "skor": [0.5]}
+{"kata": "объединяйтесь", "pilihan": ["bersatulah"], "skor": [0.5]}
+{"kata": "объяснил", "pilihan": ["menjelaskannya", "itulah"], "skor": [0.332, 0.056]}
+{"kata": "обычно", "pilihan": ["biasanya", "bayam", "biasa"], "skor": [0.2, 0.2, 0.125]}
+{"kata": "огайо", "pilihan": ["ohio"], "skor": [0.333]}
+{"kata": "огня", "pilihan": ["mulut", "buaya", "lepas", "harimau"], "skor": [0.2, 0.2, 0.1, 0.1]}
+{"kata": "ограничить", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "один", "pilihan": ["satu", "sendirian", "jack", "setidaknya"], "skor": [0.202, 0.137, 0.1, 0.091]}
+{"kata": "одна", "pilihan": ["cuma", "terkadang", "sendirian", "satu"], "skor": [0.2, 0.143, 0.137, 0.062]}
+{"kata": "одного", "pilihan": ["silakan", "pilih"], "skor": [0.333, 0.333]}
+{"kata": "одной", "pilihan": ["gambar", "terhadap", "perjodohan", "pelanggaran"], "skor": [0.143, 0.125, 0.125, 0.125]}
+{"kata": "одному", "pilihan": ["tahan"], "skor": [0.25]}
+{"kata": "одну", "pilihan": ["menangkap"], "skor": [0.2]}
+{"kata": "ожидал", "pilihan": ["terpikir", "berjumpa"], "skor": [0.25, 0.25]}
+{"kata": "озере", "pilihan": ["mandi"], "skor": [0.25]}
+{"kata": "озеро", "pilihan": ["terdalam", "baikal", "danau"], "skor": [0.498, 0.498, 0.29]}
+{"kata": "ок", "pilihan": ["baik"], "skor": [0.091]}
+{"kata": "океан", "pilihan": ["samudra"], "skor": [0.2]}
+{"kata": "окно", "pilihan": ["jendela", "jendelanya", "dibuka", "membuka"], "skor": [0.998, 0.25, 0.25, 0.221]}
+{"kata": "около", "pilihan": ["sekitar"], "skor": [0.167]}
+{"kata": "окономияки", "pilihan": ["okonomiyakinya", "enak"], "skor": [0.25, 0.25]}
+{"kata": "октября", "pilihan": ["oktober", "tanggal"], "skor": [0.2, 0.067]}
+{"kata": "оленей", "pilihan": ["rusa", "berburu"], "skor": [0.2, 0.2]}
+{"kata": "оливковое", "pilihan": ["zaitun"], "skor": [0.25]}
+{"kata": "он", "pilihan": ["melainkan", "pura", "ia", "dia"], "skor": [0.994, 0.627, 0.585, 0.524]}
+{"kata": "она", "pilihan": ["wafat", "dialah", "cantik", "menunggu"], "skor": [0.5, 0.49, 0.482, 0.345]}
+{"kata": "они", "pilihan": ["mereka", "mencari", "memakannya", "mengembalikannya"], "skor": [0.885, 0.333, 0.333, 0.333]}
+{"kata": "опасно", "pilihan": ["berbahaya", "tempat"], "skor": [0.063, 0.062]}
+{"kata": "опасности", "pilihan": ["bahaya"], "skor": [0.25]}
+{"kata": "опасны", "pilihan": ["kalajengking", "berbahaya"], "skor": [0.5, 0.497]}
+{"kata": "операцию", "pilihan": ["dioperasi"], "skor": [0.333]}
+{"kata": "опыте", "pilihan": ["pengalamannya", "bercerita"], "skor": [0.2, 0.2]}
+{"kata": "осень", "pilihan": ["semi", "gugur", "musim"], "skor": [0.167, 0.167, 0.111]}
+{"kata": "остались", "pilihan": ["tersisa", "birunya", "permisi", "saja"], "skor": [0.981, 0.981, 0.327, 0.14]}
+{"kata": "останавливаемся", "pilihan": ["menginap"], "skor": [0.25]}
+{"kata": "остановилось", "pilihan": ["jantungnya"], "skor": [0.143]}
+{"kata": "остановись", "pilihan": ["berhenti"], "skor": [0.2]}
+{"kata": "остановитесь", "pilihan": ["berhenti"], "skor": [0.2]}
+{"kata": "остановка", "pilihan": ["halte", "busnya", "dekat"], "skor": [0.143, 0.143, 0.071]}
+{"kata": "остаться", "pilihan": ["tetap"], "skor": [0.948]}
+{"kata": "осторожно", "pilihan": ["hatilah", "berhati"], "skor": [0.25, 0.25]}
+{"kata": "остров", "pilihan": ["sumatra", "pulau", "semenanjung"], "skor": [0.333, 0.332, 0.25]}
+{"kata": "островов", "pilihan": ["pulau"], "skor": [0.083]}
+{"kata": "острый", "pilihan": ["pedas"], "skor": [0.25]}
+{"kata": "от", "pilihan": ["provokasi", "pihaknya", "hanyalah", "perut"], "skor": [0.25, 0.25, 0.25, 0.167]}
+{"kata": "ответ", "pilihan": ["jawabannya"], "skor": [0.333]}
+{"kata": "ответа", "pilihan": ["jawaban"], "skor": [0.258]}
+{"kata": "ответить", "pilihan": ["pertanyaanmu", "menjawab"], "skor": [0.167, 0.167]}
+{"kata": "ответьте", "pilihan": ["jawab"], "skor": [0.333]}
+{"kata": "отвечай", "pilihan": ["jawab"], "skor": [0.333]}
+{"kata": "отвечайте", "pilihan": ["jawab"], "skor": [0.333]}
+{"kata": "отдыхает", "pilihan": ["beristirahat", "bawah", "pohon"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "отец", "pilihan": ["ayah", "ayahnya", "ayahku", "ayahmu"], "skor": [0.64, 0.475, 0.344, 0.2]}
+{"kata": "откройте", "pilihan": ["tas", "isinya", "buka"], "skor": [0.111, 0.111, 0.111]}
+{"kata": "открывается", "pilihan": ["dibuka"], "skor": [0.25]}
+{"kata": "открыла", "pilihan": ["leonor", "membuka", "giginya"], "skor": [0.25, 0.115, 0.083]}
+{"kata": "открыт", "pilihan": ["terbuka", "laci", "mejanya"], "skor": [0.398, 0.167, 0.167]}
+{"kata": "открыта", "pilihan": ["terbuka", "tasmu"], "skor": [0.588, 0.25]}
+{"kata": "открытие", "pilihan": ["tercatat", "penemuan"], "skor": [0.2, 0.2]}
+{"kata": "открыть", "pilihan": ["sampanye", "bantu"], "skor": [0.167, 0.167]}
+{"kata": "отличная", "pilihan": ["biasa"], "skor": [0.167]}
+{"kata": "отремонтировано", "pilihan": ["bagus"], "skor": [0.167]}
+{"kata": "отца", "pilihan": ["ayahku", "ayahnya"], "skor": [0.121, 0.106]}
+{"kata": "отцу", "pilihan": ["sebenarnya", "tahukan", "ayah", "beri"], "skor": [0.333, 0.167, 0.141, 0.056]}
+{"kata": "офисе", "pilihan": ["kantor", "menunggunya"], "skor": [0.488, 0.2]}
+{"kata": "официальным", "pilihan": ["khmer", "kamboja", "resmi"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "официальных", "pilihan": ["uni", "resmi"], "skor": [0.2, 0.1]}
+{"kata": "охотиться", "pilihan": ["rusa", "berburu"], "skor": [0.2, 0.2]}
+{"kata": "очень", "pilihan": ["sangat", "sangatlah", "sekali", "komputernya"], "skor": [1.0, 1.0, 0.6, 0.333]}
+{"kata": "очков", "pilihan": ["kacamata"], "skor": [0.167]}
+{"kata": "пальто", "pilihan": ["mantel"], "skor": [0.25]}
+{"kata": "папа", "pilihan": ["menyayangi", "ibu", "ayah"], "skor": [0.25, 0.152, 0.142]}
+{"kata": "парень", "pilihan": ["pacarku", "pacarmu", "kira"], "skor": [0.331, 0.25, 0.25]}
+{"kata": "париж", "pilihan": ["paris"], "skor": [0.228]}
+{"kata": "париже", "pilihan": ["paris"], "skor": [0.057]}
+{"kata": "парк", "pilihan": ["umum", "taman", "dekat"], "skor": [0.2, 0.144, 0.071]}
+{"kata": "парке", "pilihan": ["berlarian", "seharian"], "skor": [0.25, 0.125]}
+{"kata": "парковаться", "pilihan": ["parkir", "dilarang"], "skor": [0.2, 0.2]}
+{"kata": "парня", "pilihan": ["pacar"], "skor": [0.25]}
+{"kata": "паспорте", "pilihan": ["stempel", "paspor"], "skor": [0.167, 0.167]}
+{"kata": "паста", "pilihan": ["pasta", "gigi"], "skor": [0.25, 0.05]}
+{"kata": "паук", "pilihan": ["laba"], "skor": [0.083]}
+{"kata": "пауков", "pilihan": ["laba"], "skor": [0.493]}
+{"kata": "паутины", "pilihan": ["penuh", "sarang", "laba"], "skor": [0.1, 0.067, 0.05]}
+{"kata": "певца", "pilihan": ["menyanyi", "karirnya", "penyanyi"], "skor": [0.2, 0.2, 0.167]}
+{"kata": "пела", "pilihan": ["menyanyikan"], "skor": [0.167]}
+{"kata": "пение", "pilihan": ["nyanyian"], "skor": [0.25]}
+{"kata": "пенсию", "pilihan": ["pensiun", "pemasukannya", "berkurang", "setengah"], "skor": [0.125, 0.125, 0.125, 0.062]}
+{"kata": "первая", "pilihan": ["cinta", "pertamamu", "pertamaku"], "skor": [0.497, 0.167, 0.062]}
+{"kata": "первый", "pilihan": ["pertamaku", "pertama", "pertamanya", "muharam"], "skor": [0.718, 0.569, 0.25, 0.2]}
+{"kata": "первым", "pilihan": ["pertama"], "skor": [0.397]}
+{"kata": "перед", "pilihan": ["depan", "berdiri", "umum", "cermin"], "skor": [0.996, 0.655, 0.2, 0.125]}
+{"kata": "перестанет", "pilihan": ["berhenti"], "skor": [0.067]}
+{"kata": "перестань", "pilihan": ["minecraft", "berhentilah"], "skor": [0.25, 0.125]}
+{"kata": "песню", "pilihan": ["lagu", "menyanyikan"], "skor": [0.985, 0.167]}
+{"kata": "петь", "pilihan": ["bernyanyi"], "skor": [0.826]}
+{"kata": "пианино", "pilihan": ["piano"], "skor": [0.25]}
+{"kata": "пивные", "pilihan": ["kaca", "bir"], "skor": [0.2, 0.1]}
+{"kata": "пингвины", "pilihan": ["penguin"], "skor": [0.333]}
+{"kata": "письменный", "pilihan": ["rendah"], "skor": [0.143]}
+{"kata": "письмо", "pilihan": ["surat", "suratnya", "suratmu", "putriku"], "skor": [0.771, 0.333, 0.333, 0.25]}
+{"kata": "пить", "pilihan": ["meminum", "mineral", "alami"], "skor": [0.083, 0.083, 0.056]}
+{"kata": "пицца", "pilihan": ["pizzanya"], "skor": [0.333]}
+{"kata": "пишет", "pilihan": ["menulis", "ibunya", "kiri", "surat"], "skor": [0.249, 0.142, 0.125, 0.114]}
+{"kata": "пишется", "pilihan": ["terdiri", "huruf", "abjad"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "пиши", "pilihan": ["tulis"], "skor": [0.143]}
+{"kata": "пишите", "pilihan": ["tulis"], "skor": [0.143]}
+{"kata": "пишу", "pilihan": ["kumau", "putriku"], "skor": [0.25, 0.25]}
+{"kata": "плавает", "pilihan": ["kakakku", "baik", "berenang"], "skor": [0.246, 0.088, 0.062]}
+{"kata": "плавать", "pilihan": ["berenang"], "skor": [0.648]}
+{"kata": "план", "pilihan": ["rencana"], "skor": [0.222]}
+{"kata": "планах", "pilihan": ["rencanaku", "adikku", "mengetahui", "rencana"], "skor": [0.167, 0.167, 0.083, 0.056]}
+{"kata": "пластиковая", "pilihan": ["plastik"], "skor": [0.333]}
+{"kata": "плачет", "pilihan": ["eliza", "menangis"], "skor": [0.5, 0.459]}
+{"kata": "пли", "pilihan": ["api"], "skor": [0.333]}
+{"kata": "плотоядное", "pilihan": ["karnivor"], "skor": [0.333]}
+{"kata": "плотоядные", "pilihan": ["pemakan"], "skor": [0.333]}
+{"kata": "плохое", "pilihan": ["penglihatannya", "buruk"], "skor": [0.25, 0.071]}
+{"kata": "плюшевой", "pilihan": ["kesukaannya"], "skor": [0.111]}
+{"kata": "пляши", "pilihan": ["menarilah"], "skor": [0.2]}
+{"kata": "по", "pilihan": ["berbahasa", "menurutku", "sesuai", "jadwal"], "skor": [0.795, 0.498, 0.498, 0.498]}
+{"kata": "поговорить", "pilihan": ["berbicara", "bicara", "nanti", "tentangnya"], "skor": [0.332, 0.316, 0.25, 0.2]}
+{"kata": "погода", "pilihan": ["cuacanya"], "skor": [0.25]}
+{"kata": "под", "pilihan": ["beristirahat", "bawah", "pohon"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "подарок", "pilihan": ["mendapat", "kadoku", "hadiah"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "подождать", "pilihan": ["menunggunya", "menunggu"], "skor": [0.2, 0.093]}
+{"kata": "подожди", "pilihan": ["tunggulah", "tunggu", "sebentar", "pagi"], "skor": [0.25, 0.167, 0.167, 0.05]}
+{"kata": "подозреваемая", "pilihan": ["tersangkanya", "kaukasia"], "skor": [0.25, 0.25]}
+{"kata": "подумал", "pilihan": ["katanya", "dirinya"], "skor": [0.167, 0.083]}
+{"kata": "подушка", "pilihan": ["empuk", "bantalmu"], "skor": [0.167, 0.167]}
+{"kata": "поезд", "pilihan": ["kereta", "keretanya", "api", "tiba"], "skor": [0.333, 0.25, 0.111, 0.083]}
+{"kata": "поехал", "pilihan": ["rusa", "berburu", "itulah"], "skor": [0.2, 0.2, 0.062]}
+{"kata": "поехать", "pilihan": ["kamerun"], "skor": [0.167]}
+{"kata": "пожаловать", "pilihan": ["wikipedia", "selamat", "tatoeba", "datang"], "skor": [0.25, 0.249, 0.167, 0.156]}
+{"kata": "пожалуйста", "pilihan": ["tolong", "silakan", "pilih", "ajari"], "skor": [0.721, 0.333, 0.333, 0.25]}
+{"kata": "позвоните", "pilihan": ["telepon", "menelepon"], "skor": [0.167, 0.111]}
+{"kata": "позвонить", "pilihan": ["menelepon"], "skor": [0.111]}
+{"kata": "позвоню", "pilihan": ["meneleponmu"], "skor": [0.333]}
+{"kata": "поздно", "pilihan": ["terlambat"], "skor": [0.143]}
+{"kata": "поздоровался", "pilihan": ["sopan", "menyapaku"], "skor": [0.1, 0.1]}
+{"kata": "поздравляю", "pilihan": ["selamat"], "skor": [0.1]}
+{"kata": "позже", "pilihan": ["nanti", "bisakah"], "skor": [0.25, 0.062]}
+{"kata": "поиграй", "pilihan": ["bermainlah", "temanmu", "teman"], "skor": [0.333, 0.133, 0.051]}
+{"kata": "пойди", "pilihan": ["bermainlah", "temanmu", "teman"], "skor": [0.333, 0.133, 0.051]}
+{"kata": "пойдём", "pilihan": ["yuk", "gitu", "ayo"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "поймал", "pilihan": ["menangkap"], "skor": [0.2]}
+{"kata": "пойти", "pilihan": ["pergi"], "skor": [0.071]}
+{"kata": "показал", "pilihan": ["memperlihatkan"], "skor": [0.2]}
+{"kata": "покер", "pilihan": ["poker"], "skor": [0.2]}
+{"kata": "покой", "pilihan": ["ketenangan", "kedamaian"], "skor": [0.2, 0.2]}
+{"kata": "покраснели", "pilihan": ["memerah", "pipi"], "skor": [0.333, 0.167]}
+{"kata": "покупает", "pilihan": ["anaknya"], "skor": [0.064]}
+{"kata": "покупать", "pilihan": ["pisau", "supermarket"], "skor": [0.25, 0.167]}
+{"kata": "полдень", "pilihan": ["tengah"], "skor": [0.167]}
+{"kata": "поле", "pilihan": ["ladang"], "skor": [0.2]}
+{"kata": "полезнее", "pilihan": ["sehat", "salad", "kentang", "goreng"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "полететь", "pilihan": ["angkasa"], "skor": [0.2]}
+{"kata": "политическим", "pilihan": ["suaka", "politik", "pengungsi", "menolak"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "полна", "pilihan": ["misteri", "penuh", "semesta", "alam"], "skor": [0.333, 0.167, 0.167, 0.167]}
+{"kata": "полно", "pilihan": ["penuh", "sarang", "laba"], "skor": [0.1, 0.067, 0.05]}
+{"kata": "полного", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "полное", "pilihan": ["lengkap", "lengkapmu", "tulis"], "skor": [0.498, 0.25, 0.095]}
+{"kata": "половина", "pilihan": ["setengah"], "skor": [0.167]}
+{"kata": "полуостров", "pilihan": ["semenanjung"], "skor": [0.25]}
+{"kata": "получили", "pilihan": ["ringan", "luka", "mengalami"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "получилось", "pilihan": ["heran"], "skor": [0.125]}
+{"kata": "получит", "pilihan": ["mendapat", "hadiah"], "skor": [0.25, 0.25]}
+{"kata": "получится", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "полымя", "pilihan": ["mulut", "buaya", "lepas", "harimau"], "skor": [0.2, 0.2, 0.1, 0.1]}
+{"kata": "поля", "pilihan": ["tampak"], "skor": [0.167]}
+{"kata": "поляк", "pilihan": ["zamenhof", "polandia", "lazarus"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "помнит", "pilihan": ["mengingatku"], "skor": [0.25]}
+{"kata": "помню", "pilihan": ["mengingatnya", "begitulah"], "skor": [0.25, 0.25]}
+{"kata": "помоги", "pilihan": ["sampanye", "bantu"], "skor": [0.167, 0.167]}
+{"kata": "помочь", "pilihan": ["membantuku", "membantu", "haruskah", "membantunya"], "skor": [0.49, 0.375, 0.25, 0.25]}
+{"kata": "помощь", "pilihan": ["bantuan", "bantuanmu", "nya", "pr"], "skor": [0.499, 0.2, 0.167, 0.083]}
+{"kata": "помыть", "pilihan": ["mencucinya"], "skor": [0.111]}
+{"kata": "понедельник", "pilihan": ["senin", "rabu", "ahad"], "skor": [0.996, 0.37, 0.143]}
+{"kata": "понимаю", "pilihan": ["mengerti"], "skor": [0.138]}
+{"kata": "понял", "pilihan": ["itulah"], "skor": [0.056]}
+{"kata": "поняла", "pilihan": ["mengerti"], "skor": [0.143]}
+{"kata": "поняли", "pilihan": ["mengerti"], "skor": [0.143]}
+{"kata": "попал", "pilihan": ["lintas", "dick", "mengalami"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "популярен", "pilihan": ["seniman", "populer"], "skor": [0.25, 0.25]}
+{"kata": "пора", "pilihan": ["saatnya", "waktunya", "bangun"], "skor": [1.0, 0.996, 0.125]}
+{"kata": "после", "pilihan": ["setelah", "terbenam", "ski", "pensiun"], "skor": [0.833, 0.143, 0.143, 0.125]}
+{"kata": "последний", "pilihan": ["terakhirnya"], "skor": [0.333]}
+{"kata": "послезавтра", "pilihan": ["lusa", "datanglah"], "skor": [0.999, 0.5]}
+{"kata": "послушайте", "pilihan": ["dengarkan"], "skor": [0.5]}
+{"kata": "посмотрев", "pilihan": ["nonton"], "skor": [0.2]}
+{"kata": "посмотрела", "pilihan": ["langit"], "skor": [0.125]}
+{"kata": "посольство", "pilihan": ["suaka", "politik", "pengungsi", "menolak"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "постели", "pilihan": ["berbahaya", "tempat"], "skor": [0.063, 0.062]}
+{"kata": "постой", "pilihan": ["tunggu"], "skor": [0.333]}
+{"kata": "постриги", "pilihan": ["potong", "kakimu", "kuku"], "skor": [0.2, 0.2, 0.1]}
+{"kata": "потеряйся", "pilihan": ["sana"], "skor": [0.077]}
+{"kata": "потерять", "pilihan": ["kehilangan"], "skor": [0.25]}
+{"kata": "потухнет", "pilihan": ["padam", "lilin"], "skor": [0.2, 0.2]}
+{"kata": "поцеловала", "pilihan": ["mencium", "pipiku", "suaminya", "pipi"], "skor": [0.25, 0.2, 0.1, 0.1]}
+{"kata": "почему", "pilihan": ["mengapa", "kenapa", "ingatkan", "tasku"], "skor": [0.926, 0.716, 0.2, 0.167]}
+{"kata": "почерк", "pilihan": ["tulisan", "tangannya", "dibaca", "tulisanmu"], "skor": [1.0, 0.999, 0.972, 0.25]}
+{"kata": "пошли", "pilihan": ["pisau", "ski"], "skor": [0.25, 0.143]}
+{"kata": "пошёл", "pilihan": ["nonton"], "skor": [0.2]}
+{"kata": "поэтому", "pilihan": ["itulah"], "skor": [0.056]}
+{"kata": "прав", "pilihan": ["iya", "menurutmu", "terhadap", "perjodohan"], "skor": [0.333, 0.2, 0.125, 0.125]}
+{"kata": "правая", "pilihan": ["kananku", "tangan"], "skor": [0.25, 0.083]}
+{"kata": "правду", "pilihan": ["sebenarnya", "tahukan", "beri", "kepada"], "skor": [0.333, 0.167, 0.056, 0.056]}
+{"kata": "правды", "pilihan": ["kebenaran"], "skor": [0.333]}
+{"kata": "правила", "pilihan": ["peraturan", "dipatuhi"], "skor": [0.333, 0.333]}
+{"kata": "правило", "pilihan": ["aturan"], "skor": [0.333]}
+{"kata": "правильного", "pilihan": ["jawaban"], "skor": [0.258]}
+{"kata": "правильные", "pilihan": ["varian"], "skor": [0.333]}
+{"kata": "практически", "pilihan": ["memanggil", "kepala"], "skor": [0.111, 0.111]}
+{"kata": "предоставляет", "pilihan": ["suaka", "politik", "pengungsi", "menolak"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "прекрасный", "pilihan": ["dekat"], "skor": [0.071]}
+{"kata": "прекрати", "pilihan": ["hentikan", "buang", "membuang", "berhentilah"], "skor": [1.0, 0.2, 0.1, 0.1]}
+{"kata": "преподаю", "pilihan": ["mengajar"], "skor": [0.167]}
+{"kata": "преподаёт", "pilihan": ["mengajar"], "skor": [0.167]}
+{"kata": "прибыл", "pilihan": ["keretanya", "tiba"], "skor": [0.25, 0.083]}
+{"kata": "привет", "pilihan": ["halo", "sayang", "hai"], "skor": [0.428, 0.167, 0.167]}
+{"kata": "приветик", "pilihan": ["halo"], "skor": [0.143]}
+{"kata": "приветливые", "pilihan": ["ramah"], "skor": [0.125]}
+{"kata": "привидений", "pilihan": ["hantu"], "skor": [0.062]}
+{"kata": "привидения", "pilihan": ["berhantu"], "skor": [0.167]}
+{"kata": "пригласил", "pilihan": ["mengundang"], "skor": [0.333]}
+{"kata": "приготовил", "pilihan": ["membuat"], "skor": [0.363]}
+{"kata": "приготовить", "pilihan": ["memasakkannya"], "skor": [0.2]}
+{"kata": "приехал", "pilihan": ["bisnya", "jantungnya"], "skor": [0.25, 0.143]}
+{"kata": "признавайся", "pilihan": ["mengakulah"], "skor": [0.25]}
+{"kata": "признавайтесь", "pilihan": ["mengakulah"], "skor": [0.25]}
+{"kata": "признайся", "pilihan": ["mengakulah"], "skor": [0.25]}
+{"kata": "признайтесь", "pilihan": ["mengakulah"], "skor": [0.25]}
+{"kata": "прийти", "pilihan": ["datang"], "skor": [0.058]}
+{"kata": "приложения", "pilihan": ["teleponku", "aplikasi"], "skor": [0.143, 0.143]}
+{"kata": "принадлежит", "pilihan": ["lakiku"], "skor": [0.083]}
+{"kata": "принес", "pilihan": ["membawakan", "bill"], "skor": [0.2, 0.2]}
+{"kata": "принесу", "pilihan": ["kembali"], "skor": [0.095]}
+{"kata": "принцем", "pilihan": ["tidaklah", "semudah", "pangeran"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "принёс", "pilihan": ["membawa"], "skor": [0.2]}
+{"kata": "природную", "pilihan": ["meminum", "mineral", "alami"], "skor": [0.083, 0.083, 0.056]}
+{"kata": "природный", "pilihan": ["ginseng", "antidepresan", "alami"], "skor": [0.333, 0.333, 0.111]}
+{"kata": "приходил", "pilihan": ["sih", "loe", "kok"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "приходите", "pilihan": ["datanglah"], "skor": [0.5]}
+{"kata": "пришли", "pilihan": ["tepat"], "skor": [0.2]}
+{"kata": "проблема", "pilihan": ["masalah", "seserius", "masalahku", "singapura"], "skor": [0.473, 0.25, 0.25, 0.056]}
+{"kata": "проблемы", "pilihan": ["sepertinya"], "skor": [0.2]}
+{"kata": "проверяй", "pilihan": ["menguji", "kedalaman"], "skor": [0.143, 0.143]}
+{"kata": "провокация", "pilihan": ["provokasi", "pihaknya", "hanyalah"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "программа", "pilihan": ["program", "berjalan"], "skor": [0.167, 0.056]}
+{"kata": "продал", "pilihan": ["lamanya", "menjual"], "skor": [0.2, 0.067]}
+{"kata": "продаёт", "pilihan": ["mineral", "menjual"], "skor": [0.167, 0.111]}
+{"kata": "проснись", "pilihan": ["bangun"], "skor": [0.25]}
+{"kata": "проснитесь", "pilihan": ["bangun"], "skor": [0.25]}
+{"kata": "прости", "pilihan": ["minta", "maaf", "maafkanlah", "membuatmu"], "skor": [1.0, 0.731, 0.5, 0.25]}
+{"kata": "простите", "pilihan": ["permisi"], "skor": [0.067]}
+{"kata": "просто", "pilihan": ["hobi", "tidaklah", "semudah", "pangeran"], "skor": [0.333, 0.2, 0.2, 0.2]}
+{"kata": "простой", "pilihan": ["sederhana", "pertanyaannya"], "skor": [0.535, 0.5]}
+{"kata": "простоты", "pilihan": ["kesederhanaan", "kejelasan", "penting"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "просыпайся", "pilihan": ["bangunlah"], "skor": [1.0]}
+{"kata": "просыпайтесь", "pilihan": ["bangun"], "skor": [0.25]}
+{"kata": "профессиональный", "pilihan": ["profesional"], "skor": [0.333]}
+{"kata": "прошлом", "pilihan": ["lalu", "masa", "kanker", "kakeknya"], "skor": [0.216, 0.143, 0.143, 0.143]}
+{"kata": "прыгни", "pilihan": ["lompat"], "skor": [1.0]}
+{"kata": "прячется", "pilihan": ["gorden", "bersembunyi", "balik"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "прячься", "pilihan": ["sembunyi"], "skor": [0.5]}
+{"kata": "прячьтесь", "pilihan": ["sembunyi"], "skor": [0.5]}
+{"kata": "птиц", "pilihan": ["nyanyian", "burung", "sayap", "mayoritas"], "skor": [0.25, 0.218, 0.125, 0.125]}
+{"kata": "птица", "pilihan": ["burungnya", "sarangnya"], "skor": [0.25, 0.2]}
+{"kata": "птицы", "pilihan": ["burung", "terbang", "membangun", "burungnya"], "skor": [0.333, 0.25, 0.25, 0.25]}
+{"kata": "пунктам", "pilihan": ["poin"], "skor": [0.125]}
+{"kata": "пусто", "pilihan": ["kosong", "tasku", "kulkasnya"], "skor": [0.37, 0.167, 0.095]}
+{"kata": "пустой", "pilihan": ["kosong"], "skor": [0.125]}
+{"kata": "пуэрто", "pilihan": ["riko", "puerto"], "skor": [0.25, 0.25]}
+{"kata": "пьют", "pilihan": ["diminum", "asli", "minum", "gula"], "skor": [0.2, 0.2, 0.099, 0.067]}
+{"kata": "пьёт", "pilihan": ["minum"], "skor": [0.195]}
+{"kata": "пьёшь", "pilihan": ["seberapa"], "skor": [0.25]}
+{"kata": "пятница", "pilihan": ["jumat", "sabtu", "ahad"], "skor": [0.732, 0.195, 0.143]}
+{"kata": "пятый", "pilihan": ["kelima", "bebek"], "skor": [0.125, 0.125]}
+{"kata": "пять", "pilihan": ["lima", "sembilan"], "skor": [0.749, 0.05]}
+{"kata": "работа", "pilihan": ["pekerjaanmu", "pekerjaan", "baruku"], "skor": [0.2, 0.168, 0.167]}
+{"kata": "работает", "pilihan": ["berfungsi", "program", "bekerja", "berjalan"], "skor": [0.333, 0.167, 0.067, 0.056]}
+{"kata": "работал", "pilihan": ["sepanjang", "biasa", "dulu", "bekerja"], "skor": [0.25, 0.125, 0.111, 0.083]}
+{"kata": "работали", "pilihan": ["aljazair", "dulu", "sepuluh"], "skor": [0.2, 0.067, 0.056]}
+{"kata": "работать", "pilihan": ["pabrik", "bekerja"], "skor": [0.167, 0.096]}
+{"kata": "работаю", "pilihan": ["kerja"], "skor": [0.167]}
+{"kata": "работают", "pilihan": ["para", "ladang", "dewasa", "bekerja"], "skor": [0.25, 0.2, 0.2, 0.078]}
+{"kata": "работник", "pilihan": ["pegawai"], "skor": [0.167]}
+{"kata": "работу", "pilihan": ["kehilangan"], "skor": [0.25]}
+{"kata": "радио", "pilihan": ["radio", "mendengarkan", "radionya", "keras"], "skor": [0.495, 0.371, 0.333, 0.167]}
+{"kata": "раз", "pilihan": ["kali", "ayahmu", "mengemudikan", "sekali"], "skor": [0.472, 0.2, 0.2, 0.195]}
+{"kata": "раза", "pilihan": ["seminggu", "kali"], "skor": [0.125, 0.096]}
+{"kata": "разбил", "pilihan": ["memecahkan", "vas", "jendelanya"], "skor": [0.499, 0.333, 0.25]}
+{"kata": "разбуди", "pilihan": ["bangunkan"], "skor": [0.25]}
+{"kata": "разогрей", "pilihan": ["hangatkan"], "skor": [0.5]}
+{"kata": "разозлил", "pilihan": ["marah"], "skor": [0.111]}
+{"kata": "рака", "pilihan": ["kanker", "kakeknya"], "skor": [0.143, 0.143]}
+{"kata": "ранения", "pilihan": ["ringan", "luka", "mengalami"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "раньше", "pilihan": ["aljazair", "dulu"], "skor": [0.2, 0.067]}
+{"kata": "расписанию", "pilihan": ["sesuai", "jadwal", "pesawatnya", "landas"], "skor": [0.498, 0.498, 0.25, 0.25]}
+{"kata": "рассказал", "pilihan": ["pengalamannya", "bercerita"], "skor": [0.2, 0.2]}
+{"kata": "расы", "pilihan": ["tersangkanya", "kaukasia"], "skor": [0.25, 0.25]}
+{"kata": "ребёнок", "pilihan": ["mendapat", "hadiah", "anakku", "menunggangi"], "skor": [0.25, 0.25, 0.167, 0.143]}
+{"kata": "река", "pilihan": ["sungai", "lebar"], "skor": [0.508, 0.5]}
+{"kata": "рекомендацию", "pilihan": ["sarannya", "atas"], "skor": [0.333, 0.056]}
+{"kata": "рекомендую", "pilihan": ["merekomendasikan", "merek"], "skor": [0.2, 0.2]}
+{"kata": "решил", "pilihan": ["memutuskan", "ikut"], "skor": [0.453, 0.167]}
+{"kata": "риге", "pilihan": ["riga"], "skor": [0.2]}
+{"kata": "рико", "pilihan": ["riko", "puerto"], "skor": [0.25, 0.25]}
+{"kata": "рис", "pilihan": ["nasi", "setidaknya", "sehari", "kebanyakan"], "skor": [0.669, 0.091, 0.091, 0.091]}
+{"kata": "родился", "pilihan": ["lahir"], "skor": [0.179]}
+{"kata": "родителей", "pilihan": ["memanggil", "kepala"], "skor": [0.111, 0.111]}
+{"kata": "родители", "pilihan": ["para", "tua"], "skor": [0.25, 0.076]}
+{"kata": "родной", "pilihan": ["klingon", "ibunya"], "skor": [0.25, 0.064]}
+{"kata": "рождения", "pilihan": ["ulang", "tahunku", "tahunmu", "muiriel"], "skor": [0.954, 0.488, 0.333, 0.25]}
+{"kata": "розы", "pilihan": ["mawar"], "skor": [0.143]}
+{"kata": "роман", "pilihan": ["novel", "membosankan"], "skor": [0.653, 0.167]}
+{"kata": "романы", "pilihan": ["novel", "hobiku"], "skor": [0.309, 0.25]}
+{"kata": "россии", "pilihan": ["bensin", "rusia"], "skor": [0.2, 0.134]}
+{"kata": "россия", "pilihan": ["sekuler"], "skor": [0.333]}
+{"kata": "рубашке", "pilihan": ["kemeja"], "skor": [0.2]}
+{"kata": "рука", "pilihan": ["kananku", "tangan"], "skor": [0.25, 0.083]}
+{"kata": "руки", "pilihan": ["tanganku", "tanganmu", "dingin"], "skor": [0.333, 0.25, 0.05]}
+{"kata": "рукой", "pilihan": ["kiri", "tangan"], "skor": [0.125, 0.083]}
+{"kata": "русский", "pilihan": ["rusia", "sulit", "namun"], "skor": [0.311, 0.2, 0.2]}
+{"kata": "русских", "pilihan": ["kerja", "rusia"], "skor": [0.083, 0.055]}
+{"kata": "рыба", "pilihan": ["ikan", "kesukaanku", "seekor"], "skor": [0.405, 0.125, 0.056]}
+{"kata": "рыбу", "pilihan": ["menangkap", "ikan"], "skor": [0.2, 0.055]}
+{"kata": "рыбы", "pilihan": ["ikan", "air"], "skor": [0.257, 0.073]}
+{"kata": "рынке", "pilihan": ["pasar"], "skor": [0.499]}
+{"kata": "рюкзак", "pilihan": ["ransel", "ranselmu", "miliknya"], "skor": [0.499, 0.333, 0.252]}
+{"kata": "рядом", "pilihan": ["sampingku", "sampingmu", "samping", "dekat"], "skor": [0.332, 0.25, 0.25, 0.071]}
+{"kata": "садовник", "pilihan": ["tukang", "kebun"], "skor": [0.5, 0.125]}
+{"kata": "садом", "pilihan": ["mencarikan", "dapatkah"], "skor": [0.111, 0.111]}
+{"kata": "саксофон", "pilihan": ["saksofonku"], "skor": [0.333]}
+{"kata": "салат", "pilihan": ["sehat", "salad", "kentang", "goreng"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "сам", "pilihan": ["mengatakannya"], "skor": [0.333]}
+{"kata": "самая", "pilihan": ["terpanjang", "paling"], "skor": [0.249, 0.241]}
+{"kata": "самка", "pilihan": ["koko", "gorila", "betina"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "самолет", "pilihan": ["pesawatnya", "landas", "tampak", "lepas"], "skor": [0.25, 0.25, 0.167, 0.125]}
+{"kata": "самолёте", "pilihan": ["pesawat"], "skor": [0.166]}
+{"kata": "самсунг", "pilihan": ["samsung", "perusahaan", "korea"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "самый", "pilihan": ["paling", "inilah"], "skor": [0.383, 0.125]}
+{"kata": "сардинский", "pilihan": ["sardinia"], "skor": [0.25]}
+{"kata": "сахар", "pilihan": ["gula"], "skor": [0.658]}
+{"kata": "сахара", "pilihan": ["tawar", "diminum", "asli", "gula"], "skor": [0.2, 0.2, 0.2, 0.067]}
+{"kata": "свалился", "pilihan": ["tangga"], "skor": [0.083]}
+{"kata": "свежий", "pilihan": ["segar"], "skor": [0.25]}
+{"kata": "светловолосый", "pilihan": ["ramping", "pirang", "berambut"], "skor": [0.2, 0.1, 0.1]}
+{"kata": "светское", "pilihan": ["sekuler"], "skor": [0.333]}
+{"kata": "свеча", "pilihan": ["padam", "lilin"], "skor": [0.2, 0.2]}
+{"kata": "свидания", "pilihan": ["saudaraku"], "skor": [0.333]}
+{"kata": "свинья", "pilihan": ["babi"], "skor": [0.486]}
+{"kata": "свитер", "pilihan": ["sweter"], "skor": [0.167]}
+{"kata": "своего", "pilihan": ["cucuku", "sayang"], "skor": [0.2, 0.067]}
+{"kata": "своей", "pilihan": ["kamarnya", "kesukaannya", "kamarku"], "skor": [0.143, 0.111, 0.067]}
+{"kata": "своему", "pilihan": ["anaknya"], "skor": [0.064]}
+{"kata": "своим", "pilihan": ["lakinya"], "skor": [0.2]}
+{"kata": "своих", "pilihan": ["musuhnya", "tetanggaku", "musuh", "membenci"], "skor": [0.25, 0.2, 0.125, 0.083]}
+{"kata": "свой", "pilihan": ["masing", "benderanya"], "skor": [0.167, 0.167]}
+{"kata": "свою", "pilihan": ["memperpendek", "lamanya", "artikelku", "menjual"], "skor": [0.2, 0.2, 0.2, 0.067]}
+{"kata": "своё", "pilihan": ["lengkapmu", "tulis"], "skor": [0.25, 0.095]}
+{"kata": "своём", "pilihan": ["sarangnya", "pengalamannya", "bercerita"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "сгинь", "pilihan": ["sana"], "skor": [0.077]}
+{"kata": "сделан", "pilihan": ["keju", "mejanya", "kerbau"], "skor": [0.167, 0.125, 0.083]}
+{"kata": "сделана", "pilihan": ["jati", "dibuat", "diambil", "tangga"], "skor": [0.167, 0.167, 0.167, 0.056]}
+{"kata": "сделаны", "pilihan": ["kertas", "kaca", "bir"], "skor": [0.25, 0.2, 0.1]}
+{"kata": "сделать", "pilihan": ["menyanyi", "karirnya", "kan"], "skor": [0.2, 0.2, 0.167]}
+{"kata": "сделаю", "pilihan": ["secara", "gratis"], "skor": [0.25, 0.25]}
+{"kata": "сделают", "pilihan": ["dioperasi"], "skor": [0.333]}
+{"kata": "себя", "pilihan": ["cermin", "dirinya"], "skor": [0.125, 0.062]}
+{"kata": "сегодня", "pilihan": ["kabarmu", "langitnya", "kering", "hari"], "skor": [0.498, 0.333, 0.333, 0.329]}
+{"kata": "сейчас", "pilihan": ["sekarang", "dimana", "keluarganya", "pukul"], "skor": [0.629, 0.25, 0.1, 0.083]}
+{"kata": "секретарша", "pilihan": ["sekretaris"], "skor": [0.167]}
+{"kata": "секретарь", "pilihan": ["barunya", "andakah", "sekretaris"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "семеро", "pilihan": ["bertujuh"], "skor": [0.5]}
+{"kata": "семидесяти", "pilihan": ["menghitung"], "skor": [0.2]}
+{"kata": "семнадцать", "pilihan": ["belas", "tujuh"], "skor": [0.287, 0.078]}
+{"kata": "семь", "pilihan": ["tujuh", "empat", "enam", "sembilan"], "skor": [0.549, 0.314, 0.278, 0.05]}
+{"kata": "семья", "pilihan": ["keluargaku", "keluarganya"], "skor": [0.2, 0.083]}
+{"kata": "семьёй", "pilihan": ["keluarganya"], "skor": [0.1]}
+{"kata": "сердись", "pilihan": ["marah"], "skor": [0.167]}
+{"kata": "сердце", "pilihan": ["lemah", "jantungku", "jantungnya"], "skor": [0.25, 0.25, 0.143]}
+{"kata": "сердятся", "pilihan": ["marah"], "skor": [0.111]}
+{"kata": "серьезна", "pilihan": ["seserius"], "skor": [0.25]}
+{"kata": "сестра", "pilihan": ["adik", "kakak", "perempuan"], "skor": [0.199, 0.083, 0.06]}
+{"kata": "сесть", "pilihan": ["duduk"], "skor": [0.067]}
+{"kata": "сигаретку", "pilihan": ["rokok"], "skor": [0.5]}
+{"kata": "сидели", "pilihan": ["duduk"], "skor": [0.067]}
+{"kata": "сиди", "pilihan": ["duduk"], "skor": [0.2]}
+{"kata": "сидит", "pilihan": ["sarangnya"], "skor": [0.2]}
+{"kata": "сильнее", "pilihan": ["kuat", "harimau"], "skor": [0.2, 0.1]}
+{"kata": "сильный", "pilihan": ["sekuat"], "skor": [0.143]}
+{"kata": "символ", "pilihan": ["simbol"], "skor": [0.333]}
+{"kata": "сингапур", "pilihan": ["singapura"], "skor": [0.111]}
+{"kata": "сингапура", "pilihan": ["singapura"], "skor": [0.056]}
+{"kata": "сингапуре", "pilihan": ["bin", "singapura"], "skor": [0.25, 0.083]}
+{"kata": "синей", "pilihan": ["kemeja"], "skor": [0.2]}
+{"kata": "синие", "pilihan": ["bibirmu"], "skor": [0.25]}
+{"kata": "синий", "pilihan": ["samudra", "biru", "brasil", "bendera"], "skor": [0.2, 0.15, 0.056, 0.056]}
+{"kata": "синяя", "pilihan": ["biru"], "skor": [0.1]}
+{"kata": "скажите", "pilihan": ["sebenarnya", "tahukan", "beri", "kepada"], "skor": [0.333, 0.167, 0.056, 0.056]}
+{"kata": "сказал", "pilihan": ["mengatakannya", "memberi", "membutuhkanku", "kausku"], "skor": [0.333, 0.249, 0.167, 0.125]}
+{"kata": "сказала", "pilihan": ["bilang"], "skor": [0.083]}
+{"kata": "сказать", "pilihan": ["mengatakan"], "skor": [0.167]}
+{"kata": "сколько", "pilihan": ["anakmu", "harga", "berapa", "umur"], "skor": [0.988, 0.955, 0.859, 0.489]}
+{"kata": "скончалась", "pilihan": ["wafat", "telah"], "skor": [0.5, 0.071]}
+{"kata": "скоро", "pilihan": ["segera", "sebentar", "harap", "sembuh"], "skor": [1.0, 0.664, 0.64, 0.498]}
+{"kata": "скорпионы", "pilihan": ["kalajengking"], "skor": [0.5]}
+{"kata": "скрипке", "pilihan": ["biola"], "skor": [0.25]}
+{"kata": "скучно", "pilihan": ["membosankan"], "skor": [0.125]}
+{"kata": "скучный", "pilihan": ["membosankan"], "skor": [0.167]}
+{"kata": "слабое", "pilihan": ["lemah", "jantungku"], "skor": [0.25, 0.25]}
+{"kata": "сладкая", "pilihan": ["manis"], "skor": [0.25]}
+{"kata": "сладкий", "pilihan": ["nanas", "manis"], "skor": [0.5, 0.25]}
+{"kata": "слишком", "pilihan": ["terlalu", "mahal", "radionya", "bagiku"], "skor": [0.852, 0.404, 0.333, 0.332]}
+{"kata": "слов", "pilihan": ["pelajari", "kata"], "skor": [0.2, 0.127]}
+{"kata": "слова", "pilihan": ["kata", "mengatakan"], "skor": [0.444, 0.167]}
+{"kata": "словарь", "pilihan": ["kamusku", "kamus"], "skor": [0.333, 0.333]}
+{"kata": "слово", "pilihan": ["kata"], "skor": [0.079]}
+{"kata": "сложная", "pilihan": ["rumit", "mesin", "komputer"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "сложно", "pilihan": ["rumit"], "skor": [0.25]}
+{"kata": "сломалась", "pilihan": ["tersebut", "rusak"], "skor": [0.5, 0.167]}
+{"kata": "сломался", "pilihan": ["patah", "kuku"], "skor": [0.25, 0.125]}
+{"kata": "слоны", "pilihan": ["gajah"], "skor": [0.25]}
+{"kata": "служащий", "pilihan": ["pegawai", "bank"], "skor": [0.125, 0.062]}
+{"kata": "случилось", "pilihan": ["terjadi", "hal"], "skor": [0.124, 0.083]}
+{"kata": "слушала", "pilihan": ["si", "gadis", "pemuda"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "слушать", "pilihan": ["radio", "mendengarkan"], "skor": [0.495, 0.371]}
+{"kata": "слышал", "pilihan": ["tentangmu", "menyanyikan"], "skor": [0.2, 0.167]}
+{"kata": "слышу", "pilihan": ["nyanyian"], "skor": [0.25]}
+{"kata": "смерти", "pilihan": ["mati"], "skor": [0.167]}
+{"kata": "смерть", "pilihan": ["kematian", "singkat", "abadi", "alami"], "skor": [0.989, 0.2, 0.2, 0.111]}
+{"kata": "смотрел", "pilihan": ["pertandingan", "cermin", "dirinya"], "skor": [0.167, 0.125, 0.062]}
+{"kata": "снятся", "pilihan": ["bermimpi", "buruk"], "skor": [0.333, 0.095]}
+{"kata": "со", "pilihan": ["sampingku", "kursi", "lakinya", "bersamaku"], "skor": [0.332, 0.222, 0.2, 0.2]}
+{"kata": "собака", "pilihan": ["anjing", "anjingmu", "sepatu", "larinya"], "skor": [0.508, 0.333, 0.25, 0.25]}
+{"kata": "собаки", "pilihan": ["ekor", "anjingku", "anjing", "karpet"], "skor": [0.314, 0.25, 0.207, 0.167]}
+{"kata": "собаку", "pilihan": ["anjingnya"], "skor": [0.222]}
+{"kata": "соблюдаться", "pilihan": ["peraturan", "dipatuhi"], "skor": [0.333, 0.333]}
+{"kata": "совет", "pilihan": ["nasihat"], "skor": [0.167]}
+{"kata": "советолог", "pilihan": ["sovietolog", "dipelajari"], "skor": [0.333, 0.333]}
+{"kata": "совы", "pilihan": ["hantu"], "skor": [0.062]}
+{"kata": "согласен", "pilihan": ["setuju", "poin"], "skor": [0.57, 0.125]}
+{"kata": "согласна", "pilihan": ["setuju"], "skor": [0.143]}
+{"kata": "согласны", "pilihan": ["setuju"], "skor": [0.285]}
+{"kata": "сожалению", "pilihan": ["sayang"], "skor": [0.083]}
+{"kata": "сократить", "pilihan": ["memperpendek", "artikelku"], "skor": [0.2, 0.2]}
+{"kata": "солнца", "pilihan": ["terbenam"], "skor": [0.143]}
+{"kata": "солнце", "pilihan": ["matahari"], "skor": [0.75]}
+{"kata": "соль", "pilihan": ["garam"], "skor": [0.25]}
+{"kata": "солёная", "pilihan": ["asin"], "skor": [0.25]}
+{"kata": "сон", "pilihan": ["mimpi", "meditasi", "terbaik"], "skor": [0.499, 0.333, 0.111]}
+{"kata": "сосед", "pilihan": ["gay"], "skor": [0.2]}
+{"kata": "соседей", "pilihan": ["tetanggaku"], "skor": [0.2]}
+{"kata": "соседка", "pilihan": ["tetangganya", "dibunuh"], "skor": [0.167, 0.167]}
+{"kata": "соседом", "pilihan": ["tetangganya", "dibunuh"], "skor": [0.125, 0.125]}
+{"kata": "состоит", "pilihan": ["terdiri", "huruf", "abjad"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "состояние", "pilihan": ["memburuk", "kondisi"], "skor": [0.333, 0.333]}
+{"kata": "сошёл", "pilihan": ["gila"], "skor": [0.25]}
+{"kata": "спагетти", "pilihan": ["spageti", "membuat"], "skor": [0.992, 0.369]}
+{"kata": "спал", "pilihan": ["nyeri"], "skor": [0.167]}
+{"kata": "спальне", "pilihan": ["tidurnya"], "skor": [0.125]}
+{"kata": "спарта", "pilihan": ["sparta"], "skor": [0.333]}
+{"kata": "спасибки", "pilihan": ["makasih"], "skor": [0.333]}
+{"kata": "спасибо", "pilihan": ["terima", "kasih", "makasih", "sarannya"], "skor": [0.998, 0.798, 0.665, 0.333]}
+{"kata": "спать", "pilihan": ["tidur", "nonton", "kesukaannya"], "skor": [0.229, 0.2, 0.111]}
+{"kata": "спина", "pilihan": ["punggungku"], "skor": [0.2]}
+{"kata": "списке", "pilihan": ["daftar"], "skor": [0.2]}
+{"kata": "спит", "pilihan": ["pura", "tidur"], "skor": [0.111, 0.103]}
+{"kata": "спорт", "pilihan": ["olahraga"], "skor": [0.333]}
+{"kata": "способ", "pilihan": ["cara", "membantunya"], "skor": [0.697, 0.25]}
+{"kata": "справа", "pilihan": ["kanan", "bangunan", "terdiri", "huruf"], "skor": [0.981, 0.125, 0.091, 0.091]}
+{"kata": "спроси", "pilihan": ["tanyakan"], "skor": [0.305]}
+{"kata": "спросил", "pilihan": ["bertanya"], "skor": [0.083]}
+{"kata": "спугни", "pilihan": ["diamlah"], "skor": [0.25]}
+{"kata": "спугните", "pilihan": ["hatilah", "berhati"], "skor": [0.25, 0.25]}
+{"kata": "спят", "pilihan": ["karpet"], "skor": [0.167]}
+{"kata": "среда", "pilihan": ["rabu", "ahad"], "skor": [0.37, 0.143]}
+{"kata": "средней", "pilihan": ["smp"], "skor": [0.143]}
+{"kata": "стакан", "pilihan": ["gelasnya"], "skor": [0.333]}
+{"kata": "стакане", "pilihan": ["gelas"], "skor": [0.25]}
+{"kata": "старик", "pilihan": ["bertanya"], "skor": [0.083]}
+{"kata": "старую", "pilihan": ["lamanya", "menjual"], "skor": [0.2, 0.067]}
+{"kata": "старшая", "pilihan": ["kakak"], "skor": [0.083]}
+{"kata": "старше", "pilihan": ["tua", "lebih", "daripada"], "skor": [0.434, 0.241, 0.148]}
+{"kata": "старший", "pilihan": ["abangku", "kakaknya", "lakiku"], "skor": [0.25, 0.2, 0.125]}
+{"kata": "статью", "pilihan": ["memperpendek", "artikelku"], "skor": [0.2, 0.2]}
+{"kata": "стекла", "pilihan": ["kaca", "bir"], "skor": [0.2, 0.1]}
+{"kata": "стен", "pilihan": ["tidurnya"], "skor": [0.125]}
+{"kata": "стена", "pilihan": ["dinding"], "skor": [0.071]}
+{"kata": "стене", "pilihan": ["dinding", "menggantung", "kalender", "gambar"], "skor": [0.283, 0.25, 0.167, 0.143]}
+{"kata": "стену", "pilihan": ["didirikan"], "skor": [0.167]}
+{"kata": "стихи", "pilihan": ["puisi"], "skor": [0.962]}
+{"kata": "стоит", "pilihan": ["harganya", "rambut", "pengering", "dasi"], "skor": [0.333, 0.25, 0.25, 0.25]}
+{"kata": "стойте", "pilihan": ["pintu"], "skor": [0.062]}
+{"kata": "стол", "pilihan": ["rendah", "mejanya", "meja"], "skor": [0.143, 0.125, 0.1]}
+{"kata": "стола", "pilihan": ["meja", "laci", "mejanya"], "skor": [0.232, 0.167, 0.167]}
+{"kata": "столе", "pilihan": ["meja", "atas"], "skor": [0.2, 0.066]}
+{"kata": "столица", "pilihan": ["makhachkala", "kiev", "ibukota", "dagestan"], "skor": [0.333, 0.333, 0.333, 0.333]}
+{"kata": "столовая", "pilihan": ["universitas", "kantin"], "skor": [0.25, 0.25]}
+{"kata": "стоял", "pilihan": ["cermin", "dirinya"], "skor": [0.125, 0.062]}
+{"kata": "стояли", "pilihan": ["berdiri"], "skor": [0.111]}
+{"kata": "стоят", "pilihan": ["apelnya"], "skor": [0.333]}
+{"kata": "страна", "pilihan": ["negara", "negaramu", "negaraku", "riko"], "skor": [0.555, 0.333, 0.333, 0.25]}
+{"kata": "страны", "pilihan": ["negara", "masing", "benderanya"], "skor": [0.219, 0.167, 0.167]}
+{"kata": "страшно", "pilihan": ["menakutkan"], "skor": [0.5]}
+{"kata": "стройный", "pilihan": ["ramping", "pirang", "berambut"], "skor": [0.2, 0.1, 0.1]}
+{"kata": "студент", "pilihan": ["mahasiswa", "pelajar"], "skor": [0.5, 0.499]}
+{"kata": "стул", "pilihan": ["kursimu"], "skor": [0.333]}
+{"kata": "стула", "pilihan": ["kursi"], "skor": [0.222]}
+{"kata": "стульев", "pilihan": ["kursi"], "skor": [0.083]}
+{"kata": "суббота", "pilihan": ["sabtu", "ahad", "jumat"], "skor": [0.195, 0.143, 0.056]}
+{"kata": "субботу", "pilihan": ["sabtu"], "skor": [0.067]}
+{"kata": "субботы", "pilihan": ["sabtu"], "skor": [0.067]}
+{"kata": "судьба", "pilihan": ["takdir"], "skor": [0.333]}
+{"kata": "судья", "pilihan": ["hakim", "sang"], "skor": [0.333, 0.167]}
+{"kata": "суматра", "pilihan": ["sumatra"], "skor": [0.333]}
+{"kata": "сумка", "pilihan": ["tasmu"], "skor": [0.25]}
+{"kata": "сумке", "pilihan": ["tasku"], "skor": [0.167]}
+{"kata": "сумку", "pilihan": ["tas", "isinya", "buka"], "skor": [0.111, 0.111, 0.111]}
+{"kata": "сумо", "pilihan": ["sumo", "seni", "diri", "bela"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "сунданцы", "pilihan": ["sunda"], "skor": [0.25]}
+{"kata": "суп", "pilihan": ["sup", "pedas"], "skor": [0.988, 0.25]}
+{"kata": "супермаркете", "pilihan": ["supermarket"], "skor": [0.167]}
+{"kata": "сухой", "pilihan": ["kering"], "skor": [0.333]}
+{"kata": "суши", "pilihan": ["susyi"], "skor": [0.556]}
+{"kata": "сходить", "pilihan": ["toilet"], "skor": [0.25]}
+{"kata": "считать", "pilihan": ["menghitung"], "skor": [0.2]}
+{"kata": "съедят", "pilihan": ["memakanmu", "nyamuk"], "skor": [0.25, 0.083]}
+{"kata": "съел", "pilihan": ["ayam"], "skor": [0.143]}
+{"kata": "съела", "pilihan": ["sepatu", "anjingnya", "memakan"], "skor": [0.25, 0.083, 0.063]}
+{"kata": "съели", "pilihan": ["memakannya"], "skor": [0.333]}
+{"kata": "сын", "pilihan": ["anaknya", "mengemudi", "bedah"], "skor": [0.329, 0.25, 0.2]}
+{"kata": "сына", "pilihan": ["sopan", "menyapaku"], "skor": [0.1, 0.1]}
+{"kata": "сыном", "pilihan": ["lakinya", "anakku"], "skor": [0.2, 0.1]}
+{"kata": "сыну", "pilihan": ["anaknya"], "skor": [0.227]}
+{"kata": "сыр", "pilihan": ["keju", "kerbau"], "skor": [0.167, 0.083]}
+{"kata": "тайн", "pilihan": ["misteri", "penuh", "semesta", "alam"], "skor": [0.333, 0.167, 0.167, 0.167]}
+{"kata": "так", "pilihan": ["begitu", "berpikir", "tidaklah", "semudah"], "skor": [0.75, 0.516, 0.2, 0.2]}
+{"kata": "такие", "pilihan": ["seperti"], "skor": [0.073]}
+{"kata": "такое", "pilihan": ["badan"], "skor": [0.2]}
+{"kata": "такой", "pilihan": ["mengingatnya", "begitulah", "setinggi", "sekuat"], "skor": [0.25, 0.25, 0.167, 0.143]}
+{"kata": "там", "pilihan": ["situ", "sana", "seminggu", "berdiri"], "skor": [0.969, 0.538, 0.125, 0.111]}
+{"kata": "танцевать", "pilihan": ["menari"], "skor": [0.673]}
+{"kata": "танцуй", "pilihan": ["menarilah"], "skor": [0.4]}
+{"kata": "танцуйте", "pilihan": ["menarilah"], "skor": [0.4]}
+{"kata": "таро", "pilihan": ["taro"], "skor": [0.333]}
+{"kata": "татоэбу", "pilihan": ["tatoeba"], "skor": [0.167]}
+{"kata": "тбилиси", "pilihan": ["tbilisi"], "skor": [0.25]}
+{"kata": "твоего", "pilihan": ["lakimu", "sopan", "menyapaku", "laki"], "skor": [0.941, 0.1, 0.1, 0.086]}
+{"kata": "твоей", "pilihan": ["kamarmu", "istrimu"], "skor": [0.25, 0.083]}
+{"kata": "твои", "pilihan": ["musuhmu", "tanganmu", "uangmu", "nenekmu"], "skor": [0.333, 0.25, 0.2, 0.125]}
+{"kata": "твой", "pilihan": ["teleponmu", "sepedamu", "rumahmu", "ranselmu"], "skor": [0.484, 0.333, 0.333, 0.333]}
+{"kata": "твою", "pilihan": ["perempuanmu", "gitarmu", "istrimu", "ibumu"], "skor": [0.25, 0.25, 0.125, 0.079]}
+{"kata": "твоя", "pilihan": ["ibumu", "sekolahmu", "negaramu", "mobilmu"], "skor": [0.393, 0.333, 0.333, 0.333]}
+{"kata": "твоё", "pilihan": ["suratmu"], "skor": [0.333]}
+{"kata": "твёрдый", "pilihan": ["batunya", "keras"], "skor": [0.5, 0.25]}
+{"kata": "тебе", "pilihan": ["membantumu", "meneleponmu", "untukmu", "peta"], "skor": [0.989, 0.333, 0.25, 0.25]}
+{"kata": "тебя", "pilihan": ["darimu", "melihatmu", "menunggumu", "tasmu"], "skor": [0.989, 0.988, 0.966, 0.25]}
+{"kata": "телевизор", "pilihan": ["televisi", "mematikan", "nonton"], "skor": [0.988, 0.25, 0.2]}
+{"kata": "телевизору", "pilihan": ["pertandingan", "tadi", "berita"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "телефон", "pilihan": ["telepon", "penemu", "bell", "ponsel"], "skor": [0.493, 0.167, 0.167, 0.1]}
+{"kata": "телефона", "pilihan": ["nomor", "teleponnya", "memberikan"], "skor": [0.413, 0.332, 0.332]}
+{"kata": "телефоне", "pilihan": ["teleponku", "aplikasi"], "skor": [0.143, 0.143]}
+{"kata": "тело", "pilihan": ["badan"], "skor": [0.2]}
+{"kata": "темноте", "pilihan": ["gelap"], "skor": [0.111]}
+{"kata": "теннис", "pilihan": ["tenis", "basket"], "skor": [0.735, 0.167]}
+{"kata": "теннисный", "pilihan": ["pertandingan"], "skor": [0.167]}
+{"kata": "теперь", "pilihan": ["sekarang", "duduk"], "skor": [0.195, 0.067]}
+{"kata": "техникой", "pilihan": ["gaptek"], "skor": [0.2]}
+{"kata": "тигры", "pilihan": ["kuat", "harimau"], "skor": [0.2, 0.1]}
+{"kata": "тикового", "pilihan": ["jati", "dibuat", "tangga"], "skor": [0.167, 0.167, 0.056]}
+{"kata": "тинтин", "pilihan": ["tintin"], "skor": [0.5]}
+{"kata": "тише", "pilihan": ["diamlah"], "skor": [0.25]}
+{"kata": "то", "pilihan": ["sesuatu", "kupilih", "bertahan", "inilah"], "skor": [0.274, 0.2, 0.125, 0.1]}
+{"kata": "тобой", "pilihan": ["sampingmu", "bersamamu", "poin", "langit"], "skor": [0.25, 0.167, 0.125, 0.083]}
+{"kata": "тоже", "pilihan": ["juga", "sparta", "suamiku", "bedah"], "skor": [0.812, 0.333, 0.25, 0.2]}
+{"kata": "токио", "pilihan": ["tokyo", "tanggal"], "skor": [0.978, 0.095]}
+{"kata": "только", "pilihan": ["hanya", "tepat", "menangkap", "memikirkan"], "skor": [0.555, 0.2, 0.2, 0.2]}
+{"kata": "том", "pilihan": ["dariku", "tom", "cepat", "saraf"], "skor": [0.954, 0.696, 0.677, 0.5]}
+{"kata": "тома", "pilihan": ["keponakan", "memerah", "memburuk", "kondisi"], "skor": [0.499, 0.333, 0.333, 0.333]}
+{"kata": "тому", "pilihan": ["membutuhkan", "dioperasi", "haruskah", "utang"], "skor": [0.494, 0.333, 0.25, 0.2]}
+{"kata": "торт", "pilihan": ["membuatkanku", "kue"], "skor": [0.143, 0.143]}
+{"kata": "тот", "pilihan": ["menunggangi", "kalinya"], "skor": [0.143, 0.143]}
+{"kata": "традицию", "pilihan": ["tradisi"], "skor": [0.083]}
+{"kata": "традиция", "pilihan": ["tradisi"], "skor": [0.665]}
+{"kata": "тратить", "pilihan": ["buang", "membuang", "berhentilah", "hal"], "skor": [0.2, 0.1, 0.1, 0.1]}
+{"kata": "три", "pilihan": ["tiga", "membawa", "karpet", "bernama"], "skor": [0.526, 0.2, 0.167, 0.125]}
+{"kata": "тридцати", "pilihan": ["sekitar"], "skor": [0.167]}
+{"kata": "тридцать", "pilihan": ["utang", "dolar"], "skor": [0.2, 0.2]}
+{"kata": "трогал", "pilihan": ["menyentuhnya"], "skor": [0.25]}
+{"kata": "трое", "pilihan": ["ringan", "luka", "tiga", "mengalami"], "skor": [0.25, 0.25, 0.141, 0.083]}
+{"kata": "трудный", "pilihan": ["sulit", "namun"], "skor": [0.2, 0.2]}
+{"kata": "трудящихся", "pilihan": ["mei", "internasional", "buruh"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "ту", "pilihan": ["ingat"], "skor": [0.125]}
+{"kata": "туалет", "pilihan": ["toilet"], "skor": [0.25]}
+{"kata": "туда", "pilihan": ["tetaplah", "sana", "jantungnya"], "skor": [0.332, 0.289, 0.143]}
+{"kata": "турецкий", "pilihan": ["turki"], "skor": [0.424]}
+{"kata": "тут", "pilihan": ["sini", "ramah", "gelap"], "skor": [0.128, 0.125, 0.111]}
+{"kata": "ты", "pilihan": ["etiopia", "feminis", "beli", "kamu"], "skor": [1.0, 0.996, 0.833, 0.733]}
+{"kata": "тьфу", "pilihan": ["ih"], "skor": [0.5]}
+{"kata": "тяжёлый", "pilihan": ["komputernya", "berat"], "skor": [0.333, 0.333]}
+{"kata": "тёмная", "pilihan": ["apartemennya", "gelap"], "skor": [0.25, 0.083]}
+{"kata": "убежище", "pilihan": ["suaka", "politik", "pengungsi", "menolak"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "убийца", "pilihan": ["pembunuh"], "skor": [0.996]}
+{"kata": "убил", "pilihan": ["membunuh"], "skor": [0.167]}
+{"kata": "убила", "pilihan": ["tetangganya", "dibunuh"], "skor": [0.167, 0.167]}
+{"kata": "убит", "pilihan": ["tetangganya", "dibunuh"], "skor": [0.125, 0.125]}
+{"kata": "уважаю", "pilihan": ["menghormatinya"], "skor": [0.167]}
+{"kata": "увеличился", "pilihan": ["pensiun", "pemasukannya", "berkurang", "setengah"], "skor": [0.125, 0.125, 0.125, 0.062]}
+{"kata": "увидел", "pilihan": ["hantu"], "skor": [0.25]}
+{"kata": "увидеть", "pilihan": ["terpikir", "berjumpa"], "skor": [0.25, 0.25]}
+{"kata": "углу", "pilihan": ["pojok"], "skor": [0.25]}
+{"kata": "уже", "pilihan": ["selama", "sudah", "minggu", "program"], "skor": [0.981, 0.218, 0.2, 0.167]}
+{"kata": "ужин", "pilihan": ["taro"], "skor": [0.333]}
+{"kata": "узнал", "pilihan": ["pelajari", "mengenalinya"], "skor": [0.2, 0.111]}
+{"kata": "узнали", "pilihan": ["dikenali"], "skor": [0.143]}
+{"kata": "уй", "pilihan": ["aduh"], "skor": [0.333]}
+{"kata": "украински", "pilihan": ["ukraina", "ditulis"], "skor": [0.125, 0.125]}
+{"kata": "украины", "pilihan": ["kiev", "ibukota", "ukraina"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "украла", "pilihan": ["mencuri", "fotonya"], "skor": [0.25, 0.25]}
+{"kata": "укусил", "pilihan": ["digigit", "nyamuk"], "skor": [0.498, 0.332]}
+{"kata": "улице", "pilihan": ["jalan", "luar"], "skor": [0.143, 0.074]}
+{"kata": "улицы", "pilihan": ["panjang", "jalan"], "skor": [0.083, 0.067]}
+{"kata": "ума", "pilihan": ["gila"], "skor": [0.25]}
+{"kata": "умеет", "pilihan": ["memasak"], "skor": [0.133]}
+{"kata": "умеешь", "pilihan": ["menyetir", "bisakah"], "skor": [0.333, 0.167]}
+{"kata": "умер", "pilihan": ["meninggal", "kanker", "kakeknya", "mati"], "skor": [0.274, 0.143, 0.143, 0.083]}
+{"kata": "умею", "pilihan": ["menghitung", "bibir"], "skor": [0.2, 0.2]}
+{"kata": "умная", "pilihan": ["pintar"], "skor": [0.062]}
+{"kata": "умные", "pilihan": ["gajah"], "skor": [0.25]}
+{"kata": "университете", "pilihan": ["universitas", "kantin"], "skor": [0.25, 0.25]}
+{"kata": "упала", "pilihan": ["jatuh"], "skor": [0.221]}
+{"kata": "упало", "pilihan": ["pohon", "sarang"], "skor": [0.125, 0.083]}
+{"kata": "уроки", "pilihan": ["mengerjakan", "ku", "pr"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "устали", "pilihan": ["capek", "cuma"], "skor": [0.499, 0.2]}
+{"kata": "утка", "pilihan": ["kelima", "bebek"], "skor": [0.125, 0.125]}
+{"kata": "утопия", "pilihan": ["utopia", "finlandia"], "skor": [0.333, 0.333]}
+{"kata": "утра", "pilihan": ["tunggulah", "pagi"], "skor": [0.25, 0.05]}
+{"kata": "утро", "pilihan": ["pagi"], "skor": [0.1]}
+{"kata": "утром", "pilihan": ["pagi", "membunuh", "tadi", "berita"], "skor": [0.291, 0.167, 0.167, 0.167]}
+{"kata": "уха", "pilihan": ["telinga"], "skor": [0.333]}
+{"kata": "ухудшилось", "pilihan": ["memburuk", "kondisi"], "skor": [0.333, 0.333]}
+{"kata": "учатся", "pilihan": ["dewasa"], "skor": [0.2]}
+{"kata": "учит", "pilihan": ["latin"], "skor": [0.167]}
+{"kata": "учите", "pilihan": ["belajarlah"], "skor": [0.333]}
+{"kata": "учитель", "pilihan": ["guru", "suamiku", "guruku", "seorang"], "skor": [0.396, 0.25, 0.167, 0.09]}
+{"kata": "учительница", "pilihan": ["guruku"], "skor": [0.167]}
+{"kata": "учителя", "pilihan": ["menghormatinya"], "skor": [0.167]}
+{"kata": "учится", "pilihan": ["mengemudi"], "skor": [0.25]}
+{"kata": "учить", "pilihan": ["terlambat", "mulai"], "skor": [0.143, 0.114]}
+{"kata": "учиться", "pilihan": ["itulah"], "skor": [0.062]}
+{"kata": "учусь", "pilihan": ["smp"], "skor": [0.143]}
+{"kata": "уэльсе", "pilihan": ["wales"], "skor": [0.25]}
+{"kata": "фабрике", "pilihan": ["pabrik"], "skor": [0.167]}
+{"kata": "фейерверк", "pilihan": ["kembang", "api"], "skor": [0.333, 0.111]}
+{"kata": "фен", "pilihan": ["rambut", "pengering"], "skor": [0.25, 0.25]}
+{"kata": "фильм", "pilihan": ["film", "pertamanya", "menonton"], "skor": [0.763, 0.25, 0.188]}
+{"kata": "фильма", "pilihan": ["judul"], "skor": [0.2]}
+{"kata": "финляндия", "pilihan": ["utopia", "finlandia"], "skor": [0.333, 0.333]}
+{"kata": "фиолетовые", "pilihan": ["kaus", "kakinya", "ungu", "berwarna"], "skor": [0.333, 0.333, 0.083, 0.056]}
+{"kata": "фиолетовый", "pilihan": ["ungu", "warnanya", "sweter", "kesukaanku"], "skor": [0.75, 0.5, 0.167, 0.125]}
+{"kata": "флаг", "pilihan": ["masing", "benderanya", "bendera"], "skor": [0.167, 0.167, 0.125]}
+{"kata": "флага", "pilihan": ["brasil", "bendera"], "skor": [0.056, 0.056]}
+{"kata": "форм", "pilihan": ["terhadap", "perjodohan", "pelanggaran", "hak"], "skor": [0.125, 0.125, 0.125, 0.125]}
+{"kata": "фотоальбом", "pilihan": ["album"], "skor": [0.333]}
+{"kata": "фотоаппарат", "pilihan": ["kamera"], "skor": [0.1]}
+{"kata": "фотографии", "pilihan": ["mencuri", "fotonya"], "skor": [0.25, 0.25]}
+{"kata": "фотографий", "pilihan": ["memperlihatkan"], "skor": [0.2]}
+{"kata": "фотография", "pilihan": ["diambil"], "skor": [0.167]}
+{"kata": "франции", "pilihan": ["prancis"], "skor": [0.137]}
+{"kata": "француз", "pilihan": ["suaminya"], "skor": [0.167]}
+{"kata": "французски", "pilihan": ["marco", "itulah"], "skor": [0.25, 0.056]}
+{"kata": "французский", "pilihan": ["prancis", "mengajar", "ibunya", "belajar"], "skor": [0.458, 0.167, 0.064, 0.062]}
+{"kata": "фу", "pilihan": ["ih"], "skor": [0.5]}
+{"kata": "футбол", "pilihan": ["sepak", "bola"], "skor": [0.059, 0.05]}
+{"kata": "футболист", "pilihan": ["bola", "pesepak", "saudaranya", "terkenal"], "skor": [0.351, 0.333, 0.25, 0.25]}
+{"kata": "футболки", "pilihan": ["kausku"], "skor": [0.125]}
+{"kata": "хасимото", "pilihan": ["hashimoto"], "skor": [0.333]}
+{"kata": "хватает", "pilihan": ["uangku"], "skor": [0.125]}
+{"kata": "хельсинки", "pilihan": ["helsinki"], "skor": [0.2]}
+{"kata": "хирург", "pilihan": ["bedah"], "skor": [0.2]}
+{"kata": "хлеб", "pilihan": ["rotinya", "roti", "berjamur", "tepung"], "skor": [1.0, 0.57, 0.5, 0.25]}
+{"kata": "хлеба", "pilihan": ["roti"], "skor": [0.426]}
+{"kata": "хобби", "pilihan": ["hobi", "hobiku"], "skor": [0.333, 0.25]}
+{"kata": "хожу", "pilihan": ["perpustakaan"], "skor": [0.1]}
+{"kata": "хоккей", "pilihan": ["hoki"], "skor": [0.167]}
+{"kata": "холодильник", "pilihan": ["kulkasnya", "rusak", "kecilnya", "berfungsi"], "skor": [0.714, 0.664, 0.333, 0.333]}
+{"kata": "холодильнике", "pilihan": ["kulkas", "pizzanya", "yoghurt", "ayam"], "skor": [0.417, 0.333, 0.25, 0.143]}
+{"kata": "холодная", "pilihan": ["dingin"], "skor": [0.1]}
+{"kata": "холодные", "pilihan": ["dingin"], "skor": [0.05]}
+{"kata": "холодный", "pilihan": ["dingin"], "skor": [0.397]}
+{"kata": "хорошая", "pilihan": ["bagus", "ide", "cuacanya"], "skor": [0.404, 0.333, 0.25]}
+{"kata": "хороший", "pilihan": ["baik", "pesepak", "pegawai"], "skor": [0.335, 0.333, 0.167]}
+{"kata": "хорошо", "pilihan": ["kakakku", "baik", "berenang"], "skor": [0.246, 0.088, 0.062]}
+{"kata": "хотел", "pilihan": ["menyanyi", "karirnya"], "skor": [0.2, 0.2]}
+{"kata": "хотим", "pilihan": ["perang", "perdamaian"], "skor": [0.082, 0.075]}
+{"kata": "хотите", "pilihan": ["menunggunya", "bertanya"], "skor": [0.2, 0.071]}
+{"kata": "хоть", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "хочет", "pilihan": ["menginginkanku", "ingin", "menginginkan", "pabrik"], "skor": [0.25, 0.215, 0.167, 0.167]}
+{"kata": "хочешь", "pilihan": ["rokok", "krim", "es", "angkasa"], "skor": [0.5, 0.5, 0.25, 0.2]}
+{"kata": "хочу", "pilihan": ["main", "pedang", "mikroskop", "mantel"], "skor": [0.381, 0.333, 0.333, 0.25]}
+{"kata": "художник", "pilihan": ["seniman", "populer"], "skor": [0.25, 0.25]}
+{"kata": "цвет", "pilihan": ["warna", "favorit", "tidurnya", "kesukaanku"], "skor": [0.705, 0.25, 0.125, 0.125]}
+{"kata": "цвета", "pilihan": ["warna", "brasil", "bendera"], "skor": [0.276, 0.056, 0.056]}
+{"kata": "цветок", "pilihan": ["bunga", "inilah"], "skor": [0.491, 0.125]}
+{"kata": "целый", "pilihan": ["sepanjang"], "skor": [0.25]}
+{"kata": "центральной", "pilihan": ["terletak"], "skor": [0.2]}
+{"kata": "чай", "pilihan": ["tehnya", "teh", "tehku", "tawar"], "skor": [0.995, 0.856, 0.333, 0.2]}
+{"kata": "час", "pilihan": ["jam", "permisi"], "skor": [0.283, 0.067]}
+{"kata": "часа", "pilihan": ["pukul"], "skor": [0.083]}
+{"kata": "часов", "pilihan": ["pukul", "belas"], "skor": [0.125, 0.1]}
+{"kata": "часто", "pilihan": ["sering", "bermimpi", "seberapa", "jamur"], "skor": [1.0, 0.333, 0.25, 0.166]}
+{"kata": "часть", "pilihan": ["bagian", "permainan"], "skor": [0.989, 0.333]}
+{"kata": "чашка", "pilihan": ["cangkirnya", "cangkir"], "skor": [0.5, 0.167]}
+{"kata": "чашке", "pilihan": ["cangkir"], "skor": [0.167]}
+{"kata": "чаю", "pilihan": ["teh"], "skor": [0.071]}
+{"kata": "чего", "pilihan": ["menulislah", "tunggu"], "skor": [0.167, 0.056]}
+{"kata": "чей", "pilihan": ["catatan"], "skor": [0.333]}
+{"kata": "человек", "pilihan": ["manusia", "tepat", "ladang", "sekitar"], "skor": [0.33, 0.2, 0.2, 0.167]}
+{"kata": "человека", "pilihan": ["silakan", "pilih", "terhadap", "perjodohan"], "skor": [0.333, 0.333, 0.125, 0.125]}
+{"kata": "чем", "pilihan": ["daripada", "semi", "gugur", "basket"], "skor": [0.265, 0.167, 0.167, 0.167]}
+{"kata": "чемодан", "pilihan": ["koperku", "koper"], "skor": [0.333, 0.333]}
+{"kata": "чемпионат", "pilihan": ["piala", "memenangkan"], "skor": [0.25, 0.25]}
+{"kata": "чему", "pilihan": ["total", "membatasi", "larangan", "dalamnya"], "skor": [0.062, 0.062, 0.062, 0.062]}
+{"kata": "через", "pilihan": ["menyeberang", "jalan"], "skor": [0.498, 0.087]}
+{"kata": "четверг", "pilihan": ["kamis", "ahad"], "skor": [0.896, 0.143]}
+{"kata": "четыре", "pilihan": ["empat", "roda", "sembilan"], "skor": [0.599, 0.25, 0.05]}
+{"kata": "чешски", "pilihan": ["ceko"], "skor": [0.2]}
+{"kata": "чикаго", "pilihan": ["chicago"], "skor": [0.25]}
+{"kata": "число", "pilihan": ["nol", "genap", "bilangan"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "чистый", "pilihan": ["udaranya", "pegunungan", "bersih"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "читает", "pilihan": ["baca"], "skor": [0.1]}
+{"kata": "читал", "pilihan": ["si", "gadis", "pemuda"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "читать", "pilihan": ["membaca", "hobiku", "bibir", "ketika"], "skor": [0.386, 0.25, 0.2, 0.083]}
+{"kata": "читаю", "pilihan": ["bukunya"], "skor": [0.169]}
+{"kata": "что", "pilihan": ["katakan", "berkata", "bahwa", "lakukan"], "skor": [1.0, 0.994, 0.963, 0.917]}
+{"kata": "чтобы", "pilihan": ["agar", "topeng", "memakai", "namanya"], "skor": [0.935, 0.48, 0.247, 0.2]}
+{"kata": "чувствовал", "pilihan": ["sedih", "alasan"], "skor": [0.25, 0.25]}
+{"kata": "чушь", "pilihan": ["sampah"], "skor": [0.25]}
+{"kata": "чёрная", "pilihan": ["hitam", "kucingmu"], "skor": [0.222, 0.067]}
+{"kata": "чёрные", "pilihan": ["hitam", "mataku"], "skor": [0.136, 0.125]}
+{"kata": "чётное", "pilihan": ["nol", "genap", "bilangan"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "шампанского", "pilihan": ["sampanye", "bantu"], "skor": [0.167, 0.167]}
+{"kata": "шанс", "pilihan": ["kesempatan", "beri", "terakhirnya", "kesempatannya"], "skor": [1.0, 0.55, 0.333, 0.25]}
+{"kata": "шахматы", "pilihan": ["catur"], "skor": [0.477]}
+{"kata": "шел", "pilihan": ["sayang"], "skor": [0.083]}
+{"kata": "шесть", "pilihan": ["enam", "jam", "sembilan"], "skor": [0.68, 0.071, 0.05]}
+{"kata": "широкая", "pilihan": ["lebar"], "skor": [0.5]}
+{"kata": "шкафу", "pilihan": ["lemari"], "skor": [0.143]}
+{"kata": "школа", "pilihan": ["sekolah", "sekolahmu", "bangunan", "perempuanku"], "skor": [0.351, 0.333, 0.125, 0.062]}
+{"kata": "школу", "pilihan": ["memanggil", "kepala"], "skor": [0.111, 0.111]}
+{"kata": "школы", "pilihan": ["smp", "halte", "busnya", "dekat"], "skor": [0.143, 0.143, 0.143, 0.071]}
+{"kata": "шоколад", "pilihan": ["cokelat"], "skor": [1.0]}
+{"kata": "шпинат", "pilihan": ["biasanya", "bayam"], "skor": [0.2, 0.2]}
+{"kata": "штамп", "pilihan": ["stempel", "paspor"], "skor": [0.167, 0.167]}
+{"kata": "шторами", "pilihan": ["gorden", "bersembunyi", "balik"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "шёлк", "pilihan": ["sutra", "rambutnya"], "skor": [0.333, 0.064]}
+{"kata": "щёки", "pilihan": ["memerah", "pipi"], "skor": [0.333, 0.167]}
+{"kata": "щёку", "pilihan": ["mencium", "pipiku", "suaminya", "pipi"], "skor": [0.25, 0.2, 0.1, 0.1]}
+{"kata": "эй", "pilihan": ["woi"], "skor": [1.0]}
+{"kata": "элайза", "pilihan": ["eliza"], "skor": [0.5]}
+{"kata": "элегантно", "pilihan": ["elegan"], "skor": [0.25]}
+{"kata": "эм", "pilihan": ["permisi"], "skor": [0.333]}
+{"kata": "эсперанто", "pilihan": ["esperanto", "sederhana", "belajar", "bahasa"], "skor": [1.0, 0.235, 0.132, 0.106]}
+{"kata": "эта", "pilihan": ["plastik", "seserius", "larinya", "asin"], "skor": [0.333, 0.25, 0.25, 0.25]}
+{"kata": "эти", "pilihan": ["panjang", "jalan"], "skor": [0.083, 0.067]}
+{"kata": "это", "pilihan": ["melakukannya", "milik", "tintin", "pensil"], "skor": [0.999, 0.622, 0.5, 0.5]}
+{"kata": "этого", "pilihan": ["judul", "penyanyi", "teleponku", "aplikasi"], "skor": [0.2, 0.167, 0.143, 0.143]}
+{"kata": "этой", "pilihan": ["ruangan", "makna", "cerita", "yah"], "skor": [0.332, 0.25, 0.25, 0.167]}
+{"kata": "этом", "pilihan": ["parkir", "dilarang", "berhantu", "penuh"], "skor": [0.2, 0.2, 0.167, 0.1]}
+{"kata": "этот", "pilihan": ["bunga", "payung", "koper", "jembatan"], "skor": [0.491, 0.343, 0.333, 0.333]}
+{"kata": "эту", "pilihan": ["baca", "merekomendasikan", "merek", "membawakan"], "skor": [0.35, 0.2, 0.2, 0.2]}
+{"kata": "юбка", "pilihan": ["rokku"], "skor": [0.333]}
+{"kata": "юбки", "pilihan": ["rok"], "skor": [0.25]}
+{"kata": "яблоки", "pilihan": ["apel", "apelnya"], "skor": [0.755, 0.333]}
+{"kata": "яблоко", "pilihan": ["kuning"], "skor": [0.083]}
+{"kata": "является", "pilihan": ["khmer", "kamboja", "terhadap", "perjodohan"], "skor": [0.167, 0.167, 0.125, 0.125]}
+{"kata": "язык", "pilihan": ["terindah", "jiwa", "bahasa", "sastra"], "skor": [0.992, 0.991, 0.352, 0.333]}
+{"kata": "языка", "pilihan": ["uni", "resmi"], "skor": [0.2, 0.1]}
+{"kata": "языках", "pilihan": ["digunakan"], "skor": [0.167]}
+{"kata": "языки", "pilihan": ["terlambat", "membosankan"], "skor": [0.143, 0.125]}
+{"kata": "языком", "pilihan": ["khmer", "kamboja", "resmi"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "яиц", "pilihan": ["telur", "mayones", "semuanya"], "skor": [0.491, 0.25, 0.143]}
+{"kata": "января", "pilihan": ["tanggal"], "skor": [0.095]}
+{"kata": "японское", "pilihan": ["sumo", "seni", "diri", "bela"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "японской", "pilihan": ["pendapatmu"], "skor": [0.167]}
+{"kata": "японцев", "pilihan": ["setidaknya", "sehari", "kebanyakan"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "ясно", "pilihan": ["jelas"], "skor": [0.333]}
+{"kata": "ясность", "pilihan": ["kesederhanaan", "kejelasan", "penting"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "ящик", "pilihan": ["laci", "mejanya"], "skor": [0.167, 0.167]}
+{"kata": "ящике", "pilihan": ["laci"], "skor": [0.1]}

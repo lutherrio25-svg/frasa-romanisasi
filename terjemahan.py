@@ -499,20 +499,46 @@ def _cari_online(kode, kunci_kata):
 _FREK_IND = None
 _CACHE_STAT = {}
 def _STAT(kode):
-    """Pilihan kata statistik dari paralel tatoeba (p(r|s) peringkat, ID uji
-    dikecualikan) — preferensi terukur kata yang dipakai penerjemah manusia."""
+    """Pilihan kata: IBM Model 1 (EM, t(r|s) bersih) didahulukan, statistik
+    ko-occurrence jadi pelengkap — keduanya belajar dari paralel manusia
+    (ID uji dikecualikan)."""
     if kode in _CACHE_STAT:
         return _CACHE_STAT[kode]
     h = {}
+    dasar = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kamus-terjemahan", "mesin")
+    for nama in ("pilihan-statistik-%s.jsonl" % kode, "ibm1-%s.jsonl" % kode):
+        try:
+            for ln in io.open(os.path.join(dasar, nama), encoding="utf-8"):
+                r = json.loads(ln)
+                k = norm(r["kata"])
+                if k not in h:
+                    h[k] = []
+                for p in r["pilihan"]:
+                    if p not in h[k]:
+                        h[k].append(p)
+        except Exception:
+            pass
+    _CACHE_STAT[kode] = h
+    return h
+
+
+_CACHE_FBEL = {}
+def _FRASA_BELAJAR(kode):
+    """Tabel frasa 2-3 kata hasil alignment paralel — unit parafraz manusia
+    (mendapat ramai -> punya banyak). Kunci = kunci token mesin (sudah selaras
+    batas tokenisasi)."""
+    if kode in _CACHE_FBEL:
+        return _CACHE_FBEL[kode]
+    h = {}
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                     "kamus-terjemahan", "mesin", "pilihan-statistik-%s.jsonl" % kode)
+                     "kamus-terjemahan", "mesin", "frasa-%s.jsonl" % kode)
     try:
         for ln in io.open(p, encoding="utf-8"):
             r = json.loads(ln)
-            h[norm(r["kata"])] = r["pilihan"]
+            h[r["frasa"]] = r["padanan"][0]
     except Exception:
         pass
-    _CACHE_STAT[kode] = h
+    _CACHE_FBEL[kode] = h
     return h
 
 
@@ -800,6 +826,15 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 if kk in frasa:
                     cocok = (L, frasa[kk])
                     break
+            if not cocok:
+                bel = _FRASA_BELAJAR(kode)
+                if bel:
+                    mb = 3
+                    for L in range(min(mb, len(toks) - i), 0, -1):
+                        kk2 = " ".join(_kunci(kode, x) for x in toks[i:i + L])
+                        if kk2 in bel:
+                            cocok = (L, bel[kk2])
+                            break
             if cocok:
                 kata.append(("kata keterangan", cocok[1]))
                 i += cocok[0]

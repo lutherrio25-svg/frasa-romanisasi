@@ -1,0 +1,1352 @@
+{"kata": "1000엔으로", "pilihan": ["seribu", "yen", "cukup"], "skor": [0.5, 0.25, 0.25]}
+{"kata": "10월", "pilihan": ["tahunku", "puluh", "oktober", "tanggal"], "skor": [0.499, 0.399, 0.399, 0.399]}
+{"kata": "10월에", "pilihan": ["selanjutnya", "berlangsung", "bulan", "konser"], "skor": [0.2, 0.2, 0.1, 0.1]}
+{"kata": "18일", "pilihan": ["juni", "muiriel"], "skor": [0.2, 0.05]}
+{"kata": "1940년에", "pilihan": ["lennon", "john", "lahir", "pada"], "skor": [0.333, 0.222, 0.068, 0.051]}
+{"kata": "1은", "pilihan": ["tambah"], "skor": [0.25]}
+{"kata": "20살입니다", "pilihan": ["berumur", "muiriel"], "skor": [0.167, 0.083]}
+{"kata": "250명을", "pilihan": ["pabrik", "mempekerjakan", "ban"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "2년", "pilihan": ["ayah", "lalu", "meninggal"], "skor": [0.125, 0.125, 0.083]}
+{"kata": "2야", "pilihan": ["tambah"], "skor": [0.25]}
+{"kata": "3살일", "pilihan": ["perempuanku", "berumur", "masih"], "skor": [0.25, 0.125, 0.063]}
+{"kata": "5는", "pilihan": ["ganjil", "bilangan", "lima", "tiga"], "skor": [0.25, 0.25, 0.071, 0.056]}
+{"kata": "6월", "pilihan": ["juni", "muiriel"], "skor": [0.2, 0.05]}
+{"kata": "7년", "pilihan": ["tujuh"], "skor": [0.1]}
+{"kata": "9쪽을", "pilihan": ["halaman", "bukumu", "buka"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "birthday", "pilihan": ["menyanyikan"], "skor": [0.167]}
+{"kata": "dos", "pilihan": ["program", "mode", "dos", "dijalankan"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "happy", "pilihan": ["menyanyikan"], "skor": [0.167]}
+{"kata": "muiriel", "pilihan": ["muiriel", "passwordnya"], "skor": [0.496, 0.333]}
+{"kata": "muiriel은", "pilihan": ["berumur", "muiriel"], "skor": [0.167, 0.083]}
+{"kata": "muiriel의", "pilihan": ["juni", "muiriel"], "skor": [0.2, 0.05]}
+{"kata": "tatoeba에서는", "pilihan": ["apapun"], "skor": [0.111]}
+{"kata": "tom이", "pilihan": ["menyanyikan"], "skor": [0.167]}
+{"kata": "tv", "pilihan": ["televisi", "kesukaanmu", "acara"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "tv에서", "pilihan": ["berita", "tv", "tadi", "melihat"], "skor": [0.2, 0.1, 0.1, 0.05]}
+{"kata": "一石二鳥", "pilihan": ["sambil", "menyelam", "minum", "air"], "skor": [0.5, 0.5, 0.25, 0.125]}
+{"kata": "가거라", "pilihan": ["tukang", "rambut", "pergilah", "potong"], "skor": [0.5, 0.5, 0.5, 0.25]}
+{"kata": "가고", "pilihan": ["ingin", "pulang", "jenny", "pergi"], "skor": [0.27, 0.25, 0.25, 0.186]}
+{"kata": "가고시마에", "pilihan": ["kagoshima", "berniat", "mengunjungi"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "가까운", "pilihan": ["dekat", "paling"], "skor": [0.125, 0.062]}
+{"kata": "가까이", "pilihan": ["dekati", "anjing"], "skor": [0.2, 0.05]}
+{"kata": "가득", "pilihan": ["penuh", "hovercraft", "belut"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "가르쳤어", "pilihan": ["mengajari", "prancis"], "skor": [0.25, 0.062]}
+{"kata": "가린다", "pilihan": ["pemalu"], "skor": [0.2]}
+{"kata": "가본", "pilihan": ["pernah", "eropa", "kagoshima", "berniat"], "skor": [0.15, 0.125, 0.111, 0.111]}
+{"kata": "가수는", "pilihan": ["penyanyi", "minogue", "kylie", "favorit"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "가스를", "pilihan": ["pemanas", "gas", "berbahan", "bakar"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "가야", "pilihan": ["berangkat", "harus", "toilet", "mengunjungi"], "skor": [0.333, 0.31, 0.25, 0.1]}
+{"kata": "가엾어라", "pilihan": ["sayang", "sekali"], "skor": [0.125, 0.05]}
+{"kata": "가요", "pilihan": ["jumpa", "sampai", "ke", "mau"], "skor": [0.125, 0.1, 0.058, 0.056]}
+{"kata": "가위", "pilihan": ["guntingmu"], "skor": [0.2]}
+{"kata": "가자", "pilihan": ["pantai", "ayo", "mari", "kita"], "skor": [0.5, 0.323, 0.25, 0.222]}
+{"kata": "가장", "pilihan": ["favoritmu", "tomlah", "terkuat", "pengarang"], "skor": [0.499, 0.333, 0.333, 0.332]}
+{"kata": "가져와", "pilihan": ["bawalah", "anggur"], "skor": [0.996, 0.996]}
+{"kata": "가지", "pilihan": ["jarang", "gereja", "dekati", "anjing"], "skor": [0.2, 0.2, 0.2, 0.05]}
+{"kata": "가지고", "pilihan": ["memiliki", "komputer", "filosofi", "berbeda"], "skor": [0.239, 0.167, 0.143, 0.143]}
+{"kata": "갈거야", "pilihan": ["kagoshima", "berniat", "mengunjungi"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "갈기가", "pilihan": ["surai", "betina", "singa", "mempunyai"], "skor": [0.333, 0.333, 0.111, 0.111]}
+{"kata": "갈아", "pilihan": ["menggiling", "gandum", "menjadi", "tepung"], "skor": [0.498, 0.25, 0.249, 0.071]}
+{"kata": "감사합니다", "pilihan": ["puji", "tuhan", "sama"], "skor": [0.996, 0.181, 0.1]}
+{"kata": "감사했다", "pilihan": ["bersyukur", "kepada"], "skor": [0.333, 0.167]}
+{"kata": "감옥에", "pilihan": ["penjara", "dijebloskan"], "skor": [0.2, 0.2]}
+{"kata": "갑시다", "pilihan": ["ayo", "kita", "ke"], "skor": [0.167, 0.115, 0.059]}
+{"kata": "갔다", "pilihan": ["dipaksa", "bermain"], "skor": [0.333, 0.062]}
+{"kata": "강제로", "pilihan": ["memaksanya", "duduk"], "skor": [0.25, 0.05]}
+{"kata": "강해", "pilihan": ["tomlah", "terkuat"], "skor": [0.333, 0.333]}
+{"kata": "같네요", "pilihan": ["sepertinya"], "skor": [0.25]}
+{"kata": "같다", "pilihan": ["tampaknya", "syok", "pikiran", "permainan"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "같습니다", "pilihan": ["paham", "pikir"], "skor": [0.167, 0.083]}
+{"kata": "같은", "pilihan": ["situasi", "ingatlah"], "skor": [0.125, 0.125]}
+{"kata": "개가", "pilihan": ["menggonggong", "anjing"], "skor": [0.5, 0.125]}
+{"kata": "개는", "pilihan": ["anjingku"], "skor": [0.333]}
+{"kata": "개시", "pilihan": ["tembak"], "skor": [0.125]}
+{"kata": "개한테", "pilihan": ["dekati", "anjing"], "skor": [0.2, 0.05]}
+{"kata": "거리가", "pilihan": ["jalan"], "skor": [0.083]}
+{"kata": "거리를", "pilihan": ["menyeberang", "melihat", "jalan"], "skor": [0.067, 0.05, 0.05]}
+{"kata": "거북이는", "pilihan": ["kura", "gigi"], "skor": [0.333, 0.333]}
+{"kata": "거야", "pilihan": ["pensil"], "skor": [0.125]}
+{"kata": "거에요", "pilihan": ["gambar", "tadi"], "skor": [0.25, 0.125]}
+{"kata": "거의", "pilihan": ["hampir", "selesai", "jarang", "gereja"], "skor": [0.659, 0.333, 0.2, 0.2]}
+{"kata": "거지", "pilihan": ["menatapku"], "skor": [0.2]}
+{"kata": "거짓", "pilihan": ["salah"], "skor": [0.143]}
+{"kata": "거짓말", "pilihan": ["berbohong", "padaku"], "skor": [0.499, 0.332]}
+{"kata": "걱정", "pilihan": ["mengkhawatirkanku", "berhentilah"], "skor": [0.25, 0.25]}
+{"kata": "건가요", "pilihan": ["menginap"], "skor": [0.333]}
+{"kata": "건너는", "pilihan": ["menyeberang", "melihat", "jalan"], "skor": [0.067, 0.05, 0.05]}
+{"kata": "건너뜁시다", "pilihan": ["membosankan", "loncati", "bab"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "건배", "pilihan": ["bersulang"], "skor": [1.0]}
+{"kata": "걸리겠다", "pilihan": ["menjelaskan", "berhasil", "kepadamu"], "skor": [0.143, 0.143, 0.071]}
+{"kata": "걸리나요", "pilihan": ["memakan", "waktu"], "skor": [0.5, 0.125]}
+{"kata": "것을", "pilihan": ["akui", "suratnya", "membalas", "tatoeba"], "skor": [0.25, 0.2, 0.2, 0.083]}
+{"kata": "것이", "pilihan": ["kertas", "cek", "milikmu", "milikku"], "skor": [0.2, 0.2, 0.143, 0.143]}
+{"kata": "것이다", "pilihan": ["ia", "tanggungjawab", "jika", "koin"], "skor": [0.333, 0.25, 0.2, 0.167]}
+{"kata": "것이지", "pilihan": ["milik", "sepeda", "payung", "milikmu"], "skor": [0.333, 0.25, 0.25, 0.143]}
+{"kata": "것입니다", "pilihan": ["hanya"], "skor": [0.167]}
+{"kata": "겟테르", "pilihan": ["jaani", "getter", "bersama"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "겨울은", "pilihan": ["favoritku", "musim"], "skor": [0.2, 0.1]}
+{"kata": "겪었습니다", "pilihan": ["sains", "kemiskinan", "anti", "muak"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "결코", "pilihan": ["ilmu", "astronomi"], "skor": [0.2, 0.2]}
+{"kata": "경찰관이야", "pilihan": ["polisi"], "skor": [0.5]}
+{"kata": "경치", "pilihan": ["pemandangan", "gunung", "kamar"], "skor": [0.143, 0.095, 0.071]}
+{"kata": "계란", "pilihan": ["campur", "telur"], "skor": [0.2, 0.1]}
+{"kata": "계란이", "pilihan": ["telur"], "skor": [0.167]}
+{"kata": "계산서를", "pilihan": ["bonnya"], "skor": [0.493]}
+{"kata": "계속", "pilihan": ["teruslah", "mengemudi", "membaca"], "skor": [0.995, 0.167, 0.1]}
+{"kata": "계신가요", "pilihan": ["yakin", "kau", "hal", "terjadi"], "skor": [0.083, 0.069, 0.062, 0.05]}
+{"kata": "계십니까", "pilihan": ["ibumu"], "skor": [0.111]}
+{"kata": "계절이다", "pilihan": ["favoritku", "musim"], "skor": [0.2, 0.1]}
+{"kata": "계정", "pilihan": ["menemukanmu", "facebook", "bisakah"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "고개를", "pilihan": ["mengangguk"], "skor": [0.333]}
+{"kata": "고기를", "pilihan": ["daging", "hampir"], "skor": [0.2, 0.067]}
+{"kata": "고대", "pilihan": ["kuno"], "skor": [0.083]}
+{"kata": "고마워", "pilihan": ["makasih"], "skor": [0.667]}
+{"kata": "고마워요", "pilihan": ["makasih"], "skor": [0.333]}
+{"kata": "고양이", "pilihan": ["ekor", "kucing", "seekor"], "skor": [0.496, 0.138, 0.071]}
+{"kata": "고양이가", "pilihan": ["kucingku", "si", "semak", "bersembunyi"], "skor": [0.25, 0.2, 0.2, 0.2]}
+{"kata": "고양이는", "pilihan": ["kucing", "nyawa", "manusia"], "skor": [0.567, 0.497, 0.111]}
+{"kata": "고양이의", "pilihan": ["kucingmu"], "skor": [0.25]}
+{"kata": "고용한다", "pilihan": ["pabrik", "mempekerjakan", "ban"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "고장났어요", "pilihan": ["rusak", "komputerku", "kemarin"], "skor": [0.25, 0.125, 0.083]}
+{"kata": "고층건물이다", "pilihan": ["tertinggi", "pencakar", "khalifa", "burj"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "고픕니다", "pilihan": ["lapar"], "skor": [0.083]}
+{"kata": "고혈압이다", "pilihan": ["tinggi"], "skor": [0.5]}
+{"kata": "곱하기", "pilihan": ["kali", "lima"], "skor": [0.25, 0.107]}
+{"kata": "곳이야", "pilihan": ["tempat", "taman", "cocok"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "공격", "pilihan": ["serang"], "skor": [0.5]}
+{"kata": "공격해", "pilihan": ["serang"], "skor": [0.5]}
+{"kata": "공기", "pilihan": ["udara", "tanpa", "manusia"], "skor": [0.167, 0.083, 0.056]}
+{"kata": "공기가", "pilihan": ["atmosfer", "bulan"], "skor": [0.333, 0.167]}
+{"kata": "공부해요", "pilihan": ["belajar"], "skor": [0.059]}
+{"kata": "공원은", "pilihan": ["tempat", "taman", "cocok"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "공은", "pilihan": ["bulat", "bola"], "skor": [0.5, 0.167]}
+{"kata": "공을", "pilihan": ["menendang", "bola"], "skor": [0.25, 0.167]}
+{"kata": "공장은", "pilihan": ["pabrik", "mempekerjakan", "ban"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "공항에", "pilihan": ["bandara", "john"], "skor": [0.167, 0.111]}
+{"kata": "공항에서", "pilihan": ["bandara"], "skor": [0.167]}
+{"kata": "과학이", "pilihan": ["ilmu", "astronomi"], "skor": [0.2, 0.2]}
+{"kata": "괜찮습니다", "pilihan": ["masalah"], "skor": [0.1]}
+{"kata": "괜찮아", "pilihan": ["masalah"], "skor": [0.1]}
+{"kata": "괜찮아요", "pilihan": ["masalah"], "skor": [0.1]}
+{"kata": "굉장해", "pilihan": ["mengagumkan"], "skor": [1.0]}
+{"kata": "교사입니다", "pilihan": ["guru", "seorang"], "skor": [0.333, 0.2]}
+{"kata": "교육이", "pilihan": ["pendidikan"], "skor": [0.2]}
+{"kata": "교회", "pilihan": ["pengungsi", "organisasi", "mendapat", "keagamaan"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "교회에", "pilihan": ["jarang", "gereja"], "skor": [0.2, 0.2]}
+{"kata": "구부러진다", "pilihan": ["timbal", "tertekuk", "gampang"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "구부리세요", "pilihan": ["tekuk", "lututmu"], "skor": [0.5, 0.5]}
+{"kata": "구부릴", "pilihan": ["superman", "menekuk", "besi"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "귀엽다", "pilihan": ["sangatlah", "keduanya", "imut"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "그가", "pilihan": ["membuka", "berusaha", "menyeberang", "melihat"], "skor": [0.25, 0.083, 0.067, 0.05]}
+{"kata": "그건", "pilihan": ["rahasia", "tanggung", "jawabmu", "dihindari"], "skor": [0.5, 0.333, 0.333, 0.25]}
+{"kata": "그걸", "pilihan": ["memberi", "satunya", "melakukan", "akulah"], "skor": [0.167, 0.143, 0.143, 0.143]}
+{"kata": "그것에", "pilihan": ["katamu", "memegang"], "skor": [0.143, 0.071]}
+{"kata": "그것을", "pilihan": ["menanggalkannya"], "skor": [0.333]}
+{"kata": "그날", "pilihan": ["dingin"], "skor": [0.067]}
+{"kata": "그냥", "pilihan": ["buruk", "mimpi", "hanya"], "skor": [0.5, 0.25, 0.25]}
+{"kata": "그녀가", "pilihan": ["pas", "gua", "entar", "cabut"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "그녀는", "pilihan": ["menanggalkannya", "memaksanya", "bunga", "mencoba"], "skor": [0.333, 0.25, 0.25, 0.167]}
+{"kata": "그녀를", "pilihan": ["mencintainya", "memeluknya", "rindu", "dengannya"], "skor": [0.333, 0.333, 0.166, 0.166]}
+{"kata": "그녀에게는", "pilihan": ["mempunyai"], "skor": [0.067]}
+{"kata": "그는", "pilihan": ["tampan", "berlari", "dia", "naif"], "skor": [1.0, 0.996, 0.519, 0.5]}
+{"kata": "그들은", "pilihan": ["berenang", "mereka", "vegetarian", "mengecat"], "skor": [0.664, 0.556, 0.5, 0.333]}
+{"kata": "그래", "pilihan": ["tepat", "ya", "sekali"], "skor": [0.5, 0.125, 0.1]}
+{"kata": "그래서", "pilihan": ["terus", "kenapa"], "skor": [1.0, 0.111]}
+{"kata": "그래요", "pilihan": ["benar"], "skor": [0.067]}
+{"kata": "그럴리가", "pilihan": ["mungkin"], "skor": [0.125]}
+{"kata": "그렇게", "pilihan": ["mengatakan"], "skor": [0.167]}
+{"kata": "그렇습니다", "pilihan": ["benar"], "skor": [0.067]}
+{"kata": "그렸습니까", "pilihan": ["menggambar"], "skor": [0.333]}
+{"kata": "그를", "pilihan": ["menggambar", "bangunkan", "memaksanya", "padanya"], "skor": [0.333, 0.333, 0.25, 0.083]}
+{"kata": "그리스", "pilihan": ["yunani"], "skor": [0.167]}
+{"kata": "그리스는", "pilihan": ["yunani", "negara"], "skor": [0.167, 0.067]}
+{"kata": "그리워", "pilihan": ["kucingku", "rindu"], "skor": [0.25, 0.083]}
+{"kata": "그만", "pilihan": ["berkelahi", "hentikan", "berhenti"], "skor": [0.5, 0.1, 0.083]}
+{"kata": "그만해", "pilihan": ["hentikan"], "skor": [0.399]}
+{"kata": "그분들을", "pilihan": ["mengenal"], "skor": [0.333]}
+{"kata": "그분은", "pilihan": ["guruku", "dia"], "skor": [0.333, 0.057]}
+{"kata": "그사람들", "pilihan": ["bertengkar"], "skor": [0.5]}
+{"kata": "근처에", "pilihan": ["apotek", "dekat"], "skor": [0.25, 0.125]}
+{"kata": "글을", "pilihan": ["tempat", "taman", "cocok"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "금요일에", "pilihan": ["rapat", "jumat", "lalu"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "금은", "pilihan": ["kertas", "cek", "kecil"], "skor": [0.2, 0.2, 0.1]}
+{"kata": "금지", "pilihan": ["parkir", "dilarang"], "skor": [0.25, 0.25]}
+{"kata": "기구로부터", "pilihan": ["pengungsi", "organisasi", "mendapat", "keagamaan"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "기꺼이", "pilihan": ["senang", "hati"], "skor": [0.167, 0.125]}
+{"kata": "기다려", "pilihan": ["tunggu", "sebentar", "tahan", "menunggu"], "skor": [0.399, 0.286, 0.25, 0.167]}
+{"kata": "기다렸어", "pilihan": ["menunggu"], "skor": [0.167]}
+{"kata": "기다리게", "pilihan": ["membuatmu", "begitu", "menunggu"], "skor": [0.2, 0.1, 0.067]}
+{"kata": "기다릴께요", "pilihan": ["menunggumu", "akan"], "skor": [1.0, 0.05]}
+{"kata": "기대하고", "pilihan": ["menantikannya"], "skor": [0.333]}
+{"kata": "기대하지", "pilihan": ["berharap"], "skor": [0.2]}
+{"kata": "기름값이", "pilihan": ["naik", "harga", "bensin"], "skor": [0.5, 0.5, 0.5]}
+{"kata": "기억이", "pilihan": ["ingat"], "skor": [0.496]}
+{"kata": "기억해라", "pilihan": ["situasi", "ingatlah"], "skor": [0.125, 0.125]}
+{"kata": "기절했어", "pilihan": ["pingsan"], "skor": [0.996]}
+{"kata": "기타를", "pilihan": ["gitar", "bermain"], "skor": [0.25, 0.062]}
+{"kata": "길을", "pilihan": ["menyeberang", "jalan"], "skor": [0.333, 0.25]}
+{"kata": "김밥을", "pilihan": ["kimbap"], "skor": [0.25]}
+{"kata": "깨우지", "pilihan": ["bangunkan"], "skor": [0.333]}
+{"kata": "꺼져", "pilihan": ["keluar"], "skor": [0.25]}
+{"kata": "꽃을", "pilihan": ["bunga", "bilang"], "skor": [0.25, 0.125]}
+{"kata": "끄덕였어", "pilihan": ["mengangguk"], "skor": [0.333]}
+{"kata": "끊겼다", "pilihan": ["terputus", "koneksi", "internetku"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "끔찍하다니", "pilihan": ["mengerikan", "sekali"], "skor": [0.5, 0.05]}
+{"kata": "끝나지", "pilihan": ["berakhir", "pernah"], "skor": [0.25, 0.05]}
+{"kata": "끝내", "pilihan": ["selesaikan"], "skor": [0.5]}
+{"kata": "끝내주네", "pilihan": ["fantastis"], "skor": [1.0]}
+{"kata": "나가본", "pilihan": ["negeri", "luar"], "skor": [0.25, 0.083]}
+{"kata": "나는", "pilihan": ["maka", "berpikir", "laki", "umur"], "skor": [0.994, 0.994, 0.498, 0.333]}
+{"kata": "나다", "pilihan": ["situ"], "skor": [0.5]}
+{"kata": "나도", "pilihan": ["juga"], "skor": [0.488]}
+{"kata": "나라든", "pilihan": ["sejarahnya", "setiap", "negara"], "skor": [0.25, 0.083, 0.05]}
+{"kata": "나라에는", "pilihan": ["pekerjaan", "negara"], "skor": [0.062, 0.05]}
+{"kata": "나라이다", "pilihan": ["yunani", "negara"], "skor": [0.167, 0.067]}
+{"kata": "나라입니다", "pilihan": ["italy", "indah", "paling", "negara"], "skor": [0.25, 0.083, 0.062, 0.05]}
+{"kata": "나를", "pilihan": ["mengecewakanku", "membenciku", "sih", "pendidikan"], "skor": [0.989, 0.499, 0.333, 0.2]}
+{"kata": "나보다", "pilihan": ["menyukai", "adikku"], "skor": [0.167, 0.167]}
+{"kata": "나쁘지", "pilihan": ["lumayan"], "skor": [0.25]}
+{"kata": "나에겐", "pilihan": ["pemandangan", "gunung", "kamar"], "skor": [0.143, 0.095, 0.071]}
+{"kata": "나의", "pilihan": ["temanku"], "skor": [0.333]}
+{"kata": "난민들은", "pilihan": ["pengungsi", "organisasi", "mendapat", "keagamaan"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "날고", "pilihan": ["terbang"], "skor": [0.333]}
+{"kata": "날씨가", "pilihan": ["panas"], "skor": [0.312]}
+{"kata": "날을", "pilihan": ["sedunia", "perempuan"], "skor": [0.25, 0.25]}
+{"kata": "남는", "pilihan": ["kamar", "tersebut"], "skor": [0.083, 0.056]}
+{"kata": "남자", "pilihan": ["saudara", "laki"], "skor": [0.2, 0.05]}
+{"kata": "남자는", "pilihan": ["mobil"], "skor": [0.125]}
+{"kata": "남자를", "pilihan": ["sebelumnya", "dengannya"], "skor": [0.167, 0.056]}
+{"kata": "남자친구가", "pilihan": ["pacarku", "menjadi"], "skor": [0.333, 0.083]}
+{"kata": "남편도", "pilihan": ["suamiku", "guru", "seorang", "juga"], "skor": [0.333, 0.111, 0.067, 0.056]}
+{"kata": "납은", "pilihan": ["timbal", "tertekuk", "gampang"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "낯을", "pilihan": ["pemalu"], "skor": [0.2]}
+{"kata": "내가", "pilihan": ["biarkan", "membayar", "penyanyi", "minogue"], "skor": [0.996, 0.664, 0.25, 0.25]}
+{"kata": "내리면", "pilihan": ["jika"], "skor": [0.2]}
+{"kata": "내버려", "pilihan": ["tinggalkan", "sendiri"], "skor": [0.333, 0.111]}
+{"kata": "내일", "pilihan": ["besok", "ketemu"], "skor": [0.993, 0.5]}
+{"kata": "냄새의", "pilihan": ["rubah", "pemburu", "mengikuti", "bau"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "너가", "pilihan": ["membacanya"], "skor": [0.2]}
+{"kata": "너는", "pilihan": ["mempelajari", "baku", "tugasmu", "melaksanakan"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "너를", "pilihan": ["mengelilingimu", "berputar"], "skor": [0.2, 0.2]}
+{"kata": "너무", "pilihan": ["terlalu", "gemuk", "singkat", "rasberi"], "skor": [1.0, 0.989, 0.333, 0.333]}
+{"kata": "너에게", "pilihan": ["menciummu"], "skor": [0.167]}
+{"kata": "너의", "pilihan": ["katamu", "memegang"], "skor": [0.143, 0.071]}
+{"kata": "넣고", "pilihan": ["penjara", "dijebloskan"], "skor": [0.2, 0.2]}
+{"kata": "넣지", "pilihan": ["takutnya", "nanti", "mulutmu", "menusuk"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "네가", "pilihan": ["merindukanmu", "ketika", "pikir", "kau"], "skor": [0.25, 0.25, 0.166, 0.1]}
+{"kata": "넷이다", "pilihan": ["saudara", "laki"], "skor": [0.2, 0.05]}
+{"kata": "노래를", "pilihan": ["menyanyikan"], "skor": [0.167]}
+{"kata": "노래하네", "pilihan": ["bernyanyi"], "skor": [0.5]}
+{"kata": "놀고", "pilihan": ["main"], "skor": [0.996]}
+{"kata": "놀러", "pilihan": ["bermain"], "skor": [0.062]}
+{"kata": "농담", "pilihan": ["bercanda", "beneran"], "skor": [0.125, 0.125]}
+{"kata": "농담이야", "pilihan": ["bercanda"], "skor": [0.25]}
+{"kata": "농담이지", "pilihan": ["bercanda"], "skor": [0.25]}
+{"kata": "누가", "pilihan": ["menggambar", "gitar", "terlebih", "menjawabnya"], "skor": [0.333, 0.25, 0.2, 0.2]}
+{"kata": "누구", "pilihan": ["milik", "sepeda", "payung", "siapa"], "skor": [0.333, 0.25, 0.25, 0.19]}
+{"kata": "누구나", "pilihan": ["olahraga", "semua", "orang"], "skor": [0.333, 0.22, 0.117]}
+{"kata": "누구도", "pilihan": ["sempurna"], "skor": [0.083]}
+{"kata": "누구야", "pilihan": ["situ", "siapa"], "skor": [0.5, 0.081]}
+{"kata": "누구의", "pilihan": ["buku"], "skor": [0.056]}
+{"kata": "누구입니까", "pilihan": ["siapa"], "skor": [0.053]}
+{"kata": "뉴스를", "pilihan": ["berita", "tv", "tadi", "melihat"], "skor": [0.2, 0.1, 0.1, 0.05]}
+{"kata": "늦어서", "pilihan": ["terlambat"], "skor": [0.5]}
+{"kata": "다른", "pilihan": ["filosofi", "berbeda", "menerjemahkan", "dipengaruhi"], "skor": [0.143, 0.143, 0.083, 0.083]}
+{"kata": "다섯", "pilihan": ["empat", "delapan", "lima", "tujuh"], "skor": [0.2, 0.1, 0.057, 0.05]}
+{"kata": "다시", "pilihan": ["rindu", "dengannya", "lagi", "coba"], "skor": [0.166, 0.166, 0.164, 0.125]}
+{"kata": "다음", "pilihan": ["selanjutnya", "berlangsung", "bulan", "konser"], "skor": [0.2, 0.2, 0.1, 0.1]}
+{"kata": "다쳤다", "pilihan": ["ringan", "mengalami", "luka"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "다해야", "pilihan": ["tugasmu", "melaksanakan"], "skor": [0.2, 0.2]}
+{"kata": "단어가", "pilihan": ["kata", "prancis"], "skor": [0.083, 0.062]}
+{"kata": "달걀이", "pilihan": ["telurnya"], "skor": [0.333]}
+{"kata": "달린다", "pilihan": ["lari"], "skor": [0.167]}
+{"kata": "달에는", "pilihan": ["atmosfer", "bulan"], "skor": [0.333, 0.167]}
+{"kata": "담배를", "pilihan": ["merokok"], "skor": [0.477]}
+{"kata": "답장하는", "pilihan": ["suratnya", "membalas", "lupa"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "답할", "pilihan": ["pertanyaanmu", "menjawab"], "skor": [0.25, 0.25]}
+{"kata": "당산이", "pilihan": ["salah"], "skor": [0.071]}
+{"kata": "당신", "pilihan": ["tidur"], "skor": [0.083]}
+{"kata": "당신에게", "pilihan": ["menciummu"], "skor": [0.25]}
+{"kata": "당신은", "pilihan": ["mengenal", "merokok", "berhenti"], "skor": [0.333, 0.252, 0.166]}
+{"kata": "당신을", "pilihan": ["memberkatimu", "semoga"], "skor": [0.333, 0.111]}
+{"kata": "당신의", "pilihan": ["pinjamkan", "mobilmu", "sains", "kemiskinan"], "skor": [0.333, 0.333, 0.167, 0.167]}
+{"kata": "당신이", "pilihan": ["tersenyum", "menerjemahkan", "dipengaruhi", "melihatmu"], "skor": [0.083, 0.083, 0.083, 0.083]}
+{"kata": "당연하지", "pilihan": ["tentu", "saja"], "skor": [0.333, 0.111]}
+{"kata": "대답할", "pilihan": ["terlebih", "menjawabnya", "dahulu"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "대만은", "pilihan": ["thailand", "taiwan", "bukanlah"], "skor": [0.5, 0.5, 0.34]}
+{"kata": "대부분의", "pilihan": ["mengira"], "skor": [0.2]}
+{"kata": "대한", "pilihan": ["katamu", "memegang"], "skor": [0.143, 0.071]}
+{"kata": "대해선", "pilihan": ["dirinya", "lupakan"], "skor": [0.2, 0.1]}
+{"kata": "대화했다", "pilihan": ["telepon", "melalui", "berbicara"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "댁에", "pilihan": ["ibumu"], "skor": [0.111]}
+{"kata": "더워", "pilihan": ["panas"], "skor": [0.129]}
+{"kata": "더워요", "pilihan": ["panas"], "skor": [0.129]}
+{"kata": "더워졌다", "pilihan": ["banget"], "skor": [0.333]}
+{"kata": "더필요한거", "pilihan": ["lain"], "skor": [0.167]}
+{"kata": "더하기", "pilihan": ["tambah"], "skor": [0.25]}
+{"kata": "던졌습니다", "pilihan": ["melempar", "batu", "laki"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "덤불", "pilihan": ["si", "semak", "bersembunyi", "balik"], "skor": [0.2, 0.2, 0.2, 0.1]}
+{"kata": "덥습니다", "pilihan": ["panas"], "skor": [0.129]}
+{"kata": "도와", "pilihan": ["bantu"], "skor": [0.25]}
+{"kata": "도와주는", "pilihan": ["tanggungjawab", "membantu"], "skor": [0.25, 0.125]}
+{"kata": "도와주지", "pilihan": ["pun", "membantu", "seorang"], "skor": [0.125, 0.125, 0.05]}
+{"kata": "도와줘", "pilihan": ["tolong"], "skor": [0.1]}
+{"kata": "도와줘야", "pilihan": ["menolong"], "skor": [0.25]}
+{"kata": "도쿄는", "pilihan": ["tokyo", "jepang", "kota", "ibu"], "skor": [0.5, 0.333, 0.3, 0.3]}
+{"kata": "돈이", "pilihan": ["uang", "tak", "punya", "membutuhkan"], "skor": [0.857, 0.454, 0.187, 0.125]}
+{"kata": "돌아", "pilihan": ["belok", "kiri"], "skor": [0.296, 0.25]}
+{"kata": "돌아가셨다", "pilihan": ["ayah", "lalu", "meninggal"], "skor": [0.125, 0.125, 0.083]}
+{"kata": "돌아가지", "pilihan": ["mengelilingimu", "berputar", "kembali"], "skor": [0.2, 0.2, 0.083]}
+{"kata": "돌아오면", "pilihan": ["pas", "gua", "entar", "cabut"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "돌아올께요", "pilihan": ["kembali"], "skor": [0.083]}
+{"kata": "돌을", "pilihan": ["melempar", "batu", "laki"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "동등합니다", "pilihan": ["apapun"], "skor": [0.111]}
+{"kata": "동물원에서", "pilihan": ["kebun", "binatang", "seekor", "singa"], "skor": [0.25, 0.25, 0.125, 0.083]}
+{"kata": "동생을", "pilihan": ["menyukai", "adikku"], "skor": [0.167, 0.167]}
+{"kata": "동안", "pilihan": ["selama", "setengah", "melatih", "tahun"], "skor": [0.985, 0.2, 0.2, 0.141]}
+{"kata": "동의해", "pilihan": ["setuju"], "skor": [0.333]}
+{"kata": "동작하지", "pilihan": ["ponsel", "berfungsi"], "skor": [0.25, 0.25]}
+{"kata": "동전을", "pilihan": ["koin", "hobi", "mengoleksi", "kuno"], "skor": [0.167, 0.167, 0.083, 0.083]}
+{"kata": "됐어", "pilihan": ["piza", "menginginkan"], "skor": [0.25, 0.125]}
+{"kata": "되겠니", "pilihan": ["katamu", "memegang"], "skor": [0.143, 0.071]}
+{"kata": "되길", "pilihan": ["beruntung", "semoga"], "skor": [0.167, 0.111]}
+{"kata": "되어줄래", "pilihan": ["pacarku", "menjadi"], "skor": [0.333, 0.083]}
+{"kata": "된다", "pilihan": ["omong", "kosong"], "skor": [0.167, 0.111]}
+{"kata": "두세요", "pilihan": ["tinggalkan", "sendiri"], "skor": [0.333, 0.111]}
+{"kata": "두통이", "pilihan": ["kepala", "sakit"], "skor": [0.5, 0.231]}
+{"kata": "둥글다", "pilihan": ["bulat", "bola"], "skor": [0.5, 0.167]}
+{"kata": "뒈져", "pilihan": ["sana"], "skor": [0.167]}
+{"kata": "드릴까요", "pilihan": ["bantu"], "skor": [0.25]}
+{"kata": "들어", "pilihan": ["dengar", "angkat", "dengarkan", "tanganmu"], "skor": [1.0, 0.664, 0.5, 0.497]}
+{"kata": "들어가기", "pilihan": ["napas", "kantor", "bosnya", "masuk"], "skor": [0.143, 0.143, 0.143, 0.071]}
+{"kata": "들어올", "pilihan": ["dibolehkan", "masuk"], "skor": [0.25, 0.125]}
+{"kata": "들어와", "pilihan": ["masuklah", "sini"], "skor": [0.5, 0.083]}
+{"kata": "들어와요", "pilihan": ["masuklah"], "skor": [0.5]}
+{"kata": "들었어", "pilihan": ["suara", "mendengar"], "skor": [0.333, 0.167]}
+{"kata": "따뜻하다", "pilihan": ["hangat", "airnya"], "skor": [0.5, 0.5]}
+{"kata": "따라가", "pilihan": ["ikuti"], "skor": [0.333]}
+{"kata": "따라오지", "pilihan": ["mengikutiku", "berhenti"], "skor": [0.5, 0.083]}
+{"kata": "딸기가", "pilihan": ["stroberi", "musim"], "skor": [0.333, 0.083]}
+{"kata": "딸은", "pilihan": ["perempuanku", "berumur", "masih"], "skor": [0.25, 0.125, 0.063]}
+{"kata": "떠날거야", "pilihan": ["pas", "gua", "entar", "cabut"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "뛰어", "pilihan": ["lari"], "skor": [0.667]}
+{"kata": "뜨개질", "pilihan": ["merajut"], "skor": [0.25]}
+{"kata": "뜨겁다", "pilihan": ["telurnya"], "skor": [0.333]}
+{"kata": "뜻이에요", "pilihan": ["artinya"], "skor": [0.333]}
+{"kata": "라디오", "pilihan": ["radiomu"], "skor": [0.2]}
+{"kata": "라디오를", "pilihan": ["radionya", "nyalakan"], "skor": [0.5, 0.5]}
+{"kata": "라이터", "pilihan": ["korek", "api", "punya"], "skor": [0.996, 0.664, 0.087]}
+{"kata": "라자냐를", "pilihan": ["lasagna"], "skor": [0.333]}
+{"kata": "라즈베리는", "pilihan": ["rasberi", "mahal", "buah"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "레논은", "pilihan": ["lennon", "john", "lahir", "pada"], "skor": [0.333, 0.222, 0.068, 0.051]}
+{"kata": "리사를", "pilihan": ["merayu", "lisa", "jim", "konser"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "마릅니다", "pilihan": ["haus"], "skor": [0.167]}
+{"kata": "마리는", "pilihan": ["filosofi", "berbeda"], "skor": [0.143, 0.143]}
+{"kata": "마리를", "pilihan": ["ekor", "kucing", "kuda", "seekor"], "skor": [0.496, 0.138, 0.1, 0.071]}
+{"kata": "마리아가", "pilihan": ["tatoeba"], "skor": [0.056]}
+{"kata": "마세요", "pilihan": ["mengikutiku", "jangan", "malu", "takutnya"], "skor": [0.5, 0.363, 0.25, 0.111]}
+{"kata": "마시겠습니까", "pilihan": ["segelas", "kopi"], "skor": [0.2, 0.2]}
+{"kata": "마실", "pilihan": ["diminum", "menginginkan", "sesuatu"], "skor": [0.25, 0.125, 0.05]}
+{"kata": "마십니까", "pilihan": ["minum"], "skor": [0.25]}
+{"kata": "마십시오", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "마음에", "pilihan": ["kalian", "suka"], "skor": [0.357, 0.148]}
+{"kata": "마음을", "pilihan": ["tampaknya", "pikiran", "berubah"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "만나러", "pilihan": ["mengunjungi"], "skor": [0.1]}
+{"kata": "만납시다", "pilihan": ["ketemu"], "skor": [0.5]}
+{"kata": "만든다", "pilihan": ["terbuat", "gandum", "roti", "tepung"], "skor": [0.992, 0.48, 0.333, 0.294]}
+{"kata": "만들었다", "pilihan": ["dadar", "membuat", "kue"], "skor": [0.25, 0.125, 0.125]}
+{"kata": "만세", "pilihan": ["hore"], "skor": [1.0]}
+{"kata": "만화", "pilihan": ["tau", "komik"], "skor": [0.333, 0.333]}
+{"kata": "많은", "pilihan": ["tenaga", "memerlukan", "banyak"], "skor": [0.2, 0.2, 0.197]}
+{"kata": "많을까", "pilihan": ["tatoeba"], "skor": [0.056]}
+{"kata": "많이", "pilihan": ["pemalu", "tertutup", "mejanya", "debu"], "skor": [0.2, 0.167, 0.167, 0.167]}
+{"kata": "말도", "pilihan": ["omong", "kosong"], "skor": [0.167, 0.111]}
+{"kata": "말씀입니다", "pilihan": ["terima", "kasih", "kembali"], "skor": [0.125, 0.125, 0.083]}
+{"kata": "말을", "pilihan": ["kata", "menunggang", "dapatkah", "katamu"], "skor": [0.653, 0.2, 0.2, 0.143]}
+{"kata": "말이", "pilihan": ["memang", "benar", "kau"], "skor": [0.661, 0.132, 0.051]}
+{"kata": "말하지", "pilihan": ["berbicara"], "skor": [0.25]}
+{"kata": "말해", "pilihan": ["beri", "tahu"], "skor": [0.333, 0.071]}
+{"kata": "말해봐", "pilihan": ["beri", "tahu"], "skor": [0.333, 0.071]}
+{"kata": "말해야", "pilihan": ["bilang"], "skor": [0.1]}
+{"kata": "말해준", "pilihan": ["memberi", "sayangnya"], "skor": [0.167, 0.083]}
+{"kata": "말했다", "pilihan": ["bunga", "bilang"], "skor": [0.25, 0.125]}
+{"kata": "말했어", "pilihan": ["mengatakan"], "skor": [0.167]}
+{"kata": "맙소사", "pilihan": ["ya", "tuhan"], "skor": [0.125, 0.091]}
+{"kata": "맛있게", "pilihan": ["nikmati", "makananmu"], "skor": [0.664, 0.664]}
+{"kata": "망친다", "pilihan": ["menghancurkan", "budaya"], "skor": [0.333, 0.333]}
+{"kata": "망해라", "pilihan": ["persetan", "semuanya"], "skor": [0.5, 0.125]}
+{"kata": "맞습니다", "pilihan": ["benar"], "skor": [0.067]}
+{"kata": "맞아", "pilihan": ["tepat", "sekali", "benar"], "skor": [0.5, 0.1, 0.067]}
+{"kata": "맞아요", "pilihan": ["ya"], "skor": [0.125]}
+{"kata": "매력적이라니", "pilihan": ["menarik"], "skor": [0.125]}
+{"kata": "매력적일", "pilihan": ["menarik"], "skor": [0.083]}
+{"kata": "매리", "pilihan": ["natal"], "skor": [0.125]}
+{"kata": "매일같이", "pilihan": ["daging", "hampir"], "skor": [0.2, 0.067]}
+{"kata": "맨날", "pilihan": ["sepanjang", "waktu", "tidur"], "skor": [0.25, 0.062, 0.062]}
+{"kata": "머리", "pilihan": ["kepalaku"], "skor": [0.111]}
+{"kata": "머리가", "pilihan": ["kepalaku", "kepala", "sakit"], "skor": [0.663, 0.332, 0.257]}
+{"kata": "머무실", "pilihan": ["menginap"], "skor": [0.333]}
+{"kata": "먹고", "pilihan": ["kimbap", "apel", "makan", "daging"], "skor": [0.25, 0.25, 0.223, 0.2]}
+{"kata": "먹어", "pilihan": ["pelan", "makanlah", "nikmati", "makananmu"], "skor": [0.5, 0.5, 0.167, 0.167]}
+{"kata": "먹었다", "pilihan": ["potong", "kue"], "skor": [0.1, 0.1]}
+{"kata": "먼저", "pilihan": ["terlebih", "menjawabnya", "dahulu"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "먼지가", "pilihan": ["tertutup", "mejanya", "debu", "oleh"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "멀다", "pilihan": ["stasiunnya", "jauh", "lumayan"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "멈춰", "pilihan": ["berhenti", "hentikan"], "skor": [0.332, 0.2]}
+{"kata": "멋져", "pilihan": ["biasa", "luar"], "skor": [0.5, 0.333]}
+{"kata": "멍청하다", "pilihan": ["bodoh"], "skor": [0.5]}
+{"kata": "메리", "pilihan": ["natal", "berdiri", "depan", "mary"], "skor": [0.125, 0.125, 0.125, 0.062]}
+{"kata": "메리는", "pilihan": ["bermain"], "skor": [0.062]}
+{"kata": "모기가", "pilihan": ["nyamuk", "digigit", "baru"], "skor": [0.333, 0.333, 0.067]}
+{"kata": "모두", "pilihan": ["mencintainya", "semua", "kertas", "cek"], "skor": [0.333, 0.22, 0.2, 0.2]}
+{"kata": "모두가", "pilihan": ["situasi", "ingatlah"], "skor": [0.125, 0.125]}
+{"kata": "모두는", "pilihan": ["membacanya"], "skor": [0.2]}
+{"kata": "모드에서", "pilihan": ["program", "mode", "dos", "dijalankan"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "모든", "pilihan": ["sama", "semua", "dalam", "apapun"], "skor": [0.184, 0.175, 0.158, 0.111]}
+{"kata": "모르겠습니다", "pilihan": ["mengerti"], "skor": [0.056]}
+{"kata": "모르겠어", "pilihan": ["tetapi", "tahu", "mengerti", "bilang"], "skor": [0.167, 0.141, 0.111, 0.1]}
+{"kata": "모르겠어요", "pilihan": ["mengerti"], "skor": [0.085]}
+{"kata": "모릅니다", "pilihan": ["tahu"], "skor": [0.071]}
+{"kata": "모은다", "pilihan": ["prangko", "mengoleksi", "jack"], "skor": [0.333, 0.167, 0.167]}
+{"kata": "모자를", "pilihan": ["topi", "membeli"], "skor": [0.991, 0.363]}
+{"kata": "목말라", "pilihan": ["haus"], "skor": [0.333]}
+{"kata": "목말라요", "pilihan": ["haus"], "skor": [0.333]}
+{"kata": "목소리를", "pilihan": ["suara", "mendengar"], "skor": [0.333, 0.167]}
+{"kata": "목이", "pilihan": ["haus"], "skor": [0.167]}
+{"kata": "몰라", "pilihan": ["tahu"], "skor": [0.071]}
+{"kata": "몰라요", "pilihan": ["tahu"], "skor": [0.143]}
+{"kata": "몰랐어요", "pilihan": ["hal"], "skor": [0.062]}
+{"kata": "무릎을", "pilihan": ["tekuk", "lututmu"], "skor": [0.5, 0.5]}
+{"kata": "무서워", "pilihan": ["takut"], "skor": [0.285]}
+{"kata": "무서워요", "pilihan": ["takut"], "skor": [0.143]}
+{"kata": "무섭습니다", "pilihan": ["takut"], "skor": [0.143]}
+{"kata": "무성영화가", "pilihan": ["bisu", "benci", "film"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "무슨", "pilihan": ["artinya", "masalah", "ada", "apa"], "skor": [0.333, 0.199, 0.115, 0.078]}
+{"kata": "무언가", "pilihan": ["telah", "sesuatu", "terjadi"], "skor": [0.664, 0.398, 0.301]}
+{"kata": "무언가를", "pilihan": ["mengunyah", "kesulitan"], "skor": [0.1, 0.1]}
+{"kata": "무엇을", "pilihan": ["inginkan", "minum", "ngapain", "lagi"], "skor": [0.498, 0.25, 0.193, 0.119]}
+{"kata": "무엇이", "pilihan": ["masalah"], "skor": [0.05]}
+{"kata": "무엇입니까", "pilihan": ["televisi", "kesukaanmu", "acara", "nama"], "skor": [0.2, 0.2, 0.2, 0.055]}
+{"kata": "문법은", "pilihan": ["tata", "sulit", "dipahami", "arab"], "skor": [0.333, 0.333, 0.333, 0.333]}
+{"kata": "문을", "pilihan": ["pintunya", "tutup", "membuka", "berusaha"], "skor": [1.0, 0.996, 0.25, 0.083]}
+{"kata": "문장에", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "문장을", "pilihan": ["lengkap", "kalimat"], "skor": [0.25, 0.125]}
+{"kata": "문장의", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "문제", "pilihan": ["masalah"], "skor": [0.3]}
+{"kata": "문제입니까", "pilihan": ["masalah"], "skor": [0.05]}
+{"kata": "문화가", "pilihan": ["menghancurkan", "budaya"], "skor": [0.333, 0.333]}
+{"kata": "물고기", "pilihan": ["ikan"], "skor": [0.441]}
+{"kata": "물론이죠", "pilihan": ["tentu", "saja"], "skor": [0.333, 0.111]}
+{"kata": "물론이지", "pilihan": ["tentu", "saja"], "skor": [0.333, 0.111]}
+{"kata": "물었다", "pilihan": ["nyamuk", "digigit", "baru"], "skor": [0.333, 0.333, 0.067]}
+{"kata": "물에", "pilihan": ["jatuh"], "skor": [0.167]}
+{"kata": "물이", "pilihan": ["hangat", "airnya", "butuh"], "skor": [0.5, 0.5, 0.111]}
+{"kata": "뭐라고", "pilihan": ["bilang"], "skor": [0.1]}
+{"kata": "뭐야", "pilihan": ["kucingmu"], "skor": [0.25]}
+{"kata": "뭐죠", "pilihan": ["belakangmu"], "skor": [0.167]}
+{"kata": "뭐하고", "pilihan": ["ngapain", "lagi"], "skor": [0.205, 0.072]}
+{"kata": "뭐해", "pilihan": ["ngapain", "lagi"], "skor": [0.111, 0.067]}
+{"kata": "뭔가", "pilihan": ["makanlah", "sesuatu", "mari", "coba"], "skor": [0.5, 0.398, 0.25, 0.25]}
+{"kata": "뭔가가", "pilihan": ["disini"], "skor": [0.333]}
+{"kata": "뭔가요", "pilihan": ["bekerja"], "skor": [0.063]}
+{"kata": "뭡니까", "pilihan": ["hobimu"], "skor": [0.5]}
+{"kata": "미국에서", "pilihan": ["mengimpor", "amerika"], "skor": [0.25, 0.25]}
+{"kata": "미소지었어", "pilihan": ["tersenyum"], "skor": [0.167]}
+{"kata": "미안하지만", "pilihan": ["tetapi"], "skor": [0.167]}
+{"kata": "미안합니다", "pilihan": ["maaf"], "skor": [0.071]}
+{"kata": "미안해", "pilihan": ["terlambat", "maaf", "membuatmu", "begitu"], "skor": [0.5, 0.214, 0.2, 0.1]}
+{"kata": "미안해요", "pilihan": ["maaf"], "skor": [0.071]}
+{"kata": "미쳤다고", "pilihan": ["mengira"], "skor": [0.2]}
+{"kata": "미쳤어", "pilihan": ["gila"], "skor": [0.499]}
+{"kata": "미쳤어요", "pilihan": ["gila"], "skor": [0.25]}
+{"kata": "민주주의가", "pilihan": ["demokrasi"], "skor": [0.996]}
+{"kata": "믿니", "pilihan": ["percaya", "pada"], "skor": [0.192, 0.153]}
+{"kata": "믿습니까", "pilihan": ["percaya", "tuhan", "pada"], "skor": [0.111, 0.091, 0.077]}
+{"kata": "믿어", "pilihan": ["percayalah", "padaku", "kusampaikan", "percaya"], "skor": [0.167, 0.167, 0.167, 0.056]}
+{"kata": "믿어도", "pilihan": ["katamu", "memegang"], "skor": [0.143, 0.071]}
+{"kata": "믿어요", "pilihan": ["percaya", "tuhan", "pada"], "skor": [0.111, 0.091, 0.077]}
+{"kata": "믿지", "pilihan": ["percaya", "padanya", "tapi"], "skor": [0.19, 0.083, 0.083]}
+{"kata": "밀가루가", "pilihan": ["membutuhkan", "banyak", "tepung"], "skor": [0.249, 0.134, 0.076]}
+{"kata": "밀가루로", "pilihan": ["roti"], "skor": [0.333]}
+{"kata": "밀가루를", "pilihan": ["mengimpor", "amerika"], "skor": [0.25, 0.25]}
+{"kata": "밀가루와", "pilihan": ["campur", "telur"], "skor": [0.2, 0.1]}
+{"kata": "밀을", "pilihan": ["menggiling", "gandum", "menjadi", "tepung"], "skor": [0.498, 0.25, 0.249, 0.071]}
+{"kata": "바꿀", "pilihan": ["tampaknya", "pikiran", "berubah"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "바나나를", "pilihan": ["pisang"], "skor": [0.333]}
+{"kata": "바닐라", "pilihan": ["vanila", "krim", "es"], "skor": [0.2, 0.2, 0.1]}
+{"kata": "바다에는", "pilihan": ["pulau", "laut"], "skor": [0.499, 0.499]}
+{"kata": "바닷가로", "pilihan": ["pantai", "mari"], "skor": [0.5, 0.25]}
+{"kata": "바라", "pilihan": ["melakukannya", "beruntung", "semoga", "harap"], "skor": [0.2, 0.167, 0.111, 0.1]}
+{"kata": "바르다", "pilihan": ["ramah"], "skor": [0.333]}
+{"kata": "바빠", "pilihan": ["sibuk"], "skor": [0.25]}
+{"kata": "바빠요", "pilihan": ["sibuk"], "skor": [0.25]}
+{"kata": "바쁘세요", "pilihan": ["sibuk"], "skor": [0.25]}
+{"kata": "바쁩니다", "pilihan": ["sibuk"], "skor": [0.25]}
+{"kata": "반갑습니다", "pilihan": ["denganmu", "senang", "bertemu"], "skor": [0.5, 0.333, 0.167]}
+{"kata": "반과학", "pilihan": ["sains", "kemiskinan", "anti", "muak"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "반년", "pilihan": ["setengah", "melatih", "telah"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "반짝이는", "pilihan": ["kertas", "cek", "kecil"], "skor": [0.2, 0.2, 0.1]}
+{"kata": "반했어요", "pilihan": ["pertama", "pandangan"], "skor": [0.25, 0.25]}
+{"kata": "받기", "pilihan": ["suratmu", "menerima", "kejadian"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "받는다", "pilihan": ["pengungsi", "organisasi", "mendapat", "keagamaan"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "받아", "pilihan": ["teleponnya", "angkat"], "skor": [0.333, 0.056]}
+{"kata": "받은", "pilihan": ["syok"], "skor": [0.2]}
+{"kata": "받지", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "발톱을", "pilihan": ["mengecat", "kuku", "kaki"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "밤은", "pilihan": ["dingin"], "skor": [0.067]}
+{"kata": "방은", "pilihan": ["besar", "cukup"], "skor": [0.25, 0.125]}
+{"kata": "방이", "pilihan": ["pemandangan", "rapat", "jumat", "gunung"], "skor": [0.143, 0.111, 0.111, 0.095]}
+{"kata": "방이다", "pilihan": ["rapat", "jumat", "lalu"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "배가", "pilihan": ["lapar"], "skor": [0.083]}
+{"kata": "배고파", "pilihan": ["lapar"], "skor": [0.167]}
+{"kata": "배고파요", "pilihan": ["lapar"], "skor": [0.167]}
+{"kata": "배고프다", "pilihan": ["lapar"], "skor": [0.167]}
+{"kata": "배고프지", "pilihan": ["piza", "menginginkan"], "skor": [0.25, 0.125]}
+{"kata": "배고픕니다", "pilihan": ["lapar"], "skor": [0.167]}
+{"kata": "배를", "pilihan": ["situasi", "ingatlah"], "skor": [0.125, 0.125]}
+{"kata": "배우고", "pilihan": ["sedang", "mengemudi", "saja"], "skor": [0.104, 0.1, 0.074]}
+{"kata": "배우는", "pilihan": ["sarankan", "perancis", "kuno", "belajar"], "skor": [0.25, 0.125, 0.083, 0.077]}
+{"kata": "배워야", "pilihan": ["mempelajari", "baku", "jepang", "bahasa"], "skor": [0.25, 0.25, 0.166, 0.122]}
+{"kata": "밴드는", "pilihan": ["band", "bermain"], "skor": [0.25, 0.062]}
+{"kata": "버려", "pilihan": ["keluar", "dirinya", "sana", "lupakan"], "skor": [0.25, 0.2, 0.167, 0.1]}
+{"kata": "버스", "pilihan": ["ongkos", "busnya", "berapa"], "skor": [0.5, 0.5, 0.074]}
+{"kata": "번도", "pilihan": ["kagoshima", "berniat", "mengunjungi"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "번역된", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "번역하십시오", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "번역할", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "번역해", "pilihan": ["terjemahkan"], "skor": [0.333]}
+{"kata": "법을", "pilihan": ["mengemudi"], "skor": [0.1]}
+{"kata": "벗었다", "pilihan": ["menanggalkannya"], "skor": [0.333]}
+{"kata": "베른은", "pilihan": ["swiss", "bern", "negara"], "skor": [0.333, 0.333, 0.067]}
+{"kata": "베이징은", "pilihan": ["beijing"], "skor": [0.333]}
+{"kata": "별말씀을요", "pilihan": ["terima", "kasih", "kembali"], "skor": [0.25, 0.25, 0.167]}
+{"kata": "병원이", "pilihan": ["dekat", "paling"], "skor": [0.125, 0.062]}
+{"kata": "보겠다", "pilihan": ["terlebih", "menjawabnya", "dahulu"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "보고", "pilihan": ["kangen", "thomas", "rindu", "dengannya"], "skor": [0.5, 0.25, 0.166, 0.166]}
+{"kata": "보기에도", "pilihan": ["jelas"], "skor": [0.5]}
+{"kata": "보러", "pilihan": ["bioskop", "ayo", "kita", "pergi"], "skor": [0.444, 0.249, 0.171, 0.091]}
+{"kata": "보았다", "pilihan": ["menyeberang", "melihat", "jalan"], "skor": [0.067, 0.05, 0.05]}
+{"kata": "보여", "pilihan": ["sedikit", "berbahaya"], "skor": [0.25, 0.25]}
+{"kata": "보여주실래요", "pilihan": ["lihat"], "skor": [0.067]}
+{"kata": "보여줘", "pilihan": ["perlihatin"], "skor": [1.0]}
+{"kata": "보이는", "pilihan": ["pemandangan", "gunung", "kamar"], "skor": [0.143, 0.095, 0.071]}
+{"kata": "보지", "pilihan": ["tv", "menonton"], "skor": [0.125, 0.125]}
+{"kata": "봤다", "pilihan": ["kebun", "binatang", "seekor", "singa"], "skor": [0.25, 0.25, 0.125, 0.083]}
+{"kata": "봤어요", "pilihan": ["berita", "tv", "tadi", "melihat"], "skor": [0.2, 0.1, 0.1, 0.05]}
+{"kata": "뵙겠습니다", "pilihan": ["denganmu", "senang", "bertemu"], "skor": [0.25, 0.167, 0.083]}
+{"kata": "부끄러워하지", "pilihan": ["malu"], "skor": [0.25]}
+{"kata": "부득이하게", "pilihan": ["dipaksa"], "skor": [0.333]}
+{"kata": "부르기", "pilihan": ["menyanyikan"], "skor": [0.167]}
+{"kata": "부르즈", "pilihan": ["tertinggi", "pencakar", "khalifa", "burj"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "부모님은", "pilihan": ["pr", "membuat", "keluar"], "skor": [0.143, 0.071, 0.071]}
+{"kata": "부분은", "pilihan": ["membosankan", "loncati", "bab"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "부채입니다", "pilihan": ["kipas"], "skor": [0.333]}
+{"kata": "부활절", "pilihan": ["paskah", "hari"], "skor": [0.992, 0.153]}
+{"kata": "북극에", "pilihan": ["utara", "sinterklas", "kutub"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "불었어", "pilihan": ["bersiul"], "skor": [0.333]}
+{"kata": "불이야", "pilihan": ["tembak"], "skor": [0.25]}
+{"kata": "붉다", "pilihan": ["berwarna", "merah", "darah"], "skor": [0.5, 0.25, 0.125]}
+{"kata": "브라이언은", "pilihan": ["kate", "brian", "memegang"], "skor": [0.987, 0.987, 0.1]}
+{"kata": "비가", "pilihan": ["turun", "hujan", "sepertinya", "jika"], "skor": [1.0, 0.875, 0.25, 0.2]}
+{"kata": "비밀번호는", "pilihan": ["passwordnya"], "skor": [0.333]}
+{"kata": "비밀이에요", "pilihan": ["rahasia"], "skor": [0.5]}
+{"kata": "비싸다", "pilihan": ["rasberi", "mahal", "buah"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "비어", "pilihan": ["kosong"], "skor": [0.111]}
+{"kata": "비와", "pilihan": ["hujan"], "skor": [0.125]}
+{"kata": "빈곤을", "pilihan": ["sains", "kemiskinan", "anti", "muak"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "빌려", "pilihan": ["pinjam", "radiomu", "guntingmu"], "skor": [0.25, 0.2, 0.2]}
+{"kata": "빌려주세요", "pilihan": ["pinjamkan", "mobilmu"], "skor": [0.333, 0.333]}
+{"kata": "빌려주시겠습니까", "pilihan": ["meminjamkanku", "yen", "bisakah"], "skor": [0.333, 0.167, 0.083]}
+{"kata": "빌어", "pilihan": ["beruntung", "semoga"], "skor": [0.25, 0.167]}
+{"kata": "빠이", "pilihan": ["dah"], "skor": [0.25]}
+{"kata": "빠이빠이", "pilihan": ["dah"], "skor": [0.25]}
+{"kata": "빠졌어", "pilihan": ["jatuh"], "skor": [0.167]}
+{"kata": "빨간색", "pilihan": ["sepatu", "merah"], "skor": [0.333, 0.167]}
+{"kata": "빨리할수록", "pilihan": ["cepat"], "skor": [0.333]}
+{"kata": "빵은", "pilihan": ["roti"], "skor": [0.333]}
+{"kata": "뻔해", "pilihan": ["jelas"], "skor": [0.5]}
+{"kata": "뻗어서", "pilihan": ["tongkatnya", "meraih"], "skor": [0.2, 0.2]}
+{"kata": "뻥이야", "pilihan": ["cuma", "bercanda"], "skor": [1.0, 0.25]}
+{"kata": "뽀뽀해줘", "pilihan": ["cium"], "skor": [0.5]}
+{"kata": "뿐이야", "pilihan": ["perempuanku", "berumur", "masih"], "skor": [0.25, 0.125, 0.063]}
+{"kata": "사격", "pilihan": ["tembak"], "skor": [0.125]}
+{"kata": "사과를", "pilihan": ["apel"], "skor": [0.25]}
+{"kata": "사과할게", "pilihan": ["mohon"], "skor": [0.083]}
+{"kata": "사과해야", "pilihan": ["minta"], "skor": [0.5]}
+{"kata": "사과했어", "pilihan": ["meminta"], "skor": [0.5]}
+{"kata": "사냥개들은", "pilihan": ["rubah", "pemburu", "mengikuti", "bau"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "사라졌어", "pilihan": ["menghilang"], "skor": [1.0]}
+{"kata": "사람", "pilihan": ["guruku"], "skor": [0.083]}
+{"kata": "사람들", "pilihan": ["berciuman"], "skor": [0.25]}
+{"kata": "사람들은", "pilihan": ["saling", "berpelukan", "mengira"], "skor": [0.25, 0.25, 0.2]}
+{"kata": "사람에", "pilihan": ["dirinya", "lupakan"], "skor": [0.2, 0.1]}
+{"kata": "사람에게", "pilihan": ["mengatakan"], "skor": [0.1]}
+{"kata": "사람은", "pilihan": ["tersenyum", "sempurna", "orang"], "skor": [0.167, 0.111, 0.086]}
+{"kata": "사람을", "pilihan": ["mengenalnya", "ikuti"], "skor": [0.499, 0.333]}
+{"kata": "사람이", "pilihan": ["ringan", "mengalami", "luka", "kanada"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "사람이군", "pilihan": ["satunya", "melakukan", "akulah"], "skor": [0.143, 0.143, 0.143]}
+{"kata": "사람이다", "pilihan": ["manusia"], "skor": [0.167]}
+{"kata": "사람입니다", "pilihan": ["yunani"], "skor": [0.167]}
+{"kata": "사람한테", "pilihan": ["berharap"], "skor": [0.2]}
+{"kata": "사랑을", "pilihan": ["mencintai", "cinta"], "skor": [0.988, 0.494]}
+{"kata": "사랑인가요", "pilihan": ["cinta"], "skor": [0.062]}
+{"kata": "사랑한다", "pilihan": ["mencintainya"], "skor": [0.333]}
+{"kata": "사랑합니다", "pilihan": ["mencintaimu"], "skor": [0.5]}
+{"kata": "사랑해요", "pilihan": ["mencintaimu"], "skor": [0.5]}
+{"kata": "사무실로", "pilihan": ["napas", "kantor", "bosnya", "masuk"], "skor": [0.143, 0.143, 0.143, 0.071]}
+{"kata": "사실이네요", "pilihan": ["sayangnya"], "skor": [0.25]}
+{"kata": "사용하셔도", "pilihan": ["apapun"], "skor": [0.111]}
+{"kata": "사용한다", "pilihan": ["pemanas", "gas", "berbahan", "bakar"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "사자는", "pilihan": ["rimba", "raja", "singa"], "skor": [0.333, 0.167, 0.111]}
+{"kata": "사자를", "pilihan": ["kebun", "binatang", "seekor", "singa"], "skor": [0.25, 0.25, 0.125, 0.083]}
+{"kata": "사전이", "pilihan": ["kamus"], "skor": [0.49]}
+{"kata": "사전이다", "pilihan": ["kamusku"], "skor": [0.333]}
+{"kata": "사진", "pilihan": ["gambar", "tadi"], "skor": [0.25, 0.125]}
+{"kata": "사학을", "pilihan": ["sejarah"], "skor": [0.25]}
+{"kata": "산다", "pilihan": ["utara", "sinterklas", "kutub"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "산에", "pilihan": ["gunung"], "skor": [0.111]}
+{"kata": "산이", "pilihan": ["pemandangan", "gunung", "kamar"], "skor": [0.143, 0.095, 0.071]}
+{"kata": "산타는", "pilihan": ["utara", "sinterklas", "kutub"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "살고", "pilihan": ["yokohama", "tinggal", "pindah", "sendirian"], "skor": [0.25, 0.246, 0.143, 0.071]}
+{"kata": "살아", "pilihan": ["tanpamu"], "skor": [0.25]}
+{"kata": "살아요", "pilihan": ["alaska", "tinggal"], "skor": [0.5, 0.062]}
+{"kata": "살았어요", "pilihan": ["tujuh"], "skor": [0.1]}
+{"kata": "살입니다", "pilihan": ["umur", "belas", "enam"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "삶은", "pilihan": ["singkat", "hidup"], "skor": [0.333, 0.067]}
+{"kata": "삽니다", "pilihan": ["sang", "istana", "raja"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "샀다", "pilihan": ["membeli", "mesin", "jahit", "baru"], "skor": [0.369, 0.333, 0.333, 0.067]}
+{"kata": "샀어", "pilihan": ["kuda"], "skor": [0.1]}
+{"kata": "상관없어", "pilihan": ["peduli"], "skor": [0.333]}
+{"kata": "상관없어요", "pilihan": ["masalah"], "skor": [0.1]}
+{"kata": "상사의", "pilihan": ["napas", "kantor", "bosnya", "masuk"], "skor": [0.143, 0.143, 0.143, 0.071]}
+{"kata": "상상도", "pilihan": ["beratnya", "bayangkan"], "skor": [0.125, 0.125]}
+{"kata": "새가", "pilihan": ["burung", "bernyanyi", "terbang"], "skor": [0.98, 0.5, 0.333]}
+{"kata": "새로운", "pilihan": ["mesin", "jahit", "baru"], "skor": [0.333, 0.333, 0.067]}
+{"kata": "새해", "pilihan": ["baru"], "skor": [0.133]}
+{"kata": "생각은", "pilihan": ["memang"], "skor": [0.083]}
+{"kata": "생각한다", "pilihan": ["pikir", "salah"], "skor": [0.166, 0.095]}
+{"kata": "생각해", "pilihan": ["mengira"], "skor": [0.2]}
+{"kata": "생선", "pilihan": ["ikan"], "skor": [0.441]}
+{"kata": "생신은", "pilihan": ["tahunmu", "kapan", "ulang"], "skor": [0.333, 0.249, 0.176]}
+{"kata": "생일", "pilihan": ["tahun", "ulang"], "skor": [0.142, 0.117]}
+{"kata": "생일은", "pilihan": ["tahunmu", "ulang", "tahunku", "kapan"], "skor": [0.535, 0.524, 0.499, 0.401]}
+{"kata": "생일입니다", "pilihan": ["juni", "muiriel"], "skor": [0.2, 0.05]}
+{"kata": "서로", "pilihan": ["saling", "pertama", "pandangan", "berpelukan"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "서운해요", "pilihan": ["kecewa"], "skor": [0.5]}
+{"kata": "서유럽에", "pilihan": ["barat", "perancis", "eropa"], "skor": [0.333, 0.167, 0.167]}
+{"kata": "섞으세요", "pilihan": ["campur", "telur"], "skor": [0.2, 0.1]}
+{"kata": "선생님이야", "pilihan": ["suamiku", "guru", "guruku", "seorang"], "skor": [0.333, 0.111, 0.083, 0.067]}
+{"kata": "선생이었던", "pilihan": ["guru", "menjadi"], "skor": [0.111, 0.083]}
+{"kata": "설마", "pilihan": ["biasa", "luar"], "skor": [0.5, 0.333]}
+{"kata": "설명할려면", "pilihan": ["menjelaskan", "berhasil", "kepadamu"], "skor": [0.143, 0.143, 0.071]}
+{"kata": "섰다", "pilihan": ["berdiri", "depan", "mary"], "skor": [0.125, 0.125, 0.062]}
+{"kata": "성에", "pilihan": ["sang", "istana", "raja"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "성은", "pilihan": ["belakangmu", "nama"], "skor": [0.664, 0.095]}
+{"kata": "성이", "pilihan": ["belakangmu"], "skor": [0.167]}
+{"kata": "성탄을", "pilihan": ["natal"], "skor": [0.125]}
+{"kata": "성탄절", "pilihan": ["natal"], "skor": [0.125]}
+{"kata": "성함이", "pilihan": ["nama"], "skor": [0.067]}
+{"kata": "세게", "pilihan": ["menendang", "bola"], "skor": [0.25, 0.167]}
+{"kata": "세계", "pilihan": ["sedunia", "perempuan"], "skor": [0.25, 0.25]}
+{"kata": "세계는", "pilihan": ["mengelilingimu", "berputar"], "skor": [0.2, 0.2]}
+{"kata": "세계야", "pilihan": ["dunia"], "skor": [0.083]}
+{"kata": "세계에서", "pilihan": ["tertinggi", "pencakar", "khalifa", "burj"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "세상에", "pilihan": ["astagfirullah"], "skor": [1.0]}
+{"kata": "세상의", "pilihan": ["pendidikan"], "skor": [0.2]}
+{"kata": "소년은", "pilihan": ["melempar", "batu", "laki"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "소리", "pilihan": ["omong", "kosong"], "skor": [0.25, 0.167]}
+{"kata": "소리지르기", "pilihan": ["berteriak"], "skor": [0.333]}
+{"kata": "소설", "pilihan": ["membuatku", "bosan"], "skor": [0.25, 0.05]}
+{"kata": "소설을", "pilihan": ["novel"], "skor": [0.288]}
+{"kata": "소음에", "pilihan": ["terbiasa", "kebisingannya"], "skor": [0.25, 0.25]}
+{"kata": "속에", "pilihan": ["si", "semak", "bersembunyi", "balik"], "skor": [0.2, 0.2, 0.2, 0.1]}
+{"kata": "속였지", "pilihan": ["kan"], "skor": [0.167]}
+{"kata": "속이셨죠", "pilihan": ["kan", "berbohong"], "skor": [0.25, 0.063]}
+{"kata": "손들어", "pilihan": ["kedua", "tanganmu", "angkat"], "skor": [1.0, 0.25, 0.167]}
+{"kata": "손을", "pilihan": ["tangan", "tongkatnya", "meraih", "memegang"], "skor": [0.482, 0.2, 0.2, 0.1]}
+{"kata": "손이", "pilihan": ["sedingin", "es", "tanganmu"], "skor": [0.25, 0.125, 0.062]}
+{"kata": "수가", "pilihan": ["menarik"], "skor": [0.083]}
+{"kata": "수도다", "pilihan": ["paris", "ibukota", "prancis"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "수도입니다", "pilihan": ["kota", "ibu", "swiss", "bern"], "skor": [0.399, 0.399, 0.333, 0.333]}
+{"kata": "수박", "pilihan": ["semangka"], "skor": [0.083]}
+{"kata": "수박맛이", "pilihan": ["rasanya", "semangka"], "skor": [0.333, 0.083]}
+{"kata": "수박을", "pilihan": ["beli", "semangka", "sudah"], "skor": [0.992, 0.496, 0.09]}
+{"kata": "수입한다", "pilihan": ["mengimpor", "amerika"], "skor": [0.25, 0.25]}
+{"kata": "수집하는", "pilihan": ["koin", "hobi", "mengoleksi", "kuno"], "skor": [0.167, 0.167, 0.083, 0.083]}
+{"kata": "수학을", "pilihan": ["matematika"], "skor": [0.25]}
+{"kata": "숙여", "pilihan": ["awas", "kepala"], "skor": [1.0, 0.167]}
+{"kata": "숙제를하게", "pilihan": ["pr", "membuat", "keluar"], "skor": [0.143, 0.071, 0.071]}
+{"kata": "순진했다", "pilihan": ["naif"], "skor": [0.5]}
+{"kata": "숨어", "pilihan": ["si", "semak", "bersembunyi", "balik"], "skor": [0.2, 0.2, 0.2, 0.1]}
+{"kata": "쉬어", "pilihan": ["istirahatlah"], "skor": [1.0]}
+{"kata": "쉬워요", "pilihan": ["gampang"], "skor": [0.25]}
+{"kata": "쉽게", "pilihan": ["timbal", "tertekuk", "gampang"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "쉽지", "pilihan": ["mudah", "itu"], "skor": [1.0, 0.051]}
+{"kata": "슈퍼맨은", "pilihan": ["superman", "menekuk", "besi"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "스위스의", "pilihan": ["swiss", "bern", "negara"], "skor": [0.333, 0.333, 0.067]}
+{"kata": "스포츠는", "pilihan": ["olahraga"], "skor": [0.333]}
+{"kata": "슬퍼", "pilihan": ["sedih"], "skor": [0.5]}
+{"kata": "슬펐어", "pilihan": ["merasa", "alasan", "tanpa", "sedih"], "skor": [0.25, 0.25, 0.125, 0.125]}
+{"kata": "시간", "pilihan": ["menjelaskan", "berhasil", "kepadamu"], "skor": [0.143, 0.143, 0.071]}
+{"kata": "시간이", "pilihan": ["waktu"], "skor": [0.083]}
+{"kata": "시골에는", "pilihan": ["pedesaan", "hiburan"], "skor": [0.333, 0.333]}
+{"kata": "시끄러워", "pilihan": ["diamlah"], "skor": [0.333]}
+{"kata": "시도할거야", "pilihan": ["mencoba"], "skor": [0.25]}
+{"kata": "시도했다", "pilihan": ["mencoba", "bunuh", "diri"], "skor": [0.167, 0.083, 0.083]}
+{"kata": "시에", "pilihan": ["berangkat"], "skor": [0.167]}
+{"kata": "시작해", "pilihan": ["mulai"], "skor": [0.071]}
+{"kata": "시작했다", "pilihan": ["berteriak", "mulai", "menyanyikan"], "skor": [0.333, 0.282, 0.167]}
+{"kata": "식사하셨습니까", "pilihan": ["makan"], "skor": [0.056]}
+{"kata": "식사하셨어요", "pilihan": ["makan"], "skor": [0.056]}
+{"kata": "신께", "pilihan": ["bersyukur", "kepada"], "skor": [0.333, 0.167]}
+{"kata": "신께서", "pilihan": ["memberkatimu", "semoga"], "skor": [0.333, 0.111]}
+{"kata": "신만이", "pilihan": ["hanya"], "skor": [0.167]}
+{"kata": "신문을", "pilihan": ["koran"], "skor": [0.333]}
+{"kata": "신발을", "pilihan": ["sepatu", "merah"], "skor": [0.333, 0.167]}
+{"kata": "신생", "pilihan": ["ilmu", "astronomi"], "skor": [0.2, 0.2]}
+{"kata": "신을", "pilihan": ["percaya", "tuhan", "pada"], "skor": [0.111, 0.091, 0.077]}
+{"kata": "실례합니다", "pilihan": ["permisi", "pintu", "keluarnya", "sebentar"], "skor": [1.0, 0.333, 0.333, 0.063]}
+{"kata": "실망시켜요", "pilihan": ["pendidikan"], "skor": [0.2]}
+{"kata": "실수로", "pilihan": ["takutnya", "nanti", "mulutmu", "menusuk"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "실패했어", "pilihan": ["gagal"], "skor": [0.5]}
+{"kata": "실행할", "pilihan": ["program", "mode", "dos", "dijalankan"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "싫다", "pilihan": ["bisu", "benci", "film"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "싫어", "pilihan": ["telur"], "skor": [0.167]}
+{"kata": "심심해", "pilihan": ["bosan"], "skor": [0.2]}
+{"kata": "심심해요", "pilihan": ["bosan"], "skor": [0.2]}
+{"kata": "심호흡을", "pilihan": ["napas", "kantor", "bosnya", "masuk"], "skor": [0.143, 0.143, 0.143, 0.071]}
+{"kata": "십니다", "pilihan": ["pr", "membuat", "keluar"], "skor": [0.143, 0.071, 0.071]}
+{"kata": "싶다", "pilihan": ["sejarah", "matematika", "jaani", "getter"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "싶습니다", "pilihan": ["memeriksa", "mau"], "skor": [0.5, 0.056]}
+{"kata": "싶어", "pilihan": ["kangen", "mau", "penjara", "dijebloskan"], "skor": [0.5, 0.271, 0.2, 0.2]}
+{"kata": "싶어요", "pilihan": ["kimbap", "ingin", "korea", "tersenyum"], "skor": [0.25, 0.178, 0.136, 0.083]}
+{"kata": "싶어해요", "pilihan": ["pulang", "jenny"], "skor": [0.25, 0.25]}
+{"kata": "싶지", "pilihan": ["kondisi"], "skor": [0.167]}
+{"kata": "싸워", "pilihan": ["berkelahi", "berhenti"], "skor": [0.5, 0.083]}
+{"kata": "싸웠어", "pilihan": ["bertengkar"], "skor": [0.5]}
+{"kata": "쌓여", "pilihan": ["tertutup", "mejanya", "debu", "oleh"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "쓰고", "pilihan": ["surat", "menulis"], "skor": [0.25, 0.249]}
+{"kata": "쓰기", "pilihan": ["tempat", "taman", "cocok"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "씨발", "pilihan": ["sialan"], "skor": [0.5]}
+{"kata": "씨발놈아", "pilihan": ["keparat", "kau"], "skor": [0.667, 0.069]}
+{"kata": "씹기가", "pilihan": ["mengunyah", "kesulitan"], "skor": [0.25, 0.25]}
+{"kata": "씹는", "pilihan": ["mengunyah", "kesulitan"], "skor": [0.1, 0.1]}
+{"kata": "아깝다", "pilihan": ["sayang", "sekali"], "skor": [0.25, 0.1]}
+{"kata": "아냐", "pilihan": ["bukan"], "skor": [0.067]}
+{"kata": "아뇨", "pilihan": ["bukan"], "skor": [0.067]}
+{"kata": "아니", "pilihan": ["oh", "menunggang", "dapatkah", "kuda"], "skor": [0.5, 0.2, 0.2, 0.1]}
+{"kata": "아니다", "pilihan": ["kertas", "cek", "milikmu", "milikku"], "skor": [0.2, 0.2, 0.143, 0.143]}
+{"kata": "아니야", "pilihan": ["bukanlah", "bukan", "kanada", "ilmu"], "skor": [0.281, 0.267, 0.25, 0.2]}
+{"kata": "아니에요", "pilihan": ["beneran", "bukan"], "skor": [0.125, 0.067]}
+{"kata": "아니오", "pilihan": ["atau", "bukan"], "skor": [0.167, 0.067]}
+{"kata": "아니요", "pilihan": ["bukan"], "skor": [0.133]}
+{"kata": "아닙니다", "pilihan": ["siswa", "bukan", "dokter"], "skor": [0.333, 0.2, 0.167]}
+{"kata": "아랍어", "pilihan": ["tata", "sulit", "dipahami", "arab"], "skor": [0.333, 0.333, 0.333, 0.333]}
+{"kata": "아래를", "pilihan": ["bawah"], "skor": [0.125]}
+{"kata": "아름다우시네요", "pilihan": ["cantik"], "skor": [0.333]}
+{"kata": "아름다운", "pilihan": ["italy", "indah", "paling", "negara"], "skor": [0.25, 0.083, 0.062, 0.05]}
+{"kata": "아름답다", "pilihan": ["cantik"], "skor": [0.167]}
+{"kata": "아무", "pilihan": ["pertanyaan"], "skor": [0.25]}
+{"kata": "아무거나", "pilihan": ["apapun"], "skor": [0.111]}
+{"kata": "아무도", "pilihan": ["pun", "membantu", "padanya", "tapi"], "skor": [0.125, 0.125, 0.083, 0.083]}
+{"kata": "아무말도", "pilihan": ["mengatakan"], "skor": [0.1]}
+{"kata": "아무일도", "pilihan": ["terjadi"], "skor": [0.1]}
+{"kata": "아버지는", "pilihan": ["ayah", "lalu", "meninggal"], "skor": [0.125, 0.125, 0.083]}
+{"kata": "아뿔싸", "pilihan": ["astaga"], "skor": [1.0]}
+{"kata": "아세요", "pilihan": ["tau", "komik"], "skor": [0.333, 0.333]}
+{"kata": "아실", "pilihan": ["hanya"], "skor": [0.167]}
+{"kata": "아십니까", "pilihan": ["mengenal"], "skor": [0.333]}
+{"kata": "아이들은", "pilihan": ["dibolehkan", "masuk"], "skor": [0.25, 0.125]}
+{"kata": "아이스크림을", "pilihan": ["vanila", "krim", "es"], "skor": [0.2, 0.2, 0.1]}
+{"kata": "아주", "pilihan": ["italy", "band", "indah", "paling"], "skor": [0.25, 0.25, 0.083, 0.062]}
+{"kata": "아직", "pilihan": ["belum", "masih", "telurnya", "siap"], "skor": [0.658, 0.495, 0.333, 0.1]}
+{"kata": "아침", "pilihan": ["berita", "pagi", "tv", "tadi"], "skor": [0.2, 0.171, 0.1, 0.1]}
+{"kata": "아침식사로", "pilihan": ["dadar", "membuat", "kue"], "skor": [0.25, 0.125, 0.125]}
+{"kata": "아파", "pilihan": ["sakit", "kepalaku"], "skor": [0.186, 0.111]}
+{"kata": "아프다", "pilihan": ["gigiku", "sakit"], "skor": [0.333, 0.087]}
+{"kata": "아프리카에서", "pilihan": ["afrika"], "skor": [0.333]}
+{"kata": "아홉", "pilihan": ["sembilan", "nyawa", "delapan", "tujuh"], "skor": [0.586, 0.497, 0.1, 0.05]}
+{"kata": "악몽이었어", "pilihan": ["buruk", "mimpi", "hanya"], "skor": [0.5, 0.25, 0.25]}
+{"kata": "안녕", "pilihan": ["halo", "hai", "sore", "dunia"], "skor": [0.8, 0.5, 0.333, 0.083]}
+{"kata": "안녕하세요", "pilihan": ["sore", "pagi", "selamat"], "skor": [0.333, 0.271, 0.095]}
+{"kata": "안녕하세요세계", "pilihan": ["halo", "dunia"], "skor": [0.2, 0.167]}
+{"kata": "안녕하십니까", "pilihan": ["sore"], "skor": [0.333]}
+{"kata": "안녕히", "pilihan": ["jumpa", "sampai", "malam", "selamat"], "skor": [0.75, 0.6, 0.249, 0.064]}
+{"kata": "안됐어", "pilihan": ["siap"], "skor": [0.1]}
+{"kata": "안되는지", "pilihan": ["menjelaskan", "berhasil", "kepadamu"], "skor": [0.143, 0.143, 0.071]}
+{"kata": "안아주었다", "pilihan": ["memeluknya"], "skor": [0.333]}
+{"kata": "안에", "pilihan": ["kamar", "tersebut"], "skor": [0.083, 0.056]}
+{"kata": "안타깝다", "pilihan": ["sayang", "sekali"], "skor": [0.25, 0.1]}
+{"kata": "안했지", "pilihan": ["mengatakan"], "skor": [0.1]}
+{"kata": "앉아", "pilihan": ["silakan", "duduk", "duduklah"], "skor": [1.0, 0.8, 0.5]}
+{"kata": "앉으세요", "pilihan": ["duduklah", "tolong"], "skor": [0.5, 0.05]}
+{"kata": "앉혔다", "pilihan": ["memaksanya", "duduk"], "skor": [0.25, 0.05]}
+{"kata": "않겠다", "pilihan": ["kembali"], "skor": [0.083]}
+{"kata": "않네", "pilihan": ["lumayan"], "skor": [0.25]}
+{"kata": "않는다", "pilihan": ["mengelilingimu", "jarang", "gereja", "berputar"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "않다", "pilihan": ["kondisi"], "skor": [0.167]}
+{"kata": "않도록", "pilihan": ["suratnya", "membalas", "lupa"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "않아", "pilihan": ["takut", "ponsel", "piza", "cokelat"], "skor": [0.285, 0.25, 0.25, 0.25]}
+{"kata": "않았다", "pilihan": ["pun", "membantu", "seorang"], "skor": [0.125, 0.125, 0.05]}
+{"kata": "않았지만", "pilihan": ["padanya", "tapi"], "skor": [0.083, 0.083]}
+{"kata": "않으려고", "pilihan": ["tangis", "menahan", "berusaha"], "skor": [0.498, 0.498, 0.332]}
+{"kata": "않을거야", "pilihan": ["berakhir", "pernah"], "skor": [0.25, 0.05]}
+{"kata": "알겠습니다", "pilihan": ["baiklah"], "skor": [0.5]}
+{"kata": "알겠어", "pilihan": ["mengerti"], "skor": [0.056]}
+{"kata": "알고", "pilihan": ["terjadi"], "skor": [0.05]}
+{"kata": "알래스카에", "pilihan": ["alaska", "tinggal"], "skor": [0.5, 0.062]}
+{"kata": "알아", "pilihan": ["kenal", "tahu"], "skor": [0.333, 0.071]}
+{"kata": "알아요", "pilihan": ["baiklah"], "skor": [0.5]}
+{"kata": "알았어", "pilihan": ["rupanya", "begitu"], "skor": [1.0, 0.5]}
+{"kata": "알았어요", "pilihan": ["mengerti"], "skor": [0.056]}
+{"kata": "알을", "pilihan": ["campur", "telur"], "skor": [0.2, 0.1]}
+{"kata": "암사자에는", "pilihan": ["surai", "betina", "singa", "mempunyai"], "skor": [0.333, 0.333, 0.111, 0.111]}
+{"kata": "앞에", "pilihan": ["berdiri", "depan", "mary"], "skor": [0.125, 0.125, 0.062]}
+{"kata": "앞에서", "pilihan": ["merayu", "lisa", "jim", "konser"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "애석하게도", "pilihan": ["memberi", "sayangnya"], "skor": [0.167, 0.083]}
+{"kata": "애석한", "pilihan": ["sayang", "sekali"], "skor": [0.125, 0.05]}
+{"kata": "야니랑", "pilihan": ["jaani", "getter", "bersama"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "약간", "pilihan": ["sedikit", "ringan", "mengalami", "luka"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "약국", "pilihan": ["apotek", "dekat"], "skor": [0.25, 0.125]}
+{"kata": "약속할게", "pilihan": ["janji"], "skor": [1.0]}
+{"kata": "양이야", "pilihan": ["kambing", "domba", "atau"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "어디", "pilihan": ["sakitnya", "mana", "berasal", "anda"], "skor": [0.285, 0.26, 0.125, 0.055]}
+{"kata": "어디가", "pilihan": ["sakitnya", "mana", "di"], "skor": [0.714, 0.217, 0.079]}
+{"kata": "어디에", "pilihan": ["mana", "mau"], "skor": [0.172, 0.056]}
+{"kata": "어디에서", "pilihan": ["berasal", "dari", "mana"], "skor": [0.37, 0.074, 0.064]}
+{"kata": "어디에요", "pilihan": ["dekat", "paling"], "skor": [0.125, 0.062]}
+{"kata": "어디인가요", "pilihan": ["pintu", "keluarnya"], "skor": [0.333, 0.333]}
+{"kata": "어디죠", "pilihan": ["toiletnya"], "skor": [0.5]}
+{"kata": "어떤", "pilihan": ["sejarahnya", "setiap", "saja", "negara"], "skor": [0.25, 0.083, 0.074, 0.05]}
+{"kata": "어떻게", "pilihan": ["bagaimana", "kabar", "anda", "nama"], "skor": [0.75, 0.666, 0.174, 0.067]}
+{"kata": "어려움이", "pilihan": ["mengunyah", "kesulitan"], "skor": [0.1, 0.1]}
+{"kata": "어려웠는지", "pilihan": ["beratnya", "bayangkan"], "skor": [0.125, 0.125]}
+{"kata": "어머", "pilihan": ["sayang", "sekali"], "skor": [0.125, 0.05]}
+{"kata": "어머니는", "pilihan": ["saudara", "laki"], "skor": [0.2, 0.05]}
+{"kata": "어머님께서", "pilihan": ["ibumu"], "skor": [0.111]}
+{"kata": "어서", "pilihan": ["ayolah", "datang", "selamat"], "skor": [1.0, 0.181, 0.064]}
+{"kata": "어서오세요", "pilihan": ["datang"], "skor": [0.091]}
+{"kata": "어제", "pilihan": ["kemaren", "rusak", "komputerku", "kemarin"], "skor": [0.333, 0.25, 0.125, 0.083]}
+{"kata": "어제는", "pilihan": ["minggu", "kemarin"], "skor": [0.167, 0.167]}
+{"kata": "어제였다", "pilihan": ["pemakamannya", "kemarin"], "skor": [0.5, 0.167]}
+{"kata": "언어는", "pilihan": ["apapun"], "skor": [0.111]}
+{"kata": "언어로", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "언어를", "pilihan": ["bahasa", "belajar", "menghancurkan", "budaya"], "skor": [0.448, 0.338, 0.333, 0.333]}
+{"kata": "언제", "pilihan": ["bangun"], "skor": [0.5]}
+{"kata": "언제든지", "pilihan": ["rumahku", "datanglah", "pun"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "언제예요", "pilihan": ["tahunmu", "kapan", "ulang"], "skor": [0.121, 0.091, 0.055]}
+{"kata": "얼마나", "pilihan": ["memakan", "menginap", "lama", "berapa"], "skor": [0.5, 0.333, 0.249, 0.133]}
+{"kata": "얼마에요", "pilihan": ["harganya", "berapa"], "skor": [0.333, 0.067]}
+{"kata": "얼마예요", "pilihan": ["harganya", "berapa"], "skor": [0.333, 0.092]}
+{"kata": "얼마입니까", "pilihan": ["harganya", "berapa"], "skor": [0.333, 0.092]}
+{"kata": "얼음처럼", "pilihan": ["sedingin", "es", "tanganmu"], "skor": [0.25, 0.125, 0.062]}
+{"kata": "엄마는", "pilihan": ["menyukai", "adikku"], "skor": [0.167, 0.167]}
+{"kata": "없다", "pilihan": ["pedesaan", "hiburan", "waktu", "pekerjaan"], "skor": [0.333, 0.333, 0.083, 0.062]}
+{"kata": "없습니다", "pilihan": ["kura", "gigi", "dibolehkan", "program"], "skor": [0.333, 0.333, 0.25, 0.143]}
+{"kata": "없어", "pilihan": ["surai", "betina", "atmosfer", "membuatku"], "skor": [0.333, 0.333, 0.333, 0.25]}
+{"kata": "없어지면", "pilihan": ["merindukanmu", "ketika"], "skor": [0.25, 0.25]}
+{"kata": "없었다", "pilihan": ["kamar", "tersebut"], "skor": [0.083, 0.056]}
+{"kata": "없었어", "pilihan": ["memberi", "terjadi", "sayangnya", "ada"], "skor": [0.167, 0.1, 0.083, 0.076]}
+{"kata": "없이", "pilihan": ["merasa", "alasan", "tanpa", "sedih"], "skor": [0.25, 0.25, 0.125, 0.125]}
+{"kata": "없인", "pilihan": ["hidup", "tanpamu", "udara", "tanpa"], "skor": [0.394, 0.25, 0.167, 0.083]}
+{"kata": "없지만", "pilihan": ["kagoshima", "berniat", "mengunjungi"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "에취", "pilihan": ["hatcih"], "skor": [1.0]}
+{"kata": "엔만", "pilihan": ["meminjamkanku", "yen", "bisakah"], "skor": [0.333, 0.167, 0.083]}
+{"kata": "여기", "pilihan": ["sini", "disini", "banget", "sendirian"], "skor": [0.34, 0.333, 0.333, 0.167]}
+{"kata": "여기로", "pilihan": ["kemari"], "skor": [0.5]}
+{"kata": "여기서", "pilihan": ["sini", "menunggu", "mulai", "bekerja"], "skor": [0.333, 0.167, 0.071, 0.063]}
+{"kata": "여기요", "pilihan": ["hei"], "skor": [0.2]}
+{"kata": "여덟", "pilihan": ["delapan", "tujuh"], "skor": [0.1, 0.05]}
+{"kata": "여러", "pilihan": ["pengungsi", "organisasi", "mendapat", "keagamaan"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "여러분", "pilihan": ["semuanya"], "skor": [0.497]}
+{"kata": "여름", "pilihan": ["kagoshima", "berniat", "mengunjungi"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "여섯", "pilihan": ["enam", "delapan", "seekor", "tujuh"], "skor": [0.486, 0.1, 0.071, 0.05]}
+{"kata": "여성의", "pilihan": ["sedunia", "perempuan"], "skor": [0.25, 0.25]}
+{"kata": "여성화하고", "pilihan": ["merayu", "lisa", "jim", "konser"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "여우", "pilihan": ["rubah", "pemburu", "mengikuti", "bau"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "역사가", "pilihan": ["sejarahnya", "setiap", "negara"], "skor": [0.25, 0.083, 0.05]}
+{"kata": "역이", "pilihan": ["stasiunnya", "jauh", "lumayan"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "연결이", "pilihan": ["terputus", "koneksi", "internetku"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "연주하고", "pilihan": ["gitar", "bermain"], "skor": [0.25, 0.062]}
+{"kata": "연주해요", "pilihan": ["band", "bermain"], "skor": [0.25, 0.062]}
+{"kata": "연필", "pilihan": ["pensil"], "skor": [0.125]}
+{"kata": "연필을", "pilihan": ["takutnya", "nanti", "mulutmu", "menusuk"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "열려고", "pilihan": ["membuka", "berusaha"], "skor": [0.25, 0.083]}
+{"kata": "열어주세요", "pilihan": ["jendelanya", "buka"], "skor": [0.5, 0.25]}
+{"kata": "열었다", "pilihan": ["rapat", "jumat", "lalu"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "열여섯", "pilihan": ["umur", "belas", "enam"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "열차를", "pilihan": ["api", "kereta"], "skor": [0.111, 0.083]}
+{"kata": "염소야", "pilihan": ["kambing", "domba", "atau"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "영어를", "pilihan": ["inggris", "bahasa"], "skor": [0.66, 0.083]}
+{"kata": "영향을", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "영화관에", "pilihan": ["bioskop", "ayo", "kita", "pergi"], "skor": [0.369, 0.227, 0.156, 0.078]}
+{"kata": "영화를", "pilihan": ["thomas", "menonton", "film"], "skor": [0.25, 0.125, 0.062]}
+{"kata": "예뻐요", "pilihan": ["cantik"], "skor": [0.333]}
+{"kata": "예의가", "pilihan": ["ramah"], "skor": [0.333]}
+{"kata": "예정이다", "pilihan": ["selanjutnya", "berlangsung", "bulan", "konser"], "skor": [0.2, 0.2, 0.1, 0.1]}
+{"kata": "오겠습니다", "pilihan": ["senang", "hati"], "skor": [0.167, 0.125]}
+{"kata": "오는", "pilihan": ["kali", "lima"], "skor": [0.25, 0.107]}
+{"kata": "오늘", "pilihan": ["berita", "tv", "tadi", "melihat"], "skor": [0.2, 0.1, 0.1, 0.05]}
+{"kata": "오늘은", "pilihan": ["minggu", "hari", "juni", "ini"], "skor": [0.664, 0.461, 0.2, 0.066]}
+{"kata": "오락이", "pilihan": ["pedesaan", "hiburan"], "skor": [0.333, 0.333]}
+{"kata": "오래", "pilihan": ["membuatmu", "begitu", "menunggu"], "skor": [0.2, 0.1, 0.067]}
+{"kata": "오래간만입니다", "pilihan": ["berjumpa", "lama", "tak"], "skor": [0.5, 0.125, 0.091]}
+{"kata": "오래된", "pilihan": ["yunani", "koin", "hobi", "mengoleksi"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "오랜만이에요", "pilihan": ["berjumpa", "lama", "tak"], "skor": [0.5, 0.125, 0.091]}
+{"kata": "오른쪽으로", "pilihan": ["kanan", "belok"], "skor": [0.664, 0.296]}
+{"kata": "오셨어요", "pilihan": ["berasal", "dari", "mana"], "skor": [0.37, 0.074, 0.064]}
+{"kata": "오신", "pilihan": ["tatoeba"], "skor": [0.083]}
+{"kata": "오케이", "pilihan": ["baik"], "skor": [0.091]}
+{"kata": "오키", "pilihan": ["baik"], "skor": [0.091]}
+{"kata": "올랐다", "pilihan": ["naik", "harga", "bensin"], "skor": [0.5, 0.5, 0.5]}
+{"kata": "옳습니다", "pilihan": ["memang"], "skor": [0.083]}
+{"kata": "와인이야", "pilihan": ["anggurmu"], "skor": [0.333]}
+{"kata": "완벽하지", "pilihan": ["sempurna"], "skor": [0.083]}
+{"kata": "완벽한", "pilihan": ["sempurna"], "skor": [0.111]}
+{"kata": "완벽해", "pilihan": ["sempurna"], "skor": [0.333]}
+{"kata": "완전한", "pilihan": ["lengkap", "kalimat"], "skor": [0.25, 0.125]}
+{"kata": "왕은", "pilihan": ["sang", "istana", "raja"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "왕이다", "pilihan": ["rimba", "raja", "singa"], "skor": [0.333, 0.167, 0.111]}
+{"kata": "왜요", "pilihan": ["mengapa"], "skor": [0.1]}
+{"kata": "외국에", "pilihan": ["negeri", "luar"], "skor": [0.25, 0.083]}
+{"kata": "외로워있을거야", "pilihan": ["merindukanmu", "ketika"], "skor": [0.25, 0.25]}
+{"kata": "외출하기", "pilihan": ["pr", "membuat", "keluar"], "skor": [0.143, 0.071, 0.071]}
+{"kata": "왼쪽으로", "pilihan": ["kiri"], "skor": [0.25]}
+{"kata": "요금은", "pilihan": ["ongkos", "busnya", "berapa"], "skor": [0.5, 0.5, 0.074]}
+{"kata": "요즘", "pilihan": ["stroberi", "musim"], "skor": [0.333, 0.083]}
+{"kata": "요코하마에", "pilihan": ["yokohama"], "skor": [0.25]}
+{"kata": "용서해", "pilihan": ["maafkan"], "skor": [1.0]}
+{"kata": "우리", "pilihan": ["ibuku", "suamiku", "rumahku", "datanglah"], "skor": [0.983, 0.333, 0.25, 0.25]}
+{"kata": "우리가", "pilihan": ["kalah", "kita", "rapat", "jumat"], "skor": [0.25, 0.124, 0.111, 0.111]}
+{"kata": "우리는", "pilihan": ["kami", "telepon", "melalui", "tepung"], "skor": [0.394, 0.333, 0.333, 0.26]}
+{"kata": "우리를", "pilihan": ["setengah", "melatih", "telah"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "우리의", "pilihan": ["tanggungjawab", "membantu"], "skor": [0.25, 0.125]}
+{"kata": "우리한테", "pilihan": ["penting", "informasi", "mengajari", "bagi"], "skor": [0.328, 0.328, 0.25, 0.246]}
+{"kata": "우린", "pilihan": ["pertama", "pandangan"], "skor": [0.25, 0.25]}
+{"kata": "우산은", "pilihan": ["payung"], "skor": [0.25]}
+{"kata": "우와", "pilihan": ["wow"], "skor": [0.25]}
+{"kata": "우표를", "pilihan": ["prangko", "mengoleksi", "jack"], "skor": [0.333, 0.167, 0.167]}
+{"kata": "우회전해", "pilihan": ["kanan", "belok"], "skor": [0.333, 0.2]}
+{"kata": "운전하고", "pilihan": ["mengemudi"], "skor": [0.167]}
+{"kata": "운전하는", "pilihan": ["mengemudi"], "skor": [0.1]}
+{"kata": "울지", "pilihan": ["tangis", "menahan", "berusaha", "menangis"], "skor": [0.498, 0.498, 0.332, 0.071]}
+{"kata": "웃는", "pilihan": ["tersenyum", "melihatmu"], "skor": [0.083, 0.083]}
+{"kata": "웃어", "pilihan": ["senyum"], "skor": [1.0]}
+{"kata": "웃었다", "pilihan": ["tertawa"], "skor": [0.167]}
+{"kata": "웃었어", "pilihan": ["tertawa", "semuanya"], "skor": [0.664, 0.125]}
+{"kata": "원숭이는", "pilihan": ["monyet", "pohon", "memanjat", "pisang"], "skor": [0.997, 0.957, 0.957, 0.333]}
+{"kata": "원하는", "pilihan": ["apapun"], "skor": [0.111]}
+{"kata": "원합니다", "pilihan": ["lengkap", "kalimat"], "skor": [0.25, 0.125]}
+{"kata": "원해", "pilihan": ["inginkan"], "skor": [0.125]}
+{"kata": "원해요", "pilihan": ["inginkan"], "skor": [0.125]}
+{"kata": "원했어", "pilihan": ["sepatu", "merah"], "skor": [0.333, 0.167]}
+{"kata": "위를", "pilihan": ["atas", "lihat"], "skor": [0.664, 0.296]}
+{"kata": "위험해", "pilihan": ["sedikit", "berbahaya"], "skor": [0.25, 0.25]}
+{"kata": "유감스럽게도", "pilihan": ["sayangnya"], "skor": [0.25]}
+{"kata": "유럽에", "pilihan": ["eropa"], "skor": [0.125]}
+{"kata": "유일한", "pilihan": ["satunya", "melakukan", "akulah"], "skor": [0.143, 0.143, 0.143]}
+{"kata": "음식을", "pilihan": ["makanan"], "skor": [0.083]}
+{"kata": "음식이", "pilihan": ["makanan"], "skor": [0.222]}
+{"kata": "의무는", "pilihan": ["tanggungjawab", "membantu"], "skor": [0.25, 0.125]}
+{"kata": "의무를", "pilihan": ["tugasmu", "melaksanakan"], "skor": [0.2, 0.2]}
+{"kata": "의사가", "pilihan": ["dokter"], "skor": [0.167]}
+{"kata": "의사예요", "pilihan": ["dokter", "seorang"], "skor": [0.25, 0.1]}
+{"kata": "이거", "pilihan": ["muak", "hal"], "skor": [0.25, 0.062]}
+{"kata": "이건", "pilihan": ["kambing", "domba", "gampang", "berakhir"], "skor": [0.333, 0.333, 0.25, 0.25]}
+{"kata": "이걸", "pilihan": ["selesaikan"], "skor": [0.5]}
+{"kata": "이것", "pilihan": ["lihat"], "skor": [0.067]}
+{"kata": "이것은", "pilihan": ["kipas", "kamusku", "anggurmu", "ini"], "skor": [0.333, 0.333, 0.333, 0.079]}
+{"kata": "이것을", "pilihan": ["terjemahkan", "membacanya"], "skor": [0.333, 0.2]}
+{"kata": "이게", "pilihan": ["artinya", "beratnya", "bayangkan", "cinta"], "skor": [0.333, 0.125, 0.125, 0.062]}
+{"kata": "이겼어", "pilihan": ["menang"], "skor": [0.996]}
+{"kata": "이러한", "pilihan": ["kondisi"], "skor": [0.167]}
+{"kata": "이런", "pilihan": ["oh"], "skor": [0.5]}
+{"kata": "이렇게", "pilihan": ["menarik", "tatoeba"], "skor": [0.083, 0.056]}
+{"kata": "이렇게나", "pilihan": ["mengerikan", "menariknya", "menarik", "sekali"], "skor": [0.5, 0.5, 0.125, 0.05]}
+{"kata": "이름", "pilihan": ["ingat", "nama"], "skor": [0.496, 0.122]}
+{"kata": "이름은", "pilihan": ["kucingmu", "nama", "jack"], "skor": [0.25, 0.174, 0.167]}
+{"kata": "이름이", "pilihan": ["nama", "siapa"], "skor": [0.318, 0.065]}
+{"kata": "이미", "pilihan": ["pindah", "sendirian"], "skor": [0.143, 0.071]}
+{"kata": "이발소에", "pilihan": ["tukang", "rambut", "pergilah", "potong"], "skor": [0.5, 0.5, 0.5, 0.25]}
+{"kata": "이봐", "pilihan": ["eh", "hei"], "skor": [0.333, 0.2]}
+{"kata": "이봐요", "pilihan": ["hei"], "skor": [0.2]}
+{"kata": "이빨", "pilihan": ["gigiku"], "skor": [0.333]}
+{"kata": "이빨이", "pilihan": ["kura", "gigi"], "skor": [0.333, 0.333]}
+{"kata": "이사했습니다", "pilihan": ["pindah", "sendirian"], "skor": [0.143, 0.071]}
+{"kata": "이십오야", "pilihan": ["kali", "lima"], "skor": [0.25, 0.107]}
+{"kata": "이유", "pilihan": ["merasa", "alasan", "tanpa", "sedih"], "skor": [0.25, 0.25, 0.125, 0.125]}
+{"kata": "이유가", "pilihan": ["bekerja"], "skor": [0.063]}
+{"kata": "이제", "pilihan": ["pindah", "sendirian"], "skor": [0.143, 0.071]}
+{"kata": "이탈리아는", "pilihan": ["italy", "indah", "paling", "negara"], "skor": [0.25, 0.083, 0.062, 0.05]}
+{"kata": "이해가", "pilihan": ["mengerti"], "skor": [0.212]}
+{"kata": "이해하기", "pilihan": ["tata", "sulit", "dipahami", "arab"], "skor": [0.333, 0.333, 0.333, 0.333]}
+{"kata": "이해한다", "pilihan": ["mengerti"], "skor": [0.056]}
+{"kata": "이해합니다", "pilihan": ["mengerti"], "skor": [0.056]}
+{"kata": "이해해", "pilihan": ["mengerti"], "skor": [0.056]}
+{"kata": "이해해요", "pilihan": ["mengerti"], "skor": [0.056]}
+{"kata": "이해했습니다", "pilihan": ["paham", "pikir"], "skor": [0.5, 0.25]}
+{"kata": "익숙해질거야", "pilihan": ["terbiasa", "kebisingannya"], "skor": [0.25, 0.25]}
+{"kata": "인간은", "pilihan": ["semangat", "persaudaraan", "nurani", "merdeka"], "skor": [0.966, 0.966, 0.966, 0.966]}
+{"kata": "인간이", "pilihan": ["manusia"], "skor": [0.111]}
+{"kata": "인생", "pilihan": ["filosofi", "berbeda"], "skor": [0.143, 0.143]}
+{"kata": "인생은", "pilihan": ["permainan", "catur", "bagaikan"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "인정하겠습니다", "pilihan": ["akui"], "skor": [0.25]}
+{"kata": "인터넷", "pilihan": ["terputus", "koneksi", "internetku"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "일곱", "pilihan": ["delapan", "tujuh"], "skor": [0.1, 0.05]}
+{"kata": "일본어를", "pilihan": ["jepang", "belajar"], "skor": [0.166, 0.059]}
+{"kata": "일본의", "pilihan": ["tokyo", "jepang", "kota", "ibu"], "skor": [0.5, 0.333, 0.3, 0.3]}
+{"kata": "일석이조", "pilihan": ["sambil", "menyelam", "minum", "air"], "skor": [0.5, 0.5, 0.25, 0.125]}
+{"kata": "일어나", "pilihan": ["bangunlah"], "skor": [1.0]}
+{"kata": "일어났어", "pilihan": ["bangun", "terjadi", "suratmu", "menerima"], "skor": [0.5, 0.285, 0.167, 0.167]}
+{"kata": "일어서", "pilihan": ["berdiri"], "skor": [0.5]}
+{"kata": "일요일이었다", "pilihan": ["minggu", "kemarin"], "skor": [0.167, 0.167]}
+{"kata": "일은", "pilihan": ["tenaga", "memerlukan"], "skor": [0.2, 0.2]}
+{"kata": "일이다", "pilihan": ["sayang", "sekali"], "skor": [0.125, 0.05]}
+{"kata": "일인지", "pilihan": ["terjadi"], "skor": [0.05]}
+{"kata": "일자리가", "pilihan": ["pekerjaan", "negara"], "skor": [0.062, 0.05]}
+{"kata": "일하고", "pilihan": ["kondisi"], "skor": [0.167]}
+{"kata": "일하시는", "pilihan": ["bekerja"], "skor": [0.063]}
+{"kata": "일해요", "pilihan": ["bekerja", "bandara"], "skor": [0.495, 0.167]}
+{"kata": "읽고", "pilihan": ["membaca", "koran", "sedang"], "skor": [0.745, 0.333, 0.078]}
+{"kata": "읽어", "pilihan": ["baca", "membaca"], "skor": [0.496, 0.1]}
+{"kata": "읽어야", "pilihan": ["membacanya"], "skor": [0.2]}
+{"kata": "입니다", "pilihan": ["passwordnya"], "skor": [0.333]}
+{"kata": "입술이", "pilihan": ["bibirmu", "biru"], "skor": [0.992, 0.661]}
+{"kata": "입에", "pilihan": ["takutnya", "nanti", "mulutmu", "menusuk"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "입천장을", "pilihan": ["takutnya", "nanti", "mulutmu", "menusuk"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "있길", "pilihan": ["melakukannya", "harap"], "skor": [0.2, 0.1]}
+{"kata": "있나요", "pilihan": ["kamus", "memiliki"], "skor": [0.49, 0.203]}
+{"kata": "있네", "pilihan": ["terbang"], "skor": [0.333]}
+{"kata": "있는", "pilihan": ["satunya", "melakukan", "akulah"], "skor": [0.143, 0.143, 0.143]}
+{"kata": "있니", "pilihan": ["mendonorkan", "darah"], "skor": [0.25, 0.062]}
+{"kata": "있다", "pilihan": ["sendiri", "pulau", "laut", "yokohama"], "skor": [0.659, 0.499, 0.499, 0.25]}
+{"kata": "있습니까", "pilihan": ["gitar", "bermain"], "skor": [0.25, 0.062]}
+{"kata": "있습니다", "pilihan": ["barat", "perancis", "merayu", "lisa"], "skor": [0.333, 0.167, 0.167, 0.167]}
+{"kata": "있어", "pilihan": ["pernahkah", "setiap", "tahan", "menantikannya"], "skor": [0.991, 0.658, 0.496, 0.333]}
+{"kata": "있어봐", "pilihan": ["mengemudi"], "skor": [0.167]}
+{"kata": "있어요", "pilihan": ["thomas", "menggunakan", "kredit", "kartu"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "있었다", "pilihan": ["pemandangan", "gunung", "kamar", "dengan"], "skor": [0.143, 0.095, 0.071, 0.053]}
+{"kata": "있었어", "pilihan": ["si", "semak", "bersembunyi", "gunung"], "skor": [0.2, 0.2, 0.2, 0.111]}
+{"kata": "있었으면", "pilihan": ["diminum", "menginginkan", "sesuatu"], "skor": [0.25, 0.125, 0.05]}
+{"kata": "있으세요", "pilihan": ["lain"], "skor": [0.167]}
+{"kata": "있으신가요", "pilihan": ["menemukanmu", "facebook", "bisakah"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "있을", "pilihan": ["jika"], "skor": [0.2]}
+{"kata": "있지", "pilihan": ["eh"], "skor": [0.333]}
+{"kata": "잊어", "pilihan": ["dirinya", "lupakan"], "skor": [0.2, 0.1]}
+{"kata": "잊어버려", "pilihan": ["lupakan", "saja"], "skor": [0.5, 0.111]}
+{"kata": "잊어버렸어", "pilihan": ["lupa"], "skor": [0.333]}
+{"kata": "잊었어", "pilihan": ["lupa"], "skor": [0.167]}
+{"kata": "잊지", "pilihan": ["suratnya", "membalas", "lupa"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "자가용이", "pilihan": ["mobil"], "skor": [0.125]}
+{"kata": "자고", "pilihan": ["tidur"], "skor": [0.125]}
+{"kata": "자기소개를", "pilihan": ["memperkenalkan", "izinkan", "diri"], "skor": [0.5, 0.5, 0.125]}
+{"kata": "자동차는", "pilihan": ["mobil"], "skor": [0.125]}
+{"kata": "자살을", "pilihan": ["mencoba", "bunuh", "diri"], "skor": [0.167, 0.083, 0.083]}
+{"kata": "자살했다", "pilihan": ["diri", "bunuh"], "skor": [0.498, 0.498]}
+{"kata": "자식이", "pilihan": ["anak", "mempunyai"], "skor": [0.221, 0.067]}
+{"kata": "자신은", "pilihan": ["pindah", "sendirian"], "skor": [0.143, 0.071]}
+{"kata": "자야", "pilihan": ["tidur"], "skor": [0.125]}
+{"kata": "자야겠어요", "pilihan": ["tidur"], "skor": [0.083]}
+{"kata": "자전거는", "pilihan": ["sepeda"], "skor": [0.25]}
+{"kata": "작가는", "pilihan": ["pengarang"], "skor": [0.332]}
+{"kata": "작다", "pilihan": ["kecil"], "skor": [0.1]}
+{"kata": "작별인사해", "pilihan": ["ucapkan", "tinggal"], "skor": [1.0, 0.125]}
+{"kata": "잘못됐다", "pilihan": ["disini"], "skor": [0.333]}
+{"kata": "잘못했읍니다", "pilihan": ["salah"], "skor": [0.071]}
+{"kata": "잘자", "pilihan": ["malam"], "skor": [0.125]}
+{"kata": "잘했어", "pilihan": ["kerja", "bagus"], "skor": [0.5, 0.25]}
+{"kata": "잠깐", "pilihan": ["tunggu", "sebentar"], "skor": [0.111, 0.063]}
+{"kata": "잠깐만", "pilihan": ["mohon", "sebentar", "tunggu", "tahan"], "skor": [0.332, 0.316, 0.267, 0.25]}
+{"kata": "잠깐만요", "pilihan": ["sebentar", "tunggu", "mohon"], "skor": [0.25, 0.222, 0.167]}
+{"kata": "잠만", "pilihan": ["sepanjang", "waktu", "tidur"], "skor": [0.25, 0.062, 0.062]}
+{"kata": "잠시만", "pilihan": ["mohon"], "skor": [0.166]}
+{"kata": "잡고", "pilihan": ["memegang"], "skor": [0.1]}
+{"kata": "잡아", "pilihan": ["tangkap"], "skor": [0.5]}
+{"kata": "잡았다", "pilihan": ["tongkatnya", "meraih"], "skor": [0.2, 0.2]}
+{"kata": "장례식은", "pilihan": ["pemakamannya", "kemarin"], "skor": [0.5, 0.167]}
+{"kata": "장어로", "pilihan": ["penuh", "hovercraft", "belut"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "재미", "pilihan": ["membuatku", "bosan"], "skor": [0.25, 0.05]}
+{"kata": "재미없는", "pilihan": ["membosankan", "loncati", "bab"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "재봉틀을", "pilihan": ["mesin", "jahit", "baru"], "skor": [0.333, 0.333, 0.067]}
+{"kata": "잭은", "pilihan": ["prangko", "mengoleksi", "jack"], "skor": [0.333, 0.167, 0.167]}
+{"kata": "잭입니다", "pilihan": ["jack"], "skor": [0.167]}
+{"kata": "저기요", "pilihan": ["hei"], "skor": [0.2]}
+{"kata": "저는", "pilihan": ["siswa", "lasagna", "yunani", "tujuh"], "skor": [0.333, 0.333, 0.167, 0.1]}
+{"kata": "저도", "pilihan": ["juga"], "skor": [0.314]}
+{"kata": "저를", "pilihan": ["tinggalkan", "sendiri"], "skor": [0.333, 0.111]}
+{"kata": "저어", "pilihan": ["ngg"], "skor": [1.0]}
+{"kata": "저의", "pilihan": ["komputerku"], "skor": [0.167]}
+{"kata": "저혈압이다", "pilihan": ["tekanan", "rendah"], "skor": [0.5, 0.5]}
+{"kata": "적당히", "pilihan": ["besar", "cukup"], "skor": [0.25, 0.125]}
+{"kata": "적이", "pilihan": ["pernah", "mendonorkan", "sebelumnya", "guru"], "skor": [0.496, 0.25, 0.167, 0.111]}
+{"kata": "전공하고", "pilihan": ["sejarah", "matematika"], "skor": [0.25, 0.25]}
+{"kata": "전기기사다", "pilihan": ["sarjana", "arus", "seorang"], "skor": [0.5, 0.5, 0.1]}
+{"kata": "전부", "pilihan": ["semuanya"], "skor": [0.125]}
+{"kata": "전에", "pilihan": ["sebelum", "suratmu", "sebelumnya", "menerima"], "skor": [0.999, 0.167, 0.167, 0.167]}
+{"kata": "전적으로", "pilihan": ["memang"], "skor": [0.083]}
+{"kata": "전화", "pilihan": ["teleponnya", "angkat"], "skor": [0.333, 0.056]}
+{"kata": "전화로", "pilihan": ["telepon", "melalui", "berbicara"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "절대", "pilihan": ["berakhir", "mungkin", "pernah"], "skor": [0.25, 0.062, 0.05]}
+{"kata": "점프", "pilihan": ["lompat"], "skor": [1.0]}
+{"kata": "점프해", "pilihan": ["loncat"], "skor": [1.0]}
+{"kata": "정글의", "pilihan": ["rimba", "raja", "singa"], "skor": [0.333, 0.167, 0.111]}
+{"kata": "정말", "pilihan": ["kecewa", "sangat", "banget", "merindukanmu"], "skor": [0.5, 0.461, 0.333, 0.25]}
+{"kata": "정말이야", "pilihan": ["benar"], "skor": [0.067]}
+{"kata": "정말이에요", "pilihan": ["yakin"], "skor": [0.167]}
+{"kata": "정말입니까", "pilihan": ["beneran"], "skor": [0.25]}
+{"kata": "정보는", "pilihan": ["penting", "informasi", "bagi"], "skor": [0.328, 0.328, 0.246]}
+{"kata": "제가", "pilihan": ["bantu", "akui"], "skor": [0.25, 0.25]}
+{"kata": "제니가", "pilihan": ["pulang", "jenny"], "skor": [0.25, 0.25]}
+{"kata": "제미", "pilihan": ["sialan"], "skor": [0.5]}
+{"kata": "제발", "pilihan": ["percayalah", "kusampaikan", "tolong"], "skor": [0.167, 0.167, 0.1]}
+{"kata": "제일", "pilihan": ["favoritku", "dekat", "musim", "paling"], "skor": [0.2, 0.125, 0.1, 0.062]}
+{"kata": "제철입니다", "pilihan": ["stroberi", "musim"], "skor": [0.333, 0.083]}
+{"kata": "졌다", "pilihan": ["kalah"], "skor": [0.25]}
+{"kata": "졌어", "pilihan": ["kalah"], "skor": [0.25]}
+{"kata": "조각을", "pilihan": ["potong", "kue"], "skor": [0.1, 0.1]}
+{"kata": "조건에서", "pilihan": ["kondisi"], "skor": [0.167]}
+{"kata": "조금", "pilihan": ["bingung", "agak"], "skor": [0.167, 0.167]}
+{"kata": "조심해", "pilihan": ["hati"], "skor": [0.5]}
+{"kata": "조용히", "pilihan": ["tenang", "harap"], "skor": [0.5, 0.25]}
+{"kata": "존이", "pilihan": ["bandara", "john"], "skor": [0.167, 0.111]}
+{"kata": "좋겠다", "pilihan": ["diminum", "menginginkan", "sesuatu"], "skor": [0.25, 0.125, 0.05]}
+{"kata": "좋다", "pilihan": ["rasanya", "cepat", "semangka"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "좋습니다", "pilihan": ["apapun"], "skor": [0.111]}
+{"kata": "좋아", "pilihan": ["jalan"], "skor": [0.083]}
+{"kata": "좋아요", "pilihan": ["bagus", "benar"], "skor": [0.25, 0.067]}
+{"kata": "좋아하는", "pilihan": ["favoritmu", "pengarang", "penyanyi", "minogue"], "skor": [0.499, 0.332, 0.25, 0.25]}
+{"kata": "좋아하세요", "pilihan": ["kalian"], "skor": [0.071]}
+{"kata": "좋아하십니까", "pilihan": ["kalian"], "skor": [0.071]}
+{"kata": "좋아하지", "pilihan": ["cokelat"], "skor": [0.25]}
+{"kata": "좋아한다", "pilihan": ["pisang", "olahraga", "vanila", "krim"], "skor": [0.333, 0.333, 0.2, 0.2]}
+{"kata": "좋아한다고", "pilihan": ["bunga", "bilang"], "skor": [0.25, 0.125]}
+{"kata": "좋아합니까", "pilihan": ["kalian"], "skor": [0.071]}
+{"kata": "좋아해", "pilihan": ["sih", "menyukaimu", "suka", "menyukai"], "skor": [0.333, 0.333, 0.232, 0.167]}
+{"kata": "좋아해요", "pilihan": ["lasagna", "suka", "kalian"], "skor": [0.333, 0.072, 0.071]}
+{"kata": "좋은", "pilihan": ["pagi", "tempat", "taman", "cocok"], "skor": [0.374, 0.167, 0.167, 0.167]}
+{"kata": "좋은꿈꿔", "pilihan": ["mimpi", "indah"], "skor": [0.5, 0.333]}
+{"kata": "좌회전해", "pilihan": ["kiri", "belok"], "skor": [0.5, 0.2]}
+{"kata": "죄송하지만", "pilihan": ["tetapi", "maaf", "mengerti"], "skor": [0.66, 0.142, 0.079]}
+{"kata": "죄송합니다", "pilihan": ["maaf"], "skor": [0.143]}
+{"kata": "죄송해요", "pilihan": ["maaf"], "skor": [0.071]}
+{"kata": "주세요", "pilihan": ["bonnya", "tolong", "percayalah", "kusampaikan"], "skor": [0.493, 0.335, 0.167, 0.167]}
+{"kata": "주십시오", "pilihan": ["tolong"], "skor": [0.149]}
+{"kata": "주의깊게", "pilihan": ["dengarkan", "baik"], "skor": [0.5, 0.091]}
+{"kata": "주장했어", "pilihan": ["memaksa"], "skor": [0.5]}
+{"kata": "주차", "pilihan": ["parkir", "dilarang"], "skor": [0.25, 0.25]}
+{"kata": "주차금지", "pilihan": ["parkir", "dilarang"], "skor": [0.5, 0.5]}
+{"kata": "죽고", "pilihan": ["mati", "jaani", "getter", "bersama"], "skor": [0.246, 0.2, 0.2, 0.2]}
+{"kata": "죽어", "pilihan": ["sana", "mati"], "skor": [0.333, 0.091]}
+{"kata": "죽었나", "pilihan": ["mati"], "skor": [0.091]}
+{"kata": "죽었어", "pilihan": ["meninggal", "kemaren", "anjingku", "mati"], "skor": [0.663, 0.333, 0.333, 0.181]}
+{"kata": "죽여", "pilihan": ["bunuh"], "skor": [0.125]}
+{"kata": "죽을", "pilihan": ["siap"], "skor": [0.1]}
+{"kata": "준비가", "pilihan": ["siap"], "skor": [0.1]}
+{"kata": "준비됐읍니다", "pilihan": ["siap"], "skor": [0.25]}
+{"kata": "준비해", "pilihan": ["bersiap"], "skor": [1.0]}
+{"kata": "줄래", "pilihan": ["pinjam", "radiomu", "guntingmu"], "skor": [0.25, 0.2, 0.2]}
+{"kata": "중국의", "pilihan": ["tiongkok", "kipas", "beijing"], "skor": [0.992, 0.333, 0.333]}
+{"kata": "중심으로", "pilihan": ["mengelilingimu", "berputar"], "skor": [0.2, 0.2]}
+{"kata": "즐거운", "pilihan": ["natal"], "skor": [0.125]}
+{"kata": "지금", "pilihan": ["sekarang", "berumur", "muiriel"], "skor": [0.25, 0.167, 0.083]}
+{"kata": "지긋지긋하다", "pilihan": ["muak", "hal"], "skor": [0.25, 0.062]}
+{"kata": "지난", "pilihan": ["rapat", "jumat", "lalu"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "지내요", "pilihan": ["saja"], "skor": [0.056]}
+{"kata": "지도해왔다", "pilihan": ["setengah", "melatih", "telah"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "지루해", "pilihan": ["bosan"], "skor": [0.2]}
+{"kata": "지루해요", "pilihan": ["bosan"], "skor": [0.2]}
+{"kata": "지불할", "pilihan": ["menggunakan", "kredit", "kartu", "membayar"], "skor": [0.25, 0.25, 0.25, 0.083]}
+{"kata": "지원을", "pilihan": ["pengungsi", "organisasi", "mendapat", "keagamaan"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "지팡이를", "pilihan": ["tongkatnya", "meraih"], "skor": [0.2, 0.2]}
+{"kata": "지하철을", "pilihan": ["tanah", "kereta", "bawah"], "skor": [0.333, 0.25, 0.25]}
+{"kata": "직업이", "pilihan": ["pekerjaan"], "skor": [0.498]}
+{"kata": "진심이야", "pilihan": ["beneran"], "skor": [0.25]}
+{"kata": "진심이에요", "pilihan": ["yakin", "hal"], "skor": [0.167, 0.125]}
+{"kata": "진정해", "pilihan": ["santai"], "skor": [1.0]}
+{"kata": "진지", "pilihan": ["makan", "sudah", "apakah"], "skor": [0.222, 0.182, 0.1]}
+{"kata": "진화론을", "pilihan": ["evolusi", "percaya"], "skor": [0.993, 0.057]}
+{"kata": "질문", "pilihan": ["pertanyaan"], "skor": [0.25]}
+{"kata": "질문에", "pilihan": ["pertanyaanmu", "menjawab"], "skor": [0.25, 0.25]}
+{"kata": "질문이라도", "pilihan": ["pertanyaan"], "skor": [0.25]}
+{"kata": "짐은", "pilihan": ["merayu", "lisa", "jim", "konser"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "집에", "pilihan": ["ibumu", "rumah", "rumahku", "pulang"], "skor": [0.661, 0.364, 0.25, 0.25]}
+{"kata": "집은", "pilihan": ["milikmu", "milikku"], "skor": [0.143, 0.143]}
+{"kata": "집이", "pilihan": ["kosong"], "skor": [0.111]}
+{"kata": "짖네", "pilihan": ["menggonggong", "anjing"], "skor": [0.5, 0.125]}
+{"kata": "짧네", "pilihan": ["singkat", "hidup"], "skor": [0.333, 0.067]}
+{"kata": "찌를", "pilihan": ["takutnya", "nanti", "mulutmu", "menusuk"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "차가워", "pilihan": ["sedingin", "es", "tanganmu"], "skor": [0.25, 0.125, 0.062]}
+{"kata": "차를", "pilihan": ["pinjamkan", "mobilmu"], "skor": [0.333, 0.333]}
+{"kata": "창문을", "pilihan": ["jendelanya", "buka"], "skor": [0.5, 0.25]}
+{"kata": "창피해", "pilihan": ["malu"], "skor": [0.5]}
+{"kata": "찾고", "pilihan": ["mencari", "sedang"], "skor": [0.636, 0.076]}
+{"kata": "채식주의자이다", "pilihan": ["vegetarian"], "skor": [0.5]}
+{"kata": "책상에는", "pilihan": ["tertutup", "mejanya", "debu", "oleh"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "책상은", "pilihan": ["kecil"], "skor": [0.1]}
+{"kata": "책은", "pilihan": ["atas", "buku"], "skor": [0.111, 0.056]}
+{"kata": "책을", "pilihan": ["buku"], "skor": [0.056]}
+{"kata": "책임이야", "pilihan": ["tanggung", "jawabmu"], "skor": [0.333, 0.333]}
+{"kata": "책입니까", "pilihan": ["buku"], "skor": [0.056]}
+{"kata": "처음", "pilihan": ["denganmu", "senang", "bertemu"], "skor": [0.25, 0.167, 0.083]}
+{"kata": "천만에요", "pilihan": ["terima", "kasih", "kembali", "sama"], "skor": [0.499, 0.499, 0.167, 0.1]}
+{"kata": "천만의", "pilihan": ["terima", "kasih", "kembali"], "skor": [0.125, 0.125, 0.083]}
+{"kata": "천문학은", "pilihan": ["ilmu", "astronomi"], "skor": [0.2, 0.2]}
+{"kata": "천천히", "pilihan": ["pelan"], "skor": [0.5]}
+{"kata": "철을", "pilihan": ["superman", "menekuk", "besi"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "철학을", "pilihan": ["filosofi", "berbeda"], "skor": [0.143, 0.143]}
+{"kata": "첫눈에", "pilihan": ["pertama", "pandangan"], "skor": [0.25, 0.25]}
+{"kata": "체스", "pilihan": ["permainan", "catur", "bagaikan"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "체크아웃하고", "pilihan": ["memeriksa", "mau"], "skor": [0.5, 0.056]}
+{"kata": "쳐다보는", "pilihan": ["menatapku"], "skor": [0.2]}
+{"kata": "초콜렛을", "pilihan": ["cokelat"], "skor": [0.25]}
+{"kata": "최근", "pilihan": ["gambar", "tadi"], "skor": [0.25, 0.125]}
+{"kata": "추워", "pilihan": ["dingin"], "skor": [0.2]}
+{"kata": "추워요", "pilihan": ["dingin"], "skor": [0.2]}
+{"kata": "추웠어", "pilihan": ["dingin"], "skor": [0.067]}
+{"kata": "추적했다", "pilihan": ["rubah", "pemburu", "mengikuti", "bau"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "추천해", "pilihan": ["sarankan", "perancis"], "skor": [0.25, 0.125]}
+{"kata": "축복하시길", "pilihan": ["memberkatimu", "semoga"], "skor": [0.333, 0.111]}
+{"kata": "축하합니다", "pilihan": ["sedunia", "perempuan", "natal", "selamat"], "skor": [0.25, 0.25, 0.125, 0.087]}
+{"kata": "출구가", "pilihan": ["pintu", "keluarnya"], "skor": [0.333, 0.333]}
+{"kata": "출신이세요", "pilihan": ["berasal"], "skor": [0.125]}
+{"kata": "춤을", "pilihan": ["menari"], "skor": [0.333]}
+{"kata": "춥습니다", "pilihan": ["dingin"], "skor": [0.2]}
+{"kata": "충격을", "pilihan": ["syok"], "skor": [0.2]}
+{"kata": "충분한가요", "pilihan": ["seribu", "yen", "cukup"], "skor": [0.5, 0.25, 0.25]}
+{"kata": "충분히", "pilihan": ["sains", "kemiskinan", "anti", "muak"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "충실하게", "pilihan": ["menerjemahkan", "dipengaruhi"], "skor": [0.083, 0.083]}
+{"kata": "췄어", "pilihan": ["menari"], "skor": [0.333]}
+{"kata": "취미가", "pilihan": ["hobimu"], "skor": [0.5]}
+{"kata": "취미는", "pilihan": ["koin", "hobi", "mengoleksi", "kuno"], "skor": [0.167, 0.167, 0.083, 0.083]}
+{"kata": "치러질", "pilihan": ["selanjutnya", "berlangsung", "bulan", "konser"], "skor": [0.2, 0.2, 0.1, 0.1]}
+{"kata": "친구다", "pilihan": ["temanku"], "skor": [0.333]}
+{"kata": "친다", "pilihan": ["tenis", "bermain"], "skor": [0.25, 0.062]}
+{"kata": "칠했다", "pilihan": ["mengecat", "kuku", "kaki"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "카드로도", "pilihan": ["menggunakan", "kredit", "kartu", "membayar"], "skor": [0.25, 0.25, 0.25, 0.083]}
+{"kata": "카일리", "pilihan": ["penyanyi", "minogue", "kylie", "favorit"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "캐나다", "pilihan": ["kanada"], "skor": [0.25]}
+{"kata": "커피", "pilihan": ["segelas", "kopi"], "skor": [0.2, 0.2]}
+{"kata": "컴퓨터는", "pilihan": ["rusak", "komputerku", "kemarin"], "skor": [0.25, 0.125, 0.083]}
+{"kata": "컴퓨터를", "pilihan": ["komputer"], "skor": [0.167]}
+{"kata": "컴퓨터예요", "pilihan": ["komputerku"], "skor": [0.167]}
+{"kata": "케이크", "pilihan": ["potong", "kue"], "skor": [0.1, 0.1]}
+{"kata": "케이트의", "pilihan": ["memegang"], "skor": [0.1]}
+{"kata": "켜주세요", "pilihan": ["radionya", "nyalakan"], "skor": [0.5, 0.5]}
+{"kata": "콘서트", "pilihan": ["merayu", "lisa", "jim", "konser"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "콘서트는", "pilihan": ["selanjutnya", "berlangsung", "bulan", "konser"], "skor": [0.2, 0.2, 0.1, 0.1]}
+{"kata": "크게", "pilihan": ["kencang"], "skor": [0.5]}
+{"kata": "크다", "pilihan": ["besar", "cukup"], "skor": [0.25, 0.125]}
+{"kata": "크리스마스", "pilihan": ["natal"], "skor": [0.125]}
+{"kata": "크리쓰마쓰", "pilihan": ["natal"], "skor": [0.125]}
+{"kata": "키스하고", "pilihan": ["menciummu"], "skor": [0.167]}
+{"kata": "키스할래요", "pilihan": ["menciummu"], "skor": [0.25]}
+{"kata": "키스해줘", "pilihan": ["cium"], "skor": [0.5]}
+{"kata": "키스했어", "pilihan": ["berciuman"], "skor": [0.25]}
+{"kata": "키운다", "pilihan": ["seekor"], "skor": [0.071]}
+{"kata": "타고", "pilihan": ["tanah", "kereta", "bawah"], "skor": [0.333, 0.25, 0.25]}
+{"kata": "타이어", "pilihan": ["pabrik", "mempekerjakan", "ban"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "타토에바에", "pilihan": ["tatoeba"], "skor": [0.083]}
+{"kata": "타토에바에는", "pilihan": ["tatoeba"], "skor": [0.056]}
+{"kata": "탐을", "pilihan": ["penjara", "dijebloskan"], "skor": [0.2, 0.2]}
+{"kata": "탔다는", "pilihan": ["situasi", "ingatlah"], "skor": [0.125, 0.125]}
+{"kata": "태국이", "pilihan": ["thailand", "taiwan", "bukanlah"], "skor": [0.5, 0.5, 0.34]}
+{"kata": "태어났다", "pilihan": ["afrika", "lahir"], "skor": [0.333, 0.311]}
+{"kata": "태어났습니다", "pilihan": ["lahir"], "skor": [0.133]}
+{"kata": "테니스를", "pilihan": ["tenis", "bermain"], "skor": [0.25, 0.062]}
+{"kata": "테이블에", "pilihan": ["atas"], "skor": [0.111]}
+{"kata": "텔레비전을", "pilihan": ["tv", "menonton"], "skor": [0.125, 0.125]}
+{"kata": "토마스가", "pilihan": ["thomas", "menonton", "film"], "skor": [0.25, 0.125, 0.062]}
+{"kata": "톰과", "pilihan": ["mary", "filosofi", "berbeda", "bermain"], "skor": [0.492, 0.143, 0.143, 0.062]}
+{"kata": "톰에게", "pilihan": ["beratnya", "bayangkan", "kecil"], "skor": [0.125, 0.125, 0.1]}
+{"kata": "톰은", "pilihan": ["terlihat", "kuat", "tinggi", "tekanan"], "skor": [0.987, 0.97, 0.5, 0.5]}
+{"kata": "톰을", "pilihan": ["tangkap", "menolong", "mengunjungi"], "skor": [0.5, 0.25, 0.1]}
+{"kata": "톰이", "pilihan": ["menguap", "meminta", "memaksa", "gagal"], "skor": [0.5, 0.5, 0.5, 0.5]}
+{"kata": "톰이라고", "pilihan": ["panggil", "mulai", "sekarang", "tolong"], "skor": [0.962, 0.412, 0.241, 0.061]}
+{"kata": "톰하고", "pilihan": ["tatoeba"], "skor": [0.056]}
+{"kata": "틀렸다는", "pilihan": ["akui"], "skor": [0.25]}
+{"kata": "파리는", "pilihan": ["paris", "ibukota", "prancis"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "판과도", "pilihan": ["permainan", "catur", "bagaikan"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "팬케이크를", "pilihan": ["dadar", "membuat", "kue"], "skor": [0.25, 0.125, 0.125]}
+{"kata": "페이스북", "pilihan": ["menemukanmu", "facebook", "bisakah"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "펴시오", "pilihan": ["halaman", "bukumu", "buka"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "편지를", "pilihan": ["surat", "suratmu", "menerima", "kejadian"], "skor": [0.25, 0.167, 0.167, 0.167]}
+{"kata": "편지에", "pilihan": ["suratnya", "membalas", "lupa"], "skor": [0.2, 0.2, 0.067]}
+{"kata": "포기하겠습니다", "pilihan": ["menyerah"], "skor": [1.0]}
+{"kata": "포옹했어", "pilihan": ["saling", "berpelukan"], "skor": [0.25, 0.25]}
+{"kata": "표준영어를", "pilihan": ["mempelajari", "baku", "inggris"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "프랑스는", "pilihan": ["barat", "perancis", "eropa"], "skor": [0.333, 0.167, 0.167]}
+{"kata": "프랑스어", "pilihan": ["kata", "prancis"], "skor": [0.083, 0.062]}
+{"kata": "프랑스어는", "pilihan": ["prancis", "menarik"], "skor": [0.125, 0.125]}
+{"kata": "프랑스어를", "pilihan": ["sarankan", "mengajari", "perancis", "bahasa"], "skor": [0.25, 0.25, 0.125, 0.071]}
+{"kata": "프랑스의", "pilihan": ["paris", "ibukota", "prancis"], "skor": [0.333, 0.333, 0.083]}
+{"kata": "프로그램은", "pilihan": ["televisi", "kesukaanmu", "acara", "program"], "skor": [0.2, 0.2, 0.2, 0.143]}
+{"kata": "피곤합니다", "pilihan": ["lelah"], "skor": [0.333]}
+{"kata": "피곤해", "pilihan": ["lelah"], "skor": [0.333]}
+{"kata": "피곤해요", "pilihan": ["lelah"], "skor": [0.333]}
+{"kata": "피는", "pilihan": ["berwarna", "merah", "darah"], "skor": [0.5, 0.25, 0.125]}
+{"kata": "피자는", "pilihan": ["piza", "menginginkan"], "skor": [0.25, 0.125]}
+{"kata": "피할", "pilihan": ["dihindari"], "skor": [0.25]}
+{"kata": "필요하다", "pilihan": ["tenaga", "memerlukan", "butuh"], "skor": [0.2, 0.2, 0.111]}
+{"kata": "필요해요", "pilihan": ["membutuhkan"], "skor": [0.125]}
+{"kata": "하겠습니다", "pilihan": ["memperkenalkan", "izinkan", "diri"], "skor": [0.5, 0.5, 0.125]}
+{"kata": "하고", "pilihan": ["merajut", "ngapain"], "skor": [0.25, 0.056]}
+{"kata": "하나", "pilihan": ["empat", "delapan", "lima", "tujuh"], "skor": [0.2, 0.1, 0.057, 0.05]}
+{"kata": "하나가", "pilihan": ["gigiku"], "skor": [0.333]}
+{"kata": "하나님을", "pilihan": ["percaya", "tuhan", "pada"], "skor": [0.111, 0.091, 0.077]}
+{"kata": "하는데", "pilihan": ["menolong"], "skor": [0.25]}
+{"kata": "하늘은푸른이에요", "pilihan": ["biru", "langit"], "skor": [0.333, 0.25]}
+{"kata": "하였다", "pilihan": ["membuka", "berusaha"], "skor": [0.25, 0.083]}
+{"kata": "하이", "pilihan": ["hai"], "skor": [0.5]}
+{"kata": "하지", "pilihan": ["padaku", "mengkhawatirkanku", "berhentilah"], "skor": [0.332, 0.25, 0.25]}
+{"kata": "하지마", "pilihan": ["hentikan"], "skor": [0.2]}
+{"kata": "하품했어", "pilihan": ["menguap"], "skor": [0.5]}
+{"kata": "학교에", "pilihan": ["sekolah", "berangkat", "ke", "pergi"], "skor": [0.909, 0.333, 0.133, 0.125]}
+{"kata": "학생이", "pilihan": ["siswa"], "skor": [0.333]}
+{"kata": "한국", "pilihan": ["korea", "orang", "makanan"], "skor": [0.471, 0.173, 0.083]}
+{"kata": "한국에서", "pilihan": ["korea", "lahir", "tujuh"], "skor": [0.374, 0.342, 0.1]}
+{"kata": "한다", "pilihan": ["merokok", "mempelajari", "baku", "harus"], "skor": [0.252, 0.25, 0.25, 0.234]}
+{"kata": "한마리와", "pilihan": ["seekor"], "skor": [0.071]}
+{"kata": "할지", "pilihan": ["bilang"], "skor": [0.1]}
+{"kata": "합니다", "pilihan": ["toilet", "tidur", "harus"], "skor": [0.25, 0.125, 0.104]}
+{"kata": "항상", "pilihan": ["selalu", "pr", "membuat", "keluar"], "skor": [0.797, 0.143, 0.071, 0.071]}
+{"kata": "해리포터", "pilihan": ["potter", "harry", "paling", "buku"], "skor": [0.985, 0.985, 0.492, 0.261]}
+{"kata": "해보자", "pilihan": ["mari", "coba"], "skor": [0.25, 0.25]}
+{"kata": "해봐", "pilihan": ["coba"], "skor": [0.125]}
+{"kata": "해서", "pilihan": ["membuatmu", "begitu", "menunggu"], "skor": [0.2, 0.1, 0.067]}
+{"kata": "해요", "pilihan": ["minta", "membacanya", "harus"], "skor": [0.5, 0.2, 0.156]}
+{"kata": "해주", "pilihan": ["pr", "membuat", "keluar"], "skor": [0.143, 0.071, 0.071]}
+{"kata": "해줘", "pilihan": ["tenang", "harap"], "skor": [0.5, 0.25]}
+{"kata": "핸드폰은", "pilihan": ["ponsel", "berfungsi"], "skor": [0.25, 0.25]}
+{"kata": "했다", "pilihan": ["napas", "kantor", "bosnya", "masuk"], "skor": [0.143, 0.143, 0.143, 0.071]}
+{"kata": "했어", "pilihan": ["kerja"], "skor": [0.25]}
+{"kata": "행운을", "pilihan": ["beruntung", "semoga"], "skor": [0.25, 0.167]}
+{"kata": "허튼", "pilihan": ["omong", "kosong"], "skor": [0.25, 0.167]}
+{"kata": "헌혈해", "pilihan": ["mendonorkan", "darah"], "skor": [0.25, 0.062]}
+{"kata": "헷갈리네요", "pilihan": ["bingung", "agak"], "skor": [0.25, 0.25]}
+{"kata": "헸습니다", "pilihan": ["selesai"], "skor": [0.333]}
+{"kata": "현재", "pilihan": ["tertinggi", "pencakar", "khalifa", "burj"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "형제가", "pilihan": ["saudara", "laki"], "skor": [0.2, 0.05]}
+{"kata": "호버크라프트는", "pilihan": ["penuh", "hovercraft", "belut"], "skor": [0.167, 0.167, 0.167]}
+{"kata": "호주", "pilihan": ["australia", "dari"], "skor": [0.498, 0.1]}
+{"kata": "호주에서", "pilihan": ["australia", "dari"], "skor": [0.498, 0.1]}
+{"kata": "혹은", "pilihan": ["atau"], "skor": [0.167]}
+{"kata": "혼란스럽다", "pilihan": ["bingung", "agak"], "skor": [0.167, 0.167]}
+{"kata": "혼자", "pilihan": ["pindah", "sendirian"], "skor": [0.143, 0.071]}
+{"kata": "혼자에요", "pilihan": ["sendirian"], "skor": [0.167]}
+{"kata": "홀수이다", "pilihan": ["ganjil", "bilangan", "lima", "tiga"], "skor": [0.25, 0.25, 0.071, 0.056]}
+{"kata": "화장실에", "pilihan": ["toilet"], "skor": [0.25]}
+{"kata": "화장실이", "pilihan": ["toiletnya"], "skor": [0.5]}
+{"kata": "화재", "pilihan": ["tembak"], "skor": [0.25]}
+{"kata": "확신하고", "pilihan": ["yakin", "hal"], "skor": [0.083, 0.062]}
+{"kata": "확신해요", "pilihan": ["yakin"], "skor": [0.167]}
+{"kata": "확실합니까", "pilihan": ["yakin"], "skor": [0.167]}
+{"kata": "확실해", "pilihan": ["yakin", "hal"], "skor": [0.167, 0.125]}
+{"kata": "환영합니다", "pilihan": ["datang", "tatoeba", "selamat"], "skor": [0.181, 0.083, 0.064]}
+{"kata": "회의를", "pilihan": ["rapat", "jumat", "lalu"], "skor": [0.111, 0.111, 0.056]}
+{"kata": "휘파람", "pilihan": ["bersiul"], "skor": [0.333]}
+{"kata": "흔적을", "pilihan": ["rubah", "pemburu", "mengikuti", "bau"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "흥미로워", "pilihan": ["prancis", "menarik"], "skor": [0.125, 0.125]}
+{"kata": "흥미롭다니", "pilihan": ["menariknya"], "skor": [0.5]}
+{"kata": "히터는", "pilihan": ["pemanas", "gas", "berbahan", "bakar"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "힘들다", "pilihan": ["mengunyah", "kesulitan"], "skor": [0.25, 0.25]}
+{"kata": "힘이", "pilihan": ["tenaga", "memerlukan"], "skor": [0.2, 0.2]}
