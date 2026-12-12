@@ -30,3 +30,5 @@ kamus-terjemahan/sumber/omw/
 kamus-terjemahan/sumber/tatoeba/
 kamus-terjemahan/korpus-paralel/
 kamus-terjemahan/sumber/tatoeba-export/
+hasil/bench-kamus/domain-lirik/
+hasil/bench-kamus/lt_*.html
