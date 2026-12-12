@@ -9,20 +9,33 @@ partikel = pembuang penanda · ragam = register.
 | Jenis | File | Keterangan |
 |---|---|---|
 | **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (24 file) | rekaman `{kata, pos, golongan, sumber}` dari Wiktionary (kaikki) + tagger offline (unidic·jieba·PyThaiNLP). Coverage: ja/zh/th 100% · en 62% · ko 46% · vi 43% · id 39% · ru 33% · tl 29% · ms 20% |
-| **Label jenis** | `label-<bahasa>.json` (14 file) | peta `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · ±150.000 entri terlabel |
+| **Label jenis** | `label-<bahasa>.json` (14 file) | **161.487 entri terlabel** (2026-12-13): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
 | **Catatan tata bahasa** | `<bahasa>.md` (14 file) | pola kalimat, partikel/konjungsi/adposisi, negasi, ragam per bahasa |
 | **Data Indonesia** | `normalisasi-indonesian.json` · `sinonim-indonesian.json` · `frasa-umum.json` | normalisasi lisan→baku · sinonim & register · frasa lazim id↔en |
 | Fondasi | `sumber-tata-bahasa.md` | sumber + lisensi |
 
-## Aturan
+### Label per bahasa (2026-12-13, pasca-panen kaikki +11.011)
 
-1. Setiap label berbukti (Wiktionary / pengelompokan standar / tagger offline)
-2. Verifikasi programatik — angka = isi file
-3. POS = **peta mesin**, bukan tugas tata bahasa untuk manusia
-4. Romanisasi tetap domain `mesin/romanisasi.py` (anti-dobel)
-5. Sinonim hanya yang benar-benar bebas makna (pelajaran: `saya`≠`kami`)
+| en | ja | ru | tl | ms | id | vi | zh | ko | th | my | km | lo | tet |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 92.603 | 16.588 | 10.664 | 9.780 | 8.684 | 8.066 | 4.840 | 5.830 | 1.815 | 1.170 | 559 | 703 | 164 | 21 |
+
+## Aturan penegakan label (di `mesin/terjemahan.py`)
+
+1. **Tameng segmentasi** — kata bernama utuh, **tidak dipecah segmenter**
+   (kasus `สมชาย` → dulu `som pria` karena jadi สม+ชาย; kini `som chai`).
+   Latin/Kiril: hanya berawalan kapital + wajib di batas kata (`Mereka` tidak
+   boleh ditelan `Mere`).
+2. **Homograf: arti bank menang** — kata berlabel yang PUNYA arti bank =
+   homograf sah, diterjemahkan sebagai kata umum (`เขา` = dia, bukan 'khao');
+   tanpa arti bank = nama murni → romanisasi.
+3. Setiap label berbukti (Wiktionary kaikki / pengelompokan standar / tagger offline)
+4. POS = **peta mesin**, bukan tugas tata bahasa untuk manusia
+5. Romanisasi tetap domain `mesin/romanisasi.py` (anti-dobel)
+6. Sinonim hanya yang benar-benar bebas makna (pelajaran: `saya`≠`kami`)
 
 ## Status jujur
 
 - POS km/lo/my/tet belum ada — menunggu tagger yang layak, tidak dipaksakan
 - Frasa berperan komposisi (klausa verba) sengaja tidak dibuat entri frasa
+- `eats` (infleksi -s Inggris) belum lemmatisasi — celah lama, bukan regresi

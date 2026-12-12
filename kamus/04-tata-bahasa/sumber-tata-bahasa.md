@@ -41,3 +41,10 @@
 | jieba (posseg) | fallback zh (→ 100%) | Apache-2.0 |
 | PyThaiNLP (pos_tag) | fallback th (→ 100%) | Apache-2.0 |
 | Pemetaan golongan Indonesia | noun→kata benda, verb→kata kerja, dst. | aturan internal |
+
+## Panen label kaikki (2026-12-13)
+Sumber: kaikki.org (Wiktionary dump, CC BY-SA) — `laboratorium/sumber/kaikki-baru/`.
+Panen: `laboratorium/bangun_label_nama.py` -> label-<lang>.json +11.011 entri
+[ja +6.872 · tl +2.397 · ko +713 · th +543 · vi +255 · ms +143 · ru +84 · zh +4].
+Polа: pos "proper noun" / gloss given name-surname-patronymic -> nama;
+place name-city-country-river -> toponim.
