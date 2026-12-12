@@ -14,17 +14,17 @@ file · **maks 20.000 baris/file · tanpa kata terpotong** (aturan operator:
   tertinggi mesin; jejak bukti di `../03-arti-dan-bukti/`
 - **Frek** = peringkat frekuensi korpus (999999 = belum terhitung)
 
-## Isi — 51.210 baris bermakna · 14 bahasa
+## Isi — 52.018 baris bermakna · 14 bahasa
 
 | Bahasa | Baris | Bahasa | Baris |
 |---|---|---|---|
 | [`indonesian`](indonesian-1.md) (`id`) | 30.069 | [`burmese`](burmese-1.md) (`my`) | 950 |
-| [`japanese`](japanese-1.md) (`ja`) | 4.797 | [`khmer`](khmer-1.md) (`km`) | 858 |
-| [`malay`](malay-1.md) (`ms`) | 4.196 | [`tagalog`](tagalog-1.md) (`tl`) | 390 |
-| [`chinese`](chinese-1.md) (`zh`) | 3.443 | [`english`](english-1.md) (`en`) | 350 |
-| [`korean`](korean-1.md) (`ko`) | 3.315 | [`thai`](thai-1.md) (`th`) | 307 |
-| [`russian`](russian-1.md) (`ru`) | 1.062 | [`lao`](lao-1.md) (`lo`) | 211 |
-| [`vietnamese`](vietnamese-1.md) (`vi`) | 1.053 | [`tetum`](tetum-1.md) (`tet`) | 209 |
+| [`japanese`](japanese-1.md) (`ja`) | 5.055 | [`khmer`](khmer-1.md) (`km`) | 858 |
+| [`malay`](malay-1.md) (`ms`) | 4.292 | [`tagalog`](tagalog-1.md) (`tl`) | 496 |
+| [`chinese`](chinese-1.md) (`zh`) | 3.443 | [`thai`](thai-1.md) (`th`) | 449 |
+| [`korean`](korean-1.md) (`ko`) | 3.459 | [`english`](english-1.md) (`en`) | 350 |
+| [`vietnamese`](vietnamese-1.md) (`vi`) | 1.093 | [`lao`](lao-1.md) (`lo`) | 211 |
+| [`russian`](russian-1.md) (`ru`) | 1.084 | [`tetum`](tetum-1.md) (`tet`) | 209 |
 
 Indonesia = bahasa sasaran (Kata+Frek; Arti dirinya sendiri).
 
