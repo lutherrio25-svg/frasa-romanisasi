@@ -925,6 +925,68 @@ def _reorder(kode, kata, target="id"):
     return kata
 
 
+VERBA_ID = {"minum", "makan", "pergi", "datang", "tidur", "bekerja", "belajar",
+            "melihat", "mendengar", "berbicara", "memasak", "membeli", "membaca",
+            "menulis", "berlari", "terbang", "bernyanyi", "menari", "mencintai",
+            "tahu", "mau", "ingin", "bisa", "harus", "perlu"}
+_BALIK = {}
+def _muat_balik(target):
+    """BANK TERBALIK: {kata Indonesia -> kata target} dari arti bank target
+    [didahulukan Frek kecil = lebih lazim] — sumber arah id->target."""
+    if target in _BALIK:
+        return _BALIK[target]
+    bank, _l, _k, _p, _po, _pi = muat(target)
+    h = {}
+    for k, (rom, arti, frek) in sorted(bank.items(), key=lambda x: x[1][2]):
+        if arti and arti != "—":
+            for a in re.split(r"[/,]", arti):
+                a = norm(a.strip())
+                if a and a not in h:
+                    h[a] = k
+    _BALIK[target] = h
+    return h
+
+
+def _balik_kelas(target):
+    """{kata Indonesia -> bentuk target} utk kelas tutup [pronomina dll]."""
+    h = {}
+    for k, d in PRONOMINA_ID.get(target, {}).items():
+        if d not in h:
+            h[d] = k
+    return h
+
+
+def _dari_id(teks, target):
+    """Terjemah Indonesia -> bahasa target [matriks 14x14]: kelas tutup +
+    bank terbalik + frasa; peran S/P/O/K dari POS Indonesia lalu dirakit
+    menurut POLA_TARGET[target]. Nama tak dikenal TETAP utuh."""
+    balik = _muat_balik(target)
+    kelas = _balik_kelas(target)
+    toks = [w for w in re.findall(r"[^\W\d_]+", teks, flags=re.UNICODE)]
+    bank, _l, _k, _p, pos_id, _pi = muat("id")
+    kata = []
+    for w in toks:
+        kw = norm(w)
+        gol = next(iter(pos_id.get(kw, ())), None)
+        if kw in VERBA_ID:
+            gol = "kata kerja"
+        if kw in kelas:
+            kata.append(("kata ganti", kelas[kw]))
+        elif kw in VERBA_TUTUP_ID_EN and target == "en":
+            kata.append(("kata kerja", VERBA_TUTUP_ID_EN[kw]))
+        elif kw in balik:
+            kata.append((gol or "kata benda", balik[kw]))
+        elif kw in ("tidak", "bukan", "belum", "jangan"):
+            kata.append(("negasi", balik.get(kw, kw)))
+        else:
+            kata.append((gol or "lainnya", w))    # nama = utuh
+    hasil = _reorder("id", kata, target)
+    keluar = " ".join(x[1] for x in hasil if x[1])
+    if target == "en":
+        keluar = _poles_en(keluar)
+    return keluar
+
+
 def _gabung_berpasangan(kode, toks, gols, lemmas, kana2):
     """Gabung token melebih-pecah SEJAJAR dgn gol/lemma/kana (menjaga indeks):
     fugashi memecah 図書館 -> 図書|館; gabungannya ada di kamus."""
@@ -1098,6 +1160,12 @@ def _alias_kelas_tutup():
 
 
 def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
+    if target not in ("id", "en") and kode != target:
+        if kode == "id":
+            return _dari_id(teks, target)          # id -> target langsung
+        # pivot: A -> id -> target
+        tengah = terjemahkan(teks, kode, "id")
+        return _dari_id(tengah, target)
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
     _alias_kelas_tutup()
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
