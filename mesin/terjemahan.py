@@ -24,8 +24,14 @@ KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietname
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
              "ru": "russian", "ko": "korean", "ar": "arabic", "tet": "tetum", "km": "khmer", "lo": "lao", "my": "burmese"}
 JANGAN_TERJEMAH = {"nama", "toponim", "merek"}
-SOV = {"ja", "ko"}      # sumber subjek-objek-verba -> Indonesia S-V-O
+SOV = {"ja", "ko", "my"}      # sumber subjek-objek-verba -> Indonesia S-V-O
 VSO = {"tl"}                  # sumber verba-subjek-objek
+PREP_ID = {"ke": "to", "di": "in", "dari": "from", "pada": "on", "dengan": "with",
+           "untuk": "for", "tanpa": "without", "antara": "between", "kepada": "to",
+           "tentang": "about", "seperti": "like", "sebagai": "as", "oleh": "by"}
+PRONOMINA_ID_EN = {"saya": "I", "aku": "I", "kamu": "you", "anda": "you", "kau": "you",
+                   "engkau": "you", "dia": "they", "ia": "they", "beliau": "they",
+                   "kita": "we", "kami": "we", "kalian": "you", "mereka": "they"}
 POSTPOSISI = {"ja", "ko"}    # keterangan DI DEPAN partikel kasus
 # POLA KALIMAT MILIK BAHASA TARGET (hukum 2026-12-12): output wajib memakai
 # pola bahasa target-nya sendiri — id/en/... = S-P-O-Pel-K; ja/ko = S-K-O-P;
@@ -40,9 +46,10 @@ POLA_TARGET = {
     "zh": ("S", "K", "P", "O", "Pel"), "tl": ("P", "S", "O", "Pel", "K"),
 }
 NEG = {"th": {"ไม่", "ไม่ใช่"}, "ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
-BUANG_STRUKTURAL = {"ja", "zh", "ko", "th"}   # partikel/klasifikasi tata bahasa
+BUANG_STRUKTURAL = {"ja", "zh", "ko", "th", "my"}   # partikel/klasifikasi tata bahasa
 # partikel kasus yang BERMakna -> preposisi Indonesia (kelas tutup kurasi;
 # yang benar2 kosong makna tetap dibuang). kasus '東京で' = 'di Tokyo'.
+PARTIKEL_BUANG_MY = {"သည်", "မှာ", "ပါ", "တဲ့", "ကို", "၏"}
 PARTIKEL_DEPAN = {
     "ja": {"で": "di", "に": "di", "へ": "ke", "から": "dari", "まで": "sampai",
            "と": "dengan", "より": "dari"},
@@ -129,6 +136,11 @@ MILIK_EN = {"my": "saya", "your": "kamu", "his": "dia", "her": "dia",
             "i": "saya", "you": "kamu", "we": "kita", "they": "mereka"}
 VERBA_TUTUP_ID_EN = {"ingin": "want", "mau": "want", "bisa": "can", "akan": "will",
                      "perlu": "need", "suka": "like", "harus": "must", "boleh": "may"}
+KETERANGAN_EN = {"very": "sangat", "really": "sangat", "too": "terlalu",
+                 "also": "juga", "just": "hanya", "only": "hanya",
+                 "always": "selalu", "often": "sering",
+                 "sometimes": "kadang-kadang", "here": "di sini", "there": "di sana"}
+# [never -> negasi, ditangani blok negasi]
 VERBA_TUTUP_EN = {"want": "mau", "like": "suka", "need": "perlu", "be": "jadi",
                   "can": "bisa", "will": "akan", "would": "akan", "makan": "makan",
                   "swim": "berenang", "run": "lari", "sing": "menyanyi",
@@ -856,7 +868,7 @@ def _reorder(kode, kata, target="id"):
                 continue
             blok = [kata[i]]
             i += 1
-            while i < len(kata) and kata[i][0] in ("kata benda", "kata sifat", "lain", "lainnya", "kata bantu hitung"):
+            while i < len(kata) and kata[i][0] in ("kata benda", "kata sifat", "lain", "lainnya", "kata bantu hitung", "kata keterangan"):
                 blok.append(kata[i])
                 i += 1
             frasa.append(("K", blok))
@@ -952,6 +964,13 @@ def _id_data():
     try:
         d = json.load(io.open(os.path.join(dasar, "sinonim-indonesian.json"), encoding="utf-8"))
         h["sin"] = d.get("sinonim", {})
+    except Exception:
+        pass
+    try:
+        d = json.load(io.open(os.path.join(dasar, "frasa-umum.json"), encoding="utf-8"))
+        for src, kunci_t in (("id_en", "id"), ("en_id", "en")):
+            for fr, arti in d.get(src, {}).items():
+                FRASA.setdefault(kunci_t, {})[tuple(_kunci("id", x) for x in fr.split())] = arti
     except Exception:
         pass
     _ID_DATA = h
@@ -1204,6 +1223,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         return _dari_id(tengah, target)
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
     _alias_kelas_tutup()
+    _id_data()
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     keluar = []
     for baris in teks.splitlines():
@@ -1274,11 +1294,22 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 varian += [_kunci(kode, a) for a in _akar_imbuhan(kode, k)]
             varian = [v for v in dict.fromkeys(varian) if v]
             g = gols[i]
-            if g in (None, "", "kata benda") and _glos(kode).get(k, "").startswith("to "):
-                g = "kata kerja"          # glosa 'to X' = verba (bukti Wiktionary)
+            if g in (None, "", "kata benda", "lainnya", "lain"):
+                ar = bank.get(k, ("", ""))[1] if bank else ""
+                ar0 = re.sub(r"\s*\([^)]*\)", "", str(ar)).split(",")[0].strip().lower()
+                if _glos(kode).get(k, "").startswith("to ") or ar0 in VERBA_ID:
+                    g = "kata kerja"      # glosa 'to X' / arti = verba Indonesia
+                elif ar0 in ("saya", "aku", "kamu", "anda", "dia", "ia", "beliau",
+                             "kita", "kami", "kalian", "mereka", "engkau", "kau"):
+                    g = "kata ganti"      # arti = kata ganti Indonesia
+                elif ar0:
+                    g = "kata benda"      # arti ada = kata bermakna (default nomina)
             prep = PARTIKEL_DEPAN.get(kode, {}).get(t) or PARTIKEL_DEPAN.get(kode, {}).get(k)
             if prep:                  # partikel kasus bermakna -> preposisi ID
                 kata.append(("kata depan", prep))
+                i += 1
+                continue
+            if kode == "my" and t in PARTIKEL_BUANG_MY:   # partikel akhir/kasus Burma
                 i += 1
                 continue
             if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
@@ -1304,10 +1335,22 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     kata.append(("kata benda", ISTILAH_EN[lw2]))
                     i += 1
                     continue
+                if lw2 in KETERANGAN_EN:
+                    kata.append(("kata keterangan", KETERANGAN_EN[lw2]))
+                    i += 1
+                    continue
                 if lw2 in MILIK_EN:
                     kata.append(("kata ganti", MILIK_EN[lw2]))
                     i += 1
                     continue
+            if kode == "id" and target == "en" and k.lower() in PRONOMINA_ID_EN:
+                kata.append(("kata ganti", PRONOMINA_ID_EN[k.lower()]))
+                i += 1
+                continue
+            if kode == "id" and k.lower() in PREP_ID:
+                kata.append(("kata depan", PREP_ID[k.lower()] if target == "en" else k.lower()))
+                i += 1
+                continue
             if kode == "id" and k.lower() in ("tidak", "bukan", "belum", "jangan"):
                 kata.append(("negasi", {"en": "not"}.get(target, k.lower()) if target == "en" else k.lower()))
                 i += 1

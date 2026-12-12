@@ -85,3 +85,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+| 51 | Tôi uống nước. | Tôi uống nước. | `kurasi-asisten` |
+| 52 | Mẹ nấu cơm. | Mẹ nấu cơm. | `kurasi-asisten` |
+| 53 | Bầu trời rất đẹp. | Bầu trời rất đẹp. | `kurasi-asisten` |
+| 54 | Chúng tôi đi đến trường. | Chúng tôi đi đến trường. | `kurasi-asisten` |
+| 55 | Đêm nay trời lạnh. | Đêm nay trời lạnh. | `kurasi-asisten` |

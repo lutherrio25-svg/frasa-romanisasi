@@ -68,3 +68,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 48 | မဟုတ်ဘူး။ | mahu t bu။ | `3189906` |
 | 49 | မဟုတ်ဘူး။ | mahu t bu။ | `3189906` |
 | 50 | မင်္ဂလာပါ။ နေကောင်းလား။ | mang gala pa။ ne kau ng la။ | `3189925` |
+| 51 | ကျွန်တော်ရေသောက်သည် | kywan tau re sau k sany | `kurasi-asisten` |
+| 52 | အမေထမင်းချက်သည် | ame thamang khyak sany | `kurasi-asisten` |
+| 53 | ကောင်းကင်လှသည် | kau ng kang lhasany | `kurasi-asisten` |
+| 54 | ကျွန်ုပ်တို့ကျောင်းသွားသည် | kywanu p to kyau ng swa sany | `kurasi-asisten` |
+| 55 | ညနေအေးသည် | nyane e sany | `kurasi-asisten` |

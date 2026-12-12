@@ -84,3 +84,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+| 51 | Saya minum air. | Saya minum air. | `kurasi-asisten` |
+| 52 | Ibu memasak nasi. | Ibu memasak nasi. | `kurasi-asisten` |
+| 53 | Langit sangat cantik. | Langit sangat cantik. | `kurasi-asisten` |
+| 54 | Kami pergi ke sekolah. | Kami pergi ke sekolah. | `kurasi-asisten` |
+| 55 | Malam ini sejuk. | Malam ini sejuk. | `kurasi-asisten` |

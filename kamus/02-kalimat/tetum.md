@@ -51,3 +51,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 31 | Fo o nia osan mai. | Fo o nia osan mai. | `3177382` |
 | 32 | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | `7918814` |
 | 33 | Hau presija ema ida hodi koalia. | Hau presija ema ida hodi koalia. | `3177365` |
+| 34 | Au hemi bee. | Au hemi bee. | `kurasi-asisten` |
+| 35 | Inan han kanin. | Inan han kanin. | `kurasi-asisten` |
+| 36 | Laran boot tebes. | Laran boot tebes. | `kurasi-asisten` |
+| 37 | Ami bai eskola. | Ami bai eskola. | `kurasi-asisten` |
+| 38 | Ano-teen fridu. | Ano-teen fridu. | `kurasi-asisten` |

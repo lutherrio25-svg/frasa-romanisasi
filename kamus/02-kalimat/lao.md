@@ -48,3 +48,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 28 | ເຈົ້າຫຼີ້ນເປຍໂນເປັນບໍ? | echoahlinepgnonepanbo? | `8990234` |
 | 29 | ລາວກຳລັງເຮັດອາຫານໃຫ້ໝາ. | laokาlanghetahanhaima. | `8990248` |
 | 30 | ພວກເຮົາ​ຕ້ອງການ​ປະໂຫຍກທີ່ສົມບູນ | phvkehoatngkanpaohgnkthisomboun | `9356681` |
+| 31 | ຂ້ອຍດື່ມນ້ຳ | khoiduemna | `kurasi-asisten` |
+| 32 | ແມ່ເຮັດເຂົ້າ | maehetkhao | `kurasi-asisten` |
+| 33 | ທ້ອງຟ້າງາມຫຼາຍ | thngfangamhlagn | `kurasi-asisten` |
+| 34 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `kurasi-asisten` |
+| 35 | ຄືນນີ້ຫນາວ | khuenninao | `kurasi-asisten` |

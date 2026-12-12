@@ -85,3 +85,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+| 51 | Uminom ako ng tubig. | Uminom ako ng tubig. | `kurasi-asisten` |
+| 52 | Nagluluto ang ina ng kanin. | Nagluluto ang ina ng kanin. | `kurasi-asisten` |
+| 53 | Napakaganda ng langit. | Napakaganda ng langit. | `kurasi-asisten` |
+| 54 | Pumunta kami sa paaralan. | Pumunta kami sa paaralan. | `kurasi-asisten` |
+| 55 | Malamig ang gabi. | Malamig ang gabi. | `kurasi-asisten` |

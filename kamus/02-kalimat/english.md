@@ -85,3 +85,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+| 51 | I drink water. | I drink water. | `kurasi-asisten` |
+| 52 | Mother cooks rice. | Mother cooks rice. | `kurasi-asisten` |
+| 53 | The sky is very beautiful. | The sky is very beautiful. | `kurasi-asisten` |
+| 54 | We go to school. | We go to school. | `kurasi-asisten` |
+| 55 | Tonight is cold. | Tonight is cold. | `kurasi-asisten` |

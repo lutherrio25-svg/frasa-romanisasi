@@ -68,3 +68,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 48 | កាន់! | kana! | `11476833` |
 | 49 | ចាំបន្តិច។ | chaambntech. | `11476834` |
 | 50 | នាងដើរ។ | nangdaeur. | `11478357` |
+| 51 | ខ្ញុំផឹកទឹក | khnhoamphoektoek | `kurasi-asisten` |
+| 52 | ម្ដាយចម្អិនបាយ | mdaychm'enbay | `kurasi-asisten` |
+| 53 | មេឃស្អាតណាស់ | mekhs'atnasa | `kurasi-asisten` |
+| 54 | យើងទៅសាលា | yaeungtausala | `kurasi-asisten` |
+| 55 | យប់នេះត្រជាក់ | ybaneahtrchaka | `kurasi-asisten` |
