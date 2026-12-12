@@ -136,6 +136,11 @@ MILIK_EN = {"my": "saya", "your": "kamu", "his": "dia", "her": "dia",
             "i": "saya", "you": "kamu", "we": "kita", "they": "mereka"}
 VERBA_TUTUP_ID_EN = {"ingin": "want", "mau": "want", "bisa": "can", "akan": "will",
                      "perlu": "need", "suka": "like", "harus": "must", "boleh": "may"}
+KONJUNGSI_EN = {"however": "namun", "therefore": "oleh karena itu",
+                "besides": "selain itu", "otherwise": "kalau tidak",
+                "although": "meskipun", "because": "karena", "unless": "kecuali",
+                "until": "sampai", "while": "sementara", "since": "sejak",
+                "and": "dan", "but": "tetapi", "or": "atau", "so": "jadi"}
 KETERANGAN_EN = {"very": "sangat", "really": "sangat", "too": "terlalu",
                  "also": "juga", "just": "hanya", "only": "hanya",
                  "always": "selalu", "often": "sering",
@@ -1221,7 +1226,17 @@ def _gabung_kata(kode, toks):
 def _normalisasi_en(toks):
     """Input bahasa Inggris: bentuk kolokial -> baku + buang kelas tutup yang
     TIDAK ada padanannya di Indonesia [artikel a/an/the · kopula am/is/are —
-    Indonesia zero-kopula] · 'to' infinitif setelah modal dibuang."""
+    Indonesia zero-kopula] · 'to' infinitif setelah modal dibuang ·
+    dummy 'it is dangerous' -> 'it' dibuang BERSAMA kopula [zero-subjek]."""
+    hasil0 = []
+    i0 = 0
+    while i0 < len(toks):
+        if toks[i0].lower() in ("it",) and i0 + 1 < len(toks) and                 toks[i0 + 1].lower() in ("is", "are", "was", "were", "'s"):
+            i0 += 1              # buang dummy 'it'; kopula dibuang aturan biasa
+            continue
+        hasil0.append(toks[i0])
+        i0 += 1
+    toks = hasil0
     GABUNG = {"wanna": ["want", "to"], "gonna": ["going", "to"], "gotta": ["got", "to"],
               "lemme": ["let", "me"], "gimme": ["give", "me"], "kinda": ["kind", "of"],
               # negasi berkontraksi -> 'not' [nanti -> 'tidak']
@@ -1464,6 +1479,27 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     kata.append(("kata benda", ISTILAH_EN[lw2]))
                     i += 1
                     continue
+                if lw2 in KONJUNGSI_EN:
+                    kata.append(("kata sambung", KONJUNGSI_EN[lw2]))
+                    i += 1
+                    continue
+                if lw2 == "to":                 # infinitive 'to swim' -> drop; arah -> ke
+                    nxt = toks[i + 1].lower() if i + 1 < len(toks) else ""
+                    nk = _kunci("en", nxt)
+                    arn = re.sub(r"\s*\([^)]*\)", "",
+                                 str(bank.get(nk, ("", ""))[1])).split(",")[0].strip().lower() if bank else ""
+                    if nxt and (nxt in VERBA_TUTUP_EN or arn in VERBA_ID or
+                                any(a in VERBA_TUTUP_EN for a in _lemma_en(nxt))):
+                        i += 1
+                        continue
+                    kata.append(("kata depan", "ke"))
+                    i += 1
+                    continue
+                if lw2 == "it":                 # dummy 'it is dangerous' -> drop
+                    nxt = toks[i + 1].lower() if i + 1 < len(toks) else ""
+                    if nxt in ("is", "are", "was", "were"):
+                        i += 1
+                        continue
                 if lw2 in KETERANGAN_EN:
                     kata.append(("kata keterangan", KETERANGAN_EN[lw2]))
                     i += 1
