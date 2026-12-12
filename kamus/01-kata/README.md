@@ -1,44 +1,45 @@
-# Kata — Lapisan 1 (bank kata bermakna)
+# 01 — KATA (bank kata bermakna)
 
-> **Aturan bank (2026-12-12): hanya baris BERMakna.** 'Bermakna' = punya **Arti**
-> (bahasa sumber) ATAU merupakan **bahasa sasaran** (Indonesia: Kata+Frek = isi
-> berarti, kolom Arti memang `—` karena maknanya dirinya sendiri). Mesin terjemahan
-> membaca kolom Arti; baris lain tanpa nilai tidak disimpan di sini. Kata + Frek penuh (**1.405.156 baris, 14 bahasa**) ada di
-> [`../05-perluasan-frekuensi/inventaris-<lang>.txt`](../05-perluasan-frekuensi/) —
-> itulah antrean kerja & tier (T1 ≤ 10.000 · T2 ≤ 100.000 · T3 sisanya).
+**Peran**: bank kata utama — **hanya baris BERMakna** (punya Arti). Mesin
+terjemahan membaca kolom Arti untuk semua pasangan bahasa (langsung + arah
+terbalik). Kata + Frek penuh (1.513.692 baris) ada di `../05-perluasan-frekuensi/`.
 
-Format baris: `| № | Kata | Romanisasi | Arti | Frek |` — urut abjad · nomor lanjut
-antar file · **maks 20.000 baris/file** · **tanpa potong**.
+## Format baris
+
+`| № | Kata | Romanisasi | Arti | Frek |` — urut abjad · nomor lanjut antar
+file · **maks 20.000 baris/file · tanpa kata terpotong** (aturan operator:
+1 file jangan sampai penuh 50.000; kata yang tidak muat dipindah ke file baru).
 - **Romanisasi** = output mesin (cache tampilan; buat ulang `../laboratorium/regen_rom.py`)
-- **Arti** = padanan Indonesia terkurasi — **tier bukti tertinggi** mesin; sumber bukti
-  di [`../03-arti-dan-bukti/`](../03-arti-dan-bukti/)
-- **Frek** = peringkat frekuensi korpus
+- **Arti** = padanan **Indonesia** terkurasi, satu makna tunggal — tier bukti
+  tertinggi mesin; jejak bukti di `../03-arti-dan-bukti/`
+- **Frek** = peringkat frekuensi korpus (999999 = belum terhitung)
 
-## Isi per bahasa (20.654 baris bermakna — verifikasi disk 2026-12-12)
+## Isi — 51.210 baris bermakna · 14 bahasa
 
-| File | Bahasa | Baris berarti | Sumber arti |
+| Bahasa | Baris | Bahasa | Baris |
 |---|---|---|---|
-| [`japanese-1.md`](japanese-1.md) | Jepang (`ja`) | 4.768 | kurasi + kandidat POS |
-| [`malay-1.md`](malay-1.md) | Melayu (`ms`) | 4.184 | kurasi + WordNet-ID (87,6%) |
-| [`chinese-1.md`](chinese-1.md) | Tionghoa (`zh`) | 3.414 | kurasi + WordNet-ID (88,5%) |
-| [`korean-1.md`](korean-1.md) | Korea (`ko`) | 3.266 | kurasi + kandidat POS |
-| [`russian-1.md`](russian-1.md) | Rusia (`ru`) | 1.033 | kurasi + kandidat |
-| [`vietnamese-1.md`](vietnamese-1.md) | Vietnam (`vi`) | 1.032 | kurasi + kandidat |
-| [`burmese-1.md`](burmese-1.md) | Burma (`my`) | 915 | glosa-persis Wiktionary |
-| [`khmer-1.md`](khmer-1.md) | Khmer (`km`) | 816 | glosa-persis Wiktionary |
-| [`thai-1.md`](thai-1.md) | Thailand (`th`) | 275 | kurasi + kandidat |
-| [`english-1.md`](english-1.md) | Inggris (`en`) | 214 | padanan EN→ID |
-| [`tetum-1.md`](tetum-1.md) | Tetum (`tet`) | 192 | Swadesh Wiktionary × Swadesh Indonesia |
-| [`lao-1.md`](lao-1.md) | Laos (`lo`) | 171 | glosa-persis Wiktionary |
-| [`tagalog-1.md`](tagalog-1.md) | Tagalog (`tl`) | 374 | kurasi + kandidat |
-| [`indonesian-1.md`](indonesian-1.md) | Indonesia (`id`) | 0 — bahasa sasaran | maknanya dirinya sendiri |
+| [`indonesian`](indonesian-1.md) (`id`) | 30.069 | [`burmese`](burmese-1.md) (`my`) | 950 |
+| [`japanese`](japanese-1.md) (`ja`) | 4.797 | [`khmer`](khmer-1.md) (`km`) | 858 |
+| [`malay`](malay-1.md) (`ms`) | 4.196 | [`tagalog`](tagalog-1.md) (`tl`) | 390 |
+| [`chinese`](chinese-1.md) (`zh`) | 3.443 | [`english`](english-1.md) (`en`) | 350 |
+| [`korean`](korean-1.md) (`ko`) | 3.315 | [`thai`](thai-1.md) (`th`) | 307 |
+| [`russian`](russian-1.md) (`ru`) | 1.062 | [`lao`](lao-1.md) (`lo`) | 211 |
+| [`vietnamese`](vietnamese-1.md) (`vi`) | 1.053 | [`tetum`](tetum-1.md) (`tet`) | 209 |
 
-## Alur pertumbuhan (mutu > kuantitas — ambang operator >80%)
+Indonesia = bahasa sasaran (Kata+Frek; Arti dirinya sendiri).
 
-1. Kandidat masuk [`../03-arti-dan-bukti/mesin/`](../03-arti-dan-bukti/mesin/) sebagai **PERLU VERIFIKASI**
-2. Lolos ambang terukur / kurasi penutur → `../laboratorium/isi_arti.py` **membuat
-   baris baru** dari antrean tier-1 di inventaris
+## Alur pertumbuhan (ambang operator: mutu >80%, bukan kuantitas)
+
+1. Kandidat masuk `../03-arti-dan-bukti/mesin/` sebagai **PERLU VERIFIKASI**
+2. Lolos ambang terukur / konfirmasi penutur → `../laboratorium/isi_arti.py` membuat baris baru
 3. Ambig → daftar verifikasi (`../laboratorium/perbarui_bank.py`) → ulangi langkah 2
+4. Baris kosong arti **tidak disimpan** — bank 100% bermakna
 
-Sumber + lisensi + riwayat penggabungan multi-sumber: [`sumber-kata.md`](sumber-kata.md) ·
-keputusan lama: [`sumber-kata.md [bagian 5]`](sumber-kata.md [bagian 5]) (arsip).
+## Lain
+
+`sumber-kata.md` — sumber per kata, alur pemasukan, riwayat penggabungan
+multi-sumber, dan bagian 5 = antrean & arsip keputusan kandidat.
+
+## Konsumen
+
+`mesin/terjemahan.py` · `alat/uji_terjemahan.py` · `alat/uji_e2e.py` · `alat/deteksi_bocor.py`.
