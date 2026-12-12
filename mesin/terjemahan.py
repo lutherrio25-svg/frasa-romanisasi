@@ -120,15 +120,21 @@ KATA_BAKU = {
            "노래": "lagu", "목소리": "suara", "말": "kata", "밤": "malam",
            "꿈": "mimpi"},
 }
-ISTILAH_EN = {"superhero": "pahlawan super", "girlfriend": "pacar", "boyfriend": "pacar",
+ISTILAH_EN = {"paper": "kertas", "papers": "kertas", "news": "berita","superhero": "pahlawan super", "girlfriend": "pacar", "boyfriend": "pacar",
               "breakfast": "sarapan", "room": "kamar", "house": "rumah",
               "school": "sekolah", "water": "air", "friend": "teman"}
 MILIK_EN = {"my": "saya", "your": "kamu", "his": "dia", "her": "dia",
-            "our": "kita", "their": "mereka"}
+            "our": "kita", "their": "mereka",
+            "me": "saya", "him": "dia", "us": "kita", "them": "mereka",
+            "i": "saya", "you": "kamu", "we": "kita", "they": "mereka"}
 VERBA_TUTUP_ID_EN = {"ingin": "want", "mau": "want", "bisa": "can", "akan": "will",
                      "perlu": "need", "suka": "like", "harus": "must", "boleh": "may"}
 VERBA_TUTUP_EN = {"want": "mau", "like": "suka", "need": "perlu", "be": "jadi",
-                  "can": "bisa", "will": "akan", "would": "akan", "makan": "makan"}
+                  "can": "bisa", "will": "akan", "would": "akan", "makan": "makan",
+                  "swim": "berenang", "run": "lari", "sing": "menyanyi",
+                  "dance": "menari", "walk": "jalan", "write": "menulis",
+                  "work": "bekerja", "play": "bermain", "cry": "menangis",
+                  "smile": "tersenyum", "fly": "terbang", "sleep": "tidur"}
 PRONOMINA = {                            # fakta linguistik: penstabil POS konteks
     "th": {"ผม", "ฉัน", "เธอ", "เขา", "เรา", "คุณ", "กู", "หนู", "ดิฉัน", "พี่", "น้อง"},
     "ja": {"私", "わたし", "僕", "俺", "あなた", "君", "彼", "彼女", "我々", "みんな"},
@@ -831,6 +837,9 @@ def _reorder(kode, kata, target="id"):
                 blok.append(kata[i])
                 i += 1
             frasa.append(("K", blok))
+        elif g == "negasi":
+            frasa.append(("N", [kata[i]]))
+            i += 1
         elif g == "kata keterangan":
             frasa.append(("K", [kata[i]]))
             i += 1
@@ -867,7 +876,7 @@ def _reorder(kode, kata, target="id"):
                 r = "O" if n_np == 2 else "Pel"
         peran.append((r, blok))
     # 3) rakit menurut HUKUM pola: S+ | P | O | Pel | K
-    kelompok = {"S+": [], "S": [], "P": [], "O": [], "Pel": [], "K": []}
+    kelompok = {"S+": [], "S": [], "P": [], "O": [], "Pel": [], "K": [], "N": []}
     for r, blok in peran:
         kelompok.setdefault(r, []).append(blok)
     keluar = []
@@ -875,6 +884,11 @@ def _reorder(kode, kata, target="id"):
     for k in POLA_TARGET.get(target, POLA_TARGET["id"]):
         if k == "S":
             for blok in kelompok["S"] + kelompok["S+"]:   # subjek (+majemuk) dulu
+                keluar.extend(blok)
+        elif k == "P":
+            for blok in kelompok.get("N", []):   # negasi tepat sebelum predikat
+                keluar.extend(blok)
+            for blok in kelompok.get(k, []):
                 keluar.extend(blok)
         else:
             for blok in kelompok.get(k, []):
@@ -893,7 +907,15 @@ def _normalisasi_en(toks):
     TIDAK ada padanannya di Indonesia [artikel a/an/the · kopula am/is/are —
     Indonesia zero-kopula] · 'to' infinitif setelah modal dibuang."""
     GABUNG = {"wanna": ["want", "to"], "gonna": ["going", "to"], "gotta": ["got", "to"],
-              "lemme": ["let", "me"], "gimme": ["give", "me"], "kinda": ["kind", "of"]}
+              "lemme": ["let", "me"], "gimme": ["give", "me"], "kinda": ["kind", "of"],
+              # negasi berkontraksi -> 'not' [nanti -> 'tidak']
+              "dont": ["not"], "don't": ["not"], "doesnt": ["not"], "doesn't": ["not"],
+              "didnt": ["not"], "didn't": ["not"], "cant": ["not", "can"], "can't": ["not", "can"],
+              "wont": ["not", "will"], "won't": ["not", "will"],
+              "isnt": ["not"], "isn't": ["not"], "arent": ["not"], "aren't": ["not"],
+              "wasnt": ["not"], "werent": ["not"], "shouldnt": ["not", "should"],
+              "wouldnt": ["not", "would"], "couldnt": ["not", "could"],
+              "havent": ["not", "have"], "hasnt": ["not", "has"], "neednt": ["not", "need"]}
     BUANG = {"a", "an", "the", "am", "is", "are", "was", "were"}
     MODAL = {"want", "going", "need", "like", "try", "got", "let", "can", "will"}
     MILIK = {"my", "your", "his", "her", "our", "their"}   # posesif: 'my X' -> 'X my'
@@ -1071,7 +1093,42 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 i += 1
                 continue            # penanda struktural (は/を/เล่ม/은/이): POS menang
                                     # atas label nama (이=Lee, 은=Eun — homograf marga)
-            jenis = label.get(k) if label.get(k) in JANGAN_TERJEMAH else None
+            # kelas tutup (verba/istilah/posesif/negasi) DULUAN — nama tak boleh
+            # membajak kata umum ('Swim' = nama belakang di sensus, tapi kata kerja
+            # 'swim' harus tetap diterjemahkan)
+            if kode == "id" and target == "en":
+                v2 = VERBA_TUTUP_ID_EN.get(k.lower())
+                if v2:
+                    kata.append(("kata kerja", v2))
+                    i += 1
+                    continue
+            if kode == "en":
+                lw2 = k.lower()
+                if lw2 in VERBA_TUTUP_EN:
+                    kata.append(("kata kerja", VERBA_TUTUP_EN[lw2]))
+                    i += 1
+                    continue
+                if lw2 in ISTILAH_EN:
+                    kata.append(("kata benda", ISTILAH_EN[lw2]))
+                    i += 1
+                    continue
+                if lw2 in MILIK_EN:
+                    kata.append(("kata ganti", MILIK_EN[lw2]))
+                    i += 1
+                    continue
+                if lw2 in ("not", "no", "never", "nothing"):
+                    kata.append(("negasi", {"not": "tidak", "no": "tidak",
+                                            "never": "tidak pernah",
+                                            "nothing": "tidak ada"}[lw2]))
+                    i += 1
+                    continue
+            # penjaga nama: aksara TANPA huruf besar [ja/zh/ko/th/km/lo/my] ->
+            # lindungi apa adanya; aksara BERHURUF BESAR [Latin/Kiril] -> hanya
+            # bila ditulis kapital ['Tom' ya, 'swim' tidak — nama belakang yg
+            # berbentuk kata umum [Swim/White/Park] tidak boleh membajak)
+            TANPA_KAPITAL = ("ja", "zh", "ko", "th", "km", "lo", "my")
+            jenis = label.get(k) if (label.get(k) in JANGAN_TERJEMAH and
+                                     (kode in TANPA_KAPITAL or t[:1].isupper())) else None
             if jenis:
                 gol = g or _gol_urut(pos.get(k))
                 if gol not in ("kata benda", "kata kerja", "kata sifat", "kata keterangan"):
@@ -1103,6 +1160,12 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     continue
                 if lw in MILIK_EN:
                     kata.append(("kata ganti", MILIK_EN[lw]))
+                    i += 1
+                    continue
+                if lw in ("not", "no", "never", "nothing"):
+                    kata.append(("negasi", {"not": "tidak", "no": "tidak",
+                                            "never": "tidak pernah",
+                                            "nothing": "tidak ada"}[lw]))
                     i += 1
                     continue
             pro = next((PRONOMINA_ID[kode][v] for v in varian
@@ -1232,6 +1295,14 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
 def romanisasi_baris(teks: str, kode: str) -> str:
     try:
         from romanisasi import _romanize_local
+        if kode == "ja":
+            # kanji Jepang JANGAN jatuh ke jalur pinyin [Han = rute zh di
+            # _romanize_local] — ubah dulu ke pembacaan kana lalu romanisasi
+            try:
+                t2, _g2, _k2, hira = _ja_baca(teks)
+                teks = " ".join(h for h in hira if h) or teks
+            except Exception:
+                pass
         return _romanize_local(teks)
     except Exception:
         return teks
