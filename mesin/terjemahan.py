@@ -852,6 +852,10 @@ def tokenisasi(kode, teks):
         cocok = None
         for L in range(min(24, len(teks) - i), 0, -1):
             if norm(teks[i:i + L]) in lab:
+                # tolak fragmen DI DALAM suku kata: 'นคร' di 'ในครัว' / 'ปท'
+                # di 'ไปที่' [diikuti tanda kombinasi = bukan batas kata]
+                if i + L < len(teks) and unicodedata.category(teks[i + L]) in ("Mn", "Mc", "Me"):
+                    break
                 if kode in TANPA_KAPITAL_SEG:
                     cocok = L          # aksara tanpa batas kata: rentang bebas
                 elif teks[i:i + 1].isupper():

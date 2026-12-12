@@ -124,7 +124,7 @@ TH = {
  "เหนือ": "utara", "ใต้": "selatan", "ซ้าย": "kiri", "ขวา": "kanan",
  "ตรง": "lurus", "มุม": "sudut", "ขอบ": "tepi", "ศูนย์กลาง": "tengah",
  "ระยะทาง": "jarak", "น้ำหนัก": "berat", "ความเร็ว": "kecepatan",
- "หน่วย": "satuan", "โหล": "lusin",
+ "หน่วย": "satuan", "โหล": "lusin", "หนังสือ": "buku", "เรียนหนังสือ": "membaca", "ทำอาหาร": "memasak", "ไปมา": "pergi-datang", "เรียน": "belajar", "อาหาร": "makanan", "ครัว": "dapur", "ไป": "pergi", "กลับ": "kembali", "เข้า": "masuk", "ออก": "keluar", "ซื้อ": "membeli", "ขาย": "menjual", "ขอ": "meminta", "ถาม": "bertanya", "ตอบ": "menjawab", "เรียก": "memanggil", "พบ": "bertemu", "เสีย": "kehilangan", "หา": "mencari", "ใช้": "menggunakan", "เปิด": "membuka", "ปิด": "menutup", "เริ่ม": "mulai", "จบ": "selesai", "รอ": "menunggu", "นำ": "membawa", "เอา": "mengambil", "ให้": "memberi", "ทำ": "membuat",
 }
 
 BANK = {"lao": ("lo", LO), "tagalog": ("tl", TL), "thai": ("th", TH)}
