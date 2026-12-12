@@ -1,9 +1,6 @@
 # japanese — bank kata bermakna (Arti kurasi), bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor
-> berlanjut antar file. HANYA baris berarti (Arti != —) — kata tanpa
-> arti + tier Frek tinggal di `../05-perluasan-frekuensi/inventaris-japanese.txt`.
-> Arti menyusul = tambah baris baru [alur perbarui_bank].
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -1719,3059 +1716,3065 @@
 | 1710 | 七月 | qi yue qiyue | juli | 23839 |
 | 1711 | 万全 | wan quan wanquan | kesempurnaan | 8190 |
 | 1712 | 万能 | wan neng wanneng | universal | 7951 |
-| 1713 | 三つ | mitsu | tiga | 5174 |
-| 1714 | 三月 | san yue sanyue | maret | 14083 |
-| 1715 | 三角 | san jiao sanjiao | segitiga | 6832 |
-| 1716 | 三角州 | san jiao zhou sanjiao | kuala | 87261 |
-| 1717 | 三角形 | san jiao xing sanjiaoxing san jiaoxing sanjiao xing | segitiga | 15841 |
-| 1718 | 上司 | shang si shangsi | bos | 1922 |
-| 1719 | 上告 | shang gao shanggao | banding | 17924 |
-| 1720 | 上昇 | shang sheng | kenaikan | 2119 |
-| 1721 | 上着 | shang zhe | atas | 9616 |
-| 1722 | 上院 | shang yuan shangyuan | senat | 6834 |
-| 1723 | 上陸 | shang lu shanglu | pendaratan | 5176 |
-| 1724 | 下士官 | xia shi guan shiguan | bintara | 33004 |
-| 1725 | 下手 | xia shou xiashou | payah | 2508 |
-| 1726 | 下部 | xia bu xiabu | bawah | 6965 |
-| 1727 | 不一致 | bu yi zhi yizhi | kesenjangan | 19676 |
-| 1728 | 不作法 | bu zuo fa zuofa | perjalanan | 85831 |
-| 1729 | 不信 | bu xin | ketidakpercayaan | 9768 |
-| 1730 | 不倫 | bu lun bulun | zina | 3833 |
-| 1731 | 不公平 | bu gong ping gongping | ketidakadilan | 11996 |
-| 1732 | 不具 | bu ju buju | mutilasi | 64484 |
-| 1733 | 不動 | bu dong budong | teguh | 10585 |
-| 1734 | 不十分 | bu shi fen shifen | inadekuat | 6708 |
-| 1735 | 不味い | mazui | tawar | 14515 |
-| 1736 | 不在 | bu zai | ketidakhadiran | 5608 |
-| 1737 | 不妊 | bu ren | mandul | 15594 |
-| 1738 | 不安 | bu an bu'an | kekhawatiran | 981 |
-| 1739 | 不安定 | bu an ding anding | labil | 4402 |
-| 1740 | 不平等 | bu ping deng pingdeng | ketimpangan | 22405 |
-| 1741 | 不当 | bu dang budang | ketidakadilan | 7814 |
-| 1742 | 不思議 | bu si yi busiyi bu siyi busi yi | misteri | 1240 |
-| 1743 | 不敬 | bu jing | hujatan | 27682 |
-| 1744 | 不朽 | bu xiu buxiu | keabadian | 33006 |
-| 1745 | 不正 | bu zheng buzheng | ketidakadilan | 2870 |
-| 1746 | 不死 | bu si busi | keabadian | 16304 |
-| 1747 | 不毛 | bu mao | mandul | 17677 |
-| 1748 | 不祥事 | bu xiang shi buxiang | skandal | 10400 |
-| 1749 | 不義 | bu yi buyi | ketidakadilan | 44460 |
-| 1750 | 不自然 | bu zi ran ziran | abnormal | 9309 |
-| 1751 | 不謹慎 | bu jin shen bujinshen bu jinshen bujin shen | perjalanan | 13285 |
-| 1752 | 不運 | bu yun buyun | kesialan | 14727 |
-| 1753 | 不遜 | bu xun buxun | keangkuhan | 37984 |
-| 1754 | 与える | ataeru | beri, memberi | 1529 |
-| 1755 | 世 | shi | dunia | 1711 |
-| 1756 | 世代 | shi dai shidai | generasi | 1205 |
-| 1757 | 世界 | shi jie shijie | dunia | 90 |
-| 1758 | 両方 | liang fang | keduanya | 1751 |
-| 1759 | 両替 | liang ti | pertukaran | 16091 |
-| 1760 | 両生 | liang sheng | amfibi | 79019 |
-| 1761 | 両生類 | liang sheng lei | amfibi | 35295 |
-| 1762 | 並ぶ | narabu | antre | 4403 |
-| 1763 | 並列 | bing lie binglie | paralel | 14941 |
-| 1764 | 中世 | zhong shi | abad pertengahan | 3701 |
-| 1765 | 中傷 | zhong shang zhongshang | defamasi | 8743 |
-| 1766 | 中古 | zhong gu zhonggu | bekas | 2923 |
-| 1767 | 中子 | zhong zi zhongzi | pusat | 73981 |
-| 1768 | 中尉 | zhong wei zhongwei | letnan | 9618 |
-| 1769 | 中年 | zhong nian zhongnian | setengah baya | 8192 |
-| 1770 | 中庭 | zhong ting zhongting | lapangan | 14308 |
-| 1771 | 中東 | zhong dong zhongdong | timur tengah | 5946 |
-| 1772 | 中止 | zhong zhi zhongzhi | menghentikan | 1752 |
-| 1773 | 中毒 | zhong du zhongdu | keracunan | 3916 |
-| 1774 | 中途半端 | zhong tu ban duan zhongtu banduan | inkomplet | 7449 |
-| 1775 | 中間 | zhong jian zhongjian | tengah | 3486 |
-| 1776 | 中隊 | zhong dui zhongdui | kompi | 11634 |
-| 1777 | 串焼き | kushiyaki | kebab | 36415 |
-| 1778 | 丸い | marui | bulat | 9929 |
-| 1779 | 主張 | zhu zhang zhuzhang | tuduhan | 1061 |
-| 1780 | 主役 | zhu yi zhuyi | bintang | 4943 |
-| 1781 | 主意 | zhu yi zhuyi | ide | 42262 |
-| 1782 | 主教 | zhu jiao zhujiao | uskup | 14517 |
-| 1783 | 主権 | shuken | kedaulatan | 9170 |
-| 1784 | 主流 | zhu liu zhuliu | arus utama | 4944 |
-| 1785 | 主演 | zhu yan zhuyan | bintang | 3228 |
-| 1786 | 主題歌 | zhu ti ge zhuti | lagu tema | 5416 |
-| 1787 | 久しぶり | hisashiburi | lama tidak berjumpa | 1573 |
-| 1788 | 乗り場 | noriba | peron | 18913 |
-| 1789 | 乗り物 | norimono | kendaraan | 9020 |
-| 1790 | 乗り越える | norikoeru | mengatasi | 15599 |
-| 1791 | 乗り込む | norikomu | panel | 12927 |
-| 1792 | 乗る | noru | panel | 2289 |
-| 1793 | 九つ | kokonotsu | sembilan | 39299 |
-| 1794 | 九月 | jiu yue jiuyue | september | 21273 |
-| 1795 | 乞食 | qi shi qishi | pengemis | 14944 |
-| 1796 | 乱闘 | luan dou | tawuran | 11265 |
-| 1797 | 乳母 | ru mu rumu | pengasuh | 24145 |
-| 1798 | 乳糖 | ru tang rutang | laktosa | 40120 |
-| 1799 | 乳飲み子 | chinomi ko | bayi | 60616 |
-| 1800 | 乾かす | kawakasu | kering | 28295 |
-| 1801 | 乾く | kawaku | kering | 15159 |
-| 1802 | 乾杯 | qian bei qianbei | bersulang | 7578 |
-| 1803 | 乾燥 | qian zao qianzao | desikasi | 4239 |
-| 1804 | 予て | kanete | dulu | 95318 |
-| 1805 | 予め | arakajime | dulu | 11442 |
-| 1806 | 予備校 | yu bei xiao yubeixiao yu beixiao yubei xiao | bimbel | 11635 |
-| 1807 | 予審 | yu shen yushen | praperadilan | 78370 |
-| 1808 | 予感 | yu gan yugan | firasat | 3702 |
-| 1809 | 予期 | yu qi yuqi | harapan | 13289 |
-| 1810 | 予測 | yu ce yuce | prediksi | 2742 |
-| 1811 | 予約 | yu yue yuyue | pesanan | 747 |
-| 1812 | 予行 | yu xing yuxing | gladi | 24751 |
-| 1813 | 予防 | yu fang yufang | langkah pencegahan | 4162 |
-| 1814 | 事件 | shi jian shijian | kejadian | 264 |
-| 1815 | 事実 | jijitsu | kebenaran | 712 |
-| 1816 | 二つ | futatsu | dua | 1793 |
-| 1817 | 二月 | er yue eryue | februari | 20246 |
-| 1818 | 二進法 | er jin fa jinfa | biner | 88702 |
-| 1819 | 互い | tagai | saling | 7955 |
-| 1820 | 五つ | itsutsu | lima | 18187 |
-| 1821 | 五月 | wu yue wuyue | mei | 9312 |
-| 1822 | 五重塔 | wu zhong ta wuzhong | pagoda | 47694 |
-| 1823 | 井戸 | jing hu | sumur | 8453 |
-| 1824 | 亜流 | ya liu | peniru | 47219 |
-| 1825 | 亜鉛 | ya qian | seng | 14518 |
-| 1826 | 交わり | majiwari | persimpangan | 26004 |
-| 1827 | 交代 | jiao dai jiaodai | giliran | 3628 |
-| 1828 | 交感 | jiao gan jiaogan | empati | 67390 |
-| 1829 | 交際 | jiao ji jiaoji | persahabatan | 4505 |
-| 1830 | 京都 | jing du jingdu | kyoto | 767 |
-| 1831 | 亭主 | ting zhu tingzhu | suami | 23537 |
-| 1832 | 人 | ren | manusia | 10 |
-| 1833 | 人事 | ren shi renshi | sumber daya manusia | 3160 |
-| 1834 | 人参 | ren shen renshen | wortel | 11447 |
-| 1835 | 人口 | ren kou renkou | populasi | 1681 |
-| 1836 | 人形 | ren xing renxing | boneka | 2243 |
-| 1837 | 人材 | ren cai rencai | bahan | 3103 |
-| 1838 | 人権 | jinken | hak asasi manusia | 3770 |
-| 1839 | 人殺し | hitogoroshi | pembunuh | 10233 |
-| 1840 | 人物 | ren wu renwu | orang | 903 |
-| 1841 | 人生 | ren sheng rensheng | kehidupan | 400 |
-| 1842 | 人称 | ren cheng rencheng | orang | 38850 |
-| 1843 | 人種 | ren zhong renzhong | ras | 4315 |
-| 1844 | 人脈 | ren mai renmai | jaringan | 13291 |
-| 1845 | 人質 | ren zhi renzhi | sandera | 6156 |
-| 1846 | 人道 | ren dao | trotoar | 14311 |
-| 1847 | 今夜 | jin ye jinye | nanti malam | 1923 |
-| 1848 | 今後 | jin hou | untuk kedepannya | 924 |
-| 1849 | 今日 | jin ri jinri | hari ini | 127 |
-| 1850 | 今晩 | jin wan | nanti malam | 9175 |
-| 1851 | 仏塔 | fo ta | pagoda | 62816 |
-| 1852 | 仏教 | fo jiao | agama buddha | 5248 |
-| 1853 | 仕様 | shi yang | spesifikasi | 1172 |
-| 1854 | 仕留める | shitomeru | tas | 29338 |
-| 1855 | 仕立て屋 | shitateya | penjahit | 39305 |
-| 1856 | 付く | tsuku | melekat | 4506 |
-| 1857 | 付加 | fu jia fujia | penambahan | 8321 |
-| 1858 | 仙人 | xian ren xianren | resi | 16308 |
-| 1859 | 仙女 | xian nv xiannv | peri | 62266 |
-| 1860 | 代替 | dai ti daiti | pengganti | 5177 |
-| 1861 | 代表 | dai biao daibiao | wakil | 565 |
-| 1862 | 仮装 | fan zhuang | kostum | 10404 |
-| 1863 | 仮説 | fan shuo | hipotesis | 7089 |
-| 1864 | 仲裁 | zhong cai zhongcai | arbitrase | 18435 |
-| 1865 | 伍長 | wu zhang wuzhang | kopral | 23540 |
-| 1866 | 休み | yasumi | istirahat | 1315 |
-| 1867 | 休む | yasumu | beristirahat | 5949 |
-| 1868 | 休会 | xiu hui xiuhui | penangguhan | 47226 |
-| 1869 | 休日 | xiu ri xiuri | liburan | 2510 |
-| 1870 | 休業 | xiu ye xiuye | reses | 8886 |
-| 1871 | 休止 | xiu zhi xiuzhi | dormansi | 7337 |
-| 1872 | 会期 | hui qi huiqi | sesi | 17229 |
-| 1873 | 会計 | hui ji huiji | akunting | 3990 |
-| 1874 | 会計士 | hui ji shi huijishi hui jishi huiji shi | akuntan | 11640 |
-| 1875 | 伝える | tsutaeru | menyampaikan | 2405 |
-| 1876 | 伝染 | yun ran | infeksi | 11837 |
-| 1877 | 伝言 | yun yan | pesan | 14521 |
-| 1878 | 伝記 | yun ji | biografi | 19944 |
-| 1879 | 伝送 | yun song | ongkir | 18920 |
-| 1880 | 伸展 | shen zhan shenzhan | ekstensi | 43571 |
-| 1881 | 位置 | wei zhi weizhi | tempat | 749 |
-| 1882 | 低い | hikui | kependekan (dari) | 1272 |
-| 1883 | 住持 | zhu chi zhuchi | abas | 84471 |
-| 1884 | 佐賀 | zuo he zuohe | saga | 4075 |
-| 1885 | 体制 | ti zhi tizhi | rezim | 1832 |
-| 1886 | 体型 | ti xing tixing | sosok | 5178 |
-| 1887 | 体系 | ti xi tixi | sistem | 7091 |
-| 1888 | 体育館 | ti yu guan tiyu | gimnasium | 7338 |
-| 1889 | 体質 | ti zhi tizhi | resam tubuh | 4317 |
-| 1890 | 体験 | taiken | pengalaman | 1114 |
-| 1891 | 何とか | nani to ka | anu | 2035 |
-| 1892 | 何処 | he chu | di mana | 3106 |
-| 1893 | 何時 | he shi heshi | kapan | 15371 |
-| 1894 | 余韻 | yu yun yuyun | bara | 15609 |
-| 1895 | 作り方 | tsukurikata | resep | 5951 |
-| 1896 | 作る | tsukuru | masak | 509 |
-| 1897 | 作戦 | zuo zhan | operasi | 1064 |
-| 1898 | 作者 | zuo zhe zuozhe | pengarang | 2744 |
-| 1899 | 使える | tsukaeru | berguna | 983 |
-| 1900 | 使徒 | shi tu shitu | rasul | 10766 |
-| 1901 | 使節 | shi jie shijie | wakil | 30019 |
-| 1902 | 例えば | tatoeba | misalnya | 1034 |
-| 1903 | 例外 | li wai liwai | pengecualian | 4076 |
-| 1904 | 依然として | izen to shite | masih | 12934 |
-| 1905 | 依頼 | yi lai | minta | 1380 |
-| 1906 | 価格 | si ge | harga | 807 |
-| 1907 | 侵す | okasu | menyusup | 39725 |
-| 1908 | 便乗 | bian cheng | oportunisme | 8458 |
-| 1909 | 便秘 | bian mi bianmi | sembelit | 5180 |
-| 1910 | 俗人 | su ren suren | awam | 79030 |
-| 1911 | 保存 | bao cun baocun | konservasi | 1243 |
-| 1912 | 保留 | bao liu baoliu | pesanan | 9315 |
-| 1913 | 保護 | bao hu baohu | perlindungan | 644 |
-| 1914 | 保険 | bao xian | asuransi | 1244 |
-| 1915 | 信任 | xin ren xinren | kepercayaan | 21544 |
-| 1916 | 信教 | xin jiao xinjiao | keyakinan | 35303 |
-| 1917 | 信用 | xin yong xinyong | kredit | 1452 |
-| 1918 | 信頼 | xin lai | kepercayaan | 1136 |
-| 1919 | 修築 | xiu zhu xiuzhu | renovasi | 87293 |
-| 1920 | 個人 | ge ren | orang | 294 |
-| 1921 | 個室 | ge shi geshi | sel | 5421 |
-| 1922 | 借り手 | karite | peminjam | 44477 |
-| 1923 | 借金 | jie jin jiejin | utang | 3231 |
-| 1924 | 値段 | zhi duan | harga | 1316 |
-| 1925 | 倫理 | lun li lunli | etika | 5099 |
-| 1926 | 偉い | erai | mulia | 5820 |
-| 1927 | 偉人 | wei ren weiren | besar | 12173 |
-| 1928 | 偉業 | wei ye weiye | kemenangan | 17687 |
-| 1929 | 偏頭痛 | pian tou tong piantou | migrain | 21862 |
-| 1930 | 停止 | ting zhi tingzhi | luring | 1208 |
-| 1931 | 停車場 | ting che chang tingchechang ting chechang tingche chang | stasiun | 48629 |
-| 1932 | 健忘症 | jian wang zheng jianwangzheng jian wangzheng jianwang zheng | amnesia | 62824 |
-| 1933 | 側室 | ce shi ceshi | selir | 47234 |
-| 1934 | 側溝 | ce gou cegou | parit | 31833 |
-| 1935 | 偽る | itsuwaru | selingkuh | 41840 |
-| 1936 | 偽善 | wei shan weishan | kemunafikan | 14525 |
-| 1937 | 傀儡 | kui lei kuilei | boneka | 16804 |
-| 1938 | 傑作 | jie zuo jiezuo | mahakarya | 5954 |
-| 1939 | 備蓄 | bei xu beixu | saham | 14094 |
-| 1940 | 傭兵 | yong bing yongbing | tentara bayaran | 8461 |
-| 1941 | 傲慢 | ao man aoman | keangkuhan | 9468 |
-| 1942 | 債券 | zhai quan zhaiquan | obligasi | 19426 |
-| 1943 | 傷つく | kizutsuku | terluka | 11453 |
-| 1944 | 傷つける | kizutsukeru | melukai | 10596 |
-| 1945 | 傷跡 | shang ji shangji | bekas luka | 16562 |
-| 1946 | 傾き | katamuki | bukit | 16563 |
-| 1947 | 働く | hataraku | bekerja | 1798 |
-| 1948 | 僕ら | bokura | kita | 4077 |
-| 1949 | 僕達 | bokutachi | kita | 13499 |
-| 1950 | 優しい | yasashii | baik | 1713 |
-| 1951 | 優先 | you xian youxian | prioritas | 1644 |
-| 1952 | 優勝 | you sheng yousheng | kejuaraan | 1245 |
-| 1953 | 元帥 | yuan shuai yuanshuai | marsekal | 12177 |
-| 1954 | 元素 | yuan su yuansu | atom | 13296 |
-| 1955 | 兄貴 | xiong gui xionggui | bung | 4862 |
-| 1956 | 兆候 | zhao hou zhaohou | gejala | 13890 |
-| 1957 | 先んじる | sakinjiru | anterior | 86559 |
-| 1958 | 先例 | xian li xianli | preseden | 27696 |
-| 1959 | 先入観 | xian ru guan | prasangka | 16805 |
-| 1960 | 先端 | xian duan xianduan | ujung | 6487 |
-| 1961 | 光合成 | guang he cheng hecheng | fotosintesis | 21007 |
-| 1962 | 光学 | guang xue guangxue | optika | 8750 |
-| 1963 | 光沢 | koutaku | kilau | 15169 |
-| 1964 | 光線 | guang xian guangxian | sinar | 11112 |
-| 1965 | 免れる | manugareru | kabur | 22686 |
-| 1966 | 免疫 | mian yi mianyi | imunitas | 5250 |
-| 1967 | 免許 | mian xu mianxu | lisensi | 2354 |
-| 1968 | 免責 | mian ze mianze | imunitas | 16316 |
-| 1969 | 入り口 | iriguchi | gerbang | 5325 |
-| 1970 | 入り江 | irie | cekungan | 29350 |
-| 1971 | 入る | hairu | masuk | 587 |
-| 1972 | 入れ替え | irekae | giliran | 6488 |
-| 1973 | 入れ物 | iremono | kotak | 29685 |
-| 1974 | 入力 | ru li ruli | memasukkan | 2192 |
-| 1975 | 入口 | ru kou rukou | jalan masuk | 5717 |
-| 1976 | 入植 | ru zhi ruzhi | imigrasi | 22155 |
-| 1977 | 入滅 | ru mie rumie | nirwana | 68640 |
-| 1978 | 入金 | ru jin rujin | pembayaran | 9936 |
-| 1979 | 入院 | ru yuan ruyuan | hospitalisasi | 3302 |
-| 1980 | 全て | subete | semua | 328 |
-| 1981 | 全然 | quan ran quanran | sama sekali | 530 |
-| 1982 | 全裸 | quan luo quanluo | telanjang bulat | 4864 |
-| 1983 | 八つ | yatsu | delapan | 14954 |
-| 1984 | 八月 | ba yue bayue | agustus | 17932 |
-| 1985 | 公園 | gong yuan gongyuan | taman | 1173 |
-| 1986 | 公平 | gong ping gongping | keadilan | 5327 |
-| 1987 | 公正 | gong zheng gongzheng | keadilan | 5955 |
-| 1988 | 公爵 | gong jue gongjue | adipati | 15613 |
-| 1989 | 公転 | gong zhuan | revolusi | 38005 |
-| 1990 | 六つ | mutsu | enam | 22156 |
-| 1991 | 六月 | liu yue liuyue | juni | 22157 |
-| 1992 | 共和 | gong he gonghe | republikanisme | 3994 |
-| 1993 | 共存 | gong cun gongcun | koeksistensi | 9779 |
-| 1994 | 共感 | gong gan gonggan | empati | 4242 |
-| 1995 | 共生 | gong sheng gongsheng | simbiosis | 13301 |
-| 1996 | 共産党 | gong chan dang | partai komunis | 3555 |
-| 1997 | 共謀 | gong mou gongmou | kolusi | 7960 |
-| 1998 | 共通 | gong tong gongtong | umum | 1870 |
-| 1999 | 共食い | tomogui | kanibalisme | 24763 |
-| 2000 | 共鳴 | gong ming gongming | empati | 15858 |
-| 2001 | 兵器 | bing qi bingqi | senjata | 1833 |
-| 2002 | 兵法 | bing fa bingfa | strategi | 25713 |
-| 2003 | 兵站 | bing zhan bingzhan | logistik | 30032 |
-| 2004 | 兵舎 | bing she | barak | 29017 |
-| 2005 | 其処 | qi chu | di sana, di situ | 26696 |
-| 2006 | 内科 | nei ke neike | penyakit dalam | 7961 |
-| 2007 | 内臓 | nei zang | visera | 7217 |
-| 2008 | 内部 | nei bu neibu | dalam | 1413 |
-| 2009 | 円弧 | yuan hu yuanhu | busur | 50035 |
-| 2010 | 円柱 | yuan zhu yuanzhu | silinder | 36813 |
-| 2011 | 円錐 | yuan zhui yuanzhui | kerucut | 37220 |
-| 2012 | 再び | futatabi | lagi | 1612 |
-| 2013 | 再度 | zai du zaidu | lagi | 4167 |
-| 2014 | 冒す | okasu | menodai | 51930 |
-| 2015 | 写し | utsushi | duplikat | 10242 |
-| 2016 | 写す | utsusu | salin | 27350 |
-| 2017 | 写本 | xie ben xieben | naskah | 32635 |
-| 2018 | 冥王星 | ming wang xing mingwangxing ming wangxing mingwang xing | pluto | 27699 |
-| 2019 | 冷たい | tsumetai | dingin | 3837 |
-| 2020 | 冷戦 | leng zhan | perang dingin | 9780 |
-| 2021 | 冷遇 | leng yu lengyu | diskriminasi | 29687 |
-| 2022 | 凄い | sugoi | besar | 964 |
-| 2023 | 凌ぐ | shinogu | melampaui | 25717 |
-| 2024 | 凍る | kooru | beku, membeku | 21012 |
-| 2025 | 処罰 | chu fa | hukuman | 9028 |
-| 2026 | 凱旋 | kai xuan kaixuan | kemenangan | 13703 |
-| 2027 | 凹面 | ao mian aomian | cekung | 75882 |
-| 2028 | 出かける | dekakeru | jalan keluar | 6492 |
-| 2029 | 出だし | dedashi | mulai | 15861 |
-| 2030 | 出る | deru | jalan keluar | 345 |
-| 2031 | 出会い | deai | pertemuan | 768 |
-| 2032 | 出口 | chu kou chukou | jalan keluar | 4406 |
-| 2033 | 出版 | chu ban chuban | penerbitan | 1755 |
-| 2034 | 出生 | chu sheng chusheng | kelahiran | 7962 |
-| 2035 | 出発 | chu fa | keberangkatan | 2565 |
-| 2036 | 出願 | chu yuan chuyuan | pendaftaran | 12182 |
-| 2037 | 函数 | han shu hanshu | fungsi | 59052 |
-| 2038 | 刃傷 | ren shang renshang | pembantaian | 68647 |
-| 2039 | 分かり | wakari | pengertian | 879 |
-| 2040 | 分かれる | wakareru | memisahkan | 10096 |
-| 2041 | 分割 | fen ge fenge | divisi | 4408 |
-| 2042 | 分化 | fen hua fenhua | turunan | 19431 |
-| 2043 | 分担 | fen dan fendan | saham | 10774 |
-| 2044 | 分数 | fen shu fenshu | pecahan | 23862 |
-| 2045 | 分析 | fen xi fenxi | analisis | 1488 |
-| 2046 | 分水 | fen shui fenshui | garpu | 51010 |
-| 2047 | 分泌 | fen mi fenmi | sekresi | 9782 |
-| 2048 | 分隊 | fen dui fendui | skuat | 17020 |
-| 2049 | 分離 | fen li fenli | resolusi | 3840 |
-| 2050 | 分類 | fen lei fenlei | klasifikasi | 3557 |
-| 2051 | 切っ掛け | kikkake | petunjuk | 29021 |
-| 2052 | 切る | kiru | potong, memotong | 3046 |
-| 2053 | 切れ | kire | jalur | 1137 |
-| 2054 | 刊行 | kan xing kanxing | penerbitan | 9030 |
-| 2055 | 刑事 | xing shi xingshi | detektif | 1382 |
-| 2056 | 列島 | lie dao liedao | kepulauan | 10246 |
-| 2057 | 初め | hajime | mulai | 1799 |
-| 2058 | 初心者 | chu xin zhe chuxinzhe chu xinzhe chuxin zhe | pemula | 2194 |
-| 2059 | 初恋 | chu lian chulian | cinta pertama | 8890 |
-| 2060 | 初期 | chu qi chuqi | arkais | 1489 |
-| 2061 | 判る | wakaru | kata | 11457 |
-| 2062 | 判例 | pan li panli | preseden | 11649 |
-| 2063 | 別に | betsu ni | nol | 1317 |
-| 2064 | 別れ | wakare | selamat tinggal | 1872 |
-| 2065 | 別れる | wakareru | putus | 7963 |
-| 2066 | 別荘 | bie zhuang | vila | 8202 |
-| 2067 | 到着 | dao zhe | kedatangan | 1414 |
-| 2068 | 到達 | dao da | kedatangan | 3997 |
-| 2069 | 制服 | zhi fu zhifu | seragam | 2566 |
-| 2070 | 制裁 | zhi cai zhicai | sanksi | 8325 |
-| 2071 | 刷毛 | shua mao shuamao | sikat | 52431 |
-| 2072 | 刺す | sasu | tusuk, menusuk | 10775 |
-| 2073 | 刺身 | ci shen cishen | sashimi | 8326 |
-| 2074 | 前例 | qian li qianli | preseden | 12374 |
-| 2075 | 前側 | qian ce qiance | hadapan | 43118 |
-| 2076 | 前提 | qian ti qianti | prasyarat | 2751 |
-| 2077 | 前方 | qian fang qianfang | maju | 7456 |
-| 2078 | 前立腺 | qian li xian qianlixian qian lixian qianli xian | prostat | 13894 |
-| 2079 | 前者 | qian zhe qianzhe | terdahulu | 6260 |
-| 2080 | 前記 | qian ji qianji | tersebut | 23556 |
-| 2081 | 前髪 | qian fa | poni | 10413 |
-| 2082 | 剥ぐ | hagu | jalur | 50544 |
-| 2083 | 剥奪 | bo duo boduo | divestasi | 11116 |
-| 2084 | 副作用 | fu zuo yong fuzuoyong fu zuoyong fuzuo yong | efek samping | 5825 |
-| 2085 | 副官 | fu guan fuguan | letnan | 15616 |
-| 2086 | 副食 | fu shi fushi | lauk | 83755 |
-| 2087 | 割る | wareru | belah, membelah | 10778 |
-| 2088 | 割れる | wareru | patah | 14959 |
-| 2089 | 割れ目 | wareme | keretakan | 25061 |
-| 2090 | 割合 | ge he gehe | angka | 3430 |
-| 2091 | 創り出す | tsukuridasu | menciptakan | 30764 |
-| 2092 | 創作 | chuang zuo chuangzuo | penciptaan | 2514 |
-| 2093 | 創立 | chuang li chuangli | yayasan | 10599 |
-| 2094 | 創造 | chuang zao chuangzao | penciptaan | 2932 |
-| 2095 | 劇場 | ju chang juchang | teater | 1533 |
-| 2096 | 力士 | li shi lishi | pesumo | 9941 |
-| 2097 | 力学 | li xue lixue | mekanika | 14317 |
-| 2098 | 力説 | li shuo | stres | 25722 |
-| 2099 | 功夫 | gong fu gongfu | kungfu | 68040 |
-| 2100 | 加入 | jia ru jiaru | akresi | 3431 |
-| 2101 | 加盟 | jia meng jiameng | akresi | 5330 |
-| 2102 | 劣る | otoru | buruk | 12375 |
-| 2103 | 助産婦 | zhu chan fu | bidan | 49086 |
-| 2104 | 労務者 | lao wu zhe wuzhe | buruh | 96959 |
-| 2105 | 勃興 | bo xing boxing | kelahiran | 42286 |
-| 2106 | 勇気 | yuuki | keberanian | 2407 |
-| 2107 | 勇者 | yong zhe yongzhe | pahlawan | 4949 |
-| 2108 | 動かす | ugokasu | pindah | 4244 |
-| 2109 | 動く | ugoku | pindah | 1874 |
-| 2110 | 動力 | dong li dongli | energi | 9943 |
-| 2111 | 動機 | dong ji dongji | motivasi | 4789 |
-| 2112 | 動物 | dong wu dongwu | binatang | 717 |
-| 2113 | 動議 | dong yi dongyi | mosi | 27031 |
-| 2114 | 勘定 | kan ding kanding | bon | 11847 |
-| 2115 | 勘弁 | kan bian kanbian | grasi | 4412 |
-| 2116 | 勘違い | kanchigai | kesalahpahaman | 2683 |
-| 2117 | 務め | tsutome | jawa | 4171 |
-| 2118 | 勝ち | kachi | kemenangan | 1138 |
-| 2119 | 勝つ | katsu | menang | 3047 |
-| 2120 | 勝利 | sheng li shengli | kemenangan | 1009 |
-| 2121 | 勝手 | sheng shou shengshou | dapur | 880 |
-| 2122 | 勝算 | sheng suan shengsuan | kemungkinan | 32213 |
-| 2123 | 勝者 | sheng zhe shengzhe | pemenang | 8753 |
-| 2124 | 勢力 | shi li shili | kekuasaan | 2820 |
-| 2125 | 勤勉 | qin mian qinmian | ketekunan | 18447 |
-| 2126 | 勧める | susumeru | menasihati | 12549 |
-| 2127 | 匂う | niou | berbau | 48647 |
-| 2128 | 包囲 | bao tong | pengepungan | 6493 |
-| 2129 | 化学 | hua xue huaxue | kimia | 2456 |
-| 2130 | 化石 | hua shi huashi | fosil | 8754 |
-| 2131 | 化身 | hua shen huashen | inkarnasi | 19435 |
-| 2132 | 北方 | bei fang beifang | utara | 12376 |
-| 2133 | 北朝鮮 | bei chao xian beichao | korea utara | 2685 |
-| 2134 | 北東 | bei dong beidong | timur laut | 9630 |
-| 2135 | 北海道 | bei hai dao beihaidao bei haidao beihai dao | hokkaido | 881 |
-| 2136 | 北米 | bei mi beimi | amerika utara | 7593 |
-| 2137 | 北西 | bei xi beixi | barat laut | 9032 |
-| 2138 | 区別 | qu bie qubie | diskriminasi | 3632 |
-| 2139 | 医学 | yi xue yixue | kedokteran | 3363 |
-| 2140 | 医師 | yi shi yishi | dokter | 1648 |
-| 2141 | 医者 | yi zhe yizhe | dokter | 2457 |
-| 2142 | 医薬品 | yi yao pin yaopin | obat | 6602 |
-| 2143 | 十一月 | shi yi yue shiyiyue shi yiyue shiyi yue | november | 36441 |
-| 2144 | 十二月 | shi er yue shi'eryue shi eryue shi'er yue | desember | 34162 |
-| 2145 | 十字 | shi zi shizi | silang | 18205 |
-| 2146 | 十字架 | shi zi jia shizijia shi zijia shizi jia | salib | 9631 |
-| 2147 | 十字路 | shi zi lu shizilu shi zilu shizi lu | persimpangan | 28011 |
-| 2148 | 十月 | shi yue shiyue | oktober | 25392 |
-| 2149 | 午後 | wu hou | sore | 1348 |
-| 2150 | 半導体 | ban dao ti bandaoti ban daoti bandao ti | semikonduktor | 9788 |
-| 2151 | 半島 | ban dao bandao | semenanjung | 9473 |
-| 2152 | 卑怯 | bei qie beiqie | kepengecutan | 7968 |
-| 2153 | 卓球 | zhuo qiu zhuoqiu | tenis meja | 5826 |
-| 2154 | 協会 | xie hui xiehui | perkumpulan | 1957 |
-| 2155 | 協議 | xie yi xieyi | konsultasi | 3921 |
-| 2156 | 南アフリカ | minamiafurika | afrika selatan | 9944 |
-| 2157 | 南方 | nan fang nanfang | selatan | 16327 |
-| 2158 | 南東 | nan dong nandong | tenggara | 11274 |
-| 2159 | 南瓜 | nan gua nangua | labu | 35683 |
-| 2160 | 南米 | nan mi nanmi | amerika selatan | 9184 |
-| 2161 | 単に | tanni | dataran | 2629 |
-| 2162 | 単一 | dan yi | tunggal | 11654 |
-| 2163 | 単体 | dan ti | simplêks | 5614 |
-| 2164 | 単科大学 | dan ke da xue daxue | kampus | 90112 |
-| 2165 | 単行本 | dan xing ben | tankobon | 6717 |
-| 2166 | 単語 | dan yu | kata | 3491 |
-| 2167 | 単音 | dan yin | fon | 57040 |
-| 2168 | 博物館 | bo wu guan bowu | museum | 3841 |
-| 2169 | 占める | shimeru | terhitung sekitar | 7223 |
-| 2170 | 占領 | zhan ling zhanling | pendudukan | 6842 |
-| 2171 | 卯月 | mao yue maoyue | april | 17695 |
-| 2172 | 印度 | yin du yindu | india | 47266 |
-| 2173 | 印税 | yin shui yinshui | royalti | 25069 |
-| 2174 | 危うい | ayaui | kritis | 18207 |
-| 2175 | 危機 | wei ji weiji | krisis | 1835 |
-| 2176 | 即ち | sunawachi | yaitu | 13709 |
-| 2177 | 即席 | ji xi jixi | instan | 19701 |
-| 2178 | 卵 | luan | telur | 1757 |
-| 2179 | 卵巣 | luan chao | ovarium | 24470 |
-| 2180 | 卸売 | xie mai | borong | 14108 |
-| 2181 | 厚い | atsui | tebal | 9789 |
-| 2182 | 厚紙 | hou zhi houzhi | karton | 36828 |
-| 2183 | 原住民 | yuan zhu min yuanzhumin yuan zhumin yuanzhu min | aborigin | 14746 |
-| 2184 | 原作 | yuan zuo yuanzuo | orisinal | 1578 |
-| 2185 | 原則 | yuan ze yuanze | prinsip | 3364 |
-| 2186 | 原子 | yuan zi yuanzi | atom | 5253 |
-| 2187 | 原文 | yuan wen yuanwen | orisinal | 13507 |
-| 2188 | 原点 | yuan dian yuandian | origo | 8327 |
-| 2189 | 原爆 | yuan bao yuanbao | bom atom | 6604 |
-| 2190 | 原理 | yuan li yuanli | prinsip | 4713 |
-| 2191 | 原画 | yuan hua yuanhua | mentah | 8328 |
-| 2192 | 原稿 | yuan gao yuangao | naskah | 5025 |
-| 2193 | 厨房 | chu fang chufang | dapur | 12553 |
-| 2194 | 厳しい | kibishii | parah | 1758 |
-| 2195 | 厳粛 | yan su | kubur | 32648 |
-| 2196 | 参議院 | can yi yuan canyiyuan can yiyuan canyi yuan | senat | 8468 |
-| 2197 | 又は | mata wa | atau | 3048 |
-| 2198 | 及び | oyobi | dan | 1036 |
-| 2199 | 友好 | you hao youhao | persahabatan | 7830 |
-| 2200 | 友情 | you qing youqing | persahabatan | 4870 |
-| 2201 | 友誼 | you yi youyi | persahabatan | 97676 |
-| 2202 | 双子 | shuang zi shuangzi | kembar | 3999 |
-| 2203 | 双方 | shuang fang shuangfang | keduanya | 5529 |
-| 2204 | 双書 | shuang shu shuangshu | perpustakaan | 52954 |
-| 2205 | 双眼鏡 | shuang yan jing shuangyan | teropong | 24775 |
-| 2206 | 反動 | fan dong fandong | reaksi | 9325 |
-| 2207 | 反映 | fan ying fanying | cerminan | 3633 |
-| 2208 | 反発 | fan fa | pemberontakan | 3634 |
-| 2209 | 反語 | fan yu fanyu | ironi | 56525 |
-| 2210 | 反響 | fan xiang fanxiang | gema | 8469 |
-| 2211 | 収益 | shou yi | pendapatan | 5829 |
-| 2212 | 取っ手 | totte | pegangan | 29033 |
-| 2213 | 取り引き | torihiki | transaksi | 14320 |
-| 2214 | 取り扱い | toriatsukai | penanganan | 6973 |
-| 2215 | 取り替え | torikae | pertukaran | 16329 |
-| 2216 | 取り替える | torikaeru | pengganti | 33048 |
-| 2217 | 取り消し | torikeshi | pembatalan | 9475 |
-| 2218 | 取引 | qu yin quyin | pekerjaan | 860 |
-| 2219 | 受け | uke | boti | 223 |
-| 2220 | 受ける | ukeru | menerima | 1037 |
-| 2221 | 受け付ける | uketsukeru | ambil | 25395 |
-| 2222 | 受け入れ | ukeire | akseptasi | 1683 |
-| 2223 | 受け入れる | ukeireru | menerima | 5254 |
-| 2224 | 受け取る | uketoru | menerima | 6368 |
-| 2225 | 受話器 | shou hua qi shouhuaqi shou huaqi shouhua qi | penerima | 33792 |
-| 2226 | 叢書 | cong shu congshu | perpustakaan | 41438 |
-| 2227 | 口 | kou | mulut | 379 |
-| 2228 | 口ひげ | kuchihige | kumis | 41865 |
-| 2229 | 口付け | kuchizuke | ciuman | 40560 |
-| 2230 | 口紅 | kou hong kouhong | lipstik | 14114 |
-| 2231 | 口述 | kou shu koushu | lisan | 44976 |
-| 2232 | 口頭 | kou tou koutou | lisan | 14965 |
-| 2233 | 口髭 | kou zi | kumis | 40974 |
-| 2234 | 古い | furui | lama, tua | 1209 |
-| 2235 | 古代 | gu dai gudai | antikuitas | 2988 |
-| 2236 | 句点 | ju dian judian | titik | 51489 |
-| 2237 | 叩き | tataki | kemoceng | 3842 |
-| 2238 | 叩く | tataku | pukul, memukul | 5432 |
-| 2239 | 召使い | meshitsukai | pembantu | 33055 |
-| 2240 | 可動 | ke dong kedong | mobilitas | 10107 |
-| 2241 | 可変 | kahen | variabel | 18209 |
-| 2242 | 可用性 | ke yong xing keyongxing ke yongxing keyong xing | ketersediaan | 54521 |
-| 2243 | 可笑しい | okashii | lucu | 24475 |
-| 2244 | 可算 | ke suan | terhitung | 66821 |
-| 2245 | 台北 | tai bei taibei | taipei | 10108 |
-| 2246 | 台所 | tai suo | dapur | 8470 |
-| 2247 | 台湾 | tai wan taiwan | taiwan | 1759 |
-| 2248 | 右 | you | kanan | 699 |
-| 2249 | 右手 | you shou youshou | tangan kanan | 5333 |
-| 2250 | 右翼 | you yi youyi | kanan | 7597 |
-| 2251 | 号外 | hao wai | ekstra | 27039 |
-| 2252 | 司会 | si hui sihui | pembawa acara | 6049 |
-| 2253 | 司教 | si jiao sijiao | uskup | 16579 |
-| 2254 | 合体 | he ti heti | inkorporasi | 4085 |
-| 2255 | 合併 | he bing | penggabungan | 7459 |
-| 2256 | 合図 | he tu | isyarat | 12755 |
-| 2257 | 合奏 | he zou hezou | konser | 25072 |
-| 2258 | 合法 | he fa hefa | legal | 5028 |
-| 2259 | 合計 | he ji heji | jumlah | 2459 |
-| 2260 | 同い年 | onaidoshi | sebaya | 15624 |
-| 2261 | 同志 | tong zhi tongzhi | kamerad | 7350 |
-| 2262 | 同意 | tong yi tongyi | persetujuan | 2037 |
-| 2263 | 同期 | tong qi tongqi | sinkronisasi | 4413 |
-| 2264 | 同質 | tong zhi tongzhi | homogen | 34940 |
-| 2265 | 同輩 | tong bei tongbei | sejawat | 60135 |
-| 2266 | 名 | ming | nama | 148 |
-| 2267 | 名付ける | nazukeru | menamai | 29369 |
-| 2268 | 名作 | ming zuo mingzuo | mahakarya | 4950 |
-| 2269 | 名刺 | ming ci mingci | kartu nama | 6608 |
-| 2270 | 名古屋 | ming gu wu mingguwu ming guwu minggu wu | nagoya | 905 |
-| 2271 | 名無し | nanashi | tak diketahui | 6721 |
-| 2272 | 名称 | ming cheng mingcheng | nama | 3492 |
-| 2273 | 名簿 | ming bu mingbu | daftar | 7833 |
-| 2274 | 名鑑 | ming jian mingjian | direktori | 28650 |
-| 2275 | 吐く | haku | muntah | 6609 |
-| 2276 | 君達 | jun da junda | kalian | 24780 |
-| 2277 | 否認 | fou ren fouren | penyangkalan | 15627 |
-| 2278 | 吸い込む | suikomu | bernafas | 25731 |
-| 2279 | 吸う | suu | hisap, menghisap | 6371 |
-| 2280 | 吸殻 | xi qiao | puntung | 50058 |
-| 2281 | 吸盤 | xi pan xipan | tolol | 29699 |
-| 2282 | 吸血鬼 | xi xue gui xixuegui xi xuegui xixue gui | vampir | 7714 |
-| 2283 | 吹く | fuku | tiup, meniup | 8756 |
-| 2284 | 告げる | tsugeru | mempengaruhi | 10110 |
-| 2285 | 告発 | gao fa | penuduhan | 4872 |
-| 2286 | 告白 | gao bai gaobai | pengakuan | 2754 |
-| 2287 | 告解 | gao jie gaojie | pengakuan | 59075 |
-| 2288 | 呟く | tsubuyaku | bergumam | 24781 |
-| 2289 | 周期 | zhou qi zhouqi | masa | 8329 |
-| 2290 | 周波数 | zhou bo shu zhoubo | frekuensi | 6266 |
-| 2291 | 呪い | noroi | kutuk | 4326 |
-| 2292 | 呪う | norou | kutuk | 28021 |
-| 2293 | 呪文 | zhou wen | mantra | 7463 |
-| 2294 | 呪縛 | zhou fu | kutuk | 19973 |
-| 2295 | 味 | wei | rasa | 655 |
-| 2296 | 味わう | ajiwau | rasa | 11466 |
-| 2297 | 味噌 | wei ceng | miso | 5186 |
-| 2298 | 味方 | wei fang weifang | sekutu | 2293 |
-| 2299 | 味覚 | mikaku | rasa | 11280 |
-| 2300 | 呻き | umeki | mendesah | 44979 |
-| 2301 | 呻く | umeku | mendesah | 81016 |
-| 2302 | 呼び出し | yobidashi | surat panggilan | 6610 |
-| 2303 | 和声 | he sheng | keselarasan | 48194 |
-| 2304 | 和平 | he ping heping | kedamaian | 12559 |
-| 2305 | 和服 | he fu hefu | kimono | 16116 |
-| 2306 | 和睦 | he mu hemu | kedamaian | 38890 |
-| 2307 | 咬傷 | yao shang yaoshang | gigit | 81018 |
-| 2308 | 品質 | pin zhi pinzhi | kualitas | 4414 |
-| 2309 | 商い | akinai | pekerjaan | 41874 |
-| 2310 | 商売 | shang mai | pekerjaan | 4716 |
-| 2311 | 商標 | shang biao shangbiao | merek dagang | 6723 |
-| 2312 | 問い合わせる | toiawaseru | mengarahkan | 36453 |
-| 2313 | 問う | tou | menuduh | 7715 |
-| 2314 | 問題 | wen ti wenti | masalah | 107 |
-| 2315 | 啓示 | qi shi | wahyu | 19712 |
-| 2316 | 啓蒙 | qi meng | pencerahan | 12758 |
-| 2317 | 喘息 | chuan xi chuanxi | asma | 14970 |
-| 2318 | 喧しい | yakamashii | rewel | 64540 |
-| 2319 | 喧嘩 | xuan hua xuanhua | tawuran | 2247 |
-| 2320 | 喫煙 | chi yan | merokok | 4717 |
-| 2321 | 嗅ぐ | kagu | bau, membau | 24175 |
-| 2322 | 嗅覚 | kyuukaku | penciuman | 17248 |
-| 2323 | 嘘つき | usotsuki | pembohong | 5833 |
-| 2324 | 噛む | kamu | gigit, menggigit | 10610 |
-| 2325 | 器具 | qi ju qiju | peranti | 7352 |
-| 2326 | 器官 | qi guan qiguan | organ | 12944 |
-| 2327 | 噴出 | pen chu penchu | erupsi | 12560 |
-| 2328 | 噴火 | pen huo penhuo | erupsi | 7227 |
-| 2329 | 噴火口 | pen huo kou huokou | kawah | 78421 |
-| 2330 | 四つ | yontsu | empat | 11854 |
-| 2331 | 四散 | si san sisan | diaspora | 34946 |
-| 2332 | 四月 | si yue siyue | april | 14325 |
-| 2333 | 四球 | si qiu siqiu | jalan | 12945 |
-| 2334 | 回る | mawaru | belok, berbelok | 5187 |
-| 2335 | 回帰 | hui gui | regresi | 10611 |
-| 2336 | 回廊 | hui lang huilang | koridor | 22708 |
-| 2337 | 回想 | hui xiang huixiang | memori | 13313 |
-| 2338 | 回戦 | hui zhan | pertandingan | 6724 |
-| 2339 | 回答 | hui da huida | jawaban | 2295 |
-| 2340 | 因子 | yin zi yinzi | faktor | 11661 |
-| 2341 | 因数 | yin shu yinshu | faktor | 46330 |
-| 2342 | 団体 | dantai | organisasi | 1067 |
-| 2343 | 団地 | danchi | proyek | 8758 |
-| 2344 | 囲い | kakoi | pagar | 13519 |
-| 2345 | 囲炉裏 | tong lu li | perapian | 41449 |
-| 2346 | 図録 | tu lu | atlas | 34535 |
-| 2347 | 固体 | gu ti guti | padat | 18701 |
-| 2348 | 固執 | gu zhi guzhi | kegigihan | 14761 |
-| 2349 | 固定 | gu ding guding | fiksasi | 1417 |
-| 2350 | 国内 | guo nei guonei | dalam negeri | 718 |
-| 2351 | 国勢調査 | guo shi diao zha guoshi | sensus | 30067 |
-| 2352 | 国庫 | guo ku guoku | perbendaharaan | 27372 |
-| 2353 | 国王 | guo wang guowang | raja | 4599 |
-| 2354 | 園芸 | yuan yun yuanyun | hortikultura | 11663 |
-| 2355 | 土 | tu | bumi | 1010 |
-| 2356 | 土下座 | tu xia zuo tuxia | sungkem | 8472 |
-| 2357 | 土俵 | tu biao | gelanggang | 11856 |
-| 2358 | 土台 | tu tai tutai | yayasan | 11469 |
-| 2359 | 土器 | tu qi tuqi | tembikar | 17251 |
-| 2360 | 土壌 | tu rang | tanah | 7970 |
-| 2361 | 土日 | tu ri turi | akhir pekan | 3844 |
-| 2362 | 土曜 | tu yao tuyao | sabtu | 3845 |
-| 2363 | 土曜日 | tu yao ri tuyaori tu yaori tuyao ri | sabtu | 3234 |
-| 2364 | 圧力 | ya li | tekanan | 3113 |
-| 2365 | 在位 | zai wei zaiwei | pemerintahan | 33436 |
-| 2366 | 在庫 | zai ku | inventaris | 4088 |
-| 2367 | 在所 | zai suo | keberadaan | 57569 |
-| 2368 | 地下鉄 | di xia zhi dixia | kereta api bawah tanah | 3781 |
-| 2369 | 地位 | di wei diwei | keadaan | 3638 |
-| 2370 | 地勢 | di shi dishi | topografi | 63975 |
-| 2371 | 地層 | di ceng diceng | strata | 20536 |
-| 2372 | 地面 | di mian dimian | darat | 4514 |
-| 2373 | 坂道 | ban dao bandao | lereng | 12195 |
-| 2374 | 均等 | jun deng jundeng | kesamaan | 15632 |
-| 2375 | 均質 | jun zhi junzhi | homogen | 36845 |
-| 2376 | 坑夫 | keng fu kengfu | penambang | 66836 |
-| 2377 | 埋める | umeru | urukan | 8213 |
-| 2378 | 埋め合わせる | umeawaseru | penawaran | 66309 |
-| 2379 | 城塞 | cheng sai chengsai | benteng | 25410 |
-| 2380 | 城壁 | cheng bi chengbi | tembok | 13127 |
-| 2381 | 埠頭 | bu tou butou | dermaga | 16585 |
-| 2382 | 培養 | pei yang peiyang | budaya | 11470 |
-| 2383 | 基質 | ji zhi jizhi | matriks | 42297 |
-| 2384 | 基金 | ji jin jijin | yayasan | 8214 |
-| 2385 | 堆肥 | dui fei duifei | kompos | 28328 |
-| 2386 | 報いる | mukuiru | menghadiahkan | 33065 |
-| 2387 | 報ずる | houzuru | laporan | 99418 |
-| 2388 | 報告 | bao gao baogao | laporan | 608 |
-| 2389 | 塔婆 | ta po tapo | pagoda | 74642 |
-| 2390 | 塗る | nuru | mencat | 6613 |
-| 2391 | 塗料 | tu liao tuliao | cat | 15404 |
-| 2392 | 塗装 | tu zhuang tuzhuang | mantel | 4329 |
-| 2393 | 塩 | yan | garam | 1879 |
-| 2394 | 塩っぱい | shoppai | asin | 65745 |
-| 2395 | 塩素 | yan su | klorin | 13904 |
-| 2396 | 塹壕 | qian hao qianhao | palung | 29706 |
-| 2397 | 増す | masu | menaikkan | 7971 |
-| 2398 | 増分 | zeng fen | menaikkan | 83126 |
-| 2399 | 増殖 | zeng zhi | proliferasi | 7602 |
-| 2400 | 士官 | shi guan shiguan | perwira | 8760 |
-| 2401 | 声 | sheng | suara | 196 |
-| 2402 | 声明 | sheng ming shengming | pernyataan | 5622 |
-| 2403 | 声調 | sheng diao shengdiao | nada | 77795 |
-| 2404 | 売り手 | urite | penjual | 21304 |
-| 2405 | 売上げ | uriage | gerbang | 25083 |
-| 2406 | 売掛金 | mai gua jin | piutang | 62316 |
-| 2407 | 売春 | mai chun | prostitusi | 6725 |
-| 2408 | 変える | kaeru | berpaling | 1580 |
-| 2409 | 変人 | henjin | miring | 11473 |
-| 2410 | 変位 | heni | perpindahan | 34539 |
-| 2411 | 変体 | hentai | varian | 57572 |
-| 2412 | 変換 | henkan | transformasi | 2302 |
-| 2413 | 変異 | heni | mutasi | 9039 |
-| 2414 | 変種 | henshu | varian | 38902 |
-| 2415 | 夕焼け | yuuyake | senja | 18461 |
-| 2416 | 夕食 | xi shi xishi | makan malam | 5834 |
-| 2417 | 外す | hazusu | jalur | 6499 |
-| 2418 | 外人 | wai ren wairen | orang asing | 8330 |
-| 2419 | 外傷 | wai shang waishang | trauma | 13129 |
-| 2420 | 外務省 | wai wu sheng waiwusheng wai wusheng waiwu sheng | kementerian luar negeri | 8629 |
-| 2421 | 外套 | wai tao waitao | mantel | 32240 |
-| 2422 | 外来 | wai lai wailai | eksotis | 7466 |
-| 2423 | 多い | ooi | banyak | 134 |
-| 2424 | 多幸 | duo xing duoxing | keberuntungan | 34954 |
-| 2425 | 多数 | duo shu duoshu | mayoritas | 838 |
-| 2426 | 夜 | ye | malam | 292 |
-| 2427 | 大きい | ookii | besar | 949 |
-| 2428 | 大丈夫 | da zhang fu dazhangfu da zhangfu dazhang fu | oke | 224 |
-| 2429 | 大人 | da ren daren | dewasa | 682 |
-| 2430 | 大切 | da qie daqie | penting | 736 |
-| 2431 | 大君 | da jun dajun | raja | 62863 |
-| 2432 | 大和 | da he | jepang | 3783 |
-| 2433 | 大国 | da guo daguo | kekuatan besar | 7838 |
-| 2434 | 大地 | da di dadi | darat | 5258 |
-| 2435 | 大学生 | da xue sheng daxuesheng da xuesheng daxue sheng | mahasiswa | 3168 |
-| 2436 | 大学院生 | da xue yuan sheng xueyuan | pascasarjana | 19444 |
-| 2437 | 大将 | da jiang dajiang | jenderal | 6170 |
-| 2438 | 大尉 | da wei dawei | kapten | 6726 |
-| 2439 | 大小 | da xiao daxiao | ukuran | 12762 |
-| 2440 | 大水 | da shui dashui | banjir | 55018 |
-| 2441 | 大火 | da huo dahuo | kebakaran | 36073 |
-| 2442 | 大統領 | da tong ling datongling da tongling datong ling | presiden | 790 |
-| 2443 | 大群 | da qun | awan | 22716 |
-| 2444 | 大臣 | da chen dachen | menteri | 1685 |
-| 2445 | 大都市 | da du shi dadushi da dushi dadu shi | kota raya | 9799 |
-| 2446 | 大門 | da men damen | gerbang | 11289 |
-| 2447 | 大阪 | oosaka | osaka | 331 |
-| 2448 | 大雨 | da yu dayu | hujan lebat | 6377 |
-| 2449 | 天上 | tian shang tianshang | langit | 23008 |
-| 2450 | 天敵 | tian di tiandi | pemangsa | 18465 |
-| 2451 | 天文台 | tian wen tai tianwentai tian wentai tianwen tai | observatorium | 24794 |
-| 2452 | 天王星 | tian wang xing tianwangxing tian wangxing tianwang xing | uranus | 44081 |
-| 2453 | 天秤 | tian cheng tiancheng | timbangan | 15411 |
-| 2454 | 天職 | tian zhi tianzhi | vokasi | 31181 |
-| 2455 | 天蓋 | tian gai tiangai | kubah | 45882 |
-| 2456 | 天頂 | tian ding tianding | zenit | 51515 |
-| 2457 | 太平洋 | tai ping yang taipingyang tai pingyang taiping yang | samudra pasifik | 5728 |
-| 2458 | 太股 | tai gu taigu | paha | 31876 |
-| 2459 | 太陽光 | tai yang guang taiyangguang tai yangguang taiyang guang | sinar matahari | 7839 |
-| 2460 | 夫人 | fu ren furen | istri | 3237 |
-| 2461 | 失う | ushinau | hilang | 4602 |
-| 2462 | 失せろ | usero | persetan | 48206 |
-| 2463 | 失業 | shi ye shiye | pengangguran | 6980 |
-| 2464 | 失神 | shi shen shishen | pingsan | 13523 |
-| 2465 | 失策 | shi ce shice | kesalahan | 21895 |
-| 2466 | 奇妙 | qi miao qimiao | aneh | 4791 |
-| 2467 | 奇跡 | qi ji qiji | mukjizat | 2516 |
-| 2468 | 奉公 | feng gong fenggong | jawa | 20542 |
-| 2469 | 契約 | qi yue qiyue | kontrak | 569 |
-| 2470 | 奢り | ogori | traktir | 30451 |
-| 2471 | 奢る | ogoru | traktir | 28032 |
-| 2472 | 奥行き | okuyuki | kedalaman | 21309 |
-| 2473 | 奪う | ubau | rampok | 6172 |
-| 2474 | 奪取 | duo qu duoqu | penyitaan | 17716 |
-| 2475 | 奮闘 | fen dou | ulet | 10261 |
-| 2476 | 女 | nv | perempuan, wanita | 149 |
-| 2477 | 女神 | nv shen nvshen | dewi | 4089 |
-| 2478 | 女装 | nv zhuang nvzhuang | berlintas-busana | 6503 |
-| 2479 | 好き | suki | suka | 79 |
-| 2480 | 如何 | ru he ruhe | bagaimana | 6379 |
-| 2481 | 如月 | ru yue | februari | 14333 |
-| 2482 | 妊娠 | ren shen renshen | kehamilan | 2086 |
-| 2483 | 妥協 | tuo xie tuoxie | kompromi | 7101 |
-| 2484 | 妨害 | fang hai fanghai | halangan | 3785 |
-| 2485 | 妬ましい | netamashii | cemburu | 47758 |
-| 2486 | 姉ちゃん | ane chan | kakak | 4792 |
-| 2487 | 始まる | hajimaru | mulai | 1419 |
-| 2488 | 始め | hajime | awal | 242 |
-| 2489 | 始める | hajimeru | mulai | 1178 |
-| 2490 | 委任 | wei ren weiren | mandat | 13324 |
-| 2491 | 姦通 | jian tong jiantong | zina | 49131 |
-| 2492 | 姿勢 | zi shi zishi | naratif | 2133 |
-| 2493 | 姿見 | zi jian zijian | cermin | 32250 |
-| 2494 | 威圧 | wei ya | paksaan | 14559 |
-| 2495 | 娶る | metoru | menikah | 98567 |
-| 2496 | 婚礼 | hun li hunli | pernikahan | 20817 |
-| 2497 | 婚約 | hun yue hunyue | pertunangan | 5190 |
-| 2498 | 婦人 | fu ren furen | puan | 4876 |
-| 2499 | 嫁ぐ | totsugu | menikah | 46358 |
-| 2500 | 嫌がる | iyagaru | enggan | 11290 |
-| 2501 | 嬉しい | ureshii | senang | 683 |
-| 2502 | 嬰児 | ying er | bayi | 77806 |
-| 2503 | 子 | zi | anak | 135 |
-| 2504 | 子孫 | zi sun zisun | keturunan | 6054 |
-| 2505 | 子宮 | zi gong zigong | rahim | 7358 |
-| 2506 | 子房 | zi fang zifang | ovarium | 80392 |
-| 2507 | 子種 | zi zhong zizhong | keturunan | 51525 |
-| 2508 | 字体 | zi ti ziti | fon | 26368 |
-| 2509 | 字形 | zi xing zixing | fon | 38915 |
-| 2510 | 季節 | ji jie jijie | musim | 2304 |
-| 2511 | 学び舎 | manabisha | sekolah | 56029 |
-| 2512 | 学会 | xue hui xuehui | akademi | 3498 |
-| 2513 | 学位 | xue wei xuewei | sarjana | 12565 |
-| 2514 | 学問 | xue wen xuewen | disiplin ilmu | 6852 |
-| 2515 | 学園 | xue yuan xueyuan | akademi | 1420 |
-| 2516 | 学士 | xue shi xueshi | sarjana | 23012 |
-| 2517 | 学寮 | xue liao | kampus | 69876 |
-| 2518 | 学期 | xue qi xueqi | semester | 7359 |
-| 2519 | 学級 | xue ji xueji | kelas | 10115 |
-| 2520 | 孫娘 | sun niang sunniang | cucu | 17963 |
-| 2521 | 安い | yasui | murah | 1117 |
-| 2522 | 安っぽい | yasuppoi | murahan | 18225 |
-| 2523 | 安価 | an si | murah | 6730 |
-| 2524 | 安全ピン | anzen pin | peniti | 42310 |
-| 2525 | 安売り | yasuuri | penjualan | 19187 |
-| 2526 | 安山岩 | an shan yan anshanyan an shanyan anshan yan | andesit | 57585 |
-| 2527 | 安心 | an xin anxin | relief | 685 |
-| 2528 | 安息日 | an xi ri anxiri an xiri anxi ri | sabat | 38048 |
-| 2529 | 安打 | an da | pukul | 8479 |
-| 2530 | 官僚 | guan liao guanliao | birokrat | 4177 |
-| 2531 | 官庁 | kanchou | administrasi | 18947 |
-| 2532 | 官房 | guan fang guanfang | sekretariat | 6055 |
-| 2533 | 宙返り | chuugaeri | salto | 34191 |
-| 2534 | 定式 | ding shi dingshi | rumus | 53506 |
-| 2535 | 定立 | ding li dingli | disertasi | 73453 |
-| 2536 | 定義 | ding yi dingyi | definisi | 2465 |
-| 2537 | 宛名 | wan ming wanming | alamat | 32252 |
-| 2538 | 宝庫 | bao ku baoku | perbendaharaan | 19725 |
-| 2539 | 宝物 | bao wu baowu | harta | 8339 |
-| 2540 | 実は | jitsu wa | sebenarnya | 490 |
-| 2541 | 実例 | jitsurei | ilustrasi | 13912 |
-| 2542 | 実写 | jissha | film aksi hidup | 4519 |
-| 2543 | 実家 | jikka | rumah | 2364 |
-| 2544 | 実態 | jittai | kebenaran | 4178 |
-| 2545 | 実現 | jitsugen | realisasi | 1385 |
-| 2546 | 実生 | mishou | benih | 47766 |
-| 2547 | 実験 | jikken | tes | 1249 |
-| 2548 | 客室 | ke shi keshi | ruang tamu | 8903 |
-| 2549 | 客車 | ke che keche | gerbong | 28343 |
-| 2550 | 宣告 | xuan gao xuangao | vonis | 8102 |
-| 2551 | 宣教師 | xuan jiao shi xuanjiao | misionaris | 21048 |
-| 2552 | 宣誓 | xuan shi xuanshi | sumpah | 11673 |
-| 2553 | 宮廷 | gong ting gongting | istana | 17966 |
-| 2554 | 宮殿 | gong dian gongdian | istana | 7103 |
-| 2555 | 宰相 | zai xiang zaixiang | kanselir | 20284 |
-| 2556 | 家 | jia | rumah | 71 |
-| 2557 | 家内 | jia nei jianei | istri | 18949 |
-| 2558 | 家屋 | jia wu jiawu | rumah | 10119 |
-| 2559 | 家賃 | jia lin jialin | sewa | 6175 |
-| 2560 | 家鴨 | jia ya | bebek | 88778 |
-| 2561 | 宿場 | su chang suchang | stasiun | 31882 |
-| 2562 | 宿所 | su suo susuo | akomodasi | 78444 |
-| 2563 | 宿泊 | su po supo | akomodasi | 5112 |
-| 2564 | 寂しい | sabishii | sepi | 3170 |
-| 2565 | 寄り添う | yorisou | berpelukan | 22453 |
-| 2566 | 寄宿舎 | ji su she jisu | pensiun | 36476 |
-| 2567 | 密か | hisoka | rahasia | 6732 |
-| 2568 | 密通 | mi tong mitong | zina | 46823 |
-| 2569 | 富裕 | fu yu fuyu | keberuntungan | 12389 |
-| 2570 | 寒い | samui | dingin | 2045 |
-| 2571 | 寝る | neru | baring, berbaring | 1650 |
-| 2572 | 寝付く | netsuku | ketiduran | 77816 |
-| 2573 | 寝入る | neiru | ketiduran | 65753 |
-| 2574 | 寝間着 | qin jian zhe qinjian | piyama | 45891 |
-| 2575 | 寡婦 | gua fu guafu | janda | 49140 |
-| 2576 | 対抗 | dui kang | oposisi | 3171 |
-| 2577 | 対数 | dui shu | logaritma | 39779 |
-| 2578 | 対流 | dui liu | konveksi | 47295 |
-| 2579 | 対称 | dui cheng | simetris | 16836 |
-| 2580 | 対象 | dui xiang | objek | 590 |
-| 2581 | 封筒 | feng tong fengtong | amplop | 9338 |
-| 2582 | 封緘 | feng jian | segel | 81763 |
-| 2583 | 封鎖 | feng suo fengsuo | blokade | 7842 |
-| 2584 | 専売 | zhuan mai | monopoli | 18717 |
-| 2585 | 専攻 | zhuan gong | jurusan | 7473 |
-| 2586 | 射手 | she shou sheshou | pemanah | 17268 |
-| 2587 | 射精 | she jing shejing | ejakulasi (ngecrot) | 4521 |
-| 2588 | 将来 | jiang lai jianglai | masa depan | 1422 |
-| 2589 | 将校 | jiang xiao jiangxiao | perwira | 9802 |
-| 2590 | 将棋 | jiang qi | sogi | 4605 |
-| 2591 | 尊ぶ | toutobu | hormat | 47775 |
-| 2592 | 尊敬 | zun jing zunjing | hormat | 3241 |
-| 2593 | 尊重 | zun zhong zunzhong | hormat | 4956 |
-| 2594 | 尋ねる | tazuneru | tanya | 13329 |
-| 2595 | 導く | michibiku | timbal | 6984 |
-| 2596 | 小うるさい | kourusai | rewel | 99443 |
-| 2597 | 小さい | chiisai | kecil | 1090 |
-| 2598 | 小さな | chiisana | kecil | 1091 |
-| 2599 | 小人 | xiao ren xiaoren | kurcaci | 14561 |
-| 2600 | 小刀 | xiao dao xiaodao | pisau | 46824 |
-| 2601 | 小切手 | xiao qie shou xiaoqie | cek | 20824 |
-| 2602 | 小売 | xiao mai | eceran | 7360 |
-| 2603 | 小売り | kouri | eceran | 30800 |
-| 2604 | 小学校 | xiao xue xiao xiaoxuexiao xiao xuexiao xiaoxue xiao | sekolah dasar | 1615 |
-| 2605 | 小屋 | xiao wu xiaowu | gubuk | 4958 |
-| 2606 | 小山 | xiao shan xiaoshan | bukit | 6618 |
-| 2607 | 小川 | xiao chuan xiaochuan | anak sungai | 6733 |
-| 2608 | 小村 | xiao cun xiaocun | kampung | 34560 |
-| 2609 | 小枝 | xiao zhi xiaozhi | ranting | 38455 |
-| 2610 | 小瓶 | xiao ping xiaoping | belah | 38058 |
-| 2611 | 小節 | xiao jie xiaojie | ukur | 23016 |
-| 2612 | 小銃 | xiao chong xiaochong | senapan | 21585 |
-| 2613 | 小銭 | xiao qian | uang receh | 8340 |
-| 2614 | 小隊 | xiao dui xiaodui | peleton | 13136 |
-| 2615 | 小雨 | xiao yu xiaoyu | gerimis | 23905 |
-| 2616 | 小麦 | xiao mai xiaomai | gandum | 11676 |
-| 2617 | 少し | sukoshi | beberapa | 200 |
-| 2618 | 少ない | sukunai | sedikit | 752 |
-| 2619 | 少佐 | shao zuo shaozuo | mayor | 6383 |
-| 2620 | 少尉 | shao wei shaowei | letnan | 14978 |
-| 2621 | 尖端 | jian duan jianduan | ujung | 65145 |
-| 2622 | 尽くす | tsukusu | kuras | 8104 |
-| 2623 | 尾 | wei | ekor | 3305 |
-| 2624 | 局長 | ju zhang juzhang | komisaris | 5338 |
-| 2625 | 屈辱 | qu ru quru | penghinaan | 12770 |
-| 2626 | 届ける | todokeru | maju | 9486 |
-| 2627 | 屋根 | wu gen wugen | atap | 2937 |
-| 2628 | 屋根裏 | wu gen li wugen | loteng | 19992 |
-| 2629 | 展望 | zhan wang zhanwang | visi | 7362 |
-| 2630 | 属国 | shu guo shuguo | jajahan | 28040 |
-| 2631 | 属性 | shu xing shuxing | sifat | 2577 |
-| 2632 | 属領 | shu ling shuling | jajahan | 65147 |
-| 2633 | 履歴 | lv li | riwayat | 3643 |
-| 2634 | 山 | shan | gunung | 659 |
-| 2635 | 山地 | shan di shandi | gunung | 21053 |
-| 2636 | 山塊 | shan kuai shankuai | masif | 58616 |
-| 2637 | 山岳 | shan yue shanyue | gunung | 12210 |
-| 2638 | 山羊 | shan yang shanyang | kambing | 15194 |
-| 2639 | 山芋 | shan yu shanyu | ubi | 36872 |
-| 2640 | 山葵 | shan kui shankui | wasabi | 48222 |
-| 2641 | 岩石 | yan shi yanshi | bebatuan | 24194 |
-| 2642 | 崇める | agameru | hormat | 29387 |
-| 2643 | 崇拝 | suuhai | sekte | 8105 |
-| 2644 | 崇敬 | chong jing chongjing | hormat | 40599 |
-| 2645 | 崩れる | kuzureru | runtuh | 12394 |
-| 2646 | 崩壊 | beng huai | puing | 1883 |
-| 2647 | 川 | chuan | sungai | 1092 |
-| 2648 | 川上 | chuan shang chuanshang | hulu | 7982 |
-| 2649 | 巣窟 | chao ku | liang | 18478 |
-| 2650 | 工夫 | gong fu gongfu | buruh | 5537 |
-| 2651 | 工業 | gong ye gongye | industri | 3849 |
-| 2652 | 工程 | gong cheng gongcheng | proses | 7983 |
-| 2653 | 左 | zuo | kiri | 886 |
-| 2654 | 左利き | hidarikiki | kidal | 13918 |
-| 2655 | 左翼 | zuo yi zuoyi | sayap kiri | 6276 |
-| 2656 | 左遷 | zuo qian zuoqian | penghapusan | 21592 |
-| 2657 | 巨匠 | ju jiang jujiang | maestro | 16600 |
-| 2658 | 巨大 | ju da juda | maha- | 1651 |
-| 2659 | 差し止め | sashitome | larangan | 21593 |
-| 2660 | 差出人 | cha chu ren chachu | pengirim | 30806 |
-| 2661 | 差別 | cha bie chabie | diskriminasi | 2199 |
-| 2662 | 差異 | cha yi chayi | perbedaan | 9646 |
-| 2663 | 巻く | maku | angin | 14772 |
-| 2664 | 巻物 | juan wu | gulungan | 24808 |
-| 2665 | 市場 | shi chang shichang | pasar | 1070 |
-| 2666 | 市民 | shi min shimin | warga kota | 1093 |
-| 2667 | 市長 | shi zhang shizhang | wali kota | 2633 |
-| 2668 | 市電 | shi dian shidian | trem | 30462 |
-| 2669 | 布 | bu | lap | 4008 |
-| 2670 | 帆柱 | fan zhu fanzhu | tiang | 73473 |
-| 2671 | 希有 | xi you | tunggal | 51990 |
-| 2672 | 帝政 | di zheng dizheng | kekaisaran | 35356 |
-| 2673 | 帝釈天 | di shi tian | indra | 61758 |
-| 2674 | 師団 | shidan | divisi | 14341 |
-| 2675 | 師走 | shi zou shizou | desember | 33458 |
-| 2676 | 帰納 | gui na | induksi | 43643 |
-| 2677 | 帰還 | gui hai | repatriasi | 4959 |
-| 2678 | 常に | tsune ni | selalu | 1038 |
-| 2679 | 常識 | chang shi changshi | akal sehat | 3175 |
-| 2680 | 帽子 | mao zi maozi | topi | 3370 |
-| 2681 | 幅広い | habahiroi | lebar | 7476 |
-| 2682 | 平仮名 | ping fan ming | hiragana | 20827 |
-| 2683 | 平凡 | ping fan pingfan | baik | 9647 |
-| 2684 | 平地 | ping di pingdi | dataran | 19458 |
-| 2685 | 平壌 | ping rang | pyongyang | 20289 |
-| 2686 | 平常 | ping chang pingchang | umum | 12570 |
-| 2687 | 平手打ち | hirate uchi | tamparan | 30807 |
-| 2688 | 平服 | ping fu pingfu | mufti | 71046 |
-| 2689 | 平板 | ping ban pingban | datar | 40187 |
-| 2690 | 平等 | ping deng pingdeng | kesamaan | 6621 |
-| 2691 | 平野 | ping ye pingye | dataran | 5339 |
-| 2692 | 年 | nian | tahun | 23 |
-| 2693 | 年寄り | toshiyori | tetua | 5438 |
-| 2694 | 幸運 | xing yun xingyun | keberuntungan | 7107 |
-| 2695 | 幹部 | gan bu ganbu | kader | 3787 |
-| 2696 | 幾つ | ikutsu | berapa | 5538 |
-| 2697 | 幾ら | ikura | berapa | 10125 |
-| 2698 | 広い | hiroi | lebar | 3052 |
-| 2699 | 広く | hiroku | secara umum | 2634 |
-| 2700 | 序列 | xu lie xulie | hierarki | 19196 |
-| 2701 | 店長 | dian zhang dianzhang | manajer | 4723 |
-| 2702 | 度 | du | sekali | 160886 |
-| 2703 | 度胸 | du xiong | keberanian | 12213 |
-| 2704 | 座る | suwaru | duduk ( action, state ) | 7108 |
-| 2705 | 座右の銘 | zayuu no mei | semboyan | 30810 |
-| 2706 | 座布団 | za futon | bantal | 15652 |
-| 2707 | 庭球 | ting qiu tingqiu | tenis | 65777 |
-| 2708 | 廃品 | fei pin | sampah | 33828 |
-| 2709 | 廃墟 | fei xu | puing | 9204 |
-| 2710 | 廃物 | fei wu | sampah | 40604 |
-| 2711 | 廉売 | lian mai | penjualan | 68121 |
-| 2712 | 廊下 | lang xia | koridor | 8483 |
-| 2713 | 延長 | yan zhang yanzhang | ekstensi | 2688 |
-| 2714 | 弁当 | bian dang | bento | 2879 |
-| 2715 | 弁才天 | bian cai tian | saraswati | 95429 |
-| 2716 | 弁膜 | bian mo | katup | 74676 |
-| 2717 | 弓術 | gong shu gongshu | panahan | 57082 |
-| 2718 | 弓道 | gong dao gongdao | panahan | 17488 |
-| 2719 | 引き出し | hikidashi | laci | 5967 |
-| 2720 | 引き受ける | hikiukeru | menyetujui | 14987 |
-| 2721 | 引き算 | hikizan | pengurangan | 41021 |
-| 2722 | 引き起こす | hikiokosu | menyebabkan | 7241 |
-| 2723 | 引く | hiku | tarik, menarik | 3117 |
-| 2724 | 引っ掻く | hikkaku | garuk | 66886 |
-| 2725 | 引っ越し | hikkoshi | relokasi | 4012 |
-| 2726 | 引出し | hikidashi | laci | 42737 |
-| 2727 | 引渡し | hikiwatashi | ekstradisi | 21912 |
-| 2728 | 弟子 | di zi dizi | murid | 5626 |
-| 2729 | 弥生 | mi sheng misheng | maret | 11299 |
-| 2730 | 弱み | yowami | kelemahan | 14565 |
-| 2731 | 弱小 | ruo xiao ruoxiao | kelemahan | 23915 |
-| 2732 | 弱点 | ruo dian ruodian | kelemahan | 6385 |
-| 2733 | 張る | haru | menenun | 11300 |
-| 2734 | 張力 | zhang li zhangli | tegangan | 37666 |
-| 2735 | 強い | tsuyoi | kuat | 435 |
-| 2736 | 強制 | qiang zhi qiangzhi | paksaan | 1884 |
-| 2737 | 強烈 | qiang lie qianglie | kuat | 5539 |
-| 2738 | 強襲 | qiang xi qiangxi | badai | 21913 |
-| 2739 | 強要 | qiang yao qiangyao | pemerasan | 7986 |
-| 2740 | 強迫 | qiang po qiangpo | paksaan | 17727 |
-| 2741 | 弾き | hiki | pistol | 9051 |
-| 2742 | 弾丸 | dan wan | peluru | 8484 |
-| 2743 | 弾倉 | dan cang | majalah | 24513 |
-| 2744 | 弾劾 | dan he | pemakzulan | 21330 |
-| 2745 | 弾薬 | dan yao | amunisi | 8346 |
-| 2746 | 当てる | ateru | menebak | 6858 |
-| 2747 | 当局 | dang ju dangju | otoritas | 4251 |
-| 2748 | 当座 | dang zuo dangzuo | arus | 28696 |
-| 2749 | 彗星 | hui xing huixing | komet | 14349 |
-| 2750 | 形容詞 | xing rong ci xingrong | seperti | 21060 |
-| 2751 | 形式 | xing shi xingshi | bentuk | 2136 |
-| 2752 | 形態 | xing tai xingtai | gestalt | 3242 |
-| 2753 | 形而上学 | xing er shang xue xing'ershangxue xing ershangxue xing'er shangxue xing'ershang xue | metafisika | 42740 |
-| 2754 | 彫像 | diao xiang | patung | 28697 |
-| 2755 | 影絵 | kagee | wayang | 39384 |
-| 2756 | 役員 | yi yuan yiyuan | pejabat | 4337 |
-| 2757 | 役柄 | yi bing | peranan | 23917 |
-| 2758 | 役立つ | yakudatsu | berguna | 5440 |
-| 2759 | 彼ら | karera | mereka | 609 |
-| 2760 | 彼処 | bi chu | di sana, di situ | 85938 |
-| 2761 | 彼女ら | kanojora | mereka | 15656 |
-| 2762 | 彼等 | bi deng | mereka | 12216 |
-| 2763 | 待ち | machi | menunggu | 1840 |
-| 2764 | 待ち合わせ | machiawase | singgah | 8223 |
-| 2765 | 後 | hou | maju | 74 |
-| 2766 | 後で | ato de | setelah | 3504 |
-| 2767 | 後世 | hou shi | akhirat | 9969 |
-| 2768 | 後家 | hou jia | janda | 51061 |
-| 2769 | 後悔 | hou hui | penyesalan | 2006 |
-| 2770 | 後期 | hou qi | anafase | 5850 |
-| 2771 | 後裔 | hou yi | keturunan | 72265 |
-| 2772 | 後退 | hou tui | mundur | 6387 |
-| 2773 | 徒歩 | toho | jalan | 2201 |
-| 2774 | 従兄 | cong xiong | sepupu | 26740 |
-| 2775 | 従兄弟 | cong xiong di xiongdi | sepupu | 12401 |
-| 2776 | 従妹 | cong mei | sepupu | 29392 |
-| 2777 | 従姉 | cong zi | sepupu | 38941 |
-| 2778 | 従姉妹 | cong zi mei | sepupu | 22202 |
-| 2779 | 従弟 | cong di | sepupu | 29061 |
-| 2780 | 得る | eru | berpenghasilan | 1179 |
-| 2781 | 微分 | wei fen weifen | turunan | 23593 |
-| 2782 | 微積分 | wei ji fen weijifen wei jifen weiji fen | kalkulus | 52003 |
-| 2783 | 微笑む | hohoemu | tersenyum | 25442 |
-| 2784 | 心 | xin | jantung | 208 |
-| 2785 | 心地よい | kokochiyoi | manis | 17977 |
-| 2786 | 心待ち | kokoromachi | harapan | 25759 |
-| 2787 | 心理 | xin li xinli | pola pikir | 1719 |
-| 2788 | 心的 | xin de | mental | 24817 |
-| 2789 | 心臓 | xin zang | jantung | 2521 |
-| 2790 | 心身 | xin shen xinshen | psikosomatis | 9804 |
-| 2791 | 心配 | xin pei xinpei | kekhawatiran | 570 |
-| 2792 | 必ず | kanarazu | pasti | 773 |
-| 2793 | 忌む | imu | membenci | 52490 |
-| 2794 | 忍耐 | ren nai rennai | kesabaran | 13926 |
-| 2795 | 忘れる | wasureru | lupa | 3505 |
-| 2796 | 忙しい | isogashii | sibuk | 2137 |
-| 2797 | 応力 | ying li | stres | 29399 |
-| 2798 | 応募 | ying mu | pendaftaran | 2308 |
-| 2799 | 応答 | ying da | jawaban | 6740 |
-| 2800 | 忠義 | zhong yi zhongyi | kesetiaan | 13737 |
-| 2801 | 忠誠 | zhong cheng | kesetiaan | 8767 |
-| 2802 | 快晴 | kuai qing kuaiqing | cerah | 18486 |
-| 2803 | 念珠 | nian zhu nianzhu | rosario | 60195 |
-| 2804 | 怒り | ikari | amarah | 1930 |
-| 2805 | 怒る | okoru | amarah | 4611 |
-| 2806 | 怒気 | doki | amarah | 97755 |
-| 2807 | 怖がり | kowagari | pengecut | 26743 |
-| 2808 | 怖がる | kowagaru | takut | 23315 |
-| 2809 | 思いの外 | omoinohoka | kejutan | 26744 |
-| 2810 | 思い出 | omoide | memori | 1765 |
-| 2811 | 思い出す | omoidasu | ingat | 2637 |
-| 2812 | 思う | omou | pikir, berpikir | 69 |
-| 2813 | 思想 | si xiang sixiang | ide | 2138 |
-| 2814 | 思想家 | si xiang jia sixiangjia si xiangjia sixiang jia | pemikir | 25107 |
-| 2815 | 怠惰 | dai duo daiduo | kemalasan | 16846 |
-| 2816 | 性欲 | xing yu xingyu | seks | 3851 |
-| 2817 | 性的 | xing de | seksual | 4524 |
-| 2818 | 怪しい | ayashii | mencurigakan | 3565 |
-| 2819 | 怪物 | guai wu guaiwu | monster | 6279 |
-| 2820 | 怪異 | guai yi guaiyi | monster | 30470 |
-| 2821 | 恋しい | koishii | tercinta | 14994 |
-| 2822 | 恋する | koi suru | cinta | 8485 |
-| 2823 | 恋人 | lian ren lianren | kekasih | 1456 |
-| 2824 | 恐がり | kowagari | pengecut | 82463 |
-| 2825 | 恐れる | osoreru | takut | 12404 |
-| 2826 | 恐ろしい | osoroshii | bogot | 2367 |
-| 2827 | 恐喝 | kong he konghe | pemerasan | 16139 |
-| 2828 | 恐慌 | kong huang konghuang | kepanikan | 21332 |
-| 2829 | 恐竜 | kong long | dinosaurus | 5853 |
-| 2830 | 恐縮 | kong suo kongsuo | maaf | 11874 |
-| 2831 | 恥ずかしい | hazukashii | memalukan | 2468 |
-| 2832 | 恥辱 | chi ru chiru | penghinaan | 19739 |
-| 2833 | 恩赦 | en she enshe | grasi | 20299 |
-| 2834 | 恫喝 | dong he donghe | intimidasi | 22734 |
-| 2835 | 恭順 | gong shun gongshun | kepatuhan | 64025 |
-| 2836 | 悟り | satori | pencerahan | 12405 |
-| 2837 | 悟る | satoru | mewujudkan | 26068 |
-| 2838 | 患者 | huan zhe huanzhe | pasien | 1251 |
-| 2839 | 悪い | warui | buruk | 182 |
-| 2840 | 悪夢 | e meng | mimpi buruk | 6281 |
-| 2841 | 悪役 | e yi | penjahat | 9055 |
-| 2842 | 悪戯 | e hu | hoaks | 13739 |
-| 2843 | 悪習 | e xi | cela | 49167 |
-| 2844 | 悪霊 | e ling | siluman | 13929 |
-| 2845 | 悲しい | kanashii | sedih | 1841 |
-| 2846 | 悲劇 | bei ju beiju | tragedi | 4612 |
-| 2847 | 情け | nasake | pinta | 15664 |
-| 2848 | 情けない | nasakenai | payah | 9805 |
-| 2849 | 惜しい | oshii | dekat tak tercapai | 8772 |
-| 2850 | 惣菜 | souzai | lauk | 14995 |
-| 2851 | 惨殺 | can sha cansha | pembantaian | 24517 |
-| 2852 | 想像 | xiang xiang xiangxiang | imajinasi | 722 |
-| 2853 | 愉快 | yu kuai yukuai | kebahagiaan | 8908 |
-| 2854 | 意向 | yi xiang yixiang | niat | 5854 |
-| 2855 | 意味合い | imiai | nuansa | 9653 |
-| 2856 | 愛しい | itoshii | tercinta | 11492 |
-| 2857 | 愛する | aisuru | cinta | 3717 |
-| 2858 | 愛でる | mederu | cinta | 23319 |
-| 2859 | 愛称 | ai cheng aicheng | panggilan | 11493 |
-| 2860 | 感冒 | gan mao ganmao | pilek | 63486 |
-| 2861 | 感染 | gan ran ganran | infeksi | 1495 |
-| 2862 | 慈善 | ci shan cishan | amal | 11494 |
-| 2863 | 慈悲 | ci bei cibei | pinta | 13933 |
-| 2864 | 慎重 | shen zhong shenzhong | wiweka | 4187 |
-| 2865 | 憎しみ | nikushimi | kebencian | 9490 |
-| 2866 | 憎らしい | nikurashii | pahit | 45915 |
-| 2867 | 憎悪 | zeng e | kebencian | 10630 |
-| 2868 | 憤怒 | fen nu fennu | murka | 21072 |
-| 2869 | 憧れる | akogareru | merindukan | 9806 |
-| 2870 | 憶測 | yi ce yice | teori | 14134 |
-| 2871 | 懲罰 | cheng fa chengfa | hukuman | 17494 |
-| 2872 | 懺悔 | chan hui chanhui | pengakuan | 16611 |
-| 2873 | 成りすます | narisumasu | menyamar | 78481 |
-| 2874 | 成る | naru | menjadi | 10132 |
-| 2875 | 成人 | cheng ren chengren | dewasa | 3118 |
-| 2876 | 成句 | cheng ju chengju | idiom | 76574 |
-| 2877 | 成立 | cheng li chengli | kelahiran | 2251 |
-| 2878 | 成績 | cheng ji chengji | rekor | 3436 |
-| 2879 | 我が | waga | saya | 3243 |
-| 2880 | 我ら | warera | kita | 7368 |
-| 2881 | 我慢 | wo man woman | kesabaran | 1323 |
-| 2882 | 我慢強い | gaman tsuyoi | sabar | 51570 |
-| 2883 | 戒告 | jie gao jiegao | teguran | 50125 |
-| 2884 | 或いは | aruiha | kalau tidak | 9208 |
-| 2885 | 戦争 | zhan zheng | perang | 380 |
-| 2886 | 戦士 | zhan shi | pendekar | 2310 |
-| 2887 | 戦役 | zhan yi | kampanye | 36893 |
-| 2888 | 戦法 | zhan fa | taktik | 13541 |
-| 2889 | 戦略 | zhan lve | strategi | 1931 |
-| 2890 | 戦艦 | zhan jian | kapal perang | 6064 |
-| 2891 | 戦術 | zhan shu | taktik | 5543 |
-| 2892 | 戦隊 | zhan dui | skuat | 6744 |
-| 2893 | 戯画 | hu hua | karikatur | 30115 |
-| 2894 | 戸口 | hu kou | pintu | 32699 |
-| 2895 | 所在 | suo zai suozai | keberadaan | 8773 |
-| 2896 | 所見 | suo jian suojian | pengamatan | 20303 |
-| 2897 | 手 | shou | tangan | 111 |
-| 2898 | 手のひら | tenohira | telapak tangan | 8910 |
-| 2899 | 手伝う | tetsudau | bantu | 14138 |
-| 2900 | 手前 | shou qian shouqian | hadapan | 4797 |
-| 2901 | 手動 | shou dong shoudong | panduan | 6745 |
-| 2902 | 手掛かり | tegakari | petunjuk | 25113 |
-| 2903 | 手放す | tebanasu | mengabaikan | 12576 |
-| 2904 | 手書き | tegaki | bekas tangan | 7617 |
-| 2905 | 手本 | shou ben shouben | teladan | 14997 |
-| 2906 | 手法 | shou fa shoufa | metodologi | 2641 |
-| 2907 | 手紙 | shou zhi shouzhi | surat | 2203 |
-| 2908 | 手芸 | shou yun shouyun | kerajinan | 17495 |
-| 2909 | 手荷物 | shou he wu shouhewu shou hewu shouhe wu | bagasi | 18243 |
-| 2910 | 手袋 | shou dai shoudai | sarung tangan | 7111 |
-| 2911 | 手足 | shou zu shouzu | anggota | 7726 |
-| 2912 | 手間賃 | shou jian lin shoujian | harga | 56588 |
-| 2913 | 手順 | shou shun shoushun | metodologi | 4525 |
-| 2914 | 手首 | shou shou shoushou | pergelangan tangan | 7247 |
-| 2915 | 打ち上げ花火 | uchiage hanabi | roket | 35003 |
-| 2916 | 打ち切る | uchikiru | kapak | 30825 |
-| 2917 | 打ち勝つ | uchikatsu | melampaui | 32700 |
-| 2918 | 払う | harau | membayar | 3373 |
-| 2919 | 扱う | atsukau | traktir | 3177 |
-| 2920 | 承認 | cheng ren chengren | sanksi | 2690 |
-| 2921 | 承諾 | cheng nuo chengnuo | persetujuan | 8489 |
-| 2922 | 技師 | ji shi jishi | insinyur | 12577 |
-| 2923 | 抄録 | chao lu | cuplikan | 49171 |
-| 2924 | 抑留 | yi liu yiliu | penahanan | 32285 |
-| 2925 | 投げ | nage | lempar | 1652 |
-| 2926 | 投げる | nageru | lempar, melempar | 5971 |
-| 2927 | 投じる | toujiru | lempar | 23034 |
-| 2928 | 投資 | tou zi touzi | investasi | 1537 |
-| 2929 | 抗原 | kang yuan kangyuan | antigen | 28710 |
-| 2930 | 折り合い | oriai | kompromi | 16371 |
-| 2931 | 折り紙 | origami | origami | 16853 |
-| 2932 | 折る | oru | lipat | 14355 |
-| 2933 | 折紙 | zhe zhi zhezhi | origami | 49630 |
-| 2934 | 折衷 | zhe zhong zhezhong | kompromi | 35005 |
-| 2935 | 抜粋 | ba cui | cuplikan | 10271 |
-| 2936 | 抹消 | mo xiao moxiao | pembatalan | 9808 |
-| 2937 | 押しつける | oshitsukeru | menyusup | 30831 |
-| 2938 | 押しつぶす | oshitsubusu | menghancurkan | 51575 |
-| 2939 | 押す | osu | dorong, mendorong | 4422 |
-| 2940 | 担保 | dan bao danbao | barang jaminan | 7992 |
-| 2941 | 拉致 | la zhi lazhi | penculikan | 5545 |
-| 2942 | 拍手 | pai shou paishou | tepuk tangan | 6284 |
-| 2943 | 拒絶 | ju jue | penolakan | 7113 |
-| 2944 | 拗ねる | suneru | merajuk | 69329 |
-| 2945 | 拘束 | ju shu jushu | sanksi | 3437 |
-| 2946 | 拘留 | ju liu juliu | penahanan | 20846 |
-| 2947 | 拘置 | ju zhi juzhi | penahanan | 17051 |
-| 2948 | 拙い | tsutanai | buruk | 25115 |
-| 2949 | 招き | maneki | undangan | 7993 |
-| 2950 | 招く | maneku | mengundang | 7729 |
-| 2951 | 招待 | zhao dai zhaodai | undangan | 2092 |
-| 2952 | 拡大 | kakudai | ekstensi | 1538 |
-| 2953 | 拡張 | kakuchou | ekstensi | 3312 |
-| 2954 | 拡散 | kakusan | difusi | 2996 |
-| 2955 | 拭う | nuguu | mengelap | 54049 |
-| 2956 | 拭く | fuku | hapus, menghapus | 16372 |
-| 2957 | 拳闘 | quan dou | tinju | 61233 |
-| 2958 | 持ち物 | mochimono | aksesori | 10804 |
-| 2959 | 持つ | motsu | pegang, memegang | 545 |
-| 2960 | 持分 | chi fen chifen | saham | 26081 |
-| 2961 | 指図 | zhi tu | mandat | 29410 |
-| 2962 | 指揮 | zhi hui zhihui | arah | 2311 |
-| 2963 | 指示 | zhi shi zhishi | instruksi | 1888 |
-| 2964 | 指輪 | zhi lun zhilun | cincin | 3791 |
-| 2965 | 挑戦 | tiao zhan | tantangan | 1215 |
-| 2966 | 挑発 | tiao fa | provokasi | 7994 |
-| 2967 | 挙動 | ju dong | bantalan | 11880 |
-| 2968 | 挫折 | cuo zhe cuozhe | frustrasi | 8914 |
-| 2969 | 振り付け | furitsuke | koreografi | 15431 |
-| 2970 | 振り替え | furikae | transaksi | 35372 |
-| 2971 | 振付 | zhen fu zhenfu | koreografi | 15903 |
-| 2972 | 振替 | zhen ti zhenti | transaksi | 13547 |
-| 2973 | 挿話 | cha hua | episode | 68731 |
-| 2974 | 捕まえる | tsukamaeru | tangkap | 13745 |
-| 2975 | 捕らえる | toraeru | tangkap | 22745 |
-| 2976 | 捨てる | suteru | buang | 3852 |
-| 2977 | 掃く | haku | menyapu | 72279 |
-| 2978 | 授業 | shou ye shouye | pelajaran | 1425 |
-| 2979 | 排除 | pai chu paichu | penghapusan | 3374 |
-| 2980 | 掘り出し物 | horidashi mono | mencuri | 26085 |
-| 2981 | 掘る | horu | gali, menggali | 12579 |
-| 2982 | 掛かる | kakaru | menghabiskan biaya | 6184 |
-| 2983 | 掛け軸 | kakejiku | gulungan | 39810 |
-| 2984 | 採鉱 | cai kuang | pertambangan | 52501 |
-| 2985 | 探る | saguru | eksplorasi | 9492 |
-| 2986 | 探査 | tan zha | eksplorasi | 9493 |
-| 2987 | 探検 | tanken | eksplorasi | 7995 |
-| 2988 | 探求 | tan qiu tanqiu | pencarian | 12041 |
-| 2989 | 探究 | tan jiu tanjiu | eksplorasi | 21610 |
-| 2990 | 探索 | tan suo tansuo | pencarian | 6185 |
-| 2991 | 接吻 | jie wen jiewen | ciuman | 20017 |
-| 2992 | 接点 | jie dian jiedian | sambungan | 10634 |
-| 2993 | 接触 | jie chu jiechu | penyentuhan | 3058 |
-| 2994 | 推論 | tui lun tuilun | teori | 17291 |
-| 2995 | 措置 | cuo zhi cuozhi | ukur | 3313 |
-| 2996 | 掲示板 | jie shi ban | papan pengumuman | 2312 |
-| 2997 | 掴む | tsukamu | memegang | 11883 |
-| 2998 | 掻く | kaku | garuk, mengaruk | 40213 |
-| 2999 | 描く | egaku | lukis | 2139 |
-| 3000 | 描写 | miao xie miaoxie | deskripsi | 3934 |
-| 3001 | 提供 | ti gong tigong | tawaran | 661 |
-| 3002 | 提督 | ti du tidu | laksamana | 5197 |
-| 3003 | 換気 | kanki | ventilasi | 13151 |
-| 3004 | 握る | nigiru | memegang | 8916 |
-| 3005 | 握手 | wo shou woshou | jabat tangan | 5973 |
-| 3006 | 揺るぎない | yuruginai | sempurna | 30836 |
-| 3007 | 損傷 | sun shang sunshang | trauma | 4800 |
-| 3008 | 損失 | sun shi sunshi | tol | 4425 |
-| 3009 | 搾る | shiboru | remas | 58644 |
-| 3010 | 摂氏 | she shi | celsius | 36516 |
-| 3011 | 摩擦 | mo ca moca | gesekan | 10445 |
-| 3012 | 撤退 | che tui chetui | mundur | 3722 |
-| 3013 | 撫でる | naderu | elus | 29074 |
-| 3014 | 撮影 | cuo ying cuoying | fotografi | 436 |
-| 3015 | 擦る | suru | gosok, menggosok | 31557 |
-| 3016 | 擲弾 | zhi dan | granat | 75989 |
-| 3017 | 攣縮 | luan suo luansuo | kontraksi | 93962 |
-| 3018 | 攫う | sarau | menculik | 71697 |
-| 3019 | 支店 | zhi dian zhidian | bank | 5546 |
-| 3020 | 支度 | zhi du zhidu | persiapan | 8917 |
-| 3021 | 支払い | shiharai | pembayaran | 3059 |
-| 3022 | 支払う | shiharau | membayar | 5743 |
-| 3023 | 支配人 | zhi pei ren zhipei | manajer | 11502 |
-| 3024 | 支障 | zhi zhang zhizhang | halangan | 7731 |
-| 3025 | 改宗 | gai zong gaizong | mengubah | 25456 |
-| 3026 | 改竄 | gai cuan gaicuan | doktor | 20312 |
-| 3027 | 改良 | gai liang gailiang | memutakhirkan | 4884 |
-| 3028 | 改装 | gai zhuang gaizhuang | renovasi | 8780 |
-| 3029 | 改革 | gai ge gaige | revolusi | 2941 |
-| 3030 | 放射 | fang she fangshe | radiasi | 4191 |
-| 3031 | 放火 | fang huo fanghuo | pembakaran disengaja | 8232 |
-| 3032 | 放縦 | houshou | lisensi | 81798 |
-| 3033 | 放送 | fang song fangsong | siaran | 334 |
-| 3034 | 政変 | seihen | kudeta | 46855 |
-| 3035 | 政府 | zheng fu zhengfu | pemerintah | 415 |
-| 3036 | 政権 | seiken | rezim | 1387 |
-| 3037 | 政策 | zheng ce zhengce | kebijakan | 1286 |
-| 3038 | 救い主 | sukuinushi | juruselamat | 39409 |
-| 3039 | 救う | sukuu | selamatkan | 4618 |
-| 3040 | 救世主 | jiu shi zhu jiushizhu jiu shizhu jiushi zhu | juruselamat | 11143 |
-| 3041 | 救急 | jiu ji jiuji | pertolongan pertama | 3935 |
-| 3042 | 救援 | jiu yuan jiuyuan | relief | 9495 |
-| 3043 | 敗北 | bai bei baibei | kekalahan | 5037 |
-| 3044 | 教え | oshie | ajaran | 298 |
-| 3045 | 教会堂 | jiao hui tang jiaohui | gereja | 59653 |
-| 3046 | 教室 | jiao shi jiaoshi | ruang kelas | 2093 |
-| 3047 | 教授 | jiao shou jiaoshou | pengajaran | 1354 |
-| 3048 | 教理 | jiao li jiaoli | doktrin | 52025 |
-| 3049 | 教皇 | jiao huang jiaohuang | paus | 14362 |
-| 3050 | 教祖 | jiao zu jiaozu | guru | 16862 |
-| 3051 | 教義 | jiao yi jiaoyi | doktrin | 12972 |
-| 3052 | 教職 | jiao zhi jiaozhi | pengajaran | 20568 |
-| 3053 | 教育 | jiao yu jiaoyu | pendidikan | 514 |
-| 3054 | 教訓 | jiao xun jiaoxun | ajaran | 8781 |
-| 3055 | 散らばる | chirabaru | patah | 41515 |
-| 3056 | 散文 | san wen sanwen | prosa | 51086 |
-| 3057 | 敬う | uyamau | hormat | 36119 |
-| 3058 | 敬礼 | jing li jingli | hormat | 17740 |
-| 3059 | 数える | kazoeru | hitung, menghitung | 9979 |
-| 3060 | 数学 | shu xue shuxue | matematika | 2693 |
-| 3061 | 数式 | shu shi shushi | ruas | 17296 |
-| 3062 | 数珠 | shu zhu shuzhu | rosario | 20313 |
-| 3063 | 敵対 | di dui | antagonisme | 7372 |
-| 3064 | 敷居 | fu ju fuju | ambang | 11886 |
-| 3065 | 敷衍 | fu yan fuyan | ekstensi | 65803 |
-| 3066 | 文化 | wen hua wenhua | budaya | 546 |
-| 3067 | 文学 | wen xue wenxue | kesusasteraan | 4099 |
-| 3068 | 文明 | wen ming wenming | peradaban | 3724 |
-| 3069 | 文月 | wen yue wenyue | juli | 37291 |
-| 3070 | 文様 | wen yang | pola | 23043 |
-| 3071 | 文章 | wen zhang wenzhang | kalimat | 2205 |
-| 3072 | 文脈 | wen mai wenmai | konteks | 10981 |
-| 3073 | 斥候 | chi hou chihou | pramuka | 33852 |
-| 3074 | 断り | kotowari | penolakan | 11696 |
-| 3075 | 断片 | duan pian duanpian | fragmen | 10446 |
-| 3076 | 断種 | duan zhong duanzhong | sterilisasi | 59656 |
-| 3077 | 断食 | duan shi duanshi | puasa | 17298 |
-| 3078 | 新しい | atarashii | baru | 322 |
-| 3079 | 新人 | xin ren xinren | anak baru | 2524 |
-| 3080 | 新兵 | xin bing xinbing | rekrut | 23329 |
-| 3081 | 新奇 | xin qi xinqi | novel | 60212 |
-| 3082 | 新婚 | xin hun xinhun | bulan madu | 9214 |
-| 3083 | 新年 | xin nian xinnian | tahun baru | 9067 |
-| 3084 | 新鮮 | xin xian xinxian | manis | 3853 |
-| 3085 | 方向 | fang xiang fangxiang | arah | 866 |
-| 3086 | 方式 | fang shi fangshi | metode | 2585 |
-| 3087 | 方程式 | fang cheng shi fangchengshi fang chengshi fangcheng shi | persamaan | 11890 |
-| 3088 | 施策 | shi ce shice | kebijakan | 10983 |
-| 3089 | 施設 | shi she shishe | fasilitas | 626 |
-| 3090 | 旅券 | lv quan lvquan | paspor | 26762 |
-| 3091 | 旅程 | lv cheng lvcheng | perjalanan | 29754 |
-| 3092 | 旋律 | xuan lv xuanlv | melodi | 17989 |
-| 3093 | 旋盤 | xuan pan xuanpan | bubut | 41047 |
-| 3094 | 旗幟 | qi zhi qizhi | bendera | 96272 |
-| 3095 | 既に | sudeni | sudah | 1145 |
-| 3096 | 日 | ri | hari | 11 |
-| 3097 | 日光 | ri guang riguang | sinar matahari | 6636 |
-| 3098 | 日報 | ri bao ribao | harian | 11504 |
-| 3099 | 日本 | ri ben riben | jepang | 46 |
-| 3100 | 日本人 | ri ben ren riben | orang jepang | 704 |
-| 3101 | 日本海 | ri ben hai ribenhai ri benhai riben hai | laut jepang | 9498 |
-| 3102 | 日本語 | ri ben yu riben | bahasa jepang | 754 |
-| 3103 | 日程 | ri cheng richeng | jadwal | 4017 |
-| 3104 | 日給 | ri gei rigei | angka | 15680 |
-| 3105 | 日誌 | ri zhi rizhi | jurnal | 10448 |
-| 3106 | 日課 | ri ke rike | rutin | 16622 |
-| 3107 | 日陰 | ri yin riyin | bayangan | 17505 |
-| 3108 | 旱魃 | han ba hanba | kekeringan | 72289 |
-| 3109 | 昆虫 | kun chong kunchong | serangga | 7125 |
-| 3110 | 明け渡す | akewatasu | mengabaikan | 38490 |
-| 3111 | 明るい | akarui | pintar | 3854 |
-| 3112 | 明日 | ming ri mingri | besok | 381 |
-| 3113 | 明確 | ming que mingque | definit | 2206 |
-| 3114 | 明示 | ming shi mingshi | manifestasi | 9499 |
-| 3115 | 明細 | ming xi mingxi | rinci | 15213 |
-| 3116 | 昏睡 | hun shui hunshui | koma | 17743 |
-| 3117 | 星 | xing | bintang | 610 |
-| 3118 | 映写機 | ying xie ji xieji | proyektor | 43689 |
-| 3119 | 映画 | ying hua yinghua | film | 226 |
-| 3120 | 昨日 | zuo ri zuori | kemarin | 571 |
-| 3121 | 昼寝 | zhou qin zhouqin | siesta | 6749 |
-| 3122 | 昼食 | zhou shi zhoushi | makan siang | 7126 |
-| 3123 | 時期 | shi qi shiqi | musim | 662 |
-| 3124 | 時空 | shi kong shikong | ruang waktu | 9215 |
-| 3125 | 時給 | shi gei shigei | angka | 4887 |
-| 3126 | 時限 | shi xian shixian | masa | 14364 |
-| 3127 | 時雨 | shi yu shiyu | gerimis | 17506 |
-| 3128 | 晒す | sarasu | papar | 8350 |
-| 3129 | 暑い | atsui | panas | 2836 |
-| 3130 | 暖かい | atatakai | hangat | 5347 |
-| 3131 | 暗い | kurai | gelap | 3856 |
-| 3132 | 暗号 | an hao anhao | kitab undang-undang | 4101 |
-| 3133 | 暗礁 | an jiao anjiao | terumbu | 43690 |
-| 3134 | 暗闇 | an an | gelap | 9814 |
-| 3135 | 暗黒 | an hei | kegelapan | 4888 |
-| 3136 | 暫く | shibaraku | sebentar | 7859 |
-| 3137 | 暮らす | kurasu | hidup | 4804 |
-| 3138 | 暴く | abaku | papar | 22479 |
-| 3139 | 暴力 | bao li baoli | kekerasan | 2256 |
-| 3140 | 暴行 | bao xing baoxing | kekerasan | 5199 |
-| 3141 | 暴露 | bao lu baolu | wahyu | 5348 |
-| 3142 | 曇り | kumori | awan | 8500 |
-| 3143 | 曲がる | magaru | belok | 14578 |
-| 3144 | 曲解 | qu jie qujie | kekerasan | 36524 |
-| 3145 | 更に | sarani | masih | 1390 |
-| 3146 | 更年期 | geng nian qi gengnianqi geng nianqi gengnian qi | menopause | 24221 |
-| 3147 | 更改 | geng gai genggai | renovasi | 47825 |
-| 3148 | 更迭 | geng die gengdie | penghapusan | 19754 |
-| 3149 | 書き込み | kakikomi | kiriman | 5547 |
-| 3150 | 書店 | shu dian shudian | toko buku | 3378 |
-| 3151 | 書類 | shu lei shulei | dokumen | 2586 |
-| 3152 | 曾孫 | ceng sun cengsun | cicit | 50158 |
-| 3153 | 替え玉 | kaedama | kembaran | 18255 |
-| 3154 | 替わる | kawaru | pengganti | 27764 |
-| 3155 | 最愛 | zui ai zui'ai | tercinta | 15684 |
-| 3156 | 月 | yue | bulan | 30 |
-| 3157 | 月曜 | yue yao | senin | 4019 |
-| 3158 | 月曜日 | yue yao ri yueyaori yue yaori yueyao ri | senin | 3858 |
-| 3159 | 月次 | yue ci yueci | bulanan | 38494 |
-| 3160 | 月給 | yue gei yuegei | gaji | 12796 |
-| 3161 | 月間 | yue jian yuejian | bulan | 8925 |
-| 3162 | 有様 | you yang | keadaan | 15442 |
-| 3163 | 有罪 | you zui youzui | kesalahan | 7129 |
-| 3164 | 有能 | you neng youneng | sanggup | 6395 |
-| 3165 | 服務 | fu wu fuwu | jawa | 39825 |
-| 3166 | 服従 | fu cong | kepatuhan | 12229 |
-| 3167 | 服装 | fu zhuang fuzhuang | kostum | 4889 |
-| 3168 | 服飾 | fu shi fushi | kostum | 20323 |
-| 3169 | 朗報 | lang bao langbao | kabar baik | 9671 |
-| 3170 | 朝貢 | chao gong chaogong | upeti | 48719 |
-| 3171 | 朝食 | chao shi chaoshi | sarapan | 4428 |
-| 3172 | 朝飯 | chao fan chaofan | sarapan | 15444 |
-| 3173 | 朝鮮 | chao xian chaoxian | korea | 2883 |
-| 3174 | 期待 | qi dai qidai | harapan | 470 |
-| 3175 | 期間 | qi jian qijian | masa | 427 |
-| 3176 | 木 | mu | pohon | 647 |
-| 3177 | 木の葉 | konoha | daun | 29083 |
-| 3178 | 木乃伊 | mu nai yi munaiyi mu naiyi munai yi | mumi | 86682 |
-| 3179 | 木曜 | mu yao muyao | kamis | 7492 |
-| 3180 | 木曜日 | mu yao ri muyaori mu yaori muyao ri | kamis | 6396 |
-| 3181 | 木材 | mu cai mucai | kayu | 8352 |
-| 3182 | 木炭 | mu tan mutan | arang | 33122 |
-| 3183 | 木綿 | mu mian mumian | katun | 20578 |
-| 3184 | 未亡人 | wei wang ren weiwangren wei wangren weiwang ren | janda | 11510 |
-| 3185 | 未知 | wei zhi weizhi | tak diketahui | 7734 |
-| 3186 | 本土 | ben tu bentu | daratan utama | 7252 |
-| 3187 | 本場 | ben chang benchang | tempat lahir | 9672 |
-| 3188 | 本屋 | ben wu benwu | toko buku | 6072 |
-| 3189 | 本当 | ben dang bendang | kebenaran | 558 |
-| 3190 | 本当に | hontou ni | sangat | 129 |
-| 3191 | 本文 | ben wen benwen | teks | 5975 |
-| 3192 | 本日 | ben ri | hari ini | 1691 |
-| 3193 | 本気 | honki | serius | 868 |
-| 3194 | 本源 | ben yuan benyuan | sumber | 76608 |
-| 3195 | 本社 | ben she benshe | kantor pusat | 3509 |
-| 3196 | 本能 | ben neng benneng | naluri | 5450 |
-| 3197 | 本部 | ben bu benbu | kantor pusat | 2208 |
-| 3198 | 札入れ | satsuire | dompet | 65816 |
-| 3199 | 朱子 | zhu zi zhuzi | satin | 87446 |
-| 3200 | 材料 | cai liao cailiao | bahan | 2764 |
-| 3201 | 条例 | tiao li tiaoli | ordonansi | 5867 |
-| 3202 | 来る | kuru | datang | 402 |
-| 3203 | 来世 | lai shi laishi | akhirat | 12797 |
-| 3204 | 来客 | lai ke laike | tamu | 15447 |
-| 3205 | 来賓 | lai bin laibin | tamu | 32728 |
-| 3206 | 東アジア | higashi ajia | asia timur | 9986 |
-| 3207 | 東京 | dong jing dongjing | tokyo | 168 |
-| 3208 | 東北 | dong bei dongbei | timur laut | 2999 |
-| 3209 | 東南 | dong nan dongnan | tenggara | 32729 |
-| 3210 | 東南アジア | tounan ajia | asia tenggara | 8001 |
-| 3211 | 東屋 | dong wu dongwu | saung | 45070 |
-| 3212 | 東方 | dong fang dongfang | timur | 3860 |
-| 3213 | 東洋 | dong yang dongyang | timur | 6521 |
-| 3214 | 東部 | dong bu dongbu | timur | 8235 |
-| 3215 | 松明 | song ming songming | obor | 29428 |
-| 3216 | 板紙 | ban zhi banzhi | karton | 91712 |
-| 3217 | 林檎 | lin qin linqin | apel | 10455 |
-| 3218 | 果て | hate | ekstermitas | 4890 |
-| 3219 | 果物 | guo wu guowu | buah | 7860 |
-| 3220 | 果糖 | guo tang guotang | fruktosa | 38114 |
-| 3221 | 柑橘 | gan ju ganju | jeruk | 27431 |
-| 3222 | 柑橘類 | gan ju lei ganju | jeruk | 31228 |
-| 3223 | 染み込む | shimikomu | tembus | 64068 |
-| 3224 | 柔らかい | yawarakai | lembut | 7861 |
-| 3225 | 柔道 | rou dao roudao | judo | 6639 |
-| 3226 | 柘榴 | zhe liu zheliu | delima | 45945 |
-| 3227 | 柱頭 | zhu tou zhutou | kapital | 85283 |
-| 3228 | 査証 | zha zheng | visa | 37312 |
-| 3229 | 校歌 | xiao ge xiaoge | almamater | 24228 |
-| 3230 | 株主 | zhu zhu zhuzhu | pemegang saham | 5122 |
-| 3231 | 株式 | zhu shi zhushi | saham | 3795 |
-| 3232 | 核兵器 | he bing qi bingqi | senjata nuklir | 7493 |
-| 3233 | 核心 | he xin hexin | inti | 14371 |
-| 3234 | 根 | gen | akar | 3510 |
-| 3235 | 根源 | gen yuan genyuan | sumber | 13354 |
-| 3236 | 根茎 | gen jing genjing | rimpang | 61261 |
-| 3237 | 格付け | kakuzuke | peringkat | 14796 |
-| 3238 | 格好いい | kakkou ii | keren | 11513 |
-| 3239 | 格納庫 | ge na ku genaku ge naku gena ku | hanggar | 20032 |
-| 3240 | 桂馬 | gui ma guima | kuda | 38977 |
-| 3241 | 桟敷 | zhan fu | galeri | 52526 |
-| 3242 | 桟橋 | zhan qiao | dermaga | 17509 |
-| 3243 | 梅雨 | mei yu meiyu | musim hujan | 9221 |
-| 3244 | 棄てる | suteru | buang | 55559 |
-| 3245 | 椅子 | yi zi yizi | kursi | 3062 |
-| 3246 | 椋鳥 | liang niao | jalak | 99536 |
-| 3247 | 植える | ueru | tanam | 21634 |
-| 3248 | 植物 | zhi wu zhiwu | tumbuhan | 2094 |
-| 3249 | 検疫 | keneki | karantina | 29768 |
-| 3250 | 業界 | ye jie yejie | industri | 1147 |
-| 3251 | 極楽鳥 | ji le niao | cenderawasih | 90225 |
-| 3252 | 極端 | ji duan jiduan | ekstrem | 4968 |
-| 3253 | 極限 | ji xian jixian | limit | 9819 |
-| 3254 | 楽しい | tanoshii | lucu | 628 |
-| 3255 | 楽しむ | tanoshimu | menikmati | 2884 |
-| 3256 | 楽団 | gakudan | grup | 13950 |
-| 3257 | 楽曲 | le qu | komposisi | 3180 |
-| 3258 | 楽譜 | le pu | partitur | 9223 |
-| 3259 | 概念 | gai nian gainian | konsep | 2588 |
-| 3260 | 概念的 | gai nian de gainian | konseptual | 44605 |
-| 3261 | 榴弾 | liu dan | granat | 35035 |
-| 3262 | 構う | kamau | peduli | 27770 |
-| 3263 | 構図 | gou tu | komposisi | 6872 |
-| 3264 | 構造 | gou zao gouzao | kerangka | 1217 |
-| 3265 | 様子 | yang zi | keadaan | 1287 |
-| 3266 | 標本 | biao ben biaoben | spesimen | 13952 |
-| 3267 | 標準 | biao zhun biaozhun | standar | 2051 |
-| 3268 | 権利 | kenri | hak | 1218 |
-| 3269 | 権限 | kengen | mandat | 3247 |
-| 3270 | 横隔膜 | heng ge mo henggemo heng gemo hengge mo | diafragma | 38120 |
-| 3271 | 横領 | heng ling hengling | penggelapan | 14156 |
-| 3272 | 樹木 | shu mu shumu | pohon | 10643 |
-| 3273 | 樹皮 | shu pi shupi | pepagan | 25477 |
-| 3274 | 樹立 | shu li shuli | yayasan | 20857 |
-| 3275 | 橋梁 | qiao liang qiaoliang | jembatan | 30500 |
-| 3276 | 機会 | ji hui jihui | kesempatan | 991 |
-| 3277 | 機体 | ji ti jiti | badan | 3511 |
-| 3278 | 機略 | ji lve jilve | strategi | 96299 |
-| 3279 | 機長 | ji zhang jizhang | kapten | 13358 |
-| 3280 | 欠乏 | qian fa qianfa | kekurangan | 26415 |
-| 3281 | 欠席 | qian xi qianxi | ketidakhadiran | 9504 |
-| 3282 | 欠損 | qian sun qiansun | defisit | 15221 |
-| 3283 | 欠点 | qian dian qiandian | cacat | 6402 |
-| 3284 | 欠片 | qian pian qianpian | fragmen | 11323 |
-| 3285 | 欠落 | qian luo qianluo | ketidakhadiran | 18261 |
-| 3286 | 欠陥 | qian xian | cacat | 6403 |
-| 3287 | 次に | tsugi ni | lalu | 2475 |
-| 3288 | 次元 | ci yuan ciyuan | matra | 1723 |
-| 3289 | 欧州 | ou zhou ouzhou | eropa | 3728 |
-| 3290 | 欧米 | ou mi oumi | barat | 4621 |
-| 3291 | 歌う | utau | nyanyi, bernyanyi | 3181 |
-| 3292 | 歌劇 | ge ju geju | opera | 19235 |
-| 3293 | 歌唱 | ge chang gechang | menyanyi | 9822 |
-| 3294 | 歌手 | ge shou geshou | penyanyi | 4530 |
-| 3295 | 歌詞 | ge ci geci | lirik | 2375 |
-| 3296 | 歌謡 | ge yao | balada | 10645 |
-| 3297 | 歓楽街 | huan le jie | lokalisasi | 37710 |
-| 3298 | 止まる | tomaru | berhenti | 5640 |
-| 3299 | 正しい | tadashii | benar | 1042 |
-| 3300 | 正す | tadasu | tepat | 20037 |
-| 3301 | 正味 | zheng wei zhengwei | jaring | 31236 |
-| 3302 | 正弦 | zheng xian zhengxian | sinus | 51600 |
-| 3303 | 正方形 | zheng fang xing zhengfangxing zheng fangxing zhengfang xing | persegi | 18991 |
-| 3304 | 正気 | seiki | kewarasan | 7864 |
-| 3305 | 正直 | zheng zhi zhengzhi | jujur | 796 |
-| 3306 | 正確 | zheng que zhengque | sempurna | 1692 |
-| 3307 | 正統 | zheng tong zhengtong | ortodoksi | 9674 |
-| 3308 | 正義 | zheng yi zhengyi | keadilan | 2008 |
-| 3309 | 正解 | zheng jie | tepat | 2476 |
-| 3310 | 正門 | zheng men zhengmen | portal | 17755 |
-| 3311 | 此処 | ci chu | di sini | 14158 |
-| 3312 | 武人 | wu ren wuren | pendekar | 36145 |
-| 3313 | 武器 | wu qi wuqi | senjata | 1016 |
-| 3314 | 武者 | wu zhe wuzhe | pendekar | 15692 |
-| 3315 | 歩き | aruki | jalan-jalan | 2944 |
-| 3316 | 歩き回る | arukimawaru | jalan | 31237 |
-| 3317 | 歩く | aruku | jalan, berjalan | 2838 |
-| 3318 | 歩み寄り | ayumiyori | kompromi | 37318 |
-| 3319 | 歩兵 | fuhyou | infanteri | 13954 |
-| 3320 | 歩行 | hokou | jalan-jalan | 5351 |
-| 3321 | 歪み | yugami | kekocakan | 9823 |
-| 3322 | 歪曲 | wai qu waiqu | kekerasan | 24233 |
-| 3323 | 歯 | chi | gigi | 1891 |
-| 3324 | 歯医者 | chi yi zhe yizhe | dokter gigi | 6873 |
-| 3325 | 歯根 | chi gen | akar | 44164 |
-| 3326 | 歯肉 | chi rou | gusi | 45506 |
-| 3327 | 歯茎 | chi jing | gusi | 19506 |
-| 3328 | 歳入 | sui ru | pendapatan | 26418 |
-| 3329 | 死ぬ | shinu | mati | 550 |
-| 3330 | 死亡 | si wang siwang | kematian | 1395 |
-| 3331 | 死刑 | si xing sixing | hukuman mati | 3317 |
-| 3332 | 死神 | si shen sishen | malaikat maut | 9225 |
-| 3333 | 残り火 | nokoribi | bara | 68175 |
-| 3334 | 残業 | can ye canye | uang lembur | 3318 |
-| 3335 | 残額 | can e can'e | saldo | 42359 |
-| 3336 | 残骸 | can hai canhai | serpihan | 14160 |
-| 3337 | 殴る | naguru | pukul | 7737 |
-| 3338 | 殴打 | ou da ouda | pukulan | 25795 |
-| 3339 | 段ボール | dan booru | karton | 12591 |
-| 3340 | 段階 | duan jie duanjie | fase | 1324 |
-| 3341 | 殺す | korosu | bunuh, membunuh | 2095 |
-| 3342 | 殺人 | sha ren sharen | pembunuhan | 1289 |
-| 3343 | 殺害 | sha hai shahai | pembunuhan | 2096 |
-| 3344 | 殺菌 | sha jun shajun | sterilisasi | 14802 |
-| 3345 | 母体 | mu ti muti | matriks | 13359 |
-| 3346 | 母校 | mu xiao muxiao | almamater | 13360 |
-| 3347 | 母胎 | mu tai mutai | rahim | 65832 |
-| 3348 | 母集団 | haha shuudan | populasi | 40644 |
-| 3349 | 毎年 | mei nian | tahunan | 1808 |
-| 3350 | 毎日 | mei ri | harian | 457 |
-| 3351 | 毎月 | mei yue | bulanan | 3248 |
-| 3352 | 毎週 | mei zhou | mingguan | 2770 |
-| 3353 | 毒殺 | du sha dusha | keracunan | 20589 |
-| 3354 | 毒液 | du ye duye | bisa | 52048 |
-| 3355 | 毒素 | du su dusu | toksin | 17072 |
-| 3356 | 比べる | kuraberu | bandingkan | 4346 |
-| 3357 | 比例 | bi li bili | proporsi | 6076 |
-| 3358 | 比率 | bi lv bilv | angka | 5200 |
-| 3359 | 毛布 | mao bu maobu | selimut | 8791 |
-| 3360 | 毛皮 | mao pi maopi | bulu | 10818 |
-| 3361 | 毛穴 | mao xue maoxue | pori | 6294 |
-| 3362 | 毛細管 | mao xi guan maoxiguan mao xiguan maoxi guan | kapiler | 62959 |
-| 3363 | 毛細血管 | mao xi xue guan maoxi xueguan | kapiler | 35398 |
-| 3364 | 氏名 | shi ming shiming | nama lengkap | 9675 |
-| 3365 | 氏族 | shi zu shizu | klan | 32323 |
-| 3366 | 民主 | min zhu minzhu | demokrasi | 2647 |
-| 3367 | 民事 | min shi minshi | sipil | 8932 |
-| 3368 | 民兵 | min bing minbing | milisi | 21094 |
-| 3369 | 民謡 | min yao | balada | 21095 |
-| 3370 | 気 | ki | qi | 58 |
-| 3371 | 気の毒 | kinodoku | maaf | 8239 |
-| 3372 | 気まずい | kimazui | canggung | 16875 |
-| 3373 | 気付く | kizuku | mewujudkan | 6525 |
-| 3374 | 気候 | kikou | iklim | 5747 |
-| 3375 | 気味 | kimi | ber- | 4347 |
-| 3376 | 気圧 | kiatsu | tekanan atmosfer | 6760 |
-| 3377 | 気孔 | kikou | pori | 65219 |
-| 3378 | 気持ち | kimochi | perasaan | 283 |
-| 3379 | 気配 | kehai | kehadiran | 5982 |
-| 3380 | 気難しい | kimuzukashii | pemarah | 36538 |
-| 3381 | 水 | shui | air | 259 |
-| 3382 | 水っぽい | mizuppoi | berair | 55567 |
-| 3383 | 水差し | mizusashi | kendi | 57647 |
-| 3384 | 水族館 | shui zu guan shuizu | akuarium | 7870 |
-| 3385 | 水晶 | shui jing shuijing | kuarsa | 10457 |
-| 3386 | 水曜 | shui yao shuiyao | hari rabu | 8006 |
-| 3387 | 水曜日 | shui yao ri shuiyaori shui yaori shuiyao ri | hari rabu | 5555 |
-| 3388 | 水泳 | shui yong shuiyong | berenang | 6406 |
-| 3389 | 水無月 | shui wu yue shuiwuyue shui wuyue shuiwu yue | juni | 28735 |
-| 3390 | 水牛 | shui niu shuiniu | kerbau | 29440 |
-| 3391 | 水着 | shui zhe shuizhe | baju renang | 2210 |
-| 3392 | 水筒 | shui tong shuitong | labu | 17757 |
-| 3393 | 水道 | shui dao shuidao | akueduk | 4195 |
-| 3394 | 氷 | bing | es | 2648 |
-| 3395 | 氾濫 | fan lan | banjir | 12241 |
-| 3396 | 汚い | kitanai | kotor | 3065 |
-| 3397 | 汚す | yogosu | tanah | 17758 |
-| 3398 | 汚辱 | wu ru | penghinaan | 68772 |
-| 3399 | 決定 | jue ding jueding | keputusan | 442 |
-| 3400 | 決心 | jue xin juexin | resolusi | 10652 |
-| 3401 | 決意 | jue yi jueyi | keputusan | 4431 |
-| 3402 | 汽笛 | qi di qidi | peluit | 36541 |
-| 3403 | 沈む | shizumu | menyelam | 10821 |
-| 3404 | 沈める | shizumeru | tenggelam | 25799 |
-| 3405 | 沈黙 | shen mo | diam! | 6876 |
-| 3406 | 沢山 | takusan | banyak | 1186 |
-| 3407 | 治世 | zhi shi zhishi | pemerintahan | 27780 |
-| 3408 | 治癒 | zhi yu | terapi | 10654 |
-| 3409 | 法人 | fa ren faren | badan hukum | 1499 |
-| 3410 | 法令 | fa ling faling | undang-undang | 7497 |
-| 3411 | 法曹 | fa cao | pengacara | 27439 |
-| 3412 | 法案 | fa an fa'an | rancangan undang-undang | 4732 |
-| 3413 | 法王 | fa wang fawang | paus | 21948 |
-| 3414 | 泡沫 | pao mo paomo | fana | 29444 |
-| 3415 | 泡立つ | awadatsu | buih | 59175 |
-| 3416 | 波止場 | bo zhi chang bozhichang bo zhichang bozhi chang | dermaga | 29778 |
-| 3417 | 泣き声 | nakigoe | tangisan | 30163 |
-| 3418 | 泣き所 | nakidokoro | kelemahan | 75348 |
-| 3419 | 泣き虫 | nakimushi | cengeng | 22500 |
-| 3420 | 泥棒 | ni bang nibang | pencuri | 5353 |
-| 3421 | 注文 | zhu wen zhuwen | pesanan | 1843 |
-| 3422 | 注目 | zhu mu zhumu | siap | 1359 |
-| 3423 | 泳ぎ | oyogi | berenang | 13955 |
-| 3424 | 泳ぐ | oyogu | renang, berenang | 12429 |
-| 3425 | 洋服 | yang fu yangfu | setelan | 5202 |
-| 3426 | 洗う | arau | cuci, mencuci | 6644 |
-| 3427 | 洗浄 | xi jing | mencuci | 7000 |
-| 3428 | 洗濯 | xi zhuo xizhuo | binatu | 2840 |
-| 3429 | 洗礼 | xi li xili | baptis | 12431 |
-| 3430 | 洗練 | xi lian xilian | kilau | 9677 |
-| 3431 | 洗脳 | xi nao | cuci otak | 6408 |
-| 3432 | 洞察 | dong cha dongcha | kecerdikan | 16877 |
-| 3433 | 洞穴 | dong xue dongxue | gua | 29098 |
-| 3434 | 洞窟 | dong ku dongku | gua | 6296 |
-| 3435 | 洪水 | hong shui hongshui | banjir | 8241 |
-| 3436 | 活力 | huo li huoli | tenaga | 15457 |
-| 3437 | 派生 | pai sheng paisheng | turunan | 8356 |
-| 3438 | 派閥 | pai fa paifa | faksi | 8357 |
-| 3439 | 流す | nagasu | memutar | 4810 |
-| 3440 | 流れる | nagareru | alir, mengalir | 3183 |
-| 3441 | 流産 | liu chan | menghentikan | 19247 |
-| 3442 | 流行 | liu xing liuxing | mode | 2529 |
-| 3443 | 流行り | hayari | mode | 6077 |
-| 3444 | 浮く | uku | apung, mengapung | 16166 |
-| 3445 | 浮腫 | fu zhong fuzhong | edema | 32327 |
-| 3446 | 浮腫み | mukumi | edema | 60236 |
-| 3447 | 浴びせる | abiseru | memandikan | 32753 |
-| 3448 | 浴びる | abiru | mandi | 9678 |
-| 3449 | 海 | hai | laut | 515 |
-| 3450 | 海峡 | hai xia haixia | selat | 14806 |
-| 3451 | 海水 | hai shui haishui | air garam | 9991 |
-| 3452 | 海老 | hai lao hailao | udang | 11155 |
-| 3453 | 海苔 | hai tai haitai | nori | 11156 |
-| 3454 | 海草 | hai cao haicao | lamun | 36548 |
-| 3455 | 海賊 | hai zei haizei | bajak laut | 3249 |
-| 3456 | 海賊版 | hai zei ban haizei | pembajakan | 22231 |
-| 3457 | 海鼠 | hai shu haishu | teripang | 96319 |
-| 3458 | 涅槃 | nie pan niepan | nirwana | 30506 |
-| 3459 | 消しゴム | keshi gomu | penghapus | 16642 |
-| 3460 | 消す | kesu | menghapus | 3250 |
-| 3461 | 消化 | xiao hua xiaohua | pencernaan | 3572 |
-| 3462 | 消毒 | xiao du xiaodu | desinfeksi | 8937 |
-| 3463 | 消滅 | xiao mie xiaomie | kematian | 3124 |
-| 3464 | 消費 | xiao fei xiaofei | konsumsi | 814 |
-| 3465 | 涼しい | suzushii | sejuk | 8797 |
-| 3466 | 淡い | awai | pingsan | 14807 |
-| 3467 | 淫売 | yin mai | prostitusi | 78529 |
-| 3468 | 深まる | fukamaru | memperdalam | 19249 |
-| 3469 | 深める | fukameru | memperdalam | 15461 |
-| 3470 | 深刻 | shen ke shenke | serius | 3383 |
-| 3471 | 深度 | shen du shendu | kedalaman | 18009 |
-| 3472 | 混ざる | mazaru | mencampur | 28743 |
-| 3473 | 混合 | hun he hunhe | mencampur | 7002 |
-| 3474 | 清い | kiyoi | bersih | 45097 |
-| 3475 | 清酒 | qing jiu qingjiu | sake | 27785 |
-| 3476 | 渇き | kawaki | haus | 26120 |
-| 3477 | 渓谷 | xi gu | lembah | 11521 |
-| 3478 | 減らす | herasu | mengurangi | 5558 |
-| 3479 | 減税 | jian shui jianshui | relief | 16399 |
-| 3480 | 減算 | jian suan jiansuan | pengurangan | 44176 |
-| 3481 | 減速 | jian su jiansu | perlambatan | 10146 |
-| 3482 | 渡し船 | watashibune | feri | 90248 |
-| 3483 | 渡す | watasu | maju | 5455 |
-| 3484 | 渡船 | du chuan duchuan | feri | 59701 |
-| 3485 | 温かみ | atatakami | kehangatan | 38995 |
-| 3486 | 測る | hakaru | ukur | 14377 |
-| 3487 | 測定 | ce ding ceding | ukur | 3797 |
-| 3488 | 測量 | ce liang celiang | survei | 14588 |
-| 3489 | 渾名 | hun ming hunming | panggilan | 53081 |
-| 3490 | 湖 | hu | danau | 3519 |
-| 3491 | 湯呑み | yunomi | cawan | 49215 |
-| 3492 | 湯飲み | yunomi | cawan | 62978 |
-| 3493 | 湿布 | shi bu shibu | kompres | 26792 |
-| 3494 | 湿気 | shikke | kelembapan | 13565 |
-| 3495 | 満ちる | michiru | penuh | 36550 |
-| 3496 | 満腹 | man fu | kenyang | 14378 |
-| 3497 | 満足 | man zu | memuaskan | 1043 |
-| 3498 | 準備 | zhun bei zhunbei | persiapan | 723 |
-| 3499 | 溜まる | tamaru | akumulasi | 13567 |
-| 3500 | 溢れる | afureru | urukan | 6529 |
-| 3501 | 溶液 | rong ye rongye | larutan | 22506 |
-| 3502 | 溺れる | oboreru | menenggelamkan | 14168 |
-| 3503 | 滅ぼす | horobosu | kudeta | 12987 |
-| 3504 | 滅亡 | mie wang miewang | kematian | 7632 |
-| 3505 | 滑らか | nameraka | halus | 12810 |
-| 3506 | 滑る | suberu | terpeleset | 15232 |
-| 3507 | 滑車 | hua che huache | katrol | 41980 |
-| 3508 | 漁場 | yu chang yuchang | pemancingan | 28094 |
-| 3509 | 漁夫 | yu fu yufu | nelayan | 38997 |
-| 3510 | 漁師 | yu shi yushi | nelayan | 8943 |
-| 3511 | 漁業 | yu ye yuye | penangkapan ikan | 9512 |
-| 3512 | 漂う | tadayou | apung | 9826 |
-| 3513 | 漏れ | more | bocor | 3384 |
-| 3514 | 漏れる | moreru | bocor | 18763 |
-| 3515 | 漏斗 | lou dou loudou | corong | 45100 |
-| 3516 | 演技 | yan ji yanji | akting | 3252 |
-| 3517 | 演算 | yan suan yansuan | senarai | 13369 |
-| 3518 | 演習 | yan xi yanxi | manuver | 6881 |
-| 3519 | 演説 | yan shuo | pidato | 5124 |
-| 3520 | 漕ぐ | kogu | baris | 35781 |
-| 3521 | 潜る | moguru | menyelam | 21098 |
-| 3522 | 潜伏 | qian fu qianfu | kerahasiaan | 12056 |
-| 3523 | 潰す | tsubusu | puing | 6882 |
-| 3524 | 激怒 | ji nu jinu | murka | 5983 |
-| 3525 | 激流 | ji liu jiliu | katarak | 30877 |
-| 3526 | 濁音 | zhuo yin zhuoyin | suara | 56109 |
-| 3527 | 濡らす | nurasu | basah | 33509 |
-| 3528 | 濡れる | nureru | basah | 17082 |
-| 3529 | 濫用 | lan yong lanyong | penyalahgunaan | 22771 |
-| 3530 | 瀬戸物 | lai hu wu | tembikar | 72947 |
-| 3531 | 灌木 | guan mu guanmu | semak | 68789 |
-| 3532 | 火 | huo | api | 815 |
-| 3533 | 火事 | huo shi | kebakaran | 6530 |
-| 3534 | 火星 | huo xing huoxing | mars | 5356 |
-| 3535 | 火曜 | huo yao huoyao | hari selasa | 8123 |
-| 3536 | 火曜日 | huo yao ri huoyaori huo yaori huoyao ri | hari selasa | 5562 |
-| 3537 | 火災 | huo zai huozai | kebakaran | 4107 |
-| 3538 | 火葬 | huo zang huozang | kremasi | 11524 |
-| 3539 | 灰 | hui | abu | 5643 |
-| 3540 | 灰皿 | hui min huimin | asbak | 16171 |
-| 3541 | 灰色 | hui se huise | abu-abu | 7499 |
-| 3542 | 炭水化物 | tan shui hua wu shuihuawu shui huawu shuihua wu | karbohidrat | 9361 |
-| 3543 | 無い | nai | bukan, tidak | 161 |
-| 3544 | 無二 | wu er wu'er | tunggal | 19004 |
-| 3545 | 無人 | wu ren wuren | nirawak | 3573 |
-| 3546 | 無作法 | wu zuo fa zuofa | perjalanan | 66961 |
-| 3547 | 無慈悲 | wu ci bei cibei | sadis | 17318 |
-| 3548 | 無所属 | wu suo shu suoshu | merdeka | 12057 |
-| 3549 | 無敵 | wu di wudi | tak terkalahkan | 5984 |
-| 3550 | 無精 | wu jing wujing | kemalasan | 44182 |
-| 3551 | 無視 | wu shi wushi | pemberontakan | 1726 |
-| 3552 | 焼き物 | yakimono | porselen | 38526 |
-| 3553 | 焼き鳥 | yakitori | sate | 10467 |
-| 3554 | 焼ける | yakeru | membakar | 17765 |
-| 3555 | 焼入れ | yakiire | pendinginan | 52070 |
-| 3556 | 煙 | yan | asap | 4813 |
-| 3557 | 煙突 | yan tu yantu | cerobong | 15934 |
-| 3558 | 煮汁 | zhu zhi zhuzhi | kaldu | 42795 |
-| 3559 | 熟語 | shu yu shuyu | idiom | 17766 |
-| 3560 | 熨斗 | yun dou yundou | setrika | 57152 |
-| 3561 | 熱い | atsui | panas | 2695 |
-| 3562 | 熱心 | re xin rexin | antusias | 4971 |
-| 3563 | 熱量 | re liang reliang | tenaga | 18529 |
-| 3564 | 燃える | moeru | bakar | 7135 |
-| 3565 | 燃え上がる | moeagaru | nyala | 31950 |
-| 3566 | 燃料 | ran liao ranliao | bahan bakar | 2259 |
-| 3567 | 燃焼 | ran shao | pembakaran | 6082 |
-| 3568 | 片付ける | katazukeru | bersih | 11160 |
-| 3569 | 牛乳 | niu ru niuru | susu | 4533 |
-| 3570 | 牛肉 | niu rou niurou | daging sapi | 9365 |
-| 3571 | 牡蠣 | mu li muli | tiram | 11331 |
-| 3572 | 牡鹿 | mu lu mulu | duri | 51625 |
-| 3573 | 牧場 | mu chang muchang | produk susu | 7255 |
-| 3574 | 物流 | wu liu wuliu | logistik | 9366 |
-| 3575 | 物語る | monogataru | menceritakan | 31603 |
-| 3576 | 特に | tokuni | lebih-lebih | 349 |
-| 3577 | 特売 | te mai | penjualan | 20055 |
-| 3578 | 特定 | te ding teding | spesifik | 929 |
-| 3579 | 特異 | te yi teyi | beda | 7876 |
-| 3580 | 特約 | te yue teyue | perjanjian | 26796 |
-| 3581 | 犠牲 | xi sheng | kurban | 2652 |
-| 3582 | 犬 | quan | anjing | 495 |
-| 3583 | 犬歯 | quan chi | taring | 45110 |
-| 3584 | 狩る | karu | buru, berburu | 17321 |
-| 3585 | 独り | hitori | sendiri | 9514 |
-| 3586 | 独り占め | hitorijime | monopoli | 17088 |
-| 3587 | 独占 | du zhan duzhan | monopoli | 4109 |
-| 3588 | 独房 | du fang dufang | sel | 31265 |
-| 3589 | 独立 | du li duli | kemerdekaan | 1965 |
-| 3590 | 独逸 | du yi duyi | jerman | 74151 |
-| 3591 | 狭い | semai | sempit | 3657 |
-| 3592 | 猛威 | meng wei mengwei | kekerasan | 26438 |
-| 3593 | 猛獣 | meng shou | buas | 19257 |
-| 3594 | 猥褻 | wei xie weixie | pornografi | 20057 |
-| 3595 | 猶予 | you yu youyu | ekstensi | 8363 |
-| 3596 | 獅子 | shi zi shizi | singa | 8364 |
-| 3597 | 獲物 | huo wu huowu | mangsa | 9993 |
-| 3598 | 玄関 | xuan guan | foyer | 4628 |
-| 3599 | 率いる | hikiiru | timbal | 9994 |
-| 3600 | 率直 | shuai zhi shuaizhi | lurus | 10829 |
-| 3601 | 玉子 | yu zi yuzi | telur | 11902 |
-| 3602 | 玉葱 | yu cong yucong | bawang | 34267 |
-| 3603 | 王冠 | wang guan wangguan | mahkota | 11334 |
-| 3604 | 王国 | wang guo wangguo | kerajaan | 2531 |
-| 3605 | 王族 | wang zu wangzu | royalti | 12437 |
-| 3606 | 王様 | wang yang | raja | 5566 |
-| 3607 | 玻璃 | bo li boli | kaca | 71751 |
-| 3608 | 珈琲 | jia bei | kopi | 10292 |
-| 3609 | 珊瑚 | shan hu shanhu | karang | 21654 |
-| 3610 | 珠玉 | zhu yu zhuyu | permata | 33889 |
-| 3611 | 現れる | arawareru | muncul | 3184 |
-| 3612 | 現場 | xian chang xianchang | tempat kejadian | 953 |
-| 3613 | 現存 | xian cun xiancun | riil | 13758 |
-| 3614 | 現状 | xian zhuang xianzhuang | status quo | 2146 |
-| 3615 | 現行 | xian xing xianxing | arus | 4896 |
-| 3616 | 現象 | xian xiang xianxiang | fenomena | 2212 |
-| 3617 | 球体 | qiu ti qiuti | bola | 15030 |
-| 3618 | 理念 | li nian linian | ideologi | 6414 |
-| 3619 | 理想 | li xiang lixiang | ideal | 1933 |
-| 3620 | 理想郷 | li xiang xiang lixiang | utopia | 28405 |
-| 3621 | 理解 | li jie lijie | pengertian | 324 |
-| 3622 | 理論 | li lun lilun | teori | 1966 |
-| 3623 | 琥珀 | hu po hupo | amber | 13375 |
-| 3624 | 瑜伽 | yu jia yujia | yoga | 81140 |
-| 3625 | 瑪瑙 | ma nao manao | akik | 55104 |
-| 3626 | 環境 | huan jing huanjing | lingkungan | 531 |
-| 3627 | 瓦礫 | wa li wali | puing | 19007 |
-| 3628 | 甘い | amai | manis | 1934 |
-| 3629 | 甘口 | gan kou gankou | manis | 25156 |
-| 3630 | 生きる | ikiru | hidup | 1727 |
-| 3631 | 生き方 | ikikata | gaya hidup | 5359 |
-| 3632 | 生き残り | ikinokori | penyintas | 10149 |
-| 3633 | 生まれ | umare | lahir | 573 |
-| 3634 | 生まれる | umareru | lahir | 2945 |
-| 3635 | 生み出す | umidasu | menciptakan | 7744 |
-| 3636 | 生む | umu | melahirkan | 8510 |
-| 3637 | 生命 | sheng ming shengming | hidup | 1656 |
-| 3638 | 生地 | sheng di shengdi | adonan | 6766 |
-| 3639 | 生姜 | sheng jiang shengjiang | jahe | 10832 |
-| 3640 | 生憎 | sheng zeng shengzeng | sayangnya | 30518 |
-| 3641 | 生活 | sheng huo shenghuo | kehidupan | 308 |
-| 3642 | 生涯 | sheng ya shengya | seumur hidup | 4029 |
-| 3643 | 生産 | sheng chan | produksi | 869 |
-| 3644 | 生計 | sheng ji shengji | penghidupan | 14813 |
-| 3645 | 生長 | sheng zhang shengzhang | pertumbuhan | 35061 |
-| 3646 | 産婆 | chan po | bidan | 67573 |
-| 3647 | 産業 | chan ye | industri | 1625 |
-| 3648 | 用意 | yong yi yongyi | siap | 740 |
-| 3649 | 田園 | tian yuan tianyuan | desa | 21365 |
-| 3650 | 甲羅 | jia luo jialuo | tempurung | 19260 |
-| 3651 | 甲虫 | jia chong jiachong | kumbang | 32778 |
-| 3652 | 申し入れる | moushiireru | pindah | 74774 |
-| 3653 | 申し出る | moushideru | tawaran | 29117 |
-| 3654 | 申し立て | moushitate | tuduhan | 10470 |
-| 3655 | 申し込み | moushikomi | pendaftaran | 7259 |
-| 3656 | 申請 | shen qing shenqing | pendaftaran | 2380 |
-| 3657 | 男 | nan | lelaki, laki-laki, pria | 140 |
-| 3658 | 画面 | hua mian huamian | layar | 1017 |
-| 3659 | 界隈 | jie wei | kepenggemaran | 7005 |
-| 3660 | 畏れ | osore | takut | 39862 |
-| 3661 | 畏れる | osoreru | takut | 79848 |
-| 3662 | 略奪 | lve duo lveduo | menjarah | 9515 |
-| 3663 | 畦道 | qi dao | jalan | 86024 |
-| 3664 | 番付 | fan fu fanfu | peringkat | 20871 |
-| 3665 | 異動 | yi dong yidong | penghapusan | 10151 |
-| 3666 | 異名 | yi ming yiming | alias | 21657 |
-| 3667 | 異常 | yi chang yichang | abnormal | 1362 |
-| 3668 | 異性愛者 | yi xing ai zhe yixing aizhe | heteroseksual | 42807 |
-| 3669 | 畳む | tatamu | lipat | 41556 |
-| 3670 | 疎い | utoi | bebal | 22246 |
-| 3671 | 疑惑 | yi huo yihuo | ketidakpercayaan | 3866 |
-| 3672 | 疲れ | tsukare | kelelahan | 842 |
-| 3673 | 疲れる | tsukareru | kelelahan | 6769 |
-| 3674 | 疾病 | ji bing jibing | penyakit | 14597 |
-| 3675 | 病人 | bing ren bingren | pasien | 14598 |
-| 3676 | 病原菌 | bing yuan jun bingyuanjun bing yuanjun bingyuan jun | patogen | 24562 |
-| 3677 | 病弱 | bing ruo bingruo | hijau | 25161 |
-| 3678 | 病理 | bing li bingli | patologi | 17775 |
-| 3679 | 症候群 | zheng hou qun zhenghouqun zheng houqun zhenghou qun | sindrom | 5645 |
-| 3680 | 痕跡 | hen ji henji | jejak | 9370 |
-| 3681 | 痛ましい | itamashii | payah | 28754 |
-| 3682 | 痛み | itami | rasa sakit | 1696 |
-| 3683 | 痛む | itamu | melukai | 12824 |
-| 3684 | 痛める | itameru | melukai | 24563 |
-| 3685 | 瘢痕 | ban hen banhen | parut | 47376 |
-| 3686 | 療法 | liao fa liaofa | terapi | 3943 |
-| 3687 | 発刊 | fa kan | terbitan | 19263 |
-| 3688 | 発掘 | fa jue | ekshumasi | 5752 |
-| 3689 | 発熱 | fa re | demam | 12063 |
-| 3690 | 発破 | fa po | peledak | 39462 |
-| 3691 | 発行 | fa xing | penerbitan | 1846 |
-| 3692 | 発見 | fa jian | penemuan | 551 |
-| 3693 | 発車 | fa che | keberangkatan | 9082 |
-| 3694 | 白 | bai | putih | 595 |
-| 3695 | 白い | shiroi | putih | 2055 |
-| 3696 | 白亜 | bai ya baiya | kapur | 40668 |
-| 3697 | 白内障 | bai nei zhang baineizhang bai neizhang bainei zhang | katarak | 39008 |
-| 3698 | 白状 | bai zhuang baizhuang | pengakuan | 24564 |
-| 3699 | 白痴 | bai chi baichi | bodoh | 27144 |
-| 3700 | 白色 | bai se baise | putih | 8367 |
-| 3701 | 白銀 | bai yin baiyin | perak | 25166 |
-| 3702 | 白雪姫 | bai xue ji baixue | salju | 15244 |
-| 3703 | 百万長者 | bai wan zhang zhe baiwan | jutawan | 71138 |
-| 3704 | 百分率 | bai fen lv baifenlv bai fenlv baifen lv | persentase | 99579 |
-| 3705 | 百姓 | bai xing baixing | petani | 16409 |
-| 3706 | 百科全書 | bai ke quan shu baike quanshu | ensiklopedia | 85339 |
-| 3707 | 百貨店 | bai huo dian baihuodian bai huodian baihuo dian | toko serba ada | 8658 |
-| 3708 | 皆殺し | minagoroshi | pembantaian | 12825 |
-| 3709 | 皇女 | huang nv huangnv | ratu | 28103 |
-| 3710 | 皇室 | huang shi huangshi | keluarga kerajaan | 9833 |
-| 3711 | 皇族 | huang zu huangzu | royalti | 13178 |
-| 3712 | 皐月 | gao yue | mei | 15948 |
-| 3713 | 皮 | pi | kulit | 2844 |
-| 3714 | 皮肉 | pi rou pirou | sarkasme | 5987 |
-| 3715 | 皮膚 | pi fu pifu | kulit | 3870 |
-| 3716 | 皮革 | pi ge pige | kulit | 26445 |
-| 3717 | 盆地 | pen di pendi | cekungan | 29461 |
-| 3718 | 盗み | nusumi | pencurian | 13179 |
-| 3719 | 盗塁 | dao lei | mencuri | 17776 |
-| 3720 | 盗難 | dao nan daonan | pencurian | 9684 |
-| 3721 | 盛り土 | moritsuchi | bukit | 36563 |
-| 3722 | 目 | mu | mata | 64 |
-| 3723 | 直す | naosu | tepat | 5275 |
-| 3724 | 直列 | zhi lie zhilie | lurus | 23078 |
-| 3725 | 直径 | zhi jing zhijing | diameter | 6535 |
-| 3726 | 直感 | zhi gan zhigan | intuisi | 6416 |
-| 3727 | 直線 | zhi xian zhixian | lurus | 7007 |
-| 3728 | 直腸 | zhi chang zhichang | rektum | 25170 |
-| 3729 | 相互 | xiang hu xianghu | umum | 2478 |
-| 3730 | 相応しい | fusawashii | sesuai | 9996 |
-| 3731 | 相撲 | xiang pu xiangpu | sumo | 4816 |
-| 3732 | 相続 | xiang xu | suksesi | 4356 |
-| 3733 | 相談 | xiang tan xiangtan | konsultasi | 1151 |
-| 3734 | 相関 | xiang guan | korelasi | 9835 |
-| 3735 | 眉毛 | mei mao meimao | alis | 13383 |
-| 3736 | 看板 | kan ban | baliho | 3662 |
-| 3737 | 真っ直ぐ | massugu | lurus | 10300 |
-| 3738 | 真ん中 | mannaka | pusat | 3386 |
-| 3739 | 真中 | zhen zhong | pusat | 23982 |
-| 3740 | 真剣 | zhen jian | serius | 2698 |
-| 3741 | 真夜中 | zhen ye zhong yezhong | tengah malam | 8369 |
-| 3742 | 真実 | shinjitsu | kebenaran | 1967 |
-| 3743 | 真珠 | zhen zhu zhenzhu | mutiara | 11722 |
-| 3744 | 真珠貝 | zhen zhu bei zhenzhu | tiram | 93246 |
-| 3745 | 真理 | zhen li zhenli | kebenaran | 7262 |
-| 3746 | 真相 | zhen xiang zhenxiang | kebenaran | 5130 |
-| 3747 | 真言 | zhen yan zhenyan | mantra | 39009 |
-| 3748 | 眠り | nemuri | tidur | 5207 |
-| 3749 | 眠る | nemuru | tidur | 6772 |
-| 3750 | 眩しい | mabushii | menyilaukan | 16890 |
-| 3751 | 眼鏡 | yan jing yanjing | kacamata | 4357 |
-| 3752 | 着せる | kiseru | menuduh | 20872 |
-| 3753 | 着想 | zhuo xiang zhuoxiang | ide | 24571 |
-| 3754 | 着物 | zhe wu zhewu | kimono | 7748 |
-| 3755 | 着陸 | zhe lu | pendaratan | 6200 |
-| 3756 | 睦月 | mu yue | januari | 20069 |
-| 3757 | 瞬く | shibatataku | mengedipkan | 20070 |
-| 3758 | 瞬間 | shun jian shunjian | saat | 1074 |
-| 3759 | 矢印 | shi yin shiyin | panah | 12445 |
-| 3760 | 知らせる | shiraseru | memberitahu | 12068 |
-| 3761 | 知る | shiru | tahu, mengetahui | 1363 |
-| 3762 | 知人 | zhi ren | kenalan | 5647 |
-| 3763 | 知性 | zhi xing zhixing | kecerdasan | 6654 |
-| 3764 | 知識 | zhi shi zhishi | pengetahuan | 1220 |
-| 3765 | 短い | mijikai | pendek | 2425 |
-| 3766 | 短信 | duan xin duanxin | pesan | 60803 |
-| 3767 | 矮星 | ai xing aixing | kurcaci | 56133 |
-| 3768 | 矯正 | jiao zheng jiaozheng | koreksi | 8518 |
-| 3769 | 石 | shi | batu | 870 |
-| 3770 | 石塔 | shi ta shita | pagoda | 61863 |
-| 3771 | 石榴 | shi liu shiliu | delima | 84627 |
-| 3772 | 石段 | shi duan shiduan | tangga | 35432 |
-| 3773 | 石油 | shi you shiyou | minyak bumi | 4735 |
-| 3774 | 石灰 | shi hui shihui | kapur | 24870 |
-| 3775 | 石碑 | shi bei shibei | prasasti | 25504 |
-| 3776 | 石英 | shi ying shiying | kuarsa | 38152 |
-| 3777 | 石鹸 | shi jian | sabun | 10154 |
-| 3778 | 砂 | sha | pasir | 4436 |
-| 3779 | 砂利 | sha li shali | kerikil | 18278 |
-| 3780 | 砂浜 | sunahama | pasir | 13577 |
-| 3781 | 砂漠 | sha mo shamo | gurun | 5279 |
-| 3782 | 研ぎ澄ます | togisumasu | mengasah | 77928 |
-| 3783 | 研ぐ | togu | mengasah | 49711 |
-| 3784 | 研究所 | yan jiu suo yanjiusuo yan jiusuo yanjiu suo | laboratorium | 2653 |
-| 3785 | 破傷風 | po shang feng poshang | tetanus | 40676 |
-| 3786 | 破壊 | po huai | subversi | 969 |
-| 3787 | 破片 | po pian popian | fragmen | 12070 |
-| 3788 | 硝子 | xiao zi xiaozi | kaca | 20071 |
-| 3789 | 硬い | katai | keras | 7880 |
-| 3790 | 確信 | que xin quexin | kepercayaan | 3258 |
-| 3791 | 磁器 | ci qi ciqi | porselen | 27470 |
-| 3792 | 磁性 | ci xing cixing | magnetik | 34643 |
-| 3793 | 磁気 | jiki | magnetik | 10669 |
-| 3794 | 磨く | migaku | menyikat | 12071 |
-| 3795 | 示す | shimesu | tunjuk | 2214 |
-| 3796 | 礼賛 | li zan | pujian | 31619 |
-| 3797 | 社会 | she hui shehui | masyarakat | 227 |
-| 3798 | 社畜 | she chu shechu | budak korporat | 9687 |
-| 3799 | 社長 | she zhang shezhang | presiden | 1018 |
-| 3800 | 祖母 | zu mu zumu | nenek | 5281 |
-| 3801 | 祝宴 | zhu yan zhuyan | pesta | 39873 |
-| 3802 | 神無月 | shen wu yue shenwuyue shen wuyue shenwu yue | oktober | 38553 |
-| 3803 | 神秘 | shen mi shenmi | misteri | 5754 |
-| 3804 | 神経 | shinkei | saraf | 1850 |
-| 3805 | 神道 | shen dao shendao | shinto | 8519 |
-| 3806 | 祭る | matsuru | berdoa | 53107 |
-| 3807 | 祭日 | ji ri jiri | liburan | 31281 |
-| 3808 | 祭祀 | ji si jisi | ritual | 26149 |
-| 3809 | 禁制 | jin zhi jinzhi | larangan | 23081 |
-| 3810 | 禁煙 | jin yan jinyan | dilarang merokok | 6201 |
-| 3811 | 禁酒 | jin jiu jinjiu | larangan | 14817 |
-| 3812 | 福利 | fu li fuli | kesejahteraan | 18280 |
-| 3813 | 福祉 | fu zhi fuzhi | kesejahteraan | 2382 |
-| 3814 | 私服 | si fu sifu | mufti | 11910 |
-| 3815 | 秘匿 | mi ni mini | kerahasiaan | 17536 |
-| 3816 | 秘史 | mi shi mishi | anekdot | 96350 |
-| 3817 | 秘跡 | mi ji miji | sakramen | 65272 |
-| 3818 | 租界 | zu jie zujie | konsesi | 82567 |
-| 3819 | 称える | tataeru | pujian | 21969 |
-| 3820 | 移す | utsusu | pindah | 9237 |
-| 3821 | 移る | utsuru | pindah | 9238 |
-| 3822 | 移転 | yi zhuan | relokasi | 4202 |
-| 3823 | 税制 | shui zhi shuizhi | perpajakan | 13002 |
-| 3824 | 種族 | zhong zu zhongzu | ras | 5650 |
-| 3825 | 稼ぐ | kasegu | berpenghasilan | 3323 |
-| 3826 | 穀倉 | gu cang | lumbung | 65884 |
-| 3827 | 穀物 | gu wu | sereal | 13003 |
-| 3828 | 積み荷 | tsumini | membebani | 41122 |
-| 3829 | 積み重ね | tsumikasane | tumpukan | 9379 |
-| 3830 | 積む | tsumu | akumulasi | 12072 |
-| 3831 | 積荷 | ji he jihe | kargo | 31284 |
-| 3832 | 究極 | jiu ji jiuji | ekstrem | 3575 |
-| 3833 | 空 | kong | langit | 757 |
-| 3834 | 空き家 | akiya | janda | 16893 |
-| 3835 | 空想 | kong xiang kongxiang | imajinasi | 10306 |
-| 3836 | 空手 | kong shou kongshou | karate | 9999 |
-| 3837 | 空欄 | kong lan konglan | isian | 31623 |
-| 3838 | 空母 | kong mu kongmu | kapal induk | 6889 |
-| 3839 | 空白 | kong bai kongbai | spasi | 10842 |
-| 3840 | 空腹 | kong fu kongfu | lapar | 8660 |
-| 3841 | 空軍 | kong jun | angkatan udara | 7751 |
-| 3842 | 突き | tsuki | dorongan | 6657 |
-| 3843 | 突く | tsuku | memacu | 15036 |
-| 3844 | 突然変異 | totsuzen heni | mutasi | 18775 |
-| 3845 | 突起 | tu qi tuqi | proyeksi | 15037 |
-| 3846 | 窃盗 | qie dao qiedao | pencurian | 8521 |
-| 3847 | 窒素 | zhi su zhisu | nitrogen | 13765 |
-| 3848 | 立ち去る | tachisaru | berangkat | 25826 |
-| 3849 | 立つ | tatsu | diri, berdiri ( action, state ) | 2776 |
-| 3850 | 立てる | tateru | berdiri | 5044 |
-| 3851 | 立場 | li chang lichang | sudut pandang | 1399 |
-| 3852 | 立方 | li fang lifang | kubus | 31286 |
-| 3853 | 立方体 | li fang ti lifangti li fangti lifang ti | kubus | 28120 |
-| 3854 | 竜巻 | long juan | tornado | 13004 |
-| 3855 | 童話 | tong hua tonghua | dongeng | 11343 |
-| 3856 | 端末 | duan mo duanmo | terminal | 2654 |
-| 3857 | 競売 | jing mai | lelang | 16665 |
-| 3858 | 競技 | jing ji jingji | pertandingan | 2593 |
-| 3859 | 競走 | jing zou jingzou | balap | 10843 |
-| 3860 | 競馬 | jing ma jingma | balap kuda | 2888 |
-| 3861 | 竹の子 | takenoko | rebung | 53597 |
-| 3862 | 笑う | warau | tawa, tertawa | 2383 |
-| 3863 | 笑顔 | xiao yan | senyuman | 1728 |
-| 3864 | 筆記 | bi ji biji | tulisan | 16182 |
-| 3865 | 等式 | deng shi dengshi | kesamaan | 55130 |
-| 3866 | 等級 | deng ji dengji | kelas | 13388 |
-| 3867 | 筋肉 | jin rou jinrou | otot | 2317 |
-| 3868 | 答え | kotae | jawaban | 665 |
-| 3869 | 答案 | da an da'an | solusi | 28780 |
-| 3870 | 答申 | da shen dashen | laporan | 29476 |
-| 3871 | 箒星 | zhou xing | komet | 94792 |
-| 3872 | 箴言 | zhen yan zhenyan | amsal | 54141 |
-| 3873 | 範囲 | fan tong | ekstensi | 1504 |
-| 3874 | 簡約 | jian yue jianyue | penyederhanaan | 81886 |
-| 3875 | 簿記 | bu ji buji | pembukuan | 15039 |
-| 3876 | 籠る | komoru | sarang | 47396 |
-| 3877 | 米国 | mi guo miguo | amerika serikat | 1046 |
-| 3878 | 籾殻 | ni qiao | sekam | 65282 |
-| 3879 | 粗い | arai | kasar | 27156 |
-| 3880 | 粗悪 | cu e | kasar | 24267 |
-| 3881 | 粗野 | cu ye cuye | kasar | 39480 |
-| 3882 | 精子 | jing zi jingzi | peju | 5573 |
-| 3883 | 精神分裂病 | jing shen fen lie bing jingshenfenlie jing shenfenlie jingshen fenlie jingshenfen lie | skizofrenia | 59214 |
-| 3884 | 精鋭 | jing rui | elite | 14189 |
-| 3885 | 糸 | mi | benang | 3799 |
-| 3886 | 系列 | xi lie xilie | seri | 4818 |
-| 3887 | 系統 | xi tong xitong | sistem | 5652 |
-| 3888 | 糾弾 | jiu dan | pemakzulan | 15960 |
-| 3889 | 約数 | yue shu yueshu | pembagi | 70555 |
-| 3890 | 約束 | yue shu yueshu | perjanjian | 1549 |
-| 3891 | 紅潮 | hong chao hongchao | tersipu | 57699 |
-| 3892 | 紅茶 | hong cha hongcha | teh hitam | 5364 |
-| 3893 | 紋様 | wen yang | pola | 45545 |
-| 3894 | 紋章 | wen zhang wenzhang | lambang | 12615 |
-| 3895 | 紙 | zhi | kertas | 1047 |
-| 3896 | 紙幣 | zhi bi zhibi | uang kertas | 8954 |
-| 3897 | 素描 | su miao sumiao | sketsa | 59741 |
-| 3898 | 素早い | subayai | walet | 15961 |
-| 3899 | 素材 | su cai sucai | bahan | 1969 |
-| 3900 | 索引 | suo yin suoyin | indeks | 26465 |
-| 3901 | 紫苑 | zi yuan ziyuan | aster | 29135 |
-| 3902 | 細い | hosoi | tipis | 5991 |
-| 3903 | 細胞 | xi bao xibao | sel | 1627 |
-| 3904 | 細部 | xi bu xibu | rinci | 10672 |
-| 3905 | 細長い | hosonagai | memanjang | 21974 |
-| 3906 | 終夜 | zhong ye zhongye | semalaman | 65287 |
-| 3907 | 終日 | zhong ri zhongri | seharian | 17540 |
-| 3908 | 終止符 | zhong zhi fu zhongzhi | titik | 19018 |
-| 3909 | 終着駅 | shuuchaku eki | terminal | 39483 |
-| 3910 | 組み立てる | kumitateru | merakit | 20620 |
-| 3911 | 経典 | kyouten | alkitab | 20622 |
-| 3912 | 経歴 | keireki | karier | 5047 |
-| 3913 | 経済 | keizai | ekonomi | 532 |
-| 3914 | 経験 | keiken | pengalaman | 575 |
-| 3915 | 結び付ける | musubitsukeru | mengaitkan | 33536 |
-| 3916 | 結ぶ | musubu | ikat, mengikat | 6892 |
-| 3917 | 結婚式 | jie hun shi jiehunshi jie hunshi jiehun shi | pernikahan | 2216 |
-| 3918 | 結核 | jie he jiehe | tuberkulosis | 19542 |
-| 3919 | 絞め殺す | shimekorosu | mencekik | 77311 |
-| 3920 | 絞る | shiboru | peras, memeras | 16667 |
-| 3921 | 給与 | gei yu geiyu | tunjangan | 5574 |
-| 3922 | 給仕 | gei shi geishi | pelayan | 22792 |
-| 3923 | 給料 | gei liao geiliao | gaji | 2427 |
-| 3924 | 絨毯 | rong tan rongtan | karpet | 16184 |
-| 3925 | 統治 | tong zhi tongzhi | pemerintahan | 5464 |
-| 3926 | 絵図 | ezu | ilustrasi | 16421 |
-| 3927 | 絵描き | ekaki | pelukis | 11540 |
-| 3928 | 絵本 | ehon | buku bergambar | 5048 |
-| 3929 | 絶滅 | jue mie | kepunahan | 4439 |
-| 3930 | 絶頂 | jue ding | zenit | 9241 |
-| 3931 | 絶食 | jue shi | puasa | 30913 |
-| 3932 | 絹糸 | juan mi | sutra | 52584 |
-| 3933 | 続き | tsuzuki | sekuel | 1293 |
-| 3934 | 続く | tsuzuku | bersambung | 1223 |
-| 3935 | 続編 | xu bian xubian | sekuel | 4632 |
-| 3936 | 網膜 | wang mo wangmo | retina | 17110 |
-| 3937 | 綴じ込み | tojikomi | berkas | 91790 |
-| 3938 | 綴る | tsuzuru | mengeja | 25183 |
-| 3939 | 綿糸 | mian mi | katun | 66430 |
-| 3940 | 総合 | zong he | sintesis | 1294 |
-| 3941 | 総和 | zong he | keseluruhan | 51170 |
-| 3942 | 総計 | zong ji | jumlah | 20080 |
-| 3943 | 総量 | zong liang | jumlah | 24586 |
-| 3944 | 総額 | zong e | keseluruhan | 6308 |
-| 3945 | 緑色 | lv se | hijau | 6424 |
-| 3946 | 締め付ける | shimetsukeru | remas | 44657 |
-| 3947 | 練習 | lian xi lianxi | latihan | 1048 |
-| 3948 | 縫い目 | nuime | jahitan | 28786 |
-| 3949 | 縫う | nuu | jahit, menjahit | 24588 |
-| 3950 | 縫合 | feng he fenghe | jahitan | 22544 |
-| 3951 | 繊維 | xian wei | serat | 5759 |
-| 3952 | 繋がる | tsunagaru | sambung | 4360 |
-| 3953 | 織る | oru | menenun | 52098 |
-| 3954 | 繰り返す | kurikaesu | mengulang | 3733 |
-| 3955 | 罪人 | zui ren zuiren | pelanggar | 17542 |
-| 3956 | 罪悪 | zui e | cela | 8663 |
-| 3957 | 置換 | zhi huan zhihuan | substitusi | 15257 |
-| 3958 | 罰する | bassuru | menghukum | 24884 |
-| 3959 | 罰金 | fa jin fajin | denda | 8127 |
-| 3960 | 羅刹 | luo sha | raksasa | 41138 |
-| 3961 | 羊毛 | yang mao yangmao | wol | 18548 |
-| 3962 | 羊皮紙 | yang pi zhi yangpi | perkamen | 50219 |
-| 3963 | 羞恥心 | xiu chi xin xiuchixin xiu chixin xiuchi xin | malu | 21978 |
-| 3964 | 群島 | qun dao qundao | kepulauan | 35813 |
-| 3965 | 羨む | urayamu | cemburu | 37763 |
-| 3966 | 羽 | yu | sayap | 2702 |
-| 3967 | 羽根 | yu gen yugen | kok | 8528 |
-| 3968 | 羽毛 | yu mao yumao | mantel | 16895 |
-| 3969 | 習う | narau | belajar | 16672 |
-| 3970 | 翔る | kakeru | melayang | 85370 |
-| 3971 | 老人 | lao ren laoren | pak tua | 2428 |
-| 3972 | 老化 | lao hua laohua | penuaan | 12257 |
-| 3973 | 考え方 | kangaekata | pola pikir | 2532 |
-| 3974 | 耕地 | geng di gengdi | ladang | 53608 |
-| 3975 | 耳 | er | telinga | 956 |
-| 3976 | 聖地 | sheng di shengdi | kiblat | 7756 |
-| 3977 | 聖域 | sheng yu shengyu | suaka | 13394 |
-| 3978 | 聖戦 | sheng zhan | jihad | 14400 |
-| 3979 | 聖誕祭 | sheng dan ji shengdan | natal | 63588 |
-| 3980 | 聖餐 | sheng can shengcan | ekaristi | 63037 |
-| 3981 | 聞き手 | kikite | pendengar | 25521 |
-| 3982 | 聞く | kiku | dengar, mendengar | 845 |
-| 3983 | 聡明 | cong ming | pintar | 21125 |
-| 3984 | 聳える | sobieru | menjulang | 68243 |
-| 3985 | 聴力 | ting li | pendengaran | 27820 |
-| 3986 | 聴衆 | ting zhong | penonton | 16425 |
-| 3987 | 聴覚 | choukaku | pendengaran | 12834 |
-| 3988 | 職場 | zhi chang zhichang | tempat kerja | 1590 |
-| 3989 | 肉 | rou | daging | 798 |
-| 3990 | 肋骨 | lei gu leigu | rusuk | 18551 |
-| 3991 | 肝 | gan | hati | 6894 |
-| 3992 | 肝要 | gan yao ganyao | esensial | 37362 |
-| 3993 | 股間 | gu jian gujian | kelangkang | 6205 |
-| 3994 | 肥やし | koyashi | pupuk | 29824 |
-| 3995 | 肥料 | fei liao feiliao | pupuk | 10674 |
-| 3996 | 肺炎 | fei yan feiyan | pneumonia | 12620 |
-| 3997 | 胆汁 | dan zhi danzhi | empedu | 39492 |
-| 3998 | 背 | bei | punggung | 3070 |
-| 3999 | 背中 | bei zhong beizhong | punggung | 2263 |
-| 4000 | 背面 | bei mian beimian | punggung | 10676 |
-| 4001 | 胎児 | tai er | janin | 12258 |
-| 4002 | 胚芽 | pei ya peiya | kuman | 65296 |
-| 4003 | 胞子 | bao zi baozi | spora | 22801 |
-| 4004 | 胴体 | dong ti dongti | badan | 13582 |
-| 4005 | 胴回り | doumawari | pinggang | 67022 |
-| 4006 | 胸 | xiong | payudara | 1020 |
-| 4007 | 脂肪 | zhi fang zhifang | lemak | 3878 |
-| 4008 | 脅かし | odokashi | ancaman | 25186 |
-| 4009 | 脆弱 | cui ruo cuiruo | kelemahan | 8666 |
-| 4010 | 脇の下 | wakinoshita | ketiak | 32375 |
-| 4011 | 脱ぐ | nugu | jalur | 10677 |
-| 4012 | 脱水 | tuo shui tuoshui | dehidrasi | 13982 |
-| 4013 | 脱走 | tuo zou | desersi | 8530 |
-| 4014 | 脹脛 | zhang jing | betis | 76703 |
-| 4015 | 腋窩 | ye wo yewo | ketiak | 65298 |
-| 4016 | 腎臓 | shen zang | ginjal | 9242 |
-| 4017 | 腐る | kusaru | busuk | 15963 |
-| 4018 | 腕利き | udekiki | sanggup | 41146 |
-| 4019 | 腕時計 | wan shi ji shiji | jam tangan | 7643 |
-| 4020 | 腕輪 | wan lun wanlun | gelang | 31631 |
-| 4021 | 腫れる | hareru | membengkak | 43764 |
-| 4022 | 腰抜け | koshinuke | pengecut | 28430 |
-| 4023 | 腰掛ける | koshikakeru | duduk | 62482 |
-| 4024 | 腰部 | yao bu yaobu | pinggang | 35092 |
-| 4025 | 腸管 | chang guan changguan | usus | 36987 |
-| 4026 | 腹 | fu | perut | 1430 |
-| 4027 | 腹黒い | haraguroi | jahat | 33548 |
-| 4028 | 膨れる | fukureru | bengkak, membengkak | 52595 |
-| 4029 | 膵臓 | cui zang | pankreas | 22803 |
-| 4030 | 臓物 | zang wu | jeroan | 43280 |
-| 4031 | 臓腑 | zang fu | babat | 81183 |
-| 4032 | 臨時 | lin shi linshi | ad hoc | 6094 |
-| 4033 | 自供 | zi gong zigong | pengakuan | 35094 |
-| 4034 | 自我 | zi wo ziwo | sendiri | 12449 |
-| 4035 | 自殺 | zi sha zisha | bunuh diri | 1507 |
-| 4036 | 自然薯 | zi ran shu ziran | ubi | 72992 |
-| 4037 | 自白 | zi bai zibai | pengakuan | 11543 |
-| 4038 | 自身 | zi shen zishen | sendiri | 369 |
-| 4039 | 自閉症 | zi bi zheng zibi | autisme | 13010 |
-| 4040 | 興味深い | kyoumi fukai | menarik | 4537 |
-| 4041 | 興行 | xing xing xingxing | pertunjukan | 10164 |
-| 4042 | 舌 | she | lidah | 3190 |
-| 4043 | 舗装 | pu zhuang | trotoar | 13772 |
-| 4044 | 舗道 | pu dao | trotoar | 58733 |
-| 4045 | 舞い上がる | maiagaru | menjulang | 40697 |
-| 4046 | 舞う | mau | melayang | 13397 |
-| 4047 | 舞台 | wu tai wutai | babak | 1124 |
-| 4048 | 舞姫 | wu ji wuji | penari | 36990 |
-| 4049 | 舞踊 | wu yong | tari | 16901 |
-| 4050 | 航法 | hang fa hangfa | navigasi | 30204 |
-| 4051 | 航海 | hang hai hanghai | navigasi | 6206 |
-| 4052 | 航空 | hang kong hangkong | penerbangan | 2320 |
-| 4053 | 航行 | hang xing hangxing | navigasi | 14401 |
-| 4054 | 航跡 | hang ji hangji | bangun | 39898 |
-| 4055 | 船室 | chuan shi chuanshi | kabin | 35821 |
-| 4056 | 船橋 | chuan qiao chuanqiao | jembatan | 8379 |
-| 4057 | 船着き場 | funatsuki ba | pendaratan | 64148 |
-| 4058 | 船首 | chuan shou chuanshou | haluan | 29142 |
-| 4059 | 良い | yoi | baik | 80 |
-| 4060 | 良く | yoku | sumur | 386 |
-| 4061 | 良心 | liang xin liangxin | hati nurani | 5285 |
-| 4062 | 色 | se | warna | 309 |
-| 4063 | 色彩 | se cai secai | warna | 8025 |
-| 4064 | 芝居 | zhi ju zhiju | drama | 5468 |
-| 4065 | 花 | hua | bunga | 387 |
-| 4066 | 花形 | hua xing huaxing | bintang | 30205 |
-| 4067 | 花束 | hua shu huashu | buket | 10851 |
-| 4068 | 花火 | hua huo huahuo | kembang api | 3802 |
-| 4069 | 花瓶 | hua ping huaping | vas | 21984 |
-| 4070 | 花見 | hua jian huajian | hanami | 8532 |
-| 4071 | 芸術 | yun shu yunshu | seni | 2059 |
-| 4072 | 芽生え | mebae | kuman | 16189 |
-| 4073 | 若し | moshi | kalau | 61887 |
-| 4074 | 若年 | ruo nian ruonian | pemuda | 9695 |
-| 4075 | 若木 | ruo mu ruomu | bibit | 54167 |
-| 4076 | 若者 | ruo zhe ruozhe | pemuda | 2152 |
-| 4077 | 苦い | nigai | pahit | 12836 |
-| 4078 | 苦しむ | kurushimu | tersiksa | 7150 |
-| 4079 | 英知 | ying zhi yingzhi | kebijaksanaan | 27822 |
-| 4080 | 英語 | ying yu yingyu | bahasa inggris | 430 |
-| 4081 | 英雄 | ying xiong yingxiong | pahlawan | 2892 |
-| 4082 | 苹果 | ping guo pingguo | apel | 71170 |
-| 4083 | 茂み | shigemi | semak | 33179 |
-| 4084 | 茉莉 | mo li moli | melati | 21131 |
-| 4085 | 茉莉花 | mo li hua molihua mo lihua moli hua | melati | 57196 |
-| 4086 | 茴香 | hui xiang huixiang | adas | 97909 |
-| 4087 | 茶化す | chakasu | sekam | 45148 |
-| 4088 | 茶色 | cha se chase | cokelat | 7151 |
-| 4089 | 茶色い | chairoi | cokelat | 23676 |
-| 4090 | 草 | cao | rumput | 1551 |
-| 4091 | 草稿 | cao gao caogao | naskah | 35825 |
-| 4092 | 草鞋 | cao xie caoxie | sandal | 53140 |
-| 4093 | 荒らす | arasu | troll | 24280 |
-| 4094 | 荷車 | he che heche | kereta | 41591 |
-| 4095 | 荷重 | he zhong hezhong | misa | 15268 |
-| 4096 | 華族 | hua zu huazu | bangsawan | 41593 |
-| 4097 | 華麗 | hua li huali | anggun | 7511 |
-| 4098 | 落ちる | ochiru | jatuh | 2430 |
-| 4099 | 落とし穴 | otoshiana | lubang | 17794 |
-| 4100 | 落とす | otosu | hilang | 3879 |
-| 4101 | 落下傘 | la xia san laxia | parasut | 56701 |
-| 4102 | 落雷 | luo lei luolei | petir | 19812 |
-| 4103 | 葉 | ye | daun | 1327 |
-| 4104 | 葉っぱ | happa | daun | 9843 |
-| 4105 | 葉月 | ye yue yeyue | agustus | 12452 |
-| 4106 | 葬儀 | zang yi zangyi | pemakaman | 5286 |
-| 4107 | 葬式 | zang shi zangshi | pemakaman | 8132 |
-| 4108 | 蒸し暑い | mushiatsui | lembap | 24282 |
-| 4109 | 薄い | usui | tipis | 3391 |
-| 4110 | 薄紫 | bao zi | lila | 43285 |
-| 4111 | 薦める | susumeru | menasihati | 30549 |
-| 4112 | 薬剤 | yao ji | obat | 10852 |
-| 4113 | 薬学 | yao xue yaoxue | farmasi | 18790 |
-| 4114 | 薬局 | yao ju yaoju | apotek | 7887 |
-| 4115 | 薬草 | yao cao yaocao | herba | 22556 |
-| 4116 | 蘚苔 | xian tai | lumut | 94075 |
-| 4117 | 虎の巻 | toranomaki | alkitab | 55647 |
-| 4118 | 虐殺 | nve sha nvesha | pembantaian | 4363 |
-| 4119 | 虚栄 | xu rong xurong | angkuh | 33558 |
-| 4120 | 虫 | chong | serangga | 1970 |
-| 4121 | 蚊帳 | wen zhang wenzhang | kelambu | 26820 |
-| 4122 | 蚯蚓 | qiu yin qiuyin | cacing | 107130 |
-| 4123 | 蛇口 | she kou shekou | keran | 17117 |
-| 4124 | 蜂蜜 | feng mi fengmi | madu | 12623 |
-| 4125 | 蜂起 | feng qi fengqi | pemberontakan | 26172 |
-| 4126 | 蜥蜴 | xi yi xiyi | kadal | 46019 |
-| 4127 | 蜻蛉 | qing ling qingling | capung | 34676 |
-| 4128 | 蝋燭 | la zhu | lilin | 26492 |
-| 4129 | 蝶番 | die fan diefan | engsel | 39906 |
-| 4130 | 融資 | rong zi rongzi | pinjaman | 5659 |
-| 4131 | 螺子 | luo zi luozi | sekrup | 76722 |
-| 4132 | 血 | xue | darah | 1328 |
-| 4133 | 血液 | xue ye xueye | darah | 2217 |
-| 4134 | 血清 | xue qing xueqing | serum | 19814 |
-| 4135 | 血管 | xue guan xueguan | pembuluh darah | 6665 |
-| 4136 | 衆議院 | zhong yi yuan yiyuan | dewan perwakilan rakyat | 8133 |
-| 4137 | 行う | okonau | gaji | 613 |
-| 4138 | 行く | iku | pergi | 156 |
-| 4139 | 行員 | xing yuan xingyuan | bankir | 37372 |
-| 4140 | 行政 | xing zheng xingzheng | administrasi publik | 2155 |
-| 4141 | 行進 | xing jin xingjin | parade | 10006 |
-| 4142 | 行進曲 | xing jin qu xingjinqu xing jinqu xingjin qu | maret | 30551 |
-| 4143 | 衛生 | wei sheng weisheng | kebersihan | 3803 |
-| 4144 | 衣服 | yi fu yifu | pakaian | 9697 |
-| 4145 | 衣装 | yi zhuang yizhuang | kostum | 2156 |
-| 4146 | 衣裳 | yi shang yishang | kostum | 16908 |
-| 4147 | 衣類 | yi lei yilei | pakaian | 15733 |
-| 4148 | 表す | arawasu | tunjuk | 5135 |
-| 4149 | 表明 | biao ming biaoming | resolusi | 3880 |
-| 4150 | 表記 | biao ji biaoji | notasi | 3073 |
-| 4151 | 表象 | biao xiang biaoxiang | representasi | 32825 |
-| 4152 | 表面 | biao mian biaomian | permukaan | 3074 |
-| 4153 | 表題 | biao ti biaoti | indeks | 13779 |
-| 4154 | 袖口 | xiu kou xiukou | manset | 39052 |
-| 4155 | 裁き | sabaki | penghakiman | 17550 |
-| 4156 | 裁判官 | cai pan guan caipanguan cai panguan caipan guan | hakim | 5762 |
-| 4157 | 裂け目 | sakeme | keretakan | 33561 |
-| 4158 | 装甲 | zhuang jia zhuangjia | zirah | 10167 |
-| 4159 | 裏通り | uradoori | gang | 35473 |
-| 4160 | 裕福 | yu fu yufu | berkecukupan | 8815 |
-| 4161 | 補給 | bu gei bugei | penawaran | 4539 |
-| 4162 | 製造 | zhi zao | produksi | 1401 |
-| 4163 | 複雑 | fu za | rumit | 2104 |
-| 4164 | 褐色 | he se hese | cokelat | 13587 |
-| 4165 | 褒める | homeru | pujian | 14621 |
-| 4166 | 襲う | osou | menginvasi | 9093 |
-| 4167 | 西側 | xi ce xice | barat | 8537 |
-| 4168 | 西方 | xi fang xifang | barat | 21386 |
-| 4169 | 西洋 | xi yang xiyang | barat | 4822 |
-| 4170 | 西部 | xi bu xibu | barat | 7270 |
-| 4171 | 要する | yousuru | permintaan | 8136 |
-| 4172 | 要因 | yao yin | faktor | 3951 |
-| 4173 | 要塞 | yao sai yaosai | benteng | 9847 |
-| 4174 | 要望 | yao wang yaowang | minta | 4206 |
-| 4175 | 覇権 | haken | supremasi | 16680 |
-| 4176 | 見せる | miseru | tunjuk | 2534 |
-| 4177 | 見なす | minasu | menganggap | 22812 |
-| 4178 | 見る | miru | lihat, melihat | 169 |
-| 4179 | 見付ける | mitsukeru | menemukan | 49753 |
-| 4180 | 見出し | midashi | sari berita | 6313 |
-| 4181 | 見回す | mimawasu | survei | 53640 |
-| 4182 | 見失う | miushinau | kehilangan | 28801 |
-| 4183 | 見本 | jian ben jianben | teladan | 10009 |
-| 4184 | 見渡す | miwatasu | survei | 25199 |
-| 4185 | 見物人 | jian wu ren jianwu | penonton | 44682 |
-| 4186 | 規律 | gui lv guilv | disiplin | 13019 |
-| 4187 | 規模 | gui mo guimo | ukuran | 1255 |
-| 4188 | 規準 | gui zhun guizhun | standar | 45575 |
-| 4189 | 規範 | gui fan guifan | norma | 10010 |
-| 4190 | 規約 | gui yue guiyue | kitab undang-undang | 6099 |
-| 4191 | 視聴 | shi ting | audiovisual | 1154 |
-| 4192 | 覚える | oboeru | ingat | 5136 |
-| 4193 | 親切 | qin qie qinqie | baik | 5287 |
-| 4194 | 親孝行 | qin xiao xing xiaoxing | berbakti | 27830 |
-| 4195 | 親父 | qin fu qinfu | pak tua | 4037 |
-| 4196 | 親類 | qin lei qinlei | kerabat | 21137 |
-| 4197 | 観る | miru | pandangi | 5884 |
-| 4198 | 観光 | guan guang | pariwisata | 957 |
-| 4199 | 観客 | guan ke | penonton | 4365 |
-| 4200 | 観察 | guan cha | pengamatan | 2849 |
-| 4201 | 観念 | guan nian | konsep | 7890 |
-| 4202 | 観念論 | guan nian lun | idealisme | 60841 |
-| 4203 | 観測 | guan ce | pengamatan | 3328 |
-| 4204 | 観衆 | guan zhong | penonton | 18052 |
-| 4205 | 角 | jiao | tanduk | 1731 |
-| 4206 | 角柱 | jiao zhu jiaozhu | prisma | 58744 |
-| 4207 | 角砂糖 | jiao sha tang shatang | kubus | 40708 |
-| 4208 | 角膜 | jiao mo jiaomo | kornea | 26498 |
-| 4209 | 角錐 | jiao zhui jiaozhui | limas | 65319 |
-| 4210 | 解体 | jie ti jieti | pembubaran | 4366 |
-| 4211 | 解像度 | jie xiang du jiexiangdu jie xiangdu jiexiang du | resolusi | 8382 |
-| 4212 | 解散 | jie san jiesan | pembubaran | 2061 |
-| 4213 | 解析 | jie xi jiexi | analisis | 3735 |
-| 4214 | 解決 | jie jue jiejue | solusi | 690 |
-| 4215 | 解法 | xie fa xiefa | solusi | 33192 |
-| 4216 | 解答 | jie da jieda | solusi | 8818 |
-| 4217 | 解除 | jie chu jiechu | pembatalan | 2384 |
-| 4218 | 解雇 | jie gu jiegu | pemecatan | 4906 |
-| 4219 | 触覚 | shokkaku | sentuhan | 26174 |
-| 4220 | 言いがかり | iigakari | tuduhan | 24289 |
-| 4221 | 言い当てる | iiateru | menebak | 59249 |
-| 4222 | 言う | iu | kata, berkata | 100 |
-| 4223 | 言葉 | yan ye yanye | kata | 225 |
-| 4224 | 言語 | yan yu yanyu | bahasa | 1629 |
-| 4225 | 訂正 | ding zheng dingzheng | koreksi | 6101 |
-| 4226 | 計る | hakaru | ukur | 25201 |
-| 4227 | 計量 | ji liang jiliang | ukur | 18304 |
-| 4228 | 記号 | ji hao jihao | gejala | 7760 |
-| 4229 | 記法 | ji fa jifa | notasi | 33937 |
-| 4230 | 記載 | ji zai jizai | deskripsi | 1774 |
-| 4231 | 記述 | ji shu jishu | deskripsi | 3954 |
-| 4232 | 訛り | namari | idiom | 16911 |
-| 4233 | 訪ねる | tazuneru | kunjung | 17803 |
-| 4234 | 訪れる | otozureru | kunjung | 5138 |
-| 4235 | 訪問 | fang wen fangwen | kunjungan | 2484 |
-| 4236 | 設立 | she li sheli | yayasan | 2896 |
-| 4237 | 設置 | she zhi shezhi | yayasan | 1125 |
-| 4238 | 許し | yurushi | grasi | 1973 |
-| 4239 | 訳文 | yi wen | terjemahan | 39062 |
-| 4240 | 訴える | uttaeru | menuntut | 7154 |
-| 4241 | 訴訟 | su song susong | litigasi | 2705 |
-| 4242 | 診察 | zhen cha zhencha | pemeriksaan | 8671 |
-| 4243 | 診断 | zhen duan zhenduan | diagnosis | 1851 |
-| 4244 | 診療 | zhen liao zhenliao | pemeriksaan | 4978 |
-| 4245 | 証人 | zheng ren | saksi | 7395 |
-| 4246 | 証拠 | zheng ju | bukti | 1465 |
-| 4247 | 証明 | zheng ming | pengesahan | 1367 |
-| 4248 | 評価 | ping si | evaluasi | 497 |
-| 4249 | 評判 | ping pan pingpan | reputasi | 3329 |
-| 4250 | 詠唱 | yong chang | aria | 24009 |
-| 4251 | 試合 | shi he shihe | pertandingan | 727 |
-| 4252 | 詩篇 | shi pian shipian | mazmur | 36216 |
-| 4253 | 話し手 | hanashite | penutur | 49270 |
-| 4254 | 誇らしい | hokorashii | bangga | 17555 |
-| 4255 | 認定 | ren ding rending | akreditasi | 1698 |
-| 4256 | 認証 | ren zheng | sertifikat | 3804 |
-| 4257 | 誓い | chikai | sumpah | 7515 |
-| 4258 | 誕生 | dan sheng dansheng | kelahiran | 631 |
-| 4259 | 誘い | sasoi | undangan | 6317 |
-| 4260 | 誘う | sasou | mengundang | 7155 |
-| 4261 | 誘因 | you yin youyin | insentif | 38594 |
-| 4262 | 誘導体 | you dao ti youdaoti you daoti youdao ti | turunan | 23690 |
-| 4263 | 誘惑 | you huo youhuo | penggodaan | 4741 |
-| 4264 | 語義 | yu yi yuyi | definisi | 48808 |
-| 4265 | 誤差 | wu cha wucha | kesalahan | 10319 |
-| 4266 | 誤解 | wu jie wujie | kesalahpahaman | 3194 |
-| 4267 | 読み上げる | yomiageru | baca | 29842 |
-| 4268 | 読み物 | yomimono | bacaan | 22563 |
-| 4269 | 読む | yomu | baca | 934 |
-| 4270 | 読書 | du shu | kemampuan membaca | 4269 |
-| 4271 | 読点 | du dian | koma | 63059 |
-| 4272 | 読者 | du zhe | pembaca | 3263 |
-| 4273 | 課外 | ke wai kewai | ekstrakurikuler | 22564 |
-| 4274 | 課税 | ke shui keshui | perpajakan | 7762 |
-| 4275 | 課題 | ke ti keti | pekerjaan rumah | 2014 |
-| 4276 | 調べ | shirabe | melodi | 650 |
-| 4277 | 調和 | diao he | keselarasan | 8672 |
-| 4278 | 調節 | diao jie diaojie | akomodasi | 7892 |
-| 4279 | 談話 | tan hua tanhua | percakapan | 12459 |
-| 4280 | 請願 | qing yuan qingyuan | petisi | 24603 |
-| 4281 | 論評 | lun ping lunping | komentar | 24908 |
-| 4282 | 論題 | lun ti lunti | disertasi | 48349 |
-| 4283 | 謀叛 | mou pan moupan | pemberontakan | 76120 |
-| 4284 | 謀殺 | mou sha mousha | pembunuhan | 39916 |
-| 4285 | 講堂 | jiang tang jiangtang | auditorium | 24293 |
-| 4286 | 講師 | jiang shi jiangshi | dosen | 3012 |
-| 4287 | 講演 | jiang yan jiangyan | alamat | 4208 |
-| 4288 | 講義 | jiang yi jiangyi | kuliah | 4907 |
-| 4289 | 識別 | shi bie shibie | identifikasi | 6901 |
-| 4290 | 警官 | jing guan jingguan | polisi | 4119 |
-| 4291 | 警察 | jing cha jingcha | polisi | 498 |
-| 4292 | 警察官 | jing cha guan jingcha | polisi | 4908 |
-| 4293 | 警視 | jing shi jingshi | komisaris | 16914 |
-| 4294 | 議決 | yi jue yijue | resolusi | 18308 |
-| 4295 | 議長 | yi zhang yizhang | ketua | 4120 |
-| 4296 | 譲歩 | jouho | kompromi | 18310 |
-| 4297 | 譲渡 | jouto | tugas | 3448 |
-| 4298 | 讃える | tataeru | pujian | 31312 |
-| 4299 | 豚 | tun | babi | 1937 |
-| 4300 | 象牙 | xiang ya xiangya | gading | 19032 |
-| 4301 | 象限 | xiang xian xiangxian | kuadran | 54194 |
-| 4302 | 豪州 | hao zhou haozhou | australia | 24012 |
-| 4303 | 豪華 | hao hua haohua | anggun | 3393 |
-| 4304 | 負う | ou | tagih | 7893 |
-| 4305 | 負かす | makasu | mengalahkan | 34695 |
-| 4306 | 負け | make | kekalahan | 822 |
-| 4307 | 負ける | makeru | kalah | 4039 |
-| 4308 | 負け犬 | makeinu | pecundang | 21392 |
-| 4309 | 負債 | fu zhai fuzhai | utang | 9096 |
-| 4310 | 負担 | fu dan fudan | membebani | 1898 |
-| 4311 | 財団 | zaidan | yayasan | 6318 |
-| 4312 | 財布 | cai bu caibu | dompet | 2265 |
-| 4313 | 財政 | cai zheng caizheng | keuangan | 4040 |
-| 4314 | 貢ぎ | mitsugi | upeti | 32403 |
-| 4315 | 貧しい | mazushii | miskin | 7894 |
-| 4316 | 貧乏 | pin fa pinfa | kemiskinan | 7895 |
-| 4317 | 貧困 | pin kun pinkun | kemiskinan | 5054 |
-| 4318 | 貧血 | pin xue pinxue | anemia | 14839 |
-| 4319 | 貨物 | huo wu huowu | kargo | 5888 |
-| 4320 | 販売 | fan mai | penjualan | 339 |
-| 4321 | 貫通 | guan tong guantong | penetrasi | 9388 |
-| 4322 | 貯蓄 | zhu xu zhuxu | tabungan | 11927 |
-| 4323 | 貯金 | zhu jin zhujin | tabungan | 4541 |
-| 4324 | 貴い | toutoi | mulia | 52123 |
-| 4325 | 貴方 | gui fang guifang | kamu, engkau, kau, Anda | 1899 |
-| 4326 | 買い手 | kaite | pembeli | 16436 |
-| 4327 | 買い物 | kaimono | belanja | 2157 |
-| 4328 | 買う | kau | membeli | 668 |
-| 4329 | 買春 | mai chun maichun | prostitusi | 28147 |
-| 4330 | 費用 | fei yong feiyong | harga | 2536 |
-| 4331 | 賃金 | lin jin | gaji | 5055 |
-| 4332 | 資格 | zi ge zige | kualifikasi | 1735 |
-| 4333 | 資源 | zi yuan ziyuan | sumber daya | 3265 |
-| 4334 | 資質 | zi zhi zizhi | watak | 11026 |
-| 4335 | 資金 | zi jin zijin | dana | 1467 |
-| 4336 | 賞与 | shang yu shangyu | insentif | 26509 |
-| 4337 | 賞賛 | shang zan | pujian | 8031 |
-| 4338 | 賠償 | pei chang peichang | relief | 4448 |
-| 4339 | 質量 | zhi liang zhiliang | misa | 7160 |
-| 4340 | 賭場 | du chang duchang | kasino | 42444 |
-| 4341 | 購入 | gou ru gouru | pembelian | 775 |
-| 4342 | 購読 | gou du | abonemen | 7397 |
-| 4343 | 購買 | gou mai goumai | pembelian | 10321 |
-| 4344 | 贅沢 | zeitaku | kemewahan | 4449 |
-| 4345 | 赤 | chi | merah | 916 |
-| 4346 | 赤い | akai | merah | 2105 |
-| 4347 | 赤ちゃん | akachan | bayi | 1975 |
-| 4348 | 赤ん坊 | akambou | bayi | 9852 |
-| 4349 | 赤外線 | chi wai xian chiwaixian chi waixian chiwai xian | inframerah | 10176 |
-| 4350 | 赤子 | chi zi chizi | bayi | 18565 |
-| 4351 | 赤字 | chi zi chizi | defisit | 6104 |
-| 4352 | 赤毛 | chi mao chimao | jahe | 18566 |
-| 4353 | 赤痢 | chi li chili | disentri | 45168 |
-| 4354 | 赤銅 | chi tong chitong | tembaga | 50726 |
-| 4355 | 赤面 | chi mian chimian | tersipu | 19034 |
-| 4356 | 赦免 | she mian shemian | grasi | 42445 |
-| 4357 | 起こる | okoru | terjadi | 2159 |
-| 4358 | 起る | okoru | terjadi | 44238 |
-| 4359 | 起伏 | qi fu qifu | membengkak | 25206 |
-| 4360 | 起業 | qi ye qiye | kewirausahaan | 6669 |
-| 4361 | 起訴 | qi su qisu | dakwaan | 4980 |
-| 4362 | 超える | koeru | melampaui | 2160 |
-| 4363 | 超新星 | chao xin xing chaoxinxing chao xinxing chaoxin xing | supernova | 18314 |
-| 4364 | 越える | koeru | melampaui | 7399 |
-| 4365 | 趨勢 | qu shi qushi | kecenderungan | 39923 |
-| 4366 | 足 | zu | kaki | 445 |
-| 4367 | 足す | tasu | tambah | 17127 |
-| 4368 | 足取り | ashidori | langkah | 21394 |
-| 4369 | 足首 | zu shou zushou | pergelangan kaki | 9853 |
-| 4370 | 距離 | ju li juli | jarak | 1159 |
-| 4371 | 跡取り | atotori | pewaris | 37008 |
-| 4372 | 跪く | hizamazuku | berlutut | 61359 |
-| 4373 | 路地 | lu di | gang | 11357 |
-| 4374 | 路線 | lu xian luxian | rute | 2596 |
-| 4375 | 跳ぶ | tobu | melompat | 30570 |
-| 4376 | 跳躍 | tiao yue tiaoyue | lompatan | 25852 |
-| 4377 | 踊り | odori | tari | 3740 |
-| 4378 | 踊り子 | odoriko | penari | 22282 |
-| 4379 | 踊る | odoru | menari | 5141 |
-| 4380 | 蹴り | keri | tendangan | 5370 |
-| 4381 | 躊躇 | chou chu chouchu | keragu-raguan | 7274 |
-| 4382 | 躊躇う | tamerau | ragu | 39926 |
-| 4383 | 躓き | tsumazuki | perjalanan | 53650 |
-| 4384 | 躓く | tsumazuku | perjalanan | 56193 |
-| 4385 | 身代金 | shen dai jin daijin | tebusan | 17128 |
-| 4386 | 身分 | shen fen shenfen | keadaan | 4542 |
-| 4387 | 車両 | che liang | kendaraan | 2062 |
-| 4388 | 車体 | che ti cheti | karoseri | 9855 |
-| 4389 | 車庫 | che ku cheku | garasi | 12272 |
-| 4390 | 車掌 | che zhang chezhang | kondektur | 15984 |
-| 4391 | 車椅子 | che yi zi yizi | kursi roda | 9391 |
-| 4392 | 車輪 | che lun chelun | roda | 9856 |
-| 4393 | 車道 | che dao chedao | jalur | 12630 |
-| 4394 | 軍団 | gundan | legiun | 5371 |
-| 4395 | 軍曹 | jun cao | sersan | 11030 |
-| 4396 | 転生 | zhuan sheng | transmigrasi | 5891 |
-| 4397 | 軸受 | zhou shou zhoushou | bantalan | 39929 |
-| 4398 | 軽率 | zhi lv | ceroboh | 16439 |
-| 4399 | 輸入 | shu ru shuru | impor | 2660 |
-| 4400 | 輻射 | fu she fushe | radiasi | 52629 |
-| 4401 | 辛い | tsurai | pedas | 1593 |
-| 4402 | 辛党 | xin dang xindang | pemabuk | 70032 |
-| 4403 | 辛抱 | xin bao xinbao | kesabaran | 17816 |
-| 4404 | 辛抱強い | shimbou tsuyoi | sabar | 83993 |
-| 4405 | 辞任 | ci ren ciren | pengunduran diri | 5476 |
-| 4406 | 辞職 | ci zhi cizhi | pengunduran diri | 7648 |
-| 4407 | 辰巳 | chen si chensi | tenggara | 21692 |
-| 4408 | 農事 | nong shi nongshi | pertanian | 67654 |
-| 4409 | 農園 | nong yuan nongyuan | perkebunan | 11550 |
-| 4410 | 農村 | nong cun nongcun | pedesaan | 13599 |
-| 4411 | 農業 | nong ye nongye | pertanian | 3581 |
-| 4412 | 農民 | nong min nongmin | petani | 9534 |
-| 4413 | 農耕 | nong geng nonggeng | pertanian | 22574 |
-| 4414 | 迂闊 | yu kuo yukuo | ceroboh | 25540 |
-| 4415 | 近い | chikai | dekat | 759 |
-| 4416 | 近く | chikaku | dekat | 534 |
-| 4417 | 近付く | chikazuku | dekat | 24913 |
-| 4418 | 返事 | fan shi fanshi | balas | 2661 |
-| 4419 | 返信 | fan xin fanxin | jawab | 3334 |
-| 4420 | 返答 | fan da fanda | balas | 8387 |
-| 4421 | 述べる | noberu | kata | 10018 |
-| 4422 | 迷う | mayou | tersesat | 6106 |
-| 4423 | 迷惑 | mi huo mihuo | gangguan | 1508 |
-| 4424 | 追いかける | oikakeru | mengejar | 11195 |
-| 4425 | 追い詰める | oitsumeru | melacak | 15506 |
-| 4426 | 追う | ou | mengejar | 6428 |
-| 4427 | 追加 | zhui jia zhuijia | penambahan | 499 |
-| 4428 | 追憶 | zhui yi zhuiyi | memori | 23400 |
-| 4429 | 追跡 | zhui ji zhuiji | pengejaran | 5142 |
-| 4430 | 退却 | tui que tuique | mundur | 15069 |
-| 4431 | 退職 | tui zhi tuizhi | pensiun | 3135 |
-| 4432 | 逃げる | nigeru | kabur | 3197 |
-| 4433 | 逃亡 | tao wang taowang | desersi | 4825 |
-| 4434 | 逃避行 | tao bi xing taobi | hijrah | 38608 |
-| 4435 | 逆説 | ni shuo | paradoks | 29169 |
-| 4436 | 途中 | tu zhong tuzhong | inkomplet | 848 |
-| 4437 | 通信 | tong xin tongxin | komunikasi | 935 |
-| 4438 | 通信員 | tong xin yuan tongxin | koresponden | 71200 |
-| 4439 | 通夜 | tong ye tongye | bangun | 21698 |
-| 4440 | 通風 | tong feng tongfeng | ventilasi | 22576 |
-| 4441 | 速い | hayai | cepat | 4545 |
-| 4442 | 速く | hayaku | dengan cepat | 6430 |
-| 4443 | 速力 | su li suli | kelajuan | 40723 |
-| 4444 | 造幣局 | zao bi ju zaobiju zao biju zaobi ju | mint | 38203 |
-| 4445 | 造物主 | zao wu zhu zaowuzhu zao wuzhu zaowu zhu | pencipta | 86094 |
-| 4446 | 逢引 | feng yin fengyin | kencan | 69467 |
-| 4447 | 連想 | lian xiang lianxiang | asosiasi | 7520 |
-| 4448 | 連接 | lian jie lianjie | konjungsi | 64736 |
-| 4449 | 連立 | lian li lianli | koalisi | 14637 |
-| 4450 | 連絡 | lian luo lianluo | pesan | 446 |
-| 4451 | 連続 | lian xu | mata rantai | 1024 |
-| 4452 | 連鎖 | lian suo liansuo | mata rantai | 7897 |
-| 4453 | 連隊 | lian dui liandui | resimen | 14419 |
-| 4454 | 週刊 | zhou kan zhoukan | mingguan | 3200 |
-| 4455 | 週末 | zhou mo zhoumo | akhir pekan | 2433 |
-| 4456 | 進化 | jin hua jinhua | evolusi | 1557 |
-| 4457 | 遅らせる | okuraseru | keterlambatan | 22006 |
-| 4458 | 遅れ | okure | keterlambatan | 1595 |
-| 4459 | 遅延 | chi yan | keterlambatan | 6107 |
-| 4460 | 遊ぶ | asobu | main, bermain | 3396 |
-| 4461 | 遊戯 | you hu | permainan | 7164 |
-| 4462 | 遊撃 | you ji | gerilya | 26513 |
-| 4463 | 遊郭 | you guo youguo | lokalisasi | 33207 |
-| 4464 | 運勢 | yun shi yunshi | keberuntungan | 14002 |
-| 4465 | 運送 | yun song yunsong | logistik | 8969 |
-| 4466 | 過去 | guo qu guoqu | masa lalu | 474 |
-| 4467 | 過敏 | guo min guomin | tender | 14845 |
-| 4468 | 過程 | guo cheng guocheng | proses | 3201 |
-| 4469 | 道 | dao | jalan | 358 |
-| 4470 | 道化 | dao hua daohua | badut | 25858 |
-| 4471 | 道化師 | dao hua shi daohuashi dao huashi daohua shi | badut | 26190 |
-| 4472 | 道場 | dao chang daochang | dojo | 10689 |
-| 4473 | 道標 | dao biao daobiao | plang | 32419 |
-| 4474 | 道筋 | dao jin | rute | 19298 |
-| 4475 | 達成 | da cheng dacheng | realisasi | 1510 |
-| 4476 | 遠い | tooi | jauh | 2708 |
-| 4477 | 遠征 | yuan zheng yuanzheng | ekspedisi | 4826 |
-| 4478 | 遣り取り | yaritori | komunikasi | 64185 |
-| 4479 | 適当 | shi dang shidang | sesuai | 1977 |
-| 4480 | 適応 | shi ying | aklimatisasi | 5670 |
-| 4481 | 遮断 | zhe duan zheduan | blokade | 7898 |
-| 4482 | 選り抜き | erinuki | elite | 79926 |
-| 4483 | 選任 | xuan ren xuanren | pemilihan | 20115 |
-| 4484 | 選出 | xuan chu xuanchu | pemilihan | 7767 |
-| 4485 | 選手権 | senshuken | kejuaraan | 4372 |
-| 4486 | 選挙 | xuan ju | pemilihan | 601 |
-| 4487 | 遺伝 | yi yun | hereditas | 5770 |
-| 4488 | 遺伝子 | yi yun zi | gen | 2709 |
-| 4489 | 遺憾 | yi han yihan | maaf | 16206 |
-| 4490 | 遺書 | yi shu yishu | wasiat | 14639 |
-| 4491 | 遺産 | yi chan | warisan | 2268 |
-| 4492 | 遺言 | yi yan yiyan | wasiat | 8147 |
-| 4493 | 避妊 | bi ren | kontrasepsi | 12848 |
-| 4494 | 還元 | hai yuan haiyuan | reduksi | 5062 |
-| 4495 | 邪魔 | xie mo xiemo | halangan | 1737 |
-| 4496 | 部署 | bu shu bushu | stasiun | 6673 |
-| 4497 | 部門 | bu men bumen | departemen | 2664 |
-| 4498 | 部隊 | bu dui budui | legiun | 1738 |
-| 4499 | 部首 | bu shou bushou | radikal | 33208 |
-| 4500 | 郵便 | you bian youbian | pos | 3449 |
-| 4501 | 都会 | dou hui | kota | 5063 |
-| 4502 | 都道府県 | to dou fu ken | prefektur | 5212 |
-| 4503 | 配置 | pei zhi peizhi | konfigurasi | 2269 |
-| 4504 | 配達 | pei da peida | ongkir | 4546 |
-| 4505 | 酒好き | sakezuki | peminum | 32839 |
-| 4506 | 酔う | you | mabuk | 14847 |
-| 4507 | 酔っ払い | yopparai | mabuk | 11034 |
-| 4508 | 酔っ払う | yopparau | mabuk | 38614 |
-| 4509 | 酵母 | jiao mu jiaomu | ragi | 16207 |
-| 4510 | 酵素 | jiao su jiaosu | enzim | 4910 |
-| 4511 | 酸っぱい | suppai | asam | 24920 |
-| 4512 | 醜い | minikui | odoh | 9540 |
-| 4513 | 醤油 | jiang you | kecap | 4043 |
-| 4514 | 醬油 | jiang you jiangyou | kecap | 89655 |
-| 4515 | 重い | omoi | berat | 2597 |
-| 4516 | 重り | omori | pemberat | 37393 |
-| 4517 | 重圧 | zhong ya | tekanan | 25862 |
-| 4518 | 重要 | zhong yao zhongyao | penting | 394 |
-| 4519 | 重視 | zhong shi zhongshi | hormat | 3017 |
-| 4520 | 野党 | ye dang yedang | oposisi | 5672 |
-| 4521 | 野心 | ye xin yexin | ambisi | 12467 |
-| 4522 | 野次馬 | ye ci ma yeci | acak | 26843 |
-| 4523 | 野獣 | ye shou | buas | 7651 |
-| 4524 | 野球 | ye qiu yeqiu | bisbol | 892 |
-| 4525 | 量る | hakaru | ukur | 44711 |
-| 4526 | 量子 | liang zi liangzi | kuantum | 9102 |
-| 4527 | 金メダル | kin medaru | medali emas | 9103 |
-| 4528 | 金利 | jin li jinli | suku bunga | 6559 |
-| 4529 | 金属 | jin shu jinshu | logam | 2711 |
-| 4530 | 金持ち | kanemochi | berkecukupan | 3018 |
-| 4531 | 金星 | jin xing jinxing | venus | 15992 |
-| 4532 | 金曜 | jin yao jinyao | jumat | 3886 |
-| 4533 | 金曜日 | jin yao ri jinyaori jin yaori jinyao ri | jumat | 3671 |
-| 4534 | 金槌 | jin chui jinchui | palu | 48824 |
-| 4535 | 金髪 | jin fa | pirang | 6218 |
-| 4536 | 金魚 | jin yu jinyu | ikan mas | 9105 |
-| 4537 | 金魚鉢 | jin yu bo | akuarium | 46520 |
-| 4538 | 針金 | zhen jin zhenjin | kawat | 23405 |
-| 4539 | 釣り | tsuri | memancing | 2900 |
-| 4540 | 釣り場 | tsuriba | pemancingan | 39939 |
-| 4541 | 釣る | tsuru | memancing | 20649 |
-| 4542 | 鈍い | nibui | tumpul | 19568 |
-| 4543 | 鉄砲 | zhi pao | pistol | 18069 |
-| 4544 | 鉱夫 | kuang fu | penambang | 37396 |
-| 4545 | 鉱山 | kuang shan | tambang | 7769 |
-| 4546 | 鉱業 | kuang ye | pertambangan | 30960 |
-| 4547 | 鉱石 | kuang shi | bijih | 19836 |
-| 4548 | 銀器 | yin qi yinqi | perak | 94118 |
-| 4549 | 銀河 | yin he yinhe | galaksi | 5296 |
-| 4550 | 銀色 | yin se yinse | perak | 16697 |
-| 4551 | 銀行 | yin xing yinxing | bank | 760 |
-| 4552 | 銀貨 | yin huo yinhuo | perak | 19837 |
-| 4553 | 銃声 | chong sheng | laporan | 27542 |
-| 4554 | 銃弾 | chong dan | peluru | 12279 |
-| 4555 | 銅貨 | tong huo tonghuo | tembaga | 34712 |
-| 4556 | 銅鑼 | tong luo tongluo | gong | 50740 |
-| 4557 | 鋭い | surudoi | tajam | 8037 |
-| 4558 | 鋼鉄 | gang zhi | baja | 13208 |
-| 4559 | 錆びる | sabiru | karat | 54708 |
-| 4560 | 錠前 | ding qian | kunci | 39527 |
-| 4561 | 錦鯉 | jin li | koi | 47943 |
-| 4562 | 錬金術 | lian jin shu jinshu | alkimia | 8681 |
-| 4563 | 錯体 | cuo ti cuoti | kompleks | 50741 |
-| 4564 | 録音 | lu yin | rekaman | 3203 |
-| 4565 | 鍍金 | du jin dujin | pelapisan | 68284 |
-| 4566 | 長い | nagai | panjang | 761 |
-| 4567 | 長女 | zhang nv | anak sulung | 8267 |
-| 4568 | 長官 | zhang guan | menteri | 2387 |
-| 4569 | 長寿 | zhang shou | panjang umur | 9703 |
-| 4570 | 長月 | zhang yue | september | 39529 |
-| 4571 | 長男 | zhang nan | anak sulung | 5482 |
-| 4572 | 長老 | zhang lao | tetua | 13608 |
-| 4573 | 長靴 | zhang xue | bot | 22017 |
-| 4574 | 門徒 | men tu mentu | murid | 59274 |
-| 4575 | 閉じ込める | tojikomeru | memenjarakan | 28829 |
-| 4576 | 閉経 | heikei | menopause | 35131 |
-| 4577 | 間違う | machigau | salah | 18074 |
-| 4578 | 関数 | guan shu guanshu | fungsi | 5773 |
-| 4579 | 関東 | guan dong guandong | manchuria | 1940 |
-| 4580 | 関税 | guan shui guanshui | bea | 9107 |
-| 4581 | 関連付ける | kanren tsukeru | mengaitkan | 40731 |
-| 4582 | 閾値 | yu zhi | ambang | 29532 |
-| 4583 | 闘う | tatakau | kelahi, berkelahi | 12852 |
-| 4584 | 闘争 | dou zheng | ulet | 7652 |
-| 4585 | 防御 | fang yu fangyu | pertahanan | 4548 |
-| 4586 | 防護 | fang hu fanghu | perlindungan | 10505 |
-| 4587 | 降りる | oriru | turun | 8542 |
-| 4588 | 降ろす | orosu | turun | 27855 |
-| 4589 | 降雪 | jiang xue jiangxue | salju | 29176 |
-| 4590 | 限界 | xian jie xianjie | batas | 2165 |
-| 4591 | 陛下 | bi xia bixia | yang mulia | 7407 |
-| 4592 | 院生 | yuan sheng yuansheng | pascasarjana | 26200 |
-| 4593 | 陣痛 | zhen tong zhentong | kontraksi | 26201 |
-| 4594 | 除く | nozoku | kecuali | 3452 |
-| 4595 | 除去 | chu qu chuqu | penghapusan | 5898 |
-| 4596 | 除外 | chu wai chuwai | pengecualian | 7031 |
-| 4597 | 陪審 | pei shen peishen | juri | 19841 |
-| 4598 | 陰影 | yin ying yinying | bayangan | 32033 |
-| 4599 | 陳述 | chen shu | pernyataan | 22291 |
-| 4600 | 陶器 | tao qi taoqi | keramik | 14004 |
-| 4601 | 陶磁 | tao ci taoci | porselen | 42064 |
-| 4602 | 陽子 | yang zi yangzi | proton | 11754 |
-| 4603 | 階段 | jie duan jieduan | tangga | 3084 |
-| 4604 | 随筆 | sui bi suibi | esai | 36633 |
-| 4605 | 隕石 | yun shi yunshi | meteorit | 11039 |
-| 4606 | 隠れる | kakureru | bersembunyi | 14425 |
-| 4607 | 隠元 | yin yuan | kacang | 68292 |
-| 4608 | 隠匿 | yin ni | kerahasiaan | 28460 |
-| 4609 | 隠蔽 | yin bi | kerahasiaan | 8394 |
-| 4610 | 隠語 | yin yu | jargon | 23133 |
-| 4611 | 雀蜂 | que feng | tawon | 91847 |
-| 4612 | 集まる | atsumaru | berkumpul | 3336 |
-| 4613 | 集会 | ji hui jihui | unjuk rasa | 4046 |
-| 4614 | 集合 | ji he jihe | kelas | 2487 |
-| 4615 | 集落 | ji luo jiluo | kampung | 8544 |
-| 4616 | 雇う | yatou | mempekerjakan | 12854 |
-| 4617 | 雌牛 | ci niu ciniu | sapi | 57769 |
-| 4618 | 雑炊 | za chui | bubur | 28461 |
-| 4619 | 雑誌 | za zhi | majalah | 1161 |
-| 4620 | 雛形 | chu xing chuxing | templat | 35135 |
-| 4621 | 離れる | hanareru | berangkat | 7032 |
-| 4622 | 離婚 | li hun lihun | perceraian | 2390 |
-| 4623 | 離散 | li san lisan | diaspora | 31666 |
-| 4624 | 難問 | nan wen nanwen | tebakan | 21409 |
-| 4625 | 難局 | nan ju nanju | selat | 50279 |
-| 4626 | 難民 | nan min nanmin | pengungsi | 6002 |
-| 4627 | 雨 | yu | hujan | 893 |
-| 4628 | 雪 | xue | salju | 1226 |
-| 4629 | 雰囲気 | funiki | suasana | 1126 |
-| 4630 | 雲 | yun | awan | 3205 |
-| 4631 | 雷魚 | lei yu leiyu | gabus | 73636 |
-| 4632 | 電位 | dian wei dianwei | potensi | 33597 |
-| 4633 | 電気 | denki | listrik | 1077 |
-| 4634 | 電波 | dian bo dianbo | sinyal | 3206 |
-| 4635 | 電源 | dian yuan dianyuan | sakelar | 2666 |
-| 4636 | 電灯 | dian deng diandeng | lampu | 11936 |
-| 4637 | 電算 | dian suan diansuan | komputer | 57231 |
-| 4638 | 電脳 | dian nao | komputer | 12282 |
-| 4639 | 需要 | xu yao xuyao | permintaan | 2853 |
-| 4640 | 霊験 | reigen | mukjizat | 56735 |
-| 4641 | 霜月 | shuang yue | november | 35137 |
-| 4642 | 霧 | wu | kabut | 6112 |
-| 4643 | 霧雨 | wu yu wuyu | gerimis | 38626 |
-| 4644 | 露西亜 | lu xi ya luxi | rusia | 74242 |
-| 4645 | 青少年 | qing shao nian qingshaonian qing shaonian qingshao nian | pemuda | 11755 |
-| 4646 | 青年 | qing nian qingnian | pemuda | 4375 |
-| 4647 | 青春 | qing chun qingchun | pemuda | 3337 |
-| 4648 | 静的 | jing de | statis | 24928 |
-| 4649 | 非凡 | fei fan feifan | tunggal | 32437 |
-| 4650 | 非常時 | fei chang shi feichang | darurat | 19315 |
-| 4651 | 非難 | fei nan feinan | tuduhan | 3338 |
-| 4652 | 面接 | mian jie mianjie | temu duga | 3270 |
-| 4653 | 面汚し | tsurayogoshi | malu | 50753 |
-| 4654 | 面積 | mian ji mianji | matra | 4276 |
-| 4655 | 面談 | mian tan miantan | wawancara | 11042 |
-| 4656 | 革命 | ge ming geming | revolusi | 2018 |
-| 4657 | 靴下 | xue xia xuexia | kaus kaki | 6329 |
-| 4658 | 音域 | yin yu yinyu | kisaran | 22585 |
-| 4659 | 音楽 | yin le | musik | 460 |
-| 4660 | 音源 | yin yuan yinyuan | penyintesis | 4745 |
-| 4661 | 音符 | yin fu yinfu | not | 18817 |
-| 4662 | 響き | hibiki | bunyi | 5775 |
-| 4663 | 響く | hibiku | gema | 9258 |
-| 4664 | 頂上 | ding shang dingshang | atas | 10185 |
-| 4665 | 頂点 | ding dian dingdian | zenit | 8395 |
-| 4666 | 順位 | shun wei shunwei | peringkat | 3961 |
-| 4667 | 順守 | shun shou shunshou | kepatuhan | 29866 |
-| 4668 | 順法 | shun fa shunfa | kepatuhan | 56738 |
-| 4669 | 預金 | yu jin yujin | akun bank | 7033 |
-| 4670 | 領事 | ling shi lingshi | konsul | 24026 |
-| 4671 | 領事館 | ling shi guan lingshiguan ling shiguan lingshi guan | konsulat | 20126 |
-| 4672 | 領域 | ling yu lingyu | kawasan | 2667 |
-| 4673 | 頭 | tou | kepala | 202 |
-| 4674 | 頭頂 | tou ding touding | mahkota | 18328 |
-| 4675 | 頭髪 | tou fa | rambut | 17831 |
-| 4676 | 頷く | unazuku | mengangguk | 44718 |
-| 4677 | 頻度 | pin du pindu | frekuensi | 5377 |
-| 4678 | 題名 | ti ming timing | judul | 9866 |
-| 4679 | 題材 | ti cai ticai | bahan | 8150 |
-| 4680 | 題目 | ti mu timu | judul | 25555 |
-| 4681 | 顔料 | yan liao | pewarna | 24930 |
-| 4682 | 顕微鏡 | xian wei jing | mikroskop | 14647 |
-| 4683 | 願い | negai | minta | 2488 |
-| 4684 | 類人猿 | lei ren yuan renyuan | kera | 32438 |
-| 4685 | 類似 | lei shi leishi | analogi | 5899 |
-| 4686 | 類型 | lei xing leixing | mengetik | 24630 |
-| 4687 | 類推 | lei tui leitui | analogi | 33599 |
-| 4688 | 類比 | lei bi leibi | analogi | 91853 |
-| 4689 | 風 | feng | angin | 359 |
-| 4690 | 風俗 | feng su fengsu | adat | 2785 |
-| 4691 | 風力 | feng li fengli | angin | 15286 |
-| 4692 | 風土 | feng tu fengtu | iklim | 17358 |
-| 4693 | 風変わり | fuugawari | tunggal | 27554 |
-| 4694 | 風景 | feng jing fengjing | lanskap | 3453 |
-| 4695 | 飛び越す | tobikosu | melompat | 95629 |
-| 4696 | 飛び道具 | tobi dougu | amunisi | 36244 |
-| 4697 | 飛び降りる | tobioriru | melompat | 29180 |
-| 4698 | 飛ぶ | tobu | terbang | 3674 |
-| 4699 | 飛蝗 | fei huang feihuang | belalang | 92586 |
-| 4700 | 飛行 | fei xing feixing | penerbangan | 2715 |
-| 4701 | 食い違い | kuichigai | kesenjangan | 29541 |
-| 4702 | 食う | kuu | makan, memakan | 3888 |
-| 4703 | 食べる | taberu | makan, memakan | 826 |
-| 4704 | 飢え | ue | lapar | 5488 |
-| 4705 | 飢餓 | ji e ji'e | lapar | 15514 |
-| 4706 | 飲み屋 | nomiya | bar | 15086 |
-| 4707 | 飲み物 | nomimono | minuman | 4211 |
-| 4708 | 飲む | nomu | minum, meminum | 996 |
-| 4709 | 飲兵衛 | yin bing wei yinbingwei yin bingwei yinbing wei | pemabuk | 75471 |
-| 4710 | 飲料 | yin liao yinliao | minuman | 5379 |
-| 4711 | 養う | yashinau | menunjang | 14648 |
-| 4712 | 養子 | yang zi yangzi | anak angkat | 8153 |
-| 4713 | 饂飩 | wen tun | udon | 63103 |
-| 4714 | 首輪 | shou lun shoulun | kerah | 10699 |
-| 4715 | 首都 | shou du shoudu | ibu kota | 3454 |
-| 4716 | 首飾り | kubikazari | kalung | 29871 |
-| 4717 | 香木 | xiang mu xiangmu | cendana | 64768 |
-| 4718 | 香水 | xiang shui xiangshui | parfum | 7035 |
-| 4719 | 香港 | xiang gang xianggang | hong kong | 3530 |
-| 4720 | 香菜 | xiang cai xiangcai | ketumbar | 21163 |
-| 4721 | 香辛料 | xiang xin liao xiangxinliao xiang xinliao xiangxin liao | bumbu | 18079 |
-| 4722 | 馬 | ma | kuda | 776 |
-| 4723 | 馬車 | ma che mache | cikar | 9867 |
-| 4724 | 馬鈴薯 | ma ling shu lingshu | kentang | 60333 |
-| 4725 | 駱駝 | luo tuo luotuo | unta | 78018 |
-| 4726 | 騎士 | qi shi qishi | ksatria | 2668 |
-| 4727 | 騒がしい | sawagashii | ribut | 22846 |
-| 4728 | 騙る | kataru | menipu | 47464 |
-| 4729 | 驚き | odoroki | kejutan | 2065 |
-| 4730 | 骨 | gu | tulang | 1901 |
-| 4731 | 骨子 | gu zi guzi | zat | 38227 |
-| 4732 | 骨折 | gu zhe guzhe | fraktur | 5900 |
-| 4733 | 骨抜き | honenuki | mutilasi | 24032 |
-| 4734 | 骨組み | honegumi | kerangka | 34338 |
-| 4735 | 骨董 | gu dong gudong | antik | 12856 |
-| 4736 | 高分子 | gao fen zi gaofenzi gao fenzi gaofen zi | polimer | 27864 |
-| 4737 | 高利 | gao li gaoli | riba | 57781 |
-| 4738 | 高温 | gao wen gaowen | tinggi | 9547 |
-| 4739 | 高砂 | gao sha gaosha | taiwan | 21414 |
-| 4740 | 髪の毛 | kaminoke | rambut | 3590 |
-| 4741 | 髪型 | fa xing | gaya rambut | 5146 |
-| 4742 | 鬱金 | yu jin | kunyit | 95637 |
-| 4743 | 魅力 | mei li meili | karisma | 1371 |
-| 4744 | 魚 | yu | ikan | 1403 |
-| 4745 | 魚雷 | yu lei yulei | torpedo | 8551 |
-| 4746 | 魚類 | yu lei yulei | ikan | 19850 |
-| 4747 | 鮮明 | xian ming xianming | pintar | 10874 |
-| 4748 | 鳥 | niao | burung | 1437 |
-| 4749 | 鳥類 | niao lei niaolei | burung | 20666 |
-| 4750 | 鳴り物 | narimono | instrumen | 58295 |
-| 4751 | 鶏卵 | ji luan | telur | 35877 |
-| 4752 | 鶏肉 | ji rou | ayam | 10509 |
-| 4753 | 麦酒 | mai jiu maijiu | bir | 46060 |
-| 4754 | 麻疹 | ma zhen mazhen | campak | 31352 |
-| 4755 | 麻酔 | ma zui | anestesi | 6911 |
-| 4756 | 麻雀 | ma que maque | mahyong | 5781 |
-| 4757 | 黄色 | huang se huangse | kuning | 3890 |
-| 4758 | 黄色い | kiiroi | kuning | 7171 |
-| 4759 | 黒 | hei | hitam | 651 |
-| 4760 | 黒い | kuroi | hitam | 2598 |
-| 4761 | 黒人 | hei ren | negro | 3676 |
-| 4762 | 黒子 | hei zi | negro | 13416 |
-| 4763 | 黒色 | hei se | hitam | 14432 |
-| 4764 | 黙示 | mo shi | wahyu | 47958 |
-| 4765 | 黙示録 | mo shi lu | wahyu | 12475 |
-| 4766 | 鼻 | bi | hidung | 1821 |
-| 4767 | 鼻水 | bi shui bishui | ingus | 13218 |
-| 4768 | 鼻血 | bi xue bixue | mimisan | 13805 |
+| 1713 | 三 | san | tiga | 46 |
+| 1714 | 三つ | mitsu | tiga | 5174 |
+| 1715 | 三月 | san yue sanyue | maret | 14083 |
+| 1716 | 三角 | san jiao sanjiao | segitiga | 6832 |
+| 1717 | 三角州 | san jiao zhou sanjiao | kuala | 87261 |
+| 1718 | 三角形 | san jiao xing sanjiaoxing san jiaoxing sanjiao xing | segitiga | 15841 |
+| 1719 | 上司 | shang si shangsi | bos | 1922 |
+| 1720 | 上告 | shang gao shanggao | banding | 17924 |
+| 1721 | 上昇 | shang sheng | kenaikan | 2119 |
+| 1722 | 上着 | shang zhe | atas | 9616 |
+| 1723 | 上院 | shang yuan shangyuan | senat | 6834 |
+| 1724 | 上陸 | shang lu shanglu | pendaratan | 5176 |
+| 1725 | 下士官 | xia shi guan shiguan | bintara | 33004 |
+| 1726 | 下手 | xia shou xiashou | payah | 2508 |
+| 1727 | 下部 | xia bu xiabu | bawah | 6965 |
+| 1728 | 不一致 | bu yi zhi yizhi | kesenjangan | 19676 |
+| 1729 | 不作法 | bu zuo fa zuofa | perjalanan | 85831 |
+| 1730 | 不信 | bu xin | ketidakpercayaan | 9768 |
+| 1731 | 不倫 | bu lun bulun | zina | 3833 |
+| 1732 | 不公平 | bu gong ping gongping | ketidakadilan | 11996 |
+| 1733 | 不具 | bu ju buju | mutilasi | 64484 |
+| 1734 | 不動 | bu dong budong | teguh | 10585 |
+| 1735 | 不十分 | bu shi fen shifen | inadekuat | 6708 |
+| 1736 | 不味い | mazui | tawar | 14515 |
+| 1737 | 不在 | bu zai | ketidakhadiran | 5608 |
+| 1738 | 不妊 | bu ren | mandul | 15594 |
+| 1739 | 不安 | bu an bu'an | kekhawatiran | 981 |
+| 1740 | 不安定 | bu an ding anding | labil | 4402 |
+| 1741 | 不平等 | bu ping deng pingdeng | ketimpangan | 22405 |
+| 1742 | 不当 | bu dang budang | ketidakadilan | 7814 |
+| 1743 | 不思議 | bu si yi busiyi bu siyi busi yi | misteri | 1240 |
+| 1744 | 不敬 | bu jing | hujatan | 27682 |
+| 1745 | 不朽 | bu xiu buxiu | keabadian | 33006 |
+| 1746 | 不正 | bu zheng buzheng | ketidakadilan | 2870 |
+| 1747 | 不死 | bu si busi | keabadian | 16304 |
+| 1748 | 不毛 | bu mao | mandul | 17677 |
+| 1749 | 不祥事 | bu xiang shi buxiang | skandal | 10400 |
+| 1750 | 不義 | bu yi buyi | ketidakadilan | 44460 |
+| 1751 | 不自然 | bu zi ran ziran | abnormal | 9309 |
+| 1752 | 不謹慎 | bu jin shen bujinshen bu jinshen bujin shen | perjalanan | 13285 |
+| 1753 | 不運 | bu yun buyun | kesialan | 14727 |
+| 1754 | 不遜 | bu xun buxun | keangkuhan | 37984 |
+| 1755 | 与える | ataeru | beri, memberi | 1529 |
+| 1756 | 世 | shi | dunia | 1711 |
+| 1757 | 世代 | shi dai shidai | generasi | 1205 |
+| 1758 | 世界 | shi jie shijie | dunia | 90 |
+| 1759 | 両方 | liang fang | keduanya | 1751 |
+| 1760 | 両替 | liang ti | pertukaran | 16091 |
+| 1761 | 両生 | liang sheng | amfibi | 79019 |
+| 1762 | 両生類 | liang sheng lei | amfibi | 35295 |
+| 1763 | 並ぶ | narabu | antre | 4403 |
+| 1764 | 並列 | bing lie binglie | paralel | 14941 |
+| 1765 | 中世 | zhong shi | abad pertengahan | 3701 |
+| 1766 | 中傷 | zhong shang zhongshang | defamasi | 8743 |
+| 1767 | 中古 | zhong gu zhonggu | bekas | 2923 |
+| 1768 | 中子 | zhong zi zhongzi | pusat | 73981 |
+| 1769 | 中尉 | zhong wei zhongwei | letnan | 9618 |
+| 1770 | 中年 | zhong nian zhongnian | setengah baya | 8192 |
+| 1771 | 中庭 | zhong ting zhongting | lapangan | 14308 |
+| 1772 | 中東 | zhong dong zhongdong | timur tengah | 5946 |
+| 1773 | 中止 | zhong zhi zhongzhi | menghentikan | 1752 |
+| 1774 | 中毒 | zhong du zhongdu | keracunan | 3916 |
+| 1775 | 中途半端 | zhong tu ban duan zhongtu banduan | inkomplet | 7449 |
+| 1776 | 中間 | zhong jian zhongjian | tengah | 3486 |
+| 1777 | 中隊 | zhong dui zhongdui | kompi | 11634 |
+| 1778 | 串焼き | kushiyaki | kebab | 36415 |
+| 1779 | 丸い | marui | bulat | 9929 |
+| 1780 | 主張 | zhu zhang zhuzhang | tuduhan | 1061 |
+| 1781 | 主役 | zhu yi zhuyi | bintang | 4943 |
+| 1782 | 主意 | zhu yi zhuyi | ide | 42262 |
+| 1783 | 主教 | zhu jiao zhujiao | uskup | 14517 |
+| 1784 | 主権 | shuken | kedaulatan | 9170 |
+| 1785 | 主流 | zhu liu zhuliu | arus utama | 4944 |
+| 1786 | 主演 | zhu yan zhuyan | bintang | 3228 |
+| 1787 | 主題歌 | zhu ti ge zhuti | lagu tema | 5416 |
+| 1788 | 久しぶり | hisashiburi | lama tidak berjumpa | 1573 |
+| 1789 | 乗り場 | noriba | peron | 18913 |
+| 1790 | 乗り物 | norimono | kendaraan | 9020 |
+| 1791 | 乗り越える | norikoeru | mengatasi | 15599 |
+| 1792 | 乗り込む | norikomu | panel | 12927 |
+| 1793 | 乗る | noru | panel | 2289 |
+| 1794 | 九つ | kokonotsu | sembilan | 39299 |
+| 1795 | 九月 | jiu yue jiuyue | september | 21273 |
+| 1796 | 乞食 | qi shi qishi | pengemis | 14944 |
+| 1797 | 乱闘 | luan dou | tawuran | 11265 |
+| 1798 | 乳母 | ru mu rumu | pengasuh | 24145 |
+| 1799 | 乳糖 | ru tang rutang | laktosa | 40120 |
+| 1800 | 乳飲み子 | chinomi ko | bayi | 60616 |
+| 1801 | 乾かす | kawakasu | kering | 28295 |
+| 1802 | 乾く | kawaku | kering | 15159 |
+| 1803 | 乾杯 | qian bei qianbei | bersulang | 7578 |
+| 1804 | 乾燥 | qian zao qianzao | desikasi | 4239 |
+| 1805 | 予て | kanete | dulu | 95318 |
+| 1806 | 予め | arakajime | dulu | 11442 |
+| 1807 | 予備校 | yu bei xiao yubeixiao yu beixiao yubei xiao | bimbel | 11635 |
+| 1808 | 予審 | yu shen yushen | praperadilan | 78370 |
+| 1809 | 予感 | yu gan yugan | firasat | 3702 |
+| 1810 | 予期 | yu qi yuqi | harapan | 13289 |
+| 1811 | 予測 | yu ce yuce | prediksi | 2742 |
+| 1812 | 予約 | yu yue yuyue | pesanan | 747 |
+| 1813 | 予行 | yu xing yuxing | gladi | 24751 |
+| 1814 | 予防 | yu fang yufang | langkah pencegahan | 4162 |
+| 1815 | 事件 | shi jian shijian | kejadian | 264 |
+| 1816 | 事実 | jijitsu | kebenaran | 712 |
+| 1817 | 二 | ni | dua | 46 |
+| 1818 | 二つ | futatsu | dua | 1793 |
+| 1819 | 二月 | er yue eryue | februari | 20246 |
+| 1820 | 二進法 | er jin fa jinfa | biner | 88702 |
+| 1821 | 互い | tagai | saling | 7955 |
+| 1822 | 五 | go | lima | 46 |
+| 1823 | 五つ | itsutsu | lima | 18187 |
+| 1824 | 五月 | wu yue wuyue | mei | 9312 |
+| 1825 | 五重塔 | wu zhong ta wuzhong | pagoda | 47694 |
+| 1826 | 井戸 | jing hu | sumur | 8453 |
+| 1827 | 亜流 | ya liu | peniru | 47219 |
+| 1828 | 亜鉛 | ya qian | seng | 14518 |
+| 1829 | 交わり | majiwari | persimpangan | 26004 |
+| 1830 | 交代 | jiao dai jiaodai | giliran | 3628 |
+| 1831 | 交感 | jiao gan jiaogan | empati | 67390 |
+| 1832 | 交際 | jiao ji jiaoji | persahabatan | 4505 |
+| 1833 | 京都 | jing du jingdu | kyoto | 767 |
+| 1834 | 亭主 | ting zhu tingzhu | suami | 23537 |
+| 1835 | 人 | ren | manusia | 10 |
+| 1836 | 人事 | ren shi renshi | sumber daya manusia | 3160 |
+| 1837 | 人参 | ren shen renshen | wortel | 11447 |
+| 1838 | 人口 | ren kou renkou | populasi | 1681 |
+| 1839 | 人形 | ren xing renxing | boneka | 2243 |
+| 1840 | 人材 | ren cai rencai | bahan | 3103 |
+| 1841 | 人権 | jinken | hak asasi manusia | 3770 |
+| 1842 | 人殺し | hitogoroshi | pembunuh | 10233 |
+| 1843 | 人物 | ren wu renwu | orang | 903 |
+| 1844 | 人生 | ren sheng rensheng | kehidupan | 400 |
+| 1845 | 人称 | ren cheng rencheng | orang | 38850 |
+| 1846 | 人種 | ren zhong renzhong | ras | 4315 |
+| 1847 | 人脈 | ren mai renmai | jaringan | 13291 |
+| 1848 | 人質 | ren zhi renzhi | sandera | 6156 |
+| 1849 | 人道 | ren dao | trotoar | 14311 |
+| 1850 | 今夜 | jin ye jinye | nanti malam | 1923 |
+| 1851 | 今後 | jin hou | untuk kedepannya | 924 |
+| 1852 | 今日 | jin ri jinri | hari ini | 127 |
+| 1853 | 今晩 | jin wan | nanti malam | 9175 |
+| 1854 | 仏塔 | fo ta | pagoda | 62816 |
+| 1855 | 仏教 | fo jiao | agama buddha | 5248 |
+| 1856 | 仕様 | shi yang | spesifikasi | 1172 |
+| 1857 | 仕留める | shitomeru | tas | 29338 |
+| 1858 | 仕立て屋 | shitateya | penjahit | 39305 |
+| 1859 | 付く | tsuku | melekat | 4506 |
+| 1860 | 付加 | fu jia fujia | penambahan | 8321 |
+| 1861 | 仙人 | xian ren xianren | resi | 16308 |
+| 1862 | 仙女 | xian nv xiannv | peri | 62266 |
+| 1863 | 代替 | dai ti daiti | pengganti | 5177 |
+| 1864 | 代表 | dai biao daibiao | wakil | 565 |
+| 1865 | 仮装 | fan zhuang | kostum | 10404 |
+| 1866 | 仮説 | fan shuo | hipotesis | 7089 |
+| 1867 | 仲裁 | zhong cai zhongcai | arbitrase | 18435 |
+| 1868 | 伍長 | wu zhang wuzhang | kopral | 23540 |
+| 1869 | 休み | yasumi | istirahat | 1315 |
+| 1870 | 休む | yasumu | beristirahat | 5949 |
+| 1871 | 休会 | xiu hui xiuhui | penangguhan | 47226 |
+| 1872 | 休日 | xiu ri xiuri | liburan | 2510 |
+| 1873 | 休業 | xiu ye xiuye | reses | 8886 |
+| 1874 | 休止 | xiu zhi xiuzhi | dormansi | 7337 |
+| 1875 | 会期 | hui qi huiqi | sesi | 17229 |
+| 1876 | 会計 | hui ji huiji | akunting | 3990 |
+| 1877 | 会計士 | hui ji shi huijishi hui jishi huiji shi | akuntan | 11640 |
+| 1878 | 伝える | tsutaeru | menyampaikan | 2405 |
+| 1879 | 伝染 | yun ran | infeksi | 11837 |
+| 1880 | 伝言 | yun yan | pesan | 14521 |
+| 1881 | 伝記 | yun ji | biografi | 19944 |
+| 1882 | 伝送 | yun song | ongkir | 18920 |
+| 1883 | 伸展 | shen zhan shenzhan | ekstensi | 43571 |
+| 1884 | 位置 | wei zhi weizhi | tempat | 749 |
+| 1885 | 低い | hikui | kependekan (dari) | 1272 |
+| 1886 | 住持 | zhu chi zhuchi | abas | 84471 |
+| 1887 | 佐賀 | zuo he zuohe | saga | 4075 |
+| 1888 | 体制 | ti zhi tizhi | rezim | 1832 |
+| 1889 | 体型 | ti xing tixing | sosok | 5178 |
+| 1890 | 体系 | ti xi tixi | sistem | 7091 |
+| 1891 | 体育館 | ti yu guan tiyu | gimnasium | 7338 |
+| 1892 | 体質 | ti zhi tizhi | resam tubuh | 4317 |
+| 1893 | 体験 | taiken | pengalaman | 1114 |
+| 1894 | 何とか | nani to ka | anu | 2035 |
+| 1895 | 何処 | he chu | di mana | 3106 |
+| 1896 | 何時 | he shi heshi | kapan | 15371 |
+| 1897 | 余韻 | yu yun yuyun | bara | 15609 |
+| 1898 | 作り方 | tsukurikata | resep | 5951 |
+| 1899 | 作る | tsukuru | masak | 509 |
+| 1900 | 作戦 | zuo zhan | operasi | 1064 |
+| 1901 | 作者 | zuo zhe zuozhe | pengarang | 2744 |
+| 1902 | 使える | tsukaeru | berguna | 983 |
+| 1903 | 使徒 | shi tu shitu | rasul | 10766 |
+| 1904 | 使節 | shi jie shijie | wakil | 30019 |
+| 1905 | 例えば | tatoeba | misalnya | 1034 |
+| 1906 | 例外 | li wai liwai | pengecualian | 4076 |
+| 1907 | 依然として | izen to shite | masih | 12934 |
+| 1908 | 依頼 | yi lai | minta | 1380 |
+| 1909 | 価格 | si ge | harga | 807 |
+| 1910 | 侵す | okasu | menyusup | 39725 |
+| 1911 | 便乗 | bian cheng | oportunisme | 8458 |
+| 1912 | 便秘 | bian mi bianmi | sembelit | 5180 |
+| 1913 | 俗人 | su ren suren | awam | 79030 |
+| 1914 | 保存 | bao cun baocun | konservasi | 1243 |
+| 1915 | 保留 | bao liu baoliu | pesanan | 9315 |
+| 1916 | 保護 | bao hu baohu | perlindungan | 644 |
+| 1917 | 保険 | bao xian | asuransi | 1244 |
+| 1918 | 信任 | xin ren xinren | kepercayaan | 21544 |
+| 1919 | 信教 | xin jiao xinjiao | keyakinan | 35303 |
+| 1920 | 信用 | xin yong xinyong | kredit | 1452 |
+| 1921 | 信頼 | xin lai | kepercayaan | 1136 |
+| 1922 | 修築 | xiu zhu xiuzhu | renovasi | 87293 |
+| 1923 | 個人 | ge ren | orang | 294 |
+| 1924 | 個室 | ge shi geshi | sel | 5421 |
+| 1925 | 借り手 | karite | peminjam | 44477 |
+| 1926 | 借金 | jie jin jiejin | utang | 3231 |
+| 1927 | 値段 | zhi duan | harga | 1316 |
+| 1928 | 倫理 | lun li lunli | etika | 5099 |
+| 1929 | 偉い | erai | mulia | 5820 |
+| 1930 | 偉人 | wei ren weiren | besar | 12173 |
+| 1931 | 偉業 | wei ye weiye | kemenangan | 17687 |
+| 1932 | 偏頭痛 | pian tou tong piantou | migrain | 21862 |
+| 1933 | 停止 | ting zhi tingzhi | luring | 1208 |
+| 1934 | 停車場 | ting che chang tingchechang ting chechang tingche chang | stasiun | 48629 |
+| 1935 | 健忘症 | jian wang zheng jianwangzheng jian wangzheng jianwang zheng | amnesia | 62824 |
+| 1936 | 側室 | ce shi ceshi | selir | 47234 |
+| 1937 | 側溝 | ce gou cegou | parit | 31833 |
+| 1938 | 偽る | itsuwaru | selingkuh | 41840 |
+| 1939 | 偽善 | wei shan weishan | kemunafikan | 14525 |
+| 1940 | 傀儡 | kui lei kuilei | boneka | 16804 |
+| 1941 | 傑作 | jie zuo jiezuo | mahakarya | 5954 |
+| 1942 | 備蓄 | bei xu beixu | saham | 14094 |
+| 1943 | 傭兵 | yong bing yongbing | tentara bayaran | 8461 |
+| 1944 | 傲慢 | ao man aoman | keangkuhan | 9468 |
+| 1945 | 債券 | zhai quan zhaiquan | obligasi | 19426 |
+| 1946 | 傷つく | kizutsuku | terluka | 11453 |
+| 1947 | 傷つける | kizutsukeru | melukai | 10596 |
+| 1948 | 傷跡 | shang ji shangji | bekas luka | 16562 |
+| 1949 | 傾き | katamuki | bukit | 16563 |
+| 1950 | 働く | hataraku | bekerja | 1798 |
+| 1951 | 僕ら | bokura | kita | 4077 |
+| 1952 | 僕達 | bokutachi | kita | 13499 |
+| 1953 | 優しい | yasashii | baik | 1713 |
+| 1954 | 優先 | you xian youxian | prioritas | 1644 |
+| 1955 | 優勝 | you sheng yousheng | kejuaraan | 1245 |
+| 1956 | 元帥 | yuan shuai yuanshuai | marsekal | 12177 |
+| 1957 | 元素 | yuan su yuansu | atom | 13296 |
+| 1958 | 兄貴 | xiong gui xionggui | bung | 4862 |
+| 1959 | 兆候 | zhao hou zhaohou | gejala | 13890 |
+| 1960 | 先んじる | sakinjiru | anterior | 86559 |
+| 1961 | 先例 | xian li xianli | preseden | 27696 |
+| 1962 | 先入観 | xian ru guan | prasangka | 16805 |
+| 1963 | 先端 | xian duan xianduan | ujung | 6487 |
+| 1964 | 光合成 | guang he cheng hecheng | fotosintesis | 21007 |
+| 1965 | 光学 | guang xue guangxue | optika | 8750 |
+| 1966 | 光沢 | koutaku | kilau | 15169 |
+| 1967 | 光線 | guang xian guangxian | sinar | 11112 |
+| 1968 | 免れる | manugareru | kabur | 22686 |
+| 1969 | 免疫 | mian yi mianyi | imunitas | 5250 |
+| 1970 | 免許 | mian xu mianxu | lisensi | 2354 |
+| 1971 | 免責 | mian ze mianze | imunitas | 16316 |
+| 1972 | 入り口 | iriguchi | gerbang | 5325 |
+| 1973 | 入り江 | irie | cekungan | 29350 |
+| 1974 | 入る | hairu | masuk | 587 |
+| 1975 | 入れ替え | irekae | giliran | 6488 |
+| 1976 | 入れ物 | iremono | kotak | 29685 |
+| 1977 | 入力 | ru li ruli | memasukkan | 2192 |
+| 1978 | 入口 | ru kou rukou | jalan masuk | 5717 |
+| 1979 | 入植 | ru zhi ruzhi | imigrasi | 22155 |
+| 1980 | 入滅 | ru mie rumie | nirwana | 68640 |
+| 1981 | 入金 | ru jin rujin | pembayaran | 9936 |
+| 1982 | 入院 | ru yuan ruyuan | hospitalisasi | 3302 |
+| 1983 | 全て | subete | semua | 328 |
+| 1984 | 全然 | quan ran quanran | sama sekali | 530 |
+| 1985 | 全裸 | quan luo quanluo | telanjang bulat | 4864 |
+| 1986 | 八つ | yatsu | delapan | 14954 |
+| 1987 | 八月 | ba yue bayue | agustus | 17932 |
+| 1988 | 公園 | gong yuan gongyuan | taman | 1173 |
+| 1989 | 公平 | gong ping gongping | keadilan | 5327 |
+| 1990 | 公正 | gong zheng gongzheng | keadilan | 5955 |
+| 1991 | 公爵 | gong jue gongjue | adipati | 15613 |
+| 1992 | 公転 | gong zhuan | revolusi | 38005 |
+| 1993 | 六つ | mutsu | enam | 22156 |
+| 1994 | 六月 | liu yue liuyue | juni | 22157 |
+| 1995 | 共和 | gong he gonghe | republikanisme | 3994 |
+| 1996 | 共存 | gong cun gongcun | koeksistensi | 9779 |
+| 1997 | 共感 | gong gan gonggan | empati | 4242 |
+| 1998 | 共生 | gong sheng gongsheng | simbiosis | 13301 |
+| 1999 | 共産党 | gong chan dang | partai komunis | 3555 |
+| 2000 | 共謀 | gong mou gongmou | kolusi | 7960 |
+| 2001 | 共通 | gong tong gongtong | umum | 1870 |
+| 2002 | 共食い | tomogui | kanibalisme | 24763 |
+| 2003 | 共鳴 | gong ming gongming | empati | 15858 |
+| 2004 | 兵器 | bing qi bingqi | senjata | 1833 |
+| 2005 | 兵法 | bing fa bingfa | strategi | 25713 |
+| 2006 | 兵站 | bing zhan bingzhan | logistik | 30032 |
+| 2007 | 兵舎 | bing she | barak | 29017 |
+| 2008 | 其処 | qi chu | di sana, di situ | 26696 |
+| 2009 | 内科 | nei ke neike | penyakit dalam | 7961 |
+| 2010 | 内臓 | nei zang | visera | 7217 |
+| 2011 | 内部 | nei bu neibu | dalam | 1413 |
+| 2012 | 円弧 | yuan hu yuanhu | busur | 50035 |
+| 2013 | 円柱 | yuan zhu yuanzhu | silinder | 36813 |
+| 2014 | 円錐 | yuan zhui yuanzhui | kerucut | 37220 |
+| 2015 | 再び | futatabi | lagi | 1612 |
+| 2016 | 再度 | zai du zaidu | lagi | 4167 |
+| 2017 | 冒す | okasu | menodai | 51930 |
+| 2018 | 写し | utsushi | duplikat | 10242 |
+| 2019 | 写す | utsusu | salin | 27350 |
+| 2020 | 写本 | xie ben xieben | naskah | 32635 |
+| 2021 | 冥王星 | ming wang xing mingwangxing ming wangxing mingwang xing | pluto | 27699 |
+| 2022 | 冷たい | tsumetai | dingin | 3837 |
+| 2023 | 冷戦 | leng zhan | perang dingin | 9780 |
+| 2024 | 冷遇 | leng yu lengyu | diskriminasi | 29687 |
+| 2025 | 凄い | sugoi | besar | 964 |
+| 2026 | 凌ぐ | shinogu | melampaui | 25717 |
+| 2027 | 凍る | kooru | beku, membeku | 21012 |
+| 2028 | 処罰 | chu fa | hukuman | 9028 |
+| 2029 | 凱旋 | kai xuan kaixuan | kemenangan | 13703 |
+| 2030 | 凹面 | ao mian aomian | cekung | 75882 |
+| 2031 | 出かける | dekakeru | jalan keluar | 6492 |
+| 2032 | 出だし | dedashi | mulai | 15861 |
+| 2033 | 出る | deru | jalan keluar | 345 |
+| 2034 | 出会い | deai | pertemuan | 768 |
+| 2035 | 出口 | chu kou chukou | jalan keluar | 4406 |
+| 2036 | 出版 | chu ban chuban | penerbitan | 1755 |
+| 2037 | 出生 | chu sheng chusheng | kelahiran | 7962 |
+| 2038 | 出発 | chu fa | keberangkatan | 2565 |
+| 2039 | 出願 | chu yuan chuyuan | pendaftaran | 12182 |
+| 2040 | 函数 | han shu hanshu | fungsi | 59052 |
+| 2041 | 刃傷 | ren shang renshang | pembantaian | 68647 |
+| 2042 | 分かり | wakari | pengertian | 879 |
+| 2043 | 分かれる | wakareru | memisahkan | 10096 |
+| 2044 | 分割 | fen ge fenge | divisi | 4408 |
+| 2045 | 分化 | fen hua fenhua | turunan | 19431 |
+| 2046 | 分担 | fen dan fendan | saham | 10774 |
+| 2047 | 分数 | fen shu fenshu | pecahan | 23862 |
+| 2048 | 分析 | fen xi fenxi | analisis | 1488 |
+| 2049 | 分水 | fen shui fenshui | garpu | 51010 |
+| 2050 | 分泌 | fen mi fenmi | sekresi | 9782 |
+| 2051 | 分隊 | fen dui fendui | skuat | 17020 |
+| 2052 | 分離 | fen li fenli | resolusi | 3840 |
+| 2053 | 分類 | fen lei fenlei | klasifikasi | 3557 |
+| 2054 | 切っ掛け | kikkake | petunjuk | 29021 |
+| 2055 | 切る | kiru | potong, memotong | 3046 |
+| 2056 | 切れ | kire | jalur | 1137 |
+| 2057 | 刊行 | kan xing kanxing | penerbitan | 9030 |
+| 2058 | 刑事 | xing shi xingshi | detektif | 1382 |
+| 2059 | 列島 | lie dao liedao | kepulauan | 10246 |
+| 2060 | 初め | hajime | mulai | 1799 |
+| 2061 | 初心者 | chu xin zhe chuxinzhe chu xinzhe chuxin zhe | pemula | 2194 |
+| 2062 | 初恋 | chu lian chulian | cinta pertama | 8890 |
+| 2063 | 初期 | chu qi chuqi | arkais | 1489 |
+| 2064 | 判る | wakaru | kata | 11457 |
+| 2065 | 判例 | pan li panli | preseden | 11649 |
+| 2066 | 別に | betsu ni | nol | 1317 |
+| 2067 | 別れ | wakare | selamat tinggal | 1872 |
+| 2068 | 別れる | wakareru | putus | 7963 |
+| 2069 | 別荘 | bie zhuang | vila | 8202 |
+| 2070 | 到着 | dao zhe | kedatangan | 1414 |
+| 2071 | 到達 | dao da | kedatangan | 3997 |
+| 2072 | 制服 | zhi fu zhifu | seragam | 2566 |
+| 2073 | 制裁 | zhi cai zhicai | sanksi | 8325 |
+| 2074 | 刷毛 | shua mao shuamao | sikat | 52431 |
+| 2075 | 刺す | sasu | tusuk, menusuk | 10775 |
+| 2076 | 刺身 | ci shen cishen | sashimi | 8326 |
+| 2077 | 前例 | qian li qianli | preseden | 12374 |
+| 2078 | 前側 | qian ce qiance | hadapan | 43118 |
+| 2079 | 前提 | qian ti qianti | prasyarat | 2751 |
+| 2080 | 前方 | qian fang qianfang | maju | 7456 |
+| 2081 | 前立腺 | qian li xian qianlixian qian lixian qianli xian | prostat | 13894 |
+| 2082 | 前者 | qian zhe qianzhe | terdahulu | 6260 |
+| 2083 | 前記 | qian ji qianji | tersebut | 23556 |
+| 2084 | 前髪 | qian fa | poni | 10413 |
+| 2085 | 剥ぐ | hagu | jalur | 50544 |
+| 2086 | 剥奪 | bo duo boduo | divestasi | 11116 |
+| 2087 | 副作用 | fu zuo yong fuzuoyong fu zuoyong fuzuo yong | efek samping | 5825 |
+| 2088 | 副官 | fu guan fuguan | letnan | 15616 |
+| 2089 | 副食 | fu shi fushi | lauk | 83755 |
+| 2090 | 割る | wareru | belah, membelah | 10778 |
+| 2091 | 割れる | wareru | patah | 14959 |
+| 2092 | 割れ目 | wareme | keretakan | 25061 |
+| 2093 | 割合 | ge he gehe | angka | 3430 |
+| 2094 | 創り出す | tsukuridasu | menciptakan | 30764 |
+| 2095 | 創作 | chuang zuo chuangzuo | penciptaan | 2514 |
+| 2096 | 創立 | chuang li chuangli | yayasan | 10599 |
+| 2097 | 創造 | chuang zao chuangzao | penciptaan | 2932 |
+| 2098 | 劇場 | ju chang juchang | teater | 1533 |
+| 2099 | 力士 | li shi lishi | pesumo | 9941 |
+| 2100 | 力学 | li xue lixue | mekanika | 14317 |
+| 2101 | 力説 | li shuo | stres | 25722 |
+| 2102 | 功夫 | gong fu gongfu | kungfu | 68040 |
+| 2103 | 加入 | jia ru jiaru | akresi | 3431 |
+| 2104 | 加盟 | jia meng jiameng | akresi | 5330 |
+| 2105 | 劣る | otoru | buruk | 12375 |
+| 2106 | 助産婦 | zhu chan fu | bidan | 49086 |
+| 2107 | 労務者 | lao wu zhe wuzhe | buruh | 96959 |
+| 2108 | 勃興 | bo xing boxing | kelahiran | 42286 |
+| 2109 | 勇気 | yuuki | keberanian | 2407 |
+| 2110 | 勇者 | yong zhe yongzhe | pahlawan | 4949 |
+| 2111 | 動かす | ugokasu | pindah | 4244 |
+| 2112 | 動く | ugoku | pindah | 1874 |
+| 2113 | 動力 | dong li dongli | energi | 9943 |
+| 2114 | 動機 | dong ji dongji | motivasi | 4789 |
+| 2115 | 動物 | dong wu dongwu | binatang | 717 |
+| 2116 | 動議 | dong yi dongyi | mosi | 27031 |
+| 2117 | 勘定 | kan ding kanding | bon | 11847 |
+| 2118 | 勘弁 | kan bian kanbian | grasi | 4412 |
+| 2119 | 勘違い | kanchigai | kesalahpahaman | 2683 |
+| 2120 | 務め | tsutome | jawa | 4171 |
+| 2121 | 勝ち | kachi | kemenangan | 1138 |
+| 2122 | 勝つ | katsu | menang | 3047 |
+| 2123 | 勝利 | sheng li shengli | kemenangan | 1009 |
+| 2124 | 勝手 | sheng shou shengshou | dapur | 880 |
+| 2125 | 勝算 | sheng suan shengsuan | kemungkinan | 32213 |
+| 2126 | 勝者 | sheng zhe shengzhe | pemenang | 8753 |
+| 2127 | 勢力 | shi li shili | kekuasaan | 2820 |
+| 2128 | 勤勉 | qin mian qinmian | ketekunan | 18447 |
+| 2129 | 勧める | susumeru | menasihati | 12549 |
+| 2130 | 匂う | niou | berbau | 48647 |
+| 2131 | 包囲 | bao tong | pengepungan | 6493 |
+| 2132 | 化学 | hua xue huaxue | kimia | 2456 |
+| 2133 | 化石 | hua shi huashi | fosil | 8754 |
+| 2134 | 化身 | hua shen huashen | inkarnasi | 19435 |
+| 2135 | 北方 | bei fang beifang | utara | 12376 |
+| 2136 | 北朝鮮 | bei chao xian beichao | korea utara | 2685 |
+| 2137 | 北東 | bei dong beidong | timur laut | 9630 |
+| 2138 | 北海道 | bei hai dao beihaidao bei haidao beihai dao | hokkaido | 881 |
+| 2139 | 北米 | bei mi beimi | amerika utara | 7593 |
+| 2140 | 北西 | bei xi beixi | barat laut | 9032 |
+| 2141 | 区別 | qu bie qubie | diskriminasi | 3632 |
+| 2142 | 医学 | yi xue yixue | kedokteran | 3363 |
+| 2143 | 医師 | yi shi yishi | dokter | 1648 |
+| 2144 | 医者 | yi zhe yizhe | dokter | 2457 |
+| 2145 | 医薬品 | yi yao pin yaopin | obat | 6602 |
+| 2146 | 十一月 | shi yi yue shiyiyue shi yiyue shiyi yue | november | 36441 |
+| 2147 | 十二月 | shi er yue shi'eryue shi eryue shi'er yue | desember | 34162 |
+| 2148 | 十字 | shi zi shizi | silang | 18205 |
+| 2149 | 十字架 | shi zi jia shizijia shi zijia shizi jia | salib | 9631 |
+| 2150 | 十字路 | shi zi lu shizilu shi zilu shizi lu | persimpangan | 28011 |
+| 2151 | 十月 | shi yue shiyue | oktober | 25392 |
+| 2152 | 午後 | wu hou | sore | 1348 |
+| 2153 | 半導体 | ban dao ti bandaoti ban daoti bandao ti | semikonduktor | 9788 |
+| 2154 | 半島 | ban dao bandao | semenanjung | 9473 |
+| 2155 | 卑怯 | bei qie beiqie | kepengecutan | 7968 |
+| 2156 | 卓球 | zhuo qiu zhuoqiu | tenis meja | 5826 |
+| 2157 | 協会 | xie hui xiehui | perkumpulan | 1957 |
+| 2158 | 協議 | xie yi xieyi | konsultasi | 3921 |
+| 2159 | 南アフリカ | minamiafurika | afrika selatan | 9944 |
+| 2160 | 南方 | nan fang nanfang | selatan | 16327 |
+| 2161 | 南東 | nan dong nandong | tenggara | 11274 |
+| 2162 | 南瓜 | nan gua nangua | labu | 35683 |
+| 2163 | 南米 | nan mi nanmi | amerika selatan | 9184 |
+| 2164 | 単に | tanni | dataran | 2629 |
+| 2165 | 単一 | dan yi | tunggal | 11654 |
+| 2166 | 単体 | dan ti | simplêks | 5614 |
+| 2167 | 単科大学 | dan ke da xue daxue | kampus | 90112 |
+| 2168 | 単行本 | dan xing ben | tankobon | 6717 |
+| 2169 | 単語 | dan yu | kata | 3491 |
+| 2170 | 単音 | dan yin | fon | 57040 |
+| 2171 | 博物館 | bo wu guan bowu | museum | 3841 |
+| 2172 | 占める | shimeru | terhitung sekitar | 7223 |
+| 2173 | 占領 | zhan ling zhanling | pendudukan | 6842 |
+| 2174 | 卯月 | mao yue maoyue | april | 17695 |
+| 2175 | 印度 | yin du yindu | india | 47266 |
+| 2176 | 印税 | yin shui yinshui | royalti | 25069 |
+| 2177 | 危うい | ayaui | kritis | 18207 |
+| 2178 | 危機 | wei ji weiji | krisis | 1835 |
+| 2179 | 即ち | sunawachi | yaitu | 13709 |
+| 2180 | 即席 | ji xi jixi | instan | 19701 |
+| 2181 | 卵 | luan | telur | 1757 |
+| 2182 | 卵巣 | luan chao | ovarium | 24470 |
+| 2183 | 卸売 | xie mai | borong | 14108 |
+| 2184 | 厚い | atsui | tebal | 9789 |
+| 2185 | 厚紙 | hou zhi houzhi | karton | 36828 |
+| 2186 | 原住民 | yuan zhu min yuanzhumin yuan zhumin yuanzhu min | aborigin | 14746 |
+| 2187 | 原作 | yuan zuo yuanzuo | orisinal | 1578 |
+| 2188 | 原則 | yuan ze yuanze | prinsip | 3364 |
+| 2189 | 原子 | yuan zi yuanzi | atom | 5253 |
+| 2190 | 原文 | yuan wen yuanwen | orisinal | 13507 |
+| 2191 | 原点 | yuan dian yuandian | origo | 8327 |
+| 2192 | 原爆 | yuan bao yuanbao | bom atom | 6604 |
+| 2193 | 原理 | yuan li yuanli | prinsip | 4713 |
+| 2194 | 原画 | yuan hua yuanhua | mentah | 8328 |
+| 2195 | 原稿 | yuan gao yuangao | naskah | 5025 |
+| 2196 | 厨房 | chu fang chufang | dapur | 12553 |
+| 2197 | 厳しい | kibishii | parah | 1758 |
+| 2198 | 厳粛 | yan su | kubur | 32648 |
+| 2199 | 参議院 | can yi yuan canyiyuan can yiyuan canyi yuan | senat | 8468 |
+| 2200 | 又は | mata wa | atau | 3048 |
+| 2201 | 及び | oyobi | dan | 1036 |
+| 2202 | 友好 | you hao youhao | persahabatan | 7830 |
+| 2203 | 友情 | you qing youqing | persahabatan | 4870 |
+| 2204 | 友誼 | you yi youyi | persahabatan | 97676 |
+| 2205 | 双子 | shuang zi shuangzi | kembar | 3999 |
+| 2206 | 双方 | shuang fang shuangfang | keduanya | 5529 |
+| 2207 | 双書 | shuang shu shuangshu | perpustakaan | 52954 |
+| 2208 | 双眼鏡 | shuang yan jing shuangyan | teropong | 24775 |
+| 2209 | 反動 | fan dong fandong | reaksi | 9325 |
+| 2210 | 反映 | fan ying fanying | cerminan | 3633 |
+| 2211 | 反発 | fan fa | pemberontakan | 3634 |
+| 2212 | 反語 | fan yu fanyu | ironi | 56525 |
+| 2213 | 反響 | fan xiang fanxiang | gema | 8469 |
+| 2214 | 収益 | shou yi | pendapatan | 5829 |
+| 2215 | 取っ手 | totte | pegangan | 29033 |
+| 2216 | 取り引き | torihiki | transaksi | 14320 |
+| 2217 | 取り扱い | toriatsukai | penanganan | 6973 |
+| 2218 | 取り替え | torikae | pertukaran | 16329 |
+| 2219 | 取り替える | torikaeru | pengganti | 33048 |
+| 2220 | 取り消し | torikeshi | pembatalan | 9475 |
+| 2221 | 取引 | qu yin quyin | pekerjaan | 860 |
+| 2222 | 受け | uke | boti | 223 |
+| 2223 | 受ける | ukeru | menerima | 1037 |
+| 2224 | 受け付ける | uketsukeru | ambil | 25395 |
+| 2225 | 受け入れ | ukeire | akseptasi | 1683 |
+| 2226 | 受け入れる | ukeireru | menerima | 5254 |
+| 2227 | 受け取る | uketoru | menerima | 6368 |
+| 2228 | 受話器 | shou hua qi shouhuaqi shou huaqi shouhua qi | penerima | 33792 |
+| 2229 | 叢書 | cong shu congshu | perpustakaan | 41438 |
+| 2230 | 口 | kou | mulut | 379 |
+| 2231 | 口ひげ | kuchihige | kumis | 41865 |
+| 2232 | 口付け | kuchizuke | ciuman | 40560 |
+| 2233 | 口紅 | kou hong kouhong | lipstik | 14114 |
+| 2234 | 口述 | kou shu koushu | lisan | 44976 |
+| 2235 | 口頭 | kou tou koutou | lisan | 14965 |
+| 2236 | 口髭 | kou zi | kumis | 40974 |
+| 2237 | 古い | furui | lama, tua | 1209 |
+| 2238 | 古代 | gu dai gudai | antikuitas | 2988 |
+| 2239 | 句点 | ju dian judian | titik | 51489 |
+| 2240 | 叩き | tataki | kemoceng | 3842 |
+| 2241 | 叩く | tataku | pukul, memukul | 5432 |
+| 2242 | 召使い | meshitsukai | pembantu | 33055 |
+| 2243 | 可動 | ke dong kedong | mobilitas | 10107 |
+| 2244 | 可変 | kahen | variabel | 18209 |
+| 2245 | 可用性 | ke yong xing keyongxing ke yongxing keyong xing | ketersediaan | 54521 |
+| 2246 | 可笑しい | okashii | lucu | 24475 |
+| 2247 | 可算 | ke suan | terhitung | 66821 |
+| 2248 | 台北 | tai bei taibei | taipei | 10108 |
+| 2249 | 台所 | tai suo | dapur | 8470 |
+| 2250 | 台湾 | tai wan taiwan | taiwan | 1759 |
+| 2251 | 右 | you | kanan | 699 |
+| 2252 | 右手 | you shou youshou | tangan kanan | 5333 |
+| 2253 | 右翼 | you yi youyi | kanan | 7597 |
+| 2254 | 号外 | hao wai | ekstra | 27039 |
+| 2255 | 司会 | si hui sihui | pembawa acara | 6049 |
+| 2256 | 司教 | si jiao sijiao | uskup | 16579 |
+| 2257 | 合体 | he ti heti | inkorporasi | 4085 |
+| 2258 | 合併 | he bing | penggabungan | 7459 |
+| 2259 | 合図 | he tu | isyarat | 12755 |
+| 2260 | 合奏 | he zou hezou | konser | 25072 |
+| 2261 | 合法 | he fa hefa | legal | 5028 |
+| 2262 | 合計 | he ji heji | jumlah | 2459 |
+| 2263 | 同い年 | onaidoshi | sebaya | 15624 |
+| 2264 | 同志 | tong zhi tongzhi | kamerad | 7350 |
+| 2265 | 同意 | tong yi tongyi | persetujuan | 2037 |
+| 2266 | 同期 | tong qi tongqi | sinkronisasi | 4413 |
+| 2267 | 同質 | tong zhi tongzhi | homogen | 34940 |
+| 2268 | 同輩 | tong bei tongbei | sejawat | 60135 |
+| 2269 | 名 | ming | nama | 148 |
+| 2270 | 名付ける | nazukeru | menamai | 29369 |
+| 2271 | 名作 | ming zuo mingzuo | mahakarya | 4950 |
+| 2272 | 名刺 | ming ci mingci | kartu nama | 6608 |
+| 2273 | 名古屋 | ming gu wu mingguwu ming guwu minggu wu | nagoya | 905 |
+| 2274 | 名無し | nanashi | tak diketahui | 6721 |
+| 2275 | 名称 | ming cheng mingcheng | nama | 3492 |
+| 2276 | 名簿 | ming bu mingbu | daftar | 7833 |
+| 2277 | 名鑑 | ming jian mingjian | direktori | 28650 |
+| 2278 | 吐く | haku | muntah | 6609 |
+| 2279 | 君達 | jun da junda | kalian | 24780 |
+| 2280 | 否認 | fou ren fouren | penyangkalan | 15627 |
+| 2281 | 吸い込む | suikomu | bernafas | 25731 |
+| 2282 | 吸う | suu | hisap, menghisap | 6371 |
+| 2283 | 吸殻 | xi qiao | puntung | 50058 |
+| 2284 | 吸盤 | xi pan xipan | tolol | 29699 |
+| 2285 | 吸血鬼 | xi xue gui xixuegui xi xuegui xixue gui | vampir | 7714 |
+| 2286 | 吹く | fuku | tiup, meniup | 8756 |
+| 2287 | 告げる | tsugeru | mempengaruhi | 10110 |
+| 2288 | 告発 | gao fa | penuduhan | 4872 |
+| 2289 | 告白 | gao bai gaobai | pengakuan | 2754 |
+| 2290 | 告解 | gao jie gaojie | pengakuan | 59075 |
+| 2291 | 呟く | tsubuyaku | bergumam | 24781 |
+| 2292 | 周期 | zhou qi zhouqi | masa | 8329 |
+| 2293 | 周波数 | zhou bo shu zhoubo | frekuensi | 6266 |
+| 2294 | 呪い | noroi | kutuk | 4326 |
+| 2295 | 呪う | norou | kutuk | 28021 |
+| 2296 | 呪文 | zhou wen | mantra | 7463 |
+| 2297 | 呪縛 | zhou fu | kutuk | 19973 |
+| 2298 | 味 | wei | rasa | 655 |
+| 2299 | 味わう | ajiwau | rasa | 11466 |
+| 2300 | 味噌 | wei ceng | miso | 5186 |
+| 2301 | 味方 | wei fang weifang | sekutu | 2293 |
+| 2302 | 味覚 | mikaku | rasa | 11280 |
+| 2303 | 呻き | umeki | mendesah | 44979 |
+| 2304 | 呻く | umeku | mendesah | 81016 |
+| 2305 | 呼び出し | yobidashi | surat panggilan | 6610 |
+| 2306 | 和声 | he sheng | keselarasan | 48194 |
+| 2307 | 和平 | he ping heping | kedamaian | 12559 |
+| 2308 | 和服 | he fu hefu | kimono | 16116 |
+| 2309 | 和睦 | he mu hemu | kedamaian | 38890 |
+| 2310 | 咬傷 | yao shang yaoshang | gigit | 81018 |
+| 2311 | 品質 | pin zhi pinzhi | kualitas | 4414 |
+| 2312 | 商い | akinai | pekerjaan | 41874 |
+| 2313 | 商売 | shang mai | pekerjaan | 4716 |
+| 2314 | 商標 | shang biao shangbiao | merek dagang | 6723 |
+| 2315 | 問い合わせる | toiawaseru | mengarahkan | 36453 |
+| 2316 | 問う | tou | menuduh | 7715 |
+| 2317 | 問題 | wen ti wenti | masalah | 107 |
+| 2318 | 啓示 | qi shi | wahyu | 19712 |
+| 2319 | 啓蒙 | qi meng | pencerahan | 12758 |
+| 2320 | 喘息 | chuan xi chuanxi | asma | 14970 |
+| 2321 | 喧しい | yakamashii | rewel | 64540 |
+| 2322 | 喧嘩 | xuan hua xuanhua | tawuran | 2247 |
+| 2323 | 喫煙 | chi yan | merokok | 4717 |
+| 2324 | 嗅ぐ | kagu | bau, membau | 24175 |
+| 2325 | 嗅覚 | kyuukaku | penciuman | 17248 |
+| 2326 | 嘘つき | usotsuki | pembohong | 5833 |
+| 2327 | 噛む | kamu | gigit, menggigit | 10610 |
+| 2328 | 器具 | qi ju qiju | peranti | 7352 |
+| 2329 | 器官 | qi guan qiguan | organ | 12944 |
+| 2330 | 噴出 | pen chu penchu | erupsi | 12560 |
+| 2331 | 噴火 | pen huo penhuo | erupsi | 7227 |
+| 2332 | 噴火口 | pen huo kou huokou | kawah | 78421 |
+| 2333 | 四 | yon | empat | 46 |
+| 2334 | 四つ | yontsu | empat | 11854 |
+| 2335 | 四散 | si san sisan | diaspora | 34946 |
+| 2336 | 四月 | si yue siyue | april | 14325 |
+| 2337 | 四球 | si qiu siqiu | jalan | 12945 |
+| 2338 | 回る | mawaru | belok, berbelok | 5187 |
+| 2339 | 回帰 | hui gui | regresi | 10611 |
+| 2340 | 回廊 | hui lang huilang | koridor | 22708 |
+| 2341 | 回想 | hui xiang huixiang | memori | 13313 |
+| 2342 | 回戦 | hui zhan | pertandingan | 6724 |
+| 2343 | 回答 | hui da huida | jawaban | 2295 |
+| 2344 | 因子 | yin zi yinzi | faktor | 11661 |
+| 2345 | 因数 | yin shu yinshu | faktor | 46330 |
+| 2346 | 団体 | dantai | organisasi | 1067 |
+| 2347 | 団地 | danchi | proyek | 8758 |
+| 2348 | 囲い | kakoi | pagar | 13519 |
+| 2349 | 囲炉裏 | tong lu li | perapian | 41449 |
+| 2350 | 図録 | tu lu | atlas | 34535 |
+| 2351 | 固体 | gu ti guti | padat | 18701 |
+| 2352 | 固執 | gu zhi guzhi | kegigihan | 14761 |
+| 2353 | 固定 | gu ding guding | fiksasi | 1417 |
+| 2354 | 国内 | guo nei guonei | dalam negeri | 718 |
+| 2355 | 国勢調査 | guo shi diao zha guoshi | sensus | 30067 |
+| 2356 | 国庫 | guo ku guoku | perbendaharaan | 27372 |
+| 2357 | 国王 | guo wang guowang | raja | 4599 |
+| 2358 | 園芸 | yuan yun yuanyun | hortikultura | 11663 |
+| 2359 | 土 | tu | bumi | 1010 |
+| 2360 | 土下座 | tu xia zuo tuxia | sungkem | 8472 |
+| 2361 | 土俵 | tu biao | gelanggang | 11856 |
+| 2362 | 土台 | tu tai tutai | yayasan | 11469 |
+| 2363 | 土器 | tu qi tuqi | tembikar | 17251 |
+| 2364 | 土壌 | tu rang | tanah | 7970 |
+| 2365 | 土日 | tu ri turi | akhir pekan | 3844 |
+| 2366 | 土曜 | tu yao tuyao | sabtu | 3845 |
+| 2367 | 土曜日 | tu yao ri tuyaori tu yaori tuyao ri | sabtu | 3234 |
+| 2368 | 圧力 | ya li | tekanan | 3113 |
+| 2369 | 在位 | zai wei zaiwei | pemerintahan | 33436 |
+| 2370 | 在庫 | zai ku | inventaris | 4088 |
+| 2371 | 在所 | zai suo | keberadaan | 57569 |
+| 2372 | 地下鉄 | di xia zhi dixia | kereta api bawah tanah | 3781 |
+| 2373 | 地位 | di wei diwei | keadaan | 3638 |
+| 2374 | 地勢 | di shi dishi | topografi | 63975 |
+| 2375 | 地層 | di ceng diceng | strata | 20536 |
+| 2376 | 地面 | di mian dimian | darat | 4514 |
+| 2377 | 坂道 | ban dao bandao | lereng | 12195 |
+| 2378 | 均等 | jun deng jundeng | kesamaan | 15632 |
+| 2379 | 均質 | jun zhi junzhi | homogen | 36845 |
+| 2380 | 坑夫 | keng fu kengfu | penambang | 66836 |
+| 2381 | 埋める | umeru | urukan | 8213 |
+| 2382 | 埋め合わせる | umeawaseru | penawaran | 66309 |
+| 2383 | 城塞 | cheng sai chengsai | benteng | 25410 |
+| 2384 | 城壁 | cheng bi chengbi | tembok | 13127 |
+| 2385 | 埠頭 | bu tou butou | dermaga | 16585 |
+| 2386 | 培養 | pei yang peiyang | budaya | 11470 |
+| 2387 | 基質 | ji zhi jizhi | matriks | 42297 |
+| 2388 | 基金 | ji jin jijin | yayasan | 8214 |
+| 2389 | 堆肥 | dui fei duifei | kompos | 28328 |
+| 2390 | 報いる | mukuiru | menghadiahkan | 33065 |
+| 2391 | 報ずる | houzuru | laporan | 99418 |
+| 2392 | 報告 | bao gao baogao | laporan | 608 |
+| 2393 | 塔婆 | ta po tapo | pagoda | 74642 |
+| 2394 | 塗る | nuru | mencat | 6613 |
+| 2395 | 塗料 | tu liao tuliao | cat | 15404 |
+| 2396 | 塗装 | tu zhuang tuzhuang | mantel | 4329 |
+| 2397 | 塩 | yan | garam | 1879 |
+| 2398 | 塩っぱい | shoppai | asin | 65745 |
+| 2399 | 塩素 | yan su | klorin | 13904 |
+| 2400 | 塹壕 | qian hao qianhao | palung | 29706 |
+| 2401 | 増す | masu | menaikkan | 7971 |
+| 2402 | 増分 | zeng fen | menaikkan | 83126 |
+| 2403 | 増殖 | zeng zhi | proliferasi | 7602 |
+| 2404 | 士官 | shi guan shiguan | perwira | 8760 |
+| 2405 | 声 | sheng | suara | 196 |
+| 2406 | 声明 | sheng ming shengming | pernyataan | 5622 |
+| 2407 | 声調 | sheng diao shengdiao | nada | 77795 |
+| 2408 | 売り手 | urite | penjual | 21304 |
+| 2409 | 売上げ | uriage | gerbang | 25083 |
+| 2410 | 売掛金 | mai gua jin | piutang | 62316 |
+| 2411 | 売春 | mai chun | prostitusi | 6725 |
+| 2412 | 変える | kaeru | berpaling | 1580 |
+| 2413 | 変人 | henjin | miring | 11473 |
+| 2414 | 変位 | heni | perpindahan | 34539 |
+| 2415 | 変体 | hentai | varian | 57572 |
+| 2416 | 変換 | henkan | transformasi | 2302 |
+| 2417 | 変異 | heni | mutasi | 9039 |
+| 2418 | 変種 | henshu | varian | 38902 |
+| 2419 | 夕焼け | yuuyake | senja | 18461 |
+| 2420 | 夕食 | xi shi xishi | makan malam | 5834 |
+| 2421 | 外す | hazusu | jalur | 6499 |
+| 2422 | 外人 | wai ren wairen | orang asing | 8330 |
+| 2423 | 外傷 | wai shang waishang | trauma | 13129 |
+| 2424 | 外務省 | wai wu sheng waiwusheng wai wusheng waiwu sheng | kementerian luar negeri | 8629 |
+| 2425 | 外套 | wai tao waitao | mantel | 32240 |
+| 2426 | 外来 | wai lai wailai | eksotis | 7466 |
+| 2427 | 多い | ooi | banyak | 134 |
+| 2428 | 多幸 | duo xing duoxing | keberuntungan | 34954 |
+| 2429 | 多数 | duo shu duoshu | mayoritas | 838 |
+| 2430 | 夜 | ye | malam | 292 |
+| 2431 | 大きい | ookii | besar | 949 |
+| 2432 | 大丈夫 | da zhang fu dazhangfu da zhangfu dazhang fu | oke | 224 |
+| 2433 | 大人 | da ren daren | dewasa | 682 |
+| 2434 | 大切 | da qie daqie | penting | 736 |
+| 2435 | 大君 | da jun dajun | raja | 62863 |
+| 2436 | 大和 | da he | jepang | 3783 |
+| 2437 | 大国 | da guo daguo | kekuatan besar | 7838 |
+| 2438 | 大地 | da di dadi | darat | 5258 |
+| 2439 | 大学生 | da xue sheng daxuesheng da xuesheng daxue sheng | mahasiswa | 3168 |
+| 2440 | 大学院生 | da xue yuan sheng xueyuan | pascasarjana | 19444 |
+| 2441 | 大将 | da jiang dajiang | jenderal | 6170 |
+| 2442 | 大尉 | da wei dawei | kapten | 6726 |
+| 2443 | 大小 | da xiao daxiao | ukuran | 12762 |
+| 2444 | 大水 | da shui dashui | banjir | 55018 |
+| 2445 | 大火 | da huo dahuo | kebakaran | 36073 |
+| 2446 | 大統領 | da tong ling datongling da tongling datong ling | presiden | 790 |
+| 2447 | 大群 | da qun | awan | 22716 |
+| 2448 | 大臣 | da chen dachen | menteri | 1685 |
+| 2449 | 大都市 | da du shi dadushi da dushi dadu shi | kota raya | 9799 |
+| 2450 | 大門 | da men damen | gerbang | 11289 |
+| 2451 | 大阪 | oosaka | osaka | 331 |
+| 2452 | 大雨 | da yu dayu | hujan lebat | 6377 |
+| 2453 | 天上 | tian shang tianshang | langit | 23008 |
+| 2454 | 天敵 | tian di tiandi | pemangsa | 18465 |
+| 2455 | 天文台 | tian wen tai tianwentai tian wentai tianwen tai | observatorium | 24794 |
+| 2456 | 天王星 | tian wang xing tianwangxing tian wangxing tianwang xing | uranus | 44081 |
+| 2457 | 天秤 | tian cheng tiancheng | timbangan | 15411 |
+| 2458 | 天職 | tian zhi tianzhi | vokasi | 31181 |
+| 2459 | 天蓋 | tian gai tiangai | kubah | 45882 |
+| 2460 | 天頂 | tian ding tianding | zenit | 51515 |
+| 2461 | 太平洋 | tai ping yang taipingyang tai pingyang taiping yang | samudra pasifik | 5728 |
+| 2462 | 太股 | tai gu taigu | paha | 31876 |
+| 2463 | 太陽光 | tai yang guang taiyangguang tai yangguang taiyang guang | sinar matahari | 7839 |
+| 2464 | 夫人 | fu ren furen | istri | 3237 |
+| 2465 | 失う | ushinau | hilang | 4602 |
+| 2466 | 失せろ | usero | persetan | 48206 |
+| 2467 | 失業 | shi ye shiye | pengangguran | 6980 |
+| 2468 | 失神 | shi shen shishen | pingsan | 13523 |
+| 2469 | 失策 | shi ce shice | kesalahan | 21895 |
+| 2470 | 奇妙 | qi miao qimiao | aneh | 4791 |
+| 2471 | 奇跡 | qi ji qiji | mukjizat | 2516 |
+| 2472 | 奉公 | feng gong fenggong | jawa | 20542 |
+| 2473 | 契約 | qi yue qiyue | kontrak | 569 |
+| 2474 | 奢り | ogori | traktir | 30451 |
+| 2475 | 奢る | ogoru | traktir | 28032 |
+| 2476 | 奥行き | okuyuki | kedalaman | 21309 |
+| 2477 | 奪う | ubau | rampok | 6172 |
+| 2478 | 奪取 | duo qu duoqu | penyitaan | 17716 |
+| 2479 | 奮闘 | fen dou | ulet | 10261 |
+| 2480 | 女 | nv | perempuan, wanita | 149 |
+| 2481 | 女神 | nv shen nvshen | dewi | 4089 |
+| 2482 | 女装 | nv zhuang nvzhuang | berlintas-busana | 6503 |
+| 2483 | 好き | suki | suka | 79 |
+| 2484 | 如何 | ru he ruhe | bagaimana | 6379 |
+| 2485 | 如月 | ru yue | februari | 14333 |
+| 2486 | 妊娠 | ren shen renshen | kehamilan | 2086 |
+| 2487 | 妥協 | tuo xie tuoxie | kompromi | 7101 |
+| 2488 | 妨害 | fang hai fanghai | halangan | 3785 |
+| 2489 | 妬ましい | netamashii | cemburu | 47758 |
+| 2490 | 姉ちゃん | ane chan | kakak | 4792 |
+| 2491 | 始まる | hajimaru | mulai | 1419 |
+| 2492 | 始め | hajime | awal | 242 |
+| 2493 | 始める | hajimeru | mulai | 1178 |
+| 2494 | 委任 | wei ren weiren | mandat | 13324 |
+| 2495 | 姦通 | jian tong jiantong | zina | 49131 |
+| 2496 | 姿勢 | zi shi zishi | naratif | 2133 |
+| 2497 | 姿見 | zi jian zijian | cermin | 32250 |
+| 2498 | 威圧 | wei ya | paksaan | 14559 |
+| 2499 | 娶る | metoru | menikah | 98567 |
+| 2500 | 婚礼 | hun li hunli | pernikahan | 20817 |
+| 2501 | 婚約 | hun yue hunyue | pertunangan | 5190 |
+| 2502 | 婦人 | fu ren furen | puan | 4876 |
+| 2503 | 嫁ぐ | totsugu | menikah | 46358 |
+| 2504 | 嫌がる | iyagaru | enggan | 11290 |
+| 2505 | 嬉しい | ureshii | senang | 683 |
+| 2506 | 嬰児 | ying er | bayi | 77806 |
+| 2507 | 子 | zi | anak | 135 |
+| 2508 | 子孫 | zi sun zisun | keturunan | 6054 |
+| 2509 | 子宮 | zi gong zigong | rahim | 7358 |
+| 2510 | 子房 | zi fang zifang | ovarium | 80392 |
+| 2511 | 子種 | zi zhong zizhong | keturunan | 51525 |
+| 2512 | 字体 | zi ti ziti | fon | 26368 |
+| 2513 | 字形 | zi xing zixing | fon | 38915 |
+| 2514 | 季節 | ji jie jijie | musim | 2304 |
+| 2515 | 学び舎 | manabisha | sekolah | 56029 |
+| 2516 | 学会 | xue hui xuehui | akademi | 3498 |
+| 2517 | 学位 | xue wei xuewei | sarjana | 12565 |
+| 2518 | 学問 | xue wen xuewen | disiplin ilmu | 6852 |
+| 2519 | 学園 | xue yuan xueyuan | akademi | 1420 |
+| 2520 | 学士 | xue shi xueshi | sarjana | 23012 |
+| 2521 | 学寮 | xue liao | kampus | 69876 |
+| 2522 | 学期 | xue qi xueqi | semester | 7359 |
+| 2523 | 学級 | xue ji xueji | kelas | 10115 |
+| 2524 | 孫娘 | sun niang sunniang | cucu | 17963 |
+| 2525 | 安い | yasui | murah | 1117 |
+| 2526 | 安っぽい | yasuppoi | murahan | 18225 |
+| 2527 | 安価 | an si | murah | 6730 |
+| 2528 | 安全ピン | anzen pin | peniti | 42310 |
+| 2529 | 安売り | yasuuri | penjualan | 19187 |
+| 2530 | 安山岩 | an shan yan anshanyan an shanyan anshan yan | andesit | 57585 |
+| 2531 | 安心 | an xin anxin | relief | 685 |
+| 2532 | 安息日 | an xi ri anxiri an xiri anxi ri | sabat | 38048 |
+| 2533 | 安打 | an da | pukul | 8479 |
+| 2534 | 官僚 | guan liao guanliao | birokrat | 4177 |
+| 2535 | 官庁 | kanchou | administrasi | 18947 |
+| 2536 | 官房 | guan fang guanfang | sekretariat | 6055 |
+| 2537 | 宙返り | chuugaeri | salto | 34191 |
+| 2538 | 定式 | ding shi dingshi | rumus | 53506 |
+| 2539 | 定立 | ding li dingli | disertasi | 73453 |
+| 2540 | 定義 | ding yi dingyi | definisi | 2465 |
+| 2541 | 宛名 | wan ming wanming | alamat | 32252 |
+| 2542 | 宝庫 | bao ku baoku | perbendaharaan | 19725 |
+| 2543 | 宝物 | bao wu baowu | harta | 8339 |
+| 2544 | 実は | jitsu wa | sebenarnya | 490 |
+| 2545 | 実例 | jitsurei | ilustrasi | 13912 |
+| 2546 | 実写 | jissha | film aksi hidup | 4519 |
+| 2547 | 実家 | jikka | rumah | 2364 |
+| 2548 | 実態 | jittai | kebenaran | 4178 |
+| 2549 | 実現 | jitsugen | realisasi | 1385 |
+| 2550 | 実生 | mishou | benih | 47766 |
+| 2551 | 実験 | jikken | tes | 1249 |
+| 2552 | 客室 | ke shi keshi | ruang tamu | 8903 |
+| 2553 | 客車 | ke che keche | gerbong | 28343 |
+| 2554 | 宣告 | xuan gao xuangao | vonis | 8102 |
+| 2555 | 宣教師 | xuan jiao shi xuanjiao | misionaris | 21048 |
+| 2556 | 宣誓 | xuan shi xuanshi | sumpah | 11673 |
+| 2557 | 宮廷 | gong ting gongting | istana | 17966 |
+| 2558 | 宮殿 | gong dian gongdian | istana | 7103 |
+| 2559 | 宰相 | zai xiang zaixiang | kanselir | 20284 |
+| 2560 | 家 | jia | rumah | 71 |
+| 2561 | 家内 | jia nei jianei | istri | 18949 |
+| 2562 | 家屋 | jia wu jiawu | rumah | 10119 |
+| 2563 | 家賃 | jia lin jialin | sewa | 6175 |
+| 2564 | 家鴨 | jia ya | bebek | 88778 |
+| 2565 | 宿場 | su chang suchang | stasiun | 31882 |
+| 2566 | 宿所 | su suo susuo | akomodasi | 78444 |
+| 2567 | 宿泊 | su po supo | akomodasi | 5112 |
+| 2568 | 寂しい | sabishii | sepi | 3170 |
+| 2569 | 寄り添う | yorisou | berpelukan | 22453 |
+| 2570 | 寄宿舎 | ji su she jisu | pensiun | 36476 |
+| 2571 | 密か | hisoka | rahasia | 6732 |
+| 2572 | 密通 | mi tong mitong | zina | 46823 |
+| 2573 | 富裕 | fu yu fuyu | keberuntungan | 12389 |
+| 2574 | 寒い | samui | dingin | 2045 |
+| 2575 | 寝る | neru | baring, berbaring | 1650 |
+| 2576 | 寝付く | netsuku | ketiduran | 77816 |
+| 2577 | 寝入る | neiru | ketiduran | 65753 |
+| 2578 | 寝間着 | qin jian zhe qinjian | piyama | 45891 |
+| 2579 | 寡婦 | gua fu guafu | janda | 49140 |
+| 2580 | 対抗 | dui kang | oposisi | 3171 |
+| 2581 | 対数 | dui shu | logaritma | 39779 |
+| 2582 | 対流 | dui liu | konveksi | 47295 |
+| 2583 | 対称 | dui cheng | simetris | 16836 |
+| 2584 | 対象 | dui xiang | objek | 590 |
+| 2585 | 封筒 | feng tong fengtong | amplop | 9338 |
+| 2586 | 封緘 | feng jian | segel | 81763 |
+| 2587 | 封鎖 | feng suo fengsuo | blokade | 7842 |
+| 2588 | 専売 | zhuan mai | monopoli | 18717 |
+| 2589 | 専攻 | zhuan gong | jurusan | 7473 |
+| 2590 | 射手 | she shou sheshou | pemanah | 17268 |
+| 2591 | 射精 | she jing shejing | ejakulasi (ngecrot) | 4521 |
+| 2592 | 将来 | jiang lai jianglai | masa depan | 1422 |
+| 2593 | 将校 | jiang xiao jiangxiao | perwira | 9802 |
+| 2594 | 将棋 | jiang qi | sogi | 4605 |
+| 2595 | 尊ぶ | toutobu | hormat | 47775 |
+| 2596 | 尊敬 | zun jing zunjing | hormat | 3241 |
+| 2597 | 尊重 | zun zhong zunzhong | hormat | 4956 |
+| 2598 | 尋ねる | tazuneru | tanya | 13329 |
+| 2599 | 導く | michibiku | timbal | 6984 |
+| 2600 | 小うるさい | kourusai | rewel | 99443 |
+| 2601 | 小さい | chiisai | kecil | 1090 |
+| 2602 | 小さな | chiisana | kecil | 1091 |
+| 2603 | 小人 | xiao ren xiaoren | kurcaci | 14561 |
+| 2604 | 小刀 | xiao dao xiaodao | pisau | 46824 |
+| 2605 | 小切手 | xiao qie shou xiaoqie | cek | 20824 |
+| 2606 | 小売 | xiao mai | eceran | 7360 |
+| 2607 | 小売り | kouri | eceran | 30800 |
+| 2608 | 小学校 | xiao xue xiao xiaoxuexiao xiao xuexiao xiaoxue xiao | sekolah dasar | 1615 |
+| 2609 | 小屋 | xiao wu xiaowu | gubuk | 4958 |
+| 2610 | 小山 | xiao shan xiaoshan | bukit | 6618 |
+| 2611 | 小川 | xiao chuan xiaochuan | anak sungai | 6733 |
+| 2612 | 小村 | xiao cun xiaocun | kampung | 34560 |
+| 2613 | 小枝 | xiao zhi xiaozhi | ranting | 38455 |
+| 2614 | 小瓶 | xiao ping xiaoping | belah | 38058 |
+| 2615 | 小生 | shousei | saya | 24501 |
+| 2616 | 小節 | xiao jie xiaojie | ukur | 23016 |
+| 2617 | 小銃 | xiao chong xiaochong | senapan | 21585 |
+| 2618 | 小銭 | xiao qian | uang receh | 8340 |
+| 2619 | 小隊 | xiao dui xiaodui | peleton | 13136 |
+| 2620 | 小雨 | xiao yu xiaoyu | gerimis | 23905 |
+| 2621 | 小麦 | xiao mai xiaomai | gandum | 11676 |
+| 2622 | 少し | sukoshi | beberapa | 200 |
+| 2623 | 少ない | sukunai | sedikit | 752 |
+| 2624 | 少佐 | shao zuo shaozuo | mayor | 6383 |
+| 2625 | 少尉 | shao wei shaowei | letnan | 14978 |
+| 2626 | 尖端 | jian duan jianduan | ujung | 65145 |
+| 2627 | 尽くす | tsukusu | kuras | 8104 |
+| 2628 | 尾 | wei | ekor | 3305 |
+| 2629 | 局長 | ju zhang juzhang | komisaris | 5338 |
+| 2630 | 屈辱 | qu ru quru | penghinaan | 12770 |
+| 2631 | 届ける | todokeru | maju | 9486 |
+| 2632 | 屋根 | wu gen wugen | atap | 2937 |
+| 2633 | 屋根裏 | wu gen li wugen | loteng | 19992 |
+| 2634 | 展望 | zhan wang zhanwang | visi | 7362 |
+| 2635 | 属国 | shu guo shuguo | jajahan | 28040 |
+| 2636 | 属性 | shu xing shuxing | sifat | 2577 |
+| 2637 | 属領 | shu ling shuling | jajahan | 65147 |
+| 2638 | 履歴 | lv li | riwayat | 3643 |
+| 2639 | 山 | shan | gunung | 659 |
+| 2640 | 山地 | shan di shandi | gunung | 21053 |
+| 2641 | 山塊 | shan kuai shankuai | masif | 58616 |
+| 2642 | 山岳 | shan yue shanyue | gunung | 12210 |
+| 2643 | 山羊 | shan yang shanyang | kambing | 15194 |
+| 2644 | 山芋 | shan yu shanyu | ubi | 36872 |
+| 2645 | 山葵 | shan kui shankui | wasabi | 48222 |
+| 2646 | 岩石 | yan shi yanshi | bebatuan | 24194 |
+| 2647 | 崇める | agameru | hormat | 29387 |
+| 2648 | 崇拝 | suuhai | sekte | 8105 |
+| 2649 | 崇敬 | chong jing chongjing | hormat | 40599 |
+| 2650 | 崩れる | kuzureru | runtuh | 12394 |
+| 2651 | 崩壊 | beng huai | puing | 1883 |
+| 2652 | 川 | chuan | sungai | 1092 |
+| 2653 | 川上 | chuan shang chuanshang | hulu | 7982 |
+| 2654 | 巣窟 | chao ku | liang | 18478 |
+| 2655 | 工夫 | gong fu gongfu | buruh | 5537 |
+| 2656 | 工業 | gong ye gongye | industri | 3849 |
+| 2657 | 工程 | gong cheng gongcheng | proses | 7983 |
+| 2658 | 左 | zuo | kiri | 886 |
+| 2659 | 左利き | hidarikiki | kidal | 13918 |
+| 2660 | 左翼 | zuo yi zuoyi | sayap kiri | 6276 |
+| 2661 | 左遷 | zuo qian zuoqian | penghapusan | 21592 |
+| 2662 | 巨匠 | ju jiang jujiang | maestro | 16600 |
+| 2663 | 巨大 | ju da juda | maha- | 1651 |
+| 2664 | 差し止め | sashitome | larangan | 21593 |
+| 2665 | 差出人 | cha chu ren chachu | pengirim | 30806 |
+| 2666 | 差別 | cha bie chabie | diskriminasi | 2199 |
+| 2667 | 差異 | cha yi chayi | perbedaan | 9646 |
+| 2668 | 巻く | maku | angin | 14772 |
+| 2669 | 巻物 | juan wu | gulungan | 24808 |
+| 2670 | 市場 | shi chang shichang | pasar | 1070 |
+| 2671 | 市民 | shi min shimin | warga kota | 1093 |
+| 2672 | 市長 | shi zhang shizhang | wali kota | 2633 |
+| 2673 | 市電 | shi dian shidian | trem | 30462 |
+| 2674 | 布 | bu | lap | 4008 |
+| 2675 | 帆柱 | fan zhu fanzhu | tiang | 73473 |
+| 2676 | 希有 | xi you | tunggal | 51990 |
+| 2677 | 帝政 | di zheng dizheng | kekaisaran | 35356 |
+| 2678 | 帝釈天 | di shi tian | indra | 61758 |
+| 2679 | 師団 | shidan | divisi | 14341 |
+| 2680 | 師走 | shi zou shizou | desember | 33458 |
+| 2681 | 帰納 | gui na | induksi | 43643 |
+| 2682 | 帰還 | gui hai | repatriasi | 4959 |
+| 2683 | 常に | tsune ni | selalu | 1038 |
+| 2684 | 常識 | chang shi changshi | akal sehat | 3175 |
+| 2685 | 帽子 | mao zi maozi | topi | 3370 |
+| 2686 | 幅広い | habahiroi | lebar | 7476 |
+| 2687 | 平仮名 | ping fan ming | hiragana | 20827 |
+| 2688 | 平凡 | ping fan pingfan | baik | 9647 |
+| 2689 | 平地 | ping di pingdi | dataran | 19458 |
+| 2690 | 平壌 | ping rang | pyongyang | 20289 |
+| 2691 | 平常 | ping chang pingchang | umum | 12570 |
+| 2692 | 平手打ち | hirate uchi | tamparan | 30807 |
+| 2693 | 平服 | ping fu pingfu | mufti | 71046 |
+| 2694 | 平板 | ping ban pingban | datar | 40187 |
+| 2695 | 平等 | ping deng pingdeng | kesamaan | 6621 |
+| 2696 | 平野 | ping ye pingye | dataran | 5339 |
+| 2697 | 年 | nian | tahun | 23 |
+| 2698 | 年寄り | toshiyori | tetua | 5438 |
+| 2699 | 幸運 | xing yun xingyun | keberuntungan | 7107 |
+| 2700 | 幹部 | gan bu ganbu | kader | 3787 |
+| 2701 | 幾つ | ikutsu | berapa | 5538 |
+| 2702 | 幾ら | ikura | berapa | 10125 |
+| 2703 | 広い | hiroi | lebar | 3052 |
+| 2704 | 広く | hiroku | secara umum | 2634 |
+| 2705 | 序列 | xu lie xulie | hierarki | 19196 |
+| 2706 | 店長 | dian zhang dianzhang | manajer | 4723 |
+| 2707 | 度 | du | sekali | 160886 |
+| 2708 | 度胸 | du xiong | keberanian | 12213 |
+| 2709 | 座る | suwaru | duduk ( action, state ) | 7108 |
+| 2710 | 座右の銘 | zayuu no mei | semboyan | 30810 |
+| 2711 | 座布団 | za futon | bantal | 15652 |
+| 2712 | 庭球 | ting qiu tingqiu | tenis | 65777 |
+| 2713 | 廃品 | fei pin | sampah | 33828 |
+| 2714 | 廃墟 | fei xu | puing | 9204 |
+| 2715 | 廃物 | fei wu | sampah | 40604 |
+| 2716 | 廉売 | lian mai | penjualan | 68121 |
+| 2717 | 廊下 | lang xia | koridor | 8483 |
+| 2718 | 延長 | yan zhang yanzhang | ekstensi | 2688 |
+| 2719 | 弁当 | bian dang | bento | 2879 |
+| 2720 | 弁才天 | bian cai tian | saraswati | 95429 |
+| 2721 | 弁膜 | bian mo | katup | 74676 |
+| 2722 | 弓術 | gong shu gongshu | panahan | 57082 |
+| 2723 | 弓道 | gong dao gongdao | panahan | 17488 |
+| 2724 | 引き出し | hikidashi | laci | 5967 |
+| 2725 | 引き受ける | hikiukeru | menyetujui | 14987 |
+| 2726 | 引き算 | hikizan | pengurangan | 41021 |
+| 2727 | 引き起こす | hikiokosu | menyebabkan | 7241 |
+| 2728 | 引く | hiku | tarik, menarik | 3117 |
+| 2729 | 引っ掻く | hikkaku | garuk | 66886 |
+| 2730 | 引っ越し | hikkoshi | relokasi | 4012 |
+| 2731 | 引出し | hikidashi | laci | 42737 |
+| 2732 | 引渡し | hikiwatashi | ekstradisi | 21912 |
+| 2733 | 弟子 | di zi dizi | murid | 5626 |
+| 2734 | 弥生 | mi sheng misheng | maret | 11299 |
+| 2735 | 弱み | yowami | kelemahan | 14565 |
+| 2736 | 弱小 | ruo xiao ruoxiao | kelemahan | 23915 |
+| 2737 | 弱点 | ruo dian ruodian | kelemahan | 6385 |
+| 2738 | 張る | haru | menenun | 11300 |
+| 2739 | 張力 | zhang li zhangli | tegangan | 37666 |
+| 2740 | 強い | tsuyoi | kuat | 435 |
+| 2741 | 強制 | qiang zhi qiangzhi | paksaan | 1884 |
+| 2742 | 強烈 | qiang lie qianglie | kuat | 5539 |
+| 2743 | 強襲 | qiang xi qiangxi | badai | 21913 |
+| 2744 | 強要 | qiang yao qiangyao | pemerasan | 7986 |
+| 2745 | 強迫 | qiang po qiangpo | paksaan | 17727 |
+| 2746 | 弾き | hiki | pistol | 9051 |
+| 2747 | 弾丸 | dan wan | peluru | 8484 |
+| 2748 | 弾倉 | dan cang | majalah | 24513 |
+| 2749 | 弾劾 | dan he | pemakzulan | 21330 |
+| 2750 | 弾薬 | dan yao | amunisi | 8346 |
+| 2751 | 当てる | ateru | menebak | 6858 |
+| 2752 | 当局 | dang ju dangju | otoritas | 4251 |
+| 2753 | 当座 | dang zuo dangzuo | arus | 28696 |
+| 2754 | 彗星 | hui xing huixing | komet | 14349 |
+| 2755 | 形容詞 | xing rong ci xingrong | seperti | 21060 |
+| 2756 | 形式 | xing shi xingshi | bentuk | 2136 |
+| 2757 | 形態 | xing tai xingtai | gestalt | 3242 |
+| 2758 | 形而上学 | xing er shang xue xing'ershangxue xing ershangxue xing'er shangxue xing'ershang xue | metafisika | 42740 |
+| 2759 | 彫像 | diao xiang | patung | 28697 |
+| 2760 | 影絵 | kagee | wayang | 39384 |
+| 2761 | 役員 | yi yuan yiyuan | pejabat | 4337 |
+| 2762 | 役柄 | yi bing | peranan | 23917 |
+| 2763 | 役立つ | yakudatsu | berguna | 5440 |
+| 2764 | 彼ら | karera | mereka | 609 |
+| 2765 | 彼処 | bi chu | di sana, di situ | 85938 |
+| 2766 | 彼女ら | kanojora | mereka | 15656 |
+| 2767 | 彼等 | bi deng | mereka | 12216 |
+| 2768 | 待ち | machi | menunggu | 1840 |
+| 2769 | 待ち合わせ | machiawase | singgah | 8223 |
+| 2770 | 後 | hou | maju | 74 |
+| 2771 | 後で | ato de | setelah | 3504 |
+| 2772 | 後世 | hou shi | akhirat | 9969 |
+| 2773 | 後家 | hou jia | janda | 51061 |
+| 2774 | 後悔 | hou hui | penyesalan | 2006 |
+| 2775 | 後期 | hou qi | anafase | 5850 |
+| 2776 | 後裔 | hou yi | keturunan | 72265 |
+| 2777 | 後退 | hou tui | mundur | 6387 |
+| 2778 | 徒歩 | toho | jalan | 2201 |
+| 2779 | 従兄 | cong xiong | sepupu | 26740 |
+| 2780 | 従兄弟 | cong xiong di xiongdi | sepupu | 12401 |
+| 2781 | 従妹 | cong mei | sepupu | 29392 |
+| 2782 | 従姉 | cong zi | sepupu | 38941 |
+| 2783 | 従姉妹 | cong zi mei | sepupu | 22202 |
+| 2784 | 従弟 | cong di | sepupu | 29061 |
+| 2785 | 得る | eru | berpenghasilan | 1179 |
+| 2786 | 微分 | wei fen weifen | turunan | 23593 |
+| 2787 | 微積分 | wei ji fen weijifen wei jifen weiji fen | kalkulus | 52003 |
+| 2788 | 微笑む | hohoemu | tersenyum | 25442 |
+| 2789 | 心 | xin | jantung | 208 |
+| 2790 | 心地よい | kokochiyoi | manis | 17977 |
+| 2791 | 心待ち | kokoromachi | harapan | 25759 |
+| 2792 | 心理 | xin li xinli | pola pikir | 1719 |
+| 2793 | 心的 | xin de | mental | 24817 |
+| 2794 | 心臓 | xin zang | jantung | 2521 |
+| 2795 | 心身 | xin shen xinshen | psikosomatis | 9804 |
+| 2796 | 心配 | xin pei xinpei | kekhawatiran | 570 |
+| 2797 | 必ず | kanarazu | pasti | 773 |
+| 2798 | 忌む | imu | membenci | 52490 |
+| 2799 | 忍耐 | ren nai rennai | kesabaran | 13926 |
+| 2800 | 忘れる | wasureru | lupa | 3505 |
+| 2801 | 忙しい | isogashii | sibuk | 2137 |
+| 2802 | 応力 | ying li | stres | 29399 |
+| 2803 | 応募 | ying mu | pendaftaran | 2308 |
+| 2804 | 応答 | ying da | jawaban | 6740 |
+| 2805 | 忠義 | zhong yi zhongyi | kesetiaan | 13737 |
+| 2806 | 忠誠 | zhong cheng | kesetiaan | 8767 |
+| 2807 | 快晴 | kuai qing kuaiqing | cerah | 18486 |
+| 2808 | 念珠 | nian zhu nianzhu | rosario | 60195 |
+| 2809 | 怒り | ikari | amarah | 1930 |
+| 2810 | 怒る | okoru | amarah | 4611 |
+| 2811 | 怒気 | doki | amarah | 97755 |
+| 2812 | 怖がり | kowagari | pengecut | 26743 |
+| 2813 | 怖がる | kowagaru | takut | 23315 |
+| 2814 | 思いの外 | omoinohoka | kejutan | 26744 |
+| 2815 | 思い出 | omoide | memori | 1765 |
+| 2816 | 思い出す | omoidasu | ingat | 2637 |
+| 2817 | 思う | omou | pikir, berpikir | 69 |
+| 2818 | 思想 | si xiang sixiang | ide | 2138 |
+| 2819 | 思想家 | si xiang jia sixiangjia si xiangjia sixiang jia | pemikir | 25107 |
+| 2820 | 怠惰 | dai duo daiduo | kemalasan | 16846 |
+| 2821 | 性欲 | xing yu xingyu | seks | 3851 |
+| 2822 | 性的 | xing de | seksual | 4524 |
+| 2823 | 怪しい | ayashii | mencurigakan | 3565 |
+| 2824 | 怪物 | guai wu guaiwu | monster | 6279 |
+| 2825 | 怪異 | guai yi guaiyi | monster | 30470 |
+| 2826 | 恋しい | koishii | tercinta | 14994 |
+| 2827 | 恋する | koi suru | cinta | 8485 |
+| 2828 | 恋人 | lian ren lianren | kekasih | 1456 |
+| 2829 | 恐がり | kowagari | pengecut | 82463 |
+| 2830 | 恐れる | osoreru | takut | 12404 |
+| 2831 | 恐ろしい | osoroshii | bogot | 2367 |
+| 2832 | 恐喝 | kong he konghe | pemerasan | 16139 |
+| 2833 | 恐慌 | kong huang konghuang | kepanikan | 21332 |
+| 2834 | 恐竜 | kong long | dinosaurus | 5853 |
+| 2835 | 恐縮 | kong suo kongsuo | maaf | 11874 |
+| 2836 | 恥ずかしい | hazukashii | memalukan | 2468 |
+| 2837 | 恥辱 | chi ru chiru | penghinaan | 19739 |
+| 2838 | 恩赦 | en she enshe | grasi | 20299 |
+| 2839 | 恫喝 | dong he donghe | intimidasi | 22734 |
+| 2840 | 恭順 | gong shun gongshun | kepatuhan | 64025 |
+| 2841 | 悟り | satori | pencerahan | 12405 |
+| 2842 | 悟る | satoru | mewujudkan | 26068 |
+| 2843 | 患者 | huan zhe huanzhe | pasien | 1251 |
+| 2844 | 悪い | warui | buruk | 182 |
+| 2845 | 悪夢 | e meng | mimpi buruk | 6281 |
+| 2846 | 悪役 | e yi | penjahat | 9055 |
+| 2847 | 悪戯 | e hu | hoaks | 13739 |
+| 2848 | 悪習 | e xi | cela | 49167 |
+| 2849 | 悪霊 | e ling | siluman | 13929 |
+| 2850 | 悲しい | kanashii | sedih | 1841 |
+| 2851 | 悲劇 | bei ju beiju | tragedi | 4612 |
+| 2852 | 情け | nasake | pinta | 15664 |
+| 2853 | 情けない | nasakenai | payah | 9805 |
+| 2854 | 惜しい | oshii | dekat tak tercapai | 8772 |
+| 2855 | 惣菜 | souzai | lauk | 14995 |
+| 2856 | 惨殺 | can sha cansha | pembantaian | 24517 |
+| 2857 | 想像 | xiang xiang xiangxiang | imajinasi | 722 |
+| 2858 | 愉快 | yu kuai yukuai | kebahagiaan | 8908 |
+| 2859 | 意向 | yi xiang yixiang | niat | 5854 |
+| 2860 | 意味合い | imiai | nuansa | 9653 |
+| 2861 | 愛しい | itoshii | tercinta | 11492 |
+| 2862 | 愛する | aisuru | cinta | 3717 |
+| 2863 | 愛でる | mederu | cinta | 23319 |
+| 2864 | 愛称 | ai cheng aicheng | panggilan | 11493 |
+| 2865 | 感冒 | gan mao ganmao | pilek | 63486 |
+| 2866 | 感染 | gan ran ganran | infeksi | 1495 |
+| 2867 | 慈善 | ci shan cishan | amal | 11494 |
+| 2868 | 慈悲 | ci bei cibei | pinta | 13933 |
+| 2869 | 慎重 | shen zhong shenzhong | wiweka | 4187 |
+| 2870 | 憎しみ | nikushimi | kebencian | 9490 |
+| 2871 | 憎らしい | nikurashii | pahit | 45915 |
+| 2872 | 憎悪 | zeng e | kebencian | 10630 |
+| 2873 | 憤怒 | fen nu fennu | murka | 21072 |
+| 2874 | 憧れる | akogareru | merindukan | 9806 |
+| 2875 | 憶測 | yi ce yice | teori | 14134 |
+| 2876 | 懲罰 | cheng fa chengfa | hukuman | 17494 |
+| 2877 | 懺悔 | chan hui chanhui | pengakuan | 16611 |
+| 2878 | 成りすます | narisumasu | menyamar | 78481 |
+| 2879 | 成る | naru | menjadi | 10132 |
+| 2880 | 成人 | cheng ren chengren | dewasa | 3118 |
+| 2881 | 成句 | cheng ju chengju | idiom | 76574 |
+| 2882 | 成立 | cheng li chengli | kelahiran | 2251 |
+| 2883 | 成績 | cheng ji chengji | rekor | 3436 |
+| 2884 | 我が | waga | saya | 3243 |
+| 2885 | 我ら | warera | kita | 7368 |
+| 2886 | 我慢 | wo man woman | kesabaran | 1323 |
+| 2887 | 我慢強い | gaman tsuyoi | sabar | 51570 |
+| 2888 | 戒告 | jie gao jiegao | teguran | 50125 |
+| 2889 | 或いは | aruiha | kalau tidak | 9208 |
+| 2890 | 戦争 | zhan zheng | perang | 380 |
+| 2891 | 戦士 | zhan shi | pendekar | 2310 |
+| 2892 | 戦役 | zhan yi | kampanye | 36893 |
+| 2893 | 戦法 | zhan fa | taktik | 13541 |
+| 2894 | 戦略 | zhan lve | strategi | 1931 |
+| 2895 | 戦艦 | zhan jian | kapal perang | 6064 |
+| 2896 | 戦術 | zhan shu | taktik | 5543 |
+| 2897 | 戦隊 | zhan dui | skuat | 6744 |
+| 2898 | 戯画 | hu hua | karikatur | 30115 |
+| 2899 | 戸口 | hu kou | pintu | 32699 |
+| 2900 | 所在 | suo zai suozai | keberadaan | 8773 |
+| 2901 | 所見 | suo jian suojian | pengamatan | 20303 |
+| 2902 | 手 | shou | tangan | 111 |
+| 2903 | 手のひら | tenohira | telapak tangan | 8910 |
+| 2904 | 手伝う | tetsudau | bantu | 14138 |
+| 2905 | 手前 | shou qian shouqian | hadapan | 4797 |
+| 2906 | 手動 | shou dong shoudong | panduan | 6745 |
+| 2907 | 手掛かり | tegakari | petunjuk | 25113 |
+| 2908 | 手放す | tebanasu | mengabaikan | 12576 |
+| 2909 | 手書き | tegaki | bekas tangan | 7617 |
+| 2910 | 手本 | shou ben shouben | teladan | 14997 |
+| 2911 | 手法 | shou fa shoufa | metodologi | 2641 |
+| 2912 | 手紙 | shou zhi shouzhi | surat | 2203 |
+| 2913 | 手芸 | shou yun shouyun | kerajinan | 17495 |
+| 2914 | 手荷物 | shou he wu shouhewu shou hewu shouhe wu | bagasi | 18243 |
+| 2915 | 手袋 | shou dai shoudai | sarung tangan | 7111 |
+| 2916 | 手足 | shou zu shouzu | anggota | 7726 |
+| 2917 | 手間賃 | shou jian lin shoujian | harga | 56588 |
+| 2918 | 手順 | shou shun shoushun | metodologi | 4525 |
+| 2919 | 手首 | shou shou shoushou | pergelangan tangan | 7247 |
+| 2920 | 打ち上げ花火 | uchiage hanabi | roket | 35003 |
+| 2921 | 打ち切る | uchikiru | kapak | 30825 |
+| 2922 | 打ち勝つ | uchikatsu | melampaui | 32700 |
+| 2923 | 払う | harau | membayar | 3373 |
+| 2924 | 扱う | atsukau | traktir | 3177 |
+| 2925 | 承認 | cheng ren chengren | sanksi | 2690 |
+| 2926 | 承諾 | cheng nuo chengnuo | persetujuan | 8489 |
+| 2927 | 技師 | ji shi jishi | insinyur | 12577 |
+| 2928 | 抄録 | chao lu | cuplikan | 49171 |
+| 2929 | 抑留 | yi liu yiliu | penahanan | 32285 |
+| 2930 | 投げ | nage | lempar | 1652 |
+| 2931 | 投げる | nageru | lempar, melempar | 5971 |
+| 2932 | 投じる | toujiru | lempar | 23034 |
+| 2933 | 投資 | tou zi touzi | investasi | 1537 |
+| 2934 | 抗原 | kang yuan kangyuan | antigen | 28710 |
+| 2935 | 折り合い | oriai | kompromi | 16371 |
+| 2936 | 折り紙 | origami | origami | 16853 |
+| 2937 | 折る | oru | lipat | 14355 |
+| 2938 | 折紙 | zhe zhi zhezhi | origami | 49630 |
+| 2939 | 折衷 | zhe zhong zhezhong | kompromi | 35005 |
+| 2940 | 抜粋 | ba cui | cuplikan | 10271 |
+| 2941 | 抹消 | mo xiao moxiao | pembatalan | 9808 |
+| 2942 | 押しつける | oshitsukeru | menyusup | 30831 |
+| 2943 | 押しつぶす | oshitsubusu | menghancurkan | 51575 |
+| 2944 | 押す | osu | dorong, mendorong | 4422 |
+| 2945 | 担保 | dan bao danbao | barang jaminan | 7992 |
+| 2946 | 拉致 | la zhi lazhi | penculikan | 5545 |
+| 2947 | 拍手 | pai shou paishou | tepuk tangan | 6284 |
+| 2948 | 拒絶 | ju jue | penolakan | 7113 |
+| 2949 | 拗ねる | suneru | merajuk | 69329 |
+| 2950 | 拘束 | ju shu jushu | sanksi | 3437 |
+| 2951 | 拘留 | ju liu juliu | penahanan | 20846 |
+| 2952 | 拘置 | ju zhi juzhi | penahanan | 17051 |
+| 2953 | 拙い | tsutanai | buruk | 25115 |
+| 2954 | 招き | maneki | undangan | 7993 |
+| 2955 | 招く | maneku | mengundang | 7729 |
+| 2956 | 招待 | zhao dai zhaodai | undangan | 2092 |
+| 2957 | 拡大 | kakudai | ekstensi | 1538 |
+| 2958 | 拡張 | kakuchou | ekstensi | 3312 |
+| 2959 | 拡散 | kakusan | difusi | 2996 |
+| 2960 | 拭う | nuguu | mengelap | 54049 |
+| 2961 | 拭く | fuku | hapus, menghapus | 16372 |
+| 2962 | 拳闘 | quan dou | tinju | 61233 |
+| 2963 | 持ち物 | mochimono | aksesori | 10804 |
+| 2964 | 持つ | motsu | pegang, memegang | 545 |
+| 2965 | 持分 | chi fen chifen | saham | 26081 |
+| 2966 | 指図 | zhi tu | mandat | 29410 |
+| 2967 | 指揮 | zhi hui zhihui | arah | 2311 |
+| 2968 | 指示 | zhi shi zhishi | instruksi | 1888 |
+| 2969 | 指輪 | zhi lun zhilun | cincin | 3791 |
+| 2970 | 挑戦 | tiao zhan | tantangan | 1215 |
+| 2971 | 挑発 | tiao fa | provokasi | 7994 |
+| 2972 | 挙動 | ju dong | bantalan | 11880 |
+| 2973 | 挫折 | cuo zhe cuozhe | frustrasi | 8914 |
+| 2974 | 振り付け | furitsuke | koreografi | 15431 |
+| 2975 | 振り替え | furikae | transaksi | 35372 |
+| 2976 | 振付 | zhen fu zhenfu | koreografi | 15903 |
+| 2977 | 振替 | zhen ti zhenti | transaksi | 13547 |
+| 2978 | 挿話 | cha hua | episode | 68731 |
+| 2979 | 捕まえる | tsukamaeru | tangkap | 13745 |
+| 2980 | 捕らえる | toraeru | tangkap | 22745 |
+| 2981 | 捨てる | suteru | buang | 3852 |
+| 2982 | 掃く | haku | menyapu | 72279 |
+| 2983 | 授業 | shou ye shouye | pelajaran | 1425 |
+| 2984 | 排除 | pai chu paichu | penghapusan | 3374 |
+| 2985 | 掘り出し物 | horidashi mono | mencuri | 26085 |
+| 2986 | 掘る | horu | gali, menggali | 12579 |
+| 2987 | 掛かる | kakaru | menghabiskan biaya | 6184 |
+| 2988 | 掛け軸 | kakejiku | gulungan | 39810 |
+| 2989 | 採鉱 | cai kuang | pertambangan | 52501 |
+| 2990 | 探る | saguru | eksplorasi | 9492 |
+| 2991 | 探査 | tan zha | eksplorasi | 9493 |
+| 2992 | 探検 | tanken | eksplorasi | 7995 |
+| 2993 | 探求 | tan qiu tanqiu | pencarian | 12041 |
+| 2994 | 探究 | tan jiu tanjiu | eksplorasi | 21610 |
+| 2995 | 探索 | tan suo tansuo | pencarian | 6185 |
+| 2996 | 接吻 | jie wen jiewen | ciuman | 20017 |
+| 2997 | 接点 | jie dian jiedian | sambungan | 10634 |
+| 2998 | 接触 | jie chu jiechu | penyentuhan | 3058 |
+| 2999 | 推論 | tui lun tuilun | teori | 17291 |
+| 3000 | 措置 | cuo zhi cuozhi | ukur | 3313 |
+| 3001 | 掲示板 | jie shi ban | papan pengumuman | 2312 |
+| 3002 | 掴む | tsukamu | memegang | 11883 |
+| 3003 | 掻く | kaku | garuk, mengaruk | 40213 |
+| 3004 | 描く | egaku | lukis | 2139 |
+| 3005 | 描写 | miao xie miaoxie | deskripsi | 3934 |
+| 3006 | 提供 | ti gong tigong | tawaran | 661 |
+| 3007 | 提督 | ti du tidu | laksamana | 5197 |
+| 3008 | 換気 | kanki | ventilasi | 13151 |
+| 3009 | 握る | nigiru | memegang | 8916 |
+| 3010 | 握手 | wo shou woshou | jabat tangan | 5973 |
+| 3011 | 揺るぎない | yuruginai | sempurna | 30836 |
+| 3012 | 損傷 | sun shang sunshang | trauma | 4800 |
+| 3013 | 損失 | sun shi sunshi | tol | 4425 |
+| 3014 | 搾る | shiboru | remas | 58644 |
+| 3015 | 摂氏 | she shi | celsius | 36516 |
+| 3016 | 摩擦 | mo ca moca | gesekan | 10445 |
+| 3017 | 撤退 | che tui chetui | mundur | 3722 |
+| 3018 | 撫でる | naderu | elus | 29074 |
+| 3019 | 撮影 | cuo ying cuoying | fotografi | 436 |
+| 3020 | 擦る | suru | gosok, menggosok | 31557 |
+| 3021 | 擲弾 | zhi dan | granat | 75989 |
+| 3022 | 攣縮 | luan suo luansuo | kontraksi | 93962 |
+| 3023 | 攫う | sarau | menculik | 71697 |
+| 3024 | 支店 | zhi dian zhidian | bank | 5546 |
+| 3025 | 支度 | zhi du zhidu | persiapan | 8917 |
+| 3026 | 支払い | shiharai | pembayaran | 3059 |
+| 3027 | 支払う | shiharau | membayar | 5743 |
+| 3028 | 支配人 | zhi pei ren zhipei | manajer | 11502 |
+| 3029 | 支障 | zhi zhang zhizhang | halangan | 7731 |
+| 3030 | 改宗 | gai zong gaizong | mengubah | 25456 |
+| 3031 | 改竄 | gai cuan gaicuan | doktor | 20312 |
+| 3032 | 改良 | gai liang gailiang | memutakhirkan | 4884 |
+| 3033 | 改装 | gai zhuang gaizhuang | renovasi | 8780 |
+| 3034 | 改革 | gai ge gaige | revolusi | 2941 |
+| 3035 | 放射 | fang she fangshe | radiasi | 4191 |
+| 3036 | 放火 | fang huo fanghuo | pembakaran disengaja | 8232 |
+| 3037 | 放縦 | houshou | lisensi | 81798 |
+| 3038 | 放送 | fang song fangsong | siaran | 334 |
+| 3039 | 政変 | seihen | kudeta | 46855 |
+| 3040 | 政府 | zheng fu zhengfu | pemerintah | 415 |
+| 3041 | 政権 | seiken | rezim | 1387 |
+| 3042 | 政策 | zheng ce zhengce | kebijakan | 1286 |
+| 3043 | 救い主 | sukuinushi | juruselamat | 39409 |
+| 3044 | 救う | sukuu | selamatkan | 4618 |
+| 3045 | 救世主 | jiu shi zhu jiushizhu jiu shizhu jiushi zhu | juruselamat | 11143 |
+| 3046 | 救急 | jiu ji jiuji | pertolongan pertama | 3935 |
+| 3047 | 救援 | jiu yuan jiuyuan | relief | 9495 |
+| 3048 | 敗北 | bai bei baibei | kekalahan | 5037 |
+| 3049 | 教え | oshie | ajaran | 298 |
+| 3050 | 教会堂 | jiao hui tang jiaohui | gereja | 59653 |
+| 3051 | 教室 | jiao shi jiaoshi | ruang kelas | 2093 |
+| 3052 | 教授 | jiao shou jiaoshou | pengajaran | 1354 |
+| 3053 | 教理 | jiao li jiaoli | doktrin | 52025 |
+| 3054 | 教皇 | jiao huang jiaohuang | paus | 14362 |
+| 3055 | 教祖 | jiao zu jiaozu | guru | 16862 |
+| 3056 | 教義 | jiao yi jiaoyi | doktrin | 12972 |
+| 3057 | 教職 | jiao zhi jiaozhi | pengajaran | 20568 |
+| 3058 | 教育 | jiao yu jiaoyu | pendidikan | 514 |
+| 3059 | 教訓 | jiao xun jiaoxun | ajaran | 8781 |
+| 3060 | 散らばる | chirabaru | patah | 41515 |
+| 3061 | 散文 | san wen sanwen | prosa | 51086 |
+| 3062 | 敬う | uyamau | hormat | 36119 |
+| 3063 | 敬礼 | jing li jingli | hormat | 17740 |
+| 3064 | 数える | kazoeru | hitung, menghitung | 9979 |
+| 3065 | 数学 | shu xue shuxue | matematika | 2693 |
+| 3066 | 数式 | shu shi shushi | ruas | 17296 |
+| 3067 | 数珠 | shu zhu shuzhu | rosario | 20313 |
+| 3068 | 敵対 | di dui | antagonisme | 7372 |
+| 3069 | 敷居 | fu ju fuju | ambang | 11886 |
+| 3070 | 敷衍 | fu yan fuyan | ekstensi | 65803 |
+| 3071 | 文化 | wen hua wenhua | budaya | 546 |
+| 3072 | 文学 | wen xue wenxue | kesusasteraan | 4099 |
+| 3073 | 文明 | wen ming wenming | peradaban | 3724 |
+| 3074 | 文月 | wen yue wenyue | juli | 37291 |
+| 3075 | 文様 | wen yang | pola | 23043 |
+| 3076 | 文章 | wen zhang wenzhang | kalimat | 2205 |
+| 3077 | 文脈 | wen mai wenmai | konteks | 10981 |
+| 3078 | 斥候 | chi hou chihou | pramuka | 33852 |
+| 3079 | 断り | kotowari | penolakan | 11696 |
+| 3080 | 断片 | duan pian duanpian | fragmen | 10446 |
+| 3081 | 断種 | duan zhong duanzhong | sterilisasi | 59656 |
+| 3082 | 断食 | duan shi duanshi | puasa | 17298 |
+| 3083 | 新しい | atarashii | baru | 322 |
+| 3084 | 新人 | xin ren xinren | anak baru | 2524 |
+| 3085 | 新兵 | xin bing xinbing | rekrut | 23329 |
+| 3086 | 新奇 | xin qi xinqi | novel | 60212 |
+| 3087 | 新婚 | xin hun xinhun | bulan madu | 9214 |
+| 3088 | 新年 | xin nian xinnian | tahun baru | 9067 |
+| 3089 | 新鮮 | xin xian xinxian | manis | 3853 |
+| 3090 | 方向 | fang xiang fangxiang | arah | 866 |
+| 3091 | 方式 | fang shi fangshi | metode | 2585 |
+| 3092 | 方程式 | fang cheng shi fangchengshi fang chengshi fangcheng shi | persamaan | 11890 |
+| 3093 | 施策 | shi ce shice | kebijakan | 10983 |
+| 3094 | 施設 | shi she shishe | fasilitas | 626 |
+| 3095 | 旅券 | lv quan lvquan | paspor | 26762 |
+| 3096 | 旅程 | lv cheng lvcheng | perjalanan | 29754 |
+| 3097 | 旋律 | xuan lv xuanlv | melodi | 17989 |
+| 3098 | 旋盤 | xuan pan xuanpan | bubut | 41047 |
+| 3099 | 旗幟 | qi zhi qizhi | bendera | 96272 |
+| 3100 | 既に | sudeni | sudah | 1145 |
+| 3101 | 日 | ri | hari | 11 |
+| 3102 | 日光 | ri guang riguang | sinar matahari | 6636 |
+| 3103 | 日報 | ri bao ribao | harian | 11504 |
+| 3104 | 日本 | ri ben riben | jepang | 46 |
+| 3105 | 日本人 | ri ben ren riben | orang jepang | 704 |
+| 3106 | 日本海 | ri ben hai ribenhai ri benhai riben hai | laut jepang | 9498 |
+| 3107 | 日本語 | ri ben yu riben | bahasa jepang | 754 |
+| 3108 | 日程 | ri cheng richeng | jadwal | 4017 |
+| 3109 | 日給 | ri gei rigei | angka | 15680 |
+| 3110 | 日誌 | ri zhi rizhi | jurnal | 10448 |
+| 3111 | 日課 | ri ke rike | rutin | 16622 |
+| 3112 | 日陰 | ri yin riyin | bayangan | 17505 |
+| 3113 | 旱魃 | han ba hanba | kekeringan | 72289 |
+| 3114 | 昆虫 | kun chong kunchong | serangga | 7125 |
+| 3115 | 明け渡す | akewatasu | mengabaikan | 38490 |
+| 3116 | 明るい | akarui | pintar | 3854 |
+| 3117 | 明日 | ming ri mingri | besok | 381 |
+| 3118 | 明確 | ming que mingque | definit | 2206 |
+| 3119 | 明示 | ming shi mingshi | manifestasi | 9499 |
+| 3120 | 明細 | ming xi mingxi | rinci | 15213 |
+| 3121 | 昏睡 | hun shui hunshui | koma | 17743 |
+| 3122 | 星 | xing | bintang | 610 |
+| 3123 | 映写機 | ying xie ji xieji | proyektor | 43689 |
+| 3124 | 映画 | ying hua yinghua | film | 226 |
+| 3125 | 昨日 | zuo ri zuori | kemarin | 571 |
+| 3126 | 昼寝 | zhou qin zhouqin | siesta | 6749 |
+| 3127 | 昼食 | zhou shi zhoushi | makan siang | 7126 |
+| 3128 | 時期 | shi qi shiqi | musim | 662 |
+| 3129 | 時空 | shi kong shikong | ruang waktu | 9215 |
+| 3130 | 時給 | shi gei shigei | angka | 4887 |
+| 3131 | 時限 | shi xian shixian | masa | 14364 |
+| 3132 | 時雨 | shi yu shiyu | gerimis | 17506 |
+| 3133 | 晒す | sarasu | papar | 8350 |
+| 3134 | 暑い | atsui | panas | 2836 |
+| 3135 | 暖かい | atatakai | hangat | 5347 |
+| 3136 | 暗い | kurai | gelap | 3856 |
+| 3137 | 暗号 | an hao anhao | kitab undang-undang | 4101 |
+| 3138 | 暗礁 | an jiao anjiao | terumbu | 43690 |
+| 3139 | 暗闇 | an an | gelap | 9814 |
+| 3140 | 暗黒 | an hei | kegelapan | 4888 |
+| 3141 | 暫く | shibaraku | sebentar | 7859 |
+| 3142 | 暮らす | kurasu | hidup | 4804 |
+| 3143 | 暴く | abaku | papar | 22479 |
+| 3144 | 暴力 | bao li baoli | kekerasan | 2256 |
+| 3145 | 暴行 | bao xing baoxing | kekerasan | 5199 |
+| 3146 | 暴露 | bao lu baolu | wahyu | 5348 |
+| 3147 | 曇り | kumori | awan | 8500 |
+| 3148 | 曲がる | magaru | belok | 14578 |
+| 3149 | 曲解 | qu jie qujie | kekerasan | 36524 |
+| 3150 | 更に | sarani | masih | 1390 |
+| 3151 | 更年期 | geng nian qi gengnianqi geng nianqi gengnian qi | menopause | 24221 |
+| 3152 | 更改 | geng gai genggai | renovasi | 47825 |
+| 3153 | 更迭 | geng die gengdie | penghapusan | 19754 |
+| 3154 | 書き込み | kakikomi | kiriman | 5547 |
+| 3155 | 書店 | shu dian shudian | toko buku | 3378 |
+| 3156 | 書類 | shu lei shulei | dokumen | 2586 |
+| 3157 | 曾孫 | ceng sun cengsun | cicit | 50158 |
+| 3158 | 替え玉 | kaedama | kembaran | 18255 |
+| 3159 | 替わる | kawaru | pengganti | 27764 |
+| 3160 | 最愛 | zui ai zui'ai | tercinta | 15684 |
+| 3161 | 月 | yue | bulan | 30 |
+| 3162 | 月曜 | yue yao | senin | 4019 |
+| 3163 | 月曜日 | yue yao ri yueyaori yue yaori yueyao ri | senin | 3858 |
+| 3164 | 月次 | yue ci yueci | bulanan | 38494 |
+| 3165 | 月給 | yue gei yuegei | gaji | 12796 |
+| 3166 | 月間 | yue jian yuejian | bulan | 8925 |
+| 3167 | 有様 | you yang | keadaan | 15442 |
+| 3168 | 有罪 | you zui youzui | kesalahan | 7129 |
+| 3169 | 有能 | you neng youneng | sanggup | 6395 |
+| 3170 | 服務 | fu wu fuwu | jawa | 39825 |
+| 3171 | 服従 | fu cong | kepatuhan | 12229 |
+| 3172 | 服装 | fu zhuang fuzhuang | kostum | 4889 |
+| 3173 | 服飾 | fu shi fushi | kostum | 20323 |
+| 3174 | 朗報 | lang bao langbao | kabar baik | 9671 |
+| 3175 | 朝貢 | chao gong chaogong | upeti | 48719 |
+| 3176 | 朝食 | chao shi chaoshi | sarapan | 4428 |
+| 3177 | 朝飯 | chao fan chaofan | sarapan | 15444 |
+| 3178 | 朝鮮 | chao xian chaoxian | korea | 2883 |
+| 3179 | 期待 | qi dai qidai | harapan | 470 |
+| 3180 | 期間 | qi jian qijian | masa | 427 |
+| 3181 | 木 | mu | pohon | 647 |
+| 3182 | 木の葉 | konoha | daun | 29083 |
+| 3183 | 木乃伊 | mu nai yi munaiyi mu naiyi munai yi | mumi | 86682 |
+| 3184 | 木曜 | mu yao muyao | kamis | 7492 |
+| 3185 | 木曜日 | mu yao ri muyaori mu yaori muyao ri | kamis | 6396 |
+| 3186 | 木材 | mu cai mucai | kayu | 8352 |
+| 3187 | 木炭 | mu tan mutan | arang | 33122 |
+| 3188 | 木綿 | mu mian mumian | katun | 20578 |
+| 3189 | 未亡人 | wei wang ren weiwangren wei wangren weiwang ren | janda | 11510 |
+| 3190 | 未知 | wei zhi weizhi | tak diketahui | 7734 |
+| 3191 | 本土 | ben tu bentu | daratan utama | 7252 |
+| 3192 | 本場 | ben chang benchang | tempat lahir | 9672 |
+| 3193 | 本屋 | ben wu benwu | toko buku | 6072 |
+| 3194 | 本当 | ben dang bendang | kebenaran | 558 |
+| 3195 | 本当に | hontou ni | sangat | 129 |
+| 3196 | 本文 | ben wen benwen | teks | 5975 |
+| 3197 | 本日 | ben ri | hari ini | 1691 |
+| 3198 | 本気 | honki | serius | 868 |
+| 3199 | 本源 | ben yuan benyuan | sumber | 76608 |
+| 3200 | 本社 | ben she benshe | kantor pusat | 3509 |
+| 3201 | 本能 | ben neng benneng | naluri | 5450 |
+| 3202 | 本部 | ben bu benbu | kantor pusat | 2208 |
+| 3203 | 札入れ | satsuire | dompet | 65816 |
+| 3204 | 朱子 | zhu zi zhuzi | satin | 87446 |
+| 3205 | 材料 | cai liao cailiao | bahan | 2764 |
+| 3206 | 条例 | tiao li tiaoli | ordonansi | 5867 |
+| 3207 | 来る | kuru | datang | 402 |
+| 3208 | 来世 | lai shi laishi | akhirat | 12797 |
+| 3209 | 来客 | lai ke laike | tamu | 15447 |
+| 3210 | 来賓 | lai bin laibin | tamu | 32728 |
+| 3211 | 東アジア | higashi ajia | asia timur | 9986 |
+| 3212 | 東京 | dong jing dongjing | tokyo | 168 |
+| 3213 | 東北 | dong bei dongbei | timur laut | 2999 |
+| 3214 | 東南 | dong nan dongnan | tenggara | 32729 |
+| 3215 | 東南アジア | tounan ajia | asia tenggara | 8001 |
+| 3216 | 東屋 | dong wu dongwu | saung | 45070 |
+| 3217 | 東方 | dong fang dongfang | timur | 3860 |
+| 3218 | 東洋 | dong yang dongyang | timur | 6521 |
+| 3219 | 東部 | dong bu dongbu | timur | 8235 |
+| 3220 | 松明 | song ming songming | obor | 29428 |
+| 3221 | 板紙 | ban zhi banzhi | karton | 91712 |
+| 3222 | 林檎 | lin qin linqin | apel | 10455 |
+| 3223 | 果て | hate | ekstermitas | 4890 |
+| 3224 | 果物 | guo wu guowu | buah | 7860 |
+| 3225 | 果糖 | guo tang guotang | fruktosa | 38114 |
+| 3226 | 柑橘 | gan ju ganju | jeruk | 27431 |
+| 3227 | 柑橘類 | gan ju lei ganju | jeruk | 31228 |
+| 3228 | 染み込む | shimikomu | tembus | 64068 |
+| 3229 | 柔らかい | yawarakai | lembut | 7861 |
+| 3230 | 柔道 | rou dao roudao | judo | 6639 |
+| 3231 | 柘榴 | zhe liu zheliu | delima | 45945 |
+| 3232 | 柱頭 | zhu tou zhutou | kapital | 85283 |
+| 3233 | 査証 | zha zheng | visa | 37312 |
+| 3234 | 校歌 | xiao ge xiaoge | almamater | 24228 |
+| 3235 | 株主 | zhu zhu zhuzhu | pemegang saham | 5122 |
+| 3236 | 株式 | zhu shi zhushi | saham | 3795 |
+| 3237 | 核兵器 | he bing qi bingqi | senjata nuklir | 7493 |
+| 3238 | 核心 | he xin hexin | inti | 14371 |
+| 3239 | 根 | gen | akar | 3510 |
+| 3240 | 根源 | gen yuan genyuan | sumber | 13354 |
+| 3241 | 根茎 | gen jing genjing | rimpang | 61261 |
+| 3242 | 格付け | kakuzuke | peringkat | 14796 |
+| 3243 | 格好いい | kakkou ii | keren | 11513 |
+| 3244 | 格納庫 | ge na ku genaku ge naku gena ku | hanggar | 20032 |
+| 3245 | 桂馬 | gui ma guima | kuda | 38977 |
+| 3246 | 桟敷 | zhan fu | galeri | 52526 |
+| 3247 | 桟橋 | zhan qiao | dermaga | 17509 |
+| 3248 | 梅雨 | mei yu meiyu | musim hujan | 9221 |
+| 3249 | 棄てる | suteru | buang | 55559 |
+| 3250 | 椅子 | yi zi yizi | kursi | 3062 |
+| 3251 | 椋鳥 | liang niao | jalak | 99536 |
+| 3252 | 植える | ueru | tanam | 21634 |
+| 3253 | 植物 | zhi wu zhiwu | tumbuhan | 2094 |
+| 3254 | 検疫 | keneki | karantina | 29768 |
+| 3255 | 業界 | ye jie yejie | industri | 1147 |
+| 3256 | 極楽鳥 | ji le niao | cenderawasih | 90225 |
+| 3257 | 極端 | ji duan jiduan | ekstrem | 4968 |
+| 3258 | 極限 | ji xian jixian | limit | 9819 |
+| 3259 | 楽しい | tanoshii | lucu | 628 |
+| 3260 | 楽しむ | tanoshimu | menikmati | 2884 |
+| 3261 | 楽団 | gakudan | grup | 13950 |
+| 3262 | 楽曲 | le qu | komposisi | 3180 |
+| 3263 | 楽譜 | le pu | partitur | 9223 |
+| 3264 | 概念 | gai nian gainian | konsep | 2588 |
+| 3265 | 概念的 | gai nian de gainian | konseptual | 44605 |
+| 3266 | 榴弾 | liu dan | granat | 35035 |
+| 3267 | 構う | kamau | peduli | 27770 |
+| 3268 | 構図 | gou tu | komposisi | 6872 |
+| 3269 | 構造 | gou zao gouzao | kerangka | 1217 |
+| 3270 | 様子 | yang zi | keadaan | 1287 |
+| 3271 | 標本 | biao ben biaoben | spesimen | 13952 |
+| 3272 | 標準 | biao zhun biaozhun | standar | 2051 |
+| 3273 | 権利 | kenri | hak | 1218 |
+| 3274 | 権限 | kengen | mandat | 3247 |
+| 3275 | 横隔膜 | heng ge mo henggemo heng gemo hengge mo | diafragma | 38120 |
+| 3276 | 横領 | heng ling hengling | penggelapan | 14156 |
+| 3277 | 樹木 | shu mu shumu | pohon | 10643 |
+| 3278 | 樹皮 | shu pi shupi | pepagan | 25477 |
+| 3279 | 樹立 | shu li shuli | yayasan | 20857 |
+| 3280 | 橋梁 | qiao liang qiaoliang | jembatan | 30500 |
+| 3281 | 機会 | ji hui jihui | kesempatan | 991 |
+| 3282 | 機体 | ji ti jiti | badan | 3511 |
+| 3283 | 機略 | ji lve jilve | strategi | 96299 |
+| 3284 | 機長 | ji zhang jizhang | kapten | 13358 |
+| 3285 | 欠乏 | qian fa qianfa | kekurangan | 26415 |
+| 3286 | 欠席 | qian xi qianxi | ketidakhadiran | 9504 |
+| 3287 | 欠損 | qian sun qiansun | defisit | 15221 |
+| 3288 | 欠点 | qian dian qiandian | cacat | 6402 |
+| 3289 | 欠片 | qian pian qianpian | fragmen | 11323 |
+| 3290 | 欠落 | qian luo qianluo | ketidakhadiran | 18261 |
+| 3291 | 欠陥 | qian xian | cacat | 6403 |
+| 3292 | 次に | tsugi ni | lalu | 2475 |
+| 3293 | 次元 | ci yuan ciyuan | matra | 1723 |
+| 3294 | 欧州 | ou zhou ouzhou | eropa | 3728 |
+| 3295 | 欧米 | ou mi oumi | barat | 4621 |
+| 3296 | 歌う | utau | nyanyi, bernyanyi | 3181 |
+| 3297 | 歌劇 | ge ju geju | opera | 19235 |
+| 3298 | 歌唱 | ge chang gechang | menyanyi | 9822 |
+| 3299 | 歌手 | ge shou geshou | penyanyi | 4530 |
+| 3300 | 歌詞 | ge ci geci | lirik | 2375 |
+| 3301 | 歌謡 | ge yao | balada | 10645 |
+| 3302 | 歓楽街 | huan le jie | lokalisasi | 37710 |
+| 3303 | 止まる | tomaru | berhenti | 5640 |
+| 3304 | 正しい | tadashii | benar | 1042 |
+| 3305 | 正す | tadasu | tepat | 20037 |
+| 3306 | 正味 | zheng wei zhengwei | jaring | 31236 |
+| 3307 | 正弦 | zheng xian zhengxian | sinus | 51600 |
+| 3308 | 正方形 | zheng fang xing zhengfangxing zheng fangxing zhengfang xing | persegi | 18991 |
+| 3309 | 正気 | seiki | kewarasan | 7864 |
+| 3310 | 正直 | zheng zhi zhengzhi | jujur | 796 |
+| 3311 | 正確 | zheng que zhengque | sempurna | 1692 |
+| 3312 | 正統 | zheng tong zhengtong | ortodoksi | 9674 |
+| 3313 | 正義 | zheng yi zhengyi | keadilan | 2008 |
+| 3314 | 正解 | zheng jie | tepat | 2476 |
+| 3315 | 正門 | zheng men zhengmen | portal | 17755 |
+| 3316 | 此処 | ci chu | di sini | 14158 |
+| 3317 | 武人 | wu ren wuren | pendekar | 36145 |
+| 3318 | 武器 | wu qi wuqi | senjata | 1016 |
+| 3319 | 武者 | wu zhe wuzhe | pendekar | 15692 |
+| 3320 | 歩き | aruki | jalan-jalan | 2944 |
+| 3321 | 歩き回る | arukimawaru | jalan | 31237 |
+| 3322 | 歩く | aruku | jalan, berjalan | 2838 |
+| 3323 | 歩み寄り | ayumiyori | kompromi | 37318 |
+| 3324 | 歩兵 | fuhyou | infanteri | 13954 |
+| 3325 | 歩行 | hokou | jalan-jalan | 5351 |
+| 3326 | 歪み | yugami | kekocakan | 9823 |
+| 3327 | 歪曲 | wai qu waiqu | kekerasan | 24233 |
+| 3328 | 歯 | chi | gigi | 1891 |
+| 3329 | 歯医者 | chi yi zhe yizhe | dokter gigi | 6873 |
+| 3330 | 歯根 | chi gen | akar | 44164 |
+| 3331 | 歯肉 | chi rou | gusi | 45506 |
+| 3332 | 歯茎 | chi jing | gusi | 19506 |
+| 3333 | 歳入 | sui ru | pendapatan | 26418 |
+| 3334 | 死ぬ | shinu | mati | 550 |
+| 3335 | 死亡 | si wang siwang | kematian | 1395 |
+| 3336 | 死刑 | si xing sixing | hukuman mati | 3317 |
+| 3337 | 死神 | si shen sishen | malaikat maut | 9225 |
+| 3338 | 残り火 | nokoribi | bara | 68175 |
+| 3339 | 残業 | can ye canye | uang lembur | 3318 |
+| 3340 | 残額 | can e can'e | saldo | 42359 |
+| 3341 | 残骸 | can hai canhai | serpihan | 14160 |
+| 3342 | 殴る | naguru | pukul | 7737 |
+| 3343 | 殴打 | ou da ouda | pukulan | 25795 |
+| 3344 | 段ボール | dan booru | karton | 12591 |
+| 3345 | 段階 | duan jie duanjie | fase | 1324 |
+| 3346 | 殺す | korosu | bunuh, membunuh | 2095 |
+| 3347 | 殺人 | sha ren sharen | pembunuhan | 1289 |
+| 3348 | 殺害 | sha hai shahai | pembunuhan | 2096 |
+| 3349 | 殺菌 | sha jun shajun | sterilisasi | 14802 |
+| 3350 | 母体 | mu ti muti | matriks | 13359 |
+| 3351 | 母校 | mu xiao muxiao | almamater | 13360 |
+| 3352 | 母胎 | mu tai mutai | rahim | 65832 |
+| 3353 | 母集団 | haha shuudan | populasi | 40644 |
+| 3354 | 毎年 | mei nian | tahunan | 1808 |
+| 3355 | 毎日 | mei ri | harian | 457 |
+| 3356 | 毎月 | mei yue | bulanan | 3248 |
+| 3357 | 毎週 | mei zhou | mingguan | 2770 |
+| 3358 | 毒殺 | du sha dusha | keracunan | 20589 |
+| 3359 | 毒液 | du ye duye | bisa | 52048 |
+| 3360 | 毒素 | du su dusu | toksin | 17072 |
+| 3361 | 比べる | kuraberu | bandingkan | 4346 |
+| 3362 | 比例 | bi li bili | proporsi | 6076 |
+| 3363 | 比率 | bi lv bilv | angka | 5200 |
+| 3364 | 毛布 | mao bu maobu | selimut | 8791 |
+| 3365 | 毛皮 | mao pi maopi | bulu | 10818 |
+| 3366 | 毛穴 | mao xue maoxue | pori | 6294 |
+| 3367 | 毛細管 | mao xi guan maoxiguan mao xiguan maoxi guan | kapiler | 62959 |
+| 3368 | 毛細血管 | mao xi xue guan maoxi xueguan | kapiler | 35398 |
+| 3369 | 氏名 | shi ming shiming | nama lengkap | 9675 |
+| 3370 | 氏族 | shi zu shizu | klan | 32323 |
+| 3371 | 民主 | min zhu minzhu | demokrasi | 2647 |
+| 3372 | 民事 | min shi minshi | sipil | 8932 |
+| 3373 | 民兵 | min bing minbing | milisi | 21094 |
+| 3374 | 民謡 | min yao | balada | 21095 |
+| 3375 | 気 | ki | qi | 58 |
+| 3376 | 気の毒 | kinodoku | maaf | 8239 |
+| 3377 | 気まずい | kimazui | canggung | 16875 |
+| 3378 | 気付く | kizuku | mewujudkan | 6525 |
+| 3379 | 気候 | kikou | iklim | 5747 |
+| 3380 | 気味 | kimi | ber- | 4347 |
+| 3381 | 気圧 | kiatsu | tekanan atmosfer | 6760 |
+| 3382 | 気孔 | kikou | pori | 65219 |
+| 3383 | 気持ち | kimochi | perasaan | 283 |
+| 3384 | 気配 | kehai | kehadiran | 5982 |
+| 3385 | 気難しい | kimuzukashii | pemarah | 36538 |
+| 3386 | 水 | shui | air | 259 |
+| 3387 | 水っぽい | mizuppoi | berair | 55567 |
+| 3388 | 水差し | mizusashi | kendi | 57647 |
+| 3389 | 水族館 | shui zu guan shuizu | akuarium | 7870 |
+| 3390 | 水晶 | shui jing shuijing | kuarsa | 10457 |
+| 3391 | 水曜 | shui yao shuiyao | hari rabu | 8006 |
+| 3392 | 水曜日 | shui yao ri shuiyaori shui yaori shuiyao ri | hari rabu | 5555 |
+| 3393 | 水泳 | shui yong shuiyong | berenang | 6406 |
+| 3394 | 水無月 | shui wu yue shuiwuyue shui wuyue shuiwu yue | juni | 28735 |
+| 3395 | 水牛 | shui niu shuiniu | kerbau | 29440 |
+| 3396 | 水着 | shui zhe shuizhe | baju renang | 2210 |
+| 3397 | 水筒 | shui tong shuitong | labu | 17757 |
+| 3398 | 水道 | shui dao shuidao | akueduk | 4195 |
+| 3399 | 氷 | bing | es | 2648 |
+| 3400 | 氾濫 | fan lan | banjir | 12241 |
+| 3401 | 汚い | kitanai | kotor | 3065 |
+| 3402 | 汚す | yogosu | tanah | 17758 |
+| 3403 | 汚辱 | wu ru | penghinaan | 68772 |
+| 3404 | 決定 | jue ding jueding | keputusan | 442 |
+| 3405 | 決心 | jue xin juexin | resolusi | 10652 |
+| 3406 | 決意 | jue yi jueyi | keputusan | 4431 |
+| 3407 | 汽笛 | qi di qidi | peluit | 36541 |
+| 3408 | 沈む | shizumu | menyelam | 10821 |
+| 3409 | 沈める | shizumeru | tenggelam | 25799 |
+| 3410 | 沈黙 | shen mo | diam! | 6876 |
+| 3411 | 沢山 | takusan | banyak | 1186 |
+| 3412 | 治世 | zhi shi zhishi | pemerintahan | 27780 |
+| 3413 | 治癒 | zhi yu | terapi | 10654 |
+| 3414 | 法人 | fa ren faren | badan hukum | 1499 |
+| 3415 | 法令 | fa ling faling | undang-undang | 7497 |
+| 3416 | 法曹 | fa cao | pengacara | 27439 |
+| 3417 | 法案 | fa an fa'an | rancangan undang-undang | 4732 |
+| 3418 | 法王 | fa wang fawang | paus | 21948 |
+| 3419 | 泡沫 | pao mo paomo | fana | 29444 |
+| 3420 | 泡立つ | awadatsu | buih | 59175 |
+| 3421 | 波止場 | bo zhi chang bozhichang bo zhichang bozhi chang | dermaga | 29778 |
+| 3422 | 泣き声 | nakigoe | tangisan | 30163 |
+| 3423 | 泣き所 | nakidokoro | kelemahan | 75348 |
+| 3424 | 泣き虫 | nakimushi | cengeng | 22500 |
+| 3425 | 泥棒 | ni bang nibang | pencuri | 5353 |
+| 3426 | 注文 | zhu wen zhuwen | pesanan | 1843 |
+| 3427 | 注目 | zhu mu zhumu | siap | 1359 |
+| 3428 | 泳ぎ | oyogi | berenang | 13955 |
+| 3429 | 泳ぐ | oyogu | renang, berenang | 12429 |
+| 3430 | 洋服 | yang fu yangfu | setelan | 5202 |
+| 3431 | 洗う | arau | cuci, mencuci | 6644 |
+| 3432 | 洗浄 | xi jing | mencuci | 7000 |
+| 3433 | 洗濯 | xi zhuo xizhuo | binatu | 2840 |
+| 3434 | 洗礼 | xi li xili | baptis | 12431 |
+| 3435 | 洗練 | xi lian xilian | kilau | 9677 |
+| 3436 | 洗脳 | xi nao | cuci otak | 6408 |
+| 3437 | 洞察 | dong cha dongcha | kecerdikan | 16877 |
+| 3438 | 洞穴 | dong xue dongxue | gua | 29098 |
+| 3439 | 洞窟 | dong ku dongku | gua | 6296 |
+| 3440 | 洪水 | hong shui hongshui | banjir | 8241 |
+| 3441 | 活力 | huo li huoli | tenaga | 15457 |
+| 3442 | 派生 | pai sheng paisheng | turunan | 8356 |
+| 3443 | 派閥 | pai fa paifa | faksi | 8357 |
+| 3444 | 流す | nagasu | memutar | 4810 |
+| 3445 | 流れる | nagareru | alir, mengalir | 3183 |
+| 3446 | 流産 | liu chan | menghentikan | 19247 |
+| 3447 | 流行 | liu xing liuxing | mode | 2529 |
+| 3448 | 流行り | hayari | mode | 6077 |
+| 3449 | 浮く | uku | apung, mengapung | 16166 |
+| 3450 | 浮腫 | fu zhong fuzhong | edema | 32327 |
+| 3451 | 浮腫み | mukumi | edema | 60236 |
+| 3452 | 浴びせる | abiseru | memandikan | 32753 |
+| 3453 | 浴びる | abiru | mandi | 9678 |
+| 3454 | 海 | hai | laut | 515 |
+| 3455 | 海峡 | hai xia haixia | selat | 14806 |
+| 3456 | 海水 | hai shui haishui | air garam | 9991 |
+| 3457 | 海老 | hai lao hailao | udang | 11155 |
+| 3458 | 海苔 | hai tai haitai | nori | 11156 |
+| 3459 | 海草 | hai cao haicao | lamun | 36548 |
+| 3460 | 海賊 | hai zei haizei | bajak laut | 3249 |
+| 3461 | 海賊版 | hai zei ban haizei | pembajakan | 22231 |
+| 3462 | 海鼠 | hai shu haishu | teripang | 96319 |
+| 3463 | 涅槃 | nie pan niepan | nirwana | 30506 |
+| 3464 | 消しゴム | keshi gomu | penghapus | 16642 |
+| 3465 | 消す | kesu | menghapus | 3250 |
+| 3466 | 消化 | xiao hua xiaohua | pencernaan | 3572 |
+| 3467 | 消毒 | xiao du xiaodu | desinfeksi | 8937 |
+| 3468 | 消滅 | xiao mie xiaomie | kematian | 3124 |
+| 3469 | 消費 | xiao fei xiaofei | konsumsi | 814 |
+| 3470 | 涼しい | suzushii | sejuk | 8797 |
+| 3471 | 淡い | awai | pingsan | 14807 |
+| 3472 | 淫売 | yin mai | prostitusi | 78529 |
+| 3473 | 深まる | fukamaru | memperdalam | 19249 |
+| 3474 | 深める | fukameru | memperdalam | 15461 |
+| 3475 | 深刻 | shen ke shenke | serius | 3383 |
+| 3476 | 深度 | shen du shendu | kedalaman | 18009 |
+| 3477 | 混ざる | mazaru | mencampur | 28743 |
+| 3478 | 混合 | hun he hunhe | mencampur | 7002 |
+| 3479 | 清い | kiyoi | bersih | 45097 |
+| 3480 | 清酒 | qing jiu qingjiu | sake | 27785 |
+| 3481 | 渇き | kawaki | haus | 26120 |
+| 3482 | 渓谷 | xi gu | lembah | 11521 |
+| 3483 | 減らす | herasu | mengurangi | 5558 |
+| 3484 | 減税 | jian shui jianshui | relief | 16399 |
+| 3485 | 減算 | jian suan jiansuan | pengurangan | 44176 |
+| 3486 | 減速 | jian su jiansu | perlambatan | 10146 |
+| 3487 | 渡し船 | watashibune | feri | 90248 |
+| 3488 | 渡す | watasu | maju | 5455 |
+| 3489 | 渡船 | du chuan duchuan | feri | 59701 |
+| 3490 | 温かみ | atatakami | kehangatan | 38995 |
+| 3491 | 測る | hakaru | ukur | 14377 |
+| 3492 | 測定 | ce ding ceding | ukur | 3797 |
+| 3493 | 測量 | ce liang celiang | survei | 14588 |
+| 3494 | 渾名 | hun ming hunming | panggilan | 53081 |
+| 3495 | 湖 | hu | danau | 3519 |
+| 3496 | 湯呑み | yunomi | cawan | 49215 |
+| 3497 | 湯飲み | yunomi | cawan | 62978 |
+| 3498 | 湿布 | shi bu shibu | kompres | 26792 |
+| 3499 | 湿気 | shikke | kelembapan | 13565 |
+| 3500 | 満ちる | michiru | penuh | 36550 |
+| 3501 | 満腹 | man fu | kenyang | 14378 |
+| 3502 | 満足 | man zu | memuaskan | 1043 |
+| 3503 | 準備 | zhun bei zhunbei | persiapan | 723 |
+| 3504 | 溜まる | tamaru | akumulasi | 13567 |
+| 3505 | 溢れる | afureru | urukan | 6529 |
+| 3506 | 溶液 | rong ye rongye | larutan | 22506 |
+| 3507 | 溺れる | oboreru | menenggelamkan | 14168 |
+| 3508 | 滅ぼす | horobosu | kudeta | 12987 |
+| 3509 | 滅亡 | mie wang miewang | kematian | 7632 |
+| 3510 | 滑らか | nameraka | halus | 12810 |
+| 3511 | 滑る | suberu | terpeleset | 15232 |
+| 3512 | 滑車 | hua che huache | katrol | 41980 |
+| 3513 | 漁場 | yu chang yuchang | pemancingan | 28094 |
+| 3514 | 漁夫 | yu fu yufu | nelayan | 38997 |
+| 3515 | 漁師 | yu shi yushi | nelayan | 8943 |
+| 3516 | 漁業 | yu ye yuye | penangkapan ikan | 9512 |
+| 3517 | 漂う | tadayou | apung | 9826 |
+| 3518 | 漏れ | more | bocor | 3384 |
+| 3519 | 漏れる | moreru | bocor | 18763 |
+| 3520 | 漏斗 | lou dou loudou | corong | 45100 |
+| 3521 | 演技 | yan ji yanji | akting | 3252 |
+| 3522 | 演算 | yan suan yansuan | senarai | 13369 |
+| 3523 | 演習 | yan xi yanxi | manuver | 6881 |
+| 3524 | 演説 | yan shuo | pidato | 5124 |
+| 3525 | 漕ぐ | kogu | baris | 35781 |
+| 3526 | 潜る | moguru | menyelam | 21098 |
+| 3527 | 潜伏 | qian fu qianfu | kerahasiaan | 12056 |
+| 3528 | 潰す | tsubusu | puing | 6882 |
+| 3529 | 激怒 | ji nu jinu | murka | 5983 |
+| 3530 | 激流 | ji liu jiliu | katarak | 30877 |
+| 3531 | 濁音 | zhuo yin zhuoyin | suara | 56109 |
+| 3532 | 濡らす | nurasu | basah | 33509 |
+| 3533 | 濡れる | nureru | basah | 17082 |
+| 3534 | 濫用 | lan yong lanyong | penyalahgunaan | 22771 |
+| 3535 | 瀬戸物 | lai hu wu | tembikar | 72947 |
+| 3536 | 灌木 | guan mu guanmu | semak | 68789 |
+| 3537 | 火 | huo | api | 815 |
+| 3538 | 火事 | huo shi | kebakaran | 6530 |
+| 3539 | 火星 | huo xing huoxing | mars | 5356 |
+| 3540 | 火曜 | huo yao huoyao | hari selasa | 8123 |
+| 3541 | 火曜日 | huo yao ri huoyaori huo yaori huoyao ri | hari selasa | 5562 |
+| 3542 | 火災 | huo zai huozai | kebakaran | 4107 |
+| 3543 | 火葬 | huo zang huozang | kremasi | 11524 |
+| 3544 | 灰 | hui | abu | 5643 |
+| 3545 | 灰皿 | hui min huimin | asbak | 16171 |
+| 3546 | 灰色 | hui se huise | abu-abu | 7499 |
+| 3547 | 炭水化物 | tan shui hua wu shuihuawu shui huawu shuihua wu | karbohidrat | 9361 |
+| 3548 | 無い | nai | bukan, tidak | 161 |
+| 3549 | 無二 | wu er wu'er | tunggal | 19004 |
+| 3550 | 無人 | wu ren wuren | nirawak | 3573 |
+| 3551 | 無作法 | wu zuo fa zuofa | perjalanan | 66961 |
+| 3552 | 無慈悲 | wu ci bei cibei | sadis | 17318 |
+| 3553 | 無所属 | wu suo shu suoshu | merdeka | 12057 |
+| 3554 | 無敵 | wu di wudi | tak terkalahkan | 5984 |
+| 3555 | 無精 | wu jing wujing | kemalasan | 44182 |
+| 3556 | 無視 | wu shi wushi | pemberontakan | 1726 |
+| 3557 | 焼き物 | yakimono | porselen | 38526 |
+| 3558 | 焼き鳥 | yakitori | sate | 10467 |
+| 3559 | 焼ける | yakeru | membakar | 17765 |
+| 3560 | 焼入れ | yakiire | pendinginan | 52070 |
+| 3561 | 煙 | yan | asap | 4813 |
+| 3562 | 煙突 | yan tu yantu | cerobong | 15934 |
+| 3563 | 煮汁 | zhu zhi zhuzhi | kaldu | 42795 |
+| 3564 | 熟語 | shu yu shuyu | idiom | 17766 |
+| 3565 | 熨斗 | yun dou yundou | setrika | 57152 |
+| 3566 | 熱い | atsui | panas | 2695 |
+| 3567 | 熱心 | re xin rexin | antusias | 4971 |
+| 3568 | 熱量 | re liang reliang | tenaga | 18529 |
+| 3569 | 燃える | moeru | bakar | 7135 |
+| 3570 | 燃え上がる | moeagaru | nyala | 31950 |
+| 3571 | 燃料 | ran liao ranliao | bahan bakar | 2259 |
+| 3572 | 燃焼 | ran shao | pembakaran | 6082 |
+| 3573 | 片付ける | katazukeru | bersih | 11160 |
+| 3574 | 牛乳 | niu ru niuru | susu | 4533 |
+| 3575 | 牛肉 | niu rou niurou | daging sapi | 9365 |
+| 3576 | 牡蠣 | mu li muli | tiram | 11331 |
+| 3577 | 牡鹿 | mu lu mulu | duri | 51625 |
+| 3578 | 牧場 | mu chang muchang | produk susu | 7255 |
+| 3579 | 物流 | wu liu wuliu | logistik | 9366 |
+| 3580 | 物語る | monogataru | menceritakan | 31603 |
+| 3581 | 特に | tokuni | lebih-lebih | 349 |
+| 3582 | 特売 | te mai | penjualan | 20055 |
+| 3583 | 特定 | te ding teding | spesifik | 929 |
+| 3584 | 特異 | te yi teyi | beda | 7876 |
+| 3585 | 特約 | te yue teyue | perjanjian | 26796 |
+| 3586 | 犠牲 | xi sheng | kurban | 2652 |
+| 3587 | 犬 | quan | anjing | 495 |
+| 3588 | 犬歯 | quan chi | taring | 45110 |
+| 3589 | 狩る | karu | buru, berburu | 17321 |
+| 3590 | 独り | hitori | sendiri | 9514 |
+| 3591 | 独り占め | hitorijime | monopoli | 17088 |
+| 3592 | 独占 | du zhan duzhan | monopoli | 4109 |
+| 3593 | 独房 | du fang dufang | sel | 31265 |
+| 3594 | 独立 | du li duli | kemerdekaan | 1965 |
+| 3595 | 独逸 | du yi duyi | jerman | 74151 |
+| 3596 | 狭い | semai | sempit | 3657 |
+| 3597 | 猛威 | meng wei mengwei | kekerasan | 26438 |
+| 3598 | 猛獣 | meng shou | buas | 19257 |
+| 3599 | 猥褻 | wei xie weixie | pornografi | 20057 |
+| 3600 | 猶予 | you yu youyu | ekstensi | 8363 |
+| 3601 | 獅子 | shi zi shizi | singa | 8364 |
+| 3602 | 獲物 | huo wu huowu | mangsa | 9993 |
+| 3603 | 玄関 | xuan guan | foyer | 4628 |
+| 3604 | 率いる | hikiiru | timbal | 9994 |
+| 3605 | 率直 | shuai zhi shuaizhi | lurus | 10829 |
+| 3606 | 玉子 | yu zi yuzi | telur | 11902 |
+| 3607 | 玉葱 | yu cong yucong | bawang | 34267 |
+| 3608 | 王冠 | wang guan wangguan | mahkota | 11334 |
+| 3609 | 王国 | wang guo wangguo | kerajaan | 2531 |
+| 3610 | 王族 | wang zu wangzu | royalti | 12437 |
+| 3611 | 王様 | wang yang | raja | 5566 |
+| 3612 | 玻璃 | bo li boli | kaca | 71751 |
+| 3613 | 珈琲 | jia bei | kopi | 10292 |
+| 3614 | 珊瑚 | shan hu shanhu | karang | 21654 |
+| 3615 | 珠玉 | zhu yu zhuyu | permata | 33889 |
+| 3616 | 現れる | arawareru | muncul | 3184 |
+| 3617 | 現場 | xian chang xianchang | tempat kejadian | 953 |
+| 3618 | 現存 | xian cun xiancun | riil | 13758 |
+| 3619 | 現状 | xian zhuang xianzhuang | status quo | 2146 |
+| 3620 | 現行 | xian xing xianxing | arus | 4896 |
+| 3621 | 現象 | xian xiang xianxiang | fenomena | 2212 |
+| 3622 | 球体 | qiu ti qiuti | bola | 15030 |
+| 3623 | 理念 | li nian linian | ideologi | 6414 |
+| 3624 | 理想 | li xiang lixiang | ideal | 1933 |
+| 3625 | 理想郷 | li xiang xiang lixiang | utopia | 28405 |
+| 3626 | 理解 | li jie lijie | pengertian | 324 |
+| 3627 | 理論 | li lun lilun | teori | 1966 |
+| 3628 | 琥珀 | hu po hupo | amber | 13375 |
+| 3629 | 瑜伽 | yu jia yujia | yoga | 81140 |
+| 3630 | 瑪瑙 | ma nao manao | akik | 55104 |
+| 3631 | 環境 | huan jing huanjing | lingkungan | 531 |
+| 3632 | 瓦礫 | wa li wali | puing | 19007 |
+| 3633 | 甘い | amai | manis | 1934 |
+| 3634 | 甘口 | gan kou gankou | manis | 25156 |
+| 3635 | 生きる | ikiru | hidup | 1727 |
+| 3636 | 生き方 | ikikata | gaya hidup | 5359 |
+| 3637 | 生き残り | ikinokori | penyintas | 10149 |
+| 3638 | 生まれ | umare | lahir | 573 |
+| 3639 | 生まれる | umareru | lahir | 2945 |
+| 3640 | 生み出す | umidasu | menciptakan | 7744 |
+| 3641 | 生む | umu | melahirkan | 8510 |
+| 3642 | 生命 | sheng ming shengming | hidup | 1656 |
+| 3643 | 生地 | sheng di shengdi | adonan | 6766 |
+| 3644 | 生姜 | sheng jiang shengjiang | jahe | 10832 |
+| 3645 | 生憎 | sheng zeng shengzeng | sayangnya | 30518 |
+| 3646 | 生活 | sheng huo shenghuo | kehidupan | 308 |
+| 3647 | 生涯 | sheng ya shengya | seumur hidup | 4029 |
+| 3648 | 生産 | sheng chan | produksi | 869 |
+| 3649 | 生計 | sheng ji shengji | penghidupan | 14813 |
+| 3650 | 生長 | sheng zhang shengzhang | pertumbuhan | 35061 |
+| 3651 | 産婆 | chan po | bidan | 67573 |
+| 3652 | 産業 | chan ye | industri | 1625 |
+| 3653 | 用意 | yong yi yongyi | siap | 740 |
+| 3654 | 田園 | tian yuan tianyuan | desa | 21365 |
+| 3655 | 甲羅 | jia luo jialuo | tempurung | 19260 |
+| 3656 | 甲虫 | jia chong jiachong | kumbang | 32778 |
+| 3657 | 申し入れる | moushiireru | pindah | 74774 |
+| 3658 | 申し出る | moushideru | tawaran | 29117 |
+| 3659 | 申し立て | moushitate | tuduhan | 10470 |
+| 3660 | 申し込み | moushikomi | pendaftaran | 7259 |
+| 3661 | 申請 | shen qing shenqing | pendaftaran | 2380 |
+| 3662 | 男 | nan | lelaki, laki-laki, pria | 140 |
+| 3663 | 画面 | hua mian huamian | layar | 1017 |
+| 3664 | 界隈 | jie wei | kepenggemaran | 7005 |
+| 3665 | 畏れ | osore | takut | 39862 |
+| 3666 | 畏れる | osoreru | takut | 79848 |
+| 3667 | 略奪 | lve duo lveduo | menjarah | 9515 |
+| 3668 | 畦道 | qi dao | jalan | 86024 |
+| 3669 | 番付 | fan fu fanfu | peringkat | 20871 |
+| 3670 | 異動 | yi dong yidong | penghapusan | 10151 |
+| 3671 | 異名 | yi ming yiming | alias | 21657 |
+| 3672 | 異常 | yi chang yichang | abnormal | 1362 |
+| 3673 | 異性愛者 | yi xing ai zhe yixing aizhe | heteroseksual | 42807 |
+| 3674 | 畳む | tatamu | lipat | 41556 |
+| 3675 | 疎い | utoi | bebal | 22246 |
+| 3676 | 疑惑 | yi huo yihuo | ketidakpercayaan | 3866 |
+| 3677 | 疲れ | tsukare | kelelahan | 842 |
+| 3678 | 疲れる | tsukareru | kelelahan | 6769 |
+| 3679 | 疾病 | ji bing jibing | penyakit | 14597 |
+| 3680 | 病人 | bing ren bingren | pasien | 14598 |
+| 3681 | 病原菌 | bing yuan jun bingyuanjun bing yuanjun bingyuan jun | patogen | 24562 |
+| 3682 | 病弱 | bing ruo bingruo | hijau | 25161 |
+| 3683 | 病理 | bing li bingli | patologi | 17775 |
+| 3684 | 症候群 | zheng hou qun zhenghouqun zheng houqun zhenghou qun | sindrom | 5645 |
+| 3685 | 痕跡 | hen ji henji | jejak | 9370 |
+| 3686 | 痛ましい | itamashii | payah | 28754 |
+| 3687 | 痛み | itami | rasa sakit | 1696 |
+| 3688 | 痛む | itamu | melukai | 12824 |
+| 3689 | 痛める | itameru | melukai | 24563 |
+| 3690 | 瘢痕 | ban hen banhen | parut | 47376 |
+| 3691 | 療法 | liao fa liaofa | terapi | 3943 |
+| 3692 | 発刊 | fa kan | terbitan | 19263 |
+| 3693 | 発掘 | fa jue | ekshumasi | 5752 |
+| 3694 | 発熱 | fa re | demam | 12063 |
+| 3695 | 発破 | fa po | peledak | 39462 |
+| 3696 | 発行 | fa xing | penerbitan | 1846 |
+| 3697 | 発見 | fa jian | penemuan | 551 |
+| 3698 | 発車 | fa che | keberangkatan | 9082 |
+| 3699 | 白 | bai | putih | 595 |
+| 3700 | 白い | shiroi | putih | 2055 |
+| 3701 | 白亜 | bai ya baiya | kapur | 40668 |
+| 3702 | 白内障 | bai nei zhang baineizhang bai neizhang bainei zhang | katarak | 39008 |
+| 3703 | 白状 | bai zhuang baizhuang | pengakuan | 24564 |
+| 3704 | 白痴 | bai chi baichi | bodoh | 27144 |
+| 3705 | 白色 | bai se baise | putih | 8367 |
+| 3706 | 白銀 | bai yin baiyin | perak | 25166 |
+| 3707 | 白雪姫 | bai xue ji baixue | salju | 15244 |
+| 3708 | 百万長者 | bai wan zhang zhe baiwan | jutawan | 71138 |
+| 3709 | 百分率 | bai fen lv baifenlv bai fenlv baifen lv | persentase | 99579 |
+| 3710 | 百姓 | bai xing baixing | petani | 16409 |
+| 3711 | 百科全書 | bai ke quan shu baike quanshu | ensiklopedia | 85339 |
+| 3712 | 百貨店 | bai huo dian baihuodian bai huodian baihuo dian | toko serba ada | 8658 |
+| 3713 | 皆殺し | minagoroshi | pembantaian | 12825 |
+| 3714 | 皇女 | huang nv huangnv | ratu | 28103 |
+| 3715 | 皇室 | huang shi huangshi | keluarga kerajaan | 9833 |
+| 3716 | 皇族 | huang zu huangzu | royalti | 13178 |
+| 3717 | 皐月 | gao yue | mei | 15948 |
+| 3718 | 皮 | pi | kulit | 2844 |
+| 3719 | 皮肉 | pi rou pirou | sarkasme | 5987 |
+| 3720 | 皮膚 | pi fu pifu | kulit | 3870 |
+| 3721 | 皮革 | pi ge pige | kulit | 26445 |
+| 3722 | 盆地 | pen di pendi | cekungan | 29461 |
+| 3723 | 盗み | nusumi | pencurian | 13179 |
+| 3724 | 盗塁 | dao lei | mencuri | 17776 |
+| 3725 | 盗難 | dao nan daonan | pencurian | 9684 |
+| 3726 | 盛り土 | moritsuchi | bukit | 36563 |
+| 3727 | 目 | mu | mata | 64 |
+| 3728 | 直す | naosu | tepat | 5275 |
+| 3729 | 直列 | zhi lie zhilie | lurus | 23078 |
+| 3730 | 直径 | zhi jing zhijing | diameter | 6535 |
+| 3731 | 直感 | zhi gan zhigan | intuisi | 6416 |
+| 3732 | 直線 | zhi xian zhixian | lurus | 7007 |
+| 3733 | 直腸 | zhi chang zhichang | rektum | 25170 |
+| 3734 | 相互 | xiang hu xianghu | umum | 2478 |
+| 3735 | 相応しい | fusawashii | sesuai | 9996 |
+| 3736 | 相撲 | xiang pu xiangpu | sumo | 4816 |
+| 3737 | 相続 | xiang xu | suksesi | 4356 |
+| 3738 | 相談 | xiang tan xiangtan | konsultasi | 1151 |
+| 3739 | 相関 | xiang guan | korelasi | 9835 |
+| 3740 | 眉毛 | mei mao meimao | alis | 13383 |
+| 3741 | 看板 | kan ban | baliho | 3662 |
+| 3742 | 真っ直ぐ | massugu | lurus | 10300 |
+| 3743 | 真ん中 | mannaka | pusat | 3386 |
+| 3744 | 真中 | zhen zhong | pusat | 23982 |
+| 3745 | 真剣 | zhen jian | serius | 2698 |
+| 3746 | 真夜中 | zhen ye zhong yezhong | tengah malam | 8369 |
+| 3747 | 真実 | shinjitsu | kebenaran | 1967 |
+| 3748 | 真珠 | zhen zhu zhenzhu | mutiara | 11722 |
+| 3749 | 真珠貝 | zhen zhu bei zhenzhu | tiram | 93246 |
+| 3750 | 真理 | zhen li zhenli | kebenaran | 7262 |
+| 3751 | 真相 | zhen xiang zhenxiang | kebenaran | 5130 |
+| 3752 | 真言 | zhen yan zhenyan | mantra | 39009 |
+| 3753 | 眠り | nemuri | tidur | 5207 |
+| 3754 | 眠る | nemuru | tidur | 6772 |
+| 3755 | 眩しい | mabushii | menyilaukan | 16890 |
+| 3756 | 眼鏡 | yan jing yanjing | kacamata | 4357 |
+| 3757 | 着せる | kiseru | menuduh | 20872 |
+| 3758 | 着想 | zhuo xiang zhuoxiang | ide | 24571 |
+| 3759 | 着物 | zhe wu zhewu | kimono | 7748 |
+| 3760 | 着陸 | zhe lu | pendaratan | 6200 |
+| 3761 | 睦月 | mu yue | januari | 20069 |
+| 3762 | 瞬く | shibatataku | mengedipkan | 20070 |
+| 3763 | 瞬間 | shun jian shunjian | saat | 1074 |
+| 3764 | 矢印 | shi yin shiyin | panah | 12445 |
+| 3765 | 知らせる | shiraseru | memberitahu | 12068 |
+| 3766 | 知る | shiru | tahu, mengetahui | 1363 |
+| 3767 | 知人 | zhi ren | kenalan | 5647 |
+| 3768 | 知性 | zhi xing zhixing | kecerdasan | 6654 |
+| 3769 | 知識 | zhi shi zhishi | pengetahuan | 1220 |
+| 3770 | 短い | mijikai | pendek | 2425 |
+| 3771 | 短信 | duan xin duanxin | pesan | 60803 |
+| 3772 | 矮星 | ai xing aixing | kurcaci | 56133 |
+| 3773 | 矯正 | jiao zheng jiaozheng | koreksi | 8518 |
+| 3774 | 石 | shi | batu | 870 |
+| 3775 | 石塔 | shi ta shita | pagoda | 61863 |
+| 3776 | 石榴 | shi liu shiliu | delima | 84627 |
+| 3777 | 石段 | shi duan shiduan | tangga | 35432 |
+| 3778 | 石油 | shi you shiyou | minyak bumi | 4735 |
+| 3779 | 石灰 | shi hui shihui | kapur | 24870 |
+| 3780 | 石碑 | shi bei shibei | prasasti | 25504 |
+| 3781 | 石英 | shi ying shiying | kuarsa | 38152 |
+| 3782 | 石鹸 | shi jian | sabun | 10154 |
+| 3783 | 砂 | sha | pasir | 4436 |
+| 3784 | 砂利 | sha li shali | kerikil | 18278 |
+| 3785 | 砂浜 | sunahama | pasir | 13577 |
+| 3786 | 砂漠 | sha mo shamo | gurun | 5279 |
+| 3787 | 研ぎ澄ます | togisumasu | mengasah | 77928 |
+| 3788 | 研ぐ | togu | mengasah | 49711 |
+| 3789 | 研究所 | yan jiu suo yanjiusuo yan jiusuo yanjiu suo | laboratorium | 2653 |
+| 3790 | 破傷風 | po shang feng poshang | tetanus | 40676 |
+| 3791 | 破壊 | po huai | subversi | 969 |
+| 3792 | 破片 | po pian popian | fragmen | 12070 |
+| 3793 | 硝子 | xiao zi xiaozi | kaca | 20071 |
+| 3794 | 硬い | katai | keras | 7880 |
+| 3795 | 確信 | que xin quexin | kepercayaan | 3258 |
+| 3796 | 磁器 | ci qi ciqi | porselen | 27470 |
+| 3797 | 磁性 | ci xing cixing | magnetik | 34643 |
+| 3798 | 磁気 | jiki | magnetik | 10669 |
+| 3799 | 磨く | migaku | menyikat | 12071 |
+| 3800 | 示す | shimesu | tunjuk | 2214 |
+| 3801 | 礼賛 | li zan | pujian | 31619 |
+| 3802 | 社会 | she hui shehui | masyarakat | 227 |
+| 3803 | 社畜 | she chu shechu | budak korporat | 9687 |
+| 3804 | 社長 | she zhang shezhang | presiden | 1018 |
+| 3805 | 祖母 | zu mu zumu | nenek | 5281 |
+| 3806 | 祝宴 | zhu yan zhuyan | pesta | 39873 |
+| 3807 | 神無月 | shen wu yue shenwuyue shen wuyue shenwu yue | oktober | 38553 |
+| 3808 | 神秘 | shen mi shenmi | misteri | 5754 |
+| 3809 | 神経 | shinkei | saraf | 1850 |
+| 3810 | 神道 | shen dao shendao | shinto | 8519 |
+| 3811 | 祭る | matsuru | berdoa | 53107 |
+| 3812 | 祭日 | ji ri jiri | liburan | 31281 |
+| 3813 | 祭祀 | ji si jisi | ritual | 26149 |
+| 3814 | 禁制 | jin zhi jinzhi | larangan | 23081 |
+| 3815 | 禁煙 | jin yan jinyan | dilarang merokok | 6201 |
+| 3816 | 禁酒 | jin jiu jinjiu | larangan | 14817 |
+| 3817 | 福利 | fu li fuli | kesejahteraan | 18280 |
+| 3818 | 福祉 | fu zhi fuzhi | kesejahteraan | 2382 |
+| 3819 | 私服 | si fu sifu | mufti | 11910 |
+| 3820 | 秘匿 | mi ni mini | kerahasiaan | 17536 |
+| 3821 | 秘史 | mi shi mishi | anekdot | 96350 |
+| 3822 | 秘跡 | mi ji miji | sakramen | 65272 |
+| 3823 | 租界 | zu jie zujie | konsesi | 82567 |
+| 3824 | 称える | tataeru | pujian | 21969 |
+| 3825 | 移す | utsusu | pindah | 9237 |
+| 3826 | 移る | utsuru | pindah | 9238 |
+| 3827 | 移転 | yi zhuan | relokasi | 4202 |
+| 3828 | 税制 | shui zhi shuizhi | perpajakan | 13002 |
+| 3829 | 種族 | zhong zu zhongzu | ras | 5650 |
+| 3830 | 稼ぐ | kasegu | berpenghasilan | 3323 |
+| 3831 | 穀倉 | gu cang | lumbung | 65884 |
+| 3832 | 穀物 | gu wu | sereal | 13003 |
+| 3833 | 積み荷 | tsumini | membebani | 41122 |
+| 3834 | 積み重ね | tsumikasane | tumpukan | 9379 |
+| 3835 | 積む | tsumu | akumulasi | 12072 |
+| 3836 | 積荷 | ji he jihe | kargo | 31284 |
+| 3837 | 究極 | jiu ji jiuji | ekstrem | 3575 |
+| 3838 | 空 | kong | langit | 757 |
+| 3839 | 空き家 | akiya | janda | 16893 |
+| 3840 | 空想 | kong xiang kongxiang | imajinasi | 10306 |
+| 3841 | 空手 | kong shou kongshou | karate | 9999 |
+| 3842 | 空欄 | kong lan konglan | isian | 31623 |
+| 3843 | 空母 | kong mu kongmu | kapal induk | 6889 |
+| 3844 | 空白 | kong bai kongbai | spasi | 10842 |
+| 3845 | 空腹 | kong fu kongfu | lapar | 8660 |
+| 3846 | 空軍 | kong jun | angkatan udara | 7751 |
+| 3847 | 突き | tsuki | dorongan | 6657 |
+| 3848 | 突く | tsuku | memacu | 15036 |
+| 3849 | 突然変異 | totsuzen heni | mutasi | 18775 |
+| 3850 | 突起 | tu qi tuqi | proyeksi | 15037 |
+| 3851 | 窃盗 | qie dao qiedao | pencurian | 8521 |
+| 3852 | 窒素 | zhi su zhisu | nitrogen | 13765 |
+| 3853 | 立ち去る | tachisaru | berangkat | 25826 |
+| 3854 | 立つ | tatsu | diri, berdiri ( action, state ) | 2776 |
+| 3855 | 立てる | tateru | berdiri | 5044 |
+| 3856 | 立場 | li chang lichang | sudut pandang | 1399 |
+| 3857 | 立方 | li fang lifang | kubus | 31286 |
+| 3858 | 立方体 | li fang ti lifangti li fangti lifang ti | kubus | 28120 |
+| 3859 | 竜巻 | long juan | tornado | 13004 |
+| 3860 | 童話 | tong hua tonghua | dongeng | 11343 |
+| 3861 | 端末 | duan mo duanmo | terminal | 2654 |
+| 3862 | 競売 | jing mai | lelang | 16665 |
+| 3863 | 競技 | jing ji jingji | pertandingan | 2593 |
+| 3864 | 競走 | jing zou jingzou | balap | 10843 |
+| 3865 | 競馬 | jing ma jingma | balap kuda | 2888 |
+| 3866 | 竹の子 | takenoko | rebung | 53597 |
+| 3867 | 笑う | warau | tawa, tertawa | 2383 |
+| 3868 | 笑顔 | xiao yan | senyuman | 1728 |
+| 3869 | 筆記 | bi ji biji | tulisan | 16182 |
+| 3870 | 等式 | deng shi dengshi | kesamaan | 55130 |
+| 3871 | 等級 | deng ji dengji | kelas | 13388 |
+| 3872 | 筋肉 | jin rou jinrou | otot | 2317 |
+| 3873 | 答え | kotae | jawaban | 665 |
+| 3874 | 答案 | da an da'an | solusi | 28780 |
+| 3875 | 答申 | da shen dashen | laporan | 29476 |
+| 3876 | 箒星 | zhou xing | komet | 94792 |
+| 3877 | 箴言 | zhen yan zhenyan | amsal | 54141 |
+| 3878 | 範囲 | fan tong | ekstensi | 1504 |
+| 3879 | 簡約 | jian yue jianyue | penyederhanaan | 81886 |
+| 3880 | 簿記 | bu ji buji | pembukuan | 15039 |
+| 3881 | 籠る | komoru | sarang | 47396 |
+| 3882 | 米国 | mi guo miguo | amerika serikat | 1046 |
+| 3883 | 籾殻 | ni qiao | sekam | 65282 |
+| 3884 | 粗い | arai | kasar | 27156 |
+| 3885 | 粗悪 | cu e | kasar | 24267 |
+| 3886 | 粗野 | cu ye cuye | kasar | 39480 |
+| 3887 | 精子 | jing zi jingzi | peju | 5573 |
+| 3888 | 精神分裂病 | jing shen fen lie bing jingshenfenlie jing shenfenlie jingshen fenlie jingshenfen lie | skizofrenia | 59214 |
+| 3889 | 精鋭 | jing rui | elite | 14189 |
+| 3890 | 糸 | mi | benang | 3799 |
+| 3891 | 系列 | xi lie xilie | seri | 4818 |
+| 3892 | 系統 | xi tong xitong | sistem | 5652 |
+| 3893 | 糾弾 | jiu dan | pemakzulan | 15960 |
+| 3894 | 約数 | yue shu yueshu | pembagi | 70555 |
+| 3895 | 約束 | yue shu yueshu | perjanjian | 1549 |
+| 3896 | 紅潮 | hong chao hongchao | tersipu | 57699 |
+| 3897 | 紅茶 | hong cha hongcha | teh hitam | 5364 |
+| 3898 | 紋様 | wen yang | pola | 45545 |
+| 3899 | 紋章 | wen zhang wenzhang | lambang | 12615 |
+| 3900 | 紙 | zhi | kertas | 1047 |
+| 3901 | 紙幣 | zhi bi zhibi | uang kertas | 8954 |
+| 3902 | 素描 | su miao sumiao | sketsa | 59741 |
+| 3903 | 素早い | subayai | walet | 15961 |
+| 3904 | 素材 | su cai sucai | bahan | 1969 |
+| 3905 | 索引 | suo yin suoyin | indeks | 26465 |
+| 3906 | 紫苑 | zi yuan ziyuan | aster | 29135 |
+| 3907 | 細い | hosoi | tipis | 5991 |
+| 3908 | 細胞 | xi bao xibao | sel | 1627 |
+| 3909 | 細部 | xi bu xibu | rinci | 10672 |
+| 3910 | 細長い | hosonagai | memanjang | 21974 |
+| 3911 | 終夜 | zhong ye zhongye | semalaman | 65287 |
+| 3912 | 終日 | zhong ri zhongri | seharian | 17540 |
+| 3913 | 終止符 | zhong zhi fu zhongzhi | titik | 19018 |
+| 3914 | 終着駅 | shuuchaku eki | terminal | 39483 |
+| 3915 | 組み立てる | kumitateru | merakit | 20620 |
+| 3916 | 経典 | kyouten | alkitab | 20622 |
+| 3917 | 経歴 | keireki | karier | 5047 |
+| 3918 | 経済 | keizai | ekonomi | 532 |
+| 3919 | 経験 | keiken | pengalaman | 575 |
+| 3920 | 結び付ける | musubitsukeru | mengaitkan | 33536 |
+| 3921 | 結ぶ | musubu | ikat, mengikat | 6892 |
+| 3922 | 結婚式 | jie hun shi jiehunshi jie hunshi jiehun shi | pernikahan | 2216 |
+| 3923 | 結核 | jie he jiehe | tuberkulosis | 19542 |
+| 3924 | 絞め殺す | shimekorosu | mencekik | 77311 |
+| 3925 | 絞る | shiboru | peras, memeras | 16667 |
+| 3926 | 給与 | gei yu geiyu | tunjangan | 5574 |
+| 3927 | 給仕 | gei shi geishi | pelayan | 22792 |
+| 3928 | 給料 | gei liao geiliao | gaji | 2427 |
+| 3929 | 絨毯 | rong tan rongtan | karpet | 16184 |
+| 3930 | 統治 | tong zhi tongzhi | pemerintahan | 5464 |
+| 3931 | 絵図 | ezu | ilustrasi | 16421 |
+| 3932 | 絵描き | ekaki | pelukis | 11540 |
+| 3933 | 絵本 | ehon | buku bergambar | 5048 |
+| 3934 | 絶滅 | jue mie | kepunahan | 4439 |
+| 3935 | 絶頂 | jue ding | zenit | 9241 |
+| 3936 | 絶食 | jue shi | puasa | 30913 |
+| 3937 | 絹糸 | juan mi | sutra | 52584 |
+| 3938 | 続き | tsuzuki | sekuel | 1293 |
+| 3939 | 続く | tsuzuku | bersambung | 1223 |
+| 3940 | 続編 | xu bian xubian | sekuel | 4632 |
+| 3941 | 網膜 | wang mo wangmo | retina | 17110 |
+| 3942 | 綴じ込み | tojikomi | berkas | 91790 |
+| 3943 | 綴る | tsuzuru | mengeja | 25183 |
+| 3944 | 綿糸 | mian mi | katun | 66430 |
+| 3945 | 総合 | zong he | sintesis | 1294 |
+| 3946 | 総和 | zong he | keseluruhan | 51170 |
+| 3947 | 総計 | zong ji | jumlah | 20080 |
+| 3948 | 総量 | zong liang | jumlah | 24586 |
+| 3949 | 総額 | zong e | keseluruhan | 6308 |
+| 3950 | 緑色 | lv se | hijau | 6424 |
+| 3951 | 締め付ける | shimetsukeru | remas | 44657 |
+| 3952 | 練習 | lian xi lianxi | latihan | 1048 |
+| 3953 | 縫い目 | nuime | jahitan | 28786 |
+| 3954 | 縫う | nuu | jahit, menjahit | 24588 |
+| 3955 | 縫合 | feng he fenghe | jahitan | 22544 |
+| 3956 | 繊維 | xian wei | serat | 5759 |
+| 3957 | 繋がる | tsunagaru | sambung | 4360 |
+| 3958 | 織る | oru | menenun | 52098 |
+| 3959 | 繰り返す | kurikaesu | mengulang | 3733 |
+| 3960 | 罪人 | zui ren zuiren | pelanggar | 17542 |
+| 3961 | 罪悪 | zui e | cela | 8663 |
+| 3962 | 置換 | zhi huan zhihuan | substitusi | 15257 |
+| 3963 | 罰する | bassuru | menghukum | 24884 |
+| 3964 | 罰金 | fa jin fajin | denda | 8127 |
+| 3965 | 羅刹 | luo sha | raksasa | 41138 |
+| 3966 | 羊毛 | yang mao yangmao | wol | 18548 |
+| 3967 | 羊皮紙 | yang pi zhi yangpi | perkamen | 50219 |
+| 3968 | 羞恥心 | xiu chi xin xiuchixin xiu chixin xiuchi xin | malu | 21978 |
+| 3969 | 群島 | qun dao qundao | kepulauan | 35813 |
+| 3970 | 羨む | urayamu | cemburu | 37763 |
+| 3971 | 羽 | yu | sayap | 2702 |
+| 3972 | 羽根 | yu gen yugen | kok | 8528 |
+| 3973 | 羽毛 | yu mao yumao | mantel | 16895 |
+| 3974 | 習う | narau | belajar | 16672 |
+| 3975 | 翔る | kakeru | melayang | 85370 |
+| 3976 | 老人 | lao ren laoren | pak tua | 2428 |
+| 3977 | 老化 | lao hua laohua | penuaan | 12257 |
+| 3978 | 考え方 | kangaekata | pola pikir | 2532 |
+| 3979 | 耕地 | geng di gengdi | ladang | 53608 |
+| 3980 | 耳 | er | telinga | 956 |
+| 3981 | 聖地 | sheng di shengdi | kiblat | 7756 |
+| 3982 | 聖域 | sheng yu shengyu | suaka | 13394 |
+| 3983 | 聖戦 | sheng zhan | jihad | 14400 |
+| 3984 | 聖誕祭 | sheng dan ji shengdan | natal | 63588 |
+| 3985 | 聖餐 | sheng can shengcan | ekaristi | 63037 |
+| 3986 | 聞き手 | kikite | pendengar | 25521 |
+| 3987 | 聞く | kiku | dengar, mendengar | 845 |
+| 3988 | 聡明 | cong ming | pintar | 21125 |
+| 3989 | 聳える | sobieru | menjulang | 68243 |
+| 3990 | 聴力 | ting li | pendengaran | 27820 |
+| 3991 | 聴衆 | ting zhong | penonton | 16425 |
+| 3992 | 聴覚 | choukaku | pendengaran | 12834 |
+| 3993 | 職場 | zhi chang zhichang | tempat kerja | 1590 |
+| 3994 | 肉 | rou | daging | 798 |
+| 3995 | 肋骨 | lei gu leigu | rusuk | 18551 |
+| 3996 | 肝 | gan | hati | 6894 |
+| 3997 | 肝要 | gan yao ganyao | esensial | 37362 |
+| 3998 | 股間 | gu jian gujian | kelangkang | 6205 |
+| 3999 | 肥やし | koyashi | pupuk | 29824 |
+| 4000 | 肥料 | fei liao feiliao | pupuk | 10674 |
+| 4001 | 肺炎 | fei yan feiyan | pneumonia | 12620 |
+| 4002 | 胆汁 | dan zhi danzhi | empedu | 39492 |
+| 4003 | 背 | bei | punggung | 3070 |
+| 4004 | 背中 | bei zhong beizhong | punggung | 2263 |
+| 4005 | 背面 | bei mian beimian | punggung | 10676 |
+| 4006 | 胎児 | tai er | janin | 12258 |
+| 4007 | 胚芽 | pei ya peiya | kuman | 65296 |
+| 4008 | 胞子 | bao zi baozi | spora | 22801 |
+| 4009 | 胴体 | dong ti dongti | badan | 13582 |
+| 4010 | 胴回り | doumawari | pinggang | 67022 |
+| 4011 | 胸 | xiong | payudara | 1020 |
+| 4012 | 脂肪 | zhi fang zhifang | lemak | 3878 |
+| 4013 | 脅かし | odokashi | ancaman | 25186 |
+| 4014 | 脆弱 | cui ruo cuiruo | kelemahan | 8666 |
+| 4015 | 脇の下 | wakinoshita | ketiak | 32375 |
+| 4016 | 脱ぐ | nugu | jalur | 10677 |
+| 4017 | 脱水 | tuo shui tuoshui | dehidrasi | 13982 |
+| 4018 | 脱走 | tuo zou | desersi | 8530 |
+| 4019 | 脹脛 | zhang jing | betis | 76703 |
+| 4020 | 腋窩 | ye wo yewo | ketiak | 65298 |
+| 4021 | 腎臓 | shen zang | ginjal | 9242 |
+| 4022 | 腐る | kusaru | busuk | 15963 |
+| 4023 | 腕利き | udekiki | sanggup | 41146 |
+| 4024 | 腕時計 | wan shi ji shiji | jam tangan | 7643 |
+| 4025 | 腕輪 | wan lun wanlun | gelang | 31631 |
+| 4026 | 腫れる | hareru | membengkak | 43764 |
+| 4027 | 腰抜け | koshinuke | pengecut | 28430 |
+| 4028 | 腰掛ける | koshikakeru | duduk | 62482 |
+| 4029 | 腰部 | yao bu yaobu | pinggang | 35092 |
+| 4030 | 腸管 | chang guan changguan | usus | 36987 |
+| 4031 | 腹 | fu | perut | 1430 |
+| 4032 | 腹黒い | haraguroi | jahat | 33548 |
+| 4033 | 膨れる | fukureru | bengkak, membengkak | 52595 |
+| 4034 | 膵臓 | cui zang | pankreas | 22803 |
+| 4035 | 臓物 | zang wu | jeroan | 43280 |
+| 4036 | 臓腑 | zang fu | babat | 81183 |
+| 4037 | 臨時 | lin shi linshi | ad hoc | 6094 |
+| 4038 | 自供 | zi gong zigong | pengakuan | 35094 |
+| 4039 | 自我 | zi wo ziwo | sendiri | 12449 |
+| 4040 | 自殺 | zi sha zisha | bunuh diri | 1507 |
+| 4041 | 自然薯 | zi ran shu ziran | ubi | 72992 |
+| 4042 | 自白 | zi bai zibai | pengakuan | 11543 |
+| 4043 | 自身 | zi shen zishen | sendiri | 369 |
+| 4044 | 自閉症 | zi bi zheng zibi | autisme | 13010 |
+| 4045 | 興味深い | kyoumi fukai | menarik | 4537 |
+| 4046 | 興行 | xing xing xingxing | pertunjukan | 10164 |
+| 4047 | 舌 | she | lidah | 3190 |
+| 4048 | 舗装 | pu zhuang | trotoar | 13772 |
+| 4049 | 舗道 | pu dao | trotoar | 58733 |
+| 4050 | 舞い上がる | maiagaru | menjulang | 40697 |
+| 4051 | 舞う | mau | melayang | 13397 |
+| 4052 | 舞台 | wu tai wutai | babak | 1124 |
+| 4053 | 舞姫 | wu ji wuji | penari | 36990 |
+| 4054 | 舞踊 | wu yong | tari | 16901 |
+| 4055 | 航法 | hang fa hangfa | navigasi | 30204 |
+| 4056 | 航海 | hang hai hanghai | navigasi | 6206 |
+| 4057 | 航空 | hang kong hangkong | penerbangan | 2320 |
+| 4058 | 航行 | hang xing hangxing | navigasi | 14401 |
+| 4059 | 航跡 | hang ji hangji | bangun | 39898 |
+| 4060 | 船室 | chuan shi chuanshi | kabin | 35821 |
+| 4061 | 船橋 | chuan qiao chuanqiao | jembatan | 8379 |
+| 4062 | 船着き場 | funatsuki ba | pendaratan | 64148 |
+| 4063 | 船首 | chuan shou chuanshou | haluan | 29142 |
+| 4064 | 良い | yoi | baik | 80 |
+| 4065 | 良く | yoku | sumur | 386 |
+| 4066 | 良心 | liang xin liangxin | hati nurani | 5285 |
+| 4067 | 色 | se | warna | 309 |
+| 4068 | 色彩 | se cai secai | warna | 8025 |
+| 4069 | 芝居 | zhi ju zhiju | drama | 5468 |
+| 4070 | 花 | hua | bunga | 387 |
+| 4071 | 花形 | hua xing huaxing | bintang | 30205 |
+| 4072 | 花束 | hua shu huashu | buket | 10851 |
+| 4073 | 花火 | hua huo huahuo | kembang api | 3802 |
+| 4074 | 花瓶 | hua ping huaping | vas | 21984 |
+| 4075 | 花見 | hua jian huajian | hanami | 8532 |
+| 4076 | 芸術 | yun shu yunshu | seni | 2059 |
+| 4077 | 芽生え | mebae | kuman | 16189 |
+| 4078 | 若し | moshi | kalau | 61887 |
+| 4079 | 若年 | ruo nian ruonian | pemuda | 9695 |
+| 4080 | 若木 | ruo mu ruomu | bibit | 54167 |
+| 4081 | 若者 | ruo zhe ruozhe | pemuda | 2152 |
+| 4082 | 苦い | nigai | pahit | 12836 |
+| 4083 | 苦しむ | kurushimu | tersiksa | 7150 |
+| 4084 | 英知 | ying zhi yingzhi | kebijaksanaan | 27822 |
+| 4085 | 英語 | ying yu yingyu | bahasa inggris | 430 |
+| 4086 | 英雄 | ying xiong yingxiong | pahlawan | 2892 |
+| 4087 | 苹果 | ping guo pingguo | apel | 71170 |
+| 4088 | 茂み | shigemi | semak | 33179 |
+| 4089 | 茉莉 | mo li moli | melati | 21131 |
+| 4090 | 茉莉花 | mo li hua molihua mo lihua moli hua | melati | 57196 |
+| 4091 | 茴香 | hui xiang huixiang | adas | 97909 |
+| 4092 | 茶化す | chakasu | sekam | 45148 |
+| 4093 | 茶色 | cha se chase | cokelat | 7151 |
+| 4094 | 茶色い | chairoi | cokelat | 23676 |
+| 4095 | 草 | cao | rumput | 1551 |
+| 4096 | 草稿 | cao gao caogao | naskah | 35825 |
+| 4097 | 草鞋 | cao xie caoxie | sandal | 53140 |
+| 4098 | 荒らす | arasu | troll | 24280 |
+| 4099 | 荷車 | he che heche | kereta | 41591 |
+| 4100 | 荷重 | he zhong hezhong | misa | 15268 |
+| 4101 | 華族 | hua zu huazu | bangsawan | 41593 |
+| 4102 | 華麗 | hua li huali | anggun | 7511 |
+| 4103 | 落ちる | ochiru | jatuh | 2430 |
+| 4104 | 落とし穴 | otoshiana | lubang | 17794 |
+| 4105 | 落とす | otosu | hilang | 3879 |
+| 4106 | 落下傘 | la xia san laxia | parasut | 56701 |
+| 4107 | 落雷 | luo lei luolei | petir | 19812 |
+| 4108 | 葉 | ye | daun | 1327 |
+| 4109 | 葉っぱ | happa | daun | 9843 |
+| 4110 | 葉月 | ye yue yeyue | agustus | 12452 |
+| 4111 | 葬儀 | zang yi zangyi | pemakaman | 5286 |
+| 4112 | 葬式 | zang shi zangshi | pemakaman | 8132 |
+| 4113 | 蒸し暑い | mushiatsui | lembap | 24282 |
+| 4114 | 薄い | usui | tipis | 3391 |
+| 4115 | 薄紫 | bao zi | lila | 43285 |
+| 4116 | 薦める | susumeru | menasihati | 30549 |
+| 4117 | 薬剤 | yao ji | obat | 10852 |
+| 4118 | 薬学 | yao xue yaoxue | farmasi | 18790 |
+| 4119 | 薬局 | yao ju yaoju | apotek | 7887 |
+| 4120 | 薬草 | yao cao yaocao | herba | 22556 |
+| 4121 | 蘚苔 | xian tai | lumut | 94075 |
+| 4122 | 虎の巻 | toranomaki | alkitab | 55647 |
+| 4123 | 虐殺 | nve sha nvesha | pembantaian | 4363 |
+| 4124 | 虚栄 | xu rong xurong | angkuh | 33558 |
+| 4125 | 虫 | chong | serangga | 1970 |
+| 4126 | 蚊帳 | wen zhang wenzhang | kelambu | 26820 |
+| 4127 | 蚯蚓 | qiu yin qiuyin | cacing | 107130 |
+| 4128 | 蛇口 | she kou shekou | keran | 17117 |
+| 4129 | 蜂蜜 | feng mi fengmi | madu | 12623 |
+| 4130 | 蜂起 | feng qi fengqi | pemberontakan | 26172 |
+| 4131 | 蜥蜴 | xi yi xiyi | kadal | 46019 |
+| 4132 | 蜻蛉 | qing ling qingling | capung | 34676 |
+| 4133 | 蝋燭 | la zhu | lilin | 26492 |
+| 4134 | 蝶番 | die fan diefan | engsel | 39906 |
+| 4135 | 融資 | rong zi rongzi | pinjaman | 5659 |
+| 4136 | 螺子 | luo zi luozi | sekrup | 76722 |
+| 4137 | 血 | xue | darah | 1328 |
+| 4138 | 血液 | xue ye xueye | darah | 2217 |
+| 4139 | 血清 | xue qing xueqing | serum | 19814 |
+| 4140 | 血管 | xue guan xueguan | pembuluh darah | 6665 |
+| 4141 | 衆議院 | zhong yi yuan yiyuan | dewan perwakilan rakyat | 8133 |
+| 4142 | 行う | okonau | gaji | 613 |
+| 4143 | 行く | iku | pergi | 156 |
+| 4144 | 行員 | xing yuan xingyuan | bankir | 37372 |
+| 4145 | 行政 | xing zheng xingzheng | administrasi publik | 2155 |
+| 4146 | 行進 | xing jin xingjin | parade | 10006 |
+| 4147 | 行進曲 | xing jin qu xingjinqu xing jinqu xingjin qu | maret | 30551 |
+| 4148 | 衛生 | wei sheng weisheng | kebersihan | 3803 |
+| 4149 | 衣服 | yi fu yifu | pakaian | 9697 |
+| 4150 | 衣装 | yi zhuang yizhuang | kostum | 2156 |
+| 4151 | 衣裳 | yi shang yishang | kostum | 16908 |
+| 4152 | 衣類 | yi lei yilei | pakaian | 15733 |
+| 4153 | 表す | arawasu | tunjuk | 5135 |
+| 4154 | 表明 | biao ming biaoming | resolusi | 3880 |
+| 4155 | 表記 | biao ji biaoji | notasi | 3073 |
+| 4156 | 表象 | biao xiang biaoxiang | representasi | 32825 |
+| 4157 | 表面 | biao mian biaomian | permukaan | 3074 |
+| 4158 | 表題 | biao ti biaoti | indeks | 13779 |
+| 4159 | 袖口 | xiu kou xiukou | manset | 39052 |
+| 4160 | 裁き | sabaki | penghakiman | 17550 |
+| 4161 | 裁判官 | cai pan guan caipanguan cai panguan caipan guan | hakim | 5762 |
+| 4162 | 裂け目 | sakeme | keretakan | 33561 |
+| 4163 | 装甲 | zhuang jia zhuangjia | zirah | 10167 |
+| 4164 | 裏通り | uradoori | gang | 35473 |
+| 4165 | 裕福 | yu fu yufu | berkecukupan | 8815 |
+| 4166 | 補給 | bu gei bugei | penawaran | 4539 |
+| 4167 | 製造 | zhi zao | produksi | 1401 |
+| 4168 | 複雑 | fu za | rumit | 2104 |
+| 4169 | 褐色 | he se hese | cokelat | 13587 |
+| 4170 | 褒める | homeru | pujian | 14621 |
+| 4171 | 襲う | osou | menginvasi | 9093 |
+| 4172 | 西側 | xi ce xice | barat | 8537 |
+| 4173 | 西方 | xi fang xifang | barat | 21386 |
+| 4174 | 西洋 | xi yang xiyang | barat | 4822 |
+| 4175 | 西部 | xi bu xibu | barat | 7270 |
+| 4176 | 要する | yousuru | permintaan | 8136 |
+| 4177 | 要因 | yao yin | faktor | 3951 |
+| 4178 | 要塞 | yao sai yaosai | benteng | 9847 |
+| 4179 | 要望 | yao wang yaowang | minta | 4206 |
+| 4180 | 覇権 | haken | supremasi | 16680 |
+| 4181 | 見せる | miseru | tunjuk | 2534 |
+| 4182 | 見なす | minasu | menganggap | 22812 |
+| 4183 | 見る | miru | lihat, melihat | 169 |
+| 4184 | 見付ける | mitsukeru | menemukan | 49753 |
+| 4185 | 見出し | midashi | sari berita | 6313 |
+| 4186 | 見回す | mimawasu | survei | 53640 |
+| 4187 | 見失う | miushinau | kehilangan | 28801 |
+| 4188 | 見本 | jian ben jianben | teladan | 10009 |
+| 4189 | 見渡す | miwatasu | survei | 25199 |
+| 4190 | 見物人 | jian wu ren jianwu | penonton | 44682 |
+| 4191 | 規律 | gui lv guilv | disiplin | 13019 |
+| 4192 | 規模 | gui mo guimo | ukuran | 1255 |
+| 4193 | 規準 | gui zhun guizhun | standar | 45575 |
+| 4194 | 規範 | gui fan guifan | norma | 10010 |
+| 4195 | 規約 | gui yue guiyue | kitab undang-undang | 6099 |
+| 4196 | 視聴 | shi ting | audiovisual | 1154 |
+| 4197 | 覚える | oboeru | ingat | 5136 |
+| 4198 | 親切 | qin qie qinqie | baik | 5287 |
+| 4199 | 親孝行 | qin xiao xing xiaoxing | berbakti | 27830 |
+| 4200 | 親父 | qin fu qinfu | pak tua | 4037 |
+| 4201 | 親類 | qin lei qinlei | kerabat | 21137 |
+| 4202 | 観る | miru | pandangi | 5884 |
+| 4203 | 観光 | guan guang | pariwisata | 957 |
+| 4204 | 観客 | guan ke | penonton | 4365 |
+| 4205 | 観察 | guan cha | pengamatan | 2849 |
+| 4206 | 観念 | guan nian | konsep | 7890 |
+| 4207 | 観念論 | guan nian lun | idealisme | 60841 |
+| 4208 | 観測 | guan ce | pengamatan | 3328 |
+| 4209 | 観衆 | guan zhong | penonton | 18052 |
+| 4210 | 角 | jiao | tanduk | 1731 |
+| 4211 | 角柱 | jiao zhu jiaozhu | prisma | 58744 |
+| 4212 | 角砂糖 | jiao sha tang shatang | kubus | 40708 |
+| 4213 | 角膜 | jiao mo jiaomo | kornea | 26498 |
+| 4214 | 角錐 | jiao zhui jiaozhui | limas | 65319 |
+| 4215 | 解体 | jie ti jieti | pembubaran | 4366 |
+| 4216 | 解像度 | jie xiang du jiexiangdu jie xiangdu jiexiang du | resolusi | 8382 |
+| 4217 | 解散 | jie san jiesan | pembubaran | 2061 |
+| 4218 | 解析 | jie xi jiexi | analisis | 3735 |
+| 4219 | 解決 | jie jue jiejue | solusi | 690 |
+| 4220 | 解法 | xie fa xiefa | solusi | 33192 |
+| 4221 | 解答 | jie da jieda | solusi | 8818 |
+| 4222 | 解除 | jie chu jiechu | pembatalan | 2384 |
+| 4223 | 解雇 | jie gu jiegu | pemecatan | 4906 |
+| 4224 | 触覚 | shokkaku | sentuhan | 26174 |
+| 4225 | 言いがかり | iigakari | tuduhan | 24289 |
+| 4226 | 言い当てる | iiateru | menebak | 59249 |
+| 4227 | 言う | iu | kata, berkata | 100 |
+| 4228 | 言葉 | yan ye yanye | kata | 225 |
+| 4229 | 言語 | yan yu yanyu | bahasa | 1629 |
+| 4230 | 訂正 | ding zheng dingzheng | koreksi | 6101 |
+| 4231 | 計る | hakaru | ukur | 25201 |
+| 4232 | 計量 | ji liang jiliang | ukur | 18304 |
+| 4233 | 記号 | ji hao jihao | gejala | 7760 |
+| 4234 | 記法 | ji fa jifa | notasi | 33937 |
+| 4235 | 記載 | ji zai jizai | deskripsi | 1774 |
+| 4236 | 記述 | ji shu jishu | deskripsi | 3954 |
+| 4237 | 訛り | namari | idiom | 16911 |
+| 4238 | 訪ねる | tazuneru | kunjung | 17803 |
+| 4239 | 訪れる | otozureru | kunjung | 5138 |
+| 4240 | 訪問 | fang wen fangwen | kunjungan | 2484 |
+| 4241 | 設立 | she li sheli | yayasan | 2896 |
+| 4242 | 設置 | she zhi shezhi | yayasan | 1125 |
+| 4243 | 許し | yurushi | grasi | 1973 |
+| 4244 | 訳文 | yi wen | terjemahan | 39062 |
+| 4245 | 訴える | uttaeru | menuntut | 7154 |
+| 4246 | 訴訟 | su song susong | litigasi | 2705 |
+| 4247 | 診察 | zhen cha zhencha | pemeriksaan | 8671 |
+| 4248 | 診断 | zhen duan zhenduan | diagnosis | 1851 |
+| 4249 | 診療 | zhen liao zhenliao | pemeriksaan | 4978 |
+| 4250 | 証人 | zheng ren | saksi | 7395 |
+| 4251 | 証拠 | zheng ju | bukti | 1465 |
+| 4252 | 証明 | zheng ming | pengesahan | 1367 |
+| 4253 | 評価 | ping si | evaluasi | 497 |
+| 4254 | 評判 | ping pan pingpan | reputasi | 3329 |
+| 4255 | 詠唱 | yong chang | aria | 24009 |
+| 4256 | 試合 | shi he shihe | pertandingan | 727 |
+| 4257 | 詩篇 | shi pian shipian | mazmur | 36216 |
+| 4258 | 話し手 | hanashite | penutur | 49270 |
+| 4259 | 誇らしい | hokorashii | bangga | 17555 |
+| 4260 | 認定 | ren ding rending | akreditasi | 1698 |
+| 4261 | 認証 | ren zheng | sertifikat | 3804 |
+| 4262 | 誓い | chikai | sumpah | 7515 |
+| 4263 | 誕生 | dan sheng dansheng | kelahiran | 631 |
+| 4264 | 誘い | sasoi | undangan | 6317 |
+| 4265 | 誘う | sasou | mengundang | 7155 |
+| 4266 | 誘因 | you yin youyin | insentif | 38594 |
+| 4267 | 誘導体 | you dao ti youdaoti you daoti youdao ti | turunan | 23690 |
+| 4268 | 誘惑 | you huo youhuo | penggodaan | 4741 |
+| 4269 | 語義 | yu yi yuyi | definisi | 48808 |
+| 4270 | 誤差 | wu cha wucha | kesalahan | 10319 |
+| 4271 | 誤解 | wu jie wujie | kesalahpahaman | 3194 |
+| 4272 | 読み上げる | yomiageru | baca | 29842 |
+| 4273 | 読み物 | yomimono | bacaan | 22563 |
+| 4274 | 読む | yomu | baca | 934 |
+| 4275 | 読書 | du shu | kemampuan membaca | 4269 |
+| 4276 | 読点 | du dian | koma | 63059 |
+| 4277 | 読者 | du zhe | pembaca | 3263 |
+| 4278 | 誰 | dare | siapa | 136 |
+| 4279 | 課外 | ke wai kewai | ekstrakurikuler | 22564 |
+| 4280 | 課税 | ke shui keshui | perpajakan | 7762 |
+| 4281 | 課題 | ke ti keti | pekerjaan rumah | 2014 |
+| 4282 | 調べ | shirabe | melodi | 650 |
+| 4283 | 調和 | diao he | keselarasan | 8672 |
+| 4284 | 調節 | diao jie diaojie | akomodasi | 7892 |
+| 4285 | 談話 | tan hua tanhua | percakapan | 12459 |
+| 4286 | 請願 | qing yuan qingyuan | petisi | 24603 |
+| 4287 | 論評 | lun ping lunping | komentar | 24908 |
+| 4288 | 論題 | lun ti lunti | disertasi | 48349 |
+| 4289 | 謀叛 | mou pan moupan | pemberontakan | 76120 |
+| 4290 | 謀殺 | mou sha mousha | pembunuhan | 39916 |
+| 4291 | 講堂 | jiang tang jiangtang | auditorium | 24293 |
+| 4292 | 講師 | jiang shi jiangshi | dosen | 3012 |
+| 4293 | 講演 | jiang yan jiangyan | alamat | 4208 |
+| 4294 | 講義 | jiang yi jiangyi | kuliah | 4907 |
+| 4295 | 識別 | shi bie shibie | identifikasi | 6901 |
+| 4296 | 警官 | jing guan jingguan | polisi | 4119 |
+| 4297 | 警察 | jing cha jingcha | polisi | 498 |
+| 4298 | 警察官 | jing cha guan jingcha | polisi | 4908 |
+| 4299 | 警視 | jing shi jingshi | komisaris | 16914 |
+| 4300 | 議決 | yi jue yijue | resolusi | 18308 |
+| 4301 | 議長 | yi zhang yizhang | ketua | 4120 |
+| 4302 | 譲歩 | jouho | kompromi | 18310 |
+| 4303 | 譲渡 | jouto | tugas | 3448 |
+| 4304 | 讃える | tataeru | pujian | 31312 |
+| 4305 | 豚 | tun | babi | 1937 |
+| 4306 | 象牙 | xiang ya xiangya | gading | 19032 |
+| 4307 | 象限 | xiang xian xiangxian | kuadran | 54194 |
+| 4308 | 豪州 | hao zhou haozhou | australia | 24012 |
+| 4309 | 豪華 | hao hua haohua | anggun | 3393 |
+| 4310 | 負う | ou | tagih | 7893 |
+| 4311 | 負かす | makasu | mengalahkan | 34695 |
+| 4312 | 負け | make | kekalahan | 822 |
+| 4313 | 負ける | makeru | kalah | 4039 |
+| 4314 | 負け犬 | makeinu | pecundang | 21392 |
+| 4315 | 負債 | fu zhai fuzhai | utang | 9096 |
+| 4316 | 負担 | fu dan fudan | membebani | 1898 |
+| 4317 | 財団 | zaidan | yayasan | 6318 |
+| 4318 | 財布 | cai bu caibu | dompet | 2265 |
+| 4319 | 財政 | cai zheng caizheng | keuangan | 4040 |
+| 4320 | 貢ぎ | mitsugi | upeti | 32403 |
+| 4321 | 貧しい | mazushii | miskin | 7894 |
+| 4322 | 貧乏 | pin fa pinfa | kemiskinan | 7895 |
+| 4323 | 貧困 | pin kun pinkun | kemiskinan | 5054 |
+| 4324 | 貧血 | pin xue pinxue | anemia | 14839 |
+| 4325 | 貨物 | huo wu huowu | kargo | 5888 |
+| 4326 | 販売 | fan mai | penjualan | 339 |
+| 4327 | 貫通 | guan tong guantong | penetrasi | 9388 |
+| 4328 | 貯蓄 | zhu xu zhuxu | tabungan | 11927 |
+| 4329 | 貯金 | zhu jin zhujin | tabungan | 4541 |
+| 4330 | 貴い | toutoi | mulia | 52123 |
+| 4331 | 貴方 | gui fang guifang | kamu, engkau, kau, Anda | 1899 |
+| 4332 | 買い手 | kaite | pembeli | 16436 |
+| 4333 | 買い物 | kaimono | belanja | 2157 |
+| 4334 | 買う | kau | membeli | 668 |
+| 4335 | 買春 | mai chun maichun | prostitusi | 28147 |
+| 4336 | 費用 | fei yong feiyong | harga | 2536 |
+| 4337 | 賃金 | lin jin | gaji | 5055 |
+| 4338 | 資格 | zi ge zige | kualifikasi | 1735 |
+| 4339 | 資源 | zi yuan ziyuan | sumber daya | 3265 |
+| 4340 | 資質 | zi zhi zizhi | watak | 11026 |
+| 4341 | 資金 | zi jin zijin | dana | 1467 |
+| 4342 | 賞与 | shang yu shangyu | insentif | 26509 |
+| 4343 | 賞賛 | shang zan | pujian | 8031 |
+| 4344 | 賠償 | pei chang peichang | relief | 4448 |
+| 4345 | 質量 | zhi liang zhiliang | misa | 7160 |
+| 4346 | 賭場 | du chang duchang | kasino | 42444 |
+| 4347 | 購入 | gou ru gouru | pembelian | 775 |
+| 4348 | 購読 | gou du | abonemen | 7397 |
+| 4349 | 購買 | gou mai goumai | pembelian | 10321 |
+| 4350 | 贅沢 | zeitaku | kemewahan | 4449 |
+| 4351 | 赤 | chi | merah | 916 |
+| 4352 | 赤い | akai | merah | 2105 |
+| 4353 | 赤ちゃん | akachan | bayi | 1975 |
+| 4354 | 赤ん坊 | akambou | bayi | 9852 |
+| 4355 | 赤外線 | chi wai xian chiwaixian chi waixian chiwai xian | inframerah | 10176 |
+| 4356 | 赤子 | chi zi chizi | bayi | 18565 |
+| 4357 | 赤字 | chi zi chizi | defisit | 6104 |
+| 4358 | 赤毛 | chi mao chimao | jahe | 18566 |
+| 4359 | 赤痢 | chi li chili | disentri | 45168 |
+| 4360 | 赤銅 | chi tong chitong | tembaga | 50726 |
+| 4361 | 赤面 | chi mian chimian | tersipu | 19034 |
+| 4362 | 赦免 | she mian shemian | grasi | 42445 |
+| 4363 | 起こる | okoru | terjadi | 2159 |
+| 4364 | 起る | okoru | terjadi | 44238 |
+| 4365 | 起伏 | qi fu qifu | membengkak | 25206 |
+| 4366 | 起業 | qi ye qiye | kewirausahaan | 6669 |
+| 4367 | 起訴 | qi su qisu | dakwaan | 4980 |
+| 4368 | 超える | koeru | melampaui | 2160 |
+| 4369 | 超新星 | chao xin xing chaoxinxing chao xinxing chaoxin xing | supernova | 18314 |
+| 4370 | 越える | koeru | melampaui | 7399 |
+| 4371 | 趨勢 | qu shi qushi | kecenderungan | 39923 |
+| 4372 | 足 | zu | kaki | 445 |
+| 4373 | 足す | tasu | tambah | 17127 |
+| 4374 | 足取り | ashidori | langkah | 21394 |
+| 4375 | 足首 | zu shou zushou | pergelangan kaki | 9853 |
+| 4376 | 距離 | ju li juli | jarak | 1159 |
+| 4377 | 跡取り | atotori | pewaris | 37008 |
+| 4378 | 跪く | hizamazuku | berlutut | 61359 |
+| 4379 | 路地 | lu di | gang | 11357 |
+| 4380 | 路線 | lu xian luxian | rute | 2596 |
+| 4381 | 跳ぶ | tobu | melompat | 30570 |
+| 4382 | 跳躍 | tiao yue tiaoyue | lompatan | 25852 |
+| 4383 | 踊り | odori | tari | 3740 |
+| 4384 | 踊り子 | odoriko | penari | 22282 |
+| 4385 | 踊る | odoru | menari | 5141 |
+| 4386 | 蹴り | keri | tendangan | 5370 |
+| 4387 | 躊躇 | chou chu chouchu | keragu-raguan | 7274 |
+| 4388 | 躊躇う | tamerau | ragu | 39926 |
+| 4389 | 躓き | tsumazuki | perjalanan | 53650 |
+| 4390 | 躓く | tsumazuku | perjalanan | 56193 |
+| 4391 | 身代金 | shen dai jin daijin | tebusan | 17128 |
+| 4392 | 身分 | shen fen shenfen | keadaan | 4542 |
+| 4393 | 車両 | che liang | kendaraan | 2062 |
+| 4394 | 車体 | che ti cheti | karoseri | 9855 |
+| 4395 | 車庫 | che ku cheku | garasi | 12272 |
+| 4396 | 車掌 | che zhang chezhang | kondektur | 15984 |
+| 4397 | 車椅子 | che yi zi yizi | kursi roda | 9391 |
+| 4398 | 車輪 | che lun chelun | roda | 9856 |
+| 4399 | 車道 | che dao chedao | jalur | 12630 |
+| 4400 | 軍団 | gundan | legiun | 5371 |
+| 4401 | 軍曹 | jun cao | sersan | 11030 |
+| 4402 | 転生 | zhuan sheng | transmigrasi | 5891 |
+| 4403 | 軸受 | zhou shou zhoushou | bantalan | 39929 |
+| 4404 | 軽率 | zhi lv | ceroboh | 16439 |
+| 4405 | 輸入 | shu ru shuru | impor | 2660 |
+| 4406 | 輻射 | fu she fushe | radiasi | 52629 |
+| 4407 | 辛い | tsurai | pedas | 1593 |
+| 4408 | 辛党 | xin dang xindang | pemabuk | 70032 |
+| 4409 | 辛抱 | xin bao xinbao | kesabaran | 17816 |
+| 4410 | 辛抱強い | shimbou tsuyoi | sabar | 83993 |
+| 4411 | 辞任 | ci ren ciren | pengunduran diri | 5476 |
+| 4412 | 辞職 | ci zhi cizhi | pengunduran diri | 7648 |
+| 4413 | 辰巳 | chen si chensi | tenggara | 21692 |
+| 4414 | 農事 | nong shi nongshi | pertanian | 67654 |
+| 4415 | 農園 | nong yuan nongyuan | perkebunan | 11550 |
+| 4416 | 農村 | nong cun nongcun | pedesaan | 13599 |
+| 4417 | 農業 | nong ye nongye | pertanian | 3581 |
+| 4418 | 農民 | nong min nongmin | petani | 9534 |
+| 4419 | 農耕 | nong geng nonggeng | pertanian | 22574 |
+| 4420 | 迂闊 | yu kuo yukuo | ceroboh | 25540 |
+| 4421 | 近い | chikai | dekat | 759 |
+| 4422 | 近く | chikaku | dekat | 534 |
+| 4423 | 近付く | chikazuku | dekat | 24913 |
+| 4424 | 返事 | fan shi fanshi | balas | 2661 |
+| 4425 | 返信 | fan xin fanxin | jawab | 3334 |
+| 4426 | 返答 | fan da fanda | balas | 8387 |
+| 4427 | 述べる | noberu | kata | 10018 |
+| 4428 | 迷う | mayou | tersesat | 6106 |
+| 4429 | 迷惑 | mi huo mihuo | gangguan | 1508 |
+| 4430 | 追いかける | oikakeru | mengejar | 11195 |
+| 4431 | 追い詰める | oitsumeru | melacak | 15506 |
+| 4432 | 追う | ou | mengejar | 6428 |
+| 4433 | 追加 | zhui jia zhuijia | penambahan | 499 |
+| 4434 | 追憶 | zhui yi zhuiyi | memori | 23400 |
+| 4435 | 追跡 | zhui ji zhuiji | pengejaran | 5142 |
+| 4436 | 退却 | tui que tuique | mundur | 15069 |
+| 4437 | 退職 | tui zhi tuizhi | pensiun | 3135 |
+| 4438 | 逃げる | nigeru | kabur | 3197 |
+| 4439 | 逃亡 | tao wang taowang | desersi | 4825 |
+| 4440 | 逃避行 | tao bi xing taobi | hijrah | 38608 |
+| 4441 | 逆説 | ni shuo | paradoks | 29169 |
+| 4442 | 途中 | tu zhong tuzhong | inkomplet | 848 |
+| 4443 | 通信 | tong xin tongxin | komunikasi | 935 |
+| 4444 | 通信員 | tong xin yuan tongxin | koresponden | 71200 |
+| 4445 | 通夜 | tong ye tongye | bangun | 21698 |
+| 4446 | 通風 | tong feng tongfeng | ventilasi | 22576 |
+| 4447 | 速い | hayai | cepat | 4545 |
+| 4448 | 速く | hayaku | dengan cepat | 6430 |
+| 4449 | 速力 | su li suli | kelajuan | 40723 |
+| 4450 | 造幣局 | zao bi ju zaobiju zao biju zaobi ju | mint | 38203 |
+| 4451 | 造物主 | zao wu zhu zaowuzhu zao wuzhu zaowu zhu | pencipta | 86094 |
+| 4452 | 逢引 | feng yin fengyin | kencan | 69467 |
+| 4453 | 連想 | lian xiang lianxiang | asosiasi | 7520 |
+| 4454 | 連接 | lian jie lianjie | konjungsi | 64736 |
+| 4455 | 連立 | lian li lianli | koalisi | 14637 |
+| 4456 | 連絡 | lian luo lianluo | pesan | 446 |
+| 4457 | 連続 | lian xu | mata rantai | 1024 |
+| 4458 | 連鎖 | lian suo liansuo | mata rantai | 7897 |
+| 4459 | 連隊 | lian dui liandui | resimen | 14419 |
+| 4460 | 週刊 | zhou kan zhoukan | mingguan | 3200 |
+| 4461 | 週末 | zhou mo zhoumo | akhir pekan | 2433 |
+| 4462 | 進化 | jin hua jinhua | evolusi | 1557 |
+| 4463 | 遅らせる | okuraseru | keterlambatan | 22006 |
+| 4464 | 遅れ | okure | keterlambatan | 1595 |
+| 4465 | 遅延 | chi yan | keterlambatan | 6107 |
+| 4466 | 遊ぶ | asobu | main, bermain | 3396 |
+| 4467 | 遊戯 | you hu | permainan | 7164 |
+| 4468 | 遊撃 | you ji | gerilya | 26513 |
+| 4469 | 遊郭 | you guo youguo | lokalisasi | 33207 |
+| 4470 | 運勢 | yun shi yunshi | keberuntungan | 14002 |
+| 4471 | 運送 | yun song yunsong | logistik | 8969 |
+| 4472 | 過去 | guo qu guoqu | masa lalu | 474 |
+| 4473 | 過敏 | guo min guomin | tender | 14845 |
+| 4474 | 過程 | guo cheng guocheng | proses | 3201 |
+| 4475 | 道 | dao | jalan | 358 |
+| 4476 | 道化 | dao hua daohua | badut | 25858 |
+| 4477 | 道化師 | dao hua shi daohuashi dao huashi daohua shi | badut | 26190 |
+| 4478 | 道場 | dao chang daochang | dojo | 10689 |
+| 4479 | 道標 | dao biao daobiao | plang | 32419 |
+| 4480 | 道筋 | dao jin | rute | 19298 |
+| 4481 | 達成 | da cheng dacheng | realisasi | 1510 |
+| 4482 | 遠い | tooi | jauh | 2708 |
+| 4483 | 遠征 | yuan zheng yuanzheng | ekspedisi | 4826 |
+| 4484 | 遣り取り | yaritori | komunikasi | 64185 |
+| 4485 | 適当 | shi dang shidang | sesuai | 1977 |
+| 4486 | 適応 | shi ying | aklimatisasi | 5670 |
+| 4487 | 遮断 | zhe duan zheduan | blokade | 7898 |
+| 4488 | 選り抜き | erinuki | elite | 79926 |
+| 4489 | 選任 | xuan ren xuanren | pemilihan | 20115 |
+| 4490 | 選出 | xuan chu xuanchu | pemilihan | 7767 |
+| 4491 | 選手権 | senshuken | kejuaraan | 4372 |
+| 4492 | 選挙 | xuan ju | pemilihan | 601 |
+| 4493 | 遺伝 | yi yun | hereditas | 5770 |
+| 4494 | 遺伝子 | yi yun zi | gen | 2709 |
+| 4495 | 遺憾 | yi han yihan | maaf | 16206 |
+| 4496 | 遺書 | yi shu yishu | wasiat | 14639 |
+| 4497 | 遺産 | yi chan | warisan | 2268 |
+| 4498 | 遺言 | yi yan yiyan | wasiat | 8147 |
+| 4499 | 避妊 | bi ren | kontrasepsi | 12848 |
+| 4500 | 還元 | hai yuan haiyuan | reduksi | 5062 |
+| 4501 | 邪魔 | xie mo xiemo | halangan | 1737 |
+| 4502 | 部署 | bu shu bushu | stasiun | 6673 |
+| 4503 | 部門 | bu men bumen | departemen | 2664 |
+| 4504 | 部隊 | bu dui budui | legiun | 1738 |
+| 4505 | 部首 | bu shou bushou | radikal | 33208 |
+| 4506 | 郵便 | you bian youbian | pos | 3449 |
+| 4507 | 都会 | dou hui | kota | 5063 |
+| 4508 | 都道府県 | to dou fu ken | prefektur | 5212 |
+| 4509 | 配置 | pei zhi peizhi | konfigurasi | 2269 |
+| 4510 | 配達 | pei da peida | ongkir | 4546 |
+| 4511 | 酒好き | sakezuki | peminum | 32839 |
+| 4512 | 酔う | you | mabuk | 14847 |
+| 4513 | 酔っ払い | yopparai | mabuk | 11034 |
+| 4514 | 酔っ払う | yopparau | mabuk | 38614 |
+| 4515 | 酵母 | jiao mu jiaomu | ragi | 16207 |
+| 4516 | 酵素 | jiao su jiaosu | enzim | 4910 |
+| 4517 | 酸っぱい | suppai | asam | 24920 |
+| 4518 | 醜い | minikui | odoh | 9540 |
+| 4519 | 醤油 | jiang you | kecap | 4043 |
+| 4520 | 醬油 | jiang you jiangyou | kecap | 89655 |
+| 4521 | 重い | omoi | berat | 2597 |
+| 4522 | 重り | omori | pemberat | 37393 |
+| 4523 | 重圧 | zhong ya | tekanan | 25862 |
+| 4524 | 重要 | zhong yao zhongyao | penting | 394 |
+| 4525 | 重視 | zhong shi zhongshi | hormat | 3017 |
+| 4526 | 野党 | ye dang yedang | oposisi | 5672 |
+| 4527 | 野心 | ye xin yexin | ambisi | 12467 |
+| 4528 | 野次馬 | ye ci ma yeci | acak | 26843 |
+| 4529 | 野獣 | ye shou | buas | 7651 |
+| 4530 | 野球 | ye qiu yeqiu | bisbol | 892 |
+| 4531 | 量る | hakaru | ukur | 44711 |
+| 4532 | 量子 | liang zi liangzi | kuantum | 9102 |
+| 4533 | 金メダル | kin medaru | medali emas | 9103 |
+| 4534 | 金利 | jin li jinli | suku bunga | 6559 |
+| 4535 | 金属 | jin shu jinshu | logam | 2711 |
+| 4536 | 金持ち | kanemochi | berkecukupan | 3018 |
+| 4537 | 金星 | jin xing jinxing | venus | 15992 |
+| 4538 | 金曜 | jin yao jinyao | jumat | 3886 |
+| 4539 | 金曜日 | jin yao ri jinyaori jin yaori jinyao ri | jumat | 3671 |
+| 4540 | 金槌 | jin chui jinchui | palu | 48824 |
+| 4541 | 金髪 | jin fa | pirang | 6218 |
+| 4542 | 金魚 | jin yu jinyu | ikan mas | 9105 |
+| 4543 | 金魚鉢 | jin yu bo | akuarium | 46520 |
+| 4544 | 針金 | zhen jin zhenjin | kawat | 23405 |
+| 4545 | 釣り | tsuri | memancing | 2900 |
+| 4546 | 釣り場 | tsuriba | pemancingan | 39939 |
+| 4547 | 釣る | tsuru | memancing | 20649 |
+| 4548 | 鈍い | nibui | tumpul | 19568 |
+| 4549 | 鉄砲 | zhi pao | pistol | 18069 |
+| 4550 | 鉱夫 | kuang fu | penambang | 37396 |
+| 4551 | 鉱山 | kuang shan | tambang | 7769 |
+| 4552 | 鉱業 | kuang ye | pertambangan | 30960 |
+| 4553 | 鉱石 | kuang shi | bijih | 19836 |
+| 4554 | 銀器 | yin qi yinqi | perak | 94118 |
+| 4555 | 銀河 | yin he yinhe | galaksi | 5296 |
+| 4556 | 銀色 | yin se yinse | perak | 16697 |
+| 4557 | 銀行 | yin xing yinxing | bank | 760 |
+| 4558 | 銀貨 | yin huo yinhuo | perak | 19837 |
+| 4559 | 銃声 | chong sheng | laporan | 27542 |
+| 4560 | 銃弾 | chong dan | peluru | 12279 |
+| 4561 | 銅貨 | tong huo tonghuo | tembaga | 34712 |
+| 4562 | 銅鑼 | tong luo tongluo | gong | 50740 |
+| 4563 | 鋭い | surudoi | tajam | 8037 |
+| 4564 | 鋼鉄 | gang zhi | baja | 13208 |
+| 4565 | 錆びる | sabiru | karat | 54708 |
+| 4566 | 錠前 | ding qian | kunci | 39527 |
+| 4567 | 錦鯉 | jin li | koi | 47943 |
+| 4568 | 錬金術 | lian jin shu jinshu | alkimia | 8681 |
+| 4569 | 錯体 | cuo ti cuoti | kompleks | 50741 |
+| 4570 | 録音 | lu yin | rekaman | 3203 |
+| 4571 | 鍍金 | du jin dujin | pelapisan | 68284 |
+| 4572 | 長い | nagai | panjang | 761 |
+| 4573 | 長女 | zhang nv | anak sulung | 8267 |
+| 4574 | 長官 | zhang guan | menteri | 2387 |
+| 4575 | 長寿 | zhang shou | panjang umur | 9703 |
+| 4576 | 長月 | zhang yue | september | 39529 |
+| 4577 | 長男 | zhang nan | anak sulung | 5482 |
+| 4578 | 長老 | zhang lao | tetua | 13608 |
+| 4579 | 長靴 | zhang xue | bot | 22017 |
+| 4580 | 門徒 | men tu mentu | murid | 59274 |
+| 4581 | 閉じ込める | tojikomeru | memenjarakan | 28829 |
+| 4582 | 閉経 | heikei | menopause | 35131 |
+| 4583 | 間違う | machigau | salah | 18074 |
+| 4584 | 関数 | guan shu guanshu | fungsi | 5773 |
+| 4585 | 関東 | guan dong guandong | manchuria | 1940 |
+| 4586 | 関税 | guan shui guanshui | bea | 9107 |
+| 4587 | 関連付ける | kanren tsukeru | mengaitkan | 40731 |
+| 4588 | 閾値 | yu zhi | ambang | 29532 |
+| 4589 | 闘う | tatakau | kelahi, berkelahi | 12852 |
+| 4590 | 闘争 | dou zheng | ulet | 7652 |
+| 4591 | 防御 | fang yu fangyu | pertahanan | 4548 |
+| 4592 | 防護 | fang hu fanghu | perlindungan | 10505 |
+| 4593 | 降りる | oriru | turun | 8542 |
+| 4594 | 降ろす | orosu | turun | 27855 |
+| 4595 | 降雪 | jiang xue jiangxue | salju | 29176 |
+| 4596 | 限界 | xian jie xianjie | batas | 2165 |
+| 4597 | 陛下 | bi xia bixia | yang mulia | 7407 |
+| 4598 | 院生 | yuan sheng yuansheng | pascasarjana | 26200 |
+| 4599 | 陣痛 | zhen tong zhentong | kontraksi | 26201 |
+| 4600 | 除く | nozoku | kecuali | 3452 |
+| 4601 | 除去 | chu qu chuqu | penghapusan | 5898 |
+| 4602 | 除外 | chu wai chuwai | pengecualian | 7031 |
+| 4603 | 陪審 | pei shen peishen | juri | 19841 |
+| 4604 | 陰影 | yin ying yinying | bayangan | 32033 |
+| 4605 | 陳述 | chen shu | pernyataan | 22291 |
+| 4606 | 陶器 | tao qi taoqi | keramik | 14004 |
+| 4607 | 陶磁 | tao ci taoci | porselen | 42064 |
+| 4608 | 陽子 | yang zi yangzi | proton | 11754 |
+| 4609 | 階段 | jie duan jieduan | tangga | 3084 |
+| 4610 | 随筆 | sui bi suibi | esai | 36633 |
+| 4611 | 隕石 | yun shi yunshi | meteorit | 11039 |
+| 4612 | 隠れる | kakureru | bersembunyi | 14425 |
+| 4613 | 隠元 | yin yuan | kacang | 68292 |
+| 4614 | 隠匿 | yin ni | kerahasiaan | 28460 |
+| 4615 | 隠蔽 | yin bi | kerahasiaan | 8394 |
+| 4616 | 隠語 | yin yu | jargon | 23133 |
+| 4617 | 雀蜂 | que feng | tawon | 91847 |
+| 4618 | 集まる | atsumaru | berkumpul | 3336 |
+| 4619 | 集会 | ji hui jihui | unjuk rasa | 4046 |
+| 4620 | 集合 | ji he jihe | kelas | 2487 |
+| 4621 | 集落 | ji luo jiluo | kampung | 8544 |
+| 4622 | 雇う | yatou | mempekerjakan | 12854 |
+| 4623 | 雌牛 | ci niu ciniu | sapi | 57769 |
+| 4624 | 雑炊 | za chui | bubur | 28461 |
+| 4625 | 雑誌 | za zhi | majalah | 1161 |
+| 4626 | 雛形 | chu xing chuxing | templat | 35135 |
+| 4627 | 離れる | hanareru | berangkat | 7032 |
+| 4628 | 離婚 | li hun lihun | perceraian | 2390 |
+| 4629 | 離散 | li san lisan | diaspora | 31666 |
+| 4630 | 難問 | nan wen nanwen | tebakan | 21409 |
+| 4631 | 難局 | nan ju nanju | selat | 50279 |
+| 4632 | 難民 | nan min nanmin | pengungsi | 6002 |
+| 4633 | 雨 | yu | hujan | 893 |
+| 4634 | 雪 | xue | salju | 1226 |
+| 4635 | 雰囲気 | funiki | suasana | 1126 |
+| 4636 | 雲 | yun | awan | 3205 |
+| 4637 | 雷魚 | lei yu leiyu | gabus | 73636 |
+| 4638 | 電位 | dian wei dianwei | potensi | 33597 |
+| 4639 | 電気 | denki | listrik | 1077 |
+| 4640 | 電波 | dian bo dianbo | sinyal | 3206 |
+| 4641 | 電源 | dian yuan dianyuan | sakelar | 2666 |
+| 4642 | 電灯 | dian deng diandeng | lampu | 11936 |
+| 4643 | 電算 | dian suan diansuan | komputer | 57231 |
+| 4644 | 電脳 | dian nao | komputer | 12282 |
+| 4645 | 需要 | xu yao xuyao | permintaan | 2853 |
+| 4646 | 霊験 | reigen | mukjizat | 56735 |
+| 4647 | 霜月 | shuang yue | november | 35137 |
+| 4648 | 霧 | wu | kabut | 6112 |
+| 4649 | 霧雨 | wu yu wuyu | gerimis | 38626 |
+| 4650 | 露西亜 | lu xi ya luxi | rusia | 74242 |
+| 4651 | 青少年 | qing shao nian qingshaonian qing shaonian qingshao nian | pemuda | 11755 |
+| 4652 | 青年 | qing nian qingnian | pemuda | 4375 |
+| 4653 | 青春 | qing chun qingchun | pemuda | 3337 |
+| 4654 | 静的 | jing de | statis | 24928 |
+| 4655 | 非凡 | fei fan feifan | tunggal | 32437 |
+| 4656 | 非常時 | fei chang shi feichang | darurat | 19315 |
+| 4657 | 非難 | fei nan feinan | tuduhan | 3338 |
+| 4658 | 面接 | mian jie mianjie | temu duga | 3270 |
+| 4659 | 面汚し | tsurayogoshi | malu | 50753 |
+| 4660 | 面積 | mian ji mianji | matra | 4276 |
+| 4661 | 面談 | mian tan miantan | wawancara | 11042 |
+| 4662 | 革命 | ge ming geming | revolusi | 2018 |
+| 4663 | 靴下 | xue xia xuexia | kaus kaki | 6329 |
+| 4664 | 音域 | yin yu yinyu | kisaran | 22585 |
+| 4665 | 音楽 | yin le | musik | 460 |
+| 4666 | 音源 | yin yuan yinyuan | penyintesis | 4745 |
+| 4667 | 音符 | yin fu yinfu | not | 18817 |
+| 4668 | 響き | hibiki | bunyi | 5775 |
+| 4669 | 響く | hibiku | gema | 9258 |
+| 4670 | 頂上 | ding shang dingshang | atas | 10185 |
+| 4671 | 頂点 | ding dian dingdian | zenit | 8395 |
+| 4672 | 順位 | shun wei shunwei | peringkat | 3961 |
+| 4673 | 順守 | shun shou shunshou | kepatuhan | 29866 |
+| 4674 | 順法 | shun fa shunfa | kepatuhan | 56738 |
+| 4675 | 預金 | yu jin yujin | akun bank | 7033 |
+| 4676 | 領事 | ling shi lingshi | konsul | 24026 |
+| 4677 | 領事館 | ling shi guan lingshiguan ling shiguan lingshi guan | konsulat | 20126 |
+| 4678 | 領域 | ling yu lingyu | kawasan | 2667 |
+| 4679 | 頭 | tou | kepala | 202 |
+| 4680 | 頭頂 | tou ding touding | mahkota | 18328 |
+| 4681 | 頭髪 | tou fa | rambut | 17831 |
+| 4682 | 頷く | unazuku | mengangguk | 44718 |
+| 4683 | 頻度 | pin du pindu | frekuensi | 5377 |
+| 4684 | 題名 | ti ming timing | judul | 9866 |
+| 4685 | 題材 | ti cai ticai | bahan | 8150 |
+| 4686 | 題目 | ti mu timu | judul | 25555 |
+| 4687 | 顔料 | yan liao | pewarna | 24930 |
+| 4688 | 顕微鏡 | xian wei jing | mikroskop | 14647 |
+| 4689 | 願い | negai | minta | 2488 |
+| 4690 | 類人猿 | lei ren yuan renyuan | kera | 32438 |
+| 4691 | 類似 | lei shi leishi | analogi | 5899 |
+| 4692 | 類型 | lei xing leixing | mengetik | 24630 |
+| 4693 | 類推 | lei tui leitui | analogi | 33599 |
+| 4694 | 類比 | lei bi leibi | analogi | 91853 |
+| 4695 | 風 | feng | angin | 359 |
+| 4696 | 風俗 | feng su fengsu | adat | 2785 |
+| 4697 | 風力 | feng li fengli | angin | 15286 |
+| 4698 | 風土 | feng tu fengtu | iklim | 17358 |
+| 4699 | 風変わり | fuugawari | tunggal | 27554 |
+| 4700 | 風景 | feng jing fengjing | lanskap | 3453 |
+| 4701 | 飛び越す | tobikosu | melompat | 95629 |
+| 4702 | 飛び道具 | tobi dougu | amunisi | 36244 |
+| 4703 | 飛び降りる | tobioriru | melompat | 29180 |
+| 4704 | 飛ぶ | tobu | terbang | 3674 |
+| 4705 | 飛蝗 | fei huang feihuang | belalang | 92586 |
+| 4706 | 飛行 | fei xing feixing | penerbangan | 2715 |
+| 4707 | 食い違い | kuichigai | kesenjangan | 29541 |
+| 4708 | 食う | kuu | makan, memakan | 3888 |
+| 4709 | 食べる | taberu | makan, memakan | 826 |
+| 4710 | 飢え | ue | lapar | 5488 |
+| 4711 | 飢餓 | ji e ji'e | lapar | 15514 |
+| 4712 | 飲み屋 | nomiya | bar | 15086 |
+| 4713 | 飲み物 | nomimono | minuman | 4211 |
+| 4714 | 飲む | nomu | minum, meminum | 996 |
+| 4715 | 飲兵衛 | yin bing wei yinbingwei yin bingwei yinbing wei | pemabuk | 75471 |
+| 4716 | 飲料 | yin liao yinliao | minuman | 5379 |
+| 4717 | 養う | yashinau | menunjang | 14648 |
+| 4718 | 養子 | yang zi yangzi | anak angkat | 8153 |
+| 4719 | 饂飩 | wen tun | udon | 63103 |
+| 4720 | 首輪 | shou lun shoulun | kerah | 10699 |
+| 4721 | 首都 | shou du shoudu | ibu kota | 3454 |
+| 4722 | 首飾り | kubikazari | kalung | 29871 |
+| 4723 | 香木 | xiang mu xiangmu | cendana | 64768 |
+| 4724 | 香水 | xiang shui xiangshui | parfum | 7035 |
+| 4725 | 香港 | xiang gang xianggang | hong kong | 3530 |
+| 4726 | 香菜 | xiang cai xiangcai | ketumbar | 21163 |
+| 4727 | 香辛料 | xiang xin liao xiangxinliao xiang xinliao xiangxin liao | bumbu | 18079 |
+| 4728 | 馬 | ma | kuda | 776 |
+| 4729 | 馬車 | ma che mache | cikar | 9867 |
+| 4730 | 馬鈴薯 | ma ling shu lingshu | kentang | 60333 |
+| 4731 | 駱駝 | luo tuo luotuo | unta | 78018 |
+| 4732 | 騎士 | qi shi qishi | ksatria | 2668 |
+| 4733 | 騒がしい | sawagashii | ribut | 22846 |
+| 4734 | 騙る | kataru | menipu | 47464 |
+| 4735 | 驚き | odoroki | kejutan | 2065 |
+| 4736 | 骨 | gu | tulang | 1901 |
+| 4737 | 骨子 | gu zi guzi | zat | 38227 |
+| 4738 | 骨折 | gu zhe guzhe | fraktur | 5900 |
+| 4739 | 骨抜き | honenuki | mutilasi | 24032 |
+| 4740 | 骨組み | honegumi | kerangka | 34338 |
+| 4741 | 骨董 | gu dong gudong | antik | 12856 |
+| 4742 | 高分子 | gao fen zi gaofenzi gao fenzi gaofen zi | polimer | 27864 |
+| 4743 | 高利 | gao li gaoli | riba | 57781 |
+| 4744 | 高温 | gao wen gaowen | tinggi | 9547 |
+| 4745 | 高砂 | gao sha gaosha | taiwan | 21414 |
+| 4746 | 髪の毛 | kaminoke | rambut | 3590 |
+| 4747 | 髪型 | fa xing | gaya rambut | 5146 |
+| 4748 | 鬱金 | yu jin | kunyit | 95637 |
+| 4749 | 魅力 | mei li meili | karisma | 1371 |
+| 4750 | 魚 | yu | ikan | 1403 |
+| 4751 | 魚雷 | yu lei yulei | torpedo | 8551 |
+| 4752 | 魚類 | yu lei yulei | ikan | 19850 |
+| 4753 | 鮮明 | xian ming xianming | pintar | 10874 |
+| 4754 | 鳥 | niao | burung | 1437 |
+| 4755 | 鳥類 | niao lei niaolei | burung | 20666 |
+| 4756 | 鳴り物 | narimono | instrumen | 58295 |
+| 4757 | 鶏卵 | ji luan | telur | 35877 |
+| 4758 | 鶏肉 | ji rou | ayam | 10509 |
+| 4759 | 麦酒 | mai jiu maijiu | bir | 46060 |
+| 4760 | 麻疹 | ma zhen mazhen | campak | 31352 |
+| 4761 | 麻酔 | ma zui | anestesi | 6911 |
+| 4762 | 麻雀 | ma que maque | mahyong | 5781 |
+| 4763 | 黄色 | huang se huangse | kuning | 3890 |
+| 4764 | 黄色い | kiiroi | kuning | 7171 |
+| 4765 | 黒 | hei | hitam | 651 |
+| 4766 | 黒い | kuroi | hitam | 2598 |
+| 4767 | 黒人 | hei ren | negro | 3676 |
+| 4768 | 黒子 | hei zi | negro | 13416 |
+| 4769 | 黒色 | hei se | hitam | 14432 |
+| 4770 | 黙示 | mo shi | wahyu | 47958 |
+| 4771 | 黙示録 | mo shi lu | wahyu | 12475 |
+| 4772 | 鼻 | bi | hidung | 1821 |
+| 4773 | 鼻水 | bi shui bishui | ingus | 13218 |
+| 4774 | 鼻血 | bi xue bixue | mimisan | 13805 |

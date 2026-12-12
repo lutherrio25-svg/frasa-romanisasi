@@ -36,3 +36,9 @@ Selain itu: **klasifikasi jenis kata** (kata/nama/merek) = tugas lapisan ini.
 > +7.594 entri dari gloss/pos Wiktionary); **POS mesin 4 bahasa SEA belum ada**
 > (tagger terpasang: Kiwi ko · fugashi ja · sisa = heuristik) — menunggu
 > tagger km/lo/my/tet yang layak, bukan dipaksakan.
+
+> **Ditambah 2026-12-13** [bisa direvisi penutur]: `normalisasi-indonesian.json`
+> [bahasa Indonesia sehari-hari -> baku: lo/gue/nggak/aja — supaya input tak kaku]
+> + `sinonim-indonesian.json` [sinonim & register: santai/lirik — supaya output
+> tak kaku]. Keduanya dibaca mesin; kunci Indonesia di bank 01 mengisi kolom
+> Arti dengan alternatif gaya dari sini.

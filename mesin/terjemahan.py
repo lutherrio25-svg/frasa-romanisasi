@@ -864,6 +864,10 @@ def _reorder(kode, kata, target="id"):
             frasa.append(("N", [kata[i]]))
             i += 1
         elif g == "kata keterangan":
+            if i + 1 < len(kata) and kata[i + 1][0] == "kata sifat":
+                frasa.append(("NP", [kata[i], kata[i + 1]]))   # 'sangat indah' utuh
+                i += 2
+                continue
             frasa.append(("K", [kata[i]]))
             i += 1
         elif g in ("kata kerja", "kata bantu"):
@@ -929,6 +933,31 @@ VERBA_ID = {"minum", "makan", "pergi", "datang", "tidur", "bekerja", "belajar",
             "melihat", "mendengar", "berbicara", "memasak", "membeli", "membaca",
             "menulis", "berlari", "terbang", "bernyanyi", "menari", "mencintai",
             "tahu", "mau", "ingin", "bisa", "harus", "perlu"}
+_ID_DATA = None
+def _id_data():
+    """{normalisasi, sinonim} utk bahasa Indonesia — sumber: 04-tata-bahasa/
+    normalisasi-indonesian.json + sinonim-indonesian.json [boleh direvisi penutur]."""
+    global _ID_DATA
+    if _ID_DATA is not None:
+        return _ID_DATA
+    h = {"norm": {}, "buang": (), "sin": {}}
+    dasar = os.path.join(KAMUS, "04-tata-bahasa")
+    try:
+        d = json.load(io.open(os.path.join(dasar, "normalisasi-indonesian.json"), encoding="utf-8"))
+        for k in ("kata_ganti", "negasi", "kata_umum"):
+            h["norm"].update(d.get(k, {}))
+        h["buang"] = tuple(d.get("partikel_buang", ()))
+    except Exception:
+        pass
+    try:
+        d = json.load(io.open(os.path.join(dasar, "sinonim-indonesian.json"), encoding="utf-8"))
+        h["sin"] = d.get("sinonim", {})
+    except Exception:
+        pass
+    _ID_DATA = h
+    return h
+
+
 _BALIK = {}
 def _muat_balik(target):
     """BANK TERBALIK: {kata Indonesia -> kata target} dari arti bank target
@@ -962,7 +991,9 @@ def _dari_id(teks, target):
     menurut POLA_TARGET[target]. Nama tak dikenal TETAP utuh."""
     balik = _muat_balik(target)
     kelas = _balik_kelas(target)
+    _d = _id_data()
     toks = [w for w in re.findall(r"[^\W\d_]+", teks, flags=re.UNICODE)]
+    toks = [_d["norm"].get(w.lower(), w) for w in toks if w.lower() not in _d["buang"]]
     bank, _l, _k, _p, pos_id, _pi = muat("id")
     kata = []
     for w in toks:
@@ -1109,6 +1140,11 @@ def _poles_en(kalimat: str) -> str:
             if w.lower() in VERBA and not w.endswith("s"):
                 kata[i] = w + "s"
                 break
+    # negasi Inggris: sisipkan 'do/does' sebelum 'not' ['I not want' -> 'I do not want']
+    if "not" in kata:
+        i_not = kata.index("not")
+        if i_not > 0 and kata[i_not - 1].lower() not in ("do", "does", "did", "will", "can", "would", "could", "should", "have", "has", "had"):
+            kata.insert(i_not, "do")
     keluar = " ".join(kata)
     if keluar:
         keluar = keluar[0].upper() + keluar[1:]
@@ -1188,6 +1224,10 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             toks = tokenisasi(kode, baris)
             if kode == "en":
                 toks = _normalisasi_en(toks)
+            if kode == "id":
+                _d = _id_data()
+                toks = [_d["norm"].get(w.lower(), w) for w in toks
+                        if w.lower() not in _d["buang"]]
             if kode in ("ja", "zh", "ko"):
                 toks = _gabung_kata(kode, toks)   # segmenter melebih-pecah
             gols = _tag(kode, toks) if toks else []
@@ -1268,6 +1308,12 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     kata.append(("kata ganti", MILIK_EN[lw2]))
                     i += 1
                     continue
+            if kode == "id" and k.lower() in ("tidak", "bukan", "belum", "jangan"):
+                kata.append(("negasi", {"en": "not"}.get(target, k.lower()) if target == "en" else k.lower()))
+                i += 1
+                continue
+            if kode == "en":
+                lw2 = k.lower()
                 if lw2 in ("not", "no", "never", "nothing"):
                     kata.append(("negasi", {"not": "tidak", "no": "tidak",
                                             "never": "tidak pernah",
@@ -1421,6 +1467,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     titik.append((len(kata), opsi[:4]))
             _pilih_an = opsi[0]
             kata.append((g or "lain", _pilih_an))
+            if target == "id" and _id_data()["sin"].get(_pilih_an):
+                alt = [_pilih_an] + _id_data()["sin"][_pilih_an][:2]   # varian gaya
+                titik.append((len(kata) - 1, alt))
             if dup:                           # reduplikasi: keluar dua kali (gadis gadis)
                 kata.append((g or "lain", _pilih_an))
             _KONTEKS[:] = [_pilih_an]

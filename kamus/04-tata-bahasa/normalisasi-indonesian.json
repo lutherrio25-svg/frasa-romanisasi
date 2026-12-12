@@ -1,0 +1,35 @@
+{
+  "aturan": {
+    "isi": "normalisasi bahasa Indonesia sehari-hari -> bentuk baku [kelas tutup + kolokial]. Digunakan mesin utk MEMBACA input natural tanpa kaku; sumber: pemakaian umum penutur Indonesia — BOLEH direvisi/ditambah penutur",
+    "sumber": "pemakaian umum bahasa Indonesia lisan/urban 2026-12-13",
+    "cara_tambah": "tambah pasangan 'bentuk_sehari_hari': 'bentuk baku' — jangan menghapus pasangan lama"
+  },
+  "kata_ganti": {
+    "gue": "saya", "gw": "saya", "gua": "saya", "aku": "aku", "w": "kamu",
+    "loe": "kamu", "lo": "kamu", "elo": "kamu", "lu": "kamu", "ente": "kamu",
+    "kalian": "kalian", "dia": "dia", "doi": "dia", "beliau": "beliau"
+  },
+  "negasi": {
+    "nggak": "tidak", "gak": "tidak", "ngga": "tidak", "nda": "tidak", "ndak": "tidak",
+    "kagak": "tidak", "enggak": "tidak", "ngak": "tidak", "tak": "tidak",
+    "belum": "belum", "belom": "belum", "jangan": "jangan", "jgn": "jangan",
+    "bukan": "bukan", "bkn": "bukan"
+  },
+  "kata_umum": {
+    "aja": "saja", "doang": "saja", "cuma": "hanya", "cuman": "hanya",
+    "banget": "sekali", "bgt": "sekali", "kayak": "seperti", "kaya": "seperti",
+    "gimana": "bagaimana", "gmn": "bagaimana", "kenapa": "mengapa", "knapa": "mengapa",
+    "kalo": "kalau", "klo": "kalau", "klau": "kalau", "udah": "sudah", "uda": "sudah",
+    "gitu": "begitu", "gini": "begini", "ni": "ini", "tu": "itu",
+    "mau": "mau", "ingin": "ingin", "pengen": "ingin", "kepengen": "ingin",
+    "bisa": "bisa", "dpt": "dapat", "dapet": "dapat", "krn": "karena", "karna": "karena",
+    "jd": "jadi", "jg": "juga", "juga": "juga", "tp": "tapi", "tpi": "tapi",
+    "sm": "sama", "sama": "sama", "dg": "dengan", "dgn": "dengan", "utk": "untuk",
+    "bwt": "untuk", "udh": "sudah", "sdh": "sudah", "dr": "dari", "dri": "dari",
+    "ke": "ke", "di": "di", "d": "di", "pake": "pakai", "make": "pakai",
+    "liat": "lihat", "denger": "dengar", "ngomong": "bicara", "bilang": "bilang",
+    "makan": "makan", "minum": "minum", "tidur": "tidur", "kerja": "bekerja",
+    "skolah": "sekolah", "kuliah": "kuliah", "rumah": "rumah", "rmh": "rumah"
+  },
+  "partikel_buang": ["sih", "deh", "dong", "kok", "lah", "kah", "tuh", "nih", "yuk", "yok", "ya", "yah"]
+}

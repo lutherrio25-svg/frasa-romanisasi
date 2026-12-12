@@ -1,0 +1,32 @@
+{
+  "aturan": {
+    "isi": "sinonim & register Indonesia utk OUTPUT yang tidak kaku — pilihan gaya kata [baku/santai/lirik] yang boleh dipertimbangkan mesin. Sumber: padanan kandidat Wiktionary + pemakaian umum — BOLEH direvisi/ditambah penutur",
+    "cara_tambah": "tambah 'kata': ['alternatif1', 'alternatif2'] — alternatif PERTAMA = paling netral"
+  },
+  "sinonim": {
+    "saya": ["aku", "kami"], "aku": ["saya"], "kamu": ["engkau", "kau", "anda"],
+    "dia": ["ia", "beliau"], "kami": ["kita"], "mereka": ["para"],
+    "cantik": ["indah", "elok", "ayu"], "indah": ["cantik", "elok"],
+    "besar": ["agung", "raksasa"], "kecil": ["mungil", "mungil"],
+    "cepat": ["lekas", "segera"], "sedih": ["murung", "duka"], "gembira": ["senang", "riang", "bahagia"],
+    "cinta": ["kasih", "sayang"], "sayang": ["cinta", "kasih"], "kasih": ["cinta", "sayang"],
+    "makan": ["santap", "mengudap"], "minum": ["meneguk"], "tidur": ["tertidur", "lelap"],
+    "pergi": ["berangkat", "melangkah"], "datang": ["tiba", "hadir"],
+    "bicara": ["berkata", "mengucap", "berujar"], "kata": ["ucap", "tutur"],
+    "malam": ["senja", "petang"], "hari": ["siang"], "matahari": ["surya", "mentari"],
+    "bulan": ["purnama"], "bintang": ["gemintang"], "air": ["tirta"], "api": ["bara"],
+    "angin": ["bayu"], "hujan": ["rintik"], "laut": ["samudra", "samudera"],
+    "gunung": ["puncak"], "jalan": ["lintas", "nian"], "rumah": ["kediaman", "hunian"],
+    "lagu": ["nyanyian", "tembang"], "suara": ["vokal", "gaung"], "hati": ["kalbu", "sanubari"],
+    "jiwa": ["ruh", "nyawa"], "hidup": ["kehidupan"], "mati": ["wafat", "tiada"],
+    "teman": ["sahabat", "kawan", "karib"], "sahabat": ["teman", "kawan"],
+    "ibu": ["emak", "bunda"], "ayah": ["bapak", "papa"], "anak": ["putra", "putri"],
+    "tangan": ["jemari"], "mata": ["indra penglihatan"], "senyum": ["mesem", "tersenyum"],
+    "tangis": ["menangis", "sesenggukan"], "harapan": ["asa", "cita"], "asa": ["harapan"],
+    "mimpi": ["angan", "khayalan"], "kenangan": ["memori", "ingatan"], "rindu": ["kangin", "merindu"]
+  },
+  "register": {
+    "santai": {"saya": "aku", "tidak": "nggak", "sangat": "banget", "sudah": "udah", "tidak ada": "gak ada"},
+    "lirik": {"saya": "ku", "kamu": "kau", "cinta": "kasih", "malam": "senja", "matahari": "mentari"}
+  }
+}
