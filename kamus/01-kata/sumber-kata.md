@@ -88,3 +88,432 @@ Perapian:
   internal dide-duplikasi
 - hasil akhir: **audit 0 temuan** · uji_e2e SEMUA HIJAU · bank kerja
   (`<lang>-N.md`) TAK TERSENTUH (mesin membacanya langsung)
+
+## 4. Arsip sumber per bahasa (dari file yang digabung ke bank, 2026-12-12)
+
+> Semua kata kini hidup di `01-kata/<lang>-N.md` (campur semua sumber).
+> Bagian sumber+lisensi dari file lama diarsipkan di bawah.
+
+### chinese.md
+
+# Chinese — Mandarin (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Mandarin?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Hanzi (Hans/Hant)** — bukan Latin; baris biasa di lapisan kata (kolom metadata).
+
+## Sumber (diverifikasi2026-12-10)
+
+
+> Pinyin/kolom Latin di sumber = **romanisasi** — TIDAK disalin ke sini
+> (romanisasi = engine `frasa/*.py`, lapisan lain).
+
+##1. Swadesh 207 konsep (0 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (213.210 baris, 11 file, urut abjad, nomor lanjut)
+
+[`chinese-1.md`](chinese-1.md), [`chinese-2.md`](chinese-2.md), [`chinese-3.md`](chinese-3.md), [`chinese-4.md`](chinese-4.md), [`chinese-5.md`](chinese-5.md), [`chinese-6.md`](chinese-6.md), [`chinese-7.md`](chinese-7.md), [`chinese-8.md`](chinese-8.md), [`chinese-9.md`](chinese-9.md), [`chinese-10.md`](chinese-10.md), [`chinese-11.md`](chinese-11.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **213.210 baris** — urut abjad, 11 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 213.210** (mesin `../xx.py`) · **kolom Arti terisi 284** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 37.105 · typo 13 · tak-kamus 83.920
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### english-uk.md
+
+# English (UK) — British English (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang khas penutur Inggris (UK)?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+
+> **Hubungan dengan [`english.md`](english.md)**: bahasa yang sama (`en`).
+> Swadesh & frekuensi **dipakai bersama** di sana (tidak didobel di sini).
+> File ini berisi **yang khas UK**: kosakata glossary + pasangan perbedaan.
+
+## Sumber (diverifikasi2026-12-10)
+
+
+##1. Kosakata khas UK — 103 headword (mentah, tanpa definisi)
+
+
+##2. Istilah beda dengan AS — 6 pasangan
+
+
+##3. Ejaan beda — 59 pasangan (tabel UK/US)
+
+
+## Rekap (terverifikasi programatik)
+- Glosarium istilah khas Inggris-Britania: **168** baris (103 entri + pasangan)
+- Frekuensi/aliran = bersama [`english.md`](english.md) (file `english-1..7.md`)
+
+## Status
+- ✅ Selesai (2026-12-10): glosarium lengkap sesuai sumber
+- ⏳ Klasifikasi ragam/istilah → `04-tata-bahasa` (menyusul)
+
+### english.md
+
+# English (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Amerika (English)?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Latin** — kolom metadata biasa (tak ada pembagian latin/non-latin).
+
+## Sumber (diverifikasi2026-12-10)
+
+
+> Varian: sumber memuat bentuk umum Inggris (termasuk arkaik `thou`) —
+> American vs British (e.g. `color`/`colour`) tidak dibedakan di sini
+> (catatan ortografi = menyusul bila perlu). Label gramatikal sumber
+> `(masculine)` dsb. tidak disalin — hanya bentuk kata.
+
+##1. Swadesh 207 konsep (0 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (301.917 baris, 16 file, urut abjad, nomor lanjut)
+
+[`english-1.md`](english-1.md), [`english-2.md`](english-2.md), [`english-3.md`](english-3.md), [`english-4.md`](english-4.md), [`english-5.md`](english-5.md), [`english-6.md`](english-6.md), [`english-7.md`](english-7.md), [`english-8.md`](english-8.md), [`english-9.md`](english-9.md), [`english-10.md`](english-10.md), [`english-11.md`](english-11.md), [`english-12.md`](english-12.md), [`english-13.md`](english-13.md), [`english-14.md`](english-14.md), [`english-15.md`](english-15.md), [`english-16.md`](english-16.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **301.917 baris** — urut abjad, 16 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 0** (mesin `../xx.py`) · **kolom Arti terisi 214** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 8.811 · web 125 · typo 1.136 · pendek 8.016
+
+## Status
+- ⚠️ 1 token kalimat Tatoeba TIDAK dimasukkan = typo di sumber asli (`dictionnary`) — jujur dicatat
+
+
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### indonesian.md
+
+# Indonesian — Bahasa Indonesia (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Bahasa Indonesia?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Latin** — kolom metadata biasa.
+
+> **Bahasa lokal Indonesia**: **tidak ada lagi** di lapisan ini —
+> javanese · sundanese · buginese · makassarese · musi · betawi · osing
+> **dihapus** atas permintaan operator (2026-12-10) — tak ada di lapisan mana pun.
+
+## Sumber (diverifikasi2026-12-10)
+
+
+##1. Swadesh 207 konsep
+
+
+## 2. Daftar kata — BANK PENUH (30.053 baris, 2 file, urut abjad, nomor lanjut)
+
+[`indonesian-1.md`](indonesian-1.md), [`indonesian-2.md`](indonesian-2.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **30.053 baris** — urut abjad, 2 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 0** (mesin `../xx.py`) · **kolom Arti terisi 0** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 304 · web 65 · typo 7 · pendek 691
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ KBBI belum di-scrape (menyusul) — koreksi ejaan baku diterapkan di `03-arti-dan-bukti`
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### japanese.md
+
+# Japanese (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Jepang?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Kana (hiragana/katakana) + Kanji** — bukan Latin; tetap baris biasa di
+lapisan kata (tak ada pembagian latin/non-latin, sesuai keputusan struktur).
+
+## Sumber (diverifikasi2026-12-10)
+
+
+##1. Swadesh 207 konsep (5 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (160.898 baris, 9 file, urut abjad, nomor lanjut)
+
+[`japanese-1.md`](japanese-1.md), [`japanese-2.md`](japanese-2.md), [`japanese-3.md`](japanese-3.md), [`japanese-4.md`](japanese-4.md), [`japanese-5.md`](japanese-5.md), [`japanese-6.md`](japanese-6.md), [`japanese-7.md`](japanese-7.md), [`japanese-8.md`](japanese-8.md), [`japanese-9.md`](japanese-9.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **160.898 baris** — urut abjad, 9 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 160.864** (mesin `../xx.py`) · **kolom Arti terisi 167** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 49.439 · typo 6 · fragmen 4.635
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### korean.md
+
+# Korean (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Korea?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Hangul** — bukan Latin; baris biasa di lapisan kata (kolom metadata).
+
+## Sumber (diverifikasi2026-12-10)
+
+
+##1. Swadesh 207 konsep (0 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (26.968 baris, 2 file, urut abjad, nomor lanjut)
+
+[`korean-1.md`](korean-1.md), [`korean-2.md`](korean-2.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **26.968 baris** — urut abjad, 2 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 26.966** (mesin `../xx.py`) · **kolom Arti terisi 141** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 3.150 · typo 14
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### malay.md
+
+# Malay (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Melayu (Malaysia/Brunei/Singapura)?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Rumi (Latin)** — kolom metadata. **Jawi (aksara Arab Melayu)** juga ada
+di sumber (aksara asli historis) — relevan untuk proyek romanisasi, dicatat di bawah.
+
+## Sumber (diverifikasi2026-12-10)
+
+
+> **Jawi**: kolom sumber memuat bentuk Jawi (`اکو` = aku) — **tidak disalin** ke
+> sini (Rumi = baku modern); Jawi→Rumi justru domain romanisasi engine.
+
+##1. Swadesh 207 konsep (0 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (27.824 baris, 2 file, urut abjad, nomor lanjut)
+
+[`malay-1.md`](malay-1.md), [`malay-2.md`](malay-2.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **27.824 baris** — urut abjad, 2 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 0** (mesin `../xx.py`) · **kolom Arti terisi 369** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 257 · web 56 · typo 3 · pendek 589
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### russian.md
+
+# Russian (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Rusia?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Kiril** — bukan Latin; baris biasa di lapisan kata (kolom metadata).
+
+## Sumber (diverifikasi2026-12-10)
+
+
+> **Tanda tekanan** (`и́` = acute kombinasi) di sumber = metadata pelafalan —
+> **dibuang** dari daftar mentah (seperti pinyin tidak ikut di `chinese.md`).
+
+##1. Swadesh 207 konsep (0 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (665.719 baris, 34 file, urut abjad, nomor lanjut)
+
+[`russian-1.md`](russian-1.md), [`russian-2.md`](russian-2.md), [`russian-3.md`](russian-3.md), [`russian-4.md`](russian-4.md), [`russian-5.md`](russian-5.md), [`russian-6.md`](russian-6.md), [`russian-7.md`](russian-7.md), [`russian-8.md`](russian-8.md), [`russian-9.md`](russian-9.md), [`russian-10.md`](russian-10.md), [`russian-11.md`](russian-11.md), [`russian-12.md`](russian-12.md), [`russian-13.md`](russian-13.md), [`russian-14.md`](russian-14.md), [`russian-15.md`](russian-15.md), [`russian-16.md`](russian-16.md), [`russian-17.md`](russian-17.md), [`russian-18.md`](russian-18.md), [`russian-19.md`](russian-19.md), [`russian-20.md`](russian-20.md), [`russian-21.md`](russian-21.md), [`russian-22.md`](russian-22.md), [`russian-23.md`](russian-23.md), [`russian-24.md`](russian-24.md), [`russian-25.md`](russian-25.md), [`russian-26.md`](russian-26.md), [`russian-27.md`](russian-27.md), [`russian-28.md`](russian-28.md), [`russian-29.md`](russian-29.md), [`russian-30.md`](russian-30.md), [`russian-31.md`](russian-31.md), [`russian-32.md`](russian-32.md), [`russian-33.md`](russian-33.md), [`russian-34.md`](russian-34.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **665.719 baris** — urut abjad, 34 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 665.719** (mesin `../xx.py`) · **kolom Arti terisi 317** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 43.738 · typo 24 · pendek 3.358
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### tagalog.md
+
+# Tagalog / Filipino (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Filipina?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Latin** — kolom metadata biasa. **Filipino = standar nasional** yang
+berbasis Tagalog (keduanya merujuk kosakata yang sama di sumber ini).
+
+## Sumber (diverifikasi2026-12-10)
+
+
+##1. Swadesh 207 konsep (0 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (29.615 baris, 2 file, urut abjad, nomor lanjut)
+
+[`tagalog-1.md`](tagalog-1.md), [`tagalog-2.md`](tagalog-2.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **29.615 baris** — urut abjad, 2 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 0** (mesin `../xx.py`) · **kolom Arti terisi 362** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 155 · web 59 · pendek 410
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### thai.md
+
+# Thai (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Thailand?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Thai (abugida)** — bukan Latin; baris biasa di lapisan kata (kolom metadata).
+
+## Sumber (diverifikasi2026-12-10)
+
+
+> **Tanda `M*` DIPERTAHANKAN** untuk Thai (berbeda dari Arab/Rusia):
+> vokal di atas/bawah (`ิ ี ุ ู`) & tanda nada (`่ ้ ๊ ๋`) = **fonem wajib**
+> menempel huruf — membuangnya = merusak kata. Konsisten aturan
+> [`batas-kelas-karakter.md`](../00-karakter/batas-kelas-karakter.md):
+> `L*`+`M*` = huruf utuh (NFC). (Arab/Rusia beda: tanda mereka = metadata
+> pelafalan opsional → boleh dibuang.)
+
+##1. Swadesh 207 konsep (0 kosong → `perlu verifikasi`)
+
+
+## 2. Daftar kata — BANK PENUH (26.592 baris, 2 file, urut abjad, nomor lanjut)
+
+[`thai-1.md`](thai-1.md), [`thai-2.md`](thai-2.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **26.592 baris** — urut abjad, 2 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 26.592** (mesin `../xx.py`) · **kolom Arti terisi 267** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 55.481 · typo 51 · tak-kamus 24.032
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ✅ Frekuensi `th` = TNC (`tnc_freq.txt`, CC0-1.0) — wordfreq `th` memang tak ada (LookupError)
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+
+### vietnamese.md
+
+# Vietnamese (MENTAH, tanpa padanan arti)
+
+**Pertanyaan: kata apa yang dipakai penutur Vietnam?**
+
+Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
+MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
+**Skrip: Latin (Quốc ngữ)** — aksara khas `â ê ô ơ ư` +6 nada (huruf precomposed,
+bukan `M*` menempel) — kolom metadata biasa.
+
+## Sumber (diverifikasi2026-12-10)
+
+
+> **Resolusi gap lama `vi−26`** (json Swadesh kita dulu cuma181):
+> **25 konsep ternyata ADA** di halaman (json lama belum terisi — kini penuh)
+> + **1 memang kosong** (#2 — halaman menunjuk artikel *Vietnamese pronouns*
+> karena pronomina Vietnam kompleks). Jadi `perlu verifikasi` lama **terpecahkan**.
+
+##1. Swadesh 207 konsep (1 kosong → tercatat jujur)
+
+
+## 2. Daftar kata — BANK PENUH (9.987 baris, 1 file, urut abjad, nomor lanjut)
+
+[`vietnamese-1.md`](vietnamese-1.md)
+
+> **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
+> korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
+> (klasifikasi = `04-tata-bahasa`) · **tanpa potong**.
+> Sapu: kelas/aksara · web · typo · akronim/fragmen · tak-kamus (zh/th).
+
+## Rekap (terverifikasi programatik)
+- Swadesh: **207** konsep (№ = nomor konsep standar)
+- Bank kata: **9.987 baris** — urut abjad, 1 file (nomor lanjut, tanpa potong) · **kolom Romanisasi terisi 9.987** (mesin `../xx.py`) · **kolom Arti terisi 271** (padanan dari `../03-arti-dan-bukti/`, sisa `—` menyusul bertahap) · `Frek` = peringkat frekuensi asli
+- Baris di file ini: **207** (Swadesh saja — aliran di file terpisah)
+- Sapu aliran: kelas 197 · web 52 · typo 5 · pendek 387
+
+## Status
+- ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
+- ✅ Nada Vietnam = `M*` fonem, dipertahankan utuh (NFC)
+- ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
+

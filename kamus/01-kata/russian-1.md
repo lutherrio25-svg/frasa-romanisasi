@@ -1,13 +1,7 @@
-# russian — bank kata (abjad, bagian 1/34)
+# russian — bank kata (campur semua sumber, bagian 1)
 
-> Bank kata utama (**terjemahan + sumber romanisasi lokal**). Urut **abjad** (susun kamus) ·
-> kolom `Frek` = peringkat frekuensi korpus asli (1 = tersering). Format baris:
-> `| № | Kata | Romanisasi | Arti | Frek |` — **Romanisasi** = output mesin `../../xx.py` ·
-> **Arti** = padanan Indonesia dari `../03-arti-dan-bukti/` (bukti di sana; `—` = menyusul
-> bertahap). **Maks 20.000 baris/file** · nomor **berlanjut** antar file · **tanpa potong** —
-> kata menyentuh batas dipindah ke file berikutnya. Isi: kata + nama + merek +
-> toponim **tanpa pemisahan jenis** (klasifikasi = `04-tata-bahasa`).
-
+> Format: `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor
+> berlanjut antar file · maks 20.000 baris/file · **tanpa potong**.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
