@@ -73,3 +73,18 @@ Isi mentahnya: [`kandidat-dan-keputusan.md`](kandidat-dan-keputusan.md).
 - Wikivoyage Tetum Phrasebook — CC BY-SA4.0
 - Swadesh_wiktionary.json (turunan terstruktur) — CC BY-SA4.0
 - Thai National Corpus (frekuensi `th`, via PyThaiNLP 5.4.0 `tnc_freq.txt`) — CC0-1.0
+
+
+## 3. Perapian bank (2026-12-12 — operator: "tidak ada duplikat & menumpuk sumber")
+
+Audit semua file (`hasil/bench-kamus/audit-bank.md`) menemukan **2.458 varian
+kata tumpang tindih** antara tabel sumber (Swadesh `<lang>.md`) dan bank kerja
+(`<lang>-N.md`) + 3 duplikat lintas file mesin + 3 baris kandidat berulang.
+Perapian:
+- varian yang SUDAH ada di bank dibuang dari tabel sumber (konsep Swadesh
+  1-207 TETAP utuh; varian unik tak dihilangkan — pasangan romanisasi ikut
+  terpangkas selaras bila jumlahnya cocok)
+- mesin: baris ganda lintas file digabung (kandidat disatukan), daftar kandidat
+  internal dide-duplikasi
+- hasil akhir: **audit 0 temuan** · uji_e2e SEMUA HIJAU · bank kerja
+  (`<lang>-N.md`) TAK TERSENTUH (mesin membacanya langsung)

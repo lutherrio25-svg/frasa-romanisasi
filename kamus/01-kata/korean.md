@@ -17,33 +17,10 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 | № | Kata (mentah) | Romanisasi (mesin) |
 |---|---|
-| 1 | 나, 저 | na, jeo |
-| 2 | 너 | neo |
-| 3 | 그 | geu |
-| 4 | 우리, 저희 | uri, jeohui |
-| 5 | 너희, 너희들 | neohui, neohuideul |
+| 5 | 너희들 | neohuideul |
 | 6 | 그들 | geudeul |
-| 7 | 이 | i |
-| 8 | 그, 저 | geu, jeo |
-| 9 | 여기 | yeogi |
-| 10 | 거기, 저기 | geogi, jeogi |
-| 11 | 누구 | nugu |
-| 12 | 무엇 | mueot |
-| 13 | 어디 | eodi |
-| 14 | 언제 | eonje |
 | 15 | 어떻게 | eotteoke |
-| 16 | 안 | an |
-| 17 | 모두 | modu |
 | 18 | 많은 | maneun |
-| 19 | 어떤, 어느, 몇 | eotteon, eoneu, myeot |
-| 20 | 조금 | jogeum |
-| 21 | 다른 | dareun |
-| 22 | 하나 | hana |
-| 23 | 둘 | dul |
-| 24 | 셋 | set |
-| 25 | 넷 | net |
-| 26 | 다섯 | daseot |
-| 27 | 크다 | keuda |
 | 28 | 길다 | gilda |
 | 29 | 넓다 | neolda |
 | 30 | 두껍다 | dukkeopda |
@@ -52,62 +29,8 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 | 33 | 짧다 | jjalda |
 | 34 | 좁다 | jopda |
 | 35 | 얇다 | yalda |
-| 36 | 여자 | yeoja |
-| 37 | 남자 | namja |
-| 38 | 사람 | saram |
-| 39 | 아이, 어린이 | ai, eorini |
-| 40 | 아내, 마누라 | anae, manura |
-| 41 | 남편 | nampyeon |
-| 42 | 어머니, 엄마 | eomeoni, eomma |
-| 43 | 아버지, 아빠 | abeoji, appa |
-| 44 | 동물 | dongmul |
-| 45 | 물고기 | mulgogi |
-| 46 | 새 | sae |
-| 47 | 개 | gae |
-| 48 | 이 | i |
-| 49 | 뱀 | baem |
-| 50 | 벌레 | beolre |
-| 51 | 나무 | namu |
-| 52 | 숲 | sup |
-| 53 | 막대기 | makdaegi |
-| 54 | 열매 | yeolmae |
-| 55 | 씨 | ssi |
-| 56 | 잎 | ip |
-| 57 | 뿌리 | ppuri |
 | 58 | 나무껍질 | namukkeopjil |
-| 59 | 꽃 | kkot |
-| 60 | 풀 | pul |
-| 61 | 밧줄 | batjul |
-| 62 | 피부, 살갗 | pibu, salgat |
-| 63 | 고기 | gogi |
-| 64 | 피 | pi |
-| 65 | 뼈 | ppyeo |
-| 66 | 지방, 기름 | jibang, gireum |
-| 67 | 알 | al |
-| 68 | 뿔 | ppul |
-| 69 | 꼬리 | kkori |
-| 70 | 깃털 | gitteol |
-| 71 | 털, 머리카락 | teol, meorikarak |
-| 72 | 머리 | meori |
-| 73 | 귀 | gwi |
-| 74 | 눈 | nun |
-| 75 | 코 | ko |
-| 76 | 입 | ip |
-| 77 | 이, 이빨 | i, ippal |
-| 78 | 혀 | hyeo |
-| 79 | 손톱 | sontop |
-| 80 | 발 | bal |
-| 81 | 다리 | dari |
-| 82 | 무릎 | mureup |
-| 83 | 손 | son |
-| 84 | 날개 | nalgae |
-| 85 | 배 | bae |
-| 86 | 창자 | changja |
-| 87 | 목 | mok |
-| 88 | 등 | deung |
-| 89 | 가슴 | gaseum |
-| 90 | 심장 | simjang |
-| 91 | 간 | gan |
+| 62 | 살갗 | salgat |
 | 92 | 마시다 | masida |
 | 93 | 먹다 | meokda |
 | 94 | 물다 | mulda |
@@ -117,13 +40,11 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 | 98 | 불다 | bulda |
 | 99 | 숨을 쉬다 | sumeul swida |
 | 100 | 웃다 | utda |
-| 101 | 보다 | boda |
 | 102 | 듣다 | deutda |
 | 103 | 알다 | alda |
 | 104 | 생각하다 | saenggakhada |
 | 105 | 맡다 | matda |
 | 106 | 두렵다, 무섭다 | duryeopda, museopda |
-| 107 | 자다 | jada |
 | 108 | 살다 | salda |
 | 109 | 죽다 | jukda |
 | 110 | 죽이다 | jugida |
@@ -138,10 +59,8 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 | 119 | 헤엄치다 | heeomchida |
 | 120 | 날다 | nalda |
 | 121 | 걷다 | geotda |
-| 122 | 오다 | oda |
 | 123 | 눕다 | nupda |
 | 124 | 앉다 | anda |
-| 125 | 서다 | seoda |
 | 126 | 돌다 | dolda |
 | 127 | 떨어지다 | tteoreojida |
 | 128 | 주다 | juda |
@@ -162,45 +81,18 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 | 143 | 뜨다 | tteuda |
 | 144 | 흐르다 | heureuda |
 | 145 | 얼다 | eolda |
-| 146 | 부풀다, 붓다 | bupulda, butda |
-| 147 | 해 | hae |
-| 148 | 달 | dal |
-| 149 | 별 | byeol |
-| 150 | 물 | mul |
-| 151 | 비 | bi |
-| 152 | 강 | gang |
-| 153 | 호수 | hosu |
-| 154 | 바다 | bada |
-| 155 | 소금 | sogeum |
-| 156 | 돌, 바위 | dol, bawi |
-| 157 | 모래 | morae |
-| 158 | 먼지 | meonji |
-| 159 | 흙 | heuk |
-| 160 | 구름 | gureum |
-| 161 | 안개 | angae |
-| 162 | 하늘 | haneul |
-| 163 | 바람 | baram |
-| 164 | 눈 | nun |
-| 165 | 얼음 | eoreum |
-| 166 | 연기 | yeongi |
-| 167 | 불 | bul |
-| 168 | 재 | jae |
+| 146 | 부풀다 | bupulda |
 | 169 | 타다 | tada |
-| 170 | 길 | gil |
-| 171 | 산 | san |
-| 172 | 빨강, 빨갛다, 붉다 | ppalgang, ppalgata, bukda |
-| 173 | 초록, 푸르다 | chorok, pureuda |
-| 174 | 노랑, 노랗다 | norang, norata |
-| 175 | 하양, 하얗다, 희다 | hayang, hayata, huida |
-| 176 | 검정, 까맣다, 검다 | geomjeong, kkamata, geomda |
-| 177 | 밤 | bam |
-| 178 | 낮 | nat |
-| 179 | 해, 년 | hae, nyeon |
+| 172 | 빨갛다, 붉다 | ppalgata, bukda |
+| 173 | 푸르다 | pureuda |
+| 174 | 노랗다 | norata |
+| 175 | 하얗다, 희다 | hayata, huida |
+| 176 | 까맣다, 검다 | kkamata, geomda |
 | 180 | 따뜻하다, 덥다 | ttatteuthada, deopda |
 | 181 | 차다, 차갑다, 춥다 | chada, chagapda, chupda |
-| 182 | 차다, 가득 | chada, gadeuk |
-| 183 | 새, 새롭다 | sae, saeropda |
-| 184 | 옛, 오래되다 | yet, oraedoeda |
+| 182 | 차다 | chada |
+| 183 | 새롭다 | saeropda |
+| 184 | 오래되다 | oraedoeda |
 | 185 | 좋다 | jota |
 | 186 | 나쁘다 | nappeuda |
 | 187 | 썩다, 썩은 | sseokda, sseogeun |
@@ -215,15 +107,9 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 | 196 | 맞다 | matda |
 | 197 | 가깝다 | gakkapda |
 | 198 | 멀다 | meolda |
-| 199 | 오른 | oreun |
-| 200 | 왼 | oen |
-| 201 | 에서 | eseo |
-| 202 | 에, 안, 안에 | e, an, ane |
+| 202 | 안에 | ane |
 | 203 | -으로, -로 | -euro, -ro |
-| 204 | 과, 와, 이랑, 랑, 고, 그리고 | gwa, wa, irang, rang, go, geurigo |
-| 205 | 으면, 면 | eumyeon, myeon |
-| 206 | 때문에, 니 | ttaemune, ni |
-| 207 | 이름 | ireum |
+| 206 | 때문에 | ttaemune |
 
 ## 2. Daftar kata — BANK PENUH (26.968 baris, 2 file, urut abjad, nomor lanjut)
 
