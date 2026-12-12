@@ -1,0 +1,34 @@
+{
+ "aturan": {
+  "jenis": "nama/toponim/merek = JANGAN diterjemahkan (cukup romanisasi)",
+  "sumber": "kurasi asisten 2026-12-13 — revisi penutur dipersilakan"
+ },
+ "jumlah_token_bank": 209,
+ "nama": [
+  "Díli",
+  "Dili",
+  "Timór",
+  "Timor",
+  "Tetum",
+  "Tetun",
+  "Xanana",
+  "Gusmão"
+ ],
+ "toponim": [
+  "Timor-Leste",
+  "Timor Lorosa'e",
+  "Díli",
+  "Dili",
+  "Baucau",
+  "Lospalos",
+  "Suai",
+  "Ainaro",
+  "Ermera",
+  "Aileu",
+  "Manatuto",
+  "Manufahi",
+  "Oecusse"
+ ],
+ "kata+nama": [],
+ "kata+toponim": []
+}

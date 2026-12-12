@@ -90,3 +90,15 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 53 | The sky is very beautiful. | The sky is very beautiful. | `kurasi-asisten` |
 | 54 | We go to school. | We go to school. | `kurasi-asisten` |
 | 55 | Tonight is cold. | Tonight is cold. | `kurasi-asisten` |
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 56 | I drink water. | — | 1·I 92·drink 150·water |
+| 57 | Mother gives water. | — | 42·mother 128·give 150·water |
+| 58 | The dog eats fish. | — | 47·dog 93·eat 45·fish |
+| 59 | I see the sun. | — | 1·I 101·see 147·sun |
+| 60 | The sun is red. | — | 147·sun 172·red |
+| 61 | The night is black. | — | 177·night 176·black |
+| 62 | Who comes? | — | 11·who 122·come |
+| 63 | He knows. | — | 3·he 103·know |
+| 64 | The water is near. | — | 150·water 197·near |
+| 65 | The tooth is white. | — | 77·tooth 175·white |

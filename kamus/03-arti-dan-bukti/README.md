@@ -52,3 +52,7 @@ penutur menang atas isi saat verifikasi.
 > **Ditambah 2026-12-12**: `tetum.md` (192) · `khmer.md` (816) · `burmese.md`
 > (915) · `lao.md` (171) — sumber Swadesh/glosa-persis Wiktionary, jejak di
 > `wordnet-id-promosi.md` & `01-kata/sumber-kata.md`.
+
+> **Rapikan 2026-12-13**: berkas jejak/kurasi digabung ke `jejak-kurasi.md`;
+> daftar verifikasi digabung per bahasa [verifikasi-th/ms/ja/tl/vi.md];
+> english-uk digabung ke english.md.

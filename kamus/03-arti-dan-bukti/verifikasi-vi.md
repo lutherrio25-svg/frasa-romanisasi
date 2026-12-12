@@ -1,3 +1,11 @@
+# VERIFIKASI PENUTUR — VI
+
+> Semua daftar verifikasi bahasa ini digabung di sini. Isi kolom ✍ —
+> setiap konfirmasi = satu baris naik ke bank.
+
+---
+## verifikasi-vi-multi-sense
+
 # Verifikasi penutur — 50 kata multi-sense vietnamese Tier-1
 
 > Dihimpun perbarui_bank.py 2026-12-11 — bahasa TAHAN (akurasi kandidat 80.0% <= ambang).
@@ -55,3 +63,4 @@
 | 48 | nhân | 64 | kernel, inti sel, nukleus, kali |  |
 | 49 | bạn | 66 | teman, sahabat, kawan, sobat |  |
 | 50 | anh | 70 | inggris, keinggrisan, britania, abang |  |
+

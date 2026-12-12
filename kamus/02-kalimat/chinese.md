@@ -85,3 +85,15 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR) — audit1/1 bersih
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa → `04-tata-bahasa` (menyusul)
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 51 | 我喝水。 | — | 1·我 92·喝 150·水 |
+| 52 | 妈妈给我水。 | — | 42·妈妈 128·给 1·我 150·水 |
+| 53 | 狗吃鱼。 | — | 47·狗 93·吃 45·鱼 |
+| 54 | 我看太阳。 | — | 1·我 101·看 147·太阳 |
+| 55 | 太阳是红的。 | — | 147·太阳 172·红 |
+| 56 | 夜晚是黑的。 | — | 177·夜晚 176·黑 |
+| 57 | 谁来了？ | — | 11·谁 122·来 |
+| 58 | 他知道。 | — | 3·他 103·知道 |
+| 59 | 水很近。 | — | 150·水 197·近 |
+| 60 | 牙齿是白的。 | — | 77·牙齿 175·白 |

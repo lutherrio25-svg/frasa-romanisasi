@@ -85,3 +85,15 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 51 | ผมดื่มน้ำ | — | 1·ผม 92·ดื่ม 150·น้ำ |
+| 52 | แม่ให้น้ำ | — | 42·แม่ 128·ให้ 150·น้ำ |
+| 53 | หมากินปลา | — | 47·หมา 93·กิน 45·ปลา |
+| 54 | ผมเห็นตะวัน | — | 1·ผม 101·เห็น 147·ตะวัน |
+| 55 | ตะวันแดง | — | 147·ตะวัน 172·แดง |
+| 56 | กลางคืนดำ | — | 177·กลางคืน 176·ดำ |
+| 57 | ใครมา | — | 11·ใคร 122·มา |
+| 58 | เขารู้ | — | 3·เขา 103·รู้ |
+| 59 | น้ำใกล้ | — | 150·น้ำ 197·ใกล้ |
+| 60 | ฟันขาว | — | 77·ฟัน 175·ขาว |

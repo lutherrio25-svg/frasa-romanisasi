@@ -90,3 +90,15 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 53 | Napakaganda ng langit. | Napakaganda ng langit. | `kurasi-asisten` |
 | 54 | Pumunta kami sa paaralan. | Pumunta kami sa paaralan. | `kurasi-asisten` |
 | 55 | Malamig ang gabi. | Malamig ang gabi. | `kurasi-asisten` |
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 56 | Uminom ako ng tubig. | — | 1·ako 92·uminom 150·tubig |
+| 57 | Kumain ang aso ng isda. | — | 47·aso 93·kumain 45·isda |
+| 58 | Nakikita ko ang araw. | — | 101·makita 147·araw |
+| 59 | Pula ang araw. | — | 172·pula 147·araw |
+| 60 | Itim ang gabi. | — | 176·itim 177·gabi |
+| 61 | Dumating ang ina. | — | 122·dumating 42·ina |
+| 62 | Sino ang dumating? | — | 11·sino 122·dumating |
+| 63 | Mabuti siya. | — | 185·mabuti 3·siya |
+| 64 | Maliit ang aso. | — | 32·maliit 47·aso |
+| 65 | Malapit ang tubig. | — | 197·malapit 150·tubig |

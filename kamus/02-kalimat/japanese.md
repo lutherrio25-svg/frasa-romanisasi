@@ -84,3 +84,15 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 50 | 私は水を飲む。 | — | 1·私 150·水 92·飲む |
+| 51 | 母は水を与える。 | — | 42·母 150·水 128·与える |
+| 52 | 犬は魚を食べる。 | — | 47·犬 45·魚 93·食べる |
+| 53 | 私は日を見る。 | — | 1·私 147·日 101·見る |
+| 54 | 日は赤い。 | — | 147·日 172·赤 |
+| 55 | 夜は黒い。 | — | 177·夜 176·黒 |
+| 56 | 誰が来る？ | — | 11·誰 122·来る |
+| 57 | 彼は知っている。 | — | 3·彼 103·知る |
+| 58 | 水は近い。 | — | 150·水 197·近い |
+| 59 | 歯は白い。 | — | 77·歯 175·白 |

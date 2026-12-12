@@ -81,3 +81,15 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 47 | 나는 물을 마신다. | — | 1·나 150·물 92·마시다 |
+| 48 | 어머니가 물을 준다. | — | 42·어머니 150·물 128·주다 |
+| 49 | 개가 물고기를 먹는다. | — | 47·개 45·물고기 93·먹다 |
+| 50 | 나는 해를 본다. | — | 1·나 147·해 101·보다 |
+| 51 | 해는 빨갛다. | — | 147·해 172·빨갛다 |
+| 52 | 밤은 검다. | — | 177·밤 176·검다 |
+| 53 | 누가 옵니까? | — | 11·누구 122·오다 |
+| 54 | 그는 알아요. | — | 3·그 103·알다 |
+| 55 | 물이 가깝다. | — | 150·물 197·가깝다 |
+| 56 | 이빨은 하얗다. | — | 77·이빨 175·하얗다 |

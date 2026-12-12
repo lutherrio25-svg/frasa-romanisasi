@@ -85,3 +85,15 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 - ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
 - ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
 - ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 51 | Saya minum air. | — | 1·saya 92·minum 150·air |
+| 52 | Ibu memberi air. | — | 42·ibu 128·beri 150·air |
+| 53 | Ayah makan ikan. | — | 43·ayah 93·makan 45·ikan |
+| 54 | Anjing kecil makan. | — | 47·anjing 32·kecil 93·makan |
+| 55 | Saya melihat matahari. | — | 1·saya 101·lihat 147·matahari |
+| 56 | Matahari merah. | — | 147·matahari 172·merah |
+| 57 | Gigi putih. | — | 77·gigi 175·putih |
+| 58 | Malam hitam. | — | 177·malam 176·hitam |
+| 59 | Siapa datang? | — | 11·siapa 122·datang |
+| 60 | Dia tahu. | — | 3·dia 103·tahu |

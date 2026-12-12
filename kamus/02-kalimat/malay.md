@@ -89,3 +89,15 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 53 | Langit sangat cantik. | Langit sangat cantik. | `kurasi-asisten` |
 | 54 | Kami pergi ke sekolah. | Kami pergi ke sekolah. | `kurasi-asisten` |
 | 55 | Malam ini sejuk. | Malam ini sejuk. | `kurasi-asisten` |
+
+> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
+| 56 | Saya minum air. | — | 1·saya 92·minum 150·air |
+| 57 | Ibu beri air. | — | 42·ibu 128·beri 150·air |
+| 58 | Ayah makan ikan. | — | 43·ayah 93·makan 45·ikan |
+| 59 | Anjing kecil makan. | — | 47·anjing 32·kecil 93·makan |
+| 60 | Saya lihat matahari. | — | 1·saya 101·lihat 147·matahari |
+| 61 | Matahari merah. | — | 147·matahari 172·merah |
+| 62 | Gigi putih. | — | 77·gigi 175·putih |
+| 63 | Malam hitam. | — | 177·malam 176·hitam |
+| 64 | Siapa datang? | — | 11·siapa 122·datang |
+| 65 | Dia tahu. | — | 3·dia 103·tahu |

@@ -1,3 +1,11 @@
+# VERIFIKASI PENUTUR — TL
+
+> Semua daftar verifikasi bahasa ini digabung di sini. Isi kolom ✍ —
+> setiap konfirmasi = satu baris naik ke bank.
+
+---
+## verifikasi-tl-multi-sense
+
 # Verifikasi penutur — 50 kata multi-sense tagalog Tier-1
 
 > Dihimpun perbarui_bank.py 2026-12-11 — bahasa TAHAN (akurasi kandidat 79.9% <= ambang).
@@ -55,3 +63,4 @@
 | 48 | sakit | 135 | penyakit, nyeri, sakit |  |
 | 49 | uri | 137 | baik, mengetik |  |
 | 50 | tunay | 144 | benar, riil |  |
+
