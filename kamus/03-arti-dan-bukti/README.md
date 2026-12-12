@@ -24,6 +24,14 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 kandidat per bahasa. Kandidat **bukan padanan resmi** — hanya boleh naik ke
 `01-kata` lewat ambang >80% atau konfirmasi penutur.
 
+## Verifikasi otomatis (2026-12-13)
+
+`../../hasil/bench-kamus/verifikasi-otomatis.md` — 750 baris daftar penutur
+dicek terhadap **glosa kaikki penuh** [anotasi Wiktionary]: **142 ✓ terkonfirmasi
+sumber luar** [tier gloss-sense, jalur promosi terukur] · 355 `?` glosa beda ·
+253 `-` tanpa glosa [tetap menunggu penutur]. WordNet ja/th: silang glosa
+mengonfirmasi 7% cocok persis → **tetap di bawah ambang 80%, ditahan jujur**.
+
 ## Aturan
 
 1. Setiap entri berbukti & berlisensi · klaim diukur dengan alat
