@@ -156,7 +156,34 @@ def tool_km(teks: str) -> str:
     return _per_baris(teks, f)
 
 
-BACKEND = {"ko": tool_ko,
+def tool_my(teks: str) -> str:
+    """Birma -> Latin per suku (kamus+tata suku tulis-sendiri, romanisasi.py)."""
+    from romanisasi import _my_to_roman
+
+    def f(l):
+        return _my_to_roman(l) if any("က" <= c <= "႟" for c in l) else l
+    return _per_baris(teks, f)
+
+
+def tool_lo(teks: str) -> str:
+    """Lao -> Thai (peta huruf) + pythainlp RTGS per kata (romanisasi.py)."""
+    from romanisasi import _lo_to_roman
+
+    def f(l):
+        return _lo_to_roman(l) if any("຀" <= c <= "໿" for c in l) else l
+    return _per_baris(teks, f)
+
+
+def tool_km(teks: str) -> str:
+    """Khmer -> Latin: anyascii (satu-satunya backend terpasang; ISC)."""
+    from anyascii import anyascii as _a
+
+    def f(l):
+        return _a(l) if any("ក" <= c <= "៿" for c in l) else l
+    return _per_baris(teks, f)
+
+
+BACKEND = {"ko": tool_ko, "my": tool_my, "lo": tool_lo, "km": tool_km,
            "th": tool_th, "ru": tool_ru,
            "ar_kasual": tool_ar_kasual,
            "my": tool_my, "lo": tool_lo, "km": tool_km}

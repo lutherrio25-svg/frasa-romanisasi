@@ -14,27 +14,36 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 2. **`terjemahan.py` — MESIN TERJEMAHAN tanpa LLM (rute bank kata).**
    Kaskade keyakinan: label jenis → frasa → POS (Kiwi utk ko) → negasi →
    kurasi POS-cocok → kandidat POS-cocok → kandidat-1 → romanisasi (tak
-   pernah mengarang) + reorder S-O-V/V-S-O. Bench: 49 pasangan ber-ID
-   (`uji_terjemahan.py`) — recall 0,471 / precision 0,416.
-3. **`kamus/` + laboratorium ukur** — bank 3.085.881 kata 15 bahasa
-   (Romanisasi 1.103.371 · Arti 18.560 sah + 800rb kandidat terkelola) +
+   pernah mengarang) + reorder S-O-V/V-S-O. Bench: 834 pasangan ber-ID 8 bahasa
+   (`uji_terjemahan.py`) — recall 0,404 / precision 0,375.
+3. **`kamus/` + laboratorium ukur** — bank 1.492.783 kata 8 bahasa
+   (Romanisasi 1.103.371 · Arti 18.560 sah + 695rb kandidat terkelola) +
    label jenis + POS 850rb rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 
+## Bahasa (12 runner — 8 berbank terjemahan + 4 romanisasi Asia Tenggara)
 
-## Bahasa (10 runner bench — 8 aksara non-Latin + vi/tr/tl mode-latin)
+> Lingkup operator 2026-12-12: **semua bahasa Asia Tenggara masuk, kecuali
+> Jawa & Sunda** (km/lo/my/tet dikembalikan; fr/de/hi/tr dibuang permanen).
 
-| File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench 2026-12-10) |
+| File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench romanisasi) |
 |---|---|---|---|
 | `ja.py` | Jepang | fugashi+POS+Hepburn (patokan tertinggi) | **0.826 / 0.839** (7 lagu) |
 | `ko.py` | Korea (Hangul) | korean-romanizer RR (0.695→0.730) | **0.944 / 0.908** (7 lagu) |
 | `zh.py` | Tionghoa | jieba+pypinyin,3 bentuk/run + apostrof | **0.628 / 0.901** (5 lagu; plafon pasangan) |
 | `ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.795** (4 lagu) |
-| `ar.py` | Arab | ISO233 + kosa lirik dialek + ASCII fold (0,275→**0,353**) | **0,353 / 0,526** — terendah (gap vokal/dialek) |
 | `th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0,558 / 0,567** (7 lagu) |
 | `vi.py` | Vietnam (Latin) | mode `latin` — **diakritik dipertahankan utuh** | **0.948 / 0.950** (5 lagu) |
-| `tr.py` | Turki (Latin) | mode `latin` | **0.738 / 0.850** (6 lagu) |
 | `tl.py` | Tagalog (Latin) | mode `latin` | **1.000 / 0.979** (6 lagu) |
+| `ms.py` | Melayu (Latin) | mode `latin` — identik | — (Latin utuh) |
+| `my.py` | Myanmar/Birma | kamus+tata suku tulis-sendiri (`_my_to_roman`) | **0,720 / 0,714** (6 lagu; 2 ref manusia) |
+| `km.py` | Khmer/Kamboja | anyascii (ISC) | 1,000 / 1,000* (2 lagu) |
+| `lo.py` | Laos | peta huruf → Thai + RTGS (`_lo_to_roman`) | 1,000 / 1,000* (1 lagu) |
+| `tet.py` | Tetum (Timor-Leste) | mode `latin`/transliterasi | 1,000 / 1,000* (3 lagu) |
+
+\*) km/lo/tet = ref **lokal-otomatis** (coverage, BUKAN akurasi) — bench akurasi
+menunggu data romanisasi manusia. Terjemahan km/lo/my/tet belum berbank
+(fallback romanisasi) — bank menyusul bila data masuk.
 
 Backend per-aksara hanya dipasang **setelah menang benchmark vs manusia**
 (`bench_tool.py`) — bukan karena standarnya terdengar bagus.

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """uji_e2e.py — uji menyeluruh repo frasa (satu perintah, offline).
 
-Cakupan: kompilasi semua kode · fungsi mesin (romanisasi + terjemahan, 8 bahasa)
+Cakupan: kompilasi semua kode · fungsi mesin (romanisasi 12 bahasa + terjemahan 8)
 · integritas bank (jumlah, batas 49.999, nomor lanjut) · alat kelola (--dry)
 · data wajib ada · kredensial nol.
 Pakai: python uji_e2e.py        -> exit 0 bila semua hijau
