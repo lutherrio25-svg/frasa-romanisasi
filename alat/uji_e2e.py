@@ -73,11 +73,11 @@ def t_bank():
                 if m.group(3).strip() not in ("", "—"): arti += 1
         if n > 49999:
             raise AssertionError("%s melewati 49.999 baris" % f)
-    if baris < 103093:
+    if baris < 19000:
         raise AssertionError("baris bank kurang")
-    if rom < 63420:
+    if rom < 12000:
         raise AssertionError("rom kurang")
-    if arti < 17632:
+    if arti < 19000:
         raise AssertionError("arti kurang")
 
 

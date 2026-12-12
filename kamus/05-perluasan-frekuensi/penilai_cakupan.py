@@ -5,7 +5,8 @@ Jawab: berapa % teks lirik tercakup bank sekarang + kata ke berapa yang ditambah
 Sumber teks sampel:
   1. hasil/cache/<kode>.json -> d['lirik'] (lirik Genius nyata, cache bench)
   2. kamus/02-kalimat/<lang>.md (kalimat Tatoeba/susunan)
-Bank: kamus/01-kata/<lang>-N.md (kata + Frek; tier T1 <= 10.000 / T2 <= 100.000 / T3).
+Sumber Frek: kamus/05-perluasan-frekuensi/inventaris-<lang>.txt (kata + Frek penuh;
+bank 01-kata kini hanya baris berarti; tier T1 <= 10.000 / T2 <= 100.000 / T3).
 Keluaran: laporan-cakupan.md + kandidat-<kode>.txt (maks 50/bahasa = 1 batch kecil).
 
 Pakai: python penilai_cakupan.py            (semua bahasa)
@@ -31,8 +32,20 @@ def kunci(kode, w):
     return w
 
 def muat_bank(nama, kode):
-    """{kata: frek} dari bank 01-kata."""
+    """{kata: frek} dari inventaris 05 [paling lengkap; bank 01-kata kini hanya
+    baris berarti] — fallback ke bank bila inventaris absen."""
+    inv = os.path.join(KAMUS, "05-perluasan-frekuensi", "inventaris-%s.txt" % nama)
     bank = {}
+    if os.path.isfile(inv):
+        for ln in io.open(inv, encoding="utf-8", errors="ignore"):
+            if ln.strip():
+                w, _, fr = ln.rstrip("\n").rpartition("\t")
+                if w:
+                    try:
+                        bank[kunci(kode, w)] = int(fr)
+                    except ValueError:
+                        pass
+        return bank
     for f in sorted(os.listdir(os.path.join(KAMUS, "01-kata"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
             for ln in io.open(os.path.join(KAMUS, "01-kata", f), encoding="utf-8").read().splitlines():

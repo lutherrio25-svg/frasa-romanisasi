@@ -1,6 +1,6 @@
 # Kamus — 7 lapisan data (00–06) untuk mesin romanisasi & terjemahan
 
-> **Status 2026-12-11: SEMUA lapisan terisi.** Bank 110.613 kata 12 bahasa
+> **Status 2026-12-11: SEMUA lapisan terisi.** Bank 20.654 kata 12 bahasa
 > (Romanisasi 68.852 · Arti 20.654 sah + 800rb kandidat terkelola),
 > mesin terjemahan tanpa LLM sudah berjalan (`../terjemahan.py`, bench
 > 0,471/0,416 vs terjemahan manusia), pipeline mutu `../laboratorium/perbarui_bank.py`

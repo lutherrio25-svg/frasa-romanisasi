@@ -1,8 +1,9 @@
-# khmer — bank kata bermakna (kocokan glosa-persis Wiktionary, bagian 1)
+# khmer — bank kata bermakna (Arti kurasi), bagian 1
 
-> Sumber: Wiktionary (kaikki, CC BY-SA 4.0) — arti dari kecocokan GLOSA
-> PERSIS makna inti (tier gloss-sense). Kandidat penuh di
-> `../03-arti-dan-bukti/mesin/padanan-kandidat-khmer-1.jsonl` (PERLU VERIFIKASI).
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor
+> berlanjut antar file. HANYA baris berarti (Arti != —) — kata tanpa
+> arti + tier Frek tinggal di `../05-perluasan-frekuensi/inventaris-khmer.txt`.
+> Arti menyusul = tambah baris baru [alur perbarui_bank].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|

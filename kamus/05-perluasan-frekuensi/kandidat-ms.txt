@@ -1,23 +1,4 @@
 # kandidat perluasan ms (top 50 dari lirik/kalimat sampel) — 1 batch kecil
 # kata = jumlah kemunculan di sampel
-kupasti	3
-musnahlah	3
-terangi	3
-destinasiku	3
-terkhianati	2
-nafasku	2
-kucinta	2
-instrumental	1
-kernaku	1
-kubisa	1
-kutak	1
-kumampu	1
-permana	1
-resahku	1
-panggilanku	1
-entahkan	1
-suciku	1
-disiakan	1
-outro	1
 terhoyong	1
 hayang	1

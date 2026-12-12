@@ -37,10 +37,16 @@ for nama in LAYAK:
         idb = set()
         import re as _re
         for f2 in sorted(os.listdir(K1)):
-            if _re.fullmatch(r"indonesian-\d+\.md", f2):
-                for ln2 in io.open(os.path.join(K1, f2), encoding="utf-8").read().splitlines():
-                    m2 = _re.match(r"^\| \d+ \| ([^|]+?) \|", ln2)
-                    if m2: idb.add(norm(m2.group(1)))
+            inv_id = os.path.join(K1, "..", "..", "05-perluasan-frekuensi", "inventaris-indonesian.txt")
+            if os.path.isfile(inv_id):
+                for ln2 in io.open(inv_id, encoding="utf-8", errors="ignore"):
+                    if ln2.strip():
+                        idb.add(norm(ln2.split("\t")[0]))
+            for f2 in sorted(os.listdir(K1)):
+                if _re.fullmatch(r"indonesian-\d+\.md", f2):
+                    for ln2 in io.open(os.path.join(K1, f2), encoding="utf-8").read().splitlines():
+                        m2 = _re.match(r"^\| \d+ \| ([^|]+?) \|", ln2)
+                        if m2: idb.add(norm(m2.group(1)))
         kandidat = {k: v for k, v in kandidat.items() if norm(v) in idb}
     n_isi = n_baris = 0
     for f in sorted(os.listdir(K1)):
@@ -60,5 +66,31 @@ for nama in LAYAK:
             out.append(ln)
         if not DRY:
             io.open(p, "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
-    print("%-12s tier-1 kosong -> terisi %d (dari %d baris bank)" % (nama, n_isi, n_baris), flush=True)
+    # BARIS BARU: antrean tier-1 di inventaris yang belum punya baris bank
+    inv = os.path.join(K1, "..", "..", "05-perluasan-frekuensi", "inventaris-%s.txt" % nama)
+    punya = set()
+    for f in sorted(os.listdir(K1)):
+        if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
+            for ln in io.open(os.path.join(K1, f), encoding="utf-8").read().splitlines():
+                m = re.match(r"^\| \d+ \| ([^|]+?) \|", ln)
+                if m:
+                    punya.add(norm(m.group(1)))
+    n_baru = 0
+    if os.path.isfile(inv):
+        for ln in io.open(inv, encoding="utf-8", errors="ignore"):
+            if not ln.strip():
+                continue
+            w, _, fr = ln.rstrip("\n").rpartition("	")
+            try:
+                fr = int(fr)
+            except ValueError:
+                continue
+            k = norm(w)
+            if k in punya or fr > 10000 or k not in kandidat:
+                continue
+            if not DRY:
+                with io.open(os.path.join(K1, "%s-1.md" % nama), "a", encoding="utf-8", newline="\n") as fh:
+                    fh.write("| 99999 | %s | \u2014 | %s | %d |\n" % (w, kandidat[k], fr))
+            n_baru += 1
+    print("%-12s tier-1 kosong -> terisi %d (baris lama %d) · BARU %d dari inventaris" % (nama, n_isi, n_baris, n_baru), flush=True)
 print("SELESAI" + (" (DRY-RUN, tidak ada file ditulis)" if DRY else ""))

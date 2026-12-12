@@ -12,7 +12,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 |---|---|
 | [`sumber-kalimat.md`](sumber-kalimat.md) | **Fondasi**: API Tatoeba (kode/urutan/filter — jujur), status sumber lain, larangan lirik penuh |
 | [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) | **Struktur**: peta urutan kata dunia (referensi lintas bahasa) + partikel struktural |
-| [`kalimat-dari-kosakata.md`](kalimat-dari-kosakata.md) | **Disusun (orisinal)**: 150 kalimat sederhana · bahasa lingkup — kata isi 100% dari [`../01-kata/`](../01-kata/) (referensi utama), rujukan № konsep terverifikasi |
+| [`kalimat-dari-kosakata.md`](kalimat-dari-kosakata.md) | **Disusun (orisinal)**: 150 kalimat sederhana · bahasa lingkup — kata isi 100% dari kosakata [`../01-kata/`](../01-kata/) + [`../05-perluasan-frekuensi/inventaris-*.txt`](../05-perluasan-frekuensi/), rujukan № konsep terverifikasi |
 | [`indonesian.md`](indonesian.md) | **Indonesian** (id): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`malay.md`](malay.md) | **Malay** (ms): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`tagalog.md`](tagalog.md) | **Tagalog** (tl): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |

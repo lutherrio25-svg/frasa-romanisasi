@@ -39,6 +39,8 @@ TARGET = ["thai", "japanese", "chinese", "russian", "korean", "arabic", "hindi",
 
 
 def baca_baris_bank(nama, tier1_saja=False):
+    # CATATAN 2026-12-12: bank 01-kata kini hanya baris berarti; daftar tier-1
+    # penuh (kata+Frek) ada di 05/inventaris-<nama>.txt — pakai itu utk kandidat.
     baris = {}
     for f in sorted(os.listdir(K1)):
         if not re.fullmatch(re.escape(nama) + r"-\d+\.md", f):

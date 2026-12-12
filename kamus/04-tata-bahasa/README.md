@@ -14,7 +14,7 @@ Selain itu: **klasifikasi jenis kata** (kata/nama/merek) = tugas lapisan ini.
   tl 29% · de/tr 24% · ms 20% · ar 10% (tanpa tagger offline untuk bahasa ini).
   Jenis (nama/toponim/merek) terpisah di `label-<lang>.json`.
 - **`label-<lang>.json` (13 file)** — peta mesin **jenis** untuk seluruh bank `01-kata`
-  (110.613 baris bank + inventaris): `nama` / `toponim` / `merek` = **jangan diterjemahkan** (cukup
+  (20.654 baris berarti + inventaris 1.405.156): `nama` / `toponim` / `merek` = **jangan diterjemahkan** (cukup
   romanisasi) · `kata+<jenis>` = homograf dilindungi (terjemahkan sbg kata umum) ·
   tanpa label = kata umum. Tier frekuensi dari kolom `Frek`: T1 ≤10.000 (inti lirik)
   · T2 ≤100.000 · T3 sisanya. **150.377 entri terlabel** (2026-12-12, +7.594 dari gloss/pos Wiktionary).

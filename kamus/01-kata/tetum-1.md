@@ -1,28 +1,28 @@
-# tetum — bank kata (Swadesh 207 konsep, campur semua sumber)
+# tetum — bank kata bermakna (Arti kurasi), bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · Frek = URUTAN KONSEP
-> Swadesh (1 = paling universal; bukan frekuensi korpus — sumber:
-> Wiktionary Appendix Swadesh Tetum, CC BY-SA 4.0; arti = Swadesh Indonesia
-> sumber sama). Inventaris penuh: `../05-perluasan-frekuensi/inventaris-tetum.txt`.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor
+> berlanjut antar file. HANYA baris berarti (Arti != —) — kata tanpa
+> arti + tier Frek tinggal di `../05-perluasan-frekuensi/inventaris-tetum.txt`.
+> Arti menyusul = tambah baris baru [alur perbarui_bank].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
-| 1 | a'at | a'at | buruk | 186 |
-| 2 | abut | abut | akar | 57 |
-| 3 | ahi | ahi | api | 167 |
-| 4 | ahu | ahu | abu | 168 |
-| 5 | ai | ai | pohon | 51 |
-| 6 | ai-fuan | ai-fuan | buah | 54 |
-| 7 | ai-funan | ai-funan | bunga | 59 |
-| 8 | ai-laran | ai-laran | hutan | 52 |
-| 9 | ai-tahan | ai-tahan | daun | 56 |
-| 10 | ain | ain | kaki | 80 |
-| 11 | ain-tu'ur | ain-tu'ur | lutut | 82 |
-| 12 | aman | aman | ayah | 43 |
-| 13 | ami | ami | kami ( exclusive ) | 4 |
-| 14 | animál | animál | binatang | 44 |
-| 15 | anin | anin | angin | 163 |
-| 16 | Appendix:Tetum Swadesh list | Appendix:Tetum Swadesh list | belah | 115 |
+| 1 | Appendix:Tetum Swadesh list | Appendix:Tetum Swadesh list | belah | 115 |
+| 2 | a'at | a'at | buruk | 186 |
+| 3 | abut | abut | akar | 57 |
+| 4 | ahi | ahi | api | 167 |
+| 5 | ahu | ahu | abu | 168 |
+| 6 | ai | ai | pohon | 51 |
+| 7 | ai-fuan | ai-fuan | buah | 54 |
+| 8 | ai-funan | ai-funan | bunga | 59 |
+| 9 | ai-laran | ai-laran | hutan | 52 |
+| 10 | ai-tahan | ai-tahan | daun | 56 |
+| 11 | ain | ain | kaki | 80 |
+| 12 | ain-tu'ur | ain-tu'ur | lutut | 82 |
+| 13 | aman | aman | ayah | 43 |
+| 14 | ami | ami | kami ( exclusive ) | 4 |
+| 15 | animál | animál | binatang | 44 |
+| 16 | anin | anin | angin | 163 |
 | 17 | asu | asu | anjing | 47 |
 | 18 | aten | aten | hati | 91 |
 | 19 | atu | atu | bunuh | 110 |
