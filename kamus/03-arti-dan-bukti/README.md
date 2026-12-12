@@ -23,7 +23,7 @@ penutur menang atas isi saat verifikasi.
 | [`malay.md`](malay.md) | **Malay** (bank (lemma+frasa)) | 420 | 420 |
 | [`tagalog.md`](tagalog.md) | **Tagalog** (bank (lemma+frasa)) | 456 | 456 |
 | [`vietnamese.md`](vietnamese.md) | **Vietnamese** (bank (lemma+frasa)) | 349 | 349 |
-| [`english-uk.md`](english-uk.md) | **English (UK)** (catatan, 20 padanan khas) | 20 | 20 |
+| [`english.md [bagian English (UK)]`](english.md [bagian English (UK)]) | **English (UK)** (catatan, 20 padanan khas) | 20 | 20 |
 
 | [`padanan-kalimat-tatoeba.md`](padanan-kalimat-tatoeba.md) | **Padanan kalimat ber-ID** (Tatoeba, CC BY 2.0 FR) — 363 baris berpasangan (ind 49 · eng 314; rekap '411' menghitung ketersediaan IND+ENG terpisah), jarak 1–3 | — | — |
 | [`sumber-(dihapus — arsip git)`](sumber-(dihapus — arsip git)) | **Fondasi**: sumber padanan + koreksi KBBI + batas jujur | — | — |
@@ -42,16 +42,16 @@ penutur menang atas isi saat verifikasi.
 ## Status
 - ✅ Padanan 12 bahasa (4 SEA 2026-12-12) (2026-12-10) + kolom Ucapan (romanisasi mesin)
 - ✅ Ejaan baku KBBI diterapkan di sisi Indonesia (pensel→pensil, nafas→napas)
-- ⏳ Verifikasi penutur: antrean **42** → [`../01-kata/kandidat-dan-keputusan.md`](../01-kata/kandidat-dan-keputusan.md)
+- ⏳ Verifikasi penutur: antrean **42** → [`../01-kata/sumber-kata.md [bagian 5]`](../01-kata/sumber-kata.md [bagian 5])
 - ✅ Alignmen Tatoeba: 339 sah + 1.919 kandidat (2026-12-10)
-- ⏳ Verifikasi 1.919 kandidat alignmen oleh penutur → `../01-kata/kandidat-dan-keputusan.md`
+- ⏳ Verifikasi 1.919 kandidat alignmen oleh penutur → `../01-kata/sumber-kata.md [bagian 5]`
 - ✅ Perluasan leksikal BESAR berjalan: `mesin/` 800.816 kandidat kaikki v2
   (recall 78% / tunggal 79%) + **6 daftar verifikasi penutur**
   (`verifikasi-<kode>-multi-sense.md`) utk bahasa di bawah ambang >80%
 
 > **Ditambah 2026-12-12**: `tetum.md` (192) · `khmer.md` (816) · `burmese.md`
 > (915) · `lao.md` (171) — sumber Swadesh/glosa-persis Wiktionary, jejak di
-> `wordnet-id-promosi.md` & `01-kata/sumber-kata.md`.
+> `jejak-kurasi.md` & `01-kata/sumber-kata.md`.
 
 > **Rapikan 2026-12-13**: berkas jejak/kurasi digabung ke `jejak-kurasi.md`;
 > daftar verifikasi digabung per bahasa [verifikasi-th/ms/ja/tl/vi.md];

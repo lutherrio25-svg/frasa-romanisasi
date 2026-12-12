@@ -12,7 +12,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 |---|---|
 | [`sumber-kalimat.md`](sumber-kalimat.md) | **Fondasi**: API Tatoeba (kode/urutan/filter — jujur), status sumber lain, larangan lirik penuh |
 | [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) | **Struktur**: peta urutan kata dunia (referensi lintas bahasa) + partikel struktural |
-| [`kalimat-dari-kosakata.md`](kalimat-dari-kosakata.md) | **Disusun (orisinal)**: 100 kalimat sedernah kini terdistribusi ke file bahasa · bahasa lingkup — kata isi 100% dari kosakata [`../01-kata/`](../01-kata/) + [`../05-perluasan-frekuensi/inventaris-*.txt`](../05-perluasan-frekuensi/), rujukan № konsep terverifikasi |
+| [`file bahasa masing-masing [kalimat disusun digabung 2026-12-13]`](file bahasa masing-masing [kalimat disusun digabung 2026-12-13]) | **Disusun (orisinal)**: 100 kalimat sedernah kini terdistribusi ke file bahasa · bahasa lingkup — kata isi 100% dari kosakata [`../01-kata/`](../01-kata/) + [`../05-perluasan-frekuensi/inventaris-*.txt`](../05-perluasan-frekuensi/), rujukan № konsep terverifikasi |
 | [`indonesian.md`](indonesian.md) | **Indonesian** (id): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`malay.md`](malay.md) | **Malay** (ms): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
 | [`tagalog.md`](tagalog.md) | **Tagalog** (tl): 50 kalimat Tatoeba (CC BY2.0, ID atribusi) |
@@ -43,7 +43,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 - 2 pengecualian jujur = **typo di sumber Tatoeba** (`dictionnary` en · `nar` tr tercatat di
   kategori misspellings Wiktionary) — sengaja TIDAK dimasukkan kamus
 - 382 kata dari kalimat ditambahkan ke aliran `01-kata` (penanda sumber Tatoeba, CC BY2.0+ID)
-- Rujukan `kalimat-dari-kosakata.md`: **362/362 valid** vs fondasi `01-kata`
+- Rujukan `file bahasa masing-masing [kalimat disusun digabung 2026-12-13]`: **362/362 valid** vs fondasi `01-kata`
 
 ## Rekap (terverifikasi programatik2026-12-10)
 - **658 kalimat sumber (14 file bahasa) + 100 kalimat disusun** — Tatoeba (jv/su dihapus atas

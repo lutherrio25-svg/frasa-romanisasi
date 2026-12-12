@@ -497,5 +497,5 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 
 ## Status
 - ✅ Padanan 207 konsep selesai (2026-12-10) — bukti № konsep Swadesh
-- ⏳ Verifikasi penutur untuk padanan ambigu → `../01-kata/kandidat-dan-keputusan.md`
+- ⏳ Verifikasi penutur untuk padanan ambigu → `../01-kata/sumber-kata.md [bagian 5]`
 - ⏳ Perluasan leksikal (di luar Swadesh) menyusul — sumber+lisensi wajib

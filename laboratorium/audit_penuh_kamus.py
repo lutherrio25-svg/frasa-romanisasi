@@ -42,7 +42,7 @@ for f in lab:
 fakta["label"] = (len(lab), terlabel)
 kal = {}
 for f in sorted(os.listdir(R + "/02-kalimat")):
-    if re.fullmatch(r"[a-z-]+\.md", f) and f not in ("pola-kalimat-dunia.md", "kalimat-dari-kosakata.md", "sumber-kalimat.md"):
+    if re.fullmatch(r"[a-z-]+\.md", f) and f not in ("pola-kalimat-dunia.md", "kandidat-perluasan.md", "sumber-kalimat.md"):
         kal[f[:-3]] = sum(1 for ln in io.open(R + "/02-kalimat/" + f, encoding="utf-8", errors="ignore") if re.match(r"^\| \d+ \|", ln))
 fakta["kalimat"] = (sum(kal.values()), len(kal))
 # tatoeba: seksi aktual + jumlah baris

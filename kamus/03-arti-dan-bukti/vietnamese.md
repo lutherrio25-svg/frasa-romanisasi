@@ -634,5 +634,5 @@ penutur menang atas isi · **anti-dobel**: daftar hidup engine tetap di
 
 ## Status
 - ✅ Padanan + bukti ditulis dari bank (2026-12-10) — semua entri arti terisi
-- ⏳ Konfirmasi penutur: **antrean42** lintas bank → [`../01-kata/kandidat-dan-keputusan.md`](../01-kata/kandidat-dan-keputusan.md)
+- ⏳ Konfirmasi penutur: **antrean42** lintas bank → [`../01-kata/sumber-kata.md [bagian 5]`](../01-kata/sumber-kata.md [bagian 5])
 - ⏳ Belum ada padanan:19 bahasa lain di `01-kata` (Swadesh mentah tanpa arti) → menyusul

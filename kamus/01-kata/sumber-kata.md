@@ -40,9 +40,9 @@ aturan anti-dobel). Semua kurasi **2026-12-10**:
 
 ##3. Antrean verifikasi penutur
 
-~~`../../bank-kata/daftar_verifikasi.json`~~ (DIBUANG) — **42 entri** (tl26 · tet16) lestarinya di `kandidat-dan-keputusan.md`
+~~`../../bank-kata/daftar_verifikasi.json`~~ (DIBUANG) — **42 entri** (tl26 · tet16) lestarinya di `sumber-kata.md [bagian 5]`
 menunggu konfirmasi penutur asli sebelum arti/asal/ejaan dipertahankan.
-Isi mentahnya: [`kandidat-dan-keputusan.md`](kandidat-dan-keputusan.md).
+Isi mentahnya: [`sumber-kata.md [bagian 5]`](sumber-kata.md [bagian 5]).
 
 ## 4. Berkas bench (uji romanisasi & kamus) — jalur 2026-12-10
 
@@ -132,7 +132,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 - ✅ Selesai (2026-12-10): Swadesh + aliran penuh · audit 1-per-1 + sapu nama/URL/typo
 - ⏳ Klasifikasi kata (POS · ragam · partikel) → `04-tata-bahasa` (menyusul)
 
-### english-uk.md
+### english.md [bagian English (UK)]
 
 # English (UK) — British English (MENTAH, tanpa padanan arti)
 
@@ -539,15 +539,15 @@ di bawah ambang >80%** — isi kolom kanan masing-masing:
 
 | Daftar | Kandidat ambigu | File |
 |---|---|---|
-| Thai | 1.882 | [`../03-arti-dan-bukti/verifikasi-th-multi-sense.md`](../03-arti-dan-bukti/verifikasi-th-multi-sense.md) |
+| Thai | 1.882 | [`../03-arti-dan-bukti/verifikasi-th.md`](../03-arti-dan-bukti/verifikasi-th.md) |
 | Turki | 1.636 | [`../03-arti-dan-bukti/verifikasi-tr-multi-sense.md`](../03-arti-dan-bukti/verifikasi-tr-multi-sense.md) |
-| Melayu | 1.512 | [`../03-arti-dan-bukti/verifikasi-ms-multi-sense.md`](../03-arti-dan-bukti/verifikasi-ms-multi-sense.md) |
+| Melayu | 1.512 | [`../03-arti-dan-bukti/verifikasi-ms.md`](../03-arti-dan-bukti/verifikasi-ms.md) |
 | Vietnam | 1.007 | [`../03-arti-dan-bukti/verifikasi-vi-multi-sense.md`](../03-arti-dan-bukti/verifikasi-vi-multi-sense.md) |
 | Tagalog | 955 | [`../03-arti-dan-bukti/verifikasi-tl-multi-sense.md`](../03-arti-dan-bukti/verifikasi-tl-multi-sense.md) |
 | Arab | 505 | [`../03-arti-dan-bukti/verifikasi-ar-multi-sense.md`](../03-arti-dan-bukti/verifikasi-ar-multi-sense.md) |
 
 Plus **100 kata multi-sense Thai Tier-1** terkurasi:
-[`../03-arti-dan-bukti/verifikasi-th-multi-sense.md`](../03-arti-dan-bukti/verifikasi-th-multi-sense.md).
+[`../03-arti-dan-bukti/verifikasi-th.md`](../03-arti-dan-bukti/verifikasi-th.md).
 
 ## 3. Format keputusan (satu baris per kata)
 

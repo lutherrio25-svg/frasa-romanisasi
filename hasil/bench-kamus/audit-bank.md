@@ -1,3 +1,6 @@
+> CATATAN: laporan historis 2026-12-13; file kandidat-*.txt kini digabung ke
+> `kamus/05/kandidat-perluasan.md`.
+
 # Audit bank kata — duplikat & penumpukan sumber
 
 ## 01-kata (bank utama)

@@ -1,7 +1,7 @@
 # Sumber Kalimat — fondasi lapisan2 (MENTAH)
 
 Kalimat Tatoeba di file per bahasa **berasal dari sumber berlisensi**.
-File [`kalimat-dari-kosakata.md`](kalimat-dari-kosakata.md) = **DISUSUN (orisinal)**
+File [`file bahasa masing-masing [kalimat disusun digabung 2026-12-13]`](file bahasa masing-masing [kalimat disusun digabung 2026-12-13]) = **DISUSUN (orisinal)**
 dari kosakata [`../01-kata/`](../01-kata/) — bukan karangan tanpa dasar, bukan
 kutipan; provenance tercatat di file itu. Setiap file menyebut sumber + lisensi.
 

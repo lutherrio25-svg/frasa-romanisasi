@@ -126,5 +126,5 @@ for nama, kode in NAMA_FILE.items():
             os.remove(os.path.join(K1, f))
     jejak.append("| %s | %d | %d | %d |" % (nama, len(baru), n_glosa, n_tunggal))
     print("%-10s +%d [glosa %d · tunggal %d] -> total %d" % (nama, len(baru), n_glosa, n_tunggal, len(urut)), flush=True)
-io.open(os.path.join(R, "kamus", "03-arti-dan-bukti", "jejak-pengisian-glosa.md"), "w", encoding="utf-8", newline="\n").write("\n".join(jejak) + "\n")
+io.open(os.path.join(R, "kamus", "03-arti-dan-bukti", "jejak-kurasi.md"), "w", encoding="utf-8", newline="\n").write("\n".join(jejak) + "\n")
 print("SELESAI")

@@ -49,10 +49,10 @@ Frasa natural id<->en: 66 pasang [04/frasa-umum.json]
 - **02/tetum.md**: +5 kalimat disusun
 - **02/english.md**: +5 kalimat disusun
 - **04/frasa-umum.json**: +21 pasang frasa
-- **05/kandidat-km.txt**: +16 kandidat perluasan
-- **05/kandidat-lo.txt**: +15 kandidat perluasan
-- **05/kandidat-my.txt**: +15 kandidat perluasan
-- **05/kandidat-tet.txt**: +15 kandidat perluasan
+- **05/kandidat-perluasan.md**: +16 kandidat perluasan
+- **05/kandidat-perluasan.md**: +15 kandidat perluasan
+- **05/kandidat-perluasan.md**: +15 kandidat perluasan
+- **05/kandidat-perluasan.md**: +15 kandidat perluasan
 
 **TOTAL kata 01: +315**
 

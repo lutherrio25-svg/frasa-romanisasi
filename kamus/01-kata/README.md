@@ -41,4 +41,4 @@ antar file · **maks 20.000 baris/file** · **tanpa potong**.
 3. Ambig → daftar verifikasi (`../laboratorium/perbarui_bank.py`) → ulangi langkah 2
 
 Sumber + lisensi + riwayat penggabungan multi-sumber: [`sumber-kata.md`](sumber-kata.md) ·
-keputusan lama: [`kandidat-dan-keputusan.md`](kandidat-dan-keputusan.md) (arsip).
+keputusan lama: [`sumber-kata.md [bagian 5]`](sumber-kata.md [bagian 5]) (arsip).

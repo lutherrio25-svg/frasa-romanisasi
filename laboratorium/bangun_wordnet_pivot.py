@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """PIVOT SINSET WORDNET utk ja/th [perluasan rak 01]:
 kata sumber -> sinset OMW -> kata INDONESIA pada sinset yang sama [Wordnet Bahasa].
-Jalur ini TELAH terbukti: ms 87,6% · zh 88,5% [lihat 03/wordnet-id-promosi.md].
+Jalur ini TELAH terbukti: ms 87,6% · zh 88,5% [lihat 03/jejak-kurasi.md].
 Prosedur: UKUR sub-grup vs kunci bank dulu -> promosi hanya yang >=80% [ambang
 operator]; sisanya PERLU VERIFIKASI di mesin. Sumber: OMW CC BY + Wordnet Bahasa.
 Keluar: bank bertambah [yg lolos] + mesin/kandidat [yg belum] + laporan ukur."""

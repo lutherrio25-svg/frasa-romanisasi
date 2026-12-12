@@ -24,7 +24,7 @@ Diterapkan otomatis saat menulis kolom arti Indonesia.
 
 ## 3. Batas jujur
 - Padanan via № konsep = padanan **konsep** (bisa lebih dari satu kata per bahasa) —
-  nuansa makna per konteks = tugas verifikasi penutur (`kandidat-dan-keputusan.md`).
+  nuansa makna per konteks = tugas verifikasi penutur (`sumber-kata.md [bagian 5]`).
 - Kolom `Asal` (etimologi) sengaja `—` kecuali ada sumber etimologi yang dikutip.
 - Romanisasi dicatat HANYA di kolom Ucapan (amandemen anti-dobel 2026-12-10) —
   digenerate dari mesin `../xx.py`, bukan tulis tangan.

@@ -71,7 +71,7 @@ arsip = ["", "## 4. Arsip sumber per bahasa (dari file yang digabung ke bank, 20
 n_baru_total = 0
 for f in sorted(os.listdir(K1)):
     m = re.fullmatch(r"([a-z-]+)\.md", f)
-    if not m or f in ("sumber-kata.md", "kandidat-dan-keputusan.md"):
+    if not m or f in ("sumber-kata.md", "sumber-kata.md"):
         continue
     bhs = m.group(1)
     bhs_bank = "english" if bhs == "english-uk" else bhs   # english-uk = varian en
