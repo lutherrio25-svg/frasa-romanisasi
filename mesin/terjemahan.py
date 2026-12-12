@@ -717,7 +717,7 @@ def _segmen_kamus(kode, potongan):
     return hasil
 
 
-def tokenisasi(kode, teks):
+def _tokenisasi_mentah(kode, teks):
     if kode in ("km", "my", "lo"):          # aksara tanpa spasi: segmentasi kamus
         hasil = []
         for bagian in re.findall(r"[\w\u1780-\u17FF\u1000-\u109F\u0E80-\u0EFF]+|[^\w\s]",
@@ -746,6 +746,72 @@ def tokenisasi(kode, teks):
         except Exception:
             pass
     return [m.group(0) for m in re.finditer(r"(?:[\w]|[\u0300-\u036f\u064B-\u065F\u0900-\u0903\u093A-\u097F])+", teks)]
+
+
+_LABEL_SET = {}
+TANPA_KAPITAL_SEG = ("ja", "zh", "ko", "th", "km", "lo", "my")
+
+
+def _label_set(kode):
+    """Set kata bernama [nama/toponim/merek] dari 04 — bahan tameng segmentasi."""
+    if kode not in _LABEL_SET:
+        s = set()
+        dasar = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "kamus")
+        nama = KODE_FILE.get(kode, kode)
+        p = os.path.join(dasar, "04-tata-bahasa", "label-%s.json" % nama)
+        if os.path.isfile(p):
+            try:
+                d = json.load(io.open(p, encoding="utf-8"))
+                for jenis, kata2 in d.items():
+                    if jenis in JANGAN_TERJEMAH:
+                        for w in kata2:
+                            s.add(norm(w))
+            except Exception:
+                pass
+        _LABEL_SET[kode] = s
+    return _LABEL_SET[kode]
+
+
+def tokenisasi(kode, teks):
+    """Tokenizer + TAMENG LABEL: kata bernama dari label 04 utuh, jangan
+    dipecah segmenter [kasus สมชาย -> 'som pria' terpecah jadi สม+ชาย].
+    Aturan kapital sama dgn penjaga nama: aksara tanpa kapital selalu utuh;
+    Latin/Kiril hanya bila berawalan kapital ['Tom' ya, 'park' tidak]."""
+    lab = _label_set(kode)
+    if not lab:
+        return _tokenisasi_mentah(kode, teks)
+    spans = []
+    i = 0
+    while i < len(teks):
+        cocok = None
+        for L in range(min(24, len(teks) - i), 0, -1):
+            if norm(teks[i:i + L]) in lab:
+                if kode in TANPA_KAPITAL_SEG:
+                    cocok = L          # aksara tanpa batas kata: rentang bebas
+                elif teks[i:i + 1].isupper():
+                    akhir = i + L      # Latin/Kiril: wajib di BATAS kata —
+                    batas_ok = not (i > 0 and teks[i - 1].isalnum()) and \
+                               not (akhir < len(teks) and teks[akhir].isalnum())
+                    if batas_ok:       # ['Mere'ka jangan ditelan utuh]
+                        cocok = L
+                break
+        if cocok:
+            spans.append((i, i + cocok))
+            i += cocok
+        else:
+            i += 1
+    if not spans:
+        return _tokenisasi_mentah(kode, teks)
+    hasil = []
+    posisi = 0
+    for a, b in spans:
+        if a > posisi:
+            hasil += _tokenisasi_mentah(kode, teks[posisi:a])
+        hasil.append(teks[a:b])
+        posisi = b
+    if posisi < len(teks):
+        hasil += _tokenisasi_mentah(kode, teks[posisi:])
+    return [t for t in hasil if t.strip()]
 
 
 def _tag(kode, tokens):
@@ -1371,16 +1437,13 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             jenis = label.get(k) if (label.get(k) in JANGAN_TERJEMAH and
                                      (kode in TANPA_KAPITAL or t[:1].isupper())) else None
             if jenis:
-                gol = g or _gol_urut(pos.get(k))
-                if gol not in ("kata benda", "kata kerja", "kata sifat", "kata keterangan"):
+                # homograf SAH [punya arti bank: เขา/이/은] -> lanjut lookup
+                # biasa; TANPA arti bank = nama murni -> romanisasi, jangan
+                # kandidat sampah (kasus สมชาย -> 'som pria')
+                if any(bank.get(v, ("", ""))[1] not in ("", "\u2014") for v in varian):
+                    pass                        # jatuh ke lookup biasa di bawah
+                else:
                     kata.append(("lain", romanisasi_baris(kn or t, kode)))
-                    i += 1
-                    continue
-                # nama berlabel TANPA arti bank -> romanisasi, jangan kandidat
-                # sampah (kasus สมชาย -> 'som pria'); punya arti bank = homograf
-                # sah (이/은) -> lanjut lookup seperti biasa
-                if not any(bank.get(v, ("", ""))[1] not in ("", "\u2014") for v in varian):
-                    kata.append(("lain", romanisasi_baris(t, kode)))
                     i += 1
                     continue
             if kode == "id" and target == "en":
