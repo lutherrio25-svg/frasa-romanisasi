@@ -83,6 +83,10 @@ EN = {
  "above": "di atas", "below": "di bawah", "between": "di antara", "behind": "di belakang",
  "front": "depan", "middle": "tengah", "corner": "sudut", "edge": "tepi", "end": "akhir",
  "start": "awal", "top": "atas", "bottom": "bawah", "side": "sisi", "piece": "potong",
+ "cat": "kucing", "dog": "anjing", "rice": "nasi", "ball": "bola", "football": "sepak bola",
+ "egg": "telur", "chicken": "ayam", "water": "air", "stone": "batu", "hat": "topi",
+ "shoes": "sepatu", "shirt": "baju", "money": "uang", "price": "harga", "key": "kunci",
+ "letter": "surat", "story": "cerita", "dream": "mimpi", "luck": "keberuntungan", "smile": "senyuman",
 }
 
 nama = "english"

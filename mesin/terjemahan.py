@@ -347,6 +347,53 @@ def _ru_baca(baris):
         return None
 
 
+IRREG_EN = {"ate": "eat", "eaten": "eat", "went": "go", "gone": "go", "was": "be",
+            "were": "be", "been": "be", "did": "do", "done": "do", "had": "have",
+            "got": "get", "gotten": "get", "made": "make", "took": "take",
+            "taken": "take", "came": "come", "saw": "see", "seen": "see",
+            "knew": "know", "known": "know", "gave": "give", "given": "give",
+            "found": "find", "thought": "think", "told": "tell", "became": "become",
+            "left": "leave", "felt": "feel", "brought": "bring", "began": "begin",
+            "begun": "begin", "kept": "keep", "held": "hold", "wrote": "write",
+            "written": "write", "heard": "hear", "ran": "run", "spoke": "speak",
+            "spoken": "speak", "drove": "drive", "driven": "drive", "chose": "choose",
+            "chosen": "choose", "paid": "pay", "sent": "send", "spent": "spend",
+            "built": "build", "sold": "sell", "won": "win", "lost": "lose",
+            "sat": "sit", "stood": "stand", "understood": "understand",
+            "caught": "catch", "bought": "buy", "taught": "teach", "slept": "sleep",
+            "woke": "wake", "worn": "wear", "met": "meet", "flew": "fly",
+            "flown": "fly", "swam": "swim", "swum": "swim", "sang": "sing",
+            "sung": "sing", "drank": "drink", "drunk": "drink"}
+
+
+def _lemma_en(w):
+    """Kandidat bentuk dasar EN [infleksi -s/-ed/-ing/-ly] utk lookup bank —
+    'eats'->eat, 'studied'->study, 'running'->run, 'beautifully'->beautiful."""
+    w = w.lower()
+    if w in IRREG_EN:
+        return [IRREG_EN[w]]
+    out = []
+    if w.endswith("ies") and len(w) > 4:
+        out.append(w[:-3] + "y")            # studies -> study
+    if w.endswith("es") and len(w) > 3:
+        out += [w[:-2], w[:-1]]             # boxes->box, watches->watch(e)
+    if w.endswith("s") and len(w) > 3 and not w.endswith("ss"):
+        out.append(w[:-1])                  # cats -> cat
+    if w.endswith("ied") and len(w) > 4:
+        out.append(w[:-3] + "y")            # studied -> study
+    if w.endswith("ed"):
+        out += [w[:-2], w[:-1]]             # walked->walk, moved->move
+        if len(w) > 4 and w[-3] == w[-4]:
+            out.append(w[:-3])              # stopped -> stop
+    if w.endswith("ing"):
+        out += [w[:-3], w[:-3] + "e"]       # walking->walk, making->make
+        if len(w) > 5 and w[-4] == w[-5]:
+            out.append(w[:-4])              # running -> run
+    if w.endswith("ly") and len(w) > 4:
+        out.append(w[:-2])                  # beautifully -> beautiful
+    return out
+
+
 def _varian_ko(k):
     """Kupas partikel & akhiran Korea -> kandidat lemma utk lookup bank."""
     hasil = [k]
@@ -1358,6 +1405,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             varian = ([lem] if lem else []) + ([kn] if kn else []) + (_varian_ko(k) if kode == "ko" else [k])
             if kode in ("ms", "tl"):
                 varian += [_kunci(kode, a) for a in _akar_imbuhan(kode, k)]
+            if kode == "en":                # lemmatisasi -s/-ed/-ing/-ly + tak beraturan
+                varian += [_kunci("en", a) for a in _lemma_en(k)]
             varian = [v for v in dict.fromkeys(varian) if v]
             g = gols[i]
             if g in (None, "", "kata benda", "lainnya", "lain"):
