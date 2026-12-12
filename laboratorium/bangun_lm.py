@@ -41,11 +41,12 @@ def kalimat_sumber():
                     yield sel[3]; n += 1
     print("total kalimat korpus:", n)
 
-uni, bi = Counter(), Counter()
+uni, bi, tri = Counter(), Counter(), Counter()
 for s in kalimat_sumber():
     w = tok(s)
     uni.update(w)
     bi.update(zip(w, w[1:]))
+    tri.update(zip(w, w[1:], w[2:]))
 # simpan yang berarti (buang bigram sekali muncul utk ukuran)
 uni_s = dict(uni.most_common(60000))
 ambang = max(2, len(bi) // 300000)          # adaptif: korpus besar -> ambang ikut naik
@@ -53,10 +54,16 @@ bi_s = {"%s %s" % k: v for k, v in bi.items() if v >= ambang}
 while len(bi_s) > 1500000:                   # batas ukuran model
     ambang += 1
     bi_s = {"%s %s" % k: v for k, v in bi.items() if v >= ambang}
-model = {"unigram": uni_s, "bigram": bi_s,
-         "meta": {"sumber": "Tatoeba ind (CC BY 2.0 FR) + pasangan ber-ID 03",
+# trigram: simpan yang berfrekuensi >=2, batas 400rb [ukuran file git aman]
+tri_s = {"%s %s %s" % k: v for k, v in tri.items() if v >= 2}
+while len(tri_s) > 400000:
+    tri_s = {k: v for k, v in tri_s.items() if v >= 3}
+    break
+model = {"unigram": uni_s, "bigram": bi_s, "trigram": tri_s,
+         "meta": {"sumber": "Tatoeba ind (CC BY 2.0 FR) + pasangan ber-ID 03 + korpus/*.txt",
                   "jumlah_unigram": len(uni), "jumlah_bigram": len(bi),
-                  "bigram_tersimpan": len(bi_s), "dibangun": "2026-12-11"}}
+                  "jumlah_trigram": len(tri), "trigram_tersimpan": len(tri_s),
+                  "bigram_tersimpan": len(bi_s), "dibangun": "2026-12-13"}}
 json.dump(model, io.open(os.path.join(OUT, "ngram-id.json"), "w", encoding="utf-8"), ensure_ascii=False)
 print("unigram %d · bigram %d (tersimpan %d) -> 06-kelancaran/ngram-id.json"
       % (len(uni), len(bi), len(bi_s)))

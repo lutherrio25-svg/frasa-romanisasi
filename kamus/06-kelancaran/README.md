@@ -6,15 +6,18 @@ semakin pintar mesin.
 
 ## Isi
 
-- `ngram-id.json` — **unigram 60.000 + bigram 162.383** tersimpan (dari korpus
-  205.993 unigram · 3.614.535 bigram; bigram ≥2 disimpan). Trigram belum ada.
-- Sumber korpus: **Tatoeba** kalimat Indonesia (CC BY 2.0 FR) + sisi IND
-  pasangan ber-ID `03` — korpus mentah di `../../laboratorium/` (di-gitignore)
+- `ngram-id.json` (21,3 MB) — **unigram 60.000 · bigram 162.357 · trigram 648.174**
+  tersimpan (dari korpus 205.993 unigram · 3.614.535 bigram · 9.215.997 trigram).
+- Sumber korpus (**1.029.375 kalimat**, 2026-12-13): **Tatoeba** Indonesia
+  (CC BY 2.0 FR) + sisi IND pasangan ber-ID `03` + `korpus/*.txt` (leipzig
+  news) — korpus mentah di `../../laboratorium/` (di-gitignore)
 
 ## Cara pakai (mesin memakai otomatis)
 
-- `terjemahan._paling_lazim()` / `_rank_kand()` — memilih kandidat padanan
-  yang paling lancar menurut bigram (adaptif: model tumbuh → pilihan membaik)
+- `terjemahan._rank_kand()` — memilih kandidat padanan paling lancar menurut
+  **trigram [konteks 2 kata] > bigram** (adaptif: model tumbuh → membaik)
+- `terjemahan.skor_kelancaran(kata)` — log-prob dengan backoff
+  **trigram→bigram→unigram**
 - `terjemahan.skor_kelancaran(kata)` — skor log-prob kalimat (validasi)
 
 ## Validasi (2026-12-11)

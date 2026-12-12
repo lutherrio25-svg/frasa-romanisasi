@@ -504,17 +504,24 @@ def _lm():
 
 
 def skor_kelancaran(kata):
-    """skor log-prob bigram dengan backoff unigram — makin natural makin tinggi."""
+    """skor log-prob trigram->bigram->unigram backoff — makin natural makin tinggi."""
     m = _lm()
     if not m or not kata:
         return 0.0
     uni, bi = m["unigram"], m["bigram"]
+    tri = m.get("trigram") or {}
     N = sum(uni.values()) or 1
+    ws = ["<s>"] + [x.lower() for x in kata] + ["</s>"]
     skor = 0.0
-    for a, b in zip(["<s>"] + [x.lower() for x in kata], [x.lower() for x in kata] + ["</s>"]):
-        k = "%s %s" % (a, b)
-        if k in bi:
-            c = bi[k]; n_a = uni.get(a, 10)
+    for i in range(len(ws) - 1):
+        a, b = ws[i], ws[i + 1]
+        k2 = "%s %s" % (a, b)
+        k3 = "%s %s" % (ws[i - 1], k2) if i > 0 else None
+        if k3 and k3 in tri:
+            n2 = bi.get("%s %s" % (ws[i - 1], a), 10)
+            skor += __import__("math").log2((tri[k3] + 0.1) / (n2 + 1))
+        elif k2 in bi:
+            c = bi[k2]; n_a = uni.get(a, 10)
             skor += __import__("math").log2((c + 0.1) / (n_a + 1))
         else:
             skor += __import__("math").log2((uni.get(b, 0) + 0.1) / (N + 1)) - 4
@@ -661,7 +668,7 @@ def _paling_lazim(kand):
 
 
 def _rank_kand(kand, prev):
-    """Pilih kandidat paling lancar setelah kata sebelumnya (bigram ID)."""
+    """Pilih kandidat paling lancar setelah kata sebelumnya (trigram > bigram ID)."""
     if not kand:
         return None
     if not prev or len(kand) == 1:
@@ -670,10 +677,17 @@ def _rank_kand(kand, prev):
     if not m:
         return _paling_lazim(kand)
     bi = m["bigram"]
+    tri = m.get("trigram") or {}
+    prev2 = _KONTEKS[-2].lower() if len(_KONTEKS) >= 2 else ""
     def s(c):
-        return bi.get("%s %s" % (prev.lower(), c.lower()), 0)
+        c = c.lower()
+        if prev2:
+            t = tri.get("%s %s %s" % (prev2, prev.lower(), c), 0)
+            if t:
+                return (1, t)
+        return (0, bi.get("%s %s" % (prev.lower(), c), 0))
     terbaik = max(kand, key=s)
-    return terbaik if s(terbaik) > 0 else _paling_lazim(kand)
+    return terbaik if s(terbaik)[1] > 0 else _paling_lazim(kand)
 
 
 _CACHE_EN = {}
