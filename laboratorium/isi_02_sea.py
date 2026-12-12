@@ -100,6 +100,17 @@ for kode, (langsung, s) in sorted(pas.items()):
            "| \u2116 | Kalimat | Romanisasi (mesin) | ID |", "|---|---|---|---|"]
     for i, (kal, sid) in enumerate(baris, 1):
         out.append("| %d | %s | %s | `%s` |" % (i, kal.replace("|", "/"), romanisasi_baris(kal, kode), sid))
+    # pertahankan kalimat disusun/kurasi yang sudah ada [jangan hilang oleh regen]
+    p_lama = os.path.join(K2, "%s.md" % kode)
+    jaga = []
+    if os.path.isfile(p_lama):
+        for ln in io.open(p_lama, encoding="utf-8", errors="ignore"):
+            if re.match(r"^\| \d+ \|", ln):
+                sel = ln.split("|")
+                if len(sel) >= 5 and not re.match(r"^\s*`\d+`\s*$", sel[4]):
+                    jaga.append((sel[2].strip(), sel[3].strip(), sel[4].strip()))
+    for i, (kal, rom, sumber) in enumerate(jaga, len(baris) + 1):
+        out.append("| %d | %s | %s | %s |" % (i, kal, rom, sumber))
     io.open(os.path.join(K2, "%s.md" % kode), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
     print("%-8s -> %d kalimat (langsung %d)" % (kode, len(baris), langsung), flush=True)
 print("SELESAI")
