@@ -21,8 +21,7 @@ norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic", "tr": "turkish",
-             "fr": "french", "hi": "hindi", "de": "german"}
+             "ru": "russian", "ko": "korean", "ar": "arabic"}
 KODE2F2L = {v: k for k, v in KODE_FILE.items()}
 
 def kunci(kode, w):
@@ -43,7 +42,6 @@ def muat_bank(nama, kode):
     return bank
 
 SKRIP = {
-    "hi": ((0x0900, 0x097F),),
     "ko": ((0xAC00, 0xD7AF), (0x1100, 0x11FF), (0x3130, 0x318F)),
     "ar": ((0x0600, 0x06FF), (0x0750, 0x077F), (0xFB50, 0xFDFF), (0xFE70, 0xFEFF)),
     "ja": ((0x3040, 0x30FF), (0x31F0, 0x31FF), (0x4E00, 0x9FFF), (0xFF66, 0xFF9F)),
@@ -55,9 +53,6 @@ SKRIP = {
     "ms": ((0x0041, 0x005A), (0x0061, 0x007A), (0x00C0, 0x024F)),
     "tl": ((0x0041, 0x005A), (0x0061, 0x007A), (0x00C0, 0x024F)),
     "vi": ((0x0041, 0x005A), (0x0061, 0x007A), (0x00C0, 0x024F), (0x1EA0, 0x1EF9)),
-    "tr": ((0x0041, 0x005A), (0x0061, 0x007A), (0x00C0, 0x024F)),
-    "de": ((0x0041, 0x005A), (0x0061, 0x007A), (0x00C0, 0x024F)),
-    "fr": ((0x0041, 0x005A), (0x0061, 0x007A), (0x00C0, 0x024F)),
 }
 
 def _di_skrip(kode, kata):

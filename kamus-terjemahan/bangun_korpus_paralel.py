@@ -11,8 +11,8 @@ R = "C:/Users/STAR Corps/Documents/frasa"
 TAT = R + "/kamus-terjemahan/sumber/tatoeba"
 PAR = R + "/kamus-terjemahan/korpus-paralel"
 os.makedirs(PAR, exist_ok=True)
-BHS = {"tha": "th", "jpn": "ja", "cmn": "zh", "kor": "ko", "hin": "hi", "tur": "tr",
-       "vie": "vi", "tgl": "tl", "zsm": "ms", "rus": "ru", "fra": "fr", "deu": "de"}
+BHS = {"tha": "th", "jpn": "ja", "cmn": "zh", "kor": "ko",
+       "vie": "vi", "tgl": "tl", "zsm": "ms", "rus": "ru"}
 
 # ID uji (anti bocor)
 id_uji = set()

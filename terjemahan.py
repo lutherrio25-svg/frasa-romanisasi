@@ -22,10 +22,9 @@ norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic", "tr": "turkish",
-             "fr": "french", "hi": "hindi", "de": "german"}
+             "ru": "russian", "ko": "korean", "ar": "arabic"}
 JANGAN_TERJEMAH = {"nama", "toponim", "merek"}
-SOV = {"ja", "ko", "tr", "hi"}      # sumber subjek-objek-verba -> Indonesia S-V-O
+SOV = {"ja", "ko"}      # sumber subjek-objek-verba -> Indonesia S-V-O
 VSO = {"tl"}                  # sumber verba-subjek-objek
 NEG = {"th": {"ไม่", "ไม่ใช่"}, "ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
 BUANG_STRUKTURAL = {"ja", "zh", "ko", "th"}   # partikel/klasifikasi tata bahasa
@@ -42,8 +41,6 @@ PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
     "ko": {"나": "saya", "저": "saya", "너": "kamu", "당신": "kamu",
            "그": "dia", "그녀": "dia", "우리": "kita", "저희": "kita",
            "여러분": "semua orang"},
-    "hi": {"मैं": "saya", "तुम": "kamu", "आप": "Anda", "वह": "dia",
-           "हम": "kita", "वे": "mereka"},
 }
 # Kurasi sense kata lirik paling umum (pengetahuan bahasa, bukan dari baris uji) —
 # menang atas kandidat/kurasi bila keduanya sense-nya salah utk konteks lirik.
@@ -77,22 +74,6 @@ KATA_BAKU = {
            "没": "tidak", "沒": "tidak", "生活": "kehidupan", "世界": "dunia",
            "光": "cahaya", "歌": "lagu", "声音": "suara", "話": "kata",
            "夜": "malam", "风": "angin", "風": "angin", "梦": "mimpi", "夢": "mimpi"},
-    "hi": {"है": "adalah", "हैं": "adalah", "हूँ": "adalah", "रहा": "sedang",
-           "रहता": "sering", "हो": "menjadi", "होता": "terjadi", "लगा": "terasa",
-           "पसंद": "suka", "जीवन": "kehidupan", "दुनिया": "dunia", "प्रकाश": "cahaya",
-           "गीत": "lagu", "आवाज़": "suara", "शब्द": "kata", "रात": "malam",
-           "हवा": "angin", "सपना": "mimpi", "प्यार": "cinta"},
-    "de": {"ist": "adalah", "sind": "adalah", "habe": "punya", "hat": "punya",
-           "kann": "bisa", "bin": "adalah", "sein": "adalah", "werden": "akan",
-           "muss": "harus", "will": "ingin", "gehe": "pergi", "macht": "membuat",
-           "sieht": "melihat", "liebt": "mencintai", "sagt": "berkata",
-           "Leben": "kehidupan", "Welt": "dunia", "Licht": "cahaya", "Lied": "lagu",
-           "Nacht": "malam", "Traum": "mimpi", "Liebe": "cinta"},
-    "fr": {"ai": "punya", "est": "adalah", "suis": "adalah", "sont": "adalah",
-           "vais": "akan", "peux": "bisa", "fait": "membuat", "dit": "berkata",
-           "aime": "mencintai", "voit": "melihat", "veut": "ingin", "fais": "melakukan",
-           "vie": "kehidupan", "monde": "dunia", "lumière": "cahaya", "chanson": "lagu",
-           "nuit": "malam", "rêve": "mimpi", "amour": "cinta"},
     "ru": {"меня": "saya", "моя": "saya", "мой": "saya", "я": "saya",
            "его": "dia", "её": "dia", "их": "mereka", "наш": "kita",
            "есть": "adalah", "был": "pernah", "быть": "menjadi", "может": "bisa",
@@ -100,12 +81,6 @@ KATA_BAKU = {
            "жизнь": "kehidupan", "мир": "dunia", "свет": "cahaya", "песня": "lagu",
            "голос": "suara", "слово": "kata", "ночь": "malam", "мечта": "mimpi",
            "любовь": "cinta", "смысла": "makna", "минут": "menit", "десять": "sepuluh"},
-    "tr": {"bana": "kepada saya", "beni": "saya", "mi": "? (partikel tanya)",
-           "bu": "ini", "bunu": "ini", "şu": "itu", "sana": "kepadamu",
-           "istemiyorum": "tidak ingin", "yaşıyor": "hidup", "doğdum": "lahir",
-           "seviyorum": "mencintai", "biliyorum": "tahu", "gidiyorum": "pergi",
-           "hayat": "kehidupan", "dünya": "dunia", "ışık": "cahaya", "şarkı": "lagu",
-           "ses": "suara", "söz": "kata", "gece": "malam", "rüya": "mimpi", "aşk": "cinta"},
     "tl": {"mo": "(partikel)", "si": "(partikel)", "akong": "aku", "kong": "aku",
            "mong": "kamu", "nasa": "di", "anong": "apa", "magbakasyon": "berlibur",
            "nagsasalita": "berbicara", "mahal": "cinta", "buhay": "kehidupan",
@@ -128,7 +103,6 @@ PRONOMINA = {                            # fakta linguistik: penstabil POS konte
     "ja": {"私", "わたし", "僕", "俺", "あなた", "君", "彼", "彼女", "我々", "みんな"},
     "zh": {"我", "你", "您", "他", "她", "它", "我们", "你们", "他们", "大家"},
     "ko": {"나", "저", "너", "당신", "그", "그녀", "우리", "저희", "여러분"},
-    "hi": {"मैं", "तुम", "आप", "वह", "हम", "वे"},
 }
 # Frasa tutup-kelas + kolokasi umum (kurasi tata bahasa generik 2026-12-11 —
 # kata tanya, negasi majemuk, kopula; BUKAN disalin dari baris uji).
@@ -162,9 +136,6 @@ FRASA = {
            ("왜",): "mengapa", ("어떻게",): "bagaimana", ("언제",): "kapan",
            ("누구",): "siapa", ("아니다",): "bukan", ("여기",): "di sini",
            ("거기",): "di sana"},
-    "hi": {("कहाँ",): "di mana", ("क्या",): "apa", ("क्यों",): "mengapa",
-           ("कैसे",): "bagaimana", ("कब",): "kapan", ("कौन",): "siapa",
-           ("नहीं",): "tidak", ("यहाँ",): "di sini", ("वहाँ",): "di sana"},
 }
 _CACHE = {}
 

@@ -32,8 +32,8 @@ REGEN = "--regen-rom" in sys.argv
 
 KODE_FILE = {"indonesian": "id", "malay": "ms", "tagalog": "tl", "vietnamese": "vi",
              "thai": "th", "japanese": "ja", "chinese": "zh", "english": "en",
-             "russian": "ru", "korean": "ko", "arabic": "ar", "turkish": "tr",
-             "french": "fr", "hindi": "hi", "german": "de"}
+             "russian": "ru", "korean": "ko", "arabic": "ar",
+             }
 TARGET = ["thai", "japanese", "chinese", "russian", "korean", "arabic", "hindi",
           "malay", "tagalog", "vietnamese", "turkish", "french", "german"]
 

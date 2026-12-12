@@ -45,26 +45,13 @@ def baca_arg(argv: list[str]) -> tuple[list[str], bool]:
         else:
             posisi.append(a)
         i += 1
-    return (lang + posisi) or ["hi", "ko", "ru", "th", "ar"], refresh
+    return (lang + posisi) or ["ko", "ru", "th"], refresh
 
 
 # ------------------------------------------------------- backend tools ----
 def _per_baris(teks: str, fungsi) -> str:
     """Terapkan fungsi per baris; baris tanpa aksara target dibiarkan."""
     return "\n".join(fungsi(l) for l in teks.splitlines())
-
-
-def tool_hi(teks: str) -> str:
-    """Hindi/Punjabi -> IAST (aksharamukha): Devanagari & Gurmukhi."""
-    from aksharamukha.transliterate import convert_default
-
-    def f(l):
-        if any("ऀ" <= c <= "ॿ" for c in l):
-            return convert_default("Devanagari", "IAST", l)
-        if any("਀" <= c <= "੿" for c in l):
-            return convert_default("Gurmukhi", "IAST", l)
-        return l
-    return _per_baris(teks, f)
 
 
 def tool_ar(teks: str) -> str:
@@ -169,7 +156,7 @@ def tool_km(teks: str) -> str:
     return _per_baris(teks, f)
 
 
-BACKEND = {"hi": tool_hi, "ar": tool_ar, "ko": tool_ko,
+BACKEND = {"ko": tool_ko,
            "th": tool_th, "ru": tool_ru,
            "ar_kasual": tool_ar_kasual,
            "my": tool_my, "lo": tool_lo, "km": tool_km}

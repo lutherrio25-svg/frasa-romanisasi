@@ -9,9 +9,8 @@ import io, os, sys, json, time, re, urllib.request, urllib.parse
 R = "C:/Users/STAR Corps/Documents/frasa"
 OUT = R + "/kamus-terjemahan/korpus-paralel"
 os.makedirs(OUT, exist_ok=True)
-KODE = {"th": "tha", "ja": "jpn", "zh": "cmn", "ko": "kor", "hi": "hin",
-        "tr": "tur", "vi": "vie", "tl": "tgl", "ms": "msa", "ru": "rus",
-        "fr": "fra", "de": "deu"}
+KODE = {"th": "tha", "ja": "jpn", "zh": "cmn", "ko": "kor",
+        "vi": "vie", "tl": "tgl", "ms": "msa", "ru": "rus"}
 JUMLAH, PILIH_BHS = 5000, None
 a = sys.argv
 if "--jumlah" in a:

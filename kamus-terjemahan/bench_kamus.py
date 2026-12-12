@@ -46,8 +46,7 @@ JUMLAH_SAMPEL = 400                           # sampel per bahasa (urut Frek)
 # kode bench -> nama file bank 01-kata (file = nama bahasa internasional)
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic", "tr": "turkish",
-             "fr": "french", "hi": "hindi", "de": "german"}
+             "ru": "russian", "ko": "korean", "ar": "arabic"}
 
 TANDA_BACA = re.compile(r"[^\w\s]", re.UNICODE)
 SPASI = re.compile(r"\s+")

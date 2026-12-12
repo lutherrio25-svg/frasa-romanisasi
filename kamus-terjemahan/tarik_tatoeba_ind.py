@@ -8,9 +8,8 @@ import io, os, sys, json, time, urllib.request, urllib.parse
 
 K3 = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti"
 KODE = {"thai": "tha", "japanese": "jpn", "chinese": "cmn", "korean": "kor",
-        "arabic": "ara", "hindi": "hin", "turkish": "tur", "vietnamese": "vie",
-        "tagalog": "tgl", "malay": "msa", "russian": "rus", "french": "fra",
-        "german": "deu", "english": "eng"}
+        "arabic": "ara", "vietnamese": "vie",
+        "tagalog": "tgl", "malay": "msa", "russian": "rus", "english": "eng"}
 JUMLAH = 200
 if "--jumlah" in sys.argv:
     JUMLAH = int(sys.argv[sys.argv.index("--jumlah") + 1])

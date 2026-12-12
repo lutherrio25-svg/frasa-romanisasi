@@ -34,10 +34,6 @@ mengelompokkan — **tanpa terjemahan** (arti baru di lapisan berikutnya).
 | [`russian.md`](russian.md) | **Russian** (`ru`): Swadesh 207 + bank kata **665.719 baris** (34 file abjad; Romanisasi + Arti + Frek) |
 | [`korean.md`](korean.md) | **Korean** (`ko`): Swadesh 207 + bank kata **26.968 baris** (2 file abjad; Romanisasi + Arti + Frek) |
 | ~~Arabic (ar)~~ | **DIHAPUS dari lingkup 2026-12-11** (operator: romanisasi ar 0,353 terlalu rendah) — arsip di git history |
-| [`turkish.md`](turkish.md) | **Turkish** (`tr`): Swadesh 207 + bank kata **62.447 baris** (4 file abjad; Romanisasi + Arti + Frek) |
-| [`french.md`](french.md) | **French** (`fr`): Swadesh 207 + bank kata **301.183 baris** (16 file abjad; Romanisasi + Arti + Frek) |
-| [`hindi.md`](hindi.md) | **Hindi** (`hi`): Swadesh 207 + bank kata **23.856 baris** (2 file abjad; Romanisasi + Arti + Frek) |
-| [`german.md`](german.md) | **German** (`de`): Swadesh 207 + bank kata **622.039 baris** (32 file abjad; Romanisasi + Arti + Frek) |
 
 | [`kandidat-dan-keputusan.md`](kandidat-dan-keputusan.md) | **Antrean verifikasi42** (mentah, tanpa arti) · pola kandidat dari gap bench · format keputusan penambahan |
 

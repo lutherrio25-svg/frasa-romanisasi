@@ -20,10 +20,6 @@ penutur menang atas isi saat verifikasi.
 | [`russian.md`](russian.md) | **Russian** (Swadesh 207 + Ucapan) | 207 | 207 |
 | [`korean.md`](korean.md) | **Korean** (Swadesh 207 + Ucapan) | 207 | 207 |
 | ~~Arabic (ar)~~ | **DIHAPUS 2026-12-11** — arsip di git | — | — |
-| [`turkish.md`](turkish.md) | **Turkish** (Swadesh 207 + Ucapan) | 207 | 0 |
-| [`french.md`](french.md) | **French** (Swadesh 207 + Ucapan) | 207 | 0 |
-| [`hindi.md`](hindi.md) | **Hindi** (Swadesh 207 + Ucapan) | 207 | 207 |
-| [`german.md`](german.md) | **German** (Swadesh 207 + Ucapan) | 207 | 0 |
 | [`malay.md`](malay.md) | **Malay** (bank (lemma+frasa)) | 420 | 420 |
 | [`tagalog.md`](tagalog.md) | **Tagalog** (bank (lemma+frasa)) | 456 | 456 |
 | [`vietnamese.md`](vietnamese.md) | **Vietnamese** (bank (lemma+frasa)) | 349 | 349 |
@@ -37,14 +33,14 @@ penutur menang atas isi saat verifikasi.
 - Metode: alignmen monotonik berjangkar (padanan Swadesh sbg jangkar + zip sisa per segmen) — tanpa LLM
 
 ## Rekap (terverifikasi programatik)
-- **14 bahasa + catatan en-uk** — padanan Indonesia untuk seluruh bahasa `01-kata`
+- **8 bahasa + catatan en-uk** — padanan Indonesia untuk seluruh bahasa `01-kata`
 - **3502 baris padanan** — semuanya punya arti + sumber (100%)
 - 3 file bank (ms/tl/vi) = lemma+frasa dari kurasi bank lama (**`bank-kata/` kini
   dibuang operator** — file ini = satu-satunya dokumentasi padanan tsb)
 - 11 file Swadesh = 207 konsep × padanan Indonesia per № konsep
 
 ## Status
-- ✅ Padanan 14 bahasa selesai (2026-12-10) + kolom Ucapan (romanisasi mesin)
+- ✅ Padanan 8 bahasa selesai (2026-12-10) + kolom Ucapan (romanisasi mesin)
 - ✅ Ejaan baku KBBI diterapkan di sisi Indonesia (pensel→pensil, nafas→napas)
 - ⏳ Verifikasi penutur: antrean **42** → [`../01-kata/kandidat-dan-keputusan.md`](../01-kata/kandidat-dan-keputusan.md)
 - ✅ Alignmen Tatoeba: 339 sah + 1.919 kandidat (2026-12-10)

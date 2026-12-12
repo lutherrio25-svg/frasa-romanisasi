@@ -10,8 +10,7 @@ CACHE = os.path.join(K, "kamus/03-arti-dan-bukti/mesin/online-cache.json")
 M3 = os.path.join(K, "kamus/03-arti-dan-bukti/mesin")
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic", "tr": "turkish",
-             "fr": "french", "hi": "hindi", "de": "german"}
+             "ru": "russian", "ko": "korean", "ar": "arabic"}
 
 d = json.load(io.open(CACHE, encoding="utf-8"))
 per = {}

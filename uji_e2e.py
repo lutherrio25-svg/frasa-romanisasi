@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """uji_e2e.py — uji menyeluruh repo frasa (satu perintah, offline).
 
-Cakupan: kompilasi semua kode · fungsi mesin (romanisasi + terjemahan, 15 bahasa)
+Cakupan: kompilasi semua kode · fungsi mesin (romanisasi + terjemahan, 8 bahasa)
 · integritas bank (jumlah, batas 49.999, nomor lanjut) · alat kelola (--dry)
 · data wajib ada · kredensial nol.
 Pakai: python uji_e2e.py        -> exit 0 bila semua hijau
@@ -69,11 +69,11 @@ def t_bank():
                 if m.group(3).strip() not in ("", "—"): arti += 1
         if n > 49999:
             raise AssertionError("%s melewati 49.999 baris" % f)
-    if baris < 2502308:
+    if baris < 1450000:
         raise AssertionError("baris bank kurang")
-    if rom < 1189674:
+    if rom < 1060000:
         raise AssertionError("rom kurang")
-    if arti < 25764:
+    if arti < 17500:
         raise AssertionError("arti kurang")
 
 

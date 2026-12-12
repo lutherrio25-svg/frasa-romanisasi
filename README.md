@@ -17,8 +17,8 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 49 pasangan ber-ID
    (`uji_terjemahan.py`) — recall 0,471 / precision 0,416.
 3. **`kamus/` + laboratorium ukur** — bank 3.085.881 kata 15 bahasa
-   (Romanisasi 1.189.674 · Arti 25.764 sah + 800rb kandidat terkelola) +
-   label jenis + POS 1,2jt rekaman; bench romanisasi vs **romanisasi buatan
+   (Romanisasi 1.103.371 · Arti 18.560 sah + 800rb kandidat terkelola) +
+   label jenis + POS 850rb rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 
 
@@ -31,7 +31,6 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 | `zh.py` | Tionghoa | jieba+pypinyin,3 bentuk/run + apostrof | **0.628 / 0.901** (5 lagu; plafon pasangan) |
 | `ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.795** (4 lagu) |
 | `ar.py` | Arab | ISO233 + kosa lirik dialek + ASCII fold (0,275→**0,353**) | **0,353 / 0,526** — terendah (gap vokal/dialek) |
-| `hi.py` | Hindi (Devanagari) | aksharamukha IAST + pasca-proses gaya (0.465→0.884) | **0.884 / 0.988** (4 lagu) |
 | `th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0,558 / 0,567** (7 lagu) |
 | `vi.py` | Vietnam (Latin) | mode `latin` — **diakritik dipertahankan utuh** | **0.948 / 0.950** (5 lagu) |
 | `tr.py` | Turki (Latin) | mode `latin` | **0.738 / 0.850** (6 lagu) |
@@ -43,9 +42,9 @@ Backend per-aksara hanya dipasang **setelah menang benchmark vs manusia**
 ## Pelajaran (`pelajaran` di tiap file bahasa)
 
 Setiap `xx.py` memuat field `pelajaran` berisi angka bench + hasil **LLM
-poles** per bahasa. Temuan besar2026-12-07: LLM keyless (pollinations)
-**cenderung memangkas isi** — dari9 uji,4 `aktif` (lolos guardrail, poles
-murni spasi/tanda baca) dan4 **`ditolak_guardrail`** (kata259→180 dst) —
+poles** per bahasa. Temuan besar 2026-12-07: LLM keyless (pollinations)
+**cenderung memangkas isi** — dari 9 uji, 4 `aktif` (lolos guardrail, poles
+murni spasi/tanda baca) dan 4 **`ditolak_guardrail`** (kata 259→180 dst) —
 guardrail (kata ≤10%, baris sama) menolak dan kamus lokal tetap dipakai.
 
 > **Update2026-12-09 — LLM keyless DIBUANG** dari song-id & APK (keputusan
@@ -65,7 +64,7 @@ Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 | **Genius** — `genius.com/api/search` (tanpa token) + halaman lagu publik | pasangan **lirik asli** + **romanisasi manusia** `(Romanized)` = patokan bench; filter terjemahan/cover/varian ikut berlaku | konten publik (dikutip sebagai rujukan ukur) |
 | **Wiktionary** via [kaikki.org](https://kaikki.org) raw-wiktextract | kandidat padanan Indonesia (hub EN→X, sense-aligned) · gloss EN · **POS** 1,2jt rekaman · daftar **Swadesh** 207 konsep | CC BY-SA 4.0 |
 | **Tatoeba** bulk export | 893 kalimat ber-ID + **kunci jawaban bench terjemahan** (49 pasangan IND) | CC BY 2.0 FR |
-| **wordfreq 3.1.1** | frekuensi 14 bahasa → urutan bank `Frek` (Tier 1/2/3) | Apache-2.0 |
+| **wordfreq 3.1.1** | frekuensi 8 bahasa → urutan bank `Frek` (Tier 1/2/3) | Apache-2.0 |
 | **TNC** (Thai National Corpus, via PyThaiNLP) | frekuensi Thai (wordfreq tak punya `th`) — 106.122 kata | CC0-1.0 |
 | **UCD 18.0.0** (Unicode) | `kamus/00-karakter/`: 7 kelas karakter, 2.247 titik angka, P\*/S\*, 12 jebakan | Unicode License |
 | **CLDR** | 77 set digit lokal + pemformatan angka lokal | Unicode License |

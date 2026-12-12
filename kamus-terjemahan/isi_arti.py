@@ -14,8 +14,8 @@ import io, os, re, sys, json, unicodedata
 K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/01-kata"
 M3 = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/mesin"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
-LAYAK = {"russian": "ru", "german": "de", "chinese": "zh", "french": "fr",
-         "korean": "ko", "japanese": "ja", "hindi": "hi",
+LAYAK = {"russian": "ru", "chinese": "zh",
+         "korean": "ko", "japanese": "ja",
          "vietnamese": "vi"}   # vi: filter F2 (kandidat = kata Indonesia nyata) = 80,0%
 # ditahan: tl 79,9 · ms/tr 78,7 · ar 75 · th 70 (di bawah ambang >80%)
 DRY = "--dry" in sys.argv
