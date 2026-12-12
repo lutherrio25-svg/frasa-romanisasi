@@ -19,7 +19,7 @@ classifiers = [
 # Tanpa dependensi wajib: romanisasi jalan dengan stdlib saja.
 # Pustaka opsional (fugashi, jieba, pykakasi, pypinyin, ...) di-import LAZY
 # oleh konsumen (song-id / APK) — lihat README.
-dependencies = []
+dependencies = [ "iuliia",]
 
 [project.urls]
 Homepage = "https://github.com/lutherrio25-svg/frasa-romanisasi"

@@ -650,7 +650,7 @@ def _aksara_ke_roman(line: str) -> str:
       Devanagari -> aksharamukha IAST + PASCA-PROSES gaya kasual lirik
                     (_hi_kasual_kata)   hi 0.465 -> 0.884 (2026-12-10)
       Hangul    -> korean-romanizer (RR)          ko 0.695 -> 0.730
-      Cyrillic  -> transliterate (ISO9/GOST)      ru 0.764 -> 0.851
+      Cyrillic  -> iuliia BGN/PCGN (menang bench) 0.564 vs 0.479 lama
       Thai      -> pythainlp RTGS PER KATA        th 0.119 -> 0.557 (+0.437!)
       Arab      -> aksharamukha ISO233            ar 0.275 -> 0.285
     DITOLAK (bukti benchmark): Hindi/IAST BAKU -> kalah 0.266 -> 0.207
@@ -716,8 +716,15 @@ def _aksara_ke_roman(line: str) -> str:
                 return s
         except Exception:
             pass
-    # Cyrillic -> ISO9/GOST (gaya romanisasi manusia)
+    # Cyrillic -> BGN/PCGN via iuliia (menang benchmark: 0,564 vs 0,479
+    # ISO9/GOST — hasil/bench-kamus/uji-backend-baru.md 2026-12-12).
+    # Fallback ke transliterate bila iuliia tidak terpasang.
     if _r.search(r"[Ѐ-ӿ]", line):
+        try:
+            import iuliia as _iul
+            return _iul.BGN_PCGN.translate(line)
+        except Exception:
+            pass
         try:
             from transliterate import translit
             return translit(line, language_code="ru", reversed=True)

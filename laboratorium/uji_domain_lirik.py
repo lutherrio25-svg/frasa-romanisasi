@@ -9,6 +9,7 @@ from collections import Counter
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 sys.path.insert(0, R)
+sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import terjemahkan, romanisasi_baris
 D = R + "/hasil/bench-kamus/domain-lirik"
 a = sys.argv

@@ -47,7 +47,7 @@ hasil/                output bench & laporan
 | `runner/ja.py` | Jepang | fugashi+POS+Hepburn (patokan tertinggi) | **0.826 / 0.839** (7 lagu) |
 | `runner/ko.py` | Korea (Hangul) | korean-romanizer RR (0.695→0.730) | **0.944 / 0.908** (7 lagu) |
 | `runner/zh.py` | Tionghoa | jieba+pypinyin,3 bentuk/run + apostrof | **0.628 / 0.901** (5 lagu; plafon pasangan) |
-| `runner/ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.795** (4 lagu) |
+| `runner/ru.py` | Rusia (Cyrillic) | iuliia BGN/PCGN (menang bench 0,564 vs 0,479) | **0.851 / 0.795** (4 lagu) |
 | `runner/th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0,558 / 0,567** (7 lagu) |
 | `runner/vi.py` | Vietnam (Latin) | mode `latin` — **diakritik dipertahankan utuh** | **0.948 / 0.950** (5 lagu) |
 | `runner/tl.py` | Tagalog (Latin) | mode `latin` | **1.000 / 0.979** (6 lagu) |

@@ -9,6 +9,7 @@ from collections import Counter, defaultdict
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 sys.path.insert(0, R)
+sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import tokenisasi
 PAR = R + "/laboratorium/korpus-paralel"
 OUT = R + "/laboratorium/mesin"
