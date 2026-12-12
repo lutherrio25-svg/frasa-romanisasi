@@ -4680,7 +4680,7 @@
 {"kata": "ทำกับ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["traktir"]}
 {"kata": "ทำการบ้าน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to do homework.", "kandidat": []}
 {"kata": "ทำความสะอาด", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bersih"]}
-{"kata": "ทำงาน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bekerja"], "gloss_en": "to work; to perform work"}
+{"kata": "ทำงาน", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bekerja"], "gloss_en": "to work; to perform work", "terpilih": "bekerja"}
 {"kata": "ทำซ้ำ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mengulang"]}
 {"kata": "ทำตัว", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to behave", "kandidat": []}
 {"kata": "ทำตาม", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["salin", "eksemplar"]}
@@ -4759,7 +4759,7 @@
 {"kata": "ที่ตัดเล็บ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["gunting kuku"]}
 {"kata": "ที่ทำการ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kantor", "biro"], "gloss_en": "office.", "terpilih": "kantor"}
 {"kata": "ที่ทำการไปรษณีย์", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kantor pos"]}
-{"kata": "ที่ทำงาน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tempat kerja"]}
+{"kata": "ที่ทำงาน", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tempat kerja"], "terpilih": "tempat kerja"}
 {"kata": "ที่นอน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "mattress", "kandidat": []}
 {"kata": "ที่นั่ง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "seat, as chair, bench, etc; place to sit; space to sit", "kandidat": []}
 {"kata": "ที่นั่น", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["situ", "sana"]}
@@ -15735,7 +15735,7 @@
 {"kata": "ไนโอเบียม", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "niobium.", "kandidat": []}
 {"kata": "ไบต์", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bita"], "gloss_en": "byte."}
 {"kata": "ไบเบิล", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["alkitab"], "gloss_en": "Bible."}
-{"kata": "ไป", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["terlalu", "pergi"], "gloss_en": "to go; to move (away from the speaker); to leave; to depart"}
+{"kata": "ไป", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["terlalu", "pergi"], "gloss_en": "to go; to move (away from the speaker); to leave; to depart", "terpilih": "pergi"}
 {"kata": "ไปที่ชอบๆ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["beristirahat dalam damai"]}
 {"kata": "ไปยัง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["untuk", "bagi"]}
 {"kata": "ไปยาล", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "the abbreviation symbols in the Thai script (‹ฯ› and ‹ฯลฯ›).", "kandidat": []}

@@ -13713,7 +13713,7 @@
 {"kata": "工人", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "worker; laborer", "kandidat": []}
 {"kata": "工件", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "workpiece; work", "kandidat": []}
 {"kata": "工位", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "station; cubicle; workshop", "kandidat": []}
-{"kata": "工作", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kerjaan", "pekerjaan"], "gloss_en": "to work (to be engaged in a mental or physical activity)", "terpilih": "kerjaan"}
+{"kata": "工作", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kerjaan", "pekerjaan"], "gloss_en": "to work (to be engaged in a mental or physical activity)", "terpilih": "bekerja"}
 {"kata": "工作制", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "working hour system", "kandidat": []}
 {"kata": "工作坊", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "workshop; atelier (place where goods are made or repaired)", "kandidat": []}
 {"kata": "工作室", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "studio; workshop; atelier", "kandidat": []}

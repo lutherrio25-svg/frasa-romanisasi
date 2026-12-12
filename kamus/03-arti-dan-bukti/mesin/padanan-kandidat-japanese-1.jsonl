@@ -19744,7 +19744,7 @@
 {"kata": "働き", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "work; labor", "kandidat": []}
 {"kata": "働き掛ける", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "encourage, appeal to, pressure, work on someone", "kandidat": []}
 {"kata": "働き者", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "hard worker, busy bee", "kandidat": []}
-{"kata": "働く", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bekerja"], "gloss_en": "to work at a job, to labour"}
+{"kata": "働く", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bekerja"], "gloss_en": "to work at a job, to labour", "terpilih": "bekerja"}
 {"kata": "働く人", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buruh"]}
 {"kata": "像", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["gambar", "visi", "patung"]}
 {"kata": "僕", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["saya", "aku", "daku", "kamu", "tuan", "ustaz"]}
@@ -24669,7 +24669,7 @@
 {"kata": "図形", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "figure, diagram", "kandidat": []}
 {"kata": "図星", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "the black spot in the center of a target, bullseye", "kandidat": []}
 {"kata": "図書", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "books", "kandidat": []}
-{"kata": "図書館", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["perpustakaan", "bibliotek", "taman pustaka", "khizanatulkitab"], "gloss_en": "library (building)", "terpilih": "perpustakaan"}
+{"kata": "図書館", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["perpustakaan", "bibliotek", "taman pustaka", "khizanatulkitab"], "gloss_en": "library (building)", "terpilih": "perpustakaan"}
 {"kata": "図書館員", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pustakawan", "pustakawati"]}
 {"kata": "図案", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "design, pattern, sketch", "kandidat": []}
 {"kata": "図法", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "projection", "kandidat": []}
@@ -39314,7 +39314,7 @@
 {"kata": "炉心", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "nuclear reactor core", "kandidat": []}
 {"kata": "炉心熔融", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kebocoran nuklir"]}
 {"kata": "炊き出し", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "cooking and handing out rice, usually to victims of a disaster", "kandidat": []}
-{"kata": "炊く", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to cook grains, especially rice", "kandidat": []}
+{"kata": "炊く", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "to cook grains, especially rice", "kandidat": [], "terpilih": "memasak"}
 {"kata": "炊ける", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "be cooked, be done", "kandidat": []}
 {"kata": "炊事", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "cooking", "kandidat": []}
 {"kata": "炊爨", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "cooking a meal, especially rice", "kandidat": []}

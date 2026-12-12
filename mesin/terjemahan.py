@@ -179,6 +179,29 @@ FRASA = {
            ("누구",): "siapa", ("아니다",): "bukan", ("여기",): "di sini",
            ("거기",): "di sana"},
 }
+_GLOS = {}
+def _glos(kode):
+    """{kata: gloss_en} dari mesin — glosa 'to X' = penanda VERBA (bukti Wiktionary)."""
+    if kode in _GLOS:
+        return _GLOS[kode]
+    h = {}
+    nama = KODE_FILE.get(kode, kode)
+    d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
+    if os.path.isdir(d):
+        for f in sorted(os.listdir(d)):
+            if f.startswith("padanan-kandidat-%s-" % nama) and f.endswith(".jsonl"):
+                for ln in io.open(os.path.join(d, f), encoding="utf-8", errors="ignore"):
+                    try:
+                        r = json.loads(ln)
+                    except Exception:
+                        continue
+                    g = r.get("gloss_en") or ""
+                    if g:
+                        h[norm(r.get("kata", ""))] = g
+    _GLOS[kode] = h
+    return h
+
+
 _CACHE = {}
 
 
@@ -833,7 +856,7 @@ def _reorder(kode, kata, target="id"):
                 continue
             blok = [kata[i]]
             i += 1
-            while i < len(kata) and kata[i][0] in ("kata benda", "kata sifat", "lain", "kata bantu hitung"):
+            while i < len(kata) and kata[i][0] in ("kata benda", "kata sifat", "lain", "lainnya", "kata bantu hitung"):
                 blok.append(kata[i])
                 i += 1
             frasa.append(("K", blok))
@@ -852,7 +875,7 @@ def _reorder(kode, kata, target="id"):
         else:
             blok = [kata[i]]                      # NP utuh: benda + sifat penjelas
             i += 1
-            while i < len(kata) and kata[i][0] in ("kata sifat", "kata benda", "lain"):
+            while i < len(kata) and kata[i][0] in ("kata sifat", "kata benda", "lain", "lainnya"):
                 blok.append(kata[i])
                 i += 1
             frasa.append(("NP", blok))
@@ -900,6 +923,60 @@ def _reorder(kode, kata, target="id"):
             kata.insert(0, kata.pop(j))
             break
     return kata
+
+
+def _gabung_berpasangan(kode, toks, gols, lemmas, kana2):
+    """Gabung token melebih-pecah SEJAJAR dgn gol/lemma/kana (menjaga indeks):
+    fugashi memecah 図書館 -> 図書|館; gabungannya ada di kamus."""
+    bank, _l, kand, pil, _p, _pi = muat(kode)
+    kenal = set(bank) | set(kand) | set(pil)
+    T, G, L, K = [], [], [], []
+    i = 0
+    while i < len(toks):
+        gab = None
+        for Lg in (3, 2):
+            if i + Lg <= len(toks):
+                j = "".join(toks[i:i + Lg])
+                if _kunci(kode, j) in kenal:
+                    gab = (Lg, j)
+                    break
+        if gab:
+            Lg, j = gab
+            T.append(j)
+            G.append(gols[i] if i < len(gols) else None)
+            L.append(lemmas[i] if i < len(lemmas) else None)
+            K.append("".join(x for x in kana2[i:i + Lg] if x) or None)
+            i += Lg
+        else:
+            T.append(toks[i])
+            G.append(gols[i] if i < len(gols) else None)
+            L.append(lemmas[i] if i < len(lemmas) else None)
+            K.append(kana2[i] if i < len(kana2) else None)
+            i += 1
+    return T, G, L, K
+
+
+def _gabung_kata(kode, toks):
+    """Gabungkan token yang melebih-pecah bila gabungannya = kata kamus
+    [fugashi memecah 図書館 -> 図書|館 padahal kamus punya 図書館]."""
+    bank, _l, kand, pil, _p, _pi = muat(kode)
+    kenal = set(bank) | set(kand) | set(pil)
+    out = []
+    i = 0
+    while i < len(toks):
+        g = False
+        for L in (3, 2):
+            if i + L <= len(toks):
+                gab = "".join(toks[i:i + L])
+                if _kunci(kode, gab) in kenal:
+                    out.append(gab)
+                    i += L
+                    g = True
+                    break
+        if not g:
+            out.append(toks[i])
+            i += 1
+    return out
 
 
 def _normalisasi_en(toks):
@@ -1032,14 +1109,19 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         ru = _ru_baca(baris) if kode == "ru" else None
         if ko:
             toks, gols, lemmas = ko
+            toks, gols, lemmas, kana2 = _gabung_berpasangan(kode, toks, gols, lemmas, kana2)
         elif ja:
             toks, gols, lemmas, kana2 = ja
+            toks, gols, lemmas, kana2 = _gabung_berpasangan(kode, toks, gols, lemmas, kana2)
         elif ru:
             toks, gols, lemmas = ru
+            toks, gols, lemmas, kana2 = _gabung_berpasangan(kode, toks, gols, lemmas, kana2)
         else:
             toks = tokenisasi(kode, baris)
             if kode == "en":
                 toks = _normalisasi_en(toks)
+            if kode in ("ja", "zh", "ko"):
+                toks = _gabung_kata(kode, toks)   # segmenter melebih-pecah
             gols = _tag(kode, toks) if toks else []
             lemmas = [None] * len(toks)
         kata = []
@@ -1084,6 +1166,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 varian += [_kunci(kode, a) for a in _akar_imbuhan(kode, k)]
             varian = [v for v in dict.fromkeys(varian) if v]
             g = gols[i]
+            if g in (None, "", "kata benda") and _glos(kode).get(k, "").startswith("to "):
+                g = "kata kerja"          # glosa 'to X' = verba (bukti Wiktionary)
             prep = PARTIKEL_DEPAN.get(kode, {}).get(t) or PARTIKEL_DEPAN.get(kode, {}).get(k)
             if prep:                  # partikel kasus bermakna -> preposisi ID
                 kata.append(("kata depan", prep))
@@ -1263,7 +1347,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 st_set = set()
                 for v in varian:
                     st_set.update(_STAT(kode).get(v, []))
-                terkunci = bool(arti_bank and arti_bank in st_set)
+                terkunci = (bool(arti_bank and arti_bank in st_set) or
+                            any(pil_k.get(v) for v in varian))   # terpilih = kurasi gloss-sense
                 if not terkunci:
                     titik.append((len(kata), opsi[:4]))
             _pilih_an = opsi[0]
@@ -1303,6 +1388,18 @@ def romanisasi_baris(teks: str, kode: str) -> str:
                 teks = " ".join(h for h in hira if h) or teks
             except Exception:
                 pass
-        return _romanize_local(teks)
+        hasil = _romanize_local(teks)
+        if kode == "zh":
+            # buang bentuk rangkap pinyin ['wo men women' -> 'wo men'] —
+            # bentuk gabungan = varian dari token sebelumnya
+            s = hasil.split()
+            bersih = []
+            for i, w in enumerate(s):
+                awalan = "".join(s[max(0, i - 2):i])
+                if w == awalan and len(w) >= 4:
+                    continue
+                bersih.append(w)
+            hasil = " ".join(bersih)
+        return hasil
     except Exception:
         return teks

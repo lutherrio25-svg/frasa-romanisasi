@@ -4538,7 +4538,7 @@
 {"kata": "도상학", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["ikonografi"]}
 {"kata": "도색적", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["mesum"]}
 {"kata": "도서", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["buku", "kitab"], "gloss_en": "book", "terpilih": "buku"}
-{"kata": "도서관", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["perpustakaan", "bibliotek", "taman pustaka", "khizanatulkitab"], "gloss_en": "library", "terpilih": "perpustakaan"}
+{"kata": "도서관", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["perpustakaan", "bibliotek", "taman pustaka", "khizanatulkitab"], "gloss_en": "library", "terpilih": "perpustakaan"}
 {"kata": "도서관원", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pustakawan", "pustakawati"]}
 {"kata": "도선사", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pilot", "penerbang"]}
 {"kata": "도시", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kota"], "gloss_en": "city"}
@@ -16065,7 +16065,7 @@
 {"kata": "일치하다", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["menyetujui", "berjanji"]}
 {"kata": "일터", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tempat kerja"], "gloss_en": "workplace"}
 {"kata": "일품", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "the first rank of office", "kandidat": []}
-{"kata": "일하다", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tenaga kerja", "kerja"]}
+{"kata": "일하다", "status": "SAH (kurasi glosa 2026-12-13)", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tenaga kerja", "kerja"], "terpilih": "bekerja"}
 {"kata": "일행", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "gloss_en": "party, company, troupe", "kandidat": []}
 {"kata": "일화", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["episode", "anekdot"], "gloss_en": "anecdote", "terpilih": "anekdot"}
 {"kata": "일회용 기저귀", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["popok sekali pakai"]}
