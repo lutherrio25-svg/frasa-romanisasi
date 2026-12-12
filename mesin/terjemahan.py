@@ -125,6 +125,8 @@ ISTILAH_EN = {"superhero": "pahlawan super", "girlfriend": "pacar", "boyfriend":
               "school": "sekolah", "water": "air", "friend": "teman"}
 MILIK_EN = {"my": "saya", "your": "kamu", "his": "dia", "her": "dia",
             "our": "kita", "their": "mereka"}
+VERBA_TUTUP_ID_EN = {"ingin": "want", "mau": "want", "bisa": "can", "akan": "will",
+                     "perlu": "need", "suka": "like", "harus": "must", "boleh": "may"}
 VERBA_TUTUP_EN = {"want": "mau", "like": "suka", "need": "perlu", "be": "jadi",
                   "can": "bisa", "will": "akan", "would": "akan", "makan": "makan"}
 PRONOMINA = {                            # fakta linguistik: penstabil POS konteks
@@ -140,8 +142,7 @@ FRASA = {
     # sumber=id -> istilah tetap utk target en (hukum pola target; tabel per-pair
     # penuh menyusul bersama matriks 14x14)
     "en": {},
-    "id": {("ingin",): "want", ("mau",): "want",          # ingin == mau
-           ("luar", "angkasa"): "outer space", ("luar", "negeri"): "abroad",
+    "id": {("luar", "angkasa"): "outer space", ("luar", "negeri"): "abroad",
            ("air", "mata"): "tears", ("tangan", "kanan"): "right hand"},
     "th": {("อยู่", "ที่ไหน"): "di mana", ("ไม่", "รู้"): "tidak tahu",
            ("ไม่", "ได้"): "tidak", ("ไม่", "มี"): "tidak ada",
@@ -930,13 +931,23 @@ def _poles_en(kalimat: str) -> str:
             kata[i] = w.replace(lw, "I") if lw in w else "I"
     MODAL = {"want", "need", "like", "going"}
     VERBA = {"go", "come", "see", "take", "eat", "drink", "read", "work",
-             "buy", "make", "give", "say", "know", "hear", "sleep", "live"}
+             "buy", "make", "give", "say", "know", "hear", "sleep", "live",
+             "want", "like", "need", "get", "feel", "think", "love"}
     for i in range(len(kata) - 1):
         lw = kata[i].strip(".,!?;:\"'()").lower()
         berikut = kata[i + 1].strip(".,!?;:\"'()").lower()
         if lw in MODAL and berikut in VERBA:
             kata.insert(i + 1, "to")
             break
+    # keseimbangan verba: subjek orang ketiga tunggal -> verba + 's'
+    # ['he', 'want', 'to', 'sleep'] -> 'he wants to sleep'
+    SUBJEK_DIA = {"he", "she", "it", "this", "that"}
+    if len(kata) >= 2 and kata[0].lower() in SUBJEK_DIA:
+        for i in range(1, min(3, len(kata))):
+            w = kata[i].strip(".,!?;:\"'()")
+            if w.lower() in VERBA and not w.endswith("s"):
+                kata[i] = w + "s"
+                break
     keluar = " ".join(kata)
     if keluar:
         keluar = keluar[0].upper() + keluar[1:]
@@ -1072,6 +1083,12 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 # sah (이/은) -> lanjut lookup seperti biasa
                 if not any(bank.get(v, ("", ""))[1] not in ("", "\u2014") for v in varian):
                     kata.append(("lain", romanisasi_baris(t, kode)))
+                    i += 1
+                    continue
+            if kode == "id" and target == "en":
+                v2 = VERBA_TUTUP_ID_EN.get(k.lower())
+                if v2:
+                    kata.append(("kata kerja", v2))
                     i += 1
                     continue
             if kode == "en":
