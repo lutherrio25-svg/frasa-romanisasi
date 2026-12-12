@@ -18,6 +18,7 @@ kita
 adalah
 ke
 semua
+ada
 pada
 apa
 lagi
@@ -27,6 +28,11 @@ mana
 itu
 dia
 tidak
+anda
+kepada
+daripada
+ialah
+ia
 baik
 lebih
 mereka
@@ -37,6 +43,7 @@ hari
 juga
 kalau
 atau
+bagi
 anak
 lain
 tu
@@ -44,6 +51,7 @@ cakap
 akan
 keluar
 malaysia
+selamat
 macam
 sama
 kawan
@@ -56,6 +64,7 @@ tahun
 kerana
 kata
 suka
+tetapi
 beliau
 dua
 hidup
@@ -65,10 +74,12 @@ banyak
 bila
 dunia
 hati
+mak
 pernah
 salah
 atas
 besar
+bersama
 kampung
 rumah
 sebab
@@ -387,14 +398,3 @@ sabah
 baca
 kod
 mengapa
-peribadi
-suami
-kunci
-laporan
-otak
-rahsia
-separuh
-ubat
-kesalahan
-langkah
-matahari

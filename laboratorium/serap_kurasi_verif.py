@@ -13,9 +13,18 @@ from terjemahan import romanisasi_baris
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
 
-data = json.load(io.open(os.path.join(R, "laboratorium", "kurasi_verif_tl_vi.json"), encoding="utf-8"))
-for nama, kode in (("tl", "tagalog"), ("vi", "vietnamese")):
+data = {}
+import glob
+for fp in sorted(glob.glob(os.path.join(R, "laboratorium", "kurasi_verif_*.json"))):
+    d = json.load(io.open(fp, encoding="utf-8"))
+    for k, v in d.items():
+        if k != "aturan":
+            data.setdefault(k, {}).update(v)
+KODE = {"tl": "tagalog", "vi": "vietnamese", "ms": "malay", "th": "thai", "ja": "japanese"}
+for nama, kode in KODE.items():
     pas = data.get(nama, {})
+    if not pas:
+        continue
     # 1) isi kolom ✍ di daftar verifikasi
     p = os.path.join(V, "verifikasi-%s.md" % nama)
     t = io.open(p, encoding="utf-8").read().splitlines()
