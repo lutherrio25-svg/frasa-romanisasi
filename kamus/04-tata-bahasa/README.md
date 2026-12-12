@@ -8,7 +8,7 @@ partikel = pembuang penanda · ragam = register.
 
 | Jenis | File | Keterangan |
 |---|---|---|
-| **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (24 file) | rekaman `{kata, pos, golongan, sumber}` dari Wiktionary (kaikki) + tagger offline (unidic·jieba·PyThaiNLP). Coverage: ja/zh/th 100% · en 62% · ko 46% · vi 43% · id 39% · ru 33% · tl 29% · ms 20% · km/lo/my dari TAG Wiktionary (8.721/2.130/7.727 rekaman) · tet 209 [turunan arti] |
+| **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (±30 file) | **±1,13 juta rekaman** `{kata, pos, golongan, sumber}` dari TAG Wiktionary [anotasi manusia] pada kaikki PENUH 2026-12-13: ru 425.843 · zh 329.665 · ja 196.699 · ko 45.129 · th 32.892 · tl 29.957 · vi 32.801 · ms 14.850 · km 8.721 · my 7.727 · lo 2.130 · tet 209 [turunan arti] + tagger offline (unidic·jieba·PyThaiNLP) sebagai pelengkap |
 | **Label jenis** | `label-<bahasa>.json` (14 file) | **161.487 entri terlabel** (2026-12-13): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
 | **Catatan tata bahasa** | `<bahasa>.md` (14 file) | pola kalimat, partikel/konjungsi/adposisi, negasi, ragam per bahasa |
 | **Data Indonesia** | `normalisasi-indonesian.json` · `sinonim-indonesian.json` · `frasa-umum.json` | normalisasi lisan→baku · sinonim & register · frasa lazim id↔en |
@@ -36,7 +36,9 @@ partikel = pembuang penanda · ragam = register.
 
 ## Status jujur
 
-- POS km/lo/my/tet KINI ADA dari tag pos Wiktionary [anotasi manusia, tanpa
-  tagger lokal] — tetum masih turunan arti Indonesia [revisi penutur dipersilakan]
+- POS SEMUA 14 bahasa kini terisi dari tag pos Wiktionary [anotasi manusia,
+  tanpa tagger lokal] — sumber kaikki dinyatakan HABIS terpanen [label ·
+  glosa-persis · kandidat · inventaris · POS] · tetum turunan arti Indonesia
+  [revisi penutur dipersilakan]
 - Frasa berperan komposisi (klausa verba) sengaja tidak dibuat entri frasa
 - `eats` (infleksi -s Inggris) belum lemmatisasi — celah lama, bukan regresi

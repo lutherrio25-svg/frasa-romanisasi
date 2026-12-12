@@ -39,10 +39,25 @@ def tulis(nama, rows):
     return len(rows), len(bagi)
 
 for nama, f_kaikki, kode in (("khmer", "Khmer", "km"), ("lao", "Lao", "lo"),
-                             ("burmese", "Burmese", "my")):
+                             ("burmese", "Burmese", "my"),
+                             ("japanese", "Japanese", "ja"), ("thai", "Thai", "th"),
+                             ("korean", "Korean", "ko"), ("chinese", "Chinese", "zh"),
+                             ("russian", "Russian", "ru"), ("tagalog", "Tagalog", "tl"),
+                             ("malay", "Malay", "ms"), ("vietnamese", "Vietnamese", "vi")):
     p = os.path.join(KJ, f_kaikki + ".jsonl")
     rows = []
     lihat = set()
+    for f in sorted(os.listdir(M)):
+        if re.fullmatch(r"pos-%s-\d+\.jsonl" % re.escape(nama), f):
+            for ln in io.open(os.path.join(M, f), encoding="utf-8", errors="ignore"):
+                try:
+                    r0 = json.loads(ln)
+                except Exception:
+                    continue
+                w0 = nkey(r0.get("kata", ""))
+                if w0 and w0 not in lihat:
+                    lihat.add(w0)
+                    rows.append(r0)          # baris lama IKUT terbawa, bukan cuma dedupe
     for ln in io.open(p, encoding="utf-8", errors="ignore"):
         try:
             r = json.loads(ln)
