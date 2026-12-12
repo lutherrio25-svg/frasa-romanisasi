@@ -1,9 +1,9 @@
-# indonesian — bank kata bermakna (Arti kurasi), bagian 1
+# indonesian — bank kata bahasa SASARAN, bagian 1
 
-> Bahasa SASARAN terjemahan — kata Indonesia tidak punya 'arti' (makna dirinya
-> sendiri), jadi baris bermakna = 0. Inventaris kata penuh (10.000+) ada di
-> [`../05-perluasan-frekuensi/inventaris-indonesian.txt`](../05-perluasan-frekuensi/inventaris-indonesian.txt)
-> · Swadesh Indonesia = sumber arti utk bank SEA di [`../03-arti-dan-bukti/`](../03-arti-dan-bukti/).
+> Kolom **Arti** = `—` BUKAN data hilang: Indonesia adalah bahasa sasaran
+> terjemahan — maknanya dirinya sendiri. Nilai baris ini = **Kata + Frek**
+> (sisi lain kamus; rujukan validitas kata Indonesia utk alat seperti
+> `laboratorium/isi_arti.py`). Kelengkapan: `../05-perluasan-frekuensi/inventaris-indonesian.txt`.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|

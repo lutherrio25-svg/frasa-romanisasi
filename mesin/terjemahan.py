@@ -26,8 +26,30 @@ KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietname
 JANGAN_TERJEMAH = {"nama", "toponim", "merek"}
 SOV = {"ja", "ko"}      # sumber subjek-objek-verba -> Indonesia S-V-O
 VSO = {"tl"}                  # sumber verba-subjek-objek
+POSTPOSISI = {"ja", "ko"}    # keterangan DI DEPAN partikel kasus
+# POLA KALIMAT MILIK BAHASA TARGET (hukum 2026-12-12): output wajib memakai
+# pola bahasa target-nya sendiri — id/en/... = S-P-O-Pel-K; ja/ko = S-K-O-P;
+# zh = S-K-P-O; tl = P-S-O-K. Pel dipakai bila ada (urutan sama dgn O kedua).
+POLA_TARGET = {
+    "id": ("S", "P", "O", "Pel", "K"), "en": ("S", "P", "O", "Pel", "K"),
+    "ms": ("S", "P", "O", "Pel", "K"), "vi": ("S", "P", "O", "Pel", "K"),
+    "ru": ("S", "P", "O", "Pel", "K"), "th": ("S", "P", "O", "Pel", "K"),
+    "km": ("S", "P", "O", "Pel", "K"), "lo": ("S", "P", "O", "Pel", "K"),
+    "my": ("S", "P", "O", "Pel", "K"), "tet": ("S", "P", "O", "Pel", "K"),
+    "ja": ("S", "K", "O", "Pel", "P"), "ko": ("S", "K", "O", "Pel", "P"),
+    "zh": ("S", "K", "P", "O", "Pel"), "tl": ("P", "S", "O", "Pel", "K"),
+}
 NEG = {"th": {"ไม่", "ไม่ใช่"}, "ja": {"ない", "ぬ"}, "zh": {"不", "没"}, "ko": {"안", "못"}}
 BUANG_STRUKTURAL = {"ja", "zh", "ko", "th"}   # partikel/klasifikasi tata bahasa
+# partikel kasus yang BERMakna -> preposisi Indonesia (kelas tutup kurasi;
+# yang benar2 kosong makna tetap dibuang). kasus '東京で' = 'di Tokyo'.
+PARTIKEL_DEPAN = {
+    "ja": {"で": "di", "に": "di", "へ": "ke", "から": "dari", "まで": "sampai",
+           "と": "dengan", "より": "dari"},
+    "ko": {"에서": "di", "에게": "kepada", "한테": "kepada", "에": "di", "로": "ke",
+           "으로": "ke", "부터": "dari", "까지": "sampai"},
+    "zh": {"在": "di", "从": "dari", "向": "ke", "到": "ke", "跟": "dengan"},
+}
 PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
     "th": {"ผม": "saya", "ฉัน": "saya", "กู": "aku", "หนู": "saya", "ดิฉัน": "saya",
            "เธอ": "kamu", "คุณ": "kamu", "พี่": "kakak", "น้อง": "adik",
@@ -306,12 +328,21 @@ def muat(kode):
         return _CACHE[kode]
     nama = KODE_FILE.get(kode, kode)
     bank = {}
+    rom_alias = {}                      # jalur 2: aksara -> romanisasi -> id
     for f in sorted(os.listdir(os.path.join(KAMUS, "01-kata"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
             for ln in io.open(os.path.join(KAMUS, "01-kata", f), encoding="utf-8").read().splitlines():
                 m = re.match(r"^\| \d+ \| ([^|]+?) \| ([^|]*?) \| ([^|]*?) \| (\d+) \|$", ln)
                 if m:
-                    bank[_kunci(kode, m.group(1))] = (m.group(2).strip(), m.group(3).strip(), int(m.group(4)))
+                    isi = (m.group(2).strip(), m.group(3).strip(), int(m.group(4)))
+                    bank[_kunci(kode, m.group(1))] = isi
+                    # jalur 2: alias rom dari MESIN TERKINI dulu (bacaan benar),
+                    # kolom rom lama = cadangan (bisa berisi bacaan usang)
+                    for rom in (romanisasi_baris(m.group(1).strip(), kode), m.group(2).strip()):
+                        if rom and rom != "\u2014" and rom != m.group(1).strip():
+                            rom_alias.setdefault(_kunci(kode, rom), isi)
+    for rk, isi in rom_alias.items():   # alias rom hanya bila kunci masih kosong
+        bank.setdefault(rk, isi)         # (kata asli menang — jalur 1 didahulukan)
     label = {}
     p = os.path.join(KAMUS, "04-tata-bahasa", "label-%s.json" % nama)
     if os.path.isfile(p):
@@ -758,33 +789,84 @@ def _akar_imbuhan(kode, k):
                   key=lambda d: -len(d))
 
 
-def _reorder(kode, kata):
-    """Susun ke urutan Indonesia (S-V-O) — pola dari 02-kalimat/pola-kalimat-dunia:
-    S-O-V (ja/ko/tr/hi) & V-S-O (ar) perlu geser verba; S-P-O sudah dekat.
-    v2: blok multi-verba (rantai aux) + fronting kata tanya (semua bahasa)."""
+def _reorder(kode, kata, target="id"):
+    """RAKIT ke pola baku Indonesia — HUKUM OUTPUT/INPUT (lihat
+    02-kalimat/pola-kalimat-dunia.md): 8 pola S-P-O-Pel-K.
+      S-P · S-P-O · S-P-Pel · S-P-K · S-P-O-Pel · S-P-O-K · S-P-Pel-K · S-P-O-Pel-K
+    Pel = pelengkap (tak bisa jadi subjek pasif) · K = keterangan (SELALU akhir).
+    Frasa nomina utuh tak terpecah ('kalung emas' tetap bersama).
+    Sumber S-O-V (ja/ko) & V-S-O (tl) dirakit ulang; aturan tata bahasa di atas
+    statistik korpus."""
     tanya = {"di mana", "apa", "kapan", "siapa", "mengapa", "bagaimana",
              "kenapa", "berapa", "where", "what", "when", "who", "why", "how"}
-    if kode in SOV:
-        verbs = [x for x in kata if x[0] in ("kata kerja", "kata bantu")]
-        if verbs:
-            sisanya = [x for x in kata if x[0] not in ("kata kerja", "kata bantu")]
-            pos_subj = 0
-            for j, x in enumerate(sisanya):
-                if x[0] == "kata ganti":
-                    pos_subj = j + 1
-                    break
-            kata = sisanya[:pos_subj] + verbs + sisanya[pos_subj:]
-    elif kode in VSO:
-        verbs = [x for x in kata if x[0] in ("kata kerja", "kata bantu")]
-        if verbs:
-            sisanya = [x for x in kata if x[0] not in ("kata kerja", "kata bantu")]
-            pos_subj = 0
-            for j, x in enumerate(sisanya):
-                if x[0] in ("kata ganti", "kata benda"):
-                    pos_subj = j + 1
-                    break
-            kata = sisanya[:pos_subj] + verbs + sisanya[pos_subj:]
-    # fronting kata tanya — Indonesia mendahulukan kata tanya
+    # 1) kelompokkan token jadi frasa berperan (NP = nomina + penjelasnya)
+    frasa = []
+    i = 0
+    while i < len(kata):
+        g, w = kata[i]
+        if g == "kata depan":                     # K: preposisi + keterangannya
+            if kode in POSTPOSISI and frasa and frasa[-1][0] == "NP":
+                # postposisi (ja で/に, ko 에서): keterangannya DI DEPAN partikel
+                # 'tokyo di' -> blok [di, tokyo] (preposisi dahulu utk target id)
+                frasa.append(("K", [kata[i]] + frasa.pop()[1]))
+                i += 1
+                continue
+            blok = [kata[i]]
+            i += 1
+            while i < len(kata) and kata[i][0] in ("kata benda", "kata sifat", "lain", "kata bantu hitung"):
+                blok.append(kata[i])
+                i += 1
+            frasa.append(("K", blok))
+        elif g == "kata keterangan":
+            frasa.append(("K", [kata[i]]))
+            i += 1
+        elif g in ("kata kerja", "kata bantu"):
+            frasa.append(("P", [kata[i]]))
+            i += 1
+        elif g == "kata ganti":
+            frasa.append(("NP", [kata[i]]))
+            i += 1
+        else:
+            blok = [kata[i]]                      # NP utuh: benda + sifat penjelas
+            i += 1
+            while i < len(kata) and kata[i][0] in ("kata sifat", "kata benda", "lain"):
+                blok.append(kata[i])
+                i += 1
+            frasa.append(("NP", blok))
+    # 2) tetapkan peran: NP sebelum P pertama = S; sesudah P: ke-1 = O,
+    #    ke-2 = Pel, sisanya Pel (urutan kemunculan dipertahankan)
+    idx_p = next((j for j, (r, _) in enumerate(frasa) if r == "P"), len(frasa))
+    n_np = 0
+    peran = []
+    for j, (r, blok) in enumerate(frasa):
+        if r == "NP":
+            n_np += 1
+            if kode in SOV:
+                # S-O-V: NP#1 = subjek; NP#2 = objek; NP#3+ = pelengkap
+                r = ("S", "O", "Pel")[min(n_np - 1, 2)]
+            elif kode in VSO:
+                # P-S-O: NP#1 (sesudah P) = subjek; berikutnya objek/pelengkap
+                r = ("S", "O", "Pel")[min(n_np - 1, 2)]
+            elif j < idx_p:
+                r = "S" if n_np == 1 else "S+"     # subjek majemuk tetap di depan P
+            else:
+                r = "O" if n_np == 2 else "Pel"
+        peran.append((r, blok))
+    # 3) rakit menurut HUKUM pola: S+ | P | O | Pel | K
+    kelompok = {"S+": [], "S": [], "P": [], "O": [], "Pel": [], "K": []}
+    for r, blok in peran:
+        kelompok.setdefault(r, []).append(blok)
+    keluar = []
+    # rakit menurut POLA BAHASA TARGET (hukum: pola milik target)
+    for k in POLA_TARGET.get(target, POLA_TARGET["id"]):
+        if k == "S":
+            for blok in kelompok["S"] + kelompok["S+"]:   # subjek (+majemuk) dulu
+                keluar.extend(blok)
+        else:
+            for blok in kelompok.get(k, []):
+                keluar.extend(blok)
+    kata = keluar
+    # 4) fronting kata tanya — Indonesia mendahulukan kata tanya
     for j, x in enumerate(kata):
         if x[1].lower() in tanya and j > 0:
             kata.insert(0, kata.pop(j))
@@ -815,8 +897,30 @@ def _nbest(kata, titik, beam=24, atas=5):
     return [[tuple(x) for x in c] for c in kandidat[:atas]]
 
 
+_TUTUP_DIALIASKAN = False
+def _alias_kelas_tutup():
+    """Jalur 2 utk kelas tutup: tambah kunci ROMANISASI ke tabel pronomina/
+    negasi/kata-baku sehingga input romaji/romanisasi tetap terlayani
+    ('phom' -> saya, bukan jatuh ke arti 'rambut')."""
+    global _TUTUP_DIALIASKAN
+    if _TUTUP_DIALIASKAN:
+        return
+    _TUTUP_DIALIASKAN = True
+    for tabel in (PRONOMINA_ID, NEG, KATA_BAKU, PRONOMINA):
+        for k, d in list(tabel.items()):
+            if isinstance(d, dict):
+                for w, v in list(d.items()):
+                    rom = romanisasi_baris(w, k)
+                    if rom and rom != w:
+                        d.setdefault(_kunci(k, rom), v)
+            elif isinstance(d, (set, frozenset)):
+                tambah = {_kunci(k, romanisasi_baris(w, k)) for w in d}
+                d |= {x for x in tambah if x}
+
+
 def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
+    _alias_kelas_tutup()
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     keluar = []
     for baris in teks.splitlines():
@@ -875,6 +979,11 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 varian += [_kunci(kode, a) for a in _akar_imbuhan(kode, k)]
             varian = [v for v in dict.fromkeys(varian) if v]
             g = gols[i]
+            prep = PARTIKEL_DEPAN.get(kode, {}).get(t) or PARTIKEL_DEPAN.get(kode, {}).get(k)
+            if prep:                  # partikel kasus bermakna -> preposisi ID
+                kata.append(("kata depan", prep))
+                i += 1
+                continue
             if kode in BUANG_STRUKTURAL and g in ("partikel", "kata bantu hitung"):
                 i += 1
                 continue            # penanda struktural (は/を/เล่ม/은/이): POS menang
@@ -942,7 +1051,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     if ar and ar not in opsi:
                         opsi.append(ar)
             if not opsi:
-                daring = _cari_online(kode, k) or _cari_online(kode, (lem or k))
+                rom_t = romanisasi_baris(t, kode)
+                daring = (_cari_online(kode, k) or _cari_online(kode, (lem or k)) or
+                          (rom_t if rom_t != t else None) and _cari_online(kode, rom_t))
                 if daring:
                     opsi = [daring]
                 else:
@@ -998,11 +1109,16 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         if target == "id" and titik:
             kandidat_kal = []
             for sek in _nbest(kata, titik, atas=5):
-                kandidat_kal.append(_reorder(kode, [list(x) for x in sek]))
-                kandidat_kal.append([list(x) for x in sek])   # urutan polos ikut berkompetisi
+                kandidat_kal.append(_reorder(kode, [list(x) for x in sek], target))
+                # urutan polos hanya berlomba utk bahasa berorde dekat Indonesia
+                # (S-P-O); utk S-O-V [ja/ko] & V-S-O, aturan tata bahasa MENANG
+                # atas statistik korpus — kasus 'saya air minum' vs 'saya minum
+                # air': bigram 'air minum' kuat tapi urutan Indonesia wajib S-V-O
+                if kode not in SOV and kode not in VSO:
+                    kandidat_kal.append([list(x) for x in sek])
             kata = max(kandidat_kal, key=_skor_seq)
         else:
-            kata = _reorder(kode, kata)
+            kata = _reorder(kode, kata, target)
         keluar.append(" ".join(x[1] for x in kata if x[1]))
     return "\n".join(x for x in keluar if x)
 

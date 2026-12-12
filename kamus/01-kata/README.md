@@ -1,8 +1,9 @@
 # Kata — Lapisan 1 (bank kata bermakna)
 
-> **Aturan bank (2026-12-12): hanya baris BERMakna.** Mesin terjemahan hanya membaca
-> kolom **Arti** — baris tanpa arti tidak menyimpan nilai mesin, jadi tidak disimpan
-> di sini. Kata + Frek penuh (**1.405.156 baris, 14 bahasa**) ada di
+> **Aturan bank (2026-12-12): hanya baris BERMakna.** 'Bermakna' = punya **Arti**
+> (bahasa sumber) ATAU merupakan **bahasa sasaran** (Indonesia: Kata+Frek = isi
+> berarti, kolom Arti memang `—` karena maknanya dirinya sendiri). Mesin terjemahan
+> membaca kolom Arti; baris lain tanpa nilai tidak disimpan di sini. Kata + Frek penuh (**1.405.156 baris, 14 bahasa**) ada di
 > [`../05-perluasan-frekuensi/inventaris-<lang>.txt`](../05-perluasan-frekuensi/) —
 > itulah antrean kerja & tier (T1 ≤ 10.000 · T2 ≤ 100.000 · T3 sisanya).
 

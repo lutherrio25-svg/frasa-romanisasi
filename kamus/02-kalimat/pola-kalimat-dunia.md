@@ -36,3 +36,42 @@ tipologi umum linguistik; verifikasi lanjut = WALS, menyusul).
 - ✅ Peta urutan kata 15 bahasa + partikel struktural (2026-12-10; jv/su dihapus)
 - ⏳ Verifikasi WALS (World Atlas of Language Structures) = menyusul
 - ⏳ Contoh per pola (kalimat terklasifikasi per pola) → `04-tata-bahasa`
+
+
+## HUKUM POLA KALIMAT (ditetapkan operator 2026-12-12)
+
+**Prinsip: pola kalimat = milik bahasa TARGET-nya.** Input diparsing menurut pola
+bahasa SUMBER; output wajib memakai pola bahasa TARGET — bukan mencetak pola
+Indonesia ke semua bahasa.
+
+### A. Pola baku Indonesia (8 variasi S-P-O-Pel-K) — rujukan wajib output `id`
+
+| Pola | Contoh |
+|---|---|
+| S-P | Adik tidur. |
+| S-P-O | Ibu memasak nasi. |
+| S-P-Pel | Indonesia berlandaskan Pancasila. |
+| S-P-K | Ayah pergi ke kantor. |
+| S-P-O-Pel | Kakak membelikan adik baju baru. |
+| S-P-O-K | Saya membaca buku di perpustakaan. |
+| S-P-Pel-K | Dia belajar bahasa Inggris setiap malam. |
+| S-P-O-Pel-K | Ayah membelikan ibu kalung emas kemarin. |
+
+- **Pel (pelengkap)** = unsur yang tidak bisa dijadikan subjek kalimat pasif
+  (mis. "Pancasila" pada "berlandaskan Pancasila")
+- **K (keterangan)** = selalu urutan terakhir (tempat/waktu/cara)
+- Frasa nomina utuh tak boleh terpecah ("kalung emas" tetap bersama)
+
+### B. Pola per bahasa target (implementasi: `POLA_TARGET` di `mesin/terjemahan.py`)
+
+| Target | Pola | Catatan |
+|---|---|---|
+| id · en · ms · vi · ru · th · km · lo · my · tet | S-P-O-Pel-K | K terakhir |
+| ja · ko | S-K-O-P | verba di akhir (S-O-V) |
+| zh | S-K-P-O | frasa keterangan sebelum verba ("我在图书馆看书") |
+| tl | P-S-O-K | V-S-O |
+
+Aturan turunan yang berlaku di mesin: partikel kasus yang bermakna (ja `で/に`,
+ko `에서/에`…) menjadi preposisi target (di/ke/dari) · postposisi keterangannya
+di depan partikel · aturan tata bahasa MENANG atas statistik korpus (kasus
+'saya air minum' vs 'saya minum air').
