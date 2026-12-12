@@ -1,9 +1,6 @@
 # thai — bank kata bermakna (Arti kurasi), bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor
-> berlanjut antar file. HANYA baris berarti (Arti != —) — kata tanpa
-> arti + tier Frek tinggal di `../05-perluasan-frekuensi/inventaris-thai.txt`.
-> Arti menyusul = tambah baris baru [alur perbarui_bank].
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
