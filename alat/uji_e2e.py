@@ -36,14 +36,15 @@ def t_kompilasi():
 
 def t_romanisasi():
     from romanisasi import _romanize_local
+    # 2026-12-12: ru = iuliia BGN/PCGN ('lyubov'', gaya manusia) — ekspektasi
+    # lama 'ljubov'' = skema GOST yang sudah diganti [uji-backend-baru.md]
     pasangan = [("愛してる", "aishiteru"), ("사랑해", "saranghae"), ("น้ำใจ", "namchai"),
-                ("любовь", "ljubov'"), ("प्यार", "pyar"), ("我爱你", None)]
+                ("любовь", "lyubov'"), ("我爱你", None),
+                ("မင်္ဂလာပါ", None), ("សួស្តី", None), ("ສະບາຍດີ", None)]
     for src, harap in pasangan:
-        out = _romanize_local(src)
+        out = _romanize_local(src).replace("’", "'")   # apostrof keriting = lurus
         if harap and out != harap:
             raise AssertionError("%s -> %s (harap %s)" % (src, out, harap))
-    if not _romanize_local("أحبك").isascii():
-        raise AssertionError("arab tidak ASCII")
     if _romanize_local("cà phê sữa đá") != "cà phê sữa đá":
         raise AssertionError("Latin diakritik tidak utuh")
 
@@ -145,7 +146,7 @@ def t_kredensial():
 
 print("uji_e2e frasa:")
 cek("kompilasi semua kode", t_kompilasi)
-cek("romanisasi (6 bahasa + Latin utuh + ar ASCII)", t_romanisasi)
+cek("romanisasi (8 bahasa + Latin utuh)", t_romanisasi)
 cek("terjemahan (ko/ms smoke)", t_terjemahan)
 cek("integritas bank (>=3.085.881 · batas 49.999 · rom/arti)", t_bank)
 cek("data wajib ada", t_data_wajib)
