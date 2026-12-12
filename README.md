@@ -16,8 +16,8 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
    kurasi POS-cocok → kandidat POS-cocok → kandidat-1 → romanisasi (tak
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 834 pasangan ber-ID 8 bahasa
    (`uji_terjemahan.py`) — recall 0,404 / precision 0,375.
-3. **`kamus/` + laboratorium ukur** — bank 1.492.783 kata 8 bahasa
-   (Romanisasi 1.103.371 · Arti 18.560 sah + 695rb kandidat terkelola) +
+3. **`kamus/` + laboratorium ukur** — bank 108.519 kata bermakna 8 bahasa + inventaris 1.384.707 kata
+   (Arti 18.560 sah + 695rb kandidat terkelola; inventaris penuh di 05/) +
    label jenis + POS 850rb rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 
@@ -25,6 +25,9 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 
 > Lingkup operator 2026-12-12: **semua bahasa Asia Tenggara masuk, kecuali
 > Jawa & Sunda** (km/lo/my/tet dikembalikan; fr/de/hi/tr dibuang permanen).
+> 2026-12-12: **bank kata km/lo/my/tet dibangun** (tet 192 Swadesh kurasi ·
+> km 816 · my 915 · lo 171 dari kecocokan glosa Wiktionary + segmentasi kamus
+> utk aksara tanpa spasi) — kandidat penuh PERLU VERIFIKASI di 03/mesin.
 
 | File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench romanisasi) |
 |---|---|---|---|

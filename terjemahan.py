@@ -22,7 +22,7 @@ norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic"}
+             "ru": "russian", "ko": "korean", "ar": "arabic", "tet": "tetum", "km": "khmer", "lo": "lao", "my": "burmese"}
 JANGAN_TERJEMAH = {"nama", "toponim", "merek"}
 SOV = {"ja", "ko"}      # sumber subjek-objek-verba -> Indonesia S-V-O
 VSO = {"tl"}                  # sumber verba-subjek-objek
@@ -591,7 +591,56 @@ def _pilih_en(kode, k, g):
     return None
 
 
+_KAMUS_SEG = {}
+def _segmen_kamus(kode, potongan):
+    """Segmentasi greedy longest-match utk aksara tanpa spasi (km/my/lo) —
+    basis: kata bank 01-kata + inventaris 05 bahasa itu; sisa = token karakter."""
+    if kode not in _KAMUS_SEG:
+        s = set()
+        dasar = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kamus")
+        nama = KODE_FILE.get(kode, kode)
+        d1 = os.path.join(dasar, "01-kata")
+        for f in os.listdir(d1):
+            if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
+                for ln in io.open(os.path.join(d1, f), encoding="utf-8", errors="ignore"):
+                    m = re.match(r"^\| \d+ \| ([^|]+) \|", ln)
+                    if m:
+                        s.add(norm(m.group(1)))
+        d5 = os.path.join(dasar, "05-perluasan-frekuensi")
+        p = os.path.join(d5, "inventaris-%s.txt" % nama)
+        if os.path.isfile(p):
+            for ln in io.open(p, encoding="utf-8", errors="ignore"):
+                if ln.strip():
+                    s.add(norm(ln.split("\t")[0]))
+        _KAMUS_SEG[kode] = s
+    kata = _KAMUS_SEG[kode]
+    hasil = []
+    i = 0
+    while i < len(potongan):
+        cocok = None
+        for L in range(min(15, len(potongan) - i), 0, -1):
+            if norm(potongan[i:i + L]) in kata:
+                cocok = L
+                break
+        if cocok:
+            hasil.append(potongan[i:i + cocok])
+            i += cocok
+        else:
+            hasil.append(potongan[i])
+            i += 1
+    return hasil
+
+
 def tokenisasi(kode, teks):
+    if kode in ("km", "my", "lo"):          # aksara tanpa spasi: segmentasi kamus
+        hasil = []
+        for bagian in re.findall(r"[\w\u1780-\u17FF\u1000-\u109F\u0E80-\u0EFF]+|[^\w\s]",
+                                 teks, flags=re.UNICODE):
+            if re.fullmatch(r"[\w\u1780-\u17FF\u1000-\u109F\u0E80-\u0EFF]+", bagian):
+                hasil += _segmen_kamus(kode, bagian)
+            else:
+                hasil.append(bagian)
+        return hasil
     if kode == "th":
         try:
             from pythainlp import word_tokenize

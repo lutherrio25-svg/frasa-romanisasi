@@ -1,0 +1,816 @@
+{"kata": "ក្រហម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["merah"], "glosa": ["to be red"]}
+{"kata": "សំណាងល្អ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good luck"]}
+{"kata": "ល្អ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good, nice", "beautiful, pretty, handsome"]}
+{"kata": "ម៉ោង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["hour (unit of time)", "time of day"]}
+{"kata": "ថ្ងៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["day (unit of time)", "sun"]}
+{"kata": "អាទិត្យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["matahari"], "glosa": ["week (unit of time)", "sun"]}
+{"kata": "ខែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["moon", "month (unit of time)"]}
+{"kata": "ឆ្នាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["year (unit of time)"]}
+{"kata": "មួយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["one"]}
+{"kata": "ពីរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["two"]}
+{"kata": "បី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tiga"], "glosa": ["three"]}
+{"kata": "បួន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["four"]}
+{"kata": "ប្រាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["lima"], "glosa": ["five"]}
+{"kata": "ប្រាំមួយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["enam"], "glosa": ["six"]}
+{"kata": "ប្រាំពីរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tujuh"], "glosa": ["seven"]}
+{"kata": "ប្រាំបី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["delapan"], "glosa": ["eight"]}
+{"kata": "ប្រាំបួន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sembilan"], "glosa": ["nine"]}
+{"kata": "ដប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sepuluh"], "glosa": ["ten"]}
+{"kata": "មិន...ទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not"]}
+{"kata": "បក្សី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["burung"], "glosa": ["bird"]}
+{"kata": "ត្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fish", "pawn"]}
+{"kata": "ដើមឈើ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["tree"]}
+{"kata": "ឈើ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["wood", "tree"]}
+{"kata": "ម៉ែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother, mama"]}
+{"kata": "ម្ដាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother"]}
+{"kata": "លោកខែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["moon"]}
+{"kata": "ព្រះច័ន្ទ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["moon"]}
+{"kata": "អី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["apa"], "glosa": ["what, something, anything"]}
+{"kata": "ស្អី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["apa"], "glosa": ["what"]}
+{"kata": "សម្លាប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["to kill, to murder, to suppress, to eliminate, to destroy", "to tan (leather)"]}
+{"kata": "ម្ដង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["one time"]}
+{"kata": "ឆ្មា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kucing"], "glosa": ["cat"]}
+{"kata": "ទឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water, liquid, juice", "round (as of a boxing match)"]}
+{"kata": "សួស្ដីឆ្នាំថ្មី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["happy new year"]}
+{"kata": "ភូមិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["village", "country, region, place"]}
+{"kata": "សុខសប្បាយជាទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how are you?"]}
+{"kata": "ថ្លៃទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how much does it cost?"]}
+{"kata": "តារា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bintang"], "glosa": ["star (celestial or movie)"]}
+{"kata": "ផ្កាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bintang"], "glosa": ["star, planet, constellation", "star-shaped object or marking"]}
+{"kata": "ហាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panas"], "glosa": ["hot; pungent (as onions, garlic, mustard, etc)", "bitter; acrid; sharp tasting (as a wild bamboo shoot)"]}
+{"kata": "ម៉ោងប៉ុន្មានហើយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["apa"], "glosa": ["what time is it?"]}
+{"kata": "ប៉ុន្មាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how much?, how many?", "some, several, a few, a certain number"]}
+{"kata": "នាម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["name", "noun"]}
+{"kata": "សង្គ្រាមលោកលើកទី១", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["world war i"]}
+{"kata": "តើអ្នកនិយាយភាសាអង់គ្លេសទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["do you speak english?"]}
+{"kata": "នាងស្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you (to younger female)"]}
+{"kata": "មិន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not, non- (usually requires the phrase-final negative particle ទេ (tei))"]}
+{"kata": "ខ្ញុំមិនយល់ទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i don't understand"]}
+{"kata": "កមល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["lotus flower", "heart, feeling"]}
+{"kata": "ខ្នួច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["knot; short lengths of twisted green bamboo or rattan used to attach thatch to roofs", "desire"]}
+{"kata": "ទ័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["heart, mind, feelings, will"]}
+{"kata": "បេះដូង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["heart", "heart; soul"]}
+{"kata": "សុទ្ធាវាស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["dwelling place of the pure in heart", "the five brahman heavens"]}
+{"kata": "ជលធរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["langit"], "glosa": ["sky, rain cloud(s), nimbus clouds; ocean"]}
+{"kata": "នភា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["langit"], "glosa": ["sky, atmosphere, air, cloud"]}
+{"kata": "នភាល័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["langit"], "glosa": ["sky, atmosphère"]}
+{"kata": "គ្មាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not to have, there is/are not"]}
+{"kata": "ទណ្ឌឃាដ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["killer (the name of the diacritic ៍ (៍) which suppresses—or kills—the letter over which it is written, causing it to be silent)", "capital punishment, death penalty"]}
+{"kata": "អរគុណ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["thank you, thanks"]}
+{"kata": "កណ្ដាល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["middle, center", "earth (world of our current life, as opposed to afterlife)"]}
+{"kata": "ថ្មី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new, recent, modern"]}
+{"kata": "មុខ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mulut"], "glosa": ["face, front", "decoration (on a cake)"]}
+{"kata": "ភ្នែក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mata"], "glosa": ["eye", "bud"]}
+{"kata": "ឆ្កែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["dog"]}
+{"kata": "ឫស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["akar"], "glosa": ["root (of a plant, tooth)", "root"]}
+{"kata": "ក្របី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water buffalo"]}
+{"kata": "ដី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["earth; soil", "land; ground"]}
+{"kata": "ក្មេង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anak"], "glosa": ["child", "youngster"]}
+{"kata": "ភ្លើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire, flame", "light, flare"]}
+{"kata": "អគ្គីភ័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire, disaster caused by fire"]}
+{"kata": "បាយកក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["cold rice, leftover rice"]}
+{"kata": "បាយឆៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["uncooked rice; rice that is not well cooked"]}
+{"kata": "មេឃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["langit"], "glosa": ["sky, firmament", "cloud"]}
+{"kata": "ខ្ពង់មេឃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["langit"], "glosa": ["vault of the sky"]}
+{"kata": "លក្ស្មី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["siapa"], "glosa": ["lakshmi (goddess of beauty and wealth)", "brahman deities who bring good fortune and wealth"]}
+{"kata": "ឪពុក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ayah"], "glosa": ["father"]}
+{"kata": "មួយម៉ឺន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sepuluh"], "glosa": ["ten thousand"]}
+{"kata": "អាយុវែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["long life, longevity"]}
+{"kata": "កុំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["do not..., let's not"]}
+{"kata": "គូ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["pair, counterparts", "couple, husband and wife"]}
+{"kata": "ដើម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["trunk (of a tree or of the body), stock (of a rifle)", "stalk"]}
+{"kata": "ញី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["woman, dame (insultingly to refer to loose women)"]}
+{"kata": "ស្ត្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["woman, lady, girl", "women"]}
+{"kata": "ថី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["apa"], "glosa": ["why? what?"]}
+{"kata": "ថីមិន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["why not + verb; of course + verb"]}
+{"kata": "ប្រអប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mulut"], "glosa": ["box, case", "panel, pane"]}
+{"kata": "សន្លឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["daun"], "glosa": ["sheet (of paper)", "leaf"]}
+{"kata": "ម្រេច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hitam"], "glosa": ["black pepper (piper nigrum)"]}
+{"kata": "ឈ្មោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["name, first name, given name", "reputation"]}
+{"kata": "ថ្វាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give, offer (to royalty, clergy, or deities)", "to worship, venerate, make obeisance to"]}
+{"kata": "រក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["melihat"], "glosa": ["to look for, search for, seek", "to look up"]}
+{"kata": "ពិឃាត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["to kill, to murder; to execute"]}
+{"kata": "ទសបញ្ញត្តិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sepuluh"], "glosa": ["ten commandments"]}
+{"kata": "ទស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sepuluh"], "glosa": ["ten"]}
+{"kata": "ឃើញ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["melihat"], "glosa": ["to see, perceive", "to understand"]}
+{"kata": "ក្រមារ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["banyak"], "glosa": ["a sturdy traditional cambodian cotton garment with many uses, scarf, towel"]}
+{"kata": "ខ្ញុំមិនចេះនិយាយភាសាអង់គ្លេស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i don't speak english"]}
+{"kata": "ចេះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahu"], "glosa": ["to know (how to do), be able to, can", "to keep on doing, constantly, always, incessantly"]}
+{"kata": "ញូវដេលហ៊ី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new delhi (the capital city of india)"]}
+{"kata": "ស្វាហៈ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["it is right; it is correct (used at the beginning or end of religious or magical formulae)", "may it be powerful!; may it be glorious! (used by brahmans during a ceremony in honor of agni, ព្រះអគ្គី (prĕəhʼkkii), god of fire)"]}
+{"kata": "ញូដេលី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new delhi (the capital city of india)"]}
+{"kata": "ចាស់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["to be old, mature", "to be former"]}
+{"kata": "ខ្ញុំឈ្មោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["my name is"]}
+{"kata": "បង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i, me, my (husband speaking to wife; older sibling speaking to younger sibling; older friend speaking to younger friend)", "you, your (wife speaking to husband; younger sibling speaking to older sibling; younger friend speaking to older friend)"]}
+{"kata": "កុំដេកចាំស្លាប់ កុំអង្គុយចាំមាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["do not lie waiting for death or sit waiting to become rich; embarrassment of stupidity will bring knowledge, embarrassment of poverty will bring riches; knowing yourself as ignorant will make you wise; do not act as if dead before you have lived, live your life then die; associate with the learned, do not imitate those who are ignorant"]}
+{"kata": "សុភមង្គល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["happiness; good fortune; prosperity"]}
+{"kata": "មេត្រីភាព", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["friendship, friendliness", "good relations, peace"]}
+{"kata": "ស្លាប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die", "to be dead, lifeless, numb, paralyzed"]}
+{"kata": "សោយទិវង្គត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die"]}
+{"kata": "បងស្រឡាញ់អូន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i love you (man to woman)"]}
+{"kata": "អូនស្រឡាញ់បង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i love you (woman to man)"]}
+{"kata": "ដេក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["to lie down, recline", "to sleep"]}
+{"kata": "ពីណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["di mana"], "glosa": ["from where, whence", "somewhere, anywhere"]}
+{"kata": "ដឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahu"], "glosa": ["to know (a fact), be aware of, be familiar with", "to understand, comprehend"]}
+{"kata": "ថា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["berkata"], "glosa": ["to say, tell, pronounce", "to criticize, blame"]}
+{"kata": "ចាបមួយនៅដៃប្រសើរក្រៃ ជាងចាបដប់នៅលើឈើ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["burung"], "glosa": ["a bird in the hand is worth two in the bush"]}
+{"kata": "ចាប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["any small sparrow-like bird"]}
+{"kata": "ខួប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["anniversary", "a year"]}
+{"kata": "គ៖", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["that is (copulative)"]}
+{"kata": "ធាតុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["substance, element, matter", "element of consciousness, essence"]}
+{"kata": "ដែល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["siapa"], "glosa": ["who, which", "where"]}
+{"kata": "ខ្ញុំមិនចេះនិយាយភាសាខ្មែរទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i don't speak khmer"]}
+{"kata": "រងា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["to be cold"]}
+{"kata": "ខ្មៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hitam"], "glosa": ["black"]}
+{"kata": "ឆ្កែបា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["male dog"]}
+{"kata": "ឈាម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood"]}
+{"kata": "តើអ្នកនិយាយភាសាខ្មែរទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["do you speak khmer?"]}
+{"kata": "ពាក្យឫស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["akar"], "glosa": ["a root word from which are created new derived words (ពាក្យក្លាយ) by affixation of a prefix (p-, prv-, bvn-,...) or infix (-b-, -n-, -vn-,...). this derivational process is very common in khmer, though largely no longer productive"]}
+{"kata": "ពាក្យក្លាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["akar"], "glosa": ["a word derived from a root word (ពាក្យឫស) by affixation of a prefix (p-, prv-, bvn-,...) or infix (-b-, -n-, -vn-,...). this derivational process is very common in khmer, though largely no longer productive"]}
+{"kata": "ព្រហ្មវិហារ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["the name of the four virtues that are practiced by brahmas and that one who wants to be as pure as a brahma should practice, namely:", "the name of the four virtues that are practiced by brahmas and that one who wants to be as pure as a brahma should practice, namely:"]}
+{"kata": "មាស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["gold", "dearest one"]}
+{"kata": "ទ្វារ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["door; entrance; opening; gate", "one of the 10 mystical entrances or portals of the human body (ears, eyes, nares, mouth, navel, anus, and urinary meatus)"]}
+{"kata": "សាច់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["meat, flesh, muscle", "wooden parts of a tree, pulp (of a fruit)"]}
+{"kata": "យុគលពិន្ទុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["\"two dots\", a symbol (ៈ (ៈ)) that represents the shortened long vowel ា (ា) plus glottal stop, i.e. /a’/ after a-series consonants or /ea’/ after o-series consonants, in words borrowed from sanskrit and pali", "colon (:)"]}
+{"kata": "កាកបាទ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["crow's foot or kakabat, a diacritic (៎) used in writing to indicate the rising intonation of an exclamation or interjection; often placed on particles such as ណា៎ (៎na), ហ្ន៎ (ហ្ន៎), នែ៎ (៎nê), and the feminine response ចាស៎ (ចាស៎)"]}
+{"kata": "អស្តា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["delapan"], "glosa": ["eight, octo-"]}
+{"kata": "តាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die, to pass away, to be killed"]}
+{"kata": "ផឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["minum"], "glosa": ["to drink"]}
+{"kata": "ញ៉ាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat"]}
+{"kata": "ពិសា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat"]}
+{"kata": "ស៊ី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat (for animals; familiar or vulgar when referring to humans)", "to take (a bribe), to receive (a wage), to hide (feelings), to take advantage of"]}
+{"kata": "ពុំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not, non, without"]}
+{"kata": "មីន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fish"]}
+{"kata": "តើប៉ុន្មាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how many"]}
+{"kata": "ម៉ឺន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sepuluh"], "glosa": ["ten thousand", "ancient official rank"]}
+{"kata": "ដែរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["also, too, in like manner, likewise, in the same way, in similar fashion", "indeed, quite, rather"]}
+{"kata": "កូន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anak"], "glosa": ["child", "offspring, progeny"]}
+{"kata": "ចេរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahu"], "glosa": ["to know"]}
+{"kata": "នេះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["this, these (often serves simply to emphasize something already referred to or something nearby in time or space)"]}
+{"kata": "នោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["that", "that, those (often serves simply to emphasize something already referred to or something distant in time or space)"]}
+{"kata": "បៃតង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hijau"], "glosa": ["green"]}
+{"kata": "ក្ដៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panas"], "glosa": ["hot, warm", "burning, fiery"]}
+{"kata": "កន្សែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["kerchief, scarf, handkerchief, towel (generally smaller than a ក្រមា (krɑɑmaa))", "napkin"]}
+{"kata": "បន្តិច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sedikit"], "glosa": ["few", "a little, a little bit, in small amounts"]}
+{"kata": "តុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["table, desk, stand", "small plate on legs for fruit or dessert"]}
+{"kata": "យីហោ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["trademark; brand", "sign; name (of a business)"]}
+{"kata": "លាសិនហើយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["melihat"], "glosa": ["see you, see you later, goodbye"]}
+{"kata": "លាហើយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["melihat"], "glosa": ["see you, see you later"]}
+{"kata": "កាណូត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small motor-driven boat, small motorboat"]}
+{"kata": "ងៀត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["matahari"], "glosa": ["to salt and dry in the sun"]}
+{"kata": "ច្រើន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["banyak"], "glosa": ["to be many, much, very much", "to be numerous"]}
+{"kata": "កំពុង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["penuh"], "glosa": ["to be heaping full, brimming over, chock-full, well developed, prominent"]}
+{"kata": "ទឹកដូង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["coconut water"]}
+{"kata": "ភោជនីយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["to be good to eat, fit to eat, edible"]}
+{"kata": "វែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to be long"]}
+{"kata": "លុយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["to wade; to ford; to walk or cross through shallow water or vegetation (as hay); to step (on crops)", "to run by or through; to pass by; to cross into"]}
+{"kata": "លា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["berkata"], "glosa": ["to say goodbye, to leave", "to quit, to retire, to depart"]}
+{"kata": "ម្ទេស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["merah"], "glosa": ["red or green chili pepper (capsicum frutescens)"]}
+{"kata": "ហ្នុង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["that, this (demonstrative)"]}
+{"kata": "យើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kita"], "glosa": ["we"]}
+{"kata": "ឬទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["or not? (phrase-final interrogative particle)"]}
+{"kata": "ហ្នឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["this, these, that (demonstrative, more emphatic and urban than នេះ (nih))"]}
+{"kata": "មែនទេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["is that so?, right?, really?"]}
+{"kata": "ខ្លែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["burung"], "glosa": ["bird of prey", "kite (flying toy)"]}
+{"kata": "អត់អី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["it doesn't matter, don't worry about it", "you're welcome"]}
+{"kata": "ដំណើរដេកលក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["sleep"]}
+{"kata": "វា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dia"], "glosa": ["he, him, his, she, her, they, them, their", "it, they (of animals, things, or very young children; may also refer to younger people or to people of a lower status or rank; otherwise, it is impolite, contemptuous, and insulting)"]}
+{"kata": "ដេកលក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["to sleep deeply, sleep well, be asleep, be sound asleep", "to be unable to understand even after long experience"]}
+{"kata": "មានអី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["apa"], "glosa": ["what?, what things?", "why not, certainly, of course, ok, all right"]}
+{"kata": "ពេញ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["penuh"], "glosa": ["to be full, complete", "whole, entire"]}
+{"kata": "ធ្នាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["decoy, bait", "judas goat"]}
+{"kata": "ខ្ទឹម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["generic name for onion, garlic, leek, and related vegetables"]}
+{"kata": "ស្លឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["daun"], "glosa": ["leaf", "sheet (e.g. of paper)"]}
+{"kata": "សំណាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["destiny, fate, luck, chance, fortune", "good fortune, blessing, success"]}
+{"kata": "បន្តិចបន្តួច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a little, a few", "to a small extent, just barely, somewhat"]}
+{"kata": "ច្រឡៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a small bird of the family nectariniidae, similar to a hummingbird"]}
+{"kata": "ពិណ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["generic name for any stringed musical instrument that is played by plucking the strings", "harp"]}
+{"kata": "ចេតិយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["shrine, chedi, stupa (conical or bell-shaped structure containing the relics of deceased persons)", "sacred tree growing on a mound"]}
+{"kata": "អគ្គិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire"]}
+{"kata": "នំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["generic name for many kinds of desserts: pastry, cake, cookie, confection"]}
+{"kata": "ស្លឹកឈើ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["daun"], "glosa": ["leaf"]}
+{"kata": "ស្ងោរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["to boil in water (in order to cook, soften, or extract some essence), to cook by boiling (especially with meat)", "to make into soup"]}
+{"kata": "ហុច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["to extend the hand (to give or take something)", "to present, to offer, to hand over, to pass (something to someone)"]}
+{"kata": "គ្រុនផ្ដាសាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["cold (medical condition)"]}
+{"kata": "ផ្ដាសាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["a cold (medical condition)"]}
+{"kata": "ញាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["cambodian meat or fish salad"]}
+{"kata": "គេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mereka"], "glosa": ["they, them, their, he, him, she, her (formal/polite 3rd person pronoun; usually plural but may be used impersonally as a 3rd person singular)", "one, someone, other, others (a very general impersonal pronoun which is often translated as one)"]}
+{"kata": "ឃ្លា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["sentence, phrase, clause", "foot (in poetry)"]}
+{"kata": "មេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother", "term of address for a maid or any girl (abrupt) (in this sense it is often pronounced /mii/ or /mə/)"]}
+{"kata": "ដង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["to draw water (from a source with a bucket)", "to scoop something out of the water with a container"]}
+{"kata": "ក្រចាប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["spur (horse prod attached to rider's heel)", "water chestnut"]}
+{"kata": "ត្រចៀក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["telinga"], "glosa": ["ear"]}
+{"kata": "មាត់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mulut"], "glosa": ["mouth", "bank (of a river)"]}
+{"kata": "ហត្ថ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["hand, arm", "elephant’s trunk"]}
+{"kata": "ខ្ចី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hijau"], "glosa": ["green, unripe, fresh, raw", "young"]}
+{"kata": "ពួកគេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mereka"], "glosa": ["they"]}
+{"kata": "លាមក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["to be bad, inferior, low, cheap, mean, foul, vile, loathsome, repulsive"]}
+{"kata": "លោហិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood"]}
+{"kata": "ត្រឡប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to return, go back, come back", "to give back"]}
+{"kata": "ខ្សុយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not inflated, not fully inflated"]}
+{"kata": "បាញ់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["to shoot (a bow or gun), fire (a weapon) at, to aim at", "to kill by shooting"]}
+{"kata": "ខ្លី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["short (in length)"]}
+{"kata": "មិនសូវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["seldom", "not really, not very, not quite, hardly"]}
+{"kata": "រទេះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["delapan"], "glosa": ["cart; chariot; vehicle; wagon", "unit of dry measure equal to about eight ថាំង (thang)"]}
+{"kata": "ឆ្អឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tulang"], "glosa": ["bone, skeleton", "framework"]}
+{"kata": "រោទ៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["besar"], "glosa": ["to produce a big resounding sound (engine, drum)", "to ring (sirene, bell, alarm clock)"]}
+{"kata": "បរិបូរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["penuh"], "glosa": ["to be plentiful, abundant, sufficient, enough", "to be full (after a meal)"]}
+{"kata": "ដុត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["to burn (something), set fire to, set on fire, kindle (a fire), stoke (a stove)", "to set on fire"]}
+{"kata": "ជើងក្រាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["stove, hearth, hearthstone, furnace, oven", "small portable baked-clay stove"]}
+{"kata": "តាលព្រឹក្ស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["palm tree"]}
+{"kata": "ហាក់ដូចជា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["to seem that, it seems as though, one could say that"]}
+{"kata": "គាប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["to compress, pinch, press, hold by means of pliers or tweezers", "to squeeze between two pieces of wood"]}
+{"kata": "គុណ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good deed, favor, kindness, courtesy, virtue, goodness, merit", "prayer or thought that is worthy of remembrance"]}
+{"kata": "មិនព្រម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not to agree, to refuse", "not to bother, not willing or intending to do"]}
+{"kata": "ជីរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a generic name for many small herbaceous plants including certain mints, basil, and chervil"]}
+{"kata": "ខិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["to move slightly, move close to", "to move something without lifting it, scoot over, inch along, slide over"]}
+{"kata": "ទះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["to slap with the palm of the hand"]}
+{"kata": "កាំភ្លើងវែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["long gun, rifle"]}
+{"kata": "រអាដៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["to have a small scratch, cut on the hand"]}
+{"kata": "អូរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small stream, channel, creek, ditch"]}
+{"kata": "ទៅជា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["to become (someone or something), to be changed into", "to come about that"]}
+{"kata": "អតីត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["to be former, past, ex-", "to be old, ancient"]}
+{"kata": "ទទូច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["to do something stubbornly when told not to, insist", "to persist, insist"]}
+{"kata": "អានរក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["damn you!, bloody hell!, crap!"]}
+{"kata": "ឈ្លើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water leech (hirudinea)", "parasite"]}
+{"kata": "រេញ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["to be very short, stunted, dwarfed, stubby", "to be close together, closely spaced"]}
+{"kata": "ស្រុត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to cave in, to sink, to subside, to slip (as the face of a cliff in a landslide), to collapse, to crumble", "to die (said of elephants only)"]}
+{"kata": "ជើងក្អែក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["cross (shape)", "crow's foot sign (+)"]}
+{"kata": "ទាប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["to be short, low, base", "to be low, vile, vulgar, common, mediocre, inferior"]}
+{"kata": "ធំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["besar"], "glosa": ["big, large, tall, vast", "important, grand, imposing"]}
+{"kata": "រមាំង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["sambar deer (rusa unicolor); fallow deer (dama dama), spotted deer, chital (axis axis); buck, stag", "name given to the fish ត្រីប្រលូង (trəyprɑɑluung) (fishermen's slang)"]}
+{"kata": "អាស្រូវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["to be bad, heinous, abominable", "having a bad reputation, to be notorious, scandalous, disgraced"]}
+{"kata": "អាប៉ោង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["die, dice (a six-sided die with a pin in the center, similar to a dreidel; it is spun and people bet on the number that comes up)"]}
+{"kata": "សរសៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["(~ឈាម) blood vessel", "tendon, nerve"]}
+{"kata": "ឯង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you, your (neutral for close ones or one who is at an equal or lower level in society or someone who is younger; equivalent to អ្នក)", "i, me, my (less formal than ខ្ញុំ, but more formal than អញ)"]}
+{"kata": "ព្រះចន្ទ្រ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["alternative form of ព្រះច័ន្ទ (prĕəh can): moon"]}
+{"kata": "គុត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["to kill"]}
+{"kata": "ខ្ញុំបាទ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i; me"]}
+{"kata": "នាងខ្ញុំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i; me (used by women of older age)"]}
+{"kata": "ស្ដាប់ឮ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mendengar"], "glosa": ["to hear"]}
+{"kata": "អាក្រក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["to be bad, wicked, mean"]}
+{"kata": "អាវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["shirt; blouse; coat; upper garment", "amount of cloth needed to make one shirt"]}
+{"kata": "អម្ភ័ស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water"]}
+{"kata": "ប៉ា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ayah"], "glosa": ["father"]}
+{"kata": "ប្លា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fish (used in compounds)"]}
+{"kata": "អាពុក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ayah"], "glosa": ["father"]}
+{"kata": "រាត្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["malam"], "glosa": ["night"]}
+{"kata": "ឃរណី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["wife; woman"]}
+{"kata": "ហេមន្ត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["winter; cold season"]}
+{"kata": "ចន្ទ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["moon; the moon"]}
+{"kata": "ពុធ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["sage; wise man", "wednesday"]}
+{"kata": "សុរិយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["matahari"], "glosa": ["sun"]}
+{"kata": "ជ្រាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["mixture of mud and garbage; waste water; sewer water"]}
+{"kata": "ស័ក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["era, epoch", "a year of a 10-year cycle (preceded by a numeral from 1 to 10)"]}
+{"kata": "រះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["to rise, to appear, to shine, to become visible (of the moon or sun)", "to make a sweeping motion, to spread out radially (like with aaching gun)"]}
+{"kata": "រស្សសញ្ញា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["diacritical mark indicating a short inherent vowel sound: ់"]}
+{"kata": "លឿង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kuning"], "glosa": ["to be yellow"]}
+{"kata": "ឈ្នួល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["fee, rent", "hand, servant, maid"]}
+{"kata": "ញូហ្សេលែនដ៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new zealand"]}
+{"kata": "និយម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["apa"], "glosa": ["principle, theory, doctrine, -ism", "certainty; nature; what is usual or ordinary"]}
+{"kata": "ចាត់ការ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to execute, to implement, to organize, to arrange", "to give orders or instructions"]}
+{"kata": "ក្រឹម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fighting fish (betta splendens)"]}
+{"kata": "ឃាត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["to kill"]}
+{"kata": "ទៀ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ayah"], "glosa": ["father (used as a term of address by chinese and sino-cambodian people)"]}
+{"kata": "អ្នកណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["siapa"], "glosa": ["who"]}
+{"kata": "នរណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["siapa"], "glosa": ["who"]}
+{"kata": "នរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["person; man"]}
+{"kata": "ប៉ាពួហ៊្គីណេថ្មី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["papua new guinea (a country in oceania)"]}
+{"kata": "ប្រឡង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small holes that hold water or rainwater"]}
+{"kata": "ល្អី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small round basket with upright sides"]}
+{"kata": "ប្រឹថពី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["world; earth; land"]}
+{"kata": "ផែនដី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["earth; world; globe"]}
+{"kata": "ខូច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["to be bad (of behavior), vile, nasty", "to be broken, damaged"]}
+{"kata": "ខ្មាំង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panas"], "glosa": ["enemy, opponent, adversary, antagonist", "a kind of very hot pepper"]}
+{"kata": "ឆ្អែត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["penuh"], "glosa": ["full (after eating)"]}
+{"kata": "ឆ្កែចចក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["wild dog, dhole (cuon alpinus)", "wolf, jackal"]}
+{"kata": "ចចក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["wild dog, dhole (cuon alpinus)", "wolf, jackal"]}
+{"kata": "ឆ្កែព្រៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["wild dog; dhole"]}
+{"kata": "ឈ្លោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to struggle; to quarrel; to argue; to fight against one another"]}
+{"kata": "ប្លូក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["sound of an object falling into water"]}
+{"kata": "សព្វ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["all, each, every, the whole, the entire"]}
+{"kata": "បង្វែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to make something long and complex (eg. a route or an explanation)", "to divert; to mislead; to deceive"]}
+{"kata": "ស្ដើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["to be thin (of paper)", "to be slim, slender (of body)"]}
+{"kata": "បុរស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["man; male"]}
+{"kata": "ម្ដេច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how", "why"]}
+{"kata": "គ្រប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["all of, every, the entire, the whole", "to be complete, full"]}
+{"kata": "តិច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sedikit"], "glosa": ["to be few (in number), small (in size)"]}
+{"kata": "ឱស្ឋ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mulut"], "glosa": ["lips; mouth"]}
+{"kata": "ត្រជាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["cold, cool (to the touch)"]}
+{"kata": "យប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["malam"], "glosa": ["night"]}
+{"kata": "ហិមៈ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["snow; ice; cold"]}
+{"kata": "ពួកអ្នក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you (plural)"]}
+{"kata": "ឯណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["di mana"], "glosa": ["where; how"]}
+{"kata": "នៅឯណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["di mana"], "glosa": ["where"]}
+{"kata": "បង្កើត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give birth; to beget; to bear", "to create"]}
+{"kata": "ហែក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mulut"], "glosa": ["to tear, to rend", "to force open the mouth"]}
+{"kata": "ញូវយ៉ក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new york, new york city (the largest city in the state of new york, and the largest city in the united states, a metropolis extending into neighboring new jersey in addition to pennsylvania and connecticut)", "new york (a state of the united states)"]}
+{"kata": "ដំបៅស៊ីជើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["athlete’s foot"]}
+{"kata": "ទឹកត្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fish sauce"]}
+{"kata": "ខ្លាឃ្មុំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["matahari"], "glosa": ["sun bear"]}
+{"kata": "វត្ស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["calf", "year"]}
+{"kata": "វត្សរ៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["year"]}
+{"kata": "អញ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i, me, my"]}
+{"kata": "កួរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["telinga"], "glosa": ["ear (of corn); pod"]}
+{"kata": "ស្យាម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["langit"], "glosa": ["sky", "cloud"]}
+{"kata": "គ្នានឹងគ្នា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["each other; one another"]}
+{"kata": "ឥរា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["minum"], "glosa": ["beverage; drink", "beautiful girl; nymph"]}
+{"kata": "វៃយរាពណ៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["name of a monster"]}
+{"kata": "ប្រអប់ដៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["palm of the hand, underside of the hand from the wrist to the fingertips"]}
+{"kata": "មេបា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["parents; literally: mother (and) father"]}
+{"kata": "បណ្ឌិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["siapa"], "glosa": ["a person who holds a doctor's degree; doctor", "wise man; sage; pundit"]}
+{"kata": "បាប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["sin", "bad, evil"]}
+{"kata": "បាទ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["foot"]}
+{"kata": "សង្ឃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["official brotherhood of buddhist monks", "(ព្រះ~) monk, priest"]}
+{"kata": "ពាម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mulut"], "glosa": ["river mouth"]}
+{"kata": "របៀបណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how; in what way"]}
+{"kata": "កវែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["having a long neck"]}
+{"kata": "ចំអាប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["food; fish or sometimes meat (as opposed to vegetables and desserts)"]}
+{"kata": "បញ្ញើក្អែក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anak"], "glosa": ["mistletoe, a parasitic plant", "adopted child"]}
+{"kata": "ព្រេង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["to be old, ancient, antique", "to be legendary"]}
+{"kata": "លេណក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small cellar; burial vault; tomb"]}
+{"kata": "ទសបារមី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sepuluh"], "glosa": ["ten perfections or principal virtues (paramita) recognized in buddhist scholarship"]}
+{"kata": "ឯក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["one; one person"]}
+{"kata": "នេសាទ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["to fish"]}
+{"kata": "ពីង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["demon, evil spirit", "water jug"]}
+{"kata": "ខោវប៊យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["cowboy", "a man or a boy wearing jeans"]}
+{"kata": "ផាស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["penuh"], "glosa": ["to run at full speed, to rush without looking back"]}
+{"kata": "តើក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["gill (of a fish)", "heart (of a fish)"]}
+{"kata": "ប្រហារ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["to beat, hit, strike, attack", "to destroy"]}
+{"kata": "ចតុមុខ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["having four faces or parts; confluence of four rivers", "tetrahedron"]}
+{"kata": "កំប្លោក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water hyacinth (eichhornia crassipes)"]}
+{"kata": "កំភ្លឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["white spider lily (crinum asiaticum)"]}
+{"kata": "ឧភយោរាជ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["siapa"], "glosa": ["uprayorach; king who has abdicated and serves as the advisor of the new king and the vice-regent"]}
+{"kata": "ពពោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["besar"], "glosa": ["to have big belly", "to be pregnant"]}
+{"kata": "អដ្ឋិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tulang"], "glosa": ["bone", "stone, pit, seed, nut (of a fruit)"]}
+{"kata": "សុំទោស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["sorry; excuse me"]}
+{"kata": "ហិរិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["shame or guilt from doing bad deeds"]}
+{"kata": "ក្អុក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["tadpole", "a kind of fish"]}
+{"kata": "រកាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["merah"], "glosa": ["to be red, irritated (of the eyes)"]}
+{"kata": "លំចង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water lily, blue lotus (nymphaea species including nymphaea stellata and n. nouchali)"]}
+{"kata": "ព្រលឹត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water lily (tropical nymphaea species; including nymphaea rubra)", "the stems of nymphaea as a vegetable"]}
+{"kata": "ឥន្ទ្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["name of a mythical bird", "eagle"]}
+{"kata": "ថ្ងៃលំហែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["holiday; day off"]}
+{"kata": "រំលូត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tulang"], "glosa": ["to cause an abortion, to bring about an abortion or miscarriage", "to dislodge a bone / piece of food caught in the throat"]}
+{"kata": "អរុណសួស្តី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good morning"]}
+{"kata": "អរុណសុវត្ថិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good morning"]}
+{"kata": "សាយណ្ហសួស្តី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good evening; good afternoon"]}
+{"kata": "រាត្រីសួស្ដី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good night"]}
+{"kata": "ប្រេងកាត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["white gas; petroleum; oil"]}
+{"kata": "ម៉ូត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["fashion; vogue", "a type of imported white fabric"]}
+{"kata": "យុត្តិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["that which is right, proper, or legitimate"]}
+{"kata": "បច្ច័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["suffix", "factor; cause"]}
+{"kata": "ព្រះនាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you; she"]}
+{"kata": "ទីន័ង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["(ព្រះ~) place to sit or stay, as a seat, building, mount, or vehicle", "(ព្រះ~) used as a prefix to indicate that a seat or building belongs to or is used by a god or royal person"]}
+{"kata": "ពិពិធ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["banyak"], "glosa": ["many, various, diverse"]}
+{"kata": "ឲ្យយោបល់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give advice, views, opinions"]}
+{"kata": "នាមត្រកូល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["surname; family name"]}
+{"kata": "ស្នាយុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood vessel"]}
+{"kata": "នហារុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood vessel", "sinew; tendon"]}
+{"kata": "សិខិន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire, flame", "peacock"]}
+{"kata": "សុស្ម័ន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire; flame; heat; light"]}
+{"kata": "ត្រាច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a kind of tree used for shipbuilding and for its flammable resin, dipterocarpus intricatus"]}
+{"kata": "គេង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["to lie down", "to sleep"]}
+{"kata": "ក្ដាប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["to hold tightly in the hand, to grasp, to clench"]}
+{"kata": "ស្ទូច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["to fish with a rod and line", "to hoist, lift (with a crane)"]}
+{"kata": "រនង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["long fishing line to which many hooks are attached"]}
+{"kata": "ជ្រាប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahu"], "glosa": ["to permeate, penetrate, saturate, impregnate, infiltrate, absorb", "to know, be aware of; to understand; to learn, to come to the attention or knowledge of (polite form of ដឹង (dəng))"]}
+{"kata": "ខ្នើត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["15-day period of the waxing moon: from the day of the new moon to the full moon"]}
+{"kata": "យូរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to be long (of time)", "to be slow"]}
+{"kata": "លប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["kind of cylindrical fish trap"]}
+{"kata": "ថ្នាល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["di mana"], "glosa": ["field where seeds are started, seed bed"]}
+{"kata": "កាច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["to be bad, nasty, mean, fierce, ferocious, savage; strict, severe"]}
+{"kata": "ជីហរិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hijau"], "glosa": ["green manure"]}
+{"kata": "ហរិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hijau"], "glosa": ["to be green", "to be unripe"]}
+{"kata": "លែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give up; to let go, release; to abandon, forsake, leave, divorce", "to quit, stop (doing something)"]}
+{"kata": "ចន្ទគតិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["revolution of the moon", "lunar month"]}
+{"kata": "ព្រឹក្ស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["tree"]}
+{"kata": "តាល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["palm tree"]}
+{"kata": "តែបៃតង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hijau"], "glosa": ["green tea"]}
+{"kata": "ទាល់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["to run out of, to exhaust", "to bar, to block, to impede"]}
+{"kata": "ពុទ្ធោ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["may buddha help me!"]}
+{"kata": "តិចតួច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sedikit"], "glosa": ["to be few (in number), small (in size)", "to be insignificant"]}
+{"kata": "ព្រះអាទិត្យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["matahari"], "glosa": ["the sun"]}
+{"kata": "បំផឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["minum"], "glosa": ["to make someone drink"]}
+{"kata": "ពិឃាដ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["alternative form of ពិឃាត (pikhiət): to kill"]}
+{"kata": "ពាទ្យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["generic name for orchestral musical instruments"]}
+{"kata": "នូវែលហ្សេឡង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new zealand (a country and archipelago of oceania, to the east of australia)"]}
+{"kata": "បិតា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ayah"], "glosa": ["father"]}
+{"kata": "មាតា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother"]}
+{"kata": "ឧបទ្រព", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["bad luck, misfortune, accident"]}
+{"kata": "ជជួរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to be too long"]}
+{"kata": "មច្ឆា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fish"]}
+{"kata": "ហូប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat"]}
+{"kata": "សាមិនី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["woman owner, woman boss"]}
+{"kata": "គេហ៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["owner of a house", "you (second-person pronoun between husband and wife), darling"]}
+{"kata": "ព្យាម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["enam"], "glosa": ["fathom (unit of length equal to the distance between the tips of the fingers of both arms stretched out to either side, equal to 4 ហត្ថ (hat) or about six feet)"]}
+{"kata": "លីងលាជ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["to roast small grains (as rice, corn)", "to fly high in circles (of bird flocks)"]}
+{"kata": "រំខាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to annoy; to disturb; to interfere; to worry; to bother", "to long; to yearn; to miss"]}
+{"kata": "តប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to answer, reply", "to give back (a favor)"]}
+{"kata": "វេរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to turn away", "to incline, to lean, to veer, to deviate from"]}
+{"kata": "រែក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["to carry by means of a yoke or shoulder-pole", "to take on two tasks at the same time, to take charge of a difficult matter"]}
+{"kata": "សត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["banyak"], "glosa": ["to be many, numerous"]}
+{"kata": "សម្លាញ់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["close friend, buddy", "loved one"]}
+{"kata": "រយាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["akar"], "glosa": ["guy rope, stay rope", "adventitious root, aerial root, brace root"]}
+{"kata": "សីត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["to be cold"]}
+{"kata": "សត្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["alternative form of ស្រី (srəy): woman"]}
+{"kata": "សោយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat, to drink, to enjoy", "to accept, to sustain, to bear, to endure"]}
+{"kata": "ទិវង្គត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die, to be dead, to go to heaven"]}
+{"kata": "ស្គាល់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahu"], "glosa": ["to know (someone), to recognize, to be familiar with"]}
+{"kata": "សែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["to carry a load on a pole resting on the shoulders of two or more people"]}
+{"kata": "ល្បក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["short sleep, nap", "short moment"]}
+{"kata": "ងាប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die (of animals; pejorative when used for humans)", "to wither, to wilt (of plants), to be extinguished (of emotions)"]}
+{"kata": "សុគត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die (of buddhist monks), to have attained the realm of bliss, happy after-life"]}
+{"kata": "អញ្ចឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["like this, this way"]}
+{"kata": "ទាំងអស់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["all of, all"]}
+{"kata": "ទីឃៈ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to be long (in duration), lasting"]}
+{"kata": "ចង្អូរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small ditch, trench, channel, gutter, drain"]}
+{"kata": "ឯកា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to be one, alone"]}
+{"kata": "ពណ៌ស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["the color white"]}
+{"kata": "ម្នាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["one person, a single person"]}
+{"kata": "ជាច្រើន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["banyak"], "glosa": ["many, a lot, in abundance"]}
+{"kata": "ឡើយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["at all, ever, absolutely"]}
+{"kata": "ដូច្នេះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["to be like this, to be this kind of"]}
+{"kata": "ប៉ុណ្ណោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["that much"]}
+{"kata": "ថ្មើរជើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["pedestrian", "foot soldier, infantryman"]}
+{"kata": "ជាដើម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["et cetera, as listed above, beginning with (when mentioning the first few items of a list)", "first of all, first and foremost"]}
+{"kata": "អំឡុង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["long duration, long period of time"]}
+{"kata": "ដូច្នោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["to be like that, to be that kind of"]}
+{"kata": "ដូច្នឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["to be like this, to be this kind of"]}
+{"kata": "អញ្ចេះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["like this, this way"]}
+{"kata": "អញ្ចុះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["like that, that way"]}
+{"kata": "យ៉ាងណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how, in which way, however"]}
+{"kata": "យប់មិញ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["malam"], "glosa": ["last night"]}
+{"kata": "ឧណ្ហ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panas"], "glosa": ["to be hot, warm"]}
+{"kata": "គង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to lean something long up against something, to place something long across something else, to pile something up in a staggered / alternating fashion", "to rest / support the legs across something"]}
+{"kata": "សុវត្ថិភាព", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["goodness, happiness", "prosperity, success"]}
+{"kata": "មិនទាន់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not yet", "not on time, missing, running late"]}
+{"kata": "សំរាល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to make something lighter, to lighten, to reduce the weight, to relieve (of a burden)", "to give birth, to deliver a baby"]}
+{"kata": "ទូទាំង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["all over, all around, among all"]}
+{"kata": "យើងខ្ញុំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kita"], "glosa": ["we, us"]}
+{"kata": "ពួកគាត់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mereka"], "glosa": ["they, them", "his/her group"]}
+{"kata": "ពួកយើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kita"], "glosa": ["we, us, our group"]}
+{"kata": "ពួកវា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mereka"], "glosa": ["they, them"]}
+{"kata": "ម្យ៉ាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["one way, one kind, one type"]}
+{"kata": "ដំណេក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["sleep, rest", "place to sleep, bedroom"]}
+{"kata": "សុទ្ធតែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["all, exclusively, without exception, nothing but"]}
+{"kata": "ជំនួប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["meeting, encounter", "one complete revolution"]}
+{"kata": "សម្គាល់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahu"], "glosa": ["to remark, to notice, to take note of, to mark, to point out, to indicate", "to know, to recognize, to distinguish"]}
+{"kata": "កប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["to be in favorable circumstances, not to encounter any obstacles or difficulties", "to have good fate, to be successful"]}
+{"kata": "ទាំងឡាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["all, all the (often used as a plurality marker)"]}
+{"kata": "មើលឃើញ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["melihat"], "glosa": ["to see, to look at and see"]}
+{"kata": "លាស់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to grow, to develop, to expand, to progress, to prosper", "to blossom, to open, to unfold (of flower buds, leaves)"]}
+{"kata": "មួយទៀត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["one more, once more", "moreover, on the other hand, furthermore"]}
+{"kata": "ប្រគល់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["to hand over, to deliver into someone's hands, to remit, to give, to present", "to bring up a subject"]}
+{"kata": "បញ្ឈប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["to halt (something), to stop by force", "to discontinue, terminate to turn off (a machine)"]}
+{"kata": "ក្នុងនាម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["in the name of, on behalf of"]}
+{"kata": "ឆ្នាំមុន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["last year"]}
+{"kata": "ឆ្នាំទៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["last year"]}
+{"kata": "ជម្រុះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to drop, to let fall", "to shed, to molt"]}
+{"kata": "បង្ហើប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to open a little (a door), to raise / lift slightly (a lid)", "to give a hint, to leak a secret"]}
+{"kata": "អគ្គិភ័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire disaster"]}
+{"kata": "ពៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anak"], "glosa": ["youngest child in a family, young one", "darling, beloved"]}
+{"kata": "ផលប្រយោជន៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good results, productive results, benefit, interests, profit, advantage"]}
+{"kata": "ពឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["to ask for a favor or help; to depend or count on, to resort to; to rely on something", "to straighten (out) the back after a load has been placed on it"]}
+{"kata": "ទាំងមូល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["semua"], "glosa": ["all of, the whole"]}
+{"kata": "យុវតី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["young woman, virgin"]}
+{"kata": "ជញ្ជូន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to move, to transfer, to transport", "to give someone a lift"]}
+{"kata": "ទុកដាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to arrange (in a sequence), to put in order, to organize", "to keep, to preserve"]}
+{"kata": "ហ៊", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["sound of large dog barking"]}
+{"kata": "តែម្ដង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["only once", "right away, at once, immediately"]}
+{"kata": "ហោច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["to be very small (in quantity), very few (in number)"]}
+{"kata": "ស្រុង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to be too long (of garments), to hang down low"]}
+{"kata": "សេត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["white"]}
+{"kata": "សេតវិមាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["white house (the official residence of the president of the united states of america)"]}
+{"kata": "រឿងខ្លី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["short story"]}
+{"kata": "សត្តាហៈ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tujuh"], "glosa": ["seven days, one week"]}
+{"kata": "ទឹកខនិជ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["mineral water"]}
+{"kata": "ដៀវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["only one", "singly"]}
+{"kata": "សង្គ្រាមត្រជាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dingin"], "glosa": ["cold war"]}
+{"kata": "មាតុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother"]}
+{"kata": "អគ្និ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire, light"]}
+{"kata": "អ្នកចាស់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["old person (old man, old woman)"]}
+{"kata": "ហូបបាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat rice, to eat food, to have a meal"]}
+{"kata": "គ្រាប់បែកដៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["hand grenade"]}
+{"kata": "លោហិតាគារ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood bank"]}
+{"kata": "លម៉ើ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["date palm tree"]}
+{"kata": "ច្រួច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["to sprinkle/to splash water"]}
+{"kata": "ព្រឹទ្ធ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["old, senior"]}
+{"kata": "ទ្រុម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["wood; tree", "forest"]}
+{"kata": "ឫសការេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["akar"], "glosa": ["square root"]}
+{"kata": "កំភរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["a kind of fish", "liar"]}
+{"kata": "ក្រចេះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a kind of tree having aromatic heartwood which is crushed to make a perfumed powder, naringi crenulata"]}
+{"kata": "ពោធិ៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["banyan tree", "the bodhi tree, ficus religiosa"]}
+{"kata": "ញូប្រុនវិក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new brunswick (a province in eastern canada)"]}
+{"kata": "ឡុងប៊ិច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["long beach (a city in california, united states)"]}
+{"kata": "ញូវហាំសៀ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new hampshire (a state of the united states)"]}
+{"kata": "ញូវជឺស៊ី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new jersey (a state in the northeastern united states)"]}
+{"kata": "ញូវម៉ិកស៊ីកូ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new mexico (a state in the southwestern united states)"]}
+{"kata": "អរិយសច្ចបួន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["four noble truths"]}
+{"kata": "ហ្វីត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["foot (unit of weight)"]}
+{"kata": "រតនត្រ័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tiga"], "glosa": ["(ព្រះ~) three jewels of buddhism; triple gem"]}
+{"kata": "គគីរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a tree used for construction of genera hopea or shorea"]}
+{"kata": "ច្រេស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a kind of tree, albizia lebbeck"]}
+{"kata": "រាំងភ្នំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of tree (pentacme siamensis, syn. shorea siamensis)"]}
+{"kata": "ចន្ទគិរី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["rain tree, samanea saman"]}
+{"kata": "ជ្រៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["kind of fig tree (ficus benghalensis)"]}
+{"kata": "ភពផែនដី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["earth (planet)"]}
+{"kata": "កញ្ចុះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of catfish, macrones nemurus", "a type of tree, litsea umbellata, whose leaves are used medicinally"]}
+{"kata": "កខុប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of tree, ficus politoria"]}
+{"kata": "ក្រសាំង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of tree, feroniella lucida"]}
+{"kata": "ក្រស្នា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of tree, aquilaria agallorha, a source of agarwood"]}
+{"kata": "ជន្លូស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of tree, erioglossum rubiginosum or lepisanthes rubiginosa"]}
+{"kata": "ជ្រែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["to shuffle cards by fanning the edges of two sections of the deck against each other and then merging the sections", "to separate slightly"]}
+{"kata": "សាប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sedikit"], "glosa": ["to slice quickly", "to curse, blame frequently"]}
+{"kata": "ត្អូ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of tree, terminalia chebula"]}
+{"kata": "នព្វរ័តន៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sembilan"], "glosa": ["nine precious stones (pearl, ruby, topaz, diamond, emerald, cat's eye, coral, sapphire and quartz)"]}
+{"kata": "ពិទូរ្យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mata"], "glosa": ["cat's eye"]}
+{"kata": "សីលប្រាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["lima"], "glosa": ["five precepts"]}
+{"kata": "ត្រាស់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["berkata"], "glosa": ["to say, announce, declare, state, order, command", "to achieve enlightenment"]}
+{"kata": "ចតុប្បច្ច័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["the four requisites or necessities of a monk (clothing, food, lodging and medicine)"]}
+{"kata": "ចីវរកាល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["the one month period during which buddhist monks may be given robes; from the 15th of assuja (around the end of september) to the 15th of kattik (around the end of october)"]}
+{"kata": "ដារ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tujuh"], "glosa": ["a buddhist ceremony for the dead usually held seven days after the death"]}
+{"kata": "ត្រៃចីវរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tiga"], "glosa": ["the three pieces of clothing that comprise a buddhist monk's robe"]}
+{"kata": "ញោម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you, your (used by a buddhist monk when addressing his parents or laymen)"]}
+{"kata": "ព្រះតេជព្រះគុណ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you, your excellency (used when addressing a buddhist monk or a very high-ranking civil or military official)"]}
+{"kata": "ជៀនជួន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["a cambodian dish consisting of fried meat or fish with ginger and fermented bean sauce"]}
+{"kata": "អនិច្ចធម្ម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die (of monks)"]}
+{"kata": "អាសាឍ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["delapan"], "glosa": ["the eight month of the traditional cambodian lunar calendar (corresponding to mid-june to mid-july)"]}
+{"kata": "អដ្ឋបាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["delapan"], "glosa": ["the eight kinds of liquids which may be consumed by buddhist monks after noon"]}
+{"kata": "ស្អំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panas"], "glosa": ["to warm or to heat by putting something hot close to the object or area to be heated"]}
+{"kata": "កិង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["to have two levels. (of a roof)"]}
+{"kata": "បំបះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["to cause to revolt against; to rebel; to incite unrest", "to cause to stand up; to cause the end of something such as a log to rise by resting it on a fulcrum and applying pressure to the other end"]}
+{"kata": "ឫសគូប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["akar"], "glosa": ["cube root"]}
+{"kata": "រួចពីមាត់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["berkata"], "glosa": ["to say something just for the heck of it", "to make up a story"]}
+{"kata": "ទ្វេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["two"]}
+{"kata": "ស្បៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["a kind of cheesecloth or other open weave fabric used to make mosquito netting, gauze, tulle", "a kind of woman's shawl-like garment made of silk brocade. it is worn hanging over the left shoulder with the wider part in back and the narrow end passed diagonally over the breast and fastened to the back part on the right side; commonly worn by brides and ballet dancers"]}
+{"kata": "គោលិកា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood cell, corpuscle", "small ball, bead"]}
+{"kata": "លត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a kind of food consisting of small pieces of dough shaped like rice grains or tear drops about one inch long", "a dessert made up of such dough pieces, cendol"]}
+{"kata": "គាំងបេះដូង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["heart attack, myocardial infarction"]}
+{"kata": "ម៉ាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fish paste"]}
+{"kata": "តេកអៀ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["a monetary gift which is given during chinese new year"]}
+{"kata": "ដើមណូអែល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["christmas tree"]}
+{"kata": "ផ្ទក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a type of small fish, the striped snakehead (channa striata)"]}
+{"kata": "ខួរឆ្អឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tulang"], "glosa": ["bone marrow"]}
+{"kata": "ខ្យងក្ដក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a kind of tree snail that makes a clicking sound"]}
+{"kata": "ឃ្លង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["leprosy", "a type of tree, dipterocarpus tuberculatus"]}
+{"kata": "ស្វាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["a wild dog"]}
+{"kata": "កំញាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a kind of tree that produces aromatic resin (probably styrax tonkinensis)", "gum benzoin, frankincense"]}
+{"kata": "ស្រល់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["pine tree (either pinus roxburghii or pinus merkusii)", "a type of tree, casuarina equisetifolia"]}
+{"kata": "សុផល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good product, good result"]}
+{"kata": "ខ្ញុំជាខ្មែរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i am khmer, i am cambodian"]}
+{"kata": "ញ៉ុម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i, me, alternative form of ខ្ញុំ (khñom)"]}
+{"kata": "ចុះចាញ់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give up, to surrender"]}
+{"kata": "ធរណី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["earth, ground, land, soil, territory; country; world"]}
+{"kata": "បទុម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["lotus flower", "paduma, the name of a hell where there are giant lotus with very sharp thorns"]}
+{"kata": "រំដួល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["kind of tree (sphaerocoryne affinis) with fragrant beige flowers that bloom at night; the flowers are used to perfume lip wax"]}
+{"kata": "ខិម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["penuh"], "glosa": ["to be fresh (of meat)", "to be full (of lips)"]}
+{"kata": "ដង្ហិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kuning"], "glosa": ["a kind of medicinal plant having yellow flowers, senna alata"]}
+{"kata": "តិណជាតិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a generic name for herbs and grasses"]}
+{"kata": "វេទនា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["misery, terrible suffering", "bad emotional experience"]}
+{"kata": "មក្លឿ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a kind of tree, diospyros mollis, which has fruit that produce a black dye"]}
+{"kata": "កញ្ជែះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["to peel carefully", "to pound a small quantity of rice lightly"]}
+{"kata": "កោដិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["sepuluh"], "glosa": ["ten million"]}
+{"kata": "អាត់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small, tiny, dwarf"]}
+{"kata": "កញ្ចាស់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["old thing or person, dotard", "king"]}
+{"kata": "ឱឃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["flood, current of water", "the flood of ignorance or the four mental intoxicants that cause human suffering (passion, rebirth or lust for life, speculation, and ignorance)"]}
+{"kata": "ខោល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["a troupe of male classical dancers", "a buffalo with short horns"]}
+{"kata": "សង្ក្រាន្ត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["arrival, approach, departure", "the annual revolution of the earth around the sun"]}
+{"kata": "ឯកតោ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["on that side, on the other side", "together, simultaneously"]}
+{"kata": "ខ្វែក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["malam"], "glosa": ["black-crowned night heron (nycticorax nycticorax)"]}
+{"kata": "ខ្លែងគង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of tree, holarrhena pubescens"]}
+{"kata": "បញ្ចុក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mulut"], "glosa": ["to feed, especially infants, by hand", "to stuff food into the mouth"]}
+{"kata": "ម្ជូរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["a sour ingredient (e.g. tamarinds); food products that are sour to the taste"]}
+{"kata": "ឥន្ទនេល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["the banaba tree, lagerstroemia speciosa"]}
+{"kata": "កំពីងពួយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["the water primrose, ludwigia adscendens"]}
+{"kata": "ត្រកួន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water spinach (ipomoea aquatica)"]}
+{"kata": "កញ្ឆែត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["the water mimosa, neptunia oleracea"]}
+{"kata": "កាណ៌", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["telinga"], "glosa": ["ear"]}
+{"kata": "ហឫទ័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["heart", "will, wish, desire"]}
+{"kata": "ឥសីភេសជ្ជ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a kind of ancient royal medicine", "a kind of medicinal tree"]}
+{"kata": "ឥន្ទុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["moon"]}
+{"kata": "ឥត្ថី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["woman, lady, female"]}
+{"kata": "ឧជុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["to be straight, direct", "honest; good"]}
+{"kata": "ពិឡារ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kucing"], "glosa": ["cat"]}
+{"kata": "សុនក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["anjing"], "glosa": ["dog"]}
+{"kata": "នេត្រ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mata"], "glosa": ["eye", "guide"]}
+{"kata": "ប្រសូត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give birth"]}
+{"kata": "ផ្ទំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["to sleep"]}
+{"kata": "ពូត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["to mold into a ball in the hand", "to rinse, wring out water"]}
+{"kata": "ថ្លឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["a kind of device for irrigation consisting of a bucket attached to a long boom"]}
+{"kata": "កំភ្លាញ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a kind of small freshwater fish (either trichogaster or trichopodus), used especially for making fish paste"]}
+{"kata": "ចាប៉ី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["generic name for mandolin-or guitar-like instruments", "a kind of khmer stringed instrument with a long neck"]}
+{"kata": "ប្រា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["a type of fish, pangasius pangasius"]}
+{"kata": "សង្វែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["extent, length; period, stretch", "a long or remote time, far distant time; remote place; remoteness"]}
+{"kata": "អង្វែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["long (of time), of very long duration"]}
+{"kata": "ដណ្ដឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tangan"], "glosa": ["to ask for someone's child's hand (esp. a daughter) in marriage", "to ask a question"]}
+{"kata": "អ្នកនាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you, miss (addressing an adolescent unmarried girl)"]}
+{"kata": "ប្រចឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to peck one another (of birds)"]}
+{"kata": "ពង្រោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["sowing, the action of sowing or broadcasting seeds", "seeds that have been broadcast"]}
+{"kata": "ប្រចួប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to meet or run into one another; to confront one another"]}
+{"kata": "ផ្គាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["prayer beads, rosary", "a kind of tree used mainly as firewood"]}
+{"kata": "ចង្ហូរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small ditch, trench, channel, gutter; drain", "groove, slit, furrow"]}
+{"kata": "កៀច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["not to obey, to resist; to oppose"]}
+{"kata": "ប្រពាន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to pile up on top of one another"]}
+{"kata": "បន្លំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidak"], "glosa": ["to mix or mingle with others in order not to be recognized (especially for some nefarious purpose)", "to cheat"]}
+{"kata": "អំបុក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["burung"], "glosa": ["pounded rice (prepared by dry-frying grains of paddy rice then pounding them to flatten the grains and remove the husks)", "a kind of blue-throated bird whose call resembles the sound of rice being pounded"]}
+{"kata": "កន្ទោង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a small bowl made of leaves used as a container for food, tobacco, betel nut, etc"]}
+{"kata": "អំពក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small (of a rice field, seed bed, or pond)"]}
+{"kata": "អម្ពា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["mango tree"]}
+{"kata": "អំពែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small, undersized (of cows only)"]}
+{"kata": "អែប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["to approach, accost, move close to; be close to; to touch (lightly)", "to try to gain favors to get in someone's good graces; to support, be on someone's side"]}
+{"kata": "អេក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["minum"], "glosa": ["a kind of alcoholic drink made by certain montagnard tribes"]}
+{"kata": "សាវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["young man, young woman", "a long post of wood or bamboo"]}
+{"kata": "សម៉", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hitam"], "glosa": ["black myrobalan (terminalia chebula)"]}
+{"kata": "ឡង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a kind of small paper umbrella used especially by chinese and vietnamese as an offering to ancestral spirits"]}
+{"kata": "ច្រកែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["a kind of fish, puntioplites proctozystron"]}
+{"kata": "បង្វិល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to turn something around, make something turn, spin, twirl or revolve", "to pass something from one person to another in a circle"]}
+{"kata": "ឆ្លុះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to illuminate; to light up", "to reflect; to give of light, shine"]}
+{"kata": "ចាំង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a small pyramidal cake wrapped in bamboo leaves; similar to នំគម but without filling"]}
+{"kata": "បោប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["a food consisting of a skinned frog or rabbit that has been stuffed with seasonings and barbecued or grilled"]}
+{"kata": "ក្រចាស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a kind of small basket, decorated with flowers, in which gifts for buddhist monks are placed"]}
+{"kata": "គល់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["base (of a tree), stump", "cause, reason, basis"]}
+{"kata": "ហា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["lima"], "glosa": ["five"]}
+{"kata": "ភាសាកំណើត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother language, mother tongue"]}
+{"kata": "អុង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["a large narrow-mouthed water jug"]}
+{"kata": "ជរា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["old age; senility"]}
+{"kata": "សិង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["to sleep (of monks)"]}
+{"kata": "អកុសល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["sin, evil; vice", "bad luck; misfortune"]}
+{"kata": "ស្រង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["to pull or fish something out (of a liquid); to save (a drowning person); to extract (e.g. an article from a newspaper); to rescue, save", "to bathe (a buddha statue, divinity, clergy)"]}
+{"kata": "ទ្រាំង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["kind of palm tree used to make papar (corypha lecomtei)"]}
+{"kata": "ដួង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["globe, sphere, disk (of the moon), circle, round object", "essence, core, central part"]}
+{"kata": "ស៊ុន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["matahari"], "glosa": ["sun, a surname"]}
+{"kata": "ឡុង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["long, a surname"]}
+{"kata": "ស្អុយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["to be bad or putrid smelling, stinking; fetid, bad (of odor or reputation); pungent"]}
+{"kata": "ចន្ថា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["an unknown-gender given name, chantha"]}
+{"kata": "ជាតា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["an unknown-gender given name, cheata"]}
+{"kata": "ចង្រៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["bad luck, misfortune, danger"]}
+{"kata": "និមល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["an unknown-gender given name, nimol"]}
+{"kata": "ងប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bintang"], "glosa": ["the star gooseberry (sauropus androgynus)"]}
+{"kata": "អាយ៉ៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["humorous dialogue consisting of a series of questions and answers usually sung by a man and a woman; kind of theatrical piece somewhat similar to an operetta"]}
+{"kata": "ម្ខាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["one side; one of a pair"]}
+{"kata": "លឺ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you, second person pronoun (used among sino-khmer people)"]}
+{"kata": "ចន្ទន៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["the indian sandalwood tree (santalum album)"]}
+{"kata": "ផ្កាចន្ទន៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bintang"], "glosa": ["star anise"]}
+{"kata": "រលួស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["the coral tree (erythrina orientalis)"]}
+{"kata": "ច្រអូស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to be lazy, inactive, sluggish, slothful, indolent; passive", "to be long, drawn out"]}
+{"kata": "ប្រអូស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to drag or pull away; to pull one another"]}
+{"kata": "ព្កុល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["the bulletwood tree (mimusops elengi)"]}
+{"kata": "នេត្ត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mata"], "glosa": ["eye"]}
+{"kata": "ចិន្ដា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a unisex given name, chenda"]}
+{"kata": "ឈួន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a unisex given name, chhuon"]}
+{"kata": "គុន្ធា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a female given name, kunthea"]}
+{"kata": "ណារី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a unisex given name, nary"]}
+{"kata": "ពិសិដ្ឋ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a male given name, piseth"]}
+{"kata": "ភិរុណ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a male given name, phirun"]}
+{"kata": "រិទ្ធិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a male given name, rith"]}
+{"kata": "សារិទ្ធ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a male given name, sarith"]}
+{"kata": "សុខា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a unisex given name, sokha"]}
+{"kata": "សុធា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a male given name, sothea"]}
+{"kata": "សុផាត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a male given name, sophat"]}
+{"kata": "វណ្ណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a unisex given name, vanna"]}
+{"kata": "វុឌ្ឍី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a male given name, vuthy"]}
+{"kata": "សម្រក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["low water, subsidence, fall (of a river)", "the swamp phalsa (grewia urenaefolia)"]}
+{"kata": "សឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["a net for catching rabbits that is somewhat smaller than the បង្កាត់ (bɑɑbɑngkat)"]}
+{"kata": "ព្រួស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["to spit out or spray (saliva); to squirt a mouthful of water out", "to sow"]}
+{"kata": "ប្រហារជីវិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["membunuh"], "glosa": ["to kill, execute"]}
+{"kata": "គូទម្ជុល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mata"], "glosa": ["eye (of a needle)"]}
+{"kata": "គី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["very small salt water shrimp", "pickled shrimp; shrimp paste"]}
+{"kata": "ភូម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["earth deities; spirits which are believed to be guardians of the rice fields"]}
+{"kata": "ឈើអែម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["licorice tree (glycyrrhiza glabra)", "cinnamon"]}
+{"kata": "ឆៃយ៉ាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["a kind of long drum", "chai yam, a kind of cambodian folk dance accompanied by that drum"]}
+{"kata": "លោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["the name of a fruit (possibly randia tomentosa)"]}
+{"kata": "កំលោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["a single male, bachelor", "a young man, a fully-grown young man, a young man of marriageable age"]}
+{"kata": "ភ័ព្វ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good luck, good fortune", "existence, living"]}
+{"kata": "ខ្នែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["a new shoot or sucker (of a tree or plant), side shoot", "bone spur"]}
+{"kata": "ចក្ខុ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mata"], "glosa": ["the eye; vision; sight"]}
+{"kata": "វធូ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["married woman, newlywed woman, bride"]}
+{"kata": "សង្ការី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["perempuan"], "glosa": ["newlywed woman, bride", "old maid, spinster"]}
+{"kata": "បញ្ចក្ខន្ធ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["lima"], "glosa": ["the five aggregates of being"]}
+{"kata": "ទិវា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["day, daytime"]}
+{"kata": "ឧបោសថ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["delapan"], "glosa": ["the eight precepts", "repentance, penitence"]}
+{"kata": "ដូន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["grandmother; old lady; female ancestor; respectful term for an old woman"]}
+{"kata": "លត់ភ្លើង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["to put out a fire"]}
+{"kata": "ភ្លាំង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a small fruit tree of species glycosmis pentaphylla"]}
+{"kata": "អាប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give change"]}
+{"kata": "គ្រវែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to throw or cast something over a long distance"]}
+{"kata": "លាភ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good fortune, good luck, success", "benefit, profit"]}
+{"kata": "វិសាល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["to be large, vast, broad, spacious, roomy", "to be good, excellent, fine, admirable"]}
+{"kata": "រង្គ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kuning"], "glosa": ["yellow resin (used as a pigment or antibiotic)", "war"]}
+{"kata": "ពពិល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["di mana"], "glosa": ["a leaf-shaped metal plate with a handle and place where a candle may be attached, used in certain brahmanic rites to give good luck"]}
+{"kata": "ទាល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["the resin tree (dipterocarpus alatus)"]}
+{"kata": "ប៉ូវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a small earthenware jar, jug, or pitcher"]}
+{"kata": "លំពង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["sucker; young sprout; shoot growing from a tree that has been trimmed or pruned"]}
+{"kata": "ពានា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to wear a scarf under one arm and over the opposite shoulder (usually under the right arm and over the left shoulder)"]}
+{"kata": "ថ្ងៃសីល", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["holy day; uposatha day (the 8th and 15th days of the waxing moon and 8th and 15th days of the waning moon; usually days of abstinence and religious observance)"]}
+{"kata": "វស្សា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["rainy season; rain; year (for buddhist monks)", "vassa (annual three month period when buddhist monks are required to retire to their temples)"]}
+{"kata": "ពៀរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["bad action, sin", "hostility, enmity; hatred, ill-will; grudge; vindictiveness, spite"]}
+{"kata": "ច័ន្ទមុនី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["a female given name, chanmony"]}
+{"kata": "រលត់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to go out (as a fire or lamp)", "to stall (of a car)"]}
+{"kata": "សេដ្ឋី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["wealthy man, millionaire", "a title given to those very wealthy people who received the white parasol from the king"]}
+{"kata": "ប៉ុណ្ណឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["this much, that much"]}
+{"kata": "ជនី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother"]}
+{"kata": "ជនក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ayah"], "glosa": ["father"]}
+{"kata": "ដរាបណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["so long as, as long as"]}
+{"kata": "បំណាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["di mana"], "glosa": ["a broken object; breakage, breaking", "a spot where a break has occurred, crack"]}
+{"kata": "ធាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["to kick or strike with the sole of the foot", "to pedal, to drive (a pedal-driven vehicle or machine)"]}
+{"kata": "ខ្ញុំព្រះករុណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i, me"]}
+{"kata": "ខ្ញុំព្រះអង្គ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i, me (used to royalty)"]}
+{"kata": "ខ្ញុំម្ចាស់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i, me (used to royalty)"]}
+{"kata": "លោកតា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["grandfather", "you (polite, to an old man)"]}
+{"kata": "លោកបង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you (younger monk to an older monk; addressing an older sibling or an older person)"]}
+{"kata": "អ្នកបង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you, your (wife to husband, man or woman to a slightly older woman, or of a higher status)"]}
+{"kata": "ផ្សារងងឹត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hitam"], "glosa": ["black market"]}
+{"kata": "អាវ៉ូកាចេរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["avocado tree"]}
+{"kata": "ជើងគោ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["~ the malabar orchid tree (piliostigma malabaricum)"]}
+{"kata": "បរិភោគ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat", "to consume"]}
+{"kata": "លោកអ្នក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["you (plural)"]}
+{"kata": "ឧកាស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["a polite word used to begin a conversation or to ask someone for something: pardon me; may i have your attention, etc"]}
+{"kata": "អានេះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ini"], "glosa": ["this one, this"]}
+{"kata": "អានោះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["that one, that"]}
+{"kata": "អ៊ីណា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["di mana"], "glosa": ["where"]}
+{"kata": "ឆប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["satu"], "glosa": ["to get along with one other, to be compatible", "to like"]}
+{"kata": "មេទនី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bumi"], "glosa": ["the earth, the world"]}
+{"kata": "ឆ្នាំថ្មី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baru"], "glosa": ["new year"]}
+{"kata": "សាស្ត្រា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["daun"], "glosa": ["palm leaf manuscript"]}
+{"kata": "កូនកណ្ដុរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small rat", "gland, ganglion"]}
+{"kata": "បូណ៌មី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["day of the full moon"]}
+{"kata": "ពេញបូណ៌មី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["penuh"], "glosa": ["full moon"]}
+{"kata": "បញ្ជិះ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to put someone on (a horse) / into (an automobile)", "to give a ride to"]}
+{"kata": "ខ្វាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["large earthenware jar with a small mouth used for storing rice and other grains or betel leaves"]}
+{"kata": "ឆ្នាំបង្គ្រប់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tahun"], "glosa": ["leap year"]}
+{"kata": "ចានស្រាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["a stack of four or five, usually metal, containers nested one on top of the other in an upright frame (used for carrying food)"]}
+{"kata": "ទីលានក្រហម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["merah"], "glosa": ["the red square"]}
+{"kata": "គ្រាអាសន្ន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["buruk"], "glosa": ["emergency; bad situation; difficult time"]}
+{"kata": "ស្ដេចចង់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["the name of a traditional game which is played by two groups and a neutral player. in one version of this game a member of one group whispers the name of a member of the opposite group to the neutral player. if the person whose name was whispered is the next one who comes to whisper a name, his or her group loses"]}
+{"kata": "រលីង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["to fry (meat) quickly in order to brown it and rid it of grease , melt out the fat; to roast (e.g. peanuts, grain)"]}
+{"kata": "យប់យន់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["malam"], "glosa": ["late at night"]}
+{"kata": "កងពន្លត់អគ្គីភ័យ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["api"], "glosa": ["fire brigade, fire department"]}
+{"kata": "កន្ថឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["northern tree shrew (tupaia belangeri)"]}
+{"kata": "រោងរាំ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["malam"], "glosa": ["night club, dance hall"]}
+{"kata": "គម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hijau"], "glosa": ["a kind of pyramidal cake made of rice flour, sugar, and coconut", "the young green bud of a tree (e.g. coconut) which is used as a vegetable"]}
+{"kata": "ម្តាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["a mother"]}
+{"kata": "កន្លោង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother", "base, foundation, support"]}
+{"kata": "ញោមស្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ibu"], "glosa": ["mother (of a buddhist monk)"]}
+{"kata": "អក្ខិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mata"], "glosa": ["eye"]}
+{"kata": "ឧទក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["water"]}
+{"kata": "ឫក្ស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["nama"], "glosa": ["the name of a certain constellation, possibly the pleiades", "star; propitious time (as determined by an astrologer)"]}
+{"kata": "រោហិត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood", "sun"]}
+{"kata": "ដាំដែង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["merah"], "glosa": ["dark red, black mixed with red"]}
+{"kata": "ស្ន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["fish spear; harpoon", "javelin"]}
+{"kata": "តាវៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["asian koel (eudynamys scolopaceus)", "adulterous man"]}
+{"kata": "បំពេ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["to lull (a child) to sleep", "to serenade"]}
+{"kata": "ចន្ទ្រ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bulan"], "glosa": ["moon"]}
+{"kata": "ញាតិវង្ស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["family tree, household, tribe"]}
+{"kata": "រនោច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["15-day period of the waning moon: from the day after the full moon back to the new moon"]}
+{"kata": "ឈ្នាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["a large rattan or bamboo fish trap in which fish are scooped up"]}
+{"kata": "ទឹកសាប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["fresh water"]}
+{"kata": "តើអ្នកមានអាយុប៉ុន្មានហើយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["bagaimana"], "glosa": ["how old are you?"]}
+{"kata": "សុយាត្រា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good trip, good departure"]}
+{"kata": "រន្ទេប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hitam"], "glosa": ["black racket-tailed treepie (crypsirhina varians)"]}
+{"kata": "ទឹកផឹក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["air"], "glosa": ["drinking water"]}
+{"kata": "ទរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to blame, reprimand; offend, insult, scold", "to hit, slap, strike, slam; to punish"]}
+{"kata": "បួរ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["dewlap (hanging from the neck of a bull)", "a small tree branch on which silkworms build their cocoons"]}
+{"kata": "កាតាក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["leftover cooked rice that has been dried in the sun and is kept as a reserve food"]}
+{"kata": "និទ្រា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tidur"], "glosa": ["sleep"]}
+{"kata": "ហេវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["minum"], "glosa": ["to have a desire for food or drink: to be hungry, to be thirsty, etc"]}
+{"kata": "មឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["a second person pronoun: you"]}
+{"kata": "ដួងចៃ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hati"], "glosa": ["heart", "soul"]}
+{"kata": "សងខាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["dua"], "glosa": ["two sides; both sides"]}
+{"kata": "សាវកែ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tua"], "glosa": ["old maid, spinster"]}
+{"kata": "តាយហោង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die a violent or unnatural death"]}
+{"kata": "តាយសាក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["mati"], "glosa": ["to die, leaving the body dry and desiccated (only for wild animals)"]}
+{"kata": "យឺន", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["to be long, prolonged"]}
+{"kata": "បាក់ឆ្អឹង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["tulang"], "glosa": ["to have a fractured bone"]}
+{"kata": "តើអ្នករៀបការហើយឬនៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["are you married?"]}
+{"kata": "ឯងរៀបការហើយឬនៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["are you married?"]}
+{"kata": "រៀបការហើយឬនៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kamu"], "glosa": ["are you married?"]}
+{"kata": "ទ្រូ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["panjang"], "glosa": ["a kind of fishing instrument consisting of a long cylindrical cage made of bamboo strips and tapering at both ends"]}
+{"kata": "ខ្ញុំនៅលីវ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["saya"], "glosa": ["i am single"]}
+{"kata": "បាទចរណ៍", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kaki"], "glosa": ["travel by foot, walking"]}
+{"kata": "ដំប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["empat"], "glosa": ["groups of four (especially pieces of fruit or vegetables)"]}
+{"kata": "តែខ្មៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hitam"], "glosa": ["black tea"]}
+{"kata": "ស្ដី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["a type of large tree, liquidambar cambodiana"]}
+{"kata": "ស្ទូចត្រី", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["ikan"], "glosa": ["to fish"]}
+{"kata": "យតិភង្គ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["itu"], "glosa": ["space that separates two phrases, (sometimes) syllables", "hyphen"]}
+{"kata": "អនុកលា", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small slice", "hyphen"]}
+{"kata": "ដាក់បាត្រ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["memberi"], "glosa": ["to give food or alms to monks"]}
+{"kata": "ក្លឹស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a kind of small luminescent millipede"]}
+{"kata": "លំផក", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["kind of white spiked ceremonial skullcap worn by high-ranking dignitaries or by one about to be ordained as a monk"]}
+{"kata": "ពោះវៀនតូច", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["small intestine"]}
+{"kata": "ឫសដូង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["akar"], "glosa": ["coconut root", "generic name for disease often involving polyps, sores, ulcers, or other growths"]}
+{"kata": "ក្រខុប", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pohon"], "glosa": ["calabur tree (muntingia calabura)"]}
+{"kata": "ញ៉ាំបាយ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["makan"], "glosa": ["to eat rice", "to eat food or a meal"]}
+{"kata": "សុគតិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["good action, just behavior, righteous and moral practice or life", "bliss, happy fate, paradise"]}
+{"kata": "សងគុណ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["baik"], "glosa": ["to return or repay a good deed, moral debt", "to be grateful"]}
+{"kata": "ខ្មូត", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a small beetle that eats wood and rice, weevil, woodborer"]}
+{"kata": "សន្លាង", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["fresh, sparkling clean", "pure, immaculate, brand new, perfect"]}
+{"kata": "ន៏", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["pendek"], "glosa": ["the word rasa has a short sound for the words nuệh, ọnh to make the process more clear: nuệh ọnh ! ; ọnh ọnh !; or it can be used to produce a form similar to an exclamation: ọnh ọnh ọnh ọnh ọnh ! etc"]}
+{"kata": "ក្រុមឈាម", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["darah"], "glosa": ["blood type, blood group"]}
+{"kata": "រពាក់", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["kecil"], "glosa": ["a kind of palm (calamus salicifolius) used to weave baskets", "the sound of small objects falling one after the other"]}
+{"kata": "ប្រហោងខ្មៅ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hitam"], "glosa": ["black hole"]}
+{"kata": "ដំរីស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["putih"], "glosa": ["white / albino elephant"]}
+{"kata": "ទិវាជាតិ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["hari"], "glosa": ["national day"]}
+{"kata": "ឧត្តមបុរិសៈ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["superior man", "first person"]}
+{"kata": "ឧត្តមបុរស", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["superior man"]}
+{"kata": "បុរិសៈ", "status": "PERLU VERIFIKASI", "sumber": "Wiktionary (kaikki khmer 2026-12-12)", "kandidat": ["laki-laki"], "glosa": ["person", "man, male; individual, person"]}
