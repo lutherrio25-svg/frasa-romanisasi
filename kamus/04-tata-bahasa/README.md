@@ -31,3 +31,8 @@ Selain itu: **klasifikasi jenis kata** (kata/nama/merek) = tugas lapisan ini.
 - ✅ POS Swadesh + partikel + ragam selesai (2026-12-10)
 - ✅ Perluasan POS ke bank kata **SELESAI** — 1.208.636 rekaman (`mesin/`,
   Wiktionary + Unidic/jieba/PyThaiNLP; ja/zh/th 100% · en 62%)
+
+> **Status 2026-12-12**: label nama/toponim km/lo/my/tet SUDAH ada (diperluas
+> +7.594 entri dari gloss/pos Wiktionary); **POS mesin 4 bahasa SEA belum ada**
+> (tagger terpasang: Kiwi ko · fugashi ja · sisa = heuristik) — menunggu
+> tagger km/lo/my/tet yang layak, bukan dipaksakan.

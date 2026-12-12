@@ -46,7 +46,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 - Rujukan `kalimat-dari-kosakata.md`: **362/362 valid** vs fondasi `01-kata`
 
 ## Rekap (terverifikasi programatik2026-12-10)
-- **843 kalimat total** · **8 bahasa** (ar dihapus 2026-12-11) — Tatoeba **743** (jv/su dihapus atas
+- **843 kalimat total** · **12 bahasa** (ar dihapus 2026-12-11) — Tatoeba **743** (jv/su dihapus atas
   permintaan operator) + **150 disusun** dari kosakata `01-kata` (10/bahasa)
 - Tidak ada: **bug · mak · mui · bew · osi** (tak ada di Tatoeba — bukan lupa)
 - Sumber: **Tatoeba** (`sort=created` — urutan default membawa sampah pendek)
@@ -56,3 +56,7 @@ tanpa terjemahan · sumber+lisensi wajib · verifikasi programatik.
 - ~~5 bahasa lokal tanpa Tatoeba~~ **dihapus dari lingkup** (javanese/sunda/
   bugis/makassar/musi/betawi/osing — permintaan operator 2026-12-10)
 - ✅ Terjemahan kalimat → `03-arti-dan-bukti` · pola rinci → `04-tata-bahasa`
+
+> **Status 2026-12-12**: khmer · lao · burmese · tetum BELUM punya file kalimat —
+> sumber paralel tipis (Tatoeba ind-khm ada beberapa puluh pasangan; lao/mya/tet
+> hampir kosong). Menunggu sumber kalimat layak; bank katanya sudah hidup di 01.

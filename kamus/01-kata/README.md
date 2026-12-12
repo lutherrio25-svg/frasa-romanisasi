@@ -87,3 +87,16 @@ mengelompokkan — **tanpa terjemahan** (arti baru di lapisan berikutnya).
   (3.085.881 baris bank + 3.105 Swadesh, tanpa potong, tanpa jenis — klasifikasi = `04-tata-bahasa`) +
   bank lemma ms370/tl386/vi272 · en-uk = glosarium (aliran = `english-*`)
 - ✅ **Arbiter `00-karakter` diterapkan di semua daftar** (hanya `L*`)
+
+
+## Bank bahasa Asia Tenggara (ditambahkan 2026-12-12)
+
+| File | Bahasa | Sumber arti | Baris bermakna |
+|---|---|---|---|
+| [`tetum-1.md`](tetum-1.md) | Tetum (Timor-Leste) | Swadesh Wiktionary x Swadesh Indonesia | 192 |
+| [`khmer-1.md`](khmer-1.md) | Khmer (Kamboja) | kecocokan glosa-persis Wiktionary | 816 |
+| [`burmese-1.md`](burmese-1.md) | Burma/Myanmar | kecocokan glosa-persis Wiktionary | 915 |
+| [`lao-1.md`](lao-1.md) | Laos | kecocokan glosa-persis Wiktionary | 171 |
+
+Format sama dengan bank lain · kandidat penuh PERLU VERIFIKASI di `03/mesin` ·
+inventaris kata di `05/inventaris-<lang>.txt`.

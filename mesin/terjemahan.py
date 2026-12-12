@@ -883,7 +883,14 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             if jenis:
                 gol = g or _gol_urut(pos.get(k))
                 if gol not in ("kata benda", "kata kerja", "kata sifat", "kata keterangan"):
-                    kata.append(("lain", t))
+                    kata.append(("lain", romanisasi_baris(kn or t, kode)))
+                    i += 1
+                    continue
+                # nama berlabel TANPA arti bank -> romanisasi, jangan kandidat
+                # sampah (kasus สมชาย -> 'som pria'); punya arti bank = homograf
+                # sah (이/은) -> lanjut lookup seperti biasa
+                if not any(bank.get(v, ("", ""))[1] not in ("", "\u2014") for v in varian):
+                    kata.append(("lain", romanisasi_baris(t, kode)))
                     i += 1
                     continue
             pro = next((PRONOMINA_ID[kode][v] for v in varian

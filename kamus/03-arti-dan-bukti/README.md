@@ -33,14 +33,14 @@ penutur menang atas isi saat verifikasi.
 - Metode: alignmen monotonik berjangkar (padanan Swadesh sbg jangkar + zip sisa per segmen) — tanpa LLM
 
 ## Rekap (terverifikasi programatik)
-- **8 bahasa + catatan en-uk** — padanan Indonesia untuk seluruh bahasa `01-kata`
+- **12 bahasa + catatan en-uk** — padanan Indonesia untuk seluruh bahasa `01-kata`
 - **3502 baris padanan** — semuanya punya arti + sumber (100%)
 - 3 file bank (ms/tl/vi) = lemma+frasa dari kurasi bank lama (**`bank-kata/` kini
   dibuang operator** — file ini = satu-satunya dokumentasi padanan tsb)
 - 11 file Swadesh = 207 konsep × padanan Indonesia per № konsep
 
 ## Status
-- ✅ Padanan 8 bahasa selesai (2026-12-10) + kolom Ucapan (romanisasi mesin)
+- ✅ Padanan 12 bahasa (4 SEA 2026-12-12) (2026-12-10) + kolom Ucapan (romanisasi mesin)
 - ✅ Ejaan baku KBBI diterapkan di sisi Indonesia (pensel→pensil, nafas→napas)
 - ⏳ Verifikasi penutur: antrean **42** → [`../01-kata/kandidat-dan-keputusan.md`](../01-kata/kandidat-dan-keputusan.md)
 - ✅ Alignmen Tatoeba: 339 sah + 1.919 kandidat (2026-12-10)
@@ -48,3 +48,7 @@ penutur menang atas isi saat verifikasi.
 - ✅ Perluasan leksikal BESAR berjalan: `mesin/` 800.816 kandidat kaikki v2
   (recall 78% / tunggal 79%) + **6 daftar verifikasi penutur**
   (`verifikasi-<kode>-multi-sense.md`) utk bahasa di bawah ambang >80%
+
+> **Ditambah 2026-12-12**: `tetum.md` (192) · `khmer.md` (816) · `burmese.md`
+> (915) · `lao.md` (171) — sumber Swadesh/glosa-persis Wiktionary, jejak di
+> `wordnet-id-promosi.md` & `01-kata/sumber-kata.md`.
