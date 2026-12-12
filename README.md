@@ -2,7 +2,20 @@
 
 Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 
-1. **`romanisasi.py` — MESIN ROMANISASI LOKAL (kamus utama).**
+## Struktur (rapikan 2026-12-12 — group by concern)
+
+```
+run_all.py            entry utama (12 bahasa)
+mesin/                inti mesin: romanisasi.py · terjemahan.py · common.py
+runner/               12 runner bahasa (ja ko zh ru th vi tl ms km lo my tet)
+alat/                 alat ukur: uji_e2e.py · uji_terjemahan.py · bench_tool.py
+laboratorium/         skrip bangun data + korpus + model (ibm1/frasa/statistik) + sumber
+kamus/                data kamus 00-06 (sistem catatan; HANDOFF/MAPPING lokal)
+hasil/                output bench & laporan
+```
+
+
+1. **`mesin/romanisasi.py` — MESIN ROMANISASI LOKAL (kamus utama).**
    Dipanggil `song-id/lirik.py` (path repo ini didahulukan di `sys.path`);
    mirror mobile memakai salinan vendor `engine/romanisasi.py` untuk APK.
    Isi: pipeline Jepang (fugashi+POS+Hepburn), Tionghoa (jieba+pypinyin
@@ -11,11 +24,11 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
    **online-enhanced** (arah operator 2026-12-11: mesin online utk fungsi
    maksimal — resolver Wiktionary/MyMemory utk kata tak dikenal, hasil
    di-cache permanen ke kamus; tanpa jaringan tetap berfungsi).
-2. **`terjemahan.py` — MESIN TERJEMAHAN tanpa LLM (rute bank kata).**
+2. **`mesin/terjemahan.py` — MESIN TERJEMAHAN tanpa LLM (rute bank kata).**
    Kaskade keyakinan: label jenis → frasa → POS (Kiwi utk ko) → negasi →
    kurasi POS-cocok → kandidat POS-cocok → kandidat-1 → romanisasi (tak
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 834 pasangan ber-ID 8 bahasa
-   (`uji_terjemahan.py`) — recall 0,404 / precision 0,375.
+   (`alat/uji_terjemahan.py`) — recall 0,404 / precision 0,375.
 3. **`kamus/` + laboratorium ukur** — bank 108.519 kata bermakna 8 bahasa + inventaris 1.384.707 kata
    (Arti 18.560 sah + 695rb kandidat terkelola; inventaris penuh di 05/) +
    label jenis + POS 850rb rekaman; bench romanisasi vs **romanisasi buatan
@@ -31,25 +44,25 @@ Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 
 | File | Bahasa | Backend baku (terpasang) | Recall / Precision (bench romanisasi) |
 |---|---|---|---|
-| `ja.py` | Jepang | fugashi+POS+Hepburn (patokan tertinggi) | **0.826 / 0.839** (7 lagu) |
-| `ko.py` | Korea (Hangul) | korean-romanizer RR (0.695→0.730) | **0.944 / 0.908** (7 lagu) |
-| `zh.py` | Tionghoa | jieba+pypinyin,3 bentuk/run + apostrof | **0.628 / 0.901** (5 lagu; plafon pasangan) |
-| `ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.795** (4 lagu) |
-| `th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0,558 / 0,567** (7 lagu) |
-| `vi.py` | Vietnam (Latin) | mode `latin` — **diakritik dipertahankan utuh** | **0.948 / 0.950** (5 lagu) |
-| `tl.py` | Tagalog (Latin) | mode `latin` | **1.000 / 0.979** (6 lagu) |
-| `ms.py` | Melayu (Latin) | mode `latin` — identik | — (Latin utuh) |
-| `my.py` | Myanmar/Birma | kamus+tata suku tulis-sendiri (`_my_to_roman`) | **0,720 / 0,714** (6 lagu; 2 ref manusia) |
-| `km.py` | Khmer/Kamboja | anyascii (ISC) | 1,000 / 1,000* (2 lagu) |
-| `lo.py` | Laos | peta huruf → Thai + RTGS (`_lo_to_roman`) | 1,000 / 1,000* (1 lagu) |
-| `tet.py` | Tetum (Timor-Leste) | mode `latin`/transliterasi | 1,000 / 1,000* (3 lagu) |
+| `runner/ja.py` | Jepang | fugashi+POS+Hepburn (patokan tertinggi) | **0.826 / 0.839** (7 lagu) |
+| `runner/ko.py` | Korea (Hangul) | korean-romanizer RR (0.695→0.730) | **0.944 / 0.908** (7 lagu) |
+| `runner/zh.py` | Tionghoa | jieba+pypinyin,3 bentuk/run + apostrof | **0.628 / 0.901** (5 lagu; plafon pasangan) |
+| `runner/ru.py` | Rusia (Cyrillic) | transliterate ISO9/GOST (0.764→0.851) | **0.851 / 0.795** (4 lagu) |
+| `runner/th.py` | Thailand | pythainlp RTGS per-kata (0.119→0.557) | **0,558 / 0,567** (7 lagu) |
+| `runner/vi.py` | Vietnam (Latin) | mode `latin` — **diakritik dipertahankan utuh** | **0.948 / 0.950** (5 lagu) |
+| `runner/tl.py` | Tagalog (Latin) | mode `latin` | **1.000 / 0.979** (6 lagu) |
+| `runner/ms.py` | Melayu (Latin) | mode `latin` — identik | — (Latin utuh) |
+| `runner/my.py` | Myanmar/Birma | kamus+tata suku tulis-sendiri (`_my_to_roman`) | **0,720 / 0,714** (6 lagu; 2 ref manusia) |
+| `runner/km.py` | Khmer/Kamboja | anyascii (ISC) | 1,000 / 1,000* (2 lagu) |
+| `runner/lo.py` | Laos | peta huruf → Thai + RTGS (`_lo_to_roman`) | 1,000 / 1,000* (1 lagu) |
+| `runner/tet.py` | Tetum (Timor-Leste) | mode `latin`/transliterasi | 1,000 / 1,000* (3 lagu) |
 
 \*) km/lo/tet = ref **lokal-otomatis** (coverage, BUKAN akurasi) — bench akurasi
 menunggu data romanisasi manusia. Terjemahan km/lo/my/tet belum berbank
 (fallback romanisasi) — bank menyusul bila data masuk.
 
 Backend per-aksara hanya dipasang **setelah menang benchmark vs manusia**
-(`bench_tool.py`) — bukan karena standarnya terdengar bagus.
+(`alat/bench_tool.py`) — bukan karena standarnya terdengar bagus.
 
 ## Pelajaran (`pelajaran` di tiap file bahasa)
 
@@ -103,14 +116,14 @@ CC BY 4.0 GeoNames, dst. pada tabel di atas); atribusi wajib saat redistribusi.
 |---|---|
 | `romanisasi.py` | **kamus utama** — mesin romanisasi lokal (dipanggil `song-id/lirik.py`) |
 | `terjemahan.py` | **mesin terjemahan** tanpa LLM — rute bank kata (label/frasa/POS/kaskade) |
-| `uji_terjemahan.py` | bench terjemahan vs 49 pasangan Tatoeba ber-ID |
+| `alat/uji_terjemahan.py` | bench terjemahan vs 49 pasangan Tatoeba ber-ID |
 | `common.py` | harness ukur: cari entri Genius → ambil lirik → metrik recall/precision (lewat `_bersih_akhir` supaya paritas alur produksi) |
 | `bench_tool.py` | benchmark backend per-aksara baru vs pipeline sekarang (ko/ru/th/ar/hi) |
 | `run_all.py` | jalankan bench semua/sebagian bahasa → `hasil/` |
 | `ja.py … tr.py` | seed lagu + catatan + field `pelajaran` per bahasa (11 runner = bahasa kamus) |
 | `uji_e2e.py` | **uji menyeluruh repo** (kompilasi · mesin · integritas bank · alat · kredensial) — satu perintah |
 | `kamus/` | bank kata + label + POS + dokumen lapisan 00–05 |
-| `kamus-terjemahan/` | alat kelola bank: `perbarui_bank.py` (pipeline mutu ambang >80%), `regen_rom.py`, `isi_arti.py`, `bench_kamus.py` |
+| `laboratorium/` | alat kelola bank: `perbarui_bank.py` (pipeline mutu ambang >80%), `regen_rom.py`, `isi_arti.py`, `bench_kamus.py` |
 | `hasil/` | keluaran ukur (`ringkasan.json`, `<kode>.json`, `bench-kamus/`) — **tertimpa tiap run** |
 
 **Library Python:** `fugashi`+Unidic, `pykakasi`, `pypinyin`, `jieba`,

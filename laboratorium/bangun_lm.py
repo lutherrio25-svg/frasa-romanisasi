@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """bangun_lm.py — model kelancaran bahasa Indonesia (ADAPTIF).
-Baca SEMUA korpus di kamus-terjemahan/korpus/ (*.bz2 Tatoeba TSV / *.txt kalimat)
+Baca SEMUA korpus di laboratorium/korpus/ (*.bz2 Tatoeba TSV / *.txt kalimat)
 + sisi IND pasangan ber-ID di 03 -> tulis model n-gram ke kamus/06-kelancaran/.
 Makin banyak korpus ditambahkan -> jalankan ulang -> mesin otomatis lebih pintar.
 Keluaran: ngram-id.json {unigram, bigram (jumlah), meta}
@@ -9,7 +9,7 @@ import io, os, re, json, bz2
 from collections import Counter
 
 K = "C:/Users/STAR Corps/Documents/frasa"
-KORP = os.path.join(K, "kamus-terjemahan/korpus")
+KORP = os.path.join(K, "laboratorium/korpus")
 OUT = os.path.join(K, "kamus/06-kalimat/../06-kelancaran")
 OUT = os.path.join(K, "kamus/06-kelancaran")
 os.makedirs(OUT, exist_ok=True)

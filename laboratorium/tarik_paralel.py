@@ -2,12 +2,12 @@
 """TARIK PARALEL LATIHAN (kamus statistik) — TERPISAH dari bench!
 Pasangan Tatoeba to=ind utk statistik pilihan kata, dengan EKSKLUSI ID yang
 sudah jadi ground-truth bench (anti bocor). Tatoeba CC BY 2.0 FR · atribusi via ID.
-Keluar: kamus-terjemahan/korpus-paralel/<kode>.jsonl (tidak di-commit).
+Keluar: laboratorium/korpus-paralel/<kode>.jsonl (tidak di-commit).
 Pakai: python tarik_paralel.py [--jumlah 5000] [--bahasa ms]"""
 import io, os, sys, json, time, re, urllib.request, urllib.parse
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-OUT = R + "/kamus-terjemahan/korpus-paralel"
+OUT = R + "/laboratorium/korpus-paralel"
 os.makedirs(OUT, exist_ok=True)
 KODE = {"th": "tha", "ja": "jpn", "zh": "cmn", "ko": "kor",
         "vi": "vie", "tl": "tgl", "ms": "msa", "ru": "rus"}

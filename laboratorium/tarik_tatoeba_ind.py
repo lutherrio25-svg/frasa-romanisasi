@@ -49,7 +49,7 @@ def tarik(t3, batas):
     return keluar
 
 baris = ["", "## 99. Tambahan ground-truth (API Tatoeba `to=ind`, 2026-12-11)",
-         "", "Ditarik otomatis `kamus-terjemahan/tarik_tatoeba_ind.py` — CC BY 2.0 FR, atribusi via ID.",
+         "", "Ditarik otomatis `laboratorium/tarik_tatoeba_ind.py` — CC BY 2.0 FR, atribusi via ID.",
          "Jarak 1 = terjemahan langsung · 2 = transitif.", ""]
 total = 0
 for nama, t3 in KODE.items():

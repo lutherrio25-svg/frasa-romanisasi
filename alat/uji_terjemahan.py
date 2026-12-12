@@ -5,6 +5,8 @@ Metrik: recall/precision token Indonesia (multiset) + cocok-persis.
 Keluaran: hasil/bench-kamus/uji-terjemahan.log
 Pakai: python uji_terjemahan.py"""
 import io, os, re, sys
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from collections import Counter
 from terjemahan import terjemahkan
 TARGET = "en" if "--en" in sys.argv else "id"

@@ -12,7 +12,7 @@ mengukur kualitasnya. Mesin produknya sendiri ada di root: `../romanisasi.py`
 ## Struktur
 
 ```
-kamus-terjemahan/
+laboratorium/
 ├── bench_kamus.py     # bench silang padanan: extract (bank) -> referensi buta -> compare
 ├── isi_arti.py        # pengisi kolom Arti bank dari kandidat tunggal (mode --dry)
 ├── perbarui_bank.py   # PIPELINE MUTU: ukur akurasi -> isi yang lolos ambang >80%
@@ -27,10 +27,10 @@ kamus-terjemahan/
 ## Alur mutu bank (perintah utama)
 
 ```
-python kamus-terjemahan/perbarui_bank.py            # ukur + isi + laporan
-python kamus-terjemahan/perbarui_bank.py --dry      # ukur & laporkan saja
-python kamus-terjemahan/regen_rom.py [--dry]        # sinkronkan kolom Romanisasi
-python kamus-terjemahan/isi_arti.py [--dry]         # isi batch terarah
+python laboratorium/perbarui_bank.py            # ukur + isi + laporan
+python laboratorium/perbarui_bank.py --dry      # ukur & laporkan saja
+python laboratorium/regen_rom.py [--dry]        # sinkronkan kolom Romanisasi
+python laboratorium/isi_arti.py [--dry]         # isi batch terarah
 ```
 
 Aturan yang dijalankan pipeline (keputusan operator):
@@ -45,9 +45,9 @@ Aturan yang dijalankan pipeline (keputusan operator):
 ## Bench silang padanan
 
 ```
-python kamus-terjemahan/bench_kamus.py extract --bahasa ms   # -> bench/ms/_bench_kata.txt
+python laboratorium/bench_kamus.py extract --bahasa ms   # -> bench/ms/_bench_kata.txt
 # (penutur menulis bench/ms/_bench_referensi.txt: "kata = arti" per baris)
-python kamus-terjemahan/bench_kamus.py compare --bahasa ms   # -> bench/ms/_bench_hasil.json
+python laboratorium/bench_kamus.py compare --bahasa ms   # -> bench/ms/_bench_hasil.json
 ```
 
 `extract` hanya mengeluarkan **kata tanpa arti** (aman untuk blind reference);

@@ -17,7 +17,7 @@ Bench: python uji_terjemahan.py (49 pasangan Tatoeba ber-ID).
 import io, os, re, json, unicodedata
 import urllib.request, urllib.parse
 
-KAMUS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kamus")
+KAMUS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "kamus")
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
@@ -360,7 +360,7 @@ _LM_ID = None
 
 def _lm():
     """Model kelancaran ID (kamus/06-kelancaran/ngram-id.json) — dibangun oleh
-    kamus-terjemahan/bangun_lm.py dari korpus yang terus bertambah (adaptif)."""
+    laboratorium/bangun_lm.py dari korpus yang terus bertambah (adaptif)."""
     global _LM_ID
     if _LM_ID is None:
         try:
@@ -476,7 +476,7 @@ def _STAT(kode):
     if kode in _CACHE_STAT:
         return _CACHE_STAT[kode]
     h = {}
-    dasar = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kamus-terjemahan", "mesin")
+    dasar = os.path.join(os.path.dirname(os.path.abspath(__file__)), "laboratorium", "mesin")
     for nama in ("pilihan-statistik-%s.jsonl" % kode, "ibm1-%s.jsonl" % kode):
         try:
             for ln in io.open(os.path.join(dasar, nama), encoding="utf-8"):
@@ -501,8 +501,8 @@ def _FRASA_BELAJAR(kode):
     if kode in _CACHE_FBEL:
         return _CACHE_FBEL[kode]
     h = {}
-    p = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                     "kamus-terjemahan", "mesin", "frasa-%s.jsonl" % kode)
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                     "laboratorium", "mesin", "frasa-%s.jsonl" % kode)
     try:
         for ln in io.open(p, encoding="utf-8"):
             r = json.loads(ln)
@@ -520,8 +520,8 @@ def _paling_lazim(kand):
     if _FREK_IND is None:
         try:
             _FREK_IND = json.load(io.open(os.path.join(
-                os.path.dirname(os.path.abspath(__file__)),
-                "kamus-terjemahan", "mesin", "frek-ind.json"), encoding="utf-8"))
+                os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                "laboratorium", "mesin", "frek-ind.json"), encoding="utf-8"))
         except Exception:
             _FREK_IND = {}
     return max(kand, key=lambda c: _FREK_IND.get(c.lower(), 0)) if kand else None
@@ -597,7 +597,7 @@ def _segmen_kamus(kode, potongan):
     basis: kata bank 01-kata + inventaris 05 bahasa itu; sisa = token karakter."""
     if kode not in _KAMUS_SEG:
         s = set()
-        dasar = os.path.join(os.path.dirname(os.path.abspath(__file__)), "kamus")
+        dasar = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "kamus")
         nama = KODE_FILE.get(kode, kode)
         d1 = os.path.join(dasar, "01-kata")
         for f in os.listdir(d1):
@@ -956,8 +956,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     except NameError:
                         try:
                             _FREK_IND2 = json.load(io.open(os.path.join(
-                                os.path.dirname(os.path.abspath(__file__)),
-                                "kamus-terjemahan", "mesin", "frek-ind.json"), encoding="utf-8"))
+                                os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                                "laboratorium", "mesin", "frek-ind.json"), encoding="utf-8"))
                         except Exception:
                             _FREK_IND2 = {}
                     layak = [c for c in st[:3]

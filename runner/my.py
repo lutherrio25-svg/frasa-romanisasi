@@ -7,6 +7,8 @@ Temuan 2026-12-10 (probe cari_entri):
   - lainnya hanya lirik aksara asli -> ref = lokal-otomatis (bukan akurasi)
   - TIDAK ada seed yang menghasilkan lagu salah (fallback >=0.75/kata-judul)
 """
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

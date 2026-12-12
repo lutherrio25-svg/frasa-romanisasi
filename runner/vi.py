@@ -1,5 +1,7 @@
 """Vietnam (Quốc ngữ, Latin berdiakritik) — pipeline: anyascii membuang
 diakritik. Diukur apakah hasilnya sesuai penulisan manusia (tanpa diakritik)."""
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

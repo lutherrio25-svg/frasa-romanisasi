@@ -13,7 +13,7 @@ warisan kurasi bank lama (`~~bank-kata/~~` dibuang operator; provenance di
 
 ## 2. Antrean AKTIF (2026-12-11) — 6 daftar multi-sense
 
-Dihasilkan `../kamus-terjemahan/perbarui_bank.py` untuk bahasa yang **ditahan
+Dihasilkan `../laboratorium/perbarui_bank.py` untuk bahasa yang **ditahan
 di bawah ambang >80%** — isi kolom kanan masing-masing:
 
 | Daftar | Kandidat ambigu | File |
@@ -37,7 +37,7 @@ Plus **100 kata multi-sense Thai Tier-1** terkurasi:
 - **DIPUTUSKAN** = penutur/operator memilih satu padanan Indonesia (boleh tulis
   sendiri di luar kandidat).
 - Setelah diputuskan: baris diangkat ke bank `01-kata` (kolom `Arti`) lewat
-  `../kamus-terjemahan/perbarui_bank.py` atau edit langsung, **lalu catat
+  `../laboratorium/perbarui_bank.py` atau edit langsung, **lalu catat
   keputusannya di sini** (anti-lupa, seperti pola RESOLUSI di `sumber-kata.md`).
 - Yang ditandai `—` = tidak dipakai di lirik → tidak perlu diterjemahkan.
 

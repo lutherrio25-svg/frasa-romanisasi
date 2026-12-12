@@ -27,7 +27,7 @@ if str(SONGID) not in sys.path:
 
 import engines as E  # noqa: E402
 
-HASIL_DIR = Path(__file__).resolve().parent / "hasil"
+HASIL_DIR = Path(__file__).resolve().parents[1] / "hasil"
 CACHE_DIR = HASIL_DIR / "cache"
 _UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
        "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")

@@ -2,7 +2,7 @@
 """BANGUN KAMUS STATISTIK pilihan kata dari korpus paralel (tatoeba latihan,
 ID uji sudah dikecualikan saat penarikan). Alignment: posisi (bobot 3 bila
 jumlah token sama) + ko-occurrence (bobot 1). Peringkat p(r|s), ambang >=3.
-Keluar: kamus-terjemahan/mesin/pilihan-statistik-<kode>.jsonl
+Keluar: laboratorium/mesin/pilihan-statistik-<kode>.jsonl
 Pakai: python bangun_kamus_statistik.py [--bahasa ms,th]"""
 import io, os, sys, json, re, unicodedata
 from collections import Counter, defaultdict
@@ -10,8 +10,8 @@ from collections import Counter, defaultdict
 R = "C:/Users/STAR Corps/Documents/frasa"
 sys.path.insert(0, R)
 from terjemahan import tokenisasi
-PAR = R + "/kamus-terjemahan/korpus-paralel"
-OUT = R + "/kamus-terjemahan/mesin"
+PAR = R + "/laboratorium/korpus-paralel"
+OUT = R + "/laboratorium/mesin"
 os.makedirs(OUT, exist_ok=True)
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 a = sys.argv

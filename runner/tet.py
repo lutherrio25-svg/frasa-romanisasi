@@ -4,6 +4,8 @@ Sumber seed 2026-12-10: pencarian 'Tetun' di Genius -> Endure Crew
 (lirik TETUM asli: "Hamosu ho maneira", "Ha'u lakon ona iha mundu",
 "Ran fakar ba nasaun" — bukan Inggris/Portugis).
 """
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

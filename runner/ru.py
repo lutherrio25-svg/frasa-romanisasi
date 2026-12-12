@@ -1,5 +1,7 @@
 """Rusia (Cyrillic) — pipeline: anyascii (transliterasi Unicode, bukan
 transkripsi fonetik Rusia baku). Diukur seberapa dekat ke gaya manusia."""
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

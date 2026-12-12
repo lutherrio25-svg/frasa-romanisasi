@@ -5,7 +5,7 @@ tak ada karangan. Setiap kelompok menyebut sumber + lisensinya.
 
 ##1. Kerangka Swadesh (daftar konsep universal)
 
-File sumber: `../../kamus-terjemahan/sumber/swadesh_wiktionary.json`
+File sumber: `../../laboratorium/sumber/swadesh_wiktionary.json`
 — **lisensi CC BY-SA4.0** (Wiktionary).
 
 | Komponen | Isi (terverifikasi) |
@@ -48,9 +48,9 @@ Isi mentahnya: [`kandidat-dan-keputusan.md`](kandidat-dan-keputusan.md).
 
 | Berkas | Isi |
 |---|---|
-| `kamus-terjemahan/bench/<kode>/_bench_kata.txt` | sampel kata uji (dari bank 01-kata, urut `Frek`; TANPA arti — aman untuk referensi buta) |
-| `kamus-terjemahan/bench/<kode>/_bench_referensi.txt` | referensi BUTA (`kata = arti` per baris; ditulis pihak lain) |
-| `kamus-terjemahan/bench/<kode>/_bench_hasil.json` | hasil uji per kata |
+| `laboratorium/bench/<kode>/_bench_kata.txt` | sampel kata uji (dari bank 01-kata, urut `Frek`; TANPA arti — aman untuk referensi buta) |
+| `laboratorium/bench/<kode>/_bench_referensi.txt` | referensi BUTA (`kata = arti` per baris; ditulis pihak lain) |
+| `laboratorium/bench/<kode>/_bench_hasil.json` | hasil uji per kata |
 
 > ~~`bank-kata/*_bench_*`~~ **dibuang operator 2026-12-10** — sumber kata bench
 > kini = bank `01-kata` (`bench_kamus.py extract`). Bench mesin (romanisasi vs

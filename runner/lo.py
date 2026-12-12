@@ -8,6 +8,8 @@ Backend: Lao->Thai (peta huruf, ditulis sendiri) + pythainlp RTGS per kata
 (pythainlp sudah terpasang, lisensi Apache-2.0) — uji kata rujukan menang
 25/31 vs anyascii13/31.
 """
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

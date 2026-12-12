@@ -10,6 +10,8 @@ song-id/lirik.py (bacaan lagu menang atas default kamus, cabang _ja_to_roman
 setelah override 私->watashi). Bench ini otomatis ikut: common.py memasukkan
 song-id ke sys.path sehingga memakai kode produksi yang sama.
 Tambah entri di sini bila ada laporan bacaan salah berikutnya."""
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

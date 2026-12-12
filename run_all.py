@@ -16,10 +16,13 @@ import sys
 import time
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "mesin"))
+sys.path.insert(0, str(Path(__file__).resolve().parent / "runner"))
+
 import common
 
 BAHASA_SEMUA = ["ja", "zh", "ko", "ru", "th", "vi", "ms", "tl",
-                "km", "lo", "my", "tet"]   # km/lo/my/tet DIKEMBALIKAN 2026-12-12 (operator: semua Asia Tenggara; JAWA & SUNDA TIDAK)   # ar DIHAPUS 2026-12-11 (operator: romanisasi ar 0,353 terlalu rendah)   # 10 runner (km/lo/my/tet DIHAPUS: di luar kamus · ms DIHAPUS 2026-12-11: Latin polos, tak ada yang diromanisasi)
+                "km", "lo", "my", "tet"]   # 12 bahasa lingkup 2026-12-12: semua Asia Tenggara masuk (JAWA & SUNDA tidak); fr/de/hi/tr & ar dibuang permanen
 HASIL_DIR = Path(__file__).resolve().parent / "hasil"
 
 

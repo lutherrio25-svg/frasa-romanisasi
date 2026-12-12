@@ -10,8 +10,8 @@ from collections import defaultdict
 R = "C:/Users/STAR Corps/Documents/frasa"
 sys.path.insert(0, R)
 from terjemahan import tokenisasi
-PAR = R + "/kamus-terjemahan/korpus-paralel"
-OUT = R + "/kamus-terjemahan/mesin"
+PAR = R + "/laboratorium/korpus-paralel"
+OUT = R + "/laboratorium/mesin"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 a = sys.argv
 ITER = int(a[a.index("--iter") + 1]) if "--iter" in a else 8

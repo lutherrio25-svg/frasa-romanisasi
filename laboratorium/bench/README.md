@@ -1,4 +1,4 @@
-# bench/ — kerja bench silang padanan (kamus-terjemahan)
+# bench/ — kerja bench silang padanan (laboratorium)
 
 Workspace `bench_kamus.py` per bahasa:
 
@@ -8,5 +8,5 @@ Workspace `bench_kamus.py` per bahasa:
   penutur/manusia — **jangan dibaca mesin sebelum compare**.
 - `_bench_hasil.json` — hasil uji per kata (ditulis `compare`).
 
-Alur: `python kamus-terjemahan/bench_kamus.py extract --bahasa ms` →
+Alur: `python laboratorium/bench_kamus.py extract --bahasa ms` →
 isi referensi → `... compare --bahasa ms`.

@@ -8,15 +8,15 @@ Tiga subperintah (offline, stdlib):
 
   1. extract  — ekstrak HANYA daftar `kata` dari bank.json ke file kerja
                 (penerjemah referensi tidak pernah membuka `arti`):
-        python kamus-terjemahan/bench_kamus.py extract --bahasa ms
-        -> kamus-terjemahan/bench/ms/_bench_kata.txt   (satu kata per baris)
+        python laboratorium/bench_kamus.py extract --bahasa ms
+        -> laboratorium/bench/ms/_bench_kata.txt   (satu kata per baris)
 
   2. referensi — (dikerjakan MANUSIA/model di luar skrip; format:
                 `kata = arti` per baris, `?` = ragu, dihitung terpisah)
-                -> kamus-terjemahan/bench/ms/_bench_referensi.txt
+                -> laboratorium/bench/ms/_bench_referensi.txt
 
   3. compare — bandingkan bank vs referensi buta:
-        python kamus-terjemahan/bench_kamus.py compare --bahasa ms
+        python laboratorium/bench_kamus.py compare --bahasa ms
         -> skor persentase + daftar BEDA (kedua nilai berdampingan)
            + daftar HILANG di salah satu sisi
 
@@ -25,7 +25,7 @@ buang spasi ganda -> strip. Ragam/sinonim TIDAK dianggap otomatis sama:
 semua beda dikeluarkan untuk review manual (klasifikasi: bank salah /
 referensi salah / sama-sama benar).
 
-Keluaran mesin-baca: kamus-terjemahan/bench/<bahasa>/_bench_hasil.json
+Keluaran mesin-baca: laboratorium/bench/<bahasa>/_bench_hasil.json
 """
 from __future__ import annotations
 

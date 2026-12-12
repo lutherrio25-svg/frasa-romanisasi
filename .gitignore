@@ -24,12 +24,12 @@ kamus/MAPPING.md
 # Ulasan hasil kerja pribadi — lokal saja (2026-12-11)
 hasil/ulasan-*.txt
 # Korpus mentah (ratusan MB, re-downloadable — URL di README 06) — lokal saja
-kamus-terjemahan/korpus/
-kamus-terjemahan/sumber/omw/
+laboratorium/korpus/
+laboratorium/sumber/omw/
 *.zip
-kamus-terjemahan/sumber/tatoeba/
-kamus-terjemahan/korpus-paralel/
-kamus-terjemahan/sumber/tatoeba-export/
+laboratorium/sumber/tatoeba/
+laboratorium/korpus-paralel/
+laboratorium/sumber/tatoeba-export/
 hasil/bench-kamus/domain-lirik/
 hasil/bench-kamus/lt_*.html
-kamus-terjemahan/sumber/kaikki-baru/
+laboratorium/sumber/kaikki-baru/

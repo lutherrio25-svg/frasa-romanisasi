@@ -7,6 +7,8 @@ Temuan 2026-12-10 (probe cari_entri + pencarian '(Romanized)'):
 Backend: anyascii (ISC) — sudah terpasang, kata per kata utk Khmer lumayan
 (khmaer/suostei/chett), tanpa dependensi baru (aman utk APK).
 """
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

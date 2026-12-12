@@ -3,7 +3,7 @@
 > **Status 2026-12-11: SEMUA lapisan terisi.** Bank 3.085.881 kata 15 bahasa
 > (Romanisasi 1.773.247 · Arti 25.850 sah + 800rb kandidat terkelola),
 > mesin terjemahan tanpa LLM sudah berjalan (`../terjemahan.py`, bench
-> 0,471/0,416 vs terjemahan manusia), pipeline mutu `../kamus-terjemahan/perbarui_bank.py`
+> 0,471/0,416 vs terjemahan manusia), pipeline mutu `../laboratorium/perbarui_bank.py`
 > menjaga ambang >80% tiap batch.
 
 ## Struktur folder
@@ -27,7 +27,7 @@
 
 ## Peta ke aset yang sudah ada (jangan didobel)
 - ~~`../bank-kata/`~~ **DIBUANG operator 2026-12-10** — data hidup kini = bank `01-kata` (lihat `01-kata/README.md`).
-- Engine + bench → `../kamus-terjemahan/`
+- Engine + bench → `../laboratorium/`
 - Backend aksara → `../xx.py` — `00-karakter/huruf` mencatat KEPUTUSAN standarnya.
 
 ## Aturan kontribusi

@@ -7,8 +7,10 @@ Cakupan: kompilasi semua kode · fungsi mesin (romanisasi 12 bahasa + terjemahan
 Pakai: python uji_e2e.py        -> exit 0 bila semua hijau
 """
 import io, os, re, sys, json, unicodedata, subprocess
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 
-AKAR = os.path.dirname(os.path.abspath(__file__))
+AKAR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 KAMUS = os.path.join(AKAR, "kamus")
 gagal = []
 
@@ -24,8 +26,9 @@ def cek(nama, fn):
 
 def t_kompilasi():
     py = [os.path.join(AKAR, f) for f in os.listdir(AKAR) if f.endswith(".py")]
-    py += [os.path.join(AKAR, "kamus-terjemahan", f)
-           for f in os.listdir(os.path.join(AKAR, "kamus-terjemahan")) if f.endswith(".py")]
+    for folder in ("mesin", "runner", "alat", "laboratorium"):
+        py += [os.path.join(AKAR, folder, f)
+               for f in os.listdir(os.path.join(AKAR, folder)) if f.endswith(".py")]
     py.append(os.path.join(KAMUS, "05-perluasan-frekuensi", "penilai_cakupan.py"))
     for p in py:
         subprocess.run([sys.executable, "-m", "py_compile", p], check=True, capture_output=True)
@@ -81,15 +84,15 @@ def t_data_wajib():
     wajib = ["kamus/01-kata/README.md", "kamus/03-arti-dan-bukti/sumber-arti.md",
              "kamus/04-tata-bahasa/label-thai.json", "kamus/02-kalimat/pola-kalimat-dunia.md",
              "kamus/05-perluasan-frekuensi/laporan-cakupan.md",
-             "kamus-terjemahan/sumber/swadesh_wiktionary.json", "hasil/bench-kamus/LAPORAN.md"]
+             "laboratorium/sumber/swadesh_wiktionary.json", "hasil/bench-kamus/LAPORAN.md"]
     for w in wajib:
         if not os.path.isfile(os.path.join(AKAR, w)):
             raise AssertionError("hilang: " + w)
 
 
 def t_alat():
-    for cmd in (["kamus-terjemahan/isi_arti.py", "--dry"],
-                ["kamus-terjemahan/bench_kamus.py", "extract", "--bahasa", "ms"]):
+    for cmd in (["laboratorium/isi_arti.py", "--dry"],
+                ["laboratorium/bench_kamus.py", "extract", "--bahasa", "ms"]):
         skrip = os.path.join(AKAR, cmd[0])
         r = subprocess.run([sys.executable, skrip] + cmd[1:],
                            capture_output=True, text=True, timeout=300)
@@ -103,10 +106,10 @@ def t_kelancaran():
     from terjemahan import skor_kelancaran
     random.seed(7)
     korpus = []
-    for f in os.listdir("kamus-terjemahan/korpus"):
+    for f in os.listdir("laboratorium/korpus"):
         if f.endswith(".bz2") and "ind" in f:
             try:
-                for ln in bz2.open(os.path.join("kamus-terjemahan/korpus", f), "rt", encoding="utf-8"):
+                for ln in bz2.open(os.path.join("laboratorium/korpus", f), "rt", encoding="utf-8"):
                     sel = ln.rstrip().split(chr(9))
                     if len(sel) >= 2: korpus.append(sel[-1])
             except Exception:

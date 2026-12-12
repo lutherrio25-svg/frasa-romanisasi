@@ -8,8 +8,8 @@ import io, os, json, re, bz2
 from collections import defaultdict
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-TAT = R + "/kamus-terjemahan/sumber/tatoeba"
-PAR = R + "/kamus-terjemahan/korpus-paralel"
+TAT = R + "/laboratorium/sumber/tatoeba"
+PAR = R + "/laboratorium/korpus-paralel"
 os.makedirs(PAR, exist_ok=True)
 BHS = {"tha": "th", "jpn": "ja", "cmn": "zh", "kor": "ko",
        "vie": "vi", "tgl": "tl", "zsm": "ms", "rus": "ru"}

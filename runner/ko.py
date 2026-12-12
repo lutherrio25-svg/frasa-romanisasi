@@ -1,5 +1,7 @@
 """Korea (Hangul) — pipeline: anyascii (TANPA aturan khusus RR/KP).
 Diharapkan recall rendah -> bukti perlu aturan Hangul→Romaji sendiri."""
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "mesin"))
 from common import jalankan, simpan
 
 BAHASA = {

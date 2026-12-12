@@ -10,7 +10,7 @@ korpus → jalankan `bangun_lm.py` → mesin langsung memakai hasilnya).
 - `ngram-id.json` — model unigram+bigram (29.880 kalimat → 11.323 unigram ·
   59.705 bigram; disimpan bigram berfrekuensi ≥2)
 - Sumber korpus: **Tatoeba** kalimat Indonesia (CC BY 2.0 FR) + sisi IND
-  pasangan ber-ID `03` — korpus mentah di `../kamus-terjemahan/korpus/`
+  pasangan ber-ID `03` — korpus mentah di `../laboratorium/korpus/`
 
 ## Cara pakai (mesin memakai otomatis)
 - `terjemahan._rank_kand()` — memilih antar kandidat padanan yang paling

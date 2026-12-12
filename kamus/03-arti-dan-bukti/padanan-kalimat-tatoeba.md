@@ -337,7 +337,7 @@ Kolom arti kalimat diizinkan di lapisan ini (aturan 03) — 02-kalimat tetap MEN
 
 ## 99. Tambahan ground-truth (API Tatoeba `to=ind`, 2026-12-11)
 
-Ditarik otomatis `kamus-terjemahan/tarik_tatoeba_ind.py` — CC BY 2.0 FR, atribusi via ID.
+Ditarik otomatis `laboratorium/tarik_tatoeba_ind.py` — CC BY 2.0 FR, atribusi via ID.
 Jarak 1 = terjemahan langsung · 2 = transitif.
 
 ### thai (tambahan)
