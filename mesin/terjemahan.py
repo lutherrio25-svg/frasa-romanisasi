@@ -130,6 +130,10 @@ PRONOMINA = {                            # fakta linguistik: penstabil POS konte
 # kata tanya, negasi majemuk, kopula; BUKAN disalin dari baris uji).
 # Dipakai pencocokan terpanjang-dulu sebelum translasi per kata.
 FRASA = {
+    # sumber=id -> istilah tetap utk target en (hukum pola target; tabel per-pair
+    # penuh menyusul bersama matriks 14x14)
+    "id": {("luar", "angkasa"): "outer space", ("luar", "negeri"): "abroad",
+           ("air", "mata"): "tears", ("tangan", "kanan"): "right hand"},
     "th": {("อยู่", "ที่ไหน"): "di mana", ("ไม่", "รู้"): "tidak tahu",
            ("ไม่", "ได้"): "tidak", ("ไม่", "มี"): "tidak ada",
            ("ไม่", "ใช่"): "bukan", ("หมายความ", "ว่า"): "maksudnya",
@@ -874,6 +878,29 @@ def _reorder(kode, kata, target="id"):
     return kata
 
 
+def _poles_en(kalimat: str) -> str:
+    """Pola OUTPUT bahasa Inggris (bagian hukum pola target): 'i' -> 'I',
+    kapitalisasi awal kalimat, infinitif 'to' setelah want/need/like + verba."""
+    kata = kalimat.split()
+    for i, w in enumerate(kata):
+        lw = w.strip(".,!?;:\"'()")
+        if lw.lower() == "i":
+            kata[i] = w.replace(lw, "I") if lw in w else "I"
+    MODAL = {"want", "need", "like", "going"}
+    VERBA = {"go", "come", "see", "take", "eat", "drink", "read", "work",
+             "buy", "make", "give", "say", "know", "hear", "sleep", "live"}
+    for i in range(len(kata) - 1):
+        lw = kata[i].strip(".,!?;:\"'()").lower()
+        berikut = kata[i + 1].strip(".,!?;:\"'()").lower()
+        if lw in MODAL and berikut in VERBA:
+            kata.insert(i + 1, "to")
+            break
+    keluar = " ".join(kata)
+    if keluar:
+        keluar = keluar[0].upper() + keluar[1:]
+    return keluar
+
+
 def _skor_seq(c):
     w = [x[1] for x in c if x[1]]
     return skor_kelancaran(w) / max(len(w), 1)
@@ -1119,7 +1146,10 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             kata = max(kandidat_kal, key=_skor_seq)
         else:
             kata = _reorder(kode, kata, target)
-        keluar.append(" ".join(x[1] for x in kata if x[1]))
+        baris_keluar = " ".join(x[1] for x in kata if x[1])
+        if target == "en":
+            baris_keluar = _poles_en(baris_keluar)
+        keluar.append(baris_keluar)
     return "\n".join(x for x in keluar if x)
 
 
