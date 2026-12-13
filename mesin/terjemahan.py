@@ -1584,11 +1584,14 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                             cocok = (L, bel[kk2])
                             break
             if cocok:
-                # pilih padanan paling lazim [P1 FREK MENANG] + gol benar [bukan
-                # selalu K: preposisi/adv = K, benda/kerja ikut hukum 8 pola]
+                # TAHAP-2 dekoder: pilih varian padanan lewat KONTEKS LM
+                # trigram [_rank_kand], dgn frekuensi sbg dasar [P1 FREK] —
+                # varian yang mengalir setelah kata sebelumnya menang.
                 _val = cocok[1]
                 if isinstance(_val, (list, tuple)):
-                    _val = _paling_lazim(list(_val)) or _val[0]
+                    _op = list(_val)
+                    _op.sort(key=lambda c: -_FREK_IND.get(c.lower(), 0) if _FREK_IND else 0)                         if _FREK_IND is not None else None
+                    _val = _rank_kand(_op, kata[-1][1].split()[-1] if kata else None)                         or _paling_lazim(_op) or _op[0]
                 kata.append((_gol_frasa(_val), _val))
                 i += cocok[0]
                 continue
