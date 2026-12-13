@@ -1,15 +1,21 @@
 {"frasa": "10월 20일", "padanan": ["puluh"]}
 {"frasa": "10월 20일 이", "padanan": ["puluh"]}
 {"frasa": "20일 이", "padanan": ["puluh"]}
+{"frasa": "감 사합니다", "padanan": ["terima kasih"]}
 {"frasa": "계 산서", "padanan": ["bonnya"]}
+{"frasa": "고마 워", "padanan": ["terima kasih"]}
 {"frasa": "고양 이", "padanan": ["kucing"]}
 {"frasa": "고양 이 는", "padanan": ["kucing"]}
 {"frasa": "그들 은", "padanan": ["mereka"]}
 {"frasa": "그들 은 지하철을", "padanan": ["mereka"]}
+{"frasa": "금요일 토요일", "padanan": ["jumat sabtu"]}
+{"frasa": "금요일 토요일 일요일", "padanan": ["jumat sabtu"]}
+{"frasa": "나도 몰", "padanan": ["juga tidak", "juga tidak mengerti"]}
 {"frasa": "너무 늙었어", "padanan": ["terlalu tua"]}
 {"frasa": "누 구", "padanan": ["siapa ini"]}
 {"frasa": "는 우리", "padanan": ["sangat penting", "sangat penting bagi"]}
 {"frasa": "는 우리 한", "padanan": ["sangat penting", "sangat penting bagi"]}
+{"frasa": "는 우리 한 테", "padanan": ["bagi"]}
 {"frasa": "는 일본", "padanan": ["ibu"]}
 {"frasa": "는 일본 의", "padanan": ["ibu"]}
 {"frasa": "는 일본 의 수도", "padanan": ["ibu kota jepang"]}
@@ -21,54 +27,89 @@
 {"frasa": "도쿄 는", "padanan": ["tokyo adalah", "tokyo adalah ibu"]}
 {"frasa": "도쿄 는 일본", "padanan": ["ibu"]}
 {"frasa": "도쿄 는 일본 의", "padanan": ["ibu"]}
+{"frasa": "동 을", "padanan": ["dalam hal", "dalam hal olahraga"]}
+{"frasa": "동 을 잘", "padanan": ["dalam hal", "dalam hal olahraga"]}
 {"frasa": "두통 이", "padanan": ["aku"]}
 {"frasa": "몇 시에", "padanan": ["jam berapa"]}
+{"frasa": "목요일 금요일", "padanan": ["kamis jumat", "kamis jumat sabtu"]}
+{"frasa": "목요일 금요일 토요일", "padanan": ["kamis jumat", "kamis jumat sabtu"]}
 {"frasa": "배 우고", "padanan": ["bahasa"]}
+{"frasa": "배 우고 있어요", "padanan": ["belajar bahasa"]}
 {"frasa": "배 우는", "padanan": ["belajar bahasa"]}
 {"frasa": "배 우는 걸", "padanan": ["belajar bahasa"]}
 {"frasa": "버스 요금", "padanan": ["ongkos"]}
 {"frasa": "버스 요금 은", "padanan": ["ongkos"]}
 {"frasa": "보 는", "padanan": ["informasi ini", "informasi ini sangat"]}
 {"frasa": "보 는 우리", "padanan": ["informasi ini", "informasi ini sangat"]}
+{"frasa": "보 는 우리 한", "padanan": ["bagi"]}
 {"frasa": "보 러", "padanan": ["ke"]}
 {"frasa": "사 랑", "padanan": ["mencintai cinta"]}
 {"frasa": "사람 이", "padanan": ["orang"]}
+{"frasa": "생일 은", "padanan": ["kapan"]}
 {"frasa": "생일 은 10월", "padanan": ["tahunku"]}
 {"frasa": "생일 은 10월 20일", "padanan": ["tahunku tanggal dua puluh"]}
+{"frasa": "선생 님", "padanan": ["guru"]}
+{"frasa": "손 들어", "padanan": ["angkat"]}
 {"frasa": "수도 입니다", "padanan": ["ibu kota"]}
+{"frasa": "수요일 목요일", "padanan": ["rabu kamis", "rabu kamis jumat"]}
+{"frasa": "수요일 목요일 금요일", "padanan": ["rabu kamis", "rabu kamis jumat"]}
+{"frasa": "수요일 목요일 금요일 토요일", "padanan": ["rabu kamis jumat sabtu"]}
 {"frasa": "신문을 읽고", "padanan": ["membaca koran"]}
 {"frasa": "어떤 언어를", "padanan": ["kamu sedang"]}
 {"frasa": "어떤 언어를 배", "padanan": ["kamu sedang"]}
 {"frasa": "어떤 언어를 배 우고", "padanan": ["kamu sedang belajar bahasa"]}
+{"frasa": "어서 오", "padanan": ["selamat"]}
+{"frasa": "어서 오 세요", "padanan": ["selamat"]}
 {"frasa": "언어를 배", "padanan": ["sedang"]}
 {"frasa": "언어를 배 우고", "padanan": ["sedang belajar bahasa"]}
+{"frasa": "여기에 살고", "padanan": ["saya tinggal"]}
+{"frasa": "여든 이", "padanan": ["beliau berusia", "beliau berusia delapan"]}
+{"frasa": "여든 이 십니다", "padanan": ["beliau berusia", "beliau berusia delapan"]}
 {"frasa": "영 화", "padanan": ["kita"]}
 {"frasa": "영 화 보", "padanan": ["kita"]}
 {"frasa": "오 늘", "padanan": ["ini"]}
 {"frasa": "오 늘 은", "padanan": ["ini"]}
 {"frasa": "왜 울고", "padanan": ["mengapa kamu"]}
 {"frasa": "요금 은", "padanan": ["ongkos"]}
+{"frasa": "우리 한", "padanan": ["bagi"]}
+{"frasa": "우리 한 테", "padanan": ["bagi"]}
+{"frasa": "운 동", "padanan": ["jago dalam", "jago dalam hal"]}
+{"frasa": "운 동 을", "padanan": ["jago dalam", "jago dalam hal"]}
+{"frasa": "운 동 을 잘", "padanan": ["aku tidak"]}
 {"frasa": "원숭 이", "padanan": ["monyet"]}
 {"frasa": "원숭 이 는", "padanan": ["monyet"]}
+{"frasa": "월요일 화요일", "padanan": ["senin selasa", "senin selasa rabu"]}
+{"frasa": "월요일 화요일 수요일", "padanan": ["senin selasa", "senin selasa rabu"]}
+{"frasa": "월요일 화요일 수요일 목요일", "padanan": ["senin selasa rabu kamis"]}
 {"frasa": "은 10월", "padanan": ["tanggal dua", "tanggal dua puluh"]}
 {"frasa": "은 10월 20일", "padanan": ["puluh"]}
 {"frasa": "은 10월 20일 이", "padanan": ["puluh"]}
+{"frasa": "은 선생", "padanan": ["dia guru"]}
+{"frasa": "은 선생 님", "padanan": ["dia guru"]}
 {"frasa": "은 신문을", "padanan": ["membaca"]}
 {"frasa": "은 신문을 읽고", "padanan": ["membaca koran"]}
 {"frasa": "은 지하철을", "padanan": ["mereka pergi", "mereka pergi dengan"]}
 {"frasa": "은 지하철을 타고", "padanan": ["mereka pergi", "mereka pergi dengan"]}
 {"frasa": "은 태국", "padanan": ["thailand"]}
 {"frasa": "은 태국 이", "padanan": ["thailand"]}
+{"frasa": "을 잘", "padanan": ["jago dalam", "jago dalam hal"]}
 {"frasa": "의 수도", "padanan": ["jepang"]}
+{"frasa": "의사가 아닙니다", "padanan": ["bukan dokter"]}
+{"frasa": "이 거", "padanan": ["ini temanku"]}
 {"frasa": "이 라고", "padanan": ["panggil aku", "panggil aku tom"]}
+{"frasa": "이 십니다", "padanan": ["puluh tahun"]}
 {"frasa": "이 정", "padanan": ["bagi kami"]}
 {"frasa": "이 정 보", "padanan": ["bagi kami"]}
 {"frasa": "이 해가", "padanan": ["tidak"]}
 {"frasa": "이 해가 안", "padanan": ["tidak mengerti"]}
+{"frasa": "이름 은", "padanan": ["saya"]}
 {"frasa": "일본 의", "padanan": ["ibu"]}
 {"frasa": "일본 의 수도", "padanan": ["ibu kota jepang"]}
 {"frasa": "정 보", "padanan": ["informasi ini", "informasi ini sangat"]}
 {"frasa": "정 보 는", "padanan": ["informasi ini", "informasi ini sangat"]}
+{"frasa": "정 보 는 우리", "padanan": ["bagi"]}
+{"frasa": "제 이름", "padanan": ["saya"]}
+{"frasa": "제 이름 은", "padanan": ["saya"]}
 {"frasa": "태국 이", "padanan": ["thailand"]}
 {"frasa": "톰 은", "padanan": ["tom"]}
 {"frasa": "톰 은 신문을", "padanan": ["tom sedang membaca"]}
@@ -76,5 +117,9 @@
 {"frasa": "톰 이", "padanan": ["tom"]}
 {"frasa": "학교에 가야", "padanan": ["kamu harus"]}
 {"frasa": "해가 안", "padanan": ["tidak mengerti"]}
+{"frasa": "호 가", "padanan": ["nomor teleponmu", "nomor teleponmu berapa"]}
 {"frasa": "화 보", "padanan": ["kita"]}
 {"frasa": "화 보 러", "padanan": ["ke bioskop"]}
+{"frasa": "화요일 수요일", "padanan": ["selasa rabu", "selasa rabu kamis"]}
+{"frasa": "화요일 수요일 목요일", "padanan": ["selasa rabu", "selasa rabu kamis"]}
+{"frasa": "화요일 수요일 목요일 금요일", "padanan": ["selasa rabu kamis jumat"]}

@@ -1,19 +1,28 @@
+{"frasa": "ai hiểu", "padanan": ["ada yang"]}
+{"frasa": "anh không", "padanan": ["inggris"]}
 {"frasa": "anh ta", "padanan": ["dia"]}
 {"frasa": "anh ấy không", "padanan": ["tidak punya"]}
 {"frasa": "anh ấy là", "padanan": ["seorang"]}
 {"frasa": "bao giờ", "padanan": ["pernah"]}
 {"frasa": "bàn này", "padanan": ["meja ini"]}
+{"frasa": "bây giờ", "padanan": ["sekarang"]}
+{"frasa": "bây giờ là", "padanan": ["sekarang"]}
 {"frasa": "bạn khóc", "padanan": ["kamu menangis"]}
 {"frasa": "bạn làm", "padanan": ["apa yang"]}
 {"frasa": "bạn làm gì", "padanan": ["apa yang kamu"]}
 {"frasa": "bạn đã", "padanan": ["kamu"]}
+{"frasa": "bắt đầu", "padanan": ["mulai"]}
 {"frasa": "bị đau", "padanan": ["kepala"]}
 {"frasa": "bị đau đầu", "padanan": ["kepala"]}
 {"frasa": "bộ phim", "padanan": ["ini"]}
 {"frasa": "chuyện của", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"]}
 {"frasa": "chuyện của bạn", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"]}
 {"frasa": "chào buổi", "padanan": ["selamat"]}
+{"frasa": "châu mỹ", "padanan": ["benua amerika"]}
+{"frasa": "châu mỹ trước", "padanan": ["benua amerika"]}
 {"frasa": "chúc mừng", "padanan": ["selamat"]}
+{"frasa": "chúc mừng năm", "padanan": ["selamat tahun", "selamat tahun baru"]}
+{"frasa": "chúc mừng năm mới", "padanan": ["selamat tahun baru"]}
 {"frasa": "chúng tôi", "padanan": ["kami"]}
 {"frasa": "chúng tôi đã", "padanan": ["kami"]}
 {"frasa": "chảy máu", "padanan": ["kakinya berdarah"]}
@@ -27,10 +36,12 @@
 {"frasa": "chỗ khác đi", "padanan": ["singkirkan meja", "singkirkan meja ini"]}
 {"frasa": "chờ ở", "padanan": ["menunggu di"]}
 {"frasa": "chờ ở đây", "padanan": ["menunggu di sini"]}
+{"frasa": "con chuột", "padanan": ["tikus di", "tikus di bawah"]}
 {"frasa": "cuối cùng", "padanan": ["akhirnya"]}
 {"frasa": "các bạn", "padanan": ["apakah"]}
 {"frasa": "cái bàn", "padanan": ["singkirkan meja", "singkirkan meja ini"]}
 {"frasa": "cái bàn này", "padanan": ["singkirkan meja", "singkirkan meja ini"]}
+{"frasa": "cám ơn", "padanan": ["terima kasih"]}
 {"frasa": "cây vợt", "padanan": ["raket yang", "raket yang kau"]}
 {"frasa": "còn đói", "padanan": ["masih lapar"]}
 {"frasa": "còn đói không", "padanan": ["masih lapar"]}
@@ -40,6 +51,7 @@
 {"frasa": "có muốn", "padanan": ["apakah kamu"]}
 {"frasa": "có mấy cây", "padanan": ["raket yang", "raket yang kau"]}
 {"frasa": "có một", "padanan": ["punya"]}
+{"frasa": "có một con", "padanan": ["punya"]}
 {"frasa": "có quen", "padanan": ["mengenal"]}
 {"frasa": "có quen nhau", "padanan": ["mengenal"]}
 {"frasa": "có quen nhau không", "padanan": ["mengenal"]}
@@ -47,15 +59,18 @@
 {"frasa": "có trường nào", "padanan": ["belajar"]}
 {"frasa": "có xe", "padanan": ["sepeda"]}
 {"frasa": "có xe đạp", "padanan": ["sepeda"]}
+{"frasa": "có đói", "padanan": ["lapar"]}
 {"frasa": "có ở", "padanan": ["rumah"]}
 {"frasa": "có ở nhà", "padanan": ["rumah"]}
 {"frasa": "có ở nhà không", "padanan": ["rumah"]}
 {"frasa": "cô ấy phải", "padanan": ["berhenti merokok"]}
 {"frasa": "công việc nếu", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"]}
+{"frasa": "cảm ơn", "padanan": ["terima kasih"]}
 {"frasa": "cẩn thận", "padanan": ["hati hati"]}
 {"frasa": "của tòa", "padanan": ["pemilik gedung", "pemilik gedung ini"]}
 {"frasa": "của tòa nhà", "padanan": ["pemilik gedung", "pemilik gedung ini"]}
 {"frasa": "da của", "padanan": ["pria lebih", "pria lebih berminyak"]}
+{"frasa": "dưới bàn", "padanan": ["bawah meja"]}
 {"frasa": "ghét cà", "padanan": ["benci wortel"]}
 {"frasa": "ghét cà rốt", "padanan": ["benci wortel"]}
 {"frasa": "giúp đỡ", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"]}
@@ -65,18 +80,27 @@
 {"frasa": "hai ba", "padanan": ["dua tiga"]}
 {"frasa": "hãy đóng", "padanan": ["tutup pintunya"]}
 {"frasa": "hôm qua", "padanan": ["kemarin"]}
+{"frasa": "hôn bạn", "padanan": ["aku"]}
 {"frasa": "họ đã", "padanan": ["mereka"]}
+{"frasa": "học ngoại", "padanan": ["belajar bahasa", "belajar bahasa asing"]}
+{"frasa": "học ngoại ngữ", "padanan": ["belajar bahasa", "belajar bahasa asing"]}
 {"frasa": "học tiếng", "padanan": ["belajar bahasa"]}
 {"frasa": "học tiếng anh", "padanan": ["belajar bahasa inggris"]}
 {"frasa": "khi nào", "padanan": ["kapan"]}
 {"frasa": "khác đi", "padanan": ["singkirkan meja", "singkirkan meja ini"]}
+{"frasa": "không 1 ai", "padanan": ["tidak ada", "tidak ada yang"]}
 {"frasa": "không ai", "padanan": ["tidak ada"]}
+{"frasa": "không ai hiểu", "padanan": ["tidak ada yang"]}
+{"frasa": "không bao", "padanan": ["tidak"]}
+{"frasa": "không bao giờ", "padanan": ["tidak"]}
 {"frasa": "không biết", "padanan": ["tidak tahu"]}
 {"frasa": "không có xe", "padanan": ["punya sepeda"]}
 {"frasa": "không có xe đạp", "padanan": ["punya sepeda"]}
 {"frasa": "không hiểu", "padanan": ["tidak mengerti"]}
 {"frasa": "không muốn ngủ", "padanan": ["mau tidur di"]}
 {"frasa": "không muốn ngủ trên", "padanan": ["mau tidur di atasnya"]}
+{"frasa": "không quan", "padanan": ["tidak penting"]}
+{"frasa": "không quan trọng", "padanan": ["tidak penting"]}
 {"frasa": "không thích", "padanan": ["tidak suka"]}
 {"frasa": "không thể hoàn", "padanan": ["bisa"]}
 {"frasa": "không thể hoàn thành", "padanan": ["bisa"]}
@@ -85,6 +109,7 @@
 {"frasa": "không xảy", "padanan": ["tak kan", "tak kan terjadi"]}
 {"frasa": "không xảy ra", "padanan": ["tak kan", "tak kan terjadi"]}
 {"frasa": "là chủ", "padanan": ["adalah pemilik", "adalah pemilik gedung"]}
+{"frasa": "là cái", "padanan": ["siapa"]}
 {"frasa": "là giáo", "padanan": ["guru"]}
 {"frasa": "là giáo viên", "padanan": ["adalah seorang", "adalah seorang guru"]}
 {"frasa": "là không", "padanan": ["mau"]}
@@ -92,6 +117,7 @@
 {"frasa": "là không muốn ngủ", "padanan": ["mau tidur di"]}
 {"frasa": "là một", "padanan": ["adalah"]}
 {"frasa": "làm gì", "padanan": ["yang kamu"]}
+{"frasa": "lại đây", "padanan": ["datanglah ke", "datanglah ke sini"]}
 {"frasa": "lạnh của", "padanan": ["kulkas saya", "kulkas saya rusak"]}
 {"frasa": "lạnh của tôi", "padanan": ["kulkas saya", "kulkas saya rusak"]}
 {"frasa": "lần nào", "padanan": ["pernah makan", "pernah makan masakan"]}
@@ -104,6 +130,11 @@
 {"frasa": "muốn ngủ trên", "padanan": ["tidur di atasnya"]}
 {"frasa": "muốn ngủ trên nó", "padanan": ["tidur di atasnya"]}
 {"frasa": "muốn ăn", "padanan": ["ingin makan"]}
+{"frasa": "muộn để", "padanan": ["terlambat untuk"]}
+{"frasa": "mày là", "padanan": ["pikir kamu", "pikir kamu ini"]}
+{"frasa": "mày là cái", "padanan": ["pikir kamu", "pikir kamu ini"]}
+{"frasa": "mày nghĩ", "padanan": ["pikir"]}
+{"frasa": "mày nghĩ mày", "padanan": ["pikir kamu", "pikir kamu ini"]}
 {"frasa": "mùa đông", "padanan": ["musim dingin"]}
 {"frasa": "mấy cây", "padanan": ["berapa banyak", "berapa banyak raket"]}
 {"frasa": "mấy cây vợt", "padanan": ["berapa banyak", "berapa banyak raket"]}
@@ -111,11 +142,22 @@
 {"frasa": "mẹ tôi", "padanan": ["ibuku"]}
 {"frasa": "một hai", "padanan": ["satu dua"]}
 {"frasa": "một hai ba", "padanan": ["satu dua tiga"]}
+{"frasa": "mừng năm", "padanan": ["selamat tahun", "selamat tahun baru"]}
+{"frasa": "mừng năm mới", "padanan": ["selamat tahun", "selamat tahun baru"]}
 {"frasa": "nghe lỏm", "padanan": ["mendengar percakapanmu"]}
 {"frasa": "nghe lỏm được", "padanan": ["mendengar percakapanmu"]}
+{"frasa": "nghe nhạc", "padanan": ["mendengarkan musik"]}
+{"frasa": "nghĩ mày", "padanan": ["pikir kamu", "pikir kamu ini"]}
+{"frasa": "nghĩ mày là", "padanan": ["pikir kamu", "pikir kamu ini"]}
+{"frasa": "nghĩ mày là cái", "padanan": ["siapa"]}
 {"frasa": "ngày mai", "padanan": ["hari"]}
 {"frasa": "ngày mai là", "padanan": ["hari"]}
+{"frasa": "ngày mai là thứ", "padanan": ["besok hari"]}
 {"frasa": "ngôn ngữ", "padanan": ["apapun yang", "apapun yang kamu"]}
+{"frasa": "người ta", "padanan": ["bangsa viking"]}
+{"frasa": "người ta nói", "padanan": ["bangsa viking"]}
+{"frasa": "người viking", "padanan": ["bangsa viking"]}
+{"frasa": "người viking đã", "padanan": ["bangsa viking"]}
 {"frasa": "ngủ trên", "padanan": ["di atasnya"]}
 {"frasa": "ngủ trên nó", "padanan": ["di atasnya"]}
 {"frasa": "nhiều tiền", "padanan": ["banyak uang"]}
@@ -124,6 +166,10 @@
 {"frasa": "nào chưa", "padanan": ["kamu pernah", "kamu pernah makan"]}
 {"frasa": "này không", "padanan": ["ini tidak"]}
 {"frasa": "này sẽ", "padanan": ["ini tidak"]}
+{"frasa": "này sẽ không", "padanan": ["ini tidak", "ini tidak akan"]}
+{"frasa": "nói tiếng", "padanan": ["bisa bahasa"]}
+{"frasa": "nói tiếng anh", "padanan": ["bisa bahasa inggris"]}
+{"frasa": "năm mới", "padanan": ["tahun baru"]}
 {"frasa": "năm sau", "padanan": ["tahun depan"]}
 {"frasa": "năm sau tôi", "padanan": ["tahun depan aku"]}
 {"frasa": "năm sau tôi sẽ", "padanan": ["tahun depan aku akan"]}
@@ -134,11 +180,14 @@
 {"frasa": "phố của", "padanan": ["saya"]}
 {"frasa": "quen nhau", "padanan": ["mengenal"]}
 {"frasa": "quen nhau không", "padanan": ["mengenal"]}
+{"frasa": "ra châu", "padanan": ["menemukan benua", "menemukan benua amerika"]}
+{"frasa": "ra châu mỹ", "padanan": ["menemukan benua", "menemukan benua amerika"]}
 {"frasa": "ra chỗ", "padanan": ["singkirkan meja", "singkirkan meja ini"]}
 {"frasa": "ra chỗ khác", "padanan": ["singkirkan meja", "singkirkan meja ini"]}
 {"frasa": "ra ở", "padanan": ["lahir di"]}
 {"frasa": "ra ở osaka", "padanan": ["lahir di", "lahir di osaka"]}
 {"frasa": "sao bạn khóc", "padanan": ["mengapa kamu", "mengapa kamu menangis"]}
+{"frasa": "sao bạn lại", "padanan": ["mengapa kamu"]}
 {"frasa": "sau tôi", "padanan": ["depan aku"]}
 {"frasa": "sau tôi sẽ", "padanan": ["depan aku akan"]}
 {"frasa": "sau tôi sẽ quay", "padanan": ["depan aku akan kembali"]}
@@ -146,6 +195,7 @@
 {"frasa": "sinh ra ở", "padanan": ["lahir di"]}
 {"frasa": "sách về", "padanan": ["buku tentang"]}
 {"frasa": "sẽ không", "padanan": ["tidak akan"]}
+{"frasa": "sẽ không bao", "padanan": ["akan pernah", "akan pernah berakhir"]}
 {"frasa": "sẽ không xảy", "padanan": ["kan terjadi"]}
 {"frasa": "sẽ quay", "padanan": ["akan kembali"]}
 {"frasa": "sẽ đợi", "padanan": ["akan menunggu"]}
@@ -153,6 +203,7 @@
 {"frasa": "sẽ đợi ở đây", "padanan": ["akan menunggu di sini"]}
 {"frasa": "sống thiếu", "padanan": ["tanpamu"]}
 {"frasa": "sống ở", "padanan": ["tinggal di"]}
+{"frasa": "sống ở đây", "padanan": ["tinggal di", "tinggal di sini"]}
 {"frasa": "sở hữu", "padanan": ["gedung ini"]}
 {"frasa": "sự giúp", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"]}
 {"frasa": "sự giúp đỡ", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"]}
@@ -166,7 +217,9 @@
 {"frasa": "thể sống", "padanan": ["dapat"]}
 {"frasa": "thể sống thiếu", "padanan": ["dapat hidup tanpamu"]}
 {"frasa": "tiếng anh", "padanan": ["bahasa inggris"]}
+{"frasa": "tiếng anh không", "padanan": ["bahasa inggris"]}
 {"frasa": "tiếng nhật", "padanan": ["bahasa jepang"]}
+{"frasa": "tom bị", "padanan": ["tom"]}
 {"frasa": "tom không", "padanan": ["tom tidak"]}
 {"frasa": "tom đang", "padanan": ["tom sedang"]}
 {"frasa": "tom đã", "padanan": ["tom"]}
@@ -181,15 +234,20 @@
 {"frasa": "trở thành", "padanan": ["menjadi"]}
 {"frasa": "tên là", "padanan": ["kamu"]}
 {"frasa": "tên là gì", "padanan": ["nama kamu", "nama kamu siapa"]}
+{"frasa": "tên tôi", "padanan": ["nama saya"]}
+{"frasa": "tên tôi là", "padanan": ["nama saya"]}
 {"frasa": "tòa nhà này", "padanan": ["pemilik gedung", "pemilik gedung ini"]}
 {"frasa": "tôi bị", "padanan": ["aku"]}
 {"frasa": "tôi có", "padanan": ["saya"]}
 {"frasa": "tôi cũng", "padanan": ["aku juga"]}
+{"frasa": "tôi hôn", "padanan": ["aku menciummu"]}
+{"frasa": "tôi hôn bạn", "padanan": ["aku menciummu"]}
 {"frasa": "tôi không", "padanan": ["aku tidak"]}
 {"frasa": "tôi không biết", "padanan": ["aku tidak tahu"]}
 {"frasa": "tôi không hiểu", "padanan": ["saya tidak", "saya tidak mengerti"]}
 {"frasa": "tôi không muốn", "padanan": ["aku tidak ingin"]}
 {"frasa": "tôi không thích", "padanan": ["aku tidak suka"]}
+{"frasa": "tôi không thể", "padanan": ["aku tidak bisa"]}
 {"frasa": "tôi là", "padanan": ["saya"]}
 {"frasa": "tôi là chủ", "padanan": ["saya adalah", "saya adalah pemilik"]}
 {"frasa": "tôi là giáo", "padanan": ["guru"]}
@@ -204,6 +262,7 @@
 {"frasa": "tôi đã không", "padanan": ["aku"]}
 {"frasa": "tôi đã không thể", "padanan": ["aku tidak akan bisa"]}
 {"frasa": "tại sao", "padanan": ["mengapa"]}
+{"frasa": "tại sao bạn", "padanan": ["mengapa kamu"]}
 {"frasa": "tốt nghiệp", "padanan": ["lulus smp"]}
 {"frasa": "tủ lạnh", "padanan": ["kulkas saya", "kulkas saya rusak"]}
 {"frasa": "tủ lạnh của", "padanan": ["kulkas saya", "kulkas saya rusak"]}
@@ -216,10 +275,12 @@
 {"frasa": "vẫn còn", "padanan": ["masih"]}
 {"frasa": "vẫn đang", "padanan": ["masih tinggal", "masih tinggal bersama"]}
 {"frasa": "vẫn đang sống", "padanan": ["masih tinggal", "masih tinggal bersama"]}
+{"frasa": "ăn cơm", "padanan": ["makan nasi"]}
 {"frasa": "ăn đồ nhật", "padanan": ["makan masakan", "makan masakan jepang"]}
 {"frasa": "đang học tiếng", "padanan": ["sedang belajar", "sedang belajar bahasa"]}
 {"frasa": "đang viết", "padanan": ["sedang menulis"]}
 {"frasa": "đang viết một", "padanan": ["sedang menulis"]}
+{"frasa": "đang ăn", "padanan": ["sedang makan"]}
 {"frasa": "đau đầu", "padanan": ["kepala"]}
 {"frasa": "đi ngủ", "padanan": ["harus tidur"]}
 {"frasa": "điều này", "padanan": ["ini"]}
@@ -236,6 +297,8 @@
 {"frasa": "đó sẽ", "padanan": ["tak"]}
 {"frasa": "đó sẽ không", "padanan": ["tak"]}
 {"frasa": "đó sẽ không xảy", "padanan": ["tak kan terjadi"]}
+{"frasa": "đói không", "padanan": ["lapar"]}
+{"frasa": "đóng cửa", "padanan": ["tutup pintunya"]}
 {"frasa": "được cuộc", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"]}
 {"frasa": "đến từ", "padanan": ["berasal dari"]}
 {"frasa": "để học", "padanan": ["untuk belajar"]}
@@ -245,6 +308,7 @@
 {"frasa": "đỡ của bạn", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"]}
 {"frasa": "đợi ở", "padanan": ["menunggu di"]}
 {"frasa": "đợi ở đây", "padanan": ["menunggu di sini"]}
+{"frasa": "ơn bạn", "padanan": ["terima kasih"]}
 {"frasa": "ấy không", "padanan": ["tidak punya"]}
 {"frasa": "ấy không có", "padanan": ["tidak punya sepeda"]}
 {"frasa": "ấy không có xe", "padanan": ["tidak punya sepeda"]}
@@ -254,5 +318,7 @@
 {"frasa": "ở nhà không", "padanan": ["di rumah"]}
 {"frasa": "ở osaka", "padanan": ["di osaka", "di osaka pada"]}
 {"frasa": "ở osaka vào", "padanan": ["di osaka", "di osaka pada"]}
+{"frasa": "ở thư", "padanan": ["perpustakaan"]}
+{"frasa": "ở đâu", "padanan": ["di mana"]}
 {"frasa": "ở đây", "padanan": ["di sini"]}
 {"frasa": "ở đây nhé", "padanan": ["di sini"]}

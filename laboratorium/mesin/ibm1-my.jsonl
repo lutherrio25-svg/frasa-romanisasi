@@ -10,7 +10,7 @@
 {"kata": "ကျန်း", "pilihan": ["tubuh", "merokok", "berbahaya", "bagi"], "skor": [0.083, 0.083, 0.083, 0.083]}
 {"kata": "ကျောင်း", "pilihan": ["sekolah", "pergi", "mau"], "skor": [0.167, 0.167, 0.167]}
 {"kata": "ကျောင်းသူ", "pilihan": ["siswa", "seorang"], "skor": [0.125, 0.125]}
-{"kata": "ကျေး", "pilihan": ["makasih", "bonnya", "terima", "kasih"], "skor": [0.2, 0.111, 0.105, 0.105]}
+{"kata": "ကျေး", "pilihan": ["makasih", "bonnya", "terima", "kasih"], "skor": [0.25, 0.125, 0.122, 0.122]}
 {"kata": "ကျွန်တော်", "pilihan": ["lautan", "punya", "orang", "manusia"], "skor": [0.143, 0.125, 0.125, 0.125]}
 {"kata": "ကျွန်မ", "pilihan": ["perempuan", "siswa", "seorang"], "skor": [0.143, 0.125, 0.125]}
 {"kata": "ကြ", "pilihan": ["serang"], "skor": [0.499]}
@@ -22,26 +22,27 @@
 {"kata": "ခုန်", "pilihan": ["loncat"], "skor": [0.5]}
 {"kata": "ခုန်ချ", "pilihan": ["loncat"], "skor": [0.5]}
 {"kata": "ခေါက်", "pilihan": ["mengatakannya", "maukah"], "skor": [0.083, 0.083]}
-{"kata": "ခေါ်", "pilihan": ["panggilkan"], "skor": [0.083]}
-{"kata": "ခဲ့", "pilihan": ["pintunya", "membuka", "berusaha", "membuatmu"], "skor": [0.1, 0.1, 0.1, 0.091]}
+{"kata": "ခေါ်", "pilihan": ["panggilkan"], "skor": [0.091]}
+{"kata": "ခဲ့", "pilihan": ["pintunya", "membuka", "membuatmu", "marah"], "skor": [0.1, 0.1, 0.1, 0.1]}
 {"kata": "ချင်", "pilihan": ["sekolah", "pergi", "mau"], "skor": [0.167, 0.167, 0.167]}
 {"kata": "ခြင်း", "pilihan": ["tubuh", "merokok", "berbahaya", "bagi"], "skor": [0.083, 0.083, 0.083, 0.083]}
 {"kata": "ငတုံး", "pilihan": ["bodoh"], "skor": [0.2]}
 {"kata": "ငါ", "pilihan": ["siap", "tak", "setuju"], "skor": [0.2, 0.167, 0.167]}
 {"kata": "ငါ့", "pilihan": ["sebuah", "mobil", "memliki", "passport"], "skor": [0.167, 0.167, 0.167, 0.125]}
 {"kata": "စကား", "pilihan": ["inggris", "berbahasa", "bahasa", "apakah"], "skor": [0.167, 0.167, 0.167, 0.167]}
-{"kata": "စစ်", "pilihan": ["bonnya"], "skor": [0.111]}
+{"kata": "စစ်", "pilihan": ["bonnya"], "skor": [0.125]}
 {"kata": "စမတ်", "pilihan": ["natal"], "skor": [0.125]}
 {"kata": "စမ်း", "pilihan": ["sana", "mati", "ayolah", "tempat"], "skor": [0.25, 0.25, 0.25, 0.167]}
 {"kata": "စာအုပ်", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.125, 0.125, 0.125, 0.125]}
 {"kata": "စိတ်", "pilihan": ["santai", "turut", "berduka"], "skor": [0.449, 0.125, 0.125]}
 {"kata": "စေ", "pilihan": ["semoga", "beruntung", "natal", "paskah"], "skor": [0.2, 0.2, 0.125, 0.111]}
 {"kata": "စောင့်", "pilihan": ["sebentar"], "skor": [0.25]}
-{"kata": "ဆရာဝန်", "pilihan": ["dokter", "panggilkan"], "skor": [0.291, 0.083]}
+{"kata": "ဆရာဝန်", "pilihan": ["dokter", "panggilkan"], "skor": [0.293, 0.091]}
 {"kata": "ဆို", "pilihan": ["maksudkan"], "skor": [0.125]}
 {"kata": "ဆေးလိပ်", "pilihan": ["tubuh", "merokok", "berbahaya", "bagi"], "skor": [0.083, 0.083, 0.083, 0.083]}
 {"kata": "ဇီဝဗေဒ", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.125, 0.125, 0.125, 0.125]}
-{"kata": "ဇူ", "pilihan": ["makasih", "bonnya", "terima", "kasih"], "skor": [0.2, 0.111, 0.105, 0.105]}
+{"kata": "ဇူး", "pilihan": ["makasih", "bonnya", "terima", "kasih"], "skor": [0.25, 0.125, 0.122, 0.122]}
+{"kata": "ည်", "pilihan": ["paham", "pertanyaanmu", "memahami"], "skor": [0.2, 0.077, 0.077]}
 {"kata": "တကယ်", "pilihan": ["serius", "pertanyaanmu", "memahami"], "skor": [0.2, 0.077, 0.077]}
 {"kata": "တစ်", "pilihan": ["beneran", "oh", "benarkah", "perempuan"], "skor": [0.323, 0.2, 0.2, 0.143]}
 {"kata": "တတ်", "pilihan": ["inggris", "berbahasa", "bahasa", "apakah"], "skor": [0.167, 0.167, 0.167, 0.167]}
@@ -55,74 +56,77 @@
 {"kata": "တဲ့", "pilihan": ["pertanyaanmu", "memahami"], "skor": [0.077, 0.077]}
 {"kata": "တံခါး", "pilihan": ["pintunya", "membuka", "berusaha"], "skor": [0.1, 0.1, 0.1]}
 {"kata": "တွင်", "pilihan": ["lautan"], "skor": [0.143]}
-{"kata": "တွေ", "pilihan": ["kawan"], "skor": [0.497]}
-{"kata": "ထပ်", "pilihan": ["coba"], "skor": [0.327]}
-{"kata": "ထိ", "pilihan": ["membuatmu", "marah"], "skor": [0.091, 0.091]}
+{"kata": "တွေ", "pilihan": ["kawan"], "skor": [0.498]}
+{"kata": "ထပ်", "pilihan": ["coba"], "skor": [0.329]}
+{"kata": "ထိ", "pilihan": ["membuatmu", "marah"], "skor": [0.1, 0.1]}
 {"kata": "ထိခိုက်", "pilihan": ["tubuh", "merokok", "berbahaya", "bagi"], "skor": [0.083, 0.083, 0.083, 0.083]}
-{"kata": "ထော", "pilihan": ["jatuh", "dalam", "air", "terlihat"], "skor": [0.143, 0.143, 0.143, 0.1]}
+{"kata": "ထော", "pilihan": ["jatuh", "dalam", "air", "terlihat"], "skor": [0.143, 0.143, 0.143, 0.111]}
 {"kata": "ထဲ", "pilihan": ["jatuh", "dalam", "air"], "skor": [0.143, 0.143, 0.143]}
-{"kata": "ဒီ", "pilihan": ["membuatmu", "marah"], "skor": [0.091, 0.091]}
-{"kata": "ဒေါသထွက်", "pilihan": ["membuatmu", "marah"], "skor": [0.091, 0.091]}
+{"kata": "ဒီ", "pilihan": ["membuatmu", "marah"], "skor": [0.1, 0.1]}
+{"kata": "ဒေါသထွက်", "pilihan": ["membuatmu", "marah"], "skor": [0.1, 0.1]}
 {"kata": "နင်", "pilihan": ["bodoh", "mengatakannya", "maukah"], "skor": [0.2, 0.083, 0.083]}
-{"kata": "နည်းနည်း", "pilihan": ["terlihat", "agak"], "skor": [0.1, 0.1]}
-{"kata": "နာမည်", "pilihan": ["nama"], "skor": [0.494]}
+{"kata": "နည်းနည်း", "pilihan": ["terlihat", "agak"], "skor": [0.111, 0.111]}
+{"kata": "နာမည်", "pilihan": ["nama"], "skor": [0.495]}
 {"kata": "နား", "pilihan": ["paham", "pertanyaanmu", "memahami"], "skor": [0.2, 0.077, 0.077]}
-{"kata": "နားထောင်", "pilihan": ["dengarkan", "baik"], "skor": [0.5, 0.498]}
-{"kata": "နိုင်", "pilihan": ["penasaran", "menang", "akan"], "skor": [0.981, 0.981, 0.167]}
+{"kata": "နားထောင်", "pilihan": ["dengarkan", "baik"], "skor": [0.5, 0.499]}
+{"kata": "နိုင်", "pilihan": ["penasaran", "menang", "akan"], "skor": [0.983, 0.983, 0.168]}
 {"kata": "နိုင်ငံ", "pilihan": ["passport", "hilang"], "skor": [0.125, 0.125]}
-{"kata": "နေ", "pilihan": ["sakit", "bagaimana", "sedang", "tinggallah"], "skor": [0.332, 0.247, 0.2, 0.167]}
+{"kata": "နေ", "pilihan": ["sakit", "bagaimana", "sedang", "tinggallah"], "skor": [0.496, 0.247, 0.2, 0.167]}
 {"kata": "နောက်", "pilihan": ["mengatakannya", "maukah"], "skor": [0.083, 0.083]}
 {"kata": "နံပါတ်", "pilihan": ["teleponmu", "nomor"], "skor": [0.333, 0.333]}
+{"kata": "န်", "pilihan": ["cepatlah"], "skor": [0.486]}
 {"kata": "နှစ်", "pilihan": ["punya", "kucing", "ekor", "dua"], "skor": [0.125, 0.125, 0.125, 0.125]}
 {"kata": "ပင်လယ်", "pilihan": ["lautan"], "skor": [0.143]}
 {"kata": "ပစ်", "pilihan": ["tembak"], "skor": [0.5]}
 {"kata": "ပတ်စပို့", "pilihan": ["tunjukkan", "paspor"], "skor": [0.25, 0.25]}
-{"kata": "ပါ", "pilihan": ["tolong", "selamat", "coba", "dokter"], "skor": [0.982, 0.486, 0.327, 0.291]}
+{"kata": "ပါ", "pilihan": ["tolong", "selamat", "coba", "dokter"], "skor": [0.983, 0.486, 0.329, 0.293]}
 {"kata": "ပေါ်", "pilihan": ["tempat"], "skor": [0.167]}
-{"kata": "ပေး", "pilihan": ["bonnya", "panggilkan", "mengatakannya", "maukah"], "skor": [0.111, 0.083, 0.083, 0.083]}
-{"kata": "ပဲ", "pilihan": ["luar", "biasa", "sempurna", "siap"], "skor": [0.985, 0.985, 0.25, 0.2]}
+{"kata": "ပေး", "pilihan": ["bonnya", "panggilkan", "mengatakannya", "maukah"], "skor": [0.125, 0.091, 0.083, 0.083]}
+{"kata": "ပဲ", "pilihan": ["luar", "biasa", "sempurna", "makasih"], "skor": [0.985, 0.985, 0.25, 0.25]}
 {"kata": "ပျောက်", "pilihan": ["passport", "hilang"], "skor": [0.125, 0.125]}
 {"kata": "ပျော်", "pilihan": ["natal", "paskah"], "skor": [0.125, 0.111]}
-{"kata": "ပြ", "pilihan": ["tunjukkan", "paspor", "panggilkan"], "skor": [0.25, 0.25, 0.083]}
+{"kata": "ပြ", "pilihan": ["tunjukkan", "paspor", "panggilkan"], "skor": [0.25, 0.25, 0.091]}
 {"kata": "ပြည့်", "pilihan": ["sempurna"], "skor": [0.25]}
 {"kata": "ပြန်ပြော", "pilihan": ["mengatakannya", "maukah"], "skor": [0.083, 0.083]}
-{"kata": "ပြီ", "pilihan": ["sekarang", "jam", "bertengkar", "berapa"], "skor": [0.48, 0.48, 0.25, 0.218]}
-{"kata": "ပြီး", "pilihan": ["panggilkan"], "skor": [0.083]}
-{"kata": "ပြု", "pilihan": ["bonnya"], "skor": [0.111]}
+{"kata": "ပြီ", "pilihan": ["sekarang", "jam", "bertengkar", "berapa"], "skor": [0.326, 0.326, 0.25, 0.153]}
+{"kata": "ပြီး", "pilihan": ["panggilkan"], "skor": [0.091]}
+{"kata": "ပြု", "pilihan": ["bonnya"], "skor": [0.125]}
 {"kata": "ပြုံး", "pilihan": ["senyum"], "skor": [0.499]}
 {"kata": "ပြော", "pilihan": ["serius", "inggris", "berbahasa", "bahasa"], "skor": [0.2, 0.167, 0.167, 0.167]}
 {"kata": "ပြောင်းလဲ", "pilihan": ["sedikit", "pun", "berubah"], "skor": [0.199, 0.199, 0.199]}
 {"kata": "ပြေး", "pilihan": ["lari"], "skor": [0.5]}
 {"kata": "ပွဲတော်", "pilihan": ["paskah"], "skor": [0.111]}
 {"kata": "ဖို့", "pilihan": ["pintunya", "membuka", "berusaha"], "skor": [0.1, 0.1, 0.1]}
-{"kata": "ဖျား", "pilihan": ["terlihat", "agak"], "skor": [0.1, 0.1]}
+{"kata": "ဖျား", "pilihan": ["terlihat", "agak"], "skor": [0.111, 0.111]}
 {"kata": "ဖြစ်", "pilihan": ["menelponku", "kapan", "paskah", "kau"], "skor": [0.496, 0.496, 0.111, 0.108]}
 {"kata": "ဖွင့်", "pilihan": ["pintunya", "membuka", "berusaha"], "skor": [0.1, 0.1, 0.1]}
 {"kata": "ဖွယ်ရာ", "pilihan": ["paskah"], "skor": [0.111]}
-{"kata": "ဘယ်", "pilihan": ["berasal"], "skor": [0.2]}
-{"kata": "ဘယ်မှ", "pilihan": ["toiletnya", "kecilnya", "kamar"], "skor": [0.2, 0.2, 0.2]}
-{"kata": "ဘယ်လောက်လဲ", "pilihan": ["umur", "teleponmu", "nomor", "berapa"], "skor": [0.333, 0.333, 0.333, 0.303]}
-{"kata": "ဘယ်သူ", "pilihan": ["siapa", "ada"], "skor": [0.513, 0.167]}
+{"kata": "ဘယ်", "pilihan": ["mana", "toiletnya", "kecilnya", "kamar"], "skor": [0.488, 0.2, 0.2, 0.2]}
+{"kata": "ဘယ်လောက်လဲ", "pilihan": ["umur", "teleponmu", "nomor", "berapa"], "skor": [0.333, 0.333, 0.333, 0.309]}
+{"kata": "ဘယ်သူ", "pilihan": ["siapa", "ada"], "skor": [0.51, 0.167]}
 {"kata": "ဘာ", "pilihan": ["maksudkan"], "skor": [0.125]}
-{"kata": "ဘာလို့", "pilihan": ["membuatmu", "marah"], "skor": [0.091, 0.091]}
+{"kata": "ဘာလို့", "pilihan": ["membuatmu", "marah"], "skor": [0.1, 0.1]}
 {"kata": "ဘူး", "pilihan": ["paham", "sedikit", "pun", "berubah"], "skor": [0.2, 0.199, 0.199, 0.199]}
 {"kata": "မင်း", "pilihan": ["turut", "berduka"], "skor": [0.125, 0.125]}
 {"kata": "မင်္ဂလာပါ", "pilihan": ["kabarmu"], "skor": [0.167]}
 {"kata": "မတ်", "pilihan": ["berdirilah", "berdiri"], "skor": [0.25, 0.25]}
 {"kata": "မယ်", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.125, 0.125, 0.125, 0.125]}
+{"kata": "မလ", "pilihan": ["paham", "pertanyaanmu", "memahami"], "skor": [0.2, 0.077, 0.077]}
 {"kata": "မသိဘူး", "pilihan": ["tahu"], "skor": [0.5]}
 {"kata": "မာ", "pilihan": ["tubuh", "merokok", "berbahaya", "bagi"], "skor": [0.083, 0.083, 0.083, 0.083]}
+{"kata": "မိ", "pilihan": ["jatuh", "dalam", "air"], "skor": [0.143, 0.143, 0.143]}
 {"kata": "မိန်းမ", "pilihan": ["perempuan"], "skor": [0.143]}
 {"kata": "မိုး", "pilihan": ["tertinggi", "saat", "pencakar", "langit"], "skor": [0.248, 0.248, 0.248, 0.248]}
-{"kata": "မီး", "pilihan": ["api"], "skor": [0.499]}
+{"kata": "မီး", "pilihan": ["api"], "skor": [0.5]}
 {"kata": "မေ့", "pilihan": ["lupakan"], "skor": [0.25]}
 {"kata": "မေး", "pilihan": ["pertanyaanmu", "memahami"], "skor": [0.077, 0.077]}
 {"kata": "မေးခွန်း", "pilihan": ["pertanyaanmu", "memahami"], "skor": [0.077, 0.077]}
+{"kata": "မ်", "pilihan": ["tom", "hah", "jatuh", "dalam"], "skor": [0.487, 0.333, 0.143, 0.143]}
 {"kata": "မျှော်", "pilihan": ["tertinggi", "saat", "pencakar", "langit"], "skor": [0.248, 0.248, 0.248, 0.248]}
-{"kata": "မြ", "pilihan": ["cepatlah"], "skor": [0.327]}
+{"kata": "မြ", "pilihan": ["cepatlah"], "skor": [0.486]}
 {"kata": "မှ", "pilihan": ["ada"], "skor": [0.167]}
 {"kata": "မှန်", "pilihan": ["benar"], "skor": [0.333]}
-{"kata": "မှာ", "pilihan": ["tinggallah", "sebuah", "rumah", "mobil"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "မှာ", "pilihan": ["toiletnya", "kecilnya", "kamar", "tinggallah"], "skor": [0.2, 0.2, 0.2, 0.167]}
 {"kata": "မှား", "pilihan": ["salah"], "skor": [0.333]}
 {"kata": "ယာ", "pilihan": ["tempat"], "skor": [0.167]}
 {"kata": "ယောက်", "pilihan": ["perempuan", "siswa", "seorang", "orang"], "skor": [0.143, 0.125, 0.125, 0.125]}
@@ -133,24 +137,23 @@
 {"kata": "ရဲ့", "pilihan": ["suka"], "skor": [0.25]}
 {"kata": "ရွာ", "pilihan": ["sepanjang", "hujan"], "skor": [0.111, 0.111]}
 {"kata": "ရွှင်", "pilihan": ["natal", "paskah"], "skor": [0.125, 0.111]}
-{"kata": "ရှိ", "pilihan": ["sebuah", "mobil", "memliki", "punya"], "skor": [0.167, 0.167, 0.167, 0.125]}
+{"kata": "ရှိ", "pilihan": ["sekarang", "jam", "sebuah", "mobil"], "skor": [0.326, 0.326, 0.167, 0.167]}
 {"kata": "လက်မှတ်", "pilihan": ["passport", "hilang"], "skor": [0.125, 0.125]}
-{"kata": "လည်", "pilihan": ["paham", "pertanyaanmu", "memahami"], "skor": [0.2, 0.077, 0.077]}
 {"kata": "လာ", "pilihan": ["sini", "ayolah", "ada"], "skor": [0.995, 0.25, 0.167]}
 {"kata": "လား", "pilihan": ["kau", "suka", "bagaimana", "serius"], "skor": [0.55, 0.25, 0.247, 0.2]}
 {"kata": "လို", "pilihan": ["maksudkan"], "skor": [0.125]}
 {"kata": "လိုက်", "pilihan": ["matilah", "lupakan"], "skor": [0.333, 0.25]}
-{"kata": "လို့", "pilihan": ["bonnya", "kau", "mengatakannya", "maukah"], "skor": [0.111, 0.107, 0.083, 0.083]}
+{"kata": "လို့", "pilihan": ["bonnya", "kau", "mengatakannya", "maukah"], "skor": [0.125, 0.107, 0.083, 0.083]}
 {"kata": "လူ", "pilihan": ["orang", "manusia", "laki"], "skor": [0.125, 0.125, 0.125]}
-{"kata": "လောက်", "pilihan": ["membuatmu", "marah", "mengatakannya", "maukah"], "skor": [0.091, 0.091, 0.083, 0.083]}
-{"kata": "လဲ", "pilihan": ["mana", "sekarang", "jam", "berapa"], "skor": [0.954, 0.48, 0.48, 0.218]}
+{"kata": "လောက်", "pilihan": ["membuatmu", "marah", "mengatakannya", "maukah"], "skor": [0.1, 0.1, 0.083, 0.083]}
+{"kata": "လဲ", "pilihan": ["mana", "sekarang", "jam", "toiletnya"], "skor": [0.488, 0.326, 0.326, 0.2]}
 {"kata": "လှ", "pilihan": ["mimpi", "indah"], "skor": [0.99, 0.99]}
-{"kata": "သင်", "pilihan": ["berasal", "maksudkan", "anda", "pertanyaanmu"], "skor": [0.2, 0.125, 0.089, 0.077]}
+{"kata": "သင်", "pilihan": ["berasal", "maksudkan", "anda", "pertanyaanmu"], "skor": [0.2, 0.125, 0.088, 0.077]}
 {"kata": "သည်", "pilihan": ["thailand", "kota", "ibu", "bangkok"], "skor": [0.987, 0.987, 0.987, 0.987]}
 {"kata": "သတိထား", "pilihan": ["awas"], "skor": [0.5]}
 {"kata": "သဘော", "pilihan": ["tak", "setuju"], "skor": [0.167, 0.167]}
 {"kata": "သလား", "pilihan": ["inggris", "berbahasa", "bahasa", "apakah"], "skor": [0.167, 0.167, 0.167, 0.167]}
-{"kata": "သလို", "pilihan": ["terlihat", "agak"], "skor": [0.1, 0.1]}
+{"kata": "သလို", "pilihan": ["terlihat", "agak"], "skor": [0.111, 0.111]}
 {"kata": "သူ", "pilihan": ["tampan", "pintunya", "membuka", "berusaha"], "skor": [0.25, 0.1, 0.1, 0.1]}
 {"kata": "သူတို့", "pilihan": ["mereka", "bertengkar"], "skor": [0.49, 0.25]}
 {"kata": "သေ", "pilihan": ["matilah", "sana", "mati"], "skor": [0.333, 0.25, 0.25]}
@@ -173,5 +176,5 @@
 {"kata": "အီစတာ", "pilihan": ["paskah"], "skor": [0.111]}
 {"kata": "အုပ်", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.125, 0.125, 0.125, 0.125]}
 {"kata": "အေး", "pilihan": ["santai"], "skor": [0.1]}
-{"kata": "အဲ", "pilihan": ["membuatmu", "marah"], "skor": [0.091, 0.091]}
-{"kata": "ဦး", "pilihan": ["bonnya"], "skor": [0.111]}
+{"kata": "အဲ့", "pilihan": ["membuatmu", "marah"], "skor": [0.1, 0.1]}
+{"kata": "ဦး", "pilihan": ["bonnya"], "skor": [0.125]}
