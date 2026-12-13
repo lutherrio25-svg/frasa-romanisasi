@@ -30,7 +30,7 @@ hasil/                output bench & laporan
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 834 pasangan ber-ID 8 bahasa
    (`alat/uji_terjemahan.py`) — recall 0,404 / precision 0,375.
 3. **`kamus/` + laboratorium ukur** — bank 20.654 baris bermakna 14 bahasa + inventaris 1.405.156 kata
-   (Arti 18.560 sah + 695rb kandidat terkelola; inventaris penuh di 05/) +
+   (Arti 18.560 sah + 938.178 kandidat terkelola; inventaris penuh di 05/) +
    label jenis + POS 850rb rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 

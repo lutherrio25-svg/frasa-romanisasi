@@ -37,7 +37,7 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 
 ## `mesin/` (37 file) — kandidat PERLU VERIFIKASI
 
-`padanan-kandidat-*` (kaikki v2, ±800 rb kandidat, recall 78%) + daftar
+`padanan-kandidat-*` (kaikki v2, 408.090 baris dlm 25 stream + omw, recall 83,5%) + daftar
 kandidat per bahasa. Kandidat **bukan padanan resmi** — hanya boleh naik ke
 `01-kata` lewat ambang >80% atau konfirmasi penutur.
 
