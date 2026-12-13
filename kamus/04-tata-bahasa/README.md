@@ -1,5 +1,21 @@
 # 04 — TATA BAHASA (POS · jenis · partikel · ragam)
 
+## Peran TAHAP 2 — TAMENG NAMA · gerbang `alat/uji_tahap2.py` ✅ 14/14 (2026-12-13)
+
+Pada alur mesin, lapisan ini dipakai di **TAHAP 2 [tokenisasi & tameng]**:
+label `04` = tameng SEBELUM segmenter: kata berlabel utuh, tak disentuh pemecah [kasus สมชาย -> 'som chai', bukan 'som pria']
+
+| Properti gerbang | Hasil | Yang dijaga |
+|---|---|---|
+| **P1 UTUH** | 315/315 | kata berlabel [nama/toponim/merek] tak boleh terpecah tokenisasi |
+| **P2 BERSIH** | 350/350 | tanpa token tanda-kombinasi tercecer [fragmen suku kata] |
+| **P3 AMAN** | 14/14 | tameng tak boleh menelan kata umum Latin ['Mere'ka, 'par'k] |
+
+> Jalankan: `python alat/uji_tahap2.py` — kasus dibangun dari data label &
+> kalimat 02 sendiri. Pelajaran kunci: batas longest-match tameng **64**
+> karakter [nama panjang Thai/Khmer/Burma & nama ber-tanda-hubung Rusia].
+
+
 **Peran**: data gramatikal untuk mesin **terjemahan tanpa LLM** — label POS =
 penata urutan kata · label jenis (kata/nama/merek) = pelindung nama pribadi ·
 partikel = pembuang penanda · ragam = register.
