@@ -634,7 +634,7 @@ def _STAT(kode):
     if kode in _CACHE_STAT:
         return _CACHE_STAT[kode]
     h = {}
-    dasar = os.path.join(os.path.dirname(os.path.abspath(__file__)), "laboratorium", "mesin")
+    dasar = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "laboratorium", "mesin")   # [frasa]/laboratorium/mesin
     for nama in ("pilihan-statistik-%s.jsonl" % kode, "ibm1-%s.jsonl" % kode):
         try:
             for ln in io.open(os.path.join(dasar, nama), encoding="utf-8"):

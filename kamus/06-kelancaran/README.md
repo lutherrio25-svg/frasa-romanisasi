@@ -1,5 +1,21 @@
 # 06 — KELANCARAN (model bahasa Indonesia, adaptif)
 
+## Peran TAHAP 6 — MODEL BAHASA · gerbang `alat/uji_tahap6.py` ✅ 3/3 (2026-12-13)
+
+Pada alur mesin, lapisan ini dipakai di **TAHAP 6 [peringkat & pilih]**:
+`06` = pemilih kelancaran akhir: backoff trigram→bigram→unigram + kunci ganda
+
+| Properti gerbang | Hasil | Yang dijaga |
+|---|---|---|
+| **P1 FREK MENANG** | 5/5 | antar kandidat sinonim, kata paling lazim yang dipilih ['anak' > 'bocah'] |
+| **P2 KUNCI GANDA** | 25/25 | pilihan statistik + arti bank = **terkunci**; beam tak boleh menggeser ke sinonim lain [diuji pada kaskade OFFLINE] |
+| **P3 LM BACKOFF** | 5/5 | kalimat alami > kocokan — trigram→bigram→unigram bekerja |
+
+> Jalankan: `python alat/uji_tahap6.py`. Catatan jujur: **jalur daring**
+> [resolver online, diizinkan operator] berada di luar cakupan kunci ganda —
+> mutunya milik sumber eksternal, di-cache permanen bila berhasil.
+
+
 **Peran**: model bahasa target statistik (tanpa LLM) — menilai susunan kata
 mana yang "terdengar benar" dalam bahasa Indonesia. Semakin banyak korpus →
 semakin pintar mesin.
