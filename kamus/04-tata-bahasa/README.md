@@ -58,7 +58,7 @@ partikel = pembuang penanda · ragam = register.
 | Jenis | File | Keterangan |
 |---|---|---|
 | **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (±30 file) | **±1,13 juta rekaman** `{kata, pos, golongan, sumber}` dari TAG Wiktionary [anotasi manusia] pada kaikki PENUH 2026-12-13: ru 425.843 · zh 329.665 · ja 196.699 · ko 45.129 · th 32.892 · tl 29.957 · vi 32.801 · ms 14.850 · km 8.721 · my 7.727 · lo 2.130 · tet 209 [turunan arti] + tagger offline (unidic·jieba·PyThaiNLP) sebagai pelengkap |
-| **Label jenis** | `label-<bahasa>.json` (14 file) | **161.478 entri terlabel** [rapikan: NFKC dedupe] (2026-12-13): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
+| **Label jenis** | `label-<bahasa>.json` (14 file) | **173.830 entri terlabel** [169.162 nama/toponim/merek + 4.668 kata_* · dihitung ulang dari disk] (2026-12-13): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
 | **Catatan tata bahasa** | `<bahasa>.md` (14 file) | pola kalimat, partikel/konjungsi/adposisi, negasi, ragam per bahasa |
 | **Data Indonesia** | `normalisasi-indonesian.json` · `sinonim-indonesian.json` · `frasa-umum.json` | normalisasi lisan→baku · sinonim & register · frasa lazim id↔en |
 | Fondasi | `sumber-tata-bahasa.md` | sumber + lisensi |

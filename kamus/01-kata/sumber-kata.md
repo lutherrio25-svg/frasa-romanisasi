@@ -115,7 +115,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## 2. Daftar kata — BANK PENUH (213.210 baris, 11 file, urut abjad, nomor lanjut)
 
-[`chinese-1.md`](chinese-1.md), [`chinese-2.md`](chinese-2.md), [`chinese-3.md`](chinese-3.md), [`chinese-4.md`](chinese-4.md), [`chinese-5.md`](chinese-5.md), [`chinese-6.md`](chinese-6.md), [`chinese-7.md`](chinese-7.md), [`chinese-8.md`](chinese-8.md), [`chinese-9.md`](chinese-9.md), [`chinese-10.md`](chinese-10.md), [`chinese-11.md`](chinese-11.md)
+[`chinese-1.md`](chinese-1.md), [`chinese-2.md`](chinese-1.md), [`chinese-3.md`](chinese-1.md), [`chinese-4.md`](chinese-1.md), [`chinese-5.md`](chinese-1.md), [`chinese-6.md`](chinese-1.md), [`chinese-7.md`](chinese-1.md), [`chinese-8.md`](chinese-1.md), [`chinese-9.md`](chinese-1.md), [`chinese-10.md`](chinese-1.md), [`chinese-11.md`](chinese-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -141,7 +141,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 Aturan **identik dengan lapisan karakter** ([`../karakter/README.md`](../00-karakter/README.md)):
 MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk dasar.
 
-> **Hubungan dengan [`english.md`](english.md)**: bahasa yang sama (`en`).
+> **Hubungan dengan [`english.md`](english-1.md)**: bahasa yang sama (`en`).
 > Swadesh & frekuensi **dipakai bersama** di sana (tidak didobel di sini).
 > File ini berisi **yang khas UK**: kosakata glossary + pasangan perbedaan.
 
@@ -159,7 +159,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## Rekap (terverifikasi programatik)
 - Glosarium istilah khas Inggris-Britania: **168** baris (103 entri + pasangan)
-- Frekuensi/aliran = bersama [`english.md`](english.md) (file `english-1..7.md`)
+- Frekuensi/aliran = bersama [`english.md`](english-1.md) (file `english-1..7.md`)
 
 ## Status
 - ✅ Selesai (2026-12-10): glosarium lengkap sesuai sumber
@@ -188,7 +188,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## 2. Daftar kata — BANK PENUH (301.917 baris, 16 file, urut abjad, nomor lanjut)
 
-[`english-1.md`](english-1.md), [`english-2.md`](english-2.md), [`english-3.md`](english-3.md), [`english-4.md`](english-4.md), [`english-5.md`](english-5.md), [`english-6.md`](english-6.md), [`english-7.md`](english-7.md), [`english-8.md`](english-8.md), [`english-9.md`](english-9.md), [`english-10.md`](english-10.md), [`english-11.md`](english-11.md), [`english-12.md`](english-12.md), [`english-13.md`](english-13.md), [`english-14.md`](english-14.md), [`english-15.md`](english-15.md), [`english-16.md`](english-16.md)
+[`english-1.md`](english-1.md), [`english-2.md`](english-1.md), [`english-3.md`](english-1.md), [`english-4.md`](english-1.md), [`english-5.md`](english-1.md), [`english-6.md`](english-1.md), [`english-7.md`](english-1.md), [`english-8.md`](english-1.md), [`english-9.md`](english-1.md), [`english-10.md`](english-1.md), [`english-11.md`](english-1.md), [`english-12.md`](english-1.md), [`english-13.md`](english-1.md), [`english-14.md`](english-1.md), [`english-15.md`](english-1.md), [`english-16.md`](english-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -267,7 +267,7 @@ lapisan kata (tak ada pembagian latin/non-latin, sesuai keputusan struktur).
 
 ## 2. Daftar kata — BANK PENUH (160.898 baris, 9 file, urut abjad, nomor lanjut)
 
-[`japanese-1.md`](japanese-1.md), [`japanese-2.md`](japanese-2.md), [`japanese-3.md`](japanese-3.md), [`japanese-4.md`](japanese-4.md), [`japanese-5.md`](japanese-5.md), [`japanese-6.md`](japanese-6.md), [`japanese-7.md`](japanese-7.md), [`japanese-8.md`](japanese-8.md), [`japanese-9.md`](japanese-9.md)
+[`japanese-1.md`](japanese-1.md), [`japanese-2.md`](japanese-2.md), [`japanese-3.md`](japanese-1.md), [`japanese-4.md`](japanese-1.md), [`japanese-5.md`](japanese-1.md), [`japanese-6.md`](japanese-1.md), [`japanese-7.md`](japanese-1.md), [`japanese-8.md`](japanese-1.md), [`japanese-9.md`](japanese-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -302,7 +302,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## 2. Daftar kata — BANK PENUH (26.968 baris, 2 file, urut abjad, nomor lanjut)
 
-[`korean-1.md`](korean-1.md), [`korean-2.md`](korean-2.md)
+[`korean-1.md`](korean-1.md), [`korean-2.md`](korean-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -341,7 +341,7 @@ di sumber (aksara asli historis) — relevan untuk proyek romanisasi, dicatat di
 
 ## 2. Daftar kata — BANK PENUH (27.824 baris, 2 file, urut abjad, nomor lanjut)
 
-[`malay-1.md`](malay-1.md), [`malay-2.md`](malay-2.md)
+[`malay-1.md`](malay-1.md), [`malay-2.md`](malay-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -379,7 +379,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## 2. Daftar kata — BANK PENUH (665.719 baris, 34 file, urut abjad, nomor lanjut)
 
-[`russian-1.md`](russian-1.md), [`russian-2.md`](russian-2.md), [`russian-3.md`](russian-3.md), [`russian-4.md`](russian-4.md), [`russian-5.md`](russian-5.md), [`russian-6.md`](russian-6.md), [`russian-7.md`](russian-7.md), [`russian-8.md`](russian-8.md), [`russian-9.md`](russian-9.md), [`russian-10.md`](russian-10.md), [`russian-11.md`](russian-11.md), [`russian-12.md`](russian-12.md), [`russian-13.md`](russian-13.md), [`russian-14.md`](russian-14.md), [`russian-15.md`](russian-15.md), [`russian-16.md`](russian-16.md), [`russian-17.md`](russian-17.md), [`russian-18.md`](russian-18.md), [`russian-19.md`](russian-19.md), [`russian-20.md`](russian-20.md), [`russian-21.md`](russian-21.md), [`russian-22.md`](russian-22.md), [`russian-23.md`](russian-23.md), [`russian-24.md`](russian-24.md), [`russian-25.md`](russian-25.md), [`russian-26.md`](russian-26.md), [`russian-27.md`](russian-27.md), [`russian-28.md`](russian-28.md), [`russian-29.md`](russian-29.md), [`russian-30.md`](russian-30.md), [`russian-31.md`](russian-31.md), [`russian-32.md`](russian-32.md), [`russian-33.md`](russian-33.md), [`russian-34.md`](russian-34.md)
+[`russian-1.md`](russian-1.md), [`russian-2.md`](russian-2.md), [`russian-3.md`](russian-1.md), [`russian-4.md`](russian-1.md), [`russian-5.md`](russian-1.md), [`russian-6.md`](russian-1.md), [`russian-7.md`](russian-1.md), [`russian-8.md`](russian-1.md), [`russian-9.md`](russian-1.md), [`russian-10.md`](russian-1.md), [`russian-11.md`](russian-1.md), [`russian-12.md`](russian-1.md), [`russian-13.md`](russian-1.md), [`russian-14.md`](russian-1.md), [`russian-15.md`](russian-1.md), [`russian-16.md`](russian-1.md), [`russian-17.md`](russian-1.md), [`russian-18.md`](russian-1.md), [`russian-19.md`](russian-1.md), [`russian-20.md`](russian-1.md), [`russian-21.md`](russian-1.md), [`russian-22.md`](russian-1.md), [`russian-23.md`](russian-1.md), [`russian-24.md`](russian-1.md), [`russian-25.md`](russian-1.md), [`russian-26.md`](russian-1.md), [`russian-27.md`](russian-1.md), [`russian-28.md`](russian-1.md), [`russian-29.md`](russian-1.md), [`russian-30.md`](russian-1.md), [`russian-31.md`](russian-1.md), [`russian-32.md`](russian-1.md), [`russian-33.md`](russian-1.md), [`russian-34.md`](russian-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -415,7 +415,7 @@ berbasis Tagalog (keduanya merujuk kosakata yang sama di sumber ini).
 
 ## 2. Daftar kata — BANK PENUH (29.615 baris, 2 file, urut abjad, nomor lanjut)
 
-[`tagalog-1.md`](tagalog-1.md), [`tagalog-2.md`](tagalog-2.md)
+[`tagalog-1.md`](tagalog-1.md), [`tagalog-2.md`](tagalog-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -457,7 +457,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## 2. Daftar kata — BANK PENUH (26.592 baris, 2 file, urut abjad, nomor lanjut)
 
-[`thai-1.md`](thai-1.md), [`thai-2.md`](thai-2.md)
+[`thai-1.md`](thai-1.md), [`thai-2.md`](thai-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -532,22 +532,14 @@ warisan kurasi bank lama (`~~bank-kata/~~` dibuang operator; provenance di
 [`sumber-kata.md`](sumber-kata.md)). Entri aslinya berformat `kata = arti usulan`
 — sebagian sudah tercakup oleh padanan sah `../03-arti-dan-bukti/`.
 
-## 2. Antrean AKTIF (2026-12-11) — 6 daftar multi-sense
+## 2. Antrean multi-sense — SUDAH DIGABUNG ke verifikasi-<lang>.md (2026-12-13)
 
-Dihasilkan `../laboratorium/perbarui_bank.py` untuk bahasa yang **ditahan
-di bawah ambang >80%** — isi kolom kanan masing-masing:
-
-| Daftar | Kandidat ambigu | File |
-|---|---|---|
-| Thai | 1.882 | [`../03-arti-dan-bukti/verifikasi-thai.md`](../03-arti-dan-bukti/verifikasi-thai.md) |
-| Turki | 1.636 | [`../03-arti-dan-bukti/verifikasi-tr-multi-sense.md`](../03-arti-dan-bukti/verifikasi-tr-multi-sense.md) |
-| Melayu | 1.512 | [`../03-arti-dan-bukti/verifikasi-malay.md`](../03-arti-dan-bukti/verifikasi-malay.md) |
-| Vietnam | 1.007 | [`../03-arti-dan-bukti/verifikasi-vietnamese-multi-sense.md`](../03-arti-dan-bukti/verifikasi-vietnamese-multi-sense.md) |
-| Tagalog | 955 | [`../03-arti-dan-bukti/verifikasi-tagalog-multi-sense.md`](../03-arti-dan-bukti/verifikasi-tagalog-multi-sense.md) |
-| Arab | 505 | [`../03-arti-dan-bukti/verifikasi-ar-multi-sense.md`](../03-arti-dan-bukti/verifikasi-ar-multi-sense.md) |
-
-Plus **100 kata multi-sense Thai Tier-1** terkurasi:
-[`../03-arti-dan-bukti/verifikasi-thai.md`](../03-arti-dan-bukti/verifikasi-thai.md).
+Daftar multi-sense per bahasa pernah berdiri sendiri (`verifikasi-*-multi-sense.md`).
+Aturan rumah: daftar isian **digabung satu file per bahasa** — kini semua ada di
+[`../03-arti-dan-bukti/verifikasi-<lang>.md`](../03-arti-dan-bukti/README.md)
+(vietnamese · tagalog · malay · thai · japanese). Baris Turki & Arab dibuang saat
+bahasa itu keluar lingkup. Laporan cakupan:
+[`laporan-cakupan.md`](../../hasil/bench-kamus/laporan-cakupan.md).
 
 ## 3. Format keputusan (satu baris per kata)
 
@@ -567,4 +559,4 @@ Plus **100 kata multi-sense Thai Tier-1** terkurasi:
 1. **Jangan mengarang** — tidak yakin → biarkan kosong, jangan diisi.
 2. Setiap keputusan punya **sumber** (penutur asli / operator / referensi).
 3. Angka dampak: isi daftar Tier-1 menutup 47–96% token lirik
-   (lihat [`../05-perluasan-frekuensi/laporan-cakupan.md`](../05-perluasan-frekuensi/laporan-cakupan.md)).
+   (lihat [`../../hasil/bench-kamus/laporan-cakupan.md`](../../hasil/bench-kamus/laporan-cakupan.md)).
