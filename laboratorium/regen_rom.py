@@ -3,7 +3,7 @@
 Hanya bahasa non-Latin (th ja zh ru ko ar hi); bahasa Latin tetap '—' (identik/utuh).
 Baris yang Arti/Frek-nya TIDAK disentuh. Pakai: python regen_rom.py [--dry]"""
 import io, os, re, sys, unicodedata
-sys.path.insert(0, "C:/Users/STAR Corps/Documents/frasa")
+sys.path.insert(0, "C:/Users/STAR Corps/Documents/frasa/mesin")
 from romanisasi import _romanize_local
 
 K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/01-kata"
@@ -12,7 +12,7 @@ LATIN = {"indonesian", "malay", "tagalog", "vietnamese", "turkish",
 DRY = "--dry" in sys.argv
 norm = lambda w: unicodedata.normalize("NFC", w).strip()
 
-for nama in ("thai", "japanese", "chinese", "russian", "korean", "arabic", "hindi"):
+for nama in ("thai", "japanese", "chinese", "russian", "korean", "khmer", "lao", "burmese"):
     n_ubah = n_baris = 0
     for f in sorted(os.listdir(K1)):
         if not re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
