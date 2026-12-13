@@ -1,0 +1,60 @@
+{{Swadesh list family|zhx|cmn|yue|hak|nan-hbl|cdo|wuu|hsn}} Sinitic languages are alternatively known as Chinese dialects.
+
+== Presentation ==
+
+{{Swadesh list presentation}}
+
+{| class="wikitable defaultcenter"
+|-
+!!scope="col" style="width: 300px;" | Part 1
+!!scope="col" style="width: 300px;" | Part 2
+!!scope="col" style="width: 300px;" | Part 3
+|-
+|style="text-align:center;"| 1-91
+|style="text-align:center;"| [[/Part 2|92-146]]
+|style="text-align:center;"| [[/Part 3|147-207]]
+|-
+|}
+
+== List ==
+The following varieties that are referenced are listed below. Please refer to their respective pages for more information.
+* [[w:Mandarin|Mandarin]]:
+** '''[[w:Standard Mandarin|Standard Mandarin]]''' ({{m|zh|普通話|tr=-}}) ([[w:Pinyin|Pinyin]])
+** [[w:Southwestern Mandarin|Southwestern]]: '''[[w:Sichuanese dialect|Sichuanese]]''' ({{m|zh|四川話|tr=-}}) ([[w:Sichuanese Pinyin|Sichuanese Pinyin]])
+** [[w:Jianghuai Mandarin|Jianghuai]]: '''[[w:Nanjing dialect|Nanjingnese]]''' ({{m|zh|南京話|tr=-}}) ([[w:zh:南京話拉丁化方案#輸入法方案|Langjin Pinin]])
+* [[w:Yue Chinese|Yue]]:
+** '''[[w:Cantonese|Cantonese]]''' ({{m|zh|廣州話|tr=-}}) ([[w:Jyutping|Jyutping]])
+* [[w:Hakka Chinese|Hakka]]:
+** '''[[w:zh:粵台片|Yuetai Hakka]]''' ({{m|zh|粵台客家話|tr=-}}) (includes [[w:Meixian dialect|Moiyannese]] ({{m|zh|梅縣話|tr=-}}) and [[w:Sixian dialect|Siyennese]] ({{m|zh|四縣話|tr=-}})) ([[w:Phak-fa-su|PFS]])
+* [[w:Min Chinese|Min]]:
+** [[w:Southern Min|Southern]]: '''[[w:Hokkien dialect|Hokkien]]''' ({{m|zh|泉漳話|tr=-}}) ([[w:Peh-oe-ji|POJ]])
+** [[w:Eastern Min|Eastern]]: '''[[w:Fuzhounese dialect|Hokchiu]]''' ({{m|zh|福州話|tr=-}})
+* [[w:Wu Chinese|Wu]]:
+** [[w:Taihu Wu|Northern]]: '''[[w:Shanghainese dialect|Shanghainese]]''' ({{m|zh|上海話|tr=-}}), '''[[w:Suzhounese dialect|Suzhounese]]''' ({{m|zh|蘇州話|tr=-}}) (both with [[w:Romanization of Wu Chinese|Wugniu]])
+* [[w:Xiang Chinese|Xiang]]:
+** [[w:New Xiang|New]]: '''[[w:Changshanese dialect|Changshanese]]''' ({{m|zh|長沙話|tr=-}})
+
+{{Swadesh list auto|cmn|cmn|cmn|yue|hak|nan-hbl|cdo|wuu|wuu|hsn|var2=Sichuanese|var3=Nanjingnese|var9=Suzhounese|to=91}}
+
+{| class="wikitable defaultcenter"
+|-
+!!scope="col" style="width: 300px;" | Part 1
+!!scope="col" style="width: 300px;" | Part 2
+!!scope="col" style="width: 300px;" | Part 3
+|-
+|style="text-align:center;"| 1-91
+|style="text-align:center;"| [[/Part 2|92-146]]
+|style="text-align:center;"| [[/Part 3|147-207]]
+|-
+|}
+
+== See also ==
+* [[Appendix:Mandarin Swadesh lists]]
+* [[Appendix:Cantonese Swadesh list]]
+* [[Appendix:Hakka Swadesh list]]
+* [[Appendix:Min Swadesh lists]]
+* [[Appendix:Wu Swadesh lists]]
+* [[Appendix:Gan Swadesh list]]
+* [[Appendix:Xiang Swadesh list]]
+
+{{Swadesh lists}}

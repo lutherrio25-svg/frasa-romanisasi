@@ -5145,6 +5145,7 @@ baka-sakali	999999
 bakahan	27750
 bakakeng	999999
 bakal	1576
+bakal na asero	999999
 bakal na kalooban	999999
 bakal ng kabayo	999999
 bakalaw	999999
@@ -11833,6 +11834,7 @@ dorothy	999999
 dos	3484
 dos-por-dos	999999
 dose	8157
+dosen	999999
 dosena	25771
 dosenang	7597
 dosis	6216
@@ -20807,6 +20809,7 @@ kalimbahin	999999
 kalimbahin-lihim	999999
 kalimitan	7759
 kalimitang	8309
+kalimot	999999
 kalimutan	1923
 kalimutang	12892
 kalinangan	9660
@@ -46073,6 +46076,7 @@ silya	12234
 silya elektrika	999999
 silyeriya	999999
 silyerya	999999
+silyo	999999
 sim	6295
 sima	28583
 simabahan	21876

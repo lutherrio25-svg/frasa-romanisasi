@@ -1,0 +1,1779 @@
+{{Swadesh list family|jpx|jpx-pro|ojp|ja|jpx-hcj|jpx-ryu-pro|kzg|xug|ryn|ryu|okn|ams|tkn|mvi|rys|yoi|yox}}
+
+{| class="wikitable" style="text-align:center; width:100%;"
+|-
+| <big>'''Part I'''</big>
+! <big>[[/Part II|Part II]]</big>
+! <big>[[/Part III|Part III]]</big>
+|-
+| '''1-91'''
+![[/Part II|92-146]]
+![[/Part III|147-207]]
+|-
+|}
+
+==Lists==
+{| border="1" cellspacing="0" class="wikitable" style="font-size: 85%"
+!i=No| No.
+!c=en|  [[English]]
+!c=jpx-pro|  [[Proto-Japonic]]
+!c=ja|  [[Japanese]]
+!c=ojp-eas|  [[Eastern Old Japanese]]
+!c=jpx-hcj|  [[Hachijō]]
+!c=jpx-ryu-pro|  [[Proto-Ryukyuan]]
+!c=kzg|  [[Kikai]]
+!c=xug|  [[Kunigami]]
+!c=mvi|  [[Miyako]]
+!c=ryn|  [[Northern Amami Ōshima]]
+!c=ryu|  [[Okinawan]]
+!c=okn|  [[Okinoerabu]]
+!c=ams|  [[Southern Amami Ōshima]]
+!c=tkn|  [[Tokunoshima]]
+!c=rys|  [[Yaeyama]]
+!c=yoi|  [[Yonaguni]]
+!c=yox|  [[Yoron]]
+|-
+|i=No| 1
+|c=en| [[I]]
+|c=jpx-pro| {{l|jpx-pro|*a}}, {{l|jpx-pro|*wa}}
+|c=ja| {{l|ja|我|tr=あ, a}}, {{l|ja|我|tr=わ, wa}}, {{l|ja|わたし|tr=わたし, watashi}}, {{l|ja|俺|tr=おれ, ore}}, {{l|ja|我|tr=われ, ware}}, {{l|ja|僕|tr=ぼく, boku}}, {{l|ja|儂|tr=わし, washi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|我|tr=あい, ai, あれ, are, わい, wai, われ, ware}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*wanu}}
+|c=kzg| {{l|kzg|我ん|tr=わん, wan}}
+|c=xug| {{l|xug|我ぬー|tr=わぬー, wanū}}
+|c=mvi| {{l|mvi|我ん|tr=ばん, ban}}
+|c=ryn| {{l|ryn|我ん|tr=わん, wan}}
+|c=ryu| {{l|ryu|我ん|tr=わん, wan}}
+|c=okn| {{l|okn|我ん|tr=わぬ, wanu}}
+|c=ams| {{l|ams|我ん|tr=わん, wan}}
+|c=tkn| {{l|tkn|我ん|tr=わん, wan}}
+|c=rys| {{l|rys|我ぬ|tr=ばぬ, banu}}
+|c=yoi| {{l|yoi|我ぬ|tr=あぬ, anu}}
+|c=yox| {{l|yox|我|tr=わぬ, wanu}}
+|-
+|i=No| 2
+|c=en| [[you]]<br><small>(singular)</small>
+|c=jpx-pro| {{l|jpx-pro|*u}}, {{l|jpx-pro|*o}}
+|c=ja| {{l|ja|あなた|tr=anata}}, {{l|ja|おまえ|tr=omae}}, {{l|ja|きみ|tr=kimi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|うな|tr=うな, una}}, {{l|jpx-hcj|うぬ|tr=うぬ, unu}}, {{l|jpx-hcj|御前|tr=おめー, omē}}
+|c=jpx-ryu-pro|{{l|jpx-ryu-pro|*uya}}, {{l|jpx-ryu-pro|*ura}}
+|c=kzg| {{l|kzg|だー|tr=dā}}
+|c=xug| {{l|xug|っやー|tr='yā}}, {{l|xug|うんじゅ|tr=unju}}
+|c=mvi| {{l|mvi|っゔぁ|tr=vva}}
+|c=ryn| {{l|ryn|っやー|tr='yā}}
+|c=ryu| {{l|ryu|っやー|tr='yā}}, {{l|ryu|うんじゅ|tr=unju}}
+|c=okn| {{l|okn|うら|tr=ura}}
+|c=ams| {{l|ams|うら|tr=ura}}
+|c=tkn| {{l|tkn|っやー|tr='yā}}
+|c=rys| {{l|rys|わー|tr=wā}}
+|c=yoi| {{l|yoi|んだ|tr=nda}}
+|c=yox| {{l|yox|うら|tr=ura}}
+|-
+|i=No| 3
+|c=en| [[he]]
+|c=jpx-pro| {{l|jpx-pro|*ka}}
+|c=ja| {{l|ja|彼|tr=かれ, kare, あれ, are}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kare}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|ありー|tr=arī}}
+|c=mvi| {{l|mvi|かり|tr=kari}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|彼|tr=あり, ari}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|かり|tr=kari}}
+|c=yoi| {{l|yoi|かり|tr=kari}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 4
+|c=en| [[we]]
+|c=jpx-pro| {{l|jpx-pro|*wa}}, {{l|jpx-pro|*waya}}
+|c=ja| {{l|ja|我等|tr=warera}}, {{l|ja|私達|tr=watashitachi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*waya}}, {{l|jpx-ryu-pro|*wareta}}, {{l|jpx-ryu-pro|*wanuta}}
+|c=kzg| {{l|kzg|我きゃ|tr=わきゃ, wakya}}
+|c=xug| {{l|xug|我達|tr=わったー, wattā}}
+|c=mvi| {{l|mvi|我ん達|tr=ばんた, banta}}
+|c=ryn| {{l|ryn||我きゃ|tr=わきゃ, wakya}}
+|c=ryu| {{l|ryu|我達|tr=わったー, wattā}}
+|c=okn| {{l|okn|我きゃ|tr=わきゃ, wakya}}, {{l|okn|我ちゃ|tr=わちゃ, wacha}}
+|c=ams| {{l|ams|我きゃ|tr=わきゃ, wakya}}
+|c=tkn| {{l|tkn|我きゃ|tr=わきゃ, wakya}}
+|c=rys| {{l|rys|我ん達|tr=ばんだー, bandā}}
+|c=yoi| {{l|yoi|我|tr=ばぬ, banu}}, {{l|yoi|我ん達|tr=ばんた, banta}}
+|c=yox| {{l|yox|我ちゃ|tr=わちゃ, wacha}}
+|-
+|i=No| 5
+|c=en| [[you]] (plural)
+|c=jpx-pro| {{l|jpx-pro|*uya}}, {{l|jpx-pro|*ura}}
+|c=ja| {{l|ja|貴方達|tr=あなたたち, anatatachi}}, {{l|ja|きみたち|tr=kimitachi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|うらら|tr=うらら, urara}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*eta}}, {{l|jpx-ryu-pro|*urata}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|なったー|tr=nattā}}, {{l|xug|いったー|tr=ittā}}
+|c=mvi| {{l|mvi|っゔぁた|tr=vvata}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|なったー|tr=nattā}}, {{l|ryu|いったー|tr=ittā}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|わだー|tr=wadā}}
+|c=yoi| {{l|yoi|んでぃ|tr=ndi}}, {{l|yoi|んでぃんた|tr=ndinta}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 6
+|c=en| [[they]]
+|c=jpx-pro| {{l|jpx-pro|*kata}}
+|c=ja| {{l|ja|彼等|tr=karera}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kareta}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|ありったー|tr=arittā}}
+|c=mvi| {{l|mvi|かいた|tr=kaita}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|彼達|tr=あったー, attā}}, {{l|ryu|うったー|tr=uttā}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|かりったー|tr=karittā}}
+|c=yoi| {{l|yoi|かんたち|tr=kantati}}, {{l|yoi|うんたち|tr=untati}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 7
+|c=en| [[this]]
+|c=jpx-pro| {{l|jpx-pro|*kə}}
+|c=ja| {{l|ja|これ|tr=kore}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn|くりぃ|tr=kurï}}
+|c=ryu| {{l|ryu|くり|tr=kuri}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox|ふり|tr=furi}}
+|-
+|i=No| 8
+|c=en| [[that]]
+|c=jpx-pro| {{l|jpx-pro|*ka}}, {{l|jpx-pro|*sə}}
+|c=ja| {{l|ja|あれ|tr=are}}, {{l|ja|それ|tr=sore}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kare}}, {{l|jpx-ryu-pro|*ore}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|あり|tr=ari}}, {{l|xug|うり|tr=uri}}
+|c=mvi| {{l|mvi|かり|tr=kari}}, {{l|mvi|うり|tr=uri}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|あり|tr=ari}}, {{l|ryu|うり|tr=uri}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|かり|tr=kari}}, {{l|rys|うり|tr=uri}}
+|c=yoi| {{l|yoi|かり|tr=kari}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 9
+|c=en| [[here]]
+|c=jpx-pro| {{l|jpx-pro|*kəkə}}
+|c=ja| {{l|ja|ここ|tr=koko}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*koma}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|ふまー|tr=fumā}}
+|c=mvi| {{l|mvi|くま|tr=kuma}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|くま|tr=kuma}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|くま|tr=kuma}}
+|c=yoi| {{l|yoi|くみ|tr=kumi}}
+|c=yox| {{l|yox|ふま|tr=fuma}}
+|-
+|i=No| 10
+|c=en| [[there]]
+|c=jpx-pro| {{l|jpx-pro|*səkə}}
+|c=ja| {{l|ja|そこ|tr=soko}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kama}}, {{l|jpx-ryu-pro|*ama}}, {{l|jpx-ryu-pro|*oma}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|あまー|tr=amā}}, {{l|xug|うまー|tr=umā}}
+|c=mvi| {{l|mvi|かま|tr=kama}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|あま|tr=ama}}, {{l|ryu|うま|tr=uma}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|かま|tr=kama}}, {{l|rys|うま|tr=uma}}
+|c=yoi| {{l|yoi|かま|tr=kama}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 11
+|c=en| [[who]]
+|c=jpx-pro| {{l|jpx-pro|*ta}}
+|c=ja| {{l|ja|誰|tr=dare}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*tare}}, {{l|jpx-ryu-pro|*taro}}
+|c=kzg| {{l|kzg|誰|tr=たる, taru}}
+|c=xug| {{l|xug|たるー|tr=tarū}}
+|c=mvi| {{l|mvi|誰|tr=たる, taru}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|誰|tr=たー, tā}}, {{l|ryu|たる|tr=taru}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|たー|tr=tā}}
+|c=yoi| {{l|yoi|誰|tr=たー, tā}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 12
+|c=en| [[what]]
+|c=jpx-pro| {{l|jpx-pro|*na}}, {{l|jpx-pro|*nə}}
+|c=ja| {{l|ja|何|tr=なに, nani}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|あん|tr=あん, an}}, {{l|jpx-hcj|あに|tr=あに, ani}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*nawo}}, {{l|jpx-ryu-pro|*nowo}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|ぬー|tr=nū}}
+|c=mvi| {{l|mvi|のー|tr=nō}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|何|tr=ぬー, nū}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|何|tr=のー, nō}}
+|c=yoi| {{l|yoi|ぬー|tr=nū}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 13
+|c=en| [[where]]
+|c=jpx-pro| {{l|jpx-pro|*entu}}
+|c=ja| {{l|ja|どこ|tr=doko}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*ezu}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|だー|tr=dā}}
+|c=mvi| {{l|mvi|んざ|tr=nza}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|まー|tr=mā}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|のー|tr=nō}}
+|c=yoi| {{l|yoi|んま|tr=nma}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 14
+|c=en| [[when]]
+|c=jpx-pro| {{l|jpx-pro|*Etu}}
+|c=ja| {{l|ja|何時|tr=いつ, itsu}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*etu}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|ひちー|tr=hichī}}
+|c=mvi| {{l|mvi|いつ|tr=itsï}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|いち|tr=ichi}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|いちぃ|tr=itsï}}
+|c=yoi| {{l|yoi|いち|tr=ichi}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 15
+|c=en| [[how]]
+|c=jpx-pro| {{l|jpx-pro|*eka}}, {{l|jpx-pro|*ika}}
+|c=ja| {{l|ja|如何|tr=どう, dō, いか, ika, いかが, ikaga}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*eka}}, {{l|jpx-ryu-pro|*ika}}
+|c=kzg| {{l|kzg|如何|tr=しゃ, sha, さ, sa}}, {{l|kzg|如何な|tr=いか゚な, ixana}}
+|c=xug| {{l|xug|如何|tr=ちゃー, chā}}
+|c=mvi| {{l|mvi|如何|tr=いきゃ, ikya}}
+|c=ryn| {{l|ryn|如何し|tr=いか゚し, ixashi}}
+|c=ryu| {{l|ryu|如何|tr=ちゃー, chā, いちゃ, icha}}, {{l|ryu|如何な|tr=いかな, ikana}}
+|c=okn| {{l|okn|如何|tr=いちゃ, icha, いきゃ, ikya}}
+|c=ams| {{l|ams|如何し|tr=いきゃし, ikyashi, いき゚ゃーし, ixyāshi}}
+|c=tkn| {{l|tkn|如何しぃ|tr=いかしぃ, ikasï}}
+|c=rys| {{l|rys|如何|tr=いきゃ, ikya}} {{l|rys|如何有ら|tr=いかーら, ikāra}}
+|c=yoi| {{l|yoi|如何|tr=いが, iga}}, {{l|yoi|如何な|tr=ikana}}
+|c=yox| {{l|yox|如何|tr=いちゃー, ichā}}
+|-
+|i=No| 16
+|c=en| [[not]]
+|c=jpx-pro| {{l|jpx-pro|*na}}, {{l|jpx-pro|*nu}}
+|c=ja| {{l|ja|無い|tr=nai}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|ねー|tr=ねー, nē}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*nu}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|ねーぬ|tr=nēnu}}
+|c=mvi| {{l|mvi|にゃーん|tr=nyān}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|ねーん|tr=nēn}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|ねーぬ|tr=nēnu}}
+|c=yoi| {{l|yoi|みぬん|tr=minun}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 17
+|c=en| [[all]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|全て|tr=すべて, subete}}, {{l|ja|皆|tr=みな, mina}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|むる|tr=muru}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi|ぶる|tr=buru}}, {{l|yoi|ぶーる|tr=būru}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 18
+|c=en| [[many]]
+|c=jpx-pro| {{l|jpx-pro|*əpə}}
+|c=ja| {{l|ja|多い|tr=おおい, ōi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|多さん|tr=うふさん, ufusan}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 19
+|c=en| [[some]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|少し|tr=すこし, sukoshi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 20
+|c=en| [[few]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|少ない|tr=すくない, sukunai}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 21
+|c=en| [[other]]
+|c=jpx-pro| {{l|jpx-pro|*poka}}, {{l|jpx-pro|*pəka}}
+|c=ja| {{l|ja|他|tr=ほか, hoka}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*poka}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|他|tr=ふかー, fukā}}
+|c=mvi| {{l|mvi|他|tr=ぷか, puka}}
+|c=ryn| {{l|ryn|他|tr=ほか゚, hoxa}}
+|c=ryu| {{l|ryu|他|tr=ふか, fuka}}
+|c=okn| {{l|okn|他|tr=ふかー, fukā}}
+|c=ams| {{l|ams|他|tr=ふか, fka}}
+|c=tkn| {{l|tkn|他|tr=ふか, fuka}}
+|c=rys| {{l|rys|他|tr=ふか, fuka}}
+|c=yoi| {{l|yoi|他|tr=ふが, fuga}}
+|c=yox| {{l|yox|他|tr=ふか, fuka}}
+|-
+|i=No| 22
+|c=en| [[one]]
+|c=jpx-pro| {{l|jpx-pro|*pitə}}
+|c=ja| {{l|ja|一|tr=ひと, hito, いち, ichi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pito}}, {{l|jpx-ryu-pro|*pite}}
+|c=kzg| {{l|kzg|一|tr=てぃー, tī}}
+|c=xug| {{l|xug|一|tr=てぃー, t'ī}}
+|c=mvi| {{l|mvi|一|tr=ぴぃとぅ, psïtu, ぴぃてぃ, psïti}}
+|c=ryn| {{l|ryn|一|tr=てぃ, t'ï, てぃー, t'ïï}}, 
+|c=ryu| {{l|ryu|一|tr=てぃー, tī}}
+|c=okn| {{l|okn|一|tr=てぃー, tī}}
+|c=ams| {{l|ams|一|tr=てぃ, t'ï}}
+|c=tkn| {{l|tkn|一|tr=てぃー, t'ïï, てぃー, tī}}
+|c=rys| {{l|rys|一|tr=ぴぃてぃ, pïti}}
+|c=yoi| {{l|yoi|一|tr=っとぅ, ttu}}
+|c=yox| {{l|yox|一|tr=てぃー, tī}}
+|-
+|i=No| 23
+|c=en| [[two]]
+|c=jpx-pro| {{l|jpx-pro|*puta}}
+|c=ja| {{l|ja|二|tr=ふた, futa, に, ni}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*puta}}
+|c=kzg| {{l|kzg|二|tr=たー, tā}}
+|c=xug| {{l|xug|二|tr=たー, tā}}
+|c=mvi| {{l|mvi|二|tr=ふた, futa}}
+|c=ryn| {{l|ryn|二|tr=たー, tā}}
+|c=ryu| {{l|ryu|二|tr=たー, tā}}
+|c=okn| {{l|okn|二|tr=たー, tā}}
+|c=ams| {{l|ams|二|tr=た, ta}}
+|c=tkn| {{l|tkn|二|tr=たー, tā}}
+|c=rys| {{l|rys|二|tr=ふたー, futā}}
+|c=yoi| {{l|yoi|二|tr=ったー, ttā}}
+|c=yox| {{l|yox|二|tr=たー, tā}}
+|-
+|i=No| 24
+|c=en| [[three]]
+|c=jpx-pro| {{l|jpx-pro|*mi}}
+|c=ja| {{l|ja|三|tr=み, mi, san, さん}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*mi}}
+|c=kzg| {{l|kzg|三|tr=みー, mī}}
+|c=xug| {{l|xug|三|tr=みー, mī}}
+|c=mvi| {{l|mvi|三|tr=みー, mī}}
+|c=ryn| {{l|ryn|三|tr=みー, mī}}
+|c=ryu| {{l|ryu|三|tr=みー, mī}}
+|c=okn| {{l|okn|三|tr=みー, mī}}
+|c=ams| {{l|ams|三|tr=みー, mī}}
+|c=tkn| {{l|tkn|三|tr=みー, mī}}
+|c=rys| {{l|rys|三|tr=みー, mī}}
+|c=yoi| {{l|yoi|三|tr=みー, mī}}
+|c=yox| {{l|yox|三|tr=みー, mī}}
+|-
+|i=No| 25
+|c=en| [[four]]
+|c=jpx-pro| {{l|jpx-pro|*yə}}
+|c=ja| {{l|ja|四|tr=よ, yo, し, shi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*yo}}
+|c=kzg| {{l|kzg|四|tr=ゆー, yū}}
+|c=xug| {{l|xug|四|tr=ゆー, yū}}
+|c=mvi| {{l|mvi|四|tr=ゆー, yū}}
+|c=ryn| {{l|ryn|四|tr=ゆー, yū}}
+|c=ryu| {{l|ryu|四|tr=ゆー, yū}}
+|c=okn| {{l|okn|四|tr=ゆー, yū}}
+|c=ams| {{l|ams|四|tr=ゆー, yū}}
+|c=tkn| {{l|tkn|四|tr=ゆー, yū}}
+|c=rys| {{l|rys|四|tr=ゆー, yū}}
+|c=yoi| {{l|yoi|四|tr=どぅー, dū}}
+|c=yox| {{l|yox|四|tr=ゆー, yū}}
+|-
+|i=No| 26
+|c=en| [[five]]
+|c=jpx-pro| {{l|jpx-pro|*itu}}, {{l|jpx-pro|*etu}}
+|c=ja| {{l|ja|五|tr=いつ, itsu, ご, go}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*etu}}
+|c=kzg| {{l|kzg|五|tr=いつ, itsu}}
+|c=xug| {{l|xug|五|tr=ひち, hichi}}
+|c=mvi| {{l|mvi|五|tr=いつぃ, itsï}}
+|c=ryn| {{l|ryn|五|tr=いつぃ, itsï}}
+|c=ryu| {{l|ryu|五|tr=いち, ichi}}
+|c=okn| {{l|okn|五|tr=いち, ichi}}
+|c=ams| {{l|ams|五|tr=いてぃ, itï}}
+|c=tkn| {{l|tkn|五|tr=いつぃ, itsï}}
+|c=rys| {{l|rys|五|tr=いつぃ, itsï}}
+|c=yoi| {{l|yoi|五|tr=いち, ichi}}
+|c=yox| {{l|yox|五|tr=いち, ichi}}
+|-
+|i=No| 27
+|c=en| [[big]]
+|c=jpx-pro| {{l|jpx-pro|*əpə}}
+|c=ja| {{l|ja|大きい|tr=おおきい, ōkii}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|ぼーきゃ|tr=ぼーきゃ, bōkya}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*opo}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi|うぷ|tr=upu}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|まぎさん|tr=magisan}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 28
+|c=en| [[long]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|長い|tr=ながい, nagai}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|なぎゃー|tr=なぎゃー, nagyā}}, {{l|jpx-hcj|なげー|tr=なげー, nagē}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|長はん|tr=ながはん, nagahan}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 29
+|c=en| [[wide]]
+|c=jpx-pro| {{l|jpx-pro|*pirə}}
+|c=ja| {{l|ja|広い|tr=ひろい, hiroi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*piro}}
+|c=kzg| {{l|kzg|広さい|tr=ぴるさい, pirusai}}
+|c=xug| {{l|xug|広ーせん|tr=ぴるーせん, pirūsen}}, {{l|xug|広ーしぇん|tr=ぴるーしぇん, pirūshen}}
+|c=mvi| {{l|mvi|広|tr=ぴぃす, pïsu}}
+|c=ryn| {{l|ryn|広さり|tr=ひるさり, hirusari}}
+|c=ryu| {{l|ryu|広さん|tr=ふぃるさん, firusan}}
+|c=okn| {{l|okn|広さん|tr=ひゅーさん, hyūsan}}
+|c=ams| {{l|ams|広さむっ|tr=ひりゅさむっ, hiryusam}}
+|c=tkn| {{l|tkn|広あい|tr=ふぃろあい, fïroai}}
+|c=rys| {{l|rys|広さん|tr=ぴぃすさん, pïsusan}}
+|c=yoi| {{l|yoi|広ん|tr=つゎん, tswan}}
+|c=yox| {{l|yox|広さん|tr=ぴゅーさん, pyūsan}}
+|-
+|i=No| 30
+|c=en| [[thick]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|厚い|tr=あつい, atsui}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 31
+|c=en| [[heavy]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|重い|tr=おもい, omoi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 32
+|c=en| [[small]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|小さい|tr=ちいさい, chīsai}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|ねっこきゃ|tr=ねっこきゃ, nekkokya}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 33
+|c=en| [[short]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|短い|tr=みじかい, mijikai}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 34
+|c=en| [[narrow]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|狭い|tr=せまい, semai}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 35
+|c=en| [[thin]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|細い|tr=ほそい, hosoi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 36
+|c=en| [[woman]]
+|c=jpx-pro| {{l|jpx-pro|*womina}}
+|c=ja| {{l|ja|女|tr=おんな, onna}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|おんなご|tr=おんなご, onnago}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|女子|tr=ゐなぐ, winagu}}
+|c=okn| {{l|okn|女子|tr=をぅなぐ, wunagu, いぃなぐ, yinagu}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi|女ぬ子|tr=みぬか゚, minunga}}
+|c=yox| {{l|yox|女子|tr=ふなぐ, funagu, をぅなぐ, wunagu}}
+|-
+|i=No| 37
+|c=en| [[man]] <small>(adult male)</small>
+|c=jpx-pro| {{l|jpx-pro|*wotoko}}
+|c=ja| {{l|ja|男|tr=おとこ, otoko}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|おのこご|tr=おのこご, onokogo}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|男|tr=いけが, ikega, うんが, unga}}
+|c=mvi| {{l|mvi|びきどぅん|tr=bikidun}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|男|tr=ゐきが, wikiga, ゆきが, yukiga}}
+|c=okn| {{l|okn|男|tr=いぃんが, yinga}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi|男|tr=びんが, binga}}
+|c=yox| {{l|yox|男|tr=をぅいが, wuiga}}
+|-
+|i=No| 38
+|c=en| [[man]] <small>(human being)</small>
+|c=jpx-pro| {{l|jpx-pro|*pitə}}
+|c=ja| {{l|ja|人|tr=ひと, hito}}, {{l|ja|人間|tr=にんげん, ningen}}
+|c=ojp-eas| {{l|ojp-eas|pito}}
+|c=jpx-hcj| {{l|jpx-hcj|人|tr=しと, shito}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pito}}
+|c=kzg| {{l|kzg|人|tr=っちゅ, tchu}}
+|c=xug| {{l|xug|人|tr=ちゅー, chū}}
+|c=mvi| {{l|mvi|人|tr=ぴぃとぅ, psïtu}}
+|c=ryn| {{l|ryn|人|tr=ちゅー, chū}}
+|c=ryu| {{l|ryu|人|tr=っちゅ, tchu}}
+|c=okn| {{l|okn|人|tr=ちゅー, chū}}
+|c=ams| {{l|ams|人|tr=ちゅー, ch'ū}}
+|c=tkn| {{l|tkn|人|tr=ちゅー, chū}}
+|c=rys| {{l|rys|人|tr=ぴぃとぅ, pïtu}}
+|c=yoi| {{l|yoi|人|tr=っとぅ, ttu}}
+|c=yox| {{l|yox|人|tr=ぴちゅ, pichu}}
+|-
+|i=No| 39
+|c=en| [[child]] <small>(youth)</small>
+|c=jpx-pro| {{l|jpx-pro|*ko}}, {{l|jpx-pro|*kwa}}
+|c=ja| {{l|ja|子供|tr=こども, kodomo}}, {{l|ja|子|tr=こ, ko}}, {{l|ja|童|tr=わらべ, warabe}}
+|c=ojp-eas| {{l|ojp-eas|kwo}}
+|c=jpx-hcj| {{l|jpx-hcj|子|tr=こ, ko}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 40
+|c=en| [[wife]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|妻|tr=つま, tsuma}}, {{l|ja|嫁|tr=よめ, yome}}
+|c=ojp-eas| {{l|ojp-eas|mi}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi|嫁|tr=ゆみ, yumi}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|刀自|tr=とぅじ, tuji}}, {{l|ryu|嫁|tr=ゆみ, yumi}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|嫁|tr=ゆみ, yumi}}
+|c=yoi| {{l|yoi|嫁|tr=どぅみ, dumi}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 41
+|c=en| [[husband]]
+|c=jpx-pro| {{l|jpx-pro|*woputə}}, {{l|jpx-pro|*wopitə}}
+|c=ja| {{l|ja|夫|tr=おっと, otto}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*wotto}}
+|c=kzg| {{l|kzg|夫|tr=をぅとぅ, wutu}}
+|c=xug| {{l|xug|夫|tr=をぅとぅー, wutū, をぅっとぅー, wuttū}}
+|c=mvi| {{l|mvi|夫|tr=ぶとぅ, butu}}
+|c=ryn| {{l|ryn|夫|tr=をぅとﾟぅ, wuθu}}
+|c=ryu| {{l|ryu|夫|tr=をぅとぅ, wutu}}
+|c=okn| {{l|okn|夫|tr=をぅとぅ, wutu}}
+|c=ams| {{l|ams|夫|tr=をぅとぅ, wutu}}
+|c=tkn| {{l|tkn|夫|tr=をぅとぅ, wutu}}
+|c=rys| {{l|rys|夫|tr=ぶどぅ, budu}}
+|c=yoi| {{l|yoi|夫|tr=ぶとぅ, butu}}
+|c=yox| {{l|yox|夫|tr=をぅとぅ, wutu}}
+|-
+|i=No| 42
+|c=en| [[mother]]
+|c=jpx-pro| {{l|jpx-pro|*papa}}
+|c=ja| {{l|ja|母|tr=はは, haha}}
+|c=ojp-eas| {{l|ojp-eas|omo}}, {{l|ojp-eas|papa}}
+|c=jpx-hcj| {{l|jpx-hcj|うんま|tr=うんま, unma}}, {{l|jpx-hcj|ほーど|tr=ほーど, hōdo}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*papa}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|あっぱ|tr=appa}}
+|c=yoi| {{l|yoi|あぶた|tr=abuta}}, {{l|yoi|あぶだ|tr=abuda}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 43
+|c=en| [[father]]
+|c=jpx-pro| {{l|jpx-pro|*titi}}
+|c=ja| {{l|ja|父|tr=ちち, chichi}}
+|c=ojp-eas| {{l|ojp-eas|toti}}, {{l|ojp-eas|titi}}
+|c=jpx-hcj| {{l|jpx-hcj|ととう|tr=ととう, totō}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*titi}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|すー|tr=sū}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|すー|tr=sū}}, {{l|ryu|たーりー|tr=tārī}}
+|c=okn| {{l|okn|あちゃ|tr=acha}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|あーや|tr=āya}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox|あちゃ|tr=acha}}
+|-
+|i=No| 44
+|c=en| [[animal]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|動物|tr=どうぶつ, dōbutsu}}, {{l|ja|獣|tr=けもの, kemono}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 45
+|c=en| [[fish]]
+|c=jpx-pro| {{l|jpx-pro|*iwo}}, {{l|jpx-pro|*uwo}}
+|c=ja| {{l|ja|魚|tr=うお, uo, さかな, sakana}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|よ|tr=よ, yo}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*io}}
+|c=kzg| {{l|kzg||tr=いゆ, iyu}}
+|c=xug| {{l|xug|魚|tr=っゆー, 'yū}}
+|c=mvi| {{l|mvi||tr=っず, zzu}}
+|c=ryn| {{l|ryn||tr=っゆ, 'yu}}
+|c=ryu| {{l|ryu|魚|tr=いう, iu, いゆ, iyu}}
+|c=okn| {{l|okn||tr=っゆー, 'yū}}
+|c=ams| {{l|ams||tr=っゆー, 'yū}}
+|c=tkn| {{l|tkn||tr=っゆ, 'yu}}
+|c=rys| {{l|rys|魚|tr=いつぃ, itsï, いず, izu}}
+|c=yoi| {{l|yoi|魚|tr=いゆ, iyu}}
+|c=yox| {{l|yox|魚|tr=っゆー, 'yū}}
+|-
+|i=No| 46
+|c=en| [[bird]]
+|c=jpx-pro| {{l|jpx-pro|*təri}}
+|c=ja| {{l|ja|鳥|tr=とり, tori}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|鳥|tr=とり, tori}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*tori}}
+|c=kzg| {{l|kzg|鳥|tr=と゚ぅい, θui}}
+|c=xug| {{l|xug|鳥|tr=とぅい, thui}}
+|c=mvi| {{l|mvi|鳥|tr=とぅーず, tūz}}
+|c=ryn| {{l|ryn|鳥|tr=と゚ぅり, θuri}}
+|c=ryu| {{l|ryu|鳥|tr=とぅい, tui}}
+|c=okn| {{l|okn|鳥|tr=とぅい, tui}}
+|c=ams| {{l|ams|鳥|tr=とぅる, tur}}
+|c=tkn| {{l|tkn|鳥|tr=とぅい, tui}}
+|c=rys| {{l|rys|鳥|tr=とぅりぃ, turï}}
+|c=yoi| {{l|yoi|鳥|tr=とぅい, tui}}
+|c=yox| {{l|yox|鳥|tr=とぅい, tui}}
+|-
+|i=No| 47
+|c=en| [[dog]]
+|c=jpx-pro| {{l|jpx-pro|*enu}}
+|c=ja| {{l|ja|犬|tr=いぬ, inu}}
+|c=ojp-eas| {{l|ojp-eas|enu}}
+|c=jpx-hcj| {{l|jpx-hcj|犬め|tr=いぬめ, inume}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*enu}}
+|c=kzg| {{l|kzg|犬|tr=いん, in}}
+|c=xug| {{l|xug|犬|tr=いん, in}}
+|c=mvi| {{l|mvi|犬|tr=いん, in}}
+|c=ryn| {{l|ryn|犬|tr=いん, in}}
+|c=ryu| {{l|ryu|犬|tr=いん, in}}
+|c=okn| {{l|okn|犬|tr=いぬ, inu, いぬー, inū}}
+|c=ams| {{l|ams|犬|tr=いん, in}}
+|c=tkn| {{l|tkn|犬|tr=いん, in, いぃん, ïn}}
+|c=rys| {{l|rys|犬|tr=いん, in}}
+|c=yoi| {{l|yoi|犬|tr=いん, in, いぬ, inu}}
+|c=yox| {{l|yox|犬|tr=いぬ, inu}}
+|-
+|i=No| 48
+|c=en| [[louse]]
+|c=jpx-pro| {{l|jpx-pro|*sirami}}
+|c=ja| {{l|ja|虱|tr=しらみ, shirami}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|しゃんめ|tr=しゃんめ, shanme}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*sirami}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn|虱|tr=しらん, shiran}}
+|c=ryu| {{l|ryu|虱|tr=しらん, shiran}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi|虱|tr=つぁん, tsan}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 49
+|c=en| [[snake]]
+|c=jpx-pro| {{l|jpx-pro|*pemi}}, {{l|jpx-pro|*paymi}}
+|c=ja| {{l|ja|蛇|tr=へび, hebi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi|波布|tr=ぱゔ, pav}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|波布|tr=はぶ, habu}}
+|c=okn| {{l|okn|蛇|tr=ひび, hibi}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 50
+|c=en| [[worm]]
+|c=jpx-pro| {{l|jpx-pro|*musi}}, {{l|jpx-pro|*mosi}}
+|c=ja| {{l|ja|虫|tr=むし, mushi}}, {{l|ja|蚯蚓|tr=みみず, mimizu}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|めめずめ|tr=めめずめ, memezume}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*mosi}}
+|c=kzg| {{l|kzg|虫|tr=むし, mushi}}
+|c=xug| {{l|xug|虫|tr=むしー, mushī}}
+|c=mvi| {{l|mvi|虫|tr=むしぃ, musï}}
+|c=ryn| {{l|ryn|虫|tr=むし, mushi}}
+|c=ryu| {{l|ryu|虫|tr=むし, mushi}}
+|c=okn| {{l|okn|虫|tr=むしー, mushī}}, {{l|okn|蚯蚓|tr=みみじゃー, mimijā}}
+|c=ams| {{l|ams|虫|tr=むし, mush}}
+|c=tkn| {{l|tkn|虫|tr=むしぃ, musï}}
+|c=rys| {{l|rys|虫|tr=むしぃ, musï}}
+|c=yoi| {{l|yoi|虫|tr=むち, muchi}}
+|c=yox| {{l|yox|虫|tr=むし, mushi}}
+|-
+|i=No| 51
+|c=en| [[tree]]
+|c=jpx-pro| {{l|jpx-pro|*kəy}}
+|c=ja| {{l|ja|木|tr=き, ki}}
+|c=ojp-eas| {{l|ojp-eas|ke}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*ke}}
+|c=kzg| {{l|kzg|木|tr=き゚ー, xī, ひー, hī}}
+|c=xug| {{l|xug|木|tr=きー, khī}}
+|c=mvi| {{l|mvi|木|tr=きー, kī}}
+|c=ryn| {{l|ryn|木|tr=きぃ, kï, き゚ぃ, xï, き゚ぃー, xïï}}
+|c=ryu| {{l|ryu|木|tr=きー, kī}}
+|c=okn| {{l|okn|木|tr=ひー, hī}}
+|c=ams| {{l|ams|木|tr=きぃー, kɨɨ, き゚ぃー, xïï}}
+|c=tkn| {{l|tkn|木|tr=き゚ぃ, kï}}
+|c=rys| {{l|rys|木|tr=きー, kī}}
+|c=yoi| {{l|yoi|木|tr=きー, kī}}
+|c=yox| {{l|yox|木|tr=ひー, hī, しー, shī}}
+|-
+|i=No| 52
+|c=en| [[forest]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|森|tr=もり, mori}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 53
+|c=en| [[stick]]
+|c=jpx-pro| {{l|jpx-pro|*yenta}}
+|c=ja| {{l|ja|杖|tr=つえ, tsue}}, {{l|ja|枝|tr=えだ, eda}}
+|c=ojp-eas| {{l|ojp-eas|yante}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 54
+|c=en| [[fruit]]
+|c=jpx-pro| {{l|jpx-pro|*muy}}
+|c=ja| {{l|ja|果物|tr=くだもの, kudamono}}, {{l|ja|実|tr=み, mi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*mi}}
+|c=kzg| {{l|kzg|実|tr=みー, mī}}
+|c=xug| {{l|xug|実|tr=みー, mī}}
+|c=mvi| {{l|mvi|実|tr=む, m, みず, miz}}
+|c=ryn| {{l|ryn|実|tr=み, mi}}
+|c=ryu| {{l|ryu|生い|tr=ない, nai}}, {{l|ryu|生い物|tr=ないむん, naimun}}, {{l|ryu|実|tr=みー, mī}}
+|c=okn| {{l|okn|実|tr=みー, mī}}
+|c=ams| {{l|ams|実|tr=みー, mī}}
+|c=tkn| {{l|tkn|実|tr=み, mi, みー, mī}}
+|c=rys| {{l|rys|実|tr=みぃー, mïï}}
+|c=yoi| {{l|yoi|生い|tr=ない, nai}}, {{l|yoi|実|tr=みー, mī}}
+|c=yox| {{l|yox|実|tr=みー, mī}}
+|-
+|i=No| 55
+|c=en| [[seed]]
+|c=jpx-pro| {{l|jpx-pro|*tanay}}
+|c=ja| {{l|ja|種|tr=たね, tane}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*tane}}
+|c=kzg| {{l|kzg|種|tr=たﾟにぃ, θanï}}
+|c=xug| {{l|xug|種|tr=たにー, thanī}}
+|c=mvi| {{l|mvi|種|tr=たに, tani}}
+|c=ryn| {{l|ryn|種|tr=たﾟにぃ, θanï, たﾟね, θane}}
+|c=ryu| {{l|ryu|種|tr=たに, tani}}
+|c=okn| {{l|okn|種|tr=たﾟに, θani, たﾟにー, θanī}}
+|c=ams| {{l|ams|種|tr=たﾟにぃ, θanï}}
+|c=tkn| {{l|tkn|種|tr=たﾟにぃ, θanï}}
+|c=rys| {{l|rys|種|tr=たに, tani}}
+|c=yoi| {{l|yoi|種|tr=たに, tani}}
+|c=yox| {{l|yox|種|tr=たに, tani}}
+|-
+|i=No| 56
+|c=en| [[leaf]]
+|c=jpx-pro| {{l|jpx-pro|*pa}}
+|c=ja| {{l|ja|葉|tr=は, ha}}
+|c=ojp-eas| {{l|ojp-eas|pe}}
+|c=jpx-hcj| {{l|jpx-hcj|しば|tr=しば, shiba}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pa}}
+|c=kzg| {{l|kzg|葉|tr=ぱー, pā}}
+|c=xug| {{l|xug|葉|tr=ぱー, phā}}
+|c=mvi| {{l|mvi|葉|tr=ぱー, pā}}
+|c=ryn| {{l|ryn|葉|tr=はー, hā}}
+|c=ryu| {{l|ryu|葉|tr=ふぁー, fā}}
+|c=okn| {{l|okn|葉|tr=ふぁー, fā}}
+|c=ams| {{l|ams|葉|tr=ふぁー, fā}}
+|c=tkn| {{l|tkn|葉|tr=はー, hā}}
+|c=rys| {{l|rys|葉|tr=ぱー, pā}}
+|c=yoi| {{l|yoi|葉|tr=はー, hā}}
+|c=yox| {{l|yox|葉|tr=ぱー, pā}}
+|-
+|i=No| 57
+|c=en| [[root]]
+|c=jpx-pro| {{l|jpx-pro|*nay}}
+|c=ja| {{l|ja|根|tr=ね, ne}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn|根|tr=にー, nī}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 58
+|c=en| [[bark]] <small>(from tree)</small>
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|木肌|tr=きはだ, kihada}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 59
+|c=en| [[flower]]
+|c=jpx-pro| {{l|jpx-pro|*pana}}
+|c=ja| {{l|ja|花|tr=はな, hana}}
+|c=ojp-eas| {{l|ojp-eas|pana}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pana}}
+|c=kzg| {{l|kzg|花|tr=ぱな, pana}}
+|c=xug| {{l|xug|花|tr=ぱなー, phanā}}
+|c=mvi| {{l|mvi|花|tr=ぱな, pana}}
+|c=ryn| {{l|ryn|花|tr=はな, hana}}
+|c=ryu| {{l|ryu|花|tr=はな, hana}}
+|c=okn| {{l|okn|花|tr=はな, hana}}
+|c=ams| {{l|ams|花|tr=ふぁな, fana, はな, hana}}
+|c=tkn| {{l|tkn|花|tr=はな, hana}}
+|c=rys| {{l|rys|花|tr=ぱな, pana}}
+|c=yoi| {{l|yoi|花|tr=はな, hana}}
+|c=yox| {{l|yox|花|tr=ぱな, pana}}
+|-
+|i=No| 60
+|c=en| [[grass]]
+|c=jpx-pro| {{l|jpx-pro|*kusa}}
+|c=ja| {{l|ja|草|tr=くさ, kusa}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kusa}}
+|c=kzg| {{l|kzg|草|tr=くさ, kusa, っさ, ssa}}
+|c=xug| {{l|xug|草|tr=くさー, khusā}}
+|c=mvi| {{l|mvi|草|tr=ふさ, fusa}}
+|c=ryn| {{l|ryn|草|tr=くさ, kusa, く゚さ, xusa}}
+|c=ryu| {{l|ryu|草|tr=くさ, kusa}}
+|c=okn| {{l|okn|草|tr=くさ, kusa, くさー, kusā}}
+|c=ams| {{l|ams|草|tr=く゚さ, xsa}}
+|c=tkn| {{l|tkn|草|tr=くさ, kusa}}
+|c=rys| {{l|rys|草|tr=ふさ, fusa}}
+|c=yoi| {{l|yoi|草|tr=っつぁー, ttsā, っつぁ, ttsa}}
+|c=yox| {{l|yox|草|tr=くさ, kusa}}
+|-
+|i=No| 61
+|c=en| [[rope]]
+|c=jpx-pro| {{l|jpx-pro|*tuna}}, {{l|jpx-pro|*napa}}
+|c=ja| {{l|ja|綱|tr=つな, tsuna}}, {{l|ja|縄|tr=なわ, nawa}}, {{l|ja|紐|tr=ひも, himo}}
+|c=ojp-eas| {{l|ojp-eas|pimo}}
+|c=jpx-hcj| {{l|jpx-hcj|縄|tr=のー, nō}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*tuna}}
+|c=kzg| {{l|kzg|綱|tr=つな, cuna}}
+|c=xug| {{l|xug|綱|tr=ちなー, chinā}}
+|c=mvi| {{l|mvi|綱|tr=つぃな, tsïna}}
+|c=ryn| {{l|ryn|綱|tr=つぃな, tsïna}}
+|c=ryu| {{l|ryu|綱|tr=ちな, china}}
+|c=okn| {{l|okn|綱|tr=ちな, china}}, {{l|okn|縄|tr=なー, nā}}
+|c=ams| {{l|ams|綱|tr=て゚ぃな, θïna}}
+|c=tkn| {{l|tkn|綱|tr=つぃな, tsïna}}
+|c=rys| {{l|rys|綱|tr=つぃな, tsïna}}
+|c=yoi| {{l|yoi|綱|tr=んな, nna}}
+|c=yox| {{l|yox|綱|tr=ちな, china}}
+|-
+|i=No| 62
+|c=en| [[skin]]
+|c=jpx-pro| {{l|jpx-pro|*kapa}}
+|c=ja| {{l|ja|皮|tr=かわ, kawa}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|こうべ|tr=こうべ, koube}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kawa}}
+|c=kzg| {{l|kzg|皮|tr=はー, hā}}
+|c=xug| {{l|xug|皮|tr=はー, hā}}
+|c=mvi| {{l|mvi|皮|tr=かー, kā}}
+|c=ryn| {{l|ryn|皮|tr=こー, kō}}
+|c=ryu| {{l|ryu|皮|tr=かー, kā}}
+|c=okn| {{l|okn|皮|tr=ほー, hō}}
+|c=ams| {{l|ams|皮|tr=こー, kō}}
+|c=tkn| {{l|tkn|皮|tr=こ, ko, こー, kō}}
+|c=rys| {{l|rys|皮|tr=かー, kā}}
+|c=yoi| {{l|yoi|皮|tr=かー, kā}}
+|c=yox| {{l|yox|皮|tr=ほー, hō}}
+|-
+|i=No| 63
+|c=en| [[meat]]
+|c=jpx-pro| {{l|jpx-pro|*sisi}}
+|c=ja| {{l|ja|肉|tr=にく, niku, しし, shishi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*sisi}}
+|c=kzg| {{l|kzg|肉|tr=しん, shin, しし, shishi}}
+|c=xug| {{l|xug|肉|tr=しー, shī, ししー, shishī}}
+|c=mvi| {{l|mvi|肉|tr=すぃーすぃ, sïïsï}}
+|c=ryn| {{l|ryn|肉|tr=しし, shishi}}
+|c=ryu| {{l|ryu|肉|tr=しし, shishi}}
+|c=okn| {{l|okn|肉|tr=しし, shishi, しーしー, shīshī}}
+|c=ams| {{l|ams|肉|tr=しし, shishi}}
+|c=tkn| {{l|tkn|肉|tr=すぃすぃ, sïsï}}
+|c=rys| {{l|rys|肉|tr=すぃすぃ, sïsï}}
+|c=yoi| {{l|yoi|肉|tr=ちち, chichi}}
+|c=yox| {{l|yox|肉|tr=しし, shishi}}
+|-
+|i=No| 64
+|c=en| [[blood]]
+|c=jpx-pro| {{l|jpx-pro|*ti}}
+|c=ja| {{l|ja|血|tr=ち, chi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*ti}}
+|c=kzg| {{l|kzg|血|tr=ちー, chī}}
+|c=xug| {{l|xug|血|tr=ちー, chī}}
+|c=mvi| {{l|mvi|血|tr=つぃー, tsïï}}
+|c=ryn| {{l|ryn|血|tr=ち, chi}}
+|c=ryu| {{l|ryu|血|tr=ちー, chī}}
+|c=okn| {{l|okn|血|tr=ちー, chī}}
+|c=ams| {{l|ams|血|tr=ちー, chī}}
+|c=tkn| {{l|tkn|血|tr=ちー, chī}}
+|c=rys| {{l|rys|血|tr=つぃー, tsïï}}
+|c=yoi| {{l|yoi|血|tr=ちー, chī}}
+|c=yox| {{l|yox|血|tr=ちー, chī}}
+|-
+|i=No| 65
+|c=en| [[bone]]
+|c=jpx-pro| {{l|jpx-pro|*pənay}}, {{l|jpx-pro|*pone}}
+|c=ja| {{l|ja|骨|tr=ほね, hone}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pone}}
+|c=kzg| {{l|kzg|骨|tr=ふに, funi, ぷにぃ, punï}}
+|c=xug| {{l|xug|骨|tr=ふに, phuni, ふにー, phunī}}
+|c=mvi| {{l|mvi|骨|tr=ぷに, puni}}
+|c=ryn| {{l|ryn|骨|tr=ふに, funi, ふにぃ, funï}}
+|c=ryu| {{l|ryu|骨|tr=ふに, funi}}
+|c=okn| {{l|okn|骨|tr=ふに, funi}}
+|c=ams| {{l|ams|骨|tr=ふにぃ, funï}}
+|c=tkn| {{l|tkn|骨|tr=ふにぃ, funï}}
+|c=rys| {{l|rys|骨|tr=ぷに, puni}}
+|c=yoi| {{l|yoi|骨|tr=ふに, funi}}
+|c=yox| {{l|yox|骨|tr=ぷに, puni}}
+|-
+|i=No| 66
+|c=en| [[fat]]
+|c=jpx-pro| {{l|jpx-pro|*ampura}}
+|c=ja| {{l|ja|脂|tr=あぶら, abura}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*abura}}
+|c=kzg| {{l|kzg|脂|tr=あんば, anba}}
+|c=xug| {{l|xug|脂|tr=あんだ, anda}}
+|c=mvi| {{l|mvi|脂|tr=あっゔぁ, avva}}
+|c=ryn| {{l|ryn|脂|tr=あぶら, abura}}
+|c=ryu| {{l|ryu|脂|tr=あんだ, anda}}
+|c=okn| {{l|okn|脂|tr=あぶら, aura, あぶらー, aburā}}
+|c=ams| {{l|ams|脂|tr=あぷら, apra}}
+|c=tkn| {{l|tkn|脂|tr=あんば, anba}}
+|c=rys| {{l|rys|脂|tr=あば, aba}}
+|c=yoi| {{l|yoi|脂|tr=あんだ, anda}}
+|c=yox| {{l|yox|脂|tr=あぶら, abura}}
+|-
+|i=No| 67
+|c=en| [[egg]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|卵|tr=たまご, tamago}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi|とぅなか|tr=tunaka}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|くーが|tr=kūga}}
+|c=okn| {{l|okn|ふが|tr=fuga}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|こーま|tr=kōma}}
+|c=yoi| {{l|yoi|卵|tr=かいく゚, kaingu}}
+|c=yox| {{l|yox|ふが|tr=fuga}}
+|-
+|i=No| 68
+|c=en| [[horn]]
+|c=jpx-pro| {{l|jpx-pro|*tuno}}
+|c=ja| {{l|ja|角|tr=つの, tsuno}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*tuno}}
+|c=kzg| {{l|kzg|角|tr=とぅぬ, tunu}}
+|c=xug| {{l|xug|角|tr=ちぬー, chinū}}
+|c=mvi| {{l|mvi|角|tr=つぃぬ, tsïnu}}
+|c=ryn| {{l|ryn|角|tr=つぃの, tsïno}}
+|c=ryu| {{l|ryu|角|tr=ちぬ, chinu}}
+|c=okn| {{l|okn|角|tr=ちぬ, chinu}}
+|c=ams| {{l|ams|角|tr=とぃの, tïno}}
+|c=tkn| {{l|tkn|角|tr=つぃの, tsïno}}
+|c=rys| {{l|rys|角|tr=つぃぬ, tsïnu}}
+|c=yoi| {{l|yoi|角|tr=んぬん, nnun}}
+|c=yox| {{l|yox|角|tr=ちぬ, chinu}}
+|-
+|i=No| 69
+|c=en| [[tail]]
+|c=jpx-pro| {{l|jpx-pro|*wo}}
+|c=ja| {{l|ja|尾|tr=お, o}}, {{l|ja|尻尾|tr=しっぽ, shippo}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 70
+|c=en| [[feather]]
+|c=jpx-pro| {{l|jpx-pro|*panay}}
+|c=ja| {{l|ja|羽|tr=はね, hane}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pane}}
+|c=kzg| {{l|kzg|羽|tr=ぱにぃ, panï}}
+|c=xug| {{l|xug|羽|tr=ぱにー, phanī}}
+|c=mvi| {{l|mvi|羽|tr=ぱに, pani}}
+|c=ryn| {{l|ryn|羽|tr=はね, hane}}
+|c=ryu| {{l|ryu|羽|tr=はに, hani}}
+|c=okn| {{l|okn|羽|tr=はに, hani}}
+|c=ams| {{l|ams|羽|tr=はにぃ, hanï}}
+|c=tkn| {{l|tkn|羽|tr=はにぃ, hanï}}
+|c=rys| {{l|rys|羽|tr=ぱに, pani}}
+|c=yoi| {{l|yoi|羽|tr=はに, hani}}
+|c=yox| {{l|yox|羽|tr=ぱに, pani}}
+|-
+|i=No| 71
+|c=en| [[hair]]
+|c=jpx-pro| {{l|jpx-pro|*kay}}
+|c=ja| {{l|ja|髪|tr=かみ, kami}}, {{l|ja|毛|tr=け, ke}}, {{l|ja|髪の毛|tr=け, kaminoke}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|頭の毛|tr=つぶりのけ, tsuburinoke}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*ke}}
+|c=kzg| {{l|kzg|毛|tr=き゚, xïï}}
+|c=xug| {{l|xug|毛|tr=きー, khī}}
+|c=mvi| {{l|mvi|からず|tr=karazu}}, {{l|mvi|毛|tr=きー, kī}}
+|c=ryn| {{l|ryn|毛|tr=きぃ, kï, き゚ぃ, xï, き゚ぃー, xïï}}
+|c=ryu| {{l|ryu|からじ|tr=karaji}}, {{l|ryu|毛|tr=きー, kī}}
+|c=okn| {{l|okn|はらじ|tr=haraji}}, {{l|okn|毛|tr=ひー, hī}}
+|c=ams| {{l|ams|毛|tr=き゚ぃー, xïï}}
+|c=tkn| {{l|tkn|からーじ|tr=karāji}}, {{l|tkn|からずぃんけぃ|tr=karazïnkë}} <small>(Isenchou)</small> {{l|tkn|毛|tr=きぃー, kïï}}
+|c=rys| {{l|rys|毛|tr=きー, kī}}
+|c=yoi| {{l|yoi|からん|tr=karan}}, {{l|yoi|毛|tr=きー, kī}}
+|c=yox| {{l|yox|毛|tr=しー, shī}}
+|-
+|i=No| 72
+|c=en| [[head]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|頭|tr=あたま, atama, かしら, kashira, つぶり, tsuburi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|つぶり|tr=つぶり, tsuburi}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi|かなまㇲ゙|tr=kamanaz}}
+|c=ryn| {{l|ryn|頭|tr=つぃぶる, tsiburu}}
+|c=ryu| {{l|ryu|頭|tr=ちぶる, chiburu}}
+|c=okn| {{l|okn|頭|tr=ちぶる, chiburu}}
+|c=ams| {{l|ams|頭|tr=つぃぶる, tsiburu}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|頭|tr=つぶり, tsuburi, つぃぶる, tsiburu, つぃぶるぃ, tsiburi}}
+|c=yoi| {{l|yoi|みんぶる|tr=minburu}}
+|c=yox| {{l|yox|頭|tr=ちぶる, chiburu}}
+|-
+|i=No| 73
+|c=en| [[ear]]
+|c=jpx-pro| {{l|jpx-pro|*mimi}}
+|c=ja| {{l|ja|耳|tr=みみ, mimi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|耳|tr=めめ, meme, みみ, mimi}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*mimi}}
+|c=kzg| {{l|kzg|耳|tr=みみ, mimi}}
+|c=xug| {{l|xug|耳|tr=みみー, mimī}}
+|c=mvi| {{l|mvi|耳|tr=みむ, mim}}
+|c=ryn| {{l|ryn|耳|tr=みん, min}}
+|c=ryu| {{l|ryu|耳|tr=みん, min, みみ, mimi}}
+|c=okn| {{l|okn|耳|tr=みみ, mimi}}
+|c=ams| {{l|ams|耳|tr=みみ, mimi}}
+|c=tkn| {{l|tkn|耳|tr=みぃん, mïn, みん, min}}
+|c=rys| {{l|rys|耳|tr=みん, min}}
+|c=yoi| {{l|yoi|耳|tr=みん, min}}
+|c=yox| {{l|yox|耳|tr=みん, min}}
+|-
+|i=No| 74
+|c=en| [[eye]]
+|c=jpx-pro| {{l|jpx-pro|*may}}
+|c=ja| {{l|ja|目|tr=め, me}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|目|tr=め, me}}, {{l|jpx-hcj|まなこ|tr=まなこ, manako}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*me}}
+|c=kzg| {{l|kzg|目|tr=みー, mī, みぃー, mïï}}
+|c=xug| {{l|xug|目|tr=みー, mī}}
+|c=mvi| {{l|mvi|目|tr=みー, mī}}
+|c=ryn| {{l|ryn|目|tr=みぃー, mïï, みぃ, mï}}
+|c=ryu| {{l|ryu|目|tr=みー, mī}}
+|c=okn| {{l|okn|目|tr=みー, mī}}
+|c=ams| {{l|ams|目|tr=みぃー, mïï}}
+|c=tkn| {{l|tkn|目|tr=みぃー, mïï, みぃ, mï}}
+|c=rys| {{l|rys|目|tr=みー, mī}}
+|c=yoi| {{l|yoi|目|tr=みー, mī}}
+|c=yox| {{l|yox|目|tr=みー, mī}}
+|-
+|i=No| 75
+|c=en| [[nose]]
+|c=jpx-pro| {{l|jpx-pro|*pana}}
+|c=ja| {{l|ja|鼻|tr=はな, hana}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pana}}
+|c=kzg| {{l|kzg|鼻|tr=ぱな, pana}}
+|c=xug| {{l|xug|鼻|tr=ぱなー, phanā}}
+|c=mvi| {{l|mvi|鼻|tr=ぱな, pana}}
+|c=ryn| {{l|ryn|鼻|tr=はな, hana}}
+|c=ryu| {{l|ryu|鼻|tr=はな, hana}}
+|c=okn| {{l|okn|鼻|tr=はな, hana}}
+|c=ams| {{l|ams|鼻|tr=はな, hana}}
+|c=tkn| {{l|tkn|鼻|tr=はな, hana}}
+|c=rys| {{l|rys|鼻|tr=ぱな, pana}}
+|c=yoi| {{l|yoi|鼻ぶる|tr=はなぶる, hanaburu}}, {{l|yoi|鼻|tr=はな, hana}}
+|c=yox| {{l|yox|鼻|tr=ぱな, pana}}
+|-
+|i=No| 76
+|c=en| [[mouth]]
+|c=jpx-pro| {{l|jpx-pro|*kutuy}}
+|c=ja| {{l|ja|口|tr=くち, kuchi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|口|tr=くち, kuchi}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kuti}}
+|c=kzg| {{l|kzg|口|tr=くち, kuchi}}
+|c=xug| {{l|xug|口|tr=くちー, khuchī}}
+|c=mvi| {{l|mvi|口|tr=ふつ, futsu, ふつぃ, futsï}}
+|c=ryn| {{l|ryn|口|tr=く゚ち, xuchi, くち, kuchi}}
+|c=ryu| {{l|ryu|口|tr=くち, kuchi}}
+|c=okn| {{l|okn|口|tr=くち, kuchi, くちー, kuchī}}
+|c=ams| {{l|ams|口|tr=くち, k'uch}}
+|c=tkn| {{l|tkn|口|tr=くつぃ, kutsï}}
+|c=rys| {{l|rys|口|tr=ふつぃ, futsï}}
+|c=yoi| {{l|yoi|口|tr=ってぃ, tti, ってぃー, ttī}}
+|c=yox| {{l|yox|口|tr=くち, kuchi}}
+|-
+|i=No| 77
+|c=en| [[tooth]]
+|c=jpx-pro| {{l|jpx-pro|*pa}}
+|c=ja| {{l|ja|歯|tr=は, ha}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|ぬかば|tr=ぬかば, nukaba}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pa}}
+|c=kzg| {{l|kzg|歯|tr=ぱー, pā}}
+|c=xug| {{l|xug|歯|tr=ぱー, phā}}
+|c=mvi| {{l|mvi|歯|tr=ぱー, pā}}
+|c=ryn| {{l|ryn|歯|tr=はー, hā}}
+|c=ryu| {{l|ryu|歯|tr=はー, hā, ふぁー, fā}}
+|c=okn| {{l|okn|歯|tr=はー, hā}}
+|c=ams| {{l|ams|歯|tr=ふぁー, fā}}
+|c=tkn| {{l|tkn|歯|tr=はー, hā}}
+|c=rys| {{l|rys|歯|tr=ぱー, pā}}
+|c=yoi| {{l|yoi|歯|tr=はー, hā}}
+|c=yox| {{l|yox|歯|tr=ぱー, pā}}
+|-
+|i=No| 78
+|c=en| [[tongue]]
+|c=jpx-pro| {{l|jpx-pro|*sita}}
+|c=ja| {{l|ja|舌|tr=した, shita}}, {{l|ja|べろ|tr=べろ, bero}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|べろ|tr=べろ, bero}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*sita}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|舌|tr=しちゃー, shichā}}
+|c=mvi| {{l|mvi|舌|tr=しぃた, sïta, しぃだ, sïda}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|唇|tr=しば, shiba}}, {{l|ryu|舌|tr=しちゃ, shicha}}
+|c=okn| {{l|okn|舌|tr=しゃー, shā}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|舌|tr=しぃた, sïta}}
+|c=yoi| {{l|yoi|舌|tr=ったー, ttā, った, tta}}
+|c=yox| {{l|yox|舌|tr=しちゃ, shicha}}
+|-
+|i=No| 79
+|c=en| [[fingernail]]
+|c=jpx-pro| {{l|jpx-pro|*tumay}}
+|c=ja| {{l|ja|爪|tr=つめ, tsume}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*tume}}
+|c=kzg| {{l|kzg|爪|tr=とぅみ, tumi, つみ, tsumi}}
+|c=xug| {{l|xug|爪|tr=ちみー, chimī}}
+|c=mvi| {{l|mvi|爪|tr=つぃみ, tsïmi}}
+|c=ryn| {{l|ryn|爪|tr=ちみぃ, chimï, つぃみぃ, tsïmï}}
+|c=ryu| {{l|ryu|爪|tr=ちみ, chimi}}
+|c=okn| {{l|okn|爪|tr=ちみ, chimi, ちみー, chimī}}
+|c=ams| {{l|ams|爪|tr=てぃみぃ, tïmï}}
+|c=tkn| {{l|tkn|爪|tr=つぃみぃ, tsïmï}}
+|c=rys| {{l|rys|爪|tr=つぃみ, tsïmi}}
+|c=yoi| {{l|yoi|爪|tr=んみ, nmi}}
+|c=yox| {{l|yox|爪|tr=ちみ, chimi}}
+|-
+|i=No| 80
+|c=en| [[foot]]
+|c=jpx-pro| {{l|jpx-pro|*a}}
+|c=ja| {{l|ja|足|tr=あし, ashi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|足|tr=ふぃさ, fisa}}
+|c=okn| {{l|okn|骭|tr=はじ, haji}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|骭|tr=ぱい, pai}}
+|c=yoi| {{l|yoi|骭|tr=はん, han}}
+|c=yox| {{l|yox|骭|tr=はぎ, hagi}}
+|-
+|i=No| 81
+|c=en| [[leg]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|足|tr=あし, ashi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*pisa}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|足|tr=ふぃさ, fisa}}
+|c=okn| {{l|okn|骭|tr=はじ, haji}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|骭|tr=ぱい, pai}}
+|c=yoi| {{l|yoi|骭|tr=はん, han}}
+|c=yox| {{l|yox|骭|tr=はぎ, hagi}}
+|-
+|i=No| 82
+|c=en| [[knee]]
+|c=jpx-pro| {{l|jpx-pro|*pinsa}}
+|c=ja| {{l|ja|膝|tr=ひざ, hiza}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|つぐめ|tr=つぐめ, tsugume}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg|つぃぶし|tr=tsibushi}}
+|c=xug| {{l|xug|ちーんし|tr=chīnshi}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|ちんし|tr=chinshi}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox|ちんし|tr=chinshi}}
+|-
+|i=No| 83
+|c=en| [[hand]]
+|c=jpx-pro| {{l|jpx-pro|*tay}}
+|c=ja| {{l|ja|手|tr=て, te}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|手|tr=て, te}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*te}}
+|c=kzg| {{l|kzg|手|tr=てぃー, tī}}
+|c=xug| {{l|xug|手|tr=てぃー, thī}}
+|c=mvi| {{l|mvi|手|tr=てぃー, tī}}
+|c=ryn| {{l|ryn|手|tr=てぃー, tïï}}
+|c=ryu| {{l|ryu|手|tr=てぃー, tī}}
+|c=okn| {{l|okn|手|tr=てぃー, tī}}
+|c=ams| {{l|ams|手|tr=てぃー, tïï}}
+|c=tkn| {{l|tkn|手|tr=てぃー, tïï}}
+|c=rys| {{l|rys|手|tr=てぃー, tī}}
+|c=yoi| {{l|yoi|手|tr=てぃー, tī}}
+|c=yox| {{l|yox|手|tr=てぃー, tī}}
+|-
+|i=No| 84
+|c=en| [[wing]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|翼|tr=つばさ, tsubasa}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|翼|tr=はに, hani}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 85
+|c=en| [[belly]]
+|c=jpx-pro| {{l|jpx-pro|*para}}
+|c=ja| {{l|ja|腹|tr=はら, hara}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*wata}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug|腸|tr=わたﾟー, watā}}
+|c=mvi| {{l|mvi|腸|tr=ばた, bata}}
+|c=ryn| {{l|ryn|腹|tr=わたﾟ, waθa}}
+|c=ryu| {{l|ryu|腸|tr=わた, wata}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys|腸|tr=ばた, bata}}
+|c=yoi| {{l|yoi|腸|tr=ばだ, bada}}
+|c=yox| {{l|yox|腸|tr=わた, wata}}
+|-
+|i=No| 86
+|c=en| [[gut]]s
+|c=jpx-pro| {{l|jpx-pro|*wata}}
+|c=ja| {{l|ja|腸|tr=わた, wata, はらわた, harawata}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu||tr=}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 87
+|c=en| [[neck]]
+|c=jpx-pro| {{l|jpx-pro|*kumpi}}
+|c=ja| {{l|ja|首|tr=くび, kubi}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|くんぼね|tr=くんぼね, kunbone}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kubi}}
+|c=kzg| {{l|kzg|首|tr=くび, kubi}}
+|c=xug| {{l|xug|首|tr=くびー, kubī}}
+|c=mvi| {{l|mvi|首|tr=ふぎぃ, fugzï}}
+|c=ryn| {{l|ryn|首|tr=くび, kubi}}
+|c=ryu| {{l|ryu|首|tr=くび, kubi}}
+|c=okn| {{l|okn|首|tr=くび, kubi, くびー, kubī}}
+|c=ams| {{l|ams|首|tr=くぷ, kup}}
+|c=tkn| {{l|tkn|首|tr=くび, kubi, く゚び, xubi}}
+|c=rys| {{l|rys|首|tr=ふびぃ, fubï}}
+|c=yoi| {{l|yoi|首|tr=うん, un}}
+|c=yox| {{l|yox|首|tr=くび, kubi}}
+|-
+|i=No| 88
+|c=en| [[back]]
+|c=jpx-pro| {{l|jpx-pro|}}
+|c=ja| {{l|ja|背|tr=せ, se}}, {{l|ja|背中|tr=せなか, senaka}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|へだか|tr=へだか, hedaka}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|}}
+|c=kzg| {{l|kzg||tr=}}
+|c=xug| {{l|xug||tr=}}
+|c=mvi| {{l|mvi||tr=}}
+|c=ryn| {{l|ryn||tr=}}
+|c=ryu| {{l|ryu|腰|tr=くし, kushi}}
+|c=okn| {{l|okn||tr=}}
+|c=ams| {{l|ams||tr=}}
+|c=tkn| {{l|tkn||tr=}}
+|c=rys| {{l|rys||tr=}}
+|c=yoi| {{l|yoi||tr=}}
+|c=yox| {{l|yox||tr=}}
+|-
+|i=No| 89
+|c=en| [[breast]]
+|c=jpx-pro| {{l|jpx-pro|*munay}}
+|c=ja| {{l|ja|胸|tr=むね, mune}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj|むないた|tr=むないた, munaita}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*mune}}
+|c=kzg| {{l|kzg|胸|tr=むに, muni, むにぃ, munï}}
+|c=xug| {{l|xug|胸|tr=にー, nī}}
+|c=mvi| {{l|mvi|胸|tr=っみ, mmi}}
+|c=ryn| {{l|ryn|胸|tr=むにぃ, munï}}
+|c=ryu| {{l|ryu|胸|tr=んに, nni}}
+|c=okn| {{l|okn|胸|tr=にー, nī}}
+|c=ams| {{l|ams|胸|tr=むにぃ, munï}}
+|c=tkn| {{l|tkn|胸|tr=にぃー, nïï}}
+|c=rys| {{l|rys|胸|tr=んに, nni}}
+|c=yoi| {{l|yoi|胸|tr=んに, nni}}
+|c=yox| {{l|yox|胸|tr=にー, nī}}
+|-
+|i=No| 90
+|c=en| [[heart]]
+|c=jpx-pro| {{l|jpx-pro|*kəkərə}}
+|c=ja| {{l|ja|心|tr=こころ, kokoro}}, {{l|ja|心臓|tr=しんぞう, shinzō}}
+|c=ojp-eas| {{l|ojp-eas|kokori}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kokoro}}
+|c=kzg| {{l|kzg|心|tr=くくる, kukuru}}
+|c=xug| {{l|xug|心|tr=くくる, kukuru, くくるー, kukurū, ふくる, fukuru, くくーる, kukūru}}
+|c=mvi| {{l|mvi|心|tr=くくる, kukuru}}
+|c=ryn| {{l|ryn|心|tr=こーろ, kōro, こほろ, kohoro, くーる, kūru}}
+|c=ryu| {{l|ryu|心|tr=くくる, kukuru}}
+|c=okn| {{l|okn|心|tr=くくるー, kukurū}}
+|c=ams| {{l|ams|心|tr=くほろ, kuhoro, こほろ, kohoro}}
+|c=tkn| {{l|tkn|心|tr=くくる, kukuru}}
+|c=rys| {{l|rys|心|tr=くくる, kukuru}}
+|c=yoi| {{l|yoi|心|tr=くぐる, kuguru}}
+|c=yox| {{l|yox|心|tr=くくる, kukuru}}
+|-
+|i=No| 91
+|c=en| [[liver]]
+|c=jpx-pro| {{l|jpx-pro|*kimo}}
+|c=ja| {{l|ja|肝|tr=きも, kimo}}, {{l|ja|肝臓|tr=かんぞう, kanzō}}
+|c=ojp-eas| {{l|ojp-eas|}}
+|c=jpx-hcj| {{l|jpx-hcj||tr=}}
+|c=jpx-ryu-pro| {{l|jpx-ryu-pro|*kimo}}
+|c=kzg| {{l|kzg|肝|tr=きむ, kimu, ちむ, chimu}}
+|c=xug| {{l|xug|肝|tr=ちむー, chimū}}
+|c=mvi| {{l|mvi|肝|tr=きぃむ, ksïmu}}
+|c=ryn| {{l|ryn|肝|tr=きも, k'imo}}
+|c=ryu| {{l|ryu|肝|tr=ちむ, chimu}}
+|c=okn| {{l|okn|肝|tr=ちむ, chimu}}
+|c=ams| {{l|ams|肝|tr=きも, kimo}}
+|c=tkn| {{l|tkn|肝|tr=きむ, kimu}}
+|c=rys| {{l|rys|肝|tr=きぃむ, ksïmu}}
+|c=yoi| {{l|yoi|肝|tr=ちむ, chimu}}
+|c=yox| {{l|yox|肝|tr=きむ, kimu}}
+|-
+|}
+
+{| class="wikitable" style="text-align:center; width:100%;"
+|-
+| <big>'''Part I'''</big>
+! <big>[[/Part II|Part II]]</big>
+! <big>[[/Part III|Part III]]</big>
+|-
+| '''1-91'''
+![[/Part II|92-146]]
+![[/Part III|147-207]]
+|-
+|}
+
+{{Swadesh lists}}

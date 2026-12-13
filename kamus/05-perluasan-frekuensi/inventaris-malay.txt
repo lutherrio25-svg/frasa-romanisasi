@@ -19416,6 +19416,7 @@ menimbun	22827
 menimpa	6845
 menindas	13554
 meninggal	526
+meninggal (dunia)	109
 meninggal dunia	999999
 meninggalkan	515
 meninggalkan zuriat	999999
