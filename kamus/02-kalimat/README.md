@@ -25,7 +25,7 @@ pola S-P-O-Pel-K `02` = hukum perakitan peran; 8 pola baku Indonesia
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
 | **P1 GOL** | 54/61 | verba/kata benda/ganti terdeteksi dari ARTI [basis perakitan peran] |
-| **P2 K-AKHIR** | 186/195 | hukum operator: frasa K [di/ke/dari] di akhir atau difronting — **K menyela di tengah = salah**; nilai per klausa |
+| **P2 K-AKHIR** | 187/195 | hukum operator: frasa K [di/ke/dari] di akhir atau difronting — **K menyela di tengah = salah**; nilai per klausa |
 | **P3 PARTIKEL** | 120/120 | penanda struktural sumber [は/を/는/은/သည်/…] tak boleh bocor ke keluaran |
 
 > Jalankan: `python alat/uji_tahap3.py`. Sisa kegagalan P2 = **kualitas
