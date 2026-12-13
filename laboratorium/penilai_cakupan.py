@@ -39,7 +39,8 @@ norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic"}
+             "ru": "russian", "ko": "korean",
+             "km": "khmer", "lo": "lao", "my": "burmese", "tet": "tetum"}
 KODE2F2L = {v: k for k, v in KODE_FILE.items()}
 
 def kunci(kode, w):
@@ -132,7 +133,12 @@ def sampel_teks(kode, nama):
                 sel = [c.strip() for c in ln.strip().strip("|").split("|")]
                 if sel and sel[0].isdigit() and len(sel) > 1:
                     teks.append(sel[1])
-    return "\n".join(teks)
+    hasil = "\n".join(teks)
+    if kode in ("km", "lo", "my", "th", "zh", "ja", "ko", "ru"):
+        # baris korpus yang memang berbentuk romanisasi [bukan aksara target]
+        # jangan dihitung sbg 'kosakata hilang' — artefak pengukuran
+        hasil = re.sub(r"\b[A-Za-z]{2,}\b", " ", hasil)
+    return hasil
 
 def main(pilih=None):
     hasil = []
