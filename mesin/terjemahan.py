@@ -141,6 +141,13 @@ KONJUNGSI_EN = {"however": "namun", "therefore": "oleh karena itu",
                 "although": "meskipun", "because": "karena", "unless": "kecuali",
                 "until": "sampai", "while": "sementara", "since": "sejak",
                 "and": "dan", "but": "tetapi", "or": "atau", "so": "jadi"}
+KOLOKASI_ID = {("rumah", "sakit"), ("terima", "kasih"), ("kereta", "api"),
+               ("dokter", "gigi"), ("mata", "hari"), ("mata", "air"),
+               ("air", "mata"), ("jam", "tangan"), ("kopi", "susu"),
+               ("teh", "manis"), ("pusat", "kota"), ("ibu", "kota"),
+               ("selamat", "pagi"), ("selamat", "malam"), ("selamat", "sore"),
+               ("selamat", "tinggal"), ("hari", "ini"), ("malam", "ini"),
+               ("air", "jeruk"), ("roti", "bakar"), ("nasi", "goreng")}
 KETERANGAN_EN = {"very": "sangat", "really": "sangat", "too": "terlalu",
                  "also": "juga", "just": "hanya", "only": "hanya",
                  "always": "selalu", "often": "sering",
@@ -1003,6 +1010,24 @@ def _akar_imbuhan(kode, k):
                   key=lambda d: -len(d))
 
 
+def _demo_swap(kata):
+    """Tukar demonstratif ke posisi pasca-nomina ['ini buku' -> 'buku ini']."""
+    DEMO = {"ini", "itu", "tersebut"}
+    kata = [list(x) for x in kata]
+    for _i in range(len(kata)):
+        if norm(kata[_i][1]) not in DEMO:
+            continue
+        NON_FUNGSI = ("kata benda", "lain", "kata sifat", "kata kerja",
+                      "kata keterangan", "kata bilangan")
+        if _i > 0 and kata[_i - 1][0] in NON_FUNGSI:
+            kata[_i][0] = "lain"          # penempel NP ['buku ini']
+            continue
+        if _i + 1 < len(kata) and kata[_i + 1][0] in NON_FUNGSI:
+            kata[_i], kata[_i + 1] = kata[_i + 1], kata[_i]
+            kata[_i][0] = "lain"          # hasil tukar -> penempel NP
+    return kata
+
+
 def _reorder(kode, kata, target="id"):
     """RAKIT ke pola baku Indonesia — HUKUM OUTPUT/INPUT (lihat
     02-kalimat/pola-kalimat-dunia.md): 8 pola S-P-O-Pel-K.
@@ -1011,6 +1036,19 @@ def _reorder(kode, kata, target="id"):
     Frasa nomina utuh tak terpecah ('kalung emas' tetap bersama).
     Sumber S-O-V (ja/ko) & V-S-O (tl) dirakit ulang; aturan tata bahasa di atas
     statistik korpus."""
+    # DEMONSTRATIF PASCA-NOMINA: 'buku ini', bukan 'ini buku' [penunjuk
+    # Indonesia mengikuti nomina; Inggris/Jepang 'this book'/'この本' ->
+    # 'buku ini'] — tukar dgn nomina di sebelahnya bila salah urutan.
+    kata = [list(x) for x in kata]
+    DEMO = {"ini", "itu", "tersebut"}
+    for _i in range(len(kata)):
+        if norm(kata[_i][1]) not in DEMO:
+            continue
+        if _i > 0 and kata[_i - 1][0] in ("kata benda", "lain", "kata sifat"):
+            continue                      # sudah pasca-nomina [buku ini] ✓
+        if _i + 1 < len(kata) and kata[_i + 1][0] in ("kata benda", "lain"):
+            kata[_i], kata[_i + 1] = kata[_i + 1], kata[_i]   # 'ini buku' -> 'buku ini'
+
     tanya = {"di mana", "apa", "kapan", "siapa", "mengapa", "bagaimana",
              "kenapa", "berapa", "where", "what", "when", "who", "why", "how"}
     # 1) kelompokkan token jadi frasa berperan (NP = nomina + penjelasnya)
@@ -1514,16 +1552,16 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             if g != "kata ganti":
                 ar = bank.get(k, ("", ""))[1] if bank else ""
                 ar0 = re.sub(r"\s*\([^)]*\)", "", str(ar)).split(",")[0].strip().lower()
-                if _glos(kode).get(k, "").startswith("to ") or ar0 in VERBA_ID:
-                    g = "kata kerja"      # glosa 'to X' / arti = verba Indonesia
+                if ar0 in VERBA_ID:
+                    g = "kata kerja"      # ARTI = verba Indonesia [tier tertinggi]
                 elif ar0 in ("saya", "aku", "kamu", "anda", "dia", "ia", "beliau",
                              "kita", "kami", "kalian", "mereka", "engkau", "kau"):
                     g = "kata ganti"      # arti = kata ganti Indonesia
                 elif ar0 and g in (None, "", "lainnya", "lain", "kata benda"):
-                    # hanya turunkan bila gol memang kosong/longgar — POS
-                    # 'kata kerja/sifat/keterangan' yang sudah benar JANGAN
-                    # ditimpa jadi nomina [regresi P1 tahap 3]
-                    g = "kata benda"
+                    g = "kata benda"      # arti jelas non-verba -> nominal
+                elif not ar0 and _glos(kode).get(k, "").startswith("to "):
+                    g = "kata kerja"      # glosa 'to X' hanya sbg CADANGAN
+                                         # [artinya belum ada di bank]
             prep = PARTIKEL_DEPAN.get(kode, {}).get(t) or PARTIKEL_DEPAN.get(kode, {}).get(k)
             if prep:                  # partikel kasus bermakna -> preposisi ID
                 kata.append(("kata depan", prep))
@@ -1749,12 +1787,22 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 for v in varian:
                     st_set.update(_STAT(kode).get(v, []))
                 terkunci = (bool(arti_bank and arti_bank in st_set) or
-                            any(pil_k.get(v) for v in varian))   # terpilih = kurasi gloss-sense
+                            any(pil_k.get(v) for v in varian) or
+                            (norm(toks[i + 1]) if i + 1 < len(toks) else "",
+                             ) and ((k, norm(toks[i + 1]) if i + 1 < len(toks) else "") in KOLOKASI_ID) or
+                            (i > 0 and (norm(toks[i - 1]), k) in KOLOKASI_ID))
                 if not terkunci:
                     titik.append((len(kata), opsi[:4]))
-            _pilih_an = opsi[0]
+            # id: kata ASLI = maknanya sendiri; kolom Arti utk variasi gaya saja
+            _pilih_an = k if (kode == "id" and target == "id" and k) else opsi[0]
             kata.append((g or "lain", _pilih_an))
-            if target == "id" and _id_data()["sin"].get(_pilih_an):
+            # KOLOKASI ID [rumah sakit, terima kasih, ...] tak boleh diubah
+            # sinonim variasi ['rumah sakit' jangan jadi 'kediaman sakit']
+            _nx = norm(toks[i + 1]) if i + 1 < len(toks) else ""
+            _pv = norm(toks[i - 1]) if i > 0 else ""
+            if (k, _nx) in KOLOKASI_ID or (_pv, k) in KOLOKASI_ID:
+                pass
+            elif target == "id" and _id_data()["sin"].get(_pilih_an):
                 alt = [_pilih_an] + _id_data()["sin"][_pilih_an][:2]   # varian gaya
                 titik.append((len(kata) - 1, alt))
             if dup:                           # reduplikasi: keluar dua kali (gadis gadis)
@@ -1770,7 +1818,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 # atas statistik korpus — kasus 'saya air minum' vs 'saya minum
                 # air': bigram 'air minum' kuat tapi urutan Indonesia wajib S-V-O
                 if kode not in SOV and kode not in VSO:
-                    kandidat_kal.append([list(x) for x in sek])
+                    kandidat_kal.append(_demo_swap(sek))
             kata = max(kandidat_kal, key=_skor_seq)
         else:
             kata = _reorder(kode, kata, target)

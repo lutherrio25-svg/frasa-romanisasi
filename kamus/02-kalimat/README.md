@@ -1,5 +1,22 @@
 # 02 — KALIMAT
 
+## Peran TAHAP 5 — POLA & PERAKITAN · gerbang `alat/uji_tahap5.py` ✅ 3/3 (2026-12-13)
+
+Pada alur mesin, lapisan ini dipakai di **TAHAP 5 [perakitan kalimat]**:
+pola S-P-O-Pel-K `02` = hukum perakitan; demonstratif pasca-nomina & urutan target
+
+| Properti gerbang | Hasil | Yang dijaga |
+|---|---|---|
+| **P1 FRASA UTUH** | 5/5 | kolokasi tak boleh tercerai ['rumah sakit' ≠ 'kediaman sakit'] — 21 pasangan `KOLOKASI_ID` mengunci kata & menonaktifkan variasi sinonim |
+| **P2 POLA TARGET** | 4/4 | keluaran mengikuti pola bahasa target [ja S-O-V -> id S-P-O; id -> en S-V-O], bukan menyalin sumber |
+| **P3 NP UTUH** | 4/4 | demonstratif **pasca-nomina** ['buku ini', bukan 'ini buku'] + menempel sebagai bagian NP |
+
+> Jalankan: `python alat/uji_tahap5.py`. Pelajaran besar tahap ini: kolom
+> Arti bahasa Indonesia berisi **varian gaya**, bukan pengganti kata — kata
+> asli yang menang ['rumah', bukan 'kediaman']; dan hierarki gol:
+> **arti bank > glosa 'to X'** ['book' = nomina bila artinya 'buku'].
+
+
 ## Peran TAHAP 3 — POLA KALIMAT · gerbang `alat/uji_tahap3.py` ✅ (2026-12-13)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 3 [penandaan peran]**:
