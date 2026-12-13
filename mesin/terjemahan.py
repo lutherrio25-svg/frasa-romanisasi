@@ -772,6 +772,10 @@ def _segmen_kamus(kode, potongan):
         cocok = None
         for L in range(min(15, len(potongan) - i), 0, -1):
             if norm(potongan[i:i + L]) in kata:
+                # tolak match yang menelan suku kata berikutnya ['သူရ'+'ေ' ≠
+                # 'သူ'+'ရေ']: diikuti tanda kombinasi = bukan batas kata
+                if i + L < len(potongan) and __import__("unicodedata").category(potongan[i + L]).startswith("M"):
+                    continue
                 cocok = L
                 break
         if cocok:
