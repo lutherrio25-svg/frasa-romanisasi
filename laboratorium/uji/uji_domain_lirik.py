@@ -36,7 +36,7 @@ def google(teks, src):
         return ""
 
 BHS3 = {"ja": "ja", "ko": "ko", "zh": "zh-CN", "th": "th", "ru": "ru",
-        "es": "es", "it": "it", "pt": "pt", "fa": "fa", "ms": "ms", "vi": "vi", "tl": "tl"}
+        "ms": "ms", "vi": "vi", "tl": "tl"}  # es/it/fa/pt DIBUANG 2026-12-13 [di luar lingkup]
 lap = ["# Uji domain LIRIK — mesin vs rujukan manusia luar (LyricsTranslate)",
        "", "Baris sejajar (ll-X-Y) · token-F1 · sumber luar != Genius.", ""]
 hasil_semua = {}
