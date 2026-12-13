@@ -12,7 +12,7 @@ import io, os, re, sys, json, unicodedata
 from collections import Counter
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-KJ = os.path.join(R, "kamus-terjemahan", "sumber", "kaikki-baru")
+KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 K1 = os.path.join(R, "kamus", "01-kata")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
@@ -66,9 +66,9 @@ for nama, kode in KODE_NAMA.items():
         continue
     # frekuensi korpus pivot (tatoeba bila ada)
     frek = Counter()
-    for f in os.listdir(os.path.join(R, "kamus-terjemahan", "korpus-paralel")):
+    for f in os.listdir(os.path.join(R, "laboratorium", "korpus-paralel")):
         if f.startswith(kode):
-            for ln in io.open(os.path.join(R, "kamus-terjemahan", "korpus-paralel", f), encoding="utf-8", errors="ignore"):
+            for ln in io.open(os.path.join(R, "laboratorium", "korpus-paralel", f), encoding="utf-8", errors="ignore"):
                 try:
                     r = json.loads(ln)
                 except Exception:

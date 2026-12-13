@@ -13,7 +13,7 @@ from collections import defaultdict, Counter
 R = "C:/Users/STAR Corps/Documents/frasa"
 K1 = os.path.join(R, "kamus", "01-kata")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
-PAR = os.path.join(R, "kamus-terjemahan", "korpus-paralel")
+PAR = os.path.join(R, "laboratorium", "korpus-paralel")
 import sys
 sys.path.insert(0, R)
 from terjemahan import romanisasi_baris

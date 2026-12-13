@@ -6,7 +6,7 @@ Keluar: hasil/bench-kamus/wordnet-id.md"""
 import io, os, re, json, zipfile, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-OMW = R + "/kamus-terjemahan/sumber/omw"
+OMW = R + "/laboratorium/sumber/omw"
 K3 = R + "/kamus/03-arti-dan-bukti"
 M3 = K3 + "/mesin"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()

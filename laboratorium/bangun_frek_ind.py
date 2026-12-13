@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
 """Bangun tabel frekuensi kata INDONESIA dari korpus 1jt kalimat — prior pilihan
 sinonim: di antara kandidat sepadan, pilih yang paling lazim dipakai manusia.
-Keluar: kamus-terjemahan/mesin/frek-ind.json (50rb teratas)."""
+Keluar: laboratorium/mesin/frek-ind.json (50rb teratas)."""
 import io, os, re, json
 from collections import Counter
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-KORPUS = R + "/kamus-terjemahan/korpus"
-OUT = R + "/kamus-terjemahan/mesin/frek-ind.json"
+KORPUS = R + "/laboratorium/korpus"
+OUT = R + "/laboratorium/mesin/frek-ind.json"
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 
 frek = Counter()

@@ -6,7 +6,7 @@ HANYA mengisi baris bank yang Arti-nya '—'. Jejak audit: 03/wordnet-id-promosi
 import io, os, re, zipfile, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-OMW = R + "/kamus-terjemahan/sumber/omw"
+OMW = R + "/laboratorium/sumber/omw"
 K1 = R + "/kamus/01-kata"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 zo = zipfile.ZipFile(OMW + "/omw.zip")

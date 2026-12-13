@@ -7,7 +7,7 @@ import io, os, re, json, subprocess
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 K1 = os.path.join(R, "kamus", "01-kata")
-d = json.load(io.open(os.path.join(R, "kamus-terjemahan", "sumber", "swadesh_wiktionary.json"), encoding="utf-8"))
+d = json.load(io.open(os.path.join(R, "laboratorium", "sumber", "swadesh_wiktionary.json"), encoding="utf-8"))
 gloss, sw = d["gloss"], d["sw"]
 
 # Swadesh Indonesia dari git (pra-dedupe, 207 konsep)
