@@ -8,7 +8,7 @@ Pada alur mesin, lapisan ini dipakai di **TAHAP 6 [peringkat & pilih]**:
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
 | **P1 FREK MENANG** | 5/5 | antar kandidat sinonim, kata paling lazim yang dipilih ['anak' > 'bocah'] |
-| **P2 KUNCI GANDA** | 25/25 | pilihan statistik + arti bank = **terkunci**; beam tak boleh menggeser ke sinonim lain [diuji pada kaskade OFFLINE] |
+| **P2 KUNCI GANDA** | 24/24 | pilihan statistik + arti bank = **terkunci**; beam tak boleh menggeser ke sinonim lain [diuji pada kaskade OFFLINE] |
 | **P3 LM BACKOFF** | 5/5 | kalimat alami > kocokan — trigram→bigram→unigram bekerja |
 
 > Jalankan: `python alat/uji_tahap6.py`. Catatan jujur: **jalur daring**

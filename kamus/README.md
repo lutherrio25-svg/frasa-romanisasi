@@ -3,8 +3,9 @@
 > **Disusun ulang 2026-12-13 menurut URUTAN FUNGSIONAL** — urutan cara mesin
 > (`../mesin/terjemahan.py`) benar-benar memakai datanya, bukan urutan
 > abjad/visi. Angka = verifikasi programatik 2026-12-13.
-> **14 bahasa** · bank **131.351 baris bermakna** · kalimat **818** · label **173.743+** ·
-> POS **1,13 juta** · inventaris **2,2 juta+** · bench 0,392/0,360 vs manusia.
+> **14 bahasa** · bank **137.590 baris bermakna** · kalimat **777** · label **173.830** ·
+> POS **1,64 juta** · inventaris **2.426.497** ·
+> bench **0,415/0,387** [bigram 0,109] vs Google 0,641/0,635 [n=834, offline].
 
 ## Peta fungsional — alur kerja mesin per tahap
 
@@ -28,7 +29,7 @@ MASUKAN (teks sumber)
   │    8 pola baku Indonesia · urutan per bahasa · frasa kolokasi
   │
   ├─ TAHAP 6 · PERINGKAT & PILIH ───────────────────► [05 Frek T1-T3] + [06-kelancaran]
-  │    N-best · kunci ganda · LM unigram/bigram/trigram
+  │    dekoder frasa [tabel frasa 13 bhs] · N-best · kunci ganda · LM backoff
   │
   └─► KELUARAN (romanisasi + terjemahan)
 ```
