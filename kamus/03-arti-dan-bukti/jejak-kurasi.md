@@ -121,3 +121,12 @@ Sub-grup terukur >80% vs kunci (lihat hasil/bench-kamus/wordnet-id.md):
 
 **thai: 0 baris dipromosikan [kelas lolos: tidak ada]** — total kini 275
 
+## Panen Swadesh SEA [2026-12-13]
+
+Sumber: Appendix Swadesh Wiktionary [Austroasiatic/Kra-Dai/Sino-Tibetan,
+CC BY-SA 4.0] dipasangkan per nomor konsep dgn Swadesh Indonesia [git
+5970e73] + kurasi asisten. POS = kelas konsep. 06 tidak tersentuh [id].
+
+- **01/khmer**: +122 baris Swadesh [199 konsep] · 04 pos +122 · 05 inventaris 9574
+- **01/lao**: +0 baris Swadesh [0 konsep] · 04 pos +0 · 05 inventaris 2439
+- **01/burmese**: +0 baris Swadesh [0 konsep] · 04 pos +0 · 05 inventaris 8560

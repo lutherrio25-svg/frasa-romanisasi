@@ -1,0 +1,1993 @@
+{| border="1" cellspacing="0"
+| [[Appendix:Sino-Tibetan Swadesh lists|1-25]]
+| [[Appendix:Sino-Tibetan Swadesh lists/26-50|26-50]]
+| [[Appendix:Sino-Tibetan Swadesh lists/51-75|51-75]]
+| [[Appendix:Sino-Tibetan Swadesh lists/76-100|76-100]]
+| [[Appendix:Sino-Tibetan Swadesh lists/101-125|101-125]]
+| [[Appendix:Sino-Tibetan Swadesh lists/126-150|126-150]]
+| [[Appendix:Sino-Tibetan Swadesh lists/151-175|151-175]]
+| [[Appendix:Sino-Tibetan Swadesh lists/176-207|176-207]]
+|}
+
+{| border="1" cellspacing="0" class="wikitable"
+!i=No| №
+!c=en | [[English]] [[word]]
+!c=pos| [[POS]]
+!c=lan| [[language]]
+!c=sub| sub-type
+!c=nam| [[Romanization]]
+!c=val| <small>cognates are shaded</small>
+!c=ipa| [[IPA]]
+!c=not| [[notes]]<small>(similar use is shaded)</small>
+!c=tra| [[Traditional Chinese]]
+!c=sim| [[Simplified Chinese]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=7| 76
+|c=en rowspan=7| [[mouth]]
+|c=pos rowspan=7| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[zuǐ]]
+|c=ipa| tsuei˨˩˦
+|c=not|
+|c=tra| [[嘴]]
+|c=sim| [[嘴]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[zuǐba]]
+|c=ipa| tsuei˨˩pa
+|c=not|
+|c=tra| [[嘴巴]]
+|c=sim| [[嘴巴]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| dzoey2
+|c=ipa|
+|c=not|
+|c=tra| [[嘴]]
+|c=sim| [[嘴]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chhùi]]
+|c=ipa| tsʰui˨˩
+|c=not|
+|c=tra| [[嘴]]
+|c=sim| [[嘴]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| cui7
+|c=ipa|
+|c=not|
+|c=tra| [[嘴]]
+|c=sim| [[嘴]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[tsoi55]]
+|c=ipa|
+|c=not|
+|c=tra| [[嘴]]
+|c=sim| [[嘴]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| bá zaʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=7| 77
+|c=en rowspan=7| [[tooth]]
+|c=pos rowspan=7| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[yáchǐ]]
+|c=ipa| ia˧˥tʂʰɚ˨˩˦
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[牙齒]]
+|c=sim| [[牙齿]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| ngaa4
+|c=ipa|
+|c=not|
+|c=tra| [[牙]]
+|c=sim| [[牙]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[chhùi-khí]]
+|c=ipa| tsʰui˥˧kʰi˥˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[嘴齒]]
+|c=sim| [[嘴齿]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| ki2
+|c=ipa|
+|c=not|
+|c=tra| [[齒]]
+|c=sim| [[齿]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| ghê5
+|c=ipa|
+|c=not|
+|c=tra| [[牙]]
+|c=sim| [[牙]]
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[nga11 tshii31]]
+|c=ipa|
+|c=not|
+|c=tra| [[牙齒]]
+|c=sim| [[牙齿]]
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val| thwa
+|c=ipa| θwá
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=9| 78
+|c=en rowspan=9| [[tongue]]
+|c=pos rowspan=9| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[shé]]
+|c=ipa| ʂə˧˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[舌]]
+|c=sim| [[舌]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[shétou]]
+|c=ipa| ʂə˧˥tʰou
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[舌頭]]
+|c=sim| [[舌头]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| sit3
+|c=ipa|
+|c=not|
+|c=tra| [[舌]]
+|c=sim| [[舌]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| lei6
+|c=ipa|
+|c=not|
+|c=tra| [[脷]]
+|c=sim| [[脷]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chi̍h]]
+|c=ipa| tɕiʔ˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[舌]]
+|c=sim| [[舌]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[chhùi-chi̍h]]
+|c=ipa| tsʰui˥˧tɕiʔ˥˥
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[嘴舌]]
+|c=sim| [[嘴舌]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| zih8
+|c=ipa|
+|c=not|
+|c=tra| [[舌]]
+|c=sim| [[舌]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[sat5 ma11]]
+|c=ipa|
+|c=not|
+|c=tra| 舌嬤
+|c=sim| 舌嬤
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| sha
+|c=ipa| ʃà
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=6| 79
+|c=en rowspan=6| [[fingernail]]
+|c=pos rowspan=6| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[zhǐjia]]
+|c=ipa| tʂɚ˧˥tɕia˨˩
+|c=not|
+|c=tra rowspan=4| [[指甲]]
+|c=sim rowspan=4| [[指甲]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| dzi2 gaap3
+|c=ipa|
+|c=not|
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chéng-kah]]
+|c=ipa| tɕiŋ˥˥kaʔ˩˩
+|c=not|
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| zoin2gag4
+|c=ipa|
+|c=not|
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[su31 kap2]]
+|c=ipa|
+|c=not|
+|c=tra| 手甲
+|c=sim| 手甲
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| leʔ θɛ̀
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=6| 80
+|c=en rowspan=6| [[foot]]
+|c=pos rowspan=6| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[jiǎo]]
+|c=ipa| tɕiau˨˩˦
+|c=not|
+|c=tra| [[腳]]
+|c=sim| [[脚]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| goek3
+|c=ipa|
+|c=not|
+|c=tra| [[腳]]
+|c=sim| [[脚]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[kha]]
+|c=ipa| kʰa˥˥
+|c=not|
+|c=tra| [[腳]] or [[跤]]
+|c=sim| [[脚]] or [[跤]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| ka1
+|c=ipa|
+|c=not|
+|c=tra| [[腳]]
+|c=sim| [[脚]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[kiok2]]
+|c=ipa|
+|c=not|
+|c=tra| [[腳]]
+|c=sim| [[脚]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| tʃʰì daʊʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=6| 81
+|c=en rowspan=6| [[leg]]
+|c=pos rowspan=6| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[tuǐ]]
+|c=ipa| tʰuei˨˩˦
+|c=not|
+|c=tra| [[腿]]
+|c=sim| [[腿]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| toey2
+|c=ipa|
+|c=not|
+|c=tra| [[腿]]
+|c=sim| [[腿]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[thúi]]
+|c=ipa| tʰui˥˧
+|c=not|
+|c=tra| [[腿]]
+|c=sim| [[腿]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| tui2
+|c=ipa|
+|c=not|
+|c=tra| [[腿]]
+|c=sim| [[腿]]
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[kiok11 bi24]]
+|c=ipa|
+|c=not|
+|c=tra| [[腳髀]]
+|c=sim| [[脚髀]]
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| tʃʰì tʃʰáʊn
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=9| 82
+|c=en rowspan=9| [[knee]]
+|c=pos rowspan=9| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[xī]]
+|c=ipa| ɕi˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| affix
+|c=tra| [[膝]]
+|c=sim| [[膝]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[xīgài]]
+|c=ipa| ɕi˥˥kai˥˩
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[膝蓋]]
+|c=sim| [[膝盖]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| sat1
+|c=ipa|
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[膝]]
+|c=sim| [[膝]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| sat1 tau4
+|c=ipa|
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| colloquial
+|c=tra| [[膝頭]]
+|c=sim| [[膝头]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub| [[w:Quanzhou|Quanzhou]], [[w:Xiamen|Xiamen]], [[Taipei]]
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-cyan-4,lightblue)"| [[kha-thâu-u]]
+|c=ipa| kʰa˧˧tʰau˨˩u˥˥
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[腳頭窩]]
+|c=sim| [[脚头窝]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub| [[w:Zhangzhou|Zhangzhou]], [[Tainan]]
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-cyan-4,lightblue)"| [[kha-thâu-u]]
+|c=ipa| kʰa˧˧tʰau˧˧u˥˥
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[腳頭窩]]
+|c=sim| [[脚头窝]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-cyan-4,lightblue)"| ka1tao5u1
+|c=ipa|
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[腳頭窩]]
+|c=sim| [[脚头窝]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[tshit2 theu11]]
+|c=ipa|
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| 膝頭
+|c=sim| 膝头
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val| dú
+|c=ipa| dú
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=6| 83
+|c=en rowspan=6| [[hand]]
+|c=pos rowspan=6| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[shǒu]]
+|c=ipa| ʂou˨˩˦
+|c=not|
+|c=tra rowspan=5| [[手]]
+|c=sim rowspan=5| [[手]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| sau2
+|c=ipa|
+|c=not|
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chhiú]]
+|c=ipa| tɕʰiu˥˧
+|c=not|
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| ciu2
+|c=ipa|
+|c=not|
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[su31]]
+|c=ipa|
+|c=not|
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| leʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=10| 84
+|c=en rowspan=10| [[wing]]
+|c=pos rowspan=10| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[yì]]
+|c=ipa| ji˥˩
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| literary
+|c=tra| [[翼]]
+|c=sim| [[翼]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[chìbǎng]]
+|c=ipa| tʂʰɚ˥˩paŋ˨˩˦
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[翅膀]]
+|c=sim| [[翅膀]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| jik6
+|c=ipa|
+|c=not|
+|c=tra| [[翼]]
+|c=sim| [[翼]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[e̍k]]
+|c=ipa| ɪk˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| literary
+|c=tra| [[翼]]
+|c=sim| [[翼]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-cyan-4,lightblue)"| [[si̍t]]
+|c=ipa| ɕɪt˥˥
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[翅]] or [[翼]]
+|c=sim| [[翅]] or [[翼]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[si̍t-á]]
+|c=ipa| ɕɪt˩˩a˥˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[翅仔]] or [[翼仔]]
+|c=sim| [[翅仔]] or [[翼仔]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[si̍t-kó͘]]
+|c=ipa| ɕɪt˩˩kɔ˥˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[翅股]] or [[翼股]]
+|c=sim| [[翅股]] or [[翼股]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-cyan-4,lightblue)"| sig8
+|c=ipa|
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| 翼
+|c=sim| 翼
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[it5]]
+|c=ipa|
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| tàʊn
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=7| 85
+|c=en rowspan=7| [[belly]]
+|c=pos rowspan=7| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[dùzi]]
+|c=ipa| tu˥˩tsɨ
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[肚子]]
+|c=sim| [[肚子]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| fok1
+|c=ipa|
+|c=not|
+|c=tra| [[腹]]
+|c=sim| [[腹]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| tou5
+|c=ipa|
+|c=not|
+|c=tra| [[肚]]
+|c=sim| [[肚]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[pak-tó͘]]
+|c=ipa| pak˥˥tɔ˥˧
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[腹肚]]
+|c=sim| [[腹肚]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| dou2
+|c=ipa|
+|c=not|
+|c=tra| [[肚]]
+|c=sim| [[肚]]
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[du24 sii24]]
+|c=ipa|
+|c=not|
+|c=tra| [[肚子]]
+|c=sim| [[肚子]]
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| baɪʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=7| 86
+|c=en rowspan=7| [[guts]]
+|c=pos rowspan=7| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[chángzi]]
+|c=ipa| tʂʰaŋ˧˥tsɨ
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[腸子]]
+|c=sim| [[肠子]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val|
+|c=ipa|
+|c=not|
+|c=tra| [[腸]]
+|c=sim| [[肠]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub| [[w:Quanzhou|Quanzhou]], [[w:Xiamen|Xiamen]], [[Taipei]]
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[tn̂g-á]]
+|c=ipa| tŋ˨˩a˥˧
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[腸仔]]
+|c=sim| [[肠仔]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub| [[w:Zhangzhou|Zhangzhou]], [[w:Tainan|Tainan]]
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[tn̂g-á]]
+|c=ipa| tŋ˧˧a˥˧
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[腸仔]]
+|c=sim| [[肠仔]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val|
+|c=ipa|
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[buk11 nui55]]
+|c=ipa|
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| ù dʒáʊn
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=6| 87
+|c=en rowspan=6| [[neck]]
+|c=pos rowspan=6| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[bózi]]
+|c=ipa| pɔ˧˥tsɨ
+|c=not|
+|c=tra| [[脖子]]
+|c=sim| [[脖子]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val|
+|c=ipa|
+|c=not|
+|c=tra| [[頸]]
+|c=sim| [[颈]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[ām-kún]]
+|c=ipa| am˨˩kun˥˧
+|c=not|
+|c=tra| [[頷頸]]
+|c=sim| [[颔颈]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| am6
+|c=ipa|
+|c=not|
+|c=tra| 頷
+|c=sim| 颔
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[kiang31 kin24]]
+|c=ipa|
+|c=not|
+|c=tra| 頸莖
+|c=sim| 颈茎
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| lɛ̀ bín
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=6| 88
+|c=en rowspan=6| [[back]]
+|c=pos rowspan=6| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[bèi]]
+|c=ipa| pei˥˩
+|c=not|
+|c=tra| [[背]]
+|c=sim| [[背]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| bui3 zek3
+|c=ipa|
+|c=not|
+|c=tra| [[背脊]]
+|c=sim| [[背脊]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[kha-chiah-phiaⁿ]]
+|c=ipa| kʰa˧˧tɕiaʔ˥˧pʰiã˥˥
+|c=not|
+|c=tra| [[尻脊骿]]
+|c=sim| [[尻脊骿]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| ga1ziah4
+|c=ipa|
+|c=not|
+|c=tra| [[尻脊]]
+|c=sim| [[尻脊]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[poi55 nong11]]
+|c=ipa|
+|c=not|
+|c=tra| 背囊
+|c=sim| 背囊
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| tʃɔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=13| 89
+|c=en rowspan=13| [[breast]]
+|c=pos rowspan=13| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[xiōng]]
+|c=ipa| ɕyʊŋ˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| chest (affix)
+|c=tra| [[胸]]
+|c=sim| [[胸]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[xiōngbù]]
+|c=ipa| ɕyʊŋ˥˥pu˥˩
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| chest (generic)
+|c=tra| [[胸部]]
+|c=sim| [[胸部]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[xiōngtáng]]
+|c=ipa| ɕyʊŋ˥˥tʰaŋ˧˥
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| chest (academic)
+|c=tra| [[胸膛]]
+|c=sim| [[胸膛]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-green-4,lightgreen)"| [[rǔfáng]]
+|c=ipa| ʐu˨˩faŋ˧˥
+|c=not style="background-color: var(--wikt-palette-green-4,lightgreen)"| female organ
+|c=tra| [[乳房]]
+|c=sim| [[乳房]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| hung1
+|c=ipa|
+|c=not| chest
+|c=tra| [[胸]]
+|c=sim| [[胸]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-green-4,lightgreen)"| jy5 fong4
+|c=ipa|
+|c=not style="background-color: var(--wikt-palette-green-4,lightgreen)"| female organ
+|c=tra| [[乳房]]
+|c=sim| [[乳房]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[hiong]]
+|c=ipa| hiɔŋ˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| chest (affix)
+|c=tra| [[胸]]
+|c=sim| [[胸]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[hiong-pō͘]]
+|c=ipa| hiɔŋ˧˧pɔ˧˧
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| chest (academic)
+|c=tra| [[胸部]]
+|c=sim| [[胸部]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[heng-khám]]
+|c=ipa| hiŋ˧˧kʰam˥˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| chest (generic)
+|c=tra| [[胸坎]]
+|c=sim| [[胸坎]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[leng-pông]]
+|c=ipa| liŋ˧˧pɔŋ˧˥
+|c=not style="background-color: var(--wikt-palette-green-4,lightgreen)"| female organ
+|c=tra| [[奶房]]
+|c=sim| [[奶房]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val|
+|c=ipa|
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[hiung24 pu11]]
+|c=ipa|
+|c=not|
+|c=tra| 胸脯
+|c=sim| 胸脯
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| no̰ʊ
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=6| 90
+|c=en rowspan=6| [[heart]]
+|c=pos rowspan=6| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[xīnzàng]]
+|c=ipa| ɕɪn˥˥tsaŋ˥˩
+|c=not|
+|c=tra rowspan=5| [[心臟]]
+|c=sim rowspan=5| [[心脏]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[sim-chōng]]
+|c=ipa| ɕɪm˧˧tsɔŋ˧˧
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| sim1zang6
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[sim24 tshong55]]
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| n̥ə lóʊn
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=9| 91
+|c=en rowspan=9| [[liver]]
+|c=pos rowspan=9| [[noun]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[gān]]
+|c=ipa| kan˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| affix
+|c=tra| [[肝]]
+|c=sim| [[肝]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[gānzàng]]
+|c=ipa| kan˥˥tsaŋ˥˩
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[肝臟]]
+|c=sim| [[肝脏]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| gon1
+|c=ipa|
+|c=not|
+|c=tra| [[肝]]
+|c=sim| [[肝]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| joen2
+|c=ipa|
+|c=not| colloquial
+|c=tra| [[膶]]
+|c=sim| [[膶]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[koaⁿ]]
+|c=ipa| kuã˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| affix
+|c=tra| [[肝]]
+|c=sim| [[肝]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[koaⁿ-chōng]]
+|c=ipa| kuã˧˧tsɔŋ˧˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"|
+|c=tra| [[肝臟]]
+|c=sim| [[肝脏]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| guan1
+|c=ipa|
+|c=not|
+|c=tra| [[肝]]
+|c=sim| [[肝]]
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[kon24]]
+|c=ipa|
+|c=not|
+|c=tra| [[肝]]
+|c=sim| [[肝]]
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| ə θɛ̀
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=6| 92
+|c=en rowspan=6| [[drink]]
+|c=pos rowspan=6| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[hē]]
+|c=ipa| xə˥˥
+|c=not|
+|c=tra| [[喝]]
+|c=sim| [[喝]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| jam2
+|c=ipa|
+|c=not|
+|c=tra| [[飲]]
+|c=sim| [[饮]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[lim]]
+|c=ipa| lɪm˥˥
+|c=not|
+|c=tra| [[飲]]
+|c=sim| [[饮]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| im2
+|c=ipa|
+|c=not|
+|c=tra| [[飲]]
+|c=sim| [[饮]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[siit55]]
+|c=ipa|
+|c=not|
+|c=tra| 食
+|c=sim| 食
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| θaʊʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=6| 93
+|c=en rowspan=6| [[eat]]
+|c=pos rowspan=6| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[chī]]
+|c=ipa| tʂʰɚ˥˥
+|c=not|
+|c=tra| [[吃]]
+|c=sim| [[吃]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| sik6
+|c=ipa|
+|c=not|
+|c=tra| [[食]]
+|c=sim| [[食]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[chia̍h]]
+|c=ipa| tɕiaʔ˥˥
+|c=not|
+|c=tra| [[食]]
+|c=sim| [[食]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| ziah8
+|c=ipa|
+|c=not|
+|c=tra| 食
+|c=sim| 食
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[siit55]]
+|c=ipa|
+|c=not|
+|c=tra| 食
+|c=sim| 食
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val| sá
+|c=ipa| sá
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=6| 94
+|c=en rowspan=6| [[bite]]
+|c=pos rowspan=6| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[yǎo]]
+|c=ipa| iau˨˩˦
+|c=not|
+|c=tra rowspan=5| [[咬]]
+|c=sim rowspan=5| [[咬]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| ngaau5
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[kā]]
+|c=ipa| ka˧˧
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| ga6
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val| [[ngau24]]
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| kaɪʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=11| 95
+|c=en rowspan=11| [[suck]]
+|c=pos rowspan=11| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[xī]]
+|c=ipa| ɕi˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| affix
+|c=tra| [[吸]]
+|c=sim| [[吸]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[chuò]]
+|c=ipa| tʂʰuo˥˩
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| sip
+|c=tra| [[啜]]
+|c=sim| [[啜]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[shǔnxī]]
+|c=ipa| ʂun˨˩ɕi˥˥
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| suck
+|c=tra| [[吮吸]]
+|c=sim| [[吮吸]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-green-4,lightgreen)"| kap1
+|c=ipa|
+|c=not|
+|c=tra| [[吸]]
+|c=sim| [[吸]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"|  dzoet3
+|c=ipa|
+|c=not|
+|c=tra| [[啜]]
+|c=sim| [[啜]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-green-4,lightgreen)"| [[khip]]
+|c=ipa| kʰɪp˩˩
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| affix
+|c=tra| [[吸]]
+|c=sim| [[吸]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[chi̍p]]
+|c=ipa| tɕɪp˥˥
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| sip
+|c=tra|
+|c=sim|
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val  style="background-color: var(--wikt-palette-orange-4,orange)"| [[suh]]
+|c=ipa| suʔ˩˩
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| suck
+|c=tra| [[吸]]
+|c=sim| [[吸]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-orange-4,orange)"| zug4
+|c=ipa|
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-green-4,lightgreen)"| [[khip2]]
+|c=ipa|
+|c=not|
+|c=tra| 吸
+|c=sim| 吸
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-orange-4,orange)"|
+|c=ipa| soʊʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=11| 96
+|c=en rowspan=11| [[spit]]
+|c=pos rowspan=11| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[tǔ]]
+|c=ipa| tʰu˨˩˦
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| generic
+|c=tra| [[吐]]
+|c=sim| [[吐]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[tǔkǒushuǐ]]
+|c=ipa| tʰu˨˩kʰou˧˥ʂuei˨˩˦
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| lit. ''spit saliva'' (informal)
+|c=tra| [[吐口水]]
+|c=sim| [[吐口水]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val| [[tǔtán]]
+|c=ipa| tʰu˨˩tʰan˧˥
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| lit. ''spit phlegm'' (formal)
+|c=tra| [[吐痰]]
+|c=sim| [[吐痰]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| tou3
+|c=ipa|
+|c=not|
+|c=tra| [[吐]]
+|c=sim| [[吐]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-green-4,lightgreen)"| [[phùi]]
+|c=ipa| pʰui˨˩
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"| generic
+|c=tra| [[呸]]
+|c=sim| [[呸]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[phùi-nōa]]
+|c=ipa| pʰui˥˧nua˧˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| lit. ''spit saliva'' (informal)
+|c=tra| [[呸瀾]]
+|c=sim| [[呸澜]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[phùi-chhùi-nōa]]
+|c=ipa| pʰui˥˧tsʰui˥˧nua˧˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| lit. ''spit saliva'' (informal)
+|c=tra| [[呸嘴瀾]]
+|c=sim| [[呸嘴澜]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[phùi-thâm]]
+|c=ipa| pʰui˥˧tʰam˧˥
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| lit. ''spit phlegm'' (informal)
+|c=tra| [[呸痰]]
+|c=sim| [[呸痰]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-green-4,lightgreen)"| pui3
+|c=ipa|
+|c=not|
+|c=tra| [[呸]]
+|c=sim| [[呸]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[thu55]]
+|c=ipa|
+|c=not|
+|c=tra| [[吐]]
+|c=sim| [[吐]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=ipa| tʰwé
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=10| 97
+|c=en rowspan=10| [[vomit]]
+|c=pos rowspan=10| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[ǒu]]
+|c=ipa| ou˨˩˦
+|c=not| affix
+|c=tra| [[嘔]]
+|c=sim| [[呕]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[tù]]
+|c=ipa| tʰu˥˩
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| informal
+|c=tra| [[吐]]
+|c=sim| [[吐]]
+
+|-
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-cyan-4,lightblue)"| [[ǒutù]]
+|c=ipa| ou˨˩tʰu˥˩
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| formal
+|c=tra| [[嘔吐]]
+|c=sim| [[呕吐]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| ngau2
+|c=ipa|
+|c=not|
+|c=tra| [[嘔]]
+|c=sim| [[呕]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[áu]]
+|c=ipa| au˥˧
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| informal
+|c=tra| [[嘔]]
+|c=sim| [[呕]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[thò͘]]
+|c=ipa| tʰɔ˨˩
+|c=not style="background-color: var(--wikt-palette-grey-red-4,pink)"| informal
+|c=tra| [[吐]]
+|c=sim| [[吐]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-cyan-4,lightblue)"| [[áu-thò͘]]
+|c=ipa| au˥˥tʰɔ˨˩
+|c=not style="background-color: var(--wikt-palette-cyan-4,lightblue)"| formal
+|c=tra| [[嘔吐]]
+|c=sim| [[呕吐]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| ao2
+|c=ipa|
+|c=not|
+|c=tra| [[嘔]]
+|c=sim| [[呕]]
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[eu31]]
+|c=ipa|
+|c=not|
+|c=tra| [[嘔]]
+|c=sim| [[呕]]
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val| àn
+|c=ipa| àn
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=10| 98
+|c=en rowspan=10| [[blow]]
+|c=pos rowspan=10| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chuī]]
+|c=ipa| tʂʰuei˥˥
+|c=not|
+|c=tra| [[吹]]
+|c=sim| [[吹]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| tsoey1
+|c=ipa|
+|c=not|
+|c=tra| [[吹]]
+|c=sim| [[吹]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub| [[w:Quanzhou|Quanzhou]]
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chhe]]
+|c=ipa| tsʰə˥˥
+|c=not|
+|c=tra| [[吹]]
+|c=sim| [[吹]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub| [[w:Xiamen|Xiamen]], [[Taipei]]
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chhe]]
+|c=ipa| tsʰe˥˥
+|c=not|
+|c=tra| [[吹]]
+|c=sim| [[吹]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub| [[w:Zhangzhou|Zhangzhou]], [[Tainan]]
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chhoe]]
+|c=ipa| tsʰue˥˥
+|c=not|
+|c=tra| [[吹]]
+|c=sim| [[吹]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| [[pûn]]
+|c=ipa| pun˧˥
+|c=not|
+|c=tra| [[歕]]
+|c=sim| [[歕]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| cuê1
+|c=ipa|
+|c=not|
+|c=tra| [[吹]]
+|c=sim| [[吹]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-grey-red-4,pink)"| bung5
+|c=ipa|
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[tshoi24]]
+|c=ipa|
+|c=not|
+|c=tra| [[吹]]
+|c=sim| [[吹]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| m̥oʊʔ
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|i=No rowspan=7| 99
+|c=en rowspan=7| [[breathe]]
+|c=pos rowspan=7| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[hūxī]]
+|c=ipa| xu˥˥ɕi˥˥
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[呼吸]]
+|c=sim| [[呼吸]]
+
+|-
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| fu1 kap1
+|c=ipa|
+|c=not|
+|c=tra| [[呼吸]]
+|c=sim| [[呼吸]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[ho͘-khip]]
+|c=ipa| hɔ˧˧kʰɪp˩˩
+|c=not| academic ([[respire]])
+|c=tra| [[呼吸]]
+|c=sim| [[呼吸]]
+
+|-
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val| [[chhóan-khùi]]
+|c=ipa| tsʰuan˥˥kʰui˨˩
+|c=not style="background-color: var(--wikt-palette-yellow-4,yellow)"|
+|c=tra| [[喘氣]]
+|c=sim| [[喘气]]
+
+|-
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val| tao2kui7
+|c=ipa|
+|c=not|
+|c=tra|
+|c=sim|
+
+|-
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[fu24 khip2]]
+|c=ipa|
+|c=not|
+|c=tra| [[呼吸]]
+|c=sim| [[呼吸]]
+
+|-
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val|
+|c=ipa| ə θɛʔ ʃú
+|c=not|
+|c=tra|
+|c=sim|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|i=No rowspan=6| 100
+|c=en rowspan=6| [[laugh]]
+|c=pos rowspan=6| [[verb]]
+|c=lan| [[Mandarin]]
+|c=sub| [[w:Standard Mandarin|Standard]]
+|c=nam| [[Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[xiào]]
+|c=ipa| ɕiau˥˩
+|c=not|
+|c=tra rowspan=5| [[笑]]
+|c=sim rowspan=5| [[笑]]
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lang| [[Cantonese]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| siu3
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Amoy (linguistics)|Amoy]]
+|c=sub|
+|c=nam| [[w:Pe̍h-ōe-jī|Pe̍h-ōe-jī]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[chhiò]]
+|c=ipa| tɕʰio˨˩
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[w:Teochew (dialect)|Teochew]]
+|c=sub|
+|c=nam| [[w:Standard Cantonese Pinyin|Standard Cantonese Pinyin]]
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| cio3
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Hakka]]
+|c=sub|
+|c=nam|
+|c=val style="background-color: var(--wikt-palette-yellow-4,yellow)"| [[seu55]]
+|c=ipa|
+|c=not|
+
+|- style="background-color: var(--wikt-palette-grey-4,lightgrey)"
+|c=lan| [[Burmese]]
+|c=sub|
+|c=nam|
+|c=val| yì
+|c=ipa| yì
+|c=not|
+|c=tra|
+|c=sim|
+|}
+
+[[Category:Swadesh lists by family]]

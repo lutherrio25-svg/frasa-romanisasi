@@ -1,0 +1,334 @@
+{{Swadesh list family|sit|zh|my|bo|txg|sit-jap|duu|xkz|nst|ybh}}
+{| border="1" cellspacing="0"
+| [[Appendix:Sino-Tibetan Swadesh lists|1-25]]
+| [[Appendix:Sino-Tibetan Swadesh lists/26-50|26-50]]
+| [[Appendix:Sino-Tibetan Swadesh lists/51-75|51-75]]
+| [[Appendix:Sino-Tibetan Swadesh lists/76-100|76-100]]
+| [[Appendix:Sino-Tibetan Swadesh lists/101-125|101-125]]
+| [[Appendix:Sino-Tibetan Swadesh lists/126-150|126-150]]
+| [[Appendix:Sino-Tibetan Swadesh lists/151-175|151-175]]
+| [[Appendix:Sino-Tibetan Swadesh lists/176-207|176-207]]
+|}
+
+==List==
+{| class="wikitable" style="font-size: 95%"
+|i=No|  №
+!c=en|  Gloss
+!c=01|  Old Chinese
+!c=02|  Written Burmese
+!c=03|  Written Tibetan
+!c=04|  Tangut
+!c=05|  Kamnyu Japhug
+!c=06|  Drung
+!c=07|  Kurtöp
+!c=08|  Hakhun Tangsa
+!c=09|  Yakkha
+|-
+|i=No| 1
+|c=en| {{l|en|I}}
+|c=01| {{l|zh|吾}} ({{IPAfont|*ŋˤa}} (B-S), {{IPAfont|*ŋaː}} (ZS))<br/>{{l|zh|台}} ({{IPAfont|*lə}} (B-S), {{IPAfont|*lɯ}} (ZS))<br/>{{l|zh|予}} ({{IPAfont|*laʔ}} (B-S), {{IPAfont|*la}} (ZS)), some others
+|c=02| {{l|my|ငါ}}, {{l|my|ကျွန်တော်}}, {{l|my|ကျွန်မ}}
+|c=03| {{l|bo|ང}}
+|c=04| {{l|txg|𗧓}}, {{l|txg|𗕘}}, {{l|txg|𘘮}}
+|c=05| {{l|sit-jap|aʑo}}, {{l|sit-jap|aj}}
+|c=06| {{l|duu|nga}}
+|c=07| {{IPAfont|ngat}} {{q|absolutive}}, {{IPAfont|ngai}} {{q|ergative}}
+|c=08| {{IPAfont|ŋà}}
+|c=09| {{IPAfont|ka}}
+|-
+|i=No| 2
+|c=en| {{l|en|you}} {{q|singular}}
+|c=01| {{l|zh|汝}} ({{IPAfont|naʔ}} (B-S), {{IPAfont|njaʔ}} (ZS))<br/>{{l|zh|若}} ({{IPAfont|nak}} (B-S), {{IPAfont|njag}} (ZS))<br/>{{l|zh|爾}} ({{IPAfont|neʔ}} (B-S), {{IPAfont|njelʔ}} (ZS))<br/>{{l|zh|乃}} ({{IPAfont|nˤəʔ}} (B-S), {{IPAfont|nɯːʔ}} (ZS)), some others
+|c=02| {{l|my|နင်}}, {{l|my|မင်း}}, {{l|my|ခင်ဗျား}}, {{l|my|ရှင်}}
+|c=03| {{l|bo|རང}}, {{l|bo|ཁྱེད་རང}}
+|c=04| {{l|txg|𘀍}} {{q|informal}}, {{l|txg|𗍳}} {{q|formal}}
+|c=05| {{l|sit-jap|nɤʑo}}, {{l|sit-jap|nɤj}}
+|c=06| {{l|duu|na}}
+|c=07| {{IPAfont|wit}} {{q|absolutive}}, {{IPAfont|wî}} {{q|ergative}}
+|c=08| {{IPAfont|nɤ̂}}
+|c=09| {{IPAfont|nda}}
+|-
+|i=No| 3
+|c=en| {{l|en|he}}
+|c=01| {{l|zh|伊}} ({{IPAfont|ʔij}} (B-S), {{IPAfont|qlil}} (ZS))<br/>{{l|zh|彼}} ({{IPAfont|pajʔ}} (B-S), {{IPAfont|pralʔ}} (ZS)), some others
+|c=02| {{l|my|သူ}}
+|c=03| {{l|bo|ཁོང}}
+|c=04| {{l|txg|𗳱}}, {{l|txg|𘑶}}, {{l|txg|𗤧}}, {{l|txg|𘉑}}
+|c=05| {{l|sit-jap|ɯʑo}}
+|c=06| {{l|duu|vng}}
+|c=07| {{IPAfont|khit}} {{q|absolutive}}, {{IPAfont|khî}} {{q|ergative}}
+|c=08| {{IPAfont|atî}}, {{IPAfont|atîvà}}
+|c=09| {{IPAfont|uŋ}}
+|-
+|i=No| 4
+|c=en| {{l|en|we}}
+|c=01| {{l|zh|我}} ({{IPAfont|*ŋˤajʔ}} (B-S), {{IPAfont|*ŋaːlʔ}} (ZS))
+|c=02| {{l|my|ငါတို့}}, {{l|my|ကျုပ်တို့}}, {{l|my|တို့}}
+|c=03| {{l|bo|ང་ཚོ}}
+|c=04| {{l|txg|𗧦𗣊}}
+|c=05| {{l|sit-jap|tɕiʑo}} {{q|dual}}, {{l|sit-jap|iʑo}}, {{l|sit-jap|iʑora}}, {{l|sit-jap|iʑɤra}} {{q|plural}}
+|c=06| {{l|duu|vne}} {{q|dual}}, {{l|duu|ing}} {{q|plural}}, {{l|duu|rvng}} {{q|plural inclusive}}
+|c=07| {{IPAfont|ner}} {{q|absolutive inclusive}}, {{IPAfont|neri}} {{q|ergative inclusive}}, {{IPAfont|net}} {{q|absolutive exclusive}}, {{IPAfont|nei}} {{q|ergative exclusive}}
+|c=08| {{IPAfont|nɤhiʔ}} {{q|dual inclusive}}, {{IPAfont|cʰəniʔ}} {{q|dual exclusive}}, {{IPAfont|nɤrûm}} {{q|plural inclusive}}, {{IPAfont|nîrûm}} {{q|plural exclusive}}
+|c=09| {{IPAfont|kanciŋ}} {{q|dual}}, {{IPAfont|kaniŋ}} {{q|plural}}
+|-
+|i=No| 5
+|c=en| {{l|en|you}} {{q|plural}}
+|c=01| {{l|zh|汝}} ({{IPAfont|naʔ}} (B-S), {{IPAfont|njaʔ}} (ZS))
+|c=02| {{l|my|နင်တို့}}, {{l|my|မင်းတို့}}
+|c=03| {{l|bo|རང་ཚོ}}
+|c=04| {{l|txg|𗍳}}
+|c=05| {{l|sit-jap|ndʑiʑo}} {{q|dual}}, {{l|sit-jap|nɯʑo}}, {{l|sit-jap|nɯʑora}}, {{l|sit-jap|nɯʑɤra}} {{q|plural}}
+|c=06| {{l|duu|nvne}} {{q|dual}}, {{l|duu|nvning}} {{q|plural}}
+|c=07| {{IPAfont|nin}} {{q|absolutive}}, {{IPAfont|ningi}} {{q|ergative}}
+|c=08| {{IPAfont|nuʔcʰuʔ}} {{q|dual}}, {{IPAfont|nuʔrûm}} {{q|plural}}
+|c=09| {{IPAfont|njiŋda}} {{q|dual}}, {{IPAfont|nniŋda}} {{q|plural}}
+|-
+|i=No| 6
+|c=en| {{l|en|they}}
+|c=01| same as ''he''
+|c=02| {{l|my|သူတို့}}, {{l|my|သူများ}}
+|c=03| {{l|bo|ཁོང་ཚོ}}
+|c=04| {{l|txg|}}
+|c=05| {{l|sit-jap|ʑɤni}} {{q|dual}}, {{l|sit-jap|ʑara}} {{q|plural}}
+|c=06| {{l|duu|vngne}} {{q|dual}}, {{l|duu|vngning}} {{q|plural}}
+|c=07| {{IPAfont|bot}} {{q|absolutive}}, {{IPAfont|boi}} {{q|ergative}}
+|c=08| {{IPAfont|hənîmɤ̂ni}}, {{IPAfont|tâni}} {{q|dual}}, {{IPAfont|hənîrûm}}, {{IPAfont|târûm}} {{q|plural}}
+|c=09| {{IPAfont|uŋci}}
+|-
+|i=No| 7
+|c=en| {{l|en|this}}
+|c=01| {{l|zh|是}} ({{IPAfont|*[d]eʔ}} (B-S), {{IPAfont|*djeʔ}} (ZS))<br/>{{l|zh|此}} ({{IPAfont|*[tsʰ]e(j)ʔ}} (B-S), {{IPAfont|*sʰeʔ}} (ZS))<br/>{{l|zh|斯}} ({{IPAfont|*[s]e}} (B-S), {{IPAfont|*se}} (ZS))
+|c=02| {{l|my|ဒီ}}, {{l|my|ဒါ}}
+|c=03| {{l|bo|འདི}}
+|c=04| {{l|txg|𘌽}}, {{l|txg|𗣜}}
+|c=05| {{l|sit-jap|ki}} {{q|singular}}, {{l|sit-jap|kiki}} {{q|plural}}
+|c=06| {{l|duu|kai}} {{q|very proximal}}, {{l|duu|gya}} {{q|proximal}}
+|c=07| {{IPAfont|wo}}, {{IPAfont|wozi}}
+|c=08| {{IPAfont|abə́}} {{q|unstressed short form}}, {{IPAfont|abeʔ}} {{q|stressed short form}}, {{IPAfont|arə́bə́}} {{q|unstressed singular long form}}, {{IPAfont|arə́beʔ}} {{q|stressed singular long form}}, {{IPAfont|arə́hɤ́bə́}} {{q|unstressed plural long form}}, {{IPAfont|arə́hɤ́beʔ}} {{q|stressed plural long form}}
+|c=09| {{IPAfont|na}} {{q|singular}}, {{IPAfont|kha}} {{q|plural}}
+|-
+|i=No| 8
+|c=en| {{l|en|that}}
+|c=01| {{l|zh|彼}} ({{IPAfont|pajʔ}} (B-S), {{IPAfont|pralʔ}} (ZS))
+|c=02| {{l|my|အဲဒီ}}, {{l|my|ထို}}, {{l|my|အဲဒါ}}, {{l|my|ဟို}}
+|c=03| {{l|bo|དེ}}
+|c=04| {{l|txg|𗳌}}, {{l|txg|𗬙}}, {{l|txg|𗳺}}
+|c=05| {{l|sit-jap|nɯ}} {{q|singular}}, {{l|sit-jap|nɯnɯ}} {{q|plural}}
+|c=06| {{l|duu|vya}} {{q|medial}}, {{l|duu|ko}} {{q|distal}}
+|c=07| {{IPAfont|wudi}}
+|c=08| {{IPAfont|ibə́}} {{q|unstressed short form}}, {{IPAfont|ibeʔ}} {{q|stressed short form}}, {{IPAfont|irə́bə́}} {{q|unstressed singular long form}}, {{IPAfont|irə́beʔ}} {{q|stressed singular long form}}, {{IPAfont|irə́hɤ́bə́}} {{q|unstressed plural long form}}, {{IPAfont|irə́hɤ́beʔ}} {{q|stressed plural long form}}
+|c=09| {{IPAfont|nna}} {{q|singular}}, {{IPAfont|ŋkha}}, {{IPAfont|nnakha}} {{q|plural}}
+|-
+|i=No| 9
+|c=en| {{l|en|here}}
+|c=01| same as ''this''
+|c=02| {{l|my|ဒီမှာ}}
+|c=03| {{l|bo|འདིར}}
+|c=04| {{l|txg|𗣜}}
+|c=05| {{l|sit-jap|kutɕu}}, {{l|sit-jap|kɯre}}
+|c=06| {{l|duu|gya}}, {{l|duu|gya do}}
+|c=07| {{IPAfont|tshô}}
+|c=08| {{IPAfont|akə́}}
+|c=09| {{IPAfont|nhe}}
+|-
+|i=No| 10
+|c=en| {{l|en|there}}
+|c=01| same as ''that''
+|c=02| {{l|my|ဟိုမှာ}}
+|c=03| {{l|bo|དེར}}
+|c=04| {{l|txg|𗳺}}
+|c=05| {{l|sit-jap|nɯtɕu}}, {{l|sit-jap|nɯre}}
+|c=06| {{l|duu|ko do}}
+|c=07|
+|c=08| {{IPAfont|ikə́}}
+|c=09| {{IPAfont|nnhe}}
+|-
+|i=No| 11
+|c=en| {{l|en|who}}
+|c=01| {{l|zh|孰}} ({{IPAfont|*[d]uk}} (B-S), {{IPAfont|*djɯwɢ}} (ZS))
+|c=02| {{l|my|ဘယ်သူ}}
+|c=03| {{l|bo|སུ}}
+|c=04| {{l|txg|𗖶}}
+|c=05| {{l|sit-jap|ɕɯ}}
+|c=06| {{l|duu|vmi}}
+|c=07| {{IPAfont|’ê}}
+|c=08| {{IPAfont|hwé}}
+|c=09| {{IPAfont|isa}}
+|-
+|i=No| 12
+|c=en| {{l|en|what}}
+|c=01| {{l|zh|何}} ({{IPAfont|*[ɡ]ˤaj}} (B-S), {{IPAfont|*ɡaːl}} (ZS))<br/>{{l|zh|奚}} ({{IPAfont|*[ɡ]ˤe}} (B-S), {{IPAfont|*ɡeː}} (ZS))<br/>{{l|zh|曷}} ({{IPAfont|*[ɡ]ˤat}} (B-S), {{IPAfont|*ɡaːd}} (ZS))
+|c=02| {{l|my|ဘာ}}
+|c=03| {{l|bo|ག་རེ}}
+|c=04| {{l|txg|𗣄}}
+|c=05| {{l|sit-jap|tɕʰi}} (probably from {{cog|bo|ཅི}}), cognate native form {{l|sit-jap|tsʰi-}} found in {{l|sit-jap|tsʰitsuku||whatever}}
+|c=06| {{l|duu|tvng}}, {{l|vi|vtvng}}
+|c=07| {{IPAfont|zhâ}}
+|c=08| {{IPAfont|cà}}, {{IPAfont|càlì}}, {{IPAfont|càlìlì}}
+|c=09| {{IPAfont|i}}, {{IPAfont|ina}}, {{IPAfont|iya}}
+|-
+|i=No| 13
+|c=en| {{l|en|where}}
+|c=01| same as ''what''
+|c=02| {{l|my|ဘယ်}}
+|c=03| {{l|bo|ག་པར}}
+|c=04| {{l|txg|}}
+|c=05| {{l|sit-jap|ŋotɕu}}, {{l|sit-jap|ŋoj}}
+|c=06| {{l|duu|vra}}
+|c=07| {{IPAfont|’au}}
+|c=08| {{IPAfont|bə́kə}}, {{IPAfont|bə́rə́kə́}}, {{IPAfont|bə́nɤ́}}, {{IPAfont|bə́rə́nɤ́}}
+|c=09| {{IPAfont|heʔne}}, {{IPAfont|hetne}}
+|-
+|i=No| 14
+|c=en| {{l|en|when}}
+|c=01| same as ''what''
+|c=02| {{l|my|ဘယ်တော့}}, {{l|my|ဘယ်တုန်းက}}
+|c=03| {{l|bo|ག་དུས}}
+|c=04| {{l|txg|𗾮}}
+|c=05| {{l|sit-jap|tʰɤjtɕu}}
+|c=06| {{l|duu|vdang}}
+|c=07| {{IPAfont|’arwa}}
+|c=08| {{IPAfont|bə́doʔkə́}}
+|c=09| {{IPAfont|heʔniŋ}}, {{IPAfont|hetniŋ}}
+|-
+|i=No| 15
+|c=en| {{l|en|how}}
+|c=01| {{l|zh|安}} ({{IPAfont|*[ʔ]ˤa[n]}} (B-S), {{IPAfont|*qaːn}} (ZS))<br/>{{l|zh|焉}} ({{IPAfont|*ʔa[n]}} (B-S), {{IPAfont|*qan, *qran}} (ZS)), some of the interrogative terms above
+|c=02| {{l|my|ဘယ်လို}}
+|c=03| {{l|bo|ག་ལ}}
+|c=04| {{l|txg|𘕣}}
+|c=05| combining {{l|sit-jap|tɕʰi}} with the verbs {{l|sit-jap|fse||to be like}} or {{l|sit-jap|stu||to do like}}
+|c=06| {{l|duu|tei}}, {{l|vi|tvngkya}}
+|c=07|
+|c=08| {{IPAfont|bəruʔ}}
+|c=09| {{IPAfont|imin}}
+|-
+|i=No| 16
+|c=en| {{l|en|not}}
+|c=01| Several terms, such as {{l|zh|不}} ({{IPAfont|*pəʔ}} (B-S), {{IPAfont|*pɯ, *pɯʔ, *pɯ'}} (ZS))<br/>{{l|zh|毋}} ({{IPAfont|*mo}} (B-S), {{IPAfont|*ma}} (ZS))
+|c=02| {{l|my|မ}}...{{l|my|ဘူး}}
+|c=03| {{l|bo|མེད}}, {{l|bo|མིན}}
+|c=04| {{l|txg|𗅋}}
+|c=05| mainly expressed by negative prefixes: {{l|sit-jap|mɤ-}}, {{l|sit-jap|mɯ-}}, {{l|sit-jap|ma-}}, {{l|sit-jap|mɯ́j-}}, with distribution determined by TAME and finiteness.
+|c=06| {{l|duu|mv-}}
+|c=07| {{IPAfont|ma-}} {{q|perfective}}, {{IPAfont|me-}} {{q|imperfective-future, verb roots with non-high vowel}}, {{IPAfont|mi-}} {{q|imperfective-future, verb roots with high vowel}}
+|c=08| {{IPAfont|mà}}
+|c=09| constructions involved affixes such as {{IPAfont|me(N)-}}, {{IPAfont|N-…-n}}, {{IPAfont|-nin}}
+|-
+|i=No| 17
+|c=en| {{l|en|all}}
+|c=01| {{l|zh|凡}} ({{IPAfont|*[b]rom}} (B-S), {{IPAfont|*bom}} (ZS))
+|c=02| {{l|my|အားလုံး}}
+|c=03| {{l|bo|ཚང་མ}}
+|c=04| {{l|txg|𗄊}}
+|c=05| {{l|sit-jap|rmɯrmi}}
+|c=06| {{l|duu|vshing}}, {{l|duu|svnaq}}
+|c=07| {{IPAfont|pura}}, {{IPAfont|rita}}
+|c=08| {{IPAfont|tʰúmlà}}, {{IPAfont|bî}}, {{IPAfont|cʰôcʰiʔ}}
+|c=09| {{IPAfont|ghak}}
+|-
+|i=No| 18
+|c=en| {{l|en|many}}
+|c=01| {{l|zh|多}} ({{IPAfont|*[t.l]ˤaj}} (B-S), {{IPAfont|*ʔl'aːl}} (ZS))
+|c=02| {{l|my|များ}}
+|c=03| {{l|bo|མང་བ}}
+|c=04| {{l|txg|𗫔}}, {{l|txg|𗮅}}, {{l|txg|𘜗}}, {{l|txg|𗧸}}, {{l|txg|𗫤}}
+|c=05| {{l|sit-jap|ʑimkʰɤm}}, {{l|sit-jap|kʰro}}
+|c=06| {{l|duu|beum}}, {{l|duu|mvjeu}}
+|c=07| {{IPAfont|’ngam}}
+|c=08| {{IPAfont|aʒaʔ}}
+|c=09| {{IPAfont|pyak}}
+|-
+|i=No| 19
+|c=en| {{l|en|some}}
+|c=01| {{l|zh|些}} ({{IPAfont|sjaːl}} (ZS))
+|c=02| {{l|my|တချို့}}, {{l|my|အချို့}}
+|c=03| {{l|bo|ཁ་ཤས}}
+|c=04| {{l|txg|}}
+|c=05| {{l|sit-jap|tsuku}}
+|c=06|
+|c=07| {{IPAfont|dakti}}
+|c=08| {{IPAfont|hîŋkʰó}}
+|c=09| {{IPAfont|koi}}
+|-
+|i=No| 20
+|c=en| {{l|en|few}}
+|c=01| {{l|zh|少}} ({{IPAfont|*[s.t]ewʔ}} (B-S), {{IPAfont|*hmjewʔ}} (ZS))
+|c=02| {{l|my|နည်း}}
+|c=03| {{l|bo|ཉུང}}, {{l|bo|ཉུང་ཤས}}, {{l|bo|ཁ་ཤས}}
+|c=04| {{l|txg|𘚇}}
+|c=05| {{l|sit-jap|rkɯn}}
+|c=06| {{l|duu|chuq}}
+|c=07| {{IPAfont|dakti}}
+|c=08|
+|c=09| {{IPAfont|miyaŋ}}, {{IPAfont|mimik}} ('a little')
+|-
+|i=No| 21
+|c=en| {{l|en|other}}
+|c=01| {{l|zh|他}} ({{IPAfont|l̥ˤaj}} (B-S), {{IPAfont|l̥ʰaːl}} (ZS))<br/>{{l|zh|它}} ({{IPAfont|l̥ˤaj}} (B-S), {{IPAfont|l̥ʰaːl}} (ZS))
+|c=02| {{l|my|အခြား}}
+|c=03| {{l|bo|གཞན་དག}}
+|c=04| {{l|txg|𗉲}}, {{l|txg|𘈒}}
+|c=05| {{l|sit-jap|kɯɕte}}, {{l|sit-jap|kɯmaʁ}}
+|c=06|
+|c=07| {{IPAfont|zhanma}}
+|c=08| {{IPAfont|-he}}
+|c=09| {{IPAfont|heko}}
+|-
+|i=No| 22
+|c=en| {{l|en|one}}
+|c=01| {{l|zh|一}} ({{IPAfont|*ʔi[t]}} (B-S), {{IPAfont|*qliɡ}} (ZS))
+|c=02| {{l|my|တစ်}}
+|c=03| {{l|bo|གཅིག}}
+|c=04| {{l|txg|𘈩}}
+|c=05| {{l|sit-jap|ci}}
+|c=06| {{l|duu|kye}}, {{l|duu|ti}}
+|c=07| {{IPAfont|thê}}
+|c=08| {{IPAfont|mɤ̂tʰeʔ}}
+|c=09| {{IPAfont|i}}, {{IPAfont|eko}} {{q|Nepali loan}}
+|-
+|i=No| 23
+|c=en| {{l|en|two}}
+|c=01| {{l|zh|二}} ({{IPAfont|*ni[j]-s}} (B-S), {{IPAfont|*njis}} (ZS))
+|c=02| {{l|my|နှစ်}}
+|c=03| {{l|bo|གཉིས}}
+|c=04| {{l|txg|𗍫}}, {{l|txg|𗍱}}
+|c=05| {{l|sit-jap|ʁnɯz}}
+|c=06| {{l|duu|vni}}
+|c=07| {{IPAfont|zon}}
+|c=08| {{IPAfont|mɤ̂ni}}
+|c=09| {{IPAfont|hiC}} {{q|C- assimilates to the following consonant}}
+|-
+|i=No| 24
+|c=en| {{l|en|three}}
+|c=01| {{l|zh|三}} ({{IPAfont|*s.rum}} (B-S), {{IPAfont|*suːm}} (ZS))
+|c=02| {{l|my|သုံး}}
+|c=03| {{l|bo|གསུམ}}
+|c=04| {{l|txg|𗛰}}, {{l|txg|𘕕}}
+|c=05| {{l|sit-jap|χsɯm}}
+|c=06| {{l|duu|vseum}}
+|c=07| {{IPAfont|sum}}
+|c=08| {{IPAfont|mɤ̂rûm}}
+|c=09| {{IPAfont|sum}}
+|-
+|i=No| 25
+|c=en| {{l|en|four}}
+|c=01| {{l|zh|亖}}/{{l|zh|四}} ({{IPAfont|*s.li[j]-s}} (B-S), {{IPAfont|*hljids}} (ZS))
+|c=02| {{l|my|လေး}}
+|c=03| {{l|bo|བཞི}}
+|c=04| {{l|txg|𗥃}}, {{l|txg|𗝝}}
+|c=05| {{l|sit-jap|kɯβde}}
+|c=06| {{l|duu|vbli}}
+|c=07| {{IPAfont|ble}}
+|c=08| {{IPAfont|bəlí}}
+|c=09| {{q|Nepali loan}}
+|}
+
+== References ==
+<references />
+
+{{Swadesh lists}}
+
+[[ru:Приложение:Списки Сводеша для сино-тибетских языков]]
+[[zh:Wiktionary:汉藏语斯氏核心词]]

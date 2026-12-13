@@ -56,3 +56,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 36 | Laran boot tebes. | Laran boot tebes. | `kurasi-asisten` |
 | 37 | Ami bai eskola. | Ami bai eskola. | `kurasi-asisten` |
 | 38 | Ano-teen fridu. | Ano-teen fridu. | `kurasi-asisten` |
+| 39 | Au han kanin | Au han kanin | `kurasi-asisten swadesh` |
+| 40 | Nia hemi bee | Nia hemi bee | `kurasi-asisten swadesh` |
+| 41 | Uma boot tebes | Uma boot tebes | `kurasi-asisten swadesh` |
+| 42 | Ami bai eskola | Ami bai eskola | `kurasi-asisten swadesh` |
+| 43 | Loron ida rahun | Loron ida rahun | `kurasi-asisten swadesh` |

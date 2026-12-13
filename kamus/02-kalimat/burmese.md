@@ -73,3 +73,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 53 | ကောင်းကင်လှသည် | kau ng kang lhasany | `kurasi-asisten` |
 | 54 | ကျွန်ုပ်တို့ကျောင်းသွားသည် | kywanu p to kyau ng swa sany | `kurasi-asisten` |
 | 55 | ညနေအေးသည် | nyane e sany | `kurasi-asisten` |
+| 56 | ကျွန်တော်ထမင်းစားသည် | kywan tau thamang ca sany | `kurasi-asisten swadesh` |
+| 57 | သူရေသောက်သည် | su re sau k sany | `kurasi-asisten swadesh` |
+| 58 | အိမ်ကြီးသည် | i m kri sany | `kurasi-asisten swadesh` |
+| 59 | ကျွန်ုပ်တို့ကျောင်းသွားသည် | kywanu p to kyau ng swa sany | `kurasi-asisten swadesh` |
+| 60 | ဒီနေ့ပူသည် | di ne pu sany | `kurasi-asisten swadesh` |

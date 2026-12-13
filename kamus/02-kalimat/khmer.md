@@ -73,3 +73,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 53 | មេឃស្អាតណាស់ | mekhs'atnasa | `kurasi-asisten` |
 | 54 | យើងទៅសាលា | yaeungtausala | `kurasi-asisten` |
 | 55 | យប់នេះត្រជាក់ | ybaneahtrchaka | `kurasi-asisten` |
+| 56 | ខ្ញុំញ៉ាំបាយ | khnhoamnhaambay | `kurasi-asisten swadesh` |
+| 57 | គាត់ផឹកទឹក | kataphoektoek | `kurasi-asisten swadesh` |
+| 58 | ផ្ទះធំណាស់ | phtahthamnasa | `kurasi-asisten swadesh` |
+| 59 | យើងទៅសាលា | yaeungtausala | `kurasi-asisten swadesh` |
+| 60 | ថ្ងៃនេះក្តៅ | thngaineahktau | `kurasi-asisten swadesh` |

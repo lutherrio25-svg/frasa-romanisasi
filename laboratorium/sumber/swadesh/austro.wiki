@@ -1,0 +1,2625 @@
+[[File:Austroasiatic-en.png|right|200px]]
+
+This list includes:
+{{Swadesh list family|aav|km|mnw|vi|sed|bdq|pac|kjg|blr|kha}}
+
+* '''[[w:Khmer language|Khmer]]''' &mdash; Cambodia; Khmer branch
+* '''[[w:Mon language|Mon]]''' &mdash; Eastern Burma/Myanmar; Monic branch
+* '''[[w:Vietnamese language|Vietnamese]]''' &mdash; Vietnam; Vietic branch
+* '''[[w:Sedang language|Sedang]]''' &mdash; Vietnam; North Bahnaric, Bahnaric branch
+* '''[[w:Bahnar language|Bahnar]]''' &mdash; Vietnam; Central Bahnaric, Bahnaric branch
+* '''[[w:Katu language|Katu]]''' &mdash; as spoken in the Quảng Nam province of Vietnam; Katuic branch
+* '''[[w:Khmu language|Khmu]]''' &mdash; particularly the Khmu Cuang dialect spoken in Laos; glosses given in broad transcription (such as that {{IPAfont|kndrɔːŋ}} is phonetically {{IPAfont|[kəndrɔːŋ]}}); Khmuic branch
+* '''[[w:Blang language|Blang]]''' &mdash; as spoken in the La Gang village in China, with supplement from the Bang Deng and Man Noi varieties when needed; Palaungic branch
+* '''[[w:Khasi language|Khasi]]''' &mdash; Meghalaya, India; Khasic branch
+* '''[[w:Santali|Santali]]''' &mdash; India; Munda branch
+
+==List==
+{| class="wikitable"
+|i=No|  '''No.'''
+!c=en| Gloss
+!c=01| Khmer
+!c=02| Mon
+!c=03| Vietnamese
+!c=04| Sedang
+!c=05| Bahnar
+!c=06| Katu
+!c=07| Khmu
+!c=08| Blang
+!c=09| Khasi
+!c=10| Santali
+|-
+|i=No| 1
+|c=en| {{l|en|I}}
+|c=01| {{l|km|ខ្ញុំ}}, {{l|km|អញ}}, {{l|km|គ្នា}}, various hierarchical terms
+|c=02| {{l|mnw|အဲ|tr=ʼay}}
+|c=03| {{l|vi|tôi}}, {{l|vi|tao}}, {{l|vi|mình}}, various kinship terms
+|c=04| {{l|sed|á}}
+|c=05| {{l|bdq|inh}}
+|c=06| {{l|kuf|aku}}
+|c=07| {{IPAfont|ʔoʔ}}
+|c=08| {{IPAfont|ʔɯ́t}}
+|c=09| {{l|kha|nga}}
+|c=10| {{l|sat|ᱤᱧ}}
+|-
+|i=No| 2
+|c=en| {{l|en|you}} {{q|singular}}
+|c=01| {{l|km|អ្នក}}, {{l|km|លោក}}, various hierarchical terms
+|c=02| {{l|mnw|ဗှ်ေ|tr=beh}}
+|c=03| {{l|vi|bạn}} {{q|generic}}, {{l|vi|mi}}, {{l|vi|mày}}, various kinship terms
+|c=04| {{l|sed|eh}}, {{l|sed|chuô}} {{q|respecful, used when talking to in-law}}
+|c=05| {{l|bdq|e}}
+|c=06| {{l|kuf|mơới}}, {{l|kuf|măi}}
+|c=07| {{IPAfont|meː}} {{q|masculine}}, {{IPAfont|baː}} {{q|feminine}}
+|c=08| {{IPAfont|mít}}
+|c=09| {{l|kha|phi}}; {{l|kha|me}} {{q|masculine}} and {{l|kha|pha}} {{q|feminine}} are now both derogatory.
+|c=10| {{l|sat|ᱟᱢ}}
+|-
+|i=No| 3
+|c=en| {{l|en|he}}
+|c=01| {{l|km|គាត់}}, {{l|km|គេ}}
+|c=02| {{l|mnw|ဍေံ|tr=ḍeĥ}}
+|c=03| {{l|vi|anh ấy}}, {{l|vi|anh ta}}, {{l|vi|hắn}}, {{l|vi|nó}}, various kinship terms
+|c=04| {{l|sed|gá}}, {{l|sed|kơdrá}} {{q|respecful, used when talking to in-law}}, {{l|sed|mai}}
+|c=05| {{l|bdq|hăp}}, {{l|bdq|sư}}
+|c=06| {{l|kuf|ađoo}}
+|c=07| {{IPAfont|ɡəː}}
+|c=08| {{IPAfont|ʔɤ́n}}
+|c=09| {{l|kha|i}} {{q|common, diminutive}}, {{l|kha|u}} {{q|masculine}}
+|c=10| {{l|sat|ᱩᱱᱤ}}
+|-
+|i=No| 4
+|c=en| {{l|en|we}}
+|c=01| {{l|km|យើង}}
+|c=02| {{l|mnw|ပိုဲ|tr=pəy}}
+|c=03| various compounds contain {{l|vi|mình}}, {{l|vi|ta}} and the kinship terms
+|c=04| {{l|sed|má}} {{q|dual, exclusive}}, {{l|sed|pá}} {{q|dual, inclusive}}, {{l|sed|ngian}} {{q|plural, exclusive}}, {{l|sed|pin}} {{q|plural, inclusive}}
+|c=05| {{l|bdq|ba}} {{q|dual, inclusive}}, {{l|bdq|nhi}} {{q|dual, exclusive}}, {{l|bdq|bơ̆n}} {{q|plural, inclusive}}
+|c=06| {{l|kuf|anhăng}} {{q|dual}}, {{l|kuf|azi}} {{q|exclusive, plural}} {{l|kuf|ahee}} {{q|inclusive, plural}}
+|c=07| {{IPAfont|ʔaʔ}} {{q|dual}}, {{IPAfont|ʔiʔ}} {{q|plural}}
+|c=08| {{IPAfont|ʔɛ́t}}
+|c=09| {{l|kha|ngi}}
+|c=10| {{l|sat|ᱟᱹᱞᱤᱧ}} {{q|dual}}, {{l|sat|ᱟᱞᱮ}} {{q|plural}}
+|-
+|i=No| 5
+|c=en| {{l|en|you}} {{q|plural}}
+|c=01| {{l|km|ពួកអ្នក}}, {{l|km|លោកអ្នក}}
+|c=02| {{l|mnw|ဗှ်ေတံ|tr=beh taʼ}}
+|c=03| {{l|vi|bay}}, {{l|vi|bây}}, various compounds contain kinship terms
+|c=04| {{l|sed|pó}}
+|c=05| {{l|bdq|ʼmih}} {{q|dual}}, {{l|bdq|iĕm}} {{q|plural}}
+|c=06| {{l|kuf|anhi}} {{q|dual}}, {{l|kuf|apee}} {{q|plural}}
+|c=07| {{IPAfont|sbaː}} {{q|dual}}, {{IPAfont|bɔː}} {{q|plural}}
+|c=08| {{IPAfont|pɛ́t}}
+|c=09| {{l|kha|phi}}
+|c=10| {{l|sat|ᱟᱹᱵᱤᱱ}} {{q|dual}}, {{l|sat|ᱟᱯᱮ}} {{q|plural}}
+|-
+|i=No| 6
+|c=en| {{l|en|they}}
+|c=01| {{l|km|គាត់}}, {{l|km|គេ}}, {{l|km|ពួកគេ}}, {{l|km|ពួកគាត់}}
+|c=02| {{l|mnw|ညး|tr=ñaḥ}}
+|c=03| {{l|vi|họ}}, {{l|vi|chúng}}, various compounds contain kinship terms
+|c=04| {{l|sed|pốu}}, {{l|sed|vai}}
+|c=05| various compounds with {{l|bdq|kan}}, {{l|bdq|de}} and the 3rd person singular pronouns
+|c=06| {{l|kuf|anhi đoo}} {{q|dual}}, {{l|kuf|pơđoo}} {{q|plural}}
+|c=07| {{IPAfont|snaː}} {{q|dual}}, {{IPAfont|nɔː}} {{q|plural}}
+|c=08| {{IPAfont|kɛ̀t}}
+|c=09| {{l|kha|ki}}
+|c=10| {{l|sat|ᱩᱱᱠᱤᱱ}} {{q|dual}}, {{l|sat|ᱩᱱᱠᱩ}} {{q|plural}}
+|-
+|i=No| 7
+|c=en| {{l|en|this}}
+|c=01| {{l|km|នេះ}}
+|c=02| {{l|mnw|ဏံ|tr=ṇaʼ}}
+|c=03| {{l|vi|này}}
+|c=04| {{l|sed|kố}}
+|c=05| {{l|bdq|ʼnâu}}, {{l|bdq|ʼnŏu}}, {{l|bdq|ʼnu}}
+|c=06| {{l|kuf|}}
+|c=07| {{IPAfont|niʔ}}
+|c=08| {{IPAfont|níʔ}}
+|c=09| {{l|kha|une}} {{q|masculine}}, {{l|kha|kane}} {{q|feminine}}
+|c=10| {{l|sat|ᱱᱚᱣᱟ}}, {{l|sat|ᱱᱚᱶᱟ}}
+|-
+|i=No| 8
+|c=en| {{l|en|that}}
+|c=01| {{l|km|នោះ}}
+|c=02| {{l|mnw|တေံ|tr=teʼ}}
+|c=03| {{l|vi|đó}}, {{l|vi|đấy}}
+|c=04| {{l|sed|me}}, {{l|sed|tá}}
+|c=05| {{l|bdq|'noh}}, {{l|bdq|noh}}
+|c=06| {{l|kuf|tôh}}, {{l|kuf|têh}}, {{l|kuf|chooh}}
+|c=07| {{IPAfont|ʰnaːj}}
+|c=08| {{IPAfont|kʰà.nòʔ}}
+|c=09| various
+|c=10| {{l|sat|ᱚᱱᱟ}}
+|-
+|i=No| 9
+|c=en| {{l|en|here}}
+|c=01| {{l|km|ទីនេះ}}, {{l|km|ឯនេះ}}
+|c=02| {{l|mnw|အနံ|tr=/ʔənɔʔ/}}
+|c=03| {{l|vi|đây}}, {{l|vi|đằng này}}
+|c=04| {{l|sed|a kố}}
+|c=05| {{l|bdq|ŏu}}, {{l|bdq|âu}}
+|c=06| {{l|kuf|oói đớu}}
+|c=07| {{IPAfont|daʔ ʰniʔ}}
+|c=08| {{IPAfont|jóŋ.ɛ́n}}
+|c=09| {{l|kha|hangne}}
+|c=10| {{l|sat|ᱱᱚᱰᱮ}}
+|-
+|i=No| 10
+|c=en| {{l|en|there}}
+|c=01| {{l|km|ទីនោះ}}, {{l|km|នាយ}}
+|c=02| {{l|mnw|အတေံ|tr=/ʔəteʔ/}}
+|c=03| {{l|vi|đó}}, {{l|vi|kia}}, {{l|vi|đấy}}, compounds of these words with {{l|vi|đằng}}
+|c=04| {{l|sed|u tá}}
+|c=05| {{l|bdq|ʼnoh}} {{q|medial}}, {{l|bdq|to}} {{q|distal}}
+|c=06| {{l|kuf|đeék}}
+|c=07| {{IPAfont|daʔ ʰnaːj}}
+|c=08| {{IPAfont|jóŋ.mùʔ}}
+|c=09| various
+|c=10| {{l|sat|ᱦᱟᱸᱰᱮ}}
+|-
+|i=No| 11
+|c=en| {{l|en|who}}
+|c=01| {{l|km|អ្នកណា}}, {{l|km|នរណា}}
+|c=02| {{l|mnw|ညးဂှ်|tr=/ɲɛ̤h ko̤h/}}
+|c=03| {{l|vi|ai}}
+|c=04| {{l|sed|kơloh 'na}}, {{l|sed|kơbố}}
+|c=05| {{l|bdq|bu}}
+|c=06| {{l|kuf|ngai}}
+|c=07| {{IPAfont|məʔ}}
+|c=08| {{IPAfont|nɤ́n}}
+|c=09| {{l|kha|uno}} {{q|masculine}}, {{l|kha|kano}} {{q|feminine}}, {{l|kha|kino}} {{q|plural}}
+|c=10| {{l|sat|ᱚᱠᱚᱭ}}
+|-
+|i=No| 12
+|c=en| {{l|en|what}}
+|c=01| {{l|km|អ្វី}}, {{l|km|ស្អី}}, {{l|km|អី}}
+|c=02| {{l|mnw|မူ|tr=/mòʔ/}}
+|c=03| {{l|vi|gì}}, {{l|vi|chi}}
+|c=04| {{l|sed|klai}}
+|c=05| {{l|bdq|kiơ}}
+|c=06| {{l|kuf|hơớu}}
+|c=07| {{IPAfont|ʰməh}}
+|c=08| {{IPAfont|ká.náw}}
+|c=09| {{l|kha|uei}} {{q|masculine}}, {{l|kha|kaei}} {{q|feminine}}, {{l|kha|kiei}} {{q|plural}}, {{l|kha|aiu}}
+|c=10| {{l|sat|ᱪᱮᱫ}}
+|-
+|i=No| 13
+|c=en| {{l|en|where}}
+|c=01| {{l|km|ឯណា}}, {{l|km|នៅឯណា}}
+|c=02| {{l|mnw|အလှဵု|tr=/əlɒ/}}
+|c=03| {{l|vi|đâu}}
+|c=04| {{l|sed|u lai}}
+|c=05| {{l|bdq|yơ}}, {{l|bdq|tơ yơ}}
+|c=06| {{l|kuf|ha-oói}}
+|c=07| {{IPAfont|daʔ məʔ}}, {{IPAfont|ar məʔ}}
+|c=08| {{IPAfont|jóŋ.mṳ̀h}} (Man Noi)
+|c=09| {{l|kha|hangno}}
+|c=10| {{l|sat|ᱚᱠᱟᱨᱮ}}
+|-
+|i=No| 14
+|c=en| {{l|en|when}}
+|c=01| {{l|km|ពេលណា}}
+|c=02| {{l|mnw|ဆောဝ်လအ်|tr=/chəlɔʔ/}}
+|c=03| {{l|vi|khi}}, {{l|vi|khi nào}}
+|c=04| {{l|sed|lalai}}
+|c=05| {{l|bdq|la-yơ}}
+|c=06| {{l|kuf|bêl oói}}
+|c=07| {{IPAfont|ɲaːm məʔ}}
+|c=08| {{IPAfont|jà.mù}}
+|c=09| {{l|kha|lano}} {{q|past}}, {{l|kha|mynno}} {{q|future}}
+|c=10| {{l|sat|ᱛᱤᱨᱮ}}, {{l|sat|ᱛᱤᱥ}}
+|-
+|i=No| 15
+|c=en| {{l|en|how}}
+|c=01| {{l|km|របៀបណា}}
+|c=02| {{l|mnw|သာ်လဵု|tr=/həlɒ/}}
+|c=03| {{l|vi|sao}}, {{l|vi|thế nào}}
+|c=04| {{l|sed|ti lai}}
+|c=05| {{l|bdq|lơliơ}}, {{l|bdq|thoi yơ}}
+|c=06| {{l|kuf|hơngkớnh}}
+|c=07| {{IPAfont|nɛːw məʔ}}
+|c=08| {{IPAfont|kù.jòh}} (Man Noi)
+|c=09| {{l|kha|kumno}}
+|c=10| {{l|sat|ᱪᱮᱫ ᱞᱮᱠᱟᱛᱮ}}
+|-
+|i=No| 16
+|c=en| {{l|en|not}}
+|c=01| {{l|km|មិន}}, {{l|km|ពុំ}} (usually with {{l|km|ទេ}}), {{l|km|ឥត}}
+|c=02| {{l|mnw|ဟွံ|tr=hwaʼ}}
+|c=03| {{l|vi|không}}, {{l|vi|đâu}}, {{l|vi|chẳng}}, {{l|vi|chả}}, some other terms
+|c=04| {{l|sed|ôh}}, {{l|sed|ôh ta}}, {{l|sed|pa}}, {{l|sed|páng}}
+|c=05| {{l|bdq|ưh}}
+|c=06| {{l|kuf|kăh}}
+|c=07| {{IPAfont|kʰat}}
+|c=08| {{IPAfont|ʔú.ɲɤ̀h}}
+|c=09| {{l|kha|m}} after a vowel and {{l|kha|ym}} after a consonant, cliticized to the pronoun.
+|c=10| {{l|sat|ᱵᱟᱝ}}
+|-
+|i=No| 17
+|c=en| {{l|en|all}}
+|c=01| {{l|km|គ្រប់}}, {{l|km|ទាំងអស់}}, {{l|km|ទាំង}}
+|c=02| {{l|mnw|အိုတ်သီု|tr=ʼət səṁ}}
+|c=03| {{l|vi|tất cả}}, {{l|vi|mọi}}, {{l|vi|hết}}
+|c=04| {{l|sed|hrĩ}}, {{l|sed|ilui}}, {{l|sed|pang tai}}, {{l|sed|pung}}, {{l|sed|su}}, {{l|sed|tap}}, {{l|sed|túm}}
+|c=05| {{l|bdq|ʼdă ʼdăng}}
+|c=06| {{l|kuf|pazêng}}
+|c=07| {{IPAfont|sam}}, {{IPAfont|loːc}}
+|c=08| {{IPAfont|pɛ́n}} (Man Noi)
+|c=09| {{l|kha|baroh}}
+|c=10| {{l|sat|ᱡᱚᱛᱚ}}, {{l|sat|ᱡᱷᱚᱛᱚ}}
+|-
+|i=No| 18
+|c=en| {{l|en|many}}
+|c=01| {{l|km|ច្រើន}}
+|c=02| {{l|mnw|ဂၠိုၚ်|tr=gləṅ}}
+|c=03| {{l|vi|nhiều}}
+|c=04| {{l|sed|'nang}}, {{l|sed|hen}}, {{l|sed|khàt}}, {{l|sed|nga}}
+|c=05| {{l|bdq|lơ}}, {{l|bdq|ăl}}
+|c=06| {{l|kuf|bớk}}
+|c=07| {{IPAfont|ɡɨʔ}} {{q|of human}}, {{IPAfont|maːk}}
+|c=08| {{IPAfont|hɤ́n}}
+|c=09| {{l|kha|bun}}
+|c=10| {{l|sat|ᱟᱭᱢᱟ}}
+|-
+|i=No| 19
+|c=en| {{l|en|some}}
+|c=01| {{l|km|ខ្លះ}}
+|c=02| {{l|mnw||tr=}}
+|c=03| {{l|vi|vài}}, {{l|vi|mấy}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|ʼbar pêng ʼnu}}
+|c=06| {{l|kuf|ớngmơ}}, {{l|kuf|mơ bớk}}
+|c=07| {{IPAfont|laːŋ}}
+|c=08| {{IPAfont|kúj.ŋɔ́n}} (Bang Deng)
+|c=09| {{l|kha|katto-katne}}
+|c=10| {{l|sat|ᱛᱷᱚᱲᱟ}}, {{l|sat|ᱟᱫᱚᱢ}}
+|-
+|i=No| 20
+|c=en| {{l|en|few}}
+|c=01| {{l|km|តិច}}
+|c=02| {{l|mnw|အောန်|tr=ʼon}}
+|c=03| {{l|vi|ít}}
+|c=04| {{l|sed|ia}}, {{l|sed|i-ia}}
+|c=05| {{l|bdq|tơ̆ sĕt}}
+|c=06| {{l|kuf|hắt}}, {{l|kuf|ơmbơớiq}}
+|c=07| {{IPAfont|dɛk}}
+|c=08| {{IPAfont|lɛ́ʲɲ}}
+|c=09| {{l|kha|khyndiat}}
+|c=10| {{l|sat|ᱛᱷᱚᱲᱟ}}
+|-
+|i=No| 21
+|c=en| {{l|en|other}}
+|c=01| {{l|km|ទៀត}}, {{l|km|ដទៃ}}
+|c=02| {{l|mnw|တၞံ|tr=/kənɔh/}}
+|c=03| {{l|vi|khác}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|}}
+|c=06| {{l|kuf|lalơới}}
+|c=07|
+|c=08|
+|c=09| {{l|kha|}}
+|c=10| {{l|sat|ᱮᱴᱟᱜ}}
+|-
+|i=No| 22
+|c=en| {{l|en|one}}
+|c=01| {{l|km|មួយ}}
+|c=02| {{l|mnw|မွဲ|tr=mway}}
+|c=03| {{l|vi|một}}
+|c=04| {{l|sed|môi}}
+|c=05| {{l|bdq|mônh}}
+|c=06| {{l|kuf|mứi}}
+|c=07| {{IPAfont|moːj}}
+|c=08| {{IPAfont|kà.tìʔ}}
+|c=09| {{l|kha|wei}}, {{l|kha|shi}}
+|c=10| {{l|sat|ᱢᱤᱫ}}
+|-
+|i=No| 23
+|c=en| {{l|en|two}}
+|c=01| {{l|km|ពីរ}}
+|c=02| {{l|mnw|ၜါ|tr=ḅā}}
+|c=03| {{l|vi|hai}}
+|c=04| {{l|sed|péa}}
+|c=05| {{l|bdq|ʼbar}}
+|c=06| {{l|kuf|bơr}}
+|c=07| {{IPAfont|baːr}}
+|c=08| {{IPAfont|lál}}
+|c=09| {{l|kha|ar}}
+|c=10| {{l|sat|ᱵᱟᱨ}}
+|-
+|i=No| 24
+|c=en| {{l|en|three}}
+|c=01| {{l|km|បី}}
+|c=02| {{l|mnw|ပိ|tr=pi}}
+|c=03| {{l|vi|ba}}
+|c=04| {{l|sed|pái}}
+|c=05| {{l|bdq|pêng}}
+|c=06| {{l|kuf|pee}}
+|c=07| {{IPAfont|peʔ}}
+|c=08| {{IPAfont|lɔ́j}}
+|c=09| {{l|kha|laj}}
+|c=10| {{l|sat|ᱯᱮ}}
+|-
+|i=No| 25
+|c=en| {{l|en|four}}
+|c=01| {{l|km|បួន}}
+|c=02| {{l|mnw|ပန်|tr=/pɔn/}}
+|c=03| {{l|vi|bốn}}
+|c=04| {{l|sed|pún}}
+|c=05| {{l|bdq|puăn}}
+|c=06| {{l|kuf|puôn}}
+|c=07| {{IPAfont|puːl}}, {{IPAfont|siː}}, {{IPAfont|puən}} {{q|in spirit ceremony}}
+|c=08| {{IPAfont|pún}}
+|c=09| {{l|kha|saw}}
+|c=10| {{l|sat|ᱯᱩᱱ}}
+|-
+|i=No| 26
+|c=en| {{l|en|five}}
+|c=01| {{l|km|ប្រាំ}}
+|c=02| {{l|mnw|မသုန်|tr=/pəsɔn/}}
+|c=03| {{l|vi|năm}}
+|c=04| {{l|sed|pơtám}}
+|c=05| {{l|bdq|pơʼdăm}}
+|c=06| {{l|kuf|xơơng}}
+|c=07| {{IPAfont|haː}}, {{IPAfont|pɨəŋ}} {{q|in spirit ceremony}}
+|c=08| {{IPAfont|pʰɔ́n}}
+|c=09| {{l|kha|san}}
+|c=10| {{l|sat|ᱢᱚᱬᱮ}}
+|-
+|i=No| 27
+|c=en| {{l|en|six}}
+|c=01| {{l|km|ប្រាំមួយ}}
+|c=02| {{l|mnw|တရဴ|tr=/kərao/}}
+|c=03| {{l|vi|sáu}}
+|c=04| {{l|sed|tơdrốu}}
+|c=05| {{l|bdq|tơdrŏu}}, {{l|bdq|tơdrâu}}
+|c=06| {{l|kuf|chơpăt}}
+|c=07| {{IPAfont|ʰrok}}, {{IPAfont|tɔːl}} {{q|in spirit ceremony}}
+|c=08| {{IPAfont|lèh}}
+|c=09| {{l|kha|hynriew}}
+|c=10| {{l|sat|ᱛᱩᱨᱩᱭ}}
+|-
+|i=No| 28
+|c=en| {{l|en|seven}}
+|c=01| {{l|km|ប្រាំពីរ}}
+|c=02| {{l|mnw|ထပှ်|tr=/həpɔh/}}
+|c=03| {{l|vi|bảy}}
+|c=04| {{l|sed|tơpah}}
+|c=05| {{l|bdq|tơpơh}}
+|c=06| {{l|kuf|tơpớl}}, {{l|kuf|tơpơớl}}
+|c=07| {{IPAfont|cet}}, {{IPAfont|ɡuːl}} {{q|in spirit ceremony}}
+|c=08| {{IPAfont|há.réʔ}}
+|c=09| {{l|kha|hynniew}}
+|c=10| {{l|sat|ᱮᱭᱟᱭ}}
+|-
+|i=No| 29
+|c=en| {{l|en|eight}}
+|c=01| {{l|km|ប្រាំបី}}
+|c=02| {{l|mnw|ဒ္စာံ|tr=/həcam/}}
+|c=03| {{l|vi|tám}}
+|c=04| {{l|sed|tơhéam}}
+|c=05| {{l|bdq|tơhngam}}
+|c=06| {{l|kuf|tơkool}}
+|c=07| {{IPAfont|pɛːt}}, {{IPAfont|taːm}} {{q|general numeral}}, {{IPAfont|tiʔ}} {{q|in spirit ceremony}}
+|c=08| {{IPAfont|kʰróŋ.tíʔ}}
+|c=09| {{l|kha|phra}}
+|c=10| {{l|sat|ᱤᱨᱟᱹᱞ}}
+|-
+|i=No| 30
+|c=en| {{l|en|nine}}
+|c=01| {{l|km|ប្រាំបួន}}
+|c=02| {{l|mnw|ဒစိတ်|tr=/həcit/}}
+|c=03| {{l|vi|chín}}
+|c=04| {{l|sed|tơchên}}
+|c=05| {{l|bdq|tơsĭn}}
+|c=06| {{l|kuf|tơkiêh}}
+|c=07| {{IPAfont|kaːw}}, {{IPAfont|kaːj}}
+|c=08| {{IPAfont|sá.tím}}
+|c=09| {{l|kha|khyndai}}
+|c=10| {{l|sat|ᱟᱨᱮ}}
+|-
+|i=No| 31
+|c=en| {{l|en|ten}}
+|c=01| {{l|km|ដប់}}
+|c=02| {{l|mnw|စှ်|tr=cah}}
+|c=03| {{l|vi|mười}}
+|c=04| {{l|sed|chat}}
+|c=05| {{l|bdq|jĭt}}
+|c=06| {{l|kuf|mứi zết}}
+|c=07| {{IPAfont|sip}}, {{IPAfont|ɡal}} {{q|in spirit ceremony}}
+|c=08| {{IPAfont|kúl}}
+|c=09| {{l|kha|shiphew}}
+|c=10| {{l|sat|ᱜᱮᱞ}}
+|-
+|i=No| 32
+|c=en| {{l|en|big}}
+|c=01| {{l|km|ធំ}}
+|c=02| {{l|mnw|ဇၞော်|tr=jnok}}
+|c=03| {{l|vi|to}}, {{l|vi|lớn}}, {{l|vi|bự}}
+|c=04| {{l|sed|au}}, {{l|sed|hơdrah}}, {{l|sed|kan}}, {{l|sed|tơgoh}}
+|c=05| {{l|bdq|tih}}
+|c=06| {{l|kuf|pớq}}, {{l|kuf|gamăk}}
+|c=07| {{IPAfont|bus}}, {{IPAfont|ʰnam}}
+|c=08| {{IPAfont|hɔ́n}}
+|c=09| {{l|kha|heh}}
+|c=10| {{l|sat|ᱢᱟᱨᱟᱝ}}
+|-
+|i=No| 33
+|c=en| {{l|en|long}}
+|c=01| {{l|km|វែង}}
+|c=02| {{l|mnw|ဂၠိၚ်|tr=gliṅ}}
+|c=03| {{l|vi|dài}}
+|c=04| {{l|sed|hơdrah}}, {{l|sed|tế}}, {{l|sed|xón}}
+|c=05| {{l|bdq|kơjung}}
+|c=06| {{l|kuf|dal}}
+|c=07| {{IPAfont|waːŋ}}
+|c=08| {{IPAfont|láŋ}}
+|c=09| {{l|kha|jrong}}
+|c=10| {{l|sat|ᱡᱤᱞᱤᱧ}}
+|-
+|i=No| 34
+|c=en| {{l|en|wide}}
+|c=01| {{l|km|ល្ហ}}, {{l|km|ទូលាយ}}
+|c=02| {{l|mnw|သၠဲ|tr=/hloa/}}
+|c=03| {{l|vi|rộng}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|să}}
+|c=06| {{l|kuf|bhươh}}, {{l|kuf|tai}}
+|c=07| {{IPAfont|wah}}
+|c=08| {{IPAfont|wà̤h}}
+|c=09| {{l|kha|iar}}
+|c=10| {{l|sat|ᱚᱥᱟᱨ}}
+|-
+|i=No| 35
+|c=en| {{l|en|thick}}
+|c=01| {{l|km|ក្រាស់}}
+|c=02| {{l|mnw|တီု|tr=/tɒm/}}
+|c=03| {{l|vi|dày}}
+|c=04| {{l|sed|hơbo}}
+|c=05| {{l|bdq|hơʼbơ̆l}}
+|c=06| {{l|kuf|kơớng}}
+|c=07| {{IPAfont|hmbɨl}}
+|c=08| {{IPAfont|ká.pɤ́l}} (Bang Deng)
+|c=09| {{l|kha|rben}}/{{l|kha|ryben}}
+|c=10| {{l|sat|ᱤᱵᱤᱞ}}
+|-
+|i=No| 36
+|c=en| {{l|en|heavy}}
+|c=01| {{l|km|គរុ}}
+|c=02| {{l|mnw|သ္ဇိုၚ်|tr=sjəṅ}}
+|c=03| {{l|vi|nặng}}
+|c=04| {{l|sed|hngám}}
+|c=05| {{l|bdq|hngăm}}, {{l|bdq|trăp}}
+|c=06| {{l|kuf|klơớng}}, {{l|kuf|haleéng}}
+|c=07| {{IPAfont|ktam}}
+|c=08| {{IPAfont|sà.kɪ̀n}}
+|c=09| {{l|kha|khia}}
+|c=10| {{l|sat|ᱦᱟᱢᱟᱞ}}
+|-
+|i=No| 37
+|c=en| {{l|en|small}}
+|c=01| {{l|km|តូច}}
+|c=02| {{l|mnw|ဍောတ်|tr=ḍot}} {{q|not fully grown}}
+|c=03| {{l|vi|nhỏ}}, {{l|vi|bé}}
+|c=04| {{l|sed|kơrú}}, {{l|sed|hơdreng}}, {{l|sed|kúan}}, {{l|sed|tơxín}}
+|c=05| {{l|bdq|iĕ}}/{{l|bdq|ʼyĕ}}
+|c=06| {{l|kuf|kikét}}, {{l|kuf|cakét}}
+|c=07| {{IPAfont|ɲɛʔ}}
+|c=08| {{IPAfont|ʔɛ́t}}
+|c=09| {{l|kha|rit}}
+|c=10| {{l|sat|ᱠᱟᱴᱤᱡ}}, {{l|sat|ᱦᱩᱰᱤᱧ}}
+|-
+|i=No| 38
+|c=en| {{l|en|short}}
+|c=01| {{l|km|ខ្លី}}, {{l|km|ទាប}}
+|c=02| {{l|mnw|ဂၠေံ|tr=gleʼ}}
+|c=03| {{l|vi|ngắn}} {{q|in length}}, {{l|vi|lùn}} {{q|of height}}
+|c=04| {{l|sed|'nai}}
+|c=05| {{l|bdq|kơđeh}}
+|c=06| {{l|kuf|katứiq}}, {{l|kuf|katơớiq}} {{q|in length}}, {{l|kuf|êp}}, {{l|kuf|đếq}} {{q|in height}}
+|c=07| {{IPAfont|hndeʔ}}, {{IPAfont|liət}}
+|c=08| {{IPAfont|ŋɛ́ʲɲ}}
+|c=09| {{l|kha|lyngkot}}
+|c=10| {{l|sat|ᱠᱟᱴᱤᱡ}}
+|-
+|i=No| 39
+|c=en| {{l|en|narrow}}
+|c=01| {{l|km|ចង្អៀត}}
+|c=02| {{l|mnw|က္ဍန်|tr=/dɔn/}}
+|c=03| {{l|vi|hẹp}}
+|c=04| {{l|sed|ha}}
+|c=05| {{l|bdq|hrăt}}
+|c=06| {{l|kuf|nheét}}
+|c=07| {{IPAfont|sɡɛːp}}
+|c=08| {{IPAfont|ʔá.lɪ́t}}
+|c=09| {{l|kha|khim}}
+|c=10| {{l|sat|ᱥᱟᱠᱲᱟ}}
+|-
+|i=No| 40
+|c=en| {{l|en|thin}}
+|c=01| {{l|km|ស្គម}}, {{l|km|ស្ដើង}}
+|c=02| {{l|mnw|ဇြာဲ|tr=/sa̤i/}} {{q|skinny}}, {{l|mnw|တြဳ|tr=/krɔe/}}
+|c=03| {{l|vi|ốm}}, {{l|vi|gầy}} {{q|skinny}}, {{l|vi|mỏng}}
+|c=04| {{l|sed|chím}}, {{l|sed|hréi}}, {{l|sed|rơtáng}}
+|c=05| {{l|sed|hơkĕ}}, {{l|sed|akĕ}} {{q|skinny}}, {{l|bdq|hơtăng}}
+|c=06| {{l|kuf|ooch}} {{q|skinny}}, {{l|kuf|kađăq}}
+|c=07| {{IPAfont|hnɟɔʔ}}, {{IPAfont|hndaʔ}}
+|c=08| {{IPAfont|hɪ́l}} (Bang Deng)
+|c=09| {{l|kha|stang}}
+|c=10| {{l|sat|ᱱᱟᱱᱦᱟ}}
+|-
+|i=No| 41
+|c=en| {{l|en|woman}}
+|c=01| {{l|km|ស្ត្រី}}, {{l|km|ស្រី}}
+|c=02| {{l|mnw|ဗြဴ|tr=prɛ̀a}}
+|c=03| {{l|vi|đàn bà}}, {{l|vi|phụ nữ}}
+|c=04| {{l|sed|kơdrai}}
+|c=05| {{l|bdq|dră-kăn}}, {{l|bdq|drŏ-kăn}}
+|c=06| {{l|kuf|akoon ơnđíl}}, {{l|kuf|akoon pơnđíl}}
+|c=07| {{IPAfont|cmkɨn}}
+|c=08| {{IPAfont|ʔá.pɤ́n}}
+|c=09| {{l|kha|kynthei}}, {{l|kha|ka briew}}
+|c=10| {{l|sat|ᱠᱩᱲᱤ}}
+|-
+|i=No| 42
+|c=en| {{l|en|man}} {{q|adult male}}
+|c=01| {{l|km|បុរស}}, {{l|km|ប្រុស}}
+|c=02| {{l|mnw|တြုံ|tr=kraoh}}
+|c=03| {{l|vi|đàn ông}}, {{l|vi|nam giới}}
+|c=04| {{l|sed|kơdrang}}, {{l|sed|kơnốu}}
+|c=05| {{l|bdq|drŏ-nglo}}
+|c=06| {{l|kuf|akoon ơnjứih}}, {{l|kuf|akoon pơnjứih}}
+|c=07| {{IPAfont|cmbrɔʔ}}
+|c=08| {{IPAfont|ʔá.méj}}
+|c=09| {{l|kha|rangbah}}, {{l|kha|u briew}}
+|c=10| {{l|sat|ᱠᱚᱲᱟ}}
+|-
+|i=No| 43
+|c=en| {{l|en|man}} {{q|human being}}
+|c=01| {{l|km|មនុស្ស}}, {{l|km|ជគត}}
+|c=02| {{l|mnw|မၞိဟ်|tr=nìh}}
+|c=03| {{l|vi|người}}
+|c=04| {{l|sed|mơngế}}, {{l|sed|ngế}}
+|c=05| {{l|bdq|bơngai}}
+|c=06| {{l|kuf|manứih}}
+|c=07| {{IPAfont|kmʰmuʔ}}
+|c=08| {{IPAfont|pɤ̀j}}
+|c=09| {{l|kha|bynriew}}
+|c=10| {{l|sat|ᱦᱚᱲ}}
+|-
+|i=No| 44
+|c=en| {{l|en|child}}
+|c=01| {{l|km|កូន}}
+|c=02| {{l|mnw|ကောန်|tr=kon}}
+|c=03| {{l|vi|con}}
+|c=04| {{l|sed|kon}}, {{l|sed|kúan}}, {{l|sed|ngá}}, {{l|sed|to}}
+|c=05| {{l|bdq|kon}}
+|c=06| {{l|kuf|akoon}}
+|c=07| {{IPAfont|kɔːn}}
+|c=08| {{IPAfont|kɔ́n, kà.ɲòm}}
+|c=09| {{l|kha|khun}}
+|c=10| {{l|sat|ᱜᱤᱫᱨᱟ}}, {{l|sat|ᱦᱚᱯᱚᱱ}}
+|-
+|i=No| 45
+|c=en| {{l|en|wife}}
+|c=01| {{l|km|ប្រពន្ធ}}
+|c=02| {{l|mnw|ဗြဴ|tr=prɛ̀a}}
+|c=03| {{l|vi|vợ}}
+|c=04| {{l|sed|kơdrai}}, {{l|sed|mai}}
+|c=05| {{l|bdq|hơkăn}}, {{l|bdq|akăn}}
+|c=06| {{l|kuf|kađiêl}}
+|c=07| {{IPAfont|kmbraʔ}}
+|c=08| {{IPAfont|ʔá.múʲɲ}}
+|c=09| {{l|kha|ka tnga}}
+|c=10| {{l|sat|ᱵᱟᱦᱩ}}, {{l|sat|ᱮᱨᱟ}}
+|-
+|i=No| 46
+|c=en| {{l|en|husband}}
+|c=01| {{l|km|ប្តី}}
+|c=02| {{l|mnw|တြုံ|tr=kraoh}}
+|c=03| {{l|vi|chồng}}
+|c=04| {{l|sed|kơnốu}}, {{l|sed|mai}}
+|c=05| {{l|bdq|klo}}
+|c=06| {{l|kuf|kadik}}
+|c=07| {{IPAfont|ɡleʔ}}
+|c=08| {{IPAfont|ká.méj}}
+|c=09| {{l|kha|u tnga}}
+|c=10| {{l|sat|ᱦᱮᱨᱮᱞ}}, {{l|sat|ᱡᱟᱶᱟᱭ}}
+|-
+|i=No| 47
+|c=en| {{l|en|mother}}
+|c=01| {{l|km|ម៉ែ}}, {{l|km|ម្ដាយ}}, {{l|km|ម្តាយ}}
+|c=02| {{l|mnw|အမေ|tr=əmè}}, {{l|mnw|မေမေ|tr=mèmè}}, {{l|mnw|မိ|tr=mìˀ}}
+|c=03| {{l|vi|mẹ}}, {{l|vi|má}}, {{l|vi|u}}, several other regional terms
+|c=04| {{l|sed|nôu}}
+|c=05| {{l|bdq|mĕ}}
+|c=06| {{l|kuf|akăn}}, {{l|kuf|kakăn}}, {{l|kuf|amêq}}
+|c=07| {{IPAfont|maʔ}}
+|c=08| {{IPAfont|máʔ}}
+|c=09| {{l|kha|kmie}}, {{l|kha|mei}}
+|c=10| {{l|sat|ᱮᱝᱜᱟ}}, {{l|sat|ᱜᱚᱜᱚ}}, {{l|sat|ᱟᱭᱚ}} 
+|-
+|i=No| 48
+|c=en| {{l|en|father}}
+|c=01| {{l|km|ឪពុក}}, {{l|km|ប៉ា}}
+|c=02| {{l|mnw|တ|tr=taˀ}}, {{l|mnw|ပါပါ|tr=papa}}, {{l|mnw|အပါ|tr=əpa}}
+|c=03| {{l|vi|cha}}, {{l|vi|bố}}, {{l|vi|ba}}, several other regional terms
+|c=04| {{l|sed|pa}}
+|c=05| {{l|bdq|bă}}
+|c=06| {{l|kuf|akónh}}, {{l|kuf|kakónh}}, {{l|kuf|ama}}
+|c=07| {{IPAfont|joŋ}}
+|c=08| {{IPAfont|kɤ́n}}
+|c=09| {{l|kha|kpa}}, {{l|kha|papa}}
+|c=10| {{l|sat|ᱵᱟᱵᱟ}}, {{l|sat|ᱟᱯᱟ}}
+|-
+|i=No| 49
+|c=en| {{l|en|animal}}
+|c=01| {{l|km|សត្វ}}
+|c=02| {{l|mnw|တိရစ္ဆာန်|tr=tɔeˀròtchan}}
+|c=03| {{l|vi|động vật}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|sem brem}}
+|c=06| {{l|kuf|}}
+|c=07| {{IPAfont|toː}}
+|c=08| {{IPAfont|kʰú.túʔ}}
+|c=09| {{l|kha|mrad}}
+|c=10| {{l|sat|ᱡᱤᱣᱟᱹᱞᱤ}}
+|-
+|i=No| 50
+|c=en| {{l|en|fish}}
+|c=01| {{l|km|ត្រី}}
+|c=02| {{l|mnw|က|tr=kaˀ}}
+|c=03| {{l|vi|cá}}
+|c=04| {{l|sed|ká}}
+|c=05| {{l|bdq|ka}}
+|c=06| {{l|kuf|axiu}}
+|c=07| {{IPAfont|kaʔ}}
+|c=08| {{IPAfont|káh}}
+|c=09| {{l|kha|dohkha}}, {{l|kha|kha}}
+|c=10| {{l|sat|ᱦᱟᱹᱠᱩ}}
+|-
+|i=No| 51
+|c=en| {{l|en|bird}}
+|c=01| {{l|km|បក្សី}}
+|c=02| {{l|mnw|ဂစေံ|tr=həcem}}
+|c=03| {{l|vi|chim}}
+|c=04| {{l|sed|chêm}}, {{l|sed|rơtie}}
+|c=05| {{l|bdq|sem}}
+|c=06| {{l|kuf|achim}}
+|c=07| {{IPAfont|siːm}}
+|c=08| {{IPAfont|sɪ́m}}
+|c=09| {{l|kha|sim}}
+|c=10| {{l|sat|ᱪᱮᱬᱮ}}
+|-
+|i=No| 52
+|c=en| {{l|en|dog}}
+|c=01| {{l|km|ឆ្កែ}}
+|c=02| {{l|mnw|ကၠဵု|tr=klɜ}}
+|c=03| {{l|vi|chó}}
+|c=04| {{l|sed|chó}}
+|c=05| {{l|bdq|kŏ}}
+|c=06| {{l|kuf|achoo}}
+|c=07| {{IPAfont|sɔʔ}}
+|c=08| {{IPAfont|sóʔ}}
+|c=09| {{l|kha|ksew}}
+|c=10| {{l|sat|ᱥᱮᱛᱟ}}
+|-
+|i=No| 53
+|c=en| {{l|en|louse}}
+|c=01| {{l|km|ចៃ}}
+|c=02| {{l|mnw|စဲ|tr=coa}}
+|c=03| {{l|vi|chấy}} {{q|head louse}}, {{l|vi|rận}} {{q|body louse}}
+|c=04| {{l|sed|chai}}
+|c=05| {{l|bdq|si}}
+|c=06| {{l|kuf|hơngchơới}}, {{l|kuf|ơngchơới}} {{q|head louse}}, {{l|kuf|tarénh}} {{q|body louse}}
+|c=07| {{IPAfont|seʔ}}
+|c=08| {{IPAfont|kà.hɤ̀ʲɲ}} (Man Noi)
+|c=09| {{l|kha|ksi}} {{q|head louse}}, {{l|kha|jynrein}} {{q|body louse}}
+|c=10| {{l|sat|ᱥᱤ}}
+|-
+|i=No| 54
+|c=en| {{l|en|snake}}
+|c=01| {{l|km|ពស់}}
+|c=02| {{l|mnw|ဇြုံ|tr=sùm}}
+|c=03| {{l|vi|rắn}}
+|c=04| {{l|sed|pah}}
+|c=05| {{l|bdq|ʼbih}}
+|c=06| {{l|kuf|kaxénh}}
+|c=07| {{IPAfont|mar}}
+|c=08| {{IPAfont|sá.ɤ́n}}
+|c=09| {{l|kha|bsein}}
+|c=10| {{l|sat|ᱵᱤᱧ}}
+|-
+|i=No| 55
+|c=en| {{l|en|worm}}
+|c=01| {{l|km|ដង្កូវ}}
+|c=02| {{l|mnw|မြုန်|tr=pərùn}} {{q|intestinal worm}}
+|c=03| {{l|vi|giun}}, {{l|vi|trùn}} {{q|earthworm}}, {{l|vi|lãi}} {{q|parasitic worm}}, {{l|vi|sán}} {{q|flatworm}}
+|c=04| {{l|sed|hơdrang}}, {{l|sed|hơmê}}, {{l|sed|klían}}, {{l|sed|kơtón}}, {{l|sed|lung lu}}
+|c=05| {{l|bdq|ok}}, {{l|bdq|hơdrông}} {{q|also caterpillar}}
+|c=06| {{l|kuf|gói}} {{q|earthworm}}, {{l|kuf|amuôt}} {{q|intestinal worm}}
+|c=07| {{IPAfont|hmbraːj}}
+|c=08| {{IPAfont|vák.mɔ́l}} {{q|earthworm}} (Bang Deng)
+|c=09| {{l|kha|khniang}}
+|c=10| {{l|sat|ᱛᱤᱡᱩ}}
+|-
+|i=No| 56
+|c=en| {{l|en|tree}}
+|c=01| {{l|km|ឈើ}}
+|c=02| {{l|mnw|ဆု|tr=chuˀ}}
+|c=03| {{l|vi|cây}}
+|c=04| {{l|sed|lóang}}
+|c=05| {{l|bdq|ʼlong}}
+|c=06| {{l|kuf|hơnloong}}, {{l|kuf|ơngloong}}
+|c=07| {{IPAfont|sʔɔːŋ}}
+|c=08| {{IPAfont|kʰúʔ}}
+|c=09| {{l|kha|dieng}}
+|c=10| {{l|sat|ᱥᱤᱧ}}
+|-
+|i=No| 57
+|c=en| {{l|en|forest}}
+|c=01| {{l|km|ព្រៃ}}
+|c=02| {{l|mnw|ဂြိုပ်|tr=krɜ̀p}}
+|c=03| {{l|vi|rừng}}
+|c=04| {{l|sed|chíu}}, {{l|sed|príu}}, {{l|sed|să}}, {{l|sed|sí}}
+|c=05| {{l|bdq|bri}}, {{l|bdq|rơng}}
+|c=06| {{l|kuf|kakoong}}, {{l|kuf|krớng}}
+|c=07| {{IPAfont|briʔ}}
+|c=08| {{IPAfont|pʰríʔ}}
+|c=09| {{l|kha|khlaw}}
+|c=10| {{l|sat|ᱵᱤᱨ}}
+|-
+|i=No| 58
+|c=en| {{l|en|stick}}
+|c=01| {{l|km|ដំបង}}
+|c=02| {{l|mnw|လေံ|tr=lèˀ}}
+|c=03| {{l|vi|gậy}}, {{l|vi|que}}
+|c=04| {{l|sed|mơdréam}}, {{l|sed|hơdréa}}
+|c=05| {{l|bdq|ʼlong}}
+|c=06| {{l|kuf|tơrlơơng}}, {{l|kuf|gơléh}}
+|c=07|
+|c=08|
+|c=09| {{l|kha|diengduh}}
+|-
+|i=No| 59
+|c=en| {{l|en|fruit}}
+|c=01| {{l|km|ផ្លែ}}
+|c=02| {{l|mnw|သတ်|tr=sɔt}}
+|c=03| {{l|vi|quả}}, {{l|vi|trái}}
+|c=04| {{l|sed|plai}}
+|c=05| {{l|bdq|plĕi}}
+|c=06| {{l|kuf|pơlee}}
+|c=07| {{IPAfont|pleʔ}}
+|c=08| {{IPAfont|kʰu.píʔ}}
+|c=09| {{l|kha|soh}}
+|c=10| {{l|sat|ᱡᱚ}}
+|-
+|i=No| 60
+|c=en| {{l|en|seed}}
+|c=01| {{l|km|គ្រាប់}}
+|c=02| {{l|mnw|မ|tr=mɛ̀ˀ}}
+|c=03| {{l|vi|hạt}}, {{l|vi|hột}}
+|c=04| {{l|sed|klóang}}
+|c=05| {{l|bdq|găr}}
+|c=06| {{l|kuf|kơrliêng}}
+|c=07| {{IPAfont|klɔːŋ}}
+|c=08| {{IPAfont|kʰú.cɤ́ʔ}}
+|c=09| {{l|kha|symbai}}
+|c=10| {{l|sat|ᱡᱟᱝ}}, {{l|sat|ᱤᱛᱟᱹ}}
+|-
+|i=No| 61
+|c=en| {{l|en|leaf}}
+|c=01| {{l|km|ស្លឹក}}
+|c=02| {{l|mnw|သၠ|tr=hlaˀ}}
+|c=03| {{l|vi|lá}}
+|c=04| {{l|sed|hlá}}
+|c=05| {{l|bdq|hla}}
+|c=06| {{l|kuf|hala}}, {{l|kuf|axớq}}
+|c=07| {{IPAfont|ʰlaʔ}}
+|c=08| {{IPAfont|hláʔ}}
+|c=09| {{l|kha|sla}}
+|c=10| {{l|sat|ᱥᱟᱠᱟᱢ}}
+|-
+|i=No| 62
+|c=en| {{l|en|root}}
+|c=01| {{l|km|ឫស}}
+|c=02| {{l|mnw|ရိုဟ်|tr=rɜ̀h}}
+|c=03| {{l|vi|rễ}}
+|c=04| {{l|sed|rei}}
+|c=05| {{l|bdq|rơh}}
+|c=06| {{l|kuf|riêh}}
+|c=07| {{IPAfont|riəs}}
+|c=08| kák
+|c=09| {{l|kha|tynrai}}
+|c=10| {{l|sat|ᱨᱮᱦᱮᱫ}}
+|-
+|i=No| 63
+|c=en| {{l|en|bark}} {{q|of a tree}}
+|c=01| {{l|km|វាក}}, {{l|km|សំបក}}
+|c=02| {{l|mnw|သ္ကောဝ်|tr=həko}}, {{l|mnw|သၞံက်|tr=hənok}}
+|c=03| {{l|vi|vỏ}}
+|c=04| {{l|sed|kơmoa}}, {{l|sed|kơtôu}}
+|c=05| {{l|bdq|kơʼdoh ʼlong}}
+|c=06| {{l|kuf|hơngkăr}}
+|c=07| {{IPAfont|hmpɔːk}}
+|c=08| {{IPAfont|hló.kʰúʔ}}
+|c=09| {{l|kha|snep}}
+|c=10| {{l|sat|ᱦᱟᱨᱛᱟ}}
+|-
+|i=No| 64
+|c=en| {{l|en|flower}}
+|c=01| {{l|km|ផ្កា}}
+|c=02| {{l|mnw|ပ္ကဴ|tr=kao}}
+|c=03| {{l|vi|hoa}}, {{l|vi|bông}}
+|c=04| {{l|sed|réang}}, {{l|sed|roa priat}}
+|c=05| {{l|bdq|pơkao}}, {{l|bdq|rang}}
+|c=06| {{l|kuf|pô}}, {{l|kuf|pir}}
+|c=07| {{IPAfont|raːŋ}}
+|c=08| {{IPAfont|pʰrɤ́h}}
+|c=09| {{l|kha|syntiew}}
+|c=10| {{l|sat|ᱵᱟᱦᱟ}}
+|-
+|i=No| 65
+|c=en| {{l|en|grass}}
+|c=01| {{l|km|ស្មៅ}}
+|c=02| {{l|mnw|ချဲ|tr=choa}}, {{l|mnw|ကၟတ်|tr=kəmot}}
+|c=03| {{l|vi|cỏ}}
+|c=04| {{l|sed|nha}}
+|c=05| {{l|bdq|ʼnhĕt}}
+|c=06| {{l|kuf|bhơi}}
+|c=07| {{IPAfont|cit}}
+|c=08| {{IPAfont|rɪ̀p}}
+|c=09| {{l|kha|phlang}}
+|c=10| {{l|sat|ᱛᱟᱥᱟᱜ}}
+|-
+|i=No| 66
+|c=en| {{l|en|rope}}
+|c=01| {{l|km|ខ្សែ}}
+|c=02| {{l|mnw|ဇုက်|tr=cɜ̀k}}
+|c=03| {{l|vi|dây}}
+|c=04| {{l|sed|kơxái}}
+|c=05| {{l|bdq|tơlĕi}}
+|c=06| {{l|kuf|angón}}
+|c=07| {{IPAfont|cməʔ}}
+|c=08|
+|c=09| {{l|kha|tyllai}}
+|c=10| {{l|sat|ᱵᱟᱵᱮᱨ}}
+|-
+|i=No| 67
+|c=en| {{l|en|skin}}
+|c=01| {{l|km|ស្បែក}}
+|c=02| {{l|mnw|သၞာံ|tr=hnam}}
+|c=03| {{l|vi|da}}
+|c=04| {{l|sed|kéa}}, {{l|sed|kơtôu}}
+|c=05| {{l|bdq|akar}}
+|c=06| {{l|kuf|hơngkăr}}, {{l|kuf|ơngkăr}}
+|c=07| {{IPAfont|hmpuːr}}
+|c=08| {{IPAfont|hák.nɔ́m}}
+|c=09| {{l|kha|snieh}}, {{l|kha|sniehdoh}}
+|c=10| {{l|sat|ᱩᱨ}}
+|-
+|i=No| 68
+|c=en| {{l|en|meat}}
+|c=01| {{l|km|សាច់}}
+|c=02| {{l|mnw|ဖျုန်|tr=phyun}}
+|c=03| {{l|vi|thịt}}
+|c=04| {{l|sed|chám}}, {{l|sed|kơdôu}}, {{l|sed|mam}}, {{l|sed|xe}}
+|c=05| {{l|bdq|nhem}}, {{l|bdq|sĕch}}
+|c=06| {{l|kuf|leéq}}
+|c=07| {{IPAfont|ʔah}}
+|c=08| {{IPAfont|pɔ́n}}
+|c=09| {{l|kha|doh}}
+|c=10| {{l|sat|ᱡᱤᱞ}}
+|-
+|i=No| 69
+|c=en| {{l|en|blood}}
+|c=01| {{l|km|ឈាម}}
+|c=02| {{l|mnw|ဆီ|tr=chim}}
+|c=03| {{l|vi|máu}}
+|c=04| {{l|sed|mơhéam}}
+|c=05| {{l|bdq|pham}}
+|c=06| {{l|kuf|aham}}
+|c=07| {{IPAfont|maːm}}
+|c=08| {{IPAfont|ná̤m}}
+|c=09| {{l|kha|snam}}
+|c=10| {{l|sat|ᱢᱟᱭᱟᱢ}}
+|-
+|i=No| 70
+|c=en| {{l|en|bone}}
+|c=01| {{l|km|ឆ្អឹង}}
+|c=02| {{l|mnw|ဇုတ်|tr=cùt}}
+|c=03| {{l|vi|xương}}
+|c=04| {{l|sed|kơxiang}}
+|c=05| {{l|bdq|kơting}}
+|c=06| {{l|kuf|ơnghang}}
+|c=07| {{IPAfont|cʔaːŋ}}
+|c=08| {{IPAfont|sá.ʔáŋ}}
+|c=09| {{l|kha|shyieng}}, {{l|kha|sh'ing}}
+|c=10| {{l|sat|ᱡᱟᱝ}}
+|-
+|i=No| 71
+|c=en| {{l|en|fat}} {{q|noun}}
+|c=01| {{l|km|ខ្លាញ់}}
+|c=02| {{l|mnw|တၠောၚ်|tr=klɔiŋ}}
+|c=03| {{l|vi|mỡ}}
+|c=04| {{l|sed|pie}}, {{l|sed|rơma}}
+|c=05| {{l|bdq|rơmă}}
+|c=06| {{l|kuf|ơngxiêng}}, {{l|kuf|xiêng}}
+|c=07| {{IPAfont|məːj}}
+|c=08| {{IPAfont|ká.tál.pɛ́ʔ}}
+|c=09| {{l|kha|khlein}}
+|c=10| {{l|sat|ᱤᱛᱤᱞ}}
+|-
+|i=No| 72
+|c=en| {{l|en|egg}}
+|c=01| {{l|km|ពង}}
+|c=02| {{l|mnw|ခမှာဲ|tr=khamhāy}}
+|c=03| {{l|vi|trứng}}
+|c=04| {{l|sed|kơxi}}, {{l|sed|kơta}}
+|c=05| {{l|bdq|kơtăp}}
+|c=06| {{l|kuf|karơớu}}
+|c=07| {{IPAfont|kdoŋ}}
+|c=08| {{IPAfont|ká.tɔ́m}}
+|c=09| {{l|kha|pylleng}}
+|c=10| {{l|sat|ᱵᱤᱞᱤ}}
+|-
+|i=No| 73
+|c=en| {{l|en|horn}}
+|c=01| {{l|km|ស្នែង}}
+|c=02| {{l|mnw|ဂြၚ်|tr=krɛ̀aŋ}}
+|c=03| {{l|vi|sừng}}
+|c=04| {{l|sed|kái}}, {{l|sed|rơvim}}
+|c=05| {{l|bdq|ake}}
+|c=06| {{l|kuf|tơgới}}
+|c=07| {{IPAfont|cndrɨŋ}}
+|c=08| {{IPAfont|rɤ́ŋ}}
+|c=09| {{l|kha|reng}}
+|c=10| {{l|sat|ᱫᱤᱨᱤᱧ}}
+|-
+|i=No| 74
+|c=en| {{l|en|tail}}
+|c=01| {{l|km|កន្ទុយ}}
+|c=02| {{l|mnw|ဍူတ်|tr=dut}} {{q|of birds}}, {{l|mnw|ဗတ|tr=hətaˀ}} {{q|of other animals}}
+|c=03| {{l|vi|đuôi}}
+|c=04| {{l|sed|tíng}}, {{l|sed|xối}}
+|c=05| {{l|bdq|kiĕng}}
+|c=06| {{l|kuf|xooi}}, {{l|kuf|zơrva}}
+|c=07| {{IPAfont|hntaʔ}}
+|c=08| {{IPAfont|sá.tá}}
+|c=09| {{l|kha|tdong}}
+|c=10| {{l|sat|ᱪᱟᱱᱰᱵᱚᱞ}}
+|-
+|i=No| 75
+|c=en| {{l|en|feather}}
+|c=01| {{l|km|ស្លាប}}
+|c=02| {{l|mnw|သော်|tr=sok}}
+|c=03| {{l|vi|lông vũ}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|}}
+|c=06| {{l|kuf|}}
+|c=07|
+|c=08| {{IPAfont|hɤ́k}}
+|c=09| {{l|kha|sner}}
+|c=10| {{l|sat|ᱤᱞ}}
+|-
+|i=No| 76
+|c=en| {{l|en|hair}}
+|c=01| {{l|km|សក់}}
+|c=02| {{l|mnw|သော်|tr=sok}}
+|c=03| {{l|vi|lông}} {{q|boday hair}}, {{l|vi|tóc}} {{q|head hair}}
+|c=04| {{l|sed|xak}}
+|c=05| {{l|bdq|sŏk}}
+|c=06| {{l|kuf|xók}}, {{l|kuf|xốk}}
+|c=07| {{IPAfont|kʰuːl}}
+|c=08| {{IPAfont|hɤ́k}}
+|c=09| {{l|kha|shniuh}}
+|c=10| {{l|sat|ᱩᱵ}}
+|-
+|i=No| 77
+|c=en| {{l|en|head}}
+|c=01| {{l|km|ក្បាល}}
+|c=02| {{l|mnw|ကၞိပ်|tr=kənɛp}}
+|c=03| {{l|vi|đầu}}
+|c=04| {{l|sed|kat}}, {{l|sed|ko}}, {{l|sed|tơngo}}
+|c=05| {{l|bdq|kŏl}}
+|c=06| {{l|kuf|akóq}}
+|c=07| {{IPAfont|kmpoŋ}}
+|c=08| {{IPAfont|ʔá.tɔ́ŋ}}
+|c=09| {{l|kha|khlieh}}
+|c=10| {{l|sat|ᱵᱚᱦᱚᱜ}}
+|-
+|i=No| 78
+|c=en| {{l|en|ear}}
+|c=01| {{l|km|ត្រចៀក}}
+|c=02| {{l|mnw|က္တောဝ်|tr=kəto}}
+|c=03| {{l|vi|tai}}
+|c=04| {{l|sed|túan}}
+|c=05| {{l|bdq|ʼdon}}
+|c=06| {{l|kuf|kơtơớr}}
+|c=07| {{IPAfont|rməːj}}
+|c=08| {{IPAfont|ʔá.hjúk}}
+|c=09| {{l|kha|shkor}}
+|c=10| {{l|sat|ᱞᱩᱛᱩᱨ}}
+|-
+|i=No| 79
+|c=en| {{l|en|eye}}
+|c=01| {{l|km|ភ្នែក}}
+|c=02| {{l|mnw|မတ်|tr=mòt}}
+|c=03| {{l|vi|mắt}}
+|c=04| {{l|sed|kơló}}, {{l|sed|ma}}
+|c=05| {{l|bdq|măt}}
+|c=06| {{l|kuf|măt}}
+|c=07| {{IPAfont|mat}}
+|c=08| {{IPAfont|ŋàj}}
+|c=09| {{l|kha|khmat}}
+|c=10| {{l|sat|ᱢᱮᱫ}}
+|-
+|i=No| 80
+|c=en| {{l|en|nose}}
+|c=01| {{l|km|ច្រមុះ}}
+|c=02| {{l|mnw|မိုဟ်|tr=mùh}}
+|c=03| {{l|vi|mũi}}
+|c=04| {{l|sed|môh}}, {{l|sed|tếng chu}}
+|c=05| {{l|bdq|muh}}
+|c=06| {{l|kuf|móh}}
+|c=07| {{IPAfont|muh}}
+|c=08| {{IPAfont|mɯ̀h}}
+|c=09| {{l|kha|khmut}}
+|c=10| {{l|sat|ᱢᱩᱸ}}
+|-
+|i=No| 81
+|c=en| {{l|en|mouth}}
+|c=01| {{l|km|មាត់}}
+|c=02| {{l|mnw|ပါၚ်|tr=paiŋ}}
+|c=03| {{l|vi|miệng}}
+|c=04| {{l|sed|hmie}}, {{l|sed|rơkong}}
+|c=05| {{l|bdq|ʼbơ̆r}}, {{l|bdq|ʼbŏr}}
+|c=06| {{l|kuf|boop}}
+|c=07| {{IPAfont|tnɔh}}
+|c=08| {{IPAfont|mɔ̀ʲɲ}}
+|c=09| {{l|kha|ktien}}, {{l|kha|shyntur}}
+|c=10| {{l|sat|ᱢᱚᱪᱟ}}
+|-
+|i=No| 82
+|c=en| {{l|en|tooth}}
+|c=01| {{l|km|ធ្មេញ}}
+|c=02| {{l|mnw|ၚေက်|tr=ŋɛ̀ak}}
+|c=03| {{l|vi|răng}}
+|c=04| {{l|sed|hơnéng}}
+|c=05| {{l|bdq|sơnĕng}}, {{l|bdq|sơnĕnh}}, {{l|bdq|hơnĕnh}}
+|c=06| {{l|kuf|kơniêng}}
+|c=07| {{IPAfont|ʰraːŋ}}
+|c=08| {{IPAfont|hráŋ}}
+|c=09| {{l|kha|bniat}}
+|c=10| {{l|sat|ᱰᱟᱴᱟ}}
+|-
+|i=No| 83
+|c=en| {{l|en|tongue}}
+|c=01| {{l|km|អណ្តាត}}
+|c=02| {{l|mnw|လတာ်|tr=kətaik}}
+|c=03| {{l|vi|lưỡi}}
+|c=04| {{l|sed|rơpie}}
+|c=05| {{l|bdq|rơpiĕt}}
+|c=06| {{l|kuf|ơntak}}, {{l|kuf|ơngtak}}
+|c=07| {{IPAfont|hntaːk}}
+|c=08| {{IPAfont|ká.ták}}
+|c=09| {{l|kha|thylliej}}
+|c=10| {{l|sat|ᱟᱞᱟᱝ}}
+|-
+|i=No| 84
+|c=en| {{l|en|nail}}
+|c=01| {{l|km|ក្រចក}}
+|c=02| {{l|mnw|သၞေံ|tr=hənem}}
+|c=03| {{l|vi|móng}}
+|c=04| {{l|sed|kơnei}}
+|c=05| {{l|bdq|tơʼngiơh}}, {{l|bdq|kơđinh}}
+|c=06| {{l|kuf|kơriêh}}
+|c=07| {{IPAfont|tmʰmɔːŋ}}
+|c=08| {{IPAfont|ʔá.hɪ́m}}
+|c=09| {{l|kha|tyrsim}}
+|c=10| {{l|sat|ᱨᱟᱢᱟ}}
+|-
+|i=No| 85
+|c=en| {{l|en|foot}}
+|c=01| {{l|km|ជើង}}
+|c=02| {{l|mnw|ဇိုၚ်|tr=càŋ}}
+|c=03| {{l|vi|chân}}, {{l|vi|bàn chân}}
+|c=04| {{l|sed|cheang}}
+|c=05| {{l|bdq|jơ̆ng}}, {{l|vi|tơpang jơ̆ng}}
+|c=06| {{l|kuf|tơrpang dzúng}}
+|c=07| {{IPAfont|krwɛh}}
+|c=08| {{IPAfont|còŋ}}
+|c=09| {{l|kha|kjat}}
+|c=10| {{l|sat|ᱡᱟᱝᱜᱟ}}
+|-
+|i=No| 86
+|c=en| {{l|en|leg}}
+|c=01| {{l|km|ជើង}}
+|c=02| {{l|mnw|ဇိုၚ်|tr=càŋ}}
+|c=03| {{l|vi|chân}}, {{l|vi|cẳng}}, {{l|vi|giò}}
+|c=04| {{l|sed|cheang}}
+|c=05| {{l|bdq|jơ̆ng}}
+|c=06| {{l|kuf|dzúng}}
+|c=07| {{IPAfont|ɟɨəŋ}}
+|c=08| {{IPAfont|ʔá.váŋ}}
+|c=09| {{l|kha|kjat}}
+|c=10| {{l|sat|ᱠᱟᱴᱟ}}
+|-
+|i=No| 87
+|c=en| {{l|en|knee}}
+|c=01| {{l|km|ជង្គង់}}
+|c=02| {{l|mnw|က္ၜံၚ်|tr=bɔŋ}}
+|c=03| {{l|vi|gối}}, {{l|vi|đầu gối}}
+|c=04| {{l|sed|krang}}
+|c=05| {{l|bdq|kul}}, {{l|bdq|kul tăng}}
+|c=06| {{l|kuf|tơrkól}}, {{l|kuf|tarkól}}
+|c=07| {{IPAfont|knuːn}}
+|c=08| {{IPAfont|sà.kʰròŋ}}
+|c=09| {{l|kha|khohsiew}}
+|-
+|i=No| 88
+|c=en| {{l|en|hand}}
+|c=01| {{l|km|ដៃ}}
+|c=02| {{l|mnw|တဲ|tr=toa}}
+|c=03| {{l|vi|tay}}
+|c=04| {{l|sed|tai}}
+|c=05| {{l|bdq|ti}}
+|c=06| {{l|kuf|tới}}
+|c=07| {{IPAfont|tiʔ}}
+|c=08| {{IPAfont|tíʔ}}
+|c=09| {{l|kha|kti}}
+|c=10| {{l|sat|ᱛᱤ}}
+|-
+|i=No| 89
+|c=en| {{l|en|wing}}
+|c=01| {{l|km|ស្លាប}}
+|c=02| {{l|mnw|သၞေၚ်|tr=hneaŋ}}
+|c=03| {{l|vi|cánh}}
+|c=04| {{l|sed|mơná}}
+|c=05| {{l|bdq|pơnăr}}
+|c=06| {{l|kuf|hơnnăng}}, {{l|kuf|ơngnăng}}
+|c=07| {{IPAfont|pnɨr}}
+|c=08| {{IPAfont|pʰrɤ́t}}
+|c=09| {{l|kha|thapniang}}
+|c=10| {{l|sat|ᱯᱟᱺᱠᱷᱲᱟᱹᱜ}}
+|-
+|i=No| 90
+|c=en| {{l|en|belly}}
+|c=01| {{l|km|ពោះ}}
+|c=02| {{l|mnw|ဗုၚ်|tr=pɜ̀ŋ}}
+|c=03| {{l|vi|bụng}}
+|c=04| {{l|sed|'nam klea}}
+|c=05| {{l|bdq|klak}}
+|c=06| {{l|kuf|luônh}}
+|c=07| {{IPAfont|luːj}}
+|c=08| {{IPAfont|kà.tɯ̀l}}
+|c=09| {{l|kha|kpoh}}
+|c=10| {{l|sat|ᱞᱟᱡ}}
+|-
+|i=No| 91
+|c=en| {{l|en|guts}}
+|c=01| {{l|km|ពោះវៀន}}
+|c=02| {{l|mnw|ကြုတ်|tr=krɔt}}
+|c=03| {{l|vi|ruột}}
+|c=04| {{l|sed|môi mo}}, {{l|sed|klea}}, {{l|sed|xiam}}
+|c=05| {{l|bdq|klak}}
+|c=06| {{l|kuf|luônh}}
+|c=07| {{IPAfont|ʰriəŋ}}
+|c=08| {{IPAfont|vɛ̀ʲc}}
+|c=09| {{l|kha|snier}}
+|c=10| {{l|sat|ᱯᱚᱴᱟ}}
+|-
+|i=No| 92
+|c=en| {{l|en|neck}}
+|c=01| {{l|km|ក}}
+|c=02| {{l|mnw|ကံ|tr=kɔˀ}}
+|c=03| {{l|vi|cổ}}
+|c=04| {{l|sed|rơnóng}}
+|c=05| {{l|bdq|ako}}, {{l|bdq|hơko}}, {{l|bdq|hơlŏng}}
+|c=06| {{l|kuf|tuôr}}
+|c=07| {{IPAfont|kntuər}}
+|c=08| {{IPAfont|ŋòk}}
+|c=09| {{l|kha|ryndang}}
+|c=10| {{l|sat|ᱦᱚᱴᱚᱜ}}
+|-
+|i=No| 93
+|c=en| {{l|en|back}}
+|c=01| {{l|km|ខ្នង}}
+|c=02| {{l|mnw|စး|tr=cah}}
+|c=03| {{l|vi|lưng}}
+|c=04| {{l|sed|róng}}, {{l|sed|rôu}}, {{l|sed|tơgian}}
+|c=05| {{l|bdq|kơdŭ}}
+|c=06| {{l|kuf|hoóng}}
+|c=07| {{IPAfont|kndrɔːŋ}}
+|c=08| {{IPAfont|ʔá.kʰrɯ́ʔ}}
+|c=09| {{l|kha|ingdong}}
+|c=10| {{l|sat|ᱫᱮᱭᱟ}}
+|-
+|i=No| 94
+|c=en| {{l|en|breast}}
+|c=01| {{l|km|សុដន់}}, {{l|km|ដោះ}}
+|c=02| {{l|mnw|တှ်|tr=tɔh}}
+|c=03| {{l|vi|vú}}
+|c=04| {{l|sed|chua}}, {{l|sed|nôn}}, {{l|sed|tôu}}
+|c=05| {{l|bdq|toh}}
+|c=06| {{l|kuf|tóh}}
+|c=07| {{IPAfont|buʔ}}, {{IPAfont|ʔɔk}}
+|c=08|
+|c=09| {{l|kha|shadem}}
+|c=10| {{l|sat|ᱱᱩᱱᱩ}}
+|-
+|i=No| 95
+|c=en| {{l|en|heart}}
+|c=01| {{l|km|បេះដូង}}
+|c=02| {{l|mnw|ဂြိုဟ်|tr=krɜ̀h}}
+|c=03| {{l|vi|tim}}
+|c=04| {{l|sed|ihiam}}, {{l|sed|nuih}}
+|c=05| {{l|bdq|nuih}}, {{l|bdq|plei nuih}}
+|c=06| {{l|kuf|dadứl}}
+|c=07| {{IPAfont|hrɲɨəm}}
+|c=08| {{IPAfont|cít}}
+|c=09| {{l|kha|dohnud}}, {{l|kha|klongsnam}}
+|c=10| {{l|sat|ᱚᱱᱛᱚᱨ}}
+|-
+|i=No| 96
+|c=en| {{l|en|liver}}
+|c=01| {{l|km|ថ្លើម}}
+|c=02| {{l|mnw|ဂြိုဟ်|tr=krɜ̀h}}
+|c=03| {{l|vi|gan}}
+|c=04| {{l|sed|kliam}}
+|c=05| {{l|bdq|klơm}}
+|c=06| {{l|kuf|loom}}
+|c=07| {{IPAfont|tlɔːm}}
+|c=08|
+|c=09| {{l|kha|dohnud}}
+|c=10| {{l|sat|ᱤᱱ}}
+|-
+|i=No| 97
+|c=en| to {{l|en|drink}}
+|c=01| {{l|km|ផឹក}}
+|c=02| {{l|mnw|သုၚ်|tr=sɜŋ}}
+|c=03| {{l|vi|uống}}
+|c=04| {{l|sed|hui}}, {{l|sed|ôu}}
+|c=05| {{l|bdq|et}}, {{l|bdq|huch}}, {{l|bdq|nhă}}
+|c=06| {{l|kuf|ốm}}
+|c=07| {{IPAfont|ʔɨək}}
+|c=08| {{IPAfont|nɤ́}}
+|c=09| {{l|kha|dih}}
+|c=10| {{l|sat|ᱧᱩ}}
+|-
+|i=No| 98
+|c=en| to {{l|en|eat}}
+|c=01| {{l|km|ញ៉ាំ}}, {{l|km|ស៊ី}}, {{l|km|ពិសា}}
+|c=02| {{l|mnw|စ|tr=cɛˀ}}
+|c=03| {{l|vi|ăn}}
+|c=04| {{l|sed|ka}}, {{l|sed|kơnáng}}, {{l|sed|ngôi}}
+|c=05| {{l|bdq|sa}}, {{l|bdq|sŏng}}
+|c=06| {{l|kuf|cha}}, {{l|kuf|đăh}}
+|c=07| {{IPAfont|mah}}
+|c=08| {{IPAfont|ʔɛ́n}}
+|c=09| {{l|kha|bam}}
+|c=10| {{l|sat|ᱡᱚᱢ}}
+|-
+|i=No| 99
+|c=en| to {{l|en|bite}}
+|c=01| {{l|km|ខាំ}}
+|c=02| {{l|mnw|သ္ကိတ်|tr=kit}}
+|c=03| {{l|vi|cắn}}
+|c=04| {{l|sed|pơkhea}}, {{l|sed|po}}, {{l|sed|rén}}
+|c=05| {{l|bdq|kăp}}
+|c=06| {{l|kuf|kăp}}
+|c=07| {{IPAfont|pok}}
+|c=08| {{IPAfont|kɛ̀t}}
+|c=09| {{l|kha|dait}}
+|c=10| {{l|sat|ᱦᱟᱵ}}
+|-
+|i=No| 100
+|c=en| to {{l|en|suck}}
+|c=01| {{l|km|ជក់}}, {{l|km|ជប់}}, {{l|km|ជញ្ជក់}}
+|c=02| {{l|mnw|ခၜေတ်|tr=həbet}}, {{l|mnw|မဴ|tr=mɛ̀a}}, {{l|mnw|သြောတ်|tr=sòt}}
+|c=03| {{l|vi|mút}} {{q|as a popsicle}}, {{l|vi|hút}} {{q|through straw}}, {{l|vi|bú}} {{q|suckle}}
+|c=04| {{l|sed|chua}}, {{l|sed|hut}}, {{l|sed|trie}}
+|c=05| {{l|bdq|iep}}, {{l|bdq|mơ̆m}}, {{l|bdq|mŏm}}
+|c=06| {{l|kuf|kablor}}, {{l|kuf|măm}} {{q|suckle}}
+|c=07| {{IPAfont|toːt}}, {{IPAfont|ksok}}, {{IPAfont|buʔ}} {{q|suckle}}
+|c=08| {{IPAfont|sút}}
+|c=09| {{l|kha|buin}}, {{l|kha|kjit}}
+|c=10| {{l|sat|ᱪᱚᱯᱚᱡ}}
+|-
+|i=No| 101
+|c=en| to {{l|en|spit}}
+|c=01| {{l|km|ស្ដោះ}}, {{l|km|ខាក}}, {{l|km|ខ្ជាក់}}
+|c=02| {{l|mnw|ကၠာတ်|tr=klat}}, {{l|mnw|ချဟ်|tr=chɔh}}
+|c=03| {{l|vi|nhổ}}, {{l|vi|khạc}}
+|c=04| {{l|sed|kơchôu}}, {{l|sed|li}}
+|c=05| {{l|bdq|kơsoh}}
+|c=06| {{l|kuf|kơchóh}}, {{l|kuf|garhak}}
+|c=07| {{IPAfont|kɟuh}}
+|c=08| {{IPAfont|pʰɛ̀ʲc}}
+|c=09| {{l|kha|biah}}
+|c=10| {{l|sat|ᱩᱞᱟᱹ}}
+|-
+|i=No| 102
+|c=en| to {{l|en|vomit}}
+|c=01| {{l|km|ក្អួត}}, {{l|km|ចង្អោរ}}
+|c=02| {{l|mnw|ဖ္အံ|tr=həɔˀ}}, {{l|mnw|တ|tr=taˀ}}
+|c=03| {{l|vi|nôn}}, {{l|vi|ói}}, {{l|vi|mửa}}
+|c=04| {{l|sed|hea}}, {{l|sed|kơ-ùa}}
+|c=05| {{l|bdq|hăk}}
+|c=06| {{l|kuf|kơtăq}}
+|c=07| {{IPAfont|hɨəl}}
+|c=08| {{IPAfont|húl}}
+|c=09| {{l|kha|prie}}
+|c=10| {{l|sat|ᱵᱮᱡ}}
+|-
+|i=No| 103
+|c=en| to {{l|en|blow}}
+|c=01| {{l|km|ផ្លុំ}}, {{l|km|ផាត់}} {{q|of wind}}
+|c=02| {{l|mnw|လွိုက်|tr=kəwàk}} {{q|of wind}}
+|c=03| {{l|vi|thổi}}
+|c=04| {{l|sed|hlúm}}, {{l|sed|plong}}, {{l|sed|jeh}}, {{l|sed|hơbreă}}, {{l|sed|hơdreh}}, {{l|sed|li pơlúm}}
+|c=05| {{l|bdq|hlôm}}
+|c=06| {{l|kuf|prung}}, {{l|kuf|plống}}
+|c=07| {{IPAfont|puŋ}}, {{IPAfont|hur}}
+|c=08| {{IPAfont|pɤ́ŋ}}
+|c=09| {{l|kha|pyrsut}}
+|c=10| {{l|sat|ᱚᱝ}}
+|-
+|i=No| 104
+|c=en| to {{l|en|breathe}}
+|c=01| {{l|km|ដកដង្ហើម}}
+|c=02| {{l|mnw|ယီု|tr=yəm}}
+|c=03| {{l|vi|thở}}
+|c=04| {{l|sed|hiam}}, {{l|sed|hriồk}}
+|c=05| {{l|bdq|jơhngŏm}}
+|c=06| {{l|kuf|pơhơơm}}
+|c=07|
+|c=08| {{IPAfont|ʔá.ŋ̊ɤ́h}}
+|c=09| {{l|kha|ring mynsiem}}
+|c=10| {{l|sat|ᱥᱟᱦᱮᱫ}}
+|-
+|i=No| 105
+|c=en| to {{l|en|laugh}}
+|c=01| {{l|km|សើច}}
+|c=02| {{l|mnw|ဂြိုၚ်|tr=kràŋ}}
+|c=03| {{l|vi|cười}}
+|c=04| {{l|sed|mrím}}, {{l|sed|mríu}}, {{l|sed|tó}}
+|c=05| {{l|bdq|hiĕk}}, {{l|bdq|ʼnă}}
+|c=06| {{l|kuf|kachăng}}
+|c=07| {{IPAfont|kʰras}}
+|c=08| {{IPAfont|ká.ɲáh}}
+|c=09| {{l|kha|rkhie}}
+|c=10| {{l|sat|ᱞᱟᱱᱫᱟ}}
+|-
+|i=No| 106
+|c=en| to {{l|en|see}}
+|c=01| {{l|km|មើល}}, {{l|km|ឃើញ}}
+|c=02| {{l|mnw|ညာတ်|tr=ɲàt}}
+|c=03| {{l|vi|thấy}}
+|c=04| {{l|sed|hlo}}, {{l|sed|hnai}}
+|c=05| {{l|bdq|ʼbôh}}
+|c=06| {{l|kuf|lới}}
+|c=07| {{IPAfont|ɡuːɲ}}
+|c=08| {{IPAfont|nìu}}
+|c=09| {{l|kha|iohi}}/{{l|kha|ïohi}}
+|c=10| {{l|sat|ᱧᱮᱞ}}
+|-
+|i=No| 107
+|c=en| to {{l|en|hear}}
+|c=01| {{l|km|លឺ}}, {{l|km|ឮ}}
+|c=02| {{l|mnw|မှိၚ်|tr=mòiŋ}}
+|c=03| {{l|vi|nghe}}
+|c=04| {{l|sed|tơmang}}, {{l|sed|tang}}
+|c=05| {{l|bdq|kơtơ̆ng}}, {{l|bdq|mâng}}
+|c=06| {{l|kuf|xơớng}}
+|c=07| {{IPAfont|mec}}
+|c=08|
+|c=09| {{l|kha|iohsngew}}/{{l|kha|ïohsngew}}
+|c=10| {{l|sat|ᱟᱧᱡᱚᱢ}}
+|-
+|i=No| 108
+|c=en| to {{l|en|know}}
+|c=01| {{l|km|ដឹង}}, {{l|km|ចេះ}}, {{l|km|ស្គាល់}}
+|c=02| {{l|mnw|တီ|tr=tɛm}}
+|c=03| {{l|vi|biết}}
+|c=04| {{l|sed|'nai}}
+|c=05| {{l|bdq|băt}}, {{l|bdq|lơlĕ}}
+|c=06| {{l|kuf|choom}}, {{l|kuf|năl}}
+|c=07| {{IPAfont|nəːŋ}}
+|c=08| {{IPAfont|cɯʔ}}
+|c=09| {{l|kha|tip}}
+|-
+|i=No| 109
+|c=en| to {{l|en|think}}
+|c=01| {{l|km|គិត}}
+|c=02| {{l|mnw|ထေၚ်|tr=theaŋ}}, {{l|mnw|ချပ်|tr=chɔp}}
+|c=03| {{l|vi|nghĩ}}
+|c=04| {{l|sed|'lo}}, {{l|sed|tơchéng}}, {{l|sed|tơmiat}}
+|c=05| {{l|bdq|tơchĕng}}
+|c=06| {{l|kuf|kanoóq xơớng}}
+|c=07| {{IPAfont|trɡət}}, {{IPAfont|srʔeːŋ}}
+|c=08| {{IPAfont|ʔá.kɤ́t}}
+|c=09| {{l|kha|pyrkhat}}
+|-
+|i=No| 110
+|c=en| to {{l|en|smell}}
+|c=01| {{l|km|ហិត}}
+|c=02| {{l|mnw|ဆုၚ်|tr=chɜŋ}}, {{l|mnw|ယုၚ်|tr=yɜ̀ŋ}}
+|c=03| {{l|vi|ngửi}}
+|c=04| {{l|sed|sak}}
+|c=05| {{l|bdq|ʼbŏu}}, {{l|bdq|ʼbâu}}
+|c=06| {{l|kuf|hunh}}
+|c=07| {{IPAfont|hmʔɨr}}
+|c=08| {{IPAfont|n̊ɤ́t}}
+|c=09| {{l|kha|}}
+|c=10| {{l|sat|ᱡᱤ}}
+|-
+|i=No| 111
+|c=en| to {{l|en|fear}}
+|c=01| {{l|km|ខ្លាច}}
+|c=02| {{l|mnw|ဖေက်|tr=phɔik}}
+|c=03| {{l|vi|sợ}}
+|c=04| {{l|sed|xau}}
+|c=05| {{l|bdq|hli}}
+|c=06| {{l|kuf|kapớn}}
+|c=07| {{IPAfont|ŋɔʔ}}
+|c=08| {{IPAfont|plát}}
+|c=09| {{l|kha|sheptieng}}
+|c=10| {{l|sat|ᱵᱚᱛᱚᱨᱚᱜ}}
+|-
+|i=No| 112
+|c=en| to {{l|en|sleep}}
+|c=01| {{l|km|គេង}}, {{l|km|ដេក}}
+|c=02| {{l|mnw|သၠိၚ်|tr=hloiŋ}}, {{l|mnw|သ္တိက်|tr=toik}}
+|c=03| {{l|vi|ngủ}}
+|c=04| {{l|sed|koi}}
+|c=05| {{l|bdq|tep}}
+|c=06| {{l|kuf|bếch}}
+|c=07| {{IPAfont|sih}}
+|c=08| {{IPAfont|ʔɪ́t}}
+|c=09| {{l|kha|thiah}}
+|c=10| {{l|sat|ᱜᱤᱛᱤᱡ}}
+|-
+|i=No| 113
+|c=en| to {{l|en|live}}
+|c=01| {{l|km|រស់}}
+|c=02| {{l|mnw|ဂျိုၚ်|tr=càŋ}}
+|c=03| {{l|vi|sống}}
+|c=04| {{l|sed|ối}}
+|c=05| {{l|bdq|arih}}
+|c=06| {{l|kuf|mamống}}
+|c=07| {{IPAfont|jat}}
+|c=08|
+|c=09| {{l|kha|im}}
+|-
+|i=No| 114
+|c=en| to {{l|en|die}}
+|c=01| {{l|km|ស្លាប់}}
+|c=02| {{l|mnw|ဒး အာ|tr=tɛ̀h a}}
+|c=03| {{l|vi|chết}}
+|c=04| {{l|sed|hla}}
+|c=05| {{l|bdq|lôch}}
+|c=06| {{l|kuf|cheét}}
+|c=07| {{IPAfont|haːn}}
+|c=08| {{IPAfont|jàm}}
+|c=09| {{l|kha|iap}}/{{l|kha|ïap}}
+|c=10| {{l|sat|ᱜᱩᱡᱩᱜ}}
+|-
+|i=No| 115
+|c=en| to {{l|en|kill}}
+|c=01| {{l|km|សម្លាប់}}
+|c=02| {{l|mnw|ဂစိုတ်|tr=gacət}}
+|c=03| {{l|vi|giết}}
+|c=04| {{l|sed|kơdê}}, {{l|sed|ko}}
+|c=05| {{l|bdq|pơlôch}}
+|c=06| {{l|kuf|leéng}}
+|c=07| {{IPAfont|pʰaːn}}
+|c=08| {{IPAfont|tɤ́.jám}}
+|c=09| {{l|kha|pyniap}}, {{l|kha|pynïap}}
+|c=10| {{l|sat|ᱜᱚᱡ}}
+|-
+|i=No| 116
+|c=en| to {{l|en|fight}}
+|c=01| {{l|km|ប្រយុទ្ធ}}, {{l|km|ជល់}}
+|c=02| {{l|mnw|ဗတိုက်|tr=hətak}}, {{l|mnw|ဇဵု|tr=cɜ̀}}
+|c=03| {{l|vi|đánh}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|blah}}, {{l|bdq|teh}}
+|c=06| {{l|kuf|ơmbhiq}}, {{l|kuf|hơmbhiq}}, {{l|kuf|tơrvơới}} {{q|fight each other}}
+|c=07| {{IPAfont|leːw jɔʔ}}, {{IPAfont|puʔ jɔʔ}} {{q|fight each other}}
+|c=08| {{IPAfont|ʔá.ʔíh}}
+|c=09| {{l|kha|iashoh}}
+|-
+|i=No| 117
+|c=en| to {{l|en|hunt}}
+|c=01| {{l|km|បរបាញ់}}, {{l|km|បាញ់សត្វ}}
+|c=02| {{l|mnw|လၞာ ရပ်|tr=hənɛ̀a ròp}}
+|c=03| {{l|vi|săn}}
+|c=04| {{l|sed|'mot}}, {{l|sed|drah}}, {{l|sed|króng}}, {{l|sed|lúa}}
+|c=05| {{l|bdq|chă hơnguang}}, {{l|bdq|chă lua}}
+|c=06| {{l|kuf|lươt tabơơn}}
+|c=07|
+|c=08| {{IPAfont|hɤ́l.pɤ́ʲɲ}} (Bang Deng)
+|c=09| {{l|kha|beh}}
+|c=10| {{l|sat|ᱥᱮᱱᱫᱽᱨᱟ}}
+|-
+|i=No| 118
+|c=en| to {{l|en|hit}}
+|c=01| {{l|km|បុក}}, {{l|km|វាយ}}
+|c=02| {{l|mnw|တက်|tr=tɛk}}, {{l|mnw|ၜုၚ်|tr=bɜŋ}}
+|c=03| {{l|vi|đập}}, {{l|vi|đánh}}
+|c=04| {{l|sed|blak}}, {{l|sed|chok}}, {{l|sed|pê}}, {{l|sed|teng}}
+|c=05| {{l|bdq|tôh}}, {{l|bdq|teh}}, {{l|bdq|tôn}}
+|c=06| {{l|kuf|ơntap}}, {{l|kuf|ơngtap}}
+|c=07| {{IPAfont|dɨc}}
+|c=08|
+|c=09| {{l|kha|shoh}}
+|c=10| {{l|sat|ᱫᱟᱞ}}
+|-
+|i=No| 119
+|c=en| to {{l|en|cut}}
+|c=01| {{l|km|កាត់}}
+|c=02| {{l|mnw|ဒပိုတ်|tr=həpɒt}}
+|c=03| {{l|vi|cắt}}
+|c=04| {{l|sed|hre}}, {{l|sed|pôe}}, {{l|sed|cheh}}
+|c=05| {{l|bdq|kăt}}
+|c=06| {{l|kuf|kăt}}
+|c=07| {{IPAfont|ʔoh}}
+|c=08| {{IPAfont|hɪ́k}} {{q|with knife}}, {{IPAfont|kɪ́p}} {{q|with scissors}}
+|c=09| {{l|kha|ot}}, {{l|kha|ah}}
+|-
+|i=No| 120
+|c=en| to {{l|en|split}}
+|c=01| {{l|km|បំបែក}}, {{l|km|ពុះ}}
+|c=02| {{l|mnw|ပါ်|tr=paik}}, {{l|mnw|သမြေက်|tr=kəreak}}
+|c=03| {{l|vi|bổ}}, {{l|vi|bửa}}, {{l|vi|chẻ}}
+|c=04| {{l|sed|kea}}, {{l|sed|pa}}, {{l|sed|tlea}}
+|c=05| {{l|bdq|blah}}, {{l|bdq|pah}}
+|c=06| {{l|kuf|tađăh}}, {{l|kuf|bloóh}}, {{l|kuf|chréh}}
+|c=07| {{IPAfont|ɡlah}}, {{IPAfont|lak}}
+|c=08| {{IPAfont|pʰáʔ}}
+|c=09| {{l|kha|phiah}}
+|c=10| {{l|sat|ᱯᱟᱲᱟᱜ}}
+|-
+|i=No| 121
+|c=en| to {{l|en|stab}}
+|c=01| {{l|km|ចាក់}}
+|c=02| {{l|mnw||tr=}}
+|c=03| {{l|vi|đâm}}
+|c=04| {{l|sed|klak}}, {{l|sed|pak}}, {{l|sed|pet}}, {{l|sed|vie}}
+|c=05| {{l|bdq|ʼbet}}
+|c=06| {{l|kuf|tăk}}
+|c=07| {{IPAfont|keɲ}}, {{IPAfont|ɲɔk}}
+|c=08| {{IPAfont|tɤ́t}}
+|c=09| {{l|kha|dung}}
+|c=10| {{l|sat|ᱥᱚᱵᱚᱜ}}
+|-
+|i=No| 122
+|c=en| to {{l|en|scratch}}
+|c=01| {{l|km|កេះ}}, {{l|km|កាយ}}
+|c=02| {{l|mnw|ဂွါတ်|tr=kwàt}}, {{l|mnw|ခြး|tr=khrah}}
+|c=03| {{l|vi|cào}}, {{l|vi|gãi}}
+|c=04| {{l|sed|kriô}}, {{l|sed|vo}}
+|c=05| {{l|bdq|kơkaĭ}}, {{l|bdq|kreh}}
+|c=06| {{l|kuf|kakuôih}}, {{l|kuf|kruôih}}, {{l|kuf|kabhaiq}}
+|c=07| {{IPAfont|ɡor}}, {{IPAfont|ɡraːc}}
+|c=08| {{IPAfont|páʲc}}
+|c=09| {{l|kha|trud}}, {{l|kha|krad}}
+|c=10| {{l|sat|ᱜᱮᱞᱮᱡ}}
+|-
+|i=No| 123
+|c=en| to {{l|en|dig}}
+|c=01| {{l|km|ជីក}}
+|c=02| {{l|mnw|ခဲါ|tr=khai}}, {{l|mnw|ဒွး|tr=kwɛ̀h}}
+|c=03| {{l|vi|đào}}, {{l|vi|xới}}, {{l|vi|moi}}
+|c=04| {{l|sed|chia}}, {{l|sed|kơchêp}}
+|c=05| {{l|bdq|sir}}
+|c=06| {{l|kuf|pếch}}
+|c=07| {{IPAfont|tɛːŋ}}
+|c=08| {{IPAfont|kúŋ}}
+|c=09| {{l|kha|tih}}
+|c=10| {{l|sat|ᱜᱮᱞᱮᱡ}}
+|-
+|i=No| 124
+|c=en| to {{l|en|swim}}
+|c=01| {{l|km|ហែល}}
+|c=02| {{l|mnw|ၜိၚ်|tr=boiŋ}}
+|c=03| {{l|vi|bơi}}
+|c=04| {{l|sed|klea tea}}
+|c=05| {{l|bdq|glơi}}
+|c=06| {{l|kuf|bhaluôh}}
+|c=07| {{IPAfont|kljɔːŋ}}, {{IPAfont|cʰaːj ʔom}}
+|c=08| {{IPAfont|lɔ̀j}}
+|c=09| {{l|kha|jngi}}
+|-
+|i=No| 125
+|c=en| to {{l|en|fly}}
+|c=01| {{l|km|ហោះ}}
+|c=02| {{l|mnw|ပဝ်|tr=pɔ}}
+|c=03| {{l|vi|bay}}
+|c=04| {{l|sed|kơnéang}}, {{l|sed|tơpra}}
+|c=05| {{l|bdq|păr}}
+|c=06| {{l|kuf|păr}}
+|c=07| {{IPAfont|tɨːr}}
+|c=08| {{IPAfont|pɤ́l}}
+|c=09| {{l|kha|her}}
+|-
+|i=No| 126
+|c=en| to {{l|en|walk}}
+|c=01| {{l|km|ដើរ}}
+|c=02| {{l|mnw|ကေတ်|tr=ket}}, {{l|mnw|တွာ်|tr=kwaik}}
+|c=03| {{l|vi|đi}}
+|c=04| {{l|sed|lám}}
+|c=05| {{l|bdq|yak}}
+|c=06| {{l|kuf|lươt}}
+|c=07| {{IPAfont|jɔh}}
+|c=08| {{IPAfont|tál}}
+|c=09| {{l|kha|ïaid}}
+|-
+|i=No| 127
+|c=en| to {{l|en|come}}
+|c=01| {{l|km|មក}}
+|c=02| {{l|mnw|ကၠုၚ်|tr=klɜŋ}}
+|c=03| {{l|vi|đến}}, {{l|vi|tới}}
+|c=04| {{l|sed|kíam}}
+|c=05| {{l|bdq|năm}}
+|c=06| {{l|kuf|tươk}}, {{l|kuf|kớt}}
+|c=07| {{IPAfont|ɡaːj}}
+|c=08| {{IPAfont|ʔíŋ}}
+|c=09| {{l|kha|wan}}
+|c=10| {{l|sat|ᱦᱤᱡᱩᱜ}}
+|-
+|i=No| 128
+|c=en| to {{l|en|lie}} {{q|as in a bed}}
+|c=01| {{l|km|ដេក}}
+|c=02| {{l|mnw|ဝတ်|tr=wòt}}
+|c=03| {{l|vi|nằm}}
+|c=04| {{l|sed|mơngoi}}, {{l|sed|hnha}}, {{l|sed|kơdong}}
+|c=05| {{l|bdq|ʼbĭch}}
+|c=06| {{l|kuf|tơbếch}}
+|c=07| {{IPAfont|ŋiːm}}
+|c=08|
+|c=09| {{l|kha|thiah}}
+|c=10| {{l|sat|ᱜᱤᱛᱤᱡ}}
+|-
+|i=No| 129
+|c=en| to {{l|en|sit}}
+|c=01| {{l|km|អង្គុយ}}
+|c=02| {{l|mnw|ဒဇံ|tr=həcòˀ}}
+|c=03| {{l|vi|ngồi}}
+|c=04| {{l|sed|hơ'nan}}, {{l|sed|ngốu}}, {{l|sed|nhup}}
+|c=05| {{l|bdq|oei}}, {{l|bdq|oĕi}}
+|c=06| {{l|kuf|tơt}}
+|c=07| {{IPAfont|den}}
+|c=08| {{IPAfont|mók}}
+|c=09| {{l|kha|shong}}
+|c=10| {{l|sat|ᱫᱩᱲᱩᱵ}}
+|-
+|i=No| 130
+|c=en| to {{l|en|stand}}
+|c=01| {{l|km|ឈរ}}
+|c=02| {{l|mnw|က္တဵု|tr=kətɒ}}
+|c=03| {{l|vi|đứng}}
+|c=04| {{l|sed|xuông}}, {{l|sed|yu dei}}
+|c=05| {{l|bdq|dơ̆ng}}, {{l|bdq|dŏng}}, {{l|bdq|iung}}
+|c=06| {{l|kuf|dzoóng}}
+|c=07| {{IPAfont|dɨn}}
+|c=08| {{IPAfont|jók}}
+|c=09| {{l|kha|ieng}}/{{l|kha|ïeng}}
+|c=10| {{l|sat|ᱛᱮᱹᱝᱜᱳ}}
+|-
+|i=No| 131
+|c=en| to {{l|en|turn}} {{q|intransitive}}
+|c=01| {{l|km|ងាក}}
+|c=02| {{l|mnw|ကြဴ|tr=kərao}}, {{l|mnw|ဂေတ်|tr=kèt}}
+|c=03| {{l|vi|xoay}}, {{l|vi|quay}}
+|c=04| {{l|sed|xie}}
+|c=05| {{l|bdq|glĕch}}
+|c=06| {{l|kuf|đhiêr}}
+|c=07| {{IPAfont|wer}}
+|c=08|
+|c=09| {{l|kha|kyrtiang}}
+|-
+|i=No| 132
+|c=en| to {{l|en|fall}}
+|c=01| {{l|km|ដួល}}, {{l|km|ចុះ}}
+|c=02| {{l|mnw|ပြဟ်|tr=prɔh}}, {{l|mnw|ပြဟ်|tr=prɔh}}
+|c=03| {{l|vi|rơi}}, {{l|vi|rớt}}
+|c=04| {{l|sed|tơbet}}, {{l|sed|tơbo}}, {{l|sed|tam}}
+|c=05| {{l|bdq|huŏng}}
+|c=06| {{l|kuf|hatốq}}
+|c=07| {{IPAfont|ɡrɔːj}}, {{IPAfont|kʰruk}}, {{IPAfont|krlɨəŋ}}
+|c=08| {{IPAfont|ʔá.kó}}, {{IPAfont|kʰrɤ́t}} {{q|fall down}}
+|c=09| {{l|kha|ur}}, {{l|kha|pat}}
+|c=10| {{l|sat|ᱧᱩᱨ}}
+|-
+|i=No| 133
+|c=en| to {{l|en|give}}
+|c=01| {{l|km|ឲ្យ}}
+|c=02| {{l|mnw|ကဵု|tr=kɒ}}
+|c=03| {{l|vi|cho}}
+|c=04| {{l|sed|ám}}
+|c=05| {{l|bdq|ăn}}
+|c=06| {{l|kuf|đoóng}}
+|c=07| {{IPAfont|ʔan}}
+|c=08| {{IPAfont|kàʔ}}
+|c=09| {{l|kha|ai}}
+|c=10| {{l|sat|ᱮᱢ}}
+|-
+|i=No| 134
+|c=en| to {{l|en|hold}}
+|c=01| {{l|km|កាន់}}
+|c=02| {{l|mnw|ရပ်|tr=ròp}}
+|c=03| {{l|vi|cầm}}, {{l|vi|nắm}}, {{l|vi|giữ}}
+|c=04| {{l|sed|klap}}, {{l|sed|bróang}}, {{l|vi|da}}
+|c=05| {{l|bdq|chĕp}}
+|c=06| {{l|kuf|kađhơớng}}
+|c=07| {{IPAfont|noːm}}
+|c=08| {{IPAfont|sɤ́t}}
+|c=09| {{l|kha|bat}}
+|c=10| {{l|sat|ᱥᱟᱵ}}
+|-
+|i=No| 135
+|c=en| to {{l|en|squeeze}}
+|c=01| {{l|km|ច្របាច់}}
+|c=02| {{l|mnw||tr=}}
+|c=03| {{l|vi|bóp}}, {{l|vi|vắt}}
+|c=04| {{l|sed|tie}}
+|c=05| {{l|bdq|chơpĕt}}
+|c=06| {{l|kuf|viq}}
+|c=07| {{IPAfont|pɨət}}
+|c=08|
+|c=09| {{l|kha|kshot}}, {{l|kha|khniot}}
+|-
+|i=No| 136
+|c=en| to {{l|en|rub}}
+|c=01| {{l|km|}}
+|c=02| {{l|mnw||tr=}}
+|c=03| {{l|vi|kì}}, {{l|vi|cọ}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|}}
+|c=06| {{l|kuf|}}
+|c=07|
+|c=08|
+|c=09| {{l|kha|}}
+|-
+|i=No| 137
+|c=en| to {{l|en|wash}}
+|c=01| {{l|km|លាង}} {{q|hands, etc.}}
+|c=02| {{l|mnw|ကြဴ|tr=krao}}, {{l|mnw|ကြာတ်|tr=krat}}
+|c=03| {{l|vi|rửa}} {{q|hands, etc.}}, {{l|vi|giặt}} {{q|clothes}}
+|c=04| {{l|sed|sea}}, {{l|sed|bau}} {{q|face}}, {{l|sed|jíu}} {{q|hands}}, {{l|sed|roh}} {{q|clothes}}
+|c=05| {{l|bdq|'nhao}}, {{l|bdq|ôp}} {{q|hands, etc.}}, {{l|bdq|pih}} {{q|clothes}}
+|c=06| {{l|kuf|xuôh}}, {{l|kuf|hơnjóq}}, {{l|kuf|ơnjóq}} {{q|clothes}}
+|c=07| {{IPAfont|raː}}, {{IPAfont|ɡlaʔ}} {{q|face}}
+|c=08| {{IPAfont|sá.tɤ́ʔ}}
+|c=09| {{l|kha|sait}}, {{l|kha|bta}} {{q|face}}
+|-
+|i=No| 138
+|c=en| to {{l|en|wipe}}
+|c=01| {{l|km|ជូត}}, {{l|km|ដុស}}
+|c=02| {{l|mnw|ဇိုတ်|tr=cɜ̀t}}
+|c=03| {{l|vi|chùi}}, {{l|vi|lau}}
+|c=04| {{l|sed|xuat}}
+|c=05| {{l|bdq|sut}}
+|c=06| {{l|kuf|dzut}}
+|c=07| {{IPAfont|kʰrus}}
+|c=08| {{IPAfont|tá.lɤ́ʔ}}
+|c=09| {{l|kha|niad}}
+|c=10| {{l|sat|ᱡᱚᱫ}}
+|-
+|i=No| 139
+|c=en| to {{l|en|pull}}
+|c=01| {{l|km|ទាញ}}
+|c=02| {{l|mnw|ဇက်|tr=cɛ̀ak}}
+|c=03| {{l|vi|kéo}}
+|c=04| {{l|sed|húa}}, {{l|sed|hơròt}}, {{l|sed|kơdría}}
+|c=05| {{l|bdq|dui}}, {{l|bdq|hiot}}
+|c=06| {{l|kuf|glúq}}, {{l|kuf|tơới}}
+|c=07| {{IPAfont|ruː}}
+|c=08| {{IPAfont|jàt}}
+|c=09| {{l|kha|sút}}, {{l|kha|ring}}
+|c=10| {{l|sat|ᱚᱨ}}
+|-
+|i=No| 140
+|c=en| to {{l|en|push}}
+|c=01| {{l|km|រុញ}}
+|c=02| {{l|mnw|ဒရိုဟ်|tr=hərɜ̀h}}
+|c=03| {{l|vi|xô}}, {{l|vi|đẩy}}
+|c=04| {{l|sed|trut}}, {{l|sed|trot}}
+|c=05| {{l|bdq|drŭt}}
+|c=06| {{l|kuf|kachút}}
+|c=07| {{IPAfont|kɲuːt}}, {{IPAfont|sruk}}
+|c=08| {{IPAfont|nɤ́h}}
+|c=09| {{l|kha|khynniat}}
+|-
+|i=No| 141
+|c=en| to {{l|en|throw}}
+|c=01| {{l|km|គ្រវែង}}, {{l|km|បោះ}}, {{l|km|ចោល}}
+|c=02| {{l|mnw|ကၠဟ်|tr=klɔh}}, {{l|mnw|ထွံ|tr=thɒˀ}}
+|c=03| {{l|vi|ném}}, {{l|vi|chọi}}, {{l|vi|vất}}, {{l|vi|quăng}}
+|c=04| {{l|sed|hvang}}, {{l|sed|hvat}}
+|c=05| {{l|bdq|klŏm}}, {{l|bdq|klơ̆m}}
+|c=06| {{l|kuf|glớm}}
+|c=07| {{IPAfont|tɨr}}
+|c=08|
+|c=09| {{l|kha|kawang}}, {{l|kha|bred}}
+|-
+|i=No| 142
+|c=en| to {{l|en|tie}}
+|c=01| {{l|km|ចង}}
+|c=02| {{l|mnw|ဂတ်|tr=kòt}}, {{l|mnw|စန်|tr=cɔn}}
+|c=03| {{l|vi|cột}}, {{l|vi|buộc}}, {{l|vi|trói}}
+|c=04| {{l|sed|kat}}, {{l|sed|ka}}, {{l|sed|hơdri}}
+|c=05| {{l|bdq|chô̆}}, {{l|bdq|kơ̆t}}
+|c=06| {{l|kuf|chóq}}
+|c=07| {{IPAfont|tuk}}
+|c=08| {{IPAfont|pák}}
+|c=09| {{l|kha|khum}}
+|c=10| {{l|sat|ᱛᱚᱞ}}
+|-
+|i=No| 143
+|c=en| to {{l|en|sew}}
+|c=01| {{l|km|ដាន}}, {{l|km|ដេរ}}
+|c=02| {{l|mnw|ဇိၚ်|tr=còiŋ}}
+|c=03| {{l|vi|may}}, {{l|vi|khâu}}
+|c=04| {{l|sed|chêp}}
+|c=05| {{l|bdq|sĭt}}
+|c=06| {{l|kuf|ih}}
+|c=07| {{IPAfont|lɔs}}
+|c=08| {{IPAfont|cìŋ}}
+|c=09| {{l|kha|suh}}
+|c=10| {{l|sat|ᱨᱚᱜ}}
+|-
+|i=No| 144
+|c=en| to {{l|en|count}}
+|c=01| {{l|km|រាប់}}
+|c=02| {{l|mnw|ရိုဟ်|tr=rɜ̀h}}
+|c=03| {{l|vi|đếm}}
+|c=04| {{l|sed|xeô}}
+|c=05| {{l|bdq|jô̆}}
+|c=06| {{l|kuf|dap}}, {{l|kuf|ngiêh}}
+|c=07| {{IPAfont|nap}}
+|c=08| {{IPAfont|sɪ́n}}
+|c=09| {{l|kha|dondor}}
+|c=10| {{l|sat|ᱞᱮᱠᱷᱟ}}
+|-
+|i=No| 145
+|c=en| to {{l|en|say}}
+|c=01| {{l|km|និយាយ}}
+|c=02| {{l|mnw|ဂး|tr=kɛ̀h}}, {{l|mnw|ဟီု|tr=hɒm}}
+|c=03| {{l|vi|nói}}
+|c=04| {{l|sed|tối}}, {{l|sed|khến}}
+|c=05| {{l|bdq|pơma}}
+|c=06| {{l|kuf|praq}}
+|c=07| {{IPAfont|prʔoːm}}, {{IPAfont|sroʔ}}
+|c=08| {{IPAfont|rɛ̀c}}
+|c=09| {{l|kha|ong}}
+|c=10| {{l|sat|ᱢᱮᱱ}}
+|-
+|i=No| 146
+|c=en| to {{l|en|sing}}
+|c=01| {{l|km|ច្រៀង}}
+|c=02| {{l|mnw|ယှေ်|tr=həyèh}}
+|c=03| {{l|vi|hát}}, {{l|vi|hót}} {{q|of birds}}
+|c=04| {{l|sed|hàt}}, {{l|sed|rơngei}}
+|c=05| {{l|bdq|hơri}}
+|c=06| {{l|kuf|bhơnooch}} {{q|male}}, {{l|kuf|babooch}} {{q|female}}, {{l|kuf|hat}}
+|c=07| {{IPAfont|təːm}}, {{IPAfont|rɒːʔŋ pʰleːŋ}}
+|c=08| {{IPAfont|tá.pɤ́ʔ}}
+|c=09| {{l|kha|rwai}}
+|c=10| {{l|sat|ᱥᱮᱨᱮᱝ}}
+|-
+|i=No| 147
+|c=en| to {{l|en|play}}
+|c=01| {{l|km|លេង}}
+|c=02| {{l|mnw|ဝေၚ်|tr=wòiŋ}}
+|c=03| {{l|vi|chơi}}
+|c=04| {{l|sed|xah}}, {{l|sed|ngôi}}
+|c=05| {{l|bdq|ngôi}}
+|c=06| {{l|kuf|cha-ơh}}
+|c=07| {{IPAfont|tŋhɔːj}}
+|c=08| {{IPAfont|ʔá.háʔ}}
+|c=09| {{l|kha|lehkai}} {{q|sport}}, {{l|kha|tem}} {{q|instrument}}
+|c=10| {{l|sat|ᱮᱱᱮᱡ}}
+|-
+|i=No| 148
+|c=en| to {{l|en|float}}
+|c=01| {{l|km|អណ្ដែត}}
+|c=02| {{l|mnw|ဂတဝ်|tr=hətɔ}}, {{l|mnw|ဟဳ|tr=hi}}
+|c=03| {{l|vi|nổi}}, {{l|vi|trôi}}
+|c=04| {{l|sed|'dông}}
+|c=05| {{l|bdq|đông}}
+|c=06| {{l|kuf|dơng}}
+|c=07| {{IPAfont|hrloːj}}
+|c=08|
+|c=09| {{l|kha|per}}
+|c=10| {{l|sat|ᱰᱚᱢᱵᱚᱞ}}
+|-
+|i=No| 149
+|c=en| to {{l|en|flow}}
+|c=01| {{l|km|ហូរ}}
+|c=02| {{l|mnw|ဇွောဝ်|tr=hwò}}
+|c=03| {{l|vi|chảy}}
+|c=04| {{l|sed|hui}}
+|c=05| {{l|bdq|ro}}
+|c=06| {{l|kuf|hooi}}, {{l|kuf|lúh}}
+|c=07| {{IPAfont|kɔːr}}
+|c=08| {{IPAfont|lɔ̀n}}
+|c=09| {{l|kha|tuid}}
+|c=10| {{l|sat|ᱟᱹᱴᱩ}}
+|-
+|i=No| 150
+|c=en| to {{l|en|freeze}}
+|c=01| {{l|km|កក}}
+|c=02| {{l|mnw||tr=}}
+|c=03| {{l|vi|đông}}, {{l|vi|đóng băng}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|}}
+|c=06| {{l|kuf|koók}}
+|c=07|
+|c=08|
+|c=09| {{l|kha|}}
+|-
+|i=No| 151
+|c=en| to {{l|en|swell}}
+|c=01| {{l|km|ហើម}}, {{l|km|ប៉ោង}}
+|c=02| {{l|mnw|ပေါၚ်|tr=poŋ}}
+|c=03| {{l|vi|phồng}}, {{l|vi|sưng}}
+|c=04| {{l|sed|mơ-ề}}, {{l|sed|xong}}
+|c=05| {{l|bdq|pơʼngeh}}
+|c=06| {{l|kuf|éh}}, {{l|kuf|hatúq}}
+|c=07| {{IPAfont|pdur}}, {{IPAfont|ʔɛh}}
+|c=08| {{IPAfont|kɤ́ʔ}}
+|c=09| {{l|kha|at}}
+|c=10| {{l|sat|ᱢᱚ}}
+|-
+|i=No| 152
+|c=en| {{l|en|sun}}
+|c=01| {{l|km|អាទិត្យ}}, {{l|km|ថ្ងៃ}}
+|c=02| {{l|mnw|တ္ၚဲ|tr=ŋoa}}
+|c=03| {{l|vi|mặt trời}}
+|c=04| {{l|sed|hài}}
+|c=05| {{l|bdq|ʼnăr}}
+|c=06| {{l|kuf|măt tơngơới}}
+|c=07| {{IPAfont|matbriʔ}}
+|c=08| {{IPAfont|ŋáj.sà.ŋì}}
+|c=09| {{l|kha|sngi}}
+|c=10| {{l|sat|ᱥᱤᱧ}}
+|-
+|i=No| 153
+|c=en| {{l|en|moon}}
+|c=01| {{l|km|ចន្ទ}}, {{l|km|ខែ}}
+|c=02| {{l|mnw|ဂိတု|tr=hətaoˀ}}
+|c=03| {{l|vi|mặt trăng}}
+|c=04| {{l|sed|khế}}
+|c=05| {{l|bdq|khei}}
+|c=06| {{l|kuf|bhơrương}}
+|c=07| {{IPAfont|moŋ}}
+|c=08| {{IPAfont|ʔɔ́ŋ.kʰí̤}}
+|c=09| {{l|kha|bynai}}
+|c=10| {{l|sat|ᱧᱤᱱᱰᱟᱹ ᱪᱟᱱᱫᱚ}}
+|-
+|i=No| 154
+|c=en| {{l|en|star}}
+|c=01| {{l|km|ផ្កាយ}}
+|c=02| {{l|mnw|သၞံၚ်|tr=hnɔŋ}}
+|c=03| {{l|vi|sao}}
+|c=04| {{l|sed|hơlóng}}
+|c=05| {{l|bdq|sơnglŏng}}
+|c=06| {{l|kuf|chơménh}}
+|c=07| {{IPAfont|srmeɲ}}
+|c=08| {{IPAfont|sá.mɤ́ʲɲ}}
+|c=09| {{l|kha|khlur}}
+|c=10| {{l|sat|ᱤᱯᱤᱞ}}
+|-
+|i=No| 155
+|c=en| {{l|en|water}}
+|c=01| {{l|km|ទឹក}}
+|c=02| {{l|mnw|ဍာ်|tr=daik}}
+|c=03| {{l|vi|nước}}, {{l|vi|nác}}
+|c=04| {{l|sed|dak}}
+|c=05| {{l|bdq|đak}}
+|c=06| {{l|kuf|đak}}
+|c=07| {{IPAfont|ʔom}}
+|c=08| {{IPAfont|ʔúm}}
+|c=09| {{l|kha|um}}
+|c=10| {{l|sat|ᱫᱟᱜ}}
+|-
+|i=No| 156
+|c=en| {{l|en|rain}}
+|c=01| {{l|km|ភ្លៀង}}
+|c=02| {{l|mnw|ဗြဲ|tr=pròa}}
+|c=03| {{l|vi|mưa}}
+|c=04| {{l|sed|mei}}, {{l|sed|ngea}}
+|c=05| {{l|bdq|ʼmi}}
+|c=06| {{l|kuf|boo}}
+|c=07| {{IPAfont|kmaʔ}}
+|c=08| {{IPAfont|hléʔ}}
+|c=09| {{l|kha|slap}}
+|-
+|i=No| 157
+|c=en| {{l|en|river}}
+|c=01| {{l|km|ទន្លេ}}
+|c=02| {{l|mnw|ၜဳ|tr=bi}}
+|c=03| {{l|vi|sông}}
+|c=04| {{l|sed|tea}}
+|c=05| {{l|bdq|krong}}, {{l|bdq|glung}}
+|c=06| {{l|kuf|karung}}
+|c=07| {{IPAfont|ʔom}}
+|c=08| {{IPAfont|kà.cè}}
+|c=09| {{l|kha|wah}}
+|c=10| {{l|sat|ᱜᱟᱰᱟ}}
+|-
+|i=No| 158
+|c=en| {{l|en|lake}}
+|c=01| {{l|km|បឹង}}
+|c=02| {{l|mnw|လှာ|tr=hla}}
+|c=03| {{l|vi|hồ}}
+|c=04| {{l|sed|rơlong}}, {{l|sed|tuam}}
+|c=05| {{l|bdq|dơnŏu}}
+|c=06| {{l|kuf|atống}}
+|c=07| {{IPAfont|tnloʔ tʰraːk}}
+|c=08| {{IPAfont|tɤ̀ŋ}} (Bang Deng)
+|c=09| {{l|kha|pung}}
+|c=10| {{l|sat|ᱫᱟᱨᱦᱟ}}
+|-
+|i=No| 159
+|c=en| {{l|en|sea}}
+|c=01| {{l|km|សមុទ្រ}}
+|c=02| {{l|mnw|ၜဳ|tr=bi}}
+|c=03| {{l|vi|biển}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|đak dơsĭ}}
+|c=06| {{l|kuf|biên}}
+|c=07|
+|c=08|
+|c=09| {{l|kha|duriaw}}
+|-
+|i=No| 160
+|c=en| {{l|en|salt}}
+|c=01| {{l|km|អំបិល}}
+|c=02| {{l|mnw|ၜဵု|tr=bɜ}}
+|c=03| {{l|vi|muối}}
+|c=04| {{l|sed|po}}
+|c=05| {{l|bdq|ʼboh}}
+|c=06| {{l|kuf|bhoóh}}
+|c=07| {{IPAfont|ʰmaːr}}
+|c=08| {{IPAfont|kɪ̤̀h}}
+|c=09| {{l|kha|mluh}}
+|c=10| {{l|sat|ᱵᱩᱞᱩᱝ}}
+|-
+|i=No| 161
+|c=en| {{l|en|stone}}
+|c=01| {{l|km|ថ្ម}}
+|c=02| {{l|mnw|တၟံ|tr=mɔˀ}}
+|c=03| {{l|vi|đá}}
+|c=04| {{l|sed|hmốu}}, {{l|sed|kơma}}
+|c=05| {{l|bdq|tơmo}}
+|c=06| {{l|kuf|đhếl}}
+|c=07| {{IPAfont|glaːŋ}}
+|c=08| {{IPAfont|lók.sá.mú}}
+|c=09| {{l|kha|maw}}
+|c=10| {{l|sat|ᱫᱷᱤᱨᱤ}}
+|-
+|i=No| 162
+|c=en| {{l|en|sand}}
+|c=01| {{l|km|ខ្សាច់}}
+|c=02| {{l|mnw|ဗ္တဳ|tr=hətɔe}}
+|c=03| {{l|vi|cát}}
+|c=04| {{l|sed|prei}}
+|c=05| {{l|bdq|chuơh}}
+|c=06| {{l|kuf|chuôh}}
+|c=07| {{IPAfont|sreh}}
+|c=08| {{IPAfont|sà̤j}}
+|c=09| {{l|kha|shyiap}}
+|c=10| {{l|sat|ᱜᱤᱛᱤᱞ}}
+|-
+|i=No| 163
+|c=en| {{l|en|dust}}
+|c=01| {{l|km|ធូលី}}
+|c=02| {{l|mnw|ထၞိက်|tr=hənoik}}, {{l|mnw|ဖရာံ|tr=həram}}
+|c=03| {{l|vi|bụi}}
+|c=04| {{l|sed|ngôi}}, {{l|sed|kơmôu}}
+|c=05| {{l|bdq|ʼbruih}}, {{l|bdq|ʼbui}}
+|c=06| {{l|kuf|brúng brăng}}
+|c=07| {{IPAfont|bɔh}}
+|c=08| {{IPAfont|ká.pʰúŋ}} (Man Noi)
+|c=09| {{l|kha|pumpum}}
+|-
+|i=No| 164
+|c=en| {{l|en|earth}}
+|c=01| {{l|km|ដី}}
+|c=02| {{l|mnw|တိ|tr=tɔeˀ}}
+|c=03| {{l|vi|đất}}
+|c=04| {{l|sed|tơnei}}
+|c=05| {{l|bdq|teh}}
+|c=06| {{l|kuf|katiêk}}
+|c=07| {{IPAfont|pteʔ}}
+|c=08| {{IPAfont|ká.téʔ}}
+|c=09| {{l|kha|khyndew}}
+|c=10| {{l|sat|ᱚᱛ}}
+|-
+|i=No| 165
+|c=en| {{l|en|cloud}}
+|c=01| {{l|km|ពពក}}
+|c=02| {{l|mnw|မတ်ဗြဲ|tr=mat bray}}
+|c=03| {{l|vi|mây}}
+|c=04| {{l|sed|inoa}}
+|c=05| {{l|bdq|hơmơ̆l}}, {{l|bdq|hre}}
+|c=06| {{l|kuf|đhơlúk}}
+|c=07| {{IPAfont|hmpuːt}}
+|c=08| {{IPAfont|mút}}
+|c=09| {{l|kha|lyoh}}
+|c=10| {{l|sat|ᱨᱤᱢᱤᱞ}}
+|-
+|i=No| 166
+|c=en| {{l|en|fog}}
+|c=01| {{l|km|អ័ព្ទ}}
+|c=02| {{l|mnw||tr=}}
+|c=03| {{l|vi|sương}}
+|c=04| {{l|sed|idrik}}
+|c=05| {{l|bdq|tŭk}}
+|c=06| {{l|kuf|pơplúng}}
+|c=07| {{IPAfont|}}
+|c=08| {{IPAfont|}}
+|c=09| {{l|kha|lyoh}}
+|c=10| {{l|sat|ᱠᱟᱹᱲᱦᱟᱹ}}
+|-
+|i=No| 167
+|c=en| {{l|en|sky}}
+|c=01| {{l|km|មេឃ}}
+|c=02| {{l|mnw|လကး|tr=təkah}}
+|c=03| {{l|vi|trời}}
+|c=04| {{l|sed|kong}}, {{l|sed|pleng}}
+|c=05| {{l|bdq|plĕnh}}
+|c=06| {{l|kuf|pleéng}}
+|c=07| {{IPAfont|lwaːŋ}}
+|c=08| {{IPAfont|ká.ʔáw}}
+|c=09| {{l|kha|bneng}}
+|c=10| {{l|sat|ᱥᱮᱹᱨᱢᱟ}}
+|-
+|i=No| 168
+|c=en| {{l|en|wind}}
+|c=01| {{l|km|ខ្យល់}}
+|c=02| {{l|mnw|ကျာ|tr=ca}}
+|c=03| {{l|vi|gió}}
+|c=04| {{l|sed|khía}}, {{l|sed|mơhót}}
+|c=05| {{l|bdq|kial}}
+|c=06| {{l|kuf|đhiq}}
+|c=07| {{IPAfont|hndrəːj}}
+|c=08| {{IPAfont|kɤ́l}}
+|c=09| {{l|kha|lyer}}
+|c=10| {{l|sat|ᱦᱚᱭ}}
+|-
+|i=No| 169
+|c=en| {{l|en|snow}}
+|c=01| {{l|km|ព្រិល}}
+|c=02| {{l|mnw||tr=}}
+|c=03| {{l|vi|tuyết}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|}}
+|c=06| {{l|kuf|}}
+|c=07| {{IPAfont|}}
+|c=08| {{IPAfont|mɤ́j.sá.táp}}
+|c=09| {{l|kha|ior}}
+|c=10| {{l|sat|ᱦᱤᱢ}}
+|-
+|i=No| 170
+|c=en| {{l|en|ice}}
+|c=01| {{l|km|ទឹកកក}}
+|c=02| {{l|mnw|ဍာ် ကၠောံ|tr=daik kəlɒˀ}}, {{l|mnw|ဍာ် ခြက်|tr=daik khrɛk}}
+|c=03| {{l|vi|băng}}, {{l|vi|đá}}
+|c=04| {{l|sed|prí}}
+|c=05| {{l|bdq|prĕl}}
+|c=06| {{l|kuf|}}
+|c=07| {{IPAfont|ʔom kloːn}}
+|c=08| {{IPAfont|}}
+|c=09| {{l|kha|thah}}
+|c=10| {{l|sat|ᱟᱨᱮᱞ}}
+|-
+|i=No| 171
+|c=en| {{l|en|smoke}}
+|c=01| {{l|km|ផ្សែង}}
+|c=02| {{l|mnw|ယက်|tr=yɛ̀ak}}
+|c=03| {{l|vi|khói}}
+|c=04| {{l|sed|jia}}, {{l|sed|ngôi}}
+|c=05| {{l|bdq|ʼnhui}}
+|c=06| {{l|kuf|gơdoók}}
+|c=07| {{IPAfont|ptəʔ}}
+|c=08| {{IPAfont|tú.ŋɔ́l}}
+|c=09| {{l|kha|tdem}}
+|c=10| {{l|sat|ᱚᱜ}}
+|-
+|i=No| 172
+|c=en| {{l|en|fire}}
+|c=01| {{l|km|ភ្លើង}}
+|c=02| {{l|mnw|ပၟတ်|tr=kəmot}}
+|c=03| {{l|vi|lửa}}
+|c=04| {{l|sed|on}}
+|c=05| {{l|bdq|ŭnh}}
+|c=06| {{l|kuf|óih}}
+|c=07| {{IPAfont|pʰrɨə}}
+|c=08| {{IPAfont|ŋɔ́l}}
+|c=09| {{l|kha|ding}}
+|c=10| {{l|sat|ᱥᱮᱝᱜᱮᱞ}}
+|-
+|i=No| 173
+|c=en| {{l|en|ash}}
+|c=01| {{l|km|ផេះ}}
+|c=02| {{l|mnw|ပ္တေၚ်|tr=pətɔiŋ}}
+|c=03| {{l|vi|tro}}
+|c=04| {{l|sed|choi}}, {{l|sed|kơja}}, {{l|sed|trôi}}
+|c=05| {{l|bdq|tơnuh ư̆nh}}
+|c=06| {{l|kuf|bloo}}
+|c=07| {{IPAfont|bɔh}}
+|c=08| {{IPAfont|pʰrúl}}
+|c=09| {{l|kha|dpei}}
+|c=10| {{l|sat|ᱛᱚᱨᱚᱡ}}
+|-
+|i=No| 174
+|c=en| to {{l|en|burn}}
+|c=01| {{l|km|ដុត}}
+|c=02| {{l|mnw|စံၚ်|tr=cɔŋ}}
+|c=03| {{l|vi|đốt}}
+|c=04| {{l|sed|cheố}}, {{l|sed|klom}}
+|c=05| {{l|bdq|sông}}
+|c=06| {{l|kuf|óch}}, {{l|kuf|băt}}
+|c=07| {{IPAfont|pɔːk}}
+|c=08| {{IPAfont|}}
+|c=09| {{l|kha|thang}}
+|c=10| {{l|sat|ᱞᱚ}}
+|-
+|i=No| 175
+|c=en| {{l|en|road}}
+|c=01| {{l|km|ផ្លូវ}}
+|c=02| {{l|mnw|ဂၠံၚ်|tr=klòŋ}}
+|c=03| {{l|vi|đường}}
+|c=04| {{l|sed|tróang}}
+|c=05| {{l|bdq|trong}}
+|c=06| {{l|kuf|beéng}}, {{l|kuf|kơlớng}}
+|c=07| {{IPAfont|ŋɔːr}}
+|c=08| {{IPAfont|kʰráh}}
+|c=09| {{l|kha|surok}}
+|c=10| {{l|sat|ᱦᱚᱨᱟ}}
+|-
+|i=No| 176
+|c=en| {{l|en|mountain}}
+|c=01| {{l|km|ភ្នំ}}
+|c=02| {{l|mnw|ဒဵု|tr=tɜ̀}}
+|c=03| {{l|vi|núi}}
+|c=04| {{l|sed|ngo}}
+|c=05| {{l|bdq|kông}}
+|c=06| {{l|kuf|dadíng}}, {{l|kuf|kakoong}}
+|c=07| {{IPAfont|mok}}
+|c=08| {{IPAfont|ʔá.kɔ́ŋ}}
+|c=09| {{l|kha|lum}}
+|c=10| {{l|sat|ᱵᱩᱨᱩ}}
+|-
+|i=No| 177
+|c=en| {{l|en|red}}
+|c=01| {{l|km|ក្រហម}}
+|c=02| {{l|mnw|ဗ္ကေတ်|tr=həket}}
+|c=03| {{l|vi|đỏ}}
+|c=04| {{l|sed|khéi}}, {{l|sed|khei}}, {{l|sed|kheng}}, {{l|sed|priu}}, {{l|sed|tuam}}
+|c=05| {{l|bdq|ʼbrê}}
+|c=06| {{l|kuf|bhrông}}
+|c=07| {{IPAfont|jim}}
+|c=08| {{IPAfont|sá.kʰrák}}
+|c=09| {{l|kha|saw}}
+|c=10| {{l|sat|ᱟᱨᱟᱜ}}
+|-
+|i=No| 178
+|c=en| {{l|en|green}}
+|c=01| {{l|km|បៃតង}}
+|c=02| {{l|mnw|ဍာပ်ဍဴ|tr=dap dao}}, {{l|mnw|ဍိုပ်ဍဴ|tr=dɒp dao}}
+|c=03| {{l|vi|xanh}}
+|c=04| {{l|sed|dreh}}, {{l|sed|jeh}}
+|c=05| {{l|bdq|adrih}}, {{l|bdq|jơk}}
+|c=06| {{l|kuf|tơviêng}}
+|c=07| {{IPAfont|ləːn}}
+|c=08| {{IPAfont|}}
+|c=09| {{l|kha|jyrngam}}
+|c=10| {{l|sat|ᱦᱟᱹᱨᱤᱭᱟᱹᱲ}}
+|-
+|i=No| 179
+|c=en| {{l|en|yellow}}
+|c=01| {{l|km|លឿង}}
+|c=02| {{l|mnw|ဍာ် မိတ်|tr=daik mìt}}
+|c=03| {{l|vi|vàng}}
+|c=04| {{l|sed|tríng}}, {{l|sed|khá}}
+|c=05| {{l|bdq|dreng}}
+|c=06| {{l|kuf|rơơk}}
+|c=07| {{IPAfont|cŋaːr}}
+|c=08| {{IPAfont|hlɤ́ŋ}}
+|c=09| {{l|kha|stem}}
+|c=10| {{l|sat|ᱥᱟᱥᱟᱝ}}
+|-
+|i=No| 180
+|c=en| {{l|en|white}}
+|c=01| {{l|km|ស}}
+|c=02| {{l|mnw|ကၟု|tr=kəmaoˀ}}, {{l|mnw|ဂွု|tr=kwùˀ}}, {{l|mnw|ဗု|tr=pùˀ}}
+|c=03| {{l|vi|trắng}}
+|c=04| {{l|sed|bông}}, {{l|sed|thal}}, {{l|sed|tlua}}
+|c=05| {{l|bdq|kok}}, {{l|bdq|bơlang}}
+|c=06| {{l|kuf|bhook}}
+|c=07| {{IPAfont|klɔːk}}
+|c=08| {{IPAfont|pà̤ʲɲ}}
+|c=09| {{l|kha|lieh}}
+|c=10| {{l|sat|ᱯᱚᱱᱰ}}
+|-
+|i=No| 181
+|c=en| {{l|en|black}}
+|c=01| {{l|km|ខ្មៅ}}
+|c=02| {{l|mnw|လမ္စံက်|tr=pəcɔk}}, {{l|mnw|လ္စံက်|tr=kəcɔk}}
+|c=03| {{l|vi|đen}}
+|c=04| {{l|sed|ea}}, {{l|sed|práng}}, {{l|sed|rơmón}}, {{l|sed|rơmon}}
+|c=05| {{l|bdq|găm}}
+|c=06| {{l|kuf|tăm}}
+|c=07| {{IPAfont|hiəŋ}}
+|c=08| {{IPAfont|lɔ̤̀ŋ}}
+|c=09| {{l|kha|iong}}
+|c=10| {{l|sat|ᱦᱮᱱᱫᱮ}}
+|-
+|i=No| 182
+|c=en| {{l|en|night}}
+|c=01| {{l|km|យប់}}
+|c=02| {{l|mnw|ဗ္တံ|tr=hətɔm}}
+|c=03| {{l|vi|đêm}}
+|c=04| {{l|sed|máng}}
+|c=05| {{l|bdq|măng}}
+|c=06| {{l|kuf|hadúm}}
+|c=07| {{IPAfont|psɨəm}}
+|c=08| {{IPAfont|tá.sóm}}
+|c=09| {{l|kha|miet}}
+|c=10| {{l|sat|ᱧᱤᱱᱫᱟᱹ}}
+|-
+|i=No| 183
+|c=en| {{l|en|day}}
+|c=01| {{l|km|ថ្ងៃ}}
+|c=02| {{l|mnw|တ္ၚဲ|tr=ŋoa}}
+|c=03| {{l|vi|ngày}}
+|c=04| {{l|sed|hài}}
+|c=05| {{l|bdq|năr}}
+|c=06| {{l|kuf|tơngơới}}
+|c=07| {{IPAfont|mɨː}}
+|c=08| {{IPAfont|sà.ŋìʔ}}
+|c=09| {{l|kha|sngi}}
+|c=10| {{l|sat|ᱥᱤᱧ}}
+|-
+|i=No| 184
+|c=en| {{l|en|year}}
+|c=01| {{l|km|ឆ្នាំ}}
+|c=02| {{l|mnw|သၞာံ|tr=hnam}}
+|c=03| {{l|vi|năm}}
+|c=04| {{l|sed|hơnám}}
+|c=05| {{l|bdq|sơnăm}}
+|c=06| {{l|kuf|kơmoo}}
+|c=07| {{IPAfont|nɨm}}
+|c=08| {{IPAfont|pí.nɤ́n}}
+|c=09| {{l|kha|snem}}
+|c=10| {{l|sat|ᱥᱮᱹᱨᱢᱟ}}
+|-
+|i=No| 185
+|c=en| {{l|en|warm}}
+|c=01| {{l|km|ក្តៅ}}
+|c=02| {{l|mnw|ဂီု|tr=gəm}}
+|c=03| {{l|vi|ấm}}
+|c=04| {{l|sed|tô}}
+|c=05| {{l|bdq|tơnŏ}}
+|c=06| {{l|kuf|ngăn}}
+|c=07| {{IPAfont|hʔɨm}}
+|c=08| {{IPAfont|jín}}
+|c=09| {{l|kha|syaid}}
+|c=10| {{l|sat|ᱩᱨᱜᱩᱢ}}
+|-
+|i=No| 186
+|c=en| {{l|en|cold}}
+|c=01| {{l|km|ត្រជាក់}}
+|c=02| {{l|mnw|ၜိုဟ်|tr=bɒh}}
+|c=03| {{l|vi|lạnh}}
+|c=04| {{l|sed|ngê}}, {{l|sed|hơngíu}}
+|c=05| {{l|bdq|tơngiĕt}}
+|c=06| {{l|kuf|chakeét}}
+|c=07| {{IPAfont|ŋar}}
+|c=08| {{IPAfont|ʔà.kɛ̀t}}
+|c=09| {{l|kha|khriat}}
+|c=10| {{l|sat|ᱨᱟᱵᱟᱝ}}
+|-
+|i=No| 187
+|c=en| {{l|en|full}}
+|c=01| {{l|km|ពេញ}}, {{l|km|ឆ្អែត}} {{q|after eating}}
+|c=02| {{l|mnw|ပေၚ်|tr=pɔiŋ}}
+|c=03| {{l|vi|đầy}}, {{l|vi|no}} {{q|after eating}}
+|c=04| {{l|sed|kơ'blin}}, {{l|sed|plế}}, {{l|sed|phai}} {{q|after eating}}
+|c=05| {{l|bdq|ʼbĕnh}}, {{l|bdq|phĭ}} {{q|after eating}}
+|c=06| {{l|kuf|bíng}}, {{l|kuf|kabhôq}} {{q|after eating}}
+|c=07| {{IPAfont|kiɲ}}, {{IPAfont|biʔ}} {{q|after eating}}
+|c=08| {{IPAfont|nòk}}
+|c=09| {{l|kha|dap}}
+|c=10| {{l|sat|ᱯᱮᱨᱮᱡ}}
+|-
+|i=No| 188
+|c=en| {{l|en|new}}
+|c=01| {{l|km|ថ្មី}}
+|c=02| {{l|mnw|တၟိ|tr=kəmɔeˀ}}
+|c=03| {{l|vi|mới}}
+|c=04| {{l|sed|}}
+|c=05| {{l|bdq|ʼnao}}
+|c=06| {{l|kuf|tamee}}, {{l|kuf|tơmee}}
+|c=07| {{IPAfont|hmmeʔ}}
+|c=08| {{IPAfont|súʔ}} (Man Noi)
+|c=09| {{l|kha|thymmai}}
+|-
+|i=No| 189
+|c=en| {{l|en|old}}
+|c=01| {{l|km|ចាស់}}
+|c=02| {{l|mnw|တြေံ|tr=kərem}}, {{l|mnw|ဗျု|tr=pyùˀ}}
+|c=03| {{l|vi|cũ}} {{q|inanimate}}, {{l|vi|già}} {{q|animate}}
+|c=04| {{l|sed|ton}} {{q|inanimate}}, {{l|vi|kra}} {{q|animate}}
+|c=05| {{l|vi|so}} {{q|inanimate}}, {{l|bdq|kră}} {{q|animate}}
+|c=06| {{l|kuf|tơti}}, {{l|kuf|tơkoóh}} {{q|humans}}, {{l|kuf|gring}} {{q|trees}}
+|c=07| {{IPAfont|pʰriːm}}, {{IPAfont|ʰmaŋ}}
+|c=08| {{IPAfont|líŋ}}
+|c=09| {{l|kha|rim}}, {{l|kha|tymmen}}
+|c=10| {{l|sat|ᱢᱟᱹᱨᱤ}}
+|-
+|i=No| 190
+|c=en| {{l|en|good}}
+|c=01| {{l|km|ល្អ}}
+|c=02| {{l|mnw|ခိုဟ်|tr=khɒh}}
+|c=03| {{l|vi|tốt}}, {{l|vi|hay}}, {{l|vi|giỏi}}
+|c=04| {{l|sed|dai}}, {{l|sed|kei}}, {{l|sed|lém}}
+|c=05| {{l|bdq|ʼlơ̆ng}}, {{l|bdq|liĕm}}
+|c=06| {{l|kuf|liêm}}, {{l|kuf|pơrhăi}}
+|c=07| {{IPAfont|ləʔ}}
+|c=08| {{IPAfont|nɔ́m}}
+|c=09| {{l|kha|bha}}
+|c=10| {{l|sat|ᱢᱚᱧᱡᱽ}}, {{l|sat|ᱱᱟᱯᱟᱭ}}, {{l|sat|ᱵᱩᱜᱤ}}
+|-
+|i=No| 191
+|c=en| {{l|en|bad}}
+|c=01| {{l|km|អាក្រក់}}
+|c=02| {{l|mnw|ပါပ|tr=papaˀ}}, {{l|mnw|ပြေံ|tr=pəreˀ}}
+|c=03| {{l|vi|xấu}}, {{l|vi|tệ}}, {{l|vi|dở}}
+|c=04| {{l|sed|'mei}}, {{l|sed|pơchú}}, {{l|sed|jeh}}, {{l|sed|mơdrê}}
+|c=05| {{l|bdq|'mê̆}}, {{l|bdq|kơnê̆}}
+|c=06| {{l|kuf|môp}}
+|c=07| {{IPAfont|ɟəʔ}}, {{IPAfont|ɲoːɲ}}
+|c=08| {{IPAfont|klɤ̀ⁱc}}
+|c=09| {{l|kha|sniew}}
+|c=10| {{l|sat|ᱵᱟᱹᱲᱤᱡ}}
+|-
+|i=No| 192
+|c=en| {{l|en|rotten}}
+|c=01| {{l|km|រលួយ}}, {{l|km|កំពុក}}
+|c=02| {{l|mnw|သ္အုဲ|tr=ui}}
+|c=03| {{l|vi|mục}}, {{l|vi|rữa}}, {{l|vi|ôi}}, {{l|vi|thối}}
+|c=04| {{l|sed|phong}}, {{l|sed|pok}}, {{l|sed|hrôi}}
+|c=05| {{l|bdq|bŭk}}, {{l|bdq|ôm}}
+|c=06| {{l|kuf|ha-úh}}, {{l|kuf|ma-íh}}
+|c=07| {{IPAfont|ʔnoːk}}, {{IPAfont|ʰmuʔ}}
+|c=08| {{IPAfont|lɯ́h}} (Man Noi), {{IPAfont|làt}} (Bang Deng)
+|c=09| {{l|kha|pyut}}
+|c=10| {{l|sat|ᱥᱮᱭᱟ}}
+|-
+|i=No| 193
+|c=en| {{l|en|dirty}}
+|c=01| {{l|km|កខ្វក់}}, {{l|km|ក្រខ្វក់}}
+|c=02| {{l|mnw|ပပ်|tr=pɔp}}
+|c=03| {{l|vi|dơ}}, {{l|vi|bẩn}}
+|c=04| {{l|sed|kơbrốu}}, {{l|sed|kơmôu}}, {{l|sed|mơdrê}}, {{l|sed|pơchú}}
+|c=05| {{l|bdq|kơmŏ}}, {{l|bdq|mơgrĭ}}
+|c=06| {{l|kuf|nhanhúq}}, {{l|kuf|nhanhứq}}
+|c=07| {{IPAfont|ruk}}, {{IPAfont|krwɔːk}}, {{IPAfont|ɟəʔ}}
+|c=08| {{IPAfont|háj.ká.kʰɛ́n}} (Man Noi), {{IPAfont|sá.rɔ́j}} (Bang Deng)
+|c=09| {{l|kha|tngit}}, {{l|kha|jakhlia}}
+|c=10| {{l|sat|ᱨᱤᱴᱷᱟᱹ}}
+|-
+|i=No| 194
+|c=en| {{l|en|straight}}
+|c=01| {{l|km|ត្រង់}}
+|c=02| {{l|mnw|ပ္ၚူ|tr=pəŋao}}, {{l|mnw|သ္တပ်||tr=tɔp}}
+|c=03| {{l|vi|thẳng}}
+|c=04| {{l|sed|gat}}, {{l|sed|kơchua}}
+|c=05| {{l|bdq|tơpăt}}
+|c=06| {{l|kuf|tih}}
+|c=07| {{IPAfont|teːr}}
+|c=08| {{IPAfont|plɪ̤̀n}}
+|c=09| {{l|kha|beit}}
+|c=10| {{l|sat|ᱥᱚᱡᱷᱮ}}
+|-
+|i=No| 195
+|c=en| {{l|en|round}}
+|c=01| {{l|km|មូល}}
+|c=02| {{l|mnw|ခ္ဍံ|tr=hədɔm}}
+|c=03| {{l|vi|tròn}}
+|c=04| {{l|sed|tơveang}}, {{l|sed|tơvó}}
+|c=05| {{l|bdq|tơwĭl}}
+|c=06| {{l|kuf|vil}}
+|c=07| {{IPAfont|mon}}
+|c=08| {{IPAfont|lú.lɪ́l}}
+|c=09| {{l|kha|pyllun}}, {{l|kha|pyllon}}
+|c=10| {{l|sat|ᱟᱹᱪᱩᱨ}}, {{l|sat|ᱪᱟᱨᱠᱷᱟ}}, {{l|sat|ᱵᱤᱦᱩᱨ}}
+|-
+|i=No| 196
+|c=en| {{l|en|sharp}} {{q|as a knife}}
+|c=01| {{l|km|មុត}}, {{l|km|ស្រួច}}
+|c=02| {{l|mnw|သကေက်|tr=keak}}
+|c=03| {{l|vi|sắc}}, {{l|vi|bén}}
+|c=04| {{l|sed|hến}}
+|c=05| {{l|bdq|han}}
+|c=06| {{l|kuf|lớp}}
+|c=07| {{IPAfont|ʔoh}}
+|c=08| {{IPAfont|lɔ̤̀m}}
+|c=09| {{l|kha|nep}}
+|c=10| {{l|sat|ᱞᱟᱥᱮᱨ}}
+|-
+|i=No| 197
+|c=en| {{l|en|dull}} {{q|as a knife}}
+|c=01| {{l|km|រឹល}}
+|c=02| {{l|mnw|ၜီု|tr=bɒm}}
+|c=03| {{l|vi|cùn}}, {{l|vi|mòn}}
+|c=04| {{l|sed|hua}}
+|c=05| {{l|bdq|tŭl}}
+|c=06| {{l|kuf|xíl}}, {{l|kuf|bhớl}}
+|c=07| {{IPAfont|daːl}}
+|c=08| {{IPAfont|lɤ̤̀n}}
+|c=09| {{l|kha|-}}
+|-
+|i=No| 198
+|c=en| {{l|en|smooth}}
+|c=01| {{l|km|រាប}}
+|c=02| {{l|mnw|ပြေ|tr=pre}}, {{l|mnw|တၠိတ်|tr=kəlɛt}}
+|c=03| {{l|vi|nhẵn}}, {{l|vi|mượt}}
+|c=04| {{l|sed|chié}}, {{l|sed|rơbôu}}
+|c=05| {{l|bdq|iêl}}
+|c=06| {{l|kuf|xaxil}}
+|c=07| {{IPAfont|lmɛːt}}
+|c=08| {{IPAfont|ká.ɲúl}} (Bang Deng)
+|c=09| {{l|kha|jlih}}
+|-
+|i=No| 199
+|c=en| {{l|en|wet}}
+|c=01| {{l|km|សើម}}
+|c=02| {{l|mnw|ဍုက်|tr=dɜk}}, {{l|mnw|ဍေက်|tr=deak}}
+|c=03| {{l|vi|ướt}}
+|c=04| {{l|sed|kơchoh}}
+|c=05| {{l|bdq|hơ'nhuih}}
+|c=06| {{l|kuf|dzống}}
+|c=07| {{IPAfont|skɔʔ}}
+|c=08| {{IPAfont|sá.kóʔ}}
+|c=09| {{l|kha|iong}}, {{l|kha|jhieh}}
+|c=10| {{l|sat|ᱚᱫᱟ}}
+|-
+|i=No| 200
+|c=en| {{l|en|dry}}
+|c=01| {{l|km|ស្ងួត}}
+|c=02| {{l|mnw|သ္ကဟ်|tr=kɔh}}, {{l|mnw|ပရောမ်|tr=pərom}}
+|c=03| {{l|vi|khô}}
+|c=04| {{l|sed|pei}}
+|c=05| {{l|bdq|kro}}
+|c=06| {{l|kuf|goóh}}
+|c=07| {{IPAfont|ʰŋat}}
+|c=08| {{IPAfont|sá.ʔóʔ}}
+|c=09| {{l|kha|rkhiang}}
+|c=10| {{l|sat|ᱨᱚᱦᱚᱲ}}
+|}
+
+==Sources==
+* Shorto, H.L. ''Dictionary of Modern Spoken Mon''. London: School of Oriental & African Studies, 1962.
+* Smith, Kenneth D. 2012. "Sedang Dictionary with English, Vietnamese, and French glossaries". SIL International.
+* Premsrirat, Suwilai. ''Thesaurus of Khmu Dialects in Southeast Asia''. Special Publication No. 1, Vol. 1, Mon-Khmer Studies and Mahidol University, Bangkok, Thailand. 2002.
+* Suwilai Premsirat, ''Dictionary of Khmu in Laos'', Mon-Khmer Studies-Mahidol University, Special Publication No. 1 Volume 3, Institute of Language and Culture for Rural Development, Université Mahidol, Salaya, 2002
+* ''Từ điển Tiếng Việt – Cơ tu, Cơ tu – Việt'', published by UBND tỉnh Quảng Nam (the People's Committee of Quảng Nam province).
+* Harper, Jerod Alan, 2009. "Phonological Descriptions of Plang spoken in Man Noi, La Gang, and Bang Deng Villages (in China)". M.A. Thesis. Payap University, Chiang Mai.
+* Singh, U. Nissor. ''English-Khasi dictionary''. Delhi: Mittal, 1988.
+
+==External links==
+{{wp|Austro-Asiatic languages}}
+* [http://sealang.net/mon/dictionary.htm Online Mon Dictionary from SEAlang]
+* [http://language.psy.auckland.ac.nz/austronesian/language.php?id=666 ABVD: Vietnamese]
+* [http://sealang.net/sala/archives/pdf4/premsrirat1999tonogenesis.pdf Background information on Khmu]
+
+{{Swadesh lists}}

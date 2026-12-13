@@ -53,3 +53,8 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 33 | ທ້ອງຟ້າງາມຫຼາຍ | thngfangamhlagn | `kurasi-asisten` |
 | 34 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `kurasi-asisten` |
 | 35 | ຄືນນີ້ຫນາວ | khuenninao | `kurasi-asisten` |
+| 36 | ຂ້ອຍກິນເຂົ້າ | khoikinkhao | `kurasi-asisten swadesh` |
+| 37 | ລາວດື່ມນ້ຳ | laoduemna | `kurasi-asisten swadesh` |
+| 38 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `kurasi-asisten swadesh` |
+| 39 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `kurasi-asisten swadesh` |
+| 40 | ມື້ນີ້ຮ້ອນ | muenihon | `kurasi-asisten swadesh` |
