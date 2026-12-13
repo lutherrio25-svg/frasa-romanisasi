@@ -13,7 +13,7 @@ Isi: pipeline Jepang (fugashi+POS+Hepburn, tabel & aturan sokuon/aux/
 suffix), Tionghoa (jieba+pypinyin per-kata), backend per-aksara baku
 (ko RR / ru ISO9 / th RTGS per-kata / ar ISO233) + _romanize_local.
 """
-import re
+import os, re
 
 _KAKASI = None
 
@@ -314,7 +314,12 @@ def _gaya_pinyin_run(kata_hanzi: list) -> str:
         if b and b not in sudah:
             sudah.add(b)
             hasil.append(b)
-    return " ".join(hasil)
+    # SATU BENTUK untuk keluaran nyata [fix 2026-12-13: varian gabung
+    # 'shandui shanlai' bocor sbg kata sampah di keluaran pengguna].
+    # Multi-form [recall-style] hanya utk permukaan lookup internal:
+    if os.environ.get("FRASA_ROM_MULTI") == "1":
+        return " ".join(hasil)
+    return hasil[0]
 
 
 def _hanzi_to_pinyin(line: str) -> str:
