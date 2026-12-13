@@ -224,7 +224,9 @@ _CACHE = {}
 
 def _kunci(kode, w):
     w = norm(w)
-    if kode == "ar":  # harakat = metadata pelafalan (arbiter 00-karakter)
+    if kode in ("ar", "ru", "uk", "pl", "en", "id", "ms", "tl", "vi", "tet", "la"):
+        # tanda Mn = metadata pelafalan/stres [harakat ar · aksen stres ru] —
+        # bukan bagian kata; TH/KM/LO/MY/JA/ZH/KO TIDAK [tandanya fonem]
         w = "".join(c for c in w if not unicodedata.category(c).startswith("M"))
     return w
 
@@ -890,7 +892,15 @@ def tokenisasi(kode, teks):
         posisi = b
     if posisi < len(teks):
         hasil += _tokenisasi_mentah(kode, teks[posisi:])
-    return [t for t in hasil if t.strip()]
+    hasil = [t for t in hasil if t.strip()]
+    # GABUNG_TANDA: base + tanda kombinasi [U+0300-036F dll] tak boleh terpisah
+    gab = []
+    for t2 in hasil:
+        if gab and t2 and all(unicodedata.category(c).startswith("M") for c in t2):
+            gab[-1] += t2
+        else:
+            gab.append(t2)
+    return [x for x in gab if x.strip()]
 
 
 def _tag(kode, tokens):
