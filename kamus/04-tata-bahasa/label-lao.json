@@ -1,13 +1,28 @@
 {
  "aturan": {
   "jenis": "nama/toponim/merek = JANGAN diterjemahkan (cukup romanisasi)",
-  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12"
+  "sumber_tambahan": "kurasi asisten 2026-12-13 [revisi penutur dipersilakan]"
  },
  "jumlah_token_bank": 0,
  "nama": [
+  "ຄຳ",
+  "ຈັນ",
+  "ທອງ",
+  "ນາງ",
+  "ບຸນ",
+  "ພອນ",
+  "ພິດ",
+  "ລຳ",
+  "ວັນ",
   "ສັກດາ",
+  "ສີ",
+  "ສົມ",
+  "ຫຼາຍ",
+  "ອິນ",
   "ອິນທະວົງ",
-  "ອິນທະວົງສ໌"
+  "ອິນທະວົງສ໌",
+  "ແກ້ວ",
+  "ໄຊ"
  ],
  "toponim": [
   "ກວາງຕຸ້ງ",
@@ -39,9 +54,11 @@
   "ດອນ",
   "ຕວກກີ",
   "ທະວີບ",
+  "ທ່າແຫຼ່ງ",
   "ນອກແວ",
   "ນະຄອນ",
   "ນະຄອນຫລວງ",
+  "ນະຄອນຫຼວງວຽງຈັນ",
   "ນີວຢອກ",
   "ນີວຢອກຊິຕິ",
   "ນູແວນເຊລັງ",
@@ -89,6 +106,7 @@
   "ລຸກຊຳບົວ",
   "ລູມານີ",
   "ວັງວຽງ",
+  "ວັດຊຽງທອງ",
   "ວຽງ",
   "ວຽງຈັນ",
   "ສຍາມ",
@@ -173,5 +191,11 @@
   "ໝູ່ບ້ານ"
  ],
  "kata+nama": [],
- "kata+toponim": []
+ "kata+toponim": [],
+ "merek": [
+  "ETL",
+  "Lao Development Bank",
+  "Unitel",
+  "ລາວໂທລະຄົມ"
+ ]
 }

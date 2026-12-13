@@ -5,3 +5,34 @@
 - Kata sifat **sesudah** nomina ['ເຮືອນໃຫຍ່' = rumah besar]
 - Klasifikasi (kata bantu hitung) wajib untuk bilangan + nomina
 - Negasi: ບໍ່ di depan verba ['ຂ້ອຍບໍ່ກິນ' = saya tidak makan]
+
+## Tabel mesin [2026-12-13 · kurasi asisten, revisi penutur dipersilakan]
+
+**pronomina**
+
+| | | | | | | | | | |
+| saya | kamu | dia | kita | mereka | ini | itu |
+|---|---|---|---|---|---|---|
+| ຂ້ອຍ/ກູ | ເຈົ້າ/ມຶງ | ລາວ/ເພິ່ນ | ພວກເຮົາ | ພວກເຂົາ | ນີ້ | ນັ້ນ |
+
+**negasi**
+
+| | | | | | | | | | |
+| tidak | belum | jangan |
+|---|---|---|
+| ບໍ່ | ຍັງບໍ່ | ຢ່າ |
+
+**partikel**
+
+| | | | | | | | | | |
+| penegas | tanya | hormat |
+|---|---|---|
+| ແດ່ | ບໍ່/ຈຶ່ງ | ຂ້າພະເຈົ້າ |
+
+**angka**
+
+| | | | | | | | | | |
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|
+| ໜຶ່ງ | ສອງ | ສາມ | ສີ່ | ຫ້າ | ຫົກ | ເຈັດ | ແປດ | ເກົ້າ | ສິບ |
+
