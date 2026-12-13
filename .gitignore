@@ -16,6 +16,9 @@ keys.env
 dist/
 build/
 *.egg-info/
+*.egg
+.eggs/
+*.whl
 
 # Dokumen kerja LOKAL — sengaja tidak di-push (2026-12-11)
 HANDOFF.md
