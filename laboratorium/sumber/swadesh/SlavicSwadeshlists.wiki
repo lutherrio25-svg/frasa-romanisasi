@@ -1,6 +1,0 @@
-{{Swadesh list family|sla|sla-pro|cu|bg|mk|sh|sl|ru|be|rue|uk|pl|dsb|hsb|cs|sk|rsk}}
-
-{{Swadesh list auto|sla-pro|cu|bg|mk|sh|var5=Latn|sl|ru|be|rue|uk|pl|dsb|hsb|cs|sk|rsk}}
-
-{{Swadesh lists}}
-[[Category:Swadesh lists by family]]

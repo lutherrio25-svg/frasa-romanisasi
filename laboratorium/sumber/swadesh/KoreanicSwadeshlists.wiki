@@ -1,9 +1,0 @@
-{{Swadesh list family|qfa-kor|ko|jje|okm|oko}}
-
-Note that [[w:Revised_Romanization_of_Korean|Revised Romanization]] is used to transliterate Korean and Jeju, while [[w:Yale_romanization_of_Korean|Yale Romanization]] is used for Middle Korean.
-
-{{Swadesh list auto|ko|jje|okm|oko}}
-
-{{Swadesh lists}}
-
-[[Category:Swadesh lists by family]]
