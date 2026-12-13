@@ -41,10 +41,10 @@ MASUKAN (teks sumber)
 | **1** | [`00-karakter/`](00-karakter/) | normalisasi & identifikasi skrip masukan | 60 aksara · 2.247 titik angka/119 blok · P\*860 + S\*8.760 (UCD 18.0.0) · peta 7 kelas + 12 jebakan |
 | **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **173.743+** entri [nama/toponim/merek = jangan diterjemahkan] |
 | **2** | [`05-perluasan-frekuensi/`](05-perluasan-frekuensi/) **(inventaris)** | kamus segmentasi km/lo/my + tier T1-T3 | inventaris **2.200.000+** baris [kata+Frek] · kandidat-perluasan [antrian terukur] |
-| **2–3** | [`01-kata/`](01-kata/) | leksikon utama + kunci jawaban verifikasi | **131.351 baris bermakna** 14 bahasa · Arti = Indonesia, 1 makna tunggal · Frek dari korpus nyata |
-| **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1,13 juta** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
+| **2–3** | [`01-kata/`](01-kata/) | leksikon utama + kunci jawaban verifikasi | **137.590 baris bermakna** 14 bahasa · Arti = Indonesia, 1 makna tunggal · Frek dari korpus nyata |
+| **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.488** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
 | **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` ±247rb kandidat PERLU VERIFIKASI · jejak promosi terukur |
-| **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **818 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
+| **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **777 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
 | **5–6** | [`05/`](05-perluasan-frekuensi/) **(Frek)** | peringkat kandidat | tier T1 ≤10.000 · T2 ≤100.000 · T3 sisanya |
 | **6** | [`06-kelancaran/`](06-kelancaran/) | model bahasa target [pemilih akhir] | ngram-id: unigram 60rb · bigram 162rb · **trigram 648rb** [backoff penuh] |
 
