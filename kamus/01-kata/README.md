@@ -47,15 +47,15 @@ file · **maks 20.000 baris/file · tanpa kata terpotong** (aturan operator:
   tertinggi mesin; jejak bukti di `../03-arti-dan-bukti/`
 - **Frek** = peringkat frekuensi korpus (999999 = belum terhitung)
 
-## Isi — 52.993 baris bermakna · 14 bahasa
+## Isi — 137.590 baris bermakna · 14 bahasa [rapikan 2026-12-13: rom kosong 19.774 diisi · 0 duplikat]
 
 | Bahasa | Baris | Bahasa | Baris |
 |---|---|---|---|
-| [`indonesian`](indonesian-1.md) (`id`) | 30.069 | [`burmese`](burmese-1.md) (`my`) | 950 |
-| [`japanese`](japanese-1.md) (`ja`) | 5.055 | [`khmer`](khmer-1.md) (`km`) | 858 |
+| [`indonesian`](indonesian-1.md) (`id`) | 30.069 | [`burmese`](burmese-1.md) (`my`) | 1.033 |
+| [`japanese`](japanese-1.md) (`ja`) | 23.496 | [`khmer`](khmer-1.md) (`km`) | 1.056 |
 | [`malay`](malay-1.md) (`ms`) | 4.296 | [`tagalog`](tagalog-1.md) (`tl`) | 496 |
-| [`chinese`](chinese-1.md) (`zh`) | 4.119 | [`thai`](thai-1.md) (`th`) | 449 |
-| [`korean`](korean-1.md) (`ko`) | 3.459 | [`english`](english-1.md) (`en`) | 350 |
+| [`chinese`](chinese-1.md) (`zh`) | 11.228 | [`thai`](thai-1.md) (`th`) | 804 |
+| [`korean`](korean-1.md) (`ko`) | 16.937 | [`english`](english-1.md) (`en`) | 882 |
 | [`vietnamese`](vietnamese-1.md) (`vi`) | 1.183 | [`lao`](lao-1.md) (`lo`) | 211 |
 | [`russian`](russian-1.md) (`ru`) | 1.276 | [`tetum`](tetum-1.md) (`tet`) | 209 |
 

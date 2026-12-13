@@ -9,7 +9,8 @@
 {"kata": "ချင်", "pilihan": ["pergi"]}
 {"kata": "ဂရုစိုက်", "pilihan": ["dengarkan"]}
 {"kata": "ငါ", "pilihan": ["aku"]}
-{"kata": "ဇူ", "pilihan": ["terima", "kasih"]}
+{"kata": "ဇူး", "pilihan": ["terima", "kasih"]}
+{"kata": "ည်", "pilihan": ["aku", "tidak"]}
 {"kata": "တယ်လီဖုန်း", "pilihan": ["nomor"]}
 {"kata": "တာ", "pilihan": ["apa"]}
 {"kata": "တော့", "pilihan": ["bangunlah"]}
@@ -19,14 +20,18 @@
 {"kata": "နား", "pilihan": ["aku", "tidak"]}
 {"kata": "နားထောင်", "pilihan": ["baik", "dengarkan"]}
 {"kata": "နံပါတ်", "pilihan": ["teleponmu"]}
+{"kata": "န်", "pilihan": ["cepatlah"]}
 {"kata": "ပြီ", "pilihan": ["jam", "berapa", "sekarang"]}
+{"kata": "ဘယ်", "pilihan": ["mana"]}
 {"kata": "ဘယ်လောက်လဲ", "pilihan": ["berapa", "umur"]}
 {"kata": "ဘယ်သူ", "pilihan": ["siapa"]}
 {"kata": "ဘူး", "pilihan": ["tidak", "aku"]}
 {"kata": "မင်္ဂလာပါ", "pilihan": ["selamat"]}
+{"kata": "မလ", "pilihan": ["aku", "tidak"]}
+{"kata": "မ်", "pilihan": ["tom"]}
 {"kata": "မြ", "pilihan": ["cepatlah"]}
 {"kata": "ယောက်", "pilihan": ["saya", "aku"]}
-{"kata": "လည်", "pilihan": ["aku", "tidak"]}
+{"kata": "ရှိ", "pilihan": ["jam", "berapa", "sekarang"]}
 {"kata": "သူ", "pilihan": ["dia", "tampan"]}
 {"kata": "သူတို့", "pilihan": ["mereka"]}
 {"kata": "သွား", "pilihan": ["mau"]}

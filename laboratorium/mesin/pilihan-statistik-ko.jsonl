@@ -1,11 +1,23 @@
 {"kata": "1000엔으로", "pilihan": ["apakah"]}
-{"kata": "10월", "pilihan": ["ulang", "tahunku", "tanggal", "dua", "puluh", "oktober"]}
+{"kata": "10월", "pilihan": ["oktober"]}
+{"kata": "11월", "pilihan": ["november"]}
+{"kata": "12월", "pilihan": ["desember"]}
+{"kata": "1월", "pilihan": ["januari"]}
 {"kata": "20일", "pilihan": ["ulang", "tahunku", "tanggal", "dua", "puluh", "oktober"]}
+{"kata": "2월", "pilihan": ["februari"]}
+{"kata": "3월", "pilihan": ["maret"]}
+{"kata": "4월", "pilihan": ["april"]}
 {"kata": "5는", "pilihan": ["lima"]}
+{"kata": "5월", "pilihan": ["mei"]}
+{"kata": "6월", "pilihan": ["juni"]}
 {"kata": "7년", "pilihan": ["tinggal"]}
+{"kata": "7월", "pilihan": ["juli"]}
+{"kata": "8월", "pilihan": ["agustus"]}
+{"kata": "9월", "pilihan": ["september"]}
 {"kata": "9쪽을", "pilihan": ["ke"]}
 {"kata": "muiriel", "pilihan": ["muiriel"]}
 {"kata": "가고", "pilihan": ["ingin", "pergi", "ke"]}
+{"kata": "가까운", "pilihan": ["mana"]}
 {"kata": "가루를", "pilihan": ["menjadi"]}
 {"kata": "가세요", "pilihan": ["jumpa"]}
 {"kata": "가시죠", "pilihan": ["bioskop"]}
@@ -13,11 +25,12 @@
 {"kata": "가엾어라", "pilihan": ["sekali"]}
 {"kata": "가자", "pilihan": ["ayo", "kita", "ke", "bioskop", "pergi"]}
 {"kata": "가지", "pilihan": ["ke"]}
-{"kata": "가지고", "pilihan": ["memiliki"]}
+{"kata": "가지고", "pilihan": ["memiliki", "kamus"]}
 {"kata": "갑시다", "pilihan": ["bioskop", "ayo", "kita", "ke"]}
 {"kata": "갔다", "pilihan": ["pergi"]}
 {"kata": "같네요", "pilihan": ["hujan"]}
 {"kata": "개가", "pilihan": ["anjing"]}
+{"kata": "거북", "pilihan": ["kura"]}
 {"kata": "거야", "pilihan": ["ini"]}
 {"kata": "거에요", "pilihan": ["tadi", "pergi"]}
 {"kata": "거의", "pilihan": ["pergi", "aku"]}
@@ -25,15 +38,16 @@
 {"kata": "거짓말", "pilihan": ["berbohong"]}
 {"kata": "것을", "pilihan": ["aku"]}
 {"kata": "것입니다", "pilihan": ["tahu"]}
-{"kata": "겟테르", "pilihan": ["mau"]}
+{"kata": "겟테르", "pilihan": ["mau", "ingin"]}
 {"kata": "겪었습니다", "pilihan": ["anda"]}
 {"kata": "결코", "pilihan": ["sekali"]}
+{"kata": "겼어", "pilihan": ["menang"]}
 {"kata": "계란", "pilihan": ["tidak"]}
 {"kata": "계세요", "pilihan": ["duduk", "jumpa"]}
 {"kata": "계속", "pilihan": ["teruslah"]}
 {"kata": "계신가요", "pilihan": ["apa"]}
 {"kata": "고기를", "pilihan": ["hampir"]}
-{"kata": "고마", "pilihan": ["makasih"]}
+{"kata": "고마", "pilihan": ["terima", "kasih", "makasih"]}
 {"kata": "고시", "pilihan": ["belum"]}
 {"kata": "고양", "pilihan": ["kucing"]}
 {"kata": "고층건물", "pilihan": ["dunia"]}
@@ -46,15 +60,19 @@
 {"kata": "공격", "pilihan": ["serang"]}
 {"kata": "공격해", "pilihan": ["serang"]}
 {"kata": "공부하는", "pilihan": ["suka"]}
+{"kata": "공부해요", "pilihan": ["belajar"]}
 {"kata": "공항에", "pilihan": ["di"]}
 {"kata": "과학", "pilihan": ["dengan", "ilmu"]}
+{"kata": "괜찮아요", "pilihan": ["apa", "tidak"]}
+{"kata": "교사가", "pilihan": ["bukan"]}
 {"kata": "교회에", "pilihan": ["jarang"]}
 {"kata": "그가", "pilihan": ["dia"]}
-{"kata": "그건", "pilihan": ["itu", "kejadian"]}
+{"kata": "그건", "pilihan": ["itu"]}
 {"kata": "그냥", "pilihan": ["itu"]}
 {"kata": "그녀가", "pilihan": ["gua"]}
 {"kata": "그녀는", "pilihan": ["dia"]}
 {"kata": "그녀를", "pilihan": ["benar", "aku"]}
+{"kata": "그녀의", "pilihan": ["dia"]}
 {"kata": "그는", "pilihan": ["dia"]}
 {"kata": "그들", "pilihan": ["mereka"]}
 {"kata": "그래", "pilihan": ["juga", "ya"]}
@@ -70,29 +88,34 @@
 {"kata": "그분들을", "pilihan": ["mengenal"]}
 {"kata": "그사람들", "pilihan": ["mereka"]}
 {"kata": "그에게", "pilihan": ["tidak"]}
+{"kata": "금요일", "pilihan": ["jumat"]}
+{"kata": "금요일입니다", "pilihan": ["jumat"]}
 {"kata": "금지", "pilihan": ["parkir"]}
 {"kata": "기다", "pilihan": ["aku"]}
-{"kata": "기다려", "pilihan": ["tunggu", "sebentar", "tahan"]}
+{"kata": "기다려", "pilihan": ["tunggu", "sebentar"]}
 {"kata": "기다리십시", "pilihan": ["tunggu"]}
 {"kata": "기름값", "pilihan": ["harga"]}
 {"kata": "기절했어", "pilihan": ["pingsan"]}
 {"kata": "기타를", "pilihan": ["yang"]}
 {"kata": "깨우지", "pilihan": ["bangunkan"]}
 {"kata": "께요", "pilihan": ["menunggumu"]}
+{"kata": "끝나지", "pilihan": ["pernah"]}
 {"kata": "끝내주네", "pilihan": ["fantastis"]}
 {"kata": "나가", "pilihan": ["pergi"]}
 {"kata": "나는", "pilihan": ["aku", "saya"]}
 {"kata": "나다", "pilihan": ["aku"]}
-{"kata": "나도", "pilihan": ["aku", "juga"]}
+{"kata": "나도", "pilihan": ["aku", "juga", "saya"]}
 {"kata": "나라", "pilihan": ["negara"]}
 {"kata": "나를", "pilihan": ["tom"]}
 {"kata": "날씨가", "pilihan": ["itu", "panas"]}
+{"kata": "날씬하다", "pilihan": ["ramping"]}
 {"kata": "날을", "pilihan": ["perempuan"]}
-{"kata": "내가", "pilihan": ["aku"]}
+{"kata": "남한", "pilihan": ["korea"]}
 {"kata": "내리고", "pilihan": ["turun"]}
 {"kata": "내리면", "pilihan": ["hujan"]}
 {"kata": "내버려", "pilihan": ["aku"]}
 {"kata": "낸다", "pilihan": ["tepung"]}
+{"kata": "너는", "pilihan": ["kamu"]}
 {"kata": "너무", "pilihan": ["terlalu"]}
 {"kata": "너에게", "pilihan": ["aku"]}
 {"kata": "넣지", "pilihan": ["pensil"]}
@@ -102,12 +125,13 @@
 {"kata": "늙었어", "pilihan": ["tua", "sudah", "terlalu"]}
 {"kata": "늙었을지도", "pilihan": ["sudah"]}
 {"kata": "다섯", "pilihan": ["lima"]}
-{"kata": "다시", "pilihan": ["benar", "lagi"]}
+{"kata": "다시", "pilihan": ["benar"]}
 {"kata": "다쳤다", "pilihan": ["ringan"]}
 {"kata": "닫아", "pilihan": ["pintunya"]}
 {"kata": "닫아요", "pilihan": ["pintunya"]}
 {"kata": "달렸다", "pilihan": ["berlari"]}
 {"kata": "당신", "pilihan": ["kamu"]}
+{"kata": "대단히", "pilihan": ["terima"]}
 {"kata": "대만", "pilihan": ["taiwan", "bukanlah", "thailand"]}
 {"kata": "대야", "pilihan": ["setuju"]}
 {"kata": "대화했다", "pilihan": ["telepon"]}
@@ -115,22 +139,24 @@
 {"kata": "더워요", "pilihan": ["panas"]}
 {"kata": "덤불", "pilihan": ["di"]}
 {"kata": "덥습니다", "pilihan": ["panas"]}
+{"kata": "도망가", "pilihan": ["lari"]}
 {"kata": "도쿄", "pilihan": ["tokyo", "adalah", "ibu", "kota", "jepang"]}
 {"kata": "돌아", "pilihan": ["cabut", "kiri"]}
 {"kata": "돌아주세요", "pilihan": ["kanan"]}
-{"kata": "돼요", "pilihan": ["mungkin"]}
+{"kata": "돼요", "pilihan": ["tidak", "mungkin"]}
 {"kata": "됐네요", "pilihan": ["bagus"]}
 {"kata": "된다", "pilihan": ["kosong"]}
-{"kata": "됩니다", "pilihan": ["mungkin"]}
+{"kata": "됩니다", "pilihan": ["tidak", "mungkin"]}
 {"kata": "두세요", "pilihan": ["sendiri"]}
 {"kata": "두통", "pilihan": ["aku", "sakit", "kepala"]}
 {"kata": "둥글다", "pilihan": ["bulat"]}
 {"kata": "뒈져", "pilihan": ["mati"]}
-{"kata": "드세요", "pilihan": ["makananmu", "suka"]}
+{"kata": "드세요", "pilihan": ["suka", "makan", "makananmu"]}
 {"kata": "드십니까", "pilihan": ["suka"]}
-{"kata": "들어", "pilihan": ["angkat", "tanganmu"]}
+{"kata": "들어", "pilihan": ["tanganmu", "angkat", "suka", "tangan"]}
 {"kata": "들어가기", "pilihan": ["dalam"]}
 {"kata": "들어요", "pilihan": ["suka"]}
+{"kata": "들이", "pilihan": ["mereka"]}
 {"kata": "듭니까", "pilihan": ["suka"]}
 {"kata": "등하다", "pilihan": ["dan"]}
 {"kata": "때부터", "pilihan": ["dan"]}
@@ -139,36 +165,43 @@
 {"kata": "뚱뚱해", "pilihan": ["gemuk"]}
 {"kata": "뛰어", "pilihan": ["lari"]}
 {"kata": "뛰어간다", "pilihan": ["berlari"]}
-{"kata": "라고", "pilihan": ["panggil", "aku"]}
-{"kata": "라디", "pilihan": ["bisa"]}
-{"kata": "라요", "pilihan": ["tahu", "aku", "tidak"]}
+{"kata": "라디", "pilihan": ["bisa", "radionya"]}
+{"kata": "라요", "pilihan": ["aku", "tidak", "tahu"]}
 {"kata": "라자냐를", "pilihan": ["suka"]}
 {"kata": "래하네", "pilihan": ["bernyanyi"]}
 {"kata": "루가", "pilihan": ["lebih"]}
-{"kata": "르겠어", "pilihan": ["tidak"]}
+{"kata": "르겠습니다", "pilihan": ["tidak"]}
+{"kata": "르겠어", "pilihan": ["tidak", "aku"]}
+{"kata": "르겠어요", "pilihan": ["tidak"]}
 {"kata": "른쪽으로", "pilihan": ["belok"]}
 {"kata": "리사를", "pilihan": ["di"]}
 {"kata": "리에", "pilihan": ["dan"]}
-{"kata": "마세요", "pilihan": ["jangan"]}
+{"kata": "마세요", "pilihan": ["menangis", "jangan"]}
 {"kata": "마시겠습니까", "pilihan": ["lagi"]}
 {"kata": "마에", "pilihan": ["pernah"]}
-{"kata": "마음에", "pilihan": ["kalian", "suka"]}
+{"kata": "마음에", "pilihan": ["kalian", "kamu", "suka"]}
+{"kata": "마흔", "pilihan": ["siswa"]}
 {"kata": "만든다", "pilihan": ["tepung"]}
 {"kata": "만세", "pilihan": ["hore"]}
-{"kata": "말도", "pilihan": ["itu"]}
+{"kata": "말도", "pilihan": ["tidak", "itu"]}
 {"kata": "말하지", "pilihan": ["jangan"]}
-{"kata": "맛있게", "pilihan": ["nikmati"]}
+{"kata": "맛있게", "pilihan": ["nikmati", "selamat"]}
+{"kata": "맛있네요", "pilihan": ["enak"]}
 {"kata": "망친다", "pilihan": ["bahasa"]}
-{"kata": "맞아요", "pilihan": ["ya"]}
+{"kata": "맞아요", "pilihan": ["ya", "iya"]}
+{"kata": "매년", "pilihan": ["membeli"]}
 {"kata": "매리", "pilihan": ["selamat"]}
+{"kata": "매우", "pilihan": ["terima"]}
 {"kata": "매일같", "pilihan": ["makan"]}
-{"kata": "머리", "pilihan": ["aku", "sakit", "kepalaku"]}
+{"kata": "머리", "pilihan": ["aku", "sakit", "kepala"]}
 {"kata": "먹고", "pilihan": ["makan"]}
-{"kata": "먹어", "pilihan": ["makananmu", "kau", "sesuatu"]}
+{"kata": "먹어", "pilihan": ["makan", "makananmu", "kau", "sesuatu"]}
 {"kata": "멈춰", "pilihan": ["berhenti"]}
 {"kata": "메리", "pilihan": ["di"]}
-{"kata": "무슨", "pilihan": ["apa", "ada"]}
-{"kata": "무엇", "pilihan": ["ada"]}
+{"kata": "목요일", "pilihan": ["kamis"]}
+{"kata": "목요일입니다", "pilihan": ["kamis"]}
+{"kata": "무슨", "pilihan": ["apa"]}
+{"kata": "무엇", "pilihan": ["kamu", "apa", "ada"]}
 {"kata": "무엇을", "pilihan": ["kamu", "apa"]}
 {"kata": "무엇입니까", "pilihan": ["siapa"]}
 {"kata": "문법", "pilihan": ["bahasa"]}
@@ -177,8 +210,9 @@
 {"kata": "문제입니까", "pilihan": ["apa"]}
 {"kata": "문화가", "pilihan": ["budaya"]}
 {"kata": "뭐야", "pilihan": ["apa", "anda"]}
-{"kata": "뭐예요", "pilihan": ["siapa", "anda", "belakangmu", "demokrasi"]}
+{"kata": "뭐예요", "pilihan": ["anda", "siapa"]}
 {"kata": "뭐죠", "pilihan": ["belakangmu"]}
+{"kata": "뭐하고", "pilihan": ["kamu"]}
 {"kata": "뭔가", "pilihan": ["mari", "makanlah"]}
 {"kata": "뭔가요", "pilihan": ["sini"]}
 {"kata": "뭡니까", "pilihan": ["hobimu"]}
@@ -197,15 +231,21 @@
 {"kata": "번도", "pilihan": ["kagoshima"]}
 {"kata": "베른", "pilihan": ["bern"]}
 {"kata": "베이징", "pilihan": ["beijing"]}
+{"kata": "병원", "pilihan": ["rumah"]}
 {"kata": "부끄러워하지", "pilihan": ["jangan"]}
+{"kata": "부르다", "pilihan": ["kenyang"]}
 {"kata": "부르즈", "pilihan": ["burj"]}
+{"kata": "부릅니다", "pilihan": ["kenyang"]}
 {"kata": "부여", "pilihan": ["dan"]}
-{"kata": "불러", "pilihan": ["aku"]}
+{"kata": "북한", "pilihan": ["jauh"]}
+{"kata": "불러", "pilihan": ["aku", "kenyang"]}
+{"kata": "불러요", "pilihan": ["kenyang"]}
 {"kata": "블에", "pilihan": ["meja"]}
 {"kata": "비가", "pilihan": ["sedang", "hujan", "turun"]}
+{"kata": "빌려", "pilihan": ["pinjam"]}
 {"kata": "빌어", "pilihan": ["beruntung"]}
 {"kata": "쁘세요", "pilihan": ["sibuk"]}
-{"kata": "사과를", "pilihan": ["sedang"]}
+{"kata": "사과를", "pilihan": ["suka", "sedang", "apel"]}
 {"kata": "사과할게", "pilihan": ["maaf"]}
 {"kata": "사과했어", "pilihan": ["maaf"]}
 {"kata": "사라졌어", "pilihan": ["menghilang"]}
@@ -214,22 +254,26 @@
 {"kata": "사람을", "pilihan": ["aku"]}
 {"kata": "사람입니다", "pilihan": ["korea", "saya", "yunani"]}
 {"kata": "사무실로", "pilihan": ["napas"]}
-{"kata": "사전", "pilihan": ["apakah", "kamus"]}
+{"kata": "사전", "pilihan": ["kamus", "apakah", "kamu"]}
 {"kata": "사진", "pilihan": ["ini"]}
+{"kata": "사합니다", "pilihan": ["kasih", "banyak", "terima"]}
 {"kata": "사해", "pilihan": ["tinggal"]}
+{"kata": "사해요", "pilihan": ["kasih"]}
+{"kata": "산다", "pilihan": ["tahun"]}
 {"kata": "산서", "pilihan": ["tolong", "bonnya"]}
 {"kata": "산에", "pilihan": ["di"]}
-{"kata": "살고", "pilihan": ["di"]}
+{"kata": "살고", "pilihan": ["di", "tinggal", "saya", "sini"]}
 {"kata": "살아", "pilihan": ["tanpamu"]}
 {"kata": "살았어요", "pilihan": ["tahun"]}
-{"kata": "상관", "pilihan": ["saya"]}
+{"kata": "상관", "pilihan": ["saya", "gue"]}
 {"kata": "상도", "pilihan": ["hal"]}
 {"kata": "상사의", "pilihan": ["menarik"]}
 {"kata": "새가", "pilihan": ["burung"]}
+{"kata": "새해", "pilihan": ["selamat", "tahun", "baru"]}
 {"kata": "생각", "pilihan": ["aku", "kau"]}
-{"kata": "생신", "pilihan": ["kapan", "ulang", "tahunmu"]}
+{"kata": "생신", "pilihan": ["kapan", "ulang", "tahunmu", "anda", "berulang", "tahun"]}
 {"kata": "생일", "pilihan": ["kapan", "ulang"]}
-{"kata": "선생", "pilihan": ["dia", "guruku"]}
+{"kata": "선생", "pilihan": ["dia", "guru"]}
 {"kata": "섰다", "pilihan": ["mary"]}
 {"kata": "성과", "pilihan": ["dan"]}
 {"kata": "성탄을", "pilihan": ["selamat"]}
@@ -238,11 +282,13 @@
 {"kata": "세계야", "pilihan": ["dunia"]}
 {"kata": "세계에서", "pilihan": ["bangunan", "pencakar"]}
 {"kata": "세상에", "pilihan": ["astagfirullah"]}
-{"kata": "세요", "pilihan": ["atas", "mana"]}
 {"kata": "소설", "pilihan": ["ini"]}
 {"kata": "속에", "pilihan": ["balik"]}
-{"kata": "속였지", "pilihan": ["kan"]}
+{"kata": "속였지", "pilihan": ["kan", "ya"]}
+{"kata": "수가", "pilihan": ["tidak"]}
 {"kata": "수도", "pilihan": ["kota", "adalah", "ibu"]}
+{"kata": "수요일", "pilihan": ["rabu"]}
+{"kata": "수요일입니다", "pilihan": ["rabu"]}
 {"kata": "숙제를하게", "pilihan": ["saya"]}
 {"kata": "순진했다", "pilihan": ["naif"]}
 {"kata": "숨어", "pilihan": ["semak"]}
@@ -250,10 +296,10 @@
 {"kata": "쉽지", "pilihan": ["itu", "tidak", "mudah"]}
 {"kata": "스위스", "pilihan": ["ibu"]}
 {"kata": "시간", "pilihan": ["tidak"]}
-{"kata": "시끄러워", "pilihan": ["diamlah"]}
+{"kata": "시끄러워", "pilihan": ["diamlah", "bacot"]}
 {"kata": "시도할거야", "pilihan": ["mencoba"]}
-{"kata": "시에", "pilihan": ["berangkat", "jam", "berapa"]}
-{"kata": "신경", "pilihan": ["saya"]}
+{"kata": "시에", "pilihan": ["berangkat", "jam", "berapa", "kamu"]}
+{"kata": "신경", "pilihan": ["saya", "gue"]}
 {"kata": "신만", "pilihan": ["hanya"]}
 {"kata": "신문을", "pilihan": ["tom", "sedang", "membaca", "koran"]}
 {"kata": "신생", "pilihan": ["bukanlah"]}
@@ -263,25 +309,28 @@
 {"kata": "싫어", "pilihan": ["telur"]}
 {"kata": "싫어요", "pilihan": ["anda"]}
 {"kata": "심해", "pilihan": ["hati"]}
-{"kata": "십니다", "pilihan": ["saya"]}
-{"kata": "싶다", "pilihan": ["aku", "ingin"]}
+{"kata": "십니다", "pilihan": ["saya", "beliau", "berusia", "delapan", "puluh", "tahun"]}
+{"kata": "싶다", "pilihan": ["jaani", "aku", "ingin"]}
 {"kata": "싶어", "pilihan": ["aku"]}
 {"kata": "싶어요", "pilihan": ["ingin", "aku"]}
 {"kata": "싸워", "pilihan": ["berkelahi"]}
 {"kata": "싸웠어", "pilihan": ["bertengkar"]}
 {"kata": "쓰고", "pilihan": ["menulis"]}
 {"kata": "씨발", "pilihan": ["sialan"]}
-{"kata": "아냐", "pilihan": ["bukan"]}
-{"kata": "아뇨", "pilihan": ["bukan"]}
-{"kata": "아니", "pilihan": ["tidak", "bukan"]}
-{"kata": "아니야", "pilihan": ["bukan"]}
-{"kata": "아니에요", "pilihan": ["bukan"]}
-{"kata": "아니요", "pilihan": ["bukan", "tidak"]}
-{"kata": "아닙니다", "pilihan": ["bukan", "dokter"]}
+{"kata": "아냐", "pilihan": ["bukan", "enggak"]}
+{"kata": "아뇨", "pilihan": ["bukan", "enggak"]}
+{"kata": "아니", "pilihan": ["tidak", "bukan", "enggak"]}
+{"kata": "아니다", "pilihan": ["guru", "bukan"]}
+{"kata": "아니야", "pilihan": ["tidak", "bukan"]}
+{"kata": "아니에요", "pilihan": ["bukan", "enggak"]}
+{"kata": "아니요", "pilihan": ["bukan", "enggak", "tidak"]}
+{"kata": "아닙니다", "pilihan": ["dokter", "bukan"]}
 {"kata": "아들", "pilihan": ["anak"]}
 {"kata": "아랍어", "pilihan": ["tata"]}
 {"kata": "아름다운", "pilihan": ["yang"]}
-{"kata": "아름답다", "pilihan": ["cantik"]}
+{"kata": "아름다워요", "pilihan": ["cantik"]}
+{"kata": "아름답다", "pilihan": ["cantik", "utara"]}
+{"kata": "아름답습니다", "pilihan": ["cantik"]}
 {"kata": "아빠에", "pilihan": ["ayah"]}
 {"kata": "아뿔싸", "pilihan": ["astaga"]}
 {"kata": "아세요", "pilihan": ["inggris"]}
@@ -291,50 +340,62 @@
 {"kata": "아직", "pilihan": ["masih", "belum"]}
 {"kata": "아침", "pilihan": ["pagi"]}
 {"kata": "아파", "pilihan": ["sakit", "kepala"]}
+{"kata": "아파요", "pilihan": ["kepala"]}
 {"kata": "아프다", "pilihan": ["sakit"]}
 {"kata": "아프리카", "pilihan": ["lahir"]}
 {"kata": "아픕니다", "pilihan": ["kepala"]}
 {"kata": "아홉", "pilihan": ["sembilan"]}
 {"kata": "악몽", "pilihan": ["hanya"]}
 {"kata": "안녕", "pilihan": ["halo", "hai"]}
-{"kata": "안녕하세요", "pilihan": ["selamat"]}
+{"kata": "안녕하세요", "pilihan": ["selamat", "halo", "pagi"]}
+{"kata": "안녕하십니까", "pilihan": ["selamat", "halo"]}
 {"kata": "안녕히", "pilihan": ["sampai", "jumpa"]}
 {"kata": "안다", "pilihan": ["tahu"]}
-{"kata": "안돼", "pilihan": ["mengerti"]}
+{"kata": "안돼", "pilihan": ["mengerti", "paham"]}
 {"kata": "안됐어", "pilihan": ["mati"]}
 {"kata": "앉아", "pilihan": ["silakan", "duduk", "duduklah"]}
-{"kata": "않는다", "pilihan": ["tidak", "gereja"]}
-{"kata": "않아", "pilihan": ["tidak"]}
-{"kata": "않아요", "pilihan": ["tidak"]}
+{"kata": "않는다", "pilihan": ["tidak"]}
+{"kata": "않아", "pilihan": ["tidak", "cokelat"]}
+{"kata": "않아요", "pilihan": ["tidak", "sulit"]}
 {"kata": "않으려고", "pilihan": ["menahan"]}
-{"kata": "알겠습니다", "pilihan": ["baiklah"]}
+{"kata": "않을거야", "pilihan": ["berakhir"]}
+{"kata": "알겠습니다", "pilihan": ["baiklah", "baik"]}
+{"kata": "알겠어", "pilihan": ["mengerti"]}
+{"kata": "알고", "pilihan": ["tahu", "aku", "ingin"]}
 {"kata": "알아", "pilihan": ["mereka"]}
-{"kata": "알아요", "pilihan": ["baiklah"]}
+{"kata": "알아요", "pilihan": ["baiklah", "baik"]}
+{"kata": "알았어", "pilihan": ["mengerti"]}
 {"kata": "앞에", "pilihan": ["depan"]}
 {"kata": "앞에서", "pilihan": ["lisa"]}
 {"kata": "앞으로는", "pilihan": ["mulai"]}
 {"kata": "야니", "pilihan": ["mati"]}
 {"kata": "약간", "pilihan": ["luka"]}
 {"kata": "양심을", "pilihan": ["dan"]}
+{"kata": "어는", "pilihan": ["inggris"]}
 {"kata": "어디", "pilihan": ["mana", "anda", "di"]}
 {"kata": "어디가", "pilihan": ["sakitnya", "di", "mana"]}
-{"kata": "어디에", "pilihan": ["mana", "ke"]}
-{"kata": "어떤", "pilihan": ["kamu"]}
-{"kata": "어떻게", "pilihan": ["bagaimana", "kabar", "anda"]}
+{"kata": "어디에", "pilihan": ["mana", "ke", "pergi"]}
+{"kata": "어디에요", "pilihan": ["di", "mana", "terdekat"]}
+{"kata": "어딨어", "pilihan": ["mana"]}
+{"kata": "어떤", "pilihan": ["kamu", "sedang", "belajar", "bahasa", "apa"]}
+{"kata": "어떻게", "pilihan": ["bagaimana", "anda", "kabar"]}
 {"kata": "어려웠는지", "pilihan": ["bayangkan"]}
 {"kata": "어렵습니다", "pilihan": ["dipahami"]}
-{"kata": "어를", "pilihan": ["harus", "bahasa"]}
+{"kata": "어렵지", "pilihan": ["tidaklah"]}
+{"kata": "어를", "pilihan": ["bahasa"]}
 {"kata": "어머", "pilihan": ["sayang"]}
 {"kata": "어서", "pilihan": ["selamat", "datang", "ayolah"]}
 {"kata": "어제", "pilihan": ["meninggal"]}
 {"kata": "언어", "pilihan": ["aku"]}
-{"kata": "언어를", "pilihan": ["bahasa"]}
+{"kata": "언어를", "pilihan": ["bahasa", "belajar"]}
+{"kata": "언제", "pilihan": ["kapan"]}
 {"kata": "언제세요", "pilihan": ["tahunmu"]}
-{"kata": "언제예요", "pilihan": ["tahunmu"]}
-{"kata": "언제입니까", "pilihan": ["tahunmu"]}
-{"kata": "얼마나", "pilihan": ["akan"]}
+{"kata": "언제예요", "pilihan": ["tahunmu", "kapan"]}
+{"kata": "언제입니까", "pilihan": ["tahunmu", "kapan"]}
+{"kata": "얼마나", "pilihan": ["akan", "berapa", "lama"]}
+{"kata": "엄마", "pilihan": ["ibu", "di"]}
 {"kata": "없다", "pilihan": ["tidak", "waktu"]}
-{"kata": "없습니다", "pilihan": ["tidak", "uang"]}
+{"kata": "없습니다", "pilihan": ["tidak"]}
 {"kata": "없어", "pilihan": ["tidak"]}
 {"kata": "없어요", "pilihan": ["uang"]}
 {"kata": "없지만", "pilihan": ["sana"]}
@@ -344,8 +405,10 @@
 {"kata": "에취", "pilihan": ["hatcih"]}
 {"kata": "여기", "pilihan": ["di", "sini"]}
 {"kata": "여기서", "pilihan": ["sini", "kenapa", "di"]}
-{"kata": "여기요", "pilihan": ["hei"]}
+{"kata": "여기에", "pilihan": ["saya", "tinggal", "di", "sini"]}
+{"kata": "여기요", "pilihan": ["hei", "woi"]}
 {"kata": "여덟", "pilihan": ["delapan"]}
+{"kata": "여든", "pilihan": ["beliau", "berusia", "delapan", "puluh", "tahun"]}
 {"kata": "여름", "pilihan": ["panas"]}
 {"kata": "여섯", "pilihan": ["enam"]}
 {"kata": "여성의", "pilihan": ["hari"]}
@@ -355,53 +418,65 @@
 {"kata": "연필을", "pilihan": ["jangan"]}
 {"kata": "열려고", "pilihan": ["membuka"]}
 {"kata": "열어주세요", "pilihan": ["jendelanya"]}
+{"kata": "예뻐", "pilihan": ["cantik"]}
+{"kata": "예뻐요", "pilihan": ["cantik", "dia"]}
+{"kata": "예쁩니다", "pilihan": ["cantik"]}
 {"kata": "올랐다", "pilihan": ["naik"]}
+{"kata": "올리브", "pilihan": ["minyak"]}
 {"kata": "완벽", "pilihan": ["tidak"]}
+{"kata": "완벽하지", "pilihan": ["tak"]}
 {"kata": "완벽해", "pilihan": ["sempurna"]}
 {"kata": "왔습니다", "pilihan": ["australia"]}
+{"kata": "왔어", "pilihan": ["datang", "dia"]}
 {"kata": "왔어요", "pilihan": ["australia"]}
-{"kata": "왜요", "pilihan": ["mengapa"]}
+{"kata": "왜요", "pilihan": ["kenapa", "mengapa"]}
 {"kata": "외국", "pilihan": ["pernahkah"]}
 {"kata": "외출하기", "pilihan": ["saya"]}
 {"kata": "왼쪽으로", "pilihan": ["belok"]}
 {"kata": "요금", "pilihan": ["berapa", "ongkos", "busnya"]}
+{"kata": "요리", "pilihan": ["ini"]}
+{"kata": "요일", "pilihan": ["hari"]}
 {"kata": "요코하마에", "pilihan": ["tinggal"]}
-{"kata": "용서해", "pilihan": ["saya", "tolong", "maafkan"]}
-{"kata": "우고", "pilihan": ["bahasa", "sedang", "belajar", "kamu", "apa"]}
+{"kata": "용서해", "pilihan": ["saya", "tolong", "maafkan", "aku"]}
+{"kata": "우고", "pilihan": ["bahasa", "sedang", "belajar"]}
 {"kata": "우는", "pilihan": ["belajar", "bahasa", "suka"]}
 {"kata": "우리는", "pilihan": ["kami"]}
 {"kata": "우리를", "pilihan": ["telah"]}
 {"kata": "울고", "pilihan": ["kamu", "mengapa", "menangis"]}
-{"kata": "울지", "pilihan": ["berusaha", "jangan"]}
+{"kata": "울지", "pilihan": ["berusaha", "jangan", "janganlah"]}
 {"kata": "웃어", "pilihan": ["senyum"]}
 {"kata": "웃었다", "pilihan": ["tertawa"]}
 {"kata": "웃었어", "pilihan": ["tertawa"]}
 {"kata": "워야", "pilihan": ["bahasa", "harus"]}
+{"kata": "워요", "pilihan": ["kasih", "banyak"]}
 {"kata": "원숭", "pilihan": ["monyet", "memanjat", "pohon"]}
+{"kata": "월요일", "pilihan": ["senin"]}
 {"kata": "위를", "pilihan": ["lihat"]}
 {"kata": "유가", "pilihan": ["di"]}
 {"kata": "유럽에", "pilihan": ["apakah"]}
-{"kata": "의사가", "pilihan": ["bukan"]}
+{"kata": "의사가", "pilihan": ["bukan", "dokter"]}
+{"kata": "의사예요", "pilihan": ["dokter"]}
 {"kata": "의하지", "pilihan": ["dengan"]}
 {"kata": "의해", "pilihan": ["setuju"]}
-{"kata": "이름", "pilihan": ["nama"]}
+{"kata": "이름", "pilihan": ["nama", "siapa"]}
 {"kata": "이탈리아", "pilihan": ["italy"]}
 {"kata": "일곱", "pilihan": ["tujuh"]}
 {"kata": "일본", "pilihan": ["jepang", "aku"]}
 {"kata": "일어나", "pilihan": ["bangunlah"]}
 {"kata": "일어났어", "pilihan": ["suratmu"]}
 {"kata": "일어서", "pilihan": ["berdiri"]}
-{"kata": "일요일", "pilihan": ["hari"]}
+{"kata": "일요일", "pilihan": ["ahad", "minggu"]}
 {"kata": "일요일입니다", "pilihan": ["minggu"]}
+{"kata": "일을", "pilihan": ["setiap"]}
 {"kata": "일입니까", "pilihan": ["apa"]}
 {"kata": "일하시는", "pilihan": ["kau"]}
 {"kata": "읽고", "pilihan": ["sedang", "membaca", "tom", "koran"]}
 {"kata": "읽어", "pilihan": ["ini", "membaca"]}
 {"kata": "읽으세요", "pilihan": ["ini"]}
-{"kata": "입니다", "pilihan": ["adalah"]}
+{"kata": "입니까", "pilihan": ["siapa"]}
 {"kata": "입에", "pilihan": ["menaruh"]}
 {"kata": "입천", "pilihan": ["mulutmu"]}
-{"kata": "있나요", "pilihan": ["kamus"]}
+{"kata": "있나요", "pilihan": ["kamus", "enggak"]}
 {"kata": "있니", "pilihan": ["darah"]}
 {"kata": "있었어", "pilihan": ["semak", "gunung"]}
 {"kata": "있을", "pilihan": ["akan"]}
@@ -422,25 +497,27 @@
 {"kata": "잡아", "pilihan": ["tom"]}
 {"kata": "재미", "pilihan": ["membuatku"]}
 {"kata": "저건", "pilihan": ["itu"]}
-{"kata": "저기요", "pilihan": ["hei"]}
+{"kata": "저기요", "pilihan": ["hei", "halo", "woi"]}
 {"kata": "저는", "pilihan": ["saya", "aku"]}
-{"kata": "저도", "pilihan": ["aku"]}
-{"kata": "저를", "pilihan": ["tinggalkan"]}
+{"kata": "저도", "pilihan": ["aku", "saya", "juga"]}
+{"kata": "저를", "pilihan": ["apakah", "kamu", "mencintaiku", "tinggalkan"]}
 {"kata": "저어", "pilihan": ["ngg"]}
 {"kata": "저혈압", "pilihan": ["tekanan"]}
-{"kata": "절대", "pilihan": ["tidak"]}
+{"kata": "절대", "pilihan": ["tidak", "akan"]}
 {"kata": "점프", "pilihan": ["lompat"]}
 {"kata": "점프해", "pilihan": ["loncat"]}
 {"kata": "제미", "pilihan": ["sialan"]}
 {"kata": "제발", "pilihan": ["tolong", "silakan"]}
+{"kata": "제인", "pilihan": ["kapan"]}
+{"kata": "제일", "pilihan": ["di"]}
 {"kata": "존엄과", "pilihan": ["dan"]}
 {"kata": "좋아", "pilihan": ["suka", "dia"]}
 {"kata": "좋아요", "pilihan": ["bagus", "bahasa"]}
 {"kata": "좋아하지", "pilihan": ["suka"]}
-{"kata": "좋아합니다", "pilihan": ["bahasa"]}
+{"kata": "좋아합니다", "pilihan": ["apel", "suka", "bahasa"]}
 {"kata": "좋아해", "pilihan": ["suka"]}
-{"kata": "좋아해요", "pilihan": ["suka", "lasagna"]}
-{"kata": "죄송합니다", "pilihan": ["maaf"]}
+{"kata": "좋아해요", "pilihan": ["suka", "kamu", "lasagna"]}
+{"kata": "죄송합니다", "pilihan": ["maaf", "saya", "minta"]}
 {"kata": "죄송해요", "pilihan": ["maaf"]}
 {"kata": "주세요", "pilihan": ["tolong"]}
 {"kata": "주시겠습니까", "pilihan": ["sebentar"]}
@@ -448,28 +525,31 @@
 {"kata": "주주의가", "pilihan": ["itu"]}
 {"kata": "주차", "pilihan": ["dilarang"]}
 {"kata": "주해", "pilihan": ["sangat"]}
-{"kata": "죽고", "pilihan": ["aku", "mati", "getter"]}
+{"kata": "죽고", "pilihan": ["getter", "aku", "mati", "ingin"]}
 {"kata": "죽었나", "pilihan": ["mati"]}
-{"kata": "죽었다", "pilihan": ["mati"]}
+{"kata": "죽었다", "pilihan": ["mati", "meninggal"]}
 {"kata": "죽었어", "pilihan": ["mati", "kemaren"]}
 {"kata": "죽여", "pilihan": ["aku"]}
 {"kata": "죽을", "pilihan": ["siap"]}
 {"kata": "준비가", "pilihan": ["untuk"]}
 {"kata": "준비됐읍니다", "pilihan": ["siap"]}
-{"kata": "준비해", "pilihan": ["bersiap"]}
+{"kata": "준비해", "pilihan": ["bersiap", "bersiaplah"]}
 {"kata": "중국의", "pilihan": ["ibu"]}
 {"kata": "즐거운", "pilihan": ["selamat"]}
+{"kata": "지갑을", "pilihan": ["saya"]}
 {"kata": "지금", "pilihan": ["saya", "sekarang"]}
-{"kata": "지내", "pilihan": ["kabar"]}
+{"kata": "지내", "pilihan": ["kabar", "bagaimana", "kabarmu"]}
 {"kata": "지도해왔다", "pilihan": ["tahun"]}
 {"kata": "지하철을", "pilihan": ["mereka", "pergi", "dengan", "kereta", "bawah", "tanah"]}
 {"kata": "직업", "pilihan": ["apa"]}
 {"kata": "진지", "pilihan": ["apakah", "kamu", "sudah", "makan"]}
+{"kata": "진해요", "pilihan": ["kuat"]}
 {"kata": "질문", "pilihan": ["ada"]}
 {"kata": "집에", "pilihan": ["aku", "di", "rumah"]}
 {"kata": "짖네", "pilihan": ["menggonggong"]}
 {"kata": "짧네", "pilihan": ["singkat"]}
 {"kata": "찌를", "pilihan": ["menusuk"]}
+{"kata": "참을", "pilihan": ["saya"]}
 {"kata": "찾고", "pilihan": ["kamu", "sedang", "mencari", "apa"]}
 {"kata": "책상", "pilihan": ["ini"]}
 {"kata": "책을", "pilihan": ["buku"]}
@@ -480,6 +560,8 @@
 {"kata": "추워요", "pilihan": ["dingin"]}
 {"kata": "추천해", "pilihan": ["perancis"]}
 {"kata": "축하합니다", "pilihan": ["selamat", "sedunia", "natal"]}
+{"kata": "축하해", "pilihan": ["selamat"]}
+{"kata": "축하해요", "pilihan": ["selamat"]}
 {"kata": "출신", "pilihan": ["berasal"]}
 {"kata": "춥습니다", "pilihan": ["dingin"]}
 {"kata": "충분", "pilihan": ["seribu"]}
@@ -487,6 +569,7 @@
 {"kata": "취미가", "pilihan": ["apa"]}
 {"kata": "칼리", "pilihan": ["khalifa"]}
 {"kata": "커피", "pilihan": ["anda"]}
+{"kata": "커피가", "pilihan": ["kopinya"]}
 {"kata": "켜주세요", "pilihan": ["radionya"]}
 {"kata": "콘서트", "pilihan": ["merayu"]}
 {"kata": "크게", "pilihan": ["kencang"]}
@@ -496,35 +579,44 @@
 {"kata": "태국", "pilihan": ["taiwan", "bukanlah", "thailand"]}
 {"kata": "태어날", "pilihan": ["dan"]}
 {"kata": "태어났다", "pilihan": ["afrika"]}
+{"kata": "토요일", "pilihan": ["sabtu"]}
+{"kata": "토요일입니다", "pilihan": ["sabtu"]}
 {"kata": "톰에게", "pilihan": ["kecil", "bisa"]}
 {"kata": "톰을", "pilihan": ["tom", "tangkap"]}
+{"kata": "틀렸어", "pilihan": ["salah"]}
 {"kata": "파는", "pilihan": ["adalah"]}
 {"kata": "펴시", "pilihan": ["halaman"]}
 {"kata": "편지를", "pilihan": ["sedang", "terjadi"]}
-{"kata": "프랑스", "pilihan": ["prancis", "bahasa"]}
+{"kata": "프랑스", "pilihan": ["prancis"]}
 {"kata": "피할", "pilihan": ["tidak"]}
 {"kata": "피해", "pilihan": ["malu"]}
 {"kata": "필요하다", "pilihan": ["tepung"]}
+{"kata": "필요하세요", "pilihan": ["apa"]}
+{"kata": "필요하십니까", "pilihan": ["apa"]}
 {"kata": "필요해요", "pilihan": ["uang"]}
-{"kata": "하고", "pilihan": ["lagi", "kamu", "ngapain"]}
+{"kata": "하고", "pilihan": ["lagi", "kamu"]}
 {"kata": "하나", "pilihan": ["satu"]}
 {"kata": "하나가", "pilihan": ["gigiku"]}
+{"kata": "하니", "pilihan": ["kamu"]}
 {"kata": "하러", "pilihan": ["apa"]}
+{"kata": "하십니까", "pilihan": ["kamu"]}
+{"kata": "하얗다", "pilihan": ["putih"]}
 {"kata": "하여야", "pilihan": ["dan"]}
 {"kata": "하였다", "pilihan": ["pintunya"]}
 {"kata": "학교를", "pilihan": ["sekolah"]}
 {"kata": "학교에", "pilihan": ["sekolah", "kamu", "harus", "berangkat"]}
-{"kata": "한국", "pilihan": ["korea", "saya", "orang"]}
+{"kata": "학생", "pilihan": ["siswa", "adalah", "puluh"]}
+{"kata": "한국", "pilihan": ["korea", "aku"]}
 {"kata": "할리파는", "pilihan": ["khalifa"]}
-{"kata": "합니다", "pilihan": ["harus"]}
+{"kata": "합니다", "pilihan": ["harus", "selamat"]}
 {"kata": "항상", "pilihan": ["saya"]}
-{"kata": "해가", "pilihan": ["tidak", "saya", "mengerti"]}
-{"kata": "해요", "pilihan": ["harus", "kamu"]}
+{"kata": "해가", "pilihan": ["tidak", "saya", "mengerti", "aku", "paham"]}
+{"kata": "해요", "pilihan": ["kamu", "harus"]}
 {"kata": "해주", "pilihan": ["saya"]}
 {"kata": "해하기", "pilihan": ["sulit"]}
-{"kata": "해합니다", "pilihan": ["mengerti"]}
-{"kata": "해해", "pilihan": ["mengerti"]}
-{"kata": "해해요", "pilihan": ["mengerti"]}
+{"kata": "해합니다", "pilihan": ["mengerti", "paham"]}
+{"kata": "해해", "pilihan": ["mengerti", "paham"]}
+{"kata": "해해요", "pilihan": ["mengerti", "paham"]}
 {"kata": "했다", "pilihan": ["bosnya", "tangis"]}
 {"kata": "했어", "pilihan": ["tom", "bagus"]}
 {"kata": "행운을", "pilihan": ["semoga"]}
@@ -537,5 +629,8 @@
 {"kata": "화관에", "pilihan": ["ayo", "kita", "pergi", "ke", "bioskop"]}
 {"kata": "화로", "pilihan": ["melalui"]}
 {"kata": "화를", "pilihan": ["kita"]}
-{"kata": "화재", "pilihan": ["tembak"]}
+{"kata": "화요일", "pilihan": ["selasa"]}
+{"kata": "화요일입니다", "pilihan": ["selasa"]}
+{"kata": "화재", "pilihan": ["tembak", "api"]}
+{"kata": "훨씬", "pilihan": ["daripada"]}
 {"kata": "흡을", "pilihan": ["kantor"]}

@@ -1,6 +1,8 @@
 # russian — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
+> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -2944,7 +2946,7 @@
 | 2938 | ве́бер | véber | weber | 999999 |
 | 2939 | ве́верица | véveritsa | bajing | 999999 |
 | 2940 | ве́дать | védat’ | tahu | 999999 |
-| 2941 | ве́дать* |  | tahu | 103 |
+| 2941 | ве́дать* | védat’* | tahu | 103 |
 | 2942 | ве́домство | védomstvo | institusi | 999999 |
 | 2943 | ве́ды | védy | weda | 999999 |
 | 2944 | ве́дьма | véd’ma | ahli sihir | 999999 |
@@ -3043,7 +3045,7 @@
 | 3037 | вели́кий князь | velíkiy knyaz’ | adipati agung | 999999 |
 | 3038 | вели́кий му́фтий | velíkiy múftiy | mufti agung | 999999 |
 | 3039 | вели́кий пост | velíkiy post | prapaskah | 999999 |
-| 3040 | вели́кий* |  | besar | 27 |
+| 3040 | вели́кий* | velíkiy* | besar | 27 |
 | 3041 | вели́кое ге́рцогство | velíkoye gértsogstvo | keharyapatihan | 999999 |
 | 3042 | вели́кое герцо́гство люксембу́рг | velíkoye gertsógstvo lyuksembúrg | keharyapatihan luksemburg | 999999 |
 | 3043 | вели́кое кня́жество | velíkoye knyázhestvo | keharyapatihan | 999999 |
@@ -3993,7 +3995,7 @@
 | 3987 | все | vse | semua | 22 |
 | 3988 | все доро́ги веду́т в рим | vse dorógi vedút v rim | banyak jalan menuju roma | 999999 |
 | 3989 | все права́ сохранены́ | vse pravá sokhranený | semua hak dilindungi undang-undang | 999999 |
-| 3990 | все* |  | semua | 17 |
+| 3990 | все* | vse* | semua | 17 |
 | 3991 | всеве́дущий | vsevédushchiy | maha tahu | 999999 |
 | 3992 | всегда́ | vsegdá | selalu | 999999 |
 | 3993 | всего́ | vsegó | di antara | 999999 |
@@ -4083,7 +4085,7 @@
 | 4077 | всё ещё не́т | vsё yeshchё nét | belum | 999999 |
 | 4078 | всё же | vsё zhe | masih | 999999 |
 | 4079 | всё равно́ | vsё ravnó | bodo amat | 999999 |
-| 4080 | всё* |  | semua | 17 |
+| 4080 | всё* | vsё* | semua | 17 |
 | 4081 | всё, что уго́дно | vsё, chto ugódno | apa pun | 999999 |
 | 4082 | всё-таки | vsё-taki | bagaimanapun juga | 999999 |
 | 4083 | вти́скивать | vtískivat’ | roti apit | 999999 |
@@ -4908,7 +4910,7 @@
 | 4902 | глава́ | glavá | kepala | 999999 |
 | 4903 | глава́ госуда́рства | glavá gosudárstva | kepala negara | 999999 |
 | 4904 | глава́ прави́тельства | glavá pravítel’stva | perdana menteri | 999999 |
-| 4905 | глава́* |  | kepala | 72 |
+| 4905 | глава́* | glavá* | kepala | 72 |
 | 4906 | глава́рь | glavár’ | ketua | 999999 |
 | 4907 | главнокома́ндующий | glavnokománduyushchiy | panglima tertinggi | 999999 |
 | 4908 | главпочта́мт | glavpochtámt | kantor pos | 999999 |
@@ -6317,7 +6319,7 @@
 | 6311 | длань | dlan’ | telapak tangan | 137304 |
 | 6312 | дли́нный | dlínnyy | panjang | 999999 |
 | 6313 | дли́нный пе́рец | dlínnyy pérets | cabe jawa | 999999 |
-| 6314 | дли́нный* |  | panjang | 28 |
+| 6314 | дли́нный* | dlínnyy* | panjang | 28 |
 | 6315 | дли́тельный | dlítel’nyy | jangka panjang | 999999 |
 | 6316 | длина́ | dliná | panjang | 999999 |
 | 6317 | длина́ волны́ | dliná volný | panjang gelombang | 999999 |
@@ -6371,7 +6373,7 @@
 | 6365 | до́кторша | dóktorsha | doktor | 999999 |
 | 6366 | до́лбаный | dólbanyy | berengsek | 999999 |
 | 6367 | до́лгий | dólgiy | panjang | 999999 |
-| 6368 | до́лгий* |  | panjang | 28 |
+| 6368 | до́лгий* | dólgiy* | panjang | 28 |
 | 6369 | до́лго | dólgo | panjang | 999999 |
 | 6370 | до́лжен | dólzhen | harus | 999999 |
 | 6371 | до́лжное | dólzhnoye | gugu | 999999 |
@@ -6867,7 +6869,7 @@
 | 6861 | е́дкость | yédkost’ | sarkasme | 999999 |
 | 6862 | е́жа | yézha | makanan | 999999 |
 | 6863 | е́жели | yézheli | jika | 999999 |
-| 6864 | е́жели* |  | kalau | 205 |
+| 6864 | е́жели* | yézheli* | kalau | 205 |
 | 6865 | е́здить | yézdit’ | mengemudi | 999999 |
 | 6866 | е́ресь | yéres’ | bidat | 999999 |
 | 6867 | е́сли | yésli | jika | 999999 |
@@ -9864,7 +9866,7 @@
 | 9858 | кишинёв | kishinёv | chișinău | 174375 |
 | 9859 | кишка́ | kishká | usus | 999999 |
 | 9860 | кишки | kishki | usus | 13427 |
-| 9861 | кишки́ |  | usus | 86 |
+| 9861 | кишки́ | kishkí | usus | 86 |
 | 9862 | кишкоглот | kishkoglot | kucing | 999999 |
 | 9863 | кишла́к | kishlák | desa | 999999 |
 | 9864 | кла́виша | klávisha | tombol | 999999 |
@@ -10272,7 +10274,7 @@
 | 10266 | коло́ния | kolóniya | komunitas | 999999 |
 | 10267 | коло́нка | kolónka | pengeras suara | 999999 |
 | 10268 | коло́нна | kolónna | kolone | 999999 |
-| 10269 | коло́ть |  | tusuk | 116 |
+| 10269 | коло́ть | kolót’ | tusuk | 116 |
 | 10270 | коловра́т | kolovrát | swastika | 999999 |
 | 10271 | колоко́льчик | kolokól’chik | loceng | 999999 |
 | 10272 | колони́ст | koloníst | kolonis | 999999 |
@@ -10299,7 +10301,7 @@
 | 10293 | колыма́га | kolymága | mobil rongsok | 999999 |
 | 10294 | колышек | kolyshek | hub | 163580 |
 | 10295 | колье́ | kol’yé | kalung | 999999 |
-| 10296 | кольну́ть |  | tusuk | 116 |
+| 10296 | кольну́ть | kol’nút’ | tusuk | 116 |
 | 10297 | кольнуть | kol’nut’ | tusuk, menusuk | 384726 |
 | 10298 | кольцева́я | kol’tseváya | jalan lingkar | 999999 |
 | 10299 | кольцева́я доро́га | kol’tseváya doróga | jalan lingkar | 999999 |
@@ -11536,7 +11538,7 @@
 | 11530 | ледяно́й ко́фе | ledyanóy kófe | es kopi | 999999 |
 | 11531 | лежа́ть | lezhát’ | berbaring | 999999 |
 | 11532 | лежа́ть ничко́м | lezhát’ nichkóm | bersujud | 999999 |
-| 11533 | лежа́ть* |  | baring | 123 |
+| 11533 | лежа́ть* | lezhát’* | baring | 123 |
 | 11534 | лежа́чий полице́йский | lezháchiy politséyskiy | polisi tidur | 999999 |
 | 11535 | лежа́щий ничко́м | lezháshchiy nichkóm | rentan | 999999 |
 | 11536 | лежать | lezhat’ | baring, berbaring | 6818 |
@@ -12054,7 +12056,7 @@
 | 12048 | ма́ленькая стре́лка | málen’kaya strélka | jarum jam | 999999 |
 | 12049 | ма́ленький | málen’kiy | kecil | 999999 |
 | 12050 | ма́ло | málo | sedikit | 999999 |
-| 12051 | ма́ло* |  | sedikit | 20 |
+| 12051 | ма́ло* | málo* | sedikit | 20 |
 | 12052 | ма́лый | mályy | kecil | 999999 |
 | 12053 | ма́льта | mál’ta | malta | 999999 |
 | 12054 | ма́льчик | mál’chik | anak laki-laki | 999999 |
@@ -12493,7 +12495,7 @@
 | 12487 | ме́сяц | mésyats | bulan | 999999 |
 | 12488 | ме́сяц го́рдости | mésyats górdosti | bulan kebanggaan | 999999 |
 | 12489 | ме́сяц пра́йда | mésyats práyda | bulan kebanggaan | 999999 |
-| 12490 | ме́сяц* |  | bulan | 148 |
+| 12490 | ме́сяц* | mésyats* | bulan | 148 |
 | 12491 | ме́сячно | mésyachno | bulanan | 999999 |
 | 12492 | ме́сячные | mésyachnyye | menstruasi | 999999 |
 | 12493 | ме́тал | métal | logam | 999999 |
@@ -14129,7 +14131,7 @@
 | 14123 | не́женка | nézhenka | cengeng | 999999 |
 | 14124 | не́жный | nézhnyy | tender | 999999 |
 | 14125 | не́кий | nékiy | beberapa | 999999 |
-| 14126 | не́которые |  | beberapa | 19 |
+| 14126 | не́которые | nékotoryye | beberapa | 19 |
 | 14127 | не́который | nékotoryy | beberapa | 999999 |
 | 14128 | не́кто | nékto | seseorang | 999999 |
 | 14129 | не́мец | némets | bahasa jerman | 999999 |
@@ -14346,7 +14348,7 @@
 | 14340 | неме́цкий | nemétskiy | bahasa jerman | 999999 |
 | 14341 | неме́цкий язы́к | nemétskiy yazýk | bahasa jerman | 999999 |
 | 14342 | немедленно | nemedlenno | segera | 2025 |
-| 14343 | немно́гие |  | sedikit | 20 |
+| 14343 | немно́гие | nemnógiye | sedikit | 20 |
 | 14344 | немно́гий | nemnógiy | sedikit | 999999 |
 | 14345 | немно́го | nemnógo | beberapa | 999999 |
 | 14346 | немногие | nemnogiye | sedikit | 14037 |
@@ -14939,7 +14941,7 @@
 | 14933 | о́зеро | ózero | danau | 999999 |
 | 14934 | о́кись | ókis’ | oksida | 999999 |
 | 14935 | о́ко | óko | mata | 999999 |
-| 14936 | о́ко* |  | mata | 74 |
+| 14936 | о́ко* | óko* | mata | 74 |
 | 14937 | о́коло | ókolo | di sebelah ... | 999999 |
 | 14938 | о́корок | ókorok | ham | 999999 |
 | 14939 | о́круг | ókrug | kabupaten | 999999 |
@@ -15609,16 +15611,16 @@
 | 15603 | он | on | dia | 20 |
 | 15604 | он без созна́ния | on bez soznániya | dia pingsan | 999999 |
 | 15605 | он же | on zhe | juga dikenal sebagai | 999999 |
-| 15606 | он* |  | dia | 3 |
+| 15606 | он* | on* | dia | 3 |
 | 15607 | она | ona | dia | 48 |
 | 15608 | она́ | oná | dia | 999999 |
 | 15609 | она́ же | oná zhe | juga dikenal sebagai | 999999 |
-| 15610 | она́* |  | dia | 3 |
+| 15610 | она́* | oná* | dia | 3 |
 | 15611 | она́гр | onágr | keledai asia | 999999 |
 | 15612 | онани́зм | onanízm | onani | 999999 |
 | 15613 | онани́ровать | onanírovat’ | merancap | 999999 |
 | 15614 | оне | one | mereka | 61634 |
-| 15615 | оне́* |  | mereka | 6 |
+| 15615 | оне́* | oné* | mereka | 6 |
 | 15616 | оне́жское о́зеро | onézhskoye ózero | danau onega | 999999 |
 | 15617 | онеме́вший | onemévshiy | kelu | 999999 |
 | 15618 | онеме́лый | onemélyy | mati rasa | 999999 |
@@ -15742,7 +15744,7 @@
 | 15736 | оптови́к | optovík | pedagang besar | 999999 |
 | 15737 | оптоволокно́ | optovoloknó | serat optik | 999999 |
 | 15738 | оптометри́я | optometríya | optometri | 999999 |
-| 15739 | опу́хнуть |  | bengkak | 146 |
+| 15739 | опу́хнуть | opúkhnut’ | bengkak | 146 |
 | 15740 | опу́шка | opúshka | halaman rumput | 999999 |
 | 15741 | опублико́вывать в газе́те | opublikóvyvat’ v gazéte | berita negara | 999999 |
 | 15742 | опубликова́ние | opublikovániye | penerbitan | 999999 |
@@ -18715,7 +18717,7 @@
 | 18709 | пособник | posobnik | pemampu | 101174 |
 | 18710 | посове́товать | posovétovat’ | menasihati | 999999 |
 | 18711 | посоли́ть | posolít’ | garam | 999999 |
-| 18712 | пососа́ть |  | hisap | 95 |
+| 18712 | пососа́ть | pososát’ | hisap | 95 |
 | 18713 | пососать | pososat’ | hisap, menghisap | 110371 |
 | 18714 | поспа́ть | pospát’ | tidur | 999999 |
 | 18715 | поспособствовать | posposobstvovat’ | menyebabkan | 111903 |

@@ -1,6 +1,8 @@
 # thai — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
+> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -90,7 +92,7 @@
 | 84 | จัญไร | chanrai | buruk | 13223 |
 | 85 | จันทรพิมพ์ | chantnphim | bulan | 26320 |
 | 86 | จันทร์ | chan | bulan | 1509 |
-| 87 | จับ |  | pegang | 129 |
+| 87 | จับ | chap | pegang | 129 |
 | 88 | จาก | chak | dari | 23 |
 | 89 | จาน | chan | piring | 1491 |
 | 90 | จาม | cham | bersin | 5170 |
@@ -132,7 +134,7 @@
 | 126 | ดวงตา | duangta | mata | 1229 |
 | 127 | ดวงอาทิตย์ | duangothit | matahari | 2210 |
 | 128 | ดวงใจ | duangchai | hati | 5261 |
-| 129 | ดอก |  | bunga | 59 |
+| 129 | ดอก | dok | bunga | 59 |
 | 130 | ดอกไม้ | dokmai | bunga | 1094 |
 | 131 | ดอน | don | gunung | 2720 |
 | 132 | ดอย | doi | gunung | 3804 |
@@ -229,8 +231,8 @@
 | 223 | ทินกร | thinkn | matahari | 11956 |
 | 224 | ทิพย์ | thip | hari | 2600 |
 | 225 | ที่ | thi | di | 1 |
-| 226 | ที่นั่น |  | di sana | 10 |
-| 227 | ที่นี่ |  | di sini | 9 |
+| 226 | ที่นั่น | thinan | di sana | 10 |
+| 227 | ที่นี่ | thini | di sini | 9 |
 | 228 | ที่น่าพอใจ | thi naphochai | memuaskan | 999999 |
 | 229 | ที่มีอยู่มากมาย | thi mi yu makmai | banyak | 999999 |
 | 230 | ที่เต็มไปด้วย | thi tempdaiuai | penuh | 999999 |
@@ -285,7 +287,7 @@
 | 279 | บน | bon | atas | 154 |
 | 280 | บนพื้นฐานความจริง | bon phuenthan khwamtring | objektif | 999999 |
 | 281 | บรรทม | batm | tidur | 6919 |
-| 282 | บวม |  | bengkak | 146 |
+| 282 | บวม | buam | bengkak | 146 |
 | 283 | บอก | bok | kata, berkata | 97 |
 | 284 | บันได | bandai | tangga | 1576 |
 | 285 | บาง | bang | tipis | 100 |
@@ -342,7 +344,7 @@
 | 336 | ผู้หญิง | phuying | perempuan | 291 |
 | 337 | ผู้หญิงยิงเรือ | phuyingyingruea | perempuan | 20877 |
 | 338 | ผู้เป็นสาเหตุ | phu pensahetu | penyebab | 999999 |
-| 339 | ผู้ใด |  | siapa | 11 |
+| 339 | ผู้ใด | phudai | siapa | 11 |
 | 340 | ผ่อนลมหายใจ | phon lamahaichai | menghembuskan napas | 999999 |
 | 341 | ผ่อนลมหายใจหนัก | phon lamahaichai nak | mendesah | 999999 |
 | 342 | ผ่า | pha | belah, membelah | 3069 |
@@ -355,8 +357,8 @@
 | 349 | พฤกษชาติ | phruektchati | tumbuhan | 15165 |
 | 350 | พฤกษา | phrueksa | pohon | 10024 |
 | 351 | พลิก | phlik | belok, berbelok | 1970 |
-| 352 | พวกคุณ |  | kalian | 5 |
-| 353 | พวกมัน |  | mereka | 6 |
+| 352 | พวกคุณ | phuakkhun | kalian | 5 |
+| 353 | พวกมัน | phuak man | mereka | 6 |
 | 354 | พวกเขา | phuakkhao | mereka | 662 |
 | 355 | พวกเรา | phuakrao | kami ( exclusive ), kita ( inclusive ) | 929 |
 | 356 | พอง | phong | bengkak, membengkak | 4087 |
@@ -377,7 +379,7 @@
 | 371 | ภรรยา | phaya | istri | 1009 |
 | 372 | ภารวี | pha rwi | matahari | 999999 |
 | 373 | ภูเขา | phukhao | gunung | 2153 |
-| 374 | มน |  | bulat | 190 |
+| 374 | มน | mon | bulat | 190 |
 | 375 | มหาสมุทร | mahatmutn | laut | 3548 |
 | 376 | มัจฉา | matcha | ikan | 10162 |
 | 377 | มัชชาระ | matchara | kucing | 999999 |
@@ -405,7 +407,7 @@
 | 399 | ยา | ya | obat | 260 |
 | 400 | ยาว | yao | panjang | 378 |
 | 401 | ยาวนาน | yaonan | panjang | 2010 |
-| 402 | ยิน |  | dengar | 102 |
+| 402 | ยิน | yin | dengar | 102 |
 | 403 | ยิหวา | yiwa | hati | 26262 |
 | 404 | ยืน | yuen | diri, berdiri ( action, state ) | 422 |
 | 405 | ย่อ | yo | memendekkan | 2421 |
@@ -432,7 +434,7 @@
 | 426 | ลม | lom | angin | 880 |
 | 427 | ลอกคราบ | lokkrap | bersalin kulit | 13387 |
 | 428 | ลอย | loi | apung, mengapung | 1143 |
-| 429 | ละมุน |  | halus | 193 |
+| 429 | ละมุน | lamun | halus | 193 |
 | 430 | ลาก | lak | tarik, menarik | 1820 |
 | 431 | ลิ้น | lin | lidah | 2101 |
 | 432 | ลืม | luem | lupa | 757 |
@@ -450,11 +452,11 @@
 | 444 | วิหค | wik | burung | 14208 |
 | 445 | วิฬาร์ | wila | kucing | 25286 |
 | 446 | วิ่ง | wing | berlari | 565 |
-| 447 | ว่าย |  | renang | 119 |
+| 447 | ว่าย | wai | renang | 119 |
 | 448 | ว่ายน้ำ | wainam | renang, berenang | 2815 |
 | 449 | ศวา | swa | anjing | 22019 |
 | 450 | ศวาน | swan | anjing | 999999 |
-| 451 | ศอ |  | leher | 87 |
+| 451 | ศอ | so | leher | 87 |
 | 452 | ศักราช | sakrat | tahun | 5682 |
 | 453 | ศิศุ | sisu | anak | 999999 |
 | 454 | ศูนย์กลาง | sunklang | tengah | 1632 |
@@ -466,7 +468,7 @@
 | 460 | สร้าง | srang | membangun | 136 |
 | 461 | สอ | so | putih | 4478 |
 | 462 | สอง | song | dua | 90 |
-| 463 | สองสาม |  | sedikit | 20 |
+| 463 | สองสาม | song sam | sedikit | 20 |
 | 464 | สอน | son | mengajar | 434 |
 | 465 | สะพาน | saphan | jembatan | 1964 |
 | 466 | สะลึมสะลือ | saluemsalue | lesu | 13902 |
@@ -547,7 +549,7 @@
 | 541 | หายใจ | aichai | napas, bernapas | 996 |
 | 542 | หายใจฟืดฟาด | aichai fuetfat | mengi | 999999 |
 | 543 | หายใจลำบาก | aichai lambak | mengi | 999999 |
-| 544 | หายใจหนักๆ | aichai nak  | tersengal | 999999 |
+| 544 | หายใจหนักๆ | aichai nak | tersengal | 999999 |
 | 545 | หายใจหอบ | aichai op | terengah-engah | 999999 |
 | 546 | หายใจหืดหาด | aichai uet at | mengi | 999999 |
 | 547 | หายใจออก | aichaiok | menghembuskan napas | 999999 |
@@ -632,7 +634,7 @@
 | 626 | เช้า | chao | pagi | 779 |
 | 627 | เซนติเมตร | sentimetn | sentimeter | 3288 |
 | 628 | เซลล์ | sen | sel | 1639 |
-| 629 | เฒ่า |  | lama | 184 |
+| 629 | เฒ่า | thao | lama | 184 |
 | 630 | เดิน | doen | jalan, berjalan | 160 |
 | 631 | เดียรัจฉาน | diaratchan | binatang | 22383 |
 | 632 | เดือน | duean | bulan | 239 |
@@ -654,7 +656,7 @@
 | 648 | เนื้อ | nuea | daging | 715 |
 | 649 | เน่า | nao | busuk | 2770 |
 | 650 | เบา | bao | ringan | 734 |
-| 651 | เปลือก |  | pepagan | 58 |
+| 651 | เปลือก | peluek | pepagan | 58 |
 | 652 | เปิด | poet | membuka | 220 |
 | 653 | เปียก | piak | basah | 3103 |
 | 654 | เป็น | pen | adalah | 3 |
@@ -662,7 +664,7 @@
 | 656 | เป็นประโยชน์ | penprayot | bermanfaat | 999999 |
 | 657 | เป็นรูปธรรม | pen ruptam | konkret | 999999 |
 | 658 | เป่า | pao | meniup | 2866 |
-| 659 | เป่าแรงๆ | pao raeng  | menghembus | 999999 |
+| 659 | เป่าแรงๆ | pao raeng | menghembus | 999999 |
 | 660 | เป้ | pe | buruk | 3093 |
 | 661 | เผา | phao | bakar | 1540 |
 | 662 | เพราะ | phera | karena | 51 |
@@ -698,7 +700,7 @@
 | 692 | เลือด | lueat | darah | 694 |
 | 693 | เล็ก | lek | kecil | 248 |
 | 694 | เล็กพริกขี้หนู | lekprikkhinu | kecil | 999999 |
-| 695 | เล็น |  | kutu | 48 |
+| 695 | เล็น | len | kutu | 48 |
 | 696 | เล็บ | lep | kuku | 3458 |
 | 697 | เล่น | len | main, bermain | 265 |
 | 698 | เล่นละคร | len lakn | berpura-pura | 999999 |
@@ -728,7 +730,7 @@
 | 722 | แข็ง | khaeng | keras | 1698 |
 | 723 | แข็งแรง | khaengraeng | kuat | 1380 |
 | 724 | แคบ | khaep | sempit | 2252 |
-| 725 | แช่เย็น |  | beku | 145 |
+| 725 | แช่เย็น | chaeyen | beku | 145 |
 | 726 | แด | dae | hati | 6384 |
 | 727 | แดง | daeng | merah | 506 |
 | 728 | แต่ | tae | tetapi | 26 |
@@ -801,10 +803,10 @@
 | 795 | ไม้ | mai | pohon | 458 |
 | 796 | ไร้ข้อกังขา | rai khokangkha | mutlak | 999999 |
 | 797 | ไส้ | sai | usus | 2937 |
-| 798 | ไหน |  | di mana | 13 |
+| 798 | ไหน | nai | di mana | 13 |
 | 799 | ไหม้ | mai | bakar | 1898 |
 | 800 | ไหล | lai | alir, mengalir | 778 |
 | 801 | ไหล่ | lai | bahu | 2006 |
 | 802 | ไอ | ai | batuk | 973 |
 | 803 | ไอที | thai | itu | 999999 |
-| 804 | ไอแห้งๆ | ai aeng  | batuk kering | 999999 |
+| 804 | ไอแห้งๆ | ai aeng | batuk kering | 999999 |

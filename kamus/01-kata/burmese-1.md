@@ -1,6 +1,8 @@
 # burmese — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
+> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -887,7 +889,7 @@
 | 881 | အကြွေ | akrwe | kecil | 999999 |
 | 882 | အကွာအဝေး | akwa awe | jarak | 999999 |
 | 883 | အချက်ပြ | akhyak pra | memberi | 999999 |
-| 884 | အချို‌ခြောက် | akhyo‌khrau k | hitam | 999999 |
+| 884 | အချိုခြောက် | akhyokhrau k | hitam | 999999 |
 | 885 | အခွံ | အခွံ | akar | 57 |
 | 886 | အဂတိ | agati | satu | 999999 |
 | 887 | အင်ကြင်း | ang krang | pohon | 999999 |

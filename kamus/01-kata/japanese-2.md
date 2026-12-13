@@ -1,6 +1,8 @@
 # japanese — bank kata bermakna (Arti kurasi), bagian 2
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
+> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|

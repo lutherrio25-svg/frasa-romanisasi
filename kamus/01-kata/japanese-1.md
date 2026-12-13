@@ -1,6 +1,8 @@
 # japanese — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
+> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -396,7 +398,7 @@
 | 390 | おばさん | oba san | tante | 3592 |
 | 391 | おばちゃん | oba chan | tante | 999999 |
 | 392 | おぼこ | oboko | anak | 76788 |
-| 393 | おまえ |  | kamu | 2 |
+| 393 | おまえ | omae | kamu | 2 |
 | 394 | おまえさん | omae san | kamu | 999999 |
 | 395 | おまけの | omake no | ekstra | 999999 |
 | 396 | おまた | o mata | kamu | 999999 |
@@ -543,7 +545,7 @@
 | 537 | きつい | kitsui | intens | 3967 |
 | 538 | きない | kinai | kuning | 999999 |
 | 539 | きのこ | kinoko | jamur | 7411 |
-| 540 | きみたち |  | kalian | 5 |
+| 540 | きみたち | kimitachi | kalian | 5 |
 | 541 | きみたちの | kimitachi no | kalian | 999999 |
 | 542 | きみの | kimi no | -mu | 999999 |
 | 543 | きもい | kimoi | menjijikkan | 999999 |
@@ -12245,7 +12247,7 @@
 | 12239 | 宝瓶宮 | bao ping gong baoping | akuarius | 999999 |
 | 12240 | 宝石 | bao shi baoshi | permata | 3641 |
 | 12241 | 宝石商 | bao shi shang baoshishang bao shishang baoshi shang | pedagang emas | 45011 |
-| 12242 | 実 |  | buah | 54 |
+| 12242 | 実 | jitsu | buah | 54 |
 | 12243 | 実- | jitsu- | riil | 999999 |
 | 12244 | 実の | jitsu no | biologis | 999999 |
 | 12245 | 実のない | jitsu no nai | dungu | 999999 |
@@ -13785,7 +13787,7 @@
 | 13779 | 我慢する | gaman suru | ambil | 999999 |
 | 13780 | 我慢強い | gaman tsuyoi | sabar | 51570 |
 | 13781 | 我来つ、我見つ、我勝ちつ | ware kitatsu, gaken tsu, waregachi tsu | kudatang, kulihat, kutakluk | 999999 |
-| 13782 | 我等 |  | kami ( exclusive ) | 4 |
+| 13782 | 我等 | ga tou | kami ( exclusive ) | 4 |
 | 13783 | 我達 | wo da woda | kita | 999999 |
 | 13784 | 戒 | jie | titah | 999999 |
 | 13785 | 戒厳 | jie yan | darurat militer | 26393 |
@@ -15178,7 +15180,7 @@
 | 15172 | 木琴 | mu qin muqin | xilofon | 53054 |
 | 15173 | 木管楽器 | mu guan le qi muguan | instrumen woodwind | 999999 |
 | 15174 | 木綿 | mu mian mumian | katun | 20578 |
-| 15175 | 木肌 |  | pepagan | 58 |
+| 15175 | 木肌 | kihada | pepagan | 58 |
 | 15176 | 木苺 | mu mei | frambos | 75323 |
 | 15177 | 木苺色 | mu mei se | frambos | 999999 |
 | 15178 | 木菟 | mu tu mutu | burung hantu bertanduk | 90214 |
@@ -17828,7 +17830,7 @@
 | 17822 | 百貨店 | bai huo dian baihuodian bai huodian baihuo dian | toko serba ada | 8658 |
 | 17823 | 百足 | bai zu baizu | kelabang | 82555 |
 | 17824 | 的 | de | -is | 999999 |
-| 17825 | 皆 |  | semua | 17 |
+| 17825 | 皆 | mina | semua | 17 |
 | 17826 | 皆様 | jie yang | tuan-tuan dan nyonya-nyonya | 1503 |
 | 17827 | 皆殺し | minagoroshi | pembantaian | 12825 |
 | 17828 | 皇位 | huang wei huangwei | takhta krisantemum | 35793 |

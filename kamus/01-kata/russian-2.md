@@ -1,6 +1,8 @@
 # russian — bank kata bermakna (Arti kurasi), bagian 2
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
+> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -255,7 +257,7 @@
 | 20249 | пта́ха | ptákha | burung | 999999 |
 | 20250 | пта́шка | ptáshka | burung | 999999 |
 | 20251 | птах | ptakh | burung | 168487 |
-| 20252 | птах* |  | burung | 46 |
+| 20252 | птах* | ptakh* | burung | 46 |
 | 20253 | птене́ц | ptenéts | anak ayam | 999999 |
 | 20254 | пти́ца | ptítsa | burung | 999999 |
 | 20255 | пти́ца-секрета́рь | ptítsa-sekretár’ | burung sekretaris | 999999 |
@@ -288,7 +290,7 @@
 | 20282 | пу́таница | pútanitsa | tanda pagar | 999999 |
 | 20283 | пу́тин | pútin | putin | 999999 |
 | 20284 | пу́фик | púfik | usmaniyah | 999999 |
-| 20285 | пу́хнуть |  | bengkak | 146 |
+| 20285 | пу́хнуть | púkhnut’ | bengkak | 146 |
 | 20286 | пу́шка | púshka | pistol | 999999 |
 | 20287 | пуансе́ттия | puanséttiya | kastuba | 999999 |
 | 20288 | публи́чный | publíchnyy | umum | 999999 |
@@ -862,7 +864,7 @@
 | 20856 | распа́д | raspád | pembubaran | 999999 |
 | 20857 | распа́сться | raspást’sya | pelapukan | 999999 |
 | 20858 | распада́ться | raspadát’sya | pergi | 999999 |
-| 20859 | распева́ть |  | nyanyi | 141 |
+| 20859 | распева́ть | raspevát’ | nyanyi | 141 |
 | 20860 | распевать | raspevat’ | nyanyi, bernyanyi | 147869 |
 | 20861 | распечатка | raspechatka | hasil cetak | 97110 |
 | 20862 | распи́ска | raspíska | kuitansi | 999999 |
@@ -2431,7 +2433,7 @@
 | 22425 | сжа́ться | szhát’sya | mengecil | 999999 |
 | 22426 | сжать | szhat’ | peras, memeras | 60920 |
 | 22427 | сжечь | szhech’ | bakar | 12728 |
-| 22428 | сжечь* |  | bakar | 169 |
+| 22428 | сжечь* | szhech’* | bakar | 169 |
 | 22429 | сжи́женный приро́дный газ | szhízhennyy priródnyy gaz | gas alam cair | 999999 |
 | 22430 | сжига́ние | szhigániye | pembakaran | 999999 |
 | 22431 | сжига́ть | szhigát’ | luka bakar | 999999 |
@@ -2496,7 +2498,7 @@
 | 22490 | сиде́лка | sidélka | perawat | 999999 |
 | 22491 | сиде́нье | sidén’ye | senapan gentel | 999999 |
 | 22492 | сиде́ть | sidét’ | duduk | 999999 |
-| 22493 | сиде́ть* |  | duduk ( action | 124 |
+| 22493 | сиде́ть* | sidét’* | duduk ( action | 124 |
 | 22494 | сидеть | sidet’ | duduk ( action, state ) | 1847 |
 | 22495 | сидо́н | sidón | sidon | 999999 |
 | 22496 | сидр | sidr | sider | 62902 |
@@ -4136,7 +4138,7 @@
 | 24130 | стоя́ть на за́дних ла́пах | stoyát’ na zádnikh lápakh | rampa | 999999 |
 | 24131 | стоя́ть на коле́нях | stoyát’ na kolényakh | berlutut | 999999 |
 | 24132 | стоя́ть на со́бственных нога́х | stoyát’ na sóbstvennykh nogákh | berdikari | 999999 |
-| 24133 | стоя́ть* |  | diri | 125 |
+| 24133 | стоя́ть* | stoyát’* | diri | 125 |
 | 24134 | стоять | stoyat’ | diri, berdiri ( action, state ) | 3880 |
 | 24135 | стра́ж | strázh | pengawal | 999999 |
 | 24136 | стра́жа | strázha | jam tangan | 999999 |
@@ -4578,7 +4580,7 @@
 | 24572 | сянга́н | syangán | hong kong | 999999 |
 | 24573 | сянгу́ | syangú | hioko | 999999 |
 | 24574 | сё | sё | ini | 53615 |
-| 24575 | сё* |  | ini | 7 |
+| 24575 | сё* | sё* | ini | 7 |
 | 24576 | сёги | sёgi | sogi | 343619 |
 | 24577 | сёгу́н | sёgún | syogun | 999999 |
 | 24578 | сёгун | sёgun | syogun | 113869 |
@@ -6401,7 +6403,7 @@
 | 26395 | уссури́йский тигр | ussuríyskiy tigr | harimau siberia | 999999 |
 | 26396 | уста | usta | mulut | 30849 |
 | 26397 | уста́ | ustá | mulut | 999999 |
-| 26398 | уста́* |  | mulut | 76 |
+| 26398 | уста́* | ustá* | mulut | 76 |
 | 26399 | уста́в | ustáv | kitab undang-undang | 999999 |
 | 26400 | уста́вший | ustávshiy | lelah | 999999 |
 | 26401 | уста́лость | ustálost’ | letargi | 999999 |
