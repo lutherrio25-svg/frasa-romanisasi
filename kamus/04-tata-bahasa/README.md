@@ -1,5 +1,21 @@
 # 04 — TATA BAHASA (POS · jenis · partikel · ragam)
 
+## Peran TAHAP 3 — POS & PERAN · gerbang `alat/uji_tahap3.py` ✅ (2026-12-13)
+
+Pada alur mesin, lapisan ini dipakai di **TAHAP 3 [penandaan peran]**:
+POS `04` + turunan ARTI = gol kata utk penandaan peran
+
+| Properti gerbang | Hasil | Yang dijaga |
+|---|---|---|
+| **P1 GOL** | 54/61 | verba/kata benda/ganti terdeteksi dari ARTI [basis perakitan peran] |
+| **P2 K-AKHIR** | 186/195 | hukum operator: frasa K [di/ke/dari] di akhir atau difronting — **K menyela di tengah = salah**; nilai per klausa |
+| **P3 PARTIKEL** | 120/120 | penanda struktural sumber [は/を/는/은/သည်/…] tak boleh bocor ke keluaran |
+
+> Jalankan: `python alat/uji_tahap3.py`. Sisa kegagalan P2 = **kualitas
+> terjemahan multi-klausa** [ranah tahap 4/5], bukan cacat penandaan peran —
+> dicatat jujur, tidak dipermak.
+
+
 ## Peran TAHAP 2 — TAMENG NAMA · gerbang `alat/uji_tahap2.py` ✅ 14/14 (2026-12-13, diulang pasca-panen kamus luar)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 2 [tokenisasi & tameng]**:

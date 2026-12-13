@@ -1,5 +1,22 @@
 # 03 — ARTI & BUKTI
 
+## Peran TAHAP 4 — HIERARKI BUKTI · gerbang `alat/uji_tahap4.py` ✅ 3/3 (2026-12-13)
+
+Pada alur mesin, lapisan ini dipakai di **TAHAP 4 [lookup kaskade bukti]**:
+`03` menentukan tingkat bukti per kata: jejak Swadesh/kaikki/Tatoeba/kurasi + kandidat `mesin/` berstatus jujur
+
+| Properti gerbang | Hasil | Yang dijaga |
+|---|---|---|
+| **P1 BANK MENANG** | 5/5 | arti bank [terpercaya] mengalahkan kandidat/lemma sampah — kasus nyata: `абсолютно`->'mutlak' bukan kandidat 'meninggal'; `건설하다`->'membangun' bukan lemma 'pembangunan' |
+| **P2 TANPA FABRIKASI** | 6/6 | kata tak dikenal jatuh ke romanisasi / sub-kata sah — **tak pernah menerjemahkan karangan** |
+| **P3 HOMOGRAF** | 3/3 | label + arti bank -> diterjemahkan ['เขา'->dia] · label tanpa arti -> romanisasi ['สมชาย'->som chai] · bukan label -> lookup biasa |
+
+> Jalankan: `python alat/uji_tahap4.py`. Hierarki bukti penuh:
+> **arti kurasi > glosa-persis > kandidat-POS > kandidat > romanisasi** —
+> bank selalu menang atas kandidat; kandidat hanya utk kata tanpa arti bank
+> [115.403 baris tumpang-tindih sudah dibersihkan atas dasar ini].
+
+
 **Peran**: padanan arti per bahasa + jejak buktinya. Aturan lapisan ini: arti
 **boleh dicatat** tapi **wajib bukti** — sumber+lisensi per entri · padanan
 Indonesia via konsep Swadesh/WordNet/glosa Wiktionary · ejaan baku KBBI di

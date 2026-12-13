@@ -1,5 +1,22 @@
 # 01 — KATA (bank kata bermakna)
 
+## Peran TAHAP 4 — LEKSIKON BANK · gerbang `alat/uji_tahap4.py` ✅ 3/3 (2026-12-13)
+
+Pada alur mesin, lapisan ini dipakai di **TAHAP 4 [lookup kaskade bukti]**:
+baris Arti `01` = sumber kebenaran lookup; `mesin/` kandidat hanya utk kata TANPA arti bank
+
+| Properti gerbang | Hasil | Yang dijaga |
+|---|---|---|
+| **P1 BANK MENANG** | 5/5 | arti bank [terpercaya] mengalahkan kandidat/lemma sampah — kasus nyata: `абсолютно`->'mutlak' bukan kandidat 'meninggal'; `건설하다`->'membangun' bukan lemma 'pembangunan' |
+| **P2 TANPA FABRIKASI** | 6/6 | kata tak dikenal jatuh ke romanisasi / sub-kata sah — **tak pernah menerjemahkan karangan** |
+| **P3 HOMOGRAF** | 3/3 | label + arti bank -> diterjemahkan ['เขา'->dia] · label tanpa arti -> romanisasi ['สมชาย'->som chai] · bukan label -> lookup biasa |
+
+> Jalankan: `python alat/uji_tahap4.py`. Hierarki bukti penuh:
+> **arti kurasi > glosa-persis > kandidat-POS > kandidat > romanisasi** —
+> bank selalu menang atas kandidat; kandidat hanya utk kata tanpa arti bank
+> [115.403 baris tumpang-tindih sudah dibersihkan atas dasar ini].
+
+
 ## Peran TAHAP 2 — LEKSIKON · gerbang `alat/uji_tahap2.py` ✅ 14/14 (2026-12-13, diulang pasca-panen kamus luar)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 2 [tokenisasi & tameng]**:
