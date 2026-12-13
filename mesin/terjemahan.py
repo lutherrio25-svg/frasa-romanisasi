@@ -859,7 +859,7 @@ def tokenisasi(kode, teks):
     i = 0
     while i < len(teks):
         cocok = None
-        for L in range(min(24, len(teks) - i), 0, -1):
+        for L in range(min(64, len(teks) - i), 0, -1):   # nama panjang utuh
             if norm(teks[i:i + L]) in lab:
                 # tolak fragmen DI DALAM suku kata: 'นคร' di 'ในครัว' / 'ปท'
                 # di 'ไปที่' [diikuti tanda kombinasi = bukan batas kata]
