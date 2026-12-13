@@ -1,23 +1,21 @@
 {"kata": "\"muiriel\"", "pilihan": ["muiriel"]}
 {"kata": "facebook", "pilihan": ["punya"]}
+{"kata": "กบ", "pilihan": ["setelah"]}
 {"kata": "กระดาษ", "pilihan": ["kertas"]}
-{"kata": "กระหายน้ำ", "pilihan": ["haus"]}
 {"kata": "กระโดด", "pilihan": ["loncat"]}
 {"kata": "กรุณา", "pilihan": ["silakan"]}
 {"kata": "กลับบ้าน", "pilihan": ["pulang"]}
 {"kata": "กลับมา", "pilihan": ["kembali", "akan"]}
-{"kata": "กลัว", "pilihan": ["takut"]}
 {"kata": "กล่อง", "pilihan": ["kotak"]}
 {"kata": "กล่าว", "pilihan": ["selamat"]}
 {"kata": "กล้วย", "pilihan": ["pisang"]}
 {"kata": "กล้าหาญ", "pilihan": ["berani"]}
 {"kata": "กว่า", "pilihan": ["lebih"]}
 {"kata": "กังวล", "pilihan": ["khawatir"]}
-{"kata": "กัน", "pilihan": ["mari", "kita", "coba"]}
 {"kata": "กันและกัน", "pilihan": ["dan"]}
-{"kata": "การแข่งขัน", "pilihan": ["pertandingan"]}
 {"kata": "การแสดง", "pilihan": ["acara"]}
 {"kata": "กำลังจะ", "pilihan": ["akan"]}
+{"kata": "กิ", "pilihan": ["terlalu", "banyak", "makan"]}
 {"kata": "กิน", "pilihan": ["makan"]}
 {"kata": "กีฬา", "pilihan": ["yang"]}
 {"kata": "ก่อให้เกิด", "pilihan": ["menyebabkan"]}
@@ -29,7 +27,6 @@
 {"kata": "ขอบคุณ", "pilihan": ["makasih"]}
 {"kata": "ขออนุญาต", "pilihan": ["permisi"]}
 {"kata": "ขอโทษ", "pilihan": ["maaf", "saya", "jam", "berapa", "sekarang"]}
-{"kata": "ขั้วโลกเหนือ", "pilihan": ["utara"]}
 {"kata": "ขี้เกียจ", "pilihan": ["malas"]}
 {"kata": "ข้ามถนน", "pilihan": ["jalan"]}
 {"kata": "คณิตศาสตร์", "pilihan": ["matematika"]}
@@ -38,9 +35,7 @@
 {"kata": "ครู", "pilihan": ["seorang", "guru"]}
 {"kata": "ควร", "pilihan": ["dan"]}
 {"kata": "ควรจะ", "pilihan": ["harus"]}
-{"kata": "ความจริง", "pilihan": ["tahu"]}
 {"kata": "ความดันโลหิต", "pilihan": ["darah"]}
-{"kata": "ความยากจน", "pilihan": ["dengan"]}
 {"kata": "คิด", "pilihan": ["yang", "aku"]}
 {"kata": "คิดถึง", "pilihan": ["rindu"]}
 {"kata": "คือ", "pilihan": ["adalah"]}
@@ -48,71 +43,66 @@
 {"kata": "ค่ะ", "pilihan": ["permisi"]}
 {"kata": "ง่าย", "pilihan": ["mudah"]}
 {"kata": "จบ", "pilihan": ["berakhir", "selesai"]}
-{"kata": "จะ", "pilihan": ["akan"]}
 {"kata": "จับ", "pilihan": ["tangkap"]}
 {"kata": "จาก", "pilihan": ["dari"]}
 {"kata": "จิตวิญญาณ", "pilihan": ["dan"]}
+{"kata": "จีน", "pilihan": ["cina"]}
 {"kata": "จูบ", "pilihan": ["ciumlah"]}
 {"kata": "ฉลาด", "pilihan": ["sangat"]}
 {"kata": "ฉัน", "pilihan": ["aku", "saya"]}
 {"kata": "ชอบ", "pilihan": ["suka"]}
 {"kata": "ชายหาด", "pilihan": ["pantai"]}
-{"kata": "ชาวโลก", "pilihan": ["dunia"]}
-{"kata": "ชีววิทยา", "pilihan": ["biologi"]}
-{"kata": "ชีวิต", "pilihan": ["hidup"]}
 {"kata": "ชื่อ", "pilihan": ["kamu", "nama", "siapa"]}
 {"kata": "ช็อคโกแลต", "pilihan": ["cokelat"]}
 {"kata": "ช่วย", "pilihan": ["membantu", "tolong"]}
-{"kata": "ช่าง", "pilihan": ["itu"]}
 {"kata": "ช้า", "pilihan": ["pelan"]}
-{"kata": "ซาน", "pilihan": ["sinterklas"]}
 {"kata": "ซีด", "pilihan": ["sangat"]}
 {"kata": "ซื้อ", "pilihan": ["membeli"]}
 {"kata": "ญี่ปุ่น", "pilihan": ["jepang"]}
+{"kata": "ดอกไม้", "pilihan": ["menyirami"]}
 {"kata": "ดัง", "pilihan": ["lebih"]}
+{"kata": "ดาราศาสตร์", "pilihan": ["dengan"]}
 {"kata": "ดำ", "pilihan": ["hitam"]}
-{"kata": "ดี", "pilihan": ["baik", "berbudi"]}
-{"kata": "ดีกว่า", "pilihan": ["yang"]}
+{"kata": "ดี", "pilihan": ["baik"]}
 {"kata": "ดื่ม", "pilihan": ["minum"]}
 {"kata": "ดู", "pilihan": ["terlihat"]}
 {"kata": "ด้วย", "pilihan": ["dan"]}
-{"kata": "ตก", "pilihan": ["jatuh", "berhenti"]}
+{"kata": "ตก", "pilihan": ["berhenti"]}
 {"kata": "ตอนนี้", "pilihan": ["sekarang", "jam", "berapa", "maaf"]}
 {"kata": "ตอนบ่าย", "pilihan": ["siang"]}
 {"kata": "ตอนเย็น", "pilihan": ["malam"]}
 {"kata": "ตัว", "pilihan": ["kucing"]}
+{"kata": "ตา", "pilihan": ["anak"]}
 {"kata": "ตาย", "pilihan": ["mati", "meninggal"]}
 {"kata": "ตื่น", "pilihan": ["bangunlah", "yang"]}
 {"kata": "ตื่นนอน", "pilihan": ["waktunya"]}
 {"kata": "ต่อ", "pilihan": ["dan"]}
 {"kata": "ต่อกัน", "pilihan": ["dan"]}
-{"kata": "ต่อต้าน", "pilihan": ["kemiskinan"]}
 {"kata": "ต่อไป", "pilihan": ["membaca"]}
 {"kata": "ต้อง", "pilihan": ["harus", "saya"]}
 {"kata": "ต้องการ", "pilihan": ["ingin"]}
-{"kata": "ต้า", "pilihan": ["tinggal"]}
 {"kata": "ถูกจับ", "pilihan": ["ditangkap"]}
 {"kata": "ถูกต้อง", "pilihan": ["waktunya"]}
 {"kata": "ถูกเผง", "pilihan": ["tepat"]}
 {"kata": "ถ้า", "pilihan": ["kamu", "aku"]}
 {"kata": "ทอม", "pilihan": ["tom"]}
-{"kata": "ทั้ง", "pilihan": ["dan", "hak"]}
+{"kata": "ทัด", "pilihan": ["baris"]}
+{"kata": "ทั้ง", "pilihan": ["dan"]}
 {"kata": "ทั้งหลาย", "pilihan": ["dan"]}
-{"kata": "ทาง", "pilihan": ["ke", "di"]}
+{"kata": "ทาง", "pilihan": ["ke"]}
 {"kata": "ทาน", "pilihan": ["sudah"]}
-{"kata": "ทำงาน", "pilihan": ["bekerja", "di"]}
+{"kata": "ทำงาน", "pilihan": ["bekerja"]}
 {"kata": "ทำไม", "pilihan": ["kenapa"]}
 {"kata": "ทีวี", "pilihan": ["tv", "aku"]}
 {"kata": "ที่นี่", "pilihan": ["sini", "di"]}
 {"kata": "ที่สุด", "pilihan": ["tinggi"]}
 {"kata": "ที่สูง", "pilihan": ["paling", "gunung"]}
-{"kata": "ที่แล้ว", "pilihan": ["lalu"]}
 {"kata": "ที่ไหน", "pilihan": ["mana", "di"]}
+{"kata": "ทุ", "pilihan": ["tiap"]}
 {"kata": "ทุกอย่าง", "pilihan": ["baik"]}
+{"kata": "ท่วม", "pilihan": ["adalah"]}
 {"kata": "นก", "pilihan": ["burung"]}
-{"kata": "นม", "pilihan": ["susu"]}
 {"kata": "นอน", "pilihan": ["tidur", "harus"]}
-{"kata": "นักแสดง", "pilihan": ["aktor"]}
 {"kata": "นั่ง", "pilihan": ["duduk", "boleh", "di", "sini"]}
 {"kata": "นั่น", "pilihan": ["itu"]}
 {"kata": "นั้น", "pilihan": ["itu"]}
@@ -126,22 +116,21 @@
 {"kata": "น้องชาย", "pilihan": ["adik"]}
 {"kata": "บทกวี", "pilihan": ["puisi"]}
 {"kata": "บน", "pilihan": ["di"]}
-{"kata": "บริษัท", "pilihan": ["perusahaan"]}
+{"kata": "บริษัท", "pilihan": ["sebuah", "perusahaan"]}
 {"kata": "บริสุทธิ์", "pilihan": ["segar"]}
 {"kata": "บอส", "pilihan": ["bos"]}
 {"kata": "บอสตัน", "pilihan": ["boston"]}
 {"kata": "บางอย่าง", "pilihan": ["sesuatu"]}
 {"kata": "บิน", "pilihan": ["terbang"]}
 {"kata": "บ้า", "pilihan": ["gila"]}
-{"kata": "บ้าง", "pilihan": ["apa"]}
 {"kata": "บ้าน", "pilihan": ["rumah"]}
 {"kata": "ปกป้อง", "pilihan": ["yang"]}
 {"kata": "ปฏิบัติ", "pilihan": ["dan"]}
 {"kata": "ปฏิเสธ", "pilihan": ["tidak"]}
-{"kata": "ประตู", "pilihan": ["pintu", "pintunya"]}
+{"kata": "ประตู", "pilihan": ["pintunya", "pintu", "kunci"]}
 {"kata": "ประสาท", "pilihan": ["dan"]}
 {"kata": "ประสิทธิ", "pilihan": ["dan"]}
-{"kata": "ประเทศ", "pilihan": ["negara", "thailand"]}
+{"kata": "ประเทศ", "pilihan": ["thailand", "bahasa"]}
 {"kata": "ปวดท้อง", "pilihan": ["sakit"]}
 {"kata": "ปี", "pilihan": ["tahun"]}
 {"kata": "ป่วย", "pilihan": ["sakit"]}
@@ -150,53 +139,49 @@
 {"kata": "ผม", "pilihan": ["saya"]}
 {"kata": "ผลิต", "pilihan": ["dibuat"]}
 {"kata": "ผิด", "pilihan": ["salah"]}
-{"kata": "ผิดพลาด", "pilihan": ["melakukan"]}
 {"kata": "ผีสิง", "pilihan": ["berhantu"]}
 {"kata": "ผู้ชาย", "pilihan": ["laki"]}
 {"kata": "ฝน", "pilihan": ["menunggu"]}
 {"kata": "ฝนตก", "pilihan": ["hujan"]}
 {"kata": "ฝรั่งเศส", "pilihan": ["prancis"]}
 {"kata": "ฝัน", "pilihan": ["bermimpi"]}
-{"kata": "พระเจ้า", "pilihan": ["hanya"]}
 {"kata": "พรุ่งนี้", "pilihan": ["besok"]}
 {"kata": "พร้อม", "pilihan": ["apakah"]}
-{"kata": "พวกเขา", "pilihan": ["mereka"]}
+{"kata": "พวก", "pilihan": ["mereka"]}
 {"kata": "พวกเรา", "pilihan": ["kami"]}
 {"kata": "พอ", "pilihan": ["cukup"]}
-{"kata": "พอแล้ว", "pilihan": ["sudah"]}
 {"kata": "พักผ่อน", "pilihan": ["santai"]}
 {"kata": "พี่", "pilihan": ["dan"]}
-{"kata": "พี่สาว", "pilihan": ["kakak"]}
 {"kata": "พูดความจริง", "pilihan": ["mengatakan"]}
 {"kata": "พูดถึง", "pilihan": ["sedang"]}
 {"kata": "พ่อ", "pilihan": ["ayah"]}
 {"kata": "ฟัง", "pilihan": ["dengar", "mendengarkan", "dengarkan"]}
+{"kata": "ภัยธรรมชาติ", "pilihan": ["alam"]}
 {"kata": "ภาษา", "pilihan": ["bahasa"]}
-{"kata": "ภาษาจีน", "pilihan": ["bahasa"]}
-{"kata": "ภาษาต่างประเทศ", "pilihan": ["dengan"]}
-{"kata": "ภาษาอังกฤษ", "pilihan": ["berbahasa", "inggris", "berbicara"]}
-{"kata": "ภาษาไทย", "pilihan": ["bahasa"]}
 {"kata": "ภูเขา", "pilihan": ["gunung"]}
 {"kata": "มนุษย์", "pilihan": ["dan"]}
 {"kata": "มองหา", "pilihan": ["sedang"]}
 {"kata": "มอบ", "pilihan": ["dan"]}
 {"kata": "มาก", "pilihan": ["sangat"]}
-{"kata": "มากเกินไป", "pilihan": ["terlalu", "banyak", "makan"]}
-{"kata": "มาจาก", "pilihan": ["dari", "berasal"]}
+{"kata": "มาจาก", "pilihan": ["berasal"]}
 {"kata": "มาถึง", "pilihan": ["anda"]}
 {"kata": "มีความสุข", "pilihan": ["senang"]}
 {"kata": "มีปัญหา", "pilihan": ["masalah", "ada"]}
 {"kata": "มีเงิน", "pilihan": ["punya", "uang"]}
+{"kata": "มือ", "pilihan": ["jangkauan"]}
 {"kata": "มโนธรรม", "pilihan": ["dan"]}
 {"kata": "ยอดเขา", "pilihan": ["gunung"]}
 {"kata": "ยอดเยี่ยม", "pilihan": ["luar"]}
 {"kata": "ยอมแพ้", "pilihan": ["menyerah"]}
+{"kata": "ยา", "pilihan": ["semua"]}
 {"kata": "ยาก", "pilihan": ["melakukan"]}
 {"kata": "ยิ้ม", "pilihan": ["tersenyum"]}
+{"kata": "รด", "pilihan": ["sudah"]}
 {"kata": "รถ", "pilihan": ["mobil"]}
 {"kata": "รถเมล์", "pilihan": ["bis"]}
 {"kata": "รถโดยสารประจำทาง", "pilihan": ["sekolah"]}
 {"kata": "รถไฟ", "pilihan": ["kereta", "akan"]}
+{"kata": "รร", "pilihan": ["satu"]}
 {"kata": "รวดเร็ว", "pilihan": ["cepat"]}
 {"kata": "รวย", "pilihan": ["kaya"]}
 {"kata": "รหัสผ่าน", "pilihan": ["passwordnya"]}
@@ -222,34 +207,32 @@
 {"kata": "วันนี้", "pilihan": ["hari"]}
 {"kata": "วันอาทิตย์", "pilihan": ["hari"]}
 {"kata": "วันเกิด", "pilihan": ["hari", "ulang"]}
-{"kata": "วิทยาศาสตร์", "pilihan": ["anti"]}
+{"kata": "วิ", "pilihan": ["hidup"]}
 {"kata": "วิ่ง", "pilihan": ["berlari", "lari"]}
-{"kata": "ว่ายน้ำ", "pilihan": ["berenang"]}
-{"kata": "ศักดิ์ศรี", "pilihan": ["dan", "hak"]}
+{"kata": "ว่าย", "pilihan": ["orang", "berenang"]}
+{"kata": "ศักดิ์ศรี", "pilihan": ["dan"]}
 {"kata": "ศิลปะ", "pilihan": ["seni"]}
 {"kata": "สงบสุข", "pilihan": ["damai"]}
 {"kata": "สงสัย", "pilihan": ["meragukan"]}
-{"kata": "สนใจ", "pilihan": ["kalian", "dengan"]}
-{"kata": "สบายดี", "pilihan": ["baik"]}
+{"kata": "สนใจ", "pilihan": ["tertarik", "dengan"]}
 {"kata": "สวย", "pilihan": ["cantik", "lebih"]}
-{"kata": "สวยงาม", "pilihan": ["indah"]}
-{"kata": "สวัสดี", "pilihan": ["halo", "selamat", "hai"]}
+{"kata": "สวัสดี", "pilihan": ["selamat", "halo", "hai"]}
 {"kata": "สอง", "pilihan": ["dua"]}
-{"kata": "สอน", "pilihan": ["mengajar"]}
 {"kata": "สัญญา", "pilihan": ["janji"]}
 {"kata": "สับสน", "pilihan": ["kebingungan"]}
-{"kata": "สัปดาห์", "pilihan": ["minggu"]}
-{"kata": "สายลับ", "pilihan": ["mata"]}
-{"kata": "สิทธิ", "pilihan": ["dan", "sama"]}
+{"kata": "สาย", "pilihan": ["pandangan"]}
+{"kata": "สิทธิ", "pilihan": ["dan"]}
 {"kata": "สิทธิ์", "pilihan": ["dan"]}
+{"kata": "สี", "pilihan": ["biru"]}
 {"kata": "สีเหลือง", "pilihan": ["kuning"]}
 {"kata": "สี่", "pilihan": ["empat"]}
 {"kata": "สูง", "pilihan": ["tinggi", "lebih"]}
 {"kata": "ส่วนลด", "pilihan": ["meminta"]}
 {"kata": "ส้ม", "pilihan": ["jeruk"]}
+{"kata": "หนัก", "pilihan": ["berat"]}
 {"kata": "หนังสือ", "pilihan": ["buku"]}
 {"kata": "หน้า", "pilihan": ["halaman"]}
-{"kata": "หมด", "pilihan": ["kehabisan", "kesalahan"]}
+{"kata": "หมด", "pilihan": ["kehabisan"]}
 {"kata": "หมายความว่า", "pilihan": ["apa"]}
 {"kata": "หมายถึง", "pilihan": ["yang"]}
 {"kata": "หยุด", "pilihan": ["hentikan", "hujannya", "berhentilah"]}
@@ -262,34 +245,35 @@
 {"kata": "หัวหน้า", "pilihan": ["bos"]}
 {"kata": "หา", "pilihan": ["aku"]}
 {"kata": "หิว", "pilihan": ["lapar", "apa", "aku", "sangat"]}
-{"kata": "ห้อง", "pilihan": ["mandi"]}
+{"kata": "ห่าง", "pilihan": ["obatan"]}
 {"kata": "ห้องครัว", "pilihan": ["dapur"]}
-{"kata": "ห้องน้ำ", "pilihan": ["dua"]}
 {"kata": "อยาก", "pilihan": ["ingin"]}
 {"kata": "อย่า", "pilihan": ["jangan"]}
-{"kata": "อย่าง", "pilihan": ["dalam"]}
 {"kata": "อย่างนั้น", "pilihan": ["itu"]}
 {"kata": "อะไร", "pilihan": ["apa"]}
+{"kata": "อังกฤษ", "pilihan": ["inggris"]}
 {"kata": "อากาศ", "pilihan": ["udara"]}
 {"kata": "อายุ", "pilihan": ["tahun"]}
 {"kata": "อาหาร", "pilihan": ["makanan"]}
 {"kata": "อาหารเช้า", "pilihan": ["makan"]}
-{"kata": "อาหารเย็น", "pilihan": ["malam"]}
 {"kata": "อิสระ", "pilihan": ["dan"]}
 {"kata": "อีกครั้ง", "pilihan": ["lagi"]}
 {"kata": "อีกต่อไป", "pilihan": ["lagi"]}
-{"kata": "อเมริกา", "pilihan": ["amerika"]}
 {"kata": "อ่าน", "pilihan": ["membaca"]}
 {"kata": "อ่านหนังสือ", "pilihan": ["sudah"]}
+{"kata": "าก", "pilihan": ["banyak"]}
 {"kata": "เกลียด", "pilihan": ["benci"]}
+{"kata": "เกาะ", "pilihan": ["pulau"]}
 {"kata": "เกิด", "pilihan": ["dan"]}
 {"kata": "เกิดขึ้น", "pilihan": ["terjadi"]}
+{"kata": "เกินไป", "pilihan": ["terlalu", "banyak", "makan"]}
 {"kata": "เกียรติ", "pilihan": ["dan"]}
 {"kata": "เกี่ยวกับ", "pilihan": ["sedang"]}
 {"kata": "เกือบ", "pilihan": ["hampir"]}
+{"kata": "เก็บ", "pilihan": ["jauhkan"]}
 {"kata": "เก้า", "pilihan": ["sembilan"]}
-{"kata": "เก้าอี้", "pilihan": ["kursi"]}
 {"kata": "เขา", "pilihan": ["dia"]}
+{"kata": "เขียน", "pilihan": ["tulislah"]}
 {"kata": "เข้า", "pilihan": ["bisa"]}
 {"kata": "เข้ามา", "pilihan": ["masuk"]}
 {"kata": "เข้าใจ", "pilihan": ["mengerti", "paham"]}
@@ -299,28 +283,25 @@
 {"kata": "เดอะ", "pilihan": ["new"]}
 {"kata": "เดิน", "pilihan": ["berjalan"]}
 {"kata": "เด็ก", "pilihan": ["anak", "muda"]}
-{"kata": "เทนนิส", "pilihan": ["tenis"]}
-{"kata": "เท่านั้น", "pilihan": ["tuhan"]}
-{"kata": "เท่าเทียมกัน", "pilihan": ["dan"]}
-{"kata": "เท่าไหร่", "pilihan": ["berapa"]}
+{"kata": "เทียม", "pilihan": ["dan"]}
 {"kata": "เธอ", "pilihan": ["dia"]}
 {"kata": "เนื้อ", "pilihan": ["daging"]}
 {"kata": "เบื่อ", "pilihan": ["bosan"]}
 {"kata": "เปลี่ยนไป", "pilihan": ["sama"]}
-{"kata": "เปิด", "pilihan": ["membuka", "tidak"]}
+{"kata": "เปิด", "pilihan": ["tidak"]}
 {"kata": "เปียโน", "pilihan": ["memiliki"]}
-{"kata": "เป็น", "pilihan": ["adalah"]}
 {"kata": "เป็นลม", "pilihan": ["pingsan"]}
 {"kata": "เป็นไปไม่ได้", "pilihan": ["tidak"]}
 {"kata": "เพราะอะไร", "pilihan": ["membuatmu"]}
 {"kata": "เพลีย", "pilihan": ["lelah"]}
 {"kata": "เมือง", "pilihan": ["suka"]}
-{"kata": "เมื่อ", "pilihan": ["sedang", "mandarin"]}
+{"kata": "เมื่อ", "pilihan": ["sedang"]}
 {"kata": "เมื่อวาน", "pilihan": ["kemarin"]}
 {"kata": "เมื่อไหร่", "pilihan": ["kapan"]}
+{"kata": "เย็น", "pilihan": ["dingin"]}
 {"kata": "เรา", "pilihan": ["kami"]}
-{"kata": "เริ่ม", "pilihan": ["mulai", "segera"]}
-{"kata": "เรียน", "pilihan": ["belajar"]}
+{"kata": "เริ่ม", "pilihan": ["segera", "mulai"]}
+{"kata": "เรียน", "pilihan": ["belajar", "aku"]}
 {"kata": "เรื่องไร้สาระ", "pilihan": ["omong"]}
 {"kata": "เร็ว", "pilihan": ["akan"]}
 {"kata": "เลย", "pilihan": ["sekali"]}
@@ -331,7 +312,7 @@
 {"kata": "เศร้า", "pilihan": ["sedih"]}
 {"kata": "เสมอ", "pilihan": ["selalu", "pintunya"]}
 {"kata": "เสรี", "pilihan": ["dan"]}
-{"kata": "เสร็จ", "pilihan": ["buku"]}
+{"kata": "เสร็จ", "pilihan": ["buku", "bunga"]}
 {"kata": "เสือ", "pilihan": ["macan"]}
 {"kata": "เส้น", "pilihan": ["ini"]}
 {"kata": "เหตุผล", "pilihan": ["dan"]}
@@ -345,12 +326,11 @@
 {"kata": "เฮ้", "pilihan": ["hei"]}
 {"kata": "แก่", "pilihan": ["berikan"]}
 {"kata": "แข็ง", "pilihan": ["jangan"]}
-{"kata": "แตงโม", "pilihan": ["semangka"]}
 {"kata": "แต่", "pilihan": ["berbicara"]}
-{"kata": "แน่นอน", "pilihan": ["jelas", "tentu"]}
+{"kata": "แน่นอน", "pilihan": ["tentu"]}
 {"kata": "แน่ใจ", "pilihan": ["yakin"]}
-{"kata": "แบบ", "pilihan": ["bisa"]}
 {"kata": "แปล", "pilihan": ["menerjemahkan"]}
+{"kata": "แผ่นดิน", "pilihan": ["gempa"]}
 {"kata": "แพ้", "pilihan": ["kalah"]}
 {"kata": "แมรี่", "pilihan": ["mary"]}
 {"kata": "แมว", "pilihan": ["kucing", "dua"]}
@@ -372,16 +352,17 @@
 {"kata": "ใคร", "pilihan": ["yang", "siapa"]}
 {"kata": "ใช่ไหม", "pilihan": ["bukan"]}
 {"kata": "ใช้", "pilihan": ["kau"]}
-{"kata": "ใช้ชีวิต", "pilihan": ["tidak"]}
 {"kata": "ใบไม้", "pilihan": ["daun"]}
 {"kata": "ไก่", "pilihan": ["ayam"]}
 {"kata": "ได้ยิน", "pilihan": ["mendengar"]}
 {"kata": "ได้รับ", "pilihan": ["dan"]}
 {"kata": "ได้เวลา", "pilihan": ["sudah"]}
 {"kata": "ไทมส์", "pilihan": ["times"]}
-{"kata": "ไทย", "pilihan": ["thailand", "bahasa"]}
+{"kata": "ไทย", "pilihan": ["bahasa", "thailand"]}
 {"kata": "ไป", "pilihan": ["pergi"]}
 {"kata": "ไม่", "pilihan": ["tidak"]}
 {"kata": "ไม่ต้อง", "pilihan": ["jangan"]}
 {"kata": "ไวน์", "pilihan": ["suka"]}
 {"kata": "ไหน", "pilihan": ["mana"]}
+{"kata": "ไหร่", "pilihan": ["berapa"]}
+{"kata": "ไหว", "pilihan": ["bumi"]}

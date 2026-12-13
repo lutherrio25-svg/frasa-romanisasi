@@ -884,7 +884,6 @@
 {"kata": "птицы", "pilihan": ["burung"]}
 {"kata": "пусто", "pilihan": ["kosong"]}
 {"kata": "пустой", "pilihan": ["kosong"]}
-{"kata": "пуэрто", "pilihan": ["puerto"]}
 {"kata": "пью", "pilihan": ["minum", "aku", "hanya"]}
 {"kata": "пьют", "pilihan": ["minum", "diminum", "apa"]}
 {"kata": "пьём", "pilihan": ["minum"]}
@@ -910,7 +909,6 @@
 {"kata": "ребёнок", "pilihan": ["anak"]}
 {"kata": "рекомендую", "pilihan": ["merekomendasikan"]}
 {"kata": "риге", "pilihan": ["riga"]}
-{"kata": "рико", "pilihan": ["riko"]}
 {"kata": "рис", "pilihan": ["nasi", "makan"]}
 {"kata": "риса", "pilihan": ["nasi"]}
 {"kata": "робот", "pilihan": ["robot"]}
@@ -1049,7 +1047,7 @@
 {"kata": "стола", "pilihan": ["jatuh", "meja", "mejanya"]}
 {"kata": "столе", "pilihan": ["di", "atas", "meja"]}
 {"kata": "стоят", "pilihan": ["harga"]}
-{"kata": "страна", "pilihan": ["negara", "ini"]}
+{"kata": "страна", "pilihan": ["ini", "negara"]}
 {"kata": "страны", "pilihan": ["memiliki"]}
 {"kata": "студент", "pilihan": ["pelajar"]}
 {"kata": "стул", "pilihan": ["mana"]}
