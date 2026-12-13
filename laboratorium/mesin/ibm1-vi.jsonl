@@ -48,7 +48,7 @@
 {"kata": "bước", "pilihan": ["napas", "bosnya"], "skor": [0.071, 0.071]}
 {"kata": "bướm", "pilihan": ["kupu", "ulat", "berubah", "eh"], "skor": [0.499, 0.497, 0.248, 0.067]}
 {"kata": "bạn", "pilihan": ["barumu", "teman", "tatoeba", "anda"], "skor": [0.988, 0.985, 0.939, 0.812]}
-{"kata": "bản", "pilihan": ["kendalikan", "dirimu", "april", "ajaran"], "skor": [0.2, 0.2, 0.091, 0.091]}
+{"kata": "bản", "pilihan": ["kendalikan", "dirimu", "buaya", "bangkai"], "skor": [0.2, 0.2, 0.062, 0.062]}
 {"kata": "bảng", "pilihan": ["pound"], "skor": [0.091]}
 {"kata": "bảo", "pilihan": ["tidakkah", "mengatakan", "melindungimu", "berusaha"], "skor": [0.2, 0.167, 0.1, 0.1]}
 {"kata": "bầu", "pilihan": ["mengangkat", "ketua", "terkian", "berkerlapan"], "skor": [0.125, 0.125, 0.077, 0.077]}
@@ -68,7 +68,7 @@
 {"kata": "ca", "pilihan": ["penyanyi"], "skor": [0.2]}
 {"kata": "cai", "pilihan": ["putus", "parah", "obat", "muncul"], "skor": [0.091, 0.091, 0.091, 0.091]}
 {"kata": "cam", "pilihan": ["pernahkah", "memeras", "jeruk"], "skor": [0.143, 0.143, 0.143]}
-{"kata": "cao", "pilihan": ["york", "tinggi", "new", "tertinggi"], "skor": [0.111, 0.111, 0.111, 0.077]}
+{"kata": "cao", "pilihan": ["york", "tinggi", "new", "tertinggi"], "skor": [0.125, 0.125, 0.125, 0.077]}
 {"kata": "care", "pilihan": ["amat", "bodoh"], "skor": [0.084, 0.074]}
 {"kata": "cha", "pilihan": ["ayahku"], "skor": [0.167]}
 {"kata": "chi", "pilihan": ["lanjut", "informasi", "halaman", "sebesar"], "skor": [0.1, 0.1, 0.1, 0.077]}
@@ -141,7 +141,7 @@
 {"kata": "có", "pilihan": ["alah", "segalanya", "punya", "memiliki"], "skor": [0.988, 0.911, 0.801, 0.792]}
 {"kata": "cô", "pilihan": ["pura", "ia", "mendengkur", "itulah"], "skor": [0.908, 0.629, 0.496, 0.496]}
 {"kata": "côn", "pilihan": ["serangga", "nyamuk"], "skor": [0.25, 0.25]}
-{"kata": "công", "pilihan": ["serang", "memang", "selesaikan", "samsung"], "skor": [0.5, 0.5, 0.143, 0.143]}
+{"kata": "công", "pilihan": ["serang", "memang", "samsung", "perusahaan"], "skor": [0.5, 0.5, 0.167, 0.167]}
 {"kata": "cùng", "pilihan": ["akhirnya", "sekelas", "bersamamu", "smp"], "skor": [0.331, 0.167, 0.167, 0.165]}
 {"kata": "căn", "pilihan": ["ruangannya", "luas"], "skor": [0.167, 0.083]}
 {"kata": "cũng", "pilihan": ["juga", "terserah", "menjelaskannya", "diretas"], "skor": [0.983, 0.333, 0.2, 0.167]}
@@ -253,7 +253,7 @@
 {"kata": "huýt", "pilihan": ["bersiul"], "skor": [0.25]}
 {"kata": "hy", "pilihan": ["menyukainya", "harap"], "skor": [0.2, 0.1]}
 {"kata": "hài", "pilihan": ["selera", "humor"], "skor": [0.167, 0.167]}
-{"kata": "hàn", "pilihan": ["samsung", "perusahaan", "korea"], "skor": [0.143, 0.143, 0.143]}
+{"kata": "hàn quốc", "pilihan": ["samsung", "perusahaan", "korea"], "skor": [0.167, 0.167, 0.167]}
 {"kata": "hàng", "pilihan": ["toko", "murah"], "skor": [0.496, 0.111]}
 {"kata": "hành", "pilihan": ["terbaik", "mengganggumu", "agar"], "skor": [0.111, 0.111, 0.111]}
 {"kata": "hào", "pilihan": ["harusnya", "bangga"], "skor": [0.167, 0.167]}
@@ -350,7 +350,7 @@
 {"kata": "kếp", "pilihan": ["dadar"], "skor": [0.125]}
 {"kata": "kể", "pilihan": ["minogue", "kylie"], "skor": [0.077, 0.077]}
 {"kata": "kịch", "pilihan": ["kabuki"], "skor": [0.167]}
-{"kata": "kỳ", "pilihan": ["april", "ajaran"], "skor": [0.091, 0.091]}
+{"kata": "kỳ", "pilihan": ["april", "ajaran"], "skor": [0.1, 0.1]}
 {"kata": "la", "pilihan": ["beserakan", "sebesar", "sang", "pengeluaran"], "skor": [0.143, 0.077, 0.077, 0.077]}
 {"kata": "lai", "pilihan": ["terbitlah", "terang", "gelap", "malaysia"], "skor": [0.25, 0.25, 0.125, 0.066]}
 {"kata": "linux", "pilihan": ["linux", "diretas"], "skor": [0.979, 0.167]}
@@ -461,17 +461,17 @@
 {"kata": "mọt", "pilihan": ["kutu"], "skor": [0.167]}
 {"kata": "mối", "pilihan": ["pertamaku", "dialah"], "skor": [0.125, 0.125]}
 {"kata": "một", "pilihan": ["satu", "menerima", "sendirian", "seekor"], "skor": [0.686, 0.497, 0.497, 0.496]}
-{"kata": "mới", "pilihan": ["baru", "gambar", "rumahmu", "april"], "skor": [0.486, 0.262, 0.167, 0.091]}
+{"kata": "mới", "pilihan": ["baru", "gambar", "rumahmu", "april"], "skor": [0.486, 0.262, 0.167, 0.1]}
 {"kata": "mở", "pilihan": ["membuka", "terbuka", "membiarkan", "jendela"], "skor": [0.979, 0.498, 0.25, 0.2]}
 {"kata": "mục", "pilihan": ["menyimpan", "folder", "filenya"], "skor": [0.111, 0.111, 0.111]}
 {"kata": "mức", "pilihan": ["sebesar", "sang", "pengeluaran", "membatasi"], "skor": [0.077, 0.077, 0.077, 0.077]}
 {"kata": "mừng", "pilihan": ["selamat", "natal", "wikikamus", "undian"], "skor": [0.387, 0.25, 0.2, 0.143]}
 {"kata": "mỹ", "pilihan": ["mendahului", "dikatakan"], "skor": [0.077, 0.077]}
-{"kata": "nam", "pilihan": ["selatan", "menghadap", "jendelanya", "tiên"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "nam", "pilihan": ["selatan", "menghadap", "jendelanya"], "skor": [0.167, 0.167, 0.167]}
 {"kata": "naoko", "pilihan": ["naoko"], "skor": [0.5]}
 {"kata": "nasa", "pilihan": ["nasa"], "skor": [0.199]}
 {"kata": "nay", "pilihan": ["malaikat"], "skor": [0.143]}
-{"kata": "new", "pilihan": ["york", "tinggi", "new"], "skor": [0.111, 0.111, 0.111]}
+{"kata": "new york", "pilihan": ["york", "tinggi", "new"], "skor": [0.125, 0.125, 0.125]}
 {"kata": "nga", "pilihan": ["rusia", "mengajari"], "skor": [0.781, 0.111]}
 {"kata": "nghe", "pilihan": ["dengar", "mendengar", "musik", "dengerin"], "skor": [0.5, 0.492, 0.484, 0.333]}
 {"kata": "nghiệp", "pilihan": ["lulus", "smp"], "skor": [0.318, 0.165]}
@@ -480,7 +480,7 @@
 {"kata": "nghệ", "pilihan": ["macam"], "skor": [0.125]}
 {"kata": "ngon", "pilihan": ["malam"], "skor": [0.056]}
 {"kata": "ngoài", "pilihan": ["keluar", "luar", "gelap", "langsung"], "skor": [0.331, 0.187, 0.1, 0.091]}
-{"kata": "ngoái", "pilihan": ["london"], "skor": [0.166]}
+{"kata": "ngoái", "pilihan": ["london"], "skor": [0.167]}
 {"kata": "ngoại", "pilihan": ["asing", "lainnya", "gunanya"], "skor": [0.329, 0.067, 0.067]}
 {"kata": "ngu", "pilihan": ["bodoh", "terbodoh", "kuucapkan"], "skor": [0.129, 0.1, 0.1]}
 {"kata": "ngày", "pilihan": ["sehari", "juni", "besok", "hari"], "skor": [0.998, 0.939, 0.498, 0.48]}
@@ -504,8 +504,8 @@
 {"kata": "nhau", "pilihan": ["berkelahi", "mengenal", "saling", "kurang"], "skor": [0.333, 0.333, 0.285, 0.1]}
 {"kata": "nhiên", "pilihan": ["jelas", "tentu", "saja"], "skor": [0.333, 0.25, 0.056]}
 {"kata": "nhiêu", "pilihan": ["harganya", "cincin", "harga", "apelnya"], "skor": [0.46, 0.247, 0.167, 0.167]}
-{"kata": "nhiều", "pilihan": ["banyak", "pr", "kukerjakan", "antardaerah"], "skor": [0.546, 0.143, 0.143, 0.125]}
-{"kata": "nhà", "pilihan": ["gedung", "pulang", "tinggallah", "bangunan"], "skor": [0.755, 0.632, 0.5, 0.492]}
+{"kata": "nhiều", "pilihan": ["banyak", "pr", "kukerjakan", "york"], "skor": [0.546, 0.143, 0.143, 0.125]}
+{"kata": "nhà", "pilihan": ["gedung", "pulang", "tinggallah", "bangunan"], "skor": [0.757, 0.632, 0.5, 0.492]}
 {"kata": "nhân", "pilihan": ["status", "perkawinanmu", "buaya", "bangkai"], "skor": [0.125, 0.125, 0.062, 0.062]}
 {"kata": "nhé", "pilihan": ["rahasia", "menjaga", "bisakah"], "skor": [0.2, 0.2, 0.067]}
 {"kata": "nhìn", "pilihan": ["sih", "ngeliatin", "loe", "apaan"], "skor": [0.2, 0.2, 0.2, 0.2]}
@@ -519,7 +519,8 @@
 {"kata": "nhẫn", "pilihan": ["cincin"], "skor": [0.247]}
 {"kata": "nhận", "pilihan": ["memang"], "skor": [0.5]}
 {"kata": "nhập", "pilihan": ["situlah", "dipijak", "dijunjung", "langit"], "skor": [0.25, 0.25, 0.25, 0.125]}
-{"kata": "nhật", "pilihan": ["jepang", "ulang", "tahunku", "tahunmu"], "skor": [0.927, 0.498, 0.331, 0.143]}
+{"kata": "nhật", "pilihan": ["jepang", "ulang", "tahunku", "tahunmu"], "skor": [0.835, 0.498, 0.331, 0.143]}
+{"kata": "nhật bản", "pilihan": ["april", "ajaran"], "skor": [0.1, 0.1]}
 {"kata": "nhắm", "pilihan": ["mulutmu", "matamu", "buka"], "skor": [0.143, 0.143, 0.143]}
 {"kata": "nhỉ", "pilihan": ["terampil", "koki"], "skor": [0.2, 0.2]}
 {"kata": "nhịn", "pilihan": ["puasa", "ramadan", "islam", "berpuasa"], "skor": [0.25, 0.111, 0.111, 0.111]}
@@ -538,7 +539,7 @@
 {"kata": "nóng", "pilihan": ["panas", "telurnya", "api"], "skor": [0.668, 0.25, 0.25]}
 {"kata": "núi", "pilihan": ["gunung"], "skor": [0.332]}
 {"kata": "nút", "pilihan": ["tombol", "tekan", "tombolnya", "menekan"], "skor": [0.333, 0.333, 0.091, 0.091]}
-{"kata": "năm", "pilihan": ["kabisat", "lima", "tahun", "enam"], "skor": [0.994, 0.758, 0.719, 0.47]}
+{"kata": "năm", "pilihan": ["kabisat", "lima", "tahun", "enam"], "skor": [0.994, 0.758, 0.7, 0.47]}
 {"kata": "năn", "pilihan": ["memaksa"], "skor": [0.25]}
 {"kata": "nĩa", "pilihan": ["garpu", "hilang"], "skor": [0.25, 0.125]}
 {"kata": "nơi", "pilihan": ["sinilah", "jauh", "tahukah"], "skor": [0.2, 0.167, 0.1]}
@@ -595,7 +596,7 @@
 {"kata": "quảng", "pilihan": ["iklan"], "skor": [0.2]}
 {"kata": "quấy", "pilihan": ["terbaik", "mengganggumu", "agar"], "skor": [0.111, 0.111, 0.111]}
 {"kata": "quần", "pilihan": ["tenis", "pasang", "jeans", "celana"], "skor": [0.2, 0.071, 0.071, 0.071]}
-{"kata": "quốc", "pilihan": ["sedunia", "samsung", "perusahaan", "korea"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "quốc", "pilihan": ["sedunia", "esperanto"], "skor": [0.143, 0.09]}
 {"kata": "ra", "pilihan": ["siapakah", "radium", "menemukan", "terjadi"], "skor": [0.988, 0.988, 0.827, 0.49]}
 {"kata": "ramadan", "pilihan": ["ramadan", "islam", "berpuasa"], "skor": [0.111, 0.111, 0.111]}
 {"kata": "rau", "pilihan": ["sayur"], "skor": [0.25]}
@@ -624,7 +625,7 @@
 {"kata": "rửa", "pilihan": ["cuci", "semuanya"], "skor": [0.333, 0.111]}
 {"kata": "sai", "pilihan": ["salah", "kesalahan"], "skor": [0.333, 0.167]}
 {"kata": "sami", "pilihan": ["sami"], "skor": [0.125]}
-{"kata": "samsung", "pilihan": ["samsung", "perusahaan", "korea"], "skor": [0.143, 0.143, 0.143]}
+{"kata": "samsung", "pilihan": ["samsung", "perusahaan", "korea"], "skor": [0.167, 0.167, 0.167]}
 {"kata": "sao", "pilihan": ["bintang", "mengapa", "kenapa", "terserah"], "skor": [0.876, 0.827, 0.766, 0.333]}
 {"kata": "sau", "pilihan": ["depan"], "skor": [0.166]}
 {"kata": "say", "pilihan": ["mabuk"], "skor": [0.989]}
@@ -683,8 +684,8 @@
 {"kata": "thuốc", "pilihan": ["merokok", "berhenti", "dilarang", "rokok"], "skor": [0.668, 0.454, 0.25, 0.166]}
 {"kata": "thuỷ", "pilihan": ["pecah", "mudah", "kaca"], "skor": [0.25, 0.25, 0.25]}
 {"kata": "thành", "pilihan": ["menjadi", "kota", "selesaikan", "pekerjaanmu"], "skor": [0.395, 0.188, 0.143, 0.143]}
-{"kata": "thái", "pilihan": ["thailand", "restoran", "nenek", "bersemangat"], "skor": [0.496, 0.329, 0.329, 0.329]}
-{"kata": "tháng", "pilihan": ["bulan", "pada", "oktober", "ramadan"], "skor": [0.644, 0.148, 0.125, 0.111]}
+{"kata": "thái", "pilihan": ["restoran", "nenek", "bersemangat", "terbitlah"], "skor": [0.329, 0.329, 0.329, 0.25]}
+{"kata": "tháng", "pilihan": ["bulan", "pada", "oktober", "ramadan"], "skor": [0.645, 0.149, 0.125, 0.111]}
 {"kata": "thân", "pilihan": ["kendalikan", "dirimu"], "skor": [0.2, 0.2]}
 {"kata": "thèm", "pilihan": ["amat", "bodoh"], "skor": [0.181, 0.102]}
 {"kata": "thêm", "pilihan": ["kehabisan", "minta", "dong", "bayar"], "skor": [0.143, 0.1, 0.1, 0.1]}
@@ -719,7 +720,7 @@
 {"kata": "tim", "pilihan": ["hatiku", "melelehkan", "penuh"], "skor": [0.494, 0.091, 0.056]}
 {"kata": "tin", "pilihan": ["percaya", "biasa", "luar", "membuatnya"], "skor": [0.885, 0.297, 0.288, 0.167]}
 {"kata": "tinh", "pilihan": ["simpanse", "pecah", "mudah", "kaca"], "skor": [0.992, 0.25, 0.25, 0.25]}
-{"kata": "tiên", "pilihan": ["tiên", "email"], "skor": [0.083, 0.077]}
+{"kata": "tiên", "pilihan": ["tiên", "email"], "skor": [0.091, 0.077]}
 {"kata": "tiêu", "pilihan": ["sebesar", "sang", "pengeluaran", "membatasi"], "skor": [0.077, 0.077, 0.077, 0.077]}
 {"kata": "tiếc", "pilihan": ["tetapi", "sayangnya"], "skor": [0.167, 0.143]}
 {"kata": "tiến", "pilihan": ["evolusi"], "skor": [0.125]}
@@ -773,7 +774,7 @@
 {"kata": "tuyệt", "pilihan": ["mengagumkan", "hebat", "langsung", "denganmu"], "skor": [0.499, 0.167, 0.091, 0.091]}
 {"kata": "tuần", "pilihan": ["minggu", "mandarin"], "skor": [0.472, 0.125]}
 {"kata": "tuổi", "pilihan": ["puluh", "umurnya", "berumur", "menabung"], "skor": [0.449, 0.333, 0.167, 0.166]}
-{"kata": "ty", "pilihan": ["samsung", "perusahaan", "pabrik", "memproduksi"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "ty", "pilihan": ["samsung", "perusahaan", "korea", "pabrik"], "skor": [0.167, 0.167, 0.167, 0.143]}
 {"kata": "tác", "pilihan": ["macam"], "skor": [0.125]}
 {"kata": "tám", "pilihan": ["delapan"], "skor": [0.091]}
 {"kata": "táo", "pilihan": ["apel", "kupaslah", "kilogram", "jus"], "skor": [0.999, 0.333, 0.2, 0.167]}
@@ -801,7 +802,7 @@
 {"kata": "tạp", "pilihan": ["rumit"], "skor": [0.2]}
 {"kata": "tấn", "pilihan": ["serang"], "skor": [0.5]}
 {"kata": "tất", "pilihan": ["tentu", "tombolnya", "menekan", "lainnya"], "skor": [0.25, 0.091, 0.091, 0.067]}
-{"kata": "tầng", "pilihan": ["york", "tinggi", "new"], "skor": [0.111, 0.111, 0.111]}
+{"kata": "tầng", "pilihan": ["york", "tinggi", "new"], "skor": [0.125, 0.125, 0.125]}
 {"kata": "tập", "pilihan": ["tekun", "pr", "kukerjakan", "koin"], "skor": [0.2, 0.143, 0.143, 0.091]}
 {"kata": "tế", "pilihan": ["sedunia", "esperanto"], "skor": [0.143, 0.09]}
 {"kata": "tệ", "pilihan": ["terburuk", "kulihat"], "skor": [0.077, 0.077]}
@@ -830,7 +831,7 @@
 {"kata": "viết", "pilihan": ["menulis", "surat", "suratnya", "javascript"], "skor": [0.874, 0.2, 0.143, 0.111]}
 {"kata": "việc", "pilihan": ["nasa", "bekerja", "selesaikan", "pekerjaanmu"], "skor": [0.199, 0.146, 0.143, 0.143]}
 {"kata": "viện", "pilihan": ["perpustakaan"], "skor": [0.245]}
-{"kata": "việt", "pilihan": ["vietnam", "tiên"], "skor": [0.331, 0.083]}
+{"kata": "việt nam", "pilihan": ["tiên"], "skor": [0.091]}
 {"kata": "voi", "pilihan": ["hambat", "dihambat", "badak", "paus"], "skor": [0.167, 0.167, 0.167, 0.143]}
 {"kata": "vtuber", "pilihan": ["vtuber"], "skor": [0.25]}
 {"kata": "vui", "pilihan": ["menyenangkan", "bahagia", "membuatnya", "berita"], "skor": [0.497, 0.249, 0.167, 0.167]}
@@ -897,7 +898,6 @@
 {"kata": "xỉu", "pilihan": ["pingsan"], "skor": [0.317]}
 {"kata": "xứng", "pilihan": ["mendapatkan", "layak", "kesempatan", "kedua"], "skor": [0.111, 0.111, 0.111, 0.056]}
 {"kata": "yamada", "pilihan": ["yamada"], "skor": [0.25]}
-{"kata": "york", "pilihan": ["york", "tinggi", "new"], "skor": [0.111, 0.111, 0.111]}
 {"kata": "you", "pilihan": ["sedikit", "php", "ibrani", "prancis"], "skor": [0.33, 0.33, 0.33, 0.063]}
 {"kata": "yumi", "pilihan": ["yumi"], "skor": [0.125]}
 {"kata": "yên", "pilihan": ["yen", "mencapai", "kerugian"], "skor": [0.331, 0.331, 0.331]}

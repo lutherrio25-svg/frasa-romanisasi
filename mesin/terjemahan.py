@@ -778,8 +778,13 @@ def _segmen_kamus(kode, potongan):
             hasil.append(potongan[i:i + cocok])
             i += cocok
         else:
-            hasil.append(potongan[i])
-            i += 1
+            # sisa = grapheme cluster utuh [huruf dasar + tanda kombinasi],
+            # bukan karakter terpisah ['ໜັງສື' != 'on ັ ng s ෷']
+            j = i + 1
+            while j < len(potongan) and __import__("unicodedata").category(potongan[j]).startswith("M"):
+                j += 1
+            hasil.append(potongan[i:j])
+            i = j
     return hasil
 
 

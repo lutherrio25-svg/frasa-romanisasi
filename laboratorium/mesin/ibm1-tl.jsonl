@@ -1,6 +1,6 @@
 {"kata": "aabutin", "pilihan": ["sekitar"], "skor": [0.056]}
 {"kata": "aalis", "pilihan": ["berangkat"], "skor": [0.111]}
-{"kata": "aangkat", "pilihan": ["mengimpor"], "skor": [0.143]}
+{"kata": "aangkat", "pilihan": ["mengimpor"], "skor": [0.167]}
 {"kata": "aaral", "pilihan": ["monica", "lina", "ilokano", "arab"], "skor": [0.167, 0.167, 0.167, 0.143]}
 {"kata": "aawit", "pilihan": ["penyanyi"], "skor": [0.111]}
 {"kata": "aayuno", "pilihan": ["berpuasa"], "skor": [0.333]}
@@ -227,7 +227,8 @@
 {"kata": "espada", "pilihan": ["pena", "pedang"], "skor": [0.143, 0.143]}
 {"kata": "espanya", "pilihan": ["spanyol"], "skor": [0.167]}
 {"kata": "esperanto", "pilihan": ["esperanto", "berbicara"], "skor": [0.998, 0.201]}
-{"kata": "estados", "pilihan": ["amerika", "serikat", "berbatasan", "mengimpor"], "skor": [0.332, 0.167, 0.167, 0.143]}
+{"kata": "estados", "pilihan": ["serikat", "berbatasan"], "skor": [0.167, 0.167]}
+{"kata": "estados unidos", "pilihan": ["mengimpor"], "skor": [0.167]}
 {"kata": "estasyon", "pilihan": ["stasiunnya", "lumayan", "jauh"], "skor": [0.25, 0.125, 0.125]}
 {"kata": "estudyante", "pilihan": ["murid"], "skor": [0.083]}
 {"kata": "europa", "pilihan": ["eropa", "tengah", "terletak"], "skor": [0.942, 0.248, 0.087]}
@@ -780,7 +781,7 @@
 {"kata": "muiriel", "pilihan": ["muiriel"], "skor": [0.333]}
 {"kata": "mukha", "pilihan": ["mukamu", "wajahnya", "memerah", "mukanya"], "skor": [0.333, 0.25, 0.25, 0.167]}
 {"kata": "mukhang", "pilihan": ["nampaknya", "amat", "bahagia"], "skor": [0.449, 0.224, 0.082]}
-{"kata": "mula", "pilihan": ["terpilih", "pendaftar", "lainnya", "mengimpor"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "mula", "pilihan": ["mengimpor", "terpilih", "pendaftar", "lainnya"], "skor": [0.167, 0.143, 0.143, 0.143]}
 {"kata": "mundo", "pilihan": ["dunia", "mengelilingimu", "datar", "berputar"], "skor": [0.918, 0.2, 0.2, 0.2]}
 {"kata": "mura", "pilihan": ["murah"], "skor": [0.166]}
 {"kata": "museo", "pilihan": ["museum", "taksi"], "skor": [0.167, 0.083]}
@@ -1334,7 +1335,7 @@
 {"kata": "unang", "pilihan": ["duluan", "universitas", "pertama", "membosankan"], "skor": [0.222, 0.125, 0.125, 0.125]}
 {"kata": "unggoy", "pilihan": ["monyet"], "skor": [0.299]}
 {"kata": "unibersidad", "pilihan": ["universitas", "pertama", "membosankan", "agak"], "skor": [0.125, 0.125, 0.125, 0.125]}
-{"kata": "unidos", "pilihan": ["amerika", "serikat", "berbatasan", "mengimpor"], "skor": [0.332, 0.167, 0.167, 0.143]}
+{"kata": "unidos", "pilihan": ["serikat", "berbatasan"], "skor": [0.167, 0.167]}
 {"kata": "unti", "pilihan": ["perlahan", "membaik", "keadaan"], "skor": [0.25, 0.25, 0.25]}
 {"kata": "unting", "pilihan": ["perlahan", "membaik", "keadaan"], "skor": [0.25, 0.25, 0.25]}
 {"kata": "up", "pilihan": ["menua", "level"], "skor": [0.125, 0.125]}

@@ -44,7 +44,9 @@ def nomor_berikut(folder, pola):
 for nama, f_kaikki in (("thai", "Thai"), ("japanese", "Japanese"), ("korean", "Korean"),
                        ("chinese", "Chinese"), ("russian", "Russian"),
                        ("malay", "Malay"), ("vietnamese", "Vietnamese"),
-                       ("tagalog", "Tagalog")):
+                       ("tagalog", "Tagalog"),
+                       ("khmer", "Khmer"), ("lao", "Lao"),
+                       ("burmese", "Burmese")):
     p = os.path.join(KJ, f_kaikki + ".jsonl")
     if not os.path.isfile(p):
         print("%s: sumber belum ada" % nama, flush=True)

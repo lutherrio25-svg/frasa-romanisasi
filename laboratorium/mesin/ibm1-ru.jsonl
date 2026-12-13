@@ -1197,7 +1197,7 @@
 {"kata": "пунктам", "pilihan": ["poin"], "skor": [0.125]}
 {"kata": "пусто", "pilihan": ["kosong", "tasku", "kulkasnya"], "skor": [0.37, 0.167, 0.095]}
 {"kata": "пустой", "pilihan": ["kosong"], "skor": [0.125]}
-{"kata": "пуэрто", "pilihan": ["riko", "puerto"], "skor": [0.25, 0.25]}
+{"kata": "пуэрто-рико", "pilihan": ["riko", "puerto"], "skor": [0.333, 0.333]}
 {"kata": "пьют", "pilihan": ["diminum", "asli", "minum", "gula"], "skor": [0.2, 0.2, 0.099, 0.067]}
 {"kata": "пьёт", "pilihan": ["minum"], "skor": [0.195]}
 {"kata": "пьёшь", "pilihan": ["seberapa"], "skor": [0.25]}
@@ -1232,7 +1232,6 @@
 {"kata": "рекомендую", "pilihan": ["merekomendasikan", "merek"], "skor": [0.2, 0.2]}
 {"kata": "решил", "pilihan": ["memutuskan", "ikut"], "skor": [0.453, 0.167]}
 {"kata": "риге", "pilihan": ["riga"], "skor": [0.2]}
-{"kata": "рико", "pilihan": ["riko", "puerto"], "skor": [0.25, 0.25]}
 {"kata": "рис", "pilihan": ["nasi", "setidaknya", "sehari", "kebanyakan"], "skor": [0.669, 0.091, 0.091, 0.091]}
 {"kata": "родился", "pilihan": ["lahir"], "skor": [0.179]}
 {"kata": "родителей", "pilihan": ["memanggil", "kepala"], "skor": [0.111, 0.111]}
@@ -1428,7 +1427,7 @@
 {"kata": "стоял", "pilihan": ["cermin", "dirinya"], "skor": [0.125, 0.062]}
 {"kata": "стояли", "pilihan": ["berdiri"], "skor": [0.111]}
 {"kata": "стоят", "pilihan": ["apelnya"], "skor": [0.333]}
-{"kata": "страна", "pilihan": ["negara", "negaramu", "negaraku", "riko"], "skor": [0.555, 0.333, 0.333, 0.25]}
+{"kata": "страна", "pilihan": ["negara", "riko", "puerto", "negaramu"], "skor": [0.555, 0.333, 0.333, 0.333]}
 {"kata": "страны", "pilihan": ["negara", "masing", "benderanya"], "skor": [0.219, 0.167, 0.167]}
 {"kata": "страшно", "pilihan": ["menakutkan"], "skor": [0.5]}
 {"kata": "стройный", "pilihan": ["ramping", "pirang", "berambut"], "skor": [0.2, 0.1, 0.1]}

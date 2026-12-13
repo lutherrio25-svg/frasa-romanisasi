@@ -1,0 +1,48 @@
+{"kata": "ກິນ", "pilihan": ["makan", "ingin"], "skor": [0.25, 0.125]}
+{"kata": "ກ່ອນ", "pilihan": ["sampai", "jumpa"], "skor": [0.333, 0.333]}
+{"kata": "ກ່ຽວກັບ", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ຂອບໃຈ", "pilihan": ["terima", "kasih", "banyak"], "skor": [0.995, 0.995, 0.333]}
+{"kata": "ຂຽນ", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ຂ້ອຍ", "pilihan": ["dua", "saya", "sekolah", "pergi"], "skor": [0.985, 0.799, 0.333, 0.333]}
+{"kata": "ຂ້ອຍຊື່", "pilihan": ["tom", "nama"], "skor": [0.25, 0.125]}
+{"kata": "ຂ້ອຍຮັກເຈົ້າ", "pilihan": ["mencintaimu"], "skor": [0.5]}
+{"kata": "ຂໍໂທດ", "pilihan": ["permisi"], "skor": [0.5]}
+{"kata": "ຈະ", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ຈັກ", "pilihan": ["umur"], "skor": [0.2]}
+{"kata": "ຊາວຫ້າ", "pilihan": ["tahun", "puluh", "lima", "berumur"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "ຊື່", "pilihan": ["siapa", "anda", "nama"], "skor": [0.25, 0.25, 0.125]}
+{"kata": "ທີ່", "pilihan": ["senang", "denganmu", "bertemu"], "skor": [0.332, 0.332, 0.332]}
+{"kata": "ນາງ", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ບໍ່", "pilihan": ["tidak", "paham", "capek", "mau"], "skor": [0.988, 0.333, 0.25, 0.167]}
+{"kata": "ປີ", "pilihan": ["umur", "tahun", "puluh", "lima"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "ພາສາ", "pilihan": ["setiap", "kalian", "inggris", "hari"], "skor": [0.083, 0.083, 0.083, 0.083]}
+{"kata": "ມີ", "pilihan": ["punya", "kucing", "ekor"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "ມື້", "pilihan": ["setiap", "kalian", "inggris", "hari"], "skor": [0.083, 0.083, 0.083, 0.083]}
+{"kata": "ຢາ", "pilihan": ["makan", "mau", "aku", "ingin"], "skor": [0.25, 0.167, 0.152, 0.125]}
+{"kata": "ລາ", "pilihan": ["sampai", "jumpa"], "skor": [0.333, 0.333]}
+{"kata": "ລາວ", "pilihan": ["umurnya", "untuk", "menyiapkan", "makanan"], "skor": [0.167, 0.091, 0.091, 0.091]}
+{"kata": "ສອງ", "pilihan": ["punya", "kucing", "ekor"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "ສະບາຍດີ", "pilihan": ["halo", "selamat", "pagi"], "skor": [0.999, 0.167, 0.167]}
+{"kata": "ສາ", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ຫຍັງ", "pilihan": ["siapa", "ini", "apa", "anda"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "ຫນັງສື", "pilihan": ["tentang", "menulis", "buku", "biologi"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ຫຼາຍ", "pilihan": ["banyak"], "skor": [0.333]}
+{"kata": "ອັງກິດ", "pilihan": ["setiap", "kalian", "inggris", "hari"], "skor": [0.083, 0.083, 0.083, 0.083]}
+{"kata": "ອັນນີ້", "pilihan": ["ini", "apa"], "skor": [0.25, 0.25]}
+{"kata": "ອາຍຸ", "pilihan": ["berapa", "umur", "tahun", "puluh"], "skor": [0.497, 0.2, 0.2, 0.2]}
+{"kata": "ອາຫານ", "pilihan": ["untuk", "menyiapkan", "makanan", "anjingnya"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ຮູ້", "pilihan": ["senang", "denganmu", "bertemu"], "skor": [0.332, 0.332, 0.332]}
+{"kata": "ຮຽນ", "pilihan": ["setiap", "kalian", "inggris", "hari"], "skor": [0.083, 0.083, 0.083, 0.083]}
+{"kata": "ເຂົ້າໃຈ", "pilihan": ["paham"], "skor": [0.333]}
+{"kata": "ເຈົ້າ", "pilihan": ["kamu", "siapa", "capek", "anda"], "skor": [0.498, 0.25, 0.25, 0.25]}
+{"kata": "ເຊົ້າ", "pilihan": ["selamat", "pagi"], "skor": [0.167, 0.167]}
+{"kata": "ເທົ່າ", "pilihan": ["umurnya"], "skor": [0.167]}
+{"kata": "ເມື່ອຍ", "pilihan": ["capek"], "skor": [0.25]}
+{"kata": "ເຮັດ", "pilihan": ["untuk", "menyiapkan", "makanan", "anjingnya"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ແມວ", "pilihan": ["punya", "kucing", "ekor"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "ແມ່ນ", "pilihan": ["ini", "apa"], "skor": [0.25, 0.25]}
+{"kata": "ໂຕ", "pilihan": ["punya", "kucing", "ekor"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "ໂຮງຮຽນ", "pilihan": ["sekolah", "pergi", "ke", "mau"], "skor": [0.333, 0.333, 0.333, 0.167]}
+{"kata": "ໃຫ້", "pilihan": ["untuk", "menyiapkan", "makanan", "anjingnya"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "ໄປ", "pilihan": ["sekolah", "pergi", "ke", "mau"], "skor": [0.333, 0.333, 0.333, 0.167]}
+{"kata": "ໝາ", "pilihan": ["untuk", "menyiapkan", "makanan", "anjingnya"], "skor": [0.091, 0.091, 0.091, 0.091]}
