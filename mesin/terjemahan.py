@@ -653,22 +653,80 @@ def _STAT(kode):
 
 _CACHE_FBEL = {}
 def _FRASA_BELAJAR(kode):
-    """Tabel frasa 2-3 kata hasil alignment paralel — unit parafraz manusia
+    """Tabel frasa 2-4 kata hasil alignment paralel — unit parafraz manusia
     (mendapat ramai -> punya banyak). Kunci = kunci token mesin (sudah selaras
-    batas tokenisasi)."""
+    batas tokenisasi). File bershad frasa-<kode>-N.jsonl [wiring 2026-12-13:
+    loader lama mencari frasa-<kode>.jsonl sehingga tabel TIDAK PERNAH termuat].
+    Nilai = daftar padanan utk dipilih frekuensi; saring artefak alignment
+    [satu padanan melayani banyak frasa berbeda = sampah]."""
     if kode in _CACHE_FBEL:
         return _CACHE_FBEL[kode]
     h = {}
-    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
-                     "laboratorium", "mesin", "frasa-%s.jsonl" % kode)
+    dasar = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                         "laboratorium", "mesin")
+    mentah = {}
     try:
-        for ln in io.open(p, encoding="utf-8"):
-            r = json.loads(ln)
-            h[r["frasa"]] = r["padanan"][0]
+        for f in sorted(os.listdir(dasar)):
+            if re.fullmatch(r"frasa-%s-\d+\.jsonl" % re.escape(kode), f):
+                for ln in io.open(os.path.join(dasar, f), encoding="utf-8"):
+                    r = json.loads(ln)
+                    k = r["frasa"]
+                    v = r.get("padanan") or []
+                    if k and v:
+                        mentah[k] = v
     except Exception:
         pass
+    # saring artefak: padanan[0] yang menjadi jawaban >2 kunci berbeda = bukti
+    # alignment sampah [mis. 'mantan majikan' utk 3 frasa Melayu tak berhubungan]
+    hitung = {}
+    for k, v in mentah.items():
+        hitung[v[0]] = hitung.get(v[0], 0) + 1
+    NEG = re.compile(r"\b(tidak|bukan|jangan|tak|belum)\b")
+    PRON = {"saya", "aku", "kamu", "kau", "dia", "ia", "kita", "kami",
+            "mereka", "engkau", "anda", "tidak", "bukan", "jangan"}
+    for k, v in mentah.items():
+        p0 = str(v[0])
+        w = p0.lower().split()
+        if hitung[v[0]] > 2:
+            continue
+        # kelas teracuni 1: klaster kata ganti/negasi ['saya aku', 'saya tidak']
+        if len(w) >= 2 and w[0] in PRON and w[1] in PRON:
+            continue
+        # kelas teracuni 2: polaritas berlawanan — padanan bernegasi sumber TIDAK
+        # [sisa kalimat negatif Tatoeba: 'buku yang dibaca' -> 'aku tidak punya']
+        if NEG.search(p0) and not re.search(r"(ない|なか|ず|нет|не\b|tidak|bukan|"
+                                            r"ไม่|ไม|不|没|안)", k):
+            continue
+        h[k] = v
     _CACHE_FBEL[kode] = h
     return h
+
+
+def _gol_frasa(padanan):
+    """Gol slot frasa dari kata depan padanan Indonesia — awalan preposisi =
+    K-akhir; himpunan tertutup verba/kata ganti [hukum 8 pola: P di tengah,
+    S di depan]; default 'kata keterangan' [kebanyakan frasa tergali bersifat
+    adverbial/temporal]."""
+    w = (padanan or "").split()
+    if not w:
+        return "kata keterangan"
+    awal = w[0].lower()
+    if awal in ("di", "ke", "dari", "pada", "untuk", "dengan", "dalam", "antara",
+                "sejak", "sampai", "tanpa", "seperti", "bagai", "akan"):
+        return "kata keterangan"
+    if awal in ("aku", "saya", "kamu", "kau", "dia", "ia", "kita", "kami",
+                "mereka", "engkau", "beliau", "anda"):
+        return "kata ganti"
+    if awal in ("adalah", "ada", "bisa", "ingin", "mau", "perlu", "suka",
+                "harus", "boleh", "makan", "minum", "pergi", "datang",
+                "bekerja", "tidur", "duduk", "berdiri", "melihat", "mendengar",
+                "berbicara", "membaca", "menulis", "membeli", "menjual",
+                "membuka", "menutup", "bermain", "belajar", "mengajar",
+                "membantu", "mencari", "menemukan", "memberi", "menerima",
+                "membawa", "membuat", "menjadi", "punya", "mendapat",
+                "menggunakan", "berjalan", "berlari", "tertidur", "tinggal"):
+        return "kata kerja"
+    return "kata keterangan"
 
 
 def _paling_lazim(kand):
@@ -1519,14 +1577,19 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             if not cocok:
                 bel = _FRASA_BELAJAR(kode)
                 if bel:
-                    mb = 3
+                    mb = max((len(k.split()) for k in bel), default=1)
                     for L in range(min(mb, len(toks) - i), 0, -1):
                         kk2 = " ".join(_kunci(kode, x) for x in toks[i:i + L])
                         if kk2 in bel:
                             cocok = (L, bel[kk2])
                             break
             if cocok:
-                kata.append(("kata keterangan", cocok[1]))
+                # pilih padanan paling lazim [P1 FREK MENANG] + gol benar [bukan
+                # selalu K: preposisi/adv = K, benda/kerja ikut hukum 8 pola]
+                _val = cocok[1]
+                if isinstance(_val, (list, tuple)):
+                    _val = _paling_lazim(list(_val)) or _val[0]
+                kata.append((_gol_frasa(_val), _val))
                 i += cocok[0]
                 continue
             t = toks[i]
