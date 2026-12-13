@@ -10,6 +10,8 @@
 {"frasa": "いくら です か ?", "padanan": ["berapa"]}
 {"frasa": "いつ も", "padanan": ["aku"]}
 {"frasa": "お 茶", "padanan": ["minum"]}
+{"frasa": "お 誕生", "padanan": ["selamat ulang", "selamat ulang tahun"]}
+{"frasa": "お 誕生 日", "padanan": ["selamat ulang", "selamat ulang tahun"]}
 {"frasa": "から 来", "padanan": ["datang dari"]}
 {"frasa": "が 一番", "padanan": ["paling"]}
 {"frasa": "が 一番 好き", "padanan": ["paling"]}
@@ -17,8 +19,11 @@
 {"frasa": "が 起こっ", "padanan": ["yang terjadi"]}
 {"frasa": "が 起こっ た", "padanan": ["yang terjadi"]}
 {"frasa": "が 降っ", "padanan": ["turun"]}
+{"frasa": "が 青い", "padanan": ["matanya biru"]}
+{"frasa": "が 青い 。", "padanan": ["matanya biru"]}
 {"frasa": "こち ら", "padanan": ["ini"]}
 {"frasa": "こち ら が", "padanan": ["ini"]}
+{"frasa": "この カメラ", "padanan": ["kamera ini"]}
 {"frasa": "この 人", "padanan": ["orang ini"]}
 {"frasa": "この 家", "padanan": ["rumah ini"]}
 {"frasa": "この 家 は", "padanan": ["rumah ini"]}
@@ -26,6 +31,7 @@
 {"frasa": "この 小説 は", "padanan": ["novel ini"]}
 {"frasa": "この 本", "padanan": ["buku ini"]}
 {"frasa": "この 本 は", "padanan": ["buku ini"]}
+{"frasa": "この 橋", "padanan": ["jembatan ini"]}
 {"frasa": "この 車", "padanan": ["mobil ini"]}
 {"frasa": "この 車 は", "padanan": ["mobil ini"]}
 {"frasa": "これ が", "padanan": ["ini"]}
@@ -33,8 +39,12 @@
 {"frasa": "これ は", "padanan": ["ini"]}
 {"frasa": "し て 花", "padanan": ["bunga"]}
 {"frasa": "し て 花 を", "padanan": ["bunga"]}
+{"frasa": "すぐ 近く", "padanan": ["dekat sekali", "dekat sekali dengan"]}
+{"frasa": "すぐ 近く に", "padanan": ["dekat sekali", "dekat sekali dengan"]}
 {"frasa": "すみ ませ", "padanan": ["maaf"]}
 {"frasa": "すみ ませ ん", "padanan": ["maaf"]}
+{"frasa": "そう 思う", "padanan": ["berpikir begitu"]}
+{"frasa": "そう 思っ", "padanan": ["berpikir begitu"]}
 {"frasa": "そこ に", "padanan": ["di"]}
 {"frasa": "その 列車", "padanan": ["kereta itu"]}
 {"frasa": "その 列車 は", "padanan": ["kereta itu"]}
@@ -47,6 +57,8 @@
 {"frasa": "たく さん の", "padanan": ["banyak"]}
 {"frasa": "たち の", "padanan": ["kami"]}
 {"frasa": "たち は", "padanan": ["tidak"]}
+{"frasa": "だ こと", "padanan": ["ini sebelumnya"]}
+{"frasa": "だ こと が", "padanan": ["ini sebelumnya"]}
 {"frasa": "て 花", "padanan": ["bunga"]}
 {"frasa": "て 花 を", "padanan": ["bunga"]}
 {"frasa": "て 花 を 買っ", "padanan": ["bunga"]}
@@ -58,18 +70,33 @@
 {"frasa": "と メアリー は", "padanan": ["dan mary"]}
 {"frasa": "と 一緒", "padanan": ["bersama"]}
 {"frasa": "と 一緒 に", "padanan": ["bersama"]}
+{"frasa": "とい て", "padanan": ["tinggalkan aku", "tinggalkan aku sendiri"]}
+{"frasa": "ところ です 。", "padanan": ["selesai makan", "selesai makan pagi"]}
 {"frasa": "どう し て 花", "padanan": ["kenapa kamu beli bunga"]}
+{"frasa": "どう もあ", "padanan": ["terima kasih", "terima kasih banyak"]}
+{"frasa": "どう もあ り", "padanan": ["terima kasih", "terima kasih banyak"]}
 {"frasa": "どこ が", "padanan": ["sakitnya"]}
+{"frasa": "なさい ます", "padanan": ["minumnya bagaimana"]}
+{"frasa": "なさい ます か", "padanan": ["minumnya bagaimana"]}
 {"frasa": "なぜ 外", "padanan": ["kenapa kamu"]}
 {"frasa": "なぜ 外 で", "padanan": ["kenapa kamu"]}
 {"frasa": "なぜ 外 で 待っ", "padanan": ["kenapa kamu menunggu di"]}
+{"frasa": "なっ たら", "padanan": ["jadi apa"]}
 {"frasa": "なん で", "padanan": ["kenapa"]}
+{"frasa": "に い ます", "padanan": ["di rumah"]}
 {"frasa": "に いる", "padanan": ["di"]}
 {"frasa": "に は 双", "padanan": ["kembar"]}
 {"frasa": "に は 双 子", "padanan": ["kembar"]}
+{"frasa": "に 住ん で", "padanan": ["tinggal di"]}
 {"frasa": "に 帰っ", "padanan": ["pulang"]}
 {"frasa": "に 帰っ て", "padanan": ["pulang"]}
+{"frasa": "に 答える", "padanan": ["menjawab pertanyaan", "menjawab pertanyaan ini"]}
+{"frasa": "に 答える 必要", "padanan": ["menjawab pertanyaan", "menjawab pertanyaan ini"]}
 {"frasa": "に 行く", "padanan": ["ke"]}
+{"frasa": "に 遅れ", "padanan": ["ke rapat"]}
+{"frasa": "に 遅れ た", "padanan": ["ke rapat"]}
+{"frasa": "にち は 。", "padanan": ["selamat siang"]}
+{"frasa": "の センス", "padanan": ["selera humor", "selera humor yang"]}
 {"frasa": "の 学校", "padanan": ["sekolahmu"]}
 {"frasa": "の 学校 は", "padanan": ["sekolahmu"]}
 {"frasa": "の 学校 は どこ", "padanan": ["sekolahmu"]}
@@ -111,27 +138,37 @@
 {"frasa": "は 新車", "padanan": ["mobil"]}
 {"frasa": "は 新車 を", "padanan": ["mobil"]}
 {"frasa": "は 新車 を 買っ", "padanan": ["mobil baru"]}
+{"frasa": "は 毎朝", "padanan": ["setiap pagi"]}
 {"frasa": "は 泳げ", "padanan": ["bisa"]}
 {"frasa": "は 病気", "padanan": ["sakit"]}
+{"frasa": "は 目 が", "padanan": ["matanya biru"]}
 {"frasa": "は 私", "padanan": ["saya"]}
 {"frasa": "は 英語", "padanan": ["bahasa"]}
 {"frasa": "は 誰", "padanan": ["siapa"]}
+{"frasa": "は 銀行", "padanan": ["bekerja di", "bekerja di sebuah"]}
 {"frasa": "は 駅", "padanan": ["stasiun"]}
+{"frasa": "ひどい 風邪 を", "padanan": ["terkena flu"]}
 {"frasa": "へ よう こそ", "padanan": ["tatoeba"]}
 {"frasa": "へ 行き", "padanan": ["ingin pergi"]}
 {"frasa": "ぼく は", "padanan": ["aku"]}
 {"frasa": "ませ ん", "padanan": ["tidak"]}
+{"frasa": "まだ 来", "padanan": ["belum datang"]}
+{"frasa": "も 飲み", "padanan": ["atau yang", "atau yang lain"]}
 {"frasa": "もう 我慢", "padanan": ["aku sudah"]}
 {"frasa": "よ ね", "padanan": ["ya"]}
 {"frasa": "よう こそ", "padanan": ["tatoeba"]}
 {"frasa": "ら は", "padanan": ["mereka"]}
 {"frasa": "わたし は", "padanan": ["aku"]}
 {"frasa": "を し", "padanan": ["lakukan"]}
+{"frasa": "を 勉強 する", "padanan": ["belajar bahasa"]}
 {"frasa": "を 書い", "padanan": ["menulis"]}
 {"frasa": "を 書い て", "padanan": ["menulis"]}
 {"frasa": "を 閉め", "padanan": ["pintunya"]}
 {"frasa": "を 閉め て", "padanan": ["pintunya"]}
 {"frasa": "を 食べ", "padanan": ["makan"]}
+{"frasa": "カード は", "padanan": ["kartu kredit"]}
+{"frasa": "サッカー を", "padanan": ["sepak bola"]}
+{"frasa": "サッカー を し", "padanan": ["sepak bola"]}
 {"frasa": "ジム は", "padanan": ["jim"]}
 {"frasa": "ジョン は", "padanan": ["john"]}
 {"frasa": "トム が", "padanan": ["tom"]}
@@ -142,6 +179,10 @@
 {"frasa": "トム と メアリー", "padanan": ["tom dan mary"]}
 {"frasa": "トム と メアリー は", "padanan": ["tom dan mary"]}
 {"frasa": "トム は", "padanan": ["tom"]}
+{"frasa": "トム は いつ", "padanan": ["tom selalu"]}
+{"frasa": "トム は まだ", "padanan": ["tom masih"]}
+{"frasa": "トム は もう", "padanan": ["tom sudah"]}
+{"frasa": "トム は 多分", "padanan": ["tom mungkin"]}
 {"frasa": "トム は 私", "padanan": ["tom"]}
 {"frasa": "トム は 私 の", "padanan": ["tom"]}
 {"frasa": "ドア を", "padanan": ["tolong"]}
@@ -149,9 +190,12 @@
 {"frasa": "ビル は", "padanan": ["bill"]}
 {"frasa": "フランス 語", "padanan": ["bahasa prancis"]}
 {"frasa": "メアリー は", "padanan": ["mary"]}
+{"frasa": "ユーモア の センス", "padanan": ["humor yang"]}
 {"frasa": "一番 好き", "padanan": ["paling"]}
 {"frasa": "一番 好き です", "padanan": ["paling"]}
 {"frasa": "一緒 に", "padanan": ["bersama"]}
+{"frasa": "丈夫 ？", "padanan": ["gak apa", "gak apa apa"]}
+{"frasa": "乗り 遅れ", "padanan": ["tertinggal pesawat"]}
 {"frasa": "人 は", "padanan": ["itu"]}
 {"frasa": "人 を", "padanan": ["jangan"]}
 {"frasa": "今 は", "padanan": ["sekarang"]}
@@ -159,12 +203,16 @@
 {"frasa": "今 夜 は", "padanan": ["malam ini"]}
 {"frasa": "今 日", "padanan": ["hari ini"]}
 {"frasa": "今 日 は", "padanan": ["hari ini"]}
+{"frasa": "今 晩", "padanan": ["malam ini"]}
+{"frasa": "今 朝", "padanan": ["pagi ini"]}
 {"frasa": "会 いで", "padanan": ["bisa"]}
 {"frasa": "会 いで き", "padanan": ["bisa"]}
 {"frasa": "会 いで き て", "padanan": ["bisa"]}
+{"frasa": "住ん で いる", "padanan": ["tinggal di"]}
 {"frasa": "何 ?", "padanan": ["apa"]}
 {"frasa": "何 が 起こっ", "padanan": ["apa yang terjadi"]}
 {"frasa": "何 が 起こっ た", "padanan": ["apa yang terjadi"]}
+{"frasa": "何 人", "padanan": ["berapa orang"]}
 {"frasa": "供 は", "padanan": ["anak"]}
 {"frasa": "僕 は", "padanan": ["aku"]}
 {"frasa": "公園 に", "padanan": ["di"]}
@@ -182,6 +230,7 @@
 {"frasa": "外 で 待っ", "padanan": ["kamu menunggu di"]}
 {"frasa": "外 は", "padanan": ["di"]}
 {"frasa": "外国 語", "padanan": ["tidak ada"]}
+{"frasa": "大 丈夫 ？", "padanan": ["gak apa", "gak apa apa"]}
 {"frasa": "女 は", "padanan": ["itu"]}
 {"frasa": "女 は どこ", "padanan": ["dia"]}
 {"frasa": "好き です", "padanan": ["suka"]}
@@ -194,20 +243,25 @@
 {"frasa": "家 の", "padanan": ["rumahku"]}
 {"frasa": "家 の 近く", "padanan": ["rumahku ada taman"]}
 {"frasa": "家 の 近く に", "padanan": ["rumahku ada taman"]}
+{"frasa": "寝 て い", "padanan": ["tidur di"]}
 {"frasa": "小説 は", "padanan": ["ini"]}
 {"frasa": "小説 を", "padanan": ["novel"]}
+{"frasa": "少々 お", "padanan": ["tunggu sebentar"]}
 {"frasa": "帰っ て", "padanan": ["pulang"]}
 {"frasa": "店 は", "padanan": ["itu"]}
 {"frasa": "座 りな", "padanan": ["duduklah"]}
 {"frasa": "彼 が", "padanan": ["dia"]}
 {"frasa": "彼 は", "padanan": ["dia"]}
+{"frasa": "彼 は いつ", "padanan": ["dia selalu"]}
 {"frasa": "彼 は たく", "padanan": ["dia punya banyak"]}
 {"frasa": "彼 は たく さん", "padanan": ["dia punya banyak"]}
+{"frasa": "彼 は よく", "padanan": ["dia sering"]}
 {"frasa": "彼 は 一生", "padanan": ["dia"]}
 {"frasa": "彼 は 私", "padanan": ["dia"]}
 {"frasa": "彼 は 私 の", "padanan": ["dia"]}
 {"frasa": "彼 は 自分", "padanan": ["dia"]}
 {"frasa": "彼 ら", "padanan": ["mereka"]}
+{"frasa": "彼 ら に", "padanan": ["mereka untuk"]}
 {"frasa": "彼 女", "padanan": ["dia"]}
 {"frasa": "彼 女 は", "padanan": ["dia"]}
 {"frasa": "彼 女 は どこ", "padanan": ["ke mana perginya dia"]}
@@ -216,27 +270,38 @@
 {"frasa": "急 に", "padanan": ["tiba"]}
 {"frasa": "恥ず かし", "padanan": ["malu"]}
 {"frasa": "息 子", "padanan": ["anak laki"]}
+{"frasa": "我慢 でき", "padanan": ["tahan lagi"]}
+{"frasa": "我慢 でき ない", "padanan": ["tahan lagi"]}
 {"frasa": "手紙 を 書い", "padanan": ["saya sedang menulis"]}
 {"frasa": "手紙 を 書い て", "padanan": ["saya sedang menulis"]}
 {"frasa": "持っ て", "padanan": ["payung"]}
+{"frasa": "散歩 に", "padanan": ["jalan jalan"]}
 {"frasa": "新車 を", "padanan": ["mobil"]}
 {"frasa": "新車 を 買っ", "padanan": ["mobil baru"]}
 {"frasa": "新車 を 買っ た", "padanan": ["mobil baru"]}
+{"frasa": "日 お", "padanan": ["ulang tahun"]}
 {"frasa": "日 は", "padanan": ["ini"]}
+{"frasa": "日 は 何", "padanan": ["hari ini"]}
 {"frasa": "日本 で", "padanan": ["di jepang"]}
 {"frasa": "日本 で は", "padanan": ["di jepang"]}
 {"frasa": "明日 は", "padanan": ["besok"]}
 {"frasa": "昨日 は", "padanan": ["kemarin"]}
 {"frasa": "書い て", "padanan": ["menulis"]}
+{"frasa": "書い て い", "padanan": ["menulis surat"]}
+{"frasa": "書い て いる", "padanan": ["menulis surat"]}
 {"frasa": "最後 に", "padanan": ["kapan"]}
 {"frasa": "本 は", "padanan": ["ini"]}
 {"frasa": "本 を", "padanan": ["buku"]}
 {"frasa": "本当 に", "padanan": ["benar"]}
 {"frasa": "本当 の", "padanan": ["yang"]}
+{"frasa": "本気 で", "padanan": ["serius mengatakannya"]}
+{"frasa": "本気 で 言っ", "padanan": ["serius mengatakannya"]}
 {"frasa": "東京 は", "padanan": ["tokyo"]}
 {"frasa": "歳 です", "padanan": ["tahun"]}
+{"frasa": "残念 だ", "padanan": ["sayang sekali"]}
 {"frasa": "母 は", "padanan": ["ibuku"]}
 {"frasa": "泳げ ない", "padanan": ["bisa berenang"]}
+{"frasa": "満足 し", "padanan": ["puas dengan"]}
 {"frasa": "父 は", "padanan": ["ayah"]}
 {"frasa": "犬 は", "padanan": ["itu"]}
 {"frasa": "犬 を", "padanan": ["anjing"]}
@@ -244,6 +309,7 @@
 {"frasa": "由美 は", "padanan": ["yumi"]}
 {"frasa": "男 の", "padanan": ["laki"]}
 {"frasa": "男 は", "padanan": ["itu"]}
+{"frasa": "目 が 青い", "padanan": ["matanya biru"]}
 {"frasa": "私 が", "padanan": ["saya"]}
 {"frasa": "私 たち の", "padanan": ["kami"]}
 {"frasa": "私 たち は", "padanan": ["tidak"]}
@@ -255,7 +321,10 @@
 {"frasa": "私 の 趣味", "padanan": ["hobiku"]}
 {"frasa": "私 の 趣味 の", "padanan": ["hobiku"]}
 {"frasa": "私 は 君", "padanan": ["aku"]}
+{"frasa": "私 も そう", "padanan": ["aku juga"]}
 {"frasa": "空い て", "padanan": ["lapar"]}
+{"frasa": "答える 必要", "padanan": ["menjawab pertanyaan", "menjawab pertanyaan ini"]}
+{"frasa": "答える 必要 は", "padanan": ["menjawab pertanyaan", "menjawab pertanyaan ini"]}
 {"frasa": "花 が", "padanan": ["bunga"]}
 {"frasa": "花 を", "padanan": ["bunga"]}
 {"frasa": "花 を 買っ", "padanan": ["bunga"]}
@@ -265,17 +334,24 @@
 {"frasa": "行き た", "padanan": ["pergi"]}
 {"frasa": "行き たい", "padanan": ["pergi ke"]}
 {"frasa": "行き ます か", "padanan": ["pergi ke mana"]}
+{"frasa": "行く の ？", "padanan": ["ke mana"]}
 {"frasa": "行っ た", "padanan": ["ke"]}
 {"frasa": "見 て", "padanan": ["lihat"]}
 {"frasa": "言語 を", "padanan": ["belajar"]}
 {"frasa": "誕生 日", "padanan": ["ulang"]}
+{"frasa": "誕生 日 お", "padanan": ["ulang tahun"]}
+{"frasa": "誕生 日 に", "padanan": ["ulang tahun"]}
 {"frasa": "語 を", "padanan": ["bahasa"]}
+{"frasa": "語 を 勉強", "padanan": ["bahasa prancis"]}
 {"frasa": "誰 ?", "padanan": ["siapa"]}
 {"frasa": "誰 が", "padanan": ["siapa"]}
+{"frasa": "質問 に 答える", "padanan": ["pertanyaan ini"]}
 {"frasa": "起こっ た", "padanan": ["terjadi"]}
 {"frasa": "趣味 の", "padanan": ["hobiku"]}
 {"frasa": "車 は", "padanan": ["ini"]}
 {"frasa": "車 を", "padanan": ["mobil"]}
+{"frasa": "通り です", "padanan": ["tepat seperti"]}
+{"frasa": "遅れ た 。", "padanan": ["macet aku", "macet aku terlambat"]}
 {"frasa": "金 を", "padanan": ["uang"]}
 {"frasa": "閉め て", "padanan": ["pintunya"]}
 {"frasa": "雨 が", "padanan": ["hujan"]}
@@ -284,6 +360,10 @@
 {"frasa": "飛行 機 で", "padanan": ["bepergian"]}
 {"frasa": "飛行 機 の", "padanan": ["berkat"]}
 {"frasa": "飛行 機 は", "padanan": ["pesawat"]}
+{"frasa": "食べ た こと", "padanan": ["makan masakan"]}
+{"frasa": "食べ物 です", "padanan": ["makanan yang"]}
+{"frasa": "飲み ませ", "padanan": ["minum teh"]}
+{"frasa": "飲み ませ ん", "padanan": ["minum teh"]}
 {"frasa": "馬 は", "padanan": ["kuda"]}
 {"frasa": "魚 は", "padanan": ["ikan"]}
 {"frasa": "鳥 は", "padanan": ["burung"]}

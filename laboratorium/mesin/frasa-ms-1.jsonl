@@ -1,9 +1,18 @@
 {"frasa": "adakah anda", "padanan": ["apa"]}
 {"frasa": "awak ada", "padanan": ["kamu"]}
 {"frasa": "awak tidak", "padanan": ["kamu tidak"]}
+{"frasa": "bahasa inggeris", "padanan": ["bahasa inggris"]}
 {"frasa": "betul betul", "padanan": ["benar"]}
+{"frasa": "di bawah", "padanan": ["di bawah"]}
+{"frasa": "di dunia", "padanan": ["di dunia"]}
+{"frasa": "di sini", "padanan": ["di sini"]}
+{"frasa": "dia hanya", "padanan": ["dia hanya"]}
 {"frasa": "dia telah", "padanan": ["dia sudah"]}
+{"frasa": "hari ini", "padanan": ["hari ini"]}
 {"frasa": "ingin tahu", "padanan": ["penasaran"]}
+{"frasa": "kadang kadang saya", "padanan": ["kadang aku"]}
+{"frasa": "kadang saya", "padanan": ["kadang aku"]}
+{"frasa": "kami tidak", "padanan": ["kami tidak"]}
 {"frasa": "saya ingin", "padanan": ["aku penasaran"]}
 {"frasa": "saya ingin tahu", "padanan": ["aku penasaran"]}
 {"frasa": "saya mahu", "padanan": ["saya ingin"]}
@@ -12,3 +21,4 @@
 {"frasa": "saya tidak", "padanan": ["aku tidak"]}
 {"frasa": "tertanya tanya", "padanan": ["penasaran"]}
 {"frasa": "tidak boleh", "padanan": ["tidak bisa"]}
+{"frasa": "tom tidak", "padanan": ["tom tidak"]}

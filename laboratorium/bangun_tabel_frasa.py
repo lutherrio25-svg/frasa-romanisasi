@@ -70,7 +70,7 @@ def ekstraksi(pasangan, p):
     return cnt
 
 for f in sorted(os.listdir(KP)):
-    if not f.endswith(".jsonl") or f.startswith("frasa") or f[:-6] not in ("ja", "zh", "ko", "th", "ms", "tl", "vi", "ru", "km", "lo", "my", "tet"):
+    if not f.endswith(".jsonl") or f.startswith("frasa") or f[:-6] not in ("ja", "zh", "ko", "th", "ms", "tl", "vi", "ru", "km", "lo", "my", "tet", "en"):
         continue
     nama = f[:-6]
     pasangan = []
