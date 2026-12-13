@@ -3,7 +3,7 @@
 Baca SEMUA korpus di laboratorium/korpus/ (*.bz2 Tatoeba TSV / *.txt kalimat)
 + sisi IND pasangan ber-ID di 03 -> tulis model n-gram ke kamus/06-kelancaran/.
 Makin banyak korpus ditambahkan -> jalankan ulang -> mesin otomatis lebih pintar.
-Keluaran: ngram-id.json {unigram, bigram (jumlah), meta}
+Keluaran: ngram-indonesian.json {unigram, bigram (jumlah), meta}
 Pakai: python bangun_lm.py"""
 import io, os, re, json, bz2
 from collections import Counter
@@ -64,6 +64,6 @@ model = {"unigram": uni_s, "bigram": bi_s, "trigram": tri_s,
                   "jumlah_unigram": len(uni), "jumlah_bigram": len(bi),
                   "jumlah_trigram": len(tri), "trigram_tersimpan": len(tri_s),
                   "bigram_tersimpan": len(bi_s), "dibangun": "2026-12-13"}}
-json.dump(model, io.open(os.path.join(OUT, "ngram-id.json"), "w", encoding="utf-8"), ensure_ascii=False)
-print("unigram %d · bigram %d (tersimpan %d) -> 06-kelancaran/ngram-id.json"
+json.dump(model, io.open(os.path.join(OUT, "ngram-indonesian.json"), "w", encoding="utf-8"), ensure_ascii=False)
+print("unigram %d · bigram %d (tersimpan %d) -> 06-kelancaran/ngram-indonesian.json"
       % (len(uni), len(bi), len(bi_s)))

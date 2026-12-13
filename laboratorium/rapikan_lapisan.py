@@ -182,10 +182,10 @@ for f in sorted(os.listdir(K5)):
 
 # ================= 06 meta =================
 print("== 06 ==")
-p = os.path.join(K6, "ngram-id.json")
+p = os.path.join(K6, "ngram-indonesian.json")
 d = json.load(io.open(p, encoding="utf-8"))
 d.setdefault("meta", {})["diperbarui"] = "2026-12-13 [rapikan: meta sinkron; data tak disentuh]"
 io.open(p, "w", encoding="utf-8", newline="\n").write(json.dumps(d, ensure_ascii=False))
-print("  ngram-id.json meta disinkron [data utuh: uni %d · bi %d · tri %d]" %
+print("  ngram-indonesian.json meta disinkron [data utuh: uni %d · bi %d · tri %d]" %
       (len(d["unigram"]), len(d["bigram"]), len(d.get("trigram", {}))))
 print("SELESAI")

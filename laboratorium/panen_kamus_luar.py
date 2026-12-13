@@ -291,11 +291,11 @@ if os.path.isfile(p_c) and os.path.getsize(p_c) > 100000:
             if arti:
                 kand.append({"kata": han, "arti": arti, "sinset": "cedict",
                              "sumber": "CC-CEDICT x peta EN->ID [bukti kamus]"})
-    with io.open(os.path.join(OUT3, "cedict-zh-1.jsonl"), "w", encoding="utf-8", newline="\n") as f:
+    with io.open(os.path.join(OUT3, "cedict-chinese-1.jsonl"), "w", encoding="utf-8", newline="\n") as f:
         for r in kand[:200000]:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
     jejak.append("- **chinese + CEDICT**: +%d kandidat [cedict x peta EN->ID]" % len(kand))
-    print("cedict-zh: kandidat %d" % len(kand), flush=True)
+    print("cedict-chinese: kandidat %d" % len(kand), flush=True)
 
 # ---- jejak utk bahasa tanpa sumber luar ----
 jejak += ["",

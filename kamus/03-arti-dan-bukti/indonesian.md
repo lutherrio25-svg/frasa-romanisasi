@@ -17,7 +17,7 @@ sendiri** (konvensi yang sama dengan kolom `Arti` di `01-kata/indonesian-1.md`).
 
 - `../04-tata-bahasa/sinonim-indonesian.json` — sinonim & register (makna TERJAGA saja; `saya`≠`kami`)
 - `../04-tata-bahasa/normalisasi-indonesian.json` — lisan→baku (lo/gue/nggak)
-- `../06-kelancaran/ngram-id.json` — model kelancaran (unigram/bigram/trigram)
+- `../06-kelancaran/ngram-indonesian.json` — model kelancaran (unigram/bigram/trigram)
 - `../01-kata/sumber-kata.md` — sumber & lisensi
 
 ## Aturan

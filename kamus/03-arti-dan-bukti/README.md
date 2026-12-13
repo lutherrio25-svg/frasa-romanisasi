@@ -33,7 +33,7 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 | `padanan-kalimat-tatoeba.md` | 363 baris padanan kalimat ber-ID (alignmen monotonik: 339 sah jarak 1 + 1.919 kandidat jarak 2–3 **perlu verifikasi penutur**) |
 | `jejak-kurasi.md` | arsip jejak pengisian bank (glosa, kandidat, WordNet, kurasi asisten) |
 | `sumber-arti.md` | fondasi: sumber padanan + koreksi KBBI + batas jujur |
-| `verifikasi-th/ms/ja/tl/vi.md` | **daftar verifikasi penutur** — isi kolom ✍, setiap konfirmasi = satu baris naik ke bank |
+| `verifikasi-thai/malay/japanese/tagalog/vietnamese.md` | **daftar verifikasi penutur** — isi kolom ✍, setiap konfirmasi = satu baris naik ke bank |
 
 ## `mesin/` (37 file) — kandidat PERLU VERIFIKASI
 

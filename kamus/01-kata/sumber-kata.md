@@ -539,15 +539,15 @@ di bawah ambang >80%** — isi kolom kanan masing-masing:
 
 | Daftar | Kandidat ambigu | File |
 |---|---|---|
-| Thai | 1.882 | [`../03-arti-dan-bukti/verifikasi-th.md`](../03-arti-dan-bukti/verifikasi-th.md) |
+| Thai | 1.882 | [`../03-arti-dan-bukti/verifikasi-thai.md`](../03-arti-dan-bukti/verifikasi-thai.md) |
 | Turki | 1.636 | [`../03-arti-dan-bukti/verifikasi-tr-multi-sense.md`](../03-arti-dan-bukti/verifikasi-tr-multi-sense.md) |
-| Melayu | 1.512 | [`../03-arti-dan-bukti/verifikasi-ms.md`](../03-arti-dan-bukti/verifikasi-ms.md) |
-| Vietnam | 1.007 | [`../03-arti-dan-bukti/verifikasi-vi-multi-sense.md`](../03-arti-dan-bukti/verifikasi-vi-multi-sense.md) |
-| Tagalog | 955 | [`../03-arti-dan-bukti/verifikasi-tl-multi-sense.md`](../03-arti-dan-bukti/verifikasi-tl-multi-sense.md) |
+| Melayu | 1.512 | [`../03-arti-dan-bukti/verifikasi-malay.md`](../03-arti-dan-bukti/verifikasi-malay.md) |
+| Vietnam | 1.007 | [`../03-arti-dan-bukti/verifikasi-vietnamese-multi-sense.md`](../03-arti-dan-bukti/verifikasi-vietnamese-multi-sense.md) |
+| Tagalog | 955 | [`../03-arti-dan-bukti/verifikasi-tagalog-multi-sense.md`](../03-arti-dan-bukti/verifikasi-tagalog-multi-sense.md) |
 | Arab | 505 | [`../03-arti-dan-bukti/verifikasi-ar-multi-sense.md`](../03-arti-dan-bukti/verifikasi-ar-multi-sense.md) |
 
 Plus **100 kata multi-sense Thai Tier-1** terkurasi:
-[`../03-arti-dan-bukti/verifikasi-th.md`](../03-arti-dan-bukti/verifikasi-th.md).
+[`../03-arti-dan-bukti/verifikasi-thai.md`](../03-arti-dan-bukti/verifikasi-thai.md).
 
 ## 3. Format keputusan (satu baris per kata)
 

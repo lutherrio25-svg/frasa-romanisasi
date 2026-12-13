@@ -510,12 +510,12 @@ _LM_ID = None
 
 
 def _lm():
-    """Model kelancaran ID (kamus/06-kelancaran/ngram-id.json) — dibangun oleh
+    """Model kelancaran ID (kamus/06-kelancaran/ngram-indonesian.json) — dibangun oleh
     laboratorium/bangun_lm.py dari korpus yang terus bertambah (adaptif)."""
     global _LM_ID
     if _LM_ID is None:
         try:
-            _LM_ID = json.load(io.open(os.path.join(KAMUS, "06-kelancaran", "ngram-id.json"), encoding="utf-8"))
+            _LM_ID = json.load(io.open(os.path.join(KAMUS, "06-kelancaran", "ngram-indonesian.json"), encoding="utf-8"))
         except Exception:
             _LM_ID = False
     return _LM_ID or None

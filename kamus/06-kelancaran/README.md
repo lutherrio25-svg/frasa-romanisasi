@@ -22,7 +22,7 @@ semakin pintar mesin.
 
 ## Isi
 
-- `ngram-id.json` (21,3 MB) — **unigram 60.000 · bigram 162.357 · trigram 648.174**
+- `ngram-indonesian.json` (21,3 MB) — **unigram 60.000 · bigram 162.357 · trigram 648.174**
   tersimpan (dari korpus 205.993 unigram · 3.614.535 bigram · 9.215.997 trigram).
 - Sumber korpus (**1.029.375 kalimat**, 2026-12-13): **Tatoeba** Indonesia
   (CC BY 2.0 FR) + sisi IND pasangan ber-ID `03` + `korpus/*.txt` (leipzig

@@ -57,7 +57,7 @@ for ln in io.open(R + "/03-arti-dan-bukti/padanan-kalimat-tatoeba.md", encoding=
         if sel and sel[0].isdigit():
             tatoeba[kode] = tatoeba.get(kode, 0) + 1
 fakta["tatoeba"] = tatoeba
-d = json.load(io.open(R + "/06-kelancaran/ngram-id.json", encoding="utf-8"))
+d = json.load(io.open(R + "/06-kelancaran/ngram-indonesian.json", encoding="utf-8"))
 fakta["ngram"] = (len(d["unigram"]), len(d["bigram"]))
 
 print("=== FAKTA DISK ===")
