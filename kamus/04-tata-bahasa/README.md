@@ -1,13 +1,13 @@
 # 04 — TATA BAHASA (POS · jenis · partikel · ragam)
 
-## Peran TAHAP 2 — TAMENG NAMA · gerbang `alat/uji_tahap2.py` ✅ 14/14 (2026-12-13)
+## Peran TAHAP 2 — TAMENG NAMA · gerbang `alat/uji_tahap2.py` ✅ 14/14 (2026-12-13, diulang pasca-panen kamus luar)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 2 [tokenisasi & tameng]**:
 label `04` = tameng SEBELUM segmenter: kata berlabel utuh, tak disentuh pemecah [kasus สมชาย -> 'som chai', bukan 'som pria']
 
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
-| **P1 UTUH** | 315/315 | kata berlabel [nama/toponim/merek] tak boleh terpecah tokenisasi |
+| **P1 UTUH** | 361/361 | kata berlabel [nama/toponim/merek] tak boleh terpecah tokenisasi |
 | **P2 BERSIH** | 350/350 | tanpa token tanda-kombinasi tercecer [fragmen suku kata] |
 | **P3 AMAN** | 14/14 | tameng tak boleh menelan kata umum Latin ['Mere'ka, 'par'k] |
 
