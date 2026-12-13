@@ -229,8 +229,8 @@
 | 223 | kalabaw | — | kerbau | 5626 |
 | 224 | kalan | kalan | dapur | 14156 |
 | 225 | kalayaan | — | kebebasan | 802 |
-| 226 | kalimot | kalimot | lupa | 999999 |
-| 227 | kalimutan | kalimutan | lupa | 1923 |
+| 226 | kalimot | kalimot | kelupaan | 999999 |
+| 227 | kalimutan | kalimutan | melupakan | 1923 |
 | 228 | kaliwa | — | kiri | 2070 |
 | 229 | kama | kama | tempat tidur | 1044 |
 | 230 | kamay | — | tangan | 189 |

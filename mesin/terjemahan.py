@@ -339,6 +339,10 @@ def _ru_baca(baris):
     if not _MORPH_RU:
         return None
     try:
+        # stres U+0300-036F = metadata pelafalan [dua rezim Mn] — buang di
+        # pintu masuk: \w regex TIDAK mengikat tanda stres, 'вы́пить' terpecah
+        # jadi 'вы'+'пить' -> 'kalian' [bug P1 tahap 3]
+        baris = "".join(c for c in baris if not (0x300 <= ord(c) <= 0x36F))
         toks = [x for x in re.findall(r"[\w\u0400-\u04FF'-]+|[^\w\s]", baris) if x.strip()]
         gols, lemmas = [], []
         for t in toks:
@@ -1192,6 +1196,46 @@ def _dari_id(teks, target):
     return keluar
 
 
+def _gabung_bank(kode, toks, gols, lemmas):
+    """Gabung token berdampingan bila CONCAT-nya ada di bank
+    [Kiwi/morfologi memecah '건설하다' -> '건설'+'하다'] — array sejajar
+    digabung bersama [gol/lemma = milik token pertama]."""
+    if not bank_keys(kode):
+        return toks, gols, lemmas
+    out_t, out_g, out_l = [], [], []
+    i = 0
+    while i < len(toks):
+        cocok = 1
+        for n in (3, 2):                      # greedy: gabungan terpanjang dulu
+            if i + n <= len(toks):
+                gab = "".join(toks[i:i + n])
+                if _kunci(kode, gab) in bank_keys(kode):
+                    cocok = n
+                    break
+        if cocok > 1:
+            out_t.append("".join(toks[i:i + cocok]))
+            out_g.append(gols[i] if i < len(gols) else None)
+            out_l.append(lemmas[i] if i < len(lemmas) else None)
+            i += cocok
+            continue
+        out_t.append(toks[i])
+        out_g.append(gols[i] if i < len(gols) else None)
+        out_l.append(lemmas[i] if i < len(lemmas) else None)
+        i += 1
+    return out_t, out_g, out_l
+
+
+_BANKKEYS = {}
+
+
+def bank_keys(kode):
+    """Set kunci bank utk uji gabungan [cache]."""
+    if kode not in _BANKKEYS:
+        b, _a, _c, _d, _e, _f = muat(kode)
+        _BANKKEYS[kode] = set(b.keys()) if b else set()
+    return _BANKKEYS[kode]
+
+
 def _gabung_berpasangan(kode, toks, gols, lemmas, kana2):
     """Gabung token melebih-pecah SEJAJAR dgn gol/lemma/kana (menjaga indeks):
     fugashi memecah 図書館 -> 図書|館; gabungannya ada di kamus."""
@@ -1398,12 +1442,16 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         ru = _ru_baca(baris) if kode == "ru" else None
         if ko:
             toks, gols, lemmas = ko
+            toks, gols, lemmas = _gabung_bank(kode, toks, gols, lemmas)
             toks, gols, lemmas, kana2 = _gabung_berpasangan(kode, toks, gols, lemmas, kana2)
         elif ja:
             toks, gols, lemmas, kana2 = ja
+            toks, gols, lemmas = _gabung_bank(kode, toks, gols, lemmas)
+            kana2 = [None] * len(toks)
             toks, gols, lemmas, kana2 = _gabung_berpasangan(kode, toks, gols, lemmas, kana2)
         elif ru:
             toks, gols, lemmas = ru
+            toks, gols, lemmas = _gabung_bank(kode, toks, gols, lemmas)
             toks, gols, lemmas, kana2 = _gabung_berpasangan(kode, toks, gols, lemmas, kana2)
         else:
             toks = tokenisasi(kode, baris)
@@ -1454,14 +1502,16 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     t = k
             lem = lemmas[i] if i < len(lemmas) else None
             kn = kana2[i] if i < len(kana2) else None
-            varian = ([lem] if lem else []) + ([kn] if kn else []) + (_varian_ko(k) if kode == "ko" else [k])
+            # bentuk utuh dulu; lemma = cadangan [fallback], bukan pemimpin
+            varian = ([kn] if kn else []) + [k] + ([lem] if lem else []) + \
+                     (_varian_ko(k) if kode == "ko" else [])
             if kode in ("ms", "tl"):
                 varian += [_kunci(kode, a) for a in _akar_imbuhan(kode, k)]
             if kode == "en":                # lemmatisasi -s/-ed/-ing/-ly + tak beraturan
                 varian += [_kunci("en", a) for a in _lemma_en(k)]
             varian = [v for v in dict.fromkeys(varian) if v]
             g = gols[i]
-            if g in (None, "", "kata benda", "lainnya", "lain"):
+            if g != "kata ganti":
                 ar = bank.get(k, ("", ""))[1] if bank else ""
                 ar0 = re.sub(r"\s*\([^)]*\)", "", str(ar)).split(",")[0].strip().lower()
                 if _glos(kode).get(k, "").startswith("to ") or ar0 in VERBA_ID:
@@ -1469,8 +1519,11 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 elif ar0 in ("saya", "aku", "kamu", "anda", "dia", "ia", "beliau",
                              "kita", "kami", "kalian", "mereka", "engkau", "kau"):
                     g = "kata ganti"      # arti = kata ganti Indonesia
-                elif ar0:
-                    g = "kata benda"      # arti ada = kata bermakna (default nomina)
+                elif ar0 and g in (None, "", "lainnya", "lain", "kata benda"):
+                    # hanya turunkan bila gol memang kosong/longgar — POS
+                    # 'kata kerja/sifat/keterangan' yang sudah benar JANGAN
+                    # ditimpa jadi nomina [regresi P1 tahap 3]
+                    g = "kata benda"
             prep = PARTIKEL_DEPAN.get(kode, {}).get(t) or PARTIKEL_DEPAN.get(kode, {}).get(k)
             if prep:                  # partikel kasus bermakna -> preposisi ID
                 kata.append(("kata depan", prep))
@@ -1627,12 +1680,18 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 i += 1
                 continue
             opsi = []
+            bank_k, _, kand_k, pil_k, _, _ = muat(kode)
+            punya_utuh = bool(bank_k.get(k, ("", ""))[1] not in ("", "\u2014")) \
+                         or bool(bank_k.get(kn or "\x00", ("", ""))[1] not in ("", "\u2014"))
             for v in varian:         # lookup: bentuk penuh dulu, lalu hasil kupasan
+                if punya_utuh and v not in (k, kn):
+                    continue        # lemma turunan jangan bersaing [hierarki bentuk]
                 q = _pilih_en(kode, v, g) if target == "en" else _pilih(kode, v, g)
                 if q and q not in opsi:
                     opsi.append(q)
-            bank_k, _, kand_k, pil_k, _, _ = muat(kode)
             for v in varian:         # alternatif: kandidat lain + arti (utk N-best)
+                if punya_utuh and v not in (k, kn):
+                    continue
                 for c in kand_k.get(v, [])[:4]:
                     cc = _bersih_kandidat(c)
                     if cc and cc not in opsi:

@@ -941,7 +941,7 @@
 | 935 | 계산대 | gyesandae | loket | 21909 |
 | 936 | 계산서 | gyesanseo | bon | 16621 |
 | 937 | 계산원 | gyesanwon | kasir | 999999 |
-| 938 | 계산하다 | gyesanhada | membayar | 999999 |
+| 938 | 계산하다 | gyesanhada | menghitung | 999999 |
 | 939 | 계세요? | gyeseyo? | hai | 999999 |
 | 940 | 계속 | gyesok | masih | 300 |
 | 941 | 계속되다 | gyesokdoeda | terakhir | 999999 |
@@ -7069,7 +7069,7 @@
 | 7063 | 사랑적 | sarangjeok | erotis | 999999 |
 | 7064 | 사랑하게 되다 | saranghage doeda | jatuh cinta | 999999 |
 | 7065 | 사랑하는 | saranghaneun | tercinta | 999999 |
-| 7066 | 사랑하다 | saranghada | cinta | 999999 |
+| 7066 | 사랑하다 | saranghada | mencintai | 999999 |
 | 7067 | 사랑합니다 | saranghapnida | aku cinta kamu | 999999 |
 | 7068 | 사랑해 | saranghae | aku cinta kamu | 999999 |
 | 7069 | 사랑해요 | saranghaeyo | aku sayang kamu | 999999 |
@@ -10898,7 +10898,7 @@
 | 10892 | 요괴 | yogoe | ruh | 5076 |
 | 10893 | 요구 | yogu | minta | 915 |
 | 10894 | 요구르트 | yogureuteu | yoghurt | 15387 |
-| 10895 | 요구하다 | yoguhada | minta | 999999 |
+| 10895 | 요구하다 | yoguhada | menuntut | 999999 |
 | 10896 | 요금 | yogeum | biaya | 3879 |
 | 10897 | 요금소 | yogeumso | gardu tol | 999999 |
 | 10898 | 요녕 | yonyeong | liaoning | 999999 |

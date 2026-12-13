@@ -6,7 +6,11 @@ mengelompokkan karakter untuk semua aksara dunia (**tanpa terjemahan**;
 padanan arti di `01`). Arbiter batas antar kelas:
 [`batas-kelas-karakter.md`](batas-kelas-karakter.md) (peta 7 kelas Unicode).
 
-## Gerbang mutu — `alat/uji_tahap1.py` ✅ 37/37 (2026-12-13)
+## Gerbang mutu — `alat/uji_tahap1.py` ✅ 37/37 (2026-12-13, diulang pasca-panen kamus luar)
+
+> Re-run setelah panen kamus luar [OMW · WordNet · CEDICT -> 5 lapisan]:
+> **tetap 37/37** — lapisan karakter memang tak tersentuh data kamus
+> [desain: karakter dihakimi Unicode, bukan leksikon].
 
 | Properti | Hasil | Yang dijaga |
 |---|---|---|

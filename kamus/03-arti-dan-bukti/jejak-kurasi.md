@@ -130,3 +130,103 @@ CC BY-SA 4.0] dipasangkan per nomor konsep dgn Swadesh Indonesia [git
 - **01/khmer**: +122 baris Swadesh [199 konsep] · 04 pos +122 · 05 inventaris 9574
 - **01/lao**: +0 baris Swadesh [0 konsep] · 04 pos +0 · 05 inventaris 2439
 - **01/burmese**: +0 baris Swadesh [0 konsep] · 04 pos +0 · 05 inventaris 8560
+
+## Panen kamus luar -> 5 lapisan [2026-12-13]
+
+Sumber luar: OMW 1.4 [CC BY 4.0] · English WordNet · CC-CEDICT [CC BY-SA 4.0].
+Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
+02 tidak tersentuh [sumber kamus tak memuat kalimat ber-ID — jujur].
+
+- **japanese** [OMW 1.4 + hub ind]: pasangan 200415 · subset-1x1 12002 [akurasi overlap 65.7%] · promosi +0 · inventaris 338251
+  - POS gap-fill japanese: +0 rekaman OMW
+- **chinese** [OMW 1.4 + hub ind]: pasangan 57253 · subset-1x1 7286 [akurasi overlap 99.6%] · promosi +4492 · inventaris 479777
+  - POS gap-fill chinese: +0 rekaman OMW
+- **thai** [OMW 1.4 + hub ind]: pasangan 68608 · subset-1x1 11561 [akurasi overlap 53.3%] · promosi +0 · inventaris 106739
+  - POS gap-fill thai: +72458 rekaman OMW
+- **malay** [OMW 1.4 + hub ind]: pasangan 189605 · subset-1x1 4294 [akurasi overlap 99.5%] · promosi +3475 · inventaris 59361
+  - POS gap-fill malay: +0 rekaman OMW
+- **english** [WordNet]: POS +108657; pasangan 0 [format sinset hub tak cocok — dicatat]
+  - POS gap-fill english: +108657 rekaman WordNet
+- **chinese + CEDICT**: +0 kandidat [cedict x peta EN->ID]
+
+### Cakupan sumber luar per bahasa [jujur]
+
+Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
+TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+[sudah terpanen; OMW tak memuat bahasa ini].
+
+## Panen kamus luar -> 5 lapisan [2026-12-13]
+
+Sumber luar: OMW 1.4 [CC BY 4.0] · English WordNet · CC-CEDICT [CC BY-SA 4.0].
+Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
+02 tidak tersentuh [sumber kamus tak memuat kalimat ber-ID — jujur].
+
+- **japanese** [OMW 1.4 + hub ind]: pasangan 200415 · subset-1x1 12002 [akurasi overlap 65.7%] · promosi +0 · inventaris 338251
+  - POS gap-fill japanese: +0 rekaman OMW
+- **chinese** [OMW 1.4 + hub ind]: pasangan 57253 · subset-1x1 7286 [akurasi overlap 99.8%] · promosi +0 · inventaris 479777
+  - POS gap-fill chinese: +0 rekaman OMW
+- **thai** [OMW 1.4 + hub ind]: pasangan 68608 · subset-1x1 11561 [akurasi overlap 53.3%] · promosi +0 · inventaris 106739
+  - POS gap-fill thai: +0 rekaman OMW
+- **malay** [OMW 1.4 + hub ind]: pasangan 189605 · subset-1x1 4294 [akurasi overlap 99.9%] · promosi +0 · inventaris 59361
+  - POS gap-fill malay: +0 rekaman OMW
+- **english** [WordNet 3.0 + hub ind]: pasangan 14207 · subset-1x1 1165 [akurasi overlap 63.0%] · promosi +0 · inventaris 302759
+  - POS gap-fill english: +0 rekaman WordNet
+- **chinese + CEDICT**: +0 kandidat [cedict x peta EN->ID]
+
+### Cakupan sumber luar per bahasa [jujur]
+
+Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
+TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+[sudah terpanen; OMW tak memuat bahasa ini].
+
+## Panen kamus luar -> 5 lapisan [2026-12-13]
+
+Sumber luar: OMW 1.4 [CC BY 4.0] · English WordNet · CC-CEDICT [CC BY-SA 4.0].
+Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
+02 tidak tersentuh [sumber kamus tak memuat kalimat ber-ID — jujur].
+
+- **japanese** [OMW 1.4 + hub ind]: pasangan 200415 · subset-1x1 12002 [akurasi overlap 65.7%] · promosi +0 · inventaris 338251
+  - POS gap-fill japanese: +0 rekaman OMW
+- **chinese** [OMW 1.4 + hub ind]: pasangan 57253 · subset-1x1 7286 [akurasi overlap 99.8%] · promosi +0 · inventaris 479777
+  - POS gap-fill chinese: +0 rekaman OMW
+- **thai** [OMW 1.4 + hub ind]: pasangan 68608 · subset-1x1 11561 [akurasi overlap 53.3%] · promosi +0 · inventaris 106739
+  - POS gap-fill thai: +0 rekaman OMW
+- **malay** [OMW 1.4 + hub ind]: pasangan 189605 · subset-1x1 4294 [akurasi overlap 99.9%] · promosi +0 · inventaris 59361
+  - POS gap-fill malay: +0 rekaman OMW
+- **english** [WordNet 3.0 + hub ind]: pasangan 14207 · subset-1x1 1165 [akurasi overlap 63.0%] · promosi +0 · inventaris 302759
+  - POS gap-fill english: +0 rekaman WordNet
+- **chinese + CEDICT**: +0 kandidat [cedict x peta EN->ID]
+
+### Cakupan sumber luar per bahasa [jujur]
+
+Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
+TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+[sudah terpanen; OMW tak memuat bahasa ini].
+
+## Panen kamus luar -> 5 lapisan [2026-12-13]
+
+Sumber luar: OMW 1.4 [CC BY 4.0] · English WordNet · CC-CEDICT [CC BY-SA 4.0].
+Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
+02 tidak tersentuh [sumber kamus tak memuat kalimat ber-ID — jujur].
+
+- **japanese** [OMW 1.4 + hub ind]: pasangan 200415 · subset-1x1 12002 [akurasi overlap 65.7%] · promosi +0 · inventaris 338251
+  - POS gap-fill japanese: +0 rekaman OMW
+- **chinese** [OMW 1.4 + hub ind]: pasangan 57253 · subset-1x1 7286 [akurasi overlap 99.8%] · promosi +0 · inventaris 479777
+  - POS gap-fill chinese: +0 rekaman OMW
+- **thai** [OMW 1.4 + hub ind]: pasangan 68608 · subset-1x1 11561 [akurasi overlap 53.3%] · promosi +0 · inventaris 106739
+  - POS gap-fill thai: +0 rekaman OMW
+- **malay** [OMW 1.4 + hub ind]: pasangan 189605 · subset-1x1 4294 [akurasi overlap 99.9%] · promosi +0 · inventaris 59361
+  - POS gap-fill malay: +0 rekaman OMW
+- **english** [WordNet 3.0 + hub ind]: pasangan 14207 · subset-1x1 1165 [akurasi overlap 63.0%] · promosi +0 · inventaris 302759
+  - POS gap-fill english: +0 rekaman WordNet
+- **chinese + CEDICT**: +29529 kandidat [cedict x peta EN->ID]
+
+### Cakupan sumber luar per bahasa [jujur]
+
+Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
+TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+[sudah terpanen; OMW tak memuat bahasa ini].

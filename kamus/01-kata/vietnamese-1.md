@@ -681,7 +681,7 @@
 | 675 | bên trong |  | dalam | 999999 |
 | 676 | bêta |  | beta | 999999 |
 | 677 | bì phôi |  | blastoderma | 999999 |
-| 678 | bìa |  | menutup | 2311 |
+| 678 | bìa |  | sampul | 2311 |
 | 679 | bìa cứng |  | karton | 999999 |
 | 680 | bìa hồ sơ |  | map | 999999 |
 | 681 | bìm bịp |  | bubut | 999999 |

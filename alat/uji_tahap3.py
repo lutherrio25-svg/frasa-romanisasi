@@ -113,6 +113,22 @@ for nama, kode in NAMA.items():
             kals.append(m.group(1).strip())
     for kal in kals[:15]:
         out = T.terjemahkan(kal, kode).lower()
+        # nilai per klausa: hukum K-akhir = hukum per kalimat Indonesia
+        potong_klausa = [x for x in re.split(r"[.!?]+", out) if x.strip()]
+        if len(potong_klausa) > 1:
+            semua_ok = True
+            for kla in potong_klausa:
+                pk = [kla.find(k) for k in K_DEPAN if k in kla]
+                pk = [x for x in pk if x >= 0]
+                if pk and min(pk) < len(kla) * 0.5 and min(pk) > 3:
+                    semua_ok = False
+                    break
+            p2_tot += 1
+            if semua_ok:
+                p2_ok += 1
+            else:
+                gagal2.append((nama, out[:50]))
+            continue
         # cari posisi frasa K [preposisi Indonesia] — harus tak di tengah
         posisi = [out.find(k) for k in K_DEPAN if k in out and
                   not out[max(0, out.find(k) - 0):].startswith(("di mana", "ke mana", "dari mana"))]

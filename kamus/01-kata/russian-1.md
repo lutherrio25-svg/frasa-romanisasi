@@ -278,9 +278,9 @@
 | 272 | абсенти́зм | absentízm | kealpaan | 999999 |
 | 273 | абсо́рбер | absórber | penyerap | 999999 |
 | 274 | абсо́рбция | absórbtsiya | absorpsi | 999999 |
-| 275 | абсолю́т | absolyút | baku | 999999 |
+| 275 | абсолю́т | absolyút | mutlak | 999999 |
 | 276 | абсолю́тная мона́рхия | absolyútnaya monárkhiya | kerajaan absolut | 999999 |
-| 277 | абсолю́тно | absolyútno | mati | 999999 |
+| 277 | абсолю́тно | absolyútno | mutlak | 999999 |
 | 278 | абсолю́тный | absolyútnyy | baku | 999999 |
 | 279 | абсолю́тный нуль | absolyútnyy nul’ | nol mutlak | 999999 |
 | 280 | абсолю́тный паде́ж | absolyútnyy padézh | absolutivus | 999999 |
