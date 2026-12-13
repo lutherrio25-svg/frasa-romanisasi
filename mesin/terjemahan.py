@@ -447,10 +447,31 @@ def _gol_urut(gset):
     return min(gset, key=lambda g: _URUT_POS.index(g) if g in _URUT_POS else 99)
 
 
+def _siapkan_data(kode=None):
+    """Pastikan root data ada [FRASA_DATA -> repo -> cache+fetch]. Aman dipanggil
+    berulang; hanya menggeser _DATA/KAMUS bila data lokal tak ditemukan."""
+    global _DATA, KAMUS
+    if os.path.isdir(os.path.join(_DATA, "kamus")):
+        return _DATA
+    try:
+        try:
+            from frasa.fetch_data import siapkan_data as _siap
+        except ImportError:
+            from fetch_data import siapkan_data as _siap
+        root = _siap(kode)
+        if root and os.path.isdir(os.path.join(root, "kamus")):
+            _DATA = root
+            KAMUS = os.path.join(_DATA, "kamus")
+    except Exception:
+        pass
+    return _DATA
+
+
 def muat(kode):
     """(bank, label, kandidat, pos, pos_id) utk satu bahasa; di-cache."""
     if kode in _CACHE:
         return _CACHE[kode]
+    _siapkan_data(kode)
     nama = KODE_FILE.get(kode, kode)
     bank = {}
     rom_alias = {}                      # jalur 2: aksara -> romanisasi -> id
@@ -1532,6 +1553,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         tengah = terjemahkan(teks, kode, "id")
         return _dari_id(tengah, target)
     """Satu teks -> terjemahan Indonesia (rute bank kata v2)."""
+    _siapkan_data(kode)          # data lokal ATAU tarik malas ke cache
     _alias_kelas_tutup()
     _id_data()
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)

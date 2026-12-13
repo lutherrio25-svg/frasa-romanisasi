@@ -232,6 +232,20 @@ Bedanya dengan [anyascii](https://github.com/anyascii/anyascii): anyascii =
 transliterasi **per-karakter** (tabel Unicode, tanpa bahasa, semua skrip);
 frasa = pembacaan **sadar-bahasa** (kanji→kana, pinyin, RTGS, iuliia) +
 terjemahan rute bank kata. Romanisasi berdiri sendiri tanpa data (tabel
-tertanam + pustaka opsional di-import lazy); terjemahan butuh folder `kamus/`
-— saat terpasang sebagai paket, arahkan env `FRASA_DATA` ke folder yang
-memuat `kamus/`.
+tertanam + pustaka opsional di-import lazy).
+
+**Data tidak ikut wheel — dan tidak perlu disiapkan manual.** Urutan resolusi:
+`FRASA_DATA` (folder checkout) → repo lokal → **cache + tarik malas dari
+GitHub**. Cukup:
+
+```python
+from frasa import translate
+translate("saya makan nasi", "ms")   # → "aku makan nasi"
+# panggilan pertama menarik file bahasa 'ms' + data bersama dari GitHub
+# ke %LOCALAPPDATA%/frasa/data [atau ~/.cache/frasa/data]; berikutnya offline
+```
+
+File yang ditarik = hanya yang dibutuhkan bahasa itu (manifest:
+`mesin/manifest_data.json`, dibangun `perawatan/bangun_manifest_data.py`).
+Repo tetap sumber kebenaran data di GitHub; modul di mana pun tinggal
+`pip install` + import. Override: `FRASA_DATA_CACHE` menentukan lokasi cache.
