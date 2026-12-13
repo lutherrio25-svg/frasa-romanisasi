@@ -39,7 +39,7 @@ MASUKAN (teks sumber)
 | Urut fungsi | Lapisan | Peran di mesin | Isi terverifikasi |
 |---|---|---|---|
 | **1** | [`00-karakter/`](00-karakter/) | normalisasi & identifikasi skrip masukan | 60 aksara · 2.247 titik angka/119 blok · P\*860 + S\*8.760 (UCD 18.0.0) · peta 7 kelas + 12 jebakan |
-| **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **173.743+** entri [nama/toponim/merek = jangan diterjemahkan] |
+| **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **173.830** entri [nama/toponim/merek = jangan diterjemahkan] |
 | **2** | [`05-perluasan-frekuensi/`](05-perluasan-frekuensi/) **(inventaris)** | kamus segmentasi km/lo/my + tier T1-T3 | inventaris **2.200.000+** baris [kata+Frek] · kandidat-perluasan [antrian terukur] |
 | **2–3** | [`01-kata/`](01-kata/) | leksikon utama + kunci jawaban verifikasi | **137.590 baris bermakna** 14 bahasa · Arti = Indonesia, 1 makna tunggal · Frek dari korpus nyata |
 | **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.488** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
