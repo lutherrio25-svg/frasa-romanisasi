@@ -1,8 +1,22 @@
 # 00 — KARAKTER (huruf · angka · simbol)
 
-**Peran**: induk kelas karakter — murni menulis, membaca, mengelompokkan
-karakter untuk semua aksara dunia (**tanpa terjemahan**; padanan arti di `01`).
-Arbiter batas antar kelas: [`batas-kelas-karakter.md`](batas-kelas-karakter.md) (peta 7 kelas Unicode).
+**Peran fungsional = TAHAP 1 mesin: normalisasi & identifikasi skrip masukan**
+(sebelum tokenisasi). Induk kelas karakter — murni menulis, membaca,
+mengelompokkan karakter untuk semua aksara dunia (**tanpa terjemahan**;
+padanan arti di `01`). Arbiter batas antar kelas:
+[`batas-kelas-karakter.md`](batas-kelas-karakter.md) (peta 7 kelas Unicode).
+
+## Gerbang mutu — `alat/uji_tahap1.py` ✅ 37/37 (2026-12-13)
+
+| Properti | Hasil | Yang dijaga |
+|---|---|---|
+| **P1 SKRIP** | 16/16 | kelas Unicode `L*/N*/P*/S*/M*/Z*` terdeteksi benar per aksara [Latin·Han·Kana·Hangul·Kiril·Thai·Khmer·Lao·Burma + angka, tanda baca, diakritik menempel] |
+| **P2 NORMALISASI** | 9/9 | NFC/NFD stabil · diakritik Latin [`nước`·`Cebú`·`café`] **utuh** · tanda vokal th/km/lo/my tak tercecer · stres Kiril tak memecah kata |
+| **P3 ROMANISASI DASAR** | 12/12 | 8 aksara non-Latin → keluaran Latin · 4 bahasa Latin [vi/id/en/tl] **identik** [dialihaksarakan 2× = gagal] |
+
+> Jalankan: `python alat/uji_tahap1.py` — cepat, tanpa muat bank.
+> Hijau sejak run pertama: lapisan ini yang paling matang [diuji terhadap
+> UCD 18.0.0 sejak awal proyek].
 
 ## Isi
 
@@ -19,7 +33,8 @@ Arbiter batas antar kelas: [`batas-kelas-karakter.md`](batas-kelas-karakter.md) 
 2. **Sumber + lisensi wajib** per kelompok (UCD 18.0.0, CLDR, standar nasional).
 3. **Verifikasi programatik** sebelum menyebut kode titik (`unicodedata`/Blocks.txt) — dilarang mengarang rentang; ragu → `perlu verifikasi`.
 4. **Kelas tak boleh tertukar** — contoh: `₫`≠`đ`, `µ`=huruf, `卍`=Lo, tanda Thai ≠ Mark.
+5. **Tanda Mn dua rezim** [dipelajari 2026-12-13]: bahasa beraksara [th/km/lo/my/ja/zh/ko] → tandanya **fonem, wajib utuh**; Latin/Kiril [ru stres, ar harakat] → tandanya **metadata pelafalan, dibuang di kunci lookup** — jangan campur keduanya.
 
 ## Konsumen
 
-`mesin/romanisasi.py` (kaidah per aksara) · `01-kata` (validasi bentuk kata).
+`mesin/romanisasi.py` (kaidah per aksara) · `mesin/terjemahan.py` (normalisasi masukan + `_kunci`) · `01-kata` (validasi bentuk kata) · **gerbang: `alat/uji_tahap1.py`**.
