@@ -27,7 +27,7 @@ norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
-             "ru": "russian", "ko": "korean", "ar": "arabic", "tet": "tetum", "km": "khmer", "lo": "lao", "my": "burmese"}
+             "ru": "russian", "ko": "korean", "tet": "tetum", "km": "khmer", "lo": "lao", "my": "burmese"}
 JANGAN_TERJEMAH = {"nama", "toponim", "merek"}
 SOV = {"ja", "ko", "my"}      # sumber subjek-objek-verba -> Indonesia S-V-O
 VSO = {"tl"}                  # sumber verba-subjek-objek
@@ -236,7 +236,7 @@ _CACHE = {}
 
 def _kunci(kode, w):
     w = norm(w)
-    if kode in ("ar", "ru", "uk", "pl", "en", "id", "ms", "tl", "vi", "tet", "la"):
+    if kode in ("ru", "uk", "pl", "en", "id", "ms", "tl", "vi", "tet", "la"):
         # tanda Mn = metadata pelafalan/stres [harakat ar · aksen stres ru] —
         # bukan bagian kata; TH/KM/LO/MY/JA/ZH/KO TIDAK [tandanya fonem]
         w = "".join(c for c in w if not unicodedata.category(c).startswith("M"))

@@ -74,8 +74,6 @@ def _deteksi(ch: str):
         return "my"
     if 0x1780 <= o <= 0x17FF:
         return "km"
-    if 0x0600 <= o <= 0x06FF:
-        return "ar"
     return None
 
 

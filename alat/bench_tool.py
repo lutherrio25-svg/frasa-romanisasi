@@ -56,16 +56,6 @@ def _per_baris(teks: str, fungsi) -> str:
     return "\n".join(fungsi(l) for l in teks.splitlines())
 
 
-def tool_ar(teks: str) -> str:
-    """Arab -> ISO233 (aksharamukha)."""
-    from aksharamukha.transliterate import convert_default
-
-    def f(l):
-        return convert_default("Arabic", "ISO233", l) if any(
-            "؀" <= c <= "ۿ" for c in l) else l
-    return _per_baris(teks, f)
-
-
 def tool_ko(teks: str) -> str:
     """Korea -> Revised Romanization (korean-romanizer)."""
     from korean_romanizer.romanizer import Romanizer
@@ -107,27 +97,6 @@ def tool_ru(teks: str) -> str:
             except Exception:
                 return l
         return l
-    return _per_baris(teks, f)
-
-
-def tool_ar_kasual(teks: str) -> str:
-    """Kandidat AR2: anyascii + rapikan gaya kasual manusia.
-    Hipotesis dari diff: manusia nulis "el/ana/wel/la" (dialek Latin polos),
-    ISO233 kita nulis "ʾl/ʾn/wʾ" berdiakritik -> recall rendah0.275.
-    Aturan: (1) buang modifier huruf ʾ ˈ ʿ, (2) buang diakritik panjang
-    (āīūēō), (3) kata "al"->"el" umum gaya manusia, (4) spasi per kata."""
-    from anyascii import anyascii as _a
-    import re as _r
-
-    def f(l):
-        if not any("؀" <= c <= "ۿ" for c in l):
-            return l
-        out = _a(l)
-        out = _r.sub("[ʾʻʼ'ˈʿ]", "", out)
-        out = _r.sub("[āīūēōĀĪŪĒŌ]", lambda m: m.group(0).lower(), out)
-        out = _r.sub(r"\bal-", "el-", out, flags=_r.I)
-        out = _r.sub(r"\s{2,}", " ", out)
-        return out.strip()
     return _per_baris(teks, f)
 
 
@@ -187,7 +156,6 @@ def tool_km(teks: str) -> str:
 
 BACKEND = {"ko": tool_ko, "my": tool_my, "lo": tool_lo, "km": tool_km,
            "th": tool_th, "ru": tool_ru,
-           "ar_kasual": tool_ar_kasual,
            "my": tool_my, "lo": tool_lo, "km": tool_km}
 
 

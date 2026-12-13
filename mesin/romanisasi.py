@@ -354,145 +354,8 @@ def _hanzi_to_pinyin(line: str) -> str:
     return "".join(keluar)
 
 
-# ================================================================ HINDI ====
-# Devanagari -> gaya KASUAL lirik Hinglish. BUKAN IAST baku (itu sudah
-# DITOLAK benchmark 0.266 -> 0.207): IAST dulu, lalu PASCA-PROSES gaya:
-#   * diakritik polos  ś/ṣ->sh, ṭ->t, ḍ->d, ṇ->n, ṛ->r, ḷ->l, ṅ->n, c->ch, v->w
-#   * schwa bawaan dibuang   jalatI->jalti, fikra->fikr, kAjala->kajal, raMga->rang
-#   * vokal panjang kata-awal -> aa/ee HANYA bila kata berakhir vokal/nasal
-#     (bIte->beete, jAne->jaane, sArI->saari, jAUm̐->jaaun) supaya
-#     hAth->hath & kAjal->kajal tidak ikut menjadi "haath/kaajal"
-#   * gaya akhiran lirik: meṃ->mein (bukan "men")
-# Bukti bench2026-12-10 (pasangan Kesariya, ref manusia): recall 0.465 -> 0.884.
-_HI_KONS = "bcdfghjklmnpqrstvwxyzśṣṭḍṇṛḷṅñṃṁm̐"
-_HI_VOW = "AIUEOaeiou"
-_HI_NASAL = "ṃṁm̐"
-
-
-def _ar_ascii_fold(w: str) -> str:
-    """Output Arab (ISO233/kasual) -> ASCII murni: modifier & diakritik -> padanan Latin."""
-    for a, b in (("ˈ", ""), ("ˌ", ""), ("ʾ", "'"), ("ʿ", "'"),
-                 ("ḥ", "h"), ("ṣ", "s"), ("ḍ", "d"), ("ṭ", "t"), ("ẓ", "z"),
-                 ("š", "sh"), ("ḏ", "dh"), ("ṯ", "th"), ("ǧ", "j"), ("ğ", "j"),
-                 ("ẖ", "kh"), ("ġ", "gh"), ("ż", "z"), ("ḅ", "b"),
-                 ("ā", "a"), ("ī", "i"), ("ū", "u"), ("â", "a"), ("î", "i"),
-                 ("û", "u"), ("ï", "i"), ("ë", "e"), ("ē", "e"), ("ō", "o"),
-                 ("ǎ", "a"), ("ǐ", "i"), ("ǔ", "u")):
-        w = w.replace(a, b)
-    return "".join(c for c in w if ord(c) < 128)  # sisa non-ASCII dibuang
-
-
-# Kata Arab -> ejaan gaya lirik manusia (dari kata_hilang bench ar 2026-12-11:
-# el×44 · ana×21 · wel×20 · la×15 · badna×14 · bab'a×9 · malik×9 · meya×8 dst.)
-_AR_LIRIK = {
-    "أنا": "ana", "انا": "ana", "إحنا": "ehna", "احنا": "ehna",
-    "بدنا": "badna", "كده": "keda", "كذا": "keda", "مية": "meya",
-    "ما": "ma", "لا": "la", "يا": "ya", "مع": "ma3", "بعد": "ba3d",
-    "ملك": "malik", "أقوى": "aqwa", "ويا": "waya", "دار": "dar",
-    "أعرفها": "'arfaha", "نولع": "nwale", "الجو": "aljaw", "إلك": "elek",
-    "سعيدي": "sa3eedi", "ربنا": "rabena", "ليه": "leh", "شوف": "shouf",
-    "قلبي": "albi", "حبيبي": "habibi", "حياتي": "hayati", "قلت": "olt",
-    "قال": "aal", "رايح": "rayeh", "جايه": "gaya", "دلوقتي": "dilwa2ti",
-    "أنت": "enta", "أنتِ": "enti", "إحنا": "ehna", "هما": "homma",
-    "عشان": "3ashan", "عايز": "3ayez", "عاوز": "3awez", "طيب": "tayeb",
-    "مش": "mesh", "دي": "di", "اللي": "elli", "أقدرش": "aqdarsh",
-    "اعرفها": "'arfaha", "إعرفها": "'arfaha", "اعرفه": "'arfah",
-    "وأحلى": "w ahla", "أحلى": "ahla", "حقيقي": "ha2i2i", "جامد": "gamed",
-}
-
-
-def _ar_ke_ascii(line: str) -> str:
-    """Satu baris Arab: kosa lirik menang atas default kamus, sisanya ISO233
-    + lipatan ASCII + artikel ال dipisah jadi 'el' (gaya rujukan manusia)."""
-    import re as _r
-    import warnings as _w
-    from aksharamukha.transliterate import convert_default
-    keluar = []
-    for t in line.split():
-        polos = _r.sub(r"[^\u0600-\u06FF\u0750-\u077F]", "", t)
-        if polos in _AR_LIRIK:
-            keluar.append(_AR_LIRIK[polos])
-            continue
-        if polos.startswith("و") and polos[1:] in _AR_LIRIK:   # وأنا -> w ana (ref: w terpisah)
-            keluar.append("w")
-            keluar.append(_AR_LIRIK[polos[1:]])
-            continue
-        sisa_awal = t[:t.find(polos)] if polos else ""
-        sisa_akhir = t[t.find(polos) + len(polos):] if polos else t
-        target = polos
-        depan = ""
-        if target.startswith("ال") and len(target) > 2:
-            depan, target = "el ", target[2:]
-        if target.startswith("وال") and len(target) > 3:
-            depan, target = "wel ", target[3:]
-        if not target:
-            keluar.append(sisa_awal + sisa_akhir)
-            continue
-        with _w.catch_warnings():
-            _w.simplefilter("ignore")
-            s = convert_default("Arab", "ISO233", target)
-        s = _ar_ascii_fold(s or "")
-        keluar.append(depan + sisa_awal + s + sisa_akhir)
-    return " ".join(keluar)
-
-
-def _hi_kasual_kata(w: str) -> str:
-    """Satu kata IAST -> ejaan gaya lirik (lihat catatan blok di atas)."""
-    import re as _r
-    for a, b in (("ā", "A"), ("ī", "I"), ("ū", "U"), ("ē", "E"), ("ō", "O")):
-        w = w.replace(a, b)
-    hapus = set()
-    for i, ch in enumerate(w):
-        if ch != "a":
-            continue
-        sebelum, sesudah = w[:i], w[i + 1:]
-        m = _r.search(r"[AIUEOaeiou][^AIUEOaeiou]*$", sebelum)
-        v_prev = m.group(0)[0] if m else None
-        if v_prev is None:
-            continue                              # suku kata pertama -> dipertahankan
-        if not any(c in _HI_VOW for c in sesudah):
-            hapus.add(i)                          # schwa akhir kata -> dibuang
-        elif sebelum[-1] in _HI_KONS and sesudah[0] in _HI_KONS and v_prev in "aiu":
-            hapus.add(i)                          # schwa medial, vokal sebelumnya pendek
-    if hapus:
-        w = "".join(c for k, c in enumerate(w) if k not in hapus)
-    tanpa_nasal = "".join(c for c in w if c not in _HI_NASAL)
-    nv = len(_r.findall(r"[AIUEOaeiou]", w))
-    i = next((k for k, c in enumerate(w) if c in _HI_VOW), None)
-    if (i is not None and w[i] in "AI" and nv >= 2
-            and tanpa_nasal and tanpa_nasal[-1] in "aeiouAEIOU"):
-        w = w[:i] + {"A": "aa", "I": "ee"}[w[i]] + w[i + 1:]
-    for tanda in ("em̐", "eṃ", "em"):             # में -> "mein", bukan "men"
-        if w.endswith(tanda):
-            w = w[: -len(tanda)] + "ein"
-            break
-    for a, b in (("A", "a"), ("I", "i"), ("U", "u"), ("E", "e"), ("O", "o")):
-        w = w.replace(a, b)
-    for k, v in (("ś", "sh"), ("ṣ", "sh"), ("ṭ", "t"), ("ḍ", "d"), ("ṇ", "n"),
-                 ("ṛ", "r"), ("ḷ", "l"), ("ṅ", "n"), ("ṁ", "n"), ("ṃ", "n"),
-                 ("m̐", "n"), ("ḥ", ""), ("ñ", "ny"), ("c", "ch"), ("v", "w")):
-        w = w.replace(k, v)
-    return w
-
-
-def _devanagari_ke_kasual(teks: str) -> str:
-    """Baris Devanagari -> Latin gaya lirik; run non-Devanagari (Latin/kredit)
-    dibiarkan utuh (kata 'love', [Chorus], dst ikut terjaga)."""
-    import re as _r
-    import warnings as _w
-    from aksharamukha.transliterate import convert_default
-
-    hasil = []
-    for p in _r.split(r"([ऀ-ॿ]+)", teks):
-        if p and _r.search(r"[ऀ-ॿ]", p):
-            with _w.catch_warnings():
-                _w.simplefilter("ignore")
-                p = convert_default("Devanagari", "IAST", p)
-            p = " ".join(_hi_kasual_kata(t) for t in p.split(" "))
-            p = _r.sub(r"\s+", " ", p).strip()
-        hasil.append(p)
-    return "".join(hasil)
-
+# [Blok HINDI + ARAB dihapus dari lingkup proyek 2026-12-13 —
+#  riwayat lengkap ada di git sebelum commit ini.]
 
 # ================================================================
 # BIRMA (Myanmar) — kamus + tata suku TULIS SENDIRI (2026-12-10), ide MLC
@@ -652,27 +515,13 @@ def _aksara_ke_roman(line: str) -> str:
 
     Dipilih HANYA yang menang benchmark vs romanisasi manusia
     (frasa/bench_tool.py, hasil/):
-      Devanagari -> aksharamukha IAST + PASCA-PROSES gaya kasual lirik
-                    (_hi_kasual_kata)   hi 0.465 -> 0.884 (2026-12-10)
       Hangul    -> korean-romanizer (RR)          ko 0.695 -> 0.730
       Cyrillic  -> iuliia BGN/PCGN (menang bench) 0.564 vs 0.479 lama
       Thai      -> pythainlp RTGS PER KATA        th 0.119 -> 0.557 (+0.437!)
-      Arab      -> aksharamukha ISO233            ar 0.275 -> 0.285
-    DITOLAK (bukti benchmark): Hindi/IAST BAKU -> kalah 0.266 -> 0.207
-    ("tuma" IAST vs gaya lirik "tum") — standar ≠ gaya lirik; kini IAST
-    dipakai HANYA sebagai bahan pasca-proses gaya (lihat blok HINDI).
+    [Devanagari/Hindi & Arab dihapus dari lingkup 2026-12-13.]
     """
     import re as _r
     import unicodedata
-
-    # Devanagari -> gaya kasual lirik (IAST + pasca-proses; bukan IAST baku)
-    if _r.search(r"[ऀ-ॿ]", line):
-        try:
-            s = _devanagari_ke_kasual(line)
-            if s and s.strip():
-                return s
-        except Exception:
-            pass
 
     # Hangul -> Revised Romanization
     if _r.search(r"[가-힯]", line):
@@ -713,14 +562,6 @@ def _aksara_ke_roman(line: str) -> str:
         s = _lo_to_roman(line)
         if s.strip():
             return s
-    # Arab -> kosa lirik + ISO233 + lipatan ASCII (gaya dialek bench 2026-12-11)
-    if _r.search(r"[؀-ۿݐ-ݿ]", line):
-        try:
-            s = _ar_ke_ascii(line)
-            if s and s.strip():
-                return s
-        except Exception:
-            pass
     # Cyrillic -> BGN/PCGN via iuliia (menang benchmark: 0,564 vs 0,479
     # ISO9/GOST — hasil/bench-kamus/uji-backend-baru.md 2026-12-12).
     # Fallback ke transliterate bila iuliia tidak terpasang.
