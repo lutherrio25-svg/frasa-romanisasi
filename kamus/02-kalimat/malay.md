@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | Dia akan menyalin bajunya kemudian. | — | `13882793` |
 | 2 | Tabiatnya memang sudah sedia begitu. | — | `13878822` |
 | 3 | Awak sepatutnya lulus jika awak telah belajar bersungguh-sungguh. | — | `13878817` |
@@ -72,32 +74,17 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Penyakitnya telah bertambah teruk. | — | `13859215` |
 | 49 | Banyak rumah di kampung saya telah musnah kerana dilanda angin puting beliung. | — | `13859203` |
 | 50 | Alihkan kepala awak ke sebelah bantal adik awak. | — | `13859198` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: multi-kata12–220 huruf + **wajib Latin**) · urutan `created`
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
 | 51 | Saya minum air. | Saya minum air. | `kurasi-asisten` |
 | 52 | Ibu memasak nasi. | Ibu memasak nasi. | `kurasi-asisten` |
 | 53 | Langit sangat cantik. | Langit sangat cantik. | `kurasi-asisten` |
 | 54 | Kami pergi ke sekolah. | Kami pergi ke sekolah. | `kurasi-asisten` |
 | 55 | Malam ini sejuk. | Malam ini sejuk. | `kurasi-asisten` |
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
-| 56 | Saya minum air. | — | 1·saya 92·minum 150·air |
-| 57 | Ibu beri air. | — | 42·ibu 128·beri 150·air |
-| 58 | Ayah makan ikan. | — | 43·ayah 93·makan 45·ikan |
-| 59 | Anjing kecil makan. | — | 47·anjing 32·kecil 93·makan |
-| 60 | Saya lihat matahari. | — | 1·saya 101·lihat 147·matahari |
-| 61 | Matahari merah. | — | 147·matahari 172·merah |
-| 62 | Gigi putih. | — | 77·gigi 175·putih |
-| 63 | Malam hitam. | — | 177·malam 176·hitam |
-| 64 | Siapa datang? | — | 11·siapa 122·datang |
-| 65 | Dia tahu. | — | 3·dia 103·tahu |
+| 56 | Ibu beri air. | — | 42·ibu 128·beri 150·air |
+| 57 | Ayah makan ikan. | — | 43·ayah 93·makan 45·ikan |
+| 58 | Anjing kecil makan. | — | 47·anjing 32·kecil 93·makan |
+| 59 | Saya lihat matahari. | — | 1·saya 101·lihat 147·matahari |
+| 60 | Matahari merah. | — | 147·matahari 172·merah |
+| 61 | Gigi putih. | — | 77·gigi 175·putih |
+| 62 | Malam hitam. | — | 177·malam 176·hitam |
+| 63 | Siapa datang? | — | 11·siapa 122·datang |
+| 64 | Dia tahu. | — | 3·dia 103·tahu |

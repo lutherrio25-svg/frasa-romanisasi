@@ -36,7 +36,7 @@ pola S-P-O-Pel-K `02` = hukum perakitan peran; 8 pola baku Indonesia
 **Peran**: kalimat contoh per bahasa + peta pola kalimat dunia — bahan uji
 mesin dan referensi struktur bahasa.
 
-## Isi — 798 kalimat · 14 file bahasa
+## Isi — 777 kalimat [rapikan 2026-12-13: 41 dobel dibuang] · 14 file bahasa
 
 `<bahasa>.md` — tiap baris `| № | Kalimat | Romanisasi | Sumber |`. Dua jenis
 sumber: **Tatoeba** (CC BY 2.0 FR, atribusi via ID per kalimat) dan

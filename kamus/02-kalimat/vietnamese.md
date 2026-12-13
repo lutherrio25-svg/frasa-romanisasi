@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | Ông từ đâu đến? | — | `14138951` |
 | 2 | Họ đã đi bộ được mười bảy ki-lô-mét. | — | `14111781` |
 | 3 | Bốn mươi ngày đã trôi qua. | — | `14111780` |
@@ -72,33 +74,17 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Cổng ở đâu? | — | `14109345` |
 | 49 | Cảng ở đâu? | — | `14109344` |
 | 50 | Xin hãy lái nhanh lên, tôi đang vội. | — | `14109343` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
 | 51 | Tôi uống nước. | Tôi uống nước. | `kurasi-asisten` |
 | 52 | Mẹ nấu cơm. | Mẹ nấu cơm. | `kurasi-asisten` |
 | 53 | Bầu trời rất đẹp. | Bầu trời rất đẹp. | `kurasi-asisten` |
 | 54 | Chúng tôi đi đến trường. | Chúng tôi đi đến trường. | `kurasi-asisten` |
 | 55 | Đêm nay trời lạnh. | Đêm nay trời lạnh. | `kurasi-asisten` |
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
-| 56 | Tôi uống nước. | — | 1·tôi 92·uống 150·nước |
-| 57 | Mẹ cho tôi nước. | — | 42·mẹ 128·cho 1·tôi 150·nước |
-| 58 | Con chó ăn cá. | — | 47·chó 93·ăn 45·cá |
-| 59 | Tôi thấy mặt trời. | — | 1·tôi 101·thấy 147·mặt trời |
-| 60 | Mặt trời đỏ. | — | 147·mặt trời 172·đỏ |
-| 61 | Đêm đen. | — | 177·đêm 176·đen |
-| 62 | Ai đến? | — | 11·ai 122·đến |
-| 63 | Anh ấy biết. | — | 3·anh ấy 103·biết |
-| 64 | Nước gần. | — | 150·nước 197·gần |
-| 65 | Răng trắng. | — | 77·răng 175·trắng |
+| 56 | Mẹ cho tôi nước. | — | 42·mẹ 128·cho 1·tôi 150·nước |
+| 57 | Con chó ăn cá. | — | 47·chó 93·ăn 45·cá |
+| 58 | Tôi thấy mặt trời. | — | 1·tôi 101·thấy 147·mặt trời |
+| 59 | Mặt trời đỏ. | — | 147·mặt trời 172·đỏ |
+| 60 | Đêm đen. | — | 177·đêm 176·đen |
+| 61 | Ai đến? | — | 11·ai 122·đến |
+| 62 | Anh ấy biết. | — | 3·anh ấy 103·biết |
+| 63 | Nước gần. | — | 150·nước 197·gần |
+| 64 | Răng trắng. | — | 77·răng 175·trắng |

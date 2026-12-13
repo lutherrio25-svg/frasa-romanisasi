@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | Bangun, pemalas! Pergi kerja! Kamu mau menghabiskan seharian tidur saja? | — | `14152428` |
 | 2 | Di kehidupan ini, tidak ada yang gratis. | — | `14152426` |
 | 3 | Kamu harus pergi dari situ. | — | `14152425` |
@@ -72,21 +74,6 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Aku juga bisa mengatakan hal yang sama tentang kalian. | — | `14149416` |
 | 49 | Ini tempat kerja yang berbahaya. | — | `14149415` |
 | 50 | Jangan minum cepat-cepat. | — | `14149409` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
 | 51 | Saya minum air. | — | 1·saya 92·minum 150·air |
 | 52 | Ibu memberi air. | — | 42·ibu 128·beri 150·air |
 | 53 | Ayah makan ikan. | — | 43·ayah 93·makan 45·ikan |

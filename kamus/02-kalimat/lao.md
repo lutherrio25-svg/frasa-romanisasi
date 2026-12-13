@@ -18,43 +18,40 @@ verifikasi programatik · atribusi via ID Tatoeba.
 
 | № | Kalimat | Romanisasi (mesin) | ID |
 |---|---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | ນາງຈະຂຽນຫນັງສືກ່ຽວກັບຊີວະສາດ | nangchakhynhnangsukyvkabxivasad | `12930922` |
 | 2 | ຂ້ອຍບໍ່ຢາກໄປໂຮງຮຽນ | khgnboyakaipohnghyn | `14057584` |
 | 3 | ເຈົ້າຊື່ຫຍັງ? | chaosueyang? | `1897940` |
-| 4 | ເຈົ້າຊື່ຫຍັງ? | chaosueyang? | `1897940` |
-| 5 | ເຈົ້າຊື່ຫຍັງ? | chaosueyang? | `1897940` |
-| 6 | ດີໃຈທີ່ຮູ້ກັບເຈົ້າ. | dichaithihukapchao. | `1897943` |
-| 7 | ບໍ່ເຂົ້າໃຈ. | bkhaochai. | `1897946` |
-| 8 | ບໍ່ເຂົ້າໃຈ. | bkhaochai. | `1897946` |
-| 9 | ຂອບໃຈ! | khopchai! | `1897951` |
-| 10 | ສະບາຍດີຕອນເຊົ້າ! | sabaiditonsao! | `2427263` |
-| 11 | ລາກ່ອນ! | lakon! | `2847412` |
-| 12 | ຊ່ວຍແດ່່ ! | suaidae ! | `2863896` |
-| 13 | ຂ້ອຍໄປໂຮງຮຽນ | khgnaipohnghyn | `2908849` |
-| 14 | ຂ້ອຍມີແມວສອງໂຕ | khoimimaeosongto | `2908895` |
-| 15 | ສະບາຍດີ | sabaidi | `8670346` |
-| 16 | ຂ້ອຍຢາກກິນ | khoiyakkin | `8670347` |
-| 17 | ຂ້ອຍຮັກເຈົ້າ. | khoihakchao. | `8975706` |
-| 18 | ຂ້ອຍຮັກເຈົ້າ. | khoihakchao. | `8975706` |
-| 19 | ເຈົ້າເມື່ອຍບໍ່? | chaomueaib? | `8975742` |
-| 20 | ຂອບໃຈຫຼາຍ. | khbaichhlagn. | `8975752` |
-| 21 | ຍິນດີທີ່ໄດ້ຮູ້ຈັກ. | yindithidaihuchak. | `8975785` |
-| 22 | ຂໍໂທດ. | khthot. | `8975789` |
-| 23 | ເຈົ້າຮຽນພາສາອັງກິດທຸກໆມື້ບໍ? | echoahynphasaangkidthouk-mubo? | `8975803` |
-| 24 | ອັນນີ້ແມ່ນຫຍັງ? | annimaenyang? | `8977019` |
-| 25 | ຂ້ອຍຊື້ໝາກໄມ້ກັບຜັກຢູ່ຕະຫຼາດມື້ວານນີ້. | khgnxuhmakaimkabphakyoutahladmuvanni. | `8984944` |
-| 26 | ຂ້ອຍອາຍຸຊາວຫ້າປີ. | khgnagnouxavhapi. | `8986482` |
-| 27 | ລາວອາຍຸເທົ່າໃດ? | laoaithaodai? | `8986484` |
-| 28 | ເຈົ້າຫຼີ້ນເປຍໂນເປັນບໍ? | echoahlinepgnonepanbo? | `8990234` |
-| 29 | ລາວກຳລັງເຮັດອາຫານໃຫ້ໝາ. | laokาlanghetahanhaima. | `8990248` |
-| 30 | ພວກເຮົາ​ຕ້ອງການ​ປະໂຫຍກທີ່ສົມບູນ | phvkehoatngkanpaohgnkthisomboun | `9356681` |
-| 31 | ຂ້ອຍດື່ມນ້ຳ | khoiduemna | `kurasi-asisten` |
-| 32 | ແມ່ເຮັດເຂົ້າ | maehetkhao | `kurasi-asisten` |
-| 33 | ທ້ອງຟ້າງາມຫຼາຍ | thngfangamhlagn | `kurasi-asisten` |
-| 34 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `kurasi-asisten` |
-| 35 | ຄືນນີ້ຫນາວ | khuenninao | `kurasi-asisten` |
-| 36 | ຂ້ອຍກິນເຂົ້າ | khoikinkhao | `kurasi-asisten swadesh` |
-| 37 | ລາວດື່ມນ້ຳ | laoduemna | `kurasi-asisten swadesh` |
-| 38 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `kurasi-asisten swadesh` |
-| 39 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `kurasi-asisten swadesh` |
-| 40 | ມື້ນີ້ຮ້ອນ | muenihon | `kurasi-asisten swadesh` |
+| 4 | ດີໃຈທີ່ຮູ້ກັບເຈົ້າ. | dichaithihukapchao. | `1897943` |
+| 5 | ບໍ່ເຂົ້າໃຈ. | bkhaochai. | `1897946` |
+| 6 | ຂອບໃຈ! | khopchai! | `1897951` |
+| 7 | ສະບາຍດີຕອນເຊົ້າ! | sabaiditonsao! | `2427263` |
+| 8 | ລາກ່ອນ! | lakon! | `2847412` |
+| 9 | ຊ່ວຍແດ່່ ! | suaidae ! | `2863896` |
+| 10 | ຂ້ອຍໄປໂຮງຮຽນ | khgnaipohnghyn | `2908849` |
+| 11 | ຂ້ອຍມີແມວສອງໂຕ | khoimimaeosongto | `2908895` |
+| 12 | ສະບາຍດີ | sabaidi | `8670346` |
+| 13 | ຂ້ອຍຢາກກິນ | khoiyakkin | `8670347` |
+| 14 | ຂ້ອຍຮັກເຈົ້າ. | khoihakchao. | `8975706` |
+| 15 | ເຈົ້າເມື່ອຍບໍ່? | chaomueaib? | `8975742` |
+| 16 | ຂອບໃຈຫຼາຍ. | khbaichhlagn. | `8975752` |
+| 17 | ຍິນດີທີ່ໄດ້ຮູ້ຈັກ. | yindithidaihuchak. | `8975785` |
+| 18 | ຂໍໂທດ. | khthot. | `8975789` |
+| 19 | ເຈົ້າຮຽນພາສາອັງກິດທຸກໆມື້ບໍ? | echoahynphasaangkidthouk-mubo? | `8975803` |
+| 20 | ອັນນີ້ແມ່ນຫຍັງ? | annimaenyang? | `8977019` |
+| 21 | ຂ້ອຍຊື້ໝາກໄມ້ກັບຜັກຢູ່ຕະຫຼາດມື້ວານນີ້. | khgnxuhmakaimkabphakyoutahladmuvanni. | `8984944` |
+| 22 | ຂ້ອຍອາຍຸຊາວຫ້າປີ. | khgnagnouxavhapi. | `8986482` |
+| 23 | ລາວອາຍຸເທົ່າໃດ? | laoaithaodai? | `8986484` |
+| 24 | ເຈົ້າຫຼີ້ນເປຍໂນເປັນບໍ? | echoahlinepgnonepanbo? | `8990234` |
+| 25 | ລາວກຳລັງເຮັດອາຫານໃຫ້ໝາ. | laokาlanghetahanhaima. | `8990248` |
+| 26 | ພວກເຮົາຕ້ອງການປະໂຫຍກທີ່ສົມບູນ | phvkehoatngkanpaohgnkthisomboun | `9356681` |
+| 27 | ຂ້ອຍດື່ມນ້ຳ | khoiduemna | `kurasi-asisten` |
+| 28 | ແມ່ເຮັດເຂົ້າ | maehetkhao | `kurasi-asisten` |
+| 29 | ທ້ອງຟ້າງາມຫຼາຍ | thngfangamhlagn | `kurasi-asisten` |
+| 30 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `kurasi-asisten` |
+| 31 | ຄືນນີ້ຫນາວ | khuenninao | `kurasi-asisten` |
+| 32 | ຂ້ອຍກິນເຂົ້າ | khoikinkhao | `kurasi-asisten swadesh` |
+| 33 | ລາວດື່ມນ້ຳ | laoduemna | `kurasi-asisten swadesh` |
+| 34 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `kurasi-asisten swadesh` |
+| 35 | ມື້ນີ້ຮ້ອນ | muenihon | `kurasi-asisten swadesh` |

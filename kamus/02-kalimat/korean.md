@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | 운전 중에 어떤 음악을 즐겨 들어? | unjeon junge eotteon eumageul jeulgyeo deureo? | `14149483` |
 | 2 | 나는 당신 같은 인간들을 아주 잘 압니다. | naneun dangsin gateun ingandeureul aju jal apnida. | `14149482` |
 | 3 | 어떻게 도울 수 있을지 알려줘. | eotteoke doul su isseulji alryeojwo. | `14149481` |
@@ -68,21 +70,6 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 44 | 어제 마을에서 돌아왔어. | eoje maeureseo dorawasseo. | `14039160` |
 | 45 | 톰이 메리에게 그걸 할거라고 말했던 걸 알았엇지? | tomi meriege geugeol halgeorago malhaetdeon geol arasseotji? | `14039158` |
 | 46 | 집 왜간을 다시 패인트 칠해도 되. | jip waeganeul dasi paeinteu chilhaedo doe. | `14039156` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **46 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 46** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
 | 47 | 나는 물을 마신다. | — | 1·나 150·물 92·마시다 |
 | 48 | 어머니가 물을 준다. | — | 42·어머니 150·물 128·주다 |
 | 49 | 개가 물고기를 먹는다. | — | 47·개 45·물고기 93·먹다 |

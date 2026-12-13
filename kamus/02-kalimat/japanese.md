@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | 毛は魔王でしたか？ | ke wa maou deshita ka ? | `14145414` |
 | 2 | ここ4週間、百日咳を患っています。 | koko 4shuukan, hyakunichi seki wo wazuratte imasu. | `14145287` |
 | 3 | ここ4週間くらい、百日咳が続いてるんだ。 | koko 4shuukan kurai, hyakunichi seki ga tsuzuiteru n da. | `14145285` |
@@ -71,21 +73,6 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 47 | あんな無理をしたような姿を見せないでください。 | anna muri wo shita youna sugata wo misenaide kudasai. | `14112399` |
 | 48 | 私たちが今、食事をすることができるのは農家の人たちのおかげです。 | watashitachi ga ima, shokuji wo suru koto ga dekiru no wa nouka no hitotachi no okage desu. | `14112390` |
 | 49 | このまま冷静な顔をすればいいんじゃない。 | kono mama reisei na kao wo sureba ii n janai. | `14112343` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **49 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 49** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
 | 50 | 私は水を飲む。 | — | 1·私 150·水 92·飲む |
 | 51 | 母は水を与える。 | — | 42·母 150·水 128·与える |
 | 52 | 犬は魚を食べる。 | — | 47·犬 45·魚 93·食べる |

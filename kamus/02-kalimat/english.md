@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | Kabylia is your light. | — | `14152284` |
 | 2 | I fell in love with your blue eyes from the first time I saw you. | — | `14152168` |
 | 3 | Fork, knife, and spoon are kitchen utensils that we use every day. | — | `14152150` |
@@ -55,7 +57,7 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 31 | "Is that for me?" "Nah, I'm going to drink it at the hotel." "Thought so." | — | `14151518` |
 | 32 | The mouse was eating a grape, and the cat ran to catch it. | — | `14151504` |
 | 33 | She's her cousin, not her sister. | — | `14151485` |
-| 34 | In our home’s garden, our five-year-old son would throw the ball far away, and the little furry dog ​​would run to fetch it. | — | `14151461` |
+| 34 | In our home’s garden, our five-year-old son would throw the ball far away, and the little furry dog would run to fetch it. | — | `14151461` |
 | 35 | Matthew got into the car. | — | `14151428` |
 | 36 | As I watched the scene of the elderly mother being reunited with her son, who had long since disappeared, my eyes filled with tears. | — | `14151419` |
 | 37 | Since 1990, World Children's Day has been celebrated every year on November 20. | — | `14151404` |
@@ -72,33 +74,17 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Mammals are warm. | — | `14151161` |
 | 49 | Tom is a dialect coach. | — | `14151160` |
 | 50 | There's a lot happening this month. | — | `14151159` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
 | 51 | I drink water. | I drink water. | `kurasi-asisten` |
 | 52 | Mother cooks rice. | Mother cooks rice. | `kurasi-asisten` |
 | 53 | The sky is very beautiful. | The sky is very beautiful. | `kurasi-asisten` |
 | 54 | We go to school. | We go to school. | `kurasi-asisten` |
 | 55 | Tonight is cold. | Tonight is cold. | `kurasi-asisten` |
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
-| 56 | I drink water. | — | 1·I 92·drink 150·water |
-| 57 | Mother gives water. | — | 42·mother 128·give 150·water |
-| 58 | The dog eats fish. | — | 47·dog 93·eat 45·fish |
-| 59 | I see the sun. | — | 1·I 101·see 147·sun |
-| 60 | The sun is red. | — | 147·sun 172·red |
-| 61 | The night is black. | — | 177·night 176·black |
-| 62 | Who comes? | — | 11·who 122·come |
-| 63 | He knows. | — | 3·he 103·know |
-| 64 | The water is near. | — | 150·water 197·near |
-| 65 | The tooth is white. | — | 77·tooth 175·white |
+| 56 | Mother gives water. | — | 42·mother 128·give 150·water |
+| 57 | The dog eats fish. | — | 47·dog 93·eat 45·fish |
+| 58 | I see the sun. | — | 1·I 101·see 147·sun |
+| 59 | The sun is red. | — | 147·sun 172·red |
+| 60 | The night is black. | — | 177·night 176·black |
+| 61 | Who comes? | — | 11·who 122·come |
+| 62 | He knows. | — | 3·he 103·know |
+| 63 | The water is near. | — | 150·water 197·near |
+| 64 | The tooth is white. | — | 77·tooth 175·white |

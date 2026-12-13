@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | Hinalikan ni Tom ang palaka. | — | `14152350` |
 | 2 | Anong sinusubukan mong itago sa akin? | — | `14146664` |
 | 3 | Napapatawa ko ang kahit sino. | — | `14146108` |
@@ -72,33 +74,17 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Nahanap ko na ang susi na hinahanap ko. | — | `14141082` |
 | 49 | Magaling mag-gitara si Tom. | — | `14141081` |
 | 50 | Wala sa listahan si Tom. | — | `14141080` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
 | 51 | Uminom ako ng tubig. | Uminom ako ng tubig. | `kurasi-asisten` |
 | 52 | Nagluluto ang ina ng kanin. | Nagluluto ang ina ng kanin. | `kurasi-asisten` |
 | 53 | Napakaganda ng langit. | Napakaganda ng langit. | `kurasi-asisten` |
 | 54 | Pumunta kami sa paaralan. | Pumunta kami sa paaralan. | `kurasi-asisten` |
 | 55 | Malamig ang gabi. | Malamig ang gabi. | `kurasi-asisten` |
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
-| 56 | Uminom ako ng tubig. | — | 1·ako 92·uminom 150·tubig |
-| 57 | Kumain ang aso ng isda. | — | 47·aso 93·kumain 45·isda |
-| 58 | Nakikita ko ang araw. | — | 101·makita 147·araw |
-| 59 | Pula ang araw. | — | 172·pula 147·araw |
-| 60 | Itim ang gabi. | — | 176·itim 177·gabi |
-| 61 | Dumating ang ina. | — | 122·dumating 42·ina |
-| 62 | Sino ang dumating? | — | 11·sino 122·dumating |
-| 63 | Mabuti siya. | — | 185·mabuti 3·siya |
-| 64 | Maliit ang aso. | — | 32·maliit 47·aso |
-| 65 | Malapit ang tubig. | — | 197·malapit 150·tubig |
+| 56 | Kumain ang aso ng isda. | — | 47·aso 93·kumain 45·isda |
+| 57 | Nakikita ko ang araw. | — | 101·makita 147·araw |
+| 58 | Pula ang araw. | — | 172·pula 147·araw |
+| 59 | Itim ang gabi. | — | 176·itim 177·gabi |
+| 60 | Dumating ang ina. | — | 122·dumating 42·ina |
+| 61 | Sino ang dumating? | — | 11·sino 122·dumating |
+| 62 | Mabuti siya. | — | 185·mabuti 3·siya |
+| 63 | Maliit ang aso. | — | 32·maliit 47·aso |
+| 64 | Malapit ang tubig. | — | 197·malapit 150·tubig |

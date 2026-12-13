@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | ผมคิดว่านี่เป็นเหตุผลที่ดี | phom khit wa ni pen etupn thi di | `14138310` |
 | 2 | วันนี้ผมอยากพักผ่อน เพราะผมเหนื่อยมาก | wanni phom yak phakphon phera phom enue mak | `14134788` |
 | 3 | วันนี้ผมไม่อยากทำอะไร | wanni phom mai yak tham arai | `14134777` |
@@ -72,21 +74,6 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | สง่าราศีแก่ยูเครน | sangarasi kae yukhenn | `13123849` |
 | 49 | คุณอายุเท่าไร | khun ai thaorai | `13117248` |
 | 50 | ผมชื่อทอมครับ | phom chue thom khrap | `13115600` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
 | 51 | ผมดื่มน้ำ | — | 1·ผม 92·ดื่ม 150·น้ำ |
 | 52 | แม่ให้น้ำ | — | 42·แม่ 128·ให้ 150·น้ำ |
 | 53 | หมากินปลา | — | 47·หมา 93·กิน 45·ปลา |

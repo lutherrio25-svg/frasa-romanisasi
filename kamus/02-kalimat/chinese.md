@@ -23,6 +23,8 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | 这很容易让人误会。 | zhe hen rong yi rang ren wu hui rongyi wuhui。 | `14152403` |
 | 2 | 这个庭院挺漂亮。 | zhe ge ting yuan ting piao liang zhege tingyuan piaoliang。 | `14152391` |
 | 3 | 這牆上怎麼坑坑疤疤的？ | zhe qiang shang zen me keng keng ba ba de zheqiang zenme kengkeng baba? | `14151515` |
@@ -73,20 +75,6 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | 訪客……也許你是我的第一個訪客。但我也不總是一個人吃飯。 | fang ke fangke......ye xu ni shi wo de di yi ge fang ke yexu diyi fangke。dan wo ye bu zong shi yi ge ren chi fan yige。 | `14132058` |
 | 49 | 我怀疑这份数据是假的。 | wo huai yi zhe fen shu ju shi jia de huaiyi zhefen shuju。 | `14123923` |
 | 50 | 我们在不同的城市工作。 | wo men zai bu tong de cheng shi gong zuo women butong chengshi gongzuo。 | `14123686` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: panjang8–220 + wajib ada Hanzi) · urutan `created`
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR) — audit1/1 bersih
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa → `04-tata-bahasa` (menyusul)
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
 | 51 | 我喝水。 | — | 1·我 92·喝 150·水 |
 | 52 | 妈妈给我水。 | — | 42·妈妈 128·给 1·我 150·水 |
 | 53 | 狗吃鱼。 | — | 47·狗 93·吃 45·鱼 |

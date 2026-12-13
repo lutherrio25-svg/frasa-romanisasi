@@ -18,46 +18,39 @@ verifikasi programatik · atribusi via ID Tatoeba.
 
 | № | Kalimat | Romanisasi (mesin) | ID |
 |---|---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | O nia oan maka ne'e Betty? | O nia oan maka ne'e Betty? | `3177379` |
 | 2 | Iha ema nain sanulu iha fatin ida nee. | Iha ema nain sanulu iha fatin ida nee. | `3177378` |
 | 3 | Ha'u iha busa rua. | Ha'u iha busa rua. | `3154981` |
 | 4 | Hau presija ema ida hodi koalia. | Hau presija ema ida hodi koalia. | `3177365` |
-| 5 | O nia oan maka ne'e Betty? | O nia oan maka ne'e Betty? | `3177379` |
-| 6 | Bondia! | Bondia! | `7356083` |
-| 7 | Bondia. | Bondia. | `7356084` |
-| 8 | Di'ak ka lae? | Di'ak ka lae? | `7356088` |
-| 9 | Ha'u di'ak. | Ha'u di'ak. | `7356090` |
-| 10 | Obrigadu! | Obrigadu! | `7356095` |
-| 11 | Obrigada! | Obrigada! | `7356096` |
-| 12 | Obrigadu. | Obrigadu. | `7356098` |
-| 13 | Obrigada. | Obrigada. | `7356100` |
-| 14 | Lae | Lae | `7356116` |
-| 15 | Lae | Lae | `7356116` |
-| 16 | Lae | Lae | `7356116` |
-| 17 | Ha'u' la komprende. | Ha'u' la komprende. | `7356121` |
-| 18 | Ha'u' komprende! | Ha'u' komprende! | `7356124` |
-| 19 | Ha'u' komprende. | Ha'u' komprende. | `7356126` |
-| 20 | Ha'u' komprende. | Ha'u' komprende. | `7356126` |
-| 21 | O bulak ka? | O bulak ka? | `7356173` |
-| 22 | O gosta ha'u ka lae? | O gosta ha'u ka lae? | `7356175` |
-| 23 | Ha'u karee. | Ha'u karee. | `7356176` |
-| 24 | Ha'u karee. | Ha'u karee. | `7356176` |
-| 25 | Ha'u karee. | Ha'u karee. | `7356176` |
-| 26 | Ha'u karee. | Ha'u karee. | `7356176` |
-| 27 | Ha'u karee. | Ha'u karee. | `7356176` |
-| 28 | Labele fuma iha ne'e. | Labele fuma iha ne'e. | `7356195` |
-| 29 | Ha'u ladauk han etu. | Ha'u ladauk han etu. | `7356233` |
-| 30 | O nia sepatu iha ne'e. | O nia sepatu iha ne'e. | `3177380` |
-| 31 | Fo o nia osan mai. | Fo o nia osan mai. | `3177382` |
-| 32 | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | `7918814` |
-| 33 | Hau presija ema ida hodi koalia. | Hau presija ema ida hodi koalia. | `3177365` |
-| 34 | Au hemi bee. | Au hemi bee. | `kurasi-asisten` |
-| 35 | Inan han kanin. | Inan han kanin. | `kurasi-asisten` |
-| 36 | Laran boot tebes. | Laran boot tebes. | `kurasi-asisten` |
-| 37 | Ami bai eskola. | Ami bai eskola. | `kurasi-asisten` |
-| 38 | Ano-teen fridu. | Ano-teen fridu. | `kurasi-asisten` |
-| 39 | Au han kanin | Au han kanin | `kurasi-asisten swadesh` |
-| 40 | Nia hemi bee | Nia hemi bee | `kurasi-asisten swadesh` |
-| 41 | Uma boot tebes | Uma boot tebes | `kurasi-asisten swadesh` |
-| 42 | Ami bai eskola | Ami bai eskola | `kurasi-asisten swadesh` |
-| 43 | Loron ida rahun | Loron ida rahun | `kurasi-asisten swadesh` |
+| 5 | Bondia! | Bondia! | `7356083` |
+| 6 | Bondia. | Bondia. | `7356084` |
+| 7 | Di'ak ka lae? | Di'ak ka lae? | `7356088` |
+| 8 | Ha'u di'ak. | Ha'u di'ak. | `7356090` |
+| 9 | Obrigadu! | Obrigadu! | `7356095` |
+| 10 | Obrigada! | Obrigada! | `7356096` |
+| 11 | Obrigadu. | Obrigadu. | `7356098` |
+| 12 | Obrigada. | Obrigada. | `7356100` |
+| 13 | Lae | Lae | `7356116` |
+| 14 | Ha'u' la komprende. | Ha'u' la komprende. | `7356121` |
+| 15 | Ha'u' komprende! | Ha'u' komprende! | `7356124` |
+| 16 | Ha'u' komprende. | Ha'u' komprende. | `7356126` |
+| 17 | O bulak ka? | O bulak ka? | `7356173` |
+| 18 | O gosta ha'u ka lae? | O gosta ha'u ka lae? | `7356175` |
+| 19 | Ha'u karee. | Ha'u karee. | `7356176` |
+| 20 | Labele fuma iha ne'e. | Labele fuma iha ne'e. | `7356195` |
+| 21 | Ha'u ladauk han etu. | Ha'u ladauk han etu. | `7356233` |
+| 22 | O nia sepatu iha ne'e. | O nia sepatu iha ne'e. | `3177380` |
+| 23 | Fo o nia osan mai. | Fo o nia osan mai. | `3177382` |
+| 24 | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | `7918814` |
+| 25 | Au hemi bee. | Au hemi bee. | `kurasi-asisten` |
+| 26 | Inan han kanin. | Inan han kanin. | `kurasi-asisten` |
+| 27 | Laran boot tebes. | Laran boot tebes. | `kurasi-asisten` |
+| 28 | Ami bai eskola. | Ami bai eskola. | `kurasi-asisten` |
+| 29 | Ano-teen fridu. | Ano-teen fridu. | `kurasi-asisten` |
+| 30 | Au han kanin | Au han kanin | `kurasi-asisten swadesh` |
+| 31 | Nia hemi bee | Nia hemi bee | `kurasi-asisten swadesh` |
+| 32 | Uma boot tebes | Uma boot tebes | `kurasi-asisten swadesh` |
+| 33 | Ami bai eskola | Ami bai eskola | `kurasi-asisten swadesh` |
+| 34 | Loron ida rahun | Loron ida rahun | `kurasi-asisten swadesh` |

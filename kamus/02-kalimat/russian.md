@@ -22,6 +22,8 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 | # | Kalimat (mentah) | Romanisasi (mesin) | ID |
 |---|---|---|
+| № | Kalimat | Romanisasi | Sumber |
+|---|---|---|---|
 | 1 | Том не помнил, что Мэри сказала. | Tom ne pomnil, chto Meri skazala. | `14152427` |
 | 2 | Ничего из сказанного им не было правдой. | Nichego iz skazannogo im ne bylo pravdoj. | `14152421` |
 | 3 | Он не сказал ни слова правды. | On ne skazal ni slova pravdy. | `14152420` |
@@ -62,38 +64,20 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 38 | Сколько времени ему требуется на перевод этой книги? | Skol'ko vremeni emu trebuetsja na perevod etoj knigi? | `14152374` |
 | 39 | Сколько времени у тебя занял перевод этой книги? | Skol'ko vremeni u tebja zanjal perevod etoj knigi? | `14152373` |
 | 40 | Сколько времени у Вас занял перевод этой книги? | Skol'ko vremeni u Vas zanjal perevod etoj knigi? | `14152372` |
-| 41 | Сколько времени у вас занял перевод этой книги? | Skol'ko vremeni u vas zanjal perevod etoj knigi? | `14152371` |
-| 42 | Как долго ты переводил эту книгу? | Kak dolgo ty perevodil etu knigu? | `14152370` |
-| 43 | Сколько времени у вас ушло на перевод этой книги? | Skol'ko vremeni u vas ushlo na perevod etoj knigi? | `14152369` |
-| 44 | Сколько времени вам понадобилось, чтобы перевести эту книгу? | Skol'ko vremeni vam ponadobilos', chtoby perevesti etu knigu? | `14152368` |
-| 45 | Сколько времени у Вас ушло на перевод этой книги? | Skol'ko vremeni u Vas ushlo na perevod etoj knigi? | `14152367` |
-| 46 | Сколько времени Вам понадобилось, чтобы перевести эту книгу? | Skol'ko vremeni Vam ponadobilos', chtoby perevesti etu knigu? | `14152366` |
-| 47 | Сколько времени тебе понадобилось, чтобы перевести книгу? | Skol'ko vremeni tebe ponadobilos', chtoby perevesti knigu? | `14152365` |
-| 48 | Сколько времени тебе потребовалось, чтобы перевести книгу? | Skol'ko vremeni tebe potrebovalos', chtoby perevesti knigu? | `14152364` |
-| 49 | Сколько времени у тебя ушло на перевод книги? | Skol'ko vremeni u tebja ushlo na perevod knigi? | `14152363` |
-| 50 | Сколько времени Вам понадобилось, чтобы перевести книгу? | Skol'ko vremeni Vam ponadobilos', chtoby perevesti knigu? | `14152362` |
-
-> Kolom **Romanisasi (mesin)** = output mesin `../xx.py` per baris (amandemen
-> anti-dobel 2026-12-10) — berguna sebagai data uji baca lirik. Bahasa Latin murni = `—`.
-
-## Rekap (terverifikasi programatik)
-- **50 kalimat** (filter: multi-kata12–220 huruf; skrip tanpa spasi
-  ja/zh/th = panjang saja) · urutan `created` (konten klasik Tatoeba)
-- **Total baris mentah: 50** · tanpa terjemahan ✓
-
-## Status
-- ✅ Kalimat asli ditulis (2026-12-10, Tatoeba CC BY2.0 FR)
-- ⏳ Terjemahan kalimat → `03-arti-dan-bukti` (menyusul)
-- ⏳ Pola rinci per bahasa (partikel, kedudukan) → `04-tata-bahasa` (menyusul)
-
-> kalimat disusun dari kosakata 01 [digabung 2026-12-13]
-| 51 | Я пью воду. | — | 1·я 92·пить 150·вода |
-| 52 | Мать даёт воду. | — | 42·мать 128·давать 150·вода |
-| 53 | Собака ест рыбу. | — | 47·собака 93·есть 45·рыба |
-| 54 | Я вижу солнце. | — | 1·я 101·видеть 147·солнце |
-| 55 | Солнце красное. | — | 147·солнце 172·красный |
-| 56 | Ночь чёрная. | — | 177·ночь 176·чёрный |
-| 57 | Кто приходит? | — | 11·кто 122·приходить |
-| 58 | Он знает. | — | 3·он 103·знать |
-| 59 | Вода близка. | — | 150·вода 197·близкий |
-| 60 | Зуб белый. | — | 77·зуб 175·белый |
+| 41 | Как долго ты переводил эту книгу? | Kak dolgo ty perevodil etu knigu? | `14152370` |
+| 42 | Сколько времени у вас ушло на перевод этой книги? | Skol'ko vremeni u vas ushlo na perevod etoj knigi? | `14152369` |
+| 43 | Сколько времени вам понадобилось, чтобы перевести эту книгу? | Skol'ko vremeni vam ponadobilos', chtoby perevesti etu knigu? | `14152368` |
+| 44 | Сколько времени тебе понадобилось, чтобы перевести книгу? | Skol'ko vremeni tebe ponadobilos', chtoby perevesti knigu? | `14152365` |
+| 45 | Сколько времени тебе потребовалось, чтобы перевести книгу? | Skol'ko vremeni tebe potrebovalos', chtoby perevesti knigu? | `14152364` |
+| 46 | Сколько времени у тебя ушло на перевод книги? | Skol'ko vremeni u tebja ushlo na perevod knigi? | `14152363` |
+| 47 | Сколько времени Вам понадобилось, чтобы перевести книгу? | Skol'ko vremeni Vam ponadobilos', chtoby perevesti knigu? | `14152362` |
+| 48 | Я пью воду. | — | 1·я 92·пить 150·вода |
+| 49 | Мать даёт воду. | — | 42·мать 128·давать 150·вода |
+| 50 | Собака ест рыбу. | — | 47·собака 93·есть 45·рыба |
+| 51 | Я вижу солнце. | — | 1·я 101·видеть 147·солнце |
+| 52 | Солнце красное. | — | 147·солнце 172·красный |
+| 53 | Ночь чёрная. | — | 177·ночь 176·чёрный |
+| 54 | Кто приходит? | — | 11·кто 122·приходить |
+| 55 | Он знает. | — | 3·он 103·знать |
+| 56 | Вода близка. | — | 150·вода 197·близкий |
+| 57 | Зуб белый. | — | 77·зуб 175·белый |
