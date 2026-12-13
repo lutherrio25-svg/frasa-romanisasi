@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "frasa-romanisasi"
-version = "1.0.0"
-description = "Kamus romanisasi frasa per bahasa — mesin romanisasi lokal Song ID (desktop & APK)"
+version = "1.1.0"
+description = "Romanisasi & terjemahan offline sadar-bahasa (API ala anyascii) — 14 bahasa"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "Apache-2.0" }
@@ -26,11 +26,14 @@ Homepage = "https://github.com/lutherrio25-svg/frasa-romanisasi"
 Source = "https://github.com/lutherrio25-svg/frasa-romanisasi"
 
 [tool.setuptools]
-# Modul runtime saja — bench_tool/run_all adalah alat dev (butuh path song-id),
-# tidak ikut wheel.
-py-modules = [
-    "romanisasi",
-    "common",
-    "ja", "ko", "zh", "hi", "ar",
-    "ru", "th", "tr", "vi",
-]
+# Paket 'frasa' = folder mesin/ [API ala anyascii: romanize/translate].
+# bench_tool/run_all/laboratorium = alat dev, tidak ikut wheel.
+package-dir = { "frasa" = "mesin" }
+packages = ["frasa"]
+
+[project.optional-dependencies]
+ja = ["pykakasi", "fugashi"]
+zh = ["pypinyin", "jieba"]
+th = ["pythainlp"]
+hi = ["aksharamukha"]
+all = ["pykakasi", "fugashi", "pypinyin", "jieba", "pythainlp", "aksharamukha"]

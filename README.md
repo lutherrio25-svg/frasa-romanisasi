@@ -210,3 +210,28 @@ Build sendiri: `pip wheel . -w dist --no-deps`.
 ## Lisensi
 
 **Apache License2.0** — lihat [`LICENSE`](LICENSE). ©2026 STAR Corps Bks.
+
+
+## Pemakaian sebagai modul (API ala anyascii)
+
+```bash
+pip install -e .            # dari clone repo ini
+pip install -e ".[ja,zh]"  # + pustaka backend per bahasa (opsional, lazy)
+```
+
+```python
+from frasa import romanize, translate
+
+romanize("프라이버시", "ko")        # → "peuraibeosi"   [sadar bahasa, bukan per-karakter]
+romanize("привет", "ru")           # → "privet"
+romanize("プロバシ")               # → deteksi skrip otomatis [moda mirip anyascii]
+translate("saya makan nasi", "ms") # → "aku makan nasi"  [butuh data kamus]
+```
+
+Bedanya dengan [anyascii](https://github.com/anyascii/anyascii): anyascii =
+transliterasi **per-karakter** (tabel Unicode, tanpa bahasa, semua skrip);
+frasa = pembacaan **sadar-bahasa** (kanji→kana, pinyin, RTGS, iuliia) +
+terjemahan rute bank kata. Romanisasi berdiri sendiri tanpa data (tabel
+tertanam + pustaka opsional di-import lazy); terjemahan butuh folder `kamus/`
+— saat terpasang sebagai paket, arahkan env `FRASA_DATA` ke folder yang
+memuat `kamus/`.
