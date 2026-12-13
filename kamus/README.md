@@ -1,38 +1,67 @@
-# Kamus — 7 lapisan data (00–06) untuk mesin romanisasi & terjemahan
+# Kamus — 7 lapisan data mesin romanisasi & terjemahan
 
-> **Status 2026-12-11: SEMUA lapisan terisi.** Bank 20.654 kata 12 bahasa
-> (Romanisasi 68.852 · Arti 20.654 sah + 800rb kandidat terkelola),
-> mesin terjemahan tanpa LLM sudah berjalan (`../terjemahan.py`, bench
-> 0,471/0,416 vs terjemahan manusia), pipeline mutu `../laboratorium/perbarui_bank.py`
-> menjaga ambang >80% tiap batch.
+> **Disusun ulang 2026-12-13 menurut URUTAN FUNGSIONAL** — urutan cara mesin
+> (`../mesin/terjemahan.py`) benar-benar memakai datanya, bukan urutan
+> abjad/visi. Angka = verifikasi programatik 2026-12-13.
+> **14 bahasa** · bank **131.351 baris bermakna** · kalimat **818** · label **173.743+** ·
+> POS **1,13 juta** · inventaris **2,2 juta+** · bench 0,392/0,360 vs manusia.
 
-## Struktur folder
+## Peta fungsional — alur kerja mesin per tahap
 
-> Lapisan **06-kelancaran** (model bahasa Indonesia adaptif) = pemilih
-> susunan/kata paling alami — lihat `06-kelancaran/README.md`.
+```
+MASUKAN (teks sumber)
+  │
+  ├─ TAHAP 1 · NORMALISASI KARAKTER ────────────────► [00-karakter]
+  │    deteksi aksara · NFC/NFD · kelas Unicode · romanisasi dasar
+  │
+  ├─ TAHAP 2 · TOKENISASI & TAMENG ─────────────────► [04 label] + [05 inventaris]
+  │    segmentasi kamus utk km/lo/my · tameng nama [jangan terjemahkan]
+  │    + [01-kata] sbg leksikon segmentasi
+  │
+  ├─ TAHAP 3 · PENANDAAN PERAN ─────────────────────► [04 POS] + [02 pola]
+  │    gol kata [POS Wiktionary + turunan ARTI] · peran kalimat S-P-O-Pel-K
+  │
+  ├─ TAHAP 4 · LOOKUP KASKADE BUKTI ────────────────► [01-kata] + [03-arti-dan-bukti]
+  │    arti kurasi ≥ glosa-persis ≥ kandidat-POS ≥ kandidat ≥ romanisasi
+  │
+  ├─ TAHAP 5 · PERAKITAN KALIMAT ───────────────────► [02 pola-kalimat] + [04 frasa/aturan]
+  │    8 pola baku Indonesia · urutan per bahasa · frasa kolokasi
+  │
+  ├─ TAHAP 6 · PERINGKAT & PILIH ───────────────────► [05 Frek T1-T3] + [06-kelancaran]
+  │    N-best · kunci ganda · LM unigram/bigram/trigram
+  │
+  └─► KELUARAN (romanisasi + terjemahan)
+```
 
-### FASE BASIC — MENTAH ✅ (selesai)
-| # | Folder | Isi |
-|---|---|---|
-|0| **`00-karakter/`** ← induk kelas karakter | `huruf/` ✅ (60 aksara) · `angka/` ✅ (2.247 titik/119 blok) · `simbol/` ✅ (P*860·S*8760 (UCD 18.0.0)) + `batas-kelas-karakter.md` (peta7 kelas &12 jebakan) |
-|1| `01-kata/` ✅ | **16 bahasa** (semua internasional; lokal 0 — jv/su + 5 lain DIHAPUS operator) — Swadesh mentah + frekuensi wordfreq — TANPA padanan arti |
-|2| `02-kalimat/` ✅ | **495 kalimat · 12 bahasa** (Tatoeba CC BY2.0 + ID) + peta pola S-P-O/S-O-V/V-S-O — TANPA terjemahan |
+## Lapisan menurut urutan fungsional
 
-### FASE TERJEMAHAN & KEDALAMAN (✅ TERISI — lihat 03/04/05)
-| # | Folder | Isi |
-|---|---|---|
-|3| `03-arti-dan-bukti/` | Padanan arti + jejak sumber (3.522 padanan + `mesin/` 800.816 kandidat perlu verifikasi) |
-|4| `04-tata-bahasa/` | Label POS, ragam, partikel |
-|5| `05-perluasan-frekuensi/` | Ekspansi urut frekuensi + coverage test lirik |
+| Urut fungsi | Lapisan | Peran di mesin | Isi terverifikasi |
+|---|---|---|---|
+| **1** | [`00-karakter/`](00-karakter/) | normalisasi & identifikasi skrip masukan | 60 aksara · 2.247 titik angka/119 blok · P\*860 + S\*8.760 (UCD 18.0.0) · peta 7 kelas + 12 jebakan |
+| **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **173.743+** entri [nama/toponim/merek = jangan diterjemahkan] |
+| **2** | [`05-perluasan-frekuensi/`](05-perluasan-frekuensi/) **(inventaris)** | kamus segmentasi km/lo/my + tier T1-T3 | inventaris **2.200.000+** baris [kata+Frek] · kandidat-perluasan [antrian terukur] |
+| **2–3** | [`01-kata/`](01-kata/) | leksikon utama + kunci jawaban verifikasi | **131.351 baris bermakna** 14 bahasa · Arti = Indonesia, 1 makna tunggal · Frek dari korpus nyata |
+| **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1,13 juta** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
+| **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` ±247rb kandidat PERLU VERIFIKASI · jejak promosi terukur |
+| **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **818 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
+| **5–6** | [`05/`](05-perluasan-frekuensi/) **(Frek)** | peringkat kandidat | tier T1 ≤10.000 · T2 ≤100.000 · T3 sisanya |
+| **6** | [`06-kelancaran/`](06-kelancaran/) | model bahasa target [pemilih akhir] | ngram-id: unigram 60rb · bigram 162rb · **trigram 648rb** [backoff penuh] |
 
-## Peta ke aset yang sudah ada (jangan didobel)
-- ~~`../bank-kata/`~~ **DIBUANG operator 2026-12-10** — data hidup kini = bank `01-kata` (lihat `01-kata/README.md`).
-- Engine + bench → `../laboratorium/`
-- Backend aksara → `../xx.py` — `00-karakter/huruf` mencatat KEPUTUSAN standarnya.
+> Penomoran folder **sengaja stabil** [00–06 = urutan visi linguistik:
+> karakter→kata→kalimat→arti→tata bahasa→frekuensi→kelancaran] — dipakai
+> 60+ skrip & bench; **urutan fungsional** di atas adalah cara membaca
+> fungsinya. Jangan menukar nomor folder; baca tabel ini sebagai peta jalannya data.
 
-## Aturan kontribusi
-1. Fase BASIC = **MENTAH, tanpa terjemahan** — padanan Indonesia baru di03.
-2. Data masuk folder fase yang sesuai; tanpa data mentah di akar.
-3. Sumber + lisensi wajib (CC BY-SA = atribusi; tanpa lisensi = jangan disalin).
-4. Kelas karakter: arbiter = Unicode (`L*` huruf, `N*` angka, `P*/S*` simbol,
-   `M*` = diakritik menempel huruf) — lihat `00-karakter/batas-kelas-karakter.md`.
+## Aturan lintas lapisan (identik di README tiap lapisan)
+
+1. **Baris bermakna saja** yang hidup di `01-kata` — sisanya `05/inventaris`
+2. **Sumber + lisensi wajib** per baris/berkas; kurasi asisten ditandai jujur
+3. **Ambang >80%** untuk promosi kandidat → bank [sub-grup diukur dulu]
+4. **Maks 49.999 baris/file** bank; tanpa kata terpotong; pecah per 20.000
+5. **Verifikasi programatik** — angka dihitung dari file, ragu → `perlu verifikasi`
+
+## Peta ke aset lain (jangan didobel)
+
+- Mesin & pabrik → `../mesin/` + `../laboratorium/` · bench & laporan → `../hasil/`
+- Romanisasi backend → `../mesin/romanisasi.py` [keputusan aksara dicatat di `00`]
+- Keputusan & riwayat → `01-kata/sumber-kata.md` · `03/jejak-kurasi.md` · `../hasil/bench-kamus/`
