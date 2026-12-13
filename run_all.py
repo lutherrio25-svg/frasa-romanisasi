@@ -1,7 +1,7 @@
 """Jalankan SEMUA bahasa (1 file per bahasa) -> hasil/*.json + ringkasan.
 
     python run_all.py [ja zh ko ...]        # kosong = semua
-    python run_all.py --lang hi --lang ko   # 1 bahasa saja (iterasi cepat)
+    python run_all.py --lang ja --lang ko   # 1 bahasa saja (iterasi cepat)
     python run_all.py --refresh             # paksa fetch ulang (abaikan cache)
 
 Fetch Genius di-cache di hasil/cache/<kode>.json sehingga run berikutnya
