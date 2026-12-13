@@ -123,7 +123,7 @@ CC BY 4.0 GeoNames, dst. pada tabel di atas); atribusi wajib saat redistribusi.
 | `ja.py … tr.py` | seed lagu + catatan + field `pelajaran` per bahasa (11 runner = bahasa kamus) |
 | `uji_e2e.py` | **uji menyeluruh repo** (kompilasi · mesin · integritas bank · alat · kredensial) — satu perintah |
 | `kamus/` | bank kata + label + POS + dokumen lapisan 00–05 |
-| `laboratorium/` | alat kelola bank: `perbarui_bank.py` (pipeline mutu ambang >80%), `regen_rom.py`, `isi_arti.py`, `bench_kamus.py` |
+| `laboratorium/` | alat kelola bank: `perawatan/perbarui_bank.py` (pipeline mutu ambang >80%), `bangun/regen_rom.py`, `bangun/isi_arti.py`, `uji/bench_kamus.py` |
 | `hasil/` | keluaran ukur (`ringkasan.json`, `<kode>.json`, `bench-kamus/`) — **tertimpa tiap run** |
 
 **Library Python:** `fugashi`+Unidic, `pykakasi`, `pypinyin`, `jieba`,

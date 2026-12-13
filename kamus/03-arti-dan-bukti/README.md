@@ -57,5 +57,5 @@ mengonfirmasi 7% cocok persis → **tetap di bawah ambang 80%, ditahan jujur**.
 
 ## Konsumen
 
-`mesin/terjemahan.py` (kaskade bukti) · `laboratorium/isi_arti.py` /
-`perbarui_bank.py` · `alat/uji_terjemahan.py` · `alat/uji_e2e.py`.
+`mesin/terjemahan.py` (kaskade bukti) · `laboratorium/bangun/isi_arti.py` /
+`perawatan/perbarui_bank.py` · `alat/uji_terjemahan.py` · `alat/uji_e2e.py`.

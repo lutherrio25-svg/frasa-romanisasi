@@ -42,7 +42,7 @@ terbalik). Kata + Frek penuh (1.513.692 baris) ada di `../05-perluasan-frekuensi
 `| № | Kata | Romanisasi | Arti | Frek |` — urut abjad · nomor lanjut antar
 file · **maks 20.000 baris/file · tanpa kata terpotong** (aturan operator:
 1 file jangan sampai penuh 50.000; kata yang tidak muat dipindah ke file baru).
-- **Romanisasi** = output mesin (cache tampilan; buat ulang `../laboratorium/regen_rom.py`)
+- **Romanisasi** = output mesin (cache tampilan; buat ulang `../laboratorium/bangun/regen_rom.py`)
 - **Arti** = padanan **Indonesia** terkurasi, satu makna tunggal — tier bukti
   tertinggi mesin; jejak bukti di `../03-arti-dan-bukti/`
 - **Frek** = peringkat frekuensi korpus (999999 = belum terhitung)
@@ -64,8 +64,8 @@ Indonesia = bahasa sasaran (Kata+Frek; Arti dirinya sendiri).
 ## Alur pertumbuhan (ambang operator: mutu >80%, bukan kuantitas)
 
 1. Kandidat masuk `../03-arti-dan-bukti/mesin/` sebagai **PERLU VERIFIKASI**
-2. Lolos ambang terukur / konfirmasi penutur → `../laboratorium/isi_arti.py` membuat baris baru
-3. Ambig → daftar verifikasi (`../laboratorium/perbarui_bank.py`) → ulangi langkah 2
+2. Lolos ambang terukur / konfirmasi penutur → `../laboratorium/bangun/isi_arti.py` membuat baris baru
+3. Ambig → daftar verifikasi (`../laboratorium/perawatan/perbarui_bank.py`) → ulangi langkah 2
 4. Baris kosong arti **tidak disimpan** — bank 100% bermakna
 
 ## Lain

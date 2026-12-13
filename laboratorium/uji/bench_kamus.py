@@ -37,7 +37,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-AKAR = Path(__file__).resolve().parent
+AKAR = Path(__file__).resolve().parent.parent   # laboratorium/ [pindah ke uji/ 2026-12-13]
 # bank-kata DIBUANG operator 2026-12-10 (file basi) — bank kini = kamus/01-kata
 # (bank kata urut abjad + kolom Romanisasi/Arti/Frek). Workspace bench = bench/<bahasa>/
 BANK = AKAR.parent / "kamus" / "01-kata"     # sumber kata+arti

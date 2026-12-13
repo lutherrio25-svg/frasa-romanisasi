@@ -26,10 +26,15 @@ def cek(nama, fn):
 
 def t_kompilasi():
     py = [os.path.join(AKAR, f) for f in os.listdir(AKAR) if f.endswith(".py")]
-    for folder in ("mesin", "runner", "alat", "laboratorium"):
+    for folder in ("mesin", "runner", "alat", "laboratorium",
+                   os.path.join("laboratorium", "bangun"),
+                   os.path.join("laboratorium", "panen"),
+                   os.path.join("laboratorium", "perawatan"),
+                   os.path.join("laboratorium", "audit"),
+                   os.path.join("laboratorium", "uji")):
         py += [os.path.join(AKAR, folder, f)
                for f in os.listdir(os.path.join(AKAR, folder)) if f.endswith(".py")]
-    py.append(os.path.join(AKAR, "laboratorium", "penilai_cakupan.py"))
+    py.append(os.path.join(AKAR, "laboratorium", "audit", "penilai_cakupan.py"))
     for p in py:
         subprocess.run([sys.executable, "-m", "py_compile", p], check=True, capture_output=True)
 
@@ -94,8 +99,8 @@ def t_data_wajib():
 
 
 def t_alat():
-    for cmd in (["laboratorium/isi_arti.py", "--dry"],
-                ["laboratorium/bench_kamus.py", "extract", "--bahasa", "ms"]):
+    for cmd in (["laboratorium/bangun/isi_arti.py", "--dry"],
+                ["laboratorium/uji/bench_kamus.py", "extract", "--bahasa", "ms"]):
         skrip = os.path.join(AKAR, cmd[0])
         r = subprocess.run([sys.executable, skrip] + cmd[1:],
                            capture_output=True, text=True, timeout=300)

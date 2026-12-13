@@ -1,23 +1,23 @@
 # Kamus-terjemahan — alat kelola bank & bench kamus
 
 Toolkit **offline, tanpa LLM** untuk mengelola data kamus `../kamus/` dan
-mengukur kualitasnya. Mesin produknya sendiri ada di root: `../romanisasi.py`
-(romanisasi) dan `../terjemahan.py` (terjemahan rute bank kata).
+mengukur kualitasnya. Mesin produknya sendiri ada di `../mesin/`: `romanisasi.py`
+(romanisasi) dan `terjemahan.py` (terjemahan rute bank kata + dekoder frasa).
 
 > Sejarah: folder ini pernah berisi engine kamus Latin SEA era `bank-kata/`
 > (`kamus_latin_id.py` dkk). **bank-kata dibuang operator 2026-12-10** dan
 > alatnya ikut dihapus — datanya kini hidup di bank `../kamus/01-kata/`
-> (3.085.881 baris, 15 bahasa). Lihat `../kamus/01-kata/sumber-kata.md`.
+> (137.590 baris, 14 bahasa). Lihat `../kamus/01-kata/sumber-kata.md`.
 
 ## Struktur
 
 ```
 laboratorium/
-├── bench_kamus.py     # bench silang padanan: extract (bank) -> referensi buta -> compare
-├── isi_arti.py        # pengisi kolom Arti bank dari kandidat tunggal (mode --dry)
-├── perbarui_bank.py   # PIPELINE MUTU: ukur akurasi -> isi yang lolos ambang >80%
+├── uji/bench_kamus.py     # bench silang padanan: extract (bank) -> referensi buta -> compare
+├── bangun/isi_arti.py        # pengisi kolom Arti bank dari kandidat tunggal (mode --dry)
+├── perawatan/perbarui_bank.py   # PIPELINE MUTU: ukur akurasi -> isi yang lolos ambang >80%
 │                      #   -> daftar verifikasi penutur utk yang ditahan -> laporan
-├── regen_rom.py       # regenerasi kolom Romanisasi bank dari engine terkini
+├── bangun/regen_rom.py       # regenerasi kolom Romanisasi bank dari engine terkini
 ├── bench/<kode>/      # kerja bench: _bench_kata.txt (aman utk referensi buta),
 │                      #   _bench_referensi.txt (ditulis penutur), _bench_hasil.json
 ├── sumber/swadesh_wiktionary.json   # mentahan parse Swadesh (provenans, CC BY-SA 4.0)
@@ -27,10 +27,10 @@ laboratorium/
 ## Alur mutu bank (perintah utama)
 
 ```
-python laboratorium/perbarui_bank.py            # ukur + isi + laporan
-python laboratorium/perbarui_bank.py --dry      # ukur & laporkan saja
-python laboratorium/regen_rom.py [--dry]        # sinkronkan kolom Romanisasi
-python laboratorium/isi_arti.py [--dry]         # isi batch terarah
+python laboratorium/perawatan/perbarui_bank.py            # ukur + isi + laporan
+python laboratorium/perawatan/perbarui_bank.py --dry      # ukur & laporkan saja
+python laboratorium/bangun/regen_rom.py [--dry]        # sinkronkan kolom Romanisasi
+python laboratorium/bangun/isi_arti.py [--dry]         # isi batch terarah
 ```
 
 Aturan yang dijalankan pipeline (keputusan operator):
@@ -45,9 +45,9 @@ Aturan yang dijalankan pipeline (keputusan operator):
 ## Bench silang padanan
 
 ```
-python laboratorium/bench_kamus.py extract --bahasa ms   # -> bench/ms/_bench_kata.txt
+python laboratorium/uji/bench_kamus.py extract --bahasa ms   # -> bench/ms/_bench_kata.txt
 # (penutur menulis bench/ms/_bench_referensi.txt: "kata = arti" per baris)
-python laboratorium/bench_kamus.py compare --bahasa ms   # -> bench/ms/_bench_hasil.json
+python laboratorium/uji/bench_kamus.py compare --bahasa ms   # -> bench/ms/_bench_hasil.json
 ```
 
 `extract` hanya mengeluarkan **kata tanpa arti** (aman untuk blind reference);
