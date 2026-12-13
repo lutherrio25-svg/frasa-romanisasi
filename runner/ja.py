@@ -15,28 +15,28 @@ _sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 
 from common import jalankan, simpan
 
 BAHASA = {
-    "kode": "ja",
-    "nama": "Jepang",
-    "aksara": "Hiragana/Katakana/Kanji",
-    "catatan": "pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi",
-    "pelajaran": [
-        "2026-12-07: bench recall0.826/prec0.812 (6 lagu,2 lewati) — hilang teratas kara×8, you×7, demo×4; LLM poles DITOLAK guardrail (kata259→180, LLM memangkas ~30%) — kamus lokal = acuan, poles LLM bukan syarat",
-        "bacaan kamus vs lagu: 明日 Unidic=アス tapi lagu=Ashita -> "
-        "_BACAAN_LIRIK di song-id/lirik.py (bacaan lagu menang)",
-    ],
-    "seeds": [
-        "優里 ドライフラワー",
-        "Official髭男dism ホワイトノイズ",
-        "YOASOBI アイドル",
-        "THE BEAT GARDEN エスコート",
-        "忘れらんねえよ なんもねえ",
-        "ヨルシカ ただしかたがない",
-        "米津玄師 Lemon",
-        "あいみょん マリーゴールド",
-    ],
+ "kode": "ja",
+ "nama": "Jepang",
+ "aksara": "Hiragana/Katakana/Kanji",
+ "catatan": "pipeline penuh (fugashi+POS+Hepburn) — patokan kualitas tertinggi",
+ "pelajaran": [
+ "2026-12-07: bench recall0.826/prec0.812 (6 lagu,2 lewati) — hilang teratas kara×8, you×7, demo×4",
+ "bacaan kamus vs lagu: 明日 Unidic=アス tapi lagu=Ashita -> "
+ "_BACAAN_LIRIK di song-id/lirik.py (bacaan lagu menang)",
+ ],
+ "seeds": [
+ "優里 ドライフラワー",
+ "Official髭男dism ホワイトノイズ",
+ "YOASOBI アイドル",
+ "THE BEAT GARDEN エスコート",
+ "忘れらんねえよ なんもねえ",
+ "ヨルシカ ただしかたがない",
+ "米津玄師 Lemon",
+ "あいみょん マリーゴールド",
+ ],
 }
 
 if __name__ == "__main__":
-    h = jalankan(BAHASA)
-    simpan(h)
-    print(h.get("agregat"))
+ h = jalankan(BAHASA)
+ simpan(h)
+ print(h.get("agregat"))

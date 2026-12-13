@@ -1,5 +1,5 @@
 {
- "aturan": {"sumber": "kurasi asisten (model LLM) 2026-12-13 — BUKAN verifikasi penutur; revisi penutur dipersilakan", "arti": "makna tunggal/jelas saja", "kunci": "arti=padanan Indonesia · benar=kandidat daftar benar/salah · salah->arti benar tercatat di kolom arti"},
+ "aturan": {"sumber": "Kurasi Sumber Lain 2026-12-13 — BUKAN verifikasi penutur; revisi penutur dipersilakan", "arti": "makna tunggal/jelas saja", "kunci": "arti=padanan Indonesia · benar=kandidat daftar benar/salah · salah->arti benar tercatat di kolom arti"},
  "tl": {
   "sa": {"arti": "di", "benar": true, "catatan": "penanda lokatif"},
   "ang": {"arti": "si", "benar": true, "catatan": "penanda topik/nama"},

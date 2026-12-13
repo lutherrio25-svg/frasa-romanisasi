@@ -31,7 +31,7 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 | `malay.md` · `tagalog.md` · `vietnamese.md` | padanan lemma+frasa (420 · 456 · 349) |
 | `khmer.md` · `burmese.md` · `lao.md` · `tetum.md` | glosa-persis/Swadesh Wiktionary (858 · 950 · 211 · 209) |
 | `padanan-kalimat-tatoeba.md` | 363 baris padanan kalimat ber-ID (alignmen monotonik: 339 sah jarak 1 + 1.919 kandidat jarak 2–3 **perlu verifikasi penutur**) |
-| `jejak-kurasi.md` | arsip jejak pengisian bank (glosa, kandidat, WordNet, kurasi asisten) |
+| `jejak-kurasi.md` | arsip jejak pengisian bank (glosa, kandidat, WordNet, Kurasi Sumber Lain) |
 | `sumber-arti.md` | fondasi: sumber padanan + koreksi KBBI + batas jujur |
 | `verifikasi-thai/malay/japanese/tagalog/vietnamese.md` | **daftar verifikasi penutur** — isi kolom ✍, setiap konfirmasi = satu baris naik ke bank |
 

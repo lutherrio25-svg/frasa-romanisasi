@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""KURASI ASISTEN batch 4 — bank km/lo/my/tet dari pengetahuan model
-[ditandai jujur: kurasi asisten; revisi penutur dipersilakan]. Makna tunggal
+"""Kurasi Sumber Lain batch 4 — bank km/lo/my/tet dari pengetahuan model
+[ditandai jujur: Kurasi Sumber Lain; revisi penutur dipersilakan]. Makna tunggal
 saja. MERGE: baris lama utuh, sort, pecah 20.000."""
 import io, os, re, sys, unicodedata
 

@@ -2,7 +2,7 @@
 
 > Regenerasi otomatis 2026-12-13 dari bank `01-kata` + sumber bukti.
 > Kolom Bukti: Swadesh [nomor konsep x Swadesh Indonesia, CC BY-SA 4.0] ·
-> glosa/tag Wiktionary (kaikki, CC BY-SA) · kurasi asisten [revisi penutur
+> glosa/tag Wiktionary (kaikki, CC BY-SA) · Kurasi Sumber Lain [revisi penutur
 > dipersilakan] · turunan arti. Frek = nomor konsep bila dari Swadesh.
 
 | № | Kata | Arti | Frek | Bukti |
@@ -13,7 +13,7 @@
 | 4 | ကက္ကုကမျဉ်း | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 5 | ကကြီး | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 6 | ကင်ပွန်းတပ် | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
-| 7 | ကတညုတ ကတဝေဒီ | satu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 7 | ကတညုတ ကတဝေဒီ | satu | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 8 | ကတိပေး | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 9 | ကတိုး | lima | 999999 | tag/glosa Wiktionary (kaikki) |
 | 10 | ကတော့ | daun | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -21,9 +21,9 @@
 | 12 | ကပ်ကြီးသုံးပါး | tiga | 999999 | tag/glosa Wiktionary (kaikki) |
 | 13 | ကပ်ပါး | tidak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 14 | ကမ္ဘာ | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
-| 15 | ကမ္ဘာဂြိုဟ် | bumi | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 15 | ကမ္ဘာဂြိုဟ် | bumi | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 16 | ကမ္မဝါစာ | daun | 999999 | tag/glosa Wiktionary (kaikki) |
-| 17 | ကရင်နှစ်သစ်ကူး | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 17 | ကရင်နှစ်သစ်ကူး | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 18 | ကရဝိက် | burung | 999999 | tag/glosa Wiktionary (kaikki) |
 | 19 | ကရဝေး | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 20 | ကရဝေးရွက် | daun | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -41,8 +41,8 @@
 | 32 | ကု | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 33 | ကုက္ကို | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 34 | ကုဋေ | sepuluh | 999999 | tag/glosa Wiktionary (kaikki) |
-| 35 | ကုတင် | tempat tidur | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 36 | ကုတ်အင်္ကျီ | jaket | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 35 | ကုတင် | tempat tidur | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 36 | ကုတ်အင်္ကျီ | jaket | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 37 | ကုန်ကုန် | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 38 | ကုဗ္ဘီးတိုင် | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 39 | ကုလား | semua | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -50,7 +50,7 @@
 | 41 | ကုလားဖြူ | putih | 999999 | tag/glosa Wiktionary (kaikki) |
 | 42 | ကုလားအော် | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
 | 43 | ကုသ | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
-| 44 | ကေသ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 44 | ကေသ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 45 | ကောင်း | baik | 999999 | tag/glosa Wiktionary (kaikki) |
 | 46 | ကောင်းကင် | langit | 999999 | tag/glosa Wiktionary (kaikki) |
 | 47 | ကောင်းမှု | baik | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -82,7 +82,7 @@
 | 73 | ကျွန်မ မြန်မာပါ | saya | 999999 | tag/glosa Wiktionary (kaikki) |
 | 74 | ကျွန်မတို့ | kita | 999999 | tag/glosa Wiktionary (kaikki) |
 | 75 | ကျွန်ုပ် | saya | 999999 | tag/glosa Wiktionary (kaikki) |
-| 76 | ကျွန်ုပ်တို့ | kita | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 76 | ကျွန်ုပ်တို့ | kita | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 77 | ကျွဲ | air | 999999 | tag/glosa Wiktionary (kaikki) |
 | 78 | ကျွဲပြည့်စင် | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 79 | ကြက်ခြေနီ | merah | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -91,7 +91,7 @@
 | 82 | ကြယ် | bintang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 83 | ကြာ | air | 999999 | tag/glosa Wiktionary (kaikki) |
 | 84 | ကြာကြာ | panjang | 999999 | tag/glosa Wiktionary (kaikki) |
-| 85 | ကြား | mendengar | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 85 | ကြား | mendengar | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 86 | ကြီး | besar | 999999 | tag/glosa Wiktionary (kaikki) |
 | 87 | ကြီးမား | besar | 999999 | tag/glosa Wiktionary (kaikki) |
 | 88 | ကြောင် | kucing | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -112,7 +112,7 @@
 | 103 | ခုနစ် | tujuh | 999999 | tag/glosa Wiktionary (kaikki) |
 | 104 | ခေါင်းအုံး | bantal | 999999 | tag/glosa Wiktionary (kaikki) |
 | 105 | ခေါ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
-| 106 | ချစ်ခြင်း | mencintai | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 106 | ချစ်ခြင်း | mencintai | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 107 | ချည်မန်းကွင်း | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 108 | ချမ်း | dingin | 999999 | tag/glosa Wiktionary (kaikki) |
 | 109 | ချို | manis | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -169,8 +169,8 @@
 | 160 | စတု | empat | 999999 | tag/glosa Wiktionary (kaikki) |
 | 161 | စတုဒိသာ | empat | 999999 | tag/glosa Wiktionary (kaikki) |
 | 162 | စန္ဒာ | bulan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 163 | စန္ဒီ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 164 | စန္ဒြာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 163 | စန္ဒီ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 164 | စန္ဒြာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 165 | စန်း | bulan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 166 | စပယ်ရာ | tangan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 167 | စပ် | panas | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -193,14 +193,14 @@
 | 184 | စောင် | selimut | 999999 | tag/glosa Wiktionary (kaikki) |
 | 185 | စေ့ | dua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 186 | စံပါ | akar | 999999 | tag/glosa Wiktionary (kaikki) |
-| 187 | စျေး | pasar | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 188 | စျေးဝယ် | berbelanja | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 187 | စျေး | pasar | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 188 | စျေးဝယ် | berbelanja | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 189 | ဆင့် | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 190 | ဆတ် | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 191 | ဆန်း | baru | 999999 | tag/glosa Wiktionary (kaikki) |
 | 192 | ဆယ် | sepuluh | 999999 | tag/glosa Wiktionary (kaikki) |
 | 193 | ဆရာ | guru | 999999 | tag/glosa Wiktionary (kaikki) |
-| 194 | ဆရာများ သားသေ | banyak | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 194 | ဆရာများ သားသေ | banyak | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 195 | ဆရာဝန် | dokter | 999999 | tag/glosa Wiktionary (kaikki) |
 | 196 | ဆလိမ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 197 | ဆား | malam | 177 | tag/glosa Wiktionary (kaikki) |
@@ -224,10 +224,10 @@
 | 215 | ဇယ | empat | 999999 | tag/glosa Wiktionary (kaikki) |
 | 216 | ဇရာ | tua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 217 | ဇာတ်ဝင် | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
-| 218 | ဇာနည် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 218 | ဇာနည် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 219 | ဇိမ်ခံ | baik | 999999 | tag/glosa Wiktionary (kaikki) |
-| 220 | ဇေ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 221 | ဇေယျာပူရ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 220 | ဇေ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 221 | ဇေယျာပူရ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 222 | ဇွန်း | sendok | 999999 | tag/glosa Wiktionary (kaikki) |
 | 223 | ဈမျဉ်းဆွဲ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 224 | ဈေးဦးပေါက် | hari | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -247,7 +247,7 @@
 | 238 | ညဲ | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 239 | ဋသန်လျင်းချိတ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 240 | ဌဝမ်းဘဲ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
-| 241 | ဌေး | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 241 | ဌေး | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 242 | ဍရင်ကောက် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 243 | ဎရေမှုတ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 244 | ဏကြီး | nama | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -256,20 +256,20 @@
 | 247 | တင်းကျမ်းပြည့် | penuh | 999999 | tag/glosa Wiktionary (kaikki) |
 | 248 | တစ် | rambut | 71 | tag/glosa Wiktionary (kaikki) |
 | 249 | တစ်ခုလပ် | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 250 | တစ်ချက်ခုတ် နှစ်ချက်ပြတ် | membunuh | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 250 | တစ်ချက်ခုတ် နှစ်ချက်ပြတ် | membunuh | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 251 | တစ်ချောင်းငင် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 252 | တစ်ချောင်းပုဒ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 253 | တစ်ထောင် | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 254 | တစ်နေကုန် | hari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 255 | တစ်ရာ | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 256 | တဆယ် | sepuluh | 999999 | tag/glosa Wiktionary (kaikki) |
-| 257 | တည့်တည့် | lurus | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 257 | တည့်တည့် | lurus | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 258 | တတ် | tahu | 999999 | tag/glosa Wiktionary (kaikki) |
-| 259 | တန်ရင်ဆေး လွန်ရင်ဘေး | semua | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 260 | တပ်မတော်နေ့ | hari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 259 | တန်ရင်ဆေး လွန်ရင်ဘေး | semua | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 260 | တပ်မတော်နေ့ | hari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 261 | တမာ | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
-| 262 | တမ္ပဒီပ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 263 | တရားမျှတမှု | keadilan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 262 | တမ္ပဒီပ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 263 | တရားမျှတမှု | keadilan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 264 | တရားဟော | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 265 | တဝမ်းပူ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 266 | တိတိ | itu | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -288,8 +288,8 @@
 | 279 | တောင်ခြေ | kaki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 280 | တောင်ဇလပ် | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 281 | တောင်ဖက်ဝန်း | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
-| 282 | တောင်ရိုး | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 283 | တောင်သူလယ်သမားနေ့ | hari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 282 | တောင်ရိုး | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 283 | တောင်သူလယ်သမားနေ့ | hari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 284 | တောသီတင်း | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 285 | တော် | baik | 999999 | tag/glosa Wiktionary (kaikki) |
 | 286 | တော်ပြီ | penuh | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -339,12 +339,12 @@
 | 330 | နတ်ကတော် | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 331 | နတ်ပြည်စံ | mati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 332 | နတ်ရွာစံ | mati | 999999 | tag/glosa Wiktionary (kaikki) |
-| 333 | နန္ဒာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 333 | နန္ဒာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 334 | နန်းမြင့် | di mana | 999999 | tag/glosa Wiktionary (kaikki) |
 | 335 | နပ် | itu | 999999 | tag/glosa Wiktionary (kaikki) |
-| 336 | နယူးဇီလန် | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 337 | နယူးဒေလီ | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 338 | နယူးယောက် | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 336 | နယူးဇီလန် | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 337 | နယူးဒေလီ | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 338 | နယူးယောက် | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 339 | နရား | empat | 999999 | tag/glosa Wiktionary (kaikki) |
 | 340 | နဝ | sembilan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 341 | နဝရတ် | sembilan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -363,7 +363,7 @@
 | 354 | နိုင်းကျော်တယ် | berkata | 999999 | tag/glosa Wiktionary (kaikki) |
 | 355 | နီ | merah | 999999 | tag/glosa Wiktionary (kaikki) |
 | 356 | နုပ် | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
-| 357 | နူဟ် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 357 | နူဟ် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 358 | နေ | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 359 | နေကောင်းရဲ့လား | bagaimana | 999999 | tag/glosa Wiktionary (kaikki) |
 | 360 | နေထွက်ဘုရင် | itu | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -385,8 +385,8 @@
 | 376 | နှစ် | tahun | 999999 | tag/glosa Wiktionary (kaikki) |
 | 377 | နှစ်ချောင်းငင် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 378 | နှစ်ချောင်းပုဒ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
-| 379 | နှစ်ဆန်းတစ်ရက် | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 380 | နှစ်ဆန်းတစ်ရက်နေ့ | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 379 | နှစ်ဆန်းတစ်ရက် | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 380 | နှစ်ဆန်းတစ်ရက်နေ့ | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 381 | နှစ်ရာ | dua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 382 | နှစ်သစ် | baru | 999999 | tag/glosa Wiktionary (kaikki) |
 | 383 | နှစ်သစ်ကူး မင်္ဂလာပါ | baru | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -416,7 +416,7 @@
 | 407 | ပညာရှိ | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 408 | ပဋိသန္ဓေ | baru | 999999 | tag/glosa Wiktionary (kaikki) |
 | 409 | ပဏ္ဍိတ | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
-| 410 | ပထမကမ္ဘာစစ် | saya | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 410 | ပထမကမ္ဘာစစ် | saya | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 411 | ပထဝီ | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 412 | ပဒေသာပင် | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 413 | ပန်း | bunga | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -428,8 +428,8 @@
 | 419 | ပဟိုရ် | tiga | 999999 | tag/glosa Wiktionary (kaikki) |
 | 420 | ပါစွံ | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
 | 421 | ပါဒ် | enam | 999999 | tag/glosa Wiktionary (kaikki) |
-| 422 | ပါပူအာနယူးဂီနီ | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 423 | ပါရစေ | saya | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 422 | ပါပူအာနယူးဂီနီ | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 423 | ပါရစေ | saya | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 424 | ပါရမီဆယ်ပါး | sepuluh | 999999 | tag/glosa Wiktionary (kaikki) |
 | 425 | ပါရရာ | anjing | 999999 | tag/glosa Wiktionary (kaikki) |
 | 426 | ပါရုပန | nama | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -455,13 +455,13 @@
 | 446 | ပဲတောင့်ပြုတ် | burung | 999999 | tag/glosa Wiktionary (kaikki) |
 | 447 | ပျက် | buruk | 999999 | tag/glosa Wiktionary (kaikki) |
 | 448 | ပျက်စီး | mati | 999999 | tag/glosa Wiktionary (kaikki) |
-| 449 | ပျော်ရွှင်မှု | kebahagiaan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 449 | ပျော်ရွှင်မှု | kebahagiaan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 450 | ပျံ | mati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 451 | ပျံတော်မူ | mati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 452 | ပျံလွန် | mati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 453 | ပြက် | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 454 | ပြည့် | penuh | 999999 | tag/glosa Wiktionary (kaikki) |
-| 455 | ပြည်ထောင်စုနေ့ | hari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 455 | ပြည်ထောင်စုနေ့ | hari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 456 | ပြတင်းပေါက် | jendela | 999999 | tag/glosa Wiktionary (kaikki) |
 | 457 | ပြတ် | pendek | 999999 | tag/glosa Wiktionary (kaikki) |
 | 458 | ပြန် | kembali | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -529,7 +529,7 @@
 | 520 | မင်းလက်ထပ်ပြီးပြီလား | kamu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 521 | မင်းသမီး | bintang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 522 | မင်းအိမ်ထောင်ရှိလား | kamu | 999999 | tag/glosa Wiktionary (kaikki) |
-| 523 | မဉ္ဇူ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 523 | မဉ္ဇူ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 524 | မည်စည် | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 525 | မည်ရွေ့မည်မျှ | bagaimana | 999999 | tag/glosa Wiktionary (kaikki) |
 | 526 | မည်သည် | apa | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -543,7 +543,7 @@
 | 534 | မယ် | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 535 | မယ်တော် | ibu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 536 | မရမန် | hijau | 999999 | tag/glosa Wiktionary (kaikki) |
-| 537 | မရှိတာထက် မသိတာခက် | tidak | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 537 | မရှိတာထက် မသိတာခက် | tidak | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 538 | မသိပါဘူး | saya | 999999 | tag/glosa Wiktionary (kaikki) |
 | 539 | မသိဘူး | saya | 999999 | tag/glosa Wiktionary (kaikki) |
 | 540 | မဟာဘုတ် | empat | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -557,7 +557,7 @@
 | 548 | မိုးကြိုး | petir | 999999 | tag/glosa Wiktionary (kaikki) |
 | 549 | မိုးကြီး | tulang | 65 | Swadesh №65 [Wiktionary CC BY-SA] |
 | 550 | မိုးရေ | air | 999999 | tag/glosa Wiktionary (kaikki) |
-| 551 | မိုးရွာတုန်း ရေခံ | matahari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 551 | မိုးရွာတုန်း ရေခံ | matahari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 552 | မိုးသောက်ယံ | malam | 999999 | tag/glosa Wiktionary (kaikki) |
 | 553 | မီး | api | 999999 | tag/glosa Wiktionary (kaikki) |
 | 554 | မီးခိုး | asap | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -574,8 +574,8 @@
 | 565 | မုနိ | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 566 | မုန့်ကျွဲသည်း | air | 999999 | tag/glosa Wiktionary (kaikki) |
 | 567 | မုန့်ဦးနှောက် | putih | 999999 | tag/glosa Wiktionary (kaikki) |
-| 568 | မုဟမ္မဒ် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 569 | မူသာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 568 | မုဟမ္မဒ် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 569 | မူသာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 570 | မောက်ချ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 571 | မောင် | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 572 | မေ့ | lupa | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -597,7 +597,7 @@
 | 588 | မြင်းမိုရ်ပွဲ | malam | 999999 | tag/glosa Wiktionary (kaikki) |
 | 589 | မြည် | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 590 | မြန် | cepat | 999999 | tag/glosa Wiktionary (kaikki) |
-| 591 | မြိန်ရာဟင်းကောင်း ခင်ရာဆွေမျိုး | baik | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 591 | မြိန်ရာဟင်းကောင်း ခင်ရာဆွေမျိုး | baik | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 592 | မြို့စား | siapa | 999999 | tag/glosa Wiktionary (kaikki) |
 | 593 | မြို့ဝန် | siapa | 999999 | tag/glosa Wiktionary (kaikki) |
 | 594 | မြူ | kabut | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -620,10 +620,10 @@
 | 611 | ယပက်လက် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 612 | ယပင့် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 613 | ယမန်နှစ် | tahun | 999999 | tag/glosa Wiktionary (kaikki) |
-| 614 | ယအ္ကူဗ် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 614 | ယအ္ကူဗ် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 615 | ယား | berkata | 999999 | tag/glosa Wiktionary (kaikki) |
 | 616 | ယိုးဒယားသံရှစ်မျိုး | delapan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 617 | ယုံကြည်မှု | kepercayaan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 617 | ယုံကြည်မှု | kepercayaan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 618 | ယောက်ျား | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 619 | ယောင် | tidur | 999999 | tag/glosa Wiktionary (kaikki) |
 | 620 | ရကောက် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -633,17 +633,17 @@
 | 624 | ရက်ရာဇာ | hari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 625 | ရင်ဖွင့် | hati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 626 | ရင်းမြစ် | akar | 999999 | tag/glosa Wiktionary (kaikki) |
-| 627 | ရတနာပုံ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 628 | ရတနာပူရ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 627 | ရတနာပုံ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 628 | ရတနာပူရ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 629 | ရတနာသုံးပါး | tiga | 999999 | tag/glosa Wiktionary (kaikki) |
-| 630 | ရတီ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 630 | ရတီ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 631 | ရန်သူမျိုးငါးပါး | lima | 999999 | tag/glosa Wiktionary (kaikki) |
 | 632 | ရရစ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 633 | ရဝိန် | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 634 | ရဝေတိုင် | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 635 | ရာဇဝင် | banyak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 636 | ရာသီ | musim | 999999 | tag/glosa Wiktionary (kaikki) |
-| 637 | ရာဟု | bulan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 637 | ရာဟု | bulan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 638 | ရား | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 639 | ရိုး | apa | 999999 | tag/glosa Wiktionary (kaikki) |
 | 640 | ရိုးရာအမည် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -653,7 +653,7 @@
 | 644 | ရေ | air | 999999 | tag/glosa Wiktionary (kaikki) |
 | 645 | ရေခဲ | es | 999999 | tag/glosa Wiktionary (kaikki) |
 | 646 | ရေချို | air | 999999 | tag/glosa Wiktionary (kaikki) |
-| 647 | ရေချိုးခန်း | kamar mandi | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 647 | ရေချိုးခန်း | kamar mandi | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 648 | ရေငတ် | pendek | 999999 | tag/glosa Wiktionary (kaikki) |
 | 649 | ရေငွေ့ | air | 999999 | tag/glosa Wiktionary (kaikki) |
 | 650 | ရေစက် | air | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -720,7 +720,7 @@
 | 711 | လမ်းပြ | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 712 | လမ်းဖယ် | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 713 | လယ်သမား | petani | 999999 | tag/glosa Wiktionary (kaikki) |
-| 714 | လသာတုန်း ဗိုင်းငင် | matahari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 714 | လသာတုန်း ဗိုင်းငင် | matahari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 715 | လာ | datang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 716 | လာဘ်တိတ် | baik | 999999 | tag/glosa Wiktionary (kaikki) |
 | 717 | လုပ် | membuat | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -749,7 +749,7 @@
 | 740 | လွန် | mati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 741 | လွမ်း | panjang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 742 | လွှတ်ရုံးငါးရပ် | lima | 999999 | tag/glosa Wiktionary (kaikki) |
-| 743 | လှတာမက် ညစာခက် | satu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 743 | လှတာမက် ညစာခက် | satu | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 744 | လှန်း | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 745 | လှမ်း | tangan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 746 | လှယ် | satu | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -760,10 +760,10 @@
 | 751 | ဝဆွဲ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 752 | ဝတ္ထုတို | pendek | 999999 | tag/glosa Wiktionary (kaikki) |
 | 753 | ဝတ်စုံ | penuh | 999999 | tag/glosa Wiktionary (kaikki) |
-| 754 | ဝမရှိဘဲ ဝိမလုပ် | siapa | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 755 | ဝမ်းနည်းမှု | kesedihan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 754 | ဝမရှိဘဲ ဝိမလုပ် | siapa | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 755 | ဝမ်းနည်းမှု | kesedihan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 756 | ဝယ် | membeli | 999999 | tag/glosa Wiktionary (kaikki) |
-| 757 | ဝသုန္ဓရာ | bumi | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 757 | ဝသုန္ဓရာ | bumi | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 758 | ဝသုန္ဓရေ | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 759 | ဝဥ | kaki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 760 | ဝါပ | tahun | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -774,7 +774,7 @@
 | 765 | ဝိသဇ္ဇနီ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 766 | ဝိုက်ချ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 767 | ဝိုင်း | itu | 999999 | tag/glosa Wiktionary (kaikki) |
-| 768 | ဝီရ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 768 | ဝီရ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 769 | ဝေဟင် | langit | 999999 | tag/glosa Wiktionary (kaikki) |
 | 770 | သက္ကရာဇ် | tahun | 999999 | tag/glosa Wiktionary (kaikki) |
 | 771 | သင် | kamu | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -792,7 +792,7 @@
 | 783 | သစ်နက် | hitam | 999999 | tag/glosa Wiktionary (kaikki) |
 | 784 | သစ်ပင် | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 785 | သစ်ဖြူ | putih | 999999 | tag/glosa Wiktionary (kaikki) |
-| 786 | သဉ္ဇာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 786 | သဉ္ဇာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 787 | သတင်းစုံ | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 788 | သတိရ | panjang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 789 | သတို့သား | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -802,7 +802,7 @@
 | 793 | သဒ္ဒါဆယ်ပါး | sepuluh | 999999 | tag/glosa Wiktionary (kaikki) |
 | 794 | သနပ်ခါး | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 795 | သန်ဘက် | hari | 999999 | tag/glosa Wiktionary (kaikki) |
-| 796 | သန်မာ | kuat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 796 | သန်မာ | kuat | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 797 | သန်း | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 798 | သပ် | tangan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 799 | သပြေ | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -826,11 +826,11 @@
 | 817 | သီတဂူ | bulan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 818 | သီတင်း | delapan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 819 | သီတင်းသီလ | delapan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 820 | သီတာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 820 | သီတာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 821 | သီးပင် | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 822 | သုဂတိ | tiga | 999999 | tag/glosa Wiktionary (kaikki) |
 | 823 | သုတ် | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
-| 824 | သုဓမ္မပူရ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 824 | သုဓမ္မပူရ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 825 | သုန္ဒြေ | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 826 | သုံး | telinga | 73 | tag/glosa Wiktionary (kaikki) |
 | 827 | သုံးဆောင် | makan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -840,7 +840,7 @@
 | 831 | သူကျက် | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 832 | သူငယ် | anak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 833 | သူငယ်ချင်း | teman | 999999 | tag/glosa Wiktionary (kaikki) |
-| 834 | သူဇာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 834 | သူဇာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 835 | သူတကာ | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 836 | သူတို့ | mereka | 999999 | tag/glosa Wiktionary (kaikki) |
 | 837 | သူမ | dia | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -848,7 +848,7 @@
 | 839 | သူယောင်မယ် | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 840 | သူရကန် | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 841 | သူရင်းငှား | siapa | 999999 | tag/glosa Wiktionary (kaikki) |
-| 842 | သူရိန် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 842 | သူရိန် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 843 | သူရိယ | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 844 | သူရဲကောင်း | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 845 | သူဟောင်းစကား | tua | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -870,14 +870,14 @@
 | 861 | သွေးအုပ်စု | darah | 999999 | tag/glosa Wiktionary (kaikki) |
 | 862 | ဟင်းသီးဟင်းရွက် | hijau | 999999 | tag/glosa Wiktionary (kaikki) |
 | 863 | ဟထိုး | nama | 999999 | tag/glosa Wiktionary (kaikki) |
-| 864 | ဟန်နီ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 864 | ဟန်နီ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 865 | ဟပ် | dua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 866 | ဟို | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 867 | ဟိုဟာ | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 868 | ဟုတ်လား | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 869 | ဟူ | berkata | 999999 | tag/glosa Wiktionary (kaikki) |
 | 870 | ဟောင်း | tua | 999999 | tag/glosa Wiktionary (kaikki) |
-| 871 | ဟံသာဝတီ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 871 | ဟံသာဝတီ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 872 | ဠကြီး | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 873 | အကုန် | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 874 | အကောင်း | baik | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -906,7 +906,7 @@
 | 897 | အစို | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 898 | အစု | di mana | 999999 | tag/glosa Wiktionary (kaikki) |
 | 899 | အစွန်း | tepi | 999999 | tag/glosa Wiktionary (kaikki) |
-| 900 | အဉ္ဇလီ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 900 | အဉ္ဇလီ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 901 | အညို | jauh | 198 | tag/glosa Wiktionary (kaikki) |
 | 902 | အဋ္ဌင်္ဂသီလ | delapan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 903 | အတက်နေ့ | hari | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -952,16 +952,16 @@
 | 943 | အမျိုးလေးပါး | empat | 999999 | tag/glosa Wiktionary (kaikki) |
 | 944 | အမျိုးသမီး | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 945 | အမျိုးသား | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
-| 946 | အမျိုးသားနေ့ | hari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 946 | အမျိုးသားနေ့ | hari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 947 | အမျှအတန်း | apa | 999999 | tag/glosa Wiktionary (kaikki) |
 | 948 | အမြစ် | akar | 999999 | tag/glosa Wiktionary (kaikki) |
-| 949 | အမြန်နှုန်း | kecepatan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 949 | အမြန်နှုန်း | kecepatan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 950 | အမှန် | apa | 999999 | tag/glosa Wiktionary (kaikki) |
 | 951 | အမှန်တရား | kebenaran | 999999 | tag/glosa Wiktionary (kaikki) |
-| 952 | အယျူဗ် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 952 | အယျူဗ် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 953 | အရက် | minum | 999999 | tag/glosa Wiktionary (kaikki) |
 | 954 | အရိပ် | bayangan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 955 | အရိမဒ္ဒနာပူရ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 955 | အရိမဒ္ဒနာပူရ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 956 | အရိုး | tulang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 957 | အရံ | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 958 | အရံဂြိုဟ် | bulan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -972,10 +972,10 @@
 | 963 | အလကား | tidak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 964 | အလတ် | anak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 965 | အလယ် | tengah | 999999 | tag/glosa Wiktionary (kaikki) |
-| 966 | အလုပ်သမားနေ့ | hari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 966 | အလုပ်သမားနေ့ | hari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 967 | အလုံး | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 968 | အလောင်း | jenazah | 999999 | tag/glosa Wiktionary (kaikki) |
-| 969 | အလေးချိန် | berat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 969 | အလေးချိန် | berat | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 970 | အလွတ်ကျက် | hati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 971 | အဝဂ် | tidak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 972 | အဝါ | kuning | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -987,7 +987,7 @@
 | 978 | အသည်းနှလုံး | hati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 979 | အသတ် | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 980 | အသီး | rumput | 60 | tag/glosa Wiktionary (kaikki) |
-| 981 | အသီးမှာသရက်၊ အသားမှာဝက်၊ အရွက်မှာလက်ဖက် | semua | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 981 | အသီးမှာသရက်၊ အသားမှာဝက်၊ အရွက်မှာလက်ဖက် | semua | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 982 | အသူ | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 983 | အသေး | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
 | 984 | အသွေး | darah | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -996,20 +996,20 @@
 | 987 | အာကာသ | langit | 999999 | tag/glosa Wiktionary (kaikki) |
 | 988 | အာကာသစိုး | langit | 999999 | tag/glosa Wiktionary (kaikki) |
 | 989 | အာဇာနည် | siapa | 999999 | tag/glosa Wiktionary (kaikki) |
-| 990 | အာဇာနည်နေ့ | hari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 991 | အာဒမ် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 990 | အာဇာနည်နေ့ | hari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 991 | အာဒမ် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 992 | အာပေါ | air | 999999 | tag/glosa Wiktionary (kaikki) |
 | 993 | အာရုံငါးပါး | lima | 999999 | tag/glosa Wiktionary (kaikki) |
 | 994 | အားနာ | tidak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 995 | အားလုံး | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 996 | အိတ် | tas | 999999 | tag/glosa Wiktionary (kaikki) |
-| 997 | အိန္ဒြာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 998 | အိန္ဒြေ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 997 | အိန္ဒြာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 998 | အိန္ဒြေ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 999 | အိပ် | tidur | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1000 | အိပ်ရေးပျက် | tidur | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1001 | အိမ် | rumah | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1002 | အိမ်နီးချင်း | tetangga | 999999 | tag/glosa Wiktionary (kaikki) |
-| 1003 | အိမ်ဖြူတော် | putih | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 1003 | အိမ်ဖြူတော် | putih | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 1004 | အိမ်မြှောင် | tangan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1005 | အို | tua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1006 | အုန်းရည် | air | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -1023,15 +1023,15 @@
 | 1014 | အဲဒီ | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1015 | အဲဒီဟာ | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1016 | ဣရိယာပုတ် | empat | 999999 | tag/glosa Wiktionary (kaikki) |
-| 1017 | ဣသှာက် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 1018 | ဤသာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 1019 | ဤသ္မာယီလ် | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 1020 | ဥဂ္ဂါ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 1017 | ဣသှာက် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 1018 | ဤသာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 1019 | ဤသ္မာယီလ် | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 1020 | ဥဂ္ဂါ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 1021 | ဥဏှဂူ | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1022 | ဥပစာ | dua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1023 | ဥပုသ် | lima | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1024 | ဥပုသ်စောင့် | delapan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 1025 | ဥမ္မာ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 1025 | ဥမ္မာ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 1026 | ဥရူတိုင် | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1027 | ဥသျှစ် | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1028 | ဦးစားပေး | memberi | 999999 | tag/glosa Wiktionary (kaikki) |

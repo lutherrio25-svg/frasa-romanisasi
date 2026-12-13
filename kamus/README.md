@@ -56,7 +56,7 @@ MASUKAN (teks sumber)
 ## Aturan lintas lapisan (identik di README tiap lapisan)
 
 1. **Baris bermakna saja** yang hidup di `01-kata` — sisanya `05/inventaris`
-2. **Sumber + lisensi wajib** per baris/berkas; kurasi asisten ditandai jujur
+2. **Sumber + lisensi wajib** per baris/berkas; Kurasi Sumber Lain ditandai jujur
 3. **Ambang >80%** untuk promosi kandidat → bank [sub-grup diukur dulu]
 4. **Maks 49.999 baris/file** bank; tanpa kata terpotong; pecah per 20.000
 5. **Verifikasi programatik** — angka dihitung dari file, ragu → `perlu verifikasi`

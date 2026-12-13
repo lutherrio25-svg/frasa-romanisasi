@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """SEGAR 04 utk km/lo/my/tet:
 1) label-<lang>.json diperkaya dari pengetahuan [nama pribadi/toponim/merek
-   khas budaya — ditandai kurasi asisten; revisi penutur dipersilakan]
+   khas budaya — ditandai Kurasi Sumber Lain; revisi penutur dipersilakan]
 2) POS tetum diganti gol ASLI dari pengetahuan [bukan sekadar turunan arti]
 3) catatan <lang>.md mendapat TABEL MESIN [pronomina · negasi · angka ·
    partikel] — data yang dibaca manusia & mesin, bukan prosa."""
@@ -60,7 +60,7 @@ for nama, d in LABEL.items():
     try:
         cur = json.load(io.open(p, encoding="utf-8"))
     except Exception:
-        cur = {"aturan": {"sumber": "kurasi asisten 2026-12-13"}, "nama": [], "toponim": [], "merek": []}
+        cur = {"aturan": {"sumber": "Kurasi Sumber Lain 2026-12-13"}, "nama": [], "toponim": [], "merek": []}
     n = 0
     for kunci in ("nama", "toponim", "merek"):
         lama = set(cur.get(kunci, []))
@@ -69,7 +69,7 @@ for nama, d in LABEL.items():
                 lama.add(w)
                 n += 1
         cur[kunci] = sorted(lama)
-    cur.setdefault("aturan", {})["sumber_tambahan"] = "kurasi asisten 2026-12-13 [revisi penutur dipersilakan]"
+    cur.setdefault("aturan", {})["sumber_tambahan"] = "Kurasi Sumber Lain 2026-12-13 [revisi penutur dipersilakan]"
     io.open(p, "w", encoding="utf-8", newline="\n").write(json.dumps(cur, ensure_ascii=False, indent=1))
     print("label %-8s +%d [total %d]" % (nama, n, sum(len(cur.get(k, [])) for k in ("nama", "toponim", "merek"))))
 
@@ -109,7 +109,7 @@ for r in rows:
     if w in gol_w:
         if r.get("golongan") != [gol_w[w]]:
             r["golongan"] = [gol_w[w]]
-            r["sumber"] = "kurasi asisten 2026-12-13 [gol asli, revisi penutur dipersilakan]"
+            r["sumber"] = "Kurasi Sumber Lain 2026-12-13 [gol asli, revisi penutur dipersilakan]"
             n_ubah += 1
 io.open(p_pos, "w", encoding="utf-8", newline="\n").write("\n".join(json.dumps(r, ensure_ascii=False) for r in rows))
 print("pos tetum: %d gol diperbaiki dari pengetahuan" % n_ubah)
@@ -153,7 +153,7 @@ for nama, (kode, tabel) in TABEL.items():
     p = os.path.join(K4, "%s.md" % nama)
     t = io.open(p, encoding="utf-8").read() if os.path.isfile(p) else "# %s\n" % nama
     if "## Tabel mesin" not in t:
-        blok = ["", "## Tabel mesin [2026-12-13 · kurasi asisten, revisi penutur dipersilakan]", ""]
+        blok = ["", "## Tabel mesin [2026-12-13 · Kurasi Sumber Lain, revisi penutur dipersilakan]", ""]
         for kunci, isi in tabel.items():
             blok.append("**%s**" % kunci)
             blok.append("")

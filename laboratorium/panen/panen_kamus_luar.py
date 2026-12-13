@@ -303,7 +303,7 @@ jejak += ["",
  "",
  "Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].",
  "TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —",
- "data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten",
+ "data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · Kurasi Sumber Lain",
  "[sudah terpanen; OMW tak memuat bahasa ini].",
 ]
 t = io.open(J, encoding="utf-8").read().rstrip("\n") + "\n" + "\n".join(jejak) + "\n"

@@ -139,7 +139,7 @@ def proses(nama, sumber, skrip_map=None):
             rows.append((w, w, arti, no))
             punya.add(k)
             pos_baru.append({"kata": w, "pos": [], "golongan": [POS_KONSEP.get(no, "kata benda")],
-                             "sumber": "Swadesh Wiktionary konsep %d [rom x kurasi asisten]" % no})
+                             "sumber": "Swadesh Wiktionary konsep %d [rom x Kurasi Sumber Lain]" % no})
             frek.setdefault(k, no)
             n += 1
     rows.sort(key=lambda x: nkey(x[0]))

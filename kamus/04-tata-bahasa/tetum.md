@@ -1,4 +1,4 @@
-# Tata bahasa Tetum — catatan mesin [kurasi asisten, revisi penutur dipersilakan]
+# Tata bahasa Tetum — catatan mesin [Kurasi Sumber Lain, revisi penutur dipersilakan]
 
 - Urutan dasar: **S-P-O** · rumpun Austronesia + pengaruh Portugis kuat
 - Partikel fokus: **ida** [depan klausa] menekankan topik ['au ida la iha' = saya tidak punya]
@@ -6,7 +6,7 @@
 - Kopula: **mak** ['nia mak mestika' = dia memang tuan]
 - Kata sifat **sesudah** nomina ['uma boot' = rumah baik']
 
-## Tabel mesin [2026-12-13 · kurasi asisten, revisi penutur dipersilakan]
+## Tabel mesin [2026-12-13 · Kurasi Sumber Lain, revisi penutur dipersilakan]
 
 **pronomina**
 

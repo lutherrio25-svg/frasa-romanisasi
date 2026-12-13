@@ -2,7 +2,7 @@
 """ISI SEMUA LAPISAN dari pengetahuan asisten utk 14 bahasa [LANJUTAN
 bangun_kurasi_asisten.py]: 01 kosakata [vi ms tl km lo my tet en] ·
 02 kalimat disusun per bahasa · 04 frasa natural tambahan · 05 kandidat
-perluasan utk km/lo/my/tet. Semua ditandai 'kurasi asisten — revisi penutur
+perluasan utk km/lo/my/tet. Semua ditandai 'Kurasi Sumber Lain — revisi penutur
 dipersilakan'; hanya makna yang saya pastikan."""
 import io, os, re, json, unicodedata, sys
 
@@ -222,7 +222,7 @@ FRASA_TAMBAH = {
              "i disagree": "saya tidak setuju"},
 }
 
-# 05: kandidat perluasan km/lo/my/tet [dari pengetahuan; tanda: kurasi asisten]
+# 05: kandidat perluasan km/lo/my/tet [dari pengetahuan; tanda: Kurasi Sumber Lain]
 KANDIDAT_TXT = {
  "km": ["ស្នេហា", "ជីវិត", "ពិភពលោក", "ពេលវេលា", "សុភមង្គល", "សេចក្ដីស្រឡាញ់",
         "សំណាង", "សេចក្ដីសុខ", "សុបិន", "ការចងចាំ", "មិត្តភាព", "សេរីភាព",
@@ -238,7 +238,7 @@ KANDIDAT_TXT = {
          "futuru", "molok", "oini"],
 }
 
-jejak = ["# Jejak kurasi asisten — ISI SEMUA LAPISAN [2026-12-13]", "",
+jejak = ["# Jejak Kurasi Sumber Lain — ISI SEMUA LAPISAN [2026-12-13]", "",
          "> Sumber: pengetahuan model asisten. Makna kata = faktual; revisi",
          "> penutur dipersilakan. Hanya entri berkeyakinan tinggi yang dimasukkan.", ""]
 total = 0

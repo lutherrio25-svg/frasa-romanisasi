@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
-"""KURASI ASISTEN (LLM) -> kamus 01/04: kata sehari-hari + frasa natural.
+"""Kurasi Sumber Lain (LLM) -> kamus 01/04: kata sehari-hari + frasa natural.
 Sumber: pengetahuan model [bukan data tiruan — makna kata faktual]; penanda
-jujur 'kurasi asisten' + revisi penutur dipersilakan. Aturan mutu: hanya kata
+jujur 'Kurasi Sumber Lain' + revisi penutur dipersilakan. Aturan mutu: hanya kata
 bermakna TUNGGAL yang saya pastikan; ambigu = tidak dimasukkan.
 Keluar: bank bertambah + 04/frasa-umum.json + jejak 03."""
 import io, os, re, json, unicodedata, sys
@@ -141,7 +141,7 @@ FRASA_UMUM = {
   },
 }
 
-jejak = ["# Jejak kurasi asisten (LLM) — 2026-12-13", "",
+jejak = ["# Jejak Kurasi Sumber Lain (LLM) — 2026-12-13", "",
          "> **Sumber: pengetahuan model asisten.** Makna kata = faktual [bukan",
          "> karangan]; namun gaya/pilihan bisa jadi tidak cocok dgn preferensi",
          "> penutur — **revisi penutur dipersilakan**. Aturan mutu: hanya kata",
@@ -199,7 +199,7 @@ jejak.append("| **TOTAL** | **%d** |" % total)
 
 # frasa umum -> 04/frasa-umum.json
 io.open(os.path.join(K4, "frasa-umum.json"), "w", encoding="utf-8", newline="\n").write(
-    json.dumps({"aturan": {"isi": "frasa natural id<->en [biar tidak kaku] — sumber: kurasi asisten; revisi penutur dipersilakan"},
+    json.dumps({"aturan": {"isi": "frasa natural id<->en [biar tidak kaku] — sumber: Kurasi Sumber Lain; revisi penutur dipersilakan"},
                 **FRASA_UMUM}, ensure_ascii=False, indent=1))
 jejak += ["", "Frasa natural id<->en: %d pasang [04/frasa-umum.json]" %
           sum(len(v) for v in FRASA_UMUM.values())]

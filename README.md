@@ -66,17 +66,8 @@ Backend per-aksara hanya dipasang **setelah menang benchmark vs manusia**
 
 ## Pelajaran (`pelajaran` di tiap file bahasa)
 
-Setiap `xx.py` memuat field `pelajaran` berisi angka bench + hasil **LLM
-poles** per bahasa. Temuan besar 2026-12-07: LLM keyless (pollinations)
-**cenderung memangkas isi** — dari 9 uji, 4 `aktif` (lolos guardrail, poles
-murni spasi/tanda baca) dan 4 **`ditolak_guardrail`** (kata 259→180 dst) —
-guardrail (kata ≤10%, baris sama) menolak dan kamus lokal tetap dipakai.
-
-> **Update2026-12-09 — LLM keyless DIBUANG** dari song-id & APK (keputusan
-> operator): tak ada lagi panggilan LLM remote. Poles kini **on-device**
-> (llama.cpp) atau **mati** (aturan lokal saja). Temuan guardrail di atas
-> tetap berlaku sebagai arsip perilaku — modul `romanisasi.py` ini murni
-> kamus/aturan, tanpa jaringan.
+Setiap `xx.py` memuat field `pelajaran` berisi angka bench per bahasa.
+`romanisasi.py` ini murni kamus/aturan, tanpa jaringan, tanpa model.
 Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 `_BACAAN_LIRIK` (明日 → *Ashita*, bukan *Asu*).
 

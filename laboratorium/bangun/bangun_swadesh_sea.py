@@ -2,12 +2,12 @@
 """BANGUN 6 LAPISAN km/lo/my/tet dari SEMUA sumber [Swadesh Wiktionary +
 pengetahuan asisten + kaikki + Tatoeba]:
 - 01-kata: pasangan Swadesh [nomor konsep x Swadesh Indonesia dari git] MERGE
-- 02-kalimat: kalimat disusun dari kosakata baru [kurasi asisten, ditandai]
+- 02-kalimat: kalimat disusun dari kosakata baru [Kurasi Sumber Lain, ditandai]
 - 03: jejak di 03-arti-dan-bukti/jejak-kurasi.md
 - 04: pos-<lang> turunan KELAS konsep Swadesh [nomina/verba/sifat]
 - 05: inventaris di-union
 - 06: LM Indonesia — TIDAK tersentuh [bahasa sasaran; dicatat jujur]
-Sumber wiki: CC BY-SA 4.0 · Tatoeba CC BY 2.0 FR · kurasi asisten = revisi
+Sumber wiki: CC BY-SA 4.0 · Tatoeba CC BY 2.0 FR · Kurasi Sumber Lain = revisi
 penutur dipersilakan."""
 import io, os, re, sys, json, subprocess, unicodedata
 
@@ -83,7 +83,7 @@ POS_NAMA = {"km": "khmer", "lo": "lao", "my": "burmese"}
 jejak = ["", "## Panen Swadesh SEA [2026-12-13]", "",
          "Sumber: Appendix Swadesh Wiktionary [Austroasiatic/Kra-Dai/Sino-Tibetan,",
          "CC BY-SA 4.0] dipasangkan per nomor konsep dgn Swadesh Indonesia [git",
-         "5970e73] + kurasi asisten. POS = kelas konsep. 06 tidak tersentuh [id].", ""]
+         "5970e73] + Kurasi Sumber Lain. POS = kelas konsep. 06 tidak tersentuh [id].", ""]
 for kode, nama in POS_NAMA.items():
     kata2 = sw.get(kode, {})
     frek = {}
@@ -163,7 +163,7 @@ for kode, nama in POS_NAMA.items():
                  (nama, n, len(kata2), len(pos_baru), len(allk)))
     print("%-8s 01 +%d [total %d] · 04 +%d · 05 %d" % (nama, n, len(rows), len(pos_baru), len(allk)), flush=True)
 
-# ---------- 5) 02 kalimat disusun [kurasi asisten] ----------
+# ---------- 5) 02 kalimat disusun [Kurasi Sumber Lain] ----------
 KAL = {
  "khmer": ["ខ្ញុំញ៉ាំបាយ", "គាត់ផឹកទឹក", "ផ្ទះធំណាស់", "យើងទៅសាលា", "ថ្ងៃនេះក្តៅ"],
  "lao": ["ຂ້ອຍກິນເຂົ້າ", "ລາວດື່ມນ້ຳ", "ເຮືອນໃຫຍ່ຫຼາຍ", "ພວກເຮົາໄປໂຮງຮຽນ", "ມື້ນີ້ຮ້ອນ"],

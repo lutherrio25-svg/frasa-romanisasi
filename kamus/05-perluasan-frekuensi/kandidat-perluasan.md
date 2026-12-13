@@ -1,7 +1,7 @@
 # Kandidat perluasan — antrian kata untuk bank [digabung 2026-12-13]
 
 > Tiap bahasa = satu bagian. Sumber: `penilai_cakupan.py` [kata sering di
-> sampel] + kurasi asisten utk km/lo/my/tet. Dipakai sebagai antrian kerja:
+> sampel] + Kurasi Sumber Lain utk km/lo/my/tet. Dipakai sebagai antrian kerja:
 > konfirmasi/validasi -> naik ke bank `01-kata`. Maks 50/bahasa per batch.
 
 ## en

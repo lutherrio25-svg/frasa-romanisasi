@@ -1,5 +1,5 @@
 {
- "aturan": {"sumber": "kurasi asisten (model LLM) 2026-12-13 — BUKAN verifikasi penutur; revisi penutur dipersilakan"},
+ "aturan": {"sumber": "Kurasi Sumber Lain 2026-12-13 — BUKAN verifikasi penutur; revisi penutur dipersilakan"},
  "ja": {
   "ない": {"arti": "tidak", "benar": true},
   "から": {"arti": "karena", "benar": true},

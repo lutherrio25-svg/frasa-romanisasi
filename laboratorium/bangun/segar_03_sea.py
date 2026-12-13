@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """SEGAR 03 utk 4 bahasa SEA [km/lo/my/tet]:
 1) <lang>.md diregenerasi dari bank + bukti [Swadesh konsep N / glosa-persis /
-   kurasi asisten / turunan arti] — jujur per baris
+   Kurasi Sumber Lain / turunan arti] — jujur per baris
 2) padanan-kalimat-tatoeba.md mendapat seksi SEA dari korpus-paralel
    [s/sid/r/rid = jejak ID, anti-bocor dgn bench]."""
 import io, os, re, json, unicodedata
@@ -98,12 +98,12 @@ for nama, kode in KODE.items():
     out = ["# Padanan & bukti — %s [%s]" % (nama, kode), "",
            "> Regenerasi otomatis 2026-12-13 dari bank `01-kata` + sumber bukti.",
            "> Kolom Bukti: Swadesh [nomor konsep x Swadesh Indonesia, CC BY-SA 4.0] ·",
-           "> glosa/tag Wiktionary (kaikki, CC BY-SA) · kurasi asisten [revisi penutur",
+           "> glosa/tag Wiktionary (kaikki, CC BY-SA) · Kurasi Sumber Lain [revisi penutur",
            "> dipersilakan] · turunan arti. Frek = nomor konsep bila dari Swadesh.",
            "", "| № | Kata | Arti | Frek | Bukti |", "|---|---|---|---|---|"]
     n_sw = n_lain = 0
     for i, (w, arti, fr) in enumerate(rows, 1):
-        b = bukti.get(nkey(w), "kurasi asisten / glosa-persis [lihat sumber-kata.md]")
+        b = bukti.get(nkey(w), "Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md]")
         if (kode, nkey(w)) in KONSEP_W:
             b = "Swadesh №%d [Wiktionary CC BY-SA]" % KONSEP_W[(kode, nkey(w))]
         if b.startswith("Swadesh"):

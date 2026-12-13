@@ -2,7 +2,7 @@
 
 > Regenerasi otomatis 2026-12-13 dari bank `01-kata` + sumber bukti.
 > Kolom Bukti: Swadesh [nomor konsep x Swadesh Indonesia, CC BY-SA 4.0] ·
-> glosa/tag Wiktionary (kaikki, CC BY-SA) · kurasi asisten [revisi penutur
+> glosa/tag Wiktionary (kaikki, CC BY-SA) · Kurasi Sumber Lain [revisi penutur
 > dipersilakan] · turunan arti. Frek = nomor konsep bila dari Swadesh.
 
 | № | Kata | Arti | Frek | Bukti |
@@ -39,7 +39,7 @@
 | 30 | កាំភ្លើងវែង | panjang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 31 | កិង | dua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 32 | កុំ | tidak | 999999 | tag/glosa Wiktionary (kaikki) |
-| 33 | កុំដេកចាំស្លាប់ កុំអង្គុយចាំមាន | tidak | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 33 | កុំដេកចាំស្លាប់ កុំអង្គុយចាំមាន | tidak | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 34 | កូន | anak | 999999 | Swadesh №44 [Wiktionary CC BY-SA] |
 | 35 | កូនកណ្ដុរ | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
 | 36 | កួរ | telinga | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -60,7 +60,7 @@
 | 51 | កំលោះ | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 52 | ក្ដាប់ | tangan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 53 | ក្ដៅ | panas | 999999 | tag/glosa Wiktionary (kaikki) |
-| 54 | ក្តីសង្ឃឹម | harapan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 54 | ក្តីសង្ឃឹម | harapan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 55 | ក្តៅ | baik | 185 | Swadesh №185 [Wiktionary CC BY-SA] |
 | 56 | ក្នុងនាម | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 57 | ក្បាល | kepala | 999999 | Swadesh №77 [Wiktionary CC BY-SA] |
@@ -145,7 +145,7 @@
 | 136 | គី | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
 | 137 | គុណ | baik | 999999 | tag/glosa Wiktionary (kaikki) |
 | 138 | គុត | membunuh | 999999 | tag/glosa Wiktionary (kaikki) |
-| 139 | គុន្ធា | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 139 | គុន្ធា | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 140 | គូ | pasangan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 141 | គូទម្ជុល | mata | 999999 | tag/glosa Wiktionary (kaikki) |
 | 142 | គេ | mereka | 999999 | Swadesh №3 [Wiktionary CC BY-SA] |
@@ -183,7 +183,7 @@
 | 174 | ចចក | anjing | 999999 | tag/glosa Wiktionary (kaikki) |
 | 175 | ចតុប្បច្ច័យ | empat | 999999 | tag/glosa Wiktionary (kaikki) |
 | 176 | ចតុមុខ | empat | 999999 | tag/glosa Wiktionary (kaikki) |
-| 177 | ចន្ថា | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 177 | ចន្ថា | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 178 | ចន្ទ | bulan | 999999 | Swadesh №153 [Wiktionary CC BY-SA] |
 | 179 | ចន្ទគតិ | bulan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 180 | ចន្ទគិរី | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -195,12 +195,12 @@
 | 186 | ចាន | piring | 999999 | tag/glosa Wiktionary (kaikki) |
 | 187 | ចានស្រាក់ | empat | 999999 | tag/glosa Wiktionary (kaikki) |
 | 188 | ចាប | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
-| 189 | ចាបមួយនៅដៃប្រសើរក្រៃ ជាងចាបដប់នៅលើឈើ | burung | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 189 | ចាបមួយនៅដៃប្រសើរក្រៃ ជាងចាបដប់នៅលើឈើ | burung | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 190 | ចាប៉ី | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 191 | ចាស់ | tua | 999999 | Swadesh №189 [Wiktionary CC BY-SA] |
 | 192 | ចាំង | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
-| 193 | ចិន្ដា | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 194 | ចីវរកាល | satu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 193 | ចិន្ដា | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 194 | ចីវរកាល | satu | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 195 | ចុះ | cuci | 132 | Swadesh №132 [Wiktionary CC BY-SA] |
 | 196 | ចុះចាញ់ | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 197 | ចេតិយ | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -208,7 +208,7 @@
 | 199 | ចេះ | tahu | 999999 | Swadesh №108 [Wiktionary CC BY-SA] |
 | 200 | ចៃ | ranting | 53 | Swadesh №53 [Wiktionary CC BY-SA] |
 | 201 | ចំអាប | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 202 | ច័ន្ទមុនី | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 202 | ច័ន្ទមុនី | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 203 | ច្រកែង | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 204 | ច្របាច់ | dorong | 135 | Swadesh №135 [Wiktionary CC BY-SA] |
 | 205 | ច្រមុះ | kaki | 80 | Swadesh №80 [Wiktionary CC BY-SA] |
@@ -240,7 +240,7 @@
 | 231 | ជជួរ | panjang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 232 | ជញ្ជាំង | dinding | 999999 | tag/glosa Wiktionary (kaikki) |
 | 233 | ជញ្ជូន | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
-| 234 | ជណ្តើរ | tangga | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 234 | ជណ្តើរ | tangga | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 235 | ជនក | ayah | 999999 | tag/glosa Wiktionary (kaikki) |
 | 236 | ជនី | ibu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 237 | ជន្លូស | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -251,7 +251,7 @@
 | 242 | ជល់ | tusuk | 116 | Swadesh №116 [Wiktionary CC BY-SA] |
 | 243 | ជាច្រើន | banyak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 244 | ជាដើម | semua | 999999 | tag/glosa Wiktionary (kaikki) |
-| 245 | ជាតា | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 245 | ជាតា | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 246 | ជីក | baring | 123 | Swadesh №123 [Wiktionary CC BY-SA] |
 | 247 | ជីរ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 248 | ជីហរិត | hijau | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -271,7 +271,7 @@
 | 262 | ជ្រៃ | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 263 | ឈរ | peras | 130 | Swadesh №130 [Wiktionary CC BY-SA] |
 | 264 | ឈាម | darah | 999999 | Swadesh №69 [Wiktionary CC BY-SA] |
-| 265 | ឈួន | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 265 | ឈួន | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 266 | ឈើ | pohon | 999999 | Swadesh №56 [Wiktionary CC BY-SA] |
 | 267 | ឈើអែម | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 268 | ឈ្នាង | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -282,14 +282,14 @@
 | 273 | ញាតិវង្ស | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
 | 274 | ញាំ | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 275 | ញី | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 276 | ញូដេលី | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 277 | ញូប្រុនវិក | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 278 | ញូវជឺស៊ី | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 279 | ញូវដេលហ៊ី | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 280 | ញូវម៉ិកស៊ីកូ | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 281 | ញូវយ៉ក | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 282 | ញូវហាំសៀ | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 283 | ញូហ្សេលែនដ៍ | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 276 | ញូដេលី | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 277 | ញូប្រុនវិក | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 278 | ញូវជឺស៊ី | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 279 | ញូវដេលហ៊ី | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 280 | ញូវម៉ិកស៊ីកូ | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 281 | ញូវយ៉ក | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 282 | ញូវហាំសៀ | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 283 | ញូហ្សេលែនដ៍ | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 284 | ញោម | kamu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 285 | ញោមស្រី | ibu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 286 | ញ៉ាំ | makan | 999999 | Swadesh №98 [Wiktionary CC BY-SA] |
@@ -334,12 +334,12 @@
 | 325 | ដោះ | gigit | 94 | Swadesh №94 [Wiktionary CC BY-SA] |
 | 326 | ដំណើរដេកលក់ | tidur | 999999 | tag/glosa Wiktionary (kaikki) |
 | 327 | ដំណេក | tidur | 999999 | tag/glosa Wiktionary (kaikki) |
-| 328 | ដំប | empat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 328 | ដំប | empat | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 329 | ដំបង | pepagan | 58 | Swadesh №58 [Wiktionary CC BY-SA] |
 | 330 | ដំបូល | atap | 999999 | tag/glosa Wiktionary (kaikki) |
 | 331 | ដំបៅស៊ីជើង | kaki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 332 | ដំរីស | putih | 999999 | tag/glosa Wiktionary (kaikki) |
-| 333 | ណារី | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 333 | ណារី | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 334 | តប | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 335 | តាយ | mati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 336 | តាយសាក | mati | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -396,7 +396,7 @@
 | 387 | ទន្លេ | sungai | 999999 | Swadesh №157 [Wiktionary CC BY-SA] |
 | 388 | ទរ | makan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 389 | ទស | sepuluh | 999999 | tag/glosa Wiktionary (kaikki) |
-| 390 | ទសបញ្ញត្តិ | sepuluh | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 390 | ទសបញ្ញត្តិ | sepuluh | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 391 | ទសបារមី | sepuluh | 999999 | tag/glosa Wiktionary (kaikki) |
 | 392 | ទាញ | hitung | 139 | Swadesh №139 [Wiktionary CC BY-SA] |
 | 393 | ទាប | pendek | 999999 | Swadesh №38 [Wiktionary CC BY-SA] |
@@ -413,7 +413,7 @@
 | 404 | ទីនេះ | di sini | 9 | Swadesh №9 [Wiktionary CC BY-SA] |
 | 405 | ទីនោះ | di sana | 10 | Swadesh №10 [Wiktionary CC BY-SA] |
 | 406 | ទីន័ង | itu | 999999 | tag/glosa Wiktionary (kaikki) |
-| 407 | ទីលានក្រហម | merah | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 407 | ទីលានក្រហម | merah | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 408 | ទឹក | air | 999999 | Swadesh №155 [Wiktionary CC BY-SA] |
 | 409 | ទឹកកក | es | 999999 | Swadesh №170 [Wiktionary CC BY-SA] |
 | 410 | ទឹកខនិជ | air | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -461,10 +461,10 @@
 | 452 | នាយ | di sana | 10 | Swadesh №10 [Wiktionary CC BY-SA] |
 | 453 | នាឡិកា | jam | 999999 | tag/glosa Wiktionary (kaikki) |
 | 454 | និទ្រា | tidur | 999999 | tag/glosa Wiktionary (kaikki) |
-| 455 | និមល | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 455 | និមល | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 456 | និយម | apa | 999999 | tag/glosa Wiktionary (kaikki) |
 | 457 | និយាយ | berbicara | 999999 | Swadesh №145 [Wiktionary CC BY-SA] |
-| 458 | នូវែលហ្សេឡង់ | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 458 | នូវែលហ្សេឡង់ | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 459 | នេត្ត | mata | 999999 | tag/glosa Wiktionary (kaikki) |
 | 460 | នេត្រ | mata | 999999 | tag/glosa Wiktionary (kaikki) |
 | 461 | នេសាទ | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -488,7 +488,7 @@
 | 479 | បញ្ឈប់ | api | 999999 | tag/glosa Wiktionary (kaikki) |
 | 480 | បញ្ញើក្អែក | anak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 481 | បណ្ឌិត | siapa | 999999 | tag/glosa Wiktionary (kaikki) |
-| 482 | បទចម្រៀង | lagu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 482 | បទចម្រៀង | lagu | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 483 | បទុម | satu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 484 | បន្តិច | sedikit | 999999 | tag/glosa Wiktionary (kaikki) |
 | 485 | បន្តិចបន្តួច | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -526,7 +526,7 @@
 | 517 | បំផឹក | minum | 999999 | tag/glosa Wiktionary (kaikki) |
 | 518 | បំពេ | tidur | 999999 | tag/glosa Wiktionary (kaikki) |
 | 519 | ប៉ា | ayah | 999999 | Swadesh №48 [Wiktionary CC BY-SA] |
-| 520 | ប៉ាពួហ៊្គីណេថ្មី | baru | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 520 | ប៉ាពួហ៊្គីណេថ្មី | baru | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 521 | ប៉ុណ្ណឹង | ini | 999999 | tag/glosa Wiktionary (kaikki) |
 | 522 | ប៉ុណ្ណោះ | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 523 | ប៉ុន្មាន | bagaimana | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -601,7 +601,7 @@
 | 592 | ពិទូរ្យ | mata | 999999 | tag/glosa Wiktionary (kaikki) |
 | 593 | ពិពិធ | banyak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 594 | ពិសា | makan | 999999 | tag/glosa Wiktionary (kaikki) |
-| 595 | ពិសិដ្ឋ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 595 | ពិសិដ្ឋ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 596 | ពិឡារ | kucing | 999999 | tag/glosa Wiktionary (kaikki) |
 | 597 | ពីង | air | 999999 | tag/glosa Wiktionary (kaikki) |
 | 598 | ពីណា | di mana | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -643,7 +643,7 @@
 | 634 | ព្រះអាទិត្យ | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
 | 635 | ភពផែនដី | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 636 | ភាសាកំណើត | ibu | 999999 | tag/glosa Wiktionary (kaikki) |
-| 637 | ភិរុណ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 637 | ភិរុណ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 638 | ភូម | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 639 | ភូមិ | bumi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 640 | ភោជនីយ | baik | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -727,7 +727,7 @@
 | 718 | រកាំ | merah | 999999 | tag/glosa Wiktionary (kaikki) |
 | 719 | រងា | dingin | 999999 | tag/glosa Wiktionary (kaikki) |
 | 720 | រង្គ | kuning | 999999 | tag/glosa Wiktionary (kaikki) |
-| 721 | រតនត្រ័យ | tiga | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 721 | រតនត្រ័យ | tiga | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 722 | រថយន្ត | mobil | 999999 | tag/glosa Wiktionary (kaikki) |
 | 723 | រទេះ | gerobak | 999999 | tag/glosa Wiktionary (kaikki) |
 | 724 | រនង | panjang | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -750,8 +750,8 @@
 | 741 | រាប | jauh | 198 | Swadesh №198 [Wiktionary CC BY-SA] |
 | 742 | រាប់ | alir | 144 | Swadesh №144 [Wiktionary CC BY-SA] |
 | 743 | រាំងភ្នំ | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
-| 744 | រិទ្ធិ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 745 | រឹងមាំ | kuat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 744 | រិទ្ធិ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 745 | រឹងមាំ | kuat | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 746 | រឹល | dekat | 197 | Swadesh №197 [Wiktionary CC BY-SA] |
 | 747 | រុញ | kata | 140 | Swadesh №140 [Wiktionary CC BY-SA] |
 | 748 | រួចពីមាត់ | berkata | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -767,7 +767,7 @@
 | 758 | រំលូត | tulang | 999999 | tag/glosa Wiktionary (kaikki) |
 | 759 | រះ | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 760 | លក់ | menjual | 999999 | tag/glosa Wiktionary (kaikki) |
-| 761 | លក្ស្មី | siapa | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 761 | លក្ស្មី | siapa | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 762 | លត | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
 | 763 | លត់ភ្លើង | api | 999999 | tag/glosa Wiktionary (kaikki) |
 | 764 | លប | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -804,7 +804,7 @@
 | 795 | ល្ហ | sempit | 34 | Swadesh №34 [Wiktionary CC BY-SA] |
 | 796 | ល្អ | baik | 999999 | Swadesh №190 [Wiktionary CC BY-SA] |
 | 797 | ល្អី | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
-| 798 | វណ្ណា | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 798 | វណ្ណា | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 799 | វត្ស | tahun | 999999 | tag/glosa Wiktionary (kaikki) |
 | 800 | វត្សរ៍ | tahun | 999999 | tag/glosa Wiktionary (kaikki) |
 | 801 | វធូ | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -813,7 +813,7 @@
 | 804 | វាក | daging | 63 | Swadesh №63 [Wiktionary CC BY-SA] |
 | 805 | វាយ | gali | 118 | Swadesh №118 [Wiktionary CC BY-SA] |
 | 806 | វិសាល | baik | 999999 | tag/glosa Wiktionary (kaikki) |
-| 807 | វុឌ្ឍី | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 807 | វុឌ្ឍី | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 808 | វេទនា | buruk | 999999 | tag/glosa Wiktionary (kaikki) |
 | 809 | វេរ | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 810 | វែង | panjang | 999999 | Swadesh №33 [Wiktionary CC BY-SA] |
@@ -848,7 +848,7 @@
 | 839 | សាប់ | sedikit | 999999 | tag/glosa Wiktionary (kaikki) |
 | 840 | សាមិនី | perempuan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 841 | សាយណ្ហសួស្តី | baik | 999999 | tag/glosa Wiktionary (kaikki) |
-| 842 | សារិទ្ធ | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 842 | សារិទ្ធ | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 843 | សាលា | sekolah | 999999 | tag/glosa Wiktionary (kaikki) |
 | 844 | សាវ | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 845 | សាវកែ | tua | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -860,16 +860,16 @@
 | 851 | សឹង | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 852 | សុខ | bahagia | 999999 | tag/glosa Wiktionary (kaikki) |
 | 853 | សុខសប្បាយជាទេ | bagaimana | 999999 | tag/glosa Wiktionary (kaikki) |
-| 854 | សុខា | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 854 | សុខា | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 855 | សុគត | mati | 999999 | tag/glosa Wiktionary (kaikki) |
 | 856 | សុគតិ | baik | 999999 | tag/glosa Wiktionary (kaikki) |
 | 857 | សុដន់ | gigit | 94 | Swadesh №94 [Wiktionary CC BY-SA] |
 | 858 | សុទ្ធតែ | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 859 | សុទ្ធាវាស | hati | 999999 | tag/glosa Wiktionary (kaikki) |
-| 860 | សុធា | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 860 | សុធា | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 861 | សុនក | anjing | 999999 | tag/glosa Wiktionary (kaikki) |
 | 862 | សុផល | baik | 999999 | tag/glosa Wiktionary (kaikki) |
-| 863 | សុផាត | nama | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 863 | សុផាត | nama | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 864 | សុភមង្គល | baik | 999999 | tag/glosa Wiktionary (kaikki) |
 | 865 | សុយាត្រា | baik | 999999 | tag/glosa Wiktionary (kaikki) |
 | 866 | សុរិយ | matahari | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -882,7 +882,7 @@
 | 873 | សៀវភៅ | buku | 999999 | tag/glosa Wiktionary (kaikki) |
 | 874 | សេដ្ឋី | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 875 | សេត | putih | 999999 | tag/glosa Wiktionary (kaikki) |
-| 876 | សេតវិមាន | putih | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 876 | សេតវិមាន | putih | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 877 | សេរីភាព | kebebasan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 878 | សេះ | kuda | 999999 | tag/glosa Wiktionary (kaikki) |
 | 879 | សែង | dua | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -893,7 +893,7 @@
 | 884 | សំបក | daging | 63 | Swadesh №63 [Wiktionary CC BY-SA] |
 | 885 | សំរាល | memberi | 999999 | tag/glosa Wiktionary (kaikki) |
 | 886 | ស៊ី | makan | 999999 | Swadesh №98 [Wiktionary CC BY-SA] |
-| 887 | ស៊ុន | matahari | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 887 | ស៊ុន | matahari | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 888 | ស័ក | tahun | 999999 | tag/glosa Wiktionary (kaikki) |
 | 889 | ស្ករ | gula | 999999 | tag/glosa Wiktionary (kaikki) |
 | 890 | ស្គម | istri | 40 | Swadesh №40 [Wiktionary CC BY-SA] |
@@ -906,7 +906,7 @@
 | 897 | ស្ដើង | kecil | 999999 | Swadesh №40 [Wiktionary CC BY-SA] |
 | 898 | ស្ដេចចង់ | nama | 999999 | tag/glosa Wiktionary (kaikki) |
 | 899 | ស្ដោះ | lihat | 101 | Swadesh №101 [Wiktionary CC BY-SA] |
-| 900 | ស្តាំ | kanan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 900 | ស្តាំ | kanan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 901 | ស្ត្រី | perempuan | 999999 | Swadesh №41 [Wiktionary CC BY-SA] |
 | 902 | ស្ទូច | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
 | 903 | ស្ទូចត្រី | ikan | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -963,8 +963,8 @@
 | 954 | ហ្នុង | itu | 999999 | tag/glosa Wiktionary (kaikki) |
 | 955 | ហ្វីត | kaki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 956 | ឡង់ | kecil | 999999 | tag/glosa Wiktionary (kaikki) |
-| 957 | ឡុង | panjang | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
-| 958 | ឡុងប៊ិច | panjang | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 957 | ឡុង | panjang | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
+| 958 | ឡុងប៊ិច | panjang | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 959 | ឡើយ | semua | 999999 | tag/glosa Wiktionary (kaikki) |
 | 960 | អកុសល | buruk | 999999 | tag/glosa Wiktionary (kaikki) |
 | 961 | អក្ខិ | mata | 999999 | tag/glosa Wiktionary (kaikki) |
@@ -1007,7 +1007,7 @@
 | 998 | អាយ៉ៃ | laki-laki | 999999 | tag/glosa Wiktionary (kaikki) |
 | 999 | អាវ | baju | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1000 | អាវ៉ូកាចេរ | pohon | 999999 | tag/glosa Wiktionary (kaikki) |
-| 1001 | អាសាឍ | delapan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 1001 | អាសាឍ | delapan | 999999 | Kurasi Sumber Lain / glosa-persis [lihat sumber-kata.md] |
 | 1002 | អាស្រូវ | buruk | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1003 | អី | apa | 999999 | tag/glosa Wiktionary (kaikki) |
 | 1004 | អុង | air | 999999 | tag/glosa Wiktionary (kaikki) |

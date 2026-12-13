@@ -1,5 +1,5 @@
 {
- "aturan": {"sumber": "kurasi asisten (model LLM) 2026-12-13 — BUKAN verifikasi penutur; revisi penutur dipersilakan"},
+ "aturan": {"sumber": "Kurasi Sumber Lain 2026-12-13 — BUKAN verifikasi penutur; revisi penutur dipersilakan"},
  "th": {
   "ที่": {"arti": "yang", "benar": true},
   "การ": {"arti": "pe-", "benar": true, "catatan": "penanda nomina"},

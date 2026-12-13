@@ -102,8 +102,8 @@ KO = {1: "나", 2: "너", 5: "그", 6: "그녀", 8: "우리", 10: "그들", 16: 
  144: "알다", 151: "자다", 156: "죽다", 158: "죽이다", 160: "수영하다",
  161: "날다", 163: "걷다", 166: "오다", 170: "앉다", 172: "서다", 175: "주다",
  180: "씻다", 194: "말하다"}
-sumber["chinese"] = ("zh", {k: [v] for k, v in ZH.items()}, "kurasi asisten [Wiktionary Sinitic kena limit]")
-sumber["korean"] = ("ko", {k: [v] for k, v in KO.items()}, "kurasi asisten [Wiktionary Koreanic tidak ada]")
+sumber["chinese"] = ("zh", {k: [v] for k, v in ZH.items()}, "Kurasi Sumber Lain [Wiktionary Sinitic kena limit]")
+sumber["korean"] = ("ko", {k: [v] for k, v in KO.items()}, "Kurasi Sumber Lain [Wiktionary Koreanic tidak ada]")
 
 for nama, (kode, konsep, sumber_nama) in sumber.items():
     frek = {}

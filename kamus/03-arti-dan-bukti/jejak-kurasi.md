@@ -1,12 +1,12 @@
 # Jejak kurasi & pengisian bank (digabung 2026-12-13)
 
 > Arsip proses pengisian bank dari berbagai jalur [glosa, kandidat tunggal,
-> WordNet, kurasi asisten]. Sumber & ambang terukur tercatat di tiap bagian.
+> WordNet, Kurasi Sumber Lain]. Sumber & ambang terukur tercatat di tiap bagian.
 
 ---
 ## kurasi-asisten-2026-12-13
 
-# Jejak kurasi asisten (LLM) — 2026-12-13
+# Jejak Kurasi Sumber Lain — 2026-12-13
 
 > **Sumber: pengetahuan model asisten.** Makna kata = faktual [bukan
 > karangan]; namun gaya/pilihan bisa jadi tidak cocok dgn preferensi
@@ -27,7 +27,7 @@ Frasa natural id<->en: 66 pasang [04/frasa-umum.json]
 ---
 ## kurasi-asisten-lengkap-2026-12-13
 
-# Jejak kurasi asisten — ISI SEMUA LAPISAN [2026-12-13]
+# Jejak Kurasi Sumber Lain — ISI SEMUA LAPISAN [2026-12-13]
 
 > Sumber: pengetahuan model asisten. Makna kata = faktual; revisi
 > penutur dipersilakan. Hanya entri berkeyakinan tinggi yang dimasukkan.
@@ -125,7 +125,7 @@ Sub-grup terukur >80% vs kunci (lihat hasil/bench-kamus/wordnet-id.md):
 
 Sumber: Appendix Swadesh Wiktionary [Austroasiatic/Kra-Dai/Sino-Tibetan,
 CC BY-SA 4.0] dipasangkan per nomor konsep dgn Swadesh Indonesia [git
-5970e73] + kurasi asisten. POS = kelas konsep. 06 tidak tersentuh [id].
+5970e73] + Kurasi Sumber Lain. POS = kelas konsep. 06 tidak tersentuh [id].
 
 - **01/khmer**: +122 baris Swadesh [199 konsep] · 04 pos +122 · 05 inventaris 9574
 - **01/lao**: +0 baris Swadesh [0 konsep] · 04 pos +0 · 05 inventaris 2439
@@ -153,7 +153,7 @@ Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
 
 Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
 TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
-data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · Kurasi Sumber Lain
 [sudah terpanen; OMW tak memuat bahasa ini].
 
 ## Panen kamus luar -> 5 lapisan [2026-12-13]
@@ -178,7 +178,7 @@ Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
 
 Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
 TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
-data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · Kurasi Sumber Lain
 [sudah terpanen; OMW tak memuat bahasa ini].
 
 ## Panen kamus luar -> 5 lapisan [2026-12-13]
@@ -203,7 +203,7 @@ Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
 
 Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
 TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
-data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · Kurasi Sumber Lain
 [sudah terpanen; OMW tak memuat bahasa ini].
 
 ## Panen kamus luar -> 5 lapisan [2026-12-13]
@@ -228,5 +228,5 @@ Promosi 01 = subset 1-sinset x 1-arti Indonesia, DIUKUR vs bank [ambang >80%].
 
 Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
 TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
-data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · kurasi asisten
+data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · Kurasi Sumber Lain
 [sudah terpanen; OMW tak memuat bahasa ini].

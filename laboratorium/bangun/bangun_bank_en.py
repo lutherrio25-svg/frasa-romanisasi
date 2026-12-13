@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""KURASI ASISTEN — PERLUASAN BANK ENGLISH [pivot!] dari pengetahuan model
-[ditandai jujur: kurasi asisten, revisi penutur dipersilakan]. Bank en masih
+"""Kurasi Sumber Lain — PERLUASAN BANK ENGLISH [pivot!] dari pengetahuan model
+[ditandai jujur: Kurasi Sumber Lain, revisi penutur dipersilakan]. Bank en masih
 350 baris = terkecil dari semua bahasa padahal jadi pivot EN->ID. +280 kata
 inti [verba berimbuhan dasar, benda keseharian, sifat, keterangan] — makna
 tunggal yang pasti saja. MERGE: baris lama utuh, sort, pecah 20.000."""

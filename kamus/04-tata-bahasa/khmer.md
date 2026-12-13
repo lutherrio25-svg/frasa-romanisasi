@@ -1,4 +1,4 @@
-# Tata bahasa Khmer — catatan mesin [kurasi asisten, revisi penutur dipersilakan]
+# Tata bahasa Khmer — catatan mesin [Kurasi Sumber Lain, revisi penutur dipersilakan]
 
 - Urutan dasar: **S-P-O** (kata benda) · predikat bisa verba/kata sifat
 - **Tanpa kata bantu** 'adalah' — kopula implisit ['saya guru' = saya adalah guru]
@@ -7,7 +7,7 @@
 - Kata sifat **sesudah** kepala nomina ['ផ្ទះធំ' = rumah besar]
 - Tidak ada konjugasi verba — aspek lewat kata keterangan/pembantu
 
-## Tabel mesin [2026-12-13 · kurasi asisten, revisi penutur dipersilakan]
+## Tabel mesin [2026-12-13 · Kurasi Sumber Lain, revisi penutur dipersilakan]
 
 **pronomina**
 
