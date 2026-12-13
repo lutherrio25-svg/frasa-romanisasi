@@ -1,202 +1,261 @@
-# Arti & Bukti — Tetum (Timor-Leste)
+# Padanan & bukti — tetum [tet]
 
-> Lapisan 03 · sumber arti: **Swadesh Wiktionary (CC BY-SA 4.0) x Swadesh Indonesia** · semua baris = kurasi tier gloss-sense/
-> Swadesh (bukan kandidat mentah). Kandidat PERLU VERIFIKASI ada di
-> `mesin/padanan-kandidat-tetum-1.jsonl`.
+> Regenerasi otomatis 2026-12-13 dari bank `01-kata` + sumber bukti.
+> Kolom Bukti: Swadesh [nomor konsep x Swadesh Indonesia, CC BY-SA 4.0] ·
+> glosa/tag Wiktionary (kaikki, CC BY-SA) · kurasi asisten [revisi penutur
+> dipersilakan] · turunan arti. Frek = nomor konsep bila dari Swadesh.
 
-| № | Kata | Arti | Romanisasi |
-|---|---|---|---|
-| 1 | a'at | buruk | a'at |
-| 2 | abut | akar | abut |
-| 3 | ahi | api | ahi |
-| 4 | ahu | abu | ahu |
-| 5 | ai | pohon | ai |
-| 6 | ai-fuan | buah | ai-fuan |
-| 7 | ai-funan | bunga | ai-funan |
-| 8 | ai-laran | hutan | ai-laran |
-| 9 | ai-tahan | daun | ai-tahan |
-| 10 | ain | kaki | ain |
-| 11 | ain-tu'ur | lutut | ain-tu'ur |
-| 12 | aman | ayah | aman |
-| 13 | ami | kami ( exclusive ) | ami |
-| 14 | animál | binatang | animál |
-| 15 | anin | angin | anin |
-| 16 | Appendix:Tetum Swadesh list | belah | Appendix:Tetum Swadesh list |
-| 17 | asu | anjing | asu |
-| 18 | aten | hati | aten |
-| 19 | atu | bunuh | atu |
-| 20 | badak | pendek | badak |
-| 21 | bainhira | kapan | bainhira |
-| 22 | balu | beberapa | balu |
-| 23 | barak | banyak | barak |
-| 24 | be'e | air | be'e |
-| 25 | besik | dekat | besik |
-| 26 | bo'ok | bengkak | bo'ok |
-| 27 | bokon | basah | bokon |
-| 28 | bokur | lemak | bokur |
-| 29 | boot | besar | boot |
-| 30 | dada | tarik | dada |
-| 31 | dada iis | nafas | dada iis |
-| 32 | dai | bumi | dai |
-| 33 | dalan | jalan | dalan |
-| 34 | dehan | kata | dehan |
-| 35 | diat | baik | diat |
-| 36 | dikur | tanduk | dikur |
-| 37 | do'ok | jauh | do'ok |
-| 38 | dodok | busuk | dodok |
-| 39 | du'ut | rumput | du'ut |
-| 40 | dudu | dorong | dudu |
-| 41 | ema | manusia | ema |
-| 42 | fase | cuci | fase |
-| 43 | fatuk | batu | fatuk |
-| 44 | fe'en | suami | fe'en |
-| 45 | feto | perempuan | feto |
-| 46 | fila | belok | fila |
-| 47 | fini | biji | fini |
-| 48 | fitun | bintang | fitun |
-| 49 | fo'er | kotor | fo'er |
-| 50 | foho | gunung | foho |
-| 51 | foun | baru | foun |
-| 52 | fu'uk | rambut | fu'uk |
-| 53 | fuan | jantung | fuan |
-| 54 | fulan | bulan | fulan |
-| 55 | fulun | bulu | fulun |
-| 56 | funu | kelahi | funu |
-| 57 | fó | beri | fó |
-| 58 | ha'u | saya | ha'u |
-| 59 | haat | empat | haat |
-| 60 | hamnasa | tawa | hamnasa |
-| 61 | hamo'os | hapus | hamo'os |
-| 62 | hamri'ik | diri | hamri'ik |
-| 63 | han | makan | han |
-| 64 | hanoin | pikir | hanoin |
-| 65 | hare'e | lihat | hare'e |
-| 66 | hatene | tahu | hatene |
-| 67 | hemu | minum | hemu |
-| 68 | ho | dengan | ho |
-| 69 | hotu | semua | hotu |
-| 70 | huu | tiup | huu |
-| 71 | ibun | mulut | ibun |
-| 72 | ida | satu | ida |
-| 73 | ida ne'e | ini | ida ne'e |
-| 74 | ida ne'ebá | itu | ida ne'ebá |
-| 75 | iha | dalam | iha |
-| 76 | iha ne'e | di sini | iha ne'e |
-| 77 | iha ne'ebá | di sana | iha ne'ebá |
-| 78 | iha ne'ebé | di mana | iha ne'ebé |
-| 79 | ikan | ikan | ikan |
-| 80 | ikun | ekor | ikun |
-| 81 | imi | kalian | imi |
-| 82 | inan | ibu | inan |
-| 83 | inus | hidung | inus |
-| 84 | isin | daging | isin |
-| 85 | ita | kami ( exclusive ) | ita |
-| 86 | jelu | es | jelu |
-| 87 | joga | main | joga |
-| 88 | ka'er | pegang | ka'er |
-| 89 | kabun | perut | kabun |
-| 90 | kakorok | leher | kakorok |
-| 91 | kalan | malam | kalan |
-| 92 | kalohan | awan | kalohan |
-| 93 | kanta | nyanyi | kanta |
-| 94 | karuk | kiri | karuk |
-| 95 | katuas | lama | katuas |
-| 96 | ke'e | gali | ke'e |
-| 97 | kesi | ikat | kesi |
-| 98 | ki'ik | kecil | ki'ik |
-| 99 | kinur | kuning | kinur |
-| 100 | klo'ot | sempit | klo'ot |
-| 101 | kose | jahit | kose |
-| 102 | kotuk | punggung | kotuk |
-| 103 | kukun | kuku | kukun |
-| 104 | kulit | kulit | kulit |
-| 105 | la'en | istri | la'en |
-| 106 | la'o | jalan | la'o |
-| 107 | la'ós | bukan | la'ós |
-| 108 | labarik | anak | labarik |
-| 109 | lafaek | kutu | lafaek |
-| 110 | lagoa | danau | lagoa |
-| 111 | lalehan | langit | lalehan |
-| 112 | laran-manas | usus | laran-manas |
-| 113 | lima | lima | lima |
-| 114 | liman | tangan | liman |
-| 115 | liras | sayap | liras |
-| 116 | lo'os | benar | lo'os |
-| 117 | lombriga | cacing | lombriga |
-| 118 | loron | hari | loron |
-| 119 | luan | lebar | luan |
-| 120 | mahar | tebal | mahar |
-| 121 | mai | datang | mai |
-| 122 | malirin | dingin | malirin |
-| 123 | mamuk | tumpul | mamuk |
-| 124 | manas | hangat | manas |
-| 125 | mane | lelaki | mane |
-| 126 | manu-rade | burung | manu-rade |
-| 127 | manu-tolun | telur | manu-tolun |
-| 128 | maran | kering | maran |
-| 129 | masin | garam | masin |
-| 130 | matan | mata | matan |
-| 131 | mate | mati | mate |
-| 132 | me'an | merah | me'an |
-| 133 | metan | hitam | metan |
-| 134 | mihis | tipis | mihis |
-| 135 | monu | jatuh | monu |
-| 136 | moris | hidup | moris |
-| 137 | mos | halus | mos |
-| 138 | mota | sungai | mota |
-| 139 | muta | muntah | muta |
-| 140 | mutin | putih | mutin |
-| 141 | nakonu | penuh | nakonu |
-| 142 | namlele | apung | namlele |
-| 143 | nanal | lidah | nanal |
-| 144 | nani | renang | nani |
-| 145 | naran | nama | naran |
-| 146 | naruk | panjang | naruk |
-| 147 | nehan | gigi | nehan |
-| 148 | neve | salju | neve |
-| 149 | nia | dia | nia |
-| 150 | no | dan | no |
-| 151 | oinsá | bagaimana | oinsá |
-| 152 | patpat | ranting | patpat |
-| 153 | ra'an | darah | ra'an |
-| 154 | rai-henek | pasir | rai-henek |
-| 155 | rai-rahun | debu | rai-rahun |
-| 156 | rona | dengar | rona |
-| 157 | ru'in | tulang | ru'in |
-| 158 | rua | dua | rua |
-| 159 | saida | apa | saida |
-| 160 | samea | ular | samea |
-| 161 | se | kalau | se |
-| 162 | seluk | lain | seluk |
-| 163 | semo | terbang | semo |
-| 164 | sente | bau | sente |
-| 165 | sira | mereka | sira |
-| 166 | so'e | lempar | so'e |
-| 167 | suar | asap | suar |
-| 168 | suli | alir | suli |
-| 169 | sunu | bakar | sunu |
-| 170 | sura | hitung | sura |
-| 171 | susu | payudara | susu |
-| 172 | sé | siapa | sé |
-| 173 | ta'uk | takut | ta'uk |
-| 174 | tafui | ludah | tafui |
-| 175 | tali | tali | tali |
-| 176 | tanba | karena | tanba |
-| 177 | tasak | tajam | tasak |
-| 178 | tasi | laut | tasi |
-| 179 | tata | gigit | tata |
-| 180 | tilun | telinga | tilun |
-| 181 | tinan | tahun | tinan |
-| 182 | toba | baring | toba |
-| 183 | todan | berat | todan |
-| 184 | tolu | tiga | tolu |
-| 185 | toos | beku | toos |
-| 186 | tu'ur | duduk ( action | tu'ur |
-| 187 | tuan | lama | tuan |
-| 188 | udan | hujan | udan |
-| 189 | uitoan de'it | sedikit | uitoan de'it |
-| 190 | ulun | kepala | ulun |
-| 191 | verde | hijau | verde |
-| 192 | ó | kamu | ó |
-
-**Total: 192 padanan terkurasi** (dari bank `01-kata/tetum-1.md`).
+| № | Kata | Arti | Frek | Bukti |
+|---|---|---|---|---|
+| 1 | a'at | buruk | 186 | turunan arti Indonesia [jujur] |
+| 2 | aat | buruk | 999999 | turunan arti Indonesia [jujur] |
+| 3 | abut | akar | 57 | turunan arti Indonesia [jujur] |
+| 4 | agora | sekarang | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 5 | ahi | api | 167 | turunan arti Indonesia [jujur] |
+| 6 | ahu | abu | 168 | turunan arti Indonesia [jujur] |
+| 7 | ai | pohon | 51 | turunan arti Indonesia [jujur] |
+| 8 | ai-fuan | buah | 54 | turunan arti Indonesia [jujur] |
+| 9 | ai-funan | bunga | 59 | turunan arti Indonesia [jujur] |
+| 10 | ai-laran | hutan | 52 | turunan arti Indonesia [jujur] |
+| 11 | ai-tahan | daun | 56 | turunan arti Indonesia [jujur] |
+| 12 | ain | kaki | 80 | turunan arti Indonesia [jujur] |
+| 13 | ain-tu'ur | lutut | 82 | turunan arti Indonesia [jujur] |
+| 14 | aman | ayah | 43 | turunan arti Indonesia [jujur] |
+| 15 | ami | kami ( exclusive ) | 4 | turunan arti Indonesia [jujur] |
+| 16 | animál | binatang | 44 | turunan arti Indonesia [jujur] |
+| 17 | anin | angin | 163 | turunan arti Indonesia [jujur] |
+| 18 | Appendix:Tetum Swadesh list | belah | 115 | turunan arti Indonesia [jujur] |
+| 19 | asu | anjing | 47 | turunan arti Indonesia [jujur] |
+| 20 | aten | hati | 91 | turunan arti Indonesia [jujur] |
+| 21 | atu | bunuh | 110 | turunan arti Indonesia [jujur] |
+| 22 | atus | ratus | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 23 | au | saya | 999999 | turunan arti Indonesia [jujur] |
+| 24 | badak | pendek | 33 | turunan arti Indonesia [jujur] |
+| 25 | bai | pergi | 999999 | turunan arti Indonesia [jujur] |
+| 26 | bainhira | kapan | 14 | turunan arti Indonesia [jujur] |
+| 27 | balu | beberapa | 19 | turunan arti Indonesia [jujur] |
+| 28 | barak | banyak | 18 | turunan arti Indonesia [jujur] |
+| 29 | be'e | air | 150 | turunan arti Indonesia [jujur] |
+| 30 | bee | air | 999999 | turunan arti Indonesia [jujur] |
+| 31 | besik | dekat | 197 | turunan arti Indonesia [jujur] |
+| 32 | bo'ok | bengkak | 146 | turunan arti Indonesia [jujur] |
+| 33 | bokon | basah | 194 | turunan arti Indonesia [jujur] |
+| 34 | bokur | lemak | 66 | turunan arti Indonesia [jujur] |
+| 35 | boot | besar | 27 | turunan arti Indonesia [jujur] |
+| 36 | boot sira | mereka | 999999 | turunan arti Indonesia [jujur] |
+| 37 | buka | membuka | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 38 | busa | kucing | 999999 | turunan arti Indonesia [jujur] |
+| 39 | dada | tarik | 134 | turunan arti Indonesia [jujur] |
+| 40 | dada iis | nafas | 99 | turunan arti Indonesia [jujur] |
+| 41 | dadi | menjadi | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 42 | dai | bumi | 159 | turunan arti Indonesia [jujur] |
+| 43 | dalan | jalan | 170 | turunan arti Indonesia [jujur] |
+| 44 | dehan | kata | 140 | turunan arti Indonesia [jujur] |
+| 45 | depois | kemudian | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 46 | diak | baik | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 47 | diat | baik | 185 | turunan arti Indonesia [jujur] |
+| 48 | dikur | tanduk | 68 | turunan arti Indonesia [jujur] |
+| 49 | do'ok | jauh | 198 | turunan arti Indonesia [jujur] |
+| 50 | doben | bulat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 51 | dodok | busuk | 187 | turunan arti Indonesia [jujur] |
+| 52 | dook | jauh | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 53 | du'ut | rumput | 60 | turunan arti Indonesia [jujur] |
+| 54 | dudu | dorong | 135 | turunan arti Indonesia [jujur] |
+| 55 | dulun | dahulu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 56 | dun | dunia | 999999 | turunan arti Indonesia [jujur] |
+| 57 | ema | manusia | 38 | turunan arti Indonesia [jujur] |
+| 58 | eskola | sekolah | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 59 | fase | cuci | 132 | turunan arti Indonesia [jujur] |
+| 60 | fatuk | batu | 156 | turunan arti Indonesia [jujur] |
+| 61 | fe'en | suami | 41 | turunan arti Indonesia [jujur] |
+| 62 | feto | perempuan | 36 | turunan arti Indonesia [jujur] |
+| 63 | fila | belok | 126 | turunan arti Indonesia [jujur] |
+| 64 | fini | biji | 55 | turunan arti Indonesia [jujur] |
+| 65 | fitun | bintang | 149 | turunan arti Indonesia [jujur] |
+| 66 | fo | memberi | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 67 | fo'er | kotor | 188 | turunan arti Indonesia [jujur] |
+| 68 | foho | gunung | 171 | turunan arti Indonesia [jujur] |
+| 69 | fota | menunggu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 70 | foun | baru | 183 | turunan arti Indonesia [jujur] |
+| 71 | fu'uk | rambut | 71 | turunan arti Indonesia [jujur] |
+| 72 | fuan | jantung | 90 | turunan arti Indonesia [jujur] |
+| 73 | fulan | bulan | 148 | turunan arti Indonesia [jujur] |
+| 74 | fulun | bulu | 70 | turunan arti Indonesia [jujur] |
+| 75 | funu | kelahi | 111 | turunan arti Indonesia [jujur] |
+| 76 | fó | beri | 128 | turunan arti Indonesia [jujur] |
+| 77 | ha'u | saya | 1 | turunan arti Indonesia [jujur] |
+| 78 | haat | empat | 25 | turunan arti Indonesia [jujur] |
+| 79 | hahu | tahu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 80 | hakerek | menulis | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 81 | haluha | lupa | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 82 | hamnasa | tawa | 100 | turunan arti Indonesia [jujur] |
+| 83 | hamo'os | hapus | 133 | turunan arti Indonesia [jujur] |
+| 84 | hamri'ik | diri | 125 | turunan arti Indonesia [jujur] |
+| 85 | han | makan | 93 | turunan arti Indonesia [jujur] |
+| 86 | hanan | memasak | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 87 | hanoin | pikir | 104 | turunan arti Indonesia [jujur] |
+| 88 | hare | melihat | 999999 | turunan arti Indonesia [jujur] |
+| 89 | hare'e | lihat | 101 | turunan arti Indonesia [jujur] |
+| 90 | hasoru | bertemu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 91 | hatene | tahu | 103 | turunan arti Indonesia [jujur] |
+| 92 | hatur | dekat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 93 | hemi | minum | 999999 | turunan arti Indonesia [jujur] |
+| 94 | hemu | minum | 92 | turunan arti Indonesia [jujur] |
+| 95 | hitu | tujuh | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 96 | ho | dengan | 203 | turunan arti Indonesia [jujur] |
+| 97 | ho? | apa | 999999 | turunan arti Indonesia [jujur] |
+| 98 | hotu | semua | 17 | turunan arti Indonesia [jujur] |
+| 99 | huu | tiup | 98 | turunan arti Indonesia [jujur] |
+| 100 | ibun | mulut | 76 | turunan arti Indonesia [jujur] |
+| 101 | ida | satu | 22 | turunan arti Indonesia [jujur] |
+| 102 | ida ne'e | ini | 7 | turunan arti Indonesia [jujur] |
+| 103 | ida ne'ebá | itu | 8 | turunan arti Indonesia [jujur] |
+| 104 | iha | dalam | 202 | turunan arti Indonesia [jujur] |
+| 105 | iha ne'e | di sini | 9 | turunan arti Indonesia [jujur] |
+| 106 | iha ne'ebá | di sana | 10 | turunan arti Indonesia [jujur] |
+| 107 | iha ne'ebé | di mana | 13 | turunan arti Indonesia [jujur] |
+| 108 | ikan | ikan | 45 | turunan arti Indonesia [jujur] |
+| 109 | ikun | ekor | 69 | turunan arti Indonesia [jujur] |
+| 110 | imi | kalian | 5 | turunan arti Indonesia [jujur] |
+| 111 | inan | ibu | 42 | turunan arti Indonesia [jujur] |
+| 112 | inus | hidung | 75 | turunan arti Indonesia [jujur] |
+| 113 | isin | daging | 63 | turunan arti Indonesia [jujur] |
+| 114 | ita | kami ( exclusive ) | 4 | turunan arti Indonesia [jujur] |
+| 115 | jelu | es | 165 | turunan arti Indonesia [jujur] |
+| 116 | joga | main | 142 | turunan arti Indonesia [jujur] |
+| 117 | ka'er | pegang | 129 | turunan arti Indonesia [jujur] |
+| 118 | kabun | perut | 85 | turunan arti Indonesia [jujur] |
+| 119 | kakorok | leher | 87 | turunan arti Indonesia [jujur] |
+| 120 | kalan | malam | 177 | turunan arti Indonesia [jujur] |
+| 121 | kalohan | awan | 160 | turunan arti Indonesia [jujur] |
+| 122 | kanta | nyanyi | 141 | turunan arti Indonesia [jujur] |
+| 123 | karuk | kiri | 200 | turunan arti Indonesia [jujur] |
+| 124 | katuas | lama | 184 | turunan arti Indonesia [jujur] |
+| 125 | ke'e | gali | 118 | turunan arti Indonesia [jujur] |
+| 126 | kesi | ikat | 137 | turunan arti Indonesia [jujur] |
+| 127 | ki'ik | kecil | 32 | turunan arti Indonesia [jujur] |
+| 128 | kinur | kuning | 174 | turunan arti Indonesia [jujur] |
+| 129 | klo'ot | sempit | 34 | turunan arti Indonesia [jujur] |
+| 130 | kose | jahit | 138 | turunan arti Indonesia [jujur] |
+| 131 | kotuk | punggung | 88 | turunan arti Indonesia [jujur] |
+| 132 | kraik | sakit | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 133 | kukun | kuku | 79 | turunan arti Indonesia [jujur] |
+| 134 | kulit | kulit | 62 | turunan arti Indonesia [jujur] |
+| 135 | la'en | istri | 40 | turunan arti Indonesia [jujur] |
+| 136 | la'o | jalan | 121 | turunan arti Indonesia [jujur] |
+| 137 | la'ós | bukan | 16 | turunan arti Indonesia [jujur] |
+| 138 | labarik | anak | 39 | turunan arti Indonesia [jujur] |
+| 139 | lafaek | kutu | 48 | turunan arti Indonesia [jujur] |
+| 140 | lagoa | danau | 153 | turunan arti Indonesia [jujur] |
+| 141 | lalehan | langit | 162 | turunan arti Indonesia [jujur] |
+| 142 | laran | dalam | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 143 | laran-manas | usus | 86 | turunan arti Indonesia [jujur] |
+| 144 | lee | membaca | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 145 | leten | atas | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 146 | lima | lima | 26 | turunan arti Indonesia [jujur] |
+| 147 | liman | tangan | 83 | turunan arti Indonesia [jujur] |
+| 148 | liras | sayap | 84 | turunan arti Indonesia [jujur] |
+| 149 | lo'os | benar | 196 | turunan arti Indonesia [jujur] |
+| 150 | lombriga | cacing | 50 | turunan arti Indonesia [jujur] |
+| 151 | loron | hari | 178 | turunan arti Indonesia [jujur] |
+| 152 | los | benar | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 153 | luan | lebar | 29 | turunan arti Indonesia [jujur] |
+| 154 | mahar | tebal | 30 | turunan arti Indonesia [jujur] |
+| 155 | mai | datang | 122 | turunan arti Indonesia [jujur] |
+| 156 | malirin | dingin | 181 | turunan arti Indonesia [jujur] |
+| 157 | mamuk | tumpul | 192 | turunan arti Indonesia [jujur] |
+| 158 | manas | hangat | 180 | turunan arti Indonesia [jujur] |
+| 159 | mane | lelaki | 37 | turunan arti Indonesia [jujur] |
+| 160 | manu | burung | 999999 | turunan arti Indonesia [jujur] |
+| 161 | manu-rade | burung | 46 | turunan arti Indonesia [jujur] |
+| 162 | manu-tolun | telur | 67 | turunan arti Indonesia [jujur] |
+| 163 | maran | kering | 195 | turunan arti Indonesia [jujur] |
+| 164 | mas | tapi | 999999 | turunan arti Indonesia [jujur] |
+| 165 | masin | garam | 155 | turunan arti Indonesia [jujur] |
+| 166 | matan | mata | 74 | turunan arti Indonesia [jujur] |
+| 167 | mate | mati | 109 | turunan arti Indonesia [jujur] |
+| 168 | maten | mati | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 169 | me'an | merah | 172 | turunan arti Indonesia [jujur] |
+| 170 | merkadu | pasar | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 171 | metan | hitam | 176 | turunan arti Indonesia [jujur] |
+| 172 | mihis | tipis | 35 | turunan arti Indonesia [jujur] |
+| 173 | monu | jatuh | 127 | turunan arti Indonesia [jujur] |
+| 174 | moris | hidup | 108 | turunan arti Indonesia [jujur] |
+| 175 | mos | halus | 193 | turunan arti Indonesia [jujur] |
+| 176 | mota | sungai | 152 | turunan arti Indonesia [jujur] |
+| 177 | muta | muntah | 97 | turunan arti Indonesia [jujur] |
+| 178 | mutin | putih | 175 | turunan arti Indonesia [jujur] |
+| 179 | nabilan | sembilan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 180 | nada | tidak | 999999 | turunan arti Indonesia [jujur] |
+| 181 | nakonu | penuh | 182 | turunan arti Indonesia [jujur] |
+| 182 | namlele | apung | 143 | turunan arti Indonesia [jujur] |
+| 183 | nanal | lidah | 78 | turunan arti Indonesia [jujur] |
+| 184 | nani | renang | 119 | turunan arti Indonesia [jujur] |
+| 185 | naran | nama | 207 | turunan arti Indonesia [jujur] |
+| 186 | naruk | panjang | 28 | turunan arti Indonesia [jujur] |
+| 187 | nehan | gigi | 77 | turunan arti Indonesia [jujur] |
+| 188 | neve | salju | 164 | turunan arti Indonesia [jujur] |
+| 189 | nia | dia | 3 | turunan arti Indonesia [jujur] |
+| 190 | no | dan | 204 | turunan arti Indonesia [jujur] |
+| 191 | oan | anak | 999999 | turunan arti Indonesia [jujur] |
+| 192 | oinsá | bagaimana | 15 | turunan arti Indonesia [jujur] |
+| 193 | onde | di mana | 999999 | turunan arti Indonesia [jujur] |
+| 194 | osan | uang | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 195 | patpat | ranting | 53 | turunan arti Indonesia [jujur] |
+| 196 | ra'an | darah | 64 | turunan arti Indonesia [jujur] |
+| 197 | rai | tanah | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 198 | rai-henek | pasir | 157 | turunan arti Indonesia [jujur] |
+| 199 | rai-rahun | debu | 158 | turunan arti Indonesia [jujur] |
+| 200 | rihun | ribu | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 201 | rona | dengar | 102 | turunan arti Indonesia [jujur] |
+| 202 | ru'in | tulang | 65 | turunan arti Indonesia [jujur] |
+| 203 | rua | dua | 23 | turunan arti Indonesia [jujur] |
+| 204 | saida | apa | 12 | turunan arti Indonesia [jujur] |
+| 205 | saidá | apa | 999999 | turunan arti Indonesia [jujur] |
+| 206 | samea | ular | 49 | turunan arti Indonesia [jujur] |
+| 207 | sanulu | sepuluh | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 208 | sasan | buku | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 209 | se | kalau | 205 | turunan arti Indonesia [jujur] |
+| 210 | seluk | lain | 21 | turunan arti Indonesia [jujur] |
+| 211 | semo | terbang | 120 | turunan arti Indonesia [jujur] |
+| 212 | sente | bau | 105 | turunan arti Indonesia [jujur] |
+| 213 | simu | menerima | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 214 | sira | mereka | 6 | turunan arti Indonesia [jujur] |
+| 215 | so'e | lempar | 136 | turunan arti Indonesia [jujur] |
+| 216 | sosa | membeli | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 217 | suar | asap | 166 | turunan arti Indonesia [jujur] |
+| 218 | suli | alir | 144 | turunan arti Indonesia [jujur] |
+| 219 | sunu | bakar | 169 | turunan arti Indonesia [jujur] |
+| 220 | sura | hitung | 139 | turunan arti Indonesia [jujur] |
+| 221 | surat | surat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 222 | susu | payudara | 89 | turunan arti Indonesia [jujur] |
+| 223 | sé | siapa | 11 | turunan arti Indonesia [jujur] |
+| 224 | ta'uk | takut | 106 | turunan arti Indonesia [jujur] |
+| 225 | tafui | ludah | 96 | turunan arti Indonesia [jujur] |
+| 226 | taka | menutup | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 227 | taka laran | menutup | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 228 | tali | tali | 61 | turunan arti Indonesia [jujur] |
+| 229 | tanba | karena | 206 | turunan arti Indonesia [jujur] |
+| 230 | tasak | tajam | 191 | turunan arti Indonesia [jujur] |
+| 231 | tasi | laut | 154 | turunan arti Indonesia [jujur] |
+| 232 | tata | gigit | 94 | turunan arti Indonesia [jujur] |
+| 233 | tehin | menjual | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 234 | temi | mengingat | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 235 | tempu | waktu | 999999 | turunan arti Indonesia [jujur] |
+| 236 | tilun | telinga | 73 | turunan arti Indonesia [jujur] |
+| 237 | tinan | tahun | 179 | turunan arti Indonesia [jujur] |
+| 238 | toba | baring | 123 | turunan arti Indonesia [jujur] |
+| 239 | tobos | lurus | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 240 | todan | berat | 31 | turunan arti Indonesia [jujur] |
+| 241 | tolu | tiga | 24 | turunan arti Indonesia [jujur] |
+| 242 | tomak | besok | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 243 | toos | beku | 145 | turunan arti Indonesia [jujur] |
+| 244 | tu'ur | duduk ( action | 124 | turunan arti Indonesia [jujur] |
+| 245 | tuan | lama | 184 | turunan arti Indonesia [jujur] |
+| 246 | ualu | delapan | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 247 | udan | hujan | 151 | turunan arti Indonesia [jujur] |
+| 248 | uitoan de'it | sedikit | 20 | turunan arti Indonesia [jujur] |
+| 249 | ulun | kepala | 72 | turunan arti Indonesia [jujur] |
+| 250 | uma | rumah | 999999 | kurasi asisten / glosa-persis [lihat sumber-kata.md] |
+| 251 | verde | hijau | 173 | turunan arti Indonesia [jujur] |
+| 252 | ó | kamu | 2 | turunan arti Indonesia [jujur] |
