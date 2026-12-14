@@ -1715,6 +1715,11 @@ def _opsi_frasa(kode, toks, target="id"):
                 a = str(a)
                 if a not in unik:
                     unik.append(a)
+            # kualitas padanan utk target Indonesia: buang artefak alignment yg
+            # bocor huruf non-Latin ['是', 'домом', 'самое'] — beam jangan pernah
+            # menawarkan fragmen tak-terjemahkan ke output Latin
+            unik = [a for a in unik
+                    if not any(c.isalpha() and not c.isascii() for c in a)]
             if unik:
                 unik.sort(key=lambda c: -_FREK_IND.get(c.lower(), 0) if _FREK_IND else 0)
                 hasil[(i, L)] = unik[:4]
@@ -1756,8 +1761,9 @@ def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
             if pos in unit:
                 pan, sl = unit[pos]
                 daftar.append((pan, list(sl)))
-            if not daftar:                       # token di dalam unit dasar multi-
-                daftar.append((1, [("lain", toks[pos])]))   # kata & tanpa frasa
+            # token di dalam unit dasar multi-kata TANPA padanan frasa = jalan
+            # buntu [dead end] — JANGAN pernah bocorkan teks sumber mentah ke
+            # output Indonesia ['是', 'con']; kandidat baseline tetap tersedia
             for pan, sl in daftar:
                 slots2 = slots + tuple(tuple(x) for x in sl)
                 w = [x[1] for x in slots2 if x[1]]
