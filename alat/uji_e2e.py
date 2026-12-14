@@ -63,7 +63,7 @@ def t_terjemahan():
 
 
 def t_bank():
-    K1 = os.path.join(KAMUS, "01-kata")
+    K1 = os.path.join(KAMUS, "07-terverifikasi")
     baris = rom = arti = 0
     for f in os.listdir(K1):
         if not re.fullmatch(r"[a-z-]+-\d+\.md", f):
@@ -87,7 +87,7 @@ def t_bank():
 
 
 def t_data_wajib():
-    wajib = ["kamus/01-kata/README.md", "kamus/03-arti-dan-bukti/sumber-arti.md",
+    wajib = ["kamus/07-terverifikasi/README.md", "kamus/03-arti-dan-bukti/sumber-arti.md",
              "kamus/04-tata-bahasa/label-thai.json", "kamus/02-kalimat/pola-kalimat-dunia.md", "kamus/03-arti-dan-bukti/tetum.md",
              "kamus/03-arti-dan-bukti/khmer.md", "kamus/03-arti-dan-bukti/burmese.md",
              "kamus/03-arti-dan-bukti/lao.md",

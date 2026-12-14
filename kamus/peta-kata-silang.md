@@ -16,7 +16,7 @@ irisan mana yang **disebabkan desain** [jangan dihapus] dan mana yang bug.
 
 ## Aturan operasional
 
-1. **Satu kata, satu rumah arti**: makna tunggal diatur HANYA di `01-kata`;
+1. **Satu kata, satu rumah arti**: makna tunggal diatur HANYA di `07-terverifikasi`;
    lapisan lain menyimpan TURUNANNYA (frek, label, kandidat) — jangan
    "menyelaraskan" Arti ke lapisan lain; arahnya selalu 01 → lainnya.
 2. **Kandidat = antrean NON-bank + set kalibrasi**: baris kandidat untuk

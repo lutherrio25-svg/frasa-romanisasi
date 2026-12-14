@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """BANGUN 6 LAPISAN km/lo/my/tet dari SEMUA sumber [Swadesh Wiktionary +
 pengetahuan asisten + kaikki + Tatoeba]:
-- 01-kata: pasangan Swadesh [nomor konsep x Swadesh Indonesia dari git] MERGE
+- 07-terverifikasi: pasangan Swadesh [nomor konsep x Swadesh Indonesia dari git] MERGE
 - 02-kalimat: kalimat disusun dari kosakata baru [Kurasi Sumber Lain, ditandai]
 - 03: jejak di 03-arti-dan-bukti/jejak-kurasi.md
 - 04: pos-<lang> turunan KELAS konsep Swadesh [nomina/verba/sifat]
@@ -13,7 +13,7 @@ import io, os, re, sys, json, subprocess, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 SW = os.path.join(R, "laboratorium", "sumber", "swadesh")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K2 = os.path.join(R, "kamus", "02-kalimat")
 K4M = os.path.join(R, "kamus", "04-tata-bahasa", "mesin")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
@@ -21,7 +21,7 @@ nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lowe
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
 
 # ---------- 1) Swadesh Indonesia dari git [nomor konsep -> arti] ----------
-teks = subprocess.run(["git", "show", "5970e73:kamus/01-kata/indonesian.md"],
+teks = subprocess.run(["git", "show", "5970e73:kamus/07-terverifikasi/indonesian.md"],
                       capture_output=True, text=True, cwd=R, encoding="utf-8").stdout
 id_map = {}
 for ln in teks.splitlines():

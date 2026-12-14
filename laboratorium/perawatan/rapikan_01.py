@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""RAPIKAN 01-kata — semua file & isinya:
+"""RAPIKAN 07-terverifikasi — semua file & isinya:
 1) Romanisasi kosong diisi [Latin: kata itu sendiri · non-Latin: output mesin]
 2) Sel dibersih: spasi liar, pemecah sel '|', karakter kontrol
 3) Duplikat antar-bagian diperiksa [lapor, jangan diam2]
@@ -8,7 +8,7 @@
 import io, os, re, sys, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris

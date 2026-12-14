@@ -6,7 +6,7 @@ import io, os, re, json, sys, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 V = os.path.join(R, "kamus", "03-arti-dan-bukti")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris

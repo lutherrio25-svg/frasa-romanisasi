@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Isi kolom Arti bank 01-kata utk kata TIER-1 (Frek <= 10.000) dari kandidat TUNGGAL.
+"""Isi kolom Arti bank 07-terverifikasi utk kata TIER-1 (Frek <= 10.000) dari kandidat TUNGGAL.
 
 Aturan ambang (keputusan operator 2026-12-11: >80%):
   - hanya bahasa dengan akurasi kandidat-tunggal TERUKUR >= 80%:
@@ -11,7 +11,7 @@ Provenance per kata tetap ada di 03/mesin/padanan-kandidat-<lang>-N.jsonl.
 Pakai: python isi_arti.py [--dry]"""
 import io, os, re, sys, json, unicodedata
 
-K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/01-kata"
+K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/07-terverifikasi"
 M3 = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/mesin"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 LAYAK = {"russian": "ru", "chinese": "zh",

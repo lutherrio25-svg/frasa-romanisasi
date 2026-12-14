@@ -1,1055 +1,7467 @@
-# burmese — bank kata bermakna (Arti kurasi), bagian 1
+# burmese — daftar KATA LENGKAP, bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
-> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
-> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
+> Format `| № | Kata | Frek |` · urut frek lalu abjad. Frek =
+> rangking korpus [999999 = belum terhitung]. Sumber:
+> `../05-perluasan-frekuensi/inventaris-burmese.txt` [terfilter polusi] + kata bank.
 
-| № | Kata | Romanisasi | Arti | Frek |
-|---|---|---|---|---|
-| 1 | -မ | -ma | nama | 999999 |
-| 2 | -မကြီး | -makri | besar | 999999 |
-| 3 | -မှု | -mhu | akar | 999999 |
-| 4 | ကက္ကုကမျဉ်း | kak ku kamyaဉ်း | pohon | 999999 |
-| 5 | ကကြီး | kakri | nama | 999999 |
-| 6 | ကင်ပွန်းတပ် | kang pwan tap | memberi | 999999 |
-| 7 | ကတညုတ ကတဝေဒီ | katanyu ta katawe di | satu | 999999 |
-| 8 | ကတိပေး | kati pe | memberi | 999999 |
-| 9 | ကတိုး | kato | lima | 999999 |
-| 10 | ကတော့ | katau | daun | 999999 |
-| 11 | ကန်စွန်း | kan cwan | air | 999999 |
-| 12 | ကပ်ကြီးသုံးပါး | kap kri su pa | tiga | 999999 |
-| 13 | ကပ်ပါး | kap pa | tidak | 999999 |
-| 14 | ကမ္ဘာ | kam ba | bumi | 999999 |
-| 15 | ကမ္ဘာဂြိုဟ် | kam ba gro h | bumi | 999999 |
-| 16 | ကမ္မဝါစာ | kam mawa ca | daun | 999999 |
-| 17 | ကရင်နှစ်သစ်ကူး | karang nhac sac ku | baru | 999999 |
-| 18 | ကရဝိက် | karawi k | burung | 999999 |
-| 19 | ကရဝေး | karawe | nama | 999999 |
-| 20 | ကရဝေးရွက် | karawe rwak | daun | 999999 |
-| 21 | ကလေး | kale | anak | 999999 |
-| 22 | ကလေးသူငယ် | kale su ngay | anak | 999999 |
-| 23 | ကလျာ | kalya | perempuan | 999999 |
-| 24 | ကလျာဏမိတ္တ | kalya nami t ta | baik | 999999 |
-| 25 | ကလျာဏီ | kalya ni | perempuan | 999999 |
-| 26 | ကဝိ | kawi | laki-laki | 999999 |
-| 27 | ကာကျူပွတ် | ka kyu pwat | pohon | 999999 |
-| 28 | ကား | ka | mobil | 999999 |
-| 29 | ကိစ္စမရှိပါဘူး | ki c camarhi pa bu | itu | 999999 |
-| 30 | ကိုက် | ကိုက် | datang | 122 |
-| 31 | ကိုယ်ရည်သွေး | ko y rany swe | baik | 999999 |
-| 32 | ကု | ku | memberi | 999999 |
-| 33 | ကုက္ကို | ku k ko | pohon | 999999 |
-| 34 | ကုဋေ | ku te | sepuluh | 999999 |
-| 35 | ကုတင် | ku tang | tempat tidur | 999999 |
-| 36 | ကုတ်အင်္ကျီ | ku t ang kyi | jaket | 999999 |
-| 37 | ကုန်ကုန် | ku n ku n | semua | 999999 |
-| 38 | ကုဗ္ဘီးတိုင် | ku b bi to ng | satu | 999999 |
-| 39 | ကုလား | ku la | semua | 999999 |
-| 40 | ကုလားထိုင် | ku la tho ng | kursi | 999999 |
-| 41 | ကုလားဖြူ | ku la phru | putih | 999999 |
-| 42 | ကုလားအော် | ku la au | kecil | 999999 |
-| 43 | ကုသ | ku sa | memberi | 999999 |
-| 44 | ကေသ | ke sa | nama | 999999 |
-| 45 | ကောင်း | kau ng | baik | 999999 |
-| 46 | ကောင်းကင် | kau ng kang | langit | 999999 |
-| 47 | ကောင်းမှု | kau ng mhu | baik | 999999 |
-| 48 | ကောဋိ | kau ti | sepuluh | 999999 |
-| 49 | ကံကုန် | k ku n | mati | 999999 |
-| 50 | ကံတော်ကုန် | k tau ku n | mati | 999999 |
-| 51 | ကံသုံးပါး | k su pa | tiga | 999999 |
-| 52 | ကျင်လည် | kyang lany | baik | 999999 |
-| 53 | ကျည်တောက် | kyany tau k | pendek | 999999 |
-| 54 | ကျတ် | kyat | itu | 999999 |
-| 55 | ကျနော် | kyanau | saya | 999999 |
-| 56 | ကျမ | kyama | saya | 999999 |
-| 57 | ကျားကျုတ် | kya kyu t | kucing | 999999 |
-| 58 | ကျိန်း | kyi n | tidur | 999999 |
-| 59 | ကျိပ် | kyi p | sepuluh | 999999 |
-| 60 | ကျုပ် | kyu p | saya | 999999 |
-| 61 | ကျုပ်တို့ | kyu p to | kita | 999999 |
-| 62 | ကျေလည် | kye lany | semua | 999999 |
-| 63 | ကျော | kyau | punggung | 999999 |
-| 64 | ကျောက် | ကျောက် | anak | 39 |
-| 65 | ကျောင်း | kyau ng | sekolah | 999999 |
-| 66 | ကျောင်းသား | kyau ng sa | siswa | 999999 |
-| 67 | ကျေးဇူးတင်ပါတယ် | kye ju tang pa tay | kamu | 999999 |
-| 68 | ကျေးတော်မျိုး | kye tau myo | saya | 999999 |
-| 69 | ကျွန်တော် | kywan tau | saya | 999999 |
-| 70 | ကျွန်တော် မြန်မာပါ | kywan tau mran ma pa | saya | 999999 |
-| 71 | ကျွန်တော်တို့ | kywan tau to | kita | 999999 |
-| 72 | ကျွန်တော်မျိုး | kywan tau myo | saya | 999999 |
-| 73 | ကျွန်မ | kywan ma | saya | 999999 |
-| 74 | ကျွန်မ မြန်မာပါ | kywan ma mran ma pa | saya | 999999 |
-| 75 | ကျွန်မတို့ | kywan mato | kita | 999999 |
-| 76 | ကျွန်ုပ် | kywanu p | saya | 999999 |
-| 77 | ကျွန်ုပ်တို့ | kywanu p to | kita | 999999 |
-| 78 | ကျွဲ | kywe | air | 999999 |
-| 79 | ကျွဲပြည့်စင် | kywe prany cang | pohon | 999999 |
-| 80 | ကြက် | krak | ayam | 999999 |
-| 81 | ကြက်ခြေနီ | krak khre ni | merah | 999999 |
-| 82 | ကြက်ခြေနီအသင်း | krak khre ni asang | merah | 999999 |
-| 83 | ကြငှန်းတိုင် | kranghan to ng | satu | 999999 |
-| 84 | ကြယ် | kray | bintang | 999999 |
-| 85 | ကြာ | kra | air | 999999 |
-| 86 | ကြာကြာ | kra kra | panjang | 999999 |
-| 87 | ကြား | kra | mendengar | 999999 |
-| 88 | ကြီး | kri | besar | 999999 |
-| 89 | ကြီးမား | kri ma | besar | 999999 |
-| 90 | ကြောင် | krau ng | kucing | 999999 |
-| 91 | ကွမ်း | kwam | daun | 999999 |
-| 92 | ကွယ်လွန် | kway lwan | mati | 999999 |
-| 93 | ကွေ့ | kwe | satu | 999999 |
-| 94 | ခက် | khak | tidak | 999999 |
-| 95 | ခကွေး | khakwe | nama | 999999 |
-| 96 | ခခွေး | khakhwe | nama | 999999 |
-| 97 | ခင်ဗျား | khang bya | kamu | 999999 |
-| 98 | ခင်ဗျားတို့ | khang bya to | kamu | 999999 |
-| 99 | ခဏ | khana | empat | 999999 |
-| 100 | ခန္ဓာငါးပါး | khan da nga pa | lima | 999999 |
-| 101 | ခပ်သိမ်း | khap si m | semua | 999999 |
-| 102 | ခမည်းတော် | khamany tau | ayah | 999999 |
-| 103 | ခရာ | khara | terompet | 999999 |
-| 104 | ခိုးစား | kho ca | makan | 999999 |
-| 105 | ခုနစ် | khu nac | tujuh | 999999 |
-| 106 | ခေါင်းအုံး | khau ng u | bantal | 999999 |
-| 107 | ခေါ် | khau | nama | 999999 |
-| 108 | ချစ်ခြင်း | khyac khrang | mencintai | 999999 |
-| 109 | ချည်မန်းကွင်း | khyany man kwang | itu | 999999 |
-| 110 | ချမ်း | khyam | dingin | 999999 |
-| 111 | ချို | khyo | manis | 999999 |
-| 112 | ချိုင် | khyo ng | makan | 999999 |
-| 113 | ချွေး | khywe | keringat | 999999 |
-| 114 | ခြေ | khre | kaki | 999999 |
-| 115 | ခြေကျင် | khre kyang | kaki | 999999 |
-| 116 | ခြေထောက် | khre thau k | kaki | 999999 |
-| 117 | ခြောက် | khrau k | enam | 999999 |
-| 118 | ခွက် | khwak | gelas | 999999 |
-| 119 | ခွကျ | khwakya | tidak | 999999 |
-| 120 | ခွင့်ပြု | khwang pru | memberi | 999999 |
-| 121 | ခွေး | khwe | anjing | 999999 |
-| 122 | ခွဲခွာ | khwe khwa | mati | 999999 |
-| 123 | ဂငယ် | gangay | nama | 999999 |
-| 124 | ဂေး | ge | laki-laki | 999999 |
-| 125 | ဂျင် | gyang | empat | 999999 |
-| 126 | ဂြိုဟ်ကျ | gro h kya | memberi | 999999 |
-| 127 | ဂၐ | gaၐ | nama | 999999 |
-| 128 | ဃကြီး | gakri | nama | 999999 |
-| 129 | ငချိတ် | ngakhyi t | hitam | 999999 |
-| 130 | ငယ် | ngay | kecil | 999999 |
-| 131 | ငရုတ် | ngaru t | merah | 999999 |
-| 132 | ငရဲ | ngare | di mana | 999999 |
-| 133 | ငရဲကြီးရှစ်ထပ် | ngare kri rhac thap | delapan | 999999 |
-| 134 | ငါ | nga | saya | 999999 |
-| 135 | ငါတို့ | nga to | kita | 999999 |
-| 136 | ငါး | nga | ikan | 999999 |
-| 137 | ငါးကျပ်တင် | nga kyap tang | ikan | 999999 |
-| 138 | ငါးပါးသီလ | nga pa si la | lima | 999999 |
-| 139 | ငါးပိ | nga pi | ikan | 999999 |
-| 140 | ငါးပုဏ္ဏား | nga pu n na | ikan | 999999 |
-| 141 | ငါးပေါင်းထုပ် | nga pau ng thu p | ikan | 999999 |
-| 142 | ငါးဖယ် | nga phay | ikan | 999999 |
-| 143 | ငါးမုန့် | nga mu n | ikan | 999999 |
-| 144 | ငါးရံ့ | nga r | ikan | 999999 |
-| 145 | ငါးဥ | ngaဥ | ikan | 999999 |
-| 146 | ငုစပ် | ngu cap | pohon | 999999 |
-| 147 | ငုစုံ | ngu cu | dua | 999999 |
-| 148 | ငုပ် | ngu p | air | 999999 |
-| 149 | ငုံ | ngu | mulut | 999999 |
-| 150 | ငူ | ngu | hijau | 999999 |
-| 151 | ငံပြာရည် | ng pra rany | ikan | 999999 |
-| 152 | ငြိမ်း | ngri m | mati | 999999 |
-| 153 | ငွေ | ngwe | uang | 999999 |
-| 154 | ငွေမည်း | ngwe many | hitam | 999999 |
-| 155 | ငွေ့ | ngwe | kecil | 999999 |
-| 156 | ငှက် | nghak | burung | 999999 |
-| 157 | စက္ကူ | cak ku | kertas | 999999 |
-| 158 | စက်တော်ခေါ် | cak tau khau | tidur | 999999 |
-| 159 | စစ်သား | cac sa | tentara | 999999 |
-| 160 | စစ်အေး | cac e | dingin | 999999 |
-| 161 | စစ်အေးတိုက်ပွဲ | cac e to k pwe | dingin | 999999 |
-| 162 | စဉ်းစား | caဉ်း ca | berpikir | 999999 |
-| 163 | စည်သူ | cany su | nama | 999999 |
-| 164 | စတု | catu | empat | 999999 |
-| 165 | စတုဒိသာ | catu di sa | empat | 999999 |
-| 166 | စန္ဒာ | can da | bulan | 999999 |
-| 167 | စန္ဒီ | can di | nama | 999999 |
-| 168 | စန္ဒြာ | can dra | nama | 999999 |
-| 169 | စန်း | can | bulan | 999999 |
-| 170 | စပယ်ရာ | capay ra | tangan | 999999 |
-| 171 | စပ် | cap | panas | 999999 |
-| 172 | စမတ်ကျ | camat kya | baik | 999999 |
-| 173 | စမုန်နက် | camu n nak | hitam | 999999 |
-| 174 | စလုံး | calu | nama | 999999 |
-| 175 | စာအုပ် | ca u p | buku | 999999 |
-| 176 | စား | ca | makan | 999999 |
-| 177 | စားတော်ခေါ် | ca tau khau | makan | 999999 |
-| 178 | စားတော်ပဲ | ca tau pe | hijau | 999999 |
-| 179 | စားပွဲ | ca pwe | meja | 999999 |
-| 180 | စိန်ပန်း | ci n pan | pohon | 999999 |
-| 181 | စိမ်း | ci m | hijau | 999999 |
-| 182 | စိမ်းကား | ci m ka | dingin | 999999 |
-| 183 | စိုင်း | co ng | satu | 999999 |
-| 184 | စီတင်း | ci tang | tujuh | 999999 |
-| 185 | စုပေါင်း | cu pau ng | satu | 999999 |
-| 186 | စေတနာ | ce tana | baik | 999999 |
-| 187 | စောင့် | cau ng | menunggu | 999999 |
-| 188 | စောင် | cau ng | selimut | 999999 |
-| 189 | စေ့ | ce | dua | 999999 |
-| 190 | စံပါ | c pa | akar | 999999 |
-| 191 | စျေး | cye | pasar | 999999 |
-| 192 | စျေးဝယ် | cye way | berbelanja | 999999 |
-| 193 | ဆင့် | chang | satu | 999999 |
-| 194 | ဆတ် | chat | memberi | 999999 |
-| 195 | ဆန်း | chan | baru | 999999 |
-| 196 | ဆယ် | chay | sepuluh | 999999 |
-| 197 | ဆရာ | chara | guru | 999999 |
-| 198 | ဆရာများ သားသေ | chara mya sa se | banyak | 999999 |
-| 199 | ဆရာဝန် | chara wan | dokter | 999999 |
-| 200 | ဆလိမ် | chali m | nama | 999999 |
-| 201 | ဆား | ဆား | malam | 177 |
-| 202 | ဆို | cho | berkata | 999999 |
-| 203 | ဆိုး | cho | buruk | 999999 |
-| 204 | ဆီပြန် | chi pran | ikan | 999999 |
-| 205 | ဆီသတ်ရွက် | chi sat rwak | daun | 999999 |
-| 206 | ဆုံးပါး | chu pa | mati | 999999 |
-| 207 | ဆောင် | chau ng | satu | 999999 |
-| 208 | ဆောင်း | chau ng | memberi | 999999 |
-| 209 | ဆောင်းတွင်း | chau ng twang | dingin | 999999 |
-| 210 | ဆေး | che | obat | 999999 |
-| 211 | ဆေးရုံ | che ru | rumah sakit | 999999 |
-| 212 | ဆံပင် | ch pang | rambut | 999999 |
-| 213 | ဆွမ်းကျွေး | chwam kywe | satu | 999999 |
-| 214 | ဆွေခုနစ်ဆက်မျိုးခုနစ်ဆက် | chwe khu nac chak myo khu nac chak | tujuh | 999999 |
-| 215 | ဆွဲဆွဲငင်ငင် | chwe chwe ngang ngang | panjang | 999999 |
-| 216 | ဇကွဲ | jakwe | nama | 999999 |
-| 217 | ဇနပုဒ် | janapu d | kecil | 999999 |
-| 218 | ဇမ္ဗူဒီပါ | jam bu di pa | pohon | 999999 |
-| 219 | ဇမ္ဗူပနီ | jam bu pani | pohon | 999999 |
-| 220 | ဇယ | jaya | empat | 999999 |
-| 221 | ဇရာ | jara | tua | 999999 |
-| 222 | ဇာတ်ဝင် | ja t wang | memberi | 999999 |
-| 223 | ဇာနည် | ja nany | nama | 999999 |
-| 224 | ဇိမ်ခံ | ji m kh | baik | 999999 |
-| 225 | ဇေ | je | nama | 999999 |
-| 226 | ဇေယျာပူရ | je yya pu ra | nama | 999999 |
-| 227 | ဇွန်း | jwan | sendok | 999999 |
-| 228 | ဈမျဉ်းဆွဲ | jamyaဉ်း chwe | nama | 999999 |
-| 229 | ဈေးဦးပေါက် | jeဦး pau k | hari | 999999 |
-| 230 | ည | nya | malam | 999999 |
-| 231 | ညကလေး | nyakale | nama | 999999 |
-| 232 | ညကြီး | nyakri | nama | 999999 |
-| 233 | ညဈေး | nyaje | malam | 999999 |
-| 234 | ညဉ့် | nyaဉ့် | malam | 999999 |
-| 235 | ညည်း | nyany | kamu | 999999 |
-| 236 | ညလုံးပေါက် | nyalu pau k | malam | 999999 |
-| 237 | ညာ | nya | kanan | 999999 |
-| 238 | ညိ | nyi | api | 999999 |
-| 239 | ညောင်ကြက်ပေါင် | nyau ng krak pau ng | pohon | 999999 |
-| 240 | ညောင်ဖြူ | nyau ng phru | pohon | 999999 |
-| 241 | ညောင်ရမ်းတိုင် | nyau ng ram to ng | satu | 999999 |
-| 242 | ညောင်း | nyau ng | panjang | 999999 |
-| 243 | ညဲ | nye | perempuan | 999999 |
-| 244 | ဋသန်လျင်းချိတ် | tasan lyang khyi t | nama | 999999 |
-| 245 | ဌဝမ်းဘဲ | thawam be | nama | 999999 |
-| 246 | ဌေး | the | nama | 999999 |
-| 247 | ဍရင်ကောက် | darang kau k | nama | 999999 |
-| 248 | ဎရေမှုတ် | dare mhu t | nama | 999999 |
-| 249 | ဏကြီး | nakri | nama | 999999 |
-| 250 | တက်တက်မ | tak tak ma | besar | 999999 |
-| 251 | တင်စီး | tang ci | berkata | 999999 |
-| 252 | တင်းကျမ်းပြည့် | tang kyam prany | penuh | 999999 |
-| 253 | တစ် | တစ် | rambut | 71 |
-| 254 | တစ်ခုလပ် | tac khu lap | perempuan | 999999 |
-| 255 | တစ်ချက်ခုတ် နှစ်ချက်ပြတ် | tac khyak khu t nhac khyak prat | membunuh | 999999 |
-| 256 | တစ်ချောင်းငင် | tac khyau ng ngang | nama | 999999 |
-| 257 | တစ်ချောင်းပုဒ် | tac khyau ng pu d | nama | 999999 |
-| 258 | တစ်ထောင် | tac thau ng | satu | 999999 |
-| 259 | တစ်နေကုန် | tac ne ku n | hari | 999999 |
-| 260 | တစ်ရာ | tac ra | satu | 999999 |
-| 261 | တဆယ် | tachay | sepuluh | 999999 |
-| 262 | တည့်တည့် | tany tany | lurus | 999999 |
-| 263 | တတ် | tat | tahu | 999999 |
-| 264 | တန်ရင်ဆေး လွန်ရင်ဘေး | tan rang che lwan rang be | semua | 999999 |
-| 265 | တပ်မတော်နေ့ | tap matau ne | hari | 999999 |
-| 266 | တမာ | tama | pohon | 999999 |
-| 267 | တမ္ပဒီပ | tam padi pa | nama | 999999 |
-| 268 | တရားမျှတမှု | tara myhatamhu | keadilan | 999999 |
-| 269 | တရားဟော | tara hau | memberi | 999999 |
-| 270 | တဝမ်းပူ | tawam pu | nama | 999999 |
-| 271 | တိတိ | ti ti | itu | 999999 |
-| 272 | တိမ် | တိမ် | binatang | 44 |
-| 273 | တို | to | pendek | 999999 |
-| 274 | တိုက် | to k | di mana | 999999 |
-| 275 | တိုတောင်း | to tau ng | pendek | 999999 |
-| 276 | တို့ | to | kita | 999999 |
-| 277 | တို့များ | to mya | kita | 999999 |
-| 278 | တိုးနရား | to nara | itu | 999999 |
-| 279 | တီ | ti | di mana | 999999 |
-| 280 | တုံ့ | tu | memberi | 999999 |
-| 281 | တေဇော | te jau | api | 999999 |
-| 282 | တောခွေး | tau khwe | anjing | 999999 |
-| 283 | တောင် | tau ng | gunung | 999999 |
-| 284 | တောင်ခြေ | tau ng khre | kaki | 999999 |
-| 285 | တောင်ဇလပ် | tau ng jalap | pohon | 999999 |
-| 286 | တောင်ဖက်ဝန်း | tau ng phak wan | pohon | 999999 |
-| 287 | တောင်ရိုး | tau ng ro | nama | 999999 |
-| 288 | တောင်သူလယ်သမားနေ့ | tau ng su lay sama ne | hari | 999999 |
-| 289 | တောသီတင်း | tau si tang | pohon | 999999 |
-| 290 | တော် | tau | baik | 999999 |
-| 291 | တော်ပြီ | tau pri | penuh | 999999 |
-| 292 | တော်လေးဝ | tau le wa | empat | 999999 |
-| 293 | တံခါး | t kha | pintu | 999999 |
-| 294 | တံတား | t ta | jembatan | 999999 |
-| 295 | တံပူ | t pu | satu | 999999 |
-| 296 | တြိ | tri | tiga | 999999 |
-| 297 | တွက် | twak | tidak | 999999 |
-| 298 | တွန်း | twan | itu | 999999 |
-| 299 | တွပ် | twap | makan | 999999 |
-| 300 | တွယ် | tway | makan | 999999 |
-| 301 | တွေ့ | twe | melihat | 999999 |
-| 302 | တွေ့ရတာ ဝမ်းသာပါတယ် | twe rata wam sa pa tay | kamu | 999999 |
-| 303 | ထဆင်ထူး | thachang thu | nama | 999999 |
-| 304 | ထန်းရည် | than rany | minum | 999999 |
-| 305 | ထပ် | thap | mengulang | 999999 |
-| 306 | ထမင်း | thamang | nasi | 999999 |
-| 307 | ထိမ် | thi m | pohon | 999999 |
-| 308 | ထို | tho | itu | 999999 |
-| 309 | ထိုင် | tho ng | duduk | 999999 |
-| 310 | ထီလာသား | thi la sa | siapa | 999999 |
-| 311 | ထီးကြီးသုပ် | thi kri su p | daun | 999999 |
-| 312 | ထီးဖြူ | thi phru | putih | 999999 |
-| 313 | ထူ | ထူ | api | 167 |
-| 314 | ထောက်ကြံ့ | thau k kr | pohon | 999999 |
-| 315 | ထောင့် | thau ng | sudut | 999999 |
-| 316 | ထောင်မှူး | thau ng mhu | empat | 999999 |
-| 317 | ထွေး | thwe | mulut | 999999 |
-| 318 | ဒထွေး | dathwe | nama | 999999 |
-| 319 | ဒန့်သလွန် | dan salwan | pohon | 999999 |
-| 320 | ဒန်ပူ | dan pu | satu | 999999 |
-| 321 | ဒါ | da | ini | 999999 |
-| 322 | ဒါဆို | da cho | itu | 999999 |
-| 323 | ဒီ | di | ini | 999999 |
-| 324 | ဒီဃ | di ga | panjang | 999999 |
-| 325 | ဒီလို | di lo | ini | 999999 |
-| 326 | ဒီဟာ | di ha | ini | 999999 |
-| 327 | ဒုက္ခပေး | du k khape | memberi | 999999 |
-| 328 | ဒွိ | dwi | dua | 999999 |
-| 329 | ဓအောက်ခြိုက် | daau k khro k | nama | 999999 |
-| 330 | ဓာတ်ကြီးလေးပါး | da t kri le pa | empat | 999999 |
-| 331 | ဓား | da | pisau | 999999 |
-| 332 | နက် | nak | hitam | 999999 |
-| 333 | နငယ် | nangay | nama | 999999 |
-| 334 | နင် | nang | kamu | 999999 |
-| 335 | နင်တို့ | nang to | kamu | 999999 |
-| 336 | နည်း | nany | sedikit | 999999 |
-| 337 | နတ်ကတော် | nat katau | perempuan | 999999 |
-| 338 | နတ်ပြည်စံ | nat prany c | mati | 999999 |
-| 339 | နတ်ရွာစံ | nat rwa c | mati | 999999 |
-| 340 | နန္ဒာ | nan da | nama | 999999 |
-| 341 | နန်းမြင့် | nan mrang | di mana | 999999 |
-| 342 | နပ် | nap | itu | 999999 |
-| 343 | နယူးဇီလန် | nayu ji lan | baru | 999999 |
-| 344 | နယူးဒေလီ | nayu de li | baru | 999999 |
-| 345 | နယူးယောက် | nayu yau k | baru | 999999 |
-| 346 | နရား | nara | empat | 999999 |
-| 347 | နဝ | nawa | sembilan | 999999 |
-| 348 | နဝရတ် | nawarat | sembilan | 999999 |
-| 349 | နာနတ်ပွင့် | na nat pwang | bintang | 999999 |
-| 350 | နာမ | na ma | nama | 999999 |
-| 351 | နာမည် | na many | nama | 999999 |
-| 352 | နာရီ | na ri | jam | 999999 |
-| 353 | နာလို | na lo | baik | 999999 |
-| 354 | နား | na | telinga | 999999 |
-| 355 | နားထွင်း | na thwang | air | 999999 |
-| 356 | နားရွက် | na rwak | telinga | 999999 |
-| 357 | နိပ် | ni p | baik | 999999 |
-| 358 | နိမိတ်ကြီးလေးပါး | ni mi t kri le pa | empat | 999999 |
-| 359 | နိုက်ကလပ် | no k kalap | malam | 999999 |
-| 360 | နိုင်ငံတကာ | no ng ng taka | semua | 999999 |
-| 361 | နိုင်းကျော်တယ် | no ng kyau tay | berkata | 999999 |
-| 362 | နီ | ni | merah | 999999 |
-| 363 | နုပ် | nu p | kecil | 999999 |
-| 364 | နူဟ် | nu h | nama | 999999 |
-| 365 | နေ | ne | matahari | 999999 |
-| 366 | နေကောင်းရဲ့လား | ne kau ng re la | bagaimana | 999999 |
-| 367 | နေထွက်ဘုရင် | ne thwak bu rang | itu | 999999 |
-| 368 | နေပါစေ | ne pa ce | itu | 999999 |
-| 369 | နေပူ | ne pu | panas | 999999 |
-| 370 | နေပူစပ်ခါး | ne pu cap kha | di mana | 999999 |
-| 371 | နေမြဲ | ne mre | kamu | 999999 |
-| 372 | နေရပ် | ne rap | di mana | 999999 |
-| 373 | နေရာငါးသွယ် | ne ra nga sway | lima | 999999 |
-| 374 | နောက်ပစ် | nau k pac | nama | 999999 |
-| 375 | နောက်ရုံး | nau k ru | itu | 999999 |
-| 376 | နော် | nau | semua | 999999 |
-| 377 | နေ့ | ne | hari | 999999 |
-| 378 | နေ့စွဲ | ne cwe | hari | 999999 |
-| 379 | နံ | n | memberi | 999999 |
-| 380 | နံရံ | n r | dinding | 999999 |
-| 381 | နွေ | nwe | panas | 999999 |
-| 382 | နှင်း | နှင်း | salju | 66 |
-| 383 | နှစ် | nhac | tahun | 999999 |
-| 384 | နှစ်ခု | nhac khu | dua | 999999 |
-| 385 | နှစ်ချောင်းငင် | nhac khyau ng ngang | nama | 999999 |
-| 386 | နှစ်ချောင်းပုဒ် | nhac khyau ng pu d | nama | 999999 |
-| 387 | နှစ်ဆန်းတစ်ရက် | nhac chan tac rak | baru | 999999 |
-| 388 | နှစ်ဆန်းတစ်ရက်နေ့ | nhac chan tac rak ne | baru | 999999 |
-| 389 | နှစ်ရာ | nhac ra | dua | 999999 |
-| 390 | နှစ်သစ် | nhac sac | baru | 999999 |
-| 391 | နှစ်သစ်ကူး မင်္ဂလာပါ | nhac sac ku mang gala pa | baru | 999999 |
-| 392 | နှစ်သစ်အဓိဋ္ဌာန် | nhac sac adi t tha n | baru | 999999 |
-| 393 | နှလုံး | nhalu | hati | 999999 |
-| 394 | နှလုံးရောဂါ | nhalu rau ga | hati | 999999 |
-| 395 | နှလုံးသား | nhalu sa | hati | 999999 |
-| 396 | နှာစေး | nha ce | dingin | 999999 |
-| 397 | နှိုက် | nho k | tangan | 999999 |
-| 398 | နှုတ် | nhu t | mulut | 999999 |
-| 399 | နှော | nhau | kuning | 999999 |
-| 400 | နှောက် | nhau k | air | 999999 |
-| 401 | နှေး | nhe | lambat | 999999 |
-| 402 | နှံ | nh | telinga | 999999 |
-| 403 | ပင်မှည့် | pang mhany | pohon | 999999 |
-| 404 | ပင်လယ် | pang lay | laut | 999999 |
-| 405 | ပင်လယ်ကနစို | pang lay kanaco | pohon | 999999 |
-| 406 | ပင်လယ်ကူး | pang lay ku | di mana | 999999 |
-| 407 | ပစောက် | pacau k | nama | 999999 |
-| 408 | ပစ္စည်းလေးပါး | pac cany le pa | empat | 999999 |
-| 409 | ပဇာ | paja | siapa | 999999 |
-| 410 | ပဉ္စ | paဉ္ ca | lima | 999999 |
-| 411 | ပဉ္စင်တူရိယာ | paဉ္ cang tu ri ya | lima | 999999 |
-| 412 | ပဉ္စလက် | paဉ္ calak | tangan | 999999 |
-| 413 | ပဉ္စသီလ | paဉ္ casi la | lima | 999999 |
-| 414 | ပညတ် | panyat | nama | 999999 |
-| 415 | ပညာရှိ | panya rhi | laki-laki | 999999 |
-| 416 | ပဋိသန္ဓေ | pati san de | baru | 999999 |
-| 417 | ပဏ္ဍိတ | pan di ta | laki-laki | 999999 |
-| 418 | ပထမကမ္ဘာစစ် | pathamakam ba cac | saya | 999999 |
-| 419 | ပထဝီ | pathawi | bumi | 999999 |
-| 420 | ပဒေသာပင် | pade sa pang | pohon | 999999 |
-| 421 | ပန်း | pan | bunga | 999999 |
-| 422 | ပန်းကန် | pan kan | piring | 999999 |
-| 423 | ပန်းခုနစ်မည် | pan khu nac many | tujuh | 999999 |
-| 424 | ပန်းဆယ်မျိုး | pan chay myo | sepuluh | 999999 |
-| 425 | ပရိက္ခရာ | pari k khara | delapan | 999999 |
-| 426 | ပလပ်ကျွတ် | palap kywat | berkata | 999999 |
-| 427 | ပဟိုရ် | paho r | tiga | 999999 |
-| 428 | ပါစွံ | pa cw | kecil | 999999 |
-| 429 | ပါဒ် | pa d | enam | 999999 |
-| 430 | ပါပူအာနယူးဂီနီ | pa pu a nayu gi ni | baru | 999999 |
-| 431 | ပါရစေ | pa race | saya | 999999 |
-| 432 | ပါရမီဆယ်ပါး | pa rami chay pa | sepuluh | 999999 |
-| 433 | ပါရရာ | pa rara | anjing | 999999 |
-| 434 | ပါရုပန | pa ru pana | nama | 999999 |
-| 435 | ပါးစပ် | pa cap | mulut | 999999 |
-| 436 | ပိတောက် | pi tau k | pohon | 999999 |
-| 437 | ပိန်း | pi n | satu | 999999 |
-| 438 | ပိုးဟပ်ဖြူ | po hap phru | itu | 999999 |
-| 439 | ပီနန်သီး | pi nan si | kecil | 999999 |
-| 440 | ပု | pu | pendek | 999999 |
-| 441 | ပုည | pu nya | baik | 999999 |
-| 442 | ပုဏ္ဏမာ | pu n nama | penuh | 999999 |
-| 443 | ပုတို | pu to | pendek | 999999 |
-| 444 | ပုဒ်ကလေး | pu d kale | nama | 999999 |
-| 445 | ပုဒ်ကြီး | pu d kri | nama | 999999 |
-| 446 | ပုဒ်ထီး | pu d thi | nama | 999999 |
-| 447 | ပုဒ်ဖြတ် | pu d phrat | nama | 999999 |
-| 448 | ပုဒ်မ | pu d ma | nama | 999999 |
-| 449 | ပုရစ် | pu rac | daun | 999999 |
-| 450 | ပုလင်း | pu lang | botol | 999999 |
-| 451 | ပူ | pu | panas | 999999 |
-| 452 | ပေါ့ | pau | ringan | 999999 |
-| 453 | ပေး | pe | memberi | 999999 |
-| 454 | ပဲတောင့်ပြုတ် | pe tau ng pru t | burung | 999999 |
-| 455 | ပျက် | pyak | buruk | 999999 |
-| 456 | ပျက်စီး | pyak ci | mati | 999999 |
-| 457 | ပျော်ရွှင်မှု | pyau rwhang mhu | kebahagiaan | 999999 |
-| 458 | ပျံ | py | mati | 999999 |
-| 459 | ပျံတော်မူ | py tau mu | mati | 999999 |
-| 460 | ပျံလွန် | py lwan | mati | 999999 |
-| 461 | ပြက် | prak | memberi | 999999 |
-| 462 | ပြည့် | prany | penuh | 999999 |
-| 463 | ပြည်ထောင်စုနေ့ | prany thau ng cu ne | hari | 999999 |
-| 464 | ပြတင်းပေါက် | pratang pau k | jendela | 999999 |
-| 465 | ပြတ် | prat | pendek | 999999 |
-| 466 | ပြန် | pran | kembali | 999999 |
-| 467 | ပြာ | ပြာ | anjing | 47 |
-| 468 | ပြော | prau | berbicara | 999999 |
-| 469 | ပြောဆို | prau cho | mulut | 999999 |
-| 470 | ပြွမ်း | prwam | semua | 999999 |
-| 471 | ပြဿဒါး | prasada | hari | 999999 |
-| 472 | ပွ | pwa | baik | 999999 |
-| 473 | ပွဲ | pwe | semua | 999999 |
-| 474 | ပွဲတော် | pwe tau | minum | 999999 |
-| 475 | ပၑ | paၑ | nama | 999999 |
-| 476 | ဖက်ဝန်း | phak wan | merah | 999999 |
-| 477 | ဖခင် | phakhang | ayah | 999999 |
-| 478 | ဖတ် | phat | membaca | 999999 |
-| 479 | ဖရုံ | pharu | putih | 999999 |
-| 480 | ဖဝါး | phawa | kaki | 999999 |
-| 481 | ဖဦးထုပ် | phaဦး thu p | nama | 999999 |
-| 482 | ဖားဖား | pha pha | penuh | 999999 |
-| 483 | ဖိတ်စဉ် | phi t caဉ် | mati | 999999 |
-| 484 | ဖိနပ် | phi nap | sepatu | 999999 |
-| 485 | ဖို | pho | satu | 999999 |
-| 486 | ဖျဉ်း | phyaဉ်း | mulut | 999999 |
-| 487 | ဖြူ | phru | putih | 999999 |
-| 488 | ဖွား | phwa | memberi | 999999 |
-| 489 | ဖွဲ့စည်းပုံ | phwe cany pu | pendek | 999999 |
-| 490 | ဗညား | banya | nama | 999999 |
-| 491 | ဗထက်ခြိုက် | bathak khro k | nama | 999999 |
-| 492 | ဗလဝ | balawa | banyak | 999999 |
-| 493 | ဗိုက် | ဗိုက် | perut | 105 |
-| 494 | ဗီဇနာ | bi jana | enam | 999999 |
-| 495 | ဗုဒ္ဓ | bu d da | siapa | 999999 |
-| 496 | ဗုံ | bu | ikan | 999999 |
-| 497 | ဗေဒင် | be dang | ramalan | 999999 |
-| 498 | ဗောဓိညောင် | bau di nyau ng | pohon | 999999 |
-| 499 | ဗြဟ္မစိုရ်တရား | brah maco r tara | empat | 999999 |
-| 500 | ဗြော | brau | panjang | 999999 |
-| 501 | ဘကုန်း | baku n | nama | 999999 |
-| 502 | ဘဏ္ဍာနှစ် | ban da nhac | tahun | 999999 |
-| 503 | ဘယ် | bay | kiri | 999999 |
-| 504 | ဘယ်နှ | bay nha | bagaimana | 999999 |
-| 505 | ဘယ်နှစ် | bay nhac | bagaimana | 999999 |
-| 506 | ဘယ်လို | bay lo | bagaimana | 999999 |
-| 507 | ဘယ်လောက် | bay lau k | bagaimana | 999999 |
-| 508 | ဘယ်လောက်လဲ | bay lau k le | bagaimana | 999999 |
-| 509 | ဘယ်သူ | bay su | siapa | 999999 |
-| 510 | ဘရဏီ | barani | tiga | 999999 |
-| 511 | ဘဝင် | bawang | hati | 999999 |
-| 512 | ဘာ | ba | apa | 999999 |
-| 513 | ဘိလပ်ပြန် | bi lap pran | siapa | 999999 |
-| 514 | ဘိလပ်ရည် | bi lap rany | minum | 999999 |
-| 515 | ဘိုးဘိုး | bo bo | tua | 999999 |
-| 516 | ဘီလူးစီး | bi lu ci | tidur | 999999 |
-| 517 | ဘုဉ်းပေး | buဉ်း pe | makan | 999999 |
-| 518 | ဘုမ္မစိုး | bu m maco | bumi | 999999 |
-| 519 | ဘုရားကိုးဆူ | bu ra ko chu | sembilan | 999999 |
-| 520 | ဘုရားလောင်း | bu ra lau ng | satu | 999999 |
-| 521 | ဘုံပိုင် | bu po ng | air | 999999 |
-| 522 | ဘူ | bu | tangan | 999999 |
-| 523 | ဘော | bau | tujuh | 999999 |
-| 524 | ဘောင်းဘီ | bau ng bi | celana | 999999 |
-| 525 | ဘေးမဲ့ပေး | be me pe | memberi | 999999 |
-| 526 | ဘွဲ့ | bwe | nama | 999999 |
-| 527 | မ | ma | tidak | 46 |
-| 528 | မင်း | mang | kamu | 999999 |
-| 529 | မင်းမြောက်တန်ဆာ | mang mrau k tan cha | lima | 999999 |
-| 530 | မင်းလက်ထပ်ပြီးပြီလား | mang lak thap pri pri la | kamu | 999999 |
-| 531 | မင်းသမီး | mang sami | bintang | 999999 |
-| 532 | မင်းအိမ်ထောင်ရှိလား | mang i m thau ng rhi la | kamu | 999999 |
-| 533 | မဉ္ဇူ | maဉ္ ju | nama | 999999 |
-| 534 | မည်စည် | many cany | pohon | 999999 |
-| 535 | မည်ရွေ့မည်မျှ | many rwe many myha | bagaimana | 999999 |
-| 536 | မည်သည် | many sany | apa | 999999 |
-| 537 | မည်သူ | many su | siapa | 999999 |
-| 538 | မည်း | many | hitam | 999999 |
-| 539 | မတတ်သာ | matat sa | itu | 999999 |
-| 540 | မနက်ဖြန် | manak phran | besok | 999999 |
-| 541 | မနိုင်ရင်ကန် | mano ng rang kan | siapa | 999999 |
-| 542 | မနေ့က | mane ka | kemarin | 999999 |
-| 543 | မနှစ် | manhac | tahun | 999999 |
-| 544 | မယ် | may | perempuan | 999999 |
-| 545 | မယ်တော် | may tau | ibu | 999999 |
-| 546 | မရမန် | maraman | hijau | 999999 |
-| 547 | မရှိတာထက် မသိတာခက် | marhi ta thak masi ta khak | tidak | 999999 |
-| 548 | မသိပါဘူး | masi pa bu | saya | 999999 |
-| 549 | မသိဘူး | masi bu | saya | 999999 |
-| 550 | မဟာဘုတ် | maha bu t | empat | 999999 |
-| 551 | မာတာ | ma ta | ibu | 999999 |
-| 552 | မာရ်နတ် | ma r nat | siapa | 999999 |
-| 553 | မိခင် | mi khang | ibu | 999999 |
-| 554 | မိထွေး | mi thwe | ibu | 999999 |
-| 555 | မိန်းမ | mi n ma | perempuan | 999999 |
-| 556 | မိမိ | mi mi | saya | 999999 |
-| 557 | မိုး | mo | langit | 999999 |
-| 558 | မိုးကြိုး | mo kro | petir | 999999 |
-| 559 | မိုးကြီး | မိုးကြီး | tulang | 65 |
-| 560 | မိုးရေ | mo re | air | 999999 |
-| 561 | မိုးရွာတုန်း ရေခံ | mo rwa tu n re kh | matahari | 999999 |
-| 562 | မိုးသောက်ယံ | mo sau k y | malam | 999999 |
-| 563 | မီး | mi | api | 999999 |
-| 564 | မီးခိုး | mi kho | asap | 999999 |
-| 565 | မီးပုံး | mi pu | panas | 999999 |
-| 566 | မီးပုံးပျံ | mi pu py | panas | 999999 |
-| 567 | မီးဖို | mi pho | api | 999999 |
-| 568 | မီးဖိုချောင် | mi pho khyau ng | dapur | 999999 |
-| 569 | မီးသတ် | mi sat | api | 999999 |
-| 570 | မီးသတ်ကား | mi sat ka | api | 999999 |
-| 571 | မီးသတ်ဌာန | mi sat tha na | api | 999999 |
-| 572 | မီးသတ်ပိုက် | mi sat po k | api | 999999 |
-| 573 | မီးသုံးပါး | mi su pa | tiga | 999999 |
-| 574 | မုတ်ဆိတ် | mu t chi t | pohon | 999999 |
-| 575 | မုနိ | mu ni | laki-laki | 999999 |
-| 576 | မုန့်ကျွဲသည်း | mu n kywe sany | air | 999999 |
-| 577 | မုန့်ဦးနှောက် | mu nဦး nhau k | putih | 999999 |
-| 578 | မုဟမ္မဒ် | mu ham mad | nama | 999999 |
-| 579 | မူသာ | mu sa | nama | 999999 |
-| 580 | မောက်ချ | mau k khya | nama | 999999 |
-| 581 | မောင် | mau ng | laki-laki | 999999 |
-| 582 | မေ့ | me | lupa | 999999 |
-| 583 | မဲ | me | memberi | 999999 |
-| 584 | မျက်စိ | myak ci | mata | 999999 |
-| 585 | မျက်စောင်းထိုး | myak cau ng tho | mata | 999999 |
-| 586 | မျက်နှာငယ် | myak nha ngay | kecil | 999999 |
-| 587 | မျက်လွှာ | myak lwha | mata | 999999 |
-| 588 | မျက်လှည့် | myak lhany | tangan | 999999 |
-| 589 | များ | mya | banyak | 999999 |
-| 590 | များများ | mya mya | banyak | 999999 |
-| 591 | မျောက်လောင်း | myau k lau ng | anak | 999999 |
-| 592 | မျှင် | myhang | panjang | 999999 |
-| 593 | မျှော | myhau | memberi | 999999 |
-| 594 | မျှော့ | myhau | lima | 999999 |
-| 595 | မျှော်လင့်ချက် | myhau lang khyak | harapan | 999999 |
-| 596 | မြင့် | mrang | panjang | 999999 |
-| 597 | မြင် | mrang | melihat | 999999 |
-| 598 | မြင်းမိုရ်ပွဲ | mrang mo r pwe | malam | 999999 |
-| 599 | မြည် | mrany | memberi | 999999 |
-| 600 | မြန် | mran | cepat | 999999 |
-| 601 | မြိန်ရာဟင်းကောင်း ခင်ရာဆွေမျိုး | mri n ra hang kau ng khang ra chwe myo | baik | 999999 |
-| 602 | မြို့စား | mro ca | siapa | 999999 |
-| 603 | မြို့ဝန် | mro wan | siapa | 999999 |
-| 604 | မြူ | mru | kabut | 999999 |
-| 605 | မြေ | mre | bumi | 999999 |
-| 606 | မြေကြီး | mre kri | bumi | 999999 |
-| 607 | မြေပြင် | mre prang | bumi | 999999 |
-| 608 | မြေမျို | mre myo | bumi | 999999 |
-| 609 | မြောက် | mrau k | utara | 999999 |
-| 610 | မွန် | mwan | nama | 999999 |
-| 611 | မွှား | mwha | kecil | 999999 |
-| 612 | မှန်တော့ | mhan tau | pohon | 999999 |
-| 613 | မှိတ် | mhi t | itu | 999999 |
-| 614 | မှိုင်း | mho ng | buruk | 999999 |
-| 615 | မှောင်ခိုဈေး | mhau ng kho je | hitam | 999999 |
-| 616 | ယက်ပန်းစား | yak pan ca | air | 999999 |
-| 617 | ယခု | yakhu | sekarang | 999999 |
-| 618 | ယင်း | yang | itu | 999999 |
-| 619 | ယတြာ | yatra | apa | 999999 |
-| 620 | ယတြာချေ | yatra khye | apa | 999999 |
-| 621 | ယပက်လက် | yapak lak | nama | 999999 |
-| 622 | ယပင့် | yapang | nama | 999999 |
-| 623 | ယမန်နှစ် | yaman nhac | tahun | 999999 |
-| 624 | ယအ္ကူဗ် | yaa ku b | nama | 999999 |
-| 625 | ယား | ya | berkata | 999999 |
-| 626 | ယိုးဒယားသံရှစ်မျိုး | yo daya s rhac myo | delapan | 999999 |
-| 627 | ယုံကြည်မှု | yu krany mhu | kepercayaan | 999999 |
-| 628 | ယောက်ျား | yau kျား | laki-laki | 999999 |
-| 629 | ယောင် | yau ng | tidur | 999999 |
-| 630 | ရကောက် | rakau k | nama | 999999 |
-| 631 | ရက် | rak | hari | 999999 |
-| 632 | ရက်ထပ်နှစ် | rak thap nhac | tahun | 999999 |
-| 633 | ရက်ပိုင်း | rak po ng | sedikit | 999999 |
-| 634 | ရက်ရာဇာ | rak ra ja | hari | 999999 |
-| 635 | ရင်ဖွင့် | rang phwang | hati | 999999 |
-| 636 | ရင်းမြစ် | rang mrac | akar | 999999 |
-| 637 | ရတနာပုံ | ratana pu | nama | 999999 |
-| 638 | ရတနာပူရ | ratana pu ra | nama | 999999 |
-| 639 | ရတနာသုံးပါး | ratana su pa | tiga | 999999 |
-| 640 | ရတီ | rati | nama | 999999 |
-| 641 | ရန်သူမျိုးငါးပါး | ran su myo nga pa | lima | 999999 |
-| 642 | ရရစ် | rarac | nama | 999999 |
-| 643 | ရဝိန် | rawi n | matahari | 999999 |
-| 644 | ရဝေတိုင် | rawe to ng | satu | 999999 |
-| 645 | ရာဇဝင် | ra jawang | banyak | 999999 |
-| 646 | ရာသီ | ra si | musim | 999999 |
-| 647 | ရာဟု | ra hu | bulan | 999999 |
-| 648 | ရား | ra | itu | 999999 |
-| 649 | ရိုး | ro | apa | 999999 |
-| 650 | ရိုးရာအမည် | ro ra amany | nama | 999999 |
-| 651 | ရုက္ခစိုး | ru k khaco | pohon | 999999 |
-| 652 | ရုပ်ရှင်မင်းသမီး | ru p rhang mang sami | bintang | 999999 |
-| 653 | ရုပ်ရှင်မင်းသား | ru p rhang mang sa | bintang | 999999 |
-| 654 | ရေ | re | air | 999999 |
-| 655 | ရေခဲ | re khe | es | 999999 |
-| 656 | ရေချို | re khyo | air | 999999 |
-| 657 | ရေချိုးခန်း | re khyo khan | kamar mandi | 999999 |
-| 658 | ရေငတ် | re ngat | pendek | 999999 |
-| 659 | ရေငွေ့ | re ngwe | air | 999999 |
-| 660 | ရေစက် | re cak | air | 999999 |
-| 661 | ရေစက်ချ | re cak khya | air | 999999 |
-| 662 | ရေစီး | re ci | daun | 999999 |
-| 663 | ရေနွေး | re nwe | air | 999999 |
-| 664 | ရေနွေးကြမ်း | re nwe kram | hijau | 999999 |
-| 665 | ရေပန်း | re pan | air | 999999 |
-| 666 | ရေပန်းစား | re pan ca | air | 999999 |
-| 667 | ရေပိုက် | re po k | air | 999999 |
-| 668 | ရေဘူး | re bu | air | 999999 |
-| 669 | ရောင်း | rau ng | menjual | 999999 |
-| 670 | ရေး | re | menulis | 999999 |
-| 671 | ရေးချ | re khya | nama | 999999 |
-| 672 | ရဲ | re | polisi | 999999 |
-| 673 | ရွက် | rwak | daun | 999999 |
-| 674 | ရွက်ကျပင်ပေါက် | rwak kyapang pau k | siapa | 999999 |
-| 675 | ရွက်ကြမ်း | rwak kram | daun | 999999 |
-| 676 | ရွက်စုံဖွင့် | rwak cu phwang | semua | 999999 |
-| 677 | ရွာစား | rwa ca | siapa | 999999 |
-| 678 | ရွှေ | rwhe | emas | 999999 |
-| 679 | ရွှေနီ | rwhe ni | merah | 999999 |
-| 680 | ရွှေပဲ | rwhe pe | hijau | 999999 |
-| 681 | ရွှေမျက်ပါး | rwhe myak pa | daun | 999999 |
-| 682 | ရှင် | rhang | nama | 999999 |
-| 683 | ရှင်တို့ | rhang to | kamu | 999999 |
-| 684 | ရှစ် | rhac | delapan | 999999 |
-| 685 | ရှစ်ပါးသီလ | rhac pa si la | delapan | 999999 |
-| 686 | ရှည် | rhany | panjang | 999999 |
-| 687 | ရှည်မျော | rhany myau | panjang | 999999 |
-| 688 | ရှာ | rha | mencari | 999999 |
-| 689 | ရှိမ်း | rhi m | panas | 999999 |
-| 690 | ရှေ့ကပေါက် | rhe kapau k | nama | 999999 |
-| 691 | ရှေ့ဆီး | rhe chi | nama | 999999 |
-| 692 | ရှေ့ထိုး | rhe tho | nama | 999999 |
-| 693 | ရှေ့ရုံး | rhe ru | itu | 999999 |
-| 694 | ရဿ | rasa | pendek | 999999 |
-| 695 | လ | la | bulan | 73 |
-| 696 | လက္ခဏာရေးသုံးပါး | lak khana re su pa | tiga | 999999 |
-| 697 | လက် | lak | tangan | 999999 |
-| 698 | လက်ခတ် | lak khat | kecil | 999999 |
-| 699 | လက်တို | lak to | pendek | 999999 |
-| 700 | လက်ပစ်ဗုံး | lak pac bu | tangan | 999999 |
-| 701 | လက်ပံ | lak p | merah | 999999 |
-| 702 | လက်ပံခါး | lak p kha | pohon | 999999 |
-| 703 | လက်ဖက်ခြောက် | lak phak khrau k | hijau | 999999 |
-| 704 | လက်ဖက်ရည်ကြမ်း | lak phak rany kram | hijau | 999999 |
-| 705 | လက်ဖက်သုပ် | lak phak su p | daun | 999999 |
-| 706 | လက်ရှိ | lak rhi | tangan | 999999 |
-| 707 | လကွယ် | lakway | baru | 999999 |
-| 708 | လခြမ်း | lakhram | bulan | 999999 |
-| 709 | လခြမ်းဆိုင်း | lakhram cho ng | sepuluh | 999999 |
-| 710 | လငယ် | langay | nama | 999999 |
-| 711 | လင်းလင်းကျင်းကျင်း | lang lang kyang kyang | di mana | 999999 |
-| 712 | လဆန်း | lachan | bulan | 999999 |
-| 713 | လဆုတ် | lachu t | bulan | 999999 |
-| 714 | လဆွဲ | lachwe | nama | 999999 |
-| 715 | လည်ပင်း | lany pang | leher | 999999 |
-| 716 | လည်း | lany | tidak | 999999 |
-| 717 | လန် | lan | memberi | 999999 |
-| 718 | လပ် | lap | delapan | 999999 |
-| 719 | လပြည့် | laprany | penuh | 999999 |
-| 720 | လပြည့်နေ့ | laprany ne | penuh | 999999 |
-| 721 | လပြည့်ဝန်း | laprany wan | penuh | 999999 |
-| 722 | လမ်း | lam | jalan | 999999 |
-| 723 | လမ်းပြ | lam pra | memberi | 999999 |
-| 724 | လမ်းဖယ် | lam phay | memberi | 999999 |
-| 725 | လယ်သမား | lay sama | petani | 999999 |
-| 726 | လသာတုန်း ဗိုင်းငင် | lasa tu n bo ng ngang | matahari | 999999 |
-| 727 | လာ | la | datang | 999999 |
-| 728 | လာဘ်တိတ် | la b ti t | baik | 999999 |
-| 729 | လုပ် | lu p | membuat | 999999 |
-| 730 | လုလင် | lu lang | laki-laki | 999999 |
-| 731 | လုံး | lu | pendek | 999999 |
-| 732 | လုံးကျွတ် | lu kywat | semua | 999999 |
-| 733 | လုံးကြီးတင် | lu kri tang | nama | 999999 |
-| 734 | လုံးကြီးတင်ဆန်ခတ် | lu kri tang chan khat | nama | 999999 |
-| 735 | လူ | lu | laki-laki | 999999 |
-| 736 | လူဆိုး | lu cho | buruk | 999999 |
-| 737 | လူပျက် | lu pyak | buruk | 999999 |
-| 738 | လေ | le | angin | 999999 |
-| 739 | လေစိမ်းတွေတိုက် | le ci m twe to k | memberi | 999999 |
-| 740 | လေယာဉ် | le yaဉ် | pesawat | 999999 |
-| 741 | လောကသား | lau kasa | laki-laki | 999999 |
-| 742 | လေး | le | empat | 999999 |
-| 743 | လေးကောင်ဂျင် | le kau ng gyang | empat | 999999 |
-| 744 | လေးညှင်း | le nyhang | pohon | 999999 |
-| 745 | လံ | l | dua | 999999 |
-| 746 | လျောင်း | lyau ng | satu | 999999 |
-| 747 | လျောင်းစက် | lyau ng cak | tidur | 999999 |
-| 748 | လျော့ | lyau | pendek | 999999 |
-| 749 | လျှပ်စီး | lyhap ci | petir | 999999 |
-| 750 | လျှောက် | lyhau k | berjalan | 999999 |
-| 751 | လျှော့ | lyhau | memberi | 999999 |
-| 752 | လွတ်လပ်ရေးနေ့ | lwat lap re ne | hari | 999999 |
-| 753 | လွန် | lwan | mati | 999999 |
-| 754 | လွမ်း | lwam | panjang | 999999 |
-| 755 | လွှတ်ရုံးငါးရပ် | lwhat ru nga rap | lima | 999999 |
-| 756 | လှတာမက် ညစာခက် | lhata mak nyaca khak | satu | 999999 |
-| 757 | လှန်း | lhan | matahari | 999999 |
-| 758 | လှမ်း | lham | tangan | 999999 |
-| 759 | လှယ် | lhay | satu | 999999 |
-| 760 | လှူ | lhu | memberi | 999999 |
-| 761 | လှေကား | lhe ka | tangga | 999999 |
-| 762 | ဝစ္စနှစ်လုံးပေါက် | wac canhac lu pau k | nama | 999999 |
-| 763 | ဝစ္စပေါက် | wac capau k | nama | 999999 |
-| 764 | ဝဆွဲ | wachwe | nama | 999999 |
-| 765 | ဝတ္ထုတို | wat thu to | pendek | 999999 |
-| 766 | ဝတ်စုံ | wat cu | penuh | 999999 |
-| 767 | ဝမရှိဘဲ ဝိမလုပ် | wamarhi be wi malu p | siapa | 999999 |
-| 768 | ဝမ်းနည်းမှု | wam nany mhu | kesedihan | 999999 |
-| 769 | ဝယ် | way | membeli | 999999 |
-| 770 | ဝသုန္ဓရာ | wasu n dara | bumi | 999999 |
-| 771 | ဝသုန္ဓရေ | wasu n dare | bumi | 999999 |
-| 772 | ဝဥ | waဥ | kaki | 999999 |
-| 773 | ဝါပ | wa pa | tahun | 999999 |
-| 774 | ဝိဇ္ဇာ | wi j ja | siapa | 999999 |
-| 775 | ဝိညာဉ် | wi nyaဉ် | roh | 999999 |
-| 776 | ဝိပတ္တိတရားလေးပါး | wi pat ti tara le pa | empat | 999999 |
-| 777 | ဝိဘတ် | wi bat | itu | 999999 |
-| 778 | ဝိသဇ္ဇနီ | wi saj jani | nama | 999999 |
-| 779 | ဝိုက်ချ | wo k khya | nama | 999999 |
-| 780 | ဝိုင်း | wo ng | itu | 999999 |
-| 781 | ဝီရ | wi ra | nama | 999999 |
-| 782 | ဝေဟင် | we hang | langit | 999999 |
-| 783 | သက္ကရာဇ် | sak kara j | tahun | 999999 |
-| 784 | သင် | sang | kamu | 999999 |
-| 785 | သင်လက်ထပ်ပြီးပြီလား | sang lak thap pri pri la | kamu | 999999 |
-| 786 | သင်အိမ်ထောင်ရှိလား | sang i m thau ng rhi la | kamu | 999999 |
-| 787 | သင်္ကန်း | sang kan | pohon | 999999 |
-| 788 | သင်္ကြန်စာ | sang kran ca | baru | 999999 |
-| 789 | သင်္ကြန်ပန်း | sang kran pan | tujuh | 999999 |
-| 790 | သင်္ဂဟတရားလေးပါး | sang gahatara le pa | empat | 999999 |
-| 791 | သင်္ဘော | sang bau | kapal | 999999 |
-| 792 | သင်္ဘောသီးထောင်း | sang bau si thau ng | hijau | 999999 |
-| 793 | သစ္စာလေးပါး | sac ca le pa | empat | 999999 |
-| 794 | သစ် | sac | baru | 999999 |
-| 795 | သစ်ငုတ် | sac ngu t | pohon | 999999 |
-| 796 | သစ်နက် | sac nak | hitam | 999999 |
-| 797 | သစ်ပင် | sac pang | pohon | 999999 |
-| 798 | သစ်ဖြူ | sac phru | putih | 999999 |
-| 799 | သဉ္ဇာ | saဉ္ ja | nama | 999999 |
-| 800 | သတင်းစုံ | satang cu | semua | 999999 |
-| 801 | သတိရ | sati ra | panjang | 999999 |
-| 802 | သတို့သား | sato sa | laki-laki | 999999 |
-| 803 | သတ္တ | sat ta | tujuh | 999999 |
-| 804 | သတ် | sat | membunuh | 999999 |
-| 805 | သတ်ဖြတ် | sat phrat | membunuh | 999999 |
-| 806 | သဒ္ဒါဆယ်ပါး | sad da chay pa | sepuluh | 999999 |
-| 807 | သနပ်ခါး | sanap kha | pohon | 999999 |
-| 808 | သန်ဘက် | san bak | hari | 999999 |
-| 809 | သန်မာ | san ma | kuat | 999999 |
-| 810 | သန်း | san | pohon | 999999 |
-| 811 | သပ် | sap | tangan | 999999 |
-| 812 | သပြေ | sapre | pohon | 999999 |
-| 813 | သပြေတိုင် | sapre to ng | satu | 999999 |
-| 814 | သဘက်ခါ | sabak kha | hari | 999999 |
-| 815 | သမား | sama | nama | 999999 |
-| 816 | သရဏဂုံသုံးပါး | saranagu su pa | tiga | 999999 |
-| 817 | သရဖီ | saraphi | pohon | 999999 |
-| 818 | သဝေ | sawe | nama | 999999 |
-| 819 | သဝေထိုး | sawe tho | nama | 999999 |
-| 820 | သာဓုခေါ် | sa du khau | baik | 999999 |
-| 821 | သာရကာ | sa raka | anak | 999999 |
-| 822 | သာလိကာ | sa li ka | anak | 999999 |
-| 823 | သာသနာ့အာဇာနည် | sa sana a ja nany | siapa | 999999 |
-| 824 | သိ | si | tahu | 999999 |
-| 825 | သိန် | si n | baik | 999999 |
-| 826 | သိပ် | si p | tidur | 999999 |
-| 827 | သိမ် | si m | kecil | 999999 |
-| 828 | သိရှိ | si rhi | tahu | 999999 |
-| 829 | သီချင်း | si khyang | lagu | 999999 |
-| 830 | သီတဂူ | si tagu | bulan | 999999 |
-| 831 | သီတင်း | si tang | delapan | 999999 |
-| 832 | သီတင်းသီလ | si tang si la | delapan | 999999 |
-| 833 | သီတာ | si ta | nama | 999999 |
-| 834 | သီးပင် | si pang | pohon | 999999 |
-| 835 | သုဂတိ | su gati | tiga | 999999 |
-| 836 | သုတ် | su t | bumi | 999999 |
-| 837 | သုဓမ္မပူရ | su dam mapu ra | nama | 999999 |
-| 838 | သုန္ဒြေ | su n dre | bumi | 999999 |
-| 839 | သုံး | သုံး | telinga | 73 |
-| 840 | သုံးဆောင် | su chau ng | makan | 999999 |
-| 841 | သူ | su | dia | 999999 |
-| 842 | သူကောင်တင် | su kau ng tang | pohon | 999999 |
-| 843 | သူကောင်း | su kau ng | laki-laki | 999999 |
-| 844 | သူကျက် | su kyak | satu | 999999 |
-| 845 | သူငယ် | su ngay | anak | 999999 |
-| 846 | သူငယ်ချင်း | su ngay khyang | teman | 999999 |
-| 847 | သူဇာ | su ja | nama | 999999 |
-| 848 | သူတကာ | su taka | semua | 999999 |
-| 849 | သူတို့ | su to | mereka | 999999 |
-| 850 | သူမ | su ma | dia | 999999 |
-| 851 | သူများ | su mya | mereka | 999999 |
-| 852 | သူယောင်မယ် | su yau ng may | perempuan | 999999 |
-| 853 | သူရကန် | su rakan | matahari | 999999 |
-| 854 | သူရင်းငှား | su rang ngha | siapa | 999999 |
-| 855 | သူရိန် | su ri n | nama | 999999 |
-| 856 | သူရိယ | su ri ya | matahari | 999999 |
-| 857 | သူရဲကောင်း | su re kau ng | laki-laki | 999999 |
-| 858 | သူဟောင်းစကား | su hau ng caka | tua | 999999 |
-| 859 | သေ | se | mati | 999999 |
-| 860 | သောက် | sau k | minum | 999999 |
-| 861 | သောက်ရေ | sau k re | air | 999999 |
-| 862 | သောင်း | sau ng | sepuluh | 999999 |
-| 863 | သောတ | sau ta | telinga | 999999 |
-| 864 | သော်က | sau ka | pohon | 999999 |
-| 865 | သော်တာ | sau ta | bulan | 999999 |
-| 866 | သေး | se | kecil | 999999 |
-| 867 | သေးသေးတင် | se se tang | nama | 999999 |
-| 868 | သဲ | သဲ | istri | 40 |
-| 869 | သံ | s | besi | 999999 |
-| 870 | သွား | swa | pergi | 999999 |
-| 871 | သွေး | swe | darah | 999999 |
-| 872 | သွေးကြော | swe krau | darah | 999999 |
-| 873 | သွေးပေါင် | swe pau ng | darah | 999999 |
-| 874 | သွေးအုပ်စု | swe u p cu | darah | 999999 |
-| 875 | ဟင်းသီးဟင်းရွက် | hang si hang rwak | hijau | 999999 |
-| 876 | ဟထိုး | hatho | nama | 999999 |
-| 877 | ဟန်နီ | han ni | nama | 999999 |
-| 878 | ဟပ် | hap | dua | 999999 |
-| 879 | ဟို | ho | itu | 999999 |
-| 880 | ဟိုဟာ | ho ha | itu | 999999 |
-| 881 | ဟုတ်လား | hu t la | itu | 999999 |
-| 882 | ဟူ | hu | berkata | 999999 |
-| 883 | ဟောင်း | hau ng | tua | 999999 |
-| 884 | ဟံသာဝတီ | h sa wati | nama | 999999 |
-| 885 | ဠကြီး | lakri | nama | 999999 |
-| 886 | အကုန် | aku n | semua | 999999 |
-| 887 | အကောင်း | akau ng | baik | 999999 |
-| 888 | အကောင်းသား | akau ng sa | tidak | 999999 |
-| 889 | အကျနေ့ | akyane | hari | 999999 |
-| 890 | အကျော် | akyau | pohon | 999999 |
-| 891 | အကြတ်နေ့ | akrat ne | hari | 999999 |
-| 892 | အကြမ်းရည် | akram rany | hijau | 999999 |
-| 893 | အကြိုနေ့ | akro ne | hari | 999999 |
-| 894 | အကြွေ | akrwe | kecil | 999999 |
-| 895 | အကွာအဝေး | akwa awe | jarak | 999999 |
-| 896 | အချက်ပြ | akhyak pra | memberi | 999999 |
-| 897 | အချိုခြောက် | akhyokhrau k | hitam | 999999 |
-| 898 | အခွံ | အခွံ | sekarang | 57 |
-| 899 | အဂတိ | agati | satu | 999999 |
-| 900 | အင်ကြင်း | ang krang | pohon | 999999 |
-| 901 | အင်္ကျီ | ang kyi | baju | 999999 |
-| 902 | အငြိမ့်တီးမျိုး | angri m ti myo | itu | 999999 |
-| 903 | အစစ | acaca | semua | 999999 |
-| 904 | အစစအရာရာ | acacaara ra | semua | 999999 |
-| 905 | အစပ် | acap | panas | 999999 |
-| 906 | အစာကြေ | aca kre | baik | 999999 |
-| 907 | အစားအစာ | aca aca | makanan | 999999 |
-| 908 | အစိတ် | aci t | satu | 999999 |
-| 909 | အစိမ်း | aci m | hijau | 999999 |
-| 910 | အစိမ်းသေ | aci m se | siapa | 999999 |
-| 911 | အစို | aco | ikan | 999999 |
-| 912 | အစု | acu | di mana | 999999 |
-| 913 | အစွန်း | acwan | tepi | 999999 |
-| 914 | အဉ္ဇလီ | aဉ္ jali | nama | 999999 |
-| 915 | အညို | အညို | jauh | 198 |
-| 916 | အဋ္ဌင်္ဂသီလ | at thang gasi la | delapan | 999999 |
-| 917 | အတက်နေ့ | atak ne | hari | 999999 |
-| 918 | အတီမျှ | ati myha | bagaimana | 999999 |
-| 919 | အတူတူ | atu tu | semua | 999999 |
-| 920 | အတွင်းတာရာ | atwang ta ra | sembilan | 999999 |
-| 921 | အဓိက | adi ka | itu | 999999 |
-| 922 | အနည်း | anany | sedikit | 999999 |
-| 923 | အနန္တောအနန္တငါးပါး | anan tau anan tanga pa | lima | 999999 |
-| 924 | အနီ | ani | merah | 999999 |
-| 925 | အနောက် | anau k | barat | 999999 |
-| 926 | အနောက်ဝန် | anau k wan | siapa | 999999 |
-| 927 | အန်ကူးမုန့် | an ku mu n | merah | 999999 |
-| 928 | အနှီဟာ | anhi ha | ini | 999999 |
-| 929 | အနှံ့ | anh | semua | 999999 |
-| 930 | အပင် | apang | pohon | 999999 |
-| 931 | အပစ် | apac | api | 999999 |
-| 932 | အပတ် | apat | minggu | 999999 |
-| 933 | အပျက် | apyak | perempuan | 999999 |
-| 934 | အပျို | apyo | perempuan | 999999 |
-| 935 | အပြည့် | aprany | penuh | 999999 |
-| 936 | အပြာ | apra | biru | 999999 |
-| 937 | အဖ | apha | ayah | 999999 |
-| 938 | အဖန်ခြောက် | aphan khrau k | hijau | 999999 |
-| 939 | အဖေ | aphe | ayah | 999999 |
-| 940 | အဖြူ | aphru | putih | 999999 |
-| 941 | အဘ | aba | ayah | 999999 |
-| 942 | အဘိုးကြီး | abo kri | tua | 999999 |
-| 943 | အဘိုးအို | abo o | tua | 999999 |
-| 944 | အဘွားကြီး | abwa kri | tua | 999999 |
-| 945 | အဘွားအို | abwa o | tua | 999999 |
-| 946 | အမ | ama | pohon | 999999 |
-| 947 | အမင်္ဂလာ | amang gala | apa | 999999 |
-| 948 | အမည် | amany | nama | 999999 |
-| 949 | အမည်း | amany | hitam | 999999 |
-| 950 | အမယ် | amay | ibu | 999999 |
-| 951 | အမယ်ကြီး | amay kri | tua | 999999 |
-| 952 | အမိ | ami | ibu | 999999 |
-| 953 | အမေ | ame | ibu | 999999 |
-| 954 | အမဲသားမစားပါဘူး | ame sa maca pa bu | saya | 999999 |
-| 955 | အများ | amya | banyak | 999999 |
-| 956 | အမျိုးမျိုး | amyo myo | banyak | 999999 |
-| 957 | အမျိုးလေးပါး | amyo le pa | empat | 999999 |
-| 958 | အမျိုးသမီး | amyo sami | perempuan | 999999 |
-| 959 | အမျိုးသား | amyo sa | laki-laki | 999999 |
-| 960 | အမျိုးသားနေ့ | amyo sa ne | hari | 999999 |
-| 961 | အမျှအတန်း | amyhaatan | apa | 999999 |
-| 962 | အမြစ် | amrac | akar | 999999 |
-| 963 | အမြန်နှုန်း | amran nhu n | kecepatan | 999999 |
-| 964 | အမှန် | amhan | apa | 999999 |
-| 965 | အမှန်တရား | amhan tara | kebenaran | 999999 |
-| 966 | အယျူဗ် | ayyu b | nama | 999999 |
-| 967 | အရက် | arak | minum | 999999 |
-| 968 | အရိပ် | ari p | bayangan | 999999 |
-| 969 | အရိမဒ္ဒနာပူရ | ari mad dana pu ra | nama | 999999 |
-| 970 | အရိုး | aro | tulang | 999999 |
-| 971 | အရံ | ar | itu | 999999 |
-| 972 | အရံဂြိုဟ် | ar gro h | bulan | 999999 |
-| 973 | အရွက် | arwak | daun | 999999 |
-| 974 | အရွယ်ဆယ်ပါး | arway chay pa | sepuluh | 999999 |
-| 975 | အရှိ | arhi | apa | 999999 |
-| 976 | အရှေ့ | arhe | timur | 999999 |
-| 977 | အလကား | alaka | tidak | 999999 |
-| 978 | အလတ် | alat | anak | 999999 |
-| 979 | အလယ် | alay | tengah | 999999 |
-| 980 | အလုပ်သမားနေ့ | alu p sama ne | hari | 999999 |
-| 981 | အလုံး | alu | semua | 999999 |
-| 982 | အလောင်း | alau ng | jenazah | 999999 |
-| 983 | အလေးချိန် | ale khyi n | berat | 999999 |
-| 984 | အလွတ်ကျက် | alwat kyak | hati | 999999 |
-| 985 | အဝဂ် | awag | tidak | 999999 |
-| 986 | အဝါ | awa | kuning | 999999 |
-| 987 | အဝီစိ | awi ci | delapan | 999999 |
-| 988 | အဝီစိရေ | awi ci re | air | 999999 |
-| 989 | အဝေး | awe | panjang | 999999 |
-| 990 | အသင် | asang | kamu | 999999 |
-| 991 | အသစ် | asac | baru | 999999 |
-| 992 | အသည်းနှလုံး | asany nhalu | hati | 999999 |
-| 993 | အသတ် | asat | nama | 999999 |
-| 994 | အသီး | အသီး | rumput | 60 |
-| 995 | အသီးမှာသရက်၊ အသားမှာဝက်၊ အရွက်မှာလက်ဖက် | asi mha sarak၊ asa mha wak၊ arwak mha lak phak | semua | 999999 |
-| 996 | အသူ | asu | laki-laki | 999999 |
-| 997 | အသေး | ase | kecil | 999999 |
-| 998 | အသွေး | aswe | darah | 999999 |
-| 999 | အအေး | ae | dingin | 999999 |
-| 1000 | အအေးမိ | ae mi | dingin | 999999 |
-| 1001 | အာကာသ | a ka sa | langit | 999999 |
-| 1002 | အာကာသစိုး | a ka saco | langit | 999999 |
-| 1003 | အာဇာနည် | a ja nany | siapa | 999999 |
-| 1004 | အာဇာနည်နေ့ | a ja nany ne | hari | 999999 |
-| 1005 | အာဒမ် | a dam | nama | 999999 |
-| 1006 | အာပေါ | a pau | air | 999999 |
-| 1007 | အာရုံငါးပါး | a ru nga pa | lima | 999999 |
-| 1008 | အားနာ | a na | tidak | 999999 |
-| 1009 | အားလုံး | a lu | semua | 999999 |
-| 1010 | အိတ် | i t | tas | 999999 |
-| 1011 | အိန္ဒြာ | i n dra | nama | 999999 |
-| 1012 | အိန္ဒြေ | i n dre | nama | 999999 |
-| 1013 | အိပ် | i p | tidur | 999999 |
-| 1014 | အိပ်ရေးပျက် | i p re pyak | tidur | 999999 |
-| 1015 | အိမ် | i m | rumah | 999999 |
-| 1016 | အိမ်နီးချင်း | i m ni khyang | tetangga | 999999 |
-| 1017 | အိမ်ဖြူတော် | i m phru tau | putih | 999999 |
-| 1018 | အိမ်မြှောင် | i m mrhau ng | tangan | 999999 |
-| 1019 | အို | o | tua | 999999 |
-| 1020 | အုန်းရည် | u n rany | air | 999999 |
-| 1021 | အုပ် | u p | memberi | 999999 |
-| 1022 | အုံ | u | api | 999999 |
-| 1023 | အောက်မေ့ | au k me | panjang | 999999 |
-| 1024 | အောင်မြေ | au ng mre | satu | 999999 |
-| 1025 | အေး | e | dingin | 999999 |
-| 1026 | အဲဒါ | e da | itu | 999999 |
-| 1027 | အဲဒါဘာလဲ | e da ba le | apa | 999999 |
-| 1028 | အဲဒီ | e di | itu | 999999 |
-| 1029 | အဲဒီဟာ | e di ha | itu | 999999 |
-| 1030 | ဣရိယာပုတ် | ဣri ya pu t | empat | 999999 |
-| 1031 | ဣသှာက် | ဣsha k | nama | 999999 |
-| 1032 | ဤသာ | ဤsa | nama | 999999 |
-| 1033 | ဤသ္မာယီလ် | ဤs ma yi l | nama | 999999 |
-| 1034 | ဥဂ္ဂါ | ဥg ga | nama | 999999 |
-| 1035 | ဥဏှဂူ | ဥnhagu | matahari | 999999 |
-| 1036 | ဥပစာ | ဥpaca | dua | 999999 |
-| 1037 | ဥပုသ် | ဥpu s | lima | 999999 |
-| 1038 | ဥပုသ်စောင့် | ဥpu s cau ng | delapan | 999999 |
-| 1039 | ဥမ္မာ | ဥm ma | nama | 999999 |
-| 1040 | ဥရူတိုင် | ဥru to ng | satu | 999999 |
-| 1041 | ဥသျှစ် | ဥsyhac | pohon | 999999 |
-| 1042 | ဦးစားပေး | ဦး ca pe | memberi | 999999 |
-| 1043 | ဦးထုပ် | ဦး thu p | topi | 999999 |
-| 1044 | ဧက | ဧka | satu | 999999 |
-| 1045 | ဧကံသိက | ဧk si ka | nama | 999999 |
-| 1046 | ဧည့်သည် | ဧny sany | tamu | 999999 |
-| 1047 | ဧဏီ | ဧni | hitam | 999999 |
+| № | Kata | Frek |
+|---|---|---|
+| 1 | ကင | 1 |
+| 2 | ကတစ | 1 |
+| 3 | ကမ | 1 |
+| 4 | ခဏ | 1 |
+| 5 | ခဏစ | 1 |
+| 6 | ခန | 1 |
+| 7 | ခရစ | 1 |
+| 8 | ဂ | 1 |
+| 9 | ဂရ | 1 |
+| 10 | ငတ | 1 |
+| 11 | စစ | 1 |
+| 12 | စတ | 1 |
+| 13 | စပ | 1 |
+| 14 | စမတ | 1 |
+| 15 | စရ | 1 |
+| 16 | ဆက | 1 |
+| 17 | ညန | 1 |
+| 18 | ညပ | 1 |
+| 19 | ဏ | 1 |
+| 20 | တန | 1 |
+| 21 | ပင | 1 |
+| 22 | ပစ | 1 |
+| 23 | ပတ | 1 |
+| 24 | ဘန | 1 |
+| 25 | မပ | 1 |
+| 26 | မဖ | 1 |
+| 27 | ရန | 1 |
+| 28 | ရမလ | 1 |
+| 29 | လယ | 1 |
+| 30 | သတ | 1 |
+| 31 | ဟမ | 1 |
+| 32 | အဆ | 1 |
+| 33 | အပ | 1 |
+| 34 | အသက | 1 |
+| 35 | အဟ | 1 |
+| 36 | အဦသည | 1 |
+| 37 | စက | 2 |
+| 38 | ဆရ | 2 |
+| 39 | တတ | 2 |
+| 40 | တပ | 2 |
+| 41 | ထမင | 2 |
+| 42 | ဒအက | 2 |
+| 43 | နင | 2 |
+| 44 | နည | 2 |
+| 45 | မလ | 2 |
+| 46 | ယခ | 2 |
+| 47 | လက | 2 |
+| 48 | ဝ | 2 |
+| 49 | ဝန | 2 |
+| 50 | ဝဗ | 2 |
+| 51 | သထ | 2 |
+| 52 | ဟင | 2 |
+| 53 | အဆင | 2 |
+| 54 | အတ | 2 |
+| 55 | တကယ | 3 |
+| 56 | ထတ | 3 |
+| 57 | ထပ | 3 |
+| 58 | သဘ | 3 |
+| 59 | အမ | 3 |
+| 60 | ကလ | 4 |
+| 61 | မယ | 4 |
+| 62 | မသ | 4 |
+| 63 | ဆ | 5 |
+| 64 | ည | 5 |
+| 65 | မတ | 5 |
+| 66 | မလည | 5 |
+| 67 | ဦ | 5 |
+| 68 | ကယ | 6 |
+| 69 | မည | 6 |
+| 70 | ခင | 7 |
+| 71 | ဂလ | 7 |
+| 72 | ဒ | 7 |
+| 73 | ရပ | 7 |
+| 74 | ဟ | 7 |
+| 75 | အခ | 7 |
+| 76 | အင | 7 |
+| 77 | ဗ | 8 |
+| 78 | မက | 8 |
+| 79 | သင | 8 |
+| 80 | သလ | 8 |
+| 81 | စမ | 9 |
+| 82 | ဇ | 9 |
+| 83 | မင | 9 |
+| 84 | မဟ | 10 |
+| 85 | ယ | 13 |
+| 86 | သည | 14 |
+| 87 | တစ | 15 |
+| 88 | ထ | 16 |
+| 89 | ဖ | 21 |
+| 90 | ဘယ | 25 |
+| 91 | စ | 29 |
+| 92 | တယ | 30 |
+| 93 | ရ | 30 |
+| 94 | အ | 30 |
+| 95 | ဘ | 36 |
+| 96 | သ | 36 |
+| 97 | ခ | 40 |
+| 98 | မ | 46 |
+| 99 | တ | 61 |
+| 100 | မိုးကြီး | 65 |
+| 101 | င | 68 |
+| 102 | လ | 73 |
+| 103 | န | 94 |
+| 104 | ပ | 112 |
+| 105 | က | 147 |
+| 106 | ကကတစ် | 999999 |
+| 107 | ကကုသန် | 999999 |
+| 108 | ကကုသန်ဘုရား | 999999 |
+| 109 | ကက္ကုကမျဉ်း | 999999 |
+| 110 | ကက်စီနို | 999999 |
+| 111 | ကက်ဆက် | 999999 |
+| 112 | ကက်တလောက် | 999999 |
+| 113 | ကက်ပတိန် | 999999 |
+| 114 | ကက်ဗိနက် | 999999 |
+| 115 | ကက်သလစ် | 999999 |
+| 116 | ကကြီး | 999999 |
+| 117 | ကကွက် | 999999 |
+| 118 | ကချင် | 999999 |
+| 119 | ကချလာ | 999999 |
+| 120 | ကချေသည် | 999999 |
+| 121 | ကင်ဆာ | 999999 |
+| 122 | ကင်ဆာရောဂါ | 999999 |
+| 123 | ကင်ညာ | 999999 |
+| 124 | ကင်ပေတိုင် | 999999 |
+| 125 | ကင်ပွန်း | 999999 |
+| 126 | ကင်ပွန်းချဉ် | 999999 |
+| 127 | ကင်ပွန်းတပ် | 999999 |
+| 128 | ကင်ဘာရာ | 999999 |
+| 129 | ကင်မရာ | 999999 |
+| 130 | ကင်မရွန်း | 999999 |
+| 131 | ကင်း | 999999 |
+| 132 | ကင်းခြေများ | 999999 |
+| 133 | ကင်းစီး | 999999 |
+| 134 | ကင်းထောက် | 999999 |
+| 135 | ကင်းထောက်လေယာဉ် | 999999 |
+| 136 | ကင်းပုံ | 999999 |
+| 137 | ကင်းမြီးကောက် | 999999 |
+| 138 | ကင်းမွန် | 999999 |
+| 139 | ကစား | 999999 |
+| 140 | ကစားကွင်း | 999999 |
+| 141 | ကစားစရာ | 999999 |
+| 142 | ကစားသမား | 999999 |
+| 143 | ကစိုကရွား | 999999 |
+| 144 | ကစီ | 999999 |
+| 145 | ကစီဓာတ် | 999999 |
+| 146 | ကစ္ဆပနဒီ | 999999 |
+| 147 | ကဆုန် | 999999 |
+| 148 | ကဆုန်နယုန် ဆွေ့ဆွေ့ခုန် | 999999 |
+| 149 | ကဆုန်လပြည့်နေ့ | 999999 |
+| 150 | ကညာ | 999999 |
+| 151 | ကညွတ် | 999999 |
+| 152 | ကညွတ်ရိုး | 999999 |
+| 153 | ကဏန်း | 999999 |
+| 154 | ကဏန်းလက်မ | 999999 |
+| 155 | ကဏ္ဍ | 999999 |
+| 156 | ကတညုတ | 999999 |
+| 157 | ကတညုတ ကတဝေဒီ | 999999 |
+| 158 | ကတည်းက | 999999 |
+| 159 | ကတိ | 999999 |
+| 160 | ကတိတည် | 999999 |
+| 161 | ကတိပေး | 999999 |
+| 162 | ကတိသစ္စာပြု | 999999 |
+| 163 | ကတိုး | 999999 |
+| 164 | ကတုတ် | 999999 |
+| 165 | ကတုတ်ကျင်း | 999999 |
+| 166 | ကတော့ | 999999 |
+| 167 | ကတ္တား | 999999 |
+| 168 | ကတ္တီပါ | 999999 |
+| 169 | ကတ်ကြေး | 999999 |
+| 170 | ကတ်ကြေးကိုက် | 999999 |
+| 171 | ကတ်ပြား | 999999 |
+| 172 | ကတ်သလိတ် | 999999 |
+| 173 | ကတ်သီးကတ်သတ် | 999999 |
+| 174 | ကတွတ်ယို | 999999 |
+| 175 | ကထာန | 999999 |
+| 176 | ကထိက | 999999 |
+| 177 | ကထိန် | 999999 |
+| 178 | ကဒတ် | 999999 |
+| 179 | ကဒ် | 999999 |
+| 180 | ကနခို | 999999 |
+| 181 | ကနစိုး | 999999 |
+| 182 | ကနား | 999999 |
+| 183 | ကနုကမာ | 999999 |
+| 184 | ကနုတ် | 999999 |
+| 185 | ကနေ | 999999 |
+| 186 | ကနေဒါ | 999999 |
+| 187 | ကန့် | 999999 |
+| 188 | ကန့်ကွက် | 999999 |
+| 189 | ကန့်လန့် | 999999 |
+| 190 | ကန့်လန့်ကာ | 999999 |
+| 191 | ကန့်လန့်တိုက် | 999999 |
+| 192 | ကန္တာရ | 999999 |
+| 193 | ကန်စွန်း | 999999 |
+| 194 | ကန်စွန်းဥ | 999999 |
+| 195 | ကန်တော့ | 999999 |
+| 196 | ကန်တော့ပွဲ | 999999 |
+| 197 | ကန်ထရိုက် | 999999 |
+| 198 | ကန်း | 999999 |
+| 199 | ကပိလဝတ် | 999999 |
+| 200 | ကပ္ပလီ | 999999 |
+| 201 | ကပ္ပလီပင်လယ် | 999999 |
+| 202 | ကပ္ပီတန် | 999999 |
+| 203 | ကပ် | 999999 |
+| 204 | ကပ်ကြီးသုံးပါး | 999999 |
+| 205 | ကပ်စီးနည်း | 999999 |
+| 206 | ကပ်စေးနှဲ | 999999 |
+| 207 | ကပ်နာ | 999999 |
+| 208 | ကပ်ပယ် | 999999 |
+| 209 | ကပ်ပါး | 999999 |
+| 210 | ကပ်ရောဂါ | 999999 |
+| 211 | ကပြား | 999999 |
+| 212 | ကပွဲရုံ | 999999 |
+| 213 | ကဖီး | 999999 |
+| 214 | ကဗျာ | 999999 |
+| 215 | ကဗျာဆန် | 999999 |
+| 216 | ကဗျာဆရာ | 999999 |
+| 217 | ကဗျာလွတ် | 999999 |
+| 218 | ကဘတ် | 999999 |
+| 219 | ကဘီလူး | 999999 |
+| 220 | ကဘူးလ် | 999999 |
+| 221 | ကမန် | 999999 |
+| 222 | ကမာ | 999999 |
+| 223 | ကမာရွတ် | 999999 |
+| 224 | ကမ္ပည်း | 999999 |
+| 225 | ကမ္ပည်းထိုး | 999999 |
+| 226 | ကမ္ဗလာ | 999999 |
+| 227 | ကမ္ဗောဇ | 999999 |
+| 228 | ကမ္ဗောဇရဋ္ဌ | 999999 |
+| 229 | ကမ္ဘာ | 999999 |
+| 230 | ကမ္ဘာကျော် | 999999 |
+| 231 | ကမ္ဘာဂြိုဟ် | 999999 |
+| 232 | ကမ္ဘာစစ် | 999999 |
+| 233 | ကမ္ဘာဖလား | 999999 |
+| 234 | ကမ္ဘာရန် | 999999 |
+| 235 | ကမ္ဘာလုံး | 999999 |
+| 236 | ကမ္ဘာလုံးခြမ်း | 999999 |
+| 237 | ကမ္ဘာလှည့်ခရီးသည် | 999999 |
+| 238 | ကမ္ဘောဇ | 999999 |
+| 239 | ကမ္ဘောဒီးယား | 999999 |
+| 240 | ကမ္မဝါ | 999999 |
+| 241 | ကမ္မဝါစာ | 999999 |
+| 242 | ကမ်စော် | 999999 |
+| 243 | ကမ်း | 999999 |
+| 244 | ကမ်းခြေ | 999999 |
+| 245 | ကမ်းနား | 999999 |
+| 246 | ကမ်းပါး | 999999 |
+| 247 | ကမ်းရိုးတန်း | 999999 |
+| 248 | ကမ်းလှမ်း | 999999 |
+| 249 | ကယား | 999999 |
+| 250 | ကယ်တင် | 999999 |
+| 251 | ကယ်တင်ရှင် | 999999 |
+| 252 | ကယ်လဆီယမ် | 999999 |
+| 253 | ကရကဋ် | 999999 |
+| 254 | ကရက် | 999999 |
+| 255 | ကရင် | 999999 |
+| 256 | ကရင်နီ | 999999 |
+| 257 | ကရင်နှစ်သစ်ကူး | 999999 |
+| 258 | ကရစ်ကက် | 999999 |
+| 259 | ကရမက် | 999999 |
+| 260 | ကရဝိက် | 999999 |
+| 261 | ကရဝေး | 999999 |
+| 262 | ကရဝေးရွက် | 999999 |
+| 263 | ကရာတေး | 999999 |
+| 264 | ကရိန်း | 999999 |
+| 265 | ကရုဏာ | 999999 |
+| 266 | ကရုဏာ လဟုနာဖြစ် | 999999 |
+| 267 | ကလပ် | 999999 |
+| 268 | ကလမောင်း | 999999 |
+| 269 | ကလာပ်စည်း | 999999 |
+| 270 | ကလိုရင်း | 999999 |
+| 271 | ကလီစာ | 999999 |
+| 272 | ကလောင် | 999999 |
+| 273 | ကလေး | 999999 |
+| 274 | ကလေးဖျက် | 999999 |
+| 275 | ကလေးသူငယ် | 999999 |
+| 276 | ကလဲ့စားချေ | 999999 |
+| 277 | ကလျာ | 999999 |
+| 278 | ကလျာဏမိတ္တ | 999999 |
+| 279 | ကလျာဏီ | 999999 |
+| 280 | ကဝိ | 999999 |
+| 281 | ကဝေ | 999999 |
+| 282 | ကသည်း | 999999 |
+| 283 | ကာ | 999999 |
+| 284 | ကာကီ | 999999 |
+| 285 | ကာကျူပွတ် | 999999 |
+| 286 | ကာကွယ် | 999999 |
+| 287 | ကာကွယ်ဆေး | 999999 |
+| 288 | ကာကွယ်မှု | 999999 |
+| 289 | ကာကွယ်ရေး | 999999 |
+| 290 | ကာကွယ်ရေးဦးစီးချုပ် | 999999 |
+| 291 | ကာဂစ်စတန် | 999999 |
+| 292 | ကာဂျစ္စတန် | 999999 |
+| 293 | ကာဇက်စတန် | 999999 |
+| 294 | ကာတာ | 999999 |
+| 295 | ကာတွန်း | 999999 |
+| 296 | ကာဗွန် | 999999 |
+| 297 | ကာမ | 999999 |
+| 298 | ကာမသုတ် | 999999 |
+| 299 | ကာယ | 999999 |
+| 300 | ကာယကံ | 999999 |
+| 301 | ကာယကံရှင် | 999999 |
+| 302 | ကာယဆရာ | 999999 |
+| 303 | ကာယပညာ | 999999 |
+| 304 | ကာရန် | 999999 |
+| 305 | ကာရာအိုကေ | 999999 |
+| 306 | ကာလ | 999999 |
+| 307 | ကာလဝမ်း | 999999 |
+| 308 | ကာလသား | 999999 |
+| 309 | ကာလသားရောဂါ | 999999 |
+| 310 | ကာလာမသုတ် | 999999 |
+| 311 | ကာလီဖိုးနီးယား | 999999 |
+| 312 | ကား | 999999 |
+| 313 | ကားခ | 999999 |
+| 314 | ကားချပ် | 999999 |
+| 315 | ကားဂိတ် | 999999 |
+| 316 | ကားမှတ်တိုင် | 999999 |
+| 317 | ကားရား | 999999 |
+| 318 | ကားရုံ | 999999 |
+| 319 | ကိစ္စ | 999999 |
+| 320 | ကိစ္စမရှိပါဘူး | 999999 |
+| 321 | ကိစ္စမရှိဘူး | 999999 |
+| 322 | ကိတ်ဂြိုဟ် | 999999 |
+| 323 | ကိတ်ဗာဒီ | 999999 |
+| 324 | ကိတ်မုန့် | 999999 |
+| 325 | ကိန္နရာ | 999999 |
+| 326 | ကိန္နရီ | 999999 |
+| 327 | ကိန်းဂဏန်း | 999999 |
+| 328 | ကိန်းရှင် | 999999 |
+| 329 | ကိန်းရှိ | 999999 |
+| 330 | ကိမိလဗေဒ | 999999 |
+| 331 | ကိရိယာ | 999999 |
+| 332 | ကိလေသာ | 999999 |
+| 333 | ကိုကာကိုလာ | 999999 |
+| 334 | ကိုကိန်း | 999999 |
+| 335 | ကိုကို | 999999 |
+| 336 | ကိုကိုး | 999999 |
+| 337 | ကိုက်လန် | 999999 |
+| 338 | ကိုင်ရို | 999999 |
+| 339 | ကိုဆိုဗို | 999999 |
+| 340 | ကိုပင်ဟေဂင် | 999999 |
+| 341 | ကိုဗစ်-၁၉ | 999999 |
+| 342 | ကိုဘော့ | 999999 |
+| 343 | ကိုမိုရို | 999999 |
+| 344 | ကိုယ့်ကိုယ်ကိုယ် | 999999 |
+| 345 | ကိုယ့်ကိုယ်ကိုသတ်သေ | 999999 |
+| 346 | ကိုယ့်ဥမှဥထင် | 999999 |
+| 347 | ကိုယ်ကျိုး | 999999 |
+| 348 | ကိုယ်ချင်းစာ | 999999 |
+| 349 | ကိုယ်စား | 999999 |
+| 350 | ကိုယ်စားလှယ် | 999999 |
+| 351 | ကိုယ်စားလှယ်အဖွဲ့ | 999999 |
+| 352 | ကိုယ်တော် | 999999 |
+| 353 | ကိုယ်တွေ့ | 999999 |
+| 354 | ကိုယ်ပိုင် | 999999 |
+| 355 | ကိုယ်ရည်သွေး | 999999 |
+| 356 | ကိုယ်လုပ်တော် | 999999 |
+| 357 | ကိုယ်ဝန် | 999999 |
+| 358 | ကိုယ်ဝန်ဆောင် | 999999 |
+| 359 | ကိုယ်ဝန်ပျက် | 999999 |
+| 360 | ကိုယ်ဝန်ဖျက် | 999999 |
+| 361 | ကိုယ်ဝန်ရှိ | 999999 |
+| 362 | ကိုရမ်ကျမ်း | 999999 |
+| 363 | ကိုရိုနာဗိုင်းရပ်စ် | 999999 |
+| 364 | ကိုရီးယား | 999999 |
+| 365 | ကိုလိုနီ | 999999 |
+| 366 | ကိုလိုနီခေတ် | 999999 |
+| 367 | ကိုလိုနီဝါဒ | 999999 |
+| 368 | ကိုလံဘို | 999999 |
+| 369 | ကိုလံဘီယာ | 999999 |
+| 370 | ကိုး | 999999 |
+| 371 | ကိုးကန့် | 999999 |
+| 372 | ကိုးကား | 999999 |
+| 373 | ကိုးကွယ် | 999999 |
+| 374 | ကိုးရိုးကားရား | 999999 |
+| 375 | ကိုးလ | 999999 |
+| 376 | ကီလိုဂရမ် | 999999 |
+| 377 | ကီလိုမီတာ | 999999 |
+| 378 | ကီးမား | 999999 |
+| 379 | ကီးမားပလာတာ | 999999 |
+| 380 | ကီးယက် | 999999 |
+| 381 | ကုက္ကား | 999999 |
+| 382 | ကုဋေ | 999999 |
+| 383 | ကုတင် | 999999 |
+| 384 | ကုတ်ကတ် | 999999 |
+| 385 | ကုတ်ကုတ်ကတ်ကတ် | 999999 |
+| 386 | ကုတ်ဟီးနာ | 999999 |
+| 387 | ကုတ်အင်္ကျီ | 999999 |
+| 388 | ကုန်ကား | 999999 |
+| 389 | ကုန်ကုန် | 999999 |
+| 390 | ကုန်ကူး | 999999 |
+| 391 | ကုန်ကျစရိတ် | 999999 |
+| 392 | ကုန်စည် | 999999 |
+| 393 | ကုန်စည်ပြပွဲ | 999999 |
+| 394 | ကုန်စုံဆိုင် | 999999 |
+| 395 | ကုန်ဈေးနှုန်း | 999999 |
+| 396 | ကုန်တင်ကား | 999999 |
+| 397 | ကုန်တိုက် | 999999 |
+| 398 | ကုန်ထုတ်သမဝါယမ | 999999 |
+| 399 | ကုန်ပစ္စည်း | 999999 |
+| 400 | ကုန်ပဒေသာဆိုင် | 999999 |
+| 401 | ကုန်ပို့လွှာ | 999999 |
+| 402 | ကုန်သည် | 999999 |
+| 403 | ကုန်သည်ကြီး | 999999 |
+| 404 | ကုန်သည်များအသင်း | 999999 |
+| 405 | ကုန်သွယ်ရေး | 999999 |
+| 406 | ကုန်သွယ်ရေးသမဂ္ဂ | 999999 |
+| 407 | ကုန်းတန်း | 999999 |
+| 408 | ကုန်းနှီး | 999999 |
+| 409 | ကုန်းဘောင် | 999999 |
+| 410 | ကုန်းဘောင်ကြီး | 999999 |
+| 411 | ကုန်းဘောင်ခေတ် | 999999 |
+| 412 | ကုဗ | 999999 |
+| 413 | ကုဗ္ဘီး | 999999 |
+| 414 | ကုဗ္ဘီးတိုင် | 999999 |
+| 415 | ကုမုဒ | 999999 |
+| 416 | ကုမ္ပဏီ | 999999 |
+| 417 | ကုလသမဂ္ဂ | 999999 |
+| 418 | ကုလား | 999999 |
+| 419 | ကုလားတန် | 999999 |
+| 420 | ကုလားထိုင် | 999999 |
+| 421 | ကုလားနို့ | 999999 |
+| 422 | ကုလားပဲ | 999999 |
+| 423 | ကုလားဖြူ | 999999 |
+| 424 | ကုလားမနိုင် ရခိုင်မဲ | 999999 |
+| 425 | ကုလားအချုပ်၊ တရုတ်အခြယ် | 999999 |
+| 426 | ကုလားအချုပ်၊ တရုတ်အထည် | 999999 |
+| 427 | ကုလားအုတ် | 999999 |
+| 428 | ကုလားအော် | 999999 |
+| 429 | ကုသ | 999999 |
+| 430 | ကုသမှု | 999999 |
+| 431 | ကုသိုလ် | 999999 |
+| 432 | ကုသိုလ်ကောင်းမှု | 999999 |
+| 433 | ကုသိုလ်ကံ | 999999 |
+| 434 | ကုသိုလ်ရှင် | 999999 |
+| 435 | ကုံကုမံ | 999999 |
+| 436 | ကူကလပ်ကလန် | 999999 |
+| 437 | ကူညီ | 999999 |
+| 438 | ကူဖီ | 999999 |
+| 439 | ကူဝိတ် | 999999 |
+| 440 | ကူးစက် | 999999 |
+| 441 | ကူးစက်ရောဂါ | 999999 |
+| 442 | ကူးတို့ | 999999 |
+| 443 | ကူးတို့ဆိပ် | 999999 |
+| 444 | ကူးပြောင်း | 999999 |
+| 445 | ကူးပြောင်းဆဲကာလ | 999999 |
+| 446 | ကူးလောင်း | 999999 |
+| 447 | ကူးသန်း | 999999 |
+| 448 | ကူးသန်းရောင်းဝယ်ရေး | 999999 |
+| 449 | ကေ | 999999 |
+| 450 | ကေတုမဒီ | 999999 |
+| 451 | ကေဒါ | 999999 |
+| 452 | ကေသ | 999999 |
+| 453 | ကေသာ | 999999 |
+| 454 | ကော | 999999 |
+| 455 | ကောက် | 999999 |
+| 456 | ကောက်ကာငင်ကာ | 999999 |
+| 457 | ကောက်ကျစ် | 999999 |
+| 458 | ကောက်ချက်ချ | 999999 |
+| 459 | ကောက်ညှင်း | 999999 |
+| 460 | ကောက်ညှင်းပေါင်း | 999999 |
+| 461 | ကောက်ညှင်းမှုန့် | 999999 |
+| 462 | ကောက်ရိတ် | 999999 |
+| 463 | ကောက်ရိုး | 999999 |
+| 464 | ကောက်သစ်စားပွဲ | 999999 |
+| 465 | ကောင် | 999999 |
+| 466 | ကောင်ကလေး | 999999 |
+| 467 | ကောင်ငယ် | 999999 |
+| 468 | ကောင်စစ်ဝန် | 999999 |
+| 469 | ကောင်စစ်ဝန်ရုံး | 999999 |
+| 470 | ကောင်စီ | 999999 |
+| 471 | ကောင်တာ | 999999 |
+| 472 | ကောင်မ | 999999 |
+| 473 | ကောင်မငယ် | 999999 |
+| 474 | ကောင်မလေး | 999999 |
+| 475 | ကောင်လေး | 999999 |
+| 476 | ကောင်း | 999999 |
+| 477 | ကောင်းကင် | 999999 |
+| 478 | ကောင်းကင်ကြိုး | 999999 |
+| 479 | ကောင်းကင်တမန် | 999999 |
+| 480 | ကောင်းကင်ဘုံ | 999999 |
+| 481 | ကောင်းကောင်း | 999999 |
+| 482 | ကောင်းကျိုး | 999999 |
+| 483 | ကောင်းမှု | 999999 |
+| 484 | ကောင်းရာသုဂတိ | 999999 |
+| 485 | ကောဋိ | 999999 |
+| 486 | ကောဋိပကောဋိ | 999999 |
+| 487 | ကောဏဂုံ | 999999 |
+| 488 | ကောဏဂုံဘုရား | 999999 |
+| 489 | ကောဏ္ဍည | 999999 |
+| 490 | ကောဏ္ဍညဘုရား | 999999 |
+| 491 | ကောလာဟလ | 999999 |
+| 492 | ကောလိပ် | 999999 |
+| 493 | ကောလိသိန် | 999999 |
+| 494 | ကောသလ | 999999 |
+| 495 | ကော့စတာရီကာ | 999999 |
+| 496 | ကော်ဇော | 999999 |
+| 497 | ကော်တွန် | 999999 |
+| 498 | ကော်ပီ | 999999 |
+| 499 | ကော်ပီစာအုပ် | 999999 |
+| 500 | ကော်ပီသီချင်း | 999999 |
+| 501 | ကော်ပြန့် | 999999 |
+| 502 | ကော်ပြန့်ကြော် | 999999 |
+| 503 | ကော်ပြန့်စိမ်း | 999999 |
+| 504 | ကော်ဖီ | 999999 |
+| 505 | ကော်မတီ | 999999 |
+| 506 | ကော်မရှင် | 999999 |
+| 507 | ကော်ရည်ခေါက်ဆွဲ | 999999 |
+| 508 | ကော်လာ | 999999 |
+| 509 | ကဲကုလ | 999999 |
+| 510 | ကံကုန် | 999999 |
+| 511 | ကံကောင်း | 999999 |
+| 512 | ကံကြမ္မာ | 999999 |
+| 513 | ကံခေ | 999999 |
+| 514 | ကံစမ်း | 999999 |
+| 515 | ကံစမ်းမဲ | 999999 |
+| 516 | ကံဆိုး | 999999 |
+| 517 | ကံတော်ကုန် | 999999 |
+| 518 | ကံသုံးပါး | 999999 |
+| 519 | ကံ့ကူတံ | 999999 |
+| 520 | ကံ့ကော် | 999999 |
+| 521 | ကျ | 999999 |
+| 522 | ကျက် | 999999 |
+| 523 | ကျက်သရေ | 999999 |
+| 524 | ကျကျနန | 999999 |
+| 525 | ကျင့် | 999999 |
+| 526 | ကျင့်စဉ် | 999999 |
+| 527 | ကျင်ကြီး | 999999 |
+| 528 | ကျင်ချောင်း | 999999 |
+| 529 | ကျင်စွယ် | 999999 |
+| 530 | ကျင်လည် | 999999 |
+| 531 | ကျင်း | 999999 |
+| 532 | ကျင်းပ | 999999 |
+| 533 | ကျစ် | 999999 |
+| 534 | ကျစ်လျစ် | 999999 |
+| 535 | ကျဆင်း | 999999 |
+| 536 | ကျဆုံး | 999999 |
+| 537 | ကျဉ် | 999999 |
+| 538 | ကျဉ်း | 999999 |
+| 539 | ကျဉ်းကျပ် | 999999 |
+| 540 | ကျည် | 999999 |
+| 541 | ကျည်ကပ် | 999999 |
+| 542 | ကျည်တောက် | 999999 |
+| 543 | ကျည်ဖူး | 999999 |
+| 544 | ကျည်း | 999999 |
+| 545 | ကျတော့ | 999999 |
+| 546 | ကျတ် | 999999 |
+| 547 | ကျန | 999999 |
+| 548 | ကျနော် | 999999 |
+| 549 | ကျန်း | 999999 |
+| 550 | ကျန်းမာ | 999999 |
+| 551 | ကျန်းမာရေး | 999999 |
+| 552 | ကျန်းမာရေးပညာ | 999999 |
+| 553 | ကျန်းမာရေးအာမခံ | 999999 |
+| 554 | ကျပ် | 999999 |
+| 555 | ကျပ်သား | 999999 |
+| 556 | ကျမ | 999999 |
+| 557 | ကျမ်း | 999999 |
+| 558 | ကျယ် | 999999 |
+| 559 | ကျယ်ပြန့် | 999999 |
+| 560 | ကျယ်လောင် | 999999 |
+| 561 | ကျယ်ဝန်း | 999999 |
+| 562 | ကျရှုံး | 999999 |
+| 563 | ကျာပွတ် | 999999 |
+| 564 | ကျား | 999999 |
+| 565 | ကျားကျားလျားလျား | 999999 |
+| 566 | ကျားကျုတ် | 999999 |
+| 567 | ကျားထိုးခြင်း | 999999 |
+| 568 | ကျားမ | 999999 |
+| 569 | ကျားမျက်လုံး | 999999 |
+| 570 | ကျားလက်သည်း | 999999 |
+| 571 | ကျားလျှာ | 999999 |
+| 572 | ကျားသစ် | 999999 |
+| 573 | ကျိတ်ဓား | 999999 |
+| 574 | ကျိန္တလီ | 999999 |
+| 575 | ကျိန်စာ | 999999 |
+| 576 | ကျိန်စာတိုက် | 999999 |
+| 577 | ကျိန်ဆဲ | 999999 |
+| 578 | ကျိုက္ခမီ | 999999 |
+| 579 | ကျိုက်ထို | 999999 |
+| 580 | ကျိုက်ထီးရိုး | 999999 |
+| 581 | ကျိုက်မရော | 999999 |
+| 582 | ကျိုင်းတုံ | 999999 |
+| 583 | ကျိုး | 999999 |
+| 584 | ကျီးကန်း | 999999 |
+| 585 | ကျီးတာရာ | 999999 |
+| 586 | ကျီးနိုးချိန် | 999999 |
+| 587 | ကျီးအ | 999999 |
+| 588 | ကျုပ်တို့ | 999999 |
+| 589 | ကျူးကျော် | 999999 |
+| 590 | ကျူးဘား | 999999 |
+| 591 | ကျေ | 999999 |
+| 592 | ကျေကျေလည်လည် | 999999 |
+| 593 | ကျေနပ် | 999999 |
+| 594 | ကျေလည် | 999999 |
+| 595 | ကျော | 999999 |
+| 596 | ကျောက် | 999999 |
+| 597 | ကျောက်ကပ် | 999999 |
+| 598 | ကျောက်ကျော | 999999 |
+| 599 | ကျောက်ကြီး | 999999 |
+| 600 | ကျောက်ခေတ် | 999999 |
+| 601 | ကျောက်ချဉ် | 999999 |
+| 602 | ကျောက်ဂွမ်း | 999999 |
+| 603 | ကျောက်စရစ် | 999999 |
+| 604 | ကျောက်စာတိုင် | 999999 |
+| 605 | ကျောက်စိမ်း | 999999 |
+| 606 | ကျောက်တန်း | 999999 |
+| 607 | ကျောက်တုံး | 999999 |
+| 608 | ကျောက်တူလုံး | 999999 |
+| 609 | ကျောက်တံတား | 999999 |
+| 610 | ကျောက်နီ | 999999 |
+| 611 | ကျောက်ပျဉ် | 999999 |
+| 612 | ကျောက်ပွင့်သုပ် | 999999 |
+| 613 | ကျောက်ဖရုံ | 999999 |
+| 614 | ကျောက်ဖြူ | 999999 |
+| 615 | ကျောက်မိုင်း | 999999 |
+| 616 | ကျောက်မီး | 999999 |
+| 617 | ကျောက်မီးသွေး | 999999 |
+| 618 | ကျောက်သင်ပုန်း | 999999 |
+| 619 | ကျောချမ်း | 999999 |
+| 620 | ကျောင်း | 999999 |
+| 621 | ကျောင်းဆရာ | 999999 |
+| 622 | ကျောင်းဆောင် | 999999 |
+| 623 | ကျောင်းတက် | 999999 |
+| 624 | ကျောင်းနေဖက် | 999999 |
+| 625 | ကျောင်းပိတ်ရက် | 999999 |
+| 626 | ကျောင်းသား | 999999 |
+| 627 | ကျောင်းသားသမဂ္ဂ | 999999 |
+| 628 | ကျောင်းသုံးစာအုပ် | 999999 |
+| 629 | ကျောင်းသူ | 999999 |
+| 630 | ကျောပိုးအိတ် | 999999 |
+| 631 | ကျောရိုး | 999999 |
+| 632 | ကျော်ကြား | 999999 |
+| 633 | ကျော်စွာ | 999999 |
+| 634 | ကျေး | 999999 |
+| 635 | ကျေးဇူး | 999999 |
+| 636 | ကျေးဇူးကန်း | 999999 |
+| 637 | ကျေးဇူးတင် | 999999 |
+| 638 | ကျေးဇူးတင်ပါတယ် | 999999 |
+| 639 | ကျေးဇူးပြု၍ | 999999 |
+| 640 | ကျေးဇူးရှင် | 999999 |
+| 641 | ကျေးဇူးသိ | 999999 |
+| 642 | ကျေးတော်မျိုး | 999999 |
+| 643 | ကျေးရွာအုပ်စု | 999999 |
+| 644 | ကျေးလက် | 999999 |
+| 645 | ကျေးလက်ဒေသ | 999999 |
+| 646 | ကျွတ်ကျွတ်လွတ်လွတ် | 999999 |
+| 647 | ကျွတ်လွတ် | 999999 |
+| 648 | ကျွန်ခံ | 999999 |
+| 649 | ကျွန်တော့် | 999999 |
+| 650 | ကျွန်တော် မြန်မာပါ | 999999 |
+| 651 | ကျွန်တော်တို့ | 999999 |
+| 652 | ကျွန်တော်မျိုး | 999999 |
+| 653 | ကျွန်နေမျိုး သားသတိုး | 999999 |
+| 654 | ကျွန်မ | 999999 |
+| 655 | ကျွန်မ မြန်မာပါ | 999999 |
+| 656 | ကျွန်မတို့ | 999999 |
+| 657 | ကျွန်ုပ် | 999999 |
+| 658 | ကျွန်ုပ်တို့ | 999999 |
+| 659 | ကျွန်းကလေး | 999999 |
+| 660 | ကျွန်းကိုင်းမှီကိုင်းကျွန်းမှီ | 999999 |
+| 661 | ကျွန်းစု | 999999 |
+| 662 | ကျွန်းဆွယ် | 999999 |
+| 663 | ကျွမ်းကျင် | 999999 |
+| 664 | ကျွမ်းကျင်သူ | 999999 |
+| 665 | ကျွဲကော | 999999 |
+| 666 | ကျွဲပြည့်စင် | 999999 |
+| 667 | ကြ | 999999 |
+| 668 | ကြက် | 999999 |
+| 669 | ကြက်ခြေ | 999999 |
+| 670 | ကြက်ခြေထောက် | 999999 |
+| 671 | ကြက်ခြေနီ | 999999 |
+| 672 | ကြက်ခြေနီအသင်း | 999999 |
+| 673 | ကြက်ဆင် | 999999 |
+| 674 | ကြက်ဆီထမင်း | 999999 |
+| 675 | ကြက်ဆူ | 999999 |
+| 676 | ကြက်တူရွေး | 999999 |
+| 677 | ကြက်တော | 999999 |
+| 678 | ကြက်တောင် | 999999 |
+| 679 | ကြက်ဖ | 999999 |
+| 680 | ကြက်မ | 999999 |
+| 681 | ကြက်မောက် | 999999 |
+| 682 | ကြက်မောက်သီး | 999999 |
+| 683 | ကြက်သား | 999999 |
+| 684 | ကြက်သီးထ | 999999 |
+| 685 | ကြက်သီးမွေးညင်းထ | 999999 |
+| 686 | ကြက်သွန် | 999999 |
+| 687 | ကြက်သွန်နီ | 999999 |
+| 688 | ကြက်သွန်ဖြူ | 999999 |
+| 689 | ကြက်သွန်မြိတ် | 999999 |
+| 690 | ကြက်ဟင်းခါးသီး | 999999 |
+| 691 | ကြက်အူချောင်း | 999999 |
+| 692 | ကြက်ဥ | 999999 |
+| 693 | ကြက်ဦးတွန် | 999999 |
+| 694 | ကြခတ်ဝါး | 999999 |
+| 695 | ကြင် | 999999 |
+| 696 | ကြင်စဦး | 999999 |
+| 697 | ကြင်နာ | 999999 |
+| 698 | ကြင်ဖော် | 999999 |
+| 699 | ကြငှန်း | 999999 |
+| 700 | ကြငှန်းတိုင် | 999999 |
+| 701 | ကြဉ် | 999999 |
+| 702 | ကြည့် | 999999 |
+| 703 | ကြည့်မြင်တိုင် | 999999 |
+| 704 | ကြည့်မှု | 999999 |
+| 705 | ကြည့်ရှု | 999999 |
+| 706 | ကြည့်ရှုသူ | 999999 |
+| 707 | ကြည်ဖြူ | 999999 |
+| 708 | ကြည်း | 999999 |
+| 709 | ကြည်းတပ် | 999999 |
+| 710 | ကြတ် | 999999 |
+| 711 | ကြပ် | 999999 |
+| 712 | ကြမ္မာ | 999999 |
+| 713 | ကြမ္မာဒိုက် | 999999 |
+| 714 | ကြမ်း | 999999 |
+| 715 | ကြမ်းကြုတ် | 999999 |
+| 716 | ကြမ်းတမ်း | 999999 |
+| 717 | ကြမ်းပိုး | 999999 |
+| 718 | ကြမ်းပြင် | 999999 |
+| 719 | ကြယ် | 999999 |
+| 720 | ကြယ်ငါး | 999999 |
+| 721 | ကြယ်စု | 999999 |
+| 722 | ကြယ်တံခွန် | 999999 |
+| 723 | ကြယ်နဂါး | 999999 |
+| 724 | ကြယ်သီး | 999999 |
+| 725 | ကြာ | 999999 |
+| 726 | ကြာကြာ | 999999 |
+| 727 | ကြာချည် | 999999 |
+| 728 | ကြာစေ့ | 999999 |
+| 729 | ကြာဆံ | 999999 |
+| 730 | ကြာဆံသုပ် | 999999 |
+| 731 | ကြာဇံ | 999999 |
+| 732 | ကြာညို့ | 999999 |
+| 733 | ကြာသပတေး | 999999 |
+| 734 | ကြာသပတေးဂြိုဟ် | 999999 |
+| 735 | ကြား | 999999 |
+| 736 | ကြားဖူးနားဝ | 999999 |
+| 737 | ကြိတ်ကြိတ်တိုး | 999999 |
+| 738 | ကြိမ် | 999999 |
+| 739 | ကြိယာ | 999999 |
+| 740 | ကြိယာဝိသေသန | 999999 |
+| 741 | ကြိုဆို | 999999 |
+| 742 | ကြိုဆိုပါ၏ | 999999 |
+| 743 | ကြိုး | 999999 |
+| 744 | ကြိုးကြာ | 999999 |
+| 745 | ကြိုးကွင်း | 999999 |
+| 746 | ကြိုးစင် | 999999 |
+| 747 | ကြိုးစား | 999999 |
+| 748 | ကြီးကြပ် | 999999 |
+| 749 | ကြီးကြီး | 999999 |
+| 750 | ကြီးတော် | 999999 |
+| 751 | ကြီးမား | 999999 |
+| 752 | ကြေ | 999999 |
+| 753 | ကြေညာ | 999999 |
+| 754 | ကြေညာချက် | 999999 |
+| 755 | ကြေညာသူ | 999999 |
+| 756 | ကြော | 999999 |
+| 757 | ကြောက် | 999999 |
+| 758 | ကြောက်ကြောက်ရွံ့ရွံ့ | 999999 |
+| 759 | ကြောက်စရာ | 999999 |
+| 760 | ကြောက်ရွံ့ | 999999 |
+| 761 | ကြောင့် | 999999 |
+| 762 | ကြောင်ကလေး | 999999 |
+| 763 | ကြောင်ထီး | 999999 |
+| 764 | ကြောင်မ | 999999 |
+| 765 | ကြောင်လိမ်လှေကား | 999999 |
+| 766 | ကြောင်လျှာ | 999999 |
+| 767 | ကြောင်အိမ် | 999999 |
+| 768 | ကြောင်း | 999999 |
+| 769 | ကြောင်းလမ်း | 999999 |
+| 770 | ကြော်ငြာ | 999999 |
+| 771 | ကြော်ငြာစာ | 999999 |
+| 772 | ကြေး | 999999 |
+| 773 | ကြေးကြီး | 999999 |
+| 774 | ကြေးချွတ်ဆေး | 999999 |
+| 775 | ကြေးငွေ | 999999 |
+| 776 | ကြေးစည် | 999999 |
+| 777 | ကြေးစား | 999999 |
+| 778 | ကြေးနန်း | 999999 |
+| 779 | ကြေးနီ | 999999 |
+| 780 | ကြေးမုံ | 999999 |
+| 781 | ကြေးဝါ | 999999 |
+| 782 | ကြေးအိုး | 999999 |
+| 783 | ကြံကြံစည်စည် | 999999 |
+| 784 | ကြံကြံဖန်ဖန် | 999999 |
+| 785 | ကြံစည် | 999999 |
+| 786 | ကြံဖန် | 999999 |
+| 787 | ကြံ့ခိုင် | 999999 |
+| 788 | ကြံ့လျော် | 999999 |
+| 789 | ကြွက်နို့ | 999999 |
+| 790 | ကြွင်း | 999999 |
+| 791 | ကြွတ်ကြွတ်အိတ် | 999999 |
+| 792 | ကြွယ်ဝ | 999999 |
+| 793 | ကြွားကြွားဝင့်ဝင့် | 999999 |
+| 794 | ကြွားဝင့် | 999999 |
+| 795 | ကြွေးရှင် | 999999 |
+| 796 | ကွက်ကွက်ကွင်းကွင်း | 999999 |
+| 797 | ကွင်းစ | 999999 |
+| 798 | ကွင်းထိုးဖိနပ် | 999999 |
+| 799 | ကွင်းပိတ် | 999999 |
+| 800 | ကွင်းလျှော | 999999 |
+| 801 | ကွန်ကရစ် | 999999 |
+| 802 | ကွန်ဂရက် | 999999 |
+| 803 | ကွန်ဂို | 999999 |
+| 804 | ကွန်ဒုံး | 999999 |
+| 805 | ကွန်ပါ | 999999 |
+| 806 | ကွန်ပျူတာ | 999999 |
+| 807 | ကွန်ပျူတာသိပ္ပံပညာ | 999999 |
+| 808 | ကွန်ဖက်ဒရေးရှင်း | 999999 |
+| 809 | ကွန်ဖရင့် | 999999 |
+| 810 | ကွန်ဖြူးရှပ် | 999999 |
+| 811 | ကွန်မြူနစ် | 999999 |
+| 812 | ကွန်မြူနစ်ဝါဒ | 999999 |
+| 813 | ကွန်ရက် | 999999 |
+| 814 | ကွမ်ရင် | 999999 |
+| 815 | ကွမ်ရင်မယ်တော် | 999999 |
+| 816 | ကွမ်းတောင် | 999999 |
+| 817 | ကွမ်းမွှေး | 999999 |
+| 818 | ကွမ်းယာ | 999999 |
+| 819 | ကွမ်းရွက်ပင် | 999999 |
+| 820 | ကွယ်လွန် | 999999 |
+| 821 | ကွယ်ဝှက် | 999999 |
+| 822 | ကွာခြား | 999999 |
+| 823 | ကွာစေ့ | 999999 |
+| 824 | ကွာရှင်း | 999999 |
+| 825 | ကွာလာလမ်ပူ | 999999 |
+| 826 | ကွာဝေး | 999999 |
+| 827 | ကွေတာလန်း | 999999 |
+| 828 | ကွေတီယို | 999999 |
+| 829 | ကွေပင်ကား | 999999 |
+| 830 | ကွေလာပေး | 999999 |
+| 831 | ကွေလာပေးစ | 999999 |
+| 832 | ကွေး | 999999 |
+| 833 | ကွဲကွဲပြားပြား | 999999 |
+| 834 | ကွဲအက် | 999999 |
+| 835 | ကဿပ | 999999 |
+| 836 | ကဿပဘုရား | 999999 |
+| 837 | ခက် | 999999 |
+| 838 | ခက်ရင်း | 999999 |
+| 839 | ခကွေး | 999999 |
+| 840 | ခခယယ | 999999 |
+| 841 | ခခွေး | 999999 |
+| 842 | ခင်ပွန်း | 999999 |
+| 843 | ခင်ဗျာ | 999999 |
+| 844 | ခင်ဗျား | 999999 |
+| 845 | ခင်ဗျားတို့ | 999999 |
+| 846 | ခင်မင် | 999999 |
+| 847 | ခင်မင်မှု | 999999 |
+| 848 | ခင်း | 999999 |
+| 849 | ခဏခဏ | 999999 |
+| 850 | ခတ္တမန္ဒု | 999999 |
+| 851 | ခတ္တိယ | 999999 |
+| 852 | ခတ် | 999999 |
+| 853 | ခနုံထုပ် | 999999 |
+| 854 | ခနုံအီ | 999999 |
+| 855 | ခနောက်စိမ်း | 999999 |
+| 856 | ခန့်မှန်း | 999999 |
+| 857 | ခန့်မှန်းချက် | 999999 |
+| 858 | ခန္တီ | 999999 |
+| 859 | ခန္ဓာ | 999999 |
+| 860 | ခန္ဓာငါးပါး | 999999 |
+| 861 | ခန္ဓာဗေဒ | 999999 |
+| 862 | ခန်တမာ | 999999 |
+| 863 | ခန်း | 999999 |
+| 864 | ခန်းတောက် | 999999 |
+| 865 | ခပ် | 999999 |
+| 866 | ခပ်သိမ်း | 999999 |
+| 867 | ခမည်းတော် | 999999 |
+| 868 | ခမာ | 999999 |
+| 869 | ခမာနီ | 999999 |
+| 870 | ခမောက် | 999999 |
+| 871 | ခမ်း | 999999 |
+| 872 | ခမ်းနား | 999999 |
+| 873 | ခယ | 999999 |
+| 874 | ခယ်မ | 999999 |
+| 875 | ခရင်း | 999999 |
+| 876 | ခရစ္စမတ် | 999999 |
+| 877 | ခရစ်တော် | 999999 |
+| 878 | ခရစ်ယာန် | 999999 |
+| 879 | ခရမ်း | 999999 |
+| 880 | ခရမ်းချဉ် | 999999 |
+| 881 | ခရမ်းသီး | 999999 |
+| 882 | ခရာ | 999999 |
+| 883 | ခရာမွှေး | 999999 |
+| 884 | ခရိုင် | 999999 |
+| 885 | ခရိုင်းမီးယား | 999999 |
+| 886 | ခရိုနီ | 999999 |
+| 887 | ခရိုမီယမ် | 999999 |
+| 888 | ခရိုအေးရှား | 999999 |
+| 889 | ခရိုး | 999999 |
+| 890 | ခရီးစဉ် | 999999 |
+| 891 | ခရီးပန်း | 999999 |
+| 892 | ခရီးသည် | 999999 |
+| 893 | ခရီးသွား | 999999 |
+| 894 | ခရီးသွားအေဂျင်စီ | 999999 |
+| 895 | ခရု | 999999 |
+| 896 | ခရုဆီ | 999999 |
+| 897 | ခရုပက်ကျိ | 999999 |
+| 898 | ခရေ | 999999 |
+| 899 | ခရေစေ့တွင်းကျ | 999999 |
+| 900 | ခရေပွင့် | 999999 |
+| 901 | ခလယ် | 999999 |
+| 902 | ခလာသီ | 999999 |
+| 903 | ခလုတ် | 999999 |
+| 904 | ခလုတ်ခုံ | 999999 |
+| 905 | ခလောက် | 999999 |
+| 906 | ခဝါ | 999999 |
+| 907 | ခဝါချ | 999999 |
+| 908 | ခဝဲ | 999999 |
+| 909 | ခါ | 999999 |
+| 910 | ခါကြက်ဥ | 999999 |
+| 911 | ခါတွမ်း | 999999 |
+| 912 | ခါသာ | 999999 |
+| 913 | ခါး | 999999 |
+| 914 | ခါးခါးသီးသီး | 999999 |
+| 915 | ခါးပတ် | 999999 |
+| 916 | ခါးသက် | 999999 |
+| 917 | ခါးသီး | 999999 |
+| 918 | ခိုင်မာ | 999999 |
+| 919 | ခိုင်းနွား | 999999 |
+| 920 | ခိုဒါ | 999999 |
+| 921 | ခိုလှုံခွင့် | 999999 |
+| 922 | ခိုး | 999999 |
+| 923 | ခိုးစား | 999999 |
+| 924 | ခိုးပြေး | 999999 |
+| 925 | ခိုးမှု | 999999 |
+| 926 | ခိုးဝင် | 999999 |
+| 927 | ခုခံအားကျရောဂါ | 999999 |
+| 928 | ခုနစ် | 999999 |
+| 929 | ခုနစ်လ | 999999 |
+| 930 | ခုန်ချ | 999999 |
+| 931 | ခုံတန်းလျား | 999999 |
+| 932 | ခုံရှည် | 999999 |
+| 933 | ခေ | 999999 |
+| 934 | ခေတ္တ | 999999 |
+| 935 | ခေတ် | 999999 |
+| 936 | ခေတ်ပြိုင် | 999999 |
+| 937 | ခေမာရဋ္ဌ | 999999 |
+| 938 | ခေါက် | 999999 |
+| 939 | ခေါက်ဆွဲ | 999999 |
+| 940 | ခေါက်ဆွဲဆိုင် | 999999 |
+| 941 | ခေါက်ဆွဲသုပ် | 999999 |
+| 942 | ခေါက်မုန့် | 999999 |
+| 943 | ခေါင် | 999999 |
+| 944 | ခေါင်ရည် | 999999 |
+| 945 | ခေါင်း | 999999 |
+| 946 | ခေါင်းကိုက် | 999999 |
+| 947 | ခေါင်းကြီး | 999999 |
+| 948 | ခေါင်းစဉ် | 999999 |
+| 949 | ခေါင်းဆောင် | 999999 |
+| 950 | ခေါင်းညိတ် | 999999 |
+| 951 | ခေါင်းပေါင်း | 999999 |
+| 952 | ခေါင်းဖြီး | 999999 |
+| 953 | ခေါင်းမူး | 999999 |
+| 954 | ခေါင်းလောင်း | 999999 |
+| 955 | ခေါင်းလောင်းထိုး | 999999 |
+| 956 | ခေါင်းလျှော်ရည် | 999999 |
+| 957 | ခေါင်းအုံး | 999999 |
+| 958 | ခေါပုတ် | 999999 |
+| 959 | ခေါပျဉ် | 999999 |
+| 960 | ခေါမ | 999999 |
+| 961 | ခေါ် | 999999 |
+| 962 | ခေါ်ယူ | 999999 |
+| 963 | ခေး | 999999 |
+| 964 | ခဲဖျက် | 999999 |
+| 965 | ခဲယဉ်း | 999999 |
+| 966 | ခဲယမ်းမီးကျောက် | 999999 |
+| 967 | ခဲလံကျည်တောက် | 999999 |
+| 968 | ခဲအို | 999999 |
+| 969 | ခံစား | 999999 |
+| 970 | ခံစားမှု | 999999 |
+| 971 | ခံတပ် | 999999 |
+| 972 | ခံတောင်း | 999999 |
+| 973 | ခံမြို့ | 999999 |
+| 974 | ခံယူချက် | 999999 |
+| 975 | ချ | 999999 |
+| 976 | ချက် | 999999 |
+| 977 | ချက်ကိုဆလိုဗားကီးယား | 999999 |
+| 978 | ချက်ကြိုး | 999999 |
+| 979 | ချက်ချင်း | 999999 |
+| 980 | ချက်မြှုပ် | 999999 |
+| 981 | ချက်သမ္မတနိုင်ငံ | 999999 |
+| 982 | ချင် | 999999 |
+| 983 | ချင်း | 999999 |
+| 984 | ချင်းတွင်း | 999999 |
+| 985 | ချင်းမိုင် | 999999 |
+| 986 | ချင်းသုပ် | 999999 |
+| 987 | ချစ် | 999999 |
+| 988 | ချစ်ကြိုက် | 999999 |
+| 989 | ချစ်ခင် | 999999 |
+| 990 | ချစ်ခြင်း | 999999 |
+| 991 | ချစ်တီး | 999999 |
+| 992 | ချစ်သူ | 999999 |
+| 993 | ချဉ် | 999999 |
+| 994 | ချဉ်ပေါင် | 999999 |
+| 995 | ချဉ်ဖတ် | 999999 |
+| 996 | ချဉ်ဖတ်တည် | 999999 |
+| 997 | ချဉ်း | 999999 |
+| 998 | ချဉ်းကပ် | 999999 |
+| 999 | ချည် | 999999 |
+| 1000 | ချည်မန်းကွင်း | 999999 |
+| 1001 | ချည်လုံး | 999999 |
+| 1002 | ချည်း | 999999 |
+| 1003 | ချဒ် | 999999 |
+| 1004 | ချန် | 999999 |
+| 1005 | ချန်ပီယံ | 999999 |
+| 1006 | ချပါတီ | 999999 |
+| 1007 | ချပ် | 999999 |
+| 1008 | ချပ်မိန်ညို | 999999 |
+| 1009 | ချမ်း | 999999 |
+| 1010 | ချမ်းသာ | 999999 |
+| 1011 | ချယ်ရီ | 999999 |
+| 1012 | ချာ | 999999 |
+| 1013 | ချာတိတ် | 999999 |
+| 1014 | ချား | 999999 |
+| 1015 | ချားရဟတ် | 999999 |
+| 1016 | ချားလ် | 999999 |
+| 1017 | ချိတ် | 999999 |
+| 1018 | ချိန်တာရာ | 999999 |
+| 1019 | ချိန်း | 999999 |
+| 1020 | ချိုချဉ် | 999999 |
+| 1021 | ချိုချဉ်ကြော် | 999999 |
+| 1022 | ချိုင့်ဝှမ်း | 999999 |
+| 1023 | ချိုင်းထောက် | 999999 |
+| 1024 | ချိုး | 999999 |
+| 1025 | ချိုးချိုးဖဲ့ဖဲ့ | 999999 |
+| 1026 | ချိုးဖဲ့ | 999999 |
+| 1027 | ချီဆီနော | 999999 |
+| 1028 | ချီတက် | 999999 |
+| 1029 | ချီလီ | 999999 |
+| 1030 | ချီးကျူး | 999999 |
+| 1031 | ချုပ်ငြိမ်း | 999999 |
+| 1032 | ချူးအင်းဂမ်း | 999999 |
+| 1033 | ချေ | 999999 |
+| 1034 | ချေနက် | 999999 |
+| 1035 | ချော | 999999 |
+| 1036 | ချောကလက် | 999999 |
+| 1037 | ချောက် | 999999 |
+| 1038 | ချောက်ကမ်းပါး | 999999 |
+| 1039 | ချောက်ချား | 999999 |
+| 1040 | ချောချောမောမော | 999999 |
+| 1041 | ချောင် | 999999 |
+| 1042 | ချောင်လည် | 999999 |
+| 1043 | ချောင်း | 999999 |
+| 1044 | ချောင်းဆိုး | 999999 |
+| 1045 | ချောင်းသာ | 999999 |
+| 1046 | ချောမော | 999999 |
+| 1047 | ချေး | 999999 |
+| 1048 | ချေးငွေ | 999999 |
+| 1049 | ချေးထုပ် | 999999 |
+| 1050 | ချေးပါ | 999999 |
+| 1051 | ချဲ့ချဲ့ | 999999 |
+| 1052 | ချွတ်စွပ်တူ | 999999 |
+| 1053 | ချွန်ထက် | 999999 |
+| 1054 | ချွေးမ | 999999 |
+| 1055 | ခြ | 999999 |
+| 1056 | ခြင် | 999999 |
+| 1057 | ခြင်ဆီ | 999999 |
+| 1058 | ခြင်ထောင် | 999999 |
+| 1059 | ခြင်း | 999999 |
+| 1060 | ခြင်းတောင်း | 999999 |
+| 1061 | ခြင်းလုံး | 999999 |
+| 1062 | ခြင်္သေ့ | 999999 |
+| 1063 | ခြင်္သေ့ကလေး | 999999 |
+| 1064 | ခြင်္သေ့မ | 999999 |
+| 1065 | ခြစ် | 999999 |
+| 1066 | ခြည် | 999999 |
+| 1067 | ခြတောင်ပို့ | 999999 |
+| 1068 | ခြမ်း | 999999 |
+| 1069 | ခြား | 999999 |
+| 1070 | ခြားနား | 999999 |
+| 1071 | ခြားနားချက် | 999999 |
+| 1072 | ခြိုက် | 999999 |
+| 1073 | ခြူး | 999999 |
+| 1074 | ခြေ | 999999 |
+| 1075 | ခြေကျင် | 999999 |
+| 1076 | ခြေစွပ် | 999999 |
+| 1077 | ခြေညှိုး | 999999 |
+| 1078 | ခြေထောက် | 999999 |
+| 1079 | ခြေနင်း | 999999 |
+| 1080 | ခြေဖနောင့် | 999999 |
+| 1081 | ခြေဖဝါး | 999999 |
+| 1082 | ခြေဖဝါးယား | 999999 |
+| 1083 | ခြေသည်း | 999999 |
+| 1084 | ခြေဟန်လက်ဟန် | 999999 |
+| 1085 | ခြေအိတ် | 999999 |
+| 1086 | ခြောက် | 999999 |
+| 1087 | ခြောက်လ | 999999 |
+| 1088 | ခြောက်သွေ့ | 999999 |
+| 1089 | ခြံစည်းရိုး | 999999 |
+| 1090 | ခွက်ခွင်း | 999999 |
+| 1091 | ခွကျ | 999999 |
+| 1092 | ခွင့်တောင်း | 999999 |
+| 1093 | ခွင့်ပြု | 999999 |
+| 1094 | ခွင့်လွှတ် | 999999 |
+| 1095 | ခွစာ | 999999 |
+| 1096 | ခွဆုံ | 999999 |
+| 1097 | ခွာ | 999999 |
+| 1098 | ခွာနာလျှာနာ | 999999 |
+| 1099 | ခွေးမ | 999999 |
+| 1100 | ခွေးမသား | 999999 |
+| 1101 | ခွေးရူးပြန်ရောဂါ | 999999 |
+| 1102 | ခွေးလိမ္မာအမြီးကုပ်၊ ကျွန်လိမ္မာနောက်ဆုတ် | 999999 |
+| 1103 | ခွေးသူတောင်းစား | 999999 |
+| 1104 | ခွေးအ | 999999 |
+| 1105 | ခွေးအိမ် | 999999 |
+| 1106 | ခွဲခြား | 999999 |
+| 1107 | ခွဲခွာ | 999999 |
+| 1108 | ခွဲစိတ် | 999999 |
+| 1109 | ခွဲစိတ်ကုပညာ | 999999 |
+| 1110 | ခွံဝါသီးမွှေး | 999999 |
+| 1111 | ဂငယ် | 999999 |
+| 1112 | ဂငယ်ကွေ့ | 999999 |
+| 1113 | ဂင်းနီဗစ်ဆော | 999999 |
+| 1114 | ဂင်္ဂါ | 999999 |
+| 1115 | ဂဏန်း | 999999 |
+| 1116 | ဂဏန်းတွက်စက် | 999999 |
+| 1117 | ဂန္ထဗေဒ | 999999 |
+| 1118 | ဂန္ထဝင် | 999999 |
+| 1119 | ဂန္ဒမာ | 999999 |
+| 1120 | ဂန္ဓာရ | 999999 |
+| 1121 | ဂန်ဂျာ | 999999 |
+| 1122 | ဂန်ဒူး | 999999 |
+| 1123 | ဂမ္ဘီရ | 999999 |
+| 1124 | ဂမ်ဘီယာ | 999999 |
+| 1125 | ဂယ်လက်ဆီ | 999999 |
+| 1126 | ဂရင်းလန် | 999999 |
+| 1127 | ဂရန် | 999999 |
+| 1128 | ဂရန်မြေ | 999999 |
+| 1129 | ဂရပ် | 999999 |
+| 1130 | ဂရပ်ဖစ် | 999999 |
+| 1131 | ဂရမ် | 999999 |
+| 1132 | ဂရိတ်ဗြိတိန် | 999999 |
+| 1133 | ဂရုစိုက် | 999999 |
+| 1134 | ဂရုတစိုက် | 999999 |
+| 1135 | ဂရုသံ | 999999 |
+| 1136 | ဂလင်း | 999999 |
+| 1137 | ဂဠုန် | 999999 |
+| 1138 | ဂါထာ | 999999 |
+| 1139 | ဂါနာ | 999999 |
+| 1140 | ဂါဘွန် | 999999 |
+| 1141 | ဂါရဝပြု | 999999 |
+| 1142 | ဂါဝန် | 999999 |
+| 1143 | ဂိတ် | 999999 |
+| 1144 | ဂိတ်ဆုံး | 999999 |
+| 1145 | ဂိမှာန် | 999999 |
+| 1146 | ဂိရိမေခလာ | 999999 |
+| 1147 | ဂိလာန | 999999 |
+| 1148 | ဂိုင်ယာနာ | 999999 |
+| 1149 | ဂိုဏ်း | 999999 |
+| 1150 | ဂိုဏ်းချုပ် | 999999 |
+| 1151 | ဂိုဏ်းထောက် | 999999 |
+| 1152 | ဂိုဏ်းအုပ် | 999999 |
+| 1153 | ဂိုဒေါင် | 999999 |
+| 1154 | ဂိုး | 999999 |
+| 1155 | ဂီတပညာ | 999999 |
+| 1156 | ဂီတသမား | 999999 |
+| 1157 | ဂီတာ | 999999 |
+| 1158 | ဂီနီ | 999999 |
+| 1159 | ဂီယာ | 999999 |
+| 1160 | ဂုဏ် | 999999 |
+| 1161 | ဂုဏ်ထူး | 999999 |
+| 1162 | ဂုဏ်ပြု | 999999 |
+| 1163 | ဂုဏ်သိက္ခာ | 999999 |
+| 1164 | ဂုန္တန် | 999999 |
+| 1165 | ဂုန်နီအိတ် | 999999 |
+| 1166 | ဂေဟဗေဒ | 999999 |
+| 1167 | ဂေဟာ | 999999 |
+| 1168 | ဂေါက် | 999999 |
+| 1169 | ဂေါက်ကွင်း | 999999 |
+| 1170 | ဂေါက်သီး | 999999 |
+| 1171 | ဂေါက်သီးရိုက် | 999999 |
+| 1172 | ဂေါတမ | 999999 |
+| 1173 | ဂေါတမဘုရား | 999999 |
+| 1174 | ဂေါပက | 999999 |
+| 1175 | ဂေါပကအဖွဲ့ | 999999 |
+| 1176 | ဂေါ် | 999999 |
+| 1177 | ဂေါ်ဖီ | 999999 |
+| 1178 | ဂေါ်ဖီထုပ် | 999999 |
+| 1179 | ဂေါ်ဖီပန်း | 999999 |
+| 1180 | ဂေါ်မိတ် | 999999 |
+| 1181 | ဂေါ်ရခါး | 999999 |
+| 1182 | ဂေါ်ရခါးသီး | 999999 |
+| 1183 | ဂေါ်လီ | 999999 |
+| 1184 | ဂေး | 999999 |
+| 1185 | ဂေးရှား | 999999 |
+| 1186 | ဂျက် | 999999 |
+| 1187 | ဂျက်လေယာဉ် | 999999 |
+| 1188 | ဂျင် | 999999 |
+| 1189 | ဂျင်ဂစ်ခန် | 999999 |
+| 1190 | ဂျင်နရေတာ | 999999 |
+| 1191 | ဂျင်း | 999999 |
+| 1192 | ဂျင်းဘောင်းဘီ | 999999 |
+| 1193 | ဂျစ်ကား | 999999 |
+| 1194 | ဂျပန် | 999999 |
+| 1195 | ဂျမေကာ | 999999 |
+| 1196 | ဂျလေဘီ | 999999 |
+| 1197 | ဂျာနယ် | 999999 |
+| 1198 | ဂျာမနီ | 999999 |
+| 1199 | ဂျိုး | 999999 |
+| 1200 | ဂျီ | 999999 |
+| 1201 | ဂျီဘူတီ | 999999 |
+| 1202 | ဂျီဩမေတြီ | 999999 |
+| 1203 | ဂျုတ် | 999999 |
+| 1204 | ဂျုံမှုန့် | 999999 |
+| 1205 | ဂျူဒို | 999999 |
+| 1206 | ဂျူဘာ | 999999 |
+| 1207 | ဂျူလိုင် | 999999 |
+| 1208 | ဂျူးဘာသာ | 999999 |
+| 1209 | ဂျေ | 999999 |
+| 1210 | ဂျေရုဆလင် | 999999 |
+| 1211 | ဂျော့ခ်ျ | 999999 |
+| 1212 | ဂျော်ဂျီယာ | 999999 |
+| 1213 | ဂျော်ဒန် | 999999 |
+| 1214 | ဂျော်နီ | 999999 |
+| 1215 | ဂြိုဟ် | 999999 |
+| 1216 | ဂြိုဟ်ကျ | 999999 |
+| 1217 | ဂြိုဟ်တု | 999999 |
+| 1218 | ဂြိုဟ်မွှေ | 999999 |
+| 1219 | ဂွမ်း | 999999 |
+| 1220 | ဂွါတီမာလာ | 999999 |
+| 1221 | ဂၐ | 999999 |
+| 1222 | ဃ | 999999 |
+| 1223 | ဃကြီး | 999999 |
+| 1224 | ငချိတ် | 999999 |
+| 1225 | ငင် | 999999 |
+| 1226 | ငတုံး | 999999 |
+| 1227 | ငန် | 999999 |
+| 1228 | ငန်း | 999999 |
+| 1229 | ငပျင်း | 999999 |
+| 1230 | ငယ် | 999999 |
+| 1231 | ငရုတ် | 999999 |
+| 1232 | ငရုတ်ကောင်း | 999999 |
+| 1233 | ငရုတ်ဆီ | 999999 |
+| 1234 | ငရုတ်မှုန့် | 999999 |
+| 1235 | ငရဲ | 999999 |
+| 1236 | ငရဲကြီးရှစ်ထပ် | 999999 |
+| 1237 | ငရဲမင်း | 999999 |
+| 1238 | ငရဲသား | 999999 |
+| 1239 | ငလျင် | 999999 |
+| 1240 | ငလျင်လှုပ် | 999999 |
+| 1241 | ငါ | 999999 |
+| 1242 | ငါတို့ | 999999 |
+| 1243 | ငါး | 999999 |
+| 1244 | ငါးကျပ်တင် | 999999 |
+| 1245 | ငါးကြင်း | 999999 |
+| 1246 | ငါးခူ | 999999 |
+| 1247 | ငါးစိမ်းသည် | 999999 |
+| 1248 | ငါးပါးသီလ | 999999 |
+| 1249 | ငါးပိ | 999999 |
+| 1250 | ငါးပိထောင်း | 999999 |
+| 1251 | ငါးပိရည် | 999999 |
+| 1252 | ငါးပုဏ္ဏား | 999999 |
+| 1253 | ငါးပေါင်းထုပ် | 999999 |
+| 1254 | ငါးဖန်ခွက် | 999999 |
+| 1255 | ငါးဖယ် | 999999 |
+| 1256 | ငါးဖျင်းသလက် | 999999 |
+| 1257 | ငါးမန်း | 999999 |
+| 1258 | ငါးမန်းတောင် | 999999 |
+| 1259 | ငါးမုန့် | 999999 |
+| 1260 | ငါးမူး | 999999 |
+| 1261 | ငါးမျှားတံ | 999999 |
+| 1262 | ငါးမြစ်ချင်း | 999999 |
+| 1263 | ငါးရံ့ | 999999 |
+| 1264 | ငါးလ | 999999 |
+| 1265 | ငါးသလောက် | 999999 |
+| 1266 | ငါးသလောက်ပေါင်း | 999999 |
+| 1267 | ငါးဥ | 999999 |
+| 1268 | ငိုက် | 999999 |
+| 1269 | ငုစပ် | 999999 |
+| 1270 | ငုစုံ | 999999 |
+| 1271 | ငုပ် | 999999 |
+| 1272 | ငုသိမ် | 999999 |
+| 1273 | ငုံး | 999999 |
+| 1274 | ငူတူတူ | 999999 |
+| 1275 | ငံပြာရည် | 999999 |
+| 1276 | ငြင်း | 999999 |
+| 1277 | ငြင်းခုံ | 999999 |
+| 1278 | ငြမ်း | 999999 |
+| 1279 | ငြာ | 999999 |
+| 1280 | ငြိ | 999999 |
+| 1281 | ငြိမ့် | 999999 |
+| 1282 | ငြိမ်းချမ်း | 999999 |
+| 1283 | ငြိမ်းချမ်းရေး | 999999 |
+| 1284 | ငြိမ်းချမ်းရေးဆွေးနွေးပွဲများ | 999999 |
+| 1285 | ငြိမ်းချမ်းရေးဝါဒ | 999999 |
+| 1286 | ငွေ | 999999 |
+| 1287 | ငွေကိုင် | 999999 |
+| 1288 | ငွေကြေး | 999999 |
+| 1289 | ငွေကြေးဖောင်းပွခြင်း | 999999 |
+| 1290 | ငွေချေ | 999999 |
+| 1291 | ငွေစက္ကူ | 999999 |
+| 1292 | ငွေတန်ဖိုး | 999999 |
+| 1293 | ငွေမည်း | 999999 |
+| 1294 | ငွေလွှဲ | 999999 |
+| 1295 | ငွေသား | 999999 |
+| 1296 | ငွေ့ငွေ့ | 999999 |
+| 1297 | ငှက်ကုလားအုတ် | 999999 |
+| 1298 | ငှက်ဆိုး | 999999 |
+| 1299 | ငှက်ပျော | 999999 |
+| 1300 | ငှက်ပျောပေါင်း | 999999 |
+| 1301 | ငှက်ဖျား | 999999 |
+| 1302 | ငှက်သိုက် | 999999 |
+| 1303 | ငှား | 999999 |
+| 1304 | စကင်ဒီနေးဗီးယား | 999999 |
+| 1305 | စကတ် | 999999 |
+| 1306 | စကား | 999999 |
+| 1307 | စကားကောင်း | 999999 |
+| 1308 | စကားထာ | 999999 |
+| 1309 | စကားနည်းရန်စဲ | 999999 |
+| 1310 | စကားပလ္လင်ခံ | 999999 |
+| 1311 | စကားပုံ | 999999 |
+| 1312 | စကားပျိုး | 999999 |
+| 1313 | စကားပြန် | 999999 |
+| 1314 | စကားပြေ | 999999 |
+| 1315 | စကားပြောကြေးနန်း | 999999 |
+| 1316 | စကားများ | 999999 |
+| 1317 | စကားလုံး | 999999 |
+| 1318 | စကားလွန် | 999999 |
+| 1319 | စကားဝှက် | 999999 |
+| 1320 | စကော့တလန် | 999999 |
+| 1321 | စကေး | 999999 |
+| 1322 | စက္ကန့် | 999999 |
+| 1323 | စက္ကရီတေရီ | 999999 |
+| 1324 | စက္ကူ | 999999 |
+| 1325 | စက်ကိရိယာ | 999999 |
+| 1326 | စက်ခေါင်း | 999999 |
+| 1327 | စက်ဆရာ | 999999 |
+| 1328 | စက်ဆုပ် | 999999 |
+| 1329 | စက်တင်ဘာ | 999999 |
+| 1330 | စက်တော်ခေါ် | 999999 |
+| 1331 | စက်ဘီး | 999999 |
+| 1332 | စက်မောင်း | 999999 |
+| 1333 | စက်မောင်းစနစ် | 999999 |
+| 1334 | စက်မှု | 999999 |
+| 1335 | စက်ရုပ် | 999999 |
+| 1336 | စက်ရုံ | 999999 |
+| 1337 | စက်လှေကား | 999999 |
+| 1338 | စက်သုံးဆီဆိုင် | 999999 |
+| 1339 | စက်သေနတ် | 999999 |
+| 1340 | စကျင် | 999999 |
+| 1341 | စကျင်ကျောက် | 999999 |
+| 1342 | စကြဝဠာ | 999999 |
+| 1343 | စကြဝဠာဗေဒ | 999999 |
+| 1344 | စကြာ | 999999 |
+| 1345 | စကြာမုန့် | 999999 |
+| 1346 | စခန်း | 999999 |
+| 1347 | စခွန့် | 999999 |
+| 1348 | စင် | 999999 |
+| 1349 | စင်ကာပူ | 999999 |
+| 1350 | စင်စင် | 999999 |
+| 1351 | စင်တီမီတာ | 999999 |
+| 1352 | စင်း | 999999 |
+| 1353 | စင်္ကြံ | 999999 |
+| 1354 | စစ်ကိုင်း | 999999 |
+| 1355 | စစ်ကဲ | 999999 |
+| 1356 | စစ်ခွေး | 999999 |
+| 1357 | စစ်စစ် | 999999 |
+| 1358 | စစ်ဆင်ရေး | 999999 |
+| 1359 | စစ်ဆေး | 999999 |
+| 1360 | စစ်တန်းလျား | 999999 |
+| 1361 | စစ်တပ် | 999999 |
+| 1362 | စစ်တရားခံ | 999999 |
+| 1363 | စစ်တလင်း | 999999 |
+| 1364 | စစ်တိုက် | 999999 |
+| 1365 | စစ်တုရင် | 999999 |
+| 1366 | စစ်တောင်း | 999999 |
+| 1367 | စစ်တွေ | 999999 |
+| 1368 | စစ်ပွဲ | 999999 |
+| 1369 | စစ်ဗိုလ် | 999999 |
+| 1370 | စစ်ဘေး | 999999 |
+| 1371 | စစ်မျက်နှာ | 999999 |
+| 1372 | စစ်မြေပြင် | 999999 |
+| 1373 | စစ်ဝါဒ | 999999 |
+| 1374 | စစ်သင်္ဘော | 999999 |
+| 1375 | စစ်သည် | 999999 |
+| 1376 | စစ်သမီး | 999999 |
+| 1377 | စစ်သား | 999999 |
+| 1378 | စစ်အာဏာရှင်ဝါဒ | 999999 |
+| 1379 | စစ်အုပ်ချုပ်ရေးအမိန့် | 999999 |
+| 1380 | စစ်အေး | 999999 |
+| 1381 | စစ်အေးတိုက်ပွဲ | 999999 |
+| 1382 | စဉ့် | 999999 |
+| 1383 | စဉ့်အိုး | 999999 |
+| 1384 | စဉ်း | 999999 |
+| 1385 | စဉ်းစဉ်းစားစား | 999999 |
+| 1386 | စဉ်းစား | 999999 |
+| 1387 | စဉ်းလဲ | 999999 |
+| 1388 | စဉ်းဝါး | 999999 |
+| 1389 | စည့် | 999999 |
+| 1390 | စည်ကား | 999999 |
+| 1391 | စည်ပိုင်း | 999999 |
+| 1392 | စည်ဖောင်း | 999999 |
+| 1393 | စည်သူ | 999999 |
+| 1394 | စည်သွတ် | 999999 |
+| 1395 | စည်း | 999999 |
+| 1396 | စည်းကမ်း | 999999 |
+| 1397 | စည်းပုံ | 999999 |
+| 1398 | စည်းလုံး | 999999 |
+| 1399 | စည်းလုံးညီညွတ်မှု | 999999 |
+| 1400 | စတင် | 999999 |
+| 1401 | စတစ်ကာ | 999999 |
+| 1402 | စတိတ်ရှိုး | 999999 |
+| 1403 | စတိုး | 999999 |
+| 1404 | စတိုးဆိုင် | 999999 |
+| 1405 | စတီရီယို | 999999 |
+| 1406 | စတီရီယိုတေးစီးရီး | 999999 |
+| 1407 | စတုဂံ | 999999 |
+| 1408 | စတုတ္ထ | 999999 |
+| 1409 | စတုဒိသာ | 999999 |
+| 1410 | စတုမဟာရာဇ် | 999999 |
+| 1411 | စတုရန်း | 999999 |
+| 1412 | စတေဒီယံ | 999999 |
+| 1413 | စတော်ဘယ်ရီ | 999999 |
+| 1414 | စနစ် | 999999 |
+| 1415 | စနိုက်ကျော် | 999999 |
+| 1416 | စနေ | 999999 |
+| 1417 | စနေဂြိုဟ် | 999999 |
+| 1418 | စန္ဒရား | 999999 |
+| 1419 | စန္ဒာ | 999999 |
+| 1420 | စန္ဒီ | 999999 |
+| 1421 | စန္ဒြမာသ | 999999 |
+| 1422 | စန္ဒြာ | 999999 |
+| 1423 | စန်း | 999999 |
+| 1424 | စပယ်ရာ | 999999 |
+| 1425 | စပါး | 999999 |
+| 1426 | စပါးကျီ | 999999 |
+| 1427 | စပါးလင် | 999999 |
+| 1428 | စပိန် | 999999 |
+| 1429 | စပ်စု | 999999 |
+| 1430 | စပ်သီး | 999999 |
+| 1431 | စပျစ် | 999999 |
+| 1432 | စပျစ်စေ့ဆီ | 999999 |
+| 1433 | စပျစ်သီး | 999999 |
+| 1434 | စပွတ်နစ် | 999999 |
+| 1435 | စမတ်ကျ | 999999 |
+| 1436 | စမုန် | 999999 |
+| 1437 | စမုန်စပါး | 999999 |
+| 1438 | စမုန်နက် | 999999 |
+| 1439 | စမုန်ဖြူ | 999999 |
+| 1440 | စမူဆာ | 999999 |
+| 1441 | စမူဆာသုပ် | 999999 |
+| 1442 | စမ်း | 999999 |
+| 1443 | စမ်းချောင်း | 999999 |
+| 1444 | စမ်းသပ် | 999999 |
+| 1445 | စမြိတ် | 999999 |
+| 1446 | စရန် | 999999 |
+| 1447 | စရာ | 999999 |
+| 1448 | စရိတ် | 999999 |
+| 1449 | စရိုက် | 999999 |
+| 1450 | စလုံး | 999999 |
+| 1451 | စလွယ် | 999999 |
+| 1452 | စသည် | 999999 |
+| 1453 | စအို | 999999 |
+| 1454 | စာ | 999999 |
+| 1455 | စာကိုယ် | 999999 |
+| 1456 | စာကျက် | 999999 |
+| 1457 | စာကြည့် | 999999 |
+| 1458 | စာကြည့်တိုက် | 999999 |
+| 1459 | စာကြည့်တိုက်မှူး | 999999 |
+| 1460 | စာကြမ်း | 999999 |
+| 1461 | စာကြမ်းပိုး | 999999 |
+| 1462 | စာကြီးပေကြီး | 999999 |
+| 1463 | စာကြောင်း | 999999 |
+| 1464 | စာချန်မှတ် | 999999 |
+| 1465 | စာချုပ် | 999999 |
+| 1466 | စာစကား | 999999 |
+| 1467 | စာစီစာကုံး | 999999 |
+| 1468 | စာစောင် | 999999 |
+| 1469 | စာဆို | 999999 |
+| 1470 | စာတည်း | 999999 |
+| 1471 | စာတည်းမှူး | 999999 |
+| 1472 | စာတန်း | 999999 |
+| 1473 | စာတမ်း | 999999 |
+| 1474 | စာတမ်းငယ် | 999999 |
+| 1475 | စာတိုက် | 999999 |
+| 1476 | စာတိုက်သင်္ကေတ | 999999 |
+| 1477 | စာတိုက်သေတ္တာ | 999999 |
+| 1478 | စာနယ်ဇင်း | 999999 |
+| 1479 | စာနယ်ဇင်းကိုယ်စားလှယ် | 999999 |
+| 1480 | စာပို့ | 999999 |
+| 1481 | စာပို့လုလင် | 999999 |
+| 1482 | စာပုံး | 999999 |
+| 1483 | စာပေ | 999999 |
+| 1484 | စာဖတ် | 999999 |
+| 1485 | စာဖတ်ခန်း | 999999 |
+| 1486 | စာမရီ | 999999 |
+| 1487 | စာမေးပွဲ | 999999 |
+| 1488 | စာမျက်နှာ | 999999 |
+| 1489 | စာမွဲ | 999999 |
+| 1490 | စာရင်း | 999999 |
+| 1491 | စာရင်းကိုင် | 999999 |
+| 1492 | စာရင်းကိုင်ပညာ | 999999 |
+| 1493 | စာရင်းပိတ် | 999999 |
+| 1494 | စာရင်းအင်း | 999999 |
+| 1495 | စာရင်းအင်းပညာ | 999999 |
+| 1496 | စာရေး | 999999 |
+| 1497 | စာရေးဆရာ | 999999 |
+| 1498 | စာရွက် | 999999 |
+| 1499 | စာရွက်စာတမ်း | 999999 |
+| 1500 | စာလုံး | 999999 |
+| 1501 | စာလုံးပေါင်း | 999999 |
+| 1502 | စာလုံးပေါင်းသတ်ပုံ | 999999 |
+| 1503 | စာသင် | 999999 |
+| 1504 | စာသင်ကျောင်း | 999999 |
+| 1505 | စာသင်ခန်း | 999999 |
+| 1506 | စာသား | 999999 |
+| 1507 | စာအိတ် | 999999 |
+| 1508 | စာအုပ် | 999999 |
+| 1509 | စာအုပ်ဆိုင် | 999999 |
+| 1510 | စား | 999999 |
+| 1511 | စားကျက် | 999999 |
+| 1512 | စားချဉ့်ပြန် | 999999 |
+| 1513 | စားစရာ | 999999 |
+| 1514 | စားတော်ခေါ် | 999999 |
+| 1515 | စားတော်ဆက် | 999999 |
+| 1516 | စားတော်ပဲ | 999999 |
+| 1517 | စားပြီးပြီလား | 999999 |
+| 1518 | စားပွဲ | 999999 |
+| 1519 | စားပွဲတင်တင်းနစ် | 999999 |
+| 1520 | စားပွဲထိုး | 999999 |
+| 1521 | စားဖို | 999999 |
+| 1522 | စားဖိုဆောင် | 999999 |
+| 1523 | စားဖိုမှူး | 999999 |
+| 1524 | စားမြုံ့ပြန် | 999999 |
+| 1525 | စားလဒ် | 999999 |
+| 1526 | စားဝတ်နေရေး | 999999 |
+| 1527 | စားသုံးသူ | 999999 |
+| 1528 | စားသုံးသူသမဝါယမ | 999999 |
+| 1529 | စားသောက်ဆိုင် | 999999 |
+| 1530 | စားအုန်းဆီ | 999999 |
+| 1531 | စိတ္တဇ | 999999 |
+| 1532 | စိတ္တဇနာ | 999999 |
+| 1533 | စိတ္တဇပန်းချီ | 999999 |
+| 1534 | စိတ္တဇရောဂါ | 999999 |
+| 1535 | စိတ္တဗေဒ | 999999 |
+| 1536 | စိတ်ကူး | 999999 |
+| 1537 | စိတ်ကူးဉာဏ် | 999999 |
+| 1538 | စိတ်ကောက် | 999999 |
+| 1539 | စိတ်ကောင်း | 999999 |
+| 1540 | စိတ်ကျန်းမာရေး | 999999 |
+| 1541 | စိတ်ကြီး | 999999 |
+| 1542 | စိတ်ချ | 999999 |
+| 1543 | စိတ်ဆိုး | 999999 |
+| 1544 | စိတ်ထက်သန် | 999999 |
+| 1545 | စိတ်ဓာတ် | 999999 |
+| 1546 | စိတ်နာ | 999999 |
+| 1547 | စိတ်ပညာ | 999999 |
+| 1548 | စိတ်ပူ | 999999 |
+| 1549 | စိတ်ပျက် | 999999 |
+| 1550 | စိတ်ပြေလက်ပျောက် | 999999 |
+| 1551 | စိတ်မနှံ့ | 999999 |
+| 1552 | စိတ်မြန်လက်မြန် | 999999 |
+| 1553 | စိတ်မှတ် | 999999 |
+| 1554 | စိတ်ရောဂါ | 999999 |
+| 1555 | စိတ်ရှည် | 999999 |
+| 1556 | စိတ်ရှိ | 999999 |
+| 1557 | စိတ်ရှုပ် | 999999 |
+| 1558 | စိတ်ဝင်စား | 999999 |
+| 1559 | စိတ်အေး | 999999 |
+| 1560 | စိန် | 999999 |
+| 1561 | စိန်တစ်လုံး | 999999 |
+| 1562 | စိန်ပန်း | 999999 |
+| 1563 | စိန်ဖြူ | 999999 |
+| 1564 | စိပ်ပုတီး | 999999 |
+| 1565 | စိမ်းကား | 999999 |
+| 1566 | စိမ်းစားဥ | 999999 |
+| 1567 | စိုက်ခင်း | 999999 |
+| 1568 | စိုက်စိုက်စိုက်စိုက် | 999999 |
+| 1569 | စိုက်ပျိုးရေး | 999999 |
+| 1570 | စိုင်ပြင် | 999999 |
+| 1571 | စိုစွတ် | 999999 |
+| 1572 | စိုထိုင်း | 999999 |
+| 1573 | စိုပြည် | 999999 |
+| 1574 | စိုး | 999999 |
+| 1575 | စီစဉ် | 999999 |
+| 1576 | စီတင်း | 999999 |
+| 1577 | စီဒီ | 999999 |
+| 1578 | စီလုံ | 999999 |
+| 1579 | စီလုံတီး | 999999 |
+| 1580 | စီးကရက် | 999999 |
+| 1581 | စီးကလိပ် | 999999 |
+| 1582 | စီးနင်း | 999999 |
+| 1583 | စီးနိတ် | 999999 |
+| 1584 | စီးပွား | 999999 |
+| 1585 | စီးပွားပျက် | 999999 |
+| 1586 | စီးပွားရေး | 999999 |
+| 1587 | စီးပွားရေးလုပ်ငန်း | 999999 |
+| 1588 | စီးပွားရေးသမား | 999999 |
+| 1589 | စီးရီး | 999999 |
+| 1590 | စုက္ကတေး | 999999 |
+| 1591 | စုစည်း | 999999 |
+| 1592 | စုစုပေါင်း | 999999 |
+| 1593 | စုဏ္ဏိယ | 999999 |
+| 1594 | စုပေါင်း | 999999 |
+| 1595 | စုပ်စုပ် | 999999 |
+| 1596 | စုလျား | 999999 |
+| 1597 | စုလျားရစ်ပတ် | 999999 |
+| 1598 | စုံစမ်း | 999999 |
+| 1599 | စုံထောက် | 999999 |
+| 1600 | စုံဖက် | 999999 |
+| 1601 | စူကာနီ | 999999 |
+| 1602 | စူပါမားကတ် | 999999 |
+| 1603 | စူးစမ်း | 999999 |
+| 1604 | စူးစိုက် | 999999 |
+| 1605 | စူးစူး | 999999 |
+| 1606 | စေ | 999999 |
+| 1607 | စေတနာ | 999999 |
+| 1608 | စေတနာ ဝေဒနာဖြစ် | 999999 |
+| 1609 | စေတနာရှင် | 999999 |
+| 1610 | စေတီ | 999999 |
+| 1611 | စော | 999999 |
+| 1612 | စောက် | 999999 |
+| 1613 | စောင့် | 999999 |
+| 1614 | စောင့်ရှောက် | 999999 |
+| 1615 | စောင့်သိ | 999999 |
+| 1616 | စောင်း | 999999 |
+| 1617 | စောင်းကောက် | 999999 |
+| 1618 | စောင်းတန်း | 999999 |
+| 1619 | စောင်းလျား | 999999 |
+| 1620 | စောစလာ | 999999 |
+| 1621 | စောစော | 999999 |
+| 1622 | စောပြာ | 999999 |
+| 1623 | စောဥမ္မာ | 999999 |
+| 1624 | စော်ကား | 999999 |
+| 1625 | စော်ဘွား | 999999 |
+| 1626 | စေ့စပ် | 999999 |
+| 1627 | စေ့စပ်ကြောင်းလမ်း | 999999 |
+| 1628 | စေ့စပ်ကြောင်းလမ်းခြင်း | 999999 |
+| 1629 | စေ့စပ်ရေး | 999999 |
+| 1630 | စေး | 999999 |
+| 1631 | စံပယ် | 999999 |
+| 1632 | စံပါ | 999999 |
+| 1633 | စျေး | 999999 |
+| 1634 | စျေးဝယ် | 999999 |
+| 1635 | စွတ်ကပါစိနံပါစိ | 999999 |
+| 1636 | စွတ်စို | 999999 |
+| 1637 | စွတ်စွတ်နာ | 999999 |
+| 1638 | စွတ်ဖါး | 999999 |
+| 1639 | စွန့်စား | 999999 |
+| 1640 | စွန်ကုပ် | 999999 |
+| 1641 | စွပ်ပြုတ် | 999999 |
+| 1642 | စွမ်းအင် | 999999 |
+| 1643 | စွယ် | 999999 |
+| 1644 | စွယ်စုံ | 999999 |
+| 1645 | စွယ်စုံကျမ်း | 999999 |
+| 1646 | စွေ့စွေ့ | 999999 |
+| 1647 | စွဲမက် | 999999 |
+| 1648 | ဆက္ကဂံ | 999999 |
+| 1649 | ဆက်စပ် | 999999 |
+| 1650 | ဆက်ဆံ | 999999 |
+| 1651 | ဆက်ဆံရေး | 999999 |
+| 1652 | ဆက်တိုက် | 999999 |
+| 1653 | ဆက်သ | 999999 |
+| 1654 | ဆက်သွယ် | 999999 |
+| 1655 | ဆက်သွယ်ရေး | 999999 |
+| 1656 | ဆင့် | 999999 |
+| 1657 | ဆင့်ကဲဖြစ်စဉ် | 999999 |
+| 1658 | ဆင်ခေါင်းပဲ | 999999 |
+| 1659 | ဆင်ခြင် | 999999 |
+| 1660 | ဆင်ခြေထောက်ရောဂါ | 999999 |
+| 1661 | ဆင်ခြေဖုံး | 999999 |
+| 1662 | ဆင်စွယ် | 999999 |
+| 1663 | ဆင်ဆာ | 999999 |
+| 1664 | ဆင်တာရာ | 999999 |
+| 1665 | ဆင်တူ | 999999 |
+| 1666 | ဆင်ပိုး | 999999 |
+| 1667 | ဆင်ဖိုနီ | 999999 |
+| 1668 | ဆင်ဝင် | 999999 |
+| 1669 | ဆင်အံ | 999999 |
+| 1670 | ဆင်း | 999999 |
+| 1671 | ဆင်းတု | 999999 |
+| 1672 | ဆင်းရဲ | 999999 |
+| 1673 | ဆင်းရဲခြင်း | 999999 |
+| 1674 | ဆစ် | 999999 |
+| 1675 | ဆစ်ဒနီ | 999999 |
+| 1676 | ဆဋ္ဌဂံ | 999999 |
+| 1677 | ဆဋ္ဌမ | 999999 |
+| 1678 | ဆဋ္ဌမအာရုံ | 999999 |
+| 1679 | ဆတ္တာသည် | 999999 |
+| 1680 | ဆတ် | 999999 |
+| 1681 | ဆတ်သား | 999999 |
+| 1682 | ဆန့် | 999999 |
+| 1683 | ဆန့်ကျင် | 999999 |
+| 1684 | ဆန့်ကျင်ဘက် | 999999 |
+| 1685 | ဆန္ဒ | 999999 |
+| 1686 | ဆန္ဒခံယူပွဲ | 999999 |
+| 1687 | ဆန္ဒပြ | 999999 |
+| 1688 | ဆန္ဒပြပွဲ | 999999 |
+| 1689 | ဆန်ကုန်မြေလေး | 999999 |
+| 1690 | ဆန်ကွဲ | 999999 |
+| 1691 | ဆန်ခါ | 999999 |
+| 1692 | ဆန်စက် | 999999 |
+| 1693 | ဆန်ညှာ | 999999 |
+| 1694 | ဆန်တာကလော့စ် | 999999 |
+| 1695 | ဆန်နာရာ | 999999 |
+| 1696 | ဆန်နှစ် | 999999 |
+| 1697 | ဆန်ပြား | 999999 |
+| 1698 | ဆန်ပြုတ် | 999999 |
+| 1699 | ဆန်ဖရန်စစ္စကို | 999999 |
+| 1700 | ဆန်ဖျား | 999999 |
+| 1701 | ဆန်မာရီနို | 999999 |
+| 1702 | ဆန်မှုန့် | 999999 |
+| 1703 | ဆန်ရင်း | 999999 |
+| 1704 | ဆန်လတ် | 999999 |
+| 1705 | ဆန်း | 999999 |
+| 1706 | ဆန်းဒဝစ် | 999999 |
+| 1707 | ဆနွင်းမကင်း | 999999 |
+| 1708 | ဆပ္ပတ် | 999999 |
+| 1709 | ဆပ် | 999999 |
+| 1710 | ဆပ်ကပ် | 999999 |
+| 1711 | ဆပ်ပြာ | 999999 |
+| 1712 | ဆပ်သွားဖူး | 999999 |
+| 1713 | ဆယ့်ကိုး | 999999 |
+| 1714 | ဆယ့်ခုနှစ် | 999999 |
+| 1715 | ဆယ့်ခြောက် | 999999 |
+| 1716 | ဆယ့်ငါး | 999999 |
+| 1717 | ဆယ့်တစ် | 999999 |
+| 1718 | ဆယ့်တစ်လ | 999999 |
+| 1719 | ဆယ့်နှစ် | 999999 |
+| 1720 | ဆယ့်နှစ်ရာသီ | 999999 |
+| 1721 | ဆယ့်နှစ်လ | 999999 |
+| 1722 | ဆယ့်ရှစ် | 999999 |
+| 1723 | ဆယ့်လေး | 999999 |
+| 1724 | ဆယ့်သုံး | 999999 |
+| 1725 | ဆယ် | 999999 |
+| 1726 | ဆယ်ကျော်သက် | 999999 |
+| 1727 | ဆယ်စုနှစ် | 999999 |
+| 1728 | ဆယ်လ | 999999 |
+| 1729 | ဆရာ | 999999 |
+| 1730 | ဆရာတော် | 999999 |
+| 1731 | ဆရာမ | 999999 |
+| 1732 | ဆရာမပြ နည်းမကျ | 999999 |
+| 1733 | ဆရာများ သားသေ | 999999 |
+| 1734 | ဆရာလေး | 999999 |
+| 1735 | ဆရာဝန် | 999999 |
+| 1736 | ဆရာသမား | 999999 |
+| 1737 | ဆလင် | 999999 |
+| 1738 | ဆလင်ဒါ | 999999 |
+| 1739 | ဆလတ် | 999999 |
+| 1740 | ဆလဗ | 999999 |
+| 1741 | ဆလိမ် | 999999 |
+| 1742 | ဆလိုင်း | 999999 |
+| 1743 | ဆလိုဗားကီးယား | 999999 |
+| 1744 | ဆလိုဗေးနီးယား | 999999 |
+| 1745 | ဆလံ | 999999 |
+| 1746 | ဆာ | 999999 |
+| 1747 | ဆာဂျင် | 999999 |
+| 1748 | ဆာဗူးသီး | 999999 |
+| 1749 | ဆာဘူးသီး | 999999 |
+| 1750 | ဆာမူရိုင်း | 999999 |
+| 1751 | ဆာယာ | 999999 |
+| 1752 | ဆာရာယေဗို | 999999 |
+| 1753 | ဆာရီ | 999999 |
+| 1754 | ဆာရှိမိ | 999999 |
+| 1755 | ဆာလဖာ | 999999 |
+| 1756 | ဆား | 999999 |
+| 1757 | ဆားကျင်း | 999999 |
+| 1758 | ဆားကြက်ဥ | 999999 |
+| 1759 | ဆားစိမ် | 999999 |
+| 1760 | ဆားဘီးယား | 999999 |
+| 1761 | ဆားဘဲဥ | 999999 |
+| 1762 | ဆားရည် | 999999 |
+| 1763 | ဆိတ်ကုလား | 999999 |
+| 1764 | ဆိတ်ချေး | 999999 |
+| 1765 | ဆိတ်ထီး | 999999 |
+| 1766 | ဆိတ်မ | 999999 |
+| 1767 | ဆိပ်ကမ်း | 999999 |
+| 1768 | ဆိမ့် | 999999 |
+| 1769 | ဆိုကရေးတီး | 999999 |
+| 1770 | ဆိုက်ကား | 999999 |
+| 1771 | ဆိုက်ပရပ်စ် | 999999 |
+| 1772 | ဆိုက်ဘေးရီးယား | 999999 |
+| 1773 | ဆိုက်ရောက် | 999999 |
+| 1774 | ဆိုင်ရာ | 999999 |
+| 1775 | ဆိုင်ရှင် | 999999 |
+| 1776 | ဆိုင်းဆင့် | 999999 |
+| 1777 | ဆိုင်းထိုး | 999999 |
+| 1778 | ဆိုင်းဘုတ် | 999999 |
+| 1779 | ဆိုင်းမဆင့်ဗုံမဆင့် | 999999 |
+| 1780 | ဆိုင်းဝိုင်း | 999999 |
+| 1781 | ဆိုဆုံးမ | 999999 |
+| 1782 | ဆိုတော်မူ | 999999 |
+| 1783 | ဆိုထုံး | 999999 |
+| 1784 | ဆိုဒီယမ် | 999999 |
+| 1785 | ဆိုဖာ | 999999 |
+| 1786 | ဆိုဖီယာ | 999999 |
+| 1787 | ဆိုဗီယက် | 999999 |
+| 1788 | ဆိုဗီယက်ယူနီယန် | 999999 |
+| 1789 | ဆိုမာလီယာ | 999999 |
+| 1790 | ဆိုမြည် | 999999 |
+| 1791 | ဆိုရိုးစကား | 999999 |
+| 1792 | ဆိုရှယ်လစ်ဝါဒ | 999999 |
+| 1793 | ဆိုလျှင် | 999999 |
+| 1794 | ဆိုး | 999999 |
+| 1795 | ဆိုးကျိုး | 999999 |
+| 1796 | ဆိုးဆေး | 999999 |
+| 1797 | ဆီချက် | 999999 |
+| 1798 | ဆီချက်ခေါက်ဆွဲ | 999999 |
+| 1799 | ဆီထမင်း | 999999 |
+| 1800 | ဆီနိတ် | 999999 |
+| 1801 | ဆီနီဂေါ | 999999 |
+| 1802 | ဆီပြန် | 999999 |
+| 1803 | ဆီမီကွန်ဒက်တာ | 999999 |
+| 1804 | ဆီမီး | 999999 |
+| 1805 | ဆီမီးခွက် | 999999 |
+| 1806 | ဆီမီးတောက် | 999999 |
+| 1807 | ဆီရာလီယွန် | 999999 |
+| 1808 | ဆီသတ် | 999999 |
+| 1809 | ဆီသတ်ရွက် | 999999 |
+| 1810 | ဆီဥကြော် | 999999 |
+| 1811 | ဆီးချို | 999999 |
+| 1812 | ဆီးချုပ်ရောဂါ | 999999 |
+| 1813 | ဆီးနှင်း | 999999 |
+| 1814 | ဆီးပူညောင်းကျ | 999999 |
+| 1815 | ဆီးဖြူ | 999999 |
+| 1816 | ဆီးရီးယား | 999999 |
+| 1817 | ဆီးသွား | 999999 |
+| 1818 | ဆီးအိမ် | 999999 |
+| 1819 | ဆီးအောင့်ရောဂါ | 999999 |
+| 1820 | ဆုကြေး | 999999 |
+| 1821 | ဆုတောင်း | 999999 |
+| 1822 | ဆုပ်ကိုင် | 999999 |
+| 1823 | ဆုလာဘ် | 999999 |
+| 1824 | ဆုံးပါး | 999999 |
+| 1825 | ဆုံးဖြတ် | 999999 |
+| 1826 | ဆုံးမ | 999999 |
+| 1827 | ဆုံးရှုံး | 999999 |
+| 1828 | ဆူညံ | 999999 |
+| 1829 | ဆူဒန် | 999999 |
+| 1830 | ဆူရာနမ် | 999999 |
+| 1831 | ဆူးပုပ် | 999999 |
+| 1832 | ဆူးလေ | 999999 |
+| 1833 | ဆောက် | 999999 |
+| 1834 | ဆောက်လုပ် | 999999 |
+| 1835 | ဆောင့် | 999999 |
+| 1836 | ဆောင့်ဆွဲ | 999999 |
+| 1837 | ဆောင်တူမေးနှင့် ပရင်စီပီ | 999999 |
+| 1838 | ဆောင်တောင်း | 999999 |
+| 1839 | ဆောင်ပုဒ် | 999999 |
+| 1840 | ဆောင်ရွက် | 999999 |
+| 1841 | ဆောင်း | 999999 |
+| 1842 | ဆောင်းတွင်း | 999999 |
+| 1843 | ဆောင်းပါး | 999999 |
+| 1844 | ဆောင်းရာသီ | 999999 |
+| 1845 | ဆောင်းဦး | 999999 |
+| 1846 | ဆောင်းဦးရာသီ | 999999 |
+| 1847 | ဆောရီး | 999999 |
+| 1848 | ဆော့ | 999999 |
+| 1849 | ဆော့ဖ်ဝဲလ် | 999999 |
+| 1850 | ဆော်ဒီအာရေဗျ | 999999 |
+| 1851 | ဆေး | 999999 |
+| 1852 | ဆေးကုလားမ | 999999 |
+| 1853 | ဆေးခန်း | 999999 |
+| 1854 | ဆေးခြောက် | 999999 |
+| 1855 | ဆေးစာ | 999999 |
+| 1856 | ဆေးဆိုင် | 999999 |
+| 1857 | ဆေးတံ | 999999 |
+| 1858 | ဆေးပေါ့လိပ် | 999999 |
+| 1859 | ဆေးပြင်းလိပ် | 999999 |
+| 1860 | ဆေးဘဲဥ | 999999 |
+| 1861 | ဆေးရုံ | 999999 |
+| 1862 | ဆေးလိပ် | 999999 |
+| 1863 | ဆေးလိပ်မသောက်ရ | 999999 |
+| 1864 | ဆေးလုံး | 999999 |
+| 1865 | ဆဲဆို | 999999 |
+| 1866 | ဆံကျင် | 999999 |
+| 1867 | ဆံကျင်တာရာ | 999999 |
+| 1868 | ဆံခြည် | 999999 |
+| 1869 | ဆံတော်ချ | 999999 |
+| 1870 | ဆံပင် | 999999 |
+| 1871 | ဆံပင်ညှပ် | 999999 |
+| 1872 | ဆံပင်ညှပ်ဆိုင် | 999999 |
+| 1873 | ဆံပင်တု | 999999 |
+| 1874 | ဆံပင်ပုံစံ | 999999 |
+| 1875 | ဆွစ်ကွန်ဖက်ဒရေးရှင်း | 999999 |
+| 1876 | ဆွစ်ဇာလန် | 999999 |
+| 1877 | ဆွမ်းကပ် | 999999 |
+| 1878 | ဆွမ်းကျွေး | 999999 |
+| 1879 | ဆွမ်းဆန် | 999999 |
+| 1880 | ဆွမ်းဆန်စိမ်း | 999999 |
+| 1881 | ဆွမ်းမွှေး | 999999 |
+| 1882 | ဆွမ်းအုပ် | 999999 |
+| 1883 | ဆွယ်တာ | 999999 |
+| 1884 | ဆွာဇီလန် | 999999 |
+| 1885 | ဆွီဒင် | 999999 |
+| 1886 | ဆွေ | 999999 |
+| 1887 | ဆွေခုနစ်ဆက်မျိုးခုနစ်ဆက် | 999999 |
+| 1888 | ဆွေမျိုး | 999999 |
+| 1889 | ဆွေမျိုးတော် | 999999 |
+| 1890 | ဆွေးနွေး | 999999 |
+| 1891 | ဆွေးနွေးပွဲ | 999999 |
+| 1892 | ဆွဲကြိုး | 999999 |
+| 1893 | ဆွဲချိုင့် | 999999 |
+| 1894 | ဆွဲငင် | 999999 |
+| 1895 | ဆွဲဆွဲငင်ငင် | 999999 |
+| 1896 | ဆွဲအံ | 999999 |
+| 1897 | ဇက် | 999999 |
+| 1898 | ဇက်ခွံ့ | 999999 |
+| 1899 | ဇင့်ခ် | 999999 |
+| 1900 | ဇင်ဘာဘွေ | 999999 |
+| 1901 | ဇင်းမယ် | 999999 |
+| 1902 | ဇင်္ဂမဥစ္စာ | 999999 |
+| 1903 | ဇစ် | 999999 |
+| 1904 | ဇနကထာ | 999999 |
+| 1905 | ဇနပုဒ် | 999999 |
+| 1906 | ဇနီး | 999999 |
+| 1907 | ဇန် | 999999 |
+| 1908 | ဇန်နဝါရီ | 999999 |
+| 1909 | ဇမ္ဗုသပြေ | 999999 |
+| 1910 | ဇမ္ဗူ | 999999 |
+| 1911 | ဇမ္ဗူဒီပါ | 999999 |
+| 1912 | ဇမ္ဗူပနီ | 999999 |
+| 1913 | ဇမ်ဘီယာ | 999999 |
+| 1914 | ဇယ | 999999 |
+| 1915 | ဇယား | 999999 |
+| 1916 | ဇရပ် | 999999 |
+| 1917 | ဇရာ | 999999 |
+| 1918 | ဇလပ် | 999999 |
+| 1919 | ဇလဗေဒ | 999999 |
+| 1920 | ဇလုံ | 999999 |
+| 1921 | ဇဝေဇဝါ | 999999 |
+| 1922 | ဇာ | 999999 |
+| 1923 | ဇာဂနာ | 999999 |
+| 1924 | ဇာဂရက် | 999999 |
+| 1925 | ဇာတာ | 999999 |
+| 1926 | ဇာတိ | 999999 |
+| 1927 | ဇာတိပ္ဖိုလ် | 999999 |
+| 1928 | ဇာတိပ္ဖိုလ်စေ့ | 999999 |
+| 1929 | ဇာတိမာန် | 999999 |
+| 1930 | ဇာတိမြို့ | 999999 |
+| 1931 | ဇာတိမြေ | 999999 |
+| 1932 | ဇာတိသွေး | 999999 |
+| 1933 | ဇာတ်ကား | 999999 |
+| 1934 | ဇာတ်ကောင် | 999999 |
+| 1935 | ဇာတ်ကြီးဆယ်ဘွဲ့ | 999999 |
+| 1936 | ဇာတ်ခုံ | 999999 |
+| 1937 | ဇာတ်စင် | 999999 |
+| 1938 | ဇာတ်ဆောင် | 999999 |
+| 1939 | ဇာတ်ညွှန်း | 999999 |
+| 1940 | ဇာတ်တော် | 999999 |
+| 1941 | ဇာတ်ပွဲ | 999999 |
+| 1942 | ဇာတ်ရုပ် | 999999 |
+| 1943 | ဇာတ်ရုံ | 999999 |
+| 1944 | ဇာတ်လမ်း | 999999 |
+| 1945 | ဇာတ်ဝင် | 999999 |
+| 1946 | ဇာတ်ဝင်တေး | 999999 |
+| 1947 | ဇာတ်ဝင်သီချင်း | 999999 |
+| 1948 | ဇာနည် | 999999 |
+| 1949 | ဇာဝီ | 999999 |
+| 1950 | ဇိမ် | 999999 |
+| 1951 | ဇိမ်ကျ | 999999 |
+| 1952 | ဇိမ်ခံ | 999999 |
+| 1953 | ဇိမ်မယ် | 999999 |
+| 1954 | ဇီဇဝါ | 999999 |
+| 1955 | ဇီရာစေ့ | 999999 |
+| 1956 | ဇီဝ | 999999 |
+| 1957 | ဇီဝကမ္မဗေဒ | 999999 |
+| 1958 | ဇီဝစက် | 999999 |
+| 1959 | ဇီဝဓာတုဗေဒ | 999999 |
+| 1960 | ဇီဝဗေဒ | 999999 |
+| 1961 | ဇီး | 999999 |
+| 1962 | ဇီးလျှော | 999999 |
+| 1963 | ဇီးသီး | 999999 |
+| 1964 | ဇူလိုင် | 999999 |
+| 1965 | ဇေ | 999999 |
+| 1966 | ဇေယျ | 999999 |
+| 1967 | ဇေယျာပူရ | 999999 |
+| 1968 | ဇောင်းပေး | 999999 |
+| 1969 | ဇော်ဂျီ | 999999 |
+| 1970 | ဈ | 999999 |
+| 1971 | ဈမျဉ်းဆွဲ | 999999 |
+| 1972 | ဈာန် | 999999 |
+| 1973 | ဈာပန | 999999 |
+| 1974 | ဈေး | 999999 |
+| 1975 | ဈေးကြီး | 999999 |
+| 1976 | ဈေးကွက်စီးပွားရေး | 999999 |
+| 1977 | ဈေးချို | 999999 |
+| 1978 | ဈေးဆစ် | 999999 |
+| 1979 | ဈေးဆိုင် | 999999 |
+| 1980 | ဈေးတက် | 999999 |
+| 1981 | ဈေးနှုန်း | 999999 |
+| 1982 | ဈေးရောင်း | 999999 |
+| 1983 | ဈေးဝယ် | 999999 |
+| 1984 | ဈေးဝယ်စင်တာ | 999999 |
+| 1985 | ဈေးသည် | 999999 |
+| 1986 | ဈေးဦးပေါက် | 999999 |
+| 1987 | ဉ | 999999 |
+| 1988 | ဉာဉ် | 999999 |
+| 1989 | ဉာဏ | 999999 |
+| 1990 | ဉာဏလုပ်သား | 999999 |
+| 1991 | ဉာဏ်စမ်း | 999999 |
+| 1992 | ဉာဏ်တော် | 999999 |
+| 1993 | ဉာဏ်ပညာ | 999999 |
+| 1994 | ဉာဏ်ပူဇော်ခ | 999999 |
+| 1995 | ဉာဏ်သစ်အရေးတော်ပုံ | 999999 |
+| 1996 | ဉာတိ | 999999 |
+| 1997 | ညကလေး | 999999 |
+| 1998 | ညက် | 999999 |
+| 1999 | ညကြီး | 999999 |
+| 2000 | ညချမ်း | 999999 |
+| 2001 | ညင်း | 999999 |
+| 2002 | ညစာ | 999999 |
+| 2003 | ညစ် | 999999 |
+| 2004 | ညစ်ညမ်း | 999999 |
+| 2005 | ညစ်ညမ်းမှု | 999999 |
+| 2006 | ညစ်ထည်း | 999999 |
+| 2007 | ညစ်ပတ် | 999999 |
+| 2008 | ညဈေး | 999999 |
+| 2009 | ညဉ့် | 999999 |
+| 2010 | ညဉ့်ဦးယံ | 999999 |
+| 2011 | ညည်း | 999999 |
+| 2012 | ညည်းညည်းညူညူ | 999999 |
+| 2013 | ညည်းညူ | 999999 |
+| 2014 | ညနေ | 999999 |
+| 2015 | ညနေခင်း | 999999 |
+| 2016 | ညနေစာ | 999999 |
+| 2017 | ညလုံးပေါက် | 999999 |
+| 2018 | ညလေး | 999999 |
+| 2019 | ညသန်းခေါင် | 999999 |
+| 2020 | ညအိပ်ဝတ်စုံ | 999999 |
+| 2021 | ညာ | 999999 |
+| 2022 | ညိတ် | 999999 |
+| 2023 | ညီညာ | 999999 |
+| 2024 | ညီတူညီမျှ | 999999 |
+| 2025 | ညီနောင် | 999999 |
+| 2026 | ညီမ | 999999 |
+| 2027 | ညီမျှခြင်း | 999999 |
+| 2028 | ညီလာခံ | 999999 |
+| 2029 | ညီအစ်ကို | 999999 |
+| 2030 | ညီအစ်မ | 999999 |
+| 2031 | ညောင် | 999999 |
+| 2032 | ညောင်ကြက်ပေါင် | 999999 |
+| 2033 | ညောင်ဖြူ | 999999 |
+| 2034 | ညောင်ဗောဓိ | 999999 |
+| 2035 | ညောင်ရမ်းတိုင် | 999999 |
+| 2036 | ညောင်လေးပင် | 999999 |
+| 2037 | ညောင်း | 999999 |
+| 2038 | ညောင်းကျရောဂါ | 999999 |
+| 2039 | ညောင်းညာ | 999999 |
+| 2040 | ညေး | 999999 |
+| 2041 | ညံစာစာ | 999999 |
+| 2042 | ညွန့်ပေါင်း | 999999 |
+| 2043 | ညှပ်ဖိနပ် | 999999 |
+| 2044 | ညှာတာ | 999999 |
+| 2045 | ညှိုး | 999999 |
+| 2046 | ညှော် | 999999 |
+| 2047 | ဋ | 999999 |
+| 2048 | ဋသန်လျင်းချိတ် | 999999 |
+| 2049 | ဌ | 999999 |
+| 2050 | ဌဝမ်းဘဲ | 999999 |
+| 2051 | ဌာန | 999999 |
+| 2052 | ဌာနေ | 999999 |
+| 2053 | ဌာပနာ | 999999 |
+| 2054 | ဌေး | 999999 |
+| 2055 | ဍ | 999999 |
+| 2056 | ဍရင်ကောက် | 999999 |
+| 2057 | ဎ | 999999 |
+| 2058 | ဎရေမှုတ် | 999999 |
+| 2059 | ဏကြီး | 999999 |
+| 2060 | တကာ | 999999 |
+| 2061 | တက္ကစီ | 999999 |
+| 2062 | တက္ကဗေဒ | 999999 |
+| 2063 | တက္ကသိုလ် | 999999 |
+| 2064 | တက် | 999999 |
+| 2065 | တက်တက်မ | 999999 |
+| 2066 | တချို့ | 999999 |
+| 2067 | တခြား | 999999 |
+| 2068 | တင့် | 999999 |
+| 2069 | တင့်ကား | 999999 |
+| 2070 | တင့်တယ် | 999999 |
+| 2071 | တင့်ရည်း | 999999 |
+| 2072 | တင်ကူး | 999999 |
+| 2073 | တင်စီး | 999999 |
+| 2074 | တင်တောင်း | 999999 |
+| 2075 | တင်ဒါ | 999999 |
+| 2076 | တင်ပါ့ဘုရား | 999999 |
+| 2077 | တင်ပြ | 999999 |
+| 2078 | တင်း | 999999 |
+| 2079 | တင်းကျမ်းပြည့် | 999999 |
+| 2080 | တင်းတင်း | 999999 |
+| 2081 | တင်းထိမ် | 999999 |
+| 2082 | တင်းနစ် | 999999 |
+| 2083 | တင်းပြည့်ကျပ်ပြည့် | 999999 |
+| 2084 | တစပြင် | 999999 |
+| 2085 | တစောင်း | 999999 |
+| 2086 | တစ္ဆေ | 999999 |
+| 2087 | တစ်ခန်းရပ်ပြဇာတ် | 999999 |
+| 2088 | တစ်ခါ | 999999 |
+| 2089 | တစ်ခါတစ်လေ | 999999 |
+| 2090 | တစ်ခုခု | 999999 |
+| 2091 | တစ်ခုလပ် | 999999 |
+| 2092 | တစ်ချက်ခုတ် နှစ်ချက်ပြတ် | 999999 |
+| 2093 | တစ်ချောင်းငင် | 999999 |
+| 2094 | တစ်ချောင်းပုဒ် | 999999 |
+| 2095 | တစ်စိတ်တစ်ဒေသ | 999999 |
+| 2096 | တစ်စုံ | 999999 |
+| 2097 | တစ်စုံတစ်ခု | 999999 |
+| 2098 | တစ်စုံတစ်ယောက် | 999999 |
+| 2099 | တစ်စုံတစ်ရာ | 999999 |
+| 2100 | တစ်စုံတစ်ဦး | 999999 |
+| 2101 | တစ်ဆင့် | 999999 |
+| 2102 | တစ်ဆင့်စကား | 999999 |
+| 2103 | တစ်ဆယ် | 999999 |
+| 2104 | တစ်ထောင် | 999999 |
+| 2105 | တစ်နည်း | 999999 |
+| 2106 | တစ်နည်းတစ်ဖုံ | 999999 |
+| 2107 | တစ်နေကုန် | 999999 |
+| 2108 | တစ်ပင်တိုင် | 999999 |
+| 2109 | တစ်ပင်တိုင်မင်းသမီး | 999999 |
+| 2110 | တစ်ပတ် | 999999 |
+| 2111 | တစ်ဖက်လှည့် | 999999 |
+| 2112 | တစ်ယောက်တည်း | 999999 |
+| 2113 | တစ်ယောက်ယောက် | 999999 |
+| 2114 | တစ်ရာ | 999999 |
+| 2115 | တစ်လ | 999999 |
+| 2116 | တစ်လျှောက် | 999999 |
+| 2117 | တစ်ဝန်း | 999999 |
+| 2118 | တစ်သက် | 999999 |
+| 2119 | တစ်သဝေမတိမ်း | 999999 |
+| 2120 | တဆယ် | 999999 |
+| 2121 | တဆေး | 999999 |
+| 2122 | တညင်း | 999999 |
+| 2123 | တညင်းသီး | 999999 |
+| 2124 | တည့် | 999999 |
+| 2125 | တည့်တည့် | 999999 |
+| 2126 | တည်ကြည် | 999999 |
+| 2127 | တည်ခင်း | 999999 |
+| 2128 | တည်ဆောက် | 999999 |
+| 2129 | တည်တည်ကြည်ကြည် | 999999 |
+| 2130 | တည်တံ့ | 999999 |
+| 2131 | တည်ထောင် | 999999 |
+| 2132 | တည်ရှိ | 999999 |
+| 2133 | တည်လည် | 999999 |
+| 2134 | တည်း | 999999 |
+| 2135 | တည်းခိုခန်း | 999999 |
+| 2136 | တည်းဖြတ် | 999999 |
+| 2137 | တဏှင်္ကရာ | 999999 |
+| 2138 | တဏှင်္ကရာဘုရား | 999999 |
+| 2139 | တဏှာ | 999999 |
+| 2140 | တတိယ | 999999 |
+| 2141 | တတိယနေရာလုပွဲ | 999999 |
+| 2142 | တတိယလုပွဲ | 999999 |
+| 2143 | တတ်နိုင် | 999999 |
+| 2144 | တနင်္ဂနွေ | 999999 |
+| 2145 | တနင်္လာ | 999999 |
+| 2146 | တနင်္သာရီ | 999999 |
+| 2147 | တန်ခိုး | 999999 |
+| 2148 | တန်ခိုးရှင် | 999999 |
+| 2149 | တန်ဆာ | 999999 |
+| 2150 | တန်ဆောင် | 999999 |
+| 2151 | တန်ဆောင်မုန်း | 999999 |
+| 2152 | တန်ဇေးနီးယား | 999999 |
+| 2153 | တန်ရင်ဆေး လွန်ရင်ဘေး | 999999 |
+| 2154 | တန်း | 999999 |
+| 2155 | တန်းလန်း | 999999 |
+| 2156 | တပည့် | 999999 |
+| 2157 | တပည့်တော် | 999999 |
+| 2158 | တပည့်တော်မ | 999999 |
+| 2159 | တပိုင်းလျှပ်ကူး | 999999 |
+| 2160 | တပို့တွဲ | 999999 |
+| 2161 | တပေါင်း | 999999 |
+| 2162 | တပေါင်းလပြည့်နေ့ | 999999 |
+| 2163 | တပ်ကြပ် | 999999 |
+| 2164 | တပ်ကြပ်ကြီး | 999999 |
+| 2165 | တပ်ခွဲတပ်ကြပ်ကြီး | 999999 |
+| 2166 | တပ်စု | 999999 |
+| 2167 | တပ်တပ်အပ်အပ် | 999999 |
+| 2168 | တပ်ပြေး | 999999 |
+| 2169 | တပ်မ | 999999 |
+| 2170 | တပ်မတော် | 999999 |
+| 2171 | တပ်မတော်နေ့ | 999999 |
+| 2172 | တပ်မဟာ | 999999 |
+| 2173 | တပ်မှူး | 999999 |
+| 2174 | တပ်ရင်း | 999999 |
+| 2175 | တပ်သား | 999999 |
+| 2176 | တပ်အပ် | 999999 |
+| 2177 | တဖြည်းဖြည်း | 999999 |
+| 2178 | တဘက် | 999999 |
+| 2179 | တဘီလစ်ဆီ | 999999 |
+| 2180 | တဘောင် | 999999 |
+| 2181 | တမန် | 999999 |
+| 2182 | တမန်တော် | 999999 |
+| 2183 | တမလန်း | 999999 |
+| 2184 | တမာ | 999999 |
+| 2185 | တမ္ပဒီပ | 999999 |
+| 2186 | တမ်း | 999999 |
+| 2187 | တမ်းတ | 999999 |
+| 2188 | တယော | 999999 |
+| 2189 | တယ်လင်း | 999999 |
+| 2190 | တယ်လီဖုန်း | 999999 |
+| 2191 | တယ်လီဗီးရှင်း | 999999 |
+| 2192 | တရ | 999999 |
+| 2193 | တရဖျား | 999999 |
+| 2194 | တရား | 999999 |
+| 2195 | တရားခံ | 999999 |
+| 2196 | တရားခွင် | 999999 |
+| 2197 | တရားစွဲ | 999999 |
+| 2198 | တရားပွဲ | 999999 |
+| 2199 | တရားမျှတ | 999999 |
+| 2200 | တရားမျှတမှု | 999999 |
+| 2201 | တရားရုံး | 999999 |
+| 2202 | တရားလို | 999999 |
+| 2203 | တရားလွှတ်တော် | 999999 |
+| 2204 | တရားလွှတ်တော်ချုပ် | 999999 |
+| 2205 | တရားသူကြီး | 999999 |
+| 2206 | တရားဟော | 999999 |
+| 2207 | တရိုင်ယန်ဂယ် | 999999 |
+| 2208 | တရုတ် | 999999 |
+| 2209 | တရုတ်ကတ် | 999999 |
+| 2210 | တရုတ်စံကား | 999999 |
+| 2211 | တရုတ်ဆီးသီး | 999999 |
+| 2212 | တရုတ်နံနံ | 999999 |
+| 2213 | တရုတ်နှင်းသီး | 999999 |
+| 2214 | တရုတ်မဆလာ | 999999 |
+| 2215 | တရုပ် | 999999 |
+| 2216 | တရှကင့် | 999999 |
+| 2217 | တလည်း | 999999 |
+| 2218 | တလိုင်း | 999999 |
+| 2219 | တလူလူ | 999999 |
+| 2220 | တလွဲ | 999999 |
+| 2221 | တဝမ်းပူ | 999999 |
+| 2222 | တအား | 999999 |
+| 2223 | တာ | 999999 |
+| 2224 | တာချီလိတ် | 999999 |
+| 2225 | တာဂျစ်ကစ္စတန် | 999999 |
+| 2226 | တာမွေ | 999999 |
+| 2227 | တာယာ | 999999 |
+| 2228 | တာရာ | 999999 |
+| 2229 | တာလုဇ | 999999 |
+| 2230 | တာဝတိံသာ | 999999 |
+| 2231 | တာဝန် | 999999 |
+| 2232 | တာဝန်ခံအဖွဲ့ | 999999 |
+| 2233 | တာ့ခ်မင်နစ္စတန် | 999999 |
+| 2234 | တာ့တာ | 999999 |
+| 2235 | တား | 999999 |
+| 2236 | တားမြစ် | 999999 |
+| 2237 | တိတ်တဆိတ် | 999999 |
+| 2238 | တိန်းညက် | 999999 |
+| 2239 | တိပိဋက | 999999 |
+| 2240 | တိပ်ခွေ | 999999 |
+| 2241 | တိမ် | 999999 |
+| 2242 | တိရစ္ဆာန် | 999999 |
+| 2243 | တိရစ္ဆာန်ရုံ | 999999 |
+| 2244 | တိရစ္ဆာန်ဥယျာဉ် | 999999 |
+| 2245 | တိုကင် | 999999 |
+| 2246 | တိုက်ခန်း | 999999 |
+| 2247 | တိုက်ခိုက် | 999999 |
+| 2248 | တိုက်ဆိုင် | 999999 |
+| 2249 | တိုက်တွန်း | 999999 |
+| 2250 | တိုက်ပုံ | 999999 |
+| 2251 | တိုက်ရိုက် | 999999 |
+| 2252 | တိုက်လေယာဉ် | 999999 |
+| 2253 | တိုက်အိမ် | 999999 |
+| 2254 | တိုကျို | 999999 |
+| 2255 | တိုဂို | 999999 |
+| 2256 | တိုင်ကီ | 999999 |
+| 2257 | တိုင်ပင် | 999999 |
+| 2258 | တိုင်ဖွန်း | 999999 |
+| 2259 | တိုင်းဒေသကြီး | 999999 |
+| 2260 | တိုင်းပြည် | 999999 |
+| 2261 | တိုင်းမင်းကြီး | 999999 |
+| 2262 | တိုင်းရင်းသား | 999999 |
+| 2263 | တိုင်းရေးပြည်ရေး | 999999 |
+| 2264 | တိုတိုတောင်းတောင်း | 999999 |
+| 2265 | တိုတိုထွာထွာ | 999999 |
+| 2266 | တိုတောင်း | 999999 |
+| 2267 | တိုထွာ | 999999 |
+| 2268 | တိုဖူး | 999999 |
+| 2269 | တိုရှေ | 999999 |
+| 2270 | တိုလီမိုလီ | 999999 |
+| 2271 | တိုဟူး | 999999 |
+| 2272 | တိုဟူးနွေး | 999999 |
+| 2273 | တိုဟူးသုပ် | 999999 |
+| 2274 | တို့များ | 999999 |
+| 2275 | တိုး | 999999 |
+| 2276 | တိုးတက် | 999999 |
+| 2277 | တိုးတက်ခြင်း | 999999 |
+| 2278 | တိုးတက်ရေး | 999999 |
+| 2279 | တိုးတိုး | 999999 |
+| 2280 | တိုးနရား | 999999 |
+| 2281 | တိုးလိုးတန်းလန်း | 999999 |
+| 2282 | တိဿ | 999999 |
+| 2283 | တိဿဘုရား | 999999 |
+| 2284 | တီကောင် | 999999 |
+| 2285 | တီကေ့ | 999999 |
+| 2286 | တီချယ် | 999999 |
+| 2287 | တီထွင် | 999999 |
+| 2288 | တီထွင်မှု | 999999 |
+| 2289 | တီဗီ | 999999 |
+| 2290 | တီဘီ | 999999 |
+| 2291 | တီရာနာ | 999999 |
+| 2292 | တီဟီရန် | 999999 |
+| 2293 | တီးတိုးပြော | 999999 |
+| 2294 | တီးလုံး | 999999 |
+| 2295 | တုတ်ထိုး | 999999 |
+| 2296 | တုတ်မီး | 999999 |
+| 2297 | တုန်ကင်း | 999999 |
+| 2298 | တုန်လှုပ် | 999999 |
+| 2299 | တုပ်ကွေး | 999999 |
+| 2300 | တုသိတာ | 999999 |
+| 2301 | တုံ့ပြန် | 999999 |
+| 2302 | တူညီဝတ်စုံ | 999999 |
+| 2303 | တူတူပုန်း | 999999 |
+| 2304 | တူနစ်စ် | 999999 |
+| 2305 | တူနီးရှား | 999999 |
+| 2306 | တူရကီ | 999999 |
+| 2307 | တူရိယာ | 999999 |
+| 2308 | တူးမြောင်း | 999999 |
+| 2309 | တူးရစ် | 999999 |
+| 2310 | တေ | 999999 |
+| 2311 | တေဇော | 999999 |
+| 2312 | တေသံ | 999999 |
+| 2313 | တော | 999999 |
+| 2314 | တောက် | 999999 |
+| 2315 | တောက်တိုမည်ရ | 999999 |
+| 2316 | တောက်တီးတောက်တဲ့ | 999999 |
+| 2317 | တောက်တောက်ကြော် | 999999 |
+| 2318 | တောက်တဲ့ | 999999 |
+| 2319 | တောက်ပ | 999999 |
+| 2320 | တောကြက်မောက် | 999999 |
+| 2321 | တောခွေး | 999999 |
+| 2322 | တောင် | 999999 |
+| 2323 | တောင်ကမ်းပါး | 999999 |
+| 2324 | တောင်ကိုရီးယား | 999999 |
+| 2325 | တောင်ကုန်း | 999999 |
+| 2326 | တောင်ကြား | 999999 |
+| 2327 | တောင်ကြီး | 999999 |
+| 2328 | တောင်ခြင်္သေ့ | 999999 |
+| 2329 | တောင်ခြေ | 999999 |
+| 2330 | တောင်ငူ | 999999 |
+| 2331 | တောင်ဆူဒန် | 999999 |
+| 2332 | တောင်ဇလပ် | 999999 |
+| 2333 | တောင်တန်း | 999999 |
+| 2334 | တောင်ထိပ် | 999999 |
+| 2335 | တောင်ပိုင်းသမုဒ္ဒရာ | 999999 |
+| 2336 | တောင်ပို့ | 999999 |
+| 2337 | တောင်ပြုန်းပွဲ | 999999 |
+| 2338 | တောင်ဖက်ဝန်း | 999999 |
+| 2339 | တောင်ရိုး | 999999 |
+| 2340 | တောင်ရှည်ပုဆိုး | 999999 |
+| 2341 | တောင်သလဲ | 999999 |
+| 2342 | တောင်သူ | 999999 |
+| 2343 | တောင်သူလယ်သမား | 999999 |
+| 2344 | တောင်သူလယ်သမားနေ့ | 999999 |
+| 2345 | တောင်အမေရိက | 999999 |
+| 2346 | တောင်အာဖရိက | 999999 |
+| 2347 | တောင်အာရှ | 999999 |
+| 2348 | တောင်း | 999999 |
+| 2349 | တောင်းဆို | 999999 |
+| 2350 | တောင်းဆိုချက် | 999999 |
+| 2351 | တောင်းပန် | 999999 |
+| 2352 | တောမန်ကျည်း | 999999 |
+| 2353 | တောရကျောင်း | 999999 |
+| 2354 | တောလား | 999999 |
+| 2355 | တောသား | 999999 |
+| 2356 | တောသီတင်း | 999999 |
+| 2357 | တောသူတောင်သား | 999999 |
+| 2358 | တောအုပ် | 999999 |
+| 2359 | တော်ကာလျော်ကာ | 999999 |
+| 2360 | တော်တော် | 999999 |
+| 2361 | တော်ပီဒို | 999999 |
+| 2362 | တော်ပြီ | 999999 |
+| 2363 | တော်ရိလျော်ရိ | 999999 |
+| 2364 | တော်လေးဝ | 999999 |
+| 2365 | တော်လှန် | 999999 |
+| 2366 | တော်လှန်ရေး | 999999 |
+| 2367 | တော်လှန်ရေးသမား | 999999 |
+| 2368 | တော်ဝင် | 999999 |
+| 2369 | တော်သလင်း | 999999 |
+| 2370 | တေး | 999999 |
+| 2371 | တေးစီးရီး | 999999 |
+| 2372 | တေးသံရှင် | 999999 |
+| 2373 | တေးသွား | 999999 |
+| 2374 | တဲ့တိုး | 999999 |
+| 2375 | တံခါး | 999999 |
+| 2376 | တံခါးခုံ | 999999 |
+| 2377 | တံခါးဗိုလ် | 999999 |
+| 2378 | တံခွန် | 999999 |
+| 2379 | တံခွန်တိုင် | 999999 |
+| 2380 | တံငါ | 999999 |
+| 2381 | တံငါတာရာ | 999999 |
+| 2382 | တံစဉ် | 999999 |
+| 2383 | တံစဉ်း | 999999 |
+| 2384 | တံဆိပ် | 999999 |
+| 2385 | တံဆိပ်ခေါင်း | 999999 |
+| 2386 | တံဆိပ်တုံး | 999999 |
+| 2387 | တံတား | 999999 |
+| 2388 | တံတိုင်း | 999999 |
+| 2389 | တံတောင် | 999999 |
+| 2390 | တံတွေး | 999999 |
+| 2391 | တံပိုး | 999999 |
+| 2392 | တံမြက်စည်း | 999999 |
+| 2393 | တြိ | 999999 |
+| 2394 | တြိဂံ | 999999 |
+| 2395 | တြိပူရ | 999999 |
+| 2396 | တွင်ခုံ | 999999 |
+| 2397 | တွတ်တီးတွတ်တာပြော | 999999 |
+| 2398 | တွန်းတွန်းထိုးထိုး | 999999 |
+| 2399 | တွန်းထိုး | 999999 |
+| 2400 | တွားသွားကောင် | 999999 |
+| 2401 | တွေ့ဆုံ | 999999 |
+| 2402 | တွေ့ဆုံဆွေးနွေး | 999999 |
+| 2403 | တွေ့ရတာ ဝမ်းသာပါတယ် | 999999 |
+| 2404 | တွေးတော | 999999 |
+| 2405 | ထက် | 999999 |
+| 2406 | ထက်မြက် | 999999 |
+| 2407 | ထက်ဝယ်ဖွဲ့ခွေ | 999999 |
+| 2408 | ထက်သန် | 999999 |
+| 2409 | ထင် | 999999 |
+| 2410 | ထင်စား | 999999 |
+| 2411 | ထင်ရှား | 999999 |
+| 2412 | ထင်း | 999999 |
+| 2413 | ထင်းရှူး | 999999 |
+| 2414 | ထစ် | 999999 |
+| 2415 | ထဆင်ထူး | 999999 |
+| 2416 | ထည့် | 999999 |
+| 2417 | ထည်ထည်ဝါဝါ | 999999 |
+| 2418 | ထည်ဝါ | 999999 |
+| 2419 | ထနောင်း | 999999 |
+| 2420 | ထန် | 999999 |
+| 2421 | ထန်း | 999999 |
+| 2422 | ထန်းပင်မြစ် | 999999 |
+| 2423 | ထန်းရည် | 999999 |
+| 2424 | ထန်းလျက် | 999999 |
+| 2425 | ထပ်ခိုး | 999999 |
+| 2426 | ထပ်တစ်ရာ | 999999 |
+| 2427 | ထဘီ | 999999 |
+| 2428 | ထမင်း | 999999 |
+| 2429 | ထမင်းကြော် | 999999 |
+| 2430 | ထမင်းချက် | 999999 |
+| 2431 | ထမင်းချဉ် | 999999 |
+| 2432 | ထမင်းချိုင့် | 999999 |
+| 2433 | ထမင်းချိုး | 999999 |
+| 2434 | ထမင်းစားခန်း | 999999 |
+| 2435 | ထမင်းဆိုင် | 999999 |
+| 2436 | ထမင်းလုံးတစ္ဆေခြောက် | 999999 |
+| 2437 | ထမင်းသုပ် | 999999 |
+| 2438 | ထမနဲ | 999999 |
+| 2439 | ထမ်း | 999999 |
+| 2440 | ထမ်းစင် | 999999 |
+| 2441 | ထမ်းပိုး | 999999 |
+| 2442 | ထယ် | 999999 |
+| 2443 | ထရီနီဒတ်နှင့် တိုဘက်ဂို | 999999 |
+| 2444 | ထရီလီယံ | 999999 |
+| 2445 | ထာဝစဉ် | 999999 |
+| 2446 | ထာဝရ | 999999 |
+| 2447 | ထာဝရဘုရား | 999999 |
+| 2448 | ထာဝရဥစ္စာ | 999999 |
+| 2449 | ထား | 999999 |
+| 2450 | ထားဝယ် | 999999 |
+| 2451 | ထိကပေါက် | 999999 |
+| 2452 | ထိခိုက် | 999999 |
+| 2453 | ထိန်းသိမ်း | 999999 |
+| 2454 | ထိပါး | 999999 |
+| 2455 | ထိပါးခြင်း | 999999 |
+| 2456 | ထိပ်ခေါင်တင် | 999999 |
+| 2457 | ထိပ်စုဖုရား | 999999 |
+| 2458 | ထိပ်တန်း | 999999 |
+| 2459 | ထိပ်တန်းလျှို့ဝှက် | 999999 |
+| 2460 | ထိပ်တိုက် | 999999 |
+| 2461 | ထိပ်တိုက်ရင်ဆိုင် | 999999 |
+| 2462 | ထိပ်ပေါက် | 999999 |
+| 2463 | ထိပ်သီးညီလာခံ | 999999 |
+| 2464 | ထိမိ | 999999 |
+| 2465 | ထိမ်းမြား | 999999 |
+| 2466 | ထိရောက် | 999999 |
+| 2467 | ထိုက်တန် | 999999 |
+| 2468 | ထိုက်ထိုက်တန်တန် | 999999 |
+| 2469 | ထိုင်ခုံ | 999999 |
+| 2470 | ထိုင်ပေ | 999999 |
+| 2471 | ထိုင်မသိမ်း | 999999 |
+| 2472 | ထိုင်ဝမ် | 999999 |
+| 2473 | ထိုမှာ | 999999 |
+| 2474 | ထို့ပြင် | 999999 |
+| 2475 | ထို့အတူ | 999999 |
+| 2476 | ထို့အပြင် | 999999 |
+| 2477 | ထိုး | 999999 |
+| 2478 | ထိုးကွင်း | 999999 |
+| 2479 | ထိုးမုန့် | 999999 |
+| 2480 | ထိုးသတ် | 999999 |
+| 2481 | ထီလာ | 999999 |
+| 2482 | ထီလာသား | 999999 |
+| 2483 | ထီးကြီးသုပ် | 999999 |
+| 2484 | ထီးတင် | 999999 |
+| 2485 | ထီးနန်း | 999999 |
+| 2486 | ထီးဖြူ | 999999 |
+| 2487 | ထုတ်ကုန် | 999999 |
+| 2488 | ထုတ်လုပ် | 999999 |
+| 2489 | ထုတ်လုပ်မှု | 999999 |
+| 2490 | ထုတ်လုပ်သူ | 999999 |
+| 2491 | ထုတ်လွှင့် | 999999 |
+| 2492 | ထုတ်ဝေသူ | 999999 |
+| 2493 | ထုံးကျောက် | 999999 |
+| 2494 | ထုံးစံ | 999999 |
+| 2495 | ထူထူထောင်ထောင် | 999999 |
+| 2496 | ထူထောင် | 999999 |
+| 2497 | ထူထဲ | 999999 |
+| 2498 | ထူပါ | 999999 |
+| 2499 | ထူးခြား | 999999 |
+| 2500 | ထူးဆန်း | 999999 |
+| 2501 | ထေရဝါဒ | 999999 |
+| 2502 | ထေရီ | 999999 |
+| 2503 | ထေရုပ္ပတ္တိ | 999999 |
+| 2504 | ထော | 999999 |
+| 2505 | ထောက် | 999999 |
+| 2506 | ထောက်ကြံ့ | 999999 |
+| 2507 | ထောက်ခံ | 999999 |
+| 2508 | ထောက်ညှာ | 999999 |
+| 2509 | ထောက်ထား | 999999 |
+| 2510 | ထောက်ပံ့ | 999999 |
+| 2511 | ထောက်ပံ့မှု | 999999 |
+| 2512 | ထောင့် | 999999 |
+| 2513 | ထောင်ကဲ | 999999 |
+| 2514 | ထောင်ချောက် | 999999 |
+| 2515 | ထောင်စုနှစ် | 999999 |
+| 2516 | ထောင်မှူး | 999999 |
+| 2517 | ထောင်သား | 999999 |
+| 2518 | ထောင်း | 999999 |
+| 2519 | ထောပတ် | 999999 |
+| 2520 | ထောပတ်ထမင်း | 999999 |
+| 2521 | ထောပတ်သီး | 999999 |
+| 2522 | ထော်လာဂျီ | 999999 |
+| 2523 | ထွက်ကုန် | 999999 |
+| 2524 | ထွက်ပြေး | 999999 |
+| 2525 | ထွန်ခြစ် | 999999 |
+| 2526 | ထွန်စက် | 999999 |
+| 2527 | ထွန်တုံး | 999999 |
+| 2528 | ထွန်းကား | 999999 |
+| 2529 | ထွန်းညှိ | 999999 |
+| 2530 | ထွာ | 999999 |
+| 2531 | ထွေ | 999999 |
+| 2532 | ထွေရာလေးပါး | 999999 |
+| 2533 | ထွေး | 999999 |
+| 2534 | ထွေးအင် | 999999 |
+| 2535 | ဒကာ | 999999 |
+| 2536 | ဒကာမ | 999999 |
+| 2537 | ဒက္ခိဏ | 999999 |
+| 2538 | ဒဂုံ | 999999 |
+| 2539 | ဒင် | 999999 |
+| 2540 | ဒင်္ဂါး | 999999 |
+| 2541 | ဒင်္ဂါးတိုက် | 999999 |
+| 2542 | ဒစ္စကို | 999999 |
+| 2543 | ဒဏ္ဍာရီ | 999999 |
+| 2544 | ဒဏ် | 999999 |
+| 2545 | ဒဏ်ခတ် | 999999 |
+| 2546 | ဒဏ်ငွေ | 999999 |
+| 2547 | ဒဏ်ရာ | 999999 |
+| 2548 | ဒထွေး | 999999 |
+| 2549 | ဒန့်သလွန် | 999999 |
+| 2550 | ဒန္တဇ | 999999 |
+| 2551 | ဒန္တပူရ | 999999 |
+| 2552 | ဒန် | 999999 |
+| 2553 | ဒန်ပူ | 999999 |
+| 2554 | ဒန်ပေါက် | 999999 |
+| 2555 | ဒန်း | 999999 |
+| 2556 | ဒပ်ဗလင် | 999999 |
+| 2557 | ဒဗ္ဗလျူ | 999999 |
+| 2558 | ဒမားစကပ် | 999999 |
+| 2559 | ဒရာမာ | 999999 |
+| 2560 | ဒလန် | 999999 |
+| 2561 | ဒသဂံ | 999999 |
+| 2562 | ဒသပါရမီ | 999999 |
+| 2563 | ဒသမ | 999999 |
+| 2564 | ဒါ | 999999 |
+| 2565 | ဒါဆို | 999999 |
+| 2566 | ဒါဇင် | 999999 |
+| 2567 | ဒါန | 999999 |
+| 2568 | ဒါပါပဲ | 999999 |
+| 2569 | ဒါပေမဲ့ | 999999 |
+| 2570 | ဒါပော့ | 999999 |
+| 2571 | ဒါမှမဟုတ် | 999999 |
+| 2572 | ဒါယကာ | 999999 |
+| 2573 | ဒါလီ | 999999 |
+| 2574 | ဒိဌိ | 999999 |
+| 2575 | ဒိန်ခဲ | 999999 |
+| 2576 | ဒိန်ချဉ် | 999999 |
+| 2577 | ဒိန်ချဉ်ခဲ | 999999 |
+| 2578 | ဒိန်းမတ် | 999999 |
+| 2579 | ဒိုင်ခွက် | 999999 |
+| 2580 | ဒိုင်နမို | 999999 |
+| 2581 | ဒိုင်နိုဆော | 999999 |
+| 2582 | ဒိုင်ယာနာ | 999999 |
+| 2583 | ဒိုင်ယာရီ | 999999 |
+| 2584 | ဒိုင်း | 999999 |
+| 2585 | ဒိုဘီ | 999999 |
+| 2586 | ဒိုဘီဆိုင် | 999999 |
+| 2587 | ဒိုမီနီကန်သမ္မတ | 999999 |
+| 2588 | ဒိုဟာ | 999999 |
+| 2589 | ဒီဂရီ | 999999 |
+| 2590 | ဒီဃ | 999999 |
+| 2591 | ဒီဇင်ဘာ | 999999 |
+| 2592 | ဒီဇိုင်နာ | 999999 |
+| 2593 | ဒီဇိုင်း | 999999 |
+| 2594 | ဒီည | 999999 |
+| 2595 | ဒီနေ့ | 999999 |
+| 2596 | ဒီပင်္ကရာ | 999999 |
+| 2597 | ဒီပင်္ကရာဘုရား | 999999 |
+| 2598 | ဒီပလိုမာ | 999999 |
+| 2599 | ဒီပါ | 999999 |
+| 2600 | ဒီပါဝလီ | 999999 |
+| 2601 | ဒီဗီဒီ | 999999 |
+| 2602 | ဒီမိုကရေစီ | 999999 |
+| 2603 | ဒီမှာ | 999999 |
+| 2604 | ဒီရေ | 999999 |
+| 2605 | ဒီလို | 999999 |
+| 2606 | ဒုက္ခ | 999999 |
+| 2607 | ဒုက္ခပေး | 999999 |
+| 2608 | ဒုက္ခရောက် | 999999 |
+| 2609 | ဒုက္ခရှာ | 999999 |
+| 2610 | ဒုက္ခသည် | 999999 |
+| 2611 | ဒုက္ခသည်စခန်း | 999999 |
+| 2612 | ဒုက္ခိတ | 999999 |
+| 2613 | ဒုဂ္ဂတိ | 999999 |
+| 2614 | ဒုဋ္ဌဝတီ | 999999 |
+| 2615 | ဒုတိယ | 999999 |
+| 2616 | ဒုတိယကမ္ဘာစစ် | 999999 |
+| 2617 | ဒုတိယတပ်ကြပ် | 999999 |
+| 2618 | ဒုတိယဗိုလ် | 999999 |
+| 2619 | ဒုတိယဗိုလ်ချုပ်ကြီး | 999999 |
+| 2620 | ဒုတိယဗိုလ်ချုပ်မှူးကြီး | 999999 |
+| 2621 | ဒုတိယဗိုလ်မှူးကြီး | 999999 |
+| 2622 | ဒုတိယအရာခံဗိုလ် | 999999 |
+| 2623 | ဒုဗ္ဘိက္ခန္တရကပ် | 999999 |
+| 2624 | ဒုယင်တော် | 999999 |
+| 2625 | ဒုံမင်း | 999999 |
+| 2626 | ဒုံး | 999999 |
+| 2627 | ဒုံးပျံ | 999999 |
+| 2628 | ဒူဘိုင်း | 999999 |
+| 2629 | ဒူရှန်ဘဲ | 999999 |
+| 2630 | ဒူလာ | 999999 |
+| 2631 | ဒူဝါ | 999999 |
+| 2632 | ဒူးခေါင်း | 999999 |
+| 2633 | ဒူးထောက် | 999999 |
+| 2634 | ဒူးရင်း | 999999 |
+| 2635 | ဒူးရင်းယို | 999999 |
+| 2636 | ဒူးရင်းသီး | 999999 |
+| 2637 | ဒူးလေး | 999999 |
+| 2638 | ဒူးဝါး | 999999 |
+| 2639 | ဒေတာဘေ့စ် | 999999 |
+| 2640 | ဒေလီယာ | 999999 |
+| 2641 | ဒေဝ | 999999 |
+| 2642 | ဒေဝဒတ် | 999999 |
+| 2643 | ဒေဝနာဂရီ | 999999 |
+| 2644 | ဒေဝါလီခံ | 999999 |
+| 2645 | ဒေသ | 999999 |
+| 2646 | ဒေသန္တရ | 999999 |
+| 2647 | ဒေသန္တရစကား | 999999 |
+| 2648 | ဒေသိယစကား | 999999 |
+| 2649 | ဒေါ | 999999 |
+| 2650 | ဒေါကန် | 999999 |
+| 2651 | ဒေါက်တာ | 999999 |
+| 2652 | ဒေါင်း | 999999 |
+| 2653 | ဒေါင်းလန်း | 999999 |
+| 2654 | ဒေါသ | 999999 |
+| 2655 | ဒေါသကြီး | 999999 |
+| 2656 | ဒေါသထွက် | 999999 |
+| 2657 | ဒေါ်ကြီး | 999999 |
+| 2658 | ဒေါ်စိန်အေး | 999999 |
+| 2659 | ဒေါ်လာ | 999999 |
+| 2660 | ဒေါ်လေး | 999999 |
+| 2661 | ဒံပေါက် | 999999 |
+| 2662 | ဒြပ် | 999999 |
+| 2663 | ဒြပ်စင် | 999999 |
+| 2664 | ဒြပ်ထု | 999999 |
+| 2665 | ဒွယံဒွယံ | 999999 |
+| 2666 | ဒွါဒသမ | 999999 |
+| 2667 | ဒွာရ | 999999 |
+| 2668 | ဒွိလိင် | 999999 |
+| 2669 | ဒွေးဘော် | 999999 |
+| 2670 | ဒဿဂီရိ | 999999 |
+| 2671 | ဒဿနဗေဒ | 999999 |
+| 2672 | ဒဿနိကဗေဒ | 999999 |
+| 2673 | ဓ | 999999 |
+| 2674 | ဓနရှင် | 999999 |
+| 2675 | ဓနိတ | 999999 |
+| 2676 | ဓနု | 999999 |
+| 2677 | ဓမ္မ | 999999 |
+| 2678 | ဓမ္မစကြာ | 999999 |
+| 2679 | ဓမ္မတာ | 999999 |
+| 2680 | ဓမ္မတာကာလ | 999999 |
+| 2681 | ဓမ္မတာလာ | 999999 |
+| 2682 | ဓမ္မတာဝန် | 999999 |
+| 2683 | ဓမ္မဒူတ | 999999 |
+| 2684 | ဓမ္မဒဿီ | 999999 |
+| 2685 | ဓမ္မဒဿီဘုရား | 999999 |
+| 2686 | ဓမ္မပါလ | 999999 |
+| 2687 | ဓမ္မသတ် | 999999 |
+| 2688 | ဓမ္မာရုံ | 999999 |
+| 2689 | ဓလေ့ | 999999 |
+| 2690 | ဓအောက်ခြိုက် | 999999 |
+| 2691 | ဓာတုဗေဒ | 999999 |
+| 2692 | ဓာတ် | 999999 |
+| 2693 | ဓာတ်ကြီးလေးပါး | 999999 |
+| 2694 | ဓာတ်ခဲ | 999999 |
+| 2695 | ဓာတ်ခွက် | 999999 |
+| 2696 | ဓာတ်ခွဲခန်း | 999999 |
+| 2697 | ဓာတ်ငွေ့ | 999999 |
+| 2698 | ဓာတ်စက် | 999999 |
+| 2699 | ဓာတ်ဆီ | 999999 |
+| 2700 | ဓာတ်ဆီဆိုင် | 999999 |
+| 2701 | ဓာတ်ပုံ | 999999 |
+| 2702 | ဓာတ်ပုံဆရာ | 999999 |
+| 2703 | ဓာတ်ပုံရိုက် | 999999 |
+| 2704 | ဓာတ်ပြား | 999999 |
+| 2705 | ဓာတ်ဘူး | 999999 |
+| 2706 | ဓာတ်မီးခြစ် | 999999 |
+| 2707 | ဓာတ်မီးပူ | 999999 |
+| 2708 | ဓာတ်မှန် | 999999 |
+| 2709 | ဓာတ်လှေကား | 999999 |
+| 2710 | ဓာတ်သွား | 999999 |
+| 2711 | ဓာတ်အား | 999999 |
+| 2712 | ဓာတ်အားပေးစက်ရုံ | 999999 |
+| 2713 | ဓာတ်အိုး | 999999 |
+| 2714 | ဓား | 999999 |
+| 2715 | ဓားစာခံ | 999999 |
+| 2716 | ဓားပြ | 999999 |
+| 2717 | ဓားပြား | 999999 |
+| 2718 | ဓားမြှောင် | 999999 |
+| 2719 | ဓားအိမ် | 999999 |
+| 2720 | နက္ခတ္တဗေဒ | 999999 |
+| 2721 | နက္ခတ် | 999999 |
+| 2722 | နက္ခတ်တာရာပြခန်း | 999999 |
+| 2723 | နက္ခတ်မျှော်စင် | 999999 |
+| 2724 | နက် | 999999 |
+| 2725 | နက်နက်နဲနဲ | 999999 |
+| 2726 | နက်နဲ | 999999 |
+| 2727 | နက်ပကျွန်း | 999999 |
+| 2728 | နက်ဖြန် | 999999 |
+| 2729 | နက်ဗျူလာ | 999999 |
+| 2730 | နကျယ်ကောင် | 999999 |
+| 2731 | နဂါး | 999999 |
+| 2732 | နဂါးကျစ် | 999999 |
+| 2733 | နဂါးငွေ့တန်း | 999999 |
+| 2734 | နဂါးမောက် | 999999 |
+| 2735 | နဂါးမောက်သီး | 999999 |
+| 2736 | နဂါးလှည့် | 999999 |
+| 2737 | နဂို | 999999 |
+| 2738 | နဂိုရှိမှ နဂိုင်းထွက် | 999999 |
+| 2739 | နငယ် | 999999 |
+| 2740 | နင်တို့ | 999999 |
+| 2741 | နင်း | 999999 |
+| 2742 | နစ် | 999999 |
+| 2743 | နစ်နာ | 999999 |
+| 2744 | နည်း | 999999 |
+| 2745 | နည်းစနစ် | 999999 |
+| 2746 | နည်းနည်း | 999999 |
+| 2747 | နည်းနည်းချင်း | 999999 |
+| 2748 | နည်းနယ | 999999 |
+| 2749 | နည်းပညာ | 999999 |
+| 2750 | နည်းလမ်း | 999999 |
+| 2751 | နတ် | 999999 |
+| 2752 | နတ်ကတော် | 999999 |
+| 2753 | နတ်ကွန်း | 999999 |
+| 2754 | နတ်ဆိုး | 999999 |
+| 2755 | နတ်တော် | 999999 |
+| 2756 | နတ်နန်း | 999999 |
+| 2757 | နတ်နိုးလ | 999999 |
+| 2758 | နတ်ပြည်ခြောက်ထပ် | 999999 |
+| 2759 | နတ်ပြည်စံ | 999999 |
+| 2760 | နတ်ဖွက် | 999999 |
+| 2761 | နတ်ရွာစံ | 999999 |
+| 2762 | နတ်လျောင်းလ | 999999 |
+| 2763 | နတ်သမီး | 999999 |
+| 2764 | နတ်သုဓာ | 999999 |
+| 2765 | နတ်သုဓာထမင်း | 999999 |
+| 2766 | နဒီ | 999999 |
+| 2767 | နန္ဒာ | 999999 |
+| 2768 | နန်း | 999999 |
+| 2769 | နန်းကထိ | 999999 |
+| 2770 | နန်းကြီး | 999999 |
+| 2771 | နန်းကြီးသုပ် | 999999 |
+| 2772 | နန်းတက် | 999999 |
+| 2773 | နန်းတက်ပွဲ | 999999 |
+| 2774 | နန်းတော် | 999999 |
+| 2775 | နန်းပြား | 999999 |
+| 2776 | နန်းပြားကြီး | 999999 |
+| 2777 | နန်းပြားသုပ် | 999999 |
+| 2778 | နန်းမတော် | 999999 |
+| 2779 | နန်းမြင့် | 999999 |
+| 2780 | နန်းလတ် | 999999 |
+| 2781 | နန်းသေး | 999999 |
+| 2782 | နနွင်း | 999999 |
+| 2783 | နပန်း | 999999 |
+| 2784 | နပုလ္လိင် | 999999 |
+| 2785 | နပ် | 999999 |
+| 2786 | နဖူး | 999999 |
+| 2787 | နဖူးစာ | 999999 |
+| 2788 | နမီးဘီးယား | 999999 |
+| 2789 | နမူနာ | 999999 |
+| 2790 | နမ်း | 999999 |
+| 2791 | နယ | 999999 |
+| 2792 | နယုန် | 999999 |
+| 2793 | နယူးဇီလန် | 999999 |
+| 2794 | နယူးဒေလီ | 999999 |
+| 2795 | နယူးယောက် | 999999 |
+| 2796 | နယ်စပ် | 999999 |
+| 2797 | နယ်ပယ် | 999999 |
+| 2798 | နယ်မြေ | 999999 |
+| 2799 | နယ်သာလန် | 999999 |
+| 2800 | နရက် | 999999 |
+| 2801 | နရန်း | 999999 |
+| 2802 | နရား | 999999 |
+| 2803 | နရွဲ | 999999 |
+| 2804 | နလပိန်းတုံး | 999999 |
+| 2805 | နဝ | 999999 |
+| 2806 | နဝကမ္မ | 999999 |
+| 2807 | နဝဂံ | 999999 |
+| 2808 | နဝမ | 999999 |
+| 2809 | နဝရတ် | 999999 |
+| 2810 | နဝရူပ | 999999 |
+| 2811 | နဝလီ | 999999 |
+| 2812 | နဟုတံ | 999999 |
+| 2813 | နာ | 999999 |
+| 2814 | နာကျင် | 999999 |
+| 2815 | နာဂဒေဝ | 999999 |
+| 2816 | နာဂရီ | 999999 |
+| 2817 | နာဆူလ်တန် | 999999 |
+| 2818 | နာဇီ | 999999 |
+| 2819 | နာဇီဝါဒ | 999999 |
+| 2820 | နာတာလူးပွဲ | 999999 |
+| 2821 | နာနတ် | 999999 |
+| 2822 | နာနတ်ပွင့် | 999999 |
+| 2823 | နာနတ်သီး | 999999 |
+| 2824 | နာနာ | 999999 |
+| 2825 | နာနာဘာဝ | 999999 |
+| 2826 | နာမ | 999999 |
+| 2827 | နာမကရဏ | 999999 |
+| 2828 | နာမကျန်း | 999999 |
+| 2829 | နာမကျန်းခွင့် | 999999 |
+| 2830 | နာမည် | 999999 |
+| 2831 | နာမည်ကဒ် | 999999 |
+| 2832 | နာမည်ကြီး | 999999 |
+| 2833 | နာမဝိသေသန | 999999 |
+| 2834 | နာမ်စား | 999999 |
+| 2835 | နာရဒ | 999999 |
+| 2836 | နာရဒဘုရား | 999999 |
+| 2837 | နာရီ | 999999 |
+| 2838 | နာရီဝက် | 999999 |
+| 2839 | နာလို | 999999 |
+| 2840 | နာလိုခံခက် | 999999 |
+| 2841 | နား | 999999 |
+| 2842 | နားကပ် | 999999 |
+| 2843 | နားကြပ် | 999999 |
+| 2844 | နားကွင်း | 999999 |
+| 2845 | နားတောင်း | 999999 |
+| 2846 | နားထင် | 999999 |
+| 2847 | နားထောင် | 999999 |
+| 2848 | နားထွင်း | 999999 |
+| 2849 | နားနားနေနေ | 999999 |
+| 2850 | နားရည်ဝ | 999999 |
+| 2851 | နားရွက် | 999999 |
+| 2852 | နားလည် | 999999 |
+| 2853 | နားလည်မှု | 999999 |
+| 2854 | နားသမင်္ဂလာ | 999999 |
+| 2855 | နားအူ | 999999 |
+| 2856 | နိကာယ | 999999 |
+| 2857 | နိကောဒင် | 999999 |
+| 2858 | နိခါတကဗေဒ | 999999 |
+| 2859 | နိဂုံး | 999999 |
+| 2860 | နိဂုံးချုပ် | 999999 |
+| 2861 | နိဂ္ဂဟိတ | 999999 |
+| 2862 | နိစ္စ | 999999 |
+| 2863 | နိဒါန်း | 999999 |
+| 2864 | နိဒ္ဒေသ | 999999 |
+| 2865 | နိန္နဟုတံ | 999999 |
+| 2866 | နိပါတ် | 999999 |
+| 2867 | နိပေါ | 999999 |
+| 2868 | နိဗ္ဗာန် | 999999 |
+| 2869 | နိဗ္ဗာန်ကုန် | 999999 |
+| 2870 | နိမိတ် | 999999 |
+| 2871 | နိမိတ်ကြီးလေးပါး | 999999 |
+| 2872 | နိမ့် | 999999 |
+| 2873 | နိမ္မာနရတိ | 999999 |
+| 2874 | နိယာမ | 999999 |
+| 2875 | နိရဗ္ဗုဒ | 999999 |
+| 2876 | နိုက်ကလပ် | 999999 |
+| 2877 | နိုက်ထရိုဂျင် | 999999 |
+| 2878 | နိုင်ဂျာ | 999999 |
+| 2879 | နိုင်ဂျီးရီးယား | 999999 |
+| 2880 | နိုင်ငံ | 999999 |
+| 2881 | နိုင်ငံကူးလက်မှတ် | 999999 |
+| 2882 | နိုင်ငံခြား | 999999 |
+| 2883 | နိုင်ငံခြားရေး | 999999 |
+| 2884 | နိုင်ငံခြားသား | 999999 |
+| 2885 | နိုင်ငံတကာ | 999999 |
+| 2886 | နိုင်ငံတော် | 999999 |
+| 2887 | နိုင်ငံတော်တံဆိပ် | 999999 |
+| 2888 | နိုင်ငံတော်သီချင်း | 999999 |
+| 2889 | နိုင်ငံရေး | 999999 |
+| 2890 | နိုင်ငံရေးသမား | 999999 |
+| 2891 | နိုင်ငံသား | 999999 |
+| 2892 | နိုင်ငံသားအဖြစ် | 999999 |
+| 2893 | နိုင်နိုင် | 999999 |
+| 2894 | နိုင်လွန် | 999999 |
+| 2895 | နိုင်သူ | 999999 |
+| 2896 | နိုင်းကျော်တယ် | 999999 |
+| 2897 | နိုဝင်ဘာ | 999999 |
+| 2898 | နို့စား | 999999 |
+| 2899 | နို့စားနွား | 999999 |
+| 2900 | နို့စားနွားမ | 999999 |
+| 2901 | နို့ဆီ | 999999 |
+| 2902 | နို့တိုက်သတ္တဝါ | 999999 |
+| 2903 | နို့ပူတင်း | 999999 |
+| 2904 | နို့မှုန့် | 999999 |
+| 2905 | နို့လိမ် | 999999 |
+| 2906 | နို့သီး | 999999 |
+| 2907 | နို့သီးခေါင်း | 999999 |
+| 2908 | နိုး | 999999 |
+| 2909 | နိုးကြား | 999999 |
+| 2910 | နိဿယ | 999999 |
+| 2911 | နီကာရာဂွါ | 999999 |
+| 2912 | နီကိုတင်း | 999999 |
+| 2913 | နီလာ | 999999 |
+| 2914 | နီးစပ် | 999999 |
+| 2915 | နီးပါး | 999999 |
+| 2916 | နုထွတ် | 999999 |
+| 2917 | နုနုထွတ်ထွတ် | 999999 |
+| 2918 | နူဟ် | 999999 |
+| 2919 | နေ | 999999 |
+| 2920 | နေကာမျက်မှန် | 999999 |
+| 2921 | နေကောင်း | 999999 |
+| 2922 | နေကောင်းရဲ့လား | 999999 |
+| 2923 | နေကျ | 999999 |
+| 2924 | နေကြတ် | 999999 |
+| 2925 | နေကြာ | 999999 |
+| 2926 | နေကြာဆီ | 999999 |
+| 2927 | နေစကြဝဠာ | 999999 |
+| 2928 | နေစာ | 999999 |
+| 2929 | နေတက် | 999999 |
+| 2930 | နေထိုင် | 999999 |
+| 2931 | နေထွက် | 999999 |
+| 2932 | နေထွက်ဘုရင် | 999999 |
+| 2933 | နေနာရီ | 999999 |
+| 2934 | နေနေသာသာ | 999999 |
+| 2935 | နေပါစေ | 999999 |
+| 2936 | နေပူ | 999999 |
+| 2937 | နေပူစပ်ခါး | 999999 |
+| 2938 | နေပြည်တော် | 999999 |
+| 2939 | နေမြဲ | 999999 |
+| 2940 | နေရပ် | 999999 |
+| 2941 | နေရာ | 999999 |
+| 2942 | နေရာငါးသွယ် | 999999 |
+| 2943 | နေရာထိုင် | 999999 |
+| 2944 | နေရာထိုင်ခင်း | 999999 |
+| 2945 | နေရောင် | 999999 |
+| 2946 | နေဝင် | 999999 |
+| 2947 | နေဝင်ဖျိုးဖျ | 999999 |
+| 2948 | နေသာ | 999999 |
+| 2949 | နေအိမ် | 999999 |
+| 2950 | နောက် | 999999 |
+| 2951 | နောက်ကျ | 999999 |
+| 2952 | နောက်ခံ | 999999 |
+| 2953 | နောက်ခံဘဝ | 999999 |
+| 2954 | နောက်ဆက် | 999999 |
+| 2955 | နောက်ဆက်တွဲ | 999999 |
+| 2956 | နောက်ဆုံး | 999999 |
+| 2957 | နောက်ဆုံးတော့ | 999999 |
+| 2958 | နောက်ထပ် | 999999 |
+| 2959 | နောက်ပစ် | 999999 |
+| 2960 | နောက်ပိုင်း | 999999 |
+| 2961 | နောက်ပြီး | 999999 |
+| 2962 | နောက်ပြောင် | 999999 |
+| 2963 | နောက်မှ | 999999 |
+| 2964 | နောက်ရုံး | 999999 |
+| 2965 | နောက်လိုက် | 999999 |
+| 2966 | နောင့် | 999999 |
+| 2967 | နောင်တ | 999999 |
+| 2968 | နောင်း | 999999 |
+| 2969 | နောဧ | 999999 |
+| 2970 | နော် | 999999 |
+| 2971 | နော်ရထာ | 999999 |
+| 2972 | နော်ဝေ | 999999 |
+| 2973 | နေ့ခင်း | 999999 |
+| 2974 | နေ့စဉ် | 999999 |
+| 2975 | နေ့စဉ်မှတ်တမ်း | 999999 |
+| 2976 | နေ့စွဲ | 999999 |
+| 2977 | နေ့ဆွမ်း | 999999 |
+| 2978 | နေ့ထူးနေ့မြတ် | 999999 |
+| 2979 | နေ့လည် | 999999 |
+| 2980 | နေ့လယ် | 999999 |
+| 2981 | နေ့လယ်စာ | 999999 |
+| 2982 | နံကထိုင် | 999999 |
+| 2983 | နံနက် | 999999 |
+| 2984 | နံနက်စာ | 999999 |
+| 2985 | နံနံ | 999999 |
+| 2986 | နံပါတ်ဖိုး | 999999 |
+| 2987 | နံပြား | 999999 |
+| 2988 | နံရိုး | 999999 |
+| 2989 | နံ့သာ | 999999 |
+| 2990 | နံ့သာပု | 999999 |
+| 2991 | နျူကလိယ | 999999 |
+| 2992 | နွပ်ချောက် | 999999 |
+| 2993 | နွယ်ချို | 999999 |
+| 2994 | နွယ်တာ | 999999 |
+| 2995 | နွားထီး | 999999 |
+| 2996 | နွားနို့ | 999999 |
+| 2997 | နွားနို့ခေါက်ဆွဲ | 999999 |
+| 2998 | နွားနောက် | 999999 |
+| 2999 | နွားမ | 999999 |
+| 3000 | နွားရှေ့ ထွန်ကျူး | 999999 |
+| 3001 | နွေရာသီ | 999999 |
+| 3002 | နွေဦး | 999999 |
+| 3003 | နွေဦးပေါက် | 999999 |
+| 3004 | နွေဦးရာသီ | 999999 |
+| 3005 | နွေး | 999999 |
+| 3006 | နွေးနွေးထွေးထွေး | 999999 |
+| 3007 | နွဲ့နောင်း | 999999 |
+| 3008 | နှင့်တကွ | 999999 |
+| 3009 | နှင်းကျ | 999999 |
+| 3010 | နှင်းကျားသစ် | 999999 |
+| 3011 | နှင်းခဲ | 999999 |
+| 3012 | နှင်းဆီ | 999999 |
+| 3013 | နှင်းပွင့် | 999999 |
+| 3014 | နှင်းလျှောစီး | 999999 |
+| 3015 | နှင်းသီး | 999999 |
+| 3016 | နှစ်ကျိပ်ရှစ်ဆူ | 999999 |
+| 3017 | နှစ်ခု | 999999 |
+| 3018 | နှစ်ချုပ် | 999999 |
+| 3019 | နှစ်ချောင်းငင် | 999999 |
+| 3020 | နှစ်ချောင်းပုဒ် | 999999 |
+| 3021 | နှစ်ခြိုက် | 999999 |
+| 3022 | နှစ်စဉ် | 999999 |
+| 3023 | နှစ်ဆန်းတစ်ရက် | 999999 |
+| 3024 | နှစ်ဆန်းတစ်ရက်နေ့ | 999999 |
+| 3025 | နှစ်ဆယ့်တစ် | 999999 |
+| 3026 | နှစ်ဆယ် | 999999 |
+| 3027 | နှစ်နှစ်ခြိုက်ခြိုက် | 999999 |
+| 3028 | နှစ်ပါးသွား | 999999 |
+| 3029 | နှစ်ရာ | 999999 |
+| 3030 | နှစ်လ | 999999 |
+| 3031 | နှစ်သစ် | 999999 |
+| 3032 | နှစ်သစ်ကူး | 999999 |
+| 3033 | နှစ်သစ်ကူး မင်္ဂလာပါ | 999999 |
+| 3034 | နှစ်သစ်အဓိဋ္ဌာန် | 999999 |
+| 3035 | နှမ်းစေ့ | 999999 |
+| 3036 | နှမ်းဆီ | 999999 |
+| 3037 | နှလုံး | 999999 |
+| 3038 | နှလုံးရောဂါ | 999999 |
+| 3039 | နှလုံးသား | 999999 |
+| 3040 | နှာခေါင်း | 999999 |
+| 3041 | နှာခေါင်းပိတ် | 999999 |
+| 3042 | နှာခေါင်းပေါက် | 999999 |
+| 3043 | နှာစေး | 999999 |
+| 3044 | နှာဘူး | 999999 |
+| 3045 | နှာမောင်း | 999999 |
+| 3046 | နှာသံ | 999999 |
+| 3047 | နှိပ်ကြယ်သီး | 999999 |
+| 3048 | နှိပ်စက် | 999999 |
+| 3049 | နှိုက်နှိုက်ချွတ်ချွတ် | 999999 |
+| 3050 | နှိုးစက် | 999999 |
+| 3051 | နှိုးစက်နာရီ | 999999 |
+| 3052 | နှုတ်ခမ်း | 999999 |
+| 3053 | နှုတ်ဆက် | 999999 |
+| 3054 | နှုတ်သီး | 999999 |
+| 3055 | နှံကောင် | 999999 |
+| 3056 | ပကတိ | 999999 |
+| 3057 | ပကောဋိ | 999999 |
+| 3058 | ပက် | 999999 |
+| 3059 | ပက်ကျိ | 999999 |
+| 3060 | ပက်ခနဲ | 999999 |
+| 3061 | ပက်လက် | 999999 |
+| 3062 | ပခုက္ကူ | 999999 |
+| 3063 | ပခုံး | 999999 |
+| 3064 | ပင့်ကူ | 999999 |
+| 3065 | ပင့်ကူအိမ် | 999999 |
+| 3066 | ပင်ဂွင် | 999999 |
+| 3067 | ပင်စင် | 999999 |
+| 3068 | ပင်စင်စား | 999999 |
+| 3069 | ပင်စည် | 999999 |
+| 3070 | ပင်စိမ်း | 999999 |
+| 3071 | ပင်စိမ်းမွှေး | 999999 |
+| 3072 | ပင်နီ | 999999 |
+| 3073 | ပင်ပန်း | 999999 |
+| 3074 | ပင်ပေါင် | 999999 |
+| 3075 | ပင်မှည့် | 999999 |
+| 3076 | ပင်လယ် | 999999 |
+| 3077 | ပင်လယ်ကနစို | 999999 |
+| 3078 | ပင်လယ်ကူး | 999999 |
+| 3079 | ပင်လယ်ကူးသင်္ဘော | 999999 |
+| 3080 | ပင်လယ်ကွေ့ | 999999 |
+| 3081 | ပင်လယ်ဆား | 999999 |
+| 3082 | ပင်လယ်ဓားပြ | 999999 |
+| 3083 | ပင်လယ်လက်ကြား | 999999 |
+| 3084 | ပင်လယ်အော် | 999999 |
+| 3085 | ပင်အပ် | 999999 |
+| 3086 | ပင်း | 999999 |
+| 3087 | ပင်းယ | 999999 |
+| 3088 | ပစိဖိတ်သမုဒ္ဒရာ | 999999 |
+| 3089 | ပစောက် | 999999 |
+| 3090 | ပစ္စက္ခ | 999999 |
+| 3091 | ပစ္စည်း | 999999 |
+| 3092 | ပစ္စည်းမဲ့လူတန်းစား | 999999 |
+| 3093 | ပစ္စည်းလေးပါး | 999999 |
+| 3094 | ပစ္စယာ | 999999 |
+| 3095 | ပစ္စုပ္ပန် | 999999 |
+| 3096 | ပစ္ဆိမ | 999999 |
+| 3097 | ပစ်မှတ် | 999999 |
+| 3098 | ပဇာ | 999999 |
+| 3099 | ပဉ္စ | 999999 |
+| 3100 | ပဉ္စကလျာဏီ | 999999 |
+| 3101 | ပဉ္စဂံ | 999999 |
+| 3102 | ပဉ္စင်တူရိယာ | 999999 |
+| 3103 | ပဉ္စင်း | 999999 |
+| 3104 | ပဉ္စမ | 999999 |
+| 3105 | ပဉ္စရူပ | 999999 |
+| 3106 | ပဉ္စလက် | 999999 |
+| 3107 | ပဉ္စသီလ | 999999 |
+| 3108 | ပညတ် | 999999 |
+| 3109 | ပညတ်တော် | 999999 |
+| 3110 | ပညာ | 999999 |
+| 3111 | ပညာကျော် | 999999 |
+| 3112 | ပညာတတ် | 999999 |
+| 3113 | ပညာတတ်လူတန်းစား | 999999 |
+| 3114 | ပညာပေး | 999999 |
+| 3115 | ပညာဗလ | 999999 |
+| 3116 | ပညာရေး | 999999 |
+| 3117 | ပညာရွှေအိုး လူမခိုး | 999999 |
+| 3118 | ပညာရှင် | 999999 |
+| 3119 | ပညာရှိ | 999999 |
+| 3120 | ပညာသင် | 999999 |
+| 3121 | ပညာသင်ဆု | 999999 |
+| 3122 | ပညာသည် | 999999 |
+| 3123 | ပဋိက္ကရား | 999999 |
+| 3124 | ပဋိဃာတ် | 999999 |
+| 3125 | ပဋိဇီဝဆေး | 999999 |
+| 3126 | ပဋိပက္ခ | 999999 |
+| 3127 | ပဋိပက္ခဒေသ | 999999 |
+| 3128 | ပဋိသန္ဓေ | 999999 |
+| 3129 | ပဌမ | 999999 |
+| 3130 | ပဏ္ဍိတ | 999999 |
+| 3131 | ပဏ္ဏာ | 999999 |
+| 3132 | ပတ္တမြား | 999999 |
+| 3133 | ပတ္တလား | 999999 |
+| 3134 | ပတ္တာ | 999999 |
+| 3135 | ပတ္ထနာ | 999999 |
+| 3136 | ပတ်စပို့ | 999999 |
+| 3137 | ပတ်တီး | 999999 |
+| 3138 | ပတ်ဝန်းကျင် | 999999 |
+| 3139 | ပတ်ဝိုင်း | 999999 |
+| 3140 | ပတ်သက် | 999999 |
+| 3141 | ပထမ | 999999 |
+| 3142 | ပထမကမ္ဘာစစ် | 999999 |
+| 3143 | ပထမဘွဲ့ | 999999 |
+| 3144 | ပထဝီ | 999999 |
+| 3145 | ပထဝီဝင် | 999999 |
+| 3146 | ပထွေး | 999999 |
+| 3147 | ပဒ | 999999 |
+| 3148 | ပဒုမ | 999999 |
+| 3149 | ပဒုမဘုရား | 999999 |
+| 3150 | ပဒုမုတ္တရ | 999999 |
+| 3151 | ပဒုမုတ္တရဘုရား | 999999 |
+| 3152 | ပဒေသရာဇ် | 999999 |
+| 3153 | ပဒေသာ | 999999 |
+| 3154 | ပဒေသာပင် | 999999 |
+| 3155 | ပဒေသာပင်ခေတ် | 999999 |
+| 3156 | ပဒေါင် | 999999 |
+| 3157 | ပနားမား | 999999 |
+| 3158 | ပန် | 999999 |
+| 3159 | ပန်ကာ | 999999 |
+| 3160 | ပန်တျာ | 999999 |
+| 3161 | ပန်ထွာ | 999999 |
+| 3162 | ပန်း | 999999 |
+| 3163 | ပန်းကန် | 999999 |
+| 3164 | ပန်းကုံး | 999999 |
+| 3165 | ပန်းခုနစ်မည် | 999999 |
+| 3166 | ပန်းချီ | 999999 |
+| 3167 | ပန်းချီဆရာ | 999999 |
+| 3168 | ပန်းခြောက် | 999999 |
+| 3169 | ပန်းခြံ | 999999 |
+| 3170 | ပန်းဂေါ်ဖီ | 999999 |
+| 3171 | ပန်းစည်း | 999999 |
+| 3172 | ပန်းဆယ်မျိုး | 999999 |
+| 3173 | ပန်းတဉ်း | 999999 |
+| 3174 | ပန်းတမော့ | 999999 |
+| 3175 | ပန်းတိုင် | 999999 |
+| 3176 | ပန်းတုံးတိုင် | 999999 |
+| 3177 | ပန်းတော့ | 999999 |
+| 3178 | ပန်းထိမ် | 999999 |
+| 3179 | ပန်းနာ | 999999 |
+| 3180 | ပန်းနာရင်ကျပ် | 999999 |
+| 3181 | ပန်းပု | 999999 |
+| 3182 | ပန်းပွတ် | 999999 |
+| 3183 | ပန်းမုန်လာ | 999999 |
+| 3184 | ပန်းမုန်လာစိမ်း | 999999 |
+| 3185 | ပန်းမုန်လာဖြူ | 999999 |
+| 3186 | ပန်းယွန်း | 999999 |
+| 3187 | ပန်းရန် | 999999 |
+| 3188 | ပန်းရွဲ | 999999 |
+| 3189 | ပန်းဝတ်ရည် | 999999 |
+| 3190 | ပန်းသီး | 999999 |
+| 3191 | ပန်းသေရောဂါ | 999999 |
+| 3192 | ပန်းသေး | 999999 |
+| 3193 | ပန်းသေးခေါက်ဆွဲ | 999999 |
+| 3194 | ပန်းအိ | 999999 |
+| 3195 | ပန်းအိုး | 999999 |
+| 3196 | ပပ်ဘလစ် ဒိုမိန် | 999999 |
+| 3197 | ပမာဏ | 999999 |
+| 3198 | ပယင်း | 999999 |
+| 3199 | ပယောဂ | 999999 |
+| 3200 | ပယ် | 999999 |
+| 3201 | ပယ်ချ | 999999 |
+| 3202 | ပယ်ရှား | 999999 |
+| 3203 | ပရက်ဂ် | 999999 |
+| 3204 | ပရစ်ဇမ် | 999999 |
+| 3205 | ပရနိမ္မိတဝသဝတ္တီ | 999999 |
+| 3206 | ပရဟိတ | 999999 |
+| 3207 | ပရာ့ဂ် | 999999 |
+| 3208 | ပရိက္ခရာ | 999999 |
+| 3209 | ပရိတ် | 999999 |
+| 3210 | ပရိတ်ရွတ် | 999999 |
+| 3211 | ပရိဒေဝ | 999999 |
+| 3212 | ပရိနိဗ္ဗာန် | 999999 |
+| 3213 | ပရိနိဗ္ဗာန်စံ | 999999 |
+| 3214 | ပရိဘောဂ | 999999 |
+| 3215 | ပရိယာယ် | 999999 |
+| 3216 | ပရိဝုဏ် | 999999 |
+| 3217 | ပရိသတ် | 999999 |
+| 3218 | ပရိုဂရမ် | 999999 |
+| 3219 | ပရိုဂရမ်မာ | 999999 |
+| 3220 | ပရိုဂျက် | 999999 |
+| 3221 | ပရိုင်းမိတ် | 999999 |
+| 3222 | ပရိုတင်း | 999999 |
+| 3223 | ပရီတိုရီးယား | 999999 |
+| 3224 | ပလက်ဖောင်း | 999999 |
+| 3225 | ပလတ် | 999999 |
+| 3226 | ပလတ်စတစ် | 999999 |
+| 3227 | ပလပ်ကျွတ် | 999999 |
+| 3228 | ပလပ်စတစ် | 999999 |
+| 3229 | ပလာတာ | 999999 |
+| 3230 | ပလာတူး | 999999 |
+| 3231 | ပလိပ် | 999999 |
+| 3232 | ပလိုင်း | 999999 |
+| 3233 | ပလူတိုနီယမ် | 999999 |
+| 3234 | ပလောင် | 999999 |
+| 3235 | ပလ္လင် | 999999 |
+| 3236 | ပလ္လင်ခံ | 999999 |
+| 3237 | ပလွေ | 999999 |
+| 3238 | ပဝရ | 999999 |
+| 3239 | ပဝါ | 999999 |
+| 3240 | ပဝေဏီ | 999999 |
+| 3241 | ပသီ | 999999 |
+| 3242 | ပသျှူး | 999999 |
+| 3243 | ပသျှူးရာမ | 999999 |
+| 3244 | ပဟိုရ် | 999999 |
+| 3245 | ပဟေဠိ | 999999 |
+| 3246 | ပအိုဝ်း | 999999 |
+| 3247 | ပအို့ဝ် | 999999 |
+| 3248 | ပါ | 999999 |
+| 3249 | ပါကစ္စတန် | 999999 |
+| 3250 | ပါစတာ | 999999 |
+| 3251 | ပါစွံ | 999999 |
+| 3252 | ပါဆယ် | 999999 |
+| 3253 | ပါတာနီ | 999999 |
+| 3254 | ပါတိတ် | 999999 |
+| 3255 | ပါတီ | 999999 |
+| 3256 | ပါဒ် | 999999 |
+| 3257 | ပါပူအာနယူးဂီနီ | 999999 |
+| 3258 | ပါမစ် | 999999 |
+| 3259 | ပါမောက္ခ | 999999 |
+| 3260 | ပါရဂူ | 999999 |
+| 3261 | ပါရဂူဘွဲ့ | 999999 |
+| 3262 | ပါရစေ | 999999 |
+| 3263 | ပါရမီ | 999999 |
+| 3264 | ပါရမီဆယ်ပါး | 999999 |
+| 3265 | ပါရရာ | 999999 |
+| 3266 | ပါရာဂွေး | 999999 |
+| 3267 | ပါရီ | 999999 |
+| 3268 | ပါရုပန | 999999 |
+| 3269 | ပါရှန်ပင်လယ်ကွေ့ | 999999 |
+| 3270 | ပါရှား | 999999 |
+| 3271 | ပါလက်စတိုင်း | 999999 |
+| 3272 | ပါလီမန် | 999999 |
+| 3273 | ပါဝင် | 999999 |
+| 3274 | ပါဝါ | 999999 |
+| 3275 | ပါဠိ | 999999 |
+| 3276 | ပါး | 999999 |
+| 3277 | ပါးစပ် | 999999 |
+| 3278 | ပါးစပ်ကြမ်း | 999999 |
+| 3279 | ပါးစပ်ရာဇဝင် | 999999 |
+| 3280 | ပါးနပ် | 999999 |
+| 3281 | ပါးဟက် | 999999 |
+| 3282 | ပိစပ် | 999999 |
+| 3283 | ပိဋကတ် | 999999 |
+| 3284 | ပိဋကတ်တိုက် | 999999 |
+| 3285 | ပိတောက် | 999999 |
+| 3286 | ပိတ်ကား | 999999 |
+| 3287 | ပိန္နဲ | 999999 |
+| 3288 | ပိန်ကပ် | 999999 |
+| 3289 | ပိန်းဥ | 999999 |
+| 3290 | ပိန်းဥမုန့် | 999999 |
+| 3291 | ပိမ့် | 999999 |
+| 3292 | ပိရမစ် | 999999 |
+| 3293 | ပိုကာ | 999999 |
+| 3294 | ပိုက်ကျူး | 999999 |
+| 3295 | ပိုက်ကွက် | 999999 |
+| 3296 | ပိုက်ဆံ | 999999 |
+| 3297 | ပိုက်ဆံအိတ် | 999999 |
+| 3298 | ပိုက်သမား | 999999 |
+| 3299 | ပိုင်ဆိုင် | 999999 |
+| 3300 | ပိုင်ရှင် | 999999 |
+| 3301 | ပိုစတာ | 999999 |
+| 3302 | ပိုစွန်း | 999999 |
+| 3303 | ပိုတက်ဆီယမ် | 999999 |
+| 3304 | ပိုလန် | 999999 |
+| 3305 | ပိုလို | 999999 |
+| 3306 | ပိုလီနီးရှား | 999999 |
+| 3307 | ပိုလီယို | 999999 |
+| 3308 | ပို့ချ | 999999 |
+| 3309 | ပို့စကတ် | 999999 |
+| 3310 | ပိုး | 999999 |
+| 3311 | ပိုးကြာချည် | 999999 |
+| 3312 | ပိုးစိုးပက်စက် | 999999 |
+| 3313 | ပိုးတောင်မာ | 999999 |
+| 3314 | ပိုးနဂါး | 999999 |
+| 3315 | ပိုးပန်း | 999999 |
+| 3316 | ပိုးလိုးပက်လက် | 999999 |
+| 3317 | ပိုးလောင်း | 999999 |
+| 3318 | ပိုးသတ်ဆေး | 999999 |
+| 3319 | ပိုးဟပ် | 999999 |
+| 3320 | ပိုးဟပ်ဖြူ | 999999 |
+| 3321 | ပိဿာ | 999999 |
+| 3322 | ပီကင်း | 999999 |
+| 3323 | ပီကေ | 999999 |
+| 3324 | ပီနန်သီး | 999999 |
+| 3325 | ပီပါ | 999999 |
+| 3326 | ပီပီ | 999999 |
+| 3327 | ပီယဒဿီ | 999999 |
+| 3328 | ပီယဒဿီဘုရား | 999999 |
+| 3329 | ပီရူး | 999999 |
+| 3330 | ပီလော | 999999 |
+| 3331 | ပီလောပီနံ | 999999 |
+| 3332 | ပုခက် | 999999 |
+| 3333 | ပုဂံ | 999999 |
+| 3334 | ပုဂ္ဂလိက | 999999 |
+| 3335 | ပုဂ္ဂိုလ် | 999999 |
+| 3336 | ပုစဉ်း | 999999 |
+| 3337 | ပုစဉ်းရင်ကွဲ | 999999 |
+| 3338 | ပုစ္ဆာ | 999999 |
+| 3339 | ပုစွန် | 999999 |
+| 3340 | ပုစွန်တာရာ | 999999 |
+| 3341 | ပုဆိန် | 999999 |
+| 3342 | ပုဆိုး | 999999 |
+| 3343 | ပုည | 999999 |
+| 3344 | ပုဏ္ဍရိက | 999999 |
+| 3345 | ပုဏ္ဏ | 999999 |
+| 3346 | ပုဏ္ဏမန္တာနီပုတ္တ | 999999 |
+| 3347 | ပုဏ္ဏမာ | 999999 |
+| 3348 | ပုဏ္ဏား | 999999 |
+| 3349 | ပုဏ္ဏားကျွန်း | 999999 |
+| 3350 | ပုတီး | 999999 |
+| 3351 | ပုတ်ပြတ် | 999999 |
+| 3352 | ပုတ်သင်ညို | 999999 |
+| 3353 | ပုထိုး | 999999 |
+| 3354 | ပုထုဇဉ် | 999999 |
+| 3355 | ပုဒ်ကလေး | 999999 |
+| 3356 | ပုဒ်ကြီး | 999999 |
+| 3357 | ပုဒ်ထီး | 999999 |
+| 3358 | ပုဒ်ဖြတ် | 999999 |
+| 3359 | ပုန်ကန် | 999999 |
+| 3360 | ပုန်းရည်ကြီး | 999999 |
+| 3361 | ပုဗ္ဗ | 999999 |
+| 3362 | ပုရစ် | 999999 |
+| 3363 | ပုရပိုက် | 999999 |
+| 3364 | ပုရွက် | 999999 |
+| 3365 | ပုရွက်ဆိတ် | 999999 |
+| 3366 | ပုသိမ် | 999999 |
+| 3367 | ပုံဆောင်ခဲ | 999999 |
+| 3368 | ပုံဆွဲ | 999999 |
+| 3369 | ပုံနှိပ် | 999999 |
+| 3370 | ပုံနှိပ်စက် | 999999 |
+| 3371 | ပုံပြင် | 999999 |
+| 3372 | ပုံမှန် | 999999 |
+| 3373 | ပုံသေနည်း | 999999 |
+| 3374 | ပူဆွေး | 999999 |
+| 3375 | ပူဇော် | 999999 |
+| 3376 | ပူတကေ | 999999 |
+| 3377 | ပူတင်း | 999999 |
+| 3378 | ပူတာအို | 999999 |
+| 3379 | ပူတူးမုန့် | 999999 |
+| 3380 | ပူဒီနာ | 999999 |
+| 3381 | ပူဖောင်း | 999999 |
+| 3382 | ပူရ | 999999 |
+| 3383 | ပူရှိမ်း | 999999 |
+| 3384 | ပူရှိမ်းဆီ | 999999 |
+| 3385 | ပူးတွဲ | 999999 |
+| 3386 | ပူးပေါင်း | 999999 |
+| 3387 | ပူးပေါင်းဆောင်ရွက် | 999999 |
+| 3388 | ပူးပေါင်းဆောင်ရွက်မှု | 999999 |
+| 3389 | ပေ | 999999 |
+| 3390 | ပေကျင်း | 999999 |
+| 3391 | ပေစာ | 999999 |
+| 3392 | ပေမဲ့ | 999999 |
+| 3393 | ပေယျာလ | 999999 |
+| 3394 | ပေရ်သျှုပ်စ် | 999999 |
+| 3395 | ပေါ | 999999 |
+| 3396 | ပေါက် | 999999 |
+| 3397 | ပေါက်ကရ | 999999 |
+| 3398 | ပေါက်ကွဲ | 999999 |
+| 3399 | ပေါက်ကွဲမှု | 999999 |
+| 3400 | ပေါက်စီ | 999999 |
+| 3401 | ပေါက်တူး | 999999 |
+| 3402 | ပေါက်ဖော် | 999999 |
+| 3403 | ပေါက်လွှတ်ပဲစား | 999999 |
+| 3404 | ပေါင် | 999999 |
+| 3405 | ပေါင်ဒါ | 999999 |
+| 3406 | ပေါင်မုန့် | 999999 |
+| 3407 | ပေါင်မုန့်ပူတင်း | 999999 |
+| 3408 | ပေါင်မုန့်ဖုတ်သူ | 999999 |
+| 3409 | ပေါင်း | 999999 |
+| 3410 | ပေါင်းတင်း | 999999 |
+| 3411 | ပေါင်းဖို | 999999 |
+| 3412 | ပေါတောတော | 999999 |
+| 3413 | ပေါလော | 999999 |
+| 3414 | ပေါ့ဆ | 999999 |
+| 3415 | ပေါ့ဒ်ဂိုရစ်ဆာ | 999999 |
+| 3416 | ပေါ့ပါး | 999999 |
+| 3417 | ပေါ့ပေါ့ဆဆ | 999999 |
+| 3418 | ပေါ့ပ်ဂီတ | 999999 |
+| 3419 | ပေါ်ကြော့ | 999999 |
+| 3420 | ပေါ်ဆန်းမွှေး | 999999 |
+| 3421 | ပေါ်တူဂီ | 999999 |
+| 3422 | ပေါ်လစီ | 999999 |
+| 3423 | ပေး | 999999 |
+| 3424 | ပေးဝေ | 999999 |
+| 3425 | ပဲကတ္တီပါ | 999999 |
+| 3426 | ပဲကျပ်ပျဉ် | 999999 |
+| 3427 | ပဲကျား | 999999 |
+| 3428 | ပဲကြာဆံ | 999999 |
+| 3429 | ပဲကြီး | 999999 |
+| 3430 | ပဲခြမ်း | 999999 |
+| 3431 | ပဲငံပြာရည် | 999999 |
+| 3432 | ပဲစင်းငုံ | 999999 |
+| 3433 | ပဲစား | 999999 |
+| 3434 | ပဲစိမ်းစား | 999999 |
+| 3435 | ပဲစိမ်းစားဥ | 999999 |
+| 3436 | ပဲစောင်းလျား | 999999 |
+| 3437 | ပဲစေ့ | 999999 |
+| 3438 | ပဲတောင့်ပြုတ် | 999999 |
+| 3439 | ပဲတောင့်ရှည် | 999999 |
+| 3440 | ပဲထောပတ် | 999999 |
+| 3441 | ပဲဒလက် | 999999 |
+| 3442 | ပဲနပြား | 999999 |
+| 3443 | ပဲနီကလေး | 999999 |
+| 3444 | ပဲနီလေး | 999999 |
+| 3445 | ပဲနောက် | 999999 |
+| 3446 | ပဲနံ့သာ | 999999 |
+| 3447 | ပဲပင်ပေါက် | 999999 |
+| 3448 | ပဲပိစပ် | 999999 |
+| 3449 | ပဲပိုးတီ | 999999 |
+| 3450 | ပဲပုစွန် | 999999 |
+| 3451 | ပဲပုပ် | 999999 |
+| 3452 | ပဲပေါင်းဆီ | 999999 |
+| 3453 | ပဲပြား | 999999 |
+| 3454 | ပဲပြုတ် | 999999 |
+| 3455 | ပဲယဉ်း | 999999 |
+| 3456 | ပဲရာဇာ | 999999 |
+| 3457 | ပဲလင်းမြွေ | 999999 |
+| 3458 | ပဲလေးညှင်း | 999999 |
+| 3459 | ပဲလွမ်း | 999999 |
+| 3460 | ပဲသီတာ | 999999 |
+| 3461 | ပဲ့တင်သံ | 999999 |
+| 3462 | ပျက် | 999999 |
+| 3463 | ပျက်စီး | 999999 |
+| 3464 | ပျက်လုံး | 999999 |
+| 3465 | ပျင်း | 999999 |
+| 3466 | ပျစ် | 999999 |
+| 3467 | ပျဉ် | 999999 |
+| 3468 | ပျဉ်း | 999999 |
+| 3469 | ပျဉ်းကတိုး | 999999 |
+| 3470 | ပျဉ်းတော်သိမ် | 999999 |
+| 3471 | ပျဉ်းမ | 999999 |
+| 3472 | ပျဉ်းမနား | 999999 |
+| 3473 | ပျပျ | 999999 |
+| 3474 | ပျမ်း | 999999 |
+| 3475 | ပျား | 999999 |
+| 3476 | ပျားတူ | 999999 |
+| 3477 | ပျားထီး | 999999 |
+| 3478 | ပျားမွေးမြူရေး | 999999 |
+| 3479 | ပျားရည် | 999999 |
+| 3480 | ပျားရည်ဆမ်း | 999999 |
+| 3481 | ပျားအုံ | 999999 |
+| 3482 | ပျို | 999999 |
+| 3483 | ပျိုး | 999999 |
+| 3484 | ပျူငှာ | 999999 |
+| 3485 | ပျူပျူငှာငှာ | 999999 |
+| 3486 | ပျောက် | 999999 |
+| 3487 | ပျောက်ကွယ် | 999999 |
+| 3488 | ပျော့ | 999999 |
+| 3489 | ပျော်ပျော် | 999999 |
+| 3490 | ပျော်ပွဲစား | 999999 |
+| 3491 | ပျော်ရွှင်မှု | 999999 |
+| 3492 | ပျံကျ | 999999 |
+| 3493 | ပျံတော်မူ | 999999 |
+| 3494 | ပျံလွန် | 999999 |
+| 3495 | ပျံဝဲ | 999999 |
+| 3496 | ပြ | 999999 |
+| 3497 | ပြက္ခဒိန် | 999999 |
+| 3498 | ပြက် | 999999 |
+| 3499 | ပြခန်း | 999999 |
+| 3500 | ပြချက် | 999999 |
+| 3501 | ပြင် | 999999 |
+| 3502 | ပြင်ဆင် | 999999 |
+| 3503 | ပြင်ပ | 999999 |
+| 3504 | ပြင်ပြင် | 999999 |
+| 3505 | ပြင်သစ် | 999999 |
+| 3506 | ပြင်သစ်တော်လှန်ရေး | 999999 |
+| 3507 | ပြင်သည် | 999999 |
+| 3508 | ပြင်း | 999999 |
+| 3509 | ပြင်းထန် | 999999 |
+| 3510 | ပြင်းပြင်းထန်ထန် | 999999 |
+| 3511 | ပြင်းဟုပ် | 999999 |
+| 3512 | ပြစ် | 999999 |
+| 3513 | ပြစ်မှု | 999999 |
+| 3514 | ပြဇာတ် | 999999 |
+| 3515 | ပြည့် | 999999 |
+| 3516 | ပြည့်စုံ | 999999 |
+| 3517 | ပြည့်တန်ဆာ | 999999 |
+| 3518 | ပြည့်ဝ | 999999 |
+| 3519 | ပြည်ကြီး | 999999 |
+| 3520 | ပြည်ကြီးငါး | 999999 |
+| 3521 | ပြည်ကြီးမွန် | 999999 |
+| 3522 | ပြည်တွင်း | 999999 |
+| 3523 | ပြည်တွင်းစစ် | 999999 |
+| 3524 | ပြည်ထောင်စု | 999999 |
+| 3525 | ပြည်ထောင်စု သမ္မတ မြန်မာနိုင်ငံတော် | 999999 |
+| 3526 | ပြည်ထောင်စုတော်လှန်ရေးကောင်စီအဖွဲ့ | 999999 |
+| 3527 | ပြည်ထောင်စုနေ့ | 999999 |
+| 3528 | ပြည်ထောင်စုမြန်မာနိုင်ငံတော် | 999999 |
+| 3529 | ပြည်ထောင်စုလွှတ်တော် | 999999 |
+| 3530 | ပြည်ထောင်စုသမ္မတမြန်မာနိုင်ငံတော် | 999999 |
+| 3531 | ပြည်နယ် | 999999 |
+| 3532 | ပြည်နှင်ဒဏ် | 999999 |
+| 3533 | ပြည်ပ | 999999 |
+| 3534 | ပြည်မ | 999999 |
+| 3535 | ပြည်သူ | 999999 |
+| 3536 | ပြည်သူပိုင် | 999999 |
+| 3537 | ပြည်သူပိုင်သိမ်း | 999999 |
+| 3538 | ပြည်သူပြည်သား | 999999 |
+| 3539 | ပြည်သူ့ကျန်းမာရေး | 999999 |
+| 3540 | ပြည်သူ့ဆိုင် | 999999 |
+| 3541 | ပြည်သူ့လွှတ်တော် | 999999 |
+| 3542 | ပြဋ္ဌာန်း | 999999 |
+| 3543 | ပြတင်းပေါက် | 999999 |
+| 3544 | ပြတိုက် | 999999 |
+| 3545 | ပြတ် | 999999 |
+| 3546 | ပြတ်ပြတ်သတ်သတ် | 999999 |
+| 3547 | ပြတ်သတ် | 999999 |
+| 3548 | ပြဒါး | 999999 |
+| 3549 | ပြဒါးချိန် | 999999 |
+| 3550 | ပြန့် | 999999 |
+| 3551 | ပြန့်ကျဲ | 999999 |
+| 3552 | ပြန်ကြား | 999999 |
+| 3553 | ပြန်ကြားရေး | 999999 |
+| 3554 | ပြန်ပြော | 999999 |
+| 3555 | ပြန်လည် | 999999 |
+| 3556 | ပြန်လှန် | 999999 |
+| 3557 | ပြပွဲ | 999999 |
+| 3558 | ပြယုဂ် | 999999 |
+| 3559 | ပြသ | 999999 |
+| 3560 | ပြာ | 999999 |
+| 3561 | ပြာခွက် | 999999 |
+| 3562 | ပြာဋိဟာ | 999999 |
+| 3563 | ပြာတာ | 999999 |
+| 3564 | ပြာသာဒ် | 999999 |
+| 3565 | ပြာသို | 999999 |
+| 3566 | ပြား | 999999 |
+| 3567 | ပြားတော | 999999 |
+| 3568 | ပြိတ္တာ | 999999 |
+| 3569 | ပြိဿ | 999999 |
+| 3570 | ပြီး | 999999 |
+| 3571 | ပြီးဆုံး | 999999 |
+| 3572 | ပြီးတော့ | 999999 |
+| 3573 | ပြီးပြီ | 999999 |
+| 3574 | ပြုတ်တူ | 999999 |
+| 3575 | ပြုန်း | 999999 |
+| 3576 | ပြုပြင် | 999999 |
+| 3577 | ပြုမူ | 999999 |
+| 3578 | ပြုလုပ် | 999999 |
+| 3579 | ပြုံယမ်း | 999999 |
+| 3580 | ပြေ | 999999 |
+| 3581 | ပြော | 999999 |
+| 3582 | ပြောက် | 999999 |
+| 3583 | ပြောက်ကျား | 999999 |
+| 3584 | ပြောက်ကျားစစ် | 999999 |
+| 3585 | ပြောက်သောက် | 999999 |
+| 3586 | ပြောင် | 999999 |
+| 3587 | ပြောင်တိုက် | 999999 |
+| 3588 | ပြောင်လှောင် | 999999 |
+| 3589 | ပြောင်း | 999999 |
+| 3590 | ပြောင်းစီး | 999999 |
+| 3591 | ပြောင်းပြန် | 999999 |
+| 3592 | ပြောင်းဖူး | 999999 |
+| 3593 | ပြောင်းလဲ | 999999 |
+| 3594 | ပြောစကား | 999999 |
+| 3595 | ပြောဆို | 999999 |
+| 3596 | ပြောဆိုချက် | 999999 |
+| 3597 | ပြောဆိုမှု | 999999 |
+| 3598 | ပြောပြ | 999999 |
+| 3599 | ပြောပြောဆိုဆို | 999999 |
+| 3600 | ပြေး | 999999 |
+| 3601 | ပြေးလိုက် | 999999 |
+| 3602 | ပြွမ်း | 999999 |
+| 3603 | ပြဿဒါး | 999999 |
+| 3604 | ပြဿနာ | 999999 |
+| 3605 | ပွင့်ချပ် | 999999 |
+| 3606 | ပွင့်လင်း | 999999 |
+| 3607 | ပွတ်သီးပွတ်သပ် | 999999 |
+| 3608 | ပွန်းတီး | 999999 |
+| 3609 | ပွန်းပွန်းတီးတီး | 999999 |
+| 3610 | ပွား | 999999 |
+| 3611 | ပွေ့ချီ | 999999 |
+| 3612 | ပွဲတော် | 999999 |
+| 3613 | ပွဲတော်တည် | 999999 |
+| 3614 | ပၑ | 999999 |
+| 3615 | ဖက် | 999999 |
+| 3616 | ဖက်ဆစ် | 999999 |
+| 3617 | ဖက်ဆစ်ဝါဒ | 999999 |
+| 3618 | ဖက်တီး | 999999 |
+| 3619 | ဖက်ထုပ် | 999999 |
+| 3620 | ဖက်ဒရယ် | 999999 |
+| 3621 | ဖက်ဖယ် | 999999 |
+| 3622 | ဖက်ရှင် | 999999 |
+| 3623 | ဖက်ဝန်း | 999999 |
+| 3624 | ဖခင် | 999999 |
+| 3625 | ဖငယ် | 999999 |
+| 3626 | ဖင့် | 999999 |
+| 3627 | ဖင်လန် | 999999 |
+| 3628 | ဖင်လျက် | 999999 |
+| 3629 | ဖတ် | 999999 |
+| 3630 | ဖတ်စာ | 999999 |
+| 3631 | ဖတ်တီး | 999999 |
+| 3632 | ဖနောင့် | 999999 |
+| 3633 | ဖန် | 999999 |
+| 3634 | ဖန်ခါး | 999999 |
+| 3635 | ဖန်ခါးသီး | 999999 |
+| 3636 | ဖန်ဆင်း | 999999 |
+| 3637 | ဖန်တီး | 999999 |
+| 3638 | ဖန်တီးမှု | 999999 |
+| 3639 | ဖန်တူလုံး | 999999 |
+| 3640 | ဖနွမ်းပင် | 999999 |
+| 3641 | ဖမ်း | 999999 |
+| 3642 | ဖမ်းဆီး | 999999 |
+| 3643 | ဖယောင်း | 999999 |
+| 3644 | ဖယောင်းတိုင် | 999999 |
+| 3645 | ဖယ် | 999999 |
+| 3646 | ဖယ်ဒရယ် | 999999 |
+| 3647 | ဖယ်ဒရေးရှင်း | 999999 |
+| 3648 | ဖရင်းချား | 999999 |
+| 3649 | ဖရန့် | 999999 |
+| 3650 | ဖရု | 999999 |
+| 3651 | ဖရုသဝါစာ | 999999 |
+| 3652 | ဖရုံဆွဲ | 999999 |
+| 3653 | ဖလင် | 999999 |
+| 3654 | ဖလား | 999999 |
+| 3655 | ဖလှယ် | 999999 |
+| 3656 | ဖဝါး | 999999 |
+| 3657 | ဖဦးထုပ် | 999999 |
+| 3658 | ဖာ | 999999 |
+| 3659 | ဖာခေါင်း | 999999 |
+| 3660 | ဖာမ | 999999 |
+| 3661 | ဖာလာ | 999999 |
+| 3662 | ဖာလာစေ့ | 999999 |
+| 3663 | ဖာလူဒါ | 999999 |
+| 3664 | ဖာသည်မ | 999999 |
+| 3665 | ဖာသာ | 999999 |
+| 3666 | ဖား | 999999 |
+| 3667 | ဖားပြုပ် | 999999 |
+| 3668 | ဖားဖား | 999999 |
+| 3669 | ဖားလောင်း | 999999 |
+| 3670 | ဖိစီး | 999999 |
+| 3671 | ဖိတ်စဉ် | 999999 |
+| 3672 | ဖိတ်ဖိတ်စဉ်စဉ် | 999999 |
+| 3673 | ဖိနပ် | 999999 |
+| 3674 | ဖိနပ်ချွတ် | 999999 |
+| 3675 | ဖိဖိစီးစီး | 999999 |
+| 3676 | ဖိလစ်ပိုင် | 999999 |
+| 3677 | ဖိအား | 999999 |
+| 3678 | ဖိုတိုစတက် | 999999 |
+| 3679 | ဖိုမင် | 999999 |
+| 3680 | ဖိုး | 999999 |
+| 3681 | ဖိုးသူတော် | 999999 |
+| 3682 | ဖီဂျီ | 999999 |
+| 3683 | ဖီဆန် | 999999 |
+| 3684 | ဖီးကြမ်း | 999999 |
+| 3685 | ဖုတ်ကြည်း | 999999 |
+| 3686 | ဖုန်စုပ်စက် | 999999 |
+| 3687 | ဖုန်း | 999999 |
+| 3688 | ဖုန်းစာအုပ် | 999999 |
+| 3689 | ဖုန်းဆက် | 999999 |
+| 3690 | ဖုန်းနံပါတ် | 999999 |
+| 3691 | ဖုဿ | 999999 |
+| 3692 | ဖုဿဘုရား | 999999 |
+| 3693 | ဖူးစာ | 999999 |
+| 3694 | ဖူးစာရေးနတ် | 999999 |
+| 3695 | ဖေ | 999999 |
+| 3696 | ဖေဖော်ဝါရီ | 999999 |
+| 3697 | ဖေါဋ္ဌဗ္ဗာရုံ | 999999 |
+| 3698 | ဖေါ်ပြချက် | 999999 |
+| 3699 | ဖော | 999999 |
+| 3700 | ဖောက် | 999999 |
+| 3701 | ဖောက်ပြန် | 999999 |
+| 3702 | ဖောက်သည် | 999999 |
+| 3703 | ဖောခြင်းသောခြင်း | 999999 |
+| 3704 | ဖောင် | 999999 |
+| 3705 | ဖောင်း | 999999 |
+| 3706 | ဖောင်းပွ | 999999 |
+| 3707 | ဖောဖောသီသီ | 999999 |
+| 3708 | ဖော့ဖျက် | 999999 |
+| 3709 | ဖော့လုံး | 999999 |
+| 3710 | ဖော်ပြ | 999999 |
+| 3711 | ဖော်ရွေ | 999999 |
+| 3712 | ဖော်လံဖား | 999999 |
+| 3713 | ဖဲကြိုး | 999999 |
+| 3714 | ဖဲရိုက် | 999999 |
+| 3715 | ဖျ | 999999 |
+| 3716 | ဖျက် | 999999 |
+| 3717 | ဖျက်ဆီး | 999999 |
+| 3718 | ဖျင် | 999999 |
+| 3719 | ဖျင်ဖျင် | 999999 |
+| 3720 | ဖျင်း | 999999 |
+| 3721 | ဖျစ် | 999999 |
+| 3722 | ဖျဉ်း | 999999 |
+| 3723 | ဖျာ | 999999 |
+| 3724 | ဖျား | 999999 |
+| 3725 | ဖျောက် | 999999 |
+| 3726 | ဖျောက်ဆိပ် | 999999 |
+| 3727 | ဖျောင်းဖျ | 999999 |
+| 3728 | ဖျော် | 999999 |
+| 3729 | ဖျော်ဖြေ | 999999 |
+| 3730 | ဖျော်ဖြေပွဲ | 999999 |
+| 3731 | ဖျော်ရည် | 999999 |
+| 3732 | ဖြင့် | 999999 |
+| 3733 | ဖြစ် | 999999 |
+| 3734 | ဖြည့် | 999999 |
+| 3735 | ဖြည်း | 999999 |
+| 3736 | ဖြည်းဖြည်း | 999999 |
+| 3737 | ဖြည်းဖြည်းချင်း | 999999 |
+| 3738 | ဖြတ် | 999999 |
+| 3739 | ဖြတ်ပိုင်း | 999999 |
+| 3740 | ဖြားယောင်း | 999999 |
+| 3741 | ဖြို | 999999 |
+| 3742 | ဖြီး | 999999 |
+| 3743 | ဖြုန်း | 999999 |
+| 3744 | ဖြေ | 999999 |
+| 3745 | ဖြေဖျောက် | 999999 |
+| 3746 | ဖြေဖျော် | 999999 |
+| 3747 | ဖြေရှင်း | 999999 |
+| 3748 | ဖြောင့် | 999999 |
+| 3749 | ဖြောဖြော | 999999 |
+| 3750 | ဖွပ် | 999999 |
+| 3751 | ဖွယ်ဖွယ်ရာရာ | 999999 |
+| 3752 | ဖွယ်ရာ | 999999 |
+| 3753 | ဖွားစော | 999999 |
+| 3754 | ဖွေနီးကိ | 999999 |
+| 3755 | ဖွဲ့စည်း | 999999 |
+| 3756 | ဖွဲ့စည်းပုံ | 999999 |
+| 3757 | ဖွဲ့စည်းပုံအခြေခံဥပဒေ | 999999 |
+| 3758 | ဖွဲ့ဖွဲ့နွဲ့နွဲ့ | 999999 |
+| 3759 | ဗက်တီးရီးယား | 999999 |
+| 3760 | ဗင်နီဇွဲလား | 999999 |
+| 3761 | ဗညား | 999999 |
+| 3762 | ဗထက်ခြိုက် | 999999 |
+| 3763 | ဗန်တို | 999999 |
+| 3764 | ဗန်ရှည် | 999999 |
+| 3765 | ဗန်း | 999999 |
+| 3766 | ဗန်းစကား | 999999 |
+| 3767 | ဗန်းမော် | 999999 |
+| 3768 | ဗမာ | 999999 |
+| 3769 | ဗလ | 999999 |
+| 3770 | ဗလဝ | 999999 |
+| 3771 | ဗလာစာအုပ် | 999999 |
+| 3772 | ဗဟို | 999999 |
+| 3773 | ဗဟိုအာဖရိကသမ္မတ | 999999 |
+| 3774 | ဗဟုဝုစ် | 999999 |
+| 3775 | ဗဟုဝုစ်ကိန်း | 999999 |
+| 3776 | ဗဟုသုတ | 999999 |
+| 3777 | ဗာတီကန် | 999999 |
+| 3778 | ဗာတီကန်မြို့ပြနိုင်ငံ | 999999 |
+| 3779 | ဗာဒံ | 999999 |
+| 3780 | ဗာလ | 999999 |
+| 3781 | ဗာလချောင် | 999999 |
+| 3782 | ဗားနစ် | 999999 |
+| 3783 | ဗိန္ဒု | 999999 |
+| 3784 | ဗိမာန် | 999999 |
+| 3785 | ဗိသုကာ | 999999 |
+| 3786 | ဗိုက် | 999999 |
+| 3787 | ဗိုက်ကြီး | 999999 |
+| 3788 | ဗိုက်ဆာ | 999999 |
+| 3789 | ဗိုက်ဆာတယ် | 999999 |
+| 3790 | ဗိုင်း | 999999 |
+| 3791 | ဗိုင်းငင် | 999999 |
+| 3792 | ဗိုင်းရပ်စ် | 999999 |
+| 3793 | ဗိုလ်ကိတ်ပဲ | 999999 |
+| 3794 | ဗိုလ်ကေ | 999999 |
+| 3795 | ဗိုလ်ကျ | 999999 |
+| 3796 | ဗိုလ်ကြီး | 999999 |
+| 3797 | ဗိုလ်ချုပ် | 999999 |
+| 3798 | ဗိုလ်ချုပ်ကြီး | 999999 |
+| 3799 | ဗိုလ်ချုပ်မှူးကြီး | 999999 |
+| 3800 | ဗိုလ်ခြေ | 999999 |
+| 3801 | ဗိုလ်စားပဲ | 999999 |
+| 3802 | ဗိုလ်မှူး | 999999 |
+| 3803 | ဗိုလ်မှူးကြီး | 999999 |
+| 3804 | ဗိုလ်မှူးချုပ် | 999999 |
+| 3805 | ဗိုလ်လုပွဲ | 999999 |
+| 3806 | ဗိုလ်လောင်း | 999999 |
+| 3807 | ဗို့အား | 999999 |
+| 3808 | ဗိဿနိုး | 999999 |
+| 3809 | ဗီဇ | 999999 |
+| 3810 | ဗီဇနာ | 999999 |
+| 3811 | ဗီဇာ | 999999 |
+| 3812 | ဗီတာမင် | 999999 |
+| 3813 | ဗီဒီယို | 999999 |
+| 3814 | ဗီယက်နမ် | 999999 |
+| 3815 | ဗီယင်ကျန်း | 999999 |
+| 3816 | ဗီယင်နာ | 999999 |
+| 3817 | ဗီရို | 999999 |
+| 3818 | ဗုဒ္ဓ | 999999 |
+| 3819 | ဗုဒ္ဓဘာသာ | 999999 |
+| 3820 | ဗုဒ္ဓဝါဒီ | 999999 |
+| 3821 | ဗုဒ္ဓသာသနာ | 999999 |
+| 3822 | ဗုဒ္ဓဟူး | 999999 |
+| 3823 | ဗုဒ္ဓဟူးဂြိုဟ် | 999999 |
+| 3824 | ဗုံး | 999999 |
+| 3825 | ဗုံးကြဲ | 999999 |
+| 3826 | ဗုံးကြဲလေယာဉ် | 999999 |
+| 3827 | ဗူးခရက် | 999999 |
+| 3828 | ဗူးဒပက် | 999999 |
+| 3829 | ဗေဒ | 999999 |
+| 3830 | ဗေဒင် | 999999 |
+| 3831 | ဗေဒင်ဆရာ | 999999 |
+| 3832 | ဗေဒင်ဟော | 999999 |
+| 3833 | ဗောဓိညောင် | 999999 |
+| 3834 | ဗောဓိသတ် | 999999 |
+| 3835 | ဗော့ဒ်ကာ | 999999 |
+| 3836 | ဗေ့စဘော | 999999 |
+| 3837 | ဗျစ် | 999999 |
+| 3838 | ဗျည်း | 999999 |
+| 3839 | ဗျာ | 999999 |
+| 3840 | ဗျာဒိတ် | 999999 |
+| 3841 | ဗျာဓိ | 999999 |
+| 3842 | ဗျာပါဆံ | 999999 |
+| 3843 | ဗျိုင်း | 999999 |
+| 3844 | ဗျိုင်းတာရာ | 999999 |
+| 3845 | ဗျုပ္ပတ် | 999999 |
+| 3846 | ဗျူရို | 999999 |
+| 3847 | ဗျူရိုကရေစီ | 999999 |
+| 3848 | ဗျူဟာ | 999999 |
+| 3849 | ဗြက် | 999999 |
+| 3850 | ဗြတ် | 999999 |
+| 3851 | ဗြဟ္မစိုရ်တရား | 999999 |
+| 3852 | ဗြဟ္မာ | 999999 |
+| 3853 | ဗြဟ္မာပုတ္တ | 999999 |
+| 3854 | ဗြာဟ္မဏ | 999999 |
+| 3855 | ဗြိစ္ဆာ | 999999 |
+| 3856 | ဗြိတိန် | 999999 |
+| 3857 | ဗြိတိသျှ | 999999 |
+| 3858 | ဗြော | 999999 |
+| 3859 | ဗြောင် | 999999 |
+| 3860 | ဗြောင်တိုက် | 999999 |
+| 3861 | ဗြဲတိုက် | 999999 |
+| 3862 | ဗွီဒီယိုဂိမ်း | 999999 |
+| 3863 | ဗွေ | 999999 |
+| 3864 | ဘကကျောင်း | 999999 |
+| 3865 | ဘကုန်း | 999999 |
+| 3866 | ဘက္ကဒီးအစ် | 999999 |
+| 3867 | ဘက် | 999999 |
+| 3868 | ဘက်စုံ | 999999 |
+| 3869 | ဘက်စုံထောင့်စုံ | 999999 |
+| 3870 | ဘက်ထရီ | 999999 |
+| 3871 | ဘကြီး | 999999 |
+| 3872 | ဘဂ္ဂဒက် | 999999 |
+| 3873 | ဘင် | 999999 |
+| 3874 | ဘင်ဂျို | 999999 |
+| 3875 | ဘင်နာ | 999999 |
+| 3876 | ဘင်း | 999999 |
+| 3877 | ဘင်္ဂလားဒေ့ရှ် | 999999 |
+| 3878 | ဘင်္ဂါလီ | 999999 |
+| 3879 | ဘဇူကာ | 999999 |
+| 3880 | ဘဏ္ဍာ | 999999 |
+| 3881 | ဘဏ္ဍာနှစ် | 999999 |
+| 3882 | ဘဏ္ဍာရေး | 999999 |
+| 3883 | ဘဏ် | 999999 |
+| 3884 | ဘဏ်တိုက် | 999999 |
+| 3885 | ဘတ် | 999999 |
+| 3886 | ဘတ်ဂျက် | 999999 |
+| 3887 | ဘတ်စကက်ဘော | 999999 |
+| 3888 | ဘတ်စ်ကား | 999999 |
+| 3889 | ဘတ်သီး | 999999 |
+| 3890 | ဘထွေး | 999999 |
+| 3891 | ဘဒ္ဒန္တ | 999999 |
+| 3892 | ဘန့်ပွေး | 999999 |
+| 3893 | ဘန်ကောက် | 999999 |
+| 3894 | ဘန်ပါ | 999999 |
+| 3895 | ဘန်း | 999999 |
+| 3896 | ဘမ်းပရုတ်ဆီ | 999999 |
+| 3897 | ဘယက် | 999999 |
+| 3898 | ဘယာ | 999999 |
+| 3899 | ဘယ်တုန်းက | 999999 |
+| 3900 | ဘယ်တော့ | 999999 |
+| 3901 | ဘယ်တော့မှ | 999999 |
+| 3902 | ဘယ်နှ | 999999 |
+| 3903 | ဘယ်နှစ် | 999999 |
+| 3904 | ဘယ်မှ | 999999 |
+| 3905 | ဘယ်ရီလီယမ် | 999999 |
+| 3906 | ဘယ်လို | 999999 |
+| 3907 | ဘယ်လောက် | 999999 |
+| 3908 | ဘယ်လောက်လဲ | 999999 |
+| 3909 | ဘယ်လ်ဂျီယမ် | 999999 |
+| 3910 | ဘယ်သူ | 999999 |
+| 3911 | ဘရင်ဂျီ | 999999 |
+| 3912 | ဘရင်းဂန်း | 999999 |
+| 3913 | ဘရဏီ | 999999 |
+| 3914 | ဘရန်ဒီ | 999999 |
+| 3915 | ဘရပ်ဆဲလ် | 999999 |
+| 3916 | ဘရာစီယာ | 999999 |
+| 3917 | ဘရာဇီး | 999999 |
+| 3918 | ဘရာတစ်လာဗာ | 999999 |
+| 3919 | ဘရိတ် | 999999 |
+| 3920 | ဘရူနိုင်း | 999999 |
+| 3921 | ဘလိဇ် | 999999 |
+| 3922 | ဘလောက် | 999999 |
+| 3923 | ဘလော့ဂ် | 999999 |
+| 3924 | ဘလေး | 999999 |
+| 3925 | ဘဝ | 999999 |
+| 3926 | ဘဝင် | 999999 |
+| 3927 | ဘဝင်မြင့် | 999999 |
+| 3928 | ဘဝရှင် | 999999 |
+| 3929 | ဘဟားမား | 999999 |
+| 3930 | ဘာ | 999999 |
+| 3931 | ဘာကီးနားဖားဆို | 999999 |
+| 3932 | ဘာညာ | 999999 |
+| 3933 | ဘာဖြစ်လို့ | 999999 |
+| 3934 | ဘာဘာညာညာ | 999999 |
+| 3935 | ဘာရိန်း | 999999 |
+| 3936 | ဘာလင် | 999999 |
+| 3937 | ဘာလိ | 999999 |
+| 3938 | ဘာဝ | 999999 |
+| 3939 | ဘာသန္တရ | 999999 |
+| 3940 | ဘာသာ | 999999 |
+| 3941 | ဘာသာခြား | 999999 |
+| 3942 | ဘာသာစကား | 999999 |
+| 3943 | ဘာသာပြန် | 999999 |
+| 3944 | ဘာသာဗေဒ | 999999 |
+| 3945 | ဘာသာရေး | 999999 |
+| 3946 | ဘား | 999999 |
+| 3947 | ဘားကုဒ် | 999999 |
+| 3948 | ဘိက္ခု | 999999 |
+| 3949 | ဘိက္ခုနီ | 999999 |
+| 3950 | ဘိန်းစစ်ပွဲ | 999999 |
+| 3951 | ဘိန်းစား | 999999 |
+| 3952 | ဘိန်းဖြူ | 999999 |
+| 3953 | ဘိန်းမုန့် | 999999 |
+| 3954 | ဘိဘိသန | 999999 |
+| 3955 | ဘိလပ် | 999999 |
+| 3956 | ဘိလပ်ပြန် | 999999 |
+| 3957 | ဘိလပ်မြေ | 999999 |
+| 3958 | ဘိလပ်ရည် | 999999 |
+| 3959 | ဘိသိက် | 999999 |
+| 3960 | ဘိသိက်ဆရာ | 999999 |
+| 3961 | ဘိုကလေး | 999999 |
+| 3962 | ဘိုင်စကယ် | 999999 |
+| 3963 | ဘိုင်စကုတ် | 999999 |
+| 3964 | ဘိုရွန် | 999999 |
+| 3965 | ဘိုလီးဗီးယား | 999999 |
+| 3966 | ဘိုး | 999999 |
+| 3967 | ဘိုးဘိုး | 999999 |
+| 3968 | ဘိုးအေ | 999999 |
+| 3969 | ဘီစကွတ် | 999999 |
+| 3970 | ဘီဒီ | 999999 |
+| 3971 | ဘီနင် | 999999 |
+| 3972 | ဘီဘီစီ | 999999 |
+| 3973 | ဘီရှကက် | 999999 |
+| 3974 | ဘီလာရုဇ် | 999999 |
+| 3975 | ဘီလီယံ | 999999 |
+| 3976 | ဘီလူး | 999999 |
+| 3977 | ဘီလူးစီး | 999999 |
+| 3978 | ဘီးကျဲ | 999999 |
+| 3979 | ဘုဉ်းပေး | 999999 |
+| 3980 | ဘုန်းကြီး | 999999 |
+| 3981 | ဘုန်းကြီးကျောင်း | 999999 |
+| 3982 | ဘုန်းကြီးပျံ | 999999 |
+| 3983 | ဘုန်းတော်ကြီးဘုရား | 999999 |
+| 3984 | ဘုန်းဘုန်း | 999999 |
+| 3985 | ဘုမ္မစိုး | 999999 |
+| 3986 | ဘုရင် | 999999 |
+| 3987 | ဘုရင်ခံ | 999999 |
+| 3988 | ဘုရင်မ | 999999 |
+| 3989 | ဘုရင်မင်းမြတ် | 999999 |
+| 3990 | ဘုရား | 999999 |
+| 3991 | ဘုရားကိုးဆူ | 999999 |
+| 3992 | ဘုရားကျောင်း | 999999 |
+| 3993 | ဘုရားပွဲ | 999999 |
+| 3994 | ဘုရားဖူး | 999999 |
+| 3995 | ဘုရားရှိခိုး | 999999 |
+| 3996 | ဘုရားရှိခိုးကျောင်း | 999999 |
+| 3997 | ဘုရားလောင်း | 999999 |
+| 3998 | ဘုရားသခင် | 999999 |
+| 3999 | ဘုရားအလောင်း | 999999 |
+| 4000 | ဘုံကျောင်း | 999999 |
+| 4001 | ဘုံပိုင် | 999999 |
+| 4002 | ဘူဂေးရီးယား | 999999 |
+| 4003 | ဘူဇွာ | 999999 |
+| 4004 | ဘူတန် | 999999 |
+| 4005 | ဘူတာ | 999999 |
+| 4006 | ဘူတာရုံ | 999999 |
+| 4007 | ဘူမိဗေဒ | 999999 |
+| 4008 | ဘူမိရူပဗေဒ | 999999 |
+| 4009 | ဘူရှိဒို | 999999 |
+| 4010 | ဘူးဆို့ | 999999 |
+| 4011 | ဘူးသီး | 999999 |
+| 4012 | ဘူးသီးတောင် | 999999 |
+| 4013 | ဘေရွတ် | 999999 |
+| 4014 | ဘော | 999999 |
+| 4015 | ဘောက်ချာ | 999999 |
+| 4016 | ဘောက်ဆူး | 999999 |
+| 4017 | ဘောက်တူ | 999999 |
+| 4018 | ဘောဂဗေဒ | 999999 |
+| 4019 | ဘောင် | 999999 |
+| 4020 | ဘောင်း | 999999 |
+| 4021 | ဘောင်းဘီ | 999999 |
+| 4022 | ဘောပင် | 999999 |
+| 4023 | ဘောပြား | 999999 |
+| 4024 | ဘောပွဲ | 999999 |
+| 4025 | ဘောမ | 999999 |
+| 4026 | ဘောလုံး | 999999 |
+| 4027 | ဘော့စနီးယားနှင့်ဟာဇီဂိုဗီးနား | 999999 |
+| 4028 | ဘော့ဆွာနာ | 999999 |
+| 4029 | ဘော်ဒါ | 999999 |
+| 4030 | ဘော်ဒါကြေး | 999999 |
+| 4031 | ဘော်လီ | 999999 |
+| 4032 | ဘော်လီဘော | 999999 |
+| 4033 | ဘေ့စ်ဘော | 999999 |
+| 4034 | ဘေး | 999999 |
+| 4035 | ဘေးဆိုး | 999999 |
+| 4036 | ဘေးဆီးရန်ကာ | 999999 |
+| 4037 | ဘေးဒုက္ခ | 999999 |
+| 4038 | ဘေးဖယ် | 999999 |
+| 4039 | ဘေးဘယာ | 999999 |
+| 4040 | ဘေးမ | 999999 |
+| 4041 | ဘေးမဲ့ပေး | 999999 |
+| 4042 | ဘဲလ်ဂရိတ် | 999999 |
+| 4043 | ဘွားဘွား | 999999 |
+| 4044 | ဘွိုင်လာ | 999999 |
+| 4045 | ဘွဲ့ချဉ် | 999999 |
+| 4046 | ဘွဲ့ရ | 999999 |
+| 4047 | မကန်း | 999999 |
+| 4048 | မကရ | 999999 |
+| 4049 | မကာရ | 999999 |
+| 4050 | မကိုဋ် | 999999 |
+| 4051 | မကောင်းမှု | 999999 |
+| 4052 | မက္ကဆီကို | 999999 |
+| 4053 | မက်ခါ | 999999 |
+| 4054 | မက်စီဒိုးနီးယား | 999999 |
+| 4055 | မက်မန်း | 999999 |
+| 4056 | မက်မွန် | 999999 |
+| 4057 | မကြာခဏ | 999999 |
+| 4058 | မကြာမတင် | 999999 |
+| 4059 | မကွေး | 999999 |
+| 4060 | မချစ်စု | 999999 |
+| 4061 | မချစ်ဥ | 999999 |
+| 4062 | မဂဓ | 999999 |
+| 4063 | မဂ္ဂင်ရှစ်ပါး | 999999 |
+| 4064 | မဂ္ဂဇင်း | 999999 |
+| 4065 | မင့်စ် | 999999 |
+| 4066 | မင်း | 999999 |
+| 4067 | မင်းကြီး | 999999 |
+| 4068 | မင်းကွတ် | 999999 |
+| 4069 | မင်းဆက် | 999999 |
+| 4070 | မင်းတရား | 999999 |
+| 4071 | မင်းတရားကြီး | 999999 |
+| 4072 | မင်းဘူး | 999999 |
+| 4073 | မင်းမဲ့စရိုက် | 999999 |
+| 4074 | မင်းမျိုးမင်းနွယ် | 999999 |
+| 4075 | မင်းမြောက်တန်ဆာ | 999999 |
+| 4076 | မင်းမှု | 999999 |
+| 4077 | မင်းမှုထမ်း | 999999 |
+| 4078 | မင်းရဲကျော်ထင် | 999999 |
+| 4079 | မင်းလက်ထပ်ပြီးပြီလား | 999999 |
+| 4080 | မင်းလမ်း | 999999 |
+| 4081 | မင်းသမီး | 999999 |
+| 4082 | မင်းသား | 999999 |
+| 4083 | မင်းအိမ်ထောင်ရှိလား | 999999 |
+| 4084 | မင်္ဂလ | 999999 |
+| 4085 | မင်္ဂလဘုရား | 999999 |
+| 4086 | မင်္ဂလသုတ် | 999999 |
+| 4087 | မင်္ဂလာ | 999999 |
+| 4088 | မင်္ဂလာစကား | 999999 |
+| 4089 | မင်္ဂလာဆောင် | 999999 |
+| 4090 | မင်္ဂလာဆွမ်း | 999999 |
+| 4091 | မင်္ဂလာပါ | 999999 |
+| 4092 | မင်္ဂလာရှိ | 999999 |
+| 4093 | မင်္ဂလာဦး | 999999 |
+| 4094 | မစင် | 999999 |
+| 4095 | မစင်စွန့် | 999999 |
+| 4096 | မဆလာ | 999999 |
+| 4097 | မဇ္ဈဒေသ | 999999 |
+| 4098 | မဉ္ဇူ | 999999 |
+| 4099 | မည်စည် | 999999 |
+| 4100 | မည်ရွေ့မည်မျှ | 999999 |
+| 4101 | မည်သည် | 999999 |
+| 4102 | မည်သူ | 999999 |
+| 4103 | မည်း | 999999 |
+| 4104 | မဏိ | 999999 |
+| 4105 | မဏိတော် | 999999 |
+| 4106 | မဏိပူရ | 999999 |
+| 4107 | မဏိမေခလာ | 999999 |
+| 4108 | မဏိဩဂ | 999999 |
+| 4109 | မဏ္ဍပ် | 999999 |
+| 4110 | မဏ္ဍိုင် | 999999 |
+| 4111 | မတကဘတ် | 999999 |
+| 4112 | မတတ်သာ | 999999 |
+| 4113 | မတရား | 999999 |
+| 4114 | မတရားမှု | 999999 |
+| 4115 | မတော်တဆ | 999999 |
+| 4116 | မတော်တဆမှု | 999999 |
+| 4117 | မတ္တရာ | 999999 |
+| 4118 | မတ်ခွက် | 999999 |
+| 4119 | မတ်စကတ် | 999999 |
+| 4120 | မတ်စောက် | 999999 |
+| 4121 | မတ်စေ့ | 999999 |
+| 4122 | မတ်ပဲ | 999999 |
+| 4123 | မတ်မတ် | 999999 |
+| 4124 | မထော်မနန်း | 999999 |
+| 4125 | မဒရစ် | 999999 |
+| 4126 | မဒါဂတ်စကား | 999999 |
+| 4127 | မနက် | 999999 |
+| 4128 | မနက်စာ | 999999 |
+| 4129 | မနက်ဖြန် | 999999 |
+| 4130 | မနာလို | 999999 |
+| 4131 | မနာလိုတိုရှည် | 999999 |
+| 4132 | မနိုင်ရင်ကန် | 999999 |
+| 4133 | မနီလာ | 999999 |
+| 4134 | မနုပ်တာနီ | 999999 |
+| 4135 | မနုဿ | 999999 |
+| 4136 | မနုဿဗေဒ | 999999 |
+| 4137 | မနုဿီဟ | 999999 |
+| 4138 | မနော | 999999 |
+| 4139 | မနောကံ | 999999 |
+| 4140 | မနောပွဲ | 999999 |
+| 4141 | မနေ့က | 999999 |
+| 4142 | မန္တန် | 999999 |
+| 4143 | မန္တလေး | 999999 |
+| 4144 | မန်ကျည်း | 999999 |
+| 4145 | မန်နေဂျာ | 999999 |
+| 4146 | မန်း | 999999 |
+| 4147 | မနှစ် | 999999 |
+| 4148 | မဖြစ်မနေ | 999999 |
+| 4149 | မမ | 999999 |
+| 4150 | မယား | 999999 |
+| 4151 | မယ်ဇယ် | 999999 |
+| 4152 | မယ်ဇလီ | 999999 |
+| 4153 | မယ်တော် | 999999 |
+| 4154 | မယ်သီတာ | 999999 |
+| 4155 | မယ်သီလ | 999999 |
+| 4156 | မရဏ | 999999 |
+| 4157 | မရန်း | 999999 |
+| 4158 | မရမန် | 999999 |
+| 4159 | မရမာ | 999999 |
+| 4160 | မရမာကြီး | 999999 |
+| 4161 | မရမ်းကုန်း | 999999 |
+| 4162 | မရီး | 999999 |
+| 4163 | မရွေး | 999999 |
+| 4164 | မရှိတာထက် မသိတာခက် | 999999 |
+| 4165 | မရှော့ | 999999 |
+| 4166 | မလိုင် | 999999 |
+| 4167 | မလိုင်လုံး | 999999 |
+| 4168 | မလုပ်တာနီ | 999999 |
+| 4169 | မလေး | 999999 |
+| 4170 | မလေးမခန့် | 999999 |
+| 4171 | မလေးရှား | 999999 |
+| 4172 | မလ္လိကာ | 999999 |
+| 4173 | မသင်္ကာ | 999999 |
+| 4174 | မသာ | 999999 |
+| 4175 | မသိပါဘူး | 999999 |
+| 4176 | မသိဘူး | 999999 |
+| 4177 | မသိမသာ | 999999 |
+| 4178 | မဟာ | 999999 |
+| 4179 | မဟာ ရာဇဝင်တော်ကြီး | 999999 |
+| 4180 | မဟာကစ္စည်း | 999999 |
+| 4181 | မဟာကထာန | 999999 |
+| 4182 | မဟာကဿပ | 999999 |
+| 4183 | မဟာဂီတ | 999999 |
+| 4184 | မဟာဇနပဒ | 999999 |
+| 4185 | မဟာဒုတ် | 999999 |
+| 4186 | မဟာဒေဝီ | 999999 |
+| 4187 | မဟာပညာဗလ | 999999 |
+| 4188 | မဟာပိန္နဲ | 999999 |
+| 4189 | မဟာဗျူဟာ | 999999 |
+| 4190 | မဟာဘာရတ | 999999 |
+| 4191 | မဟာဘုတ် | 999999 |
+| 4192 | မဟာဘွဲ့ | 999999 |
+| 4193 | မဟာမင်းကြီး | 999999 |
+| 4194 | မဟာမိတ် | 999999 |
+| 4195 | မဟာမောဂ္ဂလာန် | 999999 |
+| 4196 | မဟာယာန | 999999 |
+| 4197 | မဟာရဋ္ဌ | 999999 |
+| 4198 | မဟာလတာ | 999999 |
+| 4199 | မဟာဝင် | 999999 |
+| 4200 | မဟာဝိဇ္ဇာဘွဲ့ | 999999 |
+| 4201 | မဟာသာဝက | 999999 |
+| 4202 | မဟာသိပ္ပံဘွဲ့ | 999999 |
+| 4203 | မဟေ | 999999 |
+| 4204 | မဟေသီ | 999999 |
+| 4205 | မအလ | 999999 |
+| 4206 | မအူလက်တံရှည် | 999999 |
+| 4207 | မအေလိုး | 999999 |
+| 4208 | မာ | 999999 |
+| 4209 | မာကျောက် | 999999 |
+| 4210 | မာစကတ် | 999999 |
+| 4211 | မာတာ | 999999 |
+| 4212 | မာတာပိတု | 999999 |
+| 4213 | မာတိကာ | 999999 |
+| 4214 | မာန | 999999 |
+| 4215 | မာနကြီး | 999999 |
+| 4216 | မာနာမာ | 999999 |
+| 4217 | မာန်အောင် | 999999 |
+| 4218 | မာယာ | 999999 |
+| 4219 | မာရ် | 999999 |
+| 4220 | မာရ်နတ် | 999999 |
+| 4221 | မာလကာ | 999999 |
+| 4222 | မာလကာသီး | 999999 |
+| 4223 | မာလဝီ | 999999 |
+| 4224 | မာလာ | 999999 |
+| 4225 | မာလာဖူး | 999999 |
+| 4226 | မာလာရှမ်းကော | 999999 |
+| 4227 | မာလာဟင်း | 999999 |
+| 4228 | မာလိန် | 999999 |
+| 4229 | မာလီ | 999999 |
+| 4230 | မာသ | 999999 |
+| 4231 | မိကောင်းဖခင် | 999999 |
+| 4232 | မိကျောင်း | 999999 |
+| 4233 | မိခင် | 999999 |
+| 4234 | မိငယ် | 999999 |
+| 4235 | မိစ္ဆာ | 999999 |
+| 4236 | မိစ္ဆာဒိဌိ | 999999 |
+| 4237 | မိညော် | 999999 |
+| 4238 | မိတ္တူ | 999999 |
+| 4239 | မိတ္ထီလာ | 999999 |
+| 4240 | မိတ်ကပ် | 999999 |
+| 4241 | မိတ်ဆက် | 999999 |
+| 4242 | မိတ်ဆွေ | 999999 |
+| 4243 | မိတ်သင်္ဂဟ | 999999 |
+| 4244 | မိထွေး | 999999 |
+| 4245 | မိန့် | 999999 |
+| 4246 | မိန့်ခွန်း | 999999 |
+| 4247 | မိန့်တော်မူ | 999999 |
+| 4248 | မိန်းကလေး | 999999 |
+| 4249 | မိန်းမ | 999999 |
+| 4250 | မိန်းမလျာ | 999999 |
+| 4251 | မိဖုရား | 999999 |
+| 4252 | မိဘ | 999999 |
+| 4253 | မိဘပြည်သူများ | 999999 |
+| 4254 | မိဘမောင်ဖား | 999999 |
+| 4255 | မိဘမဲ့ | 999999 |
+| 4256 | မိဘမဲ့ဂေဟာ | 999999 |
+| 4257 | မိသားစု | 999999 |
+| 4258 | မိုက်ကယ် | 999999 |
+| 4259 | မိုက်ရူးရဲ | 999999 |
+| 4260 | မိုဂါဒစ်ရှူး | 999999 |
+| 4261 | မိုင်လို | 999999 |
+| 4262 | မိုင်းကိုင်စက္ကူ | 999999 |
+| 4263 | မိုင်းလုပ်သား | 999999 |
+| 4264 | မိုဇမ်ဘစ် | 999999 |
+| 4265 | မိုတယ် | 999999 |
+| 4266 | မိုနာကို | 999999 |
+| 4267 | မိုဘိုင်းလ်ဖုန်း | 999999 |
+| 4268 | မိုး | 999999 |
+| 4269 | မိုးကာအင်္ကျီ | 999999 |
+| 4270 | မိုးကုတ် | 999999 |
+| 4271 | မိုးကုပ်စက်ဝိုင်း | 999999 |
+| 4272 | မိုးကျရွှေကိုယ် | 999999 |
+| 4273 | မိုးခေါ် | 999999 |
+| 4274 | မိုးတိတ် | 999999 |
+| 4275 | မိုးတွင်း | 999999 |
+| 4276 | မိုးပွင့် | 999999 |
+| 4277 | မိုးဖွား | 999999 |
+| 4278 | မိုးမဆုံးမြေမဆုံး | 999999 |
+| 4279 | မိုးမမြင်လေမမြင် | 999999 |
+| 4280 | မိုးမျှော်တိုက် | 999999 |
+| 4281 | မိုးရာသီ | 999999 |
+| 4282 | မိုးရေ | 999999 |
+| 4283 | မိုးရွာ | 999999 |
+| 4284 | မိုးရွာတုန်း ရေခံ | 999999 |
+| 4285 | မိုးလေဝသ | 999999 |
+| 4286 | မိုးလေဝသ ခန့်မှန်းချက် | 999999 |
+| 4287 | မိုးသီး | 999999 |
+| 4288 | မိုးသောက် | 999999 |
+| 4289 | မိုးသောက်ယံ | 999999 |
+| 4290 | မိုးအုံ့ | 999999 |
+| 4291 | မိဿ | 999999 |
+| 4292 | မီတာ | 999999 |
+| 4293 | မီဒီယာ | 999999 |
+| 4294 | မီလီဂရမ် | 999999 |
+| 4295 | မီလီမီတာ | 999999 |
+| 4296 | မီလီလီတာ | 999999 |
+| 4297 | မီးခတ် | 999999 |
+| 4298 | မီးခိုး | 999999 |
+| 4299 | မီးခိုးရောင် | 999999 |
+| 4300 | မီးခေါင်း | 999999 |
+| 4301 | မီးခံသေတ္တာ | 999999 |
+| 4302 | မီးခြစ် | 999999 |
+| 4303 | မီးခွက် | 999999 |
+| 4304 | မီးစက် | 999999 |
+| 4305 | မီးစဉ်ကြည့်က | 999999 |
+| 4306 | မီးတိုင် | 999999 |
+| 4307 | မီးတောင် | 999999 |
+| 4308 | မီးပဒေသာ | 999999 |
+| 4309 | မီးပန်း | 999999 |
+| 4310 | မီးပလွေ | 999999 |
+| 4311 | မီးပုံ | 999999 |
+| 4312 | မီးပုံး | 999999 |
+| 4313 | မီးပုံးပျံ | 999999 |
+| 4314 | မီးပူတိုက် | 999999 |
+| 4315 | မီးပြတိုက် | 999999 |
+| 4316 | မီးပြောင်း | 999999 |
+| 4317 | မီးပွား | 999999 |
+| 4318 | မီးဖို | 999999 |
+| 4319 | မီးဖိုချောင် | 999999 |
+| 4320 | မီးဖွားခွင့် | 999999 |
+| 4321 | မီးမွှေး | 999999 |
+| 4322 | မီးယပ် | 999999 |
+| 4323 | မီးယပ်ပညာ | 999999 |
+| 4324 | မီးယပ်ရောဂါ | 999999 |
+| 4325 | မီးရထား | 999999 |
+| 4326 | မီးရထားတွဲ | 999999 |
+| 4327 | မီးရှို့ | 999999 |
+| 4328 | မီးရှူးမီးပန်း | 999999 |
+| 4329 | မီးလင်းဖို | 999999 |
+| 4330 | မီးလောင် | 999999 |
+| 4331 | မီးလျှံ | 999999 |
+| 4332 | မီးသင်္ဂြိုဟ် | 999999 |
+| 4333 | မီးသင်္ဘော | 999999 |
+| 4334 | မီးသတ် | 999999 |
+| 4335 | မီးသတ်ကား | 999999 |
+| 4336 | မီးသတ်ဌာန | 999999 |
+| 4337 | မီးသတ်ပိုက် | 999999 |
+| 4338 | မီးသုံးပါး | 999999 |
+| 4339 | မီးသွေး | 999999 |
+| 4340 | မီးအိမ် | 999999 |
+| 4341 | မုခ် | 999999 |
+| 4342 | မုချ | 999999 |
+| 4343 | မုစလိန္ဒ | 999999 |
+| 4344 | မုဆိုး | 999999 |
+| 4345 | မုဆိုးဖို | 999999 |
+| 4346 | မုဆိုးမ | 999999 |
+| 4347 | မုတ္ထမ | 999999 |
+| 4348 | မုတ်ခွံ | 999999 |
+| 4349 | မုတ်ဆိတ် | 999999 |
+| 4350 | မုတ်သုံလေ | 999999 |
+| 4351 | မုဒိမ်း | 999999 |
+| 4352 | မုဒ္ဓဇ | 999999 |
+| 4353 | မုဒ် | 999999 |
+| 4354 | မုဒြာ | 999999 |
+| 4355 | မုန့်ကျွဲသည်း | 999999 |
+| 4356 | မုန့်ကြာခွက် | 999999 |
+| 4357 | မုန့်ကွမ်းယာ | 999999 |
+| 4358 | မုန့်ခဲဘွယ် | 999999 |
+| 4359 | မုန့်စကြာ | 999999 |
+| 4360 | မုန့်စလင်းထောင် | 999999 |
+| 4361 | မုန့်ဆန်း | 999999 |
+| 4362 | မုန့်ဆီကြော် | 999999 |
+| 4363 | မုန့်ညက် | 999999 |
+| 4364 | မုန့်တိုဇံ | 999999 |
+| 4365 | မုန့်တီ | 999999 |
+| 4366 | မုန့်ဖော်ခွက် | 999999 |
+| 4367 | မုန့်မုန့်ညက်ညက် | 999999 |
+| 4368 | မုန့်လက်ကောက် | 999999 |
+| 4369 | မုန့်လက်ဆောင်း | 999999 |
+| 4370 | မုန့်လင်မယား | 999999 |
+| 4371 | မုန့်လုံးရေပေါ် | 999999 |
+| 4372 | မုန့်ဟင်းခါး | 999999 |
+| 4373 | မုန့်အုပ်ကလေး | 999999 |
+| 4374 | မုန့်ဦးနှောက် | 999999 |
+| 4375 | မုန်ညင်း | 999999 |
+| 4376 | မုန်ညင်းဆီ | 999999 |
+| 4377 | မုန်ညင်းဖြူ | 999999 |
+| 4378 | မုန်တိုင်း | 999999 |
+| 4379 | မုန်လာခဲ | 999999 |
+| 4380 | မုန်လာထုပ် | 999999 |
+| 4381 | မုန်လာဥ | 999999 |
+| 4382 | မုန်လာဥနီ | 999999 |
+| 4383 | မုန်လာဥဝါ | 999999 |
+| 4384 | မုရား | 999999 |
+| 4385 | မုသား | 999999 |
+| 4386 | မုဟမ္မဒ် | 999999 |
+| 4387 | မုံရွာ | 999999 |
+| 4388 | မူကြို | 999999 |
+| 4389 | မူကြိုကျောင်း | 999999 |
+| 4390 | မူပိုင် | 999999 |
+| 4391 | မူပိုင်ခွင့် | 999999 |
+| 4392 | မူလတန်း | 999999 |
+| 4393 | မူလတန်းကြိုကျောင်း | 999999 |
+| 4394 | မူလဘာသာ | 999999 |
+| 4395 | မူလီခေါင်း | 999999 |
+| 4396 | မေ | 999999 |
+| 4397 | မေကြီး | 999999 |
+| 4398 | မေဃာလယ | 999999 |
+| 4399 | မေတ္တာ | 999999 |
+| 4400 | မေတ္တေယျ | 999999 |
+| 4401 | မေထုန် | 999999 |
+| 4402 | မေဓင်္ကရာ | 999999 |
+| 4403 | မေဓင်္ကရာဘုရား | 999999 |
+| 4404 | မေမေ | 999999 |
+| 4405 | မော | 999999 |
+| 4406 | မောက် | 999999 |
+| 4407 | မောက်ချ | 999999 |
+| 4408 | မောက်ချိုက် | 999999 |
+| 4409 | မောင် | 999999 |
+| 4410 | မောင်တော | 999999 |
+| 4411 | မောင်နှမ | 999999 |
+| 4412 | မောင်မခေါ်ပဲ | 999999 |
+| 4413 | မောင်မယ် | 999999 |
+| 4414 | မောင်မယ်သစ်လွင် | 999999 |
+| 4415 | မောင်း | 999999 |
+| 4416 | မောင်းထု | 999999 |
+| 4417 | မောင်းမမိဿံ | 999999 |
+| 4418 | မောရစ်ရှ | 999999 |
+| 4419 | မော်စကို | 999999 |
+| 4420 | မော်ဇာ | 999999 |
+| 4421 | မော်တော် | 999999 |
+| 4422 | မော်တော်ကား | 999999 |
+| 4423 | မော်တော်ဆိုင်ကယ် | 999999 |
+| 4424 | မော်တော်ပီကေ | 999999 |
+| 4425 | မော်တော်ဘုတ် | 999999 |
+| 4426 | မော်တော်ယာဉ် | 999999 |
+| 4427 | မော်နီတာ | 999999 |
+| 4428 | မော်ရိုကို | 999999 |
+| 4429 | မော်ရီတေးနီးယား | 999999 |
+| 4430 | မော်လတာ | 999999 |
+| 4431 | မော်လဒိုက် | 999999 |
+| 4432 | မော်လမြိုင် | 999999 |
+| 4433 | မော်လဝီ | 999999 |
+| 4434 | မော်လီကျူး | 999999 |
+| 4435 | မော်လ်ဒိုဗာ | 999999 |
+| 4436 | မေ့ပျောက် | 999999 |
+| 4437 | မေ့မေ့ပျောက်ပျောက် | 999999 |
+| 4438 | မေး | 999999 |
+| 4439 | မေးခိုင်ရောဂါ | 999999 |
+| 4440 | မေးခွန်း | 999999 |
+| 4441 | မေးစေ့ | 999999 |
+| 4442 | မဲခေါင်မြစ် | 999999 |
+| 4443 | မဲဆန္ဒ | 999999 |
+| 4444 | မဲဆန္ဒနယ် | 999999 |
+| 4445 | မဲဆန္ဒရှင် | 999999 |
+| 4446 | မဲဆောက် | 999999 |
+| 4447 | မဲဇလီ | 999999 |
+| 4448 | မဲပေး | 999999 |
+| 4449 | မျက် | 999999 |
+| 4450 | မျက်- | 999999 |
+| 4451 | မျက်ခုံး | 999999 |
+| 4452 | မျက်ခွံ | 999999 |
+| 4453 | မျက်စိ | 999999 |
+| 4454 | မျက်စိမှိတ် | 999999 |
+| 4455 | မျက်စောင်းထိုး | 999999 |
+| 4456 | မျက်တောင် | 999999 |
+| 4457 | မျက်တော်မူ | 999999 |
+| 4458 | မျက်နှာ | 999999 |
+| 4459 | မျက်နှာကြက် | 999999 |
+| 4460 | မျက်နှာငယ် | 999999 |
+| 4461 | မျက်နှာစိမ်း | 999999 |
+| 4462 | မျက်နှာပူ | 999999 |
+| 4463 | မျက်နှာပေး | 999999 |
+| 4464 | မျက်နှာပျက် | 999999 |
+| 4465 | မျက်နှာပြောင်တိုက် | 999999 |
+| 4466 | မျက်နှာဖုံး | 999999 |
+| 4467 | မျက်နှာရ | 999999 |
+| 4468 | မျက်နှာသစ် | 999999 |
+| 4469 | မျက်နှာသာပေး | 999999 |
+| 4470 | မျက်နှာသုတ်ပဝါ | 999999 |
+| 4471 | မျက်ပါး | 999999 |
+| 4472 | မျက်မှန် | 999999 |
+| 4473 | မျက်ရည် | 999999 |
+| 4474 | မျက်လုံး | 999999 |
+| 4475 | မျက်လွှာ | 999999 |
+| 4476 | မျက်လှည့် | 999999 |
+| 4477 | မျက်လှည့်ဆရာ | 999999 |
+| 4478 | မျဉ်း | 999999 |
+| 4479 | မျဉ်းစောင်း | 999999 |
+| 4480 | မျဉ်းဆွဲ | 999999 |
+| 4481 | မျဉ်းတံ | 999999 |
+| 4482 | များ | 999999 |
+| 4483 | များများ | 999999 |
+| 4484 | များသောအားဖြင့် | 999999 |
+| 4485 | မျို | 999999 |
+| 4486 | မျိုး | 999999 |
+| 4487 | မျိုးချစ် | 999999 |
+| 4488 | မျိုးချစ်စိတ် | 999999 |
+| 4489 | မျိုးခွဲပညာ | 999999 |
+| 4490 | မျိုးစဉ် | 999999 |
+| 4491 | မျိုးစိတ် | 999999 |
+| 4492 | မျိုးစု | 999999 |
+| 4493 | မျိုးဆက် | 999999 |
+| 4494 | မျိုးပေါင်း | 999999 |
+| 4495 | မျိုးပေါင်းစု | 999999 |
+| 4496 | မျိုးရင်း | 999999 |
+| 4497 | မျိုးရိုး | 999999 |
+| 4498 | မျိုးရိုးပညာ | 999999 |
+| 4499 | မျိုးဥအိမ် | 999999 |
+| 4500 | မျော | 999999 |
+| 4501 | မျောက် | 999999 |
+| 4502 | မျောက်ချော | 999999 |
+| 4503 | မျောက်လုတ် | 999999 |
+| 4504 | မျောက်လောင်း | 999999 |
+| 4505 | မျှင် | 999999 |
+| 4506 | မျှစ် | 999999 |
+| 4507 | မျှစ်ချဉ် | 999999 |
+| 4508 | မျှတ | 999999 |
+| 4509 | မျှော်စင် | 999999 |
+| 4510 | မျှော်လင့် | 999999 |
+| 4511 | မျှော်လင့်ချက် | 999999 |
+| 4512 | မြ | 999999 |
+| 4513 | မြက် | 999999 |
+| 4514 | မြက်ခင်း | 999999 |
+| 4515 | မြက်ခုတ်ဓား | 999999 |
+| 4516 | မြက်ခြောက် | 999999 |
+| 4517 | မြင့် | 999999 |
+| 4518 | မြင့်မိုရ် | 999999 |
+| 4519 | မြင့်မြတ် | 999999 |
+| 4520 | မြင်း | 999999 |
+| 4521 | မြင်းကလေး | 999999 |
+| 4522 | မြင်းကျား | 999999 |
+| 4523 | မြင်းခြံ | 999999 |
+| 4524 | မြင်းခွာ | 999999 |
+| 4525 | မြင်းခွာရွက်သုပ် | 999999 |
+| 4526 | မြင်းစားဂျုံ | 999999 |
+| 4527 | မြင်းဆေး | 999999 |
+| 4528 | မြင်းတာရာ | 999999 |
+| 4529 | မြင်းမ | 999999 |
+| 4530 | မြင်းမကလေး | 999999 |
+| 4531 | မြင်းမိုရ် | 999999 |
+| 4532 | မြင်းမိုရ်တောင် | 999999 |
+| 4533 | မြင်းမိုရ်ပွဲ | 999999 |
+| 4534 | မြင်းလှည်း | 999999 |
+| 4535 | မြင်းသံခွာ | 999999 |
+| 4536 | မြစ် | 999999 |
+| 4537 | မြစ်ကမ်း | 999999 |
+| 4538 | မြစ်ကြီးနား | 999999 |
+| 4539 | မြည် | 999999 |
+| 4540 | မြည်း | 999999 |
+| 4541 | မြတ် | 999999 |
+| 4542 | မြတ်နိုး | 999999 |
+| 4543 | မြတ်လေး | 999999 |
+| 4544 | မြန် | 999999 |
+| 4545 | မြန်ဆန် | 999999 |
+| 4546 | မြန်နှုန်းပြကိရိယာ | 999999 |
+| 4547 | မြန်မာ | 999999 |
+| 4548 | မြန်မာကြီး | 999999 |
+| 4549 | မြန်မာလိုကြီး | 999999 |
+| 4550 | မြန်မြန် | 999999 |
+| 4551 | မြန်မြန်ဆန်ဆန် | 999999 |
+| 4552 | မြမ္မာ | 999999 |
+| 4553 | မြဝတီ | 999999 |
+| 4554 | မြား | 999999 |
+| 4555 | မြားပစ် | 999999 |
+| 4556 | မြိန်ရာဟင်းကောင်း ခင်ရာဆွေမျိုး | 999999 |
+| 4557 | မြိုက်ခနဲ | 999999 |
+| 4558 | မြို့စား | 999999 |
+| 4559 | မြို့တော် | 999999 |
+| 4560 | မြို့တော်ဝန် | 999999 |
+| 4561 | မြို့နယ် | 999999 |
+| 4562 | မြို့ပြနိုင်ငံ | 999999 |
+| 4563 | မြို့ဝန် | 999999 |
+| 4564 | မြို့အုပ် | 999999 |
+| 4565 | မြီး | 999999 |
+| 4566 | မြီးရှည် | 999999 |
+| 4567 | မြီးရှေ | 999999 |
+| 4568 | မြုပ် | 999999 |
+| 4569 | မြူစွမ် | 999999 |
+| 4570 | မြေ | 999999 |
+| 4571 | မြေကြီး | 999999 |
+| 4572 | မြေကြီးလက်ခတ်မလွဲ | 999999 |
+| 4573 | မြေကွက် | 999999 |
+| 4574 | မြေချ | 999999 |
+| 4575 | မြေခွေး | 999999 |
+| 4576 | မြေစာ | 999999 |
+| 4577 | မြေညီထပ် | 999999 |
+| 4578 | မြေတောင်မြှောက် | 999999 |
+| 4579 | မြေနင်းခွာစိုက် | 999999 |
+| 4580 | မြေနုကျွန်းပေါ် | 999999 |
+| 4581 | မြေပုံ | 999999 |
+| 4582 | မြေပုံဆွဲပညာ | 999999 |
+| 4583 | မြေပုံသီး | 999999 |
+| 4584 | မြေပြင် | 999999 |
+| 4585 | မြေပြန့် | 999999 |
+| 4586 | မြေဖြူခဲ | 999999 |
+| 4587 | မြေမျို | 999999 |
+| 4588 | မြေမြုပ်မိုင်း | 999999 |
+| 4589 | မြေရိုင်း | 999999 |
+| 4590 | မြေရှင် | 999999 |
+| 4591 | မြေအောက် | 999999 |
+| 4592 | မြေအောက်ခန်း | 999999 |
+| 4593 | မြေအောက်မီးရထား | 999999 |
+| 4594 | မြေအောက်ရထား | 999999 |
+| 4595 | မြေဩဇာ | 999999 |
+| 4596 | မြောက် | 999999 |
+| 4597 | မြောက်ကိုရီးယား | 999999 |
+| 4598 | မြောက်မက်စီဒိုးနီးယား | 999999 |
+| 4599 | မြောက်အမေရိက | 999999 |
+| 4600 | မြောက်အိုင်ယာလန် | 999999 |
+| 4601 | မြောက်ဦး | 999999 |
+| 4602 | မြောင်း | 999999 |
+| 4603 | မြေး | 999999 |
+| 4604 | မြေးမ | 999999 |
+| 4605 | မြံမာ | 999999 |
+| 4606 | မြွေပါ | 999999 |
+| 4607 | မြွေဟောက် | 999999 |
+| 4608 | မြွှာ | 999999 |
+| 4609 | မြှင့်တင် | 999999 |
+| 4610 | မြှုပ်နှံ | 999999 |
+| 4611 | မြှောက်ပင့် | 999999 |
+| 4612 | မြှောက်ရကိန်း | 999999 |
+| 4613 | မြှောင် | 999999 |
+| 4614 | မွတ်စလင် | 999999 |
+| 4615 | မွန်ဂိုးလီးယား | 999999 |
+| 4616 | မွန်တီနီဂရိုး | 999999 |
+| 4617 | မွန်းစောင်း | 999999 |
+| 4618 | မွန်းတည့် | 999999 |
+| 4619 | မွန်းတိမ်း | 999999 |
+| 4620 | မွန်းလတ် | 999999 |
+| 4621 | မွန်းလွဲ | 999999 |
+| 4622 | မွာချီး | 999999 |
+| 4623 | မွေ့ရာ | 999999 |
+| 4624 | မွေးစား | 999999 |
+| 4625 | မွေးနေ့ | 999999 |
+| 4626 | မွေးနေ့ကိတ်မုန့် | 999999 |
+| 4627 | မွေးနေ့မင်္ဂလာပါ | 999999 |
+| 4628 | မွေးဖွား | 999999 |
+| 4629 | မွေးမြူ | 999999 |
+| 4630 | မွေးမြူရေး | 999999 |
+| 4631 | မွေးရပ် | 999999 |
+| 4632 | မွေးရပ်မြေ | 999999 |
+| 4633 | မွေးလက်မှတ် | 999999 |
+| 4634 | မွေးသက္ကရာဇ် | 999999 |
+| 4635 | မွှား | 999999 |
+| 4636 | မှင်စာ | 999999 |
+| 4637 | မှတ်ကျောက် | 999999 |
+| 4638 | မှတ်ချက် | 999999 |
+| 4639 | မှတ်စု | 999999 |
+| 4640 | မှတ်စုစာအုပ် | 999999 |
+| 4641 | မှတ်ဉာဏ် | 999999 |
+| 4642 | မှတ်တမ်း | 999999 |
+| 4643 | မှတ်တိုင် | 999999 |
+| 4644 | မှတ်ထား | 999999 |
+| 4645 | မှတ်ပုံတင် | 999999 |
+| 4646 | မှတ်မိ | 999999 |
+| 4647 | မှတ်မှတ်ရရ | 999999 |
+| 4648 | မှန်ကန် | 999999 |
+| 4649 | မှန်စာ | 999999 |
+| 4650 | မှန်စီရွှေချ | 999999 |
+| 4651 | မှန်တော့ | 999999 |
+| 4652 | မှန်ပါ့ဘုရား | 999999 |
+| 4653 | မှန်ပြောင်း | 999999 |
+| 4654 | မှန်ဖြူ | 999999 |
+| 4655 | မှန်ဘီလူး | 999999 |
+| 4656 | မှန်မှန် | 999999 |
+| 4657 | မှန်းချက် | 999999 |
+| 4658 | မှန်းဆ | 999999 |
+| 4659 | မှာထား | 999999 |
+| 4660 | မှိုင်းလုံးကော်ဇော | 999999 |
+| 4661 | မှီငြမ်း | 999999 |
+| 4662 | မှီငြမ်းပြု | 999999 |
+| 4663 | မှောင်ခိုဈေး | 999999 |
+| 4664 | မှောင်မည်း | 999999 |
+| 4665 | ယက္ခ | 999999 |
+| 4666 | ယက် | 999999 |
+| 4667 | ယက်ပန်း | 999999 |
+| 4668 | ယက်ပန်းစား | 999999 |
+| 4669 | ယကွင်း | 999999 |
+| 4670 | ယခင် | 999999 |
+| 4671 | ယင် | 999999 |
+| 4672 | ယင်ကောင် | 999999 |
+| 4673 | ယင်ပေါင် | 999999 |
+| 4674 | ယင်း | 999999 |
+| 4675 | ယင်းမာ | 999999 |
+| 4676 | ယင်းမာပင် | 999999 |
+| 4677 | ယစ် | 999999 |
+| 4678 | ယစ်ထုတ် | 999999 |
+| 4679 | ယဇ် | 999999 |
+| 4680 | ယဇ် ပလ္လင် | 999999 |
+| 4681 | ယဉ် | 999999 |
+| 4682 | ယဉ်ကျေး | 999999 |
+| 4683 | ယဉ်ကျေးမှု | 999999 |
+| 4684 | ယတြာ | 999999 |
+| 4685 | ယတြာချေ | 999999 |
+| 4686 | ယနေ့ | 999999 |
+| 4687 | ယန္တရား | 999999 |
+| 4688 | ယန်း | 999999 |
+| 4689 | ယပက်လက် | 999999 |
+| 4690 | ယပင့် | 999999 |
+| 4691 | ယပ် | 999999 |
+| 4692 | ယပ်တောင် | 999999 |
+| 4693 | ယမက | 999999 |
+| 4694 | ယမကာ | 999999 |
+| 4695 | ယမင်း | 999999 |
+| 4696 | ယမနေ | 999999 |
+| 4697 | ယမန်နှစ် | 999999 |
+| 4698 | ယမမင်း | 999999 |
+| 4699 | ယမုန်နာ | 999999 |
+| 4700 | ယမ်း | 999999 |
+| 4701 | ယမ်းတောင့် | 999999 |
+| 4702 | ယမ်းမှုန့် | 999999 |
+| 4703 | ယဝဒီပ | 999999 |
+| 4704 | ယသောဓရာ | 999999 |
+| 4705 | ယအ္ကူဗ် | 999999 |
+| 4706 | ယာ | 999999 |
+| 4707 | ယာခင်း | 999999 |
+| 4708 | ယာဉ် | 999999 |
+| 4709 | ယာဉ်မောင်း | 999999 |
+| 4710 | ယာဉ်မောင်းလိုင်စင် | 999999 |
+| 4711 | ယာဉ်ရပ် | 999999 |
+| 4712 | ယာဘ | 999999 |
+| 4713 | ယာမာ | 999999 |
+| 4714 | ယာယီ | 999999 |
+| 4715 | ယား | 999999 |
+| 4716 | ယိုး | 999999 |
+| 4717 | ယိုးဒယား | 999999 |
+| 4718 | ယိုးဒယားကြေးသွား | 999999 |
+| 4719 | ယိုးဒယားဆယ့်နှစ်ခန်း | 999999 |
+| 4720 | ယိုးဒယားနှဲသွား | 999999 |
+| 4721 | ယိုးဒယားသမင်လိုက် | 999999 |
+| 4722 | ယိုးဒယားသီချင်း | 999999 |
+| 4723 | ယိုးဒယားသံရှစ်မျိုး | 999999 |
+| 4724 | ယိုးဒယားအက | 999999 |
+| 4725 | ယီမင် | 999999 |
+| 4726 | ယုဂ် | 999999 |
+| 4727 | ယုဇန | 999999 |
+| 4728 | ယုတ္တိ | 999999 |
+| 4729 | ယုတ္တိဗေဒ | 999999 |
+| 4730 | ယုတ် | 999999 |
+| 4731 | ယုတ်မာ | 999999 |
+| 4732 | ယုန် | 999999 |
+| 4733 | ယုံကြည် | 999999 |
+| 4734 | ယုံကြည်မှု | 999999 |
+| 4735 | ယူကရိန်း | 999999 |
+| 4736 | ယူဂန်းဒါး | 999999 |
+| 4737 | ယူဂိုဆလားဗီးယား | 999999 |
+| 4738 | ယူဆ | 999999 |
+| 4739 | ယူနစ် | 999999 |
+| 4740 | ယူနိုက်တက်ကင်းဒမ်း | 999999 |
+| 4741 | ယူနီဖောင်း | 999999 |
+| 4742 | ယူနီဘာစီတီ | 999999 |
+| 4743 | ယူနီယန် | 999999 |
+| 4744 | ယူရို | 999999 |
+| 4745 | ယူရေနတ် | 999999 |
+| 4746 | ယူရေးရှား | 999999 |
+| 4747 | ယူလာ | 999999 |
+| 4748 | ယေဘုယျ | 999999 |
+| 4749 | ယေရေဗန် | 999999 |
+| 4750 | ယေရှု | 999999 |
+| 4751 | ယောက္ခ | 999999 |
+| 4752 | ယောက္ခထီး | 999999 |
+| 4753 | ယောက္ခမ | 999999 |
+| 4754 | ယောက် | 999999 |
+| 4755 | ယောက်ဖ | 999999 |
+| 4756 | ယောက်မ | 999999 |
+| 4757 | ယောက်သွား | 999999 |
+| 4758 | ယောက်ျား | 999999 |
+| 4759 | ယောက်ျားလျာ | 999999 |
+| 4760 | ယောဂ | 999999 |
+| 4761 | ယောင် | 999999 |
+| 4762 | ယောင်း | 999999 |
+| 4763 | ယောဇနာ | 999999 |
+| 4764 | ယောနိ | 999999 |
+| 4765 | ယဲ့ယဲ့ | 999999 |
+| 4766 | ယွန်းဇဝါ | 999999 |
+| 4767 | ယွန်းထည် | 999999 |
+| 4768 | ယွန်းထည်သရိုး | 999999 |
+| 4769 | ယွန်းပန်း | 999999 |
+| 4770 | ယွန်းပန်းချီ | 999999 |
+| 4771 | ယွန်းပေါင်ပုရပိုက် | 999999 |
+| 4772 | ယွန်းယွန်း | 999999 |
+| 4773 | ယွမ် | 999999 |
+| 4774 | ယှဉ်ပြိုင် | 999999 |
+| 4775 | ယှဉ်ဖက် | 999999 |
+| 4776 | ယှဉ်း | 999999 |
+| 4777 | ရကောက် | 999999 |
+| 4778 | ရက် | 999999 |
+| 4779 | ရက်ကန်း | 999999 |
+| 4780 | ရက်ကန်းစင် | 999999 |
+| 4781 | ရက်စက် | 999999 |
+| 4782 | ရက်စွဲ | 999999 |
+| 4783 | ရက်ထပ်နှစ် | 999999 |
+| 4784 | ရက်ပိုင်း | 999999 |
+| 4785 | ရက်ရာဇာ | 999999 |
+| 4786 | ရက်ရော | 999999 |
+| 4787 | ရက်သတ္တပတ် | 999999 |
+| 4788 | ရက်သား | 999999 |
+| 4789 | ရခိုင် | 999999 |
+| 4790 | ရင့် | 999999 |
+| 4791 | ရင့်သန် | 999999 |
+| 4792 | ရင့်သီး | 999999 |
+| 4793 | ရင်ခုန် | 999999 |
+| 4794 | ရင်ခံ | 999999 |
+| 4795 | ရင်ခွင် | 999999 |
+| 4796 | ရင်ခွဲရုံ | 999999 |
+| 4797 | ရင်ဆိုင် | 999999 |
+| 4798 | ရင်ထိုးတံဆိပ် | 999999 |
+| 4799 | ရင်ပတ် | 999999 |
+| 4800 | ရင်ပြင် | 999999 |
+| 4801 | ရင်ဖို | 999999 |
+| 4802 | ရင်ဖုံး | 999999 |
+| 4803 | ရင်ဖုံးအင်္ကျီ | 999999 |
+| 4804 | ရင်ဖွင့် | 999999 |
+| 4805 | ရင်ဘတ် | 999999 |
+| 4806 | ရင်း | 999999 |
+| 4807 | ရင်းငွေ | 999999 |
+| 4808 | ရင်းနှီး | 999999 |
+| 4809 | ရင်းနှီးမြှုပ်နှံ | 999999 |
+| 4810 | ရင်းနှီးမြှုပ်နှံမှု | 999999 |
+| 4811 | ရင်းနှီးမြှုပ်နှံသူ | 999999 |
+| 4812 | ရင်းမြစ် | 999999 |
+| 4813 | ရင်းရင်းနှီးနှီး | 999999 |
+| 4814 | ရင်းရဲ | 999999 |
+| 4815 | ရစ် | 999999 |
+| 4816 | ရစ်ပတ် | 999999 |
+| 4817 | ရည် | 999999 |
+| 4818 | ရည်စူး | 999999 |
+| 4819 | ရည်မှန်းချက် | 999999 |
+| 4820 | ရည်ရွယ် | 999999 |
+| 4821 | ရည်ရွယ်ချက် | 999999 |
+| 4822 | ရည်း | 999999 |
+| 4823 | ရည်းစား | 999999 |
+| 4824 | ရည်းစားစာ | 999999 |
+| 4825 | ရဋ္ဌ | 999999 |
+| 4826 | ရတနာ | 999999 |
+| 4827 | ရတနာပုံ | 999999 |
+| 4828 | ရတနာပူရ | 999999 |
+| 4829 | ရတနာသိင်္ဃ | 999999 |
+| 4830 | ရတနာသုံးပါး | 999999 |
+| 4831 | ရတီ | 999999 |
+| 4832 | ရထား | 999999 |
+| 4833 | ရန်ကင်း | 999999 |
+| 4834 | ရန်ကုန် | 999999 |
+| 4835 | ရန်ပုံငွေ | 999999 |
+| 4836 | ရန်ပြု | 999999 |
+| 4837 | ရန်ဖြစ် | 999999 |
+| 4838 | ရန်လို | 999999 |
+| 4839 | ရန်သူ | 999999 |
+| 4840 | ရန်သူမျိုးငါးပါး | 999999 |
+| 4841 | ရန်း | 999999 |
+| 4842 | ရပါတယ် | 999999 |
+| 4843 | ရပ်ကွက် | 999999 |
+| 4844 | ရမုံး | 999999 |
+| 4845 | ရမ္မက် | 999999 |
+| 4846 | ရမ် | 999999 |
+| 4847 | ရမ်းရမ်း | 999999 |
+| 4848 | ရယူ | 999999 |
+| 4849 | ရယ်မော | 999999 |
+| 4850 | ရရစ် | 999999 |
+| 4851 | ရရှိ | 999999 |
+| 4852 | ရလဒ် | 999999 |
+| 4853 | ရဝမ်ဒါ | 999999 |
+| 4854 | ရဝိန် | 999999 |
+| 4855 | ရဝေ | 999999 |
+| 4856 | ရဝေတိုင် | 999999 |
+| 4857 | ရသ | 999999 |
+| 4858 | ရသစာပေ | 999999 |
+| 4859 | ရသာ | 999999 |
+| 4860 | ရသာရုံ | 999999 |
+| 4861 | ရသေ့ | 999999 |
+| 4862 | ရဟတ် | 999999 |
+| 4863 | ရဟတ်ယာဉ် | 999999 |
+| 4864 | ရဟန်း | 999999 |
+| 4865 | ရအောင် | 999999 |
+| 4866 | ရာ | 999999 |
+| 4867 | ရာခိုင်နှုန်း | 999999 |
+| 4868 | ရာဂ | 999999 |
+| 4869 | ရာစု | 999999 |
+| 4870 | ရာစုနှစ် | 999999 |
+| 4871 | ရာဇ | 999999 |
+| 4872 | ရာဇဂုရု | 999999 |
+| 4873 | ရာဇဌာန် | 999999 |
+| 4874 | ရာဇဝင် | 999999 |
+| 4875 | ရာဇဝတ် | 999999 |
+| 4876 | ရာဇဝတ်ကောင် | 999999 |
+| 4877 | ရာဇသတ် | 999999 |
+| 4878 | ရာဇာ | 999999 |
+| 4879 | ရာဇာဓိရာဇဂုရု | 999999 |
+| 4880 | ရာတန်စေ့ | 999999 |
+| 4881 | ရာထူး | 999999 |
+| 4882 | ရာထူးတိုး | 999999 |
+| 4883 | ရာဘ | 999999 |
+| 4884 | ရာဘတ် | 999999 |
+| 4885 | ရာဘာ | 999999 |
+| 4886 | ရာမ | 999999 |
+| 4887 | ရာမည | 999999 |
+| 4888 | ရာရာစစ | 999999 |
+| 4889 | ရာဝဏ | 999999 |
+| 4890 | ရာသီ | 999999 |
+| 4891 | ရာသီရုပ် | 999999 |
+| 4892 | ရာသီဥတု | 999999 |
+| 4893 | ရာဟု | 999999 |
+| 4894 | ရာဟုဂြိုဟ် | 999999 |
+| 4895 | ရာဟုလာ | 999999 |
+| 4896 | ရား | 999999 |
+| 4897 | ရိက္ခါ | 999999 |
+| 4898 | ရိက္ခာ | 999999 |
+| 4899 | ရိတ်သိမ်း | 999999 |
+| 4900 | ရိပ်မိ | 999999 |
+| 4901 | ရိပ်ရိပ် | 999999 |
+| 4902 | ရိပ်ရိပ်ရိပ်ရိပ် | 999999 |
+| 4903 | ရိပ်သာ | 999999 |
+| 4904 | ရိုက်နှိပ် | 999999 |
+| 4905 | ရိုင်ဖယ် | 999999 |
+| 4906 | ရိုင်ရိုင် | 999999 |
+| 4907 | ရိုဟင်ဂျာ | 999999 |
+| 4908 | ရိုး | 999999 |
+| 4909 | ရိုးစင်း | 999999 |
+| 4910 | ရိုးရာ | 999999 |
+| 4911 | ရိုးရာအမည် | 999999 |
+| 4912 | ရိုးရိုး | 999999 |
+| 4913 | ရိုးသား | 999999 |
+| 4914 | ရီကော်ဒါ | 999999 |
+| 4915 | ရီဂါ | 999999 |
+| 4916 | ရုက္ခစိုး | 999999 |
+| 4917 | ရုက္ခဗေဒ | 999999 |
+| 4918 | ရုက္ခဗေဒဥယျာဉ် | 999999 |
+| 4919 | ရုတ်တရက် | 999999 |
+| 4920 | ရုတ်ရုတ်ရုတ်ရုတ် | 999999 |
+| 4921 | ရုန်းရုန်းရုန်းရုန်း | 999999 |
+| 4922 | ရုပ်ကလာပ် | 999999 |
+| 4923 | ရုပ်တု | 999999 |
+| 4924 | ရုပ်ပုံ | 999999 |
+| 4925 | ရုပ်ပြ | 999999 |
+| 4926 | ရုပ်ဖျက် | 999999 |
+| 4927 | ရုပ်မြင်သံကြား | 999999 |
+| 4928 | ရုပ်ရှင် | 999999 |
+| 4929 | ရုပ်ရှင်မင်းသမီး | 999999 |
+| 4930 | ရုပ်ရှင်မင်းသား | 999999 |
+| 4931 | ရုပ်ရှင်ရုံ | 999999 |
+| 4932 | ရုပ်လုံး | 999999 |
+| 4933 | ရုပ်လုံးပေါ် | 999999 |
+| 4934 | ရုပ်ဝါဒ | 999999 |
+| 4935 | ရုပ်သေး | 999999 |
+| 4936 | ရုပ်သေးရုပ် | 999999 |
+| 4937 | ရုပ်သေးအစိုးရ | 999999 |
+| 4938 | ရုဘစ်ကုဗတုံး | 999999 |
+| 4939 | ရုရှား | 999999 |
+| 4940 | ရုရှားဖယ်ဒရေးရှင်း | 999999 |
+| 4941 | ရုံတင် | 999999 |
+| 4942 | ရုံးခန်း | 999999 |
+| 4943 | ရုံးတက် | 999999 |
+| 4944 | ရုံးပတီ | 999999 |
+| 4945 | ရုံးပိတ်ရက် | 999999 |
+| 4946 | ရူပကအလင်္ကာ | 999999 |
+| 4947 | ရူပနက္ခတ္တဗေဒ | 999999 |
+| 4948 | ရူပဗေဒ | 999999 |
+| 4949 | ရူပါရုံ | 999999 |
+| 4950 | ရူပီး | 999999 |
+| 4951 | ရူမေးနီးယား | 999999 |
+| 4952 | ရူးမူး | 999999 |
+| 4953 | ရူးသွပ် | 999999 |
+| 4954 | ရူးသွပ်ခြင်း | 999999 |
+| 4955 | ရေ | 999999 |
+| 4956 | ရေကတော့ | 999999 |
+| 4957 | ရေကန် | 999999 |
+| 4958 | ရေကာတာ | 999999 |
+| 4959 | ရေကူး | 999999 |
+| 4960 | ရေကူးကန် | 999999 |
+| 4961 | ရေကျ | 999999 |
+| 4962 | ရေကြီး | 999999 |
+| 4963 | ရေကြီးခြင်း | 999999 |
+| 4964 | ရေကြီးမှု | 999999 |
+| 4965 | ရေကြံ့ | 999999 |
+| 4966 | ရေခဲ | 999999 |
+| 4967 | ရေခဲခေတ် | 999999 |
+| 4968 | ရေခဲခြစ် | 999999 |
+| 4969 | ရေခဲတိုက် | 999999 |
+| 4970 | ရေခဲတောင် | 999999 |
+| 4971 | ရေခဲမုန့် | 999999 |
+| 4972 | ရေခဲမြစ် | 999999 |
+| 4973 | ရေခဲသေတ္တာ | 999999 |
+| 4974 | ရေချို | 999999 |
+| 4975 | ရေချိုး | 999999 |
+| 4976 | ရေချိုးခန်း | 999999 |
+| 4977 | ရေခွက် | 999999 |
+| 4978 | ရေဂျာဗစ် | 999999 |
+| 4979 | ရေငတ် | 999999 |
+| 4980 | ရေငတ်တယ် | 999999 |
+| 4981 | ရေငန် | 999999 |
+| 4982 | ရေငုပ် | 999999 |
+| 4983 | ရေငုပ်သင်္ဘော | 999999 |
+| 4984 | ရေငွေ့ | 999999 |
+| 4985 | ရေစက် | 999999 |
+| 4986 | ရေစက်ကုန် | 999999 |
+| 4987 | ရေစက်ချ | 999999 |
+| 4988 | ရေစက်ဆုံ | 999999 |
+| 4989 | ရေစစ္စရီ | 999999 |
+| 4990 | ရေစီး | 999999 |
+| 4991 | ရေဆာ | 999999 |
+| 4992 | ရေဆေး | 999999 |
+| 4993 | ရေညှိ | 999999 |
+| 4994 | ရေတက် | 999999 |
+| 4995 | ရေတပ် | 999999 |
+| 4996 | ရေတိမ် | 999999 |
+| 4997 | ရေတံခွန် | 999999 |
+| 4998 | ရေတွင်း | 999999 |
+| 4999 | ရေဒါ | 999999 |
+| 5000 | ရေဒီယို | 999999 |
+| 5001 | ရေနဂါး | 999999 |
+| 5002 | ရေနံ | 999999 |
+| 5003 | ရေနံချောင်း | 999999 |
+| 5004 | ရေနံဆီ | 999999 |
+| 5005 | ရေနွေး | 999999 |
+| 5006 | ရေနွေးကြမ်း | 999999 |
+| 5007 | ရေနွေးဘူး | 999999 |
+| 5008 | ရေနွေးအိုး | 999999 |
+| 5009 | ရေပန်း | 999999 |
+| 5010 | ရေပန်းစား | 999999 |
+| 5011 | ရေပိုက် | 999999 |
+| 5012 | ရေပေါ်ဆီ | 999999 |
+| 5013 | ရေဘူး | 999999 |
+| 5014 | ရေဘေး | 999999 |
+| 5015 | ရေဘေးဒုက္ခသည် | 999999 |
+| 5016 | ရေမိုင် | 999999 |
+| 5017 | ရေမြင်း | 999999 |
+| 5018 | ရေမြေသခင် | 999999 |
+| 5019 | ရေမွှေး | 999999 |
+| 5020 | ရေမှုတ် | 999999 |
+| 5021 | ရေယုန် | 999999 |
+| 5022 | ရေရာ | 999999 |
+| 5023 | ရေရေလည်လည် | 999999 |
+| 5024 | ရေလက်ကြား | 999999 |
+| 5025 | ရေလက်ဝါး | 999999 |
+| 5026 | ရေလည် | 999999 |
+| 5027 | ရေလုပ်သား | 999999 |
+| 5028 | ရေဝတ | 999999 |
+| 5029 | ရေဝတဘုရား | 999999 |
+| 5030 | ရေသပ္ပါယ် | 999999 |
+| 5031 | ရေသူ | 999999 |
+| 5032 | ရေသူမ | 999999 |
+| 5033 | ရေအိုး | 999999 |
+| 5034 | ရော | 999999 |
+| 5035 | ရောက် | 999999 |
+| 5036 | ရောက်တာ | 999999 |
+| 5037 | ရောဂန္တရကပ် | 999999 |
+| 5038 | ရောဂါ | 999999 |
+| 5039 | ရောဂါဗေဒ | 999999 |
+| 5040 | ရောင် | 999999 |
+| 5041 | ရောင်ခြည် | 999999 |
+| 5042 | ရောင်း | 999999 |
+| 5043 | ရောင်းဝယ် | 999999 |
+| 5044 | ရောင်းသူ | 999999 |
+| 5045 | ရောမ | 999999 |
+| 5046 | ရောမဂဏန်း | 999999 |
+| 5047 | ရော်ဘာ | 999999 |
+| 5048 | ရေး | 999999 |
+| 5049 | ရေးချ | 999999 |
+| 5050 | ရေးရေး | 999999 |
+| 5051 | ရဲစခန်း | 999999 |
+| 5052 | ရဲတိုက် | 999999 |
+| 5053 | ရဲဘော် | 999999 |
+| 5054 | ရဲမက် | 999999 |
+| 5055 | ရဲမေ | 999999 |
+| 5056 | ရဲရင့် | 999999 |
+| 5057 | ရဲရဲဝံ့ဝံ့ | 999999 |
+| 5058 | ရဲဝံ့ | 999999 |
+| 5059 | ရဲသား | 999999 |
+| 5060 | ရဲအရာရှိ | 999999 |
+| 5061 | ရွက်ကျပင်ပေါက် | 999999 |
+| 5062 | ရွက်ကြမ်း | 999999 |
+| 5063 | ရွက်ကြမ်းရေကျို | 999999 |
+| 5064 | ရွက်စုံဖွင့် | 999999 |
+| 5065 | ရွက်တိုင် | 999999 |
+| 5066 | ရွက်ပုန်းသီး | 999999 |
+| 5067 | ရွက်လှေ | 999999 |
+| 5068 | ရွတ်ရွတ် | 999999 |
+| 5069 | ရွာစား | 999999 |
+| 5070 | ရွာသား | 999999 |
+| 5071 | ရွာသူကြီး | 999999 |
+| 5072 | ရွာသူရွာသား | 999999 |
+| 5073 | ရွေးကောက် | 999999 |
+| 5074 | ရွေးကောက်ပွဲ | 999999 |
+| 5075 | ရွေးချယ် | 999999 |
+| 5076 | ရွေးချယ်တင်မြှောက်ပွဲ | 999999 |
+| 5077 | ရွှေကြည် | 999999 |
+| 5078 | ရွှေချည်ထိုး | 999999 |
+| 5079 | ရွှေချီပူတင်း | 999999 |
+| 5080 | ရွှေချောင်း | 999999 |
+| 5081 | ရွှေတောင် | 999999 |
+| 5082 | ရွှေတောင်ခေါက်ဆွဲ | 999999 |
+| 5083 | ရွှေတံဆိပ် | 999999 |
+| 5084 | ရွှေတြိဂံ | 999999 |
+| 5085 | ရွှေထမင်း | 999999 |
+| 5086 | ရွှေနန်းရွှေပြာသာဒ်သခင် | 999999 |
+| 5087 | ရွှေနန်းရှင်ဘုရား | 999999 |
+| 5088 | ရွှေပဲ | 999999 |
+| 5089 | ရွှေပြည်စိုး | 999999 |
+| 5090 | ရွှေဖရုံသီး | 999999 |
+| 5091 | ရွှေဖြူ | 999999 |
+| 5092 | ရွှေဘို | 999999 |
+| 5093 | ရွှေမျက်ပါး | 999999 |
+| 5094 | ရွှေရင်အေး | 999999 |
+| 5095 | ရွှံ့ပွက် | 999999 |
+| 5096 | ရှင်တို့ | 999999 |
+| 5097 | ရှင်ပြု | 999999 |
+| 5098 | ရှင်ဘုရင် | 999999 |
+| 5099 | ရှင်မွေ့ | 999999 |
+| 5100 | ရှင်းပြ | 999999 |
+| 5101 | ရှင်းရှင်း | 999999 |
+| 5102 | ရှင်းလင်း | 999999 |
+| 5103 | ရှစ်ပါးသီလ | 999999 |
+| 5104 | ရှစ်လ | 999999 |
+| 5105 | ရှဉ့် | 999999 |
+| 5106 | ရှဉ်း | 999999 |
+| 5107 | ရှည်မျော | 999999 |
+| 5108 | ရှမ်ပိန် | 999999 |
+| 5109 | ရှမ်းခေါက်ဆွဲ | 999999 |
+| 5110 | ရှမ်းတိုဟူး | 999999 |
+| 5111 | ရှယ်ယာ | 999999 |
+| 5112 | ရှလကာရည် | 999999 |
+| 5113 | ရှလပတ်ရည် | 999999 |
+| 5114 | ရှာဖွေ | 999999 |
+| 5115 | ရှာမှီး | 999999 |
+| 5116 | ရှာရှာဖွေဖွေ | 999999 |
+| 5117 | ရှိခိုး | 999999 |
+| 5118 | ရှိစုမဲ့စု | 999999 |
+| 5119 | ရှိန်းခို | 999999 |
+| 5120 | ရှီကာဂို | 999999 |
+| 5121 | ရှုခင်း | 999999 |
+| 5122 | ရှုထောင့် | 999999 |
+| 5123 | ရှူရှိုက် | 999999 |
+| 5124 | ရှူးပျံ | 999999 |
+| 5125 | ရှူးဖိနပ် | 999999 |
+| 5126 | ရှူးရှူးဒိုင်းဒိုင်း | 999999 |
+| 5127 | ရှူးရှူးရှားရှား | 999999 |
+| 5128 | ရှူးရှူးရှဲရှဲ | 999999 |
+| 5129 | ရှောက်နု | 999999 |
+| 5130 | ရှောင်လွှဲ | 999999 |
+| 5131 | ရှော့ပင်းစင်တာ | 999999 |
+| 5132 | ရှေ့ကပေါက် | 999999 |
+| 5133 | ရှေ့ဆက် | 999999 |
+| 5134 | ရှေ့ဆီး | 999999 |
+| 5135 | ရှေ့ထိုး | 999999 |
+| 5136 | ရှေ့နေ | 999999 |
+| 5137 | ရှေ့နေချုပ် | 999999 |
+| 5138 | ရှေ့ရုံး | 999999 |
+| 5139 | ရှေးခေတ်ဂရိ | 999999 |
+| 5140 | ရှေးစကား | 999999 |
+| 5141 | ရှေးဆန် | 999999 |
+| 5142 | ရှေးရိုးစွဲဝါဒ | 999999 |
+| 5143 | ရှေးဟောင်း | 999999 |
+| 5144 | ရှေးဟောင်းသုတေသန | 999999 |
+| 5145 | ရှေးဦးသူနာပြု | 999999 |
+| 5146 | ရဿ | 999999 |
+| 5147 | လက္ခဏ | 999999 |
+| 5148 | လက္ခဏာ | 999999 |
+| 5149 | လက္ခဏာကြည့် | 999999 |
+| 5150 | လက္ခဏာရေးသုံးပါး | 999999 |
+| 5151 | လက်ကိုင်တုတ် | 999999 |
+| 5152 | လက်ကိုင်ပဝါ | 999999 |
+| 5153 | လက်ကိုင်အိတ် | 999999 |
+| 5154 | လက်ကောက် | 999999 |
+| 5155 | လက်ကွက် | 999999 |
+| 5156 | လက်ခတ် | 999999 |
+| 5157 | လက်ခလယ် | 999999 |
+| 5158 | လက်ခံ | 999999 |
+| 5159 | လက်ချား | 999999 |
+| 5160 | လက်ချောင်း | 999999 |
+| 5161 | လက်ခြား | 999999 |
+| 5162 | လက်စားချေ | 999999 |
+| 5163 | လက်စွပ် | 999999 |
+| 5164 | လက်ဆင့်ကမ်း | 999999 |
+| 5165 | လက်ဆောင် | 999999 |
+| 5166 | လက်ဆွဲသေတ္တာ | 999999 |
+| 5167 | လက်ဆွဲအိတ် | 999999 |
+| 5168 | လက်ညှိုး | 999999 |
+| 5169 | လက်ညှိုးထိုး | 999999 |
+| 5170 | လက်တင် | 999999 |
+| 5171 | လက်တင်အမေရိက | 999999 |
+| 5172 | လက်တန်း | 999999 |
+| 5173 | လက်တို | 999999 |
+| 5174 | လက်ထက် | 999999 |
+| 5175 | လက်ထပ် | 999999 |
+| 5176 | လက်ထပ်ခြင်း | 999999 |
+| 5177 | လက်ထိတ် | 999999 |
+| 5178 | လက်ထောက် | 999999 |
+| 5179 | လက်နက် | 999999 |
+| 5180 | လက်နှိပ်စက် | 999999 |
+| 5181 | လက်နှီးစုတ် | 999999 |
+| 5182 | လက်ပစ်ဗုံး | 999999 |
+| 5183 | လက်ပတ် | 999999 |
+| 5184 | လက်ပတ်နာရီ | 999999 |
+| 5185 | လက်ပမ်း | 999999 |
+| 5186 | လက်ပံ | 999999 |
+| 5187 | လက်ပံခါး | 999999 |
+| 5188 | လက်ပွေ့အိတ် | 999999 |
+| 5189 | လက်ဖက် | 999999 |
+| 5190 | လက်ဖက်ခြောက် | 999999 |
+| 5191 | လက်ဖက်စို | 999999 |
+| 5192 | လက်ဖက်ထုပ် | 999999 |
+| 5193 | လက်ဖက်ရည် | 999999 |
+| 5194 | လက်ဖက်ရည်ကြမ်း | 999999 |
+| 5195 | လက်ဖက်ရည်ဆိုင် | 999999 |
+| 5196 | လက်ဖက်ရည်ဖိုး | 999999 |
+| 5197 | လက်ဖက်ရည်အချို | 999999 |
+| 5198 | လက်ဖက်သုပ် | 999999 |
+| 5199 | လက်ဘနွန် | 999999 |
+| 5200 | လက်မ | 999999 |
+| 5201 | လက်မောင်း | 999999 |
+| 5202 | လက်မှတ် | 999999 |
+| 5203 | လက်မှတ်စစ် | 999999 |
+| 5204 | လက်ရန်း | 999999 |
+| 5205 | လက်ရေး | 999999 |
+| 5206 | လက်ရွေးစင် | 999999 |
+| 5207 | လက်ရှည် | 999999 |
+| 5208 | လက်ရှိ | 999999 |
+| 5209 | လက်လွတ်စပယ် | 999999 |
+| 5210 | လက်လှုပ် | 999999 |
+| 5211 | လက်ဝတ်ရတနာ | 999999 |
+| 5212 | လက်ဝါး | 999999 |
+| 5213 | လက်ဝါးကပ်တိုင် | 999999 |
+| 5214 | လက်ဝဲ | 999999 |
+| 5215 | လက်ဝှေ့ | 999999 |
+| 5216 | လက်သည် | 999999 |
+| 5217 | လက်သည်း | 999999 |
+| 5218 | လက်သည်းကွင်း | 999999 |
+| 5219 | လက်သန်း | 999999 |
+| 5220 | လက်သမား | 999999 |
+| 5221 | လက်သီး | 999999 |
+| 5222 | လက်သုတ်ပဝါ | 999999 |
+| 5223 | လက်သုပ်စုံ | 999999 |
+| 5224 | လက်သူကြွယ် | 999999 |
+| 5225 | လက်ဟန်ခြေဟန် | 999999 |
+| 5226 | လက်အိတ် | 999999 |
+| 5227 | လက်အုပ်ချီ | 999999 |
+| 5228 | လက်ဦး | 999999 |
+| 5229 | လက်ဦးဆရာ | 999999 |
+| 5230 | လကြတ် | 999999 |
+| 5231 | လကွယ် | 999999 |
+| 5232 | လခ | 999999 |
+| 5233 | လခြမ်း | 999999 |
+| 5234 | လခြမ်းဆိုင်း | 999999 |
+| 5235 | လငယ် | 999999 |
+| 5236 | လင့် | 999999 |
+| 5237 | လင်ကောင်ပိုး | 999999 |
+| 5238 | လင်ငယ် | 999999 |
+| 5239 | လင်ပန်း | 999999 |
+| 5240 | လင်မယား | 999999 |
+| 5241 | လင်း | 999999 |
+| 5242 | လင်းကျင်း | 999999 |
+| 5243 | လင်းကွင်း | 999999 |
+| 5244 | လင်းဆွဲ | 999999 |
+| 5245 | လင်းဇင်း | 999999 |
+| 5246 | လင်းတ | 999999 |
+| 5247 | လင်းနို့ | 999999 |
+| 5248 | လင်းပိုင် | 999999 |
+| 5249 | လင်းမြွေ | 999999 |
+| 5250 | လင်းယဉ် | 999999 |
+| 5251 | လင်းယုန် | 999999 |
+| 5252 | လင်းလင်းကျင်းကျင်း | 999999 |
+| 5253 | လင်္ကာ | 999999 |
+| 5254 | လစဉ် | 999999 |
+| 5255 | လစာ | 999999 |
+| 5256 | လစ် | 999999 |
+| 5257 | လစ်စဘွန်း | 999999 |
+| 5258 | လစ်တန်စတိန်း | 999999 |
+| 5259 | လစ်ဗျား | 999999 |
+| 5260 | လစ်သူယေးနီးယား | 999999 |
+| 5261 | လဆန်း | 999999 |
+| 5262 | လဆုတ် | 999999 |
+| 5263 | လဆွဲ | 999999 |
+| 5264 | လည် | 999999 |
+| 5265 | လည်ချောင်း | 999999 |
+| 5266 | လည်စည်း | 999999 |
+| 5267 | လည်ဆွဲ | 999999 |
+| 5268 | လည်ပင်း | 999999 |
+| 5269 | လည်ပင်းကြီးရောဂါ | 999999 |
+| 5270 | လည်လိမ်နာ | 999999 |
+| 5271 | လည်း | 999999 |
+| 5272 | လည်းကောင်း | 999999 |
+| 5273 | လတ် | 999999 |
+| 5274 | လတ်ဆတ် | 999999 |
+| 5275 | လတ်ဗီယာ | 999999 |
+| 5276 | လဒ် | 999999 |
+| 5277 | လန့် | 999999 |
+| 5278 | လန်ချား | 999999 |
+| 5279 | လန်ဒန် | 999999 |
+| 5280 | လန်း | 999999 |
+| 5281 | လန်းဆန်း | 999999 |
+| 5282 | လပို့ | 999999 |
+| 5283 | လပြည့် | 999999 |
+| 5284 | လပြည့်နေ့ | 999999 |
+| 5285 | လပြည့်ဝန်း | 999999 |
+| 5286 | လမု | 999999 |
+| 5287 | လမုန့် | 999999 |
+| 5288 | လမ်း | 999999 |
+| 5289 | လမ်းကြား | 999999 |
+| 5290 | လမ်းကြောင်း | 999999 |
+| 5291 | လမ်းဆုံ | 999999 |
+| 5292 | လမ်းညွှန် | 999999 |
+| 5293 | လမ်းပျောက် | 999999 |
+| 5294 | လမ်းပြ | 999999 |
+| 5295 | လမ်းဖယ် | 999999 |
+| 5296 | လမ်းဘေး | 999999 |
+| 5297 | လမ်းဘေးစာ | 999999 |
+| 5298 | လမ်းဘေးဆိုင် | 999999 |
+| 5299 | လမ်းမကြီး | 999999 |
+| 5300 | လမ်းမှားလိုက် | 999999 |
+| 5301 | လမ်းလျှောက် | 999999 |
+| 5302 | လမ်းသရဲ | 999999 |
+| 5303 | လမွတ် | 999999 |
+| 5304 | လယ်ထွန် | 999999 |
+| 5305 | လယ်ထွန်မင်္ဂလာ | 999999 |
+| 5306 | လယ်ပြင် | 999999 |
+| 5307 | လယ်ယာ | 999999 |
+| 5308 | လယ်သမား | 999999 |
+| 5309 | လဝက | 999999 |
+| 5310 | လသာ | 999999 |
+| 5311 | လသာဆောင် | 999999 |
+| 5312 | လသာတုန်း ဗိုင်းငင် | 999999 |
+| 5313 | လဟု | 999999 |
+| 5314 | လာ | 999999 |
+| 5315 | လာဘ် | 999999 |
+| 5316 | လာဘ်စား | 999999 |
+| 5317 | လာဘ်တိတ် | 999999 |
+| 5318 | လာဘ်ထိုး | 999999 |
+| 5319 | လာဘ်ပိတ် | 999999 |
+| 5320 | လာဘ်ပေး | 999999 |
+| 5321 | လာအို | 999999 |
+| 5322 | လား | 999999 |
+| 5323 | လားရှိုး | 999999 |
+| 5324 | လားဟူ | 999999 |
+| 5325 | လိင်ဆက်ဆံ | 999999 |
+| 5326 | လိင်တံ | 999999 |
+| 5327 | လိင်ပညာ | 999999 |
+| 5328 | လိင်အင်္ဂါ | 999999 |
+| 5329 | လိပ်ကျောက် | 999999 |
+| 5330 | လိပ်ခါးဖားဖင် | 999999 |
+| 5331 | လိပ်ခေါင်း | 999999 |
+| 5332 | လိပ်ခေါင်းရောဂါ | 999999 |
+| 5333 | လိပ်စာ | 999999 |
+| 5334 | လိပ်ပြာ | 999999 |
+| 5335 | လိပ်ပြာငယ် | 999999 |
+| 5336 | လိပ်ပြာစဉ် | 999999 |
+| 5337 | လိပ်ပြာလုံ | 999999 |
+| 5338 | လိပ်ပြာသန့် | 999999 |
+| 5339 | လိမ့်မည် | 999999 |
+| 5340 | လိမ့်မယ် | 999999 |
+| 5341 | လိမ္မာ | 999999 |
+| 5342 | လိမ္မာပါးနပ် | 999999 |
+| 5343 | လိမ္မော် | 999999 |
+| 5344 | လိမ်ညာ | 999999 |
+| 5345 | လိမ်ညာသူ | 999999 |
+| 5346 | လိမ်းဆေး | 999999 |
+| 5347 | လိုက်ချီး | 999999 |
+| 5348 | လိုက်နာ | 999999 |
+| 5349 | လိုက်ပြေး | 999999 |
+| 5350 | လိုက်ဘေးရီးယား | 999999 |
+| 5351 | လိုက်လျော | 999999 |
+| 5352 | လိုက်လျောညီထွေ | 999999 |
+| 5353 | လိုချင် | 999999 |
+| 5354 | လိုင်ကီး | 999999 |
+| 5355 | လိုင်စင် | 999999 |
+| 5356 | လိုင်းကား | 999999 |
+| 5357 | လိုဏ် | 999999 |
+| 5358 | လိုဏ်ခေါင်း | 999999 |
+| 5359 | လိုဏ်ဂူ | 999999 |
+| 5360 | လိုလား | 999999 |
+| 5361 | လိုလို | 999999 |
+| 5362 | လိုလိုလားလား | 999999 |
+| 5363 | လိုအပ် | 999999 |
+| 5364 | လိုအပ်ချက် | 999999 |
+| 5365 | လိုး | 999999 |
+| 5366 | လီဆိုသို | 999999 |
+| 5367 | လီတာ | 999999 |
+| 5368 | လီသီယမ် | 999999 |
+| 5369 | လုပ်ကြံ | 999999 |
+| 5370 | လုပ်ကြံမှု | 999999 |
+| 5371 | လုပ်ခ | 999999 |
+| 5372 | လုပ်ငန်း | 999999 |
+| 5373 | လုပ်ငန်းခွင် | 999999 |
+| 5374 | လုပ်ဆောင် | 999999 |
+| 5375 | လုပ်နည်း | 999999 |
+| 5376 | လုပ်ဖော်ကိုင်ဖက် | 999999 |
+| 5377 | လုပ်ရည်ကိုင်ရည် | 999999 |
+| 5378 | လုပ်ရတ် | 999999 |
+| 5379 | လုပ်သား | 999999 |
+| 5380 | လုပ်အား | 999999 |
+| 5381 | လုမ္ဗိနီ | 999999 |
+| 5382 | လုလင် | 999999 |
+| 5383 | လုံချည် | 999999 |
+| 5384 | လုံခြုံ | 999999 |
+| 5385 | လုံခြုံရေး | 999999 |
+| 5386 | လုံးကျွတ် | 999999 |
+| 5387 | လုံးကြီးတင် | 999999 |
+| 5388 | လုံးကြီးတင်ဆန်ခတ် | 999999 |
+| 5389 | လုံးချင်း | 999999 |
+| 5390 | လုံးစေ့ပတ်စေ့ | 999999 |
+| 5391 | လုံးပတ် | 999999 |
+| 5392 | လုံးလုံး | 999999 |
+| 5393 | လုံးဝ | 999999 |
+| 5394 | လူကြီး | 999999 |
+| 5395 | လူကြီးမင်းများခင်ဗျား | 999999 |
+| 5396 | လူစိမ်း | 999999 |
+| 5397 | လူစုလူဝေး | 999999 |
+| 5398 | လူစွမ်းကောင်း | 999999 |
+| 5399 | လူဆိုး | 999999 |
+| 5400 | လူဇင်ဘတ် | 999999 |
+| 5401 | လူတန်းစား | 999999 |
+| 5402 | လူတော | 999999 |
+| 5403 | လူထု | 999999 |
+| 5404 | လူထုကျန်းမာရေး | 999999 |
+| 5405 | လူထုမီဒီယာ | 999999 |
+| 5406 | လူနည်းစု | 999999 |
+| 5407 | လူနာ | 999999 |
+| 5408 | လူနာတင်ကား | 999999 |
+| 5409 | လူပါးဝ | 999999 |
+| 5410 | လူပေါ်ကြော့ | 999999 |
+| 5411 | လူပျက် | 999999 |
+| 5412 | လူပျို | 999999 |
+| 5413 | လူပျိုနာ | 999999 |
+| 5414 | လူပြက် | 999999 |
+| 5415 | လူဘယာနာ | 999999 |
+| 5416 | လူများစု | 999999 |
+| 5417 | လူမျိုး | 999999 |
+| 5418 | လူမျိုးစုလွှတ်တော် | 999999 |
+| 5419 | လူမျိုးတုံးသတ်ဖြတ်မှု | 999999 |
+| 5420 | လူမျိုးရေးဝါဒ | 999999 |
+| 5421 | လူမှုကွန်ရက် | 999999 |
+| 5422 | လူမှုဗေဒ | 999999 |
+| 5423 | လူမှုမီဒီယာ | 999999 |
+| 5424 | လူမှုရေး | 999999 |
+| 5425 | လူယုတ်မာ | 999999 |
+| 5426 | လူရာဝင် | 999999 |
+| 5427 | လူရွှင်တော် | 999999 |
+| 5428 | လူလူသူသူ | 999999 |
+| 5429 | လူဝင်မှုကြီးကြပ်ရေး | 999999 |
+| 5430 | လူဝါးဝ | 999999 |
+| 5431 | လူဝံ | 999999 |
+| 5432 | လူသတ်ပွဲ | 999999 |
+| 5433 | လူသတ်မှု | 999999 |
+| 5434 | လူသတ်သမား | 999999 |
+| 5435 | လူသား | 999999 |
+| 5436 | လူသိများ | 999999 |
+| 5437 | လူသိရှင်ကြား | 999999 |
+| 5438 | လူသူ | 999999 |
+| 5439 | လူအင်အား | 999999 |
+| 5440 | လူဦးရေ | 999999 |
+| 5441 | လူ့ဘောင် | 999999 |
+| 5442 | လူ့အခွင့်အရေး | 999999 |
+| 5443 | လူ့အဖွဲ့အစည်း | 999999 |
+| 5444 | လေ | 999999 |
+| 5445 | လေကတော့ | 999999 |
+| 5446 | လေကန် | 999999 |
+| 5447 | လေကြောင်း | 999999 |
+| 5448 | လေချဉ်တက် | 999999 |
+| 5449 | လေချွန် | 999999 |
+| 5450 | လေစိမ်း | 999999 |
+| 5451 | လေစိမ်းတွေတိုက် | 999999 |
+| 5452 | လေစုန် | 999999 |
+| 5453 | လေဆိပ် | 999999 |
+| 5454 | လေညင်း | 999999 |
+| 5455 | လေထိုးတံ | 999999 |
+| 5456 | လေထီး | 999999 |
+| 5457 | လေထု | 999999 |
+| 5458 | လေပွေ | 999999 |
+| 5459 | လေဖိအား | 999999 |
+| 5460 | လေဖုတ် | 999999 |
+| 5461 | လေဖြတ်ရောဂါ | 999999 |
+| 5462 | လေမုန်တိုင်း | 999999 |
+| 5463 | လေယာဉ် | 999999 |
+| 5464 | လေယာဉ်ပျံ | 999999 |
+| 5465 | လေယာဉ်ပြေးလမ်း | 999999 |
+| 5466 | လေယာဉ်မယ် | 999999 |
+| 5467 | လေယာဉ်မူး | 999999 |
+| 5468 | လေယာဉ်မူးခြင်း | 999999 |
+| 5469 | လေယာဉ်မောင် | 999999 |
+| 5470 | လေယူလေသိမ်း | 999999 |
+| 5471 | လေရဟတ် | 999999 |
+| 5472 | လေလည် | 999999 |
+| 5473 | လေလံ | 999999 |
+| 5474 | လေသာခန်း | 999999 |
+| 5475 | လေသာပေါက် | 999999 |
+| 5476 | လေသိုက် | 999999 |
+| 5477 | လေအေးစက် | 999999 |
+| 5478 | လော | 999999 |
+| 5479 | လောက | 999999 |
+| 5480 | လောကဓာတ် | 999999 |
+| 5481 | လောကဓံ | 999999 |
+| 5482 | လောကနတ် | 999999 |
+| 5483 | လောကဝတ် | 999999 |
+| 5484 | လောကသား | 999999 |
+| 5485 | လောင် | 999999 |
+| 5486 | လောင်စာ | 999999 |
+| 5487 | လောင်း | 999999 |
+| 5488 | လောင်းကစား | 999999 |
+| 5489 | လောင်းကုတ်အင်္ကျီ | 999999 |
+| 5490 | လောဘ | 999999 |
+| 5491 | လောလော | 999999 |
+| 5492 | လောလောဆယ် | 999999 |
+| 5493 | လော့စ်အိန်ဂျယ်လိစ် | 999999 |
+| 5494 | လေ့ကျင့် | 999999 |
+| 5495 | လေ့ကျင့်ခန်း | 999999 |
+| 5496 | လေ့လာ | 999999 |
+| 5497 | လေ့လာရေးခရီး | 999999 |
+| 5498 | လေး | 999999 |
+| 5499 | လေးကောင်ဂျင် | 999999 |
+| 5500 | လေးကြိုး | 999999 |
+| 5501 | လေးချိုး | 999999 |
+| 5502 | လေးစား | 999999 |
+| 5503 | လေးညှင်း | 999999 |
+| 5504 | လေးညှင်းပွင့် | 999999 |
+| 5505 | လေးထောင့် | 999999 |
+| 5506 | လေးနက် | 999999 |
+| 5507 | လေးပင် | 999999 |
+| 5508 | လေးလ | 999999 |
+| 5509 | လေးလေးစားစား | 999999 |
+| 5510 | လေးလေးပင်ပင် | 999999 |
+| 5511 | လံဗား | 999999 |
+| 5512 | လ္ဘက် | 999999 |
+| 5513 | လျက် | 999999 |
+| 5514 | လျက်ဆား | 999999 |
+| 5515 | လျင် | 999999 |
+| 5516 | လျစ်လျူ | 999999 |
+| 5517 | လျစ်လျူရှု | 999999 |
+| 5518 | လျစ်လျူရှုခြင်း | 999999 |
+| 5519 | လျာ | 999999 |
+| 5520 | လျား | 999999 |
+| 5521 | လျားလျား | 999999 |
+| 5522 | လျော | 999999 |
+| 5523 | လျောက် | 999999 |
+| 5524 | လျောင်း | 999999 |
+| 5525 | လျောင်းစက် | 999999 |
+| 5526 | လျှပ် | 999999 |
+| 5527 | လျှပ်စစ် | 999999 |
+| 5528 | လျှပ်စစ်ကား | 999999 |
+| 5529 | လျှပ်စစ်ဓာတ် | 999999 |
+| 5530 | လျှပ်စစ်မီး | 999999 |
+| 5531 | လျှပ်စီး | 999999 |
+| 5532 | လျှာနာခွာနာ | 999999 |
+| 5533 | လျှာရည် | 999999 |
+| 5534 | လျှို | 999999 |
+| 5535 | လျှို့ဝှက် | 999999 |
+| 5536 | လျှောက်လွှာ | 999999 |
+| 5537 | လျှောက်သွား | 999999 |
+| 5538 | လျှော့ပေါ့ | 999999 |
+| 5539 | လျှော့လျှော့ပေါ့ပေါ့ | 999999 |
+| 5540 | လွင်ပြင် | 999999 |
+| 5541 | လွတ်ကျွတ် | 999999 |
+| 5542 | လွတ်မြောက် | 999999 |
+| 5543 | လွတ်မြောက်ရေး | 999999 |
+| 5544 | လွတ်လပ် | 999999 |
+| 5545 | လွတ်လပ်ခွင့် | 999999 |
+| 5546 | လွတ်လပ်ရေး | 999999 |
+| 5547 | လွတ်လပ်ရေးနေ့ | 999999 |
+| 5548 | လွတ်လွတ်ကျွတ်ကျွတ် | 999999 |
+| 5549 | လွန်ဆွဲ | 999999 |
+| 5550 | လွယ်လင့်တကူ | 999999 |
+| 5551 | လွယ်အိတ် | 999999 |
+| 5552 | လွိုင်ကော် | 999999 |
+| 5553 | လွဲချော် | 999999 |
+| 5554 | လွှင့်ထူ | 999999 |
+| 5555 | လွှတ်တော် | 999999 |
+| 5556 | လွှတ်ရုံးငါးရပ် | 999999 |
+| 5557 | လွှမ်းမိုး | 999999 |
+| 5558 | လွှမ်းမိုးမှု | 999999 |
+| 5559 | လှည်းကူး | 999999 |
+| 5560 | လှတာမက် ညစာခက် | 999999 |
+| 5561 | လှပ်လှပ် | 999999 |
+| 5562 | လှိုက်လှိုက်လှဲလှဲ | 999999 |
+| 5563 | လှိုက်လှဲ | 999999 |
+| 5564 | လှိုင်းလတ် | 999999 |
+| 5565 | လှုပ်ရှား | 999999 |
+| 5566 | လှေကား | 999999 |
+| 5567 | လှော်ကား | 999999 |
+| 5568 | ဝက် | 999999 |
+| 5569 | ဝက်ကြွပ် | 999999 |
+| 5570 | ဝက်ခေါက် | 999999 |
+| 5571 | ဝက်ခြံ | 999999 |
+| 5572 | ဝက်ဆီ | 999999 |
+| 5573 | ဝက်ထီး | 999999 |
+| 5574 | ဝက်ပေါင်ခြောက် | 999999 |
+| 5575 | ဝက်ဘ်ဆိုဒ် | 999999 |
+| 5576 | ဝက်မ | 999999 |
+| 5577 | ဝက်မလွတ် | 999999 |
+| 5578 | ဝက်မှင်ဘီး | 999999 |
+| 5579 | ဝက်ဝံ | 999999 |
+| 5580 | ဝက်သား | 999999 |
+| 5581 | ဝက်သားချဉ် | 999999 |
+| 5582 | ဝက်သားတုတ်ထိုး | 999999 |
+| 5583 | ဝက်သားမျှစ်ချဉ် | 999999 |
+| 5584 | ဝက်အူ | 999999 |
+| 5585 | ဝက်အူချောင်း | 999999 |
+| 5586 | ဝက်အူလှည့် | 999999 |
+| 5587 | ဝဂ် | 999999 |
+| 5588 | ဝင့် | 999999 |
+| 5589 | ဝင်ကုန် | 999999 |
+| 5590 | ဝင်ကြေး | 999999 |
+| 5591 | ဝင်ငွေ | 999999 |
+| 5592 | ဝင်စား | 999999 |
+| 5593 | ဝင်ပေါက် | 999999 |
+| 5594 | ဝင်ရိုး | 999999 |
+| 5595 | ဝင်း | 999999 |
+| 5596 | ဝင်္ကပါ | 999999 |
+| 5597 | ဝစီ | 999999 |
+| 5598 | ဝစီကံ | 999999 |
+| 5599 | ဝစ္စနှစ်လုံးပေါက် | 999999 |
+| 5600 | ဝစ္စပေါက် | 999999 |
+| 5601 | ဝစ်ရှင်နရီ | 999999 |
+| 5602 | ဝဆွဲ | 999999 |
+| 5603 | ဝဇီရာ | 999999 |
+| 5604 | ဝဋ် | 999999 |
+| 5605 | ဝဏ္ဏ | 999999 |
+| 5606 | ဝတီ | 999999 |
+| 5607 | ဝတုတ် | 999999 |
+| 5608 | ဝတ္တရား | 999999 |
+| 5609 | ဝတ္ထု | 999999 |
+| 5610 | ဝတ္ထုတို | 999999 |
+| 5611 | ဝတ်ကျောင်း | 999999 |
+| 5612 | ဝတ်စုံ | 999999 |
+| 5613 | ဝတ်ပြု | 999999 |
+| 5614 | ဝတ်ရည် | 999999 |
+| 5615 | ဝတ်လုံ | 999999 |
+| 5616 | ဝနာ | 999999 |
+| 5617 | ဝန်ကြီး | 999999 |
+| 5618 | ဝန်ကြီးချုပ် | 999999 |
+| 5619 | ဝန်ကြီးချုပ်ကတော် | 999999 |
+| 5620 | ဝန်ကြီးဌာန | 999999 |
+| 5621 | ဝန်ကြီးအဖွဲ့ | 999999 |
+| 5622 | ဝန်ခံ | 999999 |
+| 5623 | ဝန်စည်စလယ် | 999999 |
+| 5624 | ဝန်ဆောင် | 999999 |
+| 5625 | ဝန်ဆောင်မှု | 999999 |
+| 5626 | ဝန်ထမ်း | 999999 |
+| 5627 | ဝန်ထောက် | 999999 |
+| 5628 | ဝန်ရှင်တော် | 999999 |
+| 5629 | ဝန်း | 999999 |
+| 5630 | ဝပ် | 999999 |
+| 5631 | ဝပ်ရှော့ | 999999 |
+| 5632 | ဝမရှိဘဲ ဝိမလုပ် | 999999 |
+| 5633 | ဝမ်း | 999999 |
+| 5634 | ဝမ်းကျ | 999999 |
+| 5635 | ဝမ်းကျောင်း | 999999 |
+| 5636 | ဝမ်းကွဲ | 999999 |
+| 5637 | ဝမ်းစက် | 999999 |
+| 5638 | ဝမ်းဆက် | 999999 |
+| 5639 | ဝမ်းဆွဲ | 999999 |
+| 5640 | ဝမ်းတဖိုး | 999999 |
+| 5641 | ဝမ်းနည်း | 999999 |
+| 5642 | ဝမ်းနည်းမှု | 999999 |
+| 5643 | ဝမ်းပျက် | 999999 |
+| 5644 | ဝမ်းဘဲ | 999999 |
+| 5645 | ဝမ်းရောဂါ | 999999 |
+| 5646 | ဝမ်းလျှော | 999999 |
+| 5647 | ဝမ်းသာ | 999999 |
+| 5648 | ဝမ်းသွား | 999999 |
+| 5649 | ဝယ် | 999999 |
+| 5650 | ဝယ်လင်တန် | 999999 |
+| 5651 | ဝယ်လိုအား | 999999 |
+| 5652 | ဝရဏဗေဒ | 999999 |
+| 5653 | ဝရန်တာ | 999999 |
+| 5654 | ဝရမ်း | 999999 |
+| 5655 | ဝလာဟကမြင်း | 999999 |
+| 5656 | ဝသန္တ | 999999 |
+| 5657 | ဝသန် | 999999 |
+| 5658 | ဝသီ | 999999 |
+| 5659 | ဝသုန္ဓရာ | 999999 |
+| 5660 | ဝသုန္ဓရေ | 999999 |
+| 5661 | ဝဥ | 999999 |
+| 5662 | ဝါ | 999999 |
+| 5663 | ဝါကျ | 999999 |
+| 5664 | ဝါခေါင် | 999999 |
+| 5665 | ဝါဂွမ်း | 999999 |
+| 5666 | ဝါစက | 999999 |
+| 5667 | ဝါစင်္ဂ | 999999 |
+| 5668 | ဝါဆို | 999999 |
+| 5669 | ဝါဆော | 999999 |
+| 5670 | ဝါဏိဇ္ဇ | 999999 |
+| 5671 | ဝါဏိဇ္ဇပဋိပက္ခ | 999999 |
+| 5672 | ဝါဏိဇ္ဇဗေဒ | 999999 |
+| 5673 | ဝါတွင်း | 999999 |
+| 5674 | ဝါဒ | 999999 |
+| 5675 | ဝါပ | 999999 |
+| 5676 | ဝါယမ | 999999 |
+| 5677 | ဝါယော | 999999 |
+| 5678 | ဝါရှင်တန် | 999999 |
+| 5679 | ဝါရှာ | 999999 |
+| 5680 | ဝါသနာ | 999999 |
+| 5681 | ဝါသနာပါ | 999999 |
+| 5682 | ဝါသနာရှင် | 999999 |
+| 5683 | ဝါး | 999999 |
+| 5684 | ဝါးရုံ | 999999 |
+| 5685 | ဝိဇယပူရ | 999999 |
+| 5686 | ဝိဇ္ဇာ | 999999 |
+| 5687 | ဝိဇ္ဇာပညာ | 999999 |
+| 5688 | ဝိဇ္ဇာဘွဲ့ | 999999 |
+| 5689 | ဝိညာဉ် | 999999 |
+| 5690 | ဝိဏှု | 999999 |
+| 5691 | ဝိတိုရိယ | 999999 |
+| 5692 | ဝိတ်ချ | 999999 |
+| 5693 | ဝိတ်လျှော့ | 999999 |
+| 5694 | ဝိနည်း | 999999 |
+| 5695 | ဝိနိစ္ဆယ | 999999 |
+| 5696 | ဝိပတ္တိတရားလေးပါး | 999999 |
+| 5697 | ဝိပါကဝဋ် | 999999 |
+| 5698 | ဝိပါက် | 999999 |
+| 5699 | ဝိပဿနာ | 999999 |
+| 5700 | ဝိပဿီ | 999999 |
+| 5701 | ဝိပဿီဘုရား | 999999 |
+| 5702 | ဝိဘတ် | 999999 |
+| 5703 | ဝိရောဓိ | 999999 |
+| 5704 | ဝိသဇ္ဇနီ | 999999 |
+| 5705 | ဝိသေသ | 999999 |
+| 5706 | ဝိသေသန | 999999 |
+| 5707 | ဝိသေသလက္ခဏာ | 999999 |
+| 5708 | ဝိဟာရ | 999999 |
+| 5709 | ဝိုက်ချ | 999999 |
+| 5710 | ဝိုင်ယာကြိုး | 999999 |
+| 5711 | ဝိုးဝင်း | 999999 |
+| 5712 | ဝီကီပိဒိယ | 999999 |
+| 5713 | ဝီကီပီးဒီးယား | 999999 |
+| 5714 | ဝီထိ | 999999 |
+| 5715 | ဝီရ | 999999 |
+| 5716 | ဝီရိယ | 999999 |
+| 5717 | ဝုဍျူး | 999999 |
+| 5718 | ဝေ | 999999 |
+| 5719 | ဝေခွဲ | 999999 |
+| 5720 | ဝေစု | 999999 |
+| 5721 | ဝေဒနာ | 999999 |
+| 5722 | ဝေဖန် | 999999 |
+| 5723 | ဝေယျာဝစ္စ | 999999 |
+| 5724 | ဝေလ | 999999 |
+| 5725 | ဝေလငါး | 999999 |
+| 5726 | ဝေသာလီ | 999999 |
+| 5727 | ဝေဟင် | 999999 |
+| 5728 | ဝေါ | 999999 |
+| 5729 | ဝေါဟာရ | 999999 |
+| 5730 | ဝေါဟာရဗေဒ | 999999 |
+| 5731 | ဝေး | 999999 |
+| 5732 | ဝေးကွာ | 999999 |
+| 5733 | ဝေဿ | 999999 |
+| 5734 | ဝေဿဘူ | 999999 |
+| 5735 | ဝေဿဘူဘုရား | 999999 |
+| 5736 | ဝံပုလွေ | 999999 |
+| 5737 | ဝံပုလွေငယ် | 999999 |
+| 5738 | ဝံသာနု | 999999 |
+| 5739 | ဝံသာနုရက္ခိတ | 999999 |
+| 5740 | ဝှက်စာ | 999999 |
+| 5741 | ဝှက်ဖဲ | 999999 |
+| 5742 | ဝှေးစေ့ | 999999 |
+| 5743 | သကာ | 999999 |
+| 5744 | သကုဏဗေဒ | 999999 |
+| 5745 | သက္ကတ | 999999 |
+| 5746 | သက္ကရာဇ် | 999999 |
+| 5747 | သက္ကလတ် | 999999 |
+| 5748 | သက် | 999999 |
+| 5749 | သက်ဆိုင် | 999999 |
+| 5750 | သက်တင် | 999999 |
+| 5751 | သက်တော်စောင့် | 999999 |
+| 5752 | သက်တံ | 999999 |
+| 5753 | သက်ပြင်းချ | 999999 |
+| 5754 | သက်သတ်လွတ် | 999999 |
+| 5755 | သက်သာ | 999999 |
+| 5756 | သက်သာခွင့် | 999999 |
+| 5757 | သက်သာရာ | 999999 |
+| 5758 | သက်သေ | 999999 |
+| 5759 | သက်ဦးဆံပိုင် | 999999 |
+| 5760 | သကြား | 999999 |
+| 5761 | သကြားလုံး | 999999 |
+| 5762 | သခင် | 999999 |
+| 5763 | သခင်ဘုရား | 999999 |
+| 5764 | သခွား | 999999 |
+| 5765 | သခွားမသီး | 999999 |
+| 5766 | သင့်တော် | 999999 |
+| 5767 | သင်ကြား | 999999 |
+| 5768 | သင်ခန်းစာ | 999999 |
+| 5769 | သင်တန်း | 999999 |
+| 5770 | သင်တုန်းဓား | 999999 |
+| 5771 | သင်ပန်း | 999999 |
+| 5772 | သင်ပေါင်း | 999999 |
+| 5773 | သင်ပြ | 999999 |
+| 5774 | သင်ယူ | 999999 |
+| 5775 | သင်လက်ထပ်ပြီးပြီလား | 999999 |
+| 5776 | သင်အိမ်ထောင်ရှိလား | 999999 |
+| 5777 | သင်း | 999999 |
+| 5778 | သင်းပိုင် | 999999 |
+| 5779 | သင်းဝင် | 999999 |
+| 5780 | သင်္ကဒူး | 999999 |
+| 5781 | သင်္ကန်း | 999999 |
+| 5782 | သင်္ကာ | 999999 |
+| 5783 | သင်္ကေတ | 999999 |
+| 5784 | သင်္ကြန် | 999999 |
+| 5785 | သင်္ကြန်စာ | 999999 |
+| 5786 | သင်္ကြန်ထမင်း | 999999 |
+| 5787 | သင်္ကြန်ပန်း | 999999 |
+| 5788 | သင်္ကြန်မိုး | 999999 |
+| 5789 | သင်္ချာ | 999999 |
+| 5790 | သင်္ချိုင်း | 999999 |
+| 5791 | သင်္ဂဟ | 999999 |
+| 5792 | သင်္ဂဟတရားလေးပါး | 999999 |
+| 5793 | သင်္ဂြိုဟ် | 999999 |
+| 5794 | သင်္ဘော | 999999 |
+| 5795 | သင်္ဘောကြက်ဆူ | 999999 |
+| 5796 | သင်္ဘောကြမ်း | 999999 |
+| 5797 | သင်္ဘောဆိပ် | 999999 |
+| 5798 | သင်္ဘောဆီးဖြူ | 999999 |
+| 5799 | သင်္ဘောမညှိုးပန်း | 999999 |
+| 5800 | သင်္ဘောသား | 999999 |
+| 5801 | သင်္ဘောသီး | 999999 |
+| 5802 | သင်္ဘောသီးထောင်း | 999999 |
+| 5803 | သင်္ဘောသီးသုပ် | 999999 |
+| 5804 | သင်္သကရိုက် | 999999 |
+| 5805 | သစ္စာ | 999999 |
+| 5806 | သစ္စာစောင့် | 999999 |
+| 5807 | သစ္စာပြု | 999999 |
+| 5808 | သစ္စာဖောက် | 999999 |
+| 5809 | သစ္စာရှိ | 999999 |
+| 5810 | သစ္စာလေးပါး | 999999 |
+| 5811 | သစ် | 999999 |
+| 5812 | သစ်ကတိုး | 999999 |
+| 5813 | သစ်ကိုင်း | 999999 |
+| 5814 | သစ်ကုလားအုတ် | 999999 |
+| 5815 | သစ်ကျုတ် | 999999 |
+| 5816 | သစ်ကြံပိုး | 999999 |
+| 5817 | သစ်ခွ | 999999 |
+| 5818 | သစ်ခွရည် | 999999 |
+| 5819 | သစ်ငုတ် | 999999 |
+| 5820 | သစ်စိမ်းချိုးချိုး | 999999 |
+| 5821 | သစ်စေး | 999999 |
+| 5822 | သစ်ဆိမ့် | 999999 |
+| 5823 | သစ်တာ | 999999 |
+| 5824 | သစ်တို | 999999 |
+| 5825 | သစ်တော | 999999 |
+| 5826 | သစ်နက် | 999999 |
+| 5827 | သစ်ပင် | 999999 |
+| 5828 | သစ်ပုပ် | 999999 |
+| 5829 | သစ်ဖြူ | 999999 |
+| 5830 | သစ်မန်ကျည်း | 999999 |
+| 5831 | သစ်သစ် | 999999 |
+| 5832 | သစ်သီး | 999999 |
+| 5833 | သစ်သီးရည် | 999999 |
+| 5834 | သဇင် | 999999 |
+| 5835 | သဉ္ဇာ | 999999 |
+| 5836 | သဉ္ဇာလီ | 999999 |
+| 5837 | သည်မှာ | 999999 |
+| 5838 | သည်း | 999999 |
+| 5839 | သည်းခံ | 999999 |
+| 5840 | သည်းခြေ | 999999 |
+| 5841 | သည်းထိတ်ရင်ဖို | 999999 |
+| 5842 | သဏ္ဌာန် | 999999 |
+| 5843 | သတင်း | 999999 |
+| 5844 | သတင်းစာ | 999999 |
+| 5845 | သတင်းစာဆရာ | 999999 |
+| 5846 | သတင်းစုံ | 999999 |
+| 5847 | သတင်းထောက် | 999999 |
+| 5848 | သတင်းပို့ | 999999 |
+| 5849 | သတင်းမေး | 999999 |
+| 5850 | သတင်းလွှင့် | 999999 |
+| 5851 | သတိချပ် | 999999 |
+| 5852 | သတိထား | 999999 |
+| 5853 | သတိပေး | 999999 |
+| 5854 | သတိရ | 999999 |
+| 5855 | သတို့သမီး | 999999 |
+| 5856 | သတို့သား | 999999 |
+| 5857 | သတိုး | 999999 |
+| 5858 | သတ္တ | 999999 |
+| 5859 | သတ္တဂံ | 999999 |
+| 5860 | သတ္တဗေဒ | 999999 |
+| 5861 | သတ္တမ | 999999 |
+| 5862 | သတ္တဝါ | 999999 |
+| 5863 | သတ္တသိန္ဓု | 999999 |
+| 5864 | သတ္တုစပ် | 999999 |
+| 5865 | သတ္တုတွင်း | 999999 |
+| 5866 | သတ္တုရိုင်း | 999999 |
+| 5867 | သတ္ထန္တရကပ် | 999999 |
+| 5868 | သတ်ဖြတ် | 999999 |
+| 5869 | သတ်မှတ် | 999999 |
+| 5870 | သဒ္ဒဗေဒ | 999999 |
+| 5871 | သဒ္ဒါ | 999999 |
+| 5872 | သဒ္ဒါဆယ်ပါး | 999999 |
+| 5873 | သဒ္ဒါရုံ | 999999 |
+| 5874 | သဒ္ဓါ | 999999 |
+| 5875 | သဒ္ဓါကြေး | 999999 |
+| 5876 | သနပ် | 999999 |
+| 5877 | သနပ်ခါး | 999999 |
+| 5878 | သနား | 999999 |
+| 5879 | သနားတော်မူ | 999999 |
+| 5880 | သန့် | 999999 |
+| 5881 | သန့်စင်ခန်း | 999999 |
+| 5882 | သန့်ရှင်း | 999999 |
+| 5883 | သန့်ရှင်းရေးသမား | 999999 |
+| 5884 | သန္တာ | 999999 |
+| 5885 | သန္တာကျောက်တန်း | 999999 |
+| 5886 | သန္ဓေ | 999999 |
+| 5887 | သန္ဓေဗေဒ | 999999 |
+| 5888 | သန္ဓေသား | 999999 |
+| 5889 | သန်ကောင် | 999999 |
+| 5890 | သန်တူ | 999999 |
+| 5891 | သန်ဘက် | 999999 |
+| 5892 | သန်ဘက်ခါ | 999999 |
+| 5893 | သန်မာ | 999999 |
+| 5894 | သန်လျက် | 999999 |
+| 5895 | သန်လျင် | 999999 |
+| 5896 | သန်လျင်း | 999999 |
+| 5897 | သန်လျင်းချိတ် | 999999 |
+| 5898 | သန်း | 999999 |
+| 5899 | သန်းခေါင် | 999999 |
+| 5900 | သန်းခေါင်ယံ | 999999 |
+| 5901 | သပိတ် | 999999 |
+| 5902 | သပိတ်မှောက် | 999999 |
+| 5903 | သပ္ပါယ် | 999999 |
+| 5904 | သပ္ပာယ် | 999999 |
+| 5905 | သပ် | 999999 |
+| 5906 | သပြု | 999999 |
+| 5907 | သပြေ | 999999 |
+| 5908 | သပြေတိုင် | 999999 |
+| 5909 | သဘက်ခါ | 999999 |
+| 5910 | သဘင် | 999999 |
+| 5911 | သဘာပတိ | 999999 |
+| 5912 | သဘာဝ | 999999 |
+| 5913 | သဘာဝကျ | 999999 |
+| 5914 | သဘာဝတ္ထဗေဒ | 999999 |
+| 5915 | သဘော | 999999 |
+| 5916 | သဘောကောင်း | 999999 |
+| 5917 | သဘောကျ | 999999 |
+| 5918 | သဘောတူ | 999999 |
+| 5919 | သဘောထား | 999999 |
+| 5920 | သဘောပေါက် | 999999 |
+| 5921 | သမ | 999999 |
+| 5922 | သမက် | 999999 |
+| 5923 | သမဂ္ဂ | 999999 |
+| 5924 | သမင် | 999999 |
+| 5925 | သမင်မ | 999999 |
+| 5926 | သမတ | 999999 |
+| 5927 | သမယ | 999999 |
+| 5928 | သမဝါယမ | 999999 |
+| 5929 | သမာသမတ် | 999999 |
+| 5930 | သမား | 999999 |
+| 5931 | သမိန် | 999999 |
+| 5932 | သမိုင်း | 999999 |
+| 5933 | သမိုင်းမတိုင်မီခေတ် | 999999 |
+| 5934 | သမီး | 999999 |
+| 5935 | သမီးတော် | 999999 |
+| 5936 | သမီးရည်းစား | 999999 |
+| 5937 | သမုဒ္ဒရာ | 999999 |
+| 5938 | သမ္ဗန္ဓ | 999999 |
+| 5939 | သမ္ဗန် | 999999 |
+| 5940 | သမ္မတ | 999999 |
+| 5941 | သမ္မတကတော် | 999999 |
+| 5942 | သမ္မတနိုင်ငံ | 999999 |
+| 5943 | သမ္မာကျမ်း | 999999 |
+| 5944 | သယောက် | 999999 |
+| 5945 | သယောင်း | 999999 |
+| 5946 | သယံဇာတ | 999999 |
+| 5947 | သယ် | 999999 |
+| 5948 | သယ်ရင်း | 999999 |
+| 5949 | သရ | 999999 |
+| 5950 | သရက် | 999999 |
+| 5951 | သရက်ရွက် | 999999 |
+| 5952 | သရက်သီးပူတင်း | 999999 |
+| 5953 | သရက်သီးသနပ် | 999999 |
+| 5954 | သရဏဂုံသုံးပါး | 999999 |
+| 5955 | သရဏင်္ကရာ | 999999 |
+| 5956 | သရဏင်္ကရာဘုရား | 999999 |
+| 5957 | သရဖီ | 999999 |
+| 5958 | သရီရ | 999999 |
+| 5959 | သရုပ် | 999999 |
+| 5960 | သရုပ်ဆောင် | 999999 |
+| 5961 | သရုပ်ဖော် | 999999 |
+| 5962 | သရေစာ | 999999 |
+| 5963 | သရော | 999999 |
+| 5964 | သရော်စာ | 999999 |
+| 5965 | သလား | 999999 |
+| 5966 | သလိပ် | 999999 |
+| 5967 | သလုံး | 999999 |
+| 5968 | သလောက် | 999999 |
+| 5969 | သလဲသီး | 999999 |
+| 5970 | သဝဏ်လွှာ | 999999 |
+| 5971 | သဝန်ကြောင် | 999999 |
+| 5972 | သဝန်တို | 999999 |
+| 5973 | သဝေ | 999999 |
+| 5974 | သဝေထိုး | 999999 |
+| 5975 | သာ | 999999 |
+| 5976 | သာဂူ | 999999 |
+| 5977 | သာဂူပူတင်း | 999999 |
+| 5978 | သာဂူပြင် | 999999 |
+| 5979 | သာဓက | 999999 |
+| 5980 | သာဓု | 999999 |
+| 5981 | သာဓုခေါ် | 999999 |
+| 5982 | သာမဏေ | 999999 |
+| 5983 | သာမန် | 999999 |
+| 5984 | သာမန်ကာလျှံကာ | 999999 |
+| 5985 | သာမိုမီတာ | 999999 |
+| 5986 | သာယာ | 999999 |
+| 5987 | သာယာဝတီ | 999999 |
+| 5988 | သာရကာ | 999999 |
+| 5989 | သာရိပုတ္တရာ | 999999 |
+| 5990 | သာလိကာ | 999999 |
+| 5991 | သာဝက | 999999 |
+| 5992 | သာဝတ္ထိ | 999999 |
+| 5993 | သာသနာ | 999999 |
+| 5994 | သာသနာ့အာဇာနည် | 999999 |
+| 5995 | သား | 999999 |
+| 5996 | သားကောင် | 999999 |
+| 5997 | သားကြီး | 999999 |
+| 5998 | သားတော် | 999999 |
+| 5999 | သားပိုက်ကောင် | 999999 |
+| 6000 | သားပျက် | 999999 |
+| 6001 | သားမက် | 999999 |
+| 6002 | သားမြီးယပ် | 999999 |
+| 6003 | သားရေ | 999999 |
+| 6004 | သားလောင်း | 999999 |
+| 6005 | သားလျှော | 999999 |
+| 6006 | သားလှောင် | 999999 |
+| 6007 | သားသတ်ရုံ | 999999 |
+| 6008 | သားသတ်သမား | 999999 |
+| 6009 | သားသမီး | 999999 |
+| 6010 | သားသမီးမကောင်း မိဘခေါင်း | 999999 |
+| 6011 | သားအိမ် | 999999 |
+| 6012 | သားအိမ်ခေါင်း | 999999 |
+| 6013 | သားအိမ်လမ်းကြောင်း | 999999 |
+| 6014 | သားဥ | 999999 |
+| 6015 | သားဥအိမ် | 999999 |
+| 6016 | သိခီ | 999999 |
+| 6017 | သိခီဘုရား | 999999 |
+| 6018 | သိင်္ဂီ | 999999 |
+| 6019 | သိထိလ | 999999 |
+| 6020 | သိဒ္ဓတ္ထ | 999999 |
+| 6021 | သိဒ္ဓတ္ထဘုရား | 999999 |
+| 6022 | သိဒ္ဓတ်မင်း | 999999 |
+| 6023 | သိဒ္ဓိ | 999999 |
+| 6024 | သိန္ဓု | 999999 |
+| 6025 | သိပ္ပံ | 999999 |
+| 6026 | သိပ္ပံဘွဲ့ | 999999 |
+| 6027 | သိမ်းပိုက် | 999999 |
+| 6028 | သိဝ | 999999 |
+| 6029 | သိသာ | 999999 |
+| 6030 | သိဟ် | 999999 |
+| 6031 | သို့ပေမဲ့ | 999999 |
+| 6032 | သို့မဟုတ် | 999999 |
+| 6033 | သို့ရာတွင် | 999999 |
+| 6034 | သို့သော် | 999999 |
+| 6035 | သိုး | 999999 |
+| 6036 | သိုးကလေး | 999999 |
+| 6037 | သိုးဆောင်း | 999999 |
+| 6038 | သိုးထိန်း | 999999 |
+| 6039 | သိုးထီး | 999999 |
+| 6040 | သိုးမ | 999999 |
+| 6041 | သိုးမွေး | 999999 |
+| 6042 | သိုးအုပ် | 999999 |
+| 6043 | သီကုံး | 999999 |
+| 6044 | သီချင်း | 999999 |
+| 6045 | သီဂိရိယ | 999999 |
+| 6046 | သီတဂူ | 999999 |
+| 6047 | သီတင်းကျွတ် | 999999 |
+| 6048 | သီတင်းပတ် | 999999 |
+| 6049 | သီတင်းသီလ | 999999 |
+| 6050 | သီတာ | 999999 |
+| 6051 | သီတာဒေဝီ | 999999 |
+| 6052 | သီရိဇေယျဝဓနပူရကိုတဲ | 999999 |
+| 6053 | သီရိလင်္ကာ | 999999 |
+| 6054 | သီလရှင် | 999999 |
+| 6055 | သီဟသူ | 999999 |
+| 6056 | သီဟိုဠ် | 999999 |
+| 6057 | သီဟိုဠ်စေ့ | 999999 |
+| 6058 | သီဟိုဠ်သရက် | 999999 |
+| 6059 | သီအိုရီ | 999999 |
+| 6060 | သီးခြား | 999999 |
+| 6061 | သီးစုံချဉ်ရည် | 999999 |
+| 6062 | သီးပင် | 999999 |
+| 6063 | သီးသန့် | 999999 |
+| 6064 | သီးသီး | 999999 |
+| 6065 | သုက်ကောင် | 999999 |
+| 6066 | သုက်ပိုး | 999999 |
+| 6067 | သုက်ရည် | 999999 |
+| 6068 | သုခေါဒယ | 999999 |
+| 6069 | သုဂတိ | 999999 |
+| 6070 | သုဇာတ | 999999 |
+| 6071 | သုဇာတဘုရား | 999999 |
+| 6072 | သုတေသန | 999999 |
+| 6073 | သုတေသီ | 999999 |
+| 6074 | သုတ်သင် | 999999 |
+| 6075 | သုဒ္ဒ | 999999 |
+| 6076 | သုဒ္ဒကိန်း | 999999 |
+| 6077 | သုဒ္ဒကြိယာ | 999999 |
+| 6078 | သုဒ္ဓေါဒန | 999999 |
+| 6079 | သုဓမ္မပူရ | 999999 |
+| 6080 | သုဓမ္မသိင်္ဂီ | 999999 |
+| 6081 | သုဓာ | 999999 |
+| 6082 | သုန္ဒြေ | 999999 |
+| 6083 | သုဘူတိ | 999999 |
+| 6084 | သုမနဘုရား | 999999 |
+| 6085 | သုမေဓာ | 999999 |
+| 6086 | သုမေဓာဘုရား | 999999 |
+| 6087 | သုဝဏ္ဏ | 999999 |
+| 6088 | သုဝဏ္ဏဘူမိ | 999999 |
+| 6089 | သုသာန် | 999999 |
+| 6090 | သုံ့ပန်း | 999999 |
+| 6091 | သုံးစွဲ | 999999 |
+| 6092 | သုံးစွဲသူ | 999999 |
+| 6093 | သုံးဆယ် | 999999 |
+| 6094 | သုံးဆောင် | 999999 |
+| 6095 | သုံးထပ်သား | 999999 |
+| 6096 | သုံးပါးတစ်ဆူ | 999999 |
+| 6097 | သုံးပွင့်ဆိုင် | 999999 |
+| 6098 | သုံးဖြုန်း | 999999 |
+| 6099 | သုံးလ | 999999 |
+| 6100 | သုံးသပ် | 999999 |
+| 6101 | သူ- | 999999 |
+| 6102 | သူကောင် | 999999 |
+| 6103 | သူကောင်တင် | 999999 |
+| 6104 | သူကောင်း | 999999 |
+| 6105 | သူကောင်းပြု | 999999 |
+| 6106 | သူကောင်းမြှောက် | 999999 |
+| 6107 | သူကောင်းသား | 999999 |
+| 6108 | သူကျက် | 999999 |
+| 6109 | သူကြီး | 999999 |
+| 6110 | သူကြွယ် | 999999 |
+| 6111 | သူခိုး | 999999 |
+| 6112 | သူငယ်ချင်း | 999999 |
+| 6113 | သူငယ်စာ | 999999 |
+| 6114 | သူငယ်တန်း | 999999 |
+| 6115 | သူငယ်မ | 999999 |
+| 6116 | သူစိမ်း | 999999 |
+| 6117 | သူစိမ်းတစ်ရံဆံ | 999999 |
+| 6118 | သူဆင်းရဲ | 999999 |
+| 6119 | သူဇာ | 999999 |
+| 6120 | သူဌေး | 999999 |
+| 6121 | သူတကာ | 999999 |
+| 6122 | သူတစ်ခွန်းငါတစ်ခွန်း | 999999 |
+| 6123 | သူတစ်ထူး | 999999 |
+| 6124 | သူတစ်ပါး | 999999 |
+| 6125 | သူတစ်ပြန်ငါတစ်ပြန် | 999999 |
+| 6126 | သူတစ်လူငါတစ်မင်း | 999999 |
+| 6127 | သူတောင်းစား | 999999 |
+| 6128 | သူတော် | 999999 |
+| 6129 | သူတော်ကောင်း | 999999 |
+| 6130 | သူတော်စင် | 999999 |
+| 6131 | သူတော်သူမြတ် | 999999 |
+| 6132 | သူနာ | 999999 |
+| 6133 | သူနာတင်ကား | 999999 |
+| 6134 | သူနာတင်ယာဉ် | 999999 |
+| 6135 | သူနာပြု | 999999 |
+| 6136 | သူနိုင်ငါညှဉ်းလုပ် | 999999 |
+| 6137 | သူပုန် | 999999 |
+| 6138 | သူပုန်ထ | 999999 |
+| 6139 | သူပုန်သူကန် | 999999 |
+| 6140 | သူပြောငါပြော | 999999 |
+| 6141 | သူဖုန်းစား | 999999 |
+| 6142 | သူမသာကိုယ်မသာ | 999999 |
+| 6143 | သူမသာငါမသာ | 999999 |
+| 6144 | သူများ | 999999 |
+| 6145 | သူများနည်းတူ | 999999 |
+| 6146 | သူယုတ်မာ | 999999 |
+| 6147 | သူယောင် | 999999 |
+| 6148 | သူယောင်မယ် | 999999 |
+| 6149 | သူရကန် | 999999 |
+| 6150 | သူရင်းငှား | 999999 |
+| 6151 | သူရင်းတိုင် | 999999 |
+| 6152 | သူရသတ္တိ | 999999 |
+| 6153 | သူရိန် | 999999 |
+| 6154 | သူရိယ | 999999 |
+| 6155 | သူရိယမာသ | 999999 |
+| 6156 | သူရဲကောင်း | 999999 |
+| 6157 | သူရဲကြီး | 999999 |
+| 6158 | သူရဲကြီးအလံ | 999999 |
+| 6159 | သူရဲခို | 999999 |
+| 6160 | သူရဲပြေး | 999999 |
+| 6161 | သူရဲဘောကြောင် | 999999 |
+| 6162 | သူရဲဘောနည်း | 999999 |
+| 6163 | သူရဿတီ | 999999 |
+| 6164 | သူလိုငါလို | 999999 |
+| 6165 | သူလျှို | 999999 |
+| 6166 | သူသူငါငါ | 999999 |
+| 6167 | သူသေ | 999999 |
+| 6168 | သူဟောင်းစကား | 999999 |
+| 6169 | သူအို | 999999 |
+| 6170 | သေ | 999999 |
+| 6171 | သေချာ | 999999 |
+| 6172 | သေခြင်း | 999999 |
+| 6173 | သေခြင်းဆိုး | 999999 |
+| 6174 | သေတမ်းစာ | 999999 |
+| 6175 | သေတ္တာ | 999999 |
+| 6176 | သေဒဏ် | 999999 |
+| 6177 | သေနတ် | 999999 |
+| 6178 | သေနာပတိ | 999999 |
+| 6179 | သော | 999999 |
+| 6180 | သောက | 999999 |
+| 6181 | သောက္ကတဲ | 999999 |
+| 6182 | သောက်တော်ခွက် | 999999 |
+| 6183 | သောက်ရေ | 999999 |
+| 6184 | သောကြာ | 999999 |
+| 6185 | သောကြာဂြိုဟ် | 999999 |
+| 6186 | သောင် | 999999 |
+| 6187 | သောင်း | 999999 |
+| 6188 | သောင်းသောင်း | 999999 |
+| 6189 | သောတ | 999999 |
+| 6190 | သောတရှင် | 999999 |
+| 6191 | သောဘိတ | 999999 |
+| 6192 | သောဘိတဘုရား | 999999 |
+| 6193 | သောမနဿ | 999999 |
+| 6194 | သောသော | 999999 |
+| 6195 | သော်တာ | 999999 |
+| 6196 | သော်မော် | 999999 |
+| 6197 | သော်လည်း | 999999 |
+| 6198 | သေး | 999999 |
+| 6199 | သေးပေါက် | 999999 |
+| 6200 | သေးသေးတင် | 999999 |
+| 6201 | သဲကန္တာရ | 999999 |
+| 6202 | သဲကျောက် | 999999 |
+| 6203 | သဲနာရီ | 999999 |
+| 6204 | သဲ့သဲ့ | 999999 |
+| 6205 | သံကြိုးစာ | 999999 |
+| 6206 | သံကြွပ် | 999999 |
+| 6207 | သံခေတ် | 999999 |
+| 6208 | သံချပ် | 999999 |
+| 6209 | သံချပ်ထိုး | 999999 |
+| 6210 | သံချေး | 999999 |
+| 6211 | သံခွာ | 999999 |
+| 6212 | သံဃာ | 999999 |
+| 6213 | သံစဉ် | 999999 |
+| 6214 | သံစုံတီးဝိုင်း | 999999 |
+| 6215 | သံတမန် | 999999 |
+| 6216 | သံတော်ဆင့် | 999999 |
+| 6217 | သံပရာ | 999999 |
+| 6218 | သံပရို | 999999 |
+| 6219 | သံပေါက် | 999999 |
+| 6220 | သံပြိုင် | 999999 |
+| 6221 | သံဖြူ | 999999 |
+| 6222 | သံဗူး | 999999 |
+| 6223 | သံမဏိ | 999999 |
+| 6224 | သံယောဇဉ် | 999999 |
+| 6225 | သံရုံး | 999999 |
+| 6226 | သံလမ်း | 999999 |
+| 6227 | သံလမ်းရထား | 999999 |
+| 6228 | သံလိုက် | 999999 |
+| 6229 | သံလိုက်စက်ကွင်း | 999999 |
+| 6230 | သံလွင် | 999999 |
+| 6231 | သံဝါသ | 999999 |
+| 6232 | သံဝေဂ | 999999 |
+| 6233 | သံသယ | 999999 |
+| 6234 | သံအမတ် | 999999 |
+| 6235 | သျှင် | 999999 |
+| 6236 | သျှမ်း | 999999 |
+| 6237 | သျှောင် | 999999 |
+| 6238 | သွင်သွင် | 999999 |
+| 6239 | သွင်းကုန် | 999999 |
+| 6240 | သွတ်သွတ် | 999999 |
+| 6241 | သွန်းသွန်း | 999999 |
+| 6242 | သွယ်ဝိုက် | 999999 |
+| 6243 | သွားကြားထိုးတံ | 999999 |
+| 6244 | သွားတိုက်ဆေး | 999999 |
+| 6245 | သွားပွတ်တံ | 999999 |
+| 6246 | သွားဖုံး | 999999 |
+| 6247 | သွားရည် | 999999 |
+| 6248 | သွားရည်ကျ | 999999 |
+| 6249 | သွားရည်ယို | 999999 |
+| 6250 | သွေးကင်ဆာ | 999999 |
+| 6251 | သွေးကြော | 999999 |
+| 6252 | သွေးကြောမျှင် | 999999 |
+| 6253 | သွေးတိုး | 999999 |
+| 6254 | သွေးတိုးရောဂါ | 999999 |
+| 6255 | သွေးထွက်သံယို | 999999 |
+| 6256 | သွေးပေါင် | 999999 |
+| 6257 | သွေးပေါ် | 999999 |
+| 6258 | သွေးပြန်ကြော | 999999 |
+| 6259 | သွေးလွှတ်ကြော | 999999 |
+| 6260 | သွေးအုပ်စု | 999999 |
+| 6261 | ဟက် | 999999 |
+| 6262 | ဟက်ပက် | 999999 |
+| 6263 | ဟက်ဟက်ပက်ပက် | 999999 |
+| 6264 | ဟင့်အင်း | 999999 |
+| 6265 | ဟင်း | 999999 |
+| 6266 | ဟင်းခါး | 999999 |
+| 6267 | ဟင်းချို | 999999 |
+| 6268 | ဟင်းရည် | 999999 |
+| 6269 | ဟင်းသီးဟင်းရွက် | 999999 |
+| 6270 | ဟင်္သာ | 999999 |
+| 6271 | ဟင်္သာတ | 999999 |
+| 6272 | ဟင်္သာတာရာ | 999999 |
+| 6273 | ဟစ် | 999999 |
+| 6274 | ဟစ်တလာ | 999999 |
+| 6275 | ဟတ်ဇ် | 999999 |
+| 6276 | ဟထိုး | 999999 |
+| 6277 | ဟနူမာန် | 999999 |
+| 6278 | ဟန် | 999999 |
+| 6279 | ဟန်ဂေရီ | 999999 |
+| 6280 | ဟန်နီ | 999999 |
+| 6281 | ဟန်လင်း | 999999 |
+| 6282 | ဟနွိုင်း | 999999 |
+| 6283 | ဟပ် | 999999 |
+| 6284 | ဟမ်ဘာဂါ | 999999 |
+| 6285 | ဟယ် | 999999 |
+| 6286 | ဟယ်လီကော့ပတာ | 999999 |
+| 6287 | ဟယ်လ်ဆင်ကီ | 999999 |
+| 6288 | ဟရိဘုဉ္ဇ | 999999 |
+| 6289 | ဟလဝါ | 999999 |
+| 6290 | ဟာ | 999999 |
+| 6291 | ဟာဗားနား | 999999 |
+| 6292 | ဟာသ | 999999 |
+| 6293 | ဟားခါး | 999999 |
+| 6294 | ဟိတ် | 999999 |
+| 6295 | ဟိန္ဒီ | 999999 |
+| 6296 | ဟိန်း | 999999 |
+| 6297 | ဟိမဝန္တာ | 999999 |
+| 6298 | ဟိမာလယ | 999999 |
+| 6299 | ဟိုက်ဒရိုဂျင် | 999999 |
+| 6300 | ဟိုင်းဆင် | 999999 |
+| 6301 | ဟိုင်းအီနာ | 999999 |
+| 6302 | ဟိုတယ် | 999999 |
+| 6303 | ဟိုမှာ | 999999 |
+| 6304 | ဟိုဟာ | 999999 |
+| 6305 | ဟီနယာန | 999999 |
+| 6306 | ဟီဘရူး | 999999 |
+| 6307 | ဟီလီယမ် | 999999 |
+| 6308 | ဟုတ်ကဲ့ | 999999 |
+| 6309 | ဟုတ်တာပေါ့ | 999999 |
+| 6310 | ဟုတ်လား | 999999 |
+| 6311 | ဟူသည် | 999999 |
+| 6312 | ဟူးရား | 999999 |
+| 6313 | ဟူးဟူး | 999999 |
+| 6314 | ဟေတီ | 999999 |
+| 6315 | ဟေတုပစ္စယော | 999999 |
+| 6316 | ဟေမန္တ | 999999 |
+| 6317 | ဟေမန် | 999999 |
+| 6318 | ဟေမာ | 999999 |
+| 6319 | ဟော | 999999 |
+| 6320 | ဟောကိန်း | 999999 |
+| 6321 | ဟောက် | 999999 |
+| 6322 | ဟောင် | 999999 |
+| 6323 | ဟောင်ကောင် | 999999 |
+| 6324 | ဟောင်း | 999999 |
+| 6325 | ဟောပြော | 999999 |
+| 6326 | ဟောပြောပွဲ | 999999 |
+| 6327 | ဟော့ရမ်း | 999999 |
+| 6328 | ဟော့ဟော့ရမ်းရမ်း | 999999 |
+| 6329 | ဟော်တယ် | 999999 |
+| 6330 | ဟော်လန် | 999999 |
+| 6331 | ဟဲလို | 999999 |
+| 6332 | ဟံသာဝတီ | 999999 |
+| 6333 | ဟွန်ဒူးရပ်စ် | 999999 |
+| 6334 | ဠ | 999999 |
+| 6335 | ဠကြီး | 999999 |
+| 6336 | အ- | 999999 |
+| 6337 | အက | 999999 |
+| 6338 | အကန့်အသတ် | 999999 |
+| 6339 | အကယ်ဒမီ | 999999 |
+| 6340 | အကယ်၍ | 999999 |
+| 6341 | အကာ | 999999 |
+| 6342 | အကာအကွယ် | 999999 |
+| 6343 | အကိတ် | 999999 |
+| 6344 | အကိုင်း | 999999 |
+| 6345 | အကုန် | 999999 |
+| 6346 | အကုသိုလ် | 999999 |
+| 6347 | အကူအညီ | 999999 |
+| 6348 | အကောက် | 999999 |
+| 6349 | အကောက်ခွန် | 999999 |
+| 6350 | အကောက်ဆိပ် | 999999 |
+| 6351 | အကောင့် | 999999 |
+| 6352 | အကောင်း | 999999 |
+| 6353 | အကောင်းသား | 999999 |
+| 6354 | အကော်ဒီယံ | 999999 |
+| 6355 | အက္ခရာ | 999999 |
+| 6356 | အက္ခရာသင်္ချာ | 999999 |
+| 6357 | အက်စစ် | 999999 |
+| 6358 | အက်စတိုးနီးယား | 999999 |
+| 6359 | အက်စ်ပရက်ဆို | 999999 |
+| 6360 | အက်တမ် | 999999 |
+| 6361 | အက်ဖ် | 999999 |
+| 6362 | အက်ရှ်ဂါဘတ် | 999999 |
+| 6363 | အကျ | 999999 |
+| 6364 | အကျင့် | 999999 |
+| 6365 | အကျဉ်း | 999999 |
+| 6366 | အကျဉ်းထောင် | 999999 |
+| 6367 | အကျဉ်းသား | 999999 |
+| 6368 | အကျည်း | 999999 |
+| 6369 | အကျည်းတန် | 999999 |
+| 6370 | အကျနေ့ | 999999 |
+| 6371 | အကျပ်အတည်း | 999999 |
+| 6372 | အကျယ် | 999999 |
+| 6373 | အကျိတ် | 999999 |
+| 6374 | အကျိုး | 999999 |
+| 6375 | အကျိုးကျေးဇူး | 999999 |
+| 6376 | အကျိုးပြု | 999999 |
+| 6377 | အကျော် | 999999 |
+| 6378 | အကျော်ဇေယျ | 999999 |
+| 6379 | အကြတ်နေ့ | 999999 |
+| 6380 | အကြပ် | 999999 |
+| 6381 | အကြမ်းဖက် | 999999 |
+| 6382 | အကြမ်းဖက်မှု | 999999 |
+| 6383 | အကြမ်းဖက်ဝါဒ | 999999 |
+| 6384 | အကြမ်းဖက်သမား | 999999 |
+| 6385 | အကြမ်းရည် | 999999 |
+| 6386 | အကြား | 999999 |
+| 6387 | အကြားအမြင် | 999999 |
+| 6388 | အကြိမ် | 999999 |
+| 6389 | အကြို | 999999 |
+| 6390 | အကြိုက် | 999999 |
+| 6391 | အကြိုနေ့ | 999999 |
+| 6392 | အကြိုအပို့ | 999999 |
+| 6393 | အကြီး | 999999 |
+| 6394 | အကြော | 999999 |
+| 6395 | အကြောက် | 999999 |
+| 6396 | အကြောင်း | 999999 |
+| 6397 | အကြောင်းခံ | 999999 |
+| 6398 | အကြောင်းပြန် | 999999 |
+| 6399 | အကြောင်းရင်း | 999999 |
+| 6400 | အကြောမျှင် | 999999 |
+| 6401 | အကြေး | 999999 |
+| 6402 | အကြံကုန် ဂဠုန်ဆားချက် | 999999 |
+| 6403 | အကြံဉာဏ် | 999999 |
+| 6404 | အကြံပေး | 999999 |
+| 6405 | အကြံပေးချက် | 999999 |
+| 6406 | အကြွေ | 999999 |
+| 6407 | အကြွေးဝယ်ကတ်ပြား | 999999 |
+| 6408 | အကွက် | 999999 |
+| 6409 | အကွယ် | 999999 |
+| 6410 | အကွာအဝေး | 999999 |
+| 6411 | အခက် | 999999 |
+| 6412 | အခက်အခဲ | 999999 |
+| 6413 | အခင်း | 999999 |
+| 6414 | အခန်း | 999999 |
+| 6415 | အခမဲ့ | 999999 |
+| 6416 | အခမ်းအနား | 999999 |
+| 6417 | အခမ်းအနားမှူး | 999999 |
+| 6418 | အခါ | 999999 |
+| 6419 | အခါတစ်ပါး | 999999 |
+| 6420 | အခါယ | 999999 |
+| 6421 | အခါး | 999999 |
+| 6422 | အခိုး | 999999 |
+| 6423 | အခုနောက်ပိုင်း | 999999 |
+| 6424 | အခေါက် | 999999 |
+| 6425 | အခေါ် | 999999 |
+| 6426 | အခေါ်အဝေါ် | 999999 |
+| 6427 | အချက် | 999999 |
+| 6428 | အချက်ပြ | 999999 |
+| 6429 | အချက်အချာ | 999999 |
+| 6430 | အချက်အပြုတ် | 999999 |
+| 6431 | အချက်အလက် | 999999 |
+| 6432 | အချင်း | 999999 |
+| 6433 | အချင်းဝက် | 999999 |
+| 6434 | အချစ် | 999999 |
+| 6435 | အချစ်ဦး | 999999 |
+| 6436 | အချဉ် | 999999 |
+| 6437 | အချဉ်တည် | 999999 |
+| 6438 | အချဉ်ဖောက် | 999999 |
+| 6439 | အချပ် | 999999 |
+| 6440 | အချာ | 999999 |
+| 6441 | အချိတ် | 999999 |
+| 6442 | အချိန် | 999999 |
+| 6443 | အချိန်ခရီးသွားစက် | 999999 |
+| 6444 | အချိန်စက် | 999999 |
+| 6445 | အချိန်စာရင်း | 999999 |
+| 6446 | အချိန်ပြည့် | 999999 |
+| 6447 | အချိန်မရွေး | 999999 |
+| 6448 | အချိန်မီ | 999999 |
+| 6449 | အချိန်ရ | 999999 |
+| 6450 | အချို | 999999 |
+| 6451 | အချိုခြောက် | 999999 |
+| 6452 | အချိုမှုန့် | 999999 |
+| 6453 | အချိုရှာ သကာတွေ့ | 999999 |
+| 6454 | အချိုး | 999999 |
+| 6455 | အချုပ်ခန်း | 999999 |
+| 6456 | အချုပ်အခြာအာဏာ | 999999 |
+| 6457 | အခြင် | 999999 |
+| 6458 | အခြင်း | 999999 |
+| 6459 | အခြမ်း | 999999 |
+| 6460 | အခြား | 999999 |
+| 6461 | အခြေ | 999999 |
+| 6462 | အခြေခံ | 999999 |
+| 6463 | အခြေခံပညာ | 999999 |
+| 6464 | အခြေခံဥပဒေ | 999999 |
+| 6465 | အခြေချ | 999999 |
+| 6466 | အခြေအနေ | 999999 |
+| 6467 | အခြောက် | 999999 |
+| 6468 | အခြောက်အခြမ်း | 999999 |
+| 6469 | အခြွေအရံ | 999999 |
+| 6470 | အခွင့် | 999999 |
+| 6471 | အခွင့်ထူးခံ | 999999 |
+| 6472 | အခွင့်အရေး | 999999 |
+| 6473 | အခွန် | 999999 |
+| 6474 | အခွန်ထမ်း | 999999 |
+| 6475 | အခွေ | 999999 |
+| 6476 | အခွံမာသီး | 999999 |
+| 6477 | အဂတိ | 999999 |
+| 6478 | အဂတိလိုက်စားမှု | 999999 |
+| 6479 | အဂါပေ | 999999 |
+| 6480 | အဂ္ဂမဟာပဏ္ဍိတ | 999999 |
+| 6481 | အဂ္ဂမဟာသေနာပတိ | 999999 |
+| 6482 | အဂ္ဂမဟေသီ | 999999 |
+| 6483 | အငတ် | 999999 |
+| 6484 | အငန် | 999999 |
+| 6485 | အငယ် | 999999 |
+| 6486 | အင်ကြင်း | 999999 |
+| 6487 | အင်ဂိုလာ | 999999 |
+| 6488 | အင်ဂျင် | 999999 |
+| 6489 | အင်ဂျင်နီယာ | 999999 |
+| 6490 | အင်တင်နာ | 999999 |
+| 6491 | အင်တန် | 999999 |
+| 6492 | အင်တာနက် | 999999 |
+| 6493 | အင်တာဗျူး | 999999 |
+| 6494 | အင်ဒိုချိုင်းနား | 999999 |
+| 6495 | အင်ဒိုနီးရှား | 999999 |
+| 6496 | အင်ဒိုရာ | 999999 |
+| 6497 | အင်ပါယာ | 999999 |
+| 6498 | အင်မတန် | 999999 |
+| 6499 | အင်အား | 999999 |
+| 6500 | အင်း | 999999 |
+| 6501 | အင်းကျီ | 999999 |
+| 6502 | အင်းစိန် | 999999 |
+| 6503 | အင်းဆက် | 999999 |
+| 6504 | အင်းဆက်ပိုး | 999999 |
+| 6505 | အင်းလေး | 999999 |
+| 6506 | အင်းလျား | 999999 |
+| 6507 | အင်းဝ | 999999 |
+| 6508 | အင်းသား | 999999 |
+| 6509 | အင်းအိုင် | 999999 |
+| 6510 | အင်္ကျီ | 999999 |
+| 6511 | အင်္ကျီတို | 999999 |
+| 6512 | အင်္ကျီရှည် | 999999 |
+| 6513 | အင်္ဂတေ | 999999 |
+| 6514 | အင်္ဂလန် | 999999 |
+| 6515 | အင်္ဂလိပ် | 999999 |
+| 6516 | အင်္ဂါ | 999999 |
+| 6517 | အင်္ဂါဂြိုဟ် | 999999 |
+| 6518 | အင်္ဂါဇာတ် | 999999 |
+| 6519 | အငြင်း | 999999 |
+| 6520 | အငြိမ့် | 999999 |
+| 6521 | အငြိမ့်တီးမျိုး | 999999 |
+| 6522 | အငွေ့ | 999999 |
+| 6523 | အငှါးကား | 999999 |
+| 6524 | အငှား | 999999 |
+| 6525 | အစ | 999999 |
+| 6526 | အစက် | 999999 |
+| 6527 | အစစ | 999999 |
+| 6528 | အစစအရာရာ | 999999 |
+| 6529 | အစဉ် | 999999 |
+| 6530 | အစဉ်ထာဝရ | 999999 |
+| 6531 | အစည်း | 999999 |
+| 6532 | အစည်းအရုံး | 999999 |
+| 6533 | အစည်းအဝေး | 999999 |
+| 6534 | အစပ် | 999999 |
+| 6535 | အစမ်း | 999999 |
+| 6536 | အစမ်းခန့် | 999999 |
+| 6537 | အစမ်းခန့်ကာလ | 999999 |
+| 6538 | အစာ | 999999 |
+| 6539 | အစာကြေ | 999999 |
+| 6540 | အစာငတ်ခံ | 999999 |
+| 6541 | အစာပြွန် | 999999 |
+| 6542 | အစား | 999999 |
+| 6543 | အစားထိုး | 999999 |
+| 6544 | အစားလက္ခဏာ | 999999 |
+| 6545 | အစားအစာ | 999999 |
+| 6546 | အစားအသောက် | 999999 |
+| 6547 | အစိတ် | 999999 |
+| 6548 | အစိတ်အပိုင်း | 999999 |
+| 6549 | အစိမ်းမှုန့် | 999999 |
+| 6550 | အစိမ်းသေ | 999999 |
+| 6551 | အစိုးရ | 999999 |
+| 6552 | အစီရင် | 999999 |
+| 6553 | အစီရင်ခံ | 999999 |
+| 6554 | အစီရင်ခံစာ | 999999 |
+| 6555 | အစီအစဉ် | 999999 |
+| 6556 | အစီအလျဉ် | 999999 |
+| 6557 | အစုအဝေး | 999999 |
+| 6558 | အစုံအစုံ | 999999 |
+| 6559 | အစေအပါး | 999999 |
+| 6560 | အစောကြီး | 999999 |
+| 6561 | အစောင့် | 999999 |
+| 6562 | အစေ့ | 999999 |
+| 6563 | အစေး | 999999 |
+| 6564 | အစ္စရေး | 999999 |
+| 6565 | အစ္စလမ် | 999999 |
+| 6566 | အစ္စလာမာဘတ် | 999999 |
+| 6567 | အစ်မ | 999999 |
+| 6568 | အစွန် | 999999 |
+| 6569 | အစွန်း | 999999 |
+| 6570 | အဆက် | 999999 |
+| 6571 | အဆက်အစပ် | 999999 |
+| 6572 | အဆက်အသွယ် | 999999 |
+| 6573 | အဆင်ပြေ | 999999 |
+| 6574 | အဆင်သင့် | 999999 |
+| 6575 | အဆင်း | 999999 |
+| 6576 | အဆစ် | 999999 |
+| 6577 | အဆန် | 999999 |
+| 6578 | အဆာ | 999999 |
+| 6579 | အဆာပြေ | 999999 |
+| 6580 | အဆိပ် | 999999 |
+| 6581 | အဆိုတော် | 999999 |
+| 6582 | အဆီဓာတ် | 999999 |
+| 6583 | အဆီးအတား | 999999 |
+| 6584 | အဆုတ် | 999999 |
+| 6585 | အဆုတ်ရောင်ရောဂါ | 999999 |
+| 6586 | အဆုံး | 999999 |
+| 6587 | အဆောက် | 999999 |
+| 6588 | အဆောက်အအုံ | 999999 |
+| 6589 | အဆောက်အဦ | 999999 |
+| 6590 | အဆောက်အဦး | 999999 |
+| 6591 | အဆောင် | 999999 |
+| 6592 | အဆွေ | 999999 |
+| 6593 | အဆွေး | 999999 |
+| 6594 | အဇာဘိုင်ဂျန် | 999999 |
+| 6595 | အဉ္ဇလီ | 999999 |
+| 6596 | အညစ်အကြေး | 999999 |
+| 6597 | အညစ်အထည်း | 999999 |
+| 6598 | အညမည | 999999 |
+| 6599 | အညာ | 999999 |
+| 6600 | အညာဒေသ | 999999 |
+| 6601 | အညာသား | 999999 |
+| 6602 | အညို | 999999 |
+| 6603 | အညောင်းဆန့် | 999999 |
+| 6604 | အညွန့် | 999999 |
+| 6605 | အဋဋ | 999999 |
+| 6606 | အဋ္ဌဂံ | 999999 |
+| 6607 | အဋ္ဌင်္ဂသီလ | 999999 |
+| 6608 | အဋ္ဌမ | 999999 |
+| 6609 | အဏုဇီဝဗေဒ | 999999 |
+| 6610 | အဏုမြူ | 999999 |
+| 6611 | အဏုမြူဗုံး | 999999 |
+| 6612 | အဏုမြူလက်နက် | 999999 |
+| 6613 | အဏ္ဏဝါ | 999999 |
+| 6614 | အဏ္ဏဝါဗေဒ | 999999 |
+| 6615 | အတက် | 999999 |
+| 6616 | အတက်နေ့ | 999999 |
+| 6617 | အတင်း | 999999 |
+| 6618 | အတင်းအဖျင်း | 999999 |
+| 6619 | အတည် | 999999 |
+| 6620 | အတည်ပြု | 999999 |
+| 6621 | အတန်း | 999999 |
+| 6622 | အတာ | 999999 |
+| 6623 | အတာအိုး | 999999 |
+| 6624 | အတားအဆီး | 999999 |
+| 6625 | အတိတ် | 999999 |
+| 6626 | အတိုက်အခံ | 999999 |
+| 6627 | အတိုင်ပင်ခံ | 999999 |
+| 6628 | အတိုး | 999999 |
+| 6629 | အတီမျှ | 999999 |
+| 6630 | အတုခိုး | 999999 |
+| 6631 | အတုလဝတီ | 999999 |
+| 6632 | အတောင် | 999999 |
+| 6633 | အတော် | 999999 |
+| 6634 | အတ္တဒဿီ | 999999 |
+| 6635 | အတ္တဒဿီဘုရား | 999999 |
+| 6636 | အတ္တဘော | 999999 |
+| 6637 | အတ္တလန္တိတ်သမုဒ္ဒရာ | 999999 |
+| 6638 | အတ္ထုပ္ပတ္တိ | 999999 |
+| 6639 | အတ္ထုပ္ပတ် | 999999 |
+| 6640 | အတွင်းခံ | 999999 |
+| 6641 | အတွင်းစကား | 999999 |
+| 6642 | အတွင်းတာရာ | 999999 |
+| 6643 | အတွင်းရန် | 999999 |
+| 6644 | အတွင်းရေးမှူး | 999999 |
+| 6645 | အတွင်းဝန် | 999999 |
+| 6646 | အတွေ့ | 999999 |
+| 6647 | အတွေ့အကြုံ | 999999 |
+| 6648 | အတွေး | 999999 |
+| 6649 | အတွေးအခေါ် | 999999 |
+| 6650 | အထက် | 999999 |
+| 6651 | အထက်တန်းကျောင်း | 999999 |
+| 6652 | အထက်လွှတ်တော် | 999999 |
+| 6653 | အထက်သား | 999999 |
+| 6654 | အထင် | 999999 |
+| 6655 | အထင်ကရ | 999999 |
+| 6656 | အထင်ကြီး | 999999 |
+| 6657 | အထင်သေး | 999999 |
+| 6658 | အထပ် | 999999 |
+| 6659 | အထပ်မုန့် | 999999 |
+| 6660 | အထိ | 999999 |
+| 6661 | အထိန်း | 999999 |
+| 6662 | အထိမ်းအမှတ် | 999999 |
+| 6663 | အထီး | 999999 |
+| 6664 | အထုံးအဖွဲ့ | 999999 |
+| 6665 | အထူးသဖြင့် | 999999 |
+| 6666 | အထောက် | 999999 |
+| 6667 | အထောက်အကူ | 999999 |
+| 6668 | အထွတ် | 999999 |
+| 6669 | အထွေထွေအတွင်းရေးမှူးချုပ် | 999999 |
+| 6670 | အဒေါ် | 999999 |
+| 6671 | အဓမ္မ | 999999 |
+| 6672 | အဓိက | 999999 |
+| 6673 | အဓိကဇာတ်ကောင် | 999999 |
+| 6674 | အဓိကရုဏ်း | 999999 |
+| 6675 | အဓိဋ္ဌာန် | 999999 |
+| 6676 | အဓိပတိ | 999999 |
+| 6677 | အဓိပ္ပါယ် | 999999 |
+| 6678 | အနက် | 999999 |
+| 6679 | အနဂ္ဂ | 999999 |
+| 6680 | အနည်း | 999999 |
+| 6681 | အနည်းစု | 999999 |
+| 6682 | အနည်းဆုံး | 999999 |
+| 6683 | အနတ္တ | 999999 |
+| 6684 | အနန္တ | 999999 |
+| 6685 | အနန္တပူရ | 999999 |
+| 6686 | အနန္တောအနန္တငါးပါး | 999999 |
+| 6687 | အနာကြီးရောဂါ | 999999 |
+| 6688 | အနာခံမှ အသာစံရ | 999999 |
+| 6689 | အနာဂတ် | 999999 |
+| 6690 | အနား | 999999 |
+| 6691 | အနားယူ | 999999 |
+| 6692 | အနိစ္စ | 999999 |
+| 6693 | အနိမ့် | 999999 |
+| 6694 | အနိုင် | 999999 |
+| 6695 | အနိုင်နိုင် | 999999 |
+| 6696 | အနိုင်ရ | 999999 |
+| 6697 | အနို့ | 999999 |
+| 6698 | အနီး | 999999 |
+| 6699 | အနီးအနား | 999999 |
+| 6700 | အနုခရာ | 999999 |
+| 6701 | အနုတ် | 999999 |
+| 6702 | အနုတ်လက္ခဏာ | 999999 |
+| 6703 | အနုပညာ | 999999 |
+| 6704 | အနုရာဓပူရ | 999999 |
+| 6705 | အနုရုဒ္ဓါ | 999999 |
+| 6706 | အနေ | 999999 |
+| 6707 | အနေအထား | 999999 |
+| 6708 | အနောက် | 999999 |
+| 6709 | အနောက်တောင် | 999999 |
+| 6710 | အနောက်နိုင်ငံ | 999999 |
+| 6711 | အနောက်မြောက် | 999999 |
+| 6712 | အနောက်ဝန် | 999999 |
+| 6713 | အနောက်အာရှ | 999999 |
+| 6714 | အနောက်ဥရောပ | 999999 |
+| 6715 | အနောင် | 999999 |
+| 6716 | အနောမဒဿီ | 999999 |
+| 6717 | အနောမဒဿီဘုရား | 999999 |
+| 6718 | အနော်ရထာ | 999999 |
+| 6719 | အန္တရာယ် | 999999 |
+| 6720 | အန္တာတိက | 999999 |
+| 6721 | အန်ကယ် | 999999 |
+| 6722 | အန်ကူးမုန့် | 999999 |
+| 6723 | အန်နီမဲ | 999999 |
+| 6724 | အန်ပေါင်း | 999999 |
+| 6725 | အနွယ် | 999999 |
+| 6726 | အနွေးထည် | 999999 |
+| 6727 | အနှစ် | 999999 |
+| 6728 | အနှိပ် | 999999 |
+| 6729 | အနှီဟာ | 999999 |
+| 6730 | အနှုန်း | 999999 |
+| 6731 | အနှောင့်အယှက် | 999999 |
+| 6732 | အပင် | 999999 |
+| 6733 | အပစ် | 999999 |
+| 6734 | အပတ် | 999999 |
+| 6735 | အပတ်စဉ် | 999999 |
+| 6736 | အပန်းဖြေ | 999999 |
+| 6737 | အပါး | 999999 |
+| 6738 | အပိုကြေး | 999999 |
+| 6739 | အပိုင်း | 999999 |
+| 6740 | အပိုင်းဂဏန်း | 999999 |
+| 6741 | အပိုဒ် | 999999 |
+| 6742 | အပေါက် | 999999 |
+| 6743 | အပေါက်ဝ | 999999 |
+| 6744 | အပေါင် | 999999 |
+| 6745 | အပေါင်း | 999999 |
+| 6746 | အပေါင်းလက္ခဏာ | 999999 |
+| 6747 | အပေါင်းအသင်း | 999999 |
+| 6748 | အပေါ့ | 999999 |
+| 6749 | အပေါ့သွား | 999999 |
+| 6750 | အပေါ်ထပ် | 999999 |
+| 6751 | အပေါ်ယံ | 999999 |
+| 6752 | အပေါ်အင်္ကျီ | 999999 |
+| 6753 | အပ်ချည် | 999999 |
+| 6754 | အပ်ချုပ်စက် | 999999 |
+| 6755 | အပ်ချုပ်ဆိုင် | 999999 |
+| 6756 | အပ်ချုပ်သမား | 999999 |
+| 6757 | အပ်ထောက် | 999999 |
+| 6758 | အပျက် | 999999 |
+| 6759 | အပျစ် | 999999 |
+| 6760 | အပျို | 999999 |
+| 6761 | အပျိုကြီး | 999999 |
+| 6762 | အပျော် | 999999 |
+| 6763 | အပျော်တမ်း | 999999 |
+| 6764 | အပျော်အပါး | 999999 |
+| 6765 | အပြင် | 999999 |
+| 6766 | အပြင်း | 999999 |
+| 6767 | အပြင်းအထန် | 999999 |
+| 6768 | အပြစ် | 999999 |
+| 6769 | အပြစ်ဆို | 999999 |
+| 6770 | အပြစ်တင် | 999999 |
+| 6771 | အပြစ်ပေး | 999999 |
+| 6772 | အပြစ်ပြော | 999999 |
+| 6773 | အပြည့် | 999999 |
+| 6774 | အပြည့်အဝ | 999999 |
+| 6775 | အပြည်ပြည်ဆိုင်ရာ | 999999 |
+| 6776 | အပြန် | 999999 |
+| 6777 | အပြာ | 999999 |
+| 6778 | အပြာကား | 999999 |
+| 6779 | အပြာမယ် | 999999 |
+| 6780 | အပြီးသတ် | 999999 |
+| 6781 | အပြုတ် | 999999 |
+| 6782 | အပြုအမူ | 999999 |
+| 6783 | အပြုံး | 999999 |
+| 6784 | အပြော | 999999 |
+| 6785 | အပြောက် | 999999 |
+| 6786 | အပြောင်းအလဲ | 999999 |
+| 6787 | အဖ | 999999 |
+| 6788 | အဖက် | 999999 |
+| 6789 | အဖတ် | 999999 |
+| 6790 | အဖန်ခြောက် | 999999 |
+| 6791 | အဖိုး | 999999 |
+| 6792 | အဖိုးကြီး | 999999 |
+| 6793 | အဖုံဖုံ | 999999 |
+| 6794 | အဖေ | 999999 |
+| 6795 | အဖော် | 999999 |
+| 6796 | အဖျက် | 999999 |
+| 6797 | အဖျင်း | 999999 |
+| 6798 | အဖျဉ်း | 999999 |
+| 6799 | အဖျား | 999999 |
+| 6800 | အဖျားဖြတ်ဆေး | 999999 |
+| 6801 | အဖျားရှူး | 999999 |
+| 6802 | အဖျားအနာ | 999999 |
+| 6803 | အဖြစ် | 999999 |
+| 6804 | အဖြစ်အပျက် | 999999 |
+| 6805 | အဖြူ | 999999 |
+| 6806 | အဖြေ | 999999 |
+| 6807 | အဖွင့် | 999999 |
+| 6808 | အဖွဲ့ချုပ် | 999999 |
+| 6809 | အဖွဲ့ဝင် | 999999 |
+| 6810 | အဖွဲ့အစည်း | 999999 |
+| 6811 | အဗဗ | 999999 |
+| 6812 | အဗ္ဗုဒ | 999999 |
+| 6813 | အဘ | 999999 |
+| 6814 | အဘယဋ္ဌာန | 999999 |
+| 6815 | အဘိဓမ္မာ | 999999 |
+| 6816 | အဘိဓာန် | 999999 |
+| 6817 | အဘိုး | 999999 |
+| 6818 | အဘိုးကြီး | 999999 |
+| 6819 | အဘိုးအို | 999999 |
+| 6820 | အဘူဒါဘီ | 999999 |
+| 6821 | အဘွား | 999999 |
+| 6822 | အဘွားကြီး | 999999 |
+| 6823 | အဘွားအို | 999999 |
+| 6824 | အမင်း | 999999 |
+| 6825 | အမင်္ဂလာ | 999999 |
+| 6826 | အမည် | 999999 |
+| 6827 | အမည်း | 999999 |
+| 6828 | အမတ် | 999999 |
+| 6829 | အမယ် | 999999 |
+| 6830 | အမယ်ကြီး | 999999 |
+| 6831 | အမရပူရ | 999999 |
+| 6832 | အမာ | 999999 |
+| 6833 | အမိန့် | 999999 |
+| 6834 | အမိန့်ပေး | 999999 |
+| 6835 | အမိန့်ရှိ | 999999 |
+| 6836 | အမိန့်ရှိပါ | 999999 |
+| 6837 | အမိမြေ | 999999 |
+| 6838 | အမိုး | 999999 |
+| 6839 | အမီးဗား | 999999 |
+| 6840 | အမုန်း | 999999 |
+| 6841 | အမူအရာ | 999999 |
+| 6842 | အမေ | 999999 |
+| 6843 | အမေရိက | 999999 |
+| 6844 | အမေရိကန် | 999999 |
+| 6845 | အမေရိကန်ပြည်ထောင်စု | 999999 |
+| 6846 | အမေလိုး | 999999 |
+| 6847 | အမောက် | 999999 |
+| 6848 | အမောက်ထောင် | 999999 |
+| 6849 | အမေး | 999999 |
+| 6850 | အမေးအစမ်း | 999999 |
+| 6851 | အမေးအဖြေ | 999999 |
+| 6852 | အမဲလိုက် | 999999 |
+| 6853 | အမဲသား | 999999 |
+| 6854 | အမဲသားမစားပါဘူး | 999999 |
+| 6855 | အမ်စတာဒမ် | 999999 |
+| 6856 | အမ်မန် | 999999 |
+| 6857 | အမျက်တော်ရှ | 999999 |
+| 6858 | အများ | 999999 |
+| 6859 | အများကြီး | 999999 |
+| 6860 | အများစု | 999999 |
+| 6861 | အများဆုံး | 999999 |
+| 6862 | အများပိုင် | 999999 |
+| 6863 | အမျိုး | 999999 |
+| 6864 | အမျိုးဇာတ် | 999999 |
+| 6865 | အမျိုးမျိုး | 999999 |
+| 6866 | အမျိုးလေးပါး | 999999 |
+| 6867 | အမျိုးသမီး | 999999 |
+| 6868 | အမျိုးသမီးလစဉ်သုံးပစ္စည်း | 999999 |
+| 6869 | အမျိုးသမီးဝါဒ | 999999 |
+| 6870 | အမျိုးသား | 999999 |
+| 6871 | အမျိုးသားစိတ် | 999999 |
+| 6872 | အမျိုးသားနေ့ | 999999 |
+| 6873 | အမျိုးသားမော်ကွန်းတိုက် | 999999 |
+| 6874 | အမျိုးသားလွှတ်တော် | 999999 |
+| 6875 | အမျိုးသားသီချင်း | 999999 |
+| 6876 | အမျိုးသားဥယျာဉ် | 999999 |
+| 6877 | အမျိုးအစား | 999999 |
+| 6878 | အမျိုးအနွယ် | 999999 |
+| 6879 | အမျှ | 999999 |
+| 6880 | အမျှင် | 999999 |
+| 6881 | အမျှအတန်း | 999999 |
+| 6882 | အမြင့် | 999999 |
+| 6883 | အမြင်ကျယ် | 999999 |
+| 6884 | အမြင်မှန် | 999999 |
+| 6885 | အမြင်မှန်ရ | 999999 |
+| 6886 | အမြစ် | 999999 |
+| 6887 | အမြတ် | 999999 |
+| 6888 | အမြန် | 999999 |
+| 6889 | အမြန်နှုန်း | 999999 |
+| 6890 | အမြိုက် | 999999 |
+| 6891 | အမြီး | 999999 |
+| 6892 | အမြောက် | 999999 |
+| 6893 | အမြဲ | 999999 |
+| 6894 | အမြဲစိမ်းတော | 999999 |
+| 6895 | အမြဲတမ်း | 999999 |
+| 6896 | အမြွှာ | 999999 |
+| 6897 | အမြှုပ် | 999999 |
+| 6898 | အမြှောက်လက္ခဏာ | 999999 |
+| 6899 | အမြှောင် | 999999 |
+| 6900 | အမွေခံ | 999999 |
+| 6901 | အမွေအနှစ် | 999999 |
+| 6902 | အမွှေးတိုင် | 999999 |
+| 6903 | အမှတ်တရ | 999999 |
+| 6904 | အမှတ်တံဆိပ် | 999999 |
+| 6905 | အမှတ်ရ | 999999 |
+| 6906 | အမှတ်အသား | 999999 |
+| 6907 | အမှန်တရား | 999999 |
+| 6908 | အမှား | 999999 |
+| 6909 | အမှိုက် | 999999 |
+| 6910 | အမှိုက်သရိုက် | 999999 |
+| 6911 | အမှုထမ်း | 999999 |
+| 6912 | အမှုန်အမွှား | 999999 |
+| 6913 | အမှောင် | 999999 |
+| 6914 | အယုဓျာ | 999999 |
+| 6915 | အယူ | 999999 |
+| 6916 | အယူဝါဒ | 999999 |
+| 6917 | အယူအဆ | 999999 |
+| 6918 | အယောင် | 999999 |
+| 6919 | အယ်ဆာဗေဒို | 999999 |
+| 6920 | အယ်ဒီတာ | 999999 |
+| 6921 | အယ်လဂျီးယား | 999999 |
+| 6922 | အယ်လဘမ် | 999999 |
+| 6923 | အယ်လ်ကိုဟော | 999999 |
+| 6924 | အယ်လ်ဂျီးရီးယား | 999999 |
+| 6925 | အယ်လ်ဘေးနီးယား | 999999 |
+| 6926 | အယျူဗ် | 999999 |
+| 6927 | အရ | 999999 |
+| 6928 | အရက် | 999999 |
+| 6929 | အရက်ဆိုင် | 999999 |
+| 6930 | အရင် | 999999 |
+| 6931 | အရင်း | 999999 |
+| 6932 | အရင်းရှင် | 999999 |
+| 6933 | အရင်းရှင်ဝါဒ | 999999 |
+| 6934 | အရင်းအနှီး | 999999 |
+| 6935 | အရည် | 999999 |
+| 6936 | အရည်အချင်း | 999999 |
+| 6937 | အရပ် | 999999 |
+| 6938 | အရပ်မျက်နှာ | 999999 |
+| 6939 | အရပ်သား | 999999 |
+| 6940 | အရမ်း | 999999 |
+| 6941 | အရသာ | 999999 |
+| 6942 | အရသာရှိ | 999999 |
+| 6943 | အရာ | 999999 |
+| 6944 | အရာခံဗိုလ် | 999999 |
+| 6945 | အရာရာ | 999999 |
+| 6946 | အရာရှိ | 999999 |
+| 6947 | အရိပ်အယောင် | 999999 |
+| 6948 | အရိမဒ္ဒနာပူရ | 999999 |
+| 6949 | အရိမေတ္တေယျ | 999999 |
+| 6950 | အရိုအသေ | 999999 |
+| 6951 | အရိုး | 999999 |
+| 6952 | အရိုးစု | 999999 |
+| 6953 | အရိုးပဒေသာ | 999999 |
+| 6954 | အရိုးပျော့နာ | 999999 |
+| 6955 | အရီးကြီး | 999999 |
+| 6956 | အရီးလေး | 999999 |
+| 6957 | အရုဏ် | 999999 |
+| 6958 | အရုဏ်ဆွမ်း | 999999 |
+| 6959 | အရုဏ်တက် | 999999 |
+| 6960 | အရုပ်စာ | 999999 |
+| 6961 | အရေ | 999999 |
+| 6962 | အရေပြား | 999999 |
+| 6963 | အရေပြားရောဂါ | 999999 |
+| 6964 | အရေအတွက် | 999999 |
+| 6965 | အရောင် | 999999 |
+| 6966 | အရောင်တင်မှုန့် | 999999 |
+| 6967 | အရောင်းအဝယ် | 999999 |
+| 6968 | အရေး | 999999 |
+| 6969 | အရေးကြီး | 999999 |
+| 6970 | အရေးကြီး သွေးနီး | 999999 |
+| 6971 | အရေးတော်ပုံ | 999999 |
+| 6972 | အရေးပါ | 999999 |
+| 6973 | အရေးပိုင် | 999999 |
+| 6974 | အရေးပေါ် | 999999 |
+| 6975 | အရေးယူ | 999999 |
+| 6976 | အရေးအခင်း | 999999 |
+| 6977 | အရေးအသား | 999999 |
+| 6978 | အရံဂြိုဟ် | 999999 |
+| 6979 | အရွတ် | 999999 |
+| 6980 | အရွယ် | 999999 |
+| 6981 | အရွယ်ဆယ်ပါး | 999999 |
+| 6982 | အရွယ်အစား | 999999 |
+| 6983 | အရွဲ့တိုက် | 999999 |
+| 6984 | အရှက်ကွဲ | 999999 |
+| 6985 | အရှက်ခွဲ | 999999 |
+| 6986 | အရှင်ဘုရား | 999999 |
+| 6987 | အရှင်မင်းကြီး | 999999 |
+| 6988 | အရှင်မင်းမြတ် | 999999 |
+| 6989 | အရှိန် | 999999 |
+| 6990 | အရှေ့တီမော | 999999 |
+| 6991 | အရှေ့တောင် | 999999 |
+| 6992 | အရှေ့မြောက် | 999999 |
+| 6993 | အရှေ့အလယ်ပိုင်းဒေသ | 999999 |
+| 6994 | အရှေ့အာရှ | 999999 |
+| 6995 | အရှေ့ဥရောပ | 999999 |
+| 6996 | အလကား | 999999 |
+| 6997 | အလက် | 999999 |
+| 6998 | အလင်း | 999999 |
+| 6999 | အလင်းတန်း | 999999 |
+| 7000 | အလင်းရောင် | 999999 |
+| 7001 | အလင်္ကာ | 999999 |
+| 7002 | အလည် | 999999 |
+| 7003 | အလတ် | 999999 |
+| 7004 | အလယ် | 999999 |
+| 7005 | အလယ်ခေတ် | 999999 |
+| 7006 | အလယ်အာရှ | 999999 |
+| 7007 | အလာ | 999999 |
+| 7008 | အလား | 999999 |
+| 7009 | အလားတူ | 999999 |
+| 7010 | အလားအလာ | 999999 |
+| 7011 | အလိမ္မာ | 999999 |
+| 7012 | အလို | 999999 |
+| 7013 | အလိုက်သိ | 999999 |
+| 7014 | အလိုရှိ | 999999 |
+| 7015 | အလိုလို | 999999 |
+| 7016 | အလိုလိုက် | 999999 |
+| 7017 | အလိုအလျောက် | 999999 |
+| 7018 | အလုပ် | 999999 |
+| 7019 | အလုပ်ကြပ် | 999999 |
+| 7020 | အလုပ်ကြိုးစား | 999999 |
+| 7021 | အလုပ်ခွင် | 999999 |
+| 7022 | အလုပ်ပိတ်ရက် | 999999 |
+| 7023 | အလုပ်မရှိ ကြောင်ရေချိုး | 999999 |
+| 7024 | အလုပ်များ | 999999 |
+| 7025 | အလုပ်ရုံ | 999999 |
+| 7026 | အလုပ်ရှင် | 999999 |
+| 7027 | အလုပ်လုပ် | 999999 |
+| 7028 | အလုပ်သမား | 999999 |
+| 7029 | အလုပ်သမားနေ့ | 999999 |
+| 7030 | အလုပ်သမားလူတန်းစား | 999999 |
+| 7031 | အလုပ်အကိုင် | 999999 |
+| 7032 | အလုံး | 999999 |
+| 7033 | အလူမီနီယမ် | 999999 |
+| 7034 | အလောင်း | 999999 |
+| 7035 | အလေ့ | 999999 |
+| 7036 | အလေ့အကျင့် | 999999 |
+| 7037 | အလေ့အထ | 999999 |
+| 7038 | အလေး | 999999 |
+| 7039 | အလေးချိန် | 999999 |
+| 7040 | အလေးသွား | 999999 |
+| 7041 | အလံတိုင် | 999999 |
+| 7042 | အလ္လာဟ် | 999999 |
+| 7043 | အလျင် | 999999 |
+| 7044 | အလျဉ် | 999999 |
+| 7045 | အလျား | 999999 |
+| 7046 | အလျောက် | 999999 |
+| 7047 | အလျှံ | 999999 |
+| 7048 | အလွတ်ကျက် | 999999 |
+| 7049 | အလွန် | 999999 |
+| 7050 | အလွမ်း | 999999 |
+| 7051 | အလှကုန် | 999999 |
+| 7052 | အလှဆီ | 999999 |
+| 7053 | အလှမယ် | 999999 |
+| 7054 | အလှူဒါန | 999999 |
+| 7055 | အလှူရှင် | 999999 |
+| 7056 | အလှူအတန်း | 999999 |
+| 7057 | အဝ | 999999 |
+| 7058 | အဝဂ် | 999999 |
+| 7059 | အဝင် | 999999 |
+| 7060 | အဝစား | 999999 |
+| 7061 | အဝတာရ | 999999 |
+| 7062 | အဝတ် | 999999 |
+| 7063 | အဝတ်လျှောက်စက် | 999999 |
+| 7064 | အဝတ်အစား | 999999 |
+| 7065 | အဝါ | 999999 |
+| 7066 | အဝိုင်း | 999999 |
+| 7067 | အဝီစိ | 999999 |
+| 7068 | အဝီစိရေ | 999999 |
+| 7069 | အဝေး | 999999 |
+| 7070 | အဝေးပြေး | 999999 |
+| 7071 | အသက်မွေး | 999999 |
+| 7072 | အသက်မွေးဝမ်းကျောင်း | 999999 |
+| 7073 | အသက်ရှင် | 999999 |
+| 7074 | အသက်ရှူ | 999999 |
+| 7075 | အသက်အာမံခံ | 999999 |
+| 7076 | အသက်ဦးဆံပိုင် | 999999 |
+| 7077 | အသင့် | 999999 |
+| 7078 | အသင့်အတင့် | 999999 |
+| 7079 | အသင်း | 999999 |
+| 7080 | အသင်္ချေ | 999999 |
+| 7081 | အသစ် | 999999 |
+| 7082 | အသည်း | 999999 |
+| 7083 | အသည်းထိတ် | 999999 |
+| 7084 | အသည်းနှလုံး | 999999 |
+| 7085 | အသတ် | 999999 |
+| 7086 | အသရေ | 999999 |
+| 7087 | အသား | 999999 |
+| 7088 | အသားညှပ်မုန့် | 999999 |
+| 7089 | အသားဓာတ် | 999999 |
+| 7090 | အသားမာ | 999999 |
+| 7091 | အသားဝါရောဂါ | 999999 |
+| 7092 | အသိ | 999999 |
+| 7093 | အသိဉာဏ် | 999999 |
+| 7094 | အသိတရား | 999999 |
+| 7095 | အသိပညာ | 999999 |
+| 7096 | အသိပညာရှင် | 999999 |
+| 7097 | အသိပေး | 999999 |
+| 7098 | အသိုင်းအဝိုင်း | 999999 |
+| 7099 | အသီး | 999999 |
+| 7100 | အသီးမှာသရက်၊ အသားမှာဝက်၊ အရွက်မှာလက်ဖက် | 999999 |
+| 7101 | အသုပ် | 999999 |
+| 7102 | အသုပ်စုံ | 999999 |
+| 7103 | အသုဘ | 999999 |
+| 7104 | အသုံးကျ | 999999 |
+| 7105 | အသုံးပြု | 999999 |
+| 7106 | အသုံးပြုသူ | 999999 |
+| 7107 | အသုံးအနှုန်း | 999999 |
+| 7108 | အသေ | 999999 |
+| 7109 | အသေဆိုး | 999999 |
+| 7110 | အသော | 999999 |
+| 7111 | အသေး | 999999 |
+| 7112 | အသေးစိတ် | 999999 |
+| 7113 | အသံထွက် | 999999 |
+| 7114 | အသံလွှင့် | 999999 |
+| 7115 | အသျှင် | 999999 |
+| 7116 | အသွမ်း | 999999 |
+| 7117 | အသွားအလာ | 999999 |
+| 7118 | အအ | 999999 |
+| 7119 | အအေး | 999999 |
+| 7120 | အအေးမိ | 999999 |
+| 7121 | အာ | 999999 |
+| 7122 | အာကာသ | 999999 |
+| 7123 | အာကာသစခန်း | 999999 |
+| 7124 | အာကာသစိုး | 999999 |
+| 7125 | အာကာသယာဉ် | 999999 |
+| 7126 | အာကာသယာဉ်မှူး | 999999 |
+| 7127 | အာခါ | 999999 |
+| 7128 | အာချာန် | 999999 |
+| 7129 | အာဂျင်တီးနား | 999999 |
+| 7130 | အာဃာတ | 999999 |
+| 7131 | အာစရိယ | 999999 |
+| 7132 | အာဆီယံ | 999999 |
+| 7133 | အာဇာနည် | 999999 |
+| 7134 | အာဇာနည်နေ့ | 999999 |
+| 7135 | အာဏာ | 999999 |
+| 7136 | အာဏာရှင် | 999999 |
+| 7137 | အာဏာရှင်စနစ် | 999999 |
+| 7138 | အာဏာသား | 999999 |
+| 7139 | အာဏာသိမ်း | 999999 |
+| 7140 | အာဏာသိမ်းမှု | 999999 |
+| 7141 | အာတာပူစီ | 999999 |
+| 7142 | အာတိတ် | 999999 |
+| 7143 | အာတိတ်သမုဒ္ဒရာ | 999999 |
+| 7144 | အာဒမ် | 999999 |
+| 7145 | အာဒိဝန် | 999999 |
+| 7146 | အာနန္ဒာ | 999999 |
+| 7147 | အာနိသင် | 999999 |
+| 7148 | အာနီ | 999999 |
+| 7149 | အာနုဘော် | 999999 |
+| 7150 | အာပုံ | 999999 |
+| 7151 | အာပူလျှာပူ | 999999 |
+| 7152 | အာပေါ | 999999 |
+| 7153 | အာပေါင်အာရင်းသန် | 999999 |
+| 7154 | အာပဲ့ခြောက် | 999999 |
+| 7155 | အာဖဂန်နစ်စတန် | 999999 |
+| 7156 | အာဖရိက | 999999 |
+| 7157 | အာမခံ | 999999 |
+| 7158 | အာမခံသေတ္တာ | 999999 |
+| 7159 | အာမေဍိတ် | 999999 |
+| 7160 | အာမေးနီးယား | 999999 |
+| 7161 | အာယား | 999999 |
+| 7162 | အာယုဗ္ဗေဒ | 999999 |
+| 7163 | အာရပ် | 999999 |
+| 7164 | အာရပ်ဂဏန်း | 999999 |
+| 7165 | အာရပ်စော်ဘွားများပြည်ထောင်စု | 999999 |
+| 7166 | အာရာမ | 999999 |
+| 7167 | အာရိုက် | 999999 |
+| 7168 | အာရုံ | 999999 |
+| 7169 | အာရုံကြော | 999999 |
+| 7170 | အာရုံခံ | 999999 |
+| 7171 | အာရုံခံကိရိယာ | 999999 |
+| 7172 | အာရုံငါးပါး | 999999 |
+| 7173 | အာရုံပြု | 999999 |
+| 7174 | အာလယ | 999999 |
+| 7175 | အာလာပသလ္လာပ | 999999 |
+| 7176 | အာလူး | 999999 |
+| 7177 | အာလူးပူရီ | 999999 |
+| 7178 | အာလူးဖုတ် | 999999 |
+| 7179 | အာလေးရဃီး | 999999 |
+| 7180 | အာဝါဟဝိဝါဟ | 999999 |
+| 7181 | အာသံ | 999999 |
+| 7182 | အာဟာရ | 999999 |
+| 7183 | အာဟာရဗေဒ | 999999 |
+| 7184 | အား | 999999 |
+| 7185 | အားကစား | 999999 |
+| 7186 | အားကစားကွင်း | 999999 |
+| 7187 | အားကစားရုံ | 999999 |
+| 7188 | အားကစားသမား | 999999 |
+| 7189 | အားကိုး | 999999 |
+| 7190 | အားကိုးတကြီး | 999999 |
+| 7191 | အားငယ် | 999999 |
+| 7192 | အားစိုက် | 999999 |
+| 7193 | အားတင်း | 999999 |
+| 7194 | အားထား | 999999 |
+| 7195 | အားထုတ် | 999999 |
+| 7196 | အားနည်း | 999999 |
+| 7197 | အားနာ | 999999 |
+| 7198 | အားနာပါးနာ | 999999 |
+| 7199 | အားပေး | 999999 |
+| 7200 | အားဖြင့် | 999999 |
+| 7201 | အားရ | 999999 |
+| 7202 | အားလပ် | 999999 |
+| 7203 | အားလပ်ချိန် | 999999 |
+| 7204 | အားလပ်ရက် | 999999 |
+| 7205 | အားလုံး | 999999 |
+| 7206 | အိန္ဒိယ | 999999 |
+| 7207 | အိန္ဒိယသမုဒ္ဒရာ | 999999 |
+| 7208 | အိန္ဒြာ | 999999 |
+| 7209 | အိန္ဒြေ | 999999 |
+| 7210 | အိပ်ခန်း | 999999 |
+| 7211 | အိပ်ငိုက် | 999999 |
+| 7212 | အိပ်ပျော် | 999999 |
+| 7213 | အိပ်မက် | 999999 |
+| 7214 | အိပ်မက်ဆိုး | 999999 |
+| 7215 | အိပ်မက်မက် | 999999 |
+| 7216 | အိပ်ရာ | 999999 |
+| 7217 | အိပ်ရာထ | 999999 |
+| 7218 | အိပ်ရာလိပ် | 999999 |
+| 7219 | အိပ်ရာဝင် | 999999 |
+| 7220 | အိပ်ရေးပျက် | 999999 |
+| 7221 | အိပ်ရေးဝ | 999999 |
+| 7222 | အိမ်စာ | 999999 |
+| 7223 | အိမ်တက်မင်္ဂလာ | 999999 |
+| 7224 | အိမ်ထောင် | 999999 |
+| 7225 | အိမ်ထောင်ကျ | 999999 |
+| 7226 | အိမ်ထောင်ပရိဘောဂ | 999999 |
+| 7227 | အိမ်ထောင်ပြု | 999999 |
+| 7228 | အိမ်ထောင်ရက်သားကျ | 999999 |
+| 7229 | အိမ်ထောင်ရေး | 999999 |
+| 7230 | အိမ်ထောင်သည် | 999999 |
+| 7231 | အိမ်နီးချင်း | 999999 |
+| 7232 | အိမ်ဖြူတော် | 999999 |
+| 7233 | အိမ်မြှောင် | 999999 |
+| 7234 | အိမ်မှုကိစ္စ | 999999 |
+| 7235 | အိမ်ရှင် | 999999 |
+| 7236 | အိမ်ရှင်မ | 999999 |
+| 7237 | အိမ်ရှေ့မင်း | 999999 |
+| 7238 | အိမ်ရှေ့မင်းသား | 999999 |
+| 7239 | အိမ်လည် | 999999 |
+| 7240 | အိမ်သာ | 999999 |
+| 7241 | အိမ်သာသုံးစက္ကူ | 999999 |
+| 7242 | အိမ်သူ | 999999 |
+| 7243 | အိုက်စလန် | 999999 |
+| 7244 | အိုက်တင် | 999999 |
+| 7245 | အိုင်ဒီယာ | 999999 |
+| 7246 | အိုင်ဗရီကို့စ် | 999999 |
+| 7247 | အိုင်ယာလန် | 999999 |
+| 7248 | အိုင်အိုင် | 999999 |
+| 7249 | အိုင်းယွန်း | 999999 |
+| 7250 | အိုဇုန်း | 999999 |
+| 7251 | အိုဗာတင်း | 999999 |
+| 7252 | အိုရှန်းနီးယား | 999999 |
+| 7253 | အိုလံပစ် | 999999 |
+| 7254 | အိုအေစစ် | 999999 |
+| 7255 | အိုး | 999999 |
+| 7256 | အိုးထိန်းသည် | 999999 |
+| 7257 | အိုးပုတ် | 999999 |
+| 7258 | အိုးမည်းသုတ် | 999999 |
+| 7259 | အိုးမဲသုတ် | 999999 |
+| 7260 | အီကြာကွေး | 999999 |
+| 7261 | အီကွေတာ | 999999 |
+| 7262 | အီကွေတာဂီနီ | 999999 |
+| 7263 | အီကွေဒေါ | 999999 |
+| 7264 | အီဂျစ် | 999999 |
+| 7265 | အီစတာ | 999999 |
+| 7266 | အီတလီ | 999999 |
+| 7267 | အီရီထရီးယား | 999999 |
+| 7268 | အီလက်ထရွန် | 999999 |
+| 7269 | အီလက်ထရွန်နစ် | 999999 |
+| 7270 | အီသီယိုးပီးယား | 999999 |
+| 7271 | အီးပါ | 999999 |
+| 7272 | အီးပေါက် | 999999 |
+| 7273 | အီးမေးလ် | 999999 |
+| 7274 | အီးမေးလ်လိပ်စာ | 999999 |
+| 7275 | အုတ်ကြွပ် | 999999 |
+| 7276 | အုန်းဆီ | 999999 |
+| 7277 | အုန်းထမင်း | 999999 |
+| 7278 | အုန်းနို့ | 999999 |
+| 7279 | အုန်းနို့ခေါက်ဆွဲ | 999999 |
+| 7280 | အုန်းမှန်ကူ | 999999 |
+| 7281 | အုန်းရည် | 999999 |
+| 7282 | အုန်းသီးမှုန့် | 999999 |
+| 7283 | အုပ်ချုပ် | 999999 |
+| 7284 | အုပ်ဆိုင်း | 999999 |
+| 7285 | အုပ်အုပ်ဆိုင်းဆိုင်း | 999999 |
+| 7286 | အူမကြီး | 999999 |
+| 7287 | အူယားဖားယား | 999999 |
+| 7288 | အေ | 999999 |
+| 7289 | အေဂျင်စီ | 999999 |
+| 7290 | အေဂျင်ပင်လယ် | 999999 |
+| 7291 | အေသင် | 999999 |
+| 7292 | အောက် | 999999 |
+| 7293 | အောက်ဆီဂျင် | 999999 |
+| 7294 | အောက်တိုဘာ | 999999 |
+| 7295 | အောက်ထပ် | 999999 |
+| 7296 | အောက်မေ့ | 999999 |
+| 7297 | အောက်မြစ် | 999999 |
+| 7298 | အောက်လွှတ်တော် | 999999 |
+| 7299 | အောက်သား | 999999 |
+| 7300 | အောင့် | 999999 |
+| 7301 | အောင်ပန်း | 999999 |
+| 7302 | အောင်ပွဲ | 999999 |
+| 7303 | အောင်မြင် | 999999 |
+| 7304 | အောင်မြေ | 999999 |
+| 7305 | အောင်လံ | 999999 |
+| 7306 | အောင်သပြေ | 999999 |
+| 7307 | အောင်း | 999999 |
+| 7308 | အော့ | 999999 |
+| 7309 | အော့စလို | 999999 |
+| 7310 | အော့တဝ | 999999 |
+| 7311 | အော့အန် | 999999 |
+| 7312 | အော်ကေ့ကြည် | 999999 |
+| 7313 | အော်ကွေ့ | 999999 |
+| 7314 | အော်တိုကရေစီ | 999999 |
+| 7315 | အော်တိုမက်တစ် | 999999 |
+| 7316 | အော်တိုမေးရှင်း | 999999 |
+| 7317 | အော်ဒါ | 999999 |
+| 7318 | အော်ဒီကလုံး | 999999 |
+| 7319 | အော်ပရာ | 999999 |
+| 7320 | အော်ပရေးတင်းစစ်စတမ် | 999999 |
+| 7321 | အော်လန် | 999999 |
+| 7322 | အော်လီယန်း | 999999 |
+| 7323 | အော်ဟစ် | 999999 |
+| 7324 | အေး | 999999 |
+| 7325 | အေးချမ်း | 999999 |
+| 7326 | အေးဆေး | 999999 |
+| 7327 | အေးအေးဆေးဆေး | 999999 |
+| 7328 | အဲကွန်း | 999999 |
+| 7329 | အဲဒါ | 999999 |
+| 7330 | အဲဒါဘာလဲ | 999999 |
+| 7331 | အဲဒီ | 999999 |
+| 7332 | အဲဒီမှာ | 999999 |
+| 7333 | အဲဒီဟာ | 999999 |
+| 7334 | အဲလစ်ဇဘက် | 999999 |
+| 7335 | အံ့ဩ | 999999 |
+| 7336 | အွန်လိုင်း | 999999 |
+| 7337 | ဣ | 999999 |
+| 7338 | ဣတ္ထိလိင် | 999999 |
+| 7339 | ဣန္ဒါ | 999999 |
+| 7340 | ဣန္ဒာ | 999999 |
+| 7341 | ဣန္ဒြေ | 999999 |
+| 7342 | ဣရိယာပုတ် | 999999 |
+| 7343 | ဣသှာက် | 999999 |
+| 7344 | ဤ | 999999 |
+| 7345 | ဤသာ | 999999 |
+| 7346 | ဤသ္မာယီလ် | 999999 |
+| 7347 | ဥက္ကဋ္ဌ | 999999 |
+| 7348 | ဥက္ကာ | 999999 |
+| 7349 | ဥက္ကာခဲ | 999999 |
+| 7350 | ဥက္ကာပျံ | 999999 |
+| 7351 | ဥဂ္ဂါ | 999999 |
+| 7352 | ဥစ္စာ | 999999 |
+| 7353 | ဥစ္စာစောင့် | 999999 |
+| 7354 | ဥဇဘက်ကစ္စတန် | 999999 |
+| 7355 | ဥဏ္ဏလုံ | 999999 |
+| 7356 | ဥဏ္ဏလုံမွေးရှင် | 999999 |
+| 7357 | ဥဏှဂူ | 999999 |
+| 7358 | ဥဏှိဿ | 999999 |
+| 7359 | ဥတု | 999999 |
+| 7360 | ဥတ္တရ | 999999 |
+| 7361 | ဥတ္တရခဏ္ဍ | 999999 |
+| 7362 | ဥဒေါင်း | 999999 |
+| 7363 | ဥနီ | 999999 |
+| 7364 | ဥပစာ | 999999 |
+| 7365 | ဥပဒေ | 999999 |
+| 7366 | ဥပဒေပညာ | 999999 |
+| 7367 | ဥပဓိရုပ် | 999999 |
+| 7368 | ဥပမာ | 999999 |
+| 7369 | ဥပရာဇာ | 999999 |
+| 7370 | ဥပါကြယ် | 999999 |
+| 7371 | ဥပါဒါန် | 999999 |
+| 7372 | ဥပါယ် | 999999 |
+| 7373 | ဥပါလိ | 999999 |
+| 7374 | ဥပုသ် | 999999 |
+| 7375 | ဥပုသ်စောင့် | 999999 |
+| 7376 | ဥပုသ်ဆောင်ဝင် | 999999 |
+| 7377 | ဥပေက္ခာ | 999999 |
+| 7378 | ဥပ္ပလ | 999999 |
+| 7379 | ဥမင် | 999999 |
+| 7380 | ဥမ္မာ | 999999 |
+| 7381 | ဥယျာဉ် | 999999 |
+| 7382 | ဥယျာဉ်မှူး | 999999 |
+| 7383 | ဥရုဂွေး | 999999 |
+| 7384 | ဥရူတိုင် | 999999 |
+| 7385 | ဥရောပ | 999999 |
+| 7386 | ဥရောပသမဂ္ဂ | 999999 |
+| 7387 | ဥသျှစ် | 999999 |
+| 7388 | ဥဿဖရား | 999999 |
+| 7389 | ဦလန်ဘာတာ | 999999 |
+| 7390 | ဦး | 999999 |
+| 7391 | ဦးကြီး | 999999 |
+| 7392 | ဦးခိုက် | 999999 |
+| 7393 | ဦးခေါင်း | 999999 |
+| 7394 | ဦးချ | 999999 |
+| 7395 | ဦးခွံ | 999999 |
+| 7396 | ဦးစင်း | 999999 |
+| 7397 | ဦးစားပေး | 999999 |
+| 7398 | ဦးစီး | 999999 |
+| 7399 | ဦးဆောင် | 999999 |
+| 7400 | ဦးဆောင်း | 999999 |
+| 7401 | ဦးညွှတ် | 999999 |
+| 7402 | ဦးတင် | 999999 |
+| 7403 | ဦးတည် | 999999 |
+| 7404 | ဦးတည်ချက် | 999999 |
+| 7405 | ဦးထုပ် | 999999 |
+| 7406 | ဦးနှောက် | 999999 |
+| 7407 | ဦးပဉ္စင်း | 999999 |
+| 7408 | ဦးပြည်း | 999999 |
+| 7409 | ဦးလေး | 999999 |
+| 7410 | ဧ | 999999 |
+| 7411 | ဧက | 999999 |
+| 7412 | ဧကန္တ | 999999 |
+| 7413 | ဧကန် | 999999 |
+| 7414 | ဧကရာဇ် | 999999 |
+| 7415 | ဧကရီ | 999999 |
+| 7416 | ဧကဝဏ္ဏဘာသာ | 999999 |
+| 7417 | ဧကဝုစ် | 999999 |
+| 7418 | ဧကဝုစ်ကိန်း | 999999 |
+| 7419 | ဧကာဒသမ | 999999 |
+| 7420 | ဧကံသိက | 999999 |
+| 7421 | ဧည့် | 999999 |
+| 7422 | ဧည့်ခန်း | 999999 |
+| 7423 | ဧည့်ခံပွဲ | 999999 |
+| 7424 | ဧည့်ဝတ် | 999999 |
+| 7425 | ဧည့်သည် | 999999 |
+| 7426 | ဧဏီ | 999999 |
+| 7427 | ဧပြီ | 999999 |
+| 7428 | ဧရာဝတီ | 999999 |
+| 7429 | ဧရိယာ | 999999 |
+| 7430 | ဩ | 999999 |
+| 7431 | ဩကာသ | 999999 |
+| 7432 | ဩဂုတ် | 999999 |
+| 7433 | ဩစတြီးယား | 999999 |
+| 7434 | ဩစတြေးလျ | 999999 |
+| 7435 | ဩဇာ | 999999 |
+| 7436 | ဩဇာသီး | 999999 |
+| 7437 | ဩဌဇ | 999999 |
+| 7438 | ဩရသ | 999999 |
+| 7439 | ဩရိဿ | 999999 |
+| 7440 | ဩသဓ | 999999 |
+| 7441 | ဪ | 999999 |
+| 7442 | ၀ | 999999 |
+| 7443 | ၁ | 999999 |
+| 7444 | ၂ | 999999 |
+| 7445 | ၃ | 999999 |
+| 7446 | ၄ | 999999 |
+| 7447 | ၅ | 999999 |
+| 7448 | ၆ | 999999 |
+| 7449 | ၇ | 999999 |
+| 7450 | ၈ | 999999 |
+| 7451 | ၉ | 999999 |
+| 7452 | ၎င်း | 999999 |
+| 7453 | ၐ | 999999 |
+| 7454 | ၐြီ | 999999 |
+| 7455 | ၑ | 999999 |
+| 7456 | ၒ | 999999 |
+| 7457 | ၓ | 999999 |
+| 7458 | ၔ | 999999 |
+| 7459 | ၕ | 999999 |

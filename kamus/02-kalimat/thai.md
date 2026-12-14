@@ -3,7 +3,7 @@
 **Pertanyaan: contoh kalimat asli Thailand bagaimana — dan tersusunnya pola apa?**
 
 Aturan **identik dengan lapisan karakter & kata** ([`../karakter/README.md`](../00-karakter/README.md),
-[`../01-kata/README.md`](../01-kata/README.md)): MENTAH tanpa terjemahan ·
+[`../07-terverifikasi/README.md`](../07-terverifikasi/README.md)): MENTAH tanpa terjemahan ·
 sumber+lisensi wajib · verifikasi programatik.
 
 **Pola dasar (tipologi umum): S-P-O** — dicatat sebagai struktur; padanan

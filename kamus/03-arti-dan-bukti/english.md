@@ -12,7 +12,7 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 | Sumber | Lisensi | Tautan |
 |---|---|---|
 | Wiktionary — daftar Swadesh Inggris | CC BY-SA 4.0 | https://en.wiktionary.org/wiki/Module:Swadesh/data/en |
-| № konsep Swadesh (padanan Indonesia) | CC BY-SA 4.0 | [`../01-kata/english-1.md`](../01-kata/english-1.md) ↔ [`../01-kata/indonesian-1.md`](../01-kata/indonesian-1.md) |
+| № konsep Swadesh (padanan Indonesia) | CC BY-SA 4.0 | [`../07-terverifikasi/english-1.md`](../07-terverifikasi/english-1.md) ↔ [`../07-terverifikasi/indonesian-1.md`](../07-terverifikasi/indonesian-1.md) |
 
 ## 1. Kata Swadesh — 207 padanan (207 punya arti ✓)
 
@@ -236,7 +236,7 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 
 ## Status
 - ✅ Padanan 207 konsep selesai (2026-12-10) — bukti № konsep Swadesh
-- ⏳ Verifikasi penutur untuk padanan ambigu → `../01-kata/sumber-kata.md [bagian 5]`
+- ⏳ Verifikasi penutur untuk padanan ambigu → `../07-terverifikasi/sumber-kata.md [bagian 5]`
 - ⏳ Perluasan leksikal (di luar Swadesh) menyusul — sumber+lisensi wajib
 
 ---
@@ -244,7 +244,7 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 
 
 Glosarium istilah khas Inggris-Britania **berbagi padanan dengan [`english.md`](english.md)**
-— daftar lengkap istilah ada di [`../01-kata/english-1.md`](../01-kata/english-1.md)
+— daftar lengkap istilah ada di [`../07-terverifikasi/english-1.md`](../07-terverifikasi/english-1.md)
 (168 baris: 103 entri + pasangan istilah/ejaan vs AS).
 
 Padanan Indonesia untuk istilah khas-nya:

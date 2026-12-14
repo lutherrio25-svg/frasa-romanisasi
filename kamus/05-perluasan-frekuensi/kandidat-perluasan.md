@@ -2,7 +2,7 @@
 
 > Tiap bahasa = satu bagian. Sumber: `penilai_cakupan.py` [kata sering di
 > sampel] + Kurasi Sumber Lain utk km/lo/my/tet. Dipakai sebagai antrian kerja:
-> konfirmasi/validasi -> naik ke bank `01-kata`. Maks 50/bahasa per batch.
+> konfirmasi/validasi -> naik ke bank `07-terverifikasi`. Maks 50/bahasa per batch.
 
 ## en
 

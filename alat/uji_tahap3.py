@@ -47,7 +47,7 @@ print("=== P1 GOL [dari arti] ===")
 p1_ok = p1_tot = 0
 for nama, kode in NAMA.items():
     # sampel 10 kata pertama bank yg artinya di VERBA_ID / bukan
-    p = os.path.join(R, "kamus", "01-kata", "%s-1.md" % nama)
+    p = os.path.join(R, "kamus", "07-terverifikasi", "%s-1.md" % nama)
     if not os.path.isfile(p):
         continue
     row = []

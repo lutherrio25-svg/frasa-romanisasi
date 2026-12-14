@@ -23,9 +23,9 @@ for kode, nama in BHS_KERING:
     # kata frekuensi tinggi dari inventaris yang BELUM di bank
     inv = os.path.join(R, "kamus", "05-perluasan-frekuensi", "inventaris-%s.txt" % nama)
     bank = set()
-    for f in sorted(os.listdir(os.path.join(R, "kamus", "01-kata"))):
+    for f in sorted(os.listdir(os.path.join(R, "kamus", "07-terverifikasi"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
-            for ln in io.open(os.path.join(R, "kamus", "01-kata", f), encoding="utf-8", errors="ignore"):
+            for ln in io.open(os.path.join(R, "kamus", "07-terverifikasi", f), encoding="utf-8", errors="ignore"):
                 m = re.match(r"^\| \d+ \| ([^|]+) \|", ln)
                 if m:
                     bank.add(T._kunci(kode, m.group(1)))

@@ -41,7 +41,7 @@ mesin dan referensi struktur bahasa.
 `<bahasa>.md` — tiap baris `| № | Kalimat | Romanisasi | Sumber |`. Dua jenis
 sumber: **Tatoeba** (CC BY 2.0 FR, atribusi via ID per kalimat) dan
 **`kurasi-asisten` / `disusun (orisinal)`** (kalimat sederhana disusun dari
-kosakata `01-kata`, mengikuti pola Indonesia baku).
+kosakata `07-terverifikasi`, mengikuti pola Indonesia baku).
 
 | Bahasa | Baris | Bahasa | Baris |
 |---|---|---|---|
@@ -63,11 +63,11 @@ kosakata `01-kata`, mengikuti pola Indonesia baku).
 2. Lirik jangan disalin penuh — cukup pola/frasa pendek (`sumber-kalimat.md`)
 3. Jumlah per file dihitung dari data unduhan (verifikasi programatik)
 
-## Audit silang (cakupan kosakata vs `01-kata`)
+## Audit silang (cakupan kosakata vs `07-terverifikasi`)
 
-±99% token kalimat ada di bank `01-kata` (audit 2026-12-11: 5.764/5.821);
+±99% token kalimat ada di bank `07-terverifikasi` (audit 2026-12-11: 5.764/5.821);
 2 pengecualian jujur = typo sumber Tatoeba (`dictionnary`, `nar`) yang sengaja
-tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `01-kata`.
+tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifikasi`.
 
 ## Konsumen
 

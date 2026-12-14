@@ -7,7 +7,7 @@ tunggal yang pasti saja. MERGE: baris lama utuh, sort, pecah 20.000."""
 import io, os, re, sys, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris

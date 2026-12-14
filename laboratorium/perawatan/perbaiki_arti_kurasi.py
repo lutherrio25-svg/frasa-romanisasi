@@ -38,7 +38,7 @@ PERBAIKAN = [
 ]
 n = 0
 for nama, w, salah, benar in PERBAIKAN:
-    for f in sorted(glob.glob(os.path.join(R, "kamus", "01-kata", "%s-*.md" % nama))):
+    for f in sorted(glob.glob(os.path.join(R, "kamus", "07-terverifikasi", "%s-*.md" % nama))):
         t = awal = io.open(f, encoding="utf-8").read()
         for ln in t.splitlines():
             m = ROW.match(ln)

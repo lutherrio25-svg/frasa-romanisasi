@@ -6,7 +6,7 @@
    dikenal (depan tertutup: pronomina/angka/kata dasar) — tier 'gloss-sense'
    dalam hierarki bukti; sisanya PERLU VERIFIKASI di mesin
 3) inventaris: headword + Frek dari korpus paralel/pivot (999999 bila tak ada)
-Keluar: mesin/padanan-kandidat-{khmer,lao,burmese}-1.jsonl · 01-kata/<lang>-1.md
+Keluar: mesin/padanan-kandidat-{khmer,lao,burmese}-1.jsonl · 07-terverifikasi/<lang>-1.md
        · 05/inventaris-<lang>.txt"""
 import io, os, re, sys, json, unicodedata
 from collections import Counter
@@ -14,7 +14,7 @@ from collections import Counter
 R = "C:/Users/STAR Corps/Documents/frasa"
 KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 sys.path.insert(0, R)
 from terjemahan import romanisasi_baris

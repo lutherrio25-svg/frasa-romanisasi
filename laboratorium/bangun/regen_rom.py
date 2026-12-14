@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Regenerasi kolom Romanisasi bank 01-kata dari engine terkini (romanisasi.py).
+"""Regenerasi kolom Romanisasi bank 07-terverifikasi dari engine terkini (romanisasi.py).
 Hanya bahasa non-Latin (th ja zh ru ko ar hi); bahasa Latin tetap '—' (identik/utuh).
 Baris yang Arti/Frek-nya TIDAK disentuh. Pakai: python regen_rom.py [--dry]"""
 import io, os, re, sys, unicodedata
 sys.path.insert(0, "C:/Users/STAR Corps/Documents/frasa/mesin")
 from romanisasi import _romanize_local
 
-K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/01-kata"
+K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/07-terverifikasi"
 LATIN = {"indonesian", "malay", "tagalog", "vietnamese", "english", "tetum"}
 # [dibersihkan 2026-12-14: turkish/french/german = bahasa di luar lingkup]
 DRY = "--dry" in sys.argv

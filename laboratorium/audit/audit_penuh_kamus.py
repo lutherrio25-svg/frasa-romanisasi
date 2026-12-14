@@ -11,12 +11,12 @@ fakta = {}
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|")
 bank = rom = arti = 0
 per_bhs = {}
-for f in sorted(os.listdir(R + "/01-kata")):
+for f in sorted(os.listdir(R + "/07-terverifikasi")):
     m = re.fullmatch(r"([a-z-]+?)-\d+\.md", f)
     if not m:
         continue
     b = per_bhs.setdefault(m.group(1), [0, 0, 0])
-    for ln in io.open(R + "/01-kata/" + f, encoding="utf-8", errors="ignore"):
+    for ln in io.open(R + "/07-terverifikasi/" + f, encoding="utf-8", errors="ignore"):
         r = ROW.match(ln)
         if not r:
             continue

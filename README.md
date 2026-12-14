@@ -89,7 +89,7 @@ Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 | **KBBI** (Daring) | koreksi ejaan Indonesia (mis. `pensel→pensil`) — rujukan manual | — |
 | **korpus nama PyThaiNLP** | label `nama` bahasa Thai | Apache-2.0 |
 
-Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/01-kata/sumber-kata.md`,
+Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/07-terverifikasi/sumber-kata.md`,
 `kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-(dihapus — arsip git)`,
 `kamus/04-tata-bahasa/sumber-tata-bahasa.md`.
 

@@ -57,10 +57,10 @@ for nama, baris in KURASI.items():
             try: frek[nkey(w)] = int(fr)
             except ValueError: pass
     sudah, bagian = set(), []
-    for f in sorted(os.listdir(os.path.join(R, "kamus", "01-kata"))):
+    for f in sorted(os.listdir(os.path.join(R, "kamus", "07-terverifikasi"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
             bagian.append(f)
-            for ln in io.open(os.path.join(R, "kamus", "01-kata", f), encoding="utf-8", errors="ignore"):
+            for ln in io.open(os.path.join(R, "kamus", "07-terverifikasi", f), encoding="utf-8", errors="ignore"):
                 m = ROW.match(ln)
                 if m: sudah.add(nkey(m.group(1)))
     baru = []
@@ -69,7 +69,7 @@ for nama, baris in KURASI.items():
         rom = w if nama in LATIN else romanisasi_baris(w, kode)
         baru.append((w, rom, a, frek.get(nkey(w), 999999)))
     if baru:
-        tujuan = os.path.join(R, "kamus", "01-kata", bagian[-1])
+        tujuan = os.path.join(R, "kamus", "07-terverifikasi", bagian[-1])
         n0 = 0
         for ln in io.open(tujuan, encoding="utf-8", errors="ignore"):
             m = ROW.match(ln)

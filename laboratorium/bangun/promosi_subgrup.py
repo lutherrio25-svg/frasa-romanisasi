@@ -10,7 +10,7 @@ from collections import defaultdict
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")

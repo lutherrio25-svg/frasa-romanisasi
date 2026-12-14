@@ -17,13 +17,13 @@ def row02(t):
     return sum(1 for l in t.splitlines() if re.match(r"^\| \d+ \|", l))
 
 # ---------- 01 ----------
-print("== 01-kata ==")
+print("== 07-terverifikasi ==")
 tot01 = 0
 for nama in sorted(NAMA2KODE):
     n, kata = 0, set()
-    for f in sorted(os.listdir(os.path.join(K, "01-kata"))):
+    for f in sorted(os.listdir(os.path.join(K, "07-terverifikasi"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
-            t = io.open(os.path.join(K, "01-kata", f), encoding="utf-8", errors="ignore").read()
+            t = io.open(os.path.join(K, "07-terverifikasi", f), encoding="utf-8", errors="ignore").read()
             n += row01(t)
             for l in t.splitlines():
                 m = re.match(r"^\| \d+ \| ([^|]+) \|", l)
@@ -33,7 +33,7 @@ for nama in sorted(NAMA2KODE):
     if n != len(kata):
         temuan.append("01 %s: duplikat %d" % (nama, n - len(kata)))
 print("  total baris:", tot01)
-readme01 = io.open(os.path.join(K, "01-kata", "README.md"), encoding="utf-8").read()
+readme01 = io.open(os.path.join(K, "07-terverifikasi", "README.md"), encoding="utf-8").read()
 m = re.search(r"## Isi — ([\d.]+) baris", readme01)
 if m and int(m.group(1).replace(".", "")) != tot01:
     temuan.append("01 README: klaim %s vs disk %d" % (m.group(1), tot01))

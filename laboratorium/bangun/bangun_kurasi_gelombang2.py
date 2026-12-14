@@ -180,17 +180,17 @@ for nama, baris in KATA.items():
                 w, _, fr = ln.rstrip("\n").rpartition("\t")
                 frek[nkey(w)] = int(fr) if fr.isdigit() else 999999
     sudah, bagian = set(), []
-    for f in sorted(os.listdir(os.path.join(R, "kamus", "01-kata"))):
+    for f in sorted(os.listdir(os.path.join(R, "kamus", "07-terverifikasi"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
             bagian.append(f)
-            for ln in io.open(os.path.join(R, "kamus", "01-kata", f), encoding="utf-8", errors="ignore"):
+            for ln in io.open(os.path.join(R, "kamus", "07-terverifikasi", f), encoding="utf-8", errors="ignore"):
                 m = ROW.match(ln)
                 if m:
                     sudah.add(nkey(m.group(1)))
     baru = [(w, w if nama in LATIN else romanisasi_baris(w, kode), a, frek.get(nkey(w), 999999))
             for w, a in baris if nkey(w) not in sudah]
     if baru:
-        tujuan = os.path.join(R, "kamus", "01-kata", bagian[-1])
+        tujuan = os.path.join(R, "kamus", "07-terverifikasi", bagian[-1])
         n0 = nomor_terakhir(tujuan)
         with io.open(tujuan, "a", encoding="utf-8", newline="\n") as fh:
             for i, (w, rom, a, fr) in enumerate(baru, n0 + 1):

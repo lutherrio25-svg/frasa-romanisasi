@@ -1,11 +1,11 @@
 # -*- coding: utf-8 -*-
 """BUANG baris bank tanpa arti (redundan dgn inventaris 05; mesin hanya membaca
-kolom Arti). Bank 01-kata -> 100% baris bermakna. Alat penilai dialihkan ke
+kolom Arti). Bank 07-terverifikasi -> 100% baris bermakna. Alat penilai dialihkan ke
 inventaris. Dokumen & ambang uji_e2e disinkron."""
 import io, os, re, json
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
 
 per_bhs = {}

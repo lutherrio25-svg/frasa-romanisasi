@@ -6,7 +6,7 @@ import io, os, re, json, unicodedata
 from collections import Counter, defaultdict
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K3M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 norm = lambda w: unicodedata.normalize("NFC", w.strip().lower())
@@ -15,7 +15,7 @@ ROW = re.compile(r"^\| (\d+) \| ([^|]+?) \| ([^|]*?) \| ([^|]*?) \| (\d+) \|")
 lap = ["# Audit bank kata — duplikat & penumpukan sumber", ""]
 masalah = 0
 
-# ---- 01-kata per bahasa ----
+# ---- 07-terverifikasi per bahasa ----
 per_bahasa = defaultdict(list)
 for f in sorted(os.listdir(K1)):
     if not f.endswith(".md"):
@@ -25,7 +25,7 @@ for f in sorted(os.listdir(K1)):
         continue
     per_bahasa[m.group(1)].append(f)
 
-lap += ["## 01-kata (bank utama)", "",
+lap += ["## 07-terverifikasi (bank utama)", "",
         "| Bahasa | file | baris | duplikat-dalam-file | duplikat-antar-file | unik |", "|---|---|---|---|---|---|"]
 for bhs, files in sorted(per_bahasa.items()):
     total = 0

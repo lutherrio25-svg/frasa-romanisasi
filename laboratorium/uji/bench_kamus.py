@@ -38,12 +38,12 @@ import unicodedata
 from pathlib import Path
 
 AKAR = Path(__file__).resolve().parent.parent   # laboratorium/ [pindah ke uji/ 2026-12-13]
-# bank-kata DIBUANG operator 2026-12-10 (file basi) — bank kini = kamus/01-kata
+# bank-kata DIBUANG operator 2026-12-10 (file basi) — bank kini = kamus/07-terverifikasi
 # (bank kata urut abjad + kolom Romanisasi/Arti/Frek). Workspace bench = bench/<bahasa>/
-BANK = AKAR.parent / "kamus" / "01-kata"     # sumber kata+arti
+BANK = AKAR.parent / "kamus" / "07-terverifikasi"     # sumber kata+arti
 KERJA = AKAR / "bench"                        # kerja: kata/referensi/hasil
 JUMLAH_SAMPEL = 400                           # sampel per bahasa (urut Frek)
-# kode bench -> nama file bank 01-kata (file = nama bahasa internasional)
+# kode bench -> nama file bank 07-terverifikasi (file = nama bahasa internasional)
 KODE_FILE = {"id": "indonesian", "ms": "malay", "tl": "tagalog", "vi": "vietnamese",
              "th": "thai", "ja": "japanese", "zh": "chinese", "en": "english",
              "ru": "russian", "ko": "korean", "ar": "arabic"}
@@ -61,7 +61,7 @@ def normalisasi(teks: str) -> str:
 
 # ------------------------------------------------------------- extract ----
 def cmd_extract(bahasa: str) -> int:
-    """Sampel kata dari bank 01-kata (yang PUNYA arti), urut Frek = prioritas uji.
+    """Sampel kata dari bank 07-terverifikasi (yang PUNYA arti), urut Frek = prioritas uji.
     Output TANPA arti — aman untuk penulis referensi buta."""
     import glob as _g
     baris_bank = []
@@ -71,7 +71,7 @@ def cmd_extract(bahasa: str) -> int:
             if m and m.group(4).strip() not in ("\u2014", ""):
                 baris_bank.append((int(m.group(5)), m.group(2).strip()))
     if not baris_bank:
-        sys.exit("bank 01-kata kosong/bermasalah utk %s (cek %s)" % (bahasa, BANK))
+        sys.exit("bank 07-terverifikasi kosong/bermasalah utk %s (cek %s)" % (bahasa, BANK))
     baris_bank.sort()
     kata, terlihat = [], set()
     for _, k in baris_bank:
@@ -110,7 +110,7 @@ def baca_referensi(jalur: Path) -> dict[str, str]:
 
 
 def baca_bank(bahasa: str) -> dict[str, str]:
-    """Kata + Arti dari bank 01-kata (kolom Arti; `—` dilewati)."""
+    """Kata + Arti dari bank 07-terverifikasi (kolom Arti; `—` dilewati)."""
     import glob as _g
     out: dict[str, str] = {}
     for jalur in sorted(_g.glob(str(BANK / f"{KODE_FILE.get(bahasa, bahasa)}-*.md"))):
@@ -130,7 +130,7 @@ def cmd_compare(bahasa: str, ulang: bool = False) -> int:
     jalur_ref = KERJA / bahasa / "_bench_referensi.txt"
     bank = baca_bank(bahasa)
     if not bank:
-        sys.exit(f"bank 01-kata tanpa arti utk {bahasa} (cek {BANK})")
+        sys.exit(f"bank 07-terverifikasi tanpa arti utk {bahasa} (cek {BANK})")
     if not jalur_ref.is_file():
         sys.exit(f"referensi tidak ada: {jalur_ref}  (jalankan fase extract dulu)")
     ref = baca_referensi(jalur_ref)

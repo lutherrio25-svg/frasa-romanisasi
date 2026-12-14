@@ -6,7 +6,7 @@ import io, os, re, json, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 def tanpa_stres(w):
     w = unicodedata.normalize("NFD", w)

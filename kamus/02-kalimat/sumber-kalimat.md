@@ -2,7 +2,7 @@
 
 Kalimat Tatoeba di file per bahasa **berasal dari sumber berlisensi**.
 File [`file bahasa masing-masing [kalimat disusun digabung 2026-12-13]`](file bahasa masing-masing [kalimat disusun digabung 2026-12-13]) = **DISUSUN (orisinal)**
-dari kosakata [`../01-kata/`](../01-kata/) — bukan karangan tanpa dasar, bukan
+dari kosakata [`../07-terverifikasi/`](../07-terverifikasi/) — bukan karangan tanpa dasar, bukan
 kutipan; provenance tercatat di file itu. Setiap file menyebut sumber + lisensi.
 
 ##1. Tatoeba (sumber utama — 825 kalimat)
@@ -15,12 +15,12 @@ kutipan; provenance tercatat di file itu. Setiap file menyebut sumber + lisensi.
 | **Filter (mentah)** | multi-kata + panjang12–220 · skrip **tanpa spasi** (`jpn/cmn/tha`) = panjang saja · **kolom `translations` TIDAK disalin** (aturan MENTAH) |
 | Lisensi | **CC BY2.0 FR** (+CC0 utk sebagian) — atribusi per kalimat via **ID** (`tatoeba.org/sentences/<id>` = jejak penulis) |
 
-##2. Kalimat disusun dari kosakata 01-kata (orisinal — 150 kalimat)
+##2. Kalimat disusun dari kosakata 07-terverifikasi (orisinal — 150 kalimat)
 
 | Komponen | Isi (terverifikasi2026-12-10) |
 |---|---|
-| Bahan | **kosakata `01-kata`** (Swadesh 207 + frekuensi) = referensi UTAMA — kata isi wajib dari sana |
-| Verifikasi | **362 rujukan kata** dicek programatik ke `01-kata/<bahasa>.md` — SEMUA lulus |
+| Bahan | **kosakata `07-terverifikasi`** (Swadesh 207 + frekuensi) = referensi UTAMA — kata isi wajib dari sana |
+| Verifikasi | **362 rujukan kata** dicek programatik ke `07-terverifikasi/<bahasa>.md` — SEMUA lulus |
 | Isi | 150 kalimat sederhana · 12 bahasa lingkup saat datanya masuk · 10/bahasa · pola = [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md) |
 | Lisensi | penyusunan orisinal 2026-12-10 — Apache-2.0 (ikuti repo); kata = lisensi sumber aslinya |
 | Batas | kata perekat (partikel/artikel/kopula) boleh di luar daftar · bentuk terinfleksi = turunan lemma |

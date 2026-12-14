@@ -6,7 +6,7 @@ Sumber teks sampel:
   1. hasil/cache/<kode>.json -> d['lirik'] (lirik Genius nyata, cache bench)
   2. kamus/02-kalimat/<lang>.md (kalimat Tatoeba/susunan)
 Sumber Frek: kamus/05-perluasan-frekuensi/inventaris-<lang>.txt (kata + Frek penuh;
-bank 01-kata kini hanya baris berarti; tier T1 <= 10.000 / T2 <= 100.000 / T3).
+bank 07-terverifikasi kini hanya baris berarti; tier T1 <= 10.000 / T2 <= 100.000 / T3).
 Keluaran: hasil/bench-kamus/laporan-cakupan.md + 05/kandidat-perluasan.md [gabungan].
 
 Pakai: python penilai_cakupan.py            (semua bahasa)
@@ -50,7 +50,7 @@ def kunci(kode, w):
     return w
 
 def muat_bank(nama, kode):
-    """{kata: frek} dari inventaris 05 [paling lengkap; bank 01-kata kini hanya
+    """{kata: frek} dari inventaris 05 [paling lengkap; bank 07-terverifikasi kini hanya
     baris berarti] — fallback ke bank bila inventaris absen."""
     inv = os.path.join(KAMUS, "05-perluasan-frekuensi", "inventaris-%s.txt" % nama)
     bank = {}
@@ -64,9 +64,9 @@ def muat_bank(nama, kode):
                     except ValueError:
                         pass
         return bank
-    for f in sorted(os.listdir(os.path.join(KAMUS, "01-kata"))):
+    for f in sorted(os.listdir(os.path.join(KAMUS, "07-terverifikasi"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
-            for ln in io.open(os.path.join(KAMUS, "01-kata", f), encoding="utf-8").read().splitlines():
+            for ln in io.open(os.path.join(KAMUS, "07-terverifikasi", f), encoding="utf-8").read().splitlines():
                 m = re.match(r"^\| \d+ \| ([^|]+?) \| [^|]*? \| [^|]*? \| (\d+) \|$", ln)
                 if m:
                     bank[kunci(kode, m.group(1))] = int(m.group(2))
@@ -169,7 +169,7 @@ def main(pilih=None):
               % (kode, total, len(hit), pct, t1 * 100.0 / max(total, 1), t2 * 100.0 / max(total, 1),
                  t3 * 100.0 / max(total, 1), len(hilang)), flush=True)
 
-    baris = ["# Laporan cakupan bank 01-kata (lapisan 5)", "",
+    baris = ["# Laporan cakupan bank 07-terverifikasi (lapisan 5)", "",
              "Sampel: lirik Genius (cache bench) + kalimat 02-kalimat · dihitung %s" % __import__("datetime").date.today().isoformat(), "",
              "| kode | token | unik | cakup | T1 | T2 | T3 | hilang unik |",
              "|---|---|---|---|---|---|---|---|"]

@@ -5,7 +5,7 @@
 > bawah **digenerate**, bukan tulis tangan. Kode mesin tetap pemilik implementasi; file ini
 > = peta baca untuk manusia. Sinkron ulang: `python scratch/rom_tiga_lapis.py`.
 > **Amandemen aturan anti-dobel (2026-12-10)**: kolom romanisasi kini DIIZINKAN terbatas —
-> di `01-kata` (Swadesh 207), `03-arti-dan-bukti` (kolom Ucapan), dan file ini. Tetap dilarang
+> di `07-terverifikasi` (Swadesh 207), `03-arti-dan-bukti` (kolom Ucapan), dan file ini. Tetap dilarang
 > untuk aliran penuh (3 juta baris) — mesin meromanisasi langsung.
 
 ## thai → RTGS (per kata)

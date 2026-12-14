@@ -5,7 +5,7 @@ whitelist angka ASLI · koreksi makna yang dipastikan · HAPUS sisanya
 import io, os, re, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")
 NUM = {"satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan", "sepuluh"}

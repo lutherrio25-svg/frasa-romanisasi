@@ -3,7 +3,7 @@
 **Pertanyaan: contoh kalimat asli Mandarin bagaimana — dan tersusunnya pola apa?**
 
 Aturan **identik dengan lapisan karakter & kata** ([`../karakter/README.md`](../00-karakter/README.md),
-[`../01-kata/README.md`](../01-kata/README.md)): MENTAH tanpa terjemahan ·
+[`../07-terverifikasi/README.md`](../07-terverifikasi/README.md)): MENTAH tanpa terjemahan ·
 sumber+lisensi wajib · verifikasi programatik.
 
 **Pola dasar (tipologi umum): S-P-O (tanpa infleksi)** — dicatat sebagai
@@ -17,7 +17,7 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 
 > Setiap baris membawa **ID Tatoeba** → `tatoeba.org/sentences/<id>` = jejak
 > asal + penulis kalimat (syarat atribusi CC BY terpenuhi lewat ID ini).
-> Pinyin/romanisasi = domain engine — tidak ikut (konsisten `01-kata/chinese.md`).
+> Pinyin/romanisasi = domain engine — tidak ikut (konsisten `07-terverifikasi/chinese.md`).
 
 ## Kalimat mentah (50)
 

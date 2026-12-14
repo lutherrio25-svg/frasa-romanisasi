@@ -7,7 +7,7 @@ import io, os, re, sys, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", w.strip().lower()))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \|")

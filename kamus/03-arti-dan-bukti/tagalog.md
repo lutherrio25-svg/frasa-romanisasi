@@ -5,7 +5,7 @@
 Aturan **lapisan03** (fase terjemahan PERTAMA — basic00–02 sudah tuntas):
 arti **BOLEH dicatat** — tapi **wajib bukti**: sumber+lisensi per entri ·
 penutur menang atas isi · **anti-dobel**: daftar hidup engine tetap di
-``../01-kata/` (bank lama dibuang)` — file ini = dokumentasi padanan + jejak bukti.
+``../07-terverifikasi/` (bank lama dibuang)` — file ini = dokumentasi padanan + jejak bukti.
 
 ## Sumber padanan (diverifikasi2026-12-10)
 
@@ -884,5 +884,5 @@ penutur menang atas isi · **anti-dobel**: daftar hidup engine tetap di
 
 ## Status
 - ✅ Padanan + bukti ditulis dari bank (2026-12-10) — semua entri arti terisi
-- ⏳ Konfirmasi penutur: **antrean42** lintas bank → [`../01-kata/sumber-kata.md [bagian 5]`](../01-kata/sumber-kata.md [bagian 5])
-- ⏳ Belum ada padanan:19 bahasa lain di `01-kata` (Swadesh mentah tanpa arti) → menyusul
+- ⏳ Konfirmasi penutur: **antrean42** lintas bank → [`../07-terverifikasi/sumber-kata.md [bagian 5]`](../07-terverifikasi/sumber-kata.md [bagian 5])
+- ⏳ Belum ada padanan:19 bahasa lain di `07-terverifikasi` (Swadesh mentah tanpa arti) → menyusul

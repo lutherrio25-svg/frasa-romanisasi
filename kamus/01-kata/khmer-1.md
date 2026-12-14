@@ -1,1083 +1,8766 @@
-# khmer — bank kata bermakna (Arti kurasi), bagian 1
+# khmer — daftar KATA LENGKAP, bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Format `| № | Kata | Frek |` · urut frek lalu abjad. Frek =
+> rangking korpus [999999 = belum terhitung]. Sumber:
+> `../05-perluasan-frekuensi/inventaris-khmer.txt` [terfilter polusi] + kata bank.
 
-| № | Kata | Romanisasi | Arti | Frek |
-|---|---|---|---|---|
-| 1 | ក | k | leher | 999999 |
-| 2 | កុំ | koam | tidak | 999999 |
-| 3 | កក | កក | air | 150 |
-| 4 | កខុប | kkhob | pohon | 999999 |
-| 5 | កខ្វក់ | កខ្វក់ | kotor | 193 |
-| 6 | កិង | keng | dua | 999999 |
-| 7 | កងពន្លត់អគ្គីភ័យ | kngpnlta'kkeiphay | api | 999999 |
-| 8 | កញ្ចាស់ | knhchasa | tua | 999999 |
-| 9 | កញ្ចុះ | knhchoah | pohon | 999999 |
-| 10 | កញ្ឆែត | knhchhaet | air | 999999 |
-| 11 | កញ្ជែះ | knhchaeah | kecil | 999999 |
-| 12 | កំញាន | kamnhan | pohon | 999999 |
-| 13 | ក្ដាប់ | kdaba | tangan | 999999 |
-| 14 | កុំដេកចាំស្លាប់ កុំអង្គុយចាំមាន | koamdekchaamslaba koam'ngkoychaamman | tidak | 999999 |
-| 15 | ក្ដៅ | kdau | panas | 999999 |
-| 16 | កណ្ដាល | kndal | bumi | 999999 |
-| 17 | កណ្តាល | kntal | tengah | 999999 |
-| 18 | ក្តីសង្ឃឹម | kteisngkhoem | harapan | 999999 |
-| 19 | ក្តៅ | ក្តៅ | baik | 185 |
-| 20 | កូន | koun | anak | 999999 |
-| 21 | កូនកណ្ដុរ | kounkndor | kecil | 999999 |
-| 22 | ក្នុងនាម | knongnam | nama | 999999 |
-| 23 | កន្ថឹក | knthoek | pohon | 999999 |
-| 24 | កន្ទុយ | កន្ទុយ | mata | 74 |
-| 25 | កន្ទោង | kntaong | kecil | 999999 |
-| 26 | កន្លោង | knlaong | ibu | 999999 |
-| 27 | កន្សែង | knsaeng | pohon | 999999 |
-| 28 | កប | kb | baik | 999999 |
-| 29 | កំប្លោក | kamblaok | air | 999999 |
-| 30 | ក្បាល | kbal | kepala | 999999 |
-| 31 | កំពុក | កំពុក | tumpul | 192 |
-| 32 | កំពុង | kampong | penuh | 999999 |
-| 33 | កំពីងពួយ | kampeingpuoy | air | 999999 |
-| 34 | កំភរ | kamphr | ikan | 999999 |
-| 35 | កំភ្លឹង | kamphloeng | putih | 999999 |
-| 36 | កំភ្លាញ | kamphlanh | kecil | 999999 |
-| 37 | កមល | kml | hati | 999999 |
-| 38 | ក្មេង | kmeng | anak | 999999 |
-| 39 | កួរ | kuor | telinga | 999999 |
-| 40 | ក្រខុប | krkhob | pohon | 999999 |
-| 41 | ក្រខ្វក់ | ក្រខ្វក់ | halus | 193 |
-| 42 | ក្រចក | ក្រចក | sayap | 84 |
-| 43 | ក្រចាប់ | krchaba | air | 999999 |
-| 44 | ក្រចាស | krchas | kecil | 999999 |
-| 45 | ក្រចេះ | krcheah | pohon | 999999 |
-| 46 | ក្រដាស | krdas | kertas | 999999 |
-| 47 | ក្របី | krbei | air | 999999 |
-| 48 | ក្រឹម | kroem | ikan | 999999 |
-| 49 | ក្រុមឈាម | kromchham | darah | 999999 |
-| 50 | ក្រមារ | krmar | banyak | 999999 |
-| 51 | ក្រស្នា | krsna | pohon | 999999 |
-| 52 | ក្រសាំង | krsaamng | pohon | 999999 |
-| 53 | ក្រហម | krhm | merah | 999999 |
-| 54 | ក្រាស់ | ក្រាស់ | tipis | 35 |
-| 55 | ក្លឹស | kloes | kecil | 999999 |
-| 56 | កំលោះ | kamlaoah | laki-laki | 999999 |
-| 57 | កវែង | kvaeng | panjang | 999999 |
-| 58 | ក្អុក | k'ok | ikan | 999999 |
-| 59 | ក្អួត | ក្អួត | dengar | 102 |
-| 60 | កាកបាទ | kakbat | kaki | 999999 |
-| 61 | កាច | kach | buruk | 999999 |
-| 62 | កាណ៌ | kanr | telinga | 999999 |
-| 63 | កាណូត | kanout | kecil | 999999 |
-| 64 | កាត់ | កាត់ | renang | 119 |
-| 65 | កាតាក | katak | itu | 999999 |
-| 66 | កាន់ | កាន់ | tarik | 134 |
-| 67 | កាំភ្លើងវែង | kaamphlaeungvaeng | panjang | 999999 |
-| 68 | កាយ | កាយ | datang | 122 |
-| 69 | ការពិត | karpet | kebenaran | 999999 |
-| 70 | កាហ្វេ | kahve | kopi | 999999 |
-| 71 | កើត | kaeut | timur | 999999 |
-| 72 | កៀច | kiech | tidak | 999999 |
-| 73 | កេះ | កេះ | datang | 122 |
-| 74 | កែវ | kaev | gelas | 999999 |
-| 75 | កោដិ | kaode | sepuluh | 999999 |
-| 76 | កៅអី | kau'ei | kursi | 999999 |
-| 77 | ខូច | khouch | buruk | 999999 |
-| 78 | ខ្ចី | khchei | hijau | 999999 |
-| 79 | ខ្ញុំ | khnhoam | saya | 999999 |
-| 80 | ខ្ញុំជាខ្មែរ | khnhoamchakhmaer | saya | 999999 |
-| 81 | ខ្ញុំឈ្មោះ | khnhoamchhmaoah | nama | 999999 |
-| 82 | ខ្ញុំនៅលីវ | khnhoamnauleiv | saya | 999999 |
-| 83 | ខ្ញុំបាទ | khnhoambat | saya | 999999 |
-| 84 | ខ្ញុំព្រះករុណា | khnhoamprahkrona | saya | 999999 |
-| 85 | ខ្ញុំព្រះអង្គ | khnhoamprah'ngk | saya | 999999 |
-| 86 | ខ្ញុំម្ចាស់ | khnhoammchasa | saya | 999999 |
-| 87 | ខ្ញុំមិនចេះនិយាយភាសាខ្មែរទេ | khnhoammencheahneyayphasakhmaerte | saya | 999999 |
-| 88 | ខ្ញុំមិនចេះនិយាយភាសាអង់គ្លេស | khnhoammencheahneyayphasa'ngakles | saya | 999999 |
-| 89 | ខ្ញុំមិនយល់ទេ | khnhoammenylate | saya | 999999 |
-| 90 | ខិត | khet | itu | 999999 |
-| 91 | ខ្ទឹម | khtoem | nama | 999999 |
-| 92 | ខ្នង | ខ្នង | makan | 93 |
-| 93 | ខ្នួច | khnuoch | pendek | 999999 |
-| 94 | ខ្នើត | khnaeut | hari | 999999 |
-| 95 | ខ្នែង | khnaeng | baru | 999999 |
-| 96 | ខួប | khuob | tahun | 999999 |
-| 97 | ខ្ពង់មេឃ | khpngamekh | langit | 999999 |
-| 98 | ខ្ពស់ | khpsa | tinggi | 999999 |
-| 99 | ខិម | khem | penuh | 999999 |
-| 100 | ខ្មូត | khmout | kecil | 999999 |
-| 101 | ខ្មាំង | khmaamng | panas | 999999 |
-| 102 | ខ្មៅ | khmau | hitam | 999999 |
-| 103 | ខ្យងក្ដក់ | khyngkdka | pohon | 999999 |
-| 104 | ខ្យល់ | khyla | angin | 999999 |
-| 105 | ខួរឆ្អឹង | khuorchh'oeng | tulang | 999999 |
-| 106 | ខ្លី | khlei | pendek | 999999 |
-| 107 | ខ្លួន | khluon | tubuh | 999999 |
-| 108 | ខ្លាឃ្មុំ | khlakhmoam | matahari | 999999 |
-| 109 | ខ្លាច | ខ្លាច | kelahi | 111 |
-| 110 | ខ្លាញ់ | ខ្លាញ់ | rambut | 71 |
-| 111 | ខ្លែង | khlaeng | burung | 999999 |
-| 112 | ខ្លែងគង់ | khlaengknga | pohon | 999999 |
-| 113 | ខ្លះ | ខ្លះ | beberapa | 19 |
-| 114 | ខ្វាង | khvang | kecil | 999999 |
-| 115 | ខ្វែក | khvaek | malam | 999999 |
-| 116 | ខ្សុយ | khsoy | tidak | 999999 |
-| 117 | ខ្សាច់ | khsacha | pasir | 999999 |
-| 118 | ខ្សែ | ខ្សែ | lemak | 66 |
-| 119 | ខ្សោយ | khsaoy | lemah | 999999 |
-| 120 | ខាំ | ខាំ | nafas | 99 |
-| 121 | ខាក | ខាក | lihat | 101 |
-| 122 | ខៀវ | khiev | biru | 999999 |
-| 123 | ខែ | khae | bulan | 999999 |
-| 124 | ខោ | khao | celana | 999999 |
-| 125 | ខោល | khaol | pendek | 999999 |
-| 126 | ខោវប៊យ | khaovby | laki-laki | 999999 |
-| 127 | គី | kei | kecil | 999999 |
-| 128 | គូ | kou | pasangan | 999999 |
-| 129 | គគីរ | kkeir | pohon | 999999 |
-| 130 | គង | kng | panjang | 999999 |
-| 131 | គុណ | kon | baik | 999999 |
-| 132 | គិត | គិត | mati | 109 |
-| 133 | គុត | kot | membunuh | 999999 |
-| 134 | គូទម្ជុល | koutmchol | mata | 999999 |
-| 135 | គុន្ធា | kontha | nama | 999999 |
-| 136 | គ្នានឹងគ្នា | knanoengkna | satu | 999999 |
-| 137 | គម | km | hijau | 999999 |
-| 138 | គ្មាន | kman | tidak | 999999 |
-| 139 | គរុ | គរុ | guru | 36 |
-| 140 | គ្រុនផ្ដាសាយ | kronphdasay | dingin | 999999 |
-| 141 | គ្រប់ | krba | semua | 999999 |
-| 142 | គ្រវែង | krvaeng | panjang | 999999 |
-| 143 | គ្រាប់ | គ្រាប់ | rumput | 60 |
-| 144 | គ្រាប់បែកដៃ | krababaekdai | tangan | 999999 |
-| 145 | គ្រាអាសន្ន | kra'asnn | buruk | 999999 |
-| 146 | គ្រែ | krae | tempat tidur | 999999 |
-| 147 | គល់ | kla | pohon | 999999 |
-| 148 | គាំងបេះដូង | kaamngbeahdoung | hati | 999999 |
-| 149 | គាត់ | kata | dia | 999999 |
-| 150 | គាប | kab | dua | 999999 |
-| 151 | គេ | ke | mereka | 999999 |
-| 152 | គេង | keng | tidur | 999999 |
-| 153 | គេហ៍ | keh | kamu | 999999 |
-| 154 | គែម | kaem | tepi | 999999 |
-| 155 | គោ | kao | sapi | 999999 |
-| 156 | គោលិកា | kaoleka | darah | 999999 |
-| 157 | គ៖ | k: | itu | 999999 |
-| 158 | ឃរណី | khrnei | perempuan | 999999 |
-| 159 | ឃ្លង់ | khlnga | pohon | 999999 |
-| 160 | ឃ្លា | khla | kaki | 999999 |
-| 161 | ឃាត | khat | membunuh | 999999 |
-| 162 | ឃើញ | khaeunh | melihat | 999999 |
-| 163 | ងប់ | ngba | bintang | 999999 |
-| 164 | ងាក | ងាក | gosok | 131 |
-| 165 | ងាប់ | ngaba | mati | 999999 |
-| 166 | ងៀត | ngiet | matahari | 999999 |
-| 167 | ចក្ខុ | chkkho | mata | 999999 |
-| 168 | ចង | ចង | main | 142 |
-| 169 | ចង្រៃ | chngrai | buruk | 999999 |
-| 170 | ចង្ហូរ | chnghour | kecil | 999999 |
-| 171 | ចង្អូរ | chng'our | kecil | 999999 |
-| 172 | ចង្អៀត | ចង្អៀត | anak | 39 |
-| 173 | ចង្អោរ | ចង្អោរ | dengar | 102 |
-| 174 | ចចក | chchk | anjing | 999999 |
-| 175 | ចំណី | ចំណី | makanan | 999999 |
-| 176 | ចតុប្បច្ច័យ | chtobbchchay | empat | 999999 |
-| 177 | ចតុមុខ | chtomokh | empat | 999999 |
-| 178 | ចិន្ដា | chenda | nama | 999999 |
-| 179 | ចន្ថា | chntha | nama | 999999 |
-| 180 | ចន្ទ | chnt | bulan | 999999 |
-| 181 | ចន្ទគតិ | chntkte | bulan | 999999 |
-| 182 | ចន្ទគិរី | chntkerei | pohon | 999999 |
-| 183 | ចន្ទន៍ | chntn | pohon | 999999 |
-| 184 | ច័ន្ទមុនី | chantmonei | nama | 999999 |
-| 185 | ចន្ទ្រ | chntr | bulan | 999999 |
-| 186 | ចម្ងាយ | chmngay | jarak | 999999 |
-| 187 | ច្រកែង | chrkaeng | ikan | 999999 |
-| 188 | ច្រួច | chruoch | air | 999999 |
-| 189 | ច្របាច់ | ច្របាច់ | dorong | 135 |
-| 190 | ច្រមុះ | ច្រមុះ | kaki | 80 |
-| 191 | ច្រឡៃ | chrlai | kecil | 999999 |
-| 192 | ច្រអូស | chr'ous | panjang | 999999 |
-| 193 | ច្រើន | chraeun | banyak | 999999 |
-| 194 | ច្រៀង | ច្រៀង | bengkak | 146 |
-| 195 | ច្រេស | chres | pohon | 999999 |
-| 196 | ចីវរកាល | cheivrkal | satu | 999999 |
-| 197 | ចំអាប | cham'ab | ikan | 999999 |
-| 198 | ចាក់ | ចាក់ | jalan | 121 |
-| 199 | ចាំង | chaamng | kecil | 999999 |
-| 200 | ចាត់ការ | chatakar | memberi | 999999 |
-| 201 | ចាន | chan | piring | 999999 |
-| 202 | ចានស្រាក់ | chansraka | empat | 999999 |
-| 203 | ចាប | chab | kecil | 999999 |
-| 204 | ចាប៉ី | chabei | nama | 999999 |
-| 205 | ចាបមួយនៅដៃប្រសើរក្រៃ ជាងចាបដប់នៅលើឈើ | chabmuoynaudaibrsaeurkrai changchabdbanaulaeuchhaeu | burung | 999999 |
-| 206 | ចាស់ | chasa | tua | 999999 |
-| 207 | ចេតិយ | chetey | pohon | 999999 |
-| 208 | ចេរ | cher | tahu | 999999 |
-| 209 | ចេះ | cheah | tahu | 999999 |
-| 210 | ចៃ | ចៃ | ranting | 53 |
-| 211 | ចុះ | ចុះ | cuci | 132 |
-| 212 | ចុះចាញ់ | choahchanha | memberi | 999999 |
-| 213 | ឆ្កែ | chhkae | anjing | 999999 |
-| 214 | ឆ្កែចចក | chhkaechchk | anjing | 999999 |
-| 215 | ឆ្កែបា | chhkaeba | anjing | 999999 |
-| 216 | ឆ្កែព្រៃ | chhkaeprai | anjing | 999999 |
-| 217 | ឆ្នាំ | chhnaam | tahun | 999999 |
-| 218 | ឆ្នាំថ្មី | chhnaamthmei | baru | 999999 |
-| 219 | ឆ្នាំទៅ | chhnaamtau | tahun | 999999 |
-| 220 | ឆ្នាំបង្គ្រប់ | chhnaambngkrba | tahun | 999999 |
-| 221 | ឆ្នាំមុន | chhnaammon | tahun | 999999 |
-| 222 | ឆប | chhb | satu | 999999 |
-| 223 | ឆ្មា | chhma | kucing | 999999 |
-| 224 | ឆ្លុះ | chhloah | memberi | 999999 |
-| 225 | ឆ្វេង | chhveng | kiri | 999999 |
-| 226 | ឆ្អឹង | chh'oeng | tulang | 999999 |
-| 227 | ឆ្អែត | chh'aet | penuh | 999999 |
-| 228 | ឆៃយ៉ាំ | chhaiyaam | panjang | 999999 |
-| 229 | ជក់ | ជក់ | tawa | 100 |
-| 230 | ជីក | ជីក | baring | 123 |
-| 231 | ជគត | ជគត | ayah | 43 |
-| 232 | ជង្គង់ | ជង្គង់ | leher | 87 |
-| 233 | ជជួរ | chchuor | panjang | 999999 |
-| 234 | ជញ្ជូន | chnhchoun | memberi | 999999 |
-| 235 | ជញ្ជាំង | chnhchaamng | dinding | 999999 |
-| 236 | ជណ្តើរ | chntaeur | tangga | 999999 |
-| 237 | ជូត | ជូត | jahit | 138 |
-| 238 | ជនី | chnei | ibu | 999999 |
-| 239 | ជនក | chnk | ayah | 999999 |
-| 240 | ជនជាតិ | chnchate | bangsa | 999999 |
-| 241 | ជំនួប | chamnuob | satu | 999999 |
-| 242 | ជន្លូស | chnlous | pohon | 999999 |
-| 243 | ជំនឿ | chamnoea | kepercayaan | 999999 |
-| 244 | ជប់ | ជប់ | tawa | 100 |
-| 245 | ជម្រុះ | chmroah | memberi | 999999 |
-| 246 | ជួយ | chuoy | membantu | 999999 |
-| 247 | ជីរ | cheir | nama | 999999 |
-| 248 | ជ្រូក | chrouk | babi | 999999 |
-| 249 | ជ្រុង | chrong | sudut | 999999 |
-| 250 | ជរា | chra | tua | 999999 |
-| 251 | ជ្រាំ | chraam | air | 999999 |
-| 252 | ជ្រាប | chrab | tahu | 999999 |
-| 253 | ជ្រែ | chrae | dua | 999999 |
-| 254 | ជ្រៃ | chrai | pohon | 999999 |
-| 255 | ជល់ | ជល់ | tusuk | 116 |
-| 256 | ជលធរ | chlthr | langit | 999999 |
-| 257 | ជីហរិត | cheihret | hijau | 999999 |
-| 258 | ជាច្រើន | chachraeun | banyak | 999999 |
-| 259 | ជាដើម | chadaeum | semua | 999999 |
-| 260 | ជាតា | chata | nama | 999999 |
-| 261 | ជើង | chaeung | kaki | 999999 |
-| 262 | ជើងក្រាន | chaeungkran | kecil | 999999 |
-| 263 | ជើងក្អែក | chaeungk'aek | kaki | 999999 |
-| 264 | ជើងគោ | chaeungkao | pohon | 999999 |
-| 265 | ជៀនជួន | chienchuon | ikan | 999999 |
-| 266 | ឈួន | chhuon | nama | 999999 |
-| 267 | ឈ្នួល | chhnuol | tangan | 999999 |
-| 268 | ឈ្នាង | chhnang | ikan | 999999 |
-| 269 | ឈ្មោះ | chhmaoah | nama | 999999 |
-| 270 | ឈរ | ឈរ | peras | 130 |
-| 271 | ឈ្លើង | chhlaeung | air | 999999 |
-| 272 | ឈ្លោះ | chhlaoah | satu | 999999 |
-| 273 | ឈាម | chham | darah | 999999 |
-| 274 | ឈើ | chhaeu | pohon | 999999 |
-| 275 | ឈើអែម | chhaeu'aem | pohon | 999999 |
-| 276 | ញី | nhei | perempuan | 999999 |
-| 277 | ញូដេលី | nhoudelei | baru | 999999 |
-| 278 | ញូប្រុនវិក | nhoubronvek | baru | 999999 |
-| 279 | ញ៉ុម | nhom | saya | 999999 |
-| 280 | ញូវជឺស៊ី | nhouvcheusei | baru | 999999 |
-| 281 | ញូវដេលហ៊ី | nhouvdelhei | baru | 999999 |
-| 282 | ញូវម៉ិកស៊ីកូ | nhouvmekseikou | baru | 999999 |
-| 283 | ញូវយ៉ក | nhouvyk | baru | 999999 |
-| 284 | ញូវហាំសៀ | nhouvhaamsie | baru | 999999 |
-| 285 | ញូហ្សេលែនដ៍ | nhouhselaend | baru | 999999 |
-| 286 | ញាំ | nhaam | ikan | 999999 |
-| 287 | ញ៉ាំ | nhaam | makan | 999999 |
-| 288 | ញាតិវង្ស | nhatevngs | pohon | 999999 |
-| 289 | ញ៉ាំបាយ | nhaambay | makan | 999999 |
-| 290 | ញោម | nhaom | kamu | 999999 |
-| 291 | ញោមស្រី | nhaomsrei | ibu | 999999 |
-| 292 | ដី | dei | bumi | 999999 |
-| 293 | ដកដង្ហើម | ដកដង្ហើម | pikir | 104 |
-| 294 | ដង | dng | air | 999999 |
-| 295 | ដឹង | doeng | tahu | 999999 |
-| 296 | ដួង | duong | satu | 999999 |
-| 297 | ដង្កូវ | ដង្កូវ | biji | 55 |
-| 298 | ដួងចៃ | duongchai | hati | 999999 |
-| 299 | ដង្ហិត | dnghet | kuning | 999999 |
-| 300 | ដូច្នឹង | douchnoeng | ini | 999999 |
-| 301 | ដូច្នេះ | douchneah | ini | 999999 |
-| 302 | ដូច្នោះ | douchnaoah | itu | 999999 |
-| 303 | ដណ្ដឹង | dndoeng | tangan | 999999 |
-| 304 | ដំណើរដេកលក់ | damnaeurdeklka | tidur | 999999 |
-| 305 | ដំណេក | damnek | tidur | 999999 |
-| 306 | ដុត | dot | api | 999999 |
-| 307 | ដទៃ | ដទៃ | lain | 21 |
-| 308 | ដូន | doun | tua | 999999 |
-| 309 | ដប | db | botol | 999999 |
-| 310 | ដប់ | dba | sepuluh | 999999 |
-| 311 | ដំប | damb | empat | 999999 |
-| 312 | ដំបង | ដំបង | pepagan | 58 |
-| 313 | ដំបូល | damboul | atap | 999999 |
-| 314 | ដំបៅស៊ីជើង | dambauseichaeung | kaki | 999999 |
-| 315 | ដំរីស | damreis | putih | 999999 |
-| 316 | ដរាបណា | drabna | panjang | 999999 |
-| 317 | ដួល | ដួល | cuci | 132 |
-| 318 | ដុស | ដុស | jahit | 138 |
-| 319 | ដាក់ | daka | meletakkan | 999999 |
-| 320 | ដាក់បាត្រ | dakabatr | memberi | 999999 |
-| 321 | ដាំដែង | daamdaeng | merah | 999999 |
-| 322 | ដាន | ដាន | apung | 143 |
-| 323 | ដារ | dar | tujuh | 999999 |
-| 324 | ដើម | daeum | pohon | 999999 |
-| 325 | ដើមឈើ | daeumchhaeu | pohon | 999999 |
-| 326 | ដើមណូអែល | daeumnou'ael | pohon | 999999 |
-| 327 | ដើរ | ដើរ | belok | 126 |
-| 328 | ដៀវ | diev | satu | 999999 |
-| 329 | ដេក | dek | tidur | 999999 |
-| 330 | ដេកលក់ | deklka | tidur | 999999 |
-| 331 | ដេរ | ដេរ | apung | 143 |
-| 332 | ដែក | daek | besi | 999999 |
-| 333 | ដែរ | daer | semua | 999999 |
-| 334 | ដែល | dael | siapa | 999999 |
-| 335 | ដៃ | dai | tangan | 999999 |
-| 336 | ដោះ | ដោះ | gigit | 94 |
-| 337 | ណារី | narei | nama | 999999 |
-| 338 | តុ | to | kecil | 999999 |
-| 339 | តិច | tech | sedikit | 999999 |
-| 340 | តូច | touch | kecil | 999999 |
-| 341 | តិចតួច | techtuoch | sedikit | 999999 |
-| 342 | តិណជាតិ | tenchate | nama | 999999 |
-| 343 | តប | tb | memberi | 999999 |
-| 344 | ត្រី | trei | ikan | 999999 |
-| 345 | ត្រកួន | trkuon | air | 999999 |
-| 346 | ត្រង់ | trnga | lurus | 999999 |
-| 347 | ត្រចៀក | trchiek | telinga | 999999 |
-| 348 | ត្រជាក់ | trchaka | dingin | 999999 |
-| 349 | ត្រឡប់ | trlba | memberi | 999999 |
-| 350 | ត្រាច | trach | pohon | 999999 |
-| 351 | ត្រាស់ | trasa | berkata | 999999 |
-| 352 | ត្រៃចីវរ | traicheivr | tiga | 999999 |
-| 353 | ត្អូ | t'ou | pohon | 999999 |
-| 354 | តាយ | tay | mati | 999999 |
-| 355 | តាយសាក | taysak | mati | 999999 |
-| 356 | តាយហោង | tayhaong | mati | 999999 |
-| 357 | តារា | tara | bintang | 999999 |
-| 358 | តាល | tal | pohon | 999999 |
-| 359 | តាលព្រឹក្ស | talproeks | pohon | 999999 |
-| 360 | តាវៅ | tavau | laki-laki | 999999 |
-| 361 | តើក | taeuk | hati | 999999 |
-| 362 | តើប៉ុន្មាន | taeubonman | bagaimana | 999999 |
-| 363 | តើអ្នកនិយាយភាសាខ្មែរទេ | taeu'nkneyayphasakhmaerte | kamu | 999999 |
-| 364 | តើអ្នកនិយាយភាសាអង់គ្លេសទេ | taeu'nkneyayphasa'ngakleste | kamu | 999999 |
-| 365 | តើអ្នកមានអាយុប៉ុន្មានហើយ | taeu'nkman'ayobonmanhaeuy | bagaimana | 999999 |
-| 366 | តើអ្នករៀបការហើយឬនៅ | taeu'nkriebkarhaeuyrueunau | kamu | 999999 |
-| 367 | តេកអៀ | tek'ie | baru | 999999 |
-| 368 | តែ | tae | teh | 999999 |
-| 369 | តែខ្មៅ | taekhmau | hitam | 999999 |
-| 370 | តែបៃតង | taebaitng | hijau | 999999 |
-| 371 | តែម្ដង | taemdng | satu | 999999 |
-| 372 | ថី | thei | apa | 999999 |
-| 373 | ថង់ | thnga | tas | 999999 |
-| 374 | ថ្ងៃ | thngai | hari | 999999 |
-| 375 | ថ្ងៃលំហែ | thngailamhae | hari | 999999 |
-| 376 | ថ្ងៃសីល | thngaiseil | hari | 999999 |
-| 377 | ថ្នាំ | thnaam | obat | 999999 |
-| 378 | ថ្នាល | thnal | di mana | 999999 |
-| 379 | ថ្ម | thm | batu | 999999 |
-| 380 | ថ្មី | thmei | baru | 999999 |
-| 381 | ថីមិន | theimen | tidak | 999999 |
-| 382 | ថ្មើរជើង | thmaeurchaeung | kaki | 999999 |
-| 383 | ថ្លឹង | thloeng | panjang | 999999 |
-| 384 | ថ្លើម | ថ្លើម | ludah | 96 |
-| 385 | ថ្លៃ | thlai | mahal | 999999 |
-| 386 | ថ្លៃទេ | thlaite | bagaimana | 999999 |
-| 387 | ថ្វាយ | thvay | memberi | 999999 |
-| 388 | ថា | tha | berkata | 999999 |
-| 389 | ថោក | thaok | murah | 999999 |
-| 390 | ទឹក | toek | air | 999999 |
-| 391 | ទូក | touk | perahu | 999999 |
-| 392 | ទឹកកក | toekkk | es | 999999 |
-| 393 | ទុក្ខ | tokkh | duka | 999999 |
-| 394 | ទឹកខនិជ | toekkhnech | air | 999999 |
-| 395 | ទឹកដូង | toekdoung | air | 999999 |
-| 396 | ទុកដាក់ | tokdaka | memberi | 999999 |
-| 397 | ទឹកដោះគោ | toekdaoahkao | susu | 999999 |
-| 398 | ទឹកត្រី | toektrei | ikan | 999999 |
-| 399 | ទឹកផឹក | toekphoek | air | 999999 |
-| 400 | ទឹកសាប | toeksab | air | 999999 |
-| 401 | ទីឃៈ | teikhak | panjang | 999999 |
-| 402 | ទំងន់ | tamngna | berat | 999999 |
-| 403 | ទិញ | tenh | membeli | 999999 |
-| 404 | ទណ្ឌឃាដ | tndkhad | itu | 999999 |
-| 405 | ទទូច | ttouch | tidak | 999999 |
-| 406 | ទូទាំង | toutaamng | semua | 999999 |
-| 407 | ទីន័ង | teinang | itu | 999999 |
-| 408 | ទន្លេ | tnle | sungai | 999999 |
-| 409 | ទីនេះ | ទីនេះ | di sini | 9 |
-| 410 | ទីនោះ | ទីនោះ | di sana | 10 |
-| 411 | ទ័យ | tay | hati | 999999 |
-| 412 | ទរ | tr | makan | 999999 |
-| 413 | ទ្រូ | trou | panjang | 999999 |
-| 414 | ទ្រុម | trom | pohon | 999999 |
-| 415 | ទ្រាំង | traamng | pohon | 999999 |
-| 416 | ទីលានក្រហម | teilankrhm | merah | 999999 |
-| 417 | ទូលាយ | ទូលាយ | sempit | 34 |
-| 418 | ទិវង្គត | tevngkt | mati | 999999 |
-| 419 | ទិវា | teva | hari | 999999 |
-| 420 | ទិវាជាតិ | tevachate | hari | 999999 |
-| 421 | ទ្វារ | tvar | pintu | 999999 |
-| 422 | ទ្វេ | tve | dua | 999999 |
-| 423 | ទស | ts | sepuluh | 999999 |
-| 424 | ទសបញ្ញត្តិ | tsbnhnhtte | sepuluh | 999999 |
-| 425 | ទសបារមី | tsbarmei | sepuluh | 999999 |
-| 426 | ទាំងមូល | taamngmoul | semua | 999999 |
-| 427 | ទាំងឡាយ | taamnglay | semua | 999999 |
-| 428 | ទាំងអស់ | taamng'sa | semua | 999999 |
-| 429 | ទាញ | ទាញ | hitung | 139 |
-| 430 | ទាប | tab | pendek | 999999 |
-| 431 | ទាល | tal | pohon | 999999 |
-| 432 | ទាល់ | tala | semua | 999999 |
-| 433 | ទាហាន | tahan | tentara | 999999 |
-| 434 | ទៀ | tie | ayah | 999999 |
-| 435 | ទៀត | ទៀត | lain | 21 |
-| 436 | ទេ | ទេ | tidak | 999999 |
-| 437 | ទៅ | tau | pergi | 999999 |
-| 438 | ទៅជា | taucha | itu | 999999 |
-| 439 | ទះ | tah | tangan | 999999 |
-| 440 | ធំ | tham | besar | 999999 |
-| 441 | ធ្ងន់ | thngna | berat | 999999 |
-| 442 | ធ្នាក់ | thnaka | satu | 999999 |
-| 443 | ធ្មេញ | ធ្មេញ | lutut | 82 |
-| 444 | ធរណី | thrnei | bumi | 999999 |
-| 445 | ធូលី | ធូលី | angin | 163 |
-| 446 | ធ្វើ | thvaeu | membuat | 999999 |
-| 447 | ធ្វើការ | thvaeukar | bekerja | 999999 |
-| 448 | ធាក់ | thaka | kaki | 999999 |
-| 449 | ធាតុ | thato | empat | 999999 |
-| 450 | នំ | nam | nama | 999999 |
-| 451 | ន៏ | n | pendek | 999999 |
-| 452 | និទ្រា | netra | tidur | 999999 |
-| 453 | នព្វរ័តន៍ | npvratn | sembilan | 999999 |
-| 454 | នភា | npha | langit | 999999 |
-| 455 | នភាល័យ | nphalay | langit | 999999 |
-| 456 | និមល | neml | nama | 999999 |
-| 457 | និយម | neym | apa | 999999 |
-| 458 | និយាយ | neyay | berbicara | 999999 |
-| 459 | នរ | nr | laki-laki | 999999 |
-| 460 | នរណា | nrna | siapa | 999999 |
-| 461 | នូវែលហ្សេឡង់ | nouvaelhselnga | baru | 999999 |
-| 462 | នហារុ | nharo | darah | 999999 |
-| 463 | នាងខ្ញុំ | nangkhnhoam | saya | 999999 |
-| 464 | នាងស្រី | nangsrei | kamu | 999999 |
-| 465 | នាម | nam | nama | 999999 |
-| 466 | នាមត្រកូល | namtrkoul | nama | 999999 |
-| 467 | នាយ | នាយ | di sana | 10 |
-| 468 | នាឡិកា | naleka | jam | 999999 |
-| 469 | នេត្ត | nett | mata | 999999 |
-| 470 | នេត្រ | netr | mata | 999999 |
-| 471 | នេសាទ | nesat | ikan | 999999 |
-| 472 | នេះ | neah | ini | 999999 |
-| 473 | នោះ | naoah | itu | 999999 |
-| 474 | នៅឯណា | nauaena | di mana | 999999 |
-| 475 | បី | bei | tiga | 999999 |
-| 476 | បុក | បុក | gali | 118 |
-| 477 | បក្សី | bksei | burung | 999999 |
-| 478 | បង | bng | saya | 999999 |
-| 479 | បឹង | បឹង | debu | 158 |
-| 480 | បង្កើត | bngkaeut | memberi | 999999 |
-| 481 | បង្រៀន | bngrien | mengajar | 999999 |
-| 482 | បង្វិល | bngvel | satu | 999999 |
-| 483 | បង្វែង | bngvaeng | panjang | 999999 |
-| 484 | បងស្រឡាញ់អូន | bngsrlanha'oun | saya | 999999 |
-| 485 | បង្ហើប | bnghaeub | memberi | 999999 |
-| 486 | បង្អួច | bng'uoch | jendela | 999999 |
-| 487 | បច្ច័យ | bchchay | empat | 999999 |
-| 488 | បញ្ចុក | bnhchok | mulut | 999999 |
-| 489 | បញ្ចក្ខន្ធ | bnhchkkhnth | lima | 999999 |
-| 490 | បញ្ជិះ | bnhcheah | memberi | 999999 |
-| 491 | បញ្ឈប់ | bnhchhba | api | 999999 |
-| 492 | បញ្ញើក្អែក | bnhnhaeuk'aek | anak | 999999 |
-| 493 | បណ្ឌិត | bndet | siapa | 999999 |
-| 494 | ប៉ុណ្ណឹង | bonnoeng | ini | 999999 |
-| 495 | ប៉ុណ្ណោះ | bonnaoah | itu | 999999 |
-| 496 | បូណ៌មី | bounrmei | hari | 999999 |
-| 497 | បំណាក់ | bamnaka | di mana | 999999 |
-| 498 | ប្តី | ប្តី | burung | 46 |
-| 499 | បិតា | beta | ayah | 999999 |
-| 500 | បិទ | bet | menutup | 999999 |
-| 501 | បទចម្រៀង | btchmrieng | lagu | 999999 |
-| 502 | បទុម | btom | satu | 999999 |
-| 503 | បួន | buon | empat | 999999 |
-| 504 | បន្តិច | bntech | sedikit | 999999 |
-| 505 | បន្តិចបន្តួច | bntechbntuoch | kecil | 999999 |
-| 506 | បន្ទប់ទឹក | bntbatoek | kamar mandi | 999999 |
-| 507 | ប៉ុន្មាន | bonman | bagaimana | 999999 |
-| 508 | បន្លំ | bnlam | tidak | 999999 |
-| 509 | បន្លែ | bnlae | sayur | 999999 |
-| 510 | បំបែក | បំបែក | terbang | 120 |
-| 511 | បំបះ | bambah | itu | 999999 |
-| 512 | បំផឹក | bamphoek | minum | 999999 |
-| 513 | បំពេ | bampe | tidur | 999999 |
-| 514 | បួរ | buor | kecil | 999999 |
-| 515 | ប្រគល់ | brkla | tangan | 999999 |
-| 516 | ប្រចឹក | brchoek | satu | 999999 |
-| 517 | ប្រចួប | brchuob | satu | 999999 |
-| 518 | ប្រឹថពី | broethpei | bumi | 999999 |
-| 519 | បរិបូរ | brebour | penuh | 999999 |
-| 520 | បរបាញ់ | បរបាញ់ | garuk | 117 |
-| 521 | ប្រពន្ធ | ប្រពន្ធ | ikan | 45 |
-| 522 | ប្រពាន | brpan | satu | 999999 |
-| 523 | បរិភោគ | brephaok | makan | 999999 |
-| 524 | ប្រយុទ្ធ | ប្រយុទ្ធ | tusuk | 116 |
-| 525 | បុរស | bors | laki-laki | 999999 |
-| 526 | ប្រសូត | brsout | memberi | 999999 |
-| 527 | បុរិសៈ | boresak | laki-laki | 999999 |
-| 528 | ប្រហារ | brhar | membunuh | 999999 |
-| 529 | ប្រហារជីវិត | brharcheivet | membunuh | 999999 |
-| 530 | ប្រហោងខ្មៅ | brhaongkhmau | hitam | 999999 |
-| 531 | ប្រឡង់ | brlnga | kecil | 999999 |
-| 532 | ប្រអប់ | br'ba | mulut | 999999 |
-| 533 | ប្រអប់ដៃ | br'badai | tangan | 999999 |
-| 534 | ប្រអូស | br'ous | satu | 999999 |
-| 535 | ប្រា | bra | ikan | 999999 |
-| 536 | ប្រាំ | braam | lima | 999999 |
-| 537 | ប្រាក់ | braka | perak | 999999 |
-| 538 | ប្រាំបី | braambei | delapan | 999999 |
-| 539 | ប្រាំបួន | braambuon | sembilan | 999999 |
-| 540 | ប្រាំពីរ | braampeir | tujuh | 999999 |
-| 541 | ប្រាំមួយ | braammuoy | enam | 999999 |
-| 542 | ប្រេងកាត | brengkat | putih | 999999 |
-| 543 | ប្លូក | blouk | air | 999999 |
-| 544 | ប៉ូលីស | bouleis | polisi | 999999 |
-| 545 | ប្លា | bla | ikan | 999999 |
-| 546 | ប៉ូវ | bouv | kecil | 999999 |
-| 547 | ប៉ា | ba | ayah | 999999 |
-| 548 | បាក់ឆ្អឹង | bakachh'oeng | tulang | 999999 |
-| 549 | បាញ់ | banha | membunuh | 999999 |
-| 550 | បាញ់សត្វ | បាញ់សត្វ | garuk | 117 |
-| 551 | បាទ | bat | kaki | 999999 |
-| 552 | បាទចរណ៍ | batchrn | kaki | 999999 |
-| 553 | បាប | bab | buruk | 999999 |
-| 554 | ប៉ាពួហ៊្គីណេថ្មី | bapuohkeinethmei | baru | 999999 |
-| 555 | បាយ | bay | nasi | 999999 |
-| 556 | បាយកក | baykk | dingin | 999999 |
-| 557 | បាយឆៅ | baychhau | itu | 999999 |
-| 558 | បើក | baeuk | membuka | 999999 |
-| 559 | បេះដូង | beahdoung | hati | 999999 |
-| 560 | បៃតង | baitng | hijau | 999999 |
-| 561 | ប៉ោង | ប៉ោង | hujan | 151 |
-| 562 | បោប | baob | itu | 999999 |
-| 563 | បោះ | បោះ | nyanyi | 141 |
-| 564 | ផឹក | phoek | minum | 999999 |
-| 565 | ផ្កា | phka | bunga | 999999 |
-| 566 | ផ្កាចន្ទន៍ | phkachntn | bintang | 999999 |
-| 567 | ផ្កាយ | phkay | bintang | 999999 |
-| 568 | ផ្គាំ | phkaam | pohon | 999999 |
-| 569 | ផ្ដាសាយ | phdasay | dingin | 999999 |
-| 570 | ផ្ទំ | phtam | tidur | 999999 |
-| 571 | ផ្ទក់ | phtka | kecil | 999999 |
-| 572 | ផ្ទះ | phtah | rumah | 999999 |
-| 573 | ផ្ទះបាយ | phtahbay | dapur | 999999 |
-| 574 | ផ្លុំ | ផ្លុំ | tahu | 103 |
-| 575 | ផលប្រយោជន៍ | phlbryaochn | baik | 999999 |
-| 576 | ផ្លូវ | phlouv | jalan | 999999 |
-| 577 | ផ្លែ | ផ្លែ | bunga | 59 |
-| 578 | ផ្លែឈើ | phlaechhaeu | buah | 999999 |
-| 579 | ផ្សារ | phsar | pasar | 999999 |
-| 580 | ផ្សារងងឹត | phsarngngoet | hitam | 999999 |
-| 581 | ផ្សែង | phsaeng | asap | 999999 |
-| 582 | ផ្អែម | ph'aem | manis | 999999 |
-| 583 | ផាត់ | ផាត់ | tahu | 103 |
-| 584 | ផាស | phas | penuh | 999999 |
-| 585 | ផេះ | ផេះ | hijau | 173 |
-| 586 | ផែនដី | phaendei | bumi | 999999 |
-| 587 | ពុំ | poam | tidak | 999999 |
-| 588 | ពួកគាត់ | puokkata | mereka | 999999 |
-| 589 | ពួកគេ | puokke | mereka | 999999 |
-| 590 | ពួកយើង | puokyaeung | kita | 999999 |
-| 591 | ព្កុល | pkol | pohon | 999999 |
-| 592 | ពួកវា | puokva | mereka | 999999 |
-| 593 | ពួកអ្នក | puok'nk | kamu | 999999 |
-| 594 | ពិឃាដ | pekhad | membunuh | 999999 |
-| 595 | ពិឃាត | pekhat | membunuh | 999999 |
-| 596 | ពង | ពង | kepala | 72 |
-| 597 | ពីង | peing | air | 999999 |
-| 598 | ពឹង | poeng | itu | 999999 |
-| 599 | ពង្រោះ | pngraoah | itu | 999999 |
-| 600 | ពិណ | pen | nama | 999999 |
-| 601 | ពណ៌ស | pnrs | putih | 999999 |
-| 602 | ពីណា | peina | di mana | 999999 |
-| 603 | ពូត | pout | tangan | 999999 |
-| 604 | ពុទ្ធោ | potthao | saya | 999999 |
-| 605 | ពិទូរ្យ | petoury | mata | 999999 |
-| 606 | ពុធ | poth | laki-laki | 999999 |
-| 607 | ពពក | ពពក | es | 165 |
-| 608 | ពិពិធ | pepeth | banyak | 999999 |
-| 609 | ពពិល | ppel | di mana | 999999 |
-| 610 | ពពែ | ppae | kambing | 999999 |
-| 611 | ពពោះ | ppaoah | besar | 999999 |
-| 612 | ព្យាម | pyam | enam | 999999 |
-| 613 | ពីរ | peir | dua | 999999 |
-| 614 | ព្រឹក្ស | proeks | pohon | 999999 |
-| 615 | ព្រឹទ្ធ | proetth | tua | 999999 |
-| 616 | ព្រិល | ព្រិល | bakar | 169 |
-| 617 | ព្រលឹត | prloet | air | 999999 |
-| 618 | ព្រួស | pruos | air | 999999 |
-| 619 | ព្រហ្មវិហារ | prhmvehar | nama | 999999 |
-| 620 | ព្រេង | preng | tua | 999999 |
-| 621 | ព្រៃ | prai | hutan | 999999 |
-| 622 | ព្រះច័ន្ទ | prahchant | bulan | 999999 |
-| 623 | ព្រះចន្ទ្រ | prahchntr | bulan | 999999 |
-| 624 | ព្រះតេជព្រះគុណ | prahtechprahkon | kamu | 999999 |
-| 625 | ព្រះនាង | prahnang | kamu | 999999 |
-| 626 | ព្រះអាទិត្យ | prah'atety | matahari | 999999 |
-| 627 | ពស់ | ពស់ | buah | 54 |
-| 628 | ពិសិដ្ឋ | pesedth | nama | 999999 |
-| 629 | ពិសា | pesa | makan | 999999 |
-| 630 | ពិសេស | peses | khusus | 999999 |
-| 631 | ពិឡារ | pelar | kucing | 999999 |
-| 632 | ពាក្យក្លាយ | pakyklay | akar | 999999 |
-| 633 | ពាក្យឫស | pakyrues | akar | 999999 |
-| 634 | ពាទ្យ | paty | nama | 999999 |
-| 635 | ពានា | pana | satu | 999999 |
-| 636 | ពាម | pam | mulut | 999999 |
-| 637 | ពៀរ | pier | buruk | 999999 |
-| 638 | ពេញ | penh | penuh | 999999 |
-| 639 | ពេញបូណ៌មី | penhbounrmei | penuh | 999999 |
-| 640 | ពេលណា | ពេលណា | kapan | 14 |
-| 641 | ពោធិ៍ | paothe | pohon | 999999 |
-| 642 | ពោះ | ពោះ | jantung | 90 |
-| 643 | ពោះវៀន | ពោះវៀន | hati | 91 |
-| 644 | ពោះវៀនតូច | paoahvientouch | kecil | 999999 |
-| 645 | ពៅ | pau | anak | 999999 |
-| 646 | ពុះ | ពុះ | terbang | 120 |
-| 647 | ភ្នំ | phnam | gunung | 999999 |
-| 648 | ភ្នែក | phnaek | mata | 999999 |
-| 649 | ភពផែនដី | phpphaendei | bumi | 999999 |
-| 650 | ភ័ព្វ | phapv | baik | 999999 |
-| 651 | ភូម | phoum | bumi | 999999 |
-| 652 | ភិរុណ | pheron | nama | 999999 |
-| 653 | ភ្លាំង | phlaamng | kecil | 999999 |
-| 654 | ភ្លើង | phlaeung | api | 999999 |
-| 655 | ភ្លៀង | phlieng | hujan | 999999 |
-| 656 | ភ្លេច | phlech | lupa | 999999 |
-| 657 | ភាសា | phasa | bahasa | 999999 |
-| 658 | ភាសាកំណើត | phasakamnaeut | ibu | 999999 |
-| 659 | ភោជនីយ | phaochneiy | baik | 999999 |
-| 660 | មក | mk | datang | 999999 |
-| 661 | មួក | muok | topi | 999999 |
-| 662 | មក្លឿ | mkloea | pohon | 999999 |
-| 663 | មុខ | mokh | mulut | 999999 |
-| 664 | ម្ខាង | mkhang | satu | 999999 |
-| 665 | មឹង | moeng | kamu | 999999 |
-| 666 | មច្ឆា | mchchha | ikan | 999999 |
-| 667 | ម្ជូរ | mchour | itu | 999999 |
-| 668 | ម្ដង | mdng | satu | 999999 |
-| 669 | ម្ដាយ | mday | ibu | 999999 |
-| 670 | ម្ដេច | mdech | bagaimana | 999999 |
-| 671 | មុត | មុត | benar | 196 |
-| 672 | ម៉ូត | mout | putih | 999999 |
-| 673 | មិត្តភក្តិ | mettphkte | teman | 999999 |
-| 674 | ម្តាយ | mtay | ibu | 999999 |
-| 675 | ម្ទេស | mtes | merah | 999999 |
-| 676 | មិន | men | tidak | 999999 |
-| 677 | មីន | mein | ikan | 999999 |
-| 678 | ម៉ឺន | meun | sepuluh | 999999 |
-| 679 | មិន...ទេ | men...te | tidak | 999999 |
-| 680 | មន្ទីរពេទ្យ | mnteirpety | rumah sakit | 999999 |
-| 681 | មិនទាន់ | mentana | tidak | 999999 |
-| 682 | មិនព្រម | menprm | tidak | 999999 |
-| 683 | មិនសូវ | mensouv | tidak | 999999 |
-| 684 | មនុស្ស | មនុស្ស | ayah | 43 |
-| 685 | ម្នាក់ | mnaka | satu | 999999 |
-| 686 | មួយ | muoy | satu | 999999 |
-| 687 | មួយទៀត | muoytiet | satu | 999999 |
-| 688 | មួយម៉ឺន | muoymeun | sepuluh | 999999 |
-| 689 | ម្យ៉ាង | myang | satu | 999999 |
-| 690 | ម្រេច | mrech | hitam | 999999 |
-| 691 | មូល | មូល | kering | 195 |
-| 692 | ម្លប់ | mlba | bayangan | 999999 |
-| 693 | ម្សិលមិញ | mselmenh | kemarin | 999999 |
-| 694 | ម៉ាំ | maam | ikan | 999999 |
-| 695 | មាតុ | mato | ibu | 999999 |
-| 696 | មាត់ | mata | mulut | 999999 |
-| 697 | មាតា | mata | ibu | 999999 |
-| 698 | មាន់ | mana | ayam | 999999 |
-| 699 | មានអី | man'ei | apa | 999999 |
-| 700 | មាស | mas | emas | 999999 |
-| 701 | មើល | maeul | melihat | 999999 |
-| 702 | មើលឃើញ | maeulkhaeunh | melihat | 999999 |
-| 703 | មេ | me | ibu | 999999 |
-| 704 | មេឃ | mekh | langit | 999999 |
-| 705 | មេត្រីភាព | metreiphap | baik | 999999 |
-| 706 | មេទនី | metnei | bumi | 999999 |
-| 707 | មេបា | meba | ibu | 999999 |
-| 708 | ម៉ែ | mae | ibu | 999999 |
-| 709 | មែក | maek | dahan | 999999 |
-| 710 | មែនទេ | maente | itu | 999999 |
-| 711 | ម៉ោង | maong | hari | 999999 |
-| 712 | ម៉ោងប៉ុន្មានហើយ | maongbonmanhaeuy | apa | 999999 |
-| 713 | យក | yk | mengambil | 999999 |
-| 714 | យុគលពិន្ទុ | yoklpento | dua | 999999 |
-| 715 | យឺត | yeut | lambat | 999999 |
-| 716 | យុត្តិ | yotte | itu | 999999 |
-| 717 | យុត្តិធម៌ | yottethmr | keadilan | 999999 |
-| 718 | យតិភង្គ | ytephngk | itu | 999999 |
-| 719 | យឺន | yeun | panjang | 999999 |
-| 720 | យន្តហោះ | ynthaoah | pesawat | 999999 |
-| 721 | យប់ | yba | malam | 999999 |
-| 722 | យប់មិញ | ybamenh | malam | 999999 |
-| 723 | យប់យន់ | ybayna | malam | 999999 |
-| 724 | យូរ | your | panjang | 999999 |
-| 725 | យុវតី | yovtei | perempuan | 999999 |
-| 726 | យីហោ | yeihao | nama | 999999 |
-| 727 | យ៉ាងណា | yangna | bagaimana | 999999 |
-| 728 | យើង | yaeung | kita | 999999 |
-| 729 | យើងខ្ញុំ | yaeungkhnhoam | kita | 999999 |
-| 730 | រក | rk | melihat | 999999 |
-| 731 | រកាំ | rkaam | merah | 999999 |
-| 732 | រំខាន | ramkhan | panjang | 999999 |
-| 733 | រង្គ | rngk | kuning | 999999 |
-| 734 | រឹងមាំ | roengmaam | kuat | 999999 |
-| 735 | រងា | rnga | dingin | 999999 |
-| 736 | រួចពីមាត់ | ruochpeimata | berkata | 999999 |
-| 737 | រុញ | រុញ | kata | 140 |
-| 738 | រដ្ឋាភិបាល | rdthaphebal | pemerintah | 999999 |
-| 739 | រំដួល | ramduol | pohon | 999999 |
-| 740 | រតនត្រ័យ | rtntray | tiga | 999999 |
-| 741 | រថយន្ត | rthynt | mobil | 999999 |
-| 742 | រិទ្ធិ | retthe | nama | 999999 |
-| 743 | រទេះ | rteah | gerobak | 999999 |
-| 744 | រនង | rnng | panjang | 999999 |
-| 745 | រន្ទេប | rnteb | hitam | 999999 |
-| 746 | រន្ទះ | rntah | petir | 999999 |
-| 747 | រនោច | rnaoch | hari | 999999 |
-| 748 | របៀបណា | rbiebna | bagaimana | 999999 |
-| 749 | រពាក់ | rpaka | kecil | 999999 |
-| 750 | រមាំង | rmaamng | nama | 999999 |
-| 751 | រយាង | ryang | akar | 999999 |
-| 752 | រឹល | រឹល | dekat | 197 |
-| 753 | រលីង | rleing | itu | 999999 |
-| 754 | រលត់ | rlta | mati | 999999 |
-| 755 | រំលូត | ramlout | tulang | 999999 |
-| 756 | រលួយ | រលួយ | tumpul | 192 |
-| 757 | រលួស | rluos | pohon | 999999 |
-| 758 | រស់ | រស់ | pukul | 113 |
-| 759 | រស្សសញ្ញា | rsssnhnha | pendek | 999999 |
-| 760 | រអាដៃ | r'adai | kecil | 999999 |
-| 761 | រាំងភ្នំ | raamngphnam | pohon | 999999 |
-| 762 | រាត្រី | ratrei | malam | 999999 |
-| 763 | រាត្រីសួស្ដី | ratreisuosdei | baik | 999999 |
-| 764 | រាប | រាប | jauh | 198 |
-| 765 | រាប់ | រាប់ | alir | 144 |
-| 766 | រឿងខ្លី | roeangkhlei | pendek | 999999 |
-| 767 | រៀន | rien | belajar | 999999 |
-| 768 | រៀបការហើយឬនៅ | riebkarhaeuyrueunau | kamu | 999999 |
-| 769 | រេញ | renh | pendek | 999999 |
-| 770 | រែក | raek | dua | 999999 |
-| 771 | រោងរាំ | raongraam | malam | 999999 |
-| 772 | រោទ៍ | raot | besar | 999999 |
-| 773 | រោហិត | raohet | darah | 999999 |
-| 774 | រះ | rah | semua | 999999 |
-| 775 | លឺ | leu | kamu | 999999 |
-| 776 | លក់ | lka | menjual | 999999 |
-| 777 | លក្ស្មី | lksmei | siapa | 999999 |
-| 778 | លីងលាជ | leinglach | kecil | 999999 |
-| 779 | លិច | lech | barat | 999999 |
-| 780 | លំចង់ | lamchnga | air | 999999 |
-| 781 | លត | lt | kecil | 999999 |
-| 782 | លត់ភ្លើង | ltaphlaeung | api | 999999 |
-| 783 | លប | lb | ikan | 999999 |
-| 784 | ល្បក់ | lbka | pendek | 999999 |
-| 785 | ល្បឿន | lboean | kecepatan | 999999 |
-| 786 | លំផក | lamphk | putih | 999999 |
-| 787 | លំពង់ | lampnga | pohon | 999999 |
-| 788 | លម៉ើ | lmaeu | pohon | 999999 |
-| 789 | លុយ | loy | air | 999999 |
-| 790 | ល្ហ | ល្ហ | sempit | 34 |
-| 791 | ល្អ | l' | baik | 999999 |
-| 792 | ល្អី | l'ei | kecil | 999999 |
-| 793 | លា | la | berkata | 999999 |
-| 794 | លាង | លាង | ikat | 137 |
-| 795 | លាភ | laph | baik | 999999 |
-| 796 | លាមក | lamk | buruk | 999999 |
-| 797 | លាស់ | lasa | panjang | 999999 |
-| 798 | លាសិនហើយ | lasenhaeuy | melihat | 999999 |
-| 799 | លាហើយ | lahaeuy | melihat | 999999 |
-| 800 | លឿង | loeang | kuning | 999999 |
-| 801 | លឿន | loean | cepat | 999999 |
-| 802 | លេង | លេង | matahari | 147 |
-| 803 | លេណក | lenk | kecil | 999999 |
-| 804 | លែង | laeng | memberi | 999999 |
-| 805 | លោក | លោក | kamu | 2 |
-| 806 | លោកខែ | laokkhae | bulan | 999999 |
-| 807 | លោកតា | laokta | kamu | 999999 |
-| 808 | លោកបង | laokbng | kamu | 999999 |
-| 809 | លោកអ្នក | laok'nk | kamu | 999999 |
-| 810 | លោហិត | laohet | darah | 999999 |
-| 811 | លោហិតាគារ | laohetakar | darah | 999999 |
-| 812 | លោះ | laoah | nama | 999999 |
-| 813 | វុឌ្ឍី | vodthei | nama | 999999 |
-| 814 | វណ្ណា | vnna | nama | 999999 |
-| 815 | វត្ស | vts | tahun | 999999 |
-| 816 | វត្សរ៍ | vtsr | tahun | 999999 |
-| 817 | វធូ | vthou | perempuan | 999999 |
-| 818 | វស្សា | vssa | tahun | 999999 |
-| 819 | វិសាល | vesal | baik | 999999 |
-| 820 | វា | va | dia | 999999 |
-| 821 | វាក | វាក | daging | 63 |
-| 822 | វាយ | វាយ | gali | 118 |
-| 823 | វេជ្ជបណ្ឌិត | vechchbndet | dokter | 999999 |
-| 824 | វេទនា | vetna | buruk | 999999 |
-| 825 | វេរ | ver | memberi | 999999 |
-| 826 | វែង | vaeng | panjang | 999999 |
-| 827 | វៃយរាពណ៍ | vaiyrapn | nama | 999999 |
-| 828 | ស | s | putih | 999999 |
-| 829 | ស៊ី | sei | meminta | 999999 |
-| 830 | សក់ | សក់ | mulut | 76 |
-| 831 | ស័ក | sak | tahun | 999999 |
-| 832 | ស្ករ | skr | gula | 999999 |
-| 833 | សុខ | sokh | bahagia | 999999 |
-| 834 | សិខិន | sekhen | api | 999999 |
-| 835 | សុខសប្បាយជាទេ | sokhsbbaychate | bagaimana | 999999 |
-| 836 | សុខា | sokha | nama | 999999 |
-| 837 | សុគត | sokt | mati | 999999 |
-| 838 | សុគតិ | sokte | baik | 999999 |
-| 839 | ស្គម | ស្គម | istri | 40 |
-| 840 | ស្គាល់ | skala | tahu | 999999 |
-| 841 | សិង | seng | tidur | 999999 |
-| 842 | សឹង | soeng | itu | 999999 |
-| 843 | សង្ក្រាន្ត | sngkrant | bumi | 999999 |
-| 844 | សង្ការី | sngkarei | perempuan | 999999 |
-| 845 | សងខាង | sngkhang | dua | 999999 |
-| 846 | សងគុណ | sngkon | baik | 999999 |
-| 847 | សង្គ្រាមត្រជាក់ | sngkramtrchaka | dingin | 999999 |
-| 848 | សង្គ្រាមលោកលើកទី១ | sngkramlaoklaeuktei1 | saya | 999999 |
-| 849 | សង្ឃ | sngkh | biksu | 999999 |
-| 850 | ស្ងួត | ស្ងួត | kiri | 200 |
-| 851 | សង្វែង | sngvaeng | panjang | 999999 |
-| 852 | ស្ងោរ | sngaor | air | 999999 |
-| 853 | ស្ដី | sdei | pohon | 999999 |
-| 854 | សុដន់ | សុដន់ | gigit | 94 |
-| 855 | ស្ដាប់ | sdaba | mendengar | 999999 |
-| 856 | ស្ដាប់ឮ | sdabalueu | mendengar | 999999 |
-| 857 | ស្ដើង | sdaeung | kecil | 999999 |
-| 858 | ស្ដេចចង់ | sdechchnga | nama | 999999 |
-| 859 | ស្ដោះ | ស្ដោះ | lihat | 101 |
-| 860 | សំណាង | samnang | baik | 999999 |
-| 861 | សំណាងល្អ | samnangl' | baik | 999999 |
-| 862 | សត | st | banyak | 999999 |
-| 863 | សីត | seit | dingin | 999999 |
-| 864 | សត្តាហៈ | sttahak | tujuh | 999999 |
-| 865 | សត្រី | strei | perempuan | 999999 |
-| 866 | សត្វ | stv | hewan | 999999 |
-| 867 | ស្តាំ | staam | kanan | 999999 |
-| 868 | ស្ទូច | stouch | ikan | 999999 |
-| 869 | ស្ទូចត្រី | stouchtrei | ikan | 999999 |
-| 870 | សុទ្ធតែ | sotthtae | semua | 999999 |
-| 871 | សុទ្ធាវាស | sotthavas | hati | 999999 |
-| 872 | សុំទោស | soamtaos | saya | 999999 |
-| 873 | សុធា | sotha | nama | 999999 |
-| 874 | ស៊ុន | son | matahari | 999999 |
-| 875 | ស្ន | sn | ikan | 999999 |
-| 876 | សុនក | sonk | anjing | 999999 |
-| 877 | សន្តិភាព | sntephap | perdamaian | 999999 |
-| 878 | សន្លឹក | snloek | daun | 999999 |
-| 879 | សន្លាង | snlang | putih | 999999 |
-| 880 | ស្នាយុ | snayo | darah | 999999 |
-| 881 | ស្នែង | ស្នែង | telinga | 73 |
-| 882 | សំបក | សំបក | daging | 63 |
-| 883 | ស្បែក | sbaek | kulit | 999999 |
-| 884 | ស្បែកជើង | sbaekchaeung | sepatu | 999999 |
-| 885 | ស្បៃ | sbai | itu | 999999 |
-| 886 | សុផល | sophl | baik | 999999 |
-| 887 | សុផាត | sophat | nama | 999999 |
-| 888 | សព្វ | spv | semua | 999999 |
-| 889 | ស្ពាន | span | jembatan | 999999 |
-| 890 | សុភមង្គល | sophmngkl | baik | 999999 |
-| 891 | សម៉ | sm | hitam | 999999 |
-| 892 | សម្គាល់ | smkala | tahu | 999999 |
-| 893 | សមុទ្រ | smotr | laut | 999999 |
-| 894 | សម្រក | smrk | air | 999999 |
-| 895 | សម្រាក | smrak | istirahat | 999999 |
-| 896 | សម្លាញ់ | smlanha | musuh | 999999 |
-| 897 | សម្លាប់ | smlaba | membunuh | 999999 |
-| 898 | ស្មា | sma | bahu | 999999 |
-| 899 | ស្មៅ | smau | rumput | 999999 |
-| 900 | សុយាត្រា | soyatra | baik | 999999 |
-| 901 | ស្យាម | syam | langit | 999999 |
-| 902 | ស្រី | ស្រី | perempuan | 41 |
-| 903 | ស្រង់ | srnga | ikan | 999999 |
-| 904 | ស្រុង | srong | panjang | 999999 |
-| 905 | ស្រួច | ស្រួច | benar | 196 |
-| 906 | ស្រុត | srot | mati | 999999 |
-| 907 | សុរិយ | sorey | matahari | 999999 |
-| 908 | ស្រល់ | srla | pohon | 999999 |
-| 909 | សរសេរ | srser | menulis | 999999 |
-| 910 | សរសៃ | srsai | darah | 999999 |
-| 911 | ស្រឡាញ់ | srlanha | mencintai | 999999 |
-| 912 | សំរាល | samral | memberi | 999999 |
-| 913 | ស្រាល | sral | ringan | 999999 |
-| 914 | ស្លឹក | sloek | daun | 999999 |
-| 915 | ស្លឹកឈើ | sloekchhaeu | daun | 999999 |
-| 916 | សីលប្រាំ | seilbraam | lima | 999999 |
-| 917 | ស្លាប | ស្លាប | hidung | 75 |
-| 918 | ស្លាប់ | slaba | mati | 999999 |
-| 919 | សុវត្ថិភាព | sovtthephap | baik | 999999 |
-| 920 | ស្វាន | svan | anjing | 999999 |
-| 921 | ស្វាហៈ | svahak | itu | 999999 |
-| 922 | ស្វែងរក | svaengrk | mencari | 999999 |
-| 923 | សួស្ដីឆ្នាំថ្មី | suosdeichhnaamthmei | baru | 999999 |
-| 924 | សុស្ម័ន | sosman | api | 999999 |
-| 925 | សិស្ស | sess | murid | 999999 |
-| 926 | ស្អី | s'ei | apa | 999999 |
-| 927 | ស្អំ | s'am | panas | 999999 |
-| 928 | ស្អុយ | s'oy | buruk | 999999 |
-| 929 | ស្អាត | s'at | bersih | 999999 |
-| 930 | ស្អែក | s'aek | besok | 999999 |
-| 931 | សាច់ | sacha | pohon | 999999 |
-| 932 | សាប់ | saba | sedikit | 999999 |
-| 933 | សាមញ្ញ | samnhnh | sederhana | 999999 |
-| 934 | សាមិនី | samenei | perempuan | 999999 |
-| 935 | សាយណ្ហសួស្តី | saynhsuostei | baik | 999999 |
-| 936 | សារិទ្ធ | saretth | nama | 999999 |
-| 937 | សាលា | sala | sekolah | 999999 |
-| 938 | សាវ | sav | laki-laki | 999999 |
-| 939 | សាវកែ | savkae | tua | 999999 |
-| 940 | សាស្ត្រា | sastra | daun | 999999 |
-| 941 | សាសនា | sasna | agama | 999999 |
-| 942 | សើច | សើច | bau | 105 |
-| 943 | សើម | សើម | kanan | 199 |
-| 944 | សៀវភៅ | sievphau | buku | 999999 |
-| 945 | សេដ្ឋី | sedthei | laki-laki | 999999 |
-| 946 | សេត | set | putih | 999999 |
-| 947 | សេតវិមាន | setveman | putih | 999999 |
-| 948 | សេរីភាព | sereiphap | kebebasan | 999999 |
-| 949 | សេះ | seah | kuda | 999999 |
-| 950 | សែង | saeng | dua | 999999 |
-| 951 | សោយ | saoy | makan | 999999 |
-| 952 | សោយទិវង្គត | saoytevngkt | mati | 999999 |
-| 953 | ហ៊ | h | anjing | 999999 |
-| 954 | ហុច | hoch | tangan | 999999 |
-| 955 | ហិត | ហិត | bunuh | 110 |
-| 956 | ហត្ថ | htth | tangan | 999999 |
-| 957 | ហ្នឹង | hnoeng | ini | 999999 |
-| 958 | ហ្នុង | hnong | itu | 999999 |
-| 959 | ហូប | houb | makan | 999999 |
-| 960 | ហូបបាយ | houbbay | makan | 999999 |
-| 961 | ហិមៈ | hemak | dingin | 999999 |
-| 962 | ហិរិ | here | buruk | 999999 |
-| 963 | ហូរ | ហូរ | bintang | 149 |
-| 964 | ហរិត | hret | hijau | 999999 |
-| 965 | ហ្វីត | hveit | kaki | 999999 |
-| 966 | ហឫទ័យ | hruetay | hati | 999999 |
-| 967 | ហា | ha | lima | 999999 |
-| 968 | ហាក់ដូចជា | hakadouchcha | itu | 999999 |
-| 969 | ហាង | hang | panas | 999999 |
-| 970 | ហើម | ហើម | hujan | 151 |
-| 971 | ហេមន្ត | hemnt | dingin | 999999 |
-| 972 | ហេវ | hev | minum | 999999 |
-| 973 | ហែក | haek | mulut | 999999 |
-| 974 | ហែល | ហែល | duduk ( action | 124 |
-| 975 | ហោច | haoch | kecil | 999999 |
-| 976 | ហោះ | ហោះ | diri | 125 |
-| 977 | ឡង់ | lnga | kecil | 999999 |
-| 978 | ឡុង | long | panjang | 999999 |
-| 979 | ឡុងប៊ិច | longbech | panjang | 999999 |
-| 980 | ឡើយ | laeuy | semua | 999999 |
-| 981 | អី | 'ei | apa | 999999 |
-| 982 | អក្ខិ | 'kkhe | mata | 999999 |
-| 983 | អកុសល | 'kosl | buruk | 999999 |
-| 984 | អគ្គិ | 'kke | api | 999999 |
-| 985 | អគ្គិភ័យ | 'kkephay | api | 999999 |
-| 986 | អគ្និ | 'kne | api | 999999 |
-| 987 | អុង | 'ong | air | 999999 |
-| 988 | អង្គុយ | អង្គុយ | pegang | 129 |
-| 989 | អង្វែង | 'ngvaeng | panjang | 999999 |
-| 990 | អញ | 'nh | saya | 999999 |
-| 991 | អញ្ចឹង | 'nhchoeng | ini | 999999 |
-| 992 | អញ្ចេះ | 'nhcheah | ini | 999999 |
-| 993 | អញ្ចុះ | 'nhchoah | itu | 999999 |
-| 994 | អដ្ឋិ | 'dthe | tulang | 999999 |
-| 995 | អដ្ឋបាន | 'dthban | delapan | 999999 |
-| 996 | អណ្ដែត | អណ្ដែត | bulan | 148 |
-| 997 | អណ្តាត | អណ្តាត | tangan | 83 |
-| 998 | អ៊ីណា | 'eina | di mana | 999999 |
-| 999 | អតីត | 'teit | tua | 999999 |
-| 1000 | អត់អី | 'ta'ei | itu | 999999 |
-| 1001 | អ្នក | 'nk | kamu | 999999 |
-| 1002 | អ្នកចាស់ | 'nkchasa | tua | 999999 |
-| 1003 | អ្នកណា | 'nkna | siapa | 999999 |
-| 1004 | អ្នកនាង | 'nknang | kamu | 999999 |
-| 1005 | អ្នកបង | 'nkbng | kamu | 999999 |
-| 1006 | អនុកលា | 'nokla | kecil | 999999 |
-| 1007 | អនិច្ចធម្ម | 'nechchthmm | mati | 999999 |
-| 1008 | អូនស្រឡាញ់បង | 'ounsrlanhabng | saya | 999999 |
-| 1009 | អំបុក | 'ambok | burung | 999999 |
-| 1010 | អំបិល | 'ambel | garam | 999999 |
-| 1011 | អំពក | 'ampk | kecil | 999999 |
-| 1012 | អ័ព្ទ | 'apt | kabut | 999999 |
-| 1013 | អំពែ | 'ampae | kecil | 999999 |
-| 1014 | អម្ពា | 'mpa | pohon | 999999 |
-| 1015 | អម្ភ័ស | 'mphas | air | 999999 |
-| 1016 | អូរ | 'our | kecil | 999999 |
-| 1017 | អរគុណ | 'rkon | kamu | 999999 |
-| 1018 | អរុណសុវត្ថិ | 'ronsovtthe | baik | 999999 |
-| 1019 | អរុណសួស្តី | 'ronsuostei | baik | 999999 |
-| 1020 | អរិយសច្ចបួន | 'reyschchbuon | empat | 999999 |
-| 1021 | អ្វី | អ្វី | apa | 12 |
-| 1022 | អស្តា | 'sta | delapan | 999999 |
-| 1023 | អំឡុង | 'amlong | panjang | 999999 |
-| 1024 | អាក្រក់ | 'akrka | buruk | 999999 |
-| 1025 | អាត់ | 'ata | kecil | 999999 |
-| 1026 | អាទិត្យ | 'atety | matahari | 999999 |
-| 1027 | អាន | 'an | membaca | 999999 |
-| 1028 | អានរក | 'anrk | kamu | 999999 |
-| 1029 | អានេះ | 'aneah | ini | 999999 |
-| 1030 | អានោះ | 'anaoah | itu | 999999 |
-| 1031 | អាប់ | 'aba | memberi | 999999 |
-| 1032 | អាប៉ោង | 'abaong | mati | 999999 |
-| 1033 | អាពុក | 'apok | ayah | 999999 |
-| 1034 | អាយុវែង | 'ayovaeng | panjang | 999999 |
-| 1035 | អាយ៉ៃ | 'ayai | laki-laki | 999999 |
-| 1036 | អាវ | 'av | baju | 999999 |
-| 1037 | អាវ៉ូកាចេរ | 'avoukacher | pohon | 999999 |
-| 1038 | អាស្រូវ | 'asrouv | buruk | 999999 |
-| 1039 | អាសាឍ | 'asath | delapan | 999999 |
-| 1040 | អាហារ | អាហារ | makanan | 999999 |
-| 1041 | អេក | 'ek | minum | 999999 |
-| 1042 | អែប | 'aeb | baik | 999999 |
-| 1043 | ឥត្ថី | etthei | perempuan | 999999 |
-| 1044 | ឥន្ទុ | ento | bulan | 999999 |
-| 1045 | ឥន្ទនេល | entnel | pohon | 999999 |
-| 1046 | ឥន្ទ្រី | entrei | nama | 999999 |
-| 1047 | ឥរា | era | minum | 999999 |
-| 1048 | ឥសីភេសជ្ជ | eseipheschch | pohon | 999999 |
-| 1049 | ឥឡូវ | elouv | sekarang | 999999 |
-| 1050 | ឧកាស | okas | saya | 999999 |
-| 1051 | ឧជុ | ocho | baik | 999999 |
-| 1052 | ឧណ្ហ | onh | panas | 999999 |
-| 1053 | ឧត្តមបុរស | ottmbors | laki-laki | 999999 |
-| 1054 | ឧត្តមបុរិសៈ | ottmboresak | laki-laki | 999999 |
-| 1055 | ឧទក | otk | air | 999999 |
-| 1056 | ឧបទ្រព | obtrp | buruk | 999999 |
-| 1057 | ឧបោសថ | obaosth | delapan | 999999 |
-| 1058 | ឧភយោរាជ | ophyaorach | siapa | 999999 |
-| 1059 | ឪពុក | aupok | ayah | 999999 |
-| 1060 | ឫក្ស | rueks | nama | 999999 |
-| 1061 | ឫស | rues | akar | 999999 |
-| 1062 | ឫសការេ | rueskare | akar | 999999 |
-| 1063 | ឫសគូប | rueskoub | akar | 999999 |
-| 1064 | ឫសដូង | ruesdoung | akar | 999999 |
-| 1065 | ឬទេ | rueute | tidak | 999999 |
-| 1066 | ឮ | ឮ | tidur | 107 |
-| 1067 | ឯក | aek | satu | 999999 |
-| 1068 | ឯកតោ | aektao | itu | 999999 |
-| 1069 | ឯកា | aeka | satu | 999999 |
-| 1070 | ឯង | aeng | kamu | 999999 |
-| 1071 | ឯងរៀបការហើយឬនៅ | aengriebkarhaeuyrueunau | kamu | 999999 |
-| 1072 | ឯណា | aena | di mana | 999999 |
-| 1073 | ឯនេះ | ឯនេះ | di sini | 9 |
-| 1074 | ឱឃ | aokh | empat | 999999 |
-| 1075 | ឱស្ឋ | aosth | mulut | 999999 |
-| 1076 | ឲ្យ | ឲ្យ | hapus | 133 |
-| 1077 | ឲ្យយោបល់ | aoyyaobla | memberi | 999999 |
+| № | Kata | Frek |
+|---|---|---|
+| 1 | កច | 1 |
+| 2 | កជ | 1 |
+| 3 | កដ | 1 |
+| 4 | កដហ | 1 |
+| 5 | កប | 1 |
+| 6 | ករស | 1 |
+| 7 | ខស | 1 |
+| 8 | ខសម | 1 |
+| 9 | ខអ | 1 |
+| 10 | ខឯងក | 1 |
+| 11 | គច | 1 |
+| 12 | គព | 1 |
+| 13 | គរវត | 1 |
+| 14 | គអ | 1 |
+| 15 | ឃស | 1 |
+| 16 | ងក | 1 |
+| 17 | ងខ | 1 |
+| 18 | ងចង | 1 |
+| 19 | ងថ | 1 |
+| 20 | ងរ | 1 |
+| 21 | ងសម | 1 |
+| 22 | ងសរស | 1 |
+| 23 | ងឡ | 1 |
+| 24 | ងអត | 1 |
+| 25 | ងអស | 1 |
+| 26 | ងៗ | 1 |
+| 27 | ចដ | 1 |
+| 28 | ចទ | 1 |
+| 29 | ចប | 1 |
+| 30 | ចម | 1 |
+| 31 | ចស | 1 |
+| 32 | ចឮ | 1 |
+| 33 | ជនជ | 1 |
+| 34 | ជល | 1 |
+| 35 | ញក | 1 |
+| 36 | ញឆ | 1 |
+| 37 | ញម | 1 |
+| 38 | ដល | 1 |
+| 39 | ណង | 1 |
+| 40 | ណដល | 1 |
+| 41 | ណរ | 1 |
+| 42 | ណស | 1 |
+| 43 | តក | 1 |
+| 44 | តងម | 1 |
+| 45 | តណ | 1 |
+| 46 | តន | 1 |
+| 47 | តម | 1 |
+| 48 | តយ | 1 |
+| 49 | តរជ | 1 |
+| 50 | តវ | 1 |
+| 51 | ថមត | 1 |
+| 52 | ទទ | 1 |
+| 53 | ទអង | 1 |
+| 54 | ធត | 1 |
+| 55 | នកខ | 1 |
+| 56 | នកឃ | 1 |
+| 57 | នកចង | 1 |
+| 58 | នកណ | 1 |
+| 59 | នកទ | 1 |
+| 60 | នកន | 1 |
+| 61 | នកមកព | 1 |
+| 62 | នករស | 1 |
+| 63 | នកសប | 1 |
+| 64 | នកហត | 1 |
+| 65 | នកអស | 1 |
+| 66 | នច | 1 |
+| 67 | នចង | 1 |
+| 68 | នញ | 1 |
+| 69 | នតទ | 1 |
+| 70 | នវចន | 1 |
+| 71 | នឯង | 1 |
+| 72 | នឯងទ | 1 |
+| 73 | បក | 1 |
+| 74 | បងហ | 1 |
+| 75 | បច | 1 |
+| 76 | បឈរឡ | 1 |
+| 77 | បពណ | 1 |
+| 78 | បស | 1 |
+| 79 | ផង | 1 |
+| 80 | ភពល | 1 |
+| 81 | ភអ | 1 |
+| 82 | មកច | 1 |
+| 83 | មកឆ | 1 |
+| 84 | មកញ | 1 |
+| 85 | មកយ | 1 |
+| 86 | មច | 1 |
+| 87 | មញ | 1 |
+| 88 | មដ | 1 |
+| 89 | មធ | 1 |
+| 90 | មម | 1 |
+| 91 | មអរគ | 1 |
+| 92 | យចម | 1 |
+| 93 | យថម | 1 |
+| 94 | យពងទ | 1 |
+| 95 | យមក | 1 |
+| 96 | យយ | 1 |
+| 97 | យស | 1 |
+| 98 | យសម | 1 |
+| 99 | យៗ | 1 |
+| 100 | រជ | 1 |
+| 101 | រធ | 1 |
+| 102 | ររបស | 1 |
+| 103 | រលប | 1 |
+| 104 | រហម | 1 |
+| 105 | រហមន | 1 |
+| 106 | រអ | 1 |
+| 107 | រឱ | 1 |
+| 108 | លឆ | 1 |
+| 109 | លជ | 1 |
+| 110 | លញ | 1 |
+| 111 | លណ | 1 |
+| 112 | លប | 1 |
+| 113 | លបរ | 1 |
+| 114 | លម | 1 |
+| 115 | លវ | 1 |
+| 116 | លហ | 1 |
+| 117 | លអ | 1 |
+| 118 | វណ | 1 |
+| 119 | វទ | 1 |
+| 120 | វវ | 1 |
+| 121 | វអ | 1 |
+| 122 | វឲ | 1 |
+| 123 | សកម | 1 |
+| 124 | សដ | 1 |
+| 125 | សទ | 1 |
+| 126 | សហ | 1 |
+| 127 | ហស | 1 |
+| 128 | អណ | 1 |
+| 129 | អន | 1 |
+| 130 | អប | 1 |
+| 131 | អភ | 1 |
+| 132 | អរ | 1 |
+| 133 | ឬទ | 1 |
+| 134 | ឮចម | 1 |
+| 135 | ឮឯង | 1 |
+| 136 | ឯង | 1 |
+| 137 | ឯងគ | 1 |
+| 138 | ឯងចង | 1 |
+| 139 | ឯងទ | 1 |
+| 140 | ឯងន | 1 |
+| 141 | ឯងប | 1 |
+| 142 | ឲ | 1 |
+| 143 | ៗ | 1 |
+| 144 | កខ | 2 |
+| 145 | កញ | 2 |
+| 146 | កត | 2 |
+| 147 | កព | 2 |
+| 148 | ករបស | 2 |
+| 149 | ខប | 2 |
+| 150 | ខភ | 2 |
+| 151 | គន | 2 |
+| 152 | ងច | 2 |
+| 153 | ងពណ | 2 |
+| 154 | ងភ | 2 |
+| 155 | ងមកវ | 2 |
+| 156 | ងរក | 2 |
+| 157 | ងរកឆ | 2 |
+| 158 | ងរត | 2 |
+| 159 | ងស | 2 |
+| 160 | ចក | 2 |
+| 161 | ចត | 2 |
+| 162 | ញល | 2 |
+| 163 | ដប | 2 |
+| 164 | តឆ | 2 |
+| 165 | តជ | 2 |
+| 166 | តផ | 2 |
+| 167 | តព | 2 |
+| 168 | ថល | 2 |
+| 169 | ទប | 2 |
+| 170 | ទរ | 2 |
+| 171 | ទល | 2 |
+| 172 | ទស | 2 |
+| 173 | នកច | 2 |
+| 174 | នកជ | 2 |
+| 175 | នកយ | 2 |
+| 176 | នកស | 2 |
+| 177 | នគ | 2 |
+| 178 | នដ | 2 |
+| 179 | នយល | 2 |
+| 180 | បគ | 2 |
+| 181 | បងស | 2 |
+| 182 | បញ | 2 |
+| 183 | បប | 2 |
+| 184 | ពម | 2 |
+| 185 | មណ | 2 |
+| 186 | មត | 2 |
+| 187 | មរត | 2 |
+| 188 | យច | 2 |
+| 189 | យឆ | 2 |
+| 190 | យជ | 2 |
+| 191 | យដ | 2 |
+| 192 | យធ | 2 |
+| 193 | យប | 2 |
+| 194 | រន | 2 |
+| 195 | រយ | 2 |
+| 196 | រឡ | 2 |
+| 197 | រឲ | 2 |
+| 198 | លក | 2 |
+| 199 | លគ | 2 |
+| 200 | លទ | 2 |
+| 201 | លល | 2 |
+| 202 | លឯងច | 2 |
+| 203 | វអត | 2 |
+| 204 | សណ | 2 |
+| 205 | សធ | 2 |
+| 206 | អង | 2 |
+| 207 | អបអរស | 2 |
+| 208 | អស | 2 |
+| 209 | ឮអ | 2 |
+| 210 | ឯងក | 2 |
+| 211 | ៗន | 2 |
+| 212 | កគ | 3 |
+| 213 | កល | 3 |
+| 214 | ងគ | 3 |
+| 215 | ងត | 3 |
+| 216 | ងព | 3 |
+| 217 | ងហ | 3 |
+| 218 | ងអ | 3 |
+| 219 | ញទ | 3 |
+| 220 | នកក | 3 |
+| 221 | នកប | 3 |
+| 222 | នកម | 3 |
+| 223 | នឆ | 3 |
+| 224 | នណ | 3 |
+| 225 | នន | 3 |
+| 226 | នហ | 3 |
+| 227 | បល | 3 |
+| 228 | ពស | 3 |
+| 229 | មក | 3 |
+| 230 | មឈ | 3 |
+| 231 | យណ | 3 |
+| 232 | យថ | 3 |
+| 233 | យហ | 3 |
+| 234 | យអត | 3 |
+| 235 | រកឆ | 3 |
+| 236 | រទ | 3 |
+| 237 | រសរស | 3 |
+| 238 | លរ | 3 |
+| 239 | អគ | 3 |
+| 240 | អញ | 3 |
+| 241 | កឈ | 4 |
+| 242 | ករ | 4 |
+| 243 | ខសប | 4 |
+| 244 | ងធ | 4 |
+| 245 | ងន | 4 |
+| 246 | ងល | 4 |
+| 247 | ចធ | 4 |
+| 248 | តទ | 4 |
+| 249 | ថម | 4 |
+| 250 | នធ | 4 |
+| 251 | នព | 4 |
+| 252 | នយ | 4 |
+| 253 | នល | 4 |
+| 254 | មន | 4 |
+| 255 | យន | 4 |
+| 256 | យម | 4 |
+| 257 | រង | 4 |
+| 258 | រដ | 4 |
+| 259 | របស | 4 |
+| 260 | លខ | 4 |
+| 261 | វប | 4 |
+| 262 | សត | 4 |
+| 263 | អរគ | 4 |
+| 264 | ឱ | 4 |
+| 265 | កទ | 5 |
+| 266 | កន | 5 |
+| 267 | កម | 5 |
+| 268 | គមន | 5 |
+| 269 | ឃ | 5 |
+| 270 | ងណ | 5 |
+| 271 | ងទ | 5 |
+| 272 | ចជ | 5 |
+| 273 | ឈប | 5 |
+| 274 | នប | 5 |
+| 275 | នអត | 5 |
+| 276 | បម | 5 |
+| 277 | មស | 5 |
+| 278 | យរ | 5 |
+| 279 | យអ | 5 |
+| 280 | ងដ | 6 |
+| 281 | ងប | 6 |
+| 282 | បង | 6 |
+| 283 | យល | 6 |
+| 284 | វស | 6 |
+| 285 | ហត | 6 |
+| 286 | ងម | 7 |
+| 287 | ឆ | 7 |
+| 288 | ធ | 7 |
+| 289 | នជ | 7 |
+| 290 | នស | 7 |
+| 291 | រម | 7 |
+| 292 | វក | 7 |
+| 293 | សប | 7 |
+| 294 | រស | 8 |
+| 295 | វភ | 8 |
+| 296 | នម | 9 |
+| 297 | នអ | 9 |
+| 298 | យខ | 9 |
+| 299 | រល | 9 |
+| 300 | ឡ | 10 |
+| 301 | រត | 11 |
+| 302 | នទ | 12 |
+| 303 | បន | 12 |
+| 304 | ផ | 12 |
+| 305 | ចង | 13 |
+| 306 | ថ | 13 |
+| 307 | លច | 13 |
+| 308 | ភ | 14 |
+| 309 | យទ | 15 |
+| 310 | នក | 17 |
+| 311 | ឈ | 18 |
+| 312 | ណ | 20 |
+| 313 | អត | 22 |
+| 314 | ដ | 37 |
+| 315 | ជ | 38 |
+| 316 | ហ | 39 |
+| 317 | ព | 40 |
+| 318 | គ | 45 |
+| 319 | ង | 48 |
+| 320 | យ | 60 |
+| 321 | វាក | 63 |
+| 322 | ច | 67 |
+| 323 | វ | 70 |
+| 324 | ល | 82 |
+| 325 | ទ | 83 |
+| 326 | រ | 83 |
+| 327 | អណ្តាត | 83 |
+| 328 | ប | 87 |
+| 329 | ក | 96 |
+| 330 | ចង្អោរ | 102 |
+| 331 | អ | 113 |
+| 332 | ស | 128 |
+| 333 | ខ | 132 |
+| 334 | ម | 134 |
+| 335 | ន | 147 |
+| 336 | ញ | 148 |
+| 337 | ត | 174 |
+| 338 | ក្តៅ | 185 |
+| 339 | ក.ជ.ភ.ខ. | 999999 |
+| 340 | កក | 999999 |
+| 341 | កកកុញ | 999999 |
+| 342 | កករ | 999999 |
+| 343 | កកាយ | 999999 |
+| 344 | កកិត | 999999 |
+| 345 | កកិល | 999999 |
+| 346 | កកេរ | 999999 |
+| 347 | កកេះ | 999999 |
+| 348 | កក់ក្ដៅ | 999999 |
+| 349 | កក្កដា | 999999 |
+| 350 | កខុប | 999999 |
+| 351 | កខ្វក់ | 999999 |
+| 352 | កង | 999999 |
+| 353 | កងកម្លាំង | 999999 |
+| 354 | កងកម្លាំងប្រដាប់អាវុធ | 999999 |
+| 355 | កងដាក់ក្នុងស្បូន | 999999 |
+| 356 | កងទ័ព | 999999 |
+| 357 | កងទ័ពជើងទឹក | 999999 |
+| 358 | កងទ័ពជើងអាកាស | 999999 |
+| 359 | កងពន្លត់អគ្គីភ័យ | 999999 |
+| 360 | កងពល | 999999 |
+| 361 | កងពលតូច | 999999 |
+| 362 | កងពលធំ | 999999 |
+| 363 | កងយោធពល | 999999 |
+| 364 | កងវរសេនាធំ | 999999 |
+| 365 | កងអនុសេនាធំ | 999999 |
+| 366 | កង់បេរ៉ា | 999999 |
+| 367 | កង់ស៊ែរ | 999999 |
+| 368 | កង់ហ្គូរូ | 999999 |
+| 369 | កង្កែប | 999999 |
+| 370 | កង្ខា | 999999 |
+| 371 | កង្ខើញ | 999999 |
+| 372 | កង្ខើញដៃចូលដាល់ | 999999 |
+| 373 | កង្វល់ | 999999 |
+| 374 | កង្វិន | 999999 |
+| 375 | កង្វះ | 999999 |
+| 376 | កង្ហារ | 999999 |
+| 377 | កង្ហិច | 999999 |
+| 378 | កង្ហែន | 999999 |
+| 379 | កច្ចជាតិ | 999999 |
+| 380 | កជើង | 999999 |
+| 381 | កញ្ចក់ | 999999 |
+| 382 | កញ្ចប់ | 999999 |
+| 383 | កញ្ចាស់ | 999999 |
+| 384 | កញ្ចុកបត្តសត្វ | 999999 |
+| 385 | កញ្ចុំ | 999999 |
+| 386 | កញ្ចុះ | 999999 |
+| 387 | កញ្ចែ | 999999 |
+| 388 | កញ្ឆា | 999999 |
+| 389 | កញ្ឆែត | 999999 |
+| 390 | កញ្ជនជៃ | 999999 |
+| 391 | កញ្ជួ | 999999 |
+| 392 | កញ្ជើ | 999999 |
+| 393 | កញ្ជែះ | 999999 |
+| 394 | កញ្ជះ | 999999 |
+| 395 | កញ្ជ្រឹល | 999999 |
+| 396 | កញ្ជ្រួច | 999999 |
+| 397 | កញ្ជ្រោង | 999999 |
+| 398 | កញ្ញា | 999999 |
+| 399 | កដិពន្ធ | 999999 |
+| 400 | កដិពន្ធនាឡិកា | 999999 |
+| 401 | កដៃ | 999999 |
+| 402 | កដ្ឋមណ្ឌូ | 999999 |
+| 403 | កណិការ | 999999 |
+| 404 | កណ្ដក | 999999 |
+| 405 | កណ្ដកសញ្ញា | 999999 |
+| 406 | កណ្ដាប់ | 999999 |
+| 407 | កណ្ដាប់ដៃ | 999999 |
+| 408 | កណ្ដាល | 999999 |
+| 409 | កណ្ដាស់ | 999999 |
+| 410 | កណ្ដឹង | 999999 |
+| 411 | កណ្ដុរ | 999999 |
+| 412 | កណ្ដុរប្រែង | 999999 |
+| 413 | កណ្ដុរសំពៅ | 999999 |
+| 414 | កណ្ដុរស្រូវ | 999999 |
+| 415 | កណ្ដូប | 999999 |
+| 416 | កណ្ដូបសេះ | 999999 |
+| 417 | កណ្ដួយ | 999999 |
+| 418 | កណ្ដៀង | 999999 |
+| 419 | កណ្ដៀត | 999999 |
+| 420 | កណ្ដៀតក្អម | 999999 |
+| 421 | កណ្ដៀរ | 999999 |
+| 422 | កណ្ដៀវ | 999999 |
+| 423 | កណ្ដោល | 999999 |
+| 424 | កណ្ឌ | 999999 |
+| 425 | កណ្តាល | 999999 |
+| 426 | កតញ្ញុតា | 999999 |
+| 427 | កតវេទី | 999999 |
+| 428 | កតិកា | 999999 |
+| 429 | កតិកាសញ្ញា | 999999 |
+| 430 | កត់ហេតុ | 999999 |
+| 431 | កត្តា | 999999 |
+| 432 | កត្តិក | 999999 |
+| 433 | កថា | 999999 |
+| 434 | កថាភាគ | 999999 |
+| 435 | កថិន | 999999 |
+| 436 | កនិដ្ឋ | 999999 |
+| 437 | កនិដ្ឋា | 999999 |
+| 438 | កន្តាំង | 999999 |
+| 439 | កន្ត្រង | 999999 |
+| 440 | កន្ត្រៃ | 999999 |
+| 441 | កន្ថឹក | 999999 |
+| 442 | កន្ទក់ | 999999 |
+| 443 | កន្ទប | 999999 |
+| 444 | កន្ទល់ | 999999 |
+| 445 | កន្ទាលត្រអាក | 999999 |
+| 446 | កន្ទុយ | 999999 |
+| 447 | កន្ទុំរុយ | 999999 |
+| 448 | កន្ទួត | 999999 |
+| 449 | កន្ទេល | 999999 |
+| 450 | កន្ទោង | 999999 |
+| 451 | កន្ទោងត្រង | 999999 |
+| 452 | កន្ធរ | 999999 |
+| 453 | កន្ធាយ | 999999 |
+| 454 | កន្យា | 999999 |
+| 455 | កន្លង | 999999 |
+| 456 | កន្លងទៅ | 999999 |
+| 457 | កន្លងមក | 999999 |
+| 458 | កន្លាត | 999999 |
+| 459 | កន្លាស់ | 999999 |
+| 460 | កន្លុក | 999999 |
+| 461 | កន្លេង | 999999 |
+| 462 | កន្លែង | 999999 |
+| 463 | កន្លែងហាត់ប្រាណ | 999999 |
+| 464 | កន្លោង | 999999 |
+| 465 | កន្លះ | 999999 |
+| 466 | កន្សែង | 999999 |
+| 467 | កន្សែងដៃ | 999999 |
+| 468 | កន្សោម | 999999 |
+| 469 | កន្សោមកិរិយា | 999999 |
+| 470 | កន្សោមពាក្យ | 999999 |
+| 471 | កប៉ាល់ | 999999 |
+| 472 | កប៉ាល់ចម្បាំង | 999999 |
+| 473 | កប៉ាល់ចម្លង | 999999 |
+| 474 | កប៉ាល់ហោះ | 999999 |
+| 475 | កប៉ាល់ហោះប្រតិកម្ម | 999999 |
+| 476 | កប៉ៅ | 999999 |
+| 477 | កប៌ូរ | 999999 |
+| 478 | កប្បាស | 999999 |
+| 479 | កព្ចុំា | 999999 |
+| 480 | កមល | 999999 |
+| 481 | កម្ចី | 999999 |
+| 482 | កម្ជិល | 999999 |
+| 483 | កម្ញី | 999999 |
+| 484 | កម្ពស់ | 999999 |
+| 485 | កម្ពុជ | 999999 |
+| 486 | កម្ពុជរដ្ឋ | 999999 |
+| 487 | កម្ពុជា | 999999 |
+| 488 | កម្ពុជាក្រោម | 999999 |
+| 489 | កម្ពុជាប្រជាធិបតេយ្យ | 999999 |
+| 490 | កម្ពោជិក | 999999 |
+| 491 | កម្ម | 999999 |
+| 492 | កម្មករ | 999999 |
+| 493 | កម្មករនាវា | 999999 |
+| 494 | កម្មករអណ្ដូងរ៉ែ | 999999 |
+| 495 | កម្មករអណ្តូងរ៉ែ | 999999 |
+| 496 | កម្មការិនី | 999999 |
+| 497 | កម្មដ្ឋាន | 999999 |
+| 498 | កម្មន្ត | 999999 |
+| 499 | កម្មន្តសាល | 999999 |
+| 500 | កម្មបទ | 999999 |
+| 501 | កម្មវិធី | 999999 |
+| 502 | កម្មវិធីទូរទស្សន៍ | 999999 |
+| 503 | កម្មវិធីរុករកបណ្ដាញ | 999999 |
+| 504 | កម្មសិទ្ធិ | 999999 |
+| 505 | កម្មាធិការ | 999999 |
+| 506 | កម្រង | 999999 |
+| 507 | កម្រៃ | 999999 |
+| 508 | កម្រោល | 999999 |
+| 509 | កម្លាំង | 999999 |
+| 510 | កម្លាំងទ័ព | 999999 |
+| 511 | កម្សាន្ត | 999999 |
+| 512 | ករណី | 999999 |
+| 513 | ករណីយកិច្ច | 999999 |
+| 514 | ករុណា | 999999 |
+| 515 | កលហ | 999999 |
+| 516 | កលហៈ | 999999 |
+| 517 | កលាប | 999999 |
+| 518 | កលាបនិយម | 999999 |
+| 519 | កលិយុគ | 999999 |
+| 520 | កល្យាណ | 999999 |
+| 521 | កវកាប្យ | 999999 |
+| 522 | កវី | 999999 |
+| 523 | កវែង | 999999 |
+| 524 | កសាង | 999999 |
+| 525 | កសិកម្ម | 999999 |
+| 526 | កសិករ | 999999 |
+| 527 | កសិដ្ឋាន | 999999 |
+| 528 | កសិណ | 999999 |
+| 529 | កសិណសាក្សី | 999999 |
+| 530 | កស្បូន | 999999 |
+| 531 | កស្រូវ | 999999 |
+| 532 | កា | 999999 |
+| 533 | កាក | 999999 |
+| 534 | កាកបាទ | 999999 |
+| 535 | កាង | 999999 |
+| 536 | កាច | 999999 |
+| 537 | កាចកោង | 999999 |
+| 538 | កាចុង | 999999 |
+| 539 | កាញ់ | 999999 |
+| 540 | កាដុងជី | 999999 |
+| 541 | កាដូ | 999999 |
+| 542 | កាដូលីញ៉ូម | 999999 |
+| 543 | កាណាដា | 999999 |
+| 544 | កាណុង | 999999 |
+| 545 | កាណូត | 999999 |
+| 546 | កាណូតយន្ត | 999999 |
+| 547 | កាណ៌ | 999999 |
+| 548 | កាត | 999999 |
+| 549 | កាតព្វកិច្ច | 999999 |
+| 550 | កាតា | 999999 |
+| 551 | កាតាក | 999999 |
+| 552 | កាតាំង | 999999 |
+| 553 | កាតឹប | 999999 |
+| 554 | កាតូត | 999999 |
+| 555 | កាតូលិក | 999999 |
+| 556 | កាតែត | 999999 |
+| 557 | កាត់បន្ថយ | 999999 |
+| 558 | កាត់ម្យូម | 999999 |
+| 559 | កាន់ | 999999 |
+| 560 | កាន់កាប់ | 999999 |
+| 561 | កាន់តែ | 999999 |
+| 562 | កាន់សាស់ | 999999 |
+| 563 | កាប | 999999 |
+| 564 | កាបូន | 999999 |
+| 565 | កាបូនអ៊ីដ្រាត | 999999 |
+| 566 | កាបូប | 999999 |
+| 567 | កាបូបយួរ | 999999 |
+| 568 | កាបូបលុយ | 999999 |
+| 569 | កាបូអ៊ីដ្រាត | 999999 |
+| 570 | កាប៊ុល | 999999 |
+| 571 | កាប់វែរ | 999999 |
+| 572 | កាប៌ាស | 999999 |
+| 573 | កាពិ | 999999 |
+| 574 | កាព្យ | 999999 |
+| 575 | កាម | 999999 |
+| 576 | កាមគុណ | 999999 |
+| 577 | កាមធាតុ | 999999 |
+| 578 | កាមសុខ | 999999 |
+| 579 | កាមីញ៉ុង | 999999 |
+| 580 | កាមេរូន | 999999 |
+| 581 | កាមេរ៉ា | 999999 |
+| 582 | កាយ | 999999 |
+| 583 | កាយវិការ | 999999 |
+| 584 | កាយ៉ាក់ | 999999 |
+| 585 | ការ | 999999 |
+| 586 | ការកែ | 999999 |
+| 587 | ការកែទំរង់ | 999999 |
+| 588 | ការកំណត់ | 999999 |
+| 589 | ការក្បត់ | 999999 |
+| 590 | ការក្រ | 999999 |
+| 591 | ការក្រវែល | 999999 |
+| 592 | ការខិតខំ | 999999 |
+| 593 | ការខ្លាច | 999999 |
+| 594 | ការគក់ច្របាច់ | 999999 |
+| 595 | ការគុត | 999999 |
+| 596 | ការគួរ | 999999 |
+| 597 | ការគោរព | 999999 |
+| 598 | ការគំរាមកំហែង | 999999 |
+| 599 | ការឃាត | 999999 |
+| 600 | ការឃោសនា | 999999 |
+| 601 | ការងារ | 999999 |
+| 602 | ការចង់ | 999999 |
+| 603 | ការចម្លងសំឡេង | 999999 |
+| 604 | ការចរចា | 999999 |
+| 605 | ការចរចាសន្តិភាព | 999999 |
+| 606 | ការចាញ់ | 999999 |
+| 607 | ការចាប់ដៃ | 999999 |
+| 608 | ការចាប់ផ្ដើម | 999999 |
+| 609 | ការចាប់អារម្មណ៍ | 999999 |
+| 610 | ការចំណាំ | 999999 |
+| 611 | ការឆ្លើយតប | 999999 |
+| 612 | ការជក់បារី | 999999 |
+| 613 | ការជូនដំណឹង | 999999 |
+| 614 | ការឈឺចាប់ | 999999 |
+| 615 | ការឈ្នះ | 999999 |
+| 616 | ការឈ្លានពាន | 999999 |
+| 617 | ការដង្ហែក្បួន | 999999 |
+| 618 | ការដាច់រយះ | 999999 |
+| 619 | ការដឹកជញ្ជូនសាធារណៈ | 999999 |
+| 620 | ការដើរផ្សងព្រេង | 999999 |
+| 621 | ការដេញថ្លៃ | 999999 |
+| 622 | ការណដ្ឋាន | 999999 |
+| 623 | ការណ៍ | 999999 |
+| 624 | ការតាយ | 999999 |
+| 625 | ការតុង | 999999 |
+| 626 | ការត្រួតត្រា | 999999 |
+| 627 | ការទទួលខុសត្រូវ | 999999 |
+| 628 | ការទាក់ទង | 999999 |
+| 629 | ការទាមទារ | 999999 |
+| 630 | ការទូត | 999999 |
+| 631 | ការធានា | 999999 |
+| 632 | ការធ្វើចំណាកស្រុក | 999999 |
+| 633 | ការធ្វើបាប | 999999 |
+| 634 | ការនាំចូល | 999999 |
+| 635 | ការនាំចេញ | 999999 |
+| 636 | ការនិរទេស | 999999 |
+| 637 | ការនេសាទ | 999999 |
+| 638 | ការន្ត | 999999 |
+| 639 | ការបកប្រែ | 999999 |
+| 640 | ការបកសំឡេង | 999999 |
+| 641 | ការបញ្ចុះ | 999999 |
+| 642 | ការបញ្ចុះតម្លៃ | 999999 |
+| 643 | ការបញ្ចុះថ្លៃ | 999999 |
+| 644 | ការបញ្ចេញសំឡេង | 999999 |
+| 645 | ការបដិវត្តន៍ | 999999 |
+| 646 | ការបរបាញ់ | 999999 |
+| 647 | ការបាក់ឆ្អឹង | 999999 |
+| 648 | ការបោន | 999999 |
+| 649 | ការបោះឆ្នោត | 999999 |
+| 650 | ការបំពុល | 999999 |
+| 651 | ការប៉ុនប៉ង | 999999 |
+| 652 | ការប្រកាស | 999999 |
+| 653 | ការប្រឌិត | 999999 |
+| 654 | ការប្រហារ | 999999 |
+| 655 | ការប្រាក់ | 999999 |
+| 656 | ការប្រើប្រាស់ | 999999 |
+| 657 | ការប្រែ | 999999 |
+| 658 | ការផ្គត់ផ្គង់ | 999999 |
+| 659 | ការផ្ដល់ជូន | 999999 |
+| 660 | ការផ្តល់ជូន | 999999 |
+| 661 | ការផ្ទុះ | 999999 |
+| 662 | ការផ្លាស់ប្ដូរ | 999999 |
+| 663 | ការផ្សងព្រេង | 999999 |
+| 664 | ការផ្សាយ | 999999 |
+| 665 | ការផ្សាយពាណិជ្ជកម្ម | 999999 |
+| 666 | ការផ្អាកសង្គ្រាម | 999999 |
+| 667 | ការពន្យល់ | 999999 |
+| 668 | ការពាក្យសម្ងាត់ | 999999 |
+| 669 | ការពារ | 999999 |
+| 670 | ការពិត | 999999 |
+| 671 | ការពិនិត្យ | 999999 |
+| 672 | ការពិសោធន៍ | 999999 |
+| 673 | ការព្យាករណ៍អាកាសធាតុ | 999999 |
+| 674 | ការព្យាយាម | 999999 |
+| 675 | ការភ្នាល់ | 999999 |
+| 676 | ការមួល | 999999 |
+| 677 | ការយល់ | 999999 |
+| 678 | ការយល់ព្រម | 999999 |
+| 679 | ការយល់សប្តិ | 999999 |
+| 680 | ការរត់ប្រណាំង | 999999 |
+| 681 | ការរលាក់ដៃ | 999999 |
+| 682 | ការរលូតកូន | 999999 |
+| 683 | ការរឹតត្បិត | 999999 |
+| 684 | ការរួមភេទ | 999999 |
+| 685 | ការរៀបការ | 999999 |
+| 686 | ការរំលាយអាហារ | 999999 |
+| 687 | ការរំលោភ | 999999 |
+| 688 | ការរ៉ាប់រង | 999999 |
+| 689 | ការលក់ | 999999 |
+| 690 | ការលបចូលលួច | 999999 |
+| 691 | ការលាឈប់ | 999999 |
+| 692 | ការលុកលុយ | 999999 |
+| 693 | ការលេង | 999999 |
+| 694 | ការលែងលះ | 999999 |
+| 695 | ការវិវត្តន៍ | 999999 |
+| 696 | ការវះកាត់ | 999999 |
+| 697 | ការសង្ស័យ | 999999 |
+| 698 | ការសមសែម | 999999 |
+| 699 | ការសម្ងាត់ | 999999 |
+| 700 | ការសម្រេចចិត្ត | 999999 |
+| 701 | ការសរសេរ | 999999 |
+| 702 | ការសរសេរអក្សរផ្ចង់ | 999999 |
+| 703 | ការសារភាព | 999999 |
+| 704 | ការសិក្សា | 999999 |
+| 705 | ការសុំទោស | 999999 |
+| 706 | ការស៊ើបអង្កេត | 999999 |
+| 707 | ការស្ទូចត្រី | 999999 |
+| 708 | ការស្នេហា | 999999 |
+| 709 | ការស្នេហាជាតិ | 999999 |
+| 710 | ការហែល | 999999 |
+| 711 | ការហែលទឹក | 999999 |
+| 712 | ការហោះហើរ | 999999 |
+| 713 | ការអាម៉ាស់ | 999999 |
+| 714 | ការអាម៉ាស់មុខ | 999999 |
+| 715 | ការអុក | 999999 |
+| 716 | ការឱបរឹត | 999999 |
+| 717 | ការឲ្យយោបល់ | 999999 |
+| 718 | ការាត់ | 999999 |
+| 719 | ការិនី | 999999 |
+| 720 | ការិយកម្ម | 999999 |
+| 721 | ការិយកិច្ច | 999999 |
+| 722 | ការិយាធិបតេយ្យ | 999999 |
+| 723 | ការិយាល័យ | 999999 |
+| 724 | ការុង | 999999 |
+| 725 | ការ៉ុត | 999999 |
+| 726 | ការ៉ូលីណាខាងជើង | 999999 |
+| 727 | ការ៉េ | 999999 |
+| 728 | ការ៉េម | 999999 |
+| 729 | កាល | 999999 |
+| 730 | កាលកិរិយា | 999999 |
+| 731 | កាលណា | 999999 |
+| 732 | កាលបរិច្ឆេត | 999999 |
+| 733 | កាលបរិច្ឆេទ | 999999 |
+| 734 | កាលប្បវត្តិវិទ្យា | 999999 |
+| 735 | កាលប្រវត្តិ | 999999 |
+| 736 | កាលពី | 999999 |
+| 737 | កាលពីព្រេងនាយ | 999999 |
+| 738 | កាលវិភាគ | 999999 |
+| 739 | កាលីហ្វ័រញ៉ា | 999999 |
+| 740 | កាលៈទេសៈ | 999999 |
+| 741 | កាល់ស្យូម | 999999 |
+| 742 | កាល្យូម | 999999 |
+| 743 | កាវ | 999999 |
+| 744 | កាវស | 999999 |
+| 745 | កាសស្ដាប់ត្រចៀក | 999999 |
+| 746 | កាសិត | 999999 |
+| 747 | កាសែត | 999999 |
+| 748 | កាស៊ីណូ | 999999 |
+| 749 | កាហែ | 999999 |
+| 750 | កាហ្វេ | 999999 |
+| 751 | កាហ្វេដោះគោទឹកកក | 999999 |
+| 752 | កាហ្វេទឹកកក | 999999 |
+| 753 | កាហ្វេទឹកដោះគោទឹកកក | 999999 |
+| 754 | កាហ្វេអ៊ីន | 999999 |
+| 755 | កាហ្សាក់ | 999999 |
+| 756 | កាហ្សាក់ស្ថាន | 999999 |
+| 757 | កាហ្សេបេ | 999999 |
+| 758 | កាឡាក់ស៊ី | 999999 |
+| 759 | កាឡូរី | 999999 |
+| 760 | កាឡេដូស្កុប | 999999 |
+| 761 | កាំជណ្ដើរ | 999999 |
+| 762 | កាំជ្រួច | 999999 |
+| 763 | កាំបិត | 999999 |
+| 764 | កាំបិតកោរ | 999999 |
+| 765 | កាំបិតប៉័ងតោ | 999999 |
+| 766 | កាំបិតស្នៀត | 999999 |
+| 767 | កាំភ្លើង | 999999 |
+| 768 | កាំភ្លើងខ្លី | 999999 |
+| 769 | កាំភ្លើងដៃ | 999999 |
+| 770 | កាំភ្លើងធំ | 999999 |
+| 771 | កាំភ្លើងមេរៀម | 999999 |
+| 772 | កាំភ្លើងយន្ត | 999999 |
+| 773 | កាំភ្លើងវែង | 999999 |
+| 774 | កាំភ្លើងស្វ័យប្រវត្តិ | 999999 |
+| 775 | កាំរស្មី | 999999 |
+| 776 | កាំរស្មី x | 999999 |
+| 777 | កាំរស្មីអ៊ិច | 999999 |
+| 778 | កិច្ច | 999999 |
+| 779 | កិច្ចការ | 999999 |
+| 780 | កិច្ចប្រជុំ | 999999 |
+| 781 | កិច្ចប្រឹងប្រែង | 999999 |
+| 782 | កិច្ចពិភាក្សា | 999999 |
+| 783 | កិច្ចព្រមព្រៀង | 999999 |
+| 784 | កិច្ចសង្គ្រោះ | 999999 |
+| 785 | កិច្ចសន្យា | 999999 |
+| 786 | កិត្តិ | 999999 |
+| 787 | កិត្តិគុណ | 999999 |
+| 788 | កិត្តិនាម | 999999 |
+| 789 | កិត្តិយស | 999999 |
+| 790 | កិត្យានុភាព | 999999 |
+| 791 | កិនស្រូវ | 999999 |
+| 792 | កិរិយា | 999999 |
+| 793 | កិរិយាវិសេសន៍ | 999999 |
+| 794 | កិរិយាសព្ទ | 999999 |
+| 795 | កិរ្តិ៍ | 999999 |
+| 796 | កិលេស | 999999 |
+| 797 | កីឡដ្ឋាន | 999999 |
+| 798 | កីឡា | 999999 |
+| 799 | កីឡាករ | 999999 |
+| 800 | កីឡាដ្ឋាន | 999999 |
+| 801 | កីឡាបាល់ទាត់ | 999999 |
+| 802 | កីឡាបាល់ទះ | 999999 |
+| 803 | កីឡាអូឡាំពិក | 999999 |
+| 804 | កឹះ | 999999 |
+| 805 | កុងតាក់ | 999999 |
+| 806 | កុងទ័រ | 999999 |
+| 807 | កុងស៊ុល | 999999 |
+| 808 | កុងហ្គោ | 999999 |
+| 809 | កុងអាន | 999999 |
+| 810 | កុង្សីយ៍ | 999999 |
+| 811 | កុដធារិកា | 999999 |
+| 812 | កុណ្ឌល | 999999 |
+| 813 | កុនខោវប៊យ | 999999 |
+| 814 | កុបកម្ម | 999999 |
+| 815 | កុបករ | 999999 |
+| 816 | កុមារ | 999999 |
+| 817 | កុមារភាព | 999999 |
+| 818 | កុម្ពណ្ឌ | 999999 |
+| 819 | កុម្ភការ | 999999 |
+| 820 | កុម្ភៈ | 999999 |
+| 821 | កុម្មុយនិស្ត | 999999 |
+| 822 | កុម្មុយនិស្តនិយម | 999999 |
+| 823 | កុម្ម៉ង់ | 999999 |
+| 824 | កុលវគ្គ | 999999 |
+| 825 | កុលសម័្ពន្ធ | 999999 |
+| 826 | កុសល | 999999 |
+| 827 | កុហក | 999999 |
+| 828 | កុំដេកចាំស្លាប់ កុំអង្គុយចាំមាន | 999999 |
+| 829 | កុំព្យូទ័រ | 999999 |
+| 830 | កុំព្យូទ័រយួរដៃ | 999999 |
+| 831 | កូកា-កូឡា | 999999 |
+| 832 | កូដកម្ម | 999999 |
+| 833 | កូតង់សង់ | 999999 |
+| 834 | កូតឌីវ័រ | 999999 |
+| 835 | កូតា | 999999 |
+| 836 | កូនកណ្ដុរ | 999999 |
+| 837 | កូនកំលោះ | 999999 |
+| 838 | កូនក្រមុំ | 999999 |
+| 839 | កូនខ្ចី | 999999 |
+| 840 | កូនង៉ា | 999999 |
+| 841 | កូនង៉ែត | 999999 |
+| 842 | កូនចៅ | 999999 |
+| 843 | កូនឆ្កែ | 999999 |
+| 844 | កូនឆ្មា | 999999 |
+| 845 | កូនប្រុស | 999999 |
+| 846 | កូនសិស្ស | 999999 |
+| 847 | កូនសោ | 999999 |
+| 848 | កូនស្រី | 999999 |
+| 849 | កូនហ៊ុន | 999999 |
+| 850 | កូប៉ិនហាក | 999999 |
+| 851 | កូម័រ | 999999 |
+| 852 | កូយ | 999999 |
+| 853 | កូរ៉ាន | 999999 |
+| 854 | កូរ៉េ | 999999 |
+| 855 | កូរ៉េខាងជើង | 999999 |
+| 856 | កូរ៉េខាងត្បូង | 999999 |
+| 857 | កូលេស្តេរ៉ុល | 999999 |
+| 858 | កូវីដ-១៩ | 999999 |
+| 859 | កូវ៉ាឡង់ | 999999 |
+| 860 | កូសាំងស៊ីន | 999999 |
+| 861 | កូសូវ៉ូ | 999999 |
+| 862 | កូសេកង់ | 999999 |
+| 863 | កូស៊ីនុស | 999999 |
+| 864 | កូស្តារីកា | 999999 |
+| 865 | កូឡាឡាំពួរ | 999999 |
+| 866 | កូឡុំ | 999999 |
+| 867 | កូឡុំបូ | 999999 |
+| 868 | កូឡូរ៉ាដូ | 999999 |
+| 869 | កូអង់ស៊ីម | 999999 |
+| 870 | កើ | 999999 |
+| 871 | កើត | 999999 |
+| 872 | កើតក្តី | 999999 |
+| 873 | កើតមាន | 999999 |
+| 874 | កើតឡើង | 999999 |
+| 875 | កើន | 999999 |
+| 876 | កៀង | 999999 |
+| 877 | កៀច | 999999 |
+| 878 | កៀប | 999999 |
+| 879 | កៀស | 999999 |
+| 880 | កៀហ្ស៊ីស៊ីស្ថាន | 999999 |
+| 881 | កេង | 999999 |
+| 882 | កេតុ | 999999 |
+| 883 | កេនតាក់គី | 999999 |
+| 884 | កេនយ៉ា | 999999 |
+| 885 | កេបិច | 999999 |
+| 886 | កេរ៉ាទីន | 999999 |
+| 887 | កេរ្តិ៍ | 999999 |
+| 888 | កេស | 999999 |
+| 889 | កេសនា | 999999 |
+| 890 | កេសរ | 999999 |
+| 891 | កេះ | 999999 |
+| 892 | កែ | 999999 |
+| 893 | កែង | 999999 |
+| 894 | កែងកោង | 999999 |
+| 895 | កែងដៃ | 999999 |
+| 896 | កែច្នៃ | 999999 |
+| 897 | កែទំរង់ | 999999 |
+| 898 | កែប | 999999 |
+| 899 | កែភេទ | 999999 |
+| 900 | កែម | 999999 |
+| 901 | កែលវិន | 999999 |
+| 902 | កែវ | 999999 |
+| 903 | កែវឆ្លុះ | 999999 |
+| 904 | កែវពង្រីក | 999999 |
+| 905 | កែវយឹត | 999999 |
+| 906 | កែវស្ទង់កំដៅ | 999999 |
+| 907 | កែស | 999999 |
+| 908 | កែះ | 999999 |
+| 909 | កៃ | 999999 |
+| 910 | កៃរ៉ូ | 999999 |
+| 911 | កៃឡាត់ | 999999 |
+| 912 | កោង | 999999 |
+| 913 | កោងកាង | 999999 |
+| 914 | កោដិ | 999999 |
+| 915 | កោដ្ឋ | 999999 |
+| 916 | កោណ | 999999 |
+| 917 | កោណន្ត | 999999 |
+| 918 | កោន | 999999 |
+| 919 | កោមល | 999999 |
+| 920 | កោរ | 999999 |
+| 921 | កោរីល | 999999 |
+| 922 | កោស | 999999 |
+| 923 | កោសិកា | 999999 |
+| 924 | កោះ | 999999 |
+| 925 | កោះកុង | 999999 |
+| 926 | កោះត្រល់ | 999999 |
+| 927 | កោះត្រឡាច | 999999 |
+| 928 | កោះព្រីនអេដវឺដ | 999999 |
+| 929 | កៅទណ្ឌ | 999999 |
+| 930 | កៅយក់ | 999999 |
+| 931 | កៅសិប | 999999 |
+| 932 | កៅស៊ូ | 999999 |
+| 933 | កៅឡា | 999999 |
+| 934 | កៅឡាក់ | 999999 |
+| 935 | កៅអី | 999999 |
+| 936 | កៅអីសាឡុង | 999999 |
+| 937 | កំចាត់ | 999999 |
+| 938 | កំជាប់ | 999999 |
+| 939 | កំញម | 999999 |
+| 940 | កំញាន | 999999 |
+| 941 | កំញើញ | 999999 |
+| 942 | កំដរ | 999999 |
+| 943 | កំដៅ | 999999 |
+| 944 | កំណ | 999999 |
+| 945 | កំណក | 999999 |
+| 946 | កំណត់ | 999999 |
+| 947 | កំណប់ | 999999 |
+| 948 | កំណាច | 999999 |
+| 949 | កំណាញ់ | 999999 |
+| 950 | កំណាត់ | 999999 |
+| 951 | កំណាន់ | 999999 |
+| 952 | កំណាព្យ | 999999 |
+| 953 | កំណាយ | 999999 |
+| 954 | កំណារ | 999999 |
+| 955 | កំណើត | 999999 |
+| 956 | កំណើន | 999999 |
+| 957 | កំណៀច | 999999 |
+| 958 | កំណែ | 999999 |
+| 959 | កំណោង | 999999 |
+| 960 | កំទេច | 999999 |
+| 961 | កំទេចភ្លើង | 999999 |
+| 962 | កំបត់ | 999999 |
+| 963 | កំបាក់ | 999999 |
+| 964 | កំបាំង | 999999 |
+| 965 | កំបុតត្បូង | 999999 |
+| 966 | កំបោរ | 999999 |
+| 967 | កំបោរថ្ម | 999999 |
+| 968 | កំប៉ង់ | 999999 |
+| 969 | កំប្រុក | 999999 |
+| 970 | កំប្រោង | 999999 |
+| 971 | កំប្រោងយួរ | 999999 |
+| 972 | កំប្លែង | 999999 |
+| 973 | កំប្លោក | 999999 |
+| 974 | កំផើម | 999999 |
+| 975 | កំពង់ | 999999 |
+| 976 | កំពង់ចាម | 999999 |
+| 977 | កំពង់ឆ្នាំង | 999999 |
+| 978 | កំពង់ធំ | 999999 |
+| 979 | កំពង់ផែ | 999999 |
+| 980 | កំពង់ស្ពឺ | 999999 |
+| 981 | កំពត | 999999 |
+| 982 | កំពប់ | 999999 |
+| 983 | កំពស់ | 999999 |
+| 984 | កំពីងដូង | 999999 |
+| 985 | កំពីងពួយ | 999999 |
+| 986 | កំពុក | 999999 |
+| 987 | កំពុងតែ | 999999 |
+| 988 | កំពូល | 999999 |
+| 989 | កំពែង | 999999 |
+| 990 | កំព្រា | 999999 |
+| 991 | កំព្រឹស | 999999 |
+| 992 | កំភរ | 999999 |
+| 993 | កំភូត | 999999 |
+| 994 | កំភួន | 999999 |
+| 995 | កំភួនជើង | 999999 |
+| 996 | កំភេម | 999999 |
+| 997 | កំភ្លាញ | 999999 |
+| 998 | កំភ្លឹង | 999999 |
+| 999 | កំរង | 999999 |
+| 1000 | កំរងកោះ | 999999 |
+| 1001 | កំរប | 999999 |
+| 1002 | កំរាល | 999999 |
+| 1003 | កំរាលគ្រែដេក | 999999 |
+| 1004 | កំរាលតុ | 999999 |
+| 1005 | កំរាលពូក | 999999 |
+| 1006 | កំរាស់ | 999999 |
+| 1007 | កំរៀម | 999999 |
+| 1008 | កំរេប | 999999 |
+| 1009 | កំរោល | 999999 |
+| 1010 | កំលាំង | 999999 |
+| 1011 | កំលោះ | 999999 |
+| 1012 | កំលៅ | 999999 |
+| 1013 | កំសាក | 999999 |
+| 1014 | កំសាន្ត | 999999 |
+| 1015 | កំសៀវ | 999999 |
+| 1016 | កំហាត់ | 999999 |
+| 1017 | កំហិត | 999999 |
+| 1018 | កំហឹង | 999999 |
+| 1019 | កំហុស | 999999 |
+| 1020 | កំហូច | 999999 |
+| 1021 | កំហែង | 999999 |
+| 1022 | កំអួត | 999999 |
+| 1023 | កំអែល | 999999 |
+| 1024 | ក៏ដោយ | 999999 |
+| 1025 | ក៏ប៉ុន្តែ | 999999 |
+| 1026 | ក្ងាន | 999999 |
+| 1027 | ក្ងោក | 999999 |
+| 1028 | ក្ដក់ | 999999 |
+| 1029 | ក្ដាត | 999999 |
+| 1030 | ក្ដាន់ | 999999 |
+| 1031 | ក្ដាប់ | 999999 |
+| 1032 | ក្ដាម | 999999 |
+| 1033 | ក្ដារ | 999999 |
+| 1034 | ក្ដារខៀន | 999999 |
+| 1035 | ក្ដារខៀនស | 999999 |
+| 1036 | ក្ដារចុច | 999999 |
+| 1037 | ក្ដារឈើត្រង់ | 999999 |
+| 1038 | ក្ដារបិទប្រកាស | 999999 |
+| 1039 | ក្ដារប្រកាស | 999999 |
+| 1040 | ក្ដាំងងា | 999999 |
+| 1041 | ក្ដិច | 999999 |
+| 1042 | ក្ដិត | 999999 |
+| 1043 | ក្ដិតឡាន | 999999 |
+| 1044 | ក្ដោង | 999999 |
+| 1045 | ក្តារ | 999999 |
+| 1046 | ក្តារបន្ទះ | 999999 |
+| 1047 | ក្តីសង្ឃឹម | 999999 |
+| 1048 | ក្តុក | 999999 |
+| 1049 | ក្ទម្ព | 999999 |
+| 1050 | ក្នាញ់ | 999999 |
+| 1051 | ក្នាត់ | 999999 |
+| 1052 | ក្នុង | 999999 |
+| 1053 | ក្នុងចំណោម | 999999 |
+| 1054 | ក្នុងនាម | 999999 |
+| 1055 | ក្នុងពេល | 999999 |
+| 1056 | ក្នុងពេលដែល | 999999 |
+| 1057 | ក្នុងស្រុក | 999999 |
+| 1058 | ក្បាច់ | 999999 |
+| 1059 | ក្បាច់គុនដំបងវែង | 999999 |
+| 1060 | ក្បាច់គុនបូរាណ | 999999 |
+| 1061 | ក្បាលពោះ | 999999 |
+| 1062 | ក្បាលម៉ាស៊ីនទឹក | 999999 |
+| 1063 | ក្បាំងមុខ | 999999 |
+| 1064 | ក្បាំងឡាន | 999999 |
+| 1065 | ក្បូន | 999999 |
+| 1066 | ក្បួនហែ | 999999 |
+| 1067 | ក្បឿង | 999999 |
+| 1068 | ក្បៀស | 999999 |
+| 1069 | ក្បៀសក្រោម | 999999 |
+| 1070 | ក្បៀសឆ្លងពាក្យ | 999999 |
+| 1071 | ក្បែរ | 999999 |
+| 1072 | ក្មួយ | 999999 |
+| 1073 | ក្មេក | 999999 |
+| 1074 | ក្មេង | 999999 |
+| 1075 | ក្មេងកំព្រា | 999999 |
+| 1076 | ក្មេងប្រុស | 999999 |
+| 1077 | ក្មេងស្រី | 999999 |
+| 1078 | ក្មេងៗ | 999999 |
+| 1079 | ក្រក | 999999 |
+| 1080 | ក្រខុប | 999999 |
+| 1081 | ក្រខ្វក់ | 999999 |
+| 1082 | ក្រខ្សត់ | 999999 |
+| 1083 | ក្រចក | 999999 |
+| 1084 | ក្រចកដៃ | 999999 |
+| 1085 | ក្រចាប់ | 999999 |
+| 1086 | ក្រចាប់ដី | 999999 |
+| 1087 | ក្រចាស | 999999 |
+| 1088 | ក្រចើល | 999999 |
+| 1089 | ក្រចេះ | 999999 |
+| 1090 | ក្រចៅ | 999999 |
+| 1091 | ក្រញរ | 999999 |
+| 1092 | ក្រញាញ់ | 999999 |
+| 1093 | ក្រញាំ | 999999 |
+| 1094 | ក្រញី | 999999 |
+| 1095 | ក្រញូង | 999999 |
+| 1096 | ក្រញូស | 999999 |
+| 1097 | ក្រដាស | 999999 |
+| 1098 | ក្រដាសខ្សាច់ | 999999 |
+| 1099 | ក្រដាសជូតដៃ | 999999 |
+| 1100 | ក្រដាសបង្គន់ | 999999 |
+| 1101 | ក្រណាត់ | 999999 |
+| 1102 | ក្របខ័ណ្ឌ | 999999 |
+| 1103 | ក្របូប | 999999 |
+| 1104 | ក្រពុល | 999999 |
+| 1105 | ក្រពើ | 999999 |
+| 1106 | ក្រពេញ | 999999 |
+| 1107 | ក្រពះ | 999999 |
+| 1108 | ក្រម | 999999 |
+| 1109 | ក្រមរ | 999999 |
+| 1110 | ក្រមា | 999999 |
+| 1111 | ក្រមារ | 999999 |
+| 1112 | ក្រមុំចាស់ | 999999 |
+| 1113 | ក្រមួន | 999999 |
+| 1114 | ក្រមួនឃ្មុំ | 999999 |
+| 1115 | ក្រមួនមាត់ | 999999 |
+| 1116 | ក្រលៀន | 999999 |
+| 1117 | ក្រវង់ | 999999 |
+| 1118 | ក្រវាញ | 999999 |
+| 1119 | ក្រវាត់ | 999999 |
+| 1120 | ក្រវាត់ក | 999999 |
+| 1121 | ក្រវិល | 999999 |
+| 1122 | ក្រវិលត្រចៀក | 999999 |
+| 1123 | ក្រវែល | 999999 |
+| 1124 | ក្រសាន | 999999 |
+| 1125 | ក្រសារ | 999999 |
+| 1126 | ក្រសាំង | 999999 |
+| 1127 | ក្រសាំងទាប | 999999 |
+| 1128 | ក្រសួង | 999999 |
+| 1129 | ក្រស្នា | 999999 |
+| 1130 | ក្រហម | 999999 |
+| 1131 | ក្រឡាញ់ | 999999 |
+| 1132 | ក្រឡាន | 999999 |
+| 1133 | ក្រឡាប់ | 999999 |
+| 1134 | ក្រឡាស់ | 999999 |
+| 1135 | ក្រឡាហោម | 999999 |
+| 1136 | ក្រឡុក | 999999 |
+| 1137 | ក្រឡេច | 999999 |
+| 1138 | ក្រអូប | 999999 |
+| 1139 | ក្រាក់ | 999999 |
+| 1140 | ក្រាប | 999999 |
+| 1141 | ក្រាម | 999999 |
+| 1142 | ក្រាមទាល់ | 999999 |
+| 1143 | ក្រាមរមាស | 999999 |
+| 1144 | ក្រាវាត់ | 999999 |
+| 1145 | ក្រាហ្វ | 999999 |
+| 1146 | ក្រាហ្វិក | 999999 |
+| 1147 | ក្រាំង | 999999 |
+| 1148 | ក្រិកបុរាណ | 999999 |
+| 1149 | ក្រិច | 999999 |
+| 1150 | ក្រីក្រ | 999999 |
+| 1151 | ក្រឹត្យ | 999999 |
+| 1152 | ក្រុកៗ | 999999 |
+| 1153 | ក្រុងកែប | 999999 |
+| 1154 | ក្រុងក្រៅ | 999999 |
+| 1155 | ក្រុងប៉ៃលិន | 999999 |
+| 1156 | ក្រុមចម្រៀង | 999999 |
+| 1157 | ក្រុមឈាម | 999999 |
+| 1158 | ក្រុមទាហាន | 999999 |
+| 1159 | ក្រុមទាហានពេជ្ឈឃាដ | 999999 |
+| 1160 | ក្រុមប្រឹក្សា | 999999 |
+| 1161 | ក្រុមហ៊ុន | 999999 |
+| 1162 | ក្រុមហ៊ុនអាកាសចរ | 999999 |
+| 1163 | ក្រុមហ៊ុនអាកាសចរណ៍ | 999999 |
+| 1164 | ក្រូចឃ្វិច | 999999 |
+| 1165 | ក្រូចឆ្មារ | 999999 |
+| 1166 | ក្រូចថ្លុង | 999999 |
+| 1167 | ក្រូចសើច | 999999 |
+| 1168 | ក្រូម៉ាទីន | 999999 |
+| 1169 | ក្រូម៉ូសូម | 999999 |
+| 1170 | ក្រូអាស៊ី | 999999 |
+| 1171 | ក្រើន | 999999 |
+| 1172 | ក្រៀប | 999999 |
+| 1173 | ក្រៀល | 999999 |
+| 1174 | ក្រេម | 999999 |
+| 1175 | ក្រែង | 999999 |
+| 1176 | ក្រែម | 999999 |
+| 1177 | ក្រែមលាបមាត់ | 999999 |
+| 1178 | ក្រៃ | 999999 |
+| 1179 | ក្រៃលែង | 999999 |
+| 1180 | ក្រោក | 999999 |
+| 1181 | ក្រោធ | 999999 |
+| 1182 | ក្រោម | 999999 |
+| 1183 | ក្រោយ | 999999 |
+| 1184 | ក្រោយមក | 999999 |
+| 1185 | ក្រោះ | 999999 |
+| 1186 | ក្រៅ | 999999 |
+| 1187 | ក្រៅក្រុង | 999999 |
+| 1188 | ក្រៅពី | 999999 |
+| 1189 | ក្លង | 999999 |
+| 1190 | ក្លន | 999999 |
+| 1191 | ក្លរ | 999999 |
+| 1192 | ក្លា | 999999 |
+| 1193 | ក្លាយ | 999999 |
+| 1194 | ក្លាវ | 999999 |
+| 1195 | ក្លាស់ | 999999 |
+| 1196 | ក្លាហាន | 999999 |
+| 1197 | ក្លាំពូ | 999999 |
+| 1198 | ក្លឹប | 999999 |
+| 1199 | ក្លឹស | 999999 |
+| 1200 | ក្លើ | 999999 |
+| 1201 | ក្លៀក | 999999 |
+| 1202 | ក្លែង | 999999 |
+| 1203 | ក្លែងក្លាយ | 999999 |
+| 1204 | ក្លែម | 999999 |
+| 1205 | ក្វាតេម៉ាឡា | 999999 |
+| 1206 | ក្សត្រ | 999999 |
+| 1207 | ក្សត្រិយានី | 999999 |
+| 1208 | ក្សត្រិយ៍ | 999999 |
+| 1209 | ក្សេត្រ | 999999 |
+| 1210 | ក្សេត្រវិទ | 999999 |
+| 1211 | ក្សេត្រវិទ្យា | 999999 |
+| 1212 | ក្សេម | 999999 |
+| 1213 | ក្ស័យ | 999999 |
+| 1214 | ក្អក | 999999 |
+| 1215 | ក្អម | 999999 |
+| 1216 | ក្អាត់ | 999999 |
+| 1217 | ក្អេក | 999999 |
+| 1218 | ក្អែ | 999999 |
+| 1219 | ក្អែក | 999999 |
+| 1220 | ក្អែប | 999999 |
+| 1221 | ខក | 999999 |
+| 1222 | ខខិត | 999999 |
+| 1223 | ខណៈ | 999999 |
+| 1224 | ខណ្ឌ | 999999 |
+| 1225 | ខណ្ឌប័ណ្ណ | 999999 |
+| 1226 | ខត្តិវង្ស | 999999 |
+| 1227 | ខន | 999999 |
+| 1228 | ខនិជ | 999999 |
+| 1229 | ខន្តី | 999999 |
+| 1230 | ខន្ធ | 999999 |
+| 1231 | ខម | 999999 |
+| 1232 | ខមាទោស | 999999 |
+| 1233 | ខាក | 999999 |
+| 1234 | ខាង | 999999 |
+| 1235 | ខាងកើត | 999999 |
+| 1236 | ខាងក្រោយ | 999999 |
+| 1237 | ខាងក្រៅ | 999999 |
+| 1238 | ខាងជើង | 999999 |
+| 1239 | ខាងត្បូង | 999999 |
+| 1240 | ខាងមុខ | 999999 |
+| 1241 | ខាងលិច | 999999 |
+| 1242 | ខាងលើ | 999999 |
+| 1243 | ខាត | 999999 |
+| 1244 | ខាត់ណា | 999999 |
+| 1245 | ខាទុំ | 999999 |
+| 1246 | ខាន | 999999 |
+| 1247 | ខាន់ស្លាក់ | 999999 |
+| 1248 | ខាប់ | 999999 |
+| 1249 | ខាយ | 999999 |
+| 1250 | ខារ | 999999 |
+| 1251 | ខារ៉ាអូខេ | 999999 |
+| 1252 | ខាល | 999999 |
+| 1253 | ខាវ | 999999 |
+| 1254 | ខាំ | 999999 |
+| 1255 | ខិត | 999999 |
+| 1256 | ខិតខំ | 999999 |
+| 1257 | ខិត្តប័ណ្ណ | 999999 |
+| 1258 | ខិត្តវិទ្យា | 999999 |
+| 1259 | ខឹង | 999999 |
+| 1260 | ខឹមខាត់ | 999999 |
+| 1261 | ខុង ជឺ | 999999 |
+| 1262 | ខុងជឺ | 999999 |
+| 1263 | ខុនណាង | 999999 |
+| 1264 | ខុននិចធីខិត | 999999 |
+| 1265 | ខុសចិត្តគេ | 999999 |
+| 1266 | ខុសច្បាប់ | 999999 |
+| 1267 | ខុសត្រូវ | 999999 |
+| 1268 | ខូគី | 999999 |
+| 1269 | ខូច | 999999 |
+| 1270 | ខូវប៊ | 999999 |
+| 1271 | ខួរ | 999999 |
+| 1272 | ខួរក្បាល | 999999 |
+| 1273 | ខួរឆ្អឹង | 999999 |
+| 1274 | ខៀន | 999999 |
+| 1275 | ខៀវ | 999999 |
+| 1276 | ខេត្ត | 999999 |
+| 1277 | ខេមរ | 999999 |
+| 1278 | ខេមរភូមិន្ទ | 999999 |
+| 1279 | ខេមររដ្ឋ | 999999 |
+| 1280 | ខេមរៈ | 999999 |
+| 1281 | ខែ | 999999 |
+| 1282 | ខែក | 999999 |
+| 1283 | ខែង | 999999 |
+| 1284 | ខែល | 999999 |
+| 1285 | ខែសុរិយគតិ | 999999 |
+| 1286 | ខោ | 999999 |
+| 1287 | ខោខូវ | 999999 |
+| 1288 | ខោខូវប៊ | 999999 |
+| 1289 | ខោខោវប៊យ | 999999 |
+| 1290 | ខោទ្រនាប់ | 999999 |
+| 1291 | ខោល | 999999 |
+| 1292 | ខោវប៊យ | 999999 |
+| 1293 | ខោអាវ | 999999 |
+| 1294 | ខោអាវទ្រនាប់ | 999999 |
+| 1295 | ខោអាវបារាំង | 999999 |
+| 1296 | ខះ | 999999 |
+| 1297 | ខះខំ | 999999 |
+| 1298 | ខ្ចប់ | 999999 |
+| 1299 | ខ្ចាត់ | 999999 |
+| 1300 | ខ្ចាយ | 999999 |
+| 1301 | ខ្ចោះ | 999999 |
+| 1302 | ខ្ចៅ | 999999 |
+| 1303 | ខ្ចៅឈ្មោល | 999999 |
+| 1304 | ខ្ចៅញី | 999999 |
+| 1305 | ខ្ជាក់ | 999999 |
+| 1306 | ខ្ជាប់ | 999999 |
+| 1307 | ខ្ជាប់ខ្ជួន | 999999 |
+| 1308 | ខ្ជាយ | 999999 |
+| 1309 | ខ្ជិល | 999999 |
+| 1310 | ខ្ជះខ្ជាយ | 999999 |
+| 1311 | ខ្ញម | 999999 |
+| 1312 | ខ្ញាក | 999999 |
+| 1313 | ខ្ញាល់ | 999999 |
+| 1314 | ខ្ញាំ | 999999 |
+| 1315 | ខ្ញី | 999999 |
+| 1316 | ខ្ញុំជាខ្មែរ | 999999 |
+| 1317 | ខ្ញុំឈ្មោះ | 999999 |
+| 1318 | ខ្ញុំនៅលីវ | 999999 |
+| 1319 | ខ្ញុំបាទ | 999999 |
+| 1320 | ខ្ញុំព្រះករុណា | 999999 |
+| 1321 | ខ្ញុំព្រះអង្គ | 999999 |
+| 1322 | ខ្ញុំមិនចេះនិយាយភាសាខ្មែរទេ | 999999 |
+| 1323 | ខ្ញុំមិនចេះនិយាយភាសាអង់គ្លេស | 999999 |
+| 1324 | ខ្ញុំមិនយល់ទេ | 999999 |
+| 1325 | ខ្ញុំម្ចាស់ | 999999 |
+| 1326 | ខ្ញែរ | 999999 |
+| 1327 | ខ្ញែរសមុទ្រ | 999999 |
+| 1328 | ខ្ទង់ | 999999 |
+| 1329 | ខ្ទប | 999999 |
+| 1330 | ខ្ទម | 999999 |
+| 1331 | ខ្ទាស់ | 999999 |
+| 1332 | ខ្ទិះ | 999999 |
+| 1333 | ខ្ទឹមខ្យល់ | 999999 |
+| 1334 | ខ្ទឹមបារាំង | 999999 |
+| 1335 | ខ្ទឹមស | 999999 |
+| 1336 | ខ្ទុតដី | 999999 |
+| 1337 | ខ្ទុះតម្រងនោម | 999999 |
+| 1338 | ខ្ទួយ | 999999 |
+| 1339 | ខ្ទើយ | 999999 |
+| 1340 | ខ្ទេច | 999999 |
+| 1341 | ខ្នង | 999999 |
+| 1342 | ខ្នល់ខ្នើយ | 999999 |
+| 1343 | ខ្នាត | 999999 |
+| 1344 | ខ្នាយ | 999999 |
+| 1345 | ខ្នារ | 999999 |
+| 1346 | ខ្នុរ | 999999 |
+| 1347 | ខ្នួច | 999999 |
+| 1348 | ខ្នើត | 999999 |
+| 1349 | ខ្នើយ | 999999 |
+| 1350 | ខ្នើយកែប | 999999 |
+| 1351 | ខ្នែង | 999999 |
+| 1352 | ខ្នែងពោះវៀន | 999999 |
+| 1353 | ខ្នោះ | 999999 |
+| 1354 | ខ្នោះដៃ | 999999 |
+| 1355 | ខ្ពង់ | 999999 |
+| 1356 | ខ្ពង់មេឃ | 999999 |
+| 1357 | ខ្ពស់ | 999999 |
+| 1358 | ខ្ពុរ | 999999 |
+| 1359 | ខ្ពើម | 999999 |
+| 1360 | ខ្មង | 999999 |
+| 1361 | ខ្មាស | 999999 |
+| 1362 | ខ្មាំង | 999999 |
+| 1363 | ខ្មុល | 999999 |
+| 1364 | ខ្មូត | 999999 |
+| 1365 | ខ្មួញ | 999999 |
+| 1366 | ខ្មួរ | 999999 |
+| 1367 | ខ្មេរ | 999999 |
+| 1368 | ខ្មេះ | 999999 |
+| 1369 | ខ្មែរ | 999999 |
+| 1370 | ខ្មែរក្រហម | 999999 |
+| 1371 | ខ្មែរក្រោម | 999999 |
+| 1372 | ខ្មែរលើ | 999999 |
+| 1373 | ខ្មែរូបនីយកម្ម | 999999 |
+| 1374 | ខ្មោច | 999999 |
+| 1375 | ខ្មោចអាប | 999999 |
+| 1376 | ខ្មៅ | 999999 |
+| 1377 | ខ្មៅដៃ | 999999 |
+| 1378 | ខ្យង | 999999 |
+| 1379 | ខ្យងក្ដក់ | 999999 |
+| 1380 | ខ្យល់ | 999999 |
+| 1381 | ខ្យល់ផាយ | 999999 |
+| 1382 | ខ្យល់ព្យុះ | 999999 |
+| 1383 | ខ្លងខែក | 999999 |
+| 1384 | ខ្លា | 999999 |
+| 1385 | ខ្លាឃ្មុំ | 999999 |
+| 1386 | ខ្លាឃ្មុំទឹកកក | 999999 |
+| 1387 | ខ្លាឃ្មុំផេនដា | 999999 |
+| 1388 | ខ្លាឃ្លោក | 999999 |
+| 1389 | ខ្លាច | 999999 |
+| 1390 | ខ្លាញ់ | 999999 |
+| 1391 | ខ្លាញ់ជ្រូក | 999999 |
+| 1392 | ខ្លាញ់ទឹកដោះ | 999999 |
+| 1393 | ខ្លាធំ | 999999 |
+| 1394 | ខ្លាំង | 999999 |
+| 1395 | ខ្លី | 999999 |
+| 1396 | ខ្លឹម | 999999 |
+| 1397 | ខ្លុយ | 999999 |
+| 1398 | ខ្លូត | 999999 |
+| 1399 | ខ្លួន | 999999 |
+| 1400 | ខ្លួនឯង | 999999 |
+| 1401 | ខ្លែង | 999999 |
+| 1402 | ខ្លែងគង់ | 999999 |
+| 1403 | ខ្លែងឆាបលឿងក្រមៅ | 999999 |
+| 1404 | ខ្លែងព្នង | 999999 |
+| 1405 | ខ្លោង | 999999 |
+| 1406 | ខ្លៅ | 999999 |
+| 1407 | ខ្លះ | 999999 |
+| 1408 | ខ្វង់ | 999999 |
+| 1409 | ខ្វល់ | 999999 |
+| 1410 | ខ្វាក់ | 999999 |
+| 1411 | ខ្វាង | 999999 |
+| 1412 | ខ្វាន់ | 999999 |
+| 1413 | ខ្វាម | 999999 |
+| 1414 | ខ្វិត | 999999 |
+| 1415 | ខ្វិន | 999999 |
+| 1416 | ខ្វៀរ | 999999 |
+| 1417 | ខ្វែក | 999999 |
+| 1418 | ខ្វែង | 999999 |
+| 1419 | ខ្វែងយោបល់ | 999999 |
+| 1420 | ខ្វែវ | 999999 |
+| 1421 | ខ្វះ | 999999 |
+| 1422 | ខ្សត់ | 999999 |
+| 1423 | ខ្សាច់ | 999999 |
+| 1424 | ខ្សាច់នារ | 999999 |
+| 1425 | ខ្សុយ | 999999 |
+| 1426 | ខ្សៀ | 999999 |
+| 1427 | ខ្សៀវ | 999999 |
+| 1428 | ខ្សែ | 999999 |
+| 1429 | ខ្សែក | 999999 |
+| 1430 | ខ្សែក្រវាត់ | 999999 |
+| 1431 | ខ្សែដៃ | 999999 |
+| 1432 | ខ្សែបង្ហៀរ | 999999 |
+| 1433 | ខ្សែភ្លើង | 999999 |
+| 1434 | ខ្សែរូត | 999999 |
+| 1435 | ខ្សែលួស | 999999 |
+| 1436 | ខ្សែលួសធំ | 999999 |
+| 1437 | ខ្សែសន្ទូច | 999999 |
+| 1438 | ខ្សែស្បែក | 999999 |
+| 1439 | ខ្សែស្បែកជើង | 999999 |
+| 1440 | ខ្សែស្ពាយ | 999999 |
+| 1441 | ខ្សែអាត់ | 999999 |
+| 1442 | ខ្សោយ | 999999 |
+| 1443 | គ.ជ.ប. | 999999 |
+| 1444 | គ.ប.ក. | 999999 |
+| 1445 | គ.ស. | 999999 |
+| 1446 | គក់ | 999999 |
+| 1447 | គក់ច្របាច់ | 999999 |
+| 1448 | គគីរ | 999999 |
+| 1449 | គគ្រាត | 999999 |
+| 1450 | គគ្រីតគគ្រូស | 999999 |
+| 1451 | គង | 999999 |
+| 1452 | គងវង់ | 999999 |
+| 1453 | គង់មាន | 999999 |
+| 1454 | គង់វង្ស | 999999 |
+| 1455 | គង្គ | 999999 |
+| 1456 | គង្គា | 999999 |
+| 1457 | គង្វាល | 999999 |
+| 1458 | គជ | 999999 |
+| 1459 | គជ់ខ្យង | 999999 |
+| 1460 | គណ | 999999 |
+| 1461 | គណនា | 999999 |
+| 1462 | គណនី | 999999 |
+| 1463 | គណនីយដ្ឋាន | 999999 |
+| 1464 | គណនេយ្យ | 999999 |
+| 1465 | គណនេយ្យករ | 999999 |
+| 1466 | គណបក្ស | 999999 |
+| 1467 | គណបក្សប្រឆាំង | 999999 |
+| 1468 | គណិត | 999999 |
+| 1469 | គណិតចរ | 999999 |
+| 1470 | គណិតវិទ្យា | 999999 |
+| 1471 | គណិតសាស្ត្រ | 999999 |
+| 1472 | គណៈ | 999999 |
+| 1473 | គណៈកម្មការ | 999999 |
+| 1474 | គណៈកម្មាធិការ | 999999 |
+| 1475 | គណៈបេសកកម្ម | 999999 |
+| 1476 | គណៈប្រតិភូ | 999999 |
+| 1477 | គណៈប្រធាន | 999999 |
+| 1478 | គណៈរដ្ឋមន្ត្រី | 999999 |
+| 1479 | គតិ | 999999 |
+| 1480 | គតិបណ្ឌិត | 999999 |
+| 1481 | គត់គូ | 999999 |
+| 1482 | គន្ថការ | 999999 |
+| 1483 | គន្ធ | 999999 |
+| 1484 | គន្ធរស | 999999 |
+| 1485 | គន្លង | 999999 |
+| 1486 | គន្លាក់ | 999999 |
+| 1487 | គន្លឹះ | 999999 |
+| 1488 | គប់ | 999999 |
+| 1489 | គភ៌ | 999999 |
+| 1490 | គម | 999999 |
+| 1491 | គមនាគមន៍ | 999999 |
+| 1492 | គម្ដែង | 999999 |
+| 1493 | គម្ពីរ | 999999 |
+| 1494 | គម្យស្ថាន | 999999 |
+| 1495 | គម្រាម | 999999 |
+| 1496 | គម្រោង | 999999 |
+| 1497 | គម្លាត | 999999 |
+| 1498 | គយ | 999999 |
+| 1499 | គយដាន | 999999 |
+| 1500 | គរ | 999999 |
+| 1501 | គល់ | 999999 |
+| 1502 | គល់រាំង | 999999 |
+| 1503 | គហណសាល | 999999 |
+| 1504 | គហបតី | 999999 |
+| 1505 | គាត់ | 999999 |
+| 1506 | គាថា | 999999 |
+| 1507 | គាប | 999999 |
+| 1508 | គារវរូប | 999999 |
+| 1509 | គារវៈ | 999999 |
+| 1510 | គាវ | 999999 |
+| 1511 | គាវុត | 999999 |
+| 1512 | គាំ | 999999 |
+| 1513 | គាំង | 999999 |
+| 1514 | គាំងបេះដូង | 999999 |
+| 1515 | គាំទ្រ | 999999 |
+| 1516 | គាំពារ | 999999 |
+| 1517 | គិញ | 999999 |
+| 1518 | គិតលេខ | 999999 |
+| 1519 | គិម្ហន្ត | 999999 |
+| 1520 | គិលាន | 999999 |
+| 1521 | គិលានុបដ្ឋាក | 999999 |
+| 1522 | គិលានុបដ្ឋាន | 999999 |
+| 1523 | គិលានុបដ្ឋាយិកា | 999999 |
+| 1524 | គីង្គក់ | 999999 |
+| 1525 | គីតា | 999999 |
+| 1526 | គីតិកា | 999999 |
+| 1527 | គីតេកា | 999999 |
+| 1528 | គីមឈី | 999999 |
+| 1529 | គីមបាប | 999999 |
+| 1530 | គីមីវិទូ | 999999 |
+| 1531 | គីមីវិទ្យា | 999999 |
+| 1532 | គីមីសរីរាង្គ | 999999 |
+| 1533 | គីម៉ូណូ | 999999 |
+| 1534 | គីស | 999999 |
+| 1535 | គីហ្កាលី | 999999 |
+| 1536 | គីឡូ | 999999 |
+| 1537 | គីឡូក្រាម | 999999 |
+| 1538 | គីឡូម៉ែត្រ | 999999 |
+| 1539 | គីឡូវ៉ាត់ | 999999 |
+| 1540 | គឹកកង | 999999 |
+| 1541 | គឺជា | 999999 |
+| 1542 | គុណកិរិយា | 999999 |
+| 1543 | គុណធម៌ | 999999 |
+| 1544 | គុណនាម | 999999 |
+| 1545 | គុណភាព | 999999 |
+| 1546 | គុណលក្ខណៈ | 999999 |
+| 1547 | គុនខ្មែរ | 999999 |
+| 1548 | គុន្ធា | 999999 |
+| 1549 | គុម្ព | 999999 |
+| 1550 | គុយទាវ | 999999 |
+| 1551 | គុយទាវកាត់ | 999999 |
+| 1552 | គុយទាវឆា | 999999 |
+| 1553 | គុយបា | 999999 |
+| 1554 | គុយវ៉ែត | 999999 |
+| 1555 | គុលិកា | 999999 |
+| 1556 | គុហា | 999999 |
+| 1557 | គូកំណាន់ | 999999 |
+| 1558 | គូកំណាន់ចិត្ត | 999999 |
+| 1559 | គូឆាយ | 999999 |
+| 1560 | គូថ | 999999 |
+| 1561 | គូទ | 999999 |
+| 1562 | គូទម្ជុល | 999999 |
+| 1563 | គូធ | 999999 |
+| 1564 | គូប្រជែង | 999999 |
+| 1565 | គូលែន | 999999 |
+| 1566 | គូស្រករ | 999999 |
+| 1567 | គួរតែ | 999999 |
+| 1568 | គៀវ | 999999 |
+| 1569 | គេ | 999999 |
+| 1570 | គេង | 999999 |
+| 1571 | គេច | 999999 |
+| 1572 | គេហជន | 999999 |
+| 1573 | គេហទំព័រ | 999999 |
+| 1574 | គេហសាមិនី | 999999 |
+| 1575 | គេហ៍ | 999999 |
+| 1576 | គែ | 999999 |
+| 1577 | គែន | 999999 |
+| 1578 | គែប | 999999 |
+| 1579 | គែម | 999999 |
+| 1580 | គែរ | 999999 |
+| 1581 | គៃ | 999999 |
+| 1582 | គោ | 999999 |
+| 1583 | គោក | 999999 |
+| 1584 | គោឃាតក៍ | 999999 |
+| 1585 | គោឃាតដ្ឋាន | 999999 |
+| 1586 | គោចរ | 999999 |
+| 1587 | គោតម | 999999 |
+| 1588 | គោត្រកូល | 999999 |
+| 1589 | គោព្រៃ | 999999 |
+| 1590 | គោម | 999999 |
+| 1591 | គោមូត្រ | 999999 |
+| 1592 | គោយន្ត | 999999 |
+| 1593 | គោរព | 999999 |
+| 1594 | គោល | 999999 |
+| 1595 | គោលការណ៍ | 999999 |
+| 1596 | គោលដៅ | 999999 |
+| 1597 | គោលបំណង | 999999 |
+| 1598 | គោលិកា | 999999 |
+| 1599 | គោះ | 999999 |
+| 1600 | គំនង់ | 999999 |
+| 1601 | គំនន់ | 999999 |
+| 1602 | គំនរ | 999999 |
+| 1603 | គំនាប | 999999 |
+| 1604 | គំនិត | 999999 |
+| 1605 | គំនូស | 999999 |
+| 1606 | គំរប | 999999 |
+| 1607 | គំរាម | 999999 |
+| 1608 | គំរាមកំហែង | 999999 |
+| 1609 | គំរឹល | 999999 |
+| 1610 | គំរោង | 999999 |
+| 1611 | គំលាត | 999999 |
+| 1612 | គំហាត់ | 999999 |
+| 1613 | គំហើញ | 999999 |
+| 1614 | គ្នា | 999999 |
+| 1615 | គ្នានឹងគ្នា | 999999 |
+| 1616 | គ្មាន | 999999 |
+| 1617 | គ្មានទីបញ្ចប់ | 999999 |
+| 1618 | គ្មានទីបំផុត | 999999 |
+| 1619 | គ្មានបញ្ហា | 999999 |
+| 1620 | គ្មានមេត្តា | 999999 |
+| 1621 | គ្រង | 999999 |
+| 1622 | គ្រងរាជ | 999999 |
+| 1623 | គ្រងរាជសម្បត្តិ | 999999 |
+| 1624 | គ្រញិច | 999999 |
+| 1625 | គ្រន្ថី | 999999 |
+| 1626 | គ្របគ្រង | 999999 |
+| 1627 | គ្រប់គ្រាន់ | 999999 |
+| 1628 | គ្រលេងគ្រលោង | 999999 |
+| 1629 | គ្រវែង | 999999 |
+| 1630 | គ្រហស្ថ | 999999 |
+| 1631 | គ្រហុប | 999999 |
+| 1632 | គ្រា | 999999 |
+| 1633 | គ្រាន់ | 999999 |
+| 1634 | គ្រាន់តែ | 999999 |
+| 1635 | គ្រាប់ | 999999 |
+| 1636 | គ្រាប់កាំភ្លើង | 999999 |
+| 1637 | គ្រាប់បែក | 999999 |
+| 1638 | គ្រាប់បែកដៃ | 999999 |
+| 1639 | គ្រាប់បែកបរមាណូ | 999999 |
+| 1640 | គ្រាប់បែកអ៊ីដ្រូសែន | 999999 |
+| 1641 | គ្រាប់ពូជ | 999999 |
+| 1642 | គ្រាប់ភ្នែក | 999999 |
+| 1643 | គ្រាប់មីន | 999999 |
+| 1644 | គ្រាប់រំសេវ | 999999 |
+| 1645 | គ្រាមភាសា | 999999 |
+| 1646 | គ្រាស | 999999 |
+| 1647 | គ្រាអាសន្ន | 999999 |
+| 1648 | គ្រិស្ត | 999999 |
+| 1649 | គ្រិស្តសករាជ | 999999 |
+| 1650 | គ្រិស្តសាសនា | 999999 |
+| 1651 | គ្រិស្ទាន | 999999 |
+| 1652 | គ្រីបតុង | 999999 |
+| 1653 | គ្រីមៀ | 999999 |
+| 1654 | គ្រឹះ | 999999 |
+| 1655 | គ្រឹះស្ថាន | 999999 |
+| 1656 | គ្រុឌ | 999999 |
+| 1657 | គ្រុន | 999999 |
+| 1658 | គ្រុនឈាម | 999999 |
+| 1659 | គ្រុនផ្ដាសាយ | 999999 |
+| 1660 | គ្រុម | 999999 |
+| 1661 | គ្រូបង្រៀន | 999999 |
+| 1662 | គ្រូបង្វឹក | 999999 |
+| 1663 | គ្រូពេទ្យ | 999999 |
+| 1664 | គ្រួសារ | 999999 |
+| 1665 | គ្រឿង | 999999 |
+| 1666 | គ្រឿងញៀន | 999999 |
+| 1667 | គ្រឿងតុទូ | 999999 |
+| 1668 | គ្រឿងថត | 999999 |
+| 1669 | គ្រឿងបំពងសំឡេង | 999999 |
+| 1670 | គ្រឿងផឹក | 999999 |
+| 1671 | គ្រឿងសំអាង | 999999 |
+| 1672 | គ្រឿងអាវុធ | 999999 |
+| 1673 | គ្រែ | 999999 |
+| 1674 | គ្រែដេក | 999999 |
+| 1675 | គ្រែស្នែង | 999999 |
+| 1676 | គ្រោងឆ្អឹង | 999999 |
+| 1677 | គ្រោះ | 999999 |
+| 1678 | គ្រោះថ្នាក់ | 999999 |
+| 1679 | គ្លុយកូស | 999999 |
+| 1680 | គ្វាម | 999999 |
+| 1681 | គ៖ | 999999 |
+| 1682 | ឃរ | 999999 |
+| 1683 | ឃរណី | 999999 |
+| 1684 | ឃរមូល | 999999 |
+| 1685 | ឃាង | 999999 |
+| 1686 | ឃាត | 999999 |
+| 1687 | ឃាតកម្ម | 999999 |
+| 1688 | ឃាតកម្មដ៏ធំ | 999999 |
+| 1689 | ឃាតករ | 999999 |
+| 1690 | ឃាន | 999999 |
+| 1691 | ឃិន | 999999 |
+| 1692 | ឃិនឆាយ | 999999 |
+| 1693 | ឃីម | 999999 |
+| 1694 | ឃើញ | 999999 |
+| 1695 | ឃើញភ្លាមស្រឡាញ់ភ្លែត | 999999 |
+| 1696 | ឃោរ | 999999 |
+| 1697 | ឃោរឃៅ | 999999 |
+| 1698 | ឃោស | 999999 |
+| 1699 | ឃោសនា | 999999 |
+| 1700 | ឃ្នាង | 999999 |
+| 1701 | ឃ្នាប | 999999 |
+| 1702 | ឃ្នូស | 999999 |
+| 1703 | ឃ្លង់ | 999999 |
+| 1704 | ឃ្លា | 999999 |
+| 1705 | ឃ្លាត | 999999 |
+| 1706 | ឃ្លាន | 999999 |
+| 1707 | ឃ្លាំង | 999999 |
+| 1708 | ឃ្លី | 999999 |
+| 1709 | ឃ្លេ | 999999 |
+| 1710 | ឃ្លោក | 999999 |
+| 1711 | ឃ្លោង | 999999 |
+| 1712 | ងងឹត | 999999 |
+| 1713 | ងងុយ | 999999 |
+| 1714 | ងាក | 999999 |
+| 1715 | ងាប់ | 999999 |
+| 1716 | ងាយ | 999999 |
+| 1717 | ងាយស្រួល | 999999 |
+| 1718 | ងារ | 999999 |
+| 1719 | ងាវ | 999999 |
+| 1720 | ងីងើ | 999999 |
+| 1721 | ងីវ | 999999 |
+| 1722 | ងូតទឹក | 999999 |
+| 1723 | ងើត | 999999 |
+| 1724 | ងើប | 999999 |
+| 1725 | ងៀត | 999999 |
+| 1726 | ង៉ា | 999999 |
+| 1727 | ង៉ាវៗ | 999999 |
+| 1728 | ង៉ាំង៉ូវ | 999999 |
+| 1729 | ង៉ែត | 999999 |
+| 1730 | ចក្ខុ | 999999 |
+| 1731 | ចក្រ | 999999 |
+| 1732 | ចក្រពត្តិ | 999999 |
+| 1733 | ចក្រពត្តិនិយម | 999999 |
+| 1734 | ចក្រភព | 999999 |
+| 1735 | ចក្រភពរុស្ស៊ី | 999999 |
+| 1736 | ចក្រភពរ៉ូម | 999999 |
+| 1737 | ចក្រភពអង់គ្លេស | 999999 |
+| 1738 | ចក្រភពអូតូម៉ង់ | 999999 |
+| 1739 | ចក្រយាន | 999999 |
+| 1740 | ចក្ររាសី | 999999 |
+| 1741 | ចក្រវាល | 999999 |
+| 1742 | ចងចាំ | 999999 |
+| 1743 | ចងភ្នែក | 999999 |
+| 1744 | ចង្កា | 999999 |
+| 1745 | ចង្កឹះ | 999999 |
+| 1746 | ចង្កូត | 999999 |
+| 1747 | ចង្កើះ | 999999 |
+| 1748 | ចង្កៀង | 999999 |
+| 1749 | ចង្កៀងខ្លាញ់ | 999999 |
+| 1750 | ចង្កេះ | 999999 |
+| 1751 | ចង្កោយ | 999999 |
+| 1752 | ចង្រិត | 999999 |
+| 1753 | ចង្រៃ | 999999 |
+| 1754 | ចង្វា | 999999 |
+| 1755 | ចង្វាក់ | 999999 |
+| 1756 | ចង្វាត | 999999 |
+| 1757 | ចង្វែក | 999999 |
+| 1758 | ចង្ហាន់ | 999999 |
+| 1759 | ចង្ហុក | 999999 |
+| 1760 | ចង្ហូរ | 999999 |
+| 1761 | ចង្អុល | 999999 |
+| 1762 | ចង្អូរ | 999999 |
+| 1763 | ចង្អៀត | 999999 |
+| 1764 | ចង្អេរ | 999999 |
+| 1765 | ចចក | 999999 |
+| 1766 | ចចា | 999999 |
+| 1767 | ចចាក់ | 999999 |
+| 1768 | ចចាមអារ៉ាម | 999999 |
+| 1769 | ចចេចចចូច | 999999 |
+| 1770 | ចតុកោណ | 999999 |
+| 1771 | ចតុកោណកែង | 999999 |
+| 1772 | ចតុកោណព្នាយ | 999999 |
+| 1773 | ចតុប្បច្ច័យ | 999999 |
+| 1774 | ចតុមុខ | 999999 |
+| 1775 | ចត្រង្គ | 999999 |
+| 1776 | ចត្វ័ង្ស | 999999 |
+| 1777 | ចន្ថា | 999999 |
+| 1778 | ចន្ទ | 999999 |
+| 1779 | ចន្ទគតិ | 999999 |
+| 1780 | ចន្ទគិរី | 999999 |
+| 1781 | ចន្ទន៍ | 999999 |
+| 1782 | ចន្ទរង្សី | 999999 |
+| 1783 | ចន្ទ្រ | 999999 |
+| 1784 | ចន្ទ្ររស្មី | 999999 |
+| 1785 | ចន្លុះ | 999999 |
+| 1786 | ចន្លោះ | 999999 |
+| 1787 | ចម្ការ | 999999 |
+| 1788 | ចម្ងាយ | 999999 |
+| 1789 | ចម្បង | 999999 |
+| 1790 | ចម្ម | 999999 |
+| 1791 | ចម្រាញ់ | 999999 |
+| 1792 | ចម្រុះ | 999999 |
+| 1793 | ចម្រើន | 999999 |
+| 1794 | ចម្រៀង | 999999 |
+| 1795 | ចម្លង | 999999 |
+| 1796 | ចម្លងសំឡេង | 999999 |
+| 1797 | ចម្លាក់ | 999999 |
+| 1798 | ចម្លើយ | 999999 |
+| 1799 | ចម្លែក | 999999 |
+| 1800 | ចម្អិន | 999999 |
+| 1801 | ចរក | 999999 |
+| 1802 | ចរចា | 999999 |
+| 1803 | ចរណៃ | 999999 |
+| 1804 | ចរន្ត | 999999 |
+| 1805 | ចរន្តអគ្គិសនី | 999999 |
+| 1806 | ចរលីលា | 999999 |
+| 1807 | ចរាចរ | 999999 |
+| 1808 | ចរាចរណ៍ | 999999 |
+| 1809 | ចរិត | 999999 |
+| 1810 | ចរិយា | 999999 |
+| 1811 | ចលន | 999999 |
+| 1812 | ចលនវត្ថុ | 999999 |
+| 1813 | ចលនា | 999999 |
+| 1814 | ចលាចល | 999999 |
+| 1815 | ចល័ត | 999999 |
+| 1816 | ចាក | 999999 |
+| 1817 | ចាកចេញ | 999999 |
+| 1818 | ចាការតា | 999999 |
+| 1819 | ចាក់ចុល | 999999 |
+| 1820 | ចាក់ម្ជុល | 999999 |
+| 1821 | ចាក់វ៉ាក់សាំង | 999999 |
+| 1822 | ចាងវ៉ាង | 999999 |
+| 1823 | ចាងហ្វាង | 999999 |
+| 1824 | ចាញ់ | 999999 |
+| 1825 | ចាត់ | 999999 |
+| 1826 | ចាត់ការ | 999999 |
+| 1827 | ចាត់ថ្នាក់ | 999999 |
+| 1828 | ចាន | 999999 |
+| 1829 | ចានគោះបារី | 999999 |
+| 1830 | ចានស្រាក់ | 999999 |
+| 1831 | ចាប | 999999 |
+| 1832 | ចាបមួយនៅដៃប្រសើរក្រៃ ជាងចាបដប់នៅលើឈើ | 999999 |
+| 1833 | ចាប់ខ្លួន | 999999 |
+| 1834 | ចាប់ឆាយ | 999999 |
+| 1835 | ចាប់ដៃ | 999999 |
+| 1836 | ចាប់តាំង | 999999 |
+| 1837 | ចាប់ផ្ដើម | 999999 |
+| 1838 | ចាប់ពី | 999999 |
+| 1839 | ចាប់យាម | 999999 |
+| 1840 | ចាប់អារម្មណ៍ | 999999 |
+| 1841 | ចាព្លូ | 999999 |
+| 1842 | ចាម | 999999 |
+| 1843 | ចាម៉ៃកា | 999999 |
+| 1844 | ចាយ | 999999 |
+| 1845 | ចារ | 999999 |
+| 1846 | ចារកម្ម | 999999 |
+| 1847 | ចារបុរស | 999999 |
+| 1848 | ចាស | 999999 |
+| 1849 | ចាហួយ | 999999 |
+| 1850 | ចាហួយខ្មៅ | 999999 |
+| 1851 | ចាំ | 999999 |
+| 1852 | ចាំង | 999999 |
+| 1853 | ចាំបាច់ | 999999 |
+| 1854 | ចាំសីល | 999999 |
+| 1855 | ចា៎ះ | 999999 |
+| 1856 | ចិញ្ចឹម | 999999 |
+| 1857 | ចិញ្ចើម | 999999 |
+| 1858 | ចិញ្ចើមថ្នល់ | 999999 |
+| 1859 | ចិញ្ចៀន | 999999 |
+| 1860 | ចិញ្ច្រាំ | 999999 |
+| 1861 | ចិតសិប | 999999 |
+| 1862 | ចិត្ត | 999999 |
+| 1863 | ចិត្តត្រង់ | 999999 |
+| 1864 | ចិត្តភក្តី | 999999 |
+| 1865 | ចិត្តវិជ្ជា | 999999 |
+| 1866 | ចិត្តសាស្ត្រ | 999999 |
+| 1867 | ចិត្តអត់ធ្មត់ | 999999 |
+| 1868 | ចិន | 999999 |
+| 1869 | ចិនកន្តាំង | 999999 |
+| 1870 | ចិន្ដា | 999999 |
+| 1871 | ចិន្តបណ្ឌិត | 999999 |
+| 1872 | ចីពរ | 999999 |
+| 1873 | ចីវរ | 999999 |
+| 1874 | ចីវរកាល | 999999 |
+| 1875 | ចុងក្រោយ | 999999 |
+| 1876 | ចុងចោទ | 999999 |
+| 1877 | ចុងបូព៌ា | 999999 |
+| 1878 | ចុងភៅ | 999999 |
+| 1879 | ចុងអាទិត្យ | 999999 |
+| 1880 | ចុច | 999999 |
+| 1881 | ចុណ្ណភាព | 999999 |
+| 1882 | ចុតហ្មាយ | 999999 |
+| 1883 | ចុម្ពិត | 999999 |
+| 1884 | ចុយ | 999999 |
+| 1885 | ចុះ | 999999 |
+| 1886 | ចុះចត | 999999 |
+| 1887 | ចុះចាញ់ | 999999 |
+| 1888 | ចុះចូល | 999999 |
+| 1889 | ចុះហត្ថលេខា | 999999 |
+| 1890 | ចូរ | 999999 |
+| 1891 | ចូល | 999999 |
+| 1892 | ចូលចិត្ត | 999999 |
+| 1893 | ចូលដៃ | 999999 |
+| 1894 | ចូលនិវត្តន៍ | 999999 |
+| 1895 | ចូលរួម | 999999 |
+| 1896 | ចៀន | 999999 |
+| 1897 | ចៀម | 999999 |
+| 1898 | ចៀស | 999999 |
+| 1899 | ចៀសតែ | 999999 |
+| 1900 | ចេក | 999999 |
+| 1901 | ចេង | 999999 |
+| 1902 | ចេញ | 999999 |
+| 1903 | ចេញឈាម | 999999 |
+| 1904 | ចេញថ្លៃ | 999999 |
+| 1905 | ចេញទៅ | 999999 |
+| 1906 | ចេតនា | 999999 |
+| 1907 | ចេតសិក | 999999 |
+| 1908 | ចេតិយ | 999999 |
+| 1909 | ចេត្រ | 999999 |
+| 1910 | ចេន | 999999 |
+| 1911 | ចេរ | 999999 |
+| 1912 | ចេស | 999999 |
+| 1913 | ចេស្ដា | 999999 |
+| 1914 | ចេះ | 999999 |
+| 1915 | ចែ | 999999 |
+| 1916 | ចែក | 999999 |
+| 1917 | ចែកចាយ | 999999 |
+| 1918 | ចែកបៀ | 999999 |
+| 1919 | ចែករំលែក | 999999 |
+| 1920 | ចែង | 999999 |
+| 1921 | ចែវ | 999999 |
+| 1922 | ចៃ | 999999 |
+| 1923 | ចៃដន់ | 999999 |
+| 1924 | ចៃដន្យ | 999999 |
+| 1925 | ចោទ | 999999 |
+| 1926 | ចោទកៈ | 999999 |
+| 1927 | ចោទប្រកាន់ | 999999 |
+| 1928 | ចោម | 999999 |
+| 1929 | ចោរ | 999999 |
+| 1930 | ចោរកម្ម | 999999 |
+| 1931 | ចោរប្លន់ | 999999 |
+| 1932 | ចោល | 999999 |
+| 1933 | ចោះ | 999999 |
+| 1934 | ចៅ | 999999 |
+| 1935 | ចៅក្រម | 999999 |
+| 1936 | ចៅពញា | 999999 |
+| 1937 | ចៅមឿង | 999999 |
+| 1938 | ចៅហ្វាយ | 999999 |
+| 1939 | ចៅហ្វាយក្រុង | 999999 |
+| 1940 | ចំការ | 999999 |
+| 1941 | ចំកោង | 999999 |
+| 1942 | ចំណង | 999999 |
+| 1943 | ចំណងឈ្នាប់ | 999999 |
+| 1944 | ចំណងធ្នាក់ | 999999 |
+| 1945 | ចំណង់ចំណូលចិត្ត | 999999 |
+| 1946 | ចំណត | 999999 |
+| 1947 | ចំណតអយស្ម័យយាន | 999999 |
+| 1948 | ចំណរ | 999999 |
+| 1949 | ចំណាក | 999999 |
+| 1950 | ចំណាកស្រុក | 999999 |
+| 1951 | ចំណាញ់ | 999999 |
+| 1952 | ចំណាត់ | 999999 |
+| 1953 | ចំណាត់ថ្នាក់ | 999999 |
+| 1954 | ចំណាប់ | 999999 |
+| 1955 | ចំណាប់ខ្មាំង | 999999 |
+| 1956 | ចំណាយ | 999999 |
+| 1957 | ចំណារ | 999999 |
+| 1958 | ចំណាស់ | 999999 |
+| 1959 | ចំណាំ | 999999 |
+| 1960 | ចំណី | 999999 |
+| 1961 | ចំណឹក | 999999 |
+| 1962 | ចំណុច | 999999 |
+| 1963 | ចំណុចពីរគូស | 999999 |
+| 1964 | ចំណុះ | 999999 |
+| 1965 | ចំណូល | 999999 |
+| 1966 | ចំណូលចិត្ត | 999999 |
+| 1967 | ចំណៀស | 999999 |
+| 1968 | ចំណេញ | 999999 |
+| 1969 | ចំណេះ | 999999 |
+| 1970 | ចំណែក | 999999 |
+| 1971 | ចំណោទ | 999999 |
+| 1972 | ចំណោម | 999999 |
+| 1973 | ចំនួន | 999999 |
+| 1974 | ចំនួនគត់ | 999999 |
+| 1975 | ចំនួនថេរ | 999999 |
+| 1976 | ចំនួនបឋម | 999999 |
+| 1977 | ចំនួនពិត | 999999 |
+| 1978 | ចំនួនភាគរយ | 999999 |
+| 1979 | ចំនួប | 999999 |
+| 1980 | ចំបាប់ | 999999 |
+| 1981 | ចំបាំង | 999999 |
+| 1982 | ចំបើង | 999999 |
+| 1983 | ចំប៉ា | 999999 |
+| 1984 | ចំពាក់ | 999999 |
+| 1985 | ចំពាក់ចិត្ត | 999999 |
+| 1986 | ចំពុះ | 999999 |
+| 1987 | ចំពូក | 999999 |
+| 1988 | ចំពួយ | 999999 |
+| 1989 | ចំពោះ | 999999 |
+| 1990 | ចំរើន | 999999 |
+| 1991 | ចំរៀង | 999999 |
+| 1992 | ចំហាយ | 999999 |
+| 1993 | ចំហុយ | 999999 |
+| 1994 | ចំហៀង | 999999 |
+| 1995 | ចំឡង | 999999 |
+| 1996 | ចំឡាក់ | 999999 |
+| 1997 | ចំឡើង | 999999 |
+| 1998 | ចំឡើយ | 999999 |
+| 1999 | ចំឡែក | 999999 |
+| 2000 | ចំអក | 999999 |
+| 2001 | ចំអាប | 999999 |
+| 2002 | ចំអាម | 999999 |
+| 2003 | ចំអិន | 999999 |
+| 2004 | ច័ន្ទមុនី | 999999 |
+| 2005 | ច័ន្ធូ | 999999 |
+| 2006 | ច្នៃ | 999999 |
+| 2007 | ច្នៃប្រឌិត | 999999 |
+| 2008 | ច្បង | 999999 |
+| 2009 | ច្បាប់អាជ្ញាសឹក | 999999 |
+| 2010 | ច្បាម | 999999 |
+| 2011 | ច្បារ | 999999 |
+| 2012 | ច្បារមន | 999999 |
+| 2013 | ច្បាស់ | 999999 |
+| 2014 | ច្បាស់លាស់ | 999999 |
+| 2015 | ច្រកចូល | 999999 |
+| 2016 | ច្រកចេញ | 999999 |
+| 2017 | ច្រករបៀង | 999999 |
+| 2018 | ច្រកសមុទ្រ | 999999 |
+| 2019 | ច្រកែង | 999999 |
+| 2020 | ច្របល់ | 999999 |
+| 2021 | ច្របាច់ | 999999 |
+| 2022 | ច្រមុះ | 999999 |
+| 2023 | ច្រវា | 999999 |
+| 2024 | ច្រវាក់ | 999999 |
+| 2025 | ច្រឡៃ | 999999 |
+| 2026 | ច្រឡំ | 999999 |
+| 2027 | ច្រអូស | 999999 |
+| 2028 | ច្រាច់ | 999999 |
+| 2029 | ច្រាន | 999999 |
+| 2030 | ច្រានចោល | 999999 |
+| 2031 | ច្រាម | 999999 |
+| 2032 | ច្រាវ | 999999 |
+| 2033 | ច្រាស | 999999 |
+| 2034 | ច្រាសដុសធ្មេញ | 999999 |
+| 2035 | ច្រាំង | 999999 |
+| 2036 | ច្រាំងភ្នំ | 999999 |
+| 2037 | ច្រុះ | 999999 |
+| 2038 | ច្រួច | 999999 |
+| 2039 | ច្រេស | 999999 |
+| 2040 | ច្រែះ | 999999 |
+| 2041 | ឆកោណ | 999999 |
+| 2042 | ឆក់ | 999999 |
+| 2043 | ឆត្រ | 999999 |
+| 2044 | ឆន | 999999 |
+| 2045 | ឆន្ទៈ | 999999 |
+| 2046 | ឆប | 999999 |
+| 2047 | ឆបោក | 999999 |
+| 2048 | ឆមាស | 999999 |
+| 2049 | ឆវ | 999999 |
+| 2050 | ឆវគ្រឹះ | 999999 |
+| 2051 | ឆា | 999999 |
+| 2052 | ឆាក | 999999 |
+| 2053 | ឆាខ្វៃ | 999999 |
+| 2054 | ឆាដ | 999999 |
+| 2055 | ឆាន់ | 999999 |
+| 2056 | ឆាប | 999999 |
+| 2057 | ឆាយ | 999999 |
+| 2058 | ឆាស៊ីវ | 999999 |
+| 2059 | ឆាំង | 999999 |
+| 2060 | ឆុង | 999999 |
+| 2061 | ឆូត | 999999 |
+| 2062 | ឆើត | 999999 |
+| 2063 | ឆេះ | 999999 |
+| 2064 | ឆែ | 999999 |
+| 2065 | ឆែក | 999999 |
+| 2066 | ឆែកកូស្លូវ៉ាគី | 999999 |
+| 2067 | ឆែកែវ | 999999 |
+| 2068 | ឆែវ | 999999 |
+| 2069 | ឆៃថាវ | 999999 |
+| 2070 | ឆៃយ៉ាំ | 999999 |
+| 2071 | ឆោត | 999999 |
+| 2072 | ឆោម | 999999 |
+| 2073 | ឆោឡោ | 999999 |
+| 2074 | ឆៅ | 999999 |
+| 2075 | ឆ័ត្រយោង | 999999 |
+| 2076 | ឆ្កាង | 999999 |
+| 2077 | ឆ្កឹះ | 999999 |
+| 2078 | ឆ្កួត | 999999 |
+| 2079 | ឆ្កួតវង្វេង | 999999 |
+| 2080 | ឆ្កែ | 999999 |
+| 2081 | ឆ្កែចចក | 999999 |
+| 2082 | ឆ្កែឆ្កួត | 999999 |
+| 2083 | ឆ្កែបា | 999999 |
+| 2084 | ឆ្កែព្រៃ | 999999 |
+| 2085 | ឆ្ងល់ | 999999 |
+| 2086 | ឆ្ងាញ់ | 999999 |
+| 2087 | ឆ្ងាយ | 999999 |
+| 2088 | ឆ្នាំ | 999999 |
+| 2089 | ឆ្នាំង | 999999 |
+| 2090 | ឆ្នាំងអ៊ុត | 999999 |
+| 2091 | ឆ្នាំថ្មី | 999999 |
+| 2092 | ឆ្នាំទៅ | 999999 |
+| 2093 | ឆ្នាំបង្គ្រប់ | 999999 |
+| 2094 | ឆ្នាំមុន | 999999 |
+| 2095 | ឆ្នុក | 999999 |
+| 2096 | ឆ្នុច | 999999 |
+| 2097 | ឆ្នូត | 999999 |
+| 2098 | ឆ្នួន | 999999 |
+| 2099 | ឆ្នួរ | 999999 |
+| 2100 | ឆ្នើម | 999999 |
+| 2101 | ឆ្នៀង | 999999 |
+| 2102 | ឆ្នេរ | 999999 |
+| 2103 | ឆ្នេរសមុទ្រ | 999999 |
+| 2104 | ឆ្នោត | 999999 |
+| 2105 | ឆ្ពោះ | 999999 |
+| 2106 | ឆ្មក់ | 999999 |
+| 2107 | ឆ្មប | 999999 |
+| 2108 | ឆ្មា | 999999 |
+| 2109 | ឆ្មារ | 999999 |
+| 2110 | ឆ្លង | 999999 |
+| 2111 | ឆ្លងកាត់ | 999999 |
+| 2112 | ឆ្លាក់ | 999999 |
+| 2113 | ឆ្លាត | 999999 |
+| 2114 | ឆ្លាម | 999999 |
+| 2115 | ឆ្លាស់ | 999999 |
+| 2116 | ឆ្លាំង | 999999 |
+| 2117 | ឆ្លុះ | 999999 |
+| 2118 | ឆ្លូញ | 999999 |
+| 2119 | ឆ្លូវ | 999999 |
+| 2120 | ឆ្លើយ | 999999 |
+| 2121 | ឆ្លើយតប | 999999 |
+| 2122 | ឆ្វេង | 999999 |
+| 2123 | ឆ្អាប | 999999 |
+| 2124 | ឆ្អិន | 999999 |
+| 2125 | ឆ្អឹង | 999999 |
+| 2126 | ឆ្អឹងកង | 999999 |
+| 2127 | ឆ្អឹងខ្ចី | 999999 |
+| 2128 | ឆ្អឹងខ្នង | 999999 |
+| 2129 | ឆ្អឹងជំនីរ | 999999 |
+| 2130 | ឆ្អឹងថ្គាម | 999999 |
+| 2131 | ឆ្អើរ | 999999 |
+| 2132 | ឆ្អែត | 999999 |
+| 2133 | ជក់ | 999999 |
+| 2134 | ជក់បារី | 999999 |
+| 2135 | ជគត | 999999 |
+| 2136 | ជង្គង់ | 999999 |
+| 2137 | ជង្ឃ | 999999 |
+| 2138 | ជង្រុក | 999999 |
+| 2139 | ជជួរ | 999999 |
+| 2140 | ជជែក | 999999 |
+| 2141 | ជញ្ជក់ | 999999 |
+| 2142 | ជញ្ជាំង | 999999 |
+| 2143 | ជញ្ជីង | 999999 |
+| 2144 | ជញ្ជូន | 999999 |
+| 2145 | ជណ្ដើរ | 999999 |
+| 2146 | ជណ្ដើរយន្ត | 999999 |
+| 2147 | ជណ្ដើរយោង | 999999 |
+| 2148 | ជណ្តើរ | 999999 |
+| 2149 | ជន | 999999 |
+| 2150 | ជនក | 999999 |
+| 2151 | ជនឃាត | 999999 |
+| 2152 | ជនជាតិ | 999999 |
+| 2153 | ជននាថ | 999999 |
+| 2154 | ជននិគម | 999999 |
+| 2155 | ជនបទ | 999999 |
+| 2156 | ជនបរទេស | 999999 |
+| 2157 | ជនភៀសខ្លួន | 999999 |
+| 2158 | ជនរងគ្រោះ | 999999 |
+| 2159 | ជនវាទ | 999999 |
+| 2160 | ជនស៊ីវិល | 999999 |
+| 2161 | ជនអន្តោប្រវេសន៍ | 999999 |
+| 2162 | ជន្ម | 999999 |
+| 2163 | ជន្មា | 999999 |
+| 2164 | ជន្ល | 999999 |
+| 2165 | ជន្លាត់ដៃ | 999999 |
+| 2166 | ជន្លូស | 999999 |
+| 2167 | ជប៉ុន | 999999 |
+| 2168 | ជប់ | 999999 |
+| 2169 | ជម្ងឺ | 999999 |
+| 2170 | ជម្ងឺរាល | 999999 |
+| 2171 | ជម្នះ | 999999 |
+| 2172 | ជម្ពូ | 999999 |
+| 2173 | ជម្រាប | 999999 |
+| 2174 | ជម្រាបលា | 999999 |
+| 2175 | ជម្រាបសួរ | 999999 |
+| 2176 | ជម្រុះ | 999999 |
+| 2177 | ជម្រើស | 999999 |
+| 2178 | ជម្លោះ | 999999 |
+| 2179 | ជយោ | 999999 |
+| 2180 | ជរ | 999999 |
+| 2181 | ជរា | 999999 |
+| 2182 | ជលធរ | 999999 |
+| 2183 | ជា | 999999 |
+| 2184 | ជាក់ | 999999 |
+| 2185 | ជាខ្មែរ | 999999 |
+| 2186 | ជាខ្លាំង | 999999 |
+| 2187 | ជាង | 999999 |
+| 2188 | ជាងកាត់ខោអាវ | 999999 |
+| 2189 | ជាងកាត់សក់ | 999999 |
+| 2190 | ជាងកាត់ស្បែកជើង | 999999 |
+| 2191 | ជាងគេ | 999999 |
+| 2192 | ជាងគេបំផុត | 999999 |
+| 2193 | ជាងគំនូរ | 999999 |
+| 2194 | ជាងចម្លាក់ | 999999 |
+| 2195 | ជាងឈើ | 999999 |
+| 2196 | ជាងដុតនំ | 999999 |
+| 2197 | ជាងដែក | 999999 |
+| 2198 | ជាងភ្លើង | 999999 |
+| 2199 | ជាងម៉ាស៊ីន | 999999 |
+| 2200 | ជាងលាប | 999999 |
+| 2201 | ជាងសោ | 999999 |
+| 2202 | ជាងស្បែកជើង | 999999 |
+| 2203 | ជាងអគ្គីសនី | 999999 |
+| 2204 | ជាងអ៊ុតសក់ | 999999 |
+| 2205 | ជាច្រើន | 999999 |
+| 2206 | ជាជាង | 999999 |
+| 2207 | ជាញ | 999999 |
+| 2208 | ជាដរាប | 999999 |
+| 2209 | ជាដើម | 999999 |
+| 2210 | ជាតក | 999999 |
+| 2211 | ជាតា | 999999 |
+| 2212 | ជាតិ | 999999 |
+| 2213 | ជាតិនិយម | 999999 |
+| 2214 | ជាតិលិង្គ | 999999 |
+| 2215 | ជាតូបនីយកម្ម | 999999 |
+| 2216 | ជាថ្មី | 999999 |
+| 2217 | ជាទី | 999999 |
+| 2218 | ជាទូទៅ | 999999 |
+| 2219 | ជានិច្ច | 999999 |
+| 2220 | ជានុ | 999999 |
+| 2221 | ជាន់ខ្ពស់ | 999999 |
+| 2222 | ជាន់ផ្ទាល់ដី | 999999 |
+| 2223 | ជាប់ | 999999 |
+| 2224 | ជាប់យូរ | 999999 |
+| 2225 | ជាប់អណ្ដាត | 999999 |
+| 2226 | ជាពិសេស | 999999 |
+| 2227 | ជាម | 999999 |
+| 2228 | ជាមធ្យម | 999999 |
+| 2229 | ជាមួយ | 999999 |
+| 2230 | ជាមួយគ្នា | 999999 |
+| 2231 | ជាយដែន | 999999 |
+| 2232 | ជាល | 999999 |
+| 2233 | ជាលិកា | 999999 |
+| 2234 | ជាស្រេច | 999999 |
+| 2235 | ជិត | 999999 |
+| 2236 | ជិតខាង | 999999 |
+| 2237 | ជិះ | 999999 |
+| 2238 | ជីងចក់ | 999999 |
+| 2239 | ជីដូន | 999999 |
+| 2240 | ជីដូនមួយ | 999999 |
+| 2241 | ជីប៊ូទី | 999999 |
+| 2242 | ជីព | 999999 |
+| 2243 | ជីពចរ | 999999 |
+| 2244 | ជីរក្រសាំងទំហំ | 999999 |
+| 2245 | ជីរណា | 999999 |
+| 2246 | ជីវ | 999999 |
+| 2247 | ជីវជាតិ | 999999 |
+| 2248 | ជីវប្រវត្តិ | 999999 |
+| 2249 | ជីវភាព | 999999 |
+| 2250 | ជីវឡាវ | 999999 |
+| 2251 | ជីវា | 999999 |
+| 2252 | ជីវាណូ | 999999 |
+| 2253 | ជីវិត | 999999 |
+| 2254 | ជីវៈ | 999999 |
+| 2255 | ជីវ័ន | 999999 |
+| 2256 | ជីវ្ហា | 999999 |
+| 2257 | ជីស៊ីណូ | 999999 |
+| 2258 | ជីហរិត | 999999 |
+| 2259 | ជីអាចម៍សត្វ | 999999 |
+| 2260 | ជឹម | 999999 |
+| 2261 | ជុំវិញ | 999999 |
+| 2262 | ជុះអាច់ | 999999 |
+| 2263 | ជូតការក៍ | 999999 |
+| 2264 | ជូនដំណឹង | 999999 |
+| 2265 | ជូបហ្សាណា | 999999 |
+| 2266 | ជូបា | 999999 |
+| 2267 | ជួង | 999999 |
+| 2268 | ជួញ | 999999 |
+| 2269 | ជួនកាល | 999999 |
+| 2270 | ជួបជុំ | 999999 |
+| 2271 | ជួយ | 999999 |
+| 2272 | ជួស | 999999 |
+| 2273 | ជួសជុល | 999999 |
+| 2274 | ជើង | 999999 |
+| 2275 | ជើងក្រាន | 999999 |
+| 2276 | ជើងក្អែក | 999999 |
+| 2277 | ជើងខ្យល់ | 999999 |
+| 2278 | ជើងគោ | 999999 |
+| 2279 | ជើងទឹក | 999999 |
+| 2280 | ជើងទៀន | 999999 |
+| 2281 | ជើងធ្មេញ | 999999 |
+| 2282 | ជើងភ្នាយ | 999999 |
+| 2283 | ជើងមេឃ | 999999 |
+| 2284 | ជើងម៉ា | 999999 |
+| 2285 | ជើងល្បែង | 999999 |
+| 2286 | ជើងអក្សរ | 999999 |
+| 2287 | ជើងអាកាស | 999999 |
+| 2288 | ជើងឯក | 999999 |
+| 2289 | ជឿ | 999999 |
+| 2290 | ជឿជាក់ | 999999 |
+| 2291 | ជៀន | 999999 |
+| 2292 | ជៀនជួន | 999999 |
+| 2293 | ជៀស | 999999 |
+| 2294 | ជេដ្ឋា | 999999 |
+| 2295 | ជេរ | 999999 |
+| 2296 | ជេស្ឋ | 999999 |
+| 2297 | ជែង | 999999 |
+| 2298 | ជោគ | 999999 |
+| 2299 | ជោគជ័យ | 999999 |
+| 2300 | ជោគវាសនា | 999999 |
+| 2301 | ជោះ | 999999 |
+| 2302 | ជំងឺគ្រុនចាញ់ | 999999 |
+| 2303 | ជំងឺដង្កាត់ | 999999 |
+| 2304 | ជំងឺរាតត្បាត | 999999 |
+| 2305 | ជំនន់ | 999999 |
+| 2306 | ជំនាញ | 999999 |
+| 2307 | ជំនាន់ | 999999 |
+| 2308 | ជំនិត | 999999 |
+| 2309 | ជំនិតដៃ | 999999 |
+| 2310 | ជំនិះ | 999999 |
+| 2311 | ជំនីប | 999999 |
+| 2312 | ជំនីរ | 999999 |
+| 2313 | ជំនុំជំរះក្តី | 999999 |
+| 2314 | ជំនួញ | 999999 |
+| 2315 | ជំនួយ | 999999 |
+| 2316 | ជំនួស | 999999 |
+| 2317 | ជំនឿ | 999999 |
+| 2318 | ជំនែង | 999999 |
+| 2319 | ជំនោរ | 999999 |
+| 2320 | ជំពាក់ | 999999 |
+| 2321 | ជំពុលទឹក | 999999 |
+| 2322 | ជំពូក | 999999 |
+| 2323 | ជំរក | 999999 |
+| 2324 | ជំរាប | 999999 |
+| 2325 | ជំរាបលា | 999999 |
+| 2326 | ជំរាបសួរ | 999999 |
+| 2327 | ជំរុញ | 999999 |
+| 2328 | ជំរើស | 999999 |
+| 2329 | ជំរៅ | 999999 |
+| 2330 | ជំរះ | 999999 |
+| 2331 | ជំលើយ | 999999 |
+| 2332 | ជំលោះ | 999999 |
+| 2333 | ជំហប់ | 999999 |
+| 2334 | ជំហាន | 999999 |
+| 2335 | ជំហានរលក | 999999 |
+| 2336 | ជំហឺ | 999999 |
+| 2337 | ជ័រលុប | 999999 |
+| 2338 | ជ័រស្រល់ | 999999 |
+| 2339 | ជ្រកកោន | 999999 |
+| 2340 | ជ្រង់ | 999999 |
+| 2341 | ជ្រលក់ | 999999 |
+| 2342 | ជ្រលង | 999999 |
+| 2343 | ជ្រលងភ្នំ | 999999 |
+| 2344 | ជ្រាល | 999999 |
+| 2345 | ជ្រាវ | 999999 |
+| 2346 | ជ្រើសរើស | 999999 |
+| 2347 | ជ្រៀង | 999999 |
+| 2348 | ជ្រែ | 999999 |
+| 2349 | ជ្រែក | 999999 |
+| 2350 | ជ្រៃ | 999999 |
+| 2351 | ជ្រោះ | 999999 |
+| 2352 | ជ្វីស | 999999 |
+| 2353 | ជ្វីហ្វ | 999999 |
+| 2354 | ឈប់និយាយ | 999999 |
+| 2355 | ឈប់បុណ្យ | 999999 |
+| 2356 | ឈប់សំរាក | 999999 |
+| 2357 | ឈម | 999999 |
+| 2358 | ឈរ | 999999 |
+| 2359 | ឈរតាមផ្លូវសុំដោយសារឡានគេ | 999999 |
+| 2360 | ឈរឡើង | 999999 |
+| 2361 | ឈាន | 999999 |
+| 2362 | ឈាម | 999999 |
+| 2363 | ឈិង | 999999 |
+| 2364 | ឈិត | 999999 |
+| 2365 | ឈិន | 999999 |
+| 2366 | ឈឺក្បាល | 999999 |
+| 2367 | ឈឺចាប់ | 999999 |
+| 2368 | ឈឺថ្កាត់ | 999999 |
+| 2369 | ឈឺធ្មេញ | 999999 |
+| 2370 | ឈឺសន្លាក់ឆ្អឹង | 999999 |
+| 2371 | ឈុតគេង | 999999 |
+| 2372 | ឈុតគេងយប់ | 999999 |
+| 2373 | ឈូក | 999999 |
+| 2374 | ឈូករ័ត្ន | 999999 |
+| 2375 | ឈូងសមុទ្រ | 999999 |
+| 2376 | ឈូងសមុទ្រថៃ | 999999 |
+| 2377 | ឈើ | 999999 |
+| 2378 | ឈើកូត | 999999 |
+| 2379 | ឈើគូស | 999999 |
+| 2380 | ឈើចាក់ធ្មេញ | 999999 |
+| 2381 | ឈើច្រត់ | 999999 |
+| 2382 | ឈើឆ្កាង | 999999 |
+| 2383 | ឈើត្រង់ | 999999 |
+| 2384 | ឈើអែម | 999999 |
+| 2385 | ឈោង | 999999 |
+| 2386 | ឈ្ងប់ | 999999 |
+| 2387 | ឈ្ងប់ឈ្ងុយ | 999999 |
+| 2388 | ឈ្ងុយ | 999999 |
+| 2389 | ឈ្ងុយឈ្ងប់ | 999999 |
+| 2390 | ឈ្នក់ | 999999 |
+| 2391 | ឈ្នាង | 999999 |
+| 2392 | ឈ្នាន់ | 999999 |
+| 2393 | ឈ្នាប់ | 999999 |
+| 2394 | ឈ្នួល | 999999 |
+| 2395 | ឈ្នះ | 999999 |
+| 2396 | ឈ្មួញ | 999999 |
+| 2397 | ឈ្មួញនាំចូល | 999999 |
+| 2398 | ឈ្មួញនាំចេញ | 999999 |
+| 2399 | ឈ្មោល | 999999 |
+| 2400 | ឈ្មោះ | 999999 |
+| 2401 | ឈ្មោះគ្រួសារ | 999999 |
+| 2402 | ឈ្មោះត្រកូល | 999999 |
+| 2403 | ឈ្លក់ | 999999 |
+| 2404 | ឈ្លប | 999999 |
+| 2405 | ឈ្លាក | 999999 |
+| 2406 | ឈ្លាន | 999999 |
+| 2407 | ឈ្លានពាន | 999999 |
+| 2408 | ឈ្លូស | 999999 |
+| 2409 | ឈ្លើង | 999999 |
+| 2410 | ឈ្លើងសមុទ្រ | 999999 |
+| 2411 | ឈ្លើយ | 999999 |
+| 2412 | ឈ្លោះ | 999999 |
+| 2413 | ញញឹម | 999999 |
+| 2414 | ញញួរ | 999999 |
+| 2415 | ញញួរដំដែក | 999999 |
+| 2416 | ញាក់ | 999999 |
+| 2417 | ញាណ | 999999 |
+| 2418 | ញាតិ | 999999 |
+| 2419 | ញាតិភាព | 999999 |
+| 2420 | ញាតិមិត្តនិយម | 999999 |
+| 2421 | ញាតិវង្ស | 999999 |
+| 2422 | ញាប់ | 999999 |
+| 2423 | ញាស់ | 999999 |
+| 2424 | ញាំ | 999999 |
+| 2425 | ញាំង | 999999 |
+| 2426 | ញឹកញាប់ | 999999 |
+| 2427 | ញុះ | 999999 |
+| 2428 | ញុះញង់ | 999999 |
+| 2429 | ញូដេលី | 999999 |
+| 2430 | ញូតុន | 999999 |
+| 2431 | ញូប្រុនវិក | 999999 |
+| 2432 | ញូវជឺស៊ី | 999999 |
+| 2433 | ញូវដេលហ៊ី | 999999 |
+| 2434 | ញូវម៉ិកស៊ីកូ | 999999 |
+| 2435 | ញូវយ៉ក | 999999 |
+| 2436 | ញូវហាំសៀ | 999999 |
+| 2437 | ញូហ្វោនឡេន និង ឡាប្រាឌ័រ | 999999 |
+| 2438 | ញូហ្សេលែនដ៍ | 999999 |
+| 2439 | ញើស | 999999 |
+| 2440 | ញៀន | 999999 |
+| 2441 | ញេច | 999999 |
+| 2442 | ញោម | 999999 |
+| 2443 | ញោមស្រី | 999999 |
+| 2444 | ញ៉ាំបាយ | 999999 |
+| 2445 | ញ៉ូប្យូម | 999999 |
+| 2446 | ញ័រ | 999999 |
+| 2447 | ដក | 999999 |
+| 2448 | ដកខិម | 999999 |
+| 2449 | ដកដង្ហើម | 999999 |
+| 2450 | ដកស្រង់ | 999999 |
+| 2451 | ដង | 999999 |
+| 2452 | ដងក្ដារ | 999999 |
+| 2453 | ដងក្ដោង | 999999 |
+| 2454 | ដងទង់ | 999999 |
+| 2455 | ដងប៉ាកកា | 999999 |
+| 2456 | ដងប៉ាកកាគ្លី | 999999 |
+| 2457 | ដងប៉ាកាឃ្លី | 999999 |
+| 2458 | ដងរែក | 999999 |
+| 2459 | ដង្កាត់ | 999999 |
+| 2460 | ដង្កូវ | 999999 |
+| 2461 | ដង្កែ | 999999 |
+| 2462 | ដង្ហិត | 999999 |
+| 2463 | ដង្ហើម | 999999 |
+| 2464 | ដង្ហើមភ្នំភ្លើង | 999999 |
+| 2465 | ដង្ហែ | 999999 |
+| 2466 | ដង្ហែក្បួន | 999999 |
+| 2467 | ដដុស | 999999 |
+| 2468 | ដដែល | 999999 |
+| 2469 | ដណ្ដប់ | 999999 |
+| 2470 | ដណ្ដាំ | 999999 |
+| 2471 | ដណ្ដឹង | 999999 |
+| 2472 | ដទៃ | 999999 |
+| 2473 | ដបទឹកខ្មៅ | 999999 |
+| 2474 | ដប់បី | 999999 |
+| 2475 | ដប់បួន | 999999 |
+| 2476 | ដប់ប្រាំ | 999999 |
+| 2477 | ដប់ប្រាំបី | 999999 |
+| 2478 | ដប់ប្រាំបួន | 999999 |
+| 2479 | ដប់ប្រាំពីរ | 999999 |
+| 2480 | ដប់ប្រាំមួយ | 999999 |
+| 2481 | ដប់ពីរ | 999999 |
+| 2482 | ដប់មួយ | 999999 |
+| 2483 | ដរាប | 999999 |
+| 2484 | ដរាបណា | 999999 |
+| 2485 | ដល់ក | 999999 |
+| 2486 | ដល់ទៅ | 999999 |
+| 2487 | ដា | 999999 |
+| 2488 | ដាកា | 999999 |
+| 2489 | ដាកូតាខាងជើង | 999999 |
+| 2490 | ដាក់ | 999999 |
+| 2491 | ដាក់បាត្រ | 999999 |
+| 2492 | ដាក់ផ្នួស | 999999 |
+| 2493 | ដាច់ | 999999 |
+| 2494 | ដាណឺម៉ាក | 999999 |
+| 2495 | ដាន | 999999 |
+| 2496 | ដាប់ | 999999 |
+| 2497 | ដាម | 999999 |
+| 2498 | ដាម៉ាស | 999999 |
+| 2499 | ដារ | 999999 |
+| 2500 | ដាល | 999999 |
+| 2501 | ដាវ | 999999 |
+| 2502 | ដាស់ | 999999 |
+| 2503 | ដាំងដុង | 999999 |
+| 2504 | ដាំដែង | 999999 |
+| 2505 | ដិត | 999999 |
+| 2506 | ដីកា | 999999 |
+| 2507 | ដីខ្សាច់ | 999999 |
+| 2508 | ដីគោក | 999999 |
+| 2509 | ដីធ្លី | 999999 |
+| 2510 | ដីស | 999999 |
+| 2511 | ដីសណ្ដ | 999999 |
+| 2512 | ដីស្អិត | 999999 |
+| 2513 | ដីឥដ្ឋ | 999999 |
+| 2514 | ដឹកជញ្ជូន | 999999 |
+| 2515 | ដឹកដឿ | 999999 |
+| 2516 | ដឹកនាំ | 999999 |
+| 2517 | ដឹងខ្លួន | 999999 |
+| 2518 | ដឹងគុណ | 999999 |
+| 2519 | ដឺក្រេ | 999999 |
+| 2520 | ដុល្លារ | 999999 |
+| 2521 | ដុសលាង | 999999 |
+| 2522 | ដុំដៃ | 999999 |
+| 2523 | ដុំថ្ម | 999999 |
+| 2524 | ដុះ | 999999 |
+| 2525 | ដូច | 999999 |
+| 2526 | ដូចគ្នា | 999999 |
+| 2527 | ដូចជា | 999999 |
+| 2528 | ដូច្នឹង | 999999 |
+| 2529 | ដូច្នេះ | 999999 |
+| 2530 | ដូច្នោះ | 999999 |
+| 2531 | ដូន | 999999 |
+| 2532 | ដូនកែវ | 999999 |
+| 2533 | ដូនជី | 999999 |
+| 2534 | ដូយ៌ដន្ត្រី | 999999 |
+| 2535 | ដូរ | 999999 |
+| 2536 | ដូរ្យដន្ត្រី | 999999 |
+| 2537 | ដូហា | 999999 |
+| 2538 | ដួងចៃ | 999999 |
+| 2539 | ដើម | 999999 |
+| 2540 | ដើមកំណើត | 999999 |
+| 2541 | ដើមកំណើតពាក្យ | 999999 |
+| 2542 | ដើមចោទ | 999999 |
+| 2543 | ដើមឈើ | 999999 |
+| 2544 | ដើមដូង | 999999 |
+| 2545 | ដើមណូអែល | 999999 |
+| 2546 | ដើមទ្រូង | 999999 |
+| 2547 | ដើមប្រេងខ្យល់ | 999999 |
+| 2548 | ដើម្បី | 999999 |
+| 2549 | ដើម្បីឲ្យ | 999999 |
+| 2550 | ដើរ | 999999 |
+| 2551 | ដើរខ្យល់ | 999999 |
+| 2552 | ដើរចេញ | 999999 |
+| 2553 | ដើរតួ | 999999 |
+| 2554 | ដើរទេស | 999999 |
+| 2555 | ដើរទៅ | 999999 |
+| 2556 | ដើរមក | 999999 |
+| 2557 | ដើរលេង | 999999 |
+| 2558 | ដើរហើរ | 999999 |
+| 2559 | ដៀប | 999999 |
+| 2560 | ដៀល | 999999 |
+| 2561 | ដៀវ | 999999 |
+| 2562 | ដេក | 999999 |
+| 2563 | ដេកលក់ | 999999 |
+| 2564 | ដេញ | 999999 |
+| 2565 | ដេញតាម | 999999 |
+| 2566 | ដេញថ្លៃ | 999999 |
+| 2567 | ដេរ | 999999 |
+| 2568 | ដេរីវេ | 999999 |
+| 2569 | ដេឡាវែរ | 999999 |
+| 2570 | ដែក | 999999 |
+| 2571 | ដែកកេះ | 999999 |
+| 2572 | ដែកគោល | 999999 |
+| 2573 | ដែកចោះ | 999999 |
+| 2574 | ដែកថែប | 999999 |
+| 2575 | ដែន | 999999 |
+| 2576 | ដែនដី | 999999 |
+| 2577 | ដែនដីភាគពាយ័ព្យ | 999999 |
+| 2578 | ដែនដីរដ្ឋធានីអូស្ត្រាលី | 999999 |
+| 2579 | ដែនអាកាស | 999999 |
+| 2580 | ដែរ | 999999 |
+| 2581 | ដែល | 999999 |
+| 2582 | ដែលខឹង | 999999 |
+| 2583 | ដែលចំហរ | 999999 |
+| 2584 | ដែលបើក | 999999 |
+| 2585 | ដែលសាហាវ | 999999 |
+| 2586 | ដៃ | 999999 |
+| 2587 | ដៃគូ | 999999 |
+| 2588 | ដៃជណ្ដើរ | 999999 |
+| 2589 | ដៃសមុទ្រ | 999999 |
+| 2590 | ដោត | 999999 |
+| 2591 | ដោយ | 999999 |
+| 2592 | ដោយគ្មាន | 999999 |
+| 2593 | ដោយសារ | 999999 |
+| 2594 | ដោយសារតែ | 999999 |
+| 2595 | ដោះ | 999999 |
+| 2596 | ដោះខោអាវ | 999999 |
+| 2597 | ដោះស្រាយ | 999999 |
+| 2598 | ដៅ | 999999 |
+| 2599 | ដំណក | 999999 |
+| 2600 | ដំណល់ | 999999 |
+| 2601 | ដំណាក់ | 999999 |
+| 2602 | ដំណាក់កាល | 999999 |
+| 2603 | ដំណាក់អយស្ម័យយាន | 999999 |
+| 2604 | ដំណាប់ | 999999 |
+| 2605 | ដំណាល | 999999 |
+| 2606 | ដំណាស់ | 999999 |
+| 2607 | ដំណាំ | 999999 |
+| 2608 | ដំណឹង | 999999 |
+| 2609 | ដំណឹងពាណិជ្ជកម្ម | 999999 |
+| 2610 | ដំណឹងល្អ | 999999 |
+| 2611 | ដំណុស | 999999 |
+| 2612 | ដំណុះ | 999999 |
+| 2613 | ដំណួច | 999999 |
+| 2614 | ដំណើប | 999999 |
+| 2615 | ដំណើរ | 999999 |
+| 2616 | ដំណើរការ | 999999 |
+| 2617 | ដំណើរដេកលក់ | 999999 |
+| 2618 | ដំណៀល | 999999 |
+| 2619 | ដំណេក | 999999 |
+| 2620 | ដំណេរ | 999999 |
+| 2621 | ដំណែង | 999999 |
+| 2622 | ដំណែល | 999999 |
+| 2623 | ដំណោះ | 999999 |
+| 2624 | ដំណោះស្រាយ | 999999 |
+| 2625 | ដំបង | 999999 |
+| 2626 | ដំបងនេសាទ | 999999 |
+| 2627 | ដំបងយក្ស | 999999 |
+| 2628 | ដំបូន្មាន | 999999 |
+| 2629 | ដំបូល | 999999 |
+| 2630 | ដំបេ | 999999 |
+| 2631 | ដំបែ | 999999 |
+| 2632 | ដំបៅ | 999999 |
+| 2633 | ដំបៅក្លាយ | 999999 |
+| 2634 | ដំបៅរលួយ | 999999 |
+| 2635 | ដំបៅស៊ីជើង | 999999 |
+| 2636 | ដំរីទឹក | 999999 |
+| 2637 | ដំរីស | 999999 |
+| 2638 | ដំឡូង | 999999 |
+| 2639 | ដំឡូងជ្វា | 999999 |
+| 2640 | ដំឡូងបារាំង | 999999 |
+| 2641 | ដំឡូងបារាំងបំពង | 999999 |
+| 2642 | ដំឡើង | 999999 |
+| 2643 | ដ្ឋាន | 999999 |
+| 2644 | ដ្បិត | 999999 |
+| 2645 | ដ្រូន | 999999 |
+| 2646 | ឋ | 999999 |
+| 2647 | ឋាន | 999999 |
+| 2648 | ឋាននរក | 999999 |
+| 2649 | ឋានវតី | 999999 |
+| 2650 | ឋានសួគ៌ | 999999 |
+| 2651 | ឋានៈ | 999999 |
+| 2652 | ឋិត | 999999 |
+| 2653 | ឌ | 999999 |
+| 2654 | ឌាកា | 999999 |
+| 2655 | ឌាក៌នី | 999999 |
+| 2656 | ឌាឌិម | 999999 |
+| 2657 | ឌិត | 999999 |
+| 2658 | ឌិន | 999999 |
+| 2659 | ឌិម្ភា | 999999 |
+| 2660 | ឌីជីថល | 999999 |
+| 2661 | ឌីណូស័រ | 999999 |
+| 2662 | ឌីប្លូម | 999999 |
+| 2663 | ឌីប្លូម៉ាត | 999999 |
+| 2664 | ឌីវីឌី | 999999 |
+| 2665 | ឌីសប្រូស្យូម | 999999 |
+| 2666 | ឌីអិនអេ | 999999 |
+| 2667 | ឌុដាន់ | 999999 |
+| 2668 | ឌុយប្លាំង | 999999 |
+| 2669 | ឌុល | 999999 |
+| 2670 | ឌូបៃ | 999999 |
+| 2671 | ឌូយ | 999999 |
+| 2672 | ឌូស្ហាន់បេ | 999999 |
+| 2673 | ឌួង | 999999 |
+| 2674 | ឍ | 999999 |
+| 2675 | ណា | 999999 |
+| 2676 | ណាគ្រី | 999999 |
+| 2677 | ណាតូ | 999999 |
+| 2678 | ណាមីប៊ី | 999999 |
+| 2679 | ណារី | 999999 |
+| 2680 | ណាសារ៉ែត | 999999 |
+| 2681 | ណាស៊ី | 999999 |
+| 2682 | ណាស៊ីនិយម | 999999 |
+| 2683 | ណាំង | 999999 |
+| 2684 | ណាំងតាលុង | 999999 |
+| 2685 | ណឺត្រុង | 999999 |
+| 2686 | ណឺរ៉ូន | 999999 |
+| 2687 | ណូវ៉ាស្កូស៊ី | 999999 |
+| 2688 | ណូអែល | 999999 |
+| 2689 | ណួកសុត | 999999 |
+| 2690 | ណេដឺរឡន់ថ៍ | 999999 |
+| 2691 | ណេប៊ុយឡា | 999999 |
+| 2692 | ណេប្រាស្កា | 999999 |
+| 2693 | ណេវ៉ាដា | 999999 |
+| 2694 | ណេះ | 999999 |
+| 2695 | ណែ | 999999 |
+| 2696 | ណែន | 999999 |
+| 2697 | ណែនាំ | 999999 |
+| 2698 | ណែម | 999999 |
+| 2699 | ណោះ | 999999 |
+| 2700 | ណ្វៃយ៉ូ | 999999 |
+| 2701 | តក់ៗ | 999999 |
+| 2702 | តក្ក | 999999 |
+| 2703 | តក្កកម្ម | 999999 |
+| 2704 | តង់ | 999999 |
+| 2705 | តង់ត្ណិ | 999999 |
+| 2706 | តង់សង់ | 999999 |
+| 2707 | តង់ស្យុង | 999999 |
+| 2708 | តង់ហ្សានី | 999999 |
+| 2709 | តង្ករ | 999999 |
+| 2710 | តង្កៀប | 999999 |
+| 2711 | តង្វាយ | 999999 |
+| 2712 | តជ្ជារី | 999999 |
+| 2713 | តនយា | 999999 |
+| 2714 | តន័យ | 999999 |
+| 2715 | តន្តិភាសា | 999999 |
+| 2716 | តន្តី | 999999 |
+| 2717 | តន្ត្រី | 999999 |
+| 2718 | តន្ត្រីប្រគំ | 999999 |
+| 2719 | តប | 999999 |
+| 2720 | តប់ប្រមល់ | 999999 |
+| 2721 | តម្កាត់ | 999999 |
+| 2722 | តម្បាញ | 999999 |
+| 2723 | តម្បៀត | 999999 |
+| 2724 | តម្ពែក | 999999 |
+| 2725 | តម្រង | 999999 |
+| 2726 | តម្រងនោម | 999999 |
+| 2727 | តម្រងមូត្រ | 999999 |
+| 2728 | តម្រា | 999999 |
+| 2729 | តម្រុយ | 999999 |
+| 2730 | តម្រូវ | 999999 |
+| 2731 | តម្រូវការ | 999999 |
+| 2732 | តម្រួត | 999999 |
+| 2733 | តម្រៀប | 999999 |
+| 2734 | តម្រេក | 999999 |
+| 2735 | តម្លា | 999999 |
+| 2736 | តម្លឹង | 999999 |
+| 2737 | តម្លៃ | 999999 |
+| 2738 | តម្លោះ | 999999 |
+| 2739 | តលភូមិ | 999999 |
+| 2740 | តវ៉ា | 999999 |
+| 2741 | តស៊ូ | 999999 |
+| 2742 | តស្ករ | 999999 |
+| 2743 | តា | 999999 |
+| 2744 | តាកូម៉ា | 999999 |
+| 2745 | តាកែវ | 999999 |
+| 2746 | តាក់ | 999999 |
+| 2747 | តាក់ស៊ី | 999999 |
+| 2748 | តាខ្មៅ | 999999 |
+| 2749 | តាង | 999999 |
+| 2750 | តាជីគីស្ថាន | 999999 |
+| 2751 | តាណូអែល | 999999 |
+| 2752 | តាត | 999999 |
+| 2753 | តានតឹង | 999999 |
+| 2754 | តានា | 999999 |
+| 2755 | តាប | 999999 |
+| 2756 | តាម | 999999 |
+| 2757 | តាមចន្លោះ | 999999 |
+| 2758 | តាមច្បាប់ | 999999 |
+| 2759 | តាមដាន | 999999 |
+| 2760 | តាមផ្លូវ | 999999 |
+| 2761 | តាមពិត | 999999 |
+| 2762 | តាមរយៈ | 999999 |
+| 2763 | តាយ | 999999 |
+| 2764 | តាយប៉ាន | 999999 |
+| 2765 | តាយសាក | 999999 |
+| 2766 | តាយស៊ីវ | 999999 |
+| 2767 | តាយហោង | 999999 |
+| 2768 | តារា | 999999 |
+| 2769 | តារាង | 999999 |
+| 2770 | តារាងកាល | 999999 |
+| 2771 | តារាងខួបធាតុគីមី | 999999 |
+| 2772 | តារានិករ | 999999 |
+| 2773 | តារាយាន | 999999 |
+| 2774 | តារារណប | 999999 |
+| 2775 | តារាវលី | 999999 |
+| 2776 | តារាវិទូ | 999999 |
+| 2777 | តារាសណ្ឋាន | 999999 |
+| 2778 | តារាសាស្ត្រ | 999999 |
+| 2779 | តាល | 999999 |
+| 2780 | តាលព្រឹក្ស | 999999 |
+| 2781 | តាលិន | 999999 |
+| 2782 | តាលីបង់ | 999999 |
+| 2783 | តាវៅ | 999999 |
+| 2784 | តាសក់ | 999999 |
+| 2785 | តាស្កិន | 999999 |
+| 2786 | តាហ៊រ | 999999 |
+| 2787 | តាំងចិត្ត | 999999 |
+| 2788 | តាំងតែពី | 999999 |
+| 2789 | តាំងពី | 999999 |
+| 2790 | តាំងម៉ែ | 999999 |
+| 2791 | តាំងឱ | 999999 |
+| 2792 | តិកនិក | 999999 |
+| 2793 | តិច | 999999 |
+| 2794 | តិចតួច | 999999 |
+| 2795 | តិចនេចូម | 999999 |
+| 2796 | តិចសាស | 999999 |
+| 2797 | តិណជាតិ | 999999 |
+| 2798 | តិណពេទ្យ | 999999 |
+| 2799 | តិណភូមិ | 999999 |
+| 2800 | តិន្នីស | 999999 |
+| 2801 | តិរច្ឆាន | 999999 |
+| 2802 | តិះ | 999999 |
+| 2803 | តិះដៀល | 999999 |
+| 2804 | តីរវិថី | 999999 |
+| 2805 | តឹកកែ | 999999 |
+| 2806 | តឹកតាង | 999999 |
+| 2807 | តឹងរ៉ឹង | 999999 |
+| 2808 | តុកតុក | 999999 |
+| 2809 | តុក្កតា | 999999 |
+| 2810 | តុងទីន | 999999 |
+| 2811 | តុច្ចភាព | 999999 |
+| 2812 | តុជាង | 999999 |
+| 2813 | តុបតែង | 999999 |
+| 2814 | តុរិយាង្គ | 999999 |
+| 2815 | តុល | 999999 |
+| 2816 | តុលា | 999999 |
+| 2817 | តុលាការ | 999999 |
+| 2818 | តុលាការកំពូល | 999999 |
+| 2819 | តុល្យ | 999999 |
+| 2820 | តុស្តី | 999999 |
+| 2821 | តូក្យូ | 999999 |
+| 2822 | តូចតាច | 999999 |
+| 2823 | តូយ៌តន្ត្រី | 999999 |
+| 2824 | តូរ៉ា | 999999 |
+| 2825 | តូរ៉ុនតូ | 999999 |
+| 2826 | តូរ្យតន្ត្រី | 999999 |
+| 2827 | តូហ្គោ | 999999 |
+| 2828 | តួកគី | 999999 |
+| 2829 | តួកំប្លែង | 999999 |
+| 2830 | តួខ្លួន | 999999 |
+| 2831 | តួនាទី | 999999 |
+| 2832 | តួប៊ីន | 999999 |
+| 2833 | តួយ៉ាង | 999999 |
+| 2834 | តួរមិនីស្ថាន | 999999 |
+| 2835 | តួលេខ | 999999 |
+| 2836 | តួអក្សរ | 999999 |
+| 2837 | តើ | 999999 |
+| 2838 | តើក | 999999 |
+| 2839 | តើន | 999999 |
+| 2840 | តើប៉ុន្មាន | 999999 |
+| 2841 | តើយ | 999999 |
+| 2842 | តើអ្នកនិយាយភាសាខ្មែរទេ | 999999 |
+| 2843 | តើអ្នកនិយាយភាសាអង់គ្លេសទេ | 999999 |
+| 2844 | តើអ្នកមានអាយុប៉ុន្មានហើយ | 999999 |
+| 2845 | តើអ្នករៀបការហើយឬនៅ | 999999 |
+| 2846 | តឿ | 999999 |
+| 2847 | តឿន | 999999 |
+| 2848 | តៀជីវ | 999999 |
+| 2849 | តៀប | 999999 |
+| 2850 | តៀម | 999999 |
+| 2851 | តេកអៀ | 999999 |
+| 2852 | តេណេសស៊ី | 999999 |
+| 2853 | តេតាណូស | 999999 |
+| 2854 | តេស្ត | 999999 |
+| 2855 | តេស្តូស្តេរ៉ូន | 999999 |
+| 2856 | តេហេរ៉ង់ | 999999 |
+| 2857 | តេឡេ | 999999 |
+| 2858 | តេឡេក្រាម | 999999 |
+| 2859 | តេឡេហ្វូន | 999999 |
+| 2860 | តែ | 999999 |
+| 2861 | តែខ្មៅ | 999999 |
+| 2862 | តែគជ់ | 999999 |
+| 2863 | តែង | 999999 |
+| 2864 | តែងតែ | 999999 |
+| 2865 | តែនតិ៍ | 999999 |
+| 2866 | តែនត្ណិ | 999999 |
+| 2867 | តែន្និស | 999999 |
+| 2868 | តែបៃតង | 999999 |
+| 2869 | តែម | 999999 |
+| 2870 | តែមប្រិ៍ | 999999 |
+| 2871 | តែម្ដង | 999999 |
+| 2872 | តែលួ | 999999 |
+| 2873 | តែឯង | 999999 |
+| 2874 | តៃកុង | 999999 |
+| 2875 | តៃប៉ិ | 999999 |
+| 2876 | តៃវ៉ាន់ | 999999 |
+| 2877 | តោ | 999999 |
+| 2878 | តោក | 999999 |
+| 2879 | តោង | 999999 |
+| 2880 | តោន | 999999 |
+| 2881 | តៅ | 999999 |
+| 2882 | តៅស៊ន | 999999 |
+| 2883 | តៅហ៊ូ | 999999 |
+| 2884 | តំណក់ | 999999 |
+| 2885 | តំណភ្ជាប់ | 999999 |
+| 2886 | តំណាង | 999999 |
+| 2887 | តំណាប់ | 999999 |
+| 2888 | តំណាល | 999999 |
+| 2889 | តំណិះ | 999999 |
+| 2890 | តំណូច | 999999 |
+| 2891 | តំណែង | 999999 |
+| 2892 | តំបន់បង្កប់មីន | 999999 |
+| 2893 | តំបន់សង្គ្រាម | 999999 |
+| 2894 | តំបាញ | 999999 |
+| 2895 | តំពក់ | 999999 |
+| 2896 | តំរង់ | 999999 |
+| 2897 | តំរិះ | 999999 |
+| 2898 | តំរិះវិជ្ជា | 999999 |
+| 2899 | តំរៀប | 999999 |
+| 2900 | តំឡឹង | 999999 |
+| 2901 | ត្នោត | 999999 |
+| 2902 | ត្បាល់ | 999999 |
+| 2903 | ត្បិតត្បៀត | 999999 |
+| 2904 | ត្បូង | 999999 |
+| 2905 | ត្បូងឃ្មុំ | 999999 |
+| 2906 | ត្បៀត | 999999 |
+| 2907 | ត្មាត | 999999 |
+| 2908 | ត្មោង | 999999 |
+| 2909 | ត្រ | 999999 |
+| 2910 | ត្រកាល | 999999 |
+| 2911 | ត្រកូល | 999999 |
+| 2912 | ត្រកួត | 999999 |
+| 2913 | ត្រកួន | 999999 |
+| 2914 | ត្រងាល | 999999 |
+| 2915 | ត្រងោល | 999999 |
+| 2916 | ត្រង់ស្វមម៉ាទ័រ | 999999 |
+| 2917 | ត្រចៀក | 999999 |
+| 2918 | ត្រចៀកក្រាញ់ | 999999 |
+| 2919 | ត្រជាក់ | 999999 |
+| 2920 | ត្រដុស | 999999 |
+| 2921 | ត្រដេវ | 999999 |
+| 2922 | ត្រដោះ | 999999 |
+| 2923 | ត្រណាប់ | 999999 |
+| 2924 | ត្រថុក | 999999 |
+| 2925 | ត្របក | 999999 |
+| 2926 | ត្របកភ្នែក | 999999 |
+| 2927 | ត្របែក | 999999 |
+| 2928 | ត្របែង | 999999 |
+| 2929 | ត្រប៉ែ | 999999 |
+| 2930 | ត្រប់ | 999999 |
+| 2931 | ត្រពាំង | 999999 |
+| 2932 | ត្រពោក | 999999 |
+| 2933 | ត្រយូង | 999999 |
+| 2934 | ត្រយូងចេក | 999999 |
+| 2935 | ត្រល់ | 999999 |
+| 2936 | ត្រសក់ | 999999 |
+| 2937 | ត្រសាល់ | 999999 |
+| 2938 | ត្រសេះ | 999999 |
+| 2939 | ត្រឡប់ | 999999 |
+| 2940 | ត្រឡប់មកវិញ | 999999 |
+| 2941 | ត្រឡាច | 999999 |
+| 2942 | ត្រឡែងកែង | 999999 |
+| 2943 | ត្រាក់ | 999999 |
+| 2944 | ត្រាក់ទ័រ | 999999 |
+| 2945 | ត្រាក់ទ័រស្ទូច | 999999 |
+| 2946 | ត្រាច | 999999 |
+| 2947 | ត្រាជូ | 999999 |
+| 2948 | ត្រាញ់ | 999999 |
+| 2949 | ត្រាប់ | 999999 |
+| 2950 | ត្រាវ | 999999 |
+| 2951 | ត្រាស់ | 999999 |
+| 2952 | ត្រាំវ៉ៃ | 999999 |
+| 2953 | ត្រីកោណ | 999999 |
+| 2954 | ត្រីកោណកែង | 999999 |
+| 2955 | ត្រីចក្រយាន | 999999 |
+| 2956 | ត្រីបុរី | 999999 |
+| 2957 | ត្រីបំពង | 999999 |
+| 2958 | ត្រីមាស | 999999 |
+| 2959 | ត្រីមឹក | 999999 |
+| 2960 | ត្រីវិស័យ | 999999 |
+| 2961 | ត្រីសព្ទ | 999999 |
+| 2962 | ត្រឹម | 999999 |
+| 2963 | ត្រឹមតែ | 999999 |
+| 2964 | ត្រឹមត្រូវ | 999999 |
+| 2965 | ត្រុយ | 999999 |
+| 2966 | ត្រូវ | 999999 |
+| 2967 | ត្រូវការ | 999999 |
+| 2968 | ត្រូវតែ | 999999 |
+| 2969 | ត្រូវលើ | 999999 |
+| 2970 | ត្រួត | 999999 |
+| 2971 | ត្រួតត្រា | 999999 |
+| 2972 | ត្រួតពិនិត្យ | 999999 |
+| 2973 | ត្រើយ | 999999 |
+| 2974 | ត្រៀម | 999999 |
+| 2975 | ត្រៀមខ្លួនជាស្រេច | 999999 |
+| 2976 | ត្រេក | 999999 |
+| 2977 | ត្រែ | 999999 |
+| 2978 | ត្រៃចីវរ | 999999 |
+| 2979 | ត្រៃបិដក | 999999 |
+| 2980 | ត្រៈ | 999999 |
+| 2981 | ត្លុក | 999999 |
+| 2982 | ត្លុម | 999999 |
+| 2983 | ត្សារ | 999999 |
+| 2984 | ត្អូ | 999999 |
+| 2985 | ត្អូញ | 999999 |
+| 2986 | ត្អើក | 999999 |
+| 2987 | ថងមួន | 999999 |
+| 2988 | ថង់ | 999999 |
+| 2989 | ថង់ដេក | 999999 |
+| 2990 | ថង់ប្លាស្ទិក | 999999 |
+| 2991 | ថង់យាម | 999999 |
+| 2992 | ថត | 999999 |
+| 2993 | ថតកុន | 999999 |
+| 2994 | ថតបង្កក | 999999 |
+| 2995 | ថតរូប | 999999 |
+| 2996 | ថន | 999999 |
+| 2997 | ថនិកសត្វ | 999999 |
+| 2998 | ថនៈ | 999999 |
+| 2999 | ថយ | 999999 |
+| 3000 | ថលជលិក | 999999 |
+| 3001 | ថលជលិកសត្វ | 999999 |
+| 3002 | ថវិកា | 999999 |
+| 3003 | ថា | 999999 |
+| 3004 | ថាន | 999999 |
+| 3005 | ថាមពល | 999999 |
+| 3006 | ថាលគមន៍ | 999999 |
+| 3007 | ថាលសព្ទ | 999999 |
+| 3008 | ថាស | 999999 |
+| 3009 | ថាសជញ្ជីង | 999999 |
+| 3010 | ថាំង | 999999 |
+| 3011 | ថា៖ | 999999 |
+| 3012 | ថីមិន | 999999 |
+| 3013 | ថើប | 999999 |
+| 3014 | ថេរ | 999999 |
+| 3015 | ថេរវាទ | 999999 |
+| 3016 | ថែ | 999999 |
+| 3017 | ថែម | 999999 |
+| 3018 | ថែមទាំង | 999999 |
+| 3019 | ថែមទៀត | 999999 |
+| 3020 | ថែរក្សា | 999999 |
+| 3021 | ថៃ | 999999 |
+| 3022 | ថៃឡង់ | 999999 |
+| 3023 | ថៃឡង់ដ៍ | 999999 |
+| 3024 | ថោក | 999999 |
+| 3025 | ថោះ | 999999 |
+| 3026 | ថៅកែ | 999999 |
+| 3027 | ថ្ករ | 999999 |
+| 3028 | ថ្កាត់ | 999999 |
+| 3029 | ថ្កុល | 999999 |
+| 3030 | ថ្កូវ | 999999 |
+| 3031 | ថ្កើង | 999999 |
+| 3032 | ថ្កៀប | 999999 |
+| 3033 | ថ្គាម | 999999 |
+| 3034 | ថ្គាមទាល់ | 999999 |
+| 3035 | ថ្ងាស | 999999 |
+| 3036 | ថ្ងៃ | 999999 |
+| 3037 | ថ្ងៃកើត | 999999 |
+| 3038 | ថ្ងៃកំណើត | 999999 |
+| 3039 | ថ្ងៃខួប | 999999 |
+| 3040 | ថ្ងៃខែឆ្នាំកំណើត | 999999 |
+| 3041 | ថ្ងៃចន្ទ | 999999 |
+| 3042 | ថ្ងៃឈប់បុណ្យ | 999999 |
+| 3043 | ថ្ងៃឈប់សម្រាក | 999999 |
+| 3044 | ថ្ងៃឈប់សំរាក | 999999 |
+| 3045 | ថ្ងៃត្រង់ | 999999 |
+| 3046 | ថ្ងៃនេះ | 999999 |
+| 3047 | ថ្ងៃពុធ | 999999 |
+| 3048 | ថ្ងៃព្រហស្បតិ៍ | 999999 |
+| 3049 | ថ្ងៃម្សិល | 999999 |
+| 3050 | ថ្ងៃម្សិលមិញ | 999999 |
+| 3051 | ថ្ងៃរះ | 999999 |
+| 3052 | ថ្ងៃលិច | 999999 |
+| 3053 | ថ្ងៃលំហែ | 999999 |
+| 3054 | ថ្ងៃសីល | 999999 |
+| 3055 | ថ្ងៃសុក្រ | 999999 |
+| 3056 | ថ្ងៃសៅរ៍ | 999999 |
+| 3057 | ថ្ងៃអង្គារ | 999999 |
+| 3058 | ថ្ងៃអាទិត្យ | 999999 |
+| 3059 | ថ្នល់ | 999999 |
+| 3060 | ថ្នាក់ | 999999 |
+| 3061 | ថ្នាក់កណ្ដាល | 999999 |
+| 3062 | ថ្នាក់ពាក្យ | 999999 |
+| 3063 | ថ្នាក់រៀន | 999999 |
+| 3064 | ថ្នាល | 999999 |
+| 3065 | ថ្នាំ | 999999 |
+| 3066 | ថ្នាំកក់ | 999999 |
+| 3067 | ថ្នាំកាត់ក្អែល | 999999 |
+| 3068 | ថ្នាំង | 999999 |
+| 3069 | ថ្នាំជក់ | 999999 |
+| 3070 | ថ្នាំញៀន | 999999 |
+| 3071 | ថ្នាំដុសធ្មេញ | 999999 |
+| 3072 | ថ្នាំពុល | 999999 |
+| 3073 | ថ្នាំលាប | 999999 |
+| 3074 | ថ្នាំលេប | 999999 |
+| 3075 | ថ្នាំសន្លប់ | 999999 |
+| 3076 | ថ្នឹង | 999999 |
+| 3077 | ថ្នូរ | 999999 |
+| 3078 | ថ្ពក់ | 999999 |
+| 3079 | ថ្ពាល់ | 999999 |
+| 3080 | ថ្ពាល់គូថ | 999999 |
+| 3081 | ថ្ពែក | 999999 |
+| 3082 | ថ្មកំបោរ | 999999 |
+| 3083 | ថ្មខ្សាច់ | 999999 |
+| 3084 | ថ្មគគ្រាត | 999999 |
+| 3085 | ថ្មអាចម៍ផ្កាយ | 999999 |
+| 3086 | ថ្មីៗ | 999999 |
+| 3087 | ថ្មើរ | 999999 |
+| 3088 | ថ្មើរជើង | 999999 |
+| 3089 | ថ្លង់ | 999999 |
+| 3090 | ថ្លា | 999999 |
+| 3091 | ថ្លាន់ | 999999 |
+| 3092 | ថ្លុក | 999999 |
+| 3093 | ថ្លើង | 999999 |
+| 3094 | ថ្លើម | 999999 |
+| 3095 | ថ្លែង | 999999 |
+| 3096 | ថ្លែងការណ៍ | 999999 |
+| 3097 | ថ្លែន | 999999 |
+| 3098 | ថ្លៃ | 999999 |
+| 3099 | ថ្លៃថ្នូរ | 999999 |
+| 3100 | ថ្លៃទេ | 999999 |
+| 3101 | ថ្វាយ | 999999 |
+| 3102 | ថ្វី | 999999 |
+| 3103 | ថ្វីបើ | 999999 |
+| 3104 | ទក្សិណ | 999999 |
+| 3105 | ទង | 999999 |
+| 3106 | ទងផ្ចិត | 999999 |
+| 3107 | ទង់ដែង | 999999 |
+| 3108 | ទង្គិច | 999999 |
+| 3109 | ទង្វើ | 999999 |
+| 3110 | ទណ្ឌ | 999999 |
+| 3111 | ទណ្ឌកម្ម | 999999 |
+| 3112 | ទណ្ឌកិច្ច | 999999 |
+| 3113 | ទណ្ឌឃាដ | 999999 |
+| 3114 | ទណ្ឌវាទ | 999999 |
+| 3115 | ទទាទ្រូងលឿង | 999999 |
+| 3116 | ទទឹក | 999999 |
+| 3117 | ទទឹម | 999999 |
+| 3118 | ទទូច | 999999 |
+| 3119 | ទទួល | 999999 |
+| 3120 | ទទួលខុសត្រូវ | 999999 |
+| 3121 | ទទួលទាន | 999999 |
+| 3122 | ទទួលស្គាល់ | 999999 |
+| 3123 | ទទេ | 999999 |
+| 3124 | ទន់ | 999999 |
+| 3125 | ទន្ត | 999999 |
+| 3126 | ទន្ទឹង | 999999 |
+| 3127 | ទន្ទឹម | 999999 |
+| 3128 | ទន្ទេញ | 999999 |
+| 3129 | ទន្ទ្រាន | 999999 |
+| 3130 | ទន្លាប់ | 999999 |
+| 3131 | ទន្លេ | 999999 |
+| 3132 | ទន្លេសាប | 999999 |
+| 3133 | ទន្សាយ | 999999 |
+| 3134 | ទន្សាយគល់ | 999999 |
+| 3135 | ទន្សាយស្លឹក | 999999 |
+| 3136 | ទម្ងន់ | 999999 |
+| 3137 | ទម្រ | 999999 |
+| 3138 | ទម្រង់ | 999999 |
+| 3139 | ទម្រង់ស័ក្តិ | 999999 |
+| 3140 | ទម្លាក់ | 999999 |
+| 3141 | ទម្លាប់ | 999999 |
+| 3142 | ទល់ដែន | 999999 |
+| 3143 | ទសជាតក | 999999 |
+| 3144 | ទសបញ្ញត្តិ | 999999 |
+| 3145 | ទសបារមី | 999999 |
+| 3146 | ទសភាគ | 999999 |
+| 3147 | ទសវត្សរ៍ | 999999 |
+| 3148 | ទស្សន | 999999 |
+| 3149 | ទស្សនកិច្ច | 999999 |
+| 3150 | ទស្សនវិជ្ជា | 999999 |
+| 3151 | ទស្សនវិទូ | 999999 |
+| 3152 | ទស្សនា | 999999 |
+| 3153 | ទស្សនាទាន | 999999 |
+| 3154 | ទស្សនាវដ្ដី | 999999 |
+| 3155 | ទស្សនិកជន | 999999 |
+| 3156 | ទស្សនីយភាព | 999999 |
+| 3157 | ទស្សន៍សិល្បៈ | 999999 |
+| 3158 | ទឡ្ហភាព | 999999 |
+| 3159 | ទឡ្ហីករណៈ | 999999 |
+| 3160 | ទឡ្ហៈ | 999999 |
+| 3161 | ទា | 999999 |
+| 3162 | ទាក | 999999 |
+| 3163 | ទាក់ទង | 999999 |
+| 3164 | ទាក់ទាញ | 999999 |
+| 3165 | ទាញ | 999999 |
+| 3166 | ទាញយក | 999999 |
+| 3167 | ទាឋា | 999999 |
+| 3168 | ទាត់ | 999999 |
+| 3169 | ទាន | 999999 |
+| 3170 | ទាន់ហន់ | 999999 |
+| 3171 | ទាប | 999999 |
+| 3172 | ទាម | 999999 |
+| 3173 | ទាមទារ | 999999 |
+| 3174 | ទាយ | 999999 |
+| 3175 | ទាយក | 999999 |
+| 3176 | ទាយាទ | 999999 |
+| 3177 | ទារ | 999999 |
+| 3178 | ទារក | 999999 |
+| 3179 | ទារិកា | 999999 |
+| 3180 | ទារុណ | 999999 |
+| 3181 | ទារុណកម្ម | 999999 |
+| 3182 | ទាល | 999999 |
+| 3183 | ទាល់តែ | 999999 |
+| 3184 | ទាវ | 999999 |
+| 3185 | ទាសី | 999999 |
+| 3186 | ទាហាន | 999999 |
+| 3187 | ទាហានជើងអាកាស | 999999 |
+| 3188 | ទាហានរត់ | 999999 |
+| 3189 | ទាហានរមត់ | 999999 |
+| 3190 | ទាហានស៊ីឈ្នួល | 999999 |
+| 3191 | ទាំង | 999999 |
+| 3192 | ទាំងពីរ | 999999 |
+| 3193 | ទាំងមូល | 999999 |
+| 3194 | ទាំងស្រុង | 999999 |
+| 3195 | ទាំងឡាយ | 999999 |
+| 3196 | ទាំងអស់ | 999999 |
+| 3197 | ទិច | 999999 |
+| 3198 | ទិញ | 999999 |
+| 3199 | ទិដ្ឋន័យ | 999999 |
+| 3200 | ទិដ្ឋភាព | 999999 |
+| 3201 | ទិដ្ឋាការ | 999999 |
+| 3202 | ទិដ្ឋិ | 999999 |
+| 3203 | ទិតៀន | 999999 |
+| 3204 | ទិនិកា | 999999 |
+| 3205 | ទិន្នន័យ | 999999 |
+| 3206 | ទិន្នផល | 999999 |
+| 3207 | ទិព្យ | 999999 |
+| 3208 | ទិព្វ | 999999 |
+| 3209 | ទិវង្គត | 999999 |
+| 3210 | ទិវា | 999999 |
+| 3211 | ទិវាជាតិ | 999999 |
+| 3212 | ទិសខាងកើត | 999999 |
+| 3213 | ទិសខាងលិច | 999999 |
+| 3214 | ទិសដៅ | 999999 |
+| 3215 | ទិសមានាការ | 999999 |
+| 3216 | ទីកន្លែង | 999999 |
+| 3217 | ទីក្រុង | 999999 |
+| 3218 | ទីឃាយុភាព | 999999 |
+| 3219 | ទីឃៈ | 999999 |
+| 3220 | ទីងមោង | 999999 |
+| 3221 | ទីចតរថយន្ត | 999999 |
+| 3222 | ទីចាត់ការ | 999999 |
+| 3223 | ទីជ្រកកោន | 999999 |
+| 3224 | ទីដប់ | 999999 |
+| 3225 | ទីតាន | 999999 |
+| 3226 | ទីតាំង | 999999 |
+| 3227 | ទីទុយ | 999999 |
+| 3228 | ទីទៃ | 999999 |
+| 3229 | ទីនេះ | 999999 |
+| 3230 | ទីនោះ | 999999 |
+| 3231 | ទីន័ង | 999999 |
+| 3232 | ទីបញ្ជាការ | 999999 |
+| 3233 | ទីបេ | 999999 |
+| 3234 | ទីប៉ាឆា | 999999 |
+| 3235 | ទីប្រជុំជន | 999999 |
+| 3236 | ទីប្រឹក្សា | 999999 |
+| 3237 | ទីពិសោធ | 999999 |
+| 3238 | ទីភ្នាក់ងារ | 999999 |
+| 3239 | ទីភ្នាក់ងារសារព័ត៌មាន | 999999 |
+| 3240 | ទីមួយ | 999999 |
+| 3241 | ទីម័រខាងកើត | 999999 |
+| 3242 | ទីរ៉ាណា | 999999 |
+| 3243 | ទីលាន | 999999 |
+| 3244 | ទីលានក្រហម | 999999 |
+| 3245 | ទីលានចាក់សម្រាម | 999999 |
+| 3246 | ទីហ្វុង | 999999 |
+| 3247 | ទឹក | 999999 |
+| 3248 | ទឹកកក | 999999 |
+| 3249 | ទឹកកាម | 999999 |
+| 3250 | ទឹកក្រឡុក | 999999 |
+| 3251 | ទឹកក្រូច | 999999 |
+| 3252 | ទឹកក្អេក | 999999 |
+| 3253 | ទឹកខនិជ | 999999 |
+| 3254 | ទឹកខ្មេះ | 999999 |
+| 3255 | ទឹកខ្មៅ | 999999 |
+| 3256 | ទឹកឃ្មុំ | 999999 |
+| 3257 | ទឹកជំនន់ | 999999 |
+| 3258 | ទឹកជ្រលក់ | 999999 |
+| 3259 | ទឹកដី | 999999 |
+| 3260 | ទឹកដូង | 999999 |
+| 3261 | ទឹកដោះ | 999999 |
+| 3262 | ទឹកដោះគោ | 999999 |
+| 3263 | ទឹកដោះគោជូរ | 999999 |
+| 3264 | ទឹកដោះថ្លា | 999999 |
+| 3265 | ទឹកតែ | 999999 |
+| 3266 | ទឹកត្នោតជូរ | 999999 |
+| 3267 | ទឹកត្រី | 999999 |
+| 3268 | ទឹកធ្លាក់ | 999999 |
+| 3269 | ទឹកនោម | 999999 |
+| 3270 | ទឹកប៉េងប៉ោះ | 999999 |
+| 3271 | ទឹកប្រាក់ | 999999 |
+| 3272 | ទឹកប្រេងខ្យង | 999999 |
+| 3273 | ទឹកផឹក | 999999 |
+| 3274 | ទឹកផ្លែឈើ | 999999 |
+| 3275 | ទឹកភ្នែក | 999999 |
+| 3276 | ទឹកភ្លោះ | 999999 |
+| 3277 | ទឹកមាត់ | 999999 |
+| 3278 | ទឹករងៃ | 999999 |
+| 3279 | ទឹករាគ | 999999 |
+| 3280 | ទឹកសណ្ដែកសៀង | 999999 |
+| 3281 | ទឹកសណ្តែក | 999999 |
+| 3282 | ទឹកសាប | 999999 |
+| 3283 | ទឹកសៀង | 999999 |
+| 3284 | ទឹកអប់ | 999999 |
+| 3285 | ទឹកអម្ពិល | 999999 |
+| 3286 | ទឹកអំពៅ | 999999 |
+| 3287 | ទឹម | 999999 |
+| 3288 | ទុកចិត្ត | 999999 |
+| 3289 | ទុកដាក់ | 999999 |
+| 3290 | ទុក្ខ | 999999 |
+| 3291 | ទុច្ចរិត | 999999 |
+| 3292 | ទុតិយតា | 999999 |
+| 3293 | ទុយណេស៊ី | 999999 |
+| 3294 | ទុយនីស | 999999 |
+| 3295 | ទុយយោ | 999999 |
+| 3296 | ទុយល្យូម | 999999 |
+| 3297 | ទុយោ | 999999 |
+| 3298 | ទុយ៌ស | 999999 |
+| 3299 | ទុរេន | 999999 |
+| 3300 | ទុរ្ភិក្ស | 999999 |
+| 3301 | ទុសុបិន | 999999 |
+| 3302 | ទូកកម្សាន្ត | 999999 |
+| 3303 | ទូកចម្លង | 999999 |
+| 3304 | ទូត | 999999 |
+| 3305 | ទូទាំង | 999999 |
+| 3306 | ទូទឹកកក | 999999 |
+| 3307 | ទូទូរស័ព្ទ | 999999 |
+| 3308 | ទូទៅ | 999999 |
+| 3309 | ទូបង្កក | 999999 |
+| 3310 | ទូរទស្សន៍ | 999999 |
+| 3311 | ទូរទេះភ្លើង | 999999 |
+| 3312 | ទូរបញ្ជា | 999999 |
+| 3313 | ទូរពុម្ព | 999999 |
+| 3314 | ទូរលិខ | 999999 |
+| 3315 | ទូរលេខ | 999999 |
+| 3316 | ទូរសព្ទ | 999999 |
+| 3317 | ទូរសព្ទចល័ត | 999999 |
+| 3318 | ទូរសារ | 999999 |
+| 3319 | ទូលាយ | 999999 |
+| 3320 | ទូសៀវភៅ | 999999 |
+| 3321 | ទួរគី | 999999 |
+| 3322 | ទួរណឺវិស | 999999 |
+| 3323 | ទើប | 999999 |
+| 3324 | ទើបបាន | 999999 |
+| 3325 | ទើរ | 999999 |
+| 3326 | ទៀ | 999999 |
+| 3327 | ទៀង | 999999 |
+| 3328 | ទៀត | 999999 |
+| 3329 | ទៀន | 999999 |
+| 3330 | ទៀប | 999999 |
+| 3331 | ទៀបកោះ | 999999 |
+| 3332 | ទេ | 999999 |
+| 3333 | ទេញ | 999999 |
+| 3334 | ទេត្យ | 999999 |
+| 3335 | ទេព | 999999 |
+| 3336 | ទេពកញ្ញា | 999999 |
+| 3337 | ទេពកោសល្យ | 999999 |
+| 3338 | ទេពតា | 999999 |
+| 3339 | ទេពធីតា | 999999 |
+| 3340 | ទេពនិទាន | 999999 |
+| 3341 | ទេពារក្ស | 999999 |
+| 3342 | ទេវ | 999999 |
+| 3343 | ទេវកថា | 999999 |
+| 3344 | ទេវតា | 999999 |
+| 3345 | ទេវទត្ត | 999999 |
+| 3346 | ទេវទូត | 999999 |
+| 3347 | ទេវនាគរី | 999999 |
+| 3348 | ទេស | 999999 |
+| 3349 | ទេសចរ | 999999 |
+| 3350 | ទេសចរណ៍ | 999999 |
+| 3351 | ទេសនា | 999999 |
+| 3352 | ទេសន្តរប្រវេសន៍ | 999999 |
+| 3353 | ទេសពណ៌នា | 999999 |
+| 3354 | ទេសភាព | 999999 |
+| 3355 | ទេសាភិបាល | 999999 |
+| 3356 | ទែន | 999999 |
+| 3357 | ទែប្យូម | 999999 |
+| 3358 | ទោច | 999999 |
+| 3359 | ទោចក្រយាន | 999999 |
+| 3360 | ទោចក្រយានយន្ត | 999999 |
+| 3361 | ទោស | 999999 |
+| 3362 | ទោសប្រហារជីវិត | 999999 |
+| 3363 | ទោះ | 999999 |
+| 3364 | ទោះបីជា | 999999 |
+| 3365 | ទៅ | 999999 |
+| 3366 | ទៅកាន់ | 999999 |
+| 3367 | ទៅជា | 999999 |
+| 3368 | ទៅដល់ | 999999 |
+| 3369 | ទៅទិញអីវ៉ាន់ | 999999 |
+| 3370 | ទៅទៀត | 999999 |
+| 3371 | ទៅផ្សារ | 999999 |
+| 3372 | ទៅវិញ | 999999 |
+| 3373 | ទំងន់ | 999999 |
+| 3374 | ទំងន់សុទ្ធ | 999999 |
+| 3375 | ទំនងជា | 999999 |
+| 3376 | ទំនប់ | 999999 |
+| 3377 | ទំនាក់ | 999999 |
+| 3378 | ទំនាក់ទំនង | 999999 |
+| 3379 | ទំនាញ | 999999 |
+| 3380 | ទំនាប | 999999 |
+| 3381 | ទំនាយ | 999999 |
+| 3382 | ទំនាល់ | 999999 |
+| 3383 | ទំនិញ | 999999 |
+| 3384 | ទំនុក | 999999 |
+| 3385 | ទំនើប | 999999 |
+| 3386 | ទំនៀម | 999999 |
+| 3387 | ទំនេរ | 999999 |
+| 3388 | ទំនោរ | 999999 |
+| 3389 | ទំពក់ | 999999 |
+| 3390 | ទំពា | 999999 |
+| 3391 | ទំពាំង | 999999 |
+| 3392 | ទំពាំងបាយជូរ | 999999 |
+| 3393 | ទំព័រ | 999999 |
+| 3394 | ទំព័រគំរូ | 999999 |
+| 3395 | ទំព័រដើម | 999999 |
+| 3396 | ទំរង់ | 999999 |
+| 3397 | ទំរង់ស័ក្តិ | 999999 |
+| 3398 | ទំរេត | 999999 |
+| 3399 | ទំលាក់ | 999999 |
+| 3400 | ទំលាប់ | 999999 |
+| 3401 | ទំហូ | 999999 |
+| 3402 | ទះ | 999999 |
+| 3403 | ទ័ព | 999999 |
+| 3404 | ទ័ពព្រៃ | 999999 |
+| 3405 | ទ័យ | 999999 |
+| 3406 | ទ្រង់គភ៌ | 999999 |
+| 3407 | ទ្រទ្រង់ | 999999 |
+| 3408 | ទ្រនាប់ | 999999 |
+| 3409 | ទ្រនាប់ជើង | 999999 |
+| 3410 | ទ្រនិច | 999999 |
+| 3411 | ទ្រនំ | 999999 |
+| 3412 | ទ្រពង | 999999 |
+| 3413 | ទ្រព្យ | 999999 |
+| 3414 | ទ្រព្យសម្បត្តិ | 999999 |
+| 3415 | ទ្រមូង | 999999 |
+| 3416 | ទ្រវែង | 999999 |
+| 3417 | ទ្រសោ | 999999 |
+| 3418 | ទ្រអ៊ូ | 999999 |
+| 3419 | ទ្រាយ | 999999 |
+| 3420 | ទ្រាំ | 999999 |
+| 3421 | ទ្រាំង | 999999 |
+| 3422 | ទ្រាំទ្រ | 999999 |
+| 3423 | ទ្រីនីតេ និងតូបាហ្គោ | 999999 |
+| 3424 | ទ្រឹស្ដី | 999999 |
+| 3425 | ទ្រឹស្ដីបទ | 999999 |
+| 3426 | ទ្រឹស្ដីបទពីតាករ | 999999 |
+| 3427 | ទ្រុម | 999999 |
+| 3428 | ទ្រោម | 999999 |
+| 3429 | ទ្វយវាទ | 999999 |
+| 3430 | ទ្វារ | 999999 |
+| 3431 | ទ្វារចូល | 999999 |
+| 3432 | ទ្វីប | 999999 |
+| 3433 | ទ្វេ | 999999 |
+| 3434 | ទ្វេធា | 999999 |
+| 3435 | ទ្វេរភេទ | 999999 |
+| 3436 | ធន | 999999 |
+| 3437 | ធនក្ស័យ | 999999 |
+| 3438 | ធនធាន | 999999 |
+| 3439 | ធនប័ត្រ | 999999 |
+| 3440 | ធនាគារ | 999999 |
+| 3441 | ធនាគារិក | 999999 |
+| 3442 | ធនិន | 999999 |
+| 3443 | ធនុហត្ថ | 999999 |
+| 3444 | ធមនី | 999999 |
+| 3445 | ធម៌ | 999999 |
+| 3446 | ធម្ម | 999999 |
+| 3447 | ធម្មចរិយា | 999999 |
+| 3448 | ធម្មជាតិ | 999999 |
+| 3449 | ធម្មតា | 999999 |
+| 3450 | ធម្មនុញ្ញ | 999999 |
+| 3451 | ធម្មារម្មណ៍ | 999999 |
+| 3452 | ធរណី | 999999 |
+| 3453 | ធរណីទ្វារ | 999999 |
+| 3454 | ធាក់ | 999999 |
+| 3455 | ធាង | 999999 |
+| 3456 | ធាតុ | 999999 |
+| 3457 | ធាតុកោសិកា | 999999 |
+| 3458 | ធាតុបន្ទាល់ | 999999 |
+| 3459 | ធាតុបន្ទាល់គ្រីញ៉ា | 999999 |
+| 3460 | ធាតុអាកាស | 999999 |
+| 3461 | ធាត្រី | 999999 |
+| 3462 | ធាន | 999999 |
+| 3463 | ធានា | 999999 |
+| 3464 | ធារ | 999999 |
+| 3465 | ធីងធោង | 999999 |
+| 3466 | ធីងធោងឈឺក្បាល | 999999 |
+| 3467 | ធីតា | 999999 |
+| 3468 | ធីមភូ | 999999 |
+| 3469 | ធុង | 999999 |
+| 3470 | ធុងសម្រាម | 999999 |
+| 3471 | ធុងសំរាម | 999999 |
+| 3472 | ធុងស្រោចទឹក | 999999 |
+| 3473 | ធុញ | 999999 |
+| 3474 | ធុត្តជន | 999999 |
+| 3475 | ធុរកិច្ច | 999999 |
+| 3476 | ធុរៈ | 999999 |
+| 3477 | ធូណា | 999999 |
+| 3478 | ធូប | 999999 |
+| 3479 | ធូមកេតុ | 999999 |
+| 3480 | ធូរ | 999999 |
+| 3481 | ធូលី | 999999 |
+| 3482 | ធៀប | 999999 |
+| 3483 | ធេង | 999999 |
+| 3484 | ធោវនដ្ឋាន | 999999 |
+| 3485 | ធំធាត់ | 999999 |
+| 3486 | ធំសម្បើម | 999999 |
+| 3487 | ធំឡើង | 999999 |
+| 3488 | ធ្ងន់ | 999999 |
+| 3489 | ធ្ងន់ធ្ងរ | 999999 |
+| 3490 | ធ្នល់ | 999999 |
+| 3491 | ធ្នាក់ | 999999 |
+| 3492 | ធ្នាប់ | 999999 |
+| 3493 | ធ្នឹម | 999999 |
+| 3494 | ធ្នើរ | 999999 |
+| 3495 | ធ្នើរសៀវភៅ | 999999 |
+| 3496 | ធ្មប់ | 999999 |
+| 3497 | ធ្មាយ | 999999 |
+| 3498 | ធ្មេញ | 999999 |
+| 3499 | ធ្មេញកណ្ដុរ | 999999 |
+| 3500 | ធ្យាន | 999999 |
+| 3501 | ធ្យូង | 999999 |
+| 3502 | ធ្លាក់ | 999999 |
+| 3503 | ធ្លាក់ចុះ | 999999 |
+| 3504 | ធ្លាក់ឈាម | 999999 |
+| 3505 | ធ្លាប់ | 999999 |
+| 3506 | ធ្លាយ | 999999 |
+| 3507 | ធ្លុះ | 999999 |
+| 3508 | ធ្វើ | 999999 |
+| 3509 | ធ្វើការ | 999999 |
+| 3510 | ធ្វើគ្នា | 999999 |
+| 3511 | ធ្វើដំណើរ | 999999 |
+| 3512 | ធ្វើថ្លង់ធ្វើគ | 999999 |
+| 3513 | ធ្វើបាប | 999999 |
+| 3514 | ធ្វើបាបស្ត្រី | 999999 |
+| 3515 | ធ្វើឡើង | 999999 |
+| 3516 | ធ្វើឲ្យ | 999999 |
+| 3517 | ធ្វើឲ្យខ្វល់ | 999999 |
+| 3518 | នក្ខត្ត | 999999 |
+| 3519 | នក្ខត្តយោគ | 999999 |
+| 3520 | នក្សត្រ | 999999 |
+| 3521 | នខា | 999999 |
+| 3522 | នគរ | 999999 |
+| 3523 | នគរខ្មែរ | 999999 |
+| 3524 | នគរបាល | 999999 |
+| 3525 | នគរូបនីយកម្ម | 999999 |
+| 3526 | នគរោបនីយកម្ម | 999999 |
+| 3527 | នង្គ័ល | 999999 |
+| 3528 | នត្តា | 999999 |
+| 3529 | ននោង | 999999 |
+| 3530 | នបុំសក | 999999 |
+| 3531 | នបុំសកលិង្គ | 999999 |
+| 3532 | នព្វរ័តន៍ | 999999 |
+| 3533 | នភា | 999999 |
+| 3534 | នភាបាទ | 999999 |
+| 3535 | នភាល័យ | 999999 |
+| 3536 | នយស្តិ | 999999 |
+| 3537 | នយោបាយ | 999999 |
+| 3538 | នរ | 999999 |
+| 3539 | នរក | 999999 |
+| 3540 | នរកកុណ្ឌ | 999999 |
+| 3541 | នរណា | 999999 |
+| 3542 | នលាដ | 999999 |
+| 3543 | នហារុ | 999999 |
+| 3544 | នាក់ | 999999 |
+| 3545 | នាគ | 999999 |
+| 3546 | នាង | 999999 |
+| 3547 | នាងខ្ញុំ | 999999 |
+| 3548 | នាងស្រី | 999999 |
+| 3549 | នាដ | 999999 |
+| 3550 | នាដកថា | 999999 |
+| 3551 | នាថ | 999999 |
+| 3552 | នាទី | 999999 |
+| 3553 | នានត្ត | 999999 |
+| 3554 | នានា | 999999 |
+| 3555 | នាភី | 999999 |
+| 3556 | នាម | 999999 |
+| 3557 | នាមត្រកូល | 999999 |
+| 3558 | នាមប័ណ្ណ | 999999 |
+| 3559 | នាមរនាប់ | 999999 |
+| 3560 | នាមអសាធារណ៍ | 999999 |
+| 3561 | នាម៉ឺន | 999999 |
+| 3562 | នាយ | 999999 |
+| 3563 | នាយក | 999999 |
+| 3564 | នាយកដ្ឋាន | 999999 |
+| 3565 | នាយករដ្ឋមន្ត្រី | 999999 |
+| 3566 | នាយតម្រួត | 999999 |
+| 3567 | នាយទុន | 999999 |
+| 3568 | នាយសំពៅ | 999999 |
+| 3569 | នារ | 999999 |
+| 3570 | នារីក្លាហាន | 999999 |
+| 3571 | នាលិ | 999999 |
+| 3572 | នាវា | 999999 |
+| 3573 | នាវាចរ | 999999 |
+| 3574 | នាវាចំបាំង | 999999 |
+| 3575 | នាវាមុជទឹក | 999999 |
+| 3576 | នាវិក | 999999 |
+| 3577 | នាវិកនាយក | 999999 |
+| 3578 | នាវិកបតី | 999999 |
+| 3579 | នាសា | 999999 |
+| 3580 | នាសិក | 999999 |
+| 3581 | នាឡិកា | 999999 |
+| 3582 | នាឡិកាខ្សាច់ | 999999 |
+| 3583 | នាឡិកាព្រះអាទិត្យ | 999999 |
+| 3584 | នាឡិការោទ៍ | 999999 |
+| 3585 | នាំ | 999999 |
+| 3586 | នាំគ្នា | 999999 |
+| 3587 | នាំចូល | 999999 |
+| 3588 | នាំចេញ | 999999 |
+| 3589 | នាំសារ | 999999 |
+| 3590 | និកម្មភាព | 999999 |
+| 3591 | និករ | 999999 |
+| 3592 | និកាយ | 999999 |
+| 3593 | និកូត៍រស | 999999 |
+| 3594 | និក្ខមនំ | 999999 |
+| 3595 | និក្ខេប | 999999 |
+| 3596 | និក្ខេបបទ | 999999 |
+| 3597 | និគម | 999999 |
+| 3598 | និគ្គហិត | 999999 |
+| 3599 | និង | 999999 |
+| 3600 | និច្ច | 999999 |
+| 3601 | និច្ឆ័យ | 999999 |
+| 3602 | និជ្ជជនភាព | 999999 |
+| 3603 | និទស្សន្ត | 999999 |
+| 3604 | និទាន | 999999 |
+| 3605 | និទានកថា | 999999 |
+| 3606 | និទ្ទោសកម្ម | 999999 |
+| 3607 | និទ្រា | 999999 |
+| 3608 | និន្ទា | 999999 |
+| 3609 | និបាត | 999999 |
+| 3610 | និបាតសព្ទ | 999999 |
+| 3611 | និពន្ធ | 999999 |
+| 3612 | និព្វាន | 999999 |
+| 3613 | និមល | 999999 |
+| 3614 | និមិត្ត | 999999 |
+| 3615 | និមិត្តការណ៍ | 999999 |
+| 3616 | និមិត្តរូប | 999999 |
+| 3617 | និមួយៗ | 999999 |
+| 3618 | និម្មាបនកម្ម | 999999 |
+| 3619 | និម្មាបនិក | 999999 |
+| 3620 | និម្មិត | 999999 |
+| 3621 | និយម | 999999 |
+| 3622 | និយមន័យ | 999999 |
+| 3623 | និយាយ | 999999 |
+| 3624 | និយាយលេង | 999999 |
+| 3625 | និយុវដ្ឋាន | 999999 |
+| 3626 | និយោជក | 999999 |
+| 3627 | និយោជិត | 999999 |
+| 3628 | និយោជិតា | 999999 |
+| 3629 | និរតី | 999999 |
+| 3630 | និរទេស | 999999 |
+| 3631 | និរន្តរាយ | 999999 |
+| 3632 | និរុត្តិ | 999999 |
+| 3633 | និរុត្តិសាស្ត្រ | 999999 |
+| 3634 | និរៃ | 999999 |
+| 3635 | និវត្តន៍ | 999999 |
+| 3636 | និវាសដ្ឋាន | 999999 |
+| 3637 | និវេទនប័ណ្ណ | 999999 |
+| 3638 | និសីទន | 999999 |
+| 3639 | និស្សិត | 999999 |
+| 3640 | និស្ស័យ | 999999 |
+| 3641 | នីការ៉ាហ្គ័រ | 999999 |
+| 3642 | នីកែល | 999999 |
+| 3643 | នីតិ | 999999 |
+| 3644 | នីតិបញ្ញត្តិ | 999999 |
+| 3645 | នីតិបុគ្គល | 999999 |
+| 3646 | នីតិប្បញ្ញត្តិ | 999999 |
+| 3647 | នីតិវិធី | 999999 |
+| 3648 | នីវ៉ុ | 999999 |
+| 3649 | នីហរ័ណ | 999999 |
+| 3650 | នីហ្សេ | 999999 |
+| 3651 | នីហ្សេរីយ៉ា | 999999 |
+| 3652 | នីឡុង | 999999 |
+| 3653 | នឹងន | 999999 |
+| 3654 | នុយក្លេអូទីត | 999999 |
+| 3655 | នុយក្លេអ៊ែរ | 999999 |
+| 3656 | នុរស៊ុលតង់ | 999999 |
+| 3657 | នុំប៉ាវ | 999999 |
+| 3658 | នូណាវូត | 999999 |
+| 3659 | នូវែលហ្សេឡង់ | 999999 |
+| 3660 | នួនស្រី | 999999 |
+| 3661 | នឿយ | 999999 |
+| 3662 | នឿយហត់ | 999999 |
+| 3663 | នេត្ត | 999999 |
+| 3664 | នេត្រ | 999999 |
+| 3665 | នេត្រា | 999999 |
+| 3666 | នេន | 999999 |
+| 3667 | នេប៉ាល់ | 999999 |
+| 3668 | នេសាទ | 999999 |
+| 3669 | នេអុង | 999999 |
+| 3670 | នេអូឌឹម | 999999 |
+| 3671 | នេះ | 999999 |
+| 3672 | នែប | 999999 |
+| 3673 | នៃ | 999999 |
+| 3674 | នោប | 999999 |
+| 3675 | នោម | 999999 |
+| 3676 | នោះ | 999999 |
+| 3677 | នៅ | 999999 |
+| 3678 | នៅក្នុង | 999999 |
+| 3679 | នៅក្នុងចំណោម | 999999 |
+| 3680 | នៅតែ | 999999 |
+| 3681 | នៅលីវ | 999999 |
+| 3682 | នៅសល់ | 999999 |
+| 3683 | នៅឯណា | 999999 |
+| 3684 | នំខ្ញី | 999999 |
+| 3685 | នំបញ្ចុក | 999999 |
+| 3686 | នំបត់ | 999999 |
+| 3687 | នំបារាំង | 999999 |
+| 3688 | នំបុ័ងសាច់ | 999999 |
+| 3689 | នំបុ័ងអឌ្ឍចន្ទ | 999999 |
+| 3690 | នំប៉ុង | 999999 |
+| 3691 | នំប៉័ងដាក់សាច់ | 999999 |
+| 3692 | នំប៉័ងវែង | 999999 |
+| 3693 | នំផេនខេក | 999999 |
+| 3694 | នំពុម្ព | 999999 |
+| 3695 | នំស្រួយ | 999999 |
+| 3696 | នំអន្សម | 999999 |
+| 3697 | នំអន្សមចេក | 999999 |
+| 3698 | នំអន្សមជ្រូក | 999999 |
+| 3699 | ន័យដូច | 999999 |
+| 3700 | ន័យផ្ទុយ | 999999 |
+| 3701 | ន័រវែស | 999999 |
+| 3702 | បកប្រែ | 999999 |
+| 3703 | បកសំឡេង | 999999 |
+| 3704 | បកស្រាយ | 999999 |
+| 3705 | បក្ស | 999999 |
+| 3706 | បងប្រុស | 999999 |
+| 3707 | បងប្អូន | 999999 |
+| 3708 | បងស្រឡាញ់អូន | 999999 |
+| 3709 | បងស្រី | 999999 |
+| 3710 | បង់ក្លាដែស | 999999 |
+| 3711 | បង់ថ្លៃ | 999999 |
+| 3712 | បង់លុយ | 999999 |
+| 3713 | បង្ក | 999999 |
+| 3714 | បង្កក | 999999 |
+| 3715 | បង្កង | 999999 |
+| 3716 | បង្កងសមុទ្រ | 999999 |
+| 3717 | បង្កងសៅទាវ | 999999 |
+| 3718 | បង្កប់ | 999999 |
+| 3719 | បង្កាច់ | 999999 |
+| 3720 | បង្កាត់ | 999999 |
+| 3721 | បង្កាន់ | 999999 |
+| 3722 | បង្កាន់ដៃ | 999999 |
+| 3723 | បង្ការ | 999999 |
+| 3724 | បង្កើត | 999999 |
+| 3725 | បង្កើន | 999999 |
+| 3726 | បង្កោង | 999999 |
+| 3727 | បង្ក្រាប | 999999 |
+| 3728 | បង្ខន | 999999 |
+| 3729 | បង្ខាំ | 999999 |
+| 3730 | បង្ខិតបង្ខំ | 999999 |
+| 3731 | បង្ខូច | 999999 |
+| 3732 | បង្ខំ | 999999 |
+| 3733 | បង្គង | 999999 |
+| 3734 | បង្គងឃ្មុំ | 999999 |
+| 3735 | បង្គន់ | 999999 |
+| 3736 | បង្គា | 999999 |
+| 3737 | បង្គាប់ | 999999 |
+| 3738 | បង្គី | 999999 |
+| 3739 | បង្គោល | 999999 |
+| 3740 | បង្គ្រប់ | 999999 |
+| 3741 | បង្រួម | 999999 |
+| 3742 | បង្រៀន | 999999 |
+| 3743 | បង្វិល | 999999 |
+| 3744 | បង្វឹក | 999999 |
+| 3745 | បង្វឹកបង្វឺន | 999999 |
+| 3746 | បង្វេច | 999999 |
+| 3747 | បង្វែង | 999999 |
+| 3748 | បង្សុកូល | 999999 |
+| 3749 | បង្ហាញ | 999999 |
+| 3750 | បង្ហាត់ | 999999 |
+| 3751 | បង្ហូរ | 999999 |
+| 3752 | បង្ហូរទឹកភ្នែក | 999999 |
+| 3753 | បង្ហួស | 999999 |
+| 3754 | បង្ហើប | 999999 |
+| 3755 | បង្ហើយ | 999999 |
+| 3756 | បង្ហើរ | 999999 |
+| 3757 | បង្ហៀរ | 999999 |
+| 3758 | បង្ហែ | 999999 |
+| 3759 | បង្ហោច | 999999 |
+| 3760 | បង្ហោះ | 999999 |
+| 3761 | បង្អង់ | 999999 |
+| 3762 | បង្អត់ | 999999 |
+| 3763 | បង្អរ | 999999 |
+| 3764 | បង្អស់ | 999999 |
+| 3765 | បង្អាច | 999999 |
+| 3766 | បង្អាប់ | 999999 |
+| 3767 | បង្អួច | 999999 |
+| 3768 | បង្អៀង | 999999 |
+| 3769 | បង្អៀន | 999999 |
+| 3770 | បង្អែម | 999999 |
+| 3771 | បង្អែរបង្អង់ | 999999 |
+| 3772 | បច្ចិមទិស | 999999 |
+| 3773 | បច្ចុគ្គមន៍ | 999999 |
+| 3774 | បច្ចុប្បន្ន | 999999 |
+| 3775 | បច្ចុប្បន្ននេះ | 999999 |
+| 3776 | បច្ចូស | 999999 |
+| 3777 | បច្ចេកទេស | 999999 |
+| 3778 | បច្ចេកវិទ្យា | 999999 |
+| 3779 | បច្ចេកវិទ្យាពត៌មាន | 999999 |
+| 3780 | បច្ច័យ | 999999 |
+| 3781 | បច្ឆាញាតិ | 999999 |
+| 3782 | បច្ឆិម | 999999 |
+| 3783 | បច្ឆិមទិស | 999999 |
+| 3784 | បញ្ចកោណ | 999999 |
+| 3785 | បញ្ចក្ខន្ធ | 999999 |
+| 3786 | បញ្ចប់ | 999999 |
+| 3787 | បញ្ចាល | 999999 |
+| 3788 | បញ្ចាំ | 999999 |
+| 3789 | បញ្ចាំង | 999999 |
+| 3790 | បញ្ចុក | 999999 |
+| 3791 | បញ្ចុះ | 999999 |
+| 3792 | បញ្ចុះតម្លៃ | 999999 |
+| 3793 | បញ្ចុះបញ្ចូល | 999999 |
+| 3794 | បញ្ចូល | 999999 |
+| 3795 | បញ្ចៀស | 999999 |
+| 3796 | បញ្ចេញ | 999999 |
+| 3797 | បញ្ចេញទឹកកាម | 999999 |
+| 3798 | បញ្ចេញសំឡេង | 999999 |
+| 3799 | បញ្ឆោត | 999999 |
+| 3800 | បញ្ជល់ | 999999 |
+| 3801 | បញ្ជា | 999999 |
+| 3802 | បញ្ជាការ | 999999 |
+| 3803 | បញ្ជាក់ | 999999 |
+| 3804 | បញ្ជាទិញ | 999999 |
+| 3805 | បញ្ជិះ | 999999 |
+| 3806 | បញ្ជី | 999999 |
+| 3807 | បញ្ជីជាតិ | 999999 |
+| 3808 | បញ្ជីមុខម្ហូប | 999999 |
+| 3809 | បញ្ជូន | 999999 |
+| 3810 | បញ្ជោះ | 999999 |
+| 3811 | បញ្ឈប់ | 999999 |
+| 3812 | បញ្ឈឺ | 999999 |
+| 3813 | បញ្ញត្តិ | 999999 |
+| 3814 | បញ្ញា | 999999 |
+| 3815 | បញ្ញើ | 999999 |
+| 3816 | បញ្ញើក្អែក | 999999 |
+| 3817 | បញ្ហា | 999999 |
+| 3818 | បដិច្ចសមុប្បាទ | 999999 |
+| 3819 | បដិទិន | 999999 |
+| 3820 | បដិបត្តិ | 999999 |
+| 3821 | បដិបទា | 999999 |
+| 3822 | បដិលាភ | 999999 |
+| 3823 | បដិវត្តន៍ | 999999 |
+| 3824 | បដិវត្តន៍ពណ៌ | 999999 |
+| 3825 | បដិសន្ធិ | 999999 |
+| 3826 | បដិសម្បហារ | 999999 |
+| 3827 | បដិសរណដ្ឋាន | 999999 |
+| 3828 | បដិសេធ | 999999 |
+| 3829 | បដ្ដិកា | 999999 |
+| 3830 | បឋម | 999999 |
+| 3831 | បឋមបុរិសៈ | 999999 |
+| 3832 | បឋមសង្គ្រោះ | 999999 |
+| 3833 | បឋមសិលា | 999999 |
+| 3834 | បឋវី | 999999 |
+| 3835 | បណ | 999999 |
+| 3836 | បណីតាហារ | 999999 |
+| 3837 | បណ្ដា | 999999 |
+| 3838 | បណ្ដាញ | 999999 |
+| 3839 | បណ្ដាញសង្គម | 999999 |
+| 3840 | បណ្ដារាស្ត្រ | 999999 |
+| 3841 | បណ្ដាល | 999999 |
+| 3842 | បណ្ដឹង | 999999 |
+| 3843 | បណ្ដុះ | 999999 |
+| 3844 | បណ្ដើរ | 999999 |
+| 3845 | បណ្ដែត | 999999 |
+| 3846 | បណ្ដោយ | 999999 |
+| 3847 | បណ្ដោះ | 999999 |
+| 3848 | បណ្ដៅ | 999999 |
+| 3849 | បណ្ឌិកា | 999999 |
+| 3850 | បណ្ឌិត | 999999 |
+| 3851 | បណ្ឌិតសភា | 999999 |
+| 3852 | បណ្ឌិត្យ | 999999 |
+| 3853 | បណ្ឌិត្យសភា | 999999 |
+| 3854 | បណ្ណង្គជាតិ | 999999 |
+| 3855 | បណ្ណាគារ | 999999 |
+| 3856 | បណ្ណាធិការ | 999999 |
+| 3857 | បណ្ណារក្ស | 999999 |
+| 3858 | បណ្ណាល័យ | 999999 |
+| 3859 | បណ្ណែ | 999999 |
+| 3860 | បត់ | 999999 |
+| 3861 | បថ | 999999 |
+| 3862 | បទ | 999999 |
+| 3863 | បទចម្រៀង | 999999 |
+| 3864 | បទឈប់បាញ់ | 999999 |
+| 3865 | បទដ្ឋាន | 999999 |
+| 3866 | បទពិសោធន៍ | 999999 |
+| 3867 | បទភ្លេង | 999999 |
+| 3868 | បទឧក្រិដ្ឋ | 999999 |
+| 3869 | បទានុក្រម | 999999 |
+| 3870 | បទុម | 999999 |
+| 3871 | បទុមរាគ | 999999 |
+| 3872 | បទេស | 999999 |
+| 3873 | បន្ត | 999999 |
+| 3874 | បន្តក់ | 999999 |
+| 3875 | បន្តិច | 999999 |
+| 3876 | បន្តិចបន្តូច | 999999 |
+| 3877 | បន្តិចម្ដង ៗ | 999999 |
+| 3878 | បន្តឹង | 999999 |
+| 3879 | បន្ថយ | 999999 |
+| 3880 | បន្ថែ | 999999 |
+| 3881 | បន្ថែម | 999999 |
+| 3882 | បន្ថោក | 999999 |
+| 3883 | បន្ទប់ | 999999 |
+| 3884 | បន្ទប់គេង | 999999 |
+| 3885 | បន្ទប់ដេក | 999999 |
+| 3886 | បន្ទប់ទឹក | 999999 |
+| 3887 | បន្ទប់រៀន | 999999 |
+| 3888 | បន្ទាត់ | 999999 |
+| 3889 | បន្ទាប់ | 999999 |
+| 3890 | បន្ទាប់ពី | 999999 |
+| 3891 | បន្ទាប់មក | 999999 |
+| 3892 | បន្ទាយ | 999999 |
+| 3893 | បន្ទាយផ្ដុំជន | 999999 |
+| 3894 | បន្ទាយមានជ័យ | 999999 |
+| 3895 | បន្ទាលត្រអាក | 999999 |
+| 3896 | បន្ទាល់ | 999999 |
+| 3897 | បន្ទុក | 999999 |
+| 3898 | បន្ទុកអគ្គីសនី | 999999 |
+| 3899 | បន្ទុះ | 999999 |
+| 3900 | បន្ទូល | 999999 |
+| 3901 | បន្ទោរ | 999999 |
+| 3902 | បន្ទោស | 999999 |
+| 3903 | បន្ទំ | 999999 |
+| 3904 | បន្ទះមេ | 999999 |
+| 3905 | បន្ធូរ | 999999 |
+| 3906 | បន្លា | 999999 |
+| 3907 | បន្លាស់ | 999999 |
+| 3908 | បន្លឺ | 999999 |
+| 3909 | បន្លួញ | 999999 |
+| 3910 | បន្លែ | 999999 |
+| 3911 | បន្លែង | 999999 |
+| 3912 | បន្លោះ | 999999 |
+| 3913 | បន្សើម | 999999 |
+| 3914 | បន្សោះ | 999999 |
+| 3915 | បបរ | 999999 |
+| 3916 | បបុស | 999999 |
+| 3917 | បបូរមាត់ | 999999 |
+| 3918 | បបែល | 999999 |
+| 3919 | បបោស | 999999 |
+| 3920 | បពិត្រ | 999999 |
+| 3921 | បមាណីយ | 999999 |
+| 3922 | បម្រាម | 999999 |
+| 3923 | បម្រើ | 999999 |
+| 3924 | បរ | 999999 |
+| 3925 | បរទេស | 999999 |
+| 3926 | បរបាញ់ | 999999 |
+| 3927 | បរម | 999999 |
+| 3928 | បរមសុខ | 999999 |
+| 3929 | បរមាណូ | 999999 |
+| 3930 | បរាជ័យ | 999999 |
+| 3931 | បរាធីន | 999999 |
+| 3932 | បរាមាត្រ | 999999 |
+| 3933 | បរាសិត | 999999 |
+| 3934 | បរិកម្ម | 999999 |
+| 3935 | បរិច្ចាគ | 999999 |
+| 3936 | បរិច្ឆេទ | 999999 |
+| 3937 | បរិញ្ញា | 999999 |
+| 3938 | បរិញ្ញាបត្រ | 999999 |
+| 3939 | បរិនិព្វាន | 999999 |
+| 3940 | បរិបាល | 999999 |
+| 3941 | បរិបូរ | 999999 |
+| 3942 | បរិភោគ | 999999 |
+| 3943 | បរិយាការ | 999999 |
+| 3944 | បរិយាកាស | 999999 |
+| 3945 | បរិយោសាន | 999999 |
+| 3946 | បរិលាភ | 999999 |
+| 3947 | បរិវត្ត | 999999 |
+| 3948 | បរិវារសព្ទ | 999999 |
+| 3949 | បរិវេណ | 999999 |
+| 3950 | បរិសិដ្ឋរោគ | 999999 |
+| 3951 | បរិសុទ្ធ | 999999 |
+| 3952 | បរិស័ទ | 999999 |
+| 3953 | បរិស្ថាន | 999999 |
+| 3954 | បរិស្ថានវិទ្យា | 999999 |
+| 3955 | បរីក្សា | 999999 |
+| 3956 | បល្លង្ក | 999999 |
+| 3957 | បវត្តិ | 999999 |
+| 3958 | បវេណី | 999999 |
+| 3959 | បស័យ្ហគ្រាស | 999999 |
+| 3960 | បស្ចិម | 999999 |
+| 3961 | បស្សាវៈ | 999999 |
+| 3962 | បាកដាដ | 999999 |
+| 3963 | បាកូដ | 999999 |
+| 3964 | បាក់ | 999999 |
+| 3965 | បាក់គ្រឹប | 999999 |
+| 3966 | បាក់ឆ្អឹង | 999999 |
+| 3967 | បាក់តេរី | 999999 |
+| 3968 | បាក់យ៉ុង | 999999 |
+| 3969 | បាង | 999999 |
+| 3970 | បាងកក | 999999 |
+| 3971 | បាច | 999999 |
+| 3972 | បាញ់ | 999999 |
+| 3973 | បាញ់កាញ់ | 999999 |
+| 3974 | បាញ់ក្រុមជម្រើសជាតិ | 999999 |
+| 3975 | បាញ់ឆែវ | 999999 |
+| 3976 | បាញ់ធ្លាក់ | 999999 |
+| 3977 | បាញ់សត្វ | 999999 |
+| 3978 | បាញ់ហយ | 999999 |
+| 3979 | បាដិហារិយ៍ | 999999 |
+| 3980 | បាត | 999999 |
+| 3981 | បាតជើង | 999999 |
+| 3982 | បាតដៃ | 999999 |
+| 3983 | បាតរាស | 999999 |
+| 3984 | បាតុកម្ម | 999999 |
+| 3985 | បាតុករ | 999999 |
+| 3986 | បាតុភូត | 999999 |
+| 3987 | បាត់ដំបង | 999999 |
+| 3988 | បាត់បង់ | 999999 |
+| 3989 | បាត្រ | 999999 |
+| 3990 | បាទ | 999999 |
+| 3991 | បាទចរណ៍ | 999999 |
+| 3992 | បាទទេ | 999999 |
+| 3993 | បាន | 999999 |
+| 3994 | បានជា | 999999 |
+| 3995 | បានតែបង្ហាញ | 999999 |
+| 3996 | បានទេ | 999999 |
+| 3997 | បានលុង | 999999 |
+| 3998 | បាប | 999999 |
+| 3999 | បាបចិត្ត | 999999 |
+| 4000 | បាបាដុស | 999999 |
+| 4001 | បាប៊ីឡូន | 999999 |
+| 4002 | បាមោជ្ជ | 999999 |
+| 4003 | បាយ | 999999 |
+| 4004 | បាយកក | 999999 |
+| 4005 | បាយក្ដាំង | 999999 |
+| 4006 | បាយក្រៀម | 999999 |
+| 4007 | បាយចំហុយ | 999999 |
+| 4008 | បាយឆា | 999999 |
+| 4009 | បាយឆៅ | 999999 |
+| 4010 | បាយដំណើប | 999999 |
+| 4011 | បាយថ្ងៃត្រង់ | 999999 |
+| 4012 | បាយពេលព្រឹក | 999999 |
+| 4013 | បាយពេលល្ងាច | 999999 |
+| 4014 | បាយព្រឹក | 999999 |
+| 4015 | បាយល្ងាច | 999999 |
+| 4016 | បាយាស | 999999 |
+| 4017 | បារ | 999999 |
+| 4018 | បារត | 999999 |
+| 4019 | បារមី | 999999 |
+| 4020 | បារម្ភ | 999999 |
+| 4021 | បារាយណ៍ | 999999 |
+| 4022 | បារាំង | 999999 |
+| 4023 | បារីស៊ីហ្គា | 999999 |
+| 4024 | បារ៉ូម៉ែត | 999999 |
+| 4025 | បារ៉ែន | 999999 |
+| 4026 | បារ៉្យូម | 999999 |
+| 4027 | បាល | 999999 |
+| 4028 | បាល់ទាត់ | 999999 |
+| 4029 | បាល់ទះ | 999999 |
+| 4030 | បាល័ដ្ឋ | 999999 |
+| 4031 | បាល័ត | 999999 |
+| 4032 | បាវ | 999999 |
+| 4033 | បាវចនា | 999999 |
+| 4034 | បាវចនៈ | 999999 |
+| 4035 | បាស | 999999 |
+| 4036 | បាស។ | 999999 |
+| 4037 | បាហាម៉ា | 999999 |
+| 4038 | បាឡាត់ | 999999 |
+| 4039 | បាឡុង | 999999 |
+| 4040 | បិណ្ឌ | 999999 |
+| 4041 | បិណ្ឌបាត | 999999 |
+| 4042 | បិតា | 999999 |
+| 4043 | បិតុច្ឆា | 999999 |
+| 4044 | បិសាច | 999999 |
+| 4045 | បុកជើង | 999999 |
+| 4046 | បុកល្ហុង | 999999 |
+| 4047 | បុគ្គល | 999999 |
+| 4048 | បុគ្គលិក | 999999 |
+| 4049 | បុគ្គលិកភាព | 999999 |
+| 4050 | បុណ្យ | 999999 |
+| 4051 | បុណ្យខ្មោច | 999999 |
+| 4052 | បុណ្យណូអែល | 999999 |
+| 4053 | បុណ្យភ្ជុំបិណ្ឌ | 999999 |
+| 4054 | បុណ្យរំលង | 999999 |
+| 4055 | បុណ្យរ៉យ៉ា | 999999 |
+| 4056 | បុណ្យវិសាខបូជា | 999999 |
+| 4057 | បុណ្យហានុកា | 999999 |
+| 4058 | បុតស្វាណា | 999999 |
+| 4059 | បុត្ត | 999999 |
+| 4060 | បុត្រ | 999999 |
+| 4061 | បុប្ផា | 999999 |
+| 4062 | បុព្វ | 999999 |
+| 4063 | បុព្វកថា | 999999 |
+| 4064 | បុព្វបទ | 999999 |
+| 4065 | បុព្វេ | 999999 |
+| 4066 | បុព្វោ | 999999 |
+| 4067 | បុរស | 999999 |
+| 4068 | បុរាណ | 999999 |
+| 4069 | បុរាណវត្ថុវិទ្យា | 999999 |
+| 4070 | បុរាណវិទ្យា | 999999 |
+| 4071 | បុរិសៈ | 999999 |
+| 4072 | បុរីវ៉ាទីកង់ | 999999 |
+| 4073 | បុរេប្រវត្តិ | 999999 |
+| 4074 | បុល្លិង្គ | 999999 |
+| 4075 | បុស្បា | 999999 |
+| 4076 | បុស្ស | 999999 |
+| 4077 | បុស្សរាគ | 999999 |
+| 4078 | បុំលិង្គ | 999999 |
+| 4079 | បូជនិយេសក៍ | 999999 |
+| 4080 | បូជា | 999999 |
+| 4081 | បូជាសព | 999999 |
+| 4082 | បូណ៌មី | 999999 |
+| 4083 | បូប៊ីន | 999999 |
+| 4084 | បូព៌ា | 999999 |
+| 4085 | បូលីវី | 999999 |
+| 4086 | បូស៊្នី | 999999 |
+| 4087 | បូស្តុន | 999999 |
+| 4088 | បូស្នៀ | 999999 |
+| 4089 | បូស្នៀ និង ហេហ្សេហ្គូវីណា | 999999 |
+| 4090 | បួគីណាហ្វាសូ | 999999 |
+| 4091 | បួងសួង | 999999 |
+| 4092 | បួរដី | 999999 |
+| 4093 | បើ | 999999 |
+| 4094 | បើក | 999999 |
+| 4095 | បើកបរ | 999999 |
+| 4096 | បើសិនជា | 999999 |
+| 4097 | បៀ | 999999 |
+| 4098 | បៀត | 999999 |
+| 4099 | បៀតបៀន | 999999 |
+| 4100 | បៀរ | 999999 |
+| 4101 | បៀវត្ស | 999999 |
+| 4102 | បេ | 999999 |
+| 4103 | បេក្ខជន | 999999 |
+| 4104 | បេង | 999999 |
+| 4105 | បេណាំង | 999999 |
+| 4106 | បេតុង | 999999 |
+| 4107 | បេថ្លេហិម | 999999 |
+| 4108 | បេយ្យាលៈ | 999999 |
+| 4109 | បេរីល្យូម | 999999 |
+| 4110 | បេរូត | 999999 |
+| 4111 | បេលី | 999999 |
+| 4112 | បេសកកម្ម | 999999 |
+| 4113 | បេសកជន | 999999 |
+| 4114 | បេស្បល | 999999 |
+| 4115 | បេឡា | 999999 |
+| 4116 | បេឡារុស | 999999 |
+| 4117 | បេះដូង | 999999 |
+| 4118 | បែក | 999999 |
+| 4119 | បែកញើស | 999999 |
+| 4120 | បែង | 999999 |
+| 4121 | បែប | 999999 |
+| 4122 | បែរ | 999999 |
+| 4123 | បែរជា | 999999 |
+| 4124 | បែលក្រាដ | 999999 |
+| 4125 | បែលហ្ស៊ិក | 999999 |
+| 4126 | បៃ | 999999 |
+| 4127 | បៃតង | 999999 |
+| 4128 | បោក | 999999 |
+| 4129 | បោកគក់ | 999999 |
+| 4130 | បោកចំបាប់ | 999999 |
+| 4131 | បោកអ៊ុត | 999999 |
+| 4132 | បោង | 999999 |
+| 4133 | បោច | 999999 |
+| 4134 | បោប | 999999 |
+| 4135 | បោយ | 999999 |
+| 4136 | បោរ | 999999 |
+| 4137 | បោស | 999999 |
+| 4138 | បោសនា | 999999 |
+| 4139 | បោះ | 999999 |
+| 4140 | បោះឆ្នោត | 999999 |
+| 4141 | បោះពុម្ព | 999999 |
+| 4142 | បោះមេ | 999999 |
+| 4143 | បំណង | 999999 |
+| 4144 | បំណាក់ | 999999 |
+| 4145 | បំណុល | 999999 |
+| 4146 | បំណើក | 999999 |
+| 4147 | បំណែក | 999999 |
+| 4148 | បំបាក់ | 999999 |
+| 4149 | បំបាត់ | 999999 |
+| 4150 | បំបាំង | 999999 |
+| 4151 | បំបៀត | 999999 |
+| 4152 | បំបែក | 999999 |
+| 4153 | បំបះ | 999999 |
+| 4154 | បំប្រៃ | 999999 |
+| 4155 | បំប្លែង | 999999 |
+| 4156 | បំផាយ | 999999 |
+| 4157 | បំផឹក | 999999 |
+| 4158 | បំផុត | 999999 |
+| 4159 | បំផើម | 999999 |
+| 4160 | បំផ្លាញ | 999999 |
+| 4161 | បំផ្លើស | 999999 |
+| 4162 | បំពង | 999999 |
+| 4163 | បំពង់ក | 999999 |
+| 4164 | បំពង់ទឹកក្ដៅ | 999999 |
+| 4165 | បំពង់បឺត | 999999 |
+| 4166 | បំពង់ព្រួញ | 999999 |
+| 4167 | បំពង់យ៉ង | 999999 |
+| 4168 | បំពង់អាហារ | 999999 |
+| 4169 | បំពាក់ | 999999 |
+| 4170 | បំពាន | 999999 |
+| 4171 | បំពារ | 999999 |
+| 4172 | បំពាំង | 999999 |
+| 4173 | បំពុល | 999999 |
+| 4174 | បំពួន | 999999 |
+| 4175 | បំពួនស្ករ | 999999 |
+| 4176 | បំពេ | 999999 |
+| 4177 | បំពេញ | 999999 |
+| 4178 | បំពោត | 999999 |
+| 4179 | បំព្រាង | 999999 |
+| 4180 | បំភូត | 999999 |
+| 4181 | បំភ័យ | 999999 |
+| 4182 | បំភ្លឺ | 999999 |
+| 4183 | បំភ្លូក | 999999 |
+| 4184 | បំភ្លៃ | 999999 |
+| 4185 | បំរាម | 999999 |
+| 4186 | បំរើ | 999999 |
+| 4187 | បំរែ | 999999 |
+| 4188 | បំរែរូប | 999999 |
+| 4189 | បះ | 999999 |
+| 4190 | បះបោរ | 999999 |
+| 4191 | ប៉ង់សឺម៉ង់ | 999999 |
+| 4192 | ប៉ប្រិច | 999999 |
+| 4193 | ប៉ប្លោត | 999999 |
+| 4194 | ប៉ា | 999999 |
+| 4195 | ប៉ាកកា | 999999 |
+| 4196 | ប៉ាគីស្ថាន | 999999 |
+| 4197 | ប៉ាឆា | 999999 |
+| 4198 | ប៉ាណាម៉ា | 999999 |
+| 4199 | ប៉ាតេ | 999999 |
+| 4200 | ប៉ាន់កាហ្វេ | 999999 |
+| 4201 | ប៉ាន់តែ | 999999 |
+| 4202 | ប៉ាពួហ៊្គីណេថ្មី | 999999 |
+| 4203 | ប៉ារទី | 999999 |
+| 4204 | ប៉ារីស | 999999 |
+| 4205 | ប៉ារ៉ាបូល | 999999 |
+| 4206 | ប៉ារ៉ាម៉ែត្រ | 999999 |
+| 4207 | ប៉ារ៉ាហ្គាយ | 999999 |
+| 4208 | ប៉ាសស្ព័រ | 999999 |
+| 4209 | ប៉ាស៊ីហ្វិក | 999999 |
+| 4210 | ប៉ាស្តា | 999999 |
+| 4211 | ប៉ាហាំង | 999999 |
+| 4212 | ប៉ាឡាដ្យូម | 999999 |
+| 4213 | ប៉ាឡេស្ទីន | 999999 |
+| 4214 | ប៉ិកួៈ | 999999 |
+| 4215 | ប៉ិបទីត | 999999 |
+| 4216 | ប៉ុណ្ណឹង | 999999 |
+| 4217 | ប៉ុណ្ណោះ | 999999 |
+| 4218 | ប៉ុនណា | 999999 |
+| 4219 | ប៉ុនប៉ង | 999999 |
+| 4220 | ប៉ុន្តែ | 999999 |
+| 4221 | ប៉ុន្មាន | 999999 |
+| 4222 | ប៉ុស្តិ៍ | 999999 |
+| 4223 | ប៉ុស្តិ៍ត្រួតពិនិត្យ | 999999 |
+| 4224 | ប៉ូដហ្គោរីកា | 999999 |
+| 4225 | ប៉ូតាស្យូម | 999999 |
+| 4226 | ប៉ូលិស | 999999 |
+| 4227 | ប៉ូវ | 999999 |
+| 4228 | ប៉ូវថៅ | 999999 |
+| 4229 | ប៉ូឡូញ | 999999 |
+| 4230 | ប៉េកាំង | 999999 |
+| 4231 | ប៉េងប៉ោះ | 999999 |
+| 4232 | ប៉េនីស៊ីលីន | 999999 |
+| 4233 | ប៉េរូ | 999999 |
+| 4234 | ប៉េស្ត | 999999 |
+| 4235 | ប៉ែតសិប | 999999 |
+| 4236 | ប៉ែល | 999999 |
+| 4237 | ប៉ៃលិន | 999999 |
+| 4238 | ប៉ោម | 999999 |
+| 4239 | ប៉ោយប៉ែត | 999999 |
+| 4240 | ប៉ៅ | 999999 |
+| 4241 | ប៉ះទង្គិច | 999999 |
+| 4242 | ប៉ះពាល់ | 999999 |
+| 4243 | ប៉័ងតោ | 999999 |
+| 4244 | ប៉្យាណូ | 999999 |
+| 4245 | ប៊ិស្គីបត៍ | 999999 |
+| 4246 | ប៊ីចេង | 999999 |
+| 4247 | ប៊ីដុង | 999999 |
+| 4248 | ប៊ីយេរ | 999999 |
+| 4249 | ប៊ីយែរ | 999999 |
+| 4250 | ប៊ីសកេក | 999999 |
+| 4251 | ប៊ីស៊ីក្លេត | 999999 |
+| 4252 | ប៊ុយការ៉េស | 999999 |
+| 4253 | ប៊ុយដាប៉ែស | 999999 |
+| 4254 | ប៊ុយណូស៊ែ | 999999 |
+| 4255 | ប៊ុយណូស៊ែរ | 999999 |
+| 4256 | ប៊ុយតាន | 999999 |
+| 4257 | ប៊ុលហ្គារី | 999999 |
+| 4258 | ប៊ុល្លឺតាំង | 999999 |
+| 4259 | ប៊ូតង់ | 999999 |
+| 4260 | ប៊ូយ៉ាំប៊ូរ៉ា | 999999 |
+| 4261 | ប៊ូរុនឌី | 999999 |
+| 4262 | ប៊ែន | 999999 |
+| 4263 | ប៊ែរលីន | 999999 |
+| 4264 | ប៊្រីឌធីស កូឡុំប៊ី | 999999 |
+| 4265 | ប៊្រីតថេន | 999999 |
+| 4266 | ប័ណ្ណ | 999999 |
+| 4267 | ប័ណ្ណបើកបររថយន្ត | 999999 |
+| 4268 | ប័ណ្ណប្រកាស | 999999 |
+| 4269 | ប័ណ្ណសារ | 999999 |
+| 4270 | ប័ណ្ណឥណទាន | 999999 |
+| 4271 | ប្ដី | 999999 |
+| 4272 | ប្ដូរ | 999999 |
+| 4273 | ប្តេជ្ញា | 999999 |
+| 4274 | ប្រកប | 999999 |
+| 4275 | ប្រកាន់ | 999999 |
+| 4276 | ប្រកាប់ | 999999 |
+| 4277 | ប្រកាស | 999999 |
+| 4278 | ប្រកួត | 999999 |
+| 4279 | ប្រកួតប្រជែង | 999999 |
+| 4280 | ប្រក្រតី | 999999 |
+| 4281 | ប្រគល់ | 999999 |
+| 4282 | ប្រគេន | 999999 |
+| 4283 | ប្រង់កា | 999999 |
+| 4284 | ប្រចណ្ឌ | 999999 |
+| 4285 | ប្រចាំ | 999999 |
+| 4286 | ប្រចឹក | 999999 |
+| 4287 | ប្រចួប | 999999 |
+| 4288 | ប្រចៀវ | 999999 |
+| 4289 | ប្រឆាំង | 999999 |
+| 4290 | ប្រឆាំងនឹង | 999999 |
+| 4291 | ប្រជា | 999999 |
+| 4292 | ប្រជាគណន៍ | 999999 |
+| 4293 | ប្រជាជន | 999999 |
+| 4294 | ប្រជាជាតិ | 999999 |
+| 4295 | ប្រជាធិបតេយ្យ | 999999 |
+| 4296 | ប្រជានិយម | 999999 |
+| 4297 | ប្រជានុរាស្ត្រ | 999999 |
+| 4298 | ប្រជាពលរដ្ឋ | 999999 |
+| 4299 | ប្រជាមតិ | 999999 |
+| 4300 | ប្រជាមានិត | 999999 |
+| 4301 | ប្រជាហឹង្សា | 999999 |
+| 4302 | ប្រជុំ | 999999 |
+| 4303 | ប្រជុំកោះ | 999999 |
+| 4304 | ប្រជួប | 999999 |
+| 4305 | ប្រជែង | 999999 |
+| 4306 | ប្រឈម | 999999 |
+| 4307 | ប្រឈួន | 999999 |
+| 4308 | ប្រញប្ត | 999999 |
+| 4309 | ប្រញាប់ | 999999 |
+| 4310 | ប្រដា | 999999 |
+| 4311 | ប្រដាប់ | 999999 |
+| 4312 | ប្រដាប់ប្រដា | 999999 |
+| 4313 | ប្រដាប់ស៊ក | 999999 |
+| 4314 | ប្រដាល់ | 999999 |
+| 4315 | ប្រដាល់សេរី | 999999 |
+| 4316 | ប្រឌិត | 999999 |
+| 4317 | ប្រណាំង | 999999 |
+| 4318 | ប្រណិធាន | 999999 |
+| 4319 | ប្រណីត | 999999 |
+| 4320 | ប្រតិកម្ម | 999999 |
+| 4321 | ប្រតិករ | 999999 |
+| 4322 | ប្រតិទិន | 999999 |
+| 4323 | ប្រតិនិន្នាទ | 999999 |
+| 4324 | ប្រតិបត្តិ | 999999 |
+| 4325 | ប្រតិបត្តិការ | 999999 |
+| 4326 | ប្រតិពល | 999999 |
+| 4327 | ប្រតិភូ | 999999 |
+| 4328 | ប្រតិលាភ | 999999 |
+| 4329 | ប្រថាប់ | 999999 |
+| 4330 | ប្រទង់ | 999999 |
+| 4331 | ប្រទាញ | 999999 |
+| 4332 | ប្រទាន | 999999 |
+| 4333 | ប្រទីប | 999999 |
+| 4334 | ប្រទេសកំណើត | 999999 |
+| 4335 | ប្រទះ | 999999 |
+| 4336 | ប្រធាន | 999999 |
+| 4337 | ប្រធានាធិបតី | 999999 |
+| 4338 | ប្របៀត | 999999 |
+| 4339 | ប្រផេះ | 999999 |
+| 4340 | ប្រពន្ធ | 999999 |
+| 4341 | ប្រពាន | 999999 |
+| 4342 | ប្រពាយ | 999999 |
+| 4343 | ប្រពាល | 999999 |
+| 4344 | ប្រពៃណី | 999999 |
+| 4345 | ប្រព័ន្ធឃោសនា | 999999 |
+| 4346 | ប្រព័ន្ធប្រតិបត្តិការ | 999999 |
+| 4347 | ប្រព័ន្ធព្រះអាទិត្យ | 999999 |
+| 4348 | ប្រព្រឹត្ត | 999999 |
+| 4349 | ប្រភព | 999999 |
+| 4350 | ប្រភពទឹក | 999999 |
+| 4351 | ប្រភាគ | 999999 |
+| 4352 | ប្រភាព | 999999 |
+| 4353 | ប្រភេទ | 999999 |
+| 4354 | ប្រមា | 999999 |
+| 4355 | ប្រមាញ់ | 999999 |
+| 4356 | ប្រមាត់ | 999999 |
+| 4357 | ប្រមាត់ដី | 999999 |
+| 4358 | ប្រមាថ | 999999 |
+| 4359 | ប្រមឹក | 999999 |
+| 4360 | ប្រមុខ | 999999 |
+| 4361 | ប្រមុខរដ្ឋ | 999999 |
+| 4362 | ប្រមូល | 999999 |
+| 4363 | ប្រមោទ | 999999 |
+| 4364 | ប្រមោយ | 999999 |
+| 4365 | ប្រយុទ្ធ | 999999 |
+| 4366 | ប្រយោគ | 999999 |
+| 4367 | ប្រយោជន៍ | 999999 |
+| 4368 | ប្រយ័ត្ន | 999999 |
+| 4369 | ប្រលាន | 999999 |
+| 4370 | ប្រលែង | 999999 |
+| 4371 | ប្រលោម | 999999 |
+| 4372 | ប្រលោមលោក | 999999 |
+| 4373 | ប្រវត្តិវិទូ | 999999 |
+| 4374 | ប្រវត្តិវិទ្យា | 999999 |
+| 4375 | ប្រវត្តិសាស្ត្រ | 999999 |
+| 4376 | ប្រវត្តិសាស្ត្រិន | 999999 |
+| 4377 | ប្រវា | 999999 |
+| 4378 | ប្រវេប្រវា | 999999 |
+| 4379 | ប្រវេសន៍ | 999999 |
+| 4380 | ប្រវែង | 999999 |
+| 4381 | ប្រវែងរលក | 999999 |
+| 4382 | ប្រសា | 999999 |
+| 4383 | ប្រសាទ | 999999 |
+| 4384 | ប្រសាសន៍ | 999999 |
+| 4385 | ប្រសិន | 999999 |
+| 4386 | ប្រសិនជា | 999999 |
+| 4387 | ប្រសិនបើ | 999999 |
+| 4388 | ប្រសូត | 999999 |
+| 4389 | ប្រសើរ | 999999 |
+| 4390 | ប្រស្នា | 999999 |
+| 4391 | ប្រហារ | 999999 |
+| 4392 | ប្រហារជីវិត | 999999 |
+| 4393 | ប្រហិត | 999999 |
+| 4394 | ប្រហុក | 999999 |
+| 4395 | ប្រហើរ | 999999 |
+| 4396 | ប្រហែល | 999999 |
+| 4397 | ប្រហែលជា | 999999 |
+| 4398 | ប្រហោង | 999999 |
+| 4399 | ប្រហោងខ្មៅ | 999999 |
+| 4400 | ប្រឡង | 999999 |
+| 4401 | ប្រឡាក់ | 999999 |
+| 4402 | ប្រឡាយ | 999999 |
+| 4403 | ប្រឡូស | 999999 |
+| 4404 | ប្រឡែង | 999999 |
+| 4405 | ប្រអប់ | 999999 |
+| 4406 | ប្រអប់ខ្សាច់ | 999999 |
+| 4407 | ប្រអប់ដៃ | 999999 |
+| 4408 | ប្រអប់ប្រៃសណីយ៍ | 999999 |
+| 4409 | ប្រអូស | 999999 |
+| 4410 | ប្រា | 999999 |
+| 4411 | ប្រាក | 999999 |
+| 4412 | ប្រាកដ | 999999 |
+| 4413 | ប្រាក់កាក់ | 999999 |
+| 4414 | ប្រាក់ខែ | 999999 |
+| 4415 | ប្រាក់ចំណូល | 999999 |
+| 4416 | ប្រាក់បំណុល | 999999 |
+| 4417 | ប្រាក់ពិន័យ | 999999 |
+| 4418 | ប្រាក្រឹត | 999999 |
+| 4419 | ប្រាង្គ | 999999 |
+| 4420 | ប្រាង្គណ៍ | 999999 |
+| 4421 | ប្រាចិន | 999999 |
+| 4422 | ប្រាជ្ញ | 999999 |
+| 4423 | ប្រាជ្ញា | 999999 |
+| 4424 | ប្រាថ្នា | 999999 |
+| 4425 | ប្រាទីស្លាវ៉ា | 999999 |
+| 4426 | ប្រាប | 999999 |
+| 4427 | ប្រាមោទ្យ | 999999 |
+| 4428 | ប្រាយ | 999999 |
+| 4429 | ប្រារព្ធ | 999999 |
+| 4430 | ប្រាសាទ | 999999 |
+| 4431 | ប្រាសាទលលៃ | 999999 |
+| 4432 | ប្រាសេអូឌឹម | 999999 |
+| 4433 | ប្រាស៊ីលីយ៉ា | 999999 |
+| 4434 | ប្រាស់ | 999999 |
+| 4435 | ប្រាំង | 999999 |
+| 4436 | ប្រាំបួន | 999999 |
+| 4437 | ប្រាំពីរ | 999999 |
+| 4438 | ប្រាំមួយ | 999999 |
+| 4439 | ប្រិត | 999999 |
+| 4440 | ប្រីតា | 999999 |
+| 4441 | ប្រឹង | 999999 |
+| 4442 | ប្រឹងប្រែង | 999999 |
+| 4443 | ប្រឹថពី | 999999 |
+| 4444 | ប្រឹស្ឋ | 999999 |
+| 4445 | ប្រុងស្នៀត | 999999 |
+| 4446 | ប្រូការីយ៉ូត | 999999 |
+| 4447 | ប្រូតុង | 999999 |
+| 4448 | ប្រូតេស្តង់ | 999999 |
+| 4449 | ប្រូតេអ៊ីន | 999999 |
+| 4450 | ប្រូផេន | 999999 |
+| 4451 | ប្រូមេចូម | 999999 |
+| 4452 | ប្រូម៉ាស | 999999 |
+| 4453 | ប្រូស្តាត | 999999 |
+| 4454 | ប្រួល | 999999 |
+| 4455 | ប្រើប្រាស់ | 999999 |
+| 4456 | ប្រើស | 999999 |
+| 4457 | ប្រៀប | 999999 |
+| 4458 | ប្រៀបធៀប | 999999 |
+| 4459 | ប្រេកង់ | 999999 |
+| 4460 | ប្រេង | 999999 |
+| 4461 | ប្រេងកាត | 999999 |
+| 4462 | ប្រេងខ្យល់ | 999999 |
+| 4463 | ប្រេងម៉ាស៊ូត | 999999 |
+| 4464 | ប្រេងរំអិល | 999999 |
+| 4465 | ប្រេងសាំង | 999999 |
+| 4466 | ប្រេត | 999999 |
+| 4467 | ប្រេតូរីយ៉ា | 999999 |
+| 4468 | ប្រេសិត | 999999 |
+| 4469 | ប្រេស៊ីល | 999999 |
+| 4470 | ប្រែង | 999999 |
+| 4471 | ប្រែប្រួល | 999999 |
+| 4472 | ប្រែភាសា | 999999 |
+| 4473 | ប្រៃ | 999999 |
+| 4474 | ប្រៃសណីយ៍ | 999999 |
+| 4475 | ប្រោស | 999999 |
+| 4476 | ប្រោះ | 999999 |
+| 4477 | ប្លង់ | 999999 |
+| 4478 | ប្លន់ | 999999 |
+| 4479 | ប្លន់យន្តហោះ | 999999 |
+| 4480 | ប្លម | 999999 |
+| 4481 | ប្លា | 999999 |
+| 4482 | ប្លាទីន | 999999 |
+| 4483 | ប្លាស្ទិក | 999999 |
+| 4484 | ប្លូក | 999999 |
+| 4485 | ប្លែក | 999999 |
+| 4486 | ប្លែង | 999999 |
+| 4487 | ប្លោង | 999999 |
+| 4488 | ប្លោត | 999999 |
+| 4489 | ប្អូន | 999999 |
+| 4490 | ប្អូនប្រុស | 999999 |
+| 4491 | ប្អូនស្រី | 999999 |
+| 4492 | ផ.ស.ស. | 999999 |
+| 4493 | ផល | 999999 |
+| 4494 | ផលគុណ | 999999 |
+| 4495 | ផលចែក | 999999 |
+| 4496 | ផលប្រយោជន៍ | 999999 |
+| 4497 | ផលវិបាក | 999999 |
+| 4498 | ផលិក | 999999 |
+| 4499 | ផលិត | 999999 |
+| 4500 | ផលិតកម្ម | 999999 |
+| 4501 | ផលិតករ | 999999 |
+| 4502 | ផលិតផល | 999999 |
+| 4503 | ផលិតផលក្នុងស្រុកសរុប | 999999 |
+| 4504 | ផល្គុន | 999999 |
+| 4505 | ផល្លា | 999999 |
+| 4506 | ផស្ស | 999999 |
+| 4507 | ផា | 999999 |
+| 4508 | ផាក | 999999 |
+| 4509 | ផាត់ | 999999 |
+| 4510 | ផាត់ពណ៌ | 999999 |
+| 4511 | ផាន | 999999 |
+| 4512 | ផាប់ | 999999 |
+| 4513 | ផាមួង | 999999 |
+| 4514 | ផាយ | 999999 |
+| 4515 | ផារ៉ោន | 999999 |
+| 4516 | ផាល | 999999 |
+| 4517 | ផាវ | 999999 |
+| 4518 | ផាស | 999999 |
+| 4519 | ផាសុក | 999999 |
+| 4520 | ផាសុកា | 999999 |
+| 4521 | ផាហ៊ុម | 999999 |
+| 4522 | ផឹក | 999999 |
+| 4523 | ផុត | 999999 |
+| 4524 | ផើង | 999999 |
+| 4525 | ផើងផ្កា | 999999 |
+| 4526 | ផើម | 999999 |
+| 4527 | ផេនដា | 999999 |
+| 4528 | ផេនស៊ីលវ៉ានៀ | 999999 |
+| 4529 | ផេះ | 999999 |
+| 4530 | ផែ | 999999 |
+| 4531 | ផែន | 999999 |
+| 4532 | ផែនការ | 999999 |
+| 4533 | ផែនដី | 999999 |
+| 4534 | ផែនទី | 999999 |
+| 4535 | ផោដ្ឋព្វៈ | 999999 |
+| 4536 | ផោន | 999999 |
+| 4537 | ផោម | 999999 |
+| 4538 | ផ្កា | 999999 |
+| 4539 | ផ្កាខាត់ណាខៀវ | 999999 |
+| 4540 | ផ្កាចន្ទន៍ | 999999 |
+| 4541 | ផ្កាឈូក | 999999 |
+| 4542 | ផ្កាថ្ម | 999999 |
+| 4543 | ផ្កាភ្លើង | 999999 |
+| 4544 | ផ្កាយ | 999999 |
+| 4545 | ផ្កាយគន្លងដំរីស | 999999 |
+| 4546 | ផ្កាយដុះកន្ទុយ | 999999 |
+| 4547 | ផ្កាយព្រឹក | 999999 |
+| 4548 | ផ្កាយព្រះគ្រោះ | 999999 |
+| 4549 | ផ្កាយសមុទ្រ | 999999 |
+| 4550 | ផ្គង់ | 999999 |
+| 4551 | ផ្គត់ | 999999 |
+| 4552 | ផ្គត់ផ្គង់ | 999999 |
+| 4553 | ផ្គរ | 999999 |
+| 4554 | ផ្គាប់ | 999999 |
+| 4555 | ផ្គាំ | 999999 |
+| 4556 | ផ្គុំ | 999999 |
+| 4557 | ផ្ងូត | 999999 |
+| 4558 | ផ្ចង់ | 999999 |
+| 4559 | ផ្ចាញ់ | 999999 |
+| 4560 | ផ្ចិត | 999999 |
+| 4561 | ផ្ញើ | 999999 |
+| 4562 | ផ្ញៀវ | 999999 |
+| 4563 | ផ្ដន្ទា | 999999 |
+| 4564 | ផ្ដល់ | 999999 |
+| 4565 | ផ្ដាច់ | 999999 |
+| 4566 | ផ្ដាច់ការ | 999999 |
+| 4567 | ផ្ដាសាយ | 999999 |
+| 4568 | ផ្ដាំ | 999999 |
+| 4569 | ផ្ដុស | 999999 |
+| 4570 | ផ្ដុំ | 999999 |
+| 4571 | ផ្ដើម | 999999 |
+| 4572 | ផ្ដៀង | 999999 |
+| 4573 | ផ្ដោត | 999999 |
+| 4574 | ផ្ដៅ | 999999 |
+| 4575 | ផ្តល់ | 999999 |
+| 4576 | ផ្តាច់ការនិយម | 999999 |
+| 4577 | ផ្តោត | 999999 |
+| 4578 | ផ្ទក់ | 999999 |
+| 4579 | ផ្ទាត់ | 999999 |
+| 4580 | ផ្ទាប់ | 999999 |
+| 4581 | ផ្ទាល់ | 999999 |
+| 4582 | ផ្ទាល់ខ្លួន | 999999 |
+| 4583 | ផ្ទាំង | 999999 |
+| 4584 | ផ្ទាំងទឹកកក | 999999 |
+| 4585 | ផ្ទី | 999999 |
+| 4586 | ផ្ទឹម | 999999 |
+| 4587 | ផ្ទុយ | 999999 |
+| 4588 | ផ្ទុះ | 999999 |
+| 4589 | ផ្ទួន | 999999 |
+| 4590 | ផ្ទៀង | 999999 |
+| 4591 | ផ្ទៃ | 999999 |
+| 4592 | ផ្ទះកញ្ចក់ | 999999 |
+| 4593 | ផ្ទះកាត់សក់ | 999999 |
+| 4594 | ផ្ទះបាយ | 999999 |
+| 4595 | ផ្ទះលក់ថ្នាំ | 999999 |
+| 4596 | ផ្ទះល្វែង | 999999 |
+| 4597 | ផ្ទះសព | 999999 |
+| 4598 | ផ្ទះសំណាក់ | 999999 |
+| 4599 | ផ្នូក | 999999 |
+| 4600 | ផ្នូរ | 999999 |
+| 4601 | ផ្នូរខ្សាច់ | 999999 |
+| 4602 | ផ្នួស | 999999 |
+| 4603 | ផ្នែក | 999999 |
+| 4604 | ផ្នែកទន់ | 999999 |
+| 4605 | ផ្រូក្រាមមីង | 999999 |
+| 4606 | ផ្លរីដា | 999999 |
+| 4607 | ផ្លាក | 999999 |
+| 4608 | ផ្លាញ | 999999 |
+| 4609 | ផ្លាស់ | 999999 |
+| 4610 | ផ្លាស់ប្ដូរ | 999999 |
+| 4611 | ផ្លាហ្សា | 999999 |
+| 4612 | ផ្លូន | 999999 |
+| 4613 | ផ្លូវ | 999999 |
+| 4614 | ផ្លូវការ | 999999 |
+| 4615 | ផ្លូវក្រោមដី | 999999 |
+| 4616 | ផ្លូវដែក | 999999 |
+| 4617 | ផ្លូវទាល់ | 999999 |
+| 4618 | ផ្លូវធំ | 999999 |
+| 4619 | ផ្លូវយន្តហោះឡើងចុះ | 999999 |
+| 4620 | ផ្លូវរត់យន្តហោះ | 999999 |
+| 4621 | ផ្លូវវង់មូល | 999999 |
+| 4622 | ផ្លើស | 999999 |
+| 4623 | ផ្លេក | 999999 |
+| 4624 | ផ្លេកបន្ទោរ | 999999 |
+| 4625 | ផ្លែ | 999999 |
+| 4626 | ផ្លែង | 999999 |
+| 4627 | ផ្លែឈើ | 999999 |
+| 4628 | ផ្លែព័រ | 999999 |
+| 4629 | ផ្លែភា | 999999 |
+| 4630 | ផ្លែល្ហុង | 999999 |
+| 4631 | ផ្លែសន្ទូច | 999999 |
+| 4632 | ផ្លែអាយ | 999999 |
+| 4633 | ផ្លោក | 999999 |
+| 4634 | ផ្លោកនោម | 999999 |
+| 4635 | ផ្លោង | 999999 |
+| 4636 | ផ្លោត | 999999 |
+| 4637 | ផ្លោះ | 999999 |
+| 4638 | ផ្សង | 999999 |
+| 4639 | ផ្សងព្រេង | 999999 |
+| 4640 | ផ្សព្វផ្សាយ | 999999 |
+| 4641 | ផ្សាយ | 999999 |
+| 4642 | ផ្សារ | 999999 |
+| 4643 | ផ្សារងងឹត | 999999 |
+| 4644 | ផ្សារទំនើប | 999999 |
+| 4645 | ផ្សាំង | 999999 |
+| 4646 | ផ្សិត | 999999 |
+| 4647 | ផ្សើម | 999999 |
+| 4648 | ផ្សេង | 999999 |
+| 4649 | ផ្សេងទៀត | 999999 |
+| 4650 | ផ្សេងៗ | 999999 |
+| 4651 | ផ្សែង | 999999 |
+| 4652 | ផ្សោត | 999999 |
+| 4653 | ផ្សោះ | 999999 |
+| 4654 | ផ្សំ | 999999 |
+| 4655 | ផ្អក | 999999 |
+| 4656 | ផ្អប | 999999 |
+| 4657 | ផ្អាក | 999999 |
+| 4658 | ផ្អុង | 999999 |
+| 4659 | ផ្អួរ | 999999 |
+| 4660 | ផ្អើល | 999999 |
+| 4661 | ផ្អៀង | 999999 |
+| 4662 | ផ្អែក | 999999 |
+| 4663 | ផ្អែម | 999999 |
+| 4664 | ព.ស. | 999999 |
+| 4665 | ពង | 999999 |
+| 4666 | ពងទឹក | 999999 |
+| 4667 | ពងមាន់ចៀន | 999999 |
+| 4668 | ពងមាន់ស្ងោរ | 999999 |
+| 4669 | ពងស្វាស | 999999 |
+| 4670 | ពង្រ | 999999 |
+| 4671 | ពង្រាប | 999999 |
+| 4672 | ពង្រាយ | 999999 |
+| 4673 | ពង្រីក | 999999 |
+| 4674 | ពង្រឹង | 999999 |
+| 4675 | ពង្រឹល | 999999 |
+| 4676 | ពង្រោះ | 999999 |
+| 4677 | ពញា | 999999 |
+| 4678 | ពណ៌ | 999999 |
+| 4679 | ពណ៌ទឹក | 999999 |
+| 4680 | ពណ៌នា | 999999 |
+| 4681 | ពណ៌ស | 999999 |
+| 4682 | ពណ្ណរាយ | 999999 |
+| 4683 | ពត់ | 999999 |
+| 4684 | ពត៌មាន | 999999 |
+| 4685 | ពត៌មានវិទ្យា | 999999 |
+| 4686 | ពន្ធ | 999999 |
+| 4687 | ពន្ធនាគារ | 999999 |
+| 4688 | ពន្ធន៍ | 999999 |
+| 4689 | ពន្ធភាព | 999999 |
+| 4690 | ពន្ធុវិទ្យា | 999999 |
+| 4691 | ពន្យល់ | 999999 |
+| 4692 | ពន្យារ | 999999 |
+| 4693 | ពន្លត់ | 999999 |
+| 4694 | ពន្លាក | 999999 |
+| 4695 | ពន្លឺ | 999999 |
+| 4696 | ពន្លឺខែ | 999999 |
+| 4697 | ពន្លឺចរាចរណ៍ | 999999 |
+| 4698 | ពន្លឺថ្ងៃ | 999999 |
+| 4699 | ពន្លើស | 999999 |
+| 4700 | ពន្លឿន | 999999 |
+| 4701 | ពន្លៃ | 999999 |
+| 4702 | ពន្លោត | 999999 |
+| 4703 | ពពក | 999999 |
+| 4704 | ពពាន | 999999 |
+| 4705 | ពពិល | 999999 |
+| 4706 | ពពុះ | 999999 |
+| 4707 | ពពុះទឹក | 999999 |
+| 4708 | ពពែ | 999999 |
+| 4709 | ពពោះ | 999999 |
+| 4710 | ពភក់ | 999999 |
+| 4711 | ពភ្លើ | 999999 |
+| 4712 | ពល | 999999 |
+| 4713 | ពលកម្ម | 999999 |
+| 4714 | ពលករ | 999999 |
+| 4715 | ពលជីវី | 999999 |
+| 4716 | ពលយោធា | 999999 |
+| 4717 | ពលរដ្ឋ | 999999 |
+| 4718 | ពស់ថ្លាន់ | 999999 |
+| 4719 | ពហិការ | 999999 |
+| 4720 | ពហុ | 999999 |
+| 4721 | ពហុកោណ | 999999 |
+| 4722 | ពហុធា | 999999 |
+| 4723 | ពហុវចនៈ | 999999 |
+| 4724 | ពាក់ | 999999 |
+| 4725 | ពាក់ព័ន្ធ | 999999 |
+| 4726 | ពាក្យ | 999999 |
+| 4727 | ពាក្យកម្ចី | 999999 |
+| 4728 | ពាក្យកាត់ | 999999 |
+| 4729 | ពាក្យក្លាយ | 999999 |
+| 4730 | ពាក្យខ្វែង | 999999 |
+| 4731 | ពាក្យចចាមអារ៉ាម | 999999 |
+| 4732 | ពាក្យឆ្លើយ | 999999 |
+| 4733 | ពាក្យទាក់ទងគ្នា | 999999 |
+| 4734 | ពាក្យនិយាយលេង | 999999 |
+| 4735 | ពាក្យប្រៀប | 999999 |
+| 4736 | ពាក្យផ្ទុយ | 999999 |
+| 4737 | ពាក្យរាយ | 999999 |
+| 4738 | ពាក្យលាត | 999999 |
+| 4739 | ពាក្យសន្យា | 999999 |
+| 4740 | ពាក្យសុំ | 999999 |
+| 4741 | ពាក្យសំគាល់ | 999999 |
+| 4742 | ពាក្យសំងាត់ | 999999 |
+| 4743 | ពាក្យសំដី | 999999 |
+| 4744 | ពាក្យស្លោក | 999999 |
+| 4745 | ពាក្យឫស | 999999 |
+| 4746 | ពាង | 999999 |
+| 4747 | ពាណិជ | 999999 |
+| 4748 | ពាណិជ្ជ | 999999 |
+| 4749 | ពាណិជ្ជកម្ម | 999999 |
+| 4750 | ពាណិជ្ជសញ្ញា | 999999 |
+| 4751 | ពាទ្យ | 999999 |
+| 4752 | ពាន | 999999 |
+| 4753 | ពានរង្វាន់ | 999999 |
+| 4754 | ពានា | 999999 |
+| 4755 | ពាន់លាន | 999999 |
+| 4756 | ពាម | 999999 |
+| 4757 | ពាយុ | 999999 |
+| 4758 | ពាយ័ព្យ | 999999 |
+| 4759 | ពារ | 999999 |
+| 4760 | ពាល | 999999 |
+| 4761 | ពិការ | 999999 |
+| 4762 | ពិឃាដ | 999999 |
+| 4763 | ពិឃាត | 999999 |
+| 4764 | ពិឃាតបូជា | 999999 |
+| 4765 | ពិចារណា | 999999 |
+| 4766 | ពិជ | 999999 |
+| 4767 | ពិណពាទ្យ | 999999 |
+| 4768 | ពិតជា | 999999 |
+| 4769 | ពិតប្រាកដ | 999999 |
+| 4770 | ពិតាន | 999999 |
+| 4771 | ពិទូរ្យ | 999999 |
+| 4772 | ពិទ្រុម | 999999 |
+| 4773 | ពិធាន | 999999 |
+| 4774 | ពិធី | 999999 |
+| 4775 | ពិធីជប់លៀង | 999999 |
+| 4776 | ពិធីបុណ្យ | 999999 |
+| 4777 | ពិធុរ | 999999 |
+| 4778 | ពិនិត្យ | 999999 |
+| 4779 | ពិន័យ | 999999 |
+| 4780 | ពិន្ទង | 999999 |
+| 4781 | ពិន្ទុ | 999999 |
+| 4782 | ពិន្ទុរេខីយ | 999999 |
+| 4783 | ពិបាក | 999999 |
+| 4784 | ពិផាត | 999999 |
+| 4785 | ពិពណ៌នា | 999999 |
+| 4786 | ពិពិធ | 999999 |
+| 4787 | ពិពិធកម្ម | 999999 |
+| 4788 | ពិព័ណ៌ | 999999 |
+| 4789 | ពិព័រណ៍ | 999999 |
+| 4790 | ពិភព | 999999 |
+| 4791 | ពិភពលោក | 999999 |
+| 4792 | ពិភាក្សា | 999999 |
+| 4793 | ពិរុទ្ធ | 999999 |
+| 4794 | ពិរុទ្ធជន | 999999 |
+| 4795 | ពិរុទ្ធិកជន | 999999 |
+| 4796 | ពិរោធ | 999999 |
+| 4797 | ពិសឆ្លង | 999999 |
+| 4798 | ពិសា | 999999 |
+| 4799 | ពិសាខ | 999999 |
+| 4800 | ពិសិដ្ឋ | 999999 |
+| 4801 | ពិសេស | 999999 |
+| 4802 | ពិសោធ | 999999 |
+| 4803 | ពិសោធន៍ | 999999 |
+| 4804 | ពិឡារ | 999999 |
+| 4805 | ពីងពាង | 999999 |
+| 4806 | ពីជគណិត | 999999 |
+| 4807 | ពីជៈ | 999999 |
+| 4808 | ពីណា | 999999 |
+| 4809 | ពីតាករ | 999999 |
+| 4810 | ពីព្រោះ | 999999 |
+| 4811 | ពីមុន | 999999 |
+| 4812 | ពីម្សិលមិញ | 999999 |
+| 4813 | ពីរ | 999999 |
+| 4814 | ពីរោះ | 999999 |
+| 4815 | ពីសំណាក់ | 999999 |
+| 4816 | ពុក | 999999 |
+| 4817 | ពុកចង្កា | 999999 |
+| 4818 | ពុកមាត់ | 999999 |
+| 4819 | ពុករលួយ | 999999 |
+| 4820 | ពុទ្ធ | 999999 |
+| 4821 | ពុទ្ធនិយម | 999999 |
+| 4822 | ពុទ្ធសករាជ | 999999 |
+| 4823 | ពុទ្ធសាសនា | 999999 |
+| 4824 | ពុទ្ធសាសនិក | 999999 |
+| 4825 | ពុទ្ធិក | 999999 |
+| 4826 | ពុទ្ធោ | 999999 |
+| 4827 | ពុទ្រា | 999999 |
+| 4828 | ពុម្ព | 999999 |
+| 4829 | ពុម្ពអក្សរ | 999999 |
+| 4830 | ពុំងា | 999999 |
+| 4831 | ពុះ | 999999 |
+| 4832 | ពូកែ | 999999 |
+| 4833 | ពូជនិយម | 999999 |
+| 4834 | ពូថៅ | 999999 |
+| 4835 | ពួកគាត់ | 999999 |
+| 4836 | ពួកគេ | 999999 |
+| 4837 | ពួកម៉ាក | 999999 |
+| 4838 | ពួកយើង | 999999 |
+| 4839 | ពួកវា | 999999 |
+| 4840 | ពួកអ្នក | 999999 |
+| 4841 | ពួន | 999999 |
+| 4842 | ពៀរ | 999999 |
+| 4843 | ពេក | 999999 |
+| 4844 | ពេចន៍ | 999999 |
+| 4845 | ពេជ្ឈឃាដ | 999999 |
+| 4846 | ពេជ្ឈឃាត | 999999 |
+| 4847 | ពេជ្រ | 999999 |
+| 4848 | ពេញ | 999999 |
+| 4849 | ពេញបូណ៌មី | 999999 |
+| 4850 | ពេទ្យ | 999999 |
+| 4851 | ពេទ្យគ្រឹះ | 999999 |
+| 4852 | ពេទ្យធ្មេញ | 999999 |
+| 4853 | ពេទ្យវះកាត់ | 999999 |
+| 4854 | ពេទ្យហ្ម | 999999 |
+| 4855 | ពេល | 999999 |
+| 4856 | ពេលខ្លះ | 999999 |
+| 4857 | ពេលណា | 999999 |
+| 4858 | ពេលល្ងាច | 999999 |
+| 4859 | ពេលវេលា | 999999 |
+| 4860 | ពេស្យា | 999999 |
+| 4861 | ពេស្យាស្ថាន | 999999 |
+| 4862 | ពែង | 999999 |
+| 4863 | ពែទ្យ | 999999 |
+| 4864 | ពែរមី | 999999 |
+| 4865 | ពែរមីបើកឡាន | 999999 |
+| 4866 | ពែរ្ស | 999999 |
+| 4867 | ពោងហោះ | 999999 |
+| 4868 | ពោត | 999999 |
+| 4869 | ពោតបារាំង | 999999 |
+| 4870 | ពោតលីង | 999999 |
+| 4871 | ពោធិ | 999999 |
+| 4872 | ពោធិសត្វ | 999999 |
+| 4873 | ពោធិ៍សាត់ | 999999 |
+| 4874 | ពោល | 999999 |
+| 4875 | ពោះ | 999999 |
+| 4876 | ពោះវៀន | 999999 |
+| 4877 | ពោះវៀនតូច | 999999 |
+| 4878 | ពោះវៀនធំ | 999999 |
+| 4879 | ពោះវៀនពោះតាំង | 999999 |
+| 4880 | ពៅ | 999999 |
+| 4881 | ពំនាល់ | 999999 |
+| 4882 | ព័រតូរីកូ | 999999 |
+| 4883 | ព័រទុយហ្គាល់ | 999999 |
+| 4884 | ព័រម៉ូរេសប៊ី | 999999 |
+| 4885 | ព័ស្តុតាង | 999999 |
+| 4886 | ព្កុល | 999999 |
+| 4887 | ព្នង | 999999 |
+| 4888 | ព្នាយ | 999999 |
+| 4889 | ព្នៅ | 999999 |
+| 4890 | ព្យញ្ជន | 999999 |
+| 4891 | ព្យញ្ជនៈ | 999999 |
+| 4892 | ព្យតិហារ | 999999 |
+| 4893 | ព្យាករ | 999999 |
+| 4894 | ព្យាករណ៍ | 999999 |
+| 4895 | ព្យាការី | 999999 |
+| 4896 | ព្យាង្គ | 999999 |
+| 4897 | ព្យាធិ | 999999 |
+| 4898 | ព្យាបារ | 999999 |
+| 4899 | ព្យាបាល | 999999 |
+| 4900 | ព្យាម | 999999 |
+| 4901 | ព្យាយាម | 999999 |
+| 4902 | ព្យុងយ៉ាង | 999999 |
+| 4903 | ព្យុះ | 999999 |
+| 4904 | ព្យុះភ្លៀង | 999999 |
+| 4905 | ព្យួរ | 999999 |
+| 4906 | ព្រនង់ | 999999 |
+| 4907 | ព្រម | 999999 |
+| 4908 | ព្រមទាំង | 999999 |
+| 4909 | ព្រមព្រៀង | 999999 |
+| 4910 | ព្រមាន | 999999 |
+| 4911 | ព្រលឹង | 999999 |
+| 4912 | ព្រលឹត | 999999 |
+| 4913 | ព្រលឹម | 999999 |
+| 4914 | ព្រហក់ | 999999 |
+| 4915 | ព្រហស្បតិ៍ | 999999 |
+| 4916 | ព្រហស្បត្ណិ | 999999 |
+| 4917 | ព្រហូត | 999999 |
+| 4918 | ព្រហើន | 999999 |
+| 4919 | ព្រហ្ម | 999999 |
+| 4920 | ព្រហ្មចារិភាព | 999999 |
+| 4921 | ព្រហ្មញ្ញ | 999999 |
+| 4922 | ព្រហ្មណ្យ | 999999 |
+| 4923 | ព្រហ្មទណ្ឌ | 999999 |
+| 4924 | ព្រហ្មវិហារ | 999999 |
+| 4925 | ព្រាង | 999999 |
+| 4926 | ព្រាងទុក | 999999 |
+| 4927 | ព្រាត់ | 999999 |
+| 4928 | ព្រាន | 999999 |
+| 4929 | ព្រាប | 999999 |
+| 4930 | ព្រាយ | 999999 |
+| 4931 | ព្រាវ | 999999 |
+| 4932 | ព្រាំ | 999999 |
+| 4933 | ព្រិច | 999999 |
+| 4934 | ព្រិល | 999999 |
+| 4935 | ព្រិលគ្រាប់ | 999999 |
+| 4936 | ព្រីកួរ៉ង់ | 999999 |
+| 4937 | ព្រីង | 999999 |
+| 4938 | ព្រីស | 999999 |
+| 4939 | ព្រីស្ទីណា | 999999 |
+| 4940 | ព្រឹក | 999999 |
+| 4941 | ព្រឹក្ស | 999999 |
+| 4942 | ព្រឹត្តិ | 999999 |
+| 4943 | ព្រឹត្តិការណ៍ | 999999 |
+| 4944 | ព្រឹត្តិប័ត្រ | 999999 |
+| 4945 | ព្រឹទ្ធសភា | 999999 |
+| 4946 | ព្រឹន្ទ | 999999 |
+| 4947 | ព្រុចសែល | 999999 |
+| 4948 | ព្រុយ | 999999 |
+| 4949 | ព្រុយណេ | 999999 |
+| 4950 | ព្រូន | 999999 |
+| 4951 | ព្រួញ | 999999 |
+| 4952 | ព្រួយបារម្ភ | 999999 |
+| 4953 | ព្រើល | 999999 |
+| 4954 | ព្រេង | 999999 |
+| 4955 | ព្រេងនិទាន | 999999 |
+| 4956 | ព្រែ | 999999 |
+| 4957 | ព្រែក | 999999 |
+| 4958 | ព្រៃ | 999999 |
+| 4959 | ព្រៃនគរ | 999999 |
+| 4960 | ព្រៃវែង | 999999 |
+| 4961 | ព្រោន | 999999 |
+| 4962 | ព្រៅ | 999999 |
+| 4963 | ព្រំដែន | 999999 |
+| 4964 | ព្រះ | 999999 |
+| 4965 | ព្រះករុណា | 999999 |
+| 4966 | ព្រះចន្ទ្រ | 999999 |
+| 4967 | ព្រះច័ន្ទ | 999999 |
+| 4968 | ព្រះជាម្ចាស់ | 999999 |
+| 4969 | ព្រះតេជព្រះគុណ | 999999 |
+| 4970 | ព្រះធម៌ | 999999 |
+| 4971 | ព្រះនាង | 999999 |
+| 4972 | ព្រះពុទ្ធ | 999999 |
+| 4973 | ព្រះមហាក្សត្រ | 999999 |
+| 4974 | ព្រះម៉ែ | 999999 |
+| 4975 | ព្រះរាជាណាចក្រកម្ពុជា | 999999 |
+| 4976 | ព្រះរាជាណាចក្រថៃ | 999999 |
+| 4977 | ព្រះវររាជបិតា | 999999 |
+| 4978 | ព្រះវររាជមាតា | 999999 |
+| 4979 | ព្រះវររាជអយ្យកា | 999999 |
+| 4980 | ព្រះវិហារ | 999999 |
+| 4981 | ព្រះសង្ឃ | 999999 |
+| 4982 | ព្រះសីហនុ | 999999 |
+| 4983 | ព្រះអង្គ | 999999 |
+| 4984 | ព្រះអង្គម្ចាស់ | 999999 |
+| 4985 | ព្រះអាទិត្យ | 999999 |
+| 4986 | ព្រ័ត្រ | 999999 |
+| 4987 | ភក់ | 999999 |
+| 4988 | ភក្ខ | 999999 |
+| 4989 | ភក្តី | 999999 |
+| 4990 | ភក្តីភាព | 999999 |
+| 4991 | ភក្ត្រ | 999999 |
+| 4992 | ភក្ស | 999999 |
+| 4993 | ភក្សា | 999999 |
+| 4994 | ភគិនី | 999999 |
+| 4995 | ភណ្ឌាគារ | 999999 |
+| 4996 | ភទ្របទ | 999999 |
+| 4997 | ភព | 999999 |
+| 4998 | ភពក្រិន | 999999 |
+| 4999 | ភពណិបទូន | 999999 |
+| 5000 | ភពផែនដី | 999999 |
+| 5001 | ភពពុធ | 999999 |
+| 5002 | ភពព្រហស្បតិ៍ | 999999 |
+| 5003 | ភពសុក្រ | 999999 |
+| 5004 | ភពសៅរ៍ | 999999 |
+| 5005 | ភពអង្គារ | 999999 |
+| 5006 | ភពអ៊ុយរ៉ានុស | 999999 |
+| 5007 | ភយន្តរាយ | 999999 |
+| 5008 | ភយូបទ្រព | 999999 |
+| 5009 | ភរ | 999999 |
+| 5010 | ភរណៈ | 999999 |
+| 5011 | ភរភូត | 999999 |
+| 5012 | ភរិយា | 999999 |
+| 5013 | ភវ័ន | 999999 |
+| 5014 | ភស្តុ | 999999 |
+| 5015 | ភស្តុតាង | 999999 |
+| 5016 | ភាគ | 999999 |
+| 5017 | ភាគច្រើន | 999999 |
+| 5018 | ភាគបែង | 999999 |
+| 5019 | ភាគយក | 999999 |
+| 5020 | ភាគរយ | 999999 |
+| 5021 | ភាគលាភ | 999999 |
+| 5022 | ភាតា | 999999 |
+| 5023 | ភាព | 999999 |
+| 5024 | ភាពក្រ | 999999 |
+| 5025 | ភាពខ្ជាប់ខ្ជួន | 999999 |
+| 5026 | ភាពគង់មាន | 999999 |
+| 5027 | ភាពគួរ | 999999 |
+| 5028 | ភាពឆោឡោ | 999999 |
+| 5029 | ភាពឆ្កួត | 999999 |
+| 5030 | ភាពឆ្កួតវង្វេង | 999999 |
+| 5031 | ភាពទទួលខុសត្រូវ | 999999 |
+| 5032 | ភាពមែន | 999999 |
+| 5033 | ភាពយន្ត | 999999 |
+| 5034 | ភាពយន្តឯកសារ | 999999 |
+| 5035 | ភាពលំអិត | 999999 |
+| 5036 | ភាពល្ងង់ខ្លៅ | 999999 |
+| 5037 | ភាពស្នេហាជាតិ | 999999 |
+| 5038 | ភាពស្រាត | 999999 |
+| 5039 | ភារ | 999999 |
+| 5040 | ភារវត្ថុ | 999999 |
+| 5041 | ភារៈ | 999999 |
+| 5042 | ភាវរស់ | 999999 |
+| 5043 | ភាសា | 999999 |
+| 5044 | ភាសាកំណើត | 999999 |
+| 5045 | ភាសាបរទេស | 999999 |
+| 5046 | ភាសាផ្លូវការ | 999999 |
+| 5047 | ភាសាវិទូ | 999999 |
+| 5048 | ភាសាសញ្ញា | 999999 |
+| 5049 | ភាសាសាស្ត្រ | 999999 |
+| 5050 | ភាស៊ី | 999999 |
+| 5051 | ភិរុណ | 999999 |
+| 5052 | ភីលៀង | 999999 |
+| 5053 | ភីហ្សា | 999999 |
+| 5054 | ភីឡាដេលផ្យា | 999999 |
+| 5055 | ភូគោល | 999999 |
+| 5056 | ភូឈួយ | 999999 |
+| 5057 | ភូត | 999999 |
+| 5058 | ភូតភរ | 999999 |
+| 5059 | ភូម | 999999 |
+| 5060 | ភូមធ្យរេខា | 999999 |
+| 5061 | ភូមរាវិទ្យា | 999999 |
+| 5062 | ភូមា | 999999 |
+| 5063 | ភូមិន្ទ | 999999 |
+| 5064 | ភូមិសាស្ត្រ | 999999 |
+| 5065 | ភូមិសាស្ត្រនយោបាយ | 999999 |
+| 5066 | ភូមិសាស្ត្រិន | 999999 |
+| 5067 | ភូរាល | 999999 |
+| 5068 | ភួង | 999999 |
+| 5069 | ភួយ | 999999 |
+| 5070 | ភើ | 999999 |
+| 5071 | ភឿន | 999999 |
+| 5072 | ភៀស | 999999 |
+| 5073 | ភេ | 999999 |
+| 5074 | ភេត្រា | 999999 |
+| 5075 | ភេទ | 999999 |
+| 5076 | ភេទស្រី | 999999 |
+| 5077 | ភេនឃ្វីន | 999999 |
+| 5078 | ភេរវជន | 999999 |
+| 5079 | ភេរវនិយម | 999999 |
+| 5080 | ភេរវារម្មណ៍ | 999999 |
+| 5081 | ភេសជ្ជ | 999999 |
+| 5082 | ភេសជ្ជាគារ | 999999 |
+| 5083 | ភេសជ្ជៈ | 999999 |
+| 5084 | ភោ | 999999 |
+| 5085 | ភោគ | 999999 |
+| 5086 | ភោគសម្ប័ទ | 999999 |
+| 5087 | ភោជន | 999999 |
+| 5088 | ភោជនាគារ | 999999 |
+| 5089 | ភោជនីយ | 999999 |
+| 5090 | ភោជនីយដ្ឋាន | 999999 |
+| 5091 | ភោជ្ជសាលី | 999999 |
+| 5092 | ភ័ព្វ | 999999 |
+| 5093 | ភ្ងា | 999999 |
+| 5094 | ភ្ជង់ | 999999 |
+| 5095 | ភ្ជាប់ | 999999 |
+| 5096 | ភ្ជុំ | 999999 |
+| 5097 | ភ្ជួរ | 999999 |
+| 5098 | ភ្ញាក់ | 999999 |
+| 5099 | ភ្ញាក់ផ្អើល | 999999 |
+| 5100 | ភ្ញៀវ | 999999 |
+| 5101 | ភ្នក | 999999 |
+| 5102 | ភ្នាក់ | 999999 |
+| 5103 | ភ្នាក់ងារ | 999999 |
+| 5104 | ភ្នាក់ងារទេសចរណ៍ | 999999 |
+| 5105 | ភ្នាក់ងារប៉ូលិស | 999999 |
+| 5106 | ភ្នាក់ដៃ | 999999 |
+| 5107 | ភ្នាយ | 999999 |
+| 5108 | ភ្នាល់ | 999999 |
+| 5109 | ភ្នាស | 999999 |
+| 5110 | ភ្នែក | 999999 |
+| 5111 | ភ្នែកមាន់ | 999999 |
+| 5112 | ភ្នំ | 999999 |
+| 5113 | ភ្នំពេញ | 999999 |
+| 5114 | ភ្នំភ្លើង | 999999 |
+| 5115 | ភ្រូណា | 999999 |
+| 5116 | ភ្រូន | 999999 |
+| 5117 | ភ្លាម | 999999 |
+| 5118 | ភ្លាមនោះ | 999999 |
+| 5119 | ភ្លាំង | 999999 |
+| 5120 | ភ្លឺ | 999999 |
+| 5121 | ភ្លុក | 999999 |
+| 5122 | ភ្លុយអរ | 999999 |
+| 5123 | ភ្លើ | 999999 |
+| 5124 | ភ្លើង | 999999 |
+| 5125 | ភ្លេង | 999999 |
+| 5126 | ភ្លេងជាតិ | 999999 |
+| 5127 | ភ្លេច | 999999 |
+| 5128 | ភ្លែត | 999999 |
+| 5129 | ភ្លោះ | 999999 |
+| 5130 | ភ្លៅ | 999999 |
+| 5131 | មកដល់ | 999999 |
+| 5132 | មកពី | 999999 |
+| 5133 | មករដូវ | 999999 |
+| 5134 | មករា | 999999 |
+| 5135 | មកុដ | 999999 |
+| 5136 | មក្លឿ | 999999 |
+| 5137 | មងពីងពាង | 999999 |
+| 5138 | មង្គល | 999999 |
+| 5139 | មង្គលការ | 999999 |
+| 5140 | មង្ឃុត | 999999 |
+| 5141 | មច្ឆព័ន្ធ | 999999 |
+| 5142 | មច្ឆា | 999999 |
+| 5143 | មច្ឆានុ | 999999 |
+| 5144 | មជ្ជ | 999999 |
+| 5145 | មជ្ឈដ្ឋាន | 999999 |
+| 5146 | មជ្ឈន្តិកកាល | 999999 |
+| 5147 | មជ្ឈមណ្ឌល | 999999 |
+| 5148 | មជ្ឈិម | 999999 |
+| 5149 | មជ្ឈិមបុរិសៈ | 999999 |
+| 5150 | មជ្ឈិមបូព៌ា | 999999 |
+| 5151 | មឈូស | 999999 |
+| 5152 | មណ្ឌល | 999999 |
+| 5153 | មណ្ឌលគិរី | 999999 |
+| 5154 | មណ្ឌុកសត្វ | 999999 |
+| 5155 | មត៌ក | 999999 |
+| 5156 | មត្ត | 999999 |
+| 5157 | មត្តកសាសន៍ | 999999 |
+| 5158 | មត្តេយ្យសាលា | 999999 |
+| 5159 | មធុរជាតិ | 999999 |
+| 5160 | មធ្យម | 999999 |
+| 5161 | មធ្យោបាយ | 999999 |
+| 5162 | មធ្យោបាយឃោសនា | 999999 |
+| 5163 | មនសិការ | 999999 |
+| 5164 | មនុស្ស | 999999 |
+| 5165 | មនុស្សកុហក | 999999 |
+| 5166 | មនុស្សគ្រាស | 999999 |
+| 5167 | មនុស្សជាតិ | 999999 |
+| 5168 | មនុស្សទោស | 999999 |
+| 5169 | មនុស្សធម៌ | 999999 |
+| 5170 | មនុស្សពេញវ័យ | 999999 |
+| 5171 | មនុស្សភរ | 999999 |
+| 5172 | មនោ | 999999 |
+| 5173 | មនោគម | 999999 |
+| 5174 | មនោគមវិជ្ជា | 999999 |
+| 5175 | មនោវិក័ត | 999999 |
+| 5176 | មន្ត | 999999 |
+| 5177 | មន្ត្រ | 999999 |
+| 5178 | មន្ទិល | 999999 |
+| 5179 | មន្ទីរ | 999999 |
+| 5180 | មន្ទីរកុមារកំព្រា | 999999 |
+| 5181 | មន្ទីរពេទ្យ | 999999 |
+| 5182 | មន្ទីរព្យាបាលរោគ | 999999 |
+| 5183 | មមាញ | 999999 |
+| 5184 | មមាល | 999999 |
+| 5185 | មមីស | 999999 |
+| 5186 | មមែ | 999999 |
+| 5187 | មមៃ | 999999 |
+| 5188 | មមោក | 999999 |
+| 5189 | មយូរ | 999999 |
+| 5190 | មរកត | 999999 |
+| 5191 | មរតក | 999999 |
+| 5192 | មសូរ | 999999 |
+| 5193 | មហទ្ធន | 999999 |
+| 5194 | មហន្ត | 999999 |
+| 5195 | មហន្តរាយ | 999999 |
+| 5196 | មហា | 999999 |
+| 5197 | មហាក្សត្រ | 999999 |
+| 5198 | មហាជន | 999999 |
+| 5199 | មហាប៊្រីតថេន | 999999 |
+| 5200 | មហាផ្ទៃ | 999999 |
+| 5201 | មហារាជ | 999999 |
+| 5202 | មហារីក | 999999 |
+| 5203 | មហាវិថី | 999999 |
+| 5204 | មហាវិទ្យាល័យ | 999999 |
+| 5205 | មហាសង្ក្រាន្ត | 999999 |
+| 5206 | មហាសមុទ្រ | 999999 |
+| 5207 | មហាសមុទ្រប៉ាស៊ីហ្វិក | 999999 |
+| 5208 | មហាសមុទ្រអាកទិក | 999999 |
+| 5209 | មហាសមុទ្រអាត្លង់ទិក | 999999 |
+| 5210 | មហាសមុទ្រឥណ្ឌា | 999999 |
+| 5211 | មហាអំណាច | 999999 |
+| 5212 | មហេសី | 999999 |
+| 5213 | មហោរស្រព | 999999 |
+| 5214 | មហោរី | 999999 |
+| 5215 | មហោស្រព | 999999 |
+| 5216 | មា | 999999 |
+| 5217 | មាក់បាត | 999999 |
+| 5218 | មាក់ប្រាង | 999999 |
+| 5219 | មាគសិរ | 999999 |
+| 5220 | មាគ៌ា | 999999 |
+| 5221 | មាឃ | 999999 |
+| 5222 | មាតា | 999999 |
+| 5223 | មាតិកា | 999999 |
+| 5224 | មាតិកានុក្រម | 999999 |
+| 5225 | មាតុ | 999999 |
+| 5226 | មាតុប្រទេស | 999999 |
+| 5227 | មាតុភូមិ | 999999 |
+| 5228 | មាត់ច្រក | 999999 |
+| 5229 | មាត់ទ្វារ | 999999 |
+| 5230 | មាត់ភ្នំភ្លើង | 999999 |
+| 5231 | មាត់សមុទ្រ | 999999 |
+| 5232 | មាត់ស្បូន | 999999 |
+| 5233 | មាត្រដ្ឋាន | 999999 |
+| 5234 | មាត្រា | 999999 |
+| 5235 | មាន | 999999 |
+| 5236 | មានការ | 999999 |
+| 5237 | មានគភ៌ | 999999 |
+| 5238 | មានគ្រោះថ្នាក់ | 999999 |
+| 5239 | មានន័យ | 999999 |
+| 5240 | មានបំណង | 999999 |
+| 5241 | មានផ្ទៃ | 999999 |
+| 5242 | មានផ្ទៃពោះ | 999999 |
+| 5243 | មានពោះពុង | 999999 |
+| 5244 | មានរដូវ | 999999 |
+| 5245 | មានអី | 999999 |
+| 5246 | មានអីទេ | 999999 |
+| 5247 | មានិត | 999999 |
+| 5248 | មាន់ឈ្មោល | 999999 |
+| 5249 | មាន់ញី | 999999 |
+| 5250 | មាន់បារាំង | 999999 |
+| 5251 | មាយា | 999999 |
+| 5252 | មារ | 999999 |
+| 5253 | មាល័យ | 999999 |
+| 5254 | មាស | 999999 |
+| 5255 | មិគសិរ | 999999 |
+| 5256 | មិច្ឆាទិដ្ឋិ | 999999 |
+| 5257 | មិត្តប្រុស | 999999 |
+| 5258 | មិត្តភក្តិ | 999999 |
+| 5259 | មិត្តភាព | 999999 |
+| 5260 | មិត្តរួមជាតិ | 999999 |
+| 5261 | មិត្តរួមជំនាន់ | 999999 |
+| 5262 | មិត្តស្រី | 999999 |
+| 5263 | មិថុន | 999999 |
+| 5264 | មិថុនា | 999999 |
+| 5265 | មិទ្ធៈ | 999999 |
+| 5266 | មិន...ទេ | 999999 |
+| 5267 | មិនដែល | 999999 |
+| 5268 | មិនទាន់ | 999999 |
+| 5269 | មិនធ្វើដឹងធ្វើឬ | 999999 |
+| 5270 | មិនព្រម | 999999 |
+| 5271 | មិនសូវ | 999999 |
+| 5272 | មិនអីទេ | 999999 |
+| 5273 | មិនអ្វីទេ | 999999 |
+| 5274 | មិល្លីក្រាម | 999999 |
+| 5275 | មិល្លីម៉ែត្រ | 999999 |
+| 5276 | មិស្សភាគ | 999999 |
+| 5277 | មីកញ្ចប់ | 999999 |
+| 5278 | មីកុឡា | 999999 |
+| 5279 | មីក្រុប | 999999 |
+| 5280 | មីក្រូ | 999999 |
+| 5281 | មីក្រូទស្សន៍ | 999999 |
+| 5282 | មីក្រូវ៉េវ | 999999 |
+| 5283 | មីង | 999999 |
+| 5284 | មីឆា | 999999 |
+| 5285 | មីឈីហ្គេន | 999999 |
+| 5286 | មីតូកុងទ្រី | 999999 |
+| 5287 | មីតូស | 999999 |
+| 5288 | មីនស្ក៍ | 999999 |
+| 5289 | មីនា | 999999 |
+| 5290 | មីនីសូតា | 999999 |
+| 5291 | មីយ៉ាន់ម៉ា | 999999 |
+| 5292 | មីលីលីត្រ | 999999 |
+| 5293 | មីសូប្រូស្តុល | 999999 |
+| 5294 | មីស៊ីស៊ីបពី | 999999 |
+| 5295 | មីហ្វេប្រីស្តូន | 999999 |
+| 5296 | មុក្តា | 999999 |
+| 5297 | មុខ | 999999 |
+| 5298 | មុខខ្មូត | 999999 |
+| 5299 | មុខងារ | 999999 |
+| 5300 | មុខជា | 999999 |
+| 5301 | មុខម្ហូប | 999999 |
+| 5302 | មុខរបរ | 999999 |
+| 5303 | មុជ | 999999 |
+| 5304 | មុត្តា | 999999 |
+| 5305 | មុទិតា | 999999 |
+| 5306 | មុនគេ | 999999 |
+| 5307 | មុនគ្រិស្តសករាជ | 999999 |
+| 5308 | មុនម៉ោង | 999999 |
+| 5309 | មុំកែង | 999999 |
+| 5310 | មូត្រ | 999999 |
+| 5311 | មូត្រាស័យ | 999999 |
+| 5312 | មូល | 999999 |
+| 5313 | មូលដ្ឋាន | 999999 |
+| 5314 | មូលតា | 999999 |
+| 5315 | មូលធន | 999999 |
+| 5316 | មូលធននិយម | 999999 |
+| 5317 | មូលនិធិ | 999999 |
+| 5318 | មូលបត្រ | 999999 |
+| 5319 | មូលប្បទានបត្រ | 999999 |
+| 5320 | មូលភាព | 999999 |
+| 5321 | មូលសព្ទ | 999999 |
+| 5322 | មូលហេតុ | 999999 |
+| 5323 | មូលាណូ | 999999 |
+| 5324 | មូសិកទន្ត | 999999 |
+| 5325 | មូស្គូ | 999999 |
+| 5326 | មូស្លីម | 999999 |
+| 5327 | មូហាំម៉ាត់ | 999999 |
+| 5328 | មួយ | 999999 |
+| 5329 | មួយទៀត | 999999 |
+| 5330 | មួយពាន់ | 999999 |
+| 5331 | មួយម៉ឺន | 999999 |
+| 5332 | មួយរយ | 999999 |
+| 5333 | មួយលាន | 999999 |
+| 5334 | មួយសែន | 999999 |
+| 5335 | មើម | 999999 |
+| 5336 | មើមខ្ញី | 999999 |
+| 5337 | មើល | 999999 |
+| 5338 | មើលឃើញ | 999999 |
+| 5339 | មើលងាយ | 999999 |
+| 5340 | មើលទៅ | 999999 |
+| 5341 | មឿង | 999999 |
+| 5342 | មៀន | 999999 |
+| 5343 | មៀម | 999999 |
+| 5344 | មេ | 999999 |
+| 5345 | មេកប៉ាល់ | 999999 |
+| 5346 | មេកា | 999999 |
+| 5347 | មេការ | 999999 |
+| 5348 | មេគង្គ | 999999 |
+| 5349 | មេគណ | 999999 |
+| 5350 | មេឃ | 999999 |
+| 5351 | មេឃ្មុំ | 999999 |
+| 5352 | មេជីវិតឈ្មោល | 999999 |
+| 5353 | មេដាយ | 999999 |
+| 5354 | មេដឹកនាំ | 999999 |
+| 5355 | មេដែក | 999999 |
+| 5356 | មេដៃ | 999999 |
+| 5357 | មេដោះ | 999999 |
+| 5358 | មេតាន | 999999 |
+| 5359 | មេត្តា | 999999 |
+| 5360 | មេត្តាធម៌ | 999999 |
+| 5361 | មេត្រី | 999999 |
+| 5362 | មេត្រីភាព | 999999 |
+| 5363 | មេថុន | 999999 |
+| 5364 | មេទនី | 999999 |
+| 5365 | មេធាវី | 999999 |
+| 5366 | មេធ្មប់ | 999999 |
+| 5367 | មេន | 999999 |
+| 5368 | មេបញ្ជាការ | 999999 |
+| 5369 | មេបា | 999999 |
+| 5370 | មេពាក្យ | 999999 |
+| 5371 | មេមត់ | 999999 |
+| 5372 | មេមាន់ | 999999 |
+| 5373 | មេម៉ាយ | 999999 |
+| 5374 | មេរៀន | 999999 |
+| 5375 | មេរោគ | 999999 |
+| 5376 | មេរោគអេដស៍ | 999999 |
+| 5377 | មេលេខ | 999999 |
+| 5378 | មេសបាល | 999999 |
+| 5379 | មេសា | 999999 |
+| 5380 | មេស្ស៊ី | 999999 |
+| 5381 | មេអណ្ដើក | 999999 |
+| 5382 | មេអាន | 999999 |
+| 5383 | មេអាប | 999999 |
+| 5384 | មេអំបៅ | 999999 |
+| 5385 | មែក | 999999 |
+| 5386 | មែន | 999999 |
+| 5387 | មែនទេ | 999999 |
+| 5388 | មោទកភាព | 999999 |
+| 5389 | មោទនភាព | 999999 |
+| 5390 | មោរៈ | 999999 |
+| 5391 | មំសៈ | 999999 |
+| 5392 | ម៉ង់កាណែស | 999999 |
+| 5393 | ម៉ប | 999999 |
+| 5394 | ម៉ាក | 999999 |
+| 5395 | ម៉ាកសី | 999999 |
+| 5396 | ម៉ាកាវ | 999999 |
+| 5397 | ម៉ាក់ណូលា | 999999 |
+| 5398 | ម៉ាក់ម៉ា | 999999 |
+| 5399 | ម៉ាក្សនិយម | 999999 |
+| 5400 | ម៉ាញ៉េ | 999999 |
+| 5401 | ម៉ាញ៉េស្យូម | 999999 |
+| 5402 | ម៉ាដាហ្គាស្ការ | 999999 |
+| 5403 | ម៉ាឌ្រីដ | 999999 |
+| 5404 | ម៉ាណាម៉ា | 999999 |
+| 5405 | ម៉ាទ្រីស | 999999 |
+| 5406 | ម៉ានហ្គា | 999999 |
+| 5407 | ម៉ានីតូបា | 999999 |
+| 5408 | ម៉ានីល | 999999 |
+| 5409 | ម៉ាន់ដាឡាយ | 999999 |
+| 5410 | ម៉ាយ | 999999 |
+| 5411 | ម៉ាយូណេស | 999999 |
+| 5412 | ម៉ារីលែន | 999999 |
+| 5413 | ម៉ារ៉ុក | 999999 |
+| 5414 | ម៉ាលី | 999999 |
+| 5415 | ម៉ាល់ឌីវ | 999999 |
+| 5416 | ម៉ាល់តា | 999999 |
+| 5417 | ម៉ាសក៍ | 999999 |
+| 5418 | ម៉ាសាឈូសេត | 999999 |
+| 5419 | ម៉ាសេដូនីខាងជើង | 999999 |
+| 5420 | ម៉ាសេដ្វាន | 999999 |
+| 5421 | ម៉ាសេដ្វានខាងជើង | 999999 |
+| 5422 | ម៉ាស៊ីន | 999999 |
+| 5423 | ម៉ាស៊ីនកិនស្រូវ | 999999 |
+| 5424 | ម៉ាស៊ីនគិតលេខ | 999999 |
+| 5425 | ម៉ាស៊ីនចាក់ | 999999 |
+| 5426 | ម៉ាស៊ីនច្រៀង | 999999 |
+| 5427 | ម៉ាស៊ីនឆ្លងពេលវេលា | 999999 |
+| 5428 | ម៉ាស៊ីនដេរ | 999999 |
+| 5429 | ម៉ាស៊ីនត្រជាក់ | 999999 |
+| 5430 | ម៉ាស៊ីនថតកុន | 999999 |
+| 5431 | ម៉ាស៊ីនថតរូប | 999999 |
+| 5432 | ម៉ាស៊ីនថតវីដេអូ | 999999 |
+| 5433 | ម៉ាស៊ីនថតសំឡេង | 999999 |
+| 5434 | ម៉ាស៊ីនបោកគក់ | 999999 |
+| 5435 | ម៉ាស៊ីនបោសសំអាត | 999999 |
+| 5436 | ម៉ាស៊ីនបោះពុម្ព | 999999 |
+| 5437 | ម៉ាស៊ីនផ្លុំសក់ | 999999 |
+| 5438 | ម៉ាស៊ីនពេលវេលា | 999999 |
+| 5439 | ម៉ាស៊ីនភ្លើង | 999999 |
+| 5440 | ម៉ាស៊ីនមេ | 999999 |
+| 5441 | ម៉ាស៊ីនលក់ | 999999 |
+| 5442 | ម៉ាស៊ីនលាងចាន | 999999 |
+| 5443 | ម៉ាស៊ីនស្ទូច | 999999 |
+| 5444 | ម៉ាស៊ូត | 999999 |
+| 5445 | ម៉ាស្កាត | 999999 |
+| 5446 | ម៉ាស្សា | 999999 |
+| 5447 | ម៉ាឡាយូ | 999999 |
+| 5448 | ម៉ាឡាវី | 999999 |
+| 5449 | ម៉ាឡេ | 999999 |
+| 5450 | ម៉ាឡេស៊ី | 999999 |
+| 5451 | ម៉ិកស៊ិក | 999999 |
+| 5452 | ម៉ឺនុយ | 999999 |
+| 5453 | ម៉ុងតេនីក្រូ | 999999 |
+| 5454 | ម៉ុងរ៉េអាល់ | 999999 |
+| 5455 | ម៉ុងសាយ | 999999 |
+| 5456 | ម៉ុងហ្គោល | 999999 |
+| 5457 | ម៉ុនតាណា | 999999 |
+| 5458 | ម៉ុលដូវ៉ា | 999999 |
+| 5459 | ម៉ូដសក់ | 999999 |
+| 5460 | ម៉ូដឹម | 999999 |
+| 5461 | ម៉ូដេស្តូ | 999999 |
+| 5462 | ម៉ូដែល | 999999 |
+| 5463 | ម៉ូណាកូ | 999999 |
+| 5464 | ម៉ូតសក់ | 999999 |
+| 5465 | ម៉ូតូឌុប | 999999 |
+| 5466 | ម៉ូតែល | 999999 |
+| 5467 | ម៉ូទ័រ | 999999 |
+| 5468 | ម៉ូរីតានី | 999999 |
+| 5469 | ម៉ូរីស | 999999 |
+| 5470 | ម៉ូលីបដែន | 999999 |
+| 5471 | ម៉ូលេគុល | 999999 |
+| 5472 | ម៉ូសំប៊ិក | 999999 |
+| 5473 | ម៉ូហ្កាឌីស្យូ | 999999 |
+| 5474 | ម៉េច | 999999 |
+| 5475 | ម៉ែ | 999999 |
+| 5476 | ម៉ែត្រ | 999999 |
+| 5477 | ម៉ែត្រការ៉េ | 999999 |
+| 5478 | ម៉ែទឹកត្នោតជូរ | 999999 |
+| 5479 | ម៉ែលប៊ន | 999999 |
+| 5480 | ម៉ៃ | 999999 |
+| 5481 | ម៉ៃស័ក | 999999 |
+| 5482 | ម៉ោង | 999999 |
+| 5483 | ម៉ោងជាង | 999999 |
+| 5484 | ម៉ោងបួន | 999999 |
+| 5485 | ម៉ោងប៉ុន្មានហើយ | 999999 |
+| 5486 | ម៉ៅ | 999999 |
+| 5487 | ម័រហ្វីន | 999999 |
+| 5488 | ម្កាក់ | 999999 |
+| 5489 | ម្ខាង | 999999 |
+| 5490 | ម្ចាស់ | 999999 |
+| 5491 | ម្ចាស់បំណុល | 999999 |
+| 5492 | ម្ចាស់ផ្ទះ | 999999 |
+| 5493 | ម្ជុល | 999999 |
+| 5494 | ម្ជូរ | 999999 |
+| 5495 | ម្ញ៉ិកម្ញ៉ក់ | 999999 |
+| 5496 | ម្ដង | 999999 |
+| 5497 | ម្ដងទៀត | 999999 |
+| 5498 | ម្ដាយ | 999999 |
+| 5499 | ម្ដេច | 999999 |
+| 5500 | ម្តាយ | 999999 |
+| 5501 | ម្ទេស | 999999 |
+| 5502 | ម្ទេសប្លោក | 999999 |
+| 5503 | ម្នាក់ | 999999 |
+| 5504 | ម្នាក់ៗ | 999999 |
+| 5505 | ម្នាស់ | 999999 |
+| 5506 | ម្ភៃ | 999999 |
+| 5507 | ម្ភៃពីរ | 999999 |
+| 5508 | ម្ភៃមួយ | 999999 |
+| 5509 | ម្យ៉ាង | 999999 |
+| 5510 | ម្រាម | 999999 |
+| 5511 | ម្រាមកូនដៃ | 999999 |
+| 5512 | ម្រាមជើង | 999999 |
+| 5513 | ម្រាមដៃ | 999999 |
+| 5514 | ម្រាមដៃកណ្ដាល | 999999 |
+| 5515 | ម្រាមដៃចង្អុល | 999999 |
+| 5516 | ម្រាមដៃនាង | 999999 |
+| 5517 | ម្រឹគ | 999999 |
+| 5518 | ម្រុំ | 999999 |
+| 5519 | ម្រេច | 999999 |
+| 5520 | ម្រះ | 999999 |
+| 5521 | ម្រះព្រៅ | 999999 |
+| 5522 | ម្លប់ | 999999 |
+| 5523 | ម្លិះ | 999999 |
+| 5524 | ម្ល៉េះ | 999999 |
+| 5525 | ម្សាញ់ | 999999 |
+| 5526 | ម្សិល | 999999 |
+| 5527 | ម្សិលមិញ | 999999 |
+| 5528 | ម្សេវ | 999999 |
+| 5529 | ម្សៅ | 999999 |
+| 5530 | ម្សៅស៊ុប | 999999 |
+| 5531 | ម្ហូប | 999999 |
+| 5532 | ម្ហូបតាមផ្លូវ | 999999 |
+| 5533 | ម្អម | 999999 |
+| 5534 | យក | 999999 |
+| 5535 | យកការណ៍ | 999999 |
+| 5536 | យកចិត្តទុកដាក់ | 999999 |
+| 5537 | យកចេញ | 999999 |
+| 5538 | យកនៈ | 999999 |
+| 5539 | យក្ខ | 999999 |
+| 5540 | យក្ខិនី | 999999 |
+| 5541 | យក្ស | 999999 |
+| 5542 | យញ្ញ | 999999 |
+| 5543 | យតិភង្គ | 999999 |
+| 5544 | យន្ត | 999999 |
+| 5545 | យន្តដេរ | 999999 |
+| 5546 | យន្តម័យ | 999999 |
+| 5547 | យន្តយាន | 999999 |
+| 5548 | យន្តសាស្ត្រ | 999999 |
+| 5549 | យន្តសិក្សា | 999999 |
+| 5550 | យន្តហោះ | 999999 |
+| 5551 | យន្តហោះប្រតិកម្ម | 999999 |
+| 5552 | យន្ត្រ | 999999 |
+| 5553 | យប់មិញ | 999999 |
+| 5554 | យប់យន់ | 999999 |
+| 5555 | យល់ព្រម | 999999 |
+| 5556 | យល់សប្តិ | 999999 |
+| 5557 | យសស័ក្តិ | 999999 |
+| 5558 | យសោធរា | 999999 |
+| 5559 | យាង | 999999 |
+| 5560 | យាត្រា | 999999 |
+| 5561 | យាន | 999999 |
+| 5562 | យានជំនិះ | 999999 |
+| 5563 | យានដឹកជញ្ជូនសាធារណៈ | 999999 |
+| 5564 | យានដ្ឋាន | 999999 |
+| 5565 | យានយន្ត | 999999 |
+| 5566 | យានយន្តអគ្គិសនី | 999999 |
+| 5567 | យានអវកាស | 999999 |
+| 5568 | យានិក | 999999 |
+| 5569 | យាម | 999999 |
+| 5570 | យាយ | 999999 |
+| 5571 | យាយម៉ប | 999999 |
+| 5572 | យីកេ | 999999 |
+| 5573 | យីហោ | 999999 |
+| 5574 | យឹត | 999999 |
+| 5575 | យឹតយឺត | 999999 |
+| 5576 | យុគ | 999999 |
+| 5577 | យុគកណ្ដាល | 999999 |
+| 5578 | យុគថ្ម | 999999 |
+| 5579 | យុគថ្មបំបែក | 999999 |
+| 5580 | យុគទឹកកក | 999999 |
+| 5581 | យុគល | 999999 |
+| 5582 | យុគលពិន្ទុ | 999999 |
+| 5583 | យុគលៈ | 999999 |
+| 5584 | យុត្តិ | 999999 |
+| 5585 | យុត្តិធម៌ | 999999 |
+| 5586 | យុថ្កា | 999999 |
+| 5587 | យុទ្ធ | 999999 |
+| 5588 | យុទ្ធការ | 999999 |
+| 5589 | យុទ្ធជន | 999999 |
+| 5590 | យុទ្ធនា | 999999 |
+| 5591 | យុទ្ធនាការ | 999999 |
+| 5592 | យុទ្ធនីតិ | 999999 |
+| 5593 | យុទ្ធសាស្ត្រ | 999999 |
+| 5594 | យុវជន | 999999 |
+| 5595 | យុវតី | 999999 |
+| 5596 | យុវវ័យ | 999999 |
+| 5597 | យុវៈ | 999999 |
+| 5598 | យូកុង | 999999 |
+| 5599 | យូតា | 999999 |
+| 5600 | យូថាហ៍ | 999999 |
+| 5601 | យូហ្គា | 999999 |
+| 5602 | យូហ្គោស្លាវ | 999999 |
+| 5603 | យើង | 999999 |
+| 5604 | យើងខ្ញុំ | 999999 |
+| 5605 | យៀវហ៊ឺ | 999999 |
+| 5606 | យេមែន | 999999 |
+| 5607 | យេស៊ូ | 999999 |
+| 5608 | យេស៊ូគ្រិស្ត | 999999 |
+| 5609 | យោគៈ | 999999 |
+| 5610 | យោង | 999999 |
+| 5611 | យោជន៍ | 999999 |
+| 5612 | យោធ | 999999 |
+| 5613 | យោធនិយម | 999999 |
+| 5614 | យោធពល | 999999 |
+| 5615 | យោធា | 999999 |
+| 5616 | យោនី | 999999 |
+| 5617 | យោបល់ | 999999 |
+| 5618 | យោមរាជ | 999999 |
+| 5619 | យោល | 999999 |
+| 5620 | យ៉ាក | 999999 |
+| 5621 | យ៉ាងណា | 999999 |
+| 5622 | យ៉ាងណាមិញ | 999999 |
+| 5623 | យ៉ាដាំ | 999999 |
+| 5624 | យ៉ាបា | 999999 |
+| 5625 | យ៉ាប់ | 999999 |
+| 5626 | យ៉ាវហន | 999999 |
+| 5627 | យ៉េរ៉េវ៉ាន់ | 999999 |
+| 5628 | យ៉ៅហន | 999999 |
+| 5629 | រក | 999999 |
+| 5630 | រក...ឃើញ | 999999 |
+| 5631 | រកឃើញ | 999999 |
+| 5632 | រកមើល | 999999 |
+| 5633 | រកស៊ី | 999999 |
+| 5634 | រកា | 999999 |
+| 5635 | រក្សសី | 999999 |
+| 5636 | រក្សសៈ | 999999 |
+| 5637 | រក្សា | 999999 |
+| 5638 | រក្សាសិទ្ធិ | 999999 |
+| 5639 | រខិត | 999999 |
+| 5640 | រងគ្រោះ | 999999 |
+| 5641 | រងចាំ | 999999 |
+| 5642 | រងា | 999999 |
+| 5643 | រងាប់ | 999999 |
+| 5644 | រងាវ | 999999 |
+| 5645 | រងើក | 999999 |
+| 5646 | រងៃ | 999999 |
+| 5647 | រង្គ | 999999 |
+| 5648 | រង្គាជីព | 999999 |
+| 5649 | រង្គើ | 999999 |
+| 5650 | រង្វង់ | 999999 |
+| 5651 | រង្វង់មូល | 999999 |
+| 5652 | រង្វាន់ | 999999 |
+| 5653 | រង្វាស់ | 999999 |
+| 5654 | រង្វះ | 999999 |
+| 5655 | រង្សី | 999999 |
+| 5656 | រចនា | 999999 |
+| 5657 | រជក | 999999 |
+| 5658 | រជ្ជ | 999999 |
+| 5659 | រជ្ជកាល | 999999 |
+| 5660 | រជ្ជុសញ្ញា | 999999 |
+| 5661 | រជ្ជៈ | 999999 |
+| 5662 | រញី | 999999 |
+| 5663 | រញ្ជួយ | 999999 |
+| 5664 | រញ្ជួយផែនដី | 999999 |
+| 5665 | រដក | 999999 |
+| 5666 | រដូវ | 999999 |
+| 5667 | រដូវភ្លៀង | 999999 |
+| 5668 | រដោះ | 999999 |
+| 5669 | រដ្ឋ | 999999 |
+| 5670 | រដ្ឋទូត | 999999 |
+| 5671 | រដ្ឋធម្មនុញ្ញ | 999999 |
+| 5672 | រដ្ឋធានី | 999999 |
+| 5673 | រដ្ឋបាល | 999999 |
+| 5674 | រដ្ឋបុរស | 999999 |
+| 5675 | រដ្ឋប្បវេណី | 999999 |
+| 5676 | រដ្ឋប្រហារ | 999999 |
+| 5677 | រដ្ឋមន្ត្រី | 999999 |
+| 5678 | រដ្ឋសភា | 999999 |
+| 5679 | រដ្ឋអ៊ីស្រាអែល | 999999 |
+| 5680 | រដ្ឋាភិបាល | 999999 |
+| 5681 | រណ | 999999 |
+| 5682 | រណប | 999999 |
+| 5683 | រណមិត្ត | 999999 |
+| 5684 | រណសិរ្ស | 999999 |
+| 5685 | រណារ | 999999 |
+| 5686 | រណារអារដែក | 999999 |
+| 5687 | រណោបាយ | 999999 |
+| 5688 | រណៈ | 999999 |
+| 5689 | រណ្ដៅ | 999999 |
+| 5690 | រណ្តៅអាចម៍ | 999999 |
+| 5691 | រតនគិរី | 999999 |
+| 5692 | រតនត្រ័យ | 999999 |
+| 5693 | រតនាយតនៈ | 999999 |
+| 5694 | រតិកម្ម | 999999 |
+| 5695 | រតិគ្រឹះ | 999999 |
+| 5696 | រត់ផាសក្រញាំ | 999999 |
+| 5697 | រថ | 999999 |
+| 5698 | រថក្រោះ | 999999 |
+| 5699 | រថដង្ហែ | 999999 |
+| 5700 | រថទំនិញ | 999999 |
+| 5701 | រថន័ង | 999999 |
+| 5702 | រថបន្ទុក | 999999 |
+| 5703 | រថប្រយុទ្ធ | 999999 |
+| 5704 | រថភ្លើង | 999999 |
+| 5705 | រថយន្ត | 999999 |
+| 5706 | រថយន្តសង្គ្រោះ | 999999 |
+| 5707 | រថស្ទូច | 999999 |
+| 5708 | រថអគ្គិសនី | 999999 |
+| 5709 | រថអូស | 999999 |
+| 5710 | រទច្ឆេទី | 999999 |
+| 5711 | រទេះ | 999999 |
+| 5712 | រទេះកង់ | 999999 |
+| 5713 | រទេះជនពិការ | 999999 |
+| 5714 | រទេះភ្លើង | 999999 |
+| 5715 | រទេះរុញ | 999999 |
+| 5716 | រនង | 999999 |
+| 5717 | រនាត | 999999 |
+| 5718 | រនាតដែក | 999999 |
+| 5719 | រនាតធុង | 999999 |
+| 5720 | រនាតឯក | 999999 |
+| 5721 | រនាល | 999999 |
+| 5722 | រនាស់ | 999999 |
+| 5723 | រនាំង | 999999 |
+| 5724 | រនោច | 999999 |
+| 5725 | រន្ឋ | 999999 |
+| 5726 | រន្ឋគវេសី | 999999 |
+| 5727 | រន្ទេប | 999999 |
+| 5728 | រន្ទះ | 999999 |
+| 5729 | រន្ធ | 999999 |
+| 5730 | រន្ធជញ្ជាំង | 999999 |
+| 5731 | របត់ | 999999 |
+| 5732 | របប | 999999 |
+| 5733 | របរ | 999999 |
+| 5734 | របស់របរ | 999999 |
+| 5735 | របា | 999999 |
+| 5736 | របាទ | 999999 |
+| 5737 | របាយ | 999999 |
+| 5738 | របាយការណ៍ | 999999 |
+| 5739 | របាល | 999999 |
+| 5740 | របាំង | 999999 |
+| 5741 | របឹង | 999999 |
+| 5742 | របុក | 999999 |
+| 5743 | របើក | 999999 |
+| 5744 | របៀង | 999999 |
+| 5745 | របៀប | 999999 |
+| 5746 | របៀបណា | 999999 |
+| 5747 | របៀបបន្លឺសូរ | 999999 |
+| 5748 | របេង | 999999 |
+| 5749 | របោច | 999999 |
+| 5750 | រពាក់ | 999999 |
+| 5751 | រពីង | 999999 |
+| 5752 | រពីងសមុទ្រ | 999999 |
+| 5753 | រមណីយ | 999999 |
+| 5754 | រមណីយដ្ឋាន | 999999 |
+| 5755 | រមត់ | 999999 |
+| 5756 | រមាស | 999999 |
+| 5757 | រមាំង | 999999 |
+| 5758 | រមៀត | 999999 |
+| 5759 | រម្ភា | 999999 |
+| 5760 | រម្យ | 999999 |
+| 5761 | រយាង | 999999 |
+| 5762 | រយៈ | 999999 |
+| 5763 | រយៈពេល | 999999 |
+| 5764 | រលក | 999999 |
+| 5765 | រលកខ្លីហួសកំរិត | 999999 |
+| 5766 | រលកវិទ្យុ | 999999 |
+| 5767 | រលត់ | 999999 |
+| 5768 | រលស់ | 999999 |
+| 5769 | រលាក | 999999 |
+| 5770 | រលាកថ្លើម | 999999 |
+| 5771 | រលាកសួត | 999999 |
+| 5772 | រលាក់ដៃ | 999999 |
+| 5773 | រលាយ | 999999 |
+| 5774 | រលាំង | 999999 |
+| 5775 | រលីង | 999999 |
+| 5776 | រលឹម | 999999 |
+| 5777 | រលឹមរ៉ុយៗ | 999999 |
+| 5778 | រលូតកូន | 999999 |
+| 5779 | រលួយ | 999999 |
+| 5780 | រលែក | 999999 |
+| 5781 | រវល់ | 999999 |
+| 5782 | រវាង | 999999 |
+| 5783 | រវីរវល់ | 999999 |
+| 5784 | រវៃ | 999999 |
+| 5785 | រវ៉ាន់ដា | 999999 |
+| 5786 | រសជាតិ | 999999 |
+| 5787 | រសាយនវិទ្យា | 999999 |
+| 5788 | រសឹប | 999999 |
+| 5789 | រសៀល | 999999 |
+| 5790 | រសោះ | 999999 |
+| 5791 | រស់នៅ | 999999 |
+| 5792 | រស្មី | 999999 |
+| 5793 | រស្ស | 999999 |
+| 5794 | រស្សសញ្ញា | 999999 |
+| 5795 | រហូត | 999999 |
+| 5796 | រហូតដល់ | 999999 |
+| 5797 | រហើរ | 999999 |
+| 5798 | រហើររហាយ | 999999 |
+| 5799 | រហែ | 999999 |
+| 5800 | រហ័ស | 999999 |
+| 5801 | រអា | 999999 |
+| 5802 | រអាដៃ | 999999 |
+| 5803 | រអិល | 999999 |
+| 5804 | រឥល | 999999 |
+| 5805 | រឭក | 999999 |
+| 5806 | រា | 999999 |
+| 5807 | រាក | 999999 |
+| 5808 | រាក់ទាក់ | 999999 |
+| 5809 | រាក្ស័ស | 999999 |
+| 5810 | រាគ | 999999 |
+| 5811 | រាង | 999999 |
+| 5812 | រាងកាយ | 999999 |
+| 5813 | រាជ | 999999 |
+| 5814 | រាជទូត | 999999 |
+| 5815 | រាជធានី | 999999 |
+| 5816 | រាជបុត្រី | 999999 |
+| 5817 | រាជវង្ស | 999999 |
+| 5818 | រាជសម្បត្តិ | 999999 |
+| 5819 | រាជា | 999999 |
+| 5820 | រាជាណាចក្រ | 999999 |
+| 5821 | រាជាណាចក្ររួម | 999999 |
+| 5822 | រាជាធិបតេយ្យ | 999999 |
+| 5823 | រាជាធិរាជ | 999999 |
+| 5824 | រាជិនី | 999999 |
+| 5825 | រាជ្យ | 999999 |
+| 5826 | រាតត្បាត | 999999 |
+| 5827 | រាត្រី | 999999 |
+| 5828 | រាត្រីបុណ្យណូអែល | 999999 |
+| 5829 | រាត្រីសួស្ដី | 999999 |
+| 5830 | រាន | 999999 |
+| 5831 | រាប | 999999 |
+| 5832 | រាប់ពាន់ | 999999 |
+| 5833 | រាមញ្ញ | 999999 |
+| 5834 | រាយ | 999999 |
+| 5835 | រាយការណ៍ | 999999 |
+| 5836 | រាល់ | 999999 |
+| 5837 | រាវ | 999999 |
+| 5838 | រាសី | 999999 |
+| 5839 | រាសីចក្រ | 999999 |
+| 5840 | រាស្ត្រ | 999999 |
+| 5841 | រាហុល | 999999 |
+| 5842 | រាហុ៍ | 999999 |
+| 5843 | រាំងភ្នំ | 999999 |
+| 5844 | រាំងរឹះ | 999999 |
+| 5845 | រាំងរំហួត | 999999 |
+| 5846 | រាំវង់ | 999999 |
+| 5847 | រិត្ត | 999999 |
+| 5848 | រិទ្ធិ | 999999 |
+| 5849 | រិះ | 999999 |
+| 5850 | រិះគន់ | 999999 |
+| 5851 | រិះគិត | 999999 |
+| 5852 | រីករាយ | 999999 |
+| 5853 | រីករាយថ្ងៃខួបកំណើត | 999999 |
+| 5854 | រីបូសូម | 999999 |
+| 5855 | រីយ៉ូដឺចេណេរ៉ូ | 999999 |
+| 5856 | រីហ្កា | 999999 |
+| 5857 | រីឯ | 999999 |
+| 5858 | រឹងមាំ | 999999 |
+| 5859 | រឹតត្បិត | 999999 |
+| 5860 | រុករក | 999999 |
+| 5861 | រុករាន | 999999 |
+| 5862 | រុក្ខ | 999999 |
+| 5863 | រុក្ខជាតិ | 999999 |
+| 5864 | រុក្ខរស | 999999 |
+| 5865 | រុក្ខា | 999999 |
+| 5866 | រុជា | 999999 |
+| 5867 | រុយតេញ៉ូម | 999999 |
+| 5868 | រុយប៊ីដ្យូម | 999999 |
+| 5869 | រូប | 999999 |
+| 5870 | រូបចំលាក់ | 999999 |
+| 5871 | រូបឆ្លាក់ | 999999 |
+| 5872 | រូបតំណាង | 999999 |
+| 5873 | រូបថត | 999999 |
+| 5874 | រូបធាតុ | 999999 |
+| 5875 | រូបភាព | 999999 |
+| 5876 | រូបមន្ត | 999999 |
+| 5877 | រូបមន្តគីមី | 999999 |
+| 5878 | រូបយន្ត | 999999 |
+| 5879 | រូបរាង | 999999 |
+| 5880 | រូបវិទ្យា | 999999 |
+| 5881 | រូបសព្ទតា | 999999 |
+| 5882 | រូបសព្វតា | 999999 |
+| 5883 | រូបសាស្ត្រ | 999999 |
+| 5884 | រូបាទ្យារម្មណ៍ | 999999 |
+| 5885 | រូបិយវត្ថុ | 999999 |
+| 5886 | រូបិយវត្ថុរុស្សី | 999999 |
+| 5887 | រូម៉ានី | 999999 |
+| 5888 | រួច | 999999 |
+| 5889 | រួចផុត | 999999 |
+| 5890 | រួចពីមាត់ | 999999 |
+| 5891 | រួចហើយ | 999999 |
+| 5892 | រួមគ្នា | 999999 |
+| 5893 | រួមភេទ | 999999 |
+| 5894 | រើ | 999999 |
+| 5895 | រើស | 999999 |
+| 5896 | រឿង | 999999 |
+| 5897 | រឿងខ្លី | 999999 |
+| 5898 | រឿងដំណាល | 999999 |
+| 5899 | រឿងតំណាល | 999999 |
+| 5900 | រឿងព្រេង | 999999 |
+| 5901 | រឿងរ៉ាវ | 999999 |
+| 5902 | រឿងអាស្រូវ | 999999 |
+| 5903 | រឿណរង្គ | 999999 |
+| 5904 | រឿយ | 999999 |
+| 5905 | រៀង | 999999 |
+| 5906 | រៀងរាល់ | 999999 |
+| 5907 | រៀន | 999999 |
+| 5908 | រៀប | 999999 |
+| 5909 | រៀបការ | 999999 |
+| 5910 | រៀបការហើយឬនៅ | 999999 |
+| 5911 | រៀបចំ | 999999 |
+| 5912 | រៀបរាប់ | 999999 |
+| 5913 | រៀល | 999999 |
+| 5914 | រេ | 999999 |
+| 5915 | រេខាគណិត | 999999 |
+| 5916 | រេញ | 999999 |
+| 5917 | រេណបថ | 999999 |
+| 5918 | រេផៈ | 999999 |
+| 5919 | រេស៊ីស្ទ័រ | 999999 |
+| 5920 | រែក | 999999 |
+| 5921 | រៃ | 999999 |
+| 5922 | រោគ | 999999 |
+| 5923 | រោគពិស | 999999 |
+| 5924 | រោគរិនិច្ច័យ | 999999 |
+| 5925 | រោគសញ្ញា | 999999 |
+| 5926 | រោង | 999999 |
+| 5927 | រោងកុន | 999999 |
+| 5928 | រោងចក្រ | 999999 |
+| 5929 | រោងចក្រអគ្គិសនី | 999999 |
+| 5930 | រោងជាង | 999999 |
+| 5931 | រោងពុម្ព | 999999 |
+| 5932 | រោងភាពយន្ត | 999999 |
+| 5933 | រោងរាំ | 999999 |
+| 5934 | រោងល្ខោន | 999999 |
+| 5935 | រោងស្រី | 999999 |
+| 5936 | រោទ៍ | 999999 |
+| 5937 | រោម | 999999 |
+| 5938 | រោមចៀម | 999999 |
+| 5939 | រោមភ្នែក | 999999 |
+| 5940 | រោយ | 999999 |
+| 5941 | រោរព | 999999 |
+| 5942 | រោល | 999999 |
+| 5943 | រោលថ្ងៃ | 999999 |
+| 5944 | រោហិណី | 999999 |
+| 5945 | រោហិត | 999999 |
+| 5946 | រំខាន | 999999 |
+| 5947 | រំងក | 999999 |
+| 5948 | រំចេក | 999999 |
+| 5949 | រំដួល | 999999 |
+| 5950 | រំដេង | 999999 |
+| 5951 | រំពត់ | 999999 |
+| 5952 | រំពាត់ | 999999 |
+| 5953 | រំពុះ | 999999 |
+| 5954 | រំយោល | 999999 |
+| 5955 | រំលាយអាហារ | 999999 |
+| 5956 | រំលោភ | 999999 |
+| 5957 | រំសេវ | 999999 |
+| 5958 | រំហូរ | 999999 |
+| 5959 | រះមុខ | 999999 |
+| 5960 | រ៉ង់ហ្គូន | 999999 |
+| 5961 | រ៉ាដា | 999999 |
+| 5962 | រ៉ាឌីកាល់ | 999999 |
+| 5963 | រ៉ាឌីយោ | 999999 |
+| 5964 | រ៉ាបា | 999999 |
+| 5965 | រ៉ាប់រង | 999999 |
+| 5966 | រ៉ាមេន | 999999 |
+| 5967 | រ៉ាម៉ាដាន | 999999 |
+| 5968 | រ៉ាំងណុក | 999999 |
+| 5969 | រ៉ឺកុម្មងដេ | 999999 |
+| 5970 | រ៉ឺត្រែត | 999999 |
+| 5971 | រ៉ុកកែត | 999999 |
+| 5972 | រ៉ូដអៃឡិន្ដ | 999999 |
+| 5973 | រ៉ូដ្យូម | 999999 |
+| 5974 | រ៉ូមបុរាណ | 999999 |
+| 5975 | រ៉ូម៉ង់ | 999999 |
+| 5976 | រ៉េទីន | 999999 |
+| 5977 | រ៉េអ័កស្យុង | 999999 |
+| 5978 | រ៉ែ | 999999 |
+| 5979 | រ៉ៃក្យាវិក | 999999 |
+| 5980 | រ៉ោតទ័រ | 999999 |
+| 5981 | លក់ដូរ | 999999 |
+| 5982 | លក់ដេញថ្លៃ | 999999 |
+| 5983 | លក្ខ | 999999 |
+| 5984 | លក្ខការ | 999999 |
+| 5985 | លក្ខខណ្ឌ | 999999 |
+| 5986 | លក្ខណៈ | 999999 |
+| 5987 | លក្ស្មី | 999999 |
+| 5988 | លង | 999999 |
+| 5989 | លង់ហិន | 999999 |
+| 5990 | លង្វែក | 999999 |
+| 5991 | លជ្ជាភាព | 999999 |
+| 5992 | លញ្ឆករ | 999999 |
+| 5993 | លត | 999999 |
+| 5994 | លតា | 999999 |
+| 5995 | លត់ភ្លើង | 999999 |
+| 5996 | លទ្ធ | 999999 |
+| 5997 | លទ្ធកម្ម | 999999 |
+| 5998 | លទ្ធផល | 999999 |
+| 5999 | លទ្ធភាព | 999999 |
+| 6000 | លទ្ធិកុម្មុយនិស្ត | 999999 |
+| 6001 | លទ្ធិចក្រពត្តិនិយម | 999999 |
+| 6002 | លទ្ធិមូលធននិយម | 999999 |
+| 6003 | លទ្ធិម៉ាក្ស-លេនីន | 999999 |
+| 6004 | លន់ | 999999 |
+| 6005 | លន់តួ | 999999 |
+| 6006 | លម៉ើ | 999999 |
+| 6007 | លម្អ | 999999 |
+| 6008 | លយ | 999999 |
+| 6009 | លលា | 999999 |
+| 6010 | លលាដ៍ | 999999 |
+| 6011 | លលាដ៍ក្បាល | 999999 |
+| 6012 | លលាតែ | 999999 |
+| 6013 | លលួង | 999999 |
+| 6014 | លស់ | 999999 |
+| 6015 | លា | 999999 |
+| 6016 | លាក់ | 999999 |
+| 6017 | លាក់ពុត | 999999 |
+| 6018 | លាង | 999999 |
+| 6019 | លាងចាន | 999999 |
+| 6020 | លាជ | 999999 |
+| 6021 | លាឈប់ | 999999 |
+| 6022 | លាញ | 999999 |
+| 6023 | លាត់ | 999999 |
+| 6024 | លាន | 999999 |
+| 6025 | លានលាន | 999999 |
+| 6026 | លាប | 999999 |
+| 6027 | លាភ | 999999 |
+| 6028 | លាមក | 999999 |
+| 6029 | លាមកកម្ម | 999999 |
+| 6030 | លាមកជន | 999999 |
+| 6031 | លាមកភាព | 999999 |
+| 6032 | លាយ | 999999 |
+| 6033 | លាវ | 999999 |
+| 6034 | លាវ័ណ្យ | 999999 |
+| 6035 | លាសិនហើយ | 999999 |
+| 6036 | លាស់ | 999999 |
+| 6037 | លាហើយ | 999999 |
+| 6038 | លាំងសាត | 999999 |
+| 6039 | លិខិត | 999999 |
+| 6040 | លិខិតឆ្លងដែន | 999999 |
+| 6041 | លិខិតអនុញ្ញាត | 999999 |
+| 6042 | លិង្គ | 999999 |
+| 6043 | លិង្គប្រុស | 999999 |
+| 6044 | លិង្គស្រី | 999999 |
+| 6045 | លិចតិនស្តាញ | 999999 |
+| 6046 | លិឍ | 999999 |
+| 6047 | លិនជី | 999999 |
+| 6048 | លិបិការ | 999999 |
+| 6049 | លីកង់ | 999999 |
+| 6050 | លីងលាជ | 999999 |
+| 6051 | លីងល័ក្ត | 999999 |
+| 6052 | លីច្យូម | 999999 |
+| 6053 | លីត្រ | 999999 |
+| 6054 | លីទុយអានី | 999999 |
+| 6055 | លីបង់ | 999999 |
+| 6056 | លីបេរីយ៉ា | 999999 |
+| 6057 | លីពីត | 999999 |
+| 6058 | លីមីត | 999999 |
+| 6059 | លីសបោន | 999999 |
+| 6060 | លីឡ្ហា | 999999 |
+| 6061 | លុកលុយ | 999999 |
+| 6062 | លុចសំបួ | 999999 |
+| 6063 | លុម្បក | 999999 |
+| 6064 | លុយអាប់ | 999999 |
+| 6065 | លុះ | 999999 |
+| 6066 | លុះត្រាតែ | 999999 |
+| 6067 | លួងលោម | 999999 |
+| 6068 | លួចចូល | 999999 |
+| 6069 | លើ | 999999 |
+| 6070 | លើក | 999999 |
+| 6071 | លើកឡើង | 999999 |
+| 6072 | លើកឲ្យ | 999999 |
+| 6073 | លើស | 999999 |
+| 6074 | លឿង | 999999 |
+| 6075 | លឿន | 999999 |
+| 6076 | លៀង | 999999 |
+| 6077 | លៀស | 999999 |
+| 6078 | លេខ | 999999 |
+| 6079 | លេខកូដប្រទេស | 999999 |
+| 6080 | លេខទោ | 999999 |
+| 6081 | លេខនា | 999999 |
+| 6082 | លេខនី | 999999 |
+| 6083 | លេខប្រៃសណីយ៍ | 999999 |
+| 6084 | លេខរ៉ូម៉ាំង | 999999 |
+| 6085 | លេខអារ៉ាប់ | 999999 |
+| 6086 | លេខា | 999999 |
+| 6087 | លេខាធិការ | 999999 |
+| 6088 | លេង | 999999 |
+| 6089 | លេងកុន | 999999 |
+| 6090 | លេងល្បែង | 999999 |
+| 6091 | លេច | 999999 |
+| 6092 | លេណ | 999999 |
+| 6093 | លេណក | 999999 |
+| 6094 | លេនីន | 999999 |
+| 6095 | លេនីននិយម | 999999 |
+| 6096 | លេប | 999999 |
+| 6097 | លេវីវិន័យ | 999999 |
+| 6098 | លេស | 999999 |
+| 6099 | លេហ្សឺ | 999999 |
+| 6100 | លែក | 999999 |
+| 6101 | លែង | 999999 |
+| 6102 | លែងលះ | 999999 |
+| 6103 | លៃ | 999999 |
+| 6104 | លោ | 999999 |
+| 6105 | លោក | 999999 |
+| 6106 | លោកខាងកើត | 999999 |
+| 6107 | លោកខាងលិច | 999999 |
+| 6108 | លោកខែ | 999999 |
+| 6109 | លោកគ្រូ | 999999 |
+| 6110 | លោកតា | 999999 |
+| 6111 | លោកបង | 999999 |
+| 6112 | លោកសង្ឃ | 999999 |
+| 6113 | លោកស្រី | 999999 |
+| 6114 | លោកអ្នក | 999999 |
+| 6115 | លោកអ្នកឧកញ៉ា | 999999 |
+| 6116 | លោការីត | 999999 |
+| 6117 | លោកិយ | 999999 |
+| 6118 | លោកុប្បត្តិ | 999999 |
+| 6119 | លោត | 999999 |
+| 6120 | លោម | 999999 |
+| 6121 | លោហធាតុ | 999999 |
+| 6122 | លោហាករ | 999999 |
+| 6123 | លោហិត | 999999 |
+| 6124 | លោហិតាគារ | 999999 |
+| 6125 | លោហៈ | 999999 |
+| 6126 | លោះ | 999999 |
+| 6127 | លំចង់ | 999999 |
+| 6128 | លំញង | 999999 |
+| 6129 | លំដាប់ | 999999 |
+| 6130 | លំដាប់សក្តិ | 999999 |
+| 6131 | លំនាំ | 999999 |
+| 6132 | លំនៅ | 999999 |
+| 6133 | លំនៅឋាន | 999999 |
+| 6134 | លំបាក | 999999 |
+| 6135 | លំផក | 999999 |
+| 6136 | លំពង់ | 999999 |
+| 6137 | លំពែង | 999999 |
+| 6138 | លំពោង | 999999 |
+| 6139 | លំហាត់ | 999999 |
+| 6140 | លំហែ | 999999 |
+| 6141 | លំអង | 999999 |
+| 6142 | លំអិត | 999999 |
+| 6143 | លំអៀង | 999999 |
+| 6144 | លំអោត | 999999 |
+| 6145 | លះបង់ | 999999 |
+| 6146 | លះលែងគ្នា | 999999 |
+| 6147 | ល័ក្ត | 999999 |
+| 6148 | ល្ខោន | 999999 |
+| 6149 | ល្ខោនខោល | 999999 |
+| 6150 | ល្ងង់ | 999999 |
+| 6151 | ល្ងង់ខ្លៅ | 999999 |
+| 6152 | ល្ងាច | 999999 |
+| 6153 | ល្ងីល្ងើ | 999999 |
+| 6154 | ល្បក់ | 999999 |
+| 6155 | ល្បីឈ្មោះ | 999999 |
+| 6156 | ល្បីល្បាញ | 999999 |
+| 6157 | ល្បុក្កតោ | 999999 |
+| 6158 | ល្បឿន | 999999 |
+| 6159 | ល្បែង | 999999 |
+| 6160 | ល្បែងពាក្យខ្វែង | 999999 |
+| 6161 | ល្បែងលេងសើច | 999999 |
+| 6162 | ល្បះ | 999999 |
+| 6163 | ល្បះសំនួរ | 999999 |
+| 6164 | ល្ពៅ | 999999 |
+| 6165 | ល្មម | 999999 |
+| 6166 | ល្មុង | 999999 |
+| 6167 | ល្មូន | 999999 |
+| 6168 | ល្មើស | 999999 |
+| 6169 | ល្មេច | 999999 |
+| 6170 | ល្វា | 999999 |
+| 6171 | ល្វីង | 999999 |
+| 6172 | ល្វីហ្ស៊ីណា | 999999 |
+| 6173 | ល្វឹងល្វើយ | 999999 |
+| 6174 | ល្វើយ | 999999 |
+| 6175 | ល្វែង | 999999 |
+| 6176 | ល្ហុង | 999999 |
+| 6177 | ល្អងព្រិល | 999999 |
+| 6178 | ល្អឥតខ្ចោះ | 999999 |
+| 6179 | ល្អាន | 999999 |
+| 6180 | ល្អូកល្អិន | 999999 |
+| 6181 | វក្កំ | 999999 |
+| 6182 | វគ្គ | 999999 |
+| 6183 | វគ្គីករណ៍ | 999999 |
+| 6184 | វគ្គីករណ៍វិទ្យា | 999999 |
+| 6185 | វង់ | 999999 |
+| 6186 | វង់ក្រចក | 999999 |
+| 6187 | វង់បាញ់ | 999999 |
+| 6188 | វង់មូល | 999999 |
+| 6189 | វង្វេង | 999999 |
+| 6190 | វង្ស | 999999 |
+| 6191 | វចន | 999999 |
+| 6192 | វចនតា | 999999 |
+| 6193 | វចនានុក្រម | 999999 |
+| 6194 | វចនានុក្រមវិគី | 999999 |
+| 6195 | វចនៈ | 999999 |
+| 6196 | វចី | 999999 |
+| 6197 | វច្ច | 999999 |
+| 6198 | វជីរ | 999999 |
+| 6199 | វឌ្ឍន | 999999 |
+| 6200 | វឌ្ឍនភាព | 999999 |
+| 6201 | វឌ្ឍនៈ | 999999 |
+| 6202 | វណវេឋន៍ | 999999 |
+| 6203 | វណិជ្ជា | 999999 |
+| 6204 | វណ្ណ | 999999 |
+| 6205 | វណ្ណយុត្ត | 999999 |
+| 6206 | វណ្ណា | 999999 |
+| 6207 | វណ្ណាង្គ | 999999 |
+| 6208 | វណ្ណៈ | 999999 |
+| 6209 | វណ្ណៈកម្មករ | 999999 |
+| 6210 | វណ្ណៈពលករ | 999999 |
+| 6211 | វណ្ណៈអធន | 999999 |
+| 6212 | វត្ត | 999999 |
+| 6213 | វត្តមាន | 999999 |
+| 6214 | វត្តមានកាល | 999999 |
+| 6215 | វត្តមានា | 999999 |
+| 6216 | វត្ថិ | 999999 |
+| 6217 | វត្ថុលេខនា | 999999 |
+| 6218 | វត្ថុវិស័យ | 999999 |
+| 6219 | វត្ស | 999999 |
+| 6220 | វត្សរ៍ | 999999 |
+| 6221 | វធភូមិ | 999999 |
+| 6222 | វធូ | 999999 |
+| 6223 | វន្ទា | 999999 |
+| 6224 | វប្ប | 999999 |
+| 6225 | វប្បធម៌ | 999999 |
+| 6226 | វរ | 999999 |
+| 6227 | វរជន | 999999 |
+| 6228 | វរលញ្ឆករ | 999999 |
+| 6229 | វរសេនីយ៍ត្រី | 999999 |
+| 6230 | វរសេនីយ៍ទោ | 999999 |
+| 6231 | វរសេនីយ៍ឯក | 999999 |
+| 6232 | វរ្ម័ន | 999999 |
+| 6233 | វលី | 999999 |
+| 6234 | វល្លិ | 999999 |
+| 6235 | វសនដ្ឋាន | 999999 |
+| 6236 | វស្សា | 999999 |
+| 6237 | វា | 999999 |
+| 6238 | វាក្យ | 999999 |
+| 6239 | វាក្យសព្ទ | 999999 |
+| 6240 | វាក្យសម្ពន្ធ | 999999 |
+| 6241 | វាគុរា | 999999 |
+| 6242 | វាគុរិក | 999999 |
+| 6243 | វាគ្មិន | 999999 |
+| 6244 | វាង | 999999 |
+| 6245 | វាចិក | 999999 |
+| 6246 | វាត | 999999 |
+| 6247 | វាតុល | 999999 |
+| 6248 | វាទ | 999999 |
+| 6249 | វាទកៈ | 999999 |
+| 6250 | វាយ | 999999 |
+| 6251 | វាយតប | 999999 |
+| 6252 | វាយប្រហារ | 999999 |
+| 6253 | វាយោ | 999999 |
+| 6254 | វារ | 999999 |
+| 6255 | វារុណី | 999999 |
+| 6256 | វាល | 999999 |
+| 6257 | វាលកប៉ាល់ហោះ | 999999 |
+| 6258 | វាលខ្សាច់ | 999999 |
+| 6259 | វាលទំនាប | 999999 |
+| 6260 | វាលពិឃាត | 999999 |
+| 6261 | វាលភក់ | 999999 |
+| 6262 | វាលរាប | 999999 |
+| 6263 | វាលស្មៅ | 999999 |
+| 6264 | វាវ | 999999 |
+| 6265 | វាសនដ្ឋាន | 999999 |
+| 6266 | វាសនា | 999999 |
+| 6267 | វាស់ | 999999 |
+| 6268 | វាំងនន | 999999 |
+| 6269 | វាំងននដែក | 999999 |
+| 6270 | វិកតិ | 999999 |
+| 6271 | វិកតិកម្ម | 999999 |
+| 6272 | វិកប្ប | 999999 |
+| 6273 | វិការ | 999999 |
+| 6274 | វិការដ្ឋាន | 999999 |
+| 6275 | វិក្កយបត្រ | 999999 |
+| 6276 | វិក្កយសាលា | 999999 |
+| 6277 | វិគីនានុក្រម | 999999 |
+| 6278 | វិគីភីឌា | 999999 |
+| 6279 | វិចតូរីយ៉ា | 999999 |
+| 6280 | វិចត្រសាល | 999999 |
+| 6281 | វិចារ | 999999 |
+| 6282 | វិចារកៈ | 999999 |
+| 6283 | វិចារណា | 999999 |
+| 6284 | វិចិកិច្ឆា | 999999 |
+| 6285 | វិចិត្រ | 999999 |
+| 6286 | វិចិត្រករ | 999999 |
+| 6287 | វិច្ឆិកា | 999999 |
+| 6288 | វិច្ឆេទ | 999999 |
+| 6289 | វិច្ឆេទកម្ម | 999999 |
+| 6290 | វិជយិន | 999999 |
+| 6291 | វិជាតិ | 999999 |
+| 6292 | វិជ្ជមាន | 999999 |
+| 6293 | វិជ្ជមានាណូ | 999999 |
+| 6294 | វិជ្ជា | 999999 |
+| 6295 | វិជ្ជាជីវៈ | 999999 |
+| 6296 | វិជ្ជាជីវៈខាងសារព័ត៌មាន | 999999 |
+| 6297 | វិជ្ជាសមោធាន | 999999 |
+| 6298 | វិជ្ជុ | 999999 |
+| 6299 | វិញ | 999999 |
+| 6300 | វិញ្ញាណ | 999999 |
+| 6301 | វិញ្ញាបនបត្រ | 999999 |
+| 6302 | វិញ្ញាសា | 999999 |
+| 6303 | វិថី | 999999 |
+| 6304 | វិទ្យា | 999999 |
+| 6305 | វិទ្យាល័យ | 999999 |
+| 6306 | វិទ្យាសាស្ត្រ | 999999 |
+| 6307 | វិទ្យាសាស្ត្រកុំព្យូទ័រ | 999999 |
+| 6308 | វិទ្យាសាស្ត្រនយោបាយ | 999999 |
+| 6309 | វិទ្យាស្ថាន | 999999 |
+| 6310 | វិទ្យុ | 999999 |
+| 6311 | វិទ្យុសកម្ម | 999999 |
+| 6312 | វិធវា | 999999 |
+| 6313 | វិធាន | 999999 |
+| 6314 | វិធានការ | 999999 |
+| 6315 | វិធីគុណ | 999999 |
+| 6316 | វិធីចែក | 999999 |
+| 6317 | វិធីដក | 999999 |
+| 6318 | វិធីបូក | 999999 |
+| 6319 | វិធីសាស្ត្រ | 999999 |
+| 6320 | វិនយ | 999999 |
+| 6321 | វិនាទី | 999999 |
+| 6322 | វិនាស | 999999 |
+| 6323 | វិនាសការ | 999999 |
+| 6324 | វិនិយោគ | 999999 |
+| 6325 | វិបត្តិ | 999999 |
+| 6326 | វិបសាយ | 999999 |
+| 6327 | វិបស្ចិត | 999999 |
+| 6328 | វិបស្សនា | 999999 |
+| 6329 | វិបាក | 999999 |
+| 6330 | វិបុល | 999999 |
+| 6331 | វិប្បដិសារី | 999999 |
+| 6332 | វិប្បយោគ | 999999 |
+| 6333 | វិប្រយោគ | 999999 |
+| 6334 | វិភាគ | 999999 |
+| 6335 | វិមាន | 999999 |
+| 6336 | វិម្ហយសញ្ញា | 999999 |
+| 6337 | វិរាម | 999999 |
+| 6338 | វិរុទ្ធ | 999999 |
+| 6339 | វិរូបកាយ | 999999 |
+| 6340 | វិលោកនៈ | 999999 |
+| 6341 | វិវត្តន៍ | 999999 |
+| 6342 | វិសម | 999999 |
+| 6343 | វិសមភាព | 999999 |
+| 6344 | វិសាល | 999999 |
+| 6345 | វិសាលគម | 999999 |
+| 6346 | វិសាលវិហារ | 999999 |
+| 6347 | វិសុវ័ត | 999999 |
+| 6348 | វិសេស | 999999 |
+| 6349 | វិសេសន | 999999 |
+| 6350 | វិស័យ | 999999 |
+| 6351 | វិស្វករ | 999999 |
+| 6352 | វិហារ | 999999 |
+| 6353 | វិហារជ្វីហ្វ | 999999 |
+| 6354 | វិហារដ្ឋាន | 999999 |
+| 6355 | វិហារអ៊ីស្លាម | 999999 |
+| 6356 | វិហារៈ | 999999 |
+| 6357 | វីដេអូ | 999999 |
+| 6358 | វីដេអូហ្គេម | 999999 |
+| 6359 | វីតាមីន | 999999 |
+| 6360 | វីមង្សា | 999999 |
+| 6361 | វីយែន | 999999 |
+| 6362 | វីយោឡុង | 999999 |
+| 6363 | វីយ៉ូមីង | 999999 |
+| 6364 | វីរនារី | 999999 |
+| 6365 | វីរបុរស | 999999 |
+| 6366 | វីរភាព | 999999 |
+| 6367 | វីរសម្បត្តិ | 999999 |
+| 6368 | វីរិយ | 999999 |
+| 6369 | វីរុស | 999999 |
+| 6370 | វីរុសកូរ៉ូណា | 999999 |
+| 6371 | វីរុសសាស្ត្រ | 999999 |
+| 6372 | វីលនីស | 999999 |
+| 6373 | វីសាណូ | 999999 |
+| 6374 | វីស្កុនស៊ីន | 999999 |
+| 6375 | វីស្គី | 999999 |
+| 6376 | វឺជីញ៉ា | 999999 |
+| 6377 | វឺម៉ុន | 999999 |
+| 6378 | វុឌ្ឍី | 999999 |
+| 6379 | វើលវ៉ាយវ៉េប | 999999 |
+| 6380 | វៀង | 999999 |
+| 6381 | វៀងច័ន្ទន៍ | 999999 |
+| 6382 | វៀតណាម | 999999 |
+| 6383 | វៀតណាមខាងជើង | 999999 |
+| 6384 | វៀតណាមខាងត្បូង | 999999 |
+| 6385 | វៀន | 999999 |
+| 6386 | វេច | 999999 |
+| 6387 | វេជ្ជ | 999999 |
+| 6388 | វេជ្ជបញ្ជា | 999999 |
+| 6389 | វេជ្ជបញ្ញត្តិ | 999999 |
+| 6390 | វេជ្ជបណ្ឌិត | 999999 |
+| 6391 | វេជ្ជសាស្ត្រ | 999999 |
+| 6392 | វេណេហ្ស៊ុយអេឡា | 999999 |
+| 6393 | វេត្រាណូ | 999999 |
+| 6394 | វេទ | 999999 |
+| 6395 | វេទនា | 999999 |
+| 6396 | វេទមន្ត | 999999 |
+| 6397 | វេទិកា | 999999 |
+| 6398 | វេន | 999999 |
+| 6399 | វេនីស | 999999 |
+| 6400 | វេយ្យាករណ៍ | 999999 |
+| 6401 | វេរ | 999999 |
+| 6402 | វេលា | 999999 |
+| 6403 | វេលាណា | 999999 |
+| 6404 | វេវចនៈ | 999999 |
+| 6405 | វេសវឺជីញ៉ា | 999999 |
+| 6406 | វេឡុវ័ន | 999999 |
+| 6407 | វែក | 999999 |
+| 6408 | វែកកូរ | 999999 |
+| 6409 | វែង | 999999 |
+| 6410 | វែនឃូវើ | 999999 |
+| 6411 | វែលីងតោន | 999999 |
+| 6412 | វៃ | 999999 |
+| 6413 | វៃយរាពណ៍ | 999999 |
+| 6414 | វៃយាករណ៍ | 999999 |
+| 6415 | វោត | 999999 |
+| 6416 | វោហារុបជីវី | 999999 |
+| 6417 | វះ | 999999 |
+| 6418 | វះកាត់ | 999999 |
+| 6419 | វ៉ាក់សាំង | 999999 |
+| 6420 | វ៉ាឌូស | 999999 |
+| 6421 | វ៉ាណាដ្យូម | 999999 |
+| 6422 | វ៉ាទីកង់ | 999999 |
+| 6423 | វ៉ានីឡា | 999999 |
+| 6424 | វ៉ាន់ស៊ុយ | 999999 |
+| 6425 | វ៉ារស្សាវ៉ា | 999999 |
+| 6426 | វ៉ាលីស៍ | 999999 |
+| 6427 | វ៉ាសាប៊ី | 999999 |
+| 6428 | វ៉ាសូវី | 999999 |
+| 6429 | វ៉ាស៊ីនតោន | 999999 |
+| 6430 | វ៉ាហ្គុង | 999999 |
+| 6431 | វ៉ាឡង់ | 999999 |
+| 6432 | វ៉ិចទ័រ | 999999 |
+| 6433 | វ៉ឹកវ៉ឺន | 999999 |
+| 6434 | វ៉ុលទែរ | 999999 |
+| 6435 | វ៉ែនតា | 999999 |
+| 6436 | វ៉ែនតាសំរាប់ថ្ងៃ | 999999 |
+| 6437 | វ៉ែនតាស្រទំ | 999999 |
+| 6438 | វ៉ែល | 999999 |
+| 6439 | វ៉ែសបែង | 999999 |
+| 6440 | វ៉ោយ | 999999 |
+| 6441 | វ័យ | 999999 |
+| 6442 | វ័យក្មេង | 999999 |
+| 6443 | ឝ | 999999 |
+| 6444 | ឞ | 999999 |
+| 6445 | ស.រ.អ. | 999999 |
+| 6446 | សក | 999999 |
+| 6447 | សកម្ម | 999999 |
+| 6448 | សកម្មជន | 999999 |
+| 6449 | សកម្មភាព | 999999 |
+| 6450 | សករាជ | 999999 |
+| 6451 | សកល | 999999 |
+| 6452 | សកលលោក | 999999 |
+| 6453 | សកុណាយន្ត | 999999 |
+| 6454 | សក់ទង់ដែង | 999999 |
+| 6455 | សក្ខី | 999999 |
+| 6456 | សក្ខីភាព | 999999 |
+| 6457 | សក្តា | 999999 |
+| 6458 | សក្តានុពល | 999999 |
+| 6459 | សក្តិ | 999999 |
+| 6460 | សង | 999999 |
+| 6461 | សងខាង | 999999 |
+| 6462 | សងគុណ | 999999 |
+| 6463 | សងសឹក | 999999 |
+| 6464 | សង់ខ្យា | 999999 |
+| 6465 | សង់ទីម៉ែត្រ | 999999 |
+| 6466 | សង់ស៊ីខាន់ | 999999 |
+| 6467 | សង្កត់ | 999999 |
+| 6468 | សង្ករ | 999999 |
+| 6469 | សង្កា | 999999 |
+| 6470 | សង្កាត់ | 999999 |
+| 6471 | សង្ការី | 999999 |
+| 6472 | សង្កិន | 999999 |
+| 6473 | សង្កុបកម្ម | 999999 |
+| 6474 | សង្កើច | 999999 |
+| 6475 | សង្កេត | 999999 |
+| 6476 | សង្កេតឃើញ | 999999 |
+| 6477 | សង្ក្រាន្ត | 999999 |
+| 6478 | សង្ខារ | 999999 |
+| 6479 | សង្ខេប | 999999 |
+| 6480 | សង្ខេបន័យ | 999999 |
+| 6481 | សង្គតិ | 999999 |
+| 6482 | សង្គម | 999999 |
+| 6483 | សង្គមនិយម | 999999 |
+| 6484 | សង្គមវិទ្យា | 999999 |
+| 6485 | សង្គីតនាដន៍ | 999999 |
+| 6486 | សង្គ្រាម | 999999 |
+| 6487 | សង្គ្រាមក្នុងស្រុក | 999999 |
+| 6488 | សង្គ្រាមត្រជាក់ | 999999 |
+| 6489 | សង្គ្រាមលោក | 999999 |
+| 6490 | សង្គ្រាមលោកលើកទី១ | 999999 |
+| 6491 | សង្គ្រាមលោកលើកទី២ | 999999 |
+| 6492 | សង្គ្រាមលោកលើកទី៣ | 999999 |
+| 6493 | សង្គ្រោះ | 999999 |
+| 6494 | សង្ឃ | 999999 |
+| 6495 | សង្ឃរា | 999999 |
+| 6496 | សង្ឃាដី | 999999 |
+| 6497 | សង្ឃឹម | 999999 |
+| 6498 | សង្ឃ័រ | 999999 |
+| 6499 | សង្រួម | 999999 |
+| 6500 | សង្រែក | 999999 |
+| 6501 | សង្វាក់ | 999999 |
+| 6502 | សង្វាត | 999999 |
+| 6503 | សង្វៀន | 999999 |
+| 6504 | សង្វេគ | 999999 |
+| 6505 | សង្វែង | 999999 |
+| 6506 | សង្សារ | 999999 |
+| 6507 | សង្ស័យ | 999999 |
+| 6508 | សង្ហា | 999999 |
+| 6509 | សច្ច | 999999 |
+| 6510 | សជន | 999999 |
+| 6511 | សញ្ជាតិ | 999999 |
+| 6512 | សញ្ជីវ័ន | 999999 |
+| 6513 | សញ្ជឹង | 999999 |
+| 6514 | សញ្ឈា | 999999 |
+| 6515 | សញ្ញា | 999999 |
+| 6516 | សញ្ញាក្បៀស | 999999 |
+| 6517 | សញ្ញាចរាចរ | 999999 |
+| 6518 | សញ្ញាណ | 999999 |
+| 6519 | សញ្ញាថ្នល់ | 999999 |
+| 6520 | សញ្ញាបត្រ | 999999 |
+| 6521 | សណ្ដ | 999999 |
+| 6522 | សណ្ដាន់ | 999999 |
+| 6523 | សណ្ដាប់ | 999999 |
+| 6524 | សណ្ដែក | 999999 |
+| 6525 | សណ្ដែកដី | 999999 |
+| 6526 | សណ្ដែកបណ្ដុះ | 999999 |
+| 6527 | សណ្ឋាគារ | 999999 |
+| 6528 | សណ្ឋាគារដ្ឋាន | 999999 |
+| 6529 | សណ្ឋាន | 999999 |
+| 6530 | សណ្ឋានវិទ្យា | 999999 |
+| 6531 | សតវត្ស | 999999 |
+| 6532 | សតវត្សរ៍ | 999999 |
+| 6533 | សត្តាហៈ | 999999 |
+| 6534 | សត្យ | 999999 |
+| 6535 | សត្យា | 999999 |
+| 6536 | សត្រី | 999999 |
+| 6537 | សត្រូវ | 999999 |
+| 6538 | សត្វ | 999999 |
+| 6539 | សត្វឃាតស្ថាន | 999999 |
+| 6540 | សត្វពពែ | 999999 |
+| 6541 | សត្វព្រៃ | 999999 |
+| 6542 | សត្វលា | 999999 |
+| 6543 | សត្វលូន | 999999 |
+| 6544 | សត្វល្អិត | 999999 |
+| 6545 | សទ្ទ | 999999 |
+| 6546 | សទ្ទតា | 999999 |
+| 6547 | សទ្ទភូត | 999999 |
+| 6548 | សទ្ធា | 999999 |
+| 6549 | សន | 999999 |
+| 6550 | សន្ដិភាព | 999999 |
+| 6551 | សន្តតិ | 999999 |
+| 6552 | សន្តិ | 999999 |
+| 6553 | សន្តិកាល | 999999 |
+| 6554 | សន្តិនិយម | 999999 |
+| 6555 | សន្តិភាព | 999999 |
+| 6556 | សន្តិសុខ | 999999 |
+| 6557 | សន្ថាគារ | 999999 |
+| 6558 | សន្ទនា | 999999 |
+| 6559 | សន្ទមាលា | 999999 |
+| 6560 | សន្ទរកថា | 999999 |
+| 6561 | សន្ទស្សន៍ | 999999 |
+| 6562 | សន្ទិះ | 999999 |
+| 6563 | សន្ទូច | 999999 |
+| 6564 | សន្ធាន | 999999 |
+| 6565 | សន្ធិ | 999999 |
+| 6566 | សន្ធិសញ្ញា | 999999 |
+| 6567 | សន្និបាត | 999999 |
+| 6568 | សន្និសីទ | 999999 |
+| 6569 | សន្និសីទកាសែត | 999999 |
+| 6570 | សន្យា | 999999 |
+| 6571 | សន្លប់ | 999999 |
+| 6572 | សន្លាក់ | 999999 |
+| 6573 | សន្លាង | 999999 |
+| 6574 | សន្លឹក | 999999 |
+| 6575 | សន្សឹម | 999999 |
+| 6576 | សន្សើម | 999999 |
+| 6577 | សន្សំ | 999999 |
+| 6578 | សន្សំប្រាក់ | 999999 |
+| 6579 | សបថ | 999999 |
+| 6580 | សប្តាហៈ | 999999 |
+| 6581 | សប្តាហ៍ | 999999 |
+| 6582 | សប្តិ | 999999 |
+| 6583 | សប្តិអាក្រក់ | 999999 |
+| 6584 | សប្ប | 999999 |
+| 6585 | សប្បាយ | 999999 |
+| 6586 | សព | 999999 |
+| 6587 | សព្ទ | 999999 |
+| 6588 | សព្វ | 999999 |
+| 6589 | សព្វទស្សន៍ | 999999 |
+| 6590 | សព្វនាម | 999999 |
+| 6591 | សព្វបើ | 999999 |
+| 6592 | សព្វសាយ | 999999 |
+| 6593 | សព្វាវុធ | 999999 |
+| 6594 | សភា | 999999 |
+| 6595 | សភាតំណាងរាស្ត្រ | 999999 |
+| 6596 | សភានីតិបញ្ញត្តិ | 999999 |
+| 6597 | សភាព | 999999 |
+| 6598 | សភាពាណិជ្ជកម្ម | 999999 |
+| 6599 | សភាវគតិ | 999999 |
+| 6600 | សម | 999999 |
+| 6601 | សមជ្ជ | 999999 |
+| 6602 | សមញ្ញា | 999999 |
+| 6603 | សមត្ថ | 999999 |
+| 6604 | សមត្ថកិច្ច | 999999 |
+| 6605 | សមត្ថភាព | 999999 |
+| 6606 | សមភាព | 999999 |
+| 6607 | សមភាពរាត្រី | 999999 |
+| 6608 | សមមិត្ត | 999999 |
+| 6609 | សមរ | 999999 |
+| 6610 | សមរភូមិ | 999999 |
+| 6611 | សមរម្យ | 999999 |
+| 6612 | សមរាត្រី | 999999 |
+| 6613 | សមសែម | 999999 |
+| 6614 | សមស្តនិយម | 999999 |
+| 6615 | សមាគម | 999999 |
+| 6616 | សមាជិក | 999999 |
+| 6617 | សមាជិកភាព | 999999 |
+| 6618 | សមាធិ | 999999 |
+| 6619 | សមាន | 999999 |
+| 6620 | សមានកម្ម | 999999 |
+| 6621 | សមានការ | 999999 |
+| 6622 | សមាភាគ | 999999 |
+| 6623 | សមាហារ | 999999 |
+| 6624 | សមិន្ធន៍ | 999999 |
+| 6625 | សមីការ | 999999 |
+| 6626 | សមុទ្ទ | 999999 |
+| 6627 | សមុទ្រ | 999999 |
+| 6628 | សមុទ្រការ៉ាប៊ីន | 999999 |
+| 6629 | សមុទ្រចិនខាងត្បូង | 999999 |
+| 6630 | សមោធាន | 999999 |
+| 6631 | សមោសរ | 999999 |
+| 6632 | សម័យ | 999999 |
+| 6633 | សម័យប្រជុំ | 999999 |
+| 6634 | សម្គាល់ | 999999 |
+| 6635 | សម្ងាត់ | 999999 |
+| 6636 | សម្ងួត | 999999 |
+| 6637 | សម្ដេច | 999999 |
+| 6638 | សម្ដេចប៉ាប | 999999 |
+| 6639 | សម្ដែង | 999999 |
+| 6640 | សម្ទាយ | 999999 |
+| 6641 | សម្បក | 999999 |
+| 6642 | សម្បត្តិ | 999999 |
+| 6643 | សម្បថ | 999999 |
+| 6644 | សម្បុរ | 999999 |
+| 6645 | សម្បើម | 999999 |
+| 6646 | សម្បោរ | 999999 |
+| 6647 | សម្ប័ទ | 999999 |
+| 6648 | សម្ផស្ស | 999999 |
+| 6649 | សម្ពន្ធ | 999999 |
+| 6650 | សម្ពាធ | 999999 |
+| 6651 | សម្ពាហកម្ម | 999999 |
+| 6652 | សម្ពោធ | 999999 |
+| 6653 | សម្ភព | 999999 |
+| 6654 | សម្ភារ | 999999 |
+| 6655 | សម្ភារៈ | 999999 |
+| 6656 | សម្ភារៈមុខ | 999999 |
+| 6657 | សម្ភាស | 999999 |
+| 6658 | សម្ភាសន៍ | 999999 |
+| 6659 | សម្ភូតិ | 999999 |
+| 6660 | សម្ភោរ | 999999 |
+| 6661 | សម្មតិ | 999999 |
+| 6662 | សម្មតិកម្ម | 999999 |
+| 6663 | សម្មតិនាម | 999999 |
+| 6664 | សម្មាន | 999999 |
+| 6665 | សម្មានការ | 999999 |
+| 6666 | សម្មាភាគ | 999999 |
+| 6667 | សម្រក | 999999 |
+| 6668 | សម្រង់ | 999999 |
+| 6669 | សម្រន់ | 999999 |
+| 6670 | សម្រប | 999999 |
+| 6671 | សម្រស់ | 999999 |
+| 6672 | សម្រាក | 999999 |
+| 6673 | សម្រាជ | 999999 |
+| 6674 | សម្រាប់ | 999999 |
+| 6675 | សម្រាម | 999999 |
+| 6676 | សម្រាល | 999999 |
+| 6677 | សម្រួល | 999999 |
+| 6678 | សម្រើប | 999999 |
+| 6679 | សម្រើបខ្លួន | 999999 |
+| 6680 | សម្រេក | 999999 |
+| 6681 | សម្រេច | 999999 |
+| 6682 | សម្រេចចិត្ត | 999999 |
+| 6683 | សម្រែក | 999999 |
+| 6684 | សម្ល | 999999 |
+| 6685 | សម្លាក | 999999 |
+| 6686 | សម្លាញ់ | 999999 |
+| 6687 | សម្លាញ់និយម | 999999 |
+| 6688 | សម្លាប់ | 999999 |
+| 6689 | សម្លាប់ខ្លួនឯង | 999999 |
+| 6690 | សម្លឹង | 999999 |
+| 6691 | សម្លៀក | 999999 |
+| 6692 | សម្លៀកបំពាក់ | 999999 |
+| 6693 | សម្លៀកបំពាក់ក្នុង | 999999 |
+| 6694 | សម្លេង | 999999 |
+| 6695 | សយ | 999999 |
+| 6696 | សយនដ្ឋាន | 999999 |
+| 6697 | សយនៈ | 999999 |
+| 6698 | សរ | 999999 |
+| 6699 | សរទៈ | 999999 |
+| 6700 | សរសើរ | 999999 |
+| 6701 | សរសេរ | 999999 |
+| 6702 | សរសៃ | 999999 |
+| 6703 | សរសៃកញ្ចក់ | 999999 |
+| 6704 | សរសៃឈាមក្រហម | 999999 |
+| 6705 | សរសៃឈាមខ្មៅ | 999999 |
+| 6706 | សរសៃពួរ | 999999 |
+| 6707 | សរសៃមាស | 999999 |
+| 6708 | សរសៃរយាងក | 999999 |
+| 6709 | សរីរាង្គ | 999999 |
+| 6710 | សរីរៈ | 999999 |
+| 6711 | សរុប | 999999 |
+| 6712 | សល់ | 999999 |
+| 6713 | សល្យ | 999999 |
+| 6714 | សល្យកម្ម | 999999 |
+| 6715 | សល្យសាស្ត្រ | 999999 |
+| 6716 | សវ | 999999 |
+| 6717 | សវនដ្ឋាន | 999999 |
+| 6718 | សវនៈ | 999999 |
+| 6719 | សវមន្ទីរ | 999999 |
+| 6720 | សសរ | 999999 |
+| 6721 | សសរក្ដោង | 999999 |
+| 6722 | សសិត | 999999 |
+| 6723 | សសុរៈ | 999999 |
+| 6724 | សសោះ | 999999 |
+| 6725 | សស្លន់សស្លោ | 999999 |
+| 6726 | សស្លោ | 999999 |
+| 6727 | សស្សុ | 999999 |
+| 6728 | សហការ | 999999 |
+| 6729 | សហការិនី | 999999 |
+| 6730 | សហគមន៍ | 999999 |
+| 6731 | សហគ្រាស | 999999 |
+| 6732 | សហគ្រិន | 999999 |
+| 6733 | សហជីព | 999999 |
+| 6734 | សហប្រតិបត្តិ | 999999 |
+| 6735 | សហពន្ធន៍ | 999999 |
+| 6736 | សហពន្ធុ | 999999 |
+| 6737 | សហពលកម្ម | 999999 |
+| 6738 | សហព័ន្ឋ | 999999 |
+| 6739 | សហព័ន្ធរុស្ស៊ី | 999999 |
+| 6740 | សហព័ន្ធស្វីស | 999999 |
+| 6741 | សហភាព | 999999 |
+| 6742 | សហភាពសាធារណរដ្ឋសង្គមនិយមសូវៀត | 999999 |
+| 6743 | សហភាពសូវៀត | 999999 |
+| 6744 | សហភាពអឺរ៉ុប | 999999 |
+| 6745 | សហរដ្ឋ | 999999 |
+| 6746 | សហរដ្ឋអាមេរិក | 999999 |
+| 6747 | សហរាជាណាចក្រ | 999999 |
+| 6748 | សហសញ្ញា | 999999 |
+| 6749 | សហស្ស | 999999 |
+| 6750 | សហស្សវត្សរ៍ | 999999 |
+| 6751 | សហាយ | 999999 |
+| 6752 | សាក | 999999 |
+| 6753 | សាកល | 999999 |
+| 6754 | សាកលលោក | 999999 |
+| 6755 | សាកលវិទ្យាល័យ | 999999 |
+| 6756 | សាកល្បង | 999999 |
+| 6757 | សាកសព | 999999 |
+| 6758 | សាកាដូ | 999999 |
+| 6759 | សាកេ | 999999 |
+| 6760 | សាក់សូហ្វូន | 999999 |
+| 6761 | សាក្រាមេនតូ | 999999 |
+| 6762 | សាក្សី | 999999 |
+| 6763 | សាខា | 999999 |
+| 6764 | សាគរ | 999999 |
+| 6765 | សាគ្រែប | 999999 |
+| 6766 | សាង | 999999 |
+| 6767 | សាងសង់ | 999999 |
+| 6768 | សាច | 999999 |
+| 6769 | សាច់ក្រក | 999999 |
+| 6770 | សាច់គោ | 999999 |
+| 6771 | សាច់ជ្រូក | 999999 |
+| 6772 | សាច់ដុំ | 999999 |
+| 6773 | សាច់ប្រាក់ | 999999 |
+| 6774 | សាច់មាន់ | 999999 |
+| 6775 | សាច់រឿង | 999999 |
+| 6776 | សាណា | 999999 |
+| 6777 | សាណិ | 999999 |
+| 6778 | សាត | 999999 |
+| 6779 | សាតាំង | 999999 |
+| 6780 | សាទរ | 999999 |
+| 6781 | សាធក | 999999 |
+| 6782 | សាធារណជន | 999999 |
+| 6783 | សាធារណរដ្ឋ | 999999 |
+| 6784 | សាធារណរដ្ឋឆែក | 999999 |
+| 6785 | សាធារណរដ្ឋដូមីនីក | 999999 |
+| 6786 | សាធារណរដ្ឋបារាំង | 999999 |
+| 6787 | សាធារណរដ្ឋប្រជាមានិត | 999999 |
+| 6788 | សាធារណរដ្ឋប្រជាមានិតកម្ពុជា | 999999 |
+| 6789 | សាធារណរដ្ឋសហព័ន្ធអាល្លឺម៉ង់ | 999999 |
+| 6790 | សាធារណរដ្ឋអាហ្វ្រិកកណ្ដាល | 999999 |
+| 6791 | សាធារណៈ | 999999 |
+| 6792 | សាធារណ៍ | 999999 |
+| 6793 | សាធុ | 999999 |
+| 6794 | សាន | 999999 |
+| 6795 | សានម៉ារីណូ | 999999 |
+| 6796 | សាន់ឌីអេហ្គោ | 999999 |
+| 6797 | សាន់សាល់វ៉ាឌ័រ | 999999 |
+| 6798 | សាន្ត | 999999 |
+| 6799 | សាប៊ូ | 999999 |
+| 6800 | សាប៊ូកក់សក់ | 999999 |
+| 6801 | សាមគ្គី | 999999 |
+| 6802 | សាមញ្ញ | 999999 |
+| 6803 | សាមណេរ | 999999 |
+| 6804 | សាមសិប | 999999 |
+| 6805 | សាមិនី | 999999 |
+| 6806 | សាមី | 999999 |
+| 6807 | សាម៉ារ្យ៉ូម | 999999 |
+| 6808 | សាយ | 999999 |
+| 6809 | សាយណ្ហ | 999999 |
+| 6810 | សាយណ្ហសួស្តី | 999999 |
+| 6811 | សាយមាស | 999999 |
+| 6812 | សារ | 999999 |
+| 6813 | សារធាតុ | 999999 |
+| 6814 | សារពត៌មាន | 999999 |
+| 6815 | សារព័ន | 999999 |
+| 6816 | សារព័នសីតកម្ម | 999999 |
+| 6817 | សារភាព | 999999 |
+| 6818 | សារមន្ទីរ | 999999 |
+| 6819 | សារសំខាន់ | 999999 |
+| 6820 | សារាយ | 999999 |
+| 6821 | សារិទ្ធ | 999999 |
+| 6822 | សារុង | 999999 |
+| 6823 | សារៈសំខាន់ | 999999 |
+| 6824 | សារ៉ាយ៉េវ៉ូ | 999999 |
+| 6825 | សាល | 999999 |
+| 6826 | សាលក្រម | 999999 |
+| 6827 | សាលម៉ុន | 999999 |
+| 6828 | សាលរងចាំ | 999999 |
+| 6829 | សាលា | 999999 |
+| 6830 | សាលាកុមារដ្ឋាន | 999999 |
+| 6831 | សាលាក្តី | 999999 |
+| 6832 | សាលាក្រុង | 999999 |
+| 6833 | សាលាខេត្ត | 999999 |
+| 6834 | សាលាឃុំ | 999999 |
+| 6835 | សាលាជំនុំជំរះ | 999999 |
+| 6836 | សាលាដ | 999999 |
+| 6837 | សាលាបង្រៀនទារក | 999999 |
+| 6838 | សាលាមត្តេយ្យ | 999999 |
+| 6839 | សាលារៀន | 999999 |
+| 6840 | សាលាសំណាក់ | 999999 |
+| 6841 | សាវ | 999999 |
+| 6842 | សាវកែ | 999999 |
+| 6843 | សាវត្ថី | 999999 |
+| 6844 | សាវម៉ាវ | 999999 |
+| 6845 | សាវា | 999999 |
+| 6846 | សាសន | 999999 |
+| 6847 | សាសនវិទ្យា | 999999 |
+| 6848 | សាសនា | 999999 |
+| 6849 | សាសនាគ្រិស្ត | 999999 |
+| 6850 | សាសនាតាវ | 999999 |
+| 6851 | សាសនិក | 999999 |
+| 6852 | សាសនិកា | 999999 |
+| 6853 | សាស្កាឆេវ៉ាន | 999999 |
+| 6854 | សាស្ត្រ | 999999 |
+| 6855 | សាស្ត្រចារ្យ | 999999 |
+| 6856 | សាស្ត្រា | 999999 |
+| 6857 | សាស្ត្រាចារ្យ | 999999 |
+| 6858 | សាហារ៉ា | 999999 |
+| 6859 | សាហារ៉ាខាងលិច | 999999 |
+| 6860 | សាហាវ | 999999 |
+| 6861 | សាហេតុ | 999999 |
+| 6862 | សាឡាក់ | 999999 |
+| 6863 | សាំ | 999999 |
+| 6864 | សាំងកាប៉ូ | 999999 |
+| 6865 | សាំង្កសី | 999999 |
+| 6866 | សិក្សា | 999999 |
+| 6867 | សិក្សាសង្គម | 999999 |
+| 6868 | សិខា | 999999 |
+| 6869 | សិខិន | 999999 |
+| 6870 | សិគាល | 999999 |
+| 6871 | សិង្ឃានិក | 999999 |
+| 6872 | សិង្ហបុរី | 999999 |
+| 6873 | សិច | 999999 |
+| 6874 | សិទ្ធ | 999999 |
+| 6875 | សិទ្ធិមនុស្ស | 999999 |
+| 6876 | សិទ្ធិអ្នកនិពន្ធ | 999999 |
+| 6877 | សិបយន្ត | 999999 |
+| 6878 | សិប្បករ | 999999 |
+| 6879 | សិប្បៈ | 999999 |
+| 6880 | សិរកបាល | 999999 |
+| 6881 | សិរយោនី | 999999 |
+| 6882 | សិរីសោភ័ណ | 999999 |
+| 6883 | សិរ្ស | 999999 |
+| 6884 | សិលា | 999999 |
+| 6885 | សិល្ប | 999999 |
+| 6886 | សិល្បករ | 999999 |
+| 6887 | សិល្បៈ | 999999 |
+| 6888 | សិល្បៈថតកុន | 999999 |
+| 6889 | សិវិកា | 999999 |
+| 6890 | សិវៈ | 999999 |
+| 6891 | សីតកម្ម | 999999 |
+| 6892 | សីតុណ្ហភាព | 999999 |
+| 6893 | សីមា | 999999 |
+| 6894 | សីលធម៌ | 999999 |
+| 6895 | សីលប្រាំ | 999999 |
+| 6896 | សីលវិជ្ជា | 999999 |
+| 6897 | សីហលោ | 999999 |
+| 6898 | សីហា | 999999 |
+| 6899 | សីហៈ | 999999 |
+| 6900 | សឹង្ហ | 999999 |
+| 6901 | សឹមៗ | 999999 |
+| 6902 | សឺមីកុងឌុចទ័រ | 999999 |
+| 6903 | សឺរ៉ាំង | 999999 |
+| 6904 | សុក្រ | 999999 |
+| 6905 | សុខ | 999999 |
+| 6906 | សុខភាព | 999999 |
+| 6907 | សុខសប្បាយជាទេ | 999999 |
+| 6908 | សុខាភិបាល | 999999 |
+| 6909 | សុខុម | 999999 |
+| 6910 | សុគត | 999999 |
+| 6911 | សុង្ក | 999999 |
+| 6912 | សុង្កាធីន | 999999 |
+| 6913 | សុញ្ញ | 999999 |
+| 6914 | សុញ្ញកាស | 999999 |
+| 6915 | សុដន់ | 999999 |
+| 6916 | សុណិសា | 999999 |
+| 6917 | សុទ្ធតែ | 999999 |
+| 6918 | សុទ្ធាវាស | 999999 |
+| 6919 | សុធា | 999999 |
+| 6920 | សុនក | 999999 |
+| 6921 | សុនខ | 999999 |
+| 6922 | សុន្ទរ | 999999 |
+| 6923 | សុបិន | 999999 |
+| 6924 | សុប្រាត | 999999 |
+| 6925 | សុផល | 999999 |
+| 6926 | សុផាត | 999999 |
+| 6927 | សុភ | 999999 |
+| 6928 | សុភនិច្ឆ័យ | 999999 |
+| 6929 | សុភមង្គល | 999999 |
+| 6930 | សុភាសិត | 999999 |
+| 6931 | សុភោជន | 999999 |
+| 6932 | សុយាត្រា | 999999 |
+| 6933 | សុរសភោជន | 999999 |
+| 6934 | សុរា | 999999 |
+| 6935 | សុរាគារ | 999999 |
+| 6936 | សុរាបានក | 999999 |
+| 6937 | សុរាមត្ត | 999999 |
+| 6938 | សុរាសោណ្ឌ | 999999 |
+| 6939 | សុរិយ | 999999 |
+| 6940 | សុរិយគតិ | 999999 |
+| 6941 | សុរិយរោគ | 999999 |
+| 6942 | សុរិយោទ័យ | 999999 |
+| 6943 | សុលកាករ | 999999 |
+| 6944 | សុល្ក | 999999 |
+| 6945 | សុល្កាធីន | 999999 |
+| 6946 | សុវណ្ណ | 999999 |
+| 6947 | សុវណ្ណភូមិ | 999999 |
+| 6948 | សុវត្ថិ | 999999 |
+| 6949 | សុវត្ថិភាព | 999999 |
+| 6950 | សុស្ម័ន | 999999 |
+| 6951 | សុំទាន | 999999 |
+| 6952 | សុំទោស | 999999 |
+| 6953 | សូកូឡា | 999999 |
+| 6954 | សូក្រាត | 999999 |
+| 6955 | សូដ្យូម | 999999 |
+| 6956 | សូឌីយ៉ូម | 999999 |
+| 6957 | សូទសាស្ត្រ | 999999 |
+| 6958 | សូន្យ | 999999 |
+| 6959 | សូភ្វីយ៉ា | 999999 |
+| 6960 | សូមកុំជក់បារី | 999999 |
+| 6961 | សូមទោស | 999999 |
+| 6962 | សូម៉ាលី | 999999 |
+| 6963 | សូម្បី | 999999 |
+| 6964 | សូម្បីតែ | 999999 |
+| 6965 | សូរខ្ទ័រ | 999999 |
+| 6966 | សូរង | 999999 |
+| 6967 | សូរសំឡេង | 999999 |
+| 6968 | សូរីណាម | 999999 |
+| 6969 | សូលុយស្យុង | 999999 |
+| 6970 | សូវៀត | 999999 |
+| 6971 | សូហ្វវែរ | 999999 |
+| 6972 | សួគ៌ | 999999 |
+| 6973 | សួនកម្សាន្ត | 999999 |
+| 6974 | សួនកុមារ | 999999 |
+| 6975 | សួនសត្វ | 999999 |
+| 6976 | សួស្ដី | 999999 |
+| 6977 | សួស្ដីឆ្នាំថ្មី | 999999 |
+| 6978 | សើ | 999999 |
+| 6979 | សើច | 999999 |
+| 6980 | សើចក្នុងពោះ | 999999 |
+| 6981 | សើន | 999999 |
+| 6982 | សើម | 999999 |
+| 6983 | សឿង | 999999 |
+| 6984 | សៀក | 999999 |
+| 6985 | សៀកូញ៉ូម | 999999 |
+| 6986 | សៀង | 999999 |
+| 6987 | សៀត | 999999 |
+| 6988 | សៀម | 999999 |
+| 6989 | សៀមរាប | 999999 |
+| 6990 | សៀរ៉ាឡេអូន | 999999 |
+| 6991 | សៀវ | 999999 |
+| 6992 | សៀវភៅ | 999999 |
+| 6993 | សៀវភៅកន្សោម | 999999 |
+| 6994 | សៀវភៅប្រជុំវិជ្ជា | 999999 |
+| 6995 | សៀវភៅផាត់ពណ៌ | 999999 |
+| 6996 | សៀវភៅមើល | 999999 |
+| 6997 | សៀវភៅសិក្សា | 999999 |
+| 6998 | សេ | 999999 |
+| 6999 | សេក | 999999 |
+| 7000 | សេកង់ | 999999 |
+| 7001 | សេក្ខ | 999999 |
+| 7002 | សេង | 999999 |
+| 7003 | សេចក្ដី | 999999 |
+| 7004 | សេចក្ដីថ្លៃថ្នូរ | 999999 |
+| 7005 | សេចក្ដីរាយការណ៍ | 999999 |
+| 7006 | សេចក្ដីស្រឡាញ់ | 999999 |
+| 7007 | សេចក្ដីស្លាប់ | 999999 |
+| 7008 | សេចក្តី | 999999 |
+| 7009 | សេចក្តីខ្លាច | 999999 |
+| 7010 | សេចក្តីដកស្រង់ | 999999 |
+| 7011 | សេចក្តីថ្លែង | 999999 |
+| 7012 | សេចក្តីប្រកាស | 999999 |
+| 7013 | សេចក្តីព្រាងច្បាប់ | 999999 |
+| 7014 | សេចក្តីលំអិត | 999999 |
+| 7015 | សេដា | 999999 |
+| 7016 | សេដ្ឋ | 999999 |
+| 7017 | សេដ្ឋកិច្ច | 999999 |
+| 7018 | សេដ្ឋសាស្ត្រ | 999999 |
+| 7019 | សេណុង | 999999 |
+| 7020 | សេណេហ្គាល់ | 999999 |
+| 7021 | សេត | 999999 |
+| 7022 | សេតវនីត | 999999 |
+| 7023 | សេតវិមាន | 999999 |
+| 7024 | សេតូន | 999999 |
+| 7025 | សេទៈ | 999999 |
+| 7026 | សេន | 999999 |
+| 7027 | សេនហ្វ្រេនស៊ីស្កូ | 999999 |
+| 7028 | សេនា | 999999 |
+| 7029 | សេនាសន | 999999 |
+| 7030 | សេនីយ៍ | 999999 |
+| 7031 | សេព | 999999 |
+| 7032 | សេមហកលា | 999999 |
+| 7033 | សេម្ហៈ | 999999 |
+| 7034 | សេរី | 999999 |
+| 7035 | សេរីនិយម | 999999 |
+| 7036 | សេរីភាព | 999999 |
+| 7037 | សេរីភាពបញ្ចេញមតិ | 999999 |
+| 7038 | សេរ៉្យូម | 999999 |
+| 7039 | សេលេញ៉ូម | 999999 |
+| 7040 | សេវកៈ | 999999 |
+| 7041 | សេវា | 999999 |
+| 7042 | សេវាកម្ម | 999999 |
+| 7043 | សេស | 999999 |
+| 7044 | សេសែល | 999999 |
+| 7045 | សេស្យូម | 999999 |
+| 7046 | សេអ៊ីអា | 999999 |
+| 7047 | សេអ៊ូល | 999999 |
+| 7048 | សេះ | 999999 |
+| 7049 | សែ | 999999 |
+| 7050 | សែក | 999999 |
+| 7051 | សែង | 999999 |
+| 7052 | សែន | 999999 |
+| 7053 | សែនមនោរម្យ | 999999 |
+| 7054 | សែល | 999999 |
+| 7055 | សែសិប | 999999 |
+| 7056 | សៃយ | 999999 |
+| 7057 | សៃវៀន | 999999 |
+| 7058 | សៃហ្គន | 999999 |
+| 7059 | សោ | 999999 |
+| 7060 | សោក | 999999 |
+| 7061 | សោត | 999999 |
+| 7062 | សោធន | 999999 |
+| 7063 | សោភា | 999999 |
+| 7064 | សោភ័ណ | 999999 |
+| 7065 | សោភ័ណវិទ្យា | 999999 |
+| 7066 | សោម | 999999 |
+| 7067 | សោយ | 999999 |
+| 7068 | សោយទិវង្គត | 999999 |
+| 7069 | សោយរាជ្យ | 999999 |
+| 7070 | សោហ៊ុយ | 999999 |
+| 7071 | សោះ | 999999 |
+| 7072 | សៅ | 999999 |
+| 7073 | សៅការ៉ូលីណា | 999999 |
+| 7074 | សៅដាកូតា | 999999 |
+| 7075 | សៅតូម៉េនិងព្រីនស៊ីប៉េ | 999999 |
+| 7076 | សៅប៉ូឡូ | 999999 |
+| 7077 | សៅរ៍ | 999999 |
+| 7078 | សំកាត់ | 999999 |
+| 7079 | សំខាន់ | 999999 |
+| 7080 | សំខ្យា | 999999 |
+| 7081 | សំខ្យានុគ្រោះ | 999999 |
+| 7082 | សំងាត់ | 999999 |
+| 7083 | សំចត | 999999 |
+| 7084 | សំដីឈ្លានពាន | 999999 |
+| 7085 | សំដែង | 999999 |
+| 7086 | សំដោះ | 999999 |
+| 7087 | សំដៅ | 999999 |
+| 7088 | សំណង | 999999 |
+| 7089 | សំណប៉ាហាំង | 999999 |
+| 7090 | សំណភក់ | 999999 |
+| 7091 | សំណល់ | 999999 |
+| 7092 | សំណាក | 999999 |
+| 7093 | សំណាង | 999999 |
+| 7094 | សំណាងល្អ | 999999 |
+| 7095 | សំណាញ់ | 999999 |
+| 7096 | សំណឹក | 999999 |
+| 7097 | សំណូម | 999999 |
+| 7098 | សំណួរ | 999999 |
+| 7099 | សំណើ | 999999 |
+| 7100 | សំណើច | 999999 |
+| 7101 | សំណើម | 999999 |
+| 7102 | សំណោក | 999999 |
+| 7103 | សំទង់ | 999999 |
+| 7104 | សំទុះ | 999999 |
+| 7105 | សំនួន | 999999 |
+| 7106 | សំនួរ | 999999 |
+| 7107 | សំនៀង | 999999 |
+| 7108 | សំបក | 999999 |
+| 7109 | សំបកឈើ | 999999 |
+| 7110 | សំបុត្រ | 999999 |
+| 7111 | សំបុត្រទិញថ្នាំ | 999999 |
+| 7112 | សំបួរ | 999999 |
+| 7113 | សំបែង | 999999 |
+| 7114 | សំប៉ាញ | 999999 |
+| 7115 | សំពត់ | 999999 |
+| 7116 | សំពត់ខែន | 999999 |
+| 7117 | សំពាយ | 999999 |
+| 7118 | សំពោច | 999999 |
+| 7119 | សំពៅ | 999999 |
+| 7120 | សំពះ | 999999 |
+| 7121 | សំភោរ | 999999 |
+| 7122 | សំយោគ | 999999 |
+| 7123 | សំយោគសញ្ញា | 999999 |
+| 7124 | សំរាក | 999999 |
+| 7125 | សំរាប់ | 999999 |
+| 7126 | សំរាម | 999999 |
+| 7127 | សំរាល | 999999 |
+| 7128 | សំរឹទ្ធ | 999999 |
+| 7129 | សំរុត | 999999 |
+| 7130 | សំរួច | 999999 |
+| 7131 | សំរួល | 999999 |
+| 7132 | សំរេក | 999999 |
+| 7133 | សំរែក | 999999 |
+| 7134 | សំរោង | 999999 |
+| 7135 | សំលោហៈ | 999999 |
+| 7136 | សំវេគ | 999999 |
+| 7137 | សំស្ក្រឹត | 999999 |
+| 7138 | សំឡ | 999999 |
+| 7139 | សំឡីអនាម័យ | 999999 |
+| 7140 | សំឡេង | 999999 |
+| 7141 | សំអប់ | 999999 |
+| 7142 | សំអាង | 999999 |
+| 7143 | សំអាត | 999999 |
+| 7144 | ស៊កសៀត | 999999 |
+| 7145 | ស៊ិនសែ | 999999 |
+| 7146 | ស៊ីញេ | 999999 |
+| 7147 | ស៊ីដនីយ៏ | 999999 |
+| 7148 | ស៊ីដា | 999999 |
+| 7149 | ស៊ីឌី | 999999 |
+| 7150 | ស៊ីបេរី | 999999 |
+| 7151 | ស៊ីមកាត | 999999 |
+| 7152 | ស៊ីមបាវ៉េ | 999999 |
+| 7153 | ស៊ីមហ្វូនី | 999999 |
+| 7154 | ស៊ីយ៉ូន | 999999 |
+| 7155 | ស៊ីលីស្យូម | 999999 |
+| 7156 | ស៊ីវិល | 999999 |
+| 7157 | ស៊ីសង | 999999 |
+| 7158 | ស៊ីហ្គា | 999999 |
+| 7159 | ស៊ីឡាំង | 999999 |
+| 7160 | ស៊ីអាថុល | 999999 |
+| 7161 | ស៊ីអ៊ីវ | 999999 |
+| 7162 | ស៊ឺបៀ | 999999 |
+| 7163 | ស៊ុយអែត | 999999 |
+| 7164 | ស៊ុលតង់ | 999999 |
+| 7165 | ស៊ូដង់ | 999999 |
+| 7166 | ស៊ូដង់ខាងត្បូង | 999999 |
+| 7167 | ស៊ូណាមិ | 999999 |
+| 7168 | ស៊ូស៊ី | 999999 |
+| 7169 | ស៊ើប | 999999 |
+| 7170 | ស៊េប៊ី | 999999 |
+| 7171 | ស៊ែម៉ាញ៉ូម | 999999 |
+| 7172 | ស័ង្កសី | 999999 |
+| 7173 | ស័ង្គសី | 999999 |
+| 7174 | ស្កង់ដ្យូម | 999999 |
+| 7175 | ស្កង់ឌីណាវី | 999999 |
+| 7176 | ស្កប់ | 999999 |
+| 7177 | ស្ករកៅស៊ូ | 999999 |
+| 7178 | ស្ករក្រាម | 999999 |
+| 7179 | ស្កឹមស្កៃ | 999999 |
+| 7180 | ស្កុតលែនដ៍ | 999999 |
+| 7181 | ស្កុបជេ | 999999 |
+| 7182 | ស្កួយ | 999999 |
+| 7183 | ស្គម | 999999 |
+| 7184 | ស្គរ | 999999 |
+| 7185 | ស្ងាប | 999999 |
+| 7186 | ស្ងាវ | 999999 |
+| 7187 | ស្ងួត | 999999 |
+| 7188 | ស្ងៀម | 999999 |
+| 7189 | ស្ងោ | 999999 |
+| 7190 | ស្ងោរ | 999999 |
+| 7191 | ស្ងោរមាន់ង៉ាំង៉ូវ | 999999 |
+| 7192 | ស្ញប់ | 999999 |
+| 7193 | ស្ញប់ស្ញែង | 999999 |
+| 7194 | ស្ញែង | 999999 |
+| 7195 | ស្ដាប់ | 999999 |
+| 7196 | ស្ដាប់បង្គាប់ | 999999 |
+| 7197 | ស្ដាប់ឮ | 999999 |
+| 7198 | ស្ដាយ | 999999 |
+| 7199 | ស្ដើង | 999999 |
+| 7200 | ស្ដេច | 999999 |
+| 7201 | ស្ដេចចង់ | 999999 |
+| 7202 | ស្ដ្រី | 999999 |
+| 7203 | ស្តង់ | 999999 |
+| 7204 | ស្តង់ដារ | 999999 |
+| 7205 | ស្តង់ដារទ្វេ | 999999 |
+| 7206 | ស្តាលីននិយម | 999999 |
+| 7207 | ស្តាំ | 999999 |
+| 7208 | ស្តុកខុល | 999999 |
+| 7209 | ស្តុកតុន | 999999 |
+| 7210 | ស្តុតិ | 999999 |
+| 7211 | ស្តូបនីយដ្ឋាន | 999999 |
+| 7212 | ស្តេតូ | 999999 |
+| 7213 | ស្តេរ៉ូអ៊ីត | 999999 |
+| 7214 | ស្ត្រប៊េរី | 999999 |
+| 7215 | ស្ត្រីនិយម | 999999 |
+| 7216 | ស្ត្រីព្រៅ | 999999 |
+| 7217 | ស្ត្រុងចូម | 999999 |
+| 7218 | ស្ថាន | 999999 |
+| 7219 | ស្ថានកុងស៊ុល | 999999 |
+| 7220 | ស្ថានទូត | 999999 |
+| 7221 | ស្ថានបណ្ដាញ | 999999 |
+| 7222 | ស្ថានភាព | 999999 |
+| 7223 | ស្ថានីយ | 999999 |
+| 7224 | ស្ថានីយទូរទស្សន៍ | 999999 |
+| 7225 | ស្ថានីយវិទ្យុ | 999999 |
+| 7226 | ស្ថានីយអយស្ម័យយាន | 999999 |
+| 7227 | ស្ថានីយអវកាស | 999999 |
+| 7228 | ស្ថានីយ៍ប្រេងសាំង | 999999 |
+| 7229 | ស្ថាបត្យកម្ម | 999999 |
+| 7230 | ស្ថាបនា | 999999 |
+| 7231 | ស្ថាប័ន | 999999 |
+| 7232 | ស្ថិត | 999999 |
+| 7233 | ស្ថិតិវិទ្យា | 999999 |
+| 7234 | ស្ថិរ | 999999 |
+| 7235 | ស្ថិរភាព | 999999 |
+| 7236 | ស្ទន់ | 999999 |
+| 7237 | ស្ទាំង | 999999 |
+| 7238 | ស្ទីឡូ | 999999 |
+| 7239 | ស្ទឹងត្រែង | 999999 |
+| 7240 | ស្ទូច | 999999 |
+| 7241 | ស្ទូចត្រី | 999999 |
+| 7242 | ស្ទើរ | 999999 |
+| 7243 | ស្ទើរកោះ | 999999 |
+| 7244 | ស្ទើរតែ | 999999 |
+| 7245 | ស្ទៃ | 999999 |
+| 7246 | ស្ទោះ | 999999 |
+| 7247 | ស្ទះចរាចរ | 999999 |
+| 7248 | ស្នង | 999999 |
+| 7249 | ស្នងភ្នែក | 999999 |
+| 7250 | ស្នប់ | 999999 |
+| 7251 | ស្នា | 999999 |
+| 7252 | ស្នាក់ | 999999 |
+| 7253 | ស្នាច | 999999 |
+| 7254 | ស្នាដៃ | 999999 |
+| 7255 | ស្នាដៃឯក | 999999 |
+| 7256 | ស្នាថ្វី | 999999 |
+| 7257 | ស្នាន | 999999 |
+| 7258 | ស្នាប់ | 999999 |
+| 7259 | ស្នាប់ដេរ | 999999 |
+| 7260 | ស្នាប់ម្រាមដៃ | 999999 |
+| 7261 | ស្នាម | 999999 |
+| 7262 | ស្នាយុ | 999999 |
+| 7263 | ស្និទ្ធ | 999999 |
+| 7264 | ស្និទ្ធស្នាល | 999999 |
+| 7265 | ស្នូកអណ្ដើក | 999999 |
+| 7266 | ស្នូល | 999999 |
+| 7267 | ស្នើ | 999999 |
+| 7268 | ស្នើសុំ | 999999 |
+| 7269 | ស្នៀត | 999999 |
+| 7270 | ស្នេហា | 999999 |
+| 7271 | ស្នេហាជាតិ | 999999 |
+| 7272 | ស្នេហ៍ | 999999 |
+| 7273 | ស្នែង | 999999 |
+| 7274 | ស្នោ | 999999 |
+| 7275 | ស្បង់ | 999999 |
+| 7276 | ស្បូវ | 999999 |
+| 7277 | ស្បើយ | 999999 |
+| 7278 | ស្បែក | 999999 |
+| 7279 | ស្បែកចុងក្ដ | 999999 |
+| 7280 | ស្បែកជើង | 999999 |
+| 7281 | ស្បែកជើងកវែង | 999999 |
+| 7282 | ស្បែកជើងផ្ទាត់ | 999999 |
+| 7283 | ស្បែកជើងសង្រែក | 999999 |
+| 7284 | ស្បៃ | 999999 |
+| 7285 | ស្បោង | 999999 |
+| 7286 | ស្ប៉ាហ្គេតទី | 999999 |
+| 7287 | ស្ពក | 999999 |
+| 7288 | ស្ពាន | 999999 |
+| 7289 | ស្ពាន់ធ័រ | 999999 |
+| 7290 | ស្ពាយបាត្រ | 999999 |
+| 7291 | ស្ពុតនីក | 999999 |
+| 7292 | ស្ពែម៉ាតូសូអ៊ីដ | 999999 |
+| 7293 | ស្ពៃ | 999999 |
+| 7294 | ស្ពៃក្ដោប | 999999 |
+| 7295 | ស្ពៃក្រញាញ់ | 999999 |
+| 7296 | ស្ពៃស | 999999 |
+| 7297 | ស្មង | 999999 |
+| 7298 | ស្មាតហ្វូន | 999999 |
+| 7299 | ស្មារតី | 999999 |
+| 7300 | ស្មារតីលះបង់ | 999999 |
+| 7301 | ស្មិត | 999999 |
+| 7302 | ស្មូន | 999999 |
+| 7303 | ស្មូនឆ្នាំង | 999999 |
+| 7304 | ស្មូម | 999999 |
+| 7305 | ស្មើ | 999999 |
+| 7306 | ស្មៀន | 999999 |
+| 7307 | ស្មេរ | 999999 |
+| 7308 | ស្មែ | 999999 |
+| 7309 | ស្មោះ | 999999 |
+| 7310 | ស្មៅ | 999999 |
+| 7311 | ស្មៅស្ងួត | 999999 |
+| 7312 | ស្ម័គ្រ | 999999 |
+| 7313 | ស្ម័គ្រចិត្ត | 999999 |
+| 7314 | ស្យង់ | 999999 |
+| 7315 | ស្យាម | 999999 |
+| 7316 | ស្រក | 999999 |
+| 7317 | ស្រករ | 999999 |
+| 7318 | ស្រកា | 999999 |
+| 7319 | ស្រកានាគ | 999999 |
+| 7320 | ស្រងែ | 999999 |
+| 7321 | ស្រណុក | 999999 |
+| 7322 | ស្រណោះ | 999999 |
+| 7323 | ស្រទប | 999999 |
+| 7324 | ស្រទំ | 999999 |
+| 7325 | ស្រន់ | 999999 |
+| 7326 | ស្របក់ | 999999 |
+| 7327 | ស្របច្បាប់ | 999999 |
+| 7328 | ស្រពោន | 999999 |
+| 7329 | ស្រមុក | 999999 |
+| 7330 | ស្រមៃ | 999999 |
+| 7331 | ស្រមោច | 999999 |
+| 7332 | ស្រមោល | 999999 |
+| 7333 | ស្រលាញ់ | 999999 |
+| 7334 | ស្រវា | 999999 |
+| 7335 | ស្រវាស្រទេញ | 999999 |
+| 7336 | ស្រវឹង | 999999 |
+| 7337 | ស្រស់ស្រាយ | 999999 |
+| 7338 | ស្រឡទែន | 999999 |
+| 7339 | ស្រឡប់ | 999999 |
+| 7340 | ស្រឡាញ់ | 999999 |
+| 7341 | ស្រឡៃ | 999999 |
+| 7342 | ស្រឡៅ | 999999 |
+| 7343 | ស្រាក្រឡុក | 999999 |
+| 7344 | ស្រាត | 999999 |
+| 7345 | ស្រាទឹកត្នោត | 999999 |
+| 7346 | ស្រាទំពាំងបាយជូរ | 999999 |
+| 7347 | ស្រាប៊ីយែរ | 999999 |
+| 7348 | ស្រាប់តែ | 999999 |
+| 7349 | ស្រាពណ៍ | 999999 |
+| 7350 | ស្រាយ | 999999 |
+| 7351 | ស្រារ៉ូម | 999999 |
+| 7352 | ស្រាវ | 999999 |
+| 7353 | ស្រាវជ្រាវ | 999999 |
+| 7354 | ស្រាស | 999999 |
+| 7355 | ស្រីខូច | 999999 |
+| 7356 | ស្រីញី | 999999 |
+| 7357 | ស្រីមេផ្ទះ | 999999 |
+| 7358 | ស្រីលង្កា | 999999 |
+| 7359 | ស្រីស្នំ | 999999 |
+| 7360 | ស្រឹង្គ | 999999 |
+| 7361 | ស្រុកកំពង់ស្វាយ | 999999 |
+| 7362 | ស្រុកខ្មែរ | 999999 |
+| 7363 | ស្រុកឃ្លាំង | 999999 |
+| 7364 | ស្រុកទេស | 999999 |
+| 7365 | ស្រុកវើនសៃ | 999999 |
+| 7366 | ស្រូវ | 999999 |
+| 7367 | ស្រើប | 999999 |
+| 7368 | ស្រេកទឹក | 999999 |
+| 7369 | ស្រេង | 999999 |
+| 7370 | ស្រេច | 999999 |
+| 7371 | ស្រែ | 999999 |
+| 7372 | ស្រែង | 999999 |
+| 7373 | ស្រោច | 999999 |
+| 7374 | ស្រោតា | 999999 |
+| 7375 | ស្រោប | 999999 |
+| 7376 | ស្រោម | 999999 |
+| 7377 | ស្រោមក្ដ | 999999 |
+| 7378 | ស្រោមជើង | 999999 |
+| 7379 | ស្រោមដាវ | 999999 |
+| 7380 | ស្រោមដៃ | 999999 |
+| 7381 | ស្រោមសំបុត្រ | 999999 |
+| 7382 | ស្រោមអនាម័យ | 999999 |
+| 7383 | ស្រះ | 999999 |
+| 7384 | ស្រៈ | 999999 |
+| 7385 | ស្រៈនិស្ស័យ | 999999 |
+| 7386 | ស្រៈផ្សំ | 999999 |
+| 7387 | ស្រៈពេញតួ | 999999 |
+| 7388 | ស្លាក | 999999 |
+| 7389 | ស្លាកលេខ | 999999 |
+| 7390 | ស្លាកសញ្ញាចរាចរ | 999999 |
+| 7391 | ស្លាកសញ្ញាចរាចរណ៍ | 999999 |
+| 7392 | ស្លាកស្នាម | 999999 |
+| 7393 | ស្លាជីប | 999999 |
+| 7394 | ស្លាថ្មាត់ | 999999 |
+| 7395 | ស្លាប | 999999 |
+| 7396 | ស្លាបប៉ាកកា | 999999 |
+| 7397 | ស្លាបប៉ាកកាបូម | 999999 |
+| 7398 | ស្លាបព្រា | 999999 |
+| 7399 | ស្លាំង | 999999 |
+| 7400 | ស្លឹកគ្រៃ | 999999 |
+| 7401 | ស្លឹកឈើ | 999999 |
+| 7402 | ស្លឹកតែ | 999999 |
+| 7403 | ស្លឹង | 999999 |
+| 7404 | ស្លូត | 999999 |
+| 7405 | ស្លូវេនី | 999999 |
+| 7406 | ស្លូវ៉ាគី | 999999 |
+| 7407 | ស្លៀក | 999999 |
+| 7408 | ស្លៀកពាក់ | 999999 |
+| 7409 | ស្លេក | 999999 |
+| 7410 | ស្លេកស្លាំង | 999999 |
+| 7411 | ស្លេស្ម | 999999 |
+| 7412 | ស្លែ | 999999 |
+| 7413 | ស្លែង | 999999 |
+| 7414 | ស្លោក | 999999 |
+| 7415 | ស្វទេស | 999999 |
+| 7416 | ស្វទេសក្តី | 999999 |
+| 7417 | ស្វរៈ | 999999 |
+| 7418 | ស្វស្តិក | 999999 |
+| 7419 | ស្វស្តិកៈ | 999999 |
+| 7420 | ស្វា | 999999 |
+| 7421 | ស្វាគមន៍ | 999999 |
+| 7422 | ស្វាង | 999999 |
+| 7423 | ស្វាន | 999999 |
+| 7424 | ស្វាមី | 999999 |
+| 7425 | ស្វាយ | 999999 |
+| 7426 | ស្វាយចន្ទី | 999999 |
+| 7427 | ស្វាយរៀង | 999999 |
+| 7428 | ស្វាយអ៊ុលត្រា | 999999 |
+| 7429 | ស្វាស | 999999 |
+| 7430 | ស្វាស៊ីឡង់ | 999999 |
+| 7431 | ស្វាហៈ | 999999 |
+| 7432 | ស្វិត | 999999 |
+| 7433 | ស្វីស | 999999 |
+| 7434 | ស្វែង | 999999 |
+| 7435 | ស្វែងយល់ | 999999 |
+| 7436 | ស្វែងរក | 999999 |
+| 7437 | ស្វោយ | 999999 |
+| 7438 | ស្វោយរាជ្យ | 999999 |
+| 7439 | ស្វ័យ | 999999 |
+| 7440 | ស្វ័យប្រវត្ត | 999999 |
+| 7441 | ស្វ័យប្រវត្តិកម្ម | 999999 |
+| 7442 | ស្វ័យសត្យ | 999999 |
+| 7443 | ស្អិត | 999999 |
+| 7444 | ស្អី | 999999 |
+| 7445 | ស្អុយ | 999999 |
+| 7446 | ស្អែក | 999999 |
+| 7447 | ហង្ស | 999999 |
+| 7448 | ហត្ថ | 999999 |
+| 7449 | ហត្ថលេខា | 999999 |
+| 7450 | ហនុមាន | 999999 |
+| 7451 | ហយពល | 999999 |
+| 7452 | ហយៈ | 999999 |
+| 7453 | ហរិត | 999999 |
+| 7454 | ហសាភិប្រាយ | 999999 |
+| 7455 | ហស្ត | 999999 |
+| 7456 | ហហ្មុក | 999999 |
+| 7457 | ហឫទ័យ | 999999 |
+| 7458 | ហា | 999999 |
+| 7459 | ហាក់ | 999999 |
+| 7460 | ហាក់ដូចជា | 999999 |
+| 7461 | ហាង | 999999 |
+| 7462 | ហាងកាត់សក់ | 999999 |
+| 7463 | ហាងកាហ្វេ | 999999 |
+| 7464 | ហាងជំនួញ | 999999 |
+| 7465 | ហាងតែ | 999999 |
+| 7466 | ហាងទំនិញ | 999999 |
+| 7467 | ហាងបាយ | 999999 |
+| 7468 | ហាងលក់ថ្នាំ | 999999 |
+| 7469 | ហាងសៀវភៅ | 999999 |
+| 7470 | ហាជ្ជី | 999999 |
+| 7471 | ហាណូយ | 999999 |
+| 7472 | ហាត់ | 999999 |
+| 7473 | ហាត់ប្រាណ | 999999 |
+| 7474 | ហាន | 999999 |
+| 7475 | ហានិយភ័យ | 999999 |
+| 7476 | ហានុកា | 999999 |
+| 7477 | ហាប | 999999 |
+| 7478 | ហាម | 999999 |
+| 7479 | ហាមឃាត់ | 999999 |
+| 7480 | ហាមជក់បារី | 999999 |
+| 7481 | ហាយនៈ | 999999 |
+| 7482 | ហារ | 999999 |
+| 7483 | ហារ៉ាម | 999999 |
+| 7484 | ហាល | 999999 |
+| 7485 | ហាវ៉ាណា | 999999 |
+| 7486 | ហាវ៉ៃ | 999999 |
+| 7487 | ហាស | 999999 |
+| 7488 | ហាសវត្ថុ | 999999 |
+| 7489 | ហាសិប | 999999 |
+| 7490 | ហាឡាល | 999999 |
+| 7491 | ហាំប៊ឺហ្គឺ | 999999 |
+| 7492 | ហិកតា | 999999 |
+| 7493 | ហិង្សា | 999999 |
+| 7494 | ហិណ្ឌី | 999999 |
+| 7495 | ហិតប្រណី | 999999 |
+| 7496 | ហិន | 999999 |
+| 7497 | ហិប | 999999 |
+| 7498 | ហិបប្រាក់ | 999999 |
+| 7499 | ហិមៈ | 999999 |
+| 7500 | ហិរញ្ញ | 999999 |
+| 7501 | ហិរញ្ញវត្ថុ | 999999 |
+| 7502 | ហិរណ្យ | 999999 |
+| 7503 | ហិរិ | 999999 |
+| 7504 | ហុកកៀន | 999999 |
+| 7505 | ហុកសិប | 999999 |
+| 7506 | ហុង | 999999 |
+| 7507 | ហុងកុង | 999999 |
+| 7508 | ហុងគ្រី | 999999 |
+| 7509 | ហុងឌូរ៉ាស | 999999 |
+| 7510 | ហុច | 999999 |
+| 7511 | ហូជីមិញ | 999999 |
+| 7512 | ហូណូលូលូ | 999999 |
+| 7513 | ហូតែល | 999999 |
+| 7514 | ហូបបាយ | 999999 |
+| 7515 | ហូល | 999999 |
+| 7516 | ហូឡង់ | 999999 |
+| 7517 | ហួណា | 999999 |
+| 7518 | ហើប | 999999 |
+| 7519 | ហើម | 999999 |
+| 7520 | ហើយ | 999999 |
+| 7521 | ហើរ | 999999 |
+| 7522 | ហៀរ | 999999 |
+| 7523 | ហេង | 999999 |
+| 7524 | ហេតុ | 999999 |
+| 7525 | ហេតុការណ៍ | 999999 |
+| 7526 | ហេតុផល | 999999 |
+| 7527 | ហេតុអី | 999999 |
+| 7528 | ហេតុអ្វី | 999999 |
+| 7529 | ហេព្រើរ | 999999 |
+| 7530 | ហេមន្ត | 999999 |
+| 7531 | ហេវ | 999999 |
+| 7532 | ហែ | 999999 |
+| 7533 | ហែក | 999999 |
+| 7534 | ហែង | 999999 |
+| 7535 | ហែល | 999999 |
+| 7536 | ហែលទឹក | 999999 |
+| 7537 | ហែលស៊ិនគី | 999999 |
+| 7538 | ហៃទី | 999999 |
+| 7539 | ហោ | 999999 |
+| 7540 | ហោច | 999999 |
+| 7541 | ហោតិល | 999999 |
+| 7542 | ហោប៉ៅ | 999999 |
+| 7543 | ហោរា | 999999 |
+| 7544 | ហោរាសាស្ត្រ | 999999 |
+| 7545 | ហោះ | 999999 |
+| 7546 | ហោះហើរ | 999999 |
+| 7547 | ហៅ | 999999 |
+| 7548 | ហ៊ីត្លែរ | 999999 |
+| 7549 | ហ៊ុម | 999999 |
+| 7550 | ហ៊្វីជី | 999999 |
+| 7551 | ហ៊្វុនស៊ិនប៉ិច | 999999 |
+| 7552 | ហ៊្សកដានី | 999999 |
+| 7553 | ហ័វ | 999999 |
+| 7554 | ហ្គាណា | 999999 |
+| 7555 | ហ្គាបុង | 999999 |
+| 7556 | ហ្គាស | 999999 |
+| 7557 | ហ្គាស្សា | 999999 |
+| 7558 | ហ្គាំ | 999999 |
+| 7559 | ហ្គីណេ | 999999 |
+| 7560 | ហ្គីណេអេក្វាទ័រ | 999999 |
+| 7561 | ហ្គីតា | 999999 |
+| 7562 | ហ្គីយ៉ាន | 999999 |
+| 7563 | ហ្គូហ្គល | 999999 |
+| 7564 | ហ្គេម | 999999 |
+| 7565 | ហ្គេមវីដេអូ | 999999 |
+| 7566 | ហ្គេយ៍ | 999999 |
+| 7567 | ហ្គំប៊ី | 999999 |
+| 7568 | ហ្គ្រិនលែនដ៍ | 999999 |
+| 7569 | ហ្នាំង | 999999 |
+| 7570 | ហ្នឹង | 999999 |
+| 7571 | ហ្មង | 999999 |
+| 7572 | ហ្មដំរី | 999999 |
+| 7573 | ហ្មត់ | 999999 |
+| 7574 | ហ្មឺន | 999999 |
+| 7575 | ហ្លាក់ | 999999 |
+| 7576 | ហ្លាក់ឋាន | 999999 |
+| 7577 | ហ្លួង | 999999 |
+| 7578 | ហ្លួងព្រះបាង | 999999 |
+| 7579 | ហ្ល័កឋាន | 999999 |
+| 7580 | ហ្វាម៉ាស៊ី | 999999 |
+| 7581 | ហ្វារ | 999999 |
+| 7582 | ហ្វាស៊ីស | 999999 |
+| 7583 | ហ្វាំងឡង់ | 999999 |
+| 7584 | ហ្វីត | 999999 |
+| 7585 | ហ្វីល | 999999 |
+| 7586 | ហ្វីលីពីន | 999999 |
+| 7587 | ហ្វីលីព្ពីន | 999999 |
+| 7588 | ហ្វឹក | 999999 |
+| 7589 | ហ្វឹកហាត់ | 999999 |
+| 7590 | ហ្វឹកហ្វឺន | 999999 |
+| 7591 | ហ្វូង | 999999 |
+| 7592 | ហ្វូស្វ័រ | 999999 |
+| 7593 | ហ្វើ | 999999 |
+| 7594 | ហ្វឿងហ្វា | 999999 |
+| 7595 | ហ្វេ | 999999 |
+| 7596 | ហ្វេន | 999999 |
+| 7597 | ហ្វេសប៊ុក | 999999 |
+| 7598 | ហ្វៃហ្វា | 999999 |
+| 7599 | ហ្វ្រង្ក | 999999 |
+| 7600 | ហ្វ្រាំង | 999999 |
+| 7601 | ហ្វ្រូម៉ាហ្ស | 999999 |
+| 7602 | ហ្វ្រែហ្ស៍ | 999999 |
+| 7603 | ហ្វ្រ័ង | 999999 |
+| 7604 | ហ្សកហ្ស៊ី | 999999 |
+| 7605 | ហ្សាម៉ាអ៊ីក | 999999 |
+| 7606 | ហ្សីរ៉ាហ្វ | 999999 |
+| 7607 | ហ្សេរុយសាឡឹម | 999999 |
+| 7608 | ហ្សែន | 999999 |
+| 7609 | ហ្សំប៊ី | 999999 |
+| 7610 | ឡក | 999999 |
+| 7611 | ឡង់ | 999999 |
+| 7612 | ឡង់តាន | 999999 |
+| 7613 | ឡដុតនំប៉័ង | 999999 |
+| 7614 | ឡត | 999999 |
+| 7615 | ឡប់ | 999999 |
+| 7616 | ឡប់ឡែ | 999999 |
+| 7617 | ឡាក | 999999 |
+| 7618 | ឡាក់តូស | 999999 |
+| 7619 | ឡាចៅ | 999999 |
+| 7620 | ឡាញ់ | 999999 |
+| 7621 | ឡាតាំង | 999999 |
+| 7622 | ឡាតាំងនីយកម្ម | 999999 |
+| 7623 | ឡាតាំងយានកម្ម | 999999 |
+| 7624 | ឡាន | 999999 |
+| 7625 | ឡានក្រុង | 999999 |
+| 7626 | ឡានឈ្នួល | 999999 |
+| 7627 | ឡានដឹកទំនិញ | 999999 |
+| 7628 | ឡានទំនិញ | 999999 |
+| 7629 | ឡានទ្រុង | 999999 |
+| 7630 | ឡានធំ | 999999 |
+| 7631 | ឡាប | 999999 |
+| 7632 | ឡាប៉ាស | 999999 |
+| 7633 | ឡាប៊ីយែរ | 999999 |
+| 7634 | ឡាប់យេរ | 999999 |
+| 7635 | ឡាប់សង | 999999 |
+| 7636 | ឡាម | 999999 |
+| 7637 | ឡាយ | 999999 |
+| 7638 | ឡាយឡុង | 999999 |
+| 7639 | ឡាវ | 999999 |
+| 7640 | ឡាវេនឌឺ | 999999 |
+| 7641 | ឡាំ | 999999 |
+| 7642 | ឡុកឡាក់ | 999999 |
+| 7643 | ឡុងដ៍ | 999999 |
+| 7644 | ឡុងបុត | 999999 |
+| 7645 | ឡុងបុតយន្ត | 999999 |
+| 7646 | ឡុងប៊ិច | 999999 |
+| 7647 | ឡូរី | 999999 |
+| 7648 | ឡូវែល | 999999 |
+| 7649 | ឡូសអេនជឺលេស | 999999 |
+| 7650 | ឡូឡា | 999999 |
+| 7651 | ឡើង | 999999 |
+| 7652 | ឡើងវិញ | 999999 |
+| 7653 | ឡើយ | 999999 |
+| 7654 | ឡេតូនី | 999999 |
+| 7655 | ឡេវ | 999999 |
+| 7656 | ឡេវឡៃ | 999999 |
+| 7657 | ឡេសស្បៀន | 999999 |
+| 7658 | ឡេសូតូ | 999999 |
+| 7659 | ឡែក | 999999 |
+| 7660 | ឡោម | 999999 |
+| 7661 | ឡោមព័ទ្ធ | 999999 |
+| 7662 | អ- | 999999 |
+| 7663 | អ-សារ | 999999 |
+| 7664 | អ.ស.ប. | 999999 |
+| 7665 | អកម្ម | 999999 |
+| 7666 | អកម្មភាព | 999999 |
+| 7667 | អកុសល | 999999 |
+| 7668 | អកុសលមូល | 999999 |
+| 7669 | អក្ខរកម្ម | 999999 |
+| 7670 | អក្ខរក្រម | 999999 |
+| 7671 | អក្ខរា | 999999 |
+| 7672 | អក្ខរាវិរុទ្ធ | 999999 |
+| 7673 | អក្ខរៈ | 999999 |
+| 7674 | អក្ខិ | 999999 |
+| 7675 | អក្ខោសាន | 999999 |
+| 7676 | អក្សរ | 999999 |
+| 7677 | អក្សរក្រម | 999999 |
+| 7678 | អក្សរខម | 999999 |
+| 7679 | អក្សរខ្មែរ | 999999 |
+| 7680 | អក្សរជ្រៀង | 999999 |
+| 7681 | អក្សរឈរ | 999999 |
+| 7682 | អក្សរត្រង់ | 999999 |
+| 7683 | អក្សរធំ | 999999 |
+| 7684 | អក្សរផ្ចង់ | 999999 |
+| 7685 | អក្សរមូល | 999999 |
+| 7686 | អក្សរសព្ទ | 999999 |
+| 7687 | អក្សរសាស្ត្រ | 999999 |
+| 7688 | អគតិ | 999999 |
+| 7689 | អគារ | 999999 |
+| 7690 | អគ័រដេអុង | 999999 |
+| 7691 | អគ្គ | 999999 |
+| 7692 | អគ្គជៈ | 999999 |
+| 7693 | អគ្គនាយក | 999999 |
+| 7694 | អគ្គមេបញ្ជាការ | 999999 |
+| 7695 | អគ្គលេខាធិការ | 999999 |
+| 7696 | អគ្គិភ័យ | 999999 |
+| 7697 | អគ្គិសនី | 999999 |
+| 7698 | អគ្គីស | 999999 |
+| 7699 | អគ្និ | 999999 |
+| 7700 | អគ្និមណី | 999999 |
+| 7701 | អគ្យសនី | 999999 |
+| 7702 | អឃោសៈ | 999999 |
+| 7703 | អង់ការ៉ា | 999999 |
+| 7704 | អង់គ្លេស | 999999 |
+| 7705 | អង់ដូរ៉ា | 999999 |
+| 7706 | អង់តាទិក | 999999 |
+| 7707 | អង់តាល់ពី | 999999 |
+| 7708 | អង់តែន | 999999 |
+| 7709 | អង់ត្រាក់ | 999999 |
+| 7710 | អង់ត្រូពី | 999999 |
+| 7711 | អង់ទីម៉ាន់ | 999999 |
+| 7712 | អង់ទីហ្សែន | 999999 |
+| 7713 | អង់ស៊ីម | 999999 |
+| 7714 | អង់ស្ត្រុម | 999999 |
+| 7715 | អង់ហ្គោឡា | 999999 |
+| 7716 | អង្ក | 999999 |
+| 7717 | អង្កត់ | 999999 |
+| 7718 | អង្កត់ផ្ចិត | 999999 |
+| 7719 | អង្កន់ | 999999 |
+| 7720 | អង្ករ | 999999 |
+| 7721 | អង្កាញ់ | 999999 |
+| 7722 | អង្កាម | 999999 |
+| 7723 | អង្កាល | 999999 |
+| 7724 | អង្កាល់ណា | 999999 |
+| 7725 | អង្កេត | 999999 |
+| 7726 | អង្គ | 999999 |
+| 7727 | អង្គការ | 999999 |
+| 7728 | អង្គការលើ | 999999 |
+| 7729 | អង្គការសហប្រជាជាតិ | 999999 |
+| 7730 | អង្គការសុខភាពពិភពលោក | 999999 |
+| 7731 | អង្គកំណើត | 999999 |
+| 7732 | អង្គញាណ | 999999 |
+| 7733 | អង្គញ់ | 999999 |
+| 7734 | អង្គធាតុ | 999999 |
+| 7735 | អង្គធាតុកន្លះចម្លង | 999999 |
+| 7736 | អង្គរ | 999999 |
+| 7737 | អង្គរក្ស | 999999 |
+| 7738 | អង្គរធំ | 999999 |
+| 7739 | អង្គរវត្ត | 999999 |
+| 7740 | អង្គសេចក្តី | 999999 |
+| 7741 | អង្គាដី | 999999 |
+| 7742 | អង្គារ | 999999 |
+| 7743 | អង្គុយ | 999999 |
+| 7744 | អង្គុលី | 999999 |
+| 7745 | អង្គុលីលេខ | 999999 |
+| 7746 | អង្គែ | 999999 |
+| 7747 | អង្រន់ | 999999 |
+| 7748 | អង្រឹង | 999999 |
+| 7749 | អង្រូស | 999999 |
+| 7750 | អង្រែ | 999999 |
+| 7751 | អង្រែដែក | 999999 |
+| 7752 | អង្វរ | 999999 |
+| 7753 | អង្វែង | 999999 |
+| 7754 | អង្សា | 999999 |
+| 7755 | អង្អែល | 999999 |
+| 7756 | អចលនវត្ថុ | 999999 |
+| 7757 | អច្ឆរា | 999999 |
+| 7758 | អញ្ចឹង | 999999 |
+| 7759 | អញ្ចុះ | 999999 |
+| 7760 | អញ្ចេះ | 999999 |
+| 7761 | អញ្ជើញ | 999999 |
+| 7762 | អញ្ជើញពិសាឲ្យបានឆ្ងាញ់ | 999999 |
+| 7763 | អញ្ជ័ន | 999999 |
+| 7764 | អញ្ញត្រ | 999999 |
+| 7765 | អដវី | 999999 |
+| 7766 | អដ្ឋករ | 999999 |
+| 7767 | អដ្ឋកោន | 999999 |
+| 7768 | អដ្ឋបាន | 999999 |
+| 7769 | អដ្ឋិ | 999999 |
+| 7770 | អដ្ឋិចម្មសត្វ | 999999 |
+| 7771 | អឌ្ឍ | 999999 |
+| 7772 | អឌ្ឍគោល | 999999 |
+| 7773 | អឌ្ឍចន្ទ | 999999 |
+| 7774 | អណ្ដាត | 999999 |
+| 7775 | អណ្ដូង | 999999 |
+| 7776 | អណ្ដូងរ៉ែ | 999999 |
+| 7777 | អណ្ដើក | 999999 |
+| 7778 | អណ្ដើរ | 999999 |
+| 7779 | អណ្ដែត | 999999 |
+| 7780 | អណ្ឌៈ | 999999 |
+| 7781 | អណ្ណាម | 999999 |
+| 7782 | អណ្តូង | 999999 |
+| 7783 | អតិថិ | 999999 |
+| 7784 | អតិថិជន | 999999 |
+| 7785 | អតិផរណា | 999999 |
+| 7786 | អតិសុខុម | 999999 |
+| 7787 | អតិសុខុមកាយ | 999999 |
+| 7788 | អតិសុខុមទស្សន៍ | 999999 |
+| 7789 | អតិសុខុមប្រាណ | 999999 |
+| 7790 | អតីត | 999999 |
+| 7791 | អតីតកាល | 999999 |
+| 7792 | អត់ទេ | 999999 |
+| 7793 | អត់ពូជ | 999999 |
+| 7794 | អត់អី | 999999 |
+| 7795 | អត់អ្វីទេ | 999999 |
+| 7796 | អត្តឃាត | 999999 |
+| 7797 | អត្តចរិត | 999999 |
+| 7798 | អត្តពលកម្ម | 999999 |
+| 7799 | អត្តពលិក | 999999 |
+| 7800 | អត្តាធិបតី | 999999 |
+| 7801 | អត្តាធិបតេយ្យ | 999999 |
+| 7802 | អត្ថន័យ | 999999 |
+| 7803 | អត្ថបទ | 999999 |
+| 7804 | អត្ថប្រយោជន៍ | 999999 |
+| 7805 | អត្ថរស | 999999 |
+| 7806 | អត្ថិភាព | 999999 |
+| 7807 | អត្រា | 999999 |
+| 7808 | អថេរ | 999999 |
+| 7809 | អទេវនិយម | 999999 |
+| 7810 | អទ្ធាន | 999999 |
+| 7811 | អធន | 999999 |
+| 7812 | អធិក | 999999 |
+| 7813 | អធិការ | 999999 |
+| 7814 | អធិការបតី | 999999 |
+| 7815 | អធិក្រម | 999999 |
+| 7816 | អធិក្រឹតិ | 999999 |
+| 7817 | អធិដ្ឋាន | 999999 |
+| 7818 | អធិបតី | 999999 |
+| 7819 | អធិបតេយ្យ | 999999 |
+| 7820 | អធិរាជ | 999999 |
+| 7821 | អធិរាជិនី | 999999 |
+| 7822 | អធ្រាត្រ | 999999 |
+| 7823 | អនតារីយ៉ូ | 999999 |
+| 7824 | អនត្តា | 999999 |
+| 7825 | អនត្ថ | 999999 |
+| 7826 | អនត្ថការ | 999999 |
+| 7827 | អនន្ត | 999999 |
+| 7828 | អនន្តភាព | 999999 |
+| 7829 | អនឡាញ | 999999 |
+| 7830 | អនាគត | 999999 |
+| 7831 | អនាគតកាល | 999999 |
+| 7832 | អនាថា | 999999 |
+| 7833 | អនាធិបតេយ្យ | 999999 |
+| 7834 | អនាម័យ | 999999 |
+| 7835 | អនាម័យដ្ឋាន | 999999 |
+| 7836 | អនិច្ច | 999999 |
+| 7837 | អនិច្ចកម្ម | 999999 |
+| 7838 | អនិច្ចធម្ម | 999999 |
+| 7839 | អនិច្ចា | 999999 |
+| 7840 | អនិទ្រា | 999999 |
+| 7841 | អនុកលា | 999999 |
+| 7842 | អនុក្រម | 999999 |
+| 7843 | អនុក្រឹត្យ | 999999 |
+| 7844 | អនុគមន៍ | 999999 |
+| 7845 | អនុគ្រោះ | 999999 |
+| 7846 | អនុញ្ញាត | 999999 |
+| 7847 | អនុត្តរ | 999999 |
+| 7848 | អនុត្តរភាព | 999999 |
+| 7849 | អនុបណ្ឌិត | 999999 |
+| 7850 | អនុប្រធាន | 999999 |
+| 7851 | អនុប្រធានាធិបតី | 999999 |
+| 7852 | អនុព័ន្ធ | 999999 |
+| 7853 | អនុម័ត | 999999 |
+| 7854 | អនុរក្ស | 999999 |
+| 7855 | អនុវត្ត | 999999 |
+| 7856 | អនុវត្តន៍ | 999999 |
+| 7857 | អនុសញ្ញា | 999999 |
+| 7858 | អនុសាស | 999999 |
+| 7859 | អនុសោក | 999999 |
+| 7860 | អនុស្វារ | 999999 |
+| 7861 | អនុស្សរណៈ | 999999 |
+| 7862 | អនុស្សាវរីយ | 999999 |
+| 7863 | អនោម | 999999 |
+| 7864 | អន្ត | 999999 |
+| 7865 | អន្តរ | 999999 |
+| 7866 | អន្តរជាតិ | 999999 |
+| 7867 | អន្តរវាសក | 999999 |
+| 7868 | អន្តរាគមន៍ | 999999 |
+| 7869 | អន្តរាយ | 999999 |
+| 7870 | អន្តរៈបណ្ដាញ | 999999 |
+| 7871 | អន្តោ | 999999 |
+| 7872 | អន្តោប្រវេសន៍ | 999999 |
+| 7873 | អន្តោប្រវេសន្ត | 999999 |
+| 7874 | អន្តៈ | 999999 |
+| 7875 | អន្ទង់ | 999999 |
+| 7876 | អន្ទាក់ | 999999 |
+| 7877 | អន្ធ | 999999 |
+| 7878 | អន្ធការ | 999999 |
+| 7879 | អន្លក់ | 999999 |
+| 7880 | អន្លង់ | 999999 |
+| 7881 | អន្លើ | 999999 |
+| 7882 | អន្វេស | 999999 |
+| 7883 | អន្សម | 999999 |
+| 7884 | អន្សមចេក | 999999 |
+| 7885 | អន្សមជ្រូក | 999999 |
+| 7886 | អបនីត | 999999 |
+| 7887 | អបាយមុខ | 999999 |
+| 7888 | អប់រំ | 999999 |
+| 7889 | អប្បិយ | 999999 |
+| 7890 | អប្បិយជំនឿ | 999999 |
+| 7891 | អប្សរ | 999999 |
+| 7892 | អប្សរា | 999999 |
+| 7893 | អផាសុក | 999999 |
+| 7894 | អផ្សុក | 999999 |
+| 7895 | អពយព | 999999 |
+| 7896 | អព្ភន្តរ | 999999 |
+| 7897 | អព្ភន្តរសញ្ញា | 999999 |
+| 7898 | អព្យយ | 999999 |
+| 7899 | អព្យយសព្ទ | 999999 |
+| 7900 | អព្យយៈ | 999999 |
+| 7901 | អភិធម្ម | 999999 |
+| 7902 | អភិបាល | 999999 |
+| 7903 | អភិបូជា | 999999 |
+| 7904 | អភិមហាអំណាច | 999999 |
+| 7905 | អភិមាន | 999999 |
+| 7906 | អភិវឌ្ឍ | 999999 |
+| 7907 | អភិវឌ្ឍន៍ | 999999 |
+| 7908 | អភិសេក | 999999 |
+| 7909 | អភ័យ | 999999 |
+| 7910 | អម្ចាស់ | 999999 |
+| 7911 | អម្បាយ | 999999 |
+| 7912 | អម្បូរ | 999999 |
+| 7913 | អម្បូរភាសា | 999999 |
+| 7914 | អម្ពា | 999999 |
+| 7915 | អម្ពិល | 999999 |
+| 7916 | អម្ភ័ស | 999999 |
+| 7917 | អម្រស់ | 999999 |
+| 7918 | អយ | 999999 |
+| 7919 | អយបថ | 999999 |
+| 7920 | អយរថអគ្គិសនី | 999999 |
+| 7921 | អយស្ម័យ | 999999 |
+| 7922 | អយស្ម័យយាន | 999999 |
+| 7923 | អយុត្តិធម៌ | 999999 |
+| 7924 | អយោ | 999999 |
+| 7925 | អយោធ | 999999 |
+| 7926 | អយ្យ | 999999 |
+| 7927 | អយ្យកា | 999999 |
+| 7928 | អយ្យការ | 999999 |
+| 7929 | អយ្យការសឹក | 999999 |
+| 7930 | អយ្យកោ | 999999 |
+| 7931 | អរគុណ | 999999 |
+| 7932 | អរប៊ីតាល់ | 999999 |
+| 7933 | អរម៉ូន | 999999 |
+| 7934 | អរិយ | 999999 |
+| 7935 | អរិយធម៌ | 999999 |
+| 7936 | អរិយសច្ចបួន | 999999 |
+| 7937 | អរុណ | 999999 |
+| 7938 | អរុណសុវត្ថិ | 999999 |
+| 7939 | អរុណសួស្តី | 999999 |
+| 7940 | អរូបធាតុ | 999999 |
+| 7941 | អល់ឡោះ | 999999 |
+| 7942 | អល់អែក | 999999 |
+| 7943 | អល្លោ | 999999 |
+| 7944 | អវកាស | 999999 |
+| 7945 | អវកាសយានិក | 999999 |
+| 7946 | អវសាន | 999999 |
+| 7947 | អវិជ្ជមាន | 999999 |
+| 7948 | អវិរុទ្ធ | 999999 |
+| 7949 | អវីចី | 999999 |
+| 7950 | អសង្ខេយ្យ | 999999 |
+| 7951 | អសង្ហារិម | 999999 |
+| 7952 | អសង្ហារិមទ្រព្យ | 999999 |
+| 7953 | អសង្ហារិមៈ | 999999 |
+| 7954 | អសនី | 999999 |
+| 7955 | អសនីបថ | 999999 |
+| 7956 | អសន្យាណូ | 999999 |
+| 7957 | អសន្យាណូវិទ្យា | 999999 |
+| 7958 | អសន្យាណូសារ | 999999 |
+| 7959 | អសាធារណ | 999999 |
+| 7960 | អសាធារណនាម | 999999 |
+| 7961 | អសាធារណៈ | 999999 |
+| 7962 | អសុរ | 999999 |
+| 7963 | អសុរា | 999999 |
+| 7964 | អសុរោះ | 999999 |
+| 7965 | អសេរិនី | 999999 |
+| 7966 | អសេរី | 999999 |
+| 7967 | អសំហារិមៈ | 999999 |
+| 7968 | អស់កម្លាំង | 999999 |
+| 7969 | អស់កំលាំង | 999999 |
+| 7970 | អស្ចារ្យ | 999999 |
+| 7971 | អស្តង្គត | 999999 |
+| 7972 | អស្តា | 999999 |
+| 7973 | អស្វ | 999999 |
+| 7974 | អស្វឫទ្ឋិ | 999999 |
+| 7975 | អស្វឫទ្ធិ | 999999 |
+| 7976 | អស្វិន | 999999 |
+| 7977 | អស្សាភរណ៍ | 999999 |
+| 7978 | អស្សុ | 999999 |
+| 7979 | អស្សុជ | 999999 |
+| 7980 | អហិង្សា | 999999 |
+| 7981 | អអិនអេ | 999999 |
+| 7982 | អា | 999999 |
+| 7983 | អាកទិក | 999999 |
+| 7984 | អាកប្ប | 999999 |
+| 7985 | អាកប្បកិរិយា | 999999 |
+| 7986 | អាករ | 999999 |
+| 7987 | អាកានសាស | 999999 |
+| 7988 | អាកាស | 999999 |
+| 7989 | អាកាសចរ | 999999 |
+| 7990 | អាកាសចរណ៍ | 999999 |
+| 7991 | អាកាសធាតុ | 999999 |
+| 7992 | អាកាសបាតុភូត | 999999 |
+| 7993 | អាកាសយានដ្ឋាន | 999999 |
+| 7994 | អាកាសយានិក | 999999 |
+| 7995 | អាកុង | 999999 |
+| 7996 | អាកុល | 999999 |
+| 7997 | អាក្រក់ | 999999 |
+| 7998 | អាគម | 999999 |
+| 7999 | អាគារ | 999999 |
+| 8000 | អាគាំង | 999999 |
+| 8001 | អាគុយ | 999999 |
+| 8002 | អាគ័រ | 999999 |
+| 8003 | អាគ្នេយ៍ | 999999 |
+| 8004 | អាឃាត | 999999 |
+| 8005 | អាឃ្លោក | 999999 |
+| 8006 | អាង | 999999 |
+| 8007 | អាងងូតទឹក | 999999 |
+| 8008 | អាងចិញ្ចឹមត្រី | 999999 |
+| 8009 | អាងទឹក | 999999 |
+| 8010 | អាងលាងសំអាត | 999999 |
+| 8011 | អាងហែលទឹក | 999999 |
+| 8012 | អាងោះ | 999999 |
+| 8013 | អាច | 999999 |
+| 8014 | អាចម៍ | 999999 |
+| 8015 | អាចម៍ក្រចក | 999999 |
+| 8016 | អាចម៍ជ្រូក | 999999 |
+| 8017 | អាចម៍ផ្កាយ | 999999 |
+| 8018 | អាចម៍មាន់ | 999999 |
+| 8019 | អាចម៍រណារ | 999999 |
+| 8020 | អាចរិយ | 999999 |
+| 8021 | អាចារ្យ | 999999 |
+| 8022 | អាជីព | 999999 |
+| 8023 | អាជីវ | 999999 |
+| 8024 | អាជីវកម្ម | 999999 |
+| 8025 | អាជីវប្រវត្តិ | 999999 |
+| 8026 | អាជីវៈ | 999999 |
+| 8027 | អាជ្ញា | 999999 |
+| 8028 | អាជ្ញាកណ្ដាល | 999999 |
+| 8029 | អាជ្ញាធរ | 999999 |
+| 8030 | អាជ្ញាប័ណ្ណ | 999999 |
+| 8031 | អាញ៉ុង | 999999 |
+| 8032 | អាឌីសអាបេបា | 999999 |
+| 8033 | អាណត្តិ | 999999 |
+| 8034 | អាណា | 999999 |
+| 8035 | អាណាចក្រ | 999999 |
+| 8036 | អាណានិគម | 999999 |
+| 8037 | អាណានិគមកិច្ច | 999999 |
+| 8038 | អាណានិគមនិយម | 999999 |
+| 8039 | អាណាប័ណ្ណ | 999999 |
+| 8040 | អាណូត | 999999 |
+| 8041 | អាតូម | 999999 |
+| 8042 | អាត់ | 999999 |
+| 8043 | អាត្មា | 999999 |
+| 8044 | អាត្លង់ទិក | 999999 |
+| 8045 | អាថែនស៍ | 999999 |
+| 8046 | អាថ៌ | 999999 |
+| 8047 | អាថ៌កំបាំង | 999999 |
+| 8048 | អាទិ | 999999 |
+| 8049 | អាទិត្យ | 999999 |
+| 8050 | អាទិទេព | 999999 |
+| 8051 | អាន | 999999 |
+| 8052 | អានរក | 999999 |
+| 8053 | អានីមេ | 999999 |
+| 8054 | អានុភាព | 999999 |
+| 8055 | អានេះ | 999999 |
+| 8056 | អានោះ | 999999 |
+| 8057 | អាប | 999999 |
+| 8058 | អាបណ | 999999 |
+| 8059 | អាបណក | 999999 |
+| 8060 | អាបណិកា | 999999 |
+| 8061 | អាប៉ោង | 999999 |
+| 8062 | អាប៊ុយដាប៊ី | 999999 |
+| 8063 | អាពាធិក | 999999 |
+| 8064 | អាពាហ៍ពិពាហ៍ | 999999 |
+| 8065 | អាពុក | 999999 |
+| 8066 | អាភាស | 999999 |
+| 8067 | អាភៀន | 999999 |
+| 8068 | អាភ្លើ | 999999 |
+| 8069 | អាមាតិសារ | 999999 |
+| 8070 | អាមីដ | 999999 |
+| 8071 | អាមីន | 999999 |
+| 8072 | អាមីប | 999999 |
+| 8073 | អាមេនី | 999999 |
+| 8074 | អាមេរិកខាងជើង | 999999 |
+| 8075 | អាមេរិកខាងត្បូង | 999999 |
+| 8076 | អាមេរិកឡាទីន | 999999 |
+| 8077 | អាម៉ាស់ | 999999 |
+| 8078 | អាម៉ាស់មុខ | 999999 |
+| 8079 | អាម៉េរិក | 999999 |
+| 8080 | អាយ | 999999 |
+| 8081 | អាយតនៈ | 999999 |
+| 8082 | អាយឡែន | 999999 |
+| 8083 | អាយអូវ៉ា | 999999 |
+| 8084 | អាយុវឌ្ឍន៍ | 999999 |
+| 8085 | អាយុវែង | 999999 |
+| 8086 | អាយ៉ង | 999999 |
+| 8087 | អាយ៉ៃ | 999999 |
+| 8088 | អាយ័ត | 999999 |
+| 8089 | អារ | 999999 |
+| 8090 | អារក្ខ | 999999 |
+| 8091 | អារក្ស | 999999 |
+| 8092 | អារម្មណ៍ | 999999 |
+| 8093 | អារាមិក | 999999 |
+| 8094 | អារាមិកា | 999999 |
+| 8095 | អារីស្តូត | 999999 |
+| 8096 | អារីហ្សូណា | 999999 |
+| 8097 | អារ៉ាប | 999999 |
+| 8098 | អារ៉ាប៊ីសាអូឌីត | 999999 |
+| 8099 | អាល | 999999 |
+| 8100 | អាលិង្គន | 999999 |
+| 8101 | អាលុយមីញ៉ូម | 999999 |
+| 8102 | អាល់កាន | 999999 |
+| 8103 | អាល់ដេអ៊ីត | 999999 |
+| 8104 | អាល់បានី | 999999 |
+| 8105 | អាល់ប៊ឺតា | 999999 |
+| 8106 | អាល់សែន | 999999 |
+| 8107 | អាល់ស៊ីន | 999999 |
+| 8108 | អាល់ហ្វា | 999999 |
+| 8109 | អាល់ហ្សេ | 999999 |
+| 8110 | អាល់ហ្សេរី | 999999 |
+| 8111 | អាល័យ | 999999 |
+| 8112 | អាល្លឺម៉ង់ | 999999 |
+| 8113 | អាវ | 999999 |
+| 8114 | អាវទ្រនាប់ | 999999 |
+| 8115 | អាវធំ | 999999 |
+| 8116 | អាវភ្លៀង | 999999 |
+| 8117 | អាវយឺត | 999999 |
+| 8118 | អាវរងា | 999999 |
+| 8119 | អាវស៊ូជាង | 999999 |
+| 8120 | អាវាស | 999999 |
+| 8121 | អាវុធនុយក្លេអ៊ែរ | 999999 |
+| 8122 | អាវុធបរមាណូ | 999999 |
+| 8123 | អាវុធហត្ថ | 999999 |
+| 8124 | អាវេសិក | 999999 |
+| 8125 | អាវ៉ូកាចេរ | 999999 |
+| 8126 | អាវ៉ូកាត៍ | 999999 |
+| 8127 | អាសន្ទិ | 999999 |
+| 8128 | អាសន្ន | 999999 |
+| 8129 | អាសន្នរោគ | 999999 |
+| 8130 | អាសយដ្ឋាន | 999999 |
+| 8131 | អាសយដ្ឋានអ៊ីមែល | 999999 |
+| 8132 | អាសហ្គាបាត | 999999 |
+| 8133 | អាសអាភាស | 999999 |
+| 8134 | អាសា | 999999 |
+| 8135 | អាសាឍ | 999999 |
+| 8136 | អាសូត | 999999 |
+| 8137 | អាសេតូន | 999999 |
+| 8138 | អាសេនិក | 999999 |
+| 8139 | អាស៊ី | 999999 |
+| 8140 | អាស៊ីកណ្ដាល | 999999 |
+| 8141 | អាស៊ីខាងកើត | 999999 |
+| 8142 | អាស៊ីខាងលិច | 999999 |
+| 8143 | អាស៊ីដក្លរីឌ្រិក | 999999 |
+| 8144 | អាស៊ីតកាបុកស៊ីលិច | 999999 |
+| 8145 | អាស៊ីតខ្លាញ់ | 999999 |
+| 8146 | អាស៊ីតស៊ុលផួរិច | 999999 |
+| 8147 | អាស៊ីតអាមីនេ | 999999 |
+| 8148 | អាស៊ីទក្សិណ | 999999 |
+| 8149 | អាស៊ីន | 999999 |
+| 8150 | អាស៊ីបស្ចិម | 999999 |
+| 8151 | អាស៊ីល | 999999 |
+| 8152 | អាស៊ីអាគ្នេយ៍ | 999999 |
+| 8153 | អាស៊ែបៃហ្សង់ | 999999 |
+| 8154 | អាស់សង់ស័រ | 999999 |
+| 8155 | អាស្កាបាត | 999999 |
+| 8156 | អាស្តាណា | 999999 |
+| 8157 | អាស្ប៊ែស | 999999 |
+| 8158 | អាស្ពីរីន | 999999 |
+| 8159 | អាស្មារ៉ា | 999999 |
+| 8160 | អាស្រូវ | 999999 |
+| 8161 | អាស្រ័យ | 999999 |
+| 8162 | អាហរ័ណ | 999999 |
+| 8163 | អាហារ | 999999 |
+| 8164 | អាហារដ្ឋាន | 999999 |
+| 8165 | អាហារថ្ងៃត្រង់ | 999999 |
+| 8166 | អាហារប័ណ្ណ | 999999 |
+| 8167 | អាហារពេលព្រឹក | 999999 |
+| 8168 | អាហារពេលល្ងាច | 999999 |
+| 8169 | អាហារសម្រន់ | 999999 |
+| 8170 | អាហារស្រស់ស្រូប | 999999 |
+| 8171 | អាហារិន | 999999 |
+| 8172 | អាហារូបករណ៍ | 999999 |
+| 8173 | អាហ្កា | 999999 |
+| 8174 | អាហ្មុក | 999999 |
+| 8175 | អាហ្វហ្គានីស្ថាន | 999999 |
+| 8176 | អាហ្វ្រិក | 999999 |
+| 8177 | អាហ្វ្រិកខាងត្បូង | 999999 |
+| 8178 | អាហ្សង់ទីន | 999999 |
+| 8179 | អាឡា | 999999 |
+| 8180 | អាឡាបាម៉ា | 999999 |
+| 8181 | អាឡាស្កា | 999999 |
+| 8182 | អាឡូ | 999999 |
+| 8183 | អាឡែរហ្សី | 999999 |
+| 8184 | អាឡែល | 999999 |
+| 8185 | អាំងដ្យូម | 999999 |
+| 8186 | អាំងតេក្រាល | 999999 |
+| 8187 | អាំងប៉ាវ | 999999 |
+| 8188 | អាំងស៊ុយលីន | 999999 |
+| 8189 | អាំស្ទែដាំ | 999999 |
+| 8190 | អិម | 999999 |
+| 8191 | អិស្លាម | 999999 |
+| 8192 | អីណា | 999999 |
+| 8193 | អីវ៉ាន់ | 999999 |
+| 8194 | អឺការីយ៉ូត | 999999 |
+| 8195 | អឺរ៉ាស៊ី | 999999 |
+| 8196 | អឺរ៉ុប | 999999 |
+| 8197 | អឺរ៉ុបកណ្តាល | 999999 |
+| 8198 | អឺរ៉ុបខាងកើត | 999999 |
+| 8199 | អឺរ៉ុបខាងលិច | 999999 |
+| 8200 | អឺរ៉ូព្យ៉ូម | 999999 |
+| 8201 | អុក | 999999 |
+| 8202 | អុកចត្រង្គ | 999999 |
+| 8203 | អុកតាន | 999999 |
+| 8204 | អុកស៊ីដ | 999999 |
+| 8205 | អុកស៊ីត | 999999 |
+| 8206 | អុកស៊ីហ្សែន | 999999 |
+| 8207 | អុតក្ដាម | 999999 |
+| 8208 | អុតធំ | 999999 |
+| 8209 | អុនសេន | 999999 |
+| 8210 | អុលម៉្ញូម | 999999 |
+| 8211 | អុំទូក | 999999 |
+| 8212 | អូកឡិន | 999999 |
+| 8213 | អូក្លាហូម៉ា | 999999 |
+| 8214 | អូខី | 999999 |
+| 8215 | អូងឡូង | 999999 |
+| 8216 | អូដ្ឋបូកពីរ | 999999 |
+| 8217 | អូដ្ឋបូកមួយ | 999999 |
+| 8218 | អូតង់ | 999999 |
+| 8219 | អូតាវ៉ា | 999999 |
+| 8220 | អូតូការ | 999999 |
+| 8221 | អូតូប៊ុស | 999999 |
+| 8222 | អូតូម៉ង់ | 999999 |
+| 8223 | អូតូរុត | 999999 |
+| 8224 | អូតែល | 999999 |
+| 8225 | អូទ្រីស | 999999 |
+| 8226 | អូនស្រឡាញ់បង | 999999 |
+| 8227 | អូប៉ាល័រ | 999999 |
+| 8228 | អូប៉េរ៉ា | 999999 |
+| 8229 | អូមែន | 999999 |
+| 8230 | អូរីហ្គិន | 999999 |
+| 8231 | អូលីវ | 999999 |
+| 8232 | អូវែ | 999999 |
+| 8233 | អូសេអានី | 999999 |
+| 8234 | អូស្ដ្រាលី | 999999 |
+| 8235 | អូស្ត្រាលី | 999999 |
+| 8236 | អូស្មូស | 999999 |
+| 8237 | អូស្រ្តាលី | 999999 |
+| 8238 | អូស្លូ | 999999 |
+| 8239 | អូហៃយ៉ូ | 999999 |
+| 8240 | អូអេស៊ីស | 999999 |
+| 8241 | អួល | 999999 |
+| 8242 | អើ | 999999 |
+| 8243 | អើយ | 999999 |
+| 8244 | អៀ | 999999 |
+| 8245 | អៀង | 999999 |
+| 8246 | អៀន | 999999 |
+| 8247 | អៀនខ្លួន | 999999 |
+| 8248 | អៀម | 999999 |
+| 8249 | អៀរឡង់ | 999999 |
+| 8250 | អៀរឡង់ខាងជើង | 999999 |
+| 8251 | អៀវ | 999999 |
+| 8252 | អេក | 999999 |
+| 8253 | អេកូស | 999999 |
+| 8254 | អេក្រង់ | 999999 |
+| 8255 | អេក្វាទ័រ | 999999 |
+| 8256 | អេដស៍ | 999999 |
+| 8257 | អេត្យូពី | 999999 |
+| 8258 | អេទែ | 999999 |
+| 8259 | អេប៉ុង | 999999 |
+| 8260 | អេប៉ុងហ្ស៍ | 999999 |
+| 8261 | អេពីណា | 999999 |
+| 8262 | អេមីរ៉ាត | 999999 |
+| 8263 | អេមីរ៉ាតអារ៉ាប់រួម | 999999 |
+| 8264 | អេរីត្រេ | 999999 |
+| 8265 | អេលីកុបទែរ | 999999 |
+| 8266 | អេលីប | 999999 |
+| 8267 | អេល្យូម | 999999 |
+| 8268 | អេវ៉េគ | 999999 |
+| 8269 | អេវ៉ែក | 999999 |
+| 8270 | អេសប្រេសសូ | 999999 |
+| 8271 | អេស្តូនី | 999999 |
+| 8272 | អេស្ត្រូសែន | 999999 |
+| 8273 | អេស្ទែ | 999999 |
+| 8274 | អេស្ប៉ាញ | 999999 |
+| 8275 | អេហ្ស៊ីប | 999999 |
+| 8276 | អេឡិចត្រុង | 999999 |
+| 8277 | អេឡិចត្រុងវ៉ាឡង់ | 999999 |
+| 8278 | អេឡិចត្រូត | 999999 |
+| 8279 | អេះ | 999999 |
+| 8280 | អេះអុះ | 999999 |
+| 8281 | អែនអន | 999999 |
+| 8282 | អែប | 999999 |
+| 8283 | អែប្យូម | 999999 |
+| 8284 | អែម | 999999 |
+| 8285 | អែរអង់ | 999999 |
+| 8286 | អែលសាល់វ៉ាឌ័រ | 999999 |
+| 8287 | អៃដាហូ | 999999 |
+| 8288 | អោនស៍ | 999999 |
+| 8289 | អោប | 999999 |
+| 8290 | អោយ | 999999 |
+| 8291 | អំណត់ | 999999 |
+| 8292 | អំណប់ | 999999 |
+| 8293 | អំណរ | 999999 |
+| 8294 | អំណស់ | 999999 |
+| 8295 | អំណាច | 999999 |
+| 8296 | អំណាចផ្ដាច់ការ | 999999 |
+| 8297 | អំណាន | 999999 |
+| 8298 | អំណឹះ | 999999 |
+| 8299 | អំណោយ | 999999 |
+| 8300 | អំនាន | 999999 |
+| 8301 | អំបាត | 999999 |
+| 8302 | អំបាល | 999999 |
+| 8303 | អំបិល | 999999 |
+| 8304 | អំបុក | 999999 |
+| 8305 | អំបូរភាសា | 999999 |
+| 8306 | អំបែង | 999999 |
+| 8307 | អំបោស | 999999 |
+| 8308 | អំបោះ | 999999 |
+| 8309 | អំប៊ូឡង់ស៍ | 999999 |
+| 8310 | អំផូង | 999999 |
+| 8311 | អំពក | 999999 |
+| 8312 | អំពល់ | 999999 |
+| 8313 | អំពាច | 999999 |
+| 8314 | អំពាន់ | 999999 |
+| 8315 | អំពារ | 999999 |
+| 8316 | អំពាវ | 999999 |
+| 8317 | អំពាវនាវ | 999999 |
+| 8318 | អំពាស | 999999 |
+| 8319 | អំពិលអំពែក | 999999 |
+| 8320 | អំពី | 999999 |
+| 8321 | អំពូលភ្លើង | 999999 |
+| 8322 | អំពើ | 999999 |
+| 8323 | អំពើបាប | 999999 |
+| 8324 | អំពើពុករលួយ | 999999 |
+| 8325 | អំពើហិង្សា | 999999 |
+| 8326 | អំពែ | 999999 |
+| 8327 | អំពែរ | 999999 |
+| 8328 | អំពៅ | 999999 |
+| 8329 | អំឡុង | 999999 |
+| 8330 | អះអាង | 999999 |
+| 8331 | អ៊ីចឹង | 999999 |
+| 8332 | អ៊ីចុះ | 999999 |
+| 8333 | អ៊ីចេះ | 999999 |
+| 8334 | អ៊ីដ្រាត | 999999 |
+| 8335 | អ៊ីដ្រុកស៊ីត | 999999 |
+| 8336 | អ៊ីដ្រូកាបូ | 999999 |
+| 8337 | អ៊ីដ្រូសែន | 999999 |
+| 8338 | អ៊ីតាលី | 999999 |
+| 8339 | អ៊ីថា | 999999 |
+| 8340 | អ៊ីទែប្យូម | 999999 |
+| 8341 | អ៊ីទ្រីយ៉ូម | 999999 |
+| 8342 | អ៊ីនឌីយ៉ាណា | 999999 |
+| 8343 | អ៊ីនធឺណិត | 999999 |
+| 8344 | អ៊ីប៉ូតេនុស | 999999 |
+| 8345 | អ៊ីមែល | 999999 |
+| 8346 | អ៊ីម៉ាម | 999999 |
+| 8347 | អ៊ីយ៉ុង | 999999 |
+| 8348 | អ៊ីយ៉ូត | 999999 |
+| 8349 | អ៊ីរ៉ង់ | 999999 |
+| 8350 | អ៊ីរ៉ាក់ | 999999 |
+| 8351 | អ៊ីលីណយ | 999999 |
+| 8352 | អ៊ីសូតូប | 999999 |
+| 8353 | អ៊ីសូមែ | 999999 |
+| 8354 | អ៊ីស្ទើរ | 999999 |
+| 8355 | អ៊ីស្រាអែល | 999999 |
+| 8356 | អ៊ីស្លង់ | 999999 |
+| 8357 | អ៊ីឡូឡង់សេរ៉ង់ | 999999 |
+| 8358 | អ៊ុច | 999999 |
+| 8359 | អ៊ុនតាក់ | 999999 |
+| 8360 | អ៊ុយក្រែន | 999999 |
+| 8361 | អ៊ុយរូហ្គាយ | 999999 |
+| 8362 | អ៊ុយរ៉ាញ៉ូម | 999999 |
+| 8363 | អ៊ុលត្រាសោន | 999999 |
+| 8364 | អ៊ូបេគីស្ថាន | 999999 |
+| 8365 | អ៊ូលេនបាធរ | 999999 |
+| 8366 | អ៊ូហ្គង់ដា | 999999 |
+| 8367 | អ៊ូឡង់បាទ័រ | 999999 |
+| 8368 | អ៊ូអរ | 999999 |
+| 8369 | អ៊ូអែ | 999999 |
+| 8370 | អ័ក្ស | 999999 |
+| 8371 | អ័ព្ទ | 999999 |
+| 8372 | អ័ព្ភ | 999999 |
+| 8373 | អ័ព្ភសន្និបាត | 999999 |
+| 8374 | អ័ភ្រ | 999999 |
+| 8375 | អ្នក | 999999 |
+| 8376 | អ្នកការទូត | 999999 |
+| 8377 | អ្នកកាសែត | 999999 |
+| 8378 | អ្នកកីឡា | 999999 |
+| 8379 | អ្នកកំប្លែង | 999999 |
+| 8380 | អ្នកកំសាក | 999999 |
+| 8381 | អ្នកក្បត់ | 999999 |
+| 8382 | អ្នកក្លាហាន | 999999 |
+| 8383 | អ្នកខ្ចី | 999999 |
+| 8384 | អ្នកខ្ពស់ | 999999 |
+| 8385 | អ្នកគណិតសាស្ត្រ | 999999 |
+| 8386 | អ្នកគាំទ្រ | 999999 |
+| 8387 | អ្នកគិតលេខ | 999999 |
+| 8388 | អ្នកគូរប្លង់ | 999999 |
+| 8389 | អ្នកគ្រិស្ទាន | 999999 |
+| 8390 | អ្នកគ្រូ | 999999 |
+| 8391 | អ្នកចាស់ | 999999 |
+| 8392 | អ្នកចូលចិត្ត | 999999 |
+| 8393 | អ្នកចូលរួម | 999999 |
+| 8394 | អ្នកចំការ | 999999 |
+| 8395 | អ្នកចំរៀង | 999999 |
+| 8396 | អ្នកជាប់ពន្ធ | 999999 |
+| 8397 | អ្នកជិះសេះ | 999999 |
+| 8398 | អ្នកជីករ៉ែ | 999999 |
+| 8399 | អ្នកជូនយោបល់ | 999999 |
+| 8400 | អ្នកជំងឺ | 999999 |
+| 8401 | អ្នកជំនាញ | 999999 |
+| 8402 | អ្នកជំនួញ | 999999 |
+| 8403 | អ្នកជំនួយ | 999999 |
+| 8404 | អ្នកឈ្នះ | 999999 |
+| 8405 | អ្នកឈ្លានពាន | 999999 |
+| 8406 | អ្នកដាំស្ល | 999999 |
+| 8407 | អ្នកដឹកនាំរឿង | 999999 |
+| 8408 | អ្នកដំណើរ | 999999 |
+| 8409 | អ្នកណា | 999999 |
+| 8410 | អ្នកតា | 999999 |
+| 8411 | អ្នកតែង | 999999 |
+| 8412 | អ្នកតែងភ្លេង | 999999 |
+| 8413 | អ្នកត្រួតត្រា | 999999 |
+| 8414 | អ្នកថតរូប | 999999 |
+| 8415 | អ្នកថែសួន | 999999 |
+| 8416 | អ្នកទទួល | 999999 |
+| 8417 | អ្នកទទួលភ្ញៀវ | 999999 |
+| 8418 | អ្នកទស្សនា | 999999 |
+| 8419 | អ្នកទិញ | 999999 |
+| 8420 | អ្នកទេសចរ | 999999 |
+| 8421 | អ្នកទោស | 999999 |
+| 8422 | អ្នកទោសនយោបាយ | 999999 |
+| 8423 | អ្នកធម្មយាត្រា | 999999 |
+| 8424 | អ្នកធ្វើការ | 999999 |
+| 8425 | អ្នកធ្វើបាប | 999999 |
+| 8426 | អ្នកធ្វើបាយ | 999999 |
+| 8427 | អ្នកធ្វើវិនិយោគ | 999999 |
+| 8428 | អ្នកនយោបាយ | 999999 |
+| 8429 | អ្នកនាង | 999999 |
+| 8430 | អ្នកនាំពាក្យ | 999999 |
+| 8431 | អ្នកនាំសារ | 999999 |
+| 8432 | អ្នកនិពន្ធ | 999999 |
+| 8433 | អ្នកនេសាទ | 999999 |
+| 8434 | អ្នកបកប្រែ | 999999 |
+| 8435 | អ្នកបង | 999999 |
+| 8436 | អ្នកបង់ប្រាក់ | 999999 |
+| 8437 | អ្នកបច្ចេកទេស | 999999 |
+| 8438 | អ្នកបដិវត្ត | 999999 |
+| 8439 | អ្នកបាប | 999999 |
+| 8440 | អ្នកបួស | 999999 |
+| 8441 | អ្នកបើកយន្តហោះ | 999999 |
+| 8442 | អ្នកបើកឡាន | 999999 |
+| 8443 | អ្នកបោសជូត | 999999 |
+| 8444 | អ្នកបោសសំអាត | 999999 |
+| 8445 | អ្នកបោះឆ្នោត | 999999 |
+| 8446 | អ្នកបំរើ | 999999 |
+| 8447 | អ្នកបំរើយន្តហោះ | 999999 |
+| 8448 | អ្នកបះបោរ | 999999 |
+| 8449 | អ្នកប្រកាន់សាសន៍ | 999999 |
+| 8450 | អ្នកប្រដាល់ | 999999 |
+| 8451 | អ្នកប្រមាញ់រូប | 999999 |
+| 8452 | អ្នកប្រើប្រាស់ | 999999 |
+| 8453 | អ្នកប្រើអំណាចផ្ដាច់ការ | 999999 |
+| 8454 | អ្នកផង | 999999 |
+| 8455 | អ្នកផលិត | 999999 |
+| 8456 | អ្នកផ្ញើ | 999999 |
+| 8457 | អ្នកផ្សាយ | 999999 |
+| 8458 | អ្នកពិឃាត | 999999 |
+| 8459 | អ្នកភរ | 999999 |
+| 8460 | អ្នកភូមិ | 999999 |
+| 8461 | អ្នកភូមិសាស្ត្រ | 999999 |
+| 8462 | អ្នកភ្លេង | 999999 |
+| 8463 | អ្នកមានរោគស្រា | 999999 |
+| 8464 | អ្នកមើល | 999999 |
+| 8465 | អ្នកមើលក្មេង | 999999 |
+| 8466 | អ្នកយកការណ៍ | 999999 |
+| 8467 | អ្នករចនា | 999999 |
+| 8468 | អ្នករត់ប្រណាំង | 999999 |
+| 8469 | អ្នករមត់ | 999999 |
+| 8470 | អ្នករាយការណ៍ | 999999 |
+| 8471 | អ្នករាំ | 999999 |
+| 8472 | អ្នករុករក | 999999 |
+| 8473 | អ្នកលក់ | 999999 |
+| 8474 | អ្នកលក់ផ្កា | 999999 |
+| 8475 | អ្នកលក់សាច់ | 999999 |
+| 8476 | អ្នកលត់ភ្លើង | 999999 |
+| 8477 | អ្នកលាងចាន | 999999 |
+| 8478 | អ្នកលេង | 999999 |
+| 8479 | អ្នកលេងកាប់ចាក់ | 999999 |
+| 8480 | អ្នកលេងកុន | 999999 |
+| 8481 | អ្នកវិទ្យាសាស្ត្រ | 999999 |
+| 8482 | អ្នកវិទ្យាសាស្ត្រនយោបាយ | 999999 |
+| 8483 | អ្នកវិភាគ | 999999 |
+| 8484 | អ្នកសមស្តនិយម | 999999 |
+| 8485 | អ្នកសម្លាប់ | 999999 |
+| 8486 | អ្នកសរសេរកម្មវិធី | 999999 |
+| 8487 | អ្នកសារពត៌មាន | 999999 |
+| 8488 | អ្នកសុំទាន | 999999 |
+| 8489 | អ្នកស្ដាប់ | 999999 |
+| 8490 | អ្នកស្នេហាជាតិ | 999999 |
+| 8491 | អ្នកស្ម័គ្រចិត្ត | 999999 |
+| 8492 | អ្នកស្រាវជ្រាវ | 999999 |
+| 8493 | អ្នកស្រី | 999999 |
+| 8494 | អ្នកស្រុក | 999999 |
+| 8495 | អ្នកស្រែ | 999999 |
+| 8496 | អ្នកអង្គម្ចាស់ | 999999 |
+| 8497 | អ្នកអត្តពល | 999999 |
+| 8498 | អ្នកអភិបាល | 999999 |
+| 8499 | អ្នកអភិវឌ្ឍន៍ | 999999 |
+| 8500 | អ្នកអាន | 999999 |
+| 8501 | អ្នកឧកញ៉ា | 999999 |
+| 8502 | អ្នកឯកទេស | 999999 |
+| 8503 | អ្វី | 999999 |
+| 8504 | អ្វីៗ | 999999 |
+| 8505 | អ្វីៗទាំងអស់ | 999999 |
+| 8506 | ឤ | 999999 |
+| 8507 | ឥ | 999999 |
+| 8508 | ឥច្ឆា | 999999 |
+| 8509 | ឥដ្ឋ | 999999 |
+| 8510 | ឥណ | 999999 |
+| 8511 | ឥណទាន | 999999 |
+| 8512 | ឥណទាយក | 999999 |
+| 8513 | ឥណពន្ធ | 999999 |
+| 8514 | ឥណ្ឌា | 999999 |
+| 8515 | ឥណ្ឌូ | 999999 |
+| 8516 | ឥណ្ឌូចិន | 999999 |
+| 8517 | ឥណ្ឌូនេស៊ី | 999999 |
+| 8518 | ឥណ្ឌៀ | 999999 |
+| 8519 | ឥត | 999999 |
+| 8520 | ឥតបង់ថ្លៃ | 999999 |
+| 8521 | ឥតិហាស | 999999 |
+| 8522 | ឥត្ថី | 999999 |
+| 8523 | ឥត្ថីលិង្គ | 999999 |
+| 8524 | ឥទ្ធិ | 999999 |
+| 8525 | ឥទ្ធិពល | 999999 |
+| 8526 | ឥន្ទ | 999999 |
+| 8527 | ឥន្ទធនូ | 999999 |
+| 8528 | ឥន្ទនេល | 999999 |
+| 8529 | ឥន្ទ្រិយ | 999999 |
+| 8530 | ឥន្ទ្រី | 999999 |
+| 8531 | ឥន្ធនៈ | 999999 |
+| 8532 | ឥរា | 999999 |
+| 8533 | ឥរាវតី | 999999 |
+| 8534 | ឥរិយា | 999999 |
+| 8535 | ឥរិយាបថ | 999999 |
+| 8536 | ឥរុវេទ | 999999 |
+| 8537 | ឥលូវ | 999999 |
+| 8538 | ឥស | 999999 |
+| 8539 | ឥសីភេសជ្ជ | 999999 |
+| 8540 | ឥសុការ | 999999 |
+| 8541 | ឥសូរ | 999999 |
+| 8542 | ឥស្លាម | 999999 |
+| 8543 | ឥស្លាម៉ាបាដ | 999999 |
+| 8544 | ឥស្សរ | 999999 |
+| 8545 | ឥស្សរិយ | 999999 |
+| 8546 | ឥស្សរិយាភរណៈ | 999999 |
+| 8547 | ឥស្សរៈ | 999999 |
+| 8548 | ឥស្សា | 999999 |
+| 8549 | ឥឡូវ | 999999 |
+| 8550 | ឥឡូវនេះ | 999999 |
+| 8551 | ឥឡូវហ្នឹង | 999999 |
+| 8552 | ឦ | 999999 |
+| 8553 | ឦតិហាស | 999999 |
+| 8554 | ឦស | 999999 |
+| 8555 | ឦសធរ | 999999 |
+| 8556 | ឦសាន | 999999 |
+| 8557 | ឦសូរ | 999999 |
+| 8558 | ឧ | 999999 |
+| 8559 | ឧក | 999999 |
+| 8560 | ឧកញ៉ា | 999999 |
+| 8561 | ឧកាស | 999999 |
+| 8562 | ឧក្កដ្ឋ | 999999 |
+| 8563 | ឧក្កដ្ឋិសព្ទ | 999999 |
+| 8564 | ឧក្កាបាត | 999999 |
+| 8565 | ឧក្រិដ្ឋ | 999999 |
+| 8566 | ឧក្រិដ្ឋកម្ម | 999999 |
+| 8567 | ឧក្រិដ្ឋកម្មសង្គ្រាម | 999999 |
+| 8568 | ឧក្រិដ្ឋជន | 999999 |
+| 8569 | ឧក្រិដ្ឋជនសង្គ្រាម | 999999 |
+| 8570 | ឧគ្ឃោសន | 999999 |
+| 8571 | ឧច្ច | 999999 |
+| 8572 | ឧច្ចារ | 999999 |
+| 8573 | ឧជុ | 999999 |
+| 8574 | ឧជ្ឈាន | 999999 |
+| 8575 | ឧដុង្គ | 999999 |
+| 8576 | ឧណ្ណា | 999999 |
+| 8577 | ឧណ្ហ | 999999 |
+| 8578 | ឧណ្ហីស | 999999 |
+| 8579 | ឧតុ | 999999 |
+| 8580 | ឧតុរាជ | 999999 |
+| 8581 | ឧត្ដម | 999999 |
+| 8582 | ឧត្តម | 999999 |
+| 8583 | ឧត្តមបុរស | 999999 |
+| 8584 | ឧត្តមបុរិសៈ | 999999 |
+| 8585 | ឧត្តរ | 999999 |
+| 8586 | ឧត្តរមានជ័យ | 999999 |
+| 8587 | ឧត្តាន | 999999 |
+| 8588 | ឧត្តាស | 999999 |
+| 8589 | ឧទក | 999999 |
+| 8590 | ឧទរ | 999999 |
+| 8591 | ឧទាន | 999999 |
+| 8592 | ឧទានសញ្ញា | 999999 |
+| 8593 | ឧទានសព្ទ | 999999 |
+| 8594 | ឧទាហរណ៍ | 999999 |
+| 8595 | ឧទ្ទាម | 999999 |
+| 8596 | ឧទ្ទាមកម្ម | 999999 |
+| 8597 | ឧទ្ទិន | 999999 |
+| 8598 | ឧទ្ធម្ភាគចក្រ | 999999 |
+| 8599 | ឧទ្យាន | 999999 |
+| 8600 | ឧទ្យានសត្វ | 999999 |
+| 8601 | ឧបករណ៍ | 999999 |
+| 8602 | ឧបករណ៍ចាប់សញ្ញា | 999999 |
+| 8603 | ឧបករណ៍វាស់ល្បឿន | 999999 |
+| 8604 | ឧបជ្ឈា | 999999 |
+| 8605 | ឧបជ្ឈាយ៍ | 999999 |
+| 8606 | ឧបដ្ឋាន | 999999 |
+| 8607 | ឧបត្ថម្ភ | 999999 |
+| 8608 | ឧបទ្រព | 999999 |
+| 8609 | ឧបទ្វីប | 999999 |
+| 8610 | ឧបយុវរាជ | 999999 |
+| 8611 | ឧបរាជ | 999999 |
+| 8612 | ឧបសគ្គ | 999999 |
+| 8613 | ឧបសម្បន្ន | 999999 |
+| 8614 | ឧបាទាន | 999999 |
+| 8615 | ឧបាយ | 999999 |
+| 8616 | ឧបាយកល | 999999 |
+| 8617 | ឧបេក្ខា | 999999 |
+| 8618 | ឧបោសថ | 999999 |
+| 8619 | ឧប្បត្តិ | 999999 |
+| 8620 | ឧប្បត្តិហេតុ | 999999 |
+| 8621 | ឧប្បាទធម៌ | 999999 |
+| 8622 | ឧភយោរាជ | 999999 |
+| 8623 | ឧម្មង្គ | 999999 |
+| 8624 | ឧម្មត្តកោ | 999999 |
+| 8625 | ឧម្មត្តកៈ | 999999 |
+| 8626 | ឧរគ | 999999 |
+| 8627 | ឧរង្គ | 999999 |
+| 8628 | ឧរង្គសត្វ | 999999 |
+| 8629 | ឧរា | 999999 |
+| 8630 | ឧរាទស្សន៍ | 999999 |
+| 8631 | ឧរ៉ៃ | 999999 |
+| 8632 | ឧស | 999999 |
+| 8633 | ឧសភា | 999999 |
+| 8634 | ឧស្ម័ន | 999999 |
+| 8635 | ឧស្ម័នកំរ | 999999 |
+| 8636 | ឧស្ម័នបង្ហូរទឹកភ្នែក | 999999 |
+| 8637 | ឧស្ម័នបរិសុទ្ធ | 999999 |
+| 8638 | ឧស្សវៈ | 999999 |
+| 8639 | ឧស្សាហកម្ម | 999999 |
+| 8640 | ឧស្សាហូបនីយកម្ម | 999999 |
+| 8641 | ឧស្សាហៈ | 999999 |
+| 8642 | ឧស្សាហ៍ | 999999 |
+| 8643 | ឩ | 999999 |
+| 8644 | ឩកា | 999999 |
+| 8645 | ឩដ្ឋ | 999999 |
+| 8646 | ឩរុ | 999999 |
+| 8647 | ឪ | 999999 |
+| 8648 | ឪទឹន | 999999 |
+| 8649 | ឪពុក | 999999 |
+| 8650 | ឪពុកម្ដាយ | 999999 |
+| 8651 | ឪម៉ាល់ | 999999 |
+| 8652 | ឪឡឹក | 999999 |
+| 8653 | ឫ | 999999 |
+| 8654 | ឫក | 999999 |
+| 8655 | ឫកពា | 999999 |
+| 8656 | ឫក្ស | 999999 |
+| 8657 | ឫគ្វេទ | 999999 |
+| 8658 | ឫណ | 999999 |
+| 8659 | ឫទ្ធិ | 999999 |
+| 8660 | ឫស | 999999 |
+| 8661 | ឫសការេ | 999999 |
+| 8662 | ឫសគូប | 999999 |
+| 8663 | ឫសដូង | 999999 |
+| 8664 | ឫស្យា | 999999 |
+| 8665 | ឫស្សី | 999999 |
+| 8666 | ឬ | 999999 |
+| 8667 | ឬទេ | 999999 |
+| 8668 | ឭ | 999999 |
+| 8669 | ឮ | 999999 |
+| 8670 | ឮជា | 999999 |
+| 8671 | ឮលាន់ | 999999 |
+| 8672 | ឮសាយ | 999999 |
+| 8673 | ឯ | 999999 |
+| 8674 | ឯក | 999999 |
+| 8675 | ឯកង៉ាវ | 999999 |
+| 8676 | ឯកជន | 999999 |
+| 8677 | ឯកជនភាព | 999999 |
+| 8678 | ឯកតា | 999999 |
+| 8679 | ឯកតោ | 999999 |
+| 8680 | ឯកទេស | 999999 |
+| 8681 | ឯកភាព | 999999 |
+| 8682 | ឯករាជ | 999999 |
+| 8683 | ឯករាជ្យ | 999999 |
+| 8684 | ឯកវចនៈ | 999999 |
+| 8685 | ឯកសណ្ឋាន | 999999 |
+| 8686 | ឯកសារ | 999999 |
+| 8687 | ឯកសិទ្ធិ | 999999 |
+| 8688 | ឯកអគ្គ | 999999 |
+| 8689 | ឯកអគ្គរដ្ឋទូត | 999999 |
+| 8690 | ឯកអគ្គរាជទូត | 999999 |
+| 8691 | ឯកឧកញ៉ា | 999999 |
+| 8692 | ឯកឧត្តម | 999999 |
+| 8693 | ឯកា | 999999 |
+| 8694 | ឯកាធិកម្ម | 999999 |
+| 8695 | ឯកាធិភាព | 999999 |
+| 8696 | ឯកោ | 999999 |
+| 8697 | ឯងរៀបការហើយឬនៅ | 999999 |
+| 8698 | ឯណា | 999999 |
+| 8699 | ឯណោះ | 999999 |
+| 8700 | ឯទៀត | 999999 |
+| 8701 | ឯនេះ | 999999 |
+| 8702 | ឯរាវ័ណ | 999999 |
+| 8703 | ឯវំ | 999999 |
+| 8704 | ឰ | 999999 |
+| 8705 | ឰដ៏ | 999999 |
+| 8706 | ឰរាវ័ត | 999999 |
+| 8707 | ឰសូរ | 999999 |
+| 8708 | ឱក | 999999 |
+| 8709 | ឱកាស | 999999 |
+| 8710 | ឱក័ស | 999999 |
+| 8711 | ឱឃ | 999999 |
+| 8712 | ឱជ | 999999 |
+| 8713 | ឱដ្ឋជ | 999999 |
+| 8714 | ឱនភាព | 999999 |
+| 8715 | ឱប | 999999 |
+| 8716 | ឱបរឹត | 999999 |
+| 8717 | ឱម | 999999 |
+| 8718 | ឱរា | 999999 |
+| 8719 | ឱរ៉ាល់ | 999999 |
+| 8720 | ឱរ៉ុប | 999999 |
+| 8721 | ឱលោកដ្ឋាន | 999999 |
+| 8722 | ឱវាទ | 999999 |
+| 8723 | ឱសថ | 999999 |
+| 8724 | ឱសថការិនី | 999999 |
+| 8725 | ឱសថការី | 999999 |
+| 8726 | ឱសថស្ថាន | 999999 |
+| 8727 | ឱសថាល័យ | 999999 |
+| 8728 | ឱសានវាទ | 999999 |
+| 8729 | ឱស្ឋ | 999999 |
+| 8730 | ឱស្រព | 999999 |
+| 8731 | ឱហាត | 999999 |
+| 8732 | ឱឡារិក | 999999 |
+| 8733 | ឱឡិគល្ល | 999999 |
+| 8734 | ឱ្យ | 999999 |
+| 8735 | ឲ្យ | 999999 |
+| 8736 | ឲ្យខ្ចី | 999999 |
+| 8737 | ឲ្យយោបល់ | 999999 |
+| 8738 | ឳ | 999999 |
+| 8739 | ឳពុក | 999999 |
+| 8740 | ។ល។ | 999999 |
+| 8741 | ០ | 999999 |
+| 8742 | ១ | 999999 |
+| 8743 | ១០ | 999999 |
+| 8744 | ១០០ | 999999 |
+| 8745 | ១០០០ | 999999 |
+| 8746 | ១០០០០ | 999999 |
+| 8747 | ១០០០០០ | 999999 |
+| 8748 | ១០០០០០០០ | 999999 |
+| 8749 | ១១ | 999999 |
+| 8750 | ១២ | 999999 |
+| 8751 | ២ | 999999 |
+| 8752 | ៣ | 999999 |
+| 8753 | ៤ | 999999 |
+| 8754 | ៥ | 999999 |
+| 8755 | ៦ | 999999 |
+| 8756 | ៧ | 999999 |
+| 8757 | ៨ | 999999 |
+| 8758 | ៩ | 999999 |

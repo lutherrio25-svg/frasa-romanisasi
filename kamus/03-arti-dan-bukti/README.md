@@ -39,7 +39,7 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 
 `padanan-kandidat-*` (kaikki v2, 408.090 baris dlm 25 stream + omw, recall 83,5%) + daftar
 kandidat per bahasa. Kandidat **bukan padanan resmi** — hanya boleh naik ke
-`01-kata` lewat ambang >80% atau konfirmasi penutur.
+`07-terverifikasi` lewat ambang >80% atau konfirmasi penutur.
 
 ## Verifikasi otomatis (2026-12-13)
 

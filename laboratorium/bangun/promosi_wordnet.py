@@ -7,7 +7,7 @@ import io, os, re, zipfile, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 OMW = R + "/laboratorium/sumber/omw"
-K1 = R + "/kamus/01-kata"
+K1 = R + "/kamus/07-terverifikasi"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 zo = zipfile.ZipFile(OMW + "/omw.zip")
 

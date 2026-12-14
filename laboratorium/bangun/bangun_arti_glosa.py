@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""LENGKAPI RAK (kamus/01-kata): isi arti skala penuh dari 2 sumber terukur
+"""LENGKAPI RAK (kamus/07-terverifikasi): isi arti skala penuh dari 2 sumber terukur
 1) GLOSA PERSIS — kecocokan makna inti Wiktionary [tier gloss-sense; sama
    dengan yang mengisi bank km/lo/my/tet: 87-88% saat diuji]
 2) KANDIDAT TUNGGAL — hanya satu kandidat = keputusan tak ambigu
@@ -8,7 +8,7 @@ Keluar: bank bertambah [terurut abjad, dinomori ulang] + jejak audit."""
 import io, os, re, json, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 INV = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 sys_path = None

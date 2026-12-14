@@ -1,310 +1,396 @@
-# tetum — bank kata bermakna (Arti kurasi), bagian 1
+# tetum — daftar KATA LENGKAP, bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Format `| № | Kata | Frek |` · urut frek lalu abjad. Frek =
+> rangking korpus [999999 = belum terhitung]. Sumber:
+> `../05-perluasan-frekuensi/inventaris-tetum.txt` [terfilter polusi] + kata bank.
 
-| № | Kata | Romanisasi | Arti | Frek |
-|---|---|---|---|---|
-| 1 | -hun | -hun | pohon | 999999 |
-| 2 | a'at | a'at | buruk | 186 |
-| 3 | aat | aat | buruk | 999999 |
-| 4 | abut | abut | akar | 57 |
-| 5 | ada | ada | kakak laki-laki | 2 |
-| 6 | ade | ade | kakak | 999999 |
-| 7 | agora | agora | sekarang | 999999 |
-| 8 | ahi | ahi | api | 167 |
-| 9 | ahin | ahin | awan | 999999 |
-| 10 | ahu | ahu | abu | 168 |
-| 11 | ai | ai | pohon | 51 |
-| 12 | ai-fuan | ai-fuan | buah | 54 |
-| 13 | ai-funan | ai-funan | bunga | 59 |
-| 14 | ai-laran | ai-laran | hutan | 52 |
-| 15 | ai-tahan | ai-tahan | daun | 56 |
-| 16 | ain | ain | kaki | 80 |
-| 17 | ain-tu'ur | ain-tu'ur | lutut | 82 |
-| 18 | aman | aman | ayah | 43 |
-| 19 | ami | ami | kami ( exclusive ) | 4 |
-| 20 | anak | anak | anak | 1 |
-| 21 | anemus | anemus | angin | 999999 |
-| 22 | animál | animál | binatang | 44 |
-| 23 | anin | anin | angin | 163 |
-| 24 | Appendix:Tetum Swadesh list | Appendix:Tetum Swadesh list | belah | 115 |
-| 25 | asu | asu | anjing | 47 |
-| 26 | aten | aten | hati | 91 |
-| 27 | atu | atu | bunuh | 110 |
-| 28 | atus | atus | ratus | 999999 |
-| 29 | au | au | saya | 999999 |
-| 30 | baa | baa | ke mana | 999999 |
-| 31 | badak | badak | pendek | 33 |
-| 32 | bai | bai | pergi | 999999 |
-| 33 | bainhira | bainhira | kapan | 14 |
-| 34 | balu | balu | beberapa | 19 |
-| 35 | barak | barak | banyak | 18 |
-| 36 | batar | batar | batu | 999999 |
-| 37 | be | be | air | 999999 |
-| 38 | be'e | be'e | air | 150 |
-| 39 | bee | bee | air | 999999 |
-| 40 | besik | besik | dekat | 197 |
-| 41 | betek | betek | pendek | 999999 |
-| 42 | bo'ok | bo'ok | bengkak | 146 |
-| 43 | bokon | bokon | basah | 194 |
-| 44 | bokur | bokur | lemak | 66 |
-| 45 | boot | boot | besar | 27 |
-| 46 | boot sira | boot sira | mereka | 999999 |
-| 47 | buka | buka | membuka | 999999 |
-| 48 | busa | busa | kucing | 999999 |
-| 49 | dada | dada | tarik | 134 |
-| 50 | dada iis | dada iis | nafas | 99 |
-| 51 | dadi | dadi | menjadi | 999999 |
-| 52 | dai | dai | bumi | 159 |
-| 53 | dalan | dalan | jalan | 170 |
-| 54 | dehan | dehan | kata | 140 |
-| 55 | depois | depois | kemudian | 999999 |
-| 56 | di'ak | di'ak | baik | 999999 |
-| 57 | diak | diak | baik | 999999 |
-| 58 | diat | diat | baik | 185 |
-| 59 | dikur | dikur | tanduk | 68 |
-| 60 | do'ok | do'ok | jauh | 198 |
-| 61 | doben | doben | bulat | 999999 |
-| 62 | dodok | dodok | busuk | 187 |
-| 63 | dook | dook | jauh | 999999 |
-| 64 | du'ut | du'ut | rumput | 60 |
-| 65 | dudu | dudu | dorong | 135 |
-| 66 | dulun | dulun | dahulu | 999999 |
-| 67 | dun | dun | dunia | 999999 |
-| 68 | ema | ema | manusia | 38 |
-| 69 | emi | emi | kamu | 999999 |
-| 70 | eskola | eskola | sekolah | 999999 |
-| 71 | fase | fase | cuci | 132 |
-| 72 | fatin | fatin | tempu | 2 |
-| 73 | fatuk | fatuk | batu | 156 |
-| 74 | fe'en | fe'en | suami | 41 |
-| 75 | ferik | ferik | tua | 999999 |
-| 76 | feto | feto | perempuan | 36 |
-| 77 | fetu | fetu | anak laki-laki | 999999 |
-| 78 | fila | fila | belok | 126 |
-| 79 | fini | fini | biji | 55 |
-| 80 | fitun | fitun | bintang | 149 |
-| 81 | fo | fo | memberi | 999999 |
-| 82 | fó | fó | beri | 128 |
-| 83 | fo'er | fo'er | kotor | 188 |
-| 84 | foho | foho | gunung | 171 |
-| 85 | fota | fota | menunggu | 999999 |
-| 86 | foun | foun | baru | 183 |
-| 87 | fu'uk | fu'uk | rambut | 71 |
-| 88 | fuan | fuan | jantung | 90 |
-| 89 | fulan | fulan | bulan | 148 |
-| 90 | fulin | fulin | telinga | 999999 |
-| 91 | fulun | fulun | bulu | 70 |
-| 92 | funu | funu | kelahi | 111 |
-| 93 | futun | futun | tulang | 999999 |
-| 94 | ha'u | ha'u | saya | 1 |
-| 95 | haat | haat | empat | 25 |
-| 96 | hahu | hahu | tahu | 999999 |
-| 97 | hakat | hakat | pintu | 999999 |
-| 98 | hakerek | hakerek | menulis | 999999 |
-| 99 | haksolok | haksolok | senang | 999999 |
-| 100 | hala | hala | berjalan | 999999 |
-| 101 | halak | halak | daun | 999999 |
-| 102 | haluha | haluha | lupa | 999999 |
-| 103 | hamnasa | hamnasa | tawa | 100 |
-| 104 | hamo'os | hamo'os | hapus | 133 |
-| 105 | hamri'ik | hamri'ik | diri | 125 |
-| 106 | han | han | makan | 93 |
-| 107 | hanan | hanan | memasak | 999999 |
-| 108 | hanesan | hanesan | pikir | 999999 |
-| 109 | hanoin | hanoin | pikir | 104 |
-| 110 | hare | hare | melihat | 999999 |
-| 111 | hare'e | hare'e | lihat | 101 |
-| 112 | hasoru | hasoru | bertemu | 999999 |
-| 113 | hat | hat | empat | 2 |
-| 114 | hatene | hatene | tahu | 103 |
-| 115 | hatur | hatur | dekat | 999999 |
-| 116 | hemi | hemi | minum | 999999 |
-| 117 | hemu | hemu | minum | 92 |
-| 118 | hetan | hetan | mendapat | 999999 |
-| 119 | hili | hili | pergi | 999999 |
-| 120 | hitu | hitu | tujuh | 999999 |
-| 121 | ho | ho | dengan | 203 |
-| 122 | ho? | ho? | apa | 999999 |
-| 123 | hotu | hotu | semua | 17 |
-| 124 | husi | husi | dari | 999999 |
-| 125 | huu | huu | tiup | 98 |
-| 126 | ibun | ibun | mulut | 76 |
-| 127 | ida | ida | satu | 22 |
-| 128 | ida ne'e | ida ne'e | ini | 7 |
-| 129 | ida ne'ebá | ida ne'ebá | itu | 8 |
-| 130 | iha | iha | dalam | 202 |
-| 131 | iha ne'e | iha ne'e | di sini | 9 |
-| 132 | iha ne'ebá | iha ne'ebá | di sana | 10 |
-| 133 | iha ne'ebé | iha ne'ebé | di mana | 13 |
-| 134 | ika | ika | ikan | 999999 |
-| 135 | ikan | ikan | ikan | 45 |
-| 136 | ikun | ikun | ekor | 69 |
-| 137 | imi | imi | kalian | 5 |
-| 138 | in | in | minum | 999999 |
-| 139 | ina | ina | ibu | 999999 |
-| 140 | inan | inan | ibu | 42 |
-| 141 | inus | inus | hidung | 75 |
-| 142 | isin | isin | daging | 63 |
-| 143 | ita | ita | kami ( exclusive ) | 4 |
-| 144 | jelu | jelu | es | 165 |
-| 145 | joga | joga | main | 142 |
-| 146 | ka'er | ka'er | pegang | 129 |
-| 147 | kabun | kabun | perut | 85 |
-| 148 | kakorok | kakorok | leher | 87 |
-| 149 | kalan | kalan | malam | 177 |
-| 150 | kalohan | kalohan | awan | 160 |
-| 151 | kanta | kanta | nyanyi | 141 |
-| 152 | karuk | karuk | kiri | 200 |
-| 153 | katuas | katuas | lama | 184 |
-| 154 | ke'e | ke'e | gali | 118 |
-| 155 | kesi | kesi | ikat | 137 |
-| 156 | ki'ik | ki'ik | kecil | 32 |
-| 157 | kinur | kinur | kuning | 174 |
-| 158 | klo'ot | klo'ot | sempit | 34 |
-| 159 | kose | kose | jahit | 138 |
-| 160 | kotuk | kotuk | punggung | 88 |
-| 161 | kraik | kraik | sakit | 999999 |
-| 162 | kukun | kukun | kuku | 79 |
-| 163 | kulit | kulit | kulit | 62 |
-| 164 | la | la | tidak | 2 |
-| 165 | la'en | la'en | istri | 40 |
-| 166 | la'o | la'o | jalan | 121 |
-| 167 | la'ós | la'ós | bukan | 16 |
-| 168 | labarik | labarik | anak | 39 |
-| 169 | lafaek | lafaek | kutu | 48 |
-| 170 | lagoa | lagoa | danau | 153 |
-| 171 | lalehan | lalehan | langit | 162 |
-| 172 | laran | laran | dalam | 999999 |
-| 173 | laran-manas | laran-manas | usus | 86 |
-| 174 | lee | lee | membaca | 999999 |
-| 175 | leten | leten | atas | 999999 |
-| 176 | lima | lima | lima | 26 |
-| 177 | liman | liman | tangan | 83 |
-| 178 | liras | liras | sayap | 84 |
-| 179 | livro | livro | buku | 999999 |
-| 180 | lo'os | lo'os | benar | 196 |
-| 181 | lombriga | lombriga | cacing | 50 |
-| 182 | loro | loro | matahari | 999999 |
-| 183 | loron | loron | hari | 178 |
-| 184 | los | los | benar | 999999 |
-| 185 | luan | luan | lebar | 29 |
-| 186 | mahar | mahar | tebal | 30 |
-| 187 | mai | mai | datang | 122 |
-| 188 | malirin | malirin | dingin | 181 |
-| 189 | mamuk | mamuk | tumpul | 192 |
-| 190 | manas | manas | hangat | 180 |
-| 191 | mane | mane | lelaki | 37 |
-| 192 | manu | manu | burung | 999999 |
-| 193 | manu-rade | manu-rade | burung | 46 |
-| 194 | manu-tolun | manu-tolun | telur | 67 |
-| 195 | maran | maran | kering | 195 |
-| 196 | mas | mas | tapi | 999999 |
-| 197 | masin | masin | garam | 155 |
-| 198 | matak | matak | hijau | 999999 |
-| 199 | matan | matan | mata | 74 |
-| 200 | matan-loron | matan-loron | matahari | 999999 |
-| 201 | mate | mate | mati | 109 |
-| 202 | maten | maten | mati | 999999 |
-| 203 | me'an | me'an | merah | 172 |
-| 204 | mean | mean | merah | 999999 |
-| 205 | merkadu | merkadu | pasar | 999999 |
-| 206 | metan | metan | hitam | 176 |
-| 207 | mihis | mihis | tipis | 35 |
-| 208 | monu | monu | jatuh | 127 |
-| 209 | moris | moris | hidup | 108 |
-| 210 | mos | mos | halus | 193 |
-| 211 | mota | mota | sungai | 152 |
-| 212 | muta | muta | muntah | 97 |
-| 213 | mutin | mutin | putih | 175 |
-| 214 | nabilan | nabilan | sembilan | 999999 |
-| 215 | nada | nada | tidak | 999999 |
-| 216 | nakonu | nakonu | penuh | 182 |
-| 217 | namlele | namlele | apung | 143 |
-| 218 | nanal | nanal | lidah | 78 |
-| 219 | nani | nani | renang | 119 |
-| 220 | naran | naran | nama | 207 |
-| 221 | naruk | naruk | panjang | 28 |
-| 222 | ne'e | ne'e | ini | 999999 |
-| 223 | nee | nee | enam | 2 |
-| 224 | neen | neen | enam | 999999 |
-| 225 | nehan | nehan | gigi | 77 |
-| 226 | neve | neve | salju | 164 |
-| 227 | nia | nia | dia | 3 |
-| 228 | no | no | dan | 204 |
-| 229 | o | o | kamu | 11 |
-| 230 | oan | oan | anak | 999999 |
-| 231 | oinsá | oinsá | bagaimana | 15 |
-| 232 | onde | onde | di mana | 999999 |
-| 233 | osan | osan | uang | 999999 |
-| 234 | patpat | patpat | ranting | 53 |
-| 235 | ra'an | ra'an | darah | 64 |
-| 236 | raan | raan | darah | 999999 |
-| 237 | rai | rai | tanah | 999999 |
-| 238 | rai-henek | rai-henek | pasir | 157 |
-| 239 | rai-rahun | rai-rahun | debu | 158 |
-| 240 | rain | rain | negeri | 999999 |
-| 241 | rihun | rihun | ribu | 999999 |
-| 242 | rona | rona | dengar | 102 |
-| 243 | roo | roo | daun | 999999 |
-| 244 | ru'in | ru'in | tulang | 65 |
-| 245 | rua | rua | dua | 23 |
-| 246 | ruin | ruin | tulang | 999999 |
-| 247 | sá | sá | apa | 999999 |
-| 248 | saida | saida | apa | 12 |
-| 249 | samea | samea | ular | 49 |
-| 250 | sanulu | sanulu | sepuluh | 999999 |
-| 251 | sasan | sasan | buku | 999999 |
-| 252 | se | se | kalau | 205 |
-| 253 | sé | sé | siapa | 11 |
-| 254 | seluk | seluk | lain | 21 |
-| 255 | semo | semo | terbang | 120 |
-| 256 | sente | sente | bau | 105 |
-| 257 | sia | sia | sembilan | 2 |
-| 258 | sim | sim | ya | 999999 |
-| 259 | simu | simu | menerima | 999999 |
-| 260 | sira | sira | mereka | 6 |
-| 261 | so'e | so'e | lempar | 136 |
-| 262 | sosa | sosa | membeli | 999999 |
-| 263 | suar | suar | asap | 166 |
-| 264 | suli | suli | alir | 144 |
-| 265 | sunu | sunu | bakar | 169 |
-| 266 | sura | sura | hitung | 139 |
-| 267 | surat | surat | surat | 999999 |
-| 268 | surik | surik | emas | 999999 |
-| 269 | susu | susu | payudara | 89 |
-| 270 | ta'uk | ta'uk | takut | 106 |
-| 271 | tafui | tafui | ludah | 96 |
-| 272 | tahan | tahan | daun | 999999 |
-| 273 | taka | taka | menutup | 999999 |
-| 274 | taka laran | taka laran | menutup | 999999 |
-| 275 | tali | tali | tali | 61 |
-| 276 | talun | talun | rumput | 999999 |
-| 277 | tanba | tanba | karena | 206 |
-| 278 | tasak | tasak | tajam | 191 |
-| 279 | tasi | tasi | laut | 154 |
-| 280 | tata | tata | gigit | 94 |
-| 281 | tehin | tehin | menjual | 999999 |
-| 282 | temi | temi | mengingat | 999999 |
-| 283 | tempu | tempu | waktu | 999999 |
-| 284 | tilun | tilun | telinga | 73 |
-| 285 | tinan | tinan | tahun | 179 |
-| 286 | to'o | to'o | sampai | 999999 |
-| 287 | toba | toba | baring | 123 |
-| 288 | tobah | tobah | darah | 999999 |
-| 289 | tobin | tobin | pasir | 999999 |
-| 290 | tobos | tobos | lurus | 999999 |
-| 291 | todan | todan | berat | 31 |
-| 292 | tolok | tolok | menolong | 999999 |
-| 293 | tolu | tolu | tiga | 24 |
-| 294 | tomak | tomak | besok | 999999 |
-| 295 | toos | toos | beku | 145 |
-| 296 | tu'ur | tu'ur | duduk ( action | 124 |
-| 297 | tuan | tuan | lama | 184 |
-| 298 | ualu | ualu | delapan | 999999 |
-| 299 | udan | udan | hujan | 151 |
-| 300 | uitoan de'it | uitoan de'it | sedikit | 20 |
-| 301 | ulun | ulun | kepala | 72 |
-| 302 | uma | uma | rumah | 999999 |
-| 303 | verde | verde | hijau | 173 |
-| 304 | walu | walu | delapan | 999999 |
+| № | Kata | Frek |
+|---|---|---|
+| 1 | anak | 1 |
+| 2 | anda | 1 |
+| 3 | ano | 1 |
+| 4 | bagaimana | 1 |
+| 5 | belum | 1 |
+| 6 | berikan | 1 |
+| 7 | bicara | 1 |
+| 8 | delapan | 1 |
+| 9 | diajak | 1 |
+| 10 | ekor | 1 |
+| 11 | empat | 1 |
+| 12 | enam | 1 |
+| 13 | enggak | 1 |
+| 14 | fridu | 1 |
+| 15 | gila | 1 |
+| 16 | ha'u | 1 |
+| 17 | inan | 1 |
+| 18 | jangan | 1 |
+| 19 | kabar | 1 |
+| 20 | kucing | 1 |
+| 21 | laki | 1 |
+| 22 | lakimu | 1 |
+| 23 | laran | 1 |
+| 24 | loron | 1 |
+| 25 | makan | 1 |
+| 26 | mana | 1 |
+| 27 | mengerti | 1 |
+| 28 | merokok | 1 |
+| 29 | nasi | 1 |
+| 30 | nebee | 1 |
+| 31 | orang | 1 |
+| 32 | parabens | 1 |
+| 33 | perlu | 1 |
+| 34 | punya | 1 |
+| 35 | rahun | 1 |
+| 36 | ruangan | 1 |
+| 37 | saja | 1 |
+| 38 | satu | 1 |
+| 39 | sembilan | 1 |
+| 40 | sepatumu | 1 |
+| 41 | seseorang | 1 |
+| 42 | suka | 1 |
+| 43 | teen | 1 |
+| 44 | tidak | 1 |
+| 45 | tiga | 1 |
+| 46 | tujuh | 1 |
+| 47 | uangmu | 1 |
+| 48 | uma | 1 |
+| 49 | untuk | 1 |
+| 50 | ó | 1 |
+| 51 | ada | 2 |
+| 52 | aku | 2 |
+| 53 | ami | 2 |
+| 54 | au | 2 |
+| 55 | bai | 2 |
+| 56 | baik | 2 |
+| 57 | bee | 2 |
+| 58 | boot | 2 |
+| 59 | bulak | 2 |
+| 60 | busa | 2 |
+| 61 | dua | 2 |
+| 62 | eskola | 2 |
+| 63 | etu | 2 |
+| 64 | fatin | 2 |
+| 65 | fo | 2 |
+| 66 | fuma | 2 |
+| 67 | gosta | 2 |
+| 68 | hat | 2 |
+| 69 | hemi | 2 |
+| 70 | hitu | 2 |
+| 71 | ini | 2 |
+| 72 | kanin | 2 |
+| 73 | la | 2 |
+| 74 | labele | 2 |
+| 75 | ladauk | 2 |
+| 76 | mai | 2 |
+| 77 | nain | 2 |
+| 78 | nee | 2 |
+| 79 | nen | 2 |
+| 80 | osan | 2 |
+| 81 | pagi | 2 |
+| 82 | sepatu | 2 |
+| 83 | sepuluh | 2 |
+| 84 | sia | 2 |
+| 85 | sini | 2 |
+| 86 | tebes | 2 |
+| 87 | tolu | 2 |
+| 88 | ualu | 2 |
+| 89 | apakah | 3 |
+| 90 | hau | 3 |
+| 91 | hodi | 3 |
+| 92 | kamu | 3 |
+| 93 | koalia | 3 |
+| 94 | lima | 3 |
+| 95 | maka | 3 |
+| 96 | nia | 3 |
+| 97 | oan | 3 |
+| 98 | paham | 3 |
+| 99 | presija | 3 |
+| 100 | selamat | 3 |
+| 101 | ak | 4 |
+| 102 | betty | 4 |
+| 103 | bondia | 4 |
+| 104 | han | 4 |
+| 105 | ita | 4 |
+| 106 | kasih | 4 |
+| 107 | obrigada | 4 |
+| 108 | obrigadu | 4 |
+| 109 | rua | 4 |
+| 110 | sanulu | 4 |
+| 111 | terima | 4 |
+| 112 | ema | 5 |
+| 113 | imi | 5 |
+| 114 | ka | 6 |
+| 115 | karee | 6 |
+| 116 | sira | 6 |
+| 117 | e | 7 |
+| 118 | ida ne'e | 7 |
+| 119 | komprende | 7 |
+| 120 | ne | 7 |
+| 121 | saya | 7 |
+| 122 | di | 8 |
+| 123 | ida | 8 |
+| 124 | ida ne'ebá | 8 |
+| 125 | lae | 8 |
+| 126 | iha ne'e | 9 |
+| 127 | iha ne'ebá | 10 |
+| 128 | iha | 11 |
+| 129 | sé | 11 |
+| 130 | saida | 12 |
+| 131 | iha ne'ebé | 13 |
+| 132 | bainhira | 14 |
+| 133 | oinsá | 15 |
+| 134 | la'ós | 16 |
+| 135 | hotu | 17 |
+| 136 | barak | 18 |
+| 137 | balu | 19 |
+| 138 | uitoan de'it | 20 |
+| 139 | ha | 21 |
+| 140 | seluk | 21 |
+| 141 | u | 21 |
+| 142 | haat | 25 |
+| 143 | naruk | 28 |
+| 144 | luan | 29 |
+| 145 | mahar | 30 |
+| 146 | todan | 31 |
+| 147 | ki'ik | 32 |
+| 148 | badak | 33 |
+| 149 | klo'ot | 34 |
+| 150 | mihis | 35 |
+| 151 | feto | 36 |
+| 152 | mane | 37 |
+| 153 | labarik | 39 |
+| 154 | la'en | 40 |
+| 155 | fe'en | 41 |
+| 156 | aman | 43 |
+| 157 | animál | 44 |
+| 158 | ikan | 45 |
+| 159 | manu-rade | 46 |
+| 160 | asu | 47 |
+| 161 | lafaek | 48 |
+| 162 | samea | 49 |
+| 163 | lombriga | 50 |
+| 164 | ai | 51 |
+| 165 | ai-laran | 52 |
+| 166 | patpat | 53 |
+| 167 | ai-fuan | 54 |
+| 168 | fini | 55 |
+| 169 | ai-tahan | 56 |
+| 170 | abut | 57 |
+| 171 | ai-funan | 59 |
+| 172 | du'ut | 60 |
+| 173 | tali | 61 |
+| 174 | kulit | 62 |
+| 175 | isin | 63 |
+| 176 | ra'an | 64 |
+| 177 | ru'in | 65 |
+| 178 | bokur | 66 |
+| 179 | manu-tolun | 67 |
+| 180 | dikur | 68 |
+| 181 | ikun | 69 |
+| 182 | fulun | 70 |
+| 183 | fu'uk | 71 |
+| 184 | ulun | 72 |
+| 185 | tilun | 73 |
+| 186 | matan | 74 |
+| 187 | inus | 75 |
+| 188 | ibun | 76 |
+| 189 | nehan | 77 |
+| 190 | nanal | 78 |
+| 191 | kukun | 79 |
+| 192 | ain | 80 |
+| 193 | ain-tu'ur | 82 |
+| 194 | liman | 83 |
+| 195 | liras | 84 |
+| 196 | kabun | 85 |
+| 197 | laran-manas | 86 |
+| 198 | kakorok | 87 |
+| 199 | kotuk | 88 |
+| 200 | susu | 89 |
+| 201 | fuan | 90 |
+| 202 | aten | 91 |
+| 203 | hemu | 92 |
+| 204 | tata | 94 |
+| 205 | tafui | 96 |
+| 206 | muta | 97 |
+| 207 | huu | 98 |
+| 208 | dada iis | 99 |
+| 209 | hamnasa | 100 |
+| 210 | hare'e | 101 |
+| 211 | rona | 102 |
+| 212 | hatene | 103 |
+| 213 | hanoin | 104 |
+| 214 | sente | 105 |
+| 215 | ta'uk | 106 |
+| 216 | moris | 108 |
+| 217 | mate | 109 |
+| 218 | atu | 110 |
+| 219 | funu | 111 |
+| 220 | appendix:tetum swadesh list | 115 |
+| 221 | ke'e | 118 |
+| 222 | nani | 119 |
+| 223 | semo | 120 |
+| 224 | la'o | 121 |
+| 225 | toba | 123 |
+| 226 | tu'ur | 124 |
+| 227 | hamri'ik | 125 |
+| 228 | fila | 126 |
+| 229 | monu | 127 |
+| 230 | ka'er | 129 |
+| 231 | fase | 132 |
+| 232 | hamo'os | 133 |
+| 233 | dada | 134 |
+| 234 | dudu | 135 |
+| 235 | so'e | 136 |
+| 236 | kesi | 137 |
+| 237 | kose | 138 |
+| 238 | sura | 139 |
+| 239 | dehan | 140 |
+| 240 | kanta | 141 |
+| 241 | joga | 142 |
+| 242 | namlele | 143 |
+| 243 | suli | 144 |
+| 244 | toos | 145 |
+| 245 | bo'ok | 146 |
+| 246 | fulan | 148 |
+| 247 | fitun | 149 |
+| 248 | be'e | 150 |
+| 249 | udan | 151 |
+| 250 | mota | 152 |
+| 251 | lagoa | 153 |
+| 252 | tasi | 154 |
+| 253 | masin | 155 |
+| 254 | fatuk | 156 |
+| 255 | rai-henek | 157 |
+| 256 | rai-rahun | 158 |
+| 257 | dai | 159 |
+| 258 | kalohan | 160 |
+| 259 | lalehan | 162 |
+| 260 | anin | 163 |
+| 261 | neve | 164 |
+| 262 | jelu | 165 |
+| 263 | suar | 166 |
+| 264 | ahi | 167 |
+| 265 | ahu | 168 |
+| 266 | sunu | 169 |
+| 267 | dalan | 170 |
+| 268 | foho | 171 |
+| 269 | me'an | 172 |
+| 270 | verde | 173 |
+| 271 | kinur | 174 |
+| 272 | mutin | 175 |
+| 273 | metan | 176 |
+| 274 | kalan | 177 |
+| 275 | tinan | 179 |
+| 276 | manas | 180 |
+| 277 | malirin | 181 |
+| 278 | nakonu | 182 |
+| 279 | foun | 183 |
+| 280 | katuas | 184 |
+| 281 | tuan | 184 |
+| 282 | diat | 185 |
+| 283 | a'at | 186 |
+| 284 | dodok | 187 |
+| 285 | fo'er | 188 |
+| 286 | tasak | 191 |
+| 287 | mamuk | 192 |
+| 288 | mos | 193 |
+| 289 | bokon | 194 |
+| 290 | maran | 195 |
+| 291 | lo'os | 196 |
+| 292 | besik | 197 |
+| 293 | do'ok | 198 |
+| 294 | karuk | 200 |
+| 295 | ho | 203 |
+| 296 | no | 204 |
+| 297 | tanba | 206 |
+| 298 | naran | 207 |
+| 299 | aat | 999999 |
+| 300 | ade | 999999 |
+| 301 | agora | 999999 |
+| 302 | ahin | 999999 |
+| 303 | anemus | 999999 |
+| 304 | atus | 999999 |
+| 305 | baa | 999999 |
+| 306 | batar | 999999 |
+| 307 | be | 999999 |
+| 308 | betek | 999999 |
+| 309 | boot sira | 999999 |
+| 310 | buka | 999999 |
+| 311 | dadi | 999999 |
+| 312 | depois | 999999 |
+| 313 | di'ak | 999999 |
+| 314 | diak | 999999 |
+| 315 | doben | 999999 |
+| 316 | dook | 999999 |
+| 317 | dulun | 999999 |
+| 318 | dun | 999999 |
+| 319 | emi | 999999 |
+| 320 | ferik | 999999 |
+| 321 | fetu | 999999 |
+| 322 | fota | 999999 |
+| 323 | fulin | 999999 |
+| 324 | futun | 999999 |
+| 325 | hahu | 999999 |
+| 326 | hakat | 999999 |
+| 327 | hakerek | 999999 |
+| 328 | haksolok | 999999 |
+| 329 | hala | 999999 |
+| 330 | halak | 999999 |
+| 331 | haluha | 999999 |
+| 332 | hanan | 999999 |
+| 333 | hanesan | 999999 |
+| 334 | hare | 999999 |
+| 335 | hasoru | 999999 |
+| 336 | hatur | 999999 |
+| 337 | hetan | 999999 |
+| 338 | hili | 999999 |
+| 339 | ho? | 999999 |
+| 340 | husi | 999999 |
+| 341 | ika | 999999 |
+| 342 | in | 999999 |
+| 343 | ina | 999999 |
+| 344 | kraik | 999999 |
+| 345 | lee | 999999 |
+| 346 | leten | 999999 |
+| 347 | livro | 999999 |
+| 348 | loro | 999999 |
+| 349 | los | 999999 |
+| 350 | manu | 999999 |
+| 351 | mas | 999999 |
+| 352 | matak | 999999 |
+| 353 | matan-loron | 999999 |
+| 354 | maten | 999999 |
+| 355 | mean | 999999 |
+| 356 | merkadu | 999999 |
+| 357 | nabilan | 999999 |
+| 358 | nada | 999999 |
+| 359 | ne'e | 999999 |
+| 360 | neen | 999999 |
+| 361 | onde | 999999 |
+| 362 | raan | 999999 |
+| 363 | rai | 999999 |
+| 364 | rain | 999999 |
+| 365 | rihun | 999999 |
+| 366 | roo | 999999 |
+| 367 | ruin | 999999 |
+| 368 | sasan | 999999 |
+| 369 | sim | 999999 |
+| 370 | simu | 999999 |
+| 371 | sosa | 999999 |
+| 372 | surat | 999999 |
+| 373 | surik | 999999 |
+| 374 | sá | 999999 |
+| 375 | tahan | 999999 |
+| 376 | taka | 999999 |
+| 377 | taka laran | 999999 |
+| 378 | talun | 999999 |
+| 379 | tehin | 999999 |
+| 380 | temi | 999999 |
+| 381 | tempu | 999999 |
+| 382 | to'o | 999999 |
+| 383 | tobah | 999999 |
+| 384 | tobin | 999999 |
+| 385 | tobos | 999999 |
+| 386 | tolok | 999999 |
+| 387 | tomak | 999999 |
+| 388 | walu | 999999 |

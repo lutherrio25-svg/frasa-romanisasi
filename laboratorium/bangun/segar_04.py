@@ -10,7 +10,7 @@ import io, os, re, json
 R = "C:/Users/STAR Corps/Documents/frasa"
 K4 = os.path.join(R, "kamus", "04-tata-bahasa")
 K4M = os.path.join(K4, "mesin")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 nkey = lambda w: re.sub(r"\s+", " ", __import__("unicodedata").normalize("NFC", w.strip().lower()))
 
 # ============ 1) LABEL dari pengetahuan ============

@@ -11,7 +11,7 @@ import io, os, re, json, unicodedata
 from collections import defaultdict, Counter
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 PAR = os.path.join(R, "laboratorium", "korpus-paralel")
 import sys
@@ -66,7 +66,7 @@ for f in sorted(os.listdir(M)):
             d[nkey(r["kata"])] = re.sub(r"\s*\([^)]*\)", "", str(a).split(",")[0]).strip()
 
 arsip = ["", "## 4. Arsip sumber per bahasa (dari file yang digabung ke bank, 2026-12-12)",
-         "", "> Semua kata kini hidup di `01-kata/<lang>-N.md` (campur semua sumber).",
+         "", "> Semua kata kini hidup di `07-terverifikasi/<lang>-N.md` (campur semua sumber).",
          "> Bagian sumber+lisensi dari file lama diarsipkan di bawah.", ""]
 n_baru_total = 0
 for f in sorted(os.listdir(K1)):

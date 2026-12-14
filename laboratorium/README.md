@@ -6,8 +6,8 @@ mengukur kualitasnya. Mesin produknya sendiri ada di `../mesin/`: `romanisasi.py
 
 > Sejarah: folder ini pernah berisi engine kamus Latin SEA era `bank-kata/`
 > (`kamus_latin_id.py` dkk). **bank-kata dibuang operator 2026-12-10** dan
-> alatnya ikut dihapus — datanya kini hidup di bank `../kamus/01-kata/`
-> (137.590 baris, 14 bahasa). Lihat `../kamus/01-kata/sumber-kata.md`.
+> alatnya ikut dihapus — datanya kini hidup di bank `../kamus/07-terverifikasi/`
+> (137.590 baris, 14 bahasa). Lihat `../kamus/07-terverifikasi/sumber-kata.md`.
 
 ## Struktur
 

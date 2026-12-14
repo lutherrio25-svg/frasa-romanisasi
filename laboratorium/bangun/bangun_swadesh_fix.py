@@ -5,7 +5,7 @@ import io, os, re, sys, json, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 SW = os.path.join(R, "laboratorium", "sumber", "swadesh")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K4M = os.path.join(R, "kamus", "04-tata-bahasa", "mesin")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))
@@ -54,7 +54,7 @@ def ekstrak_rom_my(path):
 
 # Swadesh Indonesia
 import subprocess
-teks = subprocess.run(["git", "show", "5970e73:kamus/01-kata/indonesian.md"],
+teks = subprocess.run(["git", "show", "5970e73:kamus/07-terverifikasi/indonesian.md"],
                       capture_output=True, text=True, cwd=R, encoding="utf-8").stdout
 id_map = {}
 for ln in teks.splitlines():

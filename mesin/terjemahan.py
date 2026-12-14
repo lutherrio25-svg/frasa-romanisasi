@@ -5,7 +5,7 @@ Kaskade keyakinan per token:
   1. label jenis (04/label-<lang>.json): nama/toponim/merek -> JANGAN diterjemahkan
   2. POS konteks (tagger) -> pilih padanan yang GOLONGAN POS Indonesia-nya cocok:
      a. kandidat (03/mesin) yang POS Indonesia-nya cocok dengan POS sumber
-     b. Arti sah bank (01-kata) bila tak ada konflik POS
+     b. Arti sah bank (07-terverifikasi) bila tak ada konflik POS
      c. kandidat peringkat 1
      d. arti bank apa adanya (jaring pengaman)
   3. Aturan tata bahasa: negator + nomina -> "bukan"; negator + lainnya -> "tidak"
@@ -475,9 +475,9 @@ def muat(kode):
     nama = KODE_FILE.get(kode, kode)
     bank = {}
     rom_alias = {}                      # jalur 2: aksara -> romanisasi -> id
-    for f in sorted(os.listdir(os.path.join(KAMUS, "01-kata"))):
+    for f in sorted(os.listdir(os.path.join(KAMUS, "07-terverifikasi"))):
         if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
-            for ln in io.open(os.path.join(KAMUS, "01-kata", f), encoding="utf-8").read().splitlines():
+            for ln in io.open(os.path.join(KAMUS, "07-terverifikasi", f), encoding="utf-8").read().splitlines():
                 m = re.match(r"^\| \d+ \| ([^|]+?) \| ([^|]*?) \| ([^|]*?) \| (\d+) \|$", ln)
                 if m:
                     isi = (m.group(2).strip(), m.group(3).strip(), int(m.group(4)))
@@ -847,12 +847,12 @@ def _pilih_en(kode, k, g):
 _KAMUS_SEG = {}
 def _segmen_kamus(kode, potongan):
     """Segmentasi greedy longest-match utk aksara tanpa spasi (km/my/lo) —
-    basis: kata bank 01-kata + inventaris 05 bahasa itu; sisa = token karakter."""
+    basis: kata bank 07-terverifikasi + inventaris 05 bahasa itu; sisa = token karakter."""
     if kode not in _KAMUS_SEG:
         s = set()
         dasar = os.path.join(_DATA, "kamus")
         nama = KODE_FILE.get(kode, kode)
-        d1 = os.path.join(dasar, "01-kata")
+        d1 = os.path.join(dasar, "07-terverifikasi")
         for f in os.listdir(d1):
             if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
                 for ln in io.open(os.path.join(d1, f), encoding="utf-8", errors="ignore"):

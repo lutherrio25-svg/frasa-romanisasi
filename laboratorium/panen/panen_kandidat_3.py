@@ -10,7 +10,7 @@ import io, os, re, sys, json, unicodedata
 R = "C:/Users/STAR Corps/Documents/frasa"
 KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", w.strip().lower()))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \|")
 BATAS = 50000

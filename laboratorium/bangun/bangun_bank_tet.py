@@ -6,12 +6,12 @@ konsep Swadesh (1 = paling universal; BUKAN korpus — dicatat jujur di header).
 import io, os, re, json, subprocess
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 d = json.load(io.open(os.path.join(R, "laboratorium", "sumber", "swadesh_wiktionary.json"), encoding="utf-8"))
 gloss, sw = d["gloss"], d["sw"]
 
 # Swadesh Indonesia dari git (pra-dedupe, 207 konsep)
-teks = subprocess.run(["git", "show", "5970e73:kamus/01-kata/indonesian.md"],
+teks = subprocess.run(["git", "show", "5970e73:kamus/07-terverifikasi/indonesian.md"],
                       capture_output=True, text=True, cwd=R, encoding="utf-8").stdout
 id_map = {}
 for ln in teks.splitlines():

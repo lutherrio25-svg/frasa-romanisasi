@@ -3,7 +3,7 @@
 
 # Audit bank kata — duplikat & penumpukan sumber
 
-## 01-kata (bank utama)
+## 07-terverifikasi (bank utama)
 
 | Bahasa | file | baris | duplikat-dalam-file | duplikat-antar-file | unik |
 |---|---|---|---|---|---|

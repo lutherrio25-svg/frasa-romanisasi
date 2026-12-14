@@ -20,14 +20,14 @@ File sumber: `../../laboratorium/sumber/swadesh_wiktionary.json`
 |---|---|---|---|
 | `tet` Tetum | **207** | lengkap | — |
 | `tl` Tagalog | **207** | lengkap | — |
-| `vi` Vietnam | **181** | −26 | **RESOLUSI2026-12-10**: render halaman = **206 penuh** (json lama tak terisi25 +1 memang kosong di sumber) — lihat `01-kata/vietnamese.md` |
-| `ms` Melayu | **162** | −45 | **RESOLUSI2026-12-10**: render halaman = **207 PENUH** (json lama kurang45) — lihat `01-kata/malay.md` |
+| `vi` Vietnam | **181** | −26 | **RESOLUSI2026-12-10**: render halaman = **206 penuh** (json lama tak terisi25 +1 memang kosong di sumber) — lihat `07-terverifikasi/vietnamese.md` |
+| `ms` Melayu | **162** | −45 | **RESOLUSI2026-12-10**: render halaman = **207 PENUH** (json lama kurang45) — lihat `07-terverifikasi/malay.md` |
 
 ##2. Provenance bank-kata (riwayat — DIBUANG operator 2026-12-10)
 
 > ⚠️ **DIBUANG operator 2026-12-10 (file basi) — jangan dipulihkan** — seluruh isi `bank-kata/` dihapus dari disk atas perintah operator. Tabel di bawah = catatan provenance sejarah.
 
-Sumber hidup kini = bank `01-kata/<lang>-N.md` (bank lama dibuang —
+Sumber hidup kini = bank `07-terverifikasi/<lang>-N.md` (bank lama dibuang —
 aturan anti-dobel). Semua kurasi **2026-12-10**:
 
 | Bahasa | Lemma | Frasa umum | Sumber utama | Lisensi |
@@ -48,12 +48,12 @@ Isi mentahnya: [`sumber-kata.md [bagian 5]`](sumber-kata.md [bagian 5]).
 
 | Berkas | Isi |
 |---|---|
-| `laboratorium/bench/<kode>/_bench_kata.txt` | sampel kata uji (dari bank 01-kata, urut `Frek`; TANPA arti — aman untuk referensi buta) |
+| `laboratorium/bench/<kode>/_bench_kata.txt` | sampel kata uji (dari bank 07-terverifikasi, urut `Frek`; TANPA arti — aman untuk referensi buta) |
 | `laboratorium/bench/<kode>/_bench_referensi.txt` | referensi BUTA (`kata = arti` per baris; ditulis pihak lain) |
 | `laboratorium/bench/<kode>/_bench_hasil.json` | hasil uji per kata |
 
 > ~~`bank-kata/*_bench_*`~~ **dibuang operator 2026-12-10** — sumber kata bench
-> kini = bank `01-kata` (`bench_kamus.py extract`). Bench mesin (romanisasi vs
+> kini = bank `07-terverifikasi` (`bench_kamus.py extract`). Bench mesin (romanisasi vs
 > lirik Genius) tetap di `frasa/bench_tool.py`.
 
 ##5. Frekuensi — wordfreq3.1.1 + TNC via PyThaiNLP (status terkini2026-12-10)
@@ -91,7 +91,7 @@ Perapian:
 
 ## 4. Arsip sumber per bahasa (dari file yang digabung ke bank, 2026-12-12)
 
-> Semua kata kini hidup di `01-kata/<lang>-N.md` (campur semua sumber).
+> Semua kata kini hidup di `07-terverifikasi/<lang>-N.md` (campur semua sumber).
 > Bagian sumber+lisensi dari file lama diarsipkan di bawah.
 
 ### chinese.md
@@ -549,7 +549,7 @@ bahasa itu keluar lingkup. Laporan cakupan:
 
 - **DIPUTUSKAN** = penutur/operator memilih satu padanan Indonesia (boleh tulis
   sendiri di luar kandidat).
-- Setelah diputuskan: baris diangkat ke bank `01-kata` (kolom `Arti`) lewat
+- Setelah diputuskan: baris diangkat ke bank `07-terverifikasi` (kolom `Arti`) lewat
   `../laboratorium/perbarui_bank.py` atau edit langsung, **lalu catat
   keputusannya di sini** (anti-lupa, seperti pola RESOLUSI di `sumber-kata.md`).
 - Yang ditandai `—` = tidak dipakai di lirik → tidak perlu diterjemahkan.

@@ -32,7 +32,7 @@ inventaris `05` = bahan kamus segmentasi km/lo/my + sumber tier T1-T3 saat token
 > karakter [nama panjang Thai/Khmer/Burma & nama ber-tanda-hubung Rusia].
 
 
-**Peran**: data pendukung & antrian kerja perluasan bank `../01-kata/`.
+**Peran**: data pendukung & antrian kerja perluasan bank `../07-terverifikasi/`.
 
 | Isi | Keterangan |
 |---|---|

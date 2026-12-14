@@ -1,6 +1,6 @@
 # Padanan & bukti — burmese [my]
 
-> Regenerasi otomatis 2026-12-13 dari bank `01-kata` + sumber bukti.
+> Regenerasi otomatis 2026-12-13 dari bank `07-terverifikasi` + sumber bukti.
 > Kolom Bukti: Swadesh [nomor konsep x Swadesh Indonesia, CC BY-SA 4.0] ·
 > glosa/tag Wiktionary (kaikki, CC BY-SA) · Kurasi Sumber Lain [revisi penutur
 > dipersilakan] · turunan arti. Frek = nomor konsep bila dari Swadesh.

@@ -73,7 +73,7 @@ aturan arbiter + daftar jebakan: [`batas-kelas-karakter.md`](../batas-kelas-kara
 
 ## Status
 - ✅ Inventaris + aturan normalisasi: selesai (2026-12-10)
-- ✅ Pemakaian nyata per bahasa hidup di bank `../../01-kata/` (lapisan 1)
+- ✅ Pemakaian nyata per bahasa hidup di bank `../../07-terverifikasi/` (lapisan 1)
 
 ---
 

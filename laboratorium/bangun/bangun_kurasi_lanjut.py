@@ -95,10 +95,10 @@ for nama, baris in KURASI.items():
                 frek[nkey(w)] = int(fr) if fr.isdigit() else 999999
     # kata yang sudah ada di bank
     sudah = set()
-    bagian = sorted(f for f in os.listdir(os.path.join(R, "kamus", "01-kata"))
+    bagian = sorted(f for f in os.listdir(os.path.join(R, "kamus", "07-terverifikasi"))
                     if re.fullmatch(re.escape(nama) + r"-\d+\.md", f))
     for f in bagian:
-        for ln in io.open(os.path.join(R, "kamus", "01-kata", f), encoding="utf-8", errors="ignore"):
+        for ln in io.open(os.path.join(R, "kamus", "07-terverifikasi", f), encoding="utf-8", errors="ignore"):
             m = ROW.match(ln)
             if m:
                 sudah.add(nkey(m.group(1)))
@@ -112,7 +112,7 @@ for nama, baris in KURASI.items():
         print("%-8s 0 baris baru" % nama, flush=True)
         continue
     # tulis ke bagian TERAKHIR [nanti dirapikan urut oleh rapikan_01]
-    tujuan = os.path.join(R, "kamus", "01-kata", bagian[-1])
+    tujuan = os.path.join(R, "kamus", "07-terverifikasi", bagian[-1])
     n0 = sum(1 for ln in io.open(tujuan, encoding="utf-8", errors="ignore") if ROW.match(ln))
     with io.open(tujuan, "a", encoding="utf-8", newline="\n") as fh:
         for i, (w, rom, arti, fr) in enumerate(baru, n0 + 1):

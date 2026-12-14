@@ -41,4 +41,4 @@ padanan arti di `01`). Arbiter batas antar kelas:
 
 ## Konsumen
 
-`mesin/romanisasi.py` (kaidah per aksara) · `mesin/terjemahan.py` (normalisasi masukan + `_kunci`) · `01-kata` (validasi bentuk kata) · **gerbang: `alat/uji_tahap1.py`**.
+`mesin/romanisasi.py` (kaidah per aksara) · `mesin/terjemahan.py` (normalisasi masukan + `_kunci`) · `07-terverifikasi` (validasi bentuk kata) · **gerbang: `alat/uji_tahap1.py`**.

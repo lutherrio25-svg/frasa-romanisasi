@@ -12,20 +12,20 @@
   "kamus/04-tata-bahasa/frasa-umum.json",
   "kamus/04-tata-bahasa/label-indonesian.json",
   "kamus/04-tata-bahasa/mesin/pos-indonesian-1.jsonl",
-  "kamus/01-kata/indonesian-1.md",
-  "kamus/01-kata/indonesian-2.md",
+  "kamus/07-terverifikasi/indonesian-1.md",
+  "kamus/07-terverifikasi/indonesian-2.md",
   "kamus/03-arti-dan-bukti/mesin/online-cache.json"
  ],
  "bahasa": {
   "id": [
-   "kamus/01-kata/indonesian-1.md",
-   "kamus/01-kata/indonesian-2.md",
+   "kamus/07-terverifikasi/indonesian-1.md",
+   "kamus/07-terverifikasi/indonesian-2.md",
    "kamus/04-tata-bahasa/label-indonesian.json",
    "kamus/04-tata-bahasa/mesin/pos-indonesian-1.jsonl",
    "kamus/05-perluasan-frekuensi/inventaris-indonesian.txt"
   ],
   "en": [
-   "kamus/01-kata/english-1.md",
+   "kamus/07-terverifikasi/english-1.md",
    "kamus/04-tata-bahasa/label-english.json",
    "kamus/04-tata-bahasa/mesin/pos-english-1.jsonl",
    "kamus/04-tata-bahasa/mesin/pos-english-2.jsonl",
@@ -38,8 +38,8 @@
    "laboratorium/mesin/frasa-en-1.jsonl"
   ],
   "ja": [
-   "kamus/01-kata/japanese-1.md",
-   "kamus/01-kata/japanese-2.md",
+   "kamus/07-terverifikasi/japanese-1.md",
+   "kamus/07-terverifikasi/japanese-2.md",
    "kamus/04-tata-bahasa/label-japanese.json",
    "kamus/04-tata-bahasa/mesin/pos-japanese-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-japanese-4.jsonl",
@@ -52,7 +52,7 @@
    "laboratorium/mesin/frasa-ja-1.jsonl"
   ],
   "ko": [
-   "kamus/01-kata/korean-1.md",
+   "kamus/07-terverifikasi/korean-1.md",
    "kamus/04-tata-bahasa/label-korean.json",
    "kamus/04-tata-bahasa/mesin/pos-korean-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-korean-3.jsonl",
@@ -63,7 +63,7 @@
    "laboratorium/mesin/frasa-ko-1.jsonl"
   ],
   "zh": [
-   "kamus/01-kata/chinese-1.md",
+   "kamus/07-terverifikasi/chinese-1.md",
    "kamus/04-tata-bahasa/label-chinese.json",
    "kamus/04-tata-bahasa/mesin/pos-chinese-1.jsonl",
    "kamus/04-tata-bahasa/mesin/pos-chinese-2.jsonl",
@@ -80,7 +80,7 @@
    "laboratorium/mesin/frasa-zh-1.jsonl"
   ],
   "th": [
-   "kamus/01-kata/thai-1.md",
+   "kamus/07-terverifikasi/thai-1.md",
    "kamus/04-tata-bahasa/label-thai.json",
    "kamus/04-tata-bahasa/mesin/pos-thai-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-thai-1.jsonl",
@@ -93,7 +93,7 @@
    "laboratorium/mesin/frasa-th-1.jsonl"
   ],
   "ms": [
-   "kamus/01-kata/malay-1.md",
+   "kamus/07-terverifikasi/malay-1.md",
    "kamus/04-tata-bahasa/label-malay.json",
    "kamus/04-tata-bahasa/mesin/pos-malay-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-malay-1.jsonl",
@@ -107,7 +107,7 @@
    "laboratorium/mesin/frasa-ms-1.jsonl"
   ],
   "tl": [
-   "kamus/01-kata/tagalog-1.md",
+   "kamus/07-terverifikasi/tagalog-1.md",
    "kamus/04-tata-bahasa/label-tagalog.json",
    "kamus/04-tata-bahasa/mesin/pos-tagalog-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tagalog-1.jsonl",
@@ -119,7 +119,7 @@
    "laboratorium/mesin/frasa-tl-1.jsonl"
   ],
   "vi": [
-   "kamus/01-kata/vietnamese-1.md",
+   "kamus/07-terverifikasi/vietnamese-1.md",
    "kamus/04-tata-bahasa/label-vietnamese.json",
    "kamus/04-tata-bahasa/mesin/pos-vietnamese-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-vietnamese-1.jsonl",
@@ -132,8 +132,8 @@
    "laboratorium/mesin/frasa-vi-1.jsonl"
   ],
   "ru": [
-   "kamus/01-kata/russian-1.md",
-   "kamus/01-kata/russian-2.md",
+   "kamus/07-terverifikasi/russian-1.md",
+   "kamus/07-terverifikasi/russian-2.md",
    "kamus/04-tata-bahasa/label-russian.json",
    "kamus/04-tata-bahasa/mesin/pos-russian-1.jsonl",
    "kamus/04-tata-bahasa/mesin/pos-russian-2.jsonl",
@@ -151,7 +151,7 @@
    "laboratorium/mesin/frasa-ru-1.jsonl"
   ],
   "km": [
-   "kamus/01-kata/khmer-1.md",
+   "kamus/07-terverifikasi/khmer-1.md",
    "kamus/04-tata-bahasa/label-khmer.json",
    "kamus/04-tata-bahasa/mesin/pos-khmer-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-2.jsonl",
@@ -161,7 +161,7 @@
    "laboratorium/mesin/frasa-km-1.jsonl"
   ],
   "lo": [
-   "kamus/01-kata/lao-1.md",
+   "kamus/07-terverifikasi/lao-1.md",
    "kamus/04-tata-bahasa/label-lao.json",
    "kamus/04-tata-bahasa/mesin/pos-lao-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-lao-2.jsonl",
@@ -170,7 +170,7 @@
    "laboratorium/mesin/ibm1-lo.jsonl"
   ],
   "my": [
-   "kamus/01-kata/burmese-1.md",
+   "kamus/07-terverifikasi/burmese-1.md",
    "kamus/04-tata-bahasa/label-burmese.json",
    "kamus/04-tata-bahasa/mesin/pos-burmese-1.jsonl",
    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-2.jsonl",
@@ -180,7 +180,7 @@
    "laboratorium/mesin/frasa-my-1.jsonl"
   ],
   "tet": [
-   "kamus/01-kata/tetum-1.md",
+   "kamus/07-terverifikasi/tetum-1.md",
    "kamus/04-tata-bahasa/label-tetum.json",
    "kamus/04-tata-bahasa/mesin/pos-tetum-1.jsonl",
    "kamus/05-perluasan-frekuensi/inventaris-tetum.txt",

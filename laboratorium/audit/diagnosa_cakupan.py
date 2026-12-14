@@ -10,7 +10,7 @@ sys_path = R
 import sys
 sys.path.insert(0, sys_path)
 from terjemahan import tokenisasi as _tok_mesin
-K1 = R + "/kamus/01-kata"
+K1 = R + "/kamus/07-terverifikasi"
 M3 = R + "/kamus/03-arti-dan-bukti/mesin"
 norm = lambda w: unicodedata.normalize("NFC", w).strip().lower()
 

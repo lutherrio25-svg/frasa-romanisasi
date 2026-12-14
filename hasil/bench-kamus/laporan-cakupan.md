@@ -1,4 +1,4 @@
-# Laporan cakupan bank 01-kata (lapisan 5)
+# Laporan cakupan bank 07-terverifikasi (lapisan 5)
 
 Sampel: lirik Genius (cache bench) + kalimat 02-kalimat · dihitung 2026-12-13
 

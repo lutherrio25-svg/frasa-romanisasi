@@ -9,7 +9,7 @@ yang sama dipakai semua bahasa, CC BY-SA 4.0).
 | Sumber | Peran | Lisensi |
 |---|---|---|
 | Wiktionary — daftar Swadesh per bahasa (Module:Swadesh/data/* & Appendix) | kata per bahasa per № konsep | CC BY-SA 4.0 |
-| Swadesh Indonesia (`../01-kata/indonesian.md`) | **padanan arti** (sisi Indonesia) | CC BY-SA 4.0 |
+| Swadesh Indonesia (`../07-terverifikasi/indonesian.md`) | **padanan arti** (sisi Indonesia) | CC BY-SA 4.0 |
 | Kurasi penutur (bank lama ms/tl/vi) | padanan + frasa untuk 3 file bank | kurasi sendiri |
 
 ## 2. Koreksi ejaan baku KBBI (sisi Indonesia — keputusan lapisan ejaan-baku)

@@ -10,7 +10,7 @@ import io, os, re, json, unicodedata
 from collections import Counter
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 K4M = os.path.join(R, "kamus", "04-tata-bahasa", "mesin")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))

@@ -32,8 +32,8 @@ for ln in zo.read("omw-1.4/msa/wn-data-ind.tab").decode("utf-8", "ignore").split
 
 # kunci 03: kata -> arti bank
 def kunci(nama_file):
-    """kunci = Arti terkurasi di bank 01-kata (bukan mesin!)"""
-    K1 = R + "/kamus/01-kata"
+    """kunci = Arti terkurasi di bank 07-terverifikasi (bukan mesin!)"""
+    K1 = R + "/kamus/07-terverifikasi"
     k = {}
     for f in sorted(os.listdir(K1)):
         if re.fullmatch(re.escape(nama_file) + r"-\d+\.md", f):

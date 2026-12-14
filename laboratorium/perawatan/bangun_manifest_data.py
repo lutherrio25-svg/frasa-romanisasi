@@ -15,7 +15,7 @@ KODE_FILE = {"id": "indonesian", "en": "english", "ja": "japanese", "ko": "korea
              "my": "burmese", "tet": "tetum"}
 # pola per bahasa: {nama} = nama file penuh · {kode} = kode 2 huruf
 POLA_BAHASA = [
- "kamus/01-kata/{nama}-*.md",
+ "kamus/07-terverifikasi/{nama}-*.md",
  "kamus/04-tata-bahasa/label-{nama}.json",
  "kamus/04-tata-bahasa/mesin/pos-{nama}-*.jsonl",
  "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-{nama}-*.jsonl",
@@ -36,7 +36,7 @@ BERGABUNG = [
  "kamus/04-tata-bahasa/frasa-umum.json",
  "kamus/04-tata-bahasa/label-indonesian.json",
  "kamus/04-tata-bahasa/mesin/pos-indonesian-*.jsonl",
- "kamus/01-kata/indonesian-*.md",
+ "kamus/07-terverifikasi/indonesian-*.md",
  "kamus/03-arti-dan-bukti/mesin/online-cache.json",
 ]
 

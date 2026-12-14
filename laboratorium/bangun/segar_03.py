@@ -7,7 +7,7 @@
 import io, os, re, json, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K4M = os.path.join(R, "kamus", "04-tata-bahasa", "mesin")
 V = os.path.join(R, "kamus", "03-arti-dan-bukti")
 KP = os.path.join(R, "laboratorium", "korpus-paralel")
@@ -96,7 +96,7 @@ for nama, kode in KODE.items():
                 if m:
                     rows.append((m.group(1), m.group(3), m.group(4)))
     out = ["# Padanan & bukti — %s [%s]" % (nama, kode), "",
-           "> Regenerasi otomatis 2026-12-13 dari bank `01-kata` + sumber bukti.",
+           "> Regenerasi otomatis 2026-12-13 dari bank `07-terverifikasi` + sumber bukti.",
            "> Kolom Bukti: Swadesh [nomor konsep x Swadesh Indonesia, CC BY-SA 4.0] ·",
            "> glosa/tag Wiktionary (kaikki, CC BY-SA) · Kurasi Sumber Lain [revisi penutur",
            "> dipersilakan] · turunan arti. Frek = nomor konsep bila dari Swadesh.",

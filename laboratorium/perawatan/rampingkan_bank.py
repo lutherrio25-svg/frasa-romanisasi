@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """RAMPINGKAN BANK (operator 2026-12-12 'gas'):
-- 01-kata/<lang>-N.md = hanya baris bermakna: Arti != '—' ATAU Tier-1 (Frek<=10.000)
+- 07-terverifikasi/<lang>-N.md = hanya baris bermakna: Arti != '—' ATAU Tier-1 (Frek<=10.000)
 - sisanya (inventaris panjang) -> 05-perluasan-frekuensi/inventaris-<lang>.txt
   (baris: kata<TAB>frek — fungsi audit cakupan tetap hidup)
 - kolom Romanisasi tetap pada baris tersimpan (tampilan audit); cache rom penuh
@@ -9,7 +9,7 @@ Mesin TIDAK berubah (perilaku identik: baris '—' = tak ada baris utk mesin).""
 import io, os, re, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFKC", w.strip().lower()))
 ROW = re.compile(r"^\| \d+ \| ([^|]+) \| ([^|]*) \| ([^|]*) \| (\d+) \|$")

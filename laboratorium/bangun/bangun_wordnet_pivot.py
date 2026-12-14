@@ -10,7 +10,7 @@ import io, os, re, json, zipfile, unicodedata, sys
 R = "C:/Users/STAR Corps/Documents/frasa"
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
 INV = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 nkey = lambda w: re.sub(r"\s+", " ", unicodedata.normalize("NFC", w.strip().lower()))

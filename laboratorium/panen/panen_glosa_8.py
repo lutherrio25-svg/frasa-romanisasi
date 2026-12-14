@@ -1,18 +1,18 @@
 # -*- coding: utf-8 -*-
 """PANEN GLOSA-PERSIS 8 BAHASA dari kaikki penuh [adaptasi bangun_bank_sea]:
-1) glosa persis makna inti -> arti kurasi [tier gloss-sense] -> MERGE ke 01-kata
+1) glosa persis makna inti -> arti kurasi [tier gloss-sense] -> MERGE ke 07-terverifikasi
 2) translations field -> EN -> ID [peta padanan-en-indonesian] -> kandidat
    PERLU VERIFIKASI di mesin/ — HANYA yang punya petakan EN->ID [yang berguna],
    DIBAGI maks 50.000 baris per file [aturan: bagi file agar muat git].
 Sumber: laboratorium/sumber/kaikki-baru [Wiktionary, CC BY-SA].
-Keluar: 01-kata/<lang>-N.md [merge] · mesin/padanan-kandidat-<lang>-N.jsonl
+Keluar: 07-terverifikasi/<lang>-N.md [merge] · mesin/padanan-kandidat-<lang>-N.jsonl
        [bagian lanjut, loader glob otomatis]."""
 import io, os, re, sys, json, unicodedata
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 KJ = os.path.join(R, "laboratorium", "sumber", "kaikki-baru")
 M = os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin")
-K1 = os.path.join(R, "kamus", "01-kata")
+K1 = os.path.join(R, "kamus", "07-terverifikasi")
 K5 = os.path.join(R, "kamus", "05-perluasan-frekuensi")
 sys.path.insert(0, os.path.join(R, "mesin"))
 from terjemahan import romanisasi_baris

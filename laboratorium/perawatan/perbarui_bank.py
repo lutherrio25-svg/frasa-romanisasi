@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""perbarui_bank.py — pipeline mutu bank 01-kata (batch terukur, ambang >80%).
+"""perbarui_bank.py — pipeline mutu bank 07-terverifikasi (batch terukur, ambang >80%).
 
 Alur:
   1. Ukur akurasi kandidat per bahasa vs kunci jawaban 03 (filter F1 tunggal & F2
@@ -18,7 +18,7 @@ import io, os, re, sys, json, unicodedata
 from datetime import date
 
 KAMUS = "C:/Users/STAR Corps/Documents/frasa/kamus"
-K1 = KAMUS + "/01-kata"
+K1 = KAMUS + "/07-terverifikasi"
 K3 = KAMUS + "/03-arti-dan-bukti"
 M3 = K3 + "/mesin"
 LAPORAN = "C:/Users/STAR Corps/Documents/frasa/hasil/bench-kamus/perbarui-bank-%s.md" % date.today().isoformat()
@@ -42,7 +42,7 @@ TARGET = ["thai", "japanese", "chinese", "russian", "korean",
 
 
 def baca_baris_bank(nama, tier1_saja=False):
-    # CATATAN 2026-12-12: bank 01-kata kini hanya baris berarti; daftar tier-1
+    # CATATAN 2026-12-12: bank 07-terverifikasi kini hanya baris berarti; daftar tier-1
     # penuh (kata+Frek) ada di 05/inventaris-<nama>.txt — pakai itu utk kandidat.
     baris = {}
     for f in sorted(os.listdir(K1)):
