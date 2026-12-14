@@ -1,8 +1,6 @@
 # thai — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
-> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
-> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -26,14 +24,14 @@
 | 18 | กางเกง | kangkeng | celana | 1644 |
 | 19 | การ | kan | pe- | 2 |
 | 20 | กาลกิณี | kankini | buruk | 15773 |
-| 21 | กำแพง | kamphaeng | dinding | 999999 |
-| 22 | กิน | kin | makan, memakan | 170 |
-| 23 | กิโลกรัม | kilokram | kilogram | 3735 |
-| 24 | กิ่ง | king | dahan | 2845 |
-| 25 | กิ่งไม้ | kingmai | ranting | 5215 |
-| 26 | กู | ku | saya, aku, kawula | 1213 |
-| 27 | ก็ | k | juga | 15 |
-| 28 | ก้าง | kang | tulang | 10807 |
+| 21 | กิน | kin | makan, memakan | 170 |
+| 22 | กิโลกรัม | kilokram | kilogram | 3735 |
+| 23 | กิ่ง | king | dahan | 2845 |
+| 24 | กิ่งไม้ | kingmai | ranting | 5215 |
+| 25 | กู | ku | saya, aku, kawula | 1213 |
+| 26 | ก็ | k | juga | 15 |
+| 27 | ก้าง | kang | tulang | 10807 |
+| 28 | กำแพง | kamphaeng | dinding | 999999 |
 | 29 | ขณะที่ | khanathi | sementara | 617 |
 | 30 | ขน | khon | rambut | 1099 |
 | 31 | ขยิบตา | khayipta | mengedipkan mata | 999999 |
@@ -71,15 +69,15 @@
 | 63 | คอ | kho | leher | 1017 |
 | 64 | คั้น | khan | peras, memeras | 5873 |
 | 65 | คาย | khai | ludah, meludah | 5645 |
-| 66 | คำ | kham | kata | 122 |
-| 67 | คิด | khit | pikir, berpikir | 104 |
-| 68 | คืน | khuen | malam | 361 |
-| 69 | คือ | khue | adalah | 56 |
-| 70 | คุกคาม | khukkham | mengancam | 3178 |
-| 71 | คุณ | khun | kamu, engkau, kau, Anda | 66 |
-| 72 | คู่ | khu | pasang | 396 |
-| 73 | ค่ำ | kham | hari | 1838 |
-| 74 | ค่ำคืน | khamkhuen | malam | 4557 |
+| 66 | คิด | khit | pikir, berpikir | 104 |
+| 67 | คืน | khuen | malam | 361 |
+| 68 | คือ | khue | adalah | 56 |
+| 69 | คุกคาม | khukkham | mengancam | 3178 |
+| 70 | คุณ | khun | kamu, engkau, kau, Anda | 66 |
+| 71 | คู่ | khu | pasang | 396 |
+| 72 | ค่ำ | kham | hari | 1838 |
+| 73 | ค่ำคืน | khamkhuen | malam | 4557 |
+| 74 | คำ | kham | kata | 122 |
 | 75 | ฆ่า | kha | bunuh, membunuh | 828 |
 | 76 | งีบ | ngip | tidur sebentar | 9631 |
 | 77 | งีบหลับ | ngiplap | tidur sebentar | 999999 |
@@ -96,8 +94,8 @@
 | 88 | จาก | chak | dari | 23 |
 | 89 | จาน | chan | piring | 1491 |
 | 90 | จาม | cham | bersin | 5170 |
-| 91 | จำ | cham | ingat | 999999 |
-| 92 | จิตใจ | chitchai | hati | 687 |
+| 91 | จิตใจ | chitchai | hati | 687 |
+| 92 | จำ | cham | ingat | 999999 |
 | 93 | ฉนำ | chanam | tahun | 23230 |
 | 94 | ฉบับเต็ม | chabap tem | lengkap | 999999 |
 | 95 | ฉัน | chan | saya, aku, kawula | 54 |
@@ -142,21 +140,21 @@
 | 134 | ดัน | dan | dorong, mendorong | 1173 |
 | 135 | ดารา | dara | bintang | 1955 |
 | 136 | ดาว | dao | bintang | 577 |
-| 137 | ดำ | dam | hitam | 558 |
-| 138 | ดิถี | dithi | hari | 14706 |
-| 139 | ดิน | din | bumi | 725 |
-| 140 | ดินสอ | dinso | pensil | 5115 |
-| 141 | ดี | di | baik | 52 |
-| 142 | ดีงาม | dingam | baik | 3025 |
-| 143 | ดึง | dueng | tarik, menarik | 1052 |
-| 144 | ดื่ม | duem | minum, meminum | 1221 |
-| 145 | ดุ | du | galak | 2148 |
-| 146 | ดู | du | melihat | 86 |
-| 147 | ดูก | du k | tulang | 999999 |
-| 148 | ดูด | dut | hisap, menghisap | 2422 |
-| 149 | ด้วย | duai | dengan | 29 |
-| 150 | ด้วยความรอบคอบ | duai khwam ropkhop | cermat | 999999 |
-| 151 | ด้วยอารมณ์ขัน | duai ankhan | jenaka | 999999 |
+| 137 | ดิถี | dithi | hari | 14706 |
+| 138 | ดิน | din | bumi | 725 |
+| 139 | ดินสอ | dinso | pensil | 5115 |
+| 140 | ดี | di | baik | 52 |
+| 141 | ดีงาม | dingam | baik | 3025 |
+| 142 | ดึง | dueng | tarik, menarik | 1052 |
+| 143 | ดื่ม | duem | minum, meminum | 1221 |
+| 144 | ดุ | du | galak | 2148 |
+| 145 | ดู | du | melihat | 86 |
+| 146 | ดูก | du k | tulang | 999999 |
+| 147 | ดูด | dut | hisap, menghisap | 2422 |
+| 148 | ด้วย | duai | dengan | 29 |
+| 149 | ด้วยความรอบคอบ | duai khwam ropkhop | cermat | 999999 |
+| 150 | ด้วยอารมณ์ขัน | duai ankhan | jenaka | 999999 |
+| 151 | ดำ | dam | hitam | 558 |
 | 152 | ตก | tok | jatuh | 570 |
 | 153 | ตรง | trong | lurus | 228 |
 | 154 | ตฤๅ | tri | ikan | 999999 |
@@ -175,18 +173,18 @@
 | 167 | ตา | ta | mata | 206 |
 | 168 | ตาย | tai | mati | 253 |
 | 169 | ตาวัน | ta wan | matahari | 999999 |
-| 170 | ตำรวจ | tamruat | polisi | 999999 |
-| 171 | ตี | ti | pukul, memukul | 906 |
-| 172 | ตีน | tin | kaki | 3582 |
-| 173 | ตื่น | tuen | bangun | 1043 |
-| 174 | ตื่นนอน | tuennon | bangun | 7676 |
-| 175 | ตื่นบรรทม | tuen batm | bangun | 999999 |
-| 176 | ตื่นพระบรรทม | tuen phra batm | bangun | 999999 |
-| 177 | ต่าง | tang | lain | 75 |
-| 178 | ต้น | ton | pohon | 430 |
-| 179 | ต้นไม้ | tanamai | pohon | 1150 |
-| 180 | ต้มตุ๋น | tamatun | menipu | 999999 |
-| 181 | ต้อง | tong | harus | 28 |
+| 170 | ตี | ti | pukul, memukul | 906 |
+| 171 | ตีน | tin | kaki | 3582 |
+| 172 | ตื่น | tuen | bangun | 1043 |
+| 173 | ตื่นนอน | tuennon | bangun | 7676 |
+| 174 | ตื่นบรรทม | tuen batm | bangun | 999999 |
+| 175 | ตื่นพระบรรทม | tuen phra batm | bangun | 999999 |
+| 176 | ต่าง | tang | lain | 75 |
+| 177 | ต้น | ton | pohon | 430 |
+| 178 | ต้นไม้ | tanamai | pohon | 1150 |
+| 179 | ต้มตุ๋น | tamatun | menipu | 999999 |
+| 180 | ต้อง | tong | harus | 28 |
+| 181 | ตำรวจ | tamruat | polisi | 999999 |
 | 182 | ถนน | thanon | jalan | 564 |
 | 183 | ถอนหายใจ | thonhaichai | mendesah | 999999 |
 | 184 | ถอนหายใจยาว | thonhaichai yao | mengeluh | 999999 |
@@ -214,38 +212,38 @@
 | 206 | ทั้งหลาย | thanglai | semua | 762 |
 | 207 | ทาง | thang | jalan | 39 |
 | 208 | ทางคอนเซ็ปต์ | thang khonsep | konseptual | 999999 |
-| 209 | ทำ | tham | membuat | 43 |
-| 210 | ทำจมูกฟุดฟิด | tham chamuk futfit | menghidu | 999999 |
-| 211 | ทำด้วยความมั่นใจ | tham duai khwammanchai | dengan yakin | 999999 |
-| 212 | ทำด้วยความรู้สึกท่วมท้น | tham duai khwamrusuek thuamtn | sentimentil | 999999 |
-| 213 | ทำตัว | thamtua | berlaku | 999999 |
-| 214 | ทำตัวกร่าง | thamtua krang | menggertak | 999999 |
-| 215 | ทำตัวเป็นหุ่นเชิด | thamtua pen unchoet | kaki tangan | 999999 |
-| 216 | ทำตาหยี | tham tayi | memicingkan mata | 999999 |
-| 217 | ทำตาเหล่ | tham tahen | memicingkan mata | 999999 |
-| 218 | ทำอาหาร | thamahan | memasak | 999999 |
-| 219 | ทำเล่นๆ | thamlen | main-main | 999999 |
-| 220 | ทำเสียงขึ้นจมูก | tham siang khuen chamuk | mendengus | 999999 |
-| 221 | ทำให้ตื่น | thamhai tuen | membangunkan | 999999 |
-| 222 | ทำให้พอใจ | thamhai phochai | memuaskan | 999999 |
-| 223 | ทำให้หลับ | thamhai lap | menidurkan | 999999 |
-| 224 | ทินกร | thinkn | matahari | 11956 |
-| 225 | ทิพย์ | thip | hari | 2600 |
-| 226 | ที่ | thi | di | 1 |
-| 227 | ที่นั่น | thinan | di sana | 10 |
-| 228 | ที่นี่ | thini | di sini | 9 |
-| 229 | ที่น่าพอใจ | thi naphochai | memuaskan | 999999 |
-| 230 | ที่มีอยู่มากมาย | thi mi yu makmai | banyak | 999999 |
-| 231 | ที่เต็มไปด้วย | thi tempdaiuai | penuh | 999999 |
-| 232 | ที่เป็นนามธรรม | thi pen namtam | abstrak | 999999 |
-| 233 | ที่เหมือนฟองน้ำ | thi emuen fongnam | seperti spons | 999999 |
-| 234 | ที่แท้จริง | thi thaetring | sejati | 999999 |
-| 235 | ที่ใด | thidai | di mana | 999999 |
-| 236 | ที่ไหน | thinai | di mana | 957 |
-| 237 | ทื่อ | thue | tumpul | 6547 |
-| 238 | ทุ | thu | buruk | 4692 |
-| 239 | ท้อง | thong | perut | 1141 |
-| 240 | ท้องฟ้า | thongfa | langit | 2414 |
+| 209 | ทินกร | thinkn | matahari | 11956 |
+| 210 | ทิพย์ | thip | hari | 2600 |
+| 211 | ที่ | thi | di | 1 |
+| 212 | ที่นั่น | thinan | di sana | 10 |
+| 213 | ที่นี่ | thini | di sini | 9 |
+| 214 | ที่น่าพอใจ | thi naphochai | memuaskan | 999999 |
+| 215 | ที่มีอยู่มากมาย | thi mi yu makmai | banyak | 999999 |
+| 216 | ที่เต็มไปด้วย | thi tempdaiuai | penuh | 999999 |
+| 217 | ที่เป็นนามธรรม | thi pen namtam | abstrak | 999999 |
+| 218 | ที่เหมือนฟองน้ำ | thi emuen fongnam | seperti spons | 999999 |
+| 219 | ที่แท้จริง | thi thaetring | sejati | 999999 |
+| 220 | ที่ใด | thidai | di mana | 999999 |
+| 221 | ที่ไหน | thinai | di mana | 957 |
+| 222 | ทื่อ | thue | tumpul | 6547 |
+| 223 | ทุ | thu | buruk | 4692 |
+| 224 | ท้อง | thong | perut | 1141 |
+| 225 | ท้องฟ้า | thongfa | langit | 2414 |
+| 226 | ทำ | tham | membuat | 43 |
+| 227 | ทำจมูกฟุดฟิด | tham chamuk futfit | menghidu | 999999 |
+| 228 | ทำด้วยความมั่นใจ | tham duai khwammanchai | dengan yakin | 999999 |
+| 229 | ทำด้วยความรู้สึกท่วมท้น | tham duai khwamrusuek thuamtn | sentimentil | 999999 |
+| 230 | ทำตัว | thamtua | berlaku | 999999 |
+| 231 | ทำตัวกร่าง | thamtua krang | menggertak | 999999 |
+| 232 | ทำตัวเป็นหุ่นเชิด | thamtua pen unchoet | kaki tangan | 999999 |
+| 233 | ทำตาหยี | tham tayi | memicingkan mata | 999999 |
+| 234 | ทำตาเหล่ | tham tahen | memicingkan mata | 999999 |
+| 235 | ทำอาหาร | thamahan | memasak | 999999 |
+| 236 | ทำเล่นๆ | thamlen | main-main | 999999 |
+| 237 | ทำเสียงขึ้นจมูก | tham siang khuen chamuk | mendengus | 999999 |
+| 238 | ทำให้ตื่น | thamhai tuen | membangunkan | 999999 |
+| 239 | ทำให้พอใจ | thamhai phochai | memuaskan | 999999 |
+| 240 | ทำให้หลับ | thamhai lap | menidurkan | 999999 |
 | 241 | ธรณี | thrani | bumi | 7256 |
 | 242 | นก | nok | burung | 781 |
 | 243 | นภา | napha | langit | 4897 |
@@ -271,20 +269,20 @@
 | 263 | นาย | nai | laki-laki | 94 |
 | 264 | นารี | nari | perempuan | 4668 |
 | 265 | นาฬิกา | nalika | jam | 1549 |
-| 266 | นำ | nam | membawa | 999999 |
-| 267 | นิศาบดี | nisapdi | bulan | 999999 |
-| 268 | นิ้ | ni | ini | 999999 |
-| 269 | นี่ | ni | ini | 116 |
-| 270 | นี้ | ni | ini | 25 |
-| 271 | นุ่ม | num | lembut | 2481 |
-| 272 | นู้น | nun | itu | 9034 |
-| 273 | น้อย | noi | kecil | 159 |
-| 274 | น้ำ | nam | air | 130 |
-| 275 | น้ำตา | namta | air mata | 1617 |
-| 276 | น้ำตาล | namtan | cokelat | 999999 |
-| 277 | น้ำหนัก | namnak | berat | 999999 |
-| 278 | น้ำเงิน | namngoen | biru | 2737 |
-| 279 | น้ำแข็ง | namkhaeng | es | 2926 |
+| 266 | นิศาบดี | nisapdi | bulan | 999999 |
+| 267 | นิ้ | ni | ini | 999999 |
+| 268 | นี่ | ni | ini | 116 |
+| 269 | นี้ | ni | ini | 25 |
+| 270 | นุ่ม | num | lembut | 2481 |
+| 271 | นู้น | nun | itu | 9034 |
+| 272 | น้อย | noi | kecil | 159 |
+| 273 | น้ำ | nam | air | 130 |
+| 274 | น้ำตา | namta | air mata | 1617 |
+| 275 | น้ำตาล | namtan | cokelat | 999999 |
+| 276 | น้ำหนัก | namnak | berat | 999999 |
+| 277 | น้ำเงิน | namngoen | biru | 2737 |
+| 278 | น้ำแข็ง | namkhaeng | es | 2926 |
+| 279 | นำ | nam | membawa | 999999 |
 | 280 | บน | bon | atas | 154 |
 | 281 | บนพื้นฐานความจริง | bon phuenthan khwamtring | objektif | 999999 |
 | 282 | บรรทม | batm | tidur | 6919 |
