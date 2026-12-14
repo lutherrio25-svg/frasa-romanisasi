@@ -37,7 +37,8 @@ for nama, f in sumber.items():
         w = r.get("word", "").strip()
         if not w or len(w) < 2:
             continue
-        if r.get("pos") == "proper noun" or POLA_NAMA.search(g):
+        # penanda kaikki lama 'proper noun' + baru 'name' [2026-12-14]
+        if r.get("pos") in ("proper noun", "name") or POLA_NAMA.search(g):
             h["nama"].add(w)
         elif POLA_TEMPAT.search(g):
             h["toponim"].add(w)
@@ -55,7 +56,8 @@ for nama, k3 in (("khmer", "Khmer"), ("lao", "Lao"), ("burmese", "Burmese")):
         w = r.get("word", "").strip()
         if not w or len(w) < 2:
             continue
-        if r.get("pos") == "proper noun" or POLA_NAMA.search(g):
+        # penanda kaikki lama 'proper noun' + baru 'name' [2026-12-14]
+        if r.get("pos") in ("proper noun", "name") or POLA_NAMA.search(g):
             h["nama"].add(w)
         elif POLA_TEMPAT.search(g):
             h["toponim"].add(w)
