@@ -20,3 +20,13 @@ runner yang tercantum.
 > inventaris · korpus · frekuensi · pilihan statistik] sebelum raw dihapus —
 > total 578 MB dibebaskan. Runner bersifat idempoten: unduh ulang → jalankan
 > runner → turunan terbarukan tanpa mengubah yang sudah ada.
+
+## KBBI VI [ditambahkan 2026-12-14]
+
+| | |
+|---|---|
+| Sumber | `https://github.com/Definisi/kbbi` — `kbbi_v6_data.json` [194.692 entri, ekstraksi APK resmi v6.1.0] |
+| Lisensi | **(c) Badan Pengembangan dan Pembinaan Bahasa — DILARANG KOMERSIAL** [UU 28/2014 Hak Cipta] |
+| Yang diambil | **hanya daftar kata** [kata · turunan · varian] ke 01-kata/indonesian — definisi/contoh/etimologi TIDAK disalin ke repo |
+| Runner | `panen/panen_kbbi.py` [idempoten] |
+| File mentah | `kbbi/kbbi_v6_data.json` [46MB, lokal saja — tidak di-push] |

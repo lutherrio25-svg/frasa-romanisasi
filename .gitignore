@@ -36,6 +36,7 @@ laboratorium/sumber/tatoeba-export/
 hasil/bench-kamus/domain-lirik/
 hasil/bench-kamus/lt_*.html
 laboratorium/sumber/kaikki-baru/
+laboratorium/sumber/kbbi/
 
 # Log/hasil uji berjalan — di-regenerasi, tidak di-push (repo-hygiene)
 *.log

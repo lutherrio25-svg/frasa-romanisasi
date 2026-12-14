@@ -1,8 +1,9 @@
 # indonesian — daftar KATA LENGKAP, bagian 1
 
-> Format `| № | Kata | Frek |` · urut frek lalu abjad. Frek =
-> rangking korpus [999999 = belum terhitung]. Sumber:
-> `../05-perluasan-frekuensi/inventaris-indonesian.txt` [terfilter polusi] + kata bank.
+> Format `| № | Kata | Frek |` · Frek = rangking korpus · 999999 =
+> dari KBBI VI [belum terhitung korpus]. Sumber: inventaris korpus +
+> KBBI VI [github.com/Definisi/kbbi — (c) Badan Bahasa, NON-KOMERSIAL;
+> hanya daftar kata yang diambil, definisi tidak disalin].
 
 | № | Kata | Frek |
 |---|---|---|
@@ -30056,19 +30057,19952 @@
 | 30048 | tv | 30051 |
 | 30049 | uzbek | 30052 |
 | 30050 | yanni | 30053 |
-| 30051 | alir | 999999 |
-| 30052 | baring | 999999 |
-| 30053 | berdiri ( action | 999999 |
-| 30054 | di mana | 999999 |
-| 30055 | di sana | 999999 |
-| 30056 | di sini | 999999 |
-| 30057 | di situ | 999999 |
-| 30058 | duduk ( action | 999999 |
-| 30059 | kami ( exclusive ) | 999999 |
-| 30060 | kelahi | 999999 |
-| 30061 | kita ( inclusive ) | 999999 |
-| 30062 | laki-laki | 999999 |
-| 30063 | membau | 999999 |
-| 30064 | mengaruk | 999999 |
-| 30065 | pepagan | 999999 |
-| 30066 | state ) | 999999 |
+| 30051 | 'aṣabiyyah qaumiyyah | 999999 |
+| 30052 | (spt) abu di atas tunggul | 999999 |
+| 30053 | -an | 999999 |
+| 30054 | -anda | 999999 |
+| 30055 | -da | 999999 |
+| 30056 | -el- | 999999 |
+| 30057 | -em- | 999999 |
+| 30058 | -er- | 999999 |
+| 30059 | -glosia | 999999 |
+| 30060 | -hedral | 999999 |
+| 30061 | -hedron | 999999 |
+| 30062 | -i | 999999 |
+| 30063 | -iah | 999999 |
+| 30064 | -if | 999999 |
+| 30065 | -in- | 999999 |
+| 30066 | -is | 999999 |
+| 30067 | -isme | 999999 |
+| 30068 | -itas | 999999 |
+| 30069 | -kah | 999999 |
+| 30070 | -kan | 999999 |
+| 30071 | -ku | 999999 |
+| 30072 | -lah | 999999 |
+| 30073 | -man | 999999 |
+| 30074 | -mu | 999999 |
+| 30075 | -nda | 999999 |
+| 30076 | -ni | 999999 |
+| 30077 | -nya | 999999 |
+| 30078 | -sentris | 999999 |
+| 30079 | -wan | 999999 |
+| 30080 | -wati | 999999 |
+| 30081 | -wi | 999999 |
+| 30082 | -wiah | 999999 |
+| 30083 | 3m | 999999 |
+| 30084 | à charge | 999999 |
+| 30085 | à corpse perdu | 999999 |
+| 30086 | à décharge | 999999 |
+| 30087 | a fortiori | 999999 |
+| 30088 | à la carte | 999999 |
+| 30089 | a posteriori | 999999 |
+| 30090 | a prima vista | 999999 |
+| 30091 | à propos | 999999 |
+| 30092 | a quo | 999999 |
+| 30093 | a tempo | 999999 |
+| 30094 | a- | 999999 |
+| 30095 | a.k.b. | 999999 |
+| 30096 | a.k.b.p. | 999999 |
+| 30097 | a.k.p. | 999999 |
+| 30098 | a.m. | 999999 |
+| 30099 | a.ma. | 999999 |
+| 30100 | a.md. | 999999 |
+| 30101 | a.md.a.pkt. | 999999 |
+| 30102 | a.md.akun. | 999999 |
+| 30103 | a.md.kes. | 999999 |
+| 30104 | a.md.kom. | 999999 |
+| 30105 | a.md.t. | 999999 |
+| 30106 | a.md.vet. | 999999 |
+| 30107 | a.n. | 999999 |
+| 30108 | a.p. | 999999 |
+| 30109 | a.s. | 999999 |
+| 30110 | a3 | 999999 |
+| 30111 | a4 | 999999 |
+| 30112 | a5 | 999999 |
+| 30113 | aabi | 999999 |
+| 30114 | aabinomin | 999999 |
+| 30115 | aagola | 999999 |
+| 30116 | aai | 999999 |
+| 30117 | aaipi | 999999 |
+| 30118 | aaji | 999999 |
+| 30119 | aakla | 999999 |
+| 30120 | aamai | 999999 |
+| 30121 | aan usif | 999999 |
+| 30122 | aaname | 999999 |
+| 30123 | aanmaning | 999999 |
+| 30124 | aarabo tongkoyong | 999999 |
+| 30125 | aau | 999999 |
+| 30126 | aaui | 999999 |
+| 30127 | ab initio | 999999 |
+| 30128 | ab initium | 999999 |
+| 30129 | ab- | 999999 |
+| 30130 | aba-aba | 999999 |
+| 30131 | abaaka | 999999 |
+| 30132 | abab | 999999 |
+| 30133 | ababil | 999999 |
+| 30134 | abad al-abīd | 999999 |
+| 30135 | abad keemasan | 999999 |
+| 30136 | abad kegelapan | 999999 |
+| 30137 | abad komputer | 999999 |
+| 30138 | abad modern | 999999 |
+| 30139 | abad pencerahan | 999999 |
+| 30140 | abad pertengahan | 999999 |
+| 30141 | abaddon | 999999 |
+| 30142 | abadiah | 999999 |
+| 30143 | abadiat | 999999 |
+| 30144 | abadiyah | 999999 |
+| 30145 | abah-abah | 999999 |
+| 30146 | abah-abah kuda | 999999 |
+| 30147 | abah-abah perahu | 999999 |
+| 30148 | abah-abah tenun | 999999 |
+| 30149 | abahan | 999999 |
+| 30150 | abahui | 999999 |
+| 30151 | abaian | 999999 |
+| 30152 | abaimana | 999999 |
+| 30153 | abajang | 999999 |
+| 30154 | abak | 999999 |
+| 30155 | abak manang | 999999 |
+| 30156 | abaka | 999999 |
+| 30157 | abaksial | 999999 |
+| 30158 | abaktinal | 999999 |
+| 30159 | abakus | 999999 |
+| 30160 | abal-abal | 999999 |
+| 30161 | abala | 999999 |
+| 30162 | abalakido | 999999 |
+| 30163 | abalalu | 999999 |
+| 30164 | abale | 999999 |
+| 30165 | abalon | 999999 |
+| 30166 | abalone | 999999 |
+| 30167 | abalu | 999999 |
+| 30168 | abam | 999999 |
+| 30169 | abamektin | 999999 |
+| 30170 | abampere | 999999 |
+| 30171 | aban | 999999 |
+| 30172 | aban terapang | 999999 |
+| 30173 | abanat | 999999 |
+| 30174 | abandira | 999999 |
+| 30175 | abandonemen | 999999 |
+| 30176 | abang kul | 999999 |
+| 30177 | abang lah | 999999 |
+| 30178 | abang pipi | 999999 |
+| 30179 | abang ucak | 999999 |
+| 30180 | abang-abang lambe | 999999 |
+| 30181 | abang-abangan | 999999 |
+| 30182 | abangan | 999999 |
+| 30183 | abangda | 999999 |
+| 30184 | abange kaya godhong ngatirah | 999999 |
+| 30185 | abangga | 999999 |
+| 30186 | abango | 999999 |
+| 30187 | abano | 999999 |
+| 30188 | abap | 999999 |
+| 30189 | abar | 999999 |
+| 30190 | abar dinamik | 999999 |
+| 30191 | abar independen | 999999 |
+| 30192 | abar pintu | 999999 |
+| 30193 | abar udara | 999999 |
+| 30194 | abar-abar | 999999 |
+| 30195 | abaran | 999999 |
+| 30196 | abarema | 999999 |
+| 30197 | abarumbung | 999999 |
+| 30198 | abas-abas | 999999 |
+| 30199 | abasa | 999999 |
+| 30200 | abasia | 999999 |
+| 30201 | abasiofilia | 999999 |
+| 30202 | abat | 999999 |
+| 30203 | abate | 999999 |
+| 30204 | abatesasi | 999999 |
+| 30205 | abatis | 999999 |
+| 30206 | abatisasi | 999999 |
+| 30207 | abatoar | 999999 |
+| 30208 | abaton | 999999 |
+| 30209 | abau | 999999 |
+| 30210 | abawi | 999999 |
+| 30211 | abaya | 999999 |
+| 30212 | abaya mudra | 999999 |
+| 30213 | abbasiyah | 999999 |
+| 30214 | abcoulomb | 999999 |
+| 30215 | abdal | 999999 |
+| 30216 | abdas | 999999 |
+| 30217 | abdi dalem | 999999 |
+| 30218 | abdi dalem keprajan | 999999 |
+| 30219 | abdi dalem punakawan | 999999 |
+| 30220 | abdi keraton | 999999 |
+| 30221 | abdi kinasih | 999999 |
+| 30222 | abdi masyarakat | 999999 |
+| 30223 | abdi negara | 999999 |
+| 30224 | abdikasi | 999999 |
+| 30225 | abdikasim | 999999 |
+| 30226 | abdis | 999999 |
+| 30227 | abdomen akut | 999999 |
+| 30228 | abdominal | 999999 |
+| 30229 | abdominis | 999999 |
+| 30230 | abdominoplasti | 999999 |
+| 30231 | abdu | 999999 |
+| 30232 | abduksi | 999999 |
+| 30233 | abduktor | 999999 |
+| 30234 | abdul kadir jailani | 999999 |
+| 30235 | abdulrachman saleh | 999999 |
+| 30236 | abdurrahman wahid | 999999 |
+| 30237 | abdusen | 999999 |
+| 30238 | abeat | 999999 |
+| 30239 | abece | 999999 |
+| 30240 | abed | 999999 |
+| 30241 | abegrin | 999999 |
+| 30242 | abek | 999999 |
+| 30243 | abek sampayan | 999999 |
+| 30244 | abek-abek | 999999 |
+| 30245 | abeli | 999999 |
+| 30246 | abelia | 999999 |
+| 30247 | aben | 999999 |
+| 30248 | aben-aben | 999999 |
+| 30249 | aber | 999999 |
+| 30250 | aberan | 999999 |
+| 30251 | aberasi | 999999 |
+| 30252 | aberasi bola | 999999 |
+| 30253 | aberasi cahaya | 999999 |
+| 30254 | aberasi cahaya bintang | 999999 |
+| 30255 | aberasi diurnal | 999999 |
+| 30256 | aberasi koma | 999999 |
+| 30257 | aberasi kromatik | 999999 |
+| 30258 | aberasi kromatik lateral | 999999 |
+| 30259 | aberasi kromatik longitudinal | 999999 |
+| 30260 | aberasi kromatis | 999999 |
+| 30261 | aberasi kromosom | 999999 |
+| 30262 | aberasi monokromatik | 999999 |
+| 30263 | aberasi optik | 999999 |
+| 30264 | aberasi sferis | 999999 |
+| 30265 | aberasi warna | 999999 |
+| 30266 | abes | 999999 |
+| 30267 | abet | 999999 |
+| 30268 | abetalipoproteinemia | 999999 |
+| 30269 | abh | 999999 |
+| 30270 | abhibute antarikse | 999999 |
+| 30271 | abhidhamma pitaka | 999999 |
+| 30272 | abiabaito | 999999 |
+| 30273 | abian | 999999 |
+| 30274 | abib | 999999 |
+| 30275 | abibliofobia | 999999 |
+| 30276 | abid | 999999 |
+| 30277 | abiens | 999999 |
+| 30278 | abig | 999999 |
+| 30279 | abih | 999999 |
+| 30280 | abik-abik | 999999 |
+| 30281 | abikara | 999999 |
+| 30282 | abil | 999999 |
+| 30283 | abila | 999999 |
+| 30284 | abilah | 999999 |
+| 30285 | abilah peringgi | 999999 |
+| 30286 | abilawa | 999999 |
+| 30287 | abilisme | 999999 |
+| 30288 | abilitas | 999999 |
+| 30289 | abimana | 999999 |
+| 30290 | abimanyu | 999999 |
+| 30291 | abin | 999999 |
+| 30292 | abina | 999999 |
+| 30293 | abing | 999999 |
+| 30294 | abinru | 999999 |
+| 30295 | abio | 999999 |
+| 30296 | abiogenesis | 999999 |
+| 30297 | abiogenetis | 999999 |
+| 30298 | abiogenik | 999999 |
+| 30299 | abiologi | 999999 |
+| 30300 | abiosen | 999999 |
+| 30301 | abioseston | 999999 |
+| 30302 | abiosfer | 999999 |
+| 30303 | abiotik | 999999 |
+| 30304 | abiotrofi | 999999 |
+| 30305 | abir | 999999 |
+| 30306 | abisal | 999999 |
+| 30307 | abiseka | 999999 |
+| 30308 | abisekanama | 999999 |
+| 30309 | abisinia | 999999 |
+| 30310 | abisobentos | 999999 |
+| 30311 | abisopelagik | 999999 |
+| 30312 | abit | 999999 |
+| 30313 | abit partading | 999999 |
+| 30314 | abiti | 999999 |
+| 30315 | abituren | 999999 |
+| 30316 | abiturien | 999999 |
+| 30317 | abiu | 999999 |
+| 30318 | abiyasa | 999999 |
+| 30319 | abj | 999999 |
+| 30320 | abjad fonemis | 999999 |
+| 30321 | abjad fonetis | 999999 |
+| 30322 | abjadiah | 999999 |
+| 30323 | abjat | 999999 |
+| 30324 | abjeksi | 999999 |
+| 30325 | abkabuh | 999999 |
+| 30326 | abkhaz | 999999 |
+| 30327 | abklats | 999999 |
+| 30328 | ablasi | 999999 |
+| 30329 | ablasi endometrium | 999999 |
+| 30330 | ablasi gletser | 999999 |
+| 30331 | ablasi jantung | 999999 |
+| 30332 | ablasi kateter | 999999 |
+| 30333 | ablasi laser | 999999 |
+| 30334 | ablasi mata | 999999 |
+| 30335 | ablasi meteoroid | 999999 |
+| 30336 | ablasi retina | 999999 |
+| 30337 | ablasi tiroid | 999999 |
+| 30338 | ablasio retina | 999999 |
+| 30339 | ablastin | 999999 |
+| 30340 | ablatif | 999999 |
+| 30341 | ablatif absolut | 999999 |
+| 30342 | ablaut | 999999 |
+| 30343 | ablaut kualitatif | 999999 |
+| 30344 | ablaut kuantitatif | 999999 |
+| 30345 | ableisme | 999999 |
+| 30346 | ablepsia | 999999 |
+| 30347 | ablur | 999999 |
+| 30348 | ablutofilia | 999999 |
+| 30349 | ablutofobia | 999999 |
+| 30350 | ablutomania | 999999 |
+| 30351 | abmi | 999999 |
+| 30352 | abnon | 999999 |
+| 30353 | abnormalitas | 999999 |
+| 30354 | abnormalitas genetis | 999999 |
+| 30355 | abnus | 999999 |
+| 30356 | abo | 999999 |
+| 30357 | abo rakat | 999999 |
+| 30358 | aboa | 999999 |
+| 30359 | abobo | 999999 |
+| 30360 | abogari | 999999 |
+| 30361 | aboi | 999999 |
+| 30362 | abok | 999999 |
+| 30363 | abokce | 999999 |
+| 30364 | abolisi | 999999 |
+| 30365 | abolisionis | 999999 |
+| 30366 | abolisionisme | 999999 |
+| 30367 | abolisme | 999999 |
+| 30368 | abolmin | 999999 |
+| 30369 | abomasitis | 999999 |
+| 30370 | abomasum | 999999 |
+| 30371 | abon cakalan | 999999 |
+| 30372 | abon gulung | 999999 |
+| 30373 | abon ikan | 999999 |
+| 30374 | abon-abon | 999999 |
+| 30375 | abone | 999999 |
+| 30376 | abonemen | 999999 |
+| 30377 | abong | 999999 |
+| 30378 | abong kayu | 999999 |
+| 30379 | abong-abong | 999999 |
+| 30380 | aboospora | 999999 |
+| 30381 | abor | 999999 |
+| 30382 | aboral | 999999 |
+| 30383 | aborsi elektif | 999999 |
+| 30384 | aborsi ilegal | 999999 |
+| 30385 | aborsi kriminalis | 999999 |
+| 30386 | aborsi legal | 999999 |
+| 30387 | aborsi medis | 999999 |
+| 30388 | aborsi selektif jenis kelamin | 999999 |
+| 30389 | aborsi terapeutik | 999999 |
+| 30390 | abortif | 999999 |
+| 30391 | abortifasien | 999999 |
+| 30392 | abortiva | 999999 |
+| 30393 | abortivum | 999999 |
+| 30394 | abortus | 999999 |
+| 30395 | abortus habitualis | 999999 |
+| 30396 | abortus iminens | 999999 |
+| 30397 | abortus infeksius | 999999 |
+| 30398 | abortus inkomplet | 999999 |
+| 30399 | abortus insipiens | 999999 |
+| 30400 | abortus komplet | 999999 |
+| 30401 | abortus provokatus | 999999 |
+| 30402 | abortus provokatus kriminalis | 999999 |
+| 30403 | abortus septik | 999999 |
+| 30404 | abortus spontan | 999999 |
+| 30405 | abortus terancam | 999999 |
+| 30406 | abortus terapeutik | 999999 |
+| 30407 | abortus tertunda | 999999 |
+| 30408 | abot | 999999 |
+| 30409 | abotoi | 999999 |
+| 30410 | abow | 999999 |
+| 30411 | aboya | 999999 |
+| 30412 | abozo | 999999 |
+| 30413 | abpar | 999999 |
+| 30414 | abpptsi | 999999 |
+| 30415 | abra | 999999 |
+| 30416 | abrab | 999999 |
+| 30417 | abrag | 999999 |
+| 30418 | abrahamik | 999999 |
+| 30419 | abrahamisme | 999999 |
+| 30420 | abrahmacariya veramani sikhapadam samadiyami | 999999 |
+| 30421 | abrak | 999999 |
+| 30422 | abrakadabra | 999999 |
+| 30423 | abrap | 999999 |
+| 30424 | abrar | 999999 |
+| 30425 | abras | 999999 |
+| 30426 | abrasi kornea | 999999 |
+| 30427 | abrasi pantai | 999999 |
+| 30428 | abrasif | 999999 |
+| 30429 | abrasivitas | 999999 |
+| 30430 | abre | 999999 |
+| 30431 | abreaksi | 999999 |
+| 30432 | abrek | 999999 |
+| 30433 | abreviasi | 999999 |
+| 30434 | abrikos | 999999 |
+| 30435 | abrin | 999999 |
+| 30436 | abrip | 999999 |
+| 30437 | abripda | 999999 |
+| 30438 | abriptu | 999999 |
+| 30439 | abris sous roche | 999999 |
+| 30440 | abrit-abritan | 999999 |
+| 30441 | abritan | 999999 |
+| 30442 | abrogasi | 999999 |
+| 30443 | abrop | 999999 |
+| 30444 | abrosfer | 999999 |
+| 30445 | abrosia | 999999 |
+| 30446 | abrul | 999999 |
+| 30447 | abrupsi | 999999 |
+| 30448 | abrupsio plasenta | 999999 |
+| 30449 | abs bawah | 999999 |
+| 30450 | absah | 999999 |
+| 30451 | absensi | 999999 |
+| 30452 | absente | 999999 |
+| 30453 | absenteisme | 999999 |
+| 30454 | abses | 999999 |
+| 30455 | abses anal | 999999 |
+| 30456 | abses anorektal | 999999 |
+| 30457 | abses apendiks | 999999 |
+| 30458 | abses gigi | 999999 |
+| 30459 | abses gusi | 999999 |
+| 30460 | abses kutaneus | 999999 |
+| 30461 | abses otak | 999999 |
+| 30462 | abses paru | 999999 |
+| 30463 | abses payudara | 999999 |
+| 30464 | abses perianal | 999999 |
+| 30465 | abses periapikal | 999999 |
+| 30466 | abses periodontal | 999999 |
+| 30467 | abses peritonsil | 999999 |
+| 30468 | abses retrofaring | 999999 |
+| 30469 | abses selulitis orbita | 999999 |
+| 30470 | abses serebri | 999999 |
+| 30471 | abses steril | 999999 |
+| 30472 | abses submandibula | 999999 |
+| 30473 | absin | 999999 |
+| 30474 | absis | 999999 |
+| 30475 | absisi | 999999 |
+| 30476 | absisin | 999999 |
+| 30477 | absolusi | 999999 |
+| 30478 | absolutisme | 999999 |
+| 30479 | absolutisme birokratik | 999999 |
+| 30480 | absonan | 999999 |
+| 30481 | absorb | 999999 |
+| 30482 | absorban | 999999 |
+| 30483 | absorbans | 999999 |
+| 30484 | absorbansi | 999999 |
+| 30485 | absorbat | 999999 |
+| 30486 | absorben | 999999 |
+| 30487 | absorbsi | 999999 |
+| 30488 | absorpsi | 999999 |
+| 30489 | absorpsi air | 999999 |
+| 30490 | absorpsi aktif | 999999 |
+| 30491 | absorpsi pasif | 999999 |
+| 30492 | absorpsi usus | 999999 |
+| 30493 | absorpsiometer | 999999 |
+| 30494 | absorpsiometri | 999999 |
+| 30495 | absorptans | 999999 |
+| 30496 | absorptif | 999999 |
+| 30497 | absorptivitas | 999999 |
+| 30498 | abstain | 999999 |
+| 30499 | abstein | 999999 |
+| 30500 | abstensi | 999999 |
+| 30501 | abstinen | 999999 |
+| 30502 | abstinensi | 999999 |
+| 30503 | abstinensi sukarela | 999999 |
+| 30504 | abstinensi terpaksa | 999999 |
+| 30505 | abstinensia | 999999 |
+| 30506 | abstrakisme | 999999 |
+| 30507 | abstraksi dana bank | 999999 |
+| 30508 | abstraksi data | 999999 |
+| 30509 | abstraksi empiris | 999999 |
+| 30510 | abstraksi reflektif | 999999 |
+| 30511 | abstraksionisme | 999999 |
+| 30512 | absurdisme | 999999 |
+| 30513 | absurditas | 999999 |
+| 30514 | abt | 999999 |
+| 30515 | abtar | 999999 |
+| 30516 | abti | 999999 |
+| 30517 | abu angin | 999999 |
+| 30518 | abu bakar siddiq | 999999 |
+| 30519 | abu batu bara | 999999 |
+| 30520 | abu bawaan | 999999 |
+| 30521 | abu berat | 999999 |
+| 30522 | abu dapu | 999999 |
+| 30523 | abu dapur | 999999 |
+| 30524 | abu dasar | 999999 |
+| 30525 | abu dhabi | 999999 |
+| 30526 | abu dodika | 999999 |
+| 30527 | abu gaharu | 999999 |
+| 30528 | abu gosok | 999999 |
+| 30529 | abu gunung api | 999999 |
+| 30530 | abu inang | 999999 |
+| 30531 | abu jeljin | 999999 |
+| 30532 | abu jenazah | 999999 |
+| 30533 | abu jerjeren | 999999 |
+| 30534 | abu kremasi | 999999 |
+| 30535 | abu lumpur | 999999 |
+| 30536 | abu merang | 999999 |
+| 30537 | abu ringan | 999999 |
+| 30538 | abu saja tak hinggap | 999999 |
+| 30539 | abu soda | 999999 |
+| 30540 | abu terbang | 999999 |
+| 30541 | abu tulang | 999999 |
+| 30542 | abu vulkanis | 999999 |
+| 30543 | abu-abu | 999999 |
+| 30544 | abuakho | 999999 |
+| 30545 | abuang | 999999 |
+| 30546 | abubu | 999999 |
+| 30547 | abudaga | 999999 |
+| 30548 | abudo | 999999 |
+| 30549 | abugida | 999999 |
+| 30550 | abuh | 999999 |
+| 30551 | abuh-abuhan | 999999 |
+| 30552 | abuhan | 999999 |
+| 30553 | abui | 999999 |
+| 30554 | abuik | 999999 |
+| 30555 | abuja | 999999 |
+| 30556 | abuk | 999999 |
+| 30557 | abuk gergaji | 999999 |
+| 30558 | abuk-abuk | 999999 |
+| 30559 | abukajung | 999999 |
+| 30560 | abukunu | 999999 |
+| 30561 | abulhayat | 999999 |
+| 30562 | abulia | 999999 |
+| 30563 | abulus | 999999 |
+| 30564 | abumi | 999999 |
+| 30565 | abun | 999999 |
+| 30566 | abun gii | 999999 |
+| 30567 | abun ji | 999999 |
+| 30568 | abun-abun | 999999 |
+| 30569 | abundu | 999999 |
+| 30570 | abung | 999999 |
+| 30571 | abung-abung | 999999 |
+| 30572 | abungbung | 999999 |
+| 30573 | abur | 999999 |
+| 30574 | aburage | 999999 |
+| 30575 | aburan | 999999 |
+| 30576 | abus | 999999 |
+| 30577 | abus de droit | 999999 |
+| 30578 | abusif | 999999 |
+| 30579 | abut | 999999 |
+| 30580 | abutai | 999999 |
+| 30581 | abute | 999999 |
+| 30582 | abutmen | 999999 |
+| 30583 | abuya | 999999 |
+| 30584 | abuza | 999999 |
+| 30585 | abw | 999999 |
+| 30586 | abwobi | 999999 |
+| 30587 | abyad | 999999 |
+| 30588 | abyor | 999999 |
+| 30589 | aca | 999999 |
+| 30590 | acabis | 999999 |
+| 30591 | acaca | 999999 |
+| 30592 | acah | 999999 |
+| 30593 | acai | 999999 |
+| 30594 | acak parohan | 999999 |
+| 30595 | acak-acak | 999999 |
+| 30596 | acak-acakan | 999999 |
+| 30597 | acakadul | 999999 |
+| 30598 | acakadut | 999999 |
+| 30599 | acakan | 999999 |
+| 30600 | acala | 999999 |
+| 30601 | acalolepta | 999999 |
+| 30602 | acam | 999999 |
+| 30603 | acan | 999999 |
+| 30604 | acan-acan | 999999 |
+| 30605 | acang | 999999 |
+| 30606 | acang-acang | 999999 |
+| 30607 | acang-acang (dalam) kampung | 999999 |
+| 30608 | acang-acang alat | 999999 |
+| 30609 | acap berulang, yang jauh jadi dekat | 999999 |
+| 30610 | acap melempar, akan jatuh jua | 999999 |
+| 30611 | acap-acap | 999999 |
+| 30612 | acapkali | 999999 |
+| 30613 | acar berempah | 999999 |
+| 30614 | acar kulit | 999999 |
+| 30615 | acar kuning | 999999 |
+| 30616 | acar matang | 999999 |
+| 30617 | acar pulang ari | 999999 |
+| 30618 | acara hiburan | 999999 |
+| 30619 | acara iklan | 999999 |
+| 30620 | acara kenegaraan | 999999 |
+| 30621 | acara niaga | 999999 |
+| 30622 | acara pembukaan | 999999 |
+| 30623 | acara pokok | 999999 |
+| 30624 | acara puncak | 999999 |
+| 30625 | acara rapat | 999999 |
+| 30626 | acara resmi | 999999 |
+| 30627 | acara surat | 999999 |
+| 30628 | acara tugas | 999999 |
+| 30629 | acara utama | 999999 |
+| 30630 | acaraki | 999999 |
+| 30631 | acaram | 999999 |
+| 30632 | acare negor | 999999 |
+| 30633 | acarina | 999999 |
+| 30634 | acaru-caru | 999999 |
+| 30635 | acarya | 999999 |
+| 30636 | acat | 999999 |
+| 30637 | acatan | 999999 |
+| 30638 | acau | 999999 |
+| 30639 | acawi | 999999 |
+| 30640 | accelerando | 999999 |
+| 30641 | accent aigu | 999999 |
+| 30642 | accent circonflêxe | 999999 |
+| 30643 | accent grave | 999999 |
+| 30644 | accoord | 999999 |
+| 30645 | acd | 999999 |
+| 30646 | aceh barat | 999999 |
+| 30647 | aceh barat daya | 999999 |
+| 30648 | aceh besar | 999999 |
+| 30649 | aceh jaya | 999999 |
+| 30650 | aceh selatan | 999999 |
+| 30651 | aceh singkil | 999999 |
+| 30652 | aceh tamiang | 999999 |
+| 30653 | aceh tengah | 999999 |
+| 30654 | aceh tenggara | 999999 |
+| 30655 | aceh timur | 999999 |
+| 30656 | aceh utara | 999999 |
+| 30657 | acek | 999999 |
+| 30658 | acekarom | 999999 |
+| 30659 | aceng | 999999 |
+| 30660 | acengkang | 999999 |
+| 30661 | acera turungang | 999999 |
+| 30662 | acerang | 999999 |
+| 30663 | acet | 999999 |
+| 30664 | aceweyawuna | 999999 |
+| 30665 | aci sagu | 999999 |
+| 30666 | aci-aci | 999999 |
+| 30667 | aci-aci kalimat | 999999 |
+| 30668 | aci-acian | 999999 |
+| 30669 | aci-acinya | 999999 |
+| 30670 | acian | 999999 |
+| 30671 | acidemia | 999999 |
+| 30672 | acik | 999999 |
+| 30673 | acing | 999999 |
+| 30674 | acingara | 999999 |
+| 30675 | acintia | 999999 |
+| 30676 | aciote | 999999 |
+| 30677 | acir | 999999 |
+| 30678 | acl | 999999 |
+| 30679 | aco | 999999 |
+| 30680 | aco-acoan | 999999 |
+| 30681 | acoan | 999999 |
+| 30682 | acok | 999999 |
+| 30683 | acoli | 999999 |
+| 30684 | acop | 999999 |
+| 30685 | acth | 999999 |
+| 30686 | actio pauliana | 999999 |
+| 30687 | actori in cumbit probatio | 999999 |
+| 30688 | actus non est reus, nisi mens sit rea | 999999 |
+| 30689 | actus reus | 999999 |
+| 30690 | acu | 999999 |
+| 30691 | acuan anaforis | 999999 |
+| 30692 | acuan beton | 999999 |
+| 30693 | acuan butik | 999999 |
+| 30694 | acuan cetak | 999999 |
+| 30695 | acuan dasar | 999999 |
+| 30696 | acuan kataforis | 999999 |
+| 30697 | acuan kertas | 999999 |
+| 30698 | acuan sepatu | 999999 |
+| 30699 | acuci | 999999 |
+| 30700 | acuh tak acuh | 999999 |
+| 30701 | acuhan | 999999 |
+| 30702 | acuk | 999999 |
+| 30703 | acum | 999999 |
+| 30704 | acum-acuman | 999999 |
+| 30705 | acuman | 999999 |
+| 30706 | acung | 999999 |
+| 30707 | acungan | 999999 |
+| 30708 | ad absurdum | 999999 |
+| 30709 | ad hoc | 999999 |
+| 30710 | ad hominem | 999999 |
+| 30711 | ad infinitum | 999999 |
+| 30712 | ad interim | 999999 |
+| 30713 | ad libitum | 999999 |
+| 30714 | ad maiorem dei gloriam | 999999 |
+| 30715 | ad nauseam | 999999 |
+| 30716 | ad perpetuam rei memoriam | 999999 |
+| 30717 | ad referendum | 999999 |
+| 30718 | ad rem | 999999 |
+| 30719 | ad valorem | 999999 |
+| 30720 | ad-daulah al-islāmiyyah | 999999 |
+| 30721 | ad-duha | 999999 |
+| 30722 | ad-dukhan | 999999 |
+| 30723 | ada adat dan lembaganya, ada undang dan laksananya | 999999 |
+| 30724 | ada air ada ikan | 999999 |
+| 30725 | ada aku dipandang hadap, tiada aku pandang belakang | 999999 |
+| 30726 | ada angin baik | 999999 |
+| 30727 | ada angin, ada pohonnya (hujan berpohon, panas berasal) | 999999 |
+| 30728 | ada bangkai, ada hering | 999999 |
+| 30729 | ada batang cendawan tumbuh | 999999 |
+| 30730 | ada bau, ada bangkainya | 999999 |
+| 30731 | ada berair juga rupanya | 999999 |
+| 30732 | ada beras, taruh dalam padi | 999999 |
+| 30733 | ada biduk, serempu pula | 999999 |
+| 30734 | ada bunga ada lebah | 999999 |
+| 30735 | ada gula, ada semut | 999999 |
+| 30736 | ada hari, ada nasi | 999999 |
+| 30737 | ada hujan ada panas, ada hari boleh balas | 999999 |
+| 30738 | ada jalan ke puncak gunung yang tinggi | 999999 |
+| 30739 | ada jarum hendaklah ada benangnya | 999999 |
+| 30740 | ada kalanya | 999999 |
+| 30741 | ada kambing yang hitam dalam setiap kumpulannya | 999999 |
+| 30742 | ada kancur jariangaunya | 999999 |
+| 30743 | ada kepala tidak mematuk, ada buntut tidak melilit | 999999 |
+| 30744 | ada main | 999999 |
+| 30745 | ada nasi di balik kerak | 999999 |
+| 30746 | ada nyawa (umur), ada rezeki | 999999 |
+| 30747 | ada nyawa, ada ikan | 999999 |
+| 30748 | ada nyawa, ada rezeki | 999999 |
+| 30749 | ada padi, segala menjadi | 999999 |
+| 30750 | ada perahu mau berenang | 999999 |
+| 30751 | ada rotan, ada duri | 999999 |
+| 30752 | ada rupa, ada harga | 999999 |
+| 30753 | ada sama dimakan, tidak ada sama dicari | 999999 |
+| 30754 | ada sampan, hendak berenang | 999999 |
+| 30755 | ada seperti tampaknya apung-apung | 999999 |
+| 30756 | ada sirih hendak makan sepah | 999999 |
+| 30757 | ada tetek | 999999 |
+| 30758 | ada tongeng | 999999 |
+| 30759 | ada tugal ada benih | 999999 |
+| 30760 | ada uang abang (di)sayang, tak ada uang abang melayang | 999999 |
+| 30761 | ada uang, ada barang | 999999 |
+| 30762 | ada ubi ada talas, ada budi ada balas | 999999 |
+| 30763 | ada udang (berudang) di balik batu | 999999 |
+| 30764 | ada-ada | 999999 |
+| 30765 | ada-ada saja | 999999 |
+| 30766 | ada-adanya | 999999 |
+| 30767 | ada-adanyakah | 999999 |
+| 30768 | adaan | 999999 |
+| 30769 | adabiah | 999999 |
+| 30770 | adaci | 999999 |
+| 30771 | adad | 999999 |
+| 30772 | adaequatio intellectus et rei | 999999 |
+| 30773 | adagio | 999999 |
+| 30774 | adagium | 999999 |
+| 30775 | adah | 999999 |
+| 30776 | adai | 999999 |
+| 30777 | adaini | 999999 |
+| 30778 | adak | 999999 |
+| 30779 | adak pua kopi | 999999 |
+| 30780 | adakah buaya menolak bangkai? | 999999 |
+| 30781 | adakah duri dipertajam? | 999999 |
+| 30782 | adakah kayu di rimba sama tinggi | 999999 |
+| 30783 | adakala | 999999 |
+| 30784 | adaks | 999999 |
+| 30785 | adaksial | 999999 |
+| 30786 | adaktil | 999999 |
+| 30787 | adal | 999999 |
+| 30788 | adalabang | 999999 |
+| 30789 | adalapur | 999999 |
+| 30790 | adalat | 999999 |
+| 30791 | adam hawa | 999999 |
+| 30792 | adam malik | 999999 |
+| 30793 | adamantana | 999999 |
+| 30794 | adamantin | 999999 |
+| 30795 | adamat | 999999 |
+| 30796 | adamu | 999999 |
+| 30797 | adang | 999999 |
+| 30798 | adang petit | 999999 |
+| 30799 | adang sego | 999999 |
+| 30800 | adang-adang | 999999 |
+| 30801 | adang-adangan | 999999 |
+| 30802 | adangang | 999999 |
+| 30803 | adangiyah | 999999 |
+| 30804 | adap-adapan | 999999 |
+| 30805 | adaptabel | 999999 |
+| 30806 | adaptabilitas | 999999 |
+| 30807 | adaptasi biotik | 999999 |
+| 30808 | adaptasi cagar budaya | 999999 |
+| 30809 | adaptasi cahaya | 999999 |
+| 30810 | adaptasi fisiologis | 999999 |
+| 30811 | adaptasi gelap | 999999 |
+| 30812 | adaptasi kebudayaan | 999999 |
+| 30813 | adaptasi morfologis | 999999 |
+| 30814 | adaptasi perubahan iklim | 999999 |
+| 30815 | adaptasi selektif | 999999 |
+| 30816 | adaptasi sosial | 999999 |
+| 30817 | adaptasi tingkah laku | 999999 |
+| 30818 | adapter | 999999 |
+| 30819 | adaptogen | 999999 |
+| 30820 | adaptometer | 999999 |
+| 30821 | adaptor nirkabel | 999999 |
+| 30822 | adapun kata ada pangkalnya | 999999 |
+| 30823 | adapun manikam itu jika dijatuhkan ke dalam limbahan sekalipun, niscaya tidak hilang cahayanya | 999999 |
+| 30824 | adapus | 999999 |
+| 30825 | adar | 999999 |
+| 30826 | adaran | 999999 |
+| 30827 | adargom | 999999 |
+| 30828 | adarma | 999999 |
+| 30829 | adarusa | 999999 |
+| 30830 | adas bintang | 999999 |
+| 30831 | adas manis | 999999 |
+| 30832 | adas pagar | 999999 |
+| 30833 | adas sowa | 999999 |
+| 30834 | adat air cair, adat api panas | 999999 |
+| 30835 | adat avunkulokal | 999999 |
+| 30836 | adat bak poteumeureuhom, hukom bak syiah kuala, qanun bank putro phang, reusam bak laksamana | 999999 |
+| 30837 | adat balu | 999999 |
+| 30838 | adat belalau | 999999 |
+| 30839 | adat berbuhul mati | 999999 |
+| 30840 | adat berbuhul sentak | 999999 |
+| 30841 | adat berbuwul sentak, sentak berbuwul mati | 999999 |
+| 30842 | adat berbuwul sentak-sentak berbuwul mati | 999999 |
+| 30843 | adat bercakap berelok-elok | 999999 |
+| 30844 | adat berkabung | 999999 |
+| 30845 | adat berkawan zaman berzaman | 999999 |
+| 30846 | adat bernegeri memagar negeri, adat berkampung memagar kampung | 999999 |
+| 30847 | adat bersendi syarak, syarak bersendi kitabullah | 999999 |
+| 30848 | adat berunding di atas rumah | 999999 |
+| 30849 | adat bilokal | 999999 |
+| 30850 | adat dagang tahan tawar | 999999 |
+| 30851 | adat diisi, janji dilabuh | 999999 |
+| 30852 | adat diisi, lembaga dituang | 999999 |
+| 30853 | adat dunia balas-membalas, syariat palu-memalu | 999999 |
+| 30854 | adat fodidi | 999999 |
+| 30855 | adat gadison jabu | 999999 |
+| 30856 | adat gajah terdorong | 999999 |
+| 30857 | adat gle | 999999 |
+| 30858 | adat gunung tempatan kabut, adat teluk timbunan kapal (kapar) | 999999 |
+| 30859 | adat haria | 999999 |
+| 30860 | adat hidup tolong-menolong, syariat palu-memalu | 999999 |
+| 30861 | adat huma | 999999 |
+| 30862 | adat istiadat | 999999 |
+| 30863 | adat juara kalah menang, adat saudagar laba rugi | 999999 |
+| 30864 | adat kakurung ku iga | 999999 |
+| 30865 | adat kamsen | 999999 |
+| 30866 | adat kebiasaan | 999999 |
+| 30867 | adat kemenakan | 999999 |
+| 30868 | adat ketimuran | 999999 |
+| 30869 | adat lama pusaka usang | 999999 |
+| 30870 | adat lok | 999999 |
+| 30871 | adat matrilineal | 999999 |
+| 30872 | adat matrilokal | 999999 |
+| 30873 | adat meminang sama duduk | 999999 |
+| 30874 | adat muda dipakai, adat tua ditinggalkan | 999999 |
+| 30875 | adat muda menanggung rindu, adat tua menahan ragam | 999999 |
+| 30876 | adat nan babuhua mati | 999999 |
+| 30877 | adat nan babuhua sentak | 999999 |
+| 30878 | adat nan diadatkan | 999999 |
+| 30879 | adat nan taradat | 999999 |
+| 30880 | adat natalokal | 999999 |
+| 30881 | adat neolokal | 999999 |
+| 30882 | adat ngen hukom lage zat ngen sifeut | 999999 |
+| 30883 | adat ogan | 999999 |
+| 30884 | adat pasang berturun naik | 999999 |
+| 30885 | adat patrilokal | 999999 |
+| 30886 | adat pegagan | 999999 |
+| 30887 | adat pemaduan | 999999 |
+| 30888 | adat pemali | 999999 |
+| 30889 | adat pembakaran jenazah | 999999 |
+| 30890 | adat pembiaran jenazah | 999999 |
+| 30891 | adat pembuang | 999999 |
+| 30892 | adat peminggir | 999999 |
+| 30893 | adat pepadun | 999999 |
+| 30894 | adat periuk berkerak, adat lesung berdedak | 999999 |
+| 30895 | adat peukan | 999999 |
+| 30896 | adat peuto | 999999 |
+| 30897 | adat peutua | 999999 |
+| 30898 | adat ranau | 999999 |
+| 30899 | adat semende | 999999 |
+| 30900 | adat semendo | 999999 |
+| 30901 | adat semula jadi | 999999 |
+| 30902 | adat sepanjang jalan, cupak sepanjang betung | 999999 |
+| 30903 | adat sugu hari | 999999 |
+| 30904 | adat tandi | 999999 |
+| 30905 | adat terkurung iga | 999999 |
+| 30906 | adat tuha | 999999 |
+| 30907 | adat uksurilokal | 999999 |
+| 30908 | adat utrolokal | 999999 |
+| 30909 | adat virilokal | 999999 |
+| 30910 | adat wase kuala | 999999 |
+| 30911 | adati | 999999 |
+| 30912 | adati balano | 999999 |
+| 30913 | adato moginooyan | 999999 |
+| 30914 | adatuang | 999999 |
+| 30915 | adau | 999999 |
+| 30916 | adb | 999999 |
+| 30917 | adbukin | 999999 |
+| 30918 | addis ababa | 999999 |
+| 30919 | addui | 999999 |
+| 30920 | ade abiyasang | 999999 |
+| 30921 | ade-ade | 999999 |
+| 30922 | adeabiasang | 999999 |
+| 30923 | adean ku kuda beureum | 999999 |
+| 30924 | adeasamaturuseng | 999999 |
+| 30925 | adedamar tanggal pisan kepurnaman | 999999 |
+| 30926 | adefovir | 999999 |
+| 30927 | adeg | 999999 |
+| 30928 | adeg-adeg | 999999 |
+| 30929 | adegan aksi | 999999 |
+| 30930 | adegan dugong | 999999 |
+| 30931 | adegan kecil | 999999 |
+| 30932 | adegan kekerasan | 999999 |
+| 30933 | adegan keributan | 999999 |
+| 30934 | adegan meracau | 999999 |
+| 30935 | adegan panas | 999999 |
+| 30936 | adegan pastoral | 999999 |
+| 30937 | adegan pengikat | 999999 |
+| 30938 | adegan penyambung | 999999 |
+| 30939 | adegan ranjang | 999999 |
+| 30940 | adegan seks | 999999 |
+| 30941 | adegan simpulan | 999999 |
+| 30942 | adegan syur | 999999 |
+| 30943 | adegan terbuka | 999999 |
+| 30944 | adegan vulgar | 999999 |
+| 30945 | adegan wajib | 999999 |
+| 30946 | adeh | 999999 |
+| 30947 | adei | 999999 |
+| 30948 | adekuasi | 999999 |
+| 30949 | adekuat | 999999 |
+| 30950 | adelfogami | 999999 |
+| 30951 | adelfoparasit | 999999 |
+| 30952 | adelo | 999999 |
+| 30953 | adem ati | 999999 |
+| 30954 | adem ayem | 999999 |
+| 30955 | ademan | 999999 |
+| 30956 | ademaraja | 999999 |
+| 30957 | adempauze | 999999 |
+| 30958 | ademsi | 999999 |
+| 30959 | adena | 999999 |
+| 30960 | adenda | 999999 |
+| 30961 | adendum | 999999 |
+| 30962 | adeneng | 999999 |
+| 30963 | adenilat | 999999 |
+| 30964 | adenin | 999999 |
+| 30965 | adenina | 999999 |
+| 30966 | adenitis | 999999 |
+| 30967 | adenium | 999999 |
+| 30968 | adenoblas | 999999 |
+| 30969 | adenohipofisis | 999999 |
+| 30970 | adenoid | 999999 |
+| 30971 | adenoidektomi | 999999 |
+| 30972 | adenoiditis | 999999 |
+| 30973 | adenokarsinoma | 999999 |
+| 30974 | adenolimfoma | 999999 |
+| 30975 | adenolimfosele | 999999 |
+| 30976 | adenoma | 999999 |
+| 30977 | adenoma hati | 999999 |
+| 30978 | adenoma prostat | 999999 |
+| 30979 | adenoma tiroid | 999999 |
+| 30980 | adenomiosis | 999999 |
+| 30981 | adenopati | 999999 |
+| 30982 | adenosilmetionin | 999999 |
+| 30983 | adenosin | 999999 |
+| 30984 | adenosina | 999999 |
+| 30985 | adenosina difosfat | 999999 |
+| 30986 | adenosina trifosfat | 999999 |
+| 30987 | adenosis | 999999 |
+| 30988 | adenosit | 999999 |
+| 30989 | adenovirus | 999999 |
+| 30990 | adep | 999999 |
+| 30991 | adep-adep | 999999 |
+| 30992 | aderang | 999999 |
+| 30993 | adermatoglifia | 999999 |
+| 30994 | adesi | 999999 |
+| 30995 | adeste, fideles | 999999 |
+| 30996 | adet | 999999 |
+| 30997 | adeta | 999999 |
+| 30998 | adfluvial | 999999 |
+| 30999 | adhan | 999999 |
+| 31000 | adhang-adhang tetese ebun | 999999 |
+| 31001 | adhang-adhang tetesing bun | 999999 |
+| 31002 | adhd | 999999 |
+| 31003 | adhesi | 999999 |
+| 31004 | adhesi adsorbat | 999999 |
+| 31005 | adhesi labial | 999999 |
+| 31006 | adhesi trombosit | 999999 |
+| 31007 | adhesif | 999999 |
+| 31008 | adi- | 999999 |
+| 31009 | adi-adi | 999999 |
+| 31010 | adi-buddha | 999999 |
+| 31011 | adiabat | 999999 |
+| 31012 | adiabat basah | 999999 |
+| 31013 | adiabat jenuh | 999999 |
+| 31014 | adiabat kering | 999999 |
+| 31015 | adiabatik | 999999 |
+| 31016 | adiafanus | 999999 |
+| 31017 | adiafora | 999999 |
+| 31018 | adiaksa | 999999 |
+| 31019 | adiaktinik | 999999 |
+| 31020 | adian | 999999 |
+| 31021 | adiarus | 999999 |
+| 31022 | adib | 999999 |
+| 31023 | adibahasa | 999999 |
+| 31024 | adibangkit | 999999 |
+| 31025 | adibasa | 999999 |
+| 31026 | adibibit | 999999 |
+| 31027 | adibintang | 999999 |
+| 31028 | adiboga | 999999 |
+| 31029 | adibuddha | 999999 |
+| 31030 | adibusana | 999999 |
+| 31031 | adicita | 999999 |
+| 31032 | adidi | 999999 |
+| 31033 | adidingin | 999999 |
+| 31034 | adiduniawi | 999999 |
+| 31035 | adigang | 999999 |
+| 31036 | adigang adigung adiguna | 999999 |
+| 31037 | adigang, adigung, adiguna | 999999 |
+| 31038 | adiguna | 999999 |
+| 31039 | adigung | 999999 |
+| 31040 | adihablur | 999999 |
+| 31041 | adihantar | 999999 |
+| 31042 | adiinsani | 999999 |
+| 31043 | adijana | 999999 |
+| 31044 | adijenuh | 999999 |
+| 31045 | adik bungsu | 999999 |
+| 31046 | adik ipar | 999999 |
+| 31047 | adik kakak | 999999 |
+| 31048 | adik kandung | 999999 |
+| 31049 | adik kelas | 999999 |
+| 31050 | adik seayah | 999999 |
+| 31051 | adik seibu | 999999 |
+| 31052 | adik seibu seayah | 999999 |
+| 31053 | adik sepupu | 999999 |
+| 31054 | adik tingkat | 999999 |
+| 31055 | adik tiri | 999999 |
+| 31056 | adik-adikan | 999999 |
+| 31057 | adik-beradik | 999999 |
+| 31058 | adika | 999999 |
+| 31059 | adikan | 999999 |
+| 31060 | adikanda | 999999 |
+| 31061 | adikara | 999999 |
+| 31062 | adikarya | 999999 |
+| 31063 | adikekisi | 999999 |
+| 31064 | adikia | 999999 |
+| 31065 | adikodrati | 999999 |
+| 31066 | adikong | 999999 |
+| 31067 | adikristal | 999999 |
+| 31068 | adiksi | 999999 |
+| 31069 | adiksi internet | 999999 |
+| 31070 | adiksi pornografi | 999999 |
+| 31071 | adiksi seksual | 999999 |
+| 31072 | adiksimba | 999999 |
+| 31073 | adikuasa | 999999 |
+| 31074 | adilaga | 999999 |
+| 31075 | adiluhung | 999999 |
+| 31076 | adimanusia | 999999 |
+| 31077 | adimanusiawi | 999999 |
+| 31078 | adimarga | 999999 |
+| 31079 | adimas | 999999 |
+| 31080 | adime | 999999 |
+| 31081 | adimisme | 999999 |
+| 31082 | adimuda | 999999 |
+| 31083 | adimuka | 999999 |
+| 31084 | adimukti | 999999 |
+| 31085 | adinamia | 999999 |
+| 31086 | adinaton | 999999 |
+| 31087 | ading | 999999 |
+| 31088 | adinnadana veramani sikkhapadam samadiyami | 999999 |
+| 31089 | adion | 999999 |
+| 31090 | adios | 999999 |
+| 31091 | adiparwa | 999999 |
+| 31092 | adipasar | 999999 |
+| 31093 | adipatni | 999999 |
+| 31094 | adipektomi | 999999 |
+| 31095 | adipenghantar | 999999 |
+| 31096 | adipenjahat | 999999 |
+| 31097 | adiperagawan | 999999 |
+| 31098 | adiperagawati | 999999 |
+| 31099 | adipokin | 999999 |
+| 31100 | adiponektin | 999999 |
+| 31101 | adiposa | 999999 |
+| 31102 | adipose | 999999 |
+| 31103 | adiposera | 999999 |
+| 31104 | adiposero | 999999 |
+| 31105 | adiposit | 999999 |
+| 31106 | adipositas | 999999 |
+| 31107 | adipsia | 999999 |
+| 31108 | adipuisi | 999999 |
+| 31109 | adipura kencana | 999999 |
+| 31110 | adipurna | 999999 |
+| 31111 | adipurusa | 999999 |
+| 31112 | adiraja | 999999 |
+| 31113 | adirata | 999999 |
+| 31114 | adiratna | 999999 |
+| 31115 | adis | 999999 |
+| 31116 | adisatria | 999999 |
+| 31117 | adiseni | 999999 |
+| 31118 | adisi | 999999 |
+| 31119 | adisi oksidatif | 999999 |
+| 31120 | adisional | 999999 |
+| 31121 | adisiswa | 999999 |
+| 31122 | aditama | 999999 |
+| 31123 | aditi | 999999 |
+| 31124 | aditia | 999999 |
+| 31125 | aditif pakan | 999999 |
+| 31126 | aditokoh | 999999 |
+| 31127 | aditorium | 999999 |
+| 31128 | aditus | 999999 |
+| 31129 | adityawarman | 999999 |
+| 31130 | adiwacana | 999999 |
+| 31131 | adiwangsa | 999999 |
+| 31132 | adiwarna | 999999 |
+| 31133 | adiwastra | 999999 |
+| 31134 | adiwicara | 999999 |
+| 31135 | adiwidia | 999999 |
+| 31136 | adiwira | 999999 |
+| 31137 | adiwirawati | 999999 |
+| 31138 | adiwisma | 999999 |
+| 31139 | adiwiyata | 999999 |
+| 31140 | adiyuga | 999999 |
+| 31141 | adiyuswa | 999999 |
+| 31142 | adjektif | 999999 |
+| 31143 | adjektiva | 999999 |
+| 31144 | adjektiva atributif | 999999 |
+| 31145 | adjektiva bentuk | 999999 |
+| 31146 | adjektiva bertaraf | 999999 |
+| 31147 | adjektiva cerapan | 999999 |
+| 31148 | adjektiva jarak | 999999 |
+| 31149 | adjektiva pemeri sifat | 999999 |
+| 31150 | adjektiva posesif | 999999 |
+| 31151 | adjektiva predikatif | 999999 |
+| 31152 | adjektiva sikap batin | 999999 |
+| 31153 | adjektiva tak bertaraf | 999999 |
+| 31154 | adjektiva ukuran | 999999 |
+| 31155 | adjektiva verbal | 999999 |
+| 31156 | adjektiva waktu | 999999 |
+| 31157 | adjektiva warna | 999999 |
+| 31158 | adjektival | 999999 |
+| 31159 | adjektivisasi | 999999 |
+| 31160 | adjudikasi | 999999 |
+| 31161 | adjudikatif | 999999 |
+| 31162 | adjuster | 999999 |
+| 31163 | adjuvan | 999999 |
+| 31164 | adk | 999999 |
+| 31165 | adlati | 999999 |
+| 31166 | adlib | 999999 |
+| 31167 | adm. | 999999 |
+| 31168 | adminduk | 999999 |
+| 31169 | administrasi akademik | 999999 |
+| 31170 | administrasi arsip | 999999 |
+| 31171 | administrasi kearsipan | 999999 |
+| 31172 | administrasi kepegawaian | 999999 |
+| 31173 | administrasi kependudukan | 999999 |
+| 31174 | administrasi keuangan | 999999 |
+| 31175 | administrasi niaga | 999999 |
+| 31176 | administrasi pemerintahan | 999999 |
+| 31177 | administrasi perkantoran | 999999 |
+| 31178 | administrasi perkara | 999999 |
+| 31179 | administrasi perpajakan | 999999 |
+| 31180 | administrasi perpustakaan | 999999 |
+| 31181 | administrasi program | 999999 |
+| 31182 | administrasi publik | 999999 |
+| 31183 | administrasi terendah | 999999 |
+| 31184 | administrasi umum | 999999 |
+| 31185 | administrator pangkalan data | 999999 |
+| 31186 | administratur | 999999 |
+| 31187 | admisi | 999999 |
+| 31188 | admisibilitas | 999999 |
+| 31189 | admitans | 999999 |
+| 31190 | adnasal | 999999 |
+| 31191 | adneksa | 999999 |
+| 31192 | adneksitis | 999999 |
+| 31193 | adnominal | 999999 |
+| 31194 | adobo | 999999 |
+| 31195 | adodui | 999999 |
+| 31196 | adoh | 999999 |
+| 31197 | adok | 999999 |
+| 31198 | adol ayu | 999999 |
+| 31199 | adol bagus | 999999 |
+| 31200 | adolesens | 999999 |
+| 31201 | adolu | 999999 |
+| 31202 | adom | 999999 |
+| 31203 | adon | 999999 |
+| 31204 | adon adon coro | 999999 |
+| 31205 | adon-adon | 999999 |
+| 31206 | adonan asam | 999999 |
+| 31207 | adonan encer | 999999 |
+| 31208 | adonan kental | 999999 |
+| 31209 | adonan pai | 999999 |
+| 31210 | adonan pastri | 999999 |
+| 31211 | adonara | 999999 |
+| 31212 | adondoak | 999999 |
+| 31213 | adong | 999999 |
+| 31214 | adopsi antarnegara | 999999 |
+| 31215 | adopsi ilegal | 999999 |
+| 31216 | adopsian | 999999 |
+| 31217 | adoptif | 999999 |
+| 31218 | adora | 999999 |
+| 31219 | adoral | 999999 |
+| 31220 | adorasi | 999999 |
+| 31221 | adot | 999999 |
+| 31222 | adp | 999999 |
+| 31223 | adpel | 999999 |
+| 31224 | adpertensi | 999999 |
+| 31225 | adpi | 999999 |
+| 31226 | adpis | 999999 |
+| 31227 | adpokat | 999999 |
+| 31228 | adposisi | 999999 |
+| 31229 | adr | 999999 |
+| 31230 | adrahi | 999999 |
+| 31231 | adrem | 999999 |
+| 31232 | adrenal | 999999 |
+| 31233 | adrenalektomi | 999999 |
+| 31234 | adrenalina | 999999 |
+| 31235 | adrenergik | 999999 |
+| 31236 | adreng | 999999 |
+| 31237 | adrenokortikal | 999999 |
+| 31238 | adrenokrom | 999999 |
+| 31239 | adrenoreseptor | 999999 |
+| 31240 | adres | 999999 |
+| 31241 | adret | 999999 |
+| 31242 | adri | 999999 |
+| 31243 | adriatik | 999999 |
+| 31244 | adrif | 999999 |
+| 31245 | adronitis | 999999 |
+| 31246 | adrostral | 999999 |
+| 31247 | adsorbat | 999999 |
+| 31248 | adsorben | 999999 |
+| 31249 | adsorpsi | 999999 |
+| 31250 | adsorpsi dalam tanah | 999999 |
+| 31251 | adsorpsi ion | 999999 |
+| 31252 | adsorpsi isoterm | 999999 |
+| 31253 | adsorptif | 999999 |
+| 31254 | adstratum | 999999 |
+| 31255 | adstringen | 999999 |
+| 31256 | adts | 999999 |
+| 31257 | adu arep | 999999 |
+| 31258 | adu bagong | 999999 |
+| 31259 | adu banteng | 999999 |
+| 31260 | adu cepat | 999999 |
+| 31261 | adu domba | 999999 |
+| 31262 | adu domba garut | 999999 |
+| 31263 | adu gagasan | 999999 |
+| 31264 | adu gapit matei iwek | 999999 |
+| 31265 | adu geber | 999999 |
+| 31266 | adu gengsi | 999999 |
+| 31267 | adu hantam | 999999 |
+| 31268 | adu inada larise | 999999 |
+| 31269 | adu jangkrik | 999999 |
+| 31270 | adu jotos | 999999 |
+| 31271 | adu kambing | 999999 |
+| 31272 | adu kekuatan | 999999 |
+| 31273 | adu kerbau | 999999 |
+| 31274 | adu klungsu | 999999 |
+| 31275 | adu lari | 999999 |
+| 31276 | adu lawolo | 999999 |
+| 31277 | adu layang-layang | 999999 |
+| 31278 | adu lengan | 999999 |
+| 31279 | adu lidah | 999999 |
+| 31280 | adu manis | 999999 |
+| 31281 | adu mekanik | 999999 |
+| 31282 | adu mulut | 999999 |
+| 31283 | adu muncang | 999999 |
+| 31284 | adu nasib | 999999 |
+| 31285 | adu otak | 999999 |
+| 31286 | adu pagar | 999999 |
+| 31287 | adu panco | 999999 |
+| 31288 | adu pandang | 999999 |
+| 31289 | adu pangul | 999999 |
+| 31290 | adu penalti | 999999 |
+| 31291 | adu pendapat | 999999 |
+| 31292 | adu regeng | 999999 |
+| 31293 | adu tajam | 999999 |
+| 31294 | adu taktik | 999999 |
+| 31295 | adu tanding | 999999 |
+| 31296 | adu untung | 999999 |
+| 31297 | adu urat | 999999 |
+| 31298 | adu zatua | 999999 |
+| 31299 | adu-adu | 999999 |
+| 31300 | adui | 999999 |
+| 31301 | aduk-aduk | 999999 |
+| 31302 | aduk-adukan | 999999 |
+| 31303 | adukit | 999999 |
+| 31304 | aduksi | 999999 |
+| 31305 | aduktor | 999999 |
+| 31306 | adularia | 999999 |
+| 31307 | adularisasi | 999999 |
+| 31308 | adulterasi | 999999 |
+| 31309 | adum | 999999 |
+| 31310 | adumla | 999999 |
+| 31311 | adun | 999999 |
+| 31312 | adun temadun | 999999 |
+| 31313 | adunan | 999999 |
+| 31314 | adung | 999999 |
+| 31315 | adup | 999999 |
+| 31316 | adur | 999999 |
+| 31317 | adusen | 999999 |
+| 31318 | adutan | 999999 |
+| 31319 | adutin masin | 999999 |
+| 31320 | advantam | 999999 |
+| 31321 | adveksi | 999999 |
+| 31322 | adven | 999999 |
+| 31323 | adven hari ketujuh | 999999 |
+| 31324 | adventif | 999999 |
+| 31325 | adventisia | 999999 |
+| 31326 | adventisius | 999999 |
+| 31327 | adverbia | 999999 |
+| 31328 | adverbia ekstraklausal | 999999 |
+| 31329 | adverbia frekuentatif | 999999 |
+| 31330 | adverbia intraklausal | 999999 |
+| 31331 | adverbia kecaraan | 999999 |
+| 31332 | adverbia keniscayaan | 999999 |
+| 31333 | adverbia kewaktuan | 999999 |
+| 31334 | adverbia konjungtif | 999999 |
+| 31335 | adverbia kontrastif | 999999 |
+| 31336 | adverbia kualitatif | 999999 |
+| 31337 | adverbia kuantitatif | 999999 |
+| 31338 | adverbia limitatif | 999999 |
+| 31339 | adverbial | 999999 |
+| 31340 | adverbialisasi | 999999 |
+| 31341 | adversitas | 999999 |
+| 31342 | advertensi | 999999 |
+| 31343 | advertorial | 999999 |
+| 31344 | adves | 999999 |
+| 31345 | advis | 999999 |
+| 31346 | advis debit | 999999 |
+| 31347 | advis kredit | 999999 |
+| 31348 | advisori | 999999 |
+| 31349 | advokasi diri | 999999 |
+| 31350 | advokasi hukum | 999999 |
+| 31351 | advokasi kasus | 999999 |
+| 31352 | advokasi kebijakan | 999999 |
+| 31353 | advokasi legislasi | 999999 |
+| 31354 | advokasi lingkungan | 999999 |
+| 31355 | advokasi litigasi | 999999 |
+| 31356 | advokasi sosial | 999999 |
+| 31357 | advokat asing | 999999 |
+| 31358 | advokat kepentingan publik | 999999 |
+| 31359 | advokat litigasi | 999999 |
+| 31360 | advokat pajak | 999999 |
+| 31361 | advokat perusahaan | 999999 |
+| 31362 | adwaita | 999999 |
+| 31363 | adwaita brahmajnyana | 999999 |
+| 31364 | adwi | 999999 |
+| 31365 | adwitia | 999999 |
+| 31366 | adygea | 999999 |
+| 31367 | adzab | 999999 |
+| 31368 | aedeagus | 999999 |
+| 31369 | aee | 999999 |
+| 31370 | aek ni unte | 999999 |
+| 31371 | aekanis | 999999 |
+| 31372 | aeki | 999999 |
+| 31373 | aekjot | 999999 |
+| 31374 | aekluyu | 999999 |
+| 31375 | ael | 999999 |
+| 31376 | aelotropik | 999999 |
+| 31377 | aem | 999999 |
+| 31378 | aemono | 999999 |
+| 31379 | aenefut | 999999 |
+| 31380 | aeni | 999999 |
+| 31381 | aeolian | 999999 |
+| 31382 | aeolis | 999999 |
+| 31383 | aeolus | 999999 |
+| 31384 | aepi | 999999 |
+| 31385 | aer beling | 999999 |
+| 31386 | aerasi | 999999 |
+| 31387 | aerasi baur | 999999 |
+| 31388 | aerasi permukaan | 999999 |
+| 31389 | aerator | 999999 |
+| 31390 | aerenkim | 999999 |
+| 31391 | aerenkima | 999999 |
+| 31392 | aerial | 999999 |
+| 31393 | aerial bidikan | 999999 |
+| 31394 | aero- | 999999 |
+| 31395 | aeroakustika | 999999 |
+| 31396 | aerob | 999999 |
+| 31397 | aerobatik | 999999 |
+| 31398 | aerobika | 999999 |
+| 31399 | aerobiologi | 999999 |
+| 31400 | aerobioskop | 999999 |
+| 31401 | aerodinamik | 999999 |
+| 31402 | aerodinamika | 999999 |
+| 31403 | aerodine | 999999 |
+| 31404 | aerodrom | 999999 |
+| 31405 | aeroelastika | 999999 |
+| 31406 | aeroelastisitas | 999999 |
+| 31407 | aerofagia | 999999 |
+| 31408 | aerofiarologi | 999999 |
+| 31409 | aerofil | 999999 |
+| 31410 | aerofilateli | 999999 |
+| 31411 | aerofili | 999999 |
+| 31412 | aerofisika | 999999 |
+| 31413 | aerofisiologi | 999999 |
+| 31414 | aerofit | 999999 |
+| 31415 | aerofobia | 999999 |
+| 31416 | aerofoil | 999999 |
+| 31417 | aerofon | 999999 |
+| 31418 | aerogen | 999999 |
+| 31419 | aerogeologi | 999999 |
+| 31420 | aerograf | 999999 |
+| 31421 | aerogram | 999999 |
+| 31422 | aerokori | 999999 |
+| 31423 | aerolit | 999999 |
+| 31424 | aerologi | 999999 |
+| 31425 | aerologis | 999999 |
+| 31426 | aeromagnetik | 999999 |
+| 31427 | aeromedis | 999999 |
+| 31428 | aeromekanika | 999999 |
+| 31429 | aerometeograf | 999999 |
+| 31430 | aerometeorograf | 999999 |
+| 31431 | aerometer | 999999 |
+| 31432 | aerometri | 999999 |
+| 31433 | aeromonas | 999999 |
+| 31434 | aeromorfosis | 999999 |
+| 31435 | aeromovel | 999999 |
+| 31436 | aeronausifobia | 999999 |
+| 31437 | aeronaut | 999999 |
+| 31438 | aeronautika | 999999 |
+| 31439 | aeronautikal | 999999 |
+| 31440 | aeronomi | 999999 |
+| 31441 | aeroplankton | 999999 |
+| 31442 | aeropolis | 999999 |
+| 31443 | aeroponik | 999999 |
+| 31444 | aerosil | 999999 |
+| 31445 | aerosista | 999999 |
+| 31446 | aeroskop | 999999 |
+| 31447 | aerosol | 999999 |
+| 31448 | aerosol atmosferis | 999999 |
+| 31449 | aerosol inhalasi | 999999 |
+| 31450 | aerosol padat | 999999 |
+| 31451 | aerosolisasi | 999999 |
+| 31452 | aerostat | 999999 |
+| 31453 | aerostatika | 999999 |
+| 31454 | aerotaksis | 999999 |
+| 31455 | aeroterapi | 999999 |
+| 31456 | aerotitis media | 999999 |
+| 31457 | aerotoleran | 999999 |
+| 31458 | aerotonometer | 999999 |
+| 31459 | aerotropisme | 999999 |
+| 31460 | aerotropolis | 999999 |
+| 31461 | aes marnam | 999999 |
+| 31462 | aesi | 999999 |
+| 31463 | aesiospora | 999999 |
+| 31464 | aesium | 999999 |
+| 31465 | aeskulin | 999999 |
+| 31466 | aestetika | 999999 |
+| 31467 | aetiologi | 999999 |
+| 31468 | aeyo | 999999 |
+| 31469 | afa | 999999 |
+| 31470 | afafar | 999999 |
+| 31471 | afaftema | 999999 |
+| 31472 | afagia | 999999 |
+| 31473 | afagosis | 999999 |
+| 31474 | afahan | 999999 |
+| 31475 | afair | 999999 |
+| 31476 | afak | 999999 |
+| 31477 | afakia | 999999 |
+| 31478 | afal | 999999 |
+| 31479 | afanisme | 999999 |
+| 31480 | afanitik | 999999 |
+| 31481 | afanoplasmodium | 999999 |
+| 31482 | afantasia | 999999 |
+| 31483 | afantobion | 999999 |
+| 31484 | afar | 999999 |
+| 31485 | afara | 999999 |
+| 31486 | afasia | 999999 |
+| 31487 | afasia amnesia | 999999 |
+| 31488 | afasia anomik | 999999 |
+| 31489 | afasia anterior | 999999 |
+| 31490 | afasia ataksis | 999999 |
+| 31491 | afasia broca | 999999 |
+| 31492 | afasia ekspresif | 999999 |
+| 31493 | afasia global | 999999 |
+| 31494 | afasia motorik | 999999 |
+| 31495 | afasia motoris | 999999 |
+| 31496 | afasia nominal | 999999 |
+| 31497 | afasia optik | 999999 |
+| 31498 | afasia perkembangan | 999999 |
+| 31499 | afasia posterior | 999999 |
+| 31500 | afasia sensorik | 999999 |
+| 31501 | afasia sensoris | 999999 |
+| 31502 | afasia sintaksis | 999999 |
+| 31503 | afasia traumatik | 999999 |
+| 31504 | afasiologi | 999999 |
+| 31505 | afdal | 999999 |
+| 31506 | afdeling | 999999 |
+| 31507 | afdol | 999999 |
+| 31508 | afdruk | 999999 |
+| 31509 | afdu duta | 999999 |
+| 31510 | afei rarom | 999999 |
+| 31511 | afeida | 999999 |
+| 31512 | afek | 999999 |
+| 31513 | afek mengambang | 999999 |
+| 31514 | afeksi | 999999 |
+| 31515 | afektasi | 999999 |
+| 31516 | afektif | 999999 |
+| 31517 | afektifitas | 999999 |
+| 31518 | afektivitas | 999999 |
+| 31519 | afektivitas negatif | 999999 |
+| 31520 | afektivitas positif | 999999 |
+| 31521 | afelion | 999999 |
+| 31522 | afelium | 999999 |
+| 31523 | afemia | 999999 |
+| 31524 | afenfosmefobia | 999999 |
+| 31525 | aferen | 999999 |
+| 31526 | aferesis | 999999 |
+| 31527 | aferitif | 999999 |
+| 31528 | afesis | 999999 |
+| 31529 | afetati | 999999 |
+| 31530 | afetuoso | 999999 |
+| 31531 | affaire de coeur | 999999 |
+| 31532 | affaire d’amour | 999999 |
+| 31533 | affaire d’honneur | 999999 |
+| 31534 | affirmanti, non neganti, incumbit probatio | 999999 |
+| 31535 | affirmantis est probare | 999999 |
+| 31536 | afgani | 999999 |
+| 31537 | afian | 999999 |
+| 31538 | afiat | 999999 |
+| 31539 | afibrinogenemia | 999999 |
+| 31540 | afid | 999999 |
+| 31541 | afidavit | 999999 |
+| 31542 | afidikola | 999999 |
+| 31543 | afidivor | 999999 |
+| 31544 | afifar | 999999 |
+| 31545 | afih | 999999 |
+| 31546 | afiks | 999999 |
+| 31547 | afiks derivasional | 999999 |
+| 31548 | afiks derivatif | 999999 |
+| 31549 | afiks homofon | 999999 |
+| 31550 | afiks infleksional | 999999 |
+| 31551 | afiks inflektif | 999999 |
+| 31552 | afiks negatif | 999999 |
+| 31553 | afiks terbuka | 999999 |
+| 31554 | afiks tertutup | 999999 |
+| 31555 | afiksasi | 999999 |
+| 31556 | afilaup | 999999 |
+| 31557 | afiliasi cabang | 999999 |
+| 31558 | afiliator | 999999 |
+| 31559 | afin | 999999 |
+| 31560 | afinitas | 999999 |
+| 31561 | afinitas elektron | 999999 |
+| 31562 | afinitas kladistika | 999999 |
+| 31563 | afinitas mutlak | 999999 |
+| 31564 | afinitas patristik | 999999 |
+| 31565 | afirmasi | 999999 |
+| 31566 | afirmasi positif | 999999 |
+| 31567 | afirmatif | 999999 |
+| 31568 | afitik | 999999 |
+| 31569 | afjafit | 999999 |
+| 31570 | afk | 999999 |
+| 31571 | afkir | 999999 |
+| 31572 | afkiran | 999999 |
+| 31573 | afkofor | 999999 |
+| 31574 | aflatoksikosis | 999999 |
+| 31575 | aflatoksin | 999999 |
+| 31576 | afluen | 999999 |
+| 31577 | afluks | 999999 |
+| 31578 | afogato | 999999 |
+| 31579 | afoka | 999999 |
+| 31580 | afonia | 999999 |
+| 31581 | afore | 999999 |
+| 31582 | aforefe | 999999 |
+| 31583 | aforestasi | 999999 |
+| 31584 | aforisme | 999999 |
+| 31585 | afotik | 999999 |
+| 31586 | afototropisme | 999999 |
+| 31587 | aframa | 999999 |
+| 31588 | aframax | 999999 |
+| 31589 | afrasia | 999999 |
+| 31590 | afriander | 999999 |
+| 31591 | afrika barat | 999999 |
+| 31592 | afrika selatan | 999999 |
+| 31593 | afrika tengah | 999999 |
+| 31594 | afrika timur | 999999 |
+| 31595 | afrika utara | 999999 |
+| 31596 | afrikaner | 999999 |
+| 31597 | afrikans | 999999 |
+| 31598 | afrikat | 999999 |
+| 31599 | afrit | 999999 |
+| 31600 | afriter | 999999 |
+| 31601 | afro-asiatik | 999999 |
+| 31602 | afrodisiak | 999999 |
+| 31603 | afrotropis | 999999 |
+| 31604 | afsel | 999999 |
+| 31605 | afspraak | 999999 |
+| 31606 | afsun | 999999 |
+| 31607 | afta | 999999 |
+| 31608 | aftab | 999999 |
+| 31609 | aftovirus | 999999 |
+| 31610 | aftufin | 999999 |
+| 31611 | aftur | 999999 |
+| 31612 | afuah | 999999 |
+| 31613 | afui | 999999 |
+| 31614 | afuipei | 999999 |
+| 31615 | afung | 999999 |
+| 31616 | afur | 999999 |
+| 31617 | afwah | 999999 |
+| 31618 | afwan | 999999 |
+| 31619 | afyauf | 999999 |
+| 31620 | agad | 999999 |
+| 31621 | agadang | 999999 |
+| 31622 | agadi | 999999 |
+| 31623 | agagopeko | 999999 |
+| 31624 | agah | 999999 |
+| 31625 | agahan | 999999 |
+| 31626 | agai | 999999 |
+| 31627 | againe | 999999 |
+| 31628 | agak-agak | 999999 |
+| 31629 | agak-agih | 999999 |
+| 31630 | agal | 999999 |
+| 31631 | agalaksia | 999999 |
+| 31632 | agalimpuyung | 999999 |
+| 31633 | agalmatofilia | 999999 |
+| 31634 | agama abrahamik | 999999 |
+| 31635 | agama adam | 999999 |
+| 31636 | agama ardi | 999999 |
+| 31637 | agama budaya | 999999 |
+| 31638 | agama bumi | 999999 |
+| 31639 | agama darmik | 999999 |
+| 31640 | agama langit | 999999 |
+| 31641 | agama rahmat | 999999 |
+| 31642 | agama samawi | 999999 |
+| 31643 | agama timur | 999999 |
+| 31644 | agama wadi | 999999 |
+| 31645 | agamais | 999999 |
+| 31646 | agamaisasi | 999999 |
+| 31647 | agamaisme | 999999 |
+| 31648 | agamandroesis | 999999 |
+| 31649 | agamani | 999999 |
+| 31650 | agamawan | 999999 |
+| 31651 | agamawi | 999999 |
+| 31652 | agambai | 999999 |
+| 31653 | agamen | 999999 |
+| 31654 | agameon | 999999 |
+| 31655 | agamet | 999999 |
+| 31656 | agami | 999999 |
+| 31657 | agamobium | 999999 |
+| 31658 | agamodem | 999999 |
+| 31659 | agamogenesis | 999999 |
+| 31660 | agamoginoesis | 999999 |
+| 31661 | agamogoni | 999999 |
+| 31662 | agamohermafrodit | 999999 |
+| 31663 | agamon | 999999 |
+| 31664 | agamospermi | 999999 |
+| 31665 | agamotrop | 999999 |
+| 31666 | aganta | 999999 |
+| 31667 | agantis | 999999 |
+| 31668 | agape | 999999 |
+| 31669 | agapisme | 999999 |
+| 31670 | agapiuga | 999999 |
+| 31671 | agapu | 999999 |
+| 31672 | agar-agar | 999999 |
+| 31673 | agar-agar darah | 999999 |
+| 31674 | agar-agar kertas | 999999 |
+| 31675 | agar-agar mikofili | 999999 |
+| 31676 | agar-agar tepung | 999999 |
+| 31677 | agari | 999999 |
+| 31678 | agarikola | 999999 |
+| 31679 | agarofit | 999999 |
+| 31680 | agaropektin | 999999 |
+| 31681 | agarosa | 999999 |
+| 31682 | agarose | 999999 |
+| 31683 | agas | 999999 |
+| 31684 | agastya | 999999 |
+| 31685 | agastya parwa | 999999 |
+| 31686 | agate | 999999 |
+| 31687 | agatologi | 999999 |
+| 31688 | agats | 999999 |
+| 31689 | agatun | 999999 |
+| 31690 | agau | 999999 |
+| 31691 | agd | 999999 |
+| 31692 | agdaga | 999999 |
+| 31693 | ageber | 999999 |
+| 31694 | agega | 999999 |
+| 31695 | ageisme | 999999 |
+| 31696 | agel | 999999 |
+| 31697 | agem | 999999 |
+| 31698 | ageman | 999999 |
+| 31699 | agemel | 999999 |
+| 31700 | agemono | 999999 |
+| 31701 | agen aerasi | 999999 |
+| 31702 | agen anabolik | 999999 |
+| 31703 | agen antiglikasi | 999999 |
+| 31704 | agen asuransi | 999999 |
+| 31705 | agen bebas | 999999 |
+| 31706 | agen biologis | 999999 |
+| 31707 | agen buku | 999999 |
+| 31708 | agen ekspor | 999999 |
+| 31709 | agen elektronik | 999999 |
+| 31710 | agen eskro | 999999 |
+| 31711 | agen federal | 999999 |
+| 31712 | agen fiskal | 999999 |
+| 31713 | agen ganda | 999999 |
+| 31714 | agen hayati | 999999 |
+| 31715 | agen intelijen | 999999 |
+| 31716 | agen kargo | 999999 |
+| 31717 | agen kemoterapi | 999999 |
+| 31718 | agen klaim | 999999 |
+| 31719 | agen konsul | 999999 |
+| 31720 | agen kontras | 999999 |
+| 31721 | agen koran | 999999 |
+| 31722 | agen korporatif | 999999 |
+| 31723 | agen muatan | 999999 |
+| 31724 | agen mutagen | 999999 |
+| 31725 | agen pabrik | 999999 |
+| 31726 | agen pelawatan | 999999 |
+| 31727 | agen pemain | 999999 |
+| 31728 | agen pembaruan | 999999 |
+| 31729 | agen pembasah | 999999 |
+| 31730 | agen pembayar | 999999 |
+| 31731 | agen pembayaran pembantu | 999999 |
+| 31732 | agen pembelian | 999999 |
+| 31733 | agen pemberitaan | 999999 |
+| 31734 | agen pemoliploid | 999999 |
+| 31735 | agen penagih | 999999 |
+| 31736 | agen penagihan | 999999 |
+| 31737 | agen pengarang | 999999 |
+| 31738 | agen pengelat | 999999 |
+| 31739 | agen pengemulsi | 999999 |
+| 31740 | agen pengguna | 999999 |
+| 31741 | agen pengoksidasi | 999999 |
+| 31742 | agen penjamin | 999999 |
+| 31743 | agen penjual efek reksa dana | 999999 |
+| 31744 | agen penjualan | 999999 |
+| 31745 | agen penyalur | 999999 |
+| 31746 | agen perawat | 999999 |
+| 31747 | agen pereduksi | 999999 |
+| 31748 | agen perjalanan | 999999 |
+| 31749 | agen perjalanan wisata | 999999 |
+| 31750 | agen perubahan | 999999 |
+| 31751 | agen polisi | 999999 |
+| 31752 | agen properti | 999999 |
+| 31753 | agen publisitas | 999999 |
+| 31754 | agen radioaktif | 999999 |
+| 31755 | agen rahasia | 999999 |
+| 31756 | agen resmi | 999999 |
+| 31757 | agen siasat | 999999 |
+| 31758 | agen sitostatik | 999999 |
+| 31759 | agen sitotastik | 999999 |
+| 31760 | agen sosialisasi | 999999 |
+| 31761 | agen tiket | 999999 |
+| 31762 | agen transfer | 999999 |
+| 31763 | agen tunggal | 999999 |
+| 31764 | agen tunggal pemegang merek | 999999 |
+| 31765 | agen utama pembayaran | 999999 |
+| 31766 | agen wol | 999999 |
+| 31767 | agenda kegiatan | 999999 |
+| 31768 | agenda nasional | 999999 |
+| 31769 | agenda politik | 999999 |
+| 31770 | agenda prioritas | 999999 |
+| 31771 | agenda strategis | 999999 |
+| 31772 | agenda tahunan | 999999 |
+| 31773 | agenda utama | 999999 |
+| 31774 | agendaris | 999999 |
+| 31775 | agenesis | 999999 |
+| 31776 | agens | 999999 |
+| 31777 | agensi penulis | 999999 |
+| 31778 | agensifikasi | 999999 |
+| 31779 | agentif | 999999 |
+| 31780 | ager | 999999 |
+| 31781 | agere | 999999 |
+| 31782 | ageusia | 999999 |
+| 31783 | aggiornamento | 999999 |
+| 31784 | aght | 999999 |
+| 31785 | agiam | 999999 |
+| 31786 | agibintik | 999999 |
+| 31787 | agie | 999999 |
+| 31788 | agih | 999999 |
+| 31789 | agih tagan | 999999 |
+| 31790 | agih-agih kungkang | 999999 |
+| 31791 | agihan | 999999 |
+| 31792 | agihan arus | 999999 |
+| 31793 | agil depan | 999999 |
+| 31794 | agilitas | 999999 |
+| 31795 | agimpong | 999999 |
+| 31796 | agina | 999999 |
+| 31797 | aginta | 999999 |
+| 31798 | agintanga | 999999 |
+| 31799 | aginum | 999999 |
+| 31800 | agio | 999999 |
+| 31801 | agio dividen | 999999 |
+| 31802 | agio obligasi | 999999 |
+| 31803 | agio saham | 999999 |
+| 31804 | agiria | 999999 |
+| 31805 | agirofobia | 999999 |
+| 31806 | agisambat | 999999 |
+| 31807 | agisambato | 999999 |
+| 31808 | agisugut | 999999 |
+| 31809 | agit | 999999 |
+| 31810 | agitasi | 999999 |
+| 31811 | agitasional | 999999 |
+| 31812 | agitatif | 999999 |
+| 31813 | agitator | 999999 |
+| 31814 | agitprop | 999999 |
+| 31815 | agium | 999999 |
+| 31816 | agiwan | 999999 |
+| 31817 | aglaf | 999999 |
+| 31818 | aglaonema | 999999 |
+| 31819 | aglaonema bidadari | 999999 |
+| 31820 | aglet | 999999 |
+| 31821 | aglikon | 999999 |
+| 31822 | agliofobia | 999999 |
+| 31823 | aglomerasi | 999999 |
+| 31824 | aglomerasi industri | 999999 |
+| 31825 | aglomerat | 999999 |
+| 31826 | aglonema | 999999 |
+| 31827 | aglutinasi | 999999 |
+| 31828 | aglutinasi lateks | 999999 |
+| 31829 | aglutinat | 999999 |
+| 31830 | aglutinatif | 999999 |
+| 31831 | aglutinin | 999999 |
+| 31832 | aglutinogen | 999999 |
+| 31833 | agmaman | 999999 |
+| 31834 | agmatoploid | 999999 |
+| 31835 | agnat | 999999 |
+| 31836 | agnatik | 999999 |
+| 31837 | agnatus | 999999 |
+| 31838 | agni agung doyan basmi | 999999 |
+| 31839 | agni agung patra limutan | 999999 |
+| 31840 | agni rawana jejepan | 999999 |
+| 31841 | agnihotra | 999999 |
+| 31842 | agnosia | 999999 |
+| 31843 | agnosia gustatori | 999999 |
+| 31844 | agnosia ide | 999999 |
+| 31845 | agnosia olfaktori | 999999 |
+| 31846 | agnosia sentuhan | 999999 |
+| 31847 | agnosia taktil | 999999 |
+| 31848 | agnosterol | 999999 |
+| 31849 | agnostik | 999999 |
+| 31850 | agnostisisme | 999999 |
+| 31851 | agnus dei | 999999 |
+| 31852 | agnyana | 999999 |
+| 31853 | ago doutou | 999999 |
+| 31854 | ago gilo | 999999 |
+| 31855 | ago nikah | 999999 |
+| 31856 | ago-ago | 999999 |
+| 31857 | agogo | 999999 |
+| 31858 | agoh | 999999 |
+| 31859 | agoi | 999999 |
+| 31860 | agok | 999999 |
+| 31861 | agolog | 999999 |
+| 31862 | agolos | 999999 |
+| 31863 | agom | 999999 |
+| 31864 | agometer | 999999 |
+| 31865 | agon | 999999 |
+| 31866 | agonal | 999999 |
+| 31867 | agonan | 999999 |
+| 31868 | agoni | 999999 |
+| 31869 | agonia | 999999 |
+| 31870 | agonis | 999999 |
+| 31871 | agonis dopamin | 999999 |
+| 31872 | agonisis | 999999 |
+| 31873 | agonisme | 999999 |
+| 31874 | agonistik | 999999 |
+| 31875 | agopai | 999999 |
+| 31876 | agora | 999999 |
+| 31877 | agorafobia | 999999 |
+| 31878 | agou | 999999 |
+| 31879 | agouti | 999999 |
+| 31880 | agr. | 999999 |
+| 31881 | agrad | 999999 |
+| 31882 | agradasi | 999999 |
+| 31883 | agrafestesia | 999999 |
+| 31884 | agrafia | 999999 |
+| 31885 | agrafobia | 999999 |
+| 31886 | agramatisme | 999999 |
+| 31887 | agranulosit | 999999 |
+| 31888 | agranulositosis | 999999 |
+| 31889 | agregasi | 999999 |
+| 31890 | agregasi kepentingan | 999999 |
+| 31891 | agregasi trombosit | 999999 |
+| 31892 | agregat alam | 999999 |
+| 31893 | agregat bergradasi | 999999 |
+| 31894 | agregat halus | 999999 |
+| 31895 | agregat kasar | 999999 |
+| 31896 | agregat kering | 999999 |
+| 31897 | agregat ringan | 999999 |
+| 31898 | agregat sel | 999999 |
+| 31899 | agregat tanah | 999999 |
+| 31900 | agregat tunggal | 999999 |
+| 31901 | agregatif | 999999 |
+| 31902 | agregator | 999999 |
+| 31903 | agreng | 999999 |
+| 31904 | agresi altruistis | 999999 |
+| 31905 | agresi benci | 999999 |
+| 31906 | agresi bersenjata | 999999 |
+| 31907 | agresi fisik | 999999 |
+| 31908 | agresi ganas | 999999 |
+| 31909 | agresi instrumental | 999999 |
+| 31910 | agresi intrapria | 999999 |
+| 31911 | agresi iritasi | 999999 |
+| 31912 | agresi kasih ibu | 999999 |
+| 31913 | agresi kemarahan | 999999 |
+| 31914 | agresi langsung | 999999 |
+| 31915 | agresi maternal | 999999 |
+| 31916 | agresi militer | 999999 |
+| 31917 | agresi militer belanda i | 999999 |
+| 31918 | agresi militer belanda ii | 999999 |
+| 31919 | agresi operan | 999999 |
+| 31920 | agresi permusuhan | 999999 |
+| 31921 | agresi predatoris | 999999 |
+| 31922 | agresi taklangsung | 999999 |
+| 31923 | agresi takut | 999999 |
+| 31924 | agresi teralih | 999999 |
+| 31925 | agresi teritorial | 999999 |
+| 31926 | agresi verbal | 999999 |
+| 31927 | agresif ofensif | 999999 |
+| 31928 | agresifitas | 999999 |
+| 31929 | agresivitas | 999999 |
+| 31930 | agresivitas kompetitif | 999999 |
+| 31931 | agresivitas pajak | 999999 |
+| 31932 | agresor | 999999 |
+| 31933 | agrestal | 999999 |
+| 31934 | agri | 999999 |
+| 31935 | agrian | 999999 |
+| 31936 | agrikultur | 999999 |
+| 31937 | agrilus | 999999 |
+| 31938 | agrin | 999999 |
+| 31939 | agriologi | 999999 |
+| 31940 | agriotipe | 999999 |
+| 31941 | agripnia | 999999 |
+| 31942 | agripreneur | 999999 |
+| 31943 | agrisilvikultur | 999999 |
+| 31944 | agriterorisme | 999999 |
+| 31945 | agrium | 999999 |
+| 31946 | agrizoofobia | 999999 |
+| 31947 | agro- | 999999 |
+| 31948 | agrobakterium | 999999 |
+| 31949 | agrobiologi | 999999 |
+| 31950 | agrobis | 999999 |
+| 31951 | agrobisnis | 999999 |
+| 31952 | agrobisnis pergulaan | 999999 |
+| 31953 | agroedukasi | 999999 |
+| 31954 | agroeduwisata | 999999 |
+| 31955 | agroekologi | 999999 |
+| 31956 | agroekonomi | 999999 |
+| 31957 | agroekonomis | 999999 |
+| 31958 | agroekosistem | 999999 |
+| 31959 | agroekoteknologi | 999999 |
+| 31960 | agroekotipe | 999999 |
+| 31961 | agroekowisata | 999999 |
+| 31962 | agrofarmasi | 999999 |
+| 31963 | agrofili | 999999 |
+| 31964 | agrofisika | 999999 |
+| 31965 | agrofit | 999999 |
+| 31966 | agroforestri | 999999 |
+| 31967 | agrogeologi | 999999 |
+| 31968 | agrohidrologi | 999999 |
+| 31969 | agroikos | 999999 |
+| 31970 | agroindustri | 999999 |
+| 31971 | agroinovasi | 999999 |
+| 31972 | agroinput | 999999 |
+| 31973 | agrokimia | 999999 |
+| 31974 | agroklimat | 999999 |
+| 31975 | agroklimatologi | 999999 |
+| 31976 | agrokompleks | 999999 |
+| 31977 | agrologi | 999999 |
+| 31978 | agromania | 999999 |
+| 31979 | agromaritim | 999999 |
+| 31980 | agromedis | 999999 |
+| 31981 | agrometeorologi | 999999 |
+| 31982 | agronom | 999999 |
+| 31983 | agronomi | 999999 |
+| 31984 | agronomik | 999999 |
+| 31985 | agronomis | 999999 |
+| 31986 | agronursing | 999999 |
+| 31987 | agropangan | 999999 |
+| 31988 | agropolis | 999999 |
+| 31989 | agropolitan | 999999 |
+| 31990 | agropreneur | 999999 |
+| 31991 | agrosilvopastura | 999999 |
+| 31992 | agrosistem | 999999 |
+| 31993 | agrostologi | 999999 |
+| 31994 | agrotek | 999999 |
+| 31995 | agroteknologi | 999999 |
+| 31996 | agroterorisme | 999999 |
+| 31997 | agrotipe | 999999 |
+| 31998 | agru | 999999 |
+| 31999 | agu | 999999 |
+| 32000 | aguardiente | 999999 |
+| 32001 | agub | 999999 |
+| 32002 | agud | 999999 |
+| 32003 | aguk | 999999 |
+| 32004 | agul | 999999 |
+| 32005 | agul-agul | 999999 |
+| 32006 | aguli madu | 999999 |
+| 32007 | aguli tujuh | 999999 |
+| 32008 | agulid | 999999 |
+| 32009 | agulikan | 999999 |
+| 32010 | agun | 999999 |
+| 32011 | agunan bank | 999999 |
+| 32012 | agunan pokok | 999999 |
+| 32013 | agunan tambahan | 999999 |
+| 32014 | aguok | 999999 |
+| 32015 | agup | 999999 |
+| 32016 | agusam | 999999 |
+| 32017 | agustinianisme | 999999 |
+| 32018 | agustusan | 999999 |
+| 32019 | agut | 999999 |
+| 32020 | agut-agut | 999999 |
+| 32021 | agw | 999999 |
+| 32022 | aha wanua | 999999 |
+| 32023 | ahacu alo | 999999 |
+| 32024 | ahadiat | 999999 |
+| 32025 | ahafit | 999999 |
+| 32026 | ahai | 999999 |
+| 32027 | ahair | 999999 |
+| 32028 | ahakore | 999999 |
+| 32029 | ahalulu | 999999 |
+| 32030 | ahan | 999999 |
+| 32031 | ahanat | 999999 |
+| 32032 | ahanawan | 999999 |
+| 32033 | ahang | 999999 |
+| 32034 | ahangkara | 999999 |
+| 32035 | ahap | 999999 |
+| 32036 | ahare | 999999 |
+| 32037 | ahas | 999999 |
+| 32038 | ahasale | 999999 |
+| 32039 | ahatua | 999999 |
+| 32040 | ahau | 999999 |
+| 32041 | ahaun | 999999 |
+| 32042 | ahe | 999999 |
+| 32043 | aherat | 999999 |
+| 32044 | ahermatipe | 999999 |
+| 32045 | ahet | 999999 |
+| 32046 | ahetie | 999999 |
+| 32047 | ahi | 999999 |
+| 32048 | ahi matan | 999999 |
+| 32049 | ahido | 999999 |
+| 32050 | ahilo | 999999 |
+| 32051 | ahilognosia | 999999 |
+| 32052 | ahiloso | 999999 |
+| 32053 | ahimsa | 999999 |
+| 32054 | ahin | 999999 |
+| 32055 | ahing | 999999 |
+| 32056 | ahir | 999999 |
+| 32057 | ahirat | 999999 |
+| 32058 | ahire | 999999 |
+| 32059 | ahistoris | 999999 |
+| 32060 | ahit | 999999 |
+| 32061 | ahkah | 999999 |
+| 32062 | ahkam | 999999 |
+| 32063 | ahkam akhlak | 999999 |
+| 32064 | ahkam iktikad | 999999 |
+| 32065 | ahkam pemerintahan | 999999 |
+| 32066 | ahkana | 999999 |
+| 32067 | ahlah | 999999 |
+| 32068 | ahlak | 999999 |
+| 32069 | ahli agama | 999999 |
+| 32070 | ahli bahasa | 999999 |
+| 32071 | ahli bait | 999999 |
+| 32072 | ahli batin | 999999 |
+| 32073 | ahli bedah | 999999 |
+| 32074 | ahli bidah | 999999 |
+| 32075 | ahli biologi | 999999 |
+| 32076 | ahli biologi laut | 999999 |
+| 32077 | ahli bumi | 999999 |
+| 32078 | ahli ekonomi | 999999 |
+| 32079 | ahli famili | 999999 |
+| 32080 | ahli filsafat | 999999 |
+| 32081 | ahli fisika | 999999 |
+| 32082 | ahli fitopatologi | 999999 |
+| 32083 | ahli forensik | 999999 |
+| 32084 | ahli gempa | 999999 |
+| 32085 | ahli gending gendung | 999999 |
+| 32086 | ahli geofisika | 999999 |
+| 32087 | ahli geologi | 999999 |
+| 32088 | ahli geologi minyak | 999999 |
+| 32089 | ahli gigi | 999999 |
+| 32090 | ahli ginekologi | 999999 |
+| 32091 | ahli gizi industri | 999999 |
+| 32092 | ahli gizi kesehatan publik | 999999 |
+| 32093 | ahli gizi olahraga | 999999 |
+| 32094 | ahli hadis | 999999 |
+| 32095 | ahli hukum | 999999 |
+| 32096 | ahli ibadah | 999999 |
+| 32097 | ahli ilmu racun | 999999 |
+| 32098 | ahli informasi | 999999 |
+| 32099 | ahli kasyaf | 999999 |
+| 32100 | ahli kelautan | 999999 |
+| 32101 | ahli kitab | 999999 |
+| 32102 | ahli kubur | 999999 |
+| 32103 | ahli kulit | 999999 |
+| 32104 | ahli lingkungan | 999999 |
+| 32105 | ahli linguistik | 999999 |
+| 32106 | ahli madya | 999999 |
+| 32107 | ahli maksiat | 999999 |
+| 32108 | ahli matematika | 999999 |
+| 32109 | ahli media | 999999 |
+| 32110 | ahli mesin kapal | 999999 |
+| 32111 | ahli mikologi | 999999 |
+| 32112 | ahli muda | 999999 |
+| 32113 | ahli multimedia | 999999 |
+| 32114 | ahli negara | 999999 |
+| 32115 | ahli neraka | 999999 |
+| 32116 | ahli nujum | 999999 |
+| 32117 | ahli obat | 999999 |
+| 32118 | ahli patung | 999999 |
+| 32119 | ahli peneliti madya | 999999 |
+| 32120 | ahli peneliti muda | 999999 |
+| 32121 | ahli peneliti utama | 999999 |
+| 32122 | ahli perminyakan | 999999 |
+| 32123 | ahli peserta | 999999 |
+| 32124 | ahli pikir | 999999 |
+| 32125 | ahli pratama | 999999 |
+| 32126 | ahli purbakala | 999999 |
+| 32127 | ahli rumah | 999999 |
+| 32128 | ahli saraf | 999999 |
+| 32129 | ahli seismologi | 999999 |
+| 32130 | ahli sejarah | 999999 |
+| 32131 | ahli siar | 999999 |
+| 32132 | ahli sihir | 999999 |
+| 32133 | ahli statistik | 999999 |
+| 32134 | ahli sufah | 999999 |
+| 32135 | ahli sufi | 999999 |
+| 32136 | ahli suluk | 999999 |
+| 32137 | ahli sunah | 999999 |
+| 32138 | ahli sunah waljamaah | 999999 |
+| 32139 | ahli surga | 999999 |
+| 32140 | ahli tafsir | 999999 |
+| 32141 | ahli tahkik | 999999 |
+| 32142 | ahli tarekat | 999999 |
+| 32143 | ahli tarikh | 999999 |
+| 32144 | ahli tasawuf | 999999 |
+| 32145 | ahli taurat | 999999 |
+| 32146 | ahli tetas | 999999 |
+| 32147 | ahli waris | 999999 |
+| 32148 | ahli waris pengganti | 999999 |
+| 32149 | ahli wujub | 999999 |
+| 32150 | ahli zahir | 999999 |
+| 32151 | ahlilkitab | 999999 |
+| 32152 | ahloten | 999999 |
+| 32153 | ahlul-ḥall wal-’aqd | 999999 |
+| 32154 | ahlulbait | 999999 |
+| 32155 | ahlulkhat | 999999 |
+| 32156 | ahlulkitab | 999999 |
+| 32157 | ahlulkubur | 999999 |
+| 32158 | ahlunujum | 999999 |
+| 32159 | ahlusuluk | 999999 |
+| 32160 | ahlusunah | 999999 |
+| 32161 | ahlusunah waljamaah | 999999 |
+| 32162 | ahmad dahlan | 999999 |
+| 32163 | ahmadiah | 999999 |
+| 32164 | ahmak | 999999 |
+| 32165 | ahmar | 999999 |
+| 32166 | ahmer | 999999 |
+| 32167 | aho | 999999 |
+| 32168 | ahoi | 999999 |
+| 32169 | ahola | 999999 |
+| 32170 | ahori | 999999 |
+| 32171 | ahosi | 999999 |
+| 32172 | ahosi kamma | 999999 |
+| 32173 | aht | 999999 |
+| 32174 | ahudu | 999999 |
+| 32175 | ahuh | 999999 |
+| 32176 | ahuhu | 999999 |
+| 32177 | ahuite | 999999 |
+| 32178 | ahuk | 999999 |
+| 32179 | ahum | 999999 |
+| 32180 | ahuneyo | 999999 |
+| 32181 | ahuni | 999999 |
+| 32182 | ahuting | 999999 |
+| 32183 | ahutu | 999999 |
+| 32184 | ahwal | 999999 |
+| 32185 | ahyok | 999999 |
+| 32186 | ai baa | 999999 |
+| 32187 | ai jeruk | 999999 |
+| 32188 | ai manas | 999999 |
+| 32189 | ai manu | 999999 |
+| 32190 | ai mata yam ai ka tu bolang | 999999 |
+| 32191 | ai naki | 999999 |
+| 32192 | ai nilo | 999999 |
+| 32193 | ai wunang | 999999 |
+| 32194 | aiba | 999999 |
+| 32195 | aibaba | 999999 |
+| 32196 | aibabelen | 999999 |
+| 32197 | aibangin | 999999 |
+| 32198 | aibinan | 999999 |
+| 32199 | aibohfobia | 999999 |
+| 32200 | aibubur | 999999 |
+| 32201 | aibunak | 999999 |
+| 32202 | aicang | 999999 |
+| 32203 | aide de camp | 999999 |
+| 32204 | aide-mémoire | 999999 |
+| 32205 | aidi | 999999 |
+| 32206 | aigialium | 999999 |
+| 32207 | aigialofili | 999999 |
+| 32208 | aigiolokola | 999999 |
+| 32209 | aih | 999999 |
+| 32210 | aihoi | 999999 |
+| 32211 | aihuai | 999999 |
+| 32212 | aik arongan | 999999 |
+| 32213 | aik kambang | 999999 |
+| 32214 | aik punduk | 999999 |
+| 32215 | aikanoik | 999999 |
+| 32216 | aikarano | 999999 |
+| 32217 | aikata | 999999 |
+| 32218 | aikido | 999999 |
+| 32219 | aikidoka | 999999 |
+| 32220 | aikmofobia | 999999 |
+| 32221 | aikoko | 999999 |
+| 32222 | aikoli | 999999 |
+| 32223 | aikuke | 999999 |
+| 32224 | aikwakai | 999999 |
+| 32225 | ail | 999999 |
+| 32226 | aila | 999999 |
+| 32227 | ailakar | 999999 |
+| 32228 | ailakua | 999999 |
+| 32229 | ailan totin | 999999 |
+| 32230 | ailana | 999999 |
+| 32231 | ailepet | 999999 |
+| 32232 | aileron | 999999 |
+| 32233 | ailihin | 999999 |
+| 32234 | ailoko | 999999 |
+| 32235 | ailurofili | 999999 |
+| 32236 | ailurofilia | 999999 |
+| 32237 | ailurofobia | 999999 |
+| 32238 | aimab | 999999 |
+| 32239 | aimala | 999999 |
+| 32240 | aimara | 999999 |
+| 32241 | aimatatuli | 999999 |
+| 32242 | aimi | 999999 |
+| 32243 | aimitin | 999999 |
+| 32244 | aina | 999999 |
+| 32245 | ainoid | 999999 |
+| 32246 | ainpati | 999999 |
+| 32247 | ainu | 999999 |
+| 32248 | ainuai | 999999 |
+| 32249 | ainulbanat | 999999 |
+| 32250 | ainulyakin | 999999 |
+| 32251 | ainunjariah | 999999 |
+| 32252 | aioli | 999999 |
+| 32253 | aip | 999999 |
+| 32254 | aipata | 999999 |
+| 32255 | aipda | 999999 |
+| 32256 | aipi | 999999 |
+| 32257 | aipki | 999999 |
+| 32258 | air (yg) dingin juga dapat memadamkan api | 999999 |
+| 32259 | air abu | 999999 |
+| 32260 | air abu-abu | 999999 |
+| 32261 | air adas | 999999 |
+| 32262 | air adhesif | 999999 |
+| 32263 | air adsorpsi | 999999 |
+| 32264 | air aerial | 999999 |
+| 32265 | air agresif | 999999 |
+| 32266 | air aki | 999999 |
+| 32267 | air alam | 999999 |
+| 32268 | air alami | 999999 |
+| 32269 | air alas | 999999 |
+| 32270 | air ali | 999999 |
+| 32271 | air alkali | 999999 |
+| 32272 | air ampai | 999999 |
+| 32273 | air ampuh | 999999 |
+| 32274 | air anaerob | 999999 |
+| 32275 | air anggur | 999999 |
+| 32276 | air api | 999999 |
+| 32277 | air aromatik | 999999 |
+| 32278 | air artesis | 999999 |
+| 32279 | air arwah | 999999 |
+| 32280 | air asam | 999999 |
+| 32281 | air asam tambang | 999999 |
+| 32282 | air asin | 999999 |
+| 32283 | air asli | 999999 |
+| 32284 | air atar | 999999 |
+| 32285 | air awamineral | 999999 |
+| 32286 | air babak | 999999 |
+| 32287 | air bah | 999999 |
+| 32288 | air bakat | 999999 |
+| 32289 | air baku | 999999 |
+| 32290 | air balas | 999999 |
+| 32291 | air bani | 999999 |
+| 32292 | air basa | 999999 |
+| 32293 | air bawaan | 999999 |
+| 32294 | air bawah permukaan | 999999 |
+| 32295 | air bawah tanah | 999999 |
+| 32296 | air bebas | 999999 |
+| 32297 | air bebas mineral | 999999 |
+| 32298 | air beku | 999999 |
+| 32299 | air belanda | 999999 |
+| 32300 | air bena | 999999 |
+| 32301 | air beras | 999999 |
+| 32302 | air berat | 999999 |
+| 32303 | air berbual | 999999 |
+| 32304 | air bergerak | 999999 |
+| 32305 | air beriak tanda tak dalam | 999999 |
+| 32306 | air bermineral | 999999 |
+| 32307 | air bersih | 999999 |
+| 32308 | air besar | 999999 |
+| 32309 | air besar, batu bersibak | 999999 |
+| 32310 | air biofilter | 999999 |
+| 32311 | air biru | 999999 |
+| 32312 | air boron | 999999 |
+| 32313 | air bumi | 999999 |
+| 32314 | air buri | 999999 |
+| 32315 | air celah | 999999 |
+| 32316 | air cencang | 999999 |
+| 32317 | air comberan | 999999 |
+| 32318 | air cucuran atap jatuh ke pelimbahan juga | 999999 |
+| 32319 | air curah | 999999 |
+| 32320 | air dadih | 999999 |
+| 32321 | air dalam karang menonggok, setanggi campur kemenyan, gula tertumpah pd kanji | 999999 |
+| 32322 | air dasar | 999999 |
+| 32323 | air daur ulang | 999999 |
+| 32324 | air demineralisasi | 999999 |
+| 32325 | air di daun keladi (daun keladi dimandikan) | 999999 |
+| 32326 | air diam | 999999 |
+| 32327 | air dicencang tiada putus | 999999 |
+| 32328 | air didih | 999999 |
+| 32329 | air digenggam tiada tiris | 999999 |
+| 32330 | air diminum rasa duri, nasi dimakan rasa sekam | 999999 |
+| 32331 | air diminum sembiluan | 999999 |
+| 32332 | air ditetak takkan putus | 999999 |
+| 32333 | air doa | 999999 |
+| 32334 | air dohot | 999999 |
+| 32335 | air ekstraseluler | 999999 |
+| 32336 | air emas | 999999 |
+| 32337 | air es | 999999 |
+| 32338 | air faludah | 999999 |
+| 32339 | air fosil | 999999 |
+| 32340 | air freatik | 999999 |
+| 32341 | air garam | 999999 |
+| 32342 | air garam pekat | 999999 |
+| 32343 | air gedang | 999999 |
+| 32344 | air got | 999999 |
+| 32345 | air gravitasi | 999999 |
+| 32346 | air guci | 999999 |
+| 32347 | air hablur | 999999 |
+| 32348 | air heksagonal | 999999 |
+| 32349 | air hidroskopik | 999999 |
+| 32350 | air hidung | 999999 |
+| 32351 | air higroskopik | 999999 |
+| 32352 | air higroskopis | 999999 |
+| 32353 | air hitam | 999999 |
+| 32354 | air hujan | 999999 |
+| 32355 | air imbibisi | 999999 |
+| 32356 | air industri | 999999 |
+| 32357 | air infiltrasi | 999999 |
+| 32358 | air influen | 999999 |
+| 32359 | air infusan | 999999 |
+| 32360 | air interstisial | 999999 |
+| 32361 | air intraselular | 999999 |
+| 32362 | air irigasi | 999999 |
+| 32363 | air jenuh | 999999 |
+| 32364 | air jernih, ikannya jinak | 999999 |
+| 32365 | air jeruk | 999999 |
+| 32366 | air juvenil | 999999 |
+| 32367 | air kandang | 999999 |
+| 32368 | air kapiler | 999999 |
+| 32369 | air kapur | 999999 |
+| 32370 | air kapur sirih | 999999 |
+| 32371 | air karbonat | 999999 |
+| 32372 | air kata-kata | 999999 |
+| 32373 | air kawo | 999999 |
+| 32374 | air kelabu | 999999 |
+| 32375 | air kelapa | 999999 |
+| 32376 | air keling | 999999 |
+| 32377 | air kemasan | 999999 |
+| 32378 | air kembang semangkok | 999999 |
+| 32379 | air kemih | 999999 |
+| 32380 | air kencing | 999999 |
+| 32381 | air kepayang | 999999 |
+| 32382 | air keras | 999999 |
+| 32383 | air ketuban | 999999 |
+| 32384 | air ki | 999999 |
+| 32385 | air kisi | 999999 |
+| 32386 | air koloh-koloh | 999999 |
+| 32387 | air konat | 999999 |
+| 32388 | air konduktivitas | 999999 |
+| 32389 | air kosmik | 999999 |
+| 32390 | air kotor | 999999 |
+| 32391 | air kristalisasi | 999999 |
+| 32392 | air kubangan | 999999 |
+| 32393 | air kujumas | 999999 |
+| 32394 | air kumbahan | 999999 |
+| 32395 | air kumur | 999999 |
+| 32396 | air label ganda | 999999 |
+| 32397 | air lalu berkubak tohor | 999999 |
+| 32398 | air landa | 999999 |
+| 32399 | air langir | 999999 |
+| 32400 | air larian | 999999 |
+| 32401 | air lata | 999999 |
+| 32402 | air laut | 999999 |
+| 32403 | air laut asin sendiri | 999999 |
+| 32404 | air laut pun ada pasang surutnya | 999999 |
+| 32405 | air laut saniter | 999999 |
+| 32406 | air leding | 999999 |
+| 32407 | air limbah | 999999 |
+| 32408 | air limbah pemberat | 999999 |
+| 32409 | air limbah perkotaan | 999999 |
+| 32410 | air limpasan | 999999 |
+| 32411 | air lingkar | 999999 |
+| 32412 | air liur | 999999 |
+| 32413 | air liye | 999999 |
+| 32414 | air lolos | 999999 |
+| 32415 | air ludah | 999999 |
+| 32416 | air lunak | 999999 |
+| 32417 | air magma | 999999 |
+| 32418 | air malihan | 999999 |
+| 32419 | air mampu curah | 999999 |
+| 32420 | air mancur | 999999 |
+| 32421 | air mandi | 999999 |
+| 32422 | air mani | 999999 |
+| 32423 | air manis | 999999 |
+| 32424 | air maram | 999999 |
+| 32425 | air masin | 999999 |
+| 32426 | air masuk | 999999 |
+| 32427 | air mata | 999999 |
+| 32428 | air mata buaya | 999999 |
+| 32429 | air mata darah | 999999 |
+| 32430 | air mata duyung | 999999 |
+| 32431 | air mata jatuh ke perut | 999999 |
+| 32432 | air mata murah | 999999 |
+| 32433 | air mata pengantin | 999999 |
+| 32434 | air matang | 999999 |
+| 32435 | air mati | 999999 |
+| 32436 | air maulhayat | 999999 |
+| 32437 | air mawar | 999999 |
+| 32438 | air merta jiwa | 999999 |
+| 32439 | air metabolik | 999999 |
+| 32440 | air metabolisme | 999999 |
+| 32441 | air metahalin | 999999 |
+| 32442 | air metamorfik | 999999 |
+| 32443 | air meteorik | 999999 |
+| 32444 | air minded | 999999 |
+| 32445 | air mineral | 999999 |
+| 32446 | air mineral buatan | 999999 |
+| 32447 | air minum | 999999 |
+| 32448 | air misel | 999999 |
+| 32449 | air mudik, semua teluk diranahi | 999999 |
+| 32450 | air muka | 999999 |
+| 32451 | air mukanya keruh | 999999 |
+| 32452 | air murni | 999999 |
+| 32453 | air mustakmal | 999999 |
+| 32454 | air musyamas | 999999 |
+| 32455 | air mutlak | 999999 |
+| 32456 | air najis | 999999 |
+| 32457 | air normal | 999999 |
+| 32458 | air oligotrofik | 999999 |
+| 32459 | air oligotropik | 999999 |
+| 32460 | air orang disauk, ranting orang dipatah, adat orang diturut | 999999 |
+| 32461 | air pasang | 999999 |
+| 32462 | air payau | 999999 |
+| 32463 | air pecung | 999999 |
+| 32464 | air pedas | 999999 |
+| 32465 | air pelikular | 999999 |
+| 32466 | air pemandian alam | 999999 |
+| 32467 | air pemandian umum | 999999 |
+| 32468 | air pengisi | 999999 |
+| 32469 | air penyeimbang beban | 999999 |
+| 32470 | air perada | 999999 |
+| 32471 | air perak | 999999 |
+| 32472 | air perbani | 999999 |
+| 32473 | air perkolasi | 999999 |
+| 32474 | air permen | 999999 |
+| 32475 | air permukaan | 999999 |
+| 32476 | air pertengahan | 999999 |
+| 32477 | air pertumbuhan | 999999 |
+| 32478 | air primer | 999999 |
+| 32479 | air pun ada pasang surutnya | 999999 |
+| 32480 | air purwa | 999999 |
+| 32481 | air pusar | 999999 |
+| 32482 | air putih | 999999 |
+| 32483 | air radiator | 999999 |
+| 32484 | air raja | 999999 |
+| 32485 | air raksa | 999999 |
+| 32486 | air rasa | 999999 |
+| 32487 | air raun | 999999 |
+| 32488 | air rendah | 999999 |
+| 32489 | air rendah perbani | 999999 |
+| 32490 | air rendah rata-rata | 999999 |
+| 32491 | air rendah terendah | 999999 |
+| 32492 | air rendah terendah purnama rata-rata | 999999 |
+| 32493 | air rendah terendah rata-rata | 999999 |
+| 32494 | air rima | 999999 |
+| 32495 | air roban | 999999 |
+| 32496 | air ruang antara | 999999 |
+| 32497 | air ruban | 999999 |
+| 32498 | air sabun | 999999 |
+| 32499 | air sadah | 999999 |
+| 32500 | air saput | 999999 |
+| 32501 | air sebak | 999999 |
+| 32502 | air segar | 999999 |
+| 32503 | air selera | 999999 |
+| 32504 | air sembahyang | 999999 |
+| 32505 | air sembilan | 999999 |
+| 32506 | air senak | 999999 |
+| 32507 | air sengkak | 999999 |
+| 32508 | air seni | 999999 |
+| 32509 | air senyawa | 999999 |
+| 32510 | air sepang | 999999 |
+| 32511 | air serani | 999999 |
+| 32512 | air setaman | 999999 |
+| 32513 | air sisipan | 999999 |
+| 32514 | air soda | 999999 |
+| 32515 | air steril | 999999 |
+| 32516 | air suci | 999999 |
+| 32517 | air suling | 999999 |
+| 32518 | air suling dua kali | 999999 |
+| 32519 | air sumur | 999999 |
+| 32520 | air suri | 999999 |
+| 32521 | air surut | 999999 |
+| 32522 | air surut terendah | 999999 |
+| 32523 | air susu | 999999 |
+| 32524 | air susu dibalas dng air tuba | 999999 |
+| 32525 | air susu jolong | 999999 |
+| 32526 | air susu pengganti | 999999 |
+| 32527 | air takbermineral | 999999 |
+| 32528 | air taktersedia | 999999 |
+| 32529 | air talkin | 999999 |
+| 32530 | air tambang asam | 999999 |
+| 32531 | air tanah | 999999 |
+| 32532 | air tanah anteseden | 999999 |
+| 32533 | air tanah bebas | 999999 |
+| 32534 | air tanah dalam | 999999 |
+| 32535 | air tanah lapisan atas | 999999 |
+| 32536 | air tanah limpasan hujan | 999999 |
+| 32537 | air tanah tetap | 999999 |
+| 32538 | air tanah tubir | 999999 |
+| 32539 | air tanih | 999999 |
+| 32540 | air tawar | 999999 |
+| 32541 | air teh | 999999 |
+| 32542 | air tenang | 999999 |
+| 32543 | air tenang (biasa) menghanyutkan | 999999 |
+| 32544 | air tenang menghanyutkan | 999999 |
+| 32545 | air tepung tawar | 999999 |
+| 32546 | air terdemineralisasi | 999999 |
+| 32547 | air terikat | 999999 |
+| 32548 | air terjun | 999999 |
+| 32549 | air terminumkan | 999999 |
+| 32550 | air tersedia | 999999 |
+| 32551 | air tersekap | 999999 |
+| 32552 | air tersenyawa | 999999 |
+| 32553 | air terserap tanah | 999999 |
+| 32554 | air timah | 999999 |
+| 32555 | air timpas | 999999 |
+| 32556 | air tinggi | 999999 |
+| 32557 | air tinggi perbani | 999999 |
+| 32558 | air tinggi rata-rata | 999999 |
+| 32559 | air tinggi tertinggi | 999999 |
+| 32560 | air tinggi tertinggi rata-rata | 999999 |
+| 32561 | air tolak bala | 999999 |
+| 32562 | air tolak bara | 999999 |
+| 32563 | air tuban | 999999 |
+| 32564 | air ulukedi | 999999 |
+| 32565 | air utama jiwa | 999999 |
+| 32566 | air vados | 999999 |
+| 32567 | air vadoz | 999999 |
+| 32568 | air wafak | 999999 |
+| 32569 | air wangi | 999999 |
+| 32570 | air wudu | 999999 |
+| 32571 | air yang dingin juga yang dapat memadamkan api | 999999 |
+| 32572 | airan | 999999 |
+| 32573 | airawata | 999999 |
+| 32574 | airep | 999999 |
+| 32575 | airo | 999999 |
+| 32576 | airoran | 999999 |
+| 32577 | airud | 999999 |
+| 32578 | ais reru | 999999 |
+| 32579 | ais-ais | 999999 |
+| 32580 | aisesei | 999999 |
+| 32581 | aisi | 999999 |
+| 32582 | aisibia | 999999 |
+| 32583 | aiski | 999999 |
+| 32584 | aiso | 999999 |
+| 32585 | ait isua | 999999 |
+| 32586 | ait owa | 999999 |
+| 32587 | aitolida | 999999 |
+| 32588 | aitoto | 999999 |
+| 32589 | aitowa | 999999 |
+| 32590 | aiwaar | 999999 |
+| 32591 | aiwahui | 999999 |
+| 32592 | aiwo | 999999 |
+| 32593 | aiwonai | 999999 |
+| 32594 | aiyao | 999999 |
+| 32595 | aiyoko | 999999 |
+| 32596 | aiyokua | 999999 |
+| 32597 | aj. | 999999 |
+| 32598 | aja dumeh | 999999 |
+| 32599 | ajab | 999999 |
+| 32600 | ajagae | 999999 |
+| 32601 | ajai | 999999 |
+| 32602 | ajak-ajak | 999999 |
+| 32603 | ajal menjemput | 999999 |
+| 32604 | ajal samar | 999999 |
+| 32605 | ajam | 999999 |
+| 32606 | ajamol | 999999 |
+| 32607 | ajan kelicung | 999999 |
+| 32608 | ajang apresiasi | 999999 |
+| 32609 | ajang balap | 999999 |
+| 32610 | ajang bergengsi | 999999 |
+| 32611 | ajang diskusi | 999999 |
+| 32612 | ajang internasional | 999999 |
+| 32613 | ajang kecantikan | 999999 |
+| 32614 | ajang orang | 999999 |
+| 32615 | ajang pamer | 999999 |
+| 32616 | ajang pencarian bakat | 999999 |
+| 32617 | ajang seleksi | 999999 |
+| 32618 | ajang tahunan | 999999 |
+| 32619 | ajang wali | 999999 |
+| 32620 | ajangki | 999999 |
+| 32621 | ajap | 999999 |
+| 32622 | ajar bote ntek kayu | 999999 |
+| 32623 | ajar-ajar | 999999 |
+| 32624 | ajara | 999999 |
+| 32625 | ajaran sesat | 999999 |
+| 32626 | ajaran tauhid | 999999 |
+| 32627 | ajaren | 999999 |
+| 32628 | ajatasatru | 999999 |
+| 32629 | ajb | 999999 |
+| 32630 | ajearawa | 999999 |
+| 32631 | ajeg | 999999 |
+| 32632 | ajek | 999999 |
+| 32633 | ajektif | 999999 |
+| 32634 | ajektiva | 999999 |
+| 32635 | ajemua | 999999 |
+| 32636 | ajen | 999999 |
+| 32637 | ajendam | 999999 |
+| 32638 | ajeng-ajengan | 999999 |
+| 32639 | ajengan | 999999 |
+| 32640 | ajenrem | 999999 |
+| 32641 | ajentimpu | 999999 |
+| 32642 | ajep | 999999 |
+| 32643 | ajep-ajep | 999999 |
+| 32644 | ajeran | 999999 |
+| 32645 | aji bambang | 999999 |
+| 32646 | aji gelap ngampar | 999999 |
+| 32647 | aji godong jati aking | 999999 |
+| 32648 | aji lembu sekilan | 999999 |
+| 32649 | aji mumpung | 999999 |
+| 32650 | aji pameling | 999999 |
+| 32651 | aji pangeran | 999999 |
+| 32652 | aji pangirupan | 999999 |
+| 32653 | aji puteri | 999999 |
+| 32654 | aji raden | 999999 |
+| 32655 | aji raksa | 999999 |
+| 32656 | aji ratu | 999999 |
+| 32657 | aji sayid | 999999 |
+| 32658 | aji serban | 999999 |
+| 32659 | aji sesirep | 999999 |
+| 32660 | aji sultan | 999999 |
+| 32661 | aji syarifah | 999999 |
+| 32662 | aji-aji | 999999 |
+| 32663 | aji-ajian | 999999 |
+| 32664 | ajian | 999999 |
+| 32665 | ajib | 999999 |
+| 32666 | ajigineng | 999999 |
+| 32667 | ajik | 999999 |
+| 32668 | ajima | 999999 |
+| 32669 | ajimat | 999999 |
+| 32670 | ajin | 999999 |
+| 32671 | ajing | 999999 |
+| 32672 | ajining dhiri dumunung ana ing lathi, ajining raga ana ing busana | 999999 |
+| 32673 | ajinta | 999999 |
+| 32674 | ajir | 999999 |
+| 32675 | ajisai | 999999 |
+| 32676 | ajisaka | 999999 |
+| 32677 | ajnabi | 999999 |
+| 32678 | ajnabiah | 999999 |
+| 32679 | ajnas | 999999 |
+| 32680 | ajoa | 999999 |
+| 32681 | ajoareng | 999999 |
+| 32682 | ajoene | 999999 |
+| 32683 | ajojing | 999999 |
+| 32684 | ajoli | 999999 |
+| 32685 | ajon-ajon | 999999 |
+| 32686 | ajongi | 999999 |
+| 32687 | ajre | 999999 |
+| 32688 | aju | 999999 |
+| 32689 | aju leke | 999999 |
+| 32690 | aju tek | 999999 |
+| 32691 | aju-aju | 999999 |
+| 32692 | ajuan | 999999 |
+| 32693 | ajuda | 999999 |
+| 32694 | ajudifikasi | 999999 |
+| 32695 | ajudikasi | 999999 |
+| 32696 | ajudikator | 999999 |
+| 32697 | ajufan | 999999 |
+| 32698 | ajuh | 999999 |
+| 32699 | ajujah | 999999 |
+| 32700 | ajuk | 999999 |
+| 32701 | ajuman | 999999 |
+| 32702 | ajun | 999999 |
+| 32703 | ajun aktuaris | 999999 |
+| 32704 | ajun brigadir polisi | 999999 |
+| 32705 | ajun brigadir polisi dua | 999999 |
+| 32706 | ajun brigadir polisi satu | 999999 |
+| 32707 | ajun inspektur polisi dua | 999999 |
+| 32708 | ajun inspektur polisi satu | 999999 |
+| 32709 | ajun komisaris besar polisi | 999999 |
+| 32710 | ajun komisaris polisi | 999999 |
+| 32711 | ajun peneliti madya | 999999 |
+| 32712 | ajun peneliti muda | 999999 |
+| 32713 | ajuna | 999999 |
+| 32714 | ajung | 999999 |
+| 32715 | ajur | 999999 |
+| 32716 | ajur ajer | 999999 |
+| 32717 | ajus | 999999 |
+| 32718 | ajuster | 999999 |
+| 32719 | ajuvan | 999999 |
+| 32720 | ajwa | 999999 |
+| 32721 | ajza | 999999 |
+| 32722 | ak. | 999999 |
+| 32723 | aka saha | 999999 |
+| 32724 | aka tipoan | 999999 |
+| 32725 | akabala | 999999 |
+| 32726 | akabata | 999999 |
+| 32727 | akabeko | 999999 |
+| 32728 | akabri | 999999 |
+| 32729 | akacing | 999999 |
+| 32730 | akad ijarah | 999999 |
+| 32731 | akad istisna | 999999 |
+| 32732 | akad kredit | 999999 |
+| 32733 | akad muamalah | 999999 |
+| 32734 | akad mudarabah | 999999 |
+| 32735 | akad nikah | 999999 |
+| 32736 | akad qardh | 999999 |
+| 32737 | akad rahn | 999999 |
+| 32738 | akad salam | 999999 |
+| 32739 | akad tabaru | 999999 |
+| 32740 | akad wadiah | 999999 |
+| 32741 | akad wakalah | 999999 |
+| 32742 | akadama | 999999 |
+| 32743 | akademi kepolisian | 999999 |
+| 32744 | akademi komunitas | 999999 |
+| 32745 | akademi militer | 999999 |
+| 32746 | akademia | 999999 |
+| 32747 | akademikus | 999999 |
+| 32748 | akademisisme | 999999 |
+| 32749 | akaga | 999999 |
+| 32750 | akaid | 999999 |
+| 32751 | akaik | 999999 |
+| 32752 | akajeng | 999999 |
+| 32753 | akal akar berpulas tak patah | 999999 |
+| 32754 | akal awal | 999999 |
+| 32755 | akal buaya | 999999 |
+| 32756 | akal budi | 999999 |
+| 32757 | akal bulus | 999999 |
+| 32758 | akal busuk | 999999 |
+| 32759 | akal dua jengkal | 999999 |
+| 32760 | akal geladak | 999999 |
+| 32761 | akal imitasi | 999999 |
+| 32762 | akal kancil | 999999 |
+| 32763 | akal keling | 999999 |
+| 32764 | akal laba-laba | 999999 |
+| 32765 | akal laba-laba di gua, buruk suka merakut | 999999 |
+| 32766 | akal mamilanduk | 999999 |
+| 32767 | akal manahi punai | 999999 |
+| 32768 | akal melilit bagaikan akar | 999999 |
+| 32769 | akal melintas | 999999 |
+| 32770 | akal pikiran | 999999 |
+| 32771 | akal sehat | 999999 |
+| 32772 | akal sejengkal | 999999 |
+| 32773 | akal tak sekali datang, runding tak sekali tiba | 999999 |
+| 32774 | akal tak sekali tiba | 999999 |
+| 32775 | akal talapis | 999999 |
+| 32776 | akal tiga jengkal | 999999 |
+| 32777 | akal ubi | 999999 |
+| 32778 | akal, akil, akel | 999999 |
+| 32779 | akal-akal | 999999 |
+| 32780 | akal-akalan | 999999 |
+| 32781 | akalaba | 999999 |
+| 32782 | akalabang | 999999 |
+| 32783 | akalasia | 999999 |
+| 32784 | akalifa | 999999 |
+| 32785 | akalkulia | 999999 |
+| 32786 | akalsari | 999999 |
+| 32787 | akamelem | 999999 |
+| 32788 | akamsi | 999999 |
+| 32789 | akamul | 999999 |
+| 32790 | akan tetapi | 999999 |
+| 32791 | akan-akan | 999999 |
+| 32792 | akanak | 999999 |
+| 32793 | akanaleusi | 999999 |
+| 32794 | akanan | 999999 |
+| 32795 | akandoh | 999999 |
+| 32796 | akane | 999999 |
+| 32797 | akantit | 999999 |
+| 32798 | akantodi | 999999 |
+| 32799 | akantolisis | 999999 |
+| 32800 | akantosis | 999999 |
+| 32801 | akantosis nigrikans | 999999 |
+| 32802 | akantosit | 999999 |
+| 32803 | akantositosis | 999999 |
+| 32804 | akap | 999999 |
+| 32805 | akapela | 999999 |
+| 32806 | akapnia | 999999 |
+| 32807 | akar adventisius | 999999 |
+| 32808 | akar angelika | 999999 |
+| 32809 | akar angin | 999999 |
+| 32810 | akar apung | 999999 |
+| 32811 | akar aralia kinensis | 999999 |
+| 32812 | akar bahar | 999999 |
+| 32813 | akar banar | 999999 |
+| 32814 | akar batang | 999999 |
+| 32815 | akar batu | 999999 |
+| 32816 | akar belit | 999999 |
+| 32817 | akar beluru | 999999 |
+| 32818 | akar bilangan | 999999 |
+| 32819 | akar binasa | 999999 |
+| 32820 | akar bubuk | 999999 |
+| 32821 | akar budaya | 999999 |
+| 32822 | akar bulu | 999999 |
+| 32823 | akar cabang | 999999 |
+| 32824 | akar ciri | 999999 |
+| 32825 | akar dagun | 999999 |
+| 32826 | akar daldaru | 999999 |
+| 32827 | akar dorsal | 999999 |
+| 32828 | akar embun | 999999 |
+| 32829 | akar fatima | 999999 |
+| 32830 | akar gamat | 999999 |
+| 32831 | akar gambir-gambir | 999999 |
+| 32832 | akar ganda | 999999 |
+| 32833 | akar gantung | 999999 |
+| 32834 | akar gerip putih | 999999 |
+| 32835 | akar gerit-gerit putih | 999999 |
+| 32836 | akar gigi | 999999 |
+| 32837 | akar ipoh putih | 999999 |
+| 32838 | akar isap | 999999 |
+| 32839 | akar jangkar | 999999 |
+| 32840 | akar kait-kait | 999999 |
+| 32841 | akar kambing-kambing | 999999 |
+| 32842 | akar kata | 999999 |
+| 32843 | akar kayu | 999999 |
+| 32844 | akar kejahatan | 999999 |
+| 32845 | akar kelapa | 999999 |
+| 32846 | akar kelempinang | 999999 |
+| 32847 | akar kelimpar | 999999 |
+| 32848 | akar kemenyan | 999999 |
+| 32849 | akar kerayung | 999999 |
+| 32850 | akar khayal | 999999 |
+| 32851 | akar kijil | 999999 |
+| 32852 | akar kompleks | 999999 |
+| 32853 | akar koronal | 999999 |
+| 32854 | akar kuadrat | 999999 |
+| 32855 | akar kuadrat tengah simpangan | 999999 |
+| 32856 | akar kuayah | 999999 |
+| 32857 | akar kubik | 999999 |
+| 32858 | akar kucing | 999999 |
+| 32859 | akar kuku | 999999 |
+| 32860 | akar kuning | 999999 |
+| 32861 | akar larak | 999999 |
+| 32862 | akar laten | 999999 |
+| 32863 | akar layak | 999999 |
+| 32864 | akar lekat | 999999 |
+| 32865 | akar lembaga | 999999 |
+| 32866 | akar liar | 999999 |
+| 32867 | akar lingkar | 999999 |
+| 32868 | akar lupang | 999999 |
+| 32869 | akar lupuk | 999999 |
+| 32870 | akar lutut | 999999 |
+| 32871 | akar manis | 999999 |
+| 32872 | akar masalah | 999999 |
+| 32873 | akar mati | 999999 |
+| 32874 | akar melata | 999999 |
+| 32875 | akar melibat | 999999 |
+| 32876 | akar melilit | 999999 |
+| 32877 | akar mempelas | 999999 |
+| 32878 | akar mempelas hari betina | 999999 |
+| 32879 | akar mimang | 999999 |
+| 32880 | akar napas | 999999 |
+| 32881 | akar pahit | 999999 |
+| 32882 | akar pakis | 999999 |
+| 32883 | akar pangkat dua | 999999 |
+| 32884 | akar pangkat tiga | 999999 |
+| 32885 | akar papan | 999999 |
+| 32886 | akar parsi | 999999 |
+| 32887 | akar patuk manuk | 999999 |
+| 32888 | akar pelekat | 999999 |
+| 32889 | akar penedor urat | 999999 |
+| 32890 | akar persamaan | 999999 |
+| 32891 | akar primer | 999999 |
+| 32892 | akar punggung | 999999 |
+| 32893 | akar puntianak | 999999 |
+| 32894 | akar pusat | 999999 |
+| 32895 | akar putat | 999999 |
+| 32896 | akar rambut | 999999 |
+| 32897 | akar rempelas | 999999 |
+| 32898 | akar rempenang | 999999 |
+| 32899 | akar resam | 999999 |
+| 32900 | akar rumput | 999999 |
+| 32901 | akar samping | 999999 |
+| 32902 | akar saraf | 999999 |
+| 32903 | akar sarikan | 999999 |
+| 32904 | akar saut | 999999 |
+| 32905 | akar sederhana | 999999 |
+| 32906 | akar segeleman | 999999 |
+| 32907 | akar seminal | 999999 |
+| 32908 | akar semu | 999999 |
+| 32909 | akar senduduk | 999999 |
+| 32910 | akar sentagi | 999999 |
+| 32911 | akar sepulih | 999999 |
+| 32912 | akar serabut | 999999 |
+| 32913 | akar serapat hitam | 999999 |
+| 32914 | akar serau | 999999 |
+| 32915 | akar serumat | 999999 |
+| 32916 | akar seruntun | 999999 |
+| 32917 | akar sulung | 999999 |
+| 32918 | akar susu | 999999 |
+| 32919 | akar tempelas | 999999 |
+| 32920 | akar teriba | 999999 |
+| 32921 | akar terjumbai tempat siamang bergantung, dahan menganjur tempat tupai menegun | 999999 |
+| 32922 | akar tidak kuat, digoyang beruk pun tumbang | 999999 |
+| 32923 | akar tikus | 999999 |
+| 32924 | akar tinggal | 999999 |
+| 32925 | akar tombak | 999999 |
+| 32926 | akar tuba | 999999 |
+| 32927 | akar tunggang | 999999 |
+| 32928 | akar tunjang | 999999 |
+| 32929 | akar udara | 999999 |
+| 32930 | akar ular | 999999 |
+| 32931 | akar umbi | 999999 |
+| 32932 | akar ventral | 999999 |
+| 32933 | akar wangi | 999999 |
+| 32934 | akar yang-yang | 999999 |
+| 32935 | akar yg membesarkan, buah yg disanjung orang | 999999 |
+| 32936 | akar-akaran | 999999 |
+| 32937 | akarambing | 999999 |
+| 32938 | akarbosa | 999999 |
+| 32939 | akaridofag | 999999 |
+| 32940 | akariosit | 999999 |
+| 32941 | akariot | 999999 |
+| 32942 | akarisida | 999999 |
+| 32943 | akarofili | 999999 |
+| 32944 | akarofitisme | 999999 |
+| 32945 | akarofobia | 999999 |
+| 32946 | akarologi | 999999 |
+| 32947 | akaroros | 999999 |
+| 32948 | akarosesidium | 999999 |
+| 32949 | akarota | 999999 |
+| 32950 | akarungeng | 999999 |
+| 32951 | akarurit | 999999 |
+| 32952 | akas | 999999 |
+| 32953 | akas kaya | 999999 |
+| 32954 | akasa | 999999 |
+| 32955 | akasaha | 999999 |
+| 32956 | akasia | 999999 |
+| 32957 | akasia manis | 999999 |
+| 32958 | akatabome | 999999 |
+| 32959 | akatalasemia | 999999 |
+| 32960 | akatalasia | 999999 |
+| 32961 | akatalepsia | 999999 |
+| 32962 | akatentang | 999999 |
+| 32963 | akatere | 999999 |
+| 32964 | akatisia | 999999 |
+| 32965 | akatisia akut | 999999 |
+| 32966 | akatisia tardif | 999999 |
+| 32967 | akato | 999999 |
+| 32968 | akatopi | 999999 |
+| 32969 | akau | 999999 |
+| 32970 | akbaca | 999999 |
+| 32971 | akbajik | 999999 |
+| 32972 | akbala-bala | 999999 |
+| 32973 | akbarumbung | 999999 |
+| 32974 | akbasing | 999999 |
+| 32975 | akbawi | 999999 |
+| 32976 | akbenrong | 999999 |
+| 32977 | akbid | 999999 |
+| 32978 | akbidak | 999999 |
+| 32979 | akbila | 999999 |
+| 32980 | akbinru | 999999 |
+| 32981 | akbk | 999999 |
+| 32982 | akbohong | 999999 |
+| 32983 | akboya alo baji | 999999 |
+| 32984 | akbukbu | 999999 |
+| 32985 | akbukbuk | 999999 |
+| 32986 | akbukin | 999999 |
+| 32987 | akcaya | 999999 |
+| 32988 | akd | 999999 |
+| 32989 | akdangang | 999999 |
+| 32990 | akdengka | 999999 |
+| 32991 | akdi-akdi | 999999 |
+| 32992 | akdp | 999999 |
+| 32993 | akdr | 999999 |
+| 32994 | ake | 999999 |
+| 32995 | akedusan | 999999 |
+| 32996 | akei | 999999 |
+| 32997 | akei-akei | 999999 |
+| 32998 | akeiria | 999999 |
+| 32999 | akekah | 999999 |
+| 33000 | akekun | 999999 |
+| 33001 | akelan | 999999 |
+| 33002 | akelit | 999999 |
+| 33003 | akelus | 999999 |
+| 33004 | aken | 999999 |
+| 33005 | akene | 999999 |
+| 33006 | aker | 999999 |
+| 33007 | aker kayeu | 999999 |
+| 33008 | akeswari | 999999 |
+| 33009 | akeul | 999999 |
+| 33010 | akew | 999999 |
+| 33011 | akfakul | 999999 |
+| 33012 | akfar | 999999 |
+| 33013 | akg | 999999 |
+| 33014 | akgi | 999999 |
+| 33015 | akhazah | 999999 |
+| 33016 | akhb | 999999 |
+| 33017 | akhbar | 999999 |
+| 33018 | akhemita | 999999 |
+| 33019 | akhernar | 999999 |
+| 33020 | akhi | 999999 |
+| 33021 | akhir bahagia | 999999 |
+| 33022 | akhir bulan | 999999 |
+| 33023 | akhir hayat | 999999 |
+| 33024 | akhir kalimat | 999999 |
+| 33025 | akhir kata | 999999 |
+| 33026 | akhir klimaks | 999999 |
+| 33027 | akhir kuartal | 999999 |
+| 33028 | akhir larva | 999999 |
+| 33029 | akhir minggu | 999999 |
+| 33030 | akhir pekan | 999999 |
+| 33031 | akhir tahun | 999999 |
+| 33032 | akhir zaman | 999999 |
+| 33033 | akhir-akhirnya | 999999 |
+| 33034 | akhirul kalam | 999999 |
+| 33035 | akhirulkalam | 999999 |
+| 33036 | akhirusanah | 999999 |
+| 33037 | akhlak mulia | 999999 |
+| 33038 | akhlaki | 999999 |
+| 33039 | akhlāqul-karīmah | 999999 |
+| 33040 | akhlas | 999999 |
+| 33041 | akhli | 999999 |
+| 33042 | akhoikoi | 999999 |
+| 33043 | akhona | 999999 |
+| 33044 | akhtaj | 999999 |
+| 33045 | akhwal | 999999 |
+| 33046 | akhwan | 999999 |
+| 33047 | aki basah | 999999 |
+| 33048 | aki kering | 999999 |
+| 33049 | aki kinayan tani | 999999 |
+| 33050 | aki maranak | 999999 |
+| 33051 | aki-aki | 999999 |
+| 33052 | akibat hukum | 999999 |
+| 33053 | akidok | 999999 |
+| 33054 | akik detroit | 999999 |
+| 33055 | akik disangka batu | 999999 |
+| 33056 | akik garnet | 999999 |
+| 33057 | akikah | 999999 |
+| 33058 | akikahan | 999999 |
+| 33059 | akil balig | 999999 |
+| 33060 | akila | 999999 |
+| 33061 | akilah | 999999 |
+| 33062 | akinesia | 999999 |
+| 33063 | akinesis | 999999 |
+| 33064 | akinet | 999999 |
+| 33065 | akinetik | 999999 |
+| 33066 | akinetopsia | 999999 |
+| 33067 | aking | 999999 |
+| 33068 | akip | 999999 |
+| 33069 | akir | 999999 |
+| 33070 | akiral | 999999 |
+| 33071 | akit | 999999 |
+| 33072 | akita | 999999 |
+| 33073 | akiumbus | 999999 |
+| 33074 | akiyowa | 999999 |
+| 33075 | akkadia | 999999 |
+| 33076 | akki | 999999 |
+| 33077 | akkm | 999999 |
+| 33078 | akkopsi | 999999 |
+| 33079 | akl | 999999 |
+| 33080 | akla | 999999 |
+| 33081 | aklanja-lanja | 999999 |
+| 33082 | aklasia | 999999 |
+| 33083 | aklembara | 999999 |
+| 33084 | aklemere | 999999 |
+| 33085 | aklesoro | 999999 |
+| 33086 | akli | 999999 |
+| 33087 | akliah | 999999 |
+| 33088 | aklicek | 999999 |
+| 33089 | aklimasi | 999999 |
+| 33090 | aklimatisasi | 999999 |
+| 33091 | aklimatisasi ketinggian | 999999 |
+| 33092 | aklimatisasi salinitas | 999999 |
+| 33093 | aklivitas | 999999 |
+| 33094 | aklorhidria | 999999 |
+| 33095 | akluofobia | 999999 |
+| 33096 | akm | 999999 |
+| 33097 | akmata | 999999 |
+| 33098 | akmatoang | 999999 |
+| 33099 | akme | 999999 |
+| 33100 | akmi | 999999 |
+| 33101 | akne | 999999 |
+| 33102 | aknono | 999999 |
+| 33103 | ako sikan | 999999 |
+| 33104 | akod | 999999 |
+| 33105 | akok | 999999 |
+| 33106 | akolade | 999999 |
+| 33107 | akolit | 999999 |
+| 33108 | akolran | 999999 |
+| 33109 | akomata | 999999 |
+| 33110 | akomodasi politik | 999999 |
+| 33111 | akomodasionis | 999999 |
+| 33112 | akomodatif | 999999 |
+| 33113 | akomodator | 999999 |
+| 33114 | akomodir | 999999 |
+| 33115 | akompanimen | 999999 |
+| 33116 | akon | 999999 |
+| 33117 | akona | 999999 |
+| 33118 | akondrit | 999999 |
+| 33119 | akondritik | 999999 |
+| 33120 | akondrogenesis | 999999 |
+| 33121 | akondroplasia | 999999 |
+| 33122 | akong | 999999 |
+| 33123 | akonipuk | 999999 |
+| 33124 | akonitase | 999999 |
+| 33125 | akontia | 999999 |
+| 33126 | akor | 999999 |
+| 33127 | akord | 999999 |
+| 33128 | akordeon | 999999 |
+| 33129 | akordeonis | 999999 |
+| 33130 | akordion | 999999 |
+| 33131 | akosmisme | 999999 |
+| 33132 | akpalikang | 999999 |
+| 33133 | akpanca | 999999 |
+| 33134 | akpar | 999999 |
+| 33135 | akpare-pare | 999999 |
+| 33136 | akparnas | 999999 |
+| 33137 | akpasili | 999999 |
+| 33138 | akpasuluk pakjeko | 999999 |
+| 33139 | akpem | 999999 |
+| 33140 | akpen | 999999 |
+| 33141 | akpeok | 999999 |
+| 33142 | akper kesdam | 999999 |
+| 33143 | akpri | 999999 |
+| 33144 | akr | 999999 |
+| 33145 | akra | 999999 |
+| 33146 | akrak-akrak | 999999 |
+| 33147 | akral | 999999 |
+| 33148 | akrasia | 999999 |
+| 33149 | akreditasi internasional | 999999 |
+| 33150 | akreditasi unggul | 999999 |
+| 33151 | akreditif | 999999 |
+| 33152 | akreditor | 999999 |
+| 33153 | akrein | 999999 |
+| 33154 | akrengge | 999999 |
+| 33155 | akrerak | 999999 |
+| 33156 | akresi | 999999 |
+| 33157 | akri | 999999 |
+| 33158 | akribologi | 999999 |
+| 33159 | akridina | 999999 |
+| 33160 | akriflavina | 999999 |
+| 33161 | akrilamida | 999999 |
+| 33162 | akrilat | 999999 |
+| 33163 | akrilik | 999999 |
+| 33164 | akrilonitril | 999999 |
+| 33165 | akroama | 999999 |
+| 33166 | akroasit | 999999 |
+| 33167 | akrobat hukum | 999999 |
+| 33168 | akrobat politik | 999999 |
+| 33169 | akrobatik | 999999 |
+| 33170 | akrobatik udara | 999999 |
+| 33171 | akrobatis | 999999 |
+| 33172 | akroda | 999999 |
+| 33173 | akrodermatitis | 999999 |
+| 33174 | akrodermatitis enteropatika | 999999 |
+| 33175 | akrodinia | 999999 |
+| 33176 | akrodon | 999999 |
+| 33177 | akrodrom | 999999 |
+| 33178 | akrodron | 999999 |
+| 33179 | akrofobia | 999999 |
+| 33180 | akrofoni | 999999 |
+| 33181 | akrogen | 999999 |
+| 33182 | akroglobin | 999999 |
+| 33183 | akroko | 999999 |
+| 33184 | akrolein | 999999 |
+| 33185 | akrolek | 999999 |
+| 33186 | akrolit | 999999 |
+| 33187 | akromania | 999999 |
+| 33188 | akromasi | 999999 |
+| 33189 | akromatik | 999999 |
+| 33190 | akromatin | 999999 |
+| 33191 | akromatoplasma | 999999 |
+| 33192 | akromatopsia | 999999 |
+| 33193 | akromegali | 999999 |
+| 33194 | akrometer | 999999 |
+| 33195 | akromia | 999999 |
+| 33196 | akromion | 999999 |
+| 33197 | akromisitas | 999999 |
+| 33198 | akron | 999999 |
+| 33199 | akronim rekursif | 999999 |
+| 33200 | akronimi | 999999 |
+| 33201 | akropaki | 999999 |
+| 33202 | akroparaestesia | 999999 |
+| 33203 | akroparia | 999999 |
+| 33204 | akropetal | 999999 |
+| 33205 | akropleurogen | 999999 |
+| 33206 | akropodium | 999999 |
+| 33207 | akropolis | 999999 |
+| 33208 | akrosentrik | 999999 |
+| 33209 | akrosianosis | 999999 |
+| 33210 | akrosindesis | 999999 |
+| 33211 | akrosom | 999999 |
+| 33212 | akrospora | 999999 |
+| 33213 | akrosternit | 999999 |
+| 33214 | akrostik | 999999 |
+| 33215 | akrotergit | 999999 |
+| 33216 | akrotisme | 999999 |
+| 33217 | akrotomofilia | 999999 |
+| 33218 | akrotomorfilia | 999999 |
+| 33219 | akroyoga | 999999 |
+| 33220 | akrual | 999999 |
+| 33221 | akruk | 999999 |
+| 33222 | akrumbebe | 999999 |
+| 33223 | aks | 999999 |
+| 33224 | aksa | 999999 |
+| 33225 | aksama | 999999 |
+| 33226 | aksamala | 999999 |
+| 33227 | aksara angkola | 999999 |
+| 33228 | aksara arab | 999999 |
+| 33229 | aksara arab melayu | 999999 |
+| 33230 | aksara aramea | 999999 |
+| 33231 | aksara bali | 999999 |
+| 33232 | aksara batak | 999999 |
+| 33233 | aksara batak toba | 999999 |
+| 33234 | aksara brahmi | 999999 |
+| 33235 | aksara budo | 999999 |
+| 33236 | aksara bugis | 999999 |
+| 33237 | aksara demotik | 999999 |
+| 33238 | aksara dewanagari | 999999 |
+| 33239 | aksara etruski | 999999 |
+| 33240 | aksara fenisia | 999999 |
+| 33241 | aksara fonemis | 999999 |
+| 33242 | aksara fonetis | 999999 |
+| 33243 | aksara glagolit | 999999 |
+| 33244 | aksara grantha | 999999 |
+| 33245 | aksara han | 999999 |
+| 33246 | aksara hieroglif | 999999 |
+| 33247 | aksara hiragana | 999999 |
+| 33248 | aksara ibrani | 999999 |
+| 33249 | aksara incung | 999999 |
+| 33250 | aksara jawa | 999999 |
+| 33251 | aksara jawi | 999999 |
+| 33252 | aksara jejawan sasak | 999999 |
+| 33253 | aksara karo | 999999 |
+| 33254 | aksara katakana | 999999 |
+| 33255 | aksara kawi | 999999 |
+| 33256 | aksara kharosti | 999999 |
+| 33257 | aksara kiril | 999999 |
+| 33258 | aksara lampung | 999999 |
+| 33259 | aksara latin | 999999 |
+| 33260 | aksara lontara | 999999 |
+| 33261 | aksara lontarak | 999999 |
+| 33262 | aksara maduita | 999999 |
+| 33263 | aksara mandailing | 999999 |
+| 33264 | aksara modre | 999999 |
+| 33265 | aksara morfemis | 999999 |
+| 33266 | aksara murda | 999999 |
+| 33267 | aksara pakpak | 999999 |
+| 33268 | aksara paku | 999999 |
+| 33269 | aksara pallawa | 999999 |
+| 33270 | aksara pegon | 999999 |
+| 33271 | aksara rejang | 999999 |
+| 33272 | aksara rencong | 999999 |
+| 33273 | aksara serang | 999999 |
+| 33274 | aksara silabis | 999999 |
+| 33275 | aksara simalungun | 999999 |
+| 33276 | aksara sunda | 999999 |
+| 33277 | aksara swalalita | 999999 |
+| 33278 | aksara toba | 999999 |
+| 33279 | aksara wianjana | 999999 |
+| 33280 | aksara yunani | 999999 |
+| 33281 | aksarawan | 999999 |
+| 33282 | aksarawati | 999999 |
+| 33283 | aksekre-sekre | 999999 |
+| 33284 | aksel | 999999 |
+| 33285 | akseleran | 999999 |
+| 33286 | akselerando | 999999 |
+| 33287 | akselerasi kuantum | 999999 |
+| 33288 | akseleratif | 999999 |
+| 33289 | akselerograf | 999999 |
+| 33290 | akselerogram | 999999 |
+| 33291 | akselerometer | 999999 |
+| 33292 | akselerometer perangkum | 999999 |
+| 33293 | akselofilter | 999999 |
+| 33294 | aksen cahaya | 999999 |
+| 33295 | aksen nontirus | 999999 |
+| 33296 | aksen sirkumfleks | 999999 |
+| 33297 | aksen tirus | 999999 |
+| 33298 | aksenik | 999999 |
+| 33299 | aksentologi | 999999 |
+| 33300 | aksentuasi | 999999 |
+| 33301 | aksentuatif | 999999 |
+| 33302 | aksep | 999999 |
+| 33303 | aksep bank | 999999 |
+| 33304 | akseptabel | 999999 |
+| 33305 | akseptabilitas | 999999 |
+| 33306 | akseptan | 999999 |
+| 33307 | akseptansi | 999999 |
+| 33308 | akseptasi | 999999 |
+| 33309 | akseptasi bersyarat | 999999 |
+| 33310 | akseptasi dagang | 999999 |
+| 33311 | akseptor | 999999 |
+| 33312 | akseptor aktif | 999999 |
+| 33313 | akseptor baru | 999999 |
+| 33314 | akseptor dini | 999999 |
+| 33315 | akseptor elektron | 999999 |
+| 33316 | akseptor kontrasepsi | 999999 |
+| 33317 | akseptor langsung | 999999 |
+| 33318 | akseptor lestari | 999999 |
+| 33319 | akseptor proton | 999999 |
+| 33320 | akses arsip | 999999 |
+| 33321 | akses gratis | 999999 |
+| 33322 | akses informasi | 999999 |
+| 33323 | akses jauh | 999999 |
+| 33324 | akses ke berkas | 999999 |
+| 33325 | akses ke data | 999999 |
+| 33326 | akses kursi roda | 999999 |
+| 33327 | akses lokal | 999999 |
+| 33328 | akses pasar | 999999 |
+| 33329 | akses publik | 999999 |
+| 33330 | akses rokok | 999999 |
+| 33331 | akses televisi | 999999 |
+| 33332 | akses terbatas | 999999 |
+| 33333 | aksesi | 999999 |
+| 33334 | aksesibel | 999999 |
+| 33335 | aksesori dekoratif | 999999 |
+| 33336 | aksi anarkis | 999999 |
+| 33337 | aksi buruh | 999999 |
+| 33338 | aksi cap jempol darah | 999999 |
+| 33339 | aksi damai | 999999 |
+| 33340 | aksi demonstrasi | 999999 |
+| 33341 | aksi dramatik | 999999 |
+| 33342 | aksi eksentrik | 999999 |
+| 33343 | aksi heroik | 999999 |
+| 33344 | aksi jarah | 999999 |
+| 33345 | aksi kekerasan | 999999 |
+| 33346 | aksi koboi | 999999 |
+| 33347 | aksi koersif | 999999 |
+| 33348 | aksi korporasi | 999999 |
+| 33349 | aksi kuantum | 999999 |
+| 33350 | aksi laga | 999999 |
+| 33351 | aksi militer | 999999 |
+| 33352 | aksi mitigasi | 999999 |
+| 33353 | aksi mogok | 999999 |
+| 33354 | aksi nada | 999999 |
+| 33355 | aksi nyata | 999999 |
+| 33356 | aksi otot eksentrik | 999999 |
+| 33357 | aksi otot sepusat | 999999 |
+| 33358 | aksi panggung | 999999 |
+| 33359 | aksi peduli | 999999 |
+| 33360 | aksi pengurangan produktivitas | 999999 |
+| 33361 | aksi penyerangan | 999999 |
+| 33362 | aksi polisional | 999999 |
+| 33363 | aksi protes | 999999 |
+| 33364 | aksi rahasia | 999999 |
+| 33365 | aksi sepihak | 999999 |
+| 33366 | aksi solidaritas | 999999 |
+| 33367 | aksi sosial | 999999 |
+| 33368 | aksi spionase | 999999 |
+| 33369 | aksi spontanitas | 999999 |
+| 33370 | aksi tak tergantung | 999999 |
+| 33371 | aksi tanda tangan | 999999 |
+| 33372 | aksi tanjak | 999999 |
+| 33373 | aksi teror | 999999 |
+| 33374 | aksi terorisme | 999999 |
+| 33375 | aksi tunda | 999999 |
+| 33376 | aksi tutup mulut | 999999 |
+| 33377 | aksi ugal-ugalan | 999999 |
+| 33378 | aksi unjuk rasa | 999999 |
+| 33379 | aksi-aksian | 999999 |
+| 33380 | aksial | 999999 |
+| 33381 | aksidensi | 999999 |
+| 33382 | aksidental | 999999 |
+| 33383 | aksila | 999999 |
+| 33384 | aksilar | 999999 |
+| 33385 | aksimuda | 999999 |
+| 33386 | aksiologi | 999999 |
+| 33387 | aksioma | 999999 |
+| 33388 | aksioma kolmogorov | 999999 |
+| 33389 | aksioma politik | 999999 |
+| 33390 | aksiomatik | 999999 |
+| 33391 | aksiomatis | 999999 |
+| 33392 | aksiomatisasi | 999999 |
+| 33393 | aksionalitas | 999999 |
+| 33394 | aksis | 999999 |
+| 33395 | aksismus | 999999 |
+| 33396 | aksolema | 999999 |
+| 33397 | aksolo | 999999 |
+| 33398 | akson | 999999 |
+| 33399 | aksonem | 999999 |
+| 33400 | aksonometri | 999999 |
+| 33401 | aksos | 999999 |
+| 33402 | aksostil | 999999 |
+| 33403 | aksui | 999999 |
+| 33404 | akta autentik | 999999 |
+| 33405 | akta buru | 999999 |
+| 33406 | akta catatan sipil | 999999 |
+| 33407 | akta cerai | 999999 |
+| 33408 | akta di bawah tangan | 999999 |
+| 33409 | akta hibah | 999999 |
+| 33410 | akta jual beli | 999999 |
+| 33411 | akta kelahiran | 999999 |
+| 33412 | akta kematian | 999999 |
+| 33413 | akta kenal lahir | 999999 |
+| 33414 | akta mengajar | 999999 |
+| 33415 | akta mengajar dua | 999999 |
+| 33416 | akta mengajar empat | 999999 |
+| 33417 | akta mengajar lima | 999999 |
+| 33418 | akta mengajar satu | 999999 |
+| 33419 | akta mengajar tiga | 999999 |
+| 33420 | akta merger | 999999 |
+| 33421 | akta nikah | 999999 |
+| 33422 | akta notaris | 999999 |
+| 33423 | akta pemberian hak tanggungan | 999999 |
+| 33424 | akta pendirian | 999999 |
+| 33425 | akta pengakuan | 999999 |
+| 33426 | akta pengambilalihan | 999999 |
+| 33427 | akta perdamaian | 999999 |
+| 33428 | akta perkawinan | 999999 |
+| 33429 | akta persetujuan | 999999 |
+| 33430 | akta proteksi data | 999999 |
+| 33431 | aktan | 999999 |
+| 33432 | aktapa | 999999 |
+| 33433 | aktentas | 999999 |
+| 33434 | aktin | 999999 |
+| 33435 | aktina | 999999 |
+| 33436 | aktinenkim | 999999 |
+| 33437 | akting dalam | 999999 |
+| 33438 | akting komikal | 999999 |
+| 33439 | akting lintas | 999999 |
+| 33440 | akting meniru | 999999 |
+| 33441 | akting natural | 999999 |
+| 33442 | akting presiden | 999999 |
+| 33443 | aktinida | 999999 |
+| 33444 | aktinik | 999999 |
+| 33445 | aktinisme | 999999 |
+| 33446 | aktinium | 999999 |
+| 33447 | aktinobakteri | 999999 |
+| 33448 | aktinobiologi | 999999 |
+| 33449 | aktinoblas | 999999 |
+| 33450 | aktinodrom | 999999 |
+| 33451 | aktinograf | 999999 |
+| 33452 | aktinogram | 999999 |
+| 33453 | aktinokimia | 999999 |
+| 33454 | aktinolit | 999999 |
+| 33455 | aktinometer | 999999 |
+| 33456 | aktinometer kimia | 999999 |
+| 33457 | aktinometri | 999999 |
+| 33458 | aktinomikosis | 999999 |
+| 33459 | aktinomiset | 999999 |
+| 33460 | aktinomisetes | 999999 |
+| 33461 | aktinomisetoma | 999999 |
+| 33462 | aktinomisin | 999999 |
+| 33463 | aktinomorf | 999999 |
+| 33464 | aktinomorfik | 999999 |
+| 33465 | aktinositik | 999999 |
+| 33466 | aktinostele | 999999 |
+| 33467 | aktinoterapi | 999999 |
+| 33468 | aktip | 999999 |
+| 33469 | aktiva berisiko | 999999 |
+| 33470 | aktiva cair | 999999 |
+| 33471 | aktiva jaminan | 999999 |
+| 33472 | aktiva lancar | 999999 |
+| 33473 | aktiva modal | 999999 |
+| 33474 | aktiva nonproduktif | 999999 |
+| 33475 | aktiva produktif | 999999 |
+| 33476 | aktiva produktif bermasalah | 999999 |
+| 33477 | aktiva sangat lancar | 999999 |
+| 33478 | aktiva setara kas | 999999 |
+| 33479 | aktiva takberwujud | 999999 |
+| 33480 | aktiva terklasifikasikan | 999999 |
+| 33481 | aktiva tertimbang menurut risiko | 999999 |
+| 33482 | aktiva tetap | 999999 |
+| 33483 | aktiva tidak nyata | 999999 |
+| 33484 | aktivasi akun | 999999 |
+| 33485 | aktivasi cakra | 999999 |
+| 33486 | aktivasi enzim | 999999 |
+| 33487 | aktivasi komplemen | 999999 |
+| 33488 | aktivasi makrofag | 999999 |
+| 33489 | aktivasi neutron | 999999 |
+| 33490 | aktivasi rekening | 999999 |
+| 33491 | aktivasi reseptor | 999999 |
+| 33492 | aktivasi sigmoid | 999999 |
+| 33493 | aktivasi termal | 999999 |
+| 33494 | aktivator | 999999 |
+| 33495 | aktivis kampus | 999999 |
+| 33496 | aktivis partai | 999999 |
+| 33497 | aktivis perdamaian | 999999 |
+| 33498 | aktivisme | 999999 |
+| 33499 | aktivisme borjuis | 999999 |
+| 33500 | aktivisme yudisial | 999999 |
+| 33501 | aktivitas aerob | 999999 |
+| 33502 | aktivitas air | 999999 |
+| 33503 | aktivitas akun | 999999 |
+| 33504 | aktivitas belajar | 999999 |
+| 33505 | aktivitas bisnis | 999999 |
+| 33506 | aktivitas elektrodermal | 999999 |
+| 33507 | aktivitas enzim | 999999 |
+| 33508 | aktivitas fisik | 999999 |
+| 33509 | aktivitas ion | 999999 |
+| 33510 | aktivitas kebudayaan | 999999 |
+| 33511 | aktivitas kedua tangan | 999999 |
+| 33512 | aktivitas keseharian | 999999 |
+| 33513 | aktivitas molekul | 999999 |
+| 33514 | aktivitas operasi | 999999 |
+| 33515 | aktivitas operasional | 999999 |
+| 33516 | aktivitas optis | 999999 |
+| 33517 | aktivitas rekening | 999999 |
+| 33518 | aktivitas ruang angkasa | 999999 |
+| 33519 | aktivitas seksual | 999999 |
+| 33520 | aktivitas takberaturan | 999999 |
+| 33521 | aktofili | 999999 |
+| 33522 | aktofit | 999999 |
+| 33523 | aktologi | 999999 |
+| 33524 | aktomiosin | 999999 |
+| 33525 | aktor anak-anak | 999999 |
+| 33526 | aktor cilik | 999999 |
+| 33527 | aktor intelektual | 999999 |
+| 33528 | aktor karakter | 999999 |
+| 33529 | aktor kawakan | 999999 |
+| 33530 | aktor konfrontasional | 999999 |
+| 33531 | aktor kuat | 999999 |
+| 33532 | aktor laga | 999999 |
+| 33533 | aktor legenda | 999999 |
+| 33534 | aktor legendaris | 999999 |
+| 33535 | aktor manajer | 999999 |
+| 33536 | aktor pembantu | 999999 |
+| 33537 | aktor pendukung | 999999 |
+| 33538 | aktor pengganti | 999999 |
+| 33539 | aktor politik | 999999 |
+| 33540 | aktor protean | 999999 |
+| 33541 | aktor utama | 999999 |
+| 33542 | aktris debutan | 999999 |
+| 33543 | aktris pembantu | 999999 |
+| 33544 | aktualisasi diri | 999999 |
+| 33545 | aktualitas | 999999 |
+| 33546 | aktuaria | 999999 |
+| 33547 | aktuaris | 999999 |
+| 33548 | aktuasi | 999999 |
+| 33549 | aktuator | 999999 |
+| 33550 | aktuator linier | 999999 |
+| 33551 | aktuil | 999999 |
+| 33552 | aku alah engkau tak menang | 999999 |
+| 33553 | aku nampak olah, kelibat hang sudah kutahu | 999999 |
+| 33554 | akua | 999999 |
+| 33555 | akuades | 999999 |
+| 33556 | akuadestilata | 999999 |
+| 33557 | akuaduk | 999999 |
+| 33558 | akuafaba | 999999 |
+| 33559 | akuafalfa | 999999 |
+| 33560 | akuafilia | 999999 |
+| 33561 | akuafobia | 999999 |
+| 33562 | akuai | 999999 |
+| 33563 | akuakaktin | 999999 |
+| 33564 | akuakultur | 999999 |
+| 33565 | akualon | 999999 |
+| 33566 | akualung | 999999 |
+| 33567 | akuamarin | 999999 |
+| 33568 | akuan | 999999 |
+| 33569 | akuanaut | 999999 |
+| 33570 | akuaponik | 999999 |
+| 33571 | akuaporin | 999999 |
+| 33572 | akuarel | 999999 |
+| 33573 | akuaris | 999999 |
+| 33574 | akuarius | 999999 |
+| 33575 | akuaskap | 999999 |
+| 33576 | akuastat | 999999 |
+| 33577 | akuatik | 999999 |
+| 33578 | akuatis | 999999 |
+| 33579 | akuatosere | 999999 |
+| 33580 | akuduktus | 999999 |
+| 33581 | akueduk | 999999 |
+| 33582 | akueduk serebral | 999999 |
+| 33583 | akuem | 999999 |
+| 33584 | akuene | 999999 |
+| 33585 | akui foka | 999999 |
+| 33586 | akuifer | 999999 |
+| 33587 | akuifer artesis | 999999 |
+| 33588 | akuifer bebas | 999999 |
+| 33589 | akuifer bocor | 999999 |
+| 33590 | akuifer terkekang | 999999 |
+| 33591 | akuifer tertekan | 999999 |
+| 33592 | akuifug | 999999 |
+| 33593 | akuiherbosa | 999999 |
+| 33594 | akuik | 999999 |
+| 33595 | akuiklud | 999999 |
+| 33596 | akuisens | 999999 |
+| 33597 | akuisisi arsip | 999999 |
+| 33598 | akuisisi aset | 999999 |
+| 33599 | akuisisi finansial | 999999 |
+| 33600 | akuisisi horizontal | 999999 |
+| 33601 | akuisisi kombinasi | 999999 |
+| 33602 | akuisisi konglomerat | 999999 |
+| 33603 | akuisisi saham | 999999 |
+| 33604 | akuisisi strategis | 999999 |
+| 33605 | akuisisi vertikal | 999999 |
+| 33606 | akuisitor | 999999 |
+| 33607 | akuisme | 999999 |
+| 33608 | akuitard | 999999 |
+| 33609 | akuitas | 999999 |
+| 33610 | akuk | 999999 |
+| 33611 | akulea | 999999 |
+| 33612 | akulturasi lengkap | 999999 |
+| 33613 | akulturasi parsial | 999999 |
+| 33614 | akulturasi resiprokal | 999999 |
+| 33615 | akulturatif | 999999 |
+| 33616 | akulturisasi | 999999 |
+| 33617 | akumulasi depresiasi | 999999 |
+| 33618 | akumulasi kapital | 999999 |
+| 33619 | akumulasi kartu kuning | 999999 |
+| 33620 | akumulatif | 999999 |
+| 33621 | akumulator | 999999 |
+| 33622 | akun aktif | 999999 |
+| 33623 | akun alter | 999999 |
+| 33624 | akun antarbank aktiva | 999999 |
+| 33625 | akun antarbank pasiva | 999999 |
+| 33626 | akun biaya | 999999 |
+| 33627 | akun bodong | 999999 |
+| 33628 | akun bukan perseorangan | 999999 |
+| 33629 | akun defisit | 999999 |
+| 33630 | akun demo | 999999 |
+| 33631 | akun harta | 999999 |
+| 33632 | akun jaminan | 999999 |
+| 33633 | akun kas | 999999 |
+| 33634 | akun kekurangan | 999999 |
+| 33635 | akun kepemilikan | 999999 |
+| 33636 | akun keuangan | 999999 |
+| 33637 | akun kompensasi | 999999 |
+| 33638 | akun laba rugi | 999999 |
+| 33639 | akun luar biasa | 999999 |
+| 33640 | akun neraca | 999999 |
+| 33641 | akun nontamu | 999999 |
+| 33642 | akun palsu | 999999 |
+| 33643 | akun pihak ketiga | 999999 |
+| 33644 | akun plus minus | 999999 |
+| 33645 | akun riil | 999999 |
+| 33646 | akun takaktif | 999999 |
+| 33647 | akun tamu | 999999 |
+| 33648 | akun terasuransi | 999999 |
+| 33649 | akun terbatas | 999999 |
+| 33650 | akun tidur | 999999 |
+| 33651 | akun virtual | 999999 |
+| 33652 | akun wesel diskonto | 999999 |
+| 33653 | akun. | 999999 |
+| 33654 | akuntabel | 999999 |
+| 33655 | akuntabilitas horizontal | 999999 |
+| 33656 | akuntabilitas keuangan | 999999 |
+| 33657 | akuntabilitas kinerja | 999999 |
+| 33658 | akuntabilitas publik | 999999 |
+| 33659 | akuntan industri | 999999 |
+| 33660 | akuntan intern | 999999 |
+| 33661 | akuntan publik | 999999 |
+| 33662 | akuntan umum | 999999 |
+| 33663 | akuntansi biaya | 999999 |
+| 33664 | akuntansi forensik | 999999 |
+| 33665 | akuntansi manajemen | 999999 |
+| 33666 | akuntansi pemerintahan | 999999 |
+| 33667 | akuntansi pendapatan dan produk nasional | 999999 |
+| 33668 | akuntansi perpajakan | 999999 |
+| 33669 | akuntansi persediaan | 999999 |
+| 33670 | akuntansi pertumbuhan | 999999 |
+| 33671 | akuoion | 999999 |
+| 33672 | akuokobalamin | 999999 |
+| 33673 | akupresur | 999999 |
+| 33674 | akupunktur | 999999 |
+| 33675 | akupunktur elektronik | 999999 |
+| 33676 | akupunktur medik | 999999 |
+| 33677 | akupunkturis | 999999 |
+| 33678 | akupuntur | 999999 |
+| 33679 | akurasi data | 999999 |
+| 33680 | akurasi pembacaan | 999999 |
+| 33681 | akurasi pengklasifikasian | 999999 |
+| 33682 | akurasi pengukuran | 999999 |
+| 33683 | akurasi penimbangan | 999999 |
+| 33684 | akus | 999999 |
+| 33685 | akusala | 999999 |
+| 33686 | akusatif | 999999 |
+| 33687 | akustik ruang | 999999 |
+| 33688 | akustika | 999999 |
+| 33689 | akustika meteorologi | 999999 |
+| 33690 | akustikan | 999999 |
+| 33691 | akustikofilia | 999999 |
+| 33692 | akustikofobia | 999999 |
+| 33693 | akut abdomen | 999999 |
+| 33694 | akuwu | 999999 |
+| 33695 | akwai | 999999 |
+| 33696 | akwal | 999999 |
+| 33697 | al dente | 999999 |
+| 33698 | al-'adiyat | 999999 |
+| 33699 | al-'alaq | 999999 |
+| 33700 | al-'ankabut | 999999 |
+| 33701 | al-'asr | 999999 |
+| 33702 | al-a'la | 999999 |
+| 33703 | al-a'raf | 999999 |
+| 33704 | al-ahad | 999999 |
+| 33705 | al-ahqaf | 999999 |
+| 33706 | al-ahzab | 999999 |
+| 33707 | al-akhir | 999999 |
+| 33708 | al-amin | 999999 |
+| 33709 | al-amru bil-ma’rūf wan-nahyu ’anil-munkar | 999999 |
+| 33710 | al-an'am | 999999 |
+| 33711 | al-anbiya' | 999999 |
+| 33712 | al-anfal | 999999 |
+| 33713 | al-aqsa | 999999 |
+| 33714 | al-azim | 999999 |
+| 33715 | al-badi' | 999999 |
+| 33716 | al-balad | 999999 |
+| 33717 | al-baqarah | 999999 |
+| 33718 | al-bari' | 999999 |
+| 33719 | al-basit | 999999 |
+| 33720 | al-bayyinah | 999999 |
+| 33721 | al-buruj | 999999 |
+| 33722 | al-fajr | 999999 |
+| 33723 | al-falaq | 999999 |
+| 33724 | al-fath | 999999 |
+| 33725 | al-fatihah | 999999 |
+| 33726 | al-fil | 999999 |
+| 33727 | al-furqan | 999999 |
+| 33728 | al-ghasyiyah | 999999 |
+| 33729 | al-hadi | 999999 |
+| 33730 | al-hadid | 999999 |
+| 33731 | al-hajj | 999999 |
+| 33732 | al-haqq bilā niẓām yaglibuhul-bāṭil bin niẓām | 999999 |
+| 33733 | al-haqqah | 999999 |
+| 33734 | al-hasyr | 999999 |
+| 33735 | al-hayyu | 999999 |
+| 33736 | al-hijr | 999999 |
+| 33737 | al-hujurat | 999999 |
+| 33738 | al-humazah | 999999 |
+| 33739 | al-ikhlas | 999999 |
+| 33740 | al-infitar | 999999 |
+| 33741 | al-insan | 999999 |
+| 33742 | al-insān makānul-khaṭā’ wan-nis-yan | 999999 |
+| 33743 | al-insyiqaq | 999999 |
+| 33744 | al-insyirah | 999999 |
+| 33745 | al-isra | 999999 |
+| 33746 | al-jabbar | 999999 |
+| 33747 | al-jalil | 999999 |
+| 33748 | al-jami‘ | 999999 |
+| 33749 | al-jasiyah | 999999 |
+| 33750 | al-jinn | 999999 |
+| 33751 | al-jumu'ah | 999999 |
+| 33752 | al-kabir | 999999 |
+| 33753 | al-kafirun | 999999 |
+| 33754 | al-kahfi | 999999 |
+| 33755 | al-khabir | 999999 |
+| 33756 | al-khafid | 999999 |
+| 33757 | al-lahab | 999999 |
+| 33758 | al-lail | 999999 |
+| 33759 | al-ma'arij | 999999 |
+| 33760 | al-ma'un | 999999 |
+| 33761 | al-maidah | 999999 |
+| 33762 | al-majid | 999999 |
+| 33763 | al-malik | 999999 |
+| 33764 | al-mani' | 999999 |
+| 33765 | al-masad | 999999 |
+| 33766 | al-matin | 999999 |
+| 33767 | al-mu'id | 999999 |
+| 33768 | al-mu'minun | 999999 |
+| 33769 | al-muakhkhir | 999999 |
+| 33770 | al-mubdi' | 999999 |
+| 33771 | al-muddassir | 999999 |
+| 33772 | al-mugni | 999999 |
+| 33773 | al-muhaimin | 999999 |
+| 33774 | al-muhyi | 999999 |
+| 33775 | al-mujadilah | 999999 |
+| 33776 | al-mujib | 999999 |
+| 33777 | al-mukmin | 999999 |
+| 33778 | al-mukminun | 999999 |
+| 33779 | al-mulk | 999999 |
+| 33780 | al-mumit | 999999 |
+| 33781 | al-mumtahanah | 999999 |
+| 33782 | al-munafiqun | 999999 |
+| 33783 | al-muntaqim | 999999 |
+| 33784 | al-muqaddim | 999999 |
+| 33785 | al-muqsit | 999999 |
+| 33786 | al-muqtadir | 999999 |
+| 33787 | al-mursalat | 999999 |
+| 33788 | al-musawwir | 999999 |
+| 33789 | al-muta'ali | 999999 |
+| 33790 | al-mutaffifin | 999999 |
+| 33791 | al-mutakabbir | 999999 |
+| 33792 | al-qadim | 999999 |
+| 33793 | al-qadir | 999999 |
+| 33794 | al-qadr | 999999 |
+| 33795 | al-qalam | 999999 |
+| 33796 | al-qamar | 999999 |
+| 33797 | al-qari'ah | 999999 |
+| 33798 | al-qasas | 999999 |
+| 33799 | al-qawi | 999999 |
+| 33800 | al-qayyum | 999999 |
+| 33801 | al-qiyamah | 999999 |
+| 33802 | al-qu'ran | 999999 |
+| 33803 | al-qur'an | 999999 |
+| 33804 | al-quran | 999999 |
+| 33805 | al-ukhuwah al-islamiyyah | 999999 |
+| 33806 | al-wadud | 999999 |
+| 33807 | al-waqi'ah | 999999 |
+| 33808 | al-zalzalah | 999999 |
+| 33809 | al-’aṣabiyyah al-islāmiyyah | 999999 |
+| 33810 | al-’aṣabiyyah al-jinsiyyah | 999999 |
+| 33811 | ala ayuning dewasa | 999999 |
+| 33812 | ala cece | 999999 |
+| 33813 | ala kadarnya | 999999 |
+| 33814 | ala ngamah-amah | 999999 |
+| 33815 | alaan | 999999 |
+| 33816 | alaana bulua | 999999 |
+| 33817 | alab | 999999 |
+| 33818 | alabai | 999999 |
+| 33819 | alaban | 999999 |
+| 33820 | alabangka | 999999 |
+| 33821 | alabaster | 999999 |
+| 33822 | alabio | 999999 |
+| 33823 | alad | 999999 |
+| 33824 | alaestesia | 999999 |
+| 33825 | alaf | 999999 |
+| 33826 | alah (kalah) membeli, menang memakai | 999999 |
+| 33827 | alah bisa krn (oleh) biasa | 999999 |
+| 33828 | alah bisa krn biasa | 999999 |
+| 33829 | alah bisa oleh (krn) biasa | 999999 |
+| 33830 | alah bisa, tegal biasa | 999999 |
+| 33831 | alah di rumpun betung | 999999 |
+| 33832 | alah limau oleh benalu | 999999 |
+| 33833 | alah main, menang sarak | 999999 |
+| 33834 | alah mau, bertimbang enggan, cungkil merih akan pembayar | 999999 |
+| 33835 | alah membeli, menang memakai | 999999 |
+| 33836 | alah menang | 999999 |
+| 33837 | alah menang tak tahu, bersorak boleh | 999999 |
+| 33838 | alah sabung, menang sorak | 999999 |
+| 33839 | alah-mengalahi | 999999 |
+| 33840 | alahan | 999999 |
+| 33841 | alahata | 999999 |
+| 33842 | alai | 999999 |
+| 33843 | alai fatan | 999999 |
+| 33844 | alai-belai | 999999 |
+| 33845 | alaihi salam | 999999 |
+| 33846 | alaika salam | 999999 |
+| 33847 | alaikum salam | 999999 |
+| 33848 | alak | 999999 |
+| 33849 | alak toga | 999999 |
+| 33850 | alak-alak cumantaka | 999999 |
+| 33851 | alakala | 999999 |
+| 33852 | alakang | 999999 |
+| 33853 | alakatak | 999999 |
+| 33854 | alaket | 999999 |
+| 33855 | alakrima | 999999 |
+| 33856 | alaksa | 999999 |
+| 33857 | alal | 999999 |
+| 33858 | alala | 999999 |
+| 33859 | alaleat | 999999 |
+| 33860 | alalia | 999999 |
+| 33861 | alalik | 999999 |
+| 33862 | alam ajsam | 999999 |
+| 33863 | alam akhirat | 999999 |
+| 33864 | alam arwah | 999999 |
+| 33865 | alam astral | 999999 |
+| 33866 | alam baka | 999999 |
+| 33867 | alam barzakh | 999999 |
+| 33868 | alam bawah sadar | 999999 |
+| 33869 | alam bebas | 999999 |
+| 33870 | alam benda | 999999 |
+| 33871 | alam besar | 999999 |
+| 33872 | alam dunia | 999999 |
+| 33873 | alam fana | 999999 |
+| 33874 | alam gaib | 999999 |
+| 33875 | alam kabir | 999999 |
+| 33876 | alam kecil | 999999 |
+| 33877 | alam kekal | 999999 |
+| 33878 | alam kelanggengan | 999999 |
+| 33879 | alam kubur | 999999 |
+| 33880 | alam liar | 999999 |
+| 33881 | alam malakut | 999999 |
+| 33882 | alam maya | 999999 |
+| 33883 | alam mimpi | 999999 |
+| 33884 | alam misal | 999999 |
+| 33885 | alam nabati | 999999 |
+| 33886 | alam pikiran | 999999 |
+| 33887 | alam rahim | 999999 |
+| 33888 | alam raya | 999999 |
+| 33889 | alam rendah | 999999 |
+| 33890 | alam sadar | 999999 |
+| 33891 | alam sagir | 999999 |
+| 33892 | alam samar | 999999 |
+| 33893 | alam semesta | 999999 |
+| 33894 | alam semesta datar | 999999 |
+| 33895 | alam semesta dipercepat | 999999 |
+| 33896 | alam semesta lokal | 999999 |
+| 33897 | alam semesta terbuka | 999999 |
+| 33898 | alam semesta tertutup | 999999 |
+| 33899 | alam terbuka | 999999 |
+| 33900 | alama | 999999 |
+| 33901 | alamah | 999999 |
+| 33902 | alamai | 999999 |
+| 33903 | alamanda | 999999 |
+| 33904 | alamas | 999999 |
+| 33905 | alamat biduk akan karam | 999999 |
+| 33906 | alamat blog | 999999 |
+| 33907 | alamat domain | 999999 |
+| 33908 | alamat domisili | 999999 |
+| 33909 | alamat ip | 999999 |
+| 33910 | alamat ip khusus | 999999 |
+| 33911 | alamat jaringan | 999999 |
+| 33912 | alamat kam | 999999 |
+| 33913 | alamat kendali akses media | 999999 |
+| 33914 | alamat mac | 999999 |
+| 33915 | alamat privat | 999999 |
+| 33916 | alamat publik | 999999 |
+| 33917 | alamat riil | 999999 |
+| 33918 | alamat situs | 999999 |
+| 33919 | alamat statis | 999999 |
+| 33920 | alamat surel | 999999 |
+| 33921 | alamat url | 999999 |
+| 33922 | alamat virtual | 999999 |
+| 33923 | alamatulhayat | 999999 |
+| 33924 | alameng | 999999 |
+| 33925 | alamete | 999999 |
+| 33926 | alamiat | 999999 |
+| 33927 | alampas | 999999 |
+| 33928 | alan gota | 999999 |
+| 33929 | alan-alan | 999999 |
+| 33930 | alane | 999999 |
+| 33931 | alane gelang dening yekti | 999999 |
+| 33932 | alang berjawab, tepuk berbalas | 999999 |
+| 33933 | alang bertulung, beret berbantu | 999999 |
+| 33934 | alang bujur | 999999 |
+| 33935 | alang hari | 999999 |
+| 33936 | alang kepalang | 999999 |
+| 33937 | alang tabang | 999999 |
+| 33938 | alang tapuak | 999999 |
+| 33939 | alang-alang | 999999 |
+| 33940 | alang-alang berdawat biarlah hitam | 999999 |
+| 33941 | alang-alang mandi biar basah | 999999 |
+| 33942 | alang-alang menyeluk pekasam biar sampai ke pangkal lengan | 999999 |
+| 33943 | alang-alangan | 999999 |
+| 33944 | alangan | 999999 |
+| 33945 | alanggaya | 999999 |
+| 33946 | alangkitae | 999999 |
+| 33947 | alangot | 999999 |
+| 33948 | alanin | 999999 |
+| 33949 | alanina | 999999 |
+| 33950 | alanota | 999999 |
+| 33951 | alanro | 999999 |
+| 33952 | alansara | 999999 |
+| 33953 | alantaro | 999999 |
+| 33954 | alantoin | 999999 |
+| 33955 | alantoin biotin | 999999 |
+| 33956 | alantoinat | 999999 |
+| 33957 | alantois | 999999 |
+| 33958 | alantokorion | 999999 |
+| 33959 | alanut | 999999 |
+| 33960 | alap | 999999 |
+| 33961 | alap-alap | 999999 |
+| 33962 | alap-alap kawah | 999999 |
+| 33963 | alap-alap tondi | 999999 |
+| 33964 | alapae | 999999 |
+| 33965 | alapari | 999999 |
+| 33966 | alapiah | 999999 |
+| 33967 | alar | 999999 |
+| 33968 | alaras | 999999 |
+| 33969 | alarima | 999999 |
+| 33970 | alaruasa | 999999 |
+| 33971 | alarwale | 999999 |
+| 33972 | alas amer | 999999 |
+| 33973 | alas baju | 999999 |
+| 33974 | alas baki | 999999 |
+| 33975 | alas bedak | 999999 |
+| 33976 | alas bedak cair | 999999 |
+| 33977 | alas bedak krim | 999999 |
+| 33978 | alas bedak padat | 999999 |
+| 33979 | alas bunga | 999999 |
+| 33980 | alas cawan | 999999 |
+| 33981 | alas dada | 999999 |
+| 33982 | alas dalam | 999999 |
+| 33983 | alas erosi | 999999 |
+| 33984 | alas gurun | 999999 |
+| 33985 | alas hak | 999999 |
+| 33986 | alas jerami | 999999 |
+| 33987 | alas kaki | 999999 |
+| 33988 | alas kata | 999999 |
+| 33989 | alas kepala | 999999 |
+| 33990 | alas kubur | 999999 |
+| 33991 | alas kue | 999999 |
+| 33992 | alas lantai | 999999 |
+| 33993 | alas leher | 999999 |
+| 33994 | alas liter | 999999 |
+| 33995 | alas main | 999999 |
+| 33996 | alas meja | 999999 |
+| 33997 | alas perut | 999999 |
+| 33998 | alas peti | 999999 |
+| 33999 | alas purwo | 999999 |
+| 34000 | alas rel | 999999 |
+| 34001 | alas rumah | 999999 |
+| 34002 | alas selada | 999999 |
+| 34003 | alas sentuh | 999999 |
+| 34004 | alas seprai | 999999 |
+| 34005 | alas slat | 999999 |
+| 34006 | alas talkin | 999999 |
+| 34007 | alas tempat tidur | 999999 |
+| 34008 | alas tetikus | 999999 |
+| 34009 | alas tidur | 999999 |
+| 34010 | alas tilam | 999999 |
+| 34011 | alas wayah | 999999 |
+| 34012 | alas-alasan | 999999 |
+| 34013 | alasa | 999999 |
+| 34014 | alasakan | 999999 |
+| 34015 | alasan pemaaf | 999999 |
+| 34016 | alasan pembenar | 999999 |
+| 34017 | alastono | 999999 |
+| 34018 | alastrim | 999999 |
+| 34019 | alasu | 999999 |
+| 34020 | alasuan | 999999 |
+| 34021 | alat angkut | 999999 |
+| 34022 | alat baca | 999999 |
+| 34023 | alat baca cetak | 999999 |
+| 34024 | alat baca mikro | 999999 |
+| 34025 | alat baca mikrofilm | 999999 |
+| 34026 | alat baca mikrofis | 999999 |
+| 34027 | alat bantu ajar | 999999 |
+| 34028 | alat bantu dengar | 999999 |
+| 34029 | alat bantu pandang dengar | 999999 |
+| 34030 | alat bantu pengajaran | 999999 |
+| 34031 | alat bantu pernapasan | 999999 |
+| 34032 | alat berat | 999999 |
+| 34033 | alat bibliografis | 999999 |
+| 34034 | alat bicara | 999999 |
+| 34035 | alat bidik | 999999 |
+| 34036 | alat bukti | 999999 |
+| 34037 | alat cengkeram | 999999 |
+| 34038 | alat cetak jauh | 999999 |
+| 34039 | alat cukur listrik | 999999 |
+| 34040 | alat diplomasi kultural | 999999 |
+| 34041 | alat hukum | 999999 |
+| 34042 | alat kebersihan | 999999 |
+| 34043 | alat kecantikan | 999999 |
+| 34044 | alat kecantikan sekali pakai | 999999 |
+| 34045 | alat kejut listrik | 999999 |
+| 34046 | alat kekuasaan | 999999 |
+| 34047 | alat kelamin | 999999 |
+| 34048 | alat kelengkapan | 999999 |
+| 34049 | alat keluarga berencana | 999999 |
+| 34050 | alat kesehatan | 999999 |
+| 34051 | alat komunikasi | 999999 |
+| 34052 | alat konsentrasi | 999999 |
+| 34053 | alat kontrasepsi | 999999 |
+| 34054 | alat kontrol | 999999 |
+| 34055 | alat likuid | 999999 |
+| 34056 | alat listrik | 999999 |
+| 34057 | alat makan | 999999 |
+| 34058 | alat masak | 999999 |
+| 34059 | alat masukan | 999999 |
+| 34060 | alat musik | 999999 |
+| 34061 | alat musik gesek | 999999 |
+| 34062 | alat musik petik | 999999 |
+| 34063 | alat musik pukul | 999999 |
+| 34064 | alat musik tiup | 999999 |
+| 34065 | alat musuh | 999999 |
+| 34066 | alat negara | 999999 |
+| 34067 | alat olahraga | 999999 |
+| 34068 | alat optik | 999999 |
+| 34069 | alat pacu jantung | 999999 |
+| 34070 | alat pameran | 999999 |
+| 34071 | alat pandang | 999999 |
+| 34072 | alat pandang dengar | 999999 |
+| 34073 | alat pelajaran | 999999 |
+| 34074 | alat pemanas | 999999 |
+| 34075 | alat pembayaran | 999999 |
+| 34076 | alat pembayaran luar negeri | 999999 |
+| 34077 | alat pembayaran nontunai | 999999 |
+| 34078 | alat pembayaran tunai | 999999 |
+| 34079 | alat pembeban lutut | 999999 |
+| 34080 | alat pembersih | 999999 |
+| 34081 | alat pembuktian | 999999 |
+| 34082 | alat pemecah kulit | 999999 |
+| 34083 | alat pemecah kulit gabah | 999999 |
+| 34084 | alat pemerintahan | 999999 |
+| 34085 | alat pencegah kehamilan | 999999 |
+| 34086 | alat pencernaan | 999999 |
+| 34087 | alat penciuman | 999999 |
+| 34088 | alat pendengar | 999999 |
+| 34089 | alat pendingin | 999999 |
+| 34090 | alat pendobrak | 999999 |
+| 34091 | alat penerangan | 999999 |
+| 34092 | alat pengecambah | 999999 |
+| 34093 | alat pengeras suara | 999999 |
+| 34094 | alat pengering berlanjut | 999999 |
+| 34095 | alat penghapus suara | 999999 |
+| 34096 | alat penghidu | 999999 |
+| 34097 | alat pengisap | 999999 |
+| 34098 | alat pengisap oral | 999999 |
+| 34099 | alat penglihatan | 999999 |
+| 34100 | alat pengontrol | 999999 |
+| 34101 | alat pengumpul rumput laut | 999999 |
+| 34102 | alat penyedot | 999999 |
+| 34103 | alat penyeduh kopi | 999999 |
+| 34104 | alat penyekat | 999999 |
+| 34105 | alat penyosoh | 999999 |
+| 34106 | alat peraga | 999999 |
+| 34107 | alat peraga kampanye | 999999 |
+| 34108 | alat perang | 999999 |
+| 34109 | alat perasa | 999999 |
+| 34110 | alat perekam | 999999 |
+| 34111 | alat pernapasan | 999999 |
+| 34112 | alat perontok gabah | 999999 |
+| 34113 | alat pertanian | 999999 |
+| 34114 | alat perum | 999999 |
+| 34115 | alat politik | 999999 |
+| 34116 | alat potret | 999999 |
+| 34117 | alat pres hidraulik | 999999 |
+| 34118 | alat putar cepat | 999999 |
+| 34119 | alat raja | 999999 |
+| 34120 | alat rajah | 999999 |
+| 34121 | alat rekam jantung | 999999 |
+| 34122 | alat reproduksi | 999999 |
+| 34123 | alat senjata | 999999 |
+| 34124 | alat suntik | 999999 |
+| 34125 | alat susur | 999999 |
+| 34126 | alat takar | 999999 |
+| 34127 | alat tani | 999999 |
+| 34128 | alat tenun | 999999 |
+| 34129 | alat tenun bukan mesin | 999999 |
+| 34130 | alat tenun gedog | 999999 |
+| 34131 | alat tenun gedogan | 999999 |
+| 34132 | alat tenun gendong | 999999 |
+| 34133 | alat tetas | 999999 |
+| 34134 | alat timbang | 999999 |
+| 34135 | alat tukar | 999999 |
+| 34136 | alat tulis | 999999 |
+| 34137 | alat ucap | 999999 |
+| 34138 | alat uji | 999999 |
+| 34139 | alat uji kehamilan | 999999 |
+| 34140 | alat ukur | 999999 |
+| 34141 | alat ukur cahaya | 999999 |
+| 34142 | alat ukur hujan | 999999 |
+| 34143 | alat ukur hujan otomatis | 999999 |
+| 34144 | alat ukur jahit | 999999 |
+| 34145 | alat ukur pasut | 999999 |
+| 34146 | alat vital | 999999 |
+| 34147 | alata | 999999 |
+| 34148 | alati | 999999 |
+| 34149 | alatido | 999999 |
+| 34150 | alatkat | 999999 |
+| 34151 | alatud | 999999 |
+| 34152 | alau | 999999 |
+| 34153 | alawahetilihi | 999999 |
+| 34154 | alawar | 999999 |
+| 34155 | alawatae | 999999 |
+| 34156 | alawate | 999999 |
+| 34157 | alawe | 999999 |
+| 34158 | alawiyah | 999999 |
+| 34159 | alawiyin | 999999 |
+| 34160 | alawulawu | 999999 |
+| 34161 | alazon | 999999 |
+| 34162 | alb | 999999 |
+| 34163 | albahdir | 999999 |
+| 34164 | albak | 999999 |
+| 34165 | albakora | 999999 |
+| 34166 | alban | 999999 |
+| 34167 | albanat | 999999 |
+| 34168 | albas | 999999 |
+| 34169 | albasiah | 999999 |
+| 34170 | albatros | 999999 |
+| 34171 | albedo | 999999 |
+| 34172 | albedo bond | 999999 |
+| 34173 | albedo geometris | 999999 |
+| 34174 | albedo permukaan | 999999 |
+| 34175 | albedo planet | 999999 |
+| 34176 | albedograf | 999999 |
+| 34177 | albedometer | 999999 |
+| 34178 | alber | 999999 |
+| 34179 | alberzi | 999999 |
+| 34180 | albigensis | 999999 |
+| 34181 | albik | 999999 |
+| 34182 | albinisme | 999999 |
+| 34183 | albinoid | 999999 |
+| 34184 | albit | 999999 |
+| 34185 | albn | 999999 |
+| 34186 | albuginea | 999999 |
+| 34187 | album debut | 999999 |
+| 34188 | album mini | 999999 |
+| 34189 | albumen | 999999 |
+| 34190 | albumin | 999999 |
+| 34191 | albumin serum manusia | 999999 |
+| 34192 | albuminat | 999999 |
+| 34193 | albuminimeter | 999999 |
+| 34194 | albuminoid | 999999 |
+| 34195 | albuminometer | 999999 |
+| 34196 | albuminosa | 999999 |
+| 34197 | albuminuria | 999999 |
+| 34198 | albuminurofobia | 999999 |
+| 34199 | albumosa | 999999 |
+| 34200 | albung | 999999 |
+| 34201 | alcema | 999999 |
+| 34202 | ald | 999999 |
+| 34203 | aldabra | 999999 |
+| 34204 | aldak | 999999 |
+| 34205 | aldakhura | 999999 |
+| 34206 | aldebaran | 999999 |
+| 34207 | aldehida | 999999 |
+| 34208 | alderamin | 999999 |
+| 34209 | aldoheksosa | 999999 |
+| 34210 | aldoksikarb | 999999 |
+| 34211 | aldol | 999999 |
+| 34212 | aldolase | 999999 |
+| 34213 | aldopentosa | 999999 |
+| 34214 | aldosa | 999999 |
+| 34215 | aldosteron | 999999 |
+| 34216 | aldosteronisme | 999999 |
+| 34217 | aldosteronisme primer | 999999 |
+| 34218 | aldotetrosa | 999999 |
+| 34219 | aldotriosa | 999999 |
+| 34220 | aldrin | 999999 |
+| 34221 | aldung | 999999 |
+| 34222 | ale bola | 999999 |
+| 34223 | ale naii | 999999 |
+| 34224 | ale tunjang | 999999 |
+| 34225 | ale werek | 999999 |
+| 34226 | ale-ale | 999999 |
+| 34227 | aleatori | 999999 |
+| 34228 | aleg | 999999 |
+| 34229 | alegasi | 999999 |
+| 34230 | alegori | 999999 |
+| 34231 | alegori sufi | 999999 |
+| 34232 | alegoris | 999999 |
+| 34233 | alegreto | 999999 |
+| 34234 | alegro | 999999 |
+| 34235 | aleh | 999999 |
+| 34236 | alehan | 999999 |
+| 34237 | alei | 999999 |
+| 34238 | aleit | 999999 |
+| 34239 | alek | 999999 |
+| 34240 | alekawang | 999999 |
+| 34241 | alekna | 999999 |
+| 34242 | aleksandrit | 999999 |
+| 34243 | aleksia | 999999 |
+| 34244 | aleksin | 999999 |
+| 34245 | aleksitimia | 999999 |
+| 34246 | alektorofobia | 999999 |
+| 34247 | alel | 999999 |
+| 34248 | alel amorf | 999999 |
+| 34249 | alel bisu | 999999 |
+| 34250 | alel ganda | 999999 |
+| 34251 | alel hipermorf | 999999 |
+| 34252 | alel hipomorf | 999999 |
+| 34253 | alel neomorf | 999999 |
+| 34254 | alel netral | 999999 |
+| 34255 | alel nul | 999999 |
+| 34256 | alel tetra | 999999 |
+| 34257 | alelengole | 999999 |
+| 34258 | alelisme | 999999 |
+| 34259 | alelogen | 999999 |
+| 34260 | alelokimia | 999999 |
+| 34261 | alelomorf | 999999 |
+| 34262 | alelomorf ganda | 999999 |
+| 34263 | alelopati | 999999 |
+| 34264 | alelotipe | 999999 |
+| 34265 | alelu | 999999 |
+| 34266 | alem | 999999 |
+| 34267 | aleman | 999999 |
+| 34268 | alen | 999999 |
+| 34269 | alen-alen | 999999 |
+| 34270 | alena | 999999 |
+| 34271 | alendronat | 999999 |
+| 34272 | alengka | 999999 |
+| 34273 | alentongo | 999999 |
+| 34274 | alep | 999999 |
+| 34275 | alepa | 999999 |
+| 34276 | aler | 999999 |
+| 34277 | alergen | 999999 |
+| 34278 | alergenik | 999999 |
+| 34279 | alergenisitas | 999999 |
+| 34280 | alergenitas | 999999 |
+| 34281 | alergi dingin | 999999 |
+| 34282 | alergi laktosa | 999999 |
+| 34283 | alergi makanan | 999999 |
+| 34284 | alergi obat | 999999 |
+| 34285 | alergi panas | 999999 |
+| 34286 | alergi sperma | 999999 |
+| 34287 | alergi susu sapi | 999999 |
+| 34288 | alergis | 999999 |
+| 34289 | alerta | 999999 |
+| 34290 | ales | 999999 |
+| 34291 | alet | 999999 |
+| 34292 | aletofili | 999999 |
+| 34293 | aletofit | 999999 |
+| 34294 | aleu | 999999 |
+| 34295 | aleum | 999999 |
+| 34296 | aleuron | 999999 |
+| 34297 | aleuroplas | 999999 |
+| 34298 | aleut | 999999 |
+| 34299 | alewar | 999999 |
+| 34300 | alewarai | 999999 |
+| 34301 | alewoh | 999999 |
+| 34302 | alf | 999999 |
+| 34303 | alfa dan omega | 999999 |
+| 34304 | alfa globulin | 999999 |
+| 34305 | alfa kaprikornid | 999999 |
+| 34306 | alfa monoserotid | 999999 |
+| 34307 | alfa selulosa | 999999 |
+| 34308 | alfa sentauri | 999999 |
+| 34309 | alfa sentaurid | 999999 |
+| 34310 | alfabetikal | 999999 |
+| 34311 | alfabetis | 999999 |
+| 34312 | alfabetologi | 999999 |
+| 34313 | alfafetoprotein | 999999 |
+| 34314 | alfalfa | 999999 |
+| 34315 | alfametika | 999999 |
+| 34316 | alfanumerik | 999999 |
+| 34317 | alfard | 999999 |
+| 34318 | alfatoksin | 999999 |
+| 34319 | alfavirus | 999999 |
+| 34320 | alfazil | 999999 |
+| 34321 | alfeka | 999999 |
+| 34322 | alferatz | 999999 |
+| 34323 | alferes | 999999 |
+| 34324 | alfisol | 999999 |
+| 34325 | alfisols | 999999 |
+| 34326 | alforn | 999999 |
+| 34327 | alfu | 999999 |
+| 34328 | alfuil | 999999 |
+| 34329 | alfur | 999999 |
+| 34330 | alfuren | 999999 |
+| 34331 | alg | 999999 |
+| 34332 | alga bentik | 999999 |
+| 34333 | alga berkapur | 999999 |
+| 34334 | alga biru | 999999 |
+| 34335 | alga cokelat | 999999 |
+| 34336 | alga filamen | 999999 |
+| 34337 | alga merah | 999999 |
+| 34338 | algaka | 999999 |
+| 34339 | algam | 999999 |
+| 34340 | algemene middelbare school | 999999 |
+| 34341 | algeni | 999999 |
+| 34342 | algenib | 999999 |
+| 34343 | algesia | 999999 |
+| 34344 | algikola | 999999 |
+| 34345 | algilik | 999999 |
+| 34346 | algin | 999999 |
+| 34347 | alginat | 999999 |
+| 34348 | algisida | 999999 |
+| 34349 | algofag | 999999 |
+| 34350 | algofilia | 999999 |
+| 34351 | algofobia | 999999 |
+| 34352 | algoid | 999999 |
+| 34353 | algojo penalti | 999999 |
+| 34354 | algol | 999999 |
+| 34355 | algolagnia | 999999 |
+| 34356 | algologi | 999999 |
+| 34357 | algometer | 999999 |
+| 34358 | algonkin | 999999 |
+| 34359 | algorisma | 999999 |
+| 34360 | algoritma apriori | 999999 |
+| 34361 | algoritma berurut | 999999 |
+| 34362 | algoritma cerdas | 999999 |
+| 34363 | algoritma efisiensi | 999999 |
+| 34364 | algoritma enkripsi | 999999 |
+| 34365 | algoritma genetik | 999999 |
+| 34366 | algoritma klasifikasi | 999999 |
+| 34367 | algoritma kompleks | 999999 |
+| 34368 | algoritma kompresi | 999999 |
+| 34369 | algoritma konsensus | 999999 |
+| 34370 | algoritma kriptografi | 999999 |
+| 34371 | algoritma optimasi | 999999 |
+| 34372 | algoritma optimisasi | 999999 |
+| 34373 | algoritma paralel | 999999 |
+| 34374 | algoritma pecahan | 999999 |
+| 34375 | algoritma pembelajaran | 999999 |
+| 34376 | algoritma pembelajaran mendalam | 999999 |
+| 34377 | algoritma pemrograman | 999999 |
+| 34378 | algoritma pencocokan | 999999 |
+| 34379 | algoritma penjadwalan | 999999 |
+| 34380 | algoritma rekursif | 999999 |
+| 34381 | algoritma simetris | 999999 |
+| 34382 | algoritma simpleks | 999999 |
+| 34383 | algoritme | 999999 |
+| 34384 | algoritmik | 999999 |
+| 34385 | algoritmis | 999999 |
+| 34386 | algrafi | 999999 |
+| 34387 | alhambra | 999999 |
+| 34388 | alhanik | 999999 |
+| 34389 | alhijamah | 999999 |
+| 34390 | alhub | 999999 |
+| 34391 | ali begente | 999999 |
+| 34392 | ali bin abi talib | 999999 |
+| 34393 | ali imran | 999999 |
+| 34394 | ali meneng | 999999 |
+| 34395 | ali-ali | 999999 |
+| 34396 | aliagrem | 999999 |
+| 34397 | aliah | 999999 |
+| 34398 | aliang | 999999 |
+| 34399 | aliansi oposisi | 999999 |
+| 34400 | aliansi penerbangan | 999999 |
+| 34401 | aliansi politik | 999999 |
+| 34402 | aliansi strategis | 999999 |
+| 34403 | aliase | 999999 |
+| 34404 | aliasi | 999999 |
+| 34405 | aliasing | 999999 |
+| 34406 | alibean | 999999 |
+| 34407 | alibiru | 999999 |
+| 34408 | alicin | 999999 |
+| 34409 | alidad | 999999 |
+| 34410 | alienasi | 999999 |
+| 34411 | alienasi mental | 999999 |
+| 34412 | alienasi politik | 999999 |
+| 34413 | alienatif | 999999 |
+| 34414 | alif bengkok | 999999 |
+| 34415 | alif maqsurah | 999999 |
+| 34416 | alif-alifan | 999999 |
+| 34417 | alifatik | 999999 |
+| 34418 | alifbata | 999999 |
+| 34419 | alifuru | 999999 |
+| 34420 | aligayafe | 999999 |
+| 34421 | alih aksara | 999999 |
+| 34422 | alih bahasa | 999999 |
+| 34423 | alih bentuk | 999999 |
+| 34424 | alih bulan | 999999 |
+| 34425 | alih daya | 999999 |
+| 34426 | alih fungsi | 999999 |
+| 34427 | alih generasi | 999999 |
+| 34428 | alih huruf | 999999 |
+| 34429 | alih jenjang | 999999 |
+| 34430 | alih kebudayaan | 999999 |
+| 34431 | alih kecek | 999999 |
+| 34432 | alih kedudukan | 999999 |
+| 34433 | alih kelola | 999999 |
+| 34434 | alih kepemimpinan | 999999 |
+| 34435 | alih kodal | 999999 |
+| 34436 | alih kode | 999999 |
+| 34437 | alih kredit | 999999 |
+| 34438 | alih luar | 999999 |
+| 34439 | alih media | 999999 |
+| 34440 | alih milik | 999999 |
+| 34441 | alih muatan | 999999 |
+| 34442 | alih paket | 999999 |
+| 34443 | alih profesi | 999999 |
+| 34444 | alih ragam | 999999 |
+| 34445 | alih sakit | 999999 |
+| 34446 | alih status | 999999 |
+| 34447 | alih suara | 999999 |
+| 34448 | alih tanam | 999999 |
+| 34449 | alih tangan kasus | 999999 |
+| 34450 | alih teknologi | 999999 |
+| 34451 | alih tempat | 999999 |
+| 34452 | alih tugas | 999999 |
+| 34453 | alih tulisan | 999999 |
+| 34454 | alih wahana | 999999 |
+| 34455 | alih wilayah | 999999 |
+| 34456 | alih-alih | 999999 |
+| 34457 | alihan | 999999 |
+| 34458 | alikuot | 999999 |
+| 34459 | alikusu | 999999 |
+| 34460 | alil | 999999 |
+| 34461 | alila | 999999 |
+| 34462 | aliliu | 999999 |
+| 34463 | alim ulama | 999999 |
+| 34464 | alimama | 999999 |
+| 34465 | aliman | 999999 |
+| 34466 | alimbadu | 999999 |
+| 34467 | alimbuane | 999999 |
+| 34468 | alimbubu | 999999 |
+| 34469 | alimen | 999999 |
+| 34470 | alimentasi | 999999 |
+| 34471 | alimenter | 999999 |
+| 34472 | alimiah | 999999 |
+| 34473 | alimiat | 999999 |
+| 34474 | alimoni | 999999 |
+| 34475 | alimpurou | 999999 |
+| 34476 | alimun | 999999 |
+| 34477 | alimunan | 999999 |
+| 34478 | alin | 999999 |
+| 34479 | alinea | 999999 |
+| 34480 | alinea pengantar | 999999 |
+| 34481 | aling | 999999 |
+| 34482 | aling-aling | 999999 |
+| 34483 | aling-aling godhong waringin | 999999 |
+| 34484 | aling-aling katon | 999999 |
+| 34485 | aling-aling klapo didukung | 999999 |
+| 34486 | aling-alingan | 999999 |
+| 34487 | alingan | 999999 |
+| 34488 | alingkitae | 999999 |
+| 34489 | alingkohe | 999999 |
+| 34490 | alingkot | 999999 |
+| 34491 | alino | 999999 |
+| 34492 | alins | 999999 |
+| 34493 | alinsu | 999999 |
+| 34494 | alinturu | 999999 |
+| 34495 | alinus | 999999 |
+| 34496 | alinyemen | 999999 |
+| 34497 | aliobot | 999999 |
+| 34498 | aliot | 999999 |
+| 34499 | alip | 999999 |
+| 34500 | alip-alipan | 999999 |
+| 34501 | alipoponong | 999999 |
+| 34502 | alir | 999999 |
+| 34503 | alir aferen | 999999 |
+| 34504 | alir landaian | 999999 |
+| 34505 | alir langsung | 999999 |
+| 34506 | aliran alam | 999999 |
+| 34507 | aliran antara | 999999 |
+| 34508 | aliran bahan rombakan | 999999 |
+| 34509 | aliran baroklinik | 999999 |
+| 34510 | aliran barotropik | 999999 |
+| 34511 | aliran batang | 999999 |
+| 34512 | aliran bawah | 999999 |
+| 34513 | aliran bergolak | 999999 |
+| 34514 | aliran berlapis | 999999 |
+| 34515 | aliran bredit | 999999 |
+| 34516 | aliran dana | 999999 |
+| 34517 | aliran dasar | 999999 |
+| 34518 | aliran energi | 999999 |
+| 34519 | aliran gen | 999999 |
+| 34520 | aliran getah | 999999 |
+| 34521 | aliran hilir | 999999 |
+| 34522 | aliran hipersonik | 999999 |
+| 34523 | aliran hulu | 999999 |
+| 34524 | aliran jet | 999999 |
+| 34525 | aliran kas | 999999 |
+| 34526 | aliran kebatinan | 999999 |
+| 34527 | aliran kemarau | 999999 |
+| 34528 | aliran kepercayaan | 999999 |
+| 34529 | aliran kiri | 999999 |
+| 34530 | aliran laminar | 999999 |
+| 34531 | aliran linguistik | 999999 |
+| 34532 | aliran massa | 999999 |
+| 34533 | aliran meteoroid | 999999 |
+| 34534 | aliran modal | 999999 |
+| 34535 | aliran musik | 999999 |
+| 34536 | aliran pemikiran | 999999 |
+| 34537 | aliran permukaan | 999999 |
+| 34538 | aliran plasma | 999999 |
+| 34539 | aliran ramping | 999999 |
+| 34540 | aliran sesat | 999999 |
+| 34541 | aliran sisa | 999999 |
+| 34542 | aliran sitoplasma | 999999 |
+| 34543 | aliran tahunan | 999999 |
+| 34544 | aliran timbul kembali | 999999 |
+| 34545 | aliran tunak | 999999 |
+| 34546 | aliran turbulen | 999999 |
+| 34547 | aliran udara jet | 999999 |
+| 34548 | aliri | 999999 |
+| 34549 | aliri paka | 999999 |
+| 34550 | alis-alis tai jaran | 999999 |
+| 34551 | alis-alisan | 999999 |
+| 34552 | alisiklik | 999999 |
+| 34553 | alisin | 999999 |
+| 34554 | aliso | 999999 |
+| 34555 | alitam | 999999 |
+| 34556 | alitan | 999999 |
+| 34557 | aliterasi | 999999 |
+| 34558 | aliuk | 999999 |
+| 34559 | aliumfobia | 999999 |
+| 34560 | aliwadala | 999999 |
+| 34561 | alizarin | 999999 |
+| 34562 | aljabar abstrak | 999999 |
+| 34563 | aljabar asosiatif | 999999 |
+| 34564 | aljabar boole | 999999 |
+| 34565 | aljabar elementer | 999999 |
+| 34566 | aljabar homologis | 999999 |
+| 34567 | aljabar komutatif | 999999 |
+| 34568 | aljabar linear | 999999 |
+| 34569 | aljabar niskala | 999999 |
+| 34570 | aljabar nonasosiatif | 999999 |
+| 34571 | aljabar relasional | 999999 |
+| 34572 | aljabar universal | 999999 |
+| 34573 | aljabraik | 999999 |
+| 34574 | aljiduri | 999999 |
+| 34575 | aljir | 999999 |
+| 34576 | alkadiena | 999999 |
+| 34577 | alkah | 999999 |
+| 34578 | alkaid | 999999 |
+| 34579 | alkal | 999999 |
+| 34580 | alkalemia | 999999 |
+| 34581 | alkalifili | 999999 |
+| 34582 | alkalimeter | 999999 |
+| 34583 | alkalimetri | 999999 |
+| 34584 | alkalinasi | 999999 |
+| 34585 | alkalinisasi | 999999 |
+| 34586 | alkalinitas | 999999 |
+| 34587 | alkalinitas spesifik | 999999 |
+| 34588 | alkalinitas tanah | 999999 |
+| 34589 | alkalinitas total | 999999 |
+| 34590 | alkalis | 999999 |
+| 34591 | alkalis bikarbonat | 999999 |
+| 34592 | alkalis karbonat | 999999 |
+| 34593 | alkalisasi | 999999 |
+| 34594 | alkaloid indol | 999999 |
+| 34595 | alkaloid karpain | 999999 |
+| 34596 | alkalometri | 999999 |
+| 34597 | alkalosis | 999999 |
+| 34598 | alkalosis hipokalemik | 999999 |
+| 34599 | alkalosis hipokloremik | 999999 |
+| 34600 | alkalosis metabolik | 999999 |
+| 34601 | alkalosis respiratorik | 999999 |
+| 34602 | alkamar | 999999 |
+| 34603 | alkana | 999999 |
+| 34604 | alkana normal | 999999 |
+| 34605 | alkana rantai lurus | 999999 |
+| 34606 | alkanatiol | 999999 |
+| 34607 | alkanol | 999999 |
+| 34608 | alkanon | 999999 |
+| 34609 | alkap | 999999 |
+| 34610 | alkapins | 999999 |
+| 34611 | alkapsus | 999999 |
+| 34612 | alkapton | 999999 |
+| 34613 | alkaptonuria | 999999 |
+| 34614 | alkari | 999999 |
+| 34615 | alkasyaf | 999999 |
+| 34616 | alkausar | 999999 |
+| 34617 | alkemis | 999999 |
+| 34618 | alkena | 999999 |
+| 34619 | alkes | 999999 |
+| 34620 | alkesah | 999999 |
+| 34621 | alkesgi | 999999 |
+| 34622 | alkeslap | 999999 |
+| 34623 | alkesprev | 999999 |
+| 34624 | alki | 999999 |
+| 34625 | alkil | 999999 |
+| 34626 | alkil halida | 999999 |
+| 34627 | alkilasi | 999999 |
+| 34628 | alkimia | 999999 |
+| 34629 | alkimiawan | 999999 |
+| 34630 | alkitab ibrani | 999999 |
+| 34631 | alkohol dehidrogenase | 999999 |
+| 34632 | alkohol dihidrik | 999999 |
+| 34633 | alkohol gula | 999999 |
+| 34634 | alkohol mutlak | 999999 |
+| 34635 | alkohol primer | 999999 |
+| 34636 | alkohol sekunder | 999999 |
+| 34637 | alkohol terdenaturasi | 999999 |
+| 34638 | alkohol tersier | 999999 |
+| 34639 | alkoholik | 999999 |
+| 34640 | alkoholisasi | 999999 |
+| 34641 | alkoholisis | 999999 |
+| 34642 | alkoholisme | 999999 |
+| 34643 | alkoholisme awitan dini | 999999 |
+| 34644 | alkoholisme awitan lanjut | 999999 |
+| 34645 | alkoholmeter | 999999 |
+| 34646 | alkoholometer | 999999 |
+| 34647 | alkoholometri | 999999 |
+| 34648 | alkoksi | 999999 |
+| 34649 | alkoksida | 999999 |
+| 34650 | alkom | 999999 |
+| 34651 | alkomlek | 999999 |
+| 34652 | alkomleksus | 999999 |
+| 34653 | alkompur | 999999 |
+| 34654 | alkomwil | 999999 |
+| 34655 | alkon | 999999 |
+| 34656 | alkor | 999999 |
+| 34657 | alku | 999999 |
+| 34658 | alkudsi | 999999 |
+| 34659 | alkuna | 999999 |
+| 34660 | alkuronium | 999999 |
+| 34661 | alkus | 999999 |
+| 34662 | allah almakbud | 999999 |
+| 34663 | allah azza wajalla | 999999 |
+| 34664 | allāh hāfiẓ | 999999 |
+| 34665 | allāh subḥānahū wa ta‘ālā | 999999 |
+| 34666 | allah subhanahuwataala | 999999 |
+| 34667 | allāh ’azza wajalla | 999999 |
+| 34668 | allahu akbar | 999999 |
+| 34669 | allahumma | 999999 |
+| 34670 | allahyarham | 999999 |
+| 34671 | allahyarhamha | 999999 |
+| 34672 | allargando | 999999 |
+| 34673 | allegretto | 999999 |
+| 34674 | alm. | 999999 |
+| 34675 | almakh | 999999 |
+| 34676 | almaktub | 999999 |
+| 34677 | almalun | 999999 |
+| 34678 | almanak | 999999 |
+| 34679 | almanak dinding | 999999 |
+| 34680 | almanak meja | 999999 |
+| 34681 | almanak pelayaran | 999999 |
+| 34682 | almanane | 999999 |
+| 34683 | almandin | 999999 |
+| 34684 | almandit | 999999 |
+| 34685 | almang | 999999 |
+| 34686 | almasih | 999999 |
+| 34687 | almatsus | 999999 |
+| 34688 | almh. | 999999 |
+| 34689 | almil | 999999 |
+| 34690 | almon | 999999 |
+| 34691 | almondamida dea | 999999 |
+| 34692 | almuazam | 999999 |
+| 34693 | almuhit | 999999 |
+| 34694 | almukantar | 999999 |
+| 34695 | almukaram | 999999 |
+| 34696 | almukhlis | 999999 |
+| 34697 | almunium | 999999 |
+| 34698 | alnaud | 999999 |
+| 34699 | alngilin | 999999 |
+| 34700 | alniko | 999999 |
+| 34701 | alnilam | 999999 |
+| 34702 | alnitak | 999999 |
+| 34703 | alo | 999999 |
+| 34704 | alo angin | 999999 |
+| 34705 | alo ilima | 999999 |
+| 34706 | alo itolu | 999999 |
+| 34707 | alo katongkonan | 999999 |
+| 34708 | alo katoroan | 999999 |
+| 34709 | alo masara | 999999 |
+| 34710 | alo palin | 999999 |
+| 34711 | alo- | 999999 |
+| 34712 | aloa aluasa | 999999 |
+| 34713 | aloalo | 999999 |
+| 34714 | aloanamnesis | 999999 |
+| 34715 | alobar | 999999 |
+| 34716 | alobiosfer | 999999 |
+| 34717 | alocasia | 999999 |
+| 34718 | aloco | 999999 |
+| 34719 | alodifikasi | 999999 |
+| 34720 | alodinia | 999999 |
+| 34721 | alodna | 999999 |
+| 34722 | alodoksafobia | 999999 |
+| 34723 | aloe | 999999 |
+| 34724 | aloesin | 999999 |
+| 34725 | alofan | 999999 |
+| 34726 | alofon | 999999 |
+| 34727 | alofor | 999999 |
+| 34728 | alogami | 999999 |
+| 34729 | alogen | 999999 |
+| 34730 | alogenik | 999999 |
+| 34731 | alogia | 999999 |
+| 34732 | alogo | 999999 |
+| 34733 | alogotrofia | 999999 |
+| 34734 | alograf | 999999 |
+| 34735 | aloheteroploid | 999999 |
+| 34736 | alohospes | 999999 |
+| 34737 | aloi | 999999 |
+| 34738 | aloimunisasi | 999999 |
+| 34739 | aloin | 999999 |
+| 34740 | alok | 999999 |
+| 34741 | alok-alok | 999999 |
+| 34742 | alokai | 999999 |
+| 34743 | alokarp | 999999 |
+| 34744 | alokarpus | 999999 |
+| 34745 | alokasi anggaran negara | 999999 |
+| 34746 | alokasi aset | 999999 |
+| 34747 | alokasi biaya | 999999 |
+| 34748 | alokasi contoh | 999999 |
+| 34749 | alokasi dana pemerintah | 999999 |
+| 34750 | alokasi kamar | 999999 |
+| 34751 | alokasi kursi | 999999 |
+| 34752 | alokasi lahan | 999999 |
+| 34753 | alokasi optimum | 999999 |
+| 34754 | alokasi sumber daya | 999999 |
+| 34755 | alokasi waktu | 999999 |
+| 34756 | alokator | 999999 |
+| 34757 | alokayu | 999999 |
+| 34758 | alokda | 999999 |
+| 34759 | alokem | 999999 |
+| 34760 | alokinesis | 999999 |
+| 34761 | āloko udapādi | 999999 |
+| 34762 | alokon | 999999 |
+| 34763 | alokromatik | 999999 |
+| 34764 | alokromi | 999999 |
+| 34765 | alokron | 999999 |
+| 34766 | aloksan | 999999 |
+| 34767 | aloksenia | 999999 |
+| 34768 | alokton | 999999 |
+| 34769 | aloktonus | 999999 |
+| 34770 | aloleks | 999999 |
+| 34771 | alolektotipe | 999999 |
+| 34772 | aloli | 999999 |
+| 34773 | alolong | 999999 |
+| 34774 | alomerisme | 999999 |
+| 34775 | alometri | 999999 |
+| 34776 | alometrik | 999999 |
+| 34777 | alomon | 999999 |
+| 34778 | alomorf | 999999 |
+| 34779 | alomorf fonologis | 999999 |
+| 34780 | alomorf morfologis | 999999 |
+| 34781 | alomorf zero | 999999 |
+| 34782 | alomorfisme | 999999 |
+| 34783 | alomorfosis | 999999 |
+| 34784 | alon-alon | 999999 |
+| 34785 | alon-alon asal (waton) kelakon | 999999 |
+| 34786 | alon-alon waton kelakon | 999999 |
+| 34787 | along-along | 999999 |
+| 34788 | alongins | 999999 |
+| 34789 | alonim | 999999 |
+| 34790 | alop | 999999 |
+| 34791 | alopa | 999999 |
+| 34792 | aloparasit | 999999 |
+| 34793 | alopati | 999999 |
+| 34794 | alopatrik | 999999 |
+| 34795 | alopelagik | 999999 |
+| 34796 | alopesia | 999999 |
+| 34797 | alopesia androgenetik | 999999 |
+| 34798 | alopesia areata | 999999 |
+| 34799 | alopesia prematur | 999999 |
+| 34800 | alopesia sementara | 999999 |
+| 34801 | alopesia traksi | 999999 |
+| 34802 | alopesia universal | 999999 |
+| 34803 | aloplasma | 999999 |
+| 34804 | aloploid | 999999 |
+| 34805 | alopoliploid | 999999 |
+| 34806 | aloptik | 999999 |
+| 34807 | alos use | 999999 |
+| 34808 | alosa | 999999 |
+| 34809 | alosaurus | 999999 |
+| 34810 | alosem | 999999 |
+| 34811 | alosentrik | 999999 |
+| 34812 | alosentris | 999999 |
+| 34813 | alosindesis | 999999 |
+| 34814 | alosom | 999999 |
+| 34815 | alosong | 999999 |
+| 34816 | alosterik | 999999 |
+| 34817 | alosu | 999999 |
+| 34818 | alotagma | 999999 |
+| 34819 | aloterm | 999999 |
+| 34820 | alotetraploid | 999999 |
+| 34821 | alotetua | 999999 |
+| 34822 | alotipe | 999999 |
+| 34823 | alotipe alel | 999999 |
+| 34824 | aloton | 999999 |
+| 34825 | alotriofagia | 999999 |
+| 34826 | alotriploid | 999999 |
+| 34827 | alotrof | 999999 |
+| 34828 | alotrop | 999999 |
+| 34829 | alotropi | 999999 |
+| 34830 | alotropik | 999999 |
+| 34831 | alotropisme | 999999 |
+| 34832 | aloun | 999999 |
+| 34833 | alozim | 999999 |
+| 34834 | alpa | 999999 |
+| 34835 | alpa yusa | 999999 |
+| 34836 | alpahankam | 999999 |
+| 34837 | alpahub | 999999 |
+| 34838 | alpaka | 999999 |
+| 34839 | alpaka guru | 999999 |
+| 34840 | alpal | 999999 |
+| 34841 | alpalhankam | 999999 |
+| 34842 | alpalharint | 999999 |
+| 34843 | alpalkes | 999999 |
+| 34844 | alpaprana | 999999 |
+| 34845 | alpeka | 999999 |
+| 34846 | alperes | 999999 |
+| 34847 | alpha et omega | 999999 |
+| 34848 | alpin | 999999 |
+| 34849 | alpiris | 999999 |
+| 34850 | alpis | 999999 |
+| 34851 | alpokat | 999999 |
+| 34852 | alprazolam | 999999 |
+| 34853 | alpukah | 999999 |
+| 34854 | alpukat aligator | 999999 |
+| 34855 | alpukat kendil | 999999 |
+| 34856 | alpukat mentega | 999999 |
+| 34857 | alpukat miki | 999999 |
+| 34858 | alpukat pluwang | 999999 |
+| 34859 | alpukat wina | 999999 |
+| 34860 | alqur'an | 999999 |
+| 34861 | alri | 999999 |
+| 34862 | alrimbeang | 999999 |
+| 34863 | alrimbeo | 999999 |
+| 34864 | alro | 999999 |
+| 34865 | alsatri | 999999 |
+| 34866 | alsel | 999999 |
+| 34867 | alsil | 999999 |
+| 34868 | alsin | 999999 |
+| 34869 | alsintan | 999999 |
+| 34870 | alsione | 999999 |
+| 34871 | alsofili | 999999 |
+| 34872 | alsus jihandak | 999999 |
+| 34873 | altai | 999999 |
+| 34874 | altair | 999999 |
+| 34875 | altar persembahan | 999999 |
+| 34876 | altazimut | 999999 |
+| 34877 | alter ego | 999999 |
+| 34878 | alterasi | 999999 |
+| 34879 | alterasi argilik | 999999 |
+| 34880 | alteratif | 999999 |
+| 34881 | alteritas | 999999 |
+| 34882 | altern | 999999 |
+| 34883 | alternasi | 999999 |
+| 34884 | alternasi formal | 999999 |
+| 34885 | alternasi gramatikal | 999999 |
+| 34886 | alternasi otomatis | 999999 |
+| 34887 | alternatif penyelesaian sengketa | 999999 |
+| 34888 | alternator | 999999 |
+| 34889 | altimeter | 999999 |
+| 34890 | altimeter radar | 999999 |
+| 34891 | altimetri | 999999 |
+| 34892 | altimetrik | 999999 |
+| 34893 | altiplanasi | 999999 |
+| 34894 | altitudo | 999999 |
+| 34895 | altokumulus | 999999 |
+| 34896 | altol tubi | 999999 |
+| 34897 | altostratus | 999999 |
+| 34898 | altrosa | 999999 |
+| 34899 | altruis | 999999 |
+| 34900 | altruisme | 999999 |
+| 34901 | altruisme timbal balik | 999999 |
+| 34902 | altruistik | 999999 |
+| 34903 | altruistis | 999999 |
+| 34904 | alturisme | 999999 |
+| 34905 | alu besantok | 999999 |
+| 34906 | alu dale lai | 999999 |
+| 34907 | alu katentong | 999999 |
+| 34908 | alu kawin | 999999 |
+| 34909 | alu laipana | 999999 |
+| 34910 | alu perahia | 999999 |
+| 34911 | alu pia dhae | 999999 |
+| 34912 | alu-alu | 999999 |
+| 34913 | alu-aluan | 999999 |
+| 34914 | alua | 999999 |
+| 34915 | aluakas | 999999 |
+| 34916 | aluang | 999999 |
+| 34917 | alub | 999999 |
+| 34918 | alue | 999999 |
+| 34919 | alufiru | 999999 |
+| 34920 | alugara | 999999 |
+| 34921 | aluhuk | 999999 |
+| 34922 | aluk | 999999 |
+| 34923 | aluk todolo | 999999 |
+| 34924 | alukasan | 999999 |
+| 34925 | alula | 999999 |
+| 34926 | alulungo | 999999 |
+| 34927 | alum | 999999 |
+| 34928 | alumbu | 999999 |
+| 34929 | alumel | 999999 |
+| 34930 | alumetes | 999999 |
+| 34931 | alumina | 999999 |
+| 34932 | aluminat | 999999 |
+| 34933 | aluminium asetat | 999999 |
+| 34934 | aluminium diasetat | 999999 |
+| 34935 | aluminium dilinoleat | 999999 |
+| 34936 | aluminium dimerat | 999999 |
+| 34937 | aluminium dimiristat | 999999 |
+| 34938 | aluminium disetil fosfat | 999999 |
+| 34939 | aluminium distearat | 999999 |
+| 34940 | aluminium format | 999999 |
+| 34941 | aluminium fosfat | 999999 |
+| 34942 | aluminium hidroksida | 999999 |
+| 34943 | aluminium klorhidroksida | 999999 |
+| 34944 | aluminium klorida | 999999 |
+| 34945 | aluminium klorohidrat | 999999 |
+| 34946 | aluminium laktat | 999999 |
+| 34947 | aluminium oksida | 999999 |
+| 34948 | aluminium palmitat | 999999 |
+| 34949 | aluminium silikat | 999999 |
+| 34950 | aluminium sitrat | 999999 |
+| 34951 | aluminium stearat | 999999 |
+| 34952 | aluminium sulfat | 999999 |
+| 34953 | aluminografi | 999999 |
+| 34954 | aluminosilikat | 999999 |
+| 34955 | aluminum | 999999 |
+| 34956 | alumpa | 999999 |
+| 34957 | alumunium aloi | 999999 |
+| 34958 | alun-alun | 999999 |
+| 34959 | alunan suara | 999999 |
+| 34960 | alundum | 999999 |
+| 34961 | alune | 999999 |
+| 34962 | alung | 999999 |
+| 34963 | alunit | 999999 |
+| 34964 | aluo | 999999 |
+| 34965 | alup | 999999 |
+| 34966 | alur air | 999999 |
+| 34967 | alur balik | 999999 |
+| 34968 | alur ban | 999999 |
+| 34969 | alur bawahan | 999999 |
+| 34970 | alur bertempuh, jalan berturut | 999999 |
+| 34971 | alur bibir | 999999 |
+| 34972 | alur birokrasi | 999999 |
+| 34973 | alur cahaya | 999999 |
+| 34974 | alur cerita | 999999 |
+| 34975 | alur erat | 999999 |
+| 34976 | alur hidung | 999999 |
+| 34977 | alur kapal | 999999 |
+| 34978 | alur kerja | 999999 |
+| 34979 | alur kerongkongan | 999999 |
+| 34980 | alur ketat | 999999 |
+| 34981 | alur kuku | 999999 |
+| 34982 | alur kulit | 999999 |
+| 34983 | alur laut | 999999 |
+| 34984 | alur leher | 999999 |
+| 34985 | alur longgar | 999999 |
+| 34986 | alur maju | 999999 |
+| 34987 | alur menanjak | 999999 |
+| 34988 | alur migrasi | 999999 |
+| 34989 | alur minyak | 999999 |
+| 34990 | alur mundur | 999999 |
+| 34991 | alur pasak | 999999 |
+| 34992 | alur pelayaran | 999999 |
+| 34993 | alur pendaftaran | 999999 |
+| 34994 | alur pikir | 999999 |
+| 34995 | alur sungai | 999999 |
+| 34996 | alur tengkuk | 999999 |
+| 34997 | alur waktu | 999999 |
+| 34998 | alur-alur | 999999 |
+| 34999 | alur-aluran | 999999 |
+| 35000 | alur-aluran terminal | 999999 |
+| 35001 | aluran | 999999 |
+| 35002 | aluran adat | 999999 |
+| 35003 | aluran air | 999999 |
+| 35004 | aluranda yaranda | 999999 |
+| 35005 | alurung | 999999 |
+| 35006 | alusi | 999999 |
+| 35007 | alusio | 999999 |
+| 35008 | alut | 999999 |
+| 35009 | alut boron | 999999 |
+| 35010 | alutan | 999999 |
+| 35011 | alutbali | 999999 |
+| 35012 | alutkaer | 999999 |
+| 35013 | alutki | 999999 |
+| 35014 | alutkur | 999999 |
+| 35015 | alutmin | 999999 |
+| 35016 | alutpasa | 999999 |
+| 35017 | alutta | 999999 |
+| 35018 | alutu | 999999 |
+| 35019 | aluva | 999999 |
+| 35020 | aluvial | 999999 |
+| 35021 | aluviasi | 999999 |
+| 35022 | aluvium | 999999 |
+| 35023 | aluwana | 999999 |
+| 35024 | aluwang | 999999 |
+| 35025 | alveola | 999999 |
+| 35026 | alveolar | 999999 |
+| 35027 | alveoli | 999999 |
+| 35028 | alveolitis | 999999 |
+| 35029 | alveolum | 999999 |
+| 35030 | alveolus | 999999 |
+| 35031 | alveopalatal | 999999 |
+| 35032 | alvinofilia | 999999 |
+| 35033 | alwah | 999999 |
+| 35034 | alwasi | 999999 |
+| 35035 | alwasia | 999999 |
+| 35036 | alzi | 999999 |
+| 35037 | ama kaka | 999999 |
+| 35038 | ama kemaman | 999999 |
+| 35039 | ama manuk | 999999 |
+| 35040 | amabakdu | 999999 |
+| 35041 | amaca kanre | 999999 |
+| 35042 | amadumbe | 999999 |
+| 35043 | amaedola | 999999 |
+| 35044 | amaf | 999999 |
+| 35045 | amagal | 999999 |
+| 35046 | amagram | 999999 |
+| 35047 | amah | 999999 |
+| 35048 | amahai | 999999 |
+| 35049 | amahatua | 999999 |
+| 35050 | amahbara | 999999 |
+| 35051 | amai | 999999 |
+| 35052 | amai-amai | 999999 |
+| 35053 | amaikika | 999999 |
+| 35054 | amajual | 999999 |
+| 35055 | amak | 999999 |
+| 35056 | amak hilai | 999999 |
+| 35057 | amak kasah | 999999 |
+| 35058 | amak lampisan | 999999 |
+| 35059 | amakan | 999999 |
+| 35060 | amakei | 999999 |
+| 35061 | amakrin | 999999 |
+| 35062 | amaksofobia | 999999 |
+| 35063 | amal bakti | 999999 |
+| 35064 | amal ibadah | 999999 |
+| 35065 | amal jariah | 999999 |
+| 35066 | amal saleh | 999999 |
+| 35067 | amalaka | 999999 |
+| 35068 | amalaki | 999999 |
+| 35069 | amalan akhirat | 999999 |
+| 35070 | amalgam | 999999 |
+| 35071 | amalgamasi | 999999 |
+| 35072 | amalgamator | 999999 |
+| 35073 | amali | 999999 |
+| 35074 | amaliah | 999999 |
+| 35075 | amalit | 999999 |
+| 35076 | amalo | 999999 |
+| 35077 | amam | 999999 |
+| 35078 | aman jangan | 999999 |
+| 35079 | aman mayak | 999999 |
+| 35080 | amanab | 999999 |
+| 35081 | amanat eksplisit | 999999 |
+| 35082 | amanat implisit | 999999 |
+| 35083 | amanat konstitusi | 999999 |
+| 35084 | amanatun | 999999 |
+| 35085 | amandawu | 999999 |
+| 35086 | amane | 999999 |
+| 35087 | amang | 999999 |
+| 35088 | amang boru | 999999 |
+| 35089 | amang-amang | 999999 |
+| 35090 | amanganok | 999999 |
+| 35091 | amanganti | 999999 |
+| 35092 | amango | 999999 |
+| 35093 | amanisal | 999999 |
+| 35094 | amanita | 999999 |
+| 35095 | amanita muskaria | 999999 |
+| 35096 | amanitin | 999999 |
+| 35097 | amanra | 999999 |
+| 35098 | amantadin | 999999 |
+| 35099 | amantium | 999999 |
+| 35100 | amantu billahi | 999999 |
+| 35101 | amanuban | 999999 |
+| 35102 | amanue | 999999 |
+| 35103 | amanunu | 999999 |
+| 35104 | amaotoh | 999999 |
+| 35105 | amapiano | 999999 |
+| 35106 | amar dan nahi | 999999 |
+| 35107 | amar makruf nahi mungkar | 999999 |
+| 35108 | amar putusan | 999999 |
+| 35109 | amar raja | 999999 |
+| 35110 | amaran | 999999 |
+| 35111 | amaranggana | 999999 |
+| 35112 | amardi basa | 999999 |
+| 35113 | amarendra | 999999 |
+| 35114 | amari | 999999 |
+| 35115 | amari aran | 999999 |
+| 35116 | amari sesana | 999999 |
+| 35117 | amari wesa | 999999 |
+| 35118 | amari wisaya | 999999 |
+| 35119 | amarilis | 999999 |
+| 35120 | amarilis merah jambu | 999999 |
+| 35121 | amarilis merah jingga | 999999 |
+| 35122 | amarilis putih | 999999 |
+| 35123 | amarta | 999999 |
+| 35124 | amarung | 999999 |
+| 35125 | amaruwa | 999999 |
+| 35126 | amarwati | 999999 |
+| 35127 | amasia | 999999 |
+| 35128 | amastampawang | 999999 |
+| 35129 | amastia | 999999 |
+| 35130 | amatan | 999999 |
+| 35131 | amaterasu | 999999 |
+| 35132 | amathamit | 999999 |
+| 35133 | amati geni | 999999 |
+| 35134 | amati karya | 999999 |
+| 35135 | amatir-amatiran | 999999 |
+| 35136 | amatirisme | 999999 |
+| 35137 | amato | 999999 |
+| 35138 | amatofit | 999999 |
+| 35139 | amatofobia | 999999 |
+| 35140 | amatol | 999999 |
+| 35141 | amatuado | 999999 |
+| 35142 | amatur | 999999 |
+| 35143 | amau | 999999 |
+| 35144 | amaurofilia | 999999 |
+| 35145 | amaurosis fugaks | 999999 |
+| 35146 | amautek | 999999 |
+| 35147 | amayuwa | 999999 |
+| 35148 | amazia | 999999 |
+| 35149 | amb | 999999 |
+| 35150 | amba | 999999 |
+| 35151 | ambacang | 999999 |
+| 35152 | ambadalo | 999999 |
+| 35153 | ambagu | 999999 |
+| 35154 | ambah | 999999 |
+| 35155 | ambah-ambah | 999999 |
+| 35156 | ambai | 999999 |
+| 35157 | ambai-ambai | 999999 |
+| 35158 | ambaian | 999999 |
+| 35159 | ambak | 999999 |
+| 35160 | ambaks | 999999 |
+| 35161 | ambal | 999999 |
+| 35162 | ambalan | 999999 |
+| 35163 | ambalang | 999999 |
+| 35164 | ambalau | 999999 |
+| 35165 | ambalela | 999999 |
+| 35166 | amban | 999999 |
+| 35167 | amban puruak | 999999 |
+| 35168 | ambang aerobik | 999999 |
+| 35169 | ambang anaerob | 999999 |
+| 35170 | ambang anaerobik | 999999 |
+| 35171 | ambang atas asupan | 999999 |
+| 35172 | ambang batas | 999999 |
+| 35173 | ambang bawah harga | 999999 |
+| 35174 | ambang geiger | 999999 |
+| 35175 | ambang ginjal | 999999 |
+| 35176 | ambang jendela | 999999 |
+| 35177 | ambang kepekaan | 999999 |
+| 35178 | ambang laktat | 999999 |
+| 35179 | ambang laut | 999999 |
+| 35180 | ambang mutlak | 999999 |
+| 35181 | ambang numerik infeksi | 999999 |
+| 35182 | ambang pengaman jalan | 999999 |
+| 35183 | ambang perolehan suara | 999999 |
+| 35184 | ambang pintu | 999999 |
+| 35185 | ambang rangsang | 999999 |
+| 35186 | ambang spasial | 999999 |
+| 35187 | ambang suhu | 999999 |
+| 35188 | ambang trofik | 999999 |
+| 35189 | ambangi | 999999 |
+| 35190 | ambangir | 999999 |
+| 35191 | ambar bunga | 999999 |
+| 35192 | ambar darah | 999999 |
+| 35193 | ambar kesturi | 999999 |
+| 35194 | ambar kuning | 999999 |
+| 35195 | ambara | 999999 |
+| 35196 | ambarang | 999999 |
+| 35197 | ambaras | 999999 |
+| 35198 | ambarau | 999999 |
+| 35199 | ambarikut | 999999 |
+| 35200 | ambarile | 999999 |
+| 35201 | ambaring | 999999 |
+| 35202 | ambarita | 999999 |
+| 35203 | ambaro | 999999 |
+| 35204 | ambarukmo | 999999 |
+| 35205 | ambasa | 999999 |
+| 35206 | ambasade | 999999 |
+| 35207 | ambasador | 999999 |
+| 35208 | ambat | 999999 |
+| 35209 | ambataran | 999999 |
+| 35210 | ambataron | 999999 |
+| 35211 | ambatos | 999999 |
+| 35212 | ambau | 999999 |
+| 35213 | ambayasa | 999999 |
+| 35214 | ambe | 999999 |
+| 35215 | ambedah | 999999 |
+| 35216 | ambeg | 999999 |
+| 35217 | ambeg parama arta | 999999 |
+| 35218 | ambeg pratama | 999999 |
+| 35219 | ambeg sarosa | 999999 |
+| 35220 | ambei | 999999 |
+| 35221 | ambeien | 999999 |
+| 35222 | ambeien trombosis | 999999 |
+| 35223 | ambek | 999999 |
+| 35224 | ambek adil paramarta | 999999 |
+| 35225 | ambek nyedek tanaga midek | 999999 |
+| 35226 | ambek paramarta | 999999 |
+| 35227 | ambeka | 999999 |
+| 35228 | ambekan | 999999 |
+| 35229 | ambekara | 999999 |
+| 35230 | ambekdarma | 999999 |
+| 35231 | ambekpati | 999999 |
+| 35232 | ambeksiya | 999999 |
+| 35233 | ambeksura | 999999 |
+| 35234 | ambel | 999999 |
+| 35235 | ambelar | 999999 |
+| 35236 | ambelau | 999999 |
+| 35237 | amben | 999999 |
+| 35238 | ambeng | 999999 |
+| 35239 | amberal | 999999 |
+| 35240 | amberan | 999999 |
+| 35241 | ambergris | 999999 |
+| 35242 | amberit | 999999 |
+| 35243 | ambero | 999999 |
+| 35244 | ambet | 999999 |
+| 35245 | ambeyen | 999999 |
+| 35246 | ambi | 999999 |
+| 35247 | ambi- | 999999 |
+| 35248 | ambia | 999999 |
+| 35249 | ambib apupi | 999999 |
+| 35250 | ambidekster | 999999 |
+| 35251 | ambideksteritas | 999999 |
+| 35252 | ambidekstrus | 999999 |
+| 35253 | ambidhung api rowang | 999999 |
+| 35254 | ambien | 999999 |
+| 35255 | ambiens | 999999 |
+| 35256 | ambiens cahaya | 999999 |
+| 35257 | ambiens suara | 999999 |
+| 35258 | ambifiks | 999999 |
+| 35259 | ambigram | 999999 |
+| 35260 | ambiguitas | 999999 |
+| 35261 | ambihen | 999999 |
+| 35262 | ambik aco | 999999 |
+| 35263 | ambik anak | 999999 |
+| 35264 | ambil alih | 999999 |
+| 35265 | ambil angin | 999999 |
+| 35266 | ambil bagian | 999999 |
+| 35267 | ambil berat | 999999 |
+| 35268 | ambil hari | 999999 |
+| 35269 | ambil hati | 999999 |
+| 35270 | ambil kido | 999999 |
+| 35271 | ambil langkah seribu | 999999 |
+| 35272 | ambil marah | 999999 |
+| 35273 | ambil pisau, belahlah dada | 999999 |
+| 35274 | ambil pusing | 999999 |
+| 35275 | ambil senang | 999999 |
+| 35276 | ambil-mengambil | 999999 |
+| 35277 | ambilan | 999999 |
+| 35278 | ambilan aerial | 999999 |
+| 35279 | ambilan bergerak | 999999 |
+| 35280 | ambilan berjalan depan | 999999 |
+| 35281 | ambilan dekat | 999999 |
+| 35282 | ambilan dekat badan | 999999 |
+| 35283 | ambilan dekat ekstrem | 999999 |
+| 35284 | ambilan doli | 999999 |
+| 35285 | ambilan lewat bahu | 999999 |
+| 35286 | ambilan luas | 999999 |
+| 35287 | ambilan pantulan kaca | 999999 |
+| 35288 | ambilan pasif | 999999 |
+| 35289 | ambilan rapat | 999999 |
+| 35290 | ambilan reaksi | 999999 |
+| 35291 | ambilan sekali | 999999 |
+| 35292 | ambilan sudut | 999999 |
+| 35293 | ambilan tengah | 999999 |
+| 35294 | ambilan ultraluas | 999999 |
+| 35295 | ambilineal | 999999 |
+| 35296 | ambilingual | 999999 |
+| 35297 | ambilokal | 999999 |
+| 35298 | ambin | 999999 |
+| 35299 | ambin terbalik | 999999 |
+| 35300 | ambin-ambinan | 999999 |
+| 35301 | ambinan | 999999 |
+| 35302 | ambir | 999999 |
+| 35303 | ambis | 999999 |
+| 35304 | ambiseksual | 999999 |
+| 35305 | ambisi politik | 999999 |
+| 35306 | ambit | 999999 |
+| 35307 | ambitus | 999999 |
+| 35308 | ambivalen | 999999 |
+| 35309 | ambivalensi | 999999 |
+| 35310 | ambiver | 999999 |
+| 35311 | ambiversi | 999999 |
+| 35312 | ambivor | 999999 |
+| 35313 | amblasan | 999999 |
+| 35314 | amblek | 999999 |
+| 35315 | ambles | 999999 |
+| 35316 | amblesan | 999999 |
+| 35317 | ambligeustia | 999999 |
+| 35318 | ambligonit | 999999 |
+| 35319 | amblikusia | 999999 |
+| 35320 | ambliopia | 999999 |
+| 35321 | amblong | 999999 |
+| 35322 | amboa-amboa | 999999 |
+| 35323 | amboi | 999999 |
+| 35324 | amboina | 999999 |
+| 35325 | ambok | 999999 |
+| 35326 | ambol | 999999 |
+| 35327 | ambon kulup | 999999 |
+| 35328 | ambong | 999999 |
+| 35329 | ambor | 999999 |
+| 35330 | ambori | 999999 |
+| 35331 | amboro | 999999 |
+| 35332 | ambosi | 999999 |
+| 35333 | ambou | 999999 |
+| 35334 | ambreng-ambrengan | 999999 |
+| 35335 | ambretolid | 999999 |
+| 35336 | ambril | 999999 |
+| 35337 | ambring | 999999 |
+| 35338 | ambring-ambringan | 999999 |
+| 35339 | ambrol | 999999 |
+| 35340 | ambrosia | 999999 |
+| 35341 | ambrukan | 999999 |
+| 35342 | ambrukan blok | 999999 |
+| 35343 | ambrung | 999999 |
+| 35344 | ambu | 999999 |
+| 35345 | ambu handap | 999999 |
+| 35346 | ambu rarang | 999999 |
+| 35347 | ambu-ambu | 999999 |
+| 35348 | ambua | 999999 |
+| 35349 | ambuak | 999999 |
+| 35350 | ambuang-ambuang | 999999 |
+| 35351 | ambubag | 999999 |
+| 35352 | ambuh | 999999 |
+| 35353 | ambuih | 999999 |
+| 35354 | ambul | 999999 |
+| 35355 | ambul-ambul | 999999 |
+| 35356 | ambulakral | 999999 |
+| 35357 | ambulakrum | 999999 |
+| 35358 | ambulans dasar | 999999 |
+| 35359 | ambulans lengkap | 999999 |
+| 35360 | ambulans transportasi | 999999 |
+| 35361 | ambulans udara | 999999 |
+| 35362 | ambulasi | 999999 |
+| 35363 | ambulati | 999999 |
+| 35364 | ambulatori | 999999 |
+| 35365 | ambulofobia | 999999 |
+| 35366 | ambulralra | 999999 |
+| 35367 | ambung | 999999 |
+| 35368 | ambung cinu | 999999 |
+| 35369 | ambung kunyit | 999999 |
+| 35370 | ambung kupiah | 999999 |
+| 35371 | ambung-ambung | 999999 |
+| 35372 | ambungan | 999999 |
+| 35373 | ambur | 999999 |
+| 35374 | amburat | 999999 |
+| 35375 | amburatel | 999999 |
+| 35376 | amburu | 999999 |
+| 35377 | ambuwa | 999999 |
+| 35378 | ambyak | 999999 |
+| 35379 | ambyang | 999999 |
+| 35380 | ambyar | 999999 |
+| 35381 | ambyok | 999999 |
+| 35382 | ambyuk | 999999 |
+| 35383 | ambyur | 999999 |
+| 35384 | amcak | 999999 |
+| 35385 | amdal lalin | 999999 |
+| 35386 | amdalalin | 999999 |
+| 35387 | amdk | 999999 |
+| 35388 | ameak | 999999 |
+| 35389 | ameba | 999999 |
+| 35390 | amebiasis | 999999 |
+| 35391 | ameboid | 999999 |
+| 35392 | amebosit | 999999 |
+| 35393 | amecungeng | 999999 |
+| 35394 | amed | 999999 |
+| 35395 | amegop | 999999 |
+| 35396 | ameh | 999999 |
+| 35397 | ameiosis | 999999 |
+| 35398 | ameka | 999999 |
+| 35399 | amelioran | 999999 |
+| 35400 | ameliorasi | 999999 |
+| 35401 | amelioratif | 999999 |
+| 35402 | ameloblas | 999999 |
+| 35403 | ameloblastoma | 999999 |
+| 35404 | amelogenin | 999999 |
+| 35405 | amelok | 999999 |
+| 35406 | amem | 999999 |
+| 35407 | amendemen | 999999 |
+| 35408 | amendemen konstitusi | 999999 |
+| 35409 | ameng | 999999 |
+| 35410 | ameng sewang | 999999 |
+| 35411 | amenitas | 999999 |
+| 35412 | amenitas pariwisata | 999999 |
+| 35413 | amenore | 999999 |
+| 35414 | amenorea | 999999 |
+| 35415 | amenorea atletik | 999999 |
+| 35416 | amensalisme | 999999 |
+| 35417 | amensia | 999999 |
+| 35418 | amentum | 999999 |
+| 35419 | amerika latin | 999999 |
+| 35420 | amerika selatan | 999999 |
+| 35421 | amerika serikat | 999999 |
+| 35422 | amerika utara | 999999 |
+| 35423 | amerikanisasi | 999999 |
+| 35424 | amerikano | 999999 |
+| 35425 | amerikanofobia | 999999 |
+| 35426 | amerisium | 999999 |
+| 35427 | amerop | 999999 |
+| 35428 | amerospora | 999999 |
+| 35429 | amerta | 999999 |
+| 35430 | amesek | 999999 |
+| 35431 | amesis | 999999 |
+| 35432 | ameso | 999999 |
+| 35433 | amesureng | 999999 |
+| 35434 | amet | 999999 |
+| 35435 | ametabola | 999999 |
+| 35436 | ametaboli | 999999 |
+| 35437 | ametabolus | 999999 |
+| 35438 | ametesis | 999999 |
+| 35439 | ametis | 999999 |
+| 35440 | ameto | 999999 |
+| 35441 | ametria | 999999 |
+| 35442 | ametropia | 999999 |
+| 35443 | ametropik | 999999 |
+| 35444 | amfetamin | 999999 |
+| 35445 | amfetamina | 999999 |
+| 35446 | amfi- | 999999 |
+| 35447 | amfiapomik | 999999 |
+| 35448 | amfiartrosis | 999999 |
+| 35449 | amfibia | 999999 |
+| 35450 | amfibiotik | 999999 |
+| 35451 | amfibol | 999999 |
+| 35452 | amfiboli | 999999 |
+| 35453 | amfibolik | 999999 |
+| 35454 | amfibolisme | 999999 |
+| 35455 | amfibolit | 999999 |
+| 35456 | amfidelfik | 999999 |
+| 35457 | amfidiploid | 999999 |
+| 35458 | amfidrom | 999999 |
+| 35459 | amfidromik | 999999 |
+| 35460 | amfifilik | 999999 |
+| 35461 | amfifloem | 999999 |
+| 35462 | amfigea | 999999 |
+| 35463 | amfigen | 999999 |
+| 35464 | amfigin | 999999 |
+| 35465 | amfikarion | 999999 |
+| 35466 | amfikribal | 999999 |
+| 35467 | amfimik | 999999 |
+| 35468 | amfimiksis | 999999 |
+| 35469 | amfipatik | 999999 |
+| 35470 | amfipirenin | 999999 |
+| 35471 | amfiploid | 999999 |
+| 35472 | amfiprotik | 999999 |
+| 35473 | amfisarka | 999999 |
+| 35474 | amfistomata | 999999 |
+| 35475 | amfiston | 999999 |
+| 35476 | amfiteater | 999999 |
+| 35477 | amfitesium | 999999 |
+| 35478 | amfitop | 999999 |
+| 35479 | amfitrik | 999999 |
+| 35480 | amfitrika | 999999 |
+| 35481 | amfitrop | 999999 |
+| 35482 | amfivasal | 999999 |
+| 35483 | amfixilem | 999999 |
+| 35484 | amfogen | 999999 |
+| 35485 | amfolit | 999999 |
+| 35486 | amfolitoid | 999999 |
+| 35487 | amfora | 999999 |
+| 35488 | amfosom | 999999 |
+| 35489 | amfoter | 999999 |
+| 35490 | amfoterik | 999999 |
+| 35491 | amfoterisin | 999999 |
+| 35492 | amharik | 999999 |
+| 35493 | amiah | 999999 |
+| 35494 | amicus curiae | 999999 |
+| 35495 | amida | 999999 |
+| 35496 | amidase | 999999 |
+| 35497 | amidasi | 999999 |
+| 35498 | amidina | 999999 |
+| 35499 | amido | 999999 |
+| 35500 | amidodana | 999999 |
+| 35501 | amidoksim | 999999 |
+| 35502 | amigdala | 999999 |
+| 35503 | amigdalin | 999999 |
+| 35504 | amigdaloidal | 999999 |
+| 35505 | amigol | 999999 |
+| 35506 | amigurumi | 999999 |
+| 35507 | amih | 999999 |
+| 35508 | amikacin | 999999 |
+| 35509 | amikal | 999999 |
+| 35510 | amikasin | 999999 |
+| 35511 | amikbi | 999999 |
+| 35512 | amikofobia | 999999 |
+| 35513 | amikron | 999999 |
+| 35514 | amiksis | 999999 |
+| 35515 | amil asetat | 999999 |
+| 35516 | amil zakat | 999999 |
+| 35517 | amilase | 999999 |
+| 35518 | amilemia | 999999 |
+| 35519 | amilodekstrin | 999999 |
+| 35520 | amilofagia | 999999 |
+| 35521 | amiloform | 999999 |
+| 35522 | amiloglukosidase | 999999 |
+| 35523 | amilograf | 999999 |
+| 35524 | amilografi | 999999 |
+| 35525 | amiloid | 999999 |
+| 35526 | amiloidosis | 999999 |
+| 35527 | amilolisis | 999999 |
+| 35528 | amilolitik | 999999 |
+| 35529 | amilom | 999999 |
+| 35530 | amilopektin | 999999 |
+| 35531 | amiloplas | 999999 |
+| 35532 | amiloplastid | 999999 |
+| 35533 | amilopsin | 999999 |
+| 35534 | amilorid | 999999 |
+| 35535 | amiloride | 999999 |
+| 35536 | amilosa | 999999 |
+| 35537 | amilum | 999999 |
+| 35538 | amimia | 999999 |
+| 35539 | amin awon | 999999 |
+| 35540 | amin-amin | 999999 |
+| 35541 | amina | 999999 |
+| 35542 | amina sekunder | 999999 |
+| 35543 | aminase | 999999 |
+| 35544 | aminasi | 999999 |
+| 35545 | amini siali | 999999 |
+| 35546 | aminisasi | 999999 |
+| 35547 | aminoasiduria | 999999 |
+| 35548 | aminoasil | 999999 |
+| 35549 | aminobutirat | 999999 |
+| 35550 | aminofilin | 999999 |
+| 35551 | aminoglikosid | 999999 |
+| 35552 | aminoglikosida | 999999 |
+| 35553 | aminogram | 999999 |
+| 35554 | aminopeptidase | 999999 |
+| 35555 | aminopterin | 999999 |
+| 35556 | aminosalisilat | 999999 |
+| 35557 | amiodaron | 999999 |
+| 35558 | amiografi | 999999 |
+| 35559 | amiotonia | 999999 |
+| 35560 | amiotrofi | 999999 |
+| 35561 | amireba | 999999 |
+| 35562 | amirulbahar | 999999 |
+| 35563 | amirulbahri | 999999 |
+| 35564 | amirulhaj | 999999 |
+| 35565 | amirulmukminin | 999999 |
+| 35566 | amis cau | 999999 |
+| 35567 | amis daging | 999999 |
+| 35568 | amis-amisan | 999999 |
+| 35569 | amistartop | 999999 |
+| 35570 | amit-amit | 999999 |
+| 35571 | amit-amit jabang bayi | 999999 |
+| 35572 | amitabha | 999999 |
+| 35573 | amitate | 999999 |
+| 35574 | amitoha | 999999 |
+| 35575 | amitosis | 999999 |
+| 35576 | amitraz | 999999 |
+| 35577 | amitriptilin | 999999 |
+| 35578 | amiug | 999999 |
+| 35579 | amj | 999999 |
+| 35580 | amjawat | 999999 |
+| 35581 | amko | 999999 |
+| 35582 | amkri | 999999 |
+| 35583 | amla | 999999 |
+| 35584 | amlaut | 999999 |
+| 35585 | amleng | 999999 |
+| 35586 | amlodipin | 999999 |
+| 35587 | ammabakdu | 999999 |
+| 35588 | ammatoa | 999999 |
+| 35589 | ammeter | 999999 |
+| 35590 | ammeter jam | 999999 |
+| 35591 | ammi | 999999 |
+| 35592 | amn | 999999 |
+| 35593 | amnasit | 999999 |
+| 35594 | amnesia akibat obat | 999999 |
+| 35595 | amnesia anterograd | 999999 |
+| 35596 | amnesia disosiatif | 999999 |
+| 35597 | amnesia global sementara | 999999 |
+| 35598 | amnesia infantil | 999999 |
+| 35599 | amnesia lakunar | 999999 |
+| 35600 | amnesia masa silam | 999999 |
+| 35601 | amnesia mundur | 999999 |
+| 35602 | amnesia politik | 999999 |
+| 35603 | amnesia psikogenik | 999999 |
+| 35604 | amnesia psikologis | 999999 |
+| 35605 | amnesia retrograd | 999999 |
+| 35606 | amnesia sumber | 999999 |
+| 35607 | amnesti internasional | 999999 |
+| 35608 | amnesti pajak | 999999 |
+| 35609 | amnestik | 999999 |
+| 35610 | amniografi | 999999 |
+| 35611 | amnion | 999999 |
+| 35612 | amnionitis | 999999 |
+| 35613 | amniosentesis | 999999 |
+| 35614 | amniosintesis | 999999 |
+| 35615 | amniota | 999999 |
+| 35616 | amniotik | 999999 |
+| 35617 | amniotomi | 999999 |
+| 35618 | amo | 999999 |
+| 35619 | amoa | 999999 |
+| 35620 | amobarbital | 999999 |
+| 35621 | amobilisasi | 999999 |
+| 35622 | amod | 999999 |
+| 35623 | amodimetikona | 999999 |
+| 35624 | amoebosit | 999999 |
+| 35625 | amofer | 999999 |
+| 35626 | amofili | 999999 |
+| 35627 | amofilia | 999999 |
+| 35628 | amoghapasa | 999999 |
+| 35629 | amoh | 999999 |
+| 35630 | amoi | 999999 |
+| 35631 | amok lipai | 999999 |
+| 35632 | amok sembilan | 999999 |
+| 35633 | amok tikam | 999999 |
+| 35634 | amoksilin | 999999 |
+| 35635 | amoksisilin | 999999 |
+| 35636 | amoktofit | 999999 |
+| 35637 | amom | 999999 |
+| 35638 | amonei | 999999 |
+| 35639 | among | 999999 |
+| 35640 | among tamu | 999999 |
+| 35641 | among tebal | 999999 |
+| 35642 | among-among | 999999 |
+| 35643 | amonga | 999999 |
+| 35644 | amongan | 999999 |
+| 35645 | amongo tiladu | 999999 |
+| 35646 | amongo tiohu | 999999 |
+| 35647 | amonia abu-abu | 999999 |
+| 35648 | amonia anhidrat | 999999 |
+| 35649 | amonia biru | 999999 |
+| 35650 | amonia hijau | 999999 |
+| 35651 | amoniak | 999999 |
+| 35652 | amoniakal | 999999 |
+| 35653 | amoniasi | 999999 |
+| 35654 | amonifikasi | 999999 |
+| 35655 | amonit | 999999 |
+| 35656 | amonita | 999999 |
+| 35657 | amonium | 999999 |
+| 35658 | amonium fosfat | 999999 |
+| 35659 | amonium glikolat | 999999 |
+| 35660 | amonium hidroksida | 999999 |
+| 35661 | amonium iodida | 999999 |
+| 35662 | amonium karbonat | 999999 |
+| 35663 | amonium kaseinat | 999999 |
+| 35664 | amonium klorida | 999999 |
+| 35665 | amonium kokosulfat | 999999 |
+| 35666 | amonium nitrat | 999999 |
+| 35667 | amonium oleat | 999999 |
+| 35668 | amonium persulfat | 999999 |
+| 35669 | amonium sulfat | 999999 |
+| 35670 | amonium sulfida | 999999 |
+| 35671 | amonium sulfit | 999999 |
+| 35672 | amonium tartrat | 999999 |
+| 35673 | amonium tioglikolat | 999999 |
+| 35674 | amonium tiosianat | 999999 |
+| 35675 | amonolisis | 999999 |
+| 35676 | amop amop | 999999 |
+| 35677 | amor fati | 999999 |
+| 35678 | amor patriae | 999999 |
+| 35679 | amoral | 999999 |
+| 35680 | amoralitas | 999999 |
+| 35681 | amorf | 999999 |
+| 35682 | amorfognosia | 999999 |
+| 35683 | amortir | 999999 |
+| 35684 | amortisasi | 999999 |
+| 35685 | amosi | 999999 |
+| 35686 | amot | 999999 |
+| 35687 | amoy | 999999 |
+| 35688 | ampa | 999999 |
+| 35689 | ampa coi endai | 999999 |
+| 35690 | ampa fare | 999999 |
+| 35691 | ampa mangga | 999999 |
+| 35692 | ampa wayer | 999999 |
+| 35693 | ampad | 999999 |
+| 35694 | ampah | 999999 |
+| 35695 | ampai | 999999 |
+| 35696 | ampai bobak | 999999 |
+| 35697 | ampai buboh | 999999 |
+| 35698 | ampai-ampai | 999999 |
+| 35699 | ampaian | 999999 |
+| 35700 | ampak | 999999 |
+| 35701 | ampak-ampak | 999999 |
+| 35702 | ampakan | 999999 |
+| 35703 | ampal | 999999 |
+| 35704 | ampal-ampalan | 999999 |
+| 35705 | ampam | 999999 |
+| 35706 | ampan | 999999 |
+| 35707 | ampanat | 999999 |
+| 35708 | ampang | 999999 |
+| 35709 | ampang sampai ke seberang, dinding sampai ke langit | 999999 |
+| 35710 | ampap | 999999 |
+| 35711 | ampar | 999999 |
+| 35712 | amparan | 999999 |
+| 35713 | amparan tatak | 999999 |
+| 35714 | ampas filter | 999999 |
+| 35715 | ampas sagu | 999999 |
+| 35716 | ampas tahu | 999999 |
+| 35717 | ampas tebu | 999999 |
+| 35718 | ampau | 999999 |
+| 35719 | ampean | 999999 |
+| 35720 | ampeg | 999999 |
+| 35721 | ampeh | 999999 |
+| 35722 | ampek | 999999 |
+| 35723 | ampela | 999999 |
+| 35724 | ampelam | 999999 |
+| 35725 | ampelas | 999999 |
+| 35726 | ampelasan | 999999 |
+| 35727 | ampen | 999999 |
+| 35728 | ampeng | 999999 |
+| 35729 | ampeng-ampeng | 999999 |
+| 35730 | amperemeter | 999999 |
+| 35731 | amperometer | 999999 |
+| 35732 | amperometri | 999999 |
+| 35733 | ampersan | 999999 |
+| 35734 | ampet | 999999 |
+| 35735 | ampet-ampet | 999999 |
+| 35736 | ampi | 999999 |
+| 35737 | ampi air | 999999 |
+| 35738 | ampi darat | 999999 |
+| 35739 | ampiang | 999999 |
+| 35740 | ampiang dadiah | 999999 |
+| 35741 | ampibabo | 999999 |
+| 35742 | ampibi | 999999 |
+| 35743 | ampid | 999999 |
+| 35744 | ampig | 999999 |
+| 35745 | ampih pare | 999999 |
+| 35746 | ampik | 999999 |
+| 35747 | ampik salayang | 999999 |
+| 35748 | ampik-ampik | 999999 |
+| 35749 | ampikale | 999999 |
+| 35750 | ampil | 999999 |
+| 35751 | ampilalas | 999999 |
+| 35752 | ampilan | 999999 |
+| 35753 | amping-amping | 999999 |
+| 35754 | ampinir | 999999 |
+| 35755 | ampis | 999999 |
+| 35756 | ampisilin | 999999 |
+| 35757 | ampit | 999999 |
+| 35758 | amplang | 999999 |
+| 35759 | ampleh | 999999 |
+| 35760 | amplek | 999999 |
+| 35761 | ampleksus | 999999 |
+| 35762 | ampleng | 999999 |
+| 35763 | amplielektronik | 999999 |
+| 35764 | amplifikasi | 999999 |
+| 35765 | amplifikasi asam nukleat | 999999 |
+| 35766 | amplifikasi biologi | 999999 |
+| 35767 | amplifikasi gas | 999999 |
+| 35768 | amplifikasi gen | 999999 |
+| 35769 | amplifikasi linguistik | 999999 |
+| 35770 | amplikasi | 999999 |
+| 35771 | amplikon | 999999 |
+| 35772 | amplitude modulation | 999999 |
+| 35773 | amplitudo | 999999 |
+| 35774 | amplitudo getaran | 999999 |
+| 35775 | amplitudo probabilitas | 999999 |
+| 35776 | amplitudo sinyal | 999999 |
+| 35777 | amplitudo tinggi ombak | 999999 |
+| 35778 | amplitudo tremor | 999999 |
+| 35779 | amplog | 999999 |
+| 35780 | amplok | 999999 |
+| 35781 | amplokan | 999999 |
+| 35782 | amplop angpau | 999999 |
+| 35783 | amplop bangunan | 999999 |
+| 35784 | amplop kabinet | 999999 |
+| 35785 | amplop kondangan | 999999 |
+| 35786 | amplop merah | 999999 |
+| 35787 | amplop ruang | 999999 |
+| 35788 | ampo | 999999 |
+| 35789 | ampo panjut | 999999 |
+| 35790 | ampodi | 999999 |
+| 35791 | ampoeh | 999999 |
+| 35792 | ampok | 999999 |
+| 35793 | ampok-ampok | 999999 |
+| 35794 | ampon | 999999 |
+| 35795 | ampor | 999999 |
+| 35796 | amporang | 999999 |
+| 35797 | amporo | 999999 |
+| 35798 | amporotan | 999999 |
+| 35799 | ampos | 999999 |
+| 35800 | ampot | 999999 |
+| 35801 | ampoti | 999999 |
+| 35802 | amprah | 999999 |
+| 35803 | ampres | 999999 |
+| 35804 | amprok | 999999 |
+| 35805 | amprokan | 999999 |
+| 35806 | amprung | 999999 |
+| 35807 | amprung-amprungan | 999999 |
+| 35808 | amprut | 999999 |
+| 35809 | ampu | 999999 |
+| 35810 | ampu wola | 999999 |
+| 35811 | ampuan | 999999 |
+| 35812 | ampuk | 999999 |
+| 35813 | ampul | 999999 |
+| 35814 | ampula | 999999 |
+| 35815 | ampula hepatopankreatik | 999999 |
+| 35816 | ampula vater | 999999 |
+| 35817 | ampularis | 999999 |
+| 35818 | ampulilis | 999999 |
+| 35819 | ampun-ampunan | 999999 |
+| 35820 | ampung | 999999 |
+| 35821 | ampupu | 999999 |
+| 35822 | amput | 999999 |
+| 35823 | amputan | 999999 |
+| 35824 | amputasi | 999999 |
+| 35825 | amputir | 999999 |
+| 35826 | ampyak | 999999 |
+| 35827 | ampyakan | 999999 |
+| 35828 | ampyang | 999999 |
+| 35829 | amra | 999999 |
+| 35830 | amra disangka kedondong | 999999 |
+| 35831 | amrad | 999999 |
+| 35832 | amrik | 999999 |
+| 35833 | amril | 999999 |
+| 35834 | amsemai | 999999 |
+| 35835 | amsi | 999999 |
+| 35836 | amsilati | 999999 |
+| 35837 | amsyong | 999999 |
+| 35838 | amtenar | 999999 |
+| 35839 | amtenarisme | 999999 |
+| 35840 | amuan | 999999 |
+| 35841 | amuba | 999999 |
+| 35842 | amudi | 999999 |
+| 35843 | amuk | 999999 |
+| 35844 | amuk massa | 999999 |
+| 35845 | amukake | 999999 |
+| 35846 | amukbuk | 999999 |
+| 35847 | amukbuk bine | 999999 |
+| 35848 | amulet | 999999 |
+| 35849 | amuluk | 999999 |
+| 35850 | amumung | 999999 |
+| 35851 | amung | 999999 |
+| 35852 | amung-amung | 999999 |
+| 35853 | amungkal | 999999 |
+| 35854 | amungme | 999999 |
+| 35855 | amunisi takledak | 999999 |
+| 35856 | amunisi udara | 999999 |
+| 35857 | amurang | 999999 |
+| 35858 | amus | 999999 |
+| 35859 | amusia | 999999 |
+| 35860 | amuzung linulut | 999999 |
+| 35861 | amwal | 999999 |
+| 35862 | amyamoho | 999999 |
+| 35863 | amyen | 999999 |
+| 35864 | an sich | 999999 |
+| 35865 | an tama | 999999 |
+| 35866 | an- | 999999 |
+| 35867 | an-naba | 999999 |
+| 35868 | an-nafi' | 999999 |
+| 35869 | an-nahl | 999999 |
+| 35870 | an-najm | 999999 |
+| 35871 | an-naml | 999999 |
+| 35872 | an-nas | 999999 |
+| 35873 | an-nasr | 999999 |
+| 35874 | an-nazi'at | 999999 |
+| 35875 | an-nisa' | 999999 |
+| 35876 | an-nur | 999999 |
+| 35877 | ana catur mungkur | 999999 |
+| 35878 | ana dina ana upa | 999999 |
+| 35879 | ana dina, ana upa | 999999 |
+| 35880 | ana dodoek | 999999 |
+| 35881 | ana elu | 999999 |
+| 35882 | ana halo | 999999 |
+| 35883 | ana kalua | 999999 |
+| 35884 | ana rega ana rupa | 999999 |
+| 35885 | ana sarani | 999999 |
+| 35886 | ana waru dijo | 999999 |
+| 35887 | ana wuya rara | 999999 |
+| 35888 | ana- | 999999 |
+| 35889 | anaate | 999999 |
+| 35890 | anab | 999999 |
+| 35891 | anabaena | 999999 |
+| 35892 | anabasis | 999999 |
+| 35893 | anabati | 999999 |
+| 35894 | anabatik | 999999 |
+| 35895 | anabelfobia | 999999 |
+| 35896 | anabiosis | 999999 |
+| 35897 | anabolik | 999999 |
+| 35898 | anabolik steroid | 999999 |
+| 35899 | anabolisme | 999999 |
+| 35900 | anabul | 999999 |
+| 35901 | anacina | 999999 |
+| 35902 | anadara | 999999 |
+| 35903 | anadi | 999999 |
+| 35904 | anadiplosis | 999999 |
+| 35905 | anador | 999999 |
+| 35906 | anadrenalisme | 999999 |
+| 35907 | anadrom | 999999 |
+| 35908 | anadrom fluvial | 999999 |
+| 35909 | anadrom lakustrin | 999999 |
+| 35910 | anaelu | 999999 |
+| 35911 | anaerob | 999999 |
+| 35912 | anaerob fakultatif | 999999 |
+| 35913 | anaerobik | 999999 |
+| 35914 | anafai | 999999 |
+| 35915 | anafase | 999999 |
+| 35916 | anafilaksis | 999999 |
+| 35917 | anafilaktik | 999999 |
+| 35918 | anafora | 999999 |
+| 35919 | anafora zero | 999999 |
+| 35920 | anaforesis | 999999 |
+| 35921 | anaforis | 999999 |
+| 35922 | anafrodisiak | 999999 |
+| 35923 | anagami | 999999 |
+| 35924 | anagapesis | 999999 |
+| 35925 | anagata | 999999 |
+| 35926 | anagen | 999999 |
+| 35927 | anagenesis | 999999 |
+| 35928 | anaglif | 999999 |
+| 35929 | anagoge | 999999 |
+| 35930 | anagogis | 999999 |
+| 35931 | anagram | 999999 |
+| 35932 | anahar | 999999 |
+| 35933 | anaheha | 999999 |
+| 35934 | anahida | 999999 |
+| 35935 | anai-anai | 999999 |
+| 35936 | anaido | 999999 |
+| 35937 | anak aben | 999999 |
+| 35938 | anak adam | 999999 |
+| 35939 | anak agung | 999999 |
+| 35940 | anak agung istri | 999999 |
+| 35941 | anak agung ngurah | 999999 |
+| 35942 | anak air | 999999 |
+| 35943 | anak ajaib | 999999 |
+| 35944 | anak akuan | 999999 |
+| 35945 | anak alang | 999999 |
+| 35946 | anak allah | 999999 |
+| 35947 | anak ampang | 999999 |
+| 35948 | anak andaman | 999999 |
+| 35949 | anak angin | 999999 |
+| 35950 | anak angkat | 999999 |
+| 35951 | anak angkuk | 999999 |
+| 35952 | anak anung anindhita | 999999 |
+| 35953 | anak api-api | 999999 |
+| 35954 | anak arang | 999999 |
+| 35955 | anak asuh | 999999 |
+| 35956 | anak ayam | 999999 |
+| 35957 | anak ayam kehilangan induk | 999999 |
+| 35958 | anak bacing | 999999 |
+| 35959 | anak badak dihambat-hambat | 999999 |
+| 35960 | anak bagi | 999999 |
+| 35961 | anak baik, menantu molek | 999999 |
+| 35962 | anak bajang | 999999 |
+| 35963 | anak baju | 999999 |
+| 35964 | anak bala | 999999 |
+| 35965 | anak balailo | 999999 |
+| 35966 | anak balam | 999999 |
+| 35967 | anak balang | 999999 |
+| 35968 | anak balok | 999999 |
+| 35969 | anak bangsa | 999999 |
+| 35970 | anak bangsawan | 999999 |
+| 35971 | anak banih | 999999 |
+| 35972 | anak bapak | 999999 |
+| 35973 | anak baru | 999999 |
+| 35974 | anak batu | 999999 |
+| 35975 | anak batu tulis | 999999 |
+| 35976 | anak bawang | 999999 |
+| 35977 | anak becing | 999999 |
+| 35978 | anak bedil | 999999 |
+| 35979 | anak belai | 999999 |
+| 35980 | anak benua | 999999 |
+| 35981 | anak berbakat | 999999 |
+| 35982 | anak berkebutuhan khusus | 999999 |
+| 35983 | anak berkundang | 999999 |
+| 35984 | anak bersagar | 999999 |
+| 35985 | anak bertemperamen mudah | 999999 |
+| 35986 | anak bertemperamen sulit | 999999 |
+| 35987 | anak beru | 999999 |
+| 35988 | anak bilik | 999999 |
+| 35989 | anak binaan | 999999 |
+| 35990 | anak bini | 999999 |
+| 35991 | anak biologis | 999999 |
+| 35992 | anak bola | 999999 |
+| 35993 | anak boru | 999999 |
+| 35994 | anak buah | 999999 |
+| 35995 | anak buah kapal | 999999 |
+| 35996 | anak bukit | 999999 |
+| 35997 | anak bulan | 999999 |
+| 35998 | anak bulu | 999999 |
+| 35999 | anak buncit | 999999 |
+| 36000 | anak bungsu | 999999 |
+| 36001 | anak busur | 999999 |
+| 36002 | anak buyung | 999999 |
+| 36003 | anak cabang | 999999 |
+| 36004 | anak cabut | 999999 |
+| 36005 | anak canang | 999999 |
+| 36006 | anak cera | 999999 |
+| 36007 | anak cobek | 999999 |
+| 36008 | anak coki | 999999 |
+| 36009 | anak contoh | 999999 |
+| 36010 | anak cucu | 999999 |
+| 36011 | anak dacin | 999999 |
+| 36012 | anak dagang | 999999 |
+| 36013 | anak dalam | 999999 |
+| 36014 | anak dapat | 999999 |
+| 36015 | anak dara | 999999 |
+| 36016 | anak daud | 999999 |
+| 36017 | anak daun | 999999 |
+| 36018 | anak dayung | 999999 |
+| 36019 | anak debus | 999999 |
+| 36020 | anak desa | 999999 |
+| 36021 | anak di bawah umur | 999999 |
+| 36022 | anak dibuang tama tanduk | 999999 |
+| 36023 | anak didik | 999999 |
+| 36024 | anak didik masyarakat | 999999 |
+| 36025 | anak didik pemasyarakatan | 999999 |
+| 36026 | anak dipangku dilepaskan, beruk dalam rimba disusukan (disusui) | 999999 |
+| 36027 | anak emas | 999999 |
+| 36028 | anak embung | 999999 |
+| 36029 | anak gadis | 999999 |
+| 36030 | anak gahara | 999999 |
+| 36031 | anak gampang | 999999 |
+| 36032 | anak gandai | 999999 |
+| 36033 | anak gaul | 999999 |
+| 36034 | anak gawang | 999999 |
+| 36035 | anak gedongan | 999999 |
+| 36036 | anak geladak | 999999 |
+| 36037 | anak geligi | 999999 |
+| 36038 | anak gelombang | 999999 |
+| 36039 | anak genta | 999999 |
+| 36040 | anak ginjal | 999999 |
+| 36041 | anak gobek | 999999 |
+| 36042 | anak gugur | 999999 |
+| 36043 | anak halal | 999999 |
+| 36044 | anak haram | 999999 |
+| 36045 | anak harimau takkan menjadi anak kambing | 999999 |
+| 36046 | anak hekter | 999999 |
+| 36047 | anak ibu | 999999 |
+| 36048 | anak ideologis | 999999 |
+| 36049 | anak indang | 999999 |
+| 36050 | anak ingusan | 999999 |
+| 36051 | anak jadah | 999999 |
+| 36052 | anak jahit | 999999 |
+| 36053 | anak jalanan | 999999 |
+| 36054 | anak jantan | 999999 |
+| 36055 | anak jari | 999999 |
+| 36056 | anak jati | 999999 |
+| 36057 | anak jawi | 999999 |
+| 36058 | anak jentera | 999999 |
+| 36059 | anak joki | 999999 |
+| 36060 | anak judul | 999999 |
+| 36061 | anak kalimat | 999999 |
+| 36062 | anak kandung | 999999 |
+| 36063 | anak kantong | 999999 |
+| 36064 | anak kapal | 999999 |
+| 36065 | anak kati | 999999 |
+| 36066 | anak kecil | 999999 |
+| 36067 | anak kela | 999999 |
+| 36068 | anak kemarin sore | 999999 |
+| 36069 | anak kembar | 999999 |
+| 36070 | anak kemenakan | 999999 |
+| 36071 | anak kencing | 999999 |
+| 36072 | anak kepundan | 999999 |
+| 36073 | anak keti | 999999 |
+| 36074 | anak koin | 999999 |
+| 36075 | anak kolekte | 999999 |
+| 36076 | anak kolong | 999999 |
+| 36077 | anak komidi | 999999 |
+| 36078 | anak korban | 999999 |
+| 36079 | anak kos | 999999 |
+| 36080 | anak krakatau | 999999 |
+| 36081 | anak kuar | 999999 |
+| 36082 | anak kuat | 999999 |
+| 36083 | anak kukut | 999999 |
+| 36084 | anak kunci | 999999 |
+| 36085 | anak kunci jahat, peti durhaka | 999999 |
+| 36086 | anak ladang | 999999 |
+| 36087 | anak lahir hidup | 999999 |
+| 36088 | anak lahir mati | 999999 |
+| 36089 | anak lamam | 999999 |
+| 36090 | anak laroi | 999999 |
+| 36091 | anak laut | 999999 |
+| 36092 | anak lepeh | 999999 |
+| 36093 | anak lepen | 999999 |
+| 36094 | anak lidah | 999999 |
+| 36095 | anak limpa | 999999 |
+| 36096 | anak liplap | 999999 |
+| 36097 | anak logam | 999999 |
+| 36098 | anak lombong | 999999 |
+| 36099 | anak loteng | 999999 |
+| 36100 | anak luar nikah | 999999 |
+| 36101 | anak lumpang | 999999 |
+| 36102 | anak makole | 999999 |
+| 36103 | anak mama | 999999 |
+| 36104 | anak mamak | 999999 |
+| 36105 | anak mami | 999999 |
+| 36106 | anak mampu didik | 999999 |
+| 36107 | anak mampu latih | 999999 |
+| 36108 | anak mampu rawat | 999999 |
+| 36109 | anak manusia | 999999 |
+| 36110 | anak mas | 999999 |
+| 36111 | anak masih hidup | 999999 |
+| 36112 | anak mata | 999999 |
+| 36113 | anak meja | 999999 |
+| 36114 | anak merah | 999999 |
+| 36115 | anak muda | 999999 |
+| 36116 | anak murid | 999999 |
+| 36117 | anak nakal | 999999 |
+| 36118 | anak negara | 999999 |
+| 36119 | anak negeri | 999999 |
+| 36120 | anak ni surat | 999999 |
+| 36121 | anak nirpendamping | 999999 |
+| 36122 | anak obat | 999999 |
+| 36123 | anak orang | 999999 |
+| 36124 | anak orang, anak orang juga | 999999 |
+| 36125 | anak pacu | 999999 |
+| 36126 | anak panah | 999999 |
+| 36127 | anak panca | 999999 |
+| 36128 | anak pancingan | 999999 |
+| 36129 | anak pandak | 999999 |
+| 36130 | anak pangan | 999999 |
+| 36131 | anak panggung | 999999 |
+| 36132 | anak panjang | 999999 |
+| 36133 | anak papa | 999999 |
+| 36134 | anak patola | 999999 |
+| 36135 | anak payang | 999999 |
+| 36136 | anak pelaku tindak pidana | 999999 |
+| 36137 | anak pelor | 999999 |
+| 36138 | anak penak | 999999 |
+| 36139 | anak perahu | 999999 |
+| 36140 | anak perusahaan | 999999 |
+| 36141 | anak petak | 999999 |
+| 36142 | anak piara | 999999 |
+| 36143 | anak piatu | 999999 |
+| 36144 | anak pidana | 999999 |
+| 36145 | anak pinak | 999999 |
+| 36146 | anak pisang | 999999 |
+| 36147 | anak polah bapa kepradhah | 999999 |
+| 36148 | anak potong | 999999 |
+| 36149 | anak prasekolah | 999999 |
+| 36150 | anak pungut | 999999 |
+| 36151 | anak putih | 999999 |
+| 36152 | anak ragil | 999999 |
+| 36153 | anak rambut | 999999 |
+| 36154 | anak randai | 999999 |
+| 36155 | anak rantau | 999999 |
+| 36156 | anak rawa | 999999 |
+| 36157 | anak remaja | 999999 |
+| 36158 | anak rieli | 999999 |
+| 36159 | anak rimba | 999999 |
+| 36160 | anak rona | 999999 |
+| 36161 | anak ronggeng | 999999 |
+| 36162 | anak rumahan | 999999 |
+| 36163 | anak saksi | 999999 |
+| 36164 | anak saku | 999999 |
+| 36165 | anak sambung | 999999 |
+| 36166 | anak sanak | 999999 |
+| 36167 | anak sandiwara | 999999 |
+| 36168 | anak sangaji | 999999 |
+| 36169 | anak sapihan | 999999 |
+| 36170 | anak sasian | 999999 |
+| 36171 | anak saudara | 999999 |
+| 36172 | anak sebuh | 999999 |
+| 36173 | anak sekolah | 999999 |
+| 36174 | anak seluang | 999999 |
+| 36175 | anak semang | 999999 |
+| 36176 | anak semata wayang | 999999 |
+| 36177 | anak sendiri disayangi, anak tiri dibengkengi | 999999 |
+| 36178 | anak senja | 999999 |
+| 36179 | anak seorang penaka tidak | 999999 |
+| 36180 | anak seorang, menantu malim | 999999 |
+| 36181 | anak serune | 999999 |
+| 36182 | anak siak | 999999 |
+| 36183 | anak siksaan | 999999 |
+| 36184 | anak singkong | 999999 |
+| 36185 | anak sipil | 999999 |
+| 36186 | anak sukar | 999999 |
+| 36187 | anak sukerta | 999999 |
+| 36188 | anak sulung | 999999 |
+| 36189 | anak sumbang | 999999 |
+| 36190 | anak sundal | 999999 |
+| 36191 | anak sundutan | 999999 |
+| 36192 | anak sungai | 999999 |
+| 36193 | anak sunti | 999999 |
+| 36194 | anak susuan | 999999 |
+| 36195 | anak swasta | 999999 |
+| 36196 | anak taneh | 999999 |
+| 36197 | anak tangan | 999999 |
+| 36198 | anak tangga | 999999 |
+| 36199 | anak tanggung | 999999 |
+| 36200 | anak tanun | 999999 |
+| 36201 | anak tari | 999999 |
+| 36202 | anak taruhan | 999999 |
+| 36203 | anak tat | 999999 |
+| 36204 | anak tekak | 999999 |
+| 36205 | anak telantar | 999999 |
+| 36206 | anak tenun | 999999 |
+| 36207 | anak terlantar | 999999 |
+| 36208 | anak timbangan | 999999 |
+| 36209 | anak tiri | 999999 |
+| 36210 | anak tolakan | 999999 |
+| 36211 | anak tonil | 999999 |
+| 36212 | anak torak | 999999 |
+| 36213 | anak tuna | 999999 |
+| 36214 | anak tunalaras | 999999 |
+| 36215 | anak tunggal | 999999 |
+| 36216 | anak uang | 999999 |
+| 36217 | anak usia dini | 999999 |
+| 36218 | anak  utek | 999999 |
+| 36219 | anak walida | 999999 |
+| 36220 | anak wayang | 999999 |
+| 36221 | anak wina | 999999 |
+| 36222 | anak yatim | 999999 |
+| 36223 | anak zadah | 999999 |
+| 36224 | anak-anak | 999999 |
+| 36225 | anak-anakan | 999999 |
+| 36226 | anak-anakan mentimun | 999999 |
+| 36227 | anak-anakan timun | 999999 |
+| 36228 | anak-beranak | 999999 |
+| 36229 | anakai | 999999 |
+| 36230 | anakalang | 999999 |
+| 36231 | anakan aktif | 999999 |
+| 36232 | anakanda | 999999 |
+| 36233 | anakarung | 999999 |
+| 36234 | anakarung masala | 999999 |
+| 36235 | anakarung matasa | 999999 |
+| 36236 | anakarung matoa | 999999 |
+| 36237 | anakda | 999999 |
+| 36238 | anakia | 999999 |
+| 36239 | anakiling | 999999 |
+| 36240 | anakinetomer | 999999 |
+| 36241 | anaklisis | 999999 |
+| 36242 | anakni lagu | 999999 |
+| 36243 | anakoda | 999999 |
+| 36244 | anakoluton | 999999 |
+| 36245 | anakompo | 999999 |
+| 36246 | anakonda | 999999 |
+| 36247 | anakronim | 999999 |
+| 36248 | anakronisme | 999999 |
+| 36249 | anakronistis | 999999 |
+| 36250 | anakrus | 999999 |
+| 36251 | anaktomani | 999999 |
+| 36252 | anākulā ca kammantā | 999999 |
+| 36253 | anakusis | 999999 |
+| 36254 | anal seks | 999999 |
+| 36255 | analekta | 999999 |
+| 36256 | analema | 999999 |
+| 36257 | analeptik | 999999 |
+| 36258 | analeu | 999999 |
+| 36259 | analgesia | 999999 |
+| 36260 | analgesia terkontrol pasien | 999999 |
+| 36261 | analgesik | 999999 |
+| 36262 | analgesik antipiretik | 999999 |
+| 36263 | analgesik nonnarkotika | 999999 |
+| 36264 | analgesik oral | 999999 |
+| 36265 | analgesik topikal | 999999 |
+| 36266 | analgetik | 999999 |
+| 36267 | analik | 999999 |
+| 36268 | analis anggaran | 999999 |
+| 36269 | analis bisnis | 999999 |
+| 36270 | analis data | 999999 |
+| 36271 | analis data ilmiah | 999999 |
+| 36272 | analis ekonomi | 999999 |
+| 36273 | analis geofisika | 999999 |
+| 36274 | analis hukum | 999999 |
+| 36275 | analis intelijen | 999999 |
+| 36276 | analis kebakaran | 999999 |
+| 36277 | analis kebencanaan | 999999 |
+| 36278 | analis kebijakan | 999999 |
+| 36279 | analis kekayaan intelektual | 999999 |
+| 36280 | analis kepegawaian | 999999 |
+| 36281 | analis kesehatan | 999999 |
+| 36282 | analis ketahanan pangan | 999999 |
+| 36283 | analis keuangan | 999999 |
+| 36284 | analis kredit | 999999 |
+| 36285 | analis laboratorium | 999999 |
+| 36286 | analis legislatif | 999999 |
+| 36287 | analis meteorologi dan klimatologi | 999999 |
+| 36288 | analis pajak | 999999 |
+| 36289 | analis pangkalan data | 999999 |
+| 36290 | analis pasar | 999999 |
+| 36291 | analis perbendaharaan negara | 999999 |
+| 36292 | analis perdagangan | 999999 |
+| 36293 | analis politik | 999999 |
+| 36294 | analis prasarana dan sarana pertanian | 999999 |
+| 36295 | analis riset | 999999 |
+| 36296 | analis sekuritas | 999999 |
+| 36297 | analis sistem komputer | 999999 |
+| 36298 | analis transaksi keuangan | 999999 |
+| 36299 | analisa yuridis | 999999 |
+| 36300 | analisis afinitas | 999999 |
+| 36301 | analisis aktivasi neutron | 999999 |
+| 36302 | analisis alir tik | 999999 |
+| 36303 | analisis arang | 999999 |
+| 36304 | analisis awam | 999999 |
+| 36305 | analisis ayak | 999999 |
+| 36306 | analisis bahasa | 999999 |
+| 36307 | analisis bahaya | 999999 |
+| 36308 | analisis basis | 999999 |
+| 36309 | analisis beban kerja | 999999 |
+| 36310 | analisis berorientasi objek | 999999 |
+| 36311 | analisis biaya-keuntungan | 999999 |
+| 36312 | analisis bibliometrik | 999999 |
+| 36313 | analisis buta | 999999 |
+| 36314 | analisis butir | 999999 |
+| 36315 | analisis cakupan | 999999 |
+| 36316 | analisis cuaca | 999999 |
+| 36317 | analisis dampak lingkungan | 999999 |
+| 36318 | analisis data | 999999 |
+| 36319 | analisis data raya | 999999 |
+| 36320 | analisis deduktif | 999999 |
+| 36321 | analisis deskriptif | 999999 |
+| 36322 | analisis diatom | 999999 |
+| 36323 | analisis distribusi | 999999 |
+| 36324 | analisis drama | 999999 |
+| 36325 | analisis ekologi | 999999 |
+| 36326 | analisis endapan | 999999 |
+| 36327 | analisis faktor | 999999 |
+| 36328 | analisis fonemik | 999999 |
+| 36329 | analisis fonemis | 999999 |
+| 36330 | analisis foreks | 999999 |
+| 36331 | analisis fourier | 999999 |
+| 36332 | analisis fundamental | 999999 |
+| 36333 | analisis fungsional | 999999 |
+| 36334 | analisis gerombol | 999999 |
+| 36335 | analisis gradien | 999999 |
+| 36336 | analisis gravitasi | 999999 |
+| 36337 | analisis habitat | 999999 |
+| 36338 | analisis impas | 999999 |
+| 36339 | analisis impedans bioelektrik | 999999 |
+| 36340 | analisis induktif | 999999 |
+| 36341 | analisis interaktif | 999999 |
+| 36342 | analisis isentropik | 999999 |
+| 36343 | analisis isi | 999999 |
+| 36344 | analisis isotak | 999999 |
+| 36345 | analisis jabatan | 999999 |
+| 36346 | analisis jalur | 999999 |
+| 36347 | analisis kalorimetri | 999999 |
+| 36348 | analisis kebutuhan | 999999 |
+| 36349 | analisis kecenderungan | 999999 |
+| 36350 | analisis kedekatan | 999999 |
+| 36351 | analisis kekebalan | 999999 |
+| 36352 | analisis kelayakan | 999999 |
+| 36353 | analisis keramik | 999999 |
+| 36354 | analisis keruangan | 999999 |
+| 36355 | analisis kesilapan | 999999 |
+| 36356 | analisis keterkaitan | 999999 |
+| 36357 | analisis kewilayahan | 999999 |
+| 36358 | analisis kimia | 999999 |
+| 36359 | analisis kinerja | 999999 |
+| 36360 | analisis klasifikasi | 999999 |
+| 36361 | analisis kohort | 999999 |
+| 36362 | analisis kolorimetri | 999999 |
+| 36363 | analisis kombinatorial | 999999 |
+| 36364 | analisis komponen | 999999 |
+| 36365 | analisis komponen bunyi | 999999 |
+| 36366 | analisis komponen makna | 999999 |
+| 36367 | analisis komposisi tubuh | 999999 |
+| 36368 | analisis konflik | 999999 |
+| 36369 | analisis konstituen | 999999 |
+| 36370 | analisis kontrastif | 999999 |
+| 36371 | analisis korelasi | 999999 |
+| 36372 | analisis kovarians | 999999 |
+| 36373 | analisis kuadran | 999999 |
+| 36374 | analisis kualitas | 999999 |
+| 36375 | analisis kualitatif | 999999 |
+| 36376 | analisis kuantifikasi | 999999 |
+| 36377 | analisis kuantitatif | 999999 |
+| 36378 | analisis lambung | 999999 |
+| 36379 | analisis likuiditas | 999999 |
+| 36380 | analisis marginal | 999999 |
+| 36381 | analisis mekanis | 999999 |
+| 36382 | analisis mengenai dampak lingkungan | 999999 |
+| 36383 | analisis mikroskopik | 999999 |
+| 36384 | analisis mimpi | 999999 |
+| 36385 | analisis morfologi | 999999 |
+| 36386 | analisis multivariat | 999999 |
+| 36387 | analisis nilai | 999999 |
+| 36388 | analisis nisbah | 999999 |
+| 36389 | analisis objektif | 999999 |
+| 36390 | analisis organik | 999999 |
+| 36391 | analisis paralisis | 999999 |
+| 36392 | analisis pasar | 999999 |
+| 36393 | analisis pekerjaan | 999999 |
+| 36394 | analisis pendarfluor | 999999 |
+| 36395 | analisis pengaktifan neutron | 999999 |
+| 36396 | analisis penjualan | 999999 |
+| 36397 | analisis perbandingan | 999999 |
+| 36398 | analisis perilaku | 999999 |
+| 36399 | analisis perilaku terapan | 999999 |
+| 36400 | analisis persyaratan dan spesifikasi | 999999 |
+| 36401 | analisis pertandingan | 999999 |
+| 36402 | analisis petrografi | 999999 |
+| 36403 | analisis petrologi | 999999 |
+| 36404 | analisis prediktif | 999999 |
+| 36405 | analisis profitabilitas nasabah | 999999 |
+| 36406 | analisis proksimat | 999999 |
+| 36407 | analisis prosedural | 999999 |
+| 36408 | analisis rambut | 999999 |
+| 36409 | analisis rasio | 999999 |
+| 36410 | analisis regresi | 999999 |
+| 36411 | analisis risiko | 999999 |
+| 36412 | analisis segmental | 999999 |
+| 36413 | analisis semiotika | 999999 |
+| 36414 | analisis sensitivitas | 999999 |
+| 36415 | analisis sensoris | 999999 |
+| 36416 | analisis sentimen | 999999 |
+| 36417 | analisis sidik jari | 999999 |
+| 36418 | analisis sinoptik | 999999 |
+| 36419 | analisis sistem | 999999 |
+| 36420 | analisis sistem ti | 999999 |
+| 36421 | analisis skalping | 999999 |
+| 36422 | analisis soalan | 999999 |
+| 36423 | analisis spasial | 999999 |
+| 36424 | analisis spektrografi | 999999 |
+| 36425 | analisis spektroskopik | 999999 |
+| 36426 | analisis spektrum | 999999 |
+| 36427 | analisis statistik | 999999 |
+| 36428 | analisis struktur sosial | 999999 |
+| 36429 | analisis tabulasi | 999999 |
+| 36430 | analisis tekanan | 999999 |
+| 36431 | analisis tekanan suara | 999999 |
+| 36432 | analisis teknikal | 999999 |
+| 36433 | analisis tematik | 999999 |
+| 36434 | analisis terminologis | 999999 |
+| 36435 | analisis termogravimetri | 999999 |
+| 36436 | analisis terstruktur | 999999 |
+| 36437 | analisis transaksi | 999999 |
+| 36438 | analisis transaksional | 999999 |
+| 36439 | analisis transformasi | 999999 |
+| 36440 | analisis tren | 999999 |
+| 36441 | analisis uji | 999999 |
+| 36442 | analisis ultimat | 999999 |
+| 36443 | analisis univariat | 999999 |
+| 36444 | analisis untaian | 999999 |
+| 36445 | analisis usaha | 999999 |
+| 36446 | analisis validitas kesaksian | 999999 |
+| 36447 | analisis validitas pengakuan | 999999 |
+| 36448 | analisis varian | 999999 |
+| 36449 | analisis varians | 999999 |
+| 36450 | analisis volumetrik | 999999 |
+| 36451 | analisis wacana | 999999 |
+| 36452 | analisis wacana kritis | 999999 |
+| 36453 | analit | 999999 |
+| 36454 | analitika | 999999 |
+| 36455 | analitisitas | 999999 |
+| 36456 | analobar | 999999 |
+| 36457 | analog elektrik | 999999 |
+| 36458 | analog langsung | 999999 |
+| 36459 | analog nukleosida | 999999 |
+| 36460 | analogi deklaratif | 999999 |
+| 36461 | analogi etnografi | 999999 |
+| 36462 | analogi historis | 999999 |
+| 36463 | analogi induktif | 999999 |
+| 36464 | analogi simbolik | 999999 |
+| 36465 | analogi suku kata | 999999 |
+| 36466 | analogus | 999999 |
+| 36467 | analsit | 999999 |
+| 36468 | anama | 999999 |
+| 36469 | anambolo | 999999 |
+| 36470 | anamel | 999999 |
+| 36471 | anami | 999999 |
+| 36472 | anamnesa | 999999 |
+| 36473 | anamnesis | 999999 |
+| 36474 | anamohane | 999999 |
+| 36475 | anamoks | 999999 |
+| 36476 | anamolepo | 999999 |
+| 36477 | anamorfisme | 999999 |
+| 36478 | anamorfosis | 999999 |
+| 36479 | anan | 999999 |
+| 36480 | anan alik | 999999 |
+| 36481 | anana | 999999 |
+| 36482 | anandua | 999999 |
+| 36483 | anandua hala | 999999 |
+| 36484 | anandua hamu | 999999 |
+| 36485 | anang-anang | 999999 |
+| 36486 | anangkasi | 999999 |
+| 36487 | anangkela | 999999 |
+| 36488 | anangkele | 999999 |
+| 36489 | anangkolaki | 999999 |
+| 36490 | anango | 999999 |
+| 36491 | anani | 999999 |
+| 36492 | ananim | 999999 |
+| 36493 | anano | 999999 |
+| 36494 | anansala | 999999 |
+| 36495 | anantasana | 999999 |
+| 36496 | anantok | 999999 |
+| 36497 | anantua | 999999 |
+| 36498 | anapanasati | 999999 |
+| 36499 | anapaso | 999999 |
+| 36500 | anaperenggan | 999999 |
+| 36501 | anapes | 999999 |
+| 36502 | anaplasia | 999999 |
+| 36503 | anaplasmosis | 999999 |
+| 36504 | anapopi | 999999 |
+| 36505 | anaptiksis | 999999 |
+| 36506 | anaraga | 999999 |
+| 36507 | anaria | 999999 |
+| 36508 | anarki sindikalisme | 999999 |
+| 36509 | anarkisme | 999999 |
+| 36510 | anarkistis | 999999 |
+| 36511 | anarko- | 999999 |
+| 36512 | anarkokapitalis | 999999 |
+| 36513 | anarkokapitalisme | 999999 |
+| 36514 | anarkopunk | 999999 |
+| 36515 | anarkosindikalis | 999999 |
+| 36516 | anarkosindikalisme | 999999 |
+| 36517 | anartria | 999999 |
+| 36518 | anaruo | 999999 |
+| 36519 | anasaki | 999999 |
+| 36520 | anasi | 999999 |
+| 36521 | anasional | 999999 |
+| 36522 | anasir | 999999 |
+| 36523 | anasomea | 999999 |
+| 36524 | anastesi | 999999 |
+| 36525 | anastesi topikal | 999999 |
+| 36526 | anastesialogi | 999999 |
+| 36527 | anastilosis | 999999 |
+| 36528 | anastomosis | 999999 |
+| 36529 | anastrof | 999999 |
+| 36530 | anastrofe | 999999 |
+| 36531 | anat | 999999 |
+| 36532 | anataksis | 999999 |
+| 36533 | anatase | 999999 |
+| 36534 | anateksis | 999999 |
+| 36535 | anatema | 999999 |
+| 36536 | anatidaefobia | 999999 |
+| 36537 | anatolia | 999999 |
+| 36538 | anatomi deskriptif | 999999 |
+| 36539 | anatomi makroskopis | 999999 |
+| 36540 | anatomi mikroskopis | 999999 |
+| 36541 | anatomi patologis | 999999 |
+| 36542 | anatomi perbandingan | 999999 |
+| 36543 | anatomi regional | 999999 |
+| 36544 | anatomi teater | 999999 |
+| 36545 | anatomis | 999999 |
+| 36546 | anatrop | 999999 |
+| 36547 | anau | 999999 |
+| 36548 | anavajjāni kammāni | 999999 |
+| 36549 | anaweli | 999999 |
+| 36550 | anawengi | 999999 |
+| 36551 | anaye | 999999 |
+| 36552 | anayeye | 999999 |
+| 36553 | anbia | 999999 |
+| 36554 | anbk | 999999 |
+| 36555 | anca | 999999 |
+| 36556 | ancah | 999999 |
+| 36557 | ancai | 999999 |
+| 36558 | ancak | 999999 |
+| 36559 | ancak agung | 999999 |
+| 36560 | ancak giring | 999999 |
+| 36561 | ancak panggung | 999999 |
+| 36562 | ancak saji | 999999 |
+| 36563 | ancak tetap | 999999 |
+| 36564 | ancak-ancak | 999999 |
+| 36565 | ancak-ancak alis | 999999 |
+| 36566 | ancal | 999999 |
+| 36567 | ancala | 999999 |
+| 36568 | ancam-mengancam | 999999 |
+| 36569 | ancaman bencana | 999999 |
+| 36570 | ancaman berlapis | 999999 |
+| 36571 | ancaman bersenjata | 999999 |
+| 36572 | ancaman faktual | 999999 |
+| 36573 | ancaman hukuman | 999999 |
+| 36574 | ancaman keamanan | 999999 |
+| 36575 | ancaman kekerasan | 999999 |
+| 36576 | ancaman kepunahan | 999999 |
+| 36577 | ancaman koersif | 999999 |
+| 36578 | ancaman kurungan | 999999 |
+| 36579 | ancaman militer | 999999 |
+| 36580 | ancaman nontradisional | 999999 |
+| 36581 | ancaman pembunuhan | 999999 |
+| 36582 | ancaman pidana | 999999 |
+| 36583 | ancaman realistik | 999999 |
+| 36584 | ancaman serius | 999999 |
+| 36585 | ancaman siber | 999999 |
+| 36586 | ancaman simbolik | 999999 |
+| 36587 | ancaman terorisme | 999999 |
+| 36588 | ancaman tradisional | 999999 |
+| 36589 | ancampae | 999999 |
+| 36590 | ancan | 999999 |
+| 36591 | ancang | 999999 |
+| 36592 | ancang ekstrinsik | 999999 |
+| 36593 | ancang intrinsik | 999999 |
+| 36594 | ancang-ancang | 999999 |
+| 36595 | ancangan | 999999 |
+| 36596 | ancangan molekuler | 999999 |
+| 36597 | ancangan rasional | 999999 |
+| 36598 | ancap | 999999 |
+| 36599 | ancap-ancapan | 999999 |
+| 36600 | ancar | 999999 |
+| 36601 | ancar-ancar | 999999 |
+| 36602 | ancarina | 999999 |
+| 36603 | ancau | 999999 |
+| 36604 | ance | 999999 |
+| 36605 | ancek | 999999 |
+| 36606 | ancemon | 999999 |
+| 36607 | ancen | 999999 |
+| 36608 | anceng | 999999 |
+| 36609 | ancer | 999999 |
+| 36610 | ancien régime | 999999 |
+| 36611 | ancik-ancik | 999999 |
+| 36612 | ancik-ancik ing pucuking eri | 999999 |
+| 36613 | ancin | 999999 |
+| 36614 | ancing | 999999 |
+| 36615 | anco | 999999 |
+| 36616 | ancoa | 999999 |
+| 36617 | ancog | 999999 |
+| 36618 | ancok | 999999 |
+| 36619 | ancok-ancok | 999999 |
+| 36620 | ancrub | 999999 |
+| 36621 | ancruk | 999999 |
+| 36622 | ancuan | 999999 |
+| 36623 | ancuk | 999999 |
+| 36624 | ancul | 999999 |
+| 36625 | ancumcum | 999999 |
+| 36626 | ancur | 999999 |
+| 36627 | ancur padas | 999999 |
+| 36628 | ancut | 999999 |
+| 36629 | and. | 999999 |
+| 36630 | anda mara | 999999 |
+| 36631 | anda-andaho | 999999 |
+| 36632 | andadi | 999999 |
+| 36633 | andah | 999999 |
+| 36634 | andai kata | 999999 |
+| 36635 | andai-andai | 999999 |
+| 36636 | andaian | 999999 |
+| 36637 | andaikata | 999999 |
+| 36638 | andaipun | 999999 |
+| 36639 | andak | 999999 |
+| 36640 | andaka | 999999 |
+| 36641 | andakon | 999999 |
+| 36642 | andala | 999999 |
+| 36643 | andalalin | 999999 |
+| 36644 | andalehet | 999999 |
+| 36645 | andaliman | 999999 |
+| 36646 | andalusit | 999999 |
+| 36647 | andam | 999999 |
+| 36648 | andam karam | 999999 |
+| 36649 | andam surai | 999999 |
+| 36650 | andaman | 999999 |
+| 36651 | andan | 999999 |
+| 36652 | andan-andan | 999999 |
+| 36653 | andang | 999999 |
+| 36654 | andang-andang | 999999 |
+| 36655 | andangan | 999999 |
+| 36656 | andante | 999999 |
+| 36657 | andantino | 999999 |
+| 36658 | andap | 999999 |
+| 36659 | andap asor | 999999 |
+| 36660 | andap gizi | 999999 |
+| 36661 | andap mutu | 999999 |
+| 36662 | andap nilai | 999999 |
+| 36663 | andap sadar | 999999 |
+| 36664 | andap taksir | 999999 |
+| 36665 | andapita | 999999 |
+| 36666 | andar | 999999 |
+| 36667 | andara | 999999 |
+| 36668 | andaran | 999999 |
+| 36669 | andarane | 999999 |
+| 36670 | andarane mapur | 999999 |
+| 36671 | andaru | 999999 |
+| 36672 | andas | 999999 |
+| 36673 | andata | 999999 |
+| 36674 | ande | 999999 |
+| 36675 | ande-ande lumut | 999999 |
+| 36676 | andeg | 999999 |
+| 36677 | andegan | 999999 |
+| 36678 | andege | 999999 |
+| 36679 | andegleng | 999999 |
+| 36680 | andek | 999999 |
+| 36681 | andel-andel | 999999 |
+| 36682 | andem | 999999 |
+| 36683 | andeman | 999999 |
+| 36684 | andeng-andeng | 999999 |
+| 36685 | andengan | 999999 |
+| 36686 | ander | 999999 |
+| 36687 | anderak | 999999 |
+| 36688 | anderik | 999999 |
+| 36689 | anderpati | 999999 |
+| 36690 | andes | 999999 |
+| 36691 | andesit basaltik | 999999 |
+| 36692 | andesit porfiri | 999999 |
+| 36693 | andesitis | 999999 |
+| 36694 | andewi | 999999 |
+| 36695 | andhandhang elak | 999999 |
+| 36696 | andhap asor | 999999 |
+| 36697 | andiek | 999999 |
+| 36698 | andikara | 999999 |
+| 36699 | andiko | 999999 |
+| 36700 | andikpas | 999999 |
+| 36701 | andilau | 999999 |
+| 36702 | andin | 999999 |
+| 36703 | andina | 999999 |
+| 36704 | andinga | 999999 |
+| 36705 | andingingi | 999999 |
+| 36706 | andir | 999999 |
+| 36707 | andisol | 999999 |
+| 36708 | ando-ando | 999999 |
+| 36709 | andoi | 999999 |
+| 36710 | andok | 999999 |
+| 36711 | andolaki | 999999 |
+| 36712 | andon | 999999 |
+| 36713 | andor baliang | 999999 |
+| 36714 | andoran | 999999 |
+| 36715 | andorra | 999999 |
+| 36716 | andorra la vella | 999999 |
+| 36717 | andos torang | 999999 |
+| 36718 | andosol | 999999 |
+| 36719 | andradit | 999999 |
+| 36720 | andragogi | 999999 |
+| 36721 | andras | 999999 |
+| 36722 | andrawina | 999999 |
+| 36723 | andresium | 999999 |
+| 36724 | androfili | 999999 |
+| 36725 | androfilia | 999999 |
+| 36726 | androfobia | 999999 |
+| 36727 | androgen | 999999 |
+| 36728 | androgenesis | 999999 |
+| 36729 | androgenetik | 999999 |
+| 36730 | androgenik | 999999 |
+| 36731 | androgenisasi | 999999 |
+| 36732 | androgini | 999999 |
+| 36733 | androginofor | 999999 |
+| 36734 | androginus | 999999 |
+| 36735 | androgonidia | 999999 |
+| 36736 | androgonium | 999999 |
+| 36737 | andrografolid | 999999 |
+| 36738 | androk | 999999 |
+| 36739 | androlog | 999999 |
+| 36740 | andrologi | 999999 |
+| 36741 | andromedid | 999999 |
+| 36742 | andromedotoksin | 999999 |
+| 36743 | andromimetofilia | 999999 |
+| 36744 | andropause | 999999 |
+| 36745 | androseksual | 999999 |
+| 36746 | androsentrisme | 999999 |
+| 36747 | androsit | 999999 |
+| 36748 | androsom | 999999 |
+| 36749 | androstenedion | 999999 |
+| 36750 | androsteron | 999999 |
+| 36751 | andu | 999999 |
+| 36752 | anduan | 999999 |
+| 36753 | anduh | 999999 |
+| 36754 | anduhan | 999999 |
+| 36755 | anduhen | 999999 |
+| 36756 | andui | 999999 |
+| 36757 | anduk | 999999 |
+| 36758 | andukan | 999999 |
+| 36759 | andukou | 999999 |
+| 36760 | andum pamilih | 999999 |
+| 36761 | andun | 999999 |
+| 36762 | andunakde | 999999 |
+| 36763 | anduncai | 999999 |
+| 36764 | andung | 999999 |
+| 36765 | andungan | 999999 |
+| 36766 | andur | 999999 |
+| 36767 | andurabian | 999999 |
+| 36768 | andusan | 999999 |
+| 36769 | ane ue | 999999 |
+| 36770 | ane-ane | 999999 |
+| 36771 | anean | 999999 |
+| 36772 | aneh bin ajaib | 999999 |
+| 36773 | aneh tapi nyata | 999999 |
+| 36774 | aneh-aneh | 999999 |
+| 36775 | anehe | 999999 |
+| 36776 | anei | 999999 |
+| 36777 | anek | 999999 |
+| 36778 | aneka bahasa | 999999 |
+| 36779 | aneka jenis | 999999 |
+| 36780 | aneka pertunjukan | 999999 |
+| 36781 | aneka ragam | 999999 |
+| 36782 | aneka ria | 999999 |
+| 36783 | aneka rupa | 999999 |
+| 36784 | aneka segi | 999999 |
+| 36785 | aneka warna | 999999 |
+| 36786 | anekan | 999999 |
+| 36787 | anekdotal | 999999 |
+| 36788 | anekne | 999999 |
+| 36789 | anekoik | 999999 |
+| 36790 | aneks | 999999 |
+| 36791 | aneksasi | 999999 |
+| 36792 | aneksasi ilegal | 999999 |
+| 36793 | aneksi | 999999 |
+| 36794 | aneksi ablatif | 999999 |
+| 36795 | aneksi final | 999999 |
+| 36796 | aneksi instrumental | 999999 |
+| 36797 | aneksi komparatif | 999999 |
+| 36798 | aneksi kualitatif | 999999 |
+| 36799 | aneksi lokatif | 999999 |
+| 36800 | aneksi partitif | 999999 |
+| 36801 | anem | 999999 |
+| 36802 | anembrionik | 999999 |
+| 36803 | anemer | 999999 |
+| 36804 | anemia aplastik | 999999 |
+| 36805 | anemia defisiensi | 999999 |
+| 36806 | anemia defisiensi besi | 999999 |
+| 36807 | anemia gizi | 999999 |
+| 36808 | anemia gravis | 999999 |
+| 36809 | anemia hemolitik | 999999 |
+| 36810 | anemia hemolitik kongenital | 999999 |
+| 36811 | anemia hipoplastik | 999999 |
+| 36812 | anemia kronis | 999999 |
+| 36813 | anemia makrositik hiperkrom | 999999 |
+| 36814 | anemia megaloblastik | 999999 |
+| 36815 | anemia mikrositik | 999999 |
+| 36816 | anemia mikrositik normokromik | 999999 |
+| 36817 | anemia pernisiosa | 999999 |
+| 36818 | anemia pernisius | 999999 |
+| 36819 | anemia sel sabit | 999999 |
+| 36820 | anemia susu | 999999 |
+| 36821 | anemia tersembunyi | 999999 |
+| 36822 | anemofili | 999999 |
+| 36823 | anemofobia | 999999 |
+| 36824 | anemogami | 999999 |
+| 36825 | anemograf | 999999 |
+| 36826 | anemogram | 999999 |
+| 36827 | anemoia | 999999 |
+| 36828 | anemoklinometer | 999999 |
+| 36829 | anemokori | 999999 |
+| 36830 | anemometer | 999999 |
+| 36831 | anemometer byram | 999999 |
+| 36832 | anemometer cawan | 999999 |
+| 36833 | anemometer rekaan | 999999 |
+| 36834 | anemometer sentuh | 999999 |
+| 36835 | anemometer tangan | 999999 |
+| 36836 | anemon | 999999 |
+| 36837 | anemon laut | 999999 |
+| 36838 | anemotaksis | 999999 |
+| 36839 | anemotrofi | 999999 |
+| 36840 | aneng | 999999 |
+| 36841 | anenoy | 999999 |
+| 36842 | anensefali | 999999 |
+| 36843 | anensefalus | 999999 |
+| 36844 | anenukeng | 999999 |
+| 36845 | anepiluwah | 999999 |
+| 36846 | anepungake (ngumpulake) balung apisah | 999999 |
+| 36847 | anergi | 999999 |
+| 36848 | aneroid | 999999 |
+| 36849 | anes | 999999 |
+| 36850 | anestesia | 999999 |
+| 36851 | anestesia emosional | 999999 |
+| 36852 | anestesia epidural | 999999 |
+| 36853 | anestesia inhalasi | 999999 |
+| 36854 | anestesia intravena | 999999 |
+| 36855 | anestesia lokal | 999999 |
+| 36856 | anestesia regional | 999999 |
+| 36857 | anestesia rektal | 999999 |
+| 36858 | anestesia spinal | 999999 |
+| 36859 | anestesia topikal | 999999 |
+| 36860 | anestesia umum | 999999 |
+| 36861 | anestesian | 999999 |
+| 36862 | anestesiolog | 999999 |
+| 36863 | anestesiologi | 999999 |
+| 36864 | anestetik | 999999 |
+| 36865 | anestetik lokal | 999999 |
+| 36866 | anestetik topikal | 999999 |
+| 36867 | anestetis | 999999 |
+| 36868 | anestrus | 999999 |
+| 36869 | anetol | 999999 |
+| 36870 | aneuk jamee | 999999 |
+| 36871 | aneuk pe | 999999 |
+| 36872 | aneuk wek | 999999 |
+| 36873 | aneuploid | 999999 |
+| 36874 | aneura | 999999 |
+| 36875 | aneurina | 999999 |
+| 36876 | aneurisme | 999999 |
+| 36877 | aneurisme charcot-bouchard | 999999 |
+| 36878 | aneurisme otak | 999999 |
+| 36879 | aneurisme serebral | 999999 |
+| 36880 | aneusentrik | 999999 |
+| 36881 | aneusomatik | 999999 |
+| 36882 | anev | 999999 |
+| 36883 | anevlap | 999999 |
+| 36884 | anewi | 999999 |
+| 36885 | anfakah | 999999 |
+| 36886 | anfal | 999999 |
+| 36887 | anfas | 999999 |
+| 36888 | anfo | 999999 |
+| 36889 | angad | 999999 |
+| 36890 | angah | 999999 |
+| 36891 | angai | 999999 |
+| 36892 | angair | 999999 |
+| 36893 | angalai | 999999 |
+| 36894 | angalaki | 999999 |
+| 36895 | angan lalu, paham bertumbuk | 999999 |
+| 36896 | angan lalu, paham tertumbuk | 999999 |
+| 36897 | angan-angan | 999999 |
+| 36898 | angan-angan menerawang langit | 999999 |
+| 36899 | angan-angan mengikat tubuh | 999999 |
+| 36900 | angane | 999999 |
+| 36901 | anganggo | 999999 |
+| 36902 | angaru | 999999 |
+| 36903 | angas | 999999 |
+| 36904 | angat | 999999 |
+| 36905 | angatereng | 999999 |
+| 36906 | angau | 999999 |
+| 36907 | angayubagya | 999999 |
+| 36908 | angciu | 999999 |
+| 36909 | angdam | 999999 |
+| 36910 | angdes | 999999 |
+| 36911 | angedus | 999999 |
+| 36912 | angel uperip | 999999 |
+| 36913 | angelologi | 999999 |
+| 36914 | angelonia | 999999 |
+| 36915 | angemba | 999999 |
+| 36916 | angen | 999999 |
+| 36917 | angen-angen | 999999 |
+| 36918 | angenan | 999999 |
+| 36919 | angengea | 999999 |
+| 36920 | angep | 999999 |
+| 36921 | angesara | 999999 |
+| 36922 | anget | 999999 |
+| 36923 | anget-anget tahi ayam | 999999 |
+| 36924 | anggaduh | 999999 |
+| 36925 | anggai | 999999 |
+| 36926 | anggak | 999999 |
+| 36927 | anggal | 999999 |
+| 36928 | anggama | 999999 |
+| 36929 | anggan | 999999 |
+| 36930 | anggana | 999999 |
+| 36931 | anggana sekar | 999999 |
+| 36932 | anggang-anggang | 999999 |
+| 36933 | anggapi | 999999 |
+| 36934 | anggar kursi roda | 999999 |
+| 36935 | anggar-anggar | 999999 |
+| 36936 | anggara ni begu | 999999 |
+| 36937 | anggara ni holom | 999999 |
+| 36938 | anggara sapulu | 999999 |
+| 36939 | anggarakasih | 999999 |
+| 36940 | anggaran aktual | 999999 |
+| 36941 | anggaran belanja | 999999 |
+| 36942 | anggaran belanja berimbang | 999999 |
+| 36943 | anggaran belanja tambahan | 999999 |
+| 36944 | anggaran berbasis kinerja | 999999 |
+| 36945 | anggaran berimbang | 999999 |
+| 36946 | anggaran dasar | 999999 |
+| 36947 | anggaran defisit | 999999 |
+| 36948 | anggaran fleksibel | 999999 |
+| 36949 | anggaran induk | 999999 |
+| 36950 | anggaran kas | 999999 |
+| 36951 | anggaran keluarga | 999999 |
+| 36952 | anggaran modal | 999999 |
+| 36953 | anggaran operasi | 999999 |
+| 36954 | anggaran pemerintah | 999999 |
+| 36955 | anggaran pendapatan | 999999 |
+| 36956 | anggaran pendapatan dan belanja daerah | 999999 |
+| 36957 | anggaran pendapatan dan belanja negara | 999999 |
+| 36958 | anggaran pengadaan | 999999 |
+| 36959 | anggaran peruntukan | 999999 |
+| 36960 | anggaran prioritas | 999999 |
+| 36961 | anggaran program | 999999 |
+| 36962 | anggaran rumah tangga | 999999 |
+| 36963 | anggaran sulapan | 999999 |
+| 36964 | anggaran tahun berjalan | 999999 |
+| 36965 | anggaran tetap | 999999 |
+| 36966 | anggaran variabel | 999999 |
+| 36967 | anggarusu | 999999 |
+| 36968 | anggas | 999999 |
+| 36969 | anggasan | 999999 |
+| 36970 | anggau | 999999 |
+| 36971 | angge-angge | 999999 |
+| 36972 | anggehken | 999999 |
+| 36973 | anggek | 999999 |
+| 36974 | anggel | 999999 |
+| 36975 | anggel-anggel | 999999 |
+| 36976 | angger | 999999 |
+| 36977 | angger-angger | 999999 |
+| 36978 | anggerka | 999999 |
+| 36979 | anggil | 999999 |
+| 36980 | anggir | 999999 |
+| 36981 | anggis | 999999 |
+| 36982 | anggit | 999999 |
+| 36983 | anggit kilong | 999999 |
+| 36984 | anggitan | 999999 |
+| 36985 | angglap | 999999 |
+| 36986 | angglong | 999999 |
+| 36987 | anggo | 999999 |
+| 36988 | anggol | 999999 |
+| 36989 | anggon-anggon | 999999 |
+| 36990 | anggong | 999999 |
+| 36991 | anggorokasih | 999999 |
+| 36992 | anggota asli | 999999 |
+| 36993 | anggota biasa | 999999 |
+| 36994 | anggota delegasi | 999999 |
+| 36995 | anggota gerak | 999999 |
+| 36996 | anggota honorer | 999999 |
+| 36997 | anggota kalimat | 999999 |
+| 36998 | anggota kehormatan | 999999 |
+| 36999 | anggota kliring berjangka | 999999 |
+| 37000 | anggota penderma | 999999 |
+| 37001 | anggota penerimaan | 999999 |
+| 37002 | anggota pengurus | 999999 |
+| 37003 | anggota rumah tangga | 999999 |
+| 37004 | anggota sindikasi | 999999 |
+| 37005 | anggota tentara | 999999 |
+| 37006 | anggota tersiar | 999999 |
+| 37007 | anggrang | 999999 |
+| 37008 | anggrek akar | 999999 |
+| 37009 | anggrek amoebofit | 999999 |
+| 37010 | anggrek bambu | 999999 |
+| 37011 | anggrek bulan | 999999 |
+| 37012 | anggrek bulan bintang | 999999 |
+| 37013 | anggrek buntut tikus | 999999 |
+| 37014 | anggrek gurun | 999999 |
+| 37015 | anggrek hantu | 999999 |
+| 37016 | anggrek hartinah | 999999 |
+| 37017 | anggrek hibrida | 999999 |
+| 37018 | anggrek hitam | 999999 |
+| 37019 | anggrek jingga | 999999 |
+| 37020 | anggrek kalajengking | 999999 |
+| 37021 | anggrek kantung kolopaking | 999999 |
+| 37022 | anggrek kasut pita | 999999 |
+| 37023 | anggrek kebutan | 999999 |
+| 37024 | anggrek ki aksara | 999999 |
+| 37025 | anggrek larat | 999999 |
+| 37026 | anggrek lilin | 999999 |
+| 37027 | anggrek macan | 999999 |
+| 37028 | anggrek merpati | 999999 |
+| 37029 | anggrek moi | 999999 |
+| 37030 | anggrek monyet | 999999 |
+| 37031 | anggrek pandan | 999999 |
+| 37032 | anggrek selop | 999999 |
+| 37033 | anggrek sendok | 999999 |
+| 37034 | anggrek serat | 999999 |
+| 37035 | anggrek stroberi | 999999 |
+| 37036 | anggrek stuberi | 999999 |
+| 37037 | anggrek tebu | 999999 |
+| 37038 | anggrek vanda | 999999 |
+| 37039 | anggrekwan | 999999 |
+| 37040 | anggrok | 999999 |
+| 37041 | anggu | 999999 |
+| 37042 | anggugat kala | 999999 |
+| 37043 | angguh | 999999 |
+| 37044 | angguk bukan, geleng iya | 999999 |
+| 37045 | angguk enggan, geleng mau, unjuk tidak diberikan | 999999 |
+| 37046 | angguk-angguk balam | 999999 |
+| 37047 | angguk-angguk kukuran, tapi kepala habis juga olehnya | 999999 |
+| 37048 | anggukan | 999999 |
+| 37049 | anggul | 999999 |
+| 37050 | angguna | 999999 |
+| 37051 | anggung | 999999 |
+| 37052 | anggung gaya | 999999 |
+| 37053 | anggungan | 999999 |
+| 37054 | anggup-anggip | 999999 |
+| 37055 | anggup-anggip bagai rumput di tengah jalan | 999999 |
+| 37056 | anggur beranak | 999999 |
+| 37057 | anggur fortifikasi | 999999 |
+| 37058 | anggur hias | 999999 |
+| 37059 | anggur kering | 999999 |
+| 37060 | anggur laut | 999999 |
+| 37061 | anggur merah | 999999 |
+| 37062 | anggur merah kering | 999999 |
+| 37063 | anggur ninel | 999999 |
+| 37064 | anggur obat | 999999 |
+| 37065 | anggur papua | 999999 |
+| 37066 | anggur port | 999999 |
+| 37067 | anggur putih | 999999 |
+| 37068 | anggur putih kering | 999999 |
+| 37069 | anggur salak | 999999 |
+| 37070 | anggur-angguran | 999999 |
+| 37071 | angguran | 999999 |
+| 37072 | anggurik | 999999 |
+| 37073 | anggus | 999999 |
+| 37074 | anggut | 999999 |
+| 37075 | anghengar | 999999 |
+| 37076 | anghun | 999999 |
+| 37077 | angi | 999999 |
+| 37078 | angidat | 999999 |
+| 37079 | angidu | 999999 |
+| 37080 | angik | 999999 |
+| 37081 | angin ahmar | 999999 |
+| 37082 | angin alobar | 999999 |
+| 37083 | angin anabatik | 999999 |
+| 37084 | angin antisiklon | 999999 |
+| 37085 | angin antitriptik | 999999 |
+| 37086 | angin atas | 999999 |
+| 37087 | angin badai | 999999 |
+| 37088 | angin bahorok | 999999 |
+| 37089 | angin bajak | 999999 |
+| 37090 | angin barat | 999999 |
+| 37091 | angin barat khatulistiwa | 999999 |
+| 37092 | angin barat laut | 999999 |
+| 37093 | angin barat utama | 999999 |
+| 37094 | angin bawah geostrofik | 999999 |
+| 37095 | angin bawah gradien | 999999 |
+| 37096 | angin bekurung | 999999 |
+| 37097 | angin belapai | 999999 |
+| 37098 | angin beralih | 999999 |
+| 37099 | angin berg | 999999 |
+| 37100 | angin berputar (bersiru ombak bersabung) | 999999 |
+| 37101 | angin berputar, ombak bersabung | 999999 |
+| 37102 | angin bersiru | 999999 |
+| 37103 | angin bersiru kami tahu | 999999 |
+| 37104 | angin besar | 999999 |
+| 37105 | angin bintang | 999999 |
+| 37106 | angin bora | 999999 |
+| 37107 | angin brubu | 999999 |
+| 37108 | angin buritan | 999999 |
+| 37109 | angin buritan ekuivalen | 999999 |
+| 37110 | angin darat | 999999 |
+| 37111 | angin daya topan | 999999 |
+| 37112 | angin dominan | 999999 |
+| 37113 | angin duduk | 999999 |
+| 37114 | angin ekor duyung | 999999 |
+| 37115 | angin fon | 999999 |
+| 37116 | angin gending | 999999 |
+| 37117 | angin geostrofik | 999999 |
+| 37118 | angin gila | 999999 |
+| 37119 | angin gletser | 999999 |
+| 37120 | angin gradien | 999999 |
+| 37121 | angin gunung | 999999 |
+| 37122 | angin gunung-gunungan | 999999 |
+| 37123 | angin haluan | 999999 |
+| 37124 | angin haluan ekuivalen | 999999 |
+| 37125 | angin hulu timur | 999999 |
+| 37126 | angin indera bayu | 999999 |
+| 37127 | angin ionosferik | 999999 |
+| 37128 | angin jahat | 999999 |
+| 37129 | angin jatuh | 999999 |
+| 37130 | angin katabatik | 999999 |
+| 37131 | angin kelambu menunggal | 999999 |
+| 37132 | angin kelambu sebelah | 999999 |
+| 37133 | angin kematian | 999999 |
+| 37134 | angin kencang | 999999 |
+| 37135 | angin kepala | 999999 |
+| 37136 | angin kumbang | 999999 |
+| 37137 | angin lalu | 999999 |
+| 37138 | angin langkisau | 999999 |
+| 37139 | angin laut | 999999 |
+| 37140 | angin lawan | 999999 |
+| 37141 | angin lawina | 999999 |
+| 37142 | angin lembah | 999999 |
+| 37143 | angin limbubu | 999999 |
+| 37144 | angin lokal | 999999 |
+| 37145 | angin malam | 999999 |
+| 37146 | angin matahari | 999999 |
+| 37147 | angin mati | 999999 |
+| 37148 | angin membakat | 999999 |
+| 37149 | angin membujur ekuivalen | 999999 |
+| 37150 | angin menebing | 999999 |
+| 37151 | angin menganan | 999999 |
+| 37152 | angin mengiri | 999999 |
+| 37153 | angin menumbuk kurung | 999999 |
+| 37154 | angin mistral | 999999 |
+| 37155 | angin monsun | 999999 |
+| 37156 | angin monsun barat | 999999 |
+| 37157 | angin musim | 999999 |
+| 37158 | angin muson | 999999 |
+| 37159 | angin muson barat | 999999 |
+| 37160 | angin muson timur | 999999 |
+| 37161 | angin nyata | 999999 |
+| 37162 | angin orografik | 999999 |
+| 37163 | angin paksa | 999999 |
+| 37164 | angin palsu | 999999 |
+| 37165 | angin pancaroba | 999999 |
+| 37166 | angin pasang naik | 999999 |
+| 37167 | angin pasang turun | 999999 |
+| 37168 | angin pasang-surut | 999999 |
+| 37169 | angin pasat | 999999 |
+| 37170 | angin pasat tenggara | 999999 |
+| 37171 | angin pasat timur laut | 999999 |
+| 37172 | angin pengarak pagi | 999999 |
+| 37173 | angin peniba | 999999 |
+| 37174 | angin permukaan | 999999 |
+| 37175 | angin perubahan | 999999 |
+| 37176 | angin pilin | 999999 |
+| 37177 | angin pusar | 999999 |
+| 37178 | angin puting beliung | 999999 |
+| 37179 | angin puyuh | 999999 |
+| 37180 | angin resultan | 999999 |
+| 37181 | angin ribut | 999999 |
+| 37182 | angin ribut lemah | 999999 |
+| 37183 | angin sakal | 999999 |
+| 37184 | angin salah | 999999 |
+| 37185 | angin sangat kencang | 999999 |
+| 37186 | angin sapu-sapu | 999999 |
+| 37187 | angin sedang | 999999 |
+| 37188 | angin segar | 999999 |
+| 37189 | angin sejajar | 999999 |
+| 37190 | angin selatan | 999999 |
+| 37191 | angin semu | 999999 |
+| 37192 | angin sendalu | 999999 |
+| 37193 | angin sepoi kuat | 999999 |
+| 37194 | angin sepoi lemah | 999999 |
+| 37195 | angin sepoi sedang | 999999 |
+| 37196 | angin sepoi segar | 999999 |
+| 37197 | angin sepoi-sepoi | 999999 |
+| 37198 | angin si sapai-sapai | 999999 |
+| 37199 | angin siklostrofik | 999999 |
+| 37200 | angin silang | 999999 |
+| 37201 | angin silem ing warih | 999999 |
+| 37202 | angin sorong buritan | 999999 |
+| 37203 | angin supergeostrofik | 999999 |
+| 37204 | angin supergradien | 999999 |
+| 37205 | angin surga | 999999 |
+| 37206 | angin surya | 999999 |
+| 37207 | angin susulan | 999999 |
+| 37208 | angin tak dapat ditangkap, asap tak dapat digenggam | 999999 |
+| 37209 | angin takal | 999999 |
+| 37210 | angin takgeostrofik | 999999 |
+| 37211 | angin tekor | 999999 |
+| 37212 | angin temberang buritan (haluan) | 999999 |
+| 37213 | angin temporal | 999999 |
+| 37214 | angin tenang | 999999 |
+| 37215 | angin tenggara | 999999 |
+| 37216 | angin tenggara mandi | 999999 |
+| 37217 | angin termal | 999999 |
+| 37218 | angin tikus | 999999 |
+| 37219 | angin timba ruang | 999999 |
+| 37220 | angin timur | 999999 |
+| 37221 | angin timur laut | 999999 |
+| 37222 | angin timuran | 999999 |
+| 37223 | angin timuran ekuatorial | 999999 |
+| 37224 | angin timuran subtropis | 999999 |
+| 37225 | angin timuran tropis | 999999 |
+| 37226 | angin topan | 999999 |
+| 37227 | angin tukus | 999999 |
+| 37228 | angin tumbuk kurung | 999999 |
+| 37229 | angin turutan | 999999 |
+| 37230 | angin umum | 999999 |
+| 37231 | angin utama | 999999 |
+| 37232 | angin utara | 999999 |
+| 37233 | angin yahum | 999999 |
+| 37234 | angin-angin | 999999 |
+| 37235 | angin-anginan | 999999 |
+| 37236 | angina | 999999 |
+| 37237 | angina mikrovaskular | 999999 |
+| 37238 | angina pektoris | 999999 |
+| 37239 | angina refrakter | 999999 |
+| 37240 | angina vasospastik | 999999 |
+| 37241 | anginan | 999999 |
+| 37242 | anginofobia | 999999 |
+| 37243 | angiodisplasia | 999999 |
+| 37244 | angioedema | 999999 |
+| 37245 | angiofibroma | 999999 |
+| 37246 | angiogenesis | 999999 |
+| 37247 | angiografi | 999999 |
+| 37248 | angiografi koroner | 999999 |
+| 37249 | angiografi serebral | 999999 |
+| 37250 | angiolipoma | 999999 |
+| 37251 | angiologi | 999999 |
+| 37252 | angiopati | 999999 |
+| 37253 | angiopatologi | 999999 |
+| 37254 | angioplasti | 999999 |
+| 37255 | angioplasti balon | 999999 |
+| 37256 | angioplasti koroner | 999999 |
+| 37257 | angiosarkoma | 999999 |
+| 37258 | angiosperma | 999999 |
+| 37259 | angiotensin | 999999 |
+| 37260 | angiotensin i | 999999 |
+| 37261 | angiotensin ii | 999999 |
+| 37262 | angiotensinogen | 999999 |
+| 37263 | angirang | 999999 |
+| 37264 | angit | 999999 |
+| 37265 | angka aborsi | 999999 |
+| 37266 | angka absolut | 999999 |
+| 37267 | angka akhir | 999999 |
+| 37268 | angka anterior | 999999 |
+| 37269 | angka arab | 999999 |
+| 37270 | angka babak | 999999 |
+| 37271 | angka barion | 999999 |
+| 37272 | angka beban tanggungan | 999999 |
+| 37273 | angka bias | 999999 |
+| 37274 | angka biasa | 999999 |
+| 37275 | angka biner | 999999 |
+| 37276 | angka bulat | 999999 |
+| 37277 | angka dasar | 999999 |
+| 37278 | angka desimal | 999999 |
+| 37279 | angka dua | 999999 |
+| 37280 | angka fertilitas | 999999 |
+| 37281 | angka fertilitas kumulatif | 999999 |
+| 37282 | angka fertilitas perkawinan | 999999 |
+| 37283 | angka fertilitas total | 999999 |
+| 37284 | angka fertilitas umum | 999999 |
+| 37285 | angka final jumlah penduduk | 999999 |
+| 37286 | angka ganjil | 999999 |
+| 37287 | angka gasal | 999999 |
+| 37288 | angka genap | 999999 |
+| 37289 | angka halaman | 999999 |
+| 37290 | angka haploid | 999999 |
+| 37291 | angka harapan hidup | 999999 |
+| 37292 | angka hindu-arab | 999999 |
+| 37293 | angka impor | 999999 |
+| 37294 | angka indeks | 999999 |
+| 37295 | angka kebuntingan | 999999 |
+| 37296 | angka kecelakaan | 999999 |
+| 37297 | angka kecermatan | 999999 |
+| 37298 | angka kecukupan gizi | 999999 |
+| 37299 | angka kelahiran | 999999 |
+| 37300 | angka kelahiran intrinsik | 999999 |
+| 37301 | angka kelahiran jadah | 999999 |
+| 37302 | angka kelahiran kasar | 999999 |
+| 37303 | angka kelahiran menurut paritas | 999999 |
+| 37304 | angka kelahiran menurut umur | 999999 |
+| 37305 | angka kelahiran sah | 999999 |
+| 37306 | angka kelahiran umum | 999999 |
+| 37307 | angka kelahiran wanita yang belum menikah | 999999 |
+| 37308 | angka kematian | 999999 |
+| 37309 | angka kematian anak | 999999 |
+| 37310 | angka kematian anak balita | 999999 |
+| 37311 | angka kematian anak-anak | 999999 |
+| 37312 | angka kematian bayi | 999999 |
+| 37313 | angka kematian ibu | 999999 |
+| 37314 | angka kematian kasar | 999999 |
+| 37315 | angka kematian kasus | 999999 |
+| 37316 | angka kematian menurut umur | 999999 |
+| 37317 | angka kematian neonatal | 999999 |
+| 37318 | angka kematian pascaneonatal | 999999 |
+| 37319 | angka kematian perinatal | 999999 |
+| 37320 | angka kemiskinan | 999999 |
+| 37321 | angka kesembuhan | 999999 |
+| 37322 | angka kesuburan total | 999999 |
+| 37323 | angka kesuburan umum | 999999 |
+| 37324 | angka kredit | 999999 |
+| 37325 | angka kredit kumulatif | 999999 |
+| 37326 | angka kriminalitas | 999999 |
+| 37327 | angka kuman | 999999 |
+| 37328 | angka kunjungan | 999999 |
+| 37329 | angka meja | 999999 |
+| 37330 | angka melek huruf | 999999 |
+| 37331 | angka migrasi | 999999 |
+| 37332 | angka migrasi bruto | 999999 |
+| 37333 | angka migrasi keluar | 999999 |
+| 37334 | angka migrasi masuk | 999999 |
+| 37335 | angka migrasi neto | 999999 |
+| 37336 | angka morbiditas | 999999 |
+| 37337 | angka oktana | 999999 |
+| 37338 | angka partisipasi sekolah | 999999 |
+| 37339 | angka pasti | 999999 |
+| 37340 | angka pecahan | 999999 |
+| 37341 | angka pengangguran | 999999 |
+| 37342 | angka pengangguran terbuka | 999999 |
+| 37343 | angka pengganda pendapatan | 999999 |
+| 37344 | angka penjualan | 999999 |
+| 37345 | angka penuh | 999999 |
+| 37346 | angka perceraian | 999999 |
+| 37347 | angka perkawinan menurut umur | 999999 |
+| 37348 | angka pernikahan kasar | 999999 |
+| 37349 | angka pernikahan ulang | 999999 |
+| 37350 | angka prevalensi | 999999 |
+| 37351 | angka prevalensi kehamilan | 999999 |
+| 37352 | angka psikologis | 999999 |
+| 37353 | angka referensi makanan | 999999 |
+| 37354 | angka reli | 999999 |
+| 37355 | angka reproduksi | 999999 |
+| 37356 | angka reproduksi bersih | 999999 |
+| 37357 | angka reproduksi bruto | 999999 |
+| 37358 | angka reproduksi kotor | 999999 |
+| 37359 | angka reproduksi neto | 999999 |
+| 37360 | angka romawi | 999999 |
+| 37361 | angka sama | 999999 |
+| 37362 | angka set | 999999 |
+| 37363 | angka setana | 999999 |
+| 37364 | angka sial | 999999 |
+| 37365 | angka spesifik usia | 999999 |
+| 37366 | angka tanding | 999999 |
+| 37367 | angka terakhir | 999999 |
+| 37368 | angka untung | 999999 |
+| 37369 | angka urbanisasi | 999999 |
+| 37370 | angka urut | 999999 |
+| 37371 | angka utuh | 999999 |
+| 37372 | angka-angka | 999999 |
+| 37373 | angka-angka bersusun | 999999 |
+| 37374 | angkai | 999999 |
+| 37375 | angkak | 999999 |
+| 37376 | angkal-angkal | 999999 |
+| 37377 | angkan | 999999 |
+| 37378 | angkan-angkanan | 999999 |
+| 37379 | angkap | 999999 |
+| 37380 | angkar | 999999 |
+| 37381 | angkara murka | 999999 |
+| 37382 | angkaribung | 999999 |
+| 37383 | angkasa lepas | 999999 |
+| 37384 | angkasa luar | 999999 |
+| 37385 | angkasa niaga | 999999 |
+| 37386 | angkasa raya | 999999 |
+| 37387 | angkasawan | 999999 |
+| 37388 | angkasawati | 999999 |
+| 37389 | angkat batang, keluar cacing gelang-gelang | 999999 |
+| 37390 | angkat beban | 999999 |
+| 37391 | angkat berat | 999999 |
+| 37392 | angkat besi | 999999 |
+| 37393 | angkat bicara | 999999 |
+| 37394 | angkat ekor | 999999 |
+| 37395 | angkat hati | 999999 |
+| 37396 | angkat kaki | 999999 |
+| 37397 | angkat kepala | 999999 |
+| 37398 | angkat koper | 999999 |
+| 37399 | angkat mata | 999999 |
+| 37400 | angkat meja | 999999 |
+| 37401 | angkat nilai | 999999 |
+| 37402 | angkat tangan | 999999 |
+| 37403 | angkat telepon | 999999 |
+| 37404 | angkat telor | 999999 |
+| 37405 | angkat topi | 999999 |
+| 37406 | angkatan babe gue | 999999 |
+| 37407 | angkatan balai pustaka | 999999 |
+| 37408 | angkatan baru | 999999 |
+| 37409 | angkatan bersenjata | 999999 |
+| 37410 | angkatan darat | 999999 |
+| 37411 | angkatan empat puluh lima | 999999 |
+| 37412 | angkatan enam puluh enam | 999999 |
+| 37413 | angkatan kelima | 999999 |
+| 37414 | angkatan kerja | 999999 |
+| 37415 | angkatan laut | 999999 |
+| 37416 | angkatan muda | 999999 |
+| 37417 | angkatan negara | 999999 |
+| 37418 | angkatan penerus | 999999 |
+| 37419 | angkatan perang | 999999 |
+| 37420 | angkatan pujangga baru | 999999 |
+| 37421 | angkatan pujangga lama | 999999 |
+| 37422 | angkatan siber | 999999 |
+| 37423 | angkatan udara | 999999 |
+| 37424 | angkatid | 999999 |
+| 37425 | angkei | 999999 |
+| 37426 | angkek | 999999 |
+| 37427 | angkel | 999999 |
+| 37428 | angkel-angkelen | 999999 |
+| 37429 | angkeng | 999999 |
+| 37430 | angkeup | 999999 |
+| 37431 | angki | 999999 |
+| 37432 | angkih | 999999 |
+| 37433 | angkim | 999999 |
+| 37434 | angkin | 999999 |
+| 37435 | angking | 999999 |
+| 37436 | angkit | 999999 |
+| 37437 | angklek | 999999 |
+| 37438 | angklung banyuwangi | 999999 |
+| 37439 | angklung buhun | 999999 |
+| 37440 | angklung buncis | 999999 |
+| 37441 | angklung bungko | 999999 |
+| 37442 | angklung caruk | 999999 |
+| 37443 | angklung gubrak | 999999 |
+| 37444 | angklung kanekes | 999999 |
+| 37445 | angklung lanang | 999999 |
+| 37446 | angklung paglak | 999999 |
+| 37447 | angklung reog | 999999 |
+| 37448 | angklung sered | 999999 |
+| 37449 | angklung tetek | 999999 |
+| 37450 | angklung wadon | 999999 |
+| 37451 | angko | 999999 |
+| 37452 | angkoi | 999999 |
+| 37453 | angkol-angkol | 999999 |
+| 37454 | angkola-mandailing | 999999 |
+| 37455 | angkon muakhi | 999999 |
+| 37456 | angkong | 999999 |
+| 37457 | angkop | 999999 |
+| 37458 | angkrek | 999999 |
+| 37459 | angkring | 999999 |
+| 37460 | angkrok | 999999 |
+| 37461 | angkruk | 999999 |
+| 37462 | angku | 999999 |
+| 37463 | angkub | 999999 |
+| 37464 | angkudes | 999999 |
+| 37465 | angkuh terbawa, tampan tinggal | 999999 |
+| 37466 | angkuk | 999999 |
+| 37467 | angkul-angkul | 999999 |
+| 37468 | angkup | 999999 |
+| 37469 | angkup-angkup | 999999 |
+| 37470 | angkur | 999999 |
+| 37471 | angkus | 999999 |
+| 37472 | angkusa | 999999 |
+| 37473 | angkut-angkut | 999999 |
+| 37474 | angkutan kota | 999999 |
+| 37475 | angkutan laut | 999999 |
+| 37476 | angkutan lebaran | 999999 |
+| 37477 | angkutan massal | 999999 |
+| 37478 | angkutan pengumpul | 999999 |
+| 37479 | angkutan penumpang | 999999 |
+| 37480 | angkutan penyeberangan | 999999 |
+| 37481 | angkutan perkotaan | 999999 |
+| 37482 | angkutan setempat | 999999 |
+| 37483 | angkutan sungai, danau, dan penyeberangan | 999999 |
+| 37484 | angkutan udara | 999999 |
+| 37485 | angkutan udara bukan niaga | 999999 |
+| 37486 | angkutan udara niaga | 999999 |
+| 37487 | angkutan udara perintis | 999999 |
+| 37488 | angkutan umum | 999999 |
+| 37489 | angkutan utama | 999999 |
+| 37490 | angla | 999999 |
+| 37491 | anglah | 999999 |
+| 37492 | anglamil | 999999 |
+| 37493 | anglap | 999999 |
+| 37494 | anglar | 999999 |
+| 37495 | angleb | 999999 |
+| 37496 | anglek | 999999 |
+| 37497 | angleng | 999999 |
+| 37498 | angler | 999999 |
+| 37499 | anglesit | 999999 |
+| 37500 | angling darma | 999999 |
+| 37501 | anglisisme | 999999 |
+| 37502 | anglo | 999999 |
+| 37503 | anglo listrik | 999999 |
+| 37504 | anglo-amerika | 999999 |
+| 37505 | anglo-sakson | 999999 |
+| 37506 | anglofilia | 999999 |
+| 37507 | anglofobia | 999999 |
+| 37508 | anglofon | 999999 |
+| 37509 | anglomania | 999999 |
+| 37510 | anglong | 999999 |
+| 37511 | anglot | 999999 |
+| 37512 | anglung | 999999 |
+| 37513 | angmil | 999999 |
+| 37514 | angngenga | 999999 |
+| 37515 | angngiori | 999999 |
+| 37516 | ango | 999999 |
+| 37517 | angombang | 999999 |
+| 37518 | angon | 999999 |
+| 37519 | angon angin | 999999 |
+| 37520 | angon iriban | 999999 |
+| 37521 | angon mangsa | 999999 |
+| 37522 | angon swara | 999999 |
+| 37523 | angon ulat ngumbar tangan | 999999 |
+| 37524 | angonan | 999999 |
+| 37525 | angop | 999999 |
+| 37526 | angora | 999999 |
+| 37527 | angot | 999999 |
+| 37528 | angot-angotan | 999999 |
+| 37529 | angpao | 999999 |
+| 37530 | angpau | 999999 |
+| 37531 | angperbekud | 999999 |
+| 37532 | angrat | 999999 |
+| 37533 | angratmil | 999999 |
+| 37534 | angrem | 999999 |
+| 37535 | angrofobia | 999999 |
+| 37536 | angron akung | 999999 |
+| 37537 | angsa batu | 999999 |
+| 37538 | angsa bulu sikep | 999999 |
+| 37539 | angsa dua | 999999 |
+| 37540 | angsa laut | 999999 |
+| 37541 | angsa murai | 999999 |
+| 37542 | angsa poleng | 999999 |
+| 37543 | angsa sabulu-bulu | 999999 |
+| 37544 | angsana | 999999 |
+| 37545 | angsang | 999999 |
+| 37546 | angsar | 999999 |
+| 37547 | angsel | 999999 |
+| 37548 | angsio | 999999 |
+| 37549 | angsle | 999999 |
+| 37550 | angso duo | 999999 |
+| 37551 | angsog | 999999 |
+| 37552 | angsoka | 999999 |
+| 37553 | angson | 999999 |
+| 37554 | angsongar | 999999 |
+| 37555 | angsop | 999999 |
+| 37556 | angstrom | 999999 |
+| 37557 | angsu | 999999 |
+| 37558 | angsulan | 999999 |
+| 37559 | angsung | 999999 |
+| 37560 | angsur jelas | 999999 |
+| 37561 | angsur lesap | 999999 |
+| 37562 | angsuran taktercatat | 999999 |
+| 37563 | angsuran tetap | 999999 |
+| 37564 | angu | 999999 |
+| 37565 | angud | 999999 |
+| 37566 | angudalai | 999999 |
+| 37567 | angudimos | 999999 |
+| 37568 | anguik | 999999 |
+| 37569 | angula | 999999 |
+| 37570 | angulus | 999999 |
+| 37571 | angur | 999999 |
+| 37572 | angut | 999999 |
+| 37573 | angwain | 999999 |
+| 37574 | anhedonia | 999999 |
+| 37575 | anhedral | 999999 |
+| 37576 | anhidraemia | 999999 |
+| 37577 | anhidrase | 999999 |
+| 37578 | anhidrat | 999999 |
+| 37579 | anhidrida | 999999 |
+| 37580 | anhidrida asam | 999999 |
+| 37581 | anhidrit | 999999 |
+| 37582 | anhidrobiosis | 999999 |
+| 37583 | anhidrosis | 999999 |
+| 37584 | anhidrovitamin a | 999999 |
+| 37585 | ani afuta | 999999 |
+| 37586 | ani-ani | 999999 |
+| 37587 | anian | 999999 |
+| 37588 | anibenu | 999999 |
+| 37589 | anido | 999999 |
+| 37590 | anih | 999999 |
+| 37591 | anihilasi | 999999 |
+| 37592 | anik | 999999 |
+| 37593 | anikonis | 999999 |
+| 37594 | anikonisme | 999999 |
+| 37595 | anil | 999999 |
+| 37596 | anileridina | 999999 |
+| 37597 | anililagnia | 999999 |
+| 37598 | anilin | 999999 |
+| 37599 | anilina | 999999 |
+| 37600 | anilingus | 999999 |
+| 37601 | animalia | 999999 |
+| 37602 | animalium | 999999 |
+| 37603 | animanbon | 999999 |
+| 37604 | animanga | 999999 |
+| 37605 | animasi abstrak | 999999 |
+| 37606 | animasi aksi hidup | 999999 |
+| 37607 | animasi gerak henti | 999999 |
+| 37608 | animasi lempung | 999999 |
+| 37609 | animasi naturalistik | 999999 |
+| 37610 | animasi pendek | 999999 |
+| 37611 | animasi peran hidup | 999999 |
+| 37612 | animasi terpotong | 999999 |
+| 37613 | animater | 999999 |
+| 37614 | animatik | 999999 |
+| 37615 | animatisme | 999999 |
+| 37616 | animato | 999999 |
+| 37617 | animatronik | 999999 |
+| 37618 | animin | 999999 |
+| 37619 | animis | 999999 |
+| 37620 | animisme | 999999 |
+| 37621 | animisme piaget | 999999 |
+| 37622 | animisme tahap praoperasional | 999999 |
+| 37623 | animistik | 999999 |
+| 37624 | animistis | 999999 |
+| 37625 | animporeng | 999999 |
+| 37626 | animus furandi | 999999 |
+| 37627 | aning | 999999 |
+| 37628 | aning-aning | 999999 |
+| 37629 | aningi | 999999 |
+| 37630 | aningo | 999999 |
+| 37631 | anion | 999999 |
+| 37632 | anion polihalida | 999999 |
+| 37633 | anionik | 999999 |
+| 37634 | anirat | 999999 |
+| 37635 | aniridia | 999999 |
+| 37636 | anis kembang | 999999 |
+| 37637 | anis merah | 999999 |
+| 37638 | anisakiasis | 999999 |
+| 37639 | anisakis | 999999 |
+| 37640 | anisaldehida | 999999 |
+| 37641 | aniseikonia | 999999 |
+| 37642 | anisodaktil | 999999 |
+| 37643 | anisofili | 999999 |
+| 37644 | anisogamet | 999999 |
+| 37645 | anisogami | 999999 |
+| 37646 | anisokoria | 999999 |
+| 37647 | anisola | 999999 |
+| 37648 | anisometropia | 999999 |
+| 37649 | anisoploid | 999999 |
+| 37650 | anisositosis | 999999 |
+| 37651 | anisospora | 999999 |
+| 37652 | anisotropi | 999999 |
+| 37653 | anisotropik | 999999 |
+| 37654 | anit | 999999 |
+| 37655 | anitan | 999999 |
+| 37656 | anitya | 999999 |
+| 37657 | aniwui | 999999 |
+| 37658 | anja | 999999 |
+| 37659 | anja-anja | 999999 |
+| 37660 | anjab | 999999 |
+| 37661 | anjagakake endhoge si blorok | 999999 |
+| 37662 | anjak | 999999 |
+| 37663 | anjak piutang | 999999 |
+| 37664 | anjakan | 999999 |
+| 37665 | anjal | 999999 |
+| 37666 | anjali karaniyo | 999999 |
+| 37667 | anjalimudra | 999999 |
+| 37668 | anjan | 999999 |
+| 37669 | anjang | 999999 |
+| 37670 | anjang-anjang | 999999 |
+| 37671 | anjangkarya | 999999 |
+| 37672 | anjangsana | 999999 |
+| 37673 | anjangsono | 999999 |
+| 37674 | anjani | 999999 |
+| 37675 | anjap | 999999 |
+| 37676 | anjar | 999999 |
+| 37677 | anjarung | 999999 |
+| 37678 | anjat | 999999 |
+| 37679 | anjeng | 999999 |
+| 37680 | anjer | 999999 |
+| 37681 | anjet | 999999 |
+| 37682 | anjik | 999999 |
+| 37683 | anjiman | 999999 |
+| 37684 | anjing air | 999999 |
+| 37685 | anjing ajak | 999999 |
+| 37686 | anjing arau | 999999 |
+| 37687 | anjing belang | 999999 |
+| 37688 | anjing bolonyes | 999999 |
+| 37689 | anjing diberi makan nasi bilakan kenyang | 999999 |
+| 37690 | anjing ditepuk, menjungkit ekor | 999999 |
+| 37691 | anjing galak, babi berani | 999999 |
+| 37692 | anjing geladak | 999999 |
+| 37693 | anjing gembala | 999999 |
+| 37694 | anjing gila | 999999 |
+| 37695 | anjing hutan | 999999 |
+| 37696 | anjing itu meski dirantai dng rantai emas sekalipun, niscaya berulang-ulang juga ia ke tempat najis | 999999 |
+| 37697 | anjing kampung | 999999 |
+| 37698 | anjing komondor | 999999 |
+| 37699 | anjing laut | 999999 |
+| 37700 | anjing liar | 999999 |
+| 37701 | anjing menggonggong, kafilah berlalu | 999999 |
+| 37702 | anjing mengulangi bangkai | 999999 |
+| 37703 | anjing menyalak di ekor (pantat) gajah | 999999 |
+| 37704 | anjing menyalak di ekor gajah | 999999 |
+| 37705 | anjing menyalak tiada menggigit | 999999 |
+| 37706 | anjing pelacak | 999999 |
+| 37707 | anjing pemburu | 999999 |
+| 37708 | anjing penyelamat | 999999 |
+| 37709 | anjing piaraan | 999999 |
+| 37710 | anjing sabun | 999999 |
+| 37711 | anjing tanah | 999999 |
+| 37712 | anjing trah | 999999 |
+| 37713 | anjing walau dirantai emas pergi juga ke tempat najis | 999999 |
+| 37714 | anjing-anjing | 999999 |
+| 37715 | anjleucleu | 999999 |
+| 37716 | anjlokan | 999999 |
+| 37717 | anjok | 999999 |
+| 37718 | anjol | 999999 |
+| 37719 | anjong | 999999 |
+| 37720 | anjong jahe | 999999 |
+| 37721 | anjoran | 999999 |
+| 37722 | anjoro dupa | 999999 |
+| 37723 | anjoro seno | 999999 |
+| 37724 | anjrah | 999999 |
+| 37725 | anjrek | 999999 |
+| 37726 | anju | 999999 |
+| 37727 | anjuk | 999999 |
+| 37728 | anjul | 999999 |
+| 37729 | anjun | 999999 |
+| 37730 | anjung | 999999 |
+| 37731 | anjung perahu | 999999 |
+| 37732 | anjung peranginan | 999999 |
+| 37733 | anjung surung | 999999 |
+| 37734 | anjung-anjung | 999999 |
+| 37735 | anjung-anjungan | 999999 |
+| 37736 | anjungan cerdas | 999999 |
+| 37737 | anjungan lepas pantai | 999999 |
+| 37738 | anjungan mengintai | 999999 |
+| 37739 | anjungan tunai mandiri | 999999 |
+| 37740 | anjur | 999999 |
+| 37741 | anjur surut bak bertanam | 999999 |
+| 37742 | anjuran perjalanan | 999999 |
+| 37743 | ankanan | 999999 |
+| 37744 | anker | 999999 |
+| 37745 | ankerit | 999999 |
+| 37746 | ankiloglosia | 999999 |
+| 37747 | ankilosaurus | 999999 |
+| 37748 | ankilosis | 999999 |
+| 37749 | ankilosis gigi | 999999 |
+| 37750 | ankilostomiasis | 999999 |
+| 37751 | ankol | 999999 |
+| 37752 | ankova | 999999 |
+| 37753 | ankraofobia | 999999 |
+| 37754 | ankum | 999999 |
+| 37755 | ankunil fun | 999999 |
+| 37756 | anle basaf | 999999 |
+| 37757 | anle olaola | 999999 |
+| 37758 | anlen matin | 999999 |
+| 37759 | anmitsu | 999999 |
+| 37760 | anmur | 999999 |
+| 37761 | annelida | 999999 |
+| 37762 | anno | 999999 |
+| 37763 | anno domini | 999999 |
+| 37764 | annus horribilis | 999999 |
+| 37765 | ano rawi | 999999 |
+| 37766 | ano siup | 999999 |
+| 37767 | ano siyep | 999999 |
+| 37768 | anoa | 999999 |
+| 37769 | anoa dataran | 999999 |
+| 37770 | anoa gunung | 999999 |
+| 37771 | anoda | 999999 |
+| 37772 | anoda titanium | 999999 |
+| 37773 | anode | 999999 |
+| 37774 | anode berputar | 999999 |
+| 37775 | anodik | 999999 |
+| 37776 | anodin | 999999 |
+| 37777 | anodisasi | 999999 |
+| 37778 | anodonsia | 999999 |
+| 37779 | anodontia | 999999 |
+| 37780 | anofeles | 999999 |
+| 37781 | anoftalmia | 999999 |
+| 37782 | anoftalmus | 999999 |
+| 37783 | anogenital | 999999 |
+| 37784 | anoi | 999999 |
+| 37785 | anoksemia | 999999 |
+| 37786 | anoksia | 999999 |
+| 37787 | anoksigenik | 999999 |
+| 37788 | anoksik | 999999 |
+| 37789 | anomala | 999999 |
+| 37790 | anomali air | 999999 |
+| 37791 | anomali cuaca | 999999 |
+| 37792 | anomali data | 999999 |
+| 37793 | anomali ebstein | 999999 |
+| 37794 | anomali gravitasi | 999999 |
+| 37795 | anomali iklim | 999999 |
+| 37796 | anomali ketinggian dinamik | 999999 |
+| 37797 | anomali magnetik | 999999 |
+| 37798 | anomali residual | 999999 |
+| 37799 | anomali satelit | 999999 |
+| 37800 | anoman | 999999 |
+| 37801 | anomer | 999999 |
+| 37802 | anomi | 999999 |
+| 37803 | anomia | 999999 |
+| 37804 | anomik | 999999 |
+| 37805 | anompong | 999999 |
+| 37806 | anomurin | 999999 |
+| 37807 | anon ningil | 999999 |
+| 37808 | anonak | 999999 |
+| 37809 | anonimisasi | 999999 |
+| 37810 | anonimitas | 999999 |
+| 37811 | anonol | 999999 |
+| 37812 | anopsia | 999999 |
+| 37813 | anoraga | 999999 |
+| 37814 | anorak | 999999 |
+| 37815 | anoreksia | 999999 |
+| 37816 | anoreksia atletika | 999999 |
+| 37817 | anoreksia keintiman | 999999 |
+| 37818 | anoreksia nervosa | 999999 |
+| 37819 | anoreksia seksual | 999999 |
+| 37820 | anorektal | 999999 |
+| 37821 | anorektik | 999999 |
+| 37822 | anorganis | 999999 |
+| 37823 | anorganisme | 999999 |
+| 37824 | anorgasmi | 999999 |
+| 37825 | anorgasmia | 999999 |
+| 37826 | anorgasmik | 999999 |
+| 37827 | anorgastik | 999999 |
+| 37828 | anorkisme | 999999 |
+| 37829 | anortit | 999999 |
+| 37830 | anortopsia | 999999 |
+| 37831 | anoskopi | 999999 |
+| 37832 | anosmia | 999999 |
+| 37833 | anosognosia | 999999 |
+| 37834 | anotang | 999999 |
+| 37835 | anotasi | 999999 |
+| 37836 | anotator | 999999 |
+| 37837 | anotermis | 999999 |
+| 37838 | anoto | 999999 |
+| 37839 | anova | 999999 |
+| 37840 | anovulasi | 999999 |
+| 37841 | anpan | 999999 |
+| 37842 | anpein | 999999 |
+| 37843 | anpothankam | 999999 |
+| 37844 | anpotmil | 999999 |
+| 37845 | anpotwil | 999999 |
+| 37846 | anrakang | 999999 |
+| 37847 | anrebue | 999999 |
+| 37848 | anri | 999999 |
+| 37849 | anrong | 999999 |
+| 37850 | anrong guru | 999999 |
+| 37851 | anrong tukak | 999999 |
+| 37852 | ansa | 999999 |
+| 37853 | ansag | 999999 |
+| 37854 | ansai | 999999 |
+| 37855 | ansambel | 999999 |
+| 37856 | ansar | 999999 |
+| 37857 | ansari | 999999 |
+| 37858 | anseriformes | 999999 |
+| 37859 | ansiding | 999999 |
+| 37860 | ansietas | 999999 |
+| 37861 | ansietas antisipatif | 999999 |
+| 37862 | ansietas kebiri | 999999 |
+| 37863 | ansietas pisah | 999999 |
+| 37864 | ansietas primal | 999999 |
+| 37865 | ansietas sosial | 999999 |
+| 37866 | ansietas tampilan | 999999 |
+| 37867 | ansik | 999999 |
+| 37868 | ansinu | 999999 |
+| 37869 | ansiolitik | 999999 |
+| 37870 | ansis | 999999 |
+| 37871 | ansori | 999999 |
+| 37872 | ansos | 999999 |
+| 37873 | anstil | 999999 |
+| 37874 | ansuan | 999999 |
+| 37875 | ansung | 999999 |
+| 37876 | ansus-papuma | 999999 |
+| 37877 | antabib | 999999 |
+| 37878 | antaboga | 999999 |
+| 37879 | antagonisme | 999999 |
+| 37880 | antagonisme sosial | 999999 |
+| 37881 | antagonistis | 999999 |
+| 37882 | antah berkumpul sama antah, beras bersama beras | 999999 |
+| 37883 | antah-berantah | 999999 |
+| 37884 | antai | 999999 |
+| 37885 | antak | 999999 |
+| 37886 | antaka | 999999 |
+| 37887 | antakesuma | 999999 |
+| 37888 | antal | 999999 |
+| 37889 | antaladan | 999999 |
+| 37890 | antalas | 999999 |
+| 37891 | antalkali | 999999 |
+| 37892 | antalok | 999999 |
+| 37893 | antamir | 999999 |
+| 37894 | antamu | 999999 |
+| 37895 | antan | 999999 |
+| 37896 | antan panjang | 999999 |
+| 37897 | antan patah, lesung hilang | 999999 |
+| 37898 | antan pendek | 999999 |
+| 37899 | antan-antan | 999999 |
+| 37900 | antanaklasis | 999999 |
+| 37901 | antanan | 999999 |
+| 37902 | antananarivo | 999999 |
+| 37903 | antang | 999999 |
+| 37904 | antang-antang | 999999 |
+| 37905 | antani | 999999 |
+| 37906 | antanik | 999999 |
+| 37907 | antap | 999999 |
+| 37908 | antar anjong | 999999 |
+| 37909 | antar belanja | 999999 |
+| 37910 | antar jemput | 999999 |
+| 37911 | antar pakeang | 999999 |
+| 37912 | antar pangulok | 999999 |
+| 37913 | antar pinang | 999999 |
+| 37914 | antar- | 999999 |
+| 37915 | antar-antar | 999999 |
+| 37916 | antar-mengantar | 999999 |
+| 37917 | antara lain | 999999 |
+| 37918 | antaraksi | 999999 |
+| 37919 | antaralinea | 999999 |
+| 37920 | antaran | 999999 |
+| 37921 | antaranggota | 999999 |
+| 37922 | antarangkatan | 999999 |
+| 37923 | antarbahasa | 999999 |
+| 37924 | antarbangsa | 999999 |
+| 37925 | antarbaris | 999999 |
+| 37926 | antarbenua | 999999 |
+| 37927 | antarbintang | 999999 |
+| 37928 | antarbudaya | 999999 |
+| 37929 | antardaerah | 999999 |
+| 37930 | antardesa | 999999 |
+| 37931 | antares | 999999 |
+| 37932 | antaretnik | 999999 |
+| 37933 | antaretnis | 999999 |
+| 37934 | antarfaksi | 999999 |
+| 37935 | antarfraksi | 999999 |
+| 37936 | antargalaksi | 999999 |
+| 37937 | antargereja | 999999 |
+| 37938 | antargolongan | 999999 |
+| 37939 | antari | 999999 |
+| 37940 | antariksawan | 999999 |
+| 37941 | antariksawati | 999999 |
+| 37942 | antarjemaah | 999999 |
+| 37943 | antarkalimat | 999999 |
+| 37944 | antarkampung | 999999 |
+| 37945 | antarkelompok | 999999 |
+| 37946 | antarkota | 999999 |
+| 37947 | antarktik | 999999 |
+| 37948 | antarktika | 999999 |
+| 37949 | antarlempeng | 999999 |
+| 37950 | antarlina | 999999 |
+| 37951 | antarlingkungan | 999999 |
+| 37952 | antarlini | 999999 |
+| 37953 | antarmahasiswa | 999999 |
+| 37954 | antarmanusia | 999999 |
+| 37955 | antarmaster | 999999 |
+| 37956 | antarmolekul | 999999 |
+| 37957 | antarmuka manipulasi langsung | 999999 |
+| 37958 | antarmuka manusia-mesin | 999999 |
+| 37959 | antarmuka pengguna | 999999 |
+| 37960 | antarmuka pengguna grafis | 999999 |
+| 37961 | antarmuka pengguna keahlian beragam | 999999 |
+| 37962 | antarmuka pengguna suara | 999999 |
+| 37963 | antarmuka sistem operasi portabel | 999999 |
+| 37964 | antarmuka teks | 999999 |
+| 37965 | antarmuka udara-laut | 999999 |
+| 37966 | antarnegara | 999999 |
+| 37967 | antarneuron | 999999 |
+| 37968 | antaroperator | 999999 |
+| 37969 | antarorganisasi | 999999 |
+| 37970 | antarorganisme | 999999 |
+| 37971 | antarormas | 999999 |
+| 37972 | antarparagraf | 999999 |
+| 37973 | antarparlemen | 999999 |
+| 37974 | antarparpol | 999999 |
+| 37975 | antarpelajar | 999999 |
+| 37976 | antarpemain | 999999 |
+| 37977 | antarpemerintah | 999999 |
+| 37978 | antarplanet | 999999 |
+| 37979 | antarpribadi | 999999 |
+| 37980 | antarprovinsi | 999999 |
+| 37981 | antarpulau | 999999 |
+| 37982 | antarras | 999999 |
+| 37983 | antarregional | 999999 |
+| 37984 | antarrekening | 999999 |
+| 37985 | antarruang | 999999 |
+| 37986 | antarsaraf | 999999 |
+| 37987 | antarsatelit | 999999 |
+| 37988 | antarsaudara | 999999 |
+| 37989 | antarsektor | 999999 |
+| 37990 | antarsel | 999999 |
+| 37991 | antarsprin | 999999 |
+| 37992 | antarsuku | 999999 |
+| 37993 | antartropik | 999999 |
+| 37994 | antarvokal | 999999 |
+| 37995 | antarwilayah | 999999 |
+| 37996 | antasan | 999999 |
+| 37997 | antasena | 999999 |
+| 37998 | antasid | 999999 |
+| 37999 | antasida | 999999 |
+| 38000 | antat beut | 999999 |
+| 38001 | antat taruh | 999999 |
+| 38002 | antatadu | 999999 |
+| 38003 | antau | 999999 |
+| 38004 | antawacana | 999999 |
+| 38005 | ante bellum | 999999 |
+| 38006 | ante meridiem | 999999 |
+| 38007 | ante- | 999999 |
+| 38008 | anteber | 999999 |
+| 38009 | antediluvian | 999999 |
+| 38010 | antediluvium | 999999 |
+| 38011 | antefiks | 999999 |
+| 38012 | antefleksi | 999999 |
+| 38013 | anteken | 999999 |
+| 38014 | antelas | 999999 |
+| 38015 | anteliks | 999999 |
+| 38016 | antelion | 999999 |
+| 38017 | antelmintik | 999999 |
+| 38018 | antelop | 999999 |
+| 38019 | antelop putih | 999999 |
+| 38020 | antem | 999999 |
+| 38021 | antem krama | 999999 |
+| 38022 | antemeridiem | 999999 |
+| 38023 | antemortem | 999999 |
+| 38024 | antena dwikutub | 999999 |
+| 38025 | antena dwikutub lipat | 999999 |
+| 38026 | antena dwikutub loloh cakram | 999999 |
+| 38027 | antena dwirunjung | 999999 |
+| 38028 | antena heliks | 999999 |
+| 38029 | antena parabola | 999999 |
+| 38030 | antena pemancar | 999999 |
+| 38031 | antena penerima | 999999 |
+| 38032 | antena rombus | 999999 |
+| 38033 | antena vivaldi | 999999 |
+| 38034 | antena yagi | 999999 |
+| 38035 | antenatal | 999999 |
+| 38036 | antene | 999999 |
+| 38037 | anteng | 999999 |
+| 38038 | anteng meneng jatmiko | 999999 |
+| 38039 | antenul | 999999 |
+| 38040 | antep | 999999 |
+| 38041 | antepenultima | 999999 |
+| 38042 | anter-anter | 999999 |
+| 38043 | antera | 999999 |
+| 38044 | anteridium | 999999 |
+| 38045 | antero | 999999 |
+| 38046 | anterozoid | 999999 |
+| 38047 | anteseden | 999999 |
+| 38048 | antesis | 999999 |
+| 38049 | anteversi | 999999 |
+| 38050 | antewor | 999999 |
+| 38051 | anti- | 999999 |
+| 38052 | anti-barat | 999999 |
+| 38053 | anti-kristus | 999999 |
+| 38054 | antiabrasi | 999999 |
+| 38055 | antiadhesi | 999999 |
+| 38056 | antiadrenergenik | 999999 |
+| 38057 | antiafrodisiak | 999999 |
+| 38058 | antiagama | 999999 |
+| 38059 | antiaglutinin | 999999 |
+| 38060 | antiair | 999999 |
+| 38061 | antiakne | 999999 |
+| 38062 | antiakses | 999999 |
+| 38063 | antialergi | 999999 |
+| 38064 | antialias | 999999 |
+| 38065 | antiameba | 999999 |
+| 38066 | antiamilase | 999999 |
+| 38067 | antian ni anggara | 999999 |
+| 38068 | antianalisis | 999999 |
+| 38069 | antiandrogen | 999999 |
+| 38070 | antianemia | 999999 |
+| 38071 | antiangin | 999999 |
+| 38072 | antiangina | 999999 |
+| 38073 | antiangiogenesis | 999999 |
+| 38074 | antiangiogenik | 999999 |
+| 38075 | antiansietas | 999999 |
+| 38076 | antiapartheid | 999999 |
+| 38077 | antiapi | 999999 |
+| 38078 | antiapoptosis | 999999 |
+| 38079 | antiaritmia | 999999 |
+| 38080 | antiarmor | 999999 |
+| 38081 | antiartritik | 999999 |
+| 38082 | antiasam | 999999 |
+| 38083 | antiasing | 999999 |
+| 38084 | antiasma | 999999 |
+| 38085 | antiasmatik | 999999 |
+| 38086 | antiaterogenik | 999999 |
+| 38087 | antiaterosklerosis | 999999 |
+| 38088 | antiatrisi | 999999 |
+| 38089 | antiauksin | 999999 |
+| 38090 | antiaus | 999999 |
+| 38091 | antibajakan | 999999 |
+| 38092 | antibalistik | 999999 |
+| 38093 | antibandit | 999999 |
+| 38094 | antibanjir | 999999 |
+| 38095 | antibaret | 999999 |
+| 38096 | antibarion | 999999 |
+| 38097 | antibatuk | 999999 |
+| 38098 | antibau | 999999 |
+| 38099 | antibeku | 999999 |
+| 38100 | antibênturan | 999999 |
+| 38101 | antibiofilm | 999999 |
+| 38102 | antibiogram | 999999 |
+| 38103 | antibiosis | 999999 |
+| 38104 | antibisa | 999999 |
+| 38105 | antiblokir | 999999 |
+| 38106 | antibocor | 999999 |
+| 38107 | antibodi antisperma | 999999 |
+| 38108 | antibodi maternal | 999999 |
+| 38109 | antibodi monoklonal | 999999 |
+| 38110 | antibodi perebat | 999999 |
+| 38111 | antibodi poliklonal | 999999 |
+| 38112 | antibom | 999999 |
+| 38113 | antiborjuis | 999999 |
+| 38114 | antibot | 999999 |
+| 38115 | antiburuh | 999999 |
+| 38116 | antibusa | 999999 |
+| 38117 | anticacing | 999999 |
+| 38118 | anticadar | 999999 |
+| 38119 | anticaking | 999999 |
+| 38120 | anticemas | 999999 |
+| 38121 | antidebu | 999999 |
+| 38122 | antideforestasi | 999999 |
+| 38123 | antidegeneratif | 999999 |
+| 38124 | antidemam | 999999 |
+| 38125 | antidemokrasi | 999999 |
+| 38126 | antidemokratis | 999999 |
+| 38127 | antidengue | 999999 |
+| 38128 | antidepresan | 999999 |
+| 38129 | antidepresan atipikal | 999999 |
+| 38130 | antidepresan trisiklik | 999999 |
+| 38131 | antidepresi | 999999 |
+| 38132 | antideteksi | 999999 |
+| 38133 | antidiabetes | 999999 |
+| 38134 | antidiabetik | 999999 |
+| 38135 | antidialog | 999999 |
+| 38136 | antidiare | 999999 |
+| 38137 | antidioksida | 999999 |
+| 38138 | antidiskriminasi | 999999 |
+| 38139 | antidislipidemia | 999999 |
+| 38140 | antidiuretik | 999999 |
+| 38141 | antidoping | 999999 |
+| 38142 | antidot | 999999 |
+| 38143 | antidotal | 999999 |
+| 38144 | antidotum | 999999 |
+| 38145 | antidromik | 999999 |
+| 38146 | antidumping | 999999 |
+| 38147 | antiekstremisme | 999999 |
+| 38148 | antiemetik | 999999 |
+| 38149 | antienzim | 999999 |
+| 38150 | antiepidemi | 999999 |
+| 38151 | antiepilepsi | 999999 |
+| 38152 | antiepileptik | 999999 |
+| 38153 | antiesensialisme | 999999 |
+| 38154 | antiestrogen | 999999 |
+| 38155 | antiestrogenik | 999999 |
+| 38156 | antieum | 999999 |
+| 38157 | antifa | 999999 |
+| 38158 | antifasis | 999999 |
+| 38159 | antifasisme | 999999 |
+| 38160 | antifeminis | 999999 |
+| 38161 | antifeminisme | 999999 |
+| 38162 | antifeodal | 999999 |
+| 38163 | antifeodalisme | 999999 |
+| 38164 | antiferomagnetik | 999999 |
+| 38165 | antifertilitas | 999999 |
+| 38166 | antifiat | 999999 |
+| 38167 | antiflatulen | 999999 |
+| 38168 | antiflogistik | 999999 |
+| 38169 | antiflu | 999999 |
+| 38170 | antifon | 999999 |
+| 38171 | antifrasis | 999999 |
+| 38172 | antifungi | 999999 |
+| 38173 | antigagal | 999999 |
+| 38174 | antigalau | 999999 |
+| 38175 | antigatal | 999999 |
+| 38176 | antigempa | 999999 |
+| 38177 | antigen eksogen | 999999 |
+| 38178 | antigen heterogenetika | 999999 |
+| 38179 | antigen karsinoembrionik | 999999 |
+| 38180 | antigen leukosit manusia | 999999 |
+| 38181 | antigenik | 999999 |
+| 38182 | antigenisitas | 999999 |
+| 38183 | antigerilya | 999999 |
+| 38184 | antigesekan | 999999 |
+| 38185 | antigizi | 999999 |
+| 38186 | antiglobalisasi | 999999 |
+| 38187 | antigolput | 999999 |
+| 38188 | antigores | 999999 |
+| 38189 | antigoyang | 999999 |
+| 38190 | antigravitasi | 999999 |
+| 38191 | antigua dan barbuda | 999999 |
+| 38192 | antigumpal | 999999 |
+| 38193 | antiguncangan | 999999 |
+| 38194 | antih | 999999 |
+| 38195 | antihama | 999999 |
+| 38196 | antihamil | 999999 |
+| 38197 | antihan | 999999 |
+| 38198 | antihapus | 999999 |
+| 38199 | antihemoragik | 999999 |
+| 38200 | antihemoroid | 999999 |
+| 38201 | antihepatitis | 999999 |
+| 38202 | antihepatotoksik | 999999 |
+| 38203 | antihero | 999999 |
+| 38204 | antihidrogen | 999999 |
+| 38205 | antihiperglikemia | 999999 |
+| 38206 | antihiperglikemik | 999999 |
+| 38207 | antihiperkolesterolemia | 999999 |
+| 38208 | antihiperlipidemia | 999999 |
+| 38209 | antihipertensi | 999999 |
+| 38210 | antihipertensif | 999999 |
+| 38211 | antihiperurisemia | 999999 |
+| 38212 | antihistamin | 999999 |
+| 38213 | antihistamina | 999999 |
+| 38214 | antihoaks | 999999 |
+| 38215 | antihormon | 999999 |
+| 38216 | antihuru-hara | 999999 |
+| 38217 | antiikat | 999999 |
+| 38218 | antiiklan | 999999 |
+| 38219 | antiimigran | 999999 |
+| 38220 | antiimperialis | 999999 |
+| 38221 | antiimperialisme | 999999 |
+| 38222 | antiimun | 999999 |
+| 38223 | antiinfeksi | 999999 |
+| 38224 | antiinflamasi | 999999 |
+| 38225 | antiinflasi | 999999 |
+| 38226 | antiintelektual | 999999 |
+| 38227 | antiintelektualisme | 999999 |
+| 38228 | antijamur | 999999 |
+| 38229 | antijamur topikal | 999999 |
+| 38230 | antijasad | 999999 |
+| 38231 | antijerawat | 999999 |
+| 38232 | antik-antik | 999999 |
+| 38233 | antikabut | 999999 |
+| 38234 | antikal | 999999 |
+| 38235 | antikanker | 999999 |
+| 38236 | antikapal | 999999 |
+| 38237 | antikapitalis | 999999 |
+| 38238 | antikapitalisme | 999999 |
+| 38239 | antikarat | 999999 |
+| 38240 | antikarsinogen | 999999 |
+| 38241 | antikarsinogenik | 999999 |
+| 38242 | antikatalis | 999999 |
+| 38243 | antikateksis | 999999 |
+| 38244 | antikatode | 999999 |
+| 38245 | antikeberagaman | 999999 |
+| 38246 | antikebinekaan | 999999 |
+| 38247 | antikejang | 999999 |
+| 38248 | antikekerasan | 999999 |
+| 38249 | antikempal | 999999 |
+| 38250 | antikeringat | 999999 |
+| 38251 | antikeriput | 999999 |
+| 38252 | antikerut | 999999 |
+| 38253 | antiketogenik | 999999 |
+| 38254 | antiketombe | 999999 |
+| 38255 | antiketuk | 999999 |
+| 38256 | antiklastik | 999999 |
+| 38257 | antiklerikalisme | 999999 |
+| 38258 | antiklimaks | 999999 |
+| 38259 | antiklin | 999999 |
+| 38260 | antiklinal | 999999 |
+| 38261 | antiklinorium | 999999 |
+| 38262 | antiklor | 999999 |
+| 38263 | antiklorin | 999999 |
+| 38264 | antikoagulan | 999999 |
+| 38265 | antikoagulan oral | 999999 |
+| 38266 | antikoagulasi | 999999 |
+| 38267 | antikoagulin | 999999 |
+| 38268 | antikodon | 999999 |
+| 38269 | antikolesterol | 999999 |
+| 38270 | antikolinergik | 999999 |
+| 38271 | antikolinesterase | 999999 |
+| 38272 | antikolonial | 999999 |
+| 38273 | antikolonialisme | 999999 |
+| 38274 | antikomintern | 999999 |
+| 38275 | antikomunikasi | 999999 |
+| 38276 | antikomunis | 999999 |
+| 38277 | antikomunisme | 999999 |
+| 38278 | antikonsepsi | 999999 |
+| 38279 | antikonvulsan | 999999 |
+| 38280 | antikorona | 999999 |
+| 38281 | antikorosi | 999999 |
+| 38282 | antikorosif | 999999 |
+| 38283 | antikritik | 999999 |
+| 38284 | antikuari | 999999 |
+| 38285 | antikuarian | 999999 |
+| 38286 | antikuarianisme | 999999 |
+| 38287 | antikuariat | 999999 |
+| 38288 | antikuitas | 999999 |
+| 38289 | antikuman | 999999 |
+| 38290 | antikusam | 999999 |
+| 38291 | antil | 999999 |
+| 38292 | antilan | 999999 |
+| 38293 | antilemak | 999999 |
+| 38294 | antilengket | 999999 |
+| 38295 | antilipidemik | 999999 |
+| 38296 | antilog | 999999 |
+| 38297 | antilos | 999999 |
+| 38298 | antimabuk | 999999 |
+| 38299 | antimafia | 999999 |
+| 38300 | antimagnet | 999999 |
+| 38301 | antimalaria | 999999 |
+| 38302 | antimaling | 999999 |
+| 38303 | antimatahari | 999999 |
+| 38304 | antimateri | 999999 |
+| 38305 | antimeridian | 999999 |
+| 38306 | antimetabolit | 999999 |
+| 38307 | antimikrob | 999999 |
+| 38308 | antimikroba | 999999 |
+| 38309 | antimikrobial | 999999 |
+| 38310 | antimiliter | 999999 |
+| 38311 | antiminyak | 999999 |
+| 38312 | antimiras | 999999 |
+| 38313 | antimitotik | 999999 |
+| 38314 | antimon | 999999 |
+| 38315 | antimonarki | 999999 |
+| 38316 | antimoni | 999999 |
+| 38317 | antimonium | 999999 |
+| 38318 | antimonopoli | 999999 |
+| 38319 | antimorf | 999999 |
+| 38320 | antimotilitas | 999999 |
+| 38321 | antimual | 999999 |
+| 38322 | antimuntah | 999999 |
+| 38323 | antimuskarinik | 999999 |
+| 38324 | antimutagen | 999999 |
+| 38325 | antimutagenik | 999999 |
+| 38326 | antin | 999999 |
+| 38327 | antinarkoba | 999999 |
+| 38328 | antinasionalisme | 999999 |
+| 38329 | antinatalisme | 999999 |
+| 38330 | antinegara | 999999 |
+| 38331 | antineoplastik | 999999 |
+| 38332 | antineuritik | 999999 |
+| 38333 | anting gantung | 999999 |
+| 38334 | anting jepit | 999999 |
+| 38335 | anting neraca | 999999 |
+| 38336 | anting sekrup | 999999 |
+| 38337 | anting simpai | 999999 |
+| 38338 | anting tusuk | 999999 |
+| 38339 | anting udeng | 999999 |
+| 38340 | anting-anting | 999999 |
+| 38341 | antinoda | 999999 |
+| 38342 | antinomi | 999999 |
+| 38343 | antinomianisme | 999999 |
+| 38344 | antinosiseptif | 999999 |
+| 38345 | antinovel | 999999 |
+| 38346 | antinuklir | 999999 |
+| 38347 | antinutrisi | 999999 |
+| 38348 | antinyamuk | 999999 |
+| 38349 | antinyeri | 999999 |
+| 38350 | antiobesitas | 999999 |
+| 38351 | antioksidan langsung | 999999 |
+| 38352 | antioksidan primer | 999999 |
+| 38353 | antioksidan sekunder | 999999 |
+| 38354 | antioksidan taklangsung | 999999 |
+| 38355 | antioksidan tersier | 999999 |
+| 38356 | antioksidial | 999999 |
+| 38357 | antiosteoporosis | 999999 |
+| 38358 | antip | 999999 |
+| 38359 | antipahlawan | 999999 |
+| 38360 | antipakat | 999999 |
+| 38361 | antipanas | 999999 |
+| 38362 | antipandemi | 999999 |
+| 38363 | antiparalel | 999999 |
+| 38364 | antiparasit | 999999 |
+| 38365 | antiparkinson | 999999 |
+| 38366 | antipartikel | 999999 |
+| 38367 | antipasat | 999999 |
+| 38368 | antipasif | 999999 |
+| 38369 | antipasto | 999999 |
+| 38370 | antipati | 999999 |
+| 38371 | antipecah | 999999 |
+| 38372 | antipelagra | 999999 |
+| 38373 | antipeluru | 999999 |
+| 38374 | antipembajakan | 999999 |
+| 38375 | antipembekuan | 999999 |
+| 38376 | antipemerintah | 999999 |
+| 38377 | antipenawar | 999999 |
+| 38378 | antipendatang | 999999 |
+| 38379 | antipenipuan | 999999 |
+| 38380 | antipenjajahan | 999999 |
+| 38381 | antipenuaan | 999999 |
+| 38382 | antipenyuapan | 999999 |
+| 38383 | antiperadangan | 999999 |
+| 38384 | antiperang | 999999 |
+| 38385 | antiperbudakan | 999999 |
+| 38386 | antiperdarahan | 999999 |
+| 38387 | antiperistalsis | 999999 |
+| 38388 | antiperosis | 999999 |
+| 38389 | antiperspiran | 999999 |
+| 38390 | antipesawat | 999999 |
+| 38391 | antipetir | 999999 |
+| 38392 | antipirai | 999999 |
+| 38393 | antipiretik | 999999 |
+| 38394 | antiplagiarisme | 999999 |
+| 38395 | antiplatelet | 999999 |
+| 38396 | antipluralisme | 999999 |
+| 38397 | antipoda | 999999 |
+| 38398 | antipode | 999999 |
+| 38399 | antipoligami | 999999 |
+| 38400 | antipolusi | 999999 |
+| 38401 | antipolutan | 999999 |
+| 38402 | antipornografi | 999999 |
+| 38403 | antiproliferasi | 999999 |
+| 38404 | antiproliferatif | 999999 |
+| 38405 | antiproton | 999999 |
+| 38406 | antiprotozoa | 999999 |
+| 38407 | antipruritik | 999999 |
+| 38408 | antipsikotik | 999999 |
+| 38409 | antipsikotik nonspesifik | 999999 |
+| 38410 | antipsikotik tipikal | 999999 |
+| 38411 | antipuisi | 999999 |
+| 38412 | antirabies | 999999 |
+| 38413 | antiradang | 999999 |
+| 38414 | antiradar | 999999 |
+| 38415 | antiradiasi | 999999 |
+| 38416 | antiradikal | 999999 |
+| 38417 | antiradikalisme | 999999 |
+| 38418 | antirakitik | 999999 |
+| 38419 | antiranjau | 999999 |
+| 38420 | antirasis | 999999 |
+| 38421 | antirasisme | 999999 |
+| 38422 | antirasuah | 999999 |
+| 38423 | antirayap | 999999 |
+| 38424 | antirembes | 999999 |
+| 38425 | antiresonans | 999999 |
+| 38426 | antiretroviral | 999999 |
+| 38427 | antireumatik | 999999 |
+| 38428 | antireumatisme | 999999 |
+| 38429 | antirokok | 999999 |
+| 38430 | antirudal | 999999 |
+| 38431 | antisains | 999999 |
+| 38432 | antisatelit | 999999 |
+| 38433 | antisejajar | 999999 |
+| 38434 | antiseleksi | 999999 |
+| 38435 | antiselena | 999999 |
+| 38436 | antiselip | 999999 |
+| 38437 | antiselulit | 999999 |
+| 38438 | antisemitisme | 999999 |
+| 38439 | antisepsis | 999999 |
+| 38440 | antiseptik alami | 999999 |
+| 38441 | antiserangga | 999999 |
+| 38442 | antiseroftalmik | 999999 |
+| 38443 | antiserum | 999999 |
+| 38444 | antisihir | 999999 |
+| 38445 | antisiklogenesis | 999999 |
+| 38446 | antisiklolisis | 999999 |
+| 38447 | antisiklon | 999999 |
+| 38448 | antisiklon panas | 999999 |
+| 38449 | antisiklon paras atas | 999999 |
+| 38450 | antisiklon penghalang | 999999 |
+| 38451 | antisiklon subtropis | 999999 |
+| 38452 | antisiklonal | 999999 |
+| 38453 | antisiklonik | 999999 |
+| 38454 | antisiklonis | 999999 |
+| 38455 | antisiklosis | 999999 |
+| 38456 | antisimpul | 999999 |
+| 38457 | antisionin | 999999 |
+| 38458 | antisipasi depresi | 999999 |
+| 38459 | antisipasi kejadian | 999999 |
+| 38460 | antisipasi kriminalitas | 999999 |
+| 38461 | antisipatif | 999999 |
+| 38462 | antisipatoris | 999999 |
+| 38463 | antiskorbutik | 999999 |
+| 38464 | antislip | 999999 |
+| 38465 | antisolar | 999999 |
+| 38466 | antisosial | 999999 |
+| 38467 | antisosialis | 999999 |
+| 38468 | antispam | 999999 |
+| 38469 | antispasmodik | 999999 |
+| 38470 | antisporulan | 999999 |
+| 38471 | antistatik | 999999 |
+| 38472 | antistres | 999999 |
+| 38473 | antisuap | 999999 |
+| 38474 | antisura | 999999 |
+| 38475 | antiswapraja | 999999 |
+| 38476 | antitank | 999999 |
+| 38477 | antiteknologi | 999999 |
+| 38478 | antiteror | 999999 |
+| 38479 | antiteroris | 999999 |
+| 38480 | antiterorisme | 999999 |
+| 38481 | antitesa | 999999 |
+| 38482 | antitesis | 999999 |
+| 38483 | antitetanus | 999999 |
+| 38484 | antitiroid | 999999 |
+| 38485 | antitoksik | 999999 |
+| 38486 | antitoksin | 999999 |
+| 38487 | antitoksin difteri | 999999 |
+| 38488 | antitoleransi | 999999 |
+| 38489 | antitragus | 999999 |
+| 38490 | antitripsin | 999999 |
+| 38491 | antitrombin | 999999 |
+| 38492 | antitrombotik | 999999 |
+| 38493 | antitua | 999999 |
+| 38494 | antituberkolosis | 999999 |
+| 38495 | antituhan | 999999 |
+| 38496 | antitumor | 999999 |
+| 38497 | antitumpah | 999999 |
+| 38498 | antitusif | 999999 |
+| 38499 | antiulkus | 999999 |
+| 38500 | antiultraviolet | 999999 |
+| 38501 | antiurbanisme | 999999 |
+| 38502 | antivaksin | 999999 |
+| 38503 | antivenom | 999999 |
+| 38504 | antiviral | 999999 |
+| 38505 | antivitamin | 999999 |
+| 38506 | antiwirawan | 999999 |
+| 38507 | antizarah | 999999 |
+| 38508 | antizionisme | 999999 |
+| 38509 | antler | 999999 |
+| 38510 | antlia | 999999 |
+| 38511 | antlofobia | 999999 |
+| 38512 | antofagi | 999999 |
+| 38513 | antofili | 999999 |
+| 38514 | antofilia | 999999 |
+| 38515 | antofobia | 999999 |
+| 38516 | antoi | 999999 |
+| 38517 | antok | 999999 |
+| 38518 | antokalin | 999999 |
+| 38519 | antoklora | 999999 |
+| 38520 | antol | 999999 |
+| 38521 | antolong | 999999 |
+| 38522 | antomania | 999999 |
+| 38523 | antong | 999999 |
+| 38524 | antong-antong | 999999 |
+| 38525 | antonim | 999999 |
+| 38526 | antonimi | 999999 |
+| 38527 | antono | 999999 |
+| 38528 | antono bosu | 999999 |
+| 38529 | antonomasia | 999999 |
+| 38530 | antop | 999999 |
+| 38531 | antor | 999999 |
+| 38532 | antosian | 999999 |
+| 38533 | antosianidin | 999999 |
+| 38534 | antosianin | 999999 |
+| 38535 | antozoa | 999999 |
+| 38536 | antraknos | 999999 |
+| 38537 | antraknosa | 999999 |
+| 38538 | antrakosis | 999999 |
+| 38539 | antraks | 999999 |
+| 38540 | antrap | 999999 |
+| 38541 | antrasena | 999999 |
+| 38542 | antrasian | 999999 |
+| 38543 | antrasit | 999999 |
+| 38544 | antrean loket | 999999 |
+| 38545 | antrean pekerjaan | 999999 |
+| 38546 | antrede | 999999 |
+| 38547 | antrofobia | 999999 |
+| 38548 | antromorfis | 999999 |
+| 38549 | antropik | 999999 |
+| 38550 | antropisme | 999999 |
+| 38551 | antropobiologi | 999999 |
+| 38552 | antropoda | 999999 |
+| 38553 | antropofagi | 999999 |
+| 38554 | antropofagolagnia | 999999 |
+| 38555 | antropofilik | 999999 |
+| 38556 | antropofilus | 999999 |
+| 38557 | antropofobia | 999999 |
+| 38558 | antropofonika | 999999 |
+| 38559 | antropogami | 999999 |
+| 38560 | antropogenik | 999999 |
+| 38561 | antropogeografi | 999999 |
+| 38562 | antropogeografis | 999999 |
+| 38563 | antropoid | 999999 |
+| 38564 | antropokori | 999999 |
+| 38565 | antropolinguistik | 999999 |
+| 38566 | antropolog | 999999 |
+| 38567 | antropolog forensik | 999999 |
+| 38568 | antropologi biologi | 999999 |
+| 38569 | antropologi budaya | 999999 |
+| 38570 | antropologi ekologi | 999999 |
+| 38571 | antropologi ekonomi | 999999 |
+| 38572 | antropologi fisik | 999999 |
+| 38573 | antropologi forensik | 999999 |
+| 38574 | antropologi hukum | 999999 |
+| 38575 | antropologi interpretatif | 999999 |
+| 38576 | antropologi kependudukan | 999999 |
+| 38577 | antropologi kesehatan | 999999 |
+| 38578 | antropologi kriminal | 999999 |
+| 38579 | antropologi lingkungan | 999999 |
+| 38580 | antropologi linguistik | 999999 |
+| 38581 | antropologi medis | 999999 |
+| 38582 | antropologi molekuler | 999999 |
+| 38583 | antropologi nutrisi | 999999 |
+| 38584 | antropologi pembangunan | 999999 |
+| 38585 | antropologi pendidikan | 999999 |
+| 38586 | antropologi perkotaan | 999999 |
+| 38587 | antropologi politik | 999999 |
+| 38588 | antropologi psikologi | 999999 |
+| 38589 | antropologi ragawi | 999999 |
+| 38590 | antropologi sastra | 999999 |
+| 38591 | antropologi sosial budaya | 999999 |
+| 38592 | antropologi terapan | 999999 |
+| 38593 | antropometer | 999999 |
+| 38594 | antropometri | 999999 |
+| 38595 | antropometri bayi | 999999 |
+| 38596 | antropometrik | 999999 |
+| 38597 | antropometris | 999999 |
+| 38598 | antropomorfik | 999999 |
+| 38599 | antropomorfis | 999999 |
+| 38600 | antropomorfisme | 999999 |
+| 38601 | antroponim | 999999 |
+| 38602 | antroponimi | 999999 |
+| 38603 | antroposen | 999999 |
+| 38604 | antroposentrik | 999999 |
+| 38605 | antroposentris | 999999 |
+| 38606 | antroposentrisme | 999999 |
+| 38607 | antroposfer | 999999 |
+| 38608 | antroposofi | 999999 |
+| 38609 | antropotomi | 999999 |
+| 38610 | antrosol | 999999 |
+| 38611 | antrozoologi | 999999 |
+| 38612 | antrubanyu | 999999 |
+| 38613 | antrum | 999999 |
+| 38614 | antu | 999999 |
+| 38615 | antu kayu are | 999999 |
+| 38616 | antu kedondong | 999999 |
+| 38617 | antu kepala aik | 999999 |
+| 38618 | antu kukus | 999999 |
+| 38619 | antu tanah | 999999 |
+| 38620 | antu tawa | 999999 |
+| 38621 | antugi | 999999 |
+| 38622 | antui | 999999 |
+| 38623 | antuk | 999999 |
+| 38624 | antuk-antuk | 999999 |
+| 38625 | antul | 999999 |
+| 38626 | antulawo | 999999 |
+| 38627 | antumbra | 999999 |
+| 38628 | antun | 999999 |
+| 38629 | antung | 999999 |
+| 38630 | antung-antung | 999999 |
+| 38631 | antunga | 999999 |
+| 38632 | anturgei | 999999 |
+| 38633 | anturium | 999999 |
+| 38634 | antus | 999999 |
+| 38635 | antutan | 999999 |
+| 38636 | anu beta tubat | 999999 |
+| 38637 | anua | 999999 |
+| 38638 | anual | 999999 |
+| 38639 | anubis | 999999 |
+| 38640 | anudun | 999999 |
+| 38641 | anuerisma mikotik | 999999 |
+| 38642 | anugrahamurti | 999999 |
+| 38643 | anuhuai | 999999 |
+| 38644 | anuitan | 999999 |
+| 38645 | anuitas | 999999 |
+| 38646 | anuitas abadi | 999999 |
+| 38647 | anuitas bayar balik | 999999 |
+| 38648 | anuitas bersyarat | 999999 |
+| 38649 | anuitas berubah-ubah | 999999 |
+| 38650 | anuitas biasa | 999999 |
+| 38651 | anuitas depan | 999999 |
+| 38652 | anuitas gabung seumur hidup | 999999 |
+| 38653 | anuitas hidup gabung | 999999 |
+| 38654 | anuitas hidup langsung | 999999 |
+| 38655 | anuitas hidup terlama | 999999 |
+| 38656 | anuitas hidup tertentu | 999999 |
+| 38657 | anuitas jatuh tempo | 999999 |
+| 38658 | anuitas jiwa | 999999 |
+| 38659 | anuitas jiwa lengkap | 999999 |
+| 38660 | anuitas jiwa temporer | 999999 |
+| 38661 | anuitas kembali | 999999 |
+| 38662 | anuitas kontingen | 999999 |
+| 38663 | anuitas lampau | 999999 |
+| 38664 | anuitas langsung | 999999 |
+| 38665 | anuitas lengkap | 999999 |
+| 38666 | anuitas menyusut | 999999 |
+| 38667 | anuitas muka | 999999 |
+| 38668 | anuitas murni | 999999 |
+| 38669 | anuitas naik | 999999 |
+| 38670 | anuitas pasti | 999999 |
+| 38671 | anuitas premi rata periodik | 999999 |
+| 38672 | anuitas reversi | 999999 |
+| 38673 | anuitas sederhana | 999999 |
+| 38674 | anuitas segera | 999999 |
+| 38675 | anuitas seumur hidup | 999999 |
+| 38676 | anuitas tak terduga | 999999 |
+| 38677 | anuitas temporer | 999999 |
+| 38678 | anuitas tertangguh | 999999 |
+| 38679 | anuitas tontin | 999999 |
+| 38680 | anuitas tunda | 999999 |
+| 38681 | anuitas umum | 999999 |
+| 38682 | anuitas variabel | 999999 |
+| 38683 | anuk | 999999 |
+| 38684 | anukarta | 999999 |
+| 38685 | anulasi | 999999 |
+| 38686 | anulir | 999999 |
+| 38687 | anulospiral | 999999 |
+| 38688 | anulus | 999999 |
+| 38689 | anuma | 999999 |
+| 38690 | anumerta | 999999 |
+| 38691 | anumodana | 999999 |
+| 38692 | anun | 999999 |
+| 38693 | anunasika | 999999 |
+| 38694 | anungo | 999999 |
+| 38695 | anunsiasi | 999999 |
+| 38696 | anuptafobia | 999999 |
+| 38697 | anuresis | 999999 |
+| 38698 | anuria | 999999 |
+| 38699 | anusapati | 999999 |
+| 38700 | anusika | 999999 |
+| 38701 | anuswara | 999999 |
+| 38702 | anut | 999999 |
+| 38703 | anutan | 999999 |
+| 38704 | anuttaram puññakkhetam lokassāti | 999999 |
+| 38705 | anutupi babahan hawa sanga | 999999 |
+| 38706 | anuve habre | 999999 |
+| 38707 | anvian | 999999 |
+| 38708 | anvil | 999999 |
+| 38709 | anvir | 999999 |
+| 38710 | anyak | 999999 |
+| 38711 | anyak-anyik | 999999 |
+| 38712 | anyam | 999999 |
+| 38713 | anyam gila | 999999 |
+| 38714 | anyam hias | 999999 |
+| 38715 | anyam-menganyam | 999999 |
+| 38716 | anyaman hias | 999999 |
+| 38717 | anyaman pinggir | 999999 |
+| 38718 | anyaman sasak | 999999 |
+| 38719 | anyang hati | 999999 |
+| 38720 | anyang keluang | 999999 |
+| 38721 | anyang pakis | 999999 |
+| 38722 | anyang pangkek | 999999 |
+| 38723 | anyang udang | 999999 |
+| 38724 | anyang-anyang | 999999 |
+| 38725 | anyang-anyangan | 999999 |
+| 38726 | anyat | 999999 |
+| 38727 | anyau | 999999 |
+| 38728 | anye | 999999 |
+| 38729 | anye uco | 999999 |
+| 38730 | anyeh | 999999 |
+| 38731 | anyel | 999999 |
+| 38732 | anyelir | 999999 |
+| 38733 | anyep | 999999 |
+| 38734 | anyi | 999999 |
+| 38735 | anyi kombi | 999999 |
+| 38736 | anyik | 999999 |
+| 38737 | anyir | 999999 |
+| 38738 | anyodo | 999999 |
+| 38739 | anyoloti | 999999 |
+| 38740 | anyon | 999999 |
+| 38741 | anyu | 999999 |
+| 38742 | ao dai | 999999 |
+| 38743 | aoheng | 999999 |
+| 38744 | aok | 999999 |
+| 38745 | aom | 999999 |
+| 38746 | aong | 999999 |
+| 38747 | aor | 999999 |
+| 38748 | aora | 999999 |
+| 38749 | aoris | 999999 |
+| 38750 | aortik | 999999 |
+| 38751 | aortitis | 999999 |
+| 38752 | aos | 999999 |
+| 38753 | aota | 999999 |
+| 38754 | aotearoa | 999999 |
+| 38755 | aowali | 999999 |
+| 38756 | ap aweka | 999999 |
+| 38757 | ap etai | 999999 |
+| 38758 | ap hehinaltukon | 999999 |
+| 38759 | ap oakma | 999999 |
+| 38760 | ap olokon | 999999 |
+| 38761 | ap ousahun | 999999 |
+| 38762 | ap sege | 999999 |
+| 38763 | ap souon | 999999 |
+| 38764 | ap wam senehon | 999999 |
+| 38765 | ap waya | 999999 |
+| 38766 | ap- | 999999 |
+| 38767 | apa akal | 999999 |
+| 38768 | apa bila | 999999 |
+| 38769 | apa boleh buat | 999999 |
+| 38770 | apa daya | 999999 |
+| 38771 | apa dijalak | 999999 |
+| 38772 | apa gunanya bulan terang di dalam hutan, jikalau di dalam negeri betapa baiknya | 999999 |
+| 38773 | apa gunanya kemenyan sebesar tungku kalau tidak dibakar | 999999 |
+| 38774 | apa hendak dikata | 999999 |
+| 38775 | apa kabar | 999999 |
+| 38776 | apa lacur | 999999 |
+| 38777 | apa lagi | 999999 |
+| 38778 | apa macam | 999999 |
+| 38779 | apa mau | 999999 |
+| 38780 | apa peduli kata kukuran, kerambil juga akan habis | 999999 |
+| 38781 | apa pun | 999999 |
+| 38782 | apa saja | 999999 |
+| 38783 | apa tumon | 999999 |
+| 38784 | apa yg kurang pd belida, sisik ada tulang pun ada | 999999 |
+| 38785 | apa-apa | 999999 |
+| 38786 | apa-apaan | 999999 |
+| 38787 | apab | 999999 |
+| 38788 | apabe | 999999 |
+| 38789 | apaci | 999999 |
+| 38790 | apadana | 999999 |
+| 38791 | apagar | 999999 |
+| 38792 | apah | 999999 |
+| 38793 | apailalo | 999999 |
+| 38794 | apairik | 999999 |
+| 38795 | apajama | 999999 |
+| 38796 | apak | 999999 |
+| 38797 | apakala | 999999 |
+| 38798 | apakaramula ananang | 999999 |
+| 38799 | apakot | 999999 |
+| 38800 | apalai | 999999 |
+| 38801 | apalete | 999999 |
+| 38802 | apaliang | 999999 |
+| 38803 | apam | 999999 |
+| 38804 | apam alit | 999999 |
+| 38805 | apam barabai | 999999 |
+| 38806 | apam batil | 999999 |
+| 38807 | apam contong | 999999 |
+| 38808 | apam cukit | 999999 |
+| 38809 | apam dangkak | 999999 |
+| 38810 | apam jagung | 999999 |
+| 38811 | apam kocor | 999999 |
+| 38812 | apam kolak | 999999 |
+| 38813 | apam lengser | 999999 |
+| 38814 | apam meuseuraya | 999999 |
+| 38815 | apam mustaka | 999999 |
+| 38816 | apam peranggi | 999999 |
+| 38817 | apam putih | 999999 |
+| 38818 | apan-apan | 999999 |
+| 38819 | apanase | 999999 |
+| 38820 | apang | 999999 |
+| 38821 | apang coe | 999999 |
+| 38822 | apang-apang | 999999 |
+| 38823 | apangadeg | 999999 |
+| 38824 | apanono | 999999 |
+| 38825 | apapua | 999999 |
+| 38826 | apapualo | 999999 |
+| 38827 | apar | 999999 |
+| 38828 | apar mandir | 999999 |
+| 38829 | apar-apar | 999999 |
+| 38830 | aparapara vedaniya kamma | 999999 |
+| 38831 | aparareng | 999999 |
+| 38832 | aparat berwajib | 999999 |
+| 38833 | aparat birokrasi | 999999 |
+| 38834 | aparat gabungan | 999999 |
+| 38835 | aparat golgi | 999999 |
+| 38836 | aparat hukum | 999999 |
+| 38837 | aparat intelijen | 999999 |
+| 38838 | aparat keamanan | 999999 |
+| 38839 | aparat kritik | 999999 |
+| 38840 | aparat negeri | 999999 |
+| 38841 | aparat teritorial | 999999 |
+| 38842 | aparatur hukum | 999999 |
+| 38843 | aparatur kepaniteraan | 999999 |
+| 38844 | aparatur negara | 999999 |
+| 38845 | aparatur pemerintah | 999999 |
+| 38846 | aparatur pengadilan | 999999 |
+| 38847 | aparatus | 999999 |
+| 38848 | aparel | 999999 |
+| 38849 | apari | 999999 |
+| 38850 | aparigraha | 999999 |
+| 38851 | aparikrik | 999999 |
+| 38852 | aparoro | 999999 |
+| 38853 | aparteid | 999999 |
+| 38854 | apartel | 999999 |
+| 38855 | apartemen studio | 999999 |
+| 38856 | apartemenisasi | 999999 |
+| 38857 | apartheid | 999999 |
+| 38858 | apartotel | 999999 |
+| 38859 | apas | 999999 |
+| 38860 | apasili | 999999 |
+| 38861 | apastia | 999999 |
+| 38862 | apastron | 999999 |
+| 38863 | apatah | 999999 |
+| 38864 | apatate | 999999 |
+| 38865 | apatekan | 999999 |
+| 38866 | apatepu | 999999 |
+| 38867 | apati | 999999 |
+| 38868 | apati pengamat | 999999 |
+| 38869 | apatingalak | 999999 |
+| 38870 | apatisme | 999999 |
+| 38871 | apatit | 999999 |
+| 38872 | apatogen | 999999 |
+| 38873 | apatosaurus | 999999 |
+| 38874 | apatride | 999999 |
+| 38875 | apatungkulu | 999999 |
+| 38876 | apau | 999999 |
+| 38877 | apaya | 999999 |
+| 38878 | apayamuka | 999999 |
+| 38879 | apb | 999999 |
+| 38880 | apba | 999999 |
+| 38881 | apbdes | 999999 |
+| 38882 | apbj | 999999 |
+| 38883 | apbkal | 999999 |
+| 38884 | apc | 999999 |
+| 38885 | apci | 999999 |
+| 38886 | apd | 999999 |
+| 38887 | apdenak | 999999 |
+| 38888 | apdesi | 999999 |
+| 38889 | apdikasi | 999999 |
+| 38890 | ape ukeng | 999999 |
+| 38891 | ape-ape | 999999 |
+| 38892 | apean | 999999 |
+| 38893 | apei-apei | 999999 |
+| 38894 | apeirofobia | 999999 |
+| 38895 | apeiron | 999999 |
+| 38896 | apek | 999999 |
+| 38897 | apeks | 999999 |
+| 38898 | apeksi | 999999 |
+| 38899 | apeksifikasi | 999999 |
+| 38900 | apel bendera | 999999 |
+| 38901 | apel besar | 999999 |
+| 38902 | apel gabungan | 999999 |
+| 38903 | apel hantu | 999999 |
+| 38904 | apel malang | 999999 |
+| 38905 | apel manalagi | 999999 |
+| 38906 | apel pagi | 999999 |
+| 38907 | apel paripurna | 999999 |
+| 38908 | apel persada | 999999 |
+| 38909 | apel siaga | 999999 |
+| 38910 | apel sore | 999999 |
+| 38911 | apelativa | 999999 |
+| 38912 | apelau | 999999 |
+| 38913 | apelin | 999999 |
+| 38914 | apelium | 999999 |
+| 38915 | apem | 999999 |
+| 38916 | apeman | 999999 |
+| 38917 | apen | 999999 |
+| 38918 | apen dulit | 999999 |
+| 38919 | apen dumbe | 999999 |
+| 38920 | apenarak | 999999 |
+| 38921 | apendase | 999999 |
+| 38922 | apendektomi | 999999 |
+| 38923 | apendiks | 999999 |
+| 38924 | apendikular | 999999 |
+| 38925 | apendises | 999999 |
+| 38926 | apendisitis | 999999 |
+| 38927 | apendisitis akut | 999999 |
+| 38928 | apensu | 999999 |
+| 38929 | apeoton | 999999 |
+| 38930 | apepi | 999999 |
+| 38931 | apepsi | 999999 |
+| 38932 | aperd | 999999 |
+| 38933 | aperiodik | 999999 |
+| 38934 | aperitif | 999999 |
+| 38935 | apero | 999999 |
+| 38936 | apersepsi | 999999 |
+| 38937 | apertometer | 999999 |
+| 38938 | apertur | 999999 |
+| 38939 | apertur melingkar | 999999 |
+| 38940 | apertur relatif | 999999 |
+| 38941 | apestat | 999999 |
+| 38942 | apet | 999999 |
+| 38943 | apetizer | 999999 |
+| 38944 | apfokus | 999999 |
+| 38945 | aph | 999999 |
+| 38946 | aphelion | 999999 |
+| 38947 | apheliotropisme | 999999 |
+| 38948 | aphi | 999999 |
+| 38949 | aphp | 999999 |
+| 38950 | apht | 999999 |
+| 38951 | api abadi | 999999 |
+| 38952 | api amarah | 999999 |
+| 38953 | api asmara | 999999 |
+| 38954 | api biru | 999999 |
+| 38955 | api cemburu | 999999 |
+| 38956 | api kecil baik padam | 999999 |
+| 38957 | api lancip | 999999 |
+| 38958 | api makan sekam (dedak) | 999999 |
+| 38959 | api neraka | 999999 |
+| 38960 | api padam, puntung berasap | 999999 |
+| 38961 | api padam, puntung hanyut | 999999 |
+| 38962 | api penyucian | 999999 |
+| 38963 | api prakpak | 999999 |
+| 38964 | api semangat | 999999 |
+| 38965 | api takep | 999999 |
+| 38966 | api tujuh likur | 999999 |
+| 38967 | api unggun | 999999 |
+| 38968 | api-api | 999999 |
+| 38969 | api-api hitam | 999999 |
+| 38970 | api-p | 999999 |
+| 38971 | api-t | 999999 |
+| 38972 | api-u | 999999 |
+| 38973 | apia | 999999 |
+| 38974 | apiari | 999999 |
+| 38975 | apibo | 999999 |
+| 38976 | apid | 999999 |
+| 38977 | apid dudub | 999999 |
+| 38978 | apidaleki | 999999 |
+| 38979 | apifobia | 999999 |
+| 38980 | apigamik | 999999 |
+| 38981 | apigenin | 999999 |
+| 38982 | apiji | 999999 |
+| 38983 | apikal | 999999 |
+| 38984 | apikes | 999999 |
+| 38985 | apikh | 999999 |
+| 38986 | apikoalveolar | 999999 |
+| 38987 | apikodental | 999999 |
+| 38988 | apikul | 999999 |
+| 38989 | apikultur | 999999 |
+| 38990 | apil | 999999 |
+| 38991 | apilan | 999999 |
+| 38992 | apill | 999999 |
+| 38993 | apim | 999999 |
+| 38994 | apimania | 999999 |
+| 38995 | apin | 999999 |
+| 38996 | apinakna | 999999 |
+| 38997 | apinan | 999999 |
+| 38998 | apindo | 999999 |
+| 38999 | aping | 999999 |
+| 39000 | apintel | 999999 |
+| 39001 | apiol | 999999 |
+| 39002 | apiologi | 999999 |
+| 39003 | apion | 999999 |
+| 39004 | apip | 999999 |
+| 39005 | apiri | 999999 |
+| 39006 | apiruwang | 999999 |
+| 39007 | apit | 999999 |
+| 39008 | apit kanan | 999999 |
+| 39009 | apit kiri | 999999 |
+| 39010 | apit lempang | 999999 |
+| 39011 | apit surang | 999999 |
+| 39012 | apit-apit | 999999 |
+| 39013 | apitan | 999999 |
+| 39014 | apitan minyak | 999999 |
+| 39015 | apitan tebu | 999999 |
+| 39016 | apiterapi | 999999 |
+| 39017 | apitoksin | 999999 |
+| 39018 | apituwi | 999999 |
+| 39019 | apiun | 999999 |
+| 39020 | apiye | 999999 |
+| 39021 | apjati | 999999 |
+| 39022 | apji | 999999 |
+| 39023 | apjii | 999999 |
+| 39024 | apjk | 999999 |
+| 39025 | apkai | 999999 |
+| 39026 | apkasi | 999999 |
+| 39027 | apkasindo | 999999 |
+| 39028 | apkir | 999999 |
+| 39029 | apkiran | 999999 |
+| 39030 | apkomindo | 999999 |
+| 39031 | apkowil | 999999 |
+| 39032 | apkrindo | 999999 |
+| 39033 | apkromat | 999999 |
+| 39034 | apl | 999999 |
+| 39035 | aplak | 999999 |
+| 39036 | aplanospora | 999999 |
+| 39037 | aplasia | 999999 |
+| 39038 | aplasia uterus | 999999 |
+| 39039 | aplastik | 999999 |
+| 39040 | aplaus | 999999 |
+| 39041 | aple | 999999 |
+| 39042 | apleton | 999999 |
+| 39043 | apliansi | 999999 |
+| 39044 | aplikabilitas | 999999 |
+| 39045 | aplikan | 999999 |
+| 39046 | aplikasi bisnis | 999999 |
+| 39047 | aplikasi kecerdasan buatan | 999999 |
+| 39048 | aplikasi kencan | 999999 |
+| 39049 | aplikasi kredit | 999999 |
+| 39050 | aplikasi misi kritis | 999999 |
+| 39051 | aplikasi olah pesan | 999999 |
+| 39052 | aplikasi pesan singkat | 999999 |
+| 39053 | aplikasi tangkap data | 999999 |
+| 39054 | aplikasi terkembang pengguna | 999999 |
+| 39055 | aplikatif | 999999 |
+| 39056 | aplikator | 999999 |
+| 39057 | aplim apom | 999999 |
+| 39058 | aplit | 999999 |
+| 39059 | aplos | 999999 |
+| 39060 | aplsi | 999999 |
+| 39061 | aplus | 999999 |
+| 39062 | aplusan | 999999 |
+| 39063 | apmi | 999999 |
+| 39064 | apmindo | 999999 |
+| 39065 | apmk | 999999 |
+| 39066 | apnea | 999999 |
+| 39067 | apni | 999999 |
+| 39068 | apo | 999999 |
+| 39069 | apo adi | 999999 |
+| 39070 | apo kayan | 999999 |
+| 39071 | apo- | 999999 |
+| 39072 | apoa | 999999 |
+| 39073 | apoda | 999999 |
+| 39074 | apodal | 999999 |
+| 39075 | apodem | 999999 |
+| 39076 | apodisofilia | 999999 |
+| 39077 | apodosis | 999999 |
+| 39078 | apoenzim | 999999 |
+| 39079 | apofasis | 999999 |
+| 39080 | apofenia | 999999 |
+| 39081 | apoferitin | 999999 |
+| 39082 | apofilit | 999999 |
+| 39083 | apofisa | 999999 |
+| 39084 | apofisitis | 999999 |
+| 39085 | apofit | 999999 |
+| 39086 | apogami | 999999 |
+| 39087 | apoge | 999999 |
+| 39088 | apogi | 999999 |
+| 39089 | apograf | 999999 |
+| 39090 | apojove | 999999 |
+| 39091 | apok | 999999 |
+| 39092 | apok gayoh | 999999 |
+| 39093 | apokalips | 999999 |
+| 39094 | apokaliptik | 999999 |
+| 39095 | apokdim | 999999 |
+| 39096 | apoking | 999999 |
+| 39097 | apokop | 999999 |
+| 39098 | apokope | 999999 |
+| 39099 | apokrifa | 999999 |
+| 39100 | apokrin | 999999 |
+| 39101 | apokromatik | 999999 |
+| 39102 | apole | 999999 |
+| 39103 | apolipoprotein | 999999 |
+| 39104 | apolitis | 999999 |
+| 39105 | apolo | 999999 |
+| 39106 | apologet | 999999 |
+| 39107 | apologetika | 999999 |
+| 39108 | apologetis | 999999 |
+| 39109 | apologi | 999999 |
+| 39110 | apologia | 999999 |
+| 39111 | apolot | 999999 |
+| 39112 | apomik | 999999 |
+| 39113 | apomiksis | 999999 |
+| 39114 | apomiktik | 999999 |
+| 39115 | apomorfin | 999999 |
+| 39116 | apon | 999999 |
+| 39117 | aponeurosis | 999999 |
+| 39118 | apono nusa | 999999 |
+| 39119 | apoplas | 999999 |
+| 39120 | apopleksi | 999999 |
+| 39121 | apopleksia | 999999 |
+| 39122 | apoprotein | 999999 |
+| 39123 | apoptosis | 999999 |
+| 39124 | aporia | 999999 |
+| 39125 | aporisma | 999999 |
+| 39126 | aposematik | 999999 |
+| 39127 | aposematisme | 999999 |
+| 39128 | aposia | 999999 |
+| 39129 | aposiopesis | 999999 |
+| 39130 | aposisi | 999999 |
+| 39131 | aposisi penuh | 999999 |
+| 39132 | aposisi rapat | 999999 |
+| 39133 | aposisi renggang | 999999 |
+| 39134 | aposisi restriktif | 999999 |
+| 39135 | aposisi sebagian | 999999 |
+| 39136 | aposisi takrestriktif | 999999 |
+| 39137 | aposisional | 999999 |
+| 39138 | apositia | 999999 |
+| 39139 | apositif | 999999 |
+| 39140 | aposori | 999999 |
+| 39141 | apostasi | 999999 |
+| 39142 | apostel | 999999 |
+| 39143 | aposteriori | 999999 |
+| 39144 | apostilb | 999999 |
+| 39145 | apostile | 999999 |
+| 39146 | apostolat | 999999 |
+| 39147 | apostolik | 999999 |
+| 39148 | apostrof | 999999 |
+| 39149 | apotegma | 999999 |
+| 39150 | apotek hidup | 999999 |
+| 39151 | apotek jaringan | 999999 |
+| 39152 | apotema | 999999 |
+| 39153 | apotemnofilia | 999999 |
+| 39154 | apotesium | 999999 |
+| 39155 | apotheosis | 999999 |
+| 39156 | apoyando | 999999 |
+| 39157 | app | 999999 |
+| 39158 | appaksi | 999999 |
+| 39159 | appamādo ca dhammesu | 999999 |
+| 39160 | apparatus criticus | 999999 |
+| 39161 | appetizer | 999999 |
+| 39162 | appi | 999999 |
+| 39163 | appsi | 999999 |
+| 39164 | appu | 999999 |
+| 39165 | apraisal | 999999 |
+| 39166 | aprak | 999999 |
+| 39167 | apraksi | 999999 |
+| 39168 | apraksia | 999999 |
+| 39169 | apraksia bicara | 999999 |
+| 39170 | apraksia bukofasial | 999999 |
+| 39171 | apraksia ideasional | 999999 |
+| 39172 | apraksia ideomotor | 999999 |
+| 39173 | apraksia konseptual | 999999 |
+| 39174 | apraksia konstruksional | 999999 |
+| 39175 | apraksia okulomotor | 999999 |
+| 39176 | apraksia oral | 999999 |
+| 39177 | apraksia orofasial | 999999 |
+| 39178 | apraksia tungkai kinetik | 999999 |
+| 39179 | apraksia verbal | 999999 |
+| 39180 | aprania | 999999 |
+| 39181 | apresiasi diri | 999999 |
+| 39182 | apresiasi ekonomi | 999999 |
+| 39183 | apresiasi sastra | 999999 |
+| 39184 | apresiasi seni | 999999 |
+| 39185 | apresiatif | 999999 |
+| 39186 | apresiator | 999999 |
+| 39187 | apresorium | 999999 |
+| 39188 | aprikot | 999999 |
+| 39189 | april mop | 999999 |
+| 39190 | aprindo | 999999 |
+| 39191 | apriori | 999999 |
+| 39192 | aprit | 999999 |
+| 39193 | aprit-apritan | 999999 |
+| 39194 | aprobi | 999999 |
+| 39195 | aproksimal | 999999 |
+| 39196 | aproksiman | 999999 |
+| 39197 | aproksimasi | 999999 |
+| 39198 | apron menyusui | 999999 |
+| 39199 | apropriasi | 999999 |
+| 39200 | aproseksia | 999999 |
+| 39201 | apruk | 999999 |
+| 39202 | aps | 999999 |
+| 39203 | apsar | 999999 |
+| 39204 | apsara | 999999 |
+| 39205 | apsara wanimi | 999999 |
+| 39206 | apsari | 999999 |
+| 39207 | apsidal | 999999 |
+| 39208 | apsis | 999999 |
+| 39209 | apstra | 999999 |
+| 39210 | apt. | 999999 |
+| 39211 | aptasi | 999999 |
+| 39212 | apter | 999999 |
+| 39213 | apterigota | 999999 |
+| 39214 | apti | 999999 |
+| 39215 | aptika | 999999 |
+| 39216 | aptindo | 999999 |
+| 39217 | aptisi | 999999 |
+| 39218 | aptri | 999999 |
+| 39219 | aptrindo | 999999 |
+| 39220 | aptronim | 999999 |
+| 39221 | apu along | 999999 |
+| 39222 | apu-apu | 999999 |
+| 39223 | apuh | 999999 |
+| 39224 | apuhu’ | 999999 |
+| 39225 | apuk amot | 999999 |
+| 39226 | apula | 999999 |
+| 39227 | apun | 999999 |
+| 39228 | apung-apung | 999999 |
+| 39229 | apung-apung buih | 999999 |
+| 39230 | apungan | 999999 |
+| 39231 | apungan benua | 999999 |
+| 39232 | apungan lempeng | 999999 |
+| 39233 | apungan litoral | 999999 |
+| 39234 | apuran | 999999 |
+| 39235 | apus darah tepi | 999999 |
+| 39236 | apusbuntut | 999999 |
+| 39237 | aput | 999999 |
+| 39238 | aputan | 999999 |
+| 39239 | apwil | 999999 |
+| 39240 | aqid | 999999 |
+| 39241 | aqiqah | 999999 |
+| 39242 | aqua fortis | 999999 |
+| 39243 | aqua pumpaginis | 999999 |
+| 39244 | aqua vitae | 999999 |
+| 39245 | aquaponik | 999999 |
+| 39246 | aquavit | 999999 |
+| 39247 | aquila | 999999 |
+| 39248 | ar-ra'd | 999999 |
+| 39249 | ar-rahim | 999999 |
+| 39250 | ar-rahman | 999999 |
+| 39251 | ar-razzaq | 999999 |
+| 39252 | ar-rum | 999999 |
+| 39253 | ara kelebuk | 999999 |
+| 39254 | ara sungsang | 999999 |
+| 39255 | ara timor | 999999 |
+| 39256 | ara-ara | 999999 |
+| 39257 | arab fusha | 999999 |
+| 39258 | arab gundul | 999999 |
+| 39259 | arab saudi | 999999 |
+| 39260 | arababu | 999999 |
+| 39261 | arabahu | 999999 |
+| 39262 | araban | 999999 |
+| 39263 | arabes | 999999 |
+| 39264 | arabeska | 999999 |
+| 39265 | arabi | 999999 |
+| 39266 | arabinosa | 999999 |
+| 39267 | arabisasi | 999999 |
+| 39268 | arabofon | 999999 |
+| 39269 | arad | 999999 |
+| 39270 | aradan | 999999 |
+| 39271 | aragonit | 999999 |
+| 39272 | arah angin | 999999 |
+| 39273 | arah depan | 999999 |
+| 39274 | arah gelombang | 999999 |
+| 39275 | arah jam | 999999 |
+| 39276 | arah jarum jam | 999999 |
+| 39277 | arah ke | 999999 |
+| 39278 | arah lindungan angin | 999999 |
+| 39279 | arah meridian | 999999 |
+| 39280 | arah pengembangan | 999999 |
+| 39281 | arah perkembangan | 999999 |
+| 39282 | arah serat | 999999 |
+| 39283 | arah tujuan | 999999 |
+| 39284 | arah usaha | 999999 |
+| 39285 | arah-arah | 999999 |
+| 39286 | arahan luar diri | 999999 |
+| 39287 | arahan panggung | 999999 |
+| 39288 | arahat | 999999 |
+| 39289 | arai | 999999 |
+| 39290 | arai boras | 999999 |
+| 39291 | arai pinang | 999999 |
+| 39292 | arajang | 999999 |
+| 39293 | arak api | 999999 |
+| 39294 | arak bako | 999999 |
+| 39295 | arak bali | 999999 |
+| 39296 | arak gedang | 999999 |
+| 39297 | arak jawa | 999999 |
+| 39298 | arak jolen | 999999 |
+| 39299 | arak obat | 999999 |
+| 39300 | arak-arakan | 999999 |
+| 39301 | arak-arakan kereta | 999999 |
+| 39302 | arak-arakan obor | 999999 |
+| 39303 | arakam | 999999 |
+| 39304 | arakibutirofobia | 999999 |
+| 39305 | arakin | 999999 |
+| 39306 | araknida | 999999 |
+| 39307 | araknitis | 999999 |
+| 39308 | araknofobia | 999999 |
+| 39309 | araknoid | 999999 |
+| 39310 | araknologi | 999999 |
+| 39311 | aral gendala | 999999 |
+| 39312 | aral melintang | 999999 |
+| 39313 | aral menggalang | 999999 |
+| 39314 | aral ruang | 999999 |
+| 39315 | aralia | 999999 |
+| 39316 | aram temaram | 999999 |
+| 39317 | aram-aram | 999999 |
+| 39318 | arama | 999999 |
+| 39319 | aramaik | 999999 |
+| 39320 | aramba | 999999 |
+| 39321 | arambasi | 999999 |
+| 39322 | arame | 999999 |
+| 39323 | aramid | 999999 |
+| 39324 | aramokun | 999999 |
+| 39325 | aramrat | 999999 |
+| 39326 | aran | 999999 |
+| 39327 | arancini | 999999 |
+| 39328 | arandai | 999999 |
+| 39329 | araneologi | 999999 |
+| 39330 | arang aktif | 999999 |
+| 39331 | arang bambu | 999999 |
+| 39332 | arang batok | 999999 |
+| 39333 | arang batu | 999999 |
+| 39334 | arang habis, besi binasa | 999999 |
+| 39335 | arang itu jikalau dibasuh dng air mawar sekalipun, tiada akan putih | 999999 |
+| 39336 | arang jiwir | 999999 |
+| 39337 | arang kayu | 999999 |
+| 39338 | arang lemak | 999999 |
+| 39339 | arang pala | 999999 |
+| 39340 | arang para | 999999 |
+| 39341 | arang periuk | 999999 |
+| 39342 | arang sekam | 999999 |
+| 39343 | arang suwel | 999999 |
+| 39344 | arang-arang | 999999 |
+| 39345 | arang-arang kambang | 999999 |
+| 39346 | arangan | 999999 |
+| 39347 | arani | 999999 |
+| 39348 | aransir | 999999 |
+| 39349 | arantulir | 999999 |
+| 39350 | aranyaka | 999999 |
+| 39351 | aranyakanda | 999999 |
+| 39352 | arapaima | 999999 |
+| 39353 | arapota | 999999 |
+| 39354 | araro | 999999 |
+| 39355 | ararut | 999999 |
+| 39356 | aras kerdan | 999999 |
+| 39357 | aras lutut | 999999 |
+| 39358 | aras tenaga | 999999 |
+| 39359 | aras trop | 999999 |
+| 39360 | aras-aras | 999999 |
+| 39361 | arasy | 999999 |
+| 39362 | arat | 999999 |
+| 39363 | arat sabulungan | 999999 |
+| 39364 | arataia | 999999 |
+| 39365 | arate | 999999 |
+| 39366 | arateng | 999999 |
+| 39367 | ārati | 999999 |
+| 39368 | arau | 999999 |
+| 39369 | arau batu | 999999 |
+| 39370 | arau hujan panas | 999999 |
+| 39371 | arauni | 999999 |
+| 39372 | arawak | 999999 |
+| 39373 | aray | 999999 |
+| 39374 | arbab | 999999 |
+| 39375 | arbamustakmir | 999999 |
+| 39376 | arbeba | 999999 |
+| 39377 | arbei | 999999 |
+| 39378 | arbiter | 999999 |
+| 39379 | arbiter hubungan industrial | 999999 |
+| 39380 | arbitrase akhir | 999999 |
+| 39381 | arbitrase hubungan industrial | 999999 |
+| 39382 | arbitrase institusional | 999999 |
+| 39383 | arbitrase sementara | 999999 |
+| 39384 | arbitrase wesel | 999999 |
+| 39385 | arbitrasi | 999999 |
+| 39386 | arbitrator | 999999 |
+| 39387 | arbitrer | 999999 |
+| 39388 | arbitrium judicis | 999999 |
+| 39389 | arboi | 999999 |
+| 39390 | arbor | 999999 |
+| 39391 | arboreal | 999999 |
+| 39392 | arboretum | 999999 |
+| 39393 | arborikultur | 999999 |
+| 39394 | arboris | 999999 |
+| 39395 | arborisida | 999999 |
+| 39396 | arbovirus | 999999 |
+| 39397 | arbuskul | 999999 |
+| 39398 | arbuskula | 999999 |
+| 39399 | arbutin | 999999 |
+| 39400 | arca budha | 999999 |
+| 39401 | arca loga | 999999 |
+| 39402 | arcanam | 999999 |
+| 39403 | arcapada | 999999 |
+| 39404 | arcas | 999999 |
+| 39405 | ardacandra | 999999 |
+| 39406 | ardang | 999999 |
+| 39407 | ardap | 999999 |
+| 39408 | ardat | 999999 |
+| 39409 | arde | 999999 |
+| 39410 | ardem | 999999 |
+| 39411 | ardok | 999999 |
+| 39412 | ards | 999999 |
+| 39413 | arduk | 999999 |
+| 39414 | are au | 999999 |
+| 39415 | are lancor | 999999 |
+| 39416 | are suhe | 999999 |
+| 39417 | are-are pasar | 999999 |
+| 39418 | area akting | 999999 |
+| 39419 | area atas panggung | 999999 |
+| 39420 | area berjalan aktor | 999999 |
+| 39421 | area bersinyal | 999999 |
+| 39422 | area broca | 999999 |
+| 39423 | area buta | 999999 |
+| 39424 | area cadangan | 999999 |
+| 39425 | area dasar | 999999 |
+| 39426 | area gambut | 999999 |
+| 39427 | area genital | 999999 |
+| 39428 | area hijau | 999999 |
+| 39429 | area hutan | 999999 |
+| 39430 | area inkubasi | 999999 |
+| 39431 | area kemah | 999999 |
+| 39432 | area kerja normal | 999999 |
+| 39433 | area kewanitaan | 999999 |
+| 39434 | area klaim bagasi | 999999 |
+| 39435 | area komersial | 999999 |
+| 39436 | area konservasi | 999999 |
+| 39437 | area konsesi | 999999 |
+| 39438 | area lampu akting | 999999 |
+| 39439 | area laut kutub | 999999 |
+| 39440 | area panggung | 999999 |
+| 39441 | area pascakonflik | 999999 |
+| 39442 | area pasif | 999999 |
+| 39443 | area pemilahan | 999999 |
+| 39444 | area pemotongan | 999999 |
+| 39445 | area penalti | 999999 |
+| 39446 | area pencahayaan | 999999 |
+| 39447 | area pendaratan | 999999 |
+| 39448 | area penyangga | 999999 |
+| 39449 | area publik | 999999 |
+| 39450 | area rehat | 999999 |
+| 39451 | area rekreasi | 999999 |
+| 39452 | area resapan | 999999 |
+| 39453 | area sensitif | 999999 |
+| 39454 | area terbuka | 999999 |
+| 39455 | area tumbuh | 999999 |
+| 39456 | area udara terbatas | 999999 |
+| 39457 | area umum | 999999 |
+| 39458 | area vital | 999999 |
+| 39459 | area warisan dunia | 999999 |
+| 39460 | area wisata | 999999 |
+| 39461 | areal penggunaan lain | 999999 |
+| 39462 | areba | 999999 |
+| 39463 | aredeseng | 999999 |
+| 39464 | areh | 999999 |
+| 39465 | arem-arem | 999999 |
+| 39466 | aren late | 999999 |
+| 39467 | arena balap | 999999 |
+| 39468 | arena perlombaan | 999999 |
+| 39469 | arena rekreasi | 999999 |
+| 39470 | arena remaja | 999999 |
+| 39471 | arena tanding | 999999 |
+| 39472 | arenavirus | 999999 |
+| 39473 | arence | 999999 |
+| 39474 | areng | 999999 |
+| 39475 | arenga | 999999 |
+| 39476 | arenotoki | 999999 |
+| 39477 | areografi | 999999 |
+| 39478 | areola | 999999 |
+| 39479 | areolar | 999999 |
+| 39480 | areometer | 999999 |
+| 39481 | areopagus | 999999 |
+| 39482 | areosentrik | 999999 |
+| 39483 | arep | 999999 |
+| 39484 | arep garang nanging garing | 999999 |
+| 39485 | arep jamure, emoh watange | 999999 |
+| 39486 | arepa | 999999 |
+| 39487 | arepet | 999999 |
+| 39488 | arere | 999999 |
+| 39489 | arerut | 999999 |
+| 39490 | arestasi | 999999 |
+| 39491 | areta | 999999 |
+| 39492 | arete | 999999 |
+| 39493 | aretifisme | 999999 |
+| 39494 | arfak | 999999 |
+| 39495 | arfid | 999999 |
+| 39496 | arg | 999999 |
+| 39497 | argari | 999999 |
+| 39498 | argentinosaurus | 999999 |
+| 39499 | argentit | 999999 |
+| 39500 | argentometri | 999999 |
+| 39501 | argentum | 999999 |
+| 39502 | argilan | 999999 |
+| 39503 | argilik | 999999 |
+| 39504 | argilit | 999999 |
+| 39505 | arginase | 999999 |
+| 39506 | arginin | 999999 |
+| 39507 | arginina | 999999 |
+| 39508 | argiria | 999999 |
+| 39509 | argirodit | 999999 |
+| 39510 | argirofilik | 999999 |
+| 39511 | argo navis | 999999 |
+| 39512 | argol | 999999 |
+| 39513 | argometer | 999999 |
+| 39514 | argon | 999999 |
+| 39515 | argopuro | 999999 |
+| 39516 | argot | 999999 |
+| 39517 | argumen deduktif | 999999 |
+| 39518 | argumen filosofis | 999999 |
+| 39519 | argumen keteraturan | 999999 |
+| 39520 | argumen logis | 999999 |
+| 39521 | argumen rasional | 999999 |
+| 39522 | argumen skeptis | 999999 |
+| 39523 | argumen tandingan | 999999 |
+| 39524 | argumen teologis | 999999 |
+| 39525 | argumentasi ilmiah | 999999 |
+| 39526 | argumentasi lisan | 999999 |
+| 39527 | argumentasi tertulis | 999999 |
+| 39528 | argumentati gratia | 999999 |
+| 39529 | argumentatif | 999999 |
+| 39530 | arguni | 999999 |
+| 39531 | arhanud | 999999 |
+| 39532 | arhanudber | 999999 |
+| 39533 | arhanudri | 999999 |
+| 39534 | arhanudse | 999999 |
+| 39535 | arhir | 999999 |
+| 39536 | ari-ari | 999999 |
+| 39537 | ariah | 999999 |
+| 39538 | arianga | 999999 |
+| 39539 | arianisme | 999999 |
+| 39540 | ariari | 999999 |
+| 39541 | ariarion | 999999 |
+| 39542 | ariboflavinosis | 999999 |
+| 39543 | arid | 999999 |
+| 39544 | aridifikasi | 999999 |
+| 39545 | aridisol | 999999 |
+| 39546 | ariditas | 999999 |
+| 39547 | ariepiglotik | 999999 |
+| 39548 | arif billah | 999999 |
+| 39549 | arigol | 999999 |
+| 39550 | arih | 999999 |
+| 39551 | aril | 999999 |
+| 39552 | arilodia | 999999 |
+| 39553 | arilus | 999999 |
+| 39554 | arimbi | 999999 |
+| 39555 | aring | 999999 |
+| 39556 | arip | 999999 |
+| 39557 | aripiprazole | 999999 |
+| 39558 | arirang | 999999 |
+| 39559 | aris tanewang | 999999 |
+| 39560 | arisan daging | 999999 |
+| 39561 | arisan indeks | 999999 |
+| 39562 | arisan kurban | 999999 |
+| 39563 | aristokrasi | 999999 |
+| 39564 | aristokrasi tenaga kerja | 999999 |
+| 39565 | aristokrat | 999999 |
+| 39566 | aristokratis | 999999 |
+| 39567 | aristotelianisme | 999999 |
+| 39568 | aristotipe | 999999 |
+| 39569 | arit | 999999 |
+| 39570 | arit bulu ayam | 999999 |
+| 39571 | arit kembang turi | 999999 |
+| 39572 | arit salaben | 999999 |
+| 39573 | arit takabuwan | 999999 |
+| 39574 | aritenoid | 999999 |
+| 39575 | aritmetik | 999999 |
+| 39576 | aritmetika | 999999 |
+| 39577 | aritmetika biner | 999999 |
+| 39578 | aritmetika modular | 999999 |
+| 39579 | aritmetis | 999999 |
+| 39580 | aritmia | 999999 |
+| 39581 | aritmia atrium | 999999 |
+| 39582 | aritmia maligna | 999999 |
+| 39583 | aritmia supraventrikular | 999999 |
+| 39584 | aritmia ventrikel | 999999 |
+| 39585 | aritmik | 999999 |
+| 39586 | aritmofobia | 999999 |
+| 39587 | ariy kabelai | 999999 |
+| 39588 | ariya | 999999 |
+| 39589 | ariya aṭṭhaṅgika magga | 999999 |
+| 39590 | ariyasaccāna dassanaṁ | 999999 |
+| 39591 | arja | 999999 |
+| 39592 | arjang | 999999 |
+| 39593 | arjer | 999999 |
+| 39594 | arjunawiwaha | 999999 |
+| 39595 | arkade | 999999 |
+| 39596 | arkade hotel | 999999 |
+| 39597 | arkae | 999999 |
+| 39598 | arkaekum | 999999 |
+| 39599 | arkais | 999999 |
+| 39600 | arkaisme | 999999 |
+| 39601 | arkalang | 999999 |
+| 39602 | arkamnyahke | 999999 |
+| 39603 | arkaran | 999999 |
+| 39604 | arkati | 999999 |
+| 39605 | arkea | 999999 |
+| 39606 | arkean | 999999 |
+| 39607 | arkegonium | 999999 |
+| 39608 | arken | 999999 |
+| 39609 | arkenteron | 999999 |
+| 39610 | arkeoastronomi | 999999 |
+| 39611 | arkeobakteri | 999999 |
+| 39612 | arkeobotani | 999999 |
+| 39613 | arkeologi analitis | 999999 |
+| 39614 | arkeologi eksperimental | 999999 |
+| 39615 | arkeologi forensik | 999999 |
+| 39616 | arkeologi industri | 999999 |
+| 39617 | arkeologi kesejarahan | 999999 |
+| 39618 | arkeologi klasik | 999999 |
+| 39619 | arkeologi kognitif | 999999 |
+| 39620 | arkeologi lanskap | 999999 |
+| 39621 | arkeologi lapangan | 999999 |
+| 39622 | arkeologi lingkungan | 999999 |
+| 39623 | arkeologi maritim | 999999 |
+| 39624 | arkeologi penyelamatan | 999999 |
+| 39625 | arkeologi prasejarah | 999999 |
+| 39626 | arkeologi publik | 999999 |
+| 39627 | arkeologi religi | 999999 |
+| 39628 | arkeologi spasial | 999999 |
+| 39629 | arkeologika | 999999 |
+| 39630 | arkeologis | 999999 |
+| 39631 | arkeomagnetisme | 999999 |
+| 39632 | arkeozoikum | 999999 |
+| 39633 | arkeozoologi | 999999 |
+| 39634 | arkerik amtuman | 999999 |
+| 39635 | arketip | 999999 |
+| 39636 | arketipal | 999999 |
+| 39637 | arketipe | 999999 |
+| 39638 | arkian | 999999 |
+| 39639 | arkifonem | 999999 |
+| 39640 | arkikarp | 999999 |
+| 39641 | arkileksem | 999999 |
+| 39642 | arkitraf | 999999 |
+| 39643 | arkitrev | 999999 |
+| 39644 | arko | 999999 |
+| 39645 | arkonologi | 999999 |
+| 39646 | arkosaurus | 999999 |
+| 39647 | arkose | 999999 |
+| 39648 | arktika | 999999 |
+| 39649 | arktofili | 999999 |
+| 39650 | arkturus | 999999 |
+| 39651 | arku | 999999 |
+| 39652 | arkuata | 999999 |
+| 39653 | arkunel | 999999 |
+| 39654 | arkus | 999999 |
+| 39655 | arkus juvenilis | 999999 |
+| 39656 | arkus kornea | 999999 |
+| 39657 | arkus senilis | 999999 |
+| 39658 | arlelang | 999999 |
+| 39659 | arlima | 999999 |
+| 39660 | arlindo | 999999 |
+| 39661 | arlito | 999999 |
+| 39662 | arloji pintar | 999999 |
+| 39663 | armabar | 999999 |
+| 39664 | armadilo | 999999 |
+| 39665 | armagedon | 999999 |
+| 39666 | armah | 999999 |
+| 39667 | armata | 999999 |
+| 39668 | armati sarma | 999999 |
+| 39669 | armatim | 999999 |
+| 39670 | armatur | 999999 |
+| 39671 | armed | 999999 |
+| 39672 | armel | 999999 |
+| 39673 | armi | 999999 |
+| 39674 | armida | 999999 |
+| 39675 | arminianisme | 999999 |
+| 39676 | armorer | 999999 |
+| 39677 | armos | 999999 |
+| 39678 | armuzna | 999999 |
+| 39679 | army look | 999999 |
+| 39680 | arnal | 999999 |
+| 39681 | arnguir | 999999 |
+| 39682 | arnia | 999999 |
+| 39683 | arnika | 999999 |
+| 39684 | arnis | 999999 |
+| 39685 | arnong | 999999 |
+| 39686 | arnu | 999999 |
+| 39687 | arobob | 999999 |
+| 39688 | aroganisme | 999999 |
+| 39689 | arogansi kekuasaan | 999999 |
+| 39690 | arogansi politik | 999999 |
+| 39691 | arok | 999999 |
+| 39692 | arolium | 999999 |
+| 39693 | aroma kosmetik | 999999 |
+| 39694 | aroma laut | 999999 |
+| 39695 | aroma susu | 999999 |
+| 39696 | aroma terapi | 999999 |
+| 39697 | aromantis | 999999 |
+| 39698 | aromaterapi | 999999 |
+| 39699 | aromaterapis | 999999 |
+| 39700 | aromatik | 999999 |
+| 39701 | aromatisasi | 999999 |
+| 39702 | aromatisitas | 999999 |
+| 39703 | arombai | 999999 |
+| 39704 | aron mulud | 999999 |
+| 39705 | aronan | 999999 |
+| 39706 | arondisemen | 999999 |
+| 39707 | arong | 999999 |
+| 39708 | arongan | 999999 |
+| 39709 | aropisme | 999999 |
+| 39710 | aropop | 999999 |
+| 39711 | arorop | 999999 |
+| 39712 | arorut | 999999 |
+| 39713 | arowa | 999999 |
+| 39714 | arowana | 999999 |
+| 39715 | arowon | 999999 |
+| 39716 | arozdoce | 999999 |
+| 39717 | arpaukai | 999999 |
+| 39718 | arpegio | 999999 |
+| 39719 | arpus | 999999 |
+| 39720 | arput | 999999 |
+| 39721 | arquebus | 999999 |
+| 39722 | arrivederci | 999999 |
+| 39723 | arrivée | 999999 |
+| 39724 | ars longa, vita brevis | 999999 |
+| 39725 | ars. | 999999 |
+| 39726 | arsakal | 999999 |
+| 39727 | arsap | 999999 |
+| 39728 | arsen | 999999 |
+| 39729 | arsen putih | 999999 |
+| 39730 | arsenat | 999999 |
+| 39731 | arseng | 999999 |
+| 39732 | arsenida | 999999 |
+| 39733 | arsenik | 999999 |
+| 39734 | arsenik anorganik | 999999 |
+| 39735 | arsenik trioksida | 999999 |
+| 39736 | arsenikum | 999999 |
+| 39737 | arsenit | 999999 |
+| 39738 | arsenopirit | 999999 |
+| 39739 | arsi | 999999 |
+| 39740 | arsik | 999999 |
+| 39741 | arsina | 999999 |
+| 39742 | arsinum | 999999 |
+| 39743 | arsip aktif | 999999 |
+| 39744 | arsip audio | 999999 |
+| 39745 | arsip audio visual | 999999 |
+| 39746 | arsip biasa | 999999 |
+| 39747 | arsip dinamis | 999999 |
+| 39748 | arsip duplikasi | 999999 |
+| 39749 | arsip elektronik | 999999 |
+| 39750 | arsip film | 999999 |
+| 39751 | arsip foto | 999999 |
+| 39752 | arsip inaktif | 999999 |
+| 39753 | arsip konvensional | 999999 |
+| 39754 | arsip rahasia | 999999 |
+| 39755 | arsip statis | 999999 |
+| 39756 | arsip terbatas | 999999 |
+| 39757 | arsip terjaga | 999999 |
+| 39758 | arsip umum | 999999 |
+| 39759 | arsip utuh | 999999 |
+| 39760 | arsip video | 999999 |
+| 39761 | arsip vital | 999999 |
+| 39762 | arsiparis | 999999 |
+| 39763 | arsiparis terampil | 999999 |
+| 39764 | arsipelago | 999999 |
+| 39765 | arsir | 999999 |
+| 39766 | arsiran | 999999 |
+| 39767 | arsis | 999999 |
+| 39768 | arsitektonik | 999999 |
+| 39769 | arsitektur berkelanjutan | 999999 |
+| 39770 | arsitektur bioklimatik | 999999 |
+| 39771 | arsitektur gotik | 999999 |
+| 39772 | arsitektur jaringan | 999999 |
+| 39773 | arsitektur kontekstual | 999999 |
+| 39774 | arsitektur modern | 999999 |
+| 39775 | arsitektur pascamodernisme | 999999 |
+| 39776 | arsitektur sistem informasi | 999999 |
+| 39777 | arsitektur terbuka | 999999 |
+| 39778 | arsitektur tradisional | 999999 |
+| 39779 | arsitektur vernakular | 999999 |
+| 39780 | arsitektural | 999999 |
+| 39781 | arsitektural akustik | 999999 |
+| 39782 | arsitraf | 999999 |
+| 39783 | arsobo | 999999 |
+| 39784 | arson | 999999 |
+| 39785 | arsonfobia | 999999 |
+| 39786 | arsonis | 999999 |
+| 39787 | arsu | 999999 |
+| 39788 | art. | 999999 |
+| 39789 | arta | 999999 |
+| 39790 | artayasa | 999999 |
+| 39791 | arte | 999999 |
+| 39792 | artefak litik | 999999 |
+| 39793 | artefak magis | 999999 |
+| 39794 | artefak statistik | 999999 |
+| 39795 | artefaktual | 999999 |
+| 39796 | artemia | 999999 |
+| 39797 | artemisia | 999999 |
+| 39798 | artemisinin | 999999 |
+| 39799 | arteri karotid | 999999 |
+| 39800 | arteri karotis | 999999 |
+| 39801 | arteri koroner | 999999 |
+| 39802 | arteri primer | 999999 |
+| 39803 | arteri pulmonal | 999999 |
+| 39804 | arteri renalis | 999999 |
+| 39805 | arteri temporal | 999999 |
+| 39806 | arteriografi | 999999 |
+| 39807 | arteriogram | 999999 |
+| 39808 | arteriol | 999999 |
+| 39809 | arteriola | 999999 |
+| 39810 | arteriologi | 999999 |
+| 39811 | arteriosklerosis | 999999 |
+| 39812 | arteriosus | 999999 |
+| 39813 | arteritis | 999999 |
+| 39814 | arteritis takayasu | 999999 |
+| 39815 | arteritis temporal | 999999 |
+| 39816 | arterosklerosis | 999999 |
+| 39817 | artesis | 999999 |
+| 39818 | artesunate | 999999 |
+| 39819 | artetis | 999999 |
+| 39820 | artia | 999999 |
+| 39821 | articok | 999999 |
+| 39822 | artifaktual | 999999 |
+| 39823 | artifisialitas | 999999 |
+| 39824 | artik | 999999 |
+| 39825 | artikel karet | 999999 |
+| 39826 | artikel partitif | 999999 |
+| 39827 | artikel taktentu | 999999 |
+| 39828 | artikel tentu | 999999 |
+| 39829 | artikula | 999999 |
+| 39830 | artikular | 999999 |
+| 39831 | artikulasi | 999999 |
+| 39832 | artikulasi politik | 999999 |
+| 39833 | artikulasi primer | 999999 |
+| 39834 | artikulasi sekunder | 999999 |
+| 39835 | artikulatif | 999999 |
+| 39836 | artikulatio | 999999 |
+| 39837 | artikulator | 999999 |
+| 39838 | artikulator aktif | 999999 |
+| 39839 | artikulator pasif | 999999 |
+| 39840 | artikulatoris | 999999 |
+| 39841 | artileri bantuan | 999999 |
+| 39842 | artileri gunung | 999999 |
+| 39843 | artileri medan | 999999 |
+| 39844 | artileri pertahanan udara | 999999 |
+| 39845 | artileri tarik | 999999 |
+| 39846 | artiodaktil | 999999 |
+| 39847 | artis ibu kota | 999999 |
+| 39848 | artis magang | 999999 |
+| 39849 | artis papan atas | 999999 |
+| 39850 | artis tamu | 999999 |
+| 39851 | artisan | 999999 |
+| 39852 | artisanal | 999999 |
+| 39853 | artisyok | 999999 |
+| 39854 | artlap | 999999 |
+| 39855 | artona | 999999 |
+| 39856 | artotek | 999999 |
+| 39857 | artralgia | 999999 |
+| 39858 | artritis | 999999 |
+| 39859 | artritis degeneratif | 999999 |
+| 39860 | artritis juvenil | 999999 |
+| 39861 | artritis reumatoid | 999999 |
+| 39862 | artrobrankium | 999999 |
+| 39863 | artrodesis | 999999 |
+| 39864 | artrogram | 999999 |
+| 39865 | artrok | 999999 |
+| 39866 | artrokinematik | 999999 |
+| 39867 | artrokonidium | 999999 |
+| 39868 | artrologi | 999999 |
+| 39869 | artropati | 999999 |
+| 39870 | artropati hemofilik | 999999 |
+| 39871 | artroplasti | 999999 |
+| 39872 | artropoda | 999999 |
+| 39873 | artropodologi | 999999 |
+| 39874 | artrosentesis | 999999 |
+| 39875 | artroskop | 999999 |
+| 39876 | artroskopi | 999999 |
+| 39877 | artrospora | 999999 |
+| 39878 | aru siram | 999999 |
+| 39879 | aru-aru | 999999 |
+| 39880 | aruan | 999999 |
+| 39881 | aruan tasik | 999999 |
+| 39882 | aruba | 999999 |
+| 39883 | arubah | 999999 |
+| 39884 | arubos | 999999 |
+| 39885 | aruda | 999999 |
+| 39886 | arugula | 999999 |
+| 39887 | aruh | 999999 |
+| 39888 | aruh madihin | 999999 |
+| 39889 | aruhaha | 999999 |
+| 39890 | aruhan | 999999 |
+| 39891 | arui | 999999 |
+| 39892 | arui-mor | 999999 |
+| 39893 | aruk | 999999 |
+| 39894 | aruk berete | 999999 |
+| 39895 | arul | 999999 |
+| 39896 | arum dalu | 999999 |
+| 39897 | arum manis | 999999 |
+| 39898 | aruman | 999999 |
+| 39899 | arumba | 999999 |
+| 39900 | arumbae | 999999 |
+| 39901 | arumbare | 999999 |
+| 39902 | arumpigi | 999999 |
+| 39903 | aruna | 999999 |
+| 39904 | arung gisgis | 999999 |
+| 39905 | arung jeram | 999999 |
+| 39906 | arung palili | 999999 |
+| 39907 | arung-arungan | 999999 |
+| 39908 | arungan | 999999 |
+| 39909 | arunika | 999999 |
+| 39910 | arupadatu | 999999 |
+| 39911 | arupako | 999999 |
+| 39912 | arupera | 999999 |
+| 39913 | aruping | 999999 |
+| 39914 | arur | 999999 |
+| 39915 | aruri | 999999 |
+| 39916 | aruris | 999999 |
+| 39917 | arurung | 999999 |
+| 39918 | arus agulhas | 999999 |
+| 39919 | arus air | 999999 |
+| 39920 | arus akibat angin | 999999 |
+| 39921 | arus alaska | 999999 |
+| 39922 | arus angin barat | 999999 |
+| 39923 | arus angola | 999999 |
+| 39924 | arus atas | 999999 |
+| 39925 | arus australia timur | 999999 |
+| 39926 | arus balik | 999999 |
+| 39927 | arus balik bawah | 999999 |
+| 39928 | arus balikan | 999999 |
+| 39929 | arus barang | 999999 |
+| 39930 | arus bawah | 999999 |
+| 39931 | arus berpulsa | 999999 |
+| 39932 | arus bolak-balik | 999999 |
+| 39933 | arus brasil | 999999 |
+| 39934 | arus california | 999999 |
+| 39935 | arus cromwell | 999999 |
+| 39936 | arus dasar | 999999 |
+| 39937 | arus davidson | 999999 |
+| 39938 | arus deras | 999999 |
+| 39939 | arus dingin | 999999 |
+| 39940 | arus ekonomi | 999999 |
+| 39941 | arus ekuatorial | 999999 |
+| 39942 | arus emiter | 999999 |
+| 39943 | arus florida | 999999 |
+| 39944 | arus gelap | 999999 |
+| 39945 | arus geostrofik | 999999 |
+| 39946 | arus globalisasi | 999999 |
+| 39947 | arus golakan | 999999 |
+| 39948 | arus greenland timur | 999999 |
+| 39949 | arus horizontal | 999999 |
+| 39950 | arus imbas | 999999 |
+| 39951 | arus induksi | 999999 |
+| 39952 | arus inersia | 999999 |
+| 39953 | arus informasi | 999999 |
+| 39954 | arus kalifornia | 999999 |
+| 39955 | arus kanari | 999999 |
+| 39956 | arus kas | 999999 |
+| 39957 | arus kas terdiskonto | 999999 |
+| 39958 | arus khalayak | 999999 |
+| 39959 | arus khatulistiwa | 999999 |
+| 39960 | arus kolektor | 999999 |
+| 39961 | arus kompensasi | 999999 |
+| 39962 | arus konveksi | 999999 |
+| 39963 | arus konvensional | 999999 |
+| 39964 | arus kuril | 999999 |
+| 39965 | arus labrador | 999999 |
+| 39966 | arus lalu lintas | 999999 |
+| 39967 | arus laut | 999999 |
+| 39968 | arus lemah | 999999 |
+| 39969 | arus lepas pantai | 999999 |
+| 39970 | arus listrik | 999999 |
+| 39971 | arus litoral | 999999 |
+| 39972 | arus manusia | 999999 |
+| 39973 | arus migrasi | 999999 |
+| 39974 | arus modal | 999999 |
+| 39975 | arus modal masuk | 999999 |
+| 39976 | arus mode | 999999 |
+| 39977 | arus mudik | 999999 |
+| 39978 | arus naik | 999999 |
+| 39979 | arus olakan | 999999 |
+| 39980 | arus orbital | 999999 |
+| 39981 | arus oyasyiwo | 999999 |
+| 39982 | arus panas | 999999 |
+| 39983 | arus pantai | 999999 |
+| 39984 | arus pasang | 999999 |
+| 39985 | arus pasut | 999999 |
+| 39986 | arus pasut burit | 999999 |
+| 39987 | arus pasut perbani | 999999 |
+| 39988 | arus pecah | 999999 |
+| 39989 | arus pemagnet | 999999 |
+| 39990 | arus pendek | 999999 |
+| 39991 | arus pengisian | 999999 |
+| 39992 | arus penumpang | 999999 |
+| 39993 | arus periodik | 999999 |
+| 39994 | arus permanen | 999999 |
+| 39995 | arus permukaan | 999999 |
+| 39996 | arus polarisasi | 999999 |
+| 39997 | arus politik | 999999 |
+| 39998 | arus putar | 999999 |
+| 39999 | arus rabak | 999999 |
+| 40000 | arus rangga | 999999 |
+| 40001 | arus rerata | 999999 |
+| 40002 | arus revolusi | 999999 |
+| 40003 | arus santak | 999999 |
+| 40004 | arus searah | 999999 |
+| 40005 | arus sejajar pantai | 999999 |
+| 40006 | arus sentakan | 999999 |
+| 40007 | arus somalia | 999999 |
+| 40008 | arus sungai | 999999 |
+| 40009 | arus sungsang ekuatorial | 999999 |
+| 40010 | arus susur pantai | 999999 |
+| 40011 | arus teluk | 999999 |
+| 40012 | arus termohalin | 999999 |
+| 40013 | arus tidal | 999999 |
+| 40014 | arus transpirasi | 999999 |
+| 40015 | arus turbiditas | 999999 |
+| 40016 | arus uang | 999999 |
+| 40017 | arus udara | 999999 |
+| 40018 | arus udara-bumi | 999999 |
+| 40019 | arus utama | 999999 |
+| 40020 | arus zaman | 999999 |
+| 40021 | arustama | 999999 |
+| 40022 | arv | 999999 |
+| 40023 | arvar | 999999 |
+| 40024 | arwah gentayangan | 999999 |
+| 40025 | arwah jahat | 999999 |
+| 40026 | arwah penasaran | 999999 |
+| 40027 | arwana brazil | 999999 |
+| 40028 | arwana irian | 999999 |
+| 40029 | arwana kalimantan | 999999 |
+| 40030 | arwana platinum | 999999 |
+| 40031 | arwana silver | 999999 |
+| 40032 | arwer | 999999 |
+| 40033 | arya pugala | 999999 |
+| 40034 | arya wiraraja | 999999 |
+| 40035 | aryaduta | 999999 |
+| 40036 | aryana | 999999 |
+| 40037 | aryang | 999999 |
+| 40038 | arzak | 999999 |
+| 40039 | as-sabiqun al-awwalun | 999999 |
+| 40040 | as-sabur | 999999 |
+| 40041 | as-saffat | 999999 |
+| 40042 | as-sajdah | 999999 |
+| 40043 | as-salāmu ’alaikum wa raḥmatullāhi wa barakātuh | 999999 |
+| 40044 | aṣ-ṣamad | 999999 |
+| 40045 | as-sami‘ | 999999 |
+| 40046 | as-sūrah al-madaniyyah | 999999 |
+| 40047 | as-sūrah al-makkiyyah | 999999 |
+| 40048 | asa ayam hendak ke lesung, asa itik hendak ke pelimbahan | 999999 |
+| 40049 | asa isit | 999999 |
+| 40050 | asa rawing daun ceuli | 999999 |
+| 40051 | asa-asa | 999999 |
+| 40052 | asa-asaan | 999999 |
+| 40053 | asaban | 999999 |
+| 40054 | asabat | 999999 |
+| 40055 | asabiah | 999999 |
+| 40056 | asabiyah | 999999 |
+| 40057 | asada | 999999 |
+| 40058 | asado | 999999 |
+| 40059 | asae | 999999 |
+| 40060 | asafetida | 999999 |
+| 40061 | asagan | 999999 |
+| 40062 | asah asih asuh | 999999 |
+| 40063 | asah bakat | 999999 |
+| 40064 | asah otak | 999999 |
+| 40065 | asah terampil | 999999 |
+| 40066 | asah-asah | 999999 |
+| 40067 | asahahata | 999999 |
+| 40068 | asahata | 999999 |
+| 40069 | asahehe | 999999 |
+| 40070 | asai | 999999 |
+| 40071 | asak | 999999 |
+| 40072 | asak kata kita, angsur kata dia | 999999 |
+| 40073 | asak rampa | 999999 |
+| 40074 | asak-asak | 999999 |
+| 40075 | asakahu | 999999 |
+| 40076 | asaki | 999999 |
+| 40077 | asakue | 999999 |
+| 40078 | asal ada sama di hati, gajah terantai boleh dilepaskan | 999999 |
+| 40079 | asal ada, kecil pun pada | 999999 |
+| 40080 | asal ayam pulang ke lumbung, asal itik pulang ke pelimbahan | 999999 |
+| 40081 | asal bapak senang | 999999 |
+| 40082 | asal berinsang, ikanlah | 999999 |
+| 40083 | asal ditugal, ada lah benih | 999999 |
+| 40084 | asal jadi | 999999 |
+| 40085 | asal menugal, adalah benih | 999999 |
+| 40086 | asal muasal | 999999 |
+| 40087 | asal mula | 999999 |
+| 40088 | asal rongkongan akan berair | 999999 |
+| 40089 | asal selamat ke seberang, biar bergantung di ekor (buaya) | 999999 |
+| 40090 | asal-asalan | 999999 |
+| 40091 | asal-usul | 999999 |
+| 40092 | asalala | 999999 |
+| 40093 | asalamualaikum | 999999 |
+| 40094 | asalepopo | 999999 |
+| 40095 | asalha | 999999 |
+| 40096 | asali | 999999 |
+| 40097 | asalia | 999999 |
+| 40098 | asalnya dr berkubak | 999999 |
+| 40099 | asam abietat | 999999 |
+| 40100 | asam absisat | 999999 |
+| 40101 | asam adenosina fosfat | 999999 |
+| 40102 | asam adipat | 999999 |
+| 40103 | asam akrilat | 999999 |
+| 40104 | asam alantoat | 999999 |
+| 40105 | asam alfalinolenat | 999999 |
+| 40106 | asam alginat | 999999 |
+| 40107 | asam alkanoat | 999999 |
+| 40108 | asam amino | 999999 |
+| 40109 | asam amino antiketogenik | 999999 |
+| 40110 | asam amino aromatik | 999999 |
+| 40111 | asam amino asidik | 999999 |
+| 40112 | asam amino basa | 999999 |
+| 40113 | asam amino esensial | 999999 |
+| 40114 | asam amino glukogenik | 999999 |
+| 40115 | asam amino nonprotein | 999999 |
+| 40116 | asam amino pembatas | 999999 |
+| 40117 | asam amino rantai bercabang | 999999 |
+| 40118 | asam amino sulfur | 999999 |
+| 40119 | asam amino takesensial | 999999 |
+| 40120 | asam antranilat | 999999 |
+| 40121 | asam apel | 999999 |
+| 40122 | asam apurinat | 999999 |
+| 40123 | asam arakidat | 999999 |
+| 40124 | asam arakidonat | 999999 |
+| 40125 | asam arang | 999999 |
+| 40126 | asam aromatik | 999999 |
+| 40127 | asam asetat | 999999 |
+| 40128 | asam asetil salisilat | 999999 |
+| 40129 | asam asetoasetat | 999999 |
+| 40130 | asam asiatik | 999999 |
+| 40131 | asam askorbat | 999999 |
+| 40132 | asam asparagina | 999999 |
+| 40133 | asam aspartat | 999999 |
+| 40134 | asam azelat | 999999 |
+| 40135 | asam basa | 999999 |
+| 40136 | asam behenat | 999999 |
+| 40137 | asam belanda | 999999 |
+| 40138 | asam belerang | 999999 |
+| 40139 | asam benzoat | 999999 |
+| 40140 | asam betawi | 999999 |
+| 40141 | asam bongkrek | 999999 |
+| 40142 | asam buae | 999999 |
+| 40143 | asam butanoat | 999999 |
+| 40144 | asam butirat | 999999 |
+| 40145 | asam cekala | 999999 |
+| 40146 | asam cuka | 999999 |
+| 40147 | asam dehidroaskorbat | 999999 |
+| 40148 | asam deoksiribonukleat | 999999 |
+| 40149 | asam di darat, ikan di laut (garam di laut asam di gunung) bertemu dalam belanga | 999999 |
+| 40150 | asam dikarboksilat | 999999 |
+| 40151 | asam dilinoleat | 999999 |
+| 40152 | asam dokosaheksanoat | 999999 |
+| 40153 | asam durian | 999999 |
+| 40154 | asam eikosanoat | 999999 |
+| 40155 | asam eikosapentanoat | 999999 |
+| 40156 | asam elagik | 999999 |
+| 40157 | asam empedu | 999999 |
+| 40158 | asam fenol | 999999 |
+| 40159 | asam fenolat | 999999 |
+| 40160 | asam fitat | 999999 |
+| 40161 | asam folat | 999999 |
+| 40162 | asam folik | 999999 |
+| 40163 | asam format | 999999 |
+| 40164 | asam fosfat | 999999 |
+| 40165 | asam ftalat | 999999 |
+| 40166 | asam fulvat | 999999 |
+| 40167 | asam fumarat | 999999 |
+| 40168 | asam galat | 999999 |
+| 40169 | asam gama linolenat | 999999 |
+| 40170 | asam garam | 999999 |
+| 40171 | asam gelugur | 999999 |
+| 40172 | asam giang | 999999 |
+| 40173 | asam giberelat | 999999 |
+| 40174 | asam glikolat | 999999 |
+| 40175 | asam gliserat | 999999 |
+| 40176 | asam glukarat | 999999 |
+| 40177 | asam glukonat | 999999 |
+| 40178 | asam glukuronat | 999999 |
+| 40179 | asam glutamat | 999999 |
+| 40180 | asam glutarat | 999999 |
+| 40181 | asam heptanoat | 999999 |
+| 40182 | asam hialuronat | 999999 |
+| 40183 | asam hidroklorida | 999999 |
+| 40184 | asam hidroksi alfa | 999999 |
+| 40185 | asam hidrosianat | 999999 |
+| 40186 | asam hipoklorit | 999999 |
+| 40187 | asam hipurat | 999999 |
+| 40188 | asam homogentisat | 999999 |
+| 40189 | asam humat | 999999 |
+| 40190 | asam humus | 999999 |
+| 40191 | asam indol asetat | 999999 |
+| 40192 | asam isositrat | 999999 |
+| 40193 | asam isovalerat | 999999 |
+| 40194 | asam jantar | 999999 |
+| 40195 | asam jawa | 999999 |
+| 40196 | asam jengkolat | 999999 |
+| 40197 | asam jenuh | 999999 |
+| 40198 | asam kafeat | 999999 |
+| 40199 | asam kandis | 999999 |
+| 40200 | asam kaprat | 999999 |
+| 40201 | asam kaprilat | 999999 |
+| 40202 | asam kaproat | 999999 |
+| 40203 | asam karbamat | 999999 |
+| 40204 | asam karboksilat | 999999 |
+| 40205 | asam karbolat | 999999 |
+| 40206 | asam karbonat | 999999 |
+| 40207 | asam karminat | 999999 |
+| 40208 | asam kawak | 999999 |
+| 40209 | asam kelubi | 999999 |
+| 40210 | asam keranji | 999999 |
+| 40211 | asam ketoglutarat | 999999 |
+| 40212 | asam keueng | 999999 |
+| 40213 | asam kinurenat | 999999 |
+| 40214 | asam klorida | 999999 |
+| 40215 | asam klorogenat | 999999 |
+| 40216 | asam kolat | 999999 |
+| 40217 | asam konjugat | 999999 |
+| 40218 | asam kromat | 999999 |
+| 40219 | asam krotonat | 999999 |
+| 40220 | asam kuat | 999999 |
+| 40221 | asam kuinat | 999999 |
+| 40222 | asam kumbang | 999999 |
+| 40223 | asam laktat | 999999 |
+| 40224 | asam lakum | 999999 |
+| 40225 | asam lambung | 999999 |
+| 40226 | asam laurat | 999999 |
+| 40227 | asam lemah | 999999 |
+| 40228 | asam lemak | 999999 |
+| 40229 | asam lemak bebas | 999999 |
+| 40230 | asam lemak esensial | 999999 |
+| 40231 | asam lemak nonester | 999999 |
+| 40232 | asam lemak omega | 999999 |
+| 40233 | asam lemak omega-3 | 999999 |
+| 40234 | asam lemak omega-6 | 999999 |
+| 40235 | asam lemak takjenuh | 999999 |
+| 40236 | asam lemak takjenuh ganda | 999999 |
+| 40237 | asam lemak takjenuh tunggal | 999999 |
+| 40238 | asam lemak takteresterifikasi | 999999 |
+| 40239 | asam lemak trans | 999999 |
+| 40240 | asam lemak volatif | 999999 |
+| 40241 | asam levulinat | 999999 |
+| 40242 | asam lewis | 999999 |
+| 40243 | asam linoleat | 999999 |
+| 40244 | asam linoleat terkonjugasi | 999999 |
+| 40245 | asam lisergat | 999999 |
+| 40246 | asam lisergat dietilamida | 999999 |
+| 40247 | asam malat | 999999 |
+| 40248 | asam malonat | 999999 |
+| 40249 | asam mandelat | 999999 |
+| 40250 | asam mangga | 999999 |
+| 40251 | asam manis | 999999 |
+| 40252 | asam margarat | 999999 |
+| 40253 | asam mefenamat | 999999 |
+| 40254 | asam metakrilat | 999999 |
+| 40255 | asam metanoat | 999999 |
+| 40256 | asam metil malonat | 999999 |
+| 40257 | asam metoroat | 999999 |
+| 40258 | asam miristat | 999999 |
+| 40259 | asam naftenat | 999999 |
+| 40260 | asam nikotinat | 999999 |
+| 40261 | asam nitrat | 999999 |
+| 40262 | asam nitrit | 999999 |
+| 40263 | asam nukleat | 999999 |
+| 40264 | asam oksalat | 999999 |
+| 40265 | asam oksi | 999999 |
+| 40266 | asam oktanoat | 999999 |
+| 40267 | asam oleat | 999999 |
+| 40268 | asam organik | 999999 |
+| 40269 | asam orotat | 999999 |
+| 40270 | asam ortofosfat | 999999 |
+| 40271 | asam ortosilikat | 999999 |
+| 40272 | asam palmitat | 999999 |
+| 40273 | asam pangamat | 999999 |
+| 40274 | asam pantotenat | 999999 |
+| 40275 | asam paraaminobenzoat | 999999 |
+| 40276 | asam paya | 999999 |
+| 40277 | asam pedas | 999999 |
+| 40278 | asam pedas tumis | 999999 |
+| 40279 | asam pektat | 999999 |
+| 40280 | asam pikrat | 999999 |
+| 40281 | asam pirogalat | 999999 |
+| 40282 | asam piruvat | 999999 |
+| 40283 | asam poliprotik | 999999 |
+| 40284 | asam propionat | 999999 |
+| 40285 | asam ribonukleat | 999999 |
+| 40286 | asam rosmarinat | 999999 |
+| 40287 | asam sakarat | 999999 |
+| 40288 | asam salisilat | 999999 |
+| 40289 | asam samak | 999999 |
+| 40290 | asam santurenat | 999999 |
+| 40291 | asam sarkolaktik | 999999 |
+| 40292 | asam selong | 999999 |
+| 40293 | asam sendawa | 999999 |
+| 40294 | asam serotat | 999999 |
+| 40295 | asam siklamat | 999999 |
+| 40296 | asam siloaskorbat | 999999 |
+| 40297 | asam sinamat | 999999 |
+| 40298 | asam sitrat | 999999 |
+| 40299 | asam sorbat | 999999 |
+| 40300 | asam stearat | 999999 |
+| 40301 | asam sterkulat | 999999 |
+| 40302 | asam suberat | 999999 |
+| 40303 | asam suksinat | 999999 |
+| 40304 | asam sulfanilat | 999999 |
+| 40305 | asam sulfat | 999999 |
+| 40306 | asam sulfonat | 999999 |
+| 40307 | asam sunti | 999999 |
+| 40308 | asam susu | 999999 |
+| 40309 | asam takjenuh | 999999 |
+| 40310 | asam tanat | 999999 |
+| 40311 | asam tartarat | 999999 |
+| 40312 | asam tartrat | 999999 |
+| 40313 | asam taurokolat | 999999 |
+| 40314 | asam tawun | 999999 |
+| 40315 | asam tokoferonat | 999999 |
+| 40316 | asam traneksamat | 999999 |
+| 40317 | asam tribasa | 999999 |
+| 40318 | asam tungsten | 999999 |
+| 40319 | asam urat | 999999 |
+| 40320 | asam uronat | 999999 |
+| 40321 | asam ursolat | 999999 |
+| 40322 | asam valerat | 999999 |
+| 40323 | asam valproat | 999999 |
+| 40324 | asam-asaman | 999999 |
+| 40325 | asam-garam | 999999 |
+| 40326 | asam-manis | 999999 |
+| 40327 | asaman | 999999 |
+| 40328 | asan | 999999 |
+| 40329 | asan tak asan | 999999 |
+| 40330 | asan usen | 999999 |
+| 40331 | asana | 999999 |
+| 40332 | asang | 999999 |
+| 40333 | asangkaman | 999999 |
+| 40334 | asango | 999999 |
+| 40335 | asanjeng | 999999 |
+| 40336 | asap air | 999999 |
+| 40337 | asap api | 999999 |
+| 40338 | asap belerang | 999999 |
+| 40339 | asap beracun | 999999 |
+| 40340 | asap cair | 999999 |
+| 40341 | asap dapur | 999999 |
+| 40342 | asap kabut | 999999 |
+| 40343 | asap karhutla | 999999 |
+| 40344 | asap meteorik | 999999 |
+| 40345 | asap pekat | 999999 |
+| 40346 | asap racun | 999999 |
+| 40347 | asap rokok | 999999 |
+| 40348 | asar rendah | 999999 |
+| 40349 | asar tinggi | 999999 |
+| 40350 | asareng | 999999 |
+| 40351 | asari | 999999 |
+| 40352 | asaring | 999999 |
+| 40353 | asas akrual | 999999 |
+| 40354 | asas akuntabilitas | 999999 |
+| 40355 | asas archimedes | 999999 |
+| 40356 | asas bilateral | 999999 |
+| 40357 | asas black | 999999 |
+| 40358 | asas daya pikul | 999999 |
+| 40359 | asas domein | 999999 |
+| 40360 | asas domisili | 999999 |
+| 40361 | asas efisien | 999999 |
+| 40362 | asas ekonomi | 999999 |
+| 40363 | asas eksteritorial | 999999 |
+| 40364 | asas ekualitas | 999999 |
+| 40365 | asas ganti rugi | 999999 |
+| 40366 | asas hukum | 999999 |
+| 40367 | asas iktikad baik | 999999 |
+| 40368 | asas kabotase | 999999 |
+| 40369 | asas keadilan | 999999 |
+| 40370 | asas kebangsaan | 999999 |
+| 40371 | asas kebebasan berkontrak | 999999 |
+| 40372 | asas kebenaran substantif | 999999 |
+| 40373 | asas kehormatan | 999999 |
+| 40374 | asas kekeluargaan | 999999 |
+| 40375 | asas kemanfaatan | 999999 |
+| 40376 | asas kemanusiaan | 999999 |
+| 40377 | asas kemaslahatan | 999999 |
+| 40378 | asas kenusantaraan | 999999 |
+| 40379 | asas kepastian hukum | 999999 |
+| 40380 | asas kepatutan | 999999 |
+| 40381 | asas kepribadian | 999999 |
+| 40382 | asas kerugian | 999999 |
+| 40383 | asas kesamaan | 999999 |
+| 40384 | asas kesatriaan | 999999 |
+| 40385 | asas kesederhanaan | 999999 |
+| 40386 | asas kesejahteraan | 999999 |
+| 40387 | asas kesenangan | 999999 |
+| 40388 | asas kesetaraan | 999999 |
+| 40389 | asas keterbukaan | 999999 |
+| 40390 | asas keturunan | 999999 |
+| 40391 | asas kewarganegaraan | 999999 |
+| 40392 | asas kewarganegaraan ganda terbatas | 999999 |
+| 40393 | asas kewarganegaraan tunggal | 999999 |
+| 40394 | asas konkordansi | 999999 |
+| 40395 | asas konsensualisme | 999999 |
+| 40396 | asas konsensus | 999999 |
+| 40397 | asas konvergensi bukti | 999999 |
+| 40398 | asas kriminalitas diperluas | 999999 |
+| 40399 | asas legalitas | 999999 |
+| 40400 | asas legalitas formal | 999999 |
+| 40401 | asas legalitas material | 999999 |
+| 40402 | asas manfaat | 999999 |
+| 40403 | asas matrilineal | 999999 |
+| 40404 | asas naturalisasi | 999999 |
+| 40405 | asas nondiskriminatif | 999999 |
+| 40406 | asas oportunitas | 999999 |
+| 40407 | asas otonomi | 999999 |
+| 40408 | asas partisipatif | 999999 |
+| 40409 | asas patrilineal | 999999 |
+| 40410 | asas pengaitan | 999999 |
+| 40411 | asas pengayoman | 999999 |
+| 40412 | asas peradilan | 999999 |
+| 40413 | asas persamaan dalam hukum dan pemerintahan | 999999 |
+| 40414 | asas personalitas | 999999 |
+| 40415 | asas politik finansial | 999999 |
+| 40416 | asas praduga tidak bersalah | 999999 |
+| 40417 | asas preferensi | 999999 |
+| 40418 | asas preseden | 999999 |
+| 40419 | asas primogenitur | 999999 |
+| 40420 | asas profesionalitas | 999999 |
+| 40421 | asas proporsionalitas | 999999 |
+| 40422 | asas publisitas | 999999 |
+| 40423 | asas retroaktif | 999999 |
+| 40424 | asas subrogasi | 999999 |
+| 40425 | asas subsidiaritas | 999999 |
+| 40426 | asas sumber | 999999 |
+| 40427 | asas superposisi | 999999 |
+| 40428 | asas tempat kelahiran | 999999 |
+| 40429 | asas teritorial | 999999 |
+| 40430 | asas teritorialitas | 999999 |
+| 40431 | asas transparansi | 999999 |
+| 40432 | asas tunai | 999999 |
+| 40433 | asas tunggal | 999999 |
+| 40434 | asas ultimogenitur | 999999 |
+| 40435 | asas unilineal | 999999 |
+| 40436 | asas yuridis | 999999 |
+| 40437 | asasahe | 999999 |
+| 40438 | asasin | 999999 |
+| 40439 | asasinasi | 999999 |
+| 40440 | asat | 999999 |
+| 40441 | asava | 999999 |
+| 40442 | asayain | 999999 |
+| 40443 | asayuja | 999999 |
+| 40444 | asbabulwurud | 999999 |
+| 40445 | asbabunnuzul | 999999 |
+| 40446 | asbes | 999999 |
+| 40447 | asbes semen | 999999 |
+| 40448 | asbestos | 999999 |
+| 40449 | asbestosis | 999999 |
+| 40450 | asbin | 999999 |
+| 40451 | asbindo | 999999 |
+| 40452 | asbui | 999999 |
+| 40453 | asbun | 999999 |
+| 40454 | asbut | 999999 |
+| 40455 | asbut fotokimia | 999999 |
+| 40456 | asbuton | 999999 |
+| 40457 | asbwi | 999999 |
+| 40458 | ascun | 999999 |
+| 40459 | ascun udara | 999999 |
+| 40460 | asdatun | 999999 |
+| 40461 | asdi | 999999 |
+| 40462 | asdikamba | 999999 |
+| 40463 | asdos | 999999 |
+| 40464 | asdp | 999999 |
+| 40465 | asdr | 999999 |
+| 40466 | ase | 999999 |
+| 40467 | ase demsing | 999999 |
+| 40468 | aseak | 999999 |
+| 40469 | asebutolol | 999999 |
+| 40470 | asefat | 999999 |
+| 40471 | aseibssindo | 999999 |
+| 40472 | asek | 999999 |
+| 40473 | aseksual | 999999 |
+| 40474 | aseksualitas | 999999 |
+| 40475 | asel | 999999 |
+| 40476 | aselomata | 999999 |
+| 40477 | aselular | 999999 |
+| 40478 | asem-asem | 999999 |
+| 40479 | asem-asem kambing | 999999 |
+| 40480 | aseman | 999999 |
+| 40481 | asemblase | 999999 |
+| 40482 | asemen | 999999 |
+| 40483 | asenaftena | 999999 |
+| 40484 | asenaftilena | 999999 |
+| 40485 | asender | 999999 |
+| 40486 | aseni | 999999 |
+| 40487 | asensiorekta | 999999 |
+| 40488 | asentrik | 999999 |
+| 40489 | asepsis | 999999 |
+| 40490 | aseptik | 999999 |
+| 40491 | aseptis | 999999 |
+| 40492 | aseran | 999999 |
+| 40493 | aserola | 999999 |
+| 40494 | asersi | 999999 |
+| 40495 | asertif | 999999 |
+| 40496 | asertivitas | 999999 |
+| 40497 | aservulus | 999999 |
+| 40498 | asesang | 999999 |
+| 40499 | asese | 999999 |
+| 40500 | asesi | 999999 |
+| 40501 | asesmen | 999999 |
+| 40502 | asesmen alternatif | 999999 |
+| 40503 | asesmen diagnostik | 999999 |
+| 40504 | asesmen formatif | 999999 |
+| 40505 | asesmen gizi | 999999 |
+| 40506 | asesmen kebutuhan risiko | 999999 |
+| 40507 | asesmen klinis | 999999 |
+| 40508 | asesmen nasional | 999999 |
+| 40509 | asesmen otentik | 999999 |
+| 40510 | asesmen risiko | 999999 |
+| 40511 | asesmen risiko kekerasan | 999999 |
+| 40512 | asesmen sumatif | 999999 |
+| 40513 | asesmen tradisional | 999999 |
+| 40514 | asesor | 999999 |
+| 40515 | asesor akreditasi | 999999 |
+| 40516 | asesor lisensi | 999999 |
+| 40517 | asesor utama | 999999 |
+| 40518 | asesulfam | 999999 |
+| 40519 | aset berisiko | 999999 |
+| 40520 | aset dasar | 999999 |
+| 40521 | aset desa | 999999 |
+| 40522 | aset digital | 999999 |
+| 40523 | aset finansial | 999999 |
+| 40524 | aset investasi | 999999 |
+| 40525 | aset kekayaan | 999999 |
+| 40526 | aset kredit | 999999 |
+| 40527 | aset kripto | 999999 |
+| 40528 | aset lancar | 999999 |
+| 40529 | aset likuid | 999999 |
+| 40530 | aset luwes | 999999 |
+| 40531 | aset modal | 999999 |
+| 40532 | aset moneter | 999999 |
+| 40533 | aset peka perubahan bunga | 999999 |
+| 40534 | aset pembiayaan | 999999 |
+| 40535 | aset perbankan | 999999 |
+| 40536 | aset perseroan | 999999 |
+| 40537 | aset produktif | 999999 |
+| 40538 | aset rampasan | 999999 |
+| 40539 | aset taklancar | 999999 |
+| 40540 | aset taklikuid | 999999 |
+| 40541 | aset takwujud | 999999 |
+| 40542 | aset tetap | 999999 |
+| 40543 | aset tidur | 999999 |
+| 40544 | asetabularia | 999999 |
+| 40545 | asetabulum | 999999 |
+| 40546 | asetal | 999999 |
+| 40547 | asetaldehida | 999999 |
+| 40548 | asetamida | 999999 |
+| 40549 | asetaminofen | 999999 |
+| 40550 | asetanilida | 999999 |
+| 40551 | asetil-koa | 999999 |
+| 40552 | asetilasi | 999999 |
+| 40553 | asetilena | 999999 |
+| 40554 | asetilin | 999999 |
+| 40555 | asetilklorida | 999999 |
+| 40556 | asetilkolin | 999999 |
+| 40557 | asetilkolina | 999999 |
+| 40558 | asetilkolinesterase | 999999 |
+| 40559 | asetilsalisilat | 999999 |
+| 40560 | asetimeter | 999999 |
+| 40561 | asetimetri | 999999 |
+| 40562 | asetoasetat | 999999 |
+| 40563 | asetobakter | 999999 |
+| 40564 | asetofenon | 999999 |
+| 40565 | asetogenin | 999999 |
+| 40566 | asetoginin | 999999 |
+| 40567 | asetoin | 999999 |
+| 40568 | asetoksi | 999999 |
+| 40569 | asetolisis | 999999 |
+| 40570 | aseton | 999999 |
+| 40571 | asetonemia | 999999 |
+| 40572 | asetonitril | 999999 |
+| 40573 | asetonuria | 999999 |
+| 40574 | asetosal | 999999 |
+| 40575 | asetum | 999999 |
+| 40576 | aseu | 999999 |
+| 40577 | aseuk | 999999 |
+| 40578 | aseupan | 999999 |
+| 40579 | asfal | 999999 |
+| 40580 | asfar | 999999 |
+| 40581 | asferis | 999999 |
+| 40582 | asfiksia | 999999 |
+| 40583 | asfiksia autoerotis | 999999 |
+| 40584 | asfiksia neonatorum | 999999 |
+| 40585 | asfiksiofilia | 999999 |
+| 40586 | asfiksofilia | 999999 |
+| 40587 | asfol | 999999 |
+| 40588 | asfr | 999999 |
+| 40589 | asgar | 999999 |
+| 40590 | aṣḥābul-furūḍ aṣḥābul-furūḍ | 999999 |
+| 40591 | ashabulkahfi | 999999 |
+| 40592 | ashera | 999999 |
+| 40593 | ashgabat | 999999 |
+| 40594 | asi akhir | 999999 |
+| 40595 | asi awal | 999999 |
+| 40596 | asi donor | 999999 |
+| 40597 | asi eksklusif | 999999 |
+| 40598 | asi matur | 999999 |
+| 40599 | asi perahan | 999999 |
+| 40600 | asia | 999999 |
+| 40601 | asia barat | 999999 |
+| 40602 | asia kecil | 999999 |
+| 40603 | asia selatan | 999999 |
+| 40604 | asia tengah | 999999 |
+| 40605 | asia tenggara | 999999 |
+| 40606 | asia timur | 999999 |
+| 40607 | asiafili | 999999 |
+| 40608 | asiafilia | 999999 |
+| 40609 | asialana memeng | 999999 |
+| 40610 | asiat | 999999 |
+| 40611 | asiatikosida | 999999 |
+| 40612 | asibilan | 999999 |
+| 40613 | asibilasi | 999999 |
+| 40614 | asid | 999999 |
+| 40615 | asidah | 999999 |
+| 40616 | asidaminuria | 999999 |
+| 40617 | aside | 999999 |
+| 40618 | asidemia | 999999 |
+| 40619 | asidenton | 999999 |
+| 40620 | asidifikasi | 999999 |
+| 40621 | asidifikasi samudra | 999999 |
+| 40622 | asidimeter | 999999 |
+| 40623 | asidimetri | 999999 |
+| 40624 | asiditas | 999999 |
+| 40625 | asidofil | 999999 |
+| 40626 | asidofilik | 999999 |
+| 40627 | asidoid | 999999 |
+| 40628 | asidolisis | 999999 |
+| 40629 | asidosis | 999999 |
+| 40630 | asidosis laktat | 999999 |
+| 40631 | asidosis respiratorik | 999999 |
+| 40632 | asidulan | 999999 |
+| 40633 | asiharia | 999999 |
+| 40634 | asikapungeng | 999999 |
+| 40635 | asiklik | 999999 |
+| 40636 | asiklis | 999999 |
+| 40637 | asiklovir | 999999 |
+| 40638 | asil | 999999 |
+| 40639 | asilabis | 999999 |
+| 40640 | asilasi | 999999 |
+| 40641 | asilebat | 999999 |
+| 40642 | asilgliserol | 999999 |
+| 40643 | asilulu | 999999 |
+| 40644 | asimetri | 999999 |
+| 40645 | asimilasi | 999999 |
+| 40646 | asimilasi budaya | 999999 |
+| 40647 | asimilasi fonemis | 999999 |
+| 40648 | asimilasi historis | 999999 |
+| 40649 | asimilasi identifikasi | 999999 |
+| 40650 | asimilasi jauh | 999999 |
+| 40651 | asimilasi karbon | 999999 |
+| 40652 | asimilasi kebudayaan | 999999 |
+| 40653 | asimilasi kultural | 999999 |
+| 40654 | asimilasi magma | 999999 |
+| 40655 | asimilasi morfologis | 999999 |
+| 40656 | asimilasi perkawinan | 999999 |
+| 40657 | asimilasi piaget | 999999 |
+| 40658 | asimilasi politik | 999999 |
+| 40659 | asimilasi progresif | 999999 |
+| 40660 | asimilasi regresif | 999999 |
+| 40661 | asimilasi resiprokal | 999999 |
+| 40662 | asimilasi sikap | 999999 |
+| 40663 | asimilasi struktural | 999999 |
+| 40664 | asimilat | 999999 |
+| 40665 | asimilatif | 999999 |
+| 40666 | asimpi | 999999 |
+| 40667 | asimtomatik | 999999 |
+| 40668 | asimtomatis | 999999 |
+| 40669 | asimtot | 999999 |
+| 40670 | asimtot hiperbola | 999999 |
+| 40671 | asimtotik | 999999 |
+| 40672 | asimus | 999999 |
+| 40673 | asinan jagung bakar | 999999 |
+| 40674 | asinanan | 999999 |
+| 40675 | asinapsis | 999999 |
+| 40676 | asindalei | 999999 |
+| 40677 | asindeton | 999999 |
+| 40678 | asing lubuk, asing ikannya | 999999 |
+| 40679 | asing maksud, asing sampai | 999999 |
+| 40680 | asing orang, lain pendapat | 999999 |
+| 40681 | asing udang, asing nikmat | 999999 |
+| 40682 | asing udang, lain nikmat | 999999 |
+| 40683 | asingka | 999999 |
+| 40684 | asinkron | 999999 |
+| 40685 | asinkronus | 999999 |
+| 40686 | asintaktis | 999999 |
+| 40687 | asintel | 999999 |
+| 40688 | asinus | 999999 |
+| 40689 | asinyi | 999999 |
+| 40690 | asinyor | 999999 |
+| 40691 | asip | 999999 |
+| 40692 | asipatok | 999999 |
+| 40693 | asirang | 999999 |
+| 40694 | asiri | 999999 |
+| 40695 | asiria | 999999 |
+| 40696 | asis | 999999 |
+| 40697 | asisang | 999999 |
+| 40698 | asisten ahli | 999999 |
+| 40699 | asisten ahli hakim konstitusi | 999999 |
+| 40700 | asisten apoteker | 999999 |
+| 40701 | asisten deputi | 999999 |
+| 40702 | asisten dietetik | 999999 |
+| 40703 | asisten dokter | 999999 |
+| 40704 | asisten dosen | 999999 |
+| 40705 | asisten guru | 999999 |
+| 40706 | asisten kepala juru masak | 999999 |
+| 40707 | asisten kurator | 999999 |
+| 40708 | asisten masinis | 999999 |
+| 40709 | asisten pelatih | 999999 |
+| 40710 | asisten peneliti | 999999 |
+| 40711 | asisten peneliti madya | 999999 |
+| 40712 | asisten peneliti muda | 999999 |
+| 40713 | asisten pengawas kelautan | 999999 |
+| 40714 | asisten pengawas perikanan | 999999 |
+| 40715 | asisten penyuluh perikanan | 999999 |
+| 40716 | asisten penyunting | 999999 |
+| 40717 | asisten perpustakaan | 999999 |
+| 40718 | asisten pribadi | 999999 |
+| 40719 | asisten produser | 999999 |
+| 40720 | asisten rumah tangga | 999999 |
+| 40721 | asisten statistisi | 999999 |
+| 40722 | asisten superintenden | 999999 |
+| 40723 | asisten sutradara | 999999 |
+| 40724 | asisten virtual | 999999 |
+| 40725 | asisten wasit | 999999 |
+| 40726 | asisten wasit video | 999999 |
+| 40727 | asisten wedana | 999999 |
+| 40728 | asistensi | 999999 |
+| 40729 | asistensi pelaporan | 999999 |
+| 40730 | asistensi penyusunan | 999999 |
+| 40731 | asistensi praktikum | 999999 |
+| 40732 | asistensi regulatori | 999999 |
+| 40733 | asistensi teknis | 999999 |
+| 40734 | asistol | 999999 |
+| 40735 | asita | 999999 |
+| 40736 | asitaba | 999999 |
+| 40737 | asites | 999999 |
+| 40738 | asituruang | 999999 |
+| 40739 | asityeleh | 999999 |
+| 40740 | asiwung | 999999 |
+| 40741 | asjetan | 999999 |
+| 40742 | asji | 999999 |
+| 40743 | askab | 999999 |
+| 40744 | askadimega | 999999 |
+| 40745 | askariasis | 999999 |
+| 40746 | askarid | 999999 |
+| 40747 | askarindo | 999999 |
+| 40748 | askaris | 999999 |
+| 40749 | askasdam | 999999 |
+| 40750 | askem | 999999 |
+| 40751 | askep | 999999 |
+| 40752 | askes | 999999 |
+| 40753 | askese | 999999 |
+| 40754 | askeskin | 999999 |
+| 40755 | asket | 999999 |
+| 40756 | asketik | 999999 |
+| 40757 | asketisisme | 999999 |
+| 40758 | asketisme | 999999 |
+| 40759 | aski | 999999 |
+| 40760 | askogonium | 999999 |
+| 40761 | askomikota | 999999 |
+| 40762 | askomlek | 999999 |
+| 40763 | askon | 999999 |
+| 40764 | askospora | 999999 |
+| 40765 | askot | 999999 |
+| 40766 | askrindo | 999999 |
+| 40767 | askriptif | 999999 |
+| 40768 | askus | 999999 |
+| 40769 | aslab | 999999 |
+| 40770 | aslesar | 999999 |
+| 40771 | aslog | 999999 |
+| 40772 | aslosin | 999999 |
+| 40773 | asma bronkial | 999999 |
+| 40774 | asmak | 999999 |
+| 40775 | asmaradahana | 999999 |
+| 40776 | asmaradanta | 999999 |
+| 40777 | asmaragama | 999999 |
+| 40778 | asmaraguna | 999999 |
+| 40779 | asmaraloka | 999999 |
+| 40780 | asmarandana | 999999 |
+| 40781 | asmarawan | 999999 |
+| 40782 | asmat bets mbup | 999999 |
+| 40783 | asmat safan | 999999 |
+| 40784 | asmat sawa | 999999 |
+| 40785 | asmat sirat | 999999 |
+| 40786 | asmat unir sirau | 999999 |
+| 40787 | asmat waijens | 999999 |
+| 40788 | asmatik | 999999 |
+| 40789 | asmaulhusna | 999999 |
+| 40790 | asmil | 999999 |
+| 40791 | asmr | 999999 |
+| 40792 | asnad | 999999 |
+| 40793 | asnaf | 999999 |
+| 40794 | asnai | 999999 |
+| 40795 | asnawi | 999999 |
+| 40796 | aso | 999999 |
+| 40797 | aso-aso | 999999 |
+| 40798 | asoa | 999999 |
+| 40799 | asobol | 999999 |
+| 40800 | asoi | 999999 |
+| 40801 | asok | 999999 |
+| 40802 | asokaṁ | 999999 |
+| 40803 | asolole | 999999 |
+| 40804 | asombue | 999999 |
+| 40805 | asonansi | 999999 |
+| 40806 | asong | 999999 |
+| 40807 | asongan | 999999 |
+| 40808 | asonisoni | 999999 |
+| 40809 | asopati | 999999 |
+| 40810 | asope | 999999 |
+| 40811 | asopea | 999999 |
+| 40812 | asops | 999999 |
+| 40813 | asor | 999999 |
+| 40814 | asorat | 999999 |
+| 40815 | asortimen | 999999 |
+| 40816 | asosial | 999999 |
+| 40817 | asosiasi dagang | 999999 |
+| 40818 | asosiasi industri | 999999 |
+| 40819 | asosiasi kartu bank | 999999 |
+| 40820 | asosiasi kartu kredit indonesia | 999999 |
+| 40821 | asosiasi longgar | 999999 |
+| 40822 | asosiasi merek | 999999 |
+| 40823 | asosiasi nirlaba | 999999 |
+| 40824 | asosiasi pembangunan internasional | 999999 |
+| 40825 | asosiasi penelitian perdamaian internasional | 999999 |
+| 40826 | asosiasi simpan pinjam | 999999 |
+| 40827 | asosiasi tanah | 999999 |
+| 40828 | asosiasi transportasi udara internasional | 999999 |
+| 40829 | asosiasionisme | 999999 |
+| 40830 | asosiatif | 999999 |
+| 40831 | asosiatif kausalitas | 999999 |
+| 40832 | asosik | 999999 |
+| 40833 | asosod | 999999 |
+| 40834 | asoy | 999999 |
+| 40835 | aspadin | 999999 |
+| 40836 | aspal alam | 999999 |
+| 40837 | aspal buton | 999999 |
+| 40838 | aspal cair | 999999 |
+| 40839 | aspal curah | 999999 |
+| 40840 | aspal drum | 999999 |
+| 40841 | aspal emulsi | 999999 |
+| 40842 | aspal emulsi anionik | 999999 |
+| 40843 | aspal emulsi kationik | 999999 |
+| 40844 | aspal jalan | 999999 |
+| 40845 | aspal keras | 999999 |
+| 40846 | aspal plastik | 999999 |
+| 40847 | aspal polimer | 999999 |
+| 40848 | aspal porus | 999999 |
+| 40849 | aspal termodifikasi polimer | 999999 |
+| 40850 | aspalan | 999999 |
+| 40851 | aspaltena | 999999 |
+| 40852 | asparaga | 999999 |
+| 40853 | asparagina | 999999 |
+| 40854 | asparagina sintetase | 999999 |
+| 40855 | aspari | 999999 |
+| 40856 | aspartam | 999999 |
+| 40857 | aspartat | 999999 |
+| 40858 | aspasaf | 999999 |
+| 40859 | aspd | 999999 |
+| 40860 | aspek akademis | 999999 |
+| 40861 | aspek augmentatif | 999999 |
+| 40862 | aspek diminutif | 999999 |
+| 40863 | aspek frekuentatif | 999999 |
+| 40864 | aspek habituatif | 999999 |
+| 40865 | aspek imperfektif | 999999 |
+| 40866 | aspek inkoatif | 999999 |
+| 40867 | aspek inkompletif | 999999 |
+| 40868 | aspek inseptif | 999999 |
+| 40869 | aspek keamanan | 999999 |
+| 40870 | aspek kompletif | 999999 |
+| 40871 | aspek kontinuatif | 999999 |
+| 40872 | aspek krusial | 999999 |
+| 40873 | aspek momentan | 999999 |
+| 40874 | aspek perencanaan | 999999 |
+| 40875 | aspek perfektif | 999999 |
+| 40876 | aspek permansif | 999999 |
+| 40877 | aspek permodalan | 999999 |
+| 40878 | aspek progresif | 999999 |
+| 40879 | aspek pungtiliar | 999999 |
+| 40880 | aspek rasio | 999999 |
+| 40881 | aspek repetitif | 999999 |
+| 40882 | aspek sesatif | 999999 |
+| 40883 | aspek simulfaktif | 999999 |
+| 40884 | aspek sosiologis | 999999 |
+| 40885 | aspek spiritual | 999999 |
+| 40886 | aspek yuridis | 999999 |
+| 40887 | aspeksindo | 999999 |
+| 40888 | aspektual | 999999 |
+| 40889 | aspektualitas | 999999 |
+| 40890 | aspel | 999999 |
+| 40891 | asperger | 999999 |
+| 40892 | asperges | 999999 |
+| 40893 | aspergilosis | 999999 |
+| 40894 | aspergilum | 999999 |
+| 40895 | aspermia | 999999 |
+| 40896 | aspers | 999999 |
+| 40897 | asperses | 999999 |
+| 40898 | aspersorium | 999999 |
+| 40899 | aspidsus | 999999 |
+| 40900 | aspidum | 999999 |
+| 40901 | aspikom | 999999 |
+| 40902 | aspiran | 999999 |
+| 40903 | aspirasi politik | 999999 |
+| 40904 | aspirasional | 999999 |
+| 40905 | aspirat | 999999 |
+| 40906 | aspiratif | 999999 |
+| 40907 | aspirator | 999999 |
+| 40908 | asplenia | 999999 |
+| 40909 | asplenium | 999999 |
+| 40910 | aspm | 999999 |
+| 40911 | aspol | 999999 |
+| 40912 | asprak | 999999 |
+| 40913 | aspri | 999999 |
+| 40914 | asprov | 999999 |
+| 40915 | asrakal | 999999 |
+| 40916 | asrama haji | 999999 |
+| 40917 | asrama kampus | 999999 |
+| 40918 | asrama mahasiswa | 999999 |
+| 40919 | asrama militer | 999999 |
+| 40920 | asrama perawat | 999999 |
+| 40921 | asrama polisi | 999999 |
+| 40922 | asrama santri | 999999 |
+| 40923 | asrar | 999999 |
+| 40924 | asred | 999999 |
+| 40925 | asrena | 999999 |
+| 40926 | asrendam | 999999 |
+| 40927 | asrenum | 999999 |
+| 40928 | asresen taut | 999999 |
+| 40929 | asrim | 999999 |
+| 40930 | asrina | 999999 |
+| 40931 | asrog | 999999 |
+| 40932 | asrok | 999999 |
+| 40933 | asrot | 999999 |
+| 40934 | asta | 999999 |
+| 40935 | asta brata | 999999 |
+| 40936 | asta bumi | 999999 |
+| 40937 | asta rimang | 999999 |
+| 40938 | asta sari | 999999 |
+| 40939 | asta- | 999999 |
+| 40940 | astacala | 999999 |
+| 40941 | astadikpala | 999999 |
+| 40942 | astaganaga | 999999 |
+| 40943 | astagatra | 999999 |
+| 40944 | astagfirullah | 999999 |
+| 40945 | astagfirullāh al-’aẓīm | 999999 |
+| 40946 | astagina | 999999 |
+| 40947 | astaka | 999999 |
+| 40948 | astakona | 999999 |
+| 40949 | astaksantin | 999999 |
+| 40950 | astana | 999999 |
+| 40951 | astangga yoga | 999999 |
+| 40952 | astas | 999999 |
+| 40953 | astas amhumak | 999999 |
+| 40954 | astasia | 999999 |
+| 40955 | astatik | 999999 |
+| 40956 | astatin | 999999 |
+| 40957 | astawara | 999999 |
+| 40958 | astek | 999999 |
+| 40959 | astekindo | 999999 |
+| 40960 | astemizol | 999999 |
+| 40961 | asteng | 999999 |
+| 40962 | astenia | 999999 |
+| 40963 | astenik | 999999 |
+| 40964 | astenofobia | 999999 |
+| 40965 | astenopia | 999999 |
+| 40966 | astenosfer | 999999 |
+| 40967 | asteraseae | 999999 |
+| 40968 | astereognosis | 999999 |
+| 40969 | asterik | 999999 |
+| 40970 | asteriksis | 999999 |
+| 40971 | asteris | 999999 |
+| 40972 | asterisma | 999999 |
+| 40973 | asterisme | 999999 |
+| 40974 | asteroid aaa | 999999 |
+| 40975 | asteroid antarbintang | 999999 |
+| 40976 | asteroid aten | 999999 |
+| 40977 | asteroid atira | 999999 |
+| 40978 | asteroid ganda | 999999 |
+| 40979 | asteroid karbon | 999999 |
+| 40980 | asteroid logam | 999999 |
+| 40981 | asteroid raksasa | 999999 |
+| 40982 | asteroid tipe-c | 999999 |
+| 40983 | asteroid tipe-d | 999999 |
+| 40984 | asteroid tipe-e | 999999 |
+| 40985 | asteroid tipe-m | 999999 |
+| 40986 | asteroid tipe-s | 999999 |
+| 40987 | asteroidal | 999999 |
+| 40988 | asteroidea | 999999 |
+| 40989 | asterosklereid | 999999 |
+| 40990 | asteya | 999999 |
+| 40991 | asti wedana | 999999 |
+| 40992 | astigmatis | 999999 |
+| 40993 | astigmatisma | 999999 |
+| 40994 | astigmatisme | 999999 |
+| 40995 | astigmometer | 999999 |
+| 40996 | astina | 999999 |
+| 40997 | asto | 999999 |
+| 40998 | astrada | 999999 |
+| 40999 | astrafobia | 999999 |
+| 41000 | astragalin | 999999 |
+| 41001 | astragalus | 999999 |
+| 41002 | astrajingga | 999999 |
+| 41003 | astrapia arfak | 999999 |
+| 41004 | astrapia cemerlang | 999999 |
+| 41005 | astringen | 999999 |
+| 41006 | astringensia | 999999 |
+| 41007 | astroarkeologi | 999999 |
+| 41008 | astrobiologi | 999999 |
+| 41009 | astrodiagnosis | 999999 |
+| 41010 | astrodinamika | 999999 |
+| 41011 | astrofilateli | 999999 |
+| 41012 | astrofili | 999999 |
+| 41013 | astrofilia | 999999 |
+| 41014 | astrofisika | 999999 |
+| 41015 | astrofisika teoretis | 999999 |
+| 41016 | astrofisikawan | 999999 |
+| 41017 | astrofobia | 999999 |
+| 41018 | astrofotografer | 999999 |
+| 41019 | astrofotografi | 999999 |
+| 41020 | astrogeologi | 999999 |
+| 41021 | astrokimia | 999999 |
+| 41022 | astrolab | 999999 |
+| 41023 | astrolog | 999999 |
+| 41024 | astrologis | 999999 |
+| 41025 | astrometeorologi | 999999 |
+| 41026 | astrometri | 999999 |
+| 41027 | astronaut | 999999 |
+| 41028 | astronautika | 999999 |
+| 41029 | astronavigasi | 999999 |
+| 41030 | astronom amatir | 999999 |
+| 41031 | astronomi bola | 999999 |
+| 41032 | astronomi multikurir | 999999 |
+| 41033 | astronomi observasional | 999999 |
+| 41034 | astronomi radio | 999999 |
+| 41035 | astronomi sferis | 999999 |
+| 41036 | astronomi teoretis | 999999 |
+| 41037 | astronomi terapan | 999999 |
+| 41038 | astronomis | 999999 |
+| 41039 | astrosit | 999999 |
+| 41040 | astrositoma | 999999 |
+| 41041 | astrosklereid | 999999 |
+| 41042 | astrovirus | 999999 |
+| 41043 | asts | 999999 |
+| 41044 | astungkara | 999999 |
+| 41045 | asturo | 999999 |
+| 41046 | asu arebut balung | 999999 |
+| 41047 | asu bang bungkem | 999999 |
+| 41048 | asu belang kalung wang | 999999 |
+| 41049 | asu gedhe menang kerahe | 999999 |
+| 41050 | asu koplos | 999999 |
+| 41051 | asu korotei | 999999 |
+| 41052 | asu marani gebug | 999999 |
+| 41053 | asu ngawe | 999999 |
+| 41054 | asu njegog ora nyakot | 999999 |
+| 41055 | asu rebutan balung | 999999 |
+| 41056 | asu setya karo bendarane | 999999 |
+| 41057 | asuan | 999999 |
+| 41058 | asuang | 999999 |
+| 41059 | asuba karma | 999999 |
+| 41060 | asuh-asuh | 999999 |
+| 41061 | asuhan gizi | 999999 |
+| 41062 | asuhan kanguru | 999999 |
+| 41063 | asuhan kebidanan | 999999 |
+| 41064 | asuhan kebidanan komprehensif | 999999 |
+| 41065 | asuhan pemanjaan | 999999 |
+| 41066 | asuk | 999999 |
+| 41067 | asul-asul | 999999 |
+| 41068 | asumsi klasik | 999999 |
+| 41069 | asumtif | 999999 |
+| 41070 | asuncion | 999999 |
+| 41071 | asung | 999999 |
+| 41072 | asungan | 999999 |
+| 41073 | asup | 999999 |
+| 41074 | asupan cairan | 999999 |
+| 41075 | asupan energi | 999999 |
+| 41076 | asupan garam | 999999 |
+| 41077 | asupan gizi | 999999 |
+| 41078 | asupan karbohidrat | 999999 |
+| 41079 | asupan lemak | 999999 |
+| 41080 | asupan makanan | 999999 |
+| 41081 | asura | 999999 |
+| 41082 | asurador | 999999 |
+| 41083 | asuransi berlebih | 999999 |
+| 41084 | asuransi deposito | 999999 |
+| 41085 | asuransi ganda | 999999 |
+| 41086 | asuransi jiwa | 999999 |
+| 41087 | asuransi kebakaran | 999999 |
+| 41088 | asuransi kecelakaan | 999999 |
+| 41089 | asuransi kecelakaan diri | 999999 |
+| 41090 | asuransi kekhilafan dan keteledoran | 999999 |
+| 41091 | asuransi kelompok | 999999 |
+| 41092 | asuransi kendaraan bermotor | 999999 |
+| 41093 | asuransi kesehatan | 999999 |
+| 41094 | asuransi komprehensif | 999999 |
+| 41095 | asuransi konvensional | 999999 |
+| 41096 | asuransi korban perang | 999999 |
+| 41097 | asuransi kredit | 999999 |
+| 41098 | asuransi kredit ekspor | 999999 |
+| 41099 | asuransi kurang | 999999 |
+| 41100 | asuransi laut | 999999 |
+| 41101 | asuransi parametrik | 999999 |
+| 41102 | asuransi pengangguran | 999999 |
+| 41103 | asuransi penyakit kritis | 999999 |
+| 41104 | asuransi perjalanan | 999999 |
+| 41105 | asuransi perlindungan bank | 999999 |
+| 41106 | asuransi perusahaan | 999999 |
+| 41107 | asuransi pihak ketiga | 999999 |
+| 41108 | asuransi rumah | 999999 |
+| 41109 | asuransi segala risiko | 999999 |
+| 41110 | asuransi sosial | 999999 |
+| 41111 | asuransi swasta | 999999 |
+| 41112 | asuransi syariah | 999999 |
+| 41113 | asuransi ternak | 999999 |
+| 41114 | asurima | 999999 |
+| 41115 | asusila | 999999 |
+| 41116 | aswa | 999999 |
+| 41117 | aswaganda | 999999 |
+| 41118 | aswais lusin | 999999 |
+| 41119 | aswajat | 999999 |
+| 41120 | aswameda | 999999 |
+| 41121 | aswapati | 999999 |
+| 41122 | aswas | 999999 |
+| 41123 | aswasada | 999999 |
+| 41124 | asy'ariyah | 999999 |
+| 41125 | asy-syakur | 999999 |
+| 41126 | asy-syams | 999999 |
+| 41127 | asy-syura | 999999 |
+| 41128 | asyanti | 999999 |
+| 41129 | asyar | 999999 |
+| 41130 | asyera | 999999 |
+| 41131 | asyhurul-ḥurum | 999999 |
+| 41132 | asyik masyuk | 999999 |
+| 41133 | asyik-asyiknya | 999999 |
+| 41134 | asytoret | 999999 |
+| 41135 | asyugeikum | 999999 |
+| 41136 | asyur | 999999 |
+| 41137 | asyura | 999999 |
+| 41138 | at-taghabun | 999999 |
+| 41139 | at-tahrim | 999999 |
+| 41140 | at-takasur | 999999 |
+| 41141 | at-takwir | 999999 |
+| 41142 | at-talaq | 999999 |
+| 41143 | at-tariq | 999999 |
+| 41144 | at-taubah | 999999 |
+| 41145 | at-tawwab | 999999 |
+| 41146 | at-tin | 999999 |
+| 41147 | at-tur | 999999 |
+| 41148 | ata kabelen | 999999 |
+| 41149 | ata lahe | 999999 |
+| 41150 | ata mabuang | 999999 |
+| 41151 | ata manak | 999999 |
+| 41152 | ata polempesi | 999999 |
+| 41153 | ata raja tuang | 999999 |
+| 41154 | ata ribu | 999999 |
+| 41155 | ata rieli | 999999 |
+| 41156 | ata samatai | 999999 |
+| 41157 | ata soda | 999999 |
+| 41158 | ata sosorang | 999999 |
+| 41159 | ata tai manuk | 999999 |
+| 41160 | atab | 999999 |
+| 41161 | atagaman | 999999 |
+| 41162 | atah | 999999 |
+| 41163 | atah bura | 999999 |
+| 41164 | atah-atah | 999999 |
+| 41165 | atahuru bente | 999999 |
+| 41166 | atak | 999999 |
+| 41167 | atak kasar | 999999 |
+| 41168 | atak-atak | 999999 |
+| 41169 | ataksi | 999999 |
+| 41170 | ataksia | 999999 |
+| 41171 | ataksia episodik | 999999 |
+| 41172 | ataksia friedreich | 999999 |
+| 41173 | ataksia idiopatik | 999999 |
+| 41174 | ataksia sensorik | 999999 |
+| 41175 | ataksia serebelum | 999999 |
+| 41176 | ataksia vestibular | 999999 |
+| 41177 | ataksofobia | 999999 |
+| 41178 | atal | 999999 |
+| 41179 | atalakia | 999999 |
+| 41180 | atalakiah | 999999 |
+| 41181 | atalat | 999999 |
+| 41182 | atam | 999999 |
+| 41183 | atamah | 999999 |
+| 41184 | atamatae | 999999 |
+| 41185 | atampak lima | 999999 |
+| 41186 | atan | 999999 |
+| 41187 | atane | 999999 |
+| 41188 | atang | 999999 |
+| 41189 | atangki | 999999 |
+| 41190 | ataninai | 999999 |
+| 41191 | atanra | 999999 |
+| 41192 | atap fiber | 999999 |
+| 41193 | atap gonjong | 999999 |
+| 41194 | atap hijau | 999999 |
+| 41195 | atap hipotenusa | 999999 |
+| 41196 | atap ijuk, perabung timah | 999999 |
+| 41197 | atap imperial | 999999 |
+| 41198 | atap jerami | 999999 |
+| 41199 | atap joglo | 999999 |
+| 41200 | atap kampung | 999999 |
+| 41201 | atap kempa | 999999 |
+| 41202 | atap kerucut | 999999 |
+| 41203 | atap kubah | 999999 |
+| 41204 | atap langsung | 999999 |
+| 41205 | atap limasan | 999999 |
+| 41206 | atap lingkar | 999999 |
+| 41207 | atap mansard | 999999 |
+| 41208 | atap menara helm | 999999 |
+| 41209 | atap menara kecil | 999999 |
+| 41210 | atap monitor | 999999 |
+| 41211 | atap mutlak | 999999 |
+| 41212 | atap nipah | 999999 |
+| 41213 | atap paviliun | 999999 |
+| 41214 | atap pelana | 999999 |
+| 41215 | atap pelana lengkung | 999999 |
+| 41216 | atap penanggap | 999999 |
+| 41217 | atap penitih | 999999 |
+| 41218 | atap rumbia | 999999 |
+| 41219 | atap rumbia (ijuk) perabung upih | 999999 |
+| 41220 | atap serotong | 999999 |
+| 41221 | atap tumpang tiga | 999999 |
+| 41222 | atapak batis | 999999 |
+| 41223 | atapak batis ngandang | 999999 |
+| 41224 | atapi | 999999 |
+| 41225 | atar | 999999 |
+| 41226 | ataran | 999999 |
+| 41227 | ataren | 999999 |
+| 41228 | atarinti | 999999 |
+| 41229 | atas kepala | 999999 |
+| 41230 | atas nama | 999999 |
+| 41231 | atas sungai | 999999 |
+| 41232 | atas-mengatasi | 999999 |
+| 41233 | atasan langsung | 999999 |
+| 41234 | atasan taklangsung | 999999 |
+| 41235 | atasan tali spageti | 999999 |
+| 41236 | atase | 999999 |
+| 41237 | atase ketenagakerjaan | 999999 |
+| 41238 | atase pendidikan dan kebudayaan | 999999 |
+| 41239 | atase perdagangan | 999999 |
+| 41240 | atase perindustrian | 999999 |
+| 41241 | atase pertahanan | 999999 |
+| 41242 | atase teknis | 999999 |
+| 41243 | atase udara | 999999 |
+| 41244 | atatangan | 999999 |
+| 41245 | atatare | 999999 |
+| 41246 | atataren | 999999 |
+| 41247 | atatolo | 999999 |
+| 41248 | atau-atau | 999999 |
+| 41249 | atavisme | 999999 |
+| 41250 | atavistis | 999999 |
+| 41251 | atawaha | 999999 |
+| 41252 | atazagorafobia | 999999 |
+| 41253 | atb | 999999 |
+| 41254 | atbm | 999999 |
+| 41255 | atcung | 999999 |
+| 41256 | atdikbud | 999999 |
+| 41257 | ate lupu | 999999 |
+| 41258 | ateb | 999999 |
+| 41259 | atebah tampak lima | 999999 |
+| 41260 | ated | 999999 |
+| 41261 | ateisme | 999999 |
+| 41262 | ateistis | 999999 |
+| 41263 | atekpok | 999999 |
+| 41264 | atela | 999999 |
+| 41265 | atelektasis | 999999 |
+| 41266 | atelia | 999999 |
+| 41267 | atelir | 999999 |
+| 41268 | atelir mode | 999999 |
+| 41269 | atelis | 999999 |
+| 41270 | atelofobia | 999999 |
+| 41271 | atelokolagen | 999999 |
+| 41272 | atena | 999999 |
+| 41273 | ateng | 999999 |
+| 41274 | atengen depa agung | 999999 |
+| 41275 | atengen depa alit | 999999 |
+| 41276 | atengkaru | 999999 |
+| 41277 | atenolol | 999999 |
+| 41278 | atensi selektif | 999999 |
+| 41279 | atensi terbagi | 999999 |
+| 41280 | atentif | 999999 |
+| 41281 | atenuasi | 999999 |
+| 41282 | atenuator | 999999 |
+| 41283 | atepuput | 999999 |
+| 41284 | ater | 999999 |
+| 41285 | ater-ater | 999999 |
+| 41286 | ateret | 999999 |
+| 41287 | aterogenesis | 999999 |
+| 41288 | aterogenik | 999999 |
+| 41289 | ateroma | 999999 |
+| 41290 | aterosklerosis | 999999 |
+| 41291 | aterosklerosis koroner | 999999 |
+| 41292 | aterotrombosis | 999999 |
+| 41293 | ates | 999999 |
+| 41294 | atestasi | 999999 |
+| 41295 | atetosis | 999999 |
+| 41296 | atf | 999999 |
+| 41297 | atfofan | 999999 |
+| 41298 | atfut | 999999 |
+| 41299 | athan | 999999 |
+| 41300 | atharwaweda | 999999 |
+| 41301 | athg | 999999 |
+| 41302 | ati bengkong oleh oncong | 999999 |
+| 41303 | ati-ati | 999999 |
+| 41304 | atid | 999999 |
+| 41305 | atika | 999999 |
+| 41306 | atike | 999999 |
+| 41307 | atikifobia | 999999 |
+| 41308 | atim | 999999 |
+| 41309 | atimbu | 999999 |
+| 41310 | atine gedhe | 999999 |
+| 41311 | ating | 999999 |
+| 41312 | atinggola | 999999 |
+| 41313 | atipikal | 999999 |
+| 41314 | atipok | 999999 |
+| 41315 | atir | 999999 |
+| 41316 | atir-atir | 999999 |
+| 41317 | atirah | 999999 |
+| 41318 | atita | 999999 |
+| 41319 | atiti krama | 999999 |
+| 41320 | atiting | 999999 |
+| 41321 | atk | 999999 |
+| 41322 | atkp | 999999 |
+| 41323 | atlas dialek | 999999 |
+| 41324 | atlas klimatologi | 999999 |
+| 41325 | atlaut | 999999 |
+| 41326 | atlet cabutan | 999999 |
+| 41327 | atlet pelajar | 999999 |
+| 41328 | atlet pelapis | 999999 |
+| 41329 | atlet profesional | 999999 |
+| 41330 | atlutak | 999999 |
+| 41331 | atm. | 999999 |
+| 41332 | atma raksa | 999999 |
+| 41333 | atma tatwa | 999999 |
+| 41334 | atman | 999999 |
+| 41335 | atmanastuti | 999999 |
+| 41336 | atmil | 999999 |
+| 41337 | atmolisis | 999999 |
+| 41338 | atmologi | 999999 |
+| 41339 | atmometer | 999999 |
+| 41340 | atmoradiograf | 999999 |
+| 41341 | atmos | 999999 |
+| 41342 | atmosfer akademik | 999999 |
+| 41343 | atmosfer bebas | 999999 |
+| 41344 | atmosfer bumi | 999999 |
+| 41345 | atmosfer ekuatorial | 999999 |
+| 41346 | atmosfer isotermal | 999999 |
+| 41347 | atmosfer otobarotropik | 999999 |
+| 41348 | atmosferik | 999999 |
+| 41349 | atmosferis | 999999 |
+| 41350 | atmosferisotermal | 999999 |
+| 41351 | atmosferologi | 999999 |
+| 41352 | atmr | 999999 |
+| 41353 | ato- | 999999 |
+| 41354 | atobumu | 999999 |
+| 41355 | atogoim | 999999 |
+| 41356 | atogram | 999999 |
+| 41357 | atoh | 999999 |
+| 41358 | atok | 999999 |
+| 41359 | atok moyang | 999999 |
+| 41360 | atok panji alam | 999999 |
+| 41361 | atok rabun sani | 999999 |
+| 41362 | atol | 999999 |
+| 41363 | atole | 999999 |
+| 41364 | atom berat | 999999 |
+| 41365 | atom bertanda | 999999 |
+| 41366 | atom c | 999999 |
+| 41367 | atom karbon | 999999 |
+| 41368 | atomik | 999999 |
+| 41369 | atomis | 999999 |
+| 41370 | atomisasi | 999999 |
+| 41371 | atomisme | 999999 |
+| 41372 | atomistik | 999999 |
+| 41373 | atomistis | 999999 |
+| 41374 | atomologi | 999999 |
+| 41375 | atomosofobia | 999999 |
+| 41376 | atonal | 999999 |
+| 41377 | atonemen | 999999 |
+| 41378 | atoni | 999999 |
+| 41379 | atonia | 999999 |
+| 41380 | atonik | 999999 |
+| 41381 | atopi | 999999 |
+| 41382 | atori | 999999 |
+| 41383 | atoriolog | 999999 |
+| 41384 | atoriolong | 999999 |
+| 41385 | atorvastatin | 999999 |
+| 41386 | atos | 999999 |
+| 41387 | atotolohu | 999999 |
+| 41388 | atotuni | 999999 |
+| 41389 | atowa | 999999 |
+| 41390 | atowo | 999999 |
+| 41391 | atpm | 999999 |
+| 41392 | atraksi kesenian | 999999 |
+| 41393 | atraksi teatrikal | 999999 |
+| 41394 | atraksi wisata | 999999 |
+| 41395 | atraksi wisata alam | 999999 |
+| 41396 | atraksi wisata buatan | 999999 |
+| 41397 | atraktan | 999999 |
+| 41398 | atraktivitas | 999999 |
+| 41399 | atralgia | 999999 |
+| 41400 | atrap jamang | 999999 |
+| 41401 | atrap sumping | 999999 |
+| 41402 | atras | 999999 |
+| 41403 | atraumatis | 999999 |
+| 41404 | atrazin | 999999 |
+| 41405 | atresia | 999999 |
+| 41406 | atresia ani | 999999 |
+| 41407 | atresia biliari | 999999 |
+| 41408 | atresia esofagus | 999999 |
+| 41409 | atresia vaginal | 999999 |
+| 41410 | atri | 999999 |
+| 41411 | atribusi | 999999 |
+| 41412 | atribusi defensif | 999999 |
+| 41413 | atribusi eksternal | 999999 |
+| 41414 | atribusi personal | 999999 |
+| 41415 | atribusi situasional | 999999 |
+| 41416 | atribut bekas | 999999 |
+| 41417 | atribut disposisional | 999999 |
+| 41418 | atribut situasional | 999999 |
+| 41419 | atribut sosial | 999999 |
+| 41420 | atributif | 999999 |
+| 41421 | atrik | 999999 |
+| 41422 | atrioventrikel | 999999 |
+| 41423 | atrioventrikular | 999999 |
+| 41424 | atrioventrikuler | 999999 |
+| 41425 | atrisi | 999999 |
+| 41426 | atrium kanan | 999999 |
+| 41427 | atrium kiri | 999999 |
+| 41428 | atrium prematur | 999999 |
+| 41429 | atrofi | 999999 |
+| 41430 | atrofi otot | 999999 |
+| 41431 | atrofik | 999999 |
+| 41432 | atropik | 999999 |
+| 41433 | atropin | 999999 |
+| 41434 | atropus | 999999 |
+| 41435 | atru | 999999 |
+| 41436 | attasammāpaṇidhi ca | 999999 |
+| 41437 | atthasila | 999999 |
+| 41438 | atub | 999999 |
+| 41439 | atud | 999999 |
+| 41440 | atuh | 999999 |
+| 41441 | atuhu | 999999 |
+| 41442 | atuik bumbung | 999999 |
+| 41443 | atuk | 999999 |
+| 41444 | atukus | 999999 |
+| 41445 | atum | 999999 |
+| 41446 | atung | 999999 |
+| 41447 | atung-atung | 999999 |
+| 41448 | atunu panroli | 999999 |
+| 41449 | atup | 999999 |
+| 41450 | atur-atur | 999999 |
+| 41451 | aturan allen | 999999 |
+| 41452 | aturan durham | 999999 |
+| 41453 | aturan magis | 999999 |
+| 41454 | aturan main | 999999 |
+| 41455 | aturan pakai | 999999 |
+| 41456 | aturan penjajaran | 999999 |
+| 41457 | aturan perundang-undangan | 999999 |
+| 41458 | aturan pranata | 999999 |
+| 41459 | aturan protokol | 999999 |
+| 41460 | aturan umum | 999999 |
+| 41461 | aturan untung | 999999 |
+| 41462 | atus | 999999 |
+| 41463 | atuwu | 999999 |
+| 41464 | atvli | 999999 |
+| 41465 | atvsi | 999999 |
+| 41466 | au gratin | 999999 |
+| 41467 | au ho baat gomo | 999999 |
+| 41468 | au pair | 999999 |
+| 41469 | au revoir | 999999 |
+| 41470 | au tepung lege | 999999 |
+| 41471 | au weh | 999999 |
+| 41472 | au-au | 999999 |
+| 41473 | aubade | 999999 |
+| 41474 | auctor intellectualis | 999999 |
+| 41475 | aud | 999999 |
+| 41476 | audi et alteram partem | 999999 |
+| 41477 | audial | 999999 |
+| 41478 | audiensi imajiner | 999999 |
+| 41479 | audio digital | 999999 |
+| 41480 | audio forensik | 999999 |
+| 41481 | audio mobil | 999999 |
+| 41482 | audio spasial | 999999 |
+| 41483 | audiofil | 999999 |
+| 41484 | audiofilia | 999999 |
+| 41485 | audiofon | 999999 |
+| 41486 | audiograf | 999999 |
+| 41487 | audiogram | 999999 |
+| 41488 | audiolingual | 999999 |
+| 41489 | audiolog | 999999 |
+| 41490 | audiologi | 999999 |
+| 41491 | audiologis | 999999 |
+| 41492 | audiometer | 999999 |
+| 41493 | audiometri | 999999 |
+| 41494 | audiometrik | 999999 |
+| 41495 | audiosonik | 999999 |
+| 41496 | audiovisual | 999999 |
+| 41497 | audisme | 999999 |
+| 41498 | audit balas jasa | 999999 |
+| 41499 | audit cukai | 999999 |
+| 41500 | audit eksternal | 999999 |
+| 41501 | audit elektronik | 999999 |
+| 41502 | audit energi | 999999 |
+| 41503 | audit forensik | 999999 |
+| 41504 | audit horizontal | 999999 |
+| 41505 | audit independen | 999999 |
+| 41506 | audit internal | 999999 |
+| 41507 | audit investigasi | 999999 |
+| 41508 | audit investigatif | 999999 |
+| 41509 | audit kearsipan | 999999 |
+| 41510 | audit kecukupan | 999999 |
+| 41511 | audit kepabeanan | 999999 |
+| 41512 | audit kepatuhan | 999999 |
+| 41513 | audit keselamatan jalan | 999999 |
+| 41514 | audit keuangan | 999999 |
+| 41515 | audit kinerja | 999999 |
+| 41516 | audit klinis | 999999 |
+| 41517 | audit komprehensif | 999999 |
+| 41518 | audit kontrak | 999999 |
+| 41519 | audit kredit | 999999 |
+| 41520 | audit lingkungan | 999999 |
+| 41521 | audit malam | 999999 |
+| 41522 | audit operasional | 999999 |
+| 41523 | audit pemasaran | 999999 |
+| 41524 | audit sertifikasi | 999999 |
+| 41525 | auditabilitas | 999999 |
+| 41526 | auditan | 999999 |
+| 41527 | audite | 999999 |
+| 41528 | auditi | 999999 |
+| 41529 | auditif | 999999 |
+| 41530 | auditor eksternal | 999999 |
+| 41531 | auditor halal | 999999 |
+| 41532 | auditor independen | 999999 |
+| 41533 | auditor internal | 999999 |
+| 41534 | auditor mutu | 999999 |
+| 41535 | auditorat | 999999 |
+| 41536 | auditori | 999999 |
+| 41537 | auditorius | 999999 |
+| 41538 | audora | 999999 |
+| 41539 | auf wiedersehen | 999999 |
+| 41540 | aufeis | 999999 |
+| 41541 | aufklärung | 999999 |
+| 41542 | augit | 999999 |
+| 41543 | augmen | 999999 |
+| 41544 | augmentasi | 999999 |
+| 41545 | augmentasi data | 999999 |
+| 41546 | augmentasi kecerdasan | 999999 |
+| 41547 | augmentatif | 999999 |
+| 41548 | augmentin | 999999 |
+| 41549 | auhu | 999999 |
+| 41550 | auk | 999999 |
+| 41551 | aukae pulaua | 999999 |
+| 41552 | aukembou | 999999 |
+| 41553 | aukoi | 999999 |
+| 41554 | auksanometer | 999999 |
+| 41555 | auksi | 999999 |
+| 41556 | auksin | 999999 |
+| 41557 | auksokrom | 999999 |
+| 41558 | auksologi | 999999 |
+| 41559 | auksotrof | 999999 |
+| 41560 | aula berkabung | 999999 |
+| 41561 | aula serbaguna | 999999 |
+| 41562 | aulofobia | 999999 |
+| 41563 | aulos | 999999 |
+| 41564 | auloto | 999999 |
+| 41565 | auluela | 999999 |
+| 41566 | auluhai | 999999 |
+| 41567 | aum | 999999 |
+| 41568 | auman | 999999 |
+| 41569 | aumariri | 999999 |
+| 41570 | aungan | 999999 |
+| 41571 | auni | 999999 |
+| 41572 | auning | 999999 |
+| 41573 | auntapen | 999999 |
+| 41574 | aunu senebre | 999999 |
+| 41575 | aupadua | 999999 |
+| 41576 | aur ditanam, betung tumbuh | 999999 |
+| 41577 | aur ditarik sungsang | 999999 |
+| 41578 | aur duri | 999999 |
+| 41579 | aur kuning | 999999 |
+| 41580 | aur licin | 999999 |
+| 41581 | aur-aur | 999999 |
+| 41582 | aur-auran | 999999 |
+| 41583 | aura kecantikan | 999999 |
+| 41584 | aural | 999999 |
+| 41585 | aureol | 999999 |
+| 41586 | auri | 999999 |
+| 41587 | aurica | 999999 |
+| 41588 | aurifikasi | 999999 |
+| 41589 | auriga | 999999 |
+| 41590 | aurigid | 999999 |
+| 41591 | aurikel | 999999 |
+| 41592 | aurikula | 999999 |
+| 41593 | aurikularia | 999999 |
+| 41594 | aurodan | 999999 |
+| 41595 | aurofobia | 999999 |
+| 41596 | auron | 999999 |
+| 41597 | aurona | 999999 |
+| 41598 | aurora australis | 999999 |
+| 41599 | aurora borealis | 999999 |
+| 41600 | aurora busur | 999999 |
+| 41601 | aurora korona | 999999 |
+| 41602 | aurora pita | 999999 |
+| 41603 | aurora tirai | 999999 |
+| 41604 | aurorafobia | 999999 |
+| 41605 | aurum | 999999 |
+| 41606 | aus telunjuk mencolek garam | 999999 |
+| 41607 | ausalii | 999999 |
+| 41608 | ausbau | 999999 |
+| 41609 | ausdauer | 999999 |
+| 41610 | auskultasi | 999999 |
+| 41611 | austemper | 999999 |
+| 41612 | austenisasi | 999999 |
+| 41613 | austenit | 999999 |
+| 41614 | austenitik | 999999 |
+| 41615 | australasia | 999999 |
+| 41616 | australis | 999999 |
+| 41617 | australoid | 999999 |
+| 41618 | austria-hungaria | 999999 |
+| 41619 | austro-hungaria | 999999 |
+| 41620 | austroasiatik | 999999 |
+| 41621 | austromelanesoid | 999999 |
+| 41622 | austronesia | 999999 |
+| 41623 | autad | 999999 |
+| 41624 | autagonistofilia | 999999 |
+| 41625 | autarki | 999999 |
+| 41626 | autarkis | 999999 |
+| 41627 | autasasinofilia | 999999 |
+| 41628 | autekologi | 999999 |
+| 41629 | autentifikasi | 999999 |
+| 41630 | autentik | 999999 |
+| 41631 | autentikasi | 999999 |
+| 41632 | autentikasi biometrik | 999999 |
+| 41633 | autentikasi identitas | 999999 |
+| 41634 | autentikasi multifaktor | 999999 |
+| 41635 | autentikasi sidik | 999999 |
+| 41636 | autentikator | 999999 |
+| 41637 | autentisitas | 999999 |
+| 41638 | autigenesis | 999999 |
+| 41639 | autigeni | 999999 |
+| 41640 | autigenik | 999999 |
+| 41641 | autistik | 999999 |
+| 41642 | autistis | 999999 |
+| 41643 | autk | 999999 |
+| 41644 | auto- | 999999 |
+| 41645 | autoaktivitas | 999999 |
+| 41646 | autoamputasi | 999999 |
+| 41647 | autoanamnesis | 999999 |
+| 41648 | autoandrofilia | 999999 |
+| 41649 | autoantibodi | 999999 |
+| 41650 | autoantigen | 999999 |
+| 41651 | autobahn | 999999 |
+| 41652 | autobid | 999999 |
+| 41653 | autobiograf | 999999 |
+| 41654 | autobiografi | 999999 |
+| 41655 | autobiografis | 999999 |
+| 41656 | autobiopik | 999999 |
+| 41657 | autoblog | 999999 |
+| 41658 | autodebet | 999999 |
+| 41659 | autodebit | 999999 |
+| 41660 | autodial | 999999 |
+| 41661 | autodidak | 999999 |
+| 41662 | autodidaktik | 999999 |
+| 41663 | autodin | 999999 |
+| 41664 | autodisomofobia | 999999 |
+| 41665 | autoerotis | 999999 |
+| 41666 | autoerotisme | 999999 |
+| 41667 | autoesis | 999999 |
+| 41668 | autoetnografi | 999999 |
+| 41669 | autofag | 999999 |
+| 41670 | autofagi | 999999 |
+| 41671 | autofagosom | 999999 |
+| 41672 | autofen | 999999 |
+| 41673 | autofili | 999999 |
+| 41674 | autofit | 999999 |
+| 41675 | autofobia | 999999 |
+| 41676 | autofokus | 999999 |
+| 41677 | autogami | 999999 |
+| 41678 | autogamik | 999999 |
+| 41679 | autogen | 999999 |
+| 41680 | autogenesis | 999999 |
+| 41681 | autogenik | 999999 |
+| 41682 | autoginefilia | 999999 |
+| 41683 | autograf | 999999 |
+| 41684 | autografi | 999999 |
+| 41685 | autogram | 999999 |
+| 41686 | autohemofetisisme | 999999 |
+| 41687 | autohipnosis | 999999 |
+| 41688 | autohtonus | 999999 |
+| 41689 | autoignisi | 999999 |
+| 41690 | autoimun | 999999 |
+| 41691 | autoimun ensefalitis | 999999 |
+| 41692 | autoimun kronis | 999999 |
+| 41693 | autoimunitas | 999999 |
+| 41694 | autoinfeksi | 999999 |
+| 41695 | autoionisasi | 999999 |
+| 41696 | autokarp | 999999 |
+| 41697 | autokatalis | 999999 |
+| 41698 | autokatalisis | 999999 |
+| 41699 | autoklaf | 999999 |
+| 41700 | autoklastik | 999999 |
+| 41701 | autokolimasi | 999999 |
+| 41702 | autokolimator | 999999 |
+| 41703 | autokonvolusi | 999999 |
+| 41704 | autokoprofag | 999999 |
+| 41705 | autokorelasi | 999999 |
+| 41706 | autokori | 999999 |
+| 41707 | autokrasi | 999999 |
+| 41708 | autokrat | 999999 |
+| 41709 | autokratik | 999999 |
+| 41710 | autokratik legalisme | 999999 |
+| 41711 | autokratis | 999999 |
+| 41712 | autokrin | 999999 |
+| 41713 | autokritik | 999999 |
+| 41714 | autoksidasi | 999999 |
+| 41715 | autokton | 999999 |
+| 41716 | autolisin | 999999 |
+| 41717 | autolisis | 999999 |
+| 41718 | autolisisme | 999999 |
+| 41719 | autolitik | 999999 |
+| 41720 | autolitograf | 999999 |
+| 41721 | autologi | 999999 |
+| 41722 | autologus | 999999 |
+| 41723 | automasi | 999999 |
+| 41724 | automasi gardu | 999999 |
+| 41725 | automasi industri | 999999 |
+| 41726 | automasi kearsipan | 999999 |
+| 41727 | automasi robotik | 999999 |
+| 41728 | automasi robotika | 999999 |
+| 41729 | automata | 999999 |
+| 41730 | automatik | 999999 |
+| 41731 | automatis | 999999 |
+| 41732 | automatisme | 999999 |
+| 41733 | automaton | 999999 |
+| 41734 | automatonofobia | 999999 |
+| 41735 | automiksis | 999999 |
+| 41736 | automimikri | 999999 |
+| 41737 | automisofobia | 999999 |
+| 41738 | automobil | 999999 |
+| 41739 | automorf | 999999 |
+| 41740 | automorfisme | 999999 |
+| 41741 | automotif | 999999 |
+| 41742 | automutagen | 999999 |
+| 41743 | autonepiofilia | 999999 |
+| 41744 | autonisasi | 999999 |
+| 41745 | autonom | 999999 |
+| 41746 | autonomi | 999999 |
+| 41747 | autonomik | 999999 |
+| 41748 | autonou | 999999 |
+| 41749 | autooksidasi | 999999 |
+| 41750 | autopagnosia | 999999 |
+| 41751 | autopedofilia | 999999 |
+| 41752 | autoperajah | 999999 |
+| 41753 | autoplastis | 999999 |
+| 41754 | autoploid | 999999 |
+| 41755 | autopoiesis | 999999 |
+| 41756 | autopoliploid | 999999 |
+| 41757 | autopsi forensik | 999999 |
+| 41758 | autopsi hewan | 999999 |
+| 41759 | autopsi klinis | 999999 |
+| 41760 | autopsi medikolegal | 999999 |
+| 41761 | autopsi psikologis | 999999 |
+| 41762 | autopsi visum | 999999 |
+| 41763 | autoradiograf | 999999 |
+| 41764 | autoredoks | 999999 |
+| 41765 | autoregresi | 999999 |
+| 41766 | autoregresif | 999999 |
+| 41767 | autoregulasi | 999999 |
+| 41768 | autorespons | 999999 |
+| 41769 | autoritatif | 999999 |
+| 41770 | autorotasi | 999999 |
+| 41771 | autoseksual | 999999 |
+| 41772 | autoskop | 999999 |
+| 41773 | autosol | 999999 |
+| 41774 | autosom | 999999 |
+| 41775 | autosomal | 999999 |
+| 41776 | autosugesti | 999999 |
+| 41777 | autotetraploid | 999999 |
+| 41778 | autotoksin | 999999 |
+| 41779 | autotomi | 999999 |
+| 41780 | autotrafo | 999999 |
+| 41781 | autotransformator | 999999 |
+| 41782 | autotransfusi | 999999 |
+| 41783 | autotransplantasi | 999999 |
+| 41784 | autotrof | 999999 |
+| 41785 | autotrofik | 999999 |
+| 41786 | autotropik | 999999 |
+| 41787 | autovampirisme | 999999 |
+| 41788 | autp | 999999 |
+| 41789 | autrotof | 999999 |
+| 41790 | auts | 999999 |
+| 41791 | autumnal | 999999 |
+| 41792 | auwet | 999999 |
+| 41793 | auye | 999999 |
+| 41794 | availabilitas | 999999 |
+| 41795 | availibilitas | 999999 |
+| 41796 | aval | 999999 |
+| 41797 | avalans | 999999 |
+| 41798 | avalis | 999999 |
+| 41799 | avalokitesvara | 999999 |
+| 41800 | avant-garde | 999999 |
+| 41801 | avarij | 999999 |
+| 41802 | avaskular | 999999 |
+| 41803 | avaskuler | 999999 |
+| 41804 | avatara | 999999 |
+| 41805 | ave caesar, morituri te solutant | 999999 |
+| 41806 | ave maria | 999999 |
+| 41807 | aven | 999999 |
+| 41808 | averoisme | 999999 |
+| 41809 | aversi | 999999 |
+| 41810 | aversi makanan | 999999 |
+| 41811 | aversif | 999999 |
+| 41812 | avertebrata | 999999 |
+| 41813 | aves | 999999 |
+| 41814 | avesta | 999999 |
+| 41815 | avet | 999999 |
+| 41816 | avgas | 999999 |
+| 41817 | avgi | 999999 |
+| 41818 | aviari | 999999 |
+| 41819 | aviasi | 999999 |
+| 41820 | aviatofobia | 999999 |
+| 41821 | aviator | 999999 |
+| 41822 | avidin | 999999 |
+| 41823 | aviditas | 999999 |
+| 41824 | avifauna | 999999 |
+| 41825 | avifauna penghuni | 999999 |
+| 41826 | avigan | 999999 |
+| 41827 | avigasi | 999999 |
+| 41828 | avikultur | 999999 |
+| 41829 | aviofobia | 999999 |
+| 41830 | avionik | 999999 |
+| 41831 | avionika | 999999 |
+| 41832 | avirulen | 999999 |
+| 41833 | avit | 999999 |
+| 41834 | avitaminosis | 999999 |
+| 41835 | avkor | 999999 |
+| 41836 | avlutenang | 999999 |
+| 41837 | avogadro | 999999 |
+| 41838 | avoider | 999999 |
+| 41839 | avoirdupois | 999999 |
+| 41840 | avokad | 999999 |
+| 41841 | avolisi | 999999 |
+| 41842 | avometer | 999999 |
+| 41843 | avonoid | 999999 |
+| 41844 | avontur | 999999 |
+| 41845 | avonturir | 999999 |
+| 41846 | avonturisme | 999999 |
+| 41847 | avour | 999999 |
+| 41848 | avtur | 999999 |
+| 41849 | avulsi | 999999 |
+| 41850 | avunkulat | 999999 |
+| 41851 | avunkulokal | 999999 |
+| 41852 | avur | 999999 |
+| 41853 | avuso | 999999 |
+| 41854 | awa sao | 999999 |
+| 41855 | awa- | 999999 |
+| 41856 | awaagama | 999999 |
+| 41857 | awaair | 999999 |
+| 41858 | awaaktif | 999999 |
+| 41859 | awaarang | 999999 |
+| 41860 | awaasam | 999999 |
+| 41861 | awaasin | 999999 |
+| 41862 | awaaspal | 999999 |
+| 41863 | awaat | 999999 |
+| 41864 | awabau | 999999 |
+| 41865 | awabeku | 999999 |
+| 41866 | awabenah | 999999 |
+| 41867 | awabulu | 999999 |
+| 41868 | awabusa | 999999 |
+| 41869 | awacemar | 999999 |
+| 41870 | awad | 999999 |
+| 41871 | awadara | 999999 |
+| 41872 | awadu | 999999 |
+| 41873 | awaemulsi | 999999 |
+| 41874 | awagaram | 999999 |
+| 41875 | awagas | 999999 |
+| 41876 | awah | 999999 |
+| 41877 | awahama | 999999 |
+| 41878 | awahias | 999999 |
+| 41879 | awahidrat | 999999 |
+| 41880 | awahubung | 999999 |
+| 41881 | awahutan | 999999 |
+| 41882 | awai | 999999 |
+| 41883 | awaijale rilejale | 999999 |
+| 41884 | awaite | 999999 |
+| 41885 | awak abang | 999999 |
+| 41886 | awak alah, gelanggang usai | 999999 |
+| 41887 | awak darat | 999999 |
+| 41888 | awak geladak | 999999 |
+| 41889 | awak kabin | 999999 |
+| 41890 | awak kalian | 999999 |
+| 41891 | awak kapal | 999999 |
+| 41892 | awak kapal niaga migran | 999999 |
+| 41893 | awak kapal perikanan migran | 999999 |
+| 41894 | awak media | 999999 |
+| 41895 | awak menangis diberi pisang | 999999 |
+| 41896 | awak mesin | 999999 |
+| 41897 | awak nan tak pandai menari, dikatakan lantai nan tajongkek | 999999 |
+| 41898 | awak panjang pat | 999999 |
+| 41899 | awak pendek budi ciblek | 999999 |
+| 41900 | awak penerbangan | 999999 |
+| 41901 | awak pesawat | 999999 |
+| 41902 | awak properti | 999999 |
+| 41903 | awak rendah sangkutan tinggi | 999999 |
+| 41904 | awak rendah, sangkutan tinggi | 999999 |
+| 41905 | awak sakit (kurus), daging menimbun | 999999 |
+| 41906 | awak samo awak | 999999 |
+| 41907 | awak telon | 999999 |
+| 41908 | awak tikus hendak menampar kepala kucing | 999999 |
+| 41909 | awak udara | 999999 |
+| 41910 | awak yg payah membelah ruyung, orang lain yg beroleh sagunya | 999999 |
+| 41911 | awak-awak | 999999 |
+| 41912 | awakaca | 999999 |
+| 41913 | awakepala | 999999 |
+| 41914 | awakode | 999999 |
+| 41915 | awakutu | 999999 |
+| 41916 | awal diingat akhir tiada | 999999 |
+| 41917 | awal gerak | 999999 |
+| 41918 | awal larva | 999999 |
+| 41919 | awal pekan | 999999 |
+| 41920 | awalanggan | 999999 |
+| 41921 | awalemak | 999999 |
+| 41922 | awalembap | 999999 |
+| 41923 | awalengas | 999999 |
+| 41924 | awamagnet | 999999 |
+| 41925 | awamanusia | 999999 |
+| 41926 | awamineral | 999999 |
+| 41927 | awan air | 999999 |
+| 41928 | awan air terjun | 999999 |
+| 41929 | awan aksesoris | 999999 |
+| 41930 | awan akustik | 999999 |
+| 41931 | awan alik | 999999 |
+| 41932 | awan arkus | 999999 |
+| 41933 | awan bakaran | 999999 |
+| 41934 | awan bakat kuning | 999999 |
+| 41935 | awan bakat merah | 999999 |
+| 41936 | awan berarak | 999999 |
+| 41937 | awan bersilap | 999999 |
+| 41938 | awan bolong | 999999 |
+| 41939 | awan campur | 999999 |
+| 41940 | awan debu | 999999 |
+| 41941 | awan depresi | 999999 |
+| 41942 | awan elektron | 999999 |
+| 41943 | awan es | 999999 |
+| 41944 | awan fohn | 999999 |
+| 41945 | awan gebos | 999999 |
+| 41946 | awan gelombang | 999999 |
+| 41947 | awan gemawan | 999999 |
+| 41948 | awan golak-galik | 999999 |
+| 41949 | awan gulung | 999999 |
+| 41950 | awan guntur | 999999 |
+| 41951 | awan hitam | 999999 |
+| 41952 | awan hujan | 999999 |
+| 41953 | awan induk | 999999 |
+| 41954 | awan induk mutiara | 999999 |
+| 41955 | awan industri | 999999 |
+| 41956 | awan inversi | 999999 |
+| 41957 | awan jamur | 999999 |
+| 41958 | awan jejak | 999999 |
+| 41959 | awan kavum | 999999 |
+| 41960 | awan kelabu | 999999 |
+| 41961 | awan kemawan | 999999 |
+| 41962 | awan kerawang | 999999 |
+| 41963 | awan konveksi | 999999 |
+| 41964 | awan konvektif | 999999 |
+| 41965 | awan kumulonimbus | 999999 |
+| 41966 | awan kumulus | 999999 |
+| 41967 | awan lapis | 999999 |
+| 41968 | awan larat | 999999 |
+| 41969 | awan ledakan | 999999 |
+| 41970 | awan lentikular | 999999 |
+| 41971 | awan luncur | 999999 |
+| 41972 | awan malam | 999999 |
+| 41973 | awan menangis | 999999 |
+| 41974 | awan mengandung hujan | 999999 |
+| 41975 | awan molekular raksasa | 999999 |
+| 41976 | awan nakreus | 999999 |
+| 41977 | awan nimbo stratus | 999999 |
+| 41978 | awan oort | 999999 |
+| 41979 | awan orograf | 999999 |
+| 41980 | awan orografik | 999999 |
+| 41981 | awan panas | 999999 |
+| 41982 | awan panji | 999999 |
+| 41983 | awan pelangi | 999999 |
+| 41984 | awan pengarak hujan | 999999 |
+| 41985 | awan perak | 999999 |
+| 41986 | awan pita | 999999 |
+| 41987 | awan puncak | 999999 |
+| 41988 | awan rak | 999999 |
+| 41989 | awan rendah | 999999 |
+| 41990 | awan rotor | 999999 |
+| 41991 | awan sirokumulus | 999999 |
+| 41992 | awan sirostratus | 999999 |
+| 41993 | awan stratokumulus | 999999 |
+| 41994 | awan tengah | 999999 |
+| 41995 | awan tetes air | 999999 |
+| 41996 | awan tinggi | 999999 |
+| 41997 | awan topan | 999999 |
+| 41998 | awan topi | 999999 |
+| 41999 | awan tudung | 999999 |
+| 42000 | awan vulkanis | 999999 |
+| 42001 | awan-awanan | 999999 |
+| 42002 | awan-berawan | 999999 |
+| 42003 | awanama | 999999 |
+| 42004 | awang-awang | 999999 |
+| 42005 | awang-awangan | 999999 |
+| 42006 | awang-gemawang | 999999 |
+| 42007 | awangan | 999999 |
+| 42008 | awapasang | 999999 |
+| 42009 | awapeka | 999999 |
+| 42010 | awar | 999999 |
+| 42011 | awar-awar | 999999 |
+| 42012 | awaracun | 999999 |
+| 42013 | awasan | 999999 |
+| 42014 | awasandi | 999999 |
+| 42015 | awasao | 999999 |
+| 42016 | awasenarai | 999999 |
+| 42017 | awasenjata | 999999 |
+| 42018 | awasuara | 999999 |
+| 42019 | awasumbat | 999999 |
+| 42020 | awat | 999999 |
+| 42021 | awat-awat | 999999 |
+| 42022 | awataksa | 999999 |
+| 42023 | awatara | 999999 |
+| 42024 | awatata | 999999 |
+| 42025 | awato | 999999 |
+| 42026 | awawana | 999999 |
+| 42027 | awawarna | 999999 |
+| 42028 | awban | 999999 |
+| 42029 | awe | 999999 |
+| 42030 | awe-awe | 999999 |
+| 42031 | aweh | 999999 |
+| 42032 | awek | 999999 |
+| 42033 | awela | 999999 |
+| 42034 | awelat | 999999 |
+| 42035 | awengkeri | 999999 |
+| 42036 | awer | 999999 |
+| 42037 | awet muda | 999999 |
+| 42038 | awet rajet | 999999 |
+| 42039 | awetan | 999999 |
+| 42040 | awetu | 999999 |
+| 42041 | awi | 999999 |
+| 42042 | awi lompo | 999999 |
+| 42043 | awicila | 999999 |
+| 42044 | awidya | 999999 |
+| 42045 | awig-awig | 999999 |
+| 42046 | awigenamastu swaha | 999999 |
+| 42047 | awik | 999999 |
+| 42048 | awil | 999999 |
+| 42049 | awilompo | 999999 |
+| 42050 | awin | 999999 |
+| 42051 | awini | 999999 |
+| 42052 | awir | 999999 |
+| 42053 | awis | 999999 |
+| 42054 | awit | 999999 |
+| 42055 | awitan | 999999 |
+| 42056 | awitan akut | 999999 |
+| 42057 | awitan persalinan | 999999 |
+| 42058 | awitan pubertas | 999999 |
+| 42059 | awiti | 999999 |
+| 42060 | awo | 999999 |
+| 42061 | awole | 999999 |
+| 42062 | awon | 999999 |
+| 42063 | awonatuk | 999999 |
+| 42064 | awonkat | 999999 |
+| 42065 | awonkup | 999999 |
+| 42066 | awot | 999999 |
+| 42067 | awota | 999999 |
+| 42068 | aws | 999999 |
+| 42069 | awu | 999999 |
+| 42070 | awu mancung | 999999 |
+| 42071 | awug | 999999 |
+| 42072 | awug-awug | 999999 |
+| 42073 | awuhu | 999999 |
+| 42074 | awuk-awuk | 999999 |
+| 42075 | awul | 999999 |
+| 42076 | awul-awul | 999999 |
+| 42077 | awun-awun | 999999 |
+| 42078 | awung ambo | 999999 |
+| 42079 | awur | 999999 |
+| 42080 | awur-awuran | 999999 |
+| 42081 | awuran | 999999 |
+| 42082 | awut | 999999 |
+| 42083 | awut-awutan | 999999 |
+| 42084 | awuta | 999999 |
+| 42085 | awuti | 999999 |
+| 42086 | awyi | 999999 |
+| 42087 | awyu | 999999 |
+| 42088 | awyu anggai | 999999 |
+| 42089 | awyu darat kotiak | 999999 |
+| 42090 | awyu darat yagatsu-kiki | 999999 |
+| 42091 | awyu laut | 999999 |
+| 42092 | awyu meto | 999999 |
+| 42093 | awyu tokompatu | 999999 |
+| 42094 | aya bagja teu daulat | 999999 |
+| 42095 | ayab | 999999 |
+| 42096 | ayaba | 999999 |
+| 42097 | ayabu | 999999 |
+| 42098 | ayagokai | 999999 |
+| 42099 | ayah angkat | 999999 |
+| 42100 | ayah asi | 999999 |
+| 42101 | ayah baptis | 999999 |
+| 42102 | ayah biologis | 999999 |
+| 42103 | ayah bunda | 999999 |
+| 42104 | ayah kandung | 999999 |
+| 42105 | ayah mertua | 999999 |
+| 42106 | ayah permandian | 999999 |
+| 42107 | ayah pungut | 999999 |
+| 42108 | ayah sambung | 999999 |
+| 42109 | ayah tiri | 999999 |
+| 42110 | ayah-ayahan | 999999 |
+| 42111 | ayahan | 999999 |
+| 42112 | ayak | 999999 |
+| 42113 | ayak-ayak | 999999 |
+| 42114 | ayakan | 999999 |
+| 42115 | ayakan sortir | 999999 |
+| 42116 | ayakan tepung | 999999 |
+| 42117 | ayakoi | 999999 |
+| 42118 | ayal | 999999 |
+| 42119 | ayam (yg) tangkas di gelanggang | 999999 |
+| 42120 | ayam aduan | 999999 |
+| 42121 | ayam afkir | 999999 |
+| 42122 | ayam alas | 999999 |
+| 42123 | ayam asor | 999999 |
+| 42124 | ayam bakaran | 999999 |
+| 42125 | ayam bangkok | 999999 |
+| 42126 | ayam bekas | 999999 |
+| 42127 | ayam bekicem | 999999 |
+| 42128 | ayam bekikuk | 999999 |
+| 42129 | ayam belanda | 999999 |
+| 42130 | ayam berinduk, sirih berjunjung | 999999 |
+| 42131 | ayam beroga | 999999 |
+| 42132 | ayam beroga itu kalau diberi makan di pinggan emas sekalipun, ke hutan juga perginya | 999999 |
+| 42133 | ayam bersanggul | 999999 |
+| 42134 | ayam bertelur | 999999 |
+| 42135 | ayam bertelur di atas padi mati kelaparan | 999999 |
+| 42136 | ayam bertelur di padi | 999999 |
+| 42137 | ayam bertelur di rangkiang mati kelaparan | 999999 |
+| 42138 | ayam bertelur sebutir, ribut seluruh negeri, penyu bertelur beribu-ribu, tiada seorang pun (yg) tahu | 999999 |
+| 42139 | ayam bertinduk serai serumpun | 999999 |
+| 42140 | ayam betutu | 999999 |
+| 42141 | ayam biang | 999999 |
+| 42142 | ayam biring | 999999 |
+| 42143 | ayam blanja | 999999 |
+| 42144 | ayam broiler | 999999 |
+| 42145 | ayam bulbi | 999999 |
+| 42146 | ayam buras | 999999 |
+| 42147 | ayam cabai garam | 999999 |
+| 42148 | ayam cangking | 999999 |
+| 42149 | ayam cemani | 999999 |
+| 42150 | ayam cenangkas | 999999 |
+| 42151 | ayam cincane | 999999 |
+| 42152 | ayam dapat, musang pun dapat | 999999 |
+| 42153 | ayam dara | 999999 |
+| 42154 | ayam denak | 999999 |
+| 42155 | ayam ditambat, disambar elang | 999999 |
+| 42156 | ayam domestikasi | 999999 |
+| 42157 | ayam dwiguna | 999999 |
+| 42158 | ayam ekaguna | 999999 |
+| 42159 | ayam galur | 999999 |
+| 42160 | ayam geprek | 999999 |
+| 42161 | ayam gepuk | 999999 |
+| 42162 | ayam goreng mentega | 999999 |
+| 42163 | ayam goreng tepung | 999999 |
+| 42164 | ayam gorengan | 999999 |
+| 42165 | ayam grungsang | 999999 |
+| 42166 | ayam gulaian | 999999 |
+| 42167 | ayam guling | 999999 |
+| 42168 | ayam hias | 999999 |
+| 42169 | ayam hitam terbang malam | 999999 |
+| 42170 | ayam hitam terbang malam, bertali ijuk bertambang tanduk, hinggap di kebun rimbun | 999999 |
+| 42171 | ayam hutan | 999999 |
+| 42172 | ayam hutan merah | 999999 |
+| 42173 | ayam iloni | 999999 |
+| 42174 | ayam ingkung | 999999 |
+| 42175 | ayam itik | 999999 |
+| 42176 | ayam itik raja pd tempatnya | 999999 |
+| 42177 | ayam jadi | 999999 |
+| 42178 | ayam jago | 999999 |
+| 42179 | ayam jalak | 999999 |
+| 42180 | ayam jantan dewasa | 999999 |
+| 42181 | ayam jantan muda | 999999 |
+| 42182 | ayam kaling | 999999 |
+| 42183 | ayam kampung | 999999 |
+| 42184 | ayam kampus | 999999 |
+| 42185 | ayam karage | 999999 |
+| 42186 | ayam katai | 999999 |
+| 42187 | ayam katik | 999999 |
+| 42188 | ayam kebiri | 999999 |
+| 42189 | ayam kebiri meskipun tidak dipupuk, gemuk juga | 999999 |
+| 42190 | ayam kedu | 999999 |
+| 42191 | ayam kedu alus | 999999 |
+| 42192 | ayam kedu hitam | 999999 |
+| 42193 | ayam kedu merah | 999999 |
+| 42194 | ayam kedu putih | 999999 |
+| 42195 | ayam kenet | 999999 |
+| 42196 | ayam kentucky | 999999 |
+| 42197 | ayam kesrut | 999999 |
+| 42198 | ayam kiev | 999999 |
+| 42199 | ayam koci | 999999 |
+| 42200 | ayam kodok | 999999 |
+| 42201 | ayam kremes | 999999 |
+| 42202 | ayam kretep | 999999 |
+| 42203 | ayam kuluyuk | 999999 |
+| 42204 | ayam kung pao | 999999 |
+| 42205 | ayam kurma | 999999 |
+| 42206 | ayam laga | 999999 |
+| 42207 | ayam laga sekandang | 999999 |
+| 42208 | ayam lago dalam sangkak | 999999 |
+| 42209 | ayam lancur | 999999 |
+| 42210 | ayam leghorn | 999999 |
+| 42211 | ayam lengkuas | 999999 |
+| 42212 | ayam lepas, tangan bau tahi (bercirit) | 999999 |
+| 42213 | ayam liar | 999999 |
+| 42214 | ayam lodo | 999999 |
+| 42215 | ayam lokal | 999999 |
+| 42216 | ayam mangon | 999999 |
+| 42217 | ayam mate berumbuk tarok | 999999 |
+| 42218 | ayam meh sameh | 999999 |
+| 42219 | ayam menang kampuh tergadai | 999999 |
+| 42220 | ayam mutiara | 999999 |
+| 42221 | ayam nanking | 999999 |
+| 42222 | ayam negeri | 999999 |
+| 42223 | ayam olagan | 999999 |
+| 42224 | ayam organik | 999999 |
+| 42225 | ayam palean | 999999 |
+| 42226 | ayam panggang | 999999 |
+| 42227 | ayam pedaging | 999999 |
+| 42228 | ayam pejantan | 999999 |
+| 42229 | ayam pelalah | 999999 |
+| 42230 | ayam pelesung | 999999 |
+| 42231 | ayam pelung | 999999 |
+| 42232 | ayam penyet | 999999 |
+| 42233 | ayam peranggang | 999999 |
+| 42234 | ayam petak | 999999 |
+| 42235 | ayam petarung | 999999 |
+| 42236 | ayam petelur | 999999 |
+| 42237 | ayam peteteng | 999999 |
+| 42238 | ayam pinadar | 999999 |
+| 42239 | ayam pok-pok | 999999 |
+| 42240 | ayam pop | 999999 |
+| 42241 | ayam potong | 999999 |
+| 42242 | ayam potong bersih | 999999 |
+| 42243 | ayam pungguk | 999999 |
+| 42244 | ayam punjung | 999999 |
+| 42245 | ayam pupuh | 999999 |
+| 42246 | ayam putih terbang siang | 999999 |
+| 42247 | ayam ras | 999999 |
+| 42248 | ayam sabung | 999999 |
+| 42249 | ayam sabungan | 999999 |
+| 42250 | ayam satu bertambang dua | 999999 |
+| 42251 | ayam sayur | 999999 |
+| 42252 | ayam selasih | 999999 |
+| 42253 | ayam sentul | 999999 |
+| 42254 | ayam sepuh | 999999 |
+| 42255 | ayam sepuhan | 999999 |
+| 42256 | ayam seraki | 999999 |
+| 42257 | ayam serama | 999999 |
+| 42258 | ayam srawah | 999999 |
+| 42259 | ayam suluh | 999999 |
+| 42260 | ayam taliwang | 999999 |
+| 42261 | ayam tambatan | 999999 |
+| 42262 | ayam tandori | 999999 |
+| 42263 | ayam tangkap | 999999 |
+| 42264 | ayam tangkas | 999999 |
+| 42265 | ayam tangkas di gelanggang | 999999 |
+| 42266 | ayam tedung | 999999 |
+| 42267 | ayam tekoan | 999999 |
+| 42268 | ayam terambou, tali ditijak | 999999 |
+| 42269 | ayam ternak | 999999 |
+| 42270 | ayam tidur senang dalam reban, musang yg susah beredar keliling | 999999 |
+| 42271 | ayam tipuk | 999999 |
+| 42272 | ayam tiren | 999999 |
+| 42273 | ayam tujuh makan mpat | 999999 |
+| 42274 | ayam tumis | 999999 |
+| 42275 | ayam warna-warni | 999999 |
+| 42276 | ayam-ayam | 999999 |
+| 42277 | ayam-ayaman | 999999 |
+| 42278 | ayamaru | 999999 |
+| 42279 | ayamurasaki | 999999 |
+| 42280 | ayanda | 999999 |
+| 42281 | ayane | 999999 |
+| 42282 | ayang-ayang | 999999 |
+| 42283 | ayanginahe | 999999 |
+| 42284 | ayap | 999999 |
+| 42285 | ayapan | 999999 |
+| 42286 | ayapan raja | 999999 |
+| 42287 | ayar | 999999 |
+| 42288 | ayaran | 999999 |
+| 42289 | ayari | 999999 |
+| 42290 | ayat kauniah | 999999 |
+| 42291 | ayat kitabullah | 999999 |
+| 42292 | ayat kursi | 999999 |
+| 42293 | ayat sajdah | 999999 |
+| 42294 | ayatullah | 999999 |
+| 42295 | aye-aye | 999999 |
+| 42296 | ayem | 999999 |
+| 42297 | ayen | 999999 |
+| 42298 | ayeng | 999999 |
+| 42299 | ayeng-ayengan | 999999 |
+| 42300 | ayer | 999999 |
+| 42301 | ayetan | 999999 |
+| 42302 | ayeuh | 999999 |
+| 42303 | ayeum gumbak | 999999 |
+| 42304 | ayfat | 999999 |
+| 42305 | ayid | 999999 |
+| 42306 | ayit | 999999 |
+| 42307 | ayo pemandi | 999999 |
+| 42308 | ayo-ayo | 999999 |
+| 42309 | ayodhyakanda | 999999 |
+| 42310 | ayogo | 999999 |
+| 42311 | ayom | 999999 |
+| 42312 | ayomas | 999999 |
+| 42313 | ayomi | 999999 |
+| 42314 | ayon | 999999 |
+| 42315 | ayon kaki | 999999 |
+| 42316 | ayon-ayon | 999999 |
+| 42317 | ayong-ayong | 999999 |
+| 42318 | ayou | 999999 |
+| 42319 | ayru | 999999 |
+| 42320 | aytek | 999999 |
+| 42321 | aytinyo | 999999 |
+| 42322 | āyu vanno sukha bala | 999999 |
+| 42323 | ayub-ayuban | 999999 |
+| 42324 | ayuk | 999999 |
+| 42325 | ayum | 999999 |
+| 42326 | ayuman | 999999 |
+| 42327 | ayun balik | 999999 |
+| 42328 | ayun luci | 999999 |
+| 42329 | ayun-ayunan | 999999 |
+| 42330 | ayun-temayun | 999999 |
+| 42331 | ayunan raksasa | 999999 |
+| 42332 | ayung | 999999 |
+| 42333 | ayung-ayung | 999999 |
+| 42334 | ayungan | 999999 |
+| 42335 | ayup | 999999 |
+| 42336 | ayurveda | 999999 |
+| 42337 | ayurweda | 999999 |
+| 42338 | ayut | 999999 |
+| 42339 | ayut-ayutan | 999999 |
+| 42340 | ayuwa | 999999 |
+| 42341 | az-zalzalah | 999999 |
+| 42342 | az-zariyat | 999999 |
+| 42343 | az-zukhruf | 999999 |
+| 42344 | az-zumar | 999999 |
+| 42345 | azab akhirat | 999999 |
+| 42346 | azab kubur | 999999 |
+| 42347 | azab sengsara | 999999 |
+| 42348 | azal | 999999 |
+| 42349 | azalea | 999999 |
+| 42350 | azali | 999999 |
+| 42351 | azamat | 999999 |
+| 42352 | azara | 999999 |
+| 42353 | azas | 999999 |
+| 42354 | azatioprin | 999999 |
+| 42355 | azemat | 999999 |
+| 42356 | azeotrop | 999999 |
+| 42357 | azeri | 999999 |
+| 42358 | aziana | 999999 |
+| 42359 | azida | 999999 |
+| 42360 | azigos | 999999 |
+| 42361 | azigospora | 999999 |
+| 42362 | azigot | 999999 |
+| 42363 | azimat | 999999 |
+| 42364 | azimat badang | 999999 |
+| 42365 | azimat pembungkam | 999999 |
+| 42366 | azimat pengasih | 999999 |
+| 42367 | azimat penggerun | 999999 |
+| 42368 | azimut | 999999 |
+| 42369 | azimut balik | 999999 |
+| 42370 | azimut magnetik | 999999 |
+| 42371 | azina | 999999 |
+| 42372 | azitromisin | 999999 |
+| 42373 | azmat | 999999 |
+| 42374 | azo | 999999 |
+| 42375 | azoferedoksin | 999999 |
+| 42376 | azoikum | 999999 |
+| 42377 | azoksistrobin | 999999 |
+| 42378 | azola | 999999 |
+| 42379 | azonal | 999999 |
+| 42380 | azoologi | 999999 |
+| 42381 | azoospermia | 999999 |
+| 42382 | azotemia | 999999 |
+| 42383 | azotifikasi | 999999 |
+| 42384 | azotobakter | 999999 |
+| 42385 | azoturia | 999999 |
+| 42386 | azrael | 999999 |
+| 42387 | aztek | 999999 |
+| 42388 | aztreonam | 999999 |
+| 42389 | azuki | 999999 |
+| 42390 | azulena | 999999 |
+| 42391 | azurit | 999999 |
+| 42392 | a’ūżu billāh | 999999 |
+| 42393 | a’ūżu billāh min żālik | 999999 |
+| 42394 | a’ūżu billāhi minasy-syaiṭānir-rajīm | 999999 |
+| 42395 | b.a. | 999999 |
+| 42396 | b.k.p.h | 999999 |
+| 42397 | b.p.h. | 999999 |
+| 42398 | b.r.a. | 999999 |
+| 42399 | b.r.aj. | 999999 |
+| 42400 | b.r.aj.g. | 999999 |
+| 42401 | b.r.ay. | 999999 |
+| 42402 | b.r.h. | 999999 |
+| 42403 | b.r.m. | 999999 |
+| 42404 | b.r.m.g. | 999999 |
+| 42405 | b.r.m.h. | 999999 |
+| 42406 | b.sc. | 999999 |
+| 42407 | b2b | 999999 |
+| 42408 | b3 | 999999 |
+| 42409 | b5 | 999999 |
+| 42410 | ba tanda | 999999 |
+| 42411 | ba-bi-bu | 999999 |
+| 42412 | baahui | 999999 |
+| 42413 | baan | 999999 |
+| 42414 | baang | 999999 |
+| 42415 | baarak naga | 999999 |
+| 42416 | baarian | 999999 |
+| 42417 | baasi | 999999 |
+| 42418 | baasisme | 999999 |
+| 42419 | baasuh | 999999 |
+| 42420 | baat | 999999 |
+| 42421 | baato | 999999 |
+| 42422 | baawu | 999999 |
+| 42423 | baba ho bandera | 999999 |
+| 42424 | bababaca | 999999 |
+| 42425 | babaco | 999999 |
+| 42426 | babad tanah jawi | 999999 |
+| 42427 | babadotan | 999999 |
+| 42428 | babae | 999999 |
+| 42429 | babah | 999999 |
+| 42430 | babah rinyeun | 999999 |
+| 42431 | babahak | 999999 |
+| 42432 | babahbuhaya | 999999 |
+| 42433 | babai | 999999 |
+| 42434 | babak baru | 999999 |
+| 42435 | babak belur | 999999 |
+| 42436 | babak bundas | 999999 |
+| 42437 | babak delapan besar | 999999 |
+| 42438 | babak empat besar | 999999 |
+| 42439 | babak final | 999999 |
+| 42440 | babak grup | 999999 |
+| 42441 | babak gugur | 999999 |
+| 42442 | babak kualifikasi | 999999 |
+| 42443 | babak pascamusim | 999999 |
+| 42444 | babak penyisihan | 999999 |
+| 42445 | babak semifinal | 999999 |
+| 42446 | babak tambahan | 999999 |
+| 42447 | babak unjal | 999999 |
+| 42448 | babako | 999999 |
+| 42449 | babal | 999999 |
+| 42450 | babala ganrang | 999999 |
+| 42451 | babaladon | 999999 |
+| 42452 | babalatuan | 999999 |
+| 42453 | babalen | 999999 |
+| 42454 | babalian | 999999 |
+| 42455 | babalu | 999999 |
+| 42456 | babalui | 999999 |
+| 42457 | baban | 999999 |
+| 42458 | babanai | 999999 |
+| 42459 | babanci | 999999 |
+| 42460 | babancik | 999999 |
+| 42461 | babancong | 999999 |
+| 42462 | babang | 999999 |
+| 42463 | babanga | 999999 |
+| 42464 | babangi | 999999 |
+| 42465 | babango | 999999 |
+| 42466 | babanihan | 999999 |
+| 42467 | babantar | 999999 |
+| 42468 | babar | 999999 |
+| 42469 | babara | 999999 |
+| 42470 | babaran | 999999 |
+| 42471 | babarangan | 999999 |
+| 42472 | babaranjang | 999999 |
+| 42473 | babari | 999999 |
+| 42474 | babarihi | 999999 |
+| 42475 | babarit | 999999 |
+| 42476 | babaritan | 999999 |
+| 42477 | babarubut | 999999 |
+| 42478 | babas | 999999 |
+| 42479 | babasal | 999999 |
+| 42480 | babasan | 999999 |
+| 42481 | babasu | 999999 |
+| 42482 | babat alas | 999999 |
+| 42483 | babat desa | 999999 |
+| 42484 | babat gongso | 999999 |
+| 42485 | babat kute | 999999 |
+| 42486 | babat lari | 999999 |
+| 42487 | babatan | 999999 |
+| 42488 | babau | 999999 |
+| 42489 | babau fiun | 999999 |
+| 42490 | babaun | 999999 |
+| 42491 | babay kaluwung | 999999 |
+| 42492 | babbui | 999999 |
+| 42493 | babeh | 999999 |
+| 42494 | babein | 999999 |
+| 42495 | babek | 999999 |
+| 42496 | babelan | 999999 |
+| 42497 | babelih | 999999 |
+| 42498 | babempeng | 999999 |
+| 42499 | babendan | 999999 |
+| 42500 | babes | 999999 |
+| 42501 | babesia | 999999 |
+| 42502 | babesiasis | 999999 |
+| 42503 | babetu | 999999 |
+| 42504 | babi alu | 999999 |
+| 42505 | babi bakar | 999999 |
+| 42506 | babi baran | 999999 |
+| 42507 | babi berjanggut | 999999 |
+| 42508 | babi dara | 999999 |
+| 42509 | babi dara kebiri | 999999 |
+| 42510 | babi duyung | 999999 |
+| 42511 | babi gajah | 999999 |
+| 42512 | babi garang | 999999 |
+| 42513 | babi giling | 999999 |
+| 42514 | babi giring | 999999 |
+| 42515 | babi guling | 999999 |
+| 42516 | babi hutan | 999999 |
+| 42517 | babi jadi-jadian | 999999 |
+| 42518 | babi janggur | 999999 |
+| 42519 | babi jantan kebiri | 999999 |
+| 42520 | babi jantan muda | 999999 |
+| 42521 | babi kantong | 999999 |
+| 42522 | babi katai | 999999 |
+| 42523 | babi kawan | 999999 |
+| 42524 | babi kecap | 999999 |
+| 42525 | babi konga | 999999 |
+| 42526 | babi kurus | 999999 |
+| 42527 | babi kutil | 999999 |
+| 42528 | babi lalang | 999999 |
+| 42529 | babi laut | 999999 |
+| 42530 | babi merasa gulai | 999999 |
+| 42531 | babi murai | 999999 |
+| 42532 | babi naneri | 999999 |
+| 42533 | babi ngepet | 999999 |
+| 42534 | babi panggang | 999999 |
+| 42535 | babi pejantan | 999999 |
+| 42536 | babi ragar | 999999 |
+| 42537 | babi rantai | 999999 |
+| 42538 | babi rusa | 999999 |
+| 42539 | babi sapihan | 999999 |
+| 42540 | babi saus | 999999 |
+| 42541 | babi siluman | 999999 |
+| 42542 | babi tanah | 999999 |
+| 42543 | babi ternak | 999999 |
+| 42544 | babi teto | 999999 |
+| 42545 | babi tunggal | 999999 |
+| 42546 | babiat | 999999 |
+| 42547 | babik | 999999 |
+| 42548 | babika | 999999 |
+| 42549 | babil | 999999 |
+| 42550 | babilat | 999999 |
+| 42551 | babin | 999999 |
+| 42552 | babindesir | 999999 |
+| 42553 | babinkam | 999999 |
+| 42554 | babinkamtibmas | 999999 |
+| 42555 | babinkum | 999999 |
+| 42556 | babinkumnas | 999999 |
+| 42557 | babinmas | 999999 |
+| 42558 | babinpotdirga | 999999 |
+| 42559 | babiola | 999999 |
+| 42560 | babiran | 999999 |
+| 42561 | babit | 999999 |
+| 42562 | babka | 999999 |
+| 42563 | bablas | 999999 |
+| 42564 | babo | 999999 |
+| 42565 | baboan | 999999 |
+| 42566 | babok | 999999 |
+| 42567 | babon angrem | 999999 |
+| 42568 | babongko | 999999 |
+| 42569 | babonisasi | 999999 |
+| 42570 | baboro | 999999 |
+| 42571 | babrik | 999999 |
+| 42572 | babtis | 999999 |
+| 42573 | babu cuci | 999999 |
+| 42574 | babu dalam | 999999 |
+| 42575 | babu kandiu | 999999 |
+| 42576 | babu mangga | 999999 |
+| 42577 | babu masak | 999999 |
+| 42578 | babu tetek | 999999 |
+| 42579 | babua | 999999 |
+| 42580 | babuan | 999999 |
+| 42581 | babugi | 999999 |
+| 42582 | babugup | 999999 |
+| 42583 | babuk | 999999 |
+| 42584 | babukung | 999999 |
+| 42585 | babulu | 999999 |
+| 42586 | babun | 999999 |
+| 42587 | babung | 999999 |
+| 42588 | babunyai | 999999 |
+| 42589 | babur | 999999 |
+| 42590 | babura | 999999 |
+| 42591 | baburin | 999999 |
+| 42592 | baburu | 999999 |
+| 42593 | baburua | 999999 |
+| 42594 | babut | 999999 |
+| 42595 | baby boomer | 999999 |
+| 42596 | baby doll | 999999 |
+| 42597 | baca soa | 999999 |
+| 42598 | baca-baca | 999999 |
+| 42599 | baca-bacaan | 999999 |
+| 42600 | bacaan asas | 999999 |
+| 42601 | bacaan berat | 999999 |
+| 42602 | bacaan jahr | 999999 |
+| 42603 | bacaan liar | 999999 |
+| 42604 | bacaan niat | 999999 |
+| 42605 | bacaan pendukung | 999999 |
+| 42606 | bacaan rendah | 999999 |
+| 42607 | bacaan ringan | 999999 |
+| 42608 | bacaan salat | 999999 |
+| 42609 | bacaan sir | 999999 |
+| 42610 | bacabup | 999999 |
+| 42611 | bacagub | 999999 |
+| 42612 | bacah | 999999 |
+| 42613 | bacak | 999999 |
+| 42614 | bacakada | 999999 |
+| 42615 | bacakades | 999999 |
+| 42616 | bacaleg | 999999 |
+| 42617 | bacalon | 999999 |
+| 42618 | bacalonkada | 999999 |
+| 42619 | bacanang | 999999 |
+| 42620 | bacang | 999999 |
+| 42621 | bacang dibungkus, tentu baunya keluar juga | 999999 |
+| 42622 | bacapres | 999999 |
+| 42623 | bacar | 999999 |
+| 42624 | bacar mulut | 999999 |
+| 42625 | bacarek | 999999 |
+| 42626 | bacawabup | 999999 |
+| 42627 | bacawagub | 999999 |
+| 42628 | bacawali | 999999 |
+| 42629 | bacawalkot | 999999 |
+| 42630 | bacawapres | 999999 |
+| 42631 | bacawawali | 999999 |
+| 42632 | bacek | 999999 |
+| 42633 | bacem | 999999 |
+| 42634 | baceman | 999999 |
+| 42635 | baceo | 999999 |
+| 42636 | bacharuddin jusuf habibie | 999999 |
+| 42637 | bachelor | 999999 |
+| 42638 | bachelor of arts | 999999 |
+| 42639 | bachelor of science | 999999 |
+| 42640 | baci | 999999 |
+| 42641 | bacicikang | 999999 |
+| 42642 | bacico | 999999 |
+| 42643 | bacik | 999999 |
+| 42644 | bacil | 999999 |
+| 42645 | bacillus calmette-guérin | 999999 |
+| 42646 | bacimut | 999999 |
+| 42647 | bacin | 999999 |
+| 42648 | bacit | 999999 |
+| 42649 | bacitracin | 999999 |
+| 42650 | backhand | 999999 |
+| 42651 | backheel | 999999 |
+| 42652 | baco | 999999 |
+| 42653 | bacoho | 999999 |
+| 42654 | bacok | 999999 |
+| 42655 | bacok-bacokan | 999999 |
+| 42656 | bacok-membacok | 999999 |
+| 42657 | bacokak | 999999 |
+| 42658 | bacokan | 999999 |
+| 42659 | bacreuk | 999999 |
+| 42660 | bacuk | 999999 |
+| 42661 | bacul | 999999 |
+| 42662 | baculovirus | 999999 |
+| 42663 | bacup | 999999 |
+| 42664 | bacuru | 999999 |
+| 42665 | bacut | 999999 |
+| 42666 | bacuur | 999999 |
+| 42667 | bada kupat | 999999 |
+| 42668 | bada mudiak | 999999 |
+| 42669 | bada pisang | 999999 |
+| 42670 | badab | 999999 |
+| 42671 | badadah | 999999 |
+| 42672 | badadamaran | 999999 |
+| 42673 | badae | 999999 |
+| 42674 | badah | 999999 |
+| 42675 | badai api | 999999 |
+| 42676 | badai cedera | 999999 |
+| 42677 | badai debu | 999999 |
+| 42678 | badai disrupsi | 999999 |
+| 42679 | badai ekonomi | 999999 |
+| 42680 | badai elektrik | 999999 |
+| 42681 | badai es | 999999 |
+| 42682 | badai fohn | 999999 |
+| 42683 | badai guntur | 999999 |
+| 42684 | badai guntur fron | 999999 |
+| 42685 | badai guntur fron dingin | 999999 |
+| 42686 | badai guntur konvektif | 999999 |
+| 42687 | badai guntur lataan | 999999 |
+| 42688 | badai guntur paras tinggi | 999999 |
+| 42689 | badai guntur perenggan | 999999 |
+| 42690 | badai hujan | 999999 |
+| 42691 | badai matahari | 999999 |
+| 42692 | badai meteor | 999999 |
+| 42693 | badai pasir | 999999 |
+| 42694 | badai pasti berlalu | 999999 |
+| 42695 | badai perak | 999999 |
+| 42696 | badai reda, hujan pun teduh | 999999 |
+| 42697 | badai salju | 999999 |
+| 42698 | badai sitokin | 999999 |
+| 42699 | badai tropis | 999999 |
+| 42700 | badait | 999999 |
+| 42701 | badak air | 999999 |
+| 42702 | badak api | 999999 |
+| 42703 | badak babi | 999999 |
+| 42704 | badak bengkak | 999999 |
+| 42705 | badak gajah | 999999 |
+| 42706 | badak jawa | 999999 |
+| 42707 | badak kerbau | 999999 |
+| 42708 | badak makan anak | 999999 |
+| 42709 | badak raya | 999999 |
+| 42710 | badak sumatra | 999999 |
+| 42711 | badak sumbu | 999999 |
+| 42712 | badak tampung | 999999 |
+| 42713 | badal | 999999 |
+| 42714 | badal haji | 999999 |
+| 42715 | badam | 999999 |
+| 42716 | badampiang | 999999 |
+| 42717 | badampo | 999999 |
+| 42718 | badan adam | 999999 |
+| 42719 | badan air | 999999 |
+| 42720 | badan amal | 999999 |
+| 42721 | badan anggaran | 999999 |
+| 42722 | badan astral | 999999 |
+| 42723 | badan bank tanah | 999999 |
+| 42724 | badan bar | 999999 |
+| 42725 | badan basal | 999999 |
+| 42726 | badan bawahan | 999999 |
+| 42727 | badan berita | 999999 |
+| 42728 | badan berkaitan | 999999 |
+| 42729 | badan boleh dimiliki, hati tiada boleh dimiliki | 999999 |
+| 42730 | badan buah | 999999 |
+| 42731 | badan eksekutif | 999999 |
+| 42732 | badan gitar | 999999 |
+| 42733 | badan golgi | 999999 |
+| 42734 | badan hukum | 999999 |
+| 42735 | badan hukum asing | 999999 |
+| 42736 | badan informasi geospasial | 999999 |
+| 42737 | badan intelijen | 999999 |
+| 42738 | badan jalan | 999999 |
+| 42739 | badan kapal | 999999 |
+| 42740 | badan kepegawaian nasional | 999999 |
+| 42741 | badan lambung | 999999 |
+| 42742 | badan layanan umum | 999999 |
+| 42743 | badan legislasi | 999999 |
+| 42744 | badan legislatif | 999999 |
+| 42745 | badan lemak | 999999 |
+| 42746 | badan malpigi | 999999 |
+| 42747 | badan mamilari | 999999 |
+| 42748 | badan pangan dunia | 999999 |
+| 42749 | badan pankreas | 999999 |
+| 42750 | badan pekerja | 999999 |
+| 42751 | badan pembayaran dividen | 999999 |
+| 42752 | badan pembuat undang-undang | 999999 |
+| 42753 | badan pemeriksa keuangan | 999999 |
+| 42754 | badan penasihat | 999999 |
+| 42755 | badan pengawas | 999999 |
+| 42756 | badan peradilan | 999999 |
+| 42757 | badan permusyawaratan desa | 999999 |
+| 42758 | badan pertimbangan daerah | 999999 |
+| 42759 | badan perwakilan | 999999 |
+| 42760 | badan pesawat | 999999 |
+| 42761 | badan publik | 999999 |
+| 42762 | badan sel | 999999 |
+| 42763 | badan siasat | 999999 |
+| 42764 | badan standardisasi nasional | 999999 |
+| 42765 | badan sungai | 999999 |
+| 42766 | badan tanpa saham | 999999 |
+| 42767 | badan tenaga atom internasional | 999999 |
+| 42768 | badan terasa bayang-bayang | 999999 |
+| 42769 | badan terkocak | 999999 |
+| 42770 | badan usaha | 999999 |
+| 42771 | badan usaha agraris | 999999 |
+| 42772 | badan usaha ekstraktif | 999999 |
+| 42773 | badan usaha industri | 999999 |
+| 42774 | badan usaha jasa | 999999 |
+| 42775 | badan usaha milik daerah | 999999 |
+| 42776 | badan usaha milik negara | 999999 |
+| 42777 | badan usaha milik swasta | 999999 |
+| 42778 | badan usaha pelabuhan | 999999 |
+| 42779 | badan usaha perdagangan | 999999 |
+| 42780 | badan usaha unit desa | 999999 |
+| 42781 | badan yudikatif | 999999 |
+| 42782 | badandang | 999999 |
+| 42783 | badang | 999999 |
+| 42784 | badani | 999999 |
+| 42785 | badaniah | 999999 |
+| 42786 | badannya spt pianggang | 999999 |
+| 42787 | badano | 999999 |
+| 42788 | badaput | 999999 |
+| 42789 | badar bara | 999999 |
+| 42790 | badar mersik | 999999 |
+| 42791 | badar pari | 999999 |
+| 42792 | badar sila | 999999 |
+| 42793 | badarak | 999999 |
+| 42794 | badarat | 999999 |
+| 42795 | badare | 999999 |
+| 42796 | badari | 999999 |
+| 42797 | badaro | 999999 |
+| 42798 | badasi | 999999 |
+| 42799 | badau | 999999 |
+| 42800 | badaus | 999999 |
+| 42801 | badawang | 999999 |
+| 42802 | badaya | 999999 |
+| 42803 | bade | 999999 |
+| 42804 | bade awin | 999999 |
+| 42805 | bade-bade | 999999 |
+| 42806 | badede | 999999 |
+| 42807 | badeg | 999999 |
+| 42808 | badega | 999999 |
+| 42809 | badein | 999999 |
+| 42810 | badek | 999999 |
+| 42811 | badek kadong | 999999 |
+| 42812 | badekan | 999999 |
+| 42813 | badel sel | 999999 |
+| 42814 | badelgurin | 999999 |
+| 42815 | badelwair | 999999 |
+| 42816 | badempak | 999999 |
+| 42817 | badenda | 999999 |
+| 42818 | badendang | 999999 |
+| 42819 | badendang rotang | 999999 |
+| 42820 | badeng | 999999 |
+| 42821 | badenga | 999999 |
+| 42822 | badengkoi | 999999 |
+| 42823 | bader | 999999 |
+| 42824 | bader abang | 999999 |
+| 42825 | bader putih | 999999 |
+| 42826 | bades | 999999 |
+| 42827 | badewa | 999999 |
+| 42828 | badi | 999999 |
+| 42829 | badi tiang | 999999 |
+| 42830 | badiar | 999999 |
+| 42831 | badigul | 999999 |
+| 42832 | badihi | 999999 |
+| 42833 | badik | 999999 |
+| 42834 | badik cangkingan | 999999 |
+| 42835 | badik jagung | 999999 |
+| 42836 | badikia | 999999 |
+| 42837 | badiklat | 999999 |
+| 42838 | badilag | 999999 |
+| 42839 | badilang | 999999 |
+| 42840 | badilum | 999999 |
+| 42841 | badiri | 999999 |
+| 42842 | badit | 999999 |
+| 42843 | badiyar | 999999 |
+| 42844 | badiye | 999999 |
+| 42845 | badko | 999999 |
+| 42846 | badmantel | 999999 |
+| 42847 | badmini | 999999 |
+| 42848 | bado | 999999 |
+| 42849 | badoda | 999999 |
+| 42850 | badodon | 999999 |
+| 42851 | badogar | 999999 |
+| 42852 | badoh | 999999 |
+| 42853 | badok | 999999 |
+| 42854 | badok asu | 999999 |
+| 42855 | badola | 999999 |
+| 42856 | badong | 999999 |
+| 42857 | badong pabarani | 999999 |
+| 42858 | badong tobuda | 999999 |
+| 42859 | badong tomakaka | 999999 |
+| 42860 | badong weteng | 999999 |
+| 42861 | bados | 999999 |
+| 42862 | badotui | 999999 |
+| 42863 | badu | 999999 |
+| 42864 | badud | 999999 |
+| 42865 | badudus | 999999 |
+| 42866 | badug | 999999 |
+| 42867 | badugi | 999999 |
+| 42868 | badui | 999999 |
+| 42869 | baduk | 999999 |
+| 42870 | badul | 999999 |
+| 42871 | badungkul | 999999 |
+| 42872 | badur | 999999 |
+| 42873 | badurit | 999999 |
+| 42874 | badus | 999999 |
+| 42875 | baduta | 999999 |
+| 42876 | baduy dalam | 999999 |
+| 42877 | baduy jero | 999999 |
+| 42878 | baduy luar | 999999 |
+| 42879 | baduy panamping | 999999 |
+| 42880 | baduyut | 999999 |
+| 42881 | baebunta | 999999 |
+| 42882 | baedate | 999999 |
+| 42883 | baekor | 999999 |
+| 42884 | baelewan | 999999 |
+| 42885 | baen | 999999 |
+| 42886 | baerungang | 999999 |
+| 42887 | bafbafi | 999999 |
+| 42888 | bafel | 999999 |
+| 42889 | baflamimo | 999999 |
+| 42890 | bafta | 999999 |
+| 42891 | baftah | 999999 |
+| 42892 | baga | 999999 |
+| 42893 | bagaba | 999999 |
+| 42894 | bagadong | 999999 |
+| 42895 | bagai (guna) alu sesudah menumbuk dicampakkan | 999999 |
+| 42896 | bagai air di daun talas | 999999 |
+| 42897 | bagai air ditarik sungsang | 999999 |
+| 42898 | bagai air pembasuh kaki | 999999 |
+| 42899 | bagai air titik ke batu | 999999 |
+| 42900 | bagai alu pencungkil duri | 999999 |
+| 42901 | bagai anai-anai diinjak gajah | 999999 |
+| 42902 | bagai anak baru berbedung | 999999 |
+| 42903 | bagai anak bercerai susu | 999999 |
+| 42904 | bagai anak dara mabuk andam | 999999 |
+| 42905 | bagai anak sepat ketohoran | 999999 |
+| 42906 | bagai anjing beranak enam | 999999 |
+| 42907 | bagai anjing beroleh bangkai | 999999 |
+| 42908 | bagai anjing makan muntahnya | 999999 |
+| 42909 | bagai anjing melintang denai | 999999 |
+| 42910 | bagai anjing menggonggong tulang | 999999 |
+| 42911 | bagai anjing terjepit di pagar | 999999 |
+| 42912 | bagai api dng rabuk | 999999 |
+| 42913 | bagai aur di atas bukit | 999999 |
+| 42914 | bagai awan berarak | 999999 |
+| 42915 | bagai ayam beranak itik | 999999 |
+| 42916 | bagai ayam dibawa ke lampok | 999999 |
+| 42917 | bagai ayam dimakan tungau | 999999 |
+| 42918 | bagai ayam gadis bertelur | 999999 |
+| 42919 | bagai ayam kecundang | 999999 |
+| 42920 | bagai ayam kena kepala | 999999 |
+| 42921 | bagai ayam lebih penggunting | 999999 |
+| 42922 | bagai ayam lepas taji | 999999 |
+| 42923 | bagai ayam makan rumput | 999999 |
+| 42924 | bagai ayam mengarang telur | 999999 |
+| 42925 | bagai ayam termakan rambut | 999999 |
+| 42926 | bagai babi kelaparan | 999999 |
+| 42927 | bagai bajak kait, untuk cangkul unjur | 999999 |
+| 42928 | bagai bajak wangkang makan berangkat | 999999 |
+| 42929 | bagai balam dng ketitir | 999999 |
+| 42930 | bagai baling-baling di atas bukit | 999999 |
+| 42931 | bagai bangkai bernyawa | 999999 |
+| 42932 | bagai bangkai hanyut | 999999 |
+| 42933 | bagai batang pisah rebah | 999999 |
+| 42934 | bagai batu jatuh ke lubuk | 999999 |
+| 42935 | bagai belacan dikerat dua yang pergi bau busuk yang tinggal anyir | 999999 |
+| 42936 | bagai beliung dng asahan | 999999 |
+| 42937 | bagai belut digetil ekor | 999999 |
+| 42938 | bagai belut diregang | 999999 |
+| 42939 | bagai belut kena ranjau (getah) | 999999 |
+| 42940 | bagai bertanak di kuali | 999999 |
+| 42941 | bagai bertemu alu dng lesung, beras kita yg terserak, ayam orang yg kenyang | 999999 |
+| 42942 | bagai beruk kena ipuh | 999999 |
+| 42943 | bagai berumah di tepi tebing | 999999 |
+| 42944 | bagai betung ditiup angin | 999999 |
+| 42945 | bagai biduk patah kemudi | 999999 |
+| 42946 | bagai buah keras dalam sekul | 999999 |
+| 42947 | bagai budak-budak makan pisang | 999999 |
+| 42948 | bagai bulan dipagar bintang | 999999 |
+| 42949 | bagai bulan disapun awan | 999999 |
+| 42950 | bagai bulan dng matahari | 999999 |
+| 42951 | bagai bulan kesiangan | 999999 |
+| 42952 | bagai buntal kembung | 999999 |
+| 42953 | bagai bunyi cempedak jatuh | 999999 |
+| 42954 | bagai bunyi siamang kenyang | 999999 |
+| 42955 | bagai burung dalam sangkar emas | 999999 |
+| 42956 | bagai cendawan (tumbuh) di musim hujan | 999999 |
+| 42957 | bagai dawat dng kertas | 999999 |
+| 42958 | bagai dekan di bawah pangkal buluh | 999999 |
+| 42959 | bagai denai gajah lalu | 999999 |
+| 42960 | bagai dientak alu luncung | 999999 |
+| 42961 | bagai dulang dng tudung saji | 999999 |
+| 42962 | bagai duri dalam daging | 999999 |
+| 42963 | bagai empedu lekat di hati | 999999 |
+| 42964 | bagai enau dalam belukar, melepaskan pucuk masing-masing | 999999 |
+| 42965 | bagai gadis jolong bersubang | 999999 |
+| 42966 | bagai galah di tengah arus | 999999 |
+| 42967 | bagai galah dijual | 999999 |
+| 42968 | bagai garam jatuh ke air | 999999 |
+| 42969 | bagai geluk tinggal di air | 999999 |
+| 42970 | bagai getah dibawa ke semak | 999999 |
+| 42971 | bagai guna-guna alu, sesudah menumbuk dicampakkan | 999999 |
+| 42972 | bagai harimau beranak muda | 999999 |
+| 42973 | bagai ikan dalam keroncong | 999999 |
+| 42974 | bagai ikan kena tuba | 999999 |
+| 42975 | bagai ilak bercerai dng benang | 999999 |
+| 42976 | bagai inai dng kuku | 999999 |
+| 42977 | bagai itik pulang petang | 999999 |
+| 42978 | bagai jampuk kesiangan hari | 999999 |
+| 42979 | bagai jawi ditarik keluan | 999999 |
+| 42980 | bagai jawi terkurung | 999999 |
+| 42981 | bagai kacang direbus satu | 999999 |
+| 42982 | bagai kambing dibawa ke air | 999999 |
+| 42983 | bagai kambing harga dua kupang | 999999 |
+| 42984 | bagai kapal tidak bertiang | 999999 |
+| 42985 | bagai kapas dibusur | 999999 |
+| 42986 | bagai keli kena ketuk | 999999 |
+| 42987 | bagai keluan bebar petang | 999999 |
+| 42988 | bagai kena santung pelalai | 999999 |
+| 42989 | bagai kerakap tumbuh di (di atas) batu, hidup enggan mati tak mau | 999999 |
+| 42990 | bagai kinantan hilang taji | 999999 |
+| 42991 | bagai kucing dibawakan lidi | 999999 |
+| 42992 | bagai kucing kehilangan anak | 999999 |
+| 42993 | bagai kucing lepas senja | 999999 |
+| 42994 | bagai kucing menjemput api | 999999 |
+| 42995 | bagai kuku dng daging | 999999 |
+| 42996 | bagai kuku dng isi | 999999 |
+| 42997 | bagai langau di ekor gajah | 999999 |
+| 42998 | bagai mak mandul baru beranak | 999999 |
+| 42999 | bagai makan di daun pisang, habis makan piring dibuang | 999999 |
+| 43000 | bagai manik putus talinya (pengarang) | 999999 |
+| 43001 | bagai melihat asam | 999999 |
+| 43002 | bagai melulus baju sempit, bagai terbuang ke sisiran | 999999 |
+| 43003 | bagai melulusi baju sempit (bagai terbuang ke sisiran) | 999999 |
+| 43004 | bagai membakar tunam basah | 999999 |
+| 43005 | bagai membawa ayam ke lampok | 999999 |
+| 43006 | bagai membelah betung (bambu) | 999999 |
+| 43007 | bagai memilih buah kelapa | 999999 |
+| 43008 | bagai menakik darah mati dr alu (bagai menakik darah mati dr batu) | 999999 |
+| 43009 | bagai menampung air dng limas pesuk | 999999 |
+| 43010 | bagai menanti ara hanyut | 999999 |
+| 43011 | bagai mendapat durian runtuh | 999999 |
+| 43012 | bagai mendapat harta karun | 999999 |
+| 43013 | bagai menentang matahari | 999999 |
+| 43014 | bagai menggeli induk ayam | 999999 |
+| 43015 | bagai menggenggam bara, terasa hangat dilepaskan | 999999 |
+| 43016 | bagai menghela rambut dalam tepung | 999999 |
+| 43017 | bagai menghela tali jala | 999999 |
+| 43018 | bagai menopang pisang yg tak berbuah | 999999 |
+| 43019 | bagai menunggangkan air ke laut | 999999 |
+| 43020 | bagai menyandang galas tiga | 999999 |
+| 43021 | bagai menyesah kain dapat | 999999 |
+| 43022 | bagai menyukat anak ayam | 999999 |
+| 43023 | bagai menyukat belut | 999999 |
+| 43024 | bagai mimpi di siang bolong | 999999 |
+| 43025 | bagai minum air bercacing | 999999 |
+| 43026 | bagai minyak dng air | 999999 |
+| 43027 | bagai minyak lelap | 999999 |
+| 43028 | bagai orang bujang baru berkeris | 999999 |
+| 43029 | bagai orang kena miang | 999999 |
+| 43030 | bagai paha belalang | 999999 |
+| 43031 | bagai pahat, tidak ditukul, tidak makan | 999999 |
+| 43032 | bagai pelita kehabisan minyak | 999999 |
+| 43033 | bagai perian pecah | 999999 |
+| 43034 | bagai pimping di lereng | 999999 |
+| 43035 | bagai pinang tua merah ekor | 999999 |
+| 43036 | bagai pintu tak berpasak, bagai perahu tak berkemudi | 999999 |
+| 43037 | bagai pisang ditanam tak berjantung | 999999 |
+| 43038 | bagai pisang masak separak | 999999 |
+| 43039 | bagai pucuk (enau) dilancarkan (diluncurkan) | 999999 |
+| 43040 | bagai pucuk pisang didiang | 999999 |
+| 43041 | bagai puyuh laga | 999999 |
+| 43042 | bagai rambut dibelah tujuh (seribu) | 999999 |
+| 43043 | bagai rasa batang pisang | 999999 |
+| 43044 | bagai rupa orang terkena beragih | 999999 |
+| 43045 | bagai sambau di tengah jalan (yg rebah bangun krn terinjak) | 999999 |
+| 43046 | bagai sebatang pinang | 999999 |
+| 43047 | bagai serdadu pulang baris | 999999 |
+| 43048 | bagai si bisu berasian (bermimpi), terasa ada terkatakan tidak | 999999 |
+| 43049 | bagai si kudung beroleh cincin | 999999 |
+| 43050 | bagai si kudung pergi berbelut | 999999 |
+| 43051 | bagai si lumpuh hendak merantau | 999999 |
+| 43052 | bagai siamang kurang kayu | 999999 |
+| 43053 | bagai sirangkak tertimbakan | 999999 |
+| 43054 | bagai tagar di pulau sembilan | 999999 |
+| 43055 | bagai tanduk bersendi gading | 999999 |
+| 43056 | bagai tanduk diberkas | 999999 |
+| 43057 | bagai tekukur mengikut kata | 999999 |
+| 43058 | bagai tikus membaiki labu | 999999 |
+| 43059 | bagai tulang itik | 999999 |
+| 43060 | bagai unta menyerahkan diri | 999999 |
+| 43061 | bagaikan rama-rama masuk api | 999999 |
+| 43062 | bagaimana bunyi gendang, begitulah tarinya | 999999 |
+| 43063 | bagaimana ditanam, begitulah dituai | 999999 |
+| 43064 | bagain | 999999 |
+| 43065 | bagak | 999999 |
+| 43066 | bagal | 999999 |
+| 43067 | bagalunda | 999999 |
+| 43068 | bagam | 999999 |
+| 43069 | bagama | 999999 |
+| 43070 | bagan akun standar | 999999 |
+| 43071 | bagan alir | 999999 |
+| 43072 | bagan alir program | 999999 |
+| 43073 | bagan alur | 999999 |
+| 43074 | bagan apung | 999999 |
+| 43075 | bagan arus | 999999 |
+| 43076 | bagan arus administrasi | 999999 |
+| 43077 | bagan arus data | 999999 |
+| 43078 | bagan balok | 999999 |
+| 43079 | bagan balok komponen | 999999 |
+| 43080 | bagan batang | 999999 |
+| 43081 | bagan benda bebas | 999999 |
+| 43082 | bagan kelasan | 999999 |
+| 43083 | bagan kisaran | 999999 |
+| 43084 | bagan kombo | 999999 |
+| 43085 | bagan lingkar | 999999 |
+| 43086 | bagan logaritmik | 999999 |
+| 43087 | bagan mata | 999999 |
+| 43088 | bagan nassi-shneiderman | 999999 |
+| 43089 | bagan organisasi | 999999 |
+| 43090 | bagan pancang | 999999 |
+| 43091 | bagan pengajaran | 999999 |
+| 43092 | bagan perahu | 999999 |
+| 43093 | bagan peta | 999999 |
+| 43094 | bagan pohon | 999999 |
+| 43095 | bagan reservasi konvensional | 999999 |
+| 43096 | bagan stema | 999999 |
+| 43097 | bagan tancap | 999999 |
+| 43098 | bagana | 999999 |
+| 43099 | bagandang nyiru | 999999 |
+| 43100 | baganding | 999999 |
+| 43101 | bagang | 999999 |
+| 43102 | bagang apung | 999999 |
+| 43103 | bagang ceblok | 999999 |
+| 43104 | bagang seret | 999999 |
+| 43105 | baganjin | 999999 |
+| 43106 | bagansiapi-api | 999999 |
+| 43107 | bagar | 999999 |
+| 43108 | bagar hiu | 999999 |
+| 43109 | bagara | 999999 |
+| 43110 | bagarit | 999999 |
+| 43111 | bagas borngin | 999999 |
+| 43112 | bagas godang | 999999 |
+| 43113 | bagas waras | 999999 |
+| 43114 | bagasi berlebih | 999999 |
+| 43115 | bagasi cuma-cuma | 999999 |
+| 43116 | bagasi jinjing | 999999 |
+| 43117 | bagasi kabin | 999999 |
+| 43118 | bagasi nirdamping | 999999 |
+| 43119 | bagasi prabayar | 999999 |
+| 43120 | bagasi takbertuan | 999999 |
+| 43121 | bagasi takterdaftar | 999999 |
+| 43122 | bagasi tangan | 999999 |
+| 43123 | bagasi terdaftar | 999999 |
+| 43124 | bagasia | 999999 |
+| 43125 | bagasosis | 999999 |
+| 43126 | bagat | 999999 |
+| 43127 | bagato | 999999 |
+| 43128 | bagau | 999999 |
+| 43129 | bagdad | 999999 |
+| 43130 | bage-binage | 999999 |
+| 43131 | bagea | 999999 |
+| 43132 | bagei | 999999 |
+| 43133 | bagelen | 999999 |
+| 43134 | bagelen basah | 999999 |
+| 43135 | bagen | 999999 |
+| 43136 | bagentar | 999999 |
+| 43137 | baget | 999999 |
+| 43138 | bageur | 999999 |
+| 43139 | bagi anak | 999999 |
+| 43140 | bagi hasil | 999999 |
+| 43141 | bagi kecil | 999999 |
+| 43142 | bagi matah | 999999 |
+| 43143 | bagiak | 999999 |
+| 43144 | bagian beras | 999999 |
+| 43145 | bagian elastik | 999999 |
+| 43146 | bagian lapangan | 999999 |
+| 43147 | bagian laut dalam | 999999 |
+| 43148 | bagian modal | 999999 |
+| 43149 | bagian mutlak | 999999 |
+| 43150 | bagian pembukaan | 999999 |
+| 43151 | bagian peminjaman | 999999 |
+| 43152 | bagian penerimaan | 999999 |
+| 43153 | bagian penjilidan | 999999 |
+| 43154 | bagian tambahan | 999999 |
+| 43155 | bagih sesan | 999999 |
+| 43156 | bagihus | 999999 |
+| 43157 | bagimpar | 999999 |
+| 43158 | bagindo | 999999 |
+| 43159 | bagirek | 999999 |
+| 43160 | bagito | 999999 |
+| 43161 | baglat | 999999 |
+| 43162 | baglog | 999999 |
+| 43163 | bagmin | 999999 |
+| 43164 | bago | 999999 |
+| 43165 | bagodu | 999999 |
+| 43166 | bagok | 999999 |
+| 43167 | bagongan | 999999 |
+| 43168 | bagonjong | 999999 |
+| 43169 | bagonteng | 999999 |
+| 43170 | bagops | 999999 |
+| 43171 | bagor | 999999 |
+| 43172 | bagore | 999999 |
+| 43173 | bagot | 999999 |
+| 43174 | bagouk | 999999 |
+| 43175 | bagpam | 999999 |
+| 43176 | bagren | 999999 |
+| 43177 | bagu | 999999 |
+| 43178 | baguba | 999999 |
+| 43179 | bagugan | 999999 |
+| 43180 | baguk | 999999 |
+| 43181 | bagul | 999999 |
+| 43182 | bagum | 999999 |
+| 43183 | bagung | 999999 |
+| 43184 | baguntang | 999999 |
+| 43185 | bagur | 999999 |
+| 43186 | bagurai | 999999 |
+| 43187 | bagurau | 999999 |
+| 43188 | bagusan | 999999 |
+| 43189 | bagut | 999999 |
+| 43190 | bagwatpres | 999999 |
+| 43191 | bagyo pulokerti | 999999 |
+| 43192 | bah betina | 999999 |
+| 43193 | bah jantan | 999999 |
+| 43194 | bah kumut | 999999 |
+| 43195 | bah layah | 999999 |
+| 43196 | baha-baha | 999999 |
+| 43197 | bahadur | 999999 |
+| 43198 | bahaduri | 999999 |
+| 43199 | bahagi | 999999 |
+| 43200 | bahai | 999999 |
+| 43201 | bahal | 999999 |
+| 43202 | bahala | 999999 |
+| 43203 | bahalan | 999999 |
+| 43204 | baham | 999999 |
+| 43205 | bahambin | 999999 |
+| 43206 | bahamti | 999999 |
+| 43207 | bahan acuan | 999999 |
+| 43208 | bahan ajar | 999999 |
+| 43209 | bahan aktif | 999999 |
+| 43210 | bahan aktif farmasi | 999999 |
+| 43211 | bahan bakar | 999999 |
+| 43212 | bahan bakar alkohol | 999999 |
+| 43213 | bahan bakar alternatif | 999999 |
+| 43214 | bahan bakar fosil | 999999 |
+| 43215 | bahan bakar hayati | 999999 |
+| 43216 | bahan bakar jet | 999999 |
+| 43217 | bahan bakar metabolik | 999999 |
+| 43218 | bahan bakar minyak | 999999 |
+| 43219 | bahan bakar minyak nonsubsidi | 999999 |
+| 43220 | bahan bakar minyak subsidi | 999999 |
+| 43221 | bahan bakar nabati | 999999 |
+| 43222 | bahan bakar nuklir | 999999 |
+| 43223 | bahan bakar teradiasi | 999999 |
+| 43224 | bahan baku | 999999 |
+| 43225 | bahan baku pakan ikan | 999999 |
+| 43226 | bahan bangunan | 999999 |
+| 43227 | bahan berita | 999999 |
+| 43228 | bahan bibliografi | 999999 |
+| 43229 | bahan bukan buku | 999999 |
+| 43230 | bahan celana | 999999 |
+| 43231 | bahan cerita | 999999 |
+| 43232 | bahan cetak | 999999 |
+| 43233 | bahan dasar | 999999 |
+| 43234 | bahan diskusi | 999999 |
+| 43235 | bahan film | 999999 |
+| 43236 | bahan galian | 999999 |
+| 43237 | bahan galian nuklir | 999999 |
+| 43238 | bahan hayati | 999999 |
+| 43239 | bahan inaktif | 999999 |
+| 43240 | bahan jadi | 999999 |
+| 43241 | bahan kartografi | 999999 |
+| 43242 | bahan kelabu | 999999 |
+| 43243 | bahan kering | 999999 |
+| 43244 | bahan kimia daftar dua | 999999 |
+| 43245 | bahan kimia daftar satu | 999999 |
+| 43246 | bahan kimia daftar tiga | 999999 |
+| 43247 | bahan kimia organik diskret nondaftar | 999999 |
+| 43248 | bahan kritis | 999999 |
+| 43249 | bahan kuning | 999999 |
+| 43250 | bahan lunak | 999999 |
+| 43251 | bahan lunak alami | 999999 |
+| 43252 | bahan makanan | 999999 |
+| 43253 | bahan makanan kering | 999999 |
+| 43254 | bahan makanan ternak | 999999 |
+| 43255 | bahan mantel | 999999 |
+| 43256 | bahan medis habis pakai | 999999 |
+| 43257 | bahan mentah | 999999 |
+| 43258 | bahan mudah terbakar | 999999 |
+| 43259 | bahan murni | 999999 |
+| 43260 | bahan nuklir | 999999 |
+| 43261 | bahan organik | 999999 |
+| 43262 | bahan organik partikulat | 999999 |
+| 43263 | bahan organik terlapuk | 999999 |
+| 43264 | bahan organik terlarut refraktori | 999999 |
+| 43265 | bahan organik terlarut sangat labil | 999999 |
+| 43266 | bahan organik terlarut semilabil | 999999 |
+| 43267 | bahan organik terlarut ultrahalus | 999999 |
+| 43268 | bahan pakai | 999999 |
+| 43269 | bahan pakaian | 999999 |
+| 43270 | bahan pakan | 999999 |
+| 43271 | bahan pandang dengar | 999999 |
+| 43272 | bahan paramagnetik | 999999 |
+| 43273 | bahan pegangan | 999999 |
+| 43274 | bahan pelajaran | 999999 |
+| 43275 | bahan peledak | 999999 |
+| 43276 | bahan peledak kuat | 999999 |
+| 43277 | bahan peledak lemah | 999999 |
+| 43278 | bahan peledak sisa perang | 999999 |
+| 43279 | bahan peledak terizinkan | 999999 |
+| 43280 | bahan pelumas | 999999 |
+| 43281 | bahan pembicaraan | 999999 |
+| 43282 | bahan pemeriksaan | 999999 |
+| 43283 | bahan pemikiran | 999999 |
+| 43284 | bahan pendukung periklanan | 999999 |
+| 43285 | bahan pengajaran | 999999 |
+| 43286 | bahan pengawet | 999999 |
+| 43287 | bahan pengelantang | 999999 |
+| 43288 | bahan pengembang | 999999 |
+| 43289 | bahan pengering | 999999 |
+| 43290 | bahan pengikat | 999999 |
+| 43291 | bahan periklanan | 999999 |
+| 43292 | bahan pertimbangan | 999999 |
+| 43293 | bahan pokok | 999999 |
+| 43294 | bahan referensi | 999999 |
+| 43295 | bahan renungan | 999999 |
+| 43296 | bahan rujukan | 999999 |
+| 43297 | bahan serap | 999999 |
+| 43298 | bahan sertaan | 999999 |
+| 43299 | bahan sklerotik | 999999 |
+| 43300 | bahan taklangsung | 999999 |
+| 43301 | bahan tambahan pakan | 999999 |
+| 43302 | bahan tambahan pangan | 999999 |
+| 43303 | bahan tanam | 999999 |
+| 43304 | bahan tanpa lemak | 999999 |
+| 43305 | bahan tersuspensi | 999999 |
+| 43306 | bahan toksik | 999999 |
+| 43307 | bahan viskoelastik | 999999 |
+| 43308 | bahan vulkanisasi | 999999 |
+| 43309 | bahandup | 999999 |
+| 43310 | bahang | 999999 |
+| 43311 | bahang jenis | 999999 |
+| 43312 | bahang laten | 999999 |
+| 43313 | bahang lebur | 999999 |
+| 43314 | bahang reaksi | 999999 |
+| 43315 | bahantang | 999999 |
+| 43316 | bahantu | 999999 |
+| 43317 | bahara | 999999 |
+| 43318 | baharak | 999999 |
+| 43319 | baharan | 999999 |
+| 43320 | bahariwan | 999999 |
+| 43321 | baharkam | 999999 |
+| 43322 | baharok | 999999 |
+| 43323 | baharu | 999999 |
+| 43324 | baharu-baharu | 999999 |
+| 43325 | bahasa aglutinatif | 999999 |
+| 43326 | bahasa akusatif | 999999 |
+| 43327 | bahasa alamiah | 999999 |
+| 43328 | bahasa algoritmik | 999999 |
+| 43329 | bahasa alien | 999999 |
+| 43330 | bahasa aljabar | 999999 |
+| 43331 | bahasa analitis | 999999 |
+| 43332 | bahasa aplikasi | 999999 |
+| 43333 | bahasa aplikatif | 999999 |
+| 43334 | bahasa aras tinggi | 999999 |
+| 43335 | bahasa asing | 999999 |
+| 43336 | bahasa bagongan | 999999 |
+| 43337 | bahasa baku | 999999 |
+| 43338 | bahasa bangsawan | 999999 |
+| 43339 | bahasa berbatas | 999999 |
+| 43340 | bahasa berfleksi | 999999 |
+| 43341 | bahasa bermajas | 999999 |
+| 43342 | bahasa berorientasi aplikasi | 999999 |
+| 43343 | bahasa berton | 999999 |
+| 43344 | bahasa buatan | 999999 |
+| 43345 | bahasa buku | 999999 |
+| 43346 | bahasa bunga | 999999 |
+| 43347 | bahasa campuran | 999999 |
+| 43348 | bahasa cinta | 999999 |
+| 43349 | bahasa daerah | 999999 |
+| 43350 | bahasa dagang | 999999 |
+| 43351 | bahasa dalam | 999999 |
+| 43352 | bahasa dan bangsa itu tiada dijual atau dibeli | 999999 |
+| 43353 | bahasa definisi data | 999999 |
+| 43354 | bahasa dewa | 999999 |
+| 43355 | bahasa diinterpretasikan | 999999 |
+| 43356 | bahasa ergatif | 999999 |
+| 43357 | bahasa etalon | 999999 |
+| 43358 | bahasa flektif | 999999 |
+| 43359 | bahasa fonemis | 999999 |
+| 43360 | bahasa g | 999999 |
+| 43361 | bahasa gaul | 999999 |
+| 43362 | bahasa generasi kedua | 999999 |
+| 43363 | bahasa generasi keempat | 999999 |
+| 43364 | bahasa generasi kelima | 999999 |
+| 43365 | bahasa generasi ketiga | 999999 |
+| 43366 | bahasa generasi pertama | 999999 |
+| 43367 | bahasa grafik | 999999 |
+| 43368 | bahasa gunung | 999999 |
+| 43369 | bahasa halus | 999999 |
+| 43370 | bahasa hantu | 999999 |
+| 43371 | bahasa hibrida | 999999 |
+| 43372 | bahasa hidup | 999999 |
+| 43373 | bahasa holofrastis | 999999 |
+| 43374 | bahasa ibu | 999999 |
+| 43375 | bahasa ilmu | 999999 |
+| 43376 | bahasa imigran | 999999 |
+| 43377 | bahasa indeks | 999999 |
+| 43378 | bahasa induk | 999999 |
+| 43379 | bahasa inflektif | 999999 |
+| 43380 | bahasa inklusif | 999999 |
+| 43381 | bahasa inkorporatif | 999999 |
+| 43382 | bahasa isolat | 999999 |
+| 43383 | bahasa isolatif | 999999 |
+| 43384 | bahasa isyarat | 999999 |
+| 43385 | bahasa jawi | 999999 |
+| 43386 | bahasa jurnalistik | 999999 |
+| 43387 | bahasa kacukan | 999999 |
+| 43388 | bahasa kalangan | 999999 |
+| 43389 | bahasa kanak-kanak | 999999 |
+| 43390 | bahasa kasar | 999999 |
+| 43391 | bahasa kawat | 999999 |
+| 43392 | bahasa kebangsaan | 999999 |
+| 43393 | bahasa kebun binatang | 999999 |
+| 43394 | bahasa kedua | 999999 |
+| 43395 | bahasa kentum | 999999 |
+| 43396 | bahasa kentut | 999999 |
+| 43397 | bahasa kerabat | 999999 |
+| 43398 | bahasa kesat | 999999 |
+| 43399 | bahasa ketiga | 999999 |
+| 43400 | bahasa kiasan | 999999 |
+| 43401 | bahasa klasik | 999999 |
+| 43402 | bahasa komputer | 999999 |
+| 43403 | bahasa konsonantis | 999999 |
+| 43404 | bahasa kuno | 999999 |
+| 43405 | bahasa laut | 999999 |
+| 43406 | bahasa level rendah | 999999 |
+| 43407 | bahasa level sangat tinggi | 999999 |
+| 43408 | bahasa level tinggi | 999999 |
+| 43409 | bahasa lingo | 999999 |
+| 43410 | bahasa lisan | 999999 |
+| 43411 | bahasa liturgis | 999999 |
+| 43412 | bahasa madya | 999999 |
+| 43413 | bahasa manusia | 999999 |
+| 43414 | bahasa markah | 999999 |
+| 43415 | bahasa markah hiperteks | 999999 |
+| 43416 | bahasa mati | 999999 |
+| 43417 | bahasa mendaki | 999999 |
+| 43418 | bahasa mendatar | 999999 |
+| 43419 | bahasa menunjukkan bangsa | 999999 |
+| 43420 | bahasa menurun | 999999 |
+| 43421 | bahasa mesin | 999999 |
+| 43422 | bahasa modern | 999999 |
+| 43423 | bahasa monosentris | 999999 |
+| 43424 | bahasa morfemis | 999999 |
+| 43425 | bahasa moyang | 999999 |
+| 43426 | bahasa nasional | 999999 |
+| 43427 | bahasa negara | 999999 |
+| 43428 | bahasa objek | 999999 |
+| 43429 | bahasa oksitonis | 999999 |
+| 43430 | bahasa panda | 999999 |
+| 43431 | bahasa paroksitonis | 999999 |
+| 43432 | bahasa pasar | 999999 |
+| 43433 | bahasa pedagang | 999999 |
+| 43434 | bahasa pembangkit aplikasi | 999999 |
+| 43435 | bahasa pemrograman | 999999 |
+| 43436 | bahasa pemrograman level tinggi | 999999 |
+| 43437 | bahasa pemrograman prosedural | 999999 |
+| 43438 | bahasa pemrograman rakit | 999999 |
+| 43439 | bahasa pengantar | 999999 |
+| 43440 | bahasa pengguna akhir | 999999 |
+| 43441 | bahasa penyalur | 999999 |
+| 43442 | bahasa perantara | 999999 |
+| 43443 | bahasa percakapan | 999999 |
+| 43444 | bahasa peringkat tinggi | 999999 |
+| 43445 | bahasa perintah | 999999 |
+| 43446 | bahasa permintaan | 999999 |
+| 43447 | bahasa pers | 999999 |
+| 43448 | bahasa persatuan | 999999 |
+| 43449 | bahasa pertama | 999999 |
+| 43450 | bahasa pindahan | 999999 |
+| 43451 | bahasa pinggiran | 999999 |
+| 43452 | bahasa planet | 999999 |
+| 43453 | bahasa plurisentris | 999999 |
+| 43454 | bahasa polisentris | 999999 |
+| 43455 | bahasa politik | 999999 |
+| 43456 | bahasa portabel | 999999 |
+| 43457 | bahasa program | 999999 |
+| 43458 | bahasa prokem | 999999 |
+| 43459 | bahasa prosedural | 999999 |
+| 43460 | bahasa purba | 999999 |
+| 43461 | bahasa rakit | 999999 |
+| 43462 | bahasa rakitan | 999999 |
+| 43463 | bahasa remaja | 999999 |
+| 43464 | bahasa represif | 999999 |
+| 43465 | bahasa resmi | 999999 |
+| 43466 | bahasa roh | 999999 |
+| 43467 | bahasa santai | 999999 |
+| 43468 | bahasa sasaran | 999999 |
+| 43469 | bahasa satem | 999999 |
+| 43470 | bahasa sedang | 999999 |
+| 43471 | bahasa sehari-hari | 999999 |
+| 43472 | bahasa semu | 999999 |
+| 43473 | bahasa silih | 999999 |
+| 43474 | bahasa simbolik | 999999 |
+| 43475 | bahasa sintetis | 999999 |
+| 43476 | bahasa siulan | 999999 |
+| 43477 | bahasa slang | 999999 |
+| 43478 | bahasa sopan santun | 999999 |
+| 43479 | bahasa standar | 999999 |
+| 43480 | bahasa suku bangsa | 999999 |
+| 43481 | bahasa sulung | 999999 |
+| 43482 | bahasa sumber | 999999 |
+| 43483 | bahasa tana | 999999 |
+| 43484 | bahasa tarzan | 999999 |
+| 43485 | bahasa teknis | 999999 |
+| 43486 | bahasa terbalik | 999999 |
+| 43487 | bahasa tingkat rendah | 999999 |
+| 43488 | bahasa tonal | 999999 |
+| 43489 | bahasa tubuh | 999999 |
+| 43490 | bahasa tulis | 999999 |
+| 43491 | bahasa tutur | 999999 |
+| 43492 | bahasa umum | 999999 |
+| 43493 | bahasa visual | 999999 |
+| 43494 | bahasa vokalis | 999999 |
+| 43495 | bahasawan | 999999 |
+| 43496 | bahasawi | 999999 |
+| 43497 | bahasingan | 999999 |
+| 43498 | bahasye | 999999 |
+| 43499 | bahat | 999999 |
+| 43500 | bahatowok | 999999 |
+| 43501 | bahau | 999999 |
+| 43502 | bahaum bakubo | 999999 |
+| 43503 | bahaya api | 999999 |
+| 43504 | bahaya besar | 999999 |
+| 43505 | bahaya biologis | 999999 |
+| 43506 | bahaya ergonomi | 999999 |
+| 43507 | bahaya kebakaran | 999999 |
+| 43508 | bahaya kelaparan | 999999 |
+| 43509 | bahaya kimiawi | 999999 |
+| 43510 | bahaya laten | 999999 |
+| 43511 | bahaya listrik | 999999 |
+| 43512 | bahaya maut | 999999 |
+| 43513 | bahaya mekanis | 999999 |
+| 43514 | bahaya moral | 999999 |
+| 43515 | bahaya psikologis | 999999 |
+| 43516 | bahayau | 999999 |
+| 43517 | bahayo | 999999 |
+| 43518 | bahe-bahe | 999999 |
+| 43519 | bahei | 999999 |
+| 43520 | bahekeng | 999999 |
+| 43521 | bahela | 999999 |
+| 43522 | bahelo | 999999 |
+| 43523 | bahenol | 999999 |
+| 43524 | baheula | 999999 |
+| 43525 | bahi tubar | 999999 |
+| 43526 | bahimiah | 999999 |
+| 43527 | bahimiyah | 999999 |
+| 43528 | bahing-bahing | 999999 |
+| 43529 | bahlul | 999999 |
+| 43530 | baho | 999999 |
+| 43531 | baho pobibingkoti | 999999 |
+| 43532 | baho sala | 999999 |
+| 43533 | baho sulapa | 999999 |
+| 43534 | bahoinia | 999999 |
+| 43535 | bahok | 999999 |
+| 43536 | bahol | 999999 |
+| 43537 | baholak | 999999 |
+| 43538 | bahon | 999999 |
+| 43539 | bahrambah | 999999 |
+| 43540 | bahroten | 999999 |
+| 43541 | bahrulhayat | 999999 |
+| 43542 | bahtera hidup | 999999 |
+| 43543 | bahtera perkawinan | 999999 |
+| 43544 | bahtera rumah tangga | 999999 |
+| 43545 | bahu baju | 999999 |
+| 43546 | bahu beku | 999999 |
+| 43547 | bahu guna | 999999 |
+| 43548 | bahu jalan | 999999 |
+| 43549 | bahu membahu | 999999 |
+| 43550 | bahu pada | 999999 |
+| 43551 | bahu pelana | 999999 |
+| 43552 | bahu turun | 999999 |
+| 43553 | bahu-membahu | 999999 |
+| 43554 | bahudayang | 999999 |
+| 43555 | bahul | 999999 |
+| 43556 | bahun himban baliang | 999999 |
+| 43557 | bahunggaro | 999999 |
+| 43558 | bahunjeng | 999999 |
+| 43559 | bāhusaccañca | 999999 |
+| 43560 | bahutai | 999999 |
+| 43561 | bahutira | 999999 |
+| 43562 | bahuwuk | 999999 |
+| 43563 | bahuya | 999999 |
+| 43564 | bai tuk | 999999 |
+| 43565 | baia | 999999 |
+| 43566 | baiat | 999999 |
+| 43567 | baibayin | 999999 |
+| 43568 | baibilis | 999999 |
+| 43569 | baid | 999999 |
+| 43570 | baiduri | 999999 |
+| 43571 | baiduri betul | 999999 |
+| 43572 | baiduri bulan | 999999 |
+| 43573 | baiduri bulan air beras | 999999 |
+| 43574 | baiduri bulan india | 999999 |
+| 43575 | baiduri delima | 999999 |
+| 43576 | baiduri pandan | 999999 |
+| 43577 | baiduri sepah | 999999 |
+| 43578 | baiduri yaman | 999999 |
+| 43579 | baik berjagung-jagung, sementara padi belum masak | 999999 |
+| 43580 | baik hati | 999999 |
+| 43581 | baik membawa resmi ayam betina | 999999 |
+| 43582 | baik rupa sepemandangan, baik bunyi sependengaran | 999999 |
+| 43583 | baik-baik | 999999 |
+| 43584 | baikal | 999999 |
+| 43585 | baikayaik | 999999 |
+| 43586 | baikika | 999999 |
+| 43587 | baikulino | 999999 |
+| 43588 | baikutu | 999999 |
+| 43589 | bail | 999999 |
+| 43590 | bailau | 999999 |
+| 43591 | bailela | 999999 |
+| 43592 | baileo | 999999 |
+| 43593 | bailey bridge | 999999 |
+| 43594 | bailmen | 999999 |
+| 43595 | bain | 999999 |
+| 43596 | bainah | 999999 |
+| 43597 | baing | 999999 |
+| 43598 | bainian | 999999 |
+| 43599 | bainit | 999999 |
+| 43600 | baintelkam | 999999 |
+| 43601 | baiq | 999999 |
+| 43602 | bair | 999999 |
+| 43603 | baira | 999999 |
+| 43604 | bairi | 999999 |
+| 43605 | bairifi | 999999 |
+| 43606 | bais | 999999 |
+| 43607 | baisa | 999999 |
+| 43608 | bait allah | 999999 |
+| 43609 | bait suci | 999999 |
+| 43610 | baita | 999999 |
+| 43611 | baiti jannati | 999999 |
+| 43612 | baitoan | 999999 |
+| 43613 | baitotin | 999999 |
+| 43614 | baituat | 999999 |
+| 43615 | baitulharam | 999999 |
+| 43616 | baitullah | 999999 |
+| 43617 | baitullahmi | 999999 |
+| 43618 | baitulmakmur | 999999 |
+| 43619 | baitulmal | 999999 |
+| 43620 | baitulmaqdis | 999999 |
+| 43621 | baitulmukadas | 999999 |
+| 43622 | baitulmukadis | 999999 |
+| 43623 | baiu | 999999 |
+| 43624 | baja aktif | 999999 |
+| 43625 | baja beton | 999999 |
+| 43626 | baja cepat | 999999 |
+| 43627 | baja kandang | 999999 |
+| 43628 | baja karbon | 999999 |
+| 43629 | baja konstruksi | 999999 |
+| 43630 | baja lunak | 999999 |
+| 43631 | baja nikel | 999999 |
+| 43632 | baja nirkarat | 999999 |
+| 43633 | baja paduan khusus | 999999 |
+| 43634 | baja perkakas | 999999 |
+| 43635 | baja rim | 999999 |
+| 43636 | baja ringan | 999999 |
+| 43637 | baja tahan karat | 999999 |
+| 43638 | baja tuang | 999999 |
+| 43639 | baja tulangan | 999999 |
+| 43640 | bajabak bak bakiak, basuriah bak sipasin, babaun bak ambacang | 999999 |
+| 43641 | bajabu | 999999 |
+| 43642 | bajabuk | 999999 |
+| 43643 | bajabum | 999999 |
+| 43644 | bajada | 999999 |
+| 43645 | bajag | 999999 |
+| 43646 | bajajak | 999999 |
+| 43647 | bajajaq | 999999 |
+| 43648 | bajajat | 999999 |
+| 43649 | bajajumput | 999999 |
+| 43650 | bajak biasa terdorong, perkataan biasa telanjur | 999999 |
+| 43651 | bajak cakram | 999999 |
+| 43652 | bajak laut | 999999 |
+| 43653 | bajak patah, banting terambau | 999999 |
+| 43654 | bajak rotari | 999999 |
+| 43655 | bajak selalu di tanah yg lembut | 999999 |
+| 43656 | bajak singkal | 999999 |
+| 43657 | bajak sudah terdorong ke bancah | 999999 |
+| 43658 | bajak-bajak | 999999 |
+| 43659 | bajakah | 999999 |
+| 43660 | bajalet | 999999 |
+| 43661 | bajamba | 999999 |
+| 43662 | bajampe | 999999 |
+| 43663 | bajan | 999999 |
+| 43664 | bajan kaki | 999999 |
+| 43665 | bajan mandi | 999999 |
+| 43666 | bajang | 999999 |
+| 43667 | bajang kerek | 999999 |
+| 43668 | bajang-bajang | 999999 |
+| 43669 | bajanga | 999999 |
+| 43670 | bajangan | 999999 |
+| 43671 | bajanio | 999999 |
+| 43672 | bajao | 999999 |
+| 43673 | bajapuik | 999999 |
+| 43674 | bajar | 999999 |
+| 43675 | bajarah | 999999 |
+| 43676 | bajas | 999999 |
+| 43677 | bajau | 999999 |
+| 43678 | bajau semayap | 999999 |
+| 43679 | bajaya | 999999 |
+| 43680 | baje pangi | 999999 |
+| 43681 | baje silele | 999999 |
+| 43682 | bajeh | 999999 |
+| 43683 | bajei | 999999 |
+| 43684 | bajetah | 999999 |
+| 43685 | baji | 999999 |
+| 43686 | baji dahan membelah dahan | 999999 |
+| 43687 | baji kuku | 999999 |
+| 43688 | baji-baji | 999999 |
+| 43689 | bajigur | 999999 |
+| 43690 | bajihui | 999999 |
+| 43691 | bajik | 999999 |
+| 43692 | bajikut | 999999 |
+| 43693 | bajilo | 999999 |
+| 43694 | bajing hitam | 999999 |
+| 43695 | bajing kelapa | 999999 |
+| 43696 | bajing loncat | 999999 |
+| 43697 | bajing pilis | 999999 |
+| 43698 | bajing pohon | 999999 |
+| 43699 | bajing tanah | 999999 |
+| 43700 | bajing terbang | 999999 |
+| 43701 | bajir | 999999 |
+| 43702 | bajit | 999999 |
+| 43703 | bajok | 999999 |
+| 43704 | bajong | 999999 |
+| 43705 | bajou | 999999 |
+| 43706 | bajoyah | 999999 |
+| 43707 | bajra | 999999 |
+| 43708 | bajrasana | 999999 |
+| 43709 | bajre | 999999 |
+| 43710 | baju alang | 999999 |
+| 43711 | baju amarasi | 999999 |
+| 43712 | baju anggerka | 999999 |
+| 43713 | baju antari | 999999 |
+| 43714 | baju atasan | 999999 |
+| 43715 | baju ayat | 999999 |
+| 43716 | baju bajang | 999999 |
+| 43717 | baju barong | 999999 |
+| 43718 | baju basterop | 999999 |
+| 43719 | baju belah | 999999 |
+| 43720 | baju belah bakung | 999999 |
+| 43721 | baju belah benian | 999999 |
+| 43722 | baju belah dada | 999999 |
+| 43723 | baju belah dalam | 999999 |
+| 43724 | baju benian | 999999 |
+| 43725 | baju bersayap | 999999 |
+| 43726 | baju besi | 999999 |
+| 43727 | baju bintan | 999999 |
+| 43728 | baju biometrik | 999999 |
+| 43729 | baju biru | 999999 |
+| 43730 | baju bodo | 999999 |
+| 43731 | baju bolang | 999999 |
+| 43732 | baju buntung | 999999 |
+| 43733 | baju campak | 999999 |
+| 43734 | baju cekak musang | 999999 |
+| 43735 | baju cele | 999999 |
+| 43736 | baju cina | 999999 |
+| 43737 | baju dalam | 999999 |
+| 43738 | baju ganti | 999999 |
+| 43739 | baju gaul | 999999 |
+| 43740 | baju halkah | 999999 |
+| 43741 | baju hangat | 999999 |
+| 43742 | baju hijau | 999999 |
+| 43743 | baju hujan | 999999 |
+| 43744 | baju indah dr balai, tiba di rumah menyarungkan | 999999 |
+| 43745 | baju jadi | 999999 |
+| 43746 | baju jaga | 999999 |
+| 43747 | baju jawa | 999999 |
+| 43748 | baju kampret | 999999 |
+| 43749 | baju kantong | 999999 |
+| 43750 | baju katak | 999999 |
+| 43751 | baju kebaya | 999999 |
+| 43752 | baju kebesaran | 999999 |
+| 43753 | baju kelepak | 999999 |
+| 43754 | baju kepok | 999999 |
+| 43755 | baju koko | 999999 |
+| 43756 | baju kotong | 999999 |
+| 43757 | baju kuntum | 999999 |
+| 43758 | baju kurang bahan | 999999 |
+| 43759 | baju kurung | 999999 |
+| 43760 | baju kurung basiba | 999999 |
+| 43761 | baju kurung cekak musang | 999999 |
+| 43762 | baju kurung pendek | 999999 |
+| 43763 | baju kurung setero itam | 999999 |
+| 43764 | baju labu | 999999 |
+| 43765 | baju lantari | 999999 |
+| 43766 | baju lasak | 999999 |
+| 43767 | baju lekleng | 999999 |
+| 43768 | baju luar | 999999 |
+| 43769 | baju lukup | 999999 |
+| 43770 | baju malam | 999999 |
+| 43771 | baju mandi | 999999 |
+| 43772 | baju merapi-api | 999999 |
+| 43773 | baju monyet | 999999 |
+| 43774 | baju muslim | 999999 |
+| 43775 | baju olahraga | 999999 |
+| 43776 | baju panas | 999999 |
+| 43777 | baju pantai | 999999 |
+| 43778 | baju pelias | 999999 |
+| 43779 | baju pendapun | 999999 |
+| 43780 | baju pertandingan | 999999 |
+| 43781 | baju pesak | 999999 |
+| 43782 | baju poko | 999999 |
+| 43783 | baju pokok | 999999 |
+| 43784 | baju polos | 999999 |
+| 43785 | baju rantai | 999999 |
+| 43786 | baju renang | 999999 |
+| 43787 | baju rompas | 999999 |
+| 43788 | baju sadariah | 999999 |
+| 43789 | baju safari | 999999 |
+| 43790 | baju selam | 999999 |
+| 43791 | baju seroja | 999999 |
+| 43792 | baju sika | 999999 |
+| 43793 | baju sikap | 999999 |
+| 43794 | baju songsong barat | 999999 |
+| 43795 | baju takwa | 999999 |
+| 43796 | baju tapong | 999999 |
+| 43797 | baju teluk belanga | 999999 |
+| 43798 | baju tempur | 999999 |
+| 43799 | baju teratai | 999999 |
+| 43800 | baju terusan | 999999 |
+| 43801 | baju tidur | 999999 |
+| 43802 | baju tikim | 999999 |
+| 43803 | baju toko | 999999 |
+| 43804 | baju toro | 999999 |
+| 43805 | baju tulik | 999999 |
+| 43806 | baju tutu | 999999 |
+| 43807 | bajubi | 999999 |
+| 43808 | bajuju | 999999 |
+| 43809 | bajul | 999999 |
+| 43810 | bajul buntung | 999999 |
+| 43811 | bajung | 999999 |
+| 43812 | bajunggen | 999999 |
+| 43813 | bajuran | 999999 |
+| 43814 | bajut | 999999 |
+| 43815 | bak (a)jung berat sebelah | 999999 |
+| 43816 | bak ajung berat sebelah | 999999 |
+| 43817 | bak alu keras, tapi tumpul | 999999 |
+| 43818 | bak budal | 999999 |
+| 43819 | bak bumi dan langit | 999999 |
+| 43820 | bak cuci | 999999 |
+| 43821 | bak david melawan goliath | 999999 |
+| 43822 | bak ilmu padi, kian berisi kian runduk | 999999 |
+| 43823 | bak keluang balik tidur | 999999 |
+| 43824 | bak makanan | 999999 |
+| 43825 | bak mana | 999999 |
+| 43826 | bak mandi | 999999 |
+| 43827 | bak mandi di air kiambang, pelak lepas gatal pun datang | 999999 |
+| 43828 | bak menanti orang dahulu, bak melalah orang kudian | 999999 |
+| 43829 | bak pengering | 999999 |
+| 43830 | bak rendam | 999999 |
+| 43831 | bak tengguli ditukar cuka | 999999 |
+| 43832 | bak-bak | 999999 |
+| 43833 | baka ahat | 999999 |
+| 43834 | baka raja | 999999 |
+| 43835 | baka-baka | 999999 |
+| 43836 | bakaciak | 999999 |
+| 43837 | bakah | 999999 |
+| 43838 | bakahut | 999999 |
+| 43839 | bakajang | 999999 |
+| 43840 | bakak | 999999 |
+| 43841 | bakakas | 999999 |
+| 43842 | bakal biji | 999999 |
+| 43843 | bakal buah | 999999 |
+| 43844 | bakal calon | 999999 |
+| 43845 | bakal juara | 999999 |
+| 43846 | bakal pelanting | 999999 |
+| 43847 | bakalaureat | 999999 |
+| 43848 | bakale jenang | 999999 |
+| 43849 | bakalesi | 999999 |
+| 43850 | bakalian | 999999 |
+| 43851 | bakalili | 999999 |
+| 43852 | bakam | 999999 |
+| 43853 | bakamla | 999999 |
+| 43854 | bakana | 999999 |
+| 43855 | bakanuti | 999999 |
+| 43856 | bakaoda | 999999 |
+| 43857 | bakap | 999999 |
+| 43858 | bakar batu | 999999 |
+| 43859 | bakar tidak berbau | 999999 |
+| 43860 | bakar uang | 999999 |
+| 43861 | bakar-bakaran | 999999 |
+| 43862 | bakaram | 999999 |
+| 43863 | bakarat | 999999 |
+| 43864 | bakareng | 999999 |
+| 43865 | bakarlah air, ambil abunya | 999999 |
+| 43866 | bakarufa | 999999 |
+| 43867 | bakas | 999999 |
+| 43868 | bakas lewu | 999999 |
+| 43869 | bakas ungkup | 999999 |
+| 43870 | bakasang | 999999 |
+| 43871 | bakasiu | 999999 |
+| 43872 | bakat akademik | 999999 |
+| 43873 | bakat alam | 999999 |
+| 43874 | bakat artistik | 999999 |
+| 43875 | bakat intelektual | 999999 |
+| 43876 | bakat istimewa | 999999 |
+| 43877 | bakat mekanik | 999999 |
+| 43878 | bakat ombak | 999999 |
+| 43879 | bakat penyakit | 999999 |
+| 43880 | bakat saila | 999999 |
+| 43881 | bakat skolastik | 999999 |
+| 43882 | bakat terpendam | 999999 |
+| 43883 | bakatana | 999999 |
+| 43884 | bakatata | 999999 |
+| 43885 | bakatik | 999999 |
+| 43886 | bakatoan | 999999 |
+| 43887 | bakatoba | 999999 |
+| 43888 | bakau akik | 999999 |
+| 43889 | bakau daun besar | 999999 |
+| 43890 | bakau hitam | 999999 |
+| 43891 | bakau jangkar | 999999 |
+| 43892 | bakau merah | 999999 |
+| 43893 | bakau minyak | 999999 |
+| 43894 | bakau tapusing | 999999 |
+| 43895 | bakau totol | 999999 |
+| 43896 | bakaua adat | 999999 |
+| 43897 | bakaukin | 999999 |
+| 43898 | bakaya | 999999 |
+| 43899 | bakayo | 999999 |
+| 43900 | bakba kayu | 999999 |
+| 43901 | bakbak | 999999 |
+| 43902 | bakbala | 999999 |
+| 43903 | bakbarak | 999999 |
+| 43904 | bakber | 999999 |
+| 43905 | bakbuk | 999999 |
+| 43906 | bakda | 999999 |
+| 43907 | bakda gajah | 999999 |
+| 43908 | bakda pisang | 999999 |
+| 43909 | bakda seluang | 999999 |
+| 43910 | bakdahu | 999999 |
+| 43911 | bakdu | 999999 |
+| 43912 | bakdul | 999999 |
+| 43913 | bake | 999999 |
+| 43914 | bakea | 999999 |
+| 43915 | bakecepoh | 999999 |
+| 43916 | bakecrot | 999999 |
+| 43917 | bakek | 999999 |
+| 43918 | bakekeng | 999999 |
+| 43919 | bakekok | 999999 |
+| 43920 | bakela | 999999 |
+| 43921 | bakeleng | 999999 |
+| 43922 | bakelit | 999999 |
+| 43923 | bakera | 999999 |
+| 43924 | bakeri | 999999 |
+| 43925 | bakero | 999999 |
+| 43926 | bakes | 999999 |
+| 43927 | bakese | 999999 |
+| 43928 | baketrak | 999999 |
+| 43929 | bakh | 999999 |
+| 43930 | bakhil | 999999 |
+| 43931 | bakhir | 999999 |
+| 43932 | bakhor | 999999 |
+| 43933 | bakhsis | 999999 |
+| 43934 | bakhu | 999999 |
+| 43935 | baki bolon | 999999 |
+| 43936 | baki debit | 999999 |
+| 43937 | baki makan | 999999 |
+| 43938 | baki prematur | 999999 |
+| 43939 | baki semai | 999999 |
+| 43940 | baki telur | 999999 |
+| 43941 | bakiak | 999999 |
+| 43942 | bakik | 999999 |
+| 43943 | bakil | 999999 |
+| 43944 | bakilah | 999999 |
+| 43945 | bakilung | 999999 |
+| 43946 | bakin | 999999 |
+| 43947 | bakir | 999999 |
+| 43948 | bakit | 999999 |
+| 43949 | bakkah | 999999 |
+| 43950 | baklava | 999999 |
+| 43951 | baklu | 999999 |
+| 43952 | baklua | 999999 |
+| 43953 | bakmi jawa | 999999 |
+| 43954 | bakmi karet | 999999 |
+| 43955 | bakmi tiwul | 999999 |
+| 43956 | bakmoi | 999999 |
+| 43957 | bakmoy | 999999 |
+| 43958 | bakn | 999999 |
+| 43959 | bako | 999999 |
+| 43960 | bakobar | 999999 |
+| 43961 | bakok | 999999 |
+| 43962 | bakon | 999999 |
+| 43963 | bakonyih | 999999 |
+| 43964 | bakopa | 999999 |
+| 43965 | bakor | 999999 |
+| 43966 | bakoraya | 999999 |
+| 43967 | bakorda | 999999 |
+| 43968 | bakorlin | 999999 |
+| 43969 | bakornas | 999999 |
+| 43970 | bakorstanas | 999999 |
+| 43971 | bakorwil | 999999 |
+| 43972 | bakosurtanal | 999999 |
+| 43973 | bakpau | 999999 |
+| 43974 | bakpia basah | 999999 |
+| 43975 | bakpia kering | 999999 |
+| 43976 | bakrik | 999999 |
+| 43977 | baksa | 999999 |
+| 43978 | baksa buana | 999999 |
+| 43979 | baksa kembang | 999999 |
+| 43980 | baksalang | 999999 |
+| 43981 | baksi | 999999 |
+| 43982 | baksil | 999999 |
+| 43983 | baksis | 999999 |
+| 43984 | bakso aci | 999999 |
+| 43985 | bakso bening | 999999 |
+| 43986 | bakso beranak | 999999 |
+| 43987 | bakso bumbu rujak | 999999 |
+| 43988 | bakso gepeng | 999999 |
+| 43989 | bakso gulung | 999999 |
+| 43990 | bakso iga | 999999 |
+| 43991 | bakso malang | 999999 |
+| 43992 | bakso mangkuk | 999999 |
+| 43993 | bakso merapi | 999999 |
+| 43994 | bakso mercon | 999999 |
+| 43995 | bakso rambutan | 999999 |
+| 43996 | bakso rudal | 999999 |
+| 43997 | bakso rusuk | 999999 |
+| 43998 | bakso sumsum | 999999 |
+| 43999 | bakso telur | 999999 |
+| 44000 | bakso tenis | 999999 |
+| 44001 | bakso tusuk | 999999 |
+| 44002 | bakso urat | 999999 |
+| 44003 | baksos | 999999 |
+| 44004 | baktau | 999999 |
+| 44005 | bakter | 999999 |
+| 44006 | bakteremia | 999999 |
+| 44007 | bakteri aerob fakultatif | 999999 |
+| 44008 | bakteri aerob obligat | 999999 |
+| 44009 | bakteri aerobik | 999999 |
+| 44010 | bakteri anaerobik | 999999 |
+| 44011 | bakteri anaerobik fakultatif | 999999 |
+| 44012 | bakteri anaerobik obligat | 999999 |
+| 44013 | bakteri anamoks | 999999 |
+| 44014 | bakteri anoksigenik | 999999 |
+| 44015 | bakteri asam asetat | 999999 |
+| 44016 | bakteri asidofil fakultatif | 999999 |
+| 44017 | bakteri asidofil obligat | 999999 |
+| 44018 | bakteri autotrof | 999999 |
+| 44019 | bakteri baik | 999999 |
+| 44020 | bakteri barofilik | 999999 |
+| 44021 | bakteri denitrifikasi | 999999 |
+| 44022 | bakteri endolitik | 999999 |
+| 44023 | bakteri enterik | 999999 |
+| 44024 | bakteri enterik patogen | 999999 |
+| 44025 | bakteri fakultatif | 999999 |
+| 44026 | bakteri fotoautotrof | 999999 |
+| 44027 | bakteri fotoheterotrof | 999999 |
+| 44028 | bakteri fotosintetik anaerob | 999999 |
+| 44029 | bakteri fototrof obligat | 999999 |
+| 44030 | bakteri gram negatif | 999999 |
+| 44031 | bakteri gram positif | 999999 |
+| 44032 | bakteri haloalkalifilik | 999999 |
+| 44033 | bakteri halofilik | 999999 |
+| 44034 | bakteri heterotrof | 999999 |
+| 44035 | bakteri hiperbarofil | 999999 |
+| 44036 | bakteri hipertermofil | 999999 |
+| 44037 | bakteri kampilobakter | 999999 |
+| 44038 | bakteri karotenoid | 999999 |
+| 44039 | bakteri kemoorganotrof | 999999 |
+| 44040 | bakteri kemosintetik | 999999 |
+| 44041 | bakteri kitinolitik | 999999 |
+| 44042 | bakteri litorik | 999999 |
+| 44043 | bakteri litotrof | 999999 |
+| 44044 | bakteri magnetotaktik | 999999 |
+| 44045 | bakteri mesofilik | 999999 |
+| 44046 | bakteri metanotrof | 999999 |
+| 44047 | bakteri metilotrof | 999999 |
+| 44048 | bakteri mikroaerofil | 999999 |
+| 44049 | bakteri nitrifikasi | 999999 |
+| 44050 | bakteri nitrit | 999999 |
+| 44051 | bakteri nonsimbiotik | 999999 |
+| 44052 | bakteri oksidatif | 999999 |
+| 44053 | bakteri osmotoleran | 999999 |
+| 44054 | bakteri parasit | 999999 |
+| 44055 | bakteri patogen | 999999 |
+| 44056 | bakteri pelagik | 999999 |
+| 44057 | bakteri pembusuk | 999999 |
+| 44058 | bakteri penghasil nitrit | 999999 |
+| 44059 | bakteri pengikat nitrogen | 999999 |
+| 44060 | bakteri pengurai | 999999 |
+| 44061 | bakteri pereduksi besi | 999999 |
+| 44062 | bakteri peritrik | 999999 |
+| 44063 | bakteri planktonik | 999999 |
+| 44064 | bakteri prototrof | 999999 |
+| 44065 | bakteri psikrofil | 999999 |
+| 44066 | bakteri psikrofilik | 999999 |
+| 44067 | bakteri siderofor | 999999 |
+| 44068 | bakteri simbiotik | 999999 |
+| 44069 | bakteri sulfur hijau | 999999 |
+| 44070 | bakteri sulfur ungu | 999999 |
+| 44071 | bakteri tahan asam | 999999 |
+| 44072 | bakteri tempel | 999999 |
+| 44073 | bakteri termofil moderat | 999999 |
+| 44074 | bakteri termofilik | 999999 |
+| 44075 | bakteri termotoleran | 999999 |
+| 44076 | bakteria | 999999 |
+| 44077 | bakterial | 999999 |
+| 44078 | bakterin | 999999 |
+| 44079 | bakteriofag | 999999 |
+| 44080 | bakteriofobia | 999999 |
+| 44081 | bakterioklorofil | 999999 |
+| 44082 | bakteriolisin | 999999 |
+| 44083 | bakteriolisis | 999999 |
+| 44084 | bakteriolitik | 999999 |
+| 44085 | bakteriolog | 999999 |
+| 44086 | bakteriologi | 999999 |
+| 44087 | bakterion | 999999 |
+| 44088 | bakteriopurpurin | 999999 |
+| 44089 | bakteriorodopsin | 999999 |
+| 44090 | bakteriosidal | 999999 |
+| 44091 | bakteriosin | 999999 |
+| 44092 | bakteriosinogen | 999999 |
+| 44093 | bakteriosis | 999999 |
+| 44094 | bakteriostatik | 999999 |
+| 44095 | bakterisid | 999999 |
+| 44096 | bakterisida | 999999 |
+| 44097 | bakterisidin | 999999 |
+| 44098 | bakterium | 999999 |
+| 44099 | bakteriuria | 999999 |
+| 44100 | bakterivora | 999999 |
+| 44101 | bakti sosial | 999999 |
+| 44102 | baktun | 999999 |
+| 44103 | baku bae | 999999 |
+| 44104 | baku beking pande | 999999 |
+| 44105 | baku cekel | 999999 |
+| 44106 | baku cinta | 999999 |
+| 44107 | baku curiga | 999999 |
+| 44108 | baku emas | 999999 |
+| 44109 | baku hantam | 999999 |
+| 44110 | baku karang | 999999 |
+| 44111 | baku kebat | 999999 |
+| 44112 | baku kora | 999999 |
+| 44113 | baku maki | 999999 |
+| 44114 | baku mutu | 999999 |
+| 44115 | baku mutu air | 999999 |
+| 44116 | baku mutu air limbah | 999999 |
+| 44117 | baku mutu lingkungan | 999999 |
+| 44118 | baku omah-omah | 999999 |
+| 44119 | baku peluk | 999999 |
+| 44120 | baku piara | 999999 |
+| 44121 | baku pukul | 999999 |
+| 44122 | baku rebut | 999999 |
+| 44123 | baku sawah | 999999 |
+| 44124 | baku sayang | 999999 |
+| 44125 | baku tembak | 999999 |
+| 44126 | baku tubruk | 999999 |
+| 44127 | baku tuduh | 999999 |
+| 44128 | bakuan | 999999 |
+| 44129 | bakudapati | 999999 |
+| 44130 | bakufu | 999999 |
+| 44131 | bakuk | 999999 |
+| 44132 | bakuka | 999999 |
+| 44133 | bakukil | 999999 |
+| 44134 | bakul batik | 999999 |
+| 44135 | bakul bermain | 999999 |
+| 44136 | bakul ider | 999999 |
+| 44137 | bakul ikat | 999999 |
+| 44138 | bakul jernang | 999999 |
+| 44139 | bakul kios | 999999 |
+| 44140 | bakul mindring | 999999 |
+| 44141 | bakul nasi | 999999 |
+| 44142 | bakul tangkai | 999999 |
+| 44143 | bakul tangkilan | 999999 |
+| 44144 | bakul tikus | 999999 |
+| 44145 | bakul timpuh | 999999 |
+| 44146 | bakula | 999999 |
+| 44147 | bakulaman | 999999 |
+| 44148 | bakulang | 999999 |
+| 44149 | bakulum | 999999 |
+| 44150 | bakum | 999999 |
+| 44151 | bakumatsu | 999999 |
+| 44152 | bakumok | 999999 |
+| 44153 | bakumpai | 999999 |
+| 44154 | bakung | 999999 |
+| 44155 | bakung gaoti | 999999 |
+| 44156 | bakunun | 999999 |
+| 44157 | bakup | 999999 |
+| 44158 | bakura | 999999 |
+| 44159 | bakurung | 999999 |
+| 44160 | bakut | 999999 |
+| 44161 | bakutenter | 999999 |
+| 44162 | bakuum | 999999 |
+| 44163 | bakwalit | 999999 |
+| 44164 | bakwan jagung | 999999 |
+| 44165 | bakwan kawi | 999999 |
+| 44166 | bakwan pontianak | 999999 |
+| 44167 | bala bantuan | 999999 |
+| 44168 | bala bencana | 999999 |
+| 44169 | bala bengi | 999999 |
+| 44170 | bala bulan | 999999 |
+| 44171 | bala keselamatan | 999999 |
+| 44172 | bala lalu dibawa singgah | 999999 |
+| 44173 | bala seribu | 999999 |
+| 44174 | bala tentara | 999999 |
+| 44175 | bala-bala | 999999 |
+| 44176 | balaba | 999999 |
+| 44177 | balabad | 999999 |
+| 44178 | balabak | 999999 |
+| 44179 | balabar | 999999 |
+| 44180 | balabat | 999999 |
+| 44181 | balabicara | 999999 |
+| 44182 | balabua | 999999 |
+| 44183 | balabuh | 999999 |
+| 44184 | balaburu | 999999 |
+| 44185 | balacang | 999999 |
+| 44186 | balad | 999999 |
+| 44187 | baladau | 999999 |
+| 44188 | baladewa | 999999 |
+| 44189 | baladewa ilang gapite | 999999 |
+| 44190 | baladiba | 999999 |
+| 44191 | baladika | 999999 |
+| 44192 | baladu | 999999 |
+| 44193 | baladun | 999999 |
+| 44194 | balaenoptera | 999999 |
+| 44195 | balaesang | 999999 |
+| 44196 | balagah | 999999 |
+| 44197 | balagendir | 999999 |
+| 44198 | balagonjang | 999999 |
+| 44199 | balah | 999999 |
+| 44200 | balaha | 999999 |
+| 44201 | balahada | 999999 |
+| 44202 | balahak | 999999 |
+| 44203 | balai adat | 999999 |
+| 44204 | balai agung | 999999 |
+| 44205 | balai angin | 999999 |
+| 44206 | balai anglurah | 999999 |
+| 44207 | balai apit | 999999 |
+| 44208 | balai astaka | 999999 |
+| 44209 | balai bahasa | 999999 |
+| 44210 | balai banjar | 999999 |
+| 44211 | balai basarah | 999999 |
+| 44212 | balai bayu | 999999 |
+| 44213 | balai bendul | 999999 |
+| 44214 | balai bengong | 999999 |
+| 44215 | balai benih | 999999 |
+| 44216 | balai besar | 999999 |
+| 44217 | balai bini | 999999 |
+| 44218 | balai budaya | 999999 |
+| 44219 | balai bujang | 999999 |
+| 44220 | balai dagang | 999999 |
+| 44221 | balai derma | 999999 |
+| 44222 | balai desa | 999999 |
+| 44223 | balai diskonto | 999999 |
+| 44224 | balai etek | 999999 |
+| 44225 | balai gadih | 999999 |
+| 44226 | balai gading | 999999 |
+| 44227 | balai gede | 999999 |
+| 44228 | balai gendang | 999999 |
+| 44229 | balai gong | 999999 |
+| 44230 | balai hantu | 999999 |
+| 44231 | balai harta peninggalan | 999999 |
+| 44232 | balai kambang | 999999 |
+| 44233 | balai kembang | 999999 |
+| 44234 | balai kerajaan | 999999 |
+| 44235 | balai kesehatan | 999999 |
+| 44236 | balai kesenian | 999999 |
+| 44237 | balai kliring | 999999 |
+| 44238 | balai kota | 999999 |
+| 44239 | balai kulkul | 999999 |
+| 44240 | balai laki | 999999 |
+| 44241 | balai larangan | 999999 |
+| 44242 | balai latihan kerja | 999999 |
+| 44243 | balai latihan kerja bangunan | 999999 |
+| 44244 | balai latihan kerja industri | 999999 |
+| 44245 | balai latihan kerja otomotif | 999999 |
+| 44246 | balai latihan kerja pedesaan | 999999 |
+| 44247 | balai latihan kerja pertanian | 999999 |
+| 44248 | balai latihan kerja tata niaga | 999999 |
+| 44249 | balai latihan kerja teknik | 999999 |
+| 44250 | balai latihan kerja teknologi mekanik | 999999 |
+| 44251 | balai lelang | 999999 |
+| 44252 | balai madat | 999999 |
+| 44253 | balai mentera | 999999 |
+| 44254 | balai mukun | 999999 |
+| 44255 | balai mungo | 999999 |
+| 44256 | balai obligasi | 999999 |
+| 44257 | balai pancapersada | 999999 |
+| 44258 | balai parsantian | 999999 |
+| 44259 | balai pasentulan | 999999 |
+| 44260 | balai patok | 999999 |
+| 44261 | balai pawedan | 999999 |
+| 44262 | balai pebogan | 999999 |
+| 44263 | balai pelik | 999999 |
+| 44264 | balai pelukatan | 999999 |
+| 44265 | balai pemaksan | 999999 |
+| 44266 | balai pengamatan | 999999 |
+| 44267 | balai penghadapan | 999999 |
+| 44268 | balai pengobatan | 999999 |
+| 44269 | balai penyuluhan | 999999 |
+| 44270 | balai peranginan | 999999 |
+| 44271 | balai perguruan tinggi | 999999 |
+| 44272 | balai pertemuan | 999999 |
+| 44273 | balai petandingan | 999999 |
+| 44274 | balai petemu | 999999 |
+| 44275 | balai pingkupan | 999999 |
+| 44276 | balai prajurit | 999999 |
+| 44277 | balai pustaka | 999999 |
+| 44278 | balai rakyat | 999999 |
+| 44279 | balai rendah | 999999 |
+| 44280 | balai riung | 999999 |
+| 44281 | balai riung agung | 999999 |
+| 44282 | balai riwut | 999999 |
+| 44283 | balai romak | 999999 |
+| 44284 | balai sari | 999999 |
+| 44285 | balai serbaguna | 999999 |
+| 44286 | balai sidang | 999999 |
+| 44287 | balai sindang | 999999 |
+| 44288 | balai surin | 999999 |
+| 44289 | balai tengah | 999999 |
+| 44290 | balai tinggi | 999999 |
+| 44291 | balai tuo-tuo | 999999 |
+| 44292 | balai wartawan | 999999 |
+| 44293 | balai yasa | 999999 |
+| 44294 | balai-balai | 999999 |
+| 44295 | balailo | 999999 |
+| 44296 | balairung | 999999 |
+| 44297 | balajar | 999999 |
+| 44298 | balak gergajian | 999999 |
+| 44299 | balaka | 999999 |
+| 44300 | balakahirasan | 999999 |
+| 44301 | balakan | 999999 |
+| 44302 | balakanda | 999999 |
+| 44303 | balakar | 999999 |
+| 44304 | balakdek | 999999 |
+| 44305 | balaki | 999999 |
+| 44306 | balaklava | 999999 |
+| 44307 | balakodan | 999999 |
+| 44308 | balakosawa | 999999 |
+| 44309 | balakoto | 999999 |
+| 44310 | balakpus | 999999 |
+| 44311 | balakutak | 999999 |
+| 44312 | balalaika | 999999 |
+| 44313 | balalak | 999999 |
+| 44314 | balalau | 999999 |
+| 44315 | balam | 999999 |
+| 44316 | balam merah | 999999 |
+| 44317 | balam-balam | 999999 |
+| 44318 | balaman | 999999 |
+| 44319 | balamba | 999999 |
+| 44320 | balambe | 999999 |
+| 44321 | balambin | 999999 |
+| 44322 | balameha | 999999 |
+| 44323 | balamika | 999999 |
+| 44324 | balamika bini | 999999 |
+| 44325 | balamika laki | 999999 |
+| 44326 | balamiri | 999999 |
+| 44327 | balampa | 999999 |
+| 44328 | balamuda | 999999 |
+| 44329 | balan | 999999 |
+| 44330 | balan mof | 999999 |
+| 44331 | balana | 999999 |
+| 44332 | balance of power | 999999 |
+| 44333 | balandang | 999999 |
+| 44334 | balandong | 999999 |
+| 44335 | balandongan | 999999 |
+| 44336 | balandu | 999999 |
+| 44337 | balang | 999999 |
+| 44338 | balang kambingan | 999999 |
+| 44339 | balanga | 999999 |
+| 44340 | balangan gantal | 999999 |
+| 44341 | balangat | 999999 |
+| 44342 | balangkasua | 999999 |
+| 44343 | balangke | 999999 |
+| 44344 | balangkep | 999999 |
+| 44345 | balangkreng | 999999 |
+| 44346 | balangkuni | 999999 |
+| 44347 | balango | 999999 |
+| 44348 | balango candak | 999999 |
+| 44349 | balanitis | 999999 |
+| 44350 | balanja | 999999 |
+| 44351 | balanjar | 999999 |
+| 44352 | balanjo | 999999 |
+| 44353 | balanopostitis | 999999 |
+| 44354 | balans | 999999 |
+| 44355 | balansai | 999999 |
+| 44356 | balantak | 999999 |
+| 44357 | balantau | 999999 |
+| 44358 | balantidiasis | 999999 |
+| 44359 | balanu | 999999 |
+| 44360 | balao | 999999 |
+| 44361 | balaok | 999999 |
+| 44362 | balaon | 999999 |
+| 44363 | balap bakiak | 999999 |
+| 44364 | balap formula | 999999 |
+| 44365 | balap karung | 999999 |
+| 44366 | balap kelereng | 999999 |
+| 44367 | balap kursi roda | 999999 |
+| 44368 | balap liar | 999999 |
+| 44369 | balap-balapan | 999999 |
+| 44370 | balapak | 999999 |
+| 44371 | balapati | 999999 |
+| 44372 | balapuk | 999999 |
+| 44373 | balar | 999999 |
+| 44374 | balas baki | 999999 |
+| 44375 | balas budi | 999999 |
+| 44376 | balas dendam | 999999 |
+| 44377 | balas jasa | 999999 |
+| 44378 | balas pati | 999999 |
+| 44379 | balas-balasan | 999999 |
+| 44380 | balas-berbalas | 999999 |
+| 44381 | balas-membalas | 999999 |
+| 44382 | balasai | 999999 |
+| 44383 | balase | 999999 |
+| 44384 | balaseba | 999999 |
+| 44385 | balat | 999999 |
+| 44386 | balata | 999999 |
+| 44387 | balatang | 999999 |
+| 44388 | balati | 999999 |
+| 44389 | balato | 999999 |
+| 44390 | balatu | 999999 |
+| 44391 | balatuk | 999999 |
+| 44392 | balau betul | 999999 |
+| 44393 | balau bukit | 999999 |
+| 44394 | balau ikuh kuda | 999999 |
+| 44395 | balau pasir | 999999 |
+| 44396 | balaumba | 999999 |
+| 44397 | balaya | 999999 |
+| 44398 | balayage | 999999 |
+| 44399 | balayan | 999999 |
+| 44400 | balayang | 999999 |
+| 44401 | balayo | 999999 |
+| 44402 | balbali | 999999 |
+| 44403 | balboa | 999999 |
+| 44404 | baldung | 999999 |
+| 44405 | bale agung | 999999 |
+| 44406 | bale ampar | 999999 |
+| 44407 | bale bantongan | 999999 |
+| 44408 | bale belana | 999999 |
+| 44409 | bale belang | 999999 |
+| 44410 | bale belek | 999999 |
+| 44411 | bale bonter | 999999 |
+| 44412 | bale congki | 999999 |
+| 44413 | bale kodong | 999999 |
+| 44414 | bale mangu | 999999 |
+| 44415 | bale mengina | 999999 |
+| 44416 | bale nyungcung | 999999 |
+| 44417 | bale pasogit | 999999 |
+| 44418 | bale pegalan | 999999 |
+| 44419 | bale pesandekan | 999999 |
+| 44420 | bale rata | 999999 |
+| 44421 | bale salo | 999999 |
+| 44422 | bale tani | 999999 |
+| 44423 | bale-bale | 999999 |
+| 44424 | balean dadas | 999999 |
+| 44425 | baledang | 999999 |
+| 44426 | baleg | 999999 |
+| 44427 | balega | 999999 |
+| 44428 | balegda | 999999 |
+| 44429 | baleh bunu | 999999 |
+| 44430 | balehe | 999999 |
+| 44431 | balek | 999999 |
+| 44432 | baleko | 999999 |
+| 44433 | balela | 999999 |
+| 44434 | balelang | 999999 |
+| 44435 | balem | 999999 |
+| 44436 | baleman | 999999 |
+| 44437 | balempaleng | 999999 |
+| 44438 | balen | 999999 |
+| 44439 | balen tempan | 999999 |
+| 44440 | balen unggun | 999999 |
+| 44441 | balena | 999999 |
+| 44442 | baleng | 999999 |
+| 44443 | baleng-baleng | 999999 |
+| 44444 | balenggek | 999999 |
+| 44445 | balengka | 999999 |
+| 44446 | balera | 999999 |
+| 44447 | balerina | 999999 |
+| 44448 | balerino | 999999 |
+| 44449 | balero | 999999 |
+| 44450 | balerong | 999999 |
+| 44451 | balesa | 999999 |
+| 44452 | baleseng | 999999 |
+| 44453 | baleta | 999999 |
+| 44454 | balete | 999999 |
+| 44455 | baletek | 999999 |
+| 44456 | baletikuang | 999999 |
+| 44457 | baleum beude | 999999 |
+| 44458 | balewang | 999999 |
+| 44459 | baleyango | 999999 |
+| 44460 | balgam | 999999 |
+| 44461 | bali aga | 999999 |
+| 44462 | bali belo | 999999 |
+| 44463 | bali dwipa jaya | 999999 |
+| 44464 | bali majapahit | 999999 |
+| 44465 | bali mula | 999999 |
+| 44466 | balia | 999999 |
+| 44467 | balian | 999999 |
+| 44468 | balian kapican | 999999 |
+| 44469 | balian katakson | 999999 |
+| 44470 | baliang | 999999 |
+| 44471 | baliara | 999999 |
+| 44472 | balibodo | 999999 |
+| 44473 | balibuai | 999999 |
+| 44474 | balibul | 999999 |
+| 44475 | balida | 999999 |
+| 44476 | balideg | 999999 |
+| 44477 | baliem | 999999 |
+| 44478 | balig | 999999 |
+| 44479 | baliga | 999999 |
+| 44480 | baligau | 999999 |
+| 44481 | baligh | 999999 |
+| 44482 | baligonu | 999999 |
+| 44483 | baligrafi | 999999 |
+| 44484 | balih | 999999 |
+| 44485 | balih-balihan | 999999 |
+| 44486 | balik adab | 999999 |
+| 44487 | balik andar | 999999 |
+| 44488 | balik arah | 999999 |
+| 44489 | balik badan | 999999 |
+| 44490 | balik belah | 999999 |
+| 44491 | balik ende | 999999 |
+| 44492 | balik gagang | 999999 |
+| 44493 | balik iyak | 999999 |
+| 44494 | balik jurai | 999999 |
+| 44495 | balik juru | 999999 |
+| 44496 | balik kanan | 999999 |
+| 44497 | balik kandang | 999999 |
+| 44498 | balik kerak | 999999 |
+| 44499 | balik kiri | 999999 |
+| 44500 | balik kucing | 999999 |
+| 44501 | balik mata | 999999 |
+| 44502 | balik mazhab | 999999 |
+| 44503 | balik meje | 999999 |
+| 44504 | balik modal | 999999 |
+| 44505 | balik mudo | 999999 |
+| 44506 | balik nama | 999999 |
+| 44507 | balik ngaran | 999999 |
+| 44508 | balik putar | 999999 |
+| 44509 | balik tanah | 999999 |
+| 44510 | balika | 999999 |
+| 44511 | balikan negatif | 999999 |
+| 44512 | balikan tanya | 999999 |
+| 44513 | balikia | 999999 |
+| 44514 | balili | 999999 |
+| 44515 | balim | 999999 |
+| 44516 | balimata | 999999 |
+| 44517 | balimau | 999999 |
+| 44518 | balimbir | 999999 |
+| 44519 | balin | 999999 |
+| 44520 | balin subang | 999999 |
+| 44521 | balinale | 999999 |
+| 44522 | balinan | 999999 |
+| 44523 | balindaya | 999999 |
+| 44524 | balinea | 999999 |
+| 44525 | balinei | 999999 |
+| 44526 | baling-baling | 999999 |
+| 44527 | balingan | 999999 |
+| 44528 | balinggang | 999999 |
+| 44529 | balingkuhai | 999999 |
+| 44530 | balinjan | 999999 |
+| 44531 | balinjen | 999999 |
+| 44532 | balinsa | 999999 |
+| 44533 | balio | 999999 |
+| 44534 | balireso | 999999 |
+| 44535 | balis | 999999 |
+| 44536 | balismus | 999999 |
+| 44537 | balisong | 999999 |
+| 44538 | balistika | 999999 |
+| 44539 | balistika forensik | 999999 |
+| 44540 | balistofobia | 999999 |
+| 44541 | balistokardiograf | 999999 |
+| 44542 | balistospora | 999999 |
+| 44543 | baliswara | 999999 |
+| 44544 | balit | 999999 |
+| 44545 | balitar | 999999 |
+| 44546 | balitbang | 999999 |
+| 44547 | balitro | 999999 |
+| 44548 | baliu | 999999 |
+| 44549 | balkam | 999999 |
+| 44550 | balkamon | 999999 |
+| 44551 | balkan | 999999 |
+| 44552 | balkanisasi | 999999 |
+| 44553 | balkar | 999999 |
+| 44554 | balkas | 999999 |
+| 44555 | balkewan | 999999 |
+| 44556 | balkir | 999999 |
+| 44557 | balko | 999999 |
+| 44558 | balkom | 999999 |
+| 44559 | balkot | 999999 |
+| 44560 | ballamate | 999999 |
+| 44561 | ballo | 999999 |
+| 44562 | balneologi | 999999 |
+| 44563 | balneoterapi | 999999 |
+| 44564 | balneowisata | 999999 |
+| 44565 | balo | 999999 |
+| 44566 | balo-balo | 999999 |
+| 44567 | balobas | 999999 |
+| 44568 | balobe | 999999 |
+| 44569 | balobinte | 999999 |
+| 44570 | balobo | 999999 |
+| 44571 | balobo padang | 999999 |
+| 44572 | balobu | 999999 |
+| 44573 | baloc | 999999 |
+| 44574 | baloci | 999999 |
+| 44575 | balogo | 999999 |
+| 44576 | baloh | 999999 |
+| 44577 | balok baja | 999999 |
+| 44578 | balok genjang | 999999 |
+| 44579 | balok gilder | 999999 |
+| 44580 | balok girder | 999999 |
+| 44581 | balok h | 999999 |
+| 44582 | balok keseimbangan | 999999 |
+| 44583 | balok kolom | 999999 |
+| 44584 | balok laminasi | 999999 |
+| 44585 | balok lintel | 999999 |
+| 44586 | balok not | 999999 |
+| 44587 | balok pemipih | 999999 |
+| 44588 | balok prategang | 999999 |
+| 44589 | balok siku | 999999 |
+| 44590 | balok start | 999999 |
+| 44591 | balok susun | 999999 |
+| 44592 | balok tuangan | 999999 |
+| 44593 | baloki | 999999 |
+| 44594 | balolang | 999999 |
+| 44595 | balombo | 999999 |
+| 44596 | balombong | 999999 |
+| 44597 | balon bicara | 999999 |
+| 44598 | balon kata | 999999 |
+| 44599 | balon lampu | 999999 |
+| 44600 | balon layangan | 999999 |
+| 44601 | balon pagu | 999999 |
+| 44602 | balon pandu | 999999 |
+| 44603 | balon pengintai | 999999 |
+| 44604 | balon percobaan | 999999 |
+| 44605 | balon radiosonde | 999999 |
+| 44606 | balon raksasa | 999999 |
+| 44607 | balon sampah | 999999 |
+| 44608 | balon tepuk | 999999 |
+| 44609 | balon terbang | 999999 |
+| 44610 | balon udara | 999999 |
+| 44611 | balonbup | 999999 |
+| 44612 | balong | 999999 |
+| 44613 | balong lumpur | 999999 |
+| 44614 | balong macan | 999999 |
+| 44615 | balong sunu | 999999 |
+| 44616 | balong tikus | 999999 |
+| 44617 | balonga | 999999 |
+| 44618 | balongga | 999999 |
+| 44619 | balonggar | 999999 |
+| 44620 | balonisasi | 999999 |
+| 44621 | balonkada | 999999 |
+| 44622 | balonpres | 999999 |
+| 44623 | balopoki | 999999 |
+| 44624 | baloreni | 999999 |
+| 44625 | balosok | 999999 |
+| 44626 | balot | 999999 |
+| 44627 | balotemen | 999999 |
+| 44628 | balou pasoron | 999999 |
+| 44629 | baloy | 999999 |
+| 44630 | balpres | 999999 |
+| 44631 | balrado | 999999 |
+| 44632 | balraka | 999999 |
+| 44633 | balramban | 999999 |
+| 44634 | balrangan | 999999 |
+| 44635 | balranggait | 999999 |
+| 44636 | balrendek | 999999 |
+| 44637 | balrombo | 999999 |
+| 44638 | balronti | 999999 |
+| 44639 | balru | 999999 |
+| 44640 | balru ara | 999999 |
+| 44641 | balrundak | 999999 |
+| 44642 | balsa | 999999 |
+| 44643 | balsam | 999999 |
+| 44644 | balsam kanada | 999999 |
+| 44645 | balsam kopaiba | 999999 |
+| 44646 | balsam mekah | 999999 |
+| 44647 | balsam oregon | 999999 |
+| 44648 | balsam peru | 999999 |
+| 44649 | balsam tolu | 999999 |
+| 44650 | balsem | 999999 |
+| 44651 | balseros | 999999 |
+| 44652 | balsikan | 999999 |
+| 44653 | balsom | 999999 |
+| 44654 | balti | 999999 |
+| 44655 | baltik | 999999 |
+| 44656 | balu | 999999 |
+| 44657 | balu-balu | 999999 |
+| 44658 | baluakan | 999999 |
+| 44659 | baluara | 999999 |
+| 44660 | baluarti | 999999 |
+| 44661 | baluat | 999999 |
+| 44662 | balubalu nahia | 999999 |
+| 44663 | balubar | 999999 |
+| 44664 | balubu | 999999 |
+| 44665 | balubua | 999999 |
+| 44666 | balubuh | 999999 |
+| 44667 | balubur | 999999 |
+| 44668 | balugu | 999999 |
+| 44669 | balugui | 999999 |
+| 44670 | balugut | 999999 |
+| 44671 | baluh | 999999 |
+| 44672 | baluhak | 999999 |
+| 44673 | baluhan | 999999 |
+| 44674 | baluhur | 999999 |
+| 44675 | balui | 999999 |
+| 44676 | baluian | 999999 |
+| 44677 | baluik | 999999 |
+| 44678 | baluk | 999999 |
+| 44679 | baluka | 999999 |
+| 44680 | balukang | 999999 |
+| 44681 | balukeh | 999999 |
+| 44682 | baluko | 999999 |
+| 44683 | balula | 999999 |
+| 44684 | balulang | 999999 |
+| 44685 | balulin | 999999 |
+| 44686 | balum | 999999 |
+| 44687 | balumba | 999999 |
+| 44688 | balumbar pangabisang | 999999 |
+| 44689 | balumbung | 999999 |
+| 44690 | balumpi | 999999 |
+| 44691 | balun | 999999 |
+| 44692 | balunek | 999999 |
+| 44693 | balung | 999999 |
+| 44694 | balung bolong | 999999 |
+| 44695 | balung cikal | 999999 |
+| 44696 | balung cili | 999999 |
+| 44697 | balung gajah | 999999 |
+| 44698 | balung grana | 999999 |
+| 44699 | balung ketek | 999999 |
+| 44700 | balung kuwuk | 999999 |
+| 44701 | balung murda | 999999 |
+| 44702 | balung tanpa isi | 999999 |
+| 44703 | balung tinumpuk | 999999 |
+| 44704 | balung tunggal | 999999 |
+| 44705 | balungan | 999999 |
+| 44706 | balungan pecok | 999999 |
+| 44707 | balungka | 999999 |
+| 44708 | balunta | 999999 |
+| 44709 | baluo | 999999 |
+| 44710 | balur | 999999 |
+| 44711 | balur badan | 999999 |
+| 44712 | baluse | 999999 |
+| 44713 | balusing | 999999 |
+| 44714 | baluster | 999999 |
+| 44715 | balustrade | 999999 |
+| 44716 | balusu | 999999 |
+| 44717 | balusuh | 999999 |
+| 44718 | balususung | 999999 |
+| 44719 | balut | 999999 |
+| 44720 | balut kuku | 999999 |
+| 44721 | balut-balut | 999999 |
+| 44722 | balut-balut bahasa | 999999 |
+| 44723 | balutak | 999999 |
+| 44724 | baluwarti | 999999 |
+| 44725 | balvikas | 999999 |
+| 44726 | bama | 999999 |
+| 44727 | bama kerti | 999999 |
+| 44728 | bamah | 999999 |
+| 44729 | bamaing | 999999 |
+| 44730 | bamako | 999999 |
+| 44731 | bamalik | 999999 |
+| 44732 | bamang | 999999 |
+| 44733 | bamauk | 999999 |
+| 44734 | bamayang | 999999 |
+| 44735 | bamayo | 999999 |
+| 44736 | bamba | 999999 |
+| 44737 | bambam | 999999 |
+| 44738 | bamban | 999999 |
+| 44739 | bambang kabayan | 999999 |
+| 44740 | bambangan | 999999 |
+| 44741 | bambangan cakil | 999999 |
+| 44742 | bambanye | 999999 |
+| 44743 | bambara | 999999 |
+| 44744 | bambaru | 999999 |
+| 44745 | bambaruk | 999999 |
+| 44746 | bambi | 999999 |
+| 44747 | bambing | 999999 |
+| 44748 | bambino | 999999 |
+| 44749 | bambo | 999999 |
+| 44750 | bambu air | 999999 |
+| 44751 | bambu andong | 999999 |
+| 44752 | bambu apus | 999999 |
+| 44753 | bambu ater | 999999 |
+| 44754 | bambu auk | 999999 |
+| 44755 | bambu batu | 999999 |
+| 44756 | bambu belangke | 999999 |
+| 44757 | bambu betung | 999999 |
+| 44758 | bambu bungkok | 999999 |
+| 44759 | bambu cangkoreh | 999999 |
+| 44760 | bambu cendani | 999999 |
+| 44761 | bambu cina | 999999 |
+| 44762 | bambu dube | 999999 |
+| 44763 | bambu duri | 999999 |
+| 44764 | bambu embong | 999999 |
+| 44765 | bambu gila | 999999 |
+| 44766 | bambu gombong | 999999 |
+| 44767 | bambu hitam | 999999 |
+| 44768 | bambu jalur | 999999 |
+| 44769 | bambu jepang | 999999 |
+| 44770 | bambu kuning | 999999 |
+| 44771 | bambu laminasi | 999999 |
+| 44772 | bambu laut | 999999 |
+| 44773 | bambu lengka | 999999 |
+| 44774 | bambu lengka tali | 999999 |
+| 44775 | bambu mayan | 999999 |
+| 44776 | bambu monopodial | 999999 |
+| 44777 | bambu pagar | 999999 |
+| 44778 | bambu perling | 999999 |
+| 44779 | bambu petuk | 999999 |
+| 44780 | bambu petung | 999999 |
+| 44781 | bambu regen | 999999 |
+| 44782 | bambu runcing | 999999 |
+| 44783 | bambu sembilang | 999999 |
+| 44784 | bambu simpodial | 999999 |
+| 44785 | bambu srek | 999999 |
+| 44786 | bambu talang | 999999 |
+| 44787 | bambu tali | 999999 |
+| 44788 | bambu tamiang | 999999 |
+| 44789 | bambu toi | 999999 |
+| 44790 | bambu tutul | 999999 |
+| 44791 | bambu uncue | 999999 |
+| 44792 | bambu wulung | 999999 |
+| 44793 | bambua | 999999 |
+| 44794 | bambung | 999999 |
+| 44795 | bambungan | 999999 |
+| 44796 | bambuseng | 999999 |
+| 44797 | bameja | 999999 |
+| 44798 | bamer | 999999 |
+| 44799 | bameti | 999999 |
+| 44800 | bamia | 999999 |
+| 44801 | bamikuli | 999999 |
+| 44802 | bamilsuk | 999999 |
+| 44803 | bamilwa | 999999 |
+| 44804 | bamin | 999999 |
+| 44805 | bampas | 999999 |
+| 44806 | bamper | 999999 |
+| 44807 | bampuk | 999999 |
+| 44808 | bamu | 999999 |
+| 44809 | bamudo | 999999 |
+| 44810 | bamus | 999999 |
+| 44811 | ban angin | 999999 |
+| 44812 | ban angkut | 999999 |
+| 44813 | ban basah | 999999 |
+| 44814 | ban berjalan | 999999 |
+| 44815 | ban bias | 999999 |
+| 44816 | ban buta | 999999 |
+| 44817 | ban cacing | 999999 |
+| 44818 | ban cadangan | 999999 |
+| 44819 | ban dalam | 999999 |
+| 44820 | ban gundul | 999999 |
+| 44821 | ban hidup | 999999 |
+| 44822 | ban kapten | 999999 |
+| 44823 | ban kering | 999999 |
+| 44824 | ban luar | 999999 |
+| 44825 | ban mati | 999999 |
+| 44826 | ban pejal | 999999 |
+| 44827 | ban pompa | 999999 |
+| 44828 | ban radial | 999999 |
+| 44829 | ban radial bersabuk | 999999 |
+| 44830 | ban serap | 999999 |
+| 44831 | ban serep | 999999 |
+| 44832 | ban tanpa ban dalam | 999999 |
+| 44833 | ban tervulkanisasi | 999999 |
+| 44834 | ban tubeles | 999999 |
+| 44835 | ban vulkanisir | 999999 |
+| 44836 | ban-pt | 999999 |
+| 44837 | bana-bana | 999999 |
+| 44838 | banagan | 999999 |
+| 44839 | banah | 999999 |
+| 44840 | banai | 999999 |
+| 44841 | banai tamu | 999999 |
+| 44842 | banal | 999999 |
+| 44843 | banalisasi | 999999 |
+| 44844 | banalitas | 999999 |
+| 44845 | banan | 999999 |
+| 44846 | banang | 999999 |
+| 44847 | banang-banang | 999999 |
+| 44848 | banar | 999999 |
+| 44849 | banar babi | 999999 |
+| 44850 | banarawa | 999999 |
+| 44851 | banas | 999999 |
+| 44852 | banasag | 999999 |
+| 44853 | banaspati | 999999 |
+| 44854 | banat | 999999 |
+| 44855 | banatu | 999999 |
+| 44856 | banawa | 999999 |
+| 44857 | banbarang | 999999 |
+| 44858 | bancah | 999999 |
+| 44859 | bancak | 999999 |
+| 44860 | bancakan | 999999 |
+| 44861 | bancakan dulkadiran | 999999 |
+| 44862 | bancan | 999999 |
+| 44863 | bancang | 999999 |
+| 44864 | bancar | 999999 |
+| 44865 | bancau | 999999 |
+| 44866 | bancea | 999999 |
+| 44867 | bancei | 999999 |
+| 44868 | bancet | 999999 |
+| 44869 | bancik | 999999 |
+| 44870 | bancik watu | 999999 |
+| 44871 | bancingah | 999999 |
+| 44872 | bancir | 999999 |
+| 44873 | banco | 999999 |
+| 44874 | bancuh | 999999 |
+| 44875 | bancuhan | 999999 |
+| 44876 | bancul | 999999 |
+| 44877 | bancut | 999999 |
+| 44878 | banda aceh | 999999 |
+| 44879 | banda gina | 999999 |
+| 44880 | banda neira | 999999 |
+| 44881 | banda wili | 999999 |
+| 44882 | banda-banda | 999999 |
+| 44883 | banda-bandu | 999999 |
+| 44884 | bandal | 999999 |
+| 44885 | bandala | 999999 |
+| 44886 | bandan | 999999 |
+| 44887 | bandana | 999999 |
+| 44888 | bandangan | 999999 |
+| 44889 | bandap | 999999 |
+| 44890 | bandar air | 999999 |
+| 44891 | bandar antariksa | 999999 |
+| 44892 | bandar buntut | 999999 |
+| 44893 | bandar judi | 999999 |
+| 44894 | bandar lampung | 999999 |
+| 44895 | bandar narkoba | 999999 |
+| 44896 | bandar rolet | 999999 |
+| 44897 | bandar sampah | 999999 |
+| 44898 | bandar seri begawan | 999999 |
+| 44899 | bandar terbuka dagangan murah, badan sudah tua | 999999 |
+| 44900 | bandar ternak | 999999 |
+| 44901 | bandar udara | 999999 |
+| 44902 | bandar udara domestik | 999999 |
+| 44903 | bandar udara internasional | 999999 |
+| 44904 | bandar udara khusus | 999999 |
+| 44905 | bandar udara umum | 999999 |
+| 44906 | bandara alternatif | 999999 |
+| 44907 | bandara internasional | 999999 |
+| 44908 | bandara komersial | 999999 |
+| 44909 | bandara luar negeri | 999999 |
+| 44910 | bandara pengumpan | 999999 |
+| 44911 | bandara pengumpul | 999999 |
+| 44912 | bandara tawang | 999999 |
+| 44913 | bandaran | 999999 |
+| 44914 | bandariksa | 999999 |
+| 44915 | bandarmologi | 999999 |
+| 44916 | bandarsah | 999999 |
+| 44917 | bandasi | 999999 |
+| 44918 | bandasrayan | 999999 |
+| 44919 | bandayo | 999999 |
+| 44920 | bandea | 999999 |
+| 44921 | bandek | 999999 |
+| 44922 | bandekut | 999999 |
+| 44923 | bandela | 999999 |
+| 44924 | bandeng asap | 999999 |
+| 44925 | bandeng cecurut | 999999 |
+| 44926 | bandeng gepuk | 999999 |
+| 44927 | bandeng kawak | 999999 |
+| 44928 | bandeng kropok | 999999 |
+| 44929 | bandeng presto | 999999 |
+| 44930 | bandera arajang | 999999 |
+| 44931 | bandera karong | 999999 |
+| 44932 | bandering | 999999 |
+| 44933 | bandes | 999999 |
+| 44934 | bandesa | 999999 |
+| 44935 | bandha | 999999 |
+| 44936 | bandha bandhu | 999999 |
+| 44937 | bandi | 999999 |
+| 44938 | bandigung | 999999 |
+| 44939 | bandih | 999999 |
+| 44940 | bandingan | 999999 |
+| 44941 | bandir | 999999 |
+| 44942 | bandit gobi | 999999 |
+| 44943 | bandit jalanan | 999999 |
+| 44944 | banditisme | 999999 |
+| 44945 | bandol | 999999 |
+| 44946 | bandola | 999999 |
+| 44947 | bandon | 999999 |
+| 44948 | bandong | 999999 |
+| 44949 | bandongan | 999999 |
+| 44950 | bandos | 999999 |
+| 44951 | bandot | 999999 |
+| 44952 | bandot tua makan lalap (daun) muda | 999999 |
+| 44953 | bandot tua makan lalap muda | 999999 |
+| 44954 | bandotan | 999999 |
+| 44955 | bandrang | 999999 |
+| 44956 | bandrangan | 999999 |
+| 44957 | bandrek | 999999 |
+| 44958 | bandrekan | 999999 |
+| 44959 | bandring | 999999 |
+| 44960 | bandrol | 999999 |
+| 44961 | bandros | 999999 |
+| 44962 | bandu | 999999 |
+| 44963 | bandul | 999999 |
+| 44964 | bandul fisis | 999999 |
+| 44965 | bandul foucault | 999999 |
+| 44966 | bandul matematis | 999999 |
+| 44967 | bandulan | 999999 |
+| 44968 | bandun | 999999 |
+| 44969 | bandung barat | 999999 |
+| 44970 | bandung bondowoso | 999999 |
+| 44971 | bandung lautan api | 999999 |
+| 44972 | bandungan | 999999 |
+| 44973 | bandusa | 999999 |
+| 44974 | bandut | 999999 |
+| 44975 | bandut meriam | 999999 |
+| 44976 | bane | 999999 |
+| 44977 | baneh | 999999 |
+| 44978 | baner | 999999 |
+| 44979 | banera | 999999 |
+| 44980 | bang mego | 999999 |
+| 44981 | bang selebu | 999999 |
+| 44982 | banga | 999999 |
+| 44983 | bangai | 999999 |
+| 44984 | bangal | 999999 |
+| 44985 | bangalo | 999999 |
+| 44986 | bangan | 999999 |
+| 44987 | bangang | 999999 |
+| 44988 | bangar | 999999 |
+| 44989 | bangaran | 999999 |
+| 44990 | bangas | 999999 |
+| 44991 | bangas merah | 999999 |
+| 44992 | bangas putih | 999999 |
+| 44993 | bangaso | 999999 |
+| 44994 | bangat | 999999 |
+| 44995 | bangatowah | 999999 |
+| 44996 | bangau kambing | 999999 |
+| 44997 | bangau kerbau | 999999 |
+| 44998 | bangau laut | 999999 |
+| 44999 | bangau putih | 999999 |
+| 45000 | bangau tontong | 999999 |
+| 45001 | bangbang | 999999 |
+| 45002 | bangbangan | 999999 |
+| 45003 | bangbara | 999999 |
+| 45004 | bangbarung | 999999 |
+| 45005 | bangbung | 999999 |
+| 45006 | bangdes | 999999 |
+| 45007 | bangdik | 999999 |
+| 45008 | bange | 999999 |
+| 45009 | bangeh | 999999 |
+| 45010 | bangek | 999999 |
+| 45011 | bangel | 999999 |
+| 45012 | bangen | 999999 |
+| 45013 | banggai kepulauan | 999999 |
+| 45014 | banggai laut | 999999 |
+| 45015 | banggakoro | 999999 |
+| 45016 | banggal | 999999 |
+| 45017 | banggan | 999999 |
+| 45018 | banggaro | 999999 |
+| 45019 | bangge | 999999 |
+| 45020 | banggel | 999999 |
+| 45021 | banggen | 999999 |
+| 45022 | banggi | 999999 |
+| 45023 | banggoha | 999999 |
+| 45024 | banggua | 999999 |
+| 45025 | banggula | 999999 |
+| 45026 | banggung | 999999 |
+| 45027 | bangguras | 999999 |
+| 45028 | bangi | 999999 |
+| 45029 | bangio | 999999 |
+| 45030 | bangir | 999999 |
+| 45031 | bangit | 999999 |
+| 45032 | bangjo | 999999 |
+| 45033 | bangka barat | 999999 |
+| 45034 | bangka bule bule | 999999 |
+| 45035 | bangka selatan | 999999 |
+| 45036 | bangkah | 999999 |
+| 45037 | bangkai hidup | 999999 |
+| 45038 | bangkai kapal | 999999 |
+| 45039 | bangkal | 999999 |
+| 45040 | bangkala | 999999 |
+| 45041 | bangkalang | 999999 |
+| 45042 | bangkalele | 999999 |
+| 45043 | bangkanang | 999999 |
+| 45044 | bangkang | 999999 |
+| 45045 | bangkani | 999999 |
+| 45046 | bangkar | 999999 |
+| 45047 | bangkarak | 999999 |
+| 45048 | bangkarak takjombe | 999999 |
+| 45049 | bangkaran | 999999 |
+| 45050 | bangkari | 999999 |
+| 45051 | bangkas | 999999 |
+| 45052 | bangkasa | 999999 |
+| 45053 | bangkasan | 999999 |
+| 45054 | bangkat | 999999 |
+| 45055 | bangkau | 999999 |
+| 45056 | bangkawang | 999999 |
+| 45057 | bangke | 999999 |
+| 45058 | bangkeh | 999999 |
+| 45059 | bangkek langa | 999999 |
+| 45060 | bangkekane nawon kemit | 999999 |
+| 45061 | bangkel | 999999 |
+| 45062 | bangkela | 999999 |
+| 45063 | bangkelan | 999999 |
+| 45064 | bangkelung | 999999 |
+| 45065 | bangkeng | 999999 |
+| 45066 | bangker | 999999 |
+| 45067 | bangket | 999999 |
+| 45068 | bangkieung | 999999 |
+| 45069 | bangkilan | 999999 |
+| 45070 | bangking | 999999 |
+| 45071 | bangkir | 999999 |
+| 45072 | bangkirai | 999999 |
+| 45073 | bangkis | 999999 |
+| 45074 | bangkit hatinya | 999999 |
+| 45075 | bangkitan | 999999 |
+| 45076 | bangkitan perjalanan | 999999 |
+| 45077 | bangkiwa | 999999 |
+| 45078 | bangko | 999999 |
+| 45079 | bangkoi | 999999 |
+| 45080 | bangkol | 999999 |
+| 45081 | bangkolan | 999999 |
+| 45082 | bangkolung | 999999 |
+| 45083 | bangkong | 999999 |
+| 45084 | bangkorengon | 999999 |
+| 45085 | bangkoro | 999999 |
+| 45086 | bangkot | 999999 |
+| 45087 | bangkotan | 999999 |
+| 45088 | bangkrak | 999999 |
+| 45089 | bangkraus | 999999 |
+| 45090 | bangku cadangan | 999999 |
+| 45091 | bangku kaki | 999999 |
+| 45092 | bangku koper | 999999 |
+| 45093 | bangku optis | 999999 |
+| 45094 | bangkuang | 999999 |
+| 45095 | bangkuat | 999999 |
+| 45096 | bangkui | 999999 |
+| 45097 | bangkul | 999999 |
+| 45098 | bangkulas | 999999 |
+| 45099 | bangkuleli | 999999 |
+| 45100 | bangkuna | 999999 |
+| 45101 | bangkunang | 999999 |
+| 45102 | bangkung | 999999 |
+| 45103 | bangkur | 999999 |
+| 45104 | bangkut | 999999 |
+| 45105 | banglas | 999999 |
+| 45106 | bangle | 999999 |
+| 45107 | bangle hantu | 999999 |
+| 45108 | bangliau | 999999 |
+| 45109 | banglo | 999999 |
+| 45110 | banglos | 999999 |
+| 45111 | bangmil | 999999 |
+| 45112 | bango | 999999 |
+| 45113 | bango hamu | 999999 |
+| 45114 | bango tolak | 999999 |
+| 45115 | bangon | 999999 |
+| 45116 | bangona | 999999 |
+| 45117 | bangops | 999999 |
+| 45118 | bangopstik | 999999 |
+| 45119 | bangor | 999999 |
+| 45120 | bangpak | 999999 |
+| 45121 | bangpers | 999999 |
+| 45122 | bangsa barat | 999999 |
+| 45123 | bangsa berwarna | 999999 |
+| 45124 | bangsa kulit putih | 999999 |
+| 45125 | bangsa murni | 999999 |
+| 45126 | bangsa taneh | 999999 |
+| 45127 | bangsai | 999999 |
+| 45128 | bangsain | 999999 |
+| 45129 | bangsal andrawina | 999999 |
+| 45130 | bangsal kasatriyan | 999999 |
+| 45131 | bangsal keben | 999999 |
+| 45132 | bangsal kencana | 999999 |
+| 45133 | bangsal keputren | 999999 |
+| 45134 | bangsal kotak | 999999 |
+| 45135 | bangsal mandalasana | 999999 |
+| 45136 | bangsal manguntur tangkil | 999999 |
+| 45137 | bangsal manis | 999999 |
+| 45138 | bangsal marcukunda | 999999 |
+| 45139 | bangsal mesin | 999999 |
+| 45140 | bangsal pacekotan | 999999 |
+| 45141 | bangsal pacikeran | 999999 |
+| 45142 | bangsal pagelaran | 999999 |
+| 45143 | bangsal pancaniti | 999999 |
+| 45144 | bangsal pangrawit | 999999 |
+| 45145 | bangsal pemeraman | 999999 |
+| 45146 | bangsal piket | 999999 |
+| 45147 | bangsal pradangga | 999999 |
+| 45148 | bangsal semarakata | 999999 |
+| 45149 | bangsal ternak | 999999 |
+| 45150 | bangsal trajumas | 999999 |
+| 45151 | bangsal wisamarta | 999999 |
+| 45152 | bangsal witana | 999999 |
+| 45153 | bangsalan | 999999 |
+| 45154 | bangsawan dalam | 999999 |
+| 45155 | bangsawan sosial | 999999 |
+| 45156 | bangsawati | 999999 |
+| 45157 | bangsi | 999999 |
+| 45158 | bangsilog | 999999 |
+| 45159 | bangsing | 999999 |
+| 45160 | bangsong | 999999 |
+| 45161 | bangsung | 999999 |
+| 45162 | bangtik | 999999 |
+| 45163 | bangui | 999999 |
+| 45164 | bangule | 999999 |
+| 45165 | bangum | 999999 |
+| 45166 | bangun datar | 999999 |
+| 45167 | bangun geometrik | 999999 |
+| 45168 | bangun guna serah | 999999 |
+| 45169 | bangun identik | 999999 |
+| 45170 | bangun jahat | 999999 |
+| 45171 | bangun kongruen | 999999 |
+| 45172 | bangun ruang | 999999 |
+| 45173 | bangun serah guna | 999999 |
+| 45174 | bangun serupa | 999999 |
+| 45175 | bangun tulak | 999999 |
+| 45176 | bangun-bangun | 999999 |
+| 45177 | bangunan air | 999999 |
+| 45178 | bangunan bersejarah | 999999 |
+| 45179 | bangunan bioklimatik | 999999 |
+| 45180 | bangunan cerdas | 999999 |
+| 45181 | bangunan darurat | 999999 |
+| 45182 | bangunan fisik | 999999 |
+| 45183 | bangunan gedung cagar budaya | 999999 |
+| 45184 | bangunan gedung hijau | 999999 |
+| 45185 | bangunan gedung negara | 999999 |
+| 45186 | bangunan hikmat | 999999 |
+| 45187 | bangunan industri | 999999 |
+| 45188 | bangunan jangkung | 999999 |
+| 45189 | bangunan khusus | 999999 |
+| 45190 | bangunan komersial | 999999 |
+| 45191 | bangunan liar | 999999 |
+| 45192 | bangunan listrik | 999999 |
+| 45193 | bangunan megalitik | 999999 |
+| 45194 | bangunan pelimpah | 999999 |
+| 45195 | bangunan pembilas | 999999 |
+| 45196 | bangunan pengelak | 999999 |
+| 45197 | bangunan permanen | 999999 |
+| 45198 | bangunan rendah | 999999 |
+| 45199 | bangunan sadap | 999999 |
+| 45200 | bangunan sedang | 999999 |
+| 45201 | bangunan sederhana | 999999 |
+| 45202 | bangunan sementara | 999999 |
+| 45203 | bangunan semipermanen | 999999 |
+| 45204 | bangunan sensus | 999999 |
+| 45205 | bangunan sensus bukan tempat tinggal | 999999 |
+| 45206 | bangunan sensus campuran | 999999 |
+| 45207 | bangunan sensus tempat tinggal | 999999 |
+| 45208 | bangunan sensus tempat tinggal kosong | 999999 |
+| 45209 | bangunan sipil | 999999 |
+| 45210 | bangunan suci | 999999 |
+| 45211 | bangunan sungai | 999999 |
+| 45212 | bangunan tidak sederhana | 999999 |
+| 45213 | bangunan tinggi | 999999 |
+| 45214 | bangunan tua | 999999 |
+| 45215 | bangungturu | 999999 |
+| 45216 | bangunkarta | 999999 |
+| 45217 | bangup | 999999 |
+| 45218 | bangus | 999999 |
+| 45219 | bangusan | 999999 |
+| 45220 | bangwil | 999999 |
+| 45221 | bani adam | 999999 |
+| 45222 | bani alawi | 999999 |
+| 45223 | banian | 999999 |
+| 45224 | baniang | 999999 |
+| 45225 | banien | 999999 |
+| 45226 | banik | 999999 |
+| 45227 | baning | 999999 |
+| 45228 | baning cokelat | 999999 |
+| 45229 | baning sulawesi | 999999 |
+| 45230 | banio | 999999 |
+| 45231 | banir | 999999 |
+| 45232 | banit | 999999 |
+| 45233 | baniu | 999999 |
+| 45234 | banius | 999999 |
+| 45235 | banjai | 999999 |
+| 45236 | banjang | 999999 |
+| 45237 | banjar harian | 999999 |
+| 45238 | banjar hulu | 999999 |
+| 45239 | banjar huma | 999999 |
+| 45240 | banjar kemuning | 999999 |
+| 45241 | banjar kuala | 999999 |
+| 45242 | banjar tangki | 999999 |
+| 45243 | banjaran | 999999 |
+| 45244 | banjarani | 999999 |
+| 45245 | banjari | 999999 |
+| 45246 | banjarmaskuala | 999999 |
+| 45247 | banjet | 999999 |
+| 45248 | banji | 999999 |
+| 45249 | banjir air mata | 999999 |
+| 45250 | banjir bandang | 999999 |
+| 45251 | banjir bulanan | 999999 |
+| 45252 | banjir darah | 999999 |
+| 45253 | banjir gol | 999999 |
+| 45254 | banjir hadiah | 999999 |
+| 45255 | banjir hujatan | 999999 |
+| 45256 | banjir informasi | 999999 |
+| 45257 | banjir kap | 999999 |
+| 45258 | banjir kartu | 999999 |
+| 45259 | banjir kiriman | 999999 |
+| 45260 | banjir kritikan | 999999 |
+| 45261 | banjir lahar | 999999 |
+| 45262 | banjir limpasan | 999999 |
+| 45263 | banjir lokal | 999999 |
+| 45264 | banjir maksimum | 999999 |
+| 45265 | banjir orderan | 999999 |
+| 45266 | banjir pujian | 999999 |
+| 45267 | banjir rob | 999999 |
+| 45268 | banjir sungai | 999999 |
+| 45269 | banjir tahunan | 999999 |
+| 45270 | banjir tahunan minimum | 999999 |
+| 45271 | banjir uang | 999999 |
+| 45272 | banjit | 999999 |
+| 45273 | banjo | 999999 |
+| 45274 | banjolele | 999999 |
+| 45275 | banjul | 999999 |
+| 45276 | banjur | 999999 |
+| 45277 | bank agen | 999999 |
+| 45278 | bank asosiatif | 999999 |
+| 45279 | bank beku operasi | 999999 |
+| 45280 | bank berantai | 999999 |
+| 45281 | bank bermasalah | 999999 |
+| 45282 | bank bukan bank | 999999 |
+| 45283 | bank campuran | 999999 |
+| 45284 | bank dalam | 999999 |
+| 45285 | bank dalam likuidasi | 999999 |
+| 45286 | bank darah | 999999 |
+| 45287 | bank data | 999999 |
+| 45288 | bank daya | 999999 |
+| 45289 | bank desa | 999999 |
+| 45290 | bank devisa | 999999 |
+| 45291 | bank digital | 999999 |
+| 45292 | bank dunia | 999999 |
+| 45293 | bank ekspor impor | 999999 |
+| 45294 | bank elektronik | 999999 |
+| 45295 | bank gagal | 999999 |
+| 45296 | bank garansi | 999999 |
+| 45297 | bank gelap | 999999 |
+| 45298 | bank gen | 999999 |
+| 45299 | bank independen | 999999 |
+| 45300 | bank indonesia | 999999 |
+| 45301 | bank industri | 999999 |
+| 45302 | bank internasional untuk pemulihan dan pembangunan | 999999 |
+| 45303 | bank investasi | 999999 |
+| 45304 | bank keliling | 999999 |
+| 45305 | bank kendara lalu | 999999 |
+| 45306 | bank komersial | 999999 |
+| 45307 | bank komunitas | 999999 |
+| 45308 | bank konsentrasi | 999999 |
+| 45309 | bank konsorsium | 999999 |
+| 45310 | bank konvensional | 999999 |
+| 45311 | bank koperasi | 999999 |
+| 45312 | bank koresponden | 999999 |
+| 45313 | bank kustodian | 999999 |
+| 45314 | bank kustodian global | 999999 |
+| 45315 | bank lokal | 999999 |
+| 45316 | bank mata | 999999 |
+| 45317 | bank memori | 999999 |
+| 45318 | bank multijasa | 999999 |
+| 45319 | bank pasar | 999999 |
+| 45320 | bank pegawai | 999999 |
+| 45321 | bank pelaksana | 999999 |
+| 45322 | bank pembangunan | 999999 |
+| 45323 | bank pembangunan daerah | 999999 |
+| 45324 | bank pembayar cek | 999999 |
+| 45325 | bank pembayar surat kredit berdokumen | 999999 |
+| 45326 | bank pembuka surat kredit berdokumen | 999999 |
+| 45327 | bank pemerintah | 999999 |
+| 45328 | bank pemrakarsa | 999999 |
+| 45329 | bank penagih | 999999 |
+| 45330 | bank penegosiasi | 999999 |
+| 45331 | bank penerbit | 999999 |
+| 45332 | bank penerbit alat bayar | 999999 |
+| 45333 | bank penerima transaksi | 999999 |
+| 45334 | bank penerus surat kredit berdokumen | 999999 |
+| 45335 | bank pengonfirmasi | 999999 |
+| 45336 | bank penyalur | 999999 |
+| 45337 | bank perantara | 999999 |
+| 45338 | bank perdagangan | 999999 |
+| 45339 | bank perekonomian rakyat | 999999 |
+| 45340 | bank persepsi | 999999 |
+| 45341 | bank pilihan | 999999 |
+| 45342 | bank plecit | 999999 |
+| 45343 | bank primer | 999999 |
+| 45344 | bank responden | 999999 |
+| 45345 | bank retail | 999999 |
+| 45346 | bank sampah | 999999 |
+| 45347 | bank sekunder | 999999 |
+| 45348 | bank sentral | 999999 |
+| 45349 | bank sirkulasi | 999999 |
+| 45350 | bank sistemik | 999999 |
+| 45351 | bank soal | 999999 |
+| 45352 | bank sperma | 999999 |
+| 45353 | bank swasta | 999999 |
+| 45354 | bank swasta asing | 999999 |
+| 45355 | bank swasta nasional | 999999 |
+| 45356 | bank syariah | 999999 |
+| 45357 | bank tabungan | 999999 |
+| 45358 | bank tabungan bersama | 999999 |
+| 45359 | bank tanah | 999999 |
+| 45360 | bank terambil alih | 999999 |
+| 45361 | bank umum | 999999 |
+| 45362 | bankai | 999999 |
+| 45363 | bankes | 999999 |
+| 45364 | banket | 999999 |
+| 45365 | bankeu | 999999 |
+| 45366 | bankom | 999999 |
+| 45367 | banksia | 999999 |
+| 45368 | bankum | 999999 |
+| 45369 | banlog | 999999 |
+| 45370 | banlol | 999999 |
+| 45371 | banmal | 999999 |
+| 45372 | banmin | 999999 |
+| 45373 | banminkes | 999999 |
+| 45374 | banofi | 999999 |
+| 45375 | banoi | 999999 |
+| 45376 | banon | 999999 |
+| 45377 | banoru | 999999 |
+| 45378 | banpem | 999999 |
+| 45379 | banpol | 999999 |
+| 45380 | banpom | 999999 |
+| 45381 | banpres | 999999 |
+| 45382 | banprov | 999999 |
+| 45383 | banpt | 999999 |
+| 45384 | banpur | 999999 |
+| 45385 | banrol | 999999 |
+| 45386 | bansa | 999999 |
+| 45387 | bansai | 999999 |
+| 45388 | bansarkas | 999999 |
+| 45389 | bansat | 999999 |
+| 45390 | bansat tak tahu disukarnya | 999999 |
+| 45391 | bansekower | 999999 |
+| 45392 | bansi | 999999 |
+| 45393 | bansos sembako | 999999 |
+| 45394 | bansus | 999999 |
+| 45395 | banta | 999999 |
+| 45396 | bantae | 999999 |
+| 45397 | bantah-bantah | 999999 |
+| 45398 | bantah-membantah | 999999 |
+| 45399 | bantahang | 999999 |
+| 45400 | bantaian | 999999 |
+| 45401 | bantak | 999999 |
+| 45402 | bantak surik | 999999 |
+| 45403 | bantal bahu | 999999 |
+| 45404 | bantal cinta | 999999 |
+| 45405 | bantal duduk | 999999 |
+| 45406 | bantal gadang | 999999 |
+| 45407 | bantal geduh | 999999 |
+| 45408 | bantal golek | 999999 |
+| 45409 | bantal guling | 999999 |
+| 45410 | bantal hamil | 999999 |
+| 45411 | bantal hias | 999999 |
+| 45412 | bantal ilad | 999999 |
+| 45413 | bantal jarum | 999999 |
+| 45414 | bantal kampuh | 999999 |
+| 45415 | bantal kopek | 999999 |
+| 45416 | bantal kursi | 999999 |
+| 45417 | bantal leher | 999999 |
+| 45418 | bantal menyusui | 999999 |
+| 45419 | bantal mesin | 999999 |
+| 45420 | bantal ortopedi | 999999 |
+| 45421 | bantal peang | 999999 |
+| 45422 | bantal peluk | 999999 |
+| 45423 | bantal seraga | 999999 |
+| 45424 | bantal sofa | 999999 |
+| 45425 | bantal suari | 999999 |
+| 45426 | bantal udara | 999999 |
+| 45427 | bantal-bantal | 999999 |
+| 45428 | bantalan bahu | 999999 |
+| 45429 | bantalan elektronis | 999999 |
+| 45430 | bantalan jarum | 999999 |
+| 45431 | bantalan kuku | 999999 |
+| 45432 | bantalan lesung | 999999 |
+| 45433 | bantalan luncur | 999999 |
+| 45434 | bantalan payudara | 999999 |
+| 45435 | bantalan rel | 999999 |
+| 45436 | bantalan tulang | 999999 |
+| 45437 | bantali | 999999 |
+| 45438 | bantalong | 999999 |
+| 45439 | bantam | 999999 |
+| 45440 | bantan | 999999 |
+| 45441 | bantanan | 999999 |
+| 45442 | bantang | 999999 |
+| 45443 | bantar | 999999 |
+| 45444 | bantara | 999999 |
+| 45445 | bantaran sungai | 999999 |
+| 45446 | bantas | 999999 |
+| 45447 | bantat | 999999 |
+| 45448 | bantau | 999999 |
+| 45449 | bantaya | 999999 |
+| 45450 | bantayangi | 999999 |
+| 45451 | bantayo | 999999 |
+| 45452 | bante | 999999 |
+| 45453 | bantea | 999999 |
+| 45454 | banteh | 999999 |
+| 45455 | bantei | 999999 |
+| 45456 | bantek | 999999 |
+| 45457 | bantel | 999999 |
+| 45458 | bantem | 999999 |
+| 45459 | bantenan | 999999 |
+| 45460 | banteng gambul | 999999 |
+| 45461 | bantengan | 999999 |
+| 45462 | banter | 999999 |
+| 45463 | banteras | 999999 |
+| 45464 | bantet | 999999 |
+| 45465 | banti | 999999 |
+| 45466 | bantib | 999999 |
+| 45467 | bantik | 999999 |
+| 45468 | bantil | 999999 |
+| 45469 | bantilang | 999999 |
+| 45470 | banting harga | 999999 |
+| 45471 | banting setir | 999999 |
+| 45472 | banting-bantingan | 999999 |
+| 45473 | bantingah | 999999 |
+| 45474 | bantingan | 999999 |
+| 45475 | banto | 999999 |
+| 45476 | bantongan | 999999 |
+| 45477 | bantot | 999999 |
+| 45478 | bantu-membantu | 999999 |
+| 45479 | bantuan darurat bencana | 999999 |
+| 45480 | bantuan ekonomi | 999999 |
+| 45481 | bantuan hukum | 999999 |
+| 45482 | bantuan humaniter | 999999 |
+| 45483 | bantuan kedinasan | 999999 |
+| 45484 | bantuan kemanusiaan | 999999 |
+| 45485 | bantuan komplementer | 999999 |
+| 45486 | bantuan luar negeri | 999999 |
+| 45487 | bantuan lunak | 999999 |
+| 45488 | bantuan militer | 999999 |
+| 45489 | bantuan modal | 999999 |
+| 45490 | bantuan pangan | 999999 |
+| 45491 | bantuan pengetahuan | 999999 |
+| 45492 | bantuan personal | 999999 |
+| 45493 | bantuan proyek | 999999 |
+| 45494 | bantuan sosial | 999999 |
+| 45495 | bantuan teknik | 999999 |
+| 45496 | bantuan teknis | 999999 |
+| 45497 | bantuan udara | 999999 |
+| 45498 | bantuha | 999999 |
+| 45499 | bantula | 999999 |
+| 45500 | bantun | 999999 |
+| 45501 | bantut | 999999 |
+| 45502 | banu | 999999 |
+| 45503 | banua layuk | 999999 |
+| 45504 | banua oge | 999999 |
+| 45505 | banuapi | 999999 |
+| 45506 | banudtis | 999999 |
+| 45507 | banus | 999999 |
+| 45508 | banut | 999999 |
+| 45509 | banyabak | 999999 |
+| 45510 | banyai | 999999 |
+| 45511 | banyak akal | 999999 |
+| 45512 | banyak anak, banyak rezeki | 999999 |
+| 45513 | banyak bacot | 999999 |
+| 45514 | banyak habis, sedikit sedang | 999999 |
+| 45515 | banyak jalan menuju roma | 999999 |
+| 45516 | banyak kali | 999999 |
+| 45517 | banyak makan (asam) garam | 999999 |
+| 45518 | banyak makan garam | 999999 |
+| 45519 | banyak menelan garam hidup | 999999 |
+| 45520 | banyak mulut | 999999 |
+| 45521 | banyak orang, banyak ragamnya | 999999 |
+| 45522 | banyak sedikitnya | 999999 |
+| 45523 | banyak tangan | 999999 |
+| 45524 | banyak-banyak | 999999 |
+| 45525 | banyakan | 999999 |
+| 45526 | banyala | 999999 |
+| 45527 | banyan | 999999 |
+| 45528 | banyara | 999999 |
+| 45529 | banyat | 999999 |
+| 45530 | banyeh | 999999 |
+| 45531 | banyo | 999999 |
+| 45532 | banyois | 999999 |
+| 45533 | banyol | 999999 |
+| 45534 | banyolan | 999999 |
+| 45535 | banyolele | 999999 |
+| 45536 | banyu dinaring | 999999 |
+| 45537 | banyu gege | 999999 |
+| 45538 | banyu mas | 999999 |
+| 45539 | banyu pinarang | 999999 |
+| 45540 | banyu pinerang | 999999 |
+| 45541 | banyu tetes | 999999 |
+| 45542 | banyu wantu | 999999 |
+| 45543 | banyu wara | 999999 |
+| 45544 | banyuk | 999999 |
+| 45545 | banyuke | 999999 |
+| 45546 | banyun | 999999 |
+| 45547 | banyup | 999999 |
+| 45548 | banyupinaruh | 999999 |
+| 45549 | banyuwara | 999999 |
+| 45550 | banzai | 999999 |
+| 45551 | banzi | 999999 |
+| 45552 | baobab | 999999 |
+| 45553 | baogan | 999999 |
+| 45554 | baoh | 999999 |
+| 45555 | baok | 999999 |
+| 45556 | baolah | 999999 |
+| 45557 | baong | 999999 |
+| 45558 | baora | 999999 |
+| 45559 | baos | 999999 |
+| 45560 | baozi | 999999 |
+| 45561 | bapa kesolah anak molah | 999999 |
+| 45562 | bapa raja | 999999 |
+| 45563 | bapa sarani | 999999 |
+| 45564 | bapa suci | 999999 |
+| 45565 | bapad | 999999 |
+| 45566 | bapaduo | 999999 |
+| 45567 | bapak adik | 999999 |
+| 45568 | bapak angkasa | 999999 |
+| 45569 | bapak angkasa, ibu pertiwi | 999999 |
+| 45570 | bapak angkat | 999999 |
+| 45571 | bapak asuh | 999999 |
+| 45572 | bapak ayam | 999999 |
+| 45573 | bapak badari | 999999 |
+| 45574 | bapak bangsa | 999999 |
+| 45575 | bapak baptis | 999999 |
+| 45576 | bapak besar | 999999 |
+| 45577 | bapak biologis | 999999 |
+| 45578 | bapak bungsu | 999999 |
+| 45579 | bapak burik anak rintik | 999999 |
+| 45580 | bapak kandung | 999999 |
+| 45581 | bapak kecil | 999999 |
+| 45582 | bapak koperasi | 999999 |
+| 45583 | bapak muda | 999999 |
+| 45584 | bapak natal | 999999 |
+| 45585 | bapak negara | 999999 |
+| 45586 | bapak pembangunan | 999999 |
+| 45587 | bapak pendiri | 999999 |
+| 45588 | bapak persada | 999999 |
+| 45589 | bapak rumah tangga | 999999 |
+| 45590 | bapak ruting | 999999 |
+| 45591 | bapak suting | 999999 |
+| 45592 | bapak tiri | 999999 |
+| 45593 | bapak tua | 999999 |
+| 45594 | bapak-bapak | 999999 |
+| 45595 | bapakisme | 999999 |
+| 45596 | bapalakat | 999999 |
+| 45597 | bapalan | 999999 |
+| 45598 | bapalas bidan | 999999 |
+| 45599 | bapampas | 999999 |
+| 45600 | bapan | 999999 |
+| 45601 | bapanas | 999999 |
+| 45602 | bapanda | 999999 |
+| 45603 | bapanduk | 999999 |
+| 45604 | bapandung | 999999 |
+| 45605 | bapaneh | 999999 |
+| 45606 | bapang | 999999 |
+| 45607 | bapangan | 999999 |
+| 45608 | bapani | 999999 |
+| 45609 | bapantul | 999999 |
+| 45610 | bapao | 999999 |
+| 45611 | bapas | 999999 |
+| 45612 | bapaslon | 999999 |
+| 45613 | bapatah | 999999 |
+| 45614 | bapatolang | 999999 |
+| 45615 | bapatong | 999999 |
+| 45616 | bapedal | 999999 |
+| 45617 | bapedalda | 999999 |
+| 45618 | bapekan | 999999 |
+| 45619 | bapemperda | 999999 |
+| 45620 | bapenda | 999999 |
+| 45621 | bapendalobar | 999999 |
+| 45622 | bapepam | 999999 |
+| 45623 | bapepam lk | 999999 |
+| 45624 | baperan | 999999 |
+| 45625 | baperjakat | 999999 |
+| 45626 | bapet | 999999 |
+| 45627 | bapeten | 999999 |
+| 45628 | bapidara | 999999 |
+| 45629 | bapil | 999999 |
+| 45630 | bapilin | 999999 |
+| 45631 | bapindo | 999999 |
+| 45632 | bapinte | 999999 |
+| 45633 | bapiring | 999999 |
+| 45634 | baplang | 999999 |
+| 45635 | bapok | 999999 |
+| 45636 | bapokting | 999999 |
+| 45637 | bapomi | 999999 |
+| 45638 | bapopsi | 999999 |
+| 45639 | bapor korpri | 999999 |
+| 45640 | bapparda | 999999 |
+| 45641 | bapparnas | 999999 |
+| 45642 | bappebti | 999999 |
+| 45643 | bappelitbang | 999999 |
+| 45644 | bapra | 999999 |
+| 45645 | baprong | 999999 |
+| 45646 | baptis air | 999999 |
+| 45647 | baptis percik | 999999 |
+| 45648 | baptis rindu | 999999 |
+| 45649 | baptis tuang | 999999 |
+| 45650 | baptisterium | 999999 |
+| 45651 | bapuar | 999999 |
+| 45652 | bapuk | 999999 |
+| 45653 | bapukung | 999999 |
+| 45654 | bapulimbo | 999999 |
+| 45655 | bapumung | 999999 |
+| 45656 | baput | 999999 |
+| 45657 | baputan | 999999 |
+| 45658 | baqa | 999999 |
+| 45659 | baqi | 999999 |
+| 45660 | bar basah | 999999 |
+| 45661 | bar kering | 999999 |
+| 45662 | bar tunai | 999999 |
+| 45663 | bara api | 999999 |
+| 45664 | baraa | 999999 |
+| 45665 | baraat | 999999 |
+| 45666 | barabadan | 999999 |
+| 45667 | barabai | 999999 |
+| 45668 | barabak | 999999 |
+| 45669 | barabatu | 999999 |
+| 45670 | barabea | 999999 |
+| 45671 | baraci | 999999 |
+| 45672 | baracung | 999999 |
+| 45673 | barada | 999999 |
+| 45674 | baradang | 999999 |
+| 45675 | baradari | 999999 |
+| 45676 | barade | 999999 |
+| 45677 | baradu | 999999 |
+| 45678 | baragajul | 999999 |
+| 45679 | baragas | 999999 |
+| 45680 | baragiah gadang ka awak | 999999 |
+| 45681 | barago | 999999 |
+| 45682 | barah | 999999 |
+| 45683 | barah batu | 999999 |
+| 45684 | barah bir | 999999 |
+| 45685 | barah cicak | 999999 |
+| 45686 | barah sisip | 999999 |
+| 45687 | barahan | 999999 |
+| 45688 | barahen | 999999 |
+| 45689 | barai | 999999 |
+| 45690 | barak bigik | 999999 |
+| 45691 | barak sewaan | 999999 |
+| 45692 | barakai | 999999 |
+| 45693 | barakak | 999999 |
+| 45694 | barakallah | 999999 |
+| 45695 | barakan | 999999 |
+| 45696 | barakapu | 999999 |
+| 45697 | barakat | 999999 |
+| 45698 | baraku | 999999 |
+| 45699 | barakuda | 999999 |
+| 45700 | baral | 999999 |
+| 45701 | baralek | 999999 |
+| 45702 | baram | 999999 |
+| 45703 | baramba | 999999 |
+| 45704 | barambai | 999999 |
+| 45705 | baramban | 999999 |
+| 45706 | barambang | 999999 |
+| 45707 | barambangan | 999999 |
+| 45708 | baramo | 999999 |
+| 45709 | baramundi | 999999 |
+| 45710 | baranah | 999999 |
+| 45711 | barang akar | 999999 |
+| 45712 | barang antik | 999999 |
+| 45713 | barang apa | 999999 |
+| 45714 | barang asal | 999999 |
+| 45715 | barang awet | 999999 |
+| 45716 | barang bahan | 999999 |
+| 45717 | barang baku | 999999 |
+| 45718 | barang bawaan | 999999 |
+| 45719 | barang bebas | 999999 |
+| 45720 | barang bekas | 999999 |
+| 45721 | barang benda | 999999 |
+| 45722 | barang bergerak | 999999 |
+| 45723 | barang berharga | 999999 |
+| 45724 | barang berkat | 999999 |
+| 45725 | barang besi | 999999 |
+| 45726 | barang bila | 999999 |
+| 45727 | barang bukti | 999999 |
+| 45728 | barang cetakan | 999999 |
+| 45729 | barang curah | 999999 |
+| 45730 | barang dagangan | 999999 |
+| 45731 | barang diangkut lanjut | 999999 |
+| 45732 | barang diangkut terus | 999999 |
+| 45733 | barang diplomatik | 999999 |
+| 45734 | barang ekonomi | 999999 |
+| 45735 | barang ekspor | 999999 |
+| 45736 | barang gawan | 999999 |
+| 45737 | barang gelap | 999999 |
+| 45738 | barang giffen | 999999 |
+| 45739 | barang industri | 999999 |
+| 45740 | barang inferior | 999999 |
+| 45741 | barang jadi | 999999 |
+| 45742 | barang jingga | 999999 |
+| 45743 | barang kala | 999999 |
+| 45744 | barang kalakeran | 999999 |
+| 45745 | barang kali | 999999 |
+| 45746 | barang kebutuhan pokok | 999999 |
+| 45747 | barang kena cukai | 999999 |
+| 45748 | barang kena pajak | 999999 |
+| 45749 | barang khas | 999999 |
+| 45750 | barang komisi | 999999 |
+| 45751 | barang komplementer | 999999 |
+| 45752 | barang konsumen | 999999 |
+| 45753 | barang konsumsi | 999999 |
+| 45754 | barang kuning | 999999 |
+| 45755 | barang kuno | 999999 |
+| 45756 | barang larangan | 999999 |
+| 45757 | barang logam | 999999 |
+| 45758 | barang luks | 999999 |
+| 45759 | barang makanan | 999999 |
+| 45760 | barang mentah | 999999 |
+| 45761 | barang merah | 999999 |
+| 45762 | barang mewah | 999999 |
+| 45763 | barang milik daerah | 999999 |
+| 45764 | barang milik negara | 999999 |
+| 45765 | barang mindringan | 999999 |
+| 45766 | barang modal | 999999 |
+| 45767 | barang mudah pakai | 999999 |
+| 45768 | barang netral | 999999 |
+| 45769 | barang normal | 999999 |
+| 45770 | barang obral | 999999 |
+| 45771 | barang pabrik | 999999 |
+| 45772 | barang pajangan | 999999 |
+| 45773 | barang pakai habis | 999999 |
+| 45774 | barang pecah belah | 999999 |
+| 45775 | barang pecahan | 999999 |
+| 45776 | barang penting | 999999 |
+| 45777 | barang pinjaman tamu | 999999 |
+| 45778 | barang prestise | 999999 |
+| 45779 | barang pribadi | 999999 |
+| 45780 | barang primer | 999999 |
+| 45781 | barang produksi | 999999 |
+| 45782 | barang pusaka | 999999 |
+| 45783 | barang raja | 999999 |
+| 45784 | barang rampasan | 999999 |
+| 45785 | barang rongsokan | 999999 |
+| 45786 | barang sedia | 999999 |
+| 45787 | barang sejenak | 999999 |
+| 45788 | barang sekunder | 999999 |
+| 45789 | barang seni | 999999 |
+| 45790 | barang sesuatu | 999999 |
+| 45791 | barang setengah jadi | 999999 |
+| 45792 | barang siapa | 999999 |
+| 45793 | barang siapa menggali lubang, ia akan terperosok ke dalamnya | 999999 |
+| 45794 | barang siapa yg berketuk, ialah yg bertelur | 999999 |
+| 45795 | barang sitaan | 999999 |
+| 45796 | barang spekulasi | 999999 |
+| 45797 | barang substitusi | 999999 |
+| 45798 | barang sudah | 999999 |
+| 45799 | barang sulur | 999999 |
+| 45800 | barang tahan lama | 999999 |
+| 45801 | barang tentu | 999999 |
+| 45802 | barang tergenggam jatuh terlepas | 999999 |
+| 45803 | barang tetap | 999999 |
+| 45804 | barang tua | 999999 |
+| 45805 | barang tunanilai | 999999 |
+| 45806 | barang usaha | 999999 |
+| 45807 | barang ying ching | 999999 |
+| 45808 | barangan | 999999 |
+| 45809 | baranggung | 999999 |
+| 45810 | barangka | 999999 |
+| 45811 | barantan | 999999 |
+| 45812 | barantin | 999999 |
+| 45813 | baranun | 999999 |
+| 45814 | barap | 999999 |
+| 45815 | barapak | 999999 |
+| 45816 | barapan | 999999 |
+| 45817 | barapasi | 999999 |
+| 45818 | barapen | 999999 |
+| 45819 | barara | 999999 |
+| 45820 | bararak | 999999 |
+| 45821 | baras | 999999 |
+| 45822 | baras banyu | 999999 |
+| 45823 | barasang | 999999 |
+| 45824 | barase | 999999 |
+| 45825 | barat daya | 999999 |
+| 45826 | barat laut | 999999 |
+| 45827 | barat-barat | 999999 |
+| 45828 | barata | 999999 |
+| 45829 | baratan | 999999 |
+| 45830 | baratap | 999999 |
+| 45831 | baratea | 999999 |
+| 45832 | baratu | 999999 |
+| 45833 | barau | 999999 |
+| 45834 | barau-barau | 999999 |
+| 45835 | baraya | 999999 |
+| 45836 | barbados | 999999 |
+| 45837 | barbaloin | 999999 |
+| 45838 | barbari | 999999 |
+| 45839 | barbarian | 999999 |
+| 45840 | barbarik | 999999 |
+| 45841 | barbarisme | 999999 |
+| 45842 | barbaritas | 999999 |
+| 45843 | barbeku | 999999 |
+| 45844 | barbekuan | 999999 |
+| 45845 | barbekyu | 999999 |
+| 45846 | barbel | 999999 |
+| 45847 | barber | 999999 |
+| 45848 | barbera | 999999 |
+| 45849 | barbet | 999999 |
+| 45850 | barbir | 999999 |
+| 45851 | barbisel | 999999 |
+| 45852 | barbital | 999999 |
+| 45853 | barbiton | 999999 |
+| 45854 | barbiturat | 999999 |
+| 45855 | barbuk | 999999 |
+| 45856 | barbul | 999999 |
+| 45857 | barbur | 999999 |
+| 45858 | barbut | 999999 |
+| 45859 | bardain | 999999 |
+| 45860 | bardi | 999999 |
+| 45861 | bardir | 999999 |
+| 45862 | bardo | 999999 |
+| 45863 | bare | 999999 |
+| 45864 | bare alo | 999999 |
+| 45865 | bare-bare | 999999 |
+| 45866 | bareh | 999999 |
+| 45867 | bareh randang | 999999 |
+| 45868 | barek | 999999 |
+| 45869 | barekal | 999999 |
+| 45870 | barekmesek | 999999 |
+| 45871 | barelaan | 999999 |
+| 45872 | barelang | 999999 |
+| 45873 | barempuk | 999999 |
+| 45874 | baren | 999999 |
+| 45875 | barende | 999999 |
+| 45876 | barengan | 999999 |
+| 45877 | barengkar | 999999 |
+| 45878 | barengo | 999999 |
+| 45879 | barep | 999999 |
+| 45880 | bares | 999999 |
+| 45881 | baresan | 999999 |
+| 45882 | baret biru | 999999 |
+| 45883 | baret cokelat | 999999 |
+| 45884 | baret hijau | 999999 |
+| 45885 | baret hitam | 999999 |
+| 45886 | baret jingga | 999999 |
+| 45887 | baret merah | 999999 |
+| 45888 | baret ungu | 999999 |
+| 45889 | baretan | 999999 |
+| 45890 | bareubeu | 999999 |
+| 45891 | barga | 999999 |
+| 45892 | bargas | 999999 |
+| 45893 | bari-bari | 999999 |
+| 45894 | bari-baria | 999999 |
+| 45895 | bariatrik | 999999 |
+| 45896 | baribi | 999999 |
+| 45897 | barid | 999999 |
+| 45898 | barier | 999999 |
+| 45899 | barieukeun | 999999 |
+| 45900 | barifola | 999999 |
+| 45901 | bariglosia | 999999 |
+| 45902 | barik | 999999 |
+| 45903 | barik-barik | 999999 |
+| 45904 | barika | 999999 |
+| 45905 | barikade | 999999 |
+| 45906 | barikalae | 999999 |
+| 45907 | barikan | 999999 |
+| 45908 | barilalia | 999999 |
+| 45909 | barin | 999999 |
+| 45910 | barindu | 999999 |
+| 45911 | baring | 999999 |
+| 45912 | baring duduk | 999999 |
+| 45913 | baringan | 999999 |
+| 45914 | baringeng | 999999 |
+| 45915 | baringi | 999999 |
+| 45916 | barinjan | 999999 |
+| 45917 | barintak | 999999 |
+| 45918 | barintih | 999999 |
+| 45919 | bariogenesis | 999999 |
+| 45920 | barion | 999999 |
+| 45921 | baris baru | 999999 |
+| 45922 | baris berbaris | 999999 |
+| 45923 | baris kode | 999999 |
+| 45924 | baris kolom | 999999 |
+| 45925 | baris pendem | 999999 |
+| 45926 | baris rampak | 999999 |
+| 45927 | baris tanggal | 999999 |
+| 45928 | baris titinada | 999999 |
+| 45929 | baris-berbaris | 999999 |
+| 45930 | barisan banteng | 999999 |
+| 45931 | barisan belakang | 999999 |
+| 45932 | barisan depan | 999999 |
+| 45933 | barisan kehormatan | 999999 |
+| 45934 | barisan pelopor | 999999 |
+| 45935 | barisan pemadam kebakaran | 999999 |
+| 45936 | barisan pertahanan | 999999 |
+| 45937 | barisan teras | 999999 |
+| 45938 | barisan tersangka buta | 999999 |
+| 45939 | barisan tersangka kosong | 999999 |
+| 45940 | barisenter | 999999 |
+| 45941 | barisfer | 999999 |
+| 45942 | barisik | 999999 |
+| 45943 | barit | 999999 |
+| 45944 | barita | 999999 |
+| 45945 | baritan | 999999 |
+| 45946 | baritas | 999999 |
+| 45947 | barite | 999999 |
+| 45948 | barito kuala | 999999 |
+| 45949 | barito selatan | 999999 |
+| 45950 | barito timur | 999999 |
+| 45951 | barito utara | 999999 |
+| 45952 | bariton | 999999 |
+| 45953 | bariu | 999999 |
+| 45954 | barium | 999999 |
+| 45955 | barium enema | 999999 |
+| 45956 | barium nitrat | 999999 |
+| 45957 | barium telan | 999999 |
+| 45958 | bariung | 999999 |
+| 45959 | barjad | 999999 |
+| 45960 | barjas | 999999 |
+| 45961 | barkah | 999999 |
+| 45962 | barkas | 999999 |
+| 45963 | barkod | 999999 |
+| 45964 | barkometer | 999999 |
+| 45965 | barkuet | 999999 |
+| 45966 | barlang | 999999 |
+| 45967 | barli | 999999 |
+| 45968 | barlingmascakeb | 999999 |
+| 45969 | barlosanga | 999999 |
+| 45970 | barnen | 999999 |
+| 45971 | barneverai | 999999 |
+| 45972 | baro-baro | 999999 |
+| 45973 | baroar | 999999 |
+| 45974 | barobo | 999999 |
+| 45975 | barodak | 999999 |
+| 45976 | barofili | 999999 |
+| 45977 | barofobia | 999999 |
+| 45978 | barograf | 999999 |
+| 45979 | barogram | 999999 |
+| 45980 | baroit | 999999 |
+| 45981 | barok | 999999 |
+| 45982 | baroklinik | 999999 |
+| 45983 | barologi | 999999 |
+| 45984 | barometer air raksa | 999999 |
+| 45985 | barometer aneroid | 999999 |
+| 45986 | barometer bahari | 999999 |
+| 45987 | barometer baku mutlak | 999999 |
+| 45988 | barometer fortin | 999999 |
+| 45989 | barometer gunung | 999999 |
+| 45990 | barometer kew | 999999 |
+| 45991 | barometer perekam | 999999 |
+| 45992 | barometri | 999999 |
+| 45993 | barometrik | 999999 |
+| 45994 | barompil | 999999 |
+| 45995 | baromung | 999999 |
+| 45996 | baronang | 999999 |
+| 45997 | baroncong | 999999 |
+| 45998 | barong caruk | 999999 |
+| 45999 | barong cokot | 999999 |
+| 46000 | barong kepruk | 999999 |
+| 46001 | barong prejeng | 999999 |
+| 46002 | barong putih | 999999 |
+| 46003 | barong tagalog | 999999 |
+| 46004 | barongan | 999999 |
+| 46005 | barongko | 999999 |
+| 46006 | baronsai | 999999 |
+| 46007 | baroras | 999999 |
+| 46008 | baroreseptor | 999999 |
+| 46009 | baros | 999999 |
+| 46010 | barosa | 999999 |
+| 46011 | baroseptor | 999999 |
+| 46012 | baroskop | 999999 |
+| 46013 | barotaksis | 999999 |
+| 46014 | barotermograf | 999999 |
+| 46015 | barotrauma | 999999 |
+| 46016 | barotropik | 999999 |
+| 46017 | barse | 999999 |
+| 46018 | barse-barse | 999999 |
+| 46019 | barso | 999999 |
+| 46020 | barter beli kembali | 999999 |
+| 46021 | barter dum | 999999 |
+| 46022 | barter tahanan | 999999 |
+| 46023 | barter valas | 999999 |
+| 46024 | bartolin | 999999 |
+| 46025 | bartolinitis | 999999 |
+| 46026 | bartolomeus | 999999 |
+| 46027 | baru (belum) beranjur, sudah tertarung | 999999 |
+| 46028 | baru cina | 999999 |
+| 46029 | baru gunung | 999999 |
+| 46030 | baru laut | 999999 |
+| 46031 | baru ohulu | 999999 |
+| 46032 | baru-baru ini | 999999 |
+| 46033 | baru-baru laut | 999999 |
+| 46034 | barua | 999999 |
+| 46035 | baruang-baruang | 999999 |
+| 46036 | baruangan | 999999 |
+| 46037 | baruasa | 999999 |
+| 46038 | baruayat | 999999 |
+| 46039 | barubuk | 999999 |
+| 46040 | barucut | 999999 |
+| 46041 | baruga | 999999 |
+| 46042 | barugi | 999999 |
+| 46043 | baruh | 999999 |
+| 46044 | baruje | 999999 |
+| 46045 | baruk | 999999 |
+| 46046 | barukbuk | 999999 |
+| 46047 | barukh | 999999 |
+| 46048 | baruki | 999999 |
+| 46049 | barukuk | 999999 |
+| 46050 | barumahan | 999999 |
+| 46051 | barumbe | 999999 |
+| 46052 | barumun | 999999 |
+| 46053 | barun | 999999 |
+| 46054 | baruna | 999999 |
+| 46055 | barunan | 999999 |
+| 46056 | barunawati | 999999 |
+| 46057 | barung | 999999 |
+| 46058 | barung-barung | 999999 |
+| 46059 | barungan | 999999 |
+| 46060 | barungbung | 999999 |
+| 46061 | barunggam | 999999 |
+| 46062 | barur | 999999 |
+| 46063 | baruruten | 999999 |
+| 46064 | barut | 999999 |
+| 46065 | barut gantung | 999999 |
+| 46066 | barut kereta | 999999 |
+| 46067 | barut panjang | 999999 |
+| 46068 | baruten | 999999 |
+| 46069 | baruyungan | 999999 |
+| 46070 | barvas | 999999 |
+| 46071 | barza | 999999 |
+| 46072 | barzah | 999999 |
+| 46073 | barzakh | 999999 |
+| 46074 | barzanji | 999999 |
+| 46075 | bas bercorak | 999999 |
+| 46076 | bas betot | 999999 |
+| 46077 | bas elektrik | 999999 |
+| 46078 | bas longgar | 999999 |
+| 46079 | bas relief | 999999 |
+| 46080 | bas-basan | 999999 |
+| 46081 | basa konjugat | 999999 |
+| 46082 | basa kuat | 999999 |
+| 46083 | basa lemah | 999999 |
+| 46084 | basa lewis | 999999 |
+| 46085 | basa nitrogen | 999999 |
+| 46086 | basa nukleotida | 999999 |
+| 46087 | basa pirimidin | 999999 |
+| 46088 | basa purina | 999999 |
+| 46089 | basa rinengga | 999999 |
+| 46090 | basa-basi | 999999 |
+| 46091 | basabula | 999999 |
+| 46092 | basah kerongkongan | 999999 |
+| 46093 | basah kuyup | 999999 |
+| 46094 | basah lencun | 999999 |
+| 46095 | basah-basahan | 999999 |
+| 46096 | basahan | 999999 |
+| 46097 | basahua | 999999 |
+| 46098 | basaif | 999999 |
+| 46099 | basajan | 999999 |
+| 46100 | basal | 999999 |
+| 46101 | basal bantalan | 999999 |
+| 46102 | basal ganglia | 999999 |
+| 46103 | basale | 999999 |
+| 46104 | basalean | 999999 |
+| 46105 | basalioma | 999999 |
+| 46106 | basalo | 999999 |
+| 46107 | basalobai | 999999 |
+| 46108 | basaltik | 999999 |
+| 46109 | basaltis | 999999 |
+| 46110 | basaluh | 999999 |
+| 46111 | basamadak | 999999 |
+| 46112 | basampang | 999999 |
+| 46113 | basan | 999999 |
+| 46114 | basanan | 999999 |
+| 46115 | basangi | 999999 |
+| 46116 | basangiang | 999999 |
+| 46117 | basanit | 999999 |
+| 46118 | basantara | 999999 |
+| 46119 | basap | 999999 |
+| 46120 | basapa | 999999 |
+| 46121 | basapera | 999999 |
+| 46122 | basaputes | 999999 |
+| 46123 | basar | 999999 |
+| 46124 | basarah | 999999 |
+| 46125 | basarai | 999999 |
+| 46126 | basarame | 999999 |
+| 46127 | basare | 999999 |
+| 46128 | basareng | 999999 |
+| 46129 | basaro | 999999 |
+| 46130 | basarok | 999999 |
+| 46131 | basarok-sarok | 999999 |
+| 46132 | basasuluh | 999999 |
+| 46133 | basat | 999999 |
+| 46134 | basaturen | 999999 |
+| 46135 | basau | 999999 |
+| 46136 | base tangana | 999999 |
+| 46137 | baseba | 999999 |
+| 46138 | basebat | 999999 |
+| 46139 | basebok | 999999 |
+| 46140 | basek | 999999 |
+| 46141 | basekat | 999999 |
+| 46142 | baselang | 999999 |
+| 46143 | basemah | 999999 |
+| 46144 | basemen | 999999 |
+| 46145 | basen | 999999 |
+| 46146 | baset hound | 999999 |
+| 46147 | basgudang | 999999 |
+| 46148 | basi banranga | 999999 |
+| 46149 | basiak | 999999 |
+| 46150 | basian | 999999 |
+| 46151 | basiang padi | 999999 |
+| 46152 | basiba | 999999 |
+| 46153 | basidiokarp | 999999 |
+| 46154 | basidiomikota | 999999 |
+| 46155 | basidiospora | 999999 |
+| 46156 | basidium | 999999 |
+| 46157 | basifobia | 999999 |
+| 46158 | basifugal | 999999 |
+| 46159 | basiha | 999999 |
+| 46160 | basijontiak | 999999 |
+| 46161 | basik | 999999 |
+| 46162 | basikar | 999999 |
+| 46163 | basikariotipe | 999999 |
+| 46164 | basikawa | 999999 |
+| 46165 | basilari | 999999 |
+| 46166 | basilek | 999999 |
+| 46167 | basilika | 999999 |
+| 46168 | basilofobia | 999999 |
+| 46169 | basilosaurus | 999999 |
+| 46170 | basilus | 999999 |
+| 46171 | basin | 999999 |
+| 46172 | basinet | 999999 |
+| 46173 | basing | 999999 |
+| 46174 | basing tempa sorong | 999999 |
+| 46175 | basipetal | 999999 |
+| 46176 | basipodit | 999999 |
+| 46177 | basir | 999999 |
+| 46178 | basir panggapit | 999999 |
+| 46179 | basir upu | 999999 |
+| 46180 | basira | 999999 |
+| 46181 | basirah | 999999 |
+| 46182 | basiram | 999999 |
+| 46183 | basiroh | 999999 |
+| 46184 | basiru | 999999 |
+| 46185 | basis akrual | 999999 |
+| 46186 | basis akuntansi | 999999 |
+| 46187 | basis data | 999999 |
+| 46188 | basis kas | 999999 |
+| 46189 | basis keilmuan | 999999 |
+| 46190 | basis militer | 999999 |
+| 46191 | basis penggemar | 999999 |
+| 46192 | basisabai | 999999 |
+| 46193 | basitrasin | 999999 |
+| 46194 | baskara | 999999 |
+| 46195 | baskat | 999999 |
+| 46196 | baskortostan | 999999 |
+| 46197 | basmalah | 999999 |
+| 46198 | basmati | 999999 |
+| 46199 | basmerah | 999999 |
+| 46200 | basmi | 999999 |
+| 46201 | basodo | 999999 |
+| 46202 | basofil | 999999 |
+| 46203 | basofilia | 999999 |
+| 46204 | basogesang | 999999 |
+| 46205 | basoho | 999999 |
+| 46206 | basok | 999999 |
+| 46207 | basoka | 999999 |
+| 46208 | basondo | 999999 |
+| 46209 | basong | 999999 |
+| 46210 | basopenia | 999999 |
+| 46211 | basreng | 999999 |
+| 46212 | bassang | 999999 |
+| 46213 | basseterre | 999999 |
+| 46214 | bast | 999999 |
+| 46215 | bastar | 999999 |
+| 46216 | bastatan | 999999 |
+| 46217 | bastinado | 999999 |
+| 46218 | bastion | 999999 |
+| 46219 | baston | 999999 |
+| 46220 | bastra | 999999 |
+| 46221 | basu | 999999 |
+| 46222 | basuh lantai | 999999 |
+| 46223 | basuhan | 999999 |
+| 46224 | basule | 999999 |
+| 46225 | basung | 999999 |
+| 46226 | basung layah | 999999 |
+| 46227 | basungan | 999999 |
+| 46228 | basur | 999999 |
+| 46229 | basusut | 999999 |
+| 46230 | basut | 999999 |
+| 46231 | baswara | 999999 |
+| 46232 | basya | 999999 |
+| 46233 | basyarnas | 999999 |
+| 46234 | bata api | 999999 |
+| 46235 | bata biru | 999999 |
+| 46236 | bata emas | 999999 |
+| 46237 | bata garam | 999999 |
+| 46238 | bata glasir | 999999 |
+| 46239 | bata mentah | 999999 |
+| 46240 | bata merah | 999999 |
+| 46241 | bata ringan | 999999 |
+| 46242 | bata tempel | 999999 |
+| 46243 | bata-bata | 999999 |
+| 46244 | batabari | 999999 |
+| 46245 | batabui | 999999 |
+| 46246 | batacina | 999999 |
+| 46247 | batadadi | 999999 |
+| 46248 | batae | 999999 |
+| 46249 | batagak pangulu | 999999 |
+| 46250 | batagieh | 999999 |
+| 46251 | batagua | 999999 |
+| 46252 | batai | 999999 |
+| 46253 | bataima | 999999 |
+| 46254 | batak karo | 999999 |
+| 46255 | batak mandailing | 999999 |
+| 46256 | batak pakpak | 999999 |
+| 46257 | batak parna | 999999 |
+| 46258 | batak sia | 999999 |
+| 46259 | batak simalungun | 999999 |
+| 46260 | batak toba | 999999 |
+| 46261 | batakah naik bajenjang turun | 999999 |
+| 46262 | batako | 999999 |
+| 46263 | batal demi hukum | 999999 |
+| 46264 | batal mengudara | 999999 |
+| 46265 | batalah | 999999 |
+| 46266 | batalion pengintai | 999999 |
+| 46267 | batalit | 999999 |
+| 46268 | batalite | 999999 |
+| 46269 | batamarang | 999999 |
+| 46270 | batambak | 999999 |
+| 46271 | batampah | 999999 |
+| 46272 | batan | 999999 |
+| 46273 | batanak | 999999 |
+| 46274 | batanam | 999999 |
+| 46275 | batanas | 999999 |
+| 46276 | batanda | 999999 |
+| 46277 | batandang | 999999 |
+| 46278 | batane | 999999 |
+| 46279 | batang air | 999999 |
+| 46280 | batang betung beruas-ruas | 999999 |
+| 46281 | batang bor | 999999 |
+| 46282 | batang borok | 999999 |
+| 46283 | batang bunga | 999999 |
+| 46284 | batang buruk | 999999 |
+| 46285 | batang dayung | 999999 |
+| 46286 | batang garing | 999999 |
+| 46287 | batang hari | 999999 |
+| 46288 | batang hidung | 999999 |
+| 46289 | batang kabu-kabu | 999999 |
+| 46290 | batang kaki | 999999 |
+| 46291 | batang kalam | 999999 |
+| 46292 | batang kate | 999999 |
+| 46293 | batang kayu | 999999 |
+| 46294 | batang kelupo | 999999 |
+| 46295 | batang layar | 999999 |
+| 46296 | batang leher | 999999 |
+| 46297 | batang minak | 999999 |
+| 46298 | batang muat | 999999 |
+| 46299 | batang ose | 999999 |
+| 46300 | batang otak | 999999 |
+| 46301 | batang panah | 999999 |
+| 46302 | batang pendulum | 999999 |
+| 46303 | batang pengaduk | 999999 |
+| 46304 | batang penis | 999999 |
+| 46305 | batang piston | 999999 |
+| 46306 | batang pratekan | 999999 |
+| 46307 | batang raket | 999999 |
+| 46308 | batang rambut | 999999 |
+| 46309 | batang rel | 999999 |
+| 46310 | batang tubuh | 999999 |
+| 46311 | batanga | 999999 |
+| 46312 | batanta | 999999 |
+| 46313 | batanyit | 999999 |
+| 46314 | batapam | 999999 |
+| 46315 | batapas | 999999 |
+| 46316 | batar | 999999 |
+| 46317 | batara guru | 999999 |
+| 46318 | batara kala | 999999 |
+| 46319 | batara karang | 999999 |
+| 46320 | batara surya | 999999 |
+| 46321 | bataram | 999999 |
+| 46322 | batarang | 999999 |
+| 46323 | batari | 999999 |
+| 46324 | batarin | 999999 |
+| 46325 | batarindak | 999999 |
+| 46326 | batas absolut | 999999 |
+| 46327 | batas administrasi | 999999 |
+| 46328 | batas akhir | 999999 |
+| 46329 | batas apkir | 999999 |
+| 46330 | batas atas | 999999 |
+| 46331 | batas awal | 999999 |
+| 46332 | batas beku | 999999 |
+| 46333 | batas cair | 999999 |
+| 46334 | batas elastik | 999999 |
+| 46335 | batas gelombang kejut | 999999 |
+| 46336 | batas geografis | 999999 |
+| 46337 | batas iklim | 999999 |
+| 46338 | batas jahit | 999999 |
+| 46339 | batas kata | 999999 |
+| 46340 | batas kendali | 999999 |
+| 46341 | batas kredit | 999999 |
+| 46342 | batas kredit antarbank | 999999 |
+| 46343 | batas kredit negara | 999999 |
+| 46344 | batas kritis | 999999 |
+| 46345 | batas lenting | 999999 |
+| 46346 | batas maksimal | 999999 |
+| 46347 | batas maksimal kredit | 999999 |
+| 46348 | batas maksimum pemberian kredit | 999999 |
+| 46349 | batas pemandangan | 999999 |
+| 46350 | batas penanggalan internasional | 999999 |
+| 46351 | batas pinggir perkotaan | 999999 |
+| 46352 | batas retensi | 999999 |
+| 46353 | batas saldo | 999999 |
+| 46354 | batas sinkron | 999999 |
+| 46355 | batas suci | 999999 |
+| 46356 | batas tumbuh | 999999 |
+| 46357 | batas waktu | 999999 |
+| 46358 | batas wilayah | 999999 |
+| 46359 | batasan ulang | 999999 |
+| 46360 | batat | 999999 |
+| 46361 | batat-batat | 999999 |
+| 46362 | batata | 999999 |
+| 46363 | batatamba | 999999 |
+| 46364 | batatapas | 999999 |
+| 46365 | batatimbun | 999999 |
+| 46366 | batatobus tulak lantik | 999999 |
+| 46367 | bataton | 999999 |
+| 46368 | batau | 999999 |
+| 46369 | batawi | 999999 |
+| 46370 | bate | 999999 |
+| 46371 | bate laun | 999999 |
+| 46372 | bate manurun | 999999 |
+| 46373 | bate salapang | 999999 |
+| 46374 | bate-bate | 999999 |
+| 46375 | batedung ke lenong | 999999 |
+| 46376 | bateh | 999999 |
+| 46377 | batek | 999999 |
+| 46378 | batekan | 999999 |
+| 46379 | batekeng | 999999 |
+| 46380 | batel | 999999 |
+| 46381 | batela | 999999 |
+| 46382 | batem | 999999 |
+| 46383 | batemung | 999999 |
+| 46384 | bater | 999999 |
+| 46385 | baterai kering | 999999 |
+| 46386 | baterai listrik | 999999 |
+| 46387 | baterai traksi | 999999 |
+| 46388 | baterei | 999999 |
+| 46389 | batero | 999999 |
+| 46390 | baterok | 999999 |
+| 46391 | batet | 999999 |
+| 46392 | batetei | 999999 |
+| 46393 | batetek | 999999 |
+| 46394 | batewah | 999999 |
+| 46395 | bathang gajah | 999999 |
+| 46396 | bathil | 999999 |
+| 46397 | bathok bolu isi madu | 999999 |
+| 46398 | bati | 999999 |
+| 46399 | batiah | 999999 |
+| 46400 | batial | 999999 |
+| 46401 | batibik | 999999 |
+| 46402 | batibul | 999999 |
+| 46403 | batifotometer | 999999 |
+| 46404 | batih | 999999 |
+| 46405 | batihan | 999999 |
+| 46406 | batijak tumit baganti langkah | 999999 |
+| 46407 | batik aceh | 999999 |
+| 46408 | batik agraris | 999999 |
+| 46409 | batik alami | 999999 |
+| 46410 | batik bakaran | 999999 |
+| 46411 | batik bali | 999999 |
+| 46412 | batik banyumas | 999999 |
+| 46413 | batik benang bintik | 999999 |
+| 46414 | batik besurek | 999999 |
+| 46415 | batik betawi | 999999 |
+| 46416 | batik bomba | 999999 |
+| 46417 | batik bordir | 999999 |
+| 46418 | batik cap | 999999 |
+| 46419 | batik celaket | 999999 |
+| 46420 | batik cetak | 999999 |
+| 46421 | batik ciprat | 999999 |
+| 46422 | batik cirebon | 999999 |
+| 46423 | batik colet | 999999 |
+| 46424 | batik complongan | 999999 |
+| 46425 | batik dermayon | 999999 |
+| 46426 | batik durian | 999999 |
+| 46427 | batik garut | 999999 |
+| 46428 | batik gedog | 999999 |
+| 46429 | batik gringsing | 999999 |
+| 46430 | batik hokokai | 999999 |
+| 46431 | batik jambi | 999999 |
+| 46432 | batik jombang | 999999 |
+| 46433 | batik kayu | 999999 |
+| 46434 | batik kelengan | 999999 |
+| 46435 | batik keraton | 999999 |
+| 46436 | batik keratonan | 999999 |
+| 46437 | batik klasik | 999999 |
+| 46438 | batik kombinasi | 999999 |
+| 46439 | batik kontemporer | 999999 |
+| 46440 | batik lampung | 999999 |
+| 46441 | batik larangan | 999999 |
+| 46442 | batik lasem | 999999 |
+| 46443 | batik lontara | 999999 |
+| 46444 | batik lorok | 999999 |
+| 46445 | batik lukis | 999999 |
+| 46446 | batik madura | 999999 |
+| 46447 | batik malam dingin | 999999 |
+| 46448 | batik malang | 999999 |
+| 46449 | batik minahasa | 999999 |
+| 46450 | batik modern | 999999 |
+| 46451 | batik monokrom | 999999 |
+| 46452 | batik natuna | 999999 |
+| 46453 | batik pace | 999999 |
+| 46454 | batik padang | 999999 |
+| 46455 | batik pagi sore | 999999 |
+| 46456 | batik paoman | 999999 |
+| 46457 | batik papua | 999999 |
+| 46458 | batik pekalongan | 999999 |
+| 46459 | batik perada | 999999 |
+| 46460 | batik pesisir | 999999 |
+| 46461 | batik sarimbit | 999999 |
+| 46462 | batik sasambo | 999999 |
+| 46463 | batik sendang | 999999 |
+| 46464 | batik situbondo | 999999 |
+| 46465 | batik solo | 999999 |
+| 46466 | batik soreng | 999999 |
+| 46467 | batik sudagaran | 999999 |
+| 46468 | batik tabir | 999999 |
+| 46469 | batik tiga negeri | 999999 |
+| 46470 | batik toraja | 999999 |
+| 46471 | batik tulis | 999999 |
+| 46472 | batik ukel | 999999 |
+| 46473 | batik warna alam | 999999 |
+| 46474 | batik yogya | 999999 |
+| 46475 | batikan | 999999 |
+| 46476 | batil | 999999 |
+| 46477 | batil belanja | 999999 |
+| 46478 | batil bertudung | 999999 |
+| 46479 | batil bertutup | 999999 |
+| 46480 | batila | 999999 |
+| 46481 | batimbang | 999999 |
+| 46482 | batimbang tando | 999999 |
+| 46483 | batimeter | 999999 |
+| 46484 | batimetri | 999999 |
+| 46485 | batimetrik | 999999 |
+| 46486 | batimung | 999999 |
+| 46487 | batin khafi | 999999 |
+| 46488 | batin yabas | 999999 |
+| 46489 | bating | 999999 |
+| 46490 | batiniah | 999999 |
+| 46491 | batintin | 999999 |
+| 46492 | batipa | 999999 |
+| 46493 | batipar | 999999 |
+| 46494 | batipelagik | 999999 |
+| 46495 | batiplankton | 999999 |
+| 46496 | batir-batir | 999999 |
+| 46497 | batis | 999999 |
+| 46498 | batisfer | 999999 |
+| 46499 | batiskap | 999999 |
+| 46500 | batita | 999999 |
+| 46501 | batitermograf | 999999 |
+| 46502 | batitermogram | 999999 |
+| 46503 | batitih | 999999 |
+| 46504 | batitis | 999999 |
+| 46505 | batitong | 999999 |
+| 46506 | batmat | 999999 |
+| 46507 | batmofobia | 999999 |
+| 46508 | bato | 999999 |
+| 46509 | bato hambae | 999999 |
+| 46510 | batoap | 999999 |
+| 46511 | batoba | 999999 |
+| 46512 | batobo | 999999 |
+| 46513 | batobo konsi | 999999 |
+| 46514 | batofobia | 999999 |
+| 46515 | batogal | 999999 |
+| 46516 | batohan | 999999 |
+| 46517 | batoi | 999999 |
+| 46518 | batok kelapa | 999999 |
+| 46519 | batok kepala | 999999 |
+| 46520 | batokan | 999999 |
+| 46521 | batokrom | 999999 |
+| 46522 | batolit | 999999 |
+| 46523 | batombe | 999999 |
+| 46524 | batompa | 999999 |
+| 46525 | baton | 999999 |
+| 46526 | batonet | 999999 |
+| 46527 | batonong | 999999 |
+| 46528 | batoyacan | 999999 |
+| 46529 | batra | 999999 |
+| 46530 | batrakofobia | 999999 |
+| 46531 | batrakologi | 999999 |
+| 46532 | batrik | 999999 |
+| 46533 | batsal | 999999 |
+| 46534 | batsmen | 999999 |
+| 46535 | battangen | 999999 |
+| 46536 | batu air | 999999 |
+| 46537 | batu ajuk | 999999 |
+| 46538 | batu akik | 999999 |
+| 46539 | batu akuamarin | 999999 |
+| 46540 | batu alam | 999999 |
+| 46541 | batu amandel | 999999 |
+| 46542 | batu ambar | 999999 |
+| 46543 | batu amber | 999999 |
+| 46544 | batu amril | 999999 |
+| 46545 | batu anggur | 999999 |
+| 46546 | batu angkek-angkek | 999999 |
+| 46547 | batu anting | 999999 |
+| 46548 | batu api | 999999 |
+| 46549 | batu apung | 999999 |
+| 46550 | batu arang | 999999 |
+| 46551 | batu asah | 999999 |
+| 46552 | batu asahan | 999999 |
+| 46553 | batu asam urat | 999999 |
+| 46554 | batu badar | 999999 |
+| 46555 | batu bara | 999999 |
+| 46556 | batu bara bitumen | 999999 |
+| 46557 | batu bara gemuk | 999999 |
+| 46558 | batu bara kurus | 999999 |
+| 46559 | batu bara muda | 999999 |
+| 46560 | batu bara putih | 999999 |
+| 46561 | batu bara saprofil | 999999 |
+| 46562 | batu bara tua | 999999 |
+| 46563 | batu bata | 999999 |
+| 46564 | batu batikam | 999999 |
+| 46565 | batu baur | 999999 |
+| 46566 | batu belah | 999999 |
+| 46567 | batu belanda | 999999 |
+| 46568 | batu berani | 999999 |
+| 46569 | batu berjalan | 999999 |
+| 46570 | batu bersurat | 999999 |
+| 46571 | batu bertulis | 999999 |
+| 46572 | batu besi | 999999 |
+| 46573 | batu bintang | 999999 |
+| 46574 | batu brok | 999999 |
+| 46575 | batu bual | 999999 |
+| 46576 | batu buatan | 999999 |
+| 46577 | batu canai | 999999 |
+| 46578 | batu ceper | 999999 |
+| 46579 | batu cermin | 999999 |
+| 46580 | batu dacin | 999999 |
+| 46581 | batu damar | 999999 |
+| 46582 | batu delima | 999999 |
+| 46583 | batu duga | 999999 |
+| 46584 | batu empedu | 999999 |
+| 46585 | batu endapan | 999999 |
+| 46586 | batu fragmental | 999999 |
+| 46587 | batu gamping | 999999 |
+| 46588 | batu gantung | 999999 |
+| 46589 | batu gelas | 999999 |
+| 46590 | batu geliga | 999999 |
+| 46591 | batu gelincir | 999999 |
+| 46592 | batu gelinding tak akan berlumut | 999999 |
+| 46593 | batu gelondongan | 999999 |
+| 46594 | batu geretan | 999999 |
+| 46595 | batu giling | 999999 |
+| 46596 | batu ginjal | 999999 |
+| 46597 | batu giok | 999999 |
+| 46598 | batu gips | 999999 |
+| 46599 | batu hampar | 999999 |
+| 46600 | batu hangat | 999999 |
+| 46601 | batu hidup | 999999 |
+| 46602 | batu hitam tak bersanding | 999999 |
+| 46603 | batu hobon | 999999 |
+| 46604 | batu jala | 999999 |
+| 46605 | batu jamur | 999999 |
+| 46606 | batu jatuhan | 999999 |
+| 46607 | batu kail | 999999 |
+| 46608 | batu kali | 999999 |
+| 46609 | batu kalsium | 999999 |
+| 46610 | batu kandung kemih | 999999 |
+| 46611 | batu kapur | 999999 |
+| 46612 | batu karang | 999999 |
+| 46613 | batu kawi | 999999 |
+| 46614 | batu kawin | 999999 |
+| 46615 | batu kecil berguling naik, batu besar berguling turun | 999999 |
+| 46616 | batu kecubung | 999999 |
+| 46617 | batu kecubung api | 999999 |
+| 46618 | batu kecubung asap | 999999 |
+| 46619 | batu kenong | 999999 |
+| 46620 | batu kepala | 999999 |
+| 46621 | batu keping | 999999 |
+| 46622 | batu kilir | 999999 |
+| 46623 | batu kisaran | 999999 |
+| 46624 | batu kolar | 999999 |
+| 46625 | batu koral | 999999 |
+| 46626 | batu kubur | 999999 |
+| 46627 | batu kuda-kuda | 999999 |
+| 46628 | batu kulansing | 999999 |
+| 46629 | batu kumung | 999999 |
+| 46630 | batu lada | 999999 |
+| 46631 | batu ladung | 999999 |
+| 46632 | batu lahar | 999999 |
+| 46633 | batu landak | 999999 |
+| 46634 | batu lantai | 999999 |
+| 46635 | batu las | 999999 |
+| 46636 | batu lawan teluk | 999999 |
+| 46637 | batu lengan | 999999 |
+| 46638 | batu limau manis | 999999 |
+| 46639 | batu litografi | 999999 |
+| 46640 | batu loncatan | 999999 |
+| 46641 | batu lumut | 999999 |
+| 46642 | batu marmer | 999999 |
+| 46643 | batu mata kucing | 999999 |
+| 46644 | batu menangis | 999999 |
+| 46645 | batu mentas | 999999 |
+| 46646 | batu merah | 999999 |
+| 46647 | batu minyak | 999999 |
+| 46648 | batu mulia | 999999 |
+| 46649 | batu napir | 999999 |
+| 46650 | batu nisan | 999999 |
+| 46651 | batu padas | 999999 |
+| 46652 | batu palangga | 999999 |
+| 46653 | batu pangol | 999999 |
+| 46654 | batu pangulonan | 999999 |
+| 46655 | batu paras | 999999 |
+| 46656 | batu pasir | 999999 |
+| 46657 | batu pasir kuartzos | 999999 |
+| 46658 | batu paupam | 999999 |
+| 46659 | batu pelinggam | 999999 |
+| 46660 | batu penarung | 999999 |
+| 46661 | batu pengalang | 999999 |
+| 46662 | batu peradaban | 999999 |
+| 46663 | batu perum | 999999 |
+| 46664 | batu petir | 999999 |
+| 46665 | batu pijakan | 999999 |
+| 46666 | batu pipisan | 999999 |
+| 46667 | batu pirus | 999999 |
+| 46668 | batu plastik | 999999 |
+| 46669 | batu pualam | 999999 |
+| 46670 | batu rajuik | 999999 |
+| 46671 | batu ratna cempaka | 999999 |
+| 46672 | batu roseta | 999999 |
+| 46673 | batu sabak | 999999 |
+| 46674 | batu safir | 999999 |
+| 46675 | batu sandungan | 999999 |
+| 46676 | batu santing | 999999 |
+| 46677 | batu sauh | 999999 |
+| 46678 | batu semberani | 999999 |
+| 46679 | batu sempadan | 999999 |
+| 46680 | batu sendi | 999999 |
+| 46681 | batu serawak | 999999 |
+| 46682 | batu serpih | 999999 |
+| 46683 | batu sistina | 999999 |
+| 46684 | batu solar | 999999 |
+| 46685 | batu struvit | 999999 |
+| 46686 | batu susu | 999999 |
+| 46687 | batu tahu | 999999 |
+| 46688 | batu tapakan | 999999 |
+| 46689 | batu telerang | 999999 |
+| 46690 | batu telinga | 999999 |
+| 46691 | batu templek | 999999 |
+| 46692 | batu tetes | 999999 |
+| 46693 | batu timbang | 999999 |
+| 46694 | batu timbul | 999999 |
+| 46695 | batu tonsil | 999999 |
+| 46696 | batu topas | 999999 |
+| 46697 | batu tulis | 999999 |
+| 46698 | batu tungku | 999999 |
+| 46699 | batu turkois | 999999 |
+| 46700 | batu ubin | 999999 |
+| 46701 | batu uji(an) | 999999 |
+| 46702 | batu ultramarin | 999999 |
+| 46703 | batu umpak | 999999 |
+| 46704 | batu unam | 999999 |
+| 46705 | batu urat | 999999 |
+| 46706 | batu ureter | 999999 |
+| 46707 | batu yg bergolek dalam sungai, tiada dihinggapi lumut | 999999 |
+| 46708 | batu zamrud | 999999 |
+| 46709 | batu-batuan | 999999 |
+| 46710 | batu-gunting-kertas | 999999 |
+| 46711 | batua | 999999 |
+| 46712 | batuan alas | 999999 |
+| 46713 | batuan ampas | 999999 |
+| 46714 | batuan asam | 999999 |
+| 46715 | batuan basa | 999999 |
+| 46716 | batuan basal | 999999 |
+| 46717 | batuan basis | 999999 |
+| 46718 | batuan beku | 999999 |
+| 46719 | batuan beku intrusif | 999999 |
+| 46720 | batuan berlapis | 999999 |
+| 46721 | batuan bioklastik | 999999 |
+| 46722 | batuan dasar | 999999 |
+| 46723 | batuan ekstrusif | 999999 |
+| 46724 | batuan endapan | 999999 |
+| 46725 | batuan eukristalin | 999999 |
+| 46726 | batuan gang | 999999 |
+| 46727 | batuan gunung berapi | 999999 |
+| 46728 | batuan hipovulkanik | 999999 |
+| 46729 | batuan holokristalin | 999999 |
+| 46730 | batuan induk | 999999 |
+| 46731 | batuan karbonat detrital | 999999 |
+| 46732 | batuan kataklastik | 999999 |
+| 46733 | batuan kedap | 999999 |
+| 46734 | batuan kristalin | 999999 |
+| 46735 | batuan lapis | 999999 |
+| 46736 | batuan lapuk | 999999 |
+| 46737 | batuan leleran | 999999 |
+| 46738 | batuan luar | 999999 |
+| 46739 | batuan majir | 999999 |
+| 46740 | batuan malihan | 999999 |
+| 46741 | batuan merokristalin | 999999 |
+| 46742 | batuan metamorf | 999999 |
+| 46743 | batuan organik | 999999 |
+| 46744 | batuan paras | 999999 |
+| 46745 | batuan pasir | 999999 |
+| 46746 | batuan pelitik | 999999 |
+| 46747 | batuan penyekat | 999999 |
+| 46748 | batuan periplutonik | 999999 |
+| 46749 | batuan permukaan | 999999 |
+| 46750 | batuan piroklastik | 999999 |
+| 46751 | batuan plutonik | 999999 |
+| 46752 | batuan sabak | 999999 |
+| 46753 | batuan sediaan | 999999 |
+| 46754 | batuan sedimen | 999999 |
+| 46755 | batuan sedimen kimiawi | 999999 |
+| 46756 | batuan tanggil | 999999 |
+| 46757 | batuan topi | 999999 |
+| 46758 | batuan tudung | 999999 |
+| 46759 | batuan ultrabasik | 999999 |
+| 46760 | batuan vulkanik | 999999 |
+| 46761 | batugeh | 999999 |
+| 46762 | batui | 999999 |
+| 46763 | batuk berdahak | 999999 |
+| 46764 | batuk berdengkur | 999999 |
+| 46765 | batuk berlendir | 999999 |
+| 46766 | batuk darah | 999999 |
+| 46767 | batuk efektif | 999999 |
+| 46768 | batuk kecil | 999999 |
+| 46769 | batuk kenel | 999999 |
+| 46770 | batuk kering | 999999 |
+| 46771 | batuk lelah | 999999 |
+| 46772 | batuk pilek | 999999 |
+| 46773 | batuk rejan | 999999 |
+| 46774 | batuk-batuk | 999999 |
+| 46775 | batuk-batuk kambing | 999999 |
+| 46776 | batulele | 999999 |
+| 46777 | batuley | 999999 |
+| 46778 | batumbang | 999999 |
+| 46779 | batumeni | 999999 |
+| 46780 | batumin | 999999 |
+| 46781 | batun | 999999 |
+| 46782 | batun apui | 999999 |
+| 46783 | batunak | 999999 |
+| 46784 | batunase | 999999 |
+| 46785 | batung | 999999 |
+| 46786 | batung bertulis | 999999 |
+| 46787 | batung kijang | 999999 |
+| 46788 | batung-batung | 999999 |
+| 46789 | batuori | 999999 |
+| 46790 | baturbenua | 999999 |
+| 46791 | batut | 999999 |
+| 46792 | batutara | 999999 |
+| 46793 | batutu | 999999 |
+| 46794 | batutui | 999999 |
+| 46795 | batuwa | 999999 |
+| 46796 | bau ale | 999999 |
+| 46797 | bau apak | 999999 |
+| 46798 | bau busuk tidak berbangkai | 999999 |
+| 46799 | bau calok | 999999 |
+| 46800 | bau kecut | 999999 |
+| 46801 | bau kencur | 999999 |
+| 46802 | bau matahari | 999999 |
+| 46803 | bau mulut | 999999 |
+| 46804 | bau naga | 999999 |
+| 46805 | bau peapi | 999999 |
+| 46806 | bau tanah | 999999 |
+| 46807 | bau tangan | 999999 |
+| 46808 | bau tapik | 999999 |
+| 46809 | bau tuing-tuing | 999999 |
+| 46810 | bau-bau | 999999 |
+| 46811 | bau-bauan | 999999 |
+| 46812 | baud | 999999 |
+| 46813 | bauh | 999999 |
+| 46814 | bauji | 999999 |
+| 46815 | bauk | 999999 |
+| 46816 | bauka kumang | 999999 |
+| 46817 | bauksit | 999999 |
+| 46818 | baukup | 999999 |
+| 46819 | baul | 999999 |
+| 46820 | baula | 999999 |
+| 46821 | baulaco | 999999 |
+| 46822 | baulaweyan | 999999 |
+| 46823 | baulin | 999999 |
+| 46824 | baulu | 999999 |
+| 46825 | baum | 999999 |
+| 46826 | baun | 999999 |
+| 46827 | baung | 999999 |
+| 46828 | baung akar | 999999 |
+| 46829 | baung batu | 999999 |
+| 46830 | baung gantang | 999999 |
+| 46831 | baung kunyit | 999999 |
+| 46832 | baung pisang | 999999 |
+| 46833 | baung selo | 999999 |
+| 46834 | baung senggal | 999999 |
+| 46835 | bauntal | 999999 |
+| 46836 | baunya setahun pelayaran | 999999 |
+| 46837 | baur | 999999 |
+| 46838 | baur aliran | 999999 |
+| 46839 | baur anggah | 999999 |
+| 46840 | baur kail | 999999 |
+| 46841 | baur panah | 999999 |
+| 46842 | baur taut | 999999 |
+| 46843 | baura | 999999 |
+| 46844 | bauran | 999999 |
+| 46845 | bauran aset | 999999 |
+| 46846 | bauran eceran | 999999 |
+| 46847 | bauran pemasaran | 999999 |
+| 46848 | bauran promosi | 999999 |
+| 46849 | baureksa | 999999 |
+| 46850 | baurmin | 999999 |
+| 46851 | bauryah | 999999 |
+| 46852 | bausastra | 999999 |
+| 46853 | bausuku | 999999 |
+| 46854 | bausung | 999999 |
+| 46855 | baut angkur | 999999 |
+| 46856 | baut atap | 999999 |
+| 46857 | baut banjo | 999999 |
+| 46858 | baut batuan | 999999 |
+| 46859 | baut iknangit | 999999 |
+| 46860 | baut lintang | 999999 |
+| 46861 | baut mata | 999999 |
+| 46862 | baut pengencang | 999999 |
+| 46863 | baut pengunci | 999999 |
+| 46864 | baut penyetel | 999999 |
+| 46865 | bauwarna | 999999 |
+| 46866 | bauzi | 999999 |
+| 46867 | bavaria | 999999 |
+| 46868 | bavarois | 999999 |
+| 46869 | bawa moro | 999999 |
+| 46870 | bawa pulang | 999999 |
+| 46871 | bawaako | 999999 |
+| 46872 | bawaan angin | 999999 |
+| 46873 | bawaan benih | 999999 |
+| 46874 | bawaan orok | 999999 |
+| 46875 | bawaan tanah | 999999 |
+| 46876 | bawab | 999999 |
+| 46877 | bawah angin | 999999 |
+| 46878 | bawah laut | 999999 |
+| 46879 | bawah meja | 999999 |
+| 46880 | bawah sadar | 999999 |
+| 46881 | bawah tanah | 999999 |
+| 46882 | bawak | 999999 |
+| 46883 | bawakaraeng | 999999 |
+| 46884 | bawal hitam | 999999 |
+| 46885 | bawal laut | 999999 |
+| 46886 | bawal laut dalam | 999999 |
+| 46887 | bawal putih | 999999 |
+| 46888 | bawal tambak | 999999 |
+| 46889 | bawal tawar | 999999 |
+| 46890 | bawang bakung | 999999 |
+| 46891 | bawang batak | 999999 |
+| 46892 | bawang batu | 999999 |
+| 46893 | bawang benggala | 999999 |
+| 46894 | bawang bombai | 999999 |
+| 46895 | bawang cina | 999999 |
+| 46896 | bawang cung | 999999 |
+| 46897 | bawang daun | 999999 |
+| 46898 | bawang dayak | 999999 |
+| 46899 | bawang goreng | 999999 |
+| 46900 | bawang hitam | 999999 |
+| 46901 | bawang kating | 999999 |
+| 46902 | bawang merah | 999999 |
+| 46903 | bawang prei | 999999 |
+| 46904 | bawang putih | 999999 |
+| 46905 | bawang putih lanang | 999999 |
+| 46906 | bawang sabrang | 999999 |
+| 46907 | bawang sebrang | 999999 |
+| 46908 | bawang-bawangan | 999999 |
+| 46909 | bawar | 999999 |
+| 46910 | bawas | 999999 |
+| 46911 | bawasda | 999999 |
+| 46912 | bawasir | 999999 |
+| 46913 | bawaswara | 999999 |
+| 46914 | bawat | 999999 |
+| 46915 | bawau | 999999 |
+| 46916 | baweak | 999999 |
+| 46917 | bawera | 999999 |
+| 46918 | bawi ketik | 999999 |
+| 46919 | bawija | 999999 |
+| 46920 | bawis | 999999 |
+| 46921 | bawo | 999999 |
+| 46922 | bawokan | 999999 |
+| 46923 | bawon | 999999 |
+| 46924 | bawor | 999999 |
+| 46925 | bawu | 999999 |
+| 46926 | bawuik | 999999 |
+| 46927 | bawuk | 999999 |
+| 46928 | bawuleu | 999999 |
+| 46929 | bawusu | 999999 |
+| 46930 | bay tat | 999999 |
+| 46931 | baya mangap | 999999 |
+| 46932 | bayabah | 999999 |
+| 46933 | bayah | 999999 |
+| 46934 | bayai | 999999 |
+| 46935 | bayaitu | 999999 |
+| 46936 | bayam badak | 999999 |
+| 46937 | bayam duri | 999999 |
+| 46938 | bayam jepang | 999999 |
+| 46939 | bayam merah | 999999 |
+| 46940 | bayam putih | 999999 |
+| 46941 | bayam raja | 999999 |
+| 46942 | bayam-bayaman | 999999 |
+| 46943 | bayan-bayan | 999999 |
+| 46944 | bayang-bayang | 999999 |
+| 46945 | bayang-bayang disangka tubuh | 999999 |
+| 46946 | bayang-bayang sepanjang badan | 999999 |
+| 46947 | bayang-bayang sepanjang tubuh, selimut sepanjang badan | 999999 |
+| 46948 | bayang-bayang tidak sepanjang badan | 999999 |
+| 46949 | bayangan hujan | 999999 |
+| 46950 | bayangan maya | 999999 |
+| 46951 | bayangkang | 999999 |
+| 46952 | bayangkara | 999999 |
+| 46953 | bayangkari | 999999 |
+| 46954 | bayani | 999999 |
+| 46955 | bayar atas perintah | 999999 |
+| 46956 | bayar atas unjuk | 999999 |
+| 46957 | bayar belakang | 999999 |
+| 46958 | bayar per klik | 999999 |
+| 46959 | bayar per tayang | 999999 |
+| 46960 | bayar per telepon | 999999 |
+| 46961 | bayar piyaku | 999999 |
+| 46962 | bayar pramuat | 999999 |
+| 46963 | bayar segera pascamuat | 999999 |
+| 46964 | bayar-membayar | 999999 |
+| 46965 | bayas | 999999 |
+| 46966 | bayat | 999999 |
+| 46967 | bayata | 999999 |
+| 46968 | bayati | 999999 |
+| 46969 | bayau | 999999 |
+| 46970 | bayawa | 999999 |
+| 46971 | bayem | 999999 |
+| 46972 | bayeman | 999999 |
+| 46973 | bayen | 999999 |
+| 46974 | bayi bungkus | 999999 |
+| 46975 | bayi lahir lewat waktu | 999999 |
+| 46976 | bayi lahir mati | 999999 |
+| 46977 | bayi makrosomia | 999999 |
+| 46978 | bayi merah | 999999 |
+| 46979 | bayi prematur | 999999 |
+| 46980 | bayi tabung | 999999 |
+| 46981 | bayo | 999999 |
+| 46982 | bayo pangolat | 999999 |
+| 46983 | bayoi | 999999 |
+| 46984 | bayomah | 999999 |
+| 46985 | bayombo | 999999 |
+| 46986 | bayonet | 999999 |
+| 46987 | bayong | 999999 |
+| 46988 | bayuan | 999999 |
+| 46989 | bayuh | 999999 |
+| 46990 | bayuk | 999999 |
+| 46991 | bayun | 999999 |
+| 46992 | bayung | 999999 |
+| 46993 | bayungan | 999999 |
+| 46994 | bayur | 999999 |
+| 46995 | bayur laut | 999999 |
+| 46996 | bayut | 999999 |
+| 46997 | baz | 999999 |
+| 46998 | baza | 999999 |
+| 46999 | bazar amal | 999999 |
+| 47000 | bazar kue | 999999 |
+| 47001 | bazar ramadan | 999999 |
+| 47002 | bazar sembako | 999999 |
+| 47003 | bazari | 999999 |
+| 47004 | bazis | 999999 |
+| 47005 | baznas | 999999 |
+| 47006 | bazoka | 999999 |
+| 47007 | bb | 999999 |
+| 47008 | bbg | 999999 |
+| 47009 | bbi | 999999 |
+| 47010 | bbj | 999999 |
+| 47011 | bbk | 999999 |
+| 47012 | bbl | 999999 |
+| 47013 | bbler | 999999 |
+| 47014 | bblr | 999999 |
+| 47015 | bblsr | 999999 |
+| 47016 | bbltr | 999999 |
+| 47017 | bbm | 999999 |
+| 47018 | bbn | 999999 |
+| 47019 | bbn-kb | 999999 |
+| 47020 | bbp2tp | 999999 |
+| 47021 | bbppmpv bmti | 999999 |
+| 47022 | bbpptp | 999999 |
+| 47023 | bcb | 999999 |
+| 47024 | bcc | 999999 |
+| 47025 | bcg | 999999 |
+| 47026 | bd | 999999 |
+| 47027 | bdd | 999999 |
+| 47028 | bdg | 999999 |
+| 47029 | bdk. | 999999 |
+| 47030 | bdkt | 999999 |
+| 47031 | bdl | 999999 |
+| 47032 | bdn. | 999999 |
+| 47033 | bdo | 999999 |
+| 47034 | bdr | 999999 |
+| 47035 | bdrs | 999999 |
+| 47036 | be- | 999999 |
+| 47037 | be-bop | 999999 |
+| 47038 | bea akses bandara | 999999 |
+| 47039 | bea balik nama | 999999 |
+| 47040 | bea cukai | 999999 |
+| 47041 | bea ekspor | 999999 |
+| 47042 | bea emisi | 999999 |
+| 47043 | bea fasilitas | 999999 |
+| 47044 | bea impor | 999999 |
+| 47045 | bea keluar | 999999 |
+| 47046 | bea lelang | 999999 |
+| 47047 | bea masuk | 999999 |
+| 47048 | bea masuk antidumping | 999999 |
+| 47049 | bea masuk antidumping sementara | 999999 |
+| 47050 | bea masuk imbalan | 999999 |
+| 47051 | bea masuk imbalan sementara | 999999 |
+| 47052 | bea masuk tindakan pengamanan | 999999 |
+| 47053 | bea meterai | 999999 |
+| 47054 | bea pabean | 999999 |
+| 47055 | bea pelabuhan | 999999 |
+| 47056 | bea perolehan | 999999 |
+| 47057 | bea retribusi | 999999 |
+| 47058 | bea siswa | 999999 |
+| 47059 | bea warisan | 999999 |
+| 47060 | beabudo | 999999 |
+| 47061 | beachhead | 999999 |
+| 47062 | beamau | 999999 |
+| 47063 | beanggat | 999999 |
+| 47064 | beasiswa hibah | 999999 |
+| 47065 | beasiswa ikatan dinas | 999999 |
+| 47066 | beasiswa parsial | 999999 |
+| 47067 | beasiswa penuh | 999999 |
+| 47068 | beastudi | 999999 |
+| 47069 | beatifikasi | 999999 |
+| 47070 | beau geste | 999999 |
+| 47071 | beawiyata | 999999 |
+| 47072 | beba | 999999 |
+| 47073 | beba hehenge tuak | 999999 |
+| 47074 | beba lake | 999999 |
+| 47075 | bebada | 999999 |
+| 47076 | bebadi | 999999 |
+| 47077 | bebadong | 999999 |
+| 47078 | bebagan | 999999 |
+| 47079 | bebahan | 999999 |
+| 47080 | bebahunan | 999999 |
+| 47081 | bebai | 999999 |
+| 47082 | bebai maring | 999999 |
+| 47083 | bebainan | 999999 |
+| 47084 | bebak | 999999 |
+| 47085 | bebalai | 999999 |
+| 47086 | bebalam | 999999 |
+| 47087 | bebalan | 999999 |
+| 47088 | bebaleq | 999999 |
+| 47089 | bebali | 999999 |
+| 47090 | bebalon | 999999 |
+| 47091 | bebaluh | 999999 |
+| 47092 | bebalun | 999999 |
+| 47093 | bebalung | 999999 |
+| 47094 | beban aksial | 999999 |
+| 47095 | beban angin | 999999 |
+| 47096 | beban berat senggulung batu | 999999 |
+| 47097 | beban bukti | 999999 |
+| 47098 | beban dasar | 999999 |
+| 47099 | beban defisit | 999999 |
+| 47100 | beban ditangguhkan | 999999 |
+| 47101 | beban gandar | 999999 |
+| 47102 | beban gempa | 999999 |
+| 47103 | beban geser | 999999 |
+| 47104 | beban hidrolik | 999999 |
+| 47105 | beban hidup | 999999 |
+| 47106 | beban hujan | 999999 |
+| 47107 | beban kerja | 999999 |
+| 47108 | beban lateral | 999999 |
+| 47109 | beban lebih | 999999 |
+| 47110 | beban mati | 999999 |
+| 47111 | beban mental | 999999 |
+| 47112 | beban muatan | 999999 |
+| 47113 | beban pembuktian | 999999 |
+| 47114 | beban pencemaran | 999999 |
+| 47115 | beban penyusutan | 999999 |
+| 47116 | beban permukaan | 999999 |
+| 47117 | beban pikiran | 999999 |
+| 47118 | beban puncak | 999999 |
+| 47119 | beban radial | 999999 |
+| 47120 | beban statis | 999999 |
+| 47121 | beban studi | 999999 |
+| 47122 | beban tambahan | 999999 |
+| 47123 | beban terpusat | 999999 |
+| 47124 | beban tetap | 999999 |
+| 47125 | beban tumpu | 999999 |
+| 47126 | bebandos | 999999 |
+| 47127 | bebang | 999999 |
+| 47128 | bebangkit | 999999 |
+| 47129 | bebangkui | 999999 |
+| 47130 | bebangun | 999999 |
+| 47131 | bebanjor | 999999 |
+| 47132 | bebantenan | 999999 |
+| 47133 | bebar | 999999 |
+| 47134 | bebarin | 999999 |
+| 47135 | bebarit | 999999 |
+| 47136 | bebarongan | 999999 |
+| 47137 | bebarongan gelung | 999999 |
+| 47138 | bebaru | 999999 |
+| 47139 | bebarumtuan | 999999 |
+| 47140 | bebas aktif | 999999 |
+| 47141 | bebas alkohol | 999999 |
+| 47142 | bebas banjir | 999999 |
+| 47143 | bebas bea | 999999 |
+| 47144 | bebas bea masuk | 999999 |
+| 47145 | bebas becak | 999999 |
+| 47146 | bebas bersyarat | 999999 |
+| 47147 | bebas biaya | 999999 |
+| 47148 | bebas biaya ke atas kapal | 999999 |
+| 47149 | bebas biaya ke atas kereta api | 999999 |
+| 47150 | bebas biaya ke dalam pesawat | 999999 |
+| 47151 | bebas biaya ke sisi kapal | 999999 |
+| 47152 | bebas bidan | 999999 |
+| 47153 | bebas boraks | 999999 |
+| 47154 | bebas cukai | 999999 |
+| 47155 | bebas dempul | 999999 |
+| 47156 | bebas formalin | 999999 |
+| 47157 | bebas ganjil genap | 999999 |
+| 47158 | bebas genggam | 999999 |
+| 47159 | bebas gluten | 999999 |
+| 47160 | bebas hambatan | 999999 |
+| 47161 | bebas jerawat | 999999 |
+| 47162 | bebas kafein | 999999 |
+| 47163 | bebas ketombe | 999999 |
+| 47164 | bebas konteks | 999999 |
+| 47165 | bebas merkuri | 999999 |
+| 47166 | bebas murni | 999999 |
+| 47167 | bebas nilai | 999999 |
+| 47168 | bebas ongkir | 999999 |
+| 47169 | bebas pajak | 999999 |
+| 47170 | bebas parkir | 999999 |
+| 47171 | bebas pilih | 999999 |
+| 47172 | bebas pulsa | 999999 |
+| 47173 | bebas pungli | 999999 |
+| 47174 | bebas risiko penahanan dan perampasan | 999999 |
+| 47175 | bebas rokok | 999999 |
+| 47176 | bebas royalti | 999999 |
+| 47177 | bebas tangan | 999999 |
+| 47178 | bebas transfer | 999999 |
+| 47179 | bebas tugas | 999999 |
+| 47180 | bebas uang muka | 999999 |
+| 47181 | bebas uang pangkal | 999999 |
+| 47182 | bebas visa | 999999 |
+| 47183 | bebasan | 999999 |
+| 47184 | bebaso | 999999 |
+| 47185 | bebat | 999999 |
+| 47186 | bebatan | 999999 |
+| 47187 | bebatur | 999999 |
+| 47188 | bebauan | 999999 |
+| 47189 | bebayo | 999999 |
+| 47190 | bebea | 999999 |
+| 47191 | bebean | 999999 |
+| 47192 | bebeb | 999999 |
+| 47193 | bebecek | 999999 |
+| 47194 | bebed kalang | 999999 |
+| 47195 | bebedakan | 999999 |
+| 47196 | bebeg | 999999 |
+| 47197 | bebegig | 999999 |
+| 47198 | bebeh | 999999 |
+| 47199 | bebehuak | 999999 |
+| 47200 | bebek belang kalung | 999999 |
+| 47201 | bebek bulu sikep | 999999 |
+| 47202 | bebek bumbu hitam | 999999 |
+| 47203 | bebek cemaning | 999999 |
+| 47204 | bebek diwuruki nglangi | 999999 |
+| 47205 | bebek lumpuh | 999999 |
+| 47206 | bebek madura | 999999 |
+| 47207 | bebek mandarin | 999999 |
+| 47208 | bebek mungsuh meliwis | 999999 |
+| 47209 | bebek mungsuh mliwis | 999999 |
+| 47210 | bebek paleko | 999999 |
+| 47211 | bebek peking | 999999 |
+| 47212 | bebek putih jambul | 999999 |
+| 47213 | bebek sebulu-bulu | 999999 |
+| 47214 | bebek selem | 999999 |
+| 47215 | bebek sumbian | 999999 |
+| 47216 | bebek-bebekan | 999999 |
+| 47217 | bebeke | 999999 |
+| 47218 | bebekel | 999999 |
+| 47219 | bebekisme | 999999 |
+| 47220 | bebeksan | 999999 |
+| 47221 | bebel | 999999 |
+| 47222 | bebelang | 999999 |
+| 47223 | bebelen | 999999 |
+| 47224 | bebelik | 999999 |
+| 47225 | bebeluhuk | 999999 |
+| 47226 | bebeluk | 999999 |
+| 47227 | bebenah | 999999 |
+| 47228 | bebence | 999999 |
+| 47229 | bebeng | 999999 |
+| 47230 | bebengeiyo | 999999 |
+| 47231 | bebenjit | 999999 |
+| 47232 | beberan | 999999 |
+| 47233 | beberas | 999999 |
+| 47234 | beberasan | 999999 |
+| 47235 | bebercak | 999999 |
+| 47236 | beberes | 999999 |
+| 47237 | beberi | 999999 |
+| 47238 | beberkas-berkas | 999999 |
+| 47239 | beberlik | 999999 |
+| 47240 | beberok | 999999 |
+| 47241 | beberok terung | 999999 |
+| 47242 | bebersih | 999999 |
+| 47243 | beberuk | 999999 |
+| 47244 | beberut | 999999 |
+| 47245 | bebesan | 999999 |
+| 47246 | bebesaran | 999999 |
+| 47247 | bebet | 999999 |
+| 47248 | bebetang | 999999 |
+| 47249 | bebetek | 999999 |
+| 47250 | bebetok | 999999 |
+| 47251 | bebeton | 999999 |
+| 47252 | bebeye | 999999 |
+| 47253 | bebijian | 999999 |
+| 47254 | bebinti | 999999 |
+| 47255 | bebisik nguwuh-uwuh | 999999 |
+| 47256 | beboan | 999999 |
+| 47257 | bebodoran | 999999 |
+| 47258 | bebondan | 999999 |
+| 47259 | bebondresan | 999999 |
+| 47260 | bebop | 999999 |
+| 47261 | bebotoh | 999999 |
+| 47262 | bebrayan | 999999 |
+| 47263 | bebrek | 999999 |
+| 47264 | bebtom | 999999 |
+| 47265 | bebu | 999999 |
+| 47266 | bebuahan | 999999 |
+| 47267 | bebuang | 999999 |
+| 47268 | bebuangan | 999999 |
+| 47269 | bebuaye | 999999 |
+| 47270 | bebubus batu | 999999 |
+| 47271 | bebucu | 999999 |
+| 47272 | bebuh | 999999 |
+| 47273 | bebukhih | 999999 |
+| 47274 | bebukitan | 999999 |
+| 47275 | bebuku | 999999 |
+| 47276 | bebulan | 999999 |
+| 47277 | bebulu | 999999 |
+| 47278 | bebulun | 999999 |
+| 47279 | bebulus | 999999 |
+| 47280 | bebunga | 999999 |
+| 47281 | bebungaan | 999999 |
+| 47282 | bebunyian | 999999 |
+| 47283 | beburai | 999999 |
+| 47284 | beca | 999999 |
+| 47285 | becak dayung | 999999 |
+| 47286 | becak kayuh | 999999 |
+| 47287 | becak listrik | 999999 |
+| 47288 | becak motor | 999999 |
+| 47289 | becak-becakan | 999999 |
+| 47290 | becakayu | 999999 |
+| 47291 | becangek | 999999 |
+| 47292 | becebah | 999999 |
+| 47293 | becekan | 999999 |
+| 47294 | beceng | 999999 |
+| 47295 | becermin | 999999 |
+| 47296 | becermin bangkai | 999999 |
+| 47297 | becermin di air keruh | 999999 |
+| 47298 | beci | 999999 |
+| 47299 | becih | 999999 |
+| 47300 | becik | 999999 |
+| 47301 | becik ketitik ala ketara | 999999 |
+| 47302 | becocok | 999999 |
+| 47303 | becok | 999999 |
+| 47304 | becolok | 999999 |
+| 47305 | becquerel | 999999 |
+| 47306 | becuk | 999999 |
+| 47307 | beda bersama | 999999 |
+| 47308 | beda frekuensi | 999999 |
+| 47309 | beda himpunan | 999999 |
+| 47310 | beda mundur | 999999 |
+| 47311 | beda mutlak | 999999 |
+| 47312 | beda persekutuan | 999999 |
+| 47313 | beda potensial | 999999 |
+| 47314 | beda tipis | 999999 |
+| 47315 | beda-beda pandumaning dumadi | 999999 |
+| 47316 | bedabung | 999999 |
+| 47317 | bedah bariatrik | 999999 |
+| 47318 | bedah beku | 999999 |
+| 47319 | bedah buku | 999999 |
+| 47320 | bedah bumi | 999999 |
+| 47321 | bedah digestif | 999999 |
+| 47322 | bedah epilepsi | 999999 |
+| 47323 | bedah estetika | 999999 |
+| 47324 | bedah jantung | 999999 |
+| 47325 | bedah kardiotoraks | 999999 |
+| 47326 | bedah kosmetik | 999999 |
+| 47327 | bedah krio | 999999 |
+| 47328 | bedah laparoskopi | 999999 |
+| 47329 | bedah listrik | 999999 |
+| 47330 | bedah mayat | 999999 |
+| 47331 | bedah mayat anatomis | 999999 |
+| 47332 | bedah mayat klinis | 999999 |
+| 47333 | bedah mayor | 999999 |
+| 47334 | bedah mikrobiologi | 999999 |
+| 47335 | bedah minimal invasif | 999999 |
+| 47336 | bedah minor | 999999 |
+| 47337 | bedah mulut | 999999 |
+| 47338 | bedah onkologi | 999999 |
+| 47339 | bedah ortognatik | 999999 |
+| 47340 | bedah ortopedis | 999999 |
+| 47341 | bedah paliatif | 999999 |
+| 47342 | bedah perut | 999999 |
+| 47343 | bedah plastik | 999999 |
+| 47344 | bedah profilaksis | 999999 |
+| 47345 | bedah refraktif | 999999 |
+| 47346 | bedah robotik | 999999 |
+| 47347 | bedah rumah | 999999 |
+| 47348 | bedah sesar | 999999 |
+| 47349 | bedah toraks | 999999 |
+| 47350 | bedah tulang | 999999 |
+| 47351 | bedah urologi | 999999 |
+| 47352 | bedah vaskular | 999999 |
+| 47353 | bedahan | 999999 |
+| 47354 | bedahulu | 999999 |
+| 47355 | bedak bayi | 999999 |
+| 47356 | bedak cair | 999999 |
+| 47357 | bedak dingin | 999999 |
+| 47358 | bedak gabung | 999999 |
+| 47359 | bedak lotong | 999999 |
+| 47360 | bedak mandi | 999999 |
+| 47361 | bedak mayat | 999999 |
+| 47362 | bedak padat | 999999 |
+| 47363 | bedak serbuk | 999999 |
+| 47364 | bedak setan | 999999 |
+| 47365 | bedak tabur | 999999 |
+| 47366 | bedak transparan | 999999 |
+| 47367 | bedak tubuh | 999999 |
+| 47368 | bedak tumpat | 999999 |
+| 47369 | bedak wangi | 999999 |
+| 47370 | bedakbida | 999999 |
+| 47371 | bedal | 999999 |
+| 47372 | bedalong | 999999 |
+| 47373 | bedama | 999999 |
+| 47374 | bedan | 999999 |
+| 47375 | bedana | 999999 |
+| 47376 | bedanau | 999999 |
+| 47377 | bedande | 999999 |
+| 47378 | bedano | 999999 |
+| 47379 | bedapur | 999999 |
+| 47380 | bedar | 999999 |
+| 47381 | bedares | 999999 |
+| 47382 | bedaru | 999999 |
+| 47383 | bedas | 999999 |
+| 47384 | bedawang | 999999 |
+| 47385 | bedawang nala | 999999 |
+| 47386 | bedawi | 999999 |
+| 47387 | bedaya | 999999 |
+| 47388 | bedayan | 999999 |
+| 47389 | bedayau | 999999 |
+| 47390 | bedebah | 999999 |
+| 47391 | bedebut | 999999 |
+| 47392 | bededai | 999999 |
+| 47393 | bededek | 999999 |
+| 47394 | bedegap | 999999 |
+| 47395 | bedegong | 999999 |
+| 47396 | bedegul | 999999 |
+| 47397 | bedekang | 999999 |
+| 47398 | bedekir | 999999 |
+| 47399 | bedel | 999999 |
+| 47400 | bedelaung | 999999 |
+| 47401 | bedelep | 999999 |
+| 47402 | bedelup | 999999 |
+| 47403 | bedemping | 999999 |
+| 47404 | bedena | 999999 |
+| 47405 | bedeng | 999999 |
+| 47406 | bedengan | 999999 |
+| 47407 | bedenyap | 999999 |
+| 47408 | bedenyes | 999999 |
+| 47409 | bederis | 999999 |
+| 47410 | bederma | 999999 |
+| 47411 | bederop | 999999 |
+| 47412 | bedes | 999999 |
+| 47413 | bedesut | 999999 |
+| 47414 | bedi uta | 999999 |
+| 47415 | bediang | 999999 |
+| 47416 | bediding | 999999 |
+| 47417 | bedigasan | 999999 |
+| 47418 | bedih | 999999 |
+| 47419 | bedil | 999999 |
+| 47420 | bedil besar | 999999 |
+| 47421 | bedil buluh | 999999 |
+| 47422 | bedil pekatu | 999999 |
+| 47423 | bedil sorolok | 999999 |
+| 47424 | bedil-bedal | 999999 |
+| 47425 | bedil-bedilan | 999999 |
+| 47426 | bedincak | 999999 |
+| 47427 | bedinde | 999999 |
+| 47428 | bediom | 999999 |
+| 47429 | bedo | 999999 |
+| 47430 | bedoanas | 999999 |
+| 47431 | bedodo | 999999 |
+| 47432 | bedodong | 999999 |
+| 47433 | bedog | 999999 |
+| 47434 | bedol | 999999 |
+| 47435 | bedol bendungan | 999999 |
+| 47436 | bedol desa | 999999 |
+| 47437 | bedol jejer | 999999 |
+| 47438 | bedol kayon | 999999 |
+| 47439 | bedol pusaka | 999999 |
+| 47440 | bedol santri | 999999 |
+| 47441 | bedolan | 999999 |
+| 47442 | bedomo | 999999 |
+| 47443 | bedondotan | 999999 |
+| 47444 | bedong | 999999 |
+| 47445 | bedongklang | 999999 |
+| 47446 | bedor | 999999 |
+| 47447 | bedu | 999999 |
+| 47448 | bedudak | 999999 |
+| 47449 | bedudugan | 999999 |
+| 47450 | beduduk | 999999 |
+| 47451 | bedugang | 999999 |
+| 47452 | beduk | 999999 |
+| 47453 | beduk begadang | 999999 |
+| 47454 | bedukang | 999999 |
+| 47455 | bedung | 999999 |
+| 47456 | bedungan | 999999 |
+| 47457 | beduruk | 999999 |
+| 47458 | bef | 999999 |
+| 47459 | befak | 999999 |
+| 47460 | bega | 999999 |
+| 47461 | begagit | 999999 |
+| 47462 | begah | 999999 |
+| 47463 | begajulan | 999999 |
+| 47464 | begak | 999999 |
+| 47465 | begal bokong | 999999 |
+| 47466 | begal payudara | 999999 |
+| 47467 | begalan | 999999 |
+| 47468 | begamol | 999999 |
+| 47469 | began | 999999 |
+| 47470 | begana | 999999 |
+| 47471 | begana-begini | 999999 |
+| 47472 | begandai | 999999 |
+| 47473 | begandering | 999999 |
+| 47474 | begandring | 999999 |
+| 47475 | beganjal | 999999 |
+| 47476 | begantang asap | 999999 |
+| 47477 | begap | 999999 |
+| 47478 | begar | 999999 |
+| 47479 | begasi | 999999 |
+| 47480 | begasingan | 999999 |
+| 47481 | begawai | 999999 |
+| 47482 | begawan | 999999 |
+| 47483 | begawan ekonomi | 999999 |
+| 47484 | begawan wisrowo | 999999 |
+| 47485 | begawe | 999999 |
+| 47486 | begawi | 999999 |
+| 47487 | begayak | 999999 |
+| 47488 | begayel | 999999 |
+| 47489 | bege | 999999 |
+| 47490 | begeap | 999999 |
+| 47491 | begedabot | 999999 |
+| 47492 | begegantung | 999999 |
+| 47493 | begeh | 999999 |
+| 47494 | begejekan | 999999 |
+| 47495 | begel | 999999 |
+| 47496 | begeng | 999999 |
+| 47497 | begenjik | 999999 |
+| 47498 | begerbong | 999999 |
+| 47499 | begerehan | 999999 |
+| 47500 | begeridau | 999999 |
+| 47501 | begerire | 999999 |
+| 47502 | begerlip | 999999 |
+| 47503 | begerujuk | 999999 |
+| 47504 | begetes | 999999 |
+| 47505 | beggar look | 999999 |
+| 47506 | begibung | 999999 |
+| 47507 | begijol | 999999 |
+| 47508 | begimana | 999999 |
+| 47509 | begina | 999999 |
+| 47510 | beginggu | 999999 |
+| 47511 | beginjan | 999999 |
+| 47512 | begire | 999999 |
+| 47513 | begita-begitu | 999999 |
+| 47514 | begitu pun | 999999 |
+| 47515 | begja kemayangan | 999999 |
+| 47516 | begle | 999999 |
+| 47517 | begobego | 999999 |
+| 47518 | begoco | 999999 |
+| 47519 | begog | 999999 |
+| 47520 | begomi | 999999 |
+| 47521 | begonia | 999999 |
+| 47522 | begonondo | 999999 |
+| 47523 | begor | 999999 |
+| 47524 | begote | 999999 |
+| 47525 | begowat | 999999 |
+| 47526 | begoyo | 999999 |
+| 47527 | begrip | 999999 |
+| 47528 | begu | 999999 |
+| 47529 | begu ganjang | 999999 |
+| 47530 | beguguk ngutha waton | 999999 |
+| 47531 | beguk | 999999 |
+| 47532 | beguk anjing | 999999 |
+| 47533 | beguk ketangkai | 999999 |
+| 47534 | begum | 999999 |
+| 47535 | begundal | 999999 |
+| 47536 | begunten | 999999 |
+| 47537 | begupal | 999999 |
+| 47538 | beh | 999999 |
+| 47539 | beha | 999999 |
+| 47540 | behandel | 999999 |
+| 47541 | behas hambaruan | 999999 |
+| 47542 | behas maru | 999999 |
+| 47543 | behcet | 999999 |
+| 47544 | behelai | 999999 |
+| 47545 | behempas | 999999 |
+| 47546 | behena | 999999 |
+| 47547 | beheru | 999999 |
+| 47548 | behet | 999999 |
+| 47549 | behido | 999999 |
+| 47550 | behina | 999999 |
+| 47551 | behusik | 999999 |
+| 47552 | beib | 999999 |
+| 47553 | beibe | 999999 |
+| 47554 | beibel | 999999 |
+| 47555 | beige | 999999 |
+| 47556 | beignet | 999999 |
+| 47557 | beit | 999999 |
+| 47558 | bej | 999999 |
+| 47559 | bejako | 999999 |
+| 47560 | bejambu | 999999 |
+| 47561 | bejana baptis | 999999 |
+| 47562 | bejana barometer | 999999 |
+| 47563 | bejana berhubungan | 999999 |
+| 47564 | bejana kemuliaan | 999999 |
+| 47565 | bejana pembasuhan | 999999 |
+| 47566 | bejandeh | 999999 |
+| 47567 | bejango | 999999 |
+| 47568 | bejawe | 999999 |
+| 47569 | beje | 999999 |
+| 47570 | bejege | 999999 |
+| 47571 | bejek | 999999 |
+| 47572 | bejel | 999999 |
+| 47573 | bejelangket | 999999 |
+| 47574 | bejera | 999999 |
+| 47575 | bejermang | 999999 |
+| 47576 | beji di tikus, nunu di bilik | 999999 |
+| 47577 | bejibun | 999999 |
+| 47578 | bek kanan | 999999 |
+| 47579 | bek kiri | 999999 |
+| 47580 | bek lawan | 999999 |
+| 47581 | bek sayap | 999999 |
+| 47582 | bek tengah | 999999 |
+| 47583 | beka | 999999 |
+| 47584 | beka buluh | 999999 |
+| 47585 | bekadu | 999999 |
+| 47586 | bekah | 999999 |
+| 47587 | bekai | 999999 |
+| 47588 | bekailak | 999999 |
+| 47589 | bekait idung | 999999 |
+| 47590 | bekakak | 999999 |
+| 47591 | bekakas | 999999 |
+| 47592 | bekakrakan | 999999 |
+| 47593 | bekal akhirat | 999999 |
+| 47594 | bekal kubur | 999999 |
+| 47595 | bekal pengetahuan | 999999 |
+| 47596 | bekal-bekalan | 999999 |
+| 47597 | bekam | 999999 |
+| 47598 | bekam angin | 999999 |
+| 47599 | bekam tanduk | 999999 |
+| 47600 | bekamal | 999999 |
+| 47601 | bekan | 999999 |
+| 47602 | bekanan | 999999 |
+| 47603 | bekang | 999999 |
+| 47604 | bekangdam | 999999 |
+| 47605 | bekangin | 999999 |
+| 47606 | bekantan | 999999 |
+| 47607 | bekanyak | 999999 |
+| 47608 | bekap | 999999 |
+| 47609 | bekapan | 999999 |
+| 47610 | bekarang | 999999 |
+| 47611 | bekarat | 999999 |
+| 47612 | bekas luka | 999999 |
+| 47613 | bekas tangan | 999999 |
+| 47614 | bekas tubuh | 999999 |
+| 47615 | bekasam | 999999 |
+| 47616 | bekasang | 999999 |
+| 47617 | bekat | 999999 |
+| 47618 | bekatul | 999999 |
+| 47619 | bekau | 999999 |
+| 47620 | bekaur | 999999 |
+| 47621 | bekawat | 999999 |
+| 47622 | bekawo | 999999 |
+| 47623 | bekbekil | 999999 |
+| 47624 | beke | 999999 |
+| 47625 | bekebinekaan | 999999 |
+| 47626 | bekecik | 999999 |
+| 47627 | beked | 999999 |
+| 47628 | bekede | 999999 |
+| 47629 | bekededer | 999999 |
+| 47630 | bekeg | 999999 |
+| 47631 | bekei | 999999 |
+| 47632 | bekekok | 999999 |
+| 47633 | bekel | 999999 |
+| 47634 | bekel bayangkara | 999999 |
+| 47635 | bekelenyer | 999999 |
+| 47636 | bekembueh | 999999 |
+| 47637 | bekeni | 999999 |
+| 47638 | bekepale | 999999 |
+| 47639 | beker | 999999 |
+| 47640 | bekerdom-kerdom | 999999 |
+| 47641 | bekere | 999999 |
+| 47642 | bekeris | 999999 |
+| 47643 | bekerja bakti | 999999 |
+| 47644 | bekerja dari rumah | 999999 |
+| 47645 | bekerja sama | 999999 |
+| 47646 | bekerjap-kerjap | 999999 |
+| 47647 | bekerlapan | 999999 |
+| 47648 | bekerling | 999999 |
+| 47649 | bekerlip | 999999 |
+| 47650 | bekerlipan | 999999 |
+| 47651 | bekerma | 999999 |
+| 47652 | bekernyut | 999999 |
+| 47653 | bekernyutan | 999999 |
+| 47654 | bekersik | 999999 |
+| 47655 | bekertak | 999999 |
+| 47656 | bekertak-kertak | 999999 |
+| 47657 | bekertas | 999999 |
+| 47658 | beketep | 999999 |
+| 47659 | beketet | 999999 |
+| 47660 | bekhuit | 999999 |
+| 47661 | bekhung | 999999 |
+| 47662 | beki | 999999 |
+| 47663 | bekikuk | 999999 |
+| 47664 | bekil | 999999 |
+| 47665 | bekile | 999999 |
+| 47666 | beking | 999999 |
+| 47667 | bekingan | 999999 |
+| 47668 | bekintangon | 999999 |
+| 47669 | bekisai | 999999 |
+| 47670 | bekisar | 999999 |
+| 47671 | bekise | 999999 |
+| 47672 | bekisting | 999999 |
+| 47673 | bekkan | 999999 |
+| 47674 | bekken | 999999 |
+| 47675 | bekleding | 999999 |
+| 47676 | bekles | 999999 |
+| 47677 | beklit | 999999 |
+| 47678 | bekmat | 999999 |
+| 47679 | bekok | 999999 |
+| 47680 | bekol | 999999 |
+| 47681 | bekonai | 999999 |
+| 47682 | bekpal | 999999 |
+| 47683 | bekraf | 999999 |
+| 47684 | bekreh | 999999 |
+| 47685 | beksa | 999999 |
+| 47686 | beksan | 999999 |
+| 47687 | beksan peksi | 999999 |
+| 47688 | beksan rangin | 999999 |
+| 47689 | beksi | 999999 |
+| 47690 | bektim | 999999 |
+| 47691 | bekuan | 999999 |
+| 47692 | bekuan permanen | 999999 |
+| 47693 | bekuang | 999999 |
+| 47694 | bekuit | 999999 |
+| 47695 | bekuk | 999999 |
+| 47696 | bekuku | 999999 |
+| 47697 | bekukung | 999999 |
+| 47698 | bekukur | 999999 |
+| 47699 | bekumbah | 999999 |
+| 47700 | bekumbok | 999999 |
+| 47701 | bekundai | 999999 |
+| 47702 | bekur | 999999 |
+| 47703 | bel alarm | 999999 |
+| 47704 | bel pintu | 999999 |
+| 47705 | bel sema | 999999 |
+| 47706 | bel- | 999999 |
+| 47707 | bela diri | 999999 |
+| 47708 | bela negara | 999999 |
+| 47709 | bela sungkawa | 999999 |
+| 47710 | belabak | 999999 |
+| 47711 | belabakin | 999999 |
+| 47712 | belabang | 999999 |
+| 47713 | belabar | 999999 |
+| 47714 | belabas | 999999 |
+| 47715 | belabohan | 999999 |
+| 47716 | belabor | 999999 |
+| 47717 | belabuk | 999999 |
+| 47718 | belacak | 999999 |
+| 47719 | belacan | 999999 |
+| 47720 | belacang | 999999 |
+| 47721 | belacu | 999999 |
+| 47722 | belada | 999999 |
+| 47723 | beladau | 999999 |
+| 47724 | beladona | 999999 |
+| 47725 | beladu | 999999 |
+| 47726 | beladus | 999999 |
+| 47727 | belae | 999999 |
+| 47728 | belagu | 999999 |
+| 47729 | belah betung | 999999 |
+| 47730 | belah bubung | 999999 |
+| 47731 | belah buluh | 999999 |
+| 47732 | belah dada | 999999 |
+| 47733 | belah duren | 999999 |
+| 47734 | belah gundu | 999999 |
+| 47735 | belah jering | 999999 |
+| 47736 | belah kedaton | 999999 |
+| 47737 | belah ketupat | 999999 |
+| 47738 | belah krol | 999999 |
+| 47739 | belah mulut | 999999 |
+| 47740 | belah purnama raya | 999999 |
+| 47741 | belah semangka | 999999 |
+| 47742 | belah-belah | 999999 |
+| 47743 | belahak | 999999 |
+| 47744 | belahan diri | 999999 |
+| 47745 | belahan dunia | 999999 |
+| 47746 | belahan jiwa | 999999 |
+| 47747 | belahan selatan | 999999 |
+| 47748 | belahan utara | 999999 |
+| 47749 | belahong | 999999 |
+| 47750 | belai | 999999 |
+| 47751 | belajar aktif | 999999 |
+| 47752 | belajar di yg pintar, berguru di yg pandai | 999999 |
+| 47753 | belajar insidental | 999999 |
+| 47754 | belajar jarak jauh | 999999 |
+| 47755 | belajar kelompok | 999999 |
+| 47756 | belajar laten | 999999 |
+| 47757 | belajar mandiri | 999999 |
+| 47758 | belajar tuntas | 999999 |
+| 47759 | belak | 999999 |
+| 47760 | belakak | 999999 |
+| 47761 | belakang hari | 999999 |
+| 47762 | belakang layar | 999999 |
+| 47763 | belakang parang lagi jika diasah niscaya tajam | 999999 |
+| 47764 | belakang tangan | 999999 |
+| 47765 | belakin | 999999 |
+| 47766 | belako | 999999 |
+| 47767 | belalah | 999999 |
+| 47768 | belalai air | 999999 |
+| 47769 | belalai gajah | 999999 |
+| 47770 | belalak | 999999 |
+| 47771 | belalakan | 999999 |
+| 47772 | belalang dapat menuai | 999999 |
+| 47773 | belalang daun | 999999 |
+| 47774 | belalang disangka elang | 999999 |
+| 47775 | belalang hendak menjadi elang | 999999 |
+| 47776 | belalang hijau | 999999 |
+| 47777 | belalang kayu | 999999 |
+| 47778 | belalang kembara | 999999 |
+| 47779 | belalang kukus | 999999 |
+| 47780 | belalang pelangi | 999999 |
+| 47781 | belalang sembah | 999999 |
+| 47782 | belalang sentadu | 999999 |
+| 47783 | belalau | 999999 |
+| 47784 | belaleha loi | 999999 |
+| 47785 | belalek | 999999 |
+| 47786 | belali | 999999 |
+| 47787 | belalit | 999999 |
+| 47788 | belaluk | 999999 |
+| 47789 | belaluq | 999999 |
+| 47790 | belam | 999999 |
+| 47791 | belam api | 999999 |
+| 47792 | belambang | 999999 |
+| 47793 | belan | 999999 |
+| 47794 | belan bakriat | 999999 |
+| 47795 | belanai | 999999 |
+| 47796 | belanak | 999999 |
+| 47797 | belanak bermain di atas karang | 999999 |
+| 47798 | belanak merah | 999999 |
+| 47799 | belanat | 999999 |
+| 47800 | belanda depok | 999999 |
+| 47801 | belanda hitam | 999999 |
+| 47802 | belandang | 999999 |
+| 47803 | belandar | 999999 |
+| 47804 | belandar kendit | 999999 |
+| 47805 | belandar pamidangan | 999999 |
+| 47806 | belandar pengarak | 999999 |
+| 47807 | belandong | 999999 |
+| 47808 | belandongan | 999999 |
+| 47809 | belandung | 999999 |
+| 47810 | belang bentong | 999999 |
+| 47811 | belang kambingan | 999999 |
+| 47812 | belang pelangi | 999999 |
+| 47813 | belang-belang | 999999 |
+| 47814 | belanga | 999999 |
+| 47815 | belangah | 999999 |
+| 47816 | belanger | 999999 |
+| 47817 | belanggur | 999999 |
+| 47818 | belangir | 999999 |
+| 47819 | belangiran | 999999 |
+| 47820 | belangkas | 999999 |
+| 47821 | belangkin | 999999 |
+| 47822 | belangko | 999999 |
+| 47823 | belangkon | 999999 |
+| 47824 | belangun | 999999 |
+| 47825 | belanir | 999999 |
+| 47826 | belanja angin | 999999 |
+| 47827 | belanja bantuan sosial | 999999 |
+| 47828 | belanja barang | 999999 |
+| 47829 | belanja bidan | 999999 |
+| 47830 | belanja daerah | 999999 |
+| 47831 | belanja dapur | 999999 |
+| 47832 | belanja daring | 999999 |
+| 47833 | belanja hibah | 999999 |
+| 47834 | belanja konsumen | 999999 |
+| 47835 | belanja maraton | 999999 |
+| 47836 | belanja mati | 999999 |
+| 47837 | belanja menetek | 999999 |
+| 47838 | belanja mengikat | 999999 |
+| 47839 | belanja menyusu | 999999 |
+| 47840 | belanja modal | 999999 |
+| 47841 | belanja negara | 999999 |
+| 47842 | belanja nonoperasional | 999999 |
+| 47843 | belanja operasional | 999999 |
+| 47844 | belanja pegawai | 999999 |
+| 47845 | belanja pemerintah pusat | 999999 |
+| 47846 | belanja tidak mengikat | 999999 |
+| 47847 | belanja tubuh | 999999 |
+| 47848 | belanja wajib | 999999 |
+| 47849 | belanjor | 999999 |
+| 47850 | belansai | 999999 |
+| 47851 | belansir | 999999 |
+| 47852 | belantahan | 999999 |
+| 47853 | belantai | 999999 |
+| 47854 | belantan | 999999 |
+| 47855 | belantik | 999999 |
+| 47856 | belantika | 999999 |
+| 47857 | belantuk | 999999 |
+| 47858 | belaong | 999999 |
+| 47859 | belar | 999999 |
+| 47860 | belarak | 999999 |
+| 47861 | belarasa | 999999 |
+| 47862 | belas kasih | 999999 |
+| 47863 | belas kasihan | 999999 |
+| 47864 | belas kleas | 999999 |
+| 47865 | belasah | 999999 |
+| 47866 | belasak | 999999 |
+| 47867 | belase | 999999 |
+| 47868 | belasong | 999999 |
+| 47869 | belasting | 999999 |
+| 47870 | belasut | 999999 |
+| 47871 | belat | 999999 |
+| 47872 | belat angkit-angkit | 999999 |
+| 47873 | belat-belit | 999999 |
+| 47874 | belata | 999999 |
+| 47875 | belater | 999999 |
+| 47876 | belati dongson | 999999 |
+| 47877 | belatik | 999999 |
+| 47878 | belatong | 999999 |
+| 47879 | belatriks | 999999 |
+| 47880 | belatuk | 999999 |
+| 47881 | belau | 999999 |
+| 47882 | belavit | 999999 |
+| 47883 | belavukan | 999999 |
+| 47884 | belawa | 999999 |
+| 47885 | belawi | 999999 |
+| 47886 | belawing | 999999 |
+| 47887 | belawong | 999999 |
+| 47888 | belayau | 999999 |
+| 47889 | beldu | 999999 |
+| 47890 | bele | 999999 |
+| 47891 | belebas | 999999 |
+| 47892 | belebas tenun | 999999 |
+| 47893 | belebat | 999999 |
+| 47894 | belebau | 999999 |
+| 47895 | belecak | 999999 |
+| 47896 | beled | 999999 |
+| 47897 | beleda | 999999 |
+| 47898 | beledang | 999999 |
+| 47899 | beledar | 999999 |
+| 47900 | belederu | 999999 |
+| 47901 | beledi | 999999 |
+| 47902 | beledu | 999999 |
+| 47903 | beleganjur | 999999 |
+| 47904 | belegong | 999999 |
+| 47905 | belegug | 999999 |
+| 47906 | belehem | 999999 |
+| 47907 | beleho | 999999 |
+| 47908 | belehuwa | 999999 |
+| 47909 | beleid | 999999 |
+| 47910 | belek | 999999 |
+| 47911 | belekan | 999999 |
+| 47912 | belekasing | 999999 |
+| 47913 | belekek | 999999 |
+| 47914 | beleketek | 999999 |
+| 47915 | beleking | 999999 |
+| 47916 | belekok | 999999 |
+| 47917 | belekowa | 999999 |
+| 47918 | belel | 999999 |
+| 47919 | belelak | 999999 |
+| 47920 | belelang | 999999 |
+| 47921 | beleleng | 999999 |
+| 47922 | belem | 999999 |
+| 47923 | beleman | 999999 |
+| 47924 | belembang | 999999 |
+| 47925 | belen | 999999 |
+| 47926 | belencong | 999999 |
+| 47927 | belender | 999999 |
+| 47928 | belendok | 999999 |
+| 47929 | belendong | 999999 |
+| 47930 | belendrang | 999999 |
+| 47931 | belendung | 999999 |
+| 47932 | beleng | 999999 |
+| 47933 | belengat | 999999 |
+| 47934 | belenger | 999999 |
+| 47935 | belenges | 999999 |
+| 47936 | belenggo | 999999 |
+| 47937 | belengguan | 999999 |
+| 47938 | belengkar | 999999 |
+| 47939 | belengket | 999999 |
+| 47940 | belengkok | 999999 |
+| 47941 | belengkokan | 999999 |
+| 47942 | belengkong | 999999 |
+| 47943 | belengkreng | 999999 |
+| 47944 | belengset | 999999 |
+| 47945 | belengur | 999999 |
+| 47946 | belentik | 999999 |
+| 47947 | belenting | 999999 |
+| 47948 | belentung | 999999 |
+| 47949 | belep | 999999 |
+| 47950 | belepas | 999999 |
+| 47951 | belepotan | 999999 |
+| 47952 | beler | 999999 |
+| 47953 | belera | 999999 |
+| 47954 | beleran | 999999 |
+| 47955 | belerang bang | 999999 |
+| 47956 | belerang heksafluorida | 999999 |
+| 47957 | belerang trioksida | 999999 |
+| 47958 | belerik | 999999 |
+| 47959 | belerong | 999999 |
+| 47960 | belerum | 999999 |
+| 47961 | beles | 999999 |
+| 47962 | belesir | 999999 |
+| 47963 | belesong | 999999 |
+| 47964 | belet | 999999 |
+| 47965 | belete | 999999 |
+| 47966 | beleter | 999999 |
+| 47967 | beletik | 999999 |
+| 47968 | beleuto | 999999 |
+| 47969 | belewek | 999999 |
+| 47970 | beli angsur | 999999 |
+| 47971 | beli belah | 999999 |
+| 47972 | beli jadi | 999999 |
+| 47973 | beli kala menguntungkan | 999999 |
+| 47974 | beli kembali | 999999 |
+| 47975 | beli kilu | 999999 |
+| 47976 | beli panik | 999999 |
+| 47977 | beli sewa | 999999 |
+| 47978 | beli suara | 999999 |
+| 47979 | beli utang | 999999 |
+| 47980 | beliak | 999999 |
+| 47981 | belian | 999999 |
+| 47982 | belian bawo | 999999 |
+| 47983 | beliau-beliau | 999999 |
+| 47984 | belibar | 999999 |
+| 47985 | belibas | 999999 |
+| 47986 | belibat | 999999 |
+| 47987 | belibeh | 999999 |
+| 47988 | belibis | 999999 |
+| 47989 | belibis kembang | 999999 |
+| 47990 | belibis mandi | 999999 |
+| 47991 | belibis polos | 999999 |
+| 47992 | belibis totol | 999999 |
+| 47993 | belibu | 999999 |
+| 47994 | belico | 999999 |
+| 47995 | belida | 999999 |
+| 47996 | belida bangkok | 999999 |
+| 47997 | belida jawa | 999999 |
+| 47998 | belida kalimantan | 999999 |
+| 47999 | belida lopis | 999999 |
+| 48000 | belida sumatra | 999999 |
+| 48001 | beligan | 999999 |
+| 48002 | beligat | 999999 |
+| 48003 | beligo | 999999 |
+| 48004 | beligon | 999999 |
+| 48005 | beligu | 999999 |
+| 48006 | belik | 999999 |
+| 48007 | belikat | 999999 |
+| 48008 | beliku | 999999 |
+| 48009 | belimbeng | 999999 |
+| 48010 | belimbing darah | 999999 |
+| 48011 | belimbing dewi | 999999 |
+| 48012 | belimbing manis | 999999 |
+| 48013 | belimbing sayur | 999999 |
+| 48014 | belimbing wuluh | 999999 |
+| 48015 | belimbingan | 999999 |
+| 48016 | belimbor | 999999 |
+| 48017 | belimbur | 999999 |
+| 48018 | belincong | 999999 |
+| 48019 | belincung | 999999 |
+| 48020 | belindap | 999999 |
+| 48021 | beling | 999999 |
+| 48022 | belingas | 999999 |
+| 48023 | belingian | 999999 |
+| 48024 | belingkang | 999999 |
+| 48025 | belingsat | 999999 |
+| 48026 | belingsatan | 999999 |
+| 48027 | belingut | 999999 |
+| 48028 | belinjo | 999999 |
+| 48029 | belintang | 999999 |
+| 48030 | belio | 999999 |
+| 48031 | belira | 999999 |
+| 48032 | belire | 999999 |
+| 48033 | belis | 999999 |
+| 48034 | belit-membelit | 999999 |
+| 48035 | belitan | 999999 |
+| 48036 | belitik | 999999 |
+| 48037 | belitur | 999999 |
+| 48038 | beliu tau | 999999 |
+| 48039 | beliung pendatar | 999999 |
+| 48040 | beliung persegi | 999999 |
+| 48041 | beliut | 999999 |
+| 48042 | belize | 999999 |
+| 48043 | belkam | 999999 |
+| 48044 | belkecuk | 999999 |
+| 48045 | belkih | 999999 |
+| 48046 | bell's palsy | 999999 |
+| 48047 | bellum omnium contra omnes | 999999 |
+| 48048 | belmera | 999999 |
+| 48049 | belmopan | 999999 |
+| 48050 | belneg | 999999 |
+| 48051 | belo bosu-bosu | 999999 |
+| 48052 | belo melu seton | 999999 |
+| 48053 | belo tedong | 999999 |
+| 48054 | belo-belo | 999999 |
+| 48055 | beloan | 999999 |
+| 48056 | belobor | 999999 |
+| 48057 | belocawir | 999999 |
+| 48058 | belodok | 999999 |
+| 48059 | belogo | 999999 |
+| 48060 | beloh | 999999 |
+| 48061 | belokat | 999999 |
+| 48062 | belolang | 999999 |
+| 48063 | belole | 999999 |
+| 48064 | belolok | 999999 |
+| 48065 | belolong | 999999 |
+| 48066 | belomanu | 999999 |
+| 48067 | belomong | 999999 |
+| 48068 | belon | 999999 |
+| 48069 | belondoan | 999999 |
+| 48070 | belonefilia | 999999 |
+| 48071 | belonefobia | 999999 |
+| 48072 | belonggok | 999999 |
+| 48073 | belongkang | 999999 |
+| 48074 | belongkeng | 999999 |
+| 48075 | belongkot | 999999 |
+| 48076 | belongkotan | 999999 |
+| 48077 | belongsong | 999999 |
+| 48078 | belontang | 999999 |
+| 48079 | belontok | 999999 |
+| 48080 | belontong | 999999 |
+| 48081 | belonyo | 999999 |
+| 48082 | beloon | 999999 |
+| 48083 | belore | 999999 |
+| 48084 | beloso | 999999 |
+| 48085 | belot | 999999 |
+| 48086 | belotong | 999999 |
+| 48087 | beloy | 999999 |
+| 48088 | belta | 999999 |
+| 48089 | belting | 999999 |
+| 48090 | belu-belai | 999999 |
+| 48091 | beluam | 999999 |
+| 48092 | beluan | 999999 |
+| 48093 | belubu | 999999 |
+| 48094 | belubud | 999999 |
+| 48095 | belubur | 999999 |
+| 48096 | beludak | 999999 |
+| 48097 | beludar | 999999 |
+| 48098 | beludas-beludus | 999999 |
+| 48099 | beludru ungu | 999999 |
+| 48100 | beluga | 999999 |
+| 48101 | belugama | 999999 |
+| 48102 | beluhan | 999999 |
+| 48103 | beluk jampuk | 999999 |
+| 48104 | beluk ketupa | 999999 |
+| 48105 | beluk watu jawa | 999999 |
+| 48106 | belukang | 999999 |
+| 48107 | belukap | 999999 |
+| 48108 | belukar muda | 999999 |
+| 48109 | belukar sudah menjadi rimba | 999999 |
+| 48110 | belukar tua | 999999 |
+| 48111 | belukbukan | 999999 |
+| 48112 | beluko | 999999 |
+| 48113 | belukor | 999999 |
+| 48114 | beluku | 999999 |
+| 48115 | belukut | 999999 |
+| 48116 | beluluk | 999999 |
+| 48117 | belulung | 999999 |
+| 48118 | belum (sudah) diasapi kemenyan | 999999 |
+| 48119 | belum ada merpaudnya | 999999 |
+| 48120 | belum basah rongkong | 999999 |
+| 48121 | belum beranak sudah ditimang | 999999 |
+| 48122 | belum beranak sudah ditimang, belum duduk sudah berlunjur | 999999 |
+| 48123 | belum beranak, sudah ditimang | 999999 |
+| 48124 | belum bergigi, hendak mengunyah (menggigit) | 999999 |
+| 48125 | belum berkuku sudah hendak menggaruk, belum bergigi sudah hendak menggigit | 999999 |
+| 48126 | belum bertaji, hendak berkokok | 999999 |
+| 48127 | belum diajun telah tertarung | 999999 |
+| 48128 | belum diajun, sudah tertarung | 999999 |
+| 48129 | belum dipanjat asap kemenyan | 999999 |
+| 48130 | belum duduk sudah belunjur | 999999 |
+| 48131 | belum duduk, belunjur dulu | 999999 |
+| 48132 | belum duduk, sudah mengunjur | 999999 |
+| 48133 | belum kawin | 999999 |
+| 48134 | belum punya kuku, hendak mencubit | 999999 |
+| 48135 | belum seujung kuku | 999999 |
+| 48136 | belum tahu di pedas lada | 999999 |
+| 48137 | belum tegak, hendak berlari | 999999 |
+| 48138 | belum tentu hilir mudiknya | 999999 |
+| 48139 | belum tentu lagi, ayam sedang disabung | 999999 |
+| 48140 | belum tentu si upik si buyungnya | 999999 |
+| 48141 | belum-belum | 999999 |
+| 48142 | belumin | 999999 |
+| 48143 | belundak | 999999 |
+| 48144 | belundrah | 999999 |
+| 48145 | belung | 999999 |
+| 48146 | belungkang | 999999 |
+| 48147 | belungkur | 999999 |
+| 48148 | belungsing | 999999 |
+| 48149 | belunjur | 999999 |
+| 48150 | beluntas | 999999 |
+| 48151 | beluru | 999999 |
+| 48152 | belus | 999999 |
+| 48153 | belusuk | 999999 |
+| 48154 | belut lantah | 999999 |
+| 48155 | belut listrik | 999999 |
+| 48156 | belut pelikan | 999999 |
+| 48157 | belut rawa | 999999 |
+| 48158 | belut sawah | 999999 |
+| 48159 | beluti | 999999 |
+| 48160 | beluwek | 999999 |
+| 48161 | bemaet | 999999 |
+| 48162 | bembam | 999999 |
+| 48163 | bemban | 999999 |
+| 48164 | bembang | 999999 |
+| 48165 | bembar | 999999 |
+| 48166 | bembarap | 999999 |
+| 48167 | bembeluak | 999999 |
+| 48168 | bemben | 999999 |
+| 48169 | bembeng | 999999 |
+| 48170 | bembet | 999999 |
+| 48171 | bemeti | 999999 |
+| 48172 | bemo | 999999 |
+| 48173 | bemper | 999999 |
+| 48174 | bempuk | 999999 |
+| 48175 | ben aimun | 999999 |
+| 48176 | ben bantei | 999999 |
+| 48177 | ben teltail | 999999 |
+| 48178 | bena | 999999 |
+| 48179 | benah | 999999 |
+| 48180 | benais | 999999 |
+| 48181 | benak kepala | 999999 |
+| 48182 | benak tulang | 999999 |
+| 48183 | benakut | 999999 |
+| 48184 | benalu api | 999999 |
+| 48185 | benalu kopi | 999999 |
+| 48186 | benalu masyarakat | 999999 |
+| 48187 | benalu teh | 999999 |
+| 48188 | benam | 999999 |
+| 48189 | benaman | 999999 |
+| 48190 | benang arang | 999999 |
+| 48191 | benang basah | 999999 |
+| 48192 | benang bedah | 999999 |
+| 48193 | benang bol | 999999 |
+| 48194 | benang bola | 999999 |
+| 48195 | benang dasar | 999999 |
+| 48196 | benang emas | 999999 |
+| 48197 | benang gelasan | 999999 |
+| 48198 | benang gigi | 999999 |
+| 48199 | benang gintir | 999999 |
+| 48200 | benang hias | 999999 |
+| 48201 | benang jaring | 999999 |
+| 48202 | benang jekat | 999999 |
+| 48203 | benang kelos | 999999 |
+| 48204 | benang krep | 999999 |
+| 48205 | benang kusut | 999999 |
+| 48206 | benang lawai | 999999 |
+| 48207 | benang logam | 999999 |
+| 48208 | benang lot | 999999 |
+| 48209 | benang lungsin | 999999 |
+| 48210 | benang lusi | 999999 |
+| 48211 | benang makao | 999999 |
+| 48212 | benang matak | 999999 |
+| 48213 | benang merah | 999999 |
+| 48214 | benang nanas | 999999 |
+| 48215 | benang nilon | 999999 |
+| 48216 | benang pakan | 999999 |
+| 48217 | benang pancarona | 999999 |
+| 48218 | benang pengaman | 999999 |
+| 48219 | benang pintal | 999999 |
+| 48220 | benang pipis | 999999 |
+| 48221 | benang putih | 999999 |
+| 48222 | benang raja | 999999 |
+| 48223 | benang rajut | 999999 |
+| 48224 | benang rangkap | 999999 |
+| 48225 | benang rayon | 999999 |
+| 48226 | benang sari | 999999 |
+| 48227 | benang sari semu | 999999 |
+| 48228 | benang sayet | 999999 |
+| 48229 | benang sedatu | 999999 |
+| 48230 | benang sempurno | 999999 |
+| 48231 | benang serbuk | 999999 |
+| 48232 | benang sisir | 999999 |
+| 48233 | benang spiral | 999999 |
+| 48234 | benang stapel | 999999 |
+| 48235 | benang stapel panjang | 999999 |
+| 48236 | benang stapel pendek | 999999 |
+| 48237 | benang stapel sedang | 999999 |
+| 48238 | benang sulam | 999999 |
+| 48239 | benang sutra | 999999 |
+| 48240 | benang tali kincir | 999999 |
+| 48241 | benang tenun | 999999 |
+| 48242 | benang tou | 999999 |
+| 48243 | benang tridatu | 999999 |
+| 48244 | benang tukelan | 999999 |
+| 48245 | benang wol | 999999 |
+| 48246 | benang wol biasa | 999999 |
+| 48247 | benang wol prima | 999999 |
+| 48248 | benangan | 999999 |
+| 48249 | benar-benar | 999999 |
+| 48250 | benara | 999999 |
+| 48251 | benaran | 999999 |
+| 48252 | benares | 999999 |
+| 48253 | benasung | 999999 |
+| 48254 | benat | 999999 |
+| 48255 | benatu | 999999 |
+| 48256 | benawang | 999999 |
+| 48257 | benbephon | 999999 |
+| 48258 | benbon | 999999 |
+| 48259 | bencah | 999999 |
+| 48260 | bencak | 999999 |
+| 48261 | bencana alam | 999999 |
+| 48262 | bencana alam ekstraterestrial | 999999 |
+| 48263 | bencana alam geologis | 999999 |
+| 48264 | bencana alam klimatologis | 999999 |
+| 48265 | bencana besar | 999999 |
+| 48266 | bencana ekologis | 999999 |
+| 48267 | bencana hidrometeorologi | 999999 |
+| 48268 | bencana iklim | 999999 |
+| 48269 | bencana kemanusiaan | 999999 |
+| 48270 | bencana nasional | 999999 |
+| 48271 | bencana nonalam | 999999 |
+| 48272 | bencana sosial | 999999 |
+| 48273 | bencat | 999999 |
+| 48274 | bence | 999999 |
+| 48275 | bencet | 999999 |
+| 48276 | benci akan mencit rengkiang disunu | 999999 |
+| 48277 | bencirih | 999999 |
+| 48278 | bencok | 999999 |
+| 48279 | bencol | 999999 |
+| 48280 | bencong | 999999 |
+| 48281 | benda angkasa | 999999 |
+| 48282 | benda bergerak | 999999 |
+| 48283 | benda bersejarah | 999999 |
+| 48284 | benda bertuah | 999999 |
+| 48285 | benda cagar budaya | 999999 |
+| 48286 | benda cair | 999999 |
+| 48287 | benda ekonomi | 999999 |
+| 48288 | benda hidup | 999999 |
+| 48289 | benda hitam | 999999 |
+| 48290 | benda konsumsi | 999999 |
+| 48291 | benda langit | 999999 |
+| 48292 | benda mati | 999999 |
+| 48293 | benda maya | 999999 |
+| 48294 | benda padat | 999999 |
+| 48295 | benda purbakala | 999999 |
+| 48296 | benda pusaka | 999999 |
+| 48297 | benda putih | 999999 |
+| 48298 | benda seni | 999999 |
+| 48299 | benda sitaan | 999999 |
+| 48300 | benda sitaan negara | 999999 |
+| 48301 | benda tahan lama | 999999 |
+| 48302 | benda tegar | 999999 |
+| 48303 | benda wakaf | 999999 |
+| 48304 | bendahara penerimaan | 999999 |
+| 48305 | bendahara pengeluaran | 999999 |
+| 48306 | bendaharawan | 999999 |
+| 48307 | bendahari | 999999 |
+| 48308 | bendala | 999999 |
+| 48309 | bendalir | 999999 |
+| 48310 | bendalu | 999999 |
+| 48311 | bendang | 999999 |
+| 48312 | bendar | 999999 |
+| 48313 | bendara | 999999 |
+| 48314 | bendara raden ajeng gusti | 999999 |
+| 48315 | bendara raden ayu | 999999 |
+| 48316 | bendara raden mas gusti | 999999 |
+| 48317 | bendari | 999999 |
+| 48318 | bendas | 999999 |
+| 48319 | bendawat | 999999 |
+| 48320 | bendawi | 999999 |
+| 48321 | bendawisesa | 999999 |
+| 48322 | bende | 999999 |
+| 48323 | bendego | 999999 |
+| 48324 | bendel | 999999 |
+| 48325 | bendela | 999999 |
+| 48326 | bendeng | 999999 |
+| 48327 | bendera angin | 999999 |
+| 48328 | bendera hijau | 999999 |
+| 48329 | bendera kebangsaan | 999999 |
+| 48330 | bendera kuning | 999999 |
+| 48331 | bendera maritim | 999999 |
+| 48332 | bendera merah | 999999 |
+| 48333 | bendera negara | 999999 |
+| 48334 | bendera not | 999999 |
+| 48335 | bendera olahraga | 999999 |
+| 48336 | bendera pusaka | 999999 |
+| 48337 | bendera putih | 999999 |
+| 48338 | bendera setengah tiang | 999999 |
+| 48339 | bendera sudut | 999999 |
+| 48340 | bendera tauhid | 999999 |
+| 48341 | benderung | 999999 |
+| 48342 | bendesa | 999999 |
+| 48343 | bendi | 999999 |
+| 48344 | bendi-bendi | 999999 |
+| 48345 | bending | 999999 |
+| 48346 | bendir | 999999 |
+| 48347 | bendiro | 999999 |
+| 48348 | bendo | 999999 |
+| 48349 | bendol | 999999 |
+| 48350 | bendong | 999999 |
+| 48351 | bendoro | 999999 |
+| 48352 | bendosa | 999999 |
+| 48353 | bendoyo | 999999 |
+| 48354 | bendrat | 999999 |
+| 48355 | bendu | 999999 |
+| 48356 | benduan | 999999 |
+| 48357 | bendul | 999999 |
+| 48358 | bendul ayam | 999999 |
+| 48359 | bendul dinding | 999999 |
+| 48360 | bendul jendela | 999999 |
+| 48361 | bendul laut | 999999 |
+| 48362 | bendul pintu | 999999 |
+| 48363 | bendul ular | 999999 |
+| 48364 | bendum | 999999 |
+| 48365 | bendung bebas | 999999 |
+| 48366 | bendung gerak | 999999 |
+| 48367 | bendung karet | 999999 |
+| 48368 | bendung katulampa | 999999 |
+| 48369 | bendung pembagi banjir | 999999 |
+| 48370 | bendung segi empat | 999999 |
+| 48371 | bendung segitiga | 999999 |
+| 48372 | bendung terendam | 999999 |
+| 48373 | bendung tetap | 999999 |
+| 48374 | bendungan busur | 999999 |
+| 48375 | bendungan ciawi | 999999 |
+| 48376 | bendungan kering | 999999 |
+| 48377 | bendungan tailing | 999999 |
+| 48378 | bendut | 999999 |
+| 48379 | benefaktif | 999999 |
+| 48380 | benep | 999999 |
+| 48381 | bener meriah | 999999 |
+| 48382 | beneraf | 999999 |
+| 48383 | benet | 999999 |
+| 48384 | benga | 999999 |
+| 48385 | benga-benga | 999999 |
+| 48386 | bengad | 999999 |
+| 48387 | bengah | 999999 |
+| 48388 | bengak | 999999 |
+| 48389 | bengali | 999999 |
+| 48390 | bengalin | 999999 |
+| 48391 | bengalo | 999999 |
+| 48392 | bengamat | 999999 |
+| 48393 | bengan uun | 999999 |
+| 48394 | bengang | 999999 |
+| 48395 | bengang-bengut | 999999 |
+| 48396 | bengap | 999999 |
+| 48397 | bengawan solo | 999999 |
+| 48398 | benge | 999999 |
+| 48399 | bengek | 999999 |
+| 48400 | bengep | 999999 |
+| 48401 | benger | 999999 |
+| 48402 | benges | 999999 |
+| 48403 | benggal-benggil | 999999 |
+| 48404 | benggala | 999999 |
+| 48405 | benggang | 999999 |
+| 48406 | benggaulu | 999999 |
+| 48407 | bengge | 999999 |
+| 48408 | benggel | 999999 |
+| 48409 | benggil | 999999 |
+| 48410 | benggol | 999999 |
+| 48411 | benggolan | 999999 |
+| 48412 | bengih | 999999 |
+| 48413 | bengik | 999999 |
+| 48414 | bengiyan | 999999 |
+| 48415 | bengka | 999999 |
+| 48416 | bengkah | 999999 |
+| 48417 | bengkahan | 999999 |
+| 48418 | bengkak bengkil | 999999 |
+| 48419 | bengkal | 999999 |
+| 48420 | bengkal-bengkil | 999999 |
+| 48421 | bengkalai | 999999 |
+| 48422 | bengkalan | 999999 |
+| 48423 | bengkaling | 999999 |
+| 48424 | bengkang | 999999 |
+| 48425 | bengkang-bengkok | 999999 |
+| 48426 | bengkang-bengkong | 999999 |
+| 48427 | bengkang-bengkung | 999999 |
+| 48428 | bengkao | 999999 |
+| 48429 | bengkap | 999999 |
+| 48430 | bengkar | 999999 |
+| 48431 | bengkarak | 999999 |
+| 48432 | bengkaras | 999999 |
+| 48433 | bengkarung | 999999 |
+| 48434 | bengkas | 999999 |
+| 48435 | bengkat | 999999 |
+| 48436 | bengkatak | 999999 |
+| 48437 | bengkawan | 999999 |
+| 48438 | bengkawang | 999999 |
+| 48439 | bengkayang | 999999 |
+| 48440 | bengkek | 999999 |
+| 48441 | bengkel jilid | 999999 |
+| 48442 | bengkel otomotif | 999999 |
+| 48443 | bengkel peternakan | 999999 |
+| 48444 | bengkel resmi | 999999 |
+| 48445 | bengkelai | 999999 |
+| 48446 | bengkelan | 999999 |
+| 48447 | bengkelian | 999999 |
+| 48448 | bengkeng | 999999 |
+| 48449 | bengker | 999999 |
+| 48450 | bengkerap | 999999 |
+| 48451 | bengkerasen | 999999 |
+| 48452 | bengki | 999999 |
+| 48453 | bengkiang | 999999 |
+| 48454 | bengkiau | 999999 |
+| 48455 | bengkil | 999999 |
+| 48456 | bengkila | 999999 |
+| 48457 | bengkis | 999999 |
+| 48458 | bengko | 999999 |
+| 48459 | bengkoang | 999999 |
+| 48460 | bengkok sedikit tak terluruskan | 999999 |
+| 48461 | bengkokan | 999999 |
+| 48462 | bengkol | 999999 |
+| 48463 | bengkolang | 999999 |
+| 48464 | bengkong | 999999 |
+| 48465 | bengkong jalu | 999999 |
+| 48466 | bengkos | 999999 |
+| 48467 | bengku | 999999 |
+| 48468 | bengkuang | 999999 |
+| 48469 | bengkudu | 999999 |
+| 48470 | bengkul | 999999 |
+| 48471 | bengkulu selatan | 999999 |
+| 48472 | bengkulu tengah | 999999 |
+| 48473 | bengkulu utara | 999999 |
+| 48474 | bengkunang | 999999 |
+| 48475 | bengkung | 999999 |
+| 48476 | bengkung leher | 999999 |
+| 48477 | bengkung ngariung, bongkok ngaronyok | 999999 |
+| 48478 | bengkuoh | 999999 |
+| 48479 | bengkurlo | 999999 |
+| 48480 | bengo | 999999 |
+| 48481 | bengoh | 999999 |
+| 48482 | bengok | 999999 |
+| 48483 | bengol | 999999 |
+| 48484 | bengor | 999999 |
+| 48485 | bengot | 999999 |
+| 48486 | bengpus | 999999 |
+| 48487 | bengpusbekangad | 999999 |
+| 48488 | bengpushub | 999999 |
+| 48489 | bengsal | 999999 |
+| 48490 | bengu | 999999 |
+| 48491 | benguk | 999999 |
+| 48492 | bengul | 999999 |
+| 48493 | bengung | 999999 |
+| 48494 | bengus | 999999 |
+| 48495 | benian | 999999 |
+| 48496 | benigna | 999999 |
+| 48497 | benih agronomi | 999999 |
+| 48498 | benih asalan | 999999 |
+| 48499 | benih bebas gulma | 999999 |
+| 48500 | benih benar | 999999 |
+| 48501 | benih bersertifikat | 999999 |
+| 48502 | benih bersih | 999999 |
+| 48503 | benih bina | 999999 |
+| 48504 | benih cinta | 999999 |
+| 48505 | benih dasar | 999999 |
+| 48506 | benih firman | 999999 |
+| 48507 | benih ikan | 999999 |
+| 48508 | benih kebaikan | 999999 |
+| 48509 | benih kebencian | 999999 |
+| 48510 | benih murni | 999999 |
+| 48511 | benih ortodoks | 999999 |
+| 48512 | benih padi | 999999 |
+| 48513 | benih rekalsitran | 999999 |
+| 48514 | benih sehat | 999999 |
+| 48515 | benih sumber | 999999 |
+| 48516 | benih unggul | 999999 |
+| 48517 | benih yang baik tak memilih tanah | 999999 |
+| 48518 | benik | 999999 |
+| 48519 | benin | 999999 |
+| 48520 | beninis | 999999 |
+| 48521 | benitan | 999999 |
+| 48522 | benjang | 999999 |
+| 48523 | benjang gulat | 999999 |
+| 48524 | benjet | 999999 |
+| 48525 | benjol | 999999 |
+| 48526 | benjolan kromosom | 999999 |
+| 48527 | benjolan payudara | 999999 |
+| 48528 | benjut | 999999 |
+| 48529 | benkap | 999999 |
+| 48530 | benoh | 999999 |
+| 48531 | benomil | 999999 |
+| 48532 | benrong | 999999 |
+| 48533 | bensa | 999999 |
+| 48534 | bensang | 999999 |
+| 48535 | bense | 999999 |
+| 48536 | bensin alam | 999999 |
+| 48537 | bensin basi | 999999 |
+| 48538 | bensin campur | 999999 |
+| 48539 | bensin cuci | 999999 |
+| 48540 | bensin eceran | 999999 |
+| 48541 | bensin kilangan | 999999 |
+| 48542 | bensin murni | 999999 |
+| 48543 | bensin oplosan | 999999 |
+| 48544 | bensin serapan | 999999 |
+| 48545 | bensin super | 999999 |
+| 48546 | bensin super tt | 999999 |
+| 48547 | bensol | 999999 |
+| 48548 | benta | 999999 |
+| 48549 | bentak | 999999 |
+| 48550 | bentakan | 999999 |
+| 48551 | bentala | 999999 |
+| 48552 | bentan | 999999 |
+| 48553 | bentang alam | 999999 |
+| 48554 | bentang budaya | 999999 |
+| 48555 | bentang lahan | 999999 |
+| 48556 | bentang layanan | 999999 |
+| 48557 | bentangan samudera | 999999 |
+| 48558 | bentangkan | 999999 |
+| 48559 | bentangur | 999999 |
+| 48560 | bentangur batu | 999999 |
+| 48561 | bentangur beluang | 999999 |
+| 48562 | bentangur besar | 999999 |
+| 48563 | bentangur bukit | 999999 |
+| 48564 | bentangur bunga | 999999 |
+| 48565 | bentangur jantan | 999999 |
+| 48566 | bentangur laut | 999999 |
+| 48567 | bentangur mumut | 999999 |
+| 48568 | bentangur pasir | 999999 |
+| 48569 | bentara | 999999 |
+| 48570 | bentara dalam | 999999 |
+| 48571 | bentara kanan | 999999 |
+| 48572 | bentara kiri | 999999 |
+| 48573 | bentat | 999999 |
+| 48574 | bentaus | 999999 |
+| 48575 | bentayan | 999999 |
+| 48576 | bentayangan | 999999 |
+| 48577 | bentayat | 999999 |
+| 48578 | bente | 999999 |
+| 48579 | benteh | 999999 |
+| 48580 | bentel | 999999 |
+| 48581 | bentelan | 999999 |
+| 48582 | bentenan | 999999 |
+| 48583 | benteng stelsel | 999999 |
+| 48584 | benteng terakhir | 999999 |
+| 48585 | bentengan | 999999 |
+| 48586 | bentes | 999999 |
+| 48587 | bentet | 999999 |
+| 48588 | bentik | 999999 |
+| 48589 | bentik curuk balas nunjuk | 999999 |
+| 48590 | bentil | 999999 |
+| 48591 | benting | 999999 |
+| 48592 | bentoh | 999999 |
+| 48593 | bentok | 999999 |
+| 48594 | bentol tanah | 999999 |
+| 48595 | bentolan | 999999 |
+| 48596 | bentong | 999999 |
+| 48597 | bentonit | 999999 |
+| 48598 | bentopelagis | 999999 |
+| 48599 | bentopotamus | 999999 |
+| 48600 | bentor | 999999 |
+| 48601 | bentos | 999999 |
+| 48602 | bentuk akrab | 999999 |
+| 48603 | bentuk alegro | 999999 |
+| 48604 | bentuk bahasa | 999999 |
+| 48605 | bentuk bebas | 999999 |
+| 48606 | bentuk dasar | 999999 |
+| 48607 | bentuk kanonis | 999999 |
+| 48608 | bentuk kata | 999999 |
+| 48609 | bentuk kuadratik | 999999 |
+| 48610 | bentuk lento | 999999 |
+| 48611 | bentuk linear | 999999 |
+| 48612 | bentuk makro | 999999 |
+| 48613 | bentuk mikro | 999999 |
+| 48614 | bentuk penyajian | 999999 |
+| 48615 | bentuk purba | 999999 |
+| 48616 | bentuk tegun | 999999 |
+| 48617 | bentuk terikat | 999999 |
+| 48618 | bentuk tubuh | 999999 |
+| 48619 | bentuk turunan | 999999 |
+| 48620 | bentuk ulang | 999999 |
+| 48621 | bentul | 999999 |
+| 48622 | bentulan | 999999 |
+| 48623 | bentulu | 999999 |
+| 48624 | bentungulo | 999999 |
+| 48625 | bentur | 999999 |
+| 48626 | benturan kepentingan | 999999 |
+| 48627 | benturung | 999999 |
+| 48628 | bentus | 999999 |
+| 48629 | bentut | 999999 |
+| 48630 | benua abu-abu | 999999 |
+| 48631 | benua biru | 999999 |
+| 48632 | benua hijau | 999999 |
+| 48633 | benua kuning | 999999 |
+| 48634 | benua merah | 999999 |
+| 48635 | benuang | 999999 |
+| 48636 | benuaq | 999999 |
+| 48637 | benuaron | 999999 |
+| 48638 | benul | 999999 |
+| 48639 | benum | 999999 |
+| 48640 | benuman | 999999 |
+| 48641 | benup | 999999 |
+| 48642 | benur | 999999 |
+| 48643 | benut | 999999 |
+| 48644 | benyai | 999999 |
+| 48645 | benyak | 999999 |
+| 48646 | benyanyik | 999999 |
+| 48647 | benyek | 999999 |
+| 48648 | benyel | 999999 |
+| 48649 | benyet | 999999 |
+| 48650 | benyoh | 999999 |
+| 48651 | benyot | 999999 |
+| 48652 | benzaldehida | 999999 |
+| 48653 | benzaldoksim | 999999 |
+| 48654 | benzamida | 999999 |
+| 48655 | benzedrin | 999999 |
+| 48656 | benzen | 999999 |
+| 48657 | benzena | 999999 |
+| 48658 | benzenol | 999999 |
+| 48659 | benzil | 999999 |
+| 48660 | benzil asetat | 999999 |
+| 48661 | benziladenin | 999999 |
+| 48662 | benzimidazol | 999999 |
+| 48663 | benzoat | 999999 |
+| 48664 | benzodiazepina | 999999 |
+| 48665 | benzofenon | 999999 |
+| 48666 | benzofuran | 999999 |
+| 48667 | benzoil peroksida | 999999 |
+| 48668 | benzoin | 999999 |
+| 48669 | benzol | 999999 |
+| 48670 | benzopiren | 999999 |
+| 48671 | beo nias | 999999 |
+| 48672 | beograd | 999999 |
+| 48673 | beol | 999999 |
+| 48674 | beot | 999999 |
+| 48675 | bep | 999999 |
+| 48676 | bepa pute | 999999 |
+| 48677 | bepaha | 999999 |
+| 48678 | bepandik | 999999 |
+| 48679 | bepantang | 999999 |
+| 48680 | bepatog | 999999 |
+| 48681 | beped | 999999 |
+| 48682 | bepek | 999999 |
+| 48683 | bepekhikut | 999999 |
+| 48684 | bepentin | 999999 |
+| 48685 | bepepajang | 999999 |
+| 48686 | bepercikan | 999999 |
+| 48687 | bepergola | 999999 |
+| 48688 | beperhatian | 999999 |
+| 48689 | beperhiasan | 999999 |
+| 48690 | beperkara | 999999 |
+| 48691 | bepermadani | 999999 |
+| 48692 | bepermaisuri | 999999 |
+| 48693 | bepermanjungan | 999999 |
+| 48694 | bepermata | 999999 |
+| 48695 | bepermukaan | 999999 |
+| 48696 | bepermulaan | 999999 |
+| 48697 | bepersneling | 999999 |
+| 48698 | bepinggah | 999999 |
+| 48699 | bepintok | 999999 |
+| 48700 | bepukum | 999999 |
+| 48701 | ber budi bawa leksana | 999999 |
+| 48702 | ber- | 999999 |
+| 48703 | ber--an | 999999 |
+| 48704 | ber-spm | 999999 |
+| 48705 | ber-spp | 999999 |
+| 48706 | ber-uts | 999999 |
+| 48707 | bera | 999999 |
+| 48708 | berabad-abad | 999999 |
+| 48709 | berabal | 999999 |
+| 48710 | berabang | 999999 |
+| 48711 | berabarkan | 999999 |
+| 48712 | berabdas | 999999 |
+| 48713 | berabe | 999999 |
+| 48714 | berabjad | 999999 |
+| 48715 | berabonemen | 999999 |
+| 48716 | berabrasi | 999999 |
+| 48717 | berabstraksi | 999999 |
+| 48718 | berabu | 999999 |
+| 48719 | berabun-rabun | 999999 |
+| 48720 | berabungan | 999999 |
+| 48721 | beracah-acah | 999999 |
+| 48722 | beracara | 999999 |
+| 48723 | berada-ada | 999999 |
+| 48724 | beradak | 999999 |
+| 48725 | beradang-adangan | 999999 |
+| 48726 | beradangan | 999999 |
+| 48727 | beradat | 999999 |
+| 48728 | beradegan | 999999 |
+| 48729 | beradeh | 999999 |
+| 48730 | beradiasi | 999999 |
+| 48731 | beradiator | 999999 |
+| 48732 | beradik-berkakak | 999999 |
+| 48733 | beradu akting | 999999 |
+| 48734 | beradu buku tangan | 999999 |
+| 48735 | beradu gelut | 999999 |
+| 48736 | beradu jotos | 999999 |
+| 48737 | beradu kening | 999999 |
+| 48738 | beradu lengan | 999999 |
+| 48739 | beradu lidah | 999999 |
+| 48740 | beradu mulut | 999999 |
+| 48741 | beraduk | 999999 |
+| 48742 | beradun | 999999 |
+| 48743 | beraerobatik | 999999 |
+| 48744 | beraerosol | 999999 |
+| 48745 | beraga | 999999 |
+| 48746 | beragah | 999999 |
+| 48747 | beragah-agah | 999999 |
+| 48748 | beragah-agahan | 999999 |
+| 48749 | beragak-agak | 999999 |
+| 48750 | beragam-ragam | 999999 |
+| 48751 | beragan | 999999 |
+| 48752 | berage | 999999 |
+| 48753 | beragenda | 999999 |
+| 48754 | beragi | 999999 |
+| 48755 | beragih | 999999 |
+| 48756 | beragitasi | 999999 |
+| 48757 | beragogo | 999999 |
+| 48758 | beragroteknologi | 999999 |
+| 48759 | beragrowisata | 999999 |
+| 48760 | beragun | 999999 |
+| 48761 | beragunan | 999999 |
+| 48762 | beragustusan | 999999 |
+| 48763 | berahan | 999999 |
+| 48764 | berahang | 999999 |
+| 48765 | berahasia | 999999 |
+| 48766 | berahi | 999999 |
+| 48767 | berahi hati | 999999 |
+| 48768 | berahi majemuk | 999999 |
+| 48769 | berahi pertama kuda | 999999 |
+| 48770 | berahi tenang | 999999 |
+| 48771 | berahi terpendam | 999999 |
+| 48772 | berahi tunggal | 999999 |
+| 48773 | berahim | 999999 |
+| 48774 | berahmat | 999999 |
+| 48775 | berahoi | 999999 |
+| 48776 | beraikido | 999999 |
+| 48777 | berair mata | 999999 |
+| 48778 | berair rongkong | 999999 |
+| 48779 | beraja | 999999 |
+| 48780 | beraja di hati | 999999 |
+| 48781 | beraja di hati, bersultan di mata, (beraja di mata, bersultan di hati) | 999999 |
+| 48782 | beraja-raja | 999999 |
+| 48783 | berajah | 999999 |
+| 48784 | beraje | 999999 |
+| 48785 | beraji mumpung | 999999 |
+| 48786 | berajin-rajin | 999999 |
+| 48787 | berajojing | 999999 |
+| 48788 | berajudan | 999999 |
+| 48789 | berajut | 999999 |
+| 48790 | berak air | 999999 |
+| 48791 | berak darah | 999999 |
+| 48792 | berak hijau | 999999 |
+| 48793 | berak kapur | 999999 |
+| 48794 | berak-berak | 999999 |
+| 48795 | berakad | 999999 |
+| 48796 | berakah | 999999 |
+| 48797 | berakal ke lutut, berontak ke empu kaki | 999999 |
+| 48798 | berakan | 999999 |
+| 48799 | berakapela | 999999 |
+| 48800 | berakhirkan | 999999 |
+| 48801 | berakibatkan | 999999 |
+| 48802 | berakidah | 999999 |
+| 48803 | berakikah | 999999 |
+| 48804 | berakit | 999999 |
+| 48805 | berakit-rakit | 999999 |
+| 48806 | berakit-rakit ke hulu, berenang-renang ke tepian | 999999 |
+| 48807 | berakomodasi | 999999 |
+| 48808 | berakrab-akrab | 999999 |
+| 48809 | berakreditasi | 999999 |
+| 48810 | berakrobat | 999999 |
+| 48811 | beraksa | 999999 |
+| 48812 | beraksara | 999999 |
+| 48813 | berakselerasi | 999999 |
+| 48814 | beraksen | 999999 |
+| 48815 | beraku | 999999 |
+| 48816 | beraku-akuan | 999999 |
+| 48817 | berakuaponik | 999999 |
+| 48818 | berakuisisi | 999999 |
+| 48819 | berakuk | 999999 |
+| 48820 | berakulturasi | 999999 |
+| 48821 | berakumulasi | 999999 |
+| 48822 | berakurasi | 999999 |
+| 48823 | beralah | 999999 |
+| 48824 | beralam | 999999 |
+| 48825 | beralam lapang | 999999 |
+| 48826 | beralang | 999999 |
+| 48827 | beralangan | 999999 |
+| 48828 | beralas | 999999 |
+| 48829 | beralaskan | 999999 |
+| 48830 | beralat | 999999 |
+| 48831 | beraliansi | 999999 |
+| 48832 | beralienasi | 999999 |
+| 48833 | beralih akal | 999999 |
+| 48834 | beralih fungsi | 999999 |
+| 48835 | beralih haluan | 999999 |
+| 48836 | beralih laku | 999999 |
+| 48837 | beralih muka | 999999 |
+| 48838 | beralih tugas | 999999 |
+| 48839 | beralokasi | 999999 |
+| 48840 | beralomorf | 999999 |
+| 48841 | beralu | 999999 |
+| 48842 | beralu-aluan | 999999 |
+| 48843 | beralun | 999999 |
+| 48844 | beralun-alun | 999999 |
+| 48845 | beralur | 999999 |
+| 48846 | beram | 999999 |
+| 48847 | beramah-ramah | 999999 |
+| 48848 | beramah-ramahan | 999999 |
+| 48849 | beramah-tamah | 999999 |
+| 48850 | beramai-ramai | 999999 |
+| 48851 | beramanah | 999999 |
+| 48852 | beramanat | 999999 |
+| 48853 | beramar | 999999 |
+| 48854 | berambai | 999999 |
+| 48855 | berambai-ambai | 999999 |
+| 48856 | berambal-ambalan | 999999 |
+| 48857 | berambang | 999999 |
+| 48858 | berambang asam | 999999 |
+| 48859 | berambau | 999999 |
+| 48860 | berambeh | 999999 |
+| 48861 | berambih | 999999 |
+| 48862 | berambil-ambilan | 999999 |
+| 48863 | berambin | 999999 |
+| 48864 | berambin lutut | 999999 |
+| 48865 | berambu | 999999 |
+| 48866 | berambutkan | 999999 |
+| 48867 | beramin | 999999 |
+| 48868 | beramok | 999999 |
+| 48869 | beramonia | 999999 |
+| 48870 | beramorf | 999999 |
+| 48871 | berampai | 999999 |
+| 48872 | berampai bertinju | 999999 |
+| 48873 | berampas | 999999 |
+| 48874 | berampela | 999999 |
+| 48875 | berampelas | 999999 |
+| 48876 | beramplitudo | 999999 |
+| 48877 | beramplop | 999999 |
+| 48878 | berampul | 999999 |
+| 48879 | berampun | 999999 |
+| 48880 | berampus | 999999 |
+| 48881 | beramuk | 999999 |
+| 48882 | beramuk-amuk | 999999 |
+| 48883 | beramuk-amukan | 999999 |
+| 48884 | beramunisi | 999999 |
+| 48885 | beramus | 999999 |
+| 48886 | beran tilian | 999999 |
+| 48887 | beranaglif | 999999 |
+| 48888 | beranah | 999999 |
+| 48889 | beranak berbiak | 999999 |
+| 48890 | beranak bercucu | 999999 |
+| 48891 | beranak bungaran | 999999 |
+| 48892 | beranak bungkus | 999999 |
+| 48893 | beranak pinak | 999999 |
+| 48894 | beranak tiada berbidan | 999999 |
+| 48895 | beranakkan | 999999 |
+| 48896 | beranalisis | 999999 |
+| 48897 | beranalog | 999999 |
+| 48898 | beranalogi | 999999 |
+| 48899 | beranang | 999999 |
+| 48900 | beranatomi | 999999 |
+| 48901 | berancang | 999999 |
+| 48902 | berancang-ancang | 999999 |
+| 48903 | beranda stasiun | 999999 |
+| 48904 | berandai-andai | 999999 |
+| 48905 | berandai-randai | 999999 |
+| 48906 | berandal | 999999 |
+| 48907 | berandal lokajaya | 999999 |
+| 48908 | berandalkan | 999999 |
+| 48909 | berandam | 999999 |
+| 48910 | berandan | 999999 |
+| 48911 | berandang | 999999 |
+| 48912 | berandau | 999999 |
+| 48913 | berandil | 999999 |
+| 48914 | beraneh-aneh | 999999 |
+| 48915 | beraneka jenis | 999999 |
+| 48916 | beraneka ragam | 999999 |
+| 48917 | berang-berang | 999999 |
+| 48918 | berang-berang gunung | 999999 |
+| 48919 | berang-berang pantai | 999999 |
+| 48920 | berang-berang wregul | 999999 |
+| 48921 | berangai | 999999 |
+| 48922 | berangan antan | 999999 |
+| 48923 | berangan dangkal | 999999 |
+| 48924 | berangan duri | 999999 |
+| 48925 | berangan haji | 999999 |
+| 48926 | berangan-angan | 999999 |
+| 48927 | berangas | 999999 |
+| 48928 | berangasan | 999999 |
+| 48929 | berangga | 999999 |
+| 48930 | beranggap-anggapan | 999999 |
+| 48931 | beranggar | 999999 |
+| 48932 | beranggar lidah | 999999 |
+| 48933 | beranggar pena | 999999 |
+| 48934 | beranggar pikiran | 999999 |
+| 48935 | beranggaran | 999999 |
+| 48936 | beranggota | 999999 |
+| 48937 | berangguk | 999999 |
+| 48938 | berangguk-angguk | 999999 |
+| 48939 | beranggul | 999999 |
+| 48940 | beranggut | 999999 |
+| 48941 | berangin-angin | 999999 |
+| 48942 | berangin-angin ke telinga | 999999 |
+| 48943 | berangka | 999999 |
+| 48944 | berangka-angka | 999999 |
+| 48945 | berangka-angkaan | 999999 |
+| 48946 | berangkai | 999999 |
+| 48947 | berangkai-rangkai | 999999 |
+| 48948 | berangkaian | 999999 |
+| 48949 | berangkal | 999999 |
+| 48950 | berangkap | 999999 |
+| 48951 | berangkap-rangkapan | 999999 |
+| 48952 | berangko | 999999 |
+| 48953 | berangkulan | 999999 |
+| 48954 | berangkut | 999999 |
+| 48955 | berangsang | 999999 |
+| 48956 | berangsangan | 999999 |
+| 48957 | berangsong | 999999 |
+| 48958 | berangta | 999999 |
+| 48959 | berangus | 999999 |
+| 48960 | berangus pers | 999999 |
+| 48961 | berani candang | 999999 |
+| 48962 | berani hilang tak hilang, berani mati tak mati | 999999 |
+| 48963 | berani lalat | 999999 |
+| 48964 | berani malu, takut mati | 999999 |
+| 48965 | berani mati | 999999 |
+| 48966 | berani menjual, berani membeli (berani pegang, berani tanggung) | 999999 |
+| 48967 | berani sendok pengedang, air hangat direnanginya | 999999 |
+| 48968 | berani sumpah | 999999 |
+| 48969 | berani-berani | 999999 |
+| 48970 | beranja-anja | 999999 |
+| 48971 | beranjak dewasa | 999999 |
+| 48972 | beranjali | 999999 |
+| 48973 | beranjang | 999999 |
+| 48974 | beranjangkarya | 999999 |
+| 48975 | beranjangsana | 999999 |
+| 48976 | beranjing | 999999 |
+| 48977 | beranjuk | 999999 |
+| 48978 | beranjung | 999999 |
+| 48979 | beranjur | 999999 |
+| 48980 | beransel | 999999 |
+| 48981 | beranta | 999999 |
+| 48982 | berantai-rantai | 999999 |
+| 48983 | berantak | 999999 |
+| 48984 | berantam | 999999 |
+| 48985 | berantar | 999999 |
+| 48986 | berantara | 999999 |
+| 48987 | berantas | 999999 |
+| 48988 | beranting | 999999 |
+| 48989 | beranting tinggal | 999999 |
+| 48990 | berantisipasi | 999999 |
+| 48991 | berantonim | 999999 |
+| 48992 | berantuk | 999999 |
+| 48993 | berantukan | 999999 |
+| 48994 | berantun | 999999 |
+| 48995 | beranya | 999999 |
+| 48996 | berapa berat mata memandang, berat juga bahu memikul | 999999 |
+| 48997 | berapalah tajam pisau parang, tajamlah lagi mulut manusia | 999999 |
+| 48998 | berapat | 999999 |
+| 48999 | berapat-rapat | 999999 |
+| 49000 | berapi-api | 999999 |
+| 49001 | berapit | 999999 |
+| 49002 | berapologi | 999999 |
+| 49003 | berapresiasi | 999999 |
+| 49004 | berapun | 999999 |
+| 49005 | berapung | 999999 |
+| 49006 | berapung-apung | 999999 |
+| 49007 | berapungan | 999999 |
+| 49008 | berarah | 999999 |
+| 49009 | berarak | 999999 |
+| 49010 | berarak ke tebing | 999999 |
+| 49011 | berarak tidak berlari | 999999 |
+| 49012 | berarak-arakan | 999999 |
+| 49013 | berarakan | 999999 |
+| 49014 | berargumentasi | 999999 |
+| 49015 | berari | 999999 |
+| 49016 | beraris | 999999 |
+| 49017 | berarisan | 999999 |
+| 49018 | berariskan | 999999 |
+| 49019 | berarsitektur | 999999 |
+| 49020 | berartikulasi | 999999 |
+| 49021 | berarus | 999999 |
+| 49022 | berarwah | 999999 |
+| 49023 | beras analog | 999999 |
+| 49024 | beras arboria | 999999 |
+| 49025 | beras arborio | 999999 |
+| 49026 | beras bansa | 999999 |
+| 49027 | beras basah | 999999 |
+| 49028 | beras baso | 999999 |
+| 49029 | beras bersih | 999999 |
+| 49030 | beras bertih | 999999 |
+| 49031 | beras bulir panjang | 999999 |
+| 49032 | beras bulir pendek | 999999 |
+| 49033 | beras campur | 999999 |
+| 49034 | beras cerah | 999999 |
+| 49035 | beras cokelat | 999999 |
+| 49036 | beras dagang | 999999 |
+| 49037 | beras giling | 999999 |
+| 49038 | beras giling sempurna | 999999 |
+| 49039 | beras giling tidak lengkap | 999999 |
+| 49040 | beras gunung | 999999 |
+| 49041 | beras habis tungku hilang | 999999 |
+| 49042 | beras hitam | 999999 |
+| 49043 | beras impor | 999999 |
+| 49044 | beras jagung | 999999 |
+| 49045 | beras jatah | 999999 |
+| 49046 | beras jekat | 999999 |
+| 49047 | beras jernih | 999999 |
+| 49048 | beras kawak | 999999 |
+| 49049 | beras kencur | 999999 |
+| 49050 | beras kepala | 999999 |
+| 49051 | beras ketan | 999999 |
+| 49052 | beras ketas | 999999 |
+| 49053 | beras kisar | 999999 |
+| 49054 | beras konversi | 999999 |
+| 49055 | beras kumbah | 999999 |
+| 49056 | beras kuncit | 999999 |
+| 49057 | beras kuning | 999999 |
+| 49058 | beras lembap | 999999 |
+| 49059 | beras medium | 999999 |
+| 49060 | beras meja | 999999 |
+| 49061 | beras merah | 999999 |
+| 49062 | beras oplosan | 999999 |
+| 49063 | beras organik | 999999 |
+| 49064 | beras patah | 999999 |
+| 49065 | beras pecah | 999999 |
+| 49066 | beras pecah kulit | 999999 |
+| 49067 | beras po | 999999 |
+| 49068 | beras porang | 999999 |
+| 49069 | beras pratanak | 999999 |
+| 49070 | beras premium | 999999 |
+| 49071 | beras pulen | 999999 |
+| 49072 | beras pulut | 999999 |
+| 49073 | beras putih | 999999 |
+| 49074 | beras recak | 999999 |
+| 49075 | beras recak-recok | 999999 |
+| 49076 | beras seritan | 999999 |
+| 49077 | beras setengah olah | 999999 |
+| 49078 | beras setengah tanak | 999999 |
+| 49079 | beras singkong | 999999 |
+| 49080 | beras sosoh | 999999 |
+| 49081 | beras tumbuk | 999999 |
+| 49082 | beras usang | 999999 |
+| 49083 | beras utuh | 999999 |
+| 49084 | beras wuluh | 999999 |
+| 49085 | beras wutah arang bali menyang takere | 999999 |
+| 49086 | beras wutah arang mulih marang takere | 999999 |
+| 49087 | beras-beras | 999999 |
+| 49088 | beras-petas | 999999 |
+| 49089 | berasah | 999999 |
+| 49090 | berasak | 999999 |
+| 49091 | berasak-asak | 999999 |
+| 49092 | berasak-asakan | 999999 |
+| 49093 | berasalkan | 999999 |
+| 49094 | berasam | 999999 |
+| 49095 | berasan | 999999 |
+| 49096 | berasan titik | 999999 |
+| 49097 | berasap-asap | 999999 |
+| 49098 | berasas | 999999 |
+| 49099 | berasaskan | 999999 |
+| 49100 | beraset | 999999 |
+| 49101 | berasian | 999999 |
+| 49102 | berasimilasi | 999999 |
+| 49103 | berasing | 999999 |
+| 49104 | berasing-asingan | 999999 |
+| 49105 | berasio | 999999 |
+| 49106 | berasmara | 999999 |
+| 49107 | berasonansi | 999999 |
+| 49108 | berasosiasi | 999999 |
+| 49109 | beraspati | 999999 |
+| 49110 | beraspati medem | 999999 |
+| 49111 | beraspati sapuluh siwah | 999999 |
+| 49112 | beraspati tangkep | 999999 |
+| 49113 | beraspirasi | 999999 |
+| 49114 | berasrama | 999999 |
+| 49115 | berastakona | 999999 |
+| 49116 | berasuk | 999999 |
+| 49117 | berasupan | 999999 |
+| 49118 | berasuransi | 999999 |
+| 49119 | berasusila | 999999 |
+| 49120 | beraswaja | 999999 |
+| 49121 | berasyik-asyik | 999999 |
+| 49122 | berat awal | 999999 |
+| 49123 | berat badan | 999999 |
+| 49124 | berat badan ideal | 999999 |
+| 49125 | berat badan kering | 999999 |
+| 49126 | berat badan lahir rendah | 999999 |
+| 49127 | berat badan lahir sangat rendah | 999999 |
+| 49128 | berat badan lahir teramat rendah | 999999 |
+| 49129 | berat badan normal | 999999 |
+| 49130 | berat basah | 999999 |
+| 49131 | berat benam | 999999 |
+| 49132 | berat benaman | 999999 |
+| 49133 | berat bersih | 999999 |
+| 49134 | berat bibir | 999999 |
+| 49135 | berat di ongkos | 999999 |
+| 49136 | berat ekor | 999999 |
+| 49137 | berat hati | 999999 |
+| 49138 | berat hidup | 999999 |
+| 49139 | berat isi tanah | 999999 |
+| 49140 | berat jenis | 999999 |
+| 49141 | berat jodoh | 999999 |
+| 49142 | berat kaki | 999999 |
+| 49143 | berat kepala | 999999 |
+| 49144 | berat kosong | 999999 |
+| 49145 | berat kotor | 999999 |
+| 49146 | berat lidah | 999999 |
+| 49147 | berat mata | 999999 |
+| 49148 | berat mati | 999999 |
+| 49149 | berat molekul | 999999 |
+| 49150 | berat mulut | 999999 |
+| 49151 | berat otak | 999999 |
+| 49152 | berat pd mata orang lain | 999999 |
+| 49153 | berat pinggul | 999999 |
+| 49154 | berat sama dipikul, ringan sama dijinjing | 999999 |
+| 49155 | berat sapih | 999999 |
+| 49156 | berat sebelah | 999999 |
+| 49157 | berat sepikul, ringan sejinjing | 999999 |
+| 49158 | berat siku | 999999 |
+| 49159 | berat tangan | 999999 |
+| 49160 | berat telinga | 999999 |
+| 49161 | berat tulang | 999999 |
+| 49162 | beratap seng | 999999 |
+| 49163 | beratapkan | 999999 |
+| 49164 | beratapkan langit | 999999 |
+| 49165 | beratas-atasan | 999999 |
+| 49166 | beratensi | 999999 |
+| 49167 | beratib | 999999 |
+| 49168 | beratma | 999999 |
+| 49169 | beratmosfer | 999999 |
+| 49170 | beratraksi | 999999 |
+| 49171 | beratribut | 999999 |
+| 49172 | beratrium | 999999 |
+| 49173 | beratu | 999999 |
+| 49174 | beratur | 999999 |
+| 49175 | beratus-ratus | 999999 |
+| 49176 | beraudiensi | 999999 |
+| 49177 | beraudio | 999999 |
+| 49178 | beraudisi | 999999 |
+| 49179 | beraula | 999999 |
+| 49180 | beraur-auran | 999999 |
+| 49181 | beraura | 999999 |
+| 49182 | beraurat | 999999 |
+| 49183 | beraut | 999999 |
+| 49184 | berawa | 999999 |
+| 49185 | berawa-rawa | 999999 |
+| 49186 | berawai | 999999 |
+| 49187 | berawang | 999999 |
+| 49188 | berawas | 999999 |
+| 49189 | berawas-awas | 999999 |
+| 49190 | beraya | 999999 |
+| 49191 | berayah | 999999 |
+| 49192 | berayal-ayalan | 999999 |
+| 49193 | berayan | 999999 |
+| 49194 | berayuk | 999999 |
+| 49195 | berayun-ayun | 999999 |
+| 49196 | berayun-ayun kaki | 999999 |
+| 49197 | berazam | 999999 |
+| 49198 | berazan | 999999 |
+| 49199 | berazimat | 999999 |
+| 49200 | berbab | 999999 |
+| 49201 | berbabak | 999999 |
+| 49202 | berbabang | 999999 |
+| 49203 | berbabil | 999999 |
+| 49204 | berbadai | 999999 |
+| 49205 | berbadan dua | 999999 |
+| 49206 | berbadi | 999999 |
+| 49207 | berbagai-bagai | 999999 |
+| 49208 | berbagasi | 999999 |
+| 49209 | berbagat | 999999 |
+| 49210 | berbagi angka | 999999 |
+| 49211 | berbagi kamar | 999999 |
+| 49212 | berbagi kode | 999999 |
+| 49213 | berbagi pengalaman | 999999 |
+| 49214 | berbagian | 999999 |
+| 49215 | berbahana | 999999 |
+| 49216 | berbahas-bahasan | 999999 |
+| 49217 | berbahasa-bahasa | 999999 |
+| 49218 | berbahasan | 999999 |
+| 49219 | berbahu | 999999 |
+| 49220 | berbai | 999999 |
+| 49221 | berbaiat | 999999 |
+| 49222 | berbaik-baik | 999999 |
+| 49223 | berbaik-baikan | 999999 |
+| 49224 | berbaikan | 999999 |
+| 49225 | berbait | 999999 |
+| 49226 | berbait-bait | 999999 |
+| 49227 | berbaja | 999999 |
+| 49228 | berbajukan | 999999 |
+| 49229 | berbak | 999999 |
+| 49230 | berbak-bak | 999999 |
+| 49231 | berbakak | 999999 |
+| 49232 | berbakau | 999999 |
+| 49233 | berbakul | 999999 |
+| 49234 | berbakul-bakul | 999999 |
+| 49235 | berbal-bal | 999999 |
+| 49236 | berbala-bala | 999999 |
+| 49237 | berbalah | 999999 |
+| 49238 | berbalai | 999999 |
+| 49239 | berbalam | 999999 |
+| 49240 | berbalapan | 999999 |
+| 49241 | berbalas pantun | 999999 |
+| 49242 | berbalas-balasan | 999999 |
+| 49243 | berbalasan | 999999 |
+| 49244 | berbalik hati | 999999 |
+| 49245 | berbalik muka | 999999 |
+| 49246 | berbalik pulang | 999999 |
+| 49247 | berbalik punggung | 999999 |
+| 49248 | berbalik-balik | 999999 |
+| 49249 | berbalik-balik bagai kuda tercirit | 999999 |
+| 49250 | berbalikan | 999999 |
+| 49251 | berbaling | 999999 |
+| 49252 | berbalun-balun | 999999 |
+| 49253 | berbalung | 999999 |
+| 49254 | berbalut | 999999 |
+| 49255 | berbambu | 999999 |
+| 49256 | berbandana | 999999 |
+| 49257 | berbandar | 999999 |
+| 49258 | berbanderol | 999999 |
+| 49259 | berbanding lurus | 999999 |
+| 49260 | berbanding terbalik | 999999 |
+| 49261 | berbandingan | 999999 |
+| 49262 | berbandung | 999999 |
+| 49263 | berbangga-bangga | 999999 |
+| 49264 | berbangkis | 999999 |
+| 49265 | berbangkit | 999999 |
+| 49266 | berbanir | 999999 |
+| 49267 | berbanjar | 999999 |
+| 49268 | berbanjar-banjar | 999999 |
+| 49269 | berbanjaran | 999999 |
+| 49270 | berbantah | 999999 |
+| 49271 | berbantah-bantah | 999999 |
+| 49272 | berbantah-bantahan | 999999 |
+| 49273 | berbantal | 999999 |
+| 49274 | berbantal lengan | 999999 |
+| 49275 | berbantalan | 999999 |
+| 49276 | berbantalkan | 999999 |
+| 49277 | berbantu-bantuan | 999999 |
+| 49278 | berbantuan | 999999 |
+| 49279 | berbanyak | 999999 |
+| 49280 | berbanyak hati | 999999 |
+| 49281 | berbanyak-banyak | 999999 |
+| 49282 | berbapak | 999999 |
+| 49283 | berbareng | 999999 |
+| 49284 | berbaret | 999999 |
+| 49285 | berbarik-barik | 999999 |
+| 49286 | berbarut | 999999 |
+| 49287 | berbasa-basi | 999999 |
+| 49288 | berbasah-basah | 999999 |
+| 49289 | berbasah-basahan | 999999 |
+| 49290 | berbasket | 999999 |
+| 49291 | berbasut | 999999 |
+| 49292 | berbatang | 999999 |
+| 49293 | berbataskan | 999999 |
+| 49294 | berbaterai | 999999 |
+| 49295 | berbatik | 999999 |
+| 49296 | berbatin | 999999 |
+| 49297 | berbatu-batu | 999999 |
+| 49298 | berbatuan | 999999 |
+| 49299 | berbatuk | 999999 |
+| 49300 | berbatuk darah | 999999 |
+| 49301 | berbauran | 999999 |
+| 49302 | berbawaan | 999999 |
+| 49303 | berbawang | 999999 |
+| 49304 | berbayang | 999999 |
+| 49305 | berbayang-bayang | 999999 |
+| 49306 | berbebar | 999999 |
+| 49307 | berbebat | 999999 |
+| 49308 | berbecak | 999999 |
+| 49309 | berbecak-becak | 999999 |
+| 49310 | berbecak-becakan | 999999 |
+| 49311 | berbeda-beda | 999999 |
+| 49312 | berbedaan | 999999 |
+| 49313 | berbedak | 999999 |
+| 49314 | berbedil | 999999 |
+| 49315 | berbedil-bedilan | 999999 |
+| 49316 | berbedung | 999999 |
+| 49317 | berbega | 999999 |
+| 49318 | berbega-bega | 999999 |
+| 49319 | berbeka | 999999 |
+| 49320 | berbeka-beka | 999999 |
+| 49321 | berbekalkan | 999999 |
+| 49322 | berbelah | 999999 |
+| 49323 | berbelah-belah | 999999 |
+| 49324 | berbelahan | 999999 |
+| 49325 | berbelakang-belakangan | 999999 |
+| 49326 | berbelalai | 999999 |
+| 49327 | berbelang-belang | 999999 |
+| 49328 | berbelangkon | 999999 |
+| 49329 | berbelas kasih | 999999 |
+| 49330 | berbelas kasihan | 999999 |
+| 49331 | berbelasungkawa | 999999 |
+| 49332 | berbelatung | 999999 |
+| 49333 | berbelau-belauan | 999999 |
+| 49334 | berbelek | 999999 |
+| 49335 | berbeleng | 999999 |
+| 49336 | berbeli-beli | 999999 |
+| 49337 | berbeli-belian | 999999 |
+| 49338 | berbelian | 999999 |
+| 49339 | berbelimbing | 999999 |
+| 49340 | berbelintang | 999999 |
+| 49341 | berbelintangan | 999999 |
+| 49342 | berbelit-belit | 999999 |
+| 49343 | berbelok-belok | 999999 |
+| 49344 | berbelon | 999999 |
+| 49345 | berbelongsong | 999999 |
+| 49346 | berbelulang | 999999 |
+| 49347 | berbelut | 999999 |
+| 49348 | berbenak | 999999 |
+| 49349 | berbenam | 999999 |
+| 49350 | berbenang | 999999 |
+| 49351 | berbenang-benang | 999999 |
+| 49352 | berbenar | 999999 |
+| 49353 | berbenar-benar | 999999 |
+| 49354 | berbencah | 999999 |
+| 49355 | berbencah-bencah | 999999 |
+| 49356 | berbencol-bencol | 999999 |
+| 49357 | berbenda | 999999 |
+| 49358 | berbendera | 999999 |
+| 49359 | berbendi | 999999 |
+| 49360 | berbenggil-benggil | 999999 |
+| 49361 | berbengkung | 999999 |
+| 49362 | berbenguk | 999999 |
+| 49363 | berbenih | 999999 |
+| 49364 | berbenjol | 999999 |
+| 49365 | berbenjol-benjol | 999999 |
+| 49366 | berbensin | 999999 |
+| 49367 | berbentar | 999999 |
+| 49368 | berbenteh | 999999 |
+| 49369 | berbenteng | 999999 |
+| 49370 | berbentol | 999999 |
+| 49371 | berbentol-bentol | 999999 |
+| 49372 | berbentong-bentong | 999999 |
+| 49373 | berbentrok | 999999 |
+| 49374 | berbentrokan | 999999 |
+| 49375 | berber | 999999 |
+| 49376 | berberaian | 999999 |
+| 49377 | berberani-berani | 999999 |
+| 49378 | berberat | 999999 |
+| 49379 | berberes | 999999 |
+| 49380 | berberes-beres | 999999 |
+| 49381 | berberita | 999999 |
+| 49382 | berberuntus | 999999 |
+| 49383 | berbesan | 999999 |
+| 49384 | berbesar-besar | 999999 |
+| 49385 | berbeta | 999999 |
+| 49386 | berbeting | 999999 |
+| 49387 | berbetul | 999999 |
+| 49388 | berbetulan | 999999 |
+| 49389 | berbiak | 999999 |
+| 49390 | berbiau | 999999 |
+| 49391 | berbibi | 999999 |
+| 49392 | berbibir | 999999 |
+| 49393 | berbidai-bidai | 999999 |
+| 49394 | berbidan | 999999 |
+| 49395 | berbidang | 999999 |
+| 49396 | berbidang-bidang | 999999 |
+| 49397 | berbiduk | 999999 |
+| 49398 | berbiduk-biduk | 999999 |
+| 49399 | berbihun | 999999 |
+| 49400 | berbiji | 999999 |
+| 49401 | berbikini | 999999 |
+| 49402 | berbiku-biku | 999999 |
+| 49403 | berbilah | 999999 |
+| 49404 | berbilang | 999999 |
+| 49405 | berbilang dr esa, mengaji dr alif | 999999 |
+| 49406 | berbilang-bilang | 999999 |
+| 49407 | berbilas | 999999 |
+| 49408 | berbilik | 999999 |
+| 49409 | berbilik-bilik | 999999 |
+| 49410 | berbimbing | 999999 |
+| 49411 | berbimbingan | 999999 |
+| 49412 | berbinar-binar | 999999 |
+| 49413 | berbincang-bincang | 999999 |
+| 49414 | berbingkah-bingkah | 999999 |
+| 49415 | berbingkai | 999999 |
+| 49416 | berbini | 999999 |
+| 49417 | berbintang-bintang | 999999 |
+| 49418 | berbintik | 999999 |
+| 49419 | berbintik-bintik | 999999 |
+| 49420 | berbintil-bintil | 999999 |
+| 49421 | berbintit | 999999 |
+| 49422 | berbiola | 999999 |
+| 49423 | berbirai | 999999 |
+| 49424 | berbirama | 999999 |
+| 49425 | berbiras | 999999 |
+| 49426 | berbirat | 999999 |
+| 49427 | berbisban | 999999 |
+| 49428 | berbisbol | 999999 |
+| 49429 | berbisik kedengaran, berimbau kelampauan | 999999 |
+| 49430 | berbisik-bisik | 999999 |
+| 49431 | berbising | 999999 |
+| 49432 | berbisu | 999999 |
+| 49433 | berbisul | 999999 |
+| 49434 | berblazer | 999999 |
+| 49435 | berblok | 999999 |
+| 49436 | berboba | 999999 |
+| 49437 | berboga | 999999 |
+| 49438 | berbogel | 999999 |
+| 49439 | berbokong | 999999 |
+| 49440 | berbola | 999999 |
+| 49441 | berbolak-balik | 999999 |
+| 49442 | berboling | 999999 |
+| 49443 | berbolong-bolong | 999999 |
+| 49444 | berboncengan | 999999 |
+| 49445 | berbondong-bondong | 999999 |
+| 49446 | berbonggol | 999999 |
+| 49447 | berbongkah | 999999 |
+| 49448 | berbongkah-bongkah | 999999 |
+| 49449 | berbonus | 999999 |
+| 49450 | berborok | 999999 |
+| 49451 | berboros-boros | 999999 |
+| 49452 | berboyong | 999999 |
+| 49453 | berbuah manis | 999999 |
+| 49454 | berbuai | 999999 |
+| 49455 | berbuai-buai | 999999 |
+| 49456 | berbual-bual | 999999 |
+| 49457 | berbuat baik berpada-pada, berbuat jahat jauh sekali | 999999 |
+| 49458 | berbuat jahat jangan sekali, terbawa cemar segala ahli | 999999 |
+| 49459 | berbucu | 999999 |
+| 49460 | berbudak-budak | 999999 |
+| 49461 | berbudi luhur | 999999 |
+| 49462 | berbugil | 999999 |
+| 49463 | berbuih | 999999 |
+| 49464 | berbujet | 999999 |
+| 49465 | berbuka-bukaan | 999999 |
+| 49466 | berbukan | 999999 |
+| 49467 | berbukit di balik pendakian | 999999 |
+| 49468 | berbukit-bukit | 999999 |
+| 49469 | berbukti | 999999 |
+| 49470 | berbuku | 999999 |
+| 49471 | berbuku-buku | 999999 |
+| 49472 | berbulan-bulan | 999999 |
+| 49473 | berbulang | 999999 |
+| 49474 | berbulir | 999999 |
+| 49475 | berbulu mata melihat | 999999 |
+| 49476 | berbumbu | 999999 |
+| 49477 | berbunga-bunga | 999999 |
+| 49478 | berbungkus | 999999 |
+| 49479 | berbuntang | 999999 |
+| 49480 | berbuntut | 999999 |
+| 49481 | berbuntut panjang | 999999 |
+| 49482 | berbuntut-buntut | 999999 |
+| 49483 | berbunuh-bunuhan | 999999 |
+| 49484 | berbunyi batu, berbunyilah dia | 999999 |
+| 49485 | berburai | 999999 |
+| 49486 | berburu pemain | 999999 |
+| 49487 | berburu-buru | 999999 |
+| 49488 | berburuk | 999999 |
+| 49489 | berburuk-buruk | 999999 |
+| 49490 | berburuk-buruk muka | 999999 |
+| 49491 | berbutir | 999999 |
+| 49492 | berbutir-butir | 999999 |
+| 49493 | bercabai | 999999 |
+| 49494 | bercabang hati | 999999 |
+| 49495 | bercabang-cabang | 999999 |
+| 49496 | bercabiran | 999999 |
+| 49497 | bercabul | 999999 |
+| 49498 | bercabut | 999999 |
+| 49499 | bercacah | 999999 |
+| 49500 | bercacah jiwa | 999999 |
+| 49501 | bercacar | 999999 |
+| 49502 | bercacat | 999999 |
+| 49503 | bercaci-cacian | 999999 |
+| 49504 | bercacing | 999999 |
+| 49505 | bercadang | 999999 |
+| 49506 | bercadar | 999999 |
+| 49507 | bercadik | 999999 |
+| 49508 | bercadung | 999999 |
+| 49509 | bercagak | 999999 |
+| 49510 | bercak bercincin | 999999 |
+| 49511 | bercak bitot | 999999 |
+| 49512 | bercak daging | 999999 |
+| 49513 | bercak darah | 999999 |
+| 49514 | bercak daun | 999999 |
+| 49515 | bercak sasaran | 999999 |
+| 49516 | bercakak | 999999 |
+| 49517 | bercakap rabung | 999999 |
+| 49518 | bercakap-cakap | 999999 |
+| 49519 | bercakar | 999999 |
+| 49520 | bercakar-cakaran | 999999 |
+| 49521 | bercakrawala | 999999 |
+| 49522 | bercalar | 999999 |
+| 49523 | bercalit | 999999 |
+| 49524 | bercambai | 999999 |
+| 49525 | bercambang | 999999 |
+| 49526 | bercampak | 999999 |
+| 49527 | bercamping-camping | 999999 |
+| 49528 | bercampur aduk | 999999 |
+| 49529 | bercampur baur | 999999 |
+| 49530 | bercampuran | 999999 |
+| 49531 | bercamuk | 999999 |
+| 49532 | bercanai | 999999 |
+| 49533 | bercancut | 999999 |
+| 49534 | bercangap | 999999 |
+| 49535 | bercanggah | 999999 |
+| 49536 | bercangkang | 999999 |
+| 49537 | bercangkuk | 999999 |
+| 49538 | bercangkul | 999999 |
+| 49539 | bercangkung | 999999 |
+| 49540 | bercantik-cantik | 999999 |
+| 49541 | bercantum | 999999 |
+| 49542 | bercap | 999999 |
+| 49543 | bercara | 999999 |
+| 49544 | bercarah | 999999 |
+| 49545 | bercaran | 999999 |
+| 49546 | bercarang | 999999 |
+| 49547 | bercari | 999999 |
+| 49548 | bercari-cari | 999999 |
+| 49549 | bercari-carian | 999999 |
+| 49550 | bercarik-carik | 999999 |
+| 49551 | bercarut | 999999 |
+| 49552 | bercarut-carut | 999999 |
+| 49553 | bercat | 999999 |
+| 49554 | bercatur | 999999 |
+| 49555 | bercatut | 999999 |
+| 49556 | bercawak | 999999 |
+| 49557 | bercawan-cawan | 999999 |
+| 49558 | bercawat | 999999 |
+| 49559 | bercawat ekor | 999999 |
+| 49560 | bercebak | 999999 |
+| 49561 | bercebar-cebur | 999999 |
+| 49562 | bercebok | 999999 |
+| 49563 | bercecah | 999999 |
+| 49564 | bercedera | 999999 |
+| 49565 | bercekah | 999999 |
+| 49566 | bercekak | 999999 |
+| 49567 | bercekak henti, silat terkenang | 999999 |
+| 49568 | bercekak pinggang | 999999 |
+| 49569 | bercekakak-cekikik | 999999 |
+| 49570 | bercekakakan | 999999 |
+| 49571 | bercekau | 999999 |
+| 49572 | bercekcok | 999999 |
+| 49573 | bercekik | 999999 |
+| 49574 | bercekik merih | 999999 |
+| 49575 | bercekikikan | 999999 |
+| 49576 | bercekit | 999999 |
+| 49577 | bercela | 999999 |
+| 49578 | bercelah | 999999 |
+| 49579 | bercelah-celah | 999999 |
+| 49580 | bercelak | 999999 |
+| 49581 | bercelana | 999999 |
+| 49582 | bercelanakan | 999999 |
+| 49583 | bercelatuk | 999999 |
+| 49584 | berceloteh | 999999 |
+| 49585 | bercelur | 999999 |
+| 49586 | bercelur minyak | 999999 |
+| 49587 | bercelur tangan | 999999 |
+| 49588 | bercemar | 999999 |
+| 49589 | bercemar duli | 999999 |
+| 49590 | bercemar kain | 999999 |
+| 49591 | bercemar kaki | 999999 |
+| 49592 | bercemas | 999999 |
+| 49593 | bercemburu | 999999 |
+| 49594 | bercemburuan | 999999 |
+| 49595 | bercemetuk | 999999 |
+| 49596 | bercempera | 999999 |
+| 49597 | bercencang | 999999 |
+| 49598 | bercendawan | 999999 |
+| 49599 | bercendekia | 999999 |
+| 49600 | bercenderung | 999999 |
+| 49601 | bercenduai | 999999 |
+| 49602 | bercenela | 999999 |
+| 49603 | bercengangan | 999999 |
+| 49604 | bercengger | 999999 |
+| 49605 | bercengkerama | 999999 |
+| 49606 | bercengkih | 999999 |
+| 49607 | bercengkung | 999999 |
+| 49608 | bercepat-cepat | 999999 |
+| 49609 | berceracak | 999999 |
+| 49610 | bercerai sudah, talak tidak | 999999 |
+| 49611 | bercerai tidak bertalak | 999999 |
+| 49612 | bercerai-berai | 999999 |
+| 49613 | bercerai-cerai | 999999 |
+| 49614 | berceraian | 999999 |
+| 49615 | bercerak | 999999 |
+| 49616 | berceramah | 999999 |
+| 49617 | bercerancangan | 999999 |
+| 49618 | berceranggah | 999999 |
+| 49619 | bercerat | 999999 |
+| 49620 | berceratuk | 999999 |
+| 49621 | berceratukan | 999999 |
+| 49622 | bercericau | 999999 |
+| 49623 | bercerlang | 999999 |
+| 49624 | bercerobong | 999999 |
+| 49625 | bercerocos | 999999 |
+| 49626 | berceroteh | 999999 |
+| 49627 | berceruk | 999999 |
+| 49628 | bercerutu | 999999 |
+| 49629 | bercetai-cetai | 999999 |
+| 49630 | bercetak | 999999 |
+| 49631 | berciap-ciap | 999999 |
+| 49632 | berciduk | 999999 |
+| 49633 | bercikun-cikun | 999999 |
+| 49634 | bercindai | 999999 |
+| 49635 | bercinta-cintaan | 999999 |
+| 49636 | bercintaan | 999999 |
+| 49637 | bercintakan | 999999 |
+| 49638 | berciri | 999999 |
+| 49639 | bercirikan | 999999 |
+| 49640 | bercita rasa | 999999 |
+| 49641 | bercita-cita | 999999 |
+| 49642 | berciut-ciut | 999999 |
+| 49643 | bercoang | 999999 |
+| 49644 | bercoangan | 999999 |
+| 49645 | bercocok tanam | 999999 |
+| 49646 | bercokol | 999999 |
+| 49647 | bercompang-camping | 999999 |
+| 49648 | berconteng-conteng | 999999 |
+| 49649 | bercoreng | 999999 |
+| 49650 | bercoreng-coreng | 999999 |
+| 49651 | bercoreng-moreng | 999999 |
+| 49652 | bercoret | 999999 |
+| 49653 | bercuang-caing | 999999 |
+| 49654 | bercuatan | 999999 |
+| 49655 | bercucu | 999999 |
+| 49656 | bercucuran | 999999 |
+| 49657 | bercuit-cuit | 999999 |
+| 49658 | bercuka | 999999 |
+| 49659 | bercukai | 999999 |
+| 49660 | bercuki | 999999 |
+| 49661 | bercukur | 999999 |
+| 49662 | bercula | 999999 |
+| 49663 | bercuma | 999999 |
+| 49664 | bercumbu rayu | 999999 |
+| 49665 | bercumbu-cumbu | 999999 |
+| 49666 | bercumbu-cumbuan | 999999 |
+| 49667 | bercunduk | 999999 |
+| 49668 | bercuping | 999999 |
+| 49669 | bercura | 999999 |
+| 49670 | bercura-bura | 999999 |
+| 49671 | bercura-cura | 999999 |
+| 49672 | bercuriga | 999999 |
+| 49673 | bercuti | 999999 |
+| 49674 | berdabung | 999999 |
+| 49675 | berdabus | 999999 |
+| 49676 | berdada | 999999 |
+| 49677 | berdada ruah | 999999 |
+| 49678 | berdada-dadaan | 999999 |
+| 49679 | berdadah-dadah | 999999 |
+| 49680 | berdadu | 999999 |
+| 49681 | berdadung | 999999 |
+| 49682 | berdagang (diri) | 999999 |
+| 49683 | berdaging | 999999 |
+| 49684 | berdahak | 999999 |
+| 49685 | berdahan | 999999 |
+| 49686 | berdahanam | 999999 |
+| 49687 | berdahi | 999999 |
+| 49688 | berdahulu-dahuluan | 999999 |
+| 49689 | berdaki | 999999 |
+| 49690 | berdaki-daki | 999999 |
+| 49691 | berdakwa | 999999 |
+| 49692 | berdalam-dalam | 999999 |
+| 49693 | berdalih-dalih | 999999 |
+| 49694 | berdalil | 999999 |
+| 49695 | berdamar | 999999 |
+| 49696 | berdambin | 999999 |
+| 49697 | berdamo | 999999 |
+| 49698 | berdampil | 999999 |
+| 49699 | berdamping | 999999 |
+| 49700 | berdampung-dampung | 999999 |
+| 49701 | berdana | 999999 |
+| 49702 | berdanau | 999999 |
+| 49703 | berdangdut | 999999 |
+| 49704 | berdangka | 999999 |
+| 49705 | berdangkung | 999999 |
+| 49706 | berdanguk | 999999 |
+| 49707 | berdansanak | 999999 |
+| 49708 | berdanus | 999999 |
+| 49709 | berdapat | 999999 |
+| 49710 | berdapil | 999999 |
+| 49711 | berdapur | 999999 |
+| 49712 | berdarah bali | 999999 |
+| 49713 | berdarah dingin | 999999 |
+| 49714 | berdarah hangat | 999999 |
+| 49715 | berdarah jernih | 999999 |
+| 49716 | berdarah muda | 999999 |
+| 49717 | berdarah panas | 999999 |
+| 49718 | berdarah putih | 999999 |
+| 49719 | berdarah seni | 999999 |
+| 49720 | berdarah-darah | 999999 |
+| 49721 | berdarma | 999999 |
+| 49722 | berdarmabakti | 999999 |
+| 49723 | berdarmawisata | 999999 |
+| 49724 | berdasbor | 999999 |
+| 49725 | berdasi | 999999 |
+| 49726 | berdaster | 999999 |
+| 49727 | berdata | 999999 |
+| 49728 | berdatang | 999999 |
+| 49729 | berdatang sembah | 999999 |
+| 49730 | berdatuk | 999999 |
+| 49731 | berdatum | 999999 |
+| 49732 | berdaur | 999999 |
+| 49733 | berdawai | 999999 |
+| 49734 | berdawat | 999999 |
+| 49735 | berdawuh | 999999 |
+| 49736 | berdaya guna | 999999 |
+| 49737 | berdaya upaya | 999999 |
+| 49738 | berdayung | 999999 |
+| 49739 | berdebam | 999999 |
+| 49740 | berdebam-debam | 999999 |
+| 49741 | berdebaman | 999999 |
+| 49742 | berdebap | 999999 |
+| 49743 | berdebar-debar | 999999 |
+| 49744 | berdebas | 999999 |
+| 49745 | berdebuk | 999999 |
+| 49746 | berdebum | 999999 |
+| 49747 | berdebun | 999999 |
+| 49748 | berdebur | 999999 |
+| 49749 | berdebus | 999999 |
+| 49750 | berdebut | 999999 |
+| 49751 | berdecak | 999999 |
+| 49752 | berdecak-decak | 999999 |
+| 49753 | berdecap-decap | 999999 |
+| 49754 | berdecit | 999999 |
+| 49755 | berdecup | 999999 |
+| 49756 | berdecup-decup | 999999 |
+| 49757 | berdecut | 999999 |
+| 49758 | berdecut-decut | 999999 |
+| 49759 | berdedai-dedai | 999999 |
+| 49760 | berdedak | 999999 |
+| 49761 | berdefile | 999999 |
+| 49762 | berdefinisi | 999999 |
+| 49763 | berdefisit | 999999 |
+| 49764 | berdegam | 999999 |
+| 49765 | berdegap | 999999 |
+| 49766 | berdegap-degap | 999999 |
+| 49767 | berdegar | 999999 |
+| 49768 | berdegar-degar | 999999 |
+| 49769 | berdegenerasi | 999999 |
+| 49770 | berdegil | 999999 |
+| 49771 | berdeging | 999999 |
+| 49772 | berdeguk | 999999 |
+| 49773 | berdegum | 999999 |
+| 49774 | berdegup-degup | 999999 |
+| 49775 | berdeham | 999999 |
+| 49776 | berdeham-deham | 999999 |
+| 49777 | berdekah-dekah | 999999 |
+| 49778 | berdekam | 999999 |
+| 49779 | berdekap | 999999 |
+| 49780 | berdekap tangan | 999999 |
+| 49781 | berdekap tubuh | 999999 |
+| 49782 | berdekap-dekapan | 999999 |
+| 49783 | berdekapan | 999999 |
+| 49784 | berdekat | 999999 |
+| 49785 | berdekat-dekat | 999999 |
+| 49786 | berdekil-dekil | 999999 |
+| 49787 | berdeklamasi | 999999 |
+| 49788 | berdeku | 999999 |
+| 49789 | berdekus | 999999 |
+| 49790 | berdekut | 999999 |
+| 49791 | berdelan | 999999 |
+| 49792 | berdelat-delat | 999999 |
+| 49793 | berdelegasi | 999999 |
+| 49794 | berdembai-dembai | 999999 |
+| 49795 | berdembam | 999999 |
+| 49796 | berdembun | 999999 |
+| 49797 | berdembun-dembun | 999999 |
+| 49798 | berdemo | 999999 |
+| 49799 | berdemokrasi | 999999 |
+| 49800 | berdemonstrasi | 999999 |
+| 49801 | berdempak | 999999 |
+| 49802 | berdempang-dempang | 999999 |
+| 49803 | berdempet | 999999 |
+| 49804 | berdempet-dempet | 999999 |
+| 49805 | berdempet-dempetan | 999999 |
+| 49806 | berdempetan | 999999 |
+| 49807 | berdempok | 999999 |
+| 49808 | berdenai | 999999 |
+| 49809 | berdencing | 999999 |
+| 49810 | berdencing-dencing | 999999 |
+| 49811 | berdendam | 999999 |
+| 49812 | berdendam-dendaman | 999999 |
+| 49813 | berdendang | 999999 |
+| 49814 | berdengap | 999999 |
+| 49815 | berdengar | 999999 |
+| 49816 | berdengih | 999999 |
+| 49817 | berdenging | 999999 |
+| 49818 | berdengkang-dengkang | 999999 |
+| 49819 | berdengki | 999999 |
+| 49820 | berdengking | 999999 |
+| 49821 | berdengkung | 999999 |
+| 49822 | berdengkung-dengkung | 999999 |
+| 49823 | berdengkur | 999999 |
+| 49824 | berdengkus | 999999 |
+| 49825 | berdengu | 999999 |
+| 49826 | berdengung | 999999 |
+| 49827 | berdengus | 999999 |
+| 49828 | berdengut | 999999 |
+| 49829 | berdengut-dengut | 999999 |
+| 49830 | berdenominasi | 999999 |
+| 49831 | berdentam | 999999 |
+| 49832 | berdentam-dentam | 999999 |
+| 49833 | berdentaman | 999999 |
+| 49834 | berdentang | 999999 |
+| 49835 | berdentang-dentang | 999999 |
+| 49836 | berdenting | 999999 |
+| 49837 | berdentum | 999999 |
+| 49838 | berdentum-dentum | 999999 |
+| 49839 | berdentuman | 999999 |
+| 49840 | berdentung | 999999 |
+| 49841 | berdentung-dentung | 999999 |
+| 49842 | berdentur | 999999 |
+| 49843 | berdenyar | 999999 |
+| 49844 | berdenyar-denyar | 999999 |
+| 49845 | berdenyit | 999999 |
+| 49846 | berdenyit-denyit | 999999 |
+| 49847 | berdenyut-denyut | 999999 |
+| 49848 | berdeodoran | 999999 |
+| 49849 | berdepak-depak | 999999 |
+| 49850 | berdepan-depan | 999999 |
+| 49851 | berdeposito | 999999 |
+| 49852 | berdepus | 999999 |
+| 49853 | berdepus-depus | 999999 |
+| 49854 | berderai | 999999 |
+| 49855 | berderai-derai | 999999 |
+| 49856 | berderajat | 999999 |
+| 49857 | berderak | 999999 |
+| 49858 | berderak-derak | 999999 |
+| 49859 | berderam | 999999 |
+| 49860 | berderam-deram | 999999 |
+| 49861 | berderan | 999999 |
+| 49862 | berderana | 999999 |
+| 49863 | berderang | 999999 |
+| 49864 | berderap | 999999 |
+| 49865 | berderap-derap | 999999 |
+| 49866 | berderau | 999999 |
+| 49867 | berderau-derau | 999999 |
+| 49868 | berderet-deret | 999999 |
+| 49869 | berderik | 999999 |
+| 49870 | berderik-derik | 999999 |
+| 49871 | berdering-dering | 999999 |
+| 49872 | berderis | 999999 |
+| 49873 | berderit | 999999 |
+| 49874 | berderit-derit | 999999 |
+| 49875 | berderu | 999999 |
+| 49876 | berderu-deru | 999999 |
+| 49877 | berderuk | 999999 |
+| 49878 | berderuk-deruk | 999999 |
+| 49879 | berderum | 999999 |
+| 49880 | berderum-derum | 999999 |
+| 49881 | berderung | 999999 |
+| 49882 | berderung-derung | 999999 |
+| 49883 | berderup | 999999 |
+| 49884 | berderup-derup | 999999 |
+| 49885 | berderus-derus | 999999 |
+| 49886 | berdesah | 999999 |
+| 49887 | berdesah-desahan | 999999 |
+| 49888 | berdesak | 999999 |
+| 49889 | berdesak-desakan | 999999 |
+| 49890 | berdesakan | 999999 |
+| 49891 | berdesar | 999999 |
+| 49892 | berdesas-desus | 999999 |
+| 49893 | berdesau | 999999 |
+| 49894 | berdesersi | 999999 |
+| 49895 | berdesik-desik | 999999 |
+| 49896 | berdesing | 999999 |
+| 49897 | berdesing-desing | 999999 |
+| 49898 | berdesingan | 999999 |
+| 49899 | berdesir | 999999 |
+| 49900 | berdesis | 999999 |
+| 49901 | berdesit | 999999 |
+| 49902 | berdestar | 999999 |
+| 49903 | berdesuk | 999999 |
+| 49904 | berdesus | 999999 |
+| 49905 | berdesus-desus | 999999 |
+| 49906 | berdetak hati | 999999 |
+| 49907 | berdetar | 999999 |
+| 49908 | berdetas | 999999 |
+| 49909 | berdetik | 999999 |
+| 49910 | berdeting | 999999 |
+| 49911 | berdetus | 999999 |
+| 49912 | berdetus-detus | 999999 |
+| 49913 | berdevosi | 999999 |
+| 49914 | berdiagonal | 999999 |
+| 49915 | berdialek | 999999 |
+| 49916 | berdialektika | 999999 |
+| 49917 | berdialogis | 999999 |
+| 49918 | berdiam diri | 999999 |
+| 49919 | berdiam-diaman | 999999 |
+| 49920 | berdiang | 999999 |
+| 49921 | berdiang di abu dingin | 999999 |
+| 49922 | berdiet | 999999 |
+| 49923 | berdiferensiasi | 999999 |
+| 49924 | berdigit | 999999 |
+| 49925 | berdikit-dikit | 999999 |
+| 49926 | berdikotomi | 999999 |
+| 49927 | berdiksa | 999999 |
+| 49928 | berdiksi | 999999 |
+| 49929 | berdimensikan | 999999 |
+| 49930 | berdinamika | 999999 |
+| 49931 | berdinas | 999999 |
+| 49932 | berdinding | 999999 |
+| 49933 | berdindingkan | 999999 |
+| 49934 | berdingkit-dingkit | 999999 |
+| 49935 | berdiploma | 999999 |
+| 49936 | berdiplomasi | 999999 |
+| 49937 | berdiri ( action | 999999 |
+| 49938 | berdiri (bertegak) lutut | 999999 |
+| 49939 | berdiri sama tinggi | 999999 |
+| 49940 | berdiri sendiri | 999999 |
+| 49941 | berdiri tegak | 999999 |
+| 49942 | berdisiplin | 999999 |
+| 49943 | berdivergen | 999999 |
+| 49944 | berdivestasi | 999999 |
+| 49945 | berdividen | 999999 |
+| 49946 | berdivisi | 999999 |
+| 49947 | berdodoi-dodoi | 999999 |
+| 49948 | berdodot | 999999 |
+| 49949 | berdogol | 999999 |
+| 49950 | berdokar | 999999 |
+| 49951 | berdoktrin | 999999 |
+| 49952 | berdompak | 999999 |
+| 49953 | berdompet | 999999 |
+| 49954 | berdompet tebal | 999999 |
+| 49955 | berdompol | 999999 |
+| 49956 | berdonasi | 999999 |
+| 49957 | berdopo | 999999 |
+| 49958 | berdosis | 999999 |
+| 49959 | berdrama | 999999 |
+| 49960 | berdua-dua | 999999 |
+| 49961 | berdugem | 999999 |
+| 49962 | berduit | 999999 |
+| 49963 | berdukacita | 999999 |
+| 49964 | berdukun | 999999 |
+| 49965 | berdukung | 999999 |
+| 49966 | berduli | 999999 |
+| 49967 | berdurhaka | 999999 |
+| 49968 | berduri-duri | 999999 |
+| 49969 | berdurjana | 999999 |
+| 49970 | berduru | 999999 |
+| 49971 | berduru-duru | 999999 |
+| 49972 | berdus | 999999 |
+| 49973 | berduyun-duyun | 999999 |
+| 49974 | berdwibahasa | 999999 |
+| 49975 | berdwifungsi | 999999 |
+| 49976 | berdwikewarganegaraan | 999999 |
+| 49977 | berdwitunggal | 999999 |
+| 49978 | bere | 999999 |
+| 49979 | bere-bere | 999999 |
+| 49980 | berebab | 999999 |
+| 49981 | berebana | 999999 |
+| 49982 | berebes mili | 999999 |
+| 49983 | berebesan | 999999 |
+| 49984 | berebus | 999999 |
+| 49985 | berebut buluh tamiang hanyut, tangan luka buluh tamiang tak dapat | 999999 |
+| 49986 | berebut buluh, tamiang belah | 999999 |
+| 49987 | berebut lawang | 999999 |
+| 49988 | berebut lontong tanpa isi | 999999 |
+| 49989 | berebut-rebut | 999999 |
+| 49990 | berebut-rebutan | 999999 |
+| 49991 | berebutan | 999999 |
+| 49992 | bereda | 999999 |
+| 49993 | beredel | 999999 |
+| 49994 | beredisi | 999999 |
+| 49995 | beredui | 999999 |
+| 49996 | berefleksi | 999999 |
+| 49997 | bereflektor | 999999 |
+| 49998 | bereformasi | 999999 |
+| 49999 | berefraksi | 999999 |
