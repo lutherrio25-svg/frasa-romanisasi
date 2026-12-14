@@ -287,3 +287,18 @@ Temuan pelengkap: gap km tercemar kata Indonesia [artefak inventaris korpus]
 — hanya kata aksara Khmer yang dikurasi; antrean kandidat tier-1 banyak
 salah ['the'->'dahulu'] sehingga tak dipakai sbg sumber arti.
 Builder: bangun_kurasi_tier1.py [idempoten].
+
+
+## Kurasi tier-1 gelombang 2 [vi · my · zh · en — 2026-12-14]
+
++45 baris [zh +22 · en +15 · vi +4 · my +4; 35 dilewati sudah-ada].
+Isi: zh kata fungsi inti [从=dari · 能=bisa · 没有=tidak ada · 问题=masalah ·
+时候=waktu] · en [of=dari · now=sekarang · than=daripada · never=tidak
+pernah · posessif my/your/our/their] · vi kata mandiri [nhiệt=panas ·
+huyện=kecamatan · cầu=jembatan] · my aksara Burma [အခု=sekarang ·
+မနက်ဖြန်=besok · ဆံပင်=rambut].
+
+Temuan gap per bahasa: vi didominasi SUKU KATA TERPISAH [morfen terikat
+hasil tokenisasi korpus] — bukan sasaran kurasi; my & km gap tercemar
+kata Indonesia [artefak inventaris]; zh/en gap = kata fungsi inti yang
+justru paling dibutuhkan. Builder: bangun_kurasi_tier1b.py.
