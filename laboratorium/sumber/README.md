@@ -84,3 +84,17 @@ terbuka Mandarin]. Definisi TIDAK diambil di semua sumber.
 Catatan jujur: Burma & Vietnam [SEAlang] BELUM tuntas [subagent gagal
 dikarenakan error provider dua kali; sisa antrean dicatat]. Definisi TIDAK
 diambil di semua sumber — hanya headword.
+
+### Penyelesaian SEAlang [2026-12-15 dini hari]
+
+| Bahasa | Sumber | Kata | Lisensi |
+|---|---|---|---|
+| Kamboja | SEAlang Khmer [Headley 1977/1997 + Chuon Nath 1966] — cakupan 99,96% | 27.363 | materi sumber (c) penerbit — hanya headword |
+| Laos | SEAlang Lao [Kerr 1972 + Patterson 1995] | 20.905 | (c) penerbit — hanya headword |
+| Burma | Wiktionary kategori lema Burmese [SEAlang terlalu lambat: 20 dtk/permintaan] | 8.646 | CC BY-SA 4.0 |
+| Vietnam | **Viet74K** [Ho Ngoc Duc, vietnamese-wordlist] | 73.901 | GPL-2.0 |
+| Timor-Leste | GNU Tetum Project [Cliff Morris, Traveller's Dictionary 1992] | 1.017 | GNU GPL — distribusi gratis |
+
+Catatan: SEAlang Tetum TIDAK ADA [404] — diganti GNU Tetum Project.
+Vietnam dan Burma memakai sumber terbuka setara sesuai instruksi operator
+ke subagent [jujur dicatat]. Definisi tetap tidak diambil.
