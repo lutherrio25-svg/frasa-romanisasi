@@ -66,3 +66,5 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 44 | ha'u fo bein | ha'u fo bein | contoh pola turunan mesin [dari 01] |
 | 45 | ha'u lari be | ha'u lari be | contoh pola turunan mesin [dari 01] |
 | 46 | ha'u lari bein | ha'u lari bein | contoh pola turunan mesin [dari 01] |
+| 47 | Parabens! | Parabens! | `11295012` |
+| 48 | Ó iha nebee? | Ó iha nebee? | `7356152` |

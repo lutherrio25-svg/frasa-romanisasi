@@ -73,3 +73,5 @@ tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifika
 
 `mesin/terjemahan.py` (pola & uji pola) · `alat/uji_terjemahan.py` ·
 `laboratorium/penilai_cakupan.py` (sampel) · `alat/uji_e2e.py`.
+
+> **TOTAL 3592 kalimat [dihitung dari disk 2026-12-15]** — sumber: Tatoeba [ID per baris] + korpus-paralel [107.709 pasangan].
