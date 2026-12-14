@@ -60,6 +60,7 @@
 {"frasa": "ano ang alam", "padanan": ["apa yang anda"]}
 {"frasa": "ano mula", "padanan": ["silahkan nikmati", "silahkan nikmati segala"]}
 {"frasa": "ano mula sa", "padanan": ["silahkan nikmati", "silahkan nikmati segala"]}
+{"frasa": "ano naman", "padanan": ["terus kenapa"]}
 {"frasa": "ano pa", "padanan": ["apa"]}
 {"frasa": "anong ginagawa", "padanan": ["apa yang"]}
 {"frasa": "anong oras", "padanan": ["jam berapa"]}
@@ -110,6 +111,7 @@
 {"frasa": "guro ang mga", "padanan": ["guru itu", "guru itu mengumpulkan"]}
 {"frasa": "gusto ko", "padanan": ["aku suka"]}
 {"frasa": "gusto ko ang", "padanan": ["aku suka"]}
+{"frasa": "gusto kong", "padanan": ["aku ingin"]}
 {"frasa": "halikan mo", "padanan": ["cium"]}
 {"frasa": "hanako na", "padanan": ["hanako sudah", "hanako sudah memutuskan"]}
 {"frasa": "hanako na pumunta", "padanan": ["hanako sudah", "hanako sudah memutuskan"]}
@@ -123,6 +125,7 @@
 {"frasa": "hindi ko alam", "padanan": ["aku tidak tahu"]}
 {"frasa": "hindi siya", "padanan": ["dia tidak"]}
 {"frasa": "huwag kang", "padanan": ["jangan"]}
+{"frasa": "huwag kang mag", "padanan": ["jangan"]}
 {"frasa": "huwag kayong", "padanan": ["jangan"]}
 {"frasa": "huwag mo", "padanan": ["jangan"]}
 {"frasa": "huwag mong", "padanan": ["jangan"]}
@@ -256,6 +259,7 @@
 {"frasa": "nakaparada ang", "padanan": ["diparkir di", "diparkir di depan"]}
 {"frasa": "nakaparada po", "padanan": ["diparkir di", "diparkir di depan"]}
 {"frasa": "nakaparada po ang", "padanan": ["diparkir di", "diparkir di depan"]}
+{"frasa": "nakatira sa", "padanan": ["tinggal di"]}
 {"frasa": "nakitang lobo", "padanan": ["melihat seekor", "melihat seekor serigala"]}
 {"frasa": "nakitang lobo si", "padanan": ["melihat seekor", "melihat seekor serigala"]}
 {"frasa": "nang madaling", "padanan": ["subuh"]}
@@ -323,6 +327,7 @@
 {"frasa": "pong magdala ni", "padanan": ["membawa senter"]}
 {"frasa": "pumunta mamayang", "padanan": ["ini"]}
 {"frasa": "pumunta mamayang gabi", "padanan": ["ini"]}
+{"frasa": "pumunta roon", "padanan": ["pergi ke", "pergi ke sana"]}
 {"frasa": "pumunta sa paris", "padanan": ["pergi ke", "pergi ke paris"]}
 {"frasa": "pupunta ako", "padanan": ["pergi ke"]}
 {"frasa": "pupunta ako sa", "padanan": ["pergi ke"]}
@@ -380,6 +385,7 @@
 {"frasa": "sila ni tom", "padanan": ["meninggalkan mereka"]}
 {"frasa": "sinabi ko", "padanan": ["mengatakan itu"]}
 {"frasa": "sino ang", "padanan": ["siapa"]}
+{"frasa": "sinong nagsabi", "padanan": ["siapa yang"]}
 {"frasa": "siya ay", "padanan": ["dia"]}
 {"frasa": "siya noong", "padanan": ["ketika masih", "ketika masih muda"]}
 {"frasa": "siya paglaki", "padanan": ["ketika sudah", "ketika sudah besar"]}

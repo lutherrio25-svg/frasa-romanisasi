@@ -1,4 +1,8 @@
+{"kata": "...", "pilihan": ["ada"]}
+{"kata": "bill", "pilihan": ["lari", "bill"]}
+{"kata": "bob", "pilihan": ["daripada", "bob"]}
 {"kata": "facebook", "pilihan": ["facebook"]}
+{"kata": "jane", "pilihan": ["jane"]}
 {"kata": "joe", "pilihan": ["kelas"]}
 {"kata": "johnnie", "pilihan": ["kami"]}
 {"kata": "muiriel", "pilihan": ["muiriel", "tahun"]}
@@ -7,32 +11,34 @@
 {"kata": "tom", "pilihan": ["tom"]}
 {"kata": "twitter", "pilihan": ["menggunakan"]}
 {"kata": "一个月", "pilihan": ["mencukur"]}
-{"kata": "一会儿", "pilihan": ["dia", "sebentar", "keluar"]}
 {"kata": "一分钟", "pilihan": ["dalam", "satu", "menit"]}
 {"kata": "一千", "pilihan": ["ratus"]}
+{"kata": "一口", "pilihan": ["satu", "gigitan", "mau"]}
 {"kata": "一口气", "pilihan": ["dalam", "kantor"]}
 {"kata": "一只", "pilihan": ["seekor"]}
 {"kata": "一名", "pilihan": ["menjadi"]}
 {"kata": "一周", "pilihan": ["selama", "seminggu"]}
 {"kata": "一天到晚", "pilihan": ["menonton"]}
-{"kata": "一定", "pilihan": ["anda"]}
-{"kata": "一家", "pilihan": ["bekerja", "sebuah", "di"]}
-{"kata": "一封信", "pilihan": ["menulis", "sebuah", "surat"]}
-{"kata": "一座", "pilihan": ["rumah", "itu"]}
-{"kata": "一张", "pilihan": ["apakah"]}
+{"kata": "一定", "pilihan": ["pasti"]}
+{"kata": "一家", "pilihan": ["sebuah", "bekerja", "di"]}
+{"kata": "一封信", "pilihan": ["menulis", "surat", "sebuah"]}
+{"kata": "一座", "pilihan": ["itu"]}
+{"kata": "一张", "pilihan": ["apakah", "ini", "terbaru"]}
 {"kata": "一打", "pilihan": ["pensil"]}
-{"kata": "一整天", "pilihan": ["bebas"]}
+{"kata": "一整天", "pilihan": ["seharian", "bebas"]}
 {"kata": "一无所知", "pilihan": ["tidak"]}
+{"kata": "一日", "pilihan": ["makan"]}
 {"kata": "一會兒", "pilihan": ["akan"]}
 {"kata": "一月", "pilihan": ["dari"]}
 {"kata": "一月份", "pilihan": ["mengikuti"]}
 {"kata": "一本", "pilihan": ["buku"]}
-{"kata": "一杯", "pilihan": ["mau", "segelas", "kopi"]}
+{"kata": "一杯", "pilihan": ["segelas"]}
 {"kata": "一桶", "pilihan": ["aku"]}
 {"kata": "一條", "pilihan": ["saya", "rok", "baru"]}
 {"kata": "一條魚", "pilihan": ["seekor"]}
 {"kata": "一櫃子", "pilihan": ["masing"]}
-{"kata": "一瓶", "pilihan": ["aku"]}
+{"kata": "一瓶", "pilihan": ["aku", "berapa"]}
+{"kata": "一用", "pilihan": ["boleh"]}
 {"kata": "一見", "pilihan": ["padanya"]}
 {"kata": "一語", "pilihan": ["bagi"]}
 {"kata": "一輛", "pilihan": ["sebuah", "mobil"]}
@@ -45,28 +51,32 @@
 {"kata": "七時", "pilihan": ["malam"]}
 {"kata": "七点", "pilihan": ["delapan"]}
 {"kata": "七點鐘", "pilihan": ["sarapan"]}
-{"kata": "丈夫", "pilihan": ["dia", "suaminya"]}
+{"kata": "丈夫", "pilihan": ["dia"]}
 {"kata": "三个", "pilihan": ["tiga"]}
+{"kata": "三個", "pilihan": ["di"]}
 {"kata": "三十", "pilihan": ["meminjam"]}
 {"kata": "三台", "pilihan": ["tiga"]}
 {"kata": "三天", "pilihan": ["menerjemahkan"]}
 {"kata": "三年", "pilihan": ["tiga", "tahun", "pindah"]}
 {"kata": "三次", "pilihan": ["tiga"]}
+{"kata": "三餐", "pilihan": ["kali"]}
+{"kata": "三點", "pilihan": ["hampir"]}
 {"kata": "上下", "pilihan": ["ke"]}
 {"kata": "上周", "pilihan": ["mulai"]}
-{"kata": "上学", "pilihan": ["jarang", "dengan"]}
+{"kata": "上学", "pilihan": ["jarang", "ke", "sekolah", "dengan"]}
 {"kata": "上學", "pilihan": ["sekolah"]}
 {"kata": "上帝", "pilihan": ["tuhan"]}
 {"kata": "上床", "pilihan": ["tidur", "jam"]}
 {"kata": "上文", "pilihan": ["di"]}
 {"kata": "上能", "pilihan": ["temukan"]}
 {"kata": "上课", "pilihan": ["pukul"]}
+{"kata": "上面", "pilihan": ["apa"]}
 {"kata": "下个", "pilihan": ["kembali"]}
-{"kata": "下個", "pilihan": ["akan", "bulan", "depan", "kamu"]}
+{"kata": "下個", "pilihan": ["akan", "bulan", "depan"]}
 {"kata": "下周", "pilihan": ["akan"]}
 {"kata": "下山", "pilihan": ["menuruni"]}
 {"kata": "下棋", "pilihan": ["bermain"]}
-{"kata": "下次", "pilihan": ["akan"]}
+{"kata": "下次", "pilihan": ["akan", "lagi", "ketemu"]}
 {"kata": "下雨", "pilihan": ["hujan", "turun"]}
 {"kata": "不下", "pilihan": ["menampung"]}
 {"kata": "不久", "pilihan": ["saya"]}
@@ -75,16 +85,17 @@
 {"kata": "不到", "pilihan": ["tidak", "bisa"]}
 {"kata": "不動", "pilihan": ["bisa"]}
 {"kata": "不受", "pilihan": ["yang"]}
-{"kata": "不吃", "pilihan": ["tidak", "makan", "akan"]}
+{"kata": "不吃", "pilihan": ["tidak", "makan"]}
 {"kata": "不在乎", "pilihan": ["tidak", "peduli"]}
 {"kata": "不够", "pilihan": ["masih"]}
 {"kata": "不夠", "pilihan": ["tidak", "cukup"]}
 {"kata": "不太好", "pilihan": ["kurang", "dengan"]}
-{"kata": "不好", "pilihan": ["tidak"]}
+{"kata": "不太清", "pilihan": ["tidak"]}
 {"kata": "不如", "pilihan": ["di"]}
 {"kata": "不带", "pilihan": ["tidak"]}
 {"kata": "不得了", "pilihan": ["tidak"]}
-{"kata": "不必", "pilihan": ["tidak", "kamu"]}
+{"kata": "不必", "pilihan": ["tidak"]}
+{"kata": "不怕", "pilihan": ["tidak", "takut"]}
 {"kata": "不怕死", "pilihan": ["tidak", "takut"]}
 {"kata": "不想", "pilihan": ["tidak"]}
 {"kata": "不應", "pilihan": ["seharusnya", "tidak"]}
@@ -94,7 +105,8 @@
 {"kata": "不會", "pilihan": ["tidak"]}
 {"kata": "不會教", "pilihan": ["diajari"]}
 {"kata": "不渴", "pilihan": ["tidak"]}
-{"kata": "不用", "pilihan": ["tidak", "terima"]}
+{"kata": "不然", "pilihan": ["atau", "terlambat"]}
+{"kata": "不用", "pilihan": ["tidak"]}
 {"kata": "不用谢", "pilihan": ["terima", "kasih"]}
 {"kata": "不知", "pilihan": ["tidak"]}
 {"kata": "不笨", "pilihan": ["tidak"]}
@@ -104,9 +116,9 @@
 {"kata": "不行", "pilihan": ["hal"]}
 {"kata": "不要", "pilihan": ["jangan"]}
 {"kata": "不見", "pilihan": ["tak"]}
-{"kata": "不见", "pilihan": ["satu"]}
+{"kata": "不见", "pilihan": ["satu", "garpu"]}
 {"kata": "不謝", "pilihan": ["sama"]}
-{"kata": "不起", "pilihan": ["maaf", "tidak"]}
+{"kata": "不起", "pilihan": ["maaf"]}
 {"kata": "不足", "pilihan": ["kecil"]}
 {"kata": "不遠", "pilihan": ["dari"]}
 {"kata": "不錯", "pilihan": ["yang"]}
@@ -117,7 +129,6 @@
 {"kata": "世界语", "pilihan": ["bahasa", "esperanto"]}
 {"kata": "东京", "pilihan": ["tokyo"]}
 {"kata": "丟了", "pilihan": ["kehilangan"]}
-{"kata": "两个", "pilihan": ["dua"]}
 {"kata": "两只", "pilihan": ["dua"]}
 {"kata": "两层", "pilihan": ["dengan"]}
 {"kata": "两岁", "pilihan": ["berumur"]}
@@ -129,7 +140,6 @@
 {"kata": "中國", "pilihan": ["adalah"]}
 {"kata": "中文", "pilihan": ["berbahasa"]}
 {"kata": "中有", "pilihan": ["galaksi"]}
-{"kata": "主意", "pilihan": ["aku"]}
 {"kata": "举起手来", "pilihan": ["angkat"]}
 {"kata": "之一", "pilihan": ["salah", "satu"]}
 {"kata": "之后", "pilihan": ["televisi"]}
@@ -146,24 +156,33 @@
 {"kata": "书桌下", "pilihan": ["ada"]}
 {"kata": "买单", "pilihan": ["tolong"]}
 {"kata": "买辆", "pilihan": ["membeli"]}
-{"kata": "了解", "pilihan": ["kamu", "tidak"]}
+{"kata": "乳酪", "pilihan": ["keju"]}
 {"kata": "二鳥", "pilihan": ["di"]}
 {"kata": "二鸟", "pilihan": ["minum"]}
 {"kata": "五十", "pilihan": ["orang"]}
 {"kata": "五只", "pilihan": ["ekor"]}
+{"kata": "五岁", "pilihan": ["saya", "tahun"]}
 {"kata": "五年", "pilihan": ["meninggal"]}
 {"kata": "五月", "pilihan": ["pada"]}
 {"kata": "五点钟", "pilihan": ["jam"]}
+{"kata": "五等", "pilihan": ["lima"]}
 {"kata": "交通", "pilihan": ["lalu", "lintas"]}
 {"kata": "交通事故", "pilihan": ["lalu"]}
+{"kata": "交际", "pilihan": ["memiliki"]}
 {"kata": "京都", "pilihan": ["kyoto"]}
 {"kata": "亲买", "pilihan": ["membeli"]}
 {"kata": "亲眼见到", "pilihan": ["melihatnya"]}
+{"kata": "人们", "pilihan": ["yang"]}
 {"kata": "人住", "pilihan": ["di", "tinggal", "ada"]}
 {"kata": "人們", "pilihan": ["orang"]}
 {"kata": "人变", "pilihan": ["orang"]}
+{"kata": "人来", "pilihan": ["ada"]}
+{"kata": "人生", "pilihan": ["kehidupan", "ini", "adalah"]}
+{"kata": "人类", "pilihan": ["manusia"]}
 {"kata": "人覺", "pilihan": ["orang"]}
 {"kata": "今天", "pilihan": ["hari", "ini"]}
+{"kata": "今天天气", "pilihan": ["hari", "ini"]}
+{"kata": "今晚", "pilihan": ["aku"]}
 {"kata": "介意", "pilihan": ["minta"]}
 {"kata": "从来", "pilihan": ["tidak"]}
 {"kata": "从没", "pilihan": ["belum", "pernah"]}
@@ -174,8 +193,8 @@
 {"kata": "他們", "pilihan": ["mereka"]}
 {"kata": "他會", "pilihan": ["dia"]}
 {"kata": "他用", "pilihan": ["dia"]}
+{"kata": "他试", "pilihan": ["dia"]}
 {"kata": "付帳", "pilihan": ["menggunakan"]}
-{"kata": "以为", "pilihan": ["pikir"]}
 {"kata": "以便", "pilihan": ["saya", "agar"]}
 {"kata": "以兄", "pilihan": ["dan"]}
 {"kata": "以及", "pilihan": ["dan"]}
@@ -183,25 +202,30 @@
 {"kata": "以眼", "pilihan": ["mata"]}
 {"kata": "任何人", "pilihan": ["siapa"]}
 {"kata": "会数", "pilihan": ["sudah"]}
+{"kata": "似乎", "pilihan": ["sepertinya"]}
 {"kata": "但願", "pilihan": ["aku", "harap"]}
-{"kata": "位于", "pilihan": ["ada"]}
+{"kata": "位于", "pilihan": ["ada", "di"]}
 {"kata": "低估", "pilihan": ["jangan"]}
+{"kata": "低頭", "pilihan": ["awas"]}
 {"kata": "住在一起", "pilihan": ["tinggal"]}
 {"kata": "住手", "pilihan": ["hentikan"]}
+{"kata": "住院", "pilihan": ["tom", "masih", "di", "rumah", "sakit"]}
 {"kata": "佐藤", "pilihan": ["berbicara", "dengan", "sato"]}
 {"kata": "你养", "pilihan": ["apakah"]}
-{"kata": "你好", "pilihan": ["halo", "kabar", "bagaimana"]}
+{"kata": "你好", "pilihan": ["selamat", "halo", "kabar"]}
 {"kata": "你會", "pilihan": ["bisakah"]}
 {"kata": "你會彈", "pilihan": ["bisakah"]}
 {"kata": "你會讀", "pilihan": ["dapatkah"]}
+{"kata": "你現", "pilihan": ["sekarang"]}
 {"kata": "來前", "pilihan": ["akan"]}
 {"kata": "俄羅斯", "pilihan": ["di", "rusia", "danau"]}
+{"kata": "保證", "pilihan": ["berjanji"]}
 {"kata": "保險", "pilihan": ["saya", "asuransi"]}
 {"kata": "信上", "pilihan": ["dia"]}
 {"kata": "信用卡", "pilihan": ["dengan"]}
 {"kata": "修改", "pilihan": ["secara"]}
-{"kata": "借用", "pilihan": ["boleh"]}
-{"kata": "倫敦", "pilihan": ["london", "ke"]}
+{"kata": "借用", "pilihan": ["boleh", "pinjam"]}
+{"kata": "倫敦", "pilihan": ["london"]}
 {"kata": "假期", "pilihan": ["apa"]}
 {"kata": "做到", "pilihan": ["bisa"]}
 {"kata": "做完作业", "pilihan": ["pekerjaan"]}
@@ -226,10 +250,11 @@
 {"kata": "兩天", "pilihan": ["dua"]}
 {"kata": "兩條", "pilihan": ["dua"]}
 {"kata": "兩次", "pilihan": ["dua", "kali"]}
-{"kata": "八十", "pilihan": ["berusia"]}
-{"kata": "八歲", "pilihan": ["delapan"]}
+{"kata": "八十", "pilihan": ["berusia", "delapan", "beliau", "puluh", "tahun"]}
+{"kata": "八歲", "pilihan": ["dia", "delapan", "tahun"]}
 {"kata": "八点", "pilihan": ["delapan", "sekarang", "jam"]}
 {"kata": "公共汽车", "pilihan": ["ke"]}
+{"kata": "公園裡", "pilihan": ["di"]}
 {"kata": "公平", "pilihan": ["tidak"]}
 {"kata": "公車", "pilihan": ["pergi"]}
 {"kata": "公里", "pilihan": ["kilometer", "dia"]}
@@ -243,49 +268,53 @@
 {"kata": "兰是", "pilihan": ["adalah"]}
 {"kata": "共处", "pilihan": ["bersama"]}
 {"kata": "关了门", "pilihan": ["menutup"]}
-{"kata": "关于", "pilihan": ["buku", "tentang"]}
+{"kata": "关于", "pilihan": ["buku", "tentang", "ini"]}
 {"kata": "关门", "pilihan": ["tutup", "pintunya"]}
 {"kata": "其中", "pilihan": ["salah"]}
 {"kata": "其他人", "pilihan": ["lain"]}
 {"kata": "再也", "pilihan": ["sudah", "tidak", "aku"]}
 {"kata": "再會", "pilihan": ["sampai"]}
 {"kata": "再有", "pilihan": ["tidak"]}
-{"kata": "再見", "pilihan": ["selamat", "bertemu"]}
-{"kata": "再见", "pilihan": ["sampai", "jumpa", "selamat"]}
+{"kata": "再見", "pilihan": ["selamat", "bertemu", "sampai"]}
+{"kata": "再见", "pilihan": ["sampai"]}
 {"kata": "再试一下", "pilihan": ["coba"]}
+{"kata": "再试一次", "pilihan": ["coba"]}
 {"kata": "再说", "pilihan": ["tolong", "katakan", "lagi", "mengulang"]}
+{"kata": "写信", "pilihan": ["menulis", "surat", "untuk"]}
 {"kata": "写字", "pilihan": ["tangan"]}
 {"kata": "决定", "pilihan": ["memutuskan"]}
 {"kata": "准备", "pilihan": ["siap"]}
-{"kata": "准时", "pilihan": ["keretanya"]}
+{"kata": "准时", "pilihan": ["keretanya", "tiba", "tepat", "waktu", "itu"]}
 {"kata": "准确性", "pilihan": ["akurasi"]}
 {"kata": "几串", "pilihan": ["berapa", "banyak", "kebab", "yang", "anda", "inginkan"]}
 {"kata": "几家", "pilihan": ["di"]}
 {"kata": "几小时", "pilihan": ["beberapa"]}
 {"kata": "几次", "pilihan": ["negeri"]}
-{"kata": "几点", "pilihan": ["berapa", "jam"]}
+{"kata": "几点", "pilihan": ["jam", "berapa"]}
 {"kata": "凱特去", "pilihan": ["ke"]}
 {"kata": "出事", "pilihan": ["sesuatu"]}
 {"kata": "出來", "pilihan": ["kolong"]}
-{"kata": "出去", "pilihan": ["keluar", "pergi"]}
-{"kata": "出发", "pilihan": ["saya", "rumah"]}
-{"kata": "出来", "pilihan": ["yang"]}
+{"kata": "出去", "pilihan": ["pergi", "keluar"]}
+{"kata": "出口", "pilihan": ["pintu"]}
+{"kata": "出来", "pilihan": ["yang", "tolong"]}
 {"kata": "出生", "pilihan": ["lahir"]}
+{"kata": "出生地", "pilihan": ["aku"]}
 {"kata": "出神", "pilihan": ["tanganku"]}
 {"kata": "出自", "pilihan": ["dan"]}
 {"kata": "出门", "pilihan": ["pergi"]}
 {"kata": "刚刚", "pilihan": ["baru"]}
 {"kata": "创造", "pilihan": ["tuhan", "dengan"]}
-{"kata": "初次", "pilihan": ["bagaimana"]}
+{"kata": "初次", "pilihan": ["bagaimana", "senang"]}
+{"kata": "删除", "pilihan": ["koreksi"]}
 {"kata": "別作聲", "pilihan": ["jangan"]}
 {"kata": "別動", "pilihan": ["jangan"]}
 {"kata": "別哭", "pilihan": ["jangan", "janganlah"]}
 {"kata": "別問", "pilihan": ["jangan"]}
 {"kata": "別怕", "pilihan": ["jangan"]}
 {"kata": "別死", "pilihan": ["jangan"]}
-{"kata": "别动", "pilihan": ["jangan"]}
+{"kata": "别动", "pilihan": ["jangan", "bergerak"]}
 {"kata": "别哭", "pilihan": ["jangan", "janganlah"]}
-{"kata": "别忘了", "pilihan": ["jangan"]}
+{"kata": "别忘了", "pilihan": ["jangan", "lupakan"]}
 {"kata": "别怕", "pilihan": ["jangan"]}
 {"kata": "别烦", "pilihan": ["tinggalkan"]}
 {"kata": "别生气", "pilihan": ["jangan"]}
@@ -298,18 +327,24 @@
 {"kata": "刷牙", "pilihan": ["menggosok"]}
 {"kata": "前天", "pilihan": ["sampai"]}
 {"kata": "前往", "pilihan": ["pergi"]}
+{"kata": "前會", "pilihan": ["biasa"]}
 {"kata": "前深", "pilihan": ["sebelum"]}
 {"kata": "前进", "pilihan": ["berusaha"]}
 {"kata": "剛開始", "pilihan": ["saja"]}
+{"kata": "剪刀", "pilihan": ["boleh", "pinjam", "gunting"]}
+{"kata": "力克斯", "pilihan": ["bertanya"]}
 {"kata": "加拿大", "pilihan": ["kanada", "berbatasan"]}
 {"kata": "加点", "pilihan": ["tambahkan"]}
 {"kata": "动物园", "pilihan": ["binatang"]}
 {"kata": "劳碌", "pilihan": ["kerja"]}
 {"kata": "動怒", "pilihan": ["orang"]}
-{"kata": "動物", "pilihan": ["adalah", "hewan"]}
+{"kata": "動物", "pilihan": ["hewan"]}
 {"kata": "包包", "pilihan": ["tas"]}
+{"kata": "包被", "pilihan": ["dicuri"]}
 {"kata": "匆匆忙忙", "pilihan": ["buru"]}
+{"kata": "化学", "pilihan": ["kimia", "pelajaran"]}
 {"kata": "北海道", "pilihan": ["ke"]}
+{"kata": "北风", "pilihan": ["dari"]}
 {"kata": "医生", "pilihan": ["dokter"]}
 {"kata": "医院", "pilihan": ["rumah", "sakit"]}
 {"kata": "十七", "pilihan": ["akan"]}
@@ -317,24 +352,27 @@
 {"kata": "十八岁", "pilihan": ["berusia", "tahun"]}
 {"kata": "十公里", "pilihan": ["hari"]}
 {"kata": "十分高兴", "pilihan": ["amat"]}
-{"kata": "十年", "pilihan": ["pernah"]}
 {"kata": "十点", "pilihan": ["tidur"]}
 {"kata": "南希", "pilihan": ["nancy"]}
 {"kata": "南美", "pilihan": ["kecil"]}
+{"kata": "卫生间", "pilihan": ["di"]}
 {"kata": "即足", "pilihan": ["orang"]}
 {"kata": "历史", "pilihan": ["sejarah", "mengajar"]}
+{"kata": "厉害", "pilihan": ["wah"]}
 {"kata": "厕所", "pilihan": ["di"]}
-{"kata": "原来如此", "pilihan": ["begitu", "aku"]}
+{"kata": "原來", "pilihan": ["begitu", "rupanya"]}
+{"kata": "原因", "pilihan": ["apa", "penyebabnya"]}
+{"kata": "原来如此", "pilihan": ["begitu", "aku", "lihat"]}
 {"kata": "厨师", "pilihan": ["pandai"]}
-{"kata": "去世", "pilihan": ["meninggal", "saya"]}
+{"kata": "去世", "pilihan": ["meninggal"]}
 {"kata": "去年", "pilihan": ["lalu", "tahun"]}
-{"kata": "去死吧", "pilihan": ["keparat"]}
+{"kata": "去死吧", "pilihan": ["keparat", "mati"]}
 {"kata": "去过", "pilihan": ["pernah", "ke"]}
 {"kata": "去過", "pilihan": ["pernah", "ke"]}
 {"kata": "参加考试", "pilihan": ["pada"]}
 {"kata": "参见", "pilihan": ["lihat"]}
 {"kata": "參觀", "pilihan": ["fukuoka"]}
-{"kata": "叉子", "pilihan": ["yang"]}
+{"kata": "叉子", "pilihan": ["ada", "yang", "garpu"]}
 {"kata": "双手", "pilihan": ["tuhan"]}
 {"kata": "发明", "pilihan": ["bell"]}
 {"kata": "发音", "pilihan": ["saya"]}
@@ -343,31 +381,41 @@
 {"kata": "受不了", "pilihan": ["aku", "tidak", "lagi"]}
 {"kata": "受夠", "pilihan": ["muak"]}
 {"kata": "变红", "pilihan": ["pohonnya"]}
+{"kata": "口吃", "pilihan": ["dengan"]}
 {"kata": "古錢幣", "pilihan": ["koin"]}
 {"kata": "句子", "pilihan": ["kalimat"]}
 {"kata": "只表", "pilihan": ["harga"]}
+{"kata": "可怕", "pilihan": ["aku"]}
 {"kata": "可惜", "pilihan": ["sayang", "sekali"]}
+{"kata": "可憐", "pilihan": ["sayang"]}
 {"kata": "可笑", "pilihan": ["jadi"]}
 {"kata": "台风", "pilihan": ["angin"]}
 {"kata": "吃夠", "pilihan": ["kamu"]}
 {"kata": "吃药", "pilihan": ["minum"]}
 {"kata": "吃豆腐", "pilihan": ["makan"]}
-{"kata": "吃過", "pilihan": ["makan", "baru", "siang", "kamu"]}
+{"kata": "吃過", "pilihan": ["makan"]}
 {"kata": "吃面", "pilihan": ["makan"]}
 {"kata": "吃饭", "pilihan": ["sudah", "makan", "kamu", "apakah"]}
+{"kata": "各有所爱", "pilihan": ["berlain"]}
+{"kata": "同一", "pilihan": ["yang"]}
 {"kata": "同学", "pilihan": ["cintai"]}
 {"kata": "同意", "pilihan": ["setuju", "aku"]}
 {"kata": "名字", "pilihan": ["nama"]}
+{"kata": "后院", "pilihan": ["belakang"]}
 {"kata": "向右转", "pilihan": ["belok"]}
 {"kata": "向左转", "pilihan": ["belok"]}
+{"kata": "向後轉", "pilihan": ["balik"]}
 {"kata": "否则", "pilihan": ["atau", "terlambat"]}
 {"kata": "听不见", "pilihan": ["tidak"]}
+{"kata": "听到", "pilihan": ["mendengar"]}
 {"kata": "听得见", "pilihan": ["mendengar"]}
+{"kata": "听讲", "pilihan": ["kamu"]}
 {"kata": "听说", "pilihan": ["dengar"]}
 {"kata": "听过", "pilihan": ["mendengar"]}
 {"kata": "告辞", "pilihan": ["sampai"]}
 {"kata": "周一", "pilihan": ["buka"]}
 {"kata": "周五", "pilihan": ["senin"]}
+{"kata": "周末", "pilihan": ["bisa"]}
 {"kata": "味道", "pilihan": ["rasanya", "aku"]}
 {"kata": "和玛丽", "pilihan": ["tom"]}
 {"kata": "和谐", "pilihan": ["selaras"]}
@@ -378,12 +426,14 @@
 {"kata": "哥哥", "pilihan": ["tom"]}
 {"kata": "哪一個", "pilihan": ["yang"]}
 {"kata": "哪个", "pilihan": ["yang", "mana"]}
-{"kata": "哪些", "pilihan": ["bahasa"]}
+{"kata": "哪些", "pilihan": ["bahasa", "di"]}
 {"kata": "哪個", "pilihan": ["mana", "yang"]}
-{"kata": "哪儿", "pilihan": ["mana", "ke"]}
+{"kata": "哪儿", "pilihan": ["mana"]}
 {"kata": "哪兒", "pilihan": ["sakitnya", "mana", "di", "ke"]}
 {"kata": "哪本", "pilihan": ["bukumu", "yang", "mana"]}
 {"kata": "哪本書", "pilihan": ["bukumu", "yang", "mana"]}
+{"kata": "哪班", "pilihan": ["akan"]}
+{"kata": "哪種", "pilihan": ["macam", "olah", "raga", "apa", "yang", "kamu"]}
 {"kata": "哪裡", "pilihan": ["mana"]}
 {"kata": "哪里", "pilihan": ["mana", "di"]}
 {"kata": "哭泣", "pilihan": ["menangis"]}
@@ -392,13 +442,14 @@
 {"kata": "問路", "pilihan": ["tentang"]}
 {"kata": "啤酒", "pilihan": ["bir"]}
 {"kata": "善用", "pilihan": ["waktunya"]}
-{"kata": "喝咖啡", "pilihan": ["kopi", "suka", "minum", "tidak"]}
+{"kata": "喝一杯", "pilihan": ["meminum"]}
+{"kata": "喝咖啡", "pilihan": ["kopi", "minum"]}
 {"kata": "喝太多", "pilihan": ["ingin"]}
 {"kata": "喝水", "pilihan": ["minum"]}
 {"kata": "喝酒", "pilihan": ["minum", "terlalu"]}
 {"kata": "喝醉", "pilihan": ["mabuk"]}
 {"kata": "喝點", "pilihan": ["sesuatu"]}
-{"kata": "嗜好", "pilihan": ["adalah"]}
+{"kata": "嗜好", "pilihan": ["adalah", "hobi"]}
 {"kata": "嘲笑", "pilihan": ["orang"]}
 {"kata": "嘲諷", "pilihan": ["orang"]}
 {"kata": "嚴禁", "pilihan": ["merokok"]}
@@ -407,8 +458,9 @@
 {"kata": "回到", "pilihan": ["kembali", "ke"]}
 {"kata": "回复", "pilihan": ["dengan"]}
 {"kata": "回家", "pilihan": ["pulang"]}
-{"kata": "回来", "pilihan": ["kembali", "dia"]}
-{"kata": "回答", "pilihan": ["bisa", "menjawab"]}
+{"kata": "回家吧", "pilihan": ["mari"]}
+{"kata": "回来", "pilihan": ["kembali"]}
+{"kata": "困了", "pilihan": ["aku"]}
 {"kata": "国外", "pilihan": ["kau"]}
 {"kata": "国际象棋", "pilihan": ["pandai"]}
 {"kata": "图书馆", "pilihan": ["perpustakaan"]}
@@ -416,6 +468,7 @@
 {"kata": "圖片", "pilihan": ["itu"]}
 {"kata": "圖自殺", "pilihan": ["bunuh"]}
 {"kata": "土耳其", "pilihan": ["belajar"]}
+{"kata": "圣诞节", "pilihan": ["natal"]}
 {"kata": "在家", "pilihan": ["di", "rumah"]}
 {"kata": "在手", "pilihan": ["di"]}
 {"kata": "在读", "pilihan": ["sedang"]}
@@ -424,6 +477,7 @@
 {"kata": "地毯", "pilihan": ["tidur"]}
 {"kata": "地铁", "pilihan": ["ada"]}
 {"kata": "坐下", "pilihan": ["duduk"]}
+{"kata": "坐出", "pilihan": ["mengapa"]}
 {"kata": "坐在", "pilihan": ["duduk"]}
 {"kata": "坐地", "pilihan": ["naik"]}
 {"kata": "坚持", "pilihan": ["tunggu"]}
@@ -434,39 +488,46 @@
 {"kata": "复习", "pilihan": ["mengganggumu"]}
 {"kata": "复活节", "pilihan": ["selamat"]}
 {"kata": "外国", "pilihan": ["luar", "tahun"]}
+{"kata": "外套", "pilihan": ["jasmu"]}
 {"kata": "外文", "pilihan": ["bahasa"]}
 {"kata": "外面", "pilihan": ["di", "luar"]}
 {"kata": "多久", "pilihan": ["berapa", "lama"]}
+{"kata": "多多关照", "pilihan": ["kasih"]}
 {"kata": "多少", "pilihan": ["berapa"]}
 {"kata": "多次", "pilihan": ["dia", "menelepon", "saya", "berkali", "kali"]}
 {"kata": "多虧", "pilihan": ["akibat"]}
 {"kata": "够不够", "pilihan": ["yen"]}
 {"kata": "夠的", "pilihan": ["adalah"]}
 {"kata": "大学", "pilihan": ["universitas"]}
-{"kata": "大学生", "pilihan": ["saya", "mahasiswa"]}
-{"kata": "大家", "pilihan": ["semuanya"]}
+{"kata": "大学生", "pilihan": ["saya", "mahasiswa", "seorang"]}
 {"kata": "大樓", "pilihan": ["saat"]}
 {"kata": "大海", "pilihan": ["dia"]}
 {"kata": "大行星", "pilihan": ["tata"]}
+{"kata": "大阪", "pilihan": ["di", "osaka"]}
 {"kata": "天上", "pilihan": ["di", "langit"]}
+{"kata": "天快", "pilihan": ["dingin"]}
 {"kata": "天星", "pilihan": ["ini", "hari"]}
 {"kata": "天會", "pilihan": ["apakah"]}
 {"kata": "天横", "pilihan": ["waktu"]}
-{"kata": "天气", "pilihan": ["cuaca", "new", "bagaimana"]}
+{"kata": "天气", "pilihan": ["cuaca", "bagaimana", "new"]}
 {"kata": "天氣", "pilihan": ["new", "cuaca"]}
+{"kata": "天氣熱", "pilihan": ["itu"]}
 {"kata": "天然气", "pilihan": ["gas"]}
 {"kata": "太吵", "pilihan": ["sini"]}
 {"kata": "太大", "pilihan": ["itu", "terlalu", "besar"]}
+{"kata": "太好了", "pilihan": ["itu"]}
 {"kata": "太小", "pilihan": ["ini"]}
 {"kata": "太平", "pilihan": ["mengarungi", "pasifik", "di"]}
 {"kata": "太快", "pilihan": ["tadi"]}
 {"kata": "太棒了", "pilihan": ["mengagumkan"]}
+{"kata": "太短", "pilihan": ["tidak"]}
 {"kata": "太老", "pilihan": ["sudah"]}
 {"kata": "太貴", "pilihan": ["harganya"]}
 {"kata": "太贵", "pilihan": ["terlalu", "mahal", "harganya"]}
 {"kata": "太陽", "pilihan": ["matahari"]}
 {"kata": "太陽系", "pilihan": ["planet", "adalah", "tata", "surya"]}
 {"kata": "失望", "pilihan": ["mengecewakanku"]}
+{"kata": "失败", "pilihan": ["gagal"]}
 {"kata": "失马", "pilihan": ["berlalu"]}
 {"kata": "头发", "pilihan": ["kali"]}
 {"kata": "头疼", "pilihan": ["sakit", "aku", "kepala"]}
@@ -478,49 +539,55 @@
 {"kata": "好久", "pilihan": ["lama"]}
 {"kata": "好久不见", "pilihan": ["lama", "tak"]}
 {"kata": "好了吗", "pilihan": ["siap", "apakah", "anda", "kalian"]}
-{"kata": "好人", "pilihan": ["yang", "tom", "baik", "orang"]}
+{"kata": "好人", "pilihan": ["yang", "baik", "tom", "orang"]}
 {"kata": "好吃", "pilihan": ["enak"]}
 {"kata": "好困", "pilihan": ["aku"]}
+{"kata": "好多", "pilihan": ["ada"]}
 {"kata": "好大", "pilihan": ["luas"]}
 {"kata": "好好", "pilihan": ["memperhatikan"]}
 {"kata": "好好儿", "pilihan": ["belajar"]}
+{"kata": "好帅", "pilihan": ["itu"]}
+{"kata": "好怪", "pilihan": ["itu"]}
+{"kata": "好熱", "pilihan": ["cuacanya"]}
 {"kata": "好看", "pilihan": ["dalam"]}
 {"kata": "好轉", "pilihan": ["baik"]}
 {"kata": "妈妈", "pilihan": ["ibuku"]}
 {"kata": "妳是", "pilihan": ["kamulah"]}
 {"kata": "姐姐", "pilihan": ["kakak"]}
-{"kata": "嬰兒", "pilihan": ["yang"]}
+{"kata": "嬰兒", "pilihan": ["bayi", "yang"]}
 {"kata": "子们", "pilihan": ["anak"]}
 {"kata": "字典", "pilihan": ["kamus"]}
-{"kata": "存在", "pilihan": ["tidak"]}
 {"kata": "学习", "pilihan": ["belajar"]}
 {"kata": "学会", "pilihan": ["belajar"]}
 {"kata": "學得", "pilihan": ["baik"]}
 {"kata": "學生", "pilihan": ["siswa"]}
 {"kata": "學習", "pilihan": ["belajar"]}
 {"kata": "宇宙", "pilihan": ["tidak", "alam", "semesta"]}
-{"kata": "安靜", "pilihan": ["jangan"]}
-{"kata": "完全", "pilihan": ["benar"]}
+{"kata": "安靜", "pilihan": ["jangan", "harap", "diam"]}
+{"kata": "完全", "pilihan": ["tidak"]}
 {"kata": "完全同意", "pilihan": ["sepenuhnya"]}
 {"kata": "完成", "pilihan": ["selesai"]}
 {"kata": "完美", "pilihan": ["ada", "yang"]}
 {"kata": "完花", "pilihan": ["menyirami"]}
 {"kata": "官方消息", "pilihan": ["ini"]}
 {"kata": "宠物", "pilihan": ["anda"]}
-{"kata": "客气", "pilihan": ["kasih"]}
-{"kata": "客氣", "pilihan": ["kasih", "sama"]}
-{"kata": "害怕", "pilihan": ["takut", "kamu"]}
+{"kata": "客气", "pilihan": ["apa", "kasih", "tidak"]}
+{"kata": "客氣", "pilihan": ["kasih", "sama", "terima"]}
+{"kata": "害怕", "pilihan": ["takut"]}
 {"kata": "家人", "pilihan": ["saya"]}
 {"kata": "家具", "pilihan": ["sekali"]}
 {"kata": "容納", "pilihan": ["untuk"]}
 {"kata": "富士山", "pilihan": ["gunung", "fuji"]}
+{"kata": "寒假", "pilihan": ["libur"]}
 {"kata": "寒冷", "pilihan": ["kedinginan"]}
 {"kata": "寫信", "pilihan": ["menulis"]}
 {"kata": "对不起", "pilihan": ["maaf"]}
 {"kata": "对方", "pilihan": ["sama"]}
-{"kata": "封信", "pilihan": ["surat", "ini"]}
+{"kata": "封信", "pilihan": ["surat"]}
 {"kata": "將會", "pilihan": ["akan"]}
 {"kata": "將滿", "pilihan": ["dia"]}
+{"kata": "將照", "pilihan": ["yang"]}
+{"kata": "將近", "pilihan": ["sekarang"]}
 {"kata": "尊严", "pilihan": ["dan"]}
 {"kata": "尊嚴", "pilihan": ["dan"]}
 {"kata": "對聰", "pilihan": ["sepatah"]}
@@ -531,34 +598,38 @@
 {"kata": "小心", "pilihan": ["hati"]}
 {"kata": "小提琴", "pilihan": ["bermain", "biola", "violin"]}
 {"kata": "小时", "pilihan": ["jam"]}
-{"kata": "小说", "pilihan": ["membaca"]}
+{"kata": "小水", "pilihan": ["ada"]}
+{"kata": "小说", "pilihan": ["novel", "membaca"]}
 {"kata": "尽可能", "pilihan": ["saya"]}
 {"kata": "尽量", "pilihan": ["yang"]}
 {"kata": "屁话", "pilihan": ["omong"]}
 {"kata": "层面", "pilihan": ["suka"]}
 {"kata": "山田", "pilihan": ["adalah"]}
+{"kata": "山里", "pilihan": ["di"]}
 {"kata": "岛屿", "pilihan": ["itu"]}
+{"kata": "工廠", "pilihan": ["pabrik"]}
 {"kata": "左手", "pilihan": ["dengan"]}
 {"kata": "差一点", "pilihan": ["hampir"]}
 {"kata": "已婚", "pilihan": ["sudah"]}
-{"kata": "已經", "pilihan": ["sudah", "aku"]}
+{"kata": "已經", "pilihan": ["sudah"]}
 {"kata": "已經過", "pilihan": ["mini"]}
 {"kata": "已经", "pilihan": ["sudah"]}
 {"kata": "巴西", "pilihan": ["dari", "di"]}
 {"kata": "巴黎", "pilihan": ["paris"]}
 {"kata": "市場", "pilihan": ["pasar"]}
-{"kata": "布萊恩", "pilihan": ["brian"]}
+{"kata": "布萊恩", "pilihan": ["brian", "kate"]}
 {"kata": "布賴恩", "pilihan": ["brian"]}
 {"kata": "希望", "pilihan": ["harap", "aku"]}
 {"kata": "带些", "pilihan": ["yang"]}
+{"kata": "带伞", "pilihan": ["lupakan"]}
 {"kata": "帮不了", "pilihan": ["tidak"]}
-{"kata": "帮忙", "pilihan": ["aku", "akan", "membantu"]}
-{"kata": "常常", "pilihan": ["sering", "dia", "di"]}
-{"kata": "帽子", "pilihan": ["topi", "membeli"]}
+{"kata": "帮忙", "pilihan": ["aku"]}
+{"kata": "常常", "pilihan": ["sering", "dia"]}
+{"kata": "帽子", "pilihan": ["topi"]}
 {"kata": "干嘛", "pilihan": ["kamu"]}
 {"kata": "干得", "pilihan": ["kerja"]}
 {"kata": "年内", "pilihan": ["meletus"]}
-{"kata": "年轻", "pilihan": ["muda", "masih", "dia"]}
+{"kata": "年轻", "pilihan": ["muda", "masih"]}
 {"kata": "年龄", "pilihan": ["umur", "kamu", "berapa"]}
 {"kata": "并应", "pilihan": ["dan"]}
 {"kata": "幸福", "pilihan": ["kebahagiaan"]}
@@ -567,7 +638,7 @@
 {"kata": "幾年級", "pilihan": ["kelas"]}
 {"kata": "幾歲", "pilihan": ["berapa", "umur"]}
 {"kata": "幾號", "pilihan": ["sepatu"]}
-{"kata": "幾點", "pilihan": ["jam", "berapa"]}
+{"kata": "幾點", "pilihan": ["jam", "berapa", "sekarang"]}
 {"kata": "底下", "pilihan": ["bawah", "meja", "dari"]}
 {"kata": "度假", "pilihan": ["aku", "pergi", "akan"]}
 {"kata": "廁所", "pilihan": ["ke", "saya", "harus", "pergi"]}
@@ -575,11 +646,13 @@
 {"kata": "建議", "pilihan": ["saran"]}
 {"kata": "开始", "pilihan": ["mulai"]}
 {"kata": "开心", "pilihan": ["bahagia"]}
-{"kata": "开玩笑", "pilihan": ["sedang", "bercanda", "hanya"]}
-{"kata": "开门", "pilihan": ["buka", "hingga"]}
+{"kata": "开玩笑", "pilihan": ["bercanda", "sedang"]}
+{"kata": "开窗", "pilihan": ["saya"]}
+{"kata": "开门", "pilihan": ["buka"]}
 {"kata": "張圖畫", "pilihan": ["kau"]}
 {"kata": "張票", "pilihan": ["tiket"]}
 {"kata": "張路線", "pilihan": ["peta"]}
+{"kata": "弹得", "pilihan": ["piano"]}
 {"kata": "弹钢琴", "pilihan": ["bermain"]}
 {"kata": "彈鋼琴", "pilihan": ["bermain", "piano"]}
 {"kata": "当成", "pilihan": ["saya", "orang", "tolol"]}
@@ -590,8 +663,8 @@
 {"kata": "很困", "pilihan": ["sangat"]}
 {"kata": "很多", "pilihan": ["banyak"]}
 {"kata": "很大", "pilihan": ["besar"]}
-{"kata": "很小", "pilihan": ["kecil", "apel"]}
-{"kata": "很少", "pilihan": ["terlambat"]}
+{"kata": "很小", "pilihan": ["kecil"]}
+{"kata": "很少", "pilihan": ["dia", "terlambat", "banyak"]}
 {"kata": "很帅", "pilihan": ["sangat"]}
 {"kata": "很慢", "pilihan": ["dengan"]}
 {"kata": "很明顯", "pilihan": ["itu"]}
@@ -599,39 +672,41 @@
 {"kata": "很無聊", "pilihan": ["asing", "membosankan"]}
 {"kata": "很熱", "pilihan": ["itu", "panas"]}
 {"kata": "很甜", "pilihan": ["sangat", "manis"]}
-{"kata": "得到", "pilihan": ["kau", "melihat"]}
+{"kata": "很近", "pilihan": ["rumahku", "dekat", "stasiun", "dengan"]}
+{"kata": "微笑", "pilihan": ["tersenyum"]}
 {"kata": "德国人", "pilihan": ["orang"]}
-{"kata": "德语", "pilihan": ["bahasa", "jerman", "berbahasa"]}
+{"kata": "德语", "pilihan": ["bahasa", "jerman"]}
 {"kata": "心情", "pilihan": ["malas"]}
+{"kata": "必有其子", "pilihan": ["seperti", "anak", "orang"]}
 {"kata": "必要", "pilihan": ["perlu"]}
 {"kata": "必須", "pilihan": ["harus"]}
 {"kata": "必须", "pilihan": ["harus"]}
 {"kata": "忘记", "pilihan": ["lupa"]}
-{"kata": "快乐", "pilihan": ["hari"]}
 {"kata": "快樂", "pilihan": ["tahun", "selamat"]}
+{"kata": "快点", "pilihan": ["akhir"]}
 {"kata": "快要", "pilihan": ["sebentar", "lagi"]}
-{"kata": "快點", "pilihan": ["datanglah"]}
+{"kata": "快點", "pilihan": ["datanglah", "lebih"]}
 {"kata": "怀孕", "pilihan": ["hamil", "saya"]}
 {"kata": "怎么回事", "pilihan": ["apa"]}
 {"kata": "怎么样", "pilihan": ["bagaimana"]}
-{"kata": "怎麼樣", "pilihan": ["bagaimana", "york"]}
+{"kata": "怎麼樣", "pilihan": ["kabar", "bagaimana"]}
 {"kata": "怕死", "pilihan": ["takut"]}
 {"kata": "您好", "pilihan": ["bagaimana"]}
 {"kata": "情况", "pilihan": ["pada"]}
+{"kata": "情報", "pilihan": ["informasi"]}
 {"kata": "想不起", "pilihan": ["tidak"]}
 {"kata": "想像", "pilihan": ["tidak"]}
 {"kata": "想念", "pilihan": ["sangat", "saya", "rindu"]}
 {"kata": "想見", "pilihan": ["ingin"]}
-{"kata": "意大利", "pilihan": ["mengatakan"]}
+{"kata": "意大利", "pilihan": ["italia", "mengatakan", "orang"]}
 {"kata": "意見", "pilihan": ["dengan"]}
 {"kata": "意识", "pilihan": ["menyadari"]}
 {"kata": "愛是", "pilihan": ["cinta"]}
 {"kata": "愛麗絲", "pilihan": ["alice"]}
 {"kata": "感兴", "pilihan": ["tertarik"]}
-{"kata": "感冒", "pilihan": ["flu"]}
-{"kata": "感興", "pilihan": ["tertarik", "tom", "pada"]}
-{"kata": "感謝", "pilihan": ["berterima", "kasih"]}
-{"kata": "感谢", "pilihan": ["terima", "kasih"]}
+{"kata": "感冒", "pilihan": ["flu", "saya"]}
+{"kata": "感謝", "pilihan": ["kasih"]}
+{"kata": "感谢", "pilihan": ["terima"]}
 {"kata": "感谢上帝", "pilihan": ["puji"]}
 {"kata": "慢慢", "pilihan": ["makan"]}
 {"kata": "慢慢来", "pilihan": ["santai"]}
@@ -639,31 +714,34 @@
 {"kata": "應以", "pilihan": ["dan"]}
 {"kata": "應該", "pilihan": ["harus"]}
 {"kata": "成功", "pilihan": ["berhasil"]}
-{"kata": "成為", "pilihan": ["menjadi", "ingin", "akan"]}
+{"kata": "成為", "pilihan": ["menjadi"]}
 {"kata": "成田", "pilihan": ["narita"]}
 {"kata": "成績", "pilihan": ["bagus"]}
 {"kata": "我付", "pilihan": ["saya"]}
-{"kata": "我会", "pilihan": ["aku"]}
 {"kata": "我來", "pilihan": ["saya"]}
 {"kata": "我信", "pilihan": ["aku"]}
 {"kata": "我們", "pilihan": ["kami"]}
 {"kata": "我剛", "pilihan": ["saya", "baru", "saja", "aku"]}
 {"kata": "我多麼", "pilihan": ["aku"]}
-{"kata": "我学", "pilihan": ["aku"]}
-{"kata": "我家", "pilihan": ["rumahku", "sini"]}
+{"kata": "我学", "pilihan": ["aku", "belajar", "bahasa"]}
+{"kata": "我家", "pilihan": ["rumahku"]}
 {"kata": "我寧願", "pilihan": ["aku"]}
+{"kata": "我常", "pilihan": ["saya"]}
 {"kata": "我建議", "pilihan": ["saya"]}
 {"kata": "我想", "pilihan": ["aku"]}
+{"kata": "我愛吃", "pilihan": ["aku"]}
 {"kata": "我愛蘋", "pilihan": ["saya"]}
 {"kata": "我教", "pilihan": ["saya", "mengajar", "aku"]}
 {"kata": "我會", "pilihan": ["aku"]}
 {"kata": "我會來", "pilihan": ["aku"]}
+{"kata": "我會彈", "pilihan": ["saya"]}
 {"kata": "我會給", "pilihan": ["aku", "ini", "akan"]}
 {"kata": "我本來", "pilihan": ["aku"]}
 {"kata": "我点", "pilihan": ["aku"]}
 {"kata": "我無法", "pilihan": ["aku", "tidak", "bisa"]}
 {"kata": "我爱你", "pilihan": ["aku", "cinta", "kamu"]}
 {"kata": "我爱千", "pilihan": ["aku"]}
+{"kata": "我爸", "pilihan": ["ayah"]}
 {"kata": "我現", "pilihan": ["aku"]}
 {"kata": "我用", "pilihan": ["saya"]}
 {"kata": "我的車", "pilihan": ["mobilku"]}
@@ -671,89 +749,97 @@
 {"kata": "我親", "pilihan": ["aku"]}
 {"kata": "我覺", "pilihan": ["aku"]}
 {"kata": "我記", "pilihan": ["aku"]}
-{"kata": "我该", "pilihan": ["apa", "saya", "harus"]}
+{"kata": "我该", "pilihan": ["saya", "apa", "harus"]}
 {"kata": "我載", "pilihan": ["aku", "saya"]}
+{"kata": "我還", "pilihan": ["masih", "belum", "saya"]}
 {"kata": "我错", "pilihan": ["aku", "bahwa", "membuat"]}
+{"kata": "戒烟", "pilihan": ["berhenti"]}
 {"kata": "戒菸", "pilihan": ["berhenti", "merokok"]}
 {"kata": "戴着", "pilihan": ["memakai"]}
 {"kata": "房子", "pilihan": ["rumah"]}
 {"kata": "房裡", "pilihan": ["ini"]}
 {"kata": "房間裡", "pilihan": ["banyak"]}
-{"kata": "所在", "pilihan": ["mana"]}
-{"kata": "所有", "pilihan": ["semua"]}
+{"kata": "所在", "pilihan": ["mana", "di"]}
 {"kata": "手举", "pilihan": ["angkat", "tanganmu"]}
 {"kata": "手套", "pilihan": ["sarung", "tangan", "milik"]}
-{"kata": "打开", "pilihan": ["tolong", "nyalakan", "radionya"]}
-{"kata": "打得", "pilihan": ["sangat", "dia", "pandai", "bermain", "tenis"]}
+{"kata": "打开", "pilihan": ["nyalakan", "radionya", "tolong"]}
+{"kata": "打开门", "pilihan": ["membuka"]}
+{"kata": "打得", "pilihan": ["sangat", "dia", "bermain", "tenis", "pandai"]}
 {"kata": "打扰", "pilihan": ["agar"]}
 {"kata": "打火机", "pilihan": ["punya"]}
-{"kata": "打电话", "pilihan": ["kamu", "tidak", "meneleponku"]}
-{"kata": "打算", "pilihan": ["berencana"]}
-{"kata": "打网球", "pilihan": ["bermain", "tenis", "dia", "setiap", "dulu"]}
-{"kata": "打開", "pilihan": ["tolong"]}
+{"kata": "打网球", "pilihan": ["bermain", "tenis", "dia"]}
+{"kata": "打開", "pilihan": ["tolong", "buka"]}
 {"kata": "托马斯", "pilihan": ["nona"]}
 {"kata": "找点", "pilihan": ["ingin"]}
 {"kata": "把手", "pilihan": ["angkat"]}
+{"kata": "抓住", "pilihan": ["pegang", "itu"]}
+{"kata": "报纸", "pilihan": ["koran"]}
 {"kata": "抬頭望", "pilihan": ["melihat"]}
 {"kata": "抱歉", "pilihan": ["maaf"]}
 {"kata": "拒絕", "pilihan": ["menolak"]}
-{"kata": "拒绝", "pilihan": ["harus", "menolak"]}
+{"kata": "拒绝", "pilihan": ["menolak", "harus"]}
 {"kata": "拥抱", "pilihan": ["saling"]}
 {"kata": "指望", "pilihan": ["aku"]}
 {"kata": "按下", "pilihan": ["tekan"]}
 {"kata": "按钮", "pilihan": ["tombol"]}
 {"kata": "捐過", "pilihan": ["kau"]}
+{"kata": "排球", "pilihan": ["bermain"]}
 {"kata": "探望", "pilihan": ["mengunjungi"]}
 {"kata": "探险家", "pilihan": ["bukan", "dia"]}
 {"kata": "探險家", "pilihan": ["dia"]}
 {"kata": "接受", "pilihan": ["untuk"]}
 {"kata": "接电话", "pilihan": ["angkat"]}
 {"kata": "控制", "pilihan": ["dirimu", "tidak"]}
+{"kata": "搬动", "pilihan": ["mengangkat"]}
 {"kata": "摩天", "pilihan": ["dunia"]}
 {"kata": "擅長", "pilihan": ["pandai"]}
-{"kata": "擔心", "pilihan": ["khawatir", "jangan"]}
+{"kata": "擔心", "pilihan": ["jangan", "khawatir"]}
 {"kata": "攝影機", "pilihan": ["buah"]}
+{"kata": "支持", "pilihan": ["akan"]}
 {"kata": "收集", "pilihan": ["koin"]}
 {"kata": "收音", "pilihan": ["radionya"]}
-{"kata": "收音机", "pilihan": ["nyalakan", "radionya", "tolong", "bisa"]}
+{"kata": "收音机", "pilihan": ["nyalakan", "radionya", "tolong"]}
 {"kata": "改变", "pilihan": ["mengubah"]}
 {"kata": "改天", "pilihan": ["mari"]}
 {"kata": "改變", "pilihan": ["berubah"]}
 {"kata": "放在", "pilihan": ["di"]}
+{"kata": "放棄", "pilihan": ["harus"]}
 {"kata": "放肆", "pilihan": ["berani"]}
 {"kata": "故事", "pilihan": ["ini"]}
 {"kata": "故我在", "pilihan": ["aku"]}
 {"kata": "敏感", "pilihan": ["ia", "terhadap"]}
 {"kata": "救命", "pilihan": ["tolong"]}
+{"kata": "教书", "pilihan": ["sedang"]}
 {"kata": "教室", "pilihan": ["kelas"]}
 {"kata": "教师", "pilihan": ["dia", "guru"]}
-{"kata": "教師", "pilihan": ["seorang", "guru"]}
+{"kata": "教師", "pilihan": ["seorang", "guru", "bahasa"]}
 {"kata": "教法", "pilihan": ["mengajar"]}
-{"kata": "散步", "pilihan": ["setiap", "jalan"]}
+{"kata": "散步", "pilihan": ["jalan", "setiap"]}
 {"kata": "敲門", "pilihan": ["kamar"]}
-{"kata": "整天", "pilihan": ["dia"]}
+{"kata": "敲门", "pilihan": ["yang", "mengetuk", "pintu"]}
 {"kata": "整晚", "pilihan": ["menangis", "sepanjang", "malam", "dia"]}
 {"kata": "數位", "pilihan": ["direkayasa"]}
 {"kata": "數千人", "pilihan": ["ribuan"]}
-{"kata": "數學", "pilihan": ["matematika"]}
-{"kata": "文件", "pilihan": ["ke"]}
-{"kata": "新加坡", "pilihan": ["singapura", "di", "bulan"]}
+{"kata": "數學", "pilihan": ["matematika", "tom", "pada"]}
+{"kata": "料理", "pilihan": ["jepang"]}
+{"kata": "新加坡", "pilihan": ["singapura"]}
 {"kata": "新年", "pilihan": ["selamat", "tahun", "baru"]}
 {"kata": "新年快乐", "pilihan": ["selamat", "tahun", "baru"]}
 {"kata": "新车", "pilihan": ["mobil", "baru"]}
 {"kata": "方便", "pilihan": ["pergi"]}
-{"kata": "方式", "pilihan": ["aku"]}
 {"kata": "无声电影", "pilihan": ["film"]}
 {"kata": "无所谓", "pilihan": ["tidak", "gak"]}
 {"kata": "无法", "pilihan": ["tidak"]}
 {"kata": "无聊", "pilihan": ["sangat", "bosan"]}
 {"kata": "无限", "pilihan": ["tidak"]}
 {"kata": "日元", "pilihan": ["yen", "seribu", "juta"]}
+{"kata": "日文", "pilihan": ["jepang"]}
 {"kata": "日本", "pilihan": ["jepang"]}
 {"kata": "日語", "pilihan": ["bahasa", "jepang"]}
 {"kata": "日语", "pilihan": ["bahasa", "jepang"]}
 {"kata": "早上", "pilihan": ["pagi"]}
 {"kata": "早上好", "pilihan": ["selamat", "pagi"]}
+{"kata": "早安", "pilihan": ["selamat"]}
 {"kata": "早就", "pilihan": ["sudah"]}
 {"kata": "早起", "pilihan": ["bangun"]}
 {"kata": "早飯", "pilihan": ["pukul", "makan"]}
@@ -763,20 +849,23 @@
 {"kata": "明人", "pilihan": ["kata"]}
 {"kata": "明天", "pilihan": ["besok"]}
 {"kata": "明年", "pilihan": ["depan"]}
-{"kata": "明白", "pilihan": ["saya", "tidak"]}
+{"kata": "明明", "pilihan": ["padahal", "aku", "menang", "tapi", "tidak", "ada"]}
 {"kata": "易生", "pilihan": ["orang"]}
 {"kata": "星星", "pilihan": ["bintang"]}
-{"kata": "星是", "pilihan": ["adalah", "planet", "terbesar", "di", "tata", "surya"]}
+{"kata": "星是", "pilihan": ["adalah"]}
+{"kata": "星期一", "pilihan": ["senin"]}
 {"kata": "星期三", "pilihan": ["hari"]}
 {"kata": "星期二", "pilihan": ["hari"]}
 {"kata": "星期六", "pilihan": ["hari"]}
 {"kata": "星期四", "pilihan": ["hari"]}
-{"kata": "星期日", "pilihan": ["hari"]}
+{"kata": "星期天", "pilihan": ["ke", "hari", "minggu"]}
+{"kata": "星期日", "pilihan": ["hari", "minggu"]}
 {"kata": "星系", "pilihan": ["alam"]}
 {"kata": "春天", "pilihan": ["musim", "semi"]}
 {"kata": "昨天", "pilihan": ["kemarin"]}
 {"kata": "昨天晚上", "pilihan": ["semalam"]}
 {"kata": "昨晚", "pilihan": ["semalam"]}
+{"kata": "是从", "pilihan": ["saya", "dari"]}
 {"kata": "是否", "pilihan": ["kau", "peduli"]}
 {"kata": "是圓", "pilihan": ["bumi"]}
 {"kata": "晚上", "pilihan": ["malam"]}
@@ -785,26 +874,27 @@
 {"kata": "晚餐", "pilihan": ["terlambat"]}
 {"kata": "暑假", "pilihan": ["liburan", "musim"]}
 {"kata": "更帅", "pilihan": ["daripada"]}
+{"kata": "書桌", "pilihan": ["meja", "ini"]}
 {"kata": "曾經", "pilihan": ["kau"]}
 {"kata": "最少", "pilihan": ["paling", "hari"]}
 {"kata": "最棒", "pilihan": ["yang"]}
 {"kata": "最深", "pilihan": ["danau", "di", "adalah", "terdalam"]}
 {"kata": "最美", "pilihan": ["tercantik"]}
-{"kata": "最近", "pilihan": ["terdekat"]}
 {"kata": "最高", "pilihan": ["tertinggi"]}
 {"kata": "會來", "pilihan": ["akan"]}
 {"kata": "會議將", "pilihan": ["konferensinya"]}
+{"kata": "有个", "pilihan": ["di", "rumahku"]}
 {"kata": "有些", "pilihan": ["tidak"]}
 {"kata": "有個", "pilihan": ["seorang"]}
-{"kata": "有名", "pilihan": ["adalah", "seorang", "terkenal"]}
+{"kata": "有名", "pilihan": ["adalah", "terkenal", "seorang"]}
 {"kata": "有多深", "pilihan": ["seberapa"]}
 {"kata": "有时", "pilihan": ["kadang", "aku"]}
 {"kata": "有没有", "pilihan": ["apakah"]}
 {"kata": "有点", "pilihan": ["terasa"]}
 {"kata": "有牙齒", "pilihan": ["kura"]}
 {"kata": "有益", "pilihan": ["baik", "untuk", "itu"]}
-{"kata": "有空", "pilihan": ["ada"]}
 {"kata": "有筆", "pilihan": ["kau"]}
+{"kata": "有興", "pilihan": ["tertarik", "dengan"]}
 {"kata": "有钱", "pilihan": ["aku", "tahu", "kamu", "kaya"]}
 {"kata": "有點", "pilihan": ["agak", "tom"]}
 {"kata": "期几", "pilihan": ["hari"]}
@@ -824,6 +914,7 @@
 {"kata": "桌上", "pilihan": ["meja", "di", "atas"]}
 {"kata": "桌子", "pilihan": ["di", "meja", "ada"]}
 {"kata": "桶子", "pilihan": ["dengan"]}
+{"kata": "條命", "pilihan": ["sembilan"]}
 {"kata": "棋局", "pilihan": ["permainan"]}
 {"kata": "棒球", "pilihan": ["bisbol"]}
 {"kata": "椅子", "pilihan": ["kursi", "ini"]}
@@ -831,8 +922,9 @@
 {"kata": "樹下", "pilihan": ["di"]}
 {"kata": "橙汁", "pilihan": ["jus"]}
 {"kata": "機場", "pilihan": ["di"]}
-{"kata": "橫濱", "pilihan": ["di"]}
+{"kata": "橫濱", "pilihan": ["di", "yokohama"]}
 {"kata": "權利", "pilihan": ["dan"]}
+{"kata": "欠债", "pilihan": ["mengambil"]}
 {"kata": "欢去", "pilihan": ["pergi"]}
 {"kata": "欢教", "pilihan": ["mengajar"]}
 {"kata": "欢猫", "pilihan": ["suka", "kucing"]}
@@ -840,22 +932,25 @@
 {"kata": "歌唱", "pilihan": ["burung"]}
 {"kata": "歡假花", "pilihan": ["bunga"]}
 {"kata": "歡吃肉", "pilihan": ["memakan"]}
+{"kata": "歡吃西", "pilihan": ["suka", "makan", "semangka"]}
 {"kata": "歡火車", "pilihan": ["kereta"]}
 {"kata": "歡聽", "pilihan": ["suka", "mendengarkan", "radio"]}
 {"kata": "歡英語", "pilihan": ["bahasa"]}
 {"kata": "歡茶", "pilihan": ["suka"]}
+{"kata": "歡蘋", "pilihan": ["suka", "apel"]}
 {"kata": "正在", "pilihan": ["sedang"]}
 {"kata": "正好", "pilihan": ["sedang"]}
 {"kata": "正确", "pilihan": ["benar"]}
 {"kata": "正確", "pilihan": ["benar"]}
 {"kata": "歷史", "pilihan": ["sejarah"]}
 {"kata": "死亡", "pilihan": ["per"]}
-{"kata": "每个", "pilihan": ["lain"]}
 {"kata": "每天", "pilihan": ["setiap"]}
 {"kata": "每晚", "pilihan": ["akan"]}
+{"kata": "每當", "pilihan": ["kretek", "tiap", "meregangkan", "badan", "bunyinya"]}
 {"kata": "比利时", "pilihan": ["ke"]}
 {"kata": "比尔", "pilihan": ["bill"]}
 {"kata": "比爾", "pilihan": ["bill"]}
+{"kata": "比薩", "pilihan": ["piza"]}
 {"kata": "毛巾", "pilihan": ["handuk"]}
 {"kata": "毫无疑问", "pilihan": ["tidak"]}
 {"kata": "毯子", "pilihan": ["dua"]}
@@ -866,9 +961,12 @@
 {"kata": "汤姆", "pilihan": ["tom"]}
 {"kata": "決定", "pilihan": ["memutuskan"]}
 {"kata": "沒事", "pilihan": ["baik", "tidak"]}
+{"kata": "沒人", "pilihan": ["ada"]}
+{"kata": "沒時間", "pilihan": ["sangat"]}
 {"kata": "沒有", "pilihan": ["tidak"]}
+{"kata": "沒有興", "pilihan": ["tertarik"]}
 {"kata": "沒讀", "pilihan": ["tidak"]}
-{"kata": "没事", "pilihan": ["tidak", "apa"]}
+{"kata": "没事", "pilihan": ["tidak", "baik", "apa"]}
 {"kata": "没事儿", "pilihan": ["tidak"]}
 {"kata": "没人", "pilihan": ["tidak"]}
 {"kata": "没关系", "pilihan": ["tidak"]}
@@ -880,7 +978,7 @@
 {"kata": "没门", "pilihan": ["tidak"]}
 {"kata": "河邊", "pilihan": ["dekat"]}
 {"kata": "法国", "pilihan": ["prancis"]}
-{"kata": "法文", "pilihan": ["bahasa"]}
+{"kata": "法文", "pilihan": ["bahasa", "prancis"]}
 {"kata": "法語", "pilihan": ["bahasa"]}
 {"kata": "法语", "pilihan": ["bahasa", "prancis"]}
 {"kata": "波動", "pilihan": ["setiap"]}
@@ -890,9 +988,12 @@
 {"kata": "洗脸", "pilihan": ["setiap"]}
 {"kata": "洛杉磯", "pilihan": ["di"]}
 {"kata": "活不下去", "pilihan": ["hidup"]}
+{"kata": "浇花", "pilihan": ["aku"]}
+{"kata": "海边", "pilihan": ["jalan"]}
 {"kata": "海邊", "pilihan": ["pergi"]}
 {"kata": "海龟", "pilihan": ["kura"]}
-{"kata": "消失", "pilihan": ["sakitnya", "menghilang", "kapan"]}
+{"kata": "消失", "pilihan": ["menghilang", "sakitnya", "kapan"]}
+{"kata": "混帐", "pilihan": ["omong"]}
 {"kata": "淹死", "pilihan": ["saja"]}
 {"kata": "湖泊", "pilihan": ["danau", "di"]}
 {"kata": "湯姆", "pilihan": ["tom"]}
@@ -901,11 +1002,14 @@
 {"kata": "溶于", "pilihan": ["larut"]}
 {"kata": "滚开", "pilihan": ["pergi"]}
 {"kata": "漢字", "pilihan": ["membaca"]}
-{"kata": "澳大利", "pilihan": ["australia", "saya"]}
+{"kata": "澳大利", "pilihan": ["australia"]}
 {"kata": "澳洲", "pilihan": ["australia"]}
 {"kata": "火山", "pilihan": ["berapi"]}
+{"kata": "火星", "pilihan": ["di", "mars"]}
+{"kata": "火災", "pilihan": ["sebuah"]}
 {"kata": "火車", "pilihan": ["pada"]}
-{"kata": "為何", "pilihan": ["orang"]}
+{"kata": "火车", "pilihan": ["kereta"]}
+{"kata": "火车站", "pilihan": ["stasiun", "di", "mana"]}
 {"kata": "為生", "pilihan": ["seorang"]}
 {"kata": "烏龜", "pilihan": ["kura"]}
 {"kata": "热得", "pilihan": ["ini"]}
@@ -913,8 +1017,11 @@
 {"kata": "無人", "pilihan": ["tidak"]}
 {"kata": "無法", "pilihan": ["tidak"]}
 {"kata": "無聊", "pilihan": ["aku", "membosankan", "bosan", "sangat"]}
+{"kata": "無關", "pilihan": ["itu"]}
 {"kata": "照顧", "pilihan": ["kedua"]}
 {"kata": "熄火", "pilihan": ["memadamkan"]}
+{"kata": "熄灭", "pilihan": ["mati", "lilinnya"]}
+{"kata": "熟人", "pilihan": ["memiliki"]}
 {"kata": "熱愛", "pilihan": ["dia"]}
 {"kata": "爆发", "pilihan": ["dua"]}
 {"kata": "爬行动物", "pilihan": ["adalah"]}
@@ -922,7 +1029,9 @@
 {"kata": "爱好", "pilihan": ["hobi"]}
 {"kata": "爱我吗", "pilihan": ["kamu"]}
 {"kata": "爱看", "pilihan": ["suka"]}
+{"kata": "爸爸", "pilihan": ["ayahku"]}
 {"kata": "牙疼", "pilihan": ["sakit"]}
+{"kata": "牙齿", "pilihan": ["sedang"]}
 {"kata": "牛奶", "pilihan": ["susu"]}
 {"kata": "牡蠣", "pilihan": ["memakan"]}
 {"kata": "物理", "pilihan": ["fisika"]}
@@ -933,7 +1042,10 @@
 {"kata": "獨自住", "pilihan": ["tinggal"]}
 {"kata": "獲得", "pilihan": ["mendapatkan"]}
 {"kata": "王先生", "pilihan": ["tuan"]}
+{"kata": "王手", "pilihan": ["skak"]}
 {"kata": "玛丽", "pilihan": ["mary", "tom"]}
+{"kata": "玩具", "pilihan": ["mainan", "tempat"]}
+{"kata": "玩笑", "pilihan": ["sedang", "bercanda"]}
 {"kata": "现在", "pilihan": ["sekarang"]}
 {"kata": "现居", "pilihan": ["di"]}
 {"kata": "玻璃", "pilihan": ["kaca"]}
@@ -950,9 +1062,10 @@
 {"kata": "瑪格", "pilihan": ["meg"]}
 {"kata": "瑪莉", "pilihan": ["mary"]}
 {"kata": "瑪麗", "pilihan": ["mary"]}
-{"kata": "生日", "pilihan": ["ulang", "tahun"]}
+{"kata": "生命", "pilihan": ["hidup"]}
+{"kata": "生日", "pilihan": ["ulang"]}
 {"kata": "生日快乐", "pilihan": ["selamat", "ulang", "tahun"]}
-{"kata": "生气", "pilihan": ["marah"]}
+{"kata": "生气", "pilihan": ["marah", "kamu"]}
 {"kata": "生氣", "pilihan": ["marah"]}
 {"kata": "生病", "pilihan": ["sakit", "dia"]}
 {"kata": "生而自由", "pilihan": ["dan"]}
@@ -960,11 +1073,14 @@
 {"kata": "由美", "pilihan": ["yumi"]}
 {"kata": "由美將", "pilihan": ["yumi"]}
 {"kata": "由美有", "pilihan": ["yumi"]}
+{"kata": "电影", "pilihan": ["film"]}
 {"kata": "电影院", "pilihan": ["pergi", "ke"]}
 {"kata": "电脑", "pilihan": ["komputer"]}
 {"kata": "电视", "pilihan": ["di"]}
 {"kata": "电视机", "pilihan": ["yang"]}
 {"kata": "电话号码", "pilihan": ["nomor", "teleponmu", "berapa"]}
+{"kata": "男人", "pilihan": ["itu"]}
+{"kata": "男子汉", "pilihan": ["yang"]}
 {"kata": "留在", "pilihan": ["di"]}
 {"kata": "當我", "pilihan": ["saya"]}
 {"kata": "當然", "pilihan": ["tentu", "saja"]}
@@ -974,13 +1090,14 @@
 {"kata": "痴迷", "pilihan": ["tergila"]}
 {"kata": "癌症", "pilihan": ["kanker"]}
 {"kata": "發上", "pilihan": ["tidur", "itu", "atas", "sofa"]}
+{"kata": "發出", "pilihan": ["kretek", "tiap", "meregangkan", "badan", "bunyinya"]}
 {"kata": "發塔", "pilihan": ["khalifa", "adalah"]}
 {"kata": "發生", "pilihan": ["terjadi"]}
-{"kata": "白猫", "pilihan": ["kucing"]}
+{"kata": "白猫", "pilihan": ["kucing", "seekor", "putih"]}
 {"kata": "白線", "pilihan": ["garis"]}
 {"kata": "的哥", "pilihan": ["dia"]}
-{"kata": "的话", "pilihan": ["apa"]}
 {"kata": "的車", "pilihan": ["ini"]}
+{"kata": "盡量", "pilihan": ["cobalah"]}
 {"kata": "監獄", "pilihan": ["dia"]}
 {"kata": "目前", "pilihan": ["burj"]}
 {"kata": "目的", "pilihan": ["ini"]}
@@ -993,24 +1110,28 @@
 {"kata": "相爱", "pilihan": ["mencintai"]}
 {"kata": "相邻", "pilihan": ["dengan"]}
 {"kata": "看上去", "pilihan": ["kamu", "terlihat", "sangat"]}
-{"kata": "看不见", "pilihan": ["dapat"]}
+{"kata": "看不见", "pilihan": ["tidak", "dapat"]}
 {"kata": "看书", "pilihan": ["membaca"]}
+{"kata": "看到", "pilihan": ["melihat"]}
 {"kata": "看報", "pilihan": ["membaca"]}
 {"kata": "看好", "pilihan": ["tas"]}
 {"kata": "看得见", "pilihan": ["bisa"]}
 {"kata": "看电视", "pilihan": ["menonton"]}
 {"kata": "看病", "pilihan": ["ke", "pergi", "dokter"]}
 {"kata": "看着", "pilihan": ["lihat"]}
-{"kata": "看见", "pilihan": ["melihat"]}
+{"kata": "看见", "pilihan": ["aku", "melihat"]}
 {"kata": "看起", "pilihan": ["terlihat"]}
 {"kata": "看起来", "pilihan": ["terlihat"]}
-{"kata": "真是", "pilihan": ["lama"]}
+{"kata": "真帅", "pilihan": ["itu"]}
+{"kata": "真熱", "pilihan": ["sangat"]}
 {"kata": "真的", "pilihan": ["benar"]}
 {"kata": "真相", "pilihan": ["yang", "sebenarnya"]}
 {"kata": "真糟糕", "pilihan": ["mengerikan"]}
+{"kata": "真蠢", "pilihan": ["ini"]}
 {"kata": "眼看", "pilihan": ["salah", "melihatnya"]}
-{"kata": "眼睛", "pilihan": ["mataku", "matamu"]}
 {"kata": "眼镜", "pilihan": ["memakai"]}
+{"kata": "着急", "pilihan": ["sedang"]}
+{"kata": "着火", "pilihan": ["mudah"]}
 {"kata": "睁开眼睛", "pilihan": ["buka"]}
 {"kata": "睡不着", "pilihan": ["tidak"]}
 {"kata": "睡覺", "pilihan": ["tidur"]}
@@ -1018,6 +1139,8 @@
 {"kata": "瞎说", "pilihan": ["omong"]}
 {"kata": "知道", "pilihan": ["tahu"]}
 {"kata": "短信", "pilihan": ["menarik"]}
+{"kata": "砂糖", "pilihan": ["mau"]}
+{"kata": "确切", "pilihan": ["mana"]}
 {"kata": "确定", "pilihan": ["kau", "yakin", "apa"]}
 {"kata": "確定", "pilihan": ["yakin"]}
 {"kata": "礼拜五", "pilihan": ["apakah"]}
@@ -1028,33 +1151,40 @@
 {"kata": "神戶", "pilihan": ["besok"]}
 {"kata": "票價", "pilihan": ["berapa"]}
 {"kata": "禁止", "pilihan": ["dilarang", "boleh"]}
+{"kata": "禁止停车", "pilihan": ["dilarang"]}
 {"kata": "福岡", "pilihan": ["yang"]}
 {"kata": "离您", "pilihan": ["saya"]}
 {"kata": "科幻", "pilihan": ["adalah"]}
 {"kata": "種語", "pilihan": ["bisa"]}
 {"kata": "空气", "pilihan": ["udaranya"]}
-{"kata": "穿过", "pilihan": ["jalan", "menyeberang"]}
+{"kata": "穿过", "pilihan": ["jalan", "menyeberang", "aku"]}
 {"kata": "突然", "pilihan": ["tiba"]}
+{"kata": "窗戶", "pilihan": ["ruangan"]}
 {"kata": "笨蛋", "pilihan": ["bodoh"]}
-{"kata": "第一次", "pilihan": ["menunggangi"]}
+{"kata": "第一次", "pilihan": ["menunggangi", "pertama"]}
+{"kata": "第九", "pilihan": ["ke", "buka", "bukumu", "halaman", "sembilan"]}
 {"kata": "第二", "pilihan": ["di", "kedua"]}
+{"kata": "第五", "pilihan": ["ada"]}
 {"kata": "筆寫", "pilihan": ["menggunakan"]}
 {"kata": "筆記本", "pilihan": ["buku"]}
 {"kata": "等待", "pilihan": ["menunggu"]}
 {"kata": "等會兒", "pilihan": ["sampai"]}
+{"kata": "等等", "pilihan": ["tunggu"]}
 {"kata": "答案", "pilihan": ["benar", "jawabanmu", "jawaban"]}
 {"kata": "签名", "pilihan": ["di"]}
-{"kata": "简单", "pilihan": ["sangat"]}
+{"kata": "简单", "pilihan": ["bahasa", "sangat"]}
 {"kata": "算了", "pilihan": ["lupakan"]}
 {"kata": "箱子", "pilihan": ["kotak"]}
 {"kata": "箱裡", "pilihan": ["yoghurt"]}
 {"kata": "節食", "pilihan": ["melakukan"]}
+{"kata": "簡單", "pilihan": ["tidak", "mudah"]}
 {"kata": "簽名", "pilihan": ["di"]}
-{"kata": "米饭", "pilihan": ["makan"]}
+{"kata": "米饭", "pilihan": ["makan", "nasi"]}
 {"kata": "約翰", "pilihan": ["john"]}
 {"kata": "紅色", "pilihan": ["merah"]}
 {"kata": "紅魚", "pilihan": ["ikan"]}
-{"kata": "紐約", "pilihan": ["cuaca", "new", "york"]}
+{"kata": "紐約", "pilihan": ["cuaca"]}
+{"kata": "累死", "pilihan": ["aku", "benar", "capek"]}
 {"kata": "結婚", "pilihan": ["menikah", "ia"]}
 {"kata": "結巴", "pilihan": ["dengan"]}
 {"kata": "結成", "pilihan": ["suhu"]}
@@ -1063,11 +1193,15 @@
 {"kata": "經過", "pilihan": ["telah"]}
 {"kata": "網球", "pilihan": ["bermain", "tenis"]}
 {"kata": "緊要", "pilihan": ["tidak"]}
+{"kata": "總是", "pilihan": ["selalu"]}
+{"kata": "總覺", "pilihan": ["aku", "merasa", "itu", "pengecut"]}
+{"kata": "繩子", "pilihan": ["tali"]}
 {"kata": "红色", "pilihan": ["merah"]}
+{"kata": "纸制", "pilihan": ["barang"]}
 {"kata": "纽约", "pilihan": ["new", "york"]}
 {"kata": "经常", "pilihan": ["sering"]}
+{"kata": "经济", "pilihan": ["bagaimana"]}
 {"kata": "经验", "pilihan": ["masih"]}
-{"kata": "给我发", "pilihan": ["mengirimkan", "sebuah"]}
 {"kata": "绝对", "pilihan": ["ini"]}
 {"kata": "继续", "pilihan": ["menunggu"]}
 {"kata": "继续下去", "pilihan": ["pernah"]}
@@ -1079,31 +1213,36 @@
 {"kata": "美國", "pilihan": ["amerika"]}
 {"kata": "義務", "pilihan": ["untuk"]}
 {"kata": "習慣", "pilihan": ["terbiasa"]}
+{"kata": "翻到", "pilihan": ["bukumu"]}
 {"kata": "老人", "pilihan": ["tua"]}
 {"kata": "老公", "pilihan": ["tinggal"]}
+{"kata": "老婆", "pilihan": ["saya"]}
 {"kata": "老师", "pilihan": ["guru"]}
 {"kata": "老師", "pilihan": ["guru"]}
 {"kata": "老板", "pilihan": ["dalam"]}
-{"kata": "老鼠", "pilihan": ["bawah"]}
+{"kata": "老鼠", "pilihan": ["bawah", "tikus"]}
+{"kata": "考慮", "pilihan": ["saya"]}
 {"kata": "耐心", "pilihan": ["harus"]}
 {"kata": "耶稣", "pilihan": ["yesus", "dilahirkan", "maria"]}
 {"kata": "聖誕節", "pilihan": ["yang"]}
 {"kata": "聞名", "pilihan": ["gunung"]}
-{"kata": "聪明", "pilihan": ["pintar", "daripada", "dia"]}
+{"kata": "聪明", "pilihan": ["pintar", "daripada", "dia", "ya"]}
+{"kata": "聲響", "pilihan": ["kretek"]}
 {"kata": "職業", "pilihan": ["apa", "pekerjaan"]}
 {"kata": "肚子", "pilihan": ["lapar", "aku", "sangat"]}
 {"kata": "肚子疼", "pilihan": ["sakit"]}
-{"kata": "肚子饿", "pilihan": ["lapar"]}
+{"kata": "肚子饿", "pilihan": ["lapar", "apa"]}
 {"kata": "胃痛", "pilihan": ["sakit"]}
 {"kata": "背癢", "pilihan": ["punggungku"]}
 {"kata": "胜于", "pilihan": ["kesehatan"]}
 {"kata": "能够", "pilihan": ["dapat"]}
+{"kata": "能来", "pilihan": ["datang"]}
 {"kata": "能生", "pilihan": ["kau"]}
 {"kata": "脾氣", "pilihan": ["temperamen"]}
 {"kata": "自信", "pilihan": ["orang"]}
 {"kata": "自學", "pilihan": ["belajar"]}
 {"kata": "自杀", "pilihan": ["bunuh", "diri"]}
-{"kata": "自然", "pilihan": ["hidup"]}
+{"kata": "自然", "pilihan": ["lilinnya"]}
 {"kata": "自行", "pilihan": ["sepeda"]}
 {"kata": "自身", "pilihan": ["dan"]}
 {"kata": "至少", "pilihan": ["setidaknya"]}
@@ -1127,39 +1266,48 @@
 {"kata": "蓝色", "pilihan": ["biru", "matanya"]}
 {"kata": "蔬菜", "pilihan": ["sayuran"]}
 {"kata": "藏书", "pilihan": ["perpustakaan"]}
+{"kata": "處理", "pilihan": ["harus"]}
 {"kata": "蛋黄", "pilihan": ["kuning"]}
 {"kata": "蛛網", "pilihan": ["laba"]}
-{"kata": "蜡烛", "pilihan": ["lilinnya", "mati"]}
+{"kata": "蜡烛", "pilihan": ["lilinnya", "mati", "sendiri", "api"]}
 {"kata": "蝴蝶", "pilihan": ["kupu"]}
 {"kata": "血濃", "pilihan": ["masin"]}
 {"kata": "行星", "pilihan": ["planet"]}
+{"kata": "表扬", "pilihan": ["memuji"]}
 {"kata": "袋子", "pilihan": ["tasmu"]}
-{"kata": "裙子", "pilihan": ["saya", "rok", "baru"]}
+{"kata": "裙子", "pilihan": ["saya", "rok"]}
 {"kata": "西边", "pilihan": ["sebelah"]}
+{"kata": "要是", "pilihan": ["orang"]}
 {"kata": "要求", "pilihan": ["meminta"]}
 {"kata": "要紧", "pilihan": ["buru"]}
 {"kata": "要離", "pilihan": ["pergi"]}
 {"kata": "見過", "pilihan": ["pernah"]}
-{"kata": "見面", "pilihan": ["kabar"]}
+{"kata": "見面", "pilihan": ["bertemu"]}
+{"kata": "規則", "pilihan": ["peraturan"]}
 {"kata": "親切", "pilihan": ["orang"]}
 {"kata": "親我", "pilihan": ["cium"]}
-{"kata": "親是", "pilihan": ["yang"]}
-{"kata": "覺得", "pilihan": ["bagaimana"]}
+{"kata": "覺得", "pilihan": ["bagaimana", "pendapat"]}
+{"kata": "见到", "pilihan": ["bertemu"]}
+{"kata": "规则", "pilihan": ["peraturan"]}
 {"kata": "规定", "pilihan": ["membuat"]}
 {"kata": "解釋", "pilihan": ["dapat"]}
-{"kata": "計劃", "pilihan": ["memiliki"]}
+{"kata": "計劃", "pilihan": ["rencana"]}
+{"kata": "計畫", "pilihan": ["mengenai"]}
 {"kata": "討厭", "pilihan": ["dia"]}
 {"kata": "訓練", "pilihan": ["pelatihan"]}
+{"kata": "記住", "pilihan": ["ingatlah"]}
 {"kata": "記得", "pilihan": ["tidak", "aku"]}
+{"kata": "許會來", "pilihan": ["mungkin"]}
+{"kata": "詞典", "pilihan": ["boleh"]}
 {"kata": "試穿", "pilihan": ["saya"]}
 {"kata": "試著", "pilihan": ["cobalah"]}
 {"kata": "認帳", "pilihan": ["jumlahkan"]}
-{"kata": "認為", "pilihan": ["yang"]}
 {"kata": "語嗎", "pilihan": ["bahasa"]}
 {"kata": "語是", "pilihan": ["bahasa"]}
 {"kata": "誤解", "pilihan": ["sudah"]}
+{"kata": "誰給", "pilihan": ["dapat"]}
 {"kata": "請把門", "pilihan": ["tolong"]}
-{"kata": "請用", "pilihan": ["tolong"]}
+{"kata": "請用", "pilihan": ["tolong", "pensil"]}
 {"kata": "請確", "pilihan": ["tolong"]}
 {"kata": "請給", "pilihan": ["tolong"]}
 {"kata": "講日語", "pilihan": ["bahasa"]}
@@ -1172,6 +1320,7 @@
 {"kata": "计算", "pilihan": ["hal"]}
 {"kata": "认真", "pilihan": ["apa", "kau", "serius"]}
 {"kata": "讨厌", "pilihan": ["benci"]}
+{"kata": "讲课", "pilihan": ["kamu"]}
 {"kata": "论文", "pilihan": ["paling"]}
 {"kata": "评论", "pilihan": ["untuk"]}
 {"kata": "词典", "pilihan": ["ini"]}
@@ -1184,8 +1333,12 @@
 {"kata": "读书", "pilihan": ["sama"]}
 {"kata": "谢谢", "pilihan": ["terima", "kasih"]}
 {"kata": "谢谢您", "pilihan": ["terima", "kasih"]}
+{"kata": "豆腐", "pilihan": ["tahu", "itu"]}
 {"kata": "貓從桌", "pilihan": ["keluar"]}
+{"kata": "貓有", "pilihan": ["kucing"]}
 {"kata": "貝加爾湖", "pilihan": ["danau", "di"]}
+{"kata": "買些", "pilihan": ["keluar", "dia", "pergi", "untuk", "membeli", "makanan"]}
+{"kata": "買給", "pilihan": ["saya", "untuk"]}
 {"kata": "買電腦", "pilihan": ["membeli"]}
 {"kata": "費時間", "pilihan": ["siakan"]}
 {"kata": "賦有", "pilihan": ["dan"]}
@@ -1194,23 +1347,27 @@
 {"kata": "购物袋", "pilihan": ["mereka"]}
 {"kata": "赋有", "pilihan": ["dan"]}
 {"kata": "走得", "pilihan": ["berjalan"]}
-{"kata": "走路", "pilihan": ["berjalan"]}
+{"kata": "走路", "pilihan": ["berjalan", "ke", "sekolah"]}
+{"kata": "起床", "pilihan": ["bangun"]}
 {"kata": "起来", "pilihan": ["angkat"]}
 {"kata": "越過", "pilihan": ["melewati"]}
+{"kata": "趕快", "pilihan": ["lebih"]}
 {"kata": "足球", "pilihan": ["sepak", "bola"]}
+{"kata": "趴下", "pilihan": ["awas"]}
 {"kata": "跑步", "pilihan": ["setiap"]}
 {"kata": "跟上", "pilihan": ["ikuti"]}
-{"kata": "踢足球", "pilihan": ["bola"]}
+{"kata": "路上", "pilihan": ["di", "jalan"]}
+{"kata": "踢足球", "pilihan": ["sepak", "bola", "bermain"]}
 {"kata": "身上", "pilihan": ["apa"]}
 {"kata": "身体", "pilihan": ["merasa"]}
 {"kata": "車嗎", "pilihan": ["apakah"]}
 {"kata": "車站", "pilihan": ["di"]}
 {"kata": "輪流", "pilihan": ["mengemudi"]}
-{"kata": "车站", "pilihan": ["stasiun", "kantor"]}
+{"kata": "车站", "pilihan": ["stasiun"]}
 {"kata": "辆车", "pilihan": ["menyewa"]}
 {"kata": "边有", "pilihan": ["toko"]}
 {"kata": "运动", "pilihan": ["olahraga", "baik", "untuk"]}
-{"kata": "近照", "pilihan": ["apakah"]}
+{"kata": "近照", "pilihan": ["apakah", "ini", "terbaru"]}
 {"kata": "还好", "pilihan": ["apa", "tidak"]}
 {"kata": "这儿", "pilihan": ["sini", "di"]}
 {"kata": "这块", "pilihan": ["kue"]}
@@ -1219,8 +1376,7 @@
 {"kata": "这是", "pilihan": ["ini"]}
 {"kata": "这条", "pilihan": ["ikan", "ini"]}
 {"kata": "这栋", "pilihan": ["tinggal"]}
-{"kata": "这样", "pilihan": ["jangan", "seperti", "itu"]}
-{"kata": "这种", "pilihan": ["melakukan", "ini", "membeli"]}
+{"kata": "这种", "pilihan": ["ini"]}
 {"kata": "这要", "pilihan": ["itu"]}
 {"kata": "这边", "pilihan": ["di"]}
 {"kata": "这部", "pilihan": ["ini"]}
@@ -1237,11 +1393,12 @@
 {"kata": "這也", "pilihan": ["orang"]}
 {"kata": "這些", "pilihan": ["ini"]}
 {"kata": "這人", "pilihan": ["orang"]}
+{"kata": "這份", "pilihan": ["ini"]}
 {"kata": "這值", "pilihan": ["ini"]}
 {"kata": "這兒", "pilihan": ["di", "sini"]}
 {"kata": "這在學", "pilihan": ["kamu"]}
 {"kata": "這幾年", "pilihan": ["ilmiah"]}
-{"kata": "這張", "pilihan": ["gambar"]}
+{"kata": "這張", "pilihan": ["gambar", "meja", "ini"]}
 {"kata": "這房間", "pilihan": ["ruangan", "ini"]}
 {"kata": "這把", "pilihan": ["kursi", "ini"]}
 {"kata": "這把傘", "pilihan": ["payung"]}
@@ -1251,6 +1408,8 @@
 {"kata": "這棟", "pilihan": ["rumah"]}
 {"kata": "這確實", "pilihan": ["itu"]}
 {"kata": "這筆", "pilihan": ["memberimu", "menerima"]}
+{"kata": "這花", "pilihan": ["bunga"]}
+{"kata": "這藥治好", "pilihan": ["berkat"]}
 {"kata": "這裡", "pilihan": ["sini", "di"]}
 {"kata": "這輛車", "pilihan": ["mobil"]}
 {"kata": "這部", "pilihan": ["ini"]}
@@ -1266,11 +1425,14 @@
 {"kata": "遊樂器", "pilihan": ["di"]}
 {"kata": "過去", "pilihan": ["dulu"]}
 {"kata": "過嗎", "pilihan": ["keracunan"]}
+{"kata": "過得", "pilihan": ["bagaimana"]}
+{"kata": "過河", "pilihan": ["dengan"]}
+{"kata": "過非", "pilihan": ["pernah", "apa", "kamu", "pergi", "ke", "afrika"]}
 {"kata": "道明", "pilihan": ["tahu"]}
-{"kata": "道歉", "pilihan": ["minta"]}
+{"kata": "道歉", "pilihan": ["minta", "maaf"]}
 {"kata": "道理", "pilihan": ["tidak", "masuk", "akal", "kamu"]}
 {"kata": "達拉斯", "pilihan": ["ke"]}
-{"kata": "遗憾", "pilihan": ["sekali"]}
+{"kata": "遗憾", "pilihan": ["sekali", "saya"]}
 {"kata": "遞給", "pilihan": ["tolong", "ambilkan"]}
 {"kata": "遠不會", "pilihan": ["akan", "aku", "tidak"]}
 {"kata": "遠結", "pilihan": ["tidak"]}
@@ -1280,89 +1442,106 @@
 {"kata": "避开", "pilihan": ["saya", "dapat"]}
 {"kata": "還不夠", "pilihan": ["masih"]}
 {"kata": "還在", "pilihan": ["masih", "sakit"]}
+{"kata": "還年", "pilihan": ["kamu", "masih", "muda", "itu"]}
 {"kata": "還是電", "pilihan": ["dengan"]}
-{"kata": "還有", "pilihan": ["ada"]}
+{"kata": "還有", "pilihan": ["masih"]}
 {"kata": "還沒來", "pilihan": ["belum", "datang"]}
 {"kata": "還沒有", "pilihan": ["belum"]}
 {"kata": "還牙", "pilihan": ["ganti"]}
 {"kata": "還眼", "pilihan": ["ganti"]}
 {"kata": "那个", "pilihan": ["itu"]}
 {"kata": "那些", "pilihan": ["orang"]}
-{"kata": "那人", "pilihan": ["itu"]}
+{"kata": "那人", "pilihan": ["itu", "siapa"]}
 {"kata": "那件事", "pilihan": ["aku"]}
+{"kata": "那位", "pilihan": ["beliau"]}
+{"kata": "那個", "pilihan": ["itu"]}
 {"kata": "那台", "pilihan": ["mengangkat"]}
+{"kata": "那天", "pilihan": ["pada"]}
+{"kata": "那女", "pilihan": ["kira"]}
+{"kata": "那条", "pilihan": ["rok"]}
 {"kata": "那棟", "pilihan": ["itu"]}
 {"kata": "那無關", "pilihan": ["itu"]}
+{"kata": "那种", "pilihan": ["yang"]}
 {"kata": "那篇", "pilihan": ["waktu"]}
 {"kata": "那裡", "pilihan": ["sana", "ke"]}
 {"kata": "那辆车", "pilihan": ["mobil"]}
 {"kata": "那边", "pilihan": ["di"]}
 {"kata": "那里", "pilihan": ["sana"]}
 {"kata": "那首歌", "pilihan": ["bisa"]}
+{"kata": "部門", "pilihan": ["penjualan"]}
 {"kata": "郵票", "pilihan": ["koleksi", "perangko"]}
 {"kata": "都會", "pilihan": ["baik"]}
 {"kata": "都給", "pilihan": ["menelpon"]}
 {"kata": "酷爱", "pilihan": ["sangat"]}
 {"kata": "醉得", "pilihan": ["mabuk"]}
 {"kata": "醫生", "pilihan": ["dokter"]}
+{"kata": "醫療", "pilihan": ["saya"]}
 {"kata": "醫院", "pilihan": ["di", "rumah", "sakit"]}
 {"kata": "釋放", "pilihan": ["membebaskan"]}
 {"kata": "里面", "pilihan": ["menunggu"]}
 {"kata": "重要", "pilihan": ["penting"]}
 {"kata": "金窩", "pilihan": ["di", "negeri"]}
-{"kata": "鉛筆", "pilihan": ["ini", "pensil", "hari"]}
+{"kata": "鉛筆", "pilihan": ["pensil", "ini"]}
 {"kata": "銀窩", "pilihan": ["di", "negeri"]}
-{"kata": "銀行", "pilihan": ["ke"]}
+{"kata": "銀行", "pilihan": ["bank", "ke"]}
 {"kata": "鋼琴", "pilihan": ["piano", "kau", "memiliki"]}
+{"kata": "錯誤", "pilihan": ["membuat"]}
 {"kata": "鎮上", "pilihan": ["toko"]}
 {"kata": "鐘前", "pilihan": ["sepuluh"]}
 {"kata": "鐵去", "pilihan": ["kereta"]}
-{"kata": "钓鱼", "pilihan": ["suka", "memancing"]}
+{"kata": "钓鱼", "pilihan": ["memancing", "suka"]}
+{"kata": "钢琴", "pilihan": ["memainkan", "pianonya"]}
 {"kata": "钢琴课", "pilihan": ["seminggu"]}
 {"kata": "钱够", "pilihan": ["punya"]}
 {"kata": "铅笔", "pilihan": ["pensil", "ini"]}
 {"kata": "铅笔头", "pilihan": ["ujung"]}
 {"kata": "银行", "pilihan": ["di", "bank"]}
-{"kata": "错误", "pilihan": ["mengakui"]}
+{"kata": "错误", "pilihan": ["saya"]}
 {"kata": "错过", "pilihan": ["dia", "kereta"]}
 {"kata": "閉上", "pilihan": ["menjaga"]}
 {"kata": "開了門", "pilihan": ["membuka"]}
 {"kata": "開卡車", "pilihan": ["membawa"]}
 {"kata": "開去", "pilihan": ["ke"]}
 {"kata": "開始", "pilihan": ["mulai"]}
+{"kata": "開心", "pilihan": ["apa"]}
 {"kata": "開燈", "pilihan": ["nyalakan"]}
 {"kata": "開著", "pilihan": ["pintunya"]}
 {"kata": "開門", "pilihan": ["buka"]}
 {"kata": "關燈", "pilihan": ["matikan", "mematikan", "lampu", "lampunya"]}
 {"kata": "關門", "pilihan": ["tutup"]}
+{"kata": "问亚", "pilihan": ["cobalah"]}
 {"kata": "阅读", "pilihan": ["membaca"]}
 {"kata": "阿拉", "pilihan": ["bahasa", "arab"]}
-{"kata": "附近", "pilihan": ["di"]}
+{"kata": "附近", "pilihan": ["di", "dekat"]}
 {"kata": "随意", "pilihan": ["tidak"]}
 {"kata": "隨時", "pilihan": ["bisa"]}
 {"kata": "难以置信", "pilihan": ["luar"]}
 {"kata": "难过", "pilihan": ["sedih"]}
-{"kata": "雞肉", "pilihan": ["ayamnya"]}
+{"kata": "集中", "pilihan": ["kamu"]}
+{"kata": "集合", "pilihan": ["akan"]}
+{"kata": "雞肉", "pilihan": ["ayamnya", "daging"]}
 {"kata": "雨下", "pilihan": ["hujannya"]}
 {"kata": "雨剛", "pilihan": ["hujannya"]}
 {"kata": "雨會", "pilihan": ["hujannya"]}
 {"kata": "雪梨", "pilihan": ["sydney"]}
-{"kata": "電影", "pilihan": ["pergi"]}
-{"kata": "電視", "pilihan": ["tv"]}
 {"kata": "電視關", "pilihan": ["matikan"]}
 {"kata": "電話裡", "pilihan": ["berbicara"]}
 {"kata": "非常", "pilihan": ["sangat"]}
 {"kata": "非常感谢", "pilihan": ["banyak", "makasih", "terima", "kasih"]}
-{"kata": "面包", "pilihan": ["roti"]}
+{"kata": "面包", "pilihan": ["roti", "aku"]}
 {"kata": "面试", "pilihan": ["anda"]}
 {"kata": "鞋子", "pilihan": ["sepatu"]}
 {"kata": "韓語", "pilihan": ["bahasa", "aku", "sedang", "belajar", "korea"]}
 {"kata": "韩国菜", "pilihan": ["makanan"]}
-{"kata": "音乐", "pilihan": ["musik", "suka"]}
+{"kata": "音乐", "pilihan": ["musik"]}
 {"kata": "音樂", "pilihan": ["musik"]}
 {"kata": "預約", "pilihan": ["ingin"]}
-{"kata": "颜色", "pilihan": ["apa", "warna", "ini", "ikan"]}
+{"kata": "頭就會", "pilihan": ["kretek", "tiap", "meregangkan", "badan", "bunyinya"]}
+{"kata": "類型", "pilihan": ["apa", "olah", "raga", "macam", "yang", "kamu"]}
+{"kata": "颜色", "pilihan": ["warna", "apa", "ini"]}
 {"kata": "風車", "pilihan": ["kincir"]}
+{"kata": "飛行", "pilihan": ["burungnya"]}
+{"kata": "飞机", "pilihan": ["pesawat"]}
 {"kata": "飞机场", "pilihan": ["bandaranya"]}
 {"kata": "食物", "pilihan": ["makanan"]}
 {"kata": "食物中毒", "pilihan": ["pernah"]}
@@ -1373,16 +1552,20 @@
 {"kata": "首歌", "pilihan": ["lagu", "ini"]}
 {"kata": "首都", "pilihan": ["ibu", "adalah", "kota"]}
 {"kata": "駕車", "pilihan": ["kamu"]}
-{"kata": "駕駛執照", "pilihan": ["sim"]}
+{"kata": "駕駛執照", "pilihan": ["sim", "anda"]}
+{"kata": "马上", "pilihan": ["akan"]}
+{"kata": "马路", "pilihan": ["menyeberang", "jalan", "aku"]}
 {"kata": "高中", "pilihan": ["sma"]}
 {"kata": "高中生", "pilihan": ["siswa"]}
-{"kata": "高兴", "pilihan": ["senang", "di"]}
+{"kata": "高兴", "pilihan": ["senang", "tidak"]}
 {"kata": "高爾夫球", "pilihan": ["akhir"]}
 {"kata": "高興", "pilihan": ["senang"]}
-{"kata": "高血压", "pilihan": ["darah"]}
+{"kata": "高血压", "pilihan": ["darah", "darahnya"]}
 {"kata": "鬼神", "pilihan": ["percaya"]}
 {"kata": "鲍勃", "pilihan": ["bob"]}
 {"kata": "鳥兒", "pilihan": ["burung"]}
+{"kata": "鳥類", "pilihan": ["burung"]}
 {"kata": "黑暗", "pilihan": ["setelah"]}
 {"kata": "黑色", "pilihan": ["hitam"]}
+{"kata": "點兒", "pilihan": ["murah"]}
 {"kata": "點吃", "pilihan": ["pukul"]}

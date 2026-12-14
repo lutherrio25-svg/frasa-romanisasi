@@ -3,15 +3,21 @@
 {"frasa": "« មុ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "« មុ យ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "» ។", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
+{"frasa": "កំពុង អាន", "padanan": ["sedang kamu", "sedang kamu baca"]}
+{"frasa": "កំពុង អាន អី", "padanan": ["sedang kamu", "sedang kamu baca"]}
+{"frasa": "កំពុង អាន អ្វី", "padanan": ["sedang kamu", "sedang kamu baca"]}
 {"frasa": "ខ្ញុំ ចង់", "padanan": ["aku ingin"]}
 {"frasa": "ខ្ញុំ នឹង", "padanan": ["aku akan"]}
 {"frasa": "ខ្ញុំ នៅ", "padanan": ["aku"]}
+{"frasa": "ខ្ញុំ នៅ ម្នាក់", "padanan": ["hentikan itu"]}
 {"frasa": "ខ្ញុំ អត់", "padanan": ["aku tidak"]}
 {"frasa": "ខ្ញុំ អាច", "padanan": ["bisa"]}
 {"frasa": "ខ្ញុំ ឮ", "padanan": ["mendengar"]}
 {"frasa": "គឺ «", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "គឺ « ម", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "គឺ « មុ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
+{"frasa": "គេ ?", "padanan": ["itu siapa"]}
+{"frasa": "គ្ មាន", "padanan": ["tidak"]}
 {"frasa": "ងា ត់", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "ងា ត់ គឺ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "ឆ ្", "padanan": ["kucing"]}
@@ -29,6 +35,8 @@
 {"frasa": "ទៅ ណា", "padanan": ["ke mana"]}
 {"frasa": "នៅ ណា", "padanan": ["di mana"]}
 {"frasa": "នៅ ណា ?", "padanan": ["di mana"]}
+{"frasa": "នៅ ម្នាក់", "padanan": ["hentikan itu"]}
+{"frasa": "នៅ ម្នាក់ ឯង", "padanan": ["hentikan itu"]}
 {"frasa": "ម ុ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "ម ុ យ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "មាន អាយុ", "padanan": ["umur berapa"]}
@@ -36,6 +44,7 @@
 {"frasa": "មាន អាយុ ប៉ុន", "padanan": ["umur berapa"]}
 {"frasa": "មុ យ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "មុ យ រា", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
+{"frasa": "ម្នាក់ ឯង", "padanan": ["hentikan itu"]}
 {"frasa": "យ រា", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "យ រា ល", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "រស់ នៅ", "padanan": ["tinggal di", "tinggal di sini"]}
@@ -47,12 +56,23 @@
 {"frasa": "លុយ ទេ ។", "padanan": ["tak punya", "tak punya uang"]}
 {"frasa": "សត្វ ស្វា", "padanan": ["monyet"]}
 {"frasa": "សុំទោស ។", "padanan": ["minta maaf"]}
+{"frasa": "សើច អ្វី", "padanan": ["menertawakan apa"]}
+{"frasa": "សើច អ្វី នឹង", "padanan": ["menertawakan apa"]}
+{"frasa": "សំ ឡេ", "padanan": ["suara apa", "suara apa itu"]}
+{"frasa": "សំ ឡេ ង", "padanan": ["suara apa", "suara apa itu"]}
+{"frasa": "ឡេ ង", "padanan": ["suara apa", "suara apa itu"]}
 {"frasa": "អាយុ ប៉ុ", "padanan": ["umur berapa"]}
 {"frasa": "អាយុ ប៉ុ ន្", "padanan": ["umur berapa"]}
 {"frasa": "អាយុ ប៉ុន", "padanan": ["umur berapa"]}
 {"frasa": "អាយុ ប៉ុន ្", "padanan": ["umur berapa"]}
+{"frasa": "អី នឹង", "padanan": ["yang sedang", "yang sedang kamu"]}
+{"frasa": "អី នឹង ?", "padanan": ["yang sedang", "yang sedang kamu"]}
+{"frasa": "អ្នក កំពុង", "padanan": ["apa yang"]}
 {"frasa": "អ្នក ​", "padanan": ["siapa"]}
 {"frasa": "អ្នក ​ ចូលចិត្ត", "padanan": ["kamu suka"]}
+{"frasa": "អ្វី នឹង", "padanan": ["kamu"]}
+{"frasa": "ឲ្យ ខ្ញុំ", "padanan": ["hentikan itu"]}
+{"frasa": "ឲ្យ ខ្ញុំ នៅ", "padanan": ["hentikan itu"]}
 {"frasa": "ុ យ", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "ុ យ រា", "padanan": ["passwordnya adalah", "passwordnya adalah muiriel"]}
 {"frasa": "​ ឈ្មោះ ​", "padanan": ["siapa nama", "siapa nama anda"]}

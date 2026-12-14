@@ -1,8 +1,17 @@
 {"frasa": ", 你", "padanan": ["punya"]}
+{"frasa": "， 卻", "padanan": ["tapi tidak", "tapi tidak ada"]}
 {"frasa": ", 我", "padanan": ["tidak"]}
+{"frasa": "， 骨", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
+{"frasa": "， 骨 頭就會", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
 {"frasa": "tom 是", "padanan": ["tom"]}
 {"frasa": "tom 是 我", "padanan": ["tom"]}
 {"frasa": "一 整晚", "padanan": ["sepanjang malam"]}
+{"frasa": "一张 近照", "padanan": ["terbaru"]}
+{"frasa": "一张 近照 吗", "padanan": ["terbaru"]}
+{"frasa": "一张 近照 吗 ?", "padanan": ["terbaru"]}
+{"frasa": "一本 書", "padanan": ["buku"]}
+{"frasa": "一杯 水", "padanan": ["segelas air"]}
+{"frasa": "一杯 水 。", "padanan": ["segelas air"]}
 {"frasa": "一條 新", "padanan": ["baru"]}
 {"frasa": "一條 新 裙子", "padanan": ["baru"]}
 {"frasa": "一條 新 裙子 給我", "padanan": ["baru"]}
@@ -10,6 +19,7 @@
 {"frasa": "上 最高 的", "padanan": ["langit tertinggi"]}
 {"frasa": "上帝 保", "padanan": ["tuhan"]}
 {"frasa": "下雨 。", "padanan": ["turun hujan"]}
+{"frasa": "下雨 了", "padanan": ["hujan"]}
 {"frasa": "不 可能", "padanan": ["tidak mungkin"]}
 {"frasa": "不 同意", "padanan": ["tidak setuju"]}
 {"frasa": "不 喜", "padanan": ["tidak suka"]}
@@ -18,6 +28,8 @@
 {"frasa": "不 太", "padanan": ["tidak"]}
 {"frasa": "不 明白", "padanan": ["tidak mengerti"]}
 {"frasa": "不 明白 。", "padanan": ["tidak paham"]}
+{"frasa": "不 看电视", "padanan": ["tidak menonton"]}
+{"frasa": "不 看电视 。", "padanan": ["tidak menonton"]}
 {"frasa": "不 知道", "padanan": ["tidak tahu"]}
 {"frasa": "不 知道 。", "padanan": ["tidak tahu"]}
 {"frasa": "不 知道 他", "padanan": ["tidak tahu"]}
@@ -33,25 +45,42 @@
 {"frasa": "不是 医生", "padanan": ["bukan dokter"]}
 {"frasa": "不是 我", "padanan": ["bukan"]}
 {"frasa": "不是 我 的", "padanan": ["bukan"]}
+{"frasa": "不是 猫", "padanan": ["bukan kucing", "bukan kucing itu"]}
+{"frasa": "不要 哭", "padanan": ["janganlah menangis"]}
 {"frasa": "不要 死", "padanan": ["jangan mati"]}
 {"frasa": "世界 上", "padanan": ["pencakar langit"]}
 {"frasa": "世界 上 最高", "padanan": ["pencakar langit tertinggi"]}
 {"frasa": "世界 上 最高 的", "padanan": ["pencakar langit tertinggi"]}
+{"frasa": "世界 的", "padanan": ["dunia ini", "dunia ini mengecewakanku"]}
+{"frasa": "世界 的 教", "padanan": ["dunia ini", "dunia ini mengecewakanku"]}
 {"frasa": "中国 菜", "padanan": ["makan"]}
 {"frasa": "中文 。", "padanan": ["berbahasa cina"]}
 {"frasa": "举起手来 !", "padanan": ["angkat"]}
 {"frasa": "么 ?", "padanan": ["apa"]}
+{"frasa": "么 时候", "padanan": ["jam"]}
 {"frasa": "么 都", "padanan": ["apa apa"]}
+{"frasa": "也 不", "padanan": ["juga tidak"]}
 {"frasa": "也 是", "padanan": ["juga"]}
+{"frasa": "也 說", "padanan": ["juga bisa", "juga bisa bahasa"]}
+{"frasa": "也 說 法文", "padanan": ["juga bisa", "juga bisa bahasa"]}
 {"frasa": "买 了", "padanan": ["membeli"]}
+{"frasa": "了 一條", "padanan": ["rok baru"]}
 {"frasa": "了 一條 新", "padanan": ["baru"]}
 {"frasa": "了 一條 新 裙子", "padanan": ["baru"]}
+{"frasa": "了 嗎", "padanan": ["makan"]}
+{"frasa": "了 我", "padanan": ["saya"]}
+{"frasa": "了 我 的", "padanan": ["saya"]}
+{"frasa": "了 没", "padanan": ["sudah makan"]}
 {"frasa": "了 没有", "padanan": ["sudah makan"]}
 {"frasa": "了 没有 ？", "padanan": ["sudah makan"]}
+{"frasa": "了 马路", "padanan": ["menyeberang jalan"]}
+{"frasa": "了 马路 。", "padanan": ["menyeberang jalan"]}
+{"frasa": "人 ?", "padanan": ["mana"]}
 {"frasa": "人 理解", "padanan": ["yang"]}
 {"frasa": "人 都", "padanan": ["orang"]}
 {"frasa": "什 么", "padanan": ["apa"]}
 {"frasa": "什 么 ?", "padanan": ["apa"]}
+{"frasa": "什 么 时候", "padanan": ["jam"]}
 {"frasa": "什 么 都", "padanan": ["apa apa"]}
 {"frasa": "什 麼 ?", "padanan": ["lakukan"]}
 {"frasa": "今天 是", "padanan": ["hari ini"]}
@@ -71,16 +100,23 @@
 {"frasa": "他 昨天", "padanan": ["dia meninggal", "dia meninggal kemarin"]}
 {"frasa": "他 是", "padanan": ["dia"]}
 {"frasa": "他 是 个", "padanan": ["dia"]}
+{"frasa": "他 是 個", "padanan": ["dia"]}
 {"frasa": "他 是 我", "padanan": ["dia"]}
 {"frasa": "他 是 我 的", "padanan": ["dia"]}
 {"frasa": "他 没有", "padanan": ["dia tidak"]}
+{"frasa": "他 的", "padanan": ["dia"]}
 {"frasa": "他 跑", "padanan": ["dia berlari"]}
 {"frasa": "他 还", "padanan": ["dia masih"]}
 {"frasa": "他們 在", "padanan": ["mereka"]}
 {"frasa": "他會 等", "padanan": ["dia akan"]}
+{"frasa": "他會 說", "padanan": ["dia"]}
+{"frasa": "伸 懶", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
+{"frasa": "伸 懶 腰", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
 {"frasa": "住 在", "padanan": ["tinggal"]}
 {"frasa": "住 在 这里", "padanan": ["tinggal di", "tinggal di sini"]}
 {"frasa": "你 不", "padanan": ["tidak"]}
+{"frasa": "你 不 喜", "padanan": ["kamu tidak"]}
+{"frasa": "你 不必", "padanan": ["kamu tidak"]}
 {"frasa": "你 为", "padanan": ["mengapa kamu"]}
 {"frasa": "你 为 什", "padanan": ["mengapa kamu"]}
 {"frasa": "你 为 什 么", "padanan": ["mengapa kamu"]}
@@ -95,6 +131,7 @@
 {"frasa": "你 吃饭", "padanan": ["kamu sudah", "kamu sudah makan"]}
 {"frasa": "你 吃饭 了", "padanan": ["kamu sudah", "kamu sudah makan"]}
 {"frasa": "你 喜 欢", "padanan": ["apakah kamu"]}
+{"frasa": "你 喜 歡", "padanan": ["olah"]}
 {"frasa": "你 在 看", "padanan": ["loe lagi", "loe lagi ngeliatin"]}
 {"frasa": "你 在 看 什", "padanan": ["apa yang sedang kamu"]}
 {"frasa": "你 完全", "padanan": ["memang"]}
@@ -105,6 +142,8 @@
 {"frasa": "你 忙", "padanan": ["anda sibuk"]}
 {"frasa": "你 想 去", "padanan": ["anda ingin pergi"]}
 {"frasa": "你 會", "padanan": ["kamu bisa"]}
+{"frasa": "你 生日快乐", "padanan": ["selamat ulang", "selamat ulang tahun"]}
+{"frasa": "你 生日快乐 。", "padanan": ["selamat ulang", "selamat ulang tahun"]}
 {"frasa": "你 的", "padanan": ["ini"]}
 {"frasa": "你 相信", "padanan": ["apakah anda"]}
 {"frasa": "你 相信 上帝", "padanan": ["anda percaya", "anda percaya pada"]}
@@ -116,40 +155,69 @@
 {"frasa": "你 赢", "padanan": ["kamu menang"]}
 {"frasa": "你 赢 了", "padanan": ["kamu menang"]}
 {"frasa": "你们 去", "padanan": ["mau ke"]}
+{"frasa": "你好 !", "padanan": ["halo"]}
+{"frasa": "使用 我", "padanan": ["menggunakan"]}
+{"frasa": "使用 我 的", "padanan": ["menggunakan"]}
+{"frasa": "來 到 tatoeba", "padanan": ["datang di"]}
+{"frasa": "來 決定", "padanan": ["terserah padamu"]}
+{"frasa": "來 決定 。", "padanan": ["terserah padamu"]}
+{"frasa": "個 好人", "padanan": ["yang baik"]}
+{"frasa": "個 好人 。", "padanan": ["yang baik"]}
 {"frasa": "做 了 一條", "padanan": ["membuatkan saya", "membuatkan saya rok"]}
 {"frasa": "做 了 一條 新", "padanan": ["baru"]}
 {"frasa": "做 什", "padanan": ["kamu lakukan"]}
 {"frasa": "做 什 麼", "padanan": ["kamu lakukan"]}
 {"frasa": "做 什 麼 ?", "padanan": ["kamu lakukan"]}
+{"frasa": "像 他", "padanan": ["mirip dengan"]}
+{"frasa": "八十 歲", "padanan": ["beliau berusia", "beliau berusia delapan"]}
 {"frasa": "关门 。", "padanan": ["tutup pintunya"]}
 {"frasa": "再也 不", "padanan": ["sudah tidak"]}
+{"frasa": "写信 。", "padanan": ["surat untuk"]}
 {"frasa": "准备 好了吗", "padanan": ["anda siap"]}
 {"frasa": "准备 好了吗 ?", "padanan": ["anda siap"]}
 {"frasa": "几串 烤", "padanan": ["anda"]}
 {"frasa": "几串 烤 羊", "padanan": ["anda"]}
 {"frasa": "几串 烤 羊 肉", "padanan": ["anda"]}
+{"frasa": "几点 了", "padanan": ["jam berapa"]}
+{"frasa": "几点 了 ？", "padanan": ["jam berapa"]}
+{"frasa": "几点 睡", "padanan": ["jam berapa"]}
+{"frasa": "几点 睡 的", "padanan": ["jam berapa"]}
 {"frasa": "出生 在", "padanan": ["lahir di"]}
+{"frasa": "别 把", "padanan": ["jangan"]}
+{"frasa": "厕所 在", "padanan": ["di mana"]}
 {"frasa": "去 了", "padanan": ["ke"]}
 {"frasa": "去 哪儿", "padanan": ["pergi ke"]}
 {"frasa": "去 哪裡", "padanan": ["pergi ke"]}
 {"frasa": "去 哪裡 ?", "padanan": ["pergi ke", "pergi ke mana"]}
+{"frasa": "去 哪里", "padanan": ["ke mana"]}
+{"frasa": "去 巴黎 。", "padanan": ["pergi ke", "pergi ke paris"]}
 {"frasa": "去 看", "padanan": ["pergi"]}
+{"frasa": "去 看病", "padanan": ["pergi ke", "pergi ke dokter"]}
+{"frasa": "去 過非", "padanan": ["pergi ke", "pergi ke afrika"]}
+{"frasa": "去 過非 洲", "padanan": ["pergi ke", "pergi ke afrika"]}
 {"frasa": "去 那裡", "padanan": ["pergi ke", "pergi ke sana"]}
 {"frasa": "去 那裡 。", "padanan": ["pergi ke", "pergi ke sana"]}
 {"frasa": "叫 什 么", "padanan": ["nama kamu", "nama kamu siapa"]}
 {"frasa": "叫 什 么 名字", "padanan": ["nama anda"]}
+{"frasa": "可以 使用", "padanan": ["menggunakan"]}
 {"frasa": "可以 回家", "padanan": ["boleh pulang"]}
 {"frasa": "可以 把", "padanan": ["bisa"]}
+{"frasa": "吃 了", "padanan": ["apakah kamu"]}
 {"frasa": "吃 几串", "padanan": ["kebab yang", "kebab yang anda"]}
 {"frasa": "吃 几串 烤", "padanan": ["anda"]}
 {"frasa": "吃 几串 烤 羊", "padanan": ["anda"]}
+{"frasa": "吃 午", "padanan": ["makan siang"]}
 {"frasa": "吃 晚飯", "padanan": ["makan malam"]}
 {"frasa": "吃 晚飯 了", "padanan": ["makan malam"]}
+{"frasa": "吃 米饭", "padanan": ["makan nasi"]}
+{"frasa": "吃 米饭 。", "padanan": ["makan nasi"]}
 {"frasa": "吃 蘋", "padanan": ["makan apel"]}
 {"frasa": "吃 蘋 果", "padanan": ["makan apel"]}
 {"frasa": "吃饭 了", "padanan": ["kamu"]}
 {"frasa": "同意 你", "padanan": ["setuju"]}
 {"frasa": "名字 是", "padanan": ["tom"]}
+{"frasa": "吸 煙", "padanan": ["ruangan ini"]}
+{"frasa": "吸 煙 的", "padanan": ["ruangan ini"]}
 {"frasa": "告诉 我", "padanan": ["beri tahu"]}
 {"frasa": "哪本 是", "padanan": ["bukumu"]}
 {"frasa": "哪本書 是", "padanan": ["bukumu"]}
@@ -162,13 +230,19 @@
 {"frasa": "喜 欢 唱歌", "padanan": ["suka bernyanyi"]}
 {"frasa": "喜 欢 巧", "padanan": ["suka cokelat"]}
 {"frasa": "喜 欢 巧 克力", "padanan": ["suka cokelat"]}
+{"frasa": "喜 欢 日本", "padanan": ["suka masakan", "suka masakan jepang"]}
 {"frasa": "喜 欢猫", "padanan": ["suka kucing"]}
 {"frasa": "喜 欢猫 。", "padanan": ["suka kucing"]}
 {"frasa": "喜 欢苹", "padanan": ["suka apel"]}
 {"frasa": "喜 欢苹 果", "padanan": ["suka apel"]}
 {"frasa": "喜 歡", "padanan": ["suka"]}
+{"frasa": "喜 歡 你", "padanan": ["suka kamu"]}
 {"frasa": "喜 歡 喝咖啡", "padanan": ["suka kopi"]}
+{"frasa": "喜 歡吃西", "padanan": ["suka makan", "suka makan semangka"]}
+{"frasa": "喜 歡吃西 瓜", "padanan": ["suka makan", "suka makan semangka"]}
 {"frasa": "喜 歡聽", "padanan": ["suka mendengarkan", "suka mendengarkan radio"]}
+{"frasa": "喜 歡蘋", "padanan": ["suka apel"]}
+{"frasa": "喜 歡蘋 果", "padanan": ["suka apel"]}
 {"frasa": "喝 什", "padanan": ["minum"]}
 {"frasa": "喝 什 么", "padanan": ["minum apa"]}
 {"frasa": "喝 什 么 ?", "padanan": ["minum apa"]}
@@ -187,15 +261,22 @@
 {"frasa": "在 哪裡", "padanan": ["di mana"]}
 {"frasa": "在 哪裡 ?", "padanan": ["di mana"]}
 {"frasa": "在 哪里", "padanan": ["di mana"]}
+{"frasa": "在 哪里 ?", "padanan": ["mana kamar"]}
+{"frasa": "在 找", "padanan": ["sesuatu"]}
+{"frasa": "在 找 什", "padanan": ["mencari sesuatu"]}
+{"frasa": "在 找 什 么", "padanan": ["sesuatu"]}
 {"frasa": "在 看", "padanan": ["yang sedang"]}
 {"frasa": "在 看 什", "padanan": ["loe lagi", "loe lagi ngeliatin"]}
 {"frasa": "在 聽", "padanan": ["sedang mendengarkan"]}
 {"frasa": "在 这儿", "padanan": ["sini"]}
+{"frasa": "在 这里", "padanan": ["sini"]}
 {"frasa": "在 这里 。", "padanan": ["tinggal di", "tinggal di sini"]}
 {"frasa": "在 那裡", "padanan": ["di sana"]}
+{"frasa": "在 银行", "padanan": ["bekerja di"]}
 {"frasa": "在家 吗", "padanan": ["kamu ada"]}
 {"frasa": "夏 天", "padanan": ["musim panas"]}
 {"frasa": "多 大", "padanan": ["umur berapa"]}
+{"frasa": "多久 ?", "padanan": ["di"]}
 {"frasa": "多少 ？", "padanan": ["teleponmu berapa"]}
 {"frasa": "夢 。", "padanan": ["mimpiku semalam", "mimpiku semalam aneh"]}
 {"frasa": "大家 都", "padanan": ["semua orang"]}
@@ -203,6 +284,8 @@
 {"frasa": "太陽系 中", "padanan": ["planet"]}
 {"frasa": "她 不", "padanan": ["dia tidak"]}
 {"frasa": "她 不 喜", "padanan": ["dia tidak suka"]}
+{"frasa": "她 出去", "padanan": ["dia pergi"]}
+{"frasa": "她 出去 買些", "padanan": ["dia pergi"]}
 {"frasa": "她 在", "padanan": ["dia"]}
 {"frasa": "她 很", "padanan": ["dia"]}
 {"frasa": "她 想", "padanan": ["dia ingin"]}
@@ -217,29 +300,44 @@
 {"frasa": "對 的", "padanan": ["benar"]}
 {"frasa": "對 西", "padanan": ["tertarik dengan", "tertarik dengan catur"]}
 {"frasa": "對 西 洋", "padanan": ["tertarik dengan", "tertarik dengan catur"]}
+{"frasa": "就是 人生", "padanan": ["adalah kehidupan"]}
+{"frasa": "巧 克力", "padanan": ["cokelat panas"]}
+{"frasa": "己 做", "padanan": ["sendiri"]}
 {"frasa": "巴黎 是", "padanan": ["paris adalah"]}
+{"frasa": "幽 默 感", "padanan": ["selera humor", "selera humor yang"]}
 {"frasa": "很 多次", "padanan": ["berkali kali"]}
 {"frasa": "很 好", "padanan": ["baik"]}
+{"frasa": "很 热", "padanan": ["sangat panas"]}
+{"frasa": "很 热 。", "padanan": ["sangat panas"]}
 {"frasa": "很 高興", "padanan": ["bertemu"]}
 {"frasa": "很多 书", "padanan": ["banyak buku"]}
 {"frasa": "很多 书 。", "padanan": ["banyak buku"]}
 {"frasa": "很多 钱", "padanan": ["banyak uang"]}
 {"frasa": "很多 钱 。", "padanan": ["banyak uang"]}
+{"frasa": "得 這樣", "padanan": ["merasa"]}
 {"frasa": "忘 了", "padanan": ["lupa"]}
 {"frasa": "快樂 !", "padanan": ["tahun"]}
 {"frasa": "想 去", "padanan": ["ingin pergi"]}
 {"frasa": "想 去 哪裡", "padanan": ["ingin pergi ke"]}
 {"frasa": "想 吃 几串", "padanan": ["kebab yang", "kebab yang anda"]}
 {"frasa": "想 吃 几串 烤", "padanan": ["anda"]}
+{"frasa": "想 和", "padanan": ["ingin"]}
 {"frasa": "想 喝", "padanan": ["ingin minum"]}
 {"frasa": "想 喝 什", "padanan": ["ingin minum"]}
 {"frasa": "想 喝 什 么", "padanan": ["ingin minum apa"]}
 {"frasa": "想 喝點", "padanan": ["mau"]}
+{"frasa": "想 的", "padanan": ["berpikir begitu"]}
+{"frasa": "想 的 。", "padanan": ["berpikir begitu"]}
 {"frasa": "想 知道", "padanan": ["ingin tahu"]}
 {"frasa": "想 知道 。", "padanan": ["ingin tahu"]}
 {"frasa": "愛 你", "padanan": ["cinta kamu"]}
 {"frasa": "愛 你 ！", "padanan": ["cinta kamu"]}
+{"frasa": "感 。", "padanan": ["selera humor", "selera humor yang"]}
+{"frasa": "懶 腰", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
+{"frasa": "懶 腰 ，", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
 {"frasa": "我 16", "padanan": ["umur saya"]}
+{"frasa": "我 一杯", "padanan": ["segelas air", "segelas air putih"]}
+{"frasa": "我 一杯 水", "padanan": ["segelas air", "segelas air putih"]}
 {"frasa": "我 不", "padanan": ["aku tidak"]}
 {"frasa": "我 不 同意", "padanan": ["aku tidak setuju"]}
 {"frasa": "我 不 喜 欢", "padanan": ["aku tidak suka"]}
@@ -252,7 +350,10 @@
 {"frasa": "我 不會", "padanan": ["aku tidak"]}
 {"frasa": "我 不能", "padanan": ["saya tidak"]}
 {"frasa": "我 也", "padanan": ["aku juga"]}
+{"frasa": "我 也 不", "padanan": ["aku juga", "aku juga tidak"]}
 {"frasa": "我 也 是", "padanan": ["aku juga"]}
+{"frasa": "我 伸", "padanan": ["bunyinya kretek", "bunyinya kretek kretek"]}
+{"frasa": "我 伸 懶", "padanan": ["bunyinya kretek", "bunyinya kretek kretek"]}
 {"frasa": "我 住", "padanan": ["saya tinggal"]}
 {"frasa": "我 住 在", "padanan": ["saya tinggal"]}
 {"frasa": "我 做", "padanan": ["aku"]}
@@ -306,10 +407,14 @@
 {"frasa": "我 沒", "padanan": ["aku tidak"]}
 {"frasa": "我 没", "padanan": ["aku"]}
 {"frasa": "我 没有", "padanan": ["aku tidak"]}
+{"frasa": "我 父", "padanan": ["ayah saya"]}
+{"frasa": "我 由", "padanan": ["saya ucapkan", "saya ucapkan terima"]}
+{"frasa": "我 由 衷", "padanan": ["saya ucapkan", "saya ucapkan terima"]}
 {"frasa": "我 的", "padanan": ["saya"]}
 {"frasa": "我 的 名字", "padanan": ["saya tom"]}
 {"frasa": "我 的 名字 是", "padanan": ["nama saya tom"]}
 {"frasa": "我 的 母", "padanan": ["bahasa"]}
+{"frasa": "我 看", "padanan": ["saya"]}
 {"frasa": "我 看到", "padanan": ["aku melihat"]}
 {"frasa": "我 看见", "padanan": ["aku melihat"]}
 {"frasa": "我 知道", "padanan": ["aku tahu"]}
@@ -319,6 +424,7 @@
 {"frasa": "我 聽 不到 你", "padanan": ["saya tidak dapat"]}
 {"frasa": "我 聽 說", "padanan": ["aku dengar"]}
 {"frasa": "我 說 的", "padanan": ["aku katakan"]}
+{"frasa": "我 该", "padanan": ["saya harus"]}
 {"frasa": "我 还", "padanan": ["aku belum"]}
 {"frasa": "我 还 没", "padanan": ["aku belum"]}
 {"frasa": "我 需要", "padanan": ["aku membutuhkan"]}
@@ -327,7 +433,9 @@
 {"frasa": "我們 的", "padanan": ["kami"]}
 {"frasa": "我們 開始", "padanan": ["kita mulai"]}
 {"frasa": "我們 開始 吧", "padanan": ["kita mulai"]}
+{"frasa": "我家 离", "padanan": ["rumahku"]}
 {"frasa": "我會給 你", "padanan": ["aku"]}
+{"frasa": "我現 在", "padanan": ["aku"]}
 {"frasa": "我要 去", "padanan": ["saya harus"]}
 {"frasa": "我覺 得", "padanan": ["aku"]}
 {"frasa": "房间 里", "padanan": ["ruangan ini"]}
@@ -337,9 +445,16 @@
 {"frasa": "打 119", "padanan": ["kebakaran hubungi"]}
 {"frasa": "打 119 。", "padanan": ["kebakaran hubungi"]}
 {"frasa": "打 網球", "padanan": ["tenis"]}
+{"frasa": "打开 。", "padanan": ["nyalakan radionya"]}
+{"frasa": "打开 收音机", "padanan": ["nyalakan radionya"]}
+{"frasa": "打开 收音机 。", "padanan": ["nyalakan radionya"]}
 {"frasa": "打得 很", "padanan": ["pandai bermain", "pandai bermain tenis"]}
 {"frasa": "打得 很 好", "padanan": ["pandai bermain", "pandai bermain tenis"]}
+{"frasa": "找 什", "padanan": ["mencari sesuatu"]}
+{"frasa": "找 什 么", "padanan": ["mencari sesuatu"]}
 {"frasa": "搬 到", "padanan": ["pindah ke"]}
+{"frasa": "救命 呀", "padanan": ["tolong"]}
+{"frasa": "教 育", "padanan": ["pendidikan di", "pendidikan di dunia"]}
 {"frasa": "新 的", "padanan": ["baru"]}
 {"frasa": "新 裙子", "padanan": ["membuatkan saya", "membuatkan saya rok"]}
 {"frasa": "新 裙子 給我", "padanan": ["membuatkan saya", "membuatkan saya rok"]}
@@ -352,8 +467,13 @@
 {"frasa": "明天 早上", "padanan": ["besok pagi"]}
 {"frasa": "星是 太陽系", "padanan": ["adalah planet"]}
 {"frasa": "星是 太陽系 中", "padanan": ["adalah planet"]}
+{"frasa": "昨天 我", "padanan": ["kemarin aku"]}
+{"frasa": "昨天 是", "padanan": ["kemarin"]}
+{"frasa": "昨天 病", "padanan": ["kemarin aku", "kemarin aku sakit"]}
+{"frasa": "昨天 病 了", "padanan": ["kemarin aku", "kemarin aku sakit"]}
 {"frasa": "昨晚 做", "padanan": ["semalam"]}
 {"frasa": "昨晚 做 了", "padanan": ["semalam"]}
+{"frasa": "是 個", "padanan": ["yang"]}
 {"frasa": "是 医生", "padanan": ["seorang dokter"]}
 {"frasa": "是 哪里", "padanan": ["berasal dari"]}
 {"frasa": "是 哪里 人", "padanan": ["berasal dari"]}
@@ -364,6 +484,8 @@
 {"frasa": "是 新", "padanan": ["baru"]}
 {"frasa": "是 新 的", "padanan": ["baru"]}
 {"frasa": "是 日本 人", "padanan": ["orang jepang"]}
+{"frasa": "是 狗", "padanan": ["itu bukan", "itu bukan kucing"]}
+{"frasa": "是 狗 。", "padanan": ["itu bukan", "itu bukan kucing"]}
 {"frasa": "是 谁", "padanan": ["siapa"]}
 {"frasa": "是 谁 ？", "padanan": ["itu siapa"]}
 {"frasa": "是 谁 的", "padanan": ["milik siapa"]}
@@ -372,21 +494,30 @@
 {"frasa": "晚上 好", "padanan": ["selamat"]}
 {"frasa": "晚上 好 !", "padanan": ["selamat"]}
 {"frasa": "最 喜", "padanan": ["kesukaanku"]}
+{"frasa": "最大 的", "padanan": ["di"]}
 {"frasa": "最深 的", "padanan": ["terdalam di"]}
 {"frasa": "最高 的", "padanan": ["tertinggi"]}
 {"frasa": "會 說", "padanan": ["anda bisa"]}
+{"frasa": "有 一个", "padanan": ["punya"]}
 {"frasa": "有 两个", "padanan": ["punya dua"]}
 {"frasa": "有 两个 孩", "padanan": ["punya dua"]}
 {"frasa": "有 很多", "padanan": ["punya banyak"]}
 {"frasa": "有 很多 书", "padanan": ["punya banyak", "punya banyak buku"]}
+{"frasa": "服 穿", "padanan": ["gaun ini", "gaun ini kelihatan"]}
+{"frasa": "服 穿 起來", "padanan": ["gaun ini", "gaun ini kelihatan"]}
+{"frasa": "服 穿 起來 是不是", "padanan": ["gaun ini kelihatan"]}
 {"frasa": "東西 在", "padanan": ["barang"]}
 {"frasa": "東西 在 哪裡", "padanan": ["barang barangmu"]}
+{"frasa": "果 ？", "padanan": ["buah apa", "buah apa yang"]}
 {"frasa": "校 的", "padanan": ["sekolah kami"]}
 {"frasa": "欢 你", "padanan": ["suka kamu"]}
 {"frasa": "欢 巧", "padanan": ["suka cokelat"]}
 {"frasa": "欢 巧 克力", "padanan": ["suka cokelat"]}
+{"frasa": "欢 日本", "padanan": ["masakan jepang"]}
 {"frasa": "欢 迎", "padanan": ["datang"]}
 {"frasa": "欢 迎 来到", "padanan": ["datang di"]}
+{"frasa": "歡 你", "padanan": ["suka kamu"]}
+{"frasa": "歡 你 。", "padanan": ["suka kamu"]}
 {"frasa": "歡 迎", "padanan": ["datang"]}
 {"frasa": "歡 迎 來", "padanan": ["datang"]}
 {"frasa": "歡 迎 來 到", "padanan": ["datang"]}
@@ -400,15 +531,27 @@
 {"frasa": "每天 早上 去", "padanan": ["setiap pagi"]}
 {"frasa": "每天 都", "padanan": ["kamu"]}
 {"frasa": "每天 都 学习", "padanan": ["setiap hari"]}
+{"frasa": "每當 我", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
+{"frasa": "每當 我 伸", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
 {"frasa": "比 你", "padanan": ["lebih"]}
 {"frasa": "比 較", "padanan": ["yang lebih"]}
 {"frasa": "比 較 高", "padanan": ["lebih tinggi"]}
+{"frasa": "水 果 ？", "padanan": ["buah apa", "buah apa yang"]}
+{"frasa": "永 远", "padanan": ["tak akan"]}
+{"frasa": "永 远 不会", "padanan": ["pernah sendirian"]}
 {"frasa": "汁 。", "padanan": ["jus apel"]}
 {"frasa": "池 塘", "padanan": ["kolam"]}
 {"frasa": "汤姆 不", "padanan": ["tom tidak"]}
+{"frasa": "汤姆 不 喜", "padanan": ["tom tidak"]}
+{"frasa": "汤姆 在", "padanan": ["tom"]}
+{"frasa": "汤姆 很", "padanan": ["tom"]}
 {"frasa": "汤姆 是", "padanan": ["tom"]}
+{"frasa": "汤姆 有", "padanan": ["tom"]}
 {"frasa": "汤姆 的", "padanan": ["tom"]}
+{"frasa": "汤姆 还", "padanan": ["tom masih"]}
+{"frasa": "決定 。", "padanan": ["terserah padamu"]}
 {"frasa": "沒 有", "padanan": ["tidak punya"]}
+{"frasa": "沒 有人", "padanan": ["tidak ada"]}
 {"frasa": "没 人", "padanan": ["tidak ada", "tidak ada yang"]}
 {"frasa": "没 人 理解", "padanan": ["tidak ada yang"]}
 {"frasa": "没吃过 中国", "padanan": ["pernah makan"]}
@@ -417,14 +560,22 @@
 {"frasa": "没有 人 理解", "padanan": ["ada yang"]}
 {"frasa": "洋 子", "padanan": ["yoko"]}
 {"frasa": "游 泳", "padanan": ["berenang"]}
+{"frasa": "游 泳 。", "padanan": ["berenang di", "berenang di sungai"]}
 {"frasa": "湯姆 不", "padanan": ["tom tidak"]}
+{"frasa": "湯姆 也", "padanan": ["tom juga"]}
+{"frasa": "湯姆 也 說", "padanan": ["tom juga", "tom juga bisa"]}
+{"frasa": "湯姆 也 說 法文", "padanan": ["tom juga bisa bahasa"]}
 {"frasa": "湯姆 和", "padanan": ["tom dan"]}
+{"frasa": "湯姆 對", "padanan": ["tom"]}
 {"frasa": "湯姆 是", "padanan": ["tom"]}
+{"frasa": "湯姆 是 我", "padanan": ["tom adalah"]}
 {"frasa": "準備 好", "padanan": ["siap"]}
 {"frasa": "為 什 麼 在", "padanan": ["kamu di sini"]}
 {"frasa": "烤 羊", "padanan": ["anda"]}
 {"frasa": "烤 羊 肉", "padanan": ["anda"]}
 {"frasa": "烤 羊 肉 ?", "padanan": ["anda"]}
+{"frasa": "煙 的", "padanan": ["ruangan ini"]}
+{"frasa": "煙 的 。", "padanan": ["ruangan ini"]}
 {"frasa": "爱 你们", "padanan": ["kelasmu cintai", "kelasmu cintai kedua"]}
 {"frasa": "爱 你们 的", "padanan": ["kelasmu cintai", "kelasmu cintai kedua"]}
 {"frasa": "父 母", "padanan": ["tua"]}
@@ -432,15 +583,20 @@
 {"frasa": "理解 我", "padanan": ["mengerti aku"]}
 {"frasa": "甚 麼", "padanan": ["tidak"]}
 {"frasa": "生日 快樂", "padanan": ["ulang tahun"]}
+{"frasa": "生日快乐 。", "padanan": ["ulang tahun"]}
 {"frasa": "生病 了", "padanan": ["sakit"]}
+{"frasa": "由 衷", "padanan": ["lubuk hati", "lubuk hati yang"]}
 {"frasa": "电话号码 是", "padanan": ["nomor teleponmu", "nomor teleponmu berapa"]}
 {"frasa": "电话号码 是 多少", "padanan": ["nomor teleponmu", "nomor teleponmu berapa"]}
+{"frasa": "病 了", "padanan": ["sakit"]}
 {"frasa": "百 ，", "padanan": ["ratus tiga", "ratus tiga ratus"]}
 {"frasa": "的 名字", "padanan": ["tom"]}
 {"frasa": "的 名字 是", "padanan": ["tom"]}
 {"frasa": "的 夢", "padanan": ["mimpiku semalam", "mimpiku semalam aneh"]}
 {"frasa": "的 夢 。", "padanan": ["mimpiku semalam", "mimpiku semalam aneh"]}
 {"frasa": "的 天氣", "padanan": ["new"]}
+{"frasa": "的 教", "padanan": ["pendidikan di", "pendidikan di dunia"]}
+{"frasa": "的 教 育", "padanan": ["pendidikan di", "pendidikan di dunia"]}
 {"frasa": "的 日本", "padanan": ["berbeda dengan", "berbeda dengan jepang"]}
 {"frasa": "的 朋", "padanan": ["teman"]}
 {"frasa": "的 朋 友", "padanan": ["teman"]}
@@ -450,25 +606,46 @@
 {"frasa": "的 母", "padanan": ["ibunya"]}
 {"frasa": "的 翻译", "padanan": ["dipengaruhi oleh", "dipengaruhi oleh terjemahkan"]}
 {"frasa": "的 行星", "padanan": ["surya"]}
+{"frasa": "的 運動 ？", "padanan": ["raga macam", "raga macam apa"]}
 {"frasa": "的 首都", "padanan": ["prancis"]}
+{"frasa": "的 駕駛執照", "padanan": ["sim anda"]}
 {"frasa": "相信 上帝", "padanan": ["anda percaya"]}
 {"frasa": "看 什", "padanan": ["ngeliatin"]}
 {"frasa": "看起来 很", "padanan": ["terlihat"]}
+{"frasa": "眼睛 是", "padanan": ["biru"]}
+{"frasa": "眼睛 是 蓝色", "padanan": ["biru"]}
+{"frasa": "眼睛 是 蓝色 的", "padanan": ["biru"]}
+{"frasa": "睏 了", "padanan": ["aku"]}
 {"frasa": "睡 了", "padanan": ["tidur"]}
 {"frasa": "知道 他", "padanan": ["tahu dia"]}
 {"frasa": "知道 你", "padanan": ["tahu"]}
+{"frasa": "祝 你", "padanan": ["ulang tahun"]}
+{"frasa": "稍 等", "padanan": ["tunggu"]}
+{"frasa": "稍 等 一下", "padanan": ["tunggu"]}
+{"frasa": "穿 起來", "padanan": ["gaun ini", "gaun ini kelihatan"]}
+{"frasa": "穿 起來 是不是", "padanan": ["gaun ini", "gaun ini kelihatan"]}
+{"frasa": "穿过 了", "padanan": ["menyeberang jalan"]}
+{"frasa": "穿过 了 马路", "padanan": ["menyeberang jalan"]}
 {"frasa": "笑 了", "padanan": ["tertawa"]}
 {"frasa": "笑 什", "padanan": ["menertawakan apa"]}
 {"frasa": "笑 什 么", "padanan": ["menertawakan apa"]}
+{"frasa": "等 。", "padanan": ["tunggu sebentar"]}
+{"frasa": "等 一下", "padanan": ["tunggu sebentar"]}
+{"frasa": "等 一下 。", "padanan": ["tunggu sebentar"]}
 {"frasa": "紐約 的", "padanan": ["cuaca"]}
 {"frasa": "紐約 的 天氣", "padanan": ["cuaca di new"]}
 {"frasa": "總 是", "padanan": ["selalu"]}
+{"frasa": "總覺 得", "padanan": ["merasa"]}
+{"frasa": "總覺 得 這樣", "padanan": ["merasa"]}
 {"frasa": "羊 肉", "padanan": ["kebab yang", "kebab yang anda"]}
 {"frasa": "羊 肉 ？", "padanan": ["kebab yang", "kebab yang anda"]}
 {"frasa": "耶稣 是", "padanan": ["yesus dilahirkan", "yesus dilahirkan maria"]}
 {"frasa": "聽 說", "padanan": ["dengar"]}
 {"frasa": "肉 ？", "padanan": ["kebab yang", "kebab yang anda"]}
+{"frasa": "腰 ，", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
+{"frasa": "腰 ， 骨", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
 {"frasa": "自 己", "padanan": ["sendiri"]}
+{"frasa": "自 己 做", "padanan": ["sendiri"]}
 {"frasa": "舒 服", "padanan": ["enak"]}
 {"frasa": "英語 嗎", "padanan": ["bahasa inggris"]}
 {"frasa": "苹 果", "padanan": ["apel"]}
@@ -477,32 +654,48 @@
 {"frasa": "裙子 給我 。", "padanan": ["rok baru"]}
 {"frasa": "要 去", "padanan": ["ingin pergi"]}
 {"frasa": "見 到 你", "padanan": ["bertemu denganmu"]}
+{"frasa": "见 !", "padanan": ["jumpa"]}
+{"frasa": "說 法文", "padanan": ["bahasa prancis"]}
 {"frasa": "誰 的", "padanan": ["siapa ini"]}
 {"frasa": "請 你", "padanan": ["bisa"]}
 {"frasa": "請 你 把", "padanan": ["bisa"]}
+{"frasa": "請給 我", "padanan": ["tolong"]}
+{"frasa": "讓 我", "padanan": ["membuatku"]}
 {"frasa": "讓 我們", "padanan": ["kita"]}
 {"frasa": "讓 我們 開始", "padanan": ["kita mulai"]}
 {"frasa": "讓 我們 開始 吧", "padanan": ["kita mulai"]}
 {"frasa": "让 我", "padanan": ["saya"]}
 {"frasa": "让 我们", "padanan": ["kita"]}
 {"frasa": "该 去", "padanan": ["harus"]}
+{"frasa": "该 去 睡觉", "padanan": ["harus tidur"]}
+{"frasa": "该 去 睡觉 了", "padanan": ["harus tidur"]}
+{"frasa": "请 你", "padanan": ["tolong"]}
 {"frasa": "请 把", "padanan": ["tolong"]}
 {"frasa": "请 稍", "padanan": ["mohon tunggu", "mohon tunggu sebentar"]}
 {"frasa": "请 稍 等", "padanan": ["mohon tunggu", "mohon tunggu sebentar"]}
+{"frasa": "请 给", "padanan": ["tolong"]}
+{"frasa": "请问 ,", "padanan": ["maaf"]}
 {"frasa": "谁 ?", "padanan": ["siapa"]}
 {"frasa": "谁 的", "padanan": ["siapa ini"]}
 {"frasa": "谁 的 ?", "padanan": ["siapa"]}
+{"frasa": "谢谢 。", "padanan": ["terima kasih"]}
 {"frasa": "谢谢 你", "padanan": ["terima"]}
+{"frasa": "谢谢 你 。", "padanan": ["terima kasih"]}
 {"frasa": "谢谢您 的", "padanan": ["terima"]}
 {"frasa": "買 了", "padanan": ["membeli"]}
 {"frasa": "赢 了", "padanan": ["menang"]}
 {"frasa": "走 了", "padanan": ["pergi"]}
+{"frasa": "起來 是不是", "padanan": ["gaun ini", "gaun ini kelihatan"]}
 {"frasa": "足球 。", "padanan": ["sepak bola"]}
+{"frasa": "跟 我 说话", "padanan": ["bicara padaku"]}
+{"frasa": "踢足球 。", "padanan": ["sepak bola"]}
 {"frasa": "过去 。", "padanan": ["masa lalu"]}
 {"frasa": "迎 !", "padanan": ["datang"]}
 {"frasa": "迎 來", "padanan": ["datang"]}
 {"frasa": "迎 來 到", "padanan": ["datang"]}
 {"frasa": "迎 来到", "padanan": ["datang di"]}
+{"frasa": "近照 吗", "padanan": ["terbaru"]}
+{"frasa": "近照 吗 ?", "padanan": ["terbaru"]}
 {"frasa": "还 没", "padanan": ["belum"]}
 {"frasa": "这 是", "padanan": ["ini"]}
 {"frasa": "这 是 我", "padanan": ["ini"]}
@@ -510,17 +703,37 @@
 {"frasa": "这 本书", "padanan": ["buku ini"]}
 {"frasa": "这是 什", "padanan": ["apa"]}
 {"frasa": "这条 鱼", "padanan": ["ikan ini"]}
+{"frasa": "远 不会", "padanan": ["akan"]}
 {"frasa": "這 不是", "padanan": ["ini bukan"]}
+{"frasa": "這個 世界", "padanan": ["pendidikan di", "pendidikan di dunia"]}
+{"frasa": "這個 世界 的", "padanan": ["pendidikan di", "pendidikan di dunia"]}
+{"frasa": "這張 書桌", "padanan": ["ini"]}
+{"frasa": "這房間 是", "padanan": ["ruangan ini"]}
+{"frasa": "這房間 是 禁止", "padanan": ["ruangan ini"]}
 {"frasa": "這把 椅子", "padanan": ["kursi ini"]}
 {"frasa": "這是 你", "padanan": ["apakah ini"]}
 {"frasa": "這是 我", "padanan": ["ini"]}
 {"frasa": "這是 我 的", "padanan": ["ini"]}
 {"frasa": "這本書 。", "padanan": ["buku ini"]}
+{"frasa": "這本書 是", "padanan": ["buku"]}
+{"frasa": "道歉 。", "padanan": ["minta maaf"]}
 {"frasa": "那 不是", "padanan": ["itu bukan"]}
 {"frasa": "那 是", "padanan": ["itu"]}
+{"frasa": "那 是 什", "padanan": ["itu apa"]}
 {"frasa": "那 是 我", "padanan": ["itu"]}
+{"frasa": "都 在", "padanan": ["semua orang"]}
 {"frasa": "都 学习", "padanan": ["setiap hari"]}
 {"frasa": "開始 吧", "padanan": ["mulai"]}
+{"frasa": "非常 喜", "padanan": ["sangat suka"]}
+{"frasa": "頭就會 發出", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
+{"frasa": "類型 的", "padanan": ["olah raga", "olah raga macam"]}
+{"frasa": "類型 的 運動", "padanan": ["olah raga", "olah raga macam"]}
+{"frasa": "马路 。", "padanan": ["menyeberang jalan"]}
+{"frasa": "骨 頭就會", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
+{"frasa": "骨 頭就會 發出", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"]}
 {"frasa": "鱼 是", "padanan": ["ikan ini"]}
 {"frasa": "鱼 是 什", "padanan": ["ikan ini"]}
 {"frasa": "麼 事", "padanan": ["yang"]}
+{"frasa": "麼 事 。", "padanan": ["terjadi di", "terjadi di masa"]}
+{"frasa": "默 感", "padanan": ["selera humor", "selera humor yang"]}
+{"frasa": "默 感 。", "padanan": ["selera humor", "selera humor yang"]}

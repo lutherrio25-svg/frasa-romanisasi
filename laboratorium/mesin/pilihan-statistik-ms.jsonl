@@ -3,7 +3,7 @@
 {"kata": "adalah", "pilihan": ["adalah"]}
 {"kata": "adiknya", "pilihan": ["adiknya"]}
 {"kata": "ah", "pilihan": ["apa"]}
-{"kata": "air", "pilihan": ["air", "mandi"]}
+{"kata": "air", "pilihan": ["air"]}
 {"kata": "akan", "pilihan": ["akan"]}
 {"kata": "akhabar", "pilihan": ["koran"]}
 {"kata": "aktif", "pilihan": ["aktif"]}
@@ -44,34 +44,42 @@
 {"kata": "azl", "pilihan": ["lari"]}
 {"kata": "baca", "pilihan": ["membaca"]}
 {"kata": "bagaikan", "pilihan": ["bagaikan"]}
+{"kata": "bagaimana", "pilihan": ["bagaimana"]}
+{"kata": "bagus", "pilihan": ["bagus"]}
 {"kata": "bahasa", "pilihan": ["bahasa"]}
 {"kata": "baik", "pilihan": ["baik"]}
 {"kata": "baju", "pilihan": ["baju"]}
 {"kata": "bak", "pilihan": ["seperti"]}
 {"kata": "bakar", "pilihan": ["bakar"]}
 {"kata": "baki", "pilihan": ["sisa"]}
+{"kata": "bakteria", "pilihan": ["bakteri"]}
 {"kata": "balik", "pilihan": ["pulang", "saya"]}
 {"kata": "bancuhkan", "pilihan": ["menyeduh"]}
 {"kata": "bandar", "pilihan": ["kota"]}
 {"kata": "bangga", "pilihan": ["bangga"]}
 {"kata": "bangun", "pilihan": ["kesiangan"]}
-{"kata": "bank", "pilihan": ["di"]}
+{"kata": "bank", "pilihan": ["bank", "buka"]}
 {"kata": "bantal", "pilihan": ["bantal"]}
 {"kata": "bantuan", "pilihan": ["bantuan"]}
 {"kata": "banyak", "pilihan": ["banyak"]}
 {"kata": "barang", "pilihan": ["barang"]}
 {"kata": "baru", "pilihan": ["baru"]}
 {"kata": "basah", "pilihan": ["hati", "basah"]}
-{"kata": "basikal", "pilihan": ["sepeda", "saya"]}
+{"kata": "basikal", "pilihan": ["sepeda"]}
 {"kata": "basuh", "pilihan": ["cuci"]}
 {"kata": "bau", "pilihan": ["dari", "cium"]}
 {"kata": "bawah", "pilihan": ["bawah"]}
+{"kata": "bawalah", "pilihan": ["bawakan"]}
 {"kata": "bayangkan", "pilihan": ["membayangkan"]}
+{"kata": "bebas", "pilihan": ["dan"]}
 {"kata": "bekerja", "pilihan": ["bekerja"]}
 {"kata": "bekerjasama", "pilihan": ["kooperatif"]}
 {"kata": "belajar", "pilihan": ["belajar"]}
+{"kata": "belajarlah", "pilihan": ["belajar"]}
+{"kata": "belakangnya", "pilihan": ["punggungnya"]}
 {"kata": "beliau", "pilihan": ["dia"]}
 {"kata": "belikan", "pilihan": ["membelikan"]}
+{"kata": "belok", "pilihan": ["belok"]}
 {"kata": "belum", "pilihan": ["belum"]}
 {"kata": "belut", "pilihan": ["belut"]}
 {"kata": "benih", "pilihan": ["burung"]}
@@ -96,7 +104,9 @@
 {"kata": "berfungsi", "pilihan": ["berfungsi"]}
 {"kata": "bergaduh", "pilihan": ["berkelahi"]}
 {"kata": "bergerak", "pilihan": ["bergerak"]}
+{"kata": "berhampiran", "pilihan": ["dekat", "perbatasan"]}
 {"kata": "berharga", "pilihan": ["burung"]}
+{"kata": "berhati", "pilihan": ["hati"]}
 {"kata": "berhenti", "pilihan": ["berhenti"]}
 {"kata": "berikan", "pilihan": ["berikan"]}
 {"kata": "berikut", "pilihan": ["berikut"]}
@@ -104,7 +114,7 @@
 {"kata": "berjalan", "pilihan": ["berjalan"]}
 {"kata": "berjaya", "pilihan": ["berhasil"]}
 {"kata": "berjuang", "pilihan": ["bertarung"]}
-{"kata": "berjumpa", "pilihan": ["akan", "bertemu"]}
+{"kata": "berjumpa", "pilihan": ["bertemu"]}
 {"kata": "berkahwin", "pilihan": ["menikah"]}
 {"kata": "berkaitan", "pilihan": ["berhubungan"]}
 {"kata": "berkata", "pilihan": ["dia"]}
@@ -124,7 +134,7 @@
 {"kata": "berpacaran", "pilihan": ["kencan"]}
 {"kata": "berpakaian", "pilihan": ["berpakaian", "pakai"]}
 {"kata": "berpindah", "pilihan": ["pindah"]}
-{"kata": "berpisah", "pilihan": ["lama"]}
+{"kata": "berpisah", "pilihan": ["lama", "berpisah"]}
 {"kata": "bersahur", "pilihan": ["sahur"]}
 {"kata": "bersalah", "pilihan": ["bersalah"]}
 {"kata": "bersama", "pilihan": ["bersama"]}
@@ -139,6 +149,7 @@
 {"kata": "bertahun", "pilihan": ["bertahun"]}
 {"kata": "bertanya", "pilihan": ["bertanya", "saya"]}
 {"kata": "bertanyakannya", "pilihan": ["padanya"]}
+{"kata": "bertindak", "pilihan": ["dan"]}
 {"kata": "bertiup", "pilihan": ["bertiup"]}
 {"kata": "bertolak", "pilihan": ["berangkat"]}
 {"kata": "berubah", "pilihan": ["berubah"]}
@@ -147,7 +158,7 @@
 {"kata": "berwarna", "pilihan": ["berwarna"]}
 {"kata": "besi", "pilihan": ["besi"]}
 {"kata": "besok", "pilihan": ["besok", "akan"]}
-{"kata": "betapa", "pilihan": ["betapa"]}
+{"kata": "betapa", "pilihan": ["betapa", "sangat"]}
 {"kata": "betina", "pilihan": ["betina"]}
 {"kata": "betul", "pilihan": ["benar"]}
 {"kata": "biar", "pilihan": ["biarkan"]}
@@ -155,7 +166,7 @@
 {"kata": "biasanya", "pilihan": ["biasanya", "sering"]}
 {"kata": "bijih", "pilihan": ["bijih"]}
 {"kata": "bila", "pilihan": ["kapan"]}
-{"kata": "bilakah", "pilihan": ["kapan", "akan"]}
+{"kata": "bilakah", "pilihan": ["kapan"]}
 {"kata": "bilik", "pilihan": ["kamar"]}
 {"kata": "biru", "pilihan": ["biru"]}
 {"kata": "bisu", "pilihan": ["bisu"]}
@@ -168,9 +179,9 @@
 {"kata": "brown", "pilihan": ["brown"]}
 {"kata": "brunei", "pilihan": ["brunei"]}
 {"kata": "buah", "pilihan": ["buah"]}
-{"kata": "buat", "pilihan": ["melakukan"]}
 {"kata": "buatlah", "pilihan": ["lakukan"]}
 {"kata": "budak", "pilihan": ["anak"]}
+{"kata": "buka", "pilihan": ["pada"]}
 {"kata": "bukan", "pilihan": ["bukan"]}
 {"kata": "bukankah", "pilihan": ["burung"]}
 {"kata": "buku", "pilihan": ["buku"]}
@@ -180,16 +191,15 @@
 {"kata": "cakap", "pilihan": ["bicara"]}
 {"kata": "cakapkan", "pilihan": ["kamu"]}
 {"kata": "cantik", "pilihan": ["cantik", "indah"]}
-{"kata": "cari", "pilihan": ["apa", "di"]}
+{"kata": "cari", "pilihan": ["di"]}
 {"kata": "catur", "pilihan": ["catur"]}
-{"kata": "cd", "pilihan": ["memiliki"]}
+{"kata": "cd", "pilihan": ["cd", "memiliki"]}
 {"kata": "cepat", "pilihan": ["cepat"]}
 {"kata": "cepatlah", "pilihan": ["cepatlah"]}
 {"kata": "cicak", "pilihan": ["cicak"]}
 {"kata": "cina", "pilihan": ["imlek"]}
 {"kata": "contohnya", "pilihan": ["contohnya"]}
 {"kata": "cuaca", "pilihan": ["cuaca"]}
-{"kata": "cuba", "pilihan": ["cobalah", "mencoba"]}
 {"kata": "cubalah", "pilihan": ["cobalah", "coba"]}
 {"kata": "cukup", "pilihan": ["sudah", "cukup"]}
 {"kata": "cuti", "pilihan": ["libur"]}
@@ -208,6 +218,7 @@
 {"kata": "datuk", "pilihan": ["kakek"]}
 {"kata": "dengan", "pilihan": ["dengan"]}
 {"kata": "dengannya", "pilihan": ["dengannya"]}
+{"kata": "dengar", "pilihan": ["aku"]}
 {"kata": "di", "pilihan": ["di"]}
 {"kata": "dia", "pilihan": ["dia"]}
 {"kata": "diamlah", "pilihan": ["diamlah"]}
@@ -226,7 +237,6 @@
 {"kata": "dikendali", "pilihan": ["diterbangkan"]}
 {"kata": "dikumpulkan", "pilihan": ["dikumpulkan"]}
 {"kata": "dikunci", "pilihan": ["terkunci"]}
-{"kata": "dilahirkan", "pilihan": ["dilahirkan"]}
 {"kata": "dilanda", "pilihan": ["dihantam"]}
 {"kata": "dilanggar", "pilihan": ["ditabrak"]}
 {"kata": "dilukis", "pilihan": ["dilukis"]}
@@ -241,7 +251,7 @@
 {"kata": "dipecat", "pilihan": ["dipecat"]}
 {"kata": "dipelajari", "pilihan": ["dipelajari", "bahasa"]}
 {"kata": "dipenuhi", "pilihan": ["penuh"]}
-{"kata": "diperbuat", "pilihan": ["dibuat", "dari"]}
+{"kata": "diperbuat", "pilihan": ["terbuat", "dari"]}
 {"kata": "dirindui", "pilihan": ["dirindukan"]}
 {"kata": "disebabkan", "pilihan": ["karena"]}
 {"kata": "disebalik", "pilihan": ["dibalik"]}
@@ -265,14 +275,16 @@
 {"kata": "epal", "pilihan": ["apel", "makan"]}
 {"kata": "eropah", "pilihan": ["eropa"]}
 {"kata": "erti", "pilihan": ["banyak"]}
+{"kata": "ertinya", "pilihan": ["artinya"]}
 {"kata": "esok", "pilihan": ["besok"]}
 {"kata": "esperantujo", "pilihan": ["esperantujo"]}
 {"kata": "euro", "pilihan": ["euro"]}
 {"kata": "faham", "pilihan": ["mengerti"]}
 {"kata": "fakta", "pilihan": ["fakta"]}
+{"kata": "falsafah", "pilihan": ["filosofi"]}
 {"kata": "fasih", "pilihan": ["bisa"]}
 {"kata": "fedora", "pilihan": ["topi"]}
-{"kata": "fikir", "pilihan": ["kira"]}
+{"kata": "fikir", "pilihan": ["kira", "berpikir"]}
 {"kata": "fikirkan", "pilihan": ["pikirkan"]}
 {"kata": "finland", "pilihan": ["finlandia"]}
 {"kata": "fooṭṭ", "pilihan": ["salah"]}
@@ -287,7 +299,7 @@
 {"kata": "ganjil", "pilihan": ["ganjil"]}
 {"kata": "garam", "pilihan": ["garam"]}
 {"kata": "gemar", "pilihan": ["suka"]}
-{"kata": "gembira", "pilihan": ["bahagia"]}
+{"kata": "gembira", "pilihan": ["saya", "senang", "bahagia", "sekali"]}
 {"kata": "gemetar", "pilihan": ["menggeletuk"]}
 {"kata": "gemuk", "pilihan": ["gemuk"]}
 {"kata": "gerai", "pilihan": ["bakpau"]}
@@ -298,8 +310,9 @@
 {"kata": "gunakan", "pilihan": ["menggunakan"]}
 {"kata": "gunakanlah", "pilihan": ["gunakanlah"]}
 {"kata": "gunanya", "pilihan": ["gunanya"]}
-{"kata": "gunung", "pilihan": ["itu"]}
+{"kata": "gunung", "pilihan": ["itu", "gunung"]}
 {"kata": "gǝmmǝw", "pilihan": ["wow"]}
+{"kata": "habis", "pilihan": ["habis"]}
 {"kata": "hadapan", "pilihan": ["depan"]}
 {"kata": "hadiah", "pilihan": ["hadiah"]}
 {"kata": "hadir", "pilihan": ["tidak"]}
@@ -307,6 +320,7 @@
 {"kata": "hampir", "pilihan": ["hampir"]}
 {"kata": "hanako", "pilihan": ["hanako"]}
 {"kata": "hangat", "pilihan": ["hangat"]}
+{"kata": "hanya", "pilihan": ["hanya"]}
 {"kata": "harap", "pilihan": ["harap"]}
 {"kata": "harga", "pilihan": ["harga"]}
 {"kata": "harganya", "pilihan": ["harganya"]}
@@ -319,6 +333,7 @@
 {"kata": "hayat", "pilihan": ["hidup"]}
 {"kata": "hello", "pilihan": ["halo"]}
 {"kata": "hendak", "pilihan": ["ingin"]}
+{"kata": "hendaklah", "pilihan": ["dan"]}
 {"kata": "hentikan", "pilihan": ["hentikan"]}
 {"kata": "hidu", "pilihan": ["cium"]}
 {"kata": "hidupnya", "pilihan": ["nyawanya"]}
@@ -330,8 +345,9 @@
 {"kata": "hokkaido", "pilihan": ["ke"]}
 {"kata": "hotel", "pilihan": ["hotel"]}
 {"kata": "hoverkraf", "pilihan": ["hovercraft"]}
-{"kata": "hujan", "pilihan": ["hujan"]}
+{"kata": "hujan", "pilihan": ["hujan", "sedang"]}
 {"kata": "hujung", "pilihan": ["akhir"]}
+{"kata": "hutang", "pilihan": ["terlilit", "hutang"]}
 {"kata": "hêyyǝy", "pilihan": ["wow"]}
 {"kata": "ialah", "pilihan": ["adalah"]}
 {"kata": "ihossǝy", "pilihan": ["wow"]}
@@ -354,6 +370,7 @@
 {"kata": "itu", "pilihan": ["itu"]}
 {"kata": "jaani", "pilihan": ["jaani"]}
 {"kata": "jacha", "pilihan": ["halo"]}
+{"kata": "jack", "pilihan": ["jack"]}
 {"kata": "jaga", "pilihan": ["hati", "tetap"]}
 {"kata": "jalan", "pilihan": ["jalan"]}
 {"kata": "jam", "pilihan": ["jam"]}
@@ -387,9 +404,10 @@
 {"kata": "kali", "pilihan": ["kali"]}
 {"kata": "kami", "pilihan": ["kami"]}
 {"kata": "kampung", "pilihan": ["kampung", "desa"]}
+{"kata": "kamus", "pilihan": ["kamus"]}
 {"kata": "kanada", "pilihan": ["kanada"]}
 {"kata": "kanak", "pilihan": ["anak"]}
-{"kata": "kanan", "pilihan": ["kanan"]}
+{"kata": "kanan", "pilihan": ["kanan", "kiri"]}
 {"kata": "kantonis", "pilihan": ["berbicara", "bahasa"]}
 {"kata": "kapal", "pilihan": ["pesawat"]}
 {"kata": "karim", "pilihan": ["dulu"]}
@@ -397,8 +415,6 @@
 {"kata": "kasih", "pilihan": ["kasih", "sudah"]}
 {"kata": "kastam", "pilihan": ["di", "bea", "cukai"]}
 {"kata": "kasut", "pilihan": ["sepatu"]}
-{"kata": "katakan", "pilihan": ["katakan", "itu", "aku"]}
-{"kata": "kau", "pilihan": ["kau"]}
 {"kata": "kawalan", "pilihan": ["pergerakan"]}
 {"kata": "kawan", "pilihan": ["teman"]}
 {"kata": "kawasan", "pilihan": ["kah"]}
@@ -414,6 +430,7 @@
 {"kata": "kejadah", "pilihan": ["apaan"]}
 {"kata": "keju", "pilihan": ["keju"]}
 {"kata": "kek", "pilihan": ["kue"]}
+{"kata": "kekurangan", "pilihan": ["kekurangan"]}
 {"kata": "kelabu", "pilihan": ["topi"]}
 {"kata": "kelapan", "pilihan": ["kedelapan"]}
 {"kata": "kelas", "pilihan": ["kelas"]}
@@ -421,14 +438,16 @@
 {"kata": "kelmarin", "pilihan": ["kemarin"]}
 {"kata": "keluar", "pilihan": ["keluar"]}
 {"kata": "keluarga", "pilihan": ["keluarga"]}
-{"kata": "keluarganya", "pilihan": ["keluarganya"]}
+{"kata": "keluarganya", "pilihan": ["keluarganya", "dia", "dan"]}
 {"kata": "kembali", "pilihan": ["kembali"]}
 {"kata": "kemelesetan", "pilihan": ["resesi"]}
 {"kata": "kemiskinan", "pilihan": ["kau"]}
+{"kata": "kemuliaan", "pilihan": ["dan"]}
 {"kata": "kemunculan", "pilihan": ["munculnya"]}
 {"kata": "ken", "pilihan": ["ken"]}
 {"kata": "kena", "pilihan": ["harus"]}
 {"kata": "kenapa", "pilihan": ["kenapa"]}
+{"kata": "kepala", "pilihan": ["sakit"]}
 {"kata": "keperluan", "pilihan": ["persyaratan", "kebutuhan"]}
 {"kata": "kerana", "pilihan": ["karena"]}
 {"kata": "keras", "pilihan": ["keras"]}
@@ -445,10 +464,12 @@
 {"kata": "khabar", "pilihan": ["kabar", "bagaimana"]}
 {"kata": "khayalan", "pilihan": ["tidak"]}
 {"kata": "kimura", "pilihan": ["kimura"]}
+{"kata": "kiri", "pilihan": ["kiri"]}
 {"kata": "kita", "pilihan": ["kita"]}
 {"kata": "koko", "pilihan": ["coklat"]}
 {"kata": "komputer", "pilihan": ["komputer"]}
 {"kata": "kopi", "pilihan": ["kopi"]}
+{"kata": "korea", "pilihan": ["korea"]}
 {"kata": "kotak", "pilihan": ["kotak"]}
 {"kata": "kuasa", "pilihan": ["kemampuan"]}
 {"kata": "kuching", "pilihan": ["kucing"]}
@@ -516,16 +537,18 @@
 {"kata": "mainan", "pilihan": ["mainan"]}
 {"kata": "makan", "pilihan": ["makan"]}
 {"kata": "makcik", "pilihan": ["ibu"]}
+{"kata": "maknanya", "pilihan": ["artinya"]}
 {"kata": "maksud", "pilihan": ["ini"]}
 {"kata": "malam", "pilihan": ["malam"]}
 {"kata": "malas", "pilihan": ["malas"]}
 {"kata": "malaysia", "pilihan": ["malaysia"]}
+{"kata": "malunya", "pilihan": ["memalukan"]}
 {"kata": "mampu", "pilihan": ["bisa"]}
 {"kata": "mana", "pilihan": ["mana"]}
 {"kata": "manakah", "pilihan": ["mana"]}
 {"kata": "manga", "pilihan": ["manga"]}
-{"kata": "manusia", "pilihan": ["manusia"]}
 {"kata": "manǝnka", "pilihan": ["halo"]}
+{"kata": "mari", "pilihan": ["mari"]}
 {"kata": "mariam", "pilihan": ["mariam"]}
 {"kata": "marut", "pilihan": ["maki"]}
 {"kata": "mary", "pilihan": ["mary"]}
@@ -542,11 +565,11 @@
 {"kata": "meja", "pilihan": ["meja"]}
 {"kata": "melakukannya", "pilihan": ["melakukannya"]}
 {"kata": "melalui", "pilihan": ["melalui"]}
+{"kata": "melangkau", "pilihan": ["melewatkan"]}
 {"kata": "melawat", "pilihan": ["mengunjungi"]}
 {"kata": "melayu", "pilihan": ["melayu", "bahasa"]}
 {"kata": "melemaskannya", "pilihan": ["mencekiknya"]}
 {"kata": "melepaskan", "pilihan": ["melepaskan"]}
-{"kata": "meletakkan", "pilihan": ["mengolesi"]}
 {"kata": "melindungi", "pilihan": ["untuk"]}
 {"kata": "melompat", "pilihan": ["melompat"]}
 {"kata": "meluangkan", "pilihan": ["bisa"]}
@@ -612,6 +635,7 @@
 {"kata": "mengemas", "pilihan": ["merapikan"]}
 {"kata": "mengerjakan", "pilihan": ["mengerjakan"]}
 {"kata": "mengetahui", "pilihan": ["mengenal"]}
+{"kata": "menggaruk", "pilihan": ["menggaruk"]}
 {"kata": "menggunakan", "pilihan": ["menggunakan"]}
 {"kata": "menghadiri", "pilihan": ["menghadirinya"]}
 {"kata": "mengharapkan", "pilihan": ["harapkan"]}
@@ -622,10 +646,11 @@
 {"kata": "meninggal", "pilihan": ["dia"]}
 {"kata": "meninggalkan", "pilihan": ["meninggalkan"]}
 {"kata": "meningkat", "pilihan": ["meningkat"]}
-{"kata": "menipu", "pilihan": ["saya"]}
+{"kata": "menipu", "pilihan": ["berbohong", "saya"]}
 {"kata": "menjadikan", "pilihan": ["menyukai"]}
 {"kata": "menjatuhkan", "pilihan": ["menjatuhkan"]}
 {"kata": "menjerit", "pilihan": ["menjerit"]}
+{"kata": "menjual", "pilihan": ["menjual"]}
 {"kata": "menjumputnya", "pilihan": ["mengundangnya"]}
 {"kata": "menolak", "pilihan": ["menolak"]}
 {"kata": "menonton", "pilihan": ["menonton"]}
@@ -664,7 +689,10 @@
 {"kata": "mewakili", "pilihan": ["mewakili"]}
 {"kata": "milenium", "pilihan": ["milenium"]}
 {"kata": "milik", "pilihan": ["ini"]}
+{"kata": "mimpi", "pilihan": ["mimpi"]}
+{"kata": "mineral", "pilihan": ["mineral"]}
 {"kata": "minggu", "pilihan": ["minggu"]}
+{"kata": "minta", "pilihan": ["saya"]}
 {"kata": "minum", "pilihan": ["minum"]}
 {"kata": "minyak", "pilihan": ["minyak"]}
 {"kata": "mohon", "pilihan": ["meminta"]}
@@ -686,7 +714,8 @@
 {"kata": "nafasnya", "pilihan": ["nafasnya"]}
 {"kata": "naik", "pilihan": ["akan"]}
 {"kata": "najwa", "pilihan": ["najwa"]}
-{"kata": "nama", "pilihan": ["nama", "kamu"]}
+{"kata": "nak", "pilihan": ["ingin"]}
+{"kata": "nama", "pilihan": ["nama"]}
 {"kata": "namakan", "pilihan": ["sebutkan"]}
 {"kata": "namanya", "pilihan": ["namanya"]}
 {"kata": "nanas", "pilihan": ["nanas"]}
@@ -728,9 +757,11 @@
 {"kata": "pasukanmu", "pilihan": ["timmu"]}
 {"kata": "patut", "pilihan": ["harus", "layak", "tidak"]}
 {"kata": "pau", "pilihan": ["bakpau"]}
+{"kata": "payung", "pilihan": ["milik"]}
 {"kata": "payungkah", "pilihan": ["kamu"]}
 {"kata": "pecah", "pilihan": ["recehan"]}
 {"kata": "pegang", "pilihan": ["eratkan"]}
+{"kata": "pejabat", "pilihan": ["kantor"]}
 {"kata": "pekak", "pilihan": ["tuli"]}
 {"kata": "pekerja", "pilihan": ["majikan", "mantan"]}
 {"kata": "pelukis", "pilihan": ["cat"]}
@@ -745,11 +776,11 @@
 {"kata": "pengeksport", "pilihan": ["pengekspor"]}
 {"kata": "pengemis", "pilihan": ["pengemis"]}
 {"kata": "pengurusan", "pilihan": ["mengelola"]}
+{"kata": "penisilin", "pilihan": ["penisilin"]}
 {"kata": "penting", "pilihan": ["penting"]}
 {"kata": "penuh", "pilihan": ["penuh"]}
 {"kata": "pepatah", "pilihan": ["pepatah"]}
 {"kata": "perancis", "pilihan": ["prancis"]}
-{"kata": "perasaan", "pilihan": ["perasaan"]}
 {"kata": "perasan", "pilihan": ["tidak"]}
 {"kata": "peraturan", "pilihan": ["aturan"]}
 {"kata": "perbezaan", "pilihan": ["perbedaan"]}
@@ -771,10 +802,11 @@
 {"kata": "pernahkah", "pilihan": ["pernahkah"]}
 {"kata": "perniagaan", "pilihan": ["bisnis"]}
 {"kata": "persamaan", "pilihan": ["kesamaan"]}
+{"kata": "persaudaraan", "pilihan": ["dan"]}
 {"kata": "persidangan", "pilihan": ["bukan", "konferensi", "anda"]}
 {"kata": "pertanian", "pilihan": ["pertaniannya"]}
 {"kata": "pertolongan", "pilihan": ["bantuan"]}
-{"kata": "perut", "pilihan": ["aku"]}
+{"kata": "perut", "pilihan": ["kamu", "aku"]}
 {"kata": "pesawat", "pilihan": ["pesawat"]}
 {"kata": "petang", "pilihan": ["besok"]}
 {"kata": "piano", "pilihan": ["piano"]}
@@ -803,6 +835,7 @@
 {"kata": "puluh", "pilihan": ["puluh"]}
 {"kata": "puncak", "pilihan": ["gunung"]}
 {"kata": "pungutkan", "pilihan": ["pungutlah"]}
+{"kata": "punya", "pilihan": ["ini", "payung", "punya"]}
 {"kata": "pusing", "pilihan": ["belok"]}
 {"kata": "quran", "pilihan": ["quran"]}
 {"kata": "radio", "pilihan": ["radio"]}
@@ -810,17 +843,19 @@
 {"kata": "rasakah", "pilihan": ["menurutmu"]}
 {"kata": "rawak", "pilihan": ["acak"]}
 {"kata": "restoran", "pilihan": ["saya"]}
+{"kata": "rindukan", "pilihan": ["kangen"]}
 {"kata": "rm160", "pilihan": ["rm"]}
 {"kata": "rome", "pilihan": ["roma"]}
 {"kata": "romeo", "pilihan": ["cinta"]}
 {"kata": "rosdiana", "pilihan": ["di"]}
 {"kata": "roti", "pilihan": ["roti"]}
 {"kata": "rumah", "pilihan": ["rumah"]}
+{"kata": "rumahnya", "pilihan": ["rumahnya"]}
 {"kata": "sakit", "pilihan": ["sakit"]}
 {"kata": "sala", "pilihan": ["salah"]}
 {"kata": "salah", "pilihan": ["salah"]}
-{"kata": "salam", "pilihan": ["halo"]}
-{"kata": "sama", "pilihan": ["sama"]}
+{"kata": "salam", "pilihan": ["halo", "selamat"]}
+{"kata": "samarata", "pilihan": ["dan"]}
 {"kata": "sambil", "pilihan": ["sambil"]}
 {"kata": "sami", "pilihan": ["sami", "kadang"]}
 {"kata": "sampah", "pilihan": ["sampah"]}
@@ -832,7 +867,9 @@
 {"kata": "sarung", "pilihan": ["sarung"]}
 {"kata": "saya", "pilihan": ["saya"]}
 {"kata": "sayakah", "pilihan": ["melupakanku"]}
+{"kata": "sayalah", "pilihan": ["ada"]}
 {"kata": "sebagai", "pilihan": ["dengan"]}
+{"kata": "sebaldi", "pilihan": ["seember"]}
 {"kata": "sebanyak", "pilihan": ["sebanyak"]}
 {"kata": "sebarang", "pilihan": ["tidak"]}
 {"kata": "sebelum", "pilihan": ["sebelum"]}
@@ -846,8 +883,10 @@
 {"kata": "sedemikian", "pilihan": ["itu"]}
 {"kata": "sedih", "pilihan": ["sedih"]}
 {"kata": "sedunia", "pilihan": ["sedunia"]}
+{"kata": "segi", "pilihan": ["dan"]}
 {"kata": "seharusnya", "pilihan": ["harus"]}
 {"kata": "sehelai", "pilihan": ["selembar"]}
+{"kata": "sejahtera", "pilihan": ["pagi"]}
 {"kata": "sejuk", "pilihan": ["dingin"]}
 {"kata": "sekadar", "pilihan": ["sekedar"]}
 {"kata": "sekali", "pilihan": ["sekali"]}
@@ -863,8 +902,11 @@
 {"kata": "selatan", "pilihan": ["selatan"]}
 {"kata": "selepas", "pilihan": ["setelah"]}
 {"kata": "semacam", "pilihan": ["bagai"]}
+{"kata": "semak", "pilihan": ["bonnya"]}
 {"kata": "semakin", "pilihan": ["semakin"]}
 {"kata": "semalam", "pilihan": ["kemarin"]}
+{"kata": "semangat", "pilihan": ["dan"]}
+{"kata": "sembilan", "pilihan": ["sembilan"]}
 {"kata": "sembunyikan", "pilihan": ["sembunyikan"]}
 {"kata": "seminggu", "pilihan": ["seminggu"]}
 {"kata": "seminit", "pilihan": ["waktumu"]}
@@ -877,6 +919,7 @@
 {"kata": "sentiasa", "pilihan": ["selalu"]}
 {"kata": "senyum", "pilihan": ["tersenyum"]}
 {"kata": "seolah", "pilihan": ["seolah"]}
+{"kata": "seorang", "pilihan": ["seorang"]}
 {"kata": "sepak", "pilihan": ["bola"]}
 {"kata": "sepanyol", "pilihan": ["spanyol"]}
 {"kata": "sepatah", "pilihan": ["apa"]}
@@ -890,19 +933,24 @@
 {"kata": "seseorang", "pilihan": ["seseorang"]}
 {"kata": "sesiapa", "pilihan": ["seorang"]}
 {"kata": "sesiapapun", "pilihan": ["tak"]}
+{"kata": "sesuatu", "pilihan": ["sesuatu"]}
+{"kata": "setem", "pilihan": ["prangko"]}
 {"kata": "setiap", "pilihan": ["setiap"]}
 {"kata": "setuju", "pilihan": ["setuju"]}
 {"kata": "siap", "pilihan": ["selesai"]}
 {"kata": "siapa", "pilihan": ["siapa"]}
 {"kata": "siaran", "pilihan": ["radio"]}
+{"kata": "sibuk", "pilihan": ["sibuk"]}
+{"kata": "sibukkah", "pilihan": ["sibuk"]}
 {"kata": "sikit", "pilihan": ["makanan", "hanya"]}
-{"kata": "sila", "pilihan": ["silakan"]}
+{"kata": "sila", "pilihan": ["silakan", "tolong"]}
 {"kata": "silakan", "pilihan": ["silakan"]}
 {"kata": "sinetron", "pilihan": ["sinetron"]}
 {"kata": "singa", "pilihan": ["singa"]}
 {"kata": "sini", "pilihan": ["sini"]}
 {"kata": "sistem", "pilihan": ["tata"]}
 {"kata": "situasi", "pilihan": ["keadaannya"]}
+{"kata": "sofa", "pilihan": ["sofa"]}
 {"kata": "sotong", "pilihan": ["cumi"]}
 {"kata": "stand", "pilihan": ["hentikan"]}
 {"kata": "statistik", "pilihan": ["statistik"]}
@@ -933,6 +981,7 @@
 {"kata": "sǝrɣi", "pilihan": ["lari"]}
 {"kata": "sǝsǝm", "pilihan": ["dengar"]}
 {"kata": "tadhǝlt", "pilihan": ["tolong"]}
+{"kata": "tahan", "pilihan": ["resisten"]}
 {"kata": "tahi", "pilihan": ["kotoran"]}
 {"kata": "tahniah", "pilihan": ["selamat"]}
 {"kata": "tahu", "pilihan": ["tahu"]}
@@ -964,6 +1013,8 @@
 {"kata": "tekanan", "pilihan": ["mengecek"]}
 {"kata": "teknologi", "pilihan": ["teknologi"]}
 {"kata": "teksi", "pilihan": ["taksi", "akan"]}
+{"kata": "telur", "pilihan": ["telur"]}
+{"kata": "teman", "pilihan": ["dia"]}
 {"kata": "tembikai", "pilihan": ["semangka"]}
 {"kata": "tembikar", "pilihan": ["tembikar"]}
 {"kata": "temui", "pilihan": ["temukan"]}
@@ -977,6 +1028,7 @@
 {"kata": "terbangun", "pilihan": ["bangun"]}
 {"kata": "terbesar", "pilihan": ["terbesar"]}
 {"kata": "terdapat", "pilihan": ["ada"]}
+{"kata": "terhadap", "pilihan": ["terhadap"]}
 {"kata": "terima", "pilihan": ["terima", "sudah", "setuju"]}
 {"kata": "terjemahkan", "pilihan": ["terjemahkan"]}
 {"kata": "terkawal", "pilihan": ["terkendali"]}
@@ -984,6 +1036,7 @@
 {"kata": "terkenal", "pilihan": ["terkenal"]}
 {"kata": "terkunci", "pilihan": ["terkunci"]}
 {"kata": "terlalu", "pilihan": ["bekerja", "terlalu"]}
+{"kata": "terlilit", "pilihan": ["terlilit", "dia", "dan", "sangat"]}
 {"kata": "terluang", "pilihan": ["luang"]}
 {"kata": "terlupa", "pilihan": ["lupa"]}
 {"kata": "ternampak", "pilihan": ["melihat"]}
@@ -1001,6 +1054,7 @@
 {"kata": "tidur", "pilihan": ["tidur"]}
 {"kata": "tidǝt", "pilihan": ["betul"]}
 {"kata": "tihulawen", "pilihan": ["halo"]}
+{"kata": "tiket", "pilihan": ["tiket"]}
 {"kata": "tilalt", "pilihan": ["tolong"]}
 {"kata": "timur", "pilihan": ["timur"]}
 {"kata": "tinggal", "pilihan": ["tinggal"]}
@@ -1022,7 +1076,7 @@
 {"kata": "tunai", "pilihan": ["tunai"]}
 {"kata": "tunggu", "pilihan": ["tunggu", "menunggu"]}
 {"kata": "tunjukkan", "pilihan": ["tunjukkan"]}
-{"kata": "turun", "pilihan": ["turun"]}
+{"kata": "turun", "pilihan": ["hujan", "turun"]}
 {"kata": "tv", "pilihan": ["tv"]}
 {"kata": "twitter", "pilihan": ["twitter"]}
 {"kata": "tǝrǝggǝt", "pilihan": ["loncat"]}
@@ -1069,9 +1123,10 @@
 {"kata": "чэ", "pilihan": ["bersulang"]}
 {"kata": "чӣ", "pilihan": ["apa"]}
 {"kata": "шояд", "pilihan": ["mungkin"]}
-{"kata": "اد", "pilihan": ["apakah"]}
-{"kata": "اداله", "pilihan": ["itu"]}
+{"kata": "اد", "pilihan": ["ada", "apakah"]}
+{"kata": "اداله", "pilihan": ["itu", "adalah"]}
 {"kata": "اكو", "pilihan": ["aku"]}
+{"kata": "انجيڠ", "pilihan": ["anjing"]}
 {"kata": "اوجين", "pilihan": ["ujian"]}
 {"kata": "ايت", "pilihan": ["itu"]}
 {"kata": "اين", "pilihan": ["ini"]}
@@ -1083,10 +1138,13 @@
 {"kata": "برلاون", "pilihan": ["berkelahi"]}
 {"kata": "برهنتي", "pilihan": ["berhenti"]}
 {"kata": "برورنا", "pilihan": ["berwarna"]}
+{"kata": "بري", "pilihan": ["saya"]}
 {"kata": "برڬادوه", "pilihan": ["berkelahi"]}
+{"kata": "بنتل", "pilihan": ["bantal"]}
 {"kata": "بولا", "pilihan": ["bola", "bolanya"]}
 {"kata": "بولت", "pilihan": ["bulat"]}
-{"kata": "بوليه", "pilihan": ["bisa"]}
+{"kata": "بوليه", "pilihan": ["bisa", "boleh"]}
+{"kata": "بوکن", "pilihan": ["bukan"]}
 {"kata": "تاهو", "pilihan": ["tahu"]}
 {"kata": "تاڽ", "pilihan": ["kamu"]}
 {"kata": "توالا", "pilihan": ["handuknya"]}
@@ -1096,6 +1154,7 @@
 {"kata": "دکونچي", "pilihan": ["terkunci"]}
 {"kata": "ريما", "pilihan": ["berjalan"]}
 {"kata": "ساي", "pilihan": ["aku", "saya"]}
+{"kata": "ساکيت", "pilihan": ["sakit"]}
 {"kata": "سبلوم", "pilihan": ["sebelum"]}
 {"kata": "سسواتو", "pilihan": ["ada"]}
 {"kata": "سكارڠ", "pilihan": ["sekarang"]}
@@ -1132,6 +1191,8 @@
 {"kata": "ڤينتو", "pilihan": ["pintu"]}
 {"kata": "ڤڤريقساءن", "pilihan": ["ujian"]}
 {"kata": "کامو", "pilihan": ["kamu"]}
+{"kata": "کليهتن", "pilihan": ["nampaknya"]}
+{"kata": "کوچيڠ", "pilihan": ["kucing"]}
 {"kata": "ကလ", "pilihan": ["mana"]}
 {"kata": "ဘယ", "pilihan": ["dari"]}
 {"kata": "သင", "pilihan": ["kamu"]}

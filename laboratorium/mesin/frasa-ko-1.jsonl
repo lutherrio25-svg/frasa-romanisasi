@@ -4,13 +4,16 @@
 {"frasa": "감 사합니다", "padanan": ["terima kasih"]}
 {"frasa": "계 산서", "padanan": ["bonnya"]}
 {"frasa": "고마 워", "padanan": ["terima kasih"]}
+{"frasa": "고마 워요", "padanan": ["terima kasih"]}
 {"frasa": "고양 이", "padanan": ["kucing"]}
 {"frasa": "고양 이 는", "padanan": ["kucing"]}
 {"frasa": "그들 은", "padanan": ["mereka"]}
 {"frasa": "그들 은 지하철을", "padanan": ["mereka"]}
 {"frasa": "금요일 토요일", "padanan": ["jumat sabtu"]}
 {"frasa": "금요일 토요일 일요일", "padanan": ["jumat sabtu"]}
+{"frasa": "나는 그녀를", "padanan": ["aku"]}
 {"frasa": "나도 몰", "padanan": ["juga tidak", "juga tidak mengerti"]}
+{"frasa": "너는 사과를", "padanan": ["kamu suka"]}
 {"frasa": "너무 늙었어", "padanan": ["terlalu tua"]}
 {"frasa": "누 구", "padanan": ["siapa ini"]}
 {"frasa": "는 우리", "padanan": ["sangat penting", "sangat penting bagi"]}
@@ -30,6 +33,9 @@
 {"frasa": "동 을", "padanan": ["dalam hal", "dalam hal olahraga"]}
 {"frasa": "동 을 잘", "padanan": ["dalam hal", "dalam hal olahraga"]}
 {"frasa": "두통 이", "padanan": ["aku"]}
+{"frasa": "만나서 반", "padanan": ["senang bertemu", "senang bertemu denganmu"]}
+{"frasa": "몇 살", "padanan": ["kamu umur"]}
+{"frasa": "몇 살 이", "padanan": ["kamu umur"]}
 {"frasa": "몇 시에", "padanan": ["jam berapa"]}
 {"frasa": "목요일 금요일", "padanan": ["kamis jumat", "kamis jumat sabtu"]}
 {"frasa": "목요일 금요일 토요일", "padanan": ["kamis jumat", "kamis jumat sabtu"]}
@@ -45,6 +51,8 @@
 {"frasa": "보 러", "padanan": ["ke"]}
 {"frasa": "사 랑", "padanan": ["mencintai cinta"]}
 {"frasa": "사람 이", "padanan": ["orang"]}
+{"frasa": "사람 이 에요", "padanan": ["orang korea"]}
+{"frasa": "살 이", "padanan": ["umur berapa"]}
 {"frasa": "생일 은", "padanan": ["kapan"]}
 {"frasa": "생일 은 10월", "padanan": ["tahunku"]}
 {"frasa": "생일 은 10월 20일", "padanan": ["tahunku tanggal dua puluh"]}
@@ -58,15 +66,19 @@
 {"frasa": "어떤 언어를", "padanan": ["kamu sedang"]}
 {"frasa": "어떤 언어를 배", "padanan": ["kamu sedang"]}
 {"frasa": "어떤 언어를 배 우고", "padanan": ["kamu sedang belajar bahasa"]}
+{"frasa": "어를 공부해요", "padanan": ["bahasa korea"]}
 {"frasa": "어서 오", "padanan": ["selamat"]}
 {"frasa": "어서 오 세요", "padanan": ["selamat"]}
 {"frasa": "언어를 배", "padanan": ["sedang"]}
 {"frasa": "언어를 배 우고", "padanan": ["sedang belajar bahasa"]}
+{"frasa": "여 보", "padanan": ["halo"]}
+{"frasa": "여 보 세요", "padanan": ["halo"]}
 {"frasa": "여기에 살고", "padanan": ["saya tinggal"]}
 {"frasa": "여든 이", "padanan": ["beliau berusia", "beliau berusia delapan"]}
 {"frasa": "여든 이 십니다", "padanan": ["beliau berusia", "beliau berusia delapan"]}
 {"frasa": "영 화", "padanan": ["kita"]}
 {"frasa": "영 화 보", "padanan": ["kita"]}
+{"frasa": "영 화 보 러", "padanan": ["ke"]}
 {"frasa": "오 늘", "padanan": ["ini"]}
 {"frasa": "오 늘 은", "padanan": ["ini"]}
 {"frasa": "왜 울고", "padanan": ["mengapa kamu"]}
@@ -97,6 +109,7 @@
 {"frasa": "의사가 아닙니다", "padanan": ["bukan dokter"]}
 {"frasa": "이 거", "padanan": ["ini temanku"]}
 {"frasa": "이 라고", "padanan": ["panggil aku", "panggil aku tom"]}
+{"frasa": "이 방", "padanan": ["ruangan ini"]}
 {"frasa": "이 십니다", "padanan": ["puluh tahun"]}
 {"frasa": "이 정", "padanan": ["bagi kami"]}
 {"frasa": "이 정 보", "padanan": ["bagi kami"]}
@@ -105,11 +118,15 @@
 {"frasa": "이름 은", "padanan": ["saya"]}
 {"frasa": "일본 의", "padanan": ["ibu"]}
 {"frasa": "일본 의 수도", "padanan": ["ibu kota jepang"]}
+{"frasa": "저를 사", "padanan": ["apakah"]}
+{"frasa": "저를 사 랑", "padanan": ["apakah"]}
 {"frasa": "정 보", "padanan": ["informasi ini", "informasi ini sangat"]}
 {"frasa": "정 보 는", "padanan": ["informasi ini", "informasi ini sangat"]}
 {"frasa": "정 보 는 우리", "padanan": ["bagi"]}
 {"frasa": "제 이름", "padanan": ["saya"]}
 {"frasa": "제 이름 은", "padanan": ["saya"]}
+{"frasa": "제 친", "padanan": ["ini temanku"]}
+{"frasa": "제 친 구", "padanan": ["ini temanku"]}
 {"frasa": "태국 이", "padanan": ["thailand"]}
 {"frasa": "톰 은", "padanan": ["tom"]}
 {"frasa": "톰 은 신문을", "padanan": ["tom sedang membaca"]}

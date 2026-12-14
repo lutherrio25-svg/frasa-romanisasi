@@ -11,6 +11,7 @@
 {"frasa": "абсолютно прав", "padanan": ["memang benar"]}
 {"frasa": "автобус был", "padanan": ["busnya kosong"]}
 {"frasa": "автобус только", "padanan": ["bus itu", "bus itu baru"]}
+{"frasa": "автобусной остановке", "padanan": ["halte bus"]}
 {"frasa": "адрес пожалуйста", "padanan": ["alamat anda"]}
 {"frasa": "аллергия на", "padanan": ["terhadap"]}
 {"frasa": "ананасовый сок", "padanan": ["nanas ini"]}
@@ -23,6 +24,7 @@
 {"frasa": "апельсинового сока", "padanan": ["jus jeruk"]}
 {"frasa": "арахисовое масло", "padanan": ["selai"]}
 {"frasa": "атлантический океан", "padanan": ["samudra atlantik"]}
+{"frasa": "бегать быстрее", "padanan": ["berlari lebih", "berlari lebih cepat"]}
 {"frasa": "без меня", "padanan": ["tanpa aku"]}
 {"frasa": "без очков", "padanan": ["tanpa kacamata"]}
 {"frasa": "без пяти", "padanan": ["kurang lima", "kurang lima menit"]}
@@ -36,9 +38,12 @@
 {"frasa": "белые розы", "padanan": ["putih daripada", "putih daripada mawar"]}
 {"frasa": "беременна у", "padanan": ["hamil aku", "hamil aku hampir"]}
 {"frasa": "беременна у меня", "padanan": ["hamil aku", "hamil aku hampir"]}
+{"frasa": "беспокоится за", "padanan": ["khawatir akan", "khawatir akan keselamatanmu"]}
 {"frasa": "благие намерения", "padanan": ["maksudmu baik"]}
 {"frasa": "благодарю вас", "padanan": ["terima"]}
+{"frasa": "благодарю вас за", "padanan": ["terima"]}
 {"frasa": "благодарю за", "padanan": ["terima kasih"]}
+{"frasa": "ближе всего", "padanan": ["paling"]}
 {"frasa": "близко к", "padanan": ["dekat dengan", "dekat dengan api"]}
 {"frasa": "близко к костру", "padanan": ["dekat dengan", "dekat dengan api"]}
 {"frasa": "близко к огню", "padanan": ["dekat dengan", "dekat dengan api"]}
@@ -74,6 +79,7 @@
 {"frasa": "брат умеет", "padanan": ["saudaramu mengendarai", "saudaramu mengendarai mobil"]}
 {"frasa": "брат умеет водить", "padanan": ["saudaramu mengendarai", "saudaramu mengendarai mobil"]}
 {"frasa": "брата и", "padanan": ["saudara laki", "saudara laki laki"]}
+{"frasa": "братом в", "padanan": ["bioskop"]}
 {"frasa": "бросил курить", "padanan": ["berhenti merokok"]}
 {"frasa": "бросить курить", "padanan": ["berhenti merokok"]}
 {"frasa": "будем больше", "padanan": ["membicarakan ini", "membicarakan ini lagi"]}
@@ -88,6 +94,7 @@
 {"frasa": "будет скучный", "padanan": ["akan membosankan", "akan membosankan kenapa"]}
 {"frasa": "будет скучный почему", "padanan": ["akan membosankan", "akan membosankan kenapa"]}
 {"frasa": "будет скучный почему вы", "padanan": ["akan membosankan kenapa kamu"]}
+{"frasa": "будет хорошая", "padanan": ["akan pergi"]}
 {"frasa": "будете пить", "padanan": ["mau minum", "mau minum apa"]}
 {"frasa": "будешь готов", "padanan": ["telepon aku", "telepon aku kalau"]}
 {"frasa": "будешь делать", "padanan": ["akan kamu", "akan kamu lakukan"]}
@@ -148,11 +155,13 @@
 {"frasa": "был подписан", "padanan": ["ditandatangani pada"]}
 {"frasa": "была в", "padanan": ["ke"]}
 {"frasa": "была в лондоне", "padanan": ["dua kali"]}
+{"frasa": "была очень", "padanan": ["sangat"]}
 {"frasa": "были благие", "padanan": ["maksudmu baik"]}
 {"frasa": "были благие намерения", "padanan": ["maksudmu baik"]}
 {"frasa": "были добрые", "padanan": ["maksudmu baik"]}
 {"frasa": "были добрые намерения", "padanan": ["maksudmu baik"]}
 {"frasa": "было спешить", "padanan": ["terburu buru"]}
+{"frasa": "быстрее чем", "padanan": ["lebih cepat"]}
 {"frasa": "быстрей а", "padanan": ["atau"]}
 {"frasa": "быстрей а то", "padanan": ["atau"]}
 {"frasa": "быстрей а то на", "padanan": ["atau"]}
@@ -165,6 +174,7 @@
 {"frasa": "быть ветеринаром", "padanan": ["menjadi dokter", "menjadi dokter hewan"]}
 {"frasa": "быть вы", "padanan": ["benar"]}
 {"frasa": "быть вы правы", "padanan": ["benar"]}
+{"frasa": "быть голодным", "padanan": ["mungkin dia", "mungkin dia lapar"]}
 {"frasa": "быть на", "padanan": ["menjadi"]}
 {"frasa": "быть один", "padanan": ["ingin sendiri"]}
 {"frasa": "быть одна", "padanan": ["ingin sendiri"]}
@@ -177,6 +187,7 @@
 {"frasa": "в аварии", "padanan": ["dalam kecelakaan"]}
 {"frasa": "в америке", "padanan": ["di amerika"]}
 {"frasa": "в англию", "padanan": ["ke inggris"]}
+{"frasa": "в апреле", "padanan": ["ajaran baru"]}
 {"frasa": "в аэропорт", "padanan": ["sampai ke"]}
 {"frasa": "в аэропорту", "padanan": ["di bandara"]}
 {"frasa": "в багажнике", "padanan": ["dalam bagasi"]}
@@ -192,6 +203,7 @@
 {"frasa": "в бразилии", "padanan": ["brasil"]}
 {"frasa": "в бутылку", "padanan": ["isi botolnya", "isi botolnya dengan"]}
 {"frasa": "в вашем городе", "padanan": ["sekolah di", "sekolah di kotamu"]}
+{"frasa": "в ведре", "padanan": ["dalam ember"]}
 {"frasa": "в воде", "padanan": ["dalam air"]}
 {"frasa": "в воду", "padanan": ["kedalam air"]}
 {"frasa": "в возрасте", "padanan": ["pada usia"]}
@@ -199,10 +211,13 @@
 {"frasa": "в выходные", "padanan": ["akhir pekan"]}
 {"frasa": "в гольф", "padanan": ["pekan"]}
 {"frasa": "в городе", "padanan": ["kota"]}
+{"frasa": "в двенадцать", "padanan": ["pukul dua", "pukul dua belas"]}
+{"frasa": "в двенадцать часов", "padanan": ["pukul dua", "pukul dua belas"]}
 {"frasa": "в двух", "padanan": ["mil dari"]}
 {"frasa": "в двух милях", "padanan": ["mil dari"]}
 {"frasa": "в день ты", "padanan": ["bercermin"]}
 {"frasa": "в дерево", "padanan": ["menabrak pohon"]}
+{"frasa": "в десяти", "padanan": ["10"]}
 {"frasa": "в десять", "padanan": ["sepuluh"]}
 {"frasa": "в диснейленд", "padanan": ["ke disneyland"]}
 {"frasa": "в доме комнат", "padanan": ["kamar di", "kamar di rumahmu"]}
@@ -238,14 +253,19 @@
 {"frasa": "в музей", "padanan": ["mau pergi"]}
 {"frasa": "в мэри", "padanan": ["menembak mary"]}
 {"frasa": "в нариту", "padanan": ["narita kemarin", "narita kemarin lusa"]}
+{"frasa": "в нариту позавчера", "padanan": ["narita kemarin", "narita kemarin lusa"]}
 {"frasa": "в неё", "padanan": ["pandangan pertama"]}
 {"frasa": "в неё с", "padanan": ["pandangan pertama"]}
+{"frasa": "в нью", "padanan": ["new"]}
 {"frasa": "в озере", "padanan": ["di danau"]}
 {"frasa": "в океании", "padanan": ["oseania"]}
 {"frasa": "в октябре", "padanan": ["bulan oktober"]}
 {"frasa": "в опасности", "padanan": ["dalam bahaya"]}
 {"frasa": "в осаке", "padanan": ["osaka"]}
 {"frasa": "в отпуск", "padanan": ["musim"]}
+{"frasa": "в отставку", "padanan": ["mengundurkan diri"]}
+{"frasa": "в очень", "padanan": ["di hotel"]}
+{"frasa": "в париже", "padanan": ["paris"]}
 {"frasa": "в парк", "padanan": ["ke taman"]}
 {"frasa": "в парке", "padanan": ["di"]}
 {"frasa": "в поезде", "padanan": ["di kereta"]}
@@ -260,6 +280,7 @@
 {"frasa": "в прошлом месяце", "padanan": ["lalu"]}
 {"frasa": "в прятки", "padanan": ["petak umpet"]}
 {"frasa": "в пять утра", "padanan": ["pukul lima", "pukul lima pagi"]}
+{"frasa": "в реке", "padanan": ["sungai itu"]}
 {"frasa": "в россии", "padanan": ["di rusia"]}
 {"frasa": "в самолёте", "padanan": ["di pesawat"]}
 {"frasa": "в свободное", "padanan": ["saat"]}
@@ -288,10 +309,12 @@
 {"frasa": "в чём разница", "padanan": ["perbedaannya"]}
 {"frasa": "в шахматы", "padanan": ["bermain catur"]}
 {"frasa": "в шесть", "padanan": ["pukul"]}
+{"frasa": "в школу на", "padanan": ["sekolah dengan"]}
 {"frasa": "в эти", "padanan": ["akhir"]}
 {"frasa": "в эти дни", "padanan": ["akhir akhir", "akhir akhir ini"]}
 {"frasa": "в этой", "padanan": ["ruangan ini"]}
 {"frasa": "в этой комнате", "padanan": ["ruangan ini"]}
+{"frasa": "в этой комнате курить", "padanan": ["merokok di ruangan"]}
 {"frasa": "в этой комнате нет", "padanan": ["ada kursi di"]}
 {"frasa": "в этом абсолютно", "padanan": ["kau benar benar"]}
 {"frasa": "в этом году", "padanan": ["sudah beberapa"]}
@@ -301,6 +324,7 @@
 {"frasa": "в этом магазине", "padanan": ["beli di toko"]}
 {"frasa": "в этот отель", "padanan": ["hotel ini"]}
 {"frasa": "в эту гостиницу", "padanan": ["hotel ini"]}
+{"frasa": "в японии сейчас", "padanan": ["di jepang sekarang"]}
 {"frasa": "в японию", "padanan": ["ke jepang"]}
 {"frasa": "вам за быстрый", "padanan": ["dengan cepat"]}
 {"frasa": "вам за быстрый ответ", "padanan": ["menjawabnya"]}
@@ -354,8 +378,10 @@
 {"frasa": "ваш паспорт", "padanan": ["paspor anda"]}
 {"frasa": "ваша помощь", "padanan": ["bantuanmu"]}
 {"frasa": "ваше время", "padanan": ["waktumu sudah"]}
+{"frasa": "ваше желание", "padanan": ["harapanmu terkabul"]}
 {"frasa": "ваше имя", "padanan": ["nama anda"]}
 {"frasa": "вашем будущем", "padanan": ["depanmu dengan", "depanmu dengan serius"]}
+{"frasa": "ваши враги", "padanan": ["apakah kami"]}
 {"frasa": "вашим телефоном", "padanan": ["telepon anda"]}
 {"frasa": "ведь уже", "padanan": ["kesana bukan"]}
 {"frasa": "ведь уже давно", "padanan": ["kesana bukan"]}
@@ -369,6 +395,7 @@
 {"frasa": "величине город", "padanan": ["terbesar kedua"]}
 {"frasa": "велосипед лучше", "padanan": ["sepedamu lebih", "sepedamu lebih baik"]}
 {"frasa": "венгерский язык", "padanan": ["belajarlah bahasa", "belajarlah bahasa hungaria"]}
+{"frasa": "верил в", "padanan": ["percaya"]}
 {"frasa": "верит в", "padanan": ["santa claus"]}
 {"frasa": "веришь в", "padanan": ["kamu"]}
 {"frasa": "верни мне", "padanan": ["kembalikan"]}
@@ -397,6 +424,9 @@
 {"frasa": "вид что он", "padanan": ["olah tidak", "olah tidak melihatnya"]}
 {"frasa": "вид что спит", "padanan": ["pura tidur"]}
 {"frasa": "видел как", "padanan": ["melihat"]}
+{"frasa": "видел как он", "padanan": ["melihatnya"]}
+{"frasa": "видел как он переходил", "padanan": ["melihatnya menyeberang jalan"]}
+{"frasa": "видел как он переходит", "padanan": ["melihatnya menyeberang jalan"]}
 {"frasa": "видел как они", "padanan": ["melihat mereka"]}
 {"frasa": "видел как ты", "padanan": ["melihatmu tersenyum"]}
 {"frasa": "видел мэри", "padanan": ["melihat mary"]}
@@ -413,12 +443,14 @@
 {"frasa": "во время летнего", "padanan": ["liburan musim", "liburan musim panas"]}
 {"frasa": "во время летнего отпуска", "padanan": ["musim panas"]}
 {"frasa": "во вселенной", "padanan": ["galaksi di", "galaksi di alam"]}
+{"frasa": "во сколько вы", "padanan": ["jam berapa"]}
 {"frasa": "во сколько мне", "padanan": ["berapa aku"]}
 {"frasa": "во сколько мне вас", "padanan": ["berapa aku"]}
 {"frasa": "во сколько мне тебя", "padanan": ["berapa aku"]}
 {"frasa": "во франции", "padanan": ["prancis"]}
 {"frasa": "во французском", "padanan": ["prancis"]}
 {"frasa": "вода была", "padanan": ["airnya"]}
+{"frasa": "вода в", "padanan": ["air di"]}
 {"frasa": "вода там", "padanan": ["air di", "air di situ"]}
 {"frasa": "вода там жизнь", "padanan": ["air di", "air di situ"]}
 {"frasa": "водить машину", "padanan": ["mengendarai mobil"]}
@@ -481,6 +513,7 @@
 {"frasa": "всего на", "padanan": ["hanya"]}
 {"frasa": "всему миру", "padanan": ["seluruh dunia"]}
 {"frasa": "всех есть", "padanan": ["semua orang"]}
+{"frasa": "встретил его", "padanan": ["bertemu dengannya"]}
 {"frasa": "встретил её", "padanan": ["bertemu dengannya"]}
 {"frasa": "встретиться с", "padanan": ["bertemu"]}
 {"frasa": "всю ночь", "padanan": ["sepanjang malam"]}
@@ -515,19 +548,23 @@
 {"frasa": "вчера вечером не", "padanan": ["semalam"]}
 {"frasa": "вчера видел", "padanan": ["kemarin aku"]}
 {"frasa": "вчера дома", "padanan": ["kemarin berada", "kemarin berada di"]}
+{"frasa": "вчера ночью", "padanan": ["kemarin malam"]}
 {"frasa": "вчера я", "padanan": ["kemarin aku"]}
 {"frasa": "вы богаты", "padanan": ["kamu kaya"]}
 {"frasa": "вы боитесь", "padanan": ["kamu takut"]}
 {"frasa": "вы бы", "padanan": ["apa"]}
 {"frasa": "вы были", "padanan": ["kamu"]}
+{"frasa": "вы в последний", "padanan": ["terakhir kali kamu"]}
 {"frasa": "вы ведь", "padanan": ["kamu sudah"]}
 {"frasa": "вы ведь уже", "padanan": ["kamu sudah", "kamu sudah dari"]}
 {"frasa": "вы ведь уже давно", "padanan": ["kamu sudah dari"]}
+{"frasa": "вы верите", "padanan": ["kamu percaya"]}
 {"frasa": "вы вернулись", "padanan": ["kamu kembali"]}
 {"frasa": "вы вернётесь", "padanan": ["kamu akan"]}
 {"frasa": "вы видели", "padanan": ["sudahkah kamu"]}
 {"frasa": "вы всё", "padanan": ["kamu"]}
 {"frasa": "вы всё ещё", "padanan": ["kamu masih"]}
+{"frasa": "вы вчера", "padanan": ["berapa"]}
 {"frasa": "вы выглядите", "padanan": ["kamu terlihat"]}
 {"frasa": "вы выглядите очень", "padanan": ["kamu terlihat", "kamu terlihat sangat"]}
 {"frasa": "вы выиграли", "padanan": ["kamu menang"]}
@@ -541,6 +578,8 @@
 {"frasa": "вы должно быть", "padanan": ["kamu pasti"]}
 {"frasa": "вы должны", "padanan": ["kamu harus"]}
 {"frasa": "вы должны его", "padanan": ["kamu sudah", "kamu sudah berjanji"]}
+{"frasa": "вы ездите", "padanan": ["apa kau"]}
+{"frasa": "вы ездите в", "padanan": ["apa kau"]}
 {"frasa": "вы ели", "padanan": ["kamu makan"]}
 {"frasa": "вы ещё", "padanan": ["kamu masih"]}
 {"frasa": "вы ждали", "padanan": ["kamu tunggu", "kamu tunggu di"]}
@@ -565,6 +604,7 @@
 {"frasa": "вы можете быть", "padanan": ["kamu bisa", "kamu bisa setenang"]}
 {"frasa": "вы можете писать", "padanan": ["kamu dapat", "kamu dapat menulis"]}
 {"frasa": "вы можете писать на", "padanan": ["kamu dapat menulis"]}
+{"frasa": "вы можете прийти", "padanan": ["anda bisa"]}
 {"frasa": "вы начали", "padanan": ["kamu mulai"]}
 {"frasa": "вы начали учить", "padanan": ["kamu mulai", "kamu mulai belajar"]}
 {"frasa": "вы не едите", "padanan": ["kamu tidak makan"]}
@@ -589,6 +629,7 @@
 {"frasa": "вы пробыли за", "padanan": ["kau tinggal", "kau tinggal di"]}
 {"frasa": "вы пробыли за границей", "padanan": ["kau tinggal di luar"]}
 {"frasa": "вы провели", "padanan": ["anda lakukan", "anda lakukan untuk"]}
+{"frasa": "вы родились", "padanan": ["kamu lahir"]}
 {"frasa": "вы с", "padanan": ["apakah"]}
 {"frasa": "вы сами", "padanan": ["kamu tidak"]}
 {"frasa": "вы сами у", "padanan": ["kamu tidak", "kamu tidak tanya"]}
@@ -606,7 +647,10 @@
 {"frasa": "вы уже бывали", "padanan": ["kau pernah"]}
 {"frasa": "вы уже приняли", "padanan": ["minum obat"]}
 {"frasa": "вы уже учите", "padanan": ["kamu belajar", "kamu belajar bahasa"]}
+{"frasa": "вы узнали", "padanan": ["kamu tahu"]}
+{"frasa": "вы узнали что", "padanan": ["kamu tahu"]}
 {"frasa": "вы умеете", "padanan": ["kamu"]}
+{"frasa": "вы умеете водить", "padanan": ["bisakah kamu"]}
 {"frasa": "вы учите", "padanan": ["kamu belajar"]}
 {"frasa": "вы хотели", "padanan": ["ke"]}
 {"frasa": "вы хотели выпить", "padanan": ["anda mau", "anda mau minum"]}
@@ -621,11 +665,14 @@
 {"frasa": "выглядит как старик", "padanan": ["terlihat seperti", "terlihat seperti orang"]}
 {"frasa": "выглядите очень", "padanan": ["terlihat sangat", "terlihat sangat lelah"]}
 {"frasa": "выглядишь очень", "padanan": ["terlihat sangat"]}
+{"frasa": "вызови скорую", "padanan": ["ambulan"]}
 {"frasa": "вызовите мне", "padanan": ["panggilkan dokter"]}
 {"frasa": "выйти за", "padanan": ["membiarkanku menikahinya"]}
 {"frasa": "выйти за него", "padanan": ["membiarkanku menikahinya"]}
 {"frasa": "выключите пожалуйста", "padanan": ["tolong matikan"]}
 {"frasa": "выключить свет", "padanan": ["mematikan lampu"]}
+{"frasa": "вылезай из", "padanan": ["bangunlah dari", "bangunlah dari tempat"]}
+{"frasa": "выпить кофе", "padanan": ["minum kopi"]}
 {"frasa": "высокая гора", "padanan": ["adalah gunung"]}
 {"frasa": "высокая гора в", "padanan": ["adalah gunung"]}
 {"frasa": "выстрелил в", "padanan": ["menembak"]}
@@ -654,6 +701,7 @@
 {"frasa": "где находится", "padanan": ["di mana"]}
 {"frasa": "где он", "padanan": ["mana dia"]}
 {"frasa": "где она", "padanan": ["di mana"]}
+{"frasa": "где она живёт", "padanan": ["mana dia", "mana dia tinggal"]}
 {"frasa": "где они", "padanan": ["di mana"]}
 {"frasa": "где они живут", "padanan": ["mana mereka", "mana mereka tinggal"]}
 {"frasa": "где твой", "padanan": ["di"]}
@@ -676,7 +724,9 @@
 {"frasa": "говорила что концерт", "padanan": ["mempercayai saya"]}
 {"frasa": "говорила что концерт будет", "padanan": ["konsernya akan"]}
 {"frasa": "говорит медленнее", "padanan": ["berbicara lebih", "berbicara lebih lambat"]}
+{"frasa": "говорит на", "padanan": ["bisa"]}
 {"frasa": "говорит по", "padanan": ["bisa"]}
+{"frasa": "говорит по французски", "padanan": ["bisa bahasa prancis"]}
 {"frasa": "говорить о", "padanan": ["berbicara tentang"]}
 {"frasa": "говорить о томе", "padanan": ["berbicara tentang", "berbicara tentang tom"]}
 {"frasa": "говорить только", "padanan": ["berbicara bahasa", "berbicara bahasa prancis"]}
@@ -686,6 +736,8 @@
 {"frasa": "говорю по французски", "padanan": ["berbahasa prancis"]}
 {"frasa": "говорят в", "padanan": ["digunakan di"]}
 {"frasa": "говорят что", "padanan": ["dikatakan"]}
+{"frasa": "год начинается", "padanan": ["tahun ajaran", "tahun ajaran baru"]}
+{"frasa": "год начинается в", "padanan": ["tahun ajaran", "tahun ajaran baru"]}
 {"frasa": "года назад", "padanan": ["tahun yang"]}
 {"frasa": "года старше", "padanan": ["tiga tahun"]}
 {"frasa": "году я", "padanan": ["tahun ini"]}
@@ -725,8 +777,11 @@
 {"frasa": "давайте начнём", "padanan": ["mari kita", "mari kita mulai"]}
 {"frasa": "давайте подождём", "padanan": ["mari kita"]}
 {"frasa": "давайте подождём пока", "padanan": ["mari kita menunggu"]}
+{"frasa": "давайте попробуем", "padanan": ["mari kita"]}
 {"frasa": "давайте сделаем", "padanan": ["mari kita"]}
 {"frasa": "давайте сделаем это", "padanan": ["mari kita"]}
+{"frasa": "давайте что", "padanan": ["mari kita"]}
+{"frasa": "давайте что нибудь", "padanan": ["mari kita"]}
 {"frasa": "давно вы", "padanan": ["sudah berapa"]}
 {"frasa": "давно ты", "padanan": ["berapa lama"]}
 {"frasa": "давно хотел", "padanan": ["kesana bukan"]}
@@ -757,6 +812,8 @@
 {"frasa": "два брата", "padanan": ["dua saudara"]}
 {"frasa": "два брата и", "padanan": ["dua saudara", "dua saudara laki"]}
 {"frasa": "два года", "padanan": ["berumur dua"]}
+{"frasa": "два дня", "padanan": ["dua hari"]}
+{"frasa": "два дня тому", "padanan": ["dua hari", "dua hari lagi"]}
 {"frasa": "два раза", "padanan": ["dua kali"]}
 {"frasa": "два стакана", "padanan": ["dua gelas", "dua gelas jus"]}
 {"frasa": "два стакана апельсинового", "padanan": ["dua gelas", "dua gelas jus"]}
@@ -775,11 +832,13 @@
 {"frasa": "двое детей", "padanan": ["dua orang"]}
 {"frasa": "девушка в", "padanan": ["gadis tercantik"]}
 {"frasa": "девять десять", "padanan": ["sembilan sepuluh"]}
+{"frasa": "дед мороз не", "padanan": ["santa nggak", "santa nggak akan"]}
 {"frasa": "дед умер", "padanan": ["meninggal karena"]}
 {"frasa": "действительно нужна", "padanan": ["benar benar"]}
 {"frasa": "действительно нужно", "padanan": ["benar benar"]}
 {"frasa": "дел одновременно", "padanan": ["kerjakan satu", "kerjakan satu hal"]}
 {"frasa": "делаете тут", "padanan": ["kamu lakukan"]}
+{"frasa": "делал в", "padanan": ["lakukan di"]}
 {"frasa": "делать с", "padanan": ["uang itu"]}
 {"frasa": "делать с деньгами", "padanan": ["uang itu"]}
 {"frasa": "делают из", "padanan": ["dari"]}
@@ -803,13 +862,18 @@
 {"frasa": "для того", "padanan": ["untuk"]}
 {"frasa": "для того чтобы", "padanan": ["untuk"]}
 {"frasa": "для тома", "padanan": ["untuk tom"]}
+{"frasa": "для чего", "padanan": ["untuk apa"]}
+{"frasa": "дня тому", "padanan": ["hari lagi", "hari lagi tom"]}
 {"frasa": "днём рождения", "padanan": ["ulang tahun"]}
 {"frasa": "до десяти", "padanan": ["sampai sepuluh"]}
 {"frasa": "до завтрашнего", "padanan": ["sampai besok"]}
 {"frasa": "до завтрашнего утра", "padanan": ["sampai besok pagi"]}
 {"frasa": "до свидания", "padanan": ["jumpa"]}
+{"frasa": "до сегодняшнего", "padanan": ["sampai hari", "sampai hari ini"]}
+{"frasa": "до сегодняшнего дня", "padanan": ["sampai hari", "sampai hari ini"]}
 {"frasa": "до сих пор здесь", "padanan": ["di sini"]}
 {"frasa": "до сих пор не", "padanan": ["belum"]}
+{"frasa": "до шести", "padanan": ["sampai jam"]}
 {"frasa": "добавьте немного", "padanan": ["tambahkan sedikit"]}
 {"frasa": "добро пожаловать", "padanan": ["datang"]}
 {"frasa": "добро пожаловать в", "padanan": ["datang di"]}
@@ -832,6 +896,7 @@
 {"frasa": "долгой поездки", "padanan": ["perjalanan jauh"]}
 {"frasa": "должен быть", "padanan": ["harus"]}
 {"frasa": "должен выучить", "padanan": ["harus belajar"]}
+{"frasa": "должен держать", "padanan": ["harus"]}
 {"frasa": "должен его", "padanan": ["harus menepatinya"]}
 {"frasa": "должен идти", "padanan": ["harus pergi"]}
 {"frasa": "должен найти", "padanan": ["harus menemukan", "harus menemukan cara"]}
@@ -842,6 +907,7 @@
 {"frasa": "должно быть что", "padanan": ["pasti menyembunyikan", "pasti menyembunyikan sesuatu"]}
 {"frasa": "должно быть что то", "padanan": ["pasti"]}
 {"frasa": "должны его", "padanan": ["harus menepatinya"]}
+{"frasa": "должны соблюдать", "padanan": ["mematuhi peraturan"]}
 {"frasa": "должны что", "padanan": ["harus melakukan", "harus melakukan sesuatu"]}
 {"frasa": "дом обращён", "padanan": ["rumahku menghadap", "rumahku menghadap selatan"]}
 {"frasa": "дом тома", "padanan": ["rumah tom"]}
@@ -864,6 +930,8 @@
 {"frasa": "думаю том", "padanan": ["pikir tom"]}
 {"frasa": "думаю у", "padanan": ["saya"]}
 {"frasa": "думаю что тому", "padanan": ["kupikir tom", "kupikir tom tidak"]}
+{"frasa": "думаю это", "padanan": ["aku"]}
+{"frasa": "думаю это хорошая", "padanan": ["pikir itu", "pikir itu ide"]}
 {"frasa": "думаю я", "padanan": ["aku pikir"]}
 {"frasa": "его люблю", "padanan": ["mencintainya"]}
 {"frasa": "его мать", "padanan": ["guru"]}
@@ -871,12 +939,14 @@
 {"frasa": "его музыка нет", "padanan": ["musiknya tidak", "musiknya tidak kamu"]}
 {"frasa": "его музыка нет а", "padanan": ["musiknya tidak"]}
 {"frasa": "его нет", "padanan": ["dia tidak", "dia tidak di"]}
+{"frasa": "его новый роман", "padanan": ["barunya akan"]}
 {"frasa": "его ножом", "padanan": ["dengan sebuah", "dengan sebuah pisau"]}
 {"frasa": "его родители", "padanan": ["tuanya"]}
 {"frasa": "его томом", "padanan": ["memanggilnya tom"]}
 {"frasa": "его тому", "padanan": ["kepada tom"]}
 {"frasa": "единственная кто не", "padanan": ["satunya orang", "satunya orang di"]}
 {"frasa": "единственный кто не", "padanan": ["satunya orang", "satunya orang di"]}
+{"frasa": "ездите в", "padanan": ["kau"]}
 {"frasa": "ездить верхом", "padanan": ["menunggang kuda"]}
 {"frasa": "ей восемь", "padanan": ["delapan tahun"]}
 {"frasa": "ей денег", "padanan": ["memberinya uang"]}
@@ -913,6 +983,8 @@
 {"frasa": "если вы счастливы то", "padanan": ["jika kamu senang"]}
 {"frasa": "если вы этого", "padanan": ["jika kamu", "jika kamu tidak"]}
 {"frasa": "если не", "padanan": ["kau akan"]}
+{"frasa": "если погода", "padanan": ["kalau cuacanya", "kalau cuacanya bagus"]}
+{"frasa": "если погода будет", "padanan": ["kalau cuacanya", "kalau cuacanya bagus"]}
 {"frasa": "если том", "padanan": ["jika tom"]}
 {"frasa": "если том хочет", "padanan": ["jika tom", "jika tom ingin"]}
 {"frasa": "если ты", "padanan": ["jika kamu", "jika kamu tidak"]}
@@ -922,8 +994,10 @@
 {"frasa": "ест как", "padanan": ["makan"]}
 {"frasa": "ест как свинья", "padanan": ["makan seperti babi"]}
 {"frasa": "ест рис", "padanan": ["makan nasi"]}
+{"frasa": "ест рыбу", "padanan": ["makan ikan"]}
 {"frasa": "ест там", "padanan": ["makan di", "makan di sana"]}
 {"frasa": "ест хлеб", "padanan": ["memakan roti"]}
+{"frasa": "ест яблоко", "padanan": ["sedang makan"]}
 {"frasa": "есть аккаунт", "padanan": ["akun facebook"]}
 {"frasa": "есть аптека", "padanan": ["apotek di", "apotek di dekat"]}
 {"frasa": "есть арбуз", "padanan": ["makan semangka"]}
@@ -950,7 +1024,9 @@
 {"frasa": "есть машина", "padanan": ["punya mobil"]}
 {"frasa": "есть много", "padanan": ["ada banyak"]}
 {"frasa": "есть парень", "padanan": ["punya pacar"]}
+{"frasa": "есть парк", "padanan": ["ada taman"]}
 {"frasa": "есть план", "padanan": ["memiliki sebuah"]}
+{"frasa": "есть ручка", "padanan": ["punya pulpen"]}
 {"frasa": "есть сахар", "padanan": ["punya gula"]}
 {"frasa": "есть словарь", "padanan": ["kamus enggak"]}
 {"frasa": "есть собака", "padanan": ["anjing"]}
@@ -960,6 +1036,7 @@
 {"frasa": "ешьте пока", "padanan": ["makanlah selagi", "makanlah selagi masih"]}
 {"frasa": "еще не", "padanan": ["belum"]}
 {"frasa": "ещё болеет", "padanan": ["masih sakit"]}
+{"frasa": "ещё голодный", "padanan": ["masih lapar"]}
 {"frasa": "ещё есть", "padanan": ["waktu"]}
 {"frasa": "ещё жив", "padanan": ["masih hidup"]}
 {"frasa": "ещё жива", "padanan": ["masih hidup"]}
@@ -1001,11 +1078,13 @@
 {"frasa": "же лет сколько", "padanan": ["sama denganku"]}
 {"frasa": "же не", "padanan": ["merokok bukan"]}
 {"frasa": "же проблема", "padanan": ["yang sama"]}
+{"frasa": "же роста", "padanan": ["dengan"]}
 {"frasa": "же самое", "padanan": ["hal yang"]}
 {"frasa": "же я", "padanan": ["rindu padamu"]}
 {"frasa": "железнодорожная станция", "padanan": ["stasiun kereta"]}
 {"frasa": "жена беременна", "padanan": ["istri saya", "istri saya hamil"]}
 {"frasa": "женат на", "padanan": ["menikah dengan"]}
+{"frasa": "жениться но", "padanan": ["menikah tapi", "menikah tapi aku"]}
 {"frasa": "живет в", "padanan": ["tinggal di"]}
 {"frasa": "живу в", "padanan": ["tinggal di"]}
 {"frasa": "живу в индонезии", "padanan": ["tinggal di", "tinggal di indonesia"]}
@@ -1028,6 +1107,7 @@
 {"frasa": "живёшь нет", "padanan": ["tinggal di", "tinggal di boston"]}
 {"frasa": "живёшь нет я", "padanan": ["tinggal di", "tinggal di boston"]}
 {"frasa": "жизнь банкира", "padanan": ["kehidupan seorang", "kehidupan seorang bankir"]}
+{"frasa": "жизнь на", "padanan": ["kehidupan di"]}
 {"frasa": "жизнь это", "padanan": ["hidup"]}
 {"frasa": "жил в", "padanan": ["tinggal"]}
 {"frasa": "жил в бостоне", "padanan": ["tinggal di", "tinggal di boston"]}
@@ -1036,13 +1116,17 @@
 {"frasa": "жить без", "padanan": ["hidup tanpa"]}
 {"frasa": "за быстрый", "padanan": ["menjawabnya"]}
 {"frasa": "за быстрый ответ", "padanan": ["menjawabnya"]}
+{"frasa": "за вчерашнее", "padanan": ["kasih untuk", "kasih untuk yang"]}
 {"frasa": "за исправление", "padanan": ["koreksinya"]}
 {"frasa": "за кого", "padanan": ["pikir"]}
+{"frasa": "за моим", "padanan": ["belakang rumahku"]}
+{"frasa": "за моим домом", "padanan": ["belakang rumahku"]}
 {"frasa": "за мэри", "padanan": ["mengikuti mary"]}
 {"frasa": "за нами", "padanan": ["mengikuti kita"]}
 {"frasa": "за ней", "padanan": ["ikuti dia"]}
 {"frasa": "за ним", "padanan": ["ikuti dia"]}
 {"frasa": "за ними", "padanan": ["ikuti mereka"]}
+{"frasa": "за опоздание", "padanan": ["aku terlambat"]}
 {"frasa": "за помощь", "padanan": ["atas bantuannya"]}
 {"frasa": "за собой дверь пожалуйста", "padanan": ["pintu di belakangmu"]}
 {"frasa": "за сотрудничество", "padanan": ["atas kerja", "atas kerja sama"]}
@@ -1061,11 +1145,15 @@
 {"frasa": "забывай об этом", "padanan": ["lupakan itu"]}
 {"frasa": "забыл ваш", "padanan": ["lupa nomor", "lupa nomor teleponmu"]}
 {"frasa": "забыл как", "padanan": ["lupa"]}
+{"frasa": "забыл твой", "padanan": ["lupa nomor", "lupa nomor teleponmu"]}
 {"frasa": "забыла запереть", "padanan": ["lupa mengunci"]}
 {"frasa": "завтра в", "padanan": ["besok pagi"]}
 {"frasa": "завтра прийти", "padanan": ["datang besok"]}
 {"frasa": "завтра у", "padanan": ["besok"]}
 {"frasa": "завтра утром", "padanan": ["besok pagi"]}
+{"frasa": "завтра утром в", "padanan": ["besok pagi", "besok pagi tolong"]}
+{"frasa": "завтра утром в шесть", "padanan": ["tolong bangunkan saya pukul"]}
+{"frasa": "завтра я пойду", "padanan": ["besok aku", "besok aku akan"]}
 {"frasa": "завтрашнего утра", "padanan": ["besok pagi"]}
 {"frasa": "задать вопрос", "padanan": ["mengajukan sebuah"]}
 {"frasa": "задача красных", "padanan": ["mentranspor oksigen"]}
@@ -1080,6 +1168,9 @@
 {"frasa": "закрыл дверь", "padanan": ["menutup pintu"]}
 {"frasa": "закрытыми глазами", "padanan": ["matanya"]}
 {"frasa": "закрыть дверь", "padanan": ["menutup pintunya"]}
+{"frasa": "замуж но", "padanan": ["menikah tapi", "menikah tapi aku"]}
+{"frasa": "занимаемся английским", "padanan": ["inggris setiap", "inggris setiap hari"]}
+{"frasa": "занял у", "padanan": ["meminjam"]}
 {"frasa": "занят в", "padanan": ["sibuk akhir", "sibuk akhir akhir"]}
 {"frasa": "занятия в школе", "padanan": ["pada"]}
 {"frasa": "запереть ящик", "padanan": ["mengunci lacinya"]}
@@ -1099,6 +1190,7 @@
 {"frasa": "зачем ты", "padanan": ["kenapa kamu"]}
 {"frasa": "зачем ты купил", "padanan": ["kenapa kamu", "kenapa kamu beli"]}
 {"frasa": "звучит здорово", "padanan": ["kedengarannya bagus"]}
+{"frasa": "здесь в", "padanan": ["di"]}
 {"frasa": "здесь делает", "padanan": ["diluar sana"]}
 {"frasa": "здесь единственная", "padanan": ["sini yang", "sini yang tidak"]}
 {"frasa": "здесь единственная кто", "padanan": ["sini yang", "sini yang tidak"]}
@@ -1188,15 +1280,19 @@
 {"frasa": "зонтик свой", "padanan": ["jangan"]}
 {"frasa": "зонтик свой не", "padanan": ["jangan"]}
 {"frasa": "и адрес", "padanan": ["dan alamat", "dan alamat anda"]}
+{"frasa": "и больше ничего", "padanan": ["menjadi temanmu", "menjadi temanmu tidak"]}
 {"frasa": "и два", "padanan": ["dan dua"]}
+{"frasa": "и есть", "padanan": ["itu benar"]}
 {"frasa": "и живёт", "padanan": ["masih tinggal", "masih tinggal di"]}
 {"frasa": "и кошек", "padanan": ["dan kucing"]}
+{"frasa": "и мать", "padanan": ["tuanya meninggal"]}
 {"frasa": "и мне", "padanan": ["sama denganku"]}
 {"frasa": "и мэри", "padanan": ["dan mary"]}
 {"frasa": "и мэри играли", "padanan": ["dan mary", "dan mary bermain"]}
 {"frasa": "и мэри играли в", "padanan": ["dan mary bermain"]}
 {"frasa": "и не", "padanan": ["terjadi"]}
 {"frasa": "и одеяло", "padanan": ["dan selimut"]}
+{"frasa": "и одеяло пожалуйста", "padanan": ["dan selimut"]}
 {"frasa": "и он", "padanan": ["lakimu kemarin"]}
 {"frasa": "и он вежливо", "padanan": ["dan ia", "dan ia menyapaku"]}
 {"frasa": "и он вежливо со", "padanan": ["lakimu kemarin"]}
@@ -1244,20 +1340,25 @@
 {"frasa": "идти на", "padanan": ["pergi bekerja"]}
 {"frasa": "идти на работу", "padanan": ["pergi bekerja"]}
 {"frasa": "идти одной", "padanan": ["pergi sendirian"]}
+{"frasa": "идти спать", "padanan": ["harus tidur"]}
 {"frasa": "из бостона", "padanan": ["dari boston"]}
+{"frasa": "из двадцати", "padanan": ["dari dua"]}
 {"frasa": "из дома", "padanan": ["dari rumah"]}
 {"frasa": "из за", "padanan": ["di"]}
 {"frasa": "из за шума", "padanan": ["suara ribut", "suara ribut itu"]}
 {"frasa": "из кармана", "padanan": ["dari sakumu"]}
 {"frasa": "из кармана ключ", "padanan": ["mengeluarkan kunci", "mengeluarkan kunci dari"]}
 {"frasa": "из лучших", "padanan": ["salah satu"]}
+{"frasa": "из моих любимых", "padanan": ["salah satu"]}
 {"frasa": "из молока", "padanan": ["dari susu"]}
 {"frasa": "из норвегии", "padanan": ["dari norwegia"]}
 {"frasa": "из отеля", "padanan": ["dari hotel"]}
 {"frasa": "из пластика", "padanan": ["terbuat dari", "terbuat dari plastik"]}
 {"frasa": "из пластмассы", "padanan": ["terbuat dari", "terbuat dari plastik"]}
+{"frasa": "из постели", "padanan": ["dari tempat"]}
 {"frasa": "из пшеницы", "padanan": ["terbuat dari", "terbuat dari gandum"]}
 {"frasa": "из самых", "padanan": ["salah satu"]}
+{"frasa": "из сингапура", "padanan": ["dari singapura"]}
 {"frasa": "из сумки", "padanan": ["dari dalam", "dari dalam tas"]}
 {"frasa": "из худших", "padanan": ["film"]}
 {"frasa": "из худших фильмов", "padanan": ["film terburuk"]}
@@ -1317,8 +1418,10 @@
 {"frasa": "к врачу она больна", "padanan": ["dokter dia sedang"]}
 {"frasa": "к зубному", "padanan": ["dokter gigi"]}
 {"frasa": "к костру", "padanan": ["dekat dengan", "dekat dengan api"]}
+{"frasa": "к началу", "padanan": ["ke awal"]}
 {"frasa": "к огню", "padanan": ["dekat dengan", "dekat dengan api"]}
 {"frasa": "к телефону", "padanan": ["ada telepon"]}
+{"frasa": "к тому", "padanan": ["tom"]}
 {"frasa": "к этому", "padanan": ["dengan"]}
 {"frasa": "каждое утро", "padanan": ["setiap pagi"]}
 {"frasa": "каждой страны", "padanan": ["negara memiliki"]}
@@ -1337,18 +1440,23 @@
 {"frasa": "как высоко", "padanan": ["seberapa tinggi", "seberapa tinggi kamu"]}
 {"frasa": "как давно", "padanan": ["berapa"]}
 {"frasa": "как долго", "padanan": ["lama"]}
+{"frasa": "как долго вы", "padanan": ["berapa lama"]}
 {"frasa": "как долго том", "padanan": ["lama tom"]}
+{"frasa": "как долго ты", "padanan": ["berapa lama"]}
 {"frasa": "как же", "padanan": ["rindu padamu"]}
 {"frasa": "как же я", "padanan": ["rindu padamu"]}
 {"frasa": "как зовут", "padanan": ["nama"]}
 {"frasa": "как зовут вашу", "padanan": ["nama"]}
 {"frasa": "как зовут твоего", "padanan": ["siapa nama"]}
 {"frasa": "как зовут твою", "padanan": ["siapa nama"]}
+{"frasa": "как кажется", "padanan": ["semudah kelihatannya"]}
 {"frasa": "как лодка", "padanan": ["itu tenggelam"]}
 {"frasa": "как лодка тонет", "padanan": ["itu tenggelam"]}
 {"frasa": "как лодка тонула", "padanan": ["itu tenggelam"]}
 {"frasa": "как лёд", "padanan": ["sedingin es"]}
+{"frasa": "как называется", "padanan": ["apa nama"]}
 {"frasa": "как насчёт", "padanan": ["kalau"]}
+{"frasa": "как он", "padanan": ["menyeberang"]}
 {"frasa": "как он переходил", "padanan": ["menyeberang jalan"]}
 {"frasa": "как он переходит", "padanan": ["menyeberang jalan"]}
 {"frasa": "как свинья", "padanan": ["babi"]}
@@ -1384,8 +1492,11 @@
 {"frasa": "какое у", "padanan": ["apa"]}
 {"frasa": "какой предмет", "padanan": ["pelajaran mana"]}
 {"frasa": "какой твой", "padanan": ["apa"]}
+{"frasa": "какой у вас", "padanan": ["apa"]}
 {"frasa": "каком году", "padanan": ["lahir tahun"]}
 {"frasa": "каком доме", "padanan": ["tinggal di"]}
+{"frasa": "каком нибудь", "padanan": ["instrumen musik"]}
+{"frasa": "каком нибудь музыкальном", "padanan": ["instrumen musik"]}
 {"frasa": "какую машину", "padanan": ["mobil mana"]}
 {"frasa": "камень отсюда", "padanan": ["batu ini", "batu ini dari"]}
 {"frasa": "камень отсюда туда", "padanan": ["batu ini", "batu ini dari"]}
@@ -1401,6 +1512,7 @@
 {"frasa": "книга которую я", "padanan": ["buku yang", "buku yang aku"]}
 {"frasa": "книга которую я хочу", "padanan": ["buku yang aku ingin"]}
 {"frasa": "книга не", "padanan": ["buku ini"]}
+{"frasa": "книга стоит", "padanan": ["ini"]}
 {"frasa": "книге по", "padanan": ["menilai buku", "menilai buku dari"]}
 {"frasa": "книги интересные", "padanan": ["buku bukunya", "buku bukunya menarik"]}
 {"frasa": "книгу в самолёте", "padanan": ["buku ini", "buku ini di"]}
@@ -1409,8 +1521,10 @@
 {"frasa": "ко мне", "padanan": ["aku"]}
 {"frasa": "ко мне какие", "padanan": ["beberapa pertanyaan untukku"]}
 {"frasa": "когда будешь готов", "padanan": ["telepon aku", "telepon aku kalau"]}
+{"frasa": "когда вернёшься", "padanan": ["kapan kamu"]}
 {"frasa": "когда входишь", "padanan": ["ketika kamu", "ketika kamu masuk"]}
 {"frasa": "когда вы в", "padanan": ["kapan terakhir", "kapan terakhir kali"]}
+{"frasa": "когда вы в последний", "padanan": ["kapan terakhir kali kamu"]}
 {"frasa": "когда вы вернётесь", "padanan": ["kapan kamu akan"]}
 {"frasa": "когда вы начали", "padanan": ["kapan kamu mulai"]}
 {"frasa": "когда вы стали", "padanan": ["kapan anda", "kapan anda menjadi"]}
@@ -1424,9 +1538,11 @@
 {"frasa": "когда нибудь побывать в", "padanan": ["suatu"]}
 {"frasa": "когда она", "padanan": ["saat"]}
 {"frasa": "когда она сказала", "padanan": ["saat ia", "saat ia memberitahuku"]}
+{"frasa": "когда она сказала мне", "padanan": ["saat ia memberitahuku bahwa"]}
 {"frasa": "когда том", "padanan": ["kapan tom"]}
 {"frasa": "когда том ушёл", "padanan": ["ketika tom", "ketika tom pergi"]}
 {"frasa": "когда ты", "padanan": ["kapan kamu"]}
+{"frasa": "когда ты вернёшься", "padanan": ["kamu pulang"]}
 {"frasa": "когда ты начал", "padanan": ["kapan kamu mulai"]}
 {"frasa": "когда ты начала", "padanan": ["kapan kamu", "kapan kamu mulai"]}
 {"frasa": "когда ты стала", "padanan": ["kapan anda", "kapan anda menjadi"]}
@@ -1436,22 +1552,26 @@
 {"frasa": "когда я позвонил", "padanan": ["ketika aku", "ketika aku menelepon"]}
 {"frasa": "кого вы", "padanan": ["siapa yang"]}
 {"frasa": "кого вы ждали", "padanan": ["tunggu di", "tunggu di stasiun"]}
+{"frasa": "кого то", "padanan": ["kamu menunggu"]}
 {"frasa": "кожа у", "padanan": ["kulitnya"]}
 {"frasa": "кожа у неё", "padanan": ["kulitnya"]}
 {"frasa": "комментариев нет", "padanan": ["komentar untuk", "komentar untuk saat"]}
 {"frasa": "комнате есть", "padanan": ["ruangan ini"]}
 {"frasa": "комнате курить", "padanan": ["ruangan ini"]}
+{"frasa": "комнате курить нельзя", "padanan": ["ruangan ini"]}
 {"frasa": "комнате нет", "padanan": ["kursi di"]}
 {"frasa": "кому вы", "padanan": ["kepada siapa"]}
 {"frasa": "кому ты", "padanan": ["kepada siapa"]}
 {"frasa": "концерт будет", "padanan": ["konsernya akan", "konsernya akan membosankan"]}
 {"frasa": "концерт будет скучный", "padanan": ["konsernya akan", "konsernya akan membosankan"]}
 {"frasa": "концерт будет скучный почему", "padanan": ["konsernya akan membosankan kenapa"]}
+{"frasa": "которого можно", "padanan": ["yang"]}
 {"frasa": "которое он", "padanan": ["disebut rumah"]}
 {"frasa": "которую вы", "padanan": ["yang harus"]}
 {"frasa": "которую я", "padanan": ["yang aku"]}
 {"frasa": "которую я хочу", "padanan": ["yang aku", "yang aku ingin"]}
 {"frasa": "которую я хочу чтобы", "padanan": ["yang aku ingin"]}
+{"frasa": "который стоит", "padanan": ["yang berdiri", "yang berdiri di"]}
 {"frasa": "кошки могут", "padanan": ["kucing bisa"]}
 {"frasa": "кошки могут видеть", "padanan": ["kucing bisa melihat"]}
 {"frasa": "кошки не", "padanan": ["kucing tidak"]}
@@ -1462,6 +1582,8 @@
 {"frasa": "кровяных телец", "padanan": ["mentranspor oksigen"]}
 {"frasa": "кроме этого", "padanan": ["kecuali ini"]}
 {"frasa": "круглый год", "padanan": ["sepanjang tahun"]}
+{"frasa": "кто бегает", "padanan": ["siapa yang"]}
+{"frasa": "кто бегает быстрее", "padanan": ["siapa yang"]}
 {"frasa": "кто будет", "padanan": ["siapa yang"]}
 {"frasa": "кто был", "padanan": ["siapa"]}
 {"frasa": "кто вам", "padanan": ["siapa yang"]}
@@ -1474,6 +1596,7 @@
 {"frasa": "кто выше", "padanan": ["siapa yang"]}
 {"frasa": "кто его видел", "padanan": ["yang terakhir", "yang terakhir melihatnya"]}
 {"frasa": "кто звонил", "padanan": ["siapa yang", "siapa yang menelepon"]}
+{"frasa": "кто может", "padanan": ["satu satunya"]}
 {"frasa": "кто может мне", "padanan": ["satunya orang", "satunya orang yang"]}
 {"frasa": "кто может мне помочь", "padanan": ["satu satunya orang yang"]}
 {"frasa": "кто может спасти", "padanan": ["satunya yang", "satunya yang bisa"]}
@@ -1535,9 +1658,12 @@
 {"frasa": "курить в", "padanan": ["boleh"]}
 {"frasa": "курить в этой", "padanan": ["merokok di", "merokok di ruangan"]}
 {"frasa": "курить в этой комнате", "padanan": ["boleh merokok di ruangan"]}
+{"frasa": "курить нельзя", "padanan": ["merokok di", "merokok di ruangan"]}
 {"frasa": "латинский язык", "padanan": ["bahasa latin"]}
 {"frasa": "лев это", "padanan": ["singa adalah", "singa adalah raja"]}
 {"frasa": "лев это король", "padanan": ["singa adalah", "singa adalah raja"]}
+{"frasa": "легче сказать", "padanan": ["mudah berbicara", "mudah berbicara daripada"]}
+{"frasa": "легче сказать чем", "padanan": ["mudah berbicara", "mudah berbicara daripada"]}
 {"frasa": "лекарства в", "padanan": ["obatan dari", "obatan dari jangkauan"]}
 {"frasa": "лет назад", "padanan": ["tahun yang"]}
 {"frasa": "летнего отпуска", "padanan": ["jalan jalan", "jalan jalan selama"]}
@@ -1550,9 +1676,12 @@
 {"frasa": "летом на каникулы", "padanan": ["musim panas"]}
 {"frasa": "летом я", "padanan": ["musim panas"]}
 {"frasa": "летучую мышь", "padanan": ["kelelawar"]}
+{"frasa": "листья на", "padanan": ["dedaunan pohonnya", "dedaunan pohonnya menjadi"]}
 {"frasa": "лицо тома", "padanan": ["wajah tom"]}
+{"frasa": "ловить рыбу", "padanan": ["memancing"]}
 {"frasa": "лодка тонет", "padanan": ["perahu itu", "perahu itu tenggelam"]}
 {"frasa": "лодка тонула", "padanan": ["perahu itu", "perahu itu tenggelam"]}
+{"frasa": "ложиться спать", "padanan": ["tidur"]}
 {"frasa": "ложусь спать", "padanan": ["pergi tidur"]}
 {"frasa": "луну и", "padanan": ["bulan dan"]}
 {"frasa": "лучше не ходить", "padanan": ["sebaiknya kamu", "sebaiknya kamu tidak"]}
@@ -1573,12 +1702,16 @@
 {"frasa": "любишь яблоки", "padanan": ["suka apel"]}
 {"frasa": "люблю больше", "padanan": ["suka"]}
 {"frasa": "люблю есть", "padanan": ["suka makan"]}
+{"frasa": "люблю кино", "padanan": ["suka film"]}
 {"frasa": "люблю математику", "padanan": ["suka matematika"]}
 {"frasa": "люблю петь", "padanan": ["suka bernyanyi"]}
 {"frasa": "люблю тебя", "padanan": ["cinta kamu"]}
+{"frasa": "люблю читать", "padanan": ["suka membaca"]}
 {"frasa": "люблю шоколад", "padanan": ["suka cokelat"]}
 {"frasa": "любое время", "padanan": ["menelponku kapan", "menelponku kapan saja"]}
 {"frasa": "любой журнал", "padanan": ["apapun boleh"]}
+{"frasa": "любой человек", "padanan": ["melakukan itu"]}
+{"frasa": "любой человек может", "padanan": ["melakukan itu"]}
 {"frasa": "любом языке", "padanan": ["apapun yang", "apapun yang kamu"]}
 {"frasa": "любом языке на", "padanan": ["apapun yang", "apapun yang kamu"]}
 {"frasa": "любую одежду", "padanan": ["membelikan pakaian", "membelikan pakaian apa"]}
@@ -1616,6 +1749,8 @@
 {"frasa": "меня есть друг", "padanan": ["aku punya"]}
 {"frasa": "меня завтра", "padanan": ["saya"]}
 {"frasa": "меня завтра навестить", "padanan": ["saya besok"]}
+{"frasa": "меня завтра утром", "padanan": ["bangunkan saya", "bangunkan saya pukul"]}
+{"frasa": "меня завтра утром в", "padanan": ["pagi tolong bangunkan"]}
 {"frasa": "меня здесь", "padanan": ["aku di"]}
 {"frasa": "меня зовут том", "padanan": ["namaku tom"]}
 {"frasa": "меня когда", "padanan": ["aku"]}
@@ -1625,6 +1760,8 @@
 {"frasa": "меня о", "padanan": ["tanyakan padaku"]}
 {"frasa": "меня о чём", "padanan": ["tanyakan padaku"]}
 {"frasa": "меня остановить", "padanan": ["menghentikanku"]}
+{"frasa": "меня с", "padanan": ["aku sendirian"]}
+{"frasa": "меня с ними", "padanan": ["aku sendirian dengan"]}
 {"frasa": "меня сейчас", "padanan": ["tinggalkan aku", "tinggalkan aku sendiri"]}
 {"frasa": "меня только", "padanan": ["hanya ibuku"]}
 {"frasa": "меня убьёт", "padanan": ["membunuhku"]}
@@ -1644,6 +1781,7 @@
 {"frasa": "млечный путь", "padanan": ["bima sakti"]}
 {"frasa": "мне больше нравится", "padanan": ["aku lebih suka"]}
 {"frasa": "мне было тринадцать", "padanan": ["berumur tiga", "berumur tiga belas"]}
+{"frasa": "мне в любое", "padanan": ["bisa menelponku", "bisa menelponku kapan"]}
 {"frasa": "мне вас", "padanan": ["aku"]}
 {"frasa": "мне взглянуть", "padanan": ["lihat"]}
 {"frasa": "мне врача", "padanan": ["tolong panggilkan", "tolong panggilkan dokter"]}
@@ -1664,13 +1802,17 @@
 {"frasa": "мне лет", "padanan": ["umur berapa"]}
 {"frasa": "мне мой", "padanan": ["kembalikan dompetku"]}
 {"frasa": "мне мой бумажник", "padanan": ["kembalikan dompetku"]}
+{"frasa": "мне на", "padanan": ["aku"]}
 {"frasa": "мне надо", "padanan": ["saya harus"]}
 {"frasa": "мне не", "padanan": ["aku tidak"]}
 {"frasa": "мне не нравится", "padanan": ["aku tidak suka"]}
 {"frasa": "мне не нужна", "padanan": ["aku tidak butuh"]}
+{"frasa": "мне не нужны", "padanan": ["aku tidak butuh"]}
 {"frasa": "мне не поверили", "padanan": ["saya sudah", "saya sudah katakan"]}
 {"frasa": "мне нельзя", "padanan": ["aku tidak"]}
 {"frasa": "мне нечего", "padanan": ["ada"]}
+{"frasa": "мне никто", "padanan": ["tak seorang"]}
+{"frasa": "мне никто не", "padanan": ["tak seorang"]}
 {"frasa": "мне новую юбку", "padanan": ["rok baru"]}
 {"frasa": "мне нравится", "padanan": ["aku suka"]}
 {"frasa": "мне нравится больше", "padanan": ["lebih suka"]}
@@ -1679,6 +1821,7 @@
 {"frasa": "мне нравится его", "padanan": ["aku suka"]}
 {"frasa": "мне нравится слушать", "padanan": ["aku suka mendengarkan"]}
 {"frasa": "мне нравится твой", "padanan": ["aku suka"]}
+{"frasa": "мне нравится учить", "padanan": ["aku suka", "aku suka belajar"]}
 {"frasa": "мне нравятся", "padanan": ["aku suka"]}
 {"frasa": "мне нужен", "padanan": ["aku butuh"]}
 {"frasa": "мне нужен кто", "padanan": ["membutuhkan seseorang", "membutuhkan seseorang yang"]}
@@ -1697,6 +1840,7 @@
 {"frasa": "мне поподробнее о", "padanan": ["beritahu aku", "beritahu aku apa"]}
 {"frasa": "мне поподробнее о том", "padanan": ["aku apa"]}
 {"frasa": "мне попробовать", "padanan": ["saya coba"]}
+{"frasa": "мне пора", "padanan": ["saya harus"]}
 {"frasa": "мне правду", "padanan": ["padaku yang"]}
 {"frasa": "мне примерно", "padanan": ["aku hampir", "aku hampir seusia"]}
 {"frasa": "мне примерно столько", "padanan": ["aku hampir", "aku hampir seusia"]}
@@ -1734,6 +1878,7 @@
 {"frasa": "мог бы", "padanan": ["bisa"]}
 {"frasa": "мог вспомнить", "padanan": ["dapat mengingat"]}
 {"frasa": "могла бы", "padanan": ["bisa"]}
+{"frasa": "могли бы", "padanan": ["saya"]}
 {"frasa": "могу вам", "padanan": ["bisa"]}
 {"frasa": "могу вам помочь", "padanan": ["bisa saya bantu"]}
 {"frasa": "могу вспомнить", "padanan": ["bisa mengingat"]}
@@ -1747,13 +1892,17 @@
 {"frasa": "могу печатать", "padanan": ["mengetik kata", "mengetik kata dalam"]}
 {"frasa": "могу поверить", "padanan": ["kesini sendiri"]}
 {"frasa": "могу поверить что", "padanan": ["kesini sendiri"]}
+{"frasa": "могу поверить что твои", "padanan": ["percaya orang tuamu"]}
 {"frasa": "могу попросить", "padanan": ["minta tolong"]}
 {"frasa": "могу разобрать", "padanan": ["bisa membaca"]}
+{"frasa": "могу с", "padanan": ["aku tidak", "aku tidak setuju"]}
 {"frasa": "могу спать", "padanan": ["bisa tidur"]}
 {"frasa": "могу тебе", "padanan": ["bisa"]}
 {"frasa": "могу что", "padanan": ["percaya"]}
+{"frasa": "могу я", "padanan": ["saya"]}
 {"frasa": "могу я задать", "padanan": ["bolehkah saya"]}
 {"frasa": "могу я попросить", "padanan": ["saya minta"]}
+{"frasa": "могу я узнать", "padanan": ["boleh saya"]}
 {"frasa": "могут видеть", "padanan": ["bisa melihat"]}
 {"frasa": "моего дома красная", "padanan": ["atap rumahku", "atap rumahku merah"]}
 {"frasa": "моего начальника", "padanan": ["mengundurkan diri"]}
@@ -1764,7 +1913,9 @@
 {"frasa": "моет машину", "padanan": ["mencuci mobil"]}
 {"frasa": "может быть", "padanan": ["mungkin"]}
 {"frasa": "может быть вы", "padanan": ["mungkin kamu benar"]}
+{"frasa": "может быть голодным", "padanan": ["mungkin dia", "mungkin dia lapar"]}
 {"frasa": "может быть ты", "padanan": ["mungkin kamu benar"]}
+{"frasa": "может говорить", "padanan": ["bisa"]}
 {"frasa": "может мне", "padanan": ["dapat membantuku"]}
 {"frasa": "может мне помочь", "padanan": ["dapat membantuku"]}
 {"frasa": "может ответить", "padanan": ["bisa menjawab"]}
@@ -1784,10 +1935,14 @@
 {"frasa": "можете прийти", "padanan": ["bisa datang"]}
 {"frasa": "можете туда", "padanan": ["boleh pergi", "boleh pergi ke"]}
 {"frasa": "можешь идти", "padanan": ["boleh"]}
+{"frasa": "можешь идти куда", "padanan": ["kalian boleh pergi"]}
 {"frasa": "можешь не отвечать", "padanan": ["anda tidak", "anda tidak perlu"]}
 {"frasa": "можешь подойти", "padanan": ["bisakah kamu", "bisakah kamu mendekat"]}
 {"frasa": "можешь прийти", "padanan": ["bisa datang"]}
 {"frasa": "можешь туда", "padanan": ["boleh pergi", "boleh pergi ke"]}
+{"frasa": "можно взять", "padanan": ["boleh"]}
+{"frasa": "можно воспользоваться", "padanan": ["saya"]}
+{"frasa": "можно воспользоваться вашим", "padanan": ["saya meminjam"]}
 {"frasa": "можно мне одолжить", "padanan": ["boleh saya", "boleh saya pinjam"]}
 {"frasa": "можно нам", "padanan": ["bolehkah kami"]}
 {"frasa": "можно починить", "padanan": ["bisakah diperbaiki"]}
@@ -1795,10 +1950,13 @@
 {"frasa": "можно я здесь", "padanan": ["saya duduk"]}
 {"frasa": "мои деньги", "padanan": ["saya uang", "saya uang saya"]}
 {"frasa": "мои дети", "padanan": ["anakku"]}
+{"frasa": "мои друзья", "padanan": ["teman temanku"]}
 {"frasa": "мои родители", "padanan": ["tuaku"]}
 {"frasa": "мои слова", "padanan": ["pada"]}
 {"frasa": "моим домом", "padanan": ["rumahku"]}
+{"frasa": "моим домом есть", "padanan": ["rumahku ada"]}
 {"frasa": "моим другом", "padanan": ["menjadi"]}
+{"frasa": "мой ботинок", "padanan": ["anjingnya memakan", "anjingnya memakan sepatu"]}
 {"frasa": "мой велосипед", "padanan": ["sepedaku dicuri"]}
 {"frasa": "мой день", "padanan": ["ulang tahunku"]}
 {"frasa": "мой дом", "padanan": ["di"]}
@@ -1825,9 +1983,11 @@
 {"frasa": "мой учитель французского", "padanan": ["prancisku usianya", "prancisku usianya sama"]}
 {"frasa": "мой фен", "padanan": ["rambutku"]}
 {"frasa": "момент я", "padanan": ["saat ini"]}
+{"frasa": "мороз не", "padanan": ["santa nggak", "santa nggak akan"]}
 {"frasa": "мою машину", "padanan": ["mobilku"]}
 {"frasa": "моя девушка", "padanan": ["pacarku"]}
 {"frasa": "моя жена", "padanan": ["istri saya"]}
+{"frasa": "моя квартира", "padanan": ["apartemen saya", "apartemen saya ada"]}
 {"frasa": "моя мама", "padanan": ["ibu saya"]}
 {"frasa": "моя мать", "padanan": ["ibu saya"]}
 {"frasa": "моя преподавательница", "padanan": ["usianya sama", "usianya sama denganku"]}
@@ -1841,6 +2001,7 @@
 {"frasa": "муж купил", "padanan": ["suami ketigaku", "suami ketigaku membelikanku"]}
 {"frasa": "музыка нет", "padanan": ["musiknya tidak", "musiknya tidak kamu"]}
 {"frasa": "музыка нет а", "padanan": ["musiknya tidak", "musiknya tidak kamu"]}
+{"frasa": "музыкальном инструменте", "padanan": ["instrumen musik"]}
 {"frasa": "мы бы", "padanan": ["kami"]}
 {"frasa": "мы бы хотели", "padanan": ["kami ingin berbicara"]}
 {"frasa": "мы в", "padanan": ["kita"]}
@@ -1859,6 +2020,7 @@
 {"frasa": "мы знаем кто", "padanan": ["kami tau siapa"]}
 {"frasa": "мы знаем кто вы", "padanan": ["kami tau siapa kamu"]}
 {"frasa": "мы знаем кто ты", "padanan": ["kami tau siapa kamu"]}
+{"frasa": "мы знакомы", "padanan": ["kami saling", "kami saling kenal"]}
 {"frasa": "мы на", "padanan": ["kami"]}
 {"frasa": "мы надеемся", "padanan": ["kami berharap"]}
 {"frasa": "мы надеемся что", "padanan": ["kami berharap"]}
@@ -1902,6 +2064,7 @@
 {"frasa": "на ваш вопрос", "padanan": ["menjawab pertanyaanmu"]}
 {"frasa": "на вечеринку", "padanan": ["pesta"]}
 {"frasa": "на вилку", "padanan": ["melilitkannya ke", "melilitkannya ke garpu"]}
+{"frasa": "на воду", "padanan": ["takkan dua", "takkan dua kali"]}
 {"frasa": "на вокзал", "padanan": ["stasiun"]}
 {"frasa": "на вокзале", "padanan": ["di"]}
 {"frasa": "на вопрос", "padanan": ["menjawab pertanyaan"]}
@@ -1911,6 +2074,7 @@
 {"frasa": "на два", "padanan": ["tahun"]}
 {"frasa": "на день рождения", "padanan": ["tahun"]}
 {"frasa": "на день рождения мэри", "padanan": ["tahun"]}
+{"frasa": "на деревьях", "padanan": ["pohonnya menjadi", "pohonnya menjadi merah"]}
 {"frasa": "на десять", "padanan": ["terlambat sepuluh", "terlambat sepuluh menit"]}
 {"frasa": "на десять минут", "padanan": ["terlambat sepuluh", "terlambat sepuluh menit"]}
 {"frasa": "на джека", "padanan": ["mengandalkan jack"]}
@@ -1918,6 +2082,7 @@
 {"frasa": "на других", "padanan": ["lain"]}
 {"frasa": "на жизнь", "padanan": ["untuk hidup"]}
 {"frasa": "на жизнь и", "padanan": ["untuk hidup"]}
+{"frasa": "на каком нибудь", "padanan": ["memainkan sebuah", "memainkan sebuah instrumen"]}
 {"frasa": "на каком поезде", "padanan": ["naik kereta", "naik kereta yang"]}
 {"frasa": "на каникулы", "padanan": ["jalan jalan", "jalan jalan selama"]}
 {"frasa": "на конверт", "padanan": ["tempelkan sebuah", "tempelkan sebuah perangko"]}
@@ -1931,15 +2096,19 @@
 {"frasa": "на любом языке", "padanan": ["tatoeba semua", "tatoeba semua bahasa"]}
 {"frasa": "на любом языке на", "padanan": ["apapun yang"]}
 {"frasa": "на марсе", "padanan": ["mars"]}
+{"frasa": "на меня", "padanan": ["padaku"]}
 {"frasa": "на меня внимания", "padanan": ["dia tidak", "dia tidak menghiraukanku"]}
 {"frasa": "на меня пожалуйста", "padanan": ["marah padaku"]}
+{"frasa": "на меня так", "padanan": ["seperti itu"]}
 {"frasa": "на моей свадьбе", "padanan": ["pernikahanku"]}
+{"frasa": "на молоке", "padanan": ["takkan dua", "takkan dua kali"]}
 {"frasa": "на мосту", "padanan": ["atas jembatan", "atas jembatan itu"]}
 {"frasa": "на мужа", "padanan": ["mengeluhkan suamimu"]}
 {"frasa": "на наше", "padanan": ["memengaruhi perilaku", "memengaruhi perilaku kita"]}
 {"frasa": "на наше поведение", "padanan": ["memengaruhi perilaku", "memengaruhi perilaku kita"]}
 {"frasa": "на нашу", "padanan": ["pesta kami"]}
 {"frasa": "на нашу вечеринку", "padanan": ["pesta kami"]}
+{"frasa": "на небе", "padanan": ["ada"]}
 {"frasa": "на неё", "padanan": ["dia"]}
 {"frasa": "на них", "padanan": ["mereka"]}
 {"frasa": "на одну", "padanan": ["menginap semalam"]}
@@ -1973,6 +2142,7 @@
 {"frasa": "на столе", "padanan": ["atas meja"]}
 {"frasa": "на татоэбе", "padanan": ["tatoeba semua", "tatoeba semua bahasa"]}
 {"frasa": "на татоэбе все", "padanan": ["tatoeba semua", "tatoeba semua bahasa"]}
+{"frasa": "на твоём", "padanan": ["aku"]}
 {"frasa": "на тебя не", "padanan": ["marah padamu", "marah padamu aku"]}
 {"frasa": "на тебя не сержусь", "padanan": ["padamu aku"]}
 {"frasa": "на тома", "padanan": ["tom"]}
@@ -2023,6 +2193,7 @@
 {"frasa": "найти работу", "padanan": ["mencari pekerjaan"]}
 {"frasa": "найти способ", "padanan": ["menemukan cara"]}
 {"frasa": "найти тома", "padanan": ["menemukan tom"]}
+{"frasa": "нам в кино", "padanan": ["pergi ke", "pergi ke bioskop"]}
 {"frasa": "нам вилку", "padanan": ["kami garpu"]}
 {"frasa": "нам действительно", "padanan": ["membutuhkan bantuanmu"]}
 {"frasa": "нам действительно нужна", "padanan": ["membutuhkan bantuanmu"]}
@@ -2032,12 +2203,19 @@
 {"frasa": "нам нельзя", "padanan": ["kita tidak", "kita tidak bisa"]}
 {"frasa": "нам нужно больше", "padanan": ["kita butuh lebih"]}
 {"frasa": "нам удалось", "padanan": ["kami berhasil"]}
+{"frasa": "написал три", "padanan": ["pucuk surat"]}
+{"frasa": "написал три письма", "padanan": ["pucuk surat"]}
 {"frasa": "написал эту", "padanan": ["melukis"]}
+{"frasa": "написала эту", "padanan": ["menulis buku", "menulis buku ini"]}
+{"frasa": "написала эту книгу", "padanan": ["menulis buku", "menulis buku ini"]}
 {"frasa": "напомни мне", "padanan": ["ingatkan aku"]}
+{"frasa": "нариту позавчера", "padanan": ["narita kemarin", "narita kemarin lusa"]}
 {"frasa": "нас всего", "padanan": ["kita hanya", "kita hanya punya"]}
 {"frasa": "нас для", "padanan": ["kami punya", "kami punya kejutan"]}
+{"frasa": "нас есть", "padanan": ["memiliki"]}
 {"frasa": "нас обеих", "padanan": ["kami berdua"]}
 {"frasa": "нас обоих", "padanan": ["kami berdua"]}
+{"frasa": "нас с", "padanan": ["saya"]}
 {"frasa": "насколько мне", "padanan": ["sejauh yang", "sejauh yang saya"]}
 {"frasa": "насколько мне известно", "padanan": ["sejauh yang", "sejauh yang saya"]}
 {"frasa": "насчёт этого", "padanan": ["hal ini"]}
@@ -2049,6 +2227,7 @@
 {"frasa": "начали учить", "padanan": ["mulai belajar"]}
 {"frasa": "начальник был", "padanan": ["bosku dipaksa", "bosku dipaksa mengundurkan"]}
 {"frasa": "начальник был вынужден", "padanan": ["bosku dipaksa", "bosku dipaksa mengundurkan"]}
+{"frasa": "начинается в апреле", "padanan": ["dimulai pada", "dimulai pada bulan"]}
 {"frasa": "наш город", "padanan": ["semakin besar"]}
 {"frasa": "наша школа", "padanan": ["sekolah kami"]}
 {"frasa": "наше поведение", "padanan": ["ekspektasi orang", "ekspektasi orang lain"]}
@@ -2066,12 +2245,14 @@
 {"frasa": "не будешь", "padanan": ["akan pernah"]}
 {"frasa": "не будешь есть", "padanan": ["tidak makan"]}
 {"frasa": "не буду", "padanan": ["tidak akan"]}
+{"frasa": "не бывал", "padanan": ["pernah pergi"]}
 {"frasa": "не был", "padanan": ["pernah"]}
 {"frasa": "не был в", "padanan": ["pernah pergi ke"]}
 {"frasa": "не было", "padanan": ["tidak"]}
 {"frasa": "не важно", "padanan": ["tidak penting"]}
 {"frasa": "не верю", "padanan": ["percaya padamu"]}
 {"frasa": "не видел его", "padanan": ["tidak pernah"]}
+{"frasa": "не видел такого", "padanan": ["belum pernah", "belum pernah melihat"]}
 {"frasa": "не видела", "padanan": ["melihat"]}
 {"frasa": "не видит меня", "padanan": ["tidak melihatku"]}
 {"frasa": "не врач", "padanan": ["bukan dokter"]}
@@ -2103,8 +2284,11 @@
 {"frasa": "не ем мяса", "padanan": ["tidak makan daging"]}
 {"frasa": "не ест", "padanan": ["tidak makan"]}
 {"frasa": "не ешь", "padanan": ["tidak makan"]}
+{"frasa": "не жду", "padanan": ["apa darimu"]}
 {"frasa": "не жду что", "padanan": ["tidak menyangka", "tidak menyangka kalau"]}
 {"frasa": "не живу", "padanan": ["tidak tinggal"]}
+{"frasa": "не за", "padanan": ["sama"]}
+{"frasa": "не за что", "padanan": ["sama"]}
 {"frasa": "не забуду", "padanan": ["tidak akan", "tidak akan pernah"]}
 {"frasa": "не забудь", "padanan": ["lupa"]}
 {"frasa": "не забудь ответить", "padanan": ["jangan lupa", "jangan lupa membalas"]}
@@ -2146,17 +2330,21 @@
 {"frasa": "не знаю почему", "padanan": ["tidak tahu mengapa"]}
 {"frasa": "не знаю почему я", "padanan": ["tak tahu mengapa aku"]}
 {"frasa": "не знаю правда", "padanan": ["tidak tahu", "tidak tahu apakah"]}
+{"frasa": "не знаю точно", "padanan": ["tidak tahu"]}
 {"frasa": "не знаю чего", "padanan": ["tidak tahu", "tidak tahu apa"]}
 {"frasa": "не знаю что такое", "padanan": ["tidak tahu apa itu"]}
 {"frasa": "не идите", "padanan": ["jalan"]}
 {"frasa": "не идите так", "padanan": ["jangan jalan", "jangan jalan cepat"]}
 {"frasa": "не идите так быстро", "padanan": ["jalan"]}
+{"frasa": "не имеет", "padanan": ["tidak"]}
 {"frasa": "не имеет значения", "padanan": ["tidak penting"]}
 {"frasa": "не имею", "padanan": ["tidak tahu"]}
 {"frasa": "не интересует", "padanan": ["tidak tertarik"]}
 {"frasa": "не кажется", "padanan": ["menurutmu"]}
 {"frasa": "не кажется что", "padanan": ["menurutmu tom tidak"]}
 {"frasa": "не кажется что том", "padanan": ["menurutmu tom tidak terlihat"]}
+{"frasa": "не кладите", "padanan": ["tunggu sebentar"]}
+{"frasa": "не кладите трубку", "padanan": ["tunggu sebentar"]}
 {"frasa": "не кошка", "padanan": ["bukan kucing"]}
 {"frasa": "не кошка это", "padanan": ["bukan kucing"]}
 {"frasa": "не курил", "padanan": ["tidak akan", "tidak akan merokok"]}
@@ -2170,9 +2358,13 @@
 {"frasa": "не меня", "padanan": ["jangan berterimakasih", "jangan berterimakasih kepada"]}
 {"frasa": "не меняй", "padanan": ["jangan ubah", "jangan ubah apa"]}
 {"frasa": "не меняйте", "padanan": ["jangan ubah", "jangan ubah apa"]}
+{"frasa": "не мог", "padanan": ["tidak bisa"]}
 {"frasa": "не мог вспомнить", "padanan": ["tidak dapat", "tidak dapat mengingat"]}
 {"frasa": "не могла", "padanan": ["tidak bisa"]}
+{"frasa": "не могли", "padanan": ["saya"]}
+{"frasa": "не могли бы", "padanan": ["saya"]}
 {"frasa": "не могу вспомнить", "padanan": ["bisa mengingat"]}
+{"frasa": "не могу говорить", "padanan": ["tidak bisa"]}
 {"frasa": "не могу жить", "padanan": ["tidak bisa hidup"]}
 {"frasa": "не могу идти", "padanan": ["tidak bisa", "tidak bisa pergi"]}
 {"frasa": "не могу ответить", "padanan": ["tidak bisa", "tidak bisa menjawab"]}
@@ -2181,15 +2373,18 @@
 {"frasa": "не могу поверить что", "padanan": ["tak percaya"]}
 {"frasa": "не могу разобрать", "padanan": ["tidak bisa", "tidak bisa membaca"]}
 {"frasa": "не могу решить", "padanan": ["tidak bisa", "tidak bisa memilih"]}
+{"frasa": "не могу с", "padanan": ["tidak setuju"]}
 {"frasa": "не могу что", "padanan": ["tidak"]}
 {"frasa": "не могут", "padanan": ["tidak bisa"]}
 {"frasa": "не можем", "padanan": ["tidak bisa"]}
 {"frasa": "не может", "padanan": ["tidak bisa"]}
 {"frasa": "не может быть", "padanan": ["tidak mungkin"]}
+{"frasa": "не может быть голодным", "padanan": ["mungkin dia lapar dia"]}
 {"frasa": "не может себе", "padanan": ["tidak bisa"]}
 {"frasa": "не может спать", "padanan": ["tidak bisa", "tidak bisa tidur"]}
 {"frasa": "не можете", "padanan": ["tidak bisa"]}
 {"frasa": "не можешь", "padanan": ["tidak bisa"]}
+{"frasa": "не можешь прийти", "padanan": ["tidak bisa", "tidak bisa datang"]}
 {"frasa": "не мой", "padanan": ["bukan"]}
 {"frasa": "не мой парень", "padanan": ["bukan pacarku"]}
 {"frasa": "не моя", "padanan": ["bukan"]}
@@ -2215,6 +2410,7 @@
 {"frasa": "не нужно было", "padanan": ["tidak perlu"]}
 {"frasa": "не нужно мне", "padanan": ["tidak perlu", "tidak perlu meneleponku"]}
 {"frasa": "не нужно туда", "padanan": ["tidak perlu", "tidak perlu pergi"]}
+{"frasa": "не нужны", "padanan": ["tidak butuh"]}
 {"frasa": "не об", "padanan": ["bukan itu", "bukan itu yang"]}
 {"frasa": "не об этом", "padanan": ["bukan itu", "bukan itu yang"]}
 {"frasa": "не одобряю", "padanan": ["tidak setuju", "tidak setuju dengan"]}
@@ -2254,8 +2450,10 @@
 {"frasa": "не поужинать с", "padanan": ["tidak makan", "tidak makan malam"]}
 {"frasa": "не представляю", "padanan": ["tidak yakin", "tidak yakin apa"]}
 {"frasa": "не привык", "padanan": ["tidak terbiasa"]}
+{"frasa": "не привык к", "padanan": ["tidak terbiasa"]}
 {"frasa": "не придёт", "padanan": ["tidak datang"]}
 {"frasa": "не прикасайтесь", "padanan": ["sentuh"]}
+{"frasa": "не причиню", "padanan": ["tidak"]}
 {"frasa": "не пришла", "padanan": ["tidak datang"]}
 {"frasa": "не пришли", "padanan": ["tidak datang"]}
 {"frasa": "не пришёл", "padanan": ["tidak datang"]}
@@ -2292,6 +2490,8 @@
 {"frasa": "не стоит ехать", "padanan": ["tidak boleh", "tidak boleh pergi"]}
 {"frasa": "не стоит идти", "padanan": ["tidak boleh pergi"]}
 {"frasa": "не страшно", "padanan": ["tidak takut"]}
+{"frasa": "не суди", "padanan": ["jangan menilai", "jangan menilai buku"]}
+{"frasa": "не суди о", "padanan": ["jangan menilai", "jangan menilai buku"]}
 {"frasa": "не существует", "padanan": ["tidak ada"]}
 {"frasa": "не считая", "padanan": ["selain dirimu", "selain dirimu kami"]}
 {"frasa": "не так много", "padanan": ["punya banyak uang"]}
@@ -2302,6 +2502,7 @@
 {"frasa": "не те", "padanan": ["buku"]}
 {"frasa": "не только в", "padanan": ["tidak hanya"]}
 {"frasa": "не том", "padanan": ["bukan tom"]}
+{"frasa": "не тот что", "padanan": ["tidak sama", "tidak sama seperti"]}
 {"frasa": "не трать", "padanan": ["jangan sia", "jangan sia siakan"]}
 {"frasa": "не тратьте", "padanan": ["jangan sia", "jangan sia siakan"]}
 {"frasa": "не трогай", "padanan": ["sentuh"]}
@@ -2345,6 +2546,10 @@
 {"frasa": "не хочу вас видеть", "padanan": ["tidak mau melihat kalian"]}
 {"frasa": "не хочу говорить", "padanan": ["tidak mau"]}
 {"frasa": "не хочу ехать", "padanan": ["tidak ingin", "tidak ingin pergi"]}
+{"frasa": "не хочу жениться", "padanan": ["tidak mau", "tidak mau menikah"]}
+{"frasa": "не хочу жениться но", "padanan": ["tidak mau menikah tapi"]}
+{"frasa": "не хочу замуж", "padanan": ["tidak mau", "tidak mau menikah"]}
+{"frasa": "не хочу замуж но", "padanan": ["tidak mau menikah tapi"]}
 {"frasa": "не хочу заниматься", "padanan": ["tidak mau"]}
 {"frasa": "не хочу знать", "padanan": ["tidak mau tahu"]}
 {"frasa": "не хочу пиццу", "padanan": ["tidak menginginkan", "tidak menginginkan piza"]}
@@ -2353,6 +2558,7 @@
 {"frasa": "не хочу чтобы", "padanan": ["tidak ingin"]}
 {"frasa": "не человек", "padanan": ["bukan manusia"]}
 {"frasa": "не читаю", "padanan": ["tidak membaca"]}
+{"frasa": "не школа", "padanan": ["bukan sekolah"]}
 {"frasa": "него два", "padanan": ["dia punya", "dia punya dua"]}
 {"frasa": "него есть", "padanan": ["memiliki seekor"]}
 {"frasa": "него нет", "padanan": ["dia tidak", "dia tidak punya"]}
@@ -2375,6 +2581,7 @@
 {"frasa": "нет машины", "padanan": ["tidak punya", "tidak punya mobil"]}
 {"frasa": "нет не", "padanan": ["ada"]}
 {"frasa": "нет ни одного", "padanan": ["tidak ada"]}
+{"frasa": "нет проблем", "padanan": ["tidak masalah"]}
 {"frasa": "нет рядом", "padanan": ["berada dekat", "berada dekat denganku"]}
 {"frasa": "нет рядом со", "padanan": ["berada dekat", "berada dekat denganku"]}
 {"frasa": "нет рядом со мной", "padanan": ["dekat denganku"]}
@@ -2397,12 +2604,16 @@
 {"frasa": "нибудь ели", "padanan": ["makan"]}
 {"frasa": "нибудь из этих", "padanan": ["menginginkan buku", "menginginkan buku buku"]}
 {"frasa": "нибудь из этих книг", "padanan": ["buku ini"]}
+{"frasa": "нибудь музыкальном", "padanan": ["instrumen musik"]}
+{"frasa": "нибудь музыкальном инструменте", "padanan": ["instrumen musik"]}
+{"frasa": "нибудь несладкого", "padanan": ["sesuatu yang", "sesuatu yang tidak"]}
 {"frasa": "нибудь побывать", "padanan": ["suatu hari"]}
 {"frasa": "нибудь побывать в", "padanan": ["suatu hari"]}
 {"frasa": "нибудь побывать в белом", "padanan": ["suatu hari"]}
 {"frasa": "нибудь подозрительное", "padanan": ["sesuatu yang", "sesuatu yang mencurigakan"]}
 {"frasa": "нибудь поесть", "padanan": ["untuk dimakan"]}
 {"frasa": "нибудь чем", "padanan": ["yang bisa"]}
+{"frasa": "никак не", "padanan": ["tidak"]}
 {"frasa": "никакого отношения", "padanan": ["hubungannya denganmu"]}
 {"frasa": "никогда больше", "padanan": ["akan pernah"]}
 {"frasa": "никогда вас", "padanan": ["tidak"]}
@@ -2411,9 +2622,11 @@
 {"frasa": "никогда не был", "padanan": ["belum pernah"]}
 {"frasa": "никогда не видел", "padanan": ["belum pernah melihat"]}
 {"frasa": "никогда не видела", "padanan": ["pernah melihat"]}
+{"frasa": "никогда не ел", "padanan": ["pernah memakan", "pernah memakan daging"]}
 {"frasa": "никогда не забуду", "padanan": ["tidak akan pernah"]}
 {"frasa": "никогда не забывай", "padanan": ["lupakan itu"]}
 {"frasa": "никогда не ошибается", "padanan": ["pernah salah"]}
+{"frasa": "никогда не поздно", "padanan": ["terlambat untuk"]}
 {"frasa": "никогда не пытался", "padanan": ["pernah mencoba", "pernah mencoba membunuh"]}
 {"frasa": "никогда не узнаем", "padanan": ["tidak akan pernah"]}
 {"frasa": "никогда раньше", "padanan": ["belum"]}
@@ -2422,6 +2635,7 @@
 {"frasa": "никогда тебя не", "padanan": ["tidak akan pernah"]}
 {"frasa": "никому об", "padanan": ["bilang siapa", "bilang siapa siapa"]}
 {"frasa": "никому об этом", "padanan": ["bilang siapa", "bilang siapa siapa"]}
+{"frasa": "никто меня не", "padanan": ["tidak ada yang"]}
 {"frasa": "никто не", "padanan": ["tidak ada"]}
 {"frasa": "никто не живёт", "padanan": ["ada yang"]}
 {"frasa": "никто не знает", "padanan": ["tidak ada yang"]}
@@ -2443,6 +2657,7 @@
 {"frasa": "ничего не меняйте", "padanan": ["ubah apa", "ubah apa pun"]}
 {"frasa": "ничего не сказал", "padanan": ["apa apa"]}
 {"frasa": "ничего подозрительного", "padanan": ["yang"]}
+{"frasa": "ничто не", "padanan": ["tidak ada"]}
 {"frasa": "но и в", "padanan": ["tetapi juga", "tetapi juga di"]}
 {"frasa": "но теперь", "padanan": ["tapi sekarang"]}
 {"frasa": "но теперь не", "padanan": ["tapi sekarang", "tapi sekarang dia"]}
@@ -2456,7 +2671,9 @@
 {"frasa": "новый велосипед", "padanan": ["sepeda baru"]}
 {"frasa": "новый дом", "padanan": ["rumah baru"]}
 {"frasa": "новый президент", "padanan": ["presiden baru"]}
+{"frasa": "новый роман", "padanan": ["akan"]}
 {"frasa": "новый учитель", "padanan": ["baru itu"]}
+{"frasa": "новым годом", "padanan": ["tahun baru"]}
 {"frasa": "номер телефона", "padanan": ["nomor teleponnya"]}
 {"frasa": "ношу очки", "padanan": ["memakai"]}
 {"frasa": "нравится больше", "padanan": ["suka"]}
@@ -2470,10 +2687,12 @@
 {"frasa": "нравится слушать", "padanan": ["suka mendengarkan"]}
 {"frasa": "нравится твой", "padanan": ["suka"]}
 {"frasa": "нравится твоя", "padanan": ["suka"]}
+{"frasa": "нравится учить", "padanan": ["suka belajar", "suka belajar bahasa"]}
 {"frasa": "нравится футбол", "padanan": ["suka sepak", "suka sepak bola"]}
 {"frasa": "нравится шоколад", "padanan": ["suka cokelat"]}
 {"frasa": "нравится этот", "padanan": ["kamu suka"]}
 {"frasa": "нравится этот город", "padanan": ["suka kota", "suka kota ini"]}
+{"frasa": "нравится японская", "padanan": ["suka masakan", "suka masakan jepang"]}
 {"frasa": "нравятся мои", "padanan": ["suka dengan", "suka dengan tetangga"]}
 {"frasa": "нравятся яблоки", "padanan": ["suka apel"]}
 {"frasa": "ну и", "padanan": ["jadi"]}
@@ -2505,16 +2724,20 @@
 {"frasa": "о вашем будущем", "padanan": ["tentang masa", "tentang masa depanmu"]}
 {"frasa": "о книге", "padanan": ["menilai buku", "menilai buku dari"]}
 {"frasa": "о книге по", "padanan": ["menilai buku", "menilai buku dari"]}
+{"frasa": "о которой", "padanan": ["aku"]}
 {"frasa": "о мэри", "padanan": ["tentang mary"]}
 {"frasa": "о мэри говорят", "padanan": ["tentang mary"]}
 {"frasa": "о нём", "padanan": ["kamu ketahui"]}
 {"frasa": "о поездке", "padanan": ["beritahukan ibumu", "beritahukan ibumu soal"]}
 {"frasa": "о своей", "padanan": ["perusahaan"]}
 {"frasa": "о своей компании", "padanan": ["tentang perusahaan", "tentang perusahaan anda"]}
+{"frasa": "о тебе", "padanan": ["tentang"]}
 {"frasa": "о том", "padanan": ["apa"]}
+{"frasa": "о том что", "padanan": ["apa yang kemarin"]}
 {"frasa": "о чём вы", "padanan": ["yang sedang"]}
 {"frasa": "о чём он", "padanan": ["yang dia"]}
 {"frasa": "о чём то", "padanan": ["yang ingin", "yang ingin kamu"]}
+{"frasa": "о чём то спросить", "padanan": ["ingin kamu tanyakan"]}
 {"frasa": "о чём ты", "padanan": ["yang sedang"]}
 {"frasa": "об этом говорить", "padanan": ["lagi"]}
 {"frasa": "оба знаем", "padanan": ["berdua tahu", "berdua tahu apa"]}
@@ -2524,6 +2747,7 @@
 {"frasa": "обо мне", "padanan": ["tahu tentang"]}
 {"frasa": "образом я", "padanan": ["yang bisa"]}
 {"frasa": "образом я могу", "padanan": ["yang bisa saya"]}
+{"frasa": "объединённых наций", "padanan": ["perserikatan bangsa", "perserikatan bangsa bangsa"]}
 {"frasa": "объяснил мне", "padanan": ["menjelaskannya padaku"]}
 {"frasa": "объяснил это", "padanan": ["menjelaskannya"]}
 {"frasa": "обычно делаете", "padanan": ["biasanya kamu"]}
@@ -2531,6 +2755,9 @@
 {"frasa": "обычно я", "padanan": ["aku biasanya"]}
 {"frasa": "одежду какую", "padanan": ["pakaian apa", "pakaian apa saja"]}
 {"frasa": "один год", "padanan": ["satu tahun"]}
+{"frasa": "один два", "padanan": ["satu dua"]}
+{"frasa": "один два три", "padanan": ["satu dua", "satu dua tiga"]}
+{"frasa": "один два три четыре", "padanan": ["satu dua tiga empat"]}
 {"frasa": "один из худших", "padanan": ["satu film", "satu film terburuk"]}
 {"frasa": "один из худших фильмов", "padanan": ["salah satu film terburuk"]}
 {"frasa": "один плюс", "padanan": ["tambah satu", "tambah satu sama"]}
@@ -2544,7 +2771,9 @@
 {"frasa": "одну и", "padanan": ["kesalahan yang", "kesalahan yang sama"]}
 {"frasa": "одну и ту", "padanan": ["kesalahan yang", "kesalahan yang sama"]}
 {"frasa": "одну ночь", "padanan": ["menginap semalam"]}
+{"frasa": "одолжите мне", "padanan": ["pinjamkan aku"]}
 {"frasa": "одолжить мне", "padanan": ["meminjamkanku yen"]}
+{"frasa": "одолжить у", "padanan": ["pinjam"]}
 {"frasa": "одолжу тебе", "padanan": ["meminjamkanmu buku"]}
 {"frasa": "ожидания других", "padanan": ["ekspektasi orang", "ekspektasi orang lain"]}
 {"frasa": "ожидания других людей", "padanan": ["ekspektasi orang", "ekspektasi orang lain"]}
@@ -2567,6 +2796,7 @@
 {"frasa": "он всегда", "padanan": ["dia selalu"]}
 {"frasa": "он всё", "padanan": ["dia"]}
 {"frasa": "он всё ещё", "padanan": ["dia masih"]}
+{"frasa": "он вчера", "padanan": ["dia meninggal"]}
 {"frasa": "он выкуривает", "padanan": ["dia merokok", "dia merokok berapa"]}
 {"frasa": "он говорит что", "padanan": ["dia bilang"]}
 {"frasa": "он говорит что завтра", "padanan": ["dia bilang dia akan"]}
@@ -2583,6 +2813,7 @@
 {"frasa": "он ещё не", "padanan": ["dia belum"]}
 {"frasa": "он ещё спал", "padanan": ["dia masih", "dia masih tidur"]}
 {"frasa": "он её", "padanan": ["dia"]}
+{"frasa": "он женат", "padanan": ["dia sudah"]}
 {"frasa": "он живет", "padanan": ["dia tinggal"]}
 {"frasa": "он живёт", "padanan": ["dia tinggal"]}
 {"frasa": "он живёт в", "padanan": ["dia tinggal"]}
@@ -2622,11 +2853,13 @@
 {"frasa": "он поехал", "padanan": ["dia pergi"]}
 {"frasa": "он поехал в", "padanan": ["dia pergi", "dia pergi ke"]}
 {"frasa": "он поймал", "padanan": ["dia menangkap"]}
+{"frasa": "он попробовал", "padanan": ["dia mencoba"]}
 {"frasa": "он поужинал", "padanan": ["dia makan", "dia makan malam"]}
 {"frasa": "он пошёл", "padanan": ["dia pergi"]}
 {"frasa": "он преподаёт", "padanan": ["dia mengajar"]}
 {"frasa": "он привык", "padanan": ["dia sudah", "dia sudah terbiasa"]}
 {"frasa": "он привык к", "padanan": ["dia sudah", "dia sudah terbiasa"]}
+{"frasa": "он приехал", "padanan": ["dia datang"]}
 {"frasa": "он признал", "padanan": ["dia mengakui"]}
 {"frasa": "он продаёт", "padanan": ["dia menjual"]}
 {"frasa": "он пытался", "padanan": ["dia mencoba"]}
@@ -2636,6 +2869,7 @@
 {"frasa": "он сам", "padanan": ["dia sendiri"]}
 {"frasa": "он сам так", "padanan": ["dia sendiri", "dia sendiri yang"]}
 {"frasa": "он сделал", "padanan": ["dia"]}
+{"frasa": "он сделал это", "padanan": ["dia"]}
 {"frasa": "он сидел", "padanan": ["duduk"]}
 {"frasa": "он сидел на", "padanan": ["ia duduk", "ia duduk di"]}
 {"frasa": "он сильнее", "padanan": ["dia lebih", "dia lebih kuat"]}
@@ -2645,6 +2879,8 @@
 {"frasa": "он только", "padanan": ["dia baru"]}
 {"frasa": "он только что", "padanan": ["dia baru"]}
 {"frasa": "он у себя", "padanan": ["dia ada", "dia ada di"]}
+{"frasa": "он убежал", "padanan": ["melarikan diri"]}
+{"frasa": "он уже", "padanan": ["apakah dia"]}
 {"frasa": "он умеет", "padanan": ["dia bisa"]}
 {"frasa": "он умер", "padanan": ["dia meninggal"]}
 {"frasa": "он умный", "padanan": ["dia pintar"]}
@@ -2666,7 +2902,9 @@
 {"frasa": "она всё ещё", "padanan": ["dia masih"]}
 {"frasa": "она выглядела", "padanan": ["dia terlihat"]}
 {"frasa": "она говорит", "padanan": ["dia"]}
+{"frasa": "она говорит по", "padanan": ["dia bisa", "dia bisa berbahasa"]}
 {"frasa": "она дала", "padanan": ["dia"]}
+{"frasa": "она дала ему", "padanan": ["dia memberikannya"]}
 {"frasa": "она дала мне", "padanan": ["dia memberikan saya"]}
 {"frasa": "она его", "padanan": ["dia"]}
 {"frasa": "она ещё", "padanan": ["dia masih"]}
@@ -2714,6 +2952,8 @@
 {"frasa": "она сама", "padanan": ["dia belajar", "dia belajar sendiri"]}
 {"frasa": "она сделала", "padanan": ["dia melakukannya"]}
 {"frasa": "она сделала это", "padanan": ["dia melakukannya"]}
+{"frasa": "она сказала мне", "padanan": ["bahwa"]}
+{"frasa": "она сказала мне что", "padanan": ["bahwa"]}
 {"frasa": "она спрашивала", "padanan": ["dia bertanya", "dia bertanya tentang"]}
 {"frasa": "она спрашивала о", "padanan": ["dia bertanya", "dia bertanya tentang"]}
 {"frasa": "она спросила", "padanan": ["dia bertanya"]}
@@ -2721,6 +2961,7 @@
 {"frasa": "она тебе", "padanan": ["suka"]}
 {"frasa": "она тебя", "padanan": ["dia"]}
 {"frasa": "она только", "padanan": ["dia baru"]}
+{"frasa": "она только что", "padanan": ["dia baru", "dia baru saja"]}
 {"frasa": "она у себя", "padanan": ["dia ada", "dia ada di"]}
 {"frasa": "она умеет", "padanan": ["dia bisa"]}
 {"frasa": "она умерла", "padanan": ["dia meninggal"]}
@@ -2735,6 +2976,7 @@
 {"frasa": "они в", "padanan": ["mereka membutuhkannya"]}
 {"frasa": "они вас", "padanan": ["mereka"]}
 {"frasa": "они все", "padanan": ["mereka semua"]}
+{"frasa": "они всё", "padanan": ["mereka"]}
 {"frasa": "они выиграли", "padanan": ["mereka menang"]}
 {"frasa": "они до", "padanan": ["mereka masih"]}
 {"frasa": "они до сих", "padanan": ["mereka masih"]}
@@ -2796,6 +3038,8 @@
 {"frasa": "от меня", "padanan": ["aku sendiri"]}
 {"frasa": "от него слишком", "padanan": ["berharap terlalu", "berharap terlalu banyak"]}
 {"frasa": "от него слишком многого", "padanan": ["padanya"]}
+{"frasa": "от передозировки", "padanan": ["pencandu itu", "pencandu itu mati"]}
+{"frasa": "от тома", "padanan": ["dari tom"]}
 {"frasa": "от этого", "padanan": ["dengan hal"]}
 {"frasa": "от японии", "padanan": ["sebelah"]}
 {"frasa": "ответ был", "padanan": ["jawabanya mudah"]}
@@ -2823,22 +3067,27 @@
 {"frasa": "открой пожалуйста", "padanan": ["tolong buka"]}
 {"frasa": "откройте дверь", "padanan": ["buka pintunya"]}
 {"frasa": "откройте пожалуйста", "padanan": ["tolong buka"]}
+{"frasa": "открыт для", "padanan": ["terbuka untuk"]}
+{"frasa": "откуда ты", "padanan": ["bagaimana kau"]}
 {"frasa": "откуда это", "padanan": ["darimana itu", "darimana itu berasal"]}
 {"frasa": "отличную работу", "padanan": ["mengerjakannya dengan"]}
 {"frasa": "отсюда туда", "padanan": ["pindahkan batu", "pindahkan batu ini"]}
 {"frasa": "отсюда туда пожалуйста", "padanan": ["pindahkan batu", "pindahkan batu ini"]}
 {"frasa": "охотничьи собаки", "padanan": ["rubah itu"]}
+{"frasa": "очень большая", "padanan": ["sangat besar"]}
 {"frasa": "очень быстро", "padanan": ["sangat cepat"]}
 {"frasa": "очень высокая", "padanan": ["sangat tinggi"]}
 {"frasa": "очень высокий", "padanan": ["sangat tinggi"]}
 {"frasa": "очень горжусь", "padanan": ["sangat bangga", "sangat bangga dengan"]}
 {"frasa": "очень дорогой", "padanan": ["sangat mahal"]}
+{"frasa": "очень жаль", "padanan": ["sekali"]}
 {"frasa": "очень жарко", "padanan": ["sangat panas"]}
 {"frasa": "очень занят", "padanan": ["sangat sibuk", "sangat sibuk akhir"]}
 {"frasa": "очень занят в", "padanan": ["sangat sibuk", "sangat sibuk akhir"]}
 {"frasa": "очень красивая", "padanan": ["sangat cantik"]}
 {"frasa": "очень красиво", "padanan": ["indah sekali"]}
 {"frasa": "очень красивый", "padanan": ["sangat indah"]}
+{"frasa": "очень любит", "padanan": ["sangat suka"]}
 {"frasa": "очень люблю", "padanan": ["sangat suka"]}
 {"frasa": "очень надеюсь", "padanan": ["benar benar", "benar benar berharap"]}
 {"frasa": "очень надеюсь что", "padanan": ["benar benar", "benar benar berharap"]}
@@ -2855,11 +3104,14 @@
 {"frasa": "очень усталый", "padanan": ["sangat lelah"]}
 {"frasa": "очень усталый вид", "padanan": ["sangat lelah"]}
 {"frasa": "очень часто", "padanan": ["terlalu sering"]}
+{"frasa": "ошибку да", "padanan": ["kesalahan dengan", "kesalahan dengan sengaja"]}
 {"frasa": "пальто на", "padanan": ["jasmu pada", "jasmu pada sangkutan"]}
 {"frasa": "пальто на крючок", "padanan": ["jasmu pada", "jasmu pada sangkutan"]}
+{"frasa": "панамский канал", "padanan": ["panama menghubungkan", "panama menghubungkan samudra"]}
 {"frasa": "пачек сигарет", "padanan": ["pak sehari"]}
 {"frasa": "первого взгляда", "padanan": ["pandangan pertama"]}
 {"frasa": "первом этаже", "padanan": ["bangunan itu"]}
+{"frasa": "первый раз", "padanan": ["menunggangi"]}
 {"frasa": "переведена на", "padanan": ["diterjemahkan ke"]}
 {"frasa": "перед едой", "padanan": ["sebelum makan"]}
 {"frasa": "перед моим", "padanan": ["depan rumahku"]}
@@ -2868,9 +3120,12 @@
 {"frasa": "перед тем как", "padanan": ["sebelum"]}
 {"frasa": "передай мне", "padanan": ["tolong ambilkan"]}
 {"frasa": "передайте мне", "padanan": ["tolong ambilkan"]}
+{"frasa": "передать мне", "padanan": ["garamnya"]}
+{"frasa": "передать мне соль", "padanan": ["garamnya"]}
 {"frasa": "переехал в", "padanan": ["pindah ke"]}
 {"frasa": "переехала в", "padanan": ["pindah ke"]}
 {"frasa": "переехали в", "padanan": ["pindah ke"]}
+{"frasa": "переплыть реку", "padanan": ["menyebrangi sungai"]}
 {"frasa": "писать на", "padanan": ["menulis dalam", "menulis dalam bahasa"]}
 {"frasa": "писать на любом", "padanan": ["menulis dalam", "menulis dalam bahasa"]}
 {"frasa": "писать на любом языке", "padanan": ["menulis dalam bahasa apapun"]}
@@ -2888,11 +3143,13 @@
 {"frasa": "плавать так же быстро", "padanan": ["berenang secepat dia"]}
 {"frasa": "плакать или", "padanan": ["menangis atau", "menangis atau tertawa"]}
 {"frasa": "плакать или смеяться", "padanan": ["menangis atau", "menangis atau tertawa"]}
+{"frasa": "план звучит", "padanan": ["rencanamu kedengarannya", "rencanamu kedengarannya bagus"]}
 {"frasa": "планету обезьян", "padanan": ["film"]}
 {"frasa": "плачет когда", "padanan": ["menangis saat", "menangis saat dia"]}
 {"frasa": "плохое зрение", "padanan": ["penglihatannya sangat", "penglihatannya sangat buruk"]}
 {"frasa": "плюс два", "padanan": ["ditambah dua", "ditambah dua sama"]}
 {"frasa": "плюс один", "padanan": ["sama dengan", "sama dengan dua"]}
+{"frasa": "по английски но", "padanan": ["berbahasa inggris"]}
 {"frasa": "по вам", "padanan": ["rindu anda"]}
 {"frasa": "по величине", "padanan": ["terbesar"]}
 {"frasa": "по величине город", "padanan": ["terbesar kedua"]}
@@ -2929,6 +3186,9 @@
 {"frasa": "поговорить с вами", "padanan": ["dengan anda"]}
 {"frasa": "поговорить с ним", "padanan": ["berbicara dengannya tentang"]}
 {"frasa": "поговорить с томом", "padanan": ["berbicara dengan tom"]}
+{"frasa": "погода будет", "padanan": ["cuacanya bagus"]}
+{"frasa": "погода будет хорошая", "padanan": ["cuacanya bagus"]}
+{"frasa": "погода была", "padanan": ["cuacanya selalu"]}
 {"frasa": "под глазами", "padanan": ["kantung mata"]}
 {"frasa": "под деревом", "padanan": ["bawah pohon"]}
 {"frasa": "под другим", "padanan": ["meninjau masalah", "meninjau masalah ini"]}
@@ -2938,10 +3198,14 @@
 {"frasa": "под столом", "padanan": ["bawah meja"]}
 {"frasa": "под стулом", "padanan": ["bawah kursi"]}
 {"frasa": "подарю тебе", "padanan": ["berikan kamu", "berikan kamu sepeda"]}
+{"frasa": "подождать до", "padanan": ["menunggu hingga", "menunggu hingga besok"]}
+{"frasa": "подождать до завтрашнего", "padanan": ["menunggu hingga", "menunggu hingga besok"]}
 {"frasa": "подождать ещё", "padanan": ["menunggu lama", "menunggu lama tapi"]}
 {"frasa": "подождать ещё немного", "padanan": ["menunggu lama", "menunggu lama tapi"]}
 {"frasa": "подожди минутку", "padanan": ["tunggu sebentar"]}
 {"frasa": "подождите минутку", "padanan": ["tunggu sebentar"]}
+{"frasa": "подождите немного", "padanan": ["tunggu sebentar"]}
+{"frasa": "подождите пожалуйста", "padanan": ["tunggu sebentar"]}
 {"frasa": "подожду здесь", "padanan": ["menunggu di", "menunggu di sini"]}
 {"frasa": "подожду здесь пока", "padanan": ["menunggu di", "menunggu di sini"]}
 {"frasa": "подумал что", "padanan": ["kira"]}
@@ -2961,17 +3225,20 @@
 {"frasa": "поехать туда", "padanan": ["pergi ke", "pergi ke sana"]}
 {"frasa": "пожаловать в", "padanan": ["datang di"]}
 {"frasa": "пожаловать на", "padanan": ["selamat datang", "selamat datang di"]}
+{"frasa": "пожалуйста вызовите", "padanan": ["tolong panggilkan"]}
 {"frasa": "пожалуйста закройте", "padanan": ["tolong tutup"]}
 {"frasa": "пожалуйста заполните", "padanan": ["silakan isi", "silakan isi formulir"]}
 {"frasa": "пожалуйста не", "padanan": ["tolong"]}
 {"frasa": "пожалуйста ничего", "padanan": ["tolong jangan"]}
 {"frasa": "пожалуйста ничего не", "padanan": ["tolong jangan"]}
+{"frasa": "пожалуйста подождите", "padanan": ["mohon tunggu"]}
 {"frasa": "пожалуйста соль", "padanan": ["tolong ambilkan"]}
 {"frasa": "пожалуйста сумку", "padanan": ["tolong buka"]}
 {"frasa": "пожалуйста эти", "padanan": ["tolong jangan", "tolong jangan tebang"]}
 {"frasa": "пожалуйста эти деревья", "padanan": ["tolong jangan", "tolong jangan tebang"]}
 {"frasa": "пожалуйста это", "padanan": ["ke"]}
 {"frasa": "пожалуйста это опасно", "padanan": ["tolong jangan", "tolong jangan pergi"]}
+{"frasa": "позвоните мне", "padanan": ["tolong telepon"]}
 {"frasa": "позвоню ему", "padanan": ["akan"]}
 {"frasa": "позвоню тебе", "padanan": ["akan"]}
 {"frasa": "пойду с", "padanan": ["akan"]}
@@ -2988,6 +3255,7 @@
 {"frasa": "пока не хочу показывать", "padanan": ["masih belum mau menunjukkannya"]}
 {"frasa": "пока она", "padanan": ["menunggu di", "menunggu di sini"]}
 {"frasa": "пока я", "padanan": ["sini hingga"]}
+{"frasa": "покажу тебе", "padanan": ["akan"]}
 {"frasa": "показать мне", "padanan": ["menunjukkanku cara", "menunjukkanku cara melakukan"]}
 {"frasa": "показать мне как", "padanan": ["menunjukkanku cara", "menunjukkanku cara melakukan"]}
 {"frasa": "показать мне как это", "padanan": ["melakukan itu"]}
@@ -3018,6 +3286,7 @@
 {"frasa": "понимаю о", "padanan": ["mengerti"]}
 {"frasa": "понимаю о чём", "padanan": ["mengerti apa yang"]}
 {"frasa": "понимаю что", "padanan": ["paham"]}
+{"frasa": "понимаю что ты", "padanan": ["apa"]}
 {"frasa": "понравилась его", "padanan": ["musiknya tidak", "musiknya tidak kamu"]}
 {"frasa": "понравилась его музыка", "padanan": ["musiknya tidak", "musiknya tidak kamu"]}
 {"frasa": "понравилась его музыка нет", "padanan": ["kamu suka musiknya tidak"]}
@@ -3073,6 +3342,7 @@
 {"frasa": "почему вы хотите", "padanan": ["kenapa kamu ingin"]}
 {"frasa": "почему мне", "padanan": ["mengapa aku"]}
 {"frasa": "почему не", "padanan": ["kamu tidak"]}
+{"frasa": "почему небо", "padanan": ["kenapa langit", "kenapa langit terlihat"]}
 {"frasa": "почему он вам", "padanan": ["kenapa kamu", "kenapa kamu suka"]}
 {"frasa": "почему он тебе", "padanan": ["kenapa kamu", "kenapa kamu suka"]}
 {"frasa": "почему она вам", "padanan": ["kenapa kamu", "kenapa kamu suka"]}
@@ -3110,7 +3380,9 @@
 {"frasa": "прекрати это", "padanan": ["hentikan itu"]}
 {"frasa": "преподаватель французского", "padanan": ["guru bahasa", "guru bahasa prancisku"]}
 {"frasa": "преподаёт английский", "padanan": ["mengajar bahasa", "mengajar bahasa inggris"]}
+{"frasa": "прибыл в", "padanan": ["di"]}
 {"frasa": "привет как дела", "padanan": ["hai bagaimana kabarmu"]}
+{"frasa": "привык к", "padanan": ["terbiasa"]}
 {"frasa": "пригласила меня", "padanan": ["mengundangku ke", "mengundangku ke pesta"]}
 {"frasa": "приговорён к", "padanan": ["dijatuhi hukuman", "dijatuhi hukuman mati"]}
 {"frasa": "приговорён к смерти", "padanan": ["dijatuhi hukuman", "dijatuhi hukuman mati"]}
@@ -3118,6 +3390,7 @@
 {"frasa": "приехал в японию", "padanan": ["datang ke", "datang ke jepang"]}
 {"frasa": "приехала в", "padanan": ["datang"]}
 {"frasa": "приехала в японию", "padanan": ["datang ke", "datang ke jepang"]}
+{"frasa": "признал свою", "padanan": ["mengakui kesalahannya"]}
 {"frasa": "примерно одного", "padanan": ["seusia denganmu"]}
 {"frasa": "примерно ровесники", "padanan": ["seusia denganmu"]}
 {"frasa": "примерно ровесницы", "padanan": ["seusia denganmu"]}
@@ -3142,6 +3415,7 @@
 {"frasa": "проблема в том", "padanan": ["masalahnya"]}
 {"frasa": "проблема в том что", "padanan": ["masalahnya"]}
 {"frasa": "проблема которую", "padanan": ["masalah yang", "masalah yang harus"]}
+{"frasa": "проблема которую ты", "padanan": ["masalah yang"]}
 {"frasa": "проблему под", "padanan": ["meninjau masalah", "meninjau masalah ini"]}
 {"frasa": "проблему под другим", "padanan": ["meninjau masalah", "meninjau masalah ini"]}
 {"frasa": "пробыли за", "padanan": ["tinggal di", "tinggal di luar"]}
@@ -3213,6 +3487,8 @@
 {"frasa": "раз ты", "padanan": ["berapa kali"]}
 {"frasa": "раза в", "padanan": ["kali"]}
 {"frasa": "разбираюсь в", "padanan": ["tahu"]}
+{"frasa": "разу не", "padanan": ["pernah"]}
+{"frasa": "разу не был", "padanan": ["pernah"]}
 {"frasa": "рано вставать", "padanan": ["bangun pagi"]}
 {"frasa": "раньше он", "padanan": ["biasanya makan", "biasanya makan di"]}
 {"frasa": "расскажи мне", "padanan": ["ceritakan"]}
@@ -3223,6 +3499,7 @@
 {"frasa": "риса весит", "padanan": ["mangkok nasi", "mangkok nasi kurang"]}
 {"frasa": "родилась в", "padanan": ["lahir di"]}
 {"frasa": "родилась в осаке", "padanan": ["lahir di", "lahir di osaka"]}
+{"frasa": "родился 22", "padanan": ["lahir pada", "lahir pada tanggal"]}
 {"frasa": "родился в", "padanan": ["lahir di"]}
 {"frasa": "родился в году", "padanan": ["lahir pada tahun"]}
 {"frasa": "родился в осаке", "padanan": ["lahir di", "lahir di osaka"]}
@@ -3233,6 +3510,8 @@
 {"frasa": "родной язык", "padanan": ["adalah bahasa"]}
 {"frasa": "родном городе", "padanan": ["dikuburkan di", "dikuburkan di kota"]}
 {"frasa": "рождения мэри", "padanan": ["ulang tahun", "ulang tahun marry"]}
+{"frasa": "рождения мюриэл", "padanan": ["ulang tahun"]}
+{"frasa": "рождения том", "padanan": ["ulang tahun", "ulang tahun tom"]}
 {"frasa": "россия самая", "padanan": ["rusia adalah", "rusia adalah negara"]}
 {"frasa": "рубашку и", "padanan": ["kaosmu dan", "kaosmu dan berbaringlah"]}
 {"frasa": "руки были", "padanan": ["tangannya sedingin", "tangannya sedingin es"]}
@@ -3246,9 +3525,13 @@
 {"frasa": "рядом с", "padanan": ["di"]}
 {"frasa": "рядом со", "padanan": ["dekat"]}
 {"frasa": "рядом со мной", "padanan": ["dekat denganku"]}
+{"frasa": "с братом", "padanan": ["bioskop"]}
+{"frasa": "с братом в", "padanan": ["bioskop"]}
 {"frasa": "с вами всё", "padanan": ["apa apa"]}
 {"frasa": "с вами познакомиться", "padanan": ["denganmu"]}
 {"frasa": "с вами примерно", "padanan": ["seusia denganmu"]}
+{"frasa": "с вашим", "padanan": ["dengan pendapat"]}
+{"frasa": "с вашим мнением", "padanan": ["dengan pendapat"]}
 {"frasa": "с голоду", "padanan": ["aku kelaparan"]}
 {"frasa": "с деньгами", "padanan": ["lakukan dengan"]}
 {"frasa": "с дерева", "padanan": ["jatuh dari", "jatuh dari pohon"]}
@@ -3256,17 +3539,26 @@
 {"frasa": "с днём рождения", "padanan": ["ulang tahun"]}
 {"frasa": "с добрым", "padanan": ["selamat pagi"]}
 {"frasa": "с добрым утром", "padanan": ["selamat pagi"]}
+{"frasa": "с его", "padanan": ["bertemu ayahnya"]}
+{"frasa": "с его отцом", "padanan": ["bertemu ayahnya"]}
+{"frasa": "с закрытыми", "padanan": ["menutup"]}
 {"frasa": "с закрытыми глазами", "padanan": ["matanya"]}
 {"frasa": "с каких", "padanan": ["sejak kapan"]}
 {"frasa": "с кем", "padanan": ["dengan siapa"]}
 {"frasa": "с кем вы", "padanan": ["dengan siapa kamu"]}
+{"frasa": "с лёгкостью", "padanan": ["dengan mudah"]}
+{"frasa": "с меня", "padanan": ["muak"]}
 {"frasa": "с моста", "padanan": ["jatuh dari", "jatuh dari jembatan"]}
 {"frasa": "с мэри", "padanan": ["mary"]}
 {"frasa": "с мэри в", "padanan": ["dengan mary"]}
 {"frasa": "с ним больше", "padanan": ["dengannya lagi"]}
 {"frasa": "с ним лично", "padanan": ["mengenalnya secara", "mengenalnya secara pribadi"]}
 {"frasa": "с ними не", "padanan": ["mengenal mereka"]}
+{"frasa": "с новым", "padanan": ["selamat tahun", "selamat tahun baru"]}
+{"frasa": "с новым годом", "padanan": ["selamat tahun", "selamat tahun baru"]}
 {"frasa": "с огнём", "padanan": ["bubungan"]}
+{"frasa": "с первого", "padanan": ["pandangan pertama"]}
+{"frasa": "с первого взгляда", "padanan": ["pandangan pertama"]}
 {"frasa": "с поличным", "padanan": ["tertangkap basah"]}
 {"frasa": "с постели", "padanan": ["dari tempat", "dari tempat tidur"]}
 {"frasa": "с радостью", "padanan": ["dengan senang", "dengan senang hati"]}
@@ -3296,6 +3588,7 @@
 {"frasa": "самое красивое", "padanan": ["terindah yang", "terindah yang pernah"]}
 {"frasa": "самое красивое озеро", "padanan": ["terindah yang", "terindah yang pernah"]}
 {"frasa": "самый лучший", "padanan": ["yang terbaik"]}
+{"frasa": "свежие фрукты", "padanan": ["segar baik", "segar baik untuk"]}
 {"frasa": "свет пожалуйста", "padanan": ["matikan lampunya"]}
 {"frasa": "свободного времени", "padanan": ["luang hari", "luang hari ini"]}
 {"frasa": "свободное время", "padanan": ["saat"]}
@@ -3304,9 +3597,11 @@
 {"frasa": "своих детей", "padanan": ["anak anaknya"]}
 {"frasa": "свой адрес", "padanan": ["tulis alamatmu", "tulis alamatmu di"]}
 {"frasa": "свой вопрос", "padanan": ["pertanyaanmu sendiri"]}
+{"frasa": "свой нож", "padanan": ["tolong pinjamkan", "tolong pinjamkan aku"]}
 {"frasa": "свой паспорт", "padanan": ["paspor anda"]}
 {"frasa": "свою комнату", "padanan": ["kamarku padanya"]}
 {"frasa": "свою одежду", "padanan": ["menyetrika pakaiannya"]}
+{"frasa": "свою ошибку", "padanan": ["mengakui kesalahannya"]}
 {"frasa": "своё имя и", "padanan": ["dan alamat"]}
 {"frasa": "своё имя и адрес", "padanan": ["dan alamat anda"]}
 {"frasa": "своё место", "padanan": ["tempat dudukmu"]}
@@ -3320,6 +3615,7 @@
 {"frasa": "сделал всё чтобы", "padanan": ["melakukan banyak", "melakukan banyak hal"]}
 {"frasa": "сделал всё чтобы стать", "padanan": ["telah melakukan banyak hal"]}
 {"frasa": "сделал это", "padanan": ["melakukannya"]}
+{"frasa": "сделал это не", "padanan": ["melakukannya"]}
 {"frasa": "сделала это", "padanan": ["melakukannya"]}
 {"frasa": "сделали то", "padanan": ["melakukan apa", "melakukan apa yang"]}
 {"frasa": "сделали что", "padanan": ["melakukan yang", "melakukan yang kami"]}
@@ -3333,6 +3629,8 @@
 {"frasa": "себя в руках", "padanan": ["kendalikan dirimu"]}
 {"frasa": "себя виноватой", "padanan": ["merasa bersalah"]}
 {"frasa": "себя виноватым", "padanan": ["merasa bersalah"]}
+{"frasa": "сегодня 18", "padanan": ["hari ini", "hari ini tanggal"]}
+{"frasa": "сегодня 18 июня", "padanan": ["hari ini", "hari ini tanggal"]}
 {"frasa": "сегодня был", "padanan": ["hari ini"]}
 {"frasa": "сегодня вечером", "padanan": ["malam ini"]}
 {"frasa": "сегодня гораздо", "padanan": ["hari ini"]}
@@ -3352,6 +3650,7 @@
 {"frasa": "сейчас без четверти", "padanan": ["sekarang jam"]}
 {"frasa": "сейчас занят", "padanan": ["sedang sibuk"]}
 {"frasa": "сейчас начнётся", "padanan": ["segera dimulai"]}
+{"frasa": "сейчас три", "padanan": ["sekarang pukul"]}
 {"frasa": "сели не", "padanan": ["naik kereta", "naik kereta yang"]}
 {"frasa": "семи тысяч", "padanan": ["tujuh ribu", "tujuh ribu bahasa"]}
 {"frasa": "семи тысяч языков", "padanan": ["tujuh ribu", "tujuh ribu bahasa"]}
@@ -3380,6 +3679,8 @@
 {"frasa": "сказал что", "padanan": ["berkata"]}
 {"frasa": "сказала им", "padanan": ["bu guru", "bu guru memberi"]}
 {"frasa": "сказала мне", "padanan": ["memberitahuku"]}
+{"frasa": "сказала мне что", "padanan": ["bahwa"]}
+{"frasa": "сказала мне что беременна", "padanan": ["bahwa ia hamil"]}
 {"frasa": "сказала что", "padanan": ["bilang"]}
 {"frasa": "сказать правду", "padanan": ["mengatakan yang", "mengatakan yang sebenarnya"]}
 {"frasa": "сказать тому", "padanan": ["memberi tahu", "memberi tahu tom"]}
@@ -3393,6 +3694,7 @@
 {"frasa": "сколько времени вы", "padanan": ["berapa lama"]}
 {"frasa": "сколько времени ты", "padanan": ["berapa lama"]}
 {"frasa": "сколько вы", "padanan": ["sudah berapa"]}
+{"frasa": "сколько вы вчера", "padanan": ["tidur jam berapa"]}
 {"frasa": "сколько вы уже", "padanan": ["berapa lama"]}
 {"frasa": "сколько вы уже учите", "padanan": ["kapan kamu belajar"]}
 {"frasa": "сколько денег", "padanan": ["berapa banyak", "berapa banyak uang"]}
@@ -3420,6 +3722,7 @@
 {"frasa": "сколько ты", "padanan": ["sudah berapa"]}
 {"frasa": "сколько ты уже", "padanan": ["berapa lama"]}
 {"frasa": "сколько у вас", "padanan": ["ada"]}
+{"frasa": "сколько у вас в", "padanan": ["ada"]}
 {"frasa": "сколько у тебя", "padanan": ["berapa banyak"]}
 {"frasa": "сколько учеников", "padanan": ["ada berapa"]}
 {"frasa": "сколько учеников в", "padanan": ["ada berapa"]}
@@ -3496,6 +3799,7 @@
 {"frasa": "согласна с", "padanan": ["setuju"]}
 {"frasa": "соль и", "padanan": ["garam dan", "garam dan mericanya"]}
 {"frasa": "соль и перец", "padanan": ["garam dan", "garam dan mericanya"]}
+{"frasa": "состоит из", "padanan": ["terdiri dari"]}
 {"frasa": "спал в", "padanan": ["tidur di"]}
 {"frasa": "спал на", "padanan": ["tidur di"]}
 {"frasa": "спала на", "padanan": ["itu tidur"]}
@@ -3504,10 +3808,12 @@
 {"frasa": "спасибо вам за быстрый", "padanan": ["terima kasih telah menjawabnya"]}
 {"frasa": "спасибо за", "padanan": ["terima kasih"]}
 {"frasa": "спасибо за ваш", "padanan": ["terima kasih"]}
+{"frasa": "спасибо за помощь", "padanan": ["terima kasih"]}
 {"frasa": "спасибо тебе", "padanan": ["terima kasih"]}
 {"frasa": "спасибо тебе за", "padanan": ["terima kasih"]}
 {"frasa": "спасибо что", "padanan": ["terima"]}
 {"frasa": "спасибо я", "padanan": ["terima kasih"]}
+{"frasa": "спасибо я сыт", "padanan": ["terima kasih"]}
 {"frasa": "спасти мир", "padanan": ["menyelamatkan dunia"]}
 {"frasa": "спать в девять", "padanan": ["tidur jam", "tidur jam sembilan"]}
 {"frasa": "спать в десять", "padanan": ["tidur jam", "tidur jam sepuluh"]}
@@ -3517,6 +3823,7 @@
 {"frasa": "среда четверг", "padanan": ["rabu kamis", "rabu kamis jumat"]}
 {"frasa": "среда четверг пятница", "padanan": ["rabu kamis", "rabu kamis jumat"]}
 {"frasa": "стакан воды", "padanan": ["segelas air"]}
+{"frasa": "стакан воды пожалуйста", "padanan": ["segelas air", "segelas air putih"]}
 {"frasa": "стакана апельсинового", "padanan": ["gelas jus", "gelas jus jeruk"]}
 {"frasa": "стакана апельсинового сока", "padanan": ["gelas jus", "gelas jus jeruk"]}
 {"frasa": "станция в", "padanan": ["stasiunnya"]}
@@ -3535,13 +3842,17 @@
 {"frasa": "страна в мире", "padanan": ["negara terbesar", "negara terbesar di"]}
 {"frasa": "студент из", "padanan": ["siswa dari", "siswa dari jepang"]}
 {"frasa": "студент из японии", "padanan": ["siswa dari", "siswa dari jepang"]}
+{"frasa": "суди о", "padanan": ["menilai buku", "menilai buku dari"]}
+{"frasa": "сумка открыта", "padanan": ["tasmu terbuka"]}
 {"frasa": "сумку здесь", "padanan": ["tasmu di", "tasmu di sini"]}
 {"frasa": "сумку чтобы", "padanan": ["tas anda", "tas anda agar"]}
 {"frasa": "сумку чтобы мы", "padanan": ["tas anda", "tas anda agar"]}
 {"frasa": "сходить в", "padanan": ["pergi ke"]}
 {"frasa": "сходить в кино", "padanan": ["pergi ke", "pergi ke bioskop"]}
+{"frasa": "сходить в туалет", "padanan": ["pergi ke"]}
 {"frasa": "сходить к", "padanan": ["pergi"]}
 {"frasa": "сходить к врачу", "padanan": ["pergi ke", "pergi ke dokter"]}
+{"frasa": "счастливого дня", "padanan": ["selamat hari"]}
 {"frasa": "счастливы то", "padanan": ["senang aku", "senang aku ikut"]}
 {"frasa": "счастливы то и", "padanan": ["senang aku", "senang aku ikut"]}
 {"frasa": "счастливы то и я", "padanan": ["senang aku ikut senang"]}
@@ -3567,6 +3878,7 @@
 {"frasa": "так рад что", "padanan": ["sangat senang"]}
 {"frasa": "так рада", "padanan": ["sangat senang", "sangat senang kau"]}
 {"frasa": "так рада что", "padanan": ["sangat senang", "sangat senang kau"]}
+{"frasa": "так спешишь", "padanan": ["begitu tergesa", "begitu tergesa gesa"]}
 {"frasa": "так что", "padanan": ["jadi"]}
 {"frasa": "таким образом", "padanan": ["cara ini"]}
 {"frasa": "такого никогда", "padanan": ["tidak pernah"]}
@@ -3576,6 +3888,7 @@
 {"frasa": "такой долгой поездки", "padanan": ["perjalanan jauh"]}
 {"frasa": "такой же", "padanan": ["persis dengan"]}
 {"frasa": "такой татуировки", "padanan": ["seperti itu"]}
+{"frasa": "там большая", "padanan": ["sana ada", "sana ada lubang"]}
 {"frasa": "там жизнь", "padanan": ["ada air"]}
 {"frasa": "там никогда", "padanan": ["belum pernah"]}
 {"frasa": "там никогда не", "padanan": ["belum pernah ke"]}
@@ -3588,10 +3901,12 @@
 {"frasa": "твой брат", "padanan": ["saudaramu"]}
 {"frasa": "твой дом", "padanan": ["kalian"]}
 {"frasa": "твой любимый", "padanan": ["favoritmu"]}
+{"frasa": "твоя мать", "padanan": ["ibumu"]}
 {"frasa": "твоя помощь", "padanan": ["bantuanmu"]}
 {"frasa": "твоё время", "padanan": ["waktumu sudah"]}
 {"frasa": "твоё имя", "padanan": ["nama anda"]}
 {"frasa": "твоё письмо", "padanan": ["suratmu kemarin"]}
+{"frasa": "твоём месте я бы", "padanan": ["aku jadi kamu aku"]}
 {"frasa": "те книги", "padanan": ["membaca buku", "membaca buku buku"]}
 {"frasa": "те кто", "padanan": ["berhitung dan", "berhitung dan mereka"]}
 {"frasa": "тебе кое", "padanan": ["sesuatu"]}
@@ -3654,6 +3969,7 @@
 {"frasa": "то не так", "padanan": ["yang salah"]}
 {"frasa": "то помочь", "padanan": ["ada yang", "ada yang bisa"]}
 {"frasa": "то скрывает", "padanan": ["menyembunyikan sesuatu"]}
+{"frasa": "то спросить", "padanan": ["kamu tanyakan"]}
 {"frasa": "то умеешь", "padanan": ["kamu bisa"]}
 {"frasa": "то что", "padanan": ["yang"]}
 {"frasa": "то что я", "padanan": ["marah pada apa"]}
@@ -3665,10 +3981,12 @@
 {"frasa": "того же что", "padanan": ["yang kamu", "yang kamu mau"]}
 {"frasa": "того же что и", "padanan": ["yang"]}
 {"frasa": "того чего", "padanan": ["yang kamu", "yang kamu mau"]}
+{"frasa": "тоже говорит", "padanan": ["juga bisa", "juga bisa bahasa"]}
 {"frasa": "тоже люблю", "padanan": ["kamu juga"]}
 {"frasa": "тоже не", "padanan": ["juga tidak"]}
 {"frasa": "тоже не могу", "padanan": ["juga tidak"]}
 {"frasa": "тоже нравится", "padanan": ["juga suka"]}
+{"frasa": "тоже так", "padanan": ["juga berpikir"]}
 {"frasa": "тоже хочу", "padanan": ["juga ingin", "juga ingin menikah"]}
 {"frasa": "той машиной", "padanan": ["mobil itu"]}
 {"frasa": "только из", "padanan": ["hanya ada", "hanya ada di"]}
@@ -3689,6 +4007,7 @@
 {"frasa": "том был", "padanan": ["tom"]}
 {"frasa": "том был в", "padanan": ["tom"]}
 {"frasa": "том был на", "padanan": ["tom"]}
+{"frasa": "том быстро", "padanan": ["tom cepat"]}
 {"frasa": "том в", "padanan": ["tom"]}
 {"frasa": "том вас", "padanan": ["tom"]}
 {"frasa": "том видел", "padanan": ["tom melihat"]}
@@ -3696,6 +4015,7 @@
 {"frasa": "том всегда носит", "padanan": ["tom selalu"]}
 {"frasa": "том всегда ходит", "padanan": ["tom selalu"]}
 {"frasa": "том всё", "padanan": ["tom"]}
+{"frasa": "том всё ещё", "padanan": ["tom masih dirawat"]}
 {"frasa": "том выглядел", "padanan": ["tom terlihat"]}
 {"frasa": "том выглядит", "padanan": ["tom terlihat"]}
 {"frasa": "том выстрелил", "padanan": ["tom menembak"]}
@@ -3743,6 +4063,8 @@
 {"frasa": "том левша", "padanan": ["tom kidal"]}
 {"frasa": "том лжёт", "padanan": ["tom berbohong"]}
 {"frasa": "том лучший", "padanan": ["tom adalah"]}
+{"frasa": "том любил", "padanan": ["tom mencintai", "tom mencintai mary"]}
+{"frasa": "том любил мэри", "padanan": ["tom mencintai", "tom mencintai mary"]}
 {"frasa": "том любит", "padanan": ["tom suka"]}
 {"frasa": "том меня", "padanan": ["tom"]}
 {"frasa": "том меня не", "padanan": ["tom tidak"]}
@@ -3764,11 +4086,13 @@
 {"frasa": "том не может", "padanan": ["tom tidak"]}
 {"frasa": "том не очень", "padanan": ["tom tidak"]}
 {"frasa": "том не привык", "padanan": ["tom tidak", "tom tidak terbiasa"]}
+{"frasa": "том не привык к", "padanan": ["tom tidak terbiasa"]}
 {"frasa": "том не умеет", "padanan": ["tom tidak"]}
 {"frasa": "том не хочет", "padanan": ["tom tidak ingin"]}
 {"frasa": "том не хочет с", "padanan": ["tom tidak ingin"]}
 {"frasa": "том не хочет чтобы", "padanan": ["tom tidak ingin"]}
 {"frasa": "том никогда не видел", "padanan": ["tom belum pernah melihat"]}
+{"frasa": "том никогда не ел", "padanan": ["tom belum"]}
 {"frasa": "том никогда не пытался", "padanan": ["tahu tom tidak pernah"]}
 {"frasa": "том обнял", "padanan": ["tom memeluk"]}
 {"frasa": "том обнял своего", "padanan": ["tom memeluk"]}
@@ -3783,6 +4107,7 @@
 {"frasa": "том покупает", "padanan": ["tom membeli"]}
 {"frasa": "том покупает и", "padanan": ["tom membeli", "tom membeli dan"]}
 {"frasa": "том покупает и продаёт", "padanan": ["tom membeli dan menjual"]}
+{"frasa": "том получил", "padanan": ["tom"]}
 {"frasa": "том понял", "padanan": ["tom menyadari"]}
 {"frasa": "том понял что", "padanan": ["tom menyadari"]}
 {"frasa": "том попросил", "padanan": ["tom meminta"]}
@@ -3821,6 +4146,7 @@
 {"frasa": "том там работает", "padanan": ["tom berkerja", "tom berkerja di"]}
 {"frasa": "том тебя", "padanan": ["tom"]}
 {"frasa": "том тоже", "padanan": ["tom juga"]}
+{"frasa": "том тоже говорит", "padanan": ["tom juga", "tom juga bisa"]}
 {"frasa": "том только", "padanan": ["tom baru", "tom baru saja"]}
 {"frasa": "том только что", "padanan": ["tom baru", "tom baru saja"]}
 {"frasa": "том туда", "padanan": ["tom tidak"]}
@@ -3842,16 +4168,21 @@
 {"frasa": "том хочет быть", "padanan": ["tom ingin", "tom ingin menjadi"]}
 {"frasa": "том хочет пойти", "padanan": ["tom ingin", "tom ingin pergi"]}
 {"frasa": "том часто", "padanan": ["tom sering"]}
+{"frasa": "том человек", "padanan": ["tom laki"]}
 {"frasa": "том читает", "padanan": ["tom sedang"]}
 {"frasa": "тома в", "padanan": ["tom"]}
+{"frasa": "тома всё", "padanan": ["tom sehat"]}
 {"frasa": "тома есть", "padanan": ["memiliki"]}
 {"frasa": "тома на", "padanan": ["tom"]}
+{"frasa": "тома на вечеринку", "padanan": ["tom ke", "tom ke pesta"]}
 {"frasa": "тома не", "padanan": ["tom"]}
 {"frasa": "тома нет", "padanan": ["tom tidak"]}
 {"frasa": "тома что", "padanan": ["tom apa", "tom apa yang"]}
 {"frasa": "тома что он", "padanan": ["tom apa", "tom apa yang"]}
 {"frasa": "тома что он хочет", "padanan": ["pada tom apa yang"]}
+{"frasa": "тому в", "padanan": ["tom"]}
 {"frasa": "тому не", "padanan": ["tom tidak"]}
+{"frasa": "тому не нравится", "padanan": ["tom tidak"]}
 {"frasa": "тому нравится", "padanan": ["tom suka"]}
 {"frasa": "тому нравится путешествовать", "padanan": ["tom suka"]}
 {"frasa": "тому он", "padanan": ["tom"]}
@@ -3875,7 +4206,9 @@
 {"frasa": "три дня", "padanan": ["tiga hari"]}
 {"frasa": "три месяца", "padanan": ["tiga bulan"]}
 {"frasa": "три недели", "padanan": ["tiga minggu"]}
+{"frasa": "три письма", "padanan": ["tiga pucuk", "tiga pucuk surat"]}
 {"frasa": "три раза", "padanan": ["tiga kali"]}
+{"frasa": "три собаки", "padanan": ["tiga ekor", "tiga ekor anjing"]}
 {"frasa": "три часа", "padanan": ["tiga jam"]}
 {"frasa": "три четыре", "padanan": ["tiga empat"]}
 {"frasa": "три четыре пять", "padanan": ["tiga empat", "tiga empat lima"]}
@@ -3907,6 +4240,7 @@
 {"frasa": "ты богатая", "padanan": ["kamu kaya"]}
 {"frasa": "ты богатый", "padanan": ["kamu kaya"]}
 {"frasa": "ты боишься", "padanan": ["kamu takut"]}
+{"frasa": "ты в", "padanan": ["kamu"]}
 {"frasa": "ты в порядке", "padanan": ["kamu tidak apa"]}
 {"frasa": "ты в этом", "padanan": ["apa kau yakin"]}
 {"frasa": "ты ведь", "padanan": ["kamu sudah"]}
@@ -3915,6 +4249,7 @@
 {"frasa": "ты веришь", "padanan": ["apakah kamu"]}
 {"frasa": "ты веришь в", "padanan": ["apakah kamu"]}
 {"frasa": "ты вернулся", "padanan": ["kamu kembali"]}
+{"frasa": "ты вернёшься", "padanan": ["kamu pulang"]}
 {"frasa": "ты видел", "padanan": ["sudahkah kamu"]}
 {"frasa": "ты вообще", "padanan": ["apakah kamu"]}
 {"frasa": "ты всё", "padanan": ["kamu"]}
@@ -3926,8 +4261,10 @@
 {"frasa": "ты где", "padanan": ["kamu di"]}
 {"frasa": "ты делаешь", "padanan": ["yang kamu"]}
 {"frasa": "ты должен", "padanan": ["kamu harus"]}
+{"frasa": "ты должен держать", "padanan": ["kamu harus"]}
 {"frasa": "ты должен его", "padanan": ["kamu sudah", "kamu sudah berjanji"]}
 {"frasa": "ты должна", "padanan": ["kamu harus"]}
+{"frasa": "ты ей", "padanan": ["yang kamu"]}
 {"frasa": "ты ей не", "padanan": ["kamu tidak"]}
 {"frasa": "ты ему ничего", "padanan": ["kamu tidak", "kamu tidak mengatakan"]}
 {"frasa": "ты ему ничего не", "padanan": ["kamu tidak mengatakan apa"]}
@@ -3972,11 +4309,13 @@
 {"frasa": "ты обычно занимаешься", "padanan": ["kamu lakukan"]}
 {"frasa": "ты очень", "padanan": ["kamu"]}
 {"frasa": "ты победил", "padanan": ["kamu menang"]}
+{"frasa": "ты поел", "padanan": ["kamu sudah", "kamu sudah makan"]}
 {"frasa": "ты прав", "padanan": ["kamu benar"]}
 {"frasa": "ты права", "padanan": ["kamu benar"]}
 {"frasa": "ты провёл", "padanan": ["menghabiskan waktu", "menghabiskan waktu liburan"]}
 {"frasa": "ты прочитал", "padanan": ["kamu baca"]}
 {"frasa": "ты с", "padanan": ["apakah"]}
+{"frasa": "ты сегодня", "padanan": ["kamu terlihat"]}
 {"frasa": "ты собираешься", "padanan": ["yang akan"]}
 {"frasa": "ты совершенно", "padanan": ["memang benar"]}
 {"frasa": "ты соображаешь", "padanan": ["kamu"]}
@@ -3997,7 +4336,9 @@
 {"frasa": "ты хочешь", "padanan": ["kamu"]}
 {"frasa": "ты хочешь чтобы", "padanan": ["kamu ingin"]}
 {"frasa": "ты часто", "padanan": ["apakah kamu"]}
+{"frasa": "ты что", "padanan": ["kamu"]}
 {"frasa": "ты это сделал", "padanan": ["kau melakukannya"]}
+{"frasa": "ты это серьёзно", "padanan": ["kau serius"]}
 {"frasa": "ты этого", "padanan": ["kamu tidak", "kamu tidak melakukan"]}
 {"frasa": "ты этого не", "padanan": ["kamu tidak", "kamu tidak melakukan"]}
 {"frasa": "тысяч иен", "padanan": ["000 yen"]}
@@ -4012,6 +4353,7 @@
 {"frasa": "у каждого", "padanan": ["orang"]}
 {"frasa": "у каждой", "padanan": ["negara"]}
 {"frasa": "у каждой страны", "padanan": ["negara memiliki"]}
+{"frasa": "у кошки", "padanan": ["punya"]}
 {"frasa": "у меня всё", "padanan": ["baik"]}
 {"frasa": "у меня два", "padanan": ["punya dua"]}
 {"frasa": "у меня двое", "padanan": ["punya dua"]}
@@ -4020,7 +4362,9 @@
 {"frasa": "у меня не", "padanan": ["gagal"]}
 {"frasa": "у меня нет", "padanan": ["aku tidak punya"]}
 {"frasa": "у меня нет времени", "padanan": ["aku tidak punya waktu"]}
+{"frasa": "у моей", "padanan": ["saya"]}
 {"frasa": "у нас для", "padanan": ["punya kejutan", "punya kejutan kecil"]}
+{"frasa": "у нас есть", "padanan": ["memiliki"]}
 {"frasa": "у нас нет", "padanan": ["kami tidak punya"]}
 {"frasa": "у нас обоих", "padanan": ["kami berdua punya"]}
 {"frasa": "у нас с", "padanan": ["punya ide", "punya ide yang"]}
@@ -4043,9 +4387,11 @@
 {"frasa": "у тебя есть машина", "padanan": ["punya mobil"]}
 {"frasa": "у тебя трое", "padanan": ["punya tiga", "punya tiga orang"]}
 {"frasa": "у тома", "padanan": ["memiliki"]}
+{"frasa": "у тома всё", "padanan": ["apa tom", "apa tom sehat"]}
 {"frasa": "у тома есть", "padanan": ["memiliki"]}
 {"frasa": "у тома нет", "padanan": ["tom tidak punya"]}
 {"frasa": "у этого", "padanan": ["ini"]}
+{"frasa": "у этой", "padanan": ["ini"]}
 {"frasa": "убил мэри", "padanan": ["membunuh mary"]}
 {"frasa": "убираться у", "padanan": ["membersihkan"]}
 {"frasa": "убираться у себя", "padanan": ["membersihkan"]}
@@ -4077,19 +4423,24 @@
 {"frasa": "уже ждёшь автобус", "padanan": ["sudah berapa", "sudah berapa lama"]}
 {"frasa": "уже за", "padanan": ["sudah berapa", "sudah berapa lama"]}
 {"frasa": "уже за границей", "padanan": ["sudah berapa", "sudah berapa lama"]}
+{"frasa": "уже закончил", "padanan": ["sudah selesai"]}
 {"frasa": "уже заплатил", "padanan": ["sudah membayarnya"]}
 {"frasa": "уже начала", "padanan": ["sudah mulai"]}
 {"frasa": "уже одиннадцать", "padanan": ["sudah jam", "sudah jam sebelas"]}
+{"frasa": "уже пообедал", "padanan": ["sudah makan"]}
 {"frasa": "уже приняли", "padanan": ["sudah minum", "sudah minum obat"]}
+{"frasa": "уже сделал", "padanan": ["rumah"]}
 {"frasa": "уже три часа", "padanan": ["sudah menunggu", "sudah menunggu selama"]}
 {"frasa": "уже устал", "padanan": ["sudah lelah"]}
 {"frasa": "уже устала", "padanan": ["sudah lelah"]}
 {"frasa": "уже учите", "padanan": ["belajar"]}
 {"frasa": "ужинаю в", "padanan": ["makan"]}
+{"frasa": "узнали что", "padanan": ["tahu"]}
 {"frasa": "узнать где", "padanan": ["tahu dimana"]}
 {"frasa": "уйти в", "padanan": ["mengundurkan diri"]}
 {"frasa": "уйти в отставку", "padanan": ["mengundurkan diri"]}
 {"frasa": "умеет играть", "padanan": ["bisa bermain"]}
+{"frasa": "умеет играть на", "padanan": ["bisa bermain"]}
 {"frasa": "умеет кататься", "padanan": ["bisa"]}
 {"frasa": "умеет кататься на", "padanan": ["bisa"]}
 {"frasa": "умеет плавать", "padanan": ["bisa berenang"]}
@@ -4115,9 +4466,13 @@
 {"frasa": "услышал как", "padanan": ["mendengar"]}
 {"frasa": "устали после", "padanan": ["lelah setelah", "lelah setelah perjalanan"]}
 {"frasa": "усталый вид", "padanan": ["terlihat sangat", "terlihat sangat lelah"]}
+{"frasa": "утром в", "padanan": ["bangunkan"]}
+{"frasa": "утром в шесть", "padanan": ["pagi tolong", "pagi tolong bangunkan"]}
 {"frasa": "утром шёл", "padanan": ["pagi turun", "pagi turun salju"]}
 {"frasa": "утром шёл снег", "padanan": ["pagi turun", "pagi turun salju"]}
 {"frasa": "утром шёл снег а", "padanan": ["tadi pagi turun salju"]}
+{"frasa": "учебный год", "padanan": ["ajaran baru"]}
+{"frasa": "учебный год начинается", "padanan": ["ajaran baru"]}
 {"frasa": "учеников в", "padanan": ["berapa"]}
 {"frasa": "училась в", "padanan": ["kuliah di", "kuliah di swiss"]}
 {"frasa": "училась в швейцарии", "padanan": ["kuliah di", "kuliah di swiss"]}
@@ -4129,8 +4484,10 @@
 {"frasa": "учит немецкий", "padanan": ["bahasa jerman"]}
 {"frasa": "учите венгерский", "padanan": ["belajarlah bahasa", "belajarlah bahasa hungaria"]}
 {"frasa": "учите турецкий", "padanan": ["bahasa turki"]}
+{"frasa": "учитель сказал", "padanan": ["bu guru"]}
 {"frasa": "учитель сказал им", "padanan": ["guru memberi", "guru memberi tahu"]}
 {"frasa": "учитель французского", "padanan": ["guru bahasa", "guru bahasa prancisku"]}
+{"frasa": "учительница сказала", "padanan": ["bu guru"]}
 {"frasa": "учительница сказала им", "padanan": ["guru memberi", "guru memberi tahu"]}
 {"frasa": "учится водить", "padanan": ["belajar mengemudi"]}
 {"frasa": "учить английский", "padanan": ["belajar bahasa", "belajar bahasa inggris"]}
@@ -4140,6 +4497,7 @@
 {"frasa": "учить немецкий", "padanan": ["belajar bahasa", "belajar bahasa jerman"]}
 {"frasa": "учить французский", "padanan": ["mulai mempelajari"]}
 {"frasa": "учить эсперанто", "padanan": ["belajar bahasa", "belajar bahasa esperanto"]}
+{"frasa": "учу английский", "padanan": ["belajar bahasa", "belajar bahasa inggris"]}
 {"frasa": "учу французский", "padanan": ["belajar bahasa", "belajar bahasa prancis"]}
 {"frasa": "ушла жена", "padanan": ["rasakan ketika", "rasakan ketika istrimu"]}
 {"frasa": "ушёл все", "padanan": ["pergi semua", "pergi semua anak"]}
@@ -4162,7 +4520,9 @@
 {"frasa": "французскому столько же лет", "padanan": ["usianya sama denganku"]}
 {"frasa": "хватит денег", "padanan": ["cukup uang"]}
 {"frasa": "хобби коллекционирование", "padanan": ["saya adalah"]}
+{"frasa": "ходил в", "padanan": ["pergi"]}
 {"frasa": "ходила в", "padanan": ["pergi ke"]}
+{"frasa": "ходила с", "padanan": ["pergi ke"]}
 {"frasa": "ходить в", "padanan": ["berangkat sekolah"]}
 {"frasa": "ходить в школу", "padanan": ["berangkat sekolah"]}
 {"frasa": "хожу в", "padanan": ["bersekolah di"]}
@@ -4170,6 +4530,7 @@
 {"frasa": "хорошая студентка", "padanan": ["pelajar yang", "pelajar yang baik"]}
 {"frasa": "хороший повар", "padanan": ["pandai memasak"]}
 {"frasa": "хороший студент", "padanan": ["pelajar yang", "pelajar yang baik"]}
+{"frasa": "хороший человек", "padanan": ["orang yang"]}
 {"frasa": "хорошим манерам", "padanan": ["mengajarimu sopan", "mengajarimu sopan santun"]}
 {"frasa": "хорошим манерам не", "padanan": ["mengajarimu sopan", "mengajarimu sopan santun"]}
 {"frasa": "хорошо готовит", "padanan": ["pandai memasak"]}
@@ -4236,7 +4597,11 @@
 {"frasa": "хочу выпить", "padanan": ["ingin minum"]}
 {"frasa": "хочу выучить", "padanan": ["ingin belajar", "ingin belajar bahasa"]}
 {"frasa": "хочу ехать", "padanan": ["ingin pergi"]}
+{"frasa": "хочу жениться", "padanan": ["menikah"]}
+{"frasa": "хочу жениться но", "padanan": ["mau menikah", "mau menikah tapi"]}
 {"frasa": "хочу жить", "padanan": ["ingin hidup"]}
+{"frasa": "хочу замуж", "padanan": ["menikah"]}
+{"frasa": "хочу замуж но", "padanan": ["mau menikah", "mau menikah tapi"]}
 {"frasa": "хочу знать", "padanan": ["mau tahu"]}
 {"frasa": "хочу знать что", "padanan": ["ingin tahu apa"]}
 {"frasa": "хочу изменить", "padanan": ["ingin mengubah"]}
@@ -4271,6 +4636,7 @@
 {"frasa": "хочу чтобы вы", "padanan": ["mengambilnya"]}
 {"frasa": "хочу чтобы меня", "padanan": ["ingin"]}
 {"frasa": "хочу чтобы ты", "padanan": ["ingin kamu"]}
+{"frasa": "хранить секреты", "padanan": ["menjaga rahasia"]}
 {"frasa": "худших фильмов", "padanan": ["film terburuk"]}
 {"frasa": "цвет моей", "padanan": ["warna kausku"]}
 {"frasa": "цвет моей футболки", "padanan": ["warna kausku"]}
@@ -4283,7 +4649,9 @@
 {"frasa": "часто вы", "padanan": ["sering kamu"]}
 {"frasa": "часто играет", "padanan": ["sering bermain"]}
 {"frasa": "часто плачет", "padanan": ["sering menangis"]}
+{"frasa": "часто плачет когда", "padanan": ["sering menangis saat"]}
 {"frasa": "часто ты", "padanan": ["sering kamu"]}
+{"frasa": "часто ходил", "padanan": ["sering pergi", "sering pergi berenang"]}
 {"frasa": "часы правильно", "padanan": ["waktunya tepat"]}
 {"frasa": "часы правильно идут", "padanan": ["waktunya tepat"]}
 {"frasa": "чашка риса", "padanan": ["mangkok nasi", "mangkok nasi kurang"]}
@@ -4308,8 +4676,12 @@
 {"frasa": "чем ты", "padanan": ["apa yang"]}
 {"frasa": "чем хочет", "padanan": ["yang"]}
 {"frasa": "чем хочет заняться", "padanan": ["yang ingin"]}
+{"frasa": "чем хочешь", "padanan": ["yang"]}
 {"frasa": "чем я", "padanan": ["ada yang"]}
 {"frasa": "чем я могу", "padanan": ["yang bisa", "yang bisa saya"]}
+{"frasa": "через два", "padanan": ["lagi tom", "lagi tom akan"]}
+{"frasa": "через два дня", "padanan": ["lagi tom", "lagi tom akan"]}
+{"frasa": "через два дня тому", "padanan": ["dua hari lagi tom"]}
 {"frasa": "четверг пятница", "padanan": ["kamis jumat"]}
 {"frasa": "четыре пять", "padanan": ["empat lima"]}
 {"frasa": "четыре пять шесть", "padanan": ["empat lima", "empat lima enam"]}
@@ -4392,6 +4764,7 @@
 {"frasa": "что помогу", "padanan": ["bahwa aku", "bahwa aku akan"]}
 {"frasa": "что пообедал", "padanan": ["saja makan", "saja makan siang"]}
 {"frasa": "что произошло", "padanan": ["apa yang"]}
+{"frasa": "что происходит", "padanan": ["apa yang"]}
 {"frasa": "что разочаровал", "padanan": ["maaf"]}
 {"frasa": "что разочаровала", "padanan": ["maaf"]}
 {"frasa": "что с", "padanan": ["apa denganmu"]}
@@ -4416,6 +4789,7 @@
 {"frasa": "что ты ей", "padanan": ["katakan kepadanya"]}
 {"frasa": "что ты ему", "padanan": ["katakan kepadanya"]}
 {"frasa": "что ты знаешь", "padanan": ["apa yang anda"]}
+{"frasa": "что ты имеешь", "padanan": ["apa yang"]}
 {"frasa": "что ты найдешь", "padanan": ["yakin kamu", "yakin kamu akan"]}
 {"frasa": "что ты не хочешь", "padanan": ["tidak ingin sendiri"]}
 {"frasa": "что ты обычно", "padanan": ["apa yang biasanya"]}
@@ -4461,6 +4835,7 @@
 {"frasa": "чём он", "padanan": ["yang dia"]}
 {"frasa": "чём разница", "padanan": ["perbedaannya"]}
 {"frasa": "чём то", "padanan": ["tanyakan padaku"]}
+{"frasa": "чём то спросить", "padanan": ["ingin kamu tanyakan"]}
 {"frasa": "чём ты", "padanan": ["yang sedang"]}
 {"frasa": "чём я просил", "padanan": ["apa yang", "apa yang aku"]}
 {"frasa": "чём я хочу", "padanan": ["bicarakan denganmu"]}
@@ -4473,6 +4848,7 @@
 {"frasa": "шестьдесят секунд", "padanan": ["enam puluh", "enam puluh detik"]}
 {"frasa": "школе есть", "padanan": ["sekolahmu punya", "sekolahmu punya perpustakaan"]}
 {"frasa": "школе есть библиотека", "padanan": ["sekolahmu punya", "sekolahmu punya perpustakaan"]}
+{"frasa": "школу на", "padanan": ["sekolah dengan"]}
 {"frasa": "шляпу когда", "padanan": ["topimu ketika", "topimu ketika kamu"]}
 {"frasa": "шёл снег", "padanan": ["pagi turun"]}
 {"frasa": "шёл снег а", "padanan": ["tadi pagi", "tadi pagi turun"]}
@@ -4481,12 +4857,14 @@
 {"frasa": "эта вода", "padanan": ["air ini"]}
 {"frasa": "эта еда", "padanan": ["makanan ini"]}
 {"frasa": "эта книга", "padanan": ["buku ini"]}
+{"frasa": "эта комната не", "padanan": ["ruangan ini tidak"]}
 {"frasa": "эта коробка", "padanan": ["kotak ini"]}
 {"frasa": "эта кошка", "padanan": ["kucing ini"]}
 {"frasa": "эта кровать", "padanan": ["ranjang ini", "ranjang ini tampak"]}
 {"frasa": "эта проблема", "padanan": ["masalah ini"]}
 {"frasa": "эта программа", "padanan": ["program ini"]}
 {"frasa": "эта птица", "padanan": ["burung ini"]}
+{"frasa": "эта рыба", "padanan": ["ikan ini"]}
 {"frasa": "эта собака", "padanan": ["anjing ini"]}
 {"frasa": "эта улица", "padanan": ["jalan ini"]}
 {"frasa": "эти деревья", "padanan": ["tebang pohon", "tebang pohon pohon"]}
@@ -4503,6 +4881,7 @@
 {"frasa": "это в году", "padanan": ["itu pada tahun"]}
 {"frasa": "это важно", "padanan": ["itu penting"]}
 {"frasa": "это ваш", "padanan": ["apakah ini"]}
+{"frasa": "это ваша", "padanan": ["apakah ini"]}
 {"frasa": "это вписать", "padanan": ["hanyalah menandatangani", "hanyalah menandatangani nama"]}
 {"frasa": "это всё", "padanan": ["ini semua"]}
 {"frasa": "это гостиница", "padanan": ["ini hotel"]}
@@ -4512,9 +4891,12 @@
 {"frasa": "это ещё раз", "padanan": ["sekali lagi"]}
 {"frasa": "это ещё раз пожалуйста", "padanan": ["sekali lagi"]}
 {"frasa": "это же", "padanan": ["itu"]}
+{"frasa": "это животное", "padanan": ["hewan ini"]}
 {"frasa": "это за", "padanan": ["apa"]}
 {"frasa": "это здесь", "padanan": ["ini tempat"]}
 {"frasa": "это или нет", "padanan": ["itu benar", "itu benar atau"]}
+{"frasa": "это книга", "padanan": ["ini buku"]}
+{"frasa": "это комната", "padanan": ["ini kamar"]}
 {"frasa": "это король", "padanan": ["raja"]}
 {"frasa": "это место", "padanan": ["tempat ini"]}
 {"frasa": "это мой", "padanan": ["ini"]}
@@ -4537,6 +4919,7 @@
 {"frasa": "это один из худших", "padanan": ["ini salah satu film"]}
 {"frasa": "это окно", "padanan": ["jendela ini"]}
 {"frasa": "это опасно", "padanan": ["itu berbahaya"]}
+{"frasa": "это открытие", "padanan": ["tercatat dalam", "tercatat dalam sejarah"]}
 {"frasa": "это очень", "padanan": ["itu sangat"]}
 {"frasa": "это пожалуйста", "padanan": ["betulkan"]}
 {"frasa": "это потому", "padanan": ["itu karena", "itu karena kamu"]}
@@ -4566,6 +4949,7 @@
 {"frasa": "это то", "padanan": ["yang"]}
 {"frasa": "это том", "padanan": ["tom lah"]}
 {"frasa": "это уже", "padanan": ["sudah melakukan"]}
+{"frasa": "это хорошая", "padanan": ["itu ide"]}
 {"frasa": "это я", "padanan": ["ini aku"]}
 {"frasa": "это яблоко", "padanan": ["apel ini"]}
 {"frasa": "этого делать", "padanan": ["melakukan itu"]}
@@ -4609,11 +4993,13 @@
 {"frasa": "этот флаг", "padanan": ["bendera ini"]}
 {"frasa": "этот фотоаппарат", "padanan": ["kamera ini"]}
 {"frasa": "эту дверь", "padanan": ["pintu ini"]}
+{"frasa": "эту девушку", "padanan": ["gadis itu"]}
 {"frasa": "эту картину", "padanan": ["gambar ini"]}
 {"frasa": "эту книгу", "padanan": ["buku ini"]}
 {"frasa": "эту книгу в", "padanan": ["ini di", "ini di pesawat"]}
 {"frasa": "эту новость", "padanan": ["berita ini"]}
 {"frasa": "эту песню", "padanan": ["lagu ini"]}
+{"frasa": "юбка можно", "padanan": ["rok ini", "rok ini boleh"]}
 {"frasa": "я болен", "padanan": ["aku sakit"]}
 {"frasa": "я болею", "padanan": ["aku sakit"]}
 {"frasa": "я больна", "padanan": ["aku sakit"]}
@@ -4636,6 +5022,7 @@
 {"frasa": "я в", "padanan": ["aku di"]}
 {"frasa": "я в последнее", "padanan": ["aku tidak", "aku tidak tidur"]}
 {"frasa": "я в последнее время", "padanan": ["aku tidak tidur"]}
+{"frasa": "я в этом", "padanan": ["aku yakin"]}
 {"frasa": "я вам не", "padanan": ["aku tidak percaya"]}
 {"frasa": "я вам не верю", "padanan": ["aku tidak percaya padamu"]}
 {"frasa": "я вам чрезвычайно", "padanan": ["saya benar", "saya benar benar"]}
@@ -4655,9 +5042,11 @@
 {"frasa": "я возьму", "padanan": ["aku mengambil"]}
 {"frasa": "я вошёл", "padanan": ["aku memasuki"]}
 {"frasa": "я врач", "padanan": ["saya dokter"]}
+{"frasa": "я всегда хожу", "padanan": ["aku selalu"]}
 {"frasa": "я всегда хотел", "padanan": ["aku selalu ingin"]}
 {"frasa": "я всегда хотел с", "padanan": ["aku selalu ingin"]}
 {"frasa": "я всего", "padanan": ["aku hanya"]}
+{"frasa": "я встаю", "padanan": ["saya bangun"]}
 {"frasa": "я встретил", "padanan": ["aku bertemu"]}
 {"frasa": "я всё время", "padanan": ["aku memikirkanmu sepanjang"]}
 {"frasa": "я всё ещё", "padanan": ["aku masih belum"]}
@@ -4697,6 +5086,9 @@
 {"frasa": "я его", "padanan": ["aku"]}
 {"frasa": "я его люблю", "padanan": ["aku mencintainya"]}
 {"frasa": "я еду", "padanan": ["aku akan"]}
+{"frasa": "я еду в", "padanan": ["aku"]}
+{"frasa": "я ел", "padanan": ["saya"]}
+{"frasa": "я ел хот", "padanan": ["saya makan"]}
 {"frasa": "я ем", "padanan": ["aku makan"]}
 {"frasa": "я ем потому", "padanan": ["aku makan", "aku makan karena"]}
 {"frasa": "я ем потому что", "padanan": ["aku makan karena"]}
@@ -4716,7 +5108,10 @@
 {"frasa": "я забыл", "padanan": ["aku lupa"]}
 {"frasa": "я забыл ваш", "padanan": ["aku lupa", "aku lupa nomor"]}
 {"frasa": "я забыл как", "padanan": ["saya lupa"]}
+{"frasa": "я забыл твой", "padanan": ["aku lupa", "aku lupa nomor"]}
+{"frasa": "я задать", "padanan": ["saya mengajukan"]}
 {"frasa": "я заказал", "padanan": ["aku memesan"]}
+{"frasa": "я занял", "padanan": ["meminjam"]}
 {"frasa": "я записан", "padanan": ["aku ada", "aku ada janji"]}
 {"frasa": "я записан на", "padanan": ["aku ada", "aku ada janji"]}
 {"frasa": "я здесь только", "padanan": ["aku hanya", "aku hanya ada"]}
@@ -4736,6 +5131,7 @@
 {"frasa": "я иду", "padanan": ["saya pergi"]}
 {"frasa": "я из", "padanan": ["saya dari"]}
 {"frasa": "я из бостона", "padanan": ["aku dari", "aku dari boston"]}
+{"frasa": "я изменил", "padanan": ["aku telah", "aku telah mengubah"]}
 {"frasa": "я изучаю", "padanan": ["aku belajar"]}
 {"frasa": "я им", "padanan": ["saya merasa"]}
 {"frasa": "я ищу", "padanan": ["saya sedang"]}
@@ -4814,25 +5210,32 @@
 {"frasa": "я не очень", "padanan": ["aku tidak"]}
 {"frasa": "я не помню", "padanan": ["aku tidak ingat"]}
 {"frasa": "я не понимаю", "padanan": ["saya tidak mengerti"]}
+{"frasa": "я не понимаю что", "padanan": ["aku tidak tahu apa"]}
 {"frasa": "я не пригласил", "padanan": ["aku tidak"]}
 {"frasa": "я не приглашал", "padanan": ["aku tidak"]}
+{"frasa": "я не причиню", "padanan": ["aku tidak", "aku tidak akan"]}
 {"frasa": "я не пью", "padanan": ["aku tidak minum"]}
 {"frasa": "я не смог", "padanan": ["aku tidak bisa"]}
 {"frasa": "я не собираюсь", "padanan": ["saya tidak akan"]}
 {"frasa": "я не согласен", "padanan": ["aku tidak setuju"]}
 {"frasa": "я не так", "padanan": ["saya tidak"]}
+{"frasa": "я не такой", "padanan": ["tidak sebodoh"]}
 {"frasa": "я не твой", "padanan": ["aku bukan", "aku bukan temanmu"]}
 {"frasa": "я не твоя", "padanan": ["aku bukan"]}
 {"frasa": "я не умею", "padanan": ["aku tidak bisa"]}
+{"frasa": "я не хотел", "padanan": ["aku tidak"]}
 {"frasa": "я не хочу быть", "padanan": ["aku tidak ingin menjadi"]}
 {"frasa": "я не хочу вас", "padanan": ["aku tidak mau melihat"]}
 {"frasa": "я не хочу пиццу", "padanan": ["piza"]}
 {"frasa": "я не хочу чтобы", "padanan": ["aku tidak ingin"]}
+{"frasa": "я не читаю", "padanan": ["aku tidak", "aku tidak membaca"]}
 {"frasa": "я ненавижу", "padanan": ["aku benci"]}
 {"frasa": "я ненадолго", "padanan": ["saya pergi", "saya pergi sebentar"]}
 {"frasa": "я несколько", "padanan": ["kali keluar"]}
 {"frasa": "я несколько раз", "padanan": ["saya sudah", "saya sudah beberapa"]}
 {"frasa": "я ни", "padanan": ["aku"]}
+{"frasa": "я ни разу", "padanan": ["aku tidak pernah"]}
+{"frasa": "я никак", "padanan": ["aku tidak"]}
 {"frasa": "я никогда", "padanan": ["aku tidak"]}
 {"frasa": "я никогда вас", "padanan": ["aku tidak", "aku tidak akan"]}
 {"frasa": "я никогда вас не", "padanan": ["aku tidak akan pernah"]}
@@ -4860,6 +5263,8 @@
 {"frasa": "я пишу", "padanan": ["aku"]}
 {"frasa": "я пишу книгу", "padanan": ["aku sedang", "aku sedang menulis"]}
 {"frasa": "я пишу письмо", "padanan": ["aku menulis surat"]}
+{"frasa": "я плакал", "padanan": ["aku menangis"]}
+{"frasa": "я плакала", "padanan": ["aku menangis"]}
 {"frasa": "я по", "padanan": ["sangat"]}
 {"frasa": "я подарю", "padanan": ["aku akan", "aku akan berikan"]}
 {"frasa": "я подарю тебе", "padanan": ["aku akan", "aku akan berikan"]}
@@ -4881,6 +5286,7 @@
 {"frasa": "я пока не", "padanan": ["aku masih"]}
 {"frasa": "я пока не хочу", "padanan": ["aku masih"]}
 {"frasa": "я покажу", "padanan": ["saya akan"]}
+{"frasa": "я покажу тебе", "padanan": ["saya akan"]}
 {"frasa": "я получил", "padanan": ["aku menerima"]}
 {"frasa": "я помню", "padanan": ["saya ingat"]}
 {"frasa": "я помню что", "padanan": ["saya ingat"]}
@@ -4900,6 +5306,7 @@
 {"frasa": "я представлю вас", "padanan": ["aku akan"]}
 {"frasa": "я представлю тебя", "padanan": ["aku akan"]}
 {"frasa": "я преподаю", "padanan": ["saya mengajar"]}
+{"frasa": "я прибыл", "padanan": ["aku tiba"]}
 {"frasa": "я привык", "padanan": ["aku terbiasa"]}
 {"frasa": "я примерно", "padanan": ["aku hampir", "aku hampir seusia"]}
 {"frasa": "я принесу", "padanan": ["aku akan"]}
@@ -4914,6 +5321,7 @@
 {"frasa": "я пыталась", "padanan": ["aku berusaha"]}
 {"frasa": "я пытался", "padanan": ["aku mencoba"]}
 {"frasa": "я работаю", "padanan": ["aku bekerja"]}
+{"frasa": "я рад что", "padanan": ["saya senang"]}
 {"frasa": "я рада что", "padanan": ["aku senang"]}
 {"frasa": "я разговариваю", "padanan": ["berbicara"]}
 {"frasa": "я разочарован", "padanan": ["aku kecewa"]}
@@ -4943,11 +5351,13 @@
 {"frasa": "я смотрел", "padanan": ["aku menonton"]}
 {"frasa": "я собираюсь", "padanan": ["aku akan"]}
 {"frasa": "я совершенно", "padanan": ["aku"]}
+{"frasa": "я согласна", "padanan": ["aku setuju"]}
 {"frasa": "я спрошу", "padanan": ["aku akan"]}
 {"frasa": "я старше", "padanan": ["aku lebih"]}
 {"frasa": "я счастлив", "padanan": ["senang"]}
 {"frasa": "я счастлива", "padanan": ["senang"]}
 {"frasa": "я съем", "padanan": ["aku akan"]}
+{"frasa": "я так", "padanan": ["aku sangat"]}
 {"frasa": "я так рад", "padanan": ["aku sangat senang"]}
 {"frasa": "я так рад что", "padanan": ["aku sangat senang"]}
 {"frasa": "я так рада", "padanan": ["aku sangat", "aku sangat senang"]}
@@ -4965,6 +5375,7 @@
 {"frasa": "я тоже", "padanan": ["aku juga"]}
 {"frasa": "я тоже не", "padanan": ["aku juga tidak"]}
 {"frasa": "я тоже не могу", "padanan": ["aku juga tidak"]}
+{"frasa": "я тоже так", "padanan": ["aku juga berpikir"]}
 {"frasa": "я тоже хочу", "padanan": ["saya juga", "saya juga ingin"]}
 {"frasa": "я только что", "padanan": ["aku baru"]}
 {"frasa": "я том", "padanan": ["saya tom"]}
@@ -4989,6 +5400,7 @@
 {"frasa": "я увидеть ваш", "padanan": ["saya melihat", "saya melihat paspor"]}
 {"frasa": "я увидеть ваш паспорт", "padanan": ["saya melihat paspor anda"]}
 {"frasa": "я ужасно", "padanan": ["aku sangat"]}
+{"frasa": "я уже закончил", "padanan": ["aku sudah", "aku sudah selesai"]}
 {"frasa": "я уже не", "padanan": ["aku tidak lagi"]}
 {"frasa": "я уже сделал", "padanan": ["saya sudah", "saya sudah selesai"]}
 {"frasa": "я умею", "padanan": ["aku bisa"]}
@@ -5001,6 +5413,8 @@
 {"frasa": "я училась в", "padanan": ["aku kuliah", "aku kuliah di"]}
 {"frasa": "я учился в", "padanan": ["aku kuliah", "aku kuliah di"]}
 {"frasa": "я учусь", "padanan": ["aku sedang"]}
+{"frasa": "я ходил", "padanan": ["aku pergi"]}
+{"frasa": "я ходил в", "padanan": ["aku pergi", "aku pergi ke"]}
 {"frasa": "я ходила", "padanan": ["aku pergi", "aku pergi ke"]}
 {"frasa": "я хожу", "padanan": ["bersekolah"]}
 {"frasa": "я хожу в", "padanan": ["bersekolah di"]}
@@ -5059,3 +5473,5 @@
 {"frasa": "языки вы", "padanan": ["bahasa apa", "bahasa apa saja"]}
 {"frasa": "языки равны", "padanan": ["bahasa apapun", "bahasa apapun yang"]}
 {"frasa": "языки ты", "padanan": ["bahasa apa", "bahasa apa saja"]}
+{"frasa": "японии сейчас", "padanan": ["jepang sekarang"]}
+{"frasa": "японии сейчас три", "padanan": ["jepang sekarang"]}

@@ -1,24 +1,32 @@
 {"kata": "3kg", "pilihan": ["kilogram"]}
-{"kata": "ai", "pilihan": ["ada", "yang"]}
+{"kata": "ai", "pilihan": ["siapa", "yang"]}
 {"kata": "alice", "pilihan": ["alice"]}
 {"kata": "ao", "pilihan": ["di", "negeri", "sendiri"]}
 {"kata": "aoi", "pilihan": ["aoi"]}
 {"kata": "auckland", "pilihan": ["auckland"]}
 {"kata": "ba", "pilihan": ["tiga"]}
+{"kata": "ba tư", "pilihan": ["aku"]}
 {"kata": "ban", "pilihan": ["dan"]}
 {"kata": "biến", "pilihan": ["menghilang", "pergi"]}
 {"kata": "biết", "pilihan": ["tahu"]}
 {"kata": "biệt", "pilihan": ["jumpa", "tinggal"]}
 {"kata": "bob", "pilihan": ["tidak", "bob"]}
 {"kata": "boston", "pilihan": ["boston"]}
-{"kata": "buồn", "pilihan": ["aku", "sedih"]}
+{"kata": "buýt", "pilihan": ["bus"]}
+{"kata": "buồn", "pilihan": ["sedih", "aku"]}
 {"kata": "buổi", "pilihan": ["pagi"]}
 {"kata": "buộc", "pilihan": ["wajib"]}
+{"kata": "bài", "pilihan": ["lagu"]}
 {"kata": "bàn", "pilihan": ["meja", "di"]}
 {"kata": "bác", "pilihan": ["dokter"]}
-{"kata": "bán", "pilihan": ["sudah"]}
+{"kata": "bán", "pilihan": ["sudah", "menjual"]}
 {"kata": "bánh", "pilihan": ["kue"]}
+{"kata": "báo", "pilihan": ["korannya"]}
+{"kata": "bát", "pilihan": ["air"]}
+{"kata": "bè", "pilihan": ["cintai"]}
+{"kata": "bé", "pilihan": ["yang"]}
 {"kata": "béo", "pilihan": ["gemuk"]}
+{"kata": "bên", "pilihan": ["di"]}
 {"kata": "bò", "pilihan": ["sapi"]}
 {"kata": "băng", "pilihan": ["es"]}
 {"kata": "bĩ", "pilihan": ["habis"]}
@@ -26,238 +34,267 @@
 {"kata": "bướm", "pilihan": ["kupu"]}
 {"kata": "bảy", "pilihan": ["belas", "tujuh"]}
 {"kata": "bầu", "pilihan": ["langit"]}
-{"kata": "bận", "pilihan": ["sibuk"]}
-{"kata": "bệnh", "pilihan": ["sakit", "di", "rumah", "dia"]}
+{"kata": "bận", "pilihan": ["sibuk", "dia"]}
+{"kata": "bệnh", "pilihan": ["sakit", "rumah"]}
 {"kata": "bốn", "pilihan": ["empat", "belas"]}
-{"kata": "bộ", "pilihan": ["film"]}
 {"kata": "bột", "pilihan": ["tepung"]}
+{"kata": "bức", "pilihan": ["menulis", "surat"]}
+{"kata": "bữa", "pilihan": ["makan"]}
 {"kata": "cai", "pilihan": ["yang"]}
+{"kata": "cao", "pilihan": ["di"]}
 {"kata": "care", "pilihan": ["bodoh", "amat"]}
-{"kata": "chim", "pilihan": ["ada"]}
-{"kata": "chiều", "pilihan": ["hati"]}
+{"kata": "chim", "pilihan": ["ada", "burung", "burungnya"]}
+{"kata": "chuyến", "pilihan": ["dia"]}
 {"kata": "chuối", "pilihan": ["pisang"]}
-{"kata": "chuột", "pilihan": ["di", "ada", "tikus", "bawah", "meja"]}
+{"kata": "chuột", "pilihan": ["tikus", "di", "ada", "bawah", "meja"]}
 {"kata": "chào", "pilihan": ["halo", "selamat"]}
-{"kata": "chán", "pilihan": ["membosankan"]}
-{"kata": "cháy", "pilihan": ["terbakar", "kebakaran"]}
+{"kata": "chán", "pilihan": ["membosankan", "aku"]}
+{"kata": "cháo", "pilihan": ["air"]}
+{"kata": "cháy", "pilihan": ["api", "terbakar", "kebakaran"]}
+{"kata": "chìm", "pilihan": ["ia", "jatuh", "dalam", "kenikmatan"]}
 {"kata": "chín", "pilihan": ["belas"]}
+{"kata": "chính", "pilihan": ["tepat"]}
 {"kata": "chó", "pilihan": ["anjing"]}
 {"kata": "chúc", "pilihan": ["selamat", "tahun"]}
-{"kata": "chúng", "pilihan": ["kami"]}
 {"kata": "chăn", "pilihan": ["selimut"]}
-{"kata": "chơi", "pilihan": ["piano", "bermain"]}
+{"kata": "chương", "pilihan": ["program"]}
 {"kata": "chạy", "pilihan": ["lari"]}
+{"kata": "chả", "pilihan": ["tidak"]}
 {"kata": "chảy", "pilihan": ["jari", "kakinya", "berdarah"]}
 {"kata": "chậm", "pilihan": ["pelan"]}
-{"kata": "chắc", "pilihan": ["apa", "yakin"]}
 {"kata": "chắn", "pilihan": ["kau"]}
 {"kata": "chẳng", "pilihan": ["tidak"]}
 {"kata": "chế", "pilihan": ["tidak"]}
 {"kata": "chết", "pilihan": ["mati"]}
-{"kata": "chọn", "pilihan": ["kata"]}
+{"kata": "chị", "pilihan": ["aku"]}
+{"kata": "chịu", "pilihan": ["apakah", "dia", "tahan", "melakukan", "perjalanan", "jauh"]}
+{"kata": "chọn", "pilihan": ["kamu"]}
+{"kata": "chối", "pilihan": ["menolak"]}
 {"kata": "chồng", "pilihan": ["suami"]}
-{"kata": "chỗ", "pilihan": ["singkirkan", "meja", "ini"]}
-{"kata": "chờ", "pilihan": ["menunggu", "aku"]}
-{"kata": "chủ", "pilihan": ["saya", "adalah", "pemilik", "gedung", "ini"]}
-{"kata": "chứ", "pilihan": ["yakin", "apa"]}
-{"kata": "chứng", "pilihan": ["obat"]}
+{"kata": "chờ", "pilihan": ["menunggu"]}
+{"kata": "chứ", "pilihan": ["yakin"]}
+{"kata": "chứng", "pilihan": ["yang"]}
 {"kata": "chữ", "pilihan": ["aku"]}
-{"kata": "cuốn", "pilihan": ["buku"]}
 {"kata": "cuộc", "pilihan": ["aku"]}
 {"kata": "cà", "pilihan": ["kopi"]}
 {"kata": "cá", "pilihan": ["ikan"]}
-{"kata": "cách", "pilihan": ["cara"]}
 {"kata": "cám", "pilihan": ["terima", "kasih"]}
-{"kata": "câu", "pilihan": ["kalimat"]}
-{"kata": "cây", "pilihan": ["kau"]}
+{"kata": "cáo", "pilihan": ["itu"]}
+{"kata": "câm", "pilihan": ["bisu"]}
 {"kata": "còi", "pilihan": ["peluitnya"]}
 {"kata": "cô", "pilihan": ["dia"]}
+{"kata": "côn", "pilihan": ["serangga"]}
 {"kata": "cơm", "pilihan": ["nasi", "makan"]}
 {"kata": "cưới", "pilihan": ["menikah"]}
-{"kata": "cười", "pilihan": ["tertawa", "tersenyum"]}
-{"kata": "cảm", "pilihan": ["tidak", "terima"]}
+{"kata": "cười", "pilihan": ["tertawa"]}
+{"kata": "cảm", "pilihan": ["terima"]}
 {"kata": "cảnh", "pilihan": ["petugas"]}
 {"kata": "cẩn", "pilihan": ["hati", "lebih"]}
-{"kata": "cậu", "pilihan": ["kamu"]}
 {"kata": "cỏ", "pilihan": ["rumput", "di"]}
+{"kata": "cởi", "pilihan": ["lepas"]}
 {"kata": "cứu", "pilihan": ["panggil", "ambulan"]}
 {"kata": "cửa", "pilihan": ["pintunya"]}
-{"kata": "cực", "pilihan": ["gelap"]}
+{"kata": "cực", "pilihan": ["sangat"]}
 {"kata": "da", "pilihan": ["kulit"]}
-{"kata": "do", "pilihan": ["dan"]}
+{"kata": "dao", "pilihan": ["pisau", "itu"]}
+{"kata": "dành", "pilihan": ["untuk"]}
+{"kata": "dám", "pilihan": ["apa"]}
 {"kata": "dô", "pilihan": ["bersulang"]}
 {"kata": "dù", "pilihan": ["di", "negeri"]}
-{"kata": "dùng", "pilihan": ["menggunakan"]}
 {"kata": "dưới", "pilihan": ["di", "bawah"]}
 {"kata": "dạ", "pilihan": ["ya", "iya"]}
-{"kata": "dễ", "pilihan": ["banget"]}
+{"kata": "dạo", "pilihan": ["akhir", "saya"]}
+{"kata": "dạy", "pilihan": ["mengajar"]}
+{"kata": "dậy", "pilihan": ["bangun"]}
 {"kata": "dối", "pilihan": ["berbohong"]}
-{"kata": "dừng", "pilihan": ["berhenti"]}
-{"kata": "ghét", "pilihan": ["benci", "aku", "dia", "wortel"]}
-{"kata": "gia", "pilihan": ["di", "mana", "bumi", "dipijak", "langit", "dijunjung"]}
-{"kata": "gian", "pilihan": ["waktu"]}
+{"kata": "dục", "pilihan": ["biar"]}
+{"kata": "dừng", "pilihan": ["berhenti", "dia"]}
+{"kata": "dự", "pilihan": ["kamu"]}
+{"kata": "ghét", "pilihan": ["benci", "tidak"]}
+{"kata": "gia", "pilihan": ["di"]}
 {"kata": "giao", "pilihan": ["lalu", "lintas"]}
-{"kata": "giáo", "pilihan": ["seorang", "guru", "adalah"]}
+{"kata": "già", "pilihan": ["baik"]}
+{"kata": "giày", "pilihan": ["sepatu"]}
+{"kata": "giáo", "pilihan": ["guru", "seorang", "adalah"]}
 {"kata": "giả", "pilihan": ["dia", "pura"]}
+{"kata": "giản", "pilihan": ["tidak"]}
 {"kata": "giấy", "pilihan": ["kertas"]}
 {"kata": "giận", "pilihan": ["marah"]}
 {"kata": "giỏi", "pilihan": ["baik"]}
 {"kata": "giới", "pilihan": ["dunia"]}
-{"kata": "gái", "pilihan": ["perempuan", "itu"]}
+{"kata": "gái", "pilihan": ["perempuan"]}
 {"kata": "gì", "pilihan": ["apa"]}
 {"kata": "gặp", "pilihan": ["bertemu"]}
 {"kata": "gọi", "pilihan": ["menelepon"]}
 {"kata": "hai", "pilihan": ["dua"]}
-{"kata": "hiểu", "pilihan": ["mengerti", "tidak", "aku"]}
+{"kata": "hiểu", "pilihan": ["mengerti", "aku", "tahu"]}
+{"kata": "hoa", "pilihan": ["selesai", "bunga"]}
 {"kata": "hài", "pilihan": ["humor"]}
 {"kata": "hào", "pilihan": ["saya"]}
+{"kata": "hát", "pilihan": ["lagu", "menyanyikan", "aku", "ingin", "itu"]}
+{"kata": "hình", "pilihan": ["ini"]}
 {"kata": "hóa", "pilihan": ["dan"]}
 {"kata": "hôm", "pilihan": ["kemarin"]}
 {"kata": "hôn", "pilihan": ["aku", "menciummu"]}
 {"kata": "hông", "pilihan": ["enggak"]}
 {"kata": "hút", "pilihan": ["merokok"]}
+{"kata": "hơi", "pilihan": ["mobil"]}
 {"kata": "hước", "pilihan": ["yang"]}
+{"kata": "hạnh", "pilihan": ["apa", "bahagia"]}
 {"kata": "hả", "pilihan": ["apa"]}
 {"kata": "hảo", "pilihan": ["yang", "sempurna"]}
 {"kata": "hằng", "pilihan": ["setiap"]}
-{"kata": "hết", "pilihan": ["waktu"]}
 {"kata": "hề", "pilihan": ["pernah"]}
 {"kata": "họ", "pilihan": ["mereka"]}
 {"kata": "học", "pilihan": ["belajar"]}
-{"kata": "hồ", "pilihan": ["di"]}
-{"kata": "hứa", "pilihan": ["berikan"]}
+{"kata": "họp", "pilihan": ["terlambat"]}
+{"kata": "hộp", "pilihan": ["kotak", "ini"]}
+{"kata": "hứa", "pilihan": ["berikan", "aku", "janji"]}
 {"kata": "hứng", "pilihan": ["saya"]}
+{"kata": "hử", "pilihan": ["apa"]}
 {"kata": "hữu", "pilihan": ["saya", "adalah", "pemilik", "gedung", "ini"]}
-{"kata": "im", "pilihan": ["harap"]}
+{"kata": "im", "pilihan": ["harap", "diam"]}
 {"kata": "indonesia", "pilihan": ["indonesia"]}
-{"kata": "kem", "pilihan": ["krim"]}
-{"kata": "khách", "pilihan": ["hotel"]}
-{"kata": "khó", "pilihan": ["sulit"]}
-{"kata": "khóc", "pilihan": ["menangis", "mengapa", "kamu"]}
+{"kata": "jack", "pilihan": ["jack"]}
+{"kata": "kem", "pilihan": ["krim", "kamu", "mau"]}
+{"kata": "kho", "pilihan": ["gudang"]}
+{"kata": "khoái", "pilihan": ["ia", "jatuh", "dalam", "kenikmatan"]}
+{"kata": "khách", "pilihan": ["di", "hotel"]}
+{"kata": "khóc", "pilihan": ["menangis"]}
+{"kata": "khói", "pilihan": ["ada"]}
 {"kata": "không", "pilihan": ["tidak"]}
 {"kata": "khỉ", "pilihan": ["monyet"]}
-{"kata": "khỏe", "pilihan": ["badan", "kabar"]}
+{"kata": "khỏe", "pilihan": ["kabar"]}
 {"kata": "kia", "pilihan": ["itu"]}
-{"kata": "kinh", "pilihan": ["kita", "belajar", "dari", "pengalaman"]}
+{"kata": "kìa", "pilihan": ["salju", "ada", "ah"]}
 {"kata": "kết", "pilihan": ["ini", "tidak", "akan", "pernah", "berakhir"]}
-{"kata": "lai", "pilihan": ["terang"]}
+{"kata": "lai", "pilihan": ["tengadah"]}
 {"kata": "laptop", "pilihan": ["laptop"]}
 {"kata": "linux", "pilihan": ["tentang"]}
-{"kata": "lo", "pilihan": ["khawatir"]}
+{"kata": "lo", "pilihan": ["khawatir", "jangan"]}
 {"kata": "loại", "pilihan": ["yang"]}
 {"kata": "luân", "pilihan": ["menyetir"]}
 {"kata": "luôn", "pilihan": ["selalu"]}
 {"kata": "luật", "pilihan": ["pengacara"]}
 {"kata": "lái", "pilihan": ["secara"]}
-{"kata": "lòng", "pilihan": ["hati"]}
-{"kata": "lý", "pilihan": ["dan"]}
 {"kata": "lương", "pilihan": ["dan"]}
 {"kata": "lười", "pilihan": ["malas"]}
+{"kata": "lạc", "pilihan": ["ia", "jatuh", "dalam", "kenikmatan"]}
 {"kata": "lạnh", "pilihan": ["dingin"]}
 {"kata": "lảng", "pilihan": ["putar"]}
 {"kata": "lầm", "pilihan": ["bisa"]}
 {"kata": "lặng", "pilihan": ["tenang"]}
 {"kata": "lẹ", "pilihan": ["cepat"]}
+{"kata": "lệnh", "pilihan": ["perintah"]}
 {"kata": "lỏm", "pilihan": ["aku", "tidak", "sengaja", "mendengar", "percakapanmu"]}
-{"kata": "lỗi", "pilihan": ["maaf"]}
+{"kata": "lỗi", "pilihan": ["maaf", "saya"]}
 {"kata": "lớp", "pilihan": ["kelas"]}
 {"kata": "lợi", "pilihan": ["dan"]}
+{"kata": "lửa", "pilihan": ["ada"]}
+{"kata": "lựa", "pilihan": ["kamu"]}
 {"kata": "mai", "pilihan": ["besok"]}
 {"kata": "malaysia", "pilihan": ["malaysia"]}
-{"kata": "mary", "pilihan": ["mary"]}
+{"kata": "mary", "pilihan": ["mary", "tom"]}
+{"kata": "mexico", "pilihan": ["meksiko"]}
 {"kata": "minh", "pilihan": ["benar", "dia", "pintar", "ya"]}
 {"kata": "mp3", "pilihan": ["mp"]}
-{"kata": "mua", "pilihan": ["membeli", "tiga"]}
-{"kata": "muiriel", "pilihan": ["muiriel"]}
+{"kata": "muiriel", "pilihan": ["muiriel", "tahun"]}
 {"kata": "muốn", "pilihan": ["ingin"]}
-{"kata": "muộn", "pilihan": ["terlambat"]}
-{"kata": "màu", "pilihan": ["warna"]}
 {"kata": "mày", "pilihan": ["kamu"]}
+{"kata": "mát", "pilihan": ["keju"]}
 {"kata": "máu", "pilihan": ["darah"]}
-{"kata": "máy", "pilihan": ["aku", "pemutar"]}
 {"kata": "mãi", "pilihan": ["aku", "ingin", "hidup", "selamanya"]}
 {"kata": "mèo", "pilihan": ["kucing"]}
 {"kata": "mì", "pilihan": ["aku", "tepung", "mi"]}
-{"kata": "môn", "pilihan": ["yang", "mata", "pelajaran"]}
+{"kata": "mù", "pilihan": ["buta"]}
 {"kata": "mùa", "pilihan": ["musim"]}
 {"kata": "mưa", "pilihan": ["hujan", "turun"]}
 {"kata": "mươi", "pilihan": ["belas", "puluh"]}
 {"kata": "mười", "pilihan": ["belas"]}
 {"kata": "mượn", "pilihan": ["saya"]}
-{"kata": "mấy", "pilihan": ["berapa"]}
+{"kata": "mạnh", "pilihan": ["dia", "melahirkan", "bayi", "yang", "sehat"]}
+{"kata": "mấy", "pilihan": ["berapa", "jam"]}
+{"kata": "mệnh", "pilihan": ["sebuah"]}
 {"kata": "mệt", "pilihan": ["lelah", "aku", "capek"]}
 {"kata": "mỉm", "pilihan": ["tersenyum"]}
 {"kata": "mỗi", "pilihan": ["setiap"]}
-{"kata": "mở", "pilihan": ["membuka"]}
+{"kata": "mục", "pilihan": ["apa"]}
+{"kata": "mức", "pilihan": ["saya"]}
 {"kata": "mừng", "pilihan": ["selamat"]}
 {"kata": "naoko", "pilihan": ["naoko"]}
-{"kata": "nay", "pilihan": ["ini", "tahun"]}
+{"kata": "nay", "pilihan": ["ini"]}
+{"kata": "nga", "pilihan": ["rusia"]}
 {"kata": "nghiệm", "pilihan": ["kita", "belajar", "dari", "pengalaman"]}
 {"kata": "nghiệp", "pilihan": ["lulus", "akhirnya", "saya", "smp"]}
-{"kata": "nghĩ", "pilihan": ["kamu"]}
+{"kata": "nghề", "pilihan": ["pekerjaan", "apa"]}
 {"kata": "nghỉ", "pilihan": ["pikir"]}
+{"kata": "ngoan", "pilihan": ["jadi"]}
 {"kata": "ngu", "pilihan": ["bodoh"]}
 {"kata": "nguội", "pilihan": ["cukup"]}
 {"kata": "ngán", "pilihan": ["sudah"]}
+{"kata": "ngân", "pilihan": ["bank"]}
 {"kata": "ngón", "pilihan": ["jari", "kakinya", "berdarah"]}
 {"kata": "ngôi", "pilihan": ["bintang"]}
 {"kata": "ngôn", "pilihan": ["kamu", "bahasa"]}
 {"kata": "ngượng", "pilihan": ["malu"]}
-{"kata": "ngại", "pilihan": ["malu"]}
+{"kata": "ngại", "pilihan": ["jangan", "malu"]}
 {"kata": "ngất", "pilihan": ["pingsan"]}
 {"kata": "ngọt", "pilihan": ["manis"]}
-{"kata": "ngồi", "pilihan": ["duduk"]}
+{"kata": "ngồi", "pilihan": ["duduk", "aku"]}
 {"kata": "ngủ", "pilihan": ["tidur"]}
-{"kata": "nhiên", "pilihan": ["saja"]}
 {"kata": "nhiêu", "pilihan": ["berapa"]}
-{"kata": "nhé", "pilihan": ["sini", "menunggu", "di"]}
-{"kata": "nhạc", "pilihan": ["musik", "mendengarkan"]}
+{"kata": "nhãn", "pilihan": ["labelnya"]}
+{"kata": "nhạc", "pilihan": ["musik"]}
 {"kata": "nhảy", "pilihan": ["menari"]}
-{"kata": "nhẫn", "pilihan": ["cincin", "ini", "berapa", "harganya"]}
+{"kata": "nhẫn", "pilihan": ["cincin"]}
 {"kata": "nhập", "pilihan": ["di", "mana", "bumi", "dipijak", "langit", "dijunjung"]}
 {"kata": "nhật", "pilihan": ["jepang"]}
-{"kata": "nhỉ", "pilihan": ["panas"]}
-{"kata": "nhớ", "pilihan": ["rindu"]}
+{"kata": "noel", "pilihan": ["santa"]}
+{"kata": "nuôi", "pilihan": ["dia", "memelihara"]}
 {"kata": "này", "pilihan": ["ini"]}
 {"kata": "nóng", "pilihan": ["panas"]}
+{"kata": "núi", "pilihan": ["di", "gunung"]}
 {"kata": "nút", "pilihan": ["itu"]}
 {"kata": "năm", "pilihan": ["tahun"]}
 {"kata": "nĩa", "pilihan": ["hilang"]}
 {"kata": "nước", "pilihan": ["air"]}
 {"kata": "nấy", "pilihan": ["anak"]}
 {"kata": "nằm", "pilihan": ["di"]}
-{"kata": "nữ", "pilihan": ["kulit"]}
+{"kata": "nặng", "pilihan": ["berat"]}
 {"kata": "nữa", "pilihan": ["lagi"]}
 {"kata": "ok", "pilihan": ["oke"]}
 {"kata": "osaka", "pilihan": ["saya", "lahir", "di", "osaka", "pada", "tahun"]}
 {"kata": "phim", "pilihan": ["film"]}
 {"kata": "phiên", "pilihan": ["mobilnya"]}
+{"kata": "pho", "pilihan": ["suka"]}
 {"kata": "pháp", "pilihan": ["prancis"]}
-{"kata": "phê", "pilihan": ["kopi", "ini", "tidak"]}
-{"kata": "phút", "pilihan": ["menit", "yang"]}
+{"kata": "phê", "pilihan": ["kopi", "ini"]}
+{"kata": "phô", "pilihan": ["suka"]}
+{"kata": "phút", "pilihan": ["menit", "awal"]}
 {"kata": "phấn", "pilihan": ["kapur"]}
 {"kata": "phắn", "pilihan": ["pergi"]}
 {"kata": "piano", "pilihan": ["dengan"]}
 {"kata": "pizza", "pilihan": ["piza"]}
-{"kata": "quan", "pilihan": ["penting", "tidak", "itu", "bodoh", "amat"]}
+{"kata": "qua", "pilihan": ["kemarin"]}
+{"kata": "quan", "pilihan": ["itu", "penting"]}
 {"kata": "quanh", "pilihan": ["dunia", "tidak", "berputar", "mengelilingimu"]}
 {"kata": "quay", "pilihan": ["kembali"]}
-{"kata": "quen", "pilihan": ["apakah", "kalian", "saling", "mengenal"]}
-{"kata": "quyết", "pilihan": ["dia", "memutuskan", "untuk"]}
 {"kata": "quyền", "pilihan": ["dan"]}
 {"kata": "quyển", "pilihan": ["buku"]}
+{"kata": "quán", "pilihan": ["toko"]}
 {"kata": "quên", "pilihan": ["lupa"]}
 {"kata": "rau", "pilihan": ["makan"]}
 {"kata": "rã", "pilihan": ["benar"]}
-{"kata": "rõ", "pilihan": ["dimengerti"]}
+{"kata": "rõ", "pilihan": ["benar", "tidak"]}
 {"kata": "rùa", "pilihan": ["kura"]}
 {"kata": "răng", "pilihan": ["gigi", "kura"]}
 {"kata": "rượu", "pilihan": ["anggur"]}
-{"kata": "rảnh", "pilihan": ["saat", "apa", "yang", "kamu", "lakukan", "luang"]}
+{"kata": "rảnh", "pilihan": ["saat"]}
+{"kata": "rẽ", "pilihan": ["belok"]}
 {"kata": "rốt", "pilihan": ["dia", "benci", "wortel"]}
 {"kata": "rỗi", "pilihan": ["luang"]}
-{"kata": "sai", "pilihan": ["salah", "itu", "bisa"]}
-{"kata": "sau", "pilihan": ["depan"]}
+{"kata": "rộng", "pilihan": ["luas"]}
+{"kata": "sai", "pilihan": ["salah"]}
 {"kata": "suốt", "pilihan": ["selama"]}
 {"kata": "sàn", "pilihan": ["di", "lantai"]}
 {"kata": "sách", "pilihan": ["buku"]}
@@ -265,146 +302,160 @@
 {"kata": "sát", "pilihan": ["polisi"]}
 {"kata": "sáu", "pilihan": ["belas"]}
 {"kata": "sông", "pilihan": ["sungai"]}
+{"kata": "săn", "pilihan": ["pemburu"]}
 {"kata": "sĩ", "pilihan": ["dokter", "saya"]}
 {"kata": "sư", "pilihan": ["pengacara"]}
 {"kata": "sạch", "pilihan": ["bersalah"]}
-{"kata": "sạn", "pilihan": ["hotel"]}
+{"kata": "sạn", "pilihan": ["di", "hotel"]}
+{"kata": "sắp", "pilihan": ["sebentar"]}
 {"kata": "sẵn", "pilihan": ["senang"]}
 {"kata": "sẽ", "pilihan": ["akan"]}
-{"kata": "sớm", "pilihan": ["aku", "akan"]}
-{"kata": "sở", "pilihan": ["saya"]}
 {"kata": "sợ", "pilihan": ["takut"]}
+{"kata": "sữa", "pilihan": ["punya"]}
 {"kata": "tha", "pilihan": ["yang"]}
-{"kata": "thi", "pilihan": ["kadang", "tidak"]}
+{"kata": "thi", "pilihan": ["kadang", "itu"]}
 {"kata": "thiếu", "pilihan": ["aku", "hidup"]}
 {"kata": "thoát", "pilihan": ["mustahil"]}
 {"kata": "thoảng", "pilihan": ["kadang"]}
 {"kata": "thua", "pilihan": ["kalah", "akan"]}
+{"kata": "thuyết", "pilihan": ["novel"]}
 {"kata": "thuốc", "pilihan": ["merokok"]}
 {"kata": "thái", "pilihan": ["saya"]}
 {"kata": "thèm", "pilihan": ["bodoh", "amat"]}
-{"kata": "thêm", "pilihan": ["lagi"]}
 {"kata": "thích", "pilihan": ["suka"]}
 {"kata": "thúc", "pilihan": ["ini", "tidak", "akan", "pernah", "berakhir"]}
 {"kata": "thơ", "pilihan": ["puisi"]}
-{"kata": "thư", "pilihan": ["aku"]}
 {"kata": "thấm", "pilihan": ["menyerap"]}
 {"kata": "thận", "pilihan": ["hati", "berhati"]}
+{"kata": "thắng", "pilihan": ["menang"]}
+{"kata": "thị", "pilihan": ["kota"]}
 {"kata": "thịt", "pilihan": ["daging"]}
 {"kata": "thổi", "pilihan": ["meniup"]}
 {"kata": "thủ", "pilihan": ["adalah"]}
-{"kata": "thức", "pilihan": ["bangun"]}
-{"kata": "thử", "pilihan": ["mari", "coba", "kita"]}
-{"kata": "ti", "pilihan": ["tidak", "sebuah", "tv"]}
+{"kata": "thử", "pilihan": ["mari", "coba"]}
+{"kata": "ti", "pilihan": ["tv"]}
 {"kata": "tin", "pilihan": ["percaya"]}
 {"kata": "tiêu", "pilihan": ["yang"]}
 {"kata": "tiếng", "pilihan": ["bahasa"]}
 {"kata": "tiền", "pilihan": ["uang"]}
 {"kata": "tiểu", "pilihan": ["novel"]}
 {"kata": "to", "pilihan": ["turun"]}
+{"kata": "tokyo", "pilihan": ["tokyo"]}
 {"kata": "tom", "pilihan": ["tom"]}
-{"kata": "toàn", "pilihan": ["saya"]}
 {"kata": "toán", "pilihan": ["matematika"]}
 {"kata": "triệu", "pilihan": ["juta"]}
-{"kata": "tránh", "pilihan": ["sampai"]}
+{"kata": "trà", "pilihan": ["teh"]}
 {"kata": "trên", "pilihan": ["di"]}
+{"kata": "trình", "pilihan": ["program"]}
 {"kata": "trí", "pilihan": ["dan"]}
+{"kata": "trùng", "pilihan": ["serangga", "baru"]}
 {"kata": "trầm", "pilihan": ["parah"]}
+{"kata": "trật", "pilihan": ["harap"]}
 {"kata": "trắng", "pilihan": ["putih"]}
-{"kata": "trẻ", "pilihan": ["semua", "anak"]}
+{"kata": "trẻ", "pilihan": ["anak"]}
 {"kata": "trọng", "pilihan": ["penting"]}
-{"kata": "trốn", "pilihan": ["itu"]}
-{"kata": "trống", "pilihan": ["berputar"]}
+{"kata": "trốn", "pilihan": ["itu", "main"]}
+{"kata": "trống", "pilihan": ["yang", "berputar"]}
 {"kata": "trời", "pilihan": ["hujan"]}
 {"kata": "tui", "pilihan": ["saya", "aku"]}
-{"kata": "tuyết", "pilihan": ["salju"]}
+{"kata": "tuyết", "pilihan": ["salju", "ada"]}
+{"kata": "tuổi", "pilihan": ["tahun"]}
 {"kata": "tám", "pilihan": ["belas", "delapan"]}
 {"kata": "táo", "pilihan": ["apel"]}
 {"kata": "tên", "pilihan": ["nama"]}
+{"kata": "tìm", "pilihan": ["petak"]}
 {"kata": "tính", "pilihan": ["selera"]}
 {"kata": "tòa", "pilihan": ["adalah", "ini", "saya", "pemilik", "gedung"]}
-{"kata": "tô", "pilihan": ["mobil"]}
 {"kata": "tôi", "pilihan": ["aku"]}
 {"kata": "tùy", "pilihan": ["di"]}
-{"kata": "tư", "pilihan": ["itu"]}
-{"kata": "tưới", "pilihan": ["menyiram"]}
+{"kata": "tưới", "pilihan": ["sudah"]}
 {"kata": "tường", "pilihan": ["mobil", "itu", "menabrak", "dinding"]}
 {"kata": "tạm", "pilihan": ["sampai"]}
-{"kata": "tạo", "pilihan": ["dan"]}
+{"kata": "tạnh", "pilihan": ["hujan", "udah", "reda"]}
 {"kata": "tấm", "pilihan": ["ini", "gambar"]}
 {"kata": "tầng", "pilihan": ["di"]}
+{"kata": "tắc", "pilihan": ["ke"]}
 {"kata": "tắm", "pilihan": ["di", "mana", "negeri"]}
-{"kata": "tối", "pilihan": ["menggelap"]}
+{"kata": "tốc", "pilihan": ["lambat"]}
+{"kata": "tối", "pilihan": ["malam"]}
+{"kata": "tổ", "pilihan": ["cintai"]}
 {"kata": "tội", "pilihan": ["bersalah"]}
 {"kata": "tớ", "pilihan": ["aku"]}
-{"kata": "tục", "pilihan": ["di", "mana", "bumi", "dipijak", "langit", "dijunjung"]}
+{"kata": "tục", "pilihan": ["di"]}
 {"kata": "tủ", "pilihan": ["kulkas", "saya", "rusak"]}
 {"kata": "tức", "pilihan": ["marah"]}
 {"kata": "ufo", "pilihan": ["apa"]}
 {"kata": "uống", "pilihan": ["minum"]}
 {"kata": "vang", "pilihan": ["anggur"]}
-{"kata": "vi", "pilihan": ["tv", "tidak"]}
-{"kata": "viên", "pilihan": ["seorang", "guru", "adalah"]}
+{"kata": "vi", "pilihan": ["tv"]}
+{"kata": "video", "pilihan": ["saya"]}
+{"kata": "viên", "pilihan": ["seorang", "guru"]}
 {"kata": "viết", "pilihan": ["menulis"]}
-{"kata": "viện", "pilihan": ["di"]}
 {"kata": "vocaloid", "pilihan": ["vocaloid"]}
 {"kata": "vtuber", "pilihan": ["vtuber"]}
-{"kata": "vui", "pilihan": ["bahagia"]}
 {"kata": "và", "pilihan": ["dan"]}
 {"kata": "vâng", "pilihan": ["ya", "iya"]}
-{"kata": "vô", "pilihan": ["tidak"]}
 {"kata": "vĩnh", "pilihan": ["sampai", "selamat"]}
 {"kata": "vườn", "pilihan": ["di", "taman"]}
+{"kata": "vấn", "pilihan": ["masalah"]}
 {"kata": "vẫn", "pilihan": ["masih"]}
 {"kata": "vật", "pilihan": ["menyerap"]}
 {"kata": "vệ", "pilihan": ["kamar"]}
+{"kata": "vọng", "pilihan": ["aku"]}
 {"kata": "vớ", "pilihan": ["omong"]}
 {"kata": "vờ", "pilihan": ["dia", "pura"]}
-{"kata": "vợt", "pilihan": ["miliki", "berapa", "banyak", "raket", "yang", "kau"]}
+{"kata": "vợt", "pilihan": ["miliki"]}
 {"kata": "vừa", "pilihan": ["baru", "saya"]}
-{"kata": "xanh", "pilihan": ["itu"]}
+{"kata": "xanh", "pilihan": ["biru", "itu"]}
 {"kata": "xin", "pilihan": ["maaf"]}
 {"kata": "xong", "pilihan": ["selesai"]}
-{"kata": "xây", "pilihan": ["membangun"]}
-{"kata": "xạo", "pilihan": ["bohong"]}
+{"kata": "xuống", "pilihan": ["gunung"]}
+{"kata": "xác", "pilihan": ["sekali"]}
+{"kata": "xây", "pilihan": ["membangun", "itu", "siapa", "yang"]}
+{"kata": "xạo", "pilihan": ["bohong", "masa"]}
 {"kata": "xảy", "pilihan": ["terjadi"]}
 {"kata": "xỉu", "pilihan": ["pingsan"]}
 {"kata": "xử", "pilihan": ["dan"]}
 {"kata": "yamada", "pilihan": ["yamada"]}
-{"kata": "yêu", "pilihan": ["aku"]}
+{"kata": "yên", "pilihan": ["sendiri"]}
 {"kata": "yếu", "pilihan": ["lemah"]}
 {"kata": "ôi", "pilihan": ["oh"]}
 {"kata": "ôm", "pilihan": ["berpelukan"]}
 {"kata": "ôtô", "pilihan": ["mobil"]}
 {"kata": "ăn", "pilihan": ["makan"]}
 {"kata": "đau", "pilihan": ["sakit"]}
-{"kata": "đen", "pilihan": ["anjing", "hitam"]}
+{"kata": "đen", "pilihan": ["hitam"]}
 {"kata": "điên", "pilihan": ["gila", "banyak", "orang", "mengira", "aku"]}
 {"kata": "điển", "pilihan": ["kamus"]}
+{"kata": "đuổi", "pilihan": ["mengejar", "kucing"]}
+{"kata": "đài", "pilihan": ["radio"]}
+{"kata": "đá", "pilihan": ["air"]}
 {"kata": "đánh", "pilihan": ["jangan", "bicara"]}
-{"kata": "đâu", "pilihan": ["mana"]}
-{"kata": "đây", "pilihan": ["sini"]}
+{"kata": "đãi", "pilihan": ["aku", "yang", "traktir"]}
 {"kata": "đéo", "pilihan": ["bodoh", "amat"]}
-{"kata": "đói", "pilihan": ["lapar", "apa", "kamu", "masih"]}
+{"kata": "đích", "pilihan": ["tujuan"]}
+{"kata": "đói", "pilihan": ["lapar", "masih"]}
 {"kata": "đóng", "pilihan": ["tutup", "pintunya"]}
-{"kata": "đô", "pilihan": ["ibu", "kota", "indonesia", "adalah", "jakarta"]}
-{"kata": "đông", "pilihan": ["musim"]}
+{"kata": "đông", "pilihan": ["musim", "lagi"]}
 {"kata": "đùa", "pilihan": ["bercanda", "kau", "pasti"]}
 {"kata": "đúng", "pilihan": ["ini"]}
-{"kata": "đơn", "pilihan": ["kamu", "tidak"]}
+{"kata": "đơn", "pilihan": ["tidak"]}
 {"kata": "đưa", "pilihan": ["membuatmu"]}
 {"kata": "đạp", "pilihan": ["sepeda"]}
+{"kata": "đạt", "pilihan": ["selamat"]}
 {"kata": "đẩy", "pilihan": ["dorong"]}
+{"kata": "đắm", "pilihan": ["ia", "jatuh", "dalam", "kenikmatan"]}
+{"kata": "đắng", "pilihan": ["terlalu"]}
 {"kata": "đắt", "pilihan": ["mahal", "itu", "terlalu"]}
 {"kata": "đếch", "pilihan": ["bodoh", "amat"]}
-{"kata": "định", "pilihan": ["dia", "memutuskan", "untuk"]}
+{"kata": "đề", "pilihan": ["masalah"]}
 {"kata": "đọc", "pilihan": ["membaca"]}
-{"kata": "đỏ", "pilihan": ["merah", "darah", "berwarna"]}
-{"kata": "đối", "pilihan": ["dan"]}
+{"kata": "đỏ", "pilihan": ["merah", "berwarna"]}
+{"kata": "động", "pilihan": ["itu"]}
 {"kata": "đợi", "pilihan": ["menunggu"]}
 {"kata": "đục", "pilihan": ["di", "negeri"]}
 {"kata": "đủ", "pilihan": ["cukup"]}
-{"kata": "đứa", "pilihan": ["orang"]}
+{"kata": "đức", "pilihan": ["jerman", "aku"]}
 {"kata": "đừng", "pilihan": ["jangan"]}
 {"kata": "ơn", "pilihan": ["kasih", "terima"]}
 {"kata": "ưa", "pilihan": ["suka"]}
