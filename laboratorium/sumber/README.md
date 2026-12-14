@@ -69,3 +69,18 @@ Catatan: Gramota.ru · Kotobank · Zdic/Handian = pencarian-saja, TIDAK
 TERJANGKAU utk panen massal; diganti padanan terbuka setara [JMdict =
 basis data yang dipakai Jisho; NIKL mirror = XML resmi; CEDICT = standar
 terbuka Mandarin]. Definisi TIDAK diambil di semua sumber.
+
+### Lanjutan panen kamus [2026-12-14 malam — kata saja]
+
+| Bahasa | Sumber dipakai | Kata | Lisensi |
+|---|---|---|---|
+| Thailand | **Royal Institute Dictionary 2554** [mirror chameleonTK/thai-dictionary] | 39.184 | milik Royal Society of Thailand — mirror tak berlisensi eksplisit, NON-KOMERSIAL |
+| Malaysia | **Kamus Dewan Edisi Keempat** [mirror malaysia-ai/DBP, HuggingFace] | 58.691 | (c) Dewan Bahasa dan Pustaka — DBP tak membuka akses data, robots PRPM melarang crawl |
+| Tagalog | **KWF Diksiyonaryo ng Wikang Filipino** [situs resmi, crawl browse huruf, robots dihormati] | 28.425 | (c) Komisyon sa Wikang Filipino |
+| Kamboja | SEAlang Chuon Nath | 27.363 | arsip SEAlang |
+| Laos | SEAlang Lao | 8.035 | arsip SEAlang |
+| Timor-Leste | SEAlang Tetum | 1.017 | arsip SEAlang |
+
+Catatan jujur: Burma & Vietnam [SEAlang] BELUM tuntas [subagent gagal
+dikarenakan error provider dua kali; sisa antrean dicatat]. Definisi TIDAK
+diambil di semua sumber — hanya headword.
