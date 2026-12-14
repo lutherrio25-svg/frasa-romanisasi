@@ -27,4 +27,16 @@ for nama, rel, unduh in LANGKAH:
     print("== %s" % nama, flush=True)
     rc = subprocess.call([sys.executable, os.path.join(R, rel)])
     print("   -> exit %d" % rc, flush=True)
+# ===== RANTAI TURUNAN OTOMATIS [2026-12-15] =====
+# panen menulis bank [07] -> invarian 07⊆01 & turunan WAJIB dibangun ulang,
+# kalau tidak tahap7 P1/P2 akan merah [pelajaran: panen japanese memecah
+# invarian karena rantai turunan dijalankan manual].
+print("== bangun ulang turunan [01 -> 05 -> 02/03/04/06]", flush=True)
+for skrip in ("laboratorium/perawatan/dedupe_07.py",
+              "laboratorium/bangun/bangun_01_semua.py",
+              "laboratorium/bangun/bangun_05_dari_01.py",
+              "laboratorium/bangun/bangun_turunan_01.py"):
+    rc = subprocess.call([sys.executable, os.path.join(R, skrip)],
+                         stdout=subprocess.DEVNULL)
+    print("   %s -> exit %d" % (os.path.basename(skrip), rc), flush=True)
 print("PANEN SEMUA: selesai — jalankan gerbang >80% [perbarui_bank] untuk promosi.")

@@ -36,6 +36,8 @@ for nama, kode in KODE.items():
         w = w.strip()
         if not w or len(w) < 1 or not any(c.isalnum() for c in w):
             return
+        if "{" in w or "|" in w:      # template Wiktionary bocor — bukan kata
+            return
         if w.startswith("-") and not afiks:
             return
         k = nkey(w)

@@ -1,7 +1,6 @@
 # thai — arti terverifikasi [kunci jawaban], bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · Arti = Indonesia,
-> MAKNA TUNGGAL [duplikat disatukan 2026-12-15] · urut abjad.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · MAKNA TUNGGAL.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -76,7 +75,7 @@
 | 69 | ความ | khwam | ke- -an | 17 |
 | 70 | ความเร็ว | khwamreo | kecepatan | 2433 |
 | 71 | คือ | khue | adalah | 56 |
-| 72 | คำ | kham | kata | 122 |
+| 72 | ค่ำ | kham | hari | 999999 |
 | 73 | ค่ำคืน | khamkhuen | malam | 4557 |
 | 74 | คาย | khai | ludah, meludah | 5645 |
 | 75 | ฆ่า | kha | bunuh, membunuh | 828 |

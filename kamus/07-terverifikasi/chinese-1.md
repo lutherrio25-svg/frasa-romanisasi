@@ -1,7 +1,6 @@
 # chinese — arti terverifikasi [kunci jawaban], bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · Arti = Indonesia,
-> MAKNA TUNGGAL [duplikat disatukan 2026-12-15] · urut abjad.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · MAKNA TUNGGAL.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -11278,3 +11277,4 @@
 | 11271 | 龜笑鱉無尾 /龟笑鳖无尾 | gui xiao bie wu wei guixiao wuwei /gui xiao bie wu wei guixiao wuwei | maling teriak maling | 999999 |
 | 11272 | 龜笑鱉無毛 /龟笑鳖无毛 | gui xiao bie wu mao guixiao wumao /gui xiao bie wu mao guixiao wumao | maling teriak maling | 999999 |
 | 11273 | 𣛮籃 | 𣛮lan | kecil | 999999 |
+| 11274 | 𲎿們 | 𲎿men | mereka | 999999 |

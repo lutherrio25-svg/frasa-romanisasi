@@ -1,6 +1,6 @@
 # 01-kata — KATA LENGKAP 14 bahasa [INDUK LEKSIKON]
 
-> **JUMLAH: 4.337.894 kata** [dihitung dari disk 2026-12-15].
+> **JUMLAH: 4337889 kata** [dihitung dari disk 2026-12-15].
 
 | Sifat | Keterangan |
 |---|---|

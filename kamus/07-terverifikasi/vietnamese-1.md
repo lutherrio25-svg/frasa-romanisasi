@@ -1,7 +1,6 @@
 # vietnamese — arti terverifikasi [kunci jawaban], bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · Arti = Indonesia,
-> MAKNA TUNGGAL [duplikat disatukan 2026-12-15] · urut abjad.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · MAKNA TUNGGAL.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -6009,7 +6008,7 @@
 | 6002 | mùng | mung | kelambu | 3286 |
 | 6003 | mừng chúa giáng sinh | mừng chúa giáng sinh | selamat hari natal | 999999 |
 | 6004 | mừng chúa phục sinh | mừng chúa phục sinh | selamat paskah | 999999 |
-| 6005 | muỗi | muoi | nyamuk | 3215 |
+| 6005 | mươi | mươi | sepuluh | 999999 |
 | 6006 | muối ăn | muối ăn | garam dapur | 999999 |
 | 6007 | mười ba | mười ba | tiga belas | 999999 |
 | 6008 | mười bảy | mười bảy | tujuh belas | 999999 |
