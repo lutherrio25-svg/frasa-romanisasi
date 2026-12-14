@@ -1366,7 +1366,7 @@ def _gabung_berpasangan(kode, toks, gols, lemmas, kana2):
     """Gabung token melebih-pecah SEJAJAR dgn gol/lemma/kana (menjaga indeks):
     fugashi memecah 図書館 -> 図書|館; gabungannya ada di kamus."""
     bank, _l, kand, pil, _p, _pi = muat(kode)
-    kenal = set(bank) | set(kand) | set(pil)
+    kenal = lambda k: k in bank or k in kand or k in pil   # O(1), tanpa set-union [MemoryError fix 2026-12-15]
     T, G, L, K = [], [], [], []
     i = 0
     while i < len(toks):
@@ -1374,7 +1374,7 @@ def _gabung_berpasangan(kode, toks, gols, lemmas, kana2):
         for Lg in (3, 2):
             if i + Lg <= len(toks):
                 j = "".join(toks[i:i + Lg])
-                if _kunci(kode, j) in kenal:
+                if kenal(_kunci(kode, j)):
                     gab = (Lg, j)
                     break
         if gab:
@@ -1397,7 +1397,7 @@ def _gabung_kata(kode, toks):
     """Gabungkan token yang melebih-pecah bila gabungannya = kata kamus
     [fugashi memecah 図書館 -> 図書|館 padahal kamus punya 図書館]."""
     bank, _l, kand, pil, _p, _pi = muat(kode)
-    kenal = set(bank) | set(kand) | set(pil)
+    kenal = lambda k: k in bank or k in kand or k in pil   # O(1), tanpa set-union [MemoryError fix 2026-12-15]
     out = []
     i = 0
     while i < len(toks):
@@ -1405,7 +1405,7 @@ def _gabung_kata(kode, toks):
         for L in (3, 2):
             if i + L <= len(toks):
                 gab = "".join(toks[i:i + L])
-                if _kunci(kode, gab) in kenal:
+                if kenal(_kunci(kode, gab)):
                     out.append(gab)
                     i += L
                     g = True
