@@ -74,7 +74,15 @@ for nama, h in sorted(kumpul.items()):
     n0 = len(d.get("nama", [])) + len(d.get("toponim", []))
     for kunci, s in (("nama", h["nama"]), ("toponim", h["toponim"])):
         daftar = set(d.get(kunci, []))
-        daftar |= {w for w in s if nkey(w) not in {nkey(x) for x in daftar}}
+        # [fix 2026-12-15] O(n): kunci nkey dihitung SEKALI lalu di-update —
+        # versi lama {nkey(x) for x in daftar} dibangun ulang PER KATA = O(|s|x|daftar|)
+        # [198rb x 79rb = nyangkut 4,9 jam, ditemukan py-spy subagent tetum]
+        kunci_daftar = {nkey(x) for x in daftar}
+        for w in s:
+            kw = nkey(w)
+            if kw not in kunci_daftar:
+                kunci_daftar.add(kw)
+                daftar.add(w)
         d[kunci] = sorted(daftar)
     n1 = len(d.get("nama", [])) + len(d.get("toponim", []))
     d.setdefault("aturan", {})["sumber_tambahan"] = "gloss Wiktionary (kaikki) 2026-12-12"

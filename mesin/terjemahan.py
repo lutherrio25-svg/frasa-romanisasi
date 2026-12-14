@@ -1684,6 +1684,95 @@ def _nbest(kata, titik, beam=24, atas=5):
     return [[tuple(x) for x in c] for c in kandidat[:atas]]
 
 
+def _opsi_frasa(kode, toks, target="id"):
+    """Semua padanan frasa utk SEMUA rentang token (posisi, panjang) — bahan
+    beam segmentasi tahap-2. Kunci & filter identik jalur longest-match
+    [frasa tutup-kelas + _FRASA_BELAJAR], nilai = daftar padanan unik
+    (urut frekuensi Indonesia, maks 4) utk kombinasi lintas frasa."""
+    global _FREK_IND
+    if _FREK_IND is None:
+        _paling_lazim(["x"])                     # pemicu muat frek-ind
+    frasa = FRASA.get(kode, {})
+    bel = _FRASA_BELAJAR(kode)
+    boleh = ((kode == "id" and target == "en") or (kode == "en" and target == "id")
+             or kode not in ("id", "en"))
+    n = len(toks)
+    hasil = {}
+    for i in range(n):
+        for L in range(1, n - i + 1):
+            alts = []
+            if boleh and frasa:
+                kk = tuple(_kunci(kode, x) for x in toks[i:i + L])
+                if kk in frasa:
+                    v = frasa[kk]
+                    alts += list(v) if isinstance(v, (list, tuple)) else [v]
+            if bel:
+                kk2 = " ".join(_kunci(kode, x) for x in toks[i:i + L])
+                if bel.get(kk2):
+                    alts += list(bel[kk2])
+            unik = []
+            for a in alts:
+                a = str(a)
+                if a not in unik:
+                    unik.append(a)
+            if unik:
+                unik.sort(key=lambda c: -_FREK_IND.get(c.lower(), 0) if _FREK_IND else 0)
+                hasil[(i, L)] = unik[:4]
+    return hasil
+
+
+def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
+    """TAHAP-2 dekoder FRASA: beam segmentasi kalimat sumber ke unit frasa +
+    pemilihan kombinasi padanan (tabel frasa 03 + belajar) dgn skor konteks LM
+    Indonesia, lalu reorder akhir. Kandidat dikembalikan SUDAH direorder;
+    pemilih akhir tetap max(_skor_seq) di pemanggil (baseline selalu ikut).
+    Beam lebar kecil [4] supaya offline & cepat; deterministik murni
+    [tanpa iterasi set — lihat windows-script-authoring #5]."""
+    if not toks or target != "id":
+        return []
+    opsi = _opsi_frasa(kode, toks, target)
+    n = len(toks)
+    mulai = {}
+    for (i, L) in sorted(opsi, key=lambda k: (k[0], -k[1])):   # panjang besar dulu
+        mulai.setdefault(i, []).append((L, opsi[(i, L)]))
+    # unit dasar dari jejak loop utama = partisi token -> slot baseline
+    unit = {}
+    for idx, (i0, s0) in enumerate(jejak):
+        i1 = jejak[idx + 1][0] if idx + 1 < len(jejak) else n
+        s1 = jejak[idx + 1][1] if idx + 1 < len(jejak) else len(kata)
+        unit[i0] = (i1 - i0, [tuple(x) for x in kata[s0:s1]])
+    kolam = {}                               # posisi token -> [(skor, slot)]
+    kolam[0] = [(0.0, tuple())]
+    for pos in range(n):
+        kandidat = sorted(kolam.get(pos, ()), key=lambda c: -c[0])[:lebar]
+        if not kandidat:
+            continue
+        maju = []
+        for _, slots in kandidat:
+            daftar = []
+            for L, alts in mulai.get(pos, ()):
+                for alt in alts:
+                    daftar.append((L, [(_gol_frasa(alt), alt)]))
+            if pos in unit:
+                pan, sl = unit[pos]
+                daftar.append((pan, list(sl)))
+            if not daftar:                       # token di dalam unit dasar multi-
+                daftar.append((1, [("lain", toks[pos])]))   # kata & tanpa frasa
+            for pan, sl in daftar:
+                slots2 = slots + tuple(tuple(x) for x in sl)
+                w = [x[1] for x in slots2 if x[1]]
+                maju.append((pos + pan, skor_kelancaran(w) / max(len(w), 1), slots2))
+        for tujuan, skor2, slots2 in maju:
+            kolam.setdefault(tujuan, []).append((skor2, slots2))
+    akhir = sorted(kolam.get(n, ()), key=lambda c: -c[0])[:atas]
+    keluar = []
+    for _, slots in akhir:
+        r = _reorder(kode, [list(x) for x in slots], target)
+        if r not in keluar:
+            keluar.append(r)
+    return keluar
+
+
 _TUTUP_DIALIASKAN = False
 def _alias_kelas_tutup():
     """Jalur 2 utk kelas tutup: tambah kunci ROMANISASI ke tabel pronomina/
@@ -1750,10 +1839,12 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             lemmas = [None] * len(toks)
         kata = []
         titik = []
+        jejak = []            # (posisi token awal, jumlah slot) per iterasi loop
         frasa = FRASA.get(kode, {})
         maks = max((len(kk) for kk in frasa), default=1)
         i = 0
         while i < len(toks):
+            jejak.append((i, len(kata)))
             cocok = None
             if (kode == "id" and target == "en") or (kode == "en" and target == "id") or kode not in ("id", "en"):
                 for L in range(min(maks, len(toks) - i), 0, -1):
@@ -2062,16 +2153,25 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 kata.append((g or "lain", _pilih_an))
             _KONTEKS[:] = [_pilih_an]
             i += 1
-        if target == "id" and titik:
+        if target == "id":
             kandidat_kal = []
-            for sek in _nbest(kata, titik, atas=5):
-                kandidat_kal.append(_reorder(kode, [list(x) for x in sek], target))
-                # urutan polos hanya berlomba utk bahasa berorde dekat Indonesia
-                # (S-P-O); utk S-O-V [ja/ko] & V-S-O, aturan tata bahasa MENANG
-                # atas statistik korpus — kasus 'saya air minum' vs 'saya minum
-                # air': bigram 'air minum' kuat tapi urutan Indonesia wajib S-V-O
-                if kode not in SOV and kode not in VSO:
-                    kandidat_kal.append(_demo_swap(sek))
+            if titik:
+                for sek in _nbest(kata, titik, atas=5):
+                    kandidat_kal.append(_reorder(kode, [list(x) for x in sek], target))
+                    # urutan polos hanya berlomba utk bahasa berorde dekat Indonesia
+                    # (S-P-O); utk S-O-V [ja/ko] & V-S-O, aturan tata bahasa MENANG
+                    # atas statistik korpus — kasus 'saya air minum' vs 'saya minum
+                    # air': bigram 'air minum' kuat tapi urutan Indonesia wajib S-V-O
+                    if kode not in SOV and kode not in VSO:
+                        kandidat_kal.append(_demo_swap(sek))
+            else:
+                kandidat_kal.append(_reorder(kode, kata, target))
+            # TAHAP-2 dekoder FRASA: beam segmentasi sumber -> unit frasa +
+            # kombinasi padanan (skor LM Indonesia) + reorder akhir — kandidat
+            # beam bersaing dgn baseline di skor yang sama [_skor_seq]
+            for kand_frasa in _beam_frasa(kode, toks, kata, jejak, target):
+                if kand_frasa not in kandidat_kal:
+                    kandidat_kal.append(kand_frasa)
             kata = max(kandidat_kal, key=_skor_seq)
         else:
             kata = _reorder(kode, kata, target)
