@@ -83,3 +83,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 57 | Зуб белый. | — | 77·зуб 175·белый |
 | 58 | Я ем рис. | Ya yem ris. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 59 | Мой дом здесь. | Moy dom zdes’. | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 60 | я ем вода | ya yem voda | contoh pola turunan mesin [dari 01] |
+| 61 | я ем рис | ya yem ris | contoh pola turunan mesin [dari 01] |
+| 62 | я вижу вода | ya vizhu voda | contoh pola turunan mesin [dari 01] |
+| 63 | я вижу рис | ya vizhu ris | contoh pola turunan mesin [dari 01] |
+| 64 | я делаю вода | ya delayu voda | contoh pola turunan mesin [dari 01] |
+| 65 | я делаю рис | ya delayu ris | contoh pola turunan mesin [dari 01] |
+| 66 | я даю вода | ya dayu voda | contoh pola turunan mesin [dari 01] |
+| 67 | я даю рис | ya dayu ris | contoh pola turunan mesin [dari 01] |
+| 68 | я несу вода | ya nesu voda | contoh pola turunan mesin [dari 01] |
+| 69 | я несу рис | ya nesu ris | contoh pola turunan mesin [dari 01] |

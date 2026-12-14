@@ -77,3 +77,13 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 55 | ផ្ទះធំណាស់ | phtahthamnasa | `kurasi-asisten swadesh` |
 | 56 | ថ្ងៃនេះក្តៅ | thngaineahktau | `kurasi-asisten swadesh` |
 | 57 | ខ្ញុំ ស៊ី បាយ។ | khnhoam sei bay. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 58 | ខ្ញុំ ស៊ី ទឹក | khnhoam sei toek | contoh pola turunan mesin [dari 01] |
+| 59 | ខ្ញុំ ស៊ី បាយ | khnhoam sei bay | contoh pola turunan mesin [dari 01] |
+| 60 | ខ្ញុំ មើល ទឹក | khnhoam maeul toek | contoh pola turunan mesin [dari 01] |
+| 61 | ខ្ញុំ មើល បាយ | khnhoam maeul bay | contoh pola turunan mesin [dari 01] |
+| 62 | ខ្ញុំ ធ្វើ ទឹក | khnhoam thvaeu toek | contoh pola turunan mesin [dari 01] |
+| 63 | ខ្ញុំ ធ្វើ បាយ | khnhoam thvaeu bay | contoh pola turunan mesin [dari 01] |
+| 64 | ខ្ញុំ ឲ្យ ទឹក | khnhoam aoy toek | contoh pola turunan mesin [dari 01] |
+| 65 | ខ្ញុំ ឲ្យ បាយ | khnhoam aoy bay | contoh pola turunan mesin [dari 01] |
+| 66 | ខ្ញុំ លើក ទឹក | khnhoam laeuk toek | contoh pola turunan mesin [dari 01] |
+| 67 | ខ្ញុំ លើក បាយ | khnhoam laeuk bay | contoh pola turunan mesin [dari 01] |

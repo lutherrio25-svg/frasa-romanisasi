@@ -1,0 +1,1523 @@
+{"kata": "anak", "frek": 1, "pos": true, "label": false}
+{"kata": "anda", "frek": 1, "pos": false, "label": false}
+{"kata": "ano", "frek": 1, "pos": false, "label": false}
+{"kata": "bagaimana", "frek": 1, "pos": false, "label": false}
+{"kata": "belum", "frek": 1, "pos": false, "label": false}
+{"kata": "berikan", "frek": 1, "pos": false, "label": false}
+{"kata": "bicara", "frek": 1, "pos": false, "label": false}
+{"kata": "delapan", "frek": 1, "pos": false, "label": false}
+{"kata": "diajak", "frek": 1, "pos": false, "label": false}
+{"kata": "ekor", "frek": 1, "pos": false, "label": false}
+{"kata": "empat", "frek": 1, "pos": false, "label": false}
+{"kata": "enam", "frek": 1, "pos": false, "label": false}
+{"kata": "enggak", "frek": 1, "pos": false, "label": false}
+{"kata": "fridu", "frek": 1, "pos": false, "label": false}
+{"kata": "gila", "frek": 1, "pos": false, "label": false}
+{"kata": "ha'u", "frek": 1, "pos": true, "label": false}
+{"kata": "inan", "frek": 1, "pos": true, "label": false}
+{"kata": "jangan", "frek": 1, "pos": false, "label": false}
+{"kata": "kabar", "frek": 1, "pos": false, "label": false}
+{"kata": "kucing", "frek": 1, "pos": false, "label": false}
+{"kata": "laki", "frek": 1, "pos": false, "label": false}
+{"kata": "lakimu", "frek": 1, "pos": false, "label": false}
+{"kata": "laran", "frek": 1, "pos": true, "label": false}
+{"kata": "loron", "frek": 1, "pos": true, "label": false}
+{"kata": "makan", "frek": 1, "pos": false, "label": false}
+{"kata": "mana", "frek": 1, "pos": false, "label": false}
+{"kata": "mengerti", "frek": 1, "pos": false, "label": false}
+{"kata": "merokok", "frek": 1, "pos": false, "label": false}
+{"kata": "nasi", "frek": 1, "pos": false, "label": false}
+{"kata": "nebee", "frek": 1, "pos": false, "label": false}
+{"kata": "ó", "frek": 1, "pos": true, "label": false}
+{"kata": "orang", "frek": 1, "pos": false, "label": false}
+{"kata": "parabens", "frek": 1, "pos": false, "label": false}
+{"kata": "perlu", "frek": 1, "pos": false, "label": false}
+{"kata": "punya", "frek": 1, "pos": false, "label": false}
+{"kata": "rahun", "frek": 1, "pos": false, "label": false}
+{"kata": "ruangan", "frek": 1, "pos": false, "label": false}
+{"kata": "saja", "frek": 1, "pos": false, "label": false}
+{"kata": "satu", "frek": 1, "pos": false, "label": false}
+{"kata": "sembilan", "frek": 1, "pos": false, "label": false}
+{"kata": "sepatumu", "frek": 1, "pos": false, "label": false}
+{"kata": "seseorang", "frek": 1, "pos": false, "label": false}
+{"kata": "suka", "frek": 1, "pos": false, "label": false}
+{"kata": "teen", "frek": 1, "pos": false, "label": false}
+{"kata": "tidak", "frek": 1, "pos": false, "label": false}
+{"kata": "tiga", "frek": 1, "pos": false, "label": false}
+{"kata": "tujuh", "frek": 1, "pos": false, "label": false}
+{"kata": "uangmu", "frek": 1, "pos": false, "label": false}
+{"kata": "uma", "frek": 1, "pos": true, "label": false}
+{"kata": "untuk", "frek": 1, "pos": false, "label": false}
+{"kata": "ada", "frek": 2, "pos": true, "label": false}
+{"kata": "aku", "frek": 2, "pos": false, "label": false}
+{"kata": "ami", "frek": 2, "pos": true, "label": false}
+{"kata": "au", "frek": 2, "pos": true, "label": false}
+{"kata": "bai", "frek": 2, "pos": true, "label": false}
+{"kata": "baik", "frek": 2, "pos": false, "label": false}
+{"kata": "bee", "frek": 2, "pos": true, "label": false}
+{"kata": "boot", "frek": 2, "pos": true, "label": false}
+{"kata": "bulak", "frek": 2, "pos": false, "label": false}
+{"kata": "busa", "frek": 2, "pos": true, "label": false}
+{"kata": "dua", "frek": 2, "pos": false, "label": false}
+{"kata": "eskola", "frek": 2, "pos": true, "label": false}
+{"kata": "etu", "frek": 2, "pos": false, "label": false}
+{"kata": "fatin", "frek": 2, "pos": true, "label": false}
+{"kata": "fo", "frek": 2, "pos": true, "label": false}
+{"kata": "fuma", "frek": 2, "pos": false, "label": false}
+{"kata": "gosta", "frek": 2, "pos": false, "label": false}
+{"kata": "hat", "frek": 2, "pos": true, "label": false}
+{"kata": "hemi", "frek": 2, "pos": true, "label": false}
+{"kata": "hitu", "frek": 2, "pos": true, "label": false}
+{"kata": "ini", "frek": 2, "pos": false, "label": false}
+{"kata": "kanin", "frek": 2, "pos": false, "label": false}
+{"kata": "la", "frek": 2, "pos": true, "label": false}
+{"kata": "labele", "frek": 2, "pos": false, "label": false}
+{"kata": "ladauk", "frek": 2, "pos": false, "label": false}
+{"kata": "mai", "frek": 2, "pos": true, "label": false}
+{"kata": "nain", "frek": 2, "pos": false, "label": false}
+{"kata": "nee", "frek": 2, "pos": true, "label": false}
+{"kata": "nen", "frek": 2, "pos": false, "label": false}
+{"kata": "osan", "frek": 2, "pos": true, "label": false}
+{"kata": "pagi", "frek": 2, "pos": false, "label": false}
+{"kata": "sepatu", "frek": 2, "pos": false, "label": false}
+{"kata": "sepuluh", "frek": 2, "pos": false, "label": false}
+{"kata": "sia", "frek": 2, "pos": true, "label": false}
+{"kata": "sini", "frek": 2, "pos": false, "label": false}
+{"kata": "tebes", "frek": 2, "pos": false, "label": false}
+{"kata": "tolu", "frek": 2, "pos": true, "label": false}
+{"kata": "ualu", "frek": 2, "pos": true, "label": false}
+{"kata": "apakah", "frek": 3, "pos": false, "label": false}
+{"kata": "hau", "frek": 3, "pos": false, "label": false}
+{"kata": "hodi", "frek": 3, "pos": false, "label": false}
+{"kata": "kamu", "frek": 3, "pos": false, "label": false}
+{"kata": "koalia", "frek": 3, "pos": false, "label": false}
+{"kata": "lima", "frek": 3, "pos": true, "label": false}
+{"kata": "maka", "frek": 3, "pos": false, "label": false}
+{"kata": "nia", "frek": 3, "pos": true, "label": false}
+{"kata": "oan", "frek": 3, "pos": true, "label": false}
+{"kata": "paham", "frek": 3, "pos": false, "label": false}
+{"kata": "presija", "frek": 3, "pos": false, "label": false}
+{"kata": "selamat", "frek": 3, "pos": false, "label": false}
+{"kata": "ak", "frek": 4, "pos": false, "label": false}
+{"kata": "betty", "frek": 4, "pos": false, "label": false}
+{"kata": "bondia", "frek": 4, "pos": false, "label": false}
+{"kata": "han", "frek": 4, "pos": true, "label": false}
+{"kata": "ita", "frek": 4, "pos": true, "label": false}
+{"kata": "kasih", "frek": 4, "pos": false, "label": false}
+{"kata": "obrigada", "frek": 4, "pos": false, "label": false}
+{"kata": "obrigadu", "frek": 4, "pos": false, "label": false}
+{"kata": "rua", "frek": 4, "pos": true, "label": false}
+{"kata": "sanulu", "frek": 4, "pos": true, "label": false}
+{"kata": "terima", "frek": 4, "pos": false, "label": false}
+{"kata": "ema", "frek": 5, "pos": true, "label": false}
+{"kata": "imi", "frek": 5, "pos": true, "label": false}
+{"kata": "ka", "frek": 6, "pos": false, "label": false}
+{"kata": "karee", "frek": 6, "pos": false, "label": false}
+{"kata": "sira", "frek": 6, "pos": true, "label": false}
+{"kata": "e", "frek": 7, "pos": false, "label": false}
+{"kata": "ida ne'e", "frek": 7, "pos": true, "label": false}
+{"kata": "komprende", "frek": 7, "pos": false, "label": false}
+{"kata": "ne", "frek": 7, "pos": false, "label": false}
+{"kata": "saya", "frek": 7, "pos": false, "label": false}
+{"kata": "di", "frek": 8, "pos": false, "label": false}
+{"kata": "ida", "frek": 8, "pos": true, "label": false}
+{"kata": "ida ne'ebá", "frek": 8, "pos": true, "label": false}
+{"kata": "lae", "frek": 8, "pos": false, "label": false}
+{"kata": "iha ne'e", "frek": 9, "pos": true, "label": false}
+{"kata": "iha ne'ebá", "frek": 10, "pos": true, "label": false}
+{"kata": "iha", "frek": 11, "pos": true, "label": false}
+{"kata": "sé", "frek": 11, "pos": true, "label": false}
+{"kata": "saida", "frek": 12, "pos": true, "label": false}
+{"kata": "iha ne'ebé", "frek": 13, "pos": true, "label": false}
+{"kata": "bainhira", "frek": 14, "pos": true, "label": false}
+{"kata": "oinsá", "frek": 15, "pos": true, "label": false}
+{"kata": "la'ós", "frek": 16, "pos": true, "label": false}
+{"kata": "hotu", "frek": 17, "pos": true, "label": false}
+{"kata": "barak", "frek": 18, "pos": true, "label": false}
+{"kata": "balu", "frek": 19, "pos": true, "label": false}
+{"kata": "uitoan de'it", "frek": 20, "pos": true, "label": false}
+{"kata": "ha", "frek": 21, "pos": false, "label": false}
+{"kata": "seluk", "frek": 21, "pos": true, "label": false}
+{"kata": "u", "frek": 21, "pos": false, "label": false}
+{"kata": "haat", "frek": 25, "pos": true, "label": false}
+{"kata": "naruk", "frek": 28, "pos": true, "label": false}
+{"kata": "luan", "frek": 29, "pos": true, "label": false}
+{"kata": "mahar", "frek": 30, "pos": true, "label": false}
+{"kata": "todan", "frek": 31, "pos": true, "label": false}
+{"kata": "ki'ik", "frek": 32, "pos": true, "label": false}
+{"kata": "badak", "frek": 33, "pos": true, "label": false}
+{"kata": "klo'ot", "frek": 34, "pos": true, "label": false}
+{"kata": "mihis", "frek": 35, "pos": true, "label": false}
+{"kata": "feto", "frek": 36, "pos": true, "label": false}
+{"kata": "mane", "frek": 37, "pos": true, "label": false}
+{"kata": "labarik", "frek": 39, "pos": true, "label": false}
+{"kata": "la'en", "frek": 40, "pos": true, "label": false}
+{"kata": "fe'en", "frek": 41, "pos": true, "label": false}
+{"kata": "aman", "frek": 43, "pos": true, "label": false}
+{"kata": "animál", "frek": 44, "pos": true, "label": false}
+{"kata": "ikan", "frek": 45, "pos": true, "label": false}
+{"kata": "manu-rade", "frek": 46, "pos": true, "label": false}
+{"kata": "asu", "frek": 47, "pos": true, "label": false}
+{"kata": "lafaek", "frek": 48, "pos": true, "label": false}
+{"kata": "samea", "frek": 49, "pos": true, "label": false}
+{"kata": "lombriga", "frek": 50, "pos": true, "label": false}
+{"kata": "ai", "frek": 51, "pos": true, "label": false}
+{"kata": "ai-laran", "frek": 52, "pos": true, "label": false}
+{"kata": "patpat", "frek": 53, "pos": true, "label": false}
+{"kata": "ai-fuan", "frek": 54, "pos": true, "label": false}
+{"kata": "fini", "frek": 55, "pos": true, "label": false}
+{"kata": "ai-tahan", "frek": 56, "pos": true, "label": false}
+{"kata": "abut", "frek": 57, "pos": true, "label": false}
+{"kata": "ai-funan", "frek": 59, "pos": true, "label": false}
+{"kata": "du'ut", "frek": 60, "pos": true, "label": false}
+{"kata": "tali", "frek": 61, "pos": true, "label": false}
+{"kata": "kulit", "frek": 62, "pos": true, "label": false}
+{"kata": "isin", "frek": 63, "pos": true, "label": false}
+{"kata": "ra'an", "frek": 64, "pos": true, "label": false}
+{"kata": "ru'in", "frek": 65, "pos": true, "label": false}
+{"kata": "bokur", "frek": 66, "pos": true, "label": false}
+{"kata": "manu-tolun", "frek": 67, "pos": true, "label": false}
+{"kata": "dikur", "frek": 68, "pos": true, "label": false}
+{"kata": "ikun", "frek": 69, "pos": true, "label": false}
+{"kata": "fulun", "frek": 70, "pos": true, "label": false}
+{"kata": "fu'uk", "frek": 71, "pos": true, "label": false}
+{"kata": "ulun", "frek": 72, "pos": true, "label": false}
+{"kata": "tilun", "frek": 73, "pos": true, "label": false}
+{"kata": "matan", "frek": 74, "pos": true, "label": true}
+{"kata": "inus", "frek": 75, "pos": true, "label": false}
+{"kata": "ibun", "frek": 76, "pos": true, "label": false}
+{"kata": "nehan", "frek": 77, "pos": true, "label": false}
+{"kata": "nanal", "frek": 78, "pos": true, "label": false}
+{"kata": "kukun", "frek": 79, "pos": true, "label": false}
+{"kata": "ain", "frek": 80, "pos": true, "label": false}
+{"kata": "ain-tu'ur", "frek": 82, "pos": true, "label": false}
+{"kata": "liman", "frek": 83, "pos": true, "label": false}
+{"kata": "liras", "frek": 84, "pos": true, "label": false}
+{"kata": "kabun", "frek": 85, "pos": true, "label": false}
+{"kata": "laran-manas", "frek": 86, "pos": true, "label": false}
+{"kata": "kakorok", "frek": 87, "pos": true, "label": false}
+{"kata": "kotuk", "frek": 88, "pos": true, "label": false}
+{"kata": "susu", "frek": 89, "pos": true, "label": false}
+{"kata": "fuan", "frek": 90, "pos": true, "label": false}
+{"kata": "aten", "frek": 91, "pos": true, "label": false}
+{"kata": "hemu", "frek": 92, "pos": true, "label": false}
+{"kata": "tata", "frek": 94, "pos": true, "label": false}
+{"kata": "tafui", "frek": 96, "pos": true, "label": false}
+{"kata": "muta", "frek": 97, "pos": true, "label": false}
+{"kata": "huu", "frek": 98, "pos": true, "label": false}
+{"kata": "dada iis", "frek": 99, "pos": true, "label": false}
+{"kata": "hamnasa", "frek": 100, "pos": true, "label": false}
+{"kata": "hare'e", "frek": 101, "pos": true, "label": false}
+{"kata": "rona", "frek": 102, "pos": true, "label": false}
+{"kata": "hatene", "frek": 103, "pos": true, "label": false}
+{"kata": "hanoin", "frek": 104, "pos": true, "label": false}
+{"kata": "sente", "frek": 105, "pos": true, "label": false}
+{"kata": "ta'uk", "frek": 106, "pos": true, "label": false}
+{"kata": "moris", "frek": 108, "pos": true, "label": false}
+{"kata": "mate", "frek": 109, "pos": true, "label": false}
+{"kata": "atu", "frek": 110, "pos": true, "label": false}
+{"kata": "funu", "frek": 111, "pos": true, "label": false}
+{"kata": "appendix:tetum swadesh list", "frek": 115, "pos": true, "label": false}
+{"kata": "ke'e", "frek": 118, "pos": true, "label": false}
+{"kata": "nani", "frek": 119, "pos": true, "label": false}
+{"kata": "semo", "frek": 120, "pos": true, "label": false}
+{"kata": "la'o", "frek": 121, "pos": true, "label": false}
+{"kata": "toba", "frek": 123, "pos": true, "label": false}
+{"kata": "tu'ur", "frek": 124, "pos": true, "label": false}
+{"kata": "hamri'ik", "frek": 125, "pos": true, "label": false}
+{"kata": "fila", "frek": 126, "pos": true, "label": false}
+{"kata": "monu", "frek": 127, "pos": true, "label": false}
+{"kata": "ka'er", "frek": 129, "pos": true, "label": false}
+{"kata": "fase", "frek": 132, "pos": true, "label": false}
+{"kata": "hamo'os", "frek": 133, "pos": true, "label": false}
+{"kata": "dada", "frek": 134, "pos": true, "label": false}
+{"kata": "dudu", "frek": 135, "pos": true, "label": false}
+{"kata": "so'e", "frek": 136, "pos": true, "label": false}
+{"kata": "kesi", "frek": 137, "pos": true, "label": false}
+{"kata": "kose", "frek": 138, "pos": true, "label": false}
+{"kata": "sura", "frek": 139, "pos": true, "label": false}
+{"kata": "dehan", "frek": 140, "pos": true, "label": false}
+{"kata": "kanta", "frek": 141, "pos": true, "label": false}
+{"kata": "joga", "frek": 142, "pos": true, "label": false}
+{"kata": "namlele", "frek": 143, "pos": true, "label": false}
+{"kata": "suli", "frek": 144, "pos": true, "label": false}
+{"kata": "toos", "frek": 145, "pos": true, "label": false}
+{"kata": "bo'ok", "frek": 146, "pos": true, "label": false}
+{"kata": "fulan", "frek": 148, "pos": true, "label": false}
+{"kata": "fitun", "frek": 149, "pos": true, "label": false}
+{"kata": "be'e", "frek": 150, "pos": true, "label": false}
+{"kata": "udan", "frek": 151, "pos": true, "label": false}
+{"kata": "mota", "frek": 152, "pos": true, "label": true}
+{"kata": "lagoa", "frek": 153, "pos": true, "label": false}
+{"kata": "tasi", "frek": 154, "pos": true, "label": false}
+{"kata": "masin", "frek": 155, "pos": true, "label": false}
+{"kata": "fatuk", "frek": 156, "pos": true, "label": false}
+{"kata": "rai-henek", "frek": 157, "pos": true, "label": false}
+{"kata": "rai-rahun", "frek": 158, "pos": true, "label": false}
+{"kata": "dai", "frek": 159, "pos": true, "label": false}
+{"kata": "kalohan", "frek": 160, "pos": true, "label": false}
+{"kata": "lalehan", "frek": 162, "pos": true, "label": false}
+{"kata": "anin", "frek": 163, "pos": true, "label": false}
+{"kata": "neve", "frek": 164, "pos": true, "label": false}
+{"kata": "jelu", "frek": 165, "pos": true, "label": false}
+{"kata": "suar", "frek": 166, "pos": true, "label": false}
+{"kata": "ahi", "frek": 167, "pos": true, "label": false}
+{"kata": "ahu", "frek": 168, "pos": true, "label": false}
+{"kata": "sunu", "frek": 169, "pos": true, "label": false}
+{"kata": "dalan", "frek": 170, "pos": true, "label": false}
+{"kata": "foho", "frek": 171, "pos": true, "label": true}
+{"kata": "me'an", "frek": 172, "pos": true, "label": false}
+{"kata": "verde", "frek": 173, "pos": true, "label": false}
+{"kata": "kinur", "frek": 174, "pos": true, "label": false}
+{"kata": "mutin", "frek": 175, "pos": true, "label": false}
+{"kata": "metan", "frek": 176, "pos": true, "label": false}
+{"kata": "kalan", "frek": 177, "pos": true, "label": false}
+{"kata": "tinan", "frek": 179, "pos": true, "label": false}
+{"kata": "manas", "frek": 180, "pos": true, "label": false}
+{"kata": "malirin", "frek": 181, "pos": true, "label": false}
+{"kata": "nakonu", "frek": 182, "pos": true, "label": false}
+{"kata": "foun", "frek": 183, "pos": true, "label": false}
+{"kata": "katuas", "frek": 184, "pos": true, "label": false}
+{"kata": "tuan", "frek": 184, "pos": true, "label": false}
+{"kata": "diat", "frek": 185, "pos": true, "label": false}
+{"kata": "a'at", "frek": 186, "pos": true, "label": false}
+{"kata": "dodok", "frek": 187, "pos": true, "label": false}
+{"kata": "fo'er", "frek": 188, "pos": true, "label": false}
+{"kata": "tasak", "frek": 191, "pos": true, "label": false}
+{"kata": "mamuk", "frek": 192, "pos": true, "label": false}
+{"kata": "mos", "frek": 193, "pos": true, "label": false}
+{"kata": "bokon", "frek": 194, "pos": true, "label": false}
+{"kata": "maran", "frek": 195, "pos": true, "label": false}
+{"kata": "lo'os", "frek": 196, "pos": true, "label": false}
+{"kata": "besik", "frek": 197, "pos": true, "label": false}
+{"kata": "do'ok", "frek": 198, "pos": true, "label": false}
+{"kata": "karuk", "frek": 200, "pos": true, "label": false}
+{"kata": "ho", "frek": 203, "pos": true, "label": false}
+{"kata": "no", "frek": 204, "pos": true, "label": false}
+{"kata": "tanba", "frek": 206, "pos": true, "label": false}
+{"kata": "naran", "frek": 207, "pos": true, "label": false}
+{"kata": "aan", "frek": 999999, "pos": false, "label": false}
+{"kata": "aas", "frek": 999999, "pos": false, "label": false}
+{"kata": "aat", "frek": 999999, "pos": true, "label": false}
+{"kata": "aban", "frek": 999999, "pos": false, "label": false}
+{"kata": "abríl", "frek": 999999, "pos": false, "label": false}
+{"kata": "abuabu", "frek": 999999, "pos": false, "label": false}
+{"kata": "abuzu", "frek": 999999, "pos": false, "label": false}
+{"kata": "adat", "frek": 999999, "pos": false, "label": false}
+{"kata": "ade", "frek": 999999, "pos": true, "label": false}
+{"kata": "administrasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "agora", "frek": 999999, "pos": true, "label": false}
+{"kata": "agostu", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi anar", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi hahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi kelan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi kose", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi lakan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi oan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi suar", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahi-suar", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahin", "frek": 999999, "pos": true, "label": false}
+{"kata": "ahu kresan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ahun", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai abut", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai balu", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai ben", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai bubur metan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai dila", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai dila fuan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai farina", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai fuan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai fuan isin", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai fuan kulit", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai fuan musan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai fukun", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai funan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai hun", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai kameli", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai kebelak", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai kose", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai kulit", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai laran", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai lele", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai lia", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai lolon", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai los", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai luka", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai mahon", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai manas", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai moruk", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai nar", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai rahun", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai rii", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai riin", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai sar", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai sarian", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai snak", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai suak", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai sukat", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai tahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai tahan dikin", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai tahan sokat", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai tarak", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai uen", "frek": 999999, "pos": false, "label": false}
+{"kata": "ai-nanás", "frek": 999999, "pos": false, "label": false}
+{"kata": "ain fatin", "frek": 999999, "pos": false, "label": false}
+{"kata": "ain hira", "frek": 999999, "pos": false, "label": false}
+{"kata": "ain-kabun", "frek": 999999, "pos": false, "label": false}
+{"kata": "ain-tuur", "frek": 999999, "pos": false, "label": false}
+{"kata": "aka", "frek": 999999, "pos": false, "label": false}
+{"kata": "alas", "frek": 999999, "pos": false, "label": false}
+{"kata": "alin", "frek": 999999, "pos": false, "label": false}
+{"kata": "alin feto", "frek": 999999, "pos": false, "label": false}
+{"kata": "alu", "frek": 999999, "pos": false, "label": false}
+{"kata": "alun", "frek": 999999, "pos": false, "label": false}
+{"kata": "amak", "frek": 999999, "pos": false, "label": false}
+{"kata": "aman boot", "frek": 999999, "pos": false, "label": false}
+{"kata": "aman ki'ik", "frek": 999999, "pos": false, "label": false}
+{"kata": "aman sarani", "frek": 999999, "pos": false, "label": false}
+{"kata": "aman tuan", "frek": 999999, "pos": false, "label": false}
+{"kata": "amigu", "frek": 999999, "pos": false, "label": false}
+{"kata": "ananas", "frek": 999999, "pos": false, "label": false}
+{"kata": "anar", "frek": 999999, "pos": false, "label": false}
+{"kata": "anemus", "frek": 999999, "pos": true, "label": false}
+{"kata": "anin boot", "frek": 999999, "pos": false, "label": false}
+{"kata": "anin fuik", "frek": 999999, "pos": false, "label": false}
+{"kata": "anjing gila", "frek": 999999, "pos": false, "label": false}
+{"kata": "apoték", "frek": 999999, "pos": false, "label": false}
+{"kata": "asu kutin", "frek": 999999, "pos": false, "label": false}
+{"kata": "atan", "frek": 999999, "pos": false, "label": false}
+{"kata": "aten metan", "frek": 999999, "pos": false, "label": false}
+{"kata": "atensaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "atus", "frek": 999999, "pos": true, "label": false}
+{"kata": "au funan kinas", "frek": 999999, "pos": false, "label": false}
+{"kata": "au touhu", "frek": 999999, "pos": false, "label": false}
+{"kata": "Austrália", "frek": 999999, "pos": false, "label": true}
+{"kata": "Ázia", "frek": 999999, "pos": false, "label": true}
+{"kata": "ba", "frek": 999999, "pos": false, "label": false}
+{"kata": "baa", "frek": 999999, "pos": true, "label": false}
+{"kata": "baar", "frek": 999999, "pos": false, "label": false}
+{"kata": "baba", "frek": 999999, "pos": false, "label": false}
+{"kata": "babeta", "frek": 999999, "pos": false, "label": false}
+{"kata": "baboo", "frek": 999999, "pos": false, "label": false}
+{"kata": "babuku", "frek": 999999, "pos": false, "label": false}
+{"kata": "baburit", "frek": 999999, "pos": false, "label": false}
+{"kata": "badaak", "frek": 999999, "pos": false, "label": false}
+{"kata": "badain", "frek": 999999, "pos": false, "label": false}
+{"kata": "badain ai", "frek": 999999, "pos": false, "label": false}
+{"kata": "baer", "frek": 999999, "pos": false, "label": false}
+{"kata": "bain", "frek": 999999, "pos": false, "label": false}
+{"kata": "bain hira", "frek": 999999, "pos": false, "label": false}
+{"kata": "bainaka", "frek": 999999, "pos": false, "label": false}
+{"kata": "baku", "frek": 999999, "pos": false, "label": false}
+{"kata": "baku malu", "frek": 999999, "pos": false, "label": false}
+{"kata": "balada", "frek": 999999, "pos": false, "label": false}
+{"kata": "baleia", "frek": 999999, "pos": false, "label": false}
+{"kata": "baliran", "frek": 999999, "pos": false, "label": false}
+{"kata": "baliu", "frek": 999999, "pos": false, "label": false}
+{"kata": "bandu", "frek": 999999, "pos": false, "label": false}
+{"kata": "bani", "frek": 999999, "pos": false, "label": false}
+{"kata": "bani ben", "frek": 999999, "pos": false, "label": false}
+{"kata": "banin feto", "frek": 999999, "pos": false, "label": false}
+{"kata": "banin mane", "frek": 999999, "pos": false, "label": false}
+{"kata": "barata", "frek": 999999, "pos": false, "label": false}
+{"kata": "barbeiru", "frek": 999999, "pos": false, "label": false}
+{"kata": "baria", "frek": 999999, "pos": false, "label": false}
+{"kata": "baruk", "frek": 999999, "pos": false, "label": false}
+{"kata": "baruk teen", "frek": 999999, "pos": false, "label": false}
+{"kata": "basar", "frek": 999999, "pos": false, "label": false}
+{"kata": "batak", "frek": 999999, "pos": false, "label": false}
+{"kata": "batar", "frek": 999999, "pos": true, "label": false}
+{"kata": "batar fulin", "frek": 999999, "pos": false, "label": false}
+{"kata": "batar nurak", "frek": 999999, "pos": false, "label": false}
+{"kata": "baton", "frek": 999999, "pos": false, "label": false}
+{"kata": "baur", "frek": 999999, "pos": false, "label": false}
+{"kata": "be", "frek": 999999, "pos": true, "label": false}
+{"kata": "be kolan", "frek": 999999, "pos": false, "label": false}
+{"kata": "be matan", "frek": 999999, "pos": false, "label": false}
+{"kata": "be'u", "frek": 999999, "pos": false, "label": false}
+{"kata": "bee-morin", "frek": 999999, "pos": false, "label": false}
+{"kata": "bee-moris", "frek": 999999, "pos": false, "label": false}
+{"kata": "been", "frek": 999999, "pos": false, "label": false}
+{"kata": "beibeik", "frek": 999999, "pos": false, "label": false}
+{"kata": "beik", "frek": 999999, "pos": false, "label": false}
+{"kata": "bein", "frek": 999999, "pos": false, "label": false}
+{"kata": "belak", "frek": 999999, "pos": false, "label": false}
+{"kata": "belar", "frek": 999999, "pos": false, "label": false}
+{"kata": "bele", "frek": 999999, "pos": false, "label": false}
+{"kata": "belo", "frek": 999999, "pos": false, "label": true}
+{"kata": "belu", "frek": 999999, "pos": false, "label": false}
+{"kata": "bero", "frek": 999999, "pos": false, "label": false}
+{"kata": "besi", "frek": 999999, "pos": false, "label": false}
+{"kata": "besi asu", "frek": 999999, "pos": false, "label": false}
+{"kata": "besi-ahi", "frek": 999999, "pos": false, "label": false}
+{"kata": "besi-asu", "frek": 999999, "pos": false, "label": false}
+{"kata": "betek", "frek": 999999, "pos": true, "label": false}
+{"kata": "bi'it", "frek": 999999, "pos": false, "label": false}
+{"kata": "bibi", "frek": 999999, "pos": false, "label": false}
+{"kata": "bibi malae", "frek": 999999, "pos": false, "label": false}
+{"kata": "bibi rusa", "frek": 999999, "pos": false, "label": false}
+{"kata": "bibi-malae", "frek": 999999, "pos": false, "label": false}
+{"kata": "bidan", "frek": 999999, "pos": false, "label": false}
+{"kata": "bidu", "frek": 999999, "pos": false, "label": false}
+{"kata": "biin", "frek": 999999, "pos": false, "label": false}
+{"kata": "biit", "frek": 999999, "pos": false, "label": false}
+{"kata": "bikan", "frek": 999999, "pos": false, "label": false}
+{"kata": "binatan", "frek": 999999, "pos": false, "label": false}
+{"kata": "birak", "frek": 999999, "pos": false, "label": false}
+{"kata": "biti", "frek": 999999, "pos": false, "label": false}
+{"kata": "bobar", "frek": 999999, "pos": false, "label": false}
+{"kata": "boek", "frek": 999999, "pos": false, "label": false}
+{"kata": "bok", "frek": 999999, "pos": false, "label": false}
+{"kata": "bokar", "frek": 999999, "pos": false, "label": false}
+{"kata": "bolu", "frek": 999999, "pos": false, "label": false}
+{"kata": "boot sira", "frek": 999999, "pos": true, "label": false}
+{"kata": "boran", "frek": 999999, "pos": false, "label": false}
+{"kata": "borboleta", "frek": 999999, "pos": false, "label": false}
+{"kata": "borgol", "frek": 999999, "pos": false, "label": false}
+{"kata": "bosok", "frek": 999999, "pos": false, "label": false}
+{"kata": "botil", "frek": 999999, "pos": false, "label": false}
+{"kata": "brinkedu", "frek": 999999, "pos": false, "label": false}
+{"kata": "bua", "frek": 999999, "pos": false, "label": false}
+{"kata": "buan", "frek": 999999, "pos": false, "label": false}
+{"kata": "buat", "frek": 999999, "pos": false, "label": false}
+{"kata": "buat ruma", "frek": 999999, "pos": false, "label": false}
+{"kata": "bubu", "frek": 999999, "pos": false, "label": false}
+{"kata": "buis", "frek": 999999, "pos": false, "label": false}
+{"kata": "buka", "frek": 999999, "pos": true, "label": false}
+{"kata": "buti", "frek": 999999, "pos": false, "label": false}
+{"kata": "buu", "frek": 999999, "pos": false, "label": false}
+{"kata": "da'an", "frek": 999999, "pos": false, "label": false}
+{"kata": "dadeer", "frek": 999999, "pos": false, "label": false}
+{"kata": "dader", "frek": 999999, "pos": false, "label": false}
+{"kata": "dadi", "frek": 999999, "pos": true, "label": false}
+{"kata": "dadinis", "frek": 999999, "pos": false, "label": false}
+{"kata": "dadolin", "frek": 999999, "pos": false, "label": false}
+{"kata": "dadur", "frek": 999999, "pos": false, "label": false}
+{"kata": "dahuluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "dahur", "frek": 999999, "pos": false, "label": false}
+{"kata": "dalan ida", "frek": 999999, "pos": false, "label": false}
+{"kata": "dalen", "frek": 999999, "pos": false, "label": false}
+{"kata": "dambua", "frek": 999999, "pos": false, "label": false}
+{"kata": "dame", "frek": 999999, "pos": false, "label": false}
+{"kata": "dapur", "frek": 999999, "pos": false, "label": false}
+{"kata": "dasa", "frek": 999999, "pos": false, "label": false}
+{"kata": "dato", "frek": 999999, "pos": false, "label": false}
+{"kata": "daudaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "dauk", "frek": 999999, "pos": false, "label": false}
+{"kata": "daun", "frek": 999999, "pos": false, "label": false}
+{"kata": "de'it", "frek": 999999, "pos": false, "label": false}
+{"kata": "deklarasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "delek", "frek": 999999, "pos": false, "label": false}
+{"kata": "demam berdarah", "frek": 999999, "pos": false, "label": false}
+{"kata": "denyut jantung", "frek": 999999, "pos": false, "label": false}
+{"kata": "denyut nadi", "frek": 999999, "pos": false, "label": false}
+{"kata": "depois", "frek": 999999, "pos": true, "label": false}
+{"kata": "depresi", "frek": 999999, "pos": false, "label": false}
+{"kata": "derok", "frek": 999999, "pos": false, "label": false}
+{"kata": "derok masin", "frek": 999999, "pos": false, "label": false}
+{"kata": "desportu", "frek": 999999, "pos": false, "label": false}
+{"kata": "dezembru", "frek": 999999, "pos": false, "label": false}
+{"kata": "dezisaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "di'ak", "frek": 999999, "pos": true, "label": false}
+{"kata": "diak", "frek": 999999, "pos": true, "label": false}
+{"kata": "didin", "frek": 999999, "pos": false, "label": false}
+{"kata": "dikin", "frek": 999999, "pos": false, "label": false}
+{"kata": "dima", "frek": 999999, "pos": false, "label": false}
+{"kata": "dinela", "frek": 999999, "pos": false, "label": false}
+{"kata": "disionáriu", "frek": 999999, "pos": false, "label": false}
+{"kata": "diuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "doben", "frek": 999999, "pos": true, "label": false}
+{"kata": "dois", "frek": 999999, "pos": false, "label": false}
+{"kata": "domin", "frek": 999999, "pos": false, "label": false}
+{"kata": "domingu", "frek": 999999, "pos": false, "label": false}
+{"kata": "dook", "frek": 999999, "pos": true, "label": false}
+{"kata": "dosis", "frek": 999999, "pos": false, "label": false}
+{"kata": "dukur", "frek": 999999, "pos": false, "label": false}
+{"kata": "dulun", "frek": 999999, "pos": true, "label": false}
+{"kata": "dun", "frek": 999999, "pos": true, "label": false}
+{"kata": "durubasa", "frek": 999999, "pos": false, "label": false}
+{"kata": "duuni", "frek": 999999, "pos": false, "label": false}
+{"kata": "duut", "frek": 999999, "pos": false, "label": false}
+{"kata": "edukasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "eleisaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "eletrifikasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "elétriku", "frek": 999999, "pos": false, "label": false}
+{"kata": "ema dadur", "frek": 999999, "pos": false, "label": false}
+{"kata": "ema fuik", "frek": 999999, "pos": false, "label": false}
+{"kata": "emi", "frek": 999999, "pos": true, "label": false}
+{"kata": "enamel", "frek": 999999, "pos": false, "label": false}
+{"kata": "eravila", "frek": 999999, "pos": false, "label": false}
+{"kata": "estasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "Estónia", "frek": 999999, "pos": false, "label": true}
+{"kata": "estrika", "frek": 999999, "pos": false, "label": false}
+{"kata": "ezemplar", "frek": 999999, "pos": false, "label": false}
+{"kata": "fa'an", "frek": 999999, "pos": false, "label": false}
+{"kata": "fafulu", "frek": 999999, "pos": false, "label": false}
+{"kata": "fahe", "frek": 999999, "pos": false, "label": false}
+{"kata": "fahi", "frek": 999999, "pos": false, "label": false}
+{"kata": "faho", "frek": 999999, "pos": false, "label": false}
+{"kata": "fai", "frek": 999999, "pos": false, "label": false}
+{"kata": "fali", "frek": 999999, "pos": false, "label": false}
+{"kata": "faluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "falun", "frek": 999999, "pos": false, "label": false}
+{"kata": "falur", "frek": 999999, "pos": false, "label": false}
+{"kata": "fani", "frek": 999999, "pos": false, "label": false}
+{"kata": "fanun", "frek": 999999, "pos": false, "label": false}
+{"kata": "fasi", "frek": 999999, "pos": false, "label": false}
+{"kata": "fasi mos", "frek": 999999, "pos": false, "label": false}
+{"kata": "fatik", "frek": 999999, "pos": false, "label": false}
+{"kata": "fatu kuak", "frek": 999999, "pos": false, "label": false}
+{"kata": "feen", "frek": 999999, "pos": false, "label": false}
+{"kata": "fehuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "fehuk mida", "frek": 999999, "pos": false, "label": false}
+{"kata": "fehuk ropa", "frek": 999999, "pos": false, "label": false}
+{"kata": "fehuk-midar", "frek": 999999, "pos": false, "label": false}
+{"kata": "fehuk-ropa", "frek": 999999, "pos": false, "label": false}
+{"kata": "fen", "frek": 999999, "pos": false, "label": false}
+{"kata": "fera", "frek": 999999, "pos": false, "label": false}
+{"kata": "ferik", "frek": 999999, "pos": true, "label": false}
+{"kata": "feto faluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "feto foun", "frek": 999999, "pos": false, "label": false}
+{"kata": "feto ran", "frek": 999999, "pos": false, "label": false}
+{"kata": "fetok", "frek": 999999, "pos": false, "label": false}
+{"kata": "feton", "frek": 999999, "pos": false, "label": false}
+{"kata": "fetu", "frek": 999999, "pos": true, "label": false}
+{"kata": "fevereiru", "frek": 999999, "pos": false, "label": false}
+{"kata": "fila fali", "frek": 999999, "pos": false, "label": false}
+{"kata": "filka", "frek": 999999, "pos": false, "label": false}
+{"kata": "fitis", "frek": 999999, "pos": false, "label": false}
+{"kata": "fodak", "frek": 999999, "pos": false, "label": false}
+{"kata": "foho rai", "frek": 999999, "pos": false, "label": false}
+{"kata": "fohon", "frek": 999999, "pos": false, "label": false}
+{"kata": "foin", "frek": 999999, "pos": false, "label": false}
+{"kata": "fokit", "frek": 999999, "pos": false, "label": false}
+{"kata": "folin", "frek": 999999, "pos": false, "label": false}
+{"kata": "forei", "frek": 999999, "pos": false, "label": false}
+{"kata": "forei keli", "frek": 999999, "pos": false, "label": false}
+{"kata": "forei rai", "frek": 999999, "pos": false, "label": false}
+{"kata": "forsa", "frek": 999999, "pos": false, "label": false}
+{"kata": "fos", "frek": 999999, "pos": false, "label": false}
+{"kata": "fota", "frek": 999999, "pos": true, "label": false}
+{"kata": "fuak", "frek": 999999, "pos": false, "label": false}
+{"kata": "fuhur", "frek": 999999, "pos": false, "label": false}
+{"kata": "fui", "frek": 999999, "pos": false, "label": false}
+{"kata": "fuik", "frek": 999999, "pos": false, "label": false}
+{"kata": "fukit", "frek": 999999, "pos": false, "label": false}
+{"kata": "fulin", "frek": 999999, "pos": true, "label": false}
+{"kata": "funan", "frek": 999999, "pos": false, "label": false}
+{"kata": "furak", "frek": 999999, "pos": false, "label": false}
+{"kata": "furin", "frek": 999999, "pos": false, "label": false}
+{"kata": "fusyr", "frek": 999999, "pos": false, "label": false}
+{"kata": "futi", "frek": 999999, "pos": false, "label": false}
+{"kata": "futu", "frek": 999999, "pos": false, "label": false}
+{"kata": "futun", "frek": 999999, "pos": true, "label": false}
+{"kata": "fuuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "garfu", "frek": 999999, "pos": false, "label": false}
+{"kata": "gazolina", "frek": 999999, "pos": false, "label": false}
+{"kata": "governadór", "frek": 999999, "pos": false, "label": false}
+{"kata": "governu", "frek": 999999, "pos": false, "label": false}
+{"kata": "gratuitu", "frek": 999999, "pos": false, "label": false}
+{"kata": "guru", "frek": 999999, "pos": false, "label": false}
+{"kata": "ha'ak", "frek": 999999, "pos": false, "label": false}
+{"kata": "ha'e", "frek": 999999, "pos": false, "label": false}
+{"kata": "ha'u nain", "frek": 999999, "pos": false, "label": false}
+{"kata": "haas", "frek": 999999, "pos": false, "label": false}
+{"kata": "hadak", "frek": 999999, "pos": false, "label": false}
+{"kata": "hadi'ak", "frek": 999999, "pos": false, "label": false}
+{"kata": "hadomi", "frek": 999999, "pos": false, "label": false}
+{"kata": "hae", "frek": 999999, "pos": false, "label": false}
+{"kata": "haer", "frek": 999999, "pos": false, "label": false}
+{"kata": "hafetu", "frek": 999999, "pos": false, "label": false}
+{"kata": "hafila", "frek": 999999, "pos": false, "label": false}
+{"kata": "hafoin", "frek": 999999, "pos": false, "label": false}
+{"kata": "hafuik", "frek": 999999, "pos": false, "label": false}
+{"kata": "hafulak", "frek": 999999, "pos": false, "label": false}
+{"kata": "hahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "hahanek", "frek": 999999, "pos": false, "label": false}
+{"kata": "hahouris", "frek": 999999, "pos": false, "label": false}
+{"kata": "hahu", "frek": 999999, "pos": true, "label": false}
+{"kata": "hakarak", "frek": 999999, "pos": false, "label": false}
+{"kata": "hakat", "frek": 999999, "pos": true, "label": false}
+{"kata": "hakat ain", "frek": 999999, "pos": false, "label": false}
+{"kata": "hakdirun", "frek": 999999, "pos": false, "label": false}
+{"kata": "hakerek", "frek": 999999, "pos": true, "label": false}
+{"kata": "hakilar", "frek": 999999, "pos": false, "label": false}
+{"kata": "haklalak", "frek": 999999, "pos": false, "label": false}
+{"kata": "hakmahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "hakmatek", "frek": 999999, "pos": false, "label": false}
+{"kata": "hakoi", "frek": 999999, "pos": false, "label": false}
+{"kata": "haksesuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "haksi'ak", "frek": 999999, "pos": false, "label": false}
+{"kata": "haksoit", "frek": 999999, "pos": false, "label": false}
+{"kata": "haksolok", "frek": 999999, "pos": true, "label": false}
+{"kata": "haksumik", "frek": 999999, "pos": false, "label": false}
+{"kata": "hakurut", "frek": 999999, "pos": false, "label": false}
+{"kata": "hala", "frek": 999999, "pos": true, "label": false}
+{"kata": "halai", "frek": 999999, "pos": false, "label": false}
+{"kata": "halak", "frek": 999999, "pos": true, "label": false}
+{"kata": "halfodak", "frek": 999999, "pos": false, "label": false}
+{"kata": "hali", "frek": 999999, "pos": false, "label": false}
+{"kata": "halibur", "frek": 999999, "pos": false, "label": false}
+{"kata": "halimar", "frek": 999999, "pos": false, "label": false}
+{"kata": "halo", "frek": 999999, "pos": false, "label": false}
+{"kata": "halo los", "frek": 999999, "pos": false, "label": false}
+{"kata": "haluha", "frek": 999999, "pos": true, "label": false}
+{"kata": "hamlaha", "frek": 999999, "pos": false, "label": false}
+{"kata": "hamos", "frek": 999999, "pos": false, "label": false}
+{"kata": "hamriik", "frek": 999999, "pos": false, "label": false}
+{"kata": "hamrook", "frek": 999999, "pos": false, "label": false}
+{"kata": "hamulak", "frek": 999999, "pos": false, "label": false}
+{"kata": "hamutu", "frek": 999999, "pos": false, "label": false}
+{"kata": "hamutuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "hana", "frek": 999999, "pos": false, "label": false}
+{"kata": "hanan", "frek": 999999, "pos": true, "label": false}
+{"kata": "hananu", "frek": 999999, "pos": false, "label": false}
+{"kata": "hanek", "frek": 999999, "pos": false, "label": false}
+{"kata": "hanesa", "frek": 999999, "pos": false, "label": false}
+{"kata": "hanesan", "frek": 999999, "pos": true, "label": false}
+{"kata": "hanourin", "frek": 999999, "pos": false, "label": false}
+{"kata": "hare", "frek": 999999, "pos": true, "label": false}
+{"kata": "hare fulin", "frek": 999999, "pos": false, "label": false}
+{"kata": "hare kain", "frek": 999999, "pos": false, "label": false}
+{"kata": "hare natar", "frek": 999999, "pos": false, "label": false}
+{"kata": "haree", "frek": 999999, "pos": false, "label": false}
+{"kata": "haris", "frek": 999999, "pos": false, "label": false}
+{"kata": "haruka", "frek": 999999, "pos": false, "label": false}
+{"kata": "hasai", "frek": 999999, "pos": false, "label": false}
+{"kata": "hasan", "frek": 999999, "pos": false, "label": false}
+{"kata": "hasoru", "frek": 999999, "pos": true, "label": false}
+{"kata": "hatais", "frek": 999999, "pos": false, "label": false}
+{"kata": "hatama", "frek": 999999, "pos": false, "label": false}
+{"kata": "hatan", "frek": 999999, "pos": false, "label": false}
+{"kata": "hatenu", "frek": 999999, "pos": false, "label": false}
+{"kata": "hateten", "frek": 999999, "pos": false, "label": false}
+{"kata": "hatudu", "frek": 999999, "pos": false, "label": false}
+{"kata": "hatur", "frek": 999999, "pos": true, "label": false}
+{"kata": "hein", "frek": 999999, "pos": false, "label": false}
+{"kata": "hela", "frek": 999999, "pos": false, "label": false}
+{"kata": "heli", "frek": 999999, "pos": false, "label": false}
+{"kata": "hena", "frek": 999999, "pos": false, "label": false}
+{"kata": "hetan", "frek": 999999, "pos": true, "label": false}
+{"kata": "hili", "frek": 999999, "pos": true, "label": false}
+{"kata": "hira", "frek": 999999, "pos": false, "label": false}
+{"kata": "hirus", "frek": 999999, "pos": false, "label": false}
+{"kata": "hirus matan", "frek": 999999, "pos": false, "label": false}
+{"kata": "hitin", "frek": 999999, "pos": false, "label": false}
+{"kata": "ho?", "frek": 999999, "pos": true, "label": false}
+{"kata": "hopu", "frek": 999999, "pos": false, "label": false}
+{"kata": "horik", "frek": 999999, "pos": false, "label": false}
+{"kata": "horisehik", "frek": 999999, "pos": false, "label": false}
+{"kata": "horok", "frek": 999999, "pos": false, "label": false}
+{"kata": "horon", "frek": 999999, "pos": false, "label": false}
+{"kata": "horon katak", "frek": 999999, "pos": false, "label": false}
+{"kata": "horun", "frek": 999999, "pos": false, "label": false}
+{"kata": "hosu", "frek": 999999, "pos": false, "label": false}
+{"kata": "houri", "frek": 999999, "pos": false, "label": false}
+{"kata": "housi", "frek": 999999, "pos": false, "label": false}
+{"kata": "hu'in", "frek": 999999, "pos": false, "label": false}
+{"kata": "hudi", "frek": 999999, "pos": false, "label": false}
+{"kata": "hun", "frek": 999999, "pos": false, "label": false}
+{"kata": "husar", "frek": 999999, "pos": false, "label": false}
+{"kata": "husi", "frek": 999999, "pos": true, "label": false}
+{"kata": "husik", "frek": 999999, "pos": false, "label": false}
+{"kata": "husu", "frek": 999999, "pos": false, "label": false}
+{"kata": "husu lia", "frek": 999999, "pos": false, "label": false}
+{"kata": "huun", "frek": 999999, "pos": false, "label": false}
+{"kata": "i", "frek": 999999, "pos": false, "label": false}
+{"kata": "ibun kulit", "frek": 999999, "pos": false, "label": false}
+{"kata": "ibun rahun", "frek": 999999, "pos": false, "label": false}
+{"kata": "ida de'it", "frek": 999999, "pos": false, "label": false}
+{"kata": "ida ida", "frek": 999999, "pos": false, "label": false}
+{"kata": "ida ne'e duni", "frek": 999999, "pos": false, "label": false}
+{"kata": "ida ne'e mazi", "frek": 999999, "pos": false, "label": false}
+{"kata": "ida seluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "ide ne'e", "frek": 999999, "pos": false, "label": false}
+{"kata": "ide ne'e ba", "frek": 999999, "pos": false, "label": false}
+{"kata": "ide ne'e be", "frek": 999999, "pos": false, "label": false}
+{"kata": "igreja", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha dook", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha karuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha kidun", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha klaran", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha kraik", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha kuana", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha laran", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha leet", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha leten", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha liman los", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha mos ne'e ba", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha nia oin", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha nia sourin", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha okos", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha oras ne'e", "frek": 999999, "pos": false, "label": false}
+{"kata": "iha tutin", "frek": 999999, "pos": false, "label": false}
+{"kata": "ihe ne'e ba", "frek": 999999, "pos": false, "label": false}
+{"kata": "iis", "frek": 999999, "pos": false, "label": false}
+{"kata": "ika", "frek": 999999, "pos": true, "label": false}
+{"kata": "ikus", "frek": 999999, "pos": false, "label": false}
+{"kata": "illa", "frek": 999999, "pos": false, "label": true}
+{"kata": "imi nian", "frek": 999999, "pos": false, "label": false}
+{"kata": "in", "frek": 999999, "pos": true, "label": false}
+{"kata": "ina", "frek": 999999, "pos": true, "label": false}
+{"kata": "ina ferik", "frek": 999999, "pos": false, "label": false}
+{"kata": "inan boot", "frek": 999999, "pos": false, "label": false}
+{"kata": "inan ki'ik", "frek": 999999, "pos": false, "label": false}
+{"kata": "Indonézia", "frek": 999999, "pos": false, "label": true}
+{"kata": "inglés", "frek": 999999, "pos": false, "label": false}
+{"kata": "inur", "frek": 999999, "pos": false, "label": false}
+{"kata": "inus been", "frek": 999999, "pos": false, "label": false}
+{"kata": "isin malarin", "frek": 999999, "pos": false, "label": false}
+{"kata": "isin manas", "frek": 999999, "pos": false, "label": false}
+{"kata": "ita nia", "frek": 999999, "pos": false, "label": false}
+{"kata": "ita nian", "frek": 999999, "pos": false, "label": false}
+{"kata": "iu", "frek": 999999, "pos": false, "label": false}
+{"kata": "jambua", "frek": 999999, "pos": false, "label": false}
+{"kata": "janeiru", "frek": 999999, "pos": false, "label": false}
+{"kata": "janela", "frek": 999999, "pos": false, "label": false}
+{"kata": "jantar", "frek": 999999, "pos": false, "label": false}
+{"kata": "jerasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "jérigen", "frek": 999999, "pos": false, "label": false}
+{"kata": "jerikán", "frek": 999999, "pos": false, "label": false}
+{"kata": "joga surat", "frek": 999999, "pos": false, "label": false}
+{"kata": "jullu", "frek": 999999, "pos": false, "label": false}
+{"kata": "juñu", "frek": 999999, "pos": false, "label": false}
+{"kata": "juta", "frek": 999999, "pos": false, "label": false}
+{"kata": "ka'an", "frek": 999999, "pos": false, "label": false}
+{"kata": "ka'i lisin", "frek": 999999, "pos": false, "label": false}
+{"kata": "ka'it", "frek": 999999, "pos": false, "label": false}
+{"kata": "ka'ut", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabaas", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabas", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabas fatuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabas lahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabeen", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabeer", "frek": 999999, "pos": false, "label": false}
+{"kata": "kaben", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabuar", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabun dulas", "frek": 999999, "pos": false, "label": false}
+{"kata": "kabun moras", "frek": 999999, "pos": false, "label": false}
+{"kata": "kadeli", "frek": 999999, "pos": false, "label": false}
+{"kata": "kadesan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kadi", "frek": 999999, "pos": false, "label": false}
+{"kata": "kado", "frek": 999999, "pos": false, "label": false}
+{"kata": "kaer", "frek": 999999, "pos": false, "label": false}
+{"kata": "kafe", "frek": 999999, "pos": false, "label": false}
+{"kata": "kail", "frek": 999999, "pos": false, "label": false}
+{"kata": "kair", "frek": 999999, "pos": false, "label": false}
+{"kata": "kakatua", "frek": 999999, "pos": false, "label": false}
+{"kata": "kakelun", "frek": 999999, "pos": false, "label": false}
+{"kata": "kakeu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kaku", "frek": 999999, "pos": false, "label": false}
+{"kata": "kakuluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "kakutak", "frek": 999999, "pos": false, "label": false}
+{"kata": "kal", "frek": 999999, "pos": false, "label": false}
+{"kata": "kalen", "frek": 999999, "pos": false, "label": false}
+{"kata": "kalendáriu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kalilin", "frek": 999999, "pos": false, "label": false}
+{"kata": "kamiza", "frek": 999999, "pos": false, "label": false}
+{"kata": "kampu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kanek", "frek": 999999, "pos": false, "label": false}
+{"kata": "kangurú", "frek": 999999, "pos": false, "label": false}
+{"kata": "kankru", "frek": 999999, "pos": false, "label": false}
+{"kata": "kanotak", "frek": 999999, "pos": false, "label": false}
+{"kata": "kanuru", "frek": 999999, "pos": false, "label": false}
+{"kata": "kaoa", "frek": 999999, "pos": false, "label": false}
+{"kata": "kapas", "frek": 999999, "pos": false, "label": false}
+{"kata": "karak", "frek": 999999, "pos": false, "label": false}
+{"kata": "karau", "frek": 999999, "pos": false, "label": false}
+{"kata": "karau kulit", "frek": 999999, "pos": false, "label": false}
+{"kata": "karau uaka", "frek": 999999, "pos": false, "label": false}
+{"kata": "karau uaka aman", "frek": 999999, "pos": false, "label": false}
+{"kata": "karau uaka oan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kareta", "frek": 999999, "pos": false, "label": false}
+{"kata": "karik", "frek": 999999, "pos": false, "label": false}
+{"kata": "karo", "frek": 999999, "pos": false, "label": false}
+{"kata": "karreta", "frek": 999999, "pos": false, "label": false}
+{"kata": "karudu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kasa", "frek": 999999, "pos": false, "label": false}
+{"kata": "kasian", "frek": 999999, "pos": false, "label": false}
+{"kata": "katar", "frek": 999999, "pos": false, "label": false}
+{"kata": "kateri", "frek": 999999, "pos": false, "label": false}
+{"kata": "kavalaria", "frek": 999999, "pos": false, "label": false}
+{"kata": "kbas", "frek": 999999, "pos": false, "label": false}
+{"kata": "kbelak", "frek": 999999, "pos": false, "label": false}
+{"kata": "kbuu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kdoran", "frek": 999999, "pos": false, "label": false}
+{"kata": "kebas", "frek": 999999, "pos": false, "label": false}
+{"kata": "kedan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kedas", "frek": 999999, "pos": false, "label": false}
+{"kata": "kedo", "frek": 999999, "pos": false, "label": false}
+{"kata": "keiju", "frek": 999999, "pos": false, "label": false}
+{"kata": "kela", "frek": 999999, "pos": false, "label": false}
+{"kata": "kelen", "frek": 999999, "pos": false, "label": false}
+{"kata": "kelen solan", "frek": 999999, "pos": false, "label": false}
+{"kata": "keleur ona", "frek": 999999, "pos": false, "label": false}
+{"kata": "keta", "frek": 999999, "pos": false, "label": false}
+{"kata": "ketak", "frek": 999999, "pos": false, "label": false}
+{"kata": "kfoli", "frek": 999999, "pos": false, "label": false}
+{"kata": "kfui", "frek": 999999, "pos": false, "label": false}
+{"kata": "kiak", "frek": 999999, "pos": false, "label": false}
+{"kata": "kidan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kidun", "frek": 999999, "pos": false, "label": false}
+{"kata": "kidun mean", "frek": 999999, "pos": false, "label": false}
+{"kata": "kiki", "frek": 999999, "pos": false, "label": false}
+{"kata": "kilat", "frek": 999999, "pos": false, "label": false}
+{"kata": "kilat fuan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kinas", "frek": 999999, "pos": false, "label": false}
+{"kata": "kinu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kiti lili", "frek": 999999, "pos": false, "label": false}
+{"kata": "kiukae", "frek": 999999, "pos": false, "label": false}
+{"kata": "klamar", "frek": 999999, "pos": false, "label": false}
+{"kata": "klaran", "frek": 999999, "pos": false, "label": false}
+{"kata": "kles", "frek": 999999, "pos": false, "label": false}
+{"kata": "kleuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "kleur", "frek": 999999, "pos": false, "label": false}
+{"kata": "kloot", "frek": 999999, "pos": false, "label": false}
+{"kata": "klosan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kluni", "frek": 999999, "pos": false, "label": false}
+{"kata": "kmaan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kmaha", "frek": 999999, "pos": false, "label": false}
+{"kata": "kmanek", "frek": 999999, "pos": false, "label": false}
+{"kata": "kmaus", "frek": 999999, "pos": false, "label": false}
+{"kata": "kmii", "frek": 999999, "pos": false, "label": false}
+{"kata": "knaar", "frek": 999999, "pos": false, "label": false}
+{"kata": "kniku", "frek": 999999, "pos": false, "label": false}
+{"kata": "knua", "frek": 999999, "pos": false, "label": false}
+{"kata": "knuuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "ko'a", "frek": 999999, "pos": false, "label": false}
+{"kata": "ko'a lia", "frek": 999999, "pos": false, "label": false}
+{"kata": "ko'alia", "frek": 999999, "pos": false, "label": false}
+{"kata": "kobarka", "frek": 999999, "pos": false, "label": false}
+{"kata": "kohe", "frek": 999999, "pos": false, "label": false}
+{"kata": "koi", "frek": 999999, "pos": false, "label": false}
+{"kata": "koko", "frek": 999999, "pos": false, "label": false}
+{"kata": "kokok", "frek": 999999, "pos": false, "label": false}
+{"kata": "kokorok", "frek": 999999, "pos": false, "label": false}
+{"kata": "kolar", "frek": 999999, "pos": false, "label": false}
+{"kata": "kole", "frek": 999999, "pos": false, "label": false}
+{"kata": "kolen", "frek": 999999, "pos": false, "label": false}
+{"kata": "komunidade", "frek": 999999, "pos": false, "label": false}
+{"kata": "komunikasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "komunitariu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kona", "frek": 999999, "pos": false, "label": false}
+{"kata": "konsellu", "frek": 999999, "pos": false, "label": false}
+{"kata": "konstrusaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "korrupsaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "kortina", "frek": 999999, "pos": false, "label": false}
+{"kata": "kosar", "frek": 999999, "pos": false, "label": false}
+{"kata": "kotu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kotu kotuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "kou'us", "frek": 999999, "pos": false, "label": false}
+{"kata": "kraik", "frek": 999999, "pos": true, "label": false}
+{"kata": "kreda", "frek": 999999, "pos": false, "label": false}
+{"kata": "kriasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "kroat", "frek": 999999, "pos": false, "label": false}
+{"kata": "ku'u", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuak", "frek": 999999, "pos": false, "label": false}
+{"kata": "kualidade", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuana", "frek": 999999, "pos": false, "label": false}
+{"kata": "Kuba", "frek": 999999, "pos": false, "label": true}
+{"kata": "kuda", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuda hetin", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuda lubun", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuda luhan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuda tailn", "frek": 999999, "pos": false, "label": false}
+{"kata": "kudsa", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuik", "frek": 999999, "pos": false, "label": false}
+{"kata": "kulan", "frek": 999999, "pos": false, "label": false}
+{"kata": "kulat", "frek": 999999, "pos": false, "label": false}
+{"kata": "kulu", "frek": 999999, "pos": false, "label": false}
+{"kata": "kulu naka", "frek": 999999, "pos": false, "label": false}
+{"kata": "kumbili", "frek": 999999, "pos": false, "label": false}
+{"kata": "kunir", "frek": 999999, "pos": false, "label": false}
+{"kata": "kunus", "frek": 999999, "pos": false, "label": false}
+{"kata": "kurita", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuru", "frek": 999999, "pos": false, "label": false}
+{"kata": "kusa", "frek": 999999, "pos": false, "label": false}
+{"kata": "kutun", "frek": 999999, "pos": false, "label": false}
+{"kata": "kuus", "frek": 999999, "pos": false, "label": false}
+{"kata": "la bele", "frek": 999999, "pos": false, "label": false}
+{"kata": "la buat ida", "frek": 999999, "pos": false, "label": false}
+{"kata": "la dun", "frek": 999999, "pos": false, "label": false}
+{"kata": "la dun barak", "frek": 999999, "pos": false, "label": false}
+{"kata": "la ida", "frek": 999999, "pos": false, "label": false}
+{"kata": "la iha", "frek": 999999, "pos": false, "label": false}
+{"kata": "la los", "frek": 999999, "pos": false, "label": false}
+{"kata": "la to'o", "frek": 999999, "pos": false, "label": false}
+{"kata": "la tos", "frek": 999999, "pos": false, "label": false}
+{"kata": "la'o de'it", "frek": 999999, "pos": false, "label": false}
+{"kata": "la-os", "frek": 999999, "pos": false, "label": false}
+{"kata": "laan", "frek": 999999, "pos": false, "label": false}
+{"kata": "labadain", "frek": 999999, "pos": false, "label": false}
+{"kata": "labarik feto", "frek": 999999, "pos": false, "label": false}
+{"kata": "labarik mane", "frek": 999999, "pos": false, "label": false}
+{"kata": "laek", "frek": 999999, "pos": false, "label": false}
+{"kata": "laen", "frek": 999999, "pos": false, "label": false}
+{"kata": "lafatik", "frek": 999999, "pos": false, "label": false}
+{"kata": "laha", "frek": 999999, "pos": false, "label": false}
+{"kata": "lahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "lahat", "frek": 999999, "pos": false, "label": false}
+{"kata": "laho", "frek": 999999, "pos": false, "label": false}
+{"kata": "lai", "frek": 999999, "pos": false, "label": false}
+{"kata": "lailais", "frek": 999999, "pos": false, "label": false}
+{"kata": "lakan", "frek": 999999, "pos": false, "label": false}
+{"kata": "lakeru", "frek": 999999, "pos": false, "label": false}
+{"kata": "laketeu", "frek": 999999, "pos": false, "label": false}
+{"kata": "lakleur", "frek": 999999, "pos": false, "label": false}
+{"kata": "lakoi", "frek": 999999, "pos": false, "label": false}
+{"kata": "lakon", "frek": 999999, "pos": false, "label": false}
+{"kata": "laku", "frek": 999999, "pos": false, "label": false}
+{"kata": "lalais", "frek": 999999, "pos": false, "label": false}
+{"kata": "lalar", "frek": 999999, "pos": false, "label": false}
+{"kata": "lalatik", "frek": 999999, "pos": false, "label": false}
+{"kata": "lalenok", "frek": 999999, "pos": false, "label": false}
+{"kata": "lalkika", "frek": 999999, "pos": false, "label": false}
+{"kata": "laloron", "frek": 999999, "pos": false, "label": false}
+{"kata": "lamas", "frek": 999999, "pos": false, "label": false}
+{"kata": "lan", "frek": 999999, "pos": false, "label": false}
+{"kata": "lantent", "frek": 999999, "pos": false, "label": false}
+{"kata": "lanu", "frek": 999999, "pos": false, "label": false}
+{"kata": "lapis", "frek": 999999, "pos": false, "label": false}
+{"kata": "laran aat", "frek": 999999, "pos": false, "label": false}
+{"kata": "laran makerek", "frek": 999999, "pos": false, "label": false}
+{"kata": "laran moras", "frek": 999999, "pos": false, "label": false}
+{"kata": "lasan", "frek": 999999, "pos": false, "label": false}
+{"kata": "lasan fuan", "frek": 999999, "pos": false, "label": false}
+{"kata": "lata", "frek": 999999, "pos": false, "label": false}
+{"kata": "latu", "frek": 999999, "pos": false, "label": false}
+{"kata": "lauarik", "frek": 999999, "pos": false, "label": false}
+{"kata": "le'u", "frek": 999999, "pos": false, "label": false}
+{"kata": "lebo", "frek": 999999, "pos": false, "label": false}
+{"kata": "lee", "frek": 999999, "pos": true, "label": false}
+{"kata": "leet", "frek": 999999, "pos": false, "label": false}
+{"kata": "lekirauk", "frek": 999999, "pos": false, "label": false}
+{"kata": "lele", "frek": 999999, "pos": false, "label": false}
+{"kata": "lemu", "frek": 999999, "pos": false, "label": false}
+{"kata": "lena", "frek": 999999, "pos": false, "label": false}
+{"kata": "lenuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "lere", "frek": 999999, "pos": false, "label": false}
+{"kata": "les", "frek": 999999, "pos": false, "label": false}
+{"kata": "lesu", "frek": 999999, "pos": false, "label": false}
+{"kata": "let", "frek": 999999, "pos": false, "label": false}
+{"kata": "leten", "frek": 999999, "pos": true, "label": false}
+{"kata": "lia", "frek": 999999, "pos": false, "label": false}
+{"kata": "lia suik", "frek": 999999, "pos": false, "label": false}
+{"kata": "lian", "frek": 999999, "pos": false, "label": false}
+{"kata": "libru", "frek": 999999, "pos": false, "label": false}
+{"kata": "lilin", "frek": 999999, "pos": false, "label": false}
+{"kata": "liman fuan", "frek": 999999, "pos": false, "label": false}
+{"kata": "liman kabon", "frek": 999999, "pos": false, "label": false}
+{"kata": "liman kukuun", "frek": 999999, "pos": false, "label": false}
+{"kata": "liman tanen", "frek": 999999, "pos": false, "label": false}
+{"kata": "lipa", "frek": 999999, "pos": false, "label": false}
+{"kata": "lis asu", "frek": 999999, "pos": false, "label": false}
+{"kata": "lis bot", "frek": 999999, "pos": false, "label": false}
+{"kata": "lisan", "frek": 999999, "pos": false, "label": false}
+{"kata": "liu", "frek": 999999, "pos": false, "label": false}
+{"kata": "liu tan", "frek": 999999, "pos": false, "label": false}
+{"kata": "liu tiha", "frek": 999999, "pos": false, "label": false}
+{"kata": "liuliu", "frek": 999999, "pos": false, "label": false}
+{"kata": "liur", "frek": 999999, "pos": false, "label": false}
+{"kata": "liur fatiun", "frek": 999999, "pos": false, "label": false}
+{"kata": "liurai", "frek": 999999, "pos": false, "label": false}
+{"kata": "livro", "frek": 999999, "pos": true, "label": false}
+{"kata": "livru", "frek": 999999, "pos": false, "label": false}
+{"kata": "loja", "frek": 999999, "pos": false, "label": false}
+{"kata": "lojistika", "frek": 999999, "pos": false, "label": false}
+{"kata": "loke", "frek": 999999, "pos": false, "label": false}
+{"kata": "loket", "frek": 999999, "pos": false, "label": false}
+{"kata": "lokraik", "frek": 999999, "pos": false, "label": false}
+{"kata": "lolon", "frek": 999999, "pos": false, "label": false}
+{"kata": "loos", "frek": 999999, "pos": false, "label": false}
+{"kata": "loraik", "frek": 999999, "pos": false, "label": false}
+{"kata": "loro", "frek": 999999, "pos": true, "label": false}
+{"kata": "loro lor", "frek": 999999, "pos": false, "label": false}
+{"kata": "loro manas", "frek": 999999, "pos": false, "label": false}
+{"kata": "loro natuntun", "frek": 999999, "pos": false, "label": false}
+{"kata": "loro ruai", "frek": 999999, "pos": false, "label": false}
+{"kata": "loro sa'e", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron naroman", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-domingu", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-kinta", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-kuarta", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-loron", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-sábadu", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-segunda", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-sesta", "frek": 999999, "pos": false, "label": false}
+{"kata": "loron-tersa", "frek": 999999, "pos": false, "label": false}
+{"kata": "lorosa'e", "frek": 999999, "pos": false, "label": false}
+{"kata": "loru", "frek": 999999, "pos": false, "label": false}
+{"kata": "loru tahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "los", "frek": 999999, "pos": true, "label": false}
+{"kata": "lotuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "louri", "frek": 999999, "pos": false, "label": false}
+{"kata": "lroron monu", "frek": 999999, "pos": false, "label": false}
+{"kata": "luak", "frek": 999999, "pos": false, "label": false}
+{"kata": "luhan", "frek": 999999, "pos": false, "label": false}
+{"kata": "lulik", "frek": 999999, "pos": false, "label": false}
+{"kata": "lurón", "frek": 999999, "pos": false, "label": false}
+{"kata": "lutu", "frek": 999999, "pos": false, "label": false}
+{"kata": "luun", "frek": 999999, "pos": false, "label": false}
+{"kata": "luun turu", "frek": 999999, "pos": false, "label": false}
+{"kata": "maas", "frek": 999999, "pos": false, "label": false}
+{"kata": "mahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "mai be", "frek": 999999, "pos": false, "label": false}
+{"kata": "mai fali", "frek": 999999, "pos": false, "label": false}
+{"kata": "maiu", "frek": 999999, "pos": false, "label": false}
+{"kata": "mak", "frek": 999999, "pos": false, "label": false}
+{"kata": "maka'as", "frek": 999999, "pos": false, "label": false}
+{"kata": "makerek", "frek": 999999, "pos": false, "label": false}
+{"kata": "makikit", "frek": 999999, "pos": false, "label": false}
+{"kata": "maksorin", "frek": 999999, "pos": false, "label": false}
+{"kata": "maksourin", "frek": 999999, "pos": false, "label": false}
+{"kata": "malae", "frek": 999999, "pos": false, "label": false}
+{"kata": "malahuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "malairin", "frek": 999999, "pos": false, "label": false}
+{"kata": "Malázia", "frek": 999999, "pos": false, "label": true}
+{"kata": "malu", "frek": 999999, "pos": false, "label": false}
+{"kata": "maluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "malus tahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "mama", "frek": 999999, "pos": false, "label": false}
+{"kata": "mamar", "frek": 999999, "pos": false, "label": false}
+{"kata": "mamera", "frek": 999999, "pos": false, "label": false}
+{"kata": "mamiik", "frek": 999999, "pos": false, "label": false}
+{"kata": "manan", "frek": 999999, "pos": false, "label": false}
+{"kata": "manduko", "frek": 999999, "pos": false, "label": false}
+{"kata": "mandul", "frek": 999999, "pos": false, "label": false}
+{"kata": "manen", "frek": 999999, "pos": false, "label": false}
+{"kata": "manset", "frek": 999999, "pos": false, "label": false}
+{"kata": "manteiga", "frek": 999999, "pos": false, "label": false}
+{"kata": "mantolun", "frek": 999999, "pos": false, "label": false}
+{"kata": "manu", "frek": 999999, "pos": true, "label": false}
+{"kata": "manu futu", "frek": 999999, "pos": false, "label": false}
+{"kata": "manu rade", "frek": 999999, "pos": false, "label": false}
+{"kata": "manu rade boot", "frek": 999999, "pos": false, "label": false}
+{"kata": "maromak", "frek": 999999, "pos": false, "label": false}
+{"kata": "marsu", "frek": 999999, "pos": false, "label": false}
+{"kata": "mas", "frek": 999999, "pos": true, "label": false}
+{"kata": "masán", "frek": 999999, "pos": false, "label": false}
+{"kata": "masar", "frek": 999999, "pos": false, "label": false}
+{"kata": "masin maidar", "frek": 999999, "pos": false, "label": false}
+{"kata": "masin-midar", "frek": 999999, "pos": false, "label": false}
+{"kata": "matak", "frek": 999999, "pos": true, "label": false}
+{"kata": "matan dook", "frek": 999999, "pos": false, "label": false}
+{"kata": "matan fukun", "frek": 999999, "pos": false, "label": false}
+{"kata": "matan kulit", "frek": 999999, "pos": false, "label": false}
+{"kata": "matan oan", "frek": 999999, "pos": false, "label": false}
+{"kata": "matan-loron", "frek": 999999, "pos": true, "label": false}
+{"kata": "mate klamar", "frek": 999999, "pos": false, "label": false}
+{"kata": "matek", "frek": 999999, "pos": false, "label": false}
+{"kata": "maten", "frek": 999999, "pos": true, "label": false}
+{"kata": "matenek", "frek": 999999, "pos": false, "label": false}
+{"kata": "mau", "frek": 999999, "pos": false, "label": false}
+{"kata": "mauk", "frek": 999999, "pos": false, "label": false}
+{"kata": "maun", "frek": 999999, "pos": false, "label": false}
+{"kata": "maus", "frek": 999999, "pos": false, "label": false}
+{"kata": "me'ar", "frek": 999999, "pos": false, "label": false}
+{"kata": "mean", "frek": 999999, "pos": true, "label": false}
+{"kata": "meda", "frek": 999999, "pos": false, "label": false}
+{"kata": "mehi", "frek": 999999, "pos": false, "label": false}
+{"kata": "meias", "frek": 999999, "pos": false, "label": false}
+{"kata": "mens", "frek": 999999, "pos": false, "label": false}
+{"kata": "mensajen", "frek": 999999, "pos": false, "label": false}
+{"kata": "merkadu", "frek": 999999, "pos": true, "label": false}
+{"kata": "mesa", "frek": 999999, "pos": false, "label": false}
+{"kata": "mesak", "frek": 999999, "pos": false, "label": false}
+{"kata": "meskita", "frek": 999999, "pos": false, "label": false}
+{"kata": "mestre", "frek": 999999, "pos": false, "label": false}
+{"kata": "meti", "frek": 999999, "pos": false, "label": false}
+{"kata": "metin", "frek": 999999, "pos": false, "label": false}
+{"kata": "meza", "frek": 999999, "pos": false, "label": false}
+{"kata": "midar", "frek": 999999, "pos": false, "label": false}
+{"kata": "mii", "frek": 999999, "pos": false, "label": false}
+{"kata": "mina", "frek": 999999, "pos": false, "label": false}
+{"kata": "ministériu", "frek": 999999, "pos": false, "label": false}
+{"kata": "ministru", "frek": 999999, "pos": false, "label": false}
+{"kata": "modo", "frek": 999999, "pos": false, "label": false}
+{"kata": "modo ben", "frek": 999999, "pos": false, "label": false}
+{"kata": "modok", "frek": 999999, "pos": false, "label": false}
+{"kata": "moe", "frek": 999999, "pos": false, "label": false}
+{"kata": "molik", "frek": 999999, "pos": false, "label": false}
+{"kata": "molok", "frek": 999999, "pos": false, "label": false}
+{"kata": "morangu", "frek": 999999, "pos": false, "label": false}
+{"kata": "moras", "frek": 999999, "pos": false, "label": false}
+{"kata": "morin", "frek": 999999, "pos": false, "label": false}
+{"kata": "mosu", "frek": 999999, "pos": false, "label": false}
+{"kata": "mota ain", "frek": 999999, "pos": false, "label": false}
+{"kata": "mota ibun", "frek": 999999, "pos": false, "label": false}
+{"kata": "mota suli", "frek": 999999, "pos": false, "label": false}
+{"kata": "moulik", "frek": 999999, "pos": false, "label": false}
+{"kata": "mourin", "frek": 999999, "pos": false, "label": false}
+{"kata": "mouris", "frek": 999999, "pos": false, "label": false}
+{"kata": "mout", "frek": 999999, "pos": false, "label": false}
+{"kata": "muda", "frek": 999999, "pos": false, "label": false}
+{"kata": "murak", "frek": 999999, "pos": false, "label": false}
+{"kata": "musan", "frek": 999999, "pos": false, "label": false}
+{"kata": "muu", "frek": 999999, "pos": false, "label": false}
+{"kata": "na'an", "frek": 999999, "pos": false, "label": false}
+{"kata": "na'in", "frek": 999999, "pos": false, "label": false}
+{"kata": "na'ok", "frek": 999999, "pos": false, "label": false}
+{"kata": "na'uk", "frek": 999999, "pos": false, "label": false}
+{"kata": "nabilan", "frek": 999999, "pos": true, "label": false}
+{"kata": "nada", "frek": 999999, "pos": true, "label": false}
+{"kata": "nafatin", "frek": 999999, "pos": false, "label": false}
+{"kata": "naga", "frek": 999999, "pos": false, "label": false}
+{"kata": "nahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "nahe", "frek": 999999, "pos": false, "label": false}
+{"kata": "nahun", "frek": 999999, "pos": false, "label": false}
+{"kata": "nakali", "frek": 999999, "pos": false, "label": false}
+{"kata": "nakded ar", "frek": 999999, "pos": false, "label": false}
+{"kata": "nakdoko", "frek": 999999, "pos": false, "label": false}
+{"kata": "nakfunan", "frek": 999999, "pos": false, "label": false}
+{"kata": "nakukun", "frek": 999999, "pos": false, "label": false}
+{"kata": "naliun", "frek": 999999, "pos": false, "label": false}
+{"kata": "nanu", "frek": 999999, "pos": false, "label": false}
+{"kata": "nanun", "frek": 999999, "pos": false, "label": false}
+{"kata": "naran buat", "frek": 999999, "pos": false, "label": false}
+{"kata": "naran ida", "frek": 999999, "pos": false, "label": false}
+{"kata": "naroma", "frek": 999999, "pos": false, "label": false}
+{"kata": "nasu", "frek": 999999, "pos": false, "label": false}
+{"kata": "nata", "frek": 999999, "pos": false, "label": false}
+{"kata": "natar", "frek": 999999, "pos": false, "label": false}
+{"kata": "nati", "frek": 999999, "pos": false, "label": false}
+{"kata": "nawan", "frek": 999999, "pos": false, "label": false}
+{"kata": "na’i", "frek": 999999, "pos": false, "label": false}
+{"kata": "ne'e", "frek": 999999, "pos": true, "label": false}
+{"kata": "ne'e ba", "frek": 999999, "pos": false, "label": false}
+{"kata": "ne'e be", "frek": 999999, "pos": false, "label": false}
+{"kata": "ne'e duni", "frek": 999999, "pos": false, "label": false}
+{"kata": "ne'e mai", "frek": 999999, "pos": false, "label": false}
+{"kata": "neen", "frek": 999999, "pos": true, "label": false}
+{"kata": "neenulu", "frek": 999999, "pos": false, "label": false}
+{"kata": "negosiu", "frek": 999999, "pos": false, "label": false}
+{"kata": "nehan-kraik", "frek": 999999, "pos": false, "label": false}
+{"kata": "nehek", "frek": 999999, "pos": false, "label": false}
+{"kata": "neineik", "frek": 999999, "pos": false, "label": false}
+{"kata": "neon", "frek": 999999, "pos": false, "label": false}
+{"kata": "nesun", "frek": 999999, "pos": false, "label": false}
+{"kata": "niki", "frek": 999999, "pos": false, "label": false}
+{"kata": "nitrogen", "frek": 999999, "pos": false, "label": false}
+{"kata": "nona", "frek": 999999, "pos": false, "label": false}
+{"kata": "nonook", "frek": 999999, "pos": false, "label": false}
+{"kata": "novembru", "frek": 999999, "pos": false, "label": false}
+{"kata": "nu", "frek": 999999, "pos": false, "label": false}
+{"kata": "nu'u ne'e", "frek": 999999, "pos": false, "label": false}
+{"kata": "nu'u ne'e duni", "frek": 999999, "pos": false, "label": false}
+{"kata": "nu'u sa", "frek": 999999, "pos": false, "label": false}
+{"kata": "nudar", "frek": 999999, "pos": false, "label": false}
+{"kata": "nurak", "frek": 999999, "pos": false, "label": false}
+{"kata": "nutrisionista", "frek": 999999, "pos": false, "label": false}
+{"kata": "nuu", "frek": 999999, "pos": false, "label": false}
+{"kata": "oan fatin", "frek": 999999, "pos": false, "label": false}
+{"kata": "oan feto", "frek": 999999, "pos": false, "label": false}
+{"kata": "oan kiak", "frek": 999999, "pos": false, "label": false}
+{"kata": "oan mane", "frek": 999999, "pos": false, "label": false}
+{"kata": "obrigado", "frek": 999999, "pos": false, "label": false}
+{"kata": "oda matan", "frek": 999999, "pos": false, "label": false}
+{"kata": "odan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ohin", "frek": 999999, "pos": false, "label": false}
+{"kata": "oho", "frek": 999999, "pos": false, "label": false}
+{"kata": "oin", "frek": 999999, "pos": false, "label": false}
+{"kata": "oin aat", "frek": 999999, "pos": false, "label": false}
+{"kata": "oin kraik", "frek": 999999, "pos": false, "label": false}
+{"kata": "oin seluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "okos", "frek": 999999, "pos": false, "label": false}
+{"kata": "ona", "frek": 999999, "pos": false, "label": false}
+{"kata": "onde", "frek": 999999, "pos": true, "label": false}
+{"kata": "ook", "frek": 999999, "pos": false, "label": false}
+{"kata": "oras", "frek": 999999, "pos": false, "label": false}
+{"kata": "osan mean", "frek": 999999, "pos": false, "label": false}
+{"kata": "osan mutin", "frek": 999999, "pos": false, "label": false}
+{"kata": "osan naran", "frek": 999999, "pos": false, "label": false}
+{"kata": "ospitál", "frek": 999999, "pos": false, "label": false}
+{"kata": "outubru", "frek": 999999, "pos": false, "label": false}
+{"kata": "pájina", "frek": 999999, "pos": false, "label": false}
+{"kata": "parke", "frek": 999999, "pos": false, "label": false}
+{"kata": "paun", "frek": 999999, "pos": false, "label": false}
+{"kata": "pendarahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "perdua", "frek": 999999, "pos": false, "label": false}
+{"kata": "pérola", "frek": 999999, "pos": false, "label": false}
+{"kata": "piket", "frek": 999999, "pos": false, "label": false}
+{"kata": "polísia", "frek": 999999, "pos": false, "label": false}
+{"kata": "polítika", "frek": 999999, "pos": false, "label": false}
+{"kata": "polítiku", "frek": 999999, "pos": false, "label": false}
+{"kata": "portu", "frek": 999999, "pos": false, "label": false}
+{"kata": "prasa", "frek": 999999, "pos": false, "label": false}
+{"kata": "pregu", "frek": 999999, "pos": false, "label": false}
+{"kata": "prezidente", "frek": 999999, "pos": false, "label": false}
+{"kata": "projesaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "projetu", "frek": 999999, "pos": false, "label": false}
+{"kata": "PSK", "frek": 999999, "pos": false, "label": false}
+{"kata": "raan", "frek": 999999, "pos": true, "label": false}
+{"kata": "raat", "frek": 999999, "pos": false, "label": false}
+{"kata": "rabat", "frek": 999999, "pos": false, "label": false}
+{"kata": "rádiu", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai", "frek": 999999, "pos": true, "label": false}
+{"kata": "rai ahu", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai foho", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai hela", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai henek", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai horun", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai hun", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai inus", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai kaburbur", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai klean", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai kuak", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai lolon", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai malirin", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai manas", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai maran", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai moulik", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai nakdodo", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai nakudu", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai sadere", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai suut", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai tartutu", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai udan", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai-lakan", "frek": 999999, "pos": false, "label": false}
+{"kata": "rai-tarutu", "frek": 999999, "pos": false, "label": false}
+{"kata": "rain", "frek": 999999, "pos": true, "label": true}
+{"kata": "rama", "frek": 999999, "pos": false, "label": false}
+{"kata": "rama isin", "frek": 999999, "pos": false, "label": false}
+{"kata": "rame-rame", "frek": 999999, "pos": false, "label": false}
+{"kata": "ran", "frek": 999999, "pos": false, "label": false}
+{"kata": "rate", "frek": 999999, "pos": false, "label": false}
+{"kata": "raut", "frek": 999999, "pos": false, "label": false}
+{"kata": "re'i liman", "frek": 999999, "pos": false, "label": false}
+{"kata": "reben", "frek": 999999, "pos": false, "label": false}
+{"kata": "rebu", "frek": 999999, "pos": false, "label": false}
+{"kata": "redi", "frek": 999999, "pos": false, "label": false}
+{"kata": "regulasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "relójiu", "frek": 999999, "pos": false, "label": false}
+{"kata": "rendimentu", "frek": 999999, "pos": false, "label": false}
+{"kata": "rentos", "frek": 999999, "pos": false, "label": false}
+{"kata": "repúblika", "frek": 999999, "pos": false, "label": false}
+{"kata": "resin", "frek": 999999, "pos": false, "label": false}
+{"kata": "rian", "frek": 999999, "pos": false, "label": false}
+{"kata": "rihun", "frek": 999999, "pos": true, "label": false}
+{"kata": "riin", "frek": 999999, "pos": false, "label": false}
+{"kata": "riti", "frek": 999999, "pos": false, "label": false}
+{"kata": "ro", "frek": 999999, "pos": false, "label": false}
+{"kata": "ro ahi", "frek": 999999, "pos": false, "label": false}
+{"kata": "ro rii", "frek": 999999, "pos": false, "label": false}
+{"kata": "roha", "frek": 999999, "pos": false, "label": false}
+{"kata": "rohan", "frek": 999999, "pos": false, "label": false}
+{"kata": "roo", "frek": 999999, "pos": true, "label": false}
+{"kata": "ropa", "frek": 999999, "pos": false, "label": false}
+{"kata": "rosak", "frek": 999999, "pos": false, "label": false}
+{"kata": "ruanulu", "frek": 999999, "pos": false, "label": false}
+{"kata": "ruin", "frek": 999999, "pos": true, "label": false}
+{"kata": "ruma", "frek": 999999, "pos": false, "label": false}
+{"kata": "rumah", "frek": 999999, "pos": false, "label": false}
+{"kata": "rusa", "frek": 999999, "pos": false, "label": false}
+{"kata": "sá", "frek": 999999, "pos": true, "label": false}
+{"kata": "sa ida", "frek": 999999, "pos": false, "label": false}
+{"kata": "sa'e", "frek": 999999, "pos": false, "label": false}
+{"kata": "sa'e ro", "frek": 999999, "pos": false, "label": false}
+{"kata": "saa", "frek": 999999, "pos": false, "label": false}
+{"kata": "sabaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "sabraka", "frek": 999999, "pos": false, "label": false}
+{"kata": "sabruka", "frek": 999999, "pos": false, "label": false}
+{"kata": "sabulu", "frek": 999999, "pos": false, "label": false}
+{"kata": "saburaka", "frek": 999999, "pos": false, "label": false}
+{"kata": "saburaka siin", "frek": 999999, "pos": false, "label": false}
+{"kata": "sadere", "frek": 999999, "pos": false, "label": false}
+{"kata": "sadia", "frek": 999999, "pos": false, "label": false}
+{"kata": "sai", "frek": 999999, "pos": false, "label": false}
+{"kata": "sakunar", "frek": 999999, "pos": false, "label": false}
+{"kata": "sala", "frek": 999999, "pos": false, "label": false}
+{"kata": "salurik", "frek": 999999, "pos": false, "label": false}
+{"kata": "sama", "frek": 999999, "pos": false, "label": false}
+{"kata": "samodo", "frek": 999999, "pos": false, "label": false}
+{"kata": "sanak", "frek": 999999, "pos": false, "label": false}
+{"kata": "sanan", "frek": 999999, "pos": false, "label": false}
+{"kata": "sanan besi", "frek": 999999, "pos": false, "label": false}
+{"kata": "sapatu", "frek": 999999, "pos": false, "label": false}
+{"kata": "saraf", "frek": 999999, "pos": false, "label": false}
+{"kata": "sarak", "frek": 999999, "pos": false, "label": false}
+{"kata": "sarani", "frek": 999999, "pos": false, "label": false}
+{"kata": "sarauk", "frek": 999999, "pos": false, "label": false}
+{"kata": "sasan", "frek": 999999, "pos": true, "label": false}
+{"kata": "sasuit", "frek": 999999, "pos": false, "label": false}
+{"kata": "sebi", "frek": 999999, "pos": false, "label": false}
+{"kata": "see", "frek": 999999, "pos": false, "label": false}
+{"kata": "sei", "frek": 999999, "pos": false, "label": false}
+{"kata": "sei dauk", "frek": 999999, "pos": false, "label": false}
+{"kata": "sele", "frek": 999999, "pos": false, "label": false}
+{"kata": "selu", "frek": 999999, "pos": false, "label": false}
+{"kata": "semana", "frek": 999999, "pos": false, "label": false}
+{"kata": "sentina", "frek": 999999, "pos": false, "label": false}
+{"kata": "serveja", "frek": 999999, "pos": false, "label": false}
+{"kata": "setembru", "frek": 999999, "pos": false, "label": false}
+{"kata": "si'ak", "frek": 999999, "pos": false, "label": false}
+{"kata": "si'ik", "frek": 999999, "pos": false, "label": false}
+{"kata": "sidadaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "siin", "frek": 999999, "pos": false, "label": false}
+{"kata": "sikun", "frek": 999999, "pos": false, "label": false}
+{"kata": "sim", "frek": 999999, "pos": true, "label": false}
+{"kata": "simu", "frek": 999999, "pos": true, "label": false}
+{"kata": "sinu", "frek": 999999, "pos": false, "label": false}
+{"kata": "sirkulasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "so'o", "frek": 999999, "pos": false, "label": false}
+{"kata": "sobu", "frek": 999999, "pos": false, "label": false}
+{"kata": "soe", "frek": 999999, "pos": false, "label": false}
+{"kata": "solan", "frek": 999999, "pos": false, "label": false}
+{"kata": "sona", "frek": 999999, "pos": false, "label": false}
+{"kata": "soro", "frek": 999999, "pos": false, "label": false}
+{"kata": "sosa", "frek": 999999, "pos": true, "label": false}
+{"kata": "souri", "frek": 999999, "pos": false, "label": false}
+{"kata": "souri-an", "frek": 999999, "pos": false, "label": false}
+{"kata": "sourin balu", "frek": 999999, "pos": false, "label": false}
+{"kata": "souru", "frek": 999999, "pos": false, "label": false}
+{"kata": "souruk", "frek": 999999, "pos": false, "label": false}
+{"kata": "SPK", "frek": 999999, "pos": false, "label": false}
+{"kata": "stetoskop", "frek": 999999, "pos": false, "label": false}
+{"kata": "strok", "frek": 999999, "pos": false, "label": false}
+{"kata": "subar", "frek": 999999, "pos": false, "label": false}
+{"kata": "subraka", "frek": 999999, "pos": false, "label": false}
+{"kata": "subraka lotuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "subraka siin", "frek": 999999, "pos": false, "label": false}
+{"kata": "substantivu", "frek": 999999, "pos": false, "label": false}
+{"kata": "suhuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "sui", "frek": 999999, "pos": false, "label": false}
+{"kata": "sukair", "frek": 999999, "pos": false, "label": false}
+{"kata": "sukat", "frek": 999999, "pos": false, "label": false}
+{"kata": "suku", "frek": 999999, "pos": false, "label": true}
+{"kata": "sulan", "frek": 999999, "pos": false, "label": false}
+{"kata": "sulas", "frek": 999999, "pos": false, "label": false}
+{"kata": "sumik", "frek": 999999, "pos": false, "label": false}
+{"kata": "sunat", "frek": 999999, "pos": false, "label": false}
+{"kata": "surat", "frek": 999999, "pos": true, "label": false}
+{"kata": "surat-tahan", "frek": 999999, "pos": false, "label": false}
+{"kata": "surik", "frek": 999999, "pos": true, "label": false}
+{"kata": "suru", "frek": 999999, "pos": false, "label": false}
+{"kata": "susar", "frek": 999999, "pos": false, "label": false}
+{"kata": "suspensaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "susu ben", "frek": 999999, "pos": false, "label": false}
+{"kata": "susu matan", "frek": 999999, "pos": false, "label": false}
+{"kata": "susuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "susun", "frek": 999999, "pos": false, "label": false}
+{"kata": "suut", "frek": 999999, "pos": false, "label": false}
+{"kata": "taa", "frek": 999999, "pos": false, "label": false}
+{"kata": "taa ulun", "frek": 999999, "pos": false, "label": false}
+{"kata": "taan", "frek": 999999, "pos": false, "label": false}
+{"kata": "tabaku", "frek": 999999, "pos": false, "label": false}
+{"kata": "taha", "frek": 999999, "pos": false, "label": false}
+{"kata": "tahan", "frek": 999999, "pos": true, "label": false}
+{"kata": "tahu", "frek": 999999, "pos": false, "label": false}
+{"kata": "tai tetu", "frek": 999999, "pos": false, "label": false}
+{"kata": "tais", "frek": 999999, "pos": false, "label": false}
+{"kata": "taka", "frek": 999999, "pos": true, "label": false}
+{"kata": "taka laran", "frek": 999999, "pos": true, "label": false}
+{"kata": "talas", "frek": 999999, "pos": false, "label": false}
+{"kata": "talin", "frek": 999999, "pos": false, "label": false}
+{"kata": "talun", "frek": 999999, "pos": true, "label": false}
+{"kata": "tama", "frek": 999999, "pos": false, "label": false}
+{"kata": "tamis", "frek": 999999, "pos": false, "label": false}
+{"kata": "tan", "frek": 999999, "pos": false, "label": false}
+{"kata": "tan ba", "frek": 999999, "pos": false, "label": false}
+{"kata": "tanis", "frek": 999999, "pos": false, "label": false}
+{"kata": "tara", "frek": 999999, "pos": false, "label": false}
+{"kata": "taran", "frek": 999999, "pos": false, "label": false}
+{"kata": "tarata", "frek": 999999, "pos": false, "label": false}
+{"kata": "tarutu", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi balun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi be", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi boot", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi ibun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi inus", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi kidun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi maus", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi nakonu", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasi si'ak", "frek": 999999, "pos": false, "label": false}
+{"kata": "taska", "frek": 999999, "pos": false, "label": false}
+{"kata": "tasti tun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tau", "frek": 999999, "pos": false, "label": false}
+{"kata": "tautan", "frek": 999999, "pos": false, "label": false}
+{"kata": "te", "frek": 999999, "pos": false, "label": false}
+{"kata": "te'in", "frek": 999999, "pos": false, "label": false}
+{"kata": "tebe dai", "frek": 999999, "pos": false, "label": false}
+{"kata": "tehin", "frek": 999999, "pos": true, "label": false}
+{"kata": "tein", "frek": 999999, "pos": false, "label": false}
+{"kata": "teki", "frek": 999999, "pos": false, "label": false}
+{"kata": "telefone", "frek": 999999, "pos": false, "label": false}
+{"kata": "televizaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "temi", "frek": 999999, "pos": true, "label": false}
+{"kata": "tempu", "frek": 999999, "pos": true, "label": false}
+{"kata": "tene", "frek": 999999, "pos": false, "label": false}
+{"kata": "terus", "frek": 999999, "pos": false, "label": false}
+{"kata": "tesi", "frek": 999999, "pos": false, "label": false}
+{"kata": "tetebes", "frek": 999999, "pos": false, "label": false}
+{"kata": "Tetun", "frek": 999999, "pos": false, "label": true}
+{"kata": "timir", "frek": 999999, "pos": false, "label": false}
+{"kata": "to'o", "frek": 999999, "pos": true, "label": false}
+{"kata": "to'os", "frek": 999999, "pos": false, "label": false}
+{"kata": "tobah", "frek": 999999, "pos": true, "label": false}
+{"kata": "tobin", "frek": 999999, "pos": true, "label": false}
+{"kata": "tobos", "frek": 999999, "pos": true, "label": false}
+{"kata": "tohu", "frek": 999999, "pos": false, "label": false}
+{"kata": "toko", "frek": 999999, "pos": false, "label": false}
+{"kata": "tolak", "frek": 999999, "pos": false, "label": false}
+{"kata": "tolan", "frek": 999999, "pos": false, "label": false}
+{"kata": "tolok", "frek": 999999, "pos": true, "label": false}
+{"kata": "tolun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tomak", "frek": 999999, "pos": true, "label": false}
+{"kata": "transportasaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tranzmisaun", "frek": 999999, "pos": false, "label": false}
+{"kata": "trotoár", "frek": 999999, "pos": false, "label": false}
+{"kata": "tua", "frek": 999999, "pos": false, "label": false}
+{"kata": "tuaka", "frek": 999999, "pos": false, "label": false}
+{"kata": "tudik", "frek": 999999, "pos": false, "label": false}
+{"kata": "tudu", "frek": 999999, "pos": false, "label": false}
+{"kata": "tuku", "frek": 999999, "pos": false, "label": false}
+{"kata": "tulun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tuna", "frek": 999999, "pos": false, "label": false}
+{"kata": "tutun", "frek": 999999, "pos": false, "label": false}
+{"kata": "tuur", "frek": 999999, "pos": false, "label": false}
+{"kata": "uain", "frek": 999999, "pos": false, "label": false}
+{"kata": "uarta", "frek": 999999, "pos": false, "label": false}
+{"kata": "uat", "frek": 999999, "pos": false, "label": false}
+{"kata": "udan rahun", "frek": 999999, "pos": false, "label": false}
+{"kata": "udan tau", "frek": 999999, "pos": false, "label": false}
+{"kata": "ue", "frek": 999999, "pos": false, "label": false}
+{"kata": "uhi", "frek": 999999, "pos": false, "label": false}
+{"kata": "uit oan", "frek": 999999, "pos": false, "label": false}
+{"kata": "uit oan deit", "frek": 999999, "pos": false, "label": false}
+{"kata": "uitoan", "frek": 999999, "pos": false, "label": false}
+{"kata": "ukun", "frek": 999999, "pos": false, "label": false}
+{"kata": "ular", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulu", "frek": 999999, "pos": false, "label": false}
+{"kata": "uluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulum", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulun fatuk", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulun moras", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulun moulik", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulun-fuhur", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulun-moras", "frek": 999999, "pos": false, "label": false}
+{"kata": "ulun-ruin", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma han", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma kakuluk", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma krebek", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma kreda", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma talin", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma-han", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma-kidun", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma-kreda", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma-moras", "frek": 999999, "pos": false, "label": false}
+{"kata": "uma-tali", "frek": 999999, "pos": false, "label": false}
+{"kata": "universidade", "frek": 999999, "pos": false, "label": false}
+{"kata": "universitas", "frek": 999999, "pos": false, "label": false}
+{"kata": "uti", "frek": 999999, "pos": false, "label": false}
+{"kata": "utu", "frek": 999999, "pos": false, "label": false}
+{"kata": "utur", "frek": 999999, "pos": false, "label": false}
+{"kata": "uu", "frek": 999999, "pos": false, "label": false}
+{"kata": "uud", "frek": 999999, "pos": false, "label": false}
+{"kata": "uut", "frek": 999999, "pos": false, "label": false}
+{"kata": "vaksin", "frek": 999999, "pos": false, "label": false}
+{"kata": "votu", "frek": 999999, "pos": false, "label": false}
+{"kata": "walu", "frek": 999999, "pos": true, "label": false}
+{"kata": "xá", "frek": 999999, "pos": false, "label": false}
+{"kata": "xoklate", "frek": 999999, "pos": false, "label": false}

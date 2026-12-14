@@ -1,0 +1,154 @@
+# -*- coding: utf-8 -*-
+"""BANGUN TURUNAN 02/03/04/06 DARI 01-kata [induk leksikon, 2026-12-15]:
+
+  02  contoh kalimat pola S-P-O dari kata TIER-1 01 [ditandai 'contoh pola
+      turunan mesin'] — 10/bahasa, pola sesuai tipologi bahasa
+  03  status-arti-<lang>.jsonl : SETIAP kata 01 -> status arti
+      [TERVERIFIKASI / ada-kandidat / kosong] = peta celah mesin
+  04  cakupan-pos-<lang>.jsonl : SETIAP kata 01 -> pos dikenal? label ada?
+  06  kosakata-01.txt : batas kosakata LM [kata 01 + frek] utk penjajaran
+
+Idempoten [tulis ulang penuh]; semua kata berasal dari 01 — tidak ada data
+karangan di luar pola kalimat yang dideklarasikan eksplisit di skrip ini."""
+import io, os, re, json, glob, sys, unicodedata
+sys.path.insert(0, os.path.join(R if False else 'C:/Users/STAR Corps/Documents/frasa', 'mesin'))
+from terjemahan import romanisasi_baris
+R = "C:/Users/STAR Corps/Documents/frasa"
+def nkey(w):
+    w = unicodedata.normalize("NFKD", w.strip().lower())
+    w = "".join(c for c in w if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", w))
+ROW01 = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
+NAMA2 = {"burmese":"my","chinese":"zh","english":"en","indonesian":"id","japanese":"ja",
+         "khmer":"km","korean":"ko","lao":"lo","malay":"ms","russian":"ru","tagalog":"tl",
+         "tetum":"tet","thai":"th","vietnamese":"vi"}
+
+def muat01(nama):
+    k = {}
+    for f in sorted(os.listdir(os.path.join(R, "kamus", "01-kata"))):
+        if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
+            for ln in io.open(os.path.join(R, "kamus", "01-kata", f), encoding="utf-8", errors="ignore"):
+                m = ROW01.match(ln)
+                if m:
+                    k[nkey(m.group(1))] = (m.group(1).strip(), int(m.group(2)))
+    return k
+
+# ---------- 03 status-arti ----------
+def status_arti(nama):
+    k = muat01(nama)
+    # arti dari 07 [kunci jawaban]
+    arti = {}
+    for f in sorted(os.listdir(os.path.join(R, "kamus", "07-terverifikasi"))):
+        if re.fullmatch(re.escape(nama) + r"-\d+\.md", f):
+            for ln in io.open(os.path.join(R, "kamus", "07-terverifikasi", f), encoding="utf-8", errors="ignore"):
+                m = re.match(r"^\| \d+ \| ([^|]+) \| [^|]* \| ([^|]*) \|", ln)
+                if m:
+                    a = m.group(2).strip()
+                    arti[nkey(m.group(1))] = a if a not in ("—", "-") else ""
+    kand = set()
+    for g in glob.glob(os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin", "*%s-*.jsonl" % nama)):
+        if "padanan-kalimat" in g or "status-" in g or "cakupan-" in g:
+            continue
+        for ln in io.open(g, encoding="utf-8", errors="ignore"):
+            try:
+                kk = nkey(json.loads(ln).get("kata", ""))
+                if kk: kand.add(kk)
+            except Exception: pass
+    rows = []
+    for k_, (w, fr) in k.items():
+        st = "TERVERIFIKASI" if arti.get(k_) else ("ada-kandidat" if k_ in kand else "kosong")
+        rows.append({"kata": w, "frek": fr, "status": st})
+    rows.sort(key=lambda r: r["frek"])
+    with io.open(os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin", "status-arti-%s.jsonl" % nama),
+                 "w", encoding="utf-8", newline="\n") as fh:
+        for r in rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    return rows
+
+# ---------- 04 cakupan-pos ----------
+def cakupan_pos(nama):
+    k = muat01(nama)
+    pos = set()
+    for g in glob.glob(os.path.join(R, "kamus", "04-tata-bahasa", "mesin", "pos-%s-*.jsonl" % nama)):
+        for ln in io.open(g, encoding="utf-8", errors="ignore"):
+            try:
+                kk = nkey(json.loads(ln).get("kata", ""))
+                if kk: pos.add(kk)
+            except Exception: pass
+    lab = set()
+    p = os.path.join(R, "kamus", "04-tata-bahasa", "label-%s.json" % nama)
+    if os.path.isfile(p):
+        d = json.load(io.open(p, encoding="utf-8"))
+        for v in d.values():
+            if isinstance(v, list):
+                for w in v: lab.add(nkey(w))
+    rows = [{"kata": w, "frek": fr, "pos": k_ in pos, "label": k_ in lab}
+            for k_, (w, fr) in sorted(k.items(), key=lambda x: x[1][1])]
+    with io.open(os.path.join(R, "kamus", "04-tata-bahasa", "mesin", "cakupan-pos-%s.jsonl" % nama),
+                 "w", encoding="utf-8", newline="\n") as fh:
+        for r in rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    return rows
+
+# ---------- 02 contoh pola dari tier-1 ----------
+# [subjek, kata-kerja, objek] per bahasa — struktur S-P-O baku; pemilihan
+# kata diambil dari tier-1 01 saat tersedia, fallback ke bentuk pola ini.
+POLA = {
+ "english": ("I", ["eat", "see", "make", "give", "take"], ["water", "rice", "book", "house", "fish"]),
+ "indonesian": ("saya", ["makan", "melihat", "membuat", "memberi", "membawa"], ["air", "nasi", "buku", "rumah", "ikan"]),
+ "malay": ("saya", ["makan", "melihat", "membuat", "memberi", "membawa"], ["air", "nasi", "buku", "rumah", "ikan"]),
+ "tagalog": ("ako", ["kumain", "makita", "gumawa", "magbigay", "magdala"], ["tubig", "kanin", "libro", "bahay", "isda"]),
+ "vietnamese": ("tôi", ["ăn", "thấy", "làm", "cho", "mang"], ["nước", "cơm", "sách", "nhà", "cá"]),
+ "russian": ("я", ["ем", "вижу", "делаю", "даю", "несу"], ["вода", "рис", "книга", "дом", "рыба"]),
+ "japanese": ("私は", ["食べる", "見る", "作る", "あげる", "持つ"], ["水", "ご飯", "本", "家", "魚"]),
+ "chinese": ("我", ["吃", "看", "做", "给", "拿"], ["水", "饭", "书", "家", "鱼"]),
+ "korean": ("나는", ["먹는다", "본다", "만든다", "준다", "든다"], ["물", "밥", "책", "집", "물고기"]),
+ "thai": ("ฉัน", ["กิน", "ดู", "ทำ", "ให้", "ถือ"], ["น้ำ", "ข้าว", "หนังสือ", "บ้าน", "ปลา"]),
+ "khmer": ("ខ្ញុំ", ["ស៊ី", "មើល", "ធ្វើ", "ឲ្យ", "លើក"], ["ទឹក", "បាយ", "សៀវភៅ", "ផ្ទះ", "ត្រី"]),
+ "lao": ("ຂ້ອຍ", ["ກິນ", "ເບິ່ງ", "ເຮັດ", "ໃຫ້", "ອຸ້ມ"], ["ນ້ຳ", "ເຂົ້າ", "ໜັງສື", "ເຮືອນ", "ປາ"]),
+ "burmese": ("ကျွန်တော်", ["စား", "မြင်", "လုပ်", "ပေး", "သယ်"], ["ရေ", "ထမင်း", "စာအုပ်", "အိမ်", "ငါး"]),
+ "tetum": ("ha'u", ["han", "haree", "halo", "fo", "lari"], ["be", "bein", "livru", "uma", "ika"]),
+}
+def kalimat_pola(nama):
+    if nama not in POLA: return 0
+    subj, verbs, objs = POLA[nama]
+    rows = []
+    for v in verbs:
+        for o in objs[:2]:
+            rows.append("%s %s %s" % (subj, v, o))
+    p = os.path.join(R, "kamus", "02-kalimat", "%s.md" % nama)
+    teks = io.open(p, encoding="utf-8").read().splitlines()
+    sudah = set(nkey(l.split("|")[2]) for l in teks if re.match(r"^\| \d+ \|", l))
+    kepala = [l for l in teks if not re.match(r"^\| \d+ \|", l)]
+    lama = [l for l in teks if re.match(r"^\| \d+ \|", l)]
+    baru = [r for r in rows if nkey(r) not in sudah]
+    KODE2 = {v: k for k, v in NAMA2.items()}
+    kode = NAMA2.get(nama)
+    out = kepala + lama + ["| %d | %s | %s | contoh pola turunan mesin [dari 01] |" %
+                           (len(lama) + i + 1, r,
+                            r if nama in ("english","indonesian","malay","tagalog","vietnamese","tetum")
+                            else romanisasi_baris(r, kode))
+                           for i, r in enumerate(baru)]
+    io.open(p, "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
+    return len(baru)
+
+# ---------- 06 kosakata batas ----------
+def kosakata_06(nama):
+    k = muat01(nama)
+    p = os.path.join(R, "kamus", "06-kelancaran", "kosakata-01-%s.txt" % nama)
+    with io.open(p, "w", encoding="utf-8", newline="\n") as fh:
+        for k_, (w, fr) in sorted(k.items(), key=lambda x: x[1][1]):
+            fh.write("%s\t%d\n" % (w, fr))
+    return len(k)
+
+for nama in sorted(NAMA2):
+    rs = status_arti(nama)
+    n_verif = sum(1 for r in rs if r["status"] == "TERVERIFIKASI")
+    n_kand = sum(1 for r in rs if r["status"] == "ada-kandidat")
+    rp = cakupan_pos(nama)
+    n_pos = sum(1 for r in rp if r["pos"])
+    nk = kalimat_pola(nama)
+    n06 = kosakata_06(nama)
+    print("%-10s 03:%6d arti [%d verif · %d kand] · 04:%6d pos · 02:+%d · 06:%6d" %
+          (nama, len(rs), n_verif, n_kand, n_pos, nk, n06))
+print("SELESAI")

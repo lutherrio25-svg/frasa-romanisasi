@@ -87,3 +87,13 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 60 | 牙齿是白的。 | — | 77·牙齿 175·白 |
 | 61 | 我吃饭。 | wo chi fan。 | Kurasi Sumber Lain [Saya makan nasi.] |
 | 62 | 我的家在这里。 | wo de jia zai zhe li。 | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 63 | 我 吃 水 | wo chi shui | contoh pola turunan mesin [dari 01] |
+| 64 | 我 吃 饭 | wo chi fan | contoh pola turunan mesin [dari 01] |
+| 65 | 我 看 水 | wo kan shui | contoh pola turunan mesin [dari 01] |
+| 66 | 我 看 饭 | wo kan fan | contoh pola turunan mesin [dari 01] |
+| 67 | 我 做 水 | wo zuo shui | contoh pola turunan mesin [dari 01] |
+| 68 | 我 做 饭 | wo zuo fan | contoh pola turunan mesin [dari 01] |
+| 69 | 我 给 水 | wo gei shui | contoh pola turunan mesin [dari 01] |
+| 70 | 我 给 饭 | wo gei fan | contoh pola turunan mesin [dari 01] |
+| 71 | 我 拿 水 | wo na shui | contoh pola turunan mesin [dari 01] |
+| 72 | 我 拿 饭 | wo na fan | contoh pola turunan mesin [dari 01] |

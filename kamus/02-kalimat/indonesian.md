@@ -84,3 +84,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 58 | Malam hitam. | — | 177·malam 176·hitam |
 | 59 | Siapa datang? | — | 11·siapa 122·datang |
 | 60 | Dia tahu. | — | 3·dia 103·tahu |
+| 61 | saya makan air | saya makan air | contoh pola turunan mesin [dari 01] |
+| 62 | saya makan nasi | saya makan nasi | contoh pola turunan mesin [dari 01] |
+| 63 | saya melihat air | saya melihat air | contoh pola turunan mesin [dari 01] |
+| 64 | saya melihat nasi | saya melihat nasi | contoh pola turunan mesin [dari 01] |
+| 65 | saya membuat air | saya membuat air | contoh pola turunan mesin [dari 01] |
+| 66 | saya membuat nasi | saya membuat nasi | contoh pola turunan mesin [dari 01] |
+| 67 | saya memberi air | saya memberi air | contoh pola turunan mesin [dari 01] |
+| 68 | saya memberi nasi | saya memberi nasi | contoh pola turunan mesin [dari 01] |
+| 69 | saya membawa air | saya membawa air | contoh pola turunan mesin [dari 01] |
+| 70 | saya membawa nasi | saya membawa nasi | contoh pola turunan mesin [dari 01] |

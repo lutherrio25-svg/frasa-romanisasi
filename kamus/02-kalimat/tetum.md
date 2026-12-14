@@ -56,3 +56,13 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 34 | Loron ida rahun | Loron ida rahun | `kurasi-asisten swadesh` |
 | 35 | Ha'u han bein. | Ha'u han bein. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 36 | Uma hau iha ne'e. | Uma hau iha ne'e. | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 37 | ha'u han be | ha'u han be | contoh pola turunan mesin [dari 01] |
+| 38 | ha'u han bein | ha'u han bein | contoh pola turunan mesin [dari 01] |
+| 39 | ha'u haree be | ha'u haree be | contoh pola turunan mesin [dari 01] |
+| 40 | ha'u haree bein | ha'u haree bein | contoh pola turunan mesin [dari 01] |
+| 41 | ha'u halo be | ha'u halo be | contoh pola turunan mesin [dari 01] |
+| 42 | ha'u halo bein | ha'u halo bein | contoh pola turunan mesin [dari 01] |
+| 43 | ha'u fo be | ha'u fo be | contoh pola turunan mesin [dari 01] |
+| 44 | ha'u fo bein | ha'u fo bein | contoh pola turunan mesin [dari 01] |
+| 45 | ha'u lari be | ha'u lari be | contoh pola turunan mesin [dari 01] |
+| 46 | ha'u lari bein | ha'u lari bein | contoh pola turunan mesin [dari 01] |

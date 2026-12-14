@@ -56,3 +56,13 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 34 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `kurasi-asisten swadesh` |
 | 35 | ມື້ນີ້ຮ້ອນ | muenihon | `kurasi-asisten swadesh` |
 | 36 | ຂ້ອຍ ກິນ ເຂົ້າ. | khoi kin khao. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 37 | ຂ້ອຍ ກິນ ນ້ຳ | khoi kin na | contoh pola turunan mesin [dari 01] |
+| 38 | ຂ້ອຍ ກິນ ເຂົ້າ | khoi kin khao | contoh pola turunan mesin [dari 01] |
+| 39 | ຂ້ອຍ ເບິ່ງ ນ້ຳ | khoi boeng na | contoh pola turunan mesin [dari 01] |
+| 40 | ຂ້ອຍ ເບິ່ງ ເຂົ້າ | khoi boeng khao | contoh pola turunan mesin [dari 01] |
+| 41 | ຂ້ອຍ ເຮັດ ນ້ຳ | khoi het na | contoh pola turunan mesin [dari 01] |
+| 42 | ຂ້ອຍ ເຮັດ ເຂົ້າ | khoi het khao | contoh pola turunan mesin [dari 01] |
+| 43 | ຂ້ອຍ ໃຫ້ ນ້ຳ | khoi hai na | contoh pola turunan mesin [dari 01] |
+| 44 | ຂ້ອຍ ໃຫ້ ເຂົ້າ | khoi hai khao | contoh pola turunan mesin [dari 01] |
+| 45 | ຂ້ອຍ ອຸ້ມ ນ້ຳ | khoi um na | contoh pola turunan mesin [dari 01] |
+| 46 | ຂ້ອຍ ອຸ້ມ ເຂົ້າ | khoi um khao | contoh pola turunan mesin [dari 01] |

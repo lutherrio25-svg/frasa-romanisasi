@@ -85,3 +85,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 59 | 歯は白い。 | — | 77·歯 175·白 |
 | 60 | 私はご飯を食べます。 | watakushi wa gohan wo taberumasu | Kurasi Sumber Lain [Saya makan nasi.] |
 | 61 | 私の家はここです。 | watakushi no ie wa koko desu | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 62 | 私は 食べる 水 | watakushi wa taberu mizu | contoh pola turunan mesin [dari 01] |
+| 63 | 私は 食べる ご飯 | watakushi wa taberu gohan | contoh pola turunan mesin [dari 01] |
+| 64 | 私は 見る 水 | watakushi wa miru mizu | contoh pola turunan mesin [dari 01] |
+| 65 | 私は 見る ご飯 | watakushi wa miru gohan | contoh pola turunan mesin [dari 01] |
+| 66 | 私は 作る 水 | watakushi wa tsukuru mizu | contoh pola turunan mesin [dari 01] |
+| 67 | 私は 作る ご飯 | watakushi wa tsukuru gohan | contoh pola turunan mesin [dari 01] |
+| 68 | 私は あげる 水 | watakushi wa ageru mizu | contoh pola turunan mesin [dari 01] |
+| 69 | 私は あげる ご飯 | watakushi wa ageru gohan | contoh pola turunan mesin [dari 01] |
+| 70 | 私は 持つ 水 | watakushi wa motsu mizu | contoh pola turunan mesin [dari 01] |
+| 71 | 私は 持つ ご飯 | watakushi wa motsu gohan | contoh pola turunan mesin [dari 01] |

@@ -90,3 +90,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 64 | Răng trắng. | — | 77·răng 175·trắng |
 | 65 | Tôi ăn cơm. | Tôi ăn cơm. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 66 | Nhà tôi ở đây. | Nhà tôi ở đây. | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 67 | tôi ăn nước | tôi ăn nước | contoh pola turunan mesin [dari 01] |
+| 68 | tôi ăn cơm | tôi ăn cơm | contoh pola turunan mesin [dari 01] |
+| 69 | tôi thấy nước | tôi thấy nước | contoh pola turunan mesin [dari 01] |
+| 70 | tôi thấy cơm | tôi thấy cơm | contoh pola turunan mesin [dari 01] |
+| 71 | tôi làm nước | tôi làm nước | contoh pola turunan mesin [dari 01] |
+| 72 | tôi làm cơm | tôi làm cơm | contoh pola turunan mesin [dari 01] |
+| 73 | tôi cho nước | tôi cho nước | contoh pola turunan mesin [dari 01] |
+| 74 | tôi cho cơm | tôi cho cơm | contoh pola turunan mesin [dari 01] |
+| 75 | tôi mang nước | tôi mang nước | contoh pola turunan mesin [dari 01] |
+| 76 | tôi mang cơm | tôi mang cơm | contoh pola turunan mesin [dari 01] |

@@ -86,3 +86,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 60 | ฟันขาว | — | 77·ฟัน 175·ขาว |
 | 61 | ฉันกินข้าว | chan kinkhao | Kurasi Sumber Lain [Saya makan nasi.] |
 | 62 | บ้านของฉันอยู่ที่นี่ | ban khong chan yu thini | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 63 | ฉัน กิน น้ำ | chan kin nam | contoh pola turunan mesin [dari 01] |
+| 64 | ฉัน กิน ข้าว | chan kin khao | contoh pola turunan mesin [dari 01] |
+| 65 | ฉัน ดู น้ำ | chan du nam | contoh pola turunan mesin [dari 01] |
+| 66 | ฉัน ดู ข้าว | chan du khao | contoh pola turunan mesin [dari 01] |
+| 67 | ฉัน ทำ น้ำ | chan tham nam | contoh pola turunan mesin [dari 01] |
+| 68 | ฉัน ทำ ข้าว | chan tham khao | contoh pola turunan mesin [dari 01] |
+| 69 | ฉัน ให้ น้ำ | chan hai nam | contoh pola turunan mesin [dari 01] |
+| 70 | ฉัน ให้ ข้าว | chan hai khao | contoh pola turunan mesin [dari 01] |
+| 71 | ฉัน ถือ น้ำ | chan thue nam | contoh pola turunan mesin [dari 01] |
+| 72 | ฉัน ถือ ข้าว | chan thue khao | contoh pola turunan mesin [dari 01] |

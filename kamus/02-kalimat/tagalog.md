@@ -90,3 +90,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 64 | Malapit ang tubig. | — | 197·malapit 150·tubig |
 | 65 | Kumain ako ng kanin. | Kumain ako ng kanin. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 66 | Nasa bahay ako. | Nasa bahay ako. | Kurasi Sumber Lain [Saya di rumah.] |
+| 67 | ako kumain tubig | ako kumain tubig | contoh pola turunan mesin [dari 01] |
+| 68 | ako kumain kanin | ako kumain kanin | contoh pola turunan mesin [dari 01] |
+| 69 | ako makita tubig | ako makita tubig | contoh pola turunan mesin [dari 01] |
+| 70 | ako makita kanin | ako makita kanin | contoh pola turunan mesin [dari 01] |
+| 71 | ako gumawa tubig | ako gumawa tubig | contoh pola turunan mesin [dari 01] |
+| 72 | ako gumawa kanin | ako gumawa kanin | contoh pola turunan mesin [dari 01] |
+| 73 | ako magbigay tubig | ako magbigay tubig | contoh pola turunan mesin [dari 01] |
+| 74 | ako magbigay kanin | ako magbigay kanin | contoh pola turunan mesin [dari 01] |
+| 75 | ako magdala tubig | ako magdala tubig | contoh pola turunan mesin [dari 01] |
+| 76 | ako magdala kanin | ako magdala kanin | contoh pola turunan mesin [dari 01] |

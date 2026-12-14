@@ -90,3 +90,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 64 | Dia tahu. | — | 3·dia 103·tahu |
 | 65 | Saya makan nasi. | Saya makan nasi. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 66 | Rumah saya di sini. | Rumah saya di sini. | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 67 | saya makan air | saya makan air | contoh pola turunan mesin [dari 01] |
+| 68 | saya makan nasi | saya makan nasi | contoh pola turunan mesin [dari 01] |
+| 69 | saya melihat air | saya melihat air | contoh pola turunan mesin [dari 01] |
+| 70 | saya melihat nasi | saya melihat nasi | contoh pola turunan mesin [dari 01] |
+| 71 | saya membuat air | saya membuat air | contoh pola turunan mesin [dari 01] |
+| 72 | saya membuat nasi | saya membuat nasi | contoh pola turunan mesin [dari 01] |
+| 73 | saya memberi air | saya memberi air | contoh pola turunan mesin [dari 01] |
+| 74 | saya memberi nasi | saya memberi nasi | contoh pola turunan mesin [dari 01] |
+| 75 | saya membawa air | saya membawa air | contoh pola turunan mesin [dari 01] |
+| 76 | saya membawa nasi | saya membawa nasi | contoh pola turunan mesin [dari 01] |

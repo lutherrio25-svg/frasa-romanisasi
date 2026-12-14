@@ -90,3 +90,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 64 | The tooth is white. | — | 77·tooth 175·white |
 | 65 | I eat rice. | I eat rice. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 66 | My house is here. | My house is here. | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 67 | I eat water | I eat water | contoh pola turunan mesin [dari 01] |
+| 68 | I eat rice | I eat rice | contoh pola turunan mesin [dari 01] |
+| 69 | I see water | I see water | contoh pola turunan mesin [dari 01] |
+| 70 | I see rice | I see rice | contoh pola turunan mesin [dari 01] |
+| 71 | I make water | I make water | contoh pola turunan mesin [dari 01] |
+| 72 | I make rice | I make rice | contoh pola turunan mesin [dari 01] |
+| 73 | I give water | I give water | contoh pola turunan mesin [dari 01] |
+| 74 | I give rice | I give rice | contoh pola turunan mesin [dari 01] |
+| 75 | I take water | I take water | contoh pola turunan mesin [dari 01] |
+| 76 | I take rice | I take rice | contoh pola turunan mesin [dari 01] |

@@ -82,3 +82,13 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 56 | 이빨은 하얗다. | — | 77·이빨 175·하얗다 |
 | 57 | 나는 밥을 먹는다. | naneun babeul meokneunda. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 58 | 우리 집은 여기 있다. | uri jibeun yeogi itda. | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 59 | 나는 먹는다 물 | naneun meokneunda mul | contoh pola turunan mesin [dari 01] |
+| 60 | 나는 먹는다 밥 | naneun meokneunda bap | contoh pola turunan mesin [dari 01] |
+| 61 | 나는 본다 물 | naneun bonda mul | contoh pola turunan mesin [dari 01] |
+| 62 | 나는 본다 밥 | naneun bonda bap | contoh pola turunan mesin [dari 01] |
+| 63 | 나는 만든다 물 | naneun mandeunda mul | contoh pola turunan mesin [dari 01] |
+| 64 | 나는 만든다 밥 | naneun mandeunda bap | contoh pola turunan mesin [dari 01] |
+| 65 | 나는 준다 물 | naneun junda mul | contoh pola turunan mesin [dari 01] |
+| 66 | 나는 준다 밥 | naneun junda bap | contoh pola turunan mesin [dari 01] |
+| 67 | 나는 든다 물 | naneun deunda mul | contoh pola turunan mesin [dari 01] |
+| 68 | 나는 든다 밥 | naneun deunda bap | contoh pola turunan mesin [dari 01] |
