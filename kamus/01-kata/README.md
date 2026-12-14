@@ -6,12 +6,12 @@
 | Sifat | Keterangan |
 |---|---|
 | Isi | `\| № \| Kata \| Frek \|` — kata + rangking frekuensi korpus |
-| Sumber | `../05-perluasan-frekuensi/inventaris-<bahasa>.txt` [dibersih polusi] + **KBBI VI** utk id [kata/turunan/varian saja — (c) Badan Bahasa, NON-KOMERSIAL, definisi tidak disalin] |
+| Sumber | inventaris korpus [terfilter polusi] + **kamus resmi/terbuka** [KBBI · JMdict · NIKL · CEDICT · OpenRussian · SCOWL] [kata/turunan/varian saja — (c) Badan Bahasa, NON-KOMERSIAL, definisi tidak disalin] |
 | Filter | kata fragmen ber-awalan '-' dibuang · kata asing-bahasa dibuang [cek skrip] · tanda baca murni dibuang |
 | Cap | 49.999 baris/bagian [aturan operator] |
 | Kegunaan | leksikon rujukan lengkap · basis cakupan · sumber pertumbuhan bank |
 
-Per bahasa: id 207.997 [inventaris + KBBI VI] · ru 864.144 · zh 462.545 · en 299.901 · ja 293.850 · th 100.958 ·
+Per bahasa: ru 872.936 · ja 602.182 · zh 487.229 · ko 398.393 · en 323.809 · id 207.997 · th 100.958 ·
 ms 59.243 · ko 54.587 · tl 54.443 · vi 49.961 · id 207.997 [+KBBI VI] · km 8.758 ·
 my 7.459 · lo 2.275 · tet 388.
 

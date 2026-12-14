@@ -1,8 +1,8 @@
 # english — daftar KATA LENGKAP, bagian 6
 
-> Format `| № | Kata | Frek |` · urut frek lalu abjad. Frek =
-> rangking korpus [999999 = belum terhitung]. Sumber:
-> `../05-perluasan-frekuensi/inventaris-english.txt` [terfilter polusi] + kata bank.
+> Format `| № | Kata | Frek |` · 999999 = dari kamus sumber [belum
+> terhitung korpus]. Sumber: inventaris korpus + kamus resmi/terbuka
+> [lihat laboratorium/sumber/README.md — lisensi per sumber].
 
 | № | Kata | Frek |
 |---|---|---|
@@ -49072,843 +49072,936 @@
 | 299059 | me | 301916 |
 | 299060 | us | 301917 |
 | 299061 | 'tween | 999999 |
-| 299062 | a bit | 999999 |
-| 299063 | a cappella | 999999 |
-| 299064 | a good deal | 999999 |
-| 299065 | a great deal | 999999 |
-| 299066 | a little | 999999 |
-| 299067 | a lot | 999999 |
-| 299068 | a trifle | 999999 |
-| 299069 | a.k.a. | 999999 |
-| 299070 | ab initio | 999999 |
-| 299071 | above all | 999999 |
-| 299072 | acerb | 999999 |
-| 299073 | act up | 999999 |
-| 299074 | action man | 999999 |
-| 299075 | add up | 999999 |
-| 299076 | after a fashion | 999999 |
-| 299077 | again and again | 999999 |
-| 299078 | against the clock | 999999 |
-| 299079 | against time | 999999 |
-| 299080 | ahead of time | 999999 |
-| 299081 | air out | 999999 |
-| 299082 | air-tight | 999999 |
-| 299083 | all at once | 999999 |
-| 299084 | all day long | 999999 |
-| 299085 | all in all | 999999 |
-| 299086 | all of a sudden | 999999 |
-| 299087 | all over | 999999 |
-| 299088 | all the same | 999999 |
-| 299089 | all the way | 999999 |
-| 299090 | all together | 999999 |
-| 299091 | all told | 999999 |
-| 299092 | also known as | 999999 |
-| 299093 | anamorphism | 999999 |
-| 299094 | anathemise | 999999 |
-| 299095 | anathemize | 999999 |
-| 299096 | and so | 999999 |
-| 299097 | and then | 999999 |
-| 299098 | any longer | 999999 |
-| 299099 | apprize | 999999 |
-| 299100 | argy-bargy | 999999 |
-| 299101 | arse around | 999999 |
-| 299102 | arthur schlesinger | 999999 |
-| 299103 | as a matter of fact | 999999 |
-| 299104 | as at | 999999 |
-| 299105 | as far as possible | 999999 |
-| 299106 | as luck would have it | 999999 |
-| 299107 | as much as possible | 999999 |
-| 299108 | as usual | 999999 |
-| 299109 | as well | 999999 |
-| 299110 | as yet | 999999 |
-| 299111 | at a lower place | 999999 |
-| 299112 | at a time | 999999 |
-| 299113 | at first hand | 999999 |
-| 299114 | at last | 999999 |
-| 299115 | at long last | 999999 |
-| 299116 | at once | 999999 |
-| 299117 | at one time | 999999 |
-| 299118 | at present | 999999 |
-| 299119 | at random | 999999 |
-| 299120 | at that place | 999999 |
-| 299121 | at the same time | 999999 |
-| 299122 | at times | 999999 |
-| 299123 | at will | 999999 |
-| 299124 | audio-lingual | 999999 |
-| 299125 | b | 999999 |
-| 299126 | back and forth | 999999 |
-| 299127 | back up | 999999 |
-| 299128 | backward and forward | 999999 |
-| 299129 | badaga | 999999 |
-| 299130 | bear down | 999999 |
-| 299131 | bear on | 999999 |
-| 299132 | beat down | 999999 |
-| 299133 | bedim | 999999 |
-| 299134 | before long | 999999 |
-| 299135 | belly laugh | 999999 |
-| 299136 | bespangle | 999999 |
-| 299137 | big brother | 999999 |
-| 299138 | big girl's blouse | 999999 |
-| 299139 | bit by bit | 999999 |
-| 299140 | blackwash | 999999 |
-| 299141 | block of flats | 999999 |
-| 299142 | blow up | 999999 |
-| 299143 | bob's your uncle | 999999 |
-| 299144 | body and soul | 999999 |
-| 299145 | bog down | 999999 |
-| 299146 | boil down | 999999 |
-| 299147 | boiling point | 999999 |
-| 299148 | bolt down | 999999 |
-| 299149 | bow-wow | 999999 |
-| 299150 | box number | 999999 |
-| 299151 | brass monkeys | 999999 |
-| 299152 | break apart | 999999 |
-| 299153 | break away | 999999 |
-| 299154 | break down | 999999 |
-| 299155 | break in | 999999 |
-| 299156 | break into | 999999 |
-| 299157 | break off | 999999 |
-| 299158 | break open | 999999 |
-| 299159 | break out | 999999 |
-| 299160 | break up | 999999 |
-| 299161 | breaking away | 999999 |
-| 299162 | breathing space | 999999 |
-| 299163 | bring down | 999999 |
-| 299164 | bring forth | 999999 |
-| 299165 | bring in | 999999 |
-| 299166 | bring out | 999999 |
-| 299167 | bring up | 999999 |
-| 299168 | broken-down | 999999 |
-| 299169 | brotherlike | 999999 |
-| 299170 | brutalisation | 999999 |
-| 299171 | build up | 999999 |
-| 299172 | bundle up | 999999 |
-| 299173 | burn off | 999999 |
-| 299174 | burn up | 999999 |
-| 299175 | burst forth | 999999 |
-| 299176 | burst out | 999999 |
-| 299177 | but then | 999999 |
-| 299178 | by all odds | 999999 |
-| 299179 | by and by | 999999 |
-| 299180 | by chance | 999999 |
-| 299181 | by choice | 999999 |
-| 299182 | by design | 999999 |
-| 299183 | by inches | 999999 |
-| 299184 | by luck | 999999 |
-| 299185 | by nature | 999999 |
-| 299186 | by rights | 999999 |
-| 299187 | by small degrees | 999999 |
-| 299188 | c | 999999 |
-| 299189 | cagy | 999999 |
-| 299190 | cahita | 999999 |
-| 299191 | call back | 999999 |
-| 299192 | call for | 999999 |
-| 299193 | call off | 999999 |
-| 299194 | calling card | 999999 |
-| 299195 | calm down | 999999 |
-| 299196 | candy floss | 999999 |
-| 299197 | cape of good hope | 999999 |
-| 299198 | care for | 999999 |
-| 299199 | carry on | 999999 |
-| 299200 | caster sugar | 999999 |
-| 299201 | cat's-paw | 999999 |
-| 299202 | catch on | 999999 |
-| 299203 | cd | 999999 |
-| 299204 | center on | 999999 |
-| 299205 | cf | 999999 |
-| 299206 | channelise | 999999 |
-| 299207 | charles i | 999999 |
-| 299208 | charles ii | 999999 |
-| 299209 | check out | 999999 |
-| 299210 | chesterfield sofa | 999999 |
-| 299211 | child-minder | 999999 |
-| 299212 | chop-chop | 999999 |
-| 299213 | chuck up the sponge | 999999 |
-| 299214 | chunter | 999999 |
-| 299215 | clamant | 999999 |
-| 299216 | clean out | 999999 |
-| 299217 | clean up | 999999 |
-| 299218 | clear up | 999999 |
-| 299219 | clear-cut | 999999 |
-| 299220 | climb up | 999999 |
-| 299221 | climbing frame | 999999 |
-| 299222 | close off | 999999 |
-| 299223 | close out | 999999 |
-| 299224 | close to | 999999 |
-| 299225 | close up | 999999 |
-| 299226 | cloud over | 999999 |
-| 299227 | co-opt | 999999 |
-| 299228 | coarse-grained | 999999 |
-| 299229 | cobalt blue | 999999 |
-| 299230 | coggle | 999999 |
-| 299231 | come across | 999999 |
-| 299232 | come back | 999999 |
-| 299233 | come before | 999999 |
-| 299234 | come down | 999999 |
-| 299235 | come in | 999999 |
-| 299236 | come off | 999999 |
-| 299237 | come on | 999999 |
-| 299238 | come out | 999999 |
-| 299239 | come through | 999999 |
-| 299240 | come to | 999999 |
-| 299241 | come up | 999999 |
-| 299242 | come upon | 999999 |
-| 299243 | come-on | 999999 |
-| 299244 | common or garden | 999999 |
-| 299245 | community payback | 999999 |
-| 299246 | complement | 999999 |
-| 299247 | contemporise | 999999 |
-| 299248 | contemporize | 999999 |
-| 299249 | cool off | 999999 |
-| 299250 | cord | 999999 |
-| 299251 | country people | 999999 |
-| 299252 | covetously | 999999 |
-| 299253 | crack up | 999999 |
-| 299254 | cradlesong | 999999 |
-| 299255 | cream off | 999999 |
-| 299256 | crown of thorns | 999999 |
-| 299257 | cryptical | 999999 |
-| 299258 | cryptograph | 999999 |
-| 299259 | current account | 999999 |
-| 299260 | cut across | 999999 |
-| 299261 | cut down | 999999 |
-| 299262 | cut in | 999999 |
-| 299263 | cut off | 999999 |
-| 299264 | cut out | 999999 |
-| 299265 | cut short | 999999 |
-| 299266 | cut up | 999999 |
-| 299267 | day after day | 999999 |
-| 299268 | day by day | 999999 |
-| 299269 | day in day out | 999999 |
-| 299270 | dead reckoning | 999999 |
-| 299271 | decent | 999999 |
-| 299272 | defeating the ends of justice | 999999 |
-| 299273 | depend on | 999999 |
-| 299274 | depend upon | 999999 |
-| 299275 | detrition | 999999 |
-| 299276 | dispense with | 999999 |
-| 299277 | distrain | 999999 |
-| 299278 | dog's breakfast/dinner | 999999 |
-| 299279 | domain | 999999 |
-| 299280 | don quixote | 999999 |
-| 299281 | donkey's years | 999999 |
-| 299282 | double up | 999999 |
-| 299283 | double-barrelled | 999999 |
-| 299284 | doubting thomas | 999999 |
-| 299285 | down the stairs | 999999 |
-| 299286 | drag on | 999999 |
-| 299287 | drag out | 999999 |
-| 299288 | draw in | 999999 |
-| 299289 | draw out | 999999 |
-| 299290 | drawing card | 999999 |
-| 299291 | drawn-out | 999999 |
-| 299292 | drive around | 999999 |
-| 299293 | drop by the wayside | 999999 |
-| 299294 | drop off | 999999 |
-| 299295 | drouth | 999999 |
-| 299296 | e | 999999 |
-| 299297 | e'er | 999999 |
-| 299298 | each year | 999999 |
-| 299299 | earthnut | 999999 |
-| 299300 | ease off | 999999 |
-| 299301 | ease up | 999999 |
-| 299302 | electric shock | 999999 |
-| 299303 | end-to-end | 999999 |
-| 299304 | esquimau | 999999 |
-| 299305 | esurient | 999999 |
-| 299306 | even out | 999999 |
-| 299307 | even so | 999999 |
-| 299308 | every bit | 999999 |
-| 299309 | every now and then | 999999 |
-| 299310 | every so often | 999999 |
-| 299311 | every which way | 999999 |
-| 299312 | every year | 999999 |
-| 299313 | everyday | 999999 |
-| 299314 | exclamation mark | 999999 |
-| 299315 | extend | 999999 |
-| 299316 | face to face | 999999 |
-| 299317 | face value | 999999 |
-| 299318 | face-to-face | 999999 |
-| 299319 | fag end | 999999 |
-| 299320 | fairish | 999999 |
-| 299321 | fall apart | 999999 |
-| 299322 | fall back | 999999 |
-| 299323 | fall by the wayside | 999999 |
-| 299324 | fall for | 999999 |
-| 299325 | fall out | 999999 |
-| 299326 | fan-assisted oven | 999999 |
-| 299327 | far-flung | 999999 |
-| 299328 | ferdinand i | 999999 |
-| 299329 | fifth wheel | 999999 |
-| 299330 | file away | 999999 |
-| 299331 | fill out | 999999 |
-| 299332 | fill up | 999999 |
-| 299333 | film over | 999999 |
-| 299334 | find out | 999999 |
-| 299335 | fine-tune | 999999 |
-| 299336 | first and last | 999999 |
-| 299337 | first of all | 999999 |
-| 299338 | first off | 999999 |
-| 299339 | fizzy drink | 999999 |
-| 299340 | flection | 999999 |
-| 299341 | flyblown | 999999 |
-| 299342 | fondler | 999999 |
-| 299343 | fool around | 999999 |
-| 299344 | for a while | 999999 |
-| 299345 | for each one | 999999 |
-| 299346 | for free | 999999 |
-| 299347 | for good | 999999 |
-| 299348 | for the first time | 999999 |
-| 299349 | for the moment | 999999 |
-| 299350 | for the most part | 999999 |
-| 299351 | for the time being | 999999 |
-| 299352 | force out | 999999 |
-| 299353 | forth | 999999 |
-| 299354 | free of charge | 999999 |
-| 299355 | french letter | 999999 |
-| 299356 | from each one | 999999 |
-| 299357 | from start to finish | 999999 |
-| 299358 | from time to time | 999999 |
-| 299359 | g | 999999 |
-| 299360 | gadaba | 999999 |
-| 299361 | galvanisation | 999999 |
-| 299362 | gather up | 999999 |
-| 299363 | gear-lever / gearstick | 999999 |
-| 299364 | george bush | 999999 |
-| 299365 | get along | 999999 |
-| 299366 | get around | 999999 |
-| 299367 | get by | 999999 |
-| 299368 | get down | 999999 |
-| 299369 | get hold of | 999999 |
-| 299370 | get in | 999999 |
-| 299371 | get into | 999999 |
-| 299372 | get it | 999999 |
-| 299373 | get off | 999999 |
-| 299374 | get off with someone | 999999 |
-| 299375 | get on | 999999 |
-| 299376 | get out | 999999 |
-| 299377 | get over | 999999 |
-| 299378 | get rid of | 999999 |
-| 299379 | get through | 999999 |
-| 299380 | get up | 999999 |
-| 299381 | give out | 999999 |
-| 299382 | give up | 999999 |
-| 299383 | give way | 999999 |
-| 299384 | give-and-take | 999999 |
-| 299385 | glaze over | 999999 |
-| 299386 | glycogenesis | 999999 |
-| 299387 | go against | 999999 |
-| 299388 | go around | 999999 |
-| 299389 | go away | 999999 |
-| 299390 | go back | 999999 |
-| 299391 | go by | 999999 |
-| 299392 | go down | 999999 |
-| 299393 | go far | 999999 |
-| 299394 | go for | 999999 |
-| 299395 | go into | 999999 |
-| 299396 | go off | 999999 |
-| 299397 | go on | 999999 |
-| 299398 | go out | 999999 |
-| 299399 | go over | 999999 |
-| 299400 | go through | 999999 |
-| 299401 | go up | 999999 |
-| 299402 | gods (the) | 999999 |
-| 299403 | gold rush | 999999 |
-| 299404 | golden syrup | 999999 |
-| 299405 | good will | 999999 |
-| 299406 | gram | 999999 |
-| 299407 | guarnerius | 999999 |
-| 299408 | guggle | 999999 |
-| 299409 | guinea pig | 999999 |
-| 299410 | gujerati | 999999 |
-| 299411 | hans holbein | 999999 |
-| 299412 | heart and soul | 999999 |
-| 299413 | helter-skelter | 999999 |
-| 299414 | high up | 999999 |
-| 299415 | hike up | 999999 |
-| 299416 | hire purchase | 999999 |
-| 299417 | hold back | 999999 |
-| 299418 | hold in | 999999 |
-| 299419 | hold up | 999999 |
-| 299420 | hot seat | 999999 |
-| 299421 | hot up | 999999 |
-| 299422 | house of cards | 999999 |
-| 299423 | hunker down | 999999 |
-| 299424 | hurdle | 999999 |
-| 299425 | i.e. | 999999 |
-| 299426 | iceboat | 999999 |
-| 299427 | id est | 999999 |
-| 299428 | in a beastly manner | 999999 |
-| 299429 | in a flash | 999999 |
-| 299430 | in a way | 999999 |
-| 299431 | in all | 999999 |
-| 299432 | in all likelihood | 999999 |
-| 299433 | in all probability | 999999 |
-| 299434 | in any case | 999999 |
-| 299435 | in brief | 999999 |
-| 299436 | in camera | 999999 |
-| 299437 | in case | 999999 |
-| 299438 | in chorus | 999999 |
-| 299439 | in concert | 999999 |
-| 299440 | in conclusion | 999999 |
-| 299441 | in darkness | 999999 |
-| 299442 | in earnest | 999999 |
-| 299443 | in effect | 999999 |
-| 299444 | in fact | 999999 |
-| 299445 | in front | 999999 |
-| 299446 | in general | 999999 |
-| 299447 | in good order | 999999 |
-| 299448 | in haste | 999999 |
-| 299449 | in no time | 999999 |
-| 299450 | in one case | 999999 |
-| 299451 | in particular | 999999 |
-| 299452 | in person | 999999 |
-| 299453 | in point of fact | 999999 |
-| 299454 | in private | 999999 |
-| 299455 | in reality | 999999 |
-| 299456 | in secret | 999999 |
-| 299457 | in short | 999999 |
-| 299458 | in spades | 999999 |
-| 299459 | in stages | 999999 |
-| 299460 | in tandem | 999999 |
-| 299461 | in that location | 999999 |
-| 299462 | in the beginning | 999999 |
-| 299463 | in the end | 999999 |
-| 299464 | in the first place | 999999 |
-| 299465 | in the long run | 999999 |
-| 299466 | in the main | 999999 |
-| 299467 | in the meantime | 999999 |
-| 299468 | in time | 999999 |
-| 299469 | in turn | 999999 |
-| 299470 | in unison | 999999 |
-| 299471 | in use | 999999 |
-| 299472 | in vain | 999999 |
-| 299473 | inanition | 999999 |
-| 299474 | indo-european | 999999 |
-| 299475 | ironwood tree | 999999 |
-| 299476 | issue forth | 999999 |
-| 299477 | jiggery-pokery | 999999 |
-| 299478 | johann strauss | 999999 |
-| 299479 | john hancock | 999999 |
-| 299480 | john trumbull | 999999 |
-| 299481 | joliot-curie | 999999 |
-| 299482 | jump-start | 999999 |
-| 299483 | juridic | 999999 |
-| 299484 | just about | 999999 |
-| 299485 | just in case | 999999 |
-| 299486 | just now | 999999 |
-| 299487 | justifiedly | 999999 |
-| 299488 | keep back | 999999 |
-| 299489 | keep down | 999999 |
-| 299490 | keep off | 999999 |
-| 299491 | kind of | 999999 |
-| 299492 | knifelike | 999999 |
-| 299493 | knock about | 999999 |
-| 299494 | knock off | 999999 |
-| 299495 | kotar | 999999 |
-| 299496 | lag (usually "old lag") | 999999 |
-| 299497 | lallation | 999999 |
-| 299498 | large-scale | 999999 |
-| 299499 | later on | 999999 |
-| 299500 | lay out | 999999 |
-| 299501 | lead astray | 999999 |
-| 299502 | leap out | 999999 |
-| 299503 | left-hander | 999999 |
-| 299504 | light up | 999999 |
-| 299505 | light-headed | 999999 |
-| 299506 | lighten up | 999999 |
-| 299507 | like a shot | 999999 |
-| 299508 | like kings | 999999 |
-| 299509 | like royalty | 999999 |
-| 299510 | line up | 999999 |
-| 299511 | liquidiser | 999999 |
-| 299512 | little by little | 999999 |
-| 299513 | logic programing | 999999 |
-| 299514 | logic programming | 999999 |
-| 299515 | loose | 999999 |
-| 299516 | loosen up | 999999 |
-| 299517 | love-in-a-mist | 999999 |
-| 299518 | low-set | 999999 |
-| 299519 | low-water mark | 999999 |
-| 299520 | m | 999999 |
-| 299521 | machine language | 999999 |
-| 299522 | mae west | 999999 |
-| 299523 | mahagua | 999999 |
-| 299524 | mahoe | 999999 |
-| 299525 | majagua | 999999 |
-| 299526 | make out | 999999 |
-| 299527 | make up | 999999 |
-| 299528 | malachias | 999999 |
-| 299529 | malted milk | 999999 |
-| 299530 | many-sided | 999999 |
-| 299531 | maraco | 999999 |
-| 299532 | max weber | 999999 |
-| 299533 | meat house | 999999 |
-| 299534 | mentioned in dispatches | 999999 |
-| 299535 | mess up | 999999 |
-| 299536 | mirky | 999999 |
-| 299537 | mobile | 999999 |
-| 299538 | mobile phone | 999999 |
-| 299539 | momently | 999999 |
-| 299540 | monovular | 999999 |
-| 299541 | moon around | 999999 |
-| 299542 | moon blindness | 999999 |
-| 299543 | more and more | 999999 |
-| 299544 | more or less | 999999 |
-| 299545 | most especially | 999999 |
-| 299546 | most importantly | 999999 |
-| 299547 | motorize | 999999 |
-| 299548 | muck up | 999999 |
-| 299549 | muhammad ali | 999999 |
-| 299550 | nag | 999999 |
-| 299551 | nail down | 999999 |
-| 299552 | nancy boy | 999999 |
-| 299553 | naut mi | 999999 |
-| 299554 | nautical mile | 999999 |
-| 299555 | ne'er | 999999 |
-| 299556 | nest egg | 999999 |
-| 299557 | net | 999999 |
-| 299558 | netkeeper | 999999 |
-| 299559 | new deal | 999999 |
-| 299560 | no doubt | 999999 |
-| 299561 | nor'-east | 999999 |
-| 299562 | north-east | 999999 |
-| 299563 | now and again | 999999 |
-| 299564 | now and then | 999999 |
-| 299565 | np | 999999 |
-| 299566 | nutlike | 999999 |
-| 299567 | obscureness | 999999 |
-| 299568 | of a sudden | 999999 |
-| 299569 | of all time | 999999 |
-| 299570 | of course | 999999 |
-| 299571 | of late | 999999 |
-| 299572 | of necessity | 999999 |
-| 299573 | old-hat | 999999 |
-| 299574 | old-timer | 999999 |
-| 299575 | on a lower floor | 999999 |
-| 299576 | on a regular basis | 999999 |
-| 299577 | on an individual basis | 999999 |
-| 299578 | on occasion | 999999 |
-| 299579 | on purpose | 999999 |
-| 299580 | on the back foot | 999999 |
-| 299581 | on the button | 999999 |
-| 299582 | on the contrary | 999999 |
-| 299583 | on the dot | 999999 |
-| 299584 | on the face of it | 999999 |
-| 299585 | on the nose | 999999 |
-| 299586 | on the q.t. | 999999 |
-| 299587 | on the qt | 999999 |
-| 299588 | on the spur of the moment | 999999 |
-| 299589 | on the trot | 999999 |
-| 299590 | on the whole | 999999 |
-| 299591 | once again | 999999 |
-| 299592 | once in a while | 999999 |
-| 299593 | once more | 999999 |
-| 299594 | one after another | 999999 |
-| 299595 | one at a time | 999999 |
-| 299596 | one by one | 999999 |
-| 299597 | one time | 999999 |
-| 299598 | one-sided | 999999 |
-| 299599 | only if | 999999 |
-| 299600 | only when | 999999 |
-| 299601 | open up | 999999 |
-| 299602 | or else | 999999 |
-| 299603 | or so | 999999 |
-| 299604 | order of magnitude | 999999 |
-| 299605 | other than | 999999 |
-| 299606 | out of doors | 999999 |
-| 299607 | over again | 999999 |
-| 299608 | over and over | 999999 |
-| 299609 | over and over again | 999999 |
-| 299610 | overcloud | 999999 |
-| 299611 | overstrung | 999999 |
-| 299612 | paki shop | 999999 |
-| 299613 | pass off | 999999 |
-| 299614 | pass on | 999999 |
-| 299615 | pass out | 999999 |
-| 299616 | pay off | 999999 |
-| 299617 | peck | 999999 |
-| 299618 | peel off | 999999 |
-| 299619 | pelican crossing | 999999 |
-| 299620 | perverting the course of justice | 999999 |
-| 299621 | peter out | 999999 |
-| 299622 | philip ii | 999999 |
-| 299623 | pick at | 999999 |
-| 299624 | pick up | 999999 |
-| 299625 | pile up | 999999 |
-| 299626 | pin down | 999999 |
-| 299627 | piquance | 999999 |
-| 299628 | piquantness | 999999 |
-| 299629 | plain flour | 999999 |
-| 299630 | play around | 999999 |
-| 299631 | play out | 999999 |
-| 299632 | pleach | 999999 |
-| 299633 | pm | 999999 |
-| 299634 | pocket-size | 999999 |
-| 299635 | pocket-sized | 999999 |
-| 299636 | point out | 999999 |
-| 299637 | point-blank | 999999 |
-| 299638 | polish off | 999999 |
-| 299639 | pop out | 999999 |
-| 299640 | pour | 999999 |
-| 299641 | pour out | 999999 |
-| 299642 | president adams | 999999 |
-| 299643 | president bush | 999999 |
-| 299644 | president harrison | 999999 |
-| 299645 | president johnson | 999999 |
-| 299646 | president roosevelt | 999999 |
-| 299647 | press out | 999999 |
-| 299648 | prince albert | 999999 |
-| 299649 | principle | 999999 |
-| 299650 | puff up | 999999 |
-| 299651 | pull back | 999999 |
-| 299652 | pull off | 999999 |
-| 299653 | pullulate | 999999 |
-| 299654 | pulverisation | 999999 |
-| 299655 | puss | 999999 |
-| 299656 | put aside | 999999 |
-| 299657 | put away | 999999 |
-| 299658 | put down | 999999 |
-| 299659 | put forward | 999999 |
-| 299660 | put in | 999999 |
-| 299661 | put on | 999999 |
-| 299662 | put out | 999999 |
-| 299663 | put up | 999999 |
-| 299664 | rabbit warren | 999999 |
-| 299665 | rack up | 999999 |
-| 299666 | ram down | 999999 |
-| 299667 | reach out | 999999 |
-| 299668 | reasonless | 999999 |
-| 299669 | red coral | 999999 |
-| 299670 | red top | 999999 |
-| 299671 | red-faced | 999999 |
-| 299672 | red-hot | 999999 |
-| 299673 | release on licence | 999999 |
-| 299674 | rely on | 999999 |
-| 299675 | retributory | 999999 |
-| 299676 | retroflection | 999999 |
-| 299677 | retroflexion | 999999 |
-| 299678 | revolve around | 999999 |
-| 299679 | rh | 999999 |
-| 299680 | richard burton | 999999 |
-| 299681 | right away | 999999 |
-| 299682 | rigour | 999999 |
-| 299683 | rise up | 999999 |
-| 299684 | roll up | 999999 |
-| 299685 | rose-colored | 999999 |
-| 299686 | rough-cut | 999999 |
-| 299687 | round off | 999999 |
-| 299688 | rule out | 999999 |
-| 299689 | run down | 999999 |
-| 299690 | run into | 999999 |
-| 299691 | run off | 999999 |
-| 299692 | run out | 999999 |
-| 299693 | run up | 999999 |
-| 299694 | saccharify | 999999 |
-| 299695 | saint nicholas | 999999 |
-| 299696 | samuel butler | 999999 |
-| 299697 | sandwich cake or sandwich | 999999 |
-| 299698 | santa ana | 999999 |
-| 299699 | sapless | 999999 |
-| 299700 | screak | 999999 |
-| 299701 | screaky | 999999 |
-| 299702 | screw up | 999999 |
-| 299703 | self-contradictory | 999999 |
-| 299704 | self-generated | 999999 |
-| 299705 | self-interest | 999999 |
-| 299706 | self-love | 999999 |
-| 299707 | set aside | 999999 |
-| 299708 | set down | 999999 |
-| 299709 | set in | 999999 |
-| 299710 | set off | 999999 |
-| 299711 | set up | 999999 |
-| 299712 | settle down | 999999 |
-| 299713 | severalty | 999999 |
-| 299714 | sexual love | 999999 |
-| 299715 | shake up | 999999 |
-| 299716 | shepard | 999999 |
-| 299717 | shut off | 999999 |
-| 299718 | side by side | 999999 |
-| 299719 | silvern | 999999 |
-| 299720 | sincerely yours | 999999 |
-| 299721 | skim off | 999999 |
-| 299722 | skim over | 999999 |
-| 299723 | skirting board | 999999 |
-| 299724 | skreak | 999999 |
-| 299725 | slack water | 999999 |
-| 299726 | sleeping beauty | 999999 |
-| 299727 | slick up | 999999 |
-| 299728 | slow down | 999999 |
-| 299729 | slow up | 999999 |
-| 299730 | smarten up | 999999 |
-| 299731 | snake pit | 999999 |
-| 299732 | snot-nosed | 999999 |
-| 299733 | so far | 999999 |
-| 299734 | soft soap | 999999 |
-| 299735 | sort of | 999999 |
-| 299736 | sou'-east | 999999 |
-| 299737 | sou'west | 999999 |
-| 299738 | south-east | 999999 |
-| 299739 | south-west | 999999 |
-| 299740 | spellbind | 999999 |
-| 299741 | spend a penny | 999999 |
-| 299742 | spill over | 999999 |
-| 299743 | spit out | 999999 |
-| 299744 | sponge down | 999999 |
-| 299745 | spongelike | 999999 |
-| 299746 | spread out | 999999 |
-| 299747 | spruce up | 999999 |
-| 299748 | spue | 999999 |
-| 299749 | square go | 999999 |
-| 299750 | squeeze out | 999999 |
-| 299751 | stalking-horse | 999999 |
-| 299752 | stand for | 999999 |
-| 299753 | stand out | 999999 |
-| 299754 | stand up | 999999 |
-| 299755 | step by step | 999999 |
-| 299756 | stepping down | 999999 |
-| 299757 | sticky wicket | 999999 |
-| 299758 | stir up | 999999 |
-| 299759 | stock-still | 999999 |
-| 299760 | stool pigeon | 999999 |
-| 299761 | straight off | 999999 |
-| 299762 | straighten out | 999999 |
-| 299763 | straw man | 999999 |
-| 299764 | stretch out | 999999 |
-| 299765 | strike out | 999999 |
-| 299766 | strong flour | 999999 |
-| 299767 | stymy | 999999 |
-| 299768 | suck in | 999999 |
-| 299769 | suck up | 999999 |
-| 299770 | sugar snap pea | 999999 |
-| 299771 | sun cream | 999999 |
-| 299772 | sweep away | 999999 |
-| 299773 | tail end | 999999 |
-| 299774 | take after | 999999 |
-| 299775 | take apart | 999999 |
-| 299776 | take away | 999999 |
-| 299777 | take back | 999999 |
-| 299778 | take in | 999999 |
-| 299779 | take off | 999999 |
-| 299780 | take on | 999999 |
-| 299781 | take out | 999999 |
-| 299782 | take over | 999999 |
-| 299783 | take stock | 999999 |
-| 299784 | take up | 999999 |
-| 299785 | taper off | 999999 |
-| 299786 | tauten | 999999 |
-| 299787 | that is to say | 999999 |
-| 299788 | the right way | 999999 |
-| 299789 | theme song | 999999 |
-| 299790 | then again | 999999 |
-| 299791 | think of | 999999 |
-| 299792 | thomas hart benton | 999999 |
-| 299793 | thomas wolfe | 999999 |
-| 299794 | thou | 999999 |
-| 299795 | thousand times | 999999 |
-| 299796 | thousand-fold | 999999 |
-| 299797 | three times | 999999 |
-| 299798 | through and through | 999999 |
-| 299799 | through with | 999999 |
-| 299800 | throw in | 999999 |
-| 299801 | throw in the towel | 999999 |
-| 299802 | throw out | 999999 |
-| 299803 | throw up | 999999 |
-| 299804 | thus far | 999999 |
-| 299805 | tick over | 999999 |
-| 299806 | til now | 999999 |
-| 299807 | time and again | 999999 |
-| 299808 | time and time again | 999999 |
-| 299809 | to a fault | 999999 |
-| 299810 | to a great extent | 999999 |
-| 299811 | to a greater extent | 999999 |
-| 299812 | to a lesser extent | 999999 |
-| 299813 | to a lower place | 999999 |
-| 299814 | to and fro | 999999 |
-| 299815 | to be sure | 999999 |
-| 299816 | to begin with | 999999 |
-| 299817 | to each one | 999999 |
-| 299818 | to order | 999999 |
-| 299819 | to the contrary | 999999 |
-| 299820 | to the highest degree | 999999 |
-| 299821 | to wit | 999999 |
-| 299822 | together with | 999999 |
-| 299823 | tone down | 999999 |
-| 299824 | too soon | 999999 |
-| 299825 | top off | 999999 |
-| 299826 | touch on | 999999 |
-| 299827 | tout ensemble | 999999 |
-| 299828 | trip out | 999999 |
-| 299829 | turn a loss | 999999 |
-| 299830 | turn around | 999999 |
-| 299831 | turn away | 999999 |
-| 299832 | turn back | 999999 |
-| 299833 | turn down | 999999 |
-| 299834 | turn on | 999999 |
-| 299835 | turn out | 999999 |
-| 299836 | turn over | 999999 |
-| 299837 | turn up | 999999 |
-| 299838 | tutelo | 999999 |
-| 299839 | tyrannise | 999999 |
-| 299840 | unbiassed | 999999 |
-| 299841 | unbrace | 999999 |
-| 299842 | uncloak | 999999 |
-| 299843 | uncontaminating | 999999 |
-| 299844 | underbred | 999999 |
-| 299845 | undestroyable | 999999 |
-| 299846 | undo | 999999 |
-| 299847 | unfirm | 999999 |
-| 299848 | until now | 999999 |
-| 299849 | up and down | 999999 |
-| 299850 | up to now | 999999 |
-| 299851 | upper limit | 999999 |
-| 299852 | vapourous | 999999 |
-| 299853 | vauntingly | 999999 |
-| 299854 | vermiculate | 999999 |
-| 299855 | very fast | 999999 |
-| 299856 | very much | 999999 |
-| 299857 | vindicatory | 999999 |
-| 299858 | virgin mary | 999999 |
-| 299859 | visible speech | 999999 |
-| 299860 | viz. | 999999 |
-| 299861 | voraciousness | 999999 |
-| 299862 | vote down | 999999 |
-| 299863 | waggery | 999999 |
-| 299864 | wain | 999999 |
-| 299865 | walk around | 999999 |
-| 299866 | walk out | 999999 |
-| 299867 | ward off | 999999 |
-| 299868 | warm up | 999999 |
-| 299869 | wash out | 999999 |
-| 299870 | water level | 999999 |
-| 299871 | water-color | 999999 |
-| 299872 | water-colour | 999999 |
-| 299873 | wateriness | 999999 |
-| 299874 | web | 999999 |
-| 299875 | weighed down | 999999 |
-| 299876 | well-formed | 999999 |
-| 299877 | well-nigh | 999999 |
-| 299878 | well-off | 999999 |
-| 299879 | what is more | 999999 |
-| 299880 | william cowper | 999999 |
-| 299881 | william gilbert | 999999 |
-| 299882 | william pitt | 999999 |
-| 299883 | william seward burroughs | 999999 |
-| 299884 | willy-nilly | 999999 |
-| 299885 | winnow out | 999999 |
-| 299886 | wipe out | 999999 |
-| 299887 | wise up | 999999 |
-| 299888 | with-it | 999999 |
-| 299889 | without doubt | 999999 |
-| 299890 | won ton | 999999 |
-| 299891 | word for word | 999999 |
-| 299892 | work up | 999999 |
-| 299893 | world-wide | 999999 |
-| 299894 | wrap up | 999999 |
-| 299895 | wrapped | 999999 |
-| 299896 | wright | 999999 |
-| 299897 | write-off | 999999 |
-| 299898 | x | 999999 |
-| 299899 | yahoo | 999999 |
-| 299900 | yea | 999999 |
-| 299901 | yellow jack | 999999 |
+| 299062 | 0 | 999999 |
+| 299063 | 0th | 999999 |
+| 299064 | 1 | 999999 |
+| 299065 | 1st | 999999 |
+| 299066 | 1th | 999999 |
+| 299067 | 2 | 999999 |
+| 299068 | 2nd | 999999 |
+| 299069 | 2th | 999999 |
+| 299070 | 3 | 999999 |
+| 299071 | 3rd | 999999 |
+| 299072 | 3th | 999999 |
+| 299073 | 4 | 999999 |
+| 299074 | 4th | 999999 |
+| 299075 | 5 | 999999 |
+| 299076 | 5th | 999999 |
+| 299077 | 6 | 999999 |
+| 299078 | 6th | 999999 |
+| 299079 | 7 | 999999 |
+| 299080 | 7th | 999999 |
+| 299081 | 8 | 999999 |
+| 299082 | 8th | 999999 |
+| 299083 | 9 | 999999 |
+| 299084 | 9th | 999999 |
+| 299085 | a bit | 999999 |
+| 299086 | a cappella | 999999 |
+| 299087 | a good deal | 999999 |
+| 299088 | a great deal | 999999 |
+| 299089 | a little | 999999 |
+| 299090 | a lot | 999999 |
+| 299091 | a trifle | 999999 |
+| 299092 | a-bad-good-loser | 999999 |
+| 299093 | a-baker-s-dozen | 999999 |
+| 299094 | a-bee-in-one-s-bonnet | 999999 |
+| 299095 | a-blessing-in-disguise | 999999 |
+| 299096 | a-bolt-from-the-blue | 999999 |
+| 299097 | a-bomb | 999999 |
+| 299098 | a-bone-of-contention | 999999 |
+| 299099 | a-change-of-heart | 999999 |
+| 299100 | a-chapter-of-accidents | 999999 |
+| 299101 | a-clean-bill-of-health | 999999 |
+| 299102 | a-clean-slate | 999999 |
+| 299103 | a-cold-sweat | 999999 |
+| 299104 | a-cut-above | 999999 |
+| 299105 | a-dog-s-life | 999999 |
+| 299106 | a-far-cry | 999999 |
+| 299107 | a-feather-in-one-s-cap | 999999 |
+| 299108 | a-few | 999999 |
+| 299109 | a-fine-tooth-comb | 999999 |
+| 299110 | a-flat | 999999 |
+| 299111 | a-fly-in-the-ointment | 999999 |
+| 299112 | a-free-hand | 999999 |
+| 299113 | a-good-deal-a-great-deal | 999999 |
+| 299114 | a-good-job | 999999 |
+| 299115 | a-hard-time-of-it | 999999 |
+| 299116 | a-heavy-heart | 999999 |
+| 299117 | a-k-a | 999999 |
+| 299118 | a-level | 999999 |
+| 299119 | a-likely-story | 999999 |
+| 299120 | a-little | 999999 |
+| 299121 | a-long-haul | 999999 |
+| 299122 | a-lot | 999999 |
+| 299123 | a-man-of-means | 999999 |
+| 299124 | a-matter-of-course | 999999 |
+| 299125 | a-matter-of-opinion | 999999 |
+| 299126 | a-month-of-sundays | 999999 |
+| 299127 | a-near-miss | 999999 |
+| 299128 | a-need-for | 999999 |
+| 299129 | a-pain-in-the-neck | 999999 |
+| 299130 | a-put-up-job | 999999 |
+| 299131 | a-race-against-time | 999999 |
+| 299132 | a-raw-deal | 999999 |
+| 299133 | a-road | 999999 |
+| 299134 | a-sharp | 999999 |
+| 299135 | a-shot-in-the-dark | 999999 |
+| 299136 | a-show-of-hands | 999999 |
+| 299137 | a-smack-on-the-cheek | 999999 |
+| 299138 | a-sporting-chance | 999999 |
+| 299139 | a-square-deal | 999999 |
+| 299140 | a-stone-s-throw | 999999 |
+| 299141 | a-storm-in-a-teacup | 999999 |
+| 299142 | a-straight-fight | 999999 |
+| 299143 | a-sweet-tooth | 999999 |
+| 299144 | a-tall-order | 999999 |
+| 299145 | a-tall-story | 999999 |
+| 299146 | a-tight-corner-spot | 999999 |
+| 299147 | a-to-z | 999999 |
+| 299148 | a-touch | 999999 |
+| 299149 | a-trick-of-the-trade | 999999 |
+| 299150 | a-week-last-friday-etc | 999999 |
+| 299151 | a-week-today-tomorrow | 999999 |
+| 299152 | a.k.a. | 999999 |
+| 299153 | aalii | 999999 |
+| 299154 | aardwolves | 999999 |
+| 299155 | ab initio | 999999 |
+| 299156 | abamp | 999999 |
+| 299157 | abampere | 999999 |
+| 299158 | abbatial | 999999 |
+| 299159 | Abbevillian | 999999 |
+| 299160 | abbreviator | 999999 |
+| 299161 | abcoulomb | 999999 |
+| 299162 | abdicator | 999999 |
+| 299163 | abdominous | 999999 |
+| 299164 | abduce | 999999 |
+| 299165 | abducent | 999999 |
+| 299166 | abelmosk | 999999 |
+| 299167 | aberrance | 999999 |
+| 299168 | aberrancy | 999999 |
+| 299169 | abessive | 999999 |
+| 299170 | abfarad | 999999 |
+| 299171 | abhenry | 999999 |
+| 299172 | abhorrer | 999999 |
+| 299173 | abidance | 999999 |
+| 299174 | abide-by | 999999 |
+| 299175 | abiogeneses | 999999 |
+| 299176 | abiogenetic | 999999 |
+| 299177 | abioses | 999999 |
+| 299178 | abiosis | 999999 |
+| 299179 | abjuratory | 999999 |
+| 299180 | abjurer | 999999 |
+| 299181 | ablate | 999999 |
+| 299182 | able-bodied | 999999 |
+| 299183 | abmho | 999999 |
+| 299184 | Abnaki | 999999 |
+| 299185 | abnegate | 999999 |
+| 299186 | abnegator | 999999 |
+| 299187 | abnormity | 999999 |
+| 299188 | abohm | 999999 |
+| 299189 | abomasa | 999999 |
+| 299190 | abominator | 999999 |
+| 299191 | aborning | 999999 |
+| 299192 | aborticide | 999999 |
+| 299193 | aboulia | 999999 |
+| 299194 | about-face | 999999 |
+| 299195 | above all | 999999 |
+| 299196 | above-all | 999999 |
+| 299197 | above-board | 999999 |
+| 299198 | above-someone-s-head | 999999 |
+| 299199 | abradant | 999999 |
+| 299200 | abranchiate | 999999 |
+| 299201 | abreact | 999999 |
+| 299202 | abridger | 999999 |
+| 299203 | abroach | 999999 |
+| 299204 | abrogator | 999999 |
+| 299205 | abscind | 999999 |
+| 299206 | abscise | 999999 |
+| 299207 | absent-minded | 999999 |
+| 299208 | absent-mindedly | 999999 |
+| 299209 | absent-mindedness | 999999 |
+| 299210 | absentee-landlord | 999999 |
+| 299211 | absinthism | 999999 |
+| 299212 | absolutistic | 999999 |
+| 299213 | absolutization | 999999 |
+| 299214 | absolutize | 999999 |
+| 299215 | absonant | 999999 |
+| 299216 | absorbefacient | 999999 |
+| 299217 | absorptance | 999999 |
+| 299218 | absquatulate | 999999 |
+| 299219 | abstemiously | 999999 |
+| 299220 | abstergent | 999999 |
+| 299221 | abstracter | 999999 |
+| 299222 | abstriction | 999999 |
+| 299223 | abstruseness | 999999 |
+| 299224 | Abukir | 999999 |
+| 299225 | abulia | 999999 |
+| 299226 | abulic | 999999 |
+| 299227 | abuttal | 999999 |
+| 299228 | abutter | 999999 |
+| 299229 | abvolt | 999999 |
+| 299230 | abwatt | 999999 |
+| 299231 | abysm | 999999 |
+| 299232 | academic-year | 999999 |
+| 299233 | academism | 999999 |
+| 299234 | acaleph | 999999 |
+| 299235 | acalephs | 999999 |
+| 299236 | acanthaceous | 999999 |
+| 299237 | acanthocephalan | 999999 |
+| 299238 | acanthoid | 999999 |
+| 299239 | acanthopterygian | 999999 |
+| 299240 | acanthous | 999999 |
+| 299241 | acariases | 999999 |
+| 299242 | acariasis | 999999 |
+| 299243 | acarid | 999999 |
+| 299244 | acaroid | 999999 |
+| 299245 | acarpous | 999999 |
+| 299246 | acarus | 999999 |
+| 299247 | acatalectic | 999999 |
+| 299248 | acaudal | 999999 |
+| 299249 | acaulescent | 999999 |
+| 299250 | accedence | 999999 |
+| 299251 | accelerandi | 999999 |
+| 299252 | acceptant | 999999 |
+| 299253 | access-code | 999999 |
+| 299254 | accessary | 999999 |
+| 299255 | accessibleness | 999999 |
+| 299256 | accessional | 999999 |
+| 299257 | acciaccatura | 999999 |
+| 299258 | accidence | 999999 |
+| 299259 | accidie | 999999 |
+| 299260 | accipitrine | 999999 |
+| 299261 | acclamatory | 999999 |
+| 299262 | acclivitous | 999999 |
+| 299263 | acclivity | 999999 |
+| 299264 | accommodationism | 999999 |
+| 299265 | accompanyist | 999999 |
+| 299266 | according-to | 999999 |
+| 299267 | accoucheur | 999999 |
+| 299268 | account-for | 999999 |
+| 299269 | accountableness | 999999 |
+| 299270 | accountably | 999999 |
+| 299271 | accouter | 999999 |
+| 299272 | accouterment | 999999 |
+| 299273 | accoutre | 999999 |
+| 299274 | accrescent | 999999 |
+| 299275 | accumbent | 999999 |
+| 299276 | accurateness | 999999 |
+| 299277 | accusal | 999999 |
+| 299278 | accusatorial | 999999 |
+| 299279 | accustomed-to | 999999 |
+| 299280 | acdbentity | 999999 |
+| 299281 | Aceldama | 999999 |
+| 299282 | acentric | 999999 |
+| 299283 | acephalous | 999999 |
+| 299284 | acerate | 999999 |
+| 299285 | acerb | 999999 |
+| 299286 | acerbate | 999999 |
+| 299287 | acerose | 999999 |
+| 299288 | acervate | 999999 |
+| 299289 | acescent | 999999 |
+| 299290 | acetabula | 999999 |
+| 299291 | acetanilide | 999999 |
+| 299292 | acetify | 999999 |
+| 299293 | acetonic | 999999 |
+| 299294 | acetophenetidin | 999999 |
+| 299295 | acetous | 999999 |
+| 299296 | acetum | 999999 |
+| 299297 | acetylate | 999999 |
+| 299298 | Achernar | 999999 |
+| 299299 | achiness | 999999 |
+| 299300 | Achitophel | 999999 |
+| 299301 | achlamydeous | 999999 |
+| 299302 | achlorhydria | 999999 |
+| 299303 | achondrite | 999999 |
+| 299304 | achromat | 999999 |
+| 299305 | achromatically | 999999 |
+| 299306 | achromaticity | 999999 |
+| 299307 | achromatin | 999999 |
+| 299308 | achromatism | 999999 |
+| 299309 | achromatize | 999999 |
+| 299310 | achromatous | 999999 |
+| 299311 | achromic | 999999 |
+| 299312 | acicula | 999999 |
+| 299313 | aciculate | 999999 |
+| 299314 | aciculum | 999999 |
+| 299315 | acid-rain | 999999 |
+| 299316 | acidimeter | 999999 |
+| 299317 | acidimetry | 999999 |
+| 299318 | acidness | 999999 |
+| 299319 | acidophil | 999999 |
+| 299320 | acidulate | 999999 |
+| 299321 | acidulent | 999999 |
+| 299322 | acierate | 999999 |
+| 299323 | acinaciform | 999999 |
+| 299324 | aciniform | 999999 |
+| 299325 | acinus | 999999 |
+| 299326 | acknowledgeable | 999999 |
+| 299327 | acnode | 999999 |
+| 299328 | acosmism | 999999 |
+| 299329 | acotyledon | 999999 |
+| 299330 | acridity | 999999 |
+| 299331 | acriflavine | 999999 |
+| 299332 | Acrilan | 999999 |
+| 299333 | acrocarpous | 999999 |
+| 299334 | acrodont | 999999 |
+| 299335 | acrogen | 999999 |
+| 299336 | acrolith | 999999 |
+| 299337 | acroliths | 999999 |
+| 299338 | acromia | 999999 |
+| 299339 | acronymic | 999999 |
+| 299340 | acronymous | 999999 |
+| 299341 | acropetal | 999999 |
+| 299342 | acrophobic | 999999 |
+| 299343 | acrospire | 999999 |
+| 299344 | across-the-board | 999999 |
+| 299345 | acroter | 999999 |
+| 299346 | acroteria | 999999 |
+| 299347 | acroterion | 999999 |
+| 299348 | act up | 999999 |
+| 299349 | act-as | 999999 |
+| 299350 | act-on | 999999 |
+| 299351 | act-on-behalf-of-act-for | 999999 |
+| 299352 | act-out | 999999 |
+| 299353 | act-up | 999999 |
+| 299354 | actable | 999999 |
+| 299355 | actinal | 999999 |
+| 299356 | actinism | 999999 |
+| 299357 | actinoid | 999999 |
+| 299358 | actinometer | 999999 |
+| 299359 | actinomycoses | 999999 |
+| 299360 | actinon | 999999 |
+| 299361 | actinopod | 999999 |
+| 299362 | actinotherapy | 999999 |
+| 299363 | actinouranium | 999999 |
+| 299364 | actinozoan | 999999 |
+| 299365 | action man | 999999 |
+| 299366 | action-replay | 999999 |
+| 299367 | actionably | 999999 |
+| 299368 | actionless | 999999 |
+| 299369 | activistic | 999999 |
+| 299370 | actuarily | 999999 |
+| 299371 | acuate | 999999 |
+| 299372 | aculeate | 999999 |
+| 299373 | aculei | 999999 |
+| 299374 | aculeus | 999999 |
+| 299375 | acutance | 999999 |
+| 299376 | acute-angle | 999999 |
+| 299377 | ad-hoc | 999999 |
+| 299378 | ad-lib | 999999 |
+| 299379 | adactylous | 999999 |
+| 299380 | adamance | 999999 |
+| 299381 | adamancy | 999999 |
+| 299382 | adamsite | 999999 |
+| 299383 | Adapa | 999999 |
+| 299384 | adaptational | 999999 |
+| 299385 | add up | 999999 |
+| 299386 | add-insult-to-injury | 999999 |
+| 299387 | add-on | 999999 |
+| 299388 | add-up | 999999 |
+| 299389 | addible | 999999 |
+| 299390 | Addisonian | 999999 |
+| 299391 | additament | 999999 |
+| 299392 | additory | 999999 |
+| 299393 | addlebrained | 999999 |
+| 299394 | Addressograph | 999999 |
+| 299395 | Addressographs | 999999 |
+| 299396 | adduceable | 999999 |
+| 299397 | adducer | 999999 |
+| 299398 | adducible | 999999 |
+| 299399 | ademption | 999999 |
+| 299400 | adenectomy | 999999 |
+| 299401 | adenitis | 999999 |
+| 299402 | adequateness | 999999 |
+| 299403 | adermin | 999999 |
+| 299404 | adessive | 999999 |
+| 299405 | Adhara | 999999 |
+| 299406 | adhibit | 999999 |
+| 299407 | adiaphorism | 999999 |
+| 299408 | adiaphorous | 999999 |
+| 299409 | adiathermancy | 999999 |
+| 299410 | adjudgement | 999999 |
+| 299411 | adjudgment | 999999 |
+| 299412 | adjuration | 999999 |
+| 299413 | adjuratory | 999999 |
+| 299414 | adjutancy | 999999 |
+| 299415 | admass | 999999 |
+| 299416 | admeasure | 999999 |
+| 299417 | adminicle | 999999 |
+| 299418 | administrable | 999999 |
+| 299419 | administrant | 999999 |
+| 299420 | admirability | 999999 |
+| 299421 | admirableness | 999999 |
+| 299422 | admissibleness | 999999 |
+| 299423 | admissibly | 999999 |
+| 299424 | admissive | 999999 |
+| 299425 | admix | 999999 |
+| 299426 | admonisher | 999999 |
+| 299427 | Adonic | 999999 |
+| 299428 | adscititious | 999999 |
+| 299429 | adscription | 999999 |
+| 299430 | adularia | 999999 |
+| 299431 | adulate | 999999 |
+| 299432 | adulator | 999999 |
+| 299433 | adulterator | 999999 |
+| 299434 | adulterine | 999999 |
+| 299435 | adumbral | 999999 |
+| 299436 | adust | 999999 |
+| 299437 | adversaria | 999999 |
+| 299438 | adversative | 999999 |
+| 299439 | advertence | 999999 |
+| 299440 | advertent | 999999 |
+| 299441 | advisably | 999999 |
+| 299442 | advise | 999999 |
+| 299443 | adynamia | 999999 |
+| 299444 | adyta | 999999 |
+| 299445 | aecia | 999999 |
+| 299446 | aeciospore | 999999 |
+| 299447 | aecium | 999999 |
+| 299448 | Aegospotami | 999999 |
+| 299449 | aegrotat | 999999 |
+| 299450 | aeneous | 999999 |
+| 299451 | Aeolia | 999999 |
+| 299452 | Aeolis | 999999 |
+| 299453 | aeriform | 999999 |
+| 299454 | aerify | 999999 |
+| 299455 | aerobe | 999999 |
+| 299456 | aerobiology | 999999 |
+| 299457 | aerobioses | 999999 |
+| 299458 | aerobiosis | 999999 |
+| 299459 | aerodynamical | 999999 |
+| 299460 | aeroembolism | 999999 |
+| 299461 | aerogram | 999999 |
+| 299462 | aerogramme | 999999 |
+| 299463 | aerograph | 999999 |
+| 299464 | aerographs | 999999 |
+| 299465 | aerography | 999999 |
+| 299466 | aeromancy | 999999 |
+| 299467 | aeromechanic | 999999 |
+| 299468 | aerometeorograph | 999999 |
+| 299469 | aerometeorographs | 999999 |
+| 299470 | aerometer | 999999 |
+| 299471 | aerometry | 999999 |
+| 299472 | aeroneuroses | 999999 |
+| 299473 | aeroneurosis | 999999 |
+| 299474 | aeropause | 999999 |
+| 299475 | aerophagia | 999999 |
+| 299476 | aerophobia | 999999 |
+| 299477 | aerophone | 999999 |
+| 299478 | aerophyte | 999999 |
+| 299479 | aerosphere | 999999 |
+| 299480 | aerostation | 999999 |
+| 299481 | Aeschylean | 999999 |
+| 299482 | Aesopian | 999999 |
+| 299483 | Aesopic | 999999 |
+| 299484 | aestivate | 999999 |
+| 299485 | affectless | 999999 |
+| 299486 | affectlessness | 999999 |
+| 299487 | affenpinscher | 999999 |
+| 299488 | affettuoso | 999999 |
+| 299489 | affinal | 999999 |
+| 299490 | affinitive | 999999 |
+| 299491 | affirmable | 999999 |
+| 299492 | affirmant | 999999 |
+| 299493 | affirmative-action | 999999 |
+| 299494 | affirmatory | 999999 |
+| 299495 | affirmer | 999999 |
+| 299496 | afflux | 999999 |
+| 299497 | afforest | 999999 |
+| 299498 | affranchise | 999999 |
+| 299499 | affricative | 999999 |
+| 299500 | affusion | 999999 |
+| 299501 | afreet | 999999 |
+| 299502 | african-american | 999999 |
+| 299503 | Africander | 999999 |
+| 299504 | Africanize | 999999 |
+| 299505 | Afrikander | 999999 |
+| 299506 | afrit | 999999 |
+| 299507 | Afrocentrist | 999999 |
+| 299508 | after a fashion | 999999 |
+| 299509 | after-a-fashion | 999999 |
+| 299510 | after-all | 999999 |
+| 299511 | after-effect | 999999 |
+| 299512 | afterbirths | 999999 |
+| 299513 | afterclap | 999999 |
+| 299514 | afterdamp | 999999 |
+| 299515 | afterdeck | 999999 |
+| 299516 | aftergrowth | 999999 |
+| 299517 | aftergrowths | 999999 |
+| 299518 | afterguard | 999999 |
+| 299519 | afterheat | 999999 |
+| 299520 | aftermost | 999999 |
+| 299521 | aftersensation | 999999 |
+| 299522 | aftershaft | 999999 |
+| 299523 | aftertime | 999999 |
+| 299524 | aftmost | 999999 |
+| 299525 | again and again | 999999 |
+| 299526 | against the clock | 999999 |
+| 299527 | against time | 999999 |
+| 299528 | agallochs | 999999 |
+| 299529 | agamete | 999999 |
+| 299530 | agamogeneses | 999999 |
+| 299531 | agamogenesis | 999999 |
+| 299532 | agar-agar | 999999 |
+| 299533 | agateware | 999999 |
+| 299534 | agcy | 999999 |
+| 299535 | age-group | 999999 |
+| 299536 | age-old | 999999 |
+| 299537 | ageneses | 999999 |
+| 299538 | Aggeus | 999999 |
+| 299539 | agglutinogen | 999999 |
+| 299540 | aggrade | 999999 |
+| 299541 | aggrandizer | 999999 |
+| 299542 | aggravator | 999999 |
+| 299543 | aggrievement | 999999 |
+| 299544 | agileness | 999999 |
+| 299545 | agiotage | 999999 |
+| 299546 | agist | 999999 |
+| 299547 | agleam | 999999 |
+| 299548 | agley | 999999 |
+| 299549 | aglimmer | 999999 |
+| 299550 | aglitter | 999999 |
+| 299551 | agminate | 999999 |
+| 299552 | agnail | 999999 |
+| 299553 | agnomen | 999999 |
+| 299554 | agonic | 999999 |
+| 299555 | agony-aunt | 999999 |
+| 299556 | agorae | 999999 |
+| 299557 | agoraphobe | 999999 |
+| 299558 | agraffe | 999999 |
+| 299559 | agranulocytoses | 999999 |
+| 299560 | agrapha | 999999 |
+| 299561 | agribusinessman | 999999 |
+| 299562 | agribusinessmen | 999999 |
+| 299563 | agrobiology | 999999 |
+| 299564 | agrology | 999999 |
+| 299565 | agrostology | 999999 |
+| 299566 | agueweed | 999999 |
+| 299567 | aguish | 999999 |
+| 299568 | ahchoo | 999999 |
+| 299569 | ahead of time | 999999 |
+| 299570 | Ahvenanmaa | 999999 |
+| 299571 | Aidoneus | 999999 |
+| 299572 | AIDSes | 999999 |
+| 299573 | aiglet | 999999 |
+| 299574 | aigret | 999999 |
+| 299575 | aiguillette | 999999 |
+| 299576 | ailurophile | 999999 |
+| 299577 | ailurophobe | 999999 |
+| 299578 | ain-t | 999999 |
+| 299579 | air out | 999999 |
+| 299580 | air-conditioned | 999999 |
+| 299581 | air-conditioner | 999999 |
+| 299582 | air-conditioning | 999999 |
+| 299583 | air-force | 999999 |
+| 299584 | air-hostess | 999999 |
+| 299585 | air-letter | 999999 |
+| 299586 | air-pollution | 999999 |
+| 299587 | air-pump | 999999 |
+| 299588 | air-raid | 999999 |
+| 299589 | air-steward | 999999 |
+| 299590 | air-strike | 999999 |
+| 299591 | air-tight | 999999 |
+| 299592 | aircraft-carrier | 999999 |
+| 299593 | aircraftmen | 999999 |
+| 299594 | aircrewman | 999999 |
+| 299595 | airhole | 999999 |
+| 299596 | airletter | 999999 |
+| 299597 | airlike | 999999 |
+| 299598 | airshaft | 999999 |
+| 299599 | airwoman | 999999 |
+| 299600 | airwomen | 999999 |
+| 299601 | aitchbone | 999999 |
+| 299602 | akee | 999999 |
+| 299603 | akene | 999999 |
+| 299604 | alacritous | 999999 |
+| 299605 | alamode | 999999 |
+| 299606 | alarm-clock | 999999 |
+| 299607 | albata | 999999 |
+| 299608 | albedoes | 999999 |
+| 299609 | Alberio | 999999 |
+| 299610 | albertite | 999999 |
+| 299611 | albescent | 999999 |
+| 299612 | Albireo | 999999 |
+| 299613 | Alborg | 999999 |
+| 299614 | albumenize | 999999 |
+| 299615 | albuminate | 999999 |
+| 299616 | albuminoid | 999999 |
+| 299617 | albumose | 999999 |
+| 299618 | alburnum | 999999 |
+| 299619 | alcahest | 999999 |
+| 299620 | Alcaic | 999999 |
+| 299621 | alchemize | 999999 |
+| 299622 | alcheringa | 999999 |
+| 299623 | Alcmena | 999999 |
+| 299624 | alcoholically | 999999 |
+| 299625 | alcoholicity | 999999 |
+| 299626 | alcoholize | 999999 |
+| 299627 | alcoholometer | 999999 |
+| 299628 | Alcoran | 999999 |
+| 299629 | Alderamin | 999999 |
+| 299630 | alderwomen | 999999 |
+| 299631 | alegar | 999999 |
+| 299632 | alephs | 999999 |
+| 299633 | alerion | 999999 |
+| 299634 | aleurone | 999999 |
+| 299635 | alevin | 999999 |
+| 299636 | alexin | 999999 |
+| 299637 | alexipharmic | 999999 |
+| 299638 | alfilaria | 999999 |
+| 299639 | alforja | 999999 |
+| 299640 | algarroba | 999999 |
+| 299641 | Algenib | 999999 |
+| 299642 | algesia | 999999 |
+| 299643 | algicide | 999999 |
+| 299644 | algid | 999999 |
+| 299645 | Algieba | 999999 |
+| 299646 | algin | 999999 |
+| 299647 | algoid | 999999 |
+| 299648 | algolagnia | 999999 |
+| 299649 | algology | 999999 |
+| 299650 | algometer | 999999 |
+| 299651 | algophobia | 999999 |
+| 299652 | algorism | 999999 |
+| 299653 | Alhena | 999999 |
+| 299654 | alible | 999999 |
+| 299655 | alienability | 999999 |
+| 299656 | alienator | 999999 |
+| 299657 | alienee | 999999 |
+| 299658 | alienism | 999999 |
+| 299659 | alienness | 999999 |
+| 299660 | alienor | 999999 |
+| 299661 | aliform | 999999 |
+| 299662 | alignment's | 999999 |
+| 299663 | alikeness | 999999 |
+| 299664 | aliped | 999999 |
+| 299665 | aliquant | 999999 |
+| 299666 | alive-to | 999999 |
+| 299667 | aliyahs | 999999 |
+| 299668 | Alkaid | 999999 |
+| 299669 | alkalify | 999999 |
+| 299670 | alkalimeter | 999999 |
+| 299671 | alkalinize | 999999 |
+| 299672 | alkalization | 999999 |
+| 299673 | alkalize | 999999 |
+| 299674 | alkaloidal | 999999 |
+| 299675 | alkaloses | 999999 |
+| 299676 | alkanet | 999999 |
+| 299677 | Alkoran | 999999 |
+| 299678 | all at once | 999999 |
+| 299679 | all day long | 999999 |
+| 299680 | all in all | 999999 |
+| 299681 | all of a sudden | 999999 |
+| 299682 | all over | 999999 |
+| 299683 | all the same | 999999 |
+| 299684 | all the way | 999999 |
+| 299685 | all together | 999999 |
+| 299686 | all told | 999999 |
+| 299687 | all-alone | 999999 |
+| 299688 | all-along | 999999 |
+| 299689 | all-at-once | 999999 |
+| 299690 | all-clear | 999999 |
+| 299691 | all-go | 999999 |
+| 299692 | all-in | 999999 |
+| 299693 | all-in-all | 999999 |
+| 299694 | all-in-good-time | 999999 |
+| 299695 | all-just-the-same | 999999 |
+| 299696 | all-manner-of | 999999 |
+| 299697 | all-of-a-sudden | 999999 |
+| 299698 | all-one | 999999 |
+| 299699 | all-out | 999999 |
+| 299700 | all-over | 999999 |
+| 299701 | all-purpose | 999999 |
+| 299702 | all-right | 999999 |
+| 299703 | all-round | 999999 |
+| 299704 | all-rounder | 999999 |
+| 299705 | all-set | 999999 |
+| 299706 | all-terrain-vehicle | 999999 |
+| 299707 | all-the-fashion | 999999 |
+| 299708 | all-the-rage | 999999 |
+| 299709 | all-the-time | 999999 |
+| 299710 | all-the-year-round-long-etc | 999999 |
+| 299711 | all-through | 999999 |
+| 299712 | all-time | 999999 |
+| 299713 | allantoid | 999999 |
+| 299714 | allantois | 999999 |
+| 299715 | allargando | 999999 |
+| 299716 | allative | 999999 |
+| 299717 | allegeable | 999999 |
+| 299718 | allegorist | 999999 |
+| 299719 | allegorize | 999999 |
+| 299720 | allelomorph | 999999 |
+| 299721 | allelomorphs | 999999 |
+| 299722 | allergically | 999999 |
+| 299723 | allethrin | 999999 |
+| 299724 | alleviator | 999999 |
+| 299725 | Allhallowmas | 999999 |
+| 299726 | Allhallowtide | 999999 |
+| 299727 | allheal | 999999 |
+| 299728 | alliaceous | 999999 |
+| 299729 | allism | 999999 |
+| 299730 | allistic | 999999 |
+| 299731 | alliterativeness | 999999 |
+| 299732 | allodium | 999999 |
+| 299733 | allogamy | 999999 |
+| 299734 | allograph | 999999 |
+| 299735 | allographs | 999999 |
+| 299736 | allomerism | 999999 |
+| 299737 | allomorphic | 999999 |
+| 299738 | allomorphism | 999999 |
+| 299739 | allonge | 999999 |
+| 299740 | allonym | 999999 |
+| 299741 | allopath | 999999 |
+| 299742 | allopathist | 999999 |
+| 299743 | allopaths | 999999 |
+| 299744 | allophane | 999999 |
+| 299745 | alloplasm | 999999 |
+| 299746 | allot | 999999 |
+| 299747 | allotropical | 999999 |
+| 299748 | allotropy | 999999 |
+| 299749 | allottee | 999999 |
+| 299750 | allotter | 999999 |
+| 299751 | allowably | 999999 |
+| 299752 | allseed | 999999 |
+| 299753 | Almach | 999999 |
+| 299754 | almandite | 999999 |
+| 299755 | almemar | 999999 |
+| 299756 | almightily | 999999 |
+| 299757 | almightiness | 999999 |
+| 299758 | almonry | 999999 |
+| 299759 | almsgiver | 999999 |
+| 299760 | almsman | 999999 |
+| 299761 | almsmen | 999999 |
+| 299762 | almswoman | 999999 |
+| 299763 | almswomen | 999999 |
+| 299764 | almucantar | 999999 |
+| 299765 | almuce | 999999 |
+| 299766 | Alnilam | 999999 |
+| 299767 | Alnitak | 999999 |
+| 299768 | alodium | 999999 |
+| 299769 | aloeswood | 999999 |
+| 299770 | aloin | 999999 |
+| 299771 | alot | 999999 |
+| 299772 | alpenhorn | 999999 |
+| 299773 | alpenstock | 999999 |
+| 299774 | alpestrine | 999999 |
+| 299775 | alpha-male | 999999 |
+| 299776 | alphabetical-order | 999999 |
+| 299777 | alphabetizer | 999999 |
+| 299778 | alphameric | 999999 |
+| 299779 | Alphecca | 999999 |
+| 299780 | Alpheratz | 999999 |
+| 299781 | alphoses | 999999 |
+| 299782 | alphosis | 999999 |
+| 299783 | also known as | 999999 |
+| 299784 | Altaba | 999999 |
+| 299785 | altazimuths | 999999 |
+| 299786 | alter | 999999 |
+| 299787 | alterant | 999999 |
+| 299788 | altercate | 999999 |
+| 299789 | alternant | 999999 |
+| 299790 | althorn | 999999 |
+| 299791 | altocumuli | 999999 |
+| 299792 | altostrati | 999999 |
+| 299793 | aludel | 999999 |
+| 299794 | Aludra | 999999 |
+| 299795 | alulae | 999999 |
+| 299796 | aluminiferous | 999999 |
+| 299797 | aluminize | 999999 |
+| 299798 | aluminothermy | 999999 |
+| 299799 | alumroot | 999999 |
+| 299800 | Alundum | 999999 |
+| 299801 | alveolate | 999999 |
+| 299802 | alvine | 999999 |
+| 299803 | alzheimer-s-disease | 999999 |
+| 299804 | amadavat | 999999 |
+| 299805 | amahs | 999999 |
+| 299806 | amanuenses | 999999 |
+| 299807 | amaranthaceous | 999999 |
+| 299808 | amarelle | 999999 |
+| 299809 | amaryllidaceous | 999999 |
+| 299810 | amassment | 999999 |
+| 299811 | amative | 999999 |
+| 299812 | amativeness | 999999 |
+| 299813 | amatol | 999999 |
+| 299814 | amauroses | 999999 |
+| 299815 | Amazon | 999999 |
+| 299816 | ambagious | 999999 |
+| 299817 | ambary | 999999 |
+| 299818 | amberoid | 999999 |
+| 299819 | ambidexter | 999999 |
+| 299820 | ambiversion | 999999 |
+| 299821 | amblygonite | 999999 |
+| 299822 | amboceptor | 999999 |
+| 299823 | ambroid | 999999 |
+| 299824 | ambsace | 999999 |
+| 299825 | ambulacra | 999999 |
+| 299826 | ambulacrum | 999999 |
+| 299827 | ambulanceman | 999999 |
+| 299828 | ambulancemen | 999999 |
+| 299829 | ambulancewoman | 999999 |
+| 299830 | ambulancewomen | 999999 |
+| 299831 | ambulator | 999999 |
+| 299832 | ambusher | 999999 |
+| 299833 | amebocyte | 999999 |
+| 299834 | ameboid | 999999 |
+| 299835 | ameliorator | 999999 |
+| 299836 | amenableness | 999999 |
+| 299837 | amenably | 999999 |
+| 299838 | amenorrheic | 999999 |
+| 299839 | amentia | 999999 |
+| 299840 | amerce | 999999 |
+| 299841 | amercement | 999999 |
+| 299842 | american-football | 999999 |
+| 299843 | american-indian | 999999 |
+| 299844 | amesace | 999999 |
+| 299845 | Ameslan | 999999 |
+| 299846 | amethystine | 999999 |
+| 299847 | ametropia | 999999 |
+| 299848 | amiableness | 999999 |
+| 299849 | amianthus | 999999 |
+| 299850 | amicability | 999999 |
+| 299851 | amidase | 999999 |
+| 299852 | amino-acid | 999999 |
+| 299853 | aminoplast | 999999 |
+| 299854 | aminopyrine | 999999 |
+| 299855 | amitoses | 999999 |
+| 299856 | amitosis | 999999 |
+| 299857 | ammine | 999999 |
+| 299858 | ammonal | 999999 |
+| 299859 | ammonate | 999999 |
+| 299860 | ammoniate | 999999 |
+| 299861 | ammonic | 999999 |
+| 299862 | ammonify | 999999 |
+| 299863 | amniocenteses | 999999 |
+| 299864 | amnionic | 999999 |
+| 299865 | amniotic-sac | 999999 |
+| 299866 | amoebaean | 999999 |
+| 299867 | amoralism | 999999 |
+| 299868 | amoralist | 999999 |
+| 299869 | amoretto | 999999 |
+| 299870 | amorini | 999999 |
+| 299871 | amorino | 999999 |
+| 299872 | amorist | 999999 |
+| 299873 | amorphism | 999999 |
+| 299874 | amortizable | 999999 |
+| 299875 | amortizement | 999999 |
+| 299876 | ampelopses | 999999 |
+| 299877 | amphiarthroses | 999999 |
+| 299878 | amphiarthrosis | 999999 |
+| 299879 | amphibiotic | 999999 |
+| 299880 | amphibolic | 999999 |
+| 299881 | amphibology | 999999 |
+| 299882 | amphibolous | 999999 |
+| 299883 | amphiboly | 999999 |
+| 299884 | amphibrach | 999999 |
+| 299885 | amphibrachs | 999999 |
+| 299886 | amphictyon | 999999 |
+| 299887 | amphictyony | 999999 |
+| 299888 | amphidiploid | 999999 |
+| 299889 | amphigory | 999999 |
+| 299890 | amphimacer | 999999 |
+| 299891 | amphimixes | 999999 |
+| 299892 | amphimixis | 999999 |
+| 299893 | amphiprostyle | 999999 |
+| 299894 | amphisbaena | 999999 |
+| 299895 | amphistylar | 999999 |
+| 299896 | amphithecia | 999999 |
+| 299897 | amphithecium | 999999 |
+| 299898 | amphitropous | 999999 |
+| 299899 | ampland | 999999 |
+| 299900 | ampleness | 999999 |
+| 299901 | amplexicaul | 999999 |
+| 299902 | ampoul | 999999 |
+| 299903 | amputator | 999999 |
+| 299904 | amygdaline | 999999 |
+| 299905 | amylaceous | 999999 |
+| 299906 | amylene | 999999 |
+| 299907 | amylolyses | 999999 |
+| 299908 | amylolysis | 999999 |
+| 299909 | amylopsin | 999999 |
+| 299910 | amylum | 999999 |
+| 299911 | amyotonia | 999999 |
+| 299912 | an-even-bet | 999999 |
+| 299913 | an-even-chance | 999999 |
+| 299914 | an-unknown-quantity | 999999 |
+| 299915 | anabas | 999999 |
+| 299916 | anabatic | 999999 |
+| 299917 | anabioses | 999999 |
+| 299918 | anabiosis | 999999 |
+| 299919 | anabolite | 999999 |
+| 299920 | anabranch | 999999 |
+| 299921 | anacardiaceous | 999999 |
+| 299922 | anachronous | 999999 |
+| 299923 | anaclinal | 999999 |
+| 299924 | anaclitic | 999999 |
+| 299925 | anacolutha | 999999 |
+| 299926 | anacoluthia | 999999 |
+| 299927 | anacoluthic | 999999 |
+| 299928 | anacoluthon | 999999 |
+| 299929 | anacruses | 999999 |
+| 299930 | anadem | 999999 |
+| 299931 | anadiploses | 999999 |
+| 299932 | anadiplosis | 999999 |
+| 299933 | anaesthetize | 999999 |
+| 299934 | anaglyphs | 999999 |
+| 299935 | anagnorises | 999999 |
+| 299936 | anagoge | 999999 |
+| 299937 | anagrammatical | 999999 |
+| 299938 | anagrammatize | 999999 |
+| 299939 | analcite | 999999 |
+| 299940 | analemma | 999999 |
+| 299941 | analphabetic | 999999 |
+| 299942 | analyticalally | 999999 |
+| 299943 | anamneses | 999999 |
+| 299944 | anamorphism | 999999 |
+| 299945 | anamorphoses | 999999 |
+| 299946 | anandrous | 999999 |
+| 299947 | ananthous | 999999 |
+| 299948 | anapaest | 999999 |
+| 299949 | anapest | 999999 |
+| 299950 | anapestic | 999999 |
+| 299951 | anaphrodisiac | 999999 |
+| 299952 | anaphylaxes | 999999 |
+| 299953 | anaplasty | 999999 |
+| 299954 | anaptyxes | 999999 |
+| 299955 | anaptyxis | 999999 |
+| 299956 | anarchically | 999999 |
+| 299957 | anarchs | 999999 |
+| 299958 | anarthria | 999999 |
+| 299959 | anarthrous | 999999 |
+| 299960 | anasarca | 999999 |
+| 299961 | anastigmat | 999999 |
+| 299962 | anastigmatic | 999999 |
+| 299963 | anastrophe | 999999 |
+| 299964 | anathemise | 999999 |
+| 299965 | anathemize | 999999 |
+| 299966 | anatropous | 999999 |
+| 299967 | anatto | 999999 |
+| 299968 | anchoritic | 999999 |
+| 299969 | anchorperson | 999999 |
+| 299970 | anchorwomen | 999999 |
+| 299971 | anchoveta | 999999 |
+| 299972 | anchusin | 999999 |
+| 299973 | anchylose | 999999 |
+| 299974 | ancipital | 999999 |
+| 299975 | Ancohuma | 999999 |
+| 299976 | ancylostomiases | 999999 |
+| 299977 | ancylostomiasis | 999999 |
+| 299978 | and so | 999999 |
+| 299979 | and then | 999999 |
+| 299980 | and-so-on-forth | 999999 |
+| 299981 | and-to-spare | 999999 |
+| 299982 | andesine | 999999 |
+| 299983 | Andine | 999999 |
+| 299984 | andiron | 999999 |
+| 299985 | andradite | 999999 |
+| 299986 | Andrianampoinimerina | 999999 |
+| 299987 | androecia | 999999 |
+| 299988 | Andvari | 999999 |
+| 299989 | anecdotage | 999999 |
+| 299990 | anecdotalist | 999999 |
+| 299991 | anecdotic | 999999 |
+| 299992 | anecdotist | 999999 |
+| 299993 | anelace | 999999 |
+| 299994 | aneled | 999999 |

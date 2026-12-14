@@ -1,8 +1,8 @@
 # russian — daftar KATA LENGKAP, bagian 12
 
-> Format `| № | Kata | Frek |` · urut frek lalu abjad. Frek =
-> rangking korpus [999999 = belum terhitung]. Sumber:
-> `../05-perluasan-frekuensi/inventaris-russian.txt` [terfilter polusi] + kata bank.
+> Format `| № | Kata | Frek |` · 999999 = dari kamus sumber [belum
+> terhitung korpus]. Sumber: inventaris korpus + kamus resmi/terbuka
+> [lihat laboratorium/sumber/README.md — lisensi per sumber].
 
 | № | Kata | Frek |
 |---|---|---|

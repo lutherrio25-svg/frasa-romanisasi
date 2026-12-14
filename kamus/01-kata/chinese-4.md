@@ -1,8 +1,8 @@
 # chinese — daftar KATA LENGKAP, bagian 4
 
-> Format `| № | Kata | Frek |` · urut frek lalu abjad. Frek =
-> rangking korpus [999999 = belum terhitung]. Sumber:
-> `../05-perluasan-frekuensi/inventaris-chinese.txt` [terfilter polusi] + kata bank.
+> Format `| № | Kata | Frek |` · 999999 = dari kamus sumber [belum
+> terhitung korpus]. Sumber: inventaris korpus + kamus resmi/terbuka
+> [lihat laboratorium/sumber/README.md — lisensi per sumber].
 
 | № | Kata | Frek |
 |---|---|---|

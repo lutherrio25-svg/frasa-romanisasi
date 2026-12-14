@@ -30,3 +30,42 @@ runner yang tercantum.
 | Yang diambil | **hanya daftar kata** [kata · turunan · varian] ke 01-kata/indonesian — definisi/contoh/etimologi TIDAK disalin ke repo |
 | Runner | `panen/panen_kbbi.py` [idempoten] |
 | File mentah | `kbbi/kbbi_v6_data.json` [46MB, lokal saja — tidak di-push] |
+
+## Sumber kamus resmi per negara [dirujuk operator 2026-12-14]
+
+| Bahasa | Sumber resmi | Situs |
+|---|---|---|
+| Indonesia | KBBI Kemendikdasmen | kemendikdasmen.go.id |
+| Malaysia | PRPM DBP Malaysia | dbp.gov.my |
+| Thailand | ORST Dictionary | orst.go.th |
+| Filipina | KWF Diksiyonaryo | kwfdiksiyonaryo.ph |
+| Kamboja | SEAlang Chuon Nath | sealang.net |
+| Myanmar | SEAlang Burmese | sealang.net |
+| Vietnam · Laos · Timor-Leste | Arsip SEAlang | sealang.net |
+| Brunei | DBP Brunei | dbp.gov.bn |
+| Singapura | Daftar Kamus Rujukan SEAB | seab.gov.sg |
+
+| Rusia | Gramota.ru [norma] · OpenRussian.org [dwibahasa] | gramota.ru · openrussian.org |
+| Jepang | Kotobank [Daijisen/Daijirin] · Jisho.org [dwibahasa] | kotobank.jp · jisho.org |
+| Korea | NIKL Standard Korean Dictionary · NIKL Learners' | korean.go.kr |
+| Inggris | Merriam-Webster / Oxford Learner's · Cambridge [Inggris-Indonesia] | merriam-webster.com · dictionary.cambridge.org |
+| Mandarin | Zdic / Handian 汉典 · MDBG [dwibahasa] | zdic.net · mdbg.net |
+
+Aturan panen yang sama seperti KBBI: **kata saja** [headword/turunan],
+definisi tidak disalin, jejak sumber+lisensi dicatat, file mentah lokal +
+gitignore. Hormati robots.txt & beban server masing-masing.
+
+### Hasil panen kamus resmi [2026-12-14 — kata saja, tanpa definisi]
+
+| Bahasa | Sumber dipakai | Kata | Lisensi |
+|---|---|---|---|
+| Rusia | OpenRussian dump [mirror Badestrand/russian-dictionary] | 58.433 | CC BY-SA 4.0 |
+| Jepang | **JMdict/EDRDG** [basis Jisho — Kotobank/Jisho web-only tak terjangkau] | 467.066 | CC BY-SA 4.0 |
+| Korea | **NIKL 표준국어대사전** [mirror XML resmi, 436.578 entri] | 365.431 | CC BY-SA 2.0 KR |
+| Inggris | SCOWL hunspell + google-10000 + slug Cambridge Inggris-Indonesia | 90.504 | MIT / ragam — lihat catatan |
+| Mandarin | **CC-CEDICT** [Zdic web-only tak terjangkau] | 121.813 | CC BY-SA 3.0 |
+
+Catatan: Gramota.ru · Kotobank · Zdic/Handian = pencarian-saja, TIDAK
+TERJANGKAU utk panen massal; diganti padanan terbuka setara [JMdict =
+basis data yang dipakai Jisho; NIKL mirror = XML resmi; CEDICT = standar
+terbuka Mandarin]. Definisi TIDAK diambil di semua sumber.
