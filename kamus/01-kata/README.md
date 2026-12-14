@@ -11,7 +11,7 @@
 | Cap | 49.999 baris/bagian [aturan operator] |
 | Kegunaan | leksikon rujukan lengkap · basis cakupan · sumber pertumbuhan bank |
 
-Per bahasa: ru 872.936 · ja 602.182 · zh 487.229 · ko 398.393 · en 323.809 · id 207.997 · th 100.958 ·
+Per bahasa: ru 872.936 · ja 602.182 · zh 487.229 · ko 398.393 · en 323.809 · id 207.997 · th 115.624 · ms 93.615 · vi 91.581 · tl 67.099 · km 26.986 · lo 18.159 · my 7.598 · tet 1.221
 ms 59.243 · ko 54.587 · tl 54.443 · vi 49.961 · id 207.997 [+KBBI VI] · km 8.758 ·
 my 7.459 · lo 2.275 · tet 388.
 
