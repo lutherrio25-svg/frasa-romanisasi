@@ -88,3 +88,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 62 | Mabuti siya. | — | 185·mabuti 3·siya |
 | 63 | Maliit ang aso. | — | 32·maliit 47·aso |
 | 64 | Malapit ang tubig. | — | 197·malapit 150·tubig |
+| 65 | Kumain ako ng kanin. | Kumain ako ng kanin. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 66 | Nasa bahay ako. | Nasa bahay ako. | Kurasi Sumber Lain [Saya di rumah.] |

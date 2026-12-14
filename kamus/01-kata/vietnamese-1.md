@@ -10732,2900 +10732,2901 @@
 | 10724 | trật | trật | merindukan | 1873 |
 | 10725 | trắng | trang | putih | 771 |
 | 10726 | trẻ | tre | muda | 415 |
-| 10727 | trẻ mồ côi | trẻ mồ côi | yatim | 999999 |
-| 10728 | trẻ sinh đôi | trẻ sinh đôi | kembar | 999999 |
-| 10729 | trẻ tạm nuôi | trẻ tạm nuôi | bangsal | 999999 |
-| 10730 | trề | trề | manyun | 8336 |
-| 10731 | trể | trể | terlambat | 999999 |
-| 10732 | trễ | trễ | terlambat | 2172 |
-| 10733 | trị vì | trị vì | pemerintahan | 999999 |
-| 10734 | trọc | trọc | botak | 4167 |
-| 10735 | trọng lượng | trọng lượng | berat | 999999 |
-| 10736 | trọng lực | trọng lực | gaya berat | 999999 |
-| 10737 | trọng tâm | trọng tâm | pusat gravitasi | 999999 |
-| 10738 | trọng yếu | trọng yếu | penting | 999999 |
-| 10739 | trọng âm | trọng âm | aksen | 999999 |
-| 10740 | trỏ | tro | menunjuk | 3917 |
-| 10741 | trốn | trốn | menghindar | 1323 |
-| 10742 | trốn học | trốn học | bolos | 999999 |
-| 10743 | trốn khỏi | trốn khỏi | kabur | 999999 |
-| 10744 | trốn lậu thuế | trốn lậu thuế | pengemplangan pajak | 999999 |
-| 10745 | trốn thoát | trốn thoát | kabur | 999999 |
-| 10746 | trốn thuế | trốn thuế | pengemplangan pajak | 999999 |
-| 10747 | trốn tìm | trốn tìm | bersurukan | 999999 |
-| 10748 | trống | trống | pria | 1279 |
-| 10749 | trồng | trong | tanam | 1205 |
-| 10750 | trộm | trom | mencuri | 1539 |
-| 10751 | trộn | trộn | susu kocok | 1739 |
-| 10752 | trời | troi | langit | 515 |
-| 10753 | trời đang mưa | trời đang mưa | hujannya turun | 999999 |
-| 10754 | trời đất ơi | trời đất ơi | astaga | 999999 |
-| 10755 | trời ơi | trời ơi | astaga | 999999 |
-| 10756 | trở lại | trở lại | balik | 999999 |
-| 10757 | trở nên | trở nên | menjadi | 999999 |
-| 10758 | trở nên màu nâu | trở nên màu nâu | cokelat | 999999 |
-| 10759 | trở thành | trở thành | menjadi | 999999 |
-| 10760 | trở về | trở về | balik | 999999 |
-| 10761 | trợ giúp | trợ giúp | bantuan | 999999 |
-| 10762 | trợ tế | trợ tế | diakon | 999999 |
-| 10763 | trợ động từ | trợ động từ | kata kerja bantu | 999999 |
-| 10764 | trụ | trụ | kiriman | 943 |
-| 10765 | trụ chữa cháy | trụ chữa cháy | hidran | 999999 |
-| 10766 | trụ cứu hỏa | trụ cứu hỏa | hidran | 999999 |
-| 10767 | trụ sinh | trụ sinh | antibiotik | 999999 |
-| 10768 | trụ sở | trụ sở | kantor pusat | 999999 |
-| 10769 | trụ trì tự viện | trụ trì tự viện | abas | 999999 |
-| 10770 | trục | trục | poros | 1247 |
-| 10771 | trục bánh xe | trục bánh xe | hub | 999999 |
-| 10772 | trục cam | trục cam | poros bubungan | 999999 |
-| 10773 | trục ma quỷ | trục ma quỷ | poros kejahatan | 999999 |
-| 10774 | trứng | trung | telur | 1309 |
-| 10775 | trứng bách thảo | trứng bách thảo | telur bitan | 999999 |
-| 10776 | trứng chiên | trứng chiên | telur goreng | 999999 |
-| 10777 | trứng chấy | trứng chấy | telur kutu | 999999 |
-| 10778 | trứng dái | trứng dái | bola | 999999 |
-| 10779 | trứng phục sinh | trứng phục sinh | telur paskah | 999999 |
-| 10780 | trứng rận | trứng rận | telur kutu | 999999 |
-| 10781 | trứng tráng | trứng tráng | telur dadar | 999999 |
-| 10782 | trứng vịt lộn | trứng vịt lộn | balut | 999999 |
-| 10783 | trứng vịt muối | trứng vịt muối | telur asin | 999999 |
-| 10784 | trứng đổ chả | trứng đổ chả | telur dadar | 999999 |
-| 10785 | trứng ốp la | trứng ốp la | telur goreng | 999999 |
-| 10786 | trứng ốp lết | trứng ốp lết | telur dadar | 999999 |
-| 10787 | trừ | trừ | dikurangi | 930 |
-| 10788 | trừ khi | trừ khi | kecuali | 999999 |
-| 10789 | trừ phi | trừ phi | kecuali | 999999 |
-| 10790 | trừ ra | trừ ra | kecuali | 999999 |
-| 10791 | trừng phạt | trừng phạt | menghukum | 999999 |
-| 10792 | trừng phạt thân thể | trừng phạt thân thể | hukuman badan | 999999 |
-| 10793 | trừng trị | trừng trị | hukuman | 999999 |
-| 10794 | trừu tượng | trừu tượng | ikhtisar | 999999 |
-| 10795 | trực diện | trực diện | tatap muka | 999999 |
-| 10796 | trực giác | trực giác | gerak hati | 999999 |
-| 10797 | trực giác nhận biết đồng tính | trực giác nhận biết đồng tính | gaydar | 999999 |
-| 10798 | trực thăng | trực thăng | helikopter | 999999 |
-| 10799 | trực tiếp | trực tiếp | langsung | 999999 |
-| 10800 | trực tràng | trực tràng | rektum | 999999 |
-| 10801 | trực tuyến | trực tuyến | daring | 999999 |
-| 10802 | tu hú | tu hú | burung tuhu | 999999 |
-| 10803 | tu rên | tu rên | durian | 999999 |
-| 10804 | tu sĩ | tu sĩ | rahib | 999999 |
-| 10805 | tu ti | tu ti | dot | 999999 |
-| 10806 | tu từ học | tu từ học | retorika | 999999 |
-| 10807 | tu viện | tu viện | biara | 999999 |
-| 10808 | tu viện westminster | tu viện westminster | westminster abbey | 999999 |
-| 10809 | tu-líp | tu-líp | tulip | 999999 |
-| 10810 | tua rua | tua rua | kartika | 999999 |
-| 10811 | tua-bin | tua-bin | turbin | 999999 |
-| 10812 | tui | tui | saya | 2099 |
-| 10813 | tuli | tuli | thulium | 999999 |
-| 10814 | tulip | tulip | tulip | 7318 |
-| 10815 | tuy-ni | tuy-ni | tunis | 999999 |
-| 10816 | tuy-ni-di | tuy-ni-di | tunisia | 999999 |
-| 10817 | tuy-nít | tuy-nít | tunis | 999999 |
-| 10818 | tuyên ngôn | tuyên ngôn | manifesto | 999999 |
-| 10819 | tuyên thánh | tuyên thánh | santo | 999999 |
-| 10820 | tuyên truyền | tuyên truyền | propaganda | 999999 |
-| 10821 | tuyên úy | tuyên úy | kapelan | 999999 |
-| 10822 | tuyến | tuyến | kelenjar | 608 |
-| 10823 | tuyến giáp | tuyến giáp | kelenjar tiroid | 999999 |
-| 10824 | tuyến thượng thận | tuyến thượng thận | kelenjar adrenal | 999999 |
-| 10825 | tuyến tiền liệt | tuyến tiền liệt | prostat | 999999 |
-| 10826 | tuyến vú | tuyến vú | kelenjar susu | 999999 |
-| 10827 | tuyến xe | tuyến xe | jalur | 999999 |
-| 10828 | tuyến yên | tuyến yên | hipofisis | 999999 |
-| 10829 | tuyến đường | tuyến đường | rute | 999999 |
-| 10830 | tuyết | tuyet | salju | 1473 |
-| 10831 | tuyết lở | tuyết lở | salju longsor | 999999 |
-| 10832 | tuyển chọn không điều kiện | tuyển chọn không điều kiện | pemilihan tanpa syarat | 999999 |
-| 10833 | tuyển cử | tuyển cử | pemilihan | 999999 |
-| 10834 | tuyển dụng | tuyển dụng | rekrut | 999999 |
-| 10835 | tuyển tập | tuyển tập | analekta | 999999 |
-| 10836 | tuyển đế hầu | tuyển đế hầu | pemilih | 999999 |
-| 10837 | tuyệt | tuyet | baik | 542 |
-| 10838 | tuyệt cú mèo | tuyệt cú mèo | keren | 999999 |
-| 10839 | tuyệt thực | tuyệt thực | puasa | 999999 |
-| 10840 | tuyệt trần | tuyệt trần | surgawi | 999999 |
-| 10841 | tuyệt vời | tuyệt vời | unggul | 999999 |
-| 10842 | tuân lời | tuân lời | patuh | 999999 |
-| 10843 | tuân theo | tuân theo | mendengarkan | 999999 |
-| 10844 | tuôn | tuon | jalur | 5826 |
-| 10845 | tuần | tuan | minggu | 572 |
-| 10846 | tuần báo | tuần báo | mingguan | 999999 |
-| 10847 | tuần lễ | tuần lễ | minggu | 999999 |
-| 10848 | tuần san | tuần san | mingguan | 999999 |
-| 10849 | tuần thánh | tuần thánh | pekan suci | 999999 |
-| 10850 | tuần trăng mật | tuần trăng mật | bulan madu | 999999 |
-| 10851 | tuốc bin nước | tuốc bin nước | turbin air | 999999 |
-| 10852 | tuốc-mê-ni-xtan | tuốc-mê-ni-xtan | turkmenistan | 999999 |
-| 10853 | tuốc-nơ-vít | tuốc-nơ-vít | obeng | 999999 |
-| 10854 | tuốt | tuốt | hunus | 5151 |
-| 10855 | tuồng | tuong | drama | 4400 |
-| 10856 | tuổi | tuổi | usia | 398 |
-| 10857 | tuổi già | tuổi già | masa tua | 999999 |
-| 10858 | tuổi nghỉ hưu | tuổi nghỉ hưu | pensiun | 999999 |
-| 10859 | tuổi teen | tuổi teen | adolesens | 999999 |
-| 10860 | tuổi thần tiên | tuổi thần tiên | adolesens | 999999 |
-| 10861 | tuổi thọ | tuổi thọ | angka harapan hidup | 999999 |
-| 10862 | tuổi thọ cao | tuổi thọ cao | panjang umur | 999999 |
-| 10863 | tuổi trẻ | tuổi trẻ | pemuda | 999999 |
-| 10864 | tuổi ô mai | tuổi ô mai | adolesens | 999999 |
-| 10865 | tuộc vít | tuộc vít | obeng | 999999 |
-| 10866 | tuỳ tiện | tuỳ tiện | sembarang | 999999 |
-| 10867 | tuỳ viên | tuỳ viên | atase | 999999 |
-| 10868 | tuỷ sống | tuỷ sống | sumsum tulang belakang | 999999 |
-| 10869 | tv | tv | televisi | 999999 |
-| 10870 | tà giáo | tà giáo | bidat | 999999 |
-| 10871 | tà thuật | tà thuật | ilmu hitam | 999999 |
-| 10872 | tài chính | tài chính | keuangan | 999999 |
-| 10873 | tài khoản | tài khoản | rekening | 999999 |
-| 10874 | tài khoản hiện hành | tài khoản hiện hành | akun berjalan | 999999 |
-| 10875 | tài khoản ngân hàng | tài khoản ngân hàng | akun bank | 999999 |
-| 10876 | tài khoản vãng lai | tài khoản vãng lai | akun berjalan | 999999 |
-| 10877 | tài liệu | tài liệu | dokumen | 999999 |
-| 10878 | tài nguyên | tài nguyên | sumber daya | 999999 |
-| 10879 | tài nguyên thiên nhiên | tài nguyên thiên nhiên | sumber daya alam | 999999 |
-| 10880 | tài năng | tài năng | bakat | 999999 |
-| 10881 | tài năng chiến đấu | tài năng chiến đấu | seni bela diri | 999999 |
-| 10882 | tài sản | tài sản | harta | 999999 |
-| 10883 | tài sản lưu động | tài sản lưu động | aktiva lancar | 999999 |
-| 10884 | tài trợ | tài trợ | menunjang | 999999 |
-| 10885 | tài tình | tài tình | senang | 999999 |
-| 10886 | tài tử | tài tử | amatir | 999999 |
-| 10887 | tài xế | tài xế | supir | 999999 |
-| 10888 | tàm tạm | tàm tạm | biasa saja | 999999 |
-| 10889 | tàn nhang | tàn nhang | bintik | 999999 |
-| 10890 | tàn sát | tàn sát | membantai | 999999 |
-| 10891 | tàng thư | tàng thư | arsip | 999999 |
-| 10892 | tào phớ | tào phớ | kembang tahu | 999999 |
-| 10893 | tào phở | tào phở | kembang tahu | 999999 |
-| 10894 | tàu | tau | kapal | 491 |
-| 10895 | tàu bay | tàu bay | pesawat | 999999 |
-| 10896 | tàu chiến | tàu chiến | kapal perang | 999999 |
-| 10897 | tàu du lịch | tàu du lịch | kapal pesiar | 999999 |
-| 10898 | tàu hỏa | tàu hỏa | kereta api | 999999 |
-| 10899 | tàu hủ | tàu hủ | tahu | 999999 |
-| 10900 | tàu hủ nước đường | tàu hủ nước đường | kembang tahu | 999999 |
-| 10901 | tàu khu trục | tàu khu trục | perusak | 999999 |
-| 10902 | tàu lượn siêu tốc | tàu lượn siêu tốc | kereta luncur | 999999 |
-| 10903 | tàu lửa | tàu lửa | kereta api | 999999 |
-| 10904 | tàu ngầm | tàu ngầm | kapal selam | 999999 |
-| 10905 | tàu nô-ê | tàu nô-ê | bahtera nuh | 999999 |
-| 10906 | tàu sân bay | tàu sân bay | kapal induk | 999999 |
-| 10907 | tàu thuỷ | tàu thuỷ | kapal | 999999 |
-| 10908 | tàu vũ trụ | tàu vũ trụ | pesawat luar angkasa | 999999 |
-| 10909 | tàu vị yểu | tàu vị yểu | kecap | 999999 |
-| 10910 | tàu điện | tàu điện | trem | 999999 |
-| 10911 | tàu điện ngầm | tàu điện ngầm | kereta api bawah tanah | 999999 |
-| 10912 | tàu điện động lực phân tán | tàu điện động lực phân tán | kereta rel listrik | 999999 |
-| 10913 | tàu đệm từ | tàu đệm từ | kereta maglev | 999999 |
-| 10914 | tá | ta | lusin | 1050 |
-| 10915 | tá dược | tá dược | eksipien | 999999 |
-| 10916 | tá tràng | tá tràng | usus dua belas jari | 999999 |
-| 10917 | tác giả | tác giả | pengarang | 999999 |
-| 10918 | tác phẩm | tác phẩm | karya | 999999 |
-| 10919 | tách | tach | cangkir | 1358 |
-| 10920 | tái | tai | pucat | 861 |
-| 10921 | tái bản | tái bản | revisi | 999999 |
-| 10922 | tái chế | tái chế | daur ulang | 999999 |
-| 10923 | tám | tam | delapan | 1576 |
-| 10924 | tám mươi | tám mươi | delapan puluh | 999999 |
-| 10925 | tán gẫu | tán gẫu | mengobrol | 999999 |
-| 10926 | tán tỉnh ai | tán tỉnh ai | bercinta | 999999 |
-| 10927 | tán xạ | tán xạ | hamburan | 999999 |
-| 10928 | tán đèn | tán đèn | kap lampu | 999999 |
-| 10929 | táo | tao | apel | 1577 |
-| 10930 | táo bón | táo bón | sembelit | 999999 |
-| 10931 | táo tây | táo tây | apel | 999999 |
-| 10932 | tát | tat | menampar | 2241 |
-| 10933 | tát-gi-ki-xtan | tát-gi-ki-xtan | tajikistan | 999999 |
-| 10934 | tát-gích | tát-gích | bahasa tajik | 999999 |
-| 10935 | tâm | tâm | pusat | 252 |
-| 10936 | tâm chấn | tâm chấn | episenter | 999999 |
-| 10937 | tâm lý học | tâm lý học | psikologi | 999999 |
-| 10938 | tâm lý học lâm sàng | tâm lý học lâm sàng | psikologi klinis | 999999 |
-| 10939 | tâm niệm | tâm niệm | pola pikir | 999999 |
-| 10940 | tâm thất | tâm thất | bilik jantung | 999999 |
-| 10941 | tâm thần phân liệt | tâm thần phân liệt | skizofrenia | 999999 |
-| 10942 | tâm điểm | tâm điểm | pusat | 999999 |
-| 10943 | tân | tan | perawan | 609 |
-| 10944 | tân bắc | tân bắc | taipei baru | 999999 |
-| 10945 | tân ca-lê-đô-ni-a | tân ca-lê-đô-ni-a | kaledonia baru | 999999 |
-| 10946 | tân cử tổng thống | tân cử tổng thống | presiden terpilih | 999999 |
-| 10947 | tân gia ba | tân gia ba | singapura | 999999 |
-| 10948 | tân la mã | tân la mã | istambul | 999999 |
-| 10949 | tân ngữ | tân ngữ | objek | 999999 |
-| 10950 | tân niên | tân niên | tahun baru | 999999 |
-| 10951 | tân thế giới | tân thế giới | kaledonia baru | 999999 |
-| 10952 | tân tây lan | tân tây lan | selandia baru | 999999 |
-| 10953 | tân đê-li | tân đê-li | new delhi | 999999 |
-| 10954 | tân đảo | tân đảo | vanuatu | 999999 |
-| 10955 | tân đề-li | tân đề-li | new delhi | 999999 |
-| 10956 | tân đức lợi | tân đức lợi | new delhi | 999999 |
-| 10957 | tân ước | tân ước | perjanjian baru | 999999 |
-| 10958 | tân ước hi văn | tân ước hi văn | perjanjian baru | 999999 |
-| 10959 | tây | tay | barat | 475 |
-| 10960 | tây ban cầm | tây ban cầm | gitar | 999999 |
-| 10961 | tây ban cầm thủ | tây ban cầm thủ | gitaris | 999999 |
-| 10962 | tây ban nha | tây ban nha | spanyol | 999999 |
-| 10963 | tây bá linh | tây bá linh | berlin barat | 999999 |
-| 10964 | tây bá lợi á | tây bá lợi á | siberia | 999999 |
-| 10965 | tây béc-lin | tây béc-lin | berlin barat | 999999 |
-| 10966 | tây bắc | tây bắc | barat laut | 999999 |
-| 10967 | tây hồi | tây hồi | pakistan | 999999 |
-| 10968 | tây lịch | tây lịch | kalender gregorius | 999999 |
-| 10969 | tây nam | tây nam | barat daya | 999999 |
-| 10970 | tây ngạn | tây ngạn | tepi barat | 999999 |
-| 10971 | tây papua | tây papua | papua barat | 999999 |
-| 10972 | tây phi | tây phi | afrika barat | 999999 |
-| 10973 | tây phương | tây phương | barat | 999999 |
-| 10974 | tây xa-ha-ra | tây xa-ha-ra | sahara barat | 999999 |
-| 10975 | tây xa-moa | tây xa-moa | samoa barat | 999999 |
-| 10976 | tây á | tây á | asia barat | 999999 |
-| 10977 | tây âu | tây âu | eropa barat | 999999 |
-| 10978 | tây đức | tây đức | jerman barat | 999999 |
-| 10979 | tã | tã | popok | 3695 |
-| 10980 | tã dùng một lần | tã dùng một lần | popok sekali pakai | 999999 |
-| 10981 | tã lót | tã lót | popok | 999999 |
-| 10982 | tã lót dùng một lần | tã lót dùng một lần | popok sekali pakai | 999999 |
-| 10983 | té | té | jatuh | 3130 |
-| 10984 | tép | tép | siung | 5702 |
-| 10985 | tê | tê | mati rasa | 2041 |
-| 10986 | tê cóng | tê cóng | mati rasa | 999999 |
-| 10987 | tê giác | tê giác | badak | 999999 |
-| 10988 | tê giác đen | tê giác đen | badak hitam | 999999 |
-| 10989 | tê tê | tê tê | trenggiling | 999999 |
-| 10990 | tê-lê-tip | tê-lê-tip | teleprinter | 999999 |
-| 10991 | tê-ra | tê-ra | tera- | 999999 |
-| 10992 | têlêtip | têlêtip | teleprinter | 999999 |
-| 10993 | tên | ten | nama | 122 |
-| 10994 | tên anh là gì? | tên anh là gì? | siapa namamu? | 999999 |
-| 10995 | tên bà là gì? | tên bà là gì? | siapa namamu? | 999999 |
-| 10996 | tên bạn là gì? | tên bạn là gì? | siapa namamu? | 999999 |
-| 10997 | tên chính | tên chính | nama depan | 999999 |
-| 10998 | tên chị là gì? | tên chị là gì? | siapa namamu? | 999999 |
-| 10999 | tên chữ | tên chữ | pseudonim | 999999 |
-| 11000 | tên của con là gì? | tên của con là gì? | siapa namamu? | 999999 |
-| 11001 | tên em là gì? | tên em là gì? | siapa namamu? | 999999 |
-| 11002 | tên gọi | tên gọi | nama | 999999 |
-| 11003 | tên họ | tên họ | marga | 999999 |
-| 11004 | tên khủng bố | tên khủng bố | teroris | 999999 |
-| 11005 | tên lửa | tên lửa | roket | 999999 |
-| 11006 | tên lửa có cánh | tên lửa có cánh | peluru kendali jelajah | 999999 |
-| 11007 | tên lửa hành trình | tên lửa hành trình | peluru kendali jelajah | 999999 |
-| 11008 | tên lửa đạn đạo | tên lửa đạn đạo | rudal balistik | 999999 |
-| 11009 | tên miền | tên miền | ranah | 999999 |
-| 11010 | tên mày là gì? | tên mày là gì? | siapa namamu? | 999999 |
-| 11011 | tên riêng | tên riêng | nama depan | 999999 |
-| 11012 | tên thánh | tên thánh | nama depan | 999999 |
-| 11013 | tên tôi là ... (tôi varies according to audience) | tên tôi là ... (tôi varies according to audience) | nama saya | 999999 |
-| 11014 | tên tập tin | tên tập tin | nama berkas | 999999 |
-| 11015 | tên tệp | tên tệp | nama berkas | 999999 |
-| 11016 | tên tự | tên tự | pseudonim | 999999 |
-| 11017 | tên ông là gì? | tên ông là gì? | siapa namamu? | 999999 |
-| 11018 | tì linh | tì linh | kambing hutan | 999999 |
-| 11019 | tìm | tìm | menemukan | 186 |
-| 11020 | tìm kiếm | tìm kiếm | mencari | 999999 |
-| 11021 | tìm lại được | tìm lại được | sembuh | 999999 |
-| 11022 | tình bạn | tình bạn | persahabatan | 999999 |
-| 11023 | tình dục | tình dục | seksual | 999999 |
-| 11024 | tình dục đường miệng | tình dục đường miệng | seks oral | 999999 |
-| 11025 | tình hình | tình hình | situasi | 999999 |
-| 11026 | tình một đêm | tình một đêm | cinta satu malam | 999999 |
-| 11027 | tình nguyện | tình nguyện | sukarelawan | 999999 |
-| 11028 | tình nguyện viên | tình nguyện viên | sukarelawan | 999999 |
-| 11029 | tình tay ba | tình tay ba | cinta segitiga | 999999 |
-| 11030 | tình thế | tình thế | situasi | 999999 |
-| 11031 | tình trạng | tình trạng | keadaan | 999999 |
-| 11032 | tình trạng khẩn cấp | tình trạng khẩn cấp | keadaan darurat | 999999 |
-| 11033 | tình trạng sức khoẻ | tình trạng sức khoẻ | kondisi | 999999 |
-| 11034 | tình trạng ẩm ướt | tình trạng ẩm ướt | kelembapan | 999999 |
-| 11035 | tình yêu | tình yêu | cinta | 999999 |
-| 11036 | tình yêu là mù quáng | tình yêu là mù quáng | cinta itu buta | 999999 |
-| 11037 | tình yêu sét đánh | tình yêu sét đánh | cinta pada pandangan pertama | 999999 |
-| 11038 | tình yêu đơn phương | tình yêu đơn phương | cinta tak berbalas | 999999 |
-| 11039 | tình yêu đầu tiên | tình yêu đầu tiên | cinta pertama | 999999 |
-| 11040 | tình ái | tình ái | erotis | 999999 |
-| 11041 | tình đoàn kết | tình đoàn kết | kekompakan | 999999 |
-| 11042 | tình đơn phương | tình đơn phương | cinta tak berbalas | 999999 |
-| 11043 | tình đồng nghiệp | tình đồng nghiệp | kolegialitas | 999999 |
-| 11044 | tía | tía | ungu | 3434 |
-| 11045 | tích | tích | hasil kali | 226 |
-| 11046 | tích (gà) | tích (gà) | gelambir | 999999 |
-| 11047 | tích lan | tích lan | ceylon | 999999 |
-| 11048 | tích phân đường | tích phân đường | integral garis | 999999 |
-| 11049 | tín dụng | tín dụng | kredit | 999999 |
-| 11050 | tín hiệu | tín hiệu | anggai | 999999 |
-| 11051 | tín hiệu xua đuổi | tín hiệu xua đuổi | aposematisme | 999999 |
-| 11052 | tín ngưỡng | tín ngưỡng | keyakinan | 999999 |
-| 11053 | tín thác | tín thác | kepercayaan | 999999 |
-| 11054 | tín điều nicaea | tín điều nicaea | pengakuan iman nicea | 999999 |
-| 11055 | tính | tính | alam | 172 |
-| 11056 | tính chống chịu | tính chống chịu | resiliensi | 999999 |
-| 11057 | tính chủ quan | tính chủ quan | subjektivitas | 999999 |
-| 11058 | tính cách | tính cách | kepribadian | 999999 |
-| 11059 | tính dẻo thần kinh | tính dẻo thần kinh | neuroplastisitas | 999999 |
-| 11060 | tính giao | tính giao | penyatuan | 999999 |
-| 11061 | tính giản dị | tính giản dị | kesucian | 999999 |
-| 11062 | tính giờ | tính giờ | waktu | 999999 |
-| 11063 | tính hư ảo | tính hư ảo | angkuh | 999999 |
-| 11064 | tính nhút nhát | tính nhút nhát | kepengecutan | 999999 |
-| 11065 | tính nhẩm | tính nhẩm | aritmetika cepat | 999999 |
-| 11066 | tính rõ nét | tính rõ nét | titik api | 999999 |
-| 11067 | tính sáng tạo | tính sáng tạo | kreativitas | 999999 |
-| 11068 | tính thường xuyên | tính thường xuyên | frekuensi | 999999 |
-| 11069 | tính tiền | tính tiền | bayar keluar | 999999 |
-| 11070 | tính toán | tính toán | penghitungan | 999999 |
-| 11071 | tính trung thực | tính trung thực | kebenaran | 999999 |
-| 11072 | tính trạng điên | tính trạng điên | kesintingan | 999999 |
-| 11073 | tính tình dục đồng giới | tính tình dục đồng giới | homoseksualitas | 999999 |
-| 11074 | tính từ | tính từ | kata sifat | 999999 |
-| 11075 | tính độc | tính độc | toksisitas | 999999 |
-| 11076 | tính/sự ham biết | tính/sự ham biết | keingintahuan | 999999 |
-| 11077 | tính/sự tò mò | tính/sự tò mò | keingintahuan | 999999 |
-| 11078 | tít | tít | kelabang | 3918 |
-| 11079 | tò mò | tò mò | asyik tanya | 999999 |
-| 11080 | tòa bạch cung | tòa bạch cung | gedung putih | 999999 |
-| 11081 | tòa bạch ốc | tòa bạch ốc | gedung putih | 999999 |
-| 11082 | tòa lãnh sự | tòa lãnh sự | konsulat | 999999 |
-| 11083 | tòa thánh | tòa thánh | tahta suci | 999999 |
-| 11084 | tòa án | tòa án | pengadilan | 999999 |
-| 11085 | tòa án công lý quốc tế | tòa án công lý quốc tế | mahkamah internasional | 999999 |
-| 11086 | tòa án tối cao | tòa án tối cao | mahkamah agung | 999999 |
-| 11087 | tòa đại sứ | tòa đại sứ | kedutaan besar | 999999 |
-| 11088 | tòng phạm | tòng phạm | kaki tangan | 999999 |
-| 11089 | tóc | toc | rambut | 931 |
-| 11090 | tóc vàng hoe | tóc vàng hoe | pirang | 999999 |
-| 11091 | tóc xoắn | tóc xoắn | kotrek | 999999 |
-| 11092 | tóc đuôi sam | tóc đuôi sam | antre | 999999 |
-| 11093 | tóm lược | tóm lược | kompendium | 999999 |
-| 11094 | tóm lại | tóm lại | ringkasnya | 999999 |
-| 11095 | tóm tắt | tóm tắt | sinopsis | 999999 |
-| 11096 | tô | tô | mangkok | 1150 |
-| 11097 | tô cách lan | tô cách lan | skotlandia | 999999 |
-| 11098 | tô mộc | tô mộc | sepang | 999999 |
-| 11099 | tô pô học | tô pô học | topologi | 999999 |
-| 11100 | tô-ki-ô | tô-ki-ô | tokyo | 999999 |
-| 11101 | tôi | toi | saya | 38 |
-| 11102 | tôi ... tuổi | tôi ... tuổi | saya berumur ... tahun | 999999 |
-| 11103 | tôi bị bệnh | tôi bị bệnh | aku sakit | 999999 |
-| 11104 | tôi có một câu hỏi | tôi có một câu hỏi | saya punya pertanyaan | 999999 |
-| 11105 | tôi có thể giúp bạn? | tôi có thể giúp bạn? | boleh aku membantumu? | 999999 |
-| 11106 | tôi cũng thế | tôi cũng thế | aku juga | 999999 |
-| 11107 | tôi cũng vậy | tôi cũng vậy | aku juga | 999999 |
-| 11108 | tôi cần ... | tôi cần ... | saya perlu ... | 999999 |
-| 11109 | tôi cần thông dịch viên | tôi cần thông dịch viên | saya membutuhkan penerjemah | 999999 |
-| 11110 | tôi ghét bạn | tôi ghét bạn | aku membencimu | 999999 |
-| 11111 | tôi hai mươi tuổi | tôi hai mươi tuổi | saya berumur dua puluh tahun | 999999 |
-| 11112 | tôi không biết | tôi không biết | saya tidak tahu | 999999 |
-| 11113 | tôi không biết bơi | tôi không biết bơi | saya tidak bisa berenang | 999999 |
-| 11114 | tôi không có tiền | tôi không có tiền | saya tidak punya uang | 999999 |
-| 11115 | tôi không hiểu | tôi không hiểu | saya tidak mengerti | 999999 |
-| 11116 | tôi không nghĩ vậy | tôi không nghĩ vậy | saya rasa tidak | 999999 |
-| 11117 | tôi không nói được tiếng anh | tôi không nói được tiếng anh | saya tidak bisa bicara bahasa inggris | 999999 |
-| 11118 | tôi không nói được tiếng việt | tôi không nói được tiếng việt | saya tidak bisa bicara bahasa indonesia | 999999 |
-| 11119 | tôi không quan tâm. | tôi không quan tâm. | saya tidak peduli | 999999 |
-| 11120 | tôi là người anh | tôi là người anh | saya orang inggris | 999999 |
-| 11121 | tôi là người hồi | tôi là người hồi | saya seorang muslim | 999999 |
-| 11122 | tôi là người hồi giáo | tôi là người hồi giáo | saya seorang muslim | 999999 |
-| 11123 | tôi là người muslim | tôi là người muslim | saya seorang muslim | 999999 |
-| 11124 | tôi là người theo đạo cơ đốc | tôi là người theo đạo cơ đốc | saya seorang kristen | 999999 |
-| 11125 | tôi lưỡng tính | tôi lưỡng tính | aku biseksuil | 999999 |
-| 11126 | tôi lưỡng tính ái tình | tôi lưỡng tính ái tình | aku biseksuil | 999999 |
-| 11127 | tôi nhớ bạn | tôi nhớ bạn | saya merindukan anda | 999999 |
-| 11128 | tôi thích đọc sách | tôi thích đọc sách | saya suka membaca | 999999 |
-| 11129 | tôi tên là ... | tôi tên là ... | nama saya | 999999 |
-| 11130 | tôi tư duy, nên tôi tồn tại | tôi tư duy, nên tôi tồn tại | saya berpikir, maka saya ada | 999999 |
-| 11131 | tôi đang tìm một công việc | tôi đang tìm một công việc | aku cari kerja | 999999 |
-| 11132 | tôi điếc | tôi điếc | saya tuna rungu | 999999 |
-| 11133 | tôi đã lập gia đình | tôi đã lập gia đình | saya sudah menikah | 999999 |
-| 11134 | tôi đã nói như thế rồi mà | tôi đã nói như thế rồi mà | apa kataku | 999999 |
-| 11135 | tôi đói | tôi đói | saya lapar | 999999 |
-| 11136 | tôi độc thân | tôi độc thân | saya belum menikah | 999999 |
-| 11137 | tôm | tom | udang | 2173 |
-| 11138 | tôm hùm | tôm hùm | udang laut | 999999 |
-| 11139 | tôm hùm mũ ni | tôm hùm mũ ni | udang kipas | 999999 |
-| 11140 | tôm mũ ni | tôm mũ ni | udang kipas | 999999 |
-| 11141 | tôm rồng | tôm rồng | udang laut | 999999 |
-| 11142 | tôm tít | tôm tít | udang sentadu | 999999 |
-| 11143 | tôm vỗ dẹp trắng | tôm vỗ dẹp trắng | udang kipas | 999999 |
-| 11144 | tôma | toma | tomas | 8820 |
-| 11145 | tôn giáo | tôn giáo | agama | 999999 |
-| 11146 | tôn làm thần | tôn làm thần | mendewakan | 999999 |
-| 11147 | tôn thất | tôn thất | keluarga kerajaan | 999999 |
-| 11148 | tôn ti | tôn ti | hierarki | 999999 |
-| 11149 | tôn ti trật tự | tôn ti trật tự | hierarki | 999999 |
-| 11150 | tôn trọng | tôn trọng | hormat | 999999 |
-| 11151 | tông đồ | tông đồ | rasul | 999999 |
-| 11152 | tù | tù | penjara | 1097 |
-| 11153 | tù binh | tù binh | tahanan perang | 999999 |
-| 11154 | tù nhân | tù nhân | tahanan | 999999 |
-| 11155 | tù nhân chính trị | tù nhân chính trị | tahanan politik | 999999 |
-| 11156 | tù và | tù và | tanduk | 999999 |
-| 11157 | tùng | tùng | tusam | 1408 |
-| 11158 | tùy | tuy | mengikuti | 1139 |
-| 11159 | tùy theo | tùy theo | mengikuti | 999999 |
-| 11160 | tú cầu | tú cầu | kembang bokor | 999999 |
-| 11161 | túc cầu | túc cầu | sepakbola | 999999 |
-| 11162 | túc mệnh | túc mệnh | nasib | 999999 |
-| 11163 | túc túc | túc túc | bajaj | 999999 |
-| 11164 | túi | tui | tas | 958 |
-| 11165 | túi bao | túi bao | kista | 999999 |
-| 11166 | túi bóng | túi bóng | kantong plastik | 999999 |
-| 11167 | túi cao su | túi cao su | kondom | 999999 |
-| 11168 | túi chườm nóng lạnh | túi chườm nóng lạnh | botol air panas | 999999 |
-| 11169 | túi giấy | túi giấy | kantong kertas | 999999 |
-| 11170 | túi mật | túi mật | kantong empedu | 999999 |
-| 11171 | túi nhựa | túi nhựa | kantong plastik | 999999 |
-| 11172 | túi ni-lông | túi ni-lông | kantong plastik | 999999 |
-| 11173 | túi quần | túi quần | saku | 999999 |
-| 11174 | túi xách | túi xách | tas tangan | 999999 |
-| 11175 | túi xách tay | túi xách tay | tas tangan | 999999 |
-| 11176 | túi áo | túi áo | saku | 999999 |
-| 11177 | tăm | tăm | tusuk gigi | 2359 |
-| 11178 | tăm bông | tăm bông | kapas pentol | 999999 |
-| 11179 | tăm xỉa răng | tăm xỉa răng | tusuk gigi | 999999 |
-| 11180 | tăm-bông | tăm-bông | tampon | 999999 |
-| 11181 | tăng ca | tăng ca | uang lembur | 999999 |
-| 11182 | tăng co2 máu | tăng co2 máu | hiperkapnia | 999999 |
-| 11183 | tăng trưởng theo cấp số nhân | tăng trưởng theo cấp số nhân | pertumbuhan eksponensial | 999999 |
-| 11184 | tăng tốc | tăng tốc | mempercepat | 999999 |
-| 11185 | tĩnh học | tĩnh học | statika | 999999 |
-| 11186 | tĩnh lự | tĩnh lự | meditasi | 999999 |
-| 11187 | tĩnh mạch | tĩnh mạch | pembuluh darah | 999999 |
-| 11188 | tĩnh điện | tĩnh điện | listrik statis | 999999 |
-| 11189 | tơ | to | sutra | 2125 |
-| 11190 | tơ lụa | tơ lụa | sutra | 999999 |
-| 11191 | tơ-gu-xi-ga-pa | tơ-gu-xi-ga-pa | tegucigalpa | 999999 |
-| 11192 | tơ-ri-pô-li | tơ-ri-pô-li | tripoli | 999999 |
-| 11193 | tơ-rớt | tơ-rớt | trust | 999999 |
-| 11194 | tư | tư | empat | 240 |
-| 11195 | tư bản | tư bản | modal | 999999 |
-| 11196 | tư duy | tư duy | pikir | 999999 |
-| 11197 | tư duy phản biện | tư duy phản biện | berpikir kritis | 999999 |
-| 11198 | tư duy tu | tư duy tu | meditasi | 999999 |
-| 11199 | tư lệnh | tư lệnh | panglima | 999999 |
-| 11200 | tư pháp | tư pháp | yudisial | 999999 |
-| 11201 | tư tưởng | tư tưởng | ide | 999999 |
-| 11202 | tư tưởng đoạn diệt | tư tưởng đoạn diệt | nihilisme | 999999 |
-| 11203 | tươi | tuoi | segar | 1673 |
-| 11204 | tương | tuong | saus | 372 |
-| 11205 | tương cà | tương cà | saus tomat | 999999 |
-| 11206 | tương lai | tương lai | masa depan | 999999 |
-| 11207 | tương tác hấp dẫn | tương tác hấp dẫn | gravitasi | 999999 |
-| 11208 | tương tự | tương tự | analog | 999999 |
-| 11209 | tương đối ngắn | tương đối ngắn | mempersingkat | 999999 |
-| 11210 | tưới | tuoi | siram | 3037 |
-| 11211 | tướng | tuong | jenderal | 634 |
-| 11212 | tướng quân | tướng quân | jenderal | 999999 |
-| 11213 | tường | tường | tembok | 959 |
-| 11214 | tường lửa | tường lửa | tembok api | 999999 |
-| 11215 | tường thuật | tường thuật | naratif | 999999 |
-| 11216 | tưởng | tuong | sosok | 416 |
-| 11217 | tưởng nhớ | tưởng nhớ | memperingati | 999999 |
-| 11218 | tưởng tượng | tưởng tượng | bayangkan | 999999 |
-| 11219 | tượng | tượng | gajah | 476 |
-| 11220 | tượng nữ thần tự do | tượng nữ thần tự do | patung liberty | 999999 |
-| 11221 | tượng thanh | tượng thanh | onomatopoeia | 999999 |
-| 11222 | tượng đài | tượng đài | tugu | 999999 |
-| 11223 | tạ | ta | pikul | 1688 |
-| 11224 | tại | tại | di dalam | 27 |
-| 11225 | tại sao | tại sao | mengapa | 999999 |
-| 11226 | tại vì | tại vì | karena | 999999 |
-| 11227 | tại đây | tại đây | sini | 999999 |
-| 11228 | tạm biệt | tạm biệt | selamat tinggal | 999999 |
-| 11229 | tạo | tao | menciptakan | 203 |
-| 11230 | tạo hoá | tạo hoá | kreator | 999999 |
-| 11231 | tạo hóa | tạo hóa | alam | 999999 |
-| 11232 | tạo khoảng cách xã hội | tạo khoảng cách xã hội | pembatasan sosial | 999999 |
-| 11233 | tạo nên | tạo nên | menciptakan | 999999 |
-| 11234 | tạo thành | tạo thành | formulir | 999999 |
-| 11235 | tạo vật | tạo vật | makhluk | 999999 |
-| 11236 | tạo vật chủ | tạo vật chủ | kreator | 999999 |
-| 11237 | tạp chí | tạp chí | majalah | 999999 |
-| 11238 | tạp chí ngôn luận | tạp chí ngôn luận | organ | 999999 |
-| 11239 | tạp chủng | tạp chủng | hibrida | 999999 |
-| 11240 | tạp dề | tạp dề | celemek | 999999 |
-| 11241 | tạp hoá | tạp hoá | toko kelontong | 999999 |
-| 11242 | tải | tai | mengunduh | 897 |
-| 11243 | tải bội | tải bội | beban lebih | 999999 |
-| 11244 | tải lên | tải lên | unggah | 999999 |
-| 11245 | tải về | tải về | mengunduh | 999999 |
-| 11246 | tải xuống | tải xuống | mengunduh | 999999 |
-| 11247 | tảo biển | tảo biển | rumput laut | 999999 |
-| 11248 | tấc anh | tấc anh | inci | 999999 |
-| 11249 | tấm gương | tấm gương | teladan | 999999 |
-| 11250 | tấm hình | tấm hình | gambar | 999999 |
-| 11251 | tấm năng lượng mặt trời | tấm năng lượng mặt trời | panel surya | 999999 |
-| 11252 | tấm quang năng | tấm quang năng | panel surya | 999999 |
-| 11253 | tấn | tan | ton | 598 |
-| 11254 | tấn công và chạy | tấn công và chạy | tabrak lari | 999999 |
-| 11255 | tất | tất | kaus kaki | 277 |
-| 11256 | tất cả | tất cả | semua | 999999 |
-| 11257 | tất nhiên | tất nhiên | tentu | 999999 |
-| 11258 | tầm nhìn | tầm nhìn | nampak | 999999 |
-| 11259 | tần số | tần số | frekuensi | 999999 |
-| 11260 | tầng | tầng | tingkat | 889 |
-| 11261 | tầng chứa nước | tầng chứa nước | akuifer | 999999 |
-| 11262 | tầng hai | tầng hai | lantai dua | 999999 |
-| 11263 | tầng hâm | tầng hâm | penjara bawah tanah | 999999 |
-| 11264 | tầng hầm | tầng hầm | bawah tanah | 999999 |
-| 11265 | tầng lớp | tầng lớp | kelas | 999999 |
-| 11266 | tầng một | tầng một | lantai dua | 999999 |
-| 11267 | tầng ngoài | tầng ngoài | eksosfer | 999999 |
-| 11268 | tầng ngậm nước | tầng ngậm nước | akuifer | 999999 |
-| 11269 | tầng nhiệt | tầng nhiệt | termosfer | 999999 |
-| 11270 | tầng đối lưu | tầng đối lưu | troposfer | 999999 |
-| 11271 | tẩm | tẩm | mausoleum | 3131 |
-| 11272 | tẩm quất | tẩm quất | pijat | 999999 |
-| 11273 | tẩu | tẩu | cangklong | 3297 |
-| 11274 | tẩy chay | tẩy chay | memboikot | 999999 |
-| 11275 | tẩy chì | tẩy chì | penghapus | 999999 |
-| 11276 | tẩy não | tẩy não | cuci otak | 999999 |
-| 11277 | tẩy sạch | tẩy sạch | kosong | 999999 |
-| 11278 | tẩy trống | tẩy trống | kosong | 999999 |
-| 11279 | tận dụng | tận dụng | memanfaatkan | 999999 |
-| 11280 | tận thế | tận thế | akhir zaman | 999999 |
-| 11281 | tập | tập | belajar | 179 |
-| 11282 | tập bản đồ | tập bản đồ | atlas | 999999 |
-| 11283 | tập hợp | tập hợp | merakit | 999999 |
-| 11284 | tập kích | tập kích | sumbang saran | 999999 |
-| 11285 | tập mẫu cây | tập mẫu cây | herbarium | 999999 |
-| 11286 | tập quán | tập quán | adat | 999999 |
-| 11287 | tập sưu tầm | tập sưu tầm | koleksi | 999999 |
-| 11288 | tập thể dục | tập thể dục | olahraga | 999999 |
-| 11289 | tập thể hình | tập thể hình | binaraga | 999999 |
-| 11290 | tập tin | tập tin | berkas | 999999 |
-| 11291 | tập trung | tập trung | titik api | 999999 |
-| 11292 | tập tạ | tập tạ | binaraga | 999999 |
-| 11293 | tập xác định | tập xác định | ranah | 999999 |
-| 11294 | tập yếu | tập yếu | kompendium | 999999 |
-| 11295 | tập đoàn | tập đoàn | koloni | 999999 |
-| 11296 | tập) | tập) | latihan | 999999 |
-| 11297 | tật | tat | cacat | 1842 |
-| 11298 | tắc | tắc | kimkit | 1105 |
-| 11299 | tắc kè | tắc kè | tokek | 999999 |
-| 11300 | tắc kè bông | tắc kè bông | bunglon | 999999 |
-| 11301 | tắc kè hoa | tắc kè hoa | bunglon | 999999 |
-| 11302 | tắc xi | tắc xi | taksi | 999999 |
-| 11303 | tắc đường | tắc đường | kemacetan | 999999 |
-| 11304 | tắm | tam | mandi | 1076 |
-| 11305 | tắm gội | tắm gội | mandi | 999999 |
-| 11306 | tắm hoa sen | tắm hoa sen | mandi | 999999 |
-| 11307 | tắm máu | tắm máu | pembantaian | 999999 |
-| 11308 | tắm rửa | tắm rửa | mandi | 999999 |
-| 11309 | tắt nguồn | tắt nguồn | mematikan | 999999 |
-| 11310 | tằm | tằm | ulat sutra | 4041 |
-| 11311 | tằng hắng | tằng hắng | mendeham | 999999 |
-| 11312 | tặng | tặng | hadiah | 1123 |
-| 11313 | tặng cách | tặng cách | datif | 999999 |
-| 11314 | tặng thưởng | tặng thưởng | imbalan | 999999 |
-| 11315 | tẽn | tẽn | tiup | 999999 |
-| 11316 | tẽn tò | tẽn tò | tiup | 999999 |
-| 11317 | tế bào | tế bào | sel | 999999 |
-| 11318 | tế bào gốc | tế bào gốc | sel induk | 999999 |
-| 11319 | tế bào học | tế bào học | sitologi | 999999 |
-| 11320 | tế bào quang điện | tế bào quang điện | fotosel | 999999 |
-| 11321 | tế bào thần kinh | tế bào thần kinh | neuron | 999999 |
-| 11322 | tếch | tếch | jati | 999999 |
-| 11323 | tết | tết | sincia | 2086 |
-| 11324 | tết ba tư | tết ba tư | norouz | 999999 |
-| 11325 | tết dương lịch | tết dương lịch | hari tahun baru | 999999 |
-| 11326 | tết nguyên tiêu | tết nguyên tiêu | festival lampion | 999999 |
-| 11327 | tết nguyên đán | tết nguyên đán | sincia | 999999 |
-| 11328 | tết ta | tết ta | sincia | 999999 |
-| 11329 | tết âm lịch | tết âm lịch | sincia | 999999 |
-| 11330 | tết đoan ngọ | tết đoan ngọ | pecun | 999999 |
-| 11331 | tể tướng | tể tướng | kanselir | 999999 |
-| 11332 | tệ | tệ | buruk | 1197 |
-| 11333 | tệp | tệp | berkas | 2985 |
-| 11334 | tệp tin | tệp tin | berkas | 999999 |
-| 11335 | tỉ | ti | miliar | 1223 |
-| 11336 | tỉ lệ | tỉ lệ | rasio | 999999 |
-| 11337 | tỉ lệ nghịch | tỉ lệ nghịch | berbanding terbalik | 999999 |
-| 11338 | tỉ lệ thuận | tỉ lệ thuận | berbanding lurus | 999999 |
-| 11339 | tỉ mỉ | tỉ mỉ | teliti | 999999 |
-| 11340 | tỉ phú | tỉ phú | milyader | 999999 |
-| 11341 | tỉ phú nghìn tỉ | tỉ phú nghìn tỉ | trilyuner | 999999 |
-| 11342 | tỉ-khâu | tỉ-khâu | biksu | 999999 |
-| 11343 | tỉ-khưu | tỉ-khưu | biksu | 999999 |
-| 11344 | tỉnh | tỉnh | kotamadya | 236 |
-| 11345 | tỉnh bang | tỉnh bang | propinsi | 999999 |
-| 11346 | tị nạn | tị nạn | pengungsi | 999999 |
-| 11347 | tịch thu | tịch thu | menyita | 999999 |
-| 11348 | tịch thâu | tịch thâu | menyita | 999999 |
-| 11349 | tịnh | tinh | gajah | 2153 |
-| 11350 | tọa thiền | tọa thiền | zazen | 999999 |
-| 11351 | tỏ ra | tỏ ra | tunjuk | 999999 |
-| 11352 | tỏ tình với ai | tỏ tình với ai | bercinta | 999999 |
-| 11353 | tỏi | tỏi | bawang putih | 3624 |
-| 11354 | tỏi tây | tỏi tây | prei | 999999 |
-| 11355 | tốc hàm | tốc hàm | stockholm | 999999 |
-| 11356 | tốc độ | tốc độ | kelajuan | 999999 |
-| 11357 | tốc độ tối đa | tốc độ tối đa | batas kecepatan | 999999 |
-| 11358 | tối | toi | malam | 399 |
-| 11359 | tối hậu thư | tối hậu thư | ultimatum | 999999 |
-| 11360 | tối nay | tối nay | nanti malam | 999999 |
-| 11361 | tối nghĩa | tối nghĩa | rancu | 999999 |
-| 11362 | tối qua | tối qua | kemarin malam | 999999 |
-| 11363 | tối thiểu | tối thiểu | minimal | 999999 |
-| 11364 | tối tăm | tối tăm | kelam | 999999 |
-| 11365 | tối đa | tối đa | maksimum | 999999 |
-| 11366 | tốn | tốn | luka bakar | 1578 |
-| 11367 | tống | tống | lagu | 1359 |
-| 11368 | tống tiền | tống tiền | pemerasan | 999999 |
-| 11369 | tốt | tot | baik | 123 |
-| 11370 | tốt bụng | tốt bụng | baik | 999999 |
-| 11371 | tốt hơn | tốt hơn | lebih baik | 999999 |
-| 11372 | tốt nhất | tốt nhất | satu-satunya | 999999 |
-| 11373 | tốt đẹp | tốt đẹp | memuaskan | 999999 |
-| 11374 | tồn tại | tồn tại | eksistensi | 999999 |
-| 11375 | tổ | to | sarang | 232 |
-| 11376 | tổ chức | tổ chức | pengaturan | 999999 |
-| 11377 | tổ chức bất vụ lợi | tổ chức bất vụ lợi | nirlaba | 999999 |
-| 11378 | tổ chức hiệp ước bắc đại tây dương | tổ chức hiệp ước bắc đại tây dương | pakta pertahanan atlantik utara | 999999 |
-| 11379 | tổ chức phi lợi nhuận | tổ chức phi lợi nhuận | nirlaba | 999999 |
-| 11380 | tổ chức thương mại thế giới | tổ chức thương mại thế giới | organisasi perdagangan dunia | 999999 |
-| 11381 | tổ chức tội phạm | tổ chức tội phạm | kejahatan terorganisasi | 999999 |
-| 11382 | tổ chức y tế thế giới | tổ chức y tế thế giới | organisasi kesehatan dunia | 999999 |
-| 11383 | tổ quốc | tổ quốc | tanah air | 999999 |
-| 11384 | tổ tiên | tổ tiên | leluhur | 999999 |
-| 11385 | tổ đội | tổ đội | pihak | 999999 |
-| 11386 | tổng | tổng | jumlah | 247 |
-| 11387 | tổng bí thư | tổng bí thư | sekretaris umum | 999999 |
-| 11388 | tổng cộng | tổng cộng | jumlah | 999999 |
-| 11389 | tổng giám mục | tổng giám mục | uskup agung | 999999 |
-| 11390 | tổng giáo phận | tổng giáo phận | keuskupan agung | 999999 |
-| 11391 | tổng hành dinh | tổng hành dinh | markas besar | 999999 |
-| 11392 | tổng hợp | tổng hợp | sintesis | 999999 |
-| 11393 | tổng quan tài liệu nghiên cứu | tổng quan tài liệu nghiên cứu | tinjauan pustaka | 999999 |
-| 11394 | tổng sản phẩm nội địa | tổng sản phẩm nội địa | produk domestik bruto | 999999 |
-| 11395 | tổng sản phẩm quốc nội | tổng sản phẩm quốc nội | produk domestik bruto | 999999 |
-| 11396 | tổng thư kí | tổng thư kí | sekretaris jenderal | 999999 |
-| 11397 | tổng thống | tổng thống | presiden | 999999 |
-| 11398 | tổng thống tân cử | tổng thống tân cử | presiden terpilih | 999999 |
-| 11399 | tổng trưởng | tổng trưởng | menteri | 999999 |
-| 11400 | tổng tuyển cử | tổng tuyển cử | pemilihan umum | 999999 |
-| 11401 | tổng tư lệnh | tổng tư lệnh | panglima tertinggi | 999999 |
-| 11402 | tội | tội | dosa | 750 |
-| 11403 | tội lỗi | tội lỗi | dosa | 999999 |
-| 11404 | tội nghiệp | tội nghiệp | malang | 999999 |
-| 11405 | tội phạm | tội phạm | kriminal | 999999 |
-| 11406 | tội phạm chiến tranh | tội phạm chiến tranh | penjahat perang | 999999 |
-| 11407 | tội phạm học | tội phạm học | kriminologi | 999999 |
-| 11408 | tội trọng | tội trọng | dosa berat | 999999 |
-| 11409 | tội ác | tội ác | kejahatan | 999999 |
-| 11410 | tội ác chiến tranh | tội ác chiến tranh | kejahatan perang | 999999 |
-| 11411 | tội ác chống lại loài người | tội ác chống lại loài người | kejahatan kemanusiaan | 999999 |
-| 11412 | tột đỉnh | tột đỉnh | zenit | 999999 |
-| 11413 | tớ | tớ | saya | 1751 |
-| 11414 | tới | tới | jatuh | 127 |
-| 11415 | tờ | to | te | 1124 |
-| 11416 | tờ báo | tờ báo | koran | 999999 |
-| 11417 | tờ đô | tờ đô | satu | 999999 |
-| 11418 | tờ-rớt | tờ-rớt | trust | 999999 |
-| 11419 | tởm | tom | menjijikkan | 4894 |
-| 11420 | tụ điện | tụ điện | kapasitor | 999999 |
-| 11421 | tục lệ | tục lệ | konvensional | 999999 |
-| 11422 | tục ngữ | tục ngữ | peribahasa | 999999 |
-| 11423 | tục tĩu | tục tĩu | kotor | 999999 |
-| 11424 | tụy | tuy | pankreas | 3477 |
-| 11425 | tủ | tủ | lemari | 1623 |
-| 11426 | tủ búp phê | tủ búp phê | lemari | 999999 |
-| 11427 | tủ chè | tủ chè | lemari | 999999 |
-| 11428 | tủ lạnh | tủ lạnh | kulkas | 999999 |
-| 11429 | tủ quần áo | tủ quần áo | lemari pakaian | 999999 |
-| 11430 | tủ sách | tủ sách | rak buku | 999999 |
-| 11431 | tủ áo | tủ áo | lemari pakaian | 999999 |
-| 11432 | tủ đựng chén | tủ đựng chén | lemari | 999999 |
-| 11433 | tủy xương | tủy xương | sumsum tulang | 999999 |
-| 11434 | tứ diện | tứ diện | tetrahedron | 999999 |
-| 11435 | tứ kị sĩ khải huyền | tứ kị sĩ khải huyền | empat penunggang kuda akhir zaman | 999999 |
-| 11436 | tứ xuyên | tứ xuyên | sichuan | 999999 |
-| 11437 | tức | tuc | marah | 688 |
-| 11438 | tức thì | tức thì | seketika | 999999 |
-| 11439 | tức thời | tức thời | waktu nyata | 999999 |
-| 11440 | tức điên | tức điên | naik darah | 999999 |
-| 11441 | từ | tu | kata | 23 |
-| 11442 | từ bi | từ bi | belas kasih | 999999 |
-| 11443 | từ bỏ | từ bỏ | mengabaikan | 999999 |
-| 11444 | từ bỏ hi vọng | từ bỏ hi vọng | menyerah | 999999 |
-| 11445 | từ chối | từ chối | menolak | 999999 |
-| 11446 | từ chức | từ chức | pengunduran diri | 999999 |
-| 11447 | từ cùng gốc | từ cùng gốc | kognat | 999999 |
-| 11448 | từ cảm thán | từ cảm thán | interjeksi | 999999 |
-| 11449 | từ cổ | từ cổ | arkaisme | 999999 |
-| 11450 | từ du nhập | từ du nhập | kata serapan | 999999 |
-| 11451 | từ ghép | từ ghép | kata majemuk | 999999 |
-| 11452 | từ giờ trở đi | từ giờ trở đi | untuk kedepannya | 999999 |
-| 11453 | từ hạ vị | từ hạ vị | hiponim | 999999 |
-| 11454 | từ khi | từ khi | sejak | 999999 |
-| 11455 | từ kết hợp | từ kết hợp | lakuran | 999999 |
-| 11456 | từ liên hệ | từ liên hệ | kopula | 999999 |
-| 11457 | từ loại | từ loại | kelas kata | 999999 |
-| 11458 | từ mượn | từ mượn | kata serapan | 999999 |
-| 11459 | từ ngoại lai | từ ngoại lai | kata serapan | 999999 |
-| 11460 | từ nguyên | từ nguyên | etimologi | 999999 |
-| 11461 | từ nguyên dân gian | từ nguyên dân gian | etimologi rakyat | 999999 |
-| 11462 | từ nguyên học | từ nguyên học | etimologi | 999999 |
-| 11463 | từ ngữ | từ ngữ | ungkapan | 999999 |
-| 11464 | từ ngữ địa phương | từ ngữ địa phương | regionalisme | 999999 |
-| 11465 | từ phân | từ phân | meronimi | 999999 |
-| 11466 | từ sông ra biển | từ sông ra biển | dari sungai ke laut | 999999 |
-| 11467 | từ sông tới biển | từ sông tới biển | dari sungai ke laut | 999999 |
-| 11468 | từ sông đến biển | từ sông đến biển | dari sungai ke laut | 999999 |
-| 11469 | từ thiện | từ thiện | amal | 999999 |
-| 11470 | từ thượng vị | từ thượng vị | hipernim | 999999 |
-| 11471 | từ trái nghĩa | từ trái nghĩa | lawan kata | 999999 |
-| 11472 | từ trường | từ trường | medan magnet | 999999 |
-| 11473 | từ trần | từ trần | mati | 999999 |
-| 11474 | từ tính | từ tính | magnetik | 999999 |
-| 11475 | từ tượng thanh | từ tượng thanh | onomatopoeia | 999999 |
-| 11476 | từ vay mượn | từ vay mượn | kata serapan | 999999 |
-| 11477 | từ vong | từ vong | mati | 999999 |
-| 11478 | từ vựng | từ vựng | kosakata | 999999 |
-| 11479 | từ điển | từ điển | kamus | 999999 |
-| 11480 | từ điển đàm thoại | từ điển đàm thoại | buku percakapan | 999999 |
-| 11481 | từ đồng nghĩa | từ đồng nghĩa | sinonim | 999999 |
-| 11482 | từ đồng âm | từ đồng âm | homofon | 999999 |
-| 11483 | từng | tung | setiap | 306 |
-| 11484 | từng gọi là | từng gọi là | dahulunya dikenal sebagai | 999999 |
-| 11485 | tử | tử | pembilang | 259 |
-| 11486 | tử cung | tử cung | rahim | 999999 |
-| 11487 | tử hình | tử hình | hukuman mati | 999999 |
-| 11488 | tử ngữ | tử ngữ | bahasa mati | 999999 |
-| 11489 | tử số | tử số | pembilang | 999999 |
-| 11490 | tử thi | tử thi | mayat | 999999 |
-| 11491 | tử thần | tử thần | malaikat maut | 999999 |
-| 11492 | tử thức | tử thức | pembilang | 999999 |
-| 11493 | tử vi | tử vi | horoskop | 999999 |
-| 11494 | tử vong | tử vong | kematian | 999999 |
-| 11495 | tửu | tửu | alkohol | 4586 |
-| 11496 | tửu quán | tửu quán | pub | 999999 |
-| 11497 | tự | tu | diri | 133 |
-| 11498 | tự do | tự do | bebas | 999999 |
-| 11499 | tự do hoá | tự do hoá | liberalisasi | 999999 |
-| 11500 | tự do ngôn luận | tự do ngôn luận | kebebasan berekspresi | 999999 |
-| 11501 | tự do phóng nhiệm | tự do phóng nhiệm | laissez faire | 999999 |
-| 11502 | tự hào | tự hào | bangga | 999999 |
-| 11503 | tự kỉ | tự kỉ | autisme | 999999 |
-| 11504 | tự lập | tự lập | berdikari | 999999 |
-| 11505 | tự nhiên | tự nhiên | alam | 999999 |
-| 11506 | tự phục vụ | tự phục vụ | swalayan | 999999 |
-| 11507 | tự sát | tự sát | bunuh diri | 999999 |
-| 11508 | tự sướng | tự sướng | merancap | 999999 |
-| 11509 | tự sự | tự sự | cerita | 999999 |
-| 11510 | tự thực | tự thực | autofagi | 999999 |
-| 11511 | tự tin | tự tin | yakin | 999999 |
-| 11512 | tự truyện | tự truyện | autobiografi | 999999 |
-| 11513 | tự trị | tự trị | otonom | 999999 |
-| 11514 | tự tại | tự tại | nirwana | 999999 |
-| 11515 | tự tử | tự tử | bunuh diri | 999999 |
-| 11516 | tự viện | tự viện | biara | 999999 |
-| 11517 | tự ăn mình | tự ăn mình | autofagi | 999999 |
-| 11518 | tự điển | tự điển | kamus | 999999 |
-| 11519 | tự động từ | tự động từ | kata kerja intransitif | 999999 |
-| 11520 | tựa | tựa | serupa | 1453 |
-| 11521 | tựa hồ | tựa hồ | seakan-akan | 999999 |
-| 11522 | tựa như | tựa như | serupa | 999999 |
-| 11523 | tỳ linh | tỳ linh | kambing hutan | 999999 |
-| 11524 | tỵ nạn | tỵ nạn | pengungsi | 999999 |
-| 11525 | tỷ | ty | miliar | 592 |
-| 11526 | tỷ giá hối đoái | tỷ giá hối đoái | nilai tukar | 999999 |
-| 11527 | tỷ lệ | tỷ lệ | pecahan | 999999 |
-| 11528 | tỷ lệ phần trăm | tỷ lệ phần trăm | persentase | 999999 |
-| 11529 | tỷ suất | tỷ suất | angka | 999999 |
-| 11530 | u | u | ibu | 999999 |
-| 11531 | u ám | u ám | mendung | 999999 |
-| 11532 | u-a-ga-đu-gu | u-a-ga-đu-gu | ouagadougou | 999999 |
-| 11533 | u-crai-na | u-crai-na | ukraina | 999999 |
-| 11534 | u-cờ-ren | u-cờ-ren | ukraina | 999999 |
-| 11535 | u-dơ-bê-ki-xtan | u-dơ-bê-ki-xtan | uzbekistan | 999999 |
-| 11536 | u-lan ba-to | u-lan ba-to | ulan bator | 999999 |
-| 11537 | u-ru-goay | u-ru-goay | uruguay | 999999 |
-| 11538 | ui da | ui da | aduh | 999999 |
-| 11539 | ui giời ơi | ui giời ơi | astaga | 999999 |
-| 11540 | ui trời ơi | ui trời ơi | astaga | 999999 |
-| 11541 | uluru | uluru | uluru | 999999 |
-| 11542 | ung thư | ung thư | kanker | 999999 |
-| 11543 | ung thư biểu mô | ung thư biểu mô | karsinoma | 999999 |
-| 11544 | ung thư da | ung thư da | kanker kulit | 999999 |
-| 11545 | ung thư dạ dày | ung thư dạ dày | kanker lambung | 999999 |
-| 11546 | ung thư học | ung thư học | onkologi | 999999 |
-| 11547 | ung thư phổi | ung thư phổi | kanker paru-paru | 999999 |
-| 11548 | unicode | unicode | unicode | 999999 |
-| 11549 | ununenni | ununenni | ununenium | 999999 |
-| 11550 | uy hiếp | uy hiếp | ancaman | 999999 |
-| 11551 | uy kiên | uy kiên | ukraina | 999999 |
-| 11552 | uy nê tư | uy nê tư | venesia | 999999 |
-| 11553 | uy tín | uy tín | prestise | 999999 |
-| 11554 | uytky | uytky | wiski | 999999 |
-| 11555 | uyển ngữ | uyển ngữ | eufemisme | 999999 |
-| 11556 | uây khyếm mẹ | uây khyếm mẹ | mumi | 999999 |
-| 11557 | uých-sân-ri (respelling) | uých-sân-ri (respelling) | wikikamus | 999999 |
-| 11558 | uýt-ki | uýt-ki | wiski | 999999 |
-| 11559 | uýt-xki | uýt-xki | wiski | 999999 |
-| 11560 | uất kim cương | uất kim cương | tulip | 999999 |
-| 11561 | uất kim hương | uất kim hương | tulip | 999999 |
-| 11562 | uẩn | uẩn | khandha | 4042 |
-| 11563 | uốn ván | uốn ván | tetanus | 999999 |
-| 11564 | uống | uong | minum | 498 |
-| 11565 | uống rượu | uống rượu | minum-minum | 999999 |
-| 11566 | uống say | uống say | minum-minum | 999999 |
-| 11567 | uỷ ban | uỷ ban | komite | 999999 |
-| 11568 | uỷ thác | uỷ thác | wakil | 999999 |
-| 11569 | v.v. | v.v. | dll. | 999999 |
-| 11570 | va li | va li | koper | 999999 |
-| 11571 | va-lét-ta | va-lét-ta | valletta | 999999 |
-| 11572 | va-nu-a-tu | va-nu-a-tu | vanuatu | 999999 |
-| 11573 | va-ti-căng | va-ti-căng | vatikan | 999999 |
-| 11574 | va-đu-dơ | va-đu-dơ | vaduz | 999999 |
-| 11575 | vai | vai | peranan | 697 |
-| 11576 | vai trò | vai trò | fungsi | 999999 |
-| 11577 | van | van | katup | 1454 |
-| 11578 | vang | vang | sepang | 1689 |
-| 11579 | vang đỏ | vang đỏ | anggur merah | 999999 |
-| 11580 | vani | vani | vanili | 6890 |
-| 11581 | vanilla | vanilla | vanili | 9504 |
-| 11582 | various | various | kalian | 999999 |
-| 11583 | vcl | vcl | wkwkwk | 999999 |
-| 11584 | ve | ve | caplak | 2841 |
-| 11585 | ve sầu | ve sầu | tonggeret | 999999 |
-| 11586 | ven | ven | pembuluh darah | 1674 |
-| 11587 | ven (đường) | ven (đường) | ambang | 999999 |
-| 11588 | veracruz | veracruz | veracruz | 999999 |
-| 11589 | vi | vi | sirip | 518 |
-| 11590 | vi ba | vi ba | gelombang mikro | 999999 |
-| 11591 | vi hiến | vi hiến | inkonstitusional | 999999 |
-| 11592 | vi khuẩn | vi khuẩn | mikrob | 999999 |
-| 11593 | vi mạch | vi mạch | cip | 999999 |
-| 11594 | vi mạch tích hợp | vi mạch tích hợp | cip | 999999 |
-| 11595 | vi phim | vi phim | mikrofilm | 999999 |
-| 11596 | vi phân | vi phân | perbedaan | 999999 |
-| 11597 | vi quốc gia | vi quốc gia | mikronasion | 999999 |
-| 11598 | vi rút | vi rút | virus | 999999 |
-| 11599 | vi sinh vật | vi sinh vật | mikrob | 999999 |
-| 11600 | vi sinh vật học | vi sinh vật học | mikrobiologi | 999999 |
-| 11601 | vi sóng | vi sóng | gelombang mikro | 999999 |
-| 11602 | vi ta min | vi ta min | vitamin | 999999 |
-| 11603 | vi trùng | vi trùng | mikrob | 999999 |
-| 11604 | vi trùng corona | vi trùng corona | koronavirus | 999999 |
-| 11605 | vi điều khiển | vi điều khiển | mikrokontroler | 999999 |
-| 11606 | vi-rút | vi-rút | virus | 999999 |
-| 11607 | vi-rút corona | vi-rút corona | koronavirus | 999999 |
-| 11608 | vi-rút học | vi-rút học | virologi | 999999 |
-| 11609 | vi-ô-lông-xen | vi-ô-lông-xen | selo | 999999 |
-| 11610 | vi-đê-ô | vi-đê-ô | video | 999999 |
-| 11611 | video game | video game | permainan komputer | 999999 |
-| 11612 | vin-ni-út | vin-ni-út | vilnius | 999999 |
-| 11613 | vinh quang | vinh quang | gemilang | 999999 |
-| 11614 | viola | viola | viola | 999999 |
-| 11615 | virus corona | virus corona | koronavirus | 999999 |
-| 11616 | virus học | virus học | virologi | 999999 |
-| 11617 | vishnu | vishnu | wisnu | 999999 |
-| 11618 | viêm | viêm | peradangan | 1532 |
-| 11619 | viêm bàng quang | viêm bàng quang | sistitis | 999999 |
-| 11620 | viêm dạ dày | viêm dạ dày | gastritis | 999999 |
-| 11621 | viêm phế quản | viêm phế quản | bronkitis | 999999 |
-| 11622 | viêm phổi | viêm phổi | pneumonia | 999999 |
-| 11623 | viêm ruột thừa | viêm ruột thừa | apendisitis | 999999 |
-| 11624 | viên | viên | wina | 92 |
-| 11625 | viên chức | viên chức | pegawai negeri | 999999 |
-| 11626 | viên thuốc | viên thuốc | pil | 999999 |
-| 11627 | viên thuốc con nhộng | viên thuốc con nhộng | kapsul | 999999 |
-| 11628 | viên tịch | viên tịch | mati | 999999 |
-| 11629 | viêng chăn | viêng chăn | vientiane | 999999 |
-| 11630 | viết | viet | tulis | 389 |
-| 11631 | viết bi | viết bi | bolpen | 999999 |
-| 11632 | viết chì | viết chì | pensil | 999999 |
-| 11633 | viết chì bấm | viết chì bấm | pensil mekanik | 999999 |
-| 11634 | viết chì màu | viết chì màu | krayon | 999999 |
-| 11635 | viết chương trình | viết chương trình | kitab undang-undang | 999999 |
-| 11636 | viết máy | viết máy | pen | 999999 |
-| 11637 | viết mực | viết mực | pen | 999999 |
-| 11638 | viết thảo | viết thảo | kursif | 999999 |
-| 11639 | viết tắt | viết tắt | singkatan | 999999 |
-| 11640 | viễn thám | viễn thám | penginderaan jauh | 999999 |
-| 11641 | viễn thông | viễn thông | telekomunikasi | 999999 |
-| 11642 | viễn thị | viễn thị | rabun dekat | 999999 |
-| 11643 | viễn trắc | viễn trắc | telemetri | 999999 |
-| 11644 | viễn tây | viễn tây | barat jauh | 999999 |
-| 11645 | viễn tín | viễn tín | teleks | 999999 |
-| 11646 | viễn đông | viễn đông | timur jauh | 999999 |
-| 11647 | việc | viec | materi | 51 |
-| 11648 | việc luận tội | việc luận tội | pemakzulan | 999999 |
-| 11649 | việc làm | việc làm | kerjaan | 999999 |
-| 11650 | việc đàn hặc | việc đàn hặc | pemakzulan | 999999 |
-| 11651 | viện | vien | institut | 400 |
-| 11652 | viện cứu tế | viện cứu tế | asilum | 999999 |
-| 11653 | viện hàn lâm | viện hàn lâm | akademi | 999999 |
-| 11654 | viện sĩ | viện sĩ | akademikus | 999999 |
-| 11655 | viện đu-ma | viện đu-ma | duma | 999999 |
-| 11656 | việt nam | việt nam | vietnam | 999999 |
-| 11657 | việt nam cộng hoà | việt nam cộng hoà | vietnam selatan | 999999 |
-| 11658 | việt nam dân chủ cộng hoà | việt nam dân chủ cộng hoà | vietnam utara | 999999 |
-| 11659 | việt quất xanh | việt quất xanh | bluberi | 999999 |
-| 11660 | vkl | vkl | wkwkwk | 999999 |
-| 11661 | vl | vl | wkwkwk | 999999 |
-| 11662 | vo vo | vo vo | dengung | 999999 |
-| 11663 | vodka | vodka | vodka | 6785 |
-| 11664 | voi | voi | gajah | 1899 |
-| 11665 | vonfam | vonfam | wolfram | 999999 |
-| 11666 | vua | vua | raja | 698 |
-| 11667 | vua arthur | vua arthur | raja arthur | 999999 |
-| 11668 | vua ba tư | vua ba tư | syah | 999999 |
-| 11669 | vui | vui | senang | 427 |
-| 11670 | vui lòng | vui lòng | minta tolong | 999999 |
-| 11671 | vun | vun | tanah | 9055 |
-| 11672 | vung | vung | tudung | 4003 |
-| 11673 | vuông | vuong | persegi | 1610 |
-| 11674 | vuông góc | vuông góc | siku-siku | 999999 |
-| 11675 | vuốt | vuốt | elus | 2472 |
-| 11676 | vuốt ve | vuốt ve | elus | 999999 |
-| 11677 | và | va | dan | 2 |
-| 11678 | và cộng sự | và cộng sự | dkk. (dan kawan-kawan) | 999999 |
-| 11679 | vài | vai | beberapa | 573 |
-| 11680 | vàng | vang | kuning | 614 |
-| 11681 | vàng canh | vàng canh | jeruk sitrun | 999999 |
-| 11682 | vàng da | vàng da | sakit kuning | 999999 |
-| 11683 | vàng kim | vàng kim | mas | 999999 |
-| 11684 | vàng kim loại | vàng kim loại | mas | 999999 |
-| 11685 | vàng mơ | vàng mơ | aprikot | 999999 |
-| 11686 | vành đai | vành đai | sabuk | 999999 |
-| 11687 | vào | vao | masuk | 29 |
-| 11688 | vào trong | vào trong | menjadi | 999999 |
-| 11689 | vá mắt | vá mắt | penutup mata | 999999 |
-| 11690 | vác | vác | bawa | 2731 |
-| 11691 | vác-sa-va | vác-sa-va | warsawa | 999999 |
-| 11692 | vách đá | vách đá | tebing | 999999 |
-| 11693 | vái | vai | sembah | 6786 |
-| 11694 | ván | van | panel | 2101 |
-| 11695 | ván cờ lớn | ván cờ lớn | permainan besar | 999999 |
-| 11696 | ván trượt | ván trượt | papan luncur | 999999 |
-| 11697 | ván trắng | ván trắng | merunduk | 999999 |
-| 11698 | ván ép | ván ép | kayu lapis | 999999 |
-| 11699 | váng sữa | váng sữa | krim | 999999 |
-| 11700 | váy | vay | rok | 1783 |
-| 11701 | vân nam | vân nam | yunnan | 999999 |
-| 11702 | vân tay | vân tay | sidik jari | 999999 |
-| 11703 | vân vân | vân vân | dan sebagainya | 999999 |
-| 11704 | vâng | vang | ya | 2243 |
-| 11705 | vâng lời | vâng lời | mendengarkan | 999999 |
-| 11706 | vây | vay | sirip | 1624 |
-| 11707 | vãi | vãi | berengsek | 4004 |
-| 11708 | vãi lol | vãi lol | wkwkwk | 999999 |
-| 11709 | vé | vé | karcis | 1409 |
-| 11710 | véc ni | véc ni | pernis | 999999 |
-| 11711 | véo | veo | mencubit | 8705 |
-| 11712 | vét | vét | mengikis | 3436 |
-| 11713 | vét máng | vét máng | jilmek | 999999 |
-| 11714 | vê | ve | ve | 5579 |
-| 11715 | vê-nê-du-ê-la | vê-nê-du-ê-la | venezuela | 999999 |
-| 11716 | vì | vi | karena | 85 |
-| 11717 | vì sao | vì sao | mengapa | 999999 |
-| 11718 | ví | vi | dompet | 872 |
-| 11719 | ví dụ | ví dụ | misal | 999999 |
-| 11720 | ví tiền | ví tiền | dompet | 999999 |
-| 11721 | vít | vit | sekrup | 4487 |
-| 11722 | vò | vò | kapal | 3258 |
-| 11723 | vòi | vòi | belalai | 2684 |
-| 11724 | vòi hoa sen | vòi hoa sen | dus | 999999 |
-| 11725 | vòi nhụy | vòi nhụy | gaya | 999999 |
-| 11726 | vòi rồng | vòi rồng | tornado | 999999 |
-| 11727 | vòi sen | vòi sen | dus | 999999 |
-| 11728 | vòi tắm | vòi tắm | dus | 999999 |
-| 11729 | vòi voi | vòi voi | belalai | 999999 |
-| 11730 | vòi xịt vệ sinh | vòi xịt vệ sinh | pancuran cebok | 999999 |
-| 11731 | vòng | vòng | babak | 525 |
-| 11732 | vòng hoa | vòng hoa | bumban | 999999 |
-| 11733 | vòng nam cực | vòng nam cực | lingkar antartik | 999999 |
-| 11734 | vòng quay ngựa gỗ | vòng quay ngựa gỗ | karusel | 999999 |
-| 11735 | vòng tay | vòng tay | gelang | 999999 |
-| 11736 | vòng tròn | vòng tròn | lingkaran | 999999 |
-| 11737 | vòng xuyến | vòng xuyến | bundaran | 999999 |
-| 11738 | vòng đu quay | vòng đu quay | bianglala | 999999 |
-| 11739 | vòng đời | vòng đời | daur hidup | 999999 |
-| 11740 | vót | vot | mengasah | 9442 |
-| 11741 | vô | vo | masuk | 307 |
-| 11742 | vô bờ | vô bờ | nirbatas | 999999 |
-| 11743 | vô chính phủ | vô chính phủ | anarki | 999999 |
-| 11744 | vô cảm | vô cảm | apatis | 999999 |
-| 11745 | vô cực | vô cực | tak hingga | 999999 |
-| 11746 | vô dụng | vô dụng | tidak berguna | 999999 |
-| 11747 | vô gia cư | vô gia cư | tuna wisma | 999999 |
-| 11748 | vô hạn | vô hạn | nirbatas | 999999 |
-| 11749 | vô lễ | vô lễ | tidak sopan | 999999 |
-| 11750 | vô sinh | vô sinh | steril | 999999 |
-| 11751 | vô sản | vô sản | proletar | 999999 |
-| 11752 | vô sản các nước, đoàn kết lại | vô sản các nước, đoàn kết lại | kaum buruh sedunia, bersatulah | 999999 |
-| 11753 | vô sản toàn thế giới, liên hiệp lại | vô sản toàn thế giới, liên hiệp lại | kaum buruh sedunia, bersatulah | 999999 |
-| 11754 | vô sản toàn thế giới, đoàn kết lại | vô sản toàn thế giới, đoàn kết lại | kaum buruh sedunia, bersatulah | 999999 |
-| 11755 | vô thần luận | vô thần luận | ateisme | 999999 |
-| 11756 | vô trùng | vô trùng | steril | 999999 |
-| 11757 | vô tuyến | vô tuyến | nirkabel | 999999 |
-| 11758 | vô tuyến truyền hình | vô tuyến truyền hình | televisi | 999999 |
-| 11759 | vô tuyến truyền thanh | vô tuyến truyền thanh | peti bicara | 999999 |
-| 11760 | vô tuyến điện | vô tuyến điện | peti bicara | 999999 |
-| 11761 | vô tính | vô tính | aseksualitas | 999999 |
-| 11762 | vô vi | vô vi | nirwana | 999999 |
-| 11763 | vô đạo đức | vô đạo đức | asusila | 999999 |
-| 11764 | vô-lăng | vô-lăng | setir | 999999 |
-| 11765 | vôi | voi | kapur | 2530 |
-| 11766 | vôn | von | volt | 9978 |
-| 11767 | vôn kế | vôn kế | voltmeter | 999999 |
-| 11768 | vông nem | vông nem | dedap | 999999 |
-| 11769 | vôtca | vôtca | vodka | 999999 |
-| 11770 | võ hiệp | võ hiệp | cerita silat | 999999 |
-| 11771 | võ sĩ | võ sĩ | samurai | 999999 |
-| 11772 | võ sĩ giác đấu | võ sĩ giác đấu | gladiator | 999999 |
-| 11773 | võ sĩ đạo | võ sĩ đạo | bushido | 999999 |
-| 11774 | võ thuật | võ thuật | seni bela diri | 999999 |
-| 11775 | võ thuật trung quốc | võ thuật trung quốc | kungfu | 999999 |
-| 11776 | võ đường | võ đường | dojo | 999999 |
-| 11777 | võng mạc | võng mạc | retina | 999999 |
-| 11778 | vù vù | vù vù | dengung | 999999 |
-| 11779 | vùng | vùng | kawasan | 428 |
-| 11780 | vùng biển | vùng biển | perairan wilayah | 999999 |
-| 11781 | vùng biển quốc tế | vùng biển quốc tế | perairan internasional | 999999 |
-| 11782 | vùng bảo hộ bohemia và moravia | vùng bảo hộ bohemia và moravia | protektorat bohemia dan moravia | 999999 |
-| 11783 | vùng bắc cực | vùng bắc cực | arktika | 999999 |
-| 11784 | vùng davao | vùng davao | wilayah davao | 999999 |
-| 11785 | vùng dưới đồi | vùng dưới đồi | hipotalamus | 999999 |
-| 11786 | vùng khabarovsk | vùng khabarovsk | krai khabarovsk | 999999 |
-| 11787 | vùng nhiệt đới | vùng nhiệt đới | tropis | 999999 |
-| 11788 | vùng nhớ đệm | vùng nhớ đệm | singgahan | 999999 |
-| 11789 | vùng nước | vùng nước | perairan | 999999 |
-| 11790 | vùng trời | vùng trời | wilayah udara | 999999 |
-| 11791 | vùng đặc biệt yogyakarta | vùng đặc biệt yogyakarta | daerah istimewa yogyakarta | 999999 |
-| 11792 | vùng đồng lầy | vùng đồng lầy | paya | 999999 |
-| 11793 | vú | vu | payudara | 1690 |
-| 11794 | văn bia | văn bia | epitaf | 999999 |
-| 11795 | văn bản | văn bản | teks | 999999 |
-| 11796 | văn chương | văn chương | kesusasteraan | 999999 |
-| 11797 | văn cảnh | văn cảnh | konteks | 999999 |
-| 11798 | văn hoá | văn hoá | budaya | 999999 |
-| 11799 | văn hóa người hâm mộ | văn hóa người hâm mộ | kepenggemaran | 999999 |
-| 11800 | văn học | văn học | kesusasteraan | 999999 |
-| 11801 | văn học dân gian | văn học dân gian | folklor | 999999 |
-| 11802 | văn kiện | văn kiện | dokumen | 999999 |
-| 11803 | văn minh | văn minh | peradaban | 999999 |
-| 11804 | văn phòng | văn phòng | biro | 999999 |
-| 11805 | văn phòng phẩm | văn phòng phẩm | alat tulis | 999999 |
-| 11806 | văn phòng tổng thư ký | văn phòng tổng thư ký | sekretariat | 999999 |
-| 11807 | văn phạm | văn phạm | tata bahasa | 999999 |
-| 11808 | văn thù | văn thù | manjusri | 999999 |
-| 11809 | văn thù sư lợi | văn thù sư lợi | manjusri | 999999 |
-| 11810 | văn tuyển | văn tuyển | antologi | 999999 |
-| 11811 | văn xuôi | văn xuôi | prosa | 999999 |
-| 11812 | vĩ | vĩ | busur | 1174 |
-| 11813 | vĩ cuồng | vĩ cuồng | gangguan kepribadian narsisistik | 999999 |
-| 11814 | vĩ cầm | vĩ cầm | biola | 999999 |
-| 11815 | vĩ đại | vĩ đại | besar | 999999 |
-| 11816 | vĩnh biệt | vĩnh biệt | mati | 999999 |
-| 11817 | vũ công | vũ công | penari | 999999 |
-| 11818 | vũ hội | vũ hội | bola | 999999 |
-| 11819 | vũ khí | vũ khí | senjata | 999999 |
-| 11820 | vũ khí công thành | vũ khí công thành | mesin kepung | 999999 |
-| 11821 | vũ khí huỷ diệt hàng loạt | vũ khí huỷ diệt hàng loạt | senjata pemusnah massal | 999999 |
-| 11822 | vũ khí hóa học | vũ khí hóa học | senjata kimia | 999999 |
-| 11823 | vũ khí hạt nhân | vũ khí hạt nhân | senjata nuklir | 999999 |
-| 11824 | vũ khí nóng | vũ khí nóng | senjata api | 999999 |
-| 11825 | vũ lực | vũ lực | kekuatan | 999999 |
-| 11826 | vũ thuật | vũ thuật | seni bela diri | 999999 |
-| 11827 | vũ trang | vũ trang | lengan | 999999 |
-| 11828 | vũ trụ | vũ trụ | alam | 999999 |
-| 11829 | vũ đài | vũ đài | gelanggang | 999999 |
-| 11830 | vũng | vũng | genangan | 2260 |
-| 11831 | vơ-ni-dơ | vơ-ni-dơ | venesia | 999999 |
-| 11832 | vương gia | vương gia | keluarga kerajaan | 999999 |
-| 11833 | vương miện | vương miện | mahkota | 999999 |
-| 11834 | vương quyền | vương quyền | royalti | 999999 |
-| 11835 | vương quốc | vương quốc | kerajaan | 999999 |
-| 11836 | vương quốc anh | vương quốc anh | kerajaan bersatu | 999999 |
-| 11837 | vương quốc bỉ | vương quốc bỉ | kerajaan belgia | 999999 |
-| 11838 | vương quốc liên hiệp anh và bắc ái nhĩ lan | vương quốc liên hiệp anh và bắc ái nhĩ lan | kerajaan bersatu britania raya dan irlandia utara | 999999 |
-| 11839 | vương quốc liên hiệp anh và ireland | vương quốc liên hiệp anh và ireland | kerajaan serikat britania raya dan irlandia | 999999 |
-| 11840 | vương quốc maroc | vương quốc maroc | kerajaan maroko | 999999 |
-| 11841 | vương quốc scotland | vương quốc scotland | kerajaan skotlandia | 999999 |
-| 11842 | vương quốc ý | vương quốc ý | kerajaan italia | 999999 |
-| 11843 | vương quốc ả rập xê út | vương quốc ả rập xê út | kerajaan arab saudi | 999999 |
-| 11844 | vương triều | vương triều | wangsa | 999999 |
-| 11845 | vương triều hồi giáo | vương triều hồi giáo | khilafah | 999999 |
-| 11846 | vương tử | vương tử | pangeran | 999999 |
-| 11847 | vướng mắc lượng tử | vướng mắc lượng tử | keterkaitan kuantum | 999999 |
-| 11848 | vườn | vườn | taman | 982 |
-| 11849 | vườn quốc gia | vườn quốc gia | taman nasional | 999999 |
-| 11850 | vườn rau | vườn rau | taman | 999999 |
-| 11851 | vườn thú | vườn thú | kebun binatang | 999999 |
-| 11852 | vườn trẻ | vườn trẻ | taman kanak-kanak | 999999 |
-| 11853 | vượn | vuon | kera | 5098 |
-| 11854 | vượn cáo | vượn cáo | warik | 999999 |
-| 11855 | vượt qua | vượt qua | mengatasi | 999999 |
-| 11856 | vạc | vạc | kaldron | 4939 |
-| 11857 | vạch | vach | lukis | 2175 |
-| 11858 | vạn | vạn | banyak sekali | 1311 |
-| 11859 | vạn lí trường thành | vạn lí trường thành | tembok besar tiongkok | 999999 |
-| 11860 | vạn lý trường thành | vạn lý trường thành | tembok besar tiongkok | 999999 |
-| 11861 | vạn tuế | vạn tuế | hore | 999999 |
-| 11862 | vạn tượng | vạn tượng | vientiane | 999999 |
-| 11863 | vạn vật | vạn vật | ciptaan | 999999 |
-| 11864 | vạt | vat | rok | 3552 |
-| 11865 | vả | va | menampar | 1874 |
-| 11866 | vải | vải | kain | 1991 |
-| 11867 | vải kaki | vải kaki | kaki | 999999 |
-| 11868 | vải khaki | vải khaki | kaki | 999999 |
-| 11869 | vải liệm | vải liệm | kafan | 999999 |
-| 11870 | vải lụa | vải lụa | sutra | 999999 |
-| 11871 | vải taffeta | vải taffeta | taf | 999999 |
-| 11872 | vải tafta | vải tafta | taf | 999999 |
-| 11873 | vải trải giường | vải trải giường | seprai | 999999 |
-| 11874 | vảy | vảy | sisik | 3224 |
-| 11875 | vấn đề | vấn đề | masalah | 999999 |
-| 11876 | vất | vat | buang | 2176 |
-| 11877 | vẫn | van | masih | 173 |
-| 11878 | vẫn thạch | vẫn thạch | meteorit | 999999 |
-| 11879 | vẫy | vẫy | alun | 3163 |
-| 11880 | vẫy tay | vẫy tay | alun | 999999 |
-| 11881 | vận | van | keberuntungan | 420 |
-| 11882 | vận hành | vận hành | pergi | 999999 |
-| 11883 | vận may | vận may | keberuntungan | 999999 |
-| 11884 | vận mệnh | vận mệnh | nasib | 999999 |
-| 11885 | vận tốc | vận tốc | kecepatan | 999999 |
-| 11886 | vận tốc của tiền tệ | vận tốc của tiền tệ | kecepatan | 999999 |
-| 11887 | vận động | vận động | kampanye | 999999 |
-| 11888 | vận động viên | vận động viên | olahragawan | 999999 |
-| 11889 | vật | vật | benda | 254 |
-| 11890 | vật chất | vật chất | zat | 999999 |
-| 11891 | vật chất tối | vật chất tối | materi gelap | 999999 |
-| 11892 | vật chủ | vật chủ | pejamu | 999999 |
-| 11893 | vật cưng | vật cưng | hewan peliharaan | 999999 |
-| 11894 | vật cản | vật cản | halangan | 999999 |
-| 11895 | vật ký sinh | vật ký sinh | parasit | 999999 |
-| 11896 | vật kỳ lạ | vật kỳ lạ | fenomena | 999999 |
-| 11897 | vật lý hạt | vật lý hạt | fisika partikel | 999999 |
-| 11898 | vật lý học | vật lý học | fisika | 999999 |
-| 11899 | vật lý thiên văn | vật lý thiên văn | astrofisika | 999999 |
-| 11900 | vật phi thường | vật phi thường | fenomena | 999999 |
-| 11901 | vật phẩm | vật phẩm | benda | 999999 |
-| 11902 | vật quý | vật quý | harta | 999999 |
-| 11903 | vật tay | vật tay | panco | 999999 |
-| 11904 | vật thể | vật thể | objek | 999999 |
-| 11905 | vật thể lạ | vật thể lạ | benda asing | 999999 |
-| 11906 | vật triển lãm | vật triển lãm | pameran | 999999 |
-| 11907 | vật trưng bày | vật trưng bày | pameran | 999999 |
-| 11908 | vậy | vậy | bahwa | 147 |
-| 11909 | vậy nên | vậy nên | jadi | 999999 |
-| 11910 | vắc-xin | vắc-xin | vaksin | 999999 |
-| 11911 | vắng mặt | vắng mặt | absen | 999999 |
-| 11912 | vắt | vat | memeras | 3625 |
-| 11913 | vắt sữa | vắt sữa | susu | 999999 |
-| 11914 | vằn thắn | vằn thắn | pangsit | 999999 |
-| 11915 | vẹo | vẹo | seratus ribu | 5518 |
-| 11916 | vẹt | vet | nuri | 4045 |
-| 11917 | vẻ | vẻ | air muka | 593 |
-| 11918 | vẽ | ve | lukis | 1267 |
-| 11919 | vết | vet | jejak | 995 |
-| 11920 | vết cào | vết cào | garuk | 999999 |
-| 11921 | vết cắn | vết cắn | gigit | 999999 |
-| 11922 | vết thương | vết thương | luka | 999999 |
-| 11923 | vết xe đổ | vết xe đổ | teladan | 999999 |
-| 11924 | vết xước | vết xước | garuk | 999999 |
-| 11925 | về | về | pulang | 28 |
-| 11926 | về hưu | về hưu | istirahat | 999999 |
-| 11927 | về hướng | về hướng | terhadap | 999999 |
-| 11928 | về phía | về phía | terhadap | 999999 |
-| 11929 | vệ sinh | vệ sinh | toilet | 999999 |
-| 11930 | vệ sĩ | vệ sĩ | pengawal | 999999 |
-| 11931 | vệ tinh | vệ tinh | satelit | 999999 |
-| 11932 | vệ tinh nhân tạo | vệ tinh nhân tạo | satelit | 999999 |
-| 11933 | vệ-đà | vệ-đà | weda | 999999 |
-| 11934 | vỉa hè | vỉa hè | turapan | 999999 |
-| 11935 | vị | vi | rasa | 130 |
-| 11936 | vị giác | vị giác | rasa | 999999 |
-| 11937 | vị hôn phu | vị hôn phu | tunangan | 999999 |
-| 11938 | vị ngữ | vị ngữ | predikat | 999999 |
-| 11939 | vị thánh | vị thánh | santo | 999999 |
-| 11940 | vị tinh | vị tinh | micin | 999999 |
-| 11941 | vị trí | vị trí | situasi | 999999 |
-| 11942 | vị trí cách | vị trí cách | lokatif | 999999 |
-| 11943 | vị trí cấu âm | vị trí cấu âm | daerah artikulasi | 999999 |
-| 11944 | vịnh | vinh | teluk | 1815 |
-| 11945 | vịnh aden | vịnh aden | teluk aden | 999999 |
-| 11946 | vịnh alaska | vịnh alaska | teluk alaska | 999999 |
-| 11947 | vịnh ba tư | vịnh ba tư | teluk persia | 999999 |
-| 11948 | vịnh baffin | vịnh baffin | teluk baffin | 999999 |
-| 11949 | vịnh bengal | vịnh bengal | teluk benggala | 999999 |
-| 11950 | vịnh biscay | vịnh biscay | teluk biscay | 999999 |
-| 11951 | vịnh bothnia | vịnh bothnia | teluk bothnia | 999999 |
-| 11952 | vịnh california | vịnh california | teluk california | 999999 |
-| 11953 | vịnh guinea | vịnh guinea | teluk guinea | 999999 |
-| 11954 | vịnh hudson | vịnh hudson | teluk hudson | 999999 |
-| 11955 | vịnh hẹp băng hà | vịnh hẹp băng hà | teluk kutub | 999999 |
-| 11956 | vịnh mexico | vịnh mexico | teluk meksiko | 999999 |
-| 11957 | vịnh méxico | vịnh méxico | teluk meksiko | 999999 |
-| 11958 | vịnh mê-hi-cô | vịnh mê-hi-cô | teluk meksiko | 999999 |
-| 11959 | vịnh mễ | vịnh mễ | teluk meksiko | 999999 |
-| 11960 | vịnh mễ tây cơ | vịnh mễ tây cơ | teluk meksiko | 999999 |
-| 11961 | vịnh phần lan | vịnh phần lan | teluk finlandia | 999999 |
-| 11962 | vịnh péc-xích | vịnh péc-xích | teluk persia | 999999 |
-| 11963 | vịnh riga | vịnh riga | teluk riga | 999999 |
-| 11964 | vịnh thái lan | vịnh thái lan | teluk thailand | 999999 |
-| 11965 | vịnh ả rập | vịnh ả rập | teluk persia | 999999 |
-| 11966 | vịt | vit | bebek | 2061 |
-| 11967 | vịt con | vịt con | itik | 999999 |
-| 11968 | vịt cái | vịt cái | merunduk | 999999 |
-| 11969 | vịt donald | vịt donald | donal bebek | 999999 |
-| 11970 | vịt quay bắc kinh | vịt quay bắc kinh | bebek peking | 999999 |
-| 11971 | vịt đầu vàng | vịt đầu vàng | itik bungalan | 999999 |
-| 11972 | vọng cát | vọng cát | bangkok | 999999 |
-| 11973 | vọng lâu | vọng lâu | saung | 999999 |
-| 11974 | vọp bẻ | vọp bẻ | keram | 999999 |
-| 11975 | vỏ | vo | kulit kayu | 1326 |
-| 11976 | vỏ chuối | vỏ chuối | kulit pisang | 999999 |
-| 11977 | vỏ cây | vỏ cây | kulit pohon | 999999 |
-| 11978 | vỏ sò | vỏ sò | kerang laut | 999999 |
-| 11979 | vỏ trứng | vỏ trứng | cangkang | 999999 |
-| 11980 | vốc | vốc | segenggam | 999999 |
-| 11981 | vốn | vốn | modal | 873 |
-| 11982 | vỗ | vo | menampar | 2346 |
-| 11983 | vỗ béo | vỗ béo | menggemukkan | 999999 |
-| 11984 | vỗ tay | vỗ tay | tepuk tangan | 999999 |
-| 11985 | vội lên | vội lên | mari | 999999 |
-| 11986 | vớ | vớ | kaus kaki | 3299 |
-| 11987 | vớ vẩn | vớ vẩn | mengarut | 999999 |
-| 11988 | với | voi | dengan | 13 |
-| 11989 | với nhau | với nhau | bersama | 999999 |
-| 11990 | vờ | vo | ve | 3193 |
-| 11991 | vở | vở | notes | 2042 |
-| 11992 | vở ba lê | vở ba lê | balet | 999999 |
-| 11993 | vở kịch | vở kịch | drama | 999999 |
-| 11994 | vỡ | vo | rusak | 1225 |
-| 11995 | vỡ giọng | vỡ giọng | patah | 999999 |
-| 11996 | vợ | vo | istri | 626 |
-| 11997 | vợ chồng | vợ chồng | suami istri | 999999 |
-| 11998 | vợ lẻ | vợ lẻ | selir | 999999 |
-| 11999 | vợ vua | vợ vua | permaisuri | 999999 |
-| 12000 | vụ bê bối | vụ bê bối | skandal | 999999 |
-| 12001 | vụ cháy | vụ cháy | kebakaran | 999999 |
-| 12002 | vụ giết người | vụ giết người | pembunuhan | 999999 |
-| 12003 | vụ nổ lớn | vụ nổ lớn | ledakan dahsyat | 999999 |
-| 12004 | vụ tai tiếng | vụ tai tiếng | skandal | 999999 |
-| 12005 | vụ ám sát | vụ ám sát | pembunuhan | 999999 |
-| 12006 | vụn bánh mì | vụn bánh mì | panir | 999999 |
-| 12007 | vụng múa chê đất lệch | vụng múa chê đất lệch | buruk muka cermin dibelah | 999999 |
-| 12008 | vứt | vut | buang | 2579 |
-| 12009 | vứt bỏ | vứt bỏ | buang | 999999 |
-| 12010 | vừa | vừa | fit | 300 |
-| 12011 | vừng | vừng | wijen | 5268 |
-| 12012 | vữa | vữa | mortar | 4537 |
-| 12013 | vựa | vựa | gudang pertanian | 9772 |
-| 12014 | vực | vực | ngarai | 284 |
-| 12015 | wasabi | wasabi | wasabi | 999999 |
-| 12016 | washington, d.c. | washington, d.c. | washington, d.c. | 999999 |
-| 12017 | watt | watt | watt | 7684 |
-| 12018 | whiskey | whiskey | wiski | 999999 |
-| 12019 | whisky | whisky | wiski | 6894 |
-| 12020 | wibu | wibu | wibu | 999999 |
-| 12021 | wiki | wiki | wiki | 999999 |
-| 12022 | wikipedia | wikipedia | wikipedia | 999999 |
-| 12023 | wiktionary | wiktionary | wikikamus | 999999 |
-| 12024 | wilson | wilson | wilson | 2144 |
-| 12025 | wrocław | wrocław | wrocław | 999999 |
-| 12026 | xa | xa | jauh | 508 |
-| 12027 | xa lạ | xa lạ | asing | 999999 |
-| 12028 | xa lộ | xa lộ | jalan raya | 999999 |
-| 12029 | xa xôi | xa xôi | jauh | 999999 |
-| 12030 | xa-ha-ra | xa-ha-ra | gurun sahara | 999999 |
-| 12031 | xa-lam | xa-lam | salam | 999999 |
-| 12032 | xa-na | xa-na | sana'a | 999999 |
-| 12033 | xa-phia | xa-phia | batu nilam | 999999 |
-| 12034 | xa-rai-ê-vô | xa-rai-ê-vô | sarajevo | 999999 |
-| 12035 | xa-tan | xa-tan | setan | 999999 |
-| 12036 | xa-tanh | xa-tanh | satin | 999999 |
-| 12037 | xa-van | xa-van | padang rumput | 999999 |
-| 12038 | xacxô | xacxô | saksofon | 999999 |
-| 12039 | xamurai | xamurai | samurai | 999999 |
-| 12040 | xanh | xanh | hijau | 898 |
-| 12041 | xanh da trời | xanh da trời | biru | 999999 |
-| 12042 | xanh lam | xanh lam | biru | 999999 |
-| 12043 | xanh lá cây | xanh lá cây | hijau | 999999 |
-| 12044 | xanh lơ | xanh lơ | nilangsuka | 999999 |
-| 12045 | xanh lục | xanh lục | hijau | 999999 |
-| 12046 | xanh ngọc | xanh ngọc | toska | 999999 |
-| 12047 | xanh nước biển | xanh nước biển | biru | 999999 |
-| 12048 | xanh pê-téc-bua | xanh pê-téc-bua | st. petersburg | 999999 |
-| 12049 | xanh thổ | xanh thổ | toska | 999999 |
-| 12050 | xcốt-len | xcốt-len | skotlandia | 999999 |
-| 12051 | xe | xe | mobil | 174 |
-| 12052 | xe ba bánh | xe ba bánh | roda tiga | 999999 |
-| 12053 | xe buýt | xe buýt | bus | 999999 |
-| 12054 | xe buýt mini | xe buýt mini | bus mini | 999999 |
-| 12055 | xe buýt điện | xe buýt điện | bus troli | 999999 |
-| 12056 | xe bán tải | xe bán tải | pikap | 999999 |
-| 12057 | xe bò | xe bò | kereta | 999999 |
-| 12058 | xe chạy điện | xe chạy điện | kendaraan listrik | 999999 |
-| 12059 | xe chữa cháy | xe chữa cháy | mobil pemadam kebakaran | 999999 |
-| 12060 | xe cút kít | xe cút kít | gerobak tangan | 999999 |
-| 12061 | xe cấp cứu | xe cấp cứu | ambulans | 999999 |
-| 12062 | xe cộ | xe cộ | kendaraan | 999999 |
-| 12063 | xe cứu hỏa | xe cứu hỏa | mobil pemadam kebakaran | 999999 |
-| 12064 | xe cứu thương | xe cứu thương | ambulans | 999999 |
-| 12065 | xe gắn máy | xe gắn máy | sepeda motor | 999999 |
-| 12066 | xe hơi | xe hơi | mobil | 999999 |
-| 12067 | xe khách | xe khách | bus jarak jauh | 999999 |
-| 12068 | xe kéo | xe kéo | angkong | 999999 |
-| 12069 | xe lam | xe lam | bajaj | 999999 |
-| 12070 | xe lăn | xe lăn | kursi roda | 999999 |
-| 12071 | xe lửa | xe lửa | kereta api | 999999 |
-| 12072 | xe lửa bọc sắt | xe lửa bọc sắt | kereta api badja | 999999 |
-| 12073 | xe máy | xe máy | sepeda motor | 999999 |
-| 12074 | xe mô tô | xe mô tô | sepeda motor | 999999 |
-| 12075 | xe ngựa | xe ngựa | kereta | 999999 |
-| 12076 | xe nâng hạ | xe nâng hạ | truk angkat susun | 999999 |
-| 12077 | xe rùa | xe rùa | gerobak tangan | 999999 |
-| 12078 | xe tay | xe tay | angkong | 999999 |
-| 12079 | xe tay ga | xe tay ga | skuter | 999999 |
-| 12080 | xe tăng | xe tăng | mobil baja | 999999 |
-| 12081 | xe tải | xe tải | truk | 999999 |
-| 12082 | xe tắc xi | xe tắc xi | taksi | 999999 |
-| 12083 | xe xcutơ | xe xcutơ | skuter | 999999 |
-| 12084 | xe xích lô | xe xích lô | bajaj | 999999 |
-| 12085 | xe ô tô | xe ô tô | mobil | 999999 |
-| 12086 | xe ôm | xe ôm | ojek | 999999 |
-| 12087 | xe điện | xe điện | mobil listrik | 999999 |
-| 12088 | xe điện bánh hơi | xe điện bánh hơi | bus troli | 999999 |
-| 12089 | xe điện đụng | xe điện đụng | hantam kendara | 999999 |
-| 12090 | xe đưa đón học sinh (buýt) | xe đưa đón học sinh (buýt) | bus | 999999 |
-| 12091 | xe đạp | xe đạp | sepeda | 999999 |
-| 12092 | xe đạp leo núi | xe đạp leo núi | sepeda gunung | 999999 |
-| 12093 | xe đạp điện | xe đạp điện | moped | 999999 |
-| 12094 | xe đạp đôi | xe đạp đôi | tandem | 999999 |
-| 12095 | xe đẩy | xe đẩy | gerobak tangan | 999999 |
-| 12096 | xe đẩy trẻ em | xe đẩy trẻ em | kereta bayi | 999999 |
-| 12097 | xe ủi | xe ủi | buldoser | 999999 |
-| 12098 | xe ủi đất | xe ủi đất | buldoser | 999999 |
-| 12099 | xe-lô | xe-lô | selo | 999999 |
-| 12100 | xem | xem | melihat | 227 |
-| 12101 | xem xét | xem xét | melihat | 999999 |
-| 12102 | xen-ti | xen-ti | senti- | 999999 |
-| 12103 | xen-ti-mét | xen-ti-mét | sentimeter | 999999 |
-| 12104 | xezi | xezi | sesium | 999999 |
-| 12105 | xi lanh | xi lanh | sillinder | 999999 |
-| 12106 | xi măng | xi măng | semen | 999999 |
-| 12107 | xi đánh giày | xi đánh giày | semir sepatu | 999999 |
-| 12108 | xi-be-ri-a | xi-be-ri-a | siberia | 999999 |
-| 12109 | xi-lanh | xi-lanh | sillinder | 999999 |
-| 12110 | xi-ren | xi-ren | sirene | 999999 |
-| 12111 | xi-ri | xi-ri | suriah | 999999 |
-| 12112 | xin | xin | minta tolong | 429 |
-| 12113 | xin chào | xin chào | selamat datang | 999999 |
-| 12114 | xin chào buổi tối | xin chào buổi tối | selamat malam | 999999 |
-| 12115 | xin chúc mừng | xin chúc mừng | selamat | 999999 |
-| 12116 | xin gọi cảnh sát | xin gọi cảnh sát | panggil polisi | 999999 |
-| 12117 | xin lỗi | xin lỗi | maaf | 999999 |
-| 12118 | xin lỗi cho hỏi | xin lỗi cho hỏi | permisi | 999999 |
-| 12119 | xin-ga-po | xin-ga-po | singapura | 999999 |
-| 12120 | xing-ga-po | xing-ga-po | singapura | 999999 |
-| 12121 | xinh | xinh | cantik | 1106 |
-| 12122 | xinh xắn | xinh xắn | cantik | 999999 |
-| 12123 | xinh đẹp | xinh đẹp | indah | 999999 |
-| 12124 | xináp | xináp | sinapsis | 999999 |
-| 12125 | xiên | xien | garpu | 4223 |
-| 12126 | xiếc | xiec | sirkus | 4344 |
-| 12127 | xiệc | xiệc | sirkus | 999999 |
-| 12128 | xlô-va-ki-a | xlô-va-ki-a | slowakia | 999999 |
-| 12129 | xlô-ven-ni-a | xlô-ven-ni-a | slovenia | 999999 |
-| 12130 | xoa | xoa | gosok | 2608 |
-| 12131 | xoa bóp | xoa bóp | pijat | 999999 |
-| 12132 | xoan | xoan | mindi | 5708 |
-| 12133 | xoay | xoay | gosok | 131 |
-| 12134 | xong | xong | matang | 856 |
-| 12135 | xong rồi | xong rồi | lalu | 999999 |
-| 12136 | xoài | xoài | pohon mangga | 3512 |
-| 12137 | xoá | xoá | hapus | 3481 |
-| 12138 | xoáy nghịch | xoáy nghịch | antisiklon | 999999 |
-| 12139 | xoáy thuận nhiệt đới | xoáy thuận nhiệt đới | siklon tropis | 999999 |
-| 12140 | xoạc | xoạc | ngentot | 999999 |
-| 12141 | xoắn ốc | xoắn ốc | pilin | 999999 |
-| 12142 | xpút-nhích | xpút-nhích | sputnik | 999999 |
-| 12143 | xta lin | xta lin | stalin | 999999 |
-| 12144 | xteoit | xteoit | steroid | 999999 |
-| 12145 | xtốc-khôm | xtốc-khôm | stockholm | 999999 |
-| 12146 | xu chiêng | xu chiêng | kutang | 999999 |
-| 12147 | xu hướng tình dục | xu hướng tình dục | orientasi seksual | 999999 |
-| 12148 | xu thế | xu thế | kecenderungan | 999999 |
-| 12149 | xu-chiêng | xu-chiêng | kutang | 999999 |
-| 12150 | xu-ri-nam | xu-ri-nam | suriname | 999999 |
-| 12151 | xu-va | xu-va | suva | 999999 |
-| 12152 | xu-đăng | xu-đăng | sudan | 999999 |
-| 12153 | xua đuổi | xua đuổi | mengabaikan | 999999 |
-| 12154 | xun-tan | xun-tan | sultan | 999999 |
-| 12155 | xung đột | xung đột | konflik | 999999 |
-| 12156 | xung đột lợi ích | xung đột lợi ích | konflik kepentingan | 999999 |
-| 12157 | xuyên qua | xuyên qua | lewat | 999999 |
-| 12158 | xuân | xuân | musim semi | 737 |
-| 12159 | xuất | xuất | datang | 115 |
-| 12160 | xuất hiện | xuất hiện | kenampakan | 999999 |
-| 12161 | xuất khẩu | xuất khẩu | mengekspor | 999999 |
-| 12162 | xuất sắc | xuất sắc | unggul | 999999 |
-| 12163 | xuất tinh | xuất tinh | crot | 999999 |
-| 12164 | xuất tinh sớm | xuất tinh sớm | ejakulasi prematur | 999999 |
-| 12165 | xuống | xuong | turun | 477 |
-| 12166 | xuống xe | xuống xe | turun | 999999 |
-| 12167 | xuồng | xuồng | sekop | 3965 |
-| 12168 | xuồng ba lá | xuồng ba lá | sampan | 999999 |
-| 12169 | xuồng cứu sinh | xuồng cứu sinh | sekoci | 999999 |
-| 12170 | xy-ri | xy-ri | suriah | 999999 |
-| 12171 | xà beng | xà beng | linggis | 999999 |
-| 12172 | xà bông | xà bông | sabun | 999999 |
-| 12173 | xà cừ | xà cừ | indung mutiara | 999999 |
-| 12174 | xà phòng | xà phòng | sabun | 999999 |
-| 12175 | xà rông | xà rông | sarung | 999999 |
-| 12176 | xào | xào | gongseng | 4171 |
-| 12177 | xá lị | xá lị | sarira | 999999 |
-| 12178 | xá lợi | xá lợi | sarira | 999999 |
-| 12179 | xá tội | xá tội | grasi | 999999 |
-| 12180 | xá xíu | xá xíu | babi panggang merah | 999999 |
-| 12181 | xá xị | xá xị | rutbir | 999999 |
-| 12182 | xác | xác | mayat | 379 |
-| 12183 | xác minh | xác minh | membuktikan | 999999 |
-| 12184 | xác nhận | xác nhận | membuktikan | 999999 |
-| 12185 | xác suất | xác suất | probabilitas | 999999 |
-| 12186 | xác thịt | xác thịt | sensual | 999999 |
-| 12187 | xác thực | xác thực | membuktikan | 999999 |
-| 12188 | xác đáng | xác đáng | akurat | 999999 |
-| 12189 | xác ướp | xác ướp | mumi | 999999 |
-| 12190 | xâm chiếm | xâm chiếm | menginvasi | 999999 |
-| 12191 | xâm lăng | xâm lăng | menginvasi | 999999 |
-| 12192 | xâm lược | xâm lược | agresi | 999999 |
-| 12193 | xâm phạm | xâm phạm | menyusup | 999999 |
-| 12194 | xâu | xau | benang | 5154 |
-| 12195 | xây | xây | membangun | 460 |
-| 12196 | xây dựng | xây dựng | membangun | 999999 |
-| 12197 | xây dựng lại | xây dựng lại | membangun ulang | 999999 |
-| 12198 | xây lại | xây lại | membangun ulang | 999999 |
-| 12199 | xã | xã | komune | 228 |
-| 12200 | xã hội | xã hội | publik | 999999 |
-| 12201 | xã hội chủ nghĩa | xã hội chủ nghĩa | sosialistis | 999999 |
-| 12202 | xã hội dân sự | xã hội dân sự | masyarakat sipil | 999999 |
-| 12203 | xã hội học | xã hội học | sosiologi | 999999 |
-| 12204 | xã hội đen | xã hội đen | mafia | 999999 |
-| 12205 | xã luận | xã luận | editorial | 999999 |
-| 12206 | xé | xé | robek | 2555 |
-| 12207 | xéc-bi | xéc-bi | serbia | 999999 |
-| 12208 | xéo | xéo | pergi! | 4898 |
-| 12209 | xét nghiệm máu | xét nghiệm máu | uji darah | 999999 |
-| 12210 | xét xử | xét xử | hakim | 999999 |
-| 12211 | xê-nê-gan | xê-nê-gan | senegal | 999999 |
-| 12212 | xê-ri | xê-ri | cerbung | 999999 |
-| 12213 | xê-un | xê-un | seoul | 999999 |
-| 12214 | xêzi | xêzi | sesium | 999999 |
-| 12215 | xì | xi | as | 2178 |
-| 12216 | xì dầu | xì dầu | kecap | 999999 |
-| 12217 | xì mũi | xì mũi | melesit | 999999 |
-| 12218 | xì-gà | xì-gà | cerutu | 999999 |
-| 12219 | xì-trét | xì-trét | stres | 999999 |
-| 12220 | xí bệt | xí bệt | toilet | 999999 |
-| 12221 | xí nghiệp | xí nghiệp | perusahaan | 999999 |
-| 12222 | xích | xich | rantai | 1691 |
-| 12223 | xích hải | xích hải | laut merah | 999999 |
-| 12224 | xích lô | xích lô | bajaj | 999999 |
-| 12225 | xích đu | xích đu | bandul | 999999 |
-| 12226 | xích đạo | xích đạo | khatulistiwa | 999999 |
-| 12227 | xít ta lin | xít ta lin | stalin | 999999 |
-| 12228 | xíu mại | xíu mại | siomai | 999999 |
-| 12229 | xóa | xoa | menghapus | 1507 |
-| 12230 | xóm | xóm | desa | 1708 |
-| 12231 | xóm ma quỷ | xóm ma quỷ | kota hantu | 999999 |
-| 12232 | xô | xô | ember | 1675 |
-| 12233 | xô viết | xô viết | badan | 999999 |
-| 12234 | xô viết hóa | xô viết hóa | sovietisasi | 999999 |
-| 12235 | xô-lô-môn | xô-lô-môn | kepulauan solomon | 999999 |
-| 12236 | xô-ma-li | xô-ma-li | somalia | 999999 |
-| 12237 | xô-pha | xô-pha | sofa | 999999 |
-| 12238 | xô-phi-a | xô-phi-a | sofia | 999999 |
-| 12239 | xông khói | xông khói | asap | 999999 |
-| 12240 | xù xi | xù xi | gunting, batu, kertas | 999999 |
-| 12241 | xúc giác | xúc giác | sentuhan | 999999 |
-| 12242 | xúc phạm | xúc phạm | menyinggung | 999999 |
-| 12243 | xúc xích | xúc xích | sosis | 999999 |
-| 12244 | xúi bẩy | xúi bẩy | abet | 999999 |
-| 12245 | xúi giục | xúi giục | abet | 999999 |
-| 12246 | xúp | xúp | sup | 8537 |
-| 12247 | xăm | xăm | tato | 2154 |
-| 12248 | xăng | xang | bensin | 1843 |
-| 12249 | xăng-ti | xăng-ti | senti- | 999999 |
-| 12250 | xăng-ti-mét | xăng-ti-mét | sentimeter | 999999 |
-| 12251 | xăng-uých | xăng-uých | roti apit | 999999 |
-| 12252 | xăng-đuých | xăng-đuých | roti apit | 999999 |
-| 12253 | xơ | xơ | biarawati | 2779 |
-| 12254 | xơ gan | xơ gan | sirosis | 999999 |
-| 12255 | xơ vữa động mạch | xơ vữa động mạch | arteriosklerosis | 999999 |
-| 12256 | xơ-na-go-ra | xơ-na-go-ra | montenegro | 999999 |
-| 12257 | xơ-un | xơ-un | seoul | 999999 |
-| 12258 | xơi | xoi | makan | 7590 |
-| 12259 | xưa | xưa | mantan | 1281 |
-| 12260 | xưng tội | xưng tội | pengakuan | 999999 |
-| 12261 | xương | xuong | tulang | 983 |
-| 12262 | xương bánh chè | xương bánh chè | tempurung lutut | 999999 |
-| 12263 | xương bả vai | xương bả vai | tulang belikat | 999999 |
-| 12264 | xương chày | xương chày | tulang kering | 999999 |
-| 12265 | xương chậu | xương chậu | tulang pinggang | 999999 |
-| 12266 | xương cụt | xương cụt | tulang sulbi | 999999 |
-| 12267 | xương hàm | xương hàm | rahang | 999999 |
-| 12268 | xương quai xanh | xương quai xanh | tulang selangka | 999999 |
-| 12269 | xương quay | xương quay | radius | 999999 |
-| 12270 | xương sên | xương sên | mata kaki | 999999 |
-| 12271 | xương sườn | xương sườn | rusuk | 999999 |
-| 12272 | xương sống | xương sống | spina | 999999 |
-| 12273 | xương thang | xương thang | trapesium | 999999 |
-| 12274 | xương đe | xương đe | tulang landasan | 999999 |
-| 12275 | xương đòn | xương đòn | tulang selangka | 999999 |
-| 12276 | xương đùi | xương đùi | tulang paha | 999999 |
-| 12277 | xương ống chân | xương ống chân | tulang kering | 999999 |
-| 12278 | xương ức | xương ức | tulang dada | 999999 |
-| 12279 | xướng danh | xướng danh | menunjuk | 999999 |
-| 12280 | xường xám | xường xám | congsam | 999999 |
-| 12281 | xưởng | xưởng | bengkel | 1540 |
-| 12282 | xưởng đóng tàu | xưởng đóng tàu | galangan | 999999 |
-| 12283 | xưởng đúc tiền | xưởng đúc tiền | mint | 999999 |
-| 12284 | xạ hương | xạ hương | kesturi | 999999 |
-| 12285 | xạ thủ | xạ thủ | pemanah | 999999 |
-| 12286 | xạ thủ bắn tỉa | xạ thủ bắn tỉa | penembak runduk | 999999 |
-| 12287 | xả | xa | siram | 2360 |
-| 12288 | xảy ra | xảy ra | terjadi | 999999 |
-| 12289 | xảy đến | xảy đến | terjadi | 999999 |
-| 12290 | xấc láo | xấc láo | kurang ajar | 999999 |
-| 12291 | xấc xược | xấc xược | kurang ajar | 999999 |
-| 12292 | xấu | xau | jelek | 934 |
-| 12293 | xấu hổ | xấu hổ | memalukan | 999999 |
-| 12294 | xấu xa | xấu xa | kotor | 999999 |
-| 12295 | xấu xí | xấu xí | odoh | 999999 |
-| 12296 | xập xí xập ngầu | xập xí xập ngầu | selingkuh | 999999 |
-| 12297 | xắc xô | xắc xô | saksofon | 999999 |
-| 12298 | xẻ | xe | belah | 3439 |
-| 12299 | xẻng | xẻng | sekop | 7240 |
-| 12300 | xế hộp | xế hộp | kecil | 999999 |
-| 12301 | xếp | xep | mengatur | 780 |
-| 12302 | xếp (chữ) | xếp (chữ) | memperkenalkan | 999999 |
-| 12303 | xếp nối đuôi | xếp nối đuôi | antre | 999999 |
-| 12304 | xỉn | xin | mabuk | 3627 |
-| 12305 | xỉu | xiu | pingsan | 3740 |
-| 12306 | xịt nước thơm (vào | xịt nước thơm (vào | semerbak | 999999 |
-| 12307 | xỏ | xo | benang | 4346 |
-| 12308 | xốt | xot | saus | 5901 |
-| 12309 | xới | xới | baring | 123 |
-| 12310 | xờ | xờ | mantan | 999999 |
-| 12311 | xờ mạnh | xờ mạnh | es | 999999 |
-| 12312 | xờ nhẹ | xờ nhẹ | mantan | 999999 |
-| 12313 | xờ nặng | xờ nặng | es | 999999 |
-| 12314 | xứ | xu | dari | 974 |
-| 12315 | xứ gan | xứ gan | wales | 999999 |
-| 12316 | xứ wales | xứ wales | wales | 999999 |
-| 12317 | xử lí dữ liệu | xử lí dữ liệu | pengolahan data | 999999 |
-| 12318 | y chứng đau lưng | y chứng đau lưng | nyeri punggung | 999999 |
-| 12319 | y học cổ truyền | y học cổ truyền | obat tradisional | 999999 |
-| 12320 | y học hạt nhân | y học hạt nhân | kedokteran nuklir | 999999 |
-| 12321 | y lãng | y lãng | iran | 999999 |
-| 12322 | y như đúc | y như đúc | pinang dibelah dua | 999999 |
-| 12323 | y pha nho | y pha nho | spanyol | 999999 |
-| 12324 | y phục | y phục | kostum | 999999 |
-| 12325 | y sinh | y sinh | dokter | 999999 |
-| 12326 | y tá | y tá | perawat | 999999 |
-| 12327 | y tế | y tế | layanan kesehatan | 999999 |
-| 12328 | y viện | y viện | rumah sakit | 999999 |
-| 12329 | y-sơ-ra-ên | y-sơ-ra-ên | israel | 999999 |
-| 12330 | y-ê-men | y-ê-men | yaman | 999999 |
-| 12331 | yacôbê | yacôbê | yakub | 999999 |
-| 12332 | yavê | yavê | yahwe | 999999 |
-| 12333 | yoc-tô | yoc-tô | yokto- | 999999 |
-| 12334 | yuse | yuse | yusuf | 999999 |
-| 12335 | yên | yen | yen | 594 |
-| 12336 | yên cương | yên cương | kekang | 999999 |
-| 12337 | yên nghỉ | yên nghỉ | beristirahat dalam damai | 999999 |
-| 12338 | yên tĩnh | yên tĩnh | kedamaian | 999999 |
-| 12339 | yên xe | yên xe | daging pelana | 999999 |
-| 12340 | yêu | yeu | cinta | 163 |
-| 12341 | yêu cầu | yêu cầu | minta | 999999 |
-| 12342 | yêu dấu | yêu dấu | tercinta | 999999 |
-| 12343 | yêu ma | yêu ma | siluman | 999999 |
-| 12344 | yêu nước | yêu nước | patriotik | 999999 |
-| 12345 | yêu quý | yêu quý | tercinta | 999999 |
-| 12346 | yêu thuật | yêu thuật | sihir | 999999 |
-| 12347 | yêu tinh | yêu tinh | peri | 999999 |
-| 12348 | yóc-tô | yóc-tô | yokto- | 999999 |
-| 12349 | yô-ta | yô-ta | yota- | 999999 |
-| 12350 | yếm dãi | yếm dãi | oto | 999999 |
-| 12351 | yếm thắng thuật | yếm thắng thuật | jimat | 999999 |
-| 12352 | yếm thắng vật | yếm thắng vật | jimat | 999999 |
-| 12353 | yến | yen | walet | 2062 |
-| 12354 | yến sào | yến sào | sarang burung walet | 999999 |
-| 12355 | yến tiệc | yến tiệc | pesta | 999999 |
-| 12356 | yết | yết | kiriman | 2556 |
-| 12357 | yếu | yeu | lemah | 437 |
-| 12358 | yếu tố | yếu tố | faktor | 999999 |
-| 12359 | yểu | yeu | prematur | 5709 |
-| 12360 | zacaria | zacaria | zakharia | 999999 |
-| 12361 | zakat | zakat | zakat | 999999 |
-| 12362 | zealand | zealand | sjælland | 2755 |
-| 12363 | zep-tô | zep-tô | zepto- | 999999 |
-| 12364 | zom-bi | zom-bi | zombi | 999999 |
-| 12365 | zom-by | zom-by | zombi | 999999 |
-| 12366 | zép-tô | zép-tô | zepto- | 999999 |
-| 12367 | zê-ta | zê-ta | zeta- | 999999 |
-| 12368 | zêrô | zêrô | nol | 999999 |
-| 12369 | à này | à này | ngomong ngomong | 999999 |
-| 12370 | á | á | asia | 999999 |
-| 12371 | á châu | á châu | asia | 999999 |
-| 12372 | á căn đình | á căn đình | argentina | 999999 |
-| 12373 | á phiện | á phiện | apiun | 999999 |
-| 12374 | á quân | á quân | juara kedua | 999999 |
-| 12375 | á rập | á rập | arabik | 999999 |
-| 12376 | á thiên | á thiên | athena | 999999 |
-| 12377 | á thần | á thần | setengah dewa | 999999 |
-| 12378 | á tế á | á tế á | asia | 999999 |
-| 12379 | á đông | á đông | asia timur | 999999 |
-| 12380 | á đù | á đù | sialan | 999999 |
-| 12381 | ác | ac | jahat | 1227 |
-| 12382 | ác chú | ác chú | kutuk | 999999 |
-| 12383 | ác dâm | ác dâm | sadisme | 999999 |
-| 12384 | ác giả ác báo | ác giả ác báo | siapa menabur angin, akan menuai badai | 999999 |
-| 12385 | ác kiến | ác kiến | prasangka | 999999 |
-| 12386 | ác ma | ác ma | iblis | 999999 |
-| 12387 | ác mộng | ác mộng | mimpi buruk | 999999 |
-| 12388 | ác quỷ | ác quỷ | siluman | 999999 |
-| 12389 | ác thần | ác thần | iblis | 999999 |
-| 12390 | ác-hen-ti-na | ác-hen-ti-na | argentina | 999999 |
-| 12391 | ác-mê-ni-a | ác-mê-ni-a | armenia | 999999 |
-| 12392 | ách | ách | kuk | 4225 |
-| 12393 | ách tắc giao thông | ách tắc giao thông | kemacetan | 999999 |
-| 12394 | ái nhi | ái nhi | pedofilia | 999999 |
-| 12395 | ái nhĩ lan | ái nhĩ lan | irlandia | 999999 |
-| 12396 | ái quốc | ái quốc | patriotik | 999999 |
-| 12397 | ái tình | ái tình | cinta | 999999 |
-| 12398 | ái ân | ái ân | bercinta | 999999 |
-| 12399 | ám sát | ám sát | pembunuhan | 999999 |
-| 12400 | ám tiêu | ám tiêu | terumbu | 999999 |
-| 12401 | ám tả | ám tả | dikte | 999999 |
-| 12402 | ám ảnh sợ | ám ảnh sợ | fobia | 999999 |
-| 12403 | án | án | vonis | 492 |
-| 12404 | án lệ | án lệ | preseden | 999999 |
-| 12405 | án tử hình | án tử hình | hukuman mati | 999999 |
-| 12406 | áng | áng | ayah | 4441 |
-| 12407 | ánh | ánh | cahaya | 912 |
-| 12408 | ánh nắng | ánh nắng | sinar matahari | 999999 |
-| 12409 | ánh sao | ánh sao | sinar bintang | 999999 |
-| 12410 | ánh sáng | ánh sáng | cahaya | 999999 |
-| 12411 | ánh sáng mặt trời | ánh sáng mặt trời | sinar matahari | 999999 |
-| 12412 | ánh sáng trái đất | ánh sáng trái đất | cahaya bumi | 999999 |
-| 12413 | ánh trăng | ánh trăng | cahaya bulan | 999999 |
-| 12414 | ánh xạ | ánh xạ | peta | 999999 |
-| 12415 | áo | ao | baju | 615 |
-| 12416 | áo bành tô | áo bành tô | mantel | 999999 |
-| 12417 | áo gi lê | áo gi lê | rompi | 999999 |
-| 12418 | áo gi-lê | áo gi-lê | rompi | 999999 |
-| 12419 | áo giáp | áo giáp | zirah | 999999 |
-| 12420 | áo khoác | áo khoác | mantel | 999999 |
-| 12421 | áo len | áo len | switer | 999999 |
-| 12422 | áo mai ô | áo mai ô | baju sangkut | 999999 |
-| 12423 | áo may ô | áo may ô | baju sangkut | 999999 |
-| 12424 | áo môn | áo môn | makau | 999999 |
-| 12425 | áo mưa | áo mưa | kondom | 999999 |
-| 12426 | áo pu-lơ-vơ | áo pu-lơ-vơ | switer | 999999 |
-| 12427 | áo săng-đay | áo săng-đay | switer | 999999 |
-| 12428 | áo sơ mi | áo sơ mi | baju | 999999 |
-| 12429 | áo thun | áo thun | kaus | 999999 |
-| 12430 | áo tây | áo tây | jas | 999999 |
-| 12431 | áo tắm hai mảnh | áo tắm hai mảnh | bikini | 999999 |
-| 12432 | áo vét | áo vét | jas | 999999 |
-| 12433 | áo vét tông | áo vét tông | jaket | 999999 |
-| 12434 | áo địa lợi | áo địa lợi | austria | 999999 |
-| 12435 | áp dụng | áp dụng | permintaan | 999999 |
-| 12436 | áp kế | áp kế | barometer | 999999 |
-| 12437 | áp lực | áp lực | tekanan | 999999 |
-| 12438 | áp phích | áp phích | poster | 999999 |
-| 12439 | áp thấp | áp thấp | depresi | 999999 |
-| 12440 | áp-ga-ni-xtan | áp-ga-ni-xtan | afghanistan | 999999 |
-| 12441 | áp-xe | áp-xe | abses | 999999 |
-| 12442 | át | at | as | 3791 |
-| 12443 | át-lát | át-lát | atlas | 999999 |
-| 12444 | âm | am | negatif | 401 |
-| 12445 | âm chắt | âm chắt | mengeklik | 999999 |
-| 12446 | âm cực | âm cực | katode | 999999 |
-| 12447 | âm giai | âm giai | tangga nada | 999999 |
-| 12448 | âm hạch | âm hạch | kelentit | 999999 |
-| 12449 | âm học | âm học | akustika | 999999 |
-| 12450 | âm mút | âm mút | mengeklik | 999999 |
-| 12451 | âm mưu | âm mưu | berkomplot | 999999 |
-| 12452 | âm nhạc | âm nhạc | musik | 999999 |
-| 12453 | âm nhạc cổ điển | âm nhạc cổ điển | musik klasik | 999999 |
-| 12454 | âm nhạc dân gian | âm nhạc dân gian | lagu rakyat | 999999 |
-| 12455 | âm nhạc học | âm nhạc học | musikologi | 999999 |
-| 12456 | âm phù | âm phù | not | 999999 |
-| 12457 | âm sắc | âm sắc | nada | 999999 |
-| 12458 | âm thanh | âm thanh | bunyi | 999999 |
-| 12459 | âm thoa | âm thoa | garpu tala | 999999 |
-| 12460 | âm tiết | âm tiết | suku kata | 999999 |
-| 12461 | âm tần | âm tần | audio | 999999 |
-| 12462 | âm u | âm u | mendung | 999999 |
-| 12463 | âm vật | âm vật | kelentit | 999999 |
-| 12464 | âm vị | âm vị | fonologi | 999999 |
-| 12465 | âm vị học | âm vị học | fonologi | 999999 |
-| 12466 | âm điệu | âm điệu | melodi | 999999 |
-| 12467 | âm đạo | âm đạo | vagina | 999999 |
-| 12468 | âm ấm | âm ấm | hangat-hangat | 999999 |
-| 12469 | âm ỉ | âm ỉ | laten | 999999 |
-| 12470 | âu | au | eropa | 805 |
-| 12471 | âu châu hóa | âu châu hóa | eropaisasi | 999999 |
-| 12472 | âu hóa | âu hóa | eropaisasi | 999999 |
-| 12473 | âu kim | âu kim | euro | 999999 |
-| 12474 | âu phục | âu phục | setelan | 999999 |
-| 12475 | é | é | kemangi | 999999 |
-| 12476 | én | én | menelan | 6790 |
-| 12477 | ép | ép | remas | 1379 |
-| 12478 | ét | ét | es | 999999 |
-| 12479 | ét-xoa-ti-ni | ét-xoa-ti-ni | eswatini | 999999 |
-| 12480 | ê-cu-a-đo | ê-cu-a-đo | ekuador | 999999 |
-| 12481 | ê-cút-tơ | ê-cút-tơ | penyuara kuping | 999999 |
-| 12482 | ê-cốt | ê-cốt | skotlandia | 999999 |
-| 12483 | ê-dê-ki-en | ê-dê-ki-en | yehezkiel | 999999 |
-| 12484 | ê-léc-trông | ê-léc-trông | elektron | 999999 |
-| 12485 | ê-ri-tơ-rê-a | ê-ri-tơ-rê-a | eritrea | 999999 |
-| 12486 | ê-rê-van | ê-rê-van | yerevan | 999999 |
-| 12487 | ê-sai | ê-sai | yesaya | 999999 |
-| 12488 | ê-ti-ô-pi-a | ê-ti-ô-pi-a | etiopia | 999999 |
-| 12489 | ê-tô | ê-tô | ragum | 999999 |
-| 12490 | ê-va | ê-va | hawa | 999999 |
-| 12491 | ê-xa | ê-xa | eksa- | 999999 |
-| 12492 | ê-xoa-ti-ni | ê-xoa-ti-ni | eswatini | 999999 |
-| 12493 | ê-xê-chi-ên | ê-xê-chi-ên | yehezkiel | 999999 |
-| 12494 | ê-đin-brơ | ê-đin-brơ | edinburgh | 999999 |
-| 12495 | ê-đíp | ê-đíp | oidipus | 999999 |
-| 12496 | êmia | êmia | emir | 999999 |
-| 12497 | ích | ich | mantan | 975 |
-| 12498 | ích kỷ | ích kỷ | egoistis | 999999 |
-| 12499 | ít | it | sedikit | 478 |
-| 12500 | ít khi | ít khi | jarang | 999999 |
-| 12501 | ít nhất | ít nhất | minimal | 999999 |
-| 12502 | ít-ra-en | ít-ra-en | israel | 999999 |
-| 12503 | ò ó o | ò ó o | kukuruyuk | 999999 |
-| 12504 | ó | ó | sikep | 999999 |
-| 12505 | ó cá | ó cá | elang tiram | 999999 |
-| 12506 | óc | óc | otak | 1797 |
-| 12507 | óc nóc | óc nóc | berudu | 999999 |
-| 12508 | óc sáng tạo | óc sáng tạo | kreativitas | 999999 |
-| 12509 | ói | ói | memuntahkan | 4681 |
-| 12510 | ót | ót | kuduk | 999999 |
-| 12511 | ô | o | payung | 9987 |
-| 12512 | ô khắc lan | ô khắc lan | ukraina | 999999 |
-| 12513 | ô kê | ô kê | oke | 999999 |
-| 12514 | ô liu | ô liu | zaitun | 999999 |
-| 12515 | ô nhục | ô nhục | memalukan | 999999 |
-| 12516 | ô ten | ô ten | hotel | 999999 |
-| 12517 | ô tô | ô tô | mobil | 999999 |
-| 12518 | ô tô buýt | ô tô buýt | bus | 999999 |
-| 12519 | ô tô điện | ô tô điện | mobil listrik | 999999 |
-| 12520 | ô-lim-pích | ô-lim-pích | olimpiade | 999999 |
-| 12521 | ô-man | ô-man | oman | 999999 |
-| 12522 | ô-xman | ô-xman | usmaniyah | 999999 |
-| 12523 | ô-xtrây-li-a | ô-xtrây-li-a | australia | 999999 |
-| 12524 | ô-đờ-cô-lôn | ô-đờ-cô-lôn | eau de cologne | 999999 |
-| 12525 | ôi | oi | basi | 2501 |
-| 12526 | ôi giời ơi | ôi giời ơi | astaga | 999999 |
-| 12527 | ôi trời ơi | ôi trời ơi | astaga | 999999 |
-| 12528 | ôi trời! | ôi trời! | hai | 999999 |
-| 12529 | ôm | ôm | memeluk | 1519 |
-| 12530 | ôm ấp | ôm ấp | berpelukan | 999999 |
-| 12531 | ôm ấp hôn hít ai | ôm ấp hôn hít ai | bercinta | 999999 |
-| 12532 | ông | ông | laki-laki | 45 |
-| 12533 | ông chủ | ông chủ | bos | 999999 |
-| 12534 | ông cố | ông cố | kakek buyut | 999999 |
-| 12535 | ông già | ông già | pak tua | 999999 |
-| 12536 | ông già noel | ông già noel | sinterklas | 999999 |
-| 12537 | ông già nô en | ông già nô en | sinterklas | 999999 |
-| 12538 | ông già santa | ông già santa | sinterklas | 999999 |
-| 12539 | ông thương cháu | ông thương cháu | aku sayang kamu | 999999 |
-| 12540 | ông ấy | ông ấy | dia | 999999 |
-| 12541 | ôt-tôman | ôt-tôman | usmaniyah | 999999 |
-| 12542 | ôxy | ôxy | oksigen | 4443 |
-| 12543 | ôông | ôông | kakek | 999999 |
-| 12544 | ú tim | ú tim | bersurukan | 999999 |
-| 12545 | ú òa | ú òa | ci-luk-ba | 999999 |
-| 12546 | úc | uc | australia | 1380 |
-| 12547 | úc châu | úc châu | australia | 999999 |
-| 12548 | úc đại lợi | úc đại lợi | australia | 999999 |
-| 12549 | úi da | úi da | aduh | 999999 |
-| 12550 | úm | úm | aum | 999999 |
-| 12551 | úp | úp | rentan | 3300 |
-| 12552 | út | út | anak bungsu | 2404 |
-| 12553 | ý | ý | itali | 999999 |
-| 12554 | ý chí | ý chí | kehendak | 999999 |
-| 12555 | ý hệ | ý hệ | ideologi | 999999 |
-| 12556 | ý kiến | ý kiến | opini | 999999 |
-| 12557 | ý nghĩa | ý nghĩa | makna | 999999 |
-| 12558 | ý nguyện | ý nguyện | doa | 999999 |
-| 12559 | ý niệm | ý niệm | ide | 999999 |
-| 12560 | ý thức | ý thức | kesadaran | 999999 |
-| 12561 | ý thức hệ | ý thức hệ | ideologi | 999999 |
-| 12562 | ý tưởng | ý tưởng | titik | 999999 |
-| 12563 | ý vị | ý vị | arti | 999999 |
-| 12564 | ý đại lợi | ý đại lợi | itali | 999999 |
-| 12565 | ý định | ý định | ide | 999999 |
-| 12566 | ămpun | ămpun | ampul | 999999 |
-| 12567 | ăn | an | makan | 150 |
-| 12568 | ăn cơm | ăn cơm | makan | 999999 |
-| 12569 | ăn cơm chưa? | ăn cơm chưa? | apa kabar | 999999 |
-| 12570 | ăn cơm chửa? (thanh hóa) | ăn cơm chửa? (thanh hóa) | apa kabar | 999999 |
-| 12571 | ăn cắp | ăn cắp | mencuri | 999999 |
-| 12572 | ăn khớp | ăn khớp | menyetujui | 999999 |
-| 12573 | ăn lồn | ăn lồn | jilmek | 999999 |
-| 12574 | ăn mày | ăn mày | pengemis | 999999 |
-| 12575 | ăn mùn bã | ăn mùn bã | detritivor | 999999 |
-| 12576 | ăn mảnh | ăn mảnh | cahaya bulan | 999999 |
-| 12577 | ăn ngon miệng | ăn ngon miệng | menikmati | 999999 |
-| 12578 | ăn ngon nhé | ăn ngon nhé | selamat makan | 999999 |
-| 12579 | ăn nào | ăn nào | selamat makan | 999999 |
-| 12580 | ăn nằm với ai | ăn nằm với ai | bercinta | 999999 |
-| 12581 | ăn sáng | ăn sáng | sarap | 999999 |
-| 12582 | ăn thịt đồng loại | ăn thịt đồng loại | kanibalisme | 999999 |
-| 12583 | ăn trưa | ăn trưa | makan siang | 999999 |
-| 12584 | ăn tối | ăn tối | makan malam | 999999 |
-| 12585 | ăn xin | ăn xin | mengemis | 999999 |
-| 12586 | ăn được | ăn được | bisa dimakan | 999999 |
-| 12587 | ăng ten | ăng ten | antena | 999999 |
-| 12588 | ăng-ca-ra | ăng-ca-ra | ankara | 999999 |
-| 12589 | ăng-co vát | ăng-co vát | angkor wat | 999999 |
-| 12590 | ăng-gô-la | ăng-gô-la | angola | 999999 |
-| 12591 | ăng-ten | ăng-ten | antena | 999999 |
-| 12592 | ăngten | ăngten | antena | 999999 |
-| 12593 | đa | đa | beringin | 563 |
-| 12594 | đa dạng sinh học | đa dạng sinh học | biodiversitas | 999999 |
-| 12595 | đa giác | đa giác | poligon | 999999 |
-| 12596 | đa ngôn ngữ | đa ngôn ngữ | multibahasa | 999999 |
-| 12597 | đa não hà | đa não hà | donau | 999999 |
-| 12598 | đa số | đa số | mayoritas | 999999 |
-| 12599 | đa ta | đa ta | data | 999999 |
-| 12600 | đa tạ | đa tạ | terima kasih banyak | 999999 |
-| 12601 | đa văn hóa | đa văn hóa | multikultural | 999999 |
-| 12602 | đa ái | đa ái | poliamori | 999999 |
-| 12603 | đa đảo | đa đảo | polinesia | 999999 |
-| 12604 | đa-mát | đa-mát | damaskus | 999999 |
-| 12605 | đa-vít | đa-vít | daud | 999999 |
-| 12606 | đai an toàn | đai an toàn | sabuk pengaman | 999999 |
-| 12607 | đam mê | đam mê | gairah | 999999 |
-| 12608 | đan | đan | menenun | 1541 |
-| 12609 | đan mạch | đan mạch | denmark | 999999 |
-| 12610 | đan sĩ | đan sĩ | rahib | 999999 |
-| 12611 | đan viện | đan viện | biara | 999999 |
-| 12612 | đang | đang | sedang | 93 |
-| 12613 | đao phủ | đao phủ | algojo | 999999 |
-| 12614 | đau | đau | sakit | 527 |
-| 12615 | đau bụng kinh | đau bụng kinh | dismenorea | 999999 |
-| 12616 | đau dạ dày | đau dạ dày | sakit perut | 999999 |
-| 12617 | đau lưng dưới | đau lưng dưới | nyeri punggung | 999999 |
-| 12618 | đau răng | đau răng | sakit gigi | 999999 |
-| 12619 | đen | đen | hitam | 772 |
-| 12620 | đen kịt | đen kịt | hitam legam | 999999 |
-| 12621 | đen thui | đen thui | hitam | 999999 |
-| 12622 | đi | đi | berjalan | 62 |
-| 12623 | đi bầu | đi bầu | pemungutan suara | 999999 |
-| 12624 | đi bộ | đi bộ | jalan | 999999 |
-| 12625 | đi chiến dịch | đi chiến dịch | kampanye | 999999 |
-| 12626 | đi dạo | đi dạo | jalan-jalan | 999999 |
-| 12627 | đi giường | đi giường | ranjang | 999999 |
-| 12628 | đi mua hàng | đi mua hàng | toko | 999999 |
-| 12629 | đi ngủ | đi ngủ | ranjang | 999999 |
-| 12630 | đi qua | đi qua | silang | 999999 |
-| 12631 | đi thiện nguyện | đi thiện nguyện | sukarelawan | 999999 |
-| 12632 | đi thuyền | đi thuyền | layar | 999999 |
-| 12633 | đi thăm | đi thăm | kunjung | 999999 |
-| 12634 | đi tiêu | đi tiêu | beol | 999999 |
-| 12635 | đi tình nguyện | đi tình nguyện | sukarelawan | 999999 |
-| 12636 | đi vào | đi vào | masuk | 999999 |
-| 12637 | đi văng | đi văng | sofa | 999999 |
-| 12638 | đi xe đạp | đi xe đạp | sepeda | 999999 |
-| 12639 | đi ỉa | đi ỉa | beol | 999999 |
-| 12640 | đi-văng | đi-văng | sofa | 999999 |
-| 12641 | đinh | đinh | paku | 1312 |
-| 12642 | đinh ba | đinh ba | trisula | 999999 |
-| 12643 | đinh ghim | đinh ghim | jarum pentol | 999999 |
-| 12644 | đinh hương | đinh hương | cengkih | 999999 |
-| 12645 | đinh thúc ngựa | đinh thúc ngựa | taji | 999999 |
-| 12646 | điên | điên | gila | 1752 |
-| 12647 | điên rồ | điên rồ | gila | 999999 |
-| 12648 | điêu khắc | điêu khắc | seni pahat | 999999 |
-| 12649 | điôt | điôt | diode | 999999 |
-| 12650 | điôxít cacbon | điôxít cacbon | karbon | 999999 |
-| 12651 | điếc | điếc | tuli | 3828 |
-| 12652 | điếm | điếm | pekerja seks komersial | 3513 |
-| 12653 | điếu | điếu | cangklong | 2988 |
-| 12654 | điếu thuốc lá | điếu thuốc lá | rokok | 999999 |
-| 12655 | điếu tẩu | điếu tẩu | cangklong | 999999 |
-| 12656 | điều | điều | hal | 54 |
-| 12657 | điều bí mật | điều bí mật | rahasia | 999999 |
-| 12658 | điều chế tín hiệu | điều chế tín hiệu | modulasi | 999999 |
-| 12659 | điều chỉnh | điều chỉnh | mengoprek | 999999 |
-| 12660 | điều chỉnh tiêu điểm | điều chỉnh tiêu điểm | titik api | 999999 |
-| 12661 | điều hoà | điều hoà | keselarasan | 999999 |
-| 12662 | điều hoà nhiệt độ | điều hoà nhiệt độ | pengkondisi udara | 999999 |
-| 12663 | điều khiển | điều khiển | pengendali jarak jauh | 999999 |
-| 12664 | điều khiển học | điều khiển học | sibernetika | 999999 |
-| 12665 | điều khiển từ xa | điều khiển từ xa | pengendali jarak jauh | 999999 |
-| 12666 | điều khiển được | điều khiển được | kapal udara | 999999 |
-| 12667 | điều kiện | điều kiện | kondisi | 999999 |
-| 12668 | điều kỳ diệu | điều kỳ diệu | mukjizat | 999999 |
-| 12669 | điều lệ | điều lệ | ordonansi | 999999 |
-| 12670 | điều này | điều này | itu | 999999 |
-| 12671 | điều răn | điều răn | titah | 999999 |
-| 12672 | điều sai quấy | điều sai quấy | kesalahan | 999999 |
-| 12673 | điều tra | điều tra | mengkaji | 999999 |
-| 12674 | điều tra dân số | điều tra dân số | sensus | 999999 |
-| 12675 | điều trị | điều trị | terapi | 999999 |
-| 12676 | điều đáng tiếc | điều đáng tiếc | malu | 999999 |
-| 12677 | điều đỏ | điều đỏ | jambu bol | 999999 |
-| 12678 | điều ước | điều ước | traktat | 999999 |
-| 12679 | điểm | điem | titik | 151 |
-| 12680 | điểm bay hơi | điểm bay hơi | titik didih | 999999 |
-| 12681 | điểm cao nhất | điểm cao nhất | zenit | 999999 |
-| 12682 | điểm cực | điểm cực | ekstrem | 999999 |
-| 12683 | điểm giữa | điểm giữa | pusat | 999999 |
-| 12684 | điểm mù | điểm mù | bintik buta | 999999 |
-| 12685 | điểm nóng về đa dạng sinh học | điểm nóng về đa dạng sinh học | titik panas keanekaragaman hayati | 999999 |
-| 12686 | điểm phân | điểm phân | ekuinoks | 999999 |
-| 12687 | điểm sôi | điểm sôi | titik didih | 999999 |
-| 12688 | điểm đến | điểm đến | destinasi | 999999 |
-| 12689 | điển hình | điển hình | arca | 999999 |
-| 12690 | điểu hà | điểu hà | uruguay | 999999 |
-| 12691 | điểu học | điểu học | ornitologi | 999999 |
-| 12692 | điện | điện | listrik | 255 |
-| 12693 | điện báo | điện báo | penyurat kawat | 999999 |
-| 12694 | điện di | điện di | elektroforesis | 999999 |
-| 12695 | điện khí | điện khí | listrik | 999999 |
-| 12696 | điện khí hóa | điện khí hóa | elektrifikasi | 999999 |
-| 12697 | điện lưu kế | điện lưu kế | amperemeter | 999999 |
-| 12698 | điện lực | điện lực | daya | 999999 |
-| 12699 | điện năng | điện năng | listrik | 999999 |
-| 12700 | điện thoại | điện thoại | telepon | 999999 |
-| 12701 | điện thoại cầm tay | điện thoại cầm tay | telepon selular | 999999 |
-| 12702 | điện thoại di động | điện thoại di động | telepon selular | 999999 |
-| 12703 | điện thoại thông minh | điện thoại thông minh | telepon cerdas | 999999 |
-| 12704 | điện thoại tinh khôn | điện thoại tinh khôn | telepon cerdas | 999999 |
-| 12705 | điện thư | điện thư | surel | 999999 |
-| 12706 | điện trường | điện trường | medan listrik | 999999 |
-| 12707 | điện trở | điện trở | resistor | 999999 |
-| 12708 | điện tâm đồ | điện tâm đồ | elektrokardiogram | 999999 |
-| 12709 | điện tích | điện tích | muatan listrik | 999999 |
-| 12710 | điện tín | điện tín | kabar kawat | 999999 |
-| 12711 | điện từ học | điện từ học | elektromagnetisme | 999999 |
-| 12712 | điện tử | điện tử | elektron | 999999 |
-| 12713 | điện tử học | điện tử học | elektronika | 999999 |
-| 12714 | điện văn | điện văn | kabar kawat | 999999 |
-| 12715 | điện xoay chiều | điện xoay chiều | arus bolak-balik | 999999 |
-| 12716 | điện áp | điện áp | tegangan | 999999 |
-| 12717 | điện áp kế | điện áp kế | voltmeter | 999999 |
-| 12718 | điện ảnh | điện ảnh | film | 999999 |
-| 12719 | điệp | điệp | kapis | 1381 |
-| 12720 | điệu múa | điệu múa | tari | 999999 |
-| 12721 | điệu nhảy | điệu nhảy | tari | 999999 |
-| 12722 | đo | đo | ukur | 1165 |
-| 12723 | đo lường | đo lường | ukur | 999999 |
-| 12724 | đo ván | đo ván | knockout | 999999 |
-| 12725 | đom đóm | đom đóm | kunang-kunang | 999999 |
-| 12726 | đoán | đoán | kira | 976 |
-| 12727 | đoán ra | đoán ra | menebak | 999999 |
-| 12728 | đoạn | đoạn | paragraf | 528 |
-| 12729 | đoạn ghi hình | đoạn ghi hình | video | 999999 |
-| 12730 | đoạn trích dẫn | đoạn trích dẫn | kutipan | 999999 |
-| 12731 | đoản mạch | đoản mạch | hubungan pendek | 999999 |
-| 12732 | đu | đu | bandul | 3261 |
-| 12733 | đu quay | đu quay | karusel | 999999 |
-| 12734 | đu quay đứng | đu quay đứng | bianglala | 999999 |
-| 12735 | đu đủ | đu đủ | pepaya | 999999 |
-| 12736 | đu-blin | đu-blin | dublin | 999999 |
-| 12737 | đu-ma | đu-ma | duma | 999999 |
-| 12738 | đu-san-be | đu-san-be | dushanbe | 999999 |
-| 12739 | đui | đui | buta | 7974 |
-| 12740 | đui mù | đui mù | buta | 999999 |
-| 12741 | đun | đun | memanaskan | 2667 |
-| 12742 | đun sôi | đun sôi | didih | 999999 |
-| 12743 | đung đưa | đung đưa | bandul | 999999 |
-| 12744 | đuôi | đuoi | ekor | 1361 |
-| 12745 | đuôi bò | đuôi bò | ekor sapi | 999999 |
-| 12746 | đuốc | đuoc | obor | 4736 |
-| 12747 | đuối nước | đuối nước | menenggelamkan | 999999 |
-| 12748 | đuổi | đuoi | mengejar | 1238 |
-| 12749 | đuổi việc | đuổi việc | pecat | 999999 |
-| 12750 | đà | đà | impuls | 1099 |
-| 12751 | đà điểu | đà điểu | burung unta | 999999 |
-| 12752 | đà điểu đầu mào lùn | đà điểu đầu mào lùn | kasuari kerdil | 999999 |
-| 12753 | đài | đai | stasiun | 806 |
-| 12754 | đài bắc | đài bắc | taipei | 999999 |
-| 12755 | đài bắc trung hoa | đài bắc trung hoa | tionghoa taipei | 999999 |
-| 12756 | đài hoa | đài hoa | kaliks | 999999 |
-| 12757 | đài kỷ niệm | đài kỷ niệm | tugu | 999999 |
-| 12758 | đài loan | đài loan | taiwan | 999999 |
-| 12759 | đài nguyên | đài nguyên | tundra | 999999 |
-| 12760 | đài phun nước | đài phun nước | air mancur | 999999 |
-| 12761 | đài quyền đạo | đài quyền đạo | taekwondo | 999999 |
-| 12762 | đài thiên văn | đài thiên văn | observatorium | 999999 |
-| 12763 | đài tưởng niệm | đài tưởng niệm | tugu | 999999 |
-| 12764 | đàm phán hoà bình | đàm phán hoà bình | perundingan damai | 999999 |
-| 12765 | đàn | đan | kawanan | 519 |
-| 12766 | đàn bà | đàn bà | perempuan | 999999 |
-| 12767 | đàn bà pháp | đàn bà pháp | wanita perancis | 999999 |
-| 12768 | đàn ghi-ta | đàn ghi-ta | gitar | 999999 |
-| 12769 | đàn harp | đàn harp | harpa | 999999 |
-| 12770 | đàn hạc | đàn hạc | harpa | 999999 |
-| 12771 | đàn phím | đàn phím | kibor | 999999 |
-| 12772 | đàn xếp | đàn xếp | akordeon | 999999 |
-| 12773 | đàn áp | đàn áp | represi | 999999 |
-| 12774 | đàn ông | đàn ông | laki-laki | 999999 |
-| 12775 | đàn ông pháp | đàn ông pháp | orang perancis | 999999 |
-| 12776 | đào | đao | menggali | 584 |
-| 12777 | đào ngũ | đào ngũ | gurun | 999999 |
-| 12778 | đá | đa | batu | 499 |
-| 12779 | đá banh | đá banh | sepakbola | 999999 |
-| 12780 | đá biến chất | đá biến chất | batuan metamorf | 999999 |
-| 12781 | đá bào | đá bào | es serut | 999999 |
-| 12782 | đá bọt | đá bọt | batu apung | 999999 |
-| 12783 | đá chanh | đá chanh | limun | 999999 |
-| 12784 | đá da trời | đá da trời | lazuardi | 999999 |
-| 12785 | đá dăm | đá dăm | kerikil | 999999 |
-| 12786 | đá gà | đá gà | sabung ayam | 999999 |
-| 12787 | đá hoa | đá hoa | marmer | 999999 |
-| 12788 | đá hoa cương | đá hoa cương | batu besi | 999999 |
-| 12789 | đá khô | đá khô | es biang | 999999 |
-| 12790 | đá mài | đá mài | batu asah | 999999 |
-| 12791 | đá mácma | đá mácma | batuan beku | 999999 |
-| 12792 | đá ngầm | đá ngầm | terumbu | 999999 |
-| 12793 | đá phấn | đá phấn | kapur | 999999 |
-| 12794 | đá quý | đá quý | permata | 999999 |
-| 12795 | đá trầm tích | đá trầm tích | batuan sedimen | 999999 |
-| 12796 | đá tạo vàng | đá tạo vàng | batu bertuah | 999999 |
-| 12797 | đá vào ống chân | đá vào ống chân | meretas | 999999 |
-| 12798 | đá vôi | đá vôi | batu kapur | 999999 |
-| 12799 | đá vỏ chai | đá vỏ chai | obsidian | 999999 |
-| 12800 | đái | đai | kencing | 2609 |
-| 12801 | đái tháo đường | đái tháo đường | kencing manis | 999999 |
-| 12802 | đám cưới | đám cưới | pernikahan | 999999 |
-| 12803 | đám ma | đám ma | pemakaman | 999999 |
-| 12804 | đám tang | đám tang | pemakaman | 999999 |
-| 12805 | đán | đán | hari | 3227 |
-| 12806 | đáng buồn | đáng buồn | sedih | 999999 |
-| 12807 | đáng khinh | đáng khinh | tercela | 999999 |
-| 12808 | đáng kinh sợ | đáng kinh sợ | keren | 999999 |
-| 12809 | đáng sợ | đáng sợ | takut | 999999 |
-| 12810 | đáng thương | đáng thương | malang | 999999 |
-| 12811 | đáng tin cậy | đáng tin cậy | brankas | 999999 |
-| 12812 | đáng yêu | đáng yêu | imut | 999999 |
-| 12813 | đánh | đanh | berkelahi | 256 |
-| 12814 | đánh bóng | đánh bóng | bahasa polandia | 999999 |
-| 12815 | đánh bạc | đánh bạc | berjudi | 999999 |
-| 12816 | đánh bại | đánh bại | mengalahkan | 999999 |
-| 12817 | đánh bật | đánh bật | mengusir | 999999 |
-| 12818 | đánh chữ | đánh chữ | mengetik | 999999 |
-| 12819 | đánh dấu | đánh dấu | spidol | 999999 |
-| 12820 | đánh giá | đánh giá | hakim | 999999 |
-| 12821 | đánh máy | đánh máy | mengetik | 999999 |
-| 12822 | đánh rắm | đánh rắm | kentut | 999999 |
-| 12823 | đánh rồi rút | đánh rồi rút | tabrak lari | 999999 |
-| 12824 | đánh thức | đánh thức | bangunkan | 999999 |
-| 12825 | đánh và chạy | đánh và chạy | tabrak lari | 999999 |
-| 12826 | đánh võng | đánh võng | menenun | 999999 |
-| 12827 | đánh vần | đánh vần | mantra | 999999 |
-| 12828 | đánh địt | đánh địt | kentut | 999999 |
-| 12829 | đáp lời | đáp lời | jawaban | 999999 |
-| 12830 | đáp án | đáp án | solusi | 999999 |
-| 12831 | đáy | đay | bawah | 1767 |
-| 12832 | đâm | đam | menusuk | 1768 |
-| 12833 | đâu | đâu | di mana | 509 |
-| 12834 | đây | đay | sini | 76 |
-| 12835 | đây là một cuốn sách | đây là một cuốn sách | ini buku | 999999 |
-| 12836 | đây này | đây này | nih | 999999 |
-| 12837 | đã | đa | sudah | 14 |
-| 12838 | đã dạy thuần | đã dạy thuần | jinak | 999999 |
-| 12839 | đã thuần hoá | đã thuần hoá | jinak | 999999 |
-| 12840 | đè | đe | remas | 2263 |
-| 12841 | đèn | đen | lampu | 1107 |
-| 12842 | đèn biển | đèn biển | mercusuar | 999999 |
-| 12843 | đèn chùm | đèn chùm | kandelir | 999999 |
-| 12844 | đèn cầy | đèn cầy | lilin | 999999 |
-| 12845 | đèn giao thông | đèn giao thông | lampu lalu lintas | 999999 |
-| 12846 | đèn hiệu | đèn hiệu | lampu lalu lintas | 999999 |
-| 12847 | đèn hiệu giao thông | đèn hiệu giao thông | lampu lalu lintas | 999999 |
-| 12848 | đèn lưỡng cực | đèn lưỡng cực | diode | 999999 |
-| 12849 | đèn lồng | đèn lồng | lentera | 999999 |
-| 12850 | đèn nội soi | đèn nội soi | endoskop | 999999 |
-| 12851 | đèn pin | đèn pin | senter | 999999 |
-| 12852 | đèn treo | đèn treo | kandelir | 999999 |
-| 12853 | đèn xanh | đèn xanh | lampu hijau | 999999 |
-| 12854 | đèn xanh đèn đỏ | đèn xanh đèn đỏ | lampu lalu lintas | 999999 |
-| 12855 | đèn xanh đỏ | đèn xanh đỏ | lampu lalu lintas | 999999 |
-| 12856 | đèn điện | đèn điện | lampu | 999999 |
-| 12857 | đèn đường | đèn đường | lampu jalan | 999999 |
-| 12858 | đê | đê | bidal | 2284 |
-| 12859 | đê-ca | đê-ca | deka- | 999999 |
-| 12860 | đê-li | đê-li | delhi | 999999 |
-| 12861 | đê-xi | đê-xi | desi- | 999999 |
-| 12862 | đêcalít | đêcalít | dekaliter | 999999 |
-| 12863 | đêm | đem | malam | 421 |
-| 12864 | đêm nay | đêm nay | nanti malam | 999999 |
-| 12865 | đêm ngủ | đêm ngủ | malam | 999999 |
-| 12866 | đêm nô-en | đêm nô-en | malam kudus | 999999 |
-| 12867 | đêm qua | đêm qua | kemarin malam | 999999 |
-| 12868 | đình chiến | đình chiến | peletakan senjata | 999999 |
-| 12869 | đình công | đình công | mogok | 999999 |
-| 12870 | đình lạm | đình lạm | stagflasi | 999999 |
-| 12871 | đình trệ | đình trệ | stagnasi | 999999 |
-| 12872 | đình trệ kinh tế | đình trệ kinh tế | stagnasi ekonomi | 999999 |
-| 12873 | đình đốn | đình đốn | stagnasi | 999999 |
-| 12874 | đích | đich | destinasi | 913 |
-| 12875 | đích thực | đích thực | benar | 999999 |
-| 12876 | đít | đít | pantat | 4291 |
-| 12877 | đòi | đoi | permintaan | 1362 |
-| 12878 | đòi hỏi | đòi hỏi | permintaan | 999999 |
-| 12879 | đòn bẩy | đòn bẩy | tuas | 999999 |
-| 12880 | đòn gánh | đòn gánh | pikulan | 999999 |
-| 12881 | đòn triêng | đòn triêng | pikulan | 999999 |
-| 12882 | đòn đá | đòn đá | tendangan | 999999 |
-| 12883 | đó | đo | itu | 30 |
-| 12884 | đói | đoi | lapar | 1646 |
-| 12885 | đói meo | đói meo | kelaparan | 999999 |
-| 12886 | đói ngấu | đói ngấu | kelaparan | 999999 |
-| 12887 | đóng | đóng | tutup | 564 |
-| 12888 | đóng băng | đóng băng | membeku | 999999 |
-| 12889 | đóng cửa | đóng cửa | tertutup | 999999 |
-| 12890 | đóng ngắt | đóng ngắt | sakelar | 999999 |
-| 12891 | đóng đai | đóng đai | grup | 999999 |
-| 12892 | đóng đá | đóng đá | membeku | 999999 |
-| 12893 | đô | đô | buat | 565 |
-| 12894 | đô la | đô la | dolar | 999999 |
-| 12895 | đô thị | đô thị | kota | 999999 |
-| 12896 | đô thị hóa | đô thị hóa | urbanisasi | 999999 |
-| 12897 | đô đốc | đô đốc | laksamana | 999999 |
-| 12898 | đô-ha | đô-ha | doha | 999999 |
-| 12899 | đô-la | đô-la | dolar | 999999 |
-| 12900 | đôi | đôi | ganda | 574 |
-| 12901 | đôn hoàng | đôn hoàng | dunhuang | 999999 |
-| 12902 | đôn ki-hô-tê | đôn ki-hô-tê | don kisot | 999999 |
-| 12903 | đông | đông | musim dingin | 285 |
-| 12904 | đông bắc | đông bắc | timur laut | 999999 |
-| 12905 | đông dương | đông dương | indochina | 999999 |
-| 12906 | đông hải | đông hải | laut tiongkok timur | 999999 |
-| 12907 | đông hồi | đông hồi | bangladesh | 999999 |
-| 12908 | đông ki-sốt | đông ki-sốt | don kisot | 999999 |
-| 12909 | đông kinh | đông kinh | tokyo | 999999 |
-| 12910 | đông nam | đông nam | tenggara | 999999 |
-| 12911 | đông nam á | đông nam á | asia tenggara | 999999 |
-| 12912 | đông ti-mo | đông ti-mo | timor leste | 999999 |
-| 12913 | đông á | đông á | asia timur | 999999 |
-| 12914 | đông âu | đông âu | eropa timur | 999999 |
-| 12915 | đông đá | đông đá | membeku | 999999 |
-| 12916 | đông đặc bose-einstein | đông đặc bose-einstein | kondensat bose-einstein | 999999 |
-| 12917 | đông đức | đông đức | jerman timur | 999999 |
-| 12918 | đùa | đùa | lelucon | 1875 |
-| 12919 | đùi | đui | paha | 2707 |
-| 12920 | đùi gà | đùi gà | paha bawah | 999999 |
-| 12921 | đúc tiền | đúc tiền | mint | 999999 |
-| 12922 | đúng | đung | betul | 380 |
-| 12923 | đúng nguyên văn | đúng nguyên văn | kata demi kata | 999999 |
-| 12924 | đúng rồi | đúng rồi | tepat | 999999 |
-| 12925 | đúng vậy | đúng vậy | tepat | 999999 |
-| 12926 | đúng đắn | đúng đắn | akurat | 999999 |
-| 12927 | đút | đút | menyuap | 3556 |
-| 12928 | đút lót | đút lót | suap | 999999 |
-| 12929 | đăng | đăng | kiriman | 846 |
-| 12930 | đăng cai | đăng cai | tuan rumah | 999999 |
-| 12931 | đăng kí | đăng kí | daftar | 999999 |
-| 12932 | đăng ký | đăng ký | daftar | 999999 |
-| 12933 | đăng nhập | đăng nhập | masuk | 999999 |
-| 12934 | đăng quang | đăng quang | ratu | 999999 |
-| 12935 | đăng xuất | đăng xuất | keluar | 999999 |
-| 12936 | đĩ | đĩ | pekerja seks komersial | 6632 |
-| 12937 | đĩa | đĩa | piring | 1370 |
-| 12938 | đĩa cd | đĩa cd | piringan padat | 999999 |
-| 12939 | đĩa hát | đĩa hát | rekor | 999999 |
-| 12940 | đĩa nhạc | đĩa nhạc | rekor | 999999 |
-| 12941 | đĩa than | đĩa than | rekor | 999999 |
-| 12942 | đĩa thắng | đĩa thắng | rem cakram | 999999 |
-| 12943 | đĩa đơn | đĩa đơn | tembang | 999999 |
-| 12944 | đũa | đũa | sumpit | 2581 |
-| 12945 | đũa cả | đũa cả | sumpit | 999999 |
-| 12946 | đơ | đo | masih | 4851 |
-| 12947 | đơn | đơn | formulir | 269 |
-| 12948 | đơn công | đơn công | simplêks | 999999 |
-| 12949 | đơn giản | đơn giản | sederhana | 999999 |
-| 12950 | đơn thuần | đơn thuần | dataran | 999999 |
-| 12951 | đơn vị | đơn vị | satuan | 999999 |
-| 12952 | đơn vị khối lượng nguyên tử | đơn vị khối lượng nguyên tử | satuan massa atom | 999999 |
-| 12953 | đơn xin | đơn xin | pendaftaran | 999999 |
-| 12954 | đơn ánh | đơn ánh | injeksi | 999999 |
-| 12955 | đơn độc | đơn độc | soliter | 999999 |
-| 12956 | đưa bài thi | đưa bài thi | tes | 999999 |
-| 12957 | đưa ra | đưa ra | pameran | 999999 |
-| 12958 | đưa tiêu điểm | đưa tiêu điểm | titik api | 999999 |
-| 12959 | đưa vào danh sách đen | đưa vào danh sách đen | daftar hitam | 999999 |
-| 12960 | đương nhiệm | đương nhiệm | inkamben | 999999 |
-| 12961 | đười ươi | đười ươi | orang utan | 999999 |
-| 12962 | đường | đuong | jalan | 167 |
-| 12963 | đường băng | đường băng | landas pacu | 999999 |
-| 12964 | đường bộ | đường bộ | jalan | 999999 |
-| 12965 | đường cao tốc | đường cao tốc | jalan bebas hambatan terkendali | 999999 |
-| 12966 | đường chính | đường chính | jalan utama | 999999 |
-| 12967 | đường cong | đường cong | lengkungan | 999999 |
-| 12968 | đường cụt | đường cụt | jalan buntu | 999999 |
-| 12969 | đường dẫn | đường dẫn | jalur | 999999 |
-| 12970 | đường hầm | đường hầm | terowongan | 999999 |
-| 12971 | đường kính | đường kính | diameter | 999999 |
-| 12972 | đường lối | đường lối | jalan | 999999 |
-| 12973 | đường lộ | đường lộ | jalur | 999999 |
-| 12974 | đường mía | đường mía | gula tebu | 999999 |
-| 12975 | đường mòn | đường mòn | jalan | 999999 |
-| 12976 | đường mạch nha | đường mạch nha | maltosa | 999999 |
-| 12977 | đường một rầy | đường một rầy | monorel | 999999 |
-| 12978 | đường ngang | đường ngang | perlintasan sebidang | 999999 |
-| 12979 | đường nhánh | đường nhánh | gelung | 999999 |
-| 12980 | đường nào cũng về la mã | đường nào cũng về la mã | banyak jalan menuju roma | 999999 |
-| 12981 | đường phèn | đường phèn | gula batu | 999999 |
-| 12982 | đường phố | đường phố | jalan | 999999 |
-| 12983 | đường quốc lộ | đường quốc lộ | jalan raya | 999999 |
-| 12984 | đường ray | đường ray | jalur kereta api | 999999 |
-| 12985 | đường sông | đường sông | jalan air | 999999 |
-| 12986 | đường sắt | đường sắt | rel | 999999 |
-| 12987 | đường sắt cao tốc | đường sắt cao tốc | kereta cepat | 999999 |
-| 12988 | đường sữa | đường sữa | laktosa | 999999 |
-| 12989 | đường thốt nốt | đường thốt nốt | gula aren | 999999 |
-| 12990 | đường thủy | đường thủy | jalan air | 999999 |
-| 12991 | đường tiêu hóa | đường tiêu hóa | sistem pencernaan | 999999 |
-| 12992 | đường tròn | đường tròn | lingkaran | 999999 |
-| 12993 | đường trục ô tô | đường trục ô tô | jalan bebas hambatan terkendali | 999999 |
-| 12994 | đường tắt | đường tắt | jalan pintas | 999999 |
-| 12995 | đường ô tô | đường ô tô | jalan raya | 999999 |
-| 12996 | đường ô tô chính | đường ô tô chính | jalan bebas hambatan terkendali | 999999 |
-| 12997 | đường đi | đường đi | jalan | 999999 |
-| 12998 | được | đuoc | dapat | 5 |
-| 12999 | được hoan nghênh | được hoan nghênh | selamat datang | 999999 |
-| 13000 | được phép | được phép | boleh | 999999 |
-| 13001 | được ưa thích | được ưa thích | kesukaan | 999999 |
-| 13002 | đại | đại | besar | 90 |
-| 13003 | đại anh | đại anh | britania raya | 999999 |
-| 13004 | đại biểu | đại biểu | wakil | 999999 |
-| 13005 | đại bàng | đại bàng | elang | 999999 |
-| 13006 | đại bác | đại bác | pistol | 999999 |
-| 13007 | đại chiến thế giới lần thứ nhất | đại chiến thế giới lần thứ nhất | perang dunia pertama | 999999 |
-| 13008 | đại chúng | đại chúng | populer | 999999 |
-| 13009 | đại cường quốc | đại cường quốc | kekuatan besar | 999999 |
-| 13010 | đại dương | đại dương | samudra | 999999 |
-| 13011 | đại dịch | đại dịch | pandemi | 999999 |
-| 13012 | đại giáo đường | đại giáo đường | katedral | 999999 |
-| 13013 | đại hàn dân quốc | đại hàn dân quốc | republik korea | 999999 |
-| 13014 | đại học | đại học | universitas | 999999 |
-| 13015 | đại hồ châu phi | đại hồ châu phi | danau-danau besar | 999999 |
-| 13016 | đại hồ phi châu | đại hồ phi châu | danau-danau besar | 999999 |
-| 13017 | đại hồi | đại hồi | bunga lawang | 999999 |
-| 13018 | đại hồi hương | đại hồi hương | bunga lawang | 999999 |
-| 13019 | đại hội | đại hội | perakitan | 999999 |
-| 13020 | đại hội liên hoan | đại hội liên hoan | festival | 999999 |
-| 13021 | đại khủng hoảng | đại khủng hoảng | depresi besar | 999999 |
-| 13022 | đại luân đôn | đại luân đôn | london raya | 999999 |
-| 13023 | đại lục | đại lục | benua | 999999 |
-| 13024 | đại lục á âu | đại lục á âu | eurasia | 999999 |
-| 13025 | đại lục âu á | đại lục âu á | eurasia | 999999 |
-| 13026 | đại pháo | đại pháo | meriam | 999999 |
-| 13027 | đại sảnh danh vọng | đại sảnh danh vọng | aula kehormatan | 999999 |
-| 13028 | đại số | đại số | aljabar | 999999 |
-| 13029 | đại số học | đại số học | aljabar | 999999 |
-| 13030 | đại số tuyến tính | đại số tuyến tính | aljabar linier | 999999 |
-| 13031 | đại số tổ hợp | đại số tổ hợp | kombinatorika | 999999 |
-| 13032 | đại sứ | đại sứ | duta | 999999 |
-| 13033 | đại sứ quán | đại sứ quán | kedutaan besar | 999999 |
-| 13034 | đại thán từ | đại thán từ | takbir | 999999 |
-| 13035 | đại thần | đại thần | menteri | 999999 |
-| 13036 | đại thừa | đại thừa | mahayana | 999999 |
-| 13037 | đại tiệc | đại tiệc | banket | 999999 |
-| 13038 | đại tràng | đại tràng | usus besar | 999999 |
-| 13039 | đại tá | đại tá | kolonel | 999999 |
-| 13040 | đại tân sinh | đại tân sinh | senozoikum | 999999 |
-| 13041 | đại tây dương | đại tây dương | samudra atlantik | 999999 |
-| 13042 | đại từ | đại từ | pronomina | 999999 |
-| 13043 | đại từ chỉ ngôi | đại từ chỉ ngôi | kata ganti orang | 999999 |
-| 13044 | đại từ nhân xưng | đại từ nhân xưng | kata ganti orang | 999999 |
-| 13045 | đại từ xưng hô | đại từ xưng hô | kata ganti orang | 999999 |
-| 13046 | đại đế | đại đế | besar | 999999 |
-| 13047 | đại đội | đại đội | kompi | 999999 |
-| 13048 | đại động mạch | đại động mạch | aorta | 999999 |
-| 13049 | đạm khí | đạm khí | nitrogen | 999999 |
-| 13050 | đạn | đan | peluru | 984 |
-| 13051 | đạn dược | đạn dược | amunisi | 999999 |
-| 13052 | đạn tự hành | đạn tự hành | peluru kendali | 999999 |
-| 13053 | đạo | đạo | agama | 241 |
-| 13054 | đạo do thái | đạo do thái | agama yahudi | 999999 |
-| 13055 | đạo giáo | đạo giáo | taoisme | 999999 |
-| 13056 | đạo giáo ngộ | đạo giáo ngộ | agama buddha | 999999 |
-| 13057 | đạo hiếu | đạo hiếu | berbakti | 999999 |
-| 13058 | đạo hoàng lão | đạo hoàng lão | taoisme | 999999 |
-| 13059 | đạo hàm | đạo hàm | turunan | 999999 |
-| 13060 | đạo hồi | đạo hồi | islam | 999999 |
-| 13061 | đạo lão | đạo lão | taoisme | 999999 |
-| 13062 | đạo nghĩa học | đạo nghĩa học | tata susila | 999999 |
-| 13063 | đạo phật | đạo phật | agama buddha | 999999 |
-| 13064 | đạo quân | đạo quân | tuan rumah | 999999 |
-| 13065 | đạo tiên | đạo tiên | taoisme | 999999 |
-| 13066 | đạo trường | đạo trường | dojo | 999999 |
-| 13067 | đạo văn | đạo văn | plagiat | 999999 |
-| 13068 | đạo đức | đạo đức | moralitas | 999999 |
-| 13069 | đạo đức giả | đạo đức giả | kemunafikan | 999999 |
-| 13070 | đạo đức học | đạo đức học | etika | 999999 |
-| 13071 | đạp | đap | pedal | 1753 |
-| 13072 | đạp lân | đạp lân | dublin | 999999 |
-| 13073 | đạp xe | đạp xe | bersepeda | 999999 |
-| 13074 | đạt yêu cầu | đạt yêu cầu | memuaskan | 999999 |
-| 13075 | đạt-lại lạt-ma | đạt-lại lạt-ma | dalai lama | 999999 |
-| 13076 | đảm nhận | đảm nhận | menerima | 999999 |
-| 13077 | đảng | đảng | partai | 566 |
-| 13078 | đảng cộng sản | đảng cộng sản | partai komunis | 999999 |
-| 13079 | đảng phái | đảng phái | faksi | 999999 |
-| 13080 | đảng viên cộng hòa | đảng viên cộng hòa | republiken | 999999 |
-| 13081 | đảng viên đảng quốc xã | đảng viên đảng quốc xã | nazi | 999999 |
-| 13082 | đảng viên đảng xanh | đảng viên đảng xanh | hijau | 999999 |
-| 13083 | đảng đối lập | đảng đối lập | oposisi | 999999 |
-| 13084 | đảo | đảo | nusa | 616 |
-| 13085 | đảo anh | đảo anh | inggris | 999999 |
-| 13086 | đảo bắc | đảo bắc | pulau utara | 999999 |
-| 13087 | đảo chính | đảo chính | kudeta | 999999 |
-| 13088 | đảo giáng sinh | đảo giáng sinh | pulau natal | 999999 |
-| 13089 | đảo hans | đảo hans | pulau hans | 999999 |
-| 13090 | đảo hokkaido | đảo hokkaido | hokkaido | 999999 |
-| 13091 | đảo hokkaidō | đảo hokkaidō | hokkaido | 999999 |
-| 13092 | đảo nam | đảo nam | pulau selatan | 999999 |
-| 13093 | đảo phục sinh | đảo phục sinh | pulau paskah | 999999 |
-| 13094 | đấm | đam | pukul | 2902 |
-| 13095 | đấng giác ngộ | đấng giác ngộ | buddha | 999999 |
-| 13096 | đấng mê-si | đấng mê-si | mesias | 999999 |
-| 13097 | đấng tạo hóa | đấng tạo hóa | allah | 999999 |
-| 13098 | đất | đat | tanah | 260 |
-| 13099 | đất hiếm | đất hiếm | tanah jarang | 999999 |
-| 13100 | đất hứa | đất hứa | tanah terjanji | 999999 |
-| 13101 | đất liền | đất liền | darat | 999999 |
-| 13102 | đất nước | đất nước | bangsa | 999999 |
-| 13103 | đất nước mặt trời mọc | đất nước mặt trời mọc | negeri matahari terbit | 999999 |
-| 13104 | đất nện | đất nện | tanah liat | 999999 |
-| 13105 | đất sét | đất sét | tanah liat | 999999 |
-| 13106 | đất đai | đất đai | ranah | 999999 |
-| 13107 | đấu giá | đấu giá | lelang | 999999 |
-| 13108 | đấu sĩ la mã | đấu sĩ la mã | gladiator | 999999 |
-| 13109 | đấu tranh | đấu tranh | kerja keras | 999999 |
-| 13110 | đấu tranh giai cấp | đấu tranh giai cấp | perjuangan kelas | 999999 |
-| 13111 | đấy | đay | itu | 936 |
-| 13112 | đầm lầy | đầm lầy | rawa-rawa | 999999 |
-| 13113 | đầu | đau | kepala | 34 |
-| 13114 | đầu bếp | đầu bếp | koki | 999999 |
-| 13115 | đầu cơ giá xuống | đầu cơ giá xuống | beruang | 999999 |
-| 13116 | đầu cắm | đầu cắm | steker | 999999 |
-| 13117 | đầu cắm điện | đầu cắm điện | steker | 999999 |
-| 13118 | đầu cột | đầu cột | abakus | 999999 |
-| 13119 | đầu gối | đầu gối | lutut | 999999 |
-| 13120 | đầu hàng | đầu hàng | menyerah | 999999 |
-| 13121 | đầu hàng không điều kiện | đầu hàng không điều kiện | penyerahan tanpa syarat | 999999 |
-| 13122 | đầu lâu | đầu lâu | tengkorak | 999999 |
-| 13123 | đầu lâu xương chéo | đầu lâu xương chéo | tengkorak dan tulang silang | 999999 |
-| 13124 | đầu máy | đầu máy | lokomotif | 999999 |
-| 13125 | đầu mùa | đầu mùa | dini | 999999 |
-| 13126 | đầu người | đầu người | per kapita | 999999 |
-| 13127 | đầu nhọn | đầu nhọn | ujung | 999999 |
-| 13128 | đầu phiếu | đầu phiếu | pemungutan suara | 999999 |
-| 13129 | đầu rìu | đầu rìu | hudhud | 999999 |
-| 13130 | đầu sỏ chính trị | đầu sỏ chính trị | oligark | 999999 |
-| 13131 | đầu tiên | đầu tiên | pertama | 999999 |
-| 13132 | đầu tư | đầu tư | berinvestasi | 999999 |
-| 13133 | đầu tư trực tiếp nước ngoài | đầu tư trực tiếp nước ngoài | penanaman modal asing | 999999 |
-| 13134 | đầu đạn | đầu đạn | hulu ledak | 999999 |
-| 13135 | đầy | đay | penuh | 738 |
-| 13136 | đầy mồ hôi | đầy mồ hôi | berkeringat | 999999 |
-| 13137 | đầy tớ | đầy tớ | pembantu | 999999 |
-| 13138 | đầy tớ gái | đầy tớ gái | babu | 999999 |
-| 13139 | đầy đủ | đầy đủ | lengkap | 999999 |
-| 13140 | đẩy | đay | mendorong | 1040 |
-| 13141 | đẩy lên | đẩy lên | dorong | 999999 |
-| 13142 | đẩy tạ | đẩy tạ | tolak peluru | 999999 |
-| 13143 | đập | đập | pukul | 1290 |
-| 13144 | đậu | đậu | kacang | 1063 |
-| 13145 | đậu gà | đậu gà | kacang arab | 999999 |
-| 13146 | đậu hủ | đậu hủ | tahu | 999999 |
-| 13147 | đậu hủ nước đường | đậu hủ nước đường | kembang tahu | 999999 |
-| 13148 | đậu hủ thúi | đậu hủ thúi | tahu busuk | 999999 |
-| 13149 | đậu khuôn | đậu khuôn | tahu | 999999 |
-| 13150 | đậu lima | đậu lima | kacang kratok | 999999 |
-| 13151 | đậu lăng | đậu lăng | kacang | 999999 |
-| 13152 | đậu mùa khỉ | đậu mùa khỉ | cacar monyet | 999999 |
-| 13153 | đậu ngự | đậu ngự | kacang kratok | 999999 |
-| 13154 | đậu nành | đậu nành | kedelai | 999999 |
-| 13155 | đậu phộng | đậu phộng | kacang tanah | 999999 |
-| 13156 | đậu phụ | đậu phụ | tahu | 999999 |
-| 13157 | đậu phụ thối | đậu phụ thối | tahu busuk | 999999 |
-| 13158 | đậu phụng | đậu phụng | kacang tanah | 999999 |
-| 13159 | đậu rồng | đậu rồng | kecipir | 999999 |
-| 13160 | đậu xanh | đậu xanh | kacang hijau | 999999 |
-| 13161 | đậu xị | đậu xị | taoci | 999999 |
-| 13162 | đậu đũa | đậu đũa | kacang panjang | 999999 |
-| 13163 | đắng | đang | pahit | 3166 |
-| 13164 | đắt | đat | mahal | 2088 |
-| 13165 | đắt tiền | đắt tiền | mahal | 999999 |
-| 13166 | đằng hắng | đằng hắng | mendeham | 999999 |
-| 13167 | đằng kia | đằng kia | ke situ | 999999 |
-| 13168 | đằng này | đằng này | di sini | 9 |
-| 13169 | đằng sau một người đàn ông thành công luôn có bóng dáng người phụ nữ | đằng sau một người đàn ông thành công luôn có bóng dáng người phụ nữ | di belakang setiap pria sukses ada seorang wanita hebat | 999999 |
-| 13170 | đằng sau quay | đằng sau quay | balik kanan | 999999 |
-| 13171 | đằng trước | đằng trước | di depan | 999999 |
-| 13172 | đẳng cấp | đẳng cấp | kasta | 999999 |
-| 13173 | đặc | đac | kental | 233 |
-| 13174 | đặc biệt | đặc biệt | khusus | 999999 |
-| 13175 | đặc biệt là | đặc biệt là | lebih-lebih | 999999 |
-| 13176 | đặc khu hành chính liên bang | đặc khu hành chính liên bang | distrik federal | 999999 |
-| 13177 | đặc khu kinh tế | đặc khu kinh tế | kawasan ekonomi khusus | 999999 |
-| 13178 | đặc khu liên bang | đặc khu liên bang | distrik federal | 999999 |
-| 13179 | đặc thù | đặc thù | unggulan | 999999 |
-| 13180 | đặc tính | đặc tính | ciri-ciri | 999999 |
-| 13181 | đặc tả | đặc tả | spesifikasi | 999999 |
-| 13182 | đặc điểm | đặc điểm | karakteristik | 999999 |
-| 13183 | đặc ứng | đặc ứng | ad hoc | 999999 |
-| 13184 | đặt | đặt | taruh | 364 |
-| 13185 | đặt chỗ | đặt chỗ | pesan | 999999 |
-| 13186 | đặt dây đất | đặt dây đất | tanah | 999999 |
-| 13187 | đặt hàng | đặt hàng | pesanan | 999999 |
-| 13188 | đặt lại | đặt lại | memperkenalkan | 999999 |
-| 13189 | đặt siêu liên kết | đặt siêu liên kết | pranala | 999999 |
-| 13190 | đặt tiêu điểm | đặt tiêu điểm | titik api | 999999 |
-| 13191 | đặt trước | đặt trước | pesanan | 999999 |
-| 13192 | đặt tên | đặt tên | menamai | 999999 |
-| 13193 | đẹn | đẹn | sariawan | 999999 |
-| 13194 | đẹp | đep | cantik | 308 |
-| 13195 | đẹp trai | đẹp trai | ganteng | 999999 |
-| 13196 | đẻ | đẻ | ibu | 1724 |
-| 13197 | đẻ hoang | đẻ hoang | anak haram | 999999 |
-| 13198 | đẻ trứng | đẻ trứng | rebah | 999999 |
-| 13199 | đẽo | đeo | meretas | 7690 |
-| 13200 | đế nến | đế nến | kandil | 999999 |
-| 13201 | đế quốc | đế quốc | kekaisaran | 999999 |
-| 13202 | đế quốc anh | đế quốc anh | imperium britania raya | 999999 |
-| 13203 | đế quốc la mã | đế quốc la mã | kekaisaran romawi | 999999 |
-| 13204 | đế quốc la mã thần thánh | đế quốc la mã thần thánh | kekaisaran romawi suci | 999999 |
-| 13205 | đế quốc nga | đế quốc nga | kekaisaran rusia | 999999 |
-| 13206 | đế quốc ô-xman | đế quốc ô-xman | kesultanan utsmaniyah | 999999 |
-| 13207 | đế quốc ôt-tôman | đế quốc ôt-tôman | kesultanan utsmaniyah | 999999 |
-| 13208 | đế quốc đông la mã | đế quốc đông la mã | kekaisaran romawi timur | 999999 |
-| 13209 | đế quốc đức | đế quốc đức | kekaisaran jerman | 999999 |
-| 13210 | đế thích thiên | đế thích thiên | indra | 999999 |
-| 13211 | đế đèn cầy | đế đèn cầy | kandil | 999999 |
-| 13212 | đếch | đếch | tidak | 999999 |
-| 13213 | đếm | đếm | menghitung | 1995 |
-| 13214 | đến | đen | datang | 19 |
-| 13215 | đề | đe | berbunyi | 248 |
-| 13216 | đề cập | đề cập | menyebut | 999999 |
-| 13217 | đề cử | đề cử | menunjuk | 999999 |
-| 13218 | đề nghị | đề nghị | tawaran | 999999 |
-| 13219 | đề xuất | đề xuất | melamar | 999999 |
-| 13220 | đề án | đề án | proyek | 999999 |
-| 13221 | đề-ca | đề-ca | deka- | 999999 |
-| 13222 | đề-xi | đề-xi | desi- | 999999 |
-| 13223 | đền | đền | kuil | 1346 |
-| 13224 | đều có | đều có | saham | 999999 |
-| 13225 | đều đặn | đều đặn | rata | 999999 |
-| 13226 | đều đều | đều đều | rata | 999999 |
-| 13227 | để | để | untuk | 16 |
-| 13228 | để cho | để cho | jadi | 999999 |
-| 13229 | để dành | để dành | simpan | 999999 |
-| 13230 | để trắng | để trắng | isian | 999999 |
-| 13231 | để trống | để trống | isian | 999999 |
-| 13232 | để ý đến | để ý đến | dengarkan | 999999 |
-| 13233 | đệ nhất phu nhân | đệ nhất phu nhân | ibu negara | 999999 |
-| 13234 | đệ nhất thế chiến | đệ nhất thế chiến | perang dunia pertama | 999999 |
-| 13235 | đệ nhị luật | đệ nhị luật | kitab ulangan | 999999 |
-| 13236 | đệ nhị thế chiến | đệ nhị thế chiến | perang dunia kedua | 999999 |
-| 13237 | đệ tam quốc tế | đệ tam quốc tế | komintern | 999999 |
-| 13238 | đệ trình | đệ trình | mengumpulkan | 999999 |
-| 13239 | đệm | đem | bantal | 2155 |
-| 13240 | đệt mẹ mày | đệt mẹ mày | ngentot lu! | 999999 |
-| 13241 | đỉa | đia | lintah | 6722 |
-| 13242 | đỉa biển | đỉa biển | teripang | 999999 |
-| 13243 | đỉa bể | đỉa bể | teripang | 999999 |
-| 13244 | đỉnh | đinh | atas | 1108 |
-| 13245 | đỉnh cột | đỉnh cột | abakus | 999999 |
-| 13246 | đỉnh sóng | đỉnh sóng | gombak | 999999 |
-| 13247 | địa chấn học | địa chấn học | seismologi | 999999 |
-| 13248 | địa chất học | địa chất học | geologi | 999999 |
-| 13249 | địa chỉ | địa chỉ | alamat | 999999 |
-| 13250 | địa chỉ thư điện tử | địa chỉ thư điện tử | alamat email | 999999 |
-| 13251 | địa chỉ truy cập thiết bị | địa chỉ truy cập thiết bị | alamat kendali akses media | 999999 |
-| 13252 | địa chỉ điều khiển truy cập thiết bị | địa chỉ điều khiển truy cập thiết bị | alamat kendali akses media | 999999 |
-| 13253 | địa chủ | địa chủ | tuan tanah | 999999 |
-| 13254 | Địa Cầu | Địa Cầu | bumi | 999999 |
-| 13255 | địa danh học | địa danh học | toponimi | 999999 |
-| 13256 | địa hạt | địa hạt | distrik | 999999 |
-| 13257 | địa khu | địa khu | distrik | 999999 |
-| 13258 | địa lý | địa lý | geografis | 999999 |
-| 13259 | địa lý học | địa lý học | geografi | 999999 |
-| 13260 | địa lý sinh học | địa lý sinh học | biogeografi | 999999 |
-| 13261 | địa ngục | địa ngục | neraka | 999999 |
-| 13262 | địa nhiệt | địa nhiệt | panas bumi | 999999 |
-| 13263 | địa trung hải | địa trung hải | laut mediterania | 999999 |
-| 13264 | địa tĩnh | địa tĩnh | geostasioner | 999999 |
-| 13265 | địa điểm | địa điểm | situasi | 999999 |
-| 13266 | địa đàng | địa đàng | utopia | 999999 |
-| 13267 | địa đồ | địa đồ | peta | 999999 |
-| 13268 | địa ốc | địa ốc | lahan yasan | 999999 |
-| 13269 | địch | địch | musuh | 1185 |
-| 13270 | địch thủ | địch thủ | lawan | 999999 |
-| 13271 | định | đinh | berniat | 110 |
-| 13272 | định cư | định cư | tinggal | 999999 |
-| 13273 | định kiến | định kiến | prasangka | 999999 |
-| 13274 | định luật | định luật | hukum | 999999 |
-| 13275 | định luật charles | định luật charles | hukum charles | 999999 |
-| 13276 | định luật gay-lussac | định luật gay-lussac | hukum charles | 999999 |
-| 13277 | định lí | định lí | teorema | 999999 |
-| 13278 | định lượng | định lượng | kuantitatif | 999999 |
-| 13279 | định mệnh | định mệnh | nasib | 999999 |
-| 13280 | định nghĩa | định nghĩa | definisi | 999999 |
-| 13281 | định ngữ | định ngữ | atribut | 999999 |
-| 13282 | định thức | định thức | determinan | 999999 |
-| 13283 | định vị cách | định vị cách | lokatif | 999999 |
-| 13284 | địt | địt | kentut | 3483 |
-| 13285 | địt con mẹ mày | địt con mẹ mày | keparat | 999999 |
-| 13286 | địt mẹ mày | địt mẹ mày | ngentot lu! | 999999 |
-| 13287 | địt/đếch/đệch/đệt mẹ | địt/đếch/đệch/đệt mẹ | entot | 999999 |
-| 13288 | đọc | đoc | baca | 689 |
-| 13289 | đọc lướt qua | đọc lướt qua | lihat | 999999 |
-| 13290 | đọi | đọi | mangkok | 999999 |
-| 13291 | đỏ | đo | merah | 793 |
-| 13292 | đỏ mặt | đỏ mặt | tersipu | 999999 |
-| 13293 | đỏ thắm | đỏ thắm | merah padam | 999999 |
-| 13294 | đỏ tía | đỏ tía | ungu | 999999 |
-| 13295 | đỏ yên chi | đỏ yên chi | merah padam | 999999 |
-| 13296 | đố vui | đố vui | kuis | 999999 |
-| 13297 | đốc-tờ | đốc-tờ | dokter | 999999 |
-| 13298 | đối | đối | bait | 182 |
-| 13299 | đối cách | đối cách | akusatif | 999999 |
-| 13300 | đối diện | đối diện | muka | 999999 |
-| 13301 | đối lập | đối lập | oposisi | 999999 |
-| 13302 | đối mặt | đối mặt | muka | 999999 |
-| 13303 | đối số | đối số | logaritma | 999999 |
-| 13304 | đối thủ | đối thủ | lawan | 999999 |
-| 13305 | đối tác | đối tác | mitra | 999999 |
-| 13306 | đối tượng | đối tượng | objek | 999999 |
-| 13307 | đối xử | đối xử | traktir | 999999 |
-| 13308 | đối ứng | đối ứng | timbal balik | 999999 |
-| 13309 | đốn | đon | meretas | 3301 |
-| 13310 | đốt | đot | membakar | 1291 |
-| 13311 | đốt phá | đốt phá | pembakaran disengaja | 999999 |
-| 13312 | đồ | đo | pakaian | 328 |
-| 13313 | đồ biển | đồ biển | boga bahari | 999999 |
-| 13314 | đồ biểu | đồ biểu | diagram | 999999 |
-| 13315 | đồ bơi | đồ bơi | baju renang | 999999 |
-| 13316 | đồ bản học | đồ bản học | kartografi | 999999 |
-| 13317 | đồ chó đẻ | đồ chó đẻ | bajingan | 999999 |
-| 13318 | đồ chơi | đồ chơi | mainan | 999999 |
-| 13319 | đồ dùng | đồ dùng | alat | 999999 |
-| 13320 | đồ họa | đồ họa | grafika | 999999 |
-| 13321 | đồ hốt rác | đồ hốt rác | pengki | 999999 |
-| 13322 | đồ kiểm duyệt | đồ kiểm duyệt | peranti sensor | 999999 |
-| 13323 | đồ lưu niệm | đồ lưu niệm | cendera mata | 999999 |
-| 13324 | đồ ngủ | đồ ngủ | piyama | 999999 |
-| 13325 | đồ sứ | đồ sứ | porselen | 999999 |
-| 13326 | đồ thêu | đồ thêu | sulam | 999999 |
-| 13327 | đồ trang điểm | đồ trang điểm | riasan | 999999 |
-| 13328 | đồ uống | đồ uống | minum | 999999 |
-| 13329 | đồ uống không cồn | đồ uống không cồn | minuman ringan | 999999 |
-| 13330 | đồ vật | đồ vật | objek | 999999 |
-| 13331 | đồ án tốt nghiệp | đồ án tốt nghiệp | disertasi | 999999 |
-| 13332 | đồ ăn | đồ ăn | makanan | 999999 |
-| 13333 | đồ ăn nhanh | đồ ăn nhanh | makanan cepat saji | 999999 |
-| 13334 | đồ đạc | đồ đạc | mebel | 999999 |
-| 13335 | đồi | đoi | bukit | 1692 |
-| 13336 | đồi xuân | đồi xuân | tel aviv | 999999 |
-| 13337 | đồn công an | đồn công an | kantor polisi | 999999 |
-| 13338 | đồn cảnh sát | đồn cảnh sát | kantor polisi | 999999 |
-| 13339 | đồn điền | đồn điền | perkebunan | 999999 |
-| 13340 | đồn đột | đồn đột | teripang | 999999 |
-| 13341 | đồng | đồng | uang | 101 |
-| 13342 | đồng bào | đồng bào | kompatriot | 999999 |
-| 13343 | đồng bằng | đồng bằng | dataran | 999999 |
-| 13344 | đồng chí | đồng chí | kamerad | 999999 |
-| 13345 | đồng cảm | đồng cảm | belas kasih | 999999 |
-| 13346 | đồng cỏ | đồng cỏ | padang rumput | 999999 |
-| 13347 | đồng diễn | đồng diễn | komorbid | 999999 |
-| 13348 | đồng hoá | đồng hoá | asimilasi | 999999 |
-| 13349 | đồng hóa | đồng hóa | asimilasi | 999999 |
-| 13350 | đồng hồ | đồng hồ | jam | 999999 |
-| 13351 | đồng hồ báo thức | đồng hồ báo thức | beker | 999999 |
-| 13352 | đồng hồ bấm giờ | đồng hồ bấm giờ | jam sukat | 999999 |
-| 13353 | đồng hồ cát | đồng hồ cát | jam pasir | 999999 |
-| 13354 | đồng hồ mặt trời | đồng hồ mặt trời | jam matahari | 999999 |
-| 13355 | đồng hồ nước | đồng hồ nước | jam air | 999999 |
-| 13356 | đồng hồ reo | đồng hồ reo | beker | 999999 |
-| 13357 | đồng hồ thông minh | đồng hồ thông minh | arloji pintar | 999999 |
-| 13358 | đồng hồ treo tường | đồng hồ treo tường | jam dinding | 999999 |
-| 13359 | đồng hồ tốc độ | đồng hồ tốc độ | speedometer | 999999 |
-| 13360 | đồng hồ đeo tay | đồng hồ đeo tay | jam tangan | 999999 |
-| 13361 | đồng hồ đo đường | đồng hồ đo đường | odometer | 999999 |
-| 13362 | đồng hồ đếm giờ | đồng hồ đếm giờ | jam sukat | 999999 |
-| 13363 | đồng liêu | đồng liêu | partner | 999999 |
-| 13364 | đồng lõa | đồng lõa | kaki tangan | 999999 |
-| 13365 | đồng lầy | đồng lầy | paya | 999999 |
-| 13366 | đồng minh | đồng minh | liga | 999999 |
-| 13367 | đồng mắc | đồng mắc | komorbid | 999999 |
-| 13368 | đồng mỹ | đồng mỹ | dolar | 999999 |
-| 13369 | đồng nghiệp | đồng nghiệp | partner | 999999 |
-| 13370 | đồng nguyên | đồng nguyên | kognat | 999999 |
-| 13371 | đồng phạm | đồng phạm | kaki tangan | 999999 |
-| 13372 | đồng phục | đồng phục | seragam | 999999 |
-| 13373 | đồng rêu | đồng rêu | tundra | 999999 |
-| 13374 | đồng rúp | đồng rúp | rubel | 999999 |
-| 13375 | đồng thanh | đồng thanh | perunggu | 999999 |
-| 13376 | đồng thoại | đồng thoại | dongeng | 999999 |
-| 13377 | đồng tiền | đồng tiền | keping | 999999 |
-| 13378 | đồng tâm | đồng tâm | konsentris | 999999 |
-| 13379 | đồng tính | đồng tính | homoseksual | 999999 |
-| 13380 | đồng tính luyến ái | đồng tính luyến ái | homoseksual | 999999 |
-| 13381 | đồng vàng | đồng vàng | perunggu | 999999 |
-| 13382 | đồng ý | đồng ý | setuju | 999999 |
-| 13383 | đồng điếu | đồng điếu | perunggu | 999999 |
-| 13384 | đồng đại | đồng đại | sinkron | 999999 |
-| 13385 | đồng đỏ | đồng đỏ | perunggu | 999999 |
-| 13386 | đổ | đổ | jatuh cinta | 864 |
-| 13387 | đổ bác | đổ bác | perjudian | 999999 |
-| 13388 | đổ mồ hôi | đổ mồ hôi | berkeringat | 999999 |
-| 13389 | đổi | đổi | ubah | 315 |
-| 13390 | đổi chỗ | đổi chỗ | ingsut | 999999 |
-| 13391 | đổi mới | đổi mới | inovasi | 999999 |
-| 13392 | đổi tính | đổi tính | transgender | 999999 |
-| 13393 | đỗ | đo | parkir | 1239 |
-| 13394 | độ | đo | derajat | 96 |
-| 13395 | độ bách phân | độ bách phân | celsius | 999999 |
-| 13396 | độ celsius | độ celsius | celsius | 999999 |
-| 13397 | độ dời | độ dời | perpindahan | 999999 |
-| 13398 | độ không tuyệt đối | độ không tuyệt đối | nol mutlak | 999999 |
-| 13399 | độ muối | độ muối | salinitas | 999999 |
-| 13400 | độ mặn | độ mặn | salinitas | 999999 |
-| 13401 | độ phân giải | độ phân giải | resolusi | 999999 |
-| 13402 | độ sâu | độ sâu | kedalaman | 999999 |
-| 13403 | độ tuổi | độ tuổi | usia | 999999 |
-| 13404 | độ ẩm | độ ẩm | kelembapan | 999999 |
-| 13405 | độc | độc | racun | 520 |
-| 13406 | độc bản | độc bản | pembaca | 999999 |
-| 13407 | độc chất học | độc chất học | toksikologi | 999999 |
-| 13408 | độc lập | độc lập | merdeka | 999999 |
-| 13409 | độc lực | độc lực | bakteri virulen | 999999 |
-| 13410 | độc ngữ | độc ngữ | monolog | 999999 |
-| 13411 | độc nhất | độc nhất | unik | 999999 |
-| 13412 | độc nhất vô nhị | độc nhất vô nhị | unik | 999999 |
-| 13413 | độc thân | độc thân | tembang | 999999 |
-| 13414 | độc tính | độc tính | toksisitas | 999999 |
-| 13415 | độc tố | độc tố | toksin | 999999 |
-| 13416 | độc ác | độc ác | kejam | 999999 |
-| 13417 | đội | đoi | tim | 316 |
-| 13418 | đội trưởng | đội trưởng | kapten | 999999 |
-| 13419 | động | động | bergerak | 46 |
-| 13420 | động cơ | động cơ | mesin | 999999 |
-| 13421 | động cơ tuốc bin hơi nước | động cơ tuốc bin hơi nước | turbin uap | 999999 |
-| 13422 | động cơ tên lửa | động cơ tên lửa | roket | 999999 |
-| 13423 | động cơ đốt trong | động cơ đốt trong | mesin pembakaran dalam | 999999 |
-| 13424 | động lượng | động lượng | impuls | 999999 |
-| 13425 | động lực học | động lực học | kinetika | 999999 |
-| 13426 | động mạch | động mạch | pembuluh nadi | 999999 |
-| 13427 | động mạch chủ | động mạch chủ | aorta | 999999 |
-| 13428 | động mạch phổi | động mạch phổi | arteri pulmonalis | 999999 |
-| 13429 | động não | động não | sumbang saran | 999999 |
-| 13430 | động năng | động năng | energi kinetik | 999999 |
-| 13431 | động tác | động tác | aksi | 999999 |
-| 13432 | động từ | động từ | kata kerja | 999999 |
-| 13433 | động từ nội hướng | động từ nội hướng | kata kerja intransitif | 999999 |
-| 13434 | động vật | động vật | hewan | 999999 |
-| 13435 | động vật bò sát | động vật bò sát | reptil | 999999 |
-| 13436 | động vật có màng ối | động vật có màng ối | amniota | 999999 |
-| 13437 | động vật có tay | động vật có tay | primata | 999999 |
-| 13438 | động vật có vú | động vật có vú | mamalia | 999999 |
-| 13439 | động vật có xương sống | động vật có xương sống | vertebrata | 999999 |
-| 13440 | động vật học | động vật học | zoologi | 999999 |
-| 13441 | động vật không xương sống | động vật không xương sống | invertebrata | 999999 |
-| 13442 | động vật linh trưởng | động vật linh trưởng | primata | 999999 |
-| 13443 | động vật miệng nguyên sinh | động vật miệng nguyên sinh | protostomia | 999999 |
-| 13444 | động vật thân mềm | động vật thân mềm | moluska | 999999 |
-| 13445 | động vật ăn cỏ | động vật ăn cỏ | herbivor | 999999 |
-| 13446 | động vật ăn phân | động vật ăn phân | koprofagia | 999999 |
-| 13447 | động vật ăn thịt | động vật ăn thịt | pemangsa | 999999 |
-| 13448 | động vật ăn thực vật | động vật ăn thực vật | herbivor | 999999 |
-| 13449 | động đất | động đất | gempa bumi | 999999 |
-| 13450 | đột biến | đột biến | mutasi | 999999 |
-| 13451 | đột ngột | đột ngột | tiba-tiba | 999999 |
-| 13452 | đột nhập | đột nhập | rampok | 999999 |
-| 13453 | đột quỵ | đột quỵ | strok | 999999 |
-| 13454 | đời nay | đời nay | sekarang ini | 999999 |
-| 13455 | đời thường | đời thường | lumrah | 999999 |
-| 13456 | đờm | đờm | dahak | 9176 |
-| 13457 | đỡ | đỡ | bangsal | 997 |
-| 13458 | đỡ đẻ | đỡ đẻ | bidan | 999999 |
-| 13459 | đợi | đợi | menunggu | 1030 |
-| 13460 | đợi cho | đợi cho | dengarkan | 999999 |
-| 13461 | đụ | đụ | entot | 4797 |
-| 13462 | đụ má | đụ má | entot | 999999 |
-| 13463 | đụ má mày | đụ má mày | keparat | 999999 |
-| 13464 | đụn cát | đụn cát | gumuk | 999999 |
-| 13465 | đụng | đụng | menyentuh | 2065 |
-| 13466 | đủ | đu | cukup | 340 |
-| 13467 | đủ rồi ! | đủ rồi ! | cukup | 999999 |
-| 13468 | đứa bé | đứa bé | anak | 999999 |
-| 13469 | đứa trẻ | đứa trẻ | anak | 999999 |
-| 13470 | đức | đức | jerman | 329 |
-| 13471 | đức a-la | đức a-la | allah | 999999 |
-| 13472 | đức phật | đức phật | buddha | 999999 |
-| 13473 | đức ông | đức ông | monsinyur | 999999 |
-| 13474 | đứng | đung | berdiri | 595 |
-| 13475 | đứng dậy | đứng dậy | naik | 999999 |
-| 13476 | đứng không | đứng không | gabut | 999999 |
-| 13477 | đứng núi này trông núi nọ | đứng núi này trông núi nọ | rumput tetangga selalu terlihat lebih hijau | 999999 |
-| 13478 | đứng đầu | đứng đầu | atas | 999999 |
-| 13479 | đừng | đung | jangan | 739 |
-| 13480 | đừng ngại | đừng ngại | terima kasih kembali | 999999 |
-| 13481 | đực | đực | pria | 2708 |
-| 13482 | đựng | đựng | memegang | 1400 |
-| 13483 | ōsaka | ōsaka | osaka | 999999 |
-| 13484 | ơi | ơi | ya | 1612 |
-| 13485 | ưng | ung | oke | 2817 |
-| 13486 | ưng biển | ưng biển | elang tiram | 999999 |
-| 13487 | ưu | uu | unggul | 1166 |
-| 13488 | ước chung lớn nhất | ước chung lớn nhất | faktor persekutuan terbesar | 999999 |
-| 13489 | ước lược | ước lược | mempersingkat | 999999 |
-| 13490 | ước mong | ước mong | bermimpi | 999999 |
-| 13491 | ước mơ | ước mơ | mimpi | 999999 |
-| 13492 | ước số chung lớn nhất | ước số chung lớn nhất | faktor persekutuan terbesar | 999999 |
-| 13493 | ướp | ướp | pemarinadean | 2757 |
-| 13494 | ướt | uot | basah | 1928 |
-| 13495 | ả rập xê út | ả rập xê út | arab saudi | 999999 |
-| 13496 | ả-rập xau-đi | ả-rập xau-đi | arab saudi | 999999 |
-| 13497 | ảm đậm | ảm đậm | abu-abu | 999999 |
-| 13498 | ảnh | ảnh | dia | 216 |
-| 13499 | ảnh chụp màn hình | ảnh chụp màn hình | cuplikan layar | 999999 |
-| 13500 | ảnh chụp trên không | ảnh chụp trên không | citra udara | 999999 |
-| 13501 | ảnh hưởng | ảnh hưởng | pengaruh | 999999 |
-| 13502 | ảnh khỏa thân | ảnh khỏa thân | telanjang | 999999 |
-| 13503 | ảnh lõa thể | ảnh lõa thể | telanjang | 999999 |
-| 13504 | ảnh nổi ba chiều | ảnh nổi ba chiều | hologram | 999999 |
-| 13505 | ảnh render | ảnh render | render | 999999 |
-| 13506 | ảnh thánh | ảnh thánh | arca | 999999 |
-| 13507 | ảnh từ không trung | ảnh từ không trung | citra udara | 999999 |
-| 13508 | ảnh tự chụp | ảnh tự chụp | swafoto | 999999 |
-| 13509 | ảnh tự sướng | ảnh tự sướng | swafoto | 999999 |
-| 13510 | ảo | ảo | kertas | 1401 |
-| 13511 | ảo tưởng | ảo tưởng | ilusi | 999999 |
-| 13512 | ảo ảnh | ảo ảnh | fatamorgana | 999999 |
-| 13513 | ấm | am | hangat | 1382 |
-| 13514 | ấm lên toàn cầu | ấm lên toàn cầu | pemanasan global | 999999 |
-| 13515 | ấm lò | ấm lò | samovar | 999999 |
-| 13516 | ấm pha trà | ấm pha trà | poci | 999999 |
-| 13517 | ấm trà | ấm trà | poci | 999999 |
-| 13518 | ấm xa-mô-va | ấm xa-mô-va | samovar | 999999 |
-| 13519 | ấn | ấn | india | 610 |
-| 13520 | ấn bản | ấn bản | eksemplar | 999999 |
-| 13521 | ấn chương | ấn chương | anjing laut | 999999 |
-| 13522 | ấn tượng | ấn tượng | impresi | 999999 |
-| 13523 | ấn độ | ấn độ | india | 999999 |
-| 13524 | ấn độ dương | ấn độ dương | samudra hindia | 999999 |
-| 13525 | ấn-độ giáo | ấn-độ giáo | agama hindu | 999999 |
-| 13526 | ấp | ấp | desa | 1693 |
-| 13527 | ấu trùng | ấu trùng | jentik | 999999 |
-| 13528 | ấy | ay | itu | 381 |
-| 13529 | ầm | am | ribut | 3195 |
-| 13530 | ẩm | am | lembap | 1088 |
-| 13531 | ẩm kế | ẩm kế | higrometer | 999999 |
-| 13532 | ẩm thực | ẩm thực | kuliner | 999999 |
-| 13533 | ẩm độ | ẩm độ | kelembapan | 999999 |
-| 13534 | ẩn | an | laten | 1109 |
-| 13535 | ẩn dụ | ẩn dụ | majas | 999999 |
-| 13536 | ẩn sĩ | ẩn sĩ | resi | 999999 |
-| 13537 | ẩu đả | ẩu đả | baterai | 999999 |
-| 13538 | ẵm | ẵm | bawa | 6898 |
-| 13539 | ếch | ech | kodok | 3101 |
-| 13540 | ỉa | ỉa | beol | 7242 |
-| 13541 | ỉa chảy | ỉa chảy | diare | 999999 |
-| 13542 | ốc | ốc | bekicot | 1383 |
-| 13543 | ốc anh vũ | ốc anh vũ | nautilus | 999999 |
-| 13544 | ốc mượn hồn | ốc mượn hồn | kelomang | 999999 |
-| 13545 | ốc tai | ốc tai | koklea | 999999 |
-| 13546 | ốc đa hoa | ốc đa hoa | ottawa | 999999 |
-| 13547 | ốc đảo | ốc đảo | oasis | 999999 |
-| 13548 | ối giời ơi | ối giời ơi | astaga | 999999 |
-| 13549 | ối trời ơi | ối trời ơi | astaga | 999999 |
-| 13550 | ốm | ốm | kurus | 2103 |
-| 13551 | ống | ống | pipa | 1228 |
-| 13552 | ống chích | ống chích | semprotan | 999999 |
-| 13553 | ống dẫn lưu | ống dẫn lưu | kateter | 999999 |
-| 13554 | ống dẫn nước tiểu | ống dẫn nước tiểu | uretra | 999999 |
-| 13555 | ống dẫn đái | ống dẫn đái | ureter | 999999 |
-| 13556 | ống hai cực | ống hai cực | diode | 999999 |
-| 13557 | ống heo | ống heo | celengan | 999999 |
-| 13558 | ống hút | ống hút | sedotan | 999999 |
-| 13559 | ống khuyển | ống khuyển | betis depan | 999999 |
-| 13560 | ống khói | ống khói | cerobong | 999999 |
-| 13561 | ống nghe | ống nghe | stetoskop | 999999 |
-| 13562 | ống ngắm | ống ngắm | teropong | 999999 |
-| 13563 | ống nhòm | ống nhòm | teropong | 999999 |
-| 13564 | ống nói | ống nói | penerima | 999999 |
-| 13565 | ống nước | ống nước | pipa | 999999 |
-| 13566 | ống quyển | ống quyển | betis depan | 999999 |
-| 13567 | ống sáo | ống sáo | pipa | 999999 |
-| 13568 | ống thu thanh | ống thu thanh | mikrofon | 999999 |
-| 13569 | ống thuốc | ống thuốc | ampul | 999999 |
-| 13570 | ống thông | ống thông | kateter | 999999 |
-| 13571 | ống tiêm | ống tiêm | semprotan | 999999 |
-| 13572 | ống tiêu | ống tiêu | pipa | 999999 |
-| 13573 | ống tên | ống tên | tarkas | 999999 |
-| 13574 | ống vòi | ống vòi | selang | 999999 |
-| 13575 | ống xì đồng | ống xì đồng | sumpitan | 999999 |
-| 13576 | ống điện thoại | ống điện thoại | penerima | 999999 |
-| 13577 | ống đàn ống | ống đàn ống | pipa | 999999 |
-| 13578 | ống đái | ống đái | uretra | 999999 |
-| 13579 | ống đồng | ống đồng | betis depan | 999999 |
-| 13580 | ốt-ta-oa | ốt-ta-oa | ottawa | 999999 |
-| 13581 | ốt-xlô | ốt-xlô | oslo | 999999 |
-| 13582 | ồn | on | ribut | 1876 |
-| 13583 | ổ | ổ | relung | 999999 |
-| 13584 | ổ chuột | ổ chuột | kawasan kumuh | 999999 |
-| 13585 | ổ cắm điện | ổ cắm điện | soket | 999999 |
-| 13586 | ổ khóa | ổ khóa | kunci | 999999 |
-| 13587 | ổ mắt | ổ mắt | orbita | 999999 |
-| 13588 | ổ trục | ổ trục | bantalan | 999999 |
-| 13589 | ổ điện | ổ điện | soket | 999999 |
-| 13590 | ổ đĩa cứng | ổ đĩa cứng | cakram keras | 999999 |
-| 13591 | ổ đỡ | ổ đỡ | bantalan | 999999 |
-| 13592 | ổ đỡ trục | ổ đỡ trục | bantalan | 999999 |
-| 13593 | ổi | ổi | jambu batu | 5001 |
-| 13594 | ổn | on | brankas | 774 |
-| 13595 | ổn định | ổn định | brankas | 999999 |
-| 13596 | ổng | ổng | dia | 3923 |
-| 13597 | ộp oạp | ộp oạp | kekok | 999999 |
-| 13598 | ộp ộp | ộp ộp | kekok | 999999 |
-| 13599 | ớt | ớt | cabai | 2363 |
-| 13600 | ớt chuông | ớt chuông | paprika | 999999 |
-| 13601 | ớt hiểm | ớt hiểm | cabai rawit | 999999 |
-| 13602 | ớt ngọt | ớt ngọt | paprika | 999999 |
-| 13603 | ờ | ờ | ya | 999999 |
-| 13604 | ở | ở | di dalam | 12 |
-| 13605 | ở bên trái | ở bên trái | kiri | 999999 |
-| 13606 | ở giữa | ở giữa | di antara | 999999 |
-| 13607 | ở đâu | ở đâu | di mana | 999999 |
-| 13608 | ợ | ợ | beserdawa | 999999 |
-| 13609 | ợ nóng | ợ nóng | nyeri ulu hati | 999999 |
-| 13610 | ụt ịt | ụt ịt | ngok | 999999 |
-| 13611 | ủ | ủ | penganilan | 999999 |
-| 13612 | ủ su | ủ su | wushu | 999999 |
-| 13613 | ủi | ủi | setrika | 2364 |
-| 13614 | ủn ỉn | ủn ỉn | ngok | 999999 |
-| 13615 | ủng | ung | bot | 1250 |
-| 13616 | ủng hộ | ủng hộ | mendukung | 999999 |
-| 13617 | ủy ban học chánh | ủy ban học chánh | komite sekolah | 999999 |
-| 13618 | ủy ban học khu | ủy ban học khu | komite sekolah | 999999 |
-| 13619 | ức | ức | seratus ribu | 1542 |
-| 13620 | ứng cử viên | ứng cử viên | kandidat | 999999 |
-| 13621 | ứng dụng | ứng dụng | aplikasi | 999999 |
-| 13622 | ừ | ừ | ya | 999999 |
-| 13623 | … nghĩa là gì? | … nghĩa là gì? | apakah arti dari ...? | 999999 |
+| 10727 | trẻ con | trẻ con | anak | 999999 |
+| 10728 | trẻ mồ côi | trẻ mồ côi | yatim | 999999 |
+| 10729 | trẻ sinh đôi | trẻ sinh đôi | kembar | 999999 |
+| 10730 | trẻ tạm nuôi | trẻ tạm nuôi | bangsal | 999999 |
+| 10731 | trề | trề | manyun | 8336 |
+| 10732 | trể | trể | terlambat | 999999 |
+| 10733 | trễ | trễ | terlambat | 2172 |
+| 10734 | trị vì | trị vì | pemerintahan | 999999 |
+| 10735 | trọc | trọc | botak | 4167 |
+| 10736 | trọng lượng | trọng lượng | berat | 999999 |
+| 10737 | trọng lực | trọng lực | gaya berat | 999999 |
+| 10738 | trọng tâm | trọng tâm | pusat gravitasi | 999999 |
+| 10739 | trọng yếu | trọng yếu | penting | 999999 |
+| 10740 | trọng âm | trọng âm | aksen | 999999 |
+| 10741 | trỏ | tro | menunjuk | 3917 |
+| 10742 | trốn | trốn | menghindar | 1323 |
+| 10743 | trốn học | trốn học | bolos | 999999 |
+| 10744 | trốn khỏi | trốn khỏi | kabur | 999999 |
+| 10745 | trốn lậu thuế | trốn lậu thuế | pengemplangan pajak | 999999 |
+| 10746 | trốn thoát | trốn thoát | kabur | 999999 |
+| 10747 | trốn thuế | trốn thuế | pengemplangan pajak | 999999 |
+| 10748 | trốn tìm | trốn tìm | bersurukan | 999999 |
+| 10749 | trống | trống | pria | 1279 |
+| 10750 | trồng | trong | tanam | 1205 |
+| 10751 | trộm | trom | mencuri | 1539 |
+| 10752 | trộn | trộn | susu kocok | 1739 |
+| 10753 | trời | troi | langit | 515 |
+| 10754 | trời đang mưa | trời đang mưa | hujannya turun | 999999 |
+| 10755 | trời đất ơi | trời đất ơi | astaga | 999999 |
+| 10756 | trời ơi | trời ơi | astaga | 999999 |
+| 10757 | trở lại | trở lại | balik | 999999 |
+| 10758 | trở nên | trở nên | menjadi | 999999 |
+| 10759 | trở nên màu nâu | trở nên màu nâu | cokelat | 999999 |
+| 10760 | trở thành | trở thành | menjadi | 999999 |
+| 10761 | trở về | trở về | balik | 999999 |
+| 10762 | trợ giúp | trợ giúp | bantuan | 999999 |
+| 10763 | trợ tế | trợ tế | diakon | 999999 |
+| 10764 | trợ động từ | trợ động từ | kata kerja bantu | 999999 |
+| 10765 | trụ | trụ | kiriman | 943 |
+| 10766 | trụ chữa cháy | trụ chữa cháy | hidran | 999999 |
+| 10767 | trụ cứu hỏa | trụ cứu hỏa | hidran | 999999 |
+| 10768 | trụ sinh | trụ sinh | antibiotik | 999999 |
+| 10769 | trụ sở | trụ sở | kantor pusat | 999999 |
+| 10770 | trụ trì tự viện | trụ trì tự viện | abas | 999999 |
+| 10771 | trục | trục | poros | 1247 |
+| 10772 | trục bánh xe | trục bánh xe | hub | 999999 |
+| 10773 | trục cam | trục cam | poros bubungan | 999999 |
+| 10774 | trục ma quỷ | trục ma quỷ | poros kejahatan | 999999 |
+| 10775 | trứng | trung | telur | 1309 |
+| 10776 | trứng bách thảo | trứng bách thảo | telur bitan | 999999 |
+| 10777 | trứng chiên | trứng chiên | telur goreng | 999999 |
+| 10778 | trứng chấy | trứng chấy | telur kutu | 999999 |
+| 10779 | trứng dái | trứng dái | bola | 999999 |
+| 10780 | trứng phục sinh | trứng phục sinh | telur paskah | 999999 |
+| 10781 | trứng rận | trứng rận | telur kutu | 999999 |
+| 10782 | trứng tráng | trứng tráng | telur dadar | 999999 |
+| 10783 | trứng vịt lộn | trứng vịt lộn | balut | 999999 |
+| 10784 | trứng vịt muối | trứng vịt muối | telur asin | 999999 |
+| 10785 | trứng đổ chả | trứng đổ chả | telur dadar | 999999 |
+| 10786 | trứng ốp la | trứng ốp la | telur goreng | 999999 |
+| 10787 | trứng ốp lết | trứng ốp lết | telur dadar | 999999 |
+| 10788 | trừ | trừ | dikurangi | 930 |
+| 10789 | trừ khi | trừ khi | kecuali | 999999 |
+| 10790 | trừ phi | trừ phi | kecuali | 999999 |
+| 10791 | trừ ra | trừ ra | kecuali | 999999 |
+| 10792 | trừng phạt | trừng phạt | menghukum | 999999 |
+| 10793 | trừng phạt thân thể | trừng phạt thân thể | hukuman badan | 999999 |
+| 10794 | trừng trị | trừng trị | hukuman | 999999 |
+| 10795 | trừu tượng | trừu tượng | ikhtisar | 999999 |
+| 10796 | trực diện | trực diện | tatap muka | 999999 |
+| 10797 | trực giác | trực giác | gerak hati | 999999 |
+| 10798 | trực giác nhận biết đồng tính | trực giác nhận biết đồng tính | gaydar | 999999 |
+| 10799 | trực thăng | trực thăng | helikopter | 999999 |
+| 10800 | trực tiếp | trực tiếp | langsung | 999999 |
+| 10801 | trực tràng | trực tràng | rektum | 999999 |
+| 10802 | trực tuyến | trực tuyến | daring | 999999 |
+| 10803 | tu hú | tu hú | burung tuhu | 999999 |
+| 10804 | tu rên | tu rên | durian | 999999 |
+| 10805 | tu sĩ | tu sĩ | rahib | 999999 |
+| 10806 | tu ti | tu ti | dot | 999999 |
+| 10807 | tu từ học | tu từ học | retorika | 999999 |
+| 10808 | tu viện | tu viện | biara | 999999 |
+| 10809 | tu viện westminster | tu viện westminster | westminster abbey | 999999 |
+| 10810 | tu-líp | tu-líp | tulip | 999999 |
+| 10811 | tua rua | tua rua | kartika | 999999 |
+| 10812 | tua-bin | tua-bin | turbin | 999999 |
+| 10813 | tui | tui | saya | 2099 |
+| 10814 | tuli | tuli | thulium | 999999 |
+| 10815 | tulip | tulip | tulip | 7318 |
+| 10816 | tuy-ni | tuy-ni | tunis | 999999 |
+| 10817 | tuy-ni-di | tuy-ni-di | tunisia | 999999 |
+| 10818 | tuy-nít | tuy-nít | tunis | 999999 |
+| 10819 | tuyên ngôn | tuyên ngôn | manifesto | 999999 |
+| 10820 | tuyên thánh | tuyên thánh | santo | 999999 |
+| 10821 | tuyên truyền | tuyên truyền | propaganda | 999999 |
+| 10822 | tuyên úy | tuyên úy | kapelan | 999999 |
+| 10823 | tuyến | tuyến | kelenjar | 608 |
+| 10824 | tuyến giáp | tuyến giáp | kelenjar tiroid | 999999 |
+| 10825 | tuyến thượng thận | tuyến thượng thận | kelenjar adrenal | 999999 |
+| 10826 | tuyến tiền liệt | tuyến tiền liệt | prostat | 999999 |
+| 10827 | tuyến vú | tuyến vú | kelenjar susu | 999999 |
+| 10828 | tuyến xe | tuyến xe | jalur | 999999 |
+| 10829 | tuyến yên | tuyến yên | hipofisis | 999999 |
+| 10830 | tuyến đường | tuyến đường | rute | 999999 |
+| 10831 | tuyết | tuyet | salju | 1473 |
+| 10832 | tuyết lở | tuyết lở | salju longsor | 999999 |
+| 10833 | tuyển chọn không điều kiện | tuyển chọn không điều kiện | pemilihan tanpa syarat | 999999 |
+| 10834 | tuyển cử | tuyển cử | pemilihan | 999999 |
+| 10835 | tuyển dụng | tuyển dụng | rekrut | 999999 |
+| 10836 | tuyển tập | tuyển tập | analekta | 999999 |
+| 10837 | tuyển đế hầu | tuyển đế hầu | pemilih | 999999 |
+| 10838 | tuyệt | tuyet | baik | 542 |
+| 10839 | tuyệt cú mèo | tuyệt cú mèo | keren | 999999 |
+| 10840 | tuyệt thực | tuyệt thực | puasa | 999999 |
+| 10841 | tuyệt trần | tuyệt trần | surgawi | 999999 |
+| 10842 | tuyệt vời | tuyệt vời | unggul | 999999 |
+| 10843 | tuân lời | tuân lời | patuh | 999999 |
+| 10844 | tuân theo | tuân theo | mendengarkan | 999999 |
+| 10845 | tuôn | tuon | jalur | 5826 |
+| 10846 | tuần | tuan | minggu | 572 |
+| 10847 | tuần báo | tuần báo | mingguan | 999999 |
+| 10848 | tuần lễ | tuần lễ | minggu | 999999 |
+| 10849 | tuần san | tuần san | mingguan | 999999 |
+| 10850 | tuần thánh | tuần thánh | pekan suci | 999999 |
+| 10851 | tuần trăng mật | tuần trăng mật | bulan madu | 999999 |
+| 10852 | tuốc bin nước | tuốc bin nước | turbin air | 999999 |
+| 10853 | tuốc-mê-ni-xtan | tuốc-mê-ni-xtan | turkmenistan | 999999 |
+| 10854 | tuốc-nơ-vít | tuốc-nơ-vít | obeng | 999999 |
+| 10855 | tuốt | tuốt | hunus | 5151 |
+| 10856 | tuồng | tuong | drama | 4400 |
+| 10857 | tuổi | tuổi | usia | 398 |
+| 10858 | tuổi già | tuổi già | masa tua | 999999 |
+| 10859 | tuổi nghỉ hưu | tuổi nghỉ hưu | pensiun | 999999 |
+| 10860 | tuổi teen | tuổi teen | adolesens | 999999 |
+| 10861 | tuổi thần tiên | tuổi thần tiên | adolesens | 999999 |
+| 10862 | tuổi thọ | tuổi thọ | angka harapan hidup | 999999 |
+| 10863 | tuổi thọ cao | tuổi thọ cao | panjang umur | 999999 |
+| 10864 | tuổi trẻ | tuổi trẻ | pemuda | 999999 |
+| 10865 | tuổi ô mai | tuổi ô mai | adolesens | 999999 |
+| 10866 | tuộc vít | tuộc vít | obeng | 999999 |
+| 10867 | tuỳ tiện | tuỳ tiện | sembarang | 999999 |
+| 10868 | tuỳ viên | tuỳ viên | atase | 999999 |
+| 10869 | tuỷ sống | tuỷ sống | sumsum tulang belakang | 999999 |
+| 10870 | tv | tv | televisi | 999999 |
+| 10871 | tà giáo | tà giáo | bidat | 999999 |
+| 10872 | tà thuật | tà thuật | ilmu hitam | 999999 |
+| 10873 | tài chính | tài chính | keuangan | 999999 |
+| 10874 | tài khoản | tài khoản | rekening | 999999 |
+| 10875 | tài khoản hiện hành | tài khoản hiện hành | akun berjalan | 999999 |
+| 10876 | tài khoản ngân hàng | tài khoản ngân hàng | akun bank | 999999 |
+| 10877 | tài khoản vãng lai | tài khoản vãng lai | akun berjalan | 999999 |
+| 10878 | tài liệu | tài liệu | dokumen | 999999 |
+| 10879 | tài nguyên | tài nguyên | sumber daya | 999999 |
+| 10880 | tài nguyên thiên nhiên | tài nguyên thiên nhiên | sumber daya alam | 999999 |
+| 10881 | tài năng | tài năng | bakat | 999999 |
+| 10882 | tài năng chiến đấu | tài năng chiến đấu | seni bela diri | 999999 |
+| 10883 | tài sản | tài sản | harta | 999999 |
+| 10884 | tài sản lưu động | tài sản lưu động | aktiva lancar | 999999 |
+| 10885 | tài trợ | tài trợ | menunjang | 999999 |
+| 10886 | tài tình | tài tình | senang | 999999 |
+| 10887 | tài tử | tài tử | amatir | 999999 |
+| 10888 | tài xế | tài xế | supir | 999999 |
+| 10889 | tàm tạm | tàm tạm | biasa saja | 999999 |
+| 10890 | tàn nhang | tàn nhang | bintik | 999999 |
+| 10891 | tàn sát | tàn sát | membantai | 999999 |
+| 10892 | tàng thư | tàng thư | arsip | 999999 |
+| 10893 | tào phớ | tào phớ | kembang tahu | 999999 |
+| 10894 | tào phở | tào phở | kembang tahu | 999999 |
+| 10895 | tàu | tau | kapal | 491 |
+| 10896 | tàu bay | tàu bay | pesawat | 999999 |
+| 10897 | tàu chiến | tàu chiến | kapal perang | 999999 |
+| 10898 | tàu du lịch | tàu du lịch | kapal pesiar | 999999 |
+| 10899 | tàu hỏa | tàu hỏa | kereta api | 999999 |
+| 10900 | tàu hủ | tàu hủ | tahu | 999999 |
+| 10901 | tàu hủ nước đường | tàu hủ nước đường | kembang tahu | 999999 |
+| 10902 | tàu khu trục | tàu khu trục | perusak | 999999 |
+| 10903 | tàu lượn siêu tốc | tàu lượn siêu tốc | kereta luncur | 999999 |
+| 10904 | tàu lửa | tàu lửa | kereta api | 999999 |
+| 10905 | tàu ngầm | tàu ngầm | kapal selam | 999999 |
+| 10906 | tàu nô-ê | tàu nô-ê | bahtera nuh | 999999 |
+| 10907 | tàu sân bay | tàu sân bay | kapal induk | 999999 |
+| 10908 | tàu thuỷ | tàu thuỷ | kapal | 999999 |
+| 10909 | tàu vũ trụ | tàu vũ trụ | pesawat luar angkasa | 999999 |
+| 10910 | tàu vị yểu | tàu vị yểu | kecap | 999999 |
+| 10911 | tàu điện | tàu điện | trem | 999999 |
+| 10912 | tàu điện ngầm | tàu điện ngầm | kereta api bawah tanah | 999999 |
+| 10913 | tàu điện động lực phân tán | tàu điện động lực phân tán | kereta rel listrik | 999999 |
+| 10914 | tàu đệm từ | tàu đệm từ | kereta maglev | 999999 |
+| 10915 | tá | ta | lusin | 1050 |
+| 10916 | tá dược | tá dược | eksipien | 999999 |
+| 10917 | tá tràng | tá tràng | usus dua belas jari | 999999 |
+| 10918 | tác giả | tác giả | pengarang | 999999 |
+| 10919 | tác phẩm | tác phẩm | karya | 999999 |
+| 10920 | tách | tach | cangkir | 1358 |
+| 10921 | tái | tai | pucat | 861 |
+| 10922 | tái bản | tái bản | revisi | 999999 |
+| 10923 | tái chế | tái chế | daur ulang | 999999 |
+| 10924 | tám | tam | delapan | 1576 |
+| 10925 | tám mươi | tám mươi | delapan puluh | 999999 |
+| 10926 | tán gẫu | tán gẫu | mengobrol | 999999 |
+| 10927 | tán tỉnh ai | tán tỉnh ai | bercinta | 999999 |
+| 10928 | tán xạ | tán xạ | hamburan | 999999 |
+| 10929 | tán đèn | tán đèn | kap lampu | 999999 |
+| 10930 | táo | tao | apel | 1577 |
+| 10931 | táo bón | táo bón | sembelit | 999999 |
+| 10932 | táo tây | táo tây | apel | 999999 |
+| 10933 | tát | tat | menampar | 2241 |
+| 10934 | tát-gi-ki-xtan | tát-gi-ki-xtan | tajikistan | 999999 |
+| 10935 | tát-gích | tát-gích | bahasa tajik | 999999 |
+| 10936 | tâm | tâm | pusat | 252 |
+| 10937 | tâm chấn | tâm chấn | episenter | 999999 |
+| 10938 | tâm lý học | tâm lý học | psikologi | 999999 |
+| 10939 | tâm lý học lâm sàng | tâm lý học lâm sàng | psikologi klinis | 999999 |
+| 10940 | tâm niệm | tâm niệm | pola pikir | 999999 |
+| 10941 | tâm thất | tâm thất | bilik jantung | 999999 |
+| 10942 | tâm thần phân liệt | tâm thần phân liệt | skizofrenia | 999999 |
+| 10943 | tâm điểm | tâm điểm | pusat | 999999 |
+| 10944 | tân | tan | perawan | 609 |
+| 10945 | tân bắc | tân bắc | taipei baru | 999999 |
+| 10946 | tân ca-lê-đô-ni-a | tân ca-lê-đô-ni-a | kaledonia baru | 999999 |
+| 10947 | tân cử tổng thống | tân cử tổng thống | presiden terpilih | 999999 |
+| 10948 | tân gia ba | tân gia ba | singapura | 999999 |
+| 10949 | tân la mã | tân la mã | istambul | 999999 |
+| 10950 | tân ngữ | tân ngữ | objek | 999999 |
+| 10951 | tân niên | tân niên | tahun baru | 999999 |
+| 10952 | tân thế giới | tân thế giới | kaledonia baru | 999999 |
+| 10953 | tân tây lan | tân tây lan | selandia baru | 999999 |
+| 10954 | tân đê-li | tân đê-li | new delhi | 999999 |
+| 10955 | tân đảo | tân đảo | vanuatu | 999999 |
+| 10956 | tân đề-li | tân đề-li | new delhi | 999999 |
+| 10957 | tân đức lợi | tân đức lợi | new delhi | 999999 |
+| 10958 | tân ước | tân ước | perjanjian baru | 999999 |
+| 10959 | tân ước hi văn | tân ước hi văn | perjanjian baru | 999999 |
+| 10960 | tây | tay | barat | 475 |
+| 10961 | tây ban cầm | tây ban cầm | gitar | 999999 |
+| 10962 | tây ban cầm thủ | tây ban cầm thủ | gitaris | 999999 |
+| 10963 | tây ban nha | tây ban nha | spanyol | 999999 |
+| 10964 | tây bá linh | tây bá linh | berlin barat | 999999 |
+| 10965 | tây bá lợi á | tây bá lợi á | siberia | 999999 |
+| 10966 | tây béc-lin | tây béc-lin | berlin barat | 999999 |
+| 10967 | tây bắc | tây bắc | barat laut | 999999 |
+| 10968 | tây hồi | tây hồi | pakistan | 999999 |
+| 10969 | tây lịch | tây lịch | kalender gregorius | 999999 |
+| 10970 | tây nam | tây nam | barat daya | 999999 |
+| 10971 | tây ngạn | tây ngạn | tepi barat | 999999 |
+| 10972 | tây papua | tây papua | papua barat | 999999 |
+| 10973 | tây phi | tây phi | afrika barat | 999999 |
+| 10974 | tây phương | tây phương | barat | 999999 |
+| 10975 | tây xa-ha-ra | tây xa-ha-ra | sahara barat | 999999 |
+| 10976 | tây xa-moa | tây xa-moa | samoa barat | 999999 |
+| 10977 | tây á | tây á | asia barat | 999999 |
+| 10978 | tây âu | tây âu | eropa barat | 999999 |
+| 10979 | tây đức | tây đức | jerman barat | 999999 |
+| 10980 | tã | tã | popok | 3695 |
+| 10981 | tã dùng một lần | tã dùng một lần | popok sekali pakai | 999999 |
+| 10982 | tã lót | tã lót | popok | 999999 |
+| 10983 | tã lót dùng một lần | tã lót dùng một lần | popok sekali pakai | 999999 |
+| 10984 | té | té | jatuh | 3130 |
+| 10985 | tép | tép | siung | 5702 |
+| 10986 | tê | tê | mati rasa | 2041 |
+| 10987 | tê cóng | tê cóng | mati rasa | 999999 |
+| 10988 | tê giác | tê giác | badak | 999999 |
+| 10989 | tê giác đen | tê giác đen | badak hitam | 999999 |
+| 10990 | tê tê | tê tê | trenggiling | 999999 |
+| 10991 | tê-lê-tip | tê-lê-tip | teleprinter | 999999 |
+| 10992 | tê-ra | tê-ra | tera- | 999999 |
+| 10993 | têlêtip | têlêtip | teleprinter | 999999 |
+| 10994 | tên | ten | nama | 122 |
+| 10995 | tên anh là gì? | tên anh là gì? | siapa namamu? | 999999 |
+| 10996 | tên bà là gì? | tên bà là gì? | siapa namamu? | 999999 |
+| 10997 | tên bạn là gì? | tên bạn là gì? | siapa namamu? | 999999 |
+| 10998 | tên chính | tên chính | nama depan | 999999 |
+| 10999 | tên chị là gì? | tên chị là gì? | siapa namamu? | 999999 |
+| 11000 | tên chữ | tên chữ | pseudonim | 999999 |
+| 11001 | tên của con là gì? | tên của con là gì? | siapa namamu? | 999999 |
+| 11002 | tên em là gì? | tên em là gì? | siapa namamu? | 999999 |
+| 11003 | tên gọi | tên gọi | nama | 999999 |
+| 11004 | tên họ | tên họ | marga | 999999 |
+| 11005 | tên khủng bố | tên khủng bố | teroris | 999999 |
+| 11006 | tên lửa | tên lửa | roket | 999999 |
+| 11007 | tên lửa có cánh | tên lửa có cánh | peluru kendali jelajah | 999999 |
+| 11008 | tên lửa hành trình | tên lửa hành trình | peluru kendali jelajah | 999999 |
+| 11009 | tên lửa đạn đạo | tên lửa đạn đạo | rudal balistik | 999999 |
+| 11010 | tên miền | tên miền | ranah | 999999 |
+| 11011 | tên mày là gì? | tên mày là gì? | siapa namamu? | 999999 |
+| 11012 | tên riêng | tên riêng | nama depan | 999999 |
+| 11013 | tên thánh | tên thánh | nama depan | 999999 |
+| 11014 | tên tôi là ... (tôi varies according to audience) | tên tôi là ... (tôi varies according to audience) | nama saya | 999999 |
+| 11015 | tên tập tin | tên tập tin | nama berkas | 999999 |
+| 11016 | tên tệp | tên tệp | nama berkas | 999999 |
+| 11017 | tên tự | tên tự | pseudonim | 999999 |
+| 11018 | tên ông là gì? | tên ông là gì? | siapa namamu? | 999999 |
+| 11019 | tì linh | tì linh | kambing hutan | 999999 |
+| 11020 | tìm | tìm | menemukan | 186 |
+| 11021 | tìm kiếm | tìm kiếm | mencari | 999999 |
+| 11022 | tìm lại được | tìm lại được | sembuh | 999999 |
+| 11023 | tình bạn | tình bạn | persahabatan | 999999 |
+| 11024 | tình dục | tình dục | seksual | 999999 |
+| 11025 | tình dục đường miệng | tình dục đường miệng | seks oral | 999999 |
+| 11026 | tình hình | tình hình | situasi | 999999 |
+| 11027 | tình một đêm | tình một đêm | cinta satu malam | 999999 |
+| 11028 | tình nguyện | tình nguyện | sukarelawan | 999999 |
+| 11029 | tình nguyện viên | tình nguyện viên | sukarelawan | 999999 |
+| 11030 | tình tay ba | tình tay ba | cinta segitiga | 999999 |
+| 11031 | tình thế | tình thế | situasi | 999999 |
+| 11032 | tình trạng | tình trạng | keadaan | 999999 |
+| 11033 | tình trạng khẩn cấp | tình trạng khẩn cấp | keadaan darurat | 999999 |
+| 11034 | tình trạng sức khoẻ | tình trạng sức khoẻ | kondisi | 999999 |
+| 11035 | tình trạng ẩm ướt | tình trạng ẩm ướt | kelembapan | 999999 |
+| 11036 | tình yêu | tình yêu | cinta | 999999 |
+| 11037 | tình yêu là mù quáng | tình yêu là mù quáng | cinta itu buta | 999999 |
+| 11038 | tình yêu sét đánh | tình yêu sét đánh | cinta pada pandangan pertama | 999999 |
+| 11039 | tình yêu đơn phương | tình yêu đơn phương | cinta tak berbalas | 999999 |
+| 11040 | tình yêu đầu tiên | tình yêu đầu tiên | cinta pertama | 999999 |
+| 11041 | tình ái | tình ái | erotis | 999999 |
+| 11042 | tình đoàn kết | tình đoàn kết | kekompakan | 999999 |
+| 11043 | tình đơn phương | tình đơn phương | cinta tak berbalas | 999999 |
+| 11044 | tình đồng nghiệp | tình đồng nghiệp | kolegialitas | 999999 |
+| 11045 | tía | tía | ungu | 3434 |
+| 11046 | tích | tích | hasil kali | 226 |
+| 11047 | tích (gà) | tích (gà) | gelambir | 999999 |
+| 11048 | tích lan | tích lan | ceylon | 999999 |
+| 11049 | tích phân đường | tích phân đường | integral garis | 999999 |
+| 11050 | tín dụng | tín dụng | kredit | 999999 |
+| 11051 | tín hiệu | tín hiệu | anggai | 999999 |
+| 11052 | tín hiệu xua đuổi | tín hiệu xua đuổi | aposematisme | 999999 |
+| 11053 | tín ngưỡng | tín ngưỡng | keyakinan | 999999 |
+| 11054 | tín thác | tín thác | kepercayaan | 999999 |
+| 11055 | tín điều nicaea | tín điều nicaea | pengakuan iman nicea | 999999 |
+| 11056 | tính | tính | alam | 172 |
+| 11057 | tính chống chịu | tính chống chịu | resiliensi | 999999 |
+| 11058 | tính chủ quan | tính chủ quan | subjektivitas | 999999 |
+| 11059 | tính cách | tính cách | kepribadian | 999999 |
+| 11060 | tính dẻo thần kinh | tính dẻo thần kinh | neuroplastisitas | 999999 |
+| 11061 | tính giao | tính giao | penyatuan | 999999 |
+| 11062 | tính giản dị | tính giản dị | kesucian | 999999 |
+| 11063 | tính giờ | tính giờ | waktu | 999999 |
+| 11064 | tính hư ảo | tính hư ảo | angkuh | 999999 |
+| 11065 | tính nhút nhát | tính nhút nhát | kepengecutan | 999999 |
+| 11066 | tính nhẩm | tính nhẩm | aritmetika cepat | 999999 |
+| 11067 | tính rõ nét | tính rõ nét | titik api | 999999 |
+| 11068 | tính sáng tạo | tính sáng tạo | kreativitas | 999999 |
+| 11069 | tính thường xuyên | tính thường xuyên | frekuensi | 999999 |
+| 11070 | tính tiền | tính tiền | bayar keluar | 999999 |
+| 11071 | tính toán | tính toán | penghitungan | 999999 |
+| 11072 | tính trung thực | tính trung thực | kebenaran | 999999 |
+| 11073 | tính trạng điên | tính trạng điên | kesintingan | 999999 |
+| 11074 | tính tình dục đồng giới | tính tình dục đồng giới | homoseksualitas | 999999 |
+| 11075 | tính từ | tính từ | kata sifat | 999999 |
+| 11076 | tính độc | tính độc | toksisitas | 999999 |
+| 11077 | tính/sự ham biết | tính/sự ham biết | keingintahuan | 999999 |
+| 11078 | tính/sự tò mò | tính/sự tò mò | keingintahuan | 999999 |
+| 11079 | tít | tít | kelabang | 3918 |
+| 11080 | tò mò | tò mò | asyik tanya | 999999 |
+| 11081 | tòa bạch cung | tòa bạch cung | gedung putih | 999999 |
+| 11082 | tòa bạch ốc | tòa bạch ốc | gedung putih | 999999 |
+| 11083 | tòa lãnh sự | tòa lãnh sự | konsulat | 999999 |
+| 11084 | tòa thánh | tòa thánh | tahta suci | 999999 |
+| 11085 | tòa án | tòa án | pengadilan | 999999 |
+| 11086 | tòa án công lý quốc tế | tòa án công lý quốc tế | mahkamah internasional | 999999 |
+| 11087 | tòa án tối cao | tòa án tối cao | mahkamah agung | 999999 |
+| 11088 | tòa đại sứ | tòa đại sứ | kedutaan besar | 999999 |
+| 11089 | tòng phạm | tòng phạm | kaki tangan | 999999 |
+| 11090 | tóc | toc | rambut | 931 |
+| 11091 | tóc vàng hoe | tóc vàng hoe | pirang | 999999 |
+| 11092 | tóc xoắn | tóc xoắn | kotrek | 999999 |
+| 11093 | tóc đuôi sam | tóc đuôi sam | antre | 999999 |
+| 11094 | tóm lược | tóm lược | kompendium | 999999 |
+| 11095 | tóm lại | tóm lại | ringkasnya | 999999 |
+| 11096 | tóm tắt | tóm tắt | sinopsis | 999999 |
+| 11097 | tô | tô | mangkok | 1150 |
+| 11098 | tô cách lan | tô cách lan | skotlandia | 999999 |
+| 11099 | tô mộc | tô mộc | sepang | 999999 |
+| 11100 | tô pô học | tô pô học | topologi | 999999 |
+| 11101 | tô-ki-ô | tô-ki-ô | tokyo | 999999 |
+| 11102 | tôi | toi | saya | 38 |
+| 11103 | tôi ... tuổi | tôi ... tuổi | saya berumur ... tahun | 999999 |
+| 11104 | tôi bị bệnh | tôi bị bệnh | aku sakit | 999999 |
+| 11105 | tôi có một câu hỏi | tôi có một câu hỏi | saya punya pertanyaan | 999999 |
+| 11106 | tôi có thể giúp bạn? | tôi có thể giúp bạn? | boleh aku membantumu? | 999999 |
+| 11107 | tôi cũng thế | tôi cũng thế | aku juga | 999999 |
+| 11108 | tôi cũng vậy | tôi cũng vậy | aku juga | 999999 |
+| 11109 | tôi cần ... | tôi cần ... | saya perlu ... | 999999 |
+| 11110 | tôi cần thông dịch viên | tôi cần thông dịch viên | saya membutuhkan penerjemah | 999999 |
+| 11111 | tôi ghét bạn | tôi ghét bạn | aku membencimu | 999999 |
+| 11112 | tôi hai mươi tuổi | tôi hai mươi tuổi | saya berumur dua puluh tahun | 999999 |
+| 11113 | tôi không biết | tôi không biết | saya tidak tahu | 999999 |
+| 11114 | tôi không biết bơi | tôi không biết bơi | saya tidak bisa berenang | 999999 |
+| 11115 | tôi không có tiền | tôi không có tiền | saya tidak punya uang | 999999 |
+| 11116 | tôi không hiểu | tôi không hiểu | saya tidak mengerti | 999999 |
+| 11117 | tôi không nghĩ vậy | tôi không nghĩ vậy | saya rasa tidak | 999999 |
+| 11118 | tôi không nói được tiếng anh | tôi không nói được tiếng anh | saya tidak bisa bicara bahasa inggris | 999999 |
+| 11119 | tôi không nói được tiếng việt | tôi không nói được tiếng việt | saya tidak bisa bicara bahasa indonesia | 999999 |
+| 11120 | tôi không quan tâm. | tôi không quan tâm. | saya tidak peduli | 999999 |
+| 11121 | tôi là người anh | tôi là người anh | saya orang inggris | 999999 |
+| 11122 | tôi là người hồi | tôi là người hồi | saya seorang muslim | 999999 |
+| 11123 | tôi là người hồi giáo | tôi là người hồi giáo | saya seorang muslim | 999999 |
+| 11124 | tôi là người muslim | tôi là người muslim | saya seorang muslim | 999999 |
+| 11125 | tôi là người theo đạo cơ đốc | tôi là người theo đạo cơ đốc | saya seorang kristen | 999999 |
+| 11126 | tôi lưỡng tính | tôi lưỡng tính | aku biseksuil | 999999 |
+| 11127 | tôi lưỡng tính ái tình | tôi lưỡng tính ái tình | aku biseksuil | 999999 |
+| 11128 | tôi nhớ bạn | tôi nhớ bạn | saya merindukan anda | 999999 |
+| 11129 | tôi thích đọc sách | tôi thích đọc sách | saya suka membaca | 999999 |
+| 11130 | tôi tên là ... | tôi tên là ... | nama saya | 999999 |
+| 11131 | tôi tư duy, nên tôi tồn tại | tôi tư duy, nên tôi tồn tại | saya berpikir, maka saya ada | 999999 |
+| 11132 | tôi đang tìm một công việc | tôi đang tìm một công việc | aku cari kerja | 999999 |
+| 11133 | tôi điếc | tôi điếc | saya tuna rungu | 999999 |
+| 11134 | tôi đã lập gia đình | tôi đã lập gia đình | saya sudah menikah | 999999 |
+| 11135 | tôi đã nói như thế rồi mà | tôi đã nói như thế rồi mà | apa kataku | 999999 |
+| 11136 | tôi đói | tôi đói | saya lapar | 999999 |
+| 11137 | tôi độc thân | tôi độc thân | saya belum menikah | 999999 |
+| 11138 | tôm | tom | udang | 2173 |
+| 11139 | tôm hùm | tôm hùm | udang laut | 999999 |
+| 11140 | tôm hùm mũ ni | tôm hùm mũ ni | udang kipas | 999999 |
+| 11141 | tôm mũ ni | tôm mũ ni | udang kipas | 999999 |
+| 11142 | tôm rồng | tôm rồng | udang laut | 999999 |
+| 11143 | tôm tít | tôm tít | udang sentadu | 999999 |
+| 11144 | tôm vỗ dẹp trắng | tôm vỗ dẹp trắng | udang kipas | 999999 |
+| 11145 | tôma | toma | tomas | 8820 |
+| 11146 | tôn giáo | tôn giáo | agama | 999999 |
+| 11147 | tôn làm thần | tôn làm thần | mendewakan | 999999 |
+| 11148 | tôn thất | tôn thất | keluarga kerajaan | 999999 |
+| 11149 | tôn ti | tôn ti | hierarki | 999999 |
+| 11150 | tôn ti trật tự | tôn ti trật tự | hierarki | 999999 |
+| 11151 | tôn trọng | tôn trọng | hormat | 999999 |
+| 11152 | tông đồ | tông đồ | rasul | 999999 |
+| 11153 | tù | tù | penjara | 1097 |
+| 11154 | tù binh | tù binh | tahanan perang | 999999 |
+| 11155 | tù nhân | tù nhân | tahanan | 999999 |
+| 11156 | tù nhân chính trị | tù nhân chính trị | tahanan politik | 999999 |
+| 11157 | tù và | tù và | tanduk | 999999 |
+| 11158 | tùng | tùng | tusam | 1408 |
+| 11159 | tùy | tuy | mengikuti | 1139 |
+| 11160 | tùy theo | tùy theo | mengikuti | 999999 |
+| 11161 | tú cầu | tú cầu | kembang bokor | 999999 |
+| 11162 | túc cầu | túc cầu | sepakbola | 999999 |
+| 11163 | túc mệnh | túc mệnh | nasib | 999999 |
+| 11164 | túc túc | túc túc | bajaj | 999999 |
+| 11165 | túi | tui | tas | 958 |
+| 11166 | túi bao | túi bao | kista | 999999 |
+| 11167 | túi bóng | túi bóng | kantong plastik | 999999 |
+| 11168 | túi cao su | túi cao su | kondom | 999999 |
+| 11169 | túi chườm nóng lạnh | túi chườm nóng lạnh | botol air panas | 999999 |
+| 11170 | túi giấy | túi giấy | kantong kertas | 999999 |
+| 11171 | túi mật | túi mật | kantong empedu | 999999 |
+| 11172 | túi nhựa | túi nhựa | kantong plastik | 999999 |
+| 11173 | túi ni-lông | túi ni-lông | kantong plastik | 999999 |
+| 11174 | túi quần | túi quần | saku | 999999 |
+| 11175 | túi xách | túi xách | tas tangan | 999999 |
+| 11176 | túi xách tay | túi xách tay | tas tangan | 999999 |
+| 11177 | túi áo | túi áo | saku | 999999 |
+| 11178 | tăm | tăm | tusuk gigi | 2359 |
+| 11179 | tăm bông | tăm bông | kapas pentol | 999999 |
+| 11180 | tăm xỉa răng | tăm xỉa răng | tusuk gigi | 999999 |
+| 11181 | tăm-bông | tăm-bông | tampon | 999999 |
+| 11182 | tăng ca | tăng ca | uang lembur | 999999 |
+| 11183 | tăng co2 máu | tăng co2 máu | hiperkapnia | 999999 |
+| 11184 | tăng trưởng theo cấp số nhân | tăng trưởng theo cấp số nhân | pertumbuhan eksponensial | 999999 |
+| 11185 | tăng tốc | tăng tốc | mempercepat | 999999 |
+| 11186 | tĩnh học | tĩnh học | statika | 999999 |
+| 11187 | tĩnh lự | tĩnh lự | meditasi | 999999 |
+| 11188 | tĩnh mạch | tĩnh mạch | pembuluh darah | 999999 |
+| 11189 | tĩnh điện | tĩnh điện | listrik statis | 999999 |
+| 11190 | tơ | to | sutra | 2125 |
+| 11191 | tơ lụa | tơ lụa | sutra | 999999 |
+| 11192 | tơ-gu-xi-ga-pa | tơ-gu-xi-ga-pa | tegucigalpa | 999999 |
+| 11193 | tơ-ri-pô-li | tơ-ri-pô-li | tripoli | 999999 |
+| 11194 | tơ-rớt | tơ-rớt | trust | 999999 |
+| 11195 | tư | tư | empat | 240 |
+| 11196 | tư bản | tư bản | modal | 999999 |
+| 11197 | tư duy | tư duy | pikir | 999999 |
+| 11198 | tư duy phản biện | tư duy phản biện | berpikir kritis | 999999 |
+| 11199 | tư duy tu | tư duy tu | meditasi | 999999 |
+| 11200 | tư lệnh | tư lệnh | panglima | 999999 |
+| 11201 | tư pháp | tư pháp | yudisial | 999999 |
+| 11202 | tư tưởng | tư tưởng | ide | 999999 |
+| 11203 | tư tưởng đoạn diệt | tư tưởng đoạn diệt | nihilisme | 999999 |
+| 11204 | tươi | tuoi | segar | 1673 |
+| 11205 | tương | tuong | saus | 372 |
+| 11206 | tương cà | tương cà | saus tomat | 999999 |
+| 11207 | tương lai | tương lai | masa depan | 999999 |
+| 11208 | tương tác hấp dẫn | tương tác hấp dẫn | gravitasi | 999999 |
+| 11209 | tương tự | tương tự | analog | 999999 |
+| 11210 | tương đối ngắn | tương đối ngắn | mempersingkat | 999999 |
+| 11211 | tưới | tuoi | siram | 3037 |
+| 11212 | tướng | tuong | jenderal | 634 |
+| 11213 | tướng quân | tướng quân | jenderal | 999999 |
+| 11214 | tường | tường | tembok | 959 |
+| 11215 | tường lửa | tường lửa | tembok api | 999999 |
+| 11216 | tường thuật | tường thuật | naratif | 999999 |
+| 11217 | tưởng | tuong | sosok | 416 |
+| 11218 | tưởng nhớ | tưởng nhớ | memperingati | 999999 |
+| 11219 | tưởng tượng | tưởng tượng | bayangkan | 999999 |
+| 11220 | tượng | tượng | gajah | 476 |
+| 11221 | tượng nữ thần tự do | tượng nữ thần tự do | patung liberty | 999999 |
+| 11222 | tượng thanh | tượng thanh | onomatopoeia | 999999 |
+| 11223 | tượng đài | tượng đài | tugu | 999999 |
+| 11224 | tạ | ta | pikul | 1688 |
+| 11225 | tại | tại | di dalam | 27 |
+| 11226 | tại sao | tại sao | mengapa | 999999 |
+| 11227 | tại vì | tại vì | karena | 999999 |
+| 11228 | tại đây | tại đây | sini | 999999 |
+| 11229 | tạm biệt | tạm biệt | selamat tinggal | 999999 |
+| 11230 | tạo | tao | menciptakan | 203 |
+| 11231 | tạo hoá | tạo hoá | kreator | 999999 |
+| 11232 | tạo hóa | tạo hóa | alam | 999999 |
+| 11233 | tạo khoảng cách xã hội | tạo khoảng cách xã hội | pembatasan sosial | 999999 |
+| 11234 | tạo nên | tạo nên | menciptakan | 999999 |
+| 11235 | tạo thành | tạo thành | formulir | 999999 |
+| 11236 | tạo vật | tạo vật | makhluk | 999999 |
+| 11237 | tạo vật chủ | tạo vật chủ | kreator | 999999 |
+| 11238 | tạp chí | tạp chí | majalah | 999999 |
+| 11239 | tạp chí ngôn luận | tạp chí ngôn luận | organ | 999999 |
+| 11240 | tạp chủng | tạp chủng | hibrida | 999999 |
+| 11241 | tạp dề | tạp dề | celemek | 999999 |
+| 11242 | tạp hoá | tạp hoá | toko kelontong | 999999 |
+| 11243 | tải | tai | mengunduh | 897 |
+| 11244 | tải bội | tải bội | beban lebih | 999999 |
+| 11245 | tải lên | tải lên | unggah | 999999 |
+| 11246 | tải về | tải về | mengunduh | 999999 |
+| 11247 | tải xuống | tải xuống | mengunduh | 999999 |
+| 11248 | tảo biển | tảo biển | rumput laut | 999999 |
+| 11249 | tấc anh | tấc anh | inci | 999999 |
+| 11250 | tấm gương | tấm gương | teladan | 999999 |
+| 11251 | tấm hình | tấm hình | gambar | 999999 |
+| 11252 | tấm năng lượng mặt trời | tấm năng lượng mặt trời | panel surya | 999999 |
+| 11253 | tấm quang năng | tấm quang năng | panel surya | 999999 |
+| 11254 | tấn | tan | ton | 598 |
+| 11255 | tấn công và chạy | tấn công và chạy | tabrak lari | 999999 |
+| 11256 | tất | tất | kaus kaki | 277 |
+| 11257 | tất cả | tất cả | semua | 999999 |
+| 11258 | tất nhiên | tất nhiên | tentu | 999999 |
+| 11259 | tầm nhìn | tầm nhìn | nampak | 999999 |
+| 11260 | tần số | tần số | frekuensi | 999999 |
+| 11261 | tầng | tầng | tingkat | 889 |
+| 11262 | tầng chứa nước | tầng chứa nước | akuifer | 999999 |
+| 11263 | tầng hai | tầng hai | lantai dua | 999999 |
+| 11264 | tầng hâm | tầng hâm | penjara bawah tanah | 999999 |
+| 11265 | tầng hầm | tầng hầm | bawah tanah | 999999 |
+| 11266 | tầng lớp | tầng lớp | kelas | 999999 |
+| 11267 | tầng một | tầng một | lantai dua | 999999 |
+| 11268 | tầng ngoài | tầng ngoài | eksosfer | 999999 |
+| 11269 | tầng ngậm nước | tầng ngậm nước | akuifer | 999999 |
+| 11270 | tầng nhiệt | tầng nhiệt | termosfer | 999999 |
+| 11271 | tầng đối lưu | tầng đối lưu | troposfer | 999999 |
+| 11272 | tẩm | tẩm | mausoleum | 3131 |
+| 11273 | tẩm quất | tẩm quất | pijat | 999999 |
+| 11274 | tẩu | tẩu | cangklong | 3297 |
+| 11275 | tẩy chay | tẩy chay | memboikot | 999999 |
+| 11276 | tẩy chì | tẩy chì | penghapus | 999999 |
+| 11277 | tẩy não | tẩy não | cuci otak | 999999 |
+| 11278 | tẩy sạch | tẩy sạch | kosong | 999999 |
+| 11279 | tẩy trống | tẩy trống | kosong | 999999 |
+| 11280 | tận dụng | tận dụng | memanfaatkan | 999999 |
+| 11281 | tận thế | tận thế | akhir zaman | 999999 |
+| 11282 | tập | tập | belajar | 179 |
+| 11283 | tập bản đồ | tập bản đồ | atlas | 999999 |
+| 11284 | tập hợp | tập hợp | merakit | 999999 |
+| 11285 | tập kích | tập kích | sumbang saran | 999999 |
+| 11286 | tập mẫu cây | tập mẫu cây | herbarium | 999999 |
+| 11287 | tập quán | tập quán | adat | 999999 |
+| 11288 | tập sưu tầm | tập sưu tầm | koleksi | 999999 |
+| 11289 | tập thể dục | tập thể dục | olahraga | 999999 |
+| 11290 | tập thể hình | tập thể hình | binaraga | 999999 |
+| 11291 | tập tin | tập tin | berkas | 999999 |
+| 11292 | tập trung | tập trung | titik api | 999999 |
+| 11293 | tập tạ | tập tạ | binaraga | 999999 |
+| 11294 | tập xác định | tập xác định | ranah | 999999 |
+| 11295 | tập yếu | tập yếu | kompendium | 999999 |
+| 11296 | tập đoàn | tập đoàn | koloni | 999999 |
+| 11297 | tập) | tập) | latihan | 999999 |
+| 11298 | tật | tat | cacat | 1842 |
+| 11299 | tắc | tắc | kimkit | 1105 |
+| 11300 | tắc kè | tắc kè | tokek | 999999 |
+| 11301 | tắc kè bông | tắc kè bông | bunglon | 999999 |
+| 11302 | tắc kè hoa | tắc kè hoa | bunglon | 999999 |
+| 11303 | tắc xi | tắc xi | taksi | 999999 |
+| 11304 | tắc đường | tắc đường | kemacetan | 999999 |
+| 11305 | tắm | tam | mandi | 1076 |
+| 11306 | tắm gội | tắm gội | mandi | 999999 |
+| 11307 | tắm hoa sen | tắm hoa sen | mandi | 999999 |
+| 11308 | tắm máu | tắm máu | pembantaian | 999999 |
+| 11309 | tắm rửa | tắm rửa | mandi | 999999 |
+| 11310 | tắt nguồn | tắt nguồn | mematikan | 999999 |
+| 11311 | tằm | tằm | ulat sutra | 4041 |
+| 11312 | tằng hắng | tằng hắng | mendeham | 999999 |
+| 11313 | tặng | tặng | hadiah | 1123 |
+| 11314 | tặng cách | tặng cách | datif | 999999 |
+| 11315 | tặng thưởng | tặng thưởng | imbalan | 999999 |
+| 11316 | tẽn | tẽn | tiup | 999999 |
+| 11317 | tẽn tò | tẽn tò | tiup | 999999 |
+| 11318 | tế bào | tế bào | sel | 999999 |
+| 11319 | tế bào gốc | tế bào gốc | sel induk | 999999 |
+| 11320 | tế bào học | tế bào học | sitologi | 999999 |
+| 11321 | tế bào quang điện | tế bào quang điện | fotosel | 999999 |
+| 11322 | tế bào thần kinh | tế bào thần kinh | neuron | 999999 |
+| 11323 | tếch | tếch | jati | 999999 |
+| 11324 | tết | tết | sincia | 2086 |
+| 11325 | tết ba tư | tết ba tư | norouz | 999999 |
+| 11326 | tết dương lịch | tết dương lịch | hari tahun baru | 999999 |
+| 11327 | tết nguyên tiêu | tết nguyên tiêu | festival lampion | 999999 |
+| 11328 | tết nguyên đán | tết nguyên đán | sincia | 999999 |
+| 11329 | tết ta | tết ta | sincia | 999999 |
+| 11330 | tết âm lịch | tết âm lịch | sincia | 999999 |
+| 11331 | tết đoan ngọ | tết đoan ngọ | pecun | 999999 |
+| 11332 | tể tướng | tể tướng | kanselir | 999999 |
+| 11333 | tệ | tệ | buruk | 1197 |
+| 11334 | tệp | tệp | berkas | 2985 |
+| 11335 | tệp tin | tệp tin | berkas | 999999 |
+| 11336 | tỉ | ti | miliar | 1223 |
+| 11337 | tỉ lệ | tỉ lệ | rasio | 999999 |
+| 11338 | tỉ lệ nghịch | tỉ lệ nghịch | berbanding terbalik | 999999 |
+| 11339 | tỉ lệ thuận | tỉ lệ thuận | berbanding lurus | 999999 |
+| 11340 | tỉ mỉ | tỉ mỉ | teliti | 999999 |
+| 11341 | tỉ phú | tỉ phú | milyader | 999999 |
+| 11342 | tỉ phú nghìn tỉ | tỉ phú nghìn tỉ | trilyuner | 999999 |
+| 11343 | tỉ-khâu | tỉ-khâu | biksu | 999999 |
+| 11344 | tỉ-khưu | tỉ-khưu | biksu | 999999 |
+| 11345 | tỉnh | tỉnh | kotamadya | 236 |
+| 11346 | tỉnh bang | tỉnh bang | propinsi | 999999 |
+| 11347 | tị nạn | tị nạn | pengungsi | 999999 |
+| 11348 | tịch thu | tịch thu | menyita | 999999 |
+| 11349 | tịch thâu | tịch thâu | menyita | 999999 |
+| 11350 | tịnh | tinh | gajah | 2153 |
+| 11351 | tọa thiền | tọa thiền | zazen | 999999 |
+| 11352 | tỏ ra | tỏ ra | tunjuk | 999999 |
+| 11353 | tỏ tình với ai | tỏ tình với ai | bercinta | 999999 |
+| 11354 | tỏi | tỏi | bawang putih | 3624 |
+| 11355 | tỏi tây | tỏi tây | prei | 999999 |
+| 11356 | tốc hàm | tốc hàm | stockholm | 999999 |
+| 11357 | tốc độ | tốc độ | kelajuan | 999999 |
+| 11358 | tốc độ tối đa | tốc độ tối đa | batas kecepatan | 999999 |
+| 11359 | tối | toi | malam | 399 |
+| 11360 | tối hậu thư | tối hậu thư | ultimatum | 999999 |
+| 11361 | tối nay | tối nay | nanti malam | 999999 |
+| 11362 | tối nghĩa | tối nghĩa | rancu | 999999 |
+| 11363 | tối qua | tối qua | kemarin malam | 999999 |
+| 11364 | tối thiểu | tối thiểu | minimal | 999999 |
+| 11365 | tối tăm | tối tăm | kelam | 999999 |
+| 11366 | tối đa | tối đa | maksimum | 999999 |
+| 11367 | tốn | tốn | luka bakar | 1578 |
+| 11368 | tống | tống | lagu | 1359 |
+| 11369 | tống tiền | tống tiền | pemerasan | 999999 |
+| 11370 | tốt | tot | baik | 123 |
+| 11371 | tốt bụng | tốt bụng | baik | 999999 |
+| 11372 | tốt hơn | tốt hơn | lebih baik | 999999 |
+| 11373 | tốt nhất | tốt nhất | satu-satunya | 999999 |
+| 11374 | tốt đẹp | tốt đẹp | memuaskan | 999999 |
+| 11375 | tồn tại | tồn tại | eksistensi | 999999 |
+| 11376 | tổ | to | sarang | 232 |
+| 11377 | tổ chức | tổ chức | pengaturan | 999999 |
+| 11378 | tổ chức bất vụ lợi | tổ chức bất vụ lợi | nirlaba | 999999 |
+| 11379 | tổ chức hiệp ước bắc đại tây dương | tổ chức hiệp ước bắc đại tây dương | pakta pertahanan atlantik utara | 999999 |
+| 11380 | tổ chức phi lợi nhuận | tổ chức phi lợi nhuận | nirlaba | 999999 |
+| 11381 | tổ chức thương mại thế giới | tổ chức thương mại thế giới | organisasi perdagangan dunia | 999999 |
+| 11382 | tổ chức tội phạm | tổ chức tội phạm | kejahatan terorganisasi | 999999 |
+| 11383 | tổ chức y tế thế giới | tổ chức y tế thế giới | organisasi kesehatan dunia | 999999 |
+| 11384 | tổ quốc | tổ quốc | tanah air | 999999 |
+| 11385 | tổ tiên | tổ tiên | leluhur | 999999 |
+| 11386 | tổ đội | tổ đội | pihak | 999999 |
+| 11387 | tổng | tổng | jumlah | 247 |
+| 11388 | tổng bí thư | tổng bí thư | sekretaris umum | 999999 |
+| 11389 | tổng cộng | tổng cộng | jumlah | 999999 |
+| 11390 | tổng giám mục | tổng giám mục | uskup agung | 999999 |
+| 11391 | tổng giáo phận | tổng giáo phận | keuskupan agung | 999999 |
+| 11392 | tổng hành dinh | tổng hành dinh | markas besar | 999999 |
+| 11393 | tổng hợp | tổng hợp | sintesis | 999999 |
+| 11394 | tổng quan tài liệu nghiên cứu | tổng quan tài liệu nghiên cứu | tinjauan pustaka | 999999 |
+| 11395 | tổng sản phẩm nội địa | tổng sản phẩm nội địa | produk domestik bruto | 999999 |
+| 11396 | tổng sản phẩm quốc nội | tổng sản phẩm quốc nội | produk domestik bruto | 999999 |
+| 11397 | tổng thư kí | tổng thư kí | sekretaris jenderal | 999999 |
+| 11398 | tổng thống | tổng thống | presiden | 999999 |
+| 11399 | tổng thống tân cử | tổng thống tân cử | presiden terpilih | 999999 |
+| 11400 | tổng trưởng | tổng trưởng | menteri | 999999 |
+| 11401 | tổng tuyển cử | tổng tuyển cử | pemilihan umum | 999999 |
+| 11402 | tổng tư lệnh | tổng tư lệnh | panglima tertinggi | 999999 |
+| 11403 | tội | tội | dosa | 750 |
+| 11404 | tội lỗi | tội lỗi | dosa | 999999 |
+| 11405 | tội nghiệp | tội nghiệp | malang | 999999 |
+| 11406 | tội phạm | tội phạm | kriminal | 999999 |
+| 11407 | tội phạm chiến tranh | tội phạm chiến tranh | penjahat perang | 999999 |
+| 11408 | tội phạm học | tội phạm học | kriminologi | 999999 |
+| 11409 | tội trọng | tội trọng | dosa berat | 999999 |
+| 11410 | tội ác | tội ác | kejahatan | 999999 |
+| 11411 | tội ác chiến tranh | tội ác chiến tranh | kejahatan perang | 999999 |
+| 11412 | tội ác chống lại loài người | tội ác chống lại loài người | kejahatan kemanusiaan | 999999 |
+| 11413 | tột đỉnh | tột đỉnh | zenit | 999999 |
+| 11414 | tớ | tớ | saya | 1751 |
+| 11415 | tới | tới | jatuh | 127 |
+| 11416 | tờ | to | te | 1124 |
+| 11417 | tờ báo | tờ báo | koran | 999999 |
+| 11418 | tờ đô | tờ đô | satu | 999999 |
+| 11419 | tờ-rớt | tờ-rớt | trust | 999999 |
+| 11420 | tởm | tom | menjijikkan | 4894 |
+| 11421 | tụ điện | tụ điện | kapasitor | 999999 |
+| 11422 | tục lệ | tục lệ | konvensional | 999999 |
+| 11423 | tục ngữ | tục ngữ | peribahasa | 999999 |
+| 11424 | tục tĩu | tục tĩu | kotor | 999999 |
+| 11425 | tụy | tuy | pankreas | 3477 |
+| 11426 | tủ | tủ | lemari | 1623 |
+| 11427 | tủ búp phê | tủ búp phê | lemari | 999999 |
+| 11428 | tủ chè | tủ chè | lemari | 999999 |
+| 11429 | tủ lạnh | tủ lạnh | kulkas | 999999 |
+| 11430 | tủ quần áo | tủ quần áo | lemari pakaian | 999999 |
+| 11431 | tủ sách | tủ sách | rak buku | 999999 |
+| 11432 | tủ áo | tủ áo | lemari pakaian | 999999 |
+| 11433 | tủ đựng chén | tủ đựng chén | lemari | 999999 |
+| 11434 | tủy xương | tủy xương | sumsum tulang | 999999 |
+| 11435 | tứ diện | tứ diện | tetrahedron | 999999 |
+| 11436 | tứ kị sĩ khải huyền | tứ kị sĩ khải huyền | empat penunggang kuda akhir zaman | 999999 |
+| 11437 | tứ xuyên | tứ xuyên | sichuan | 999999 |
+| 11438 | tức | tuc | marah | 688 |
+| 11439 | tức thì | tức thì | seketika | 999999 |
+| 11440 | tức thời | tức thời | waktu nyata | 999999 |
+| 11441 | tức điên | tức điên | naik darah | 999999 |
+| 11442 | từ | tu | kata | 23 |
+| 11443 | từ bi | từ bi | belas kasih | 999999 |
+| 11444 | từ bỏ | từ bỏ | mengabaikan | 999999 |
+| 11445 | từ bỏ hi vọng | từ bỏ hi vọng | menyerah | 999999 |
+| 11446 | từ chối | từ chối | menolak | 999999 |
+| 11447 | từ chức | từ chức | pengunduran diri | 999999 |
+| 11448 | từ cùng gốc | từ cùng gốc | kognat | 999999 |
+| 11449 | từ cảm thán | từ cảm thán | interjeksi | 999999 |
+| 11450 | từ cổ | từ cổ | arkaisme | 999999 |
+| 11451 | từ du nhập | từ du nhập | kata serapan | 999999 |
+| 11452 | từ ghép | từ ghép | kata majemuk | 999999 |
+| 11453 | từ giờ trở đi | từ giờ trở đi | untuk kedepannya | 999999 |
+| 11454 | từ hạ vị | từ hạ vị | hiponim | 999999 |
+| 11455 | từ khi | từ khi | sejak | 999999 |
+| 11456 | từ kết hợp | từ kết hợp | lakuran | 999999 |
+| 11457 | từ liên hệ | từ liên hệ | kopula | 999999 |
+| 11458 | từ loại | từ loại | kelas kata | 999999 |
+| 11459 | từ mượn | từ mượn | kata serapan | 999999 |
+| 11460 | từ ngoại lai | từ ngoại lai | kata serapan | 999999 |
+| 11461 | từ nguyên | từ nguyên | etimologi | 999999 |
+| 11462 | từ nguyên dân gian | từ nguyên dân gian | etimologi rakyat | 999999 |
+| 11463 | từ nguyên học | từ nguyên học | etimologi | 999999 |
+| 11464 | từ ngữ | từ ngữ | ungkapan | 999999 |
+| 11465 | từ ngữ địa phương | từ ngữ địa phương | regionalisme | 999999 |
+| 11466 | từ phân | từ phân | meronimi | 999999 |
+| 11467 | từ sông ra biển | từ sông ra biển | dari sungai ke laut | 999999 |
+| 11468 | từ sông tới biển | từ sông tới biển | dari sungai ke laut | 999999 |
+| 11469 | từ sông đến biển | từ sông đến biển | dari sungai ke laut | 999999 |
+| 11470 | từ thiện | từ thiện | amal | 999999 |
+| 11471 | từ thượng vị | từ thượng vị | hipernim | 999999 |
+| 11472 | từ trái nghĩa | từ trái nghĩa | lawan kata | 999999 |
+| 11473 | từ trường | từ trường | medan magnet | 999999 |
+| 11474 | từ trần | từ trần | mati | 999999 |
+| 11475 | từ tính | từ tính | magnetik | 999999 |
+| 11476 | từ tượng thanh | từ tượng thanh | onomatopoeia | 999999 |
+| 11477 | từ vay mượn | từ vay mượn | kata serapan | 999999 |
+| 11478 | từ vong | từ vong | mati | 999999 |
+| 11479 | từ vựng | từ vựng | kosakata | 999999 |
+| 11480 | từ điển | từ điển | kamus | 999999 |
+| 11481 | từ điển đàm thoại | từ điển đàm thoại | buku percakapan | 999999 |
+| 11482 | từ đồng nghĩa | từ đồng nghĩa | sinonim | 999999 |
+| 11483 | từ đồng âm | từ đồng âm | homofon | 999999 |
+| 11484 | từng | tung | setiap | 306 |
+| 11485 | từng gọi là | từng gọi là | dahulunya dikenal sebagai | 999999 |
+| 11486 | tử | tử | pembilang | 259 |
+| 11487 | tử cung | tử cung | rahim | 999999 |
+| 11488 | tử hình | tử hình | hukuman mati | 999999 |
+| 11489 | tử ngữ | tử ngữ | bahasa mati | 999999 |
+| 11490 | tử số | tử số | pembilang | 999999 |
+| 11491 | tử thi | tử thi | mayat | 999999 |
+| 11492 | tử thần | tử thần | malaikat maut | 999999 |
+| 11493 | tử thức | tử thức | pembilang | 999999 |
+| 11494 | tử vi | tử vi | horoskop | 999999 |
+| 11495 | tử vong | tử vong | kematian | 999999 |
+| 11496 | tửu | tửu | alkohol | 4586 |
+| 11497 | tửu quán | tửu quán | pub | 999999 |
+| 11498 | tự | tu | diri | 133 |
+| 11499 | tự do | tự do | bebas | 999999 |
+| 11500 | tự do hoá | tự do hoá | liberalisasi | 999999 |
+| 11501 | tự do ngôn luận | tự do ngôn luận | kebebasan berekspresi | 999999 |
+| 11502 | tự do phóng nhiệm | tự do phóng nhiệm | laissez faire | 999999 |
+| 11503 | tự hào | tự hào | bangga | 999999 |
+| 11504 | tự kỉ | tự kỉ | autisme | 999999 |
+| 11505 | tự lập | tự lập | berdikari | 999999 |
+| 11506 | tự nhiên | tự nhiên | alam | 999999 |
+| 11507 | tự phục vụ | tự phục vụ | swalayan | 999999 |
+| 11508 | tự sát | tự sát | bunuh diri | 999999 |
+| 11509 | tự sướng | tự sướng | merancap | 999999 |
+| 11510 | tự sự | tự sự | cerita | 999999 |
+| 11511 | tự thực | tự thực | autofagi | 999999 |
+| 11512 | tự tin | tự tin | yakin | 999999 |
+| 11513 | tự truyện | tự truyện | autobiografi | 999999 |
+| 11514 | tự trị | tự trị | otonom | 999999 |
+| 11515 | tự tại | tự tại | nirwana | 999999 |
+| 11516 | tự tử | tự tử | bunuh diri | 999999 |
+| 11517 | tự viện | tự viện | biara | 999999 |
+| 11518 | tự ăn mình | tự ăn mình | autofagi | 999999 |
+| 11519 | tự điển | tự điển | kamus | 999999 |
+| 11520 | tự động từ | tự động từ | kata kerja intransitif | 999999 |
+| 11521 | tựa | tựa | serupa | 1453 |
+| 11522 | tựa hồ | tựa hồ | seakan-akan | 999999 |
+| 11523 | tựa như | tựa như | serupa | 999999 |
+| 11524 | tỳ linh | tỳ linh | kambing hutan | 999999 |
+| 11525 | tỵ nạn | tỵ nạn | pengungsi | 999999 |
+| 11526 | tỷ | ty | miliar | 592 |
+| 11527 | tỷ giá hối đoái | tỷ giá hối đoái | nilai tukar | 999999 |
+| 11528 | tỷ lệ | tỷ lệ | pecahan | 999999 |
+| 11529 | tỷ lệ phần trăm | tỷ lệ phần trăm | persentase | 999999 |
+| 11530 | tỷ suất | tỷ suất | angka | 999999 |
+| 11531 | u | u | ibu | 999999 |
+| 11532 | u ám | u ám | mendung | 999999 |
+| 11533 | u-a-ga-đu-gu | u-a-ga-đu-gu | ouagadougou | 999999 |
+| 11534 | u-crai-na | u-crai-na | ukraina | 999999 |
+| 11535 | u-cờ-ren | u-cờ-ren | ukraina | 999999 |
+| 11536 | u-dơ-bê-ki-xtan | u-dơ-bê-ki-xtan | uzbekistan | 999999 |
+| 11537 | u-lan ba-to | u-lan ba-to | ulan bator | 999999 |
+| 11538 | u-ru-goay | u-ru-goay | uruguay | 999999 |
+| 11539 | ui da | ui da | aduh | 999999 |
+| 11540 | ui giời ơi | ui giời ơi | astaga | 999999 |
+| 11541 | ui trời ơi | ui trời ơi | astaga | 999999 |
+| 11542 | uluru | uluru | uluru | 999999 |
+| 11543 | ung thư | ung thư | kanker | 999999 |
+| 11544 | ung thư biểu mô | ung thư biểu mô | karsinoma | 999999 |
+| 11545 | ung thư da | ung thư da | kanker kulit | 999999 |
+| 11546 | ung thư dạ dày | ung thư dạ dày | kanker lambung | 999999 |
+| 11547 | ung thư học | ung thư học | onkologi | 999999 |
+| 11548 | ung thư phổi | ung thư phổi | kanker paru-paru | 999999 |
+| 11549 | unicode | unicode | unicode | 999999 |
+| 11550 | ununenni | ununenni | ununenium | 999999 |
+| 11551 | uy hiếp | uy hiếp | ancaman | 999999 |
+| 11552 | uy kiên | uy kiên | ukraina | 999999 |
+| 11553 | uy nê tư | uy nê tư | venesia | 999999 |
+| 11554 | uy tín | uy tín | prestise | 999999 |
+| 11555 | uytky | uytky | wiski | 999999 |
+| 11556 | uyển ngữ | uyển ngữ | eufemisme | 999999 |
+| 11557 | uây khyếm mẹ | uây khyếm mẹ | mumi | 999999 |
+| 11558 | uých-sân-ri (respelling) | uých-sân-ri (respelling) | wikikamus | 999999 |
+| 11559 | uýt-ki | uýt-ki | wiski | 999999 |
+| 11560 | uýt-xki | uýt-xki | wiski | 999999 |
+| 11561 | uất kim cương | uất kim cương | tulip | 999999 |
+| 11562 | uất kim hương | uất kim hương | tulip | 999999 |
+| 11563 | uẩn | uẩn | khandha | 4042 |
+| 11564 | uốn ván | uốn ván | tetanus | 999999 |
+| 11565 | uống | uong | minum | 498 |
+| 11566 | uống rượu | uống rượu | minum-minum | 999999 |
+| 11567 | uống say | uống say | minum-minum | 999999 |
+| 11568 | uỷ ban | uỷ ban | komite | 999999 |
+| 11569 | uỷ thác | uỷ thác | wakil | 999999 |
+| 11570 | v.v. | v.v. | dll. | 999999 |
+| 11571 | va li | va li | koper | 999999 |
+| 11572 | va-lét-ta | va-lét-ta | valletta | 999999 |
+| 11573 | va-nu-a-tu | va-nu-a-tu | vanuatu | 999999 |
+| 11574 | va-ti-căng | va-ti-căng | vatikan | 999999 |
+| 11575 | va-đu-dơ | va-đu-dơ | vaduz | 999999 |
+| 11576 | vai | vai | peranan | 697 |
+| 11577 | vai trò | vai trò | fungsi | 999999 |
+| 11578 | van | van | katup | 1454 |
+| 11579 | vang | vang | sepang | 1689 |
+| 11580 | vang đỏ | vang đỏ | anggur merah | 999999 |
+| 11581 | vani | vani | vanili | 6890 |
+| 11582 | vanilla | vanilla | vanili | 9504 |
+| 11583 | various | various | kalian | 999999 |
+| 11584 | vcl | vcl | wkwkwk | 999999 |
+| 11585 | ve | ve | caplak | 2841 |
+| 11586 | ve sầu | ve sầu | tonggeret | 999999 |
+| 11587 | ven | ven | pembuluh darah | 1674 |
+| 11588 | ven (đường) | ven (đường) | ambang | 999999 |
+| 11589 | veracruz | veracruz | veracruz | 999999 |
+| 11590 | vi | vi | sirip | 518 |
+| 11591 | vi ba | vi ba | gelombang mikro | 999999 |
+| 11592 | vi hiến | vi hiến | inkonstitusional | 999999 |
+| 11593 | vi khuẩn | vi khuẩn | mikrob | 999999 |
+| 11594 | vi mạch | vi mạch | cip | 999999 |
+| 11595 | vi mạch tích hợp | vi mạch tích hợp | cip | 999999 |
+| 11596 | vi phim | vi phim | mikrofilm | 999999 |
+| 11597 | vi phân | vi phân | perbedaan | 999999 |
+| 11598 | vi quốc gia | vi quốc gia | mikronasion | 999999 |
+| 11599 | vi rút | vi rút | virus | 999999 |
+| 11600 | vi sinh vật | vi sinh vật | mikrob | 999999 |
+| 11601 | vi sinh vật học | vi sinh vật học | mikrobiologi | 999999 |
+| 11602 | vi sóng | vi sóng | gelombang mikro | 999999 |
+| 11603 | vi ta min | vi ta min | vitamin | 999999 |
+| 11604 | vi trùng | vi trùng | mikrob | 999999 |
+| 11605 | vi trùng corona | vi trùng corona | koronavirus | 999999 |
+| 11606 | vi điều khiển | vi điều khiển | mikrokontroler | 999999 |
+| 11607 | vi-rút | vi-rút | virus | 999999 |
+| 11608 | vi-rút corona | vi-rút corona | koronavirus | 999999 |
+| 11609 | vi-rút học | vi-rút học | virologi | 999999 |
+| 11610 | vi-ô-lông-xen | vi-ô-lông-xen | selo | 999999 |
+| 11611 | vi-đê-ô | vi-đê-ô | video | 999999 |
+| 11612 | video game | video game | permainan komputer | 999999 |
+| 11613 | vin-ni-út | vin-ni-út | vilnius | 999999 |
+| 11614 | vinh quang | vinh quang | gemilang | 999999 |
+| 11615 | viola | viola | viola | 999999 |
+| 11616 | virus corona | virus corona | koronavirus | 999999 |
+| 11617 | virus học | virus học | virologi | 999999 |
+| 11618 | vishnu | vishnu | wisnu | 999999 |
+| 11619 | viêm | viêm | peradangan | 1532 |
+| 11620 | viêm bàng quang | viêm bàng quang | sistitis | 999999 |
+| 11621 | viêm dạ dày | viêm dạ dày | gastritis | 999999 |
+| 11622 | viêm phế quản | viêm phế quản | bronkitis | 999999 |
+| 11623 | viêm phổi | viêm phổi | pneumonia | 999999 |
+| 11624 | viêm ruột thừa | viêm ruột thừa | apendisitis | 999999 |
+| 11625 | viên | viên | wina | 92 |
+| 11626 | viên chức | viên chức | pegawai negeri | 999999 |
+| 11627 | viên thuốc | viên thuốc | pil | 999999 |
+| 11628 | viên thuốc con nhộng | viên thuốc con nhộng | kapsul | 999999 |
+| 11629 | viên tịch | viên tịch | mati | 999999 |
+| 11630 | viêng chăn | viêng chăn | vientiane | 999999 |
+| 11631 | viết | viet | tulis | 389 |
+| 11632 | viết bi | viết bi | bolpen | 999999 |
+| 11633 | viết chì | viết chì | pensil | 999999 |
+| 11634 | viết chì bấm | viết chì bấm | pensil mekanik | 999999 |
+| 11635 | viết chì màu | viết chì màu | krayon | 999999 |
+| 11636 | viết chương trình | viết chương trình | kitab undang-undang | 999999 |
+| 11637 | viết máy | viết máy | pen | 999999 |
+| 11638 | viết mực | viết mực | pen | 999999 |
+| 11639 | viết thảo | viết thảo | kursif | 999999 |
+| 11640 | viết tắt | viết tắt | singkatan | 999999 |
+| 11641 | viễn thám | viễn thám | penginderaan jauh | 999999 |
+| 11642 | viễn thông | viễn thông | telekomunikasi | 999999 |
+| 11643 | viễn thị | viễn thị | rabun dekat | 999999 |
+| 11644 | viễn trắc | viễn trắc | telemetri | 999999 |
+| 11645 | viễn tây | viễn tây | barat jauh | 999999 |
+| 11646 | viễn tín | viễn tín | teleks | 999999 |
+| 11647 | viễn đông | viễn đông | timur jauh | 999999 |
+| 11648 | việc | viec | materi | 51 |
+| 11649 | việc luận tội | việc luận tội | pemakzulan | 999999 |
+| 11650 | việc làm | việc làm | kerjaan | 999999 |
+| 11651 | việc đàn hặc | việc đàn hặc | pemakzulan | 999999 |
+| 11652 | viện | vien | institut | 400 |
+| 11653 | viện cứu tế | viện cứu tế | asilum | 999999 |
+| 11654 | viện hàn lâm | viện hàn lâm | akademi | 999999 |
+| 11655 | viện sĩ | viện sĩ | akademikus | 999999 |
+| 11656 | viện đu-ma | viện đu-ma | duma | 999999 |
+| 11657 | việt nam | việt nam | vietnam | 999999 |
+| 11658 | việt nam cộng hoà | việt nam cộng hoà | vietnam selatan | 999999 |
+| 11659 | việt nam dân chủ cộng hoà | việt nam dân chủ cộng hoà | vietnam utara | 999999 |
+| 11660 | việt quất xanh | việt quất xanh | bluberi | 999999 |
+| 11661 | vkl | vkl | wkwkwk | 999999 |
+| 11662 | vl | vl | wkwkwk | 999999 |
+| 11663 | vo vo | vo vo | dengung | 999999 |
+| 11664 | vodka | vodka | vodka | 6785 |
+| 11665 | voi | voi | gajah | 1899 |
+| 11666 | vonfam | vonfam | wolfram | 999999 |
+| 11667 | vua | vua | raja | 698 |
+| 11668 | vua arthur | vua arthur | raja arthur | 999999 |
+| 11669 | vua ba tư | vua ba tư | syah | 999999 |
+| 11670 | vui | vui | senang | 427 |
+| 11671 | vui lòng | vui lòng | minta tolong | 999999 |
+| 11672 | vun | vun | tanah | 9055 |
+| 11673 | vung | vung | tudung | 4003 |
+| 11674 | vuông | vuong | persegi | 1610 |
+| 11675 | vuông góc | vuông góc | siku-siku | 999999 |
+| 11676 | vuốt | vuốt | elus | 2472 |
+| 11677 | vuốt ve | vuốt ve | elus | 999999 |
+| 11678 | và | va | dan | 2 |
+| 11679 | và cộng sự | và cộng sự | dkk. (dan kawan-kawan) | 999999 |
+| 11680 | vài | vai | beberapa | 573 |
+| 11681 | vàng | vang | kuning | 614 |
+| 11682 | vàng canh | vàng canh | jeruk sitrun | 999999 |
+| 11683 | vàng da | vàng da | sakit kuning | 999999 |
+| 11684 | vàng kim | vàng kim | mas | 999999 |
+| 11685 | vàng kim loại | vàng kim loại | mas | 999999 |
+| 11686 | vàng mơ | vàng mơ | aprikot | 999999 |
+| 11687 | vành đai | vành đai | sabuk | 999999 |
+| 11688 | vào | vao | masuk | 29 |
+| 11689 | vào trong | vào trong | menjadi | 999999 |
+| 11690 | vá mắt | vá mắt | penutup mata | 999999 |
+| 11691 | vác | vác | bawa | 2731 |
+| 11692 | vác-sa-va | vác-sa-va | warsawa | 999999 |
+| 11693 | vách đá | vách đá | tebing | 999999 |
+| 11694 | vái | vai | sembah | 6786 |
+| 11695 | ván | van | panel | 2101 |
+| 11696 | ván cờ lớn | ván cờ lớn | permainan besar | 999999 |
+| 11697 | ván trượt | ván trượt | papan luncur | 999999 |
+| 11698 | ván trắng | ván trắng | merunduk | 999999 |
+| 11699 | ván ép | ván ép | kayu lapis | 999999 |
+| 11700 | váng sữa | váng sữa | krim | 999999 |
+| 11701 | váy | vay | rok | 1783 |
+| 11702 | vân nam | vân nam | yunnan | 999999 |
+| 11703 | vân tay | vân tay | sidik jari | 999999 |
+| 11704 | vân vân | vân vân | dan sebagainya | 999999 |
+| 11705 | vâng | vang | ya | 2243 |
+| 11706 | vâng lời | vâng lời | mendengarkan | 999999 |
+| 11707 | vây | vay | sirip | 1624 |
+| 11708 | vãi | vãi | berengsek | 4004 |
+| 11709 | vãi lol | vãi lol | wkwkwk | 999999 |
+| 11710 | vé | vé | karcis | 1409 |
+| 11711 | véc ni | véc ni | pernis | 999999 |
+| 11712 | véo | veo | mencubit | 8705 |
+| 11713 | vét | vét | mengikis | 3436 |
+| 11714 | vét máng | vét máng | jilmek | 999999 |
+| 11715 | vê | ve | ve | 5579 |
+| 11716 | vê-nê-du-ê-la | vê-nê-du-ê-la | venezuela | 999999 |
+| 11717 | vì | vi | karena | 85 |
+| 11718 | vì sao | vì sao | mengapa | 999999 |
+| 11719 | ví | vi | dompet | 872 |
+| 11720 | ví dụ | ví dụ | misal | 999999 |
+| 11721 | ví tiền | ví tiền | dompet | 999999 |
+| 11722 | vít | vit | sekrup | 4487 |
+| 11723 | vò | vò | kapal | 3258 |
+| 11724 | vòi | vòi | belalai | 2684 |
+| 11725 | vòi hoa sen | vòi hoa sen | dus | 999999 |
+| 11726 | vòi nhụy | vòi nhụy | gaya | 999999 |
+| 11727 | vòi rồng | vòi rồng | tornado | 999999 |
+| 11728 | vòi sen | vòi sen | dus | 999999 |
+| 11729 | vòi tắm | vòi tắm | dus | 999999 |
+| 11730 | vòi voi | vòi voi | belalai | 999999 |
+| 11731 | vòi xịt vệ sinh | vòi xịt vệ sinh | pancuran cebok | 999999 |
+| 11732 | vòng | vòng | babak | 525 |
+| 11733 | vòng hoa | vòng hoa | bumban | 999999 |
+| 11734 | vòng nam cực | vòng nam cực | lingkar antartik | 999999 |
+| 11735 | vòng quay ngựa gỗ | vòng quay ngựa gỗ | karusel | 999999 |
+| 11736 | vòng tay | vòng tay | gelang | 999999 |
+| 11737 | vòng tròn | vòng tròn | lingkaran | 999999 |
+| 11738 | vòng xuyến | vòng xuyến | bundaran | 999999 |
+| 11739 | vòng đu quay | vòng đu quay | bianglala | 999999 |
+| 11740 | vòng đời | vòng đời | daur hidup | 999999 |
+| 11741 | vót | vot | mengasah | 9442 |
+| 11742 | vô | vo | masuk | 307 |
+| 11743 | vô bờ | vô bờ | nirbatas | 999999 |
+| 11744 | vô chính phủ | vô chính phủ | anarki | 999999 |
+| 11745 | vô cảm | vô cảm | apatis | 999999 |
+| 11746 | vô cực | vô cực | tak hingga | 999999 |
+| 11747 | vô dụng | vô dụng | tidak berguna | 999999 |
+| 11748 | vô gia cư | vô gia cư | tuna wisma | 999999 |
+| 11749 | vô hạn | vô hạn | nirbatas | 999999 |
+| 11750 | vô lễ | vô lễ | tidak sopan | 999999 |
+| 11751 | vô sinh | vô sinh | steril | 999999 |
+| 11752 | vô sản | vô sản | proletar | 999999 |
+| 11753 | vô sản các nước, đoàn kết lại | vô sản các nước, đoàn kết lại | kaum buruh sedunia, bersatulah | 999999 |
+| 11754 | vô sản toàn thế giới, liên hiệp lại | vô sản toàn thế giới, liên hiệp lại | kaum buruh sedunia, bersatulah | 999999 |
+| 11755 | vô sản toàn thế giới, đoàn kết lại | vô sản toàn thế giới, đoàn kết lại | kaum buruh sedunia, bersatulah | 999999 |
+| 11756 | vô thần luận | vô thần luận | ateisme | 999999 |
+| 11757 | vô trùng | vô trùng | steril | 999999 |
+| 11758 | vô tuyến | vô tuyến | nirkabel | 999999 |
+| 11759 | vô tuyến truyền hình | vô tuyến truyền hình | televisi | 999999 |
+| 11760 | vô tuyến truyền thanh | vô tuyến truyền thanh | peti bicara | 999999 |
+| 11761 | vô tuyến điện | vô tuyến điện | peti bicara | 999999 |
+| 11762 | vô tính | vô tính | aseksualitas | 999999 |
+| 11763 | vô vi | vô vi | nirwana | 999999 |
+| 11764 | vô đạo đức | vô đạo đức | asusila | 999999 |
+| 11765 | vô-lăng | vô-lăng | setir | 999999 |
+| 11766 | vôi | voi | kapur | 2530 |
+| 11767 | vôn | von | volt | 9978 |
+| 11768 | vôn kế | vôn kế | voltmeter | 999999 |
+| 11769 | vông nem | vông nem | dedap | 999999 |
+| 11770 | vôtca | vôtca | vodka | 999999 |
+| 11771 | võ hiệp | võ hiệp | cerita silat | 999999 |
+| 11772 | võ sĩ | võ sĩ | samurai | 999999 |
+| 11773 | võ sĩ giác đấu | võ sĩ giác đấu | gladiator | 999999 |
+| 11774 | võ sĩ đạo | võ sĩ đạo | bushido | 999999 |
+| 11775 | võ thuật | võ thuật | seni bela diri | 999999 |
+| 11776 | võ thuật trung quốc | võ thuật trung quốc | kungfu | 999999 |
+| 11777 | võ đường | võ đường | dojo | 999999 |
+| 11778 | võng mạc | võng mạc | retina | 999999 |
+| 11779 | vù vù | vù vù | dengung | 999999 |
+| 11780 | vùng | vùng | kawasan | 428 |
+| 11781 | vùng biển | vùng biển | perairan wilayah | 999999 |
+| 11782 | vùng biển quốc tế | vùng biển quốc tế | perairan internasional | 999999 |
+| 11783 | vùng bảo hộ bohemia và moravia | vùng bảo hộ bohemia và moravia | protektorat bohemia dan moravia | 999999 |
+| 11784 | vùng bắc cực | vùng bắc cực | arktika | 999999 |
+| 11785 | vùng davao | vùng davao | wilayah davao | 999999 |
+| 11786 | vùng dưới đồi | vùng dưới đồi | hipotalamus | 999999 |
+| 11787 | vùng khabarovsk | vùng khabarovsk | krai khabarovsk | 999999 |
+| 11788 | vùng nhiệt đới | vùng nhiệt đới | tropis | 999999 |
+| 11789 | vùng nhớ đệm | vùng nhớ đệm | singgahan | 999999 |
+| 11790 | vùng nước | vùng nước | perairan | 999999 |
+| 11791 | vùng trời | vùng trời | wilayah udara | 999999 |
+| 11792 | vùng đặc biệt yogyakarta | vùng đặc biệt yogyakarta | daerah istimewa yogyakarta | 999999 |
+| 11793 | vùng đồng lầy | vùng đồng lầy | paya | 999999 |
+| 11794 | vú | vu | payudara | 1690 |
+| 11795 | văn bia | văn bia | epitaf | 999999 |
+| 11796 | văn bản | văn bản | teks | 999999 |
+| 11797 | văn chương | văn chương | kesusasteraan | 999999 |
+| 11798 | văn cảnh | văn cảnh | konteks | 999999 |
+| 11799 | văn hoá | văn hoá | budaya | 999999 |
+| 11800 | văn hóa người hâm mộ | văn hóa người hâm mộ | kepenggemaran | 999999 |
+| 11801 | văn học | văn học | kesusasteraan | 999999 |
+| 11802 | văn học dân gian | văn học dân gian | folklor | 999999 |
+| 11803 | văn kiện | văn kiện | dokumen | 999999 |
+| 11804 | văn minh | văn minh | peradaban | 999999 |
+| 11805 | văn phòng | văn phòng | biro | 999999 |
+| 11806 | văn phòng phẩm | văn phòng phẩm | alat tulis | 999999 |
+| 11807 | văn phòng tổng thư ký | văn phòng tổng thư ký | sekretariat | 999999 |
+| 11808 | văn phạm | văn phạm | tata bahasa | 999999 |
+| 11809 | văn thù | văn thù | manjusri | 999999 |
+| 11810 | văn thù sư lợi | văn thù sư lợi | manjusri | 999999 |
+| 11811 | văn tuyển | văn tuyển | antologi | 999999 |
+| 11812 | văn xuôi | văn xuôi | prosa | 999999 |
+| 11813 | vĩ | vĩ | busur | 1174 |
+| 11814 | vĩ cuồng | vĩ cuồng | gangguan kepribadian narsisistik | 999999 |
+| 11815 | vĩ cầm | vĩ cầm | biola | 999999 |
+| 11816 | vĩ đại | vĩ đại | besar | 999999 |
+| 11817 | vĩnh biệt | vĩnh biệt | mati | 999999 |
+| 11818 | vũ công | vũ công | penari | 999999 |
+| 11819 | vũ hội | vũ hội | bola | 999999 |
+| 11820 | vũ khí | vũ khí | senjata | 999999 |
+| 11821 | vũ khí công thành | vũ khí công thành | mesin kepung | 999999 |
+| 11822 | vũ khí huỷ diệt hàng loạt | vũ khí huỷ diệt hàng loạt | senjata pemusnah massal | 999999 |
+| 11823 | vũ khí hóa học | vũ khí hóa học | senjata kimia | 999999 |
+| 11824 | vũ khí hạt nhân | vũ khí hạt nhân | senjata nuklir | 999999 |
+| 11825 | vũ khí nóng | vũ khí nóng | senjata api | 999999 |
+| 11826 | vũ lực | vũ lực | kekuatan | 999999 |
+| 11827 | vũ thuật | vũ thuật | seni bela diri | 999999 |
+| 11828 | vũ trang | vũ trang | lengan | 999999 |
+| 11829 | vũ trụ | vũ trụ | alam | 999999 |
+| 11830 | vũ đài | vũ đài | gelanggang | 999999 |
+| 11831 | vũng | vũng | genangan | 2260 |
+| 11832 | vơ-ni-dơ | vơ-ni-dơ | venesia | 999999 |
+| 11833 | vương gia | vương gia | keluarga kerajaan | 999999 |
+| 11834 | vương miện | vương miện | mahkota | 999999 |
+| 11835 | vương quyền | vương quyền | royalti | 999999 |
+| 11836 | vương quốc | vương quốc | kerajaan | 999999 |
+| 11837 | vương quốc anh | vương quốc anh | kerajaan bersatu | 999999 |
+| 11838 | vương quốc bỉ | vương quốc bỉ | kerajaan belgia | 999999 |
+| 11839 | vương quốc liên hiệp anh và bắc ái nhĩ lan | vương quốc liên hiệp anh và bắc ái nhĩ lan | kerajaan bersatu britania raya dan irlandia utara | 999999 |
+| 11840 | vương quốc liên hiệp anh và ireland | vương quốc liên hiệp anh và ireland | kerajaan serikat britania raya dan irlandia | 999999 |
+| 11841 | vương quốc maroc | vương quốc maroc | kerajaan maroko | 999999 |
+| 11842 | vương quốc scotland | vương quốc scotland | kerajaan skotlandia | 999999 |
+| 11843 | vương quốc ý | vương quốc ý | kerajaan italia | 999999 |
+| 11844 | vương quốc ả rập xê út | vương quốc ả rập xê út | kerajaan arab saudi | 999999 |
+| 11845 | vương triều | vương triều | wangsa | 999999 |
+| 11846 | vương triều hồi giáo | vương triều hồi giáo | khilafah | 999999 |
+| 11847 | vương tử | vương tử | pangeran | 999999 |
+| 11848 | vướng mắc lượng tử | vướng mắc lượng tử | keterkaitan kuantum | 999999 |
+| 11849 | vườn | vườn | taman | 982 |
+| 11850 | vườn quốc gia | vườn quốc gia | taman nasional | 999999 |
+| 11851 | vườn rau | vườn rau | taman | 999999 |
+| 11852 | vườn thú | vườn thú | kebun binatang | 999999 |
+| 11853 | vườn trẻ | vườn trẻ | taman kanak-kanak | 999999 |
+| 11854 | vượn | vuon | kera | 5098 |
+| 11855 | vượn cáo | vượn cáo | warik | 999999 |
+| 11856 | vượt qua | vượt qua | mengatasi | 999999 |
+| 11857 | vạc | vạc | kaldron | 4939 |
+| 11858 | vạch | vach | lukis | 2175 |
+| 11859 | vạn | vạn | banyak sekali | 1311 |
+| 11860 | vạn lí trường thành | vạn lí trường thành | tembok besar tiongkok | 999999 |
+| 11861 | vạn lý trường thành | vạn lý trường thành | tembok besar tiongkok | 999999 |
+| 11862 | vạn tuế | vạn tuế | hore | 999999 |
+| 11863 | vạn tượng | vạn tượng | vientiane | 999999 |
+| 11864 | vạn vật | vạn vật | ciptaan | 999999 |
+| 11865 | vạt | vat | rok | 3552 |
+| 11866 | vả | va | menampar | 1874 |
+| 11867 | vải | vải | kain | 1991 |
+| 11868 | vải kaki | vải kaki | kaki | 999999 |
+| 11869 | vải khaki | vải khaki | kaki | 999999 |
+| 11870 | vải liệm | vải liệm | kafan | 999999 |
+| 11871 | vải lụa | vải lụa | sutra | 999999 |
+| 11872 | vải taffeta | vải taffeta | taf | 999999 |
+| 11873 | vải tafta | vải tafta | taf | 999999 |
+| 11874 | vải trải giường | vải trải giường | seprai | 999999 |
+| 11875 | vảy | vảy | sisik | 3224 |
+| 11876 | vấn đề | vấn đề | masalah | 999999 |
+| 11877 | vất | vat | buang | 2176 |
+| 11878 | vẫn | van | masih | 173 |
+| 11879 | vẫn thạch | vẫn thạch | meteorit | 999999 |
+| 11880 | vẫy | vẫy | alun | 3163 |
+| 11881 | vẫy tay | vẫy tay | alun | 999999 |
+| 11882 | vận | van | keberuntungan | 420 |
+| 11883 | vận hành | vận hành | pergi | 999999 |
+| 11884 | vận may | vận may | keberuntungan | 999999 |
+| 11885 | vận mệnh | vận mệnh | nasib | 999999 |
+| 11886 | vận tốc | vận tốc | kecepatan | 999999 |
+| 11887 | vận tốc của tiền tệ | vận tốc của tiền tệ | kecepatan | 999999 |
+| 11888 | vận động | vận động | kampanye | 999999 |
+| 11889 | vận động viên | vận động viên | olahragawan | 999999 |
+| 11890 | vật | vật | benda | 254 |
+| 11891 | vật chất | vật chất | zat | 999999 |
+| 11892 | vật chất tối | vật chất tối | materi gelap | 999999 |
+| 11893 | vật chủ | vật chủ | pejamu | 999999 |
+| 11894 | vật cưng | vật cưng | hewan peliharaan | 999999 |
+| 11895 | vật cản | vật cản | halangan | 999999 |
+| 11896 | vật ký sinh | vật ký sinh | parasit | 999999 |
+| 11897 | vật kỳ lạ | vật kỳ lạ | fenomena | 999999 |
+| 11898 | vật lý hạt | vật lý hạt | fisika partikel | 999999 |
+| 11899 | vật lý học | vật lý học | fisika | 999999 |
+| 11900 | vật lý thiên văn | vật lý thiên văn | astrofisika | 999999 |
+| 11901 | vật phi thường | vật phi thường | fenomena | 999999 |
+| 11902 | vật phẩm | vật phẩm | benda | 999999 |
+| 11903 | vật quý | vật quý | harta | 999999 |
+| 11904 | vật tay | vật tay | panco | 999999 |
+| 11905 | vật thể | vật thể | objek | 999999 |
+| 11906 | vật thể lạ | vật thể lạ | benda asing | 999999 |
+| 11907 | vật triển lãm | vật triển lãm | pameran | 999999 |
+| 11908 | vật trưng bày | vật trưng bày | pameran | 999999 |
+| 11909 | vậy | vậy | bahwa | 147 |
+| 11910 | vậy nên | vậy nên | jadi | 999999 |
+| 11911 | vắc-xin | vắc-xin | vaksin | 999999 |
+| 11912 | vắng mặt | vắng mặt | absen | 999999 |
+| 11913 | vắt | vat | memeras | 3625 |
+| 11914 | vắt sữa | vắt sữa | susu | 999999 |
+| 11915 | vằn thắn | vằn thắn | pangsit | 999999 |
+| 11916 | vẹo | vẹo | seratus ribu | 5518 |
+| 11917 | vẹt | vet | nuri | 4045 |
+| 11918 | vẻ | vẻ | air muka | 593 |
+| 11919 | vẽ | ve | lukis | 1267 |
+| 11920 | vết | vet | jejak | 995 |
+| 11921 | vết cào | vết cào | garuk | 999999 |
+| 11922 | vết cắn | vết cắn | gigit | 999999 |
+| 11923 | vết thương | vết thương | luka | 999999 |
+| 11924 | vết xe đổ | vết xe đổ | teladan | 999999 |
+| 11925 | vết xước | vết xước | garuk | 999999 |
+| 11926 | về | về | pulang | 28 |
+| 11927 | về hưu | về hưu | istirahat | 999999 |
+| 11928 | về hướng | về hướng | terhadap | 999999 |
+| 11929 | về phía | về phía | terhadap | 999999 |
+| 11930 | vệ sinh | vệ sinh | toilet | 999999 |
+| 11931 | vệ sĩ | vệ sĩ | pengawal | 999999 |
+| 11932 | vệ tinh | vệ tinh | satelit | 999999 |
+| 11933 | vệ tinh nhân tạo | vệ tinh nhân tạo | satelit | 999999 |
+| 11934 | vệ-đà | vệ-đà | weda | 999999 |
+| 11935 | vỉa hè | vỉa hè | turapan | 999999 |
+| 11936 | vị | vi | rasa | 130 |
+| 11937 | vị giác | vị giác | rasa | 999999 |
+| 11938 | vị hôn phu | vị hôn phu | tunangan | 999999 |
+| 11939 | vị ngữ | vị ngữ | predikat | 999999 |
+| 11940 | vị thánh | vị thánh | santo | 999999 |
+| 11941 | vị tinh | vị tinh | micin | 999999 |
+| 11942 | vị trí | vị trí | situasi | 999999 |
+| 11943 | vị trí cách | vị trí cách | lokatif | 999999 |
+| 11944 | vị trí cấu âm | vị trí cấu âm | daerah artikulasi | 999999 |
+| 11945 | vịnh | vinh | teluk | 1815 |
+| 11946 | vịnh aden | vịnh aden | teluk aden | 999999 |
+| 11947 | vịnh alaska | vịnh alaska | teluk alaska | 999999 |
+| 11948 | vịnh ba tư | vịnh ba tư | teluk persia | 999999 |
+| 11949 | vịnh baffin | vịnh baffin | teluk baffin | 999999 |
+| 11950 | vịnh bengal | vịnh bengal | teluk benggala | 999999 |
+| 11951 | vịnh biscay | vịnh biscay | teluk biscay | 999999 |
+| 11952 | vịnh bothnia | vịnh bothnia | teluk bothnia | 999999 |
+| 11953 | vịnh california | vịnh california | teluk california | 999999 |
+| 11954 | vịnh guinea | vịnh guinea | teluk guinea | 999999 |
+| 11955 | vịnh hudson | vịnh hudson | teluk hudson | 999999 |
+| 11956 | vịnh hẹp băng hà | vịnh hẹp băng hà | teluk kutub | 999999 |
+| 11957 | vịnh mexico | vịnh mexico | teluk meksiko | 999999 |
+| 11958 | vịnh méxico | vịnh méxico | teluk meksiko | 999999 |
+| 11959 | vịnh mê-hi-cô | vịnh mê-hi-cô | teluk meksiko | 999999 |
+| 11960 | vịnh mễ | vịnh mễ | teluk meksiko | 999999 |
+| 11961 | vịnh mễ tây cơ | vịnh mễ tây cơ | teluk meksiko | 999999 |
+| 11962 | vịnh phần lan | vịnh phần lan | teluk finlandia | 999999 |
+| 11963 | vịnh péc-xích | vịnh péc-xích | teluk persia | 999999 |
+| 11964 | vịnh riga | vịnh riga | teluk riga | 999999 |
+| 11965 | vịnh thái lan | vịnh thái lan | teluk thailand | 999999 |
+| 11966 | vịnh ả rập | vịnh ả rập | teluk persia | 999999 |
+| 11967 | vịt | vit | bebek | 2061 |
+| 11968 | vịt con | vịt con | itik | 999999 |
+| 11969 | vịt cái | vịt cái | merunduk | 999999 |
+| 11970 | vịt donald | vịt donald | donal bebek | 999999 |
+| 11971 | vịt quay bắc kinh | vịt quay bắc kinh | bebek peking | 999999 |
+| 11972 | vịt đầu vàng | vịt đầu vàng | itik bungalan | 999999 |
+| 11973 | vọng cát | vọng cát | bangkok | 999999 |
+| 11974 | vọng lâu | vọng lâu | saung | 999999 |
+| 11975 | vọp bẻ | vọp bẻ | keram | 999999 |
+| 11976 | vỏ | vo | kulit kayu | 1326 |
+| 11977 | vỏ chuối | vỏ chuối | kulit pisang | 999999 |
+| 11978 | vỏ cây | vỏ cây | kulit pohon | 999999 |
+| 11979 | vỏ sò | vỏ sò | kerang laut | 999999 |
+| 11980 | vỏ trứng | vỏ trứng | cangkang | 999999 |
+| 11981 | vốc | vốc | segenggam | 999999 |
+| 11982 | vốn | vốn | modal | 873 |
+| 11983 | vỗ | vo | menampar | 2346 |
+| 11984 | vỗ béo | vỗ béo | menggemukkan | 999999 |
+| 11985 | vỗ tay | vỗ tay | tepuk tangan | 999999 |
+| 11986 | vội lên | vội lên | mari | 999999 |
+| 11987 | vớ | vớ | kaus kaki | 3299 |
+| 11988 | vớ vẩn | vớ vẩn | mengarut | 999999 |
+| 11989 | với | voi | dengan | 13 |
+| 11990 | với nhau | với nhau | bersama | 999999 |
+| 11991 | vờ | vo | ve | 3193 |
+| 11992 | vở | vở | notes | 2042 |
+| 11993 | vở ba lê | vở ba lê | balet | 999999 |
+| 11994 | vở kịch | vở kịch | drama | 999999 |
+| 11995 | vỡ | vo | rusak | 1225 |
+| 11996 | vỡ giọng | vỡ giọng | patah | 999999 |
+| 11997 | vợ | vo | istri | 626 |
+| 11998 | vợ chồng | vợ chồng | suami istri | 999999 |
+| 11999 | vợ lẻ | vợ lẻ | selir | 999999 |
+| 12000 | vợ vua | vợ vua | permaisuri | 999999 |
+| 12001 | vụ bê bối | vụ bê bối | skandal | 999999 |
+| 12002 | vụ cháy | vụ cháy | kebakaran | 999999 |
+| 12003 | vụ giết người | vụ giết người | pembunuhan | 999999 |
+| 12004 | vụ nổ lớn | vụ nổ lớn | ledakan dahsyat | 999999 |
+| 12005 | vụ tai tiếng | vụ tai tiếng | skandal | 999999 |
+| 12006 | vụ ám sát | vụ ám sát | pembunuhan | 999999 |
+| 12007 | vụn bánh mì | vụn bánh mì | panir | 999999 |
+| 12008 | vụng múa chê đất lệch | vụng múa chê đất lệch | buruk muka cermin dibelah | 999999 |
+| 12009 | vứt | vut | buang | 2579 |
+| 12010 | vứt bỏ | vứt bỏ | buang | 999999 |
+| 12011 | vừa | vừa | fit | 300 |
+| 12012 | vừng | vừng | wijen | 5268 |
+| 12013 | vữa | vữa | mortar | 4537 |
+| 12014 | vựa | vựa | gudang pertanian | 9772 |
+| 12015 | vực | vực | ngarai | 284 |
+| 12016 | wasabi | wasabi | wasabi | 999999 |
+| 12017 | washington, d.c. | washington, d.c. | washington, d.c. | 999999 |
+| 12018 | watt | watt | watt | 7684 |
+| 12019 | whiskey | whiskey | wiski | 999999 |
+| 12020 | whisky | whisky | wiski | 6894 |
+| 12021 | wibu | wibu | wibu | 999999 |
+| 12022 | wiki | wiki | wiki | 999999 |
+| 12023 | wikipedia | wikipedia | wikipedia | 999999 |
+| 12024 | wiktionary | wiktionary | wikikamus | 999999 |
+| 12025 | wilson | wilson | wilson | 2144 |
+| 12026 | wrocław | wrocław | wrocław | 999999 |
+| 12027 | xa | xa | jauh | 508 |
+| 12028 | xa lạ | xa lạ | asing | 999999 |
+| 12029 | xa lộ | xa lộ | jalan raya | 999999 |
+| 12030 | xa xôi | xa xôi | jauh | 999999 |
+| 12031 | xa-ha-ra | xa-ha-ra | gurun sahara | 999999 |
+| 12032 | xa-lam | xa-lam | salam | 999999 |
+| 12033 | xa-na | xa-na | sana'a | 999999 |
+| 12034 | xa-phia | xa-phia | batu nilam | 999999 |
+| 12035 | xa-rai-ê-vô | xa-rai-ê-vô | sarajevo | 999999 |
+| 12036 | xa-tan | xa-tan | setan | 999999 |
+| 12037 | xa-tanh | xa-tanh | satin | 999999 |
+| 12038 | xa-van | xa-van | padang rumput | 999999 |
+| 12039 | xacxô | xacxô | saksofon | 999999 |
+| 12040 | xamurai | xamurai | samurai | 999999 |
+| 12041 | xanh | xanh | hijau | 898 |
+| 12042 | xanh da trời | xanh da trời | biru | 999999 |
+| 12043 | xanh lam | xanh lam | biru | 999999 |
+| 12044 | xanh lá cây | xanh lá cây | hijau | 999999 |
+| 12045 | xanh lơ | xanh lơ | nilangsuka | 999999 |
+| 12046 | xanh lục | xanh lục | hijau | 999999 |
+| 12047 | xanh ngọc | xanh ngọc | toska | 999999 |
+| 12048 | xanh nước biển | xanh nước biển | biru | 999999 |
+| 12049 | xanh pê-téc-bua | xanh pê-téc-bua | st. petersburg | 999999 |
+| 12050 | xanh thổ | xanh thổ | toska | 999999 |
+| 12051 | xcốt-len | xcốt-len | skotlandia | 999999 |
+| 12052 | xe | xe | mobil | 174 |
+| 12053 | xe ba bánh | xe ba bánh | roda tiga | 999999 |
+| 12054 | xe buýt | xe buýt | bus | 999999 |
+| 12055 | xe buýt mini | xe buýt mini | bus mini | 999999 |
+| 12056 | xe buýt điện | xe buýt điện | bus troli | 999999 |
+| 12057 | xe bán tải | xe bán tải | pikap | 999999 |
+| 12058 | xe bò | xe bò | kereta | 999999 |
+| 12059 | xe chạy điện | xe chạy điện | kendaraan listrik | 999999 |
+| 12060 | xe chữa cháy | xe chữa cháy | mobil pemadam kebakaran | 999999 |
+| 12061 | xe cút kít | xe cút kít | gerobak tangan | 999999 |
+| 12062 | xe cấp cứu | xe cấp cứu | ambulans | 999999 |
+| 12063 | xe cộ | xe cộ | kendaraan | 999999 |
+| 12064 | xe cứu hỏa | xe cứu hỏa | mobil pemadam kebakaran | 999999 |
+| 12065 | xe cứu thương | xe cứu thương | ambulans | 999999 |
+| 12066 | xe gắn máy | xe gắn máy | sepeda motor | 999999 |
+| 12067 | xe hơi | xe hơi | mobil | 999999 |
+| 12068 | xe khách | xe khách | bus jarak jauh | 999999 |
+| 12069 | xe kéo | xe kéo | angkong | 999999 |
+| 12070 | xe lam | xe lam | bajaj | 999999 |
+| 12071 | xe lăn | xe lăn | kursi roda | 999999 |
+| 12072 | xe lửa | xe lửa | kereta api | 999999 |
+| 12073 | xe lửa bọc sắt | xe lửa bọc sắt | kereta api badja | 999999 |
+| 12074 | xe máy | xe máy | sepeda motor | 999999 |
+| 12075 | xe mô tô | xe mô tô | sepeda motor | 999999 |
+| 12076 | xe ngựa | xe ngựa | kereta | 999999 |
+| 12077 | xe nâng hạ | xe nâng hạ | truk angkat susun | 999999 |
+| 12078 | xe rùa | xe rùa | gerobak tangan | 999999 |
+| 12079 | xe tay | xe tay | angkong | 999999 |
+| 12080 | xe tay ga | xe tay ga | skuter | 999999 |
+| 12081 | xe tăng | xe tăng | mobil baja | 999999 |
+| 12082 | xe tải | xe tải | truk | 999999 |
+| 12083 | xe tắc xi | xe tắc xi | taksi | 999999 |
+| 12084 | xe xcutơ | xe xcutơ | skuter | 999999 |
+| 12085 | xe xích lô | xe xích lô | bajaj | 999999 |
+| 12086 | xe ô tô | xe ô tô | mobil | 999999 |
+| 12087 | xe ôm | xe ôm | ojek | 999999 |
+| 12088 | xe điện | xe điện | mobil listrik | 999999 |
+| 12089 | xe điện bánh hơi | xe điện bánh hơi | bus troli | 999999 |
+| 12090 | xe điện đụng | xe điện đụng | hantam kendara | 999999 |
+| 12091 | xe đưa đón học sinh (buýt) | xe đưa đón học sinh (buýt) | bus | 999999 |
+| 12092 | xe đạp | xe đạp | sepeda | 999999 |
+| 12093 | xe đạp leo núi | xe đạp leo núi | sepeda gunung | 999999 |
+| 12094 | xe đạp điện | xe đạp điện | moped | 999999 |
+| 12095 | xe đạp đôi | xe đạp đôi | tandem | 999999 |
+| 12096 | xe đẩy | xe đẩy | gerobak tangan | 999999 |
+| 12097 | xe đẩy trẻ em | xe đẩy trẻ em | kereta bayi | 999999 |
+| 12098 | xe ủi | xe ủi | buldoser | 999999 |
+| 12099 | xe ủi đất | xe ủi đất | buldoser | 999999 |
+| 12100 | xe-lô | xe-lô | selo | 999999 |
+| 12101 | xem | xem | melihat | 227 |
+| 12102 | xem xét | xem xét | melihat | 999999 |
+| 12103 | xen-ti | xen-ti | senti- | 999999 |
+| 12104 | xen-ti-mét | xen-ti-mét | sentimeter | 999999 |
+| 12105 | xezi | xezi | sesium | 999999 |
+| 12106 | xi lanh | xi lanh | sillinder | 999999 |
+| 12107 | xi măng | xi măng | semen | 999999 |
+| 12108 | xi đánh giày | xi đánh giày | semir sepatu | 999999 |
+| 12109 | xi-be-ri-a | xi-be-ri-a | siberia | 999999 |
+| 12110 | xi-lanh | xi-lanh | sillinder | 999999 |
+| 12111 | xi-ren | xi-ren | sirene | 999999 |
+| 12112 | xi-ri | xi-ri | suriah | 999999 |
+| 12113 | xin | xin | minta tolong | 429 |
+| 12114 | xin chào | xin chào | selamat datang | 999999 |
+| 12115 | xin chào buổi tối | xin chào buổi tối | selamat malam | 999999 |
+| 12116 | xin chúc mừng | xin chúc mừng | selamat | 999999 |
+| 12117 | xin gọi cảnh sát | xin gọi cảnh sát | panggil polisi | 999999 |
+| 12118 | xin lỗi | xin lỗi | maaf | 999999 |
+| 12119 | xin lỗi cho hỏi | xin lỗi cho hỏi | permisi | 999999 |
+| 12120 | xin-ga-po | xin-ga-po | singapura | 999999 |
+| 12121 | xing-ga-po | xing-ga-po | singapura | 999999 |
+| 12122 | xinh | xinh | cantik | 1106 |
+| 12123 | xinh xắn | xinh xắn | cantik | 999999 |
+| 12124 | xinh đẹp | xinh đẹp | indah | 999999 |
+| 12125 | xináp | xináp | sinapsis | 999999 |
+| 12126 | xiên | xien | garpu | 4223 |
+| 12127 | xiếc | xiec | sirkus | 4344 |
+| 12128 | xiệc | xiệc | sirkus | 999999 |
+| 12129 | xlô-va-ki-a | xlô-va-ki-a | slowakia | 999999 |
+| 12130 | xlô-ven-ni-a | xlô-ven-ni-a | slovenia | 999999 |
+| 12131 | xoa | xoa | gosok | 2608 |
+| 12132 | xoa bóp | xoa bóp | pijat | 999999 |
+| 12133 | xoan | xoan | mindi | 5708 |
+| 12134 | xoay | xoay | gosok | 131 |
+| 12135 | xong | xong | matang | 856 |
+| 12136 | xong rồi | xong rồi | lalu | 999999 |
+| 12137 | xoài | xoài | pohon mangga | 3512 |
+| 12138 | xoá | xoá | hapus | 3481 |
+| 12139 | xoáy nghịch | xoáy nghịch | antisiklon | 999999 |
+| 12140 | xoáy thuận nhiệt đới | xoáy thuận nhiệt đới | siklon tropis | 999999 |
+| 12141 | xoạc | xoạc | ngentot | 999999 |
+| 12142 | xoắn ốc | xoắn ốc | pilin | 999999 |
+| 12143 | xpút-nhích | xpút-nhích | sputnik | 999999 |
+| 12144 | xta lin | xta lin | stalin | 999999 |
+| 12145 | xteoit | xteoit | steroid | 999999 |
+| 12146 | xtốc-khôm | xtốc-khôm | stockholm | 999999 |
+| 12147 | xu chiêng | xu chiêng | kutang | 999999 |
+| 12148 | xu hướng tình dục | xu hướng tình dục | orientasi seksual | 999999 |
+| 12149 | xu thế | xu thế | kecenderungan | 999999 |
+| 12150 | xu-chiêng | xu-chiêng | kutang | 999999 |
+| 12151 | xu-ri-nam | xu-ri-nam | suriname | 999999 |
+| 12152 | xu-va | xu-va | suva | 999999 |
+| 12153 | xu-đăng | xu-đăng | sudan | 999999 |
+| 12154 | xua đuổi | xua đuổi | mengabaikan | 999999 |
+| 12155 | xun-tan | xun-tan | sultan | 999999 |
+| 12156 | xung đột | xung đột | konflik | 999999 |
+| 12157 | xung đột lợi ích | xung đột lợi ích | konflik kepentingan | 999999 |
+| 12158 | xuyên qua | xuyên qua | lewat | 999999 |
+| 12159 | xuân | xuân | musim semi | 737 |
+| 12160 | xuất | xuất | datang | 115 |
+| 12161 | xuất hiện | xuất hiện | kenampakan | 999999 |
+| 12162 | xuất khẩu | xuất khẩu | mengekspor | 999999 |
+| 12163 | xuất sắc | xuất sắc | unggul | 999999 |
+| 12164 | xuất tinh | xuất tinh | crot | 999999 |
+| 12165 | xuất tinh sớm | xuất tinh sớm | ejakulasi prematur | 999999 |
+| 12166 | xuống | xuong | turun | 477 |
+| 12167 | xuống xe | xuống xe | turun | 999999 |
+| 12168 | xuồng | xuồng | sekop | 3965 |
+| 12169 | xuồng ba lá | xuồng ba lá | sampan | 999999 |
+| 12170 | xuồng cứu sinh | xuồng cứu sinh | sekoci | 999999 |
+| 12171 | xy-ri | xy-ri | suriah | 999999 |
+| 12172 | xà beng | xà beng | linggis | 999999 |
+| 12173 | xà bông | xà bông | sabun | 999999 |
+| 12174 | xà cừ | xà cừ | indung mutiara | 999999 |
+| 12175 | xà phòng | xà phòng | sabun | 999999 |
+| 12176 | xà rông | xà rông | sarung | 999999 |
+| 12177 | xào | xào | gongseng | 4171 |
+| 12178 | xá lị | xá lị | sarira | 999999 |
+| 12179 | xá lợi | xá lợi | sarira | 999999 |
+| 12180 | xá tội | xá tội | grasi | 999999 |
+| 12181 | xá xíu | xá xíu | babi panggang merah | 999999 |
+| 12182 | xá xị | xá xị | rutbir | 999999 |
+| 12183 | xác | xác | mayat | 379 |
+| 12184 | xác minh | xác minh | membuktikan | 999999 |
+| 12185 | xác nhận | xác nhận | membuktikan | 999999 |
+| 12186 | xác suất | xác suất | probabilitas | 999999 |
+| 12187 | xác thịt | xác thịt | sensual | 999999 |
+| 12188 | xác thực | xác thực | membuktikan | 999999 |
+| 12189 | xác đáng | xác đáng | akurat | 999999 |
+| 12190 | xác ướp | xác ướp | mumi | 999999 |
+| 12191 | xâm chiếm | xâm chiếm | menginvasi | 999999 |
+| 12192 | xâm lăng | xâm lăng | menginvasi | 999999 |
+| 12193 | xâm lược | xâm lược | agresi | 999999 |
+| 12194 | xâm phạm | xâm phạm | menyusup | 999999 |
+| 12195 | xâu | xau | benang | 5154 |
+| 12196 | xây | xây | membangun | 460 |
+| 12197 | xây dựng | xây dựng | membangun | 999999 |
+| 12198 | xây dựng lại | xây dựng lại | membangun ulang | 999999 |
+| 12199 | xây lại | xây lại | membangun ulang | 999999 |
+| 12200 | xã | xã | komune | 228 |
+| 12201 | xã hội | xã hội | publik | 999999 |
+| 12202 | xã hội chủ nghĩa | xã hội chủ nghĩa | sosialistis | 999999 |
+| 12203 | xã hội dân sự | xã hội dân sự | masyarakat sipil | 999999 |
+| 12204 | xã hội học | xã hội học | sosiologi | 999999 |
+| 12205 | xã hội đen | xã hội đen | mafia | 999999 |
+| 12206 | xã luận | xã luận | editorial | 999999 |
+| 12207 | xé | xé | robek | 2555 |
+| 12208 | xéc-bi | xéc-bi | serbia | 999999 |
+| 12209 | xéo | xéo | pergi! | 4898 |
+| 12210 | xét nghiệm máu | xét nghiệm máu | uji darah | 999999 |
+| 12211 | xét xử | xét xử | hakim | 999999 |
+| 12212 | xê-nê-gan | xê-nê-gan | senegal | 999999 |
+| 12213 | xê-ri | xê-ri | cerbung | 999999 |
+| 12214 | xê-un | xê-un | seoul | 999999 |
+| 12215 | xêzi | xêzi | sesium | 999999 |
+| 12216 | xì | xi | as | 2178 |
+| 12217 | xì dầu | xì dầu | kecap | 999999 |
+| 12218 | xì mũi | xì mũi | melesit | 999999 |
+| 12219 | xì-gà | xì-gà | cerutu | 999999 |
+| 12220 | xì-trét | xì-trét | stres | 999999 |
+| 12221 | xí bệt | xí bệt | toilet | 999999 |
+| 12222 | xí nghiệp | xí nghiệp | perusahaan | 999999 |
+| 12223 | xích | xich | rantai | 1691 |
+| 12224 | xích hải | xích hải | laut merah | 999999 |
+| 12225 | xích lô | xích lô | bajaj | 999999 |
+| 12226 | xích đu | xích đu | bandul | 999999 |
+| 12227 | xích đạo | xích đạo | khatulistiwa | 999999 |
+| 12228 | xít ta lin | xít ta lin | stalin | 999999 |
+| 12229 | xíu mại | xíu mại | siomai | 999999 |
+| 12230 | xóa | xoa | menghapus | 1507 |
+| 12231 | xóm | xóm | desa | 1708 |
+| 12232 | xóm ma quỷ | xóm ma quỷ | kota hantu | 999999 |
+| 12233 | xô | xô | ember | 1675 |
+| 12234 | xô viết | xô viết | badan | 999999 |
+| 12235 | xô viết hóa | xô viết hóa | sovietisasi | 999999 |
+| 12236 | xô-lô-môn | xô-lô-môn | kepulauan solomon | 999999 |
+| 12237 | xô-ma-li | xô-ma-li | somalia | 999999 |
+| 12238 | xô-pha | xô-pha | sofa | 999999 |
+| 12239 | xô-phi-a | xô-phi-a | sofia | 999999 |
+| 12240 | xông khói | xông khói | asap | 999999 |
+| 12241 | xù xi | xù xi | gunting, batu, kertas | 999999 |
+| 12242 | xúc giác | xúc giác | sentuhan | 999999 |
+| 12243 | xúc phạm | xúc phạm | menyinggung | 999999 |
+| 12244 | xúc xích | xúc xích | sosis | 999999 |
+| 12245 | xúi bẩy | xúi bẩy | abet | 999999 |
+| 12246 | xúi giục | xúi giục | abet | 999999 |
+| 12247 | xúp | xúp | sup | 8537 |
+| 12248 | xăm | xăm | tato | 2154 |
+| 12249 | xăng | xang | bensin | 1843 |
+| 12250 | xăng-ti | xăng-ti | senti- | 999999 |
+| 12251 | xăng-ti-mét | xăng-ti-mét | sentimeter | 999999 |
+| 12252 | xăng-uých | xăng-uých | roti apit | 999999 |
+| 12253 | xăng-đuých | xăng-đuých | roti apit | 999999 |
+| 12254 | xơ | xơ | biarawati | 2779 |
+| 12255 | xơ gan | xơ gan | sirosis | 999999 |
+| 12256 | xơ vữa động mạch | xơ vữa động mạch | arteriosklerosis | 999999 |
+| 12257 | xơ-na-go-ra | xơ-na-go-ra | montenegro | 999999 |
+| 12258 | xơ-un | xơ-un | seoul | 999999 |
+| 12259 | xơi | xoi | makan | 7590 |
+| 12260 | xưa | xưa | mantan | 1281 |
+| 12261 | xưng tội | xưng tội | pengakuan | 999999 |
+| 12262 | xương | xuong | tulang | 983 |
+| 12263 | xương bánh chè | xương bánh chè | tempurung lutut | 999999 |
+| 12264 | xương bả vai | xương bả vai | tulang belikat | 999999 |
+| 12265 | xương chày | xương chày | tulang kering | 999999 |
+| 12266 | xương chậu | xương chậu | tulang pinggang | 999999 |
+| 12267 | xương cụt | xương cụt | tulang sulbi | 999999 |
+| 12268 | xương hàm | xương hàm | rahang | 999999 |
+| 12269 | xương quai xanh | xương quai xanh | tulang selangka | 999999 |
+| 12270 | xương quay | xương quay | radius | 999999 |
+| 12271 | xương sên | xương sên | mata kaki | 999999 |
+| 12272 | xương sườn | xương sườn | rusuk | 999999 |
+| 12273 | xương sống | xương sống | spina | 999999 |
+| 12274 | xương thang | xương thang | trapesium | 999999 |
+| 12275 | xương đe | xương đe | tulang landasan | 999999 |
+| 12276 | xương đòn | xương đòn | tulang selangka | 999999 |
+| 12277 | xương đùi | xương đùi | tulang paha | 999999 |
+| 12278 | xương ống chân | xương ống chân | tulang kering | 999999 |
+| 12279 | xương ức | xương ức | tulang dada | 999999 |
+| 12280 | xướng danh | xướng danh | menunjuk | 999999 |
+| 12281 | xường xám | xường xám | congsam | 999999 |
+| 12282 | xưởng | xưởng | bengkel | 1540 |
+| 12283 | xưởng đóng tàu | xưởng đóng tàu | galangan | 999999 |
+| 12284 | xưởng đúc tiền | xưởng đúc tiền | mint | 999999 |
+| 12285 | xạ hương | xạ hương | kesturi | 999999 |
+| 12286 | xạ thủ | xạ thủ | pemanah | 999999 |
+| 12287 | xạ thủ bắn tỉa | xạ thủ bắn tỉa | penembak runduk | 999999 |
+| 12288 | xả | xa | siram | 2360 |
+| 12289 | xảy ra | xảy ra | terjadi | 999999 |
+| 12290 | xảy đến | xảy đến | terjadi | 999999 |
+| 12291 | xấc láo | xấc láo | kurang ajar | 999999 |
+| 12292 | xấc xược | xấc xược | kurang ajar | 999999 |
+| 12293 | xấu | xau | jelek | 934 |
+| 12294 | xấu hổ | xấu hổ | memalukan | 999999 |
+| 12295 | xấu xa | xấu xa | kotor | 999999 |
+| 12296 | xấu xí | xấu xí | odoh | 999999 |
+| 12297 | xập xí xập ngầu | xập xí xập ngầu | selingkuh | 999999 |
+| 12298 | xắc xô | xắc xô | saksofon | 999999 |
+| 12299 | xẻ | xe | belah | 3439 |
+| 12300 | xẻng | xẻng | sekop | 7240 |
+| 12301 | xế hộp | xế hộp | kecil | 999999 |
+| 12302 | xếp | xep | mengatur | 780 |
+| 12303 | xếp (chữ) | xếp (chữ) | memperkenalkan | 999999 |
+| 12304 | xếp nối đuôi | xếp nối đuôi | antre | 999999 |
+| 12305 | xỉn | xin | mabuk | 3627 |
+| 12306 | xỉu | xiu | pingsan | 3740 |
+| 12307 | xịt nước thơm (vào | xịt nước thơm (vào | semerbak | 999999 |
+| 12308 | xỏ | xo | benang | 4346 |
+| 12309 | xốt | xot | saus | 5901 |
+| 12310 | xới | xới | baring | 123 |
+| 12311 | xờ | xờ | mantan | 999999 |
+| 12312 | xờ mạnh | xờ mạnh | es | 999999 |
+| 12313 | xờ nhẹ | xờ nhẹ | mantan | 999999 |
+| 12314 | xờ nặng | xờ nặng | es | 999999 |
+| 12315 | xứ | xu | dari | 974 |
+| 12316 | xứ gan | xứ gan | wales | 999999 |
+| 12317 | xứ wales | xứ wales | wales | 999999 |
+| 12318 | xử lí dữ liệu | xử lí dữ liệu | pengolahan data | 999999 |
+| 12319 | y chứng đau lưng | y chứng đau lưng | nyeri punggung | 999999 |
+| 12320 | y học cổ truyền | y học cổ truyền | obat tradisional | 999999 |
+| 12321 | y học hạt nhân | y học hạt nhân | kedokteran nuklir | 999999 |
+| 12322 | y lãng | y lãng | iran | 999999 |
+| 12323 | y như đúc | y như đúc | pinang dibelah dua | 999999 |
+| 12324 | y pha nho | y pha nho | spanyol | 999999 |
+| 12325 | y phục | y phục | kostum | 999999 |
+| 12326 | y sinh | y sinh | dokter | 999999 |
+| 12327 | y tá | y tá | perawat | 999999 |
+| 12328 | y tế | y tế | layanan kesehatan | 999999 |
+| 12329 | y viện | y viện | rumah sakit | 999999 |
+| 12330 | y-sơ-ra-ên | y-sơ-ra-ên | israel | 999999 |
+| 12331 | y-ê-men | y-ê-men | yaman | 999999 |
+| 12332 | yacôbê | yacôbê | yakub | 999999 |
+| 12333 | yavê | yavê | yahwe | 999999 |
+| 12334 | yoc-tô | yoc-tô | yokto- | 999999 |
+| 12335 | yuse | yuse | yusuf | 999999 |
+| 12336 | yên | yen | yen | 594 |
+| 12337 | yên cương | yên cương | kekang | 999999 |
+| 12338 | yên nghỉ | yên nghỉ | beristirahat dalam damai | 999999 |
+| 12339 | yên tĩnh | yên tĩnh | kedamaian | 999999 |
+| 12340 | yên xe | yên xe | daging pelana | 999999 |
+| 12341 | yêu | yeu | cinta | 163 |
+| 12342 | yêu cầu | yêu cầu | minta | 999999 |
+| 12343 | yêu dấu | yêu dấu | tercinta | 999999 |
+| 12344 | yêu ma | yêu ma | siluman | 999999 |
+| 12345 | yêu nước | yêu nước | patriotik | 999999 |
+| 12346 | yêu quý | yêu quý | tercinta | 999999 |
+| 12347 | yêu thuật | yêu thuật | sihir | 999999 |
+| 12348 | yêu tinh | yêu tinh | peri | 999999 |
+| 12349 | yóc-tô | yóc-tô | yokto- | 999999 |
+| 12350 | yô-ta | yô-ta | yota- | 999999 |
+| 12351 | yếm dãi | yếm dãi | oto | 999999 |
+| 12352 | yếm thắng thuật | yếm thắng thuật | jimat | 999999 |
+| 12353 | yếm thắng vật | yếm thắng vật | jimat | 999999 |
+| 12354 | yến | yen | walet | 2062 |
+| 12355 | yến sào | yến sào | sarang burung walet | 999999 |
+| 12356 | yến tiệc | yến tiệc | pesta | 999999 |
+| 12357 | yết | yết | kiriman | 2556 |
+| 12358 | yếu | yeu | lemah | 437 |
+| 12359 | yếu tố | yếu tố | faktor | 999999 |
+| 12360 | yểu | yeu | prematur | 5709 |
+| 12361 | zacaria | zacaria | zakharia | 999999 |
+| 12362 | zakat | zakat | zakat | 999999 |
+| 12363 | zealand | zealand | sjælland | 2755 |
+| 12364 | zep-tô | zep-tô | zepto- | 999999 |
+| 12365 | zom-bi | zom-bi | zombi | 999999 |
+| 12366 | zom-by | zom-by | zombi | 999999 |
+| 12367 | zép-tô | zép-tô | zepto- | 999999 |
+| 12368 | zê-ta | zê-ta | zeta- | 999999 |
+| 12369 | zêrô | zêrô | nol | 999999 |
+| 12370 | à này | à này | ngomong ngomong | 999999 |
+| 12371 | á | á | asia | 999999 |
+| 12372 | á châu | á châu | asia | 999999 |
+| 12373 | á căn đình | á căn đình | argentina | 999999 |
+| 12374 | á phiện | á phiện | apiun | 999999 |
+| 12375 | á quân | á quân | juara kedua | 999999 |
+| 12376 | á rập | á rập | arabik | 999999 |
+| 12377 | á thiên | á thiên | athena | 999999 |
+| 12378 | á thần | á thần | setengah dewa | 999999 |
+| 12379 | á tế á | á tế á | asia | 999999 |
+| 12380 | á đông | á đông | asia timur | 999999 |
+| 12381 | á đù | á đù | sialan | 999999 |
+| 12382 | ác | ac | jahat | 1227 |
+| 12383 | ác chú | ác chú | kutuk | 999999 |
+| 12384 | ác dâm | ác dâm | sadisme | 999999 |
+| 12385 | ác giả ác báo | ác giả ác báo | siapa menabur angin, akan menuai badai | 999999 |
+| 12386 | ác kiến | ác kiến | prasangka | 999999 |
+| 12387 | ác ma | ác ma | iblis | 999999 |
+| 12388 | ác mộng | ác mộng | mimpi buruk | 999999 |
+| 12389 | ác quỷ | ác quỷ | siluman | 999999 |
+| 12390 | ác thần | ác thần | iblis | 999999 |
+| 12391 | ác-hen-ti-na | ác-hen-ti-na | argentina | 999999 |
+| 12392 | ác-mê-ni-a | ác-mê-ni-a | armenia | 999999 |
+| 12393 | ách | ách | kuk | 4225 |
+| 12394 | ách tắc giao thông | ách tắc giao thông | kemacetan | 999999 |
+| 12395 | ái nhi | ái nhi | pedofilia | 999999 |
+| 12396 | ái nhĩ lan | ái nhĩ lan | irlandia | 999999 |
+| 12397 | ái quốc | ái quốc | patriotik | 999999 |
+| 12398 | ái tình | ái tình | cinta | 999999 |
+| 12399 | ái ân | ái ân | bercinta | 999999 |
+| 12400 | ám sát | ám sát | pembunuhan | 999999 |
+| 12401 | ám tiêu | ám tiêu | terumbu | 999999 |
+| 12402 | ám tả | ám tả | dikte | 999999 |
+| 12403 | ám ảnh sợ | ám ảnh sợ | fobia | 999999 |
+| 12404 | án | án | vonis | 492 |
+| 12405 | án lệ | án lệ | preseden | 999999 |
+| 12406 | án tử hình | án tử hình | hukuman mati | 999999 |
+| 12407 | áng | áng | ayah | 4441 |
+| 12408 | ánh | ánh | cahaya | 912 |
+| 12409 | ánh nắng | ánh nắng | sinar matahari | 999999 |
+| 12410 | ánh sao | ánh sao | sinar bintang | 999999 |
+| 12411 | ánh sáng | ánh sáng | cahaya | 999999 |
+| 12412 | ánh sáng mặt trời | ánh sáng mặt trời | sinar matahari | 999999 |
+| 12413 | ánh sáng trái đất | ánh sáng trái đất | cahaya bumi | 999999 |
+| 12414 | ánh trăng | ánh trăng | cahaya bulan | 999999 |
+| 12415 | ánh xạ | ánh xạ | peta | 999999 |
+| 12416 | áo | ao | baju | 615 |
+| 12417 | áo bành tô | áo bành tô | mantel | 999999 |
+| 12418 | áo gi lê | áo gi lê | rompi | 999999 |
+| 12419 | áo gi-lê | áo gi-lê | rompi | 999999 |
+| 12420 | áo giáp | áo giáp | zirah | 999999 |
+| 12421 | áo khoác | áo khoác | mantel | 999999 |
+| 12422 | áo len | áo len | switer | 999999 |
+| 12423 | áo mai ô | áo mai ô | baju sangkut | 999999 |
+| 12424 | áo may ô | áo may ô | baju sangkut | 999999 |
+| 12425 | áo môn | áo môn | makau | 999999 |
+| 12426 | áo mưa | áo mưa | kondom | 999999 |
+| 12427 | áo pu-lơ-vơ | áo pu-lơ-vơ | switer | 999999 |
+| 12428 | áo săng-đay | áo săng-đay | switer | 999999 |
+| 12429 | áo sơ mi | áo sơ mi | baju | 999999 |
+| 12430 | áo thun | áo thun | kaus | 999999 |
+| 12431 | áo tây | áo tây | jas | 999999 |
+| 12432 | áo tắm hai mảnh | áo tắm hai mảnh | bikini | 999999 |
+| 12433 | áo vét | áo vét | jas | 999999 |
+| 12434 | áo vét tông | áo vét tông | jaket | 999999 |
+| 12435 | áo địa lợi | áo địa lợi | austria | 999999 |
+| 12436 | áp dụng | áp dụng | permintaan | 999999 |
+| 12437 | áp kế | áp kế | barometer | 999999 |
+| 12438 | áp lực | áp lực | tekanan | 999999 |
+| 12439 | áp phích | áp phích | poster | 999999 |
+| 12440 | áp thấp | áp thấp | depresi | 999999 |
+| 12441 | áp-ga-ni-xtan | áp-ga-ni-xtan | afghanistan | 999999 |
+| 12442 | áp-xe | áp-xe | abses | 999999 |
+| 12443 | át | at | as | 3791 |
+| 12444 | át-lát | át-lát | atlas | 999999 |
+| 12445 | âm | am | negatif | 401 |
+| 12446 | âm chắt | âm chắt | mengeklik | 999999 |
+| 12447 | âm cực | âm cực | katode | 999999 |
+| 12448 | âm giai | âm giai | tangga nada | 999999 |
+| 12449 | âm hạch | âm hạch | kelentit | 999999 |
+| 12450 | âm học | âm học | akustika | 999999 |
+| 12451 | âm mút | âm mút | mengeklik | 999999 |
+| 12452 | âm mưu | âm mưu | berkomplot | 999999 |
+| 12453 | âm nhạc | âm nhạc | musik | 999999 |
+| 12454 | âm nhạc cổ điển | âm nhạc cổ điển | musik klasik | 999999 |
+| 12455 | âm nhạc dân gian | âm nhạc dân gian | lagu rakyat | 999999 |
+| 12456 | âm nhạc học | âm nhạc học | musikologi | 999999 |
+| 12457 | âm phù | âm phù | not | 999999 |
+| 12458 | âm sắc | âm sắc | nada | 999999 |
+| 12459 | âm thanh | âm thanh | bunyi | 999999 |
+| 12460 | âm thoa | âm thoa | garpu tala | 999999 |
+| 12461 | âm tiết | âm tiết | suku kata | 999999 |
+| 12462 | âm tần | âm tần | audio | 999999 |
+| 12463 | âm u | âm u | mendung | 999999 |
+| 12464 | âm vật | âm vật | kelentit | 999999 |
+| 12465 | âm vị | âm vị | fonologi | 999999 |
+| 12466 | âm vị học | âm vị học | fonologi | 999999 |
+| 12467 | âm điệu | âm điệu | melodi | 999999 |
+| 12468 | âm đạo | âm đạo | vagina | 999999 |
+| 12469 | âm ấm | âm ấm | hangat-hangat | 999999 |
+| 12470 | âm ỉ | âm ỉ | laten | 999999 |
+| 12471 | âu | au | eropa | 805 |
+| 12472 | âu châu hóa | âu châu hóa | eropaisasi | 999999 |
+| 12473 | âu hóa | âu hóa | eropaisasi | 999999 |
+| 12474 | âu kim | âu kim | euro | 999999 |
+| 12475 | âu phục | âu phục | setelan | 999999 |
+| 12476 | é | é | kemangi | 999999 |
+| 12477 | én | én | menelan | 6790 |
+| 12478 | ép | ép | remas | 1379 |
+| 12479 | ét | ét | es | 999999 |
+| 12480 | ét-xoa-ti-ni | ét-xoa-ti-ni | eswatini | 999999 |
+| 12481 | ê-cu-a-đo | ê-cu-a-đo | ekuador | 999999 |
+| 12482 | ê-cút-tơ | ê-cút-tơ | penyuara kuping | 999999 |
+| 12483 | ê-cốt | ê-cốt | skotlandia | 999999 |
+| 12484 | ê-dê-ki-en | ê-dê-ki-en | yehezkiel | 999999 |
+| 12485 | ê-léc-trông | ê-léc-trông | elektron | 999999 |
+| 12486 | ê-ri-tơ-rê-a | ê-ri-tơ-rê-a | eritrea | 999999 |
+| 12487 | ê-rê-van | ê-rê-van | yerevan | 999999 |
+| 12488 | ê-sai | ê-sai | yesaya | 999999 |
+| 12489 | ê-ti-ô-pi-a | ê-ti-ô-pi-a | etiopia | 999999 |
+| 12490 | ê-tô | ê-tô | ragum | 999999 |
+| 12491 | ê-va | ê-va | hawa | 999999 |
+| 12492 | ê-xa | ê-xa | eksa- | 999999 |
+| 12493 | ê-xoa-ti-ni | ê-xoa-ti-ni | eswatini | 999999 |
+| 12494 | ê-xê-chi-ên | ê-xê-chi-ên | yehezkiel | 999999 |
+| 12495 | ê-đin-brơ | ê-đin-brơ | edinburgh | 999999 |
+| 12496 | ê-đíp | ê-đíp | oidipus | 999999 |
+| 12497 | êmia | êmia | emir | 999999 |
+| 12498 | ích | ich | mantan | 975 |
+| 12499 | ích kỷ | ích kỷ | egoistis | 999999 |
+| 12500 | ít | it | sedikit | 478 |
+| 12501 | ít khi | ít khi | jarang | 999999 |
+| 12502 | ít nhất | ít nhất | minimal | 999999 |
+| 12503 | ít-ra-en | ít-ra-en | israel | 999999 |
+| 12504 | ò ó o | ò ó o | kukuruyuk | 999999 |
+| 12505 | ó | ó | sikep | 999999 |
+| 12506 | ó cá | ó cá | elang tiram | 999999 |
+| 12507 | óc | óc | otak | 1797 |
+| 12508 | óc nóc | óc nóc | berudu | 999999 |
+| 12509 | óc sáng tạo | óc sáng tạo | kreativitas | 999999 |
+| 12510 | ói | ói | memuntahkan | 4681 |
+| 12511 | ót | ót | kuduk | 999999 |
+| 12512 | ô | o | payung | 9987 |
+| 12513 | ô khắc lan | ô khắc lan | ukraina | 999999 |
+| 12514 | ô kê | ô kê | oke | 999999 |
+| 12515 | ô liu | ô liu | zaitun | 999999 |
+| 12516 | ô nhục | ô nhục | memalukan | 999999 |
+| 12517 | ô ten | ô ten | hotel | 999999 |
+| 12518 | ô tô | ô tô | mobil | 999999 |
+| 12519 | ô tô buýt | ô tô buýt | bus | 999999 |
+| 12520 | ô tô điện | ô tô điện | mobil listrik | 999999 |
+| 12521 | ô-lim-pích | ô-lim-pích | olimpiade | 999999 |
+| 12522 | ô-man | ô-man | oman | 999999 |
+| 12523 | ô-xman | ô-xman | usmaniyah | 999999 |
+| 12524 | ô-xtrây-li-a | ô-xtrây-li-a | australia | 999999 |
+| 12525 | ô-đờ-cô-lôn | ô-đờ-cô-lôn | eau de cologne | 999999 |
+| 12526 | ôi | oi | basi | 2501 |
+| 12527 | ôi giời ơi | ôi giời ơi | astaga | 999999 |
+| 12528 | ôi trời ơi | ôi trời ơi | astaga | 999999 |
+| 12529 | ôi trời! | ôi trời! | hai | 999999 |
+| 12530 | ôm | ôm | memeluk | 1519 |
+| 12531 | ôm ấp | ôm ấp | berpelukan | 999999 |
+| 12532 | ôm ấp hôn hít ai | ôm ấp hôn hít ai | bercinta | 999999 |
+| 12533 | ông | ông | laki-laki | 45 |
+| 12534 | ông chủ | ông chủ | bos | 999999 |
+| 12535 | ông cố | ông cố | kakek buyut | 999999 |
+| 12536 | ông già | ông già | pak tua | 999999 |
+| 12537 | ông già noel | ông già noel | sinterklas | 999999 |
+| 12538 | ông già nô en | ông già nô en | sinterklas | 999999 |
+| 12539 | ông già santa | ông già santa | sinterklas | 999999 |
+| 12540 | ông thương cháu | ông thương cháu | aku sayang kamu | 999999 |
+| 12541 | ông ấy | ông ấy | dia | 999999 |
+| 12542 | ôt-tôman | ôt-tôman | usmaniyah | 999999 |
+| 12543 | ôxy | ôxy | oksigen | 4443 |
+| 12544 | ôông | ôông | kakek | 999999 |
+| 12545 | ú tim | ú tim | bersurukan | 999999 |
+| 12546 | ú òa | ú òa | ci-luk-ba | 999999 |
+| 12547 | úc | uc | australia | 1380 |
+| 12548 | úc châu | úc châu | australia | 999999 |
+| 12549 | úc đại lợi | úc đại lợi | australia | 999999 |
+| 12550 | úi da | úi da | aduh | 999999 |
+| 12551 | úm | úm | aum | 999999 |
+| 12552 | úp | úp | rentan | 3300 |
+| 12553 | út | út | anak bungsu | 2404 |
+| 12554 | ý | ý | itali | 999999 |
+| 12555 | ý chí | ý chí | kehendak | 999999 |
+| 12556 | ý hệ | ý hệ | ideologi | 999999 |
+| 12557 | ý kiến | ý kiến | opini | 999999 |
+| 12558 | ý nghĩa | ý nghĩa | makna | 999999 |
+| 12559 | ý nguyện | ý nguyện | doa | 999999 |
+| 12560 | ý niệm | ý niệm | ide | 999999 |
+| 12561 | ý thức | ý thức | kesadaran | 999999 |
+| 12562 | ý thức hệ | ý thức hệ | ideologi | 999999 |
+| 12563 | ý tưởng | ý tưởng | titik | 999999 |
+| 12564 | ý vị | ý vị | arti | 999999 |
+| 12565 | ý đại lợi | ý đại lợi | itali | 999999 |
+| 12566 | ý định | ý định | ide | 999999 |
+| 12567 | ămpun | ămpun | ampul | 999999 |
+| 12568 | ăn | an | makan | 150 |
+| 12569 | ăn cơm | ăn cơm | makan | 999999 |
+| 12570 | ăn cơm chưa? | ăn cơm chưa? | apa kabar | 999999 |
+| 12571 | ăn cơm chửa? (thanh hóa) | ăn cơm chửa? (thanh hóa) | apa kabar | 999999 |
+| 12572 | ăn cắp | ăn cắp | mencuri | 999999 |
+| 12573 | ăn khớp | ăn khớp | menyetujui | 999999 |
+| 12574 | ăn lồn | ăn lồn | jilmek | 999999 |
+| 12575 | ăn mày | ăn mày | pengemis | 999999 |
+| 12576 | ăn mùn bã | ăn mùn bã | detritivor | 999999 |
+| 12577 | ăn mảnh | ăn mảnh | cahaya bulan | 999999 |
+| 12578 | ăn ngon miệng | ăn ngon miệng | menikmati | 999999 |
+| 12579 | ăn ngon nhé | ăn ngon nhé | selamat makan | 999999 |
+| 12580 | ăn nào | ăn nào | selamat makan | 999999 |
+| 12581 | ăn nằm với ai | ăn nằm với ai | bercinta | 999999 |
+| 12582 | ăn sáng | ăn sáng | sarap | 999999 |
+| 12583 | ăn thịt đồng loại | ăn thịt đồng loại | kanibalisme | 999999 |
+| 12584 | ăn trưa | ăn trưa | makan siang | 999999 |
+| 12585 | ăn tối | ăn tối | makan malam | 999999 |
+| 12586 | ăn xin | ăn xin | mengemis | 999999 |
+| 12587 | ăn được | ăn được | bisa dimakan | 999999 |
+| 12588 | ăng ten | ăng ten | antena | 999999 |
+| 12589 | ăng-ca-ra | ăng-ca-ra | ankara | 999999 |
+| 12590 | ăng-co vát | ăng-co vát | angkor wat | 999999 |
+| 12591 | ăng-gô-la | ăng-gô-la | angola | 999999 |
+| 12592 | ăng-ten | ăng-ten | antena | 999999 |
+| 12593 | ăngten | ăngten | antena | 999999 |
+| 12594 | đa | đa | beringin | 563 |
+| 12595 | đa dạng sinh học | đa dạng sinh học | biodiversitas | 999999 |
+| 12596 | đa giác | đa giác | poligon | 999999 |
+| 12597 | đa ngôn ngữ | đa ngôn ngữ | multibahasa | 999999 |
+| 12598 | đa não hà | đa não hà | donau | 999999 |
+| 12599 | đa số | đa số | mayoritas | 999999 |
+| 12600 | đa ta | đa ta | data | 999999 |
+| 12601 | đa tạ | đa tạ | terima kasih banyak | 999999 |
+| 12602 | đa văn hóa | đa văn hóa | multikultural | 999999 |
+| 12603 | đa ái | đa ái | poliamori | 999999 |
+| 12604 | đa đảo | đa đảo | polinesia | 999999 |
+| 12605 | đa-mát | đa-mát | damaskus | 999999 |
+| 12606 | đa-vít | đa-vít | daud | 999999 |
+| 12607 | đai an toàn | đai an toàn | sabuk pengaman | 999999 |
+| 12608 | đam mê | đam mê | gairah | 999999 |
+| 12609 | đan | đan | menenun | 1541 |
+| 12610 | đan mạch | đan mạch | denmark | 999999 |
+| 12611 | đan sĩ | đan sĩ | rahib | 999999 |
+| 12612 | đan viện | đan viện | biara | 999999 |
+| 12613 | đang | đang | sedang | 93 |
+| 12614 | đao phủ | đao phủ | algojo | 999999 |
+| 12615 | đau | đau | sakit | 527 |
+| 12616 | đau bụng kinh | đau bụng kinh | dismenorea | 999999 |
+| 12617 | đau dạ dày | đau dạ dày | sakit perut | 999999 |
+| 12618 | đau lưng dưới | đau lưng dưới | nyeri punggung | 999999 |
+| 12619 | đau răng | đau răng | sakit gigi | 999999 |
+| 12620 | đen | đen | hitam | 772 |
+| 12621 | đen kịt | đen kịt | hitam legam | 999999 |
+| 12622 | đen thui | đen thui | hitam | 999999 |
+| 12623 | đi | đi | berjalan | 62 |
+| 12624 | đi bầu | đi bầu | pemungutan suara | 999999 |
+| 12625 | đi bộ | đi bộ | jalan | 999999 |
+| 12626 | đi chiến dịch | đi chiến dịch | kampanye | 999999 |
+| 12627 | đi dạo | đi dạo | jalan-jalan | 999999 |
+| 12628 | đi giường | đi giường | ranjang | 999999 |
+| 12629 | đi mua hàng | đi mua hàng | toko | 999999 |
+| 12630 | đi ngủ | đi ngủ | ranjang | 999999 |
+| 12631 | đi qua | đi qua | silang | 999999 |
+| 12632 | đi thiện nguyện | đi thiện nguyện | sukarelawan | 999999 |
+| 12633 | đi thuyền | đi thuyền | layar | 999999 |
+| 12634 | đi thăm | đi thăm | kunjung | 999999 |
+| 12635 | đi tiêu | đi tiêu | beol | 999999 |
+| 12636 | đi tình nguyện | đi tình nguyện | sukarelawan | 999999 |
+| 12637 | đi vào | đi vào | masuk | 999999 |
+| 12638 | đi văng | đi văng | sofa | 999999 |
+| 12639 | đi xe đạp | đi xe đạp | sepeda | 999999 |
+| 12640 | đi ỉa | đi ỉa | beol | 999999 |
+| 12641 | đi-văng | đi-văng | sofa | 999999 |
+| 12642 | đinh | đinh | paku | 1312 |
+| 12643 | đinh ba | đinh ba | trisula | 999999 |
+| 12644 | đinh ghim | đinh ghim | jarum pentol | 999999 |
+| 12645 | đinh hương | đinh hương | cengkih | 999999 |
+| 12646 | đinh thúc ngựa | đinh thúc ngựa | taji | 999999 |
+| 12647 | điên | điên | gila | 1752 |
+| 12648 | điên rồ | điên rồ | gila | 999999 |
+| 12649 | điêu khắc | điêu khắc | seni pahat | 999999 |
+| 12650 | điôt | điôt | diode | 999999 |
+| 12651 | điôxít cacbon | điôxít cacbon | karbon | 999999 |
+| 12652 | điếc | điếc | tuli | 3828 |
+| 12653 | điếm | điếm | pekerja seks komersial | 3513 |
+| 12654 | điếu | điếu | cangklong | 2988 |
+| 12655 | điếu thuốc lá | điếu thuốc lá | rokok | 999999 |
+| 12656 | điếu tẩu | điếu tẩu | cangklong | 999999 |
+| 12657 | điều | điều | hal | 54 |
+| 12658 | điều bí mật | điều bí mật | rahasia | 999999 |
+| 12659 | điều chế tín hiệu | điều chế tín hiệu | modulasi | 999999 |
+| 12660 | điều chỉnh | điều chỉnh | mengoprek | 999999 |
+| 12661 | điều chỉnh tiêu điểm | điều chỉnh tiêu điểm | titik api | 999999 |
+| 12662 | điều hoà | điều hoà | keselarasan | 999999 |
+| 12663 | điều hoà nhiệt độ | điều hoà nhiệt độ | pengkondisi udara | 999999 |
+| 12664 | điều khiển | điều khiển | pengendali jarak jauh | 999999 |
+| 12665 | điều khiển học | điều khiển học | sibernetika | 999999 |
+| 12666 | điều khiển từ xa | điều khiển từ xa | pengendali jarak jauh | 999999 |
+| 12667 | điều khiển được | điều khiển được | kapal udara | 999999 |
+| 12668 | điều kiện | điều kiện | kondisi | 999999 |
+| 12669 | điều kỳ diệu | điều kỳ diệu | mukjizat | 999999 |
+| 12670 | điều lệ | điều lệ | ordonansi | 999999 |
+| 12671 | điều này | điều này | itu | 999999 |
+| 12672 | điều răn | điều răn | titah | 999999 |
+| 12673 | điều sai quấy | điều sai quấy | kesalahan | 999999 |
+| 12674 | điều tra | điều tra | mengkaji | 999999 |
+| 12675 | điều tra dân số | điều tra dân số | sensus | 999999 |
+| 12676 | điều trị | điều trị | terapi | 999999 |
+| 12677 | điều đáng tiếc | điều đáng tiếc | malu | 999999 |
+| 12678 | điều đỏ | điều đỏ | jambu bol | 999999 |
+| 12679 | điều ước | điều ước | traktat | 999999 |
+| 12680 | điểm | điem | titik | 151 |
+| 12681 | điểm bay hơi | điểm bay hơi | titik didih | 999999 |
+| 12682 | điểm cao nhất | điểm cao nhất | zenit | 999999 |
+| 12683 | điểm cực | điểm cực | ekstrem | 999999 |
+| 12684 | điểm giữa | điểm giữa | pusat | 999999 |
+| 12685 | điểm mù | điểm mù | bintik buta | 999999 |
+| 12686 | điểm nóng về đa dạng sinh học | điểm nóng về đa dạng sinh học | titik panas keanekaragaman hayati | 999999 |
+| 12687 | điểm phân | điểm phân | ekuinoks | 999999 |
+| 12688 | điểm sôi | điểm sôi | titik didih | 999999 |
+| 12689 | điểm đến | điểm đến | destinasi | 999999 |
+| 12690 | điển hình | điển hình | arca | 999999 |
+| 12691 | điểu hà | điểu hà | uruguay | 999999 |
+| 12692 | điểu học | điểu học | ornitologi | 999999 |
+| 12693 | điện | điện | listrik | 255 |
+| 12694 | điện báo | điện báo | penyurat kawat | 999999 |
+| 12695 | điện di | điện di | elektroforesis | 999999 |
+| 12696 | điện khí | điện khí | listrik | 999999 |
+| 12697 | điện khí hóa | điện khí hóa | elektrifikasi | 999999 |
+| 12698 | điện lưu kế | điện lưu kế | amperemeter | 999999 |
+| 12699 | điện lực | điện lực | daya | 999999 |
+| 12700 | điện năng | điện năng | listrik | 999999 |
+| 12701 | điện thoại | điện thoại | telepon | 999999 |
+| 12702 | điện thoại cầm tay | điện thoại cầm tay | telepon selular | 999999 |
+| 12703 | điện thoại di động | điện thoại di động | telepon selular | 999999 |
+| 12704 | điện thoại thông minh | điện thoại thông minh | telepon cerdas | 999999 |
+| 12705 | điện thoại tinh khôn | điện thoại tinh khôn | telepon cerdas | 999999 |
+| 12706 | điện thư | điện thư | surel | 999999 |
+| 12707 | điện trường | điện trường | medan listrik | 999999 |
+| 12708 | điện trở | điện trở | resistor | 999999 |
+| 12709 | điện tâm đồ | điện tâm đồ | elektrokardiogram | 999999 |
+| 12710 | điện tích | điện tích | muatan listrik | 999999 |
+| 12711 | điện tín | điện tín | kabar kawat | 999999 |
+| 12712 | điện từ học | điện từ học | elektromagnetisme | 999999 |
+| 12713 | điện tử | điện tử | elektron | 999999 |
+| 12714 | điện tử học | điện tử học | elektronika | 999999 |
+| 12715 | điện văn | điện văn | kabar kawat | 999999 |
+| 12716 | điện xoay chiều | điện xoay chiều | arus bolak-balik | 999999 |
+| 12717 | điện áp | điện áp | tegangan | 999999 |
+| 12718 | điện áp kế | điện áp kế | voltmeter | 999999 |
+| 12719 | điện ảnh | điện ảnh | film | 999999 |
+| 12720 | điệp | điệp | kapis | 1381 |
+| 12721 | điệu múa | điệu múa | tari | 999999 |
+| 12722 | điệu nhảy | điệu nhảy | tari | 999999 |
+| 12723 | đo | đo | ukur | 1165 |
+| 12724 | đo lường | đo lường | ukur | 999999 |
+| 12725 | đo ván | đo ván | knockout | 999999 |
+| 12726 | đom đóm | đom đóm | kunang-kunang | 999999 |
+| 12727 | đoán | đoán | kira | 976 |
+| 12728 | đoán ra | đoán ra | menebak | 999999 |
+| 12729 | đoạn | đoạn | paragraf | 528 |
+| 12730 | đoạn ghi hình | đoạn ghi hình | video | 999999 |
+| 12731 | đoạn trích dẫn | đoạn trích dẫn | kutipan | 999999 |
+| 12732 | đoản mạch | đoản mạch | hubungan pendek | 999999 |
+| 12733 | đu | đu | bandul | 3261 |
+| 12734 | đu quay | đu quay | karusel | 999999 |
+| 12735 | đu quay đứng | đu quay đứng | bianglala | 999999 |
+| 12736 | đu đủ | đu đủ | pepaya | 999999 |
+| 12737 | đu-blin | đu-blin | dublin | 999999 |
+| 12738 | đu-ma | đu-ma | duma | 999999 |
+| 12739 | đu-san-be | đu-san-be | dushanbe | 999999 |
+| 12740 | đui | đui | buta | 7974 |
+| 12741 | đui mù | đui mù | buta | 999999 |
+| 12742 | đun | đun | memanaskan | 2667 |
+| 12743 | đun sôi | đun sôi | didih | 999999 |
+| 12744 | đung đưa | đung đưa | bandul | 999999 |
+| 12745 | đuôi | đuoi | ekor | 1361 |
+| 12746 | đuôi bò | đuôi bò | ekor sapi | 999999 |
+| 12747 | đuốc | đuoc | obor | 4736 |
+| 12748 | đuối nước | đuối nước | menenggelamkan | 999999 |
+| 12749 | đuổi | đuoi | mengejar | 1238 |
+| 12750 | đuổi việc | đuổi việc | pecat | 999999 |
+| 12751 | đà | đà | impuls | 1099 |
+| 12752 | đà điểu | đà điểu | burung unta | 999999 |
+| 12753 | đà điểu đầu mào lùn | đà điểu đầu mào lùn | kasuari kerdil | 999999 |
+| 12754 | đài | đai | stasiun | 806 |
+| 12755 | đài bắc | đài bắc | taipei | 999999 |
+| 12756 | đài bắc trung hoa | đài bắc trung hoa | tionghoa taipei | 999999 |
+| 12757 | đài hoa | đài hoa | kaliks | 999999 |
+| 12758 | đài kỷ niệm | đài kỷ niệm | tugu | 999999 |
+| 12759 | đài loan | đài loan | taiwan | 999999 |
+| 12760 | đài nguyên | đài nguyên | tundra | 999999 |
+| 12761 | đài phun nước | đài phun nước | air mancur | 999999 |
+| 12762 | đài quyền đạo | đài quyền đạo | taekwondo | 999999 |
+| 12763 | đài thiên văn | đài thiên văn | observatorium | 999999 |
+| 12764 | đài tưởng niệm | đài tưởng niệm | tugu | 999999 |
+| 12765 | đàm phán hoà bình | đàm phán hoà bình | perundingan damai | 999999 |
+| 12766 | đàn | đan | kawanan | 519 |
+| 12767 | đàn bà | đàn bà | perempuan | 999999 |
+| 12768 | đàn bà pháp | đàn bà pháp | wanita perancis | 999999 |
+| 12769 | đàn ghi-ta | đàn ghi-ta | gitar | 999999 |
+| 12770 | đàn harp | đàn harp | harpa | 999999 |
+| 12771 | đàn hạc | đàn hạc | harpa | 999999 |
+| 12772 | đàn phím | đàn phím | kibor | 999999 |
+| 12773 | đàn xếp | đàn xếp | akordeon | 999999 |
+| 12774 | đàn áp | đàn áp | represi | 999999 |
+| 12775 | đàn ông | đàn ông | laki-laki | 999999 |
+| 12776 | đàn ông pháp | đàn ông pháp | orang perancis | 999999 |
+| 12777 | đào | đao | menggali | 584 |
+| 12778 | đào ngũ | đào ngũ | gurun | 999999 |
+| 12779 | đá | đa | batu | 499 |
+| 12780 | đá banh | đá banh | sepakbola | 999999 |
+| 12781 | đá biến chất | đá biến chất | batuan metamorf | 999999 |
+| 12782 | đá bào | đá bào | es serut | 999999 |
+| 12783 | đá bọt | đá bọt | batu apung | 999999 |
+| 12784 | đá chanh | đá chanh | limun | 999999 |
+| 12785 | đá da trời | đá da trời | lazuardi | 999999 |
+| 12786 | đá dăm | đá dăm | kerikil | 999999 |
+| 12787 | đá gà | đá gà | sabung ayam | 999999 |
+| 12788 | đá hoa | đá hoa | marmer | 999999 |
+| 12789 | đá hoa cương | đá hoa cương | batu besi | 999999 |
+| 12790 | đá khô | đá khô | es biang | 999999 |
+| 12791 | đá mài | đá mài | batu asah | 999999 |
+| 12792 | đá mácma | đá mácma | batuan beku | 999999 |
+| 12793 | đá ngầm | đá ngầm | terumbu | 999999 |
+| 12794 | đá phấn | đá phấn | kapur | 999999 |
+| 12795 | đá quý | đá quý | permata | 999999 |
+| 12796 | đá trầm tích | đá trầm tích | batuan sedimen | 999999 |
+| 12797 | đá tạo vàng | đá tạo vàng | batu bertuah | 999999 |
+| 12798 | đá vào ống chân | đá vào ống chân | meretas | 999999 |
+| 12799 | đá vôi | đá vôi | batu kapur | 999999 |
+| 12800 | đá vỏ chai | đá vỏ chai | obsidian | 999999 |
+| 12801 | đái | đai | kencing | 2609 |
+| 12802 | đái tháo đường | đái tháo đường | kencing manis | 999999 |
+| 12803 | đám cưới | đám cưới | pernikahan | 999999 |
+| 12804 | đám ma | đám ma | pemakaman | 999999 |
+| 12805 | đám tang | đám tang | pemakaman | 999999 |
+| 12806 | đán | đán | hari | 3227 |
+| 12807 | đáng buồn | đáng buồn | sedih | 999999 |
+| 12808 | đáng khinh | đáng khinh | tercela | 999999 |
+| 12809 | đáng kinh sợ | đáng kinh sợ | keren | 999999 |
+| 12810 | đáng sợ | đáng sợ | takut | 999999 |
+| 12811 | đáng thương | đáng thương | malang | 999999 |
+| 12812 | đáng tin cậy | đáng tin cậy | brankas | 999999 |
+| 12813 | đáng yêu | đáng yêu | imut | 999999 |
+| 12814 | đánh | đanh | berkelahi | 256 |
+| 12815 | đánh bóng | đánh bóng | bahasa polandia | 999999 |
+| 12816 | đánh bạc | đánh bạc | berjudi | 999999 |
+| 12817 | đánh bại | đánh bại | mengalahkan | 999999 |
+| 12818 | đánh bật | đánh bật | mengusir | 999999 |
+| 12819 | đánh chữ | đánh chữ | mengetik | 999999 |
+| 12820 | đánh dấu | đánh dấu | spidol | 999999 |
+| 12821 | đánh giá | đánh giá | hakim | 999999 |
+| 12822 | đánh máy | đánh máy | mengetik | 999999 |
+| 12823 | đánh rắm | đánh rắm | kentut | 999999 |
+| 12824 | đánh rồi rút | đánh rồi rút | tabrak lari | 999999 |
+| 12825 | đánh thức | đánh thức | bangunkan | 999999 |
+| 12826 | đánh và chạy | đánh và chạy | tabrak lari | 999999 |
+| 12827 | đánh võng | đánh võng | menenun | 999999 |
+| 12828 | đánh vần | đánh vần | mantra | 999999 |
+| 12829 | đánh địt | đánh địt | kentut | 999999 |
+| 12830 | đáp lời | đáp lời | jawaban | 999999 |
+| 12831 | đáp án | đáp án | solusi | 999999 |
+| 12832 | đáy | đay | bawah | 1767 |
+| 12833 | đâm | đam | menusuk | 1768 |
+| 12834 | đâu | đâu | di mana | 509 |
+| 12835 | đây | đay | sini | 76 |
+| 12836 | đây là một cuốn sách | đây là một cuốn sách | ini buku | 999999 |
+| 12837 | đây này | đây này | nih | 999999 |
+| 12838 | đã | đa | sudah | 14 |
+| 12839 | đã dạy thuần | đã dạy thuần | jinak | 999999 |
+| 12840 | đã thuần hoá | đã thuần hoá | jinak | 999999 |
+| 12841 | đè | đe | remas | 2263 |
+| 12842 | đèn | đen | lampu | 1107 |
+| 12843 | đèn biển | đèn biển | mercusuar | 999999 |
+| 12844 | đèn chùm | đèn chùm | kandelir | 999999 |
+| 12845 | đèn cầy | đèn cầy | lilin | 999999 |
+| 12846 | đèn giao thông | đèn giao thông | lampu lalu lintas | 999999 |
+| 12847 | đèn hiệu | đèn hiệu | lampu lalu lintas | 999999 |
+| 12848 | đèn hiệu giao thông | đèn hiệu giao thông | lampu lalu lintas | 999999 |
+| 12849 | đèn lưỡng cực | đèn lưỡng cực | diode | 999999 |
+| 12850 | đèn lồng | đèn lồng | lentera | 999999 |
+| 12851 | đèn nội soi | đèn nội soi | endoskop | 999999 |
+| 12852 | đèn pin | đèn pin | senter | 999999 |
+| 12853 | đèn treo | đèn treo | kandelir | 999999 |
+| 12854 | đèn xanh | đèn xanh | lampu hijau | 999999 |
+| 12855 | đèn xanh đèn đỏ | đèn xanh đèn đỏ | lampu lalu lintas | 999999 |
+| 12856 | đèn xanh đỏ | đèn xanh đỏ | lampu lalu lintas | 999999 |
+| 12857 | đèn điện | đèn điện | lampu | 999999 |
+| 12858 | đèn đường | đèn đường | lampu jalan | 999999 |
+| 12859 | đê | đê | bidal | 2284 |
+| 12860 | đê-ca | đê-ca | deka- | 999999 |
+| 12861 | đê-li | đê-li | delhi | 999999 |
+| 12862 | đê-xi | đê-xi | desi- | 999999 |
+| 12863 | đêcalít | đêcalít | dekaliter | 999999 |
+| 12864 | đêm | đem | malam | 421 |
+| 12865 | đêm nay | đêm nay | nanti malam | 999999 |
+| 12866 | đêm ngủ | đêm ngủ | malam | 999999 |
+| 12867 | đêm nô-en | đêm nô-en | malam kudus | 999999 |
+| 12868 | đêm qua | đêm qua | kemarin malam | 999999 |
+| 12869 | đình chiến | đình chiến | peletakan senjata | 999999 |
+| 12870 | đình công | đình công | mogok | 999999 |
+| 12871 | đình lạm | đình lạm | stagflasi | 999999 |
+| 12872 | đình trệ | đình trệ | stagnasi | 999999 |
+| 12873 | đình trệ kinh tế | đình trệ kinh tế | stagnasi ekonomi | 999999 |
+| 12874 | đình đốn | đình đốn | stagnasi | 999999 |
+| 12875 | đích | đich | destinasi | 913 |
+| 12876 | đích thực | đích thực | benar | 999999 |
+| 12877 | đít | đít | pantat | 4291 |
+| 12878 | đòi | đoi | permintaan | 1362 |
+| 12879 | đòi hỏi | đòi hỏi | permintaan | 999999 |
+| 12880 | đòn bẩy | đòn bẩy | tuas | 999999 |
+| 12881 | đòn gánh | đòn gánh | pikulan | 999999 |
+| 12882 | đòn triêng | đòn triêng | pikulan | 999999 |
+| 12883 | đòn đá | đòn đá | tendangan | 999999 |
+| 12884 | đó | đo | itu | 30 |
+| 12885 | đói | đoi | lapar | 1646 |
+| 12886 | đói meo | đói meo | kelaparan | 999999 |
+| 12887 | đói ngấu | đói ngấu | kelaparan | 999999 |
+| 12888 | đóng | đóng | tutup | 564 |
+| 12889 | đóng băng | đóng băng | membeku | 999999 |
+| 12890 | đóng cửa | đóng cửa | tertutup | 999999 |
+| 12891 | đóng ngắt | đóng ngắt | sakelar | 999999 |
+| 12892 | đóng đai | đóng đai | grup | 999999 |
+| 12893 | đóng đá | đóng đá | membeku | 999999 |
+| 12894 | đô | đô | buat | 565 |
+| 12895 | đô la | đô la | dolar | 999999 |
+| 12896 | đô thị | đô thị | kota | 999999 |
+| 12897 | đô thị hóa | đô thị hóa | urbanisasi | 999999 |
+| 12898 | đô đốc | đô đốc | laksamana | 999999 |
+| 12899 | đô-ha | đô-ha | doha | 999999 |
+| 12900 | đô-la | đô-la | dolar | 999999 |
+| 12901 | đôi | đôi | ganda | 574 |
+| 12902 | đôn hoàng | đôn hoàng | dunhuang | 999999 |
+| 12903 | đôn ki-hô-tê | đôn ki-hô-tê | don kisot | 999999 |
+| 12904 | đông | đông | musim dingin | 285 |
+| 12905 | đông bắc | đông bắc | timur laut | 999999 |
+| 12906 | đông dương | đông dương | indochina | 999999 |
+| 12907 | đông hải | đông hải | laut tiongkok timur | 999999 |
+| 12908 | đông hồi | đông hồi | bangladesh | 999999 |
+| 12909 | đông ki-sốt | đông ki-sốt | don kisot | 999999 |
+| 12910 | đông kinh | đông kinh | tokyo | 999999 |
+| 12911 | đông nam | đông nam | tenggara | 999999 |
+| 12912 | đông nam á | đông nam á | asia tenggara | 999999 |
+| 12913 | đông ti-mo | đông ti-mo | timor leste | 999999 |
+| 12914 | đông á | đông á | asia timur | 999999 |
+| 12915 | đông âu | đông âu | eropa timur | 999999 |
+| 12916 | đông đá | đông đá | membeku | 999999 |
+| 12917 | đông đặc bose-einstein | đông đặc bose-einstein | kondensat bose-einstein | 999999 |
+| 12918 | đông đức | đông đức | jerman timur | 999999 |
+| 12919 | đùa | đùa | lelucon | 1875 |
+| 12920 | đùi | đui | paha | 2707 |
+| 12921 | đùi gà | đùi gà | paha bawah | 999999 |
+| 12922 | đúc tiền | đúc tiền | mint | 999999 |
+| 12923 | đúng | đung | betul | 380 |
+| 12924 | đúng nguyên văn | đúng nguyên văn | kata demi kata | 999999 |
+| 12925 | đúng rồi | đúng rồi | tepat | 999999 |
+| 12926 | đúng vậy | đúng vậy | tepat | 999999 |
+| 12927 | đúng đắn | đúng đắn | akurat | 999999 |
+| 12928 | đút | đút | menyuap | 3556 |
+| 12929 | đút lót | đút lót | suap | 999999 |
+| 12930 | đăng | đăng | kiriman | 846 |
+| 12931 | đăng cai | đăng cai | tuan rumah | 999999 |
+| 12932 | đăng kí | đăng kí | daftar | 999999 |
+| 12933 | đăng ký | đăng ký | daftar | 999999 |
+| 12934 | đăng nhập | đăng nhập | masuk | 999999 |
+| 12935 | đăng quang | đăng quang | ratu | 999999 |
+| 12936 | đăng xuất | đăng xuất | keluar | 999999 |
+| 12937 | đĩ | đĩ | pekerja seks komersial | 6632 |
+| 12938 | đĩa | đĩa | piring | 1370 |
+| 12939 | đĩa cd | đĩa cd | piringan padat | 999999 |
+| 12940 | đĩa hát | đĩa hát | rekor | 999999 |
+| 12941 | đĩa nhạc | đĩa nhạc | rekor | 999999 |
+| 12942 | đĩa than | đĩa than | rekor | 999999 |
+| 12943 | đĩa thắng | đĩa thắng | rem cakram | 999999 |
+| 12944 | đĩa đơn | đĩa đơn | tembang | 999999 |
+| 12945 | đũa | đũa | sumpit | 2581 |
+| 12946 | đũa cả | đũa cả | sumpit | 999999 |
+| 12947 | đơ | đo | masih | 4851 |
+| 12948 | đơn | đơn | formulir | 269 |
+| 12949 | đơn công | đơn công | simplêks | 999999 |
+| 12950 | đơn giản | đơn giản | sederhana | 999999 |
+| 12951 | đơn thuần | đơn thuần | dataran | 999999 |
+| 12952 | đơn vị | đơn vị | satuan | 999999 |
+| 12953 | đơn vị khối lượng nguyên tử | đơn vị khối lượng nguyên tử | satuan massa atom | 999999 |
+| 12954 | đơn xin | đơn xin | pendaftaran | 999999 |
+| 12955 | đơn ánh | đơn ánh | injeksi | 999999 |
+| 12956 | đơn độc | đơn độc | soliter | 999999 |
+| 12957 | đưa bài thi | đưa bài thi | tes | 999999 |
+| 12958 | đưa ra | đưa ra | pameran | 999999 |
+| 12959 | đưa tiêu điểm | đưa tiêu điểm | titik api | 999999 |
+| 12960 | đưa vào danh sách đen | đưa vào danh sách đen | daftar hitam | 999999 |
+| 12961 | đương nhiệm | đương nhiệm | inkamben | 999999 |
+| 12962 | đười ươi | đười ươi | orang utan | 999999 |
+| 12963 | đường | đuong | jalan | 167 |
+| 12964 | đường băng | đường băng | landas pacu | 999999 |
+| 12965 | đường bộ | đường bộ | jalan | 999999 |
+| 12966 | đường cao tốc | đường cao tốc | jalan bebas hambatan terkendali | 999999 |
+| 12967 | đường chính | đường chính | jalan utama | 999999 |
+| 12968 | đường cong | đường cong | lengkungan | 999999 |
+| 12969 | đường cụt | đường cụt | jalan buntu | 999999 |
+| 12970 | đường dẫn | đường dẫn | jalur | 999999 |
+| 12971 | đường hầm | đường hầm | terowongan | 999999 |
+| 12972 | đường kính | đường kính | diameter | 999999 |
+| 12973 | đường lối | đường lối | jalan | 999999 |
+| 12974 | đường lộ | đường lộ | jalur | 999999 |
+| 12975 | đường mía | đường mía | gula tebu | 999999 |
+| 12976 | đường mòn | đường mòn | jalan | 999999 |
+| 12977 | đường mạch nha | đường mạch nha | maltosa | 999999 |
+| 12978 | đường một rầy | đường một rầy | monorel | 999999 |
+| 12979 | đường ngang | đường ngang | perlintasan sebidang | 999999 |
+| 12980 | đường nhánh | đường nhánh | gelung | 999999 |
+| 12981 | đường nào cũng về la mã | đường nào cũng về la mã | banyak jalan menuju roma | 999999 |
+| 12982 | đường phèn | đường phèn | gula batu | 999999 |
+| 12983 | đường phố | đường phố | jalan | 999999 |
+| 12984 | đường quốc lộ | đường quốc lộ | jalan raya | 999999 |
+| 12985 | đường ray | đường ray | jalur kereta api | 999999 |
+| 12986 | đường sông | đường sông | jalan air | 999999 |
+| 12987 | đường sắt | đường sắt | rel | 999999 |
+| 12988 | đường sắt cao tốc | đường sắt cao tốc | kereta cepat | 999999 |
+| 12989 | đường sữa | đường sữa | laktosa | 999999 |
+| 12990 | đường thốt nốt | đường thốt nốt | gula aren | 999999 |
+| 12991 | đường thủy | đường thủy | jalan air | 999999 |
+| 12992 | đường tiêu hóa | đường tiêu hóa | sistem pencernaan | 999999 |
+| 12993 | đường tròn | đường tròn | lingkaran | 999999 |
+| 12994 | đường trục ô tô | đường trục ô tô | jalan bebas hambatan terkendali | 999999 |
+| 12995 | đường tắt | đường tắt | jalan pintas | 999999 |
+| 12996 | đường ô tô | đường ô tô | jalan raya | 999999 |
+| 12997 | đường ô tô chính | đường ô tô chính | jalan bebas hambatan terkendali | 999999 |
+| 12998 | đường đi | đường đi | jalan | 999999 |
+| 12999 | được | đuoc | dapat | 5 |
+| 13000 | được hoan nghênh | được hoan nghênh | selamat datang | 999999 |
+| 13001 | được phép | được phép | boleh | 999999 |
+| 13002 | được ưa thích | được ưa thích | kesukaan | 999999 |
+| 13003 | đại | đại | besar | 90 |
+| 13004 | đại anh | đại anh | britania raya | 999999 |
+| 13005 | đại biểu | đại biểu | wakil | 999999 |
+| 13006 | đại bàng | đại bàng | elang | 999999 |
+| 13007 | đại bác | đại bác | pistol | 999999 |
+| 13008 | đại chiến thế giới lần thứ nhất | đại chiến thế giới lần thứ nhất | perang dunia pertama | 999999 |
+| 13009 | đại chúng | đại chúng | populer | 999999 |
+| 13010 | đại cường quốc | đại cường quốc | kekuatan besar | 999999 |
+| 13011 | đại dương | đại dương | samudra | 999999 |
+| 13012 | đại dịch | đại dịch | pandemi | 999999 |
+| 13013 | đại giáo đường | đại giáo đường | katedral | 999999 |
+| 13014 | đại hàn dân quốc | đại hàn dân quốc | republik korea | 999999 |
+| 13015 | đại học | đại học | universitas | 999999 |
+| 13016 | đại hồ châu phi | đại hồ châu phi | danau-danau besar | 999999 |
+| 13017 | đại hồ phi châu | đại hồ phi châu | danau-danau besar | 999999 |
+| 13018 | đại hồi | đại hồi | bunga lawang | 999999 |
+| 13019 | đại hồi hương | đại hồi hương | bunga lawang | 999999 |
+| 13020 | đại hội | đại hội | perakitan | 999999 |
+| 13021 | đại hội liên hoan | đại hội liên hoan | festival | 999999 |
+| 13022 | đại khủng hoảng | đại khủng hoảng | depresi besar | 999999 |
+| 13023 | đại luân đôn | đại luân đôn | london raya | 999999 |
+| 13024 | đại lục | đại lục | benua | 999999 |
+| 13025 | đại lục á âu | đại lục á âu | eurasia | 999999 |
+| 13026 | đại lục âu á | đại lục âu á | eurasia | 999999 |
+| 13027 | đại pháo | đại pháo | meriam | 999999 |
+| 13028 | đại sảnh danh vọng | đại sảnh danh vọng | aula kehormatan | 999999 |
+| 13029 | đại số | đại số | aljabar | 999999 |
+| 13030 | đại số học | đại số học | aljabar | 999999 |
+| 13031 | đại số tuyến tính | đại số tuyến tính | aljabar linier | 999999 |
+| 13032 | đại số tổ hợp | đại số tổ hợp | kombinatorika | 999999 |
+| 13033 | đại sứ | đại sứ | duta | 999999 |
+| 13034 | đại sứ quán | đại sứ quán | kedutaan besar | 999999 |
+| 13035 | đại thán từ | đại thán từ | takbir | 999999 |
+| 13036 | đại thần | đại thần | menteri | 999999 |
+| 13037 | đại thừa | đại thừa | mahayana | 999999 |
+| 13038 | đại tiệc | đại tiệc | banket | 999999 |
+| 13039 | đại tràng | đại tràng | usus besar | 999999 |
+| 13040 | đại tá | đại tá | kolonel | 999999 |
+| 13041 | đại tân sinh | đại tân sinh | senozoikum | 999999 |
+| 13042 | đại tây dương | đại tây dương | samudra atlantik | 999999 |
+| 13043 | đại từ | đại từ | pronomina | 999999 |
+| 13044 | đại từ chỉ ngôi | đại từ chỉ ngôi | kata ganti orang | 999999 |
+| 13045 | đại từ nhân xưng | đại từ nhân xưng | kata ganti orang | 999999 |
+| 13046 | đại từ xưng hô | đại từ xưng hô | kata ganti orang | 999999 |
+| 13047 | đại đế | đại đế | besar | 999999 |
+| 13048 | đại đội | đại đội | kompi | 999999 |
+| 13049 | đại động mạch | đại động mạch | aorta | 999999 |
+| 13050 | đạm khí | đạm khí | nitrogen | 999999 |
+| 13051 | đạn | đan | peluru | 984 |
+| 13052 | đạn dược | đạn dược | amunisi | 999999 |
+| 13053 | đạn tự hành | đạn tự hành | peluru kendali | 999999 |
+| 13054 | đạo | đạo | agama | 241 |
+| 13055 | đạo do thái | đạo do thái | agama yahudi | 999999 |
+| 13056 | đạo giáo | đạo giáo | taoisme | 999999 |
+| 13057 | đạo giáo ngộ | đạo giáo ngộ | agama buddha | 999999 |
+| 13058 | đạo hiếu | đạo hiếu | berbakti | 999999 |
+| 13059 | đạo hoàng lão | đạo hoàng lão | taoisme | 999999 |
+| 13060 | đạo hàm | đạo hàm | turunan | 999999 |
+| 13061 | đạo hồi | đạo hồi | islam | 999999 |
+| 13062 | đạo lão | đạo lão | taoisme | 999999 |
+| 13063 | đạo nghĩa học | đạo nghĩa học | tata susila | 999999 |
+| 13064 | đạo phật | đạo phật | agama buddha | 999999 |
+| 13065 | đạo quân | đạo quân | tuan rumah | 999999 |
+| 13066 | đạo tiên | đạo tiên | taoisme | 999999 |
+| 13067 | đạo trường | đạo trường | dojo | 999999 |
+| 13068 | đạo văn | đạo văn | plagiat | 999999 |
+| 13069 | đạo đức | đạo đức | moralitas | 999999 |
+| 13070 | đạo đức giả | đạo đức giả | kemunafikan | 999999 |
+| 13071 | đạo đức học | đạo đức học | etika | 999999 |
+| 13072 | đạp | đap | pedal | 1753 |
+| 13073 | đạp lân | đạp lân | dublin | 999999 |
+| 13074 | đạp xe | đạp xe | bersepeda | 999999 |
+| 13075 | đạt yêu cầu | đạt yêu cầu | memuaskan | 999999 |
+| 13076 | đạt-lại lạt-ma | đạt-lại lạt-ma | dalai lama | 999999 |
+| 13077 | đảm nhận | đảm nhận | menerima | 999999 |
+| 13078 | đảng | đảng | partai | 566 |
+| 13079 | đảng cộng sản | đảng cộng sản | partai komunis | 999999 |
+| 13080 | đảng phái | đảng phái | faksi | 999999 |
+| 13081 | đảng viên cộng hòa | đảng viên cộng hòa | republiken | 999999 |
+| 13082 | đảng viên đảng quốc xã | đảng viên đảng quốc xã | nazi | 999999 |
+| 13083 | đảng viên đảng xanh | đảng viên đảng xanh | hijau | 999999 |
+| 13084 | đảng đối lập | đảng đối lập | oposisi | 999999 |
+| 13085 | đảo | đảo | nusa | 616 |
+| 13086 | đảo anh | đảo anh | inggris | 999999 |
+| 13087 | đảo bắc | đảo bắc | pulau utara | 999999 |
+| 13088 | đảo chính | đảo chính | kudeta | 999999 |
+| 13089 | đảo giáng sinh | đảo giáng sinh | pulau natal | 999999 |
+| 13090 | đảo hans | đảo hans | pulau hans | 999999 |
+| 13091 | đảo hokkaido | đảo hokkaido | hokkaido | 999999 |
+| 13092 | đảo hokkaidō | đảo hokkaidō | hokkaido | 999999 |
+| 13093 | đảo nam | đảo nam | pulau selatan | 999999 |
+| 13094 | đảo phục sinh | đảo phục sinh | pulau paskah | 999999 |
+| 13095 | đấm | đam | pukul | 2902 |
+| 13096 | đấng giác ngộ | đấng giác ngộ | buddha | 999999 |
+| 13097 | đấng mê-si | đấng mê-si | mesias | 999999 |
+| 13098 | đấng tạo hóa | đấng tạo hóa | allah | 999999 |
+| 13099 | đất | đat | tanah | 260 |
+| 13100 | đất hiếm | đất hiếm | tanah jarang | 999999 |
+| 13101 | đất hứa | đất hứa | tanah terjanji | 999999 |
+| 13102 | đất liền | đất liền | darat | 999999 |
+| 13103 | đất nước | đất nước | bangsa | 999999 |
+| 13104 | đất nước mặt trời mọc | đất nước mặt trời mọc | negeri matahari terbit | 999999 |
+| 13105 | đất nện | đất nện | tanah liat | 999999 |
+| 13106 | đất sét | đất sét | tanah liat | 999999 |
+| 13107 | đất đai | đất đai | ranah | 999999 |
+| 13108 | đấu giá | đấu giá | lelang | 999999 |
+| 13109 | đấu sĩ la mã | đấu sĩ la mã | gladiator | 999999 |
+| 13110 | đấu tranh | đấu tranh | kerja keras | 999999 |
+| 13111 | đấu tranh giai cấp | đấu tranh giai cấp | perjuangan kelas | 999999 |
+| 13112 | đấy | đay | itu | 936 |
+| 13113 | đầm lầy | đầm lầy | rawa-rawa | 999999 |
+| 13114 | đầu | đau | kepala | 34 |
+| 13115 | đầu bếp | đầu bếp | koki | 999999 |
+| 13116 | đầu cơ giá xuống | đầu cơ giá xuống | beruang | 999999 |
+| 13117 | đầu cắm | đầu cắm | steker | 999999 |
+| 13118 | đầu cắm điện | đầu cắm điện | steker | 999999 |
+| 13119 | đầu cột | đầu cột | abakus | 999999 |
+| 13120 | đầu gối | đầu gối | lutut | 999999 |
+| 13121 | đầu hàng | đầu hàng | menyerah | 999999 |
+| 13122 | đầu hàng không điều kiện | đầu hàng không điều kiện | penyerahan tanpa syarat | 999999 |
+| 13123 | đầu lâu | đầu lâu | tengkorak | 999999 |
+| 13124 | đầu lâu xương chéo | đầu lâu xương chéo | tengkorak dan tulang silang | 999999 |
+| 13125 | đầu máy | đầu máy | lokomotif | 999999 |
+| 13126 | đầu mùa | đầu mùa | dini | 999999 |
+| 13127 | đầu người | đầu người | per kapita | 999999 |
+| 13128 | đầu nhọn | đầu nhọn | ujung | 999999 |
+| 13129 | đầu phiếu | đầu phiếu | pemungutan suara | 999999 |
+| 13130 | đầu rìu | đầu rìu | hudhud | 999999 |
+| 13131 | đầu sỏ chính trị | đầu sỏ chính trị | oligark | 999999 |
+| 13132 | đầu tiên | đầu tiên | pertama | 999999 |
+| 13133 | đầu tư | đầu tư | berinvestasi | 999999 |
+| 13134 | đầu tư trực tiếp nước ngoài | đầu tư trực tiếp nước ngoài | penanaman modal asing | 999999 |
+| 13135 | đầu đạn | đầu đạn | hulu ledak | 999999 |
+| 13136 | đầy | đay | penuh | 738 |
+| 13137 | đầy mồ hôi | đầy mồ hôi | berkeringat | 999999 |
+| 13138 | đầy tớ | đầy tớ | pembantu | 999999 |
+| 13139 | đầy tớ gái | đầy tớ gái | babu | 999999 |
+| 13140 | đầy đủ | đầy đủ | lengkap | 999999 |
+| 13141 | đẩy | đay | mendorong | 1040 |
+| 13142 | đẩy lên | đẩy lên | dorong | 999999 |
+| 13143 | đẩy tạ | đẩy tạ | tolak peluru | 999999 |
+| 13144 | đập | đập | pukul | 1290 |
+| 13145 | đậu | đậu | kacang | 1063 |
+| 13146 | đậu gà | đậu gà | kacang arab | 999999 |
+| 13147 | đậu hủ | đậu hủ | tahu | 999999 |
+| 13148 | đậu hủ nước đường | đậu hủ nước đường | kembang tahu | 999999 |
+| 13149 | đậu hủ thúi | đậu hủ thúi | tahu busuk | 999999 |
+| 13150 | đậu khuôn | đậu khuôn | tahu | 999999 |
+| 13151 | đậu lima | đậu lima | kacang kratok | 999999 |
+| 13152 | đậu lăng | đậu lăng | kacang | 999999 |
+| 13153 | đậu mùa khỉ | đậu mùa khỉ | cacar monyet | 999999 |
+| 13154 | đậu ngự | đậu ngự | kacang kratok | 999999 |
+| 13155 | đậu nành | đậu nành | kedelai | 999999 |
+| 13156 | đậu phộng | đậu phộng | kacang tanah | 999999 |
+| 13157 | đậu phụ | đậu phụ | tahu | 999999 |
+| 13158 | đậu phụ thối | đậu phụ thối | tahu busuk | 999999 |
+| 13159 | đậu phụng | đậu phụng | kacang tanah | 999999 |
+| 13160 | đậu rồng | đậu rồng | kecipir | 999999 |
+| 13161 | đậu xanh | đậu xanh | kacang hijau | 999999 |
+| 13162 | đậu xị | đậu xị | taoci | 999999 |
+| 13163 | đậu đũa | đậu đũa | kacang panjang | 999999 |
+| 13164 | đắng | đang | pahit | 3166 |
+| 13165 | đắt | đat | mahal | 2088 |
+| 13166 | đắt tiền | đắt tiền | mahal | 999999 |
+| 13167 | đằng hắng | đằng hắng | mendeham | 999999 |
+| 13168 | đằng kia | đằng kia | ke situ | 999999 |
+| 13169 | đằng này | đằng này | di sini | 9 |
+| 13170 | đằng sau một người đàn ông thành công luôn có bóng dáng người phụ nữ | đằng sau một người đàn ông thành công luôn có bóng dáng người phụ nữ | di belakang setiap pria sukses ada seorang wanita hebat | 999999 |
+| 13171 | đằng sau quay | đằng sau quay | balik kanan | 999999 |
+| 13172 | đằng trước | đằng trước | di depan | 999999 |
+| 13173 | đẳng cấp | đẳng cấp | kasta | 999999 |
+| 13174 | đặc | đac | kental | 233 |
+| 13175 | đặc biệt | đặc biệt | khusus | 999999 |
+| 13176 | đặc biệt là | đặc biệt là | lebih-lebih | 999999 |
+| 13177 | đặc khu hành chính liên bang | đặc khu hành chính liên bang | distrik federal | 999999 |
+| 13178 | đặc khu kinh tế | đặc khu kinh tế | kawasan ekonomi khusus | 999999 |
+| 13179 | đặc khu liên bang | đặc khu liên bang | distrik federal | 999999 |
+| 13180 | đặc thù | đặc thù | unggulan | 999999 |
+| 13181 | đặc tính | đặc tính | ciri-ciri | 999999 |
+| 13182 | đặc tả | đặc tả | spesifikasi | 999999 |
+| 13183 | đặc điểm | đặc điểm | karakteristik | 999999 |
+| 13184 | đặc ứng | đặc ứng | ad hoc | 999999 |
+| 13185 | đặt | đặt | taruh | 364 |
+| 13186 | đặt chỗ | đặt chỗ | pesan | 999999 |
+| 13187 | đặt dây đất | đặt dây đất | tanah | 999999 |
+| 13188 | đặt hàng | đặt hàng | pesanan | 999999 |
+| 13189 | đặt lại | đặt lại | memperkenalkan | 999999 |
+| 13190 | đặt siêu liên kết | đặt siêu liên kết | pranala | 999999 |
+| 13191 | đặt tiêu điểm | đặt tiêu điểm | titik api | 999999 |
+| 13192 | đặt trước | đặt trước | pesanan | 999999 |
+| 13193 | đặt tên | đặt tên | menamai | 999999 |
+| 13194 | đẹn | đẹn | sariawan | 999999 |
+| 13195 | đẹp | đep | cantik | 308 |
+| 13196 | đẹp trai | đẹp trai | ganteng | 999999 |
+| 13197 | đẻ | đẻ | ibu | 1724 |
+| 13198 | đẻ hoang | đẻ hoang | anak haram | 999999 |
+| 13199 | đẻ trứng | đẻ trứng | rebah | 999999 |
+| 13200 | đẽo | đeo | meretas | 7690 |
+| 13201 | đế nến | đế nến | kandil | 999999 |
+| 13202 | đế quốc | đế quốc | kekaisaran | 999999 |
+| 13203 | đế quốc anh | đế quốc anh | imperium britania raya | 999999 |
+| 13204 | đế quốc la mã | đế quốc la mã | kekaisaran romawi | 999999 |
+| 13205 | đế quốc la mã thần thánh | đế quốc la mã thần thánh | kekaisaran romawi suci | 999999 |
+| 13206 | đế quốc nga | đế quốc nga | kekaisaran rusia | 999999 |
+| 13207 | đế quốc ô-xman | đế quốc ô-xman | kesultanan utsmaniyah | 999999 |
+| 13208 | đế quốc ôt-tôman | đế quốc ôt-tôman | kesultanan utsmaniyah | 999999 |
+| 13209 | đế quốc đông la mã | đế quốc đông la mã | kekaisaran romawi timur | 999999 |
+| 13210 | đế quốc đức | đế quốc đức | kekaisaran jerman | 999999 |
+| 13211 | đế thích thiên | đế thích thiên | indra | 999999 |
+| 13212 | đế đèn cầy | đế đèn cầy | kandil | 999999 |
+| 13213 | đếch | đếch | tidak | 999999 |
+| 13214 | đếm | đếm | menghitung | 1995 |
+| 13215 | đến | đen | datang | 19 |
+| 13216 | đề | đe | berbunyi | 248 |
+| 13217 | đề cập | đề cập | menyebut | 999999 |
+| 13218 | đề cử | đề cử | menunjuk | 999999 |
+| 13219 | đề nghị | đề nghị | tawaran | 999999 |
+| 13220 | đề xuất | đề xuất | melamar | 999999 |
+| 13221 | đề án | đề án | proyek | 999999 |
+| 13222 | đề-ca | đề-ca | deka- | 999999 |
+| 13223 | đề-xi | đề-xi | desi- | 999999 |
+| 13224 | đền | đền | kuil | 1346 |
+| 13225 | đều có | đều có | saham | 999999 |
+| 13226 | đều đặn | đều đặn | rata | 999999 |
+| 13227 | đều đều | đều đều | rata | 999999 |
+| 13228 | để | để | untuk | 16 |
+| 13229 | để cho | để cho | jadi | 999999 |
+| 13230 | để dành | để dành | simpan | 999999 |
+| 13231 | để trắng | để trắng | isian | 999999 |
+| 13232 | để trống | để trống | isian | 999999 |
+| 13233 | để ý đến | để ý đến | dengarkan | 999999 |
+| 13234 | đệ nhất phu nhân | đệ nhất phu nhân | ibu negara | 999999 |
+| 13235 | đệ nhất thế chiến | đệ nhất thế chiến | perang dunia pertama | 999999 |
+| 13236 | đệ nhị luật | đệ nhị luật | kitab ulangan | 999999 |
+| 13237 | đệ nhị thế chiến | đệ nhị thế chiến | perang dunia kedua | 999999 |
+| 13238 | đệ tam quốc tế | đệ tam quốc tế | komintern | 999999 |
+| 13239 | đệ trình | đệ trình | mengumpulkan | 999999 |
+| 13240 | đệm | đem | bantal | 2155 |
+| 13241 | đệt mẹ mày | đệt mẹ mày | ngentot lu! | 999999 |
+| 13242 | đỉa | đia | lintah | 6722 |
+| 13243 | đỉa biển | đỉa biển | teripang | 999999 |
+| 13244 | đỉa bể | đỉa bể | teripang | 999999 |
+| 13245 | đỉnh | đinh | atas | 1108 |
+| 13246 | đỉnh cột | đỉnh cột | abakus | 999999 |
+| 13247 | đỉnh sóng | đỉnh sóng | gombak | 999999 |
+| 13248 | địa chấn học | địa chấn học | seismologi | 999999 |
+| 13249 | địa chất học | địa chất học | geologi | 999999 |
+| 13250 | địa chỉ | địa chỉ | alamat | 999999 |
+| 13251 | địa chỉ thư điện tử | địa chỉ thư điện tử | alamat email | 999999 |
+| 13252 | địa chỉ truy cập thiết bị | địa chỉ truy cập thiết bị | alamat kendali akses media | 999999 |
+| 13253 | địa chỉ điều khiển truy cập thiết bị | địa chỉ điều khiển truy cập thiết bị | alamat kendali akses media | 999999 |
+| 13254 | địa chủ | địa chủ | tuan tanah | 999999 |
+| 13255 | Địa Cầu | Địa Cầu | bumi | 999999 |
+| 13256 | địa danh học | địa danh học | toponimi | 999999 |
+| 13257 | địa hạt | địa hạt | distrik | 999999 |
+| 13258 | địa khu | địa khu | distrik | 999999 |
+| 13259 | địa lý | địa lý | geografis | 999999 |
+| 13260 | địa lý học | địa lý học | geografi | 999999 |
+| 13261 | địa lý sinh học | địa lý sinh học | biogeografi | 999999 |
+| 13262 | địa ngục | địa ngục | neraka | 999999 |
+| 13263 | địa nhiệt | địa nhiệt | panas bumi | 999999 |
+| 13264 | địa trung hải | địa trung hải | laut mediterania | 999999 |
+| 13265 | địa tĩnh | địa tĩnh | geostasioner | 999999 |
+| 13266 | địa điểm | địa điểm | situasi | 999999 |
+| 13267 | địa đàng | địa đàng | utopia | 999999 |
+| 13268 | địa đồ | địa đồ | peta | 999999 |
+| 13269 | địa ốc | địa ốc | lahan yasan | 999999 |
+| 13270 | địch | địch | musuh | 1185 |
+| 13271 | địch thủ | địch thủ | lawan | 999999 |
+| 13272 | định | đinh | berniat | 110 |
+| 13273 | định cư | định cư | tinggal | 999999 |
+| 13274 | định kiến | định kiến | prasangka | 999999 |
+| 13275 | định luật | định luật | hukum | 999999 |
+| 13276 | định luật charles | định luật charles | hukum charles | 999999 |
+| 13277 | định luật gay-lussac | định luật gay-lussac | hukum charles | 999999 |
+| 13278 | định lí | định lí | teorema | 999999 |
+| 13279 | định lượng | định lượng | kuantitatif | 999999 |
+| 13280 | định mệnh | định mệnh | nasib | 999999 |
+| 13281 | định nghĩa | định nghĩa | definisi | 999999 |
+| 13282 | định ngữ | định ngữ | atribut | 999999 |
+| 13283 | định thức | định thức | determinan | 999999 |
+| 13284 | định vị cách | định vị cách | lokatif | 999999 |
+| 13285 | địt | địt | kentut | 3483 |
+| 13286 | địt con mẹ mày | địt con mẹ mày | keparat | 999999 |
+| 13287 | địt mẹ mày | địt mẹ mày | ngentot lu! | 999999 |
+| 13288 | địt/đếch/đệch/đệt mẹ | địt/đếch/đệch/đệt mẹ | entot | 999999 |
+| 13289 | đọc | đoc | baca | 689 |
+| 13290 | đọc lướt qua | đọc lướt qua | lihat | 999999 |
+| 13291 | đọi | đọi | mangkok | 999999 |
+| 13292 | đỏ | đo | merah | 793 |
+| 13293 | đỏ mặt | đỏ mặt | tersipu | 999999 |
+| 13294 | đỏ thắm | đỏ thắm | merah padam | 999999 |
+| 13295 | đỏ tía | đỏ tía | ungu | 999999 |
+| 13296 | đỏ yên chi | đỏ yên chi | merah padam | 999999 |
+| 13297 | đố vui | đố vui | kuis | 999999 |
+| 13298 | đốc-tờ | đốc-tờ | dokter | 999999 |
+| 13299 | đối | đối | bait | 182 |
+| 13300 | đối cách | đối cách | akusatif | 999999 |
+| 13301 | đối diện | đối diện | muka | 999999 |
+| 13302 | đối lập | đối lập | oposisi | 999999 |
+| 13303 | đối mặt | đối mặt | muka | 999999 |
+| 13304 | đối số | đối số | logaritma | 999999 |
+| 13305 | đối thủ | đối thủ | lawan | 999999 |
+| 13306 | đối tác | đối tác | mitra | 999999 |
+| 13307 | đối tượng | đối tượng | objek | 999999 |
+| 13308 | đối xử | đối xử | traktir | 999999 |
+| 13309 | đối ứng | đối ứng | timbal balik | 999999 |
+| 13310 | đốn | đon | meretas | 3301 |
+| 13311 | đốt | đot | membakar | 1291 |
+| 13312 | đốt phá | đốt phá | pembakaran disengaja | 999999 |
+| 13313 | đồ | đo | pakaian | 328 |
+| 13314 | đồ biển | đồ biển | boga bahari | 999999 |
+| 13315 | đồ biểu | đồ biểu | diagram | 999999 |
+| 13316 | đồ bơi | đồ bơi | baju renang | 999999 |
+| 13317 | đồ bản học | đồ bản học | kartografi | 999999 |
+| 13318 | đồ chó đẻ | đồ chó đẻ | bajingan | 999999 |
+| 13319 | đồ chơi | đồ chơi | mainan | 999999 |
+| 13320 | đồ dùng | đồ dùng | alat | 999999 |
+| 13321 | đồ họa | đồ họa | grafika | 999999 |
+| 13322 | đồ hốt rác | đồ hốt rác | pengki | 999999 |
+| 13323 | đồ kiểm duyệt | đồ kiểm duyệt | peranti sensor | 999999 |
+| 13324 | đồ lưu niệm | đồ lưu niệm | cendera mata | 999999 |
+| 13325 | đồ ngủ | đồ ngủ | piyama | 999999 |
+| 13326 | đồ sứ | đồ sứ | porselen | 999999 |
+| 13327 | đồ thêu | đồ thêu | sulam | 999999 |
+| 13328 | đồ trang điểm | đồ trang điểm | riasan | 999999 |
+| 13329 | đồ uống | đồ uống | minum | 999999 |
+| 13330 | đồ uống không cồn | đồ uống không cồn | minuman ringan | 999999 |
+| 13331 | đồ vật | đồ vật | objek | 999999 |
+| 13332 | đồ án tốt nghiệp | đồ án tốt nghiệp | disertasi | 999999 |
+| 13333 | đồ ăn | đồ ăn | makanan | 999999 |
+| 13334 | đồ ăn nhanh | đồ ăn nhanh | makanan cepat saji | 999999 |
+| 13335 | đồ đạc | đồ đạc | mebel | 999999 |
+| 13336 | đồi | đoi | bukit | 1692 |
+| 13337 | đồi xuân | đồi xuân | tel aviv | 999999 |
+| 13338 | đồn công an | đồn công an | kantor polisi | 999999 |
+| 13339 | đồn cảnh sát | đồn cảnh sát | kantor polisi | 999999 |
+| 13340 | đồn điền | đồn điền | perkebunan | 999999 |
+| 13341 | đồn đột | đồn đột | teripang | 999999 |
+| 13342 | đồng | đồng | uang | 101 |
+| 13343 | đồng bào | đồng bào | kompatriot | 999999 |
+| 13344 | đồng bằng | đồng bằng | dataran | 999999 |
+| 13345 | đồng chí | đồng chí | kamerad | 999999 |
+| 13346 | đồng cảm | đồng cảm | belas kasih | 999999 |
+| 13347 | đồng cỏ | đồng cỏ | padang rumput | 999999 |
+| 13348 | đồng diễn | đồng diễn | komorbid | 999999 |
+| 13349 | đồng hoá | đồng hoá | asimilasi | 999999 |
+| 13350 | đồng hóa | đồng hóa | asimilasi | 999999 |
+| 13351 | đồng hồ | đồng hồ | jam | 999999 |
+| 13352 | đồng hồ báo thức | đồng hồ báo thức | beker | 999999 |
+| 13353 | đồng hồ bấm giờ | đồng hồ bấm giờ | jam sukat | 999999 |
+| 13354 | đồng hồ cát | đồng hồ cát | jam pasir | 999999 |
+| 13355 | đồng hồ mặt trời | đồng hồ mặt trời | jam matahari | 999999 |
+| 13356 | đồng hồ nước | đồng hồ nước | jam air | 999999 |
+| 13357 | đồng hồ reo | đồng hồ reo | beker | 999999 |
+| 13358 | đồng hồ thông minh | đồng hồ thông minh | arloji pintar | 999999 |
+| 13359 | đồng hồ treo tường | đồng hồ treo tường | jam dinding | 999999 |
+| 13360 | đồng hồ tốc độ | đồng hồ tốc độ | speedometer | 999999 |
+| 13361 | đồng hồ đeo tay | đồng hồ đeo tay | jam tangan | 999999 |
+| 13362 | đồng hồ đo đường | đồng hồ đo đường | odometer | 999999 |
+| 13363 | đồng hồ đếm giờ | đồng hồ đếm giờ | jam sukat | 999999 |
+| 13364 | đồng liêu | đồng liêu | partner | 999999 |
+| 13365 | đồng lõa | đồng lõa | kaki tangan | 999999 |
+| 13366 | đồng lầy | đồng lầy | paya | 999999 |
+| 13367 | đồng minh | đồng minh | liga | 999999 |
+| 13368 | đồng mắc | đồng mắc | komorbid | 999999 |
+| 13369 | đồng mỹ | đồng mỹ | dolar | 999999 |
+| 13370 | đồng nghiệp | đồng nghiệp | partner | 999999 |
+| 13371 | đồng nguyên | đồng nguyên | kognat | 999999 |
+| 13372 | đồng phạm | đồng phạm | kaki tangan | 999999 |
+| 13373 | đồng phục | đồng phục | seragam | 999999 |
+| 13374 | đồng rêu | đồng rêu | tundra | 999999 |
+| 13375 | đồng rúp | đồng rúp | rubel | 999999 |
+| 13376 | đồng thanh | đồng thanh | perunggu | 999999 |
+| 13377 | đồng thoại | đồng thoại | dongeng | 999999 |
+| 13378 | đồng tiền | đồng tiền | keping | 999999 |
+| 13379 | đồng tâm | đồng tâm | konsentris | 999999 |
+| 13380 | đồng tính | đồng tính | homoseksual | 999999 |
+| 13381 | đồng tính luyến ái | đồng tính luyến ái | homoseksual | 999999 |
+| 13382 | đồng vàng | đồng vàng | perunggu | 999999 |
+| 13383 | đồng ý | đồng ý | setuju | 999999 |
+| 13384 | đồng điếu | đồng điếu | perunggu | 999999 |
+| 13385 | đồng đại | đồng đại | sinkron | 999999 |
+| 13386 | đồng đỏ | đồng đỏ | perunggu | 999999 |
+| 13387 | đổ | đổ | jatuh cinta | 864 |
+| 13388 | đổ bác | đổ bác | perjudian | 999999 |
+| 13389 | đổ mồ hôi | đổ mồ hôi | berkeringat | 999999 |
+| 13390 | đổi | đổi | ubah | 315 |
+| 13391 | đổi chỗ | đổi chỗ | ingsut | 999999 |
+| 13392 | đổi mới | đổi mới | inovasi | 999999 |
+| 13393 | đổi tính | đổi tính | transgender | 999999 |
+| 13394 | đỗ | đo | parkir | 1239 |
+| 13395 | độ | đo | derajat | 96 |
+| 13396 | độ bách phân | độ bách phân | celsius | 999999 |
+| 13397 | độ celsius | độ celsius | celsius | 999999 |
+| 13398 | độ dời | độ dời | perpindahan | 999999 |
+| 13399 | độ không tuyệt đối | độ không tuyệt đối | nol mutlak | 999999 |
+| 13400 | độ muối | độ muối | salinitas | 999999 |
+| 13401 | độ mặn | độ mặn | salinitas | 999999 |
+| 13402 | độ phân giải | độ phân giải | resolusi | 999999 |
+| 13403 | độ sâu | độ sâu | kedalaman | 999999 |
+| 13404 | độ tuổi | độ tuổi | usia | 999999 |
+| 13405 | độ ẩm | độ ẩm | kelembapan | 999999 |
+| 13406 | độc | độc | racun | 520 |
+| 13407 | độc bản | độc bản | pembaca | 999999 |
+| 13408 | độc chất học | độc chất học | toksikologi | 999999 |
+| 13409 | độc lập | độc lập | merdeka | 999999 |
+| 13410 | độc lực | độc lực | bakteri virulen | 999999 |
+| 13411 | độc ngữ | độc ngữ | monolog | 999999 |
+| 13412 | độc nhất | độc nhất | unik | 999999 |
+| 13413 | độc nhất vô nhị | độc nhất vô nhị | unik | 999999 |
+| 13414 | độc thân | độc thân | tembang | 999999 |
+| 13415 | độc tính | độc tính | toksisitas | 999999 |
+| 13416 | độc tố | độc tố | toksin | 999999 |
+| 13417 | độc ác | độc ác | kejam | 999999 |
+| 13418 | đội | đoi | tim | 316 |
+| 13419 | đội trưởng | đội trưởng | kapten | 999999 |
+| 13420 | động | động | bergerak | 46 |
+| 13421 | động cơ | động cơ | mesin | 999999 |
+| 13422 | động cơ tuốc bin hơi nước | động cơ tuốc bin hơi nước | turbin uap | 999999 |
+| 13423 | động cơ tên lửa | động cơ tên lửa | roket | 999999 |
+| 13424 | động cơ đốt trong | động cơ đốt trong | mesin pembakaran dalam | 999999 |
+| 13425 | động lượng | động lượng | impuls | 999999 |
+| 13426 | động lực học | động lực học | kinetika | 999999 |
+| 13427 | động mạch | động mạch | pembuluh nadi | 999999 |
+| 13428 | động mạch chủ | động mạch chủ | aorta | 999999 |
+| 13429 | động mạch phổi | động mạch phổi | arteri pulmonalis | 999999 |
+| 13430 | động não | động não | sumbang saran | 999999 |
+| 13431 | động năng | động năng | energi kinetik | 999999 |
+| 13432 | động tác | động tác | aksi | 999999 |
+| 13433 | động từ | động từ | kata kerja | 999999 |
+| 13434 | động từ nội hướng | động từ nội hướng | kata kerja intransitif | 999999 |
+| 13435 | động vật | động vật | hewan | 999999 |
+| 13436 | động vật bò sát | động vật bò sát | reptil | 999999 |
+| 13437 | động vật có màng ối | động vật có màng ối | amniota | 999999 |
+| 13438 | động vật có tay | động vật có tay | primata | 999999 |
+| 13439 | động vật có vú | động vật có vú | mamalia | 999999 |
+| 13440 | động vật có xương sống | động vật có xương sống | vertebrata | 999999 |
+| 13441 | động vật học | động vật học | zoologi | 999999 |
+| 13442 | động vật không xương sống | động vật không xương sống | invertebrata | 999999 |
+| 13443 | động vật linh trưởng | động vật linh trưởng | primata | 999999 |
+| 13444 | động vật miệng nguyên sinh | động vật miệng nguyên sinh | protostomia | 999999 |
+| 13445 | động vật thân mềm | động vật thân mềm | moluska | 999999 |
+| 13446 | động vật ăn cỏ | động vật ăn cỏ | herbivor | 999999 |
+| 13447 | động vật ăn phân | động vật ăn phân | koprofagia | 999999 |
+| 13448 | động vật ăn thịt | động vật ăn thịt | pemangsa | 999999 |
+| 13449 | động vật ăn thực vật | động vật ăn thực vật | herbivor | 999999 |
+| 13450 | động đất | động đất | gempa bumi | 999999 |
+| 13451 | đột biến | đột biến | mutasi | 999999 |
+| 13452 | đột ngột | đột ngột | tiba-tiba | 999999 |
+| 13453 | đột nhập | đột nhập | rampok | 999999 |
+| 13454 | đột quỵ | đột quỵ | strok | 999999 |
+| 13455 | đời nay | đời nay | sekarang ini | 999999 |
+| 13456 | đời thường | đời thường | lumrah | 999999 |
+| 13457 | đờm | đờm | dahak | 9176 |
+| 13458 | đỡ | đỡ | bangsal | 997 |
+| 13459 | đỡ đẻ | đỡ đẻ | bidan | 999999 |
+| 13460 | đợi | đợi | menunggu | 1030 |
+| 13461 | đợi cho | đợi cho | dengarkan | 999999 |
+| 13462 | đụ | đụ | entot | 4797 |
+| 13463 | đụ má | đụ má | entot | 999999 |
+| 13464 | đụ má mày | đụ má mày | keparat | 999999 |
+| 13465 | đụn cát | đụn cát | gumuk | 999999 |
+| 13466 | đụng | đụng | menyentuh | 2065 |
+| 13467 | đủ | đu | cukup | 340 |
+| 13468 | đủ rồi ! | đủ rồi ! | cukup | 999999 |
+| 13469 | đứa bé | đứa bé | anak | 999999 |
+| 13470 | đứa trẻ | đứa trẻ | anak | 999999 |
+| 13471 | đức | đức | jerman | 329 |
+| 13472 | đức a-la | đức a-la | allah | 999999 |
+| 13473 | đức phật | đức phật | buddha | 999999 |
+| 13474 | đức ông | đức ông | monsinyur | 999999 |
+| 13475 | đứng | đung | berdiri | 595 |
+| 13476 | đứng dậy | đứng dậy | naik | 999999 |
+| 13477 | đứng không | đứng không | gabut | 999999 |
+| 13478 | đứng núi này trông núi nọ | đứng núi này trông núi nọ | rumput tetangga selalu terlihat lebih hijau | 999999 |
+| 13479 | đứng đầu | đứng đầu | atas | 999999 |
+| 13480 | đừng | đung | jangan | 739 |
+| 13481 | đừng ngại | đừng ngại | terima kasih kembali | 999999 |
+| 13482 | đực | đực | pria | 2708 |
+| 13483 | đựng | đựng | memegang | 1400 |
+| 13484 | ōsaka | ōsaka | osaka | 999999 |
+| 13485 | ơi | ơi | ya | 1612 |
+| 13486 | ưng | ung | oke | 2817 |
+| 13487 | ưng biển | ưng biển | elang tiram | 999999 |
+| 13488 | ưu | uu | unggul | 1166 |
+| 13489 | ước chung lớn nhất | ước chung lớn nhất | faktor persekutuan terbesar | 999999 |
+| 13490 | ước lược | ước lược | mempersingkat | 999999 |
+| 13491 | ước mong | ước mong | bermimpi | 999999 |
+| 13492 | ước mơ | ước mơ | mimpi | 999999 |
+| 13493 | ước số chung lớn nhất | ước số chung lớn nhất | faktor persekutuan terbesar | 999999 |
+| 13494 | ướp | ướp | pemarinadean | 2757 |
+| 13495 | ướt | uot | basah | 1928 |
+| 13496 | ả rập xê út | ả rập xê út | arab saudi | 999999 |
+| 13497 | ả-rập xau-đi | ả-rập xau-đi | arab saudi | 999999 |
+| 13498 | ảm đậm | ảm đậm | abu-abu | 999999 |
+| 13499 | ảnh | ảnh | dia | 216 |
+| 13500 | ảnh chụp màn hình | ảnh chụp màn hình | cuplikan layar | 999999 |
+| 13501 | ảnh chụp trên không | ảnh chụp trên không | citra udara | 999999 |
+| 13502 | ảnh hưởng | ảnh hưởng | pengaruh | 999999 |
+| 13503 | ảnh khỏa thân | ảnh khỏa thân | telanjang | 999999 |
+| 13504 | ảnh lõa thể | ảnh lõa thể | telanjang | 999999 |
+| 13505 | ảnh nổi ba chiều | ảnh nổi ba chiều | hologram | 999999 |
+| 13506 | ảnh render | ảnh render | render | 999999 |
+| 13507 | ảnh thánh | ảnh thánh | arca | 999999 |
+| 13508 | ảnh từ không trung | ảnh từ không trung | citra udara | 999999 |
+| 13509 | ảnh tự chụp | ảnh tự chụp | swafoto | 999999 |
+| 13510 | ảnh tự sướng | ảnh tự sướng | swafoto | 999999 |
+| 13511 | ảo | ảo | kertas | 1401 |
+| 13512 | ảo tưởng | ảo tưởng | ilusi | 999999 |
+| 13513 | ảo ảnh | ảo ảnh | fatamorgana | 999999 |
+| 13514 | ấm | am | hangat | 1382 |
+| 13515 | ấm lên toàn cầu | ấm lên toàn cầu | pemanasan global | 999999 |
+| 13516 | ấm lò | ấm lò | samovar | 999999 |
+| 13517 | ấm pha trà | ấm pha trà | poci | 999999 |
+| 13518 | ấm trà | ấm trà | poci | 999999 |
+| 13519 | ấm xa-mô-va | ấm xa-mô-va | samovar | 999999 |
+| 13520 | ấn | ấn | india | 610 |
+| 13521 | ấn bản | ấn bản | eksemplar | 999999 |
+| 13522 | ấn chương | ấn chương | anjing laut | 999999 |
+| 13523 | ấn tượng | ấn tượng | impresi | 999999 |
+| 13524 | ấn độ | ấn độ | india | 999999 |
+| 13525 | ấn độ dương | ấn độ dương | samudra hindia | 999999 |
+| 13526 | ấn-độ giáo | ấn-độ giáo | agama hindu | 999999 |
+| 13527 | ấp | ấp | desa | 1693 |
+| 13528 | ấu trùng | ấu trùng | jentik | 999999 |
+| 13529 | ấy | ay | itu | 381 |
+| 13530 | ầm | am | ribut | 3195 |
+| 13531 | ẩm | am | lembap | 1088 |
+| 13532 | ẩm kế | ẩm kế | higrometer | 999999 |
+| 13533 | ẩm thực | ẩm thực | kuliner | 999999 |
+| 13534 | ẩm độ | ẩm độ | kelembapan | 999999 |
+| 13535 | ẩn | an | laten | 1109 |
+| 13536 | ẩn dụ | ẩn dụ | majas | 999999 |
+| 13537 | ẩn sĩ | ẩn sĩ | resi | 999999 |
+| 13538 | ẩu đả | ẩu đả | baterai | 999999 |
+| 13539 | ẵm | ẵm | bawa | 6898 |
+| 13540 | ếch | ech | kodok | 3101 |
+| 13541 | ỉa | ỉa | beol | 7242 |
+| 13542 | ỉa chảy | ỉa chảy | diare | 999999 |
+| 13543 | ốc | ốc | bekicot | 1383 |
+| 13544 | ốc anh vũ | ốc anh vũ | nautilus | 999999 |
+| 13545 | ốc mượn hồn | ốc mượn hồn | kelomang | 999999 |
+| 13546 | ốc tai | ốc tai | koklea | 999999 |
+| 13547 | ốc đa hoa | ốc đa hoa | ottawa | 999999 |
+| 13548 | ốc đảo | ốc đảo | oasis | 999999 |
+| 13549 | ối giời ơi | ối giời ơi | astaga | 999999 |
+| 13550 | ối trời ơi | ối trời ơi | astaga | 999999 |
+| 13551 | ốm | ốm | kurus | 2103 |
+| 13552 | ống | ống | pipa | 1228 |
+| 13553 | ống chích | ống chích | semprotan | 999999 |
+| 13554 | ống dẫn lưu | ống dẫn lưu | kateter | 999999 |
+| 13555 | ống dẫn nước tiểu | ống dẫn nước tiểu | uretra | 999999 |
+| 13556 | ống dẫn đái | ống dẫn đái | ureter | 999999 |
+| 13557 | ống hai cực | ống hai cực | diode | 999999 |
+| 13558 | ống heo | ống heo | celengan | 999999 |
+| 13559 | ống hút | ống hút | sedotan | 999999 |
+| 13560 | ống khuyển | ống khuyển | betis depan | 999999 |
+| 13561 | ống khói | ống khói | cerobong | 999999 |
+| 13562 | ống nghe | ống nghe | stetoskop | 999999 |
+| 13563 | ống ngắm | ống ngắm | teropong | 999999 |
+| 13564 | ống nhòm | ống nhòm | teropong | 999999 |
+| 13565 | ống nói | ống nói | penerima | 999999 |
+| 13566 | ống nước | ống nước | pipa | 999999 |
+| 13567 | ống quyển | ống quyển | betis depan | 999999 |
+| 13568 | ống sáo | ống sáo | pipa | 999999 |
+| 13569 | ống thu thanh | ống thu thanh | mikrofon | 999999 |
+| 13570 | ống thuốc | ống thuốc | ampul | 999999 |
+| 13571 | ống thông | ống thông | kateter | 999999 |
+| 13572 | ống tiêm | ống tiêm | semprotan | 999999 |
+| 13573 | ống tiêu | ống tiêu | pipa | 999999 |
+| 13574 | ống tên | ống tên | tarkas | 999999 |
+| 13575 | ống vòi | ống vòi | selang | 999999 |
+| 13576 | ống xì đồng | ống xì đồng | sumpitan | 999999 |
+| 13577 | ống điện thoại | ống điện thoại | penerima | 999999 |
+| 13578 | ống đàn ống | ống đàn ống | pipa | 999999 |
+| 13579 | ống đái | ống đái | uretra | 999999 |
+| 13580 | ống đồng | ống đồng | betis depan | 999999 |
+| 13581 | ốt-ta-oa | ốt-ta-oa | ottawa | 999999 |
+| 13582 | ốt-xlô | ốt-xlô | oslo | 999999 |
+| 13583 | ồn | on | ribut | 1876 |
+| 13584 | ổ | ổ | relung | 999999 |
+| 13585 | ổ chuột | ổ chuột | kawasan kumuh | 999999 |
+| 13586 | ổ cắm điện | ổ cắm điện | soket | 999999 |
+| 13587 | ổ khóa | ổ khóa | kunci | 999999 |
+| 13588 | ổ mắt | ổ mắt | orbita | 999999 |
+| 13589 | ổ trục | ổ trục | bantalan | 999999 |
+| 13590 | ổ điện | ổ điện | soket | 999999 |
+| 13591 | ổ đĩa cứng | ổ đĩa cứng | cakram keras | 999999 |
+| 13592 | ổ đỡ | ổ đỡ | bantalan | 999999 |
+| 13593 | ổ đỡ trục | ổ đỡ trục | bantalan | 999999 |
+| 13594 | ổi | ổi | jambu batu | 5001 |
+| 13595 | ổn | on | brankas | 774 |
+| 13596 | ổn định | ổn định | brankas | 999999 |
+| 13597 | ổng | ổng | dia | 3923 |
+| 13598 | ộp oạp | ộp oạp | kekok | 999999 |
+| 13599 | ộp ộp | ộp ộp | kekok | 999999 |
+| 13600 | ớt | ớt | cabai | 2363 |
+| 13601 | ớt chuông | ớt chuông | paprika | 999999 |
+| 13602 | ớt hiểm | ớt hiểm | cabai rawit | 999999 |
+| 13603 | ớt ngọt | ớt ngọt | paprika | 999999 |
+| 13604 | ờ | ờ | ya | 999999 |
+| 13605 | ở | ở | di dalam | 12 |
+| 13606 | ở bên trái | ở bên trái | kiri | 999999 |
+| 13607 | ở giữa | ở giữa | di antara | 999999 |
+| 13608 | ở đâu | ở đâu | di mana | 999999 |
+| 13609 | ợ | ợ | beserdawa | 999999 |
+| 13610 | ợ nóng | ợ nóng | nyeri ulu hati | 999999 |
+| 13611 | ụt ịt | ụt ịt | ngok | 999999 |
+| 13612 | ủ | ủ | penganilan | 999999 |
+| 13613 | ủ su | ủ su | wushu | 999999 |
+| 13614 | ủi | ủi | setrika | 2364 |
+| 13615 | ủn ỉn | ủn ỉn | ngok | 999999 |
+| 13616 | ủng | ung | bot | 1250 |
+| 13617 | ủng hộ | ủng hộ | mendukung | 999999 |
+| 13618 | ủy ban học chánh | ủy ban học chánh | komite sekolah | 999999 |
+| 13619 | ủy ban học khu | ủy ban học khu | komite sekolah | 999999 |
+| 13620 | ức | ức | seratus ribu | 1542 |
+| 13621 | ứng cử viên | ứng cử viên | kandidat | 999999 |
+| 13622 | ứng dụng | ứng dụng | aplikasi | 999999 |
+| 13623 | ừ | ừ | ya | 999999 |
+| 13624 | … nghĩa là gì? | … nghĩa là gì? | apakah arti dari ...? | 999999 |

@@ -85,3 +85,5 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 58 | 他知道。 | — | 3·他 103·知道 |
 | 59 | 水很近。 | — | 150·水 197·近 |
 | 60 | 牙齿是白的。 | — | 77·牙齿 175·白 |
+| 61 | 我吃饭。 | wo chi fan。 | Kurasi Sumber Lain [Saya makan nasi.] |
+| 62 | 我的家在这里。 | wo de jia zai zhe li。 | Kurasi Sumber Lain [Rumah saya di sini.] |

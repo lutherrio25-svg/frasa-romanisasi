@@ -64,3 +64,4 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 42 | သူရေသောက်သည် | su re sau k sany | `kurasi-asisten swadesh` |
 | 43 | အိမ်ကြီးသည် | i m kri sany | `kurasi-asisten swadesh` |
 | 44 | ဒီနေ့ပူသည် | di ne pu sany | `kurasi-asisten swadesh` |
+| 45 | ကျွန်တော် ထမင်း စားသည်။ | kywan tau thamang ca sany။ | Kurasi Sumber Lain [Saya makan nasi.] |

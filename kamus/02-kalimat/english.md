@@ -88,3 +88,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 62 | He knows. | — | 3·he 103·know |
 | 63 | The water is near. | — | 150·water 197·near |
 | 64 | The tooth is white. | — | 77·tooth 175·white |
+| 65 | I eat rice. | I eat rice. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 66 | My house is here. | My house is here. | Kurasi Sumber Lain [Rumah saya di sini.] |

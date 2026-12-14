@@ -88,3 +88,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 62 | Malam hitam. | — | 177·malam 176·hitam |
 | 63 | Siapa datang? | — | 11·siapa 122·datang |
 | 64 | Dia tahu. | — | 3·dia 103·tahu |
+| 65 | Saya makan nasi. | Saya makan nasi. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 66 | Rumah saya di sini. | Rumah saya di sini. | Kurasi Sumber Lain [Rumah saya di sini.] |

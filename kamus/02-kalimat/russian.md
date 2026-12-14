@@ -81,3 +81,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 55 | Он знает. | — | 3·он 103·знать |
 | 56 | Вода близка. | — | 150·вода 197·близкий |
 | 57 | Зуб белый. | — | 77·зуб 175·белый |
+| 58 | Я ем рис. | Ya yem ris. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 59 | Мой дом здесь. | Moy dom zdes’. | Kurasi Sumber Lain [Rumah saya di sini.] |

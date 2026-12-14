@@ -80,3 +80,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 54 | 그는 알아요. | — | 3·그 103·알다 |
 | 55 | 물이 가깝다. | — | 150·물 197·가깝다 |
 | 56 | 이빨은 하얗다. | — | 77·이빨 175·하얗다 |
+| 57 | 나는 밥을 먹는다. | naneun babeul meokneunda. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 58 | 우리 집은 여기 있다. | uri jibeun yeogi itda. | Kurasi Sumber Lain [Rumah saya di sini.] |

@@ -88,3 +88,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 62 | Anh ấy biết. | — | 3·anh ấy 103·biết |
 | 63 | Nước gần. | — | 150·nước 197·gần |
 | 64 | Răng trắng. | — | 77·răng 175·trắng |
+| 65 | Tôi ăn cơm. | Tôi ăn cơm. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 66 | Nhà tôi ở đây. | Nhà tôi ở đây. | Kurasi Sumber Lain [Rumah saya di sini.] |

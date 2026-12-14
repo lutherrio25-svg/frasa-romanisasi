@@ -54,3 +54,5 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 32 | Uma boot tebes | Uma boot tebes | `kurasi-asisten swadesh` |
 | 33 | Ami bai eskola | Ami bai eskola | `kurasi-asisten swadesh` |
 | 34 | Loron ida rahun | Loron ida rahun | `kurasi-asisten swadesh` |
+| 35 | Ha'u han bein. | Ha'u han bein. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 36 | Uma hau iha ne'e. | Uma hau iha ne'e. | Kurasi Sumber Lain [Rumah saya di sini.] |

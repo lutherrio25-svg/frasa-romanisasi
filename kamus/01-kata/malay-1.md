@@ -3502,4324 +3502,4327 @@
 | 3494 | kunyit | kunyit | kunyit | 6415 |
 | 3495 | Kuomintang | Kuomintang | Kuomintang | 999999 |
 | 3496 | kuping | kuping | telinga | 999999 |
-| 3497 | kurang | kurang | kurang | 370 |
-| 3498 | kurap | kurap | kurap | 21432 |
-| 3499 | kurator | kurator | kurator | 13827 |
-| 3500 | Kurdish | Kurdish | Kurdi | 999999 |
-| 3501 | Kurdistan | Kurdistan | Kurdistan | 999999 |
-| 3502 | kurikulum | kurikulum | kurikulum | 9040 |
-| 3503 | kurium | kurium | kurium | 999999 |
-| 3504 | kursi | kursi | kursi | 6905 |
-| 3505 | Kursk | Kursk | Kursk | 999999 |
-| 3506 | kursor | kursor | kursor | 999999 |
-| 3507 | kurungan | kurungan | kurungan | 4149 |
-| 3508 | kurus | kurus | kurus | 3609 |
-| 3509 | kusyen | kusyen | bantal | 23347 |
-| 3510 | kutil | kutil | kutil | 999999 |
-| 3511 | kutu | kutu | kutu | 6125 |
-| 3512 | kutub | kutub | kutub | 5726 |
-| 3513 | kutubkhanah | kutubkhanah | perpustakaan | 999999 |
-| 3514 | kuyuk | kuyuk | anjing | 999999 |
-| 3515 | Kwangju | Kwangju | Kwangju | 999999 |
-| 3516 | kyoto | kyoto | kyoto | 13241 |
-| 3517 | kyushu | kyushu | kyushu | 22296 |
-| 3518 | la | la | la | 247 |
-| 3519 | La Crosse | La Crosse | La Crosse | 999999 |
-| 3520 | La Fontaine | La Fontaine | La Fontaine | 999999 |
-| 3521 | La Rochefoucauld | La Rochefoucauld | La Rochefoucauld | 999999 |
-| 3522 | La Spezia | La Spezia | La Spezia | 999999 |
-| 3523 | La Tour | La Tour | La Tour | 999999 |
-| 3524 | label | label | label | 4617 |
-| 3525 | laberang | laberang | laberang | 999999 |
-| 3526 | labial | labial | labial | 999999 |
-| 3527 | labirin | labirin | labirin | 18173 |
-| 3528 | labu | labu | labu | 6220 |
-| 3529 | laci | laci | laci | 6320 |
-| 3530 | lada | lada | lada | 6416 |
-| 3531 | ladam | ladam | ladam | 25270 |
-| 3532 | ladu | ladu | ladu | 12963 |
-| 3533 | ladung | ladung | ladung | 999999 |
-| 3534 | lagak | lagak | lagak | 14563 |
-| 3535 | lagi | lagi | lagi | 25 |
-| 3536 | Lagomorpha | Lagomorpha | Lagomorpha | 999999 |
-| 3537 | lagos | lagos | lagos | 13243 |
-| 3538 | lagu | lagu | lagu | 120 |
-| 3539 | lagu rakyat | lagu rakyat | musik rakyat | 999999 |
-| 3540 | lagun | lagun | laguna | 999999 |
-| 3541 | lahir | lahir | lahir | 533 |
-| 3542 | lahore | lahore | lahore | 12476 |
-| 3543 | lain | lain | lain | 55 |
-| 3544 | lakan | lakan | sakhlat | 999999 |
-| 3545 | lakaran | lakaran | lukisan | 7265 |
-| 3546 | laki-laki | laki-laki | lelaki | 37 |
-| 3547 | lakon | lakon | lakon | 16201 |
-| 3548 | lakon layar | lakon layar | skenario | 999999 |
-| 3549 | lakonan | lakonan | permainan | 1490 |
-| 3550 | laktasi | laktasi | laktasi | 999999 |
-| 3551 | laktosa | laktosa | laktosa | 23982 |
-| 3552 | laku | laku | laku | 1959 |
-| 3553 | lalai | lalai | lalai | 9205 |
-| 3554 | lalat | lalat | lalat | 3991 |
-| 3555 | lalat rumah | lalat rumah | lalat | 999999 |
-| 3556 | lali | lali | lali | 11622 |
-| 3557 | lalim | lalim | lalim | 999999 |
-| 3558 | laluan | laluan | laluan | 641 |
-| 3559 | lam | lam | lam | 4804 |
-| 3560 | lama | lama | lama | 115 |
-| 3561 | laman | laman | jarak | 1924 |
-| 3562 | Lamarck | Lamarck | Lamarck | 999999 |
-| 3563 | lambaian | lambaian | lambaian | 19990 |
-| 3564 | lambang | lambang | lambang | 4973 |
-| 3565 | lambat | lambat | lambat | 926 |
-| 3566 | lambung | lambung | lambung | 13245 |
-| 3567 | Lamiaceae | Lamiaceae | Lamiaceae | 999999 |
-| 3568 | lampin | lampin | lampin | 23723 |
-| 3569 | lampiran | lampiran | lampiran | 12588 |
-| 3570 | lampu | lampu | lampu | 844 |
-| 3571 | lampu kalimantang | lampu kalimantang | lampu neon | 999999 |
-| 3572 | lampu neon | lampu neon | lampu neon | 999999 |
-| 3573 | lampu pendarfluor | lampu pendarfluor | lampu neon | 999999 |
-| 3574 | lampu picit | lampu picit | senter | 999999 |
-| 3575 | lamun | lamun | lamun | 999999 |
-| 3576 | lancang | lancang | lancang | 15338 |
-| 3577 | lancar | lancar | lancar | 1331 |
-| 3578 | Lancashire | Lancashire | Lancashire | 999999 |
-| 3579 | landak | landak | landak | 13246 |
-| 3580 | landak laut | landak laut | bulu babi | 999999 |
-| 3581 | landasan | landasan | landasan | 2039 |
-| 3582 | landasan terbang | landasan terbang | makadam | 999999 |
-| 3583 | lander | lander | lander | 24535 |
-| 3584 | landskap | landskap | pemandangan | 25274 |
-| 3585 | langau | langau | langau | 999999 |
-| 3586 | langganan | langganan | langganan | 26652 |
-| 3587 | langgeng | langgeng | langgeng | 999999 |
-| 3588 | langit | langit | langit | 1047 |
-| 3589 | langkah | langkah | langkah | 750 |
-| 3590 | langking | langking | hitam | 999999 |
-| 3591 | langsir | langsir | langsir | 9388 |
-| 3592 | Languedoc-Roussillon | Languedoc-Roussillon | Languedoc-Roussillon | 999999 |
-| 3593 | lanjut | lanjut | lanjut | 1640 |
-| 3594 | lanset | lanset | lanset | 999999 |
-| 3595 | lantai | lantai | lantai | 2512 |
-| 3596 | lantanum | lantanum | lantanum | 999999 |
-| 3597 | lantik | lantik | lantik | 11026 |
-| 3598 | lao | lao | lao | 14101 |
-| 3599 | Laocoon | Laocoon | Laocoon | 999999 |
-| 3600 | lapan | lapan | delapan | 1210 |
-| 3601 | lapangan | lapangan | lapangan | 1048 |
-| 3602 | lapangan bola | lapangan bola | lapangan bola | 999999 |
-| 3603 | Lapangan Terbang Blagnac | Lapangan Terbang Blagnac | Toulouse | 999999 |
-| 3604 | lapel | lapel | lapel | 999999 |
-| 3605 | lapik | lapik | lapik | 16921 |
-| 3606 | lapisan | lapisan | lapisan | 3786 |
-| 3607 | Laplace | Laplace | Laplace | 999999 |
-| 3608 | laporan | laporan | laporan | 737 |
-| 3609 | lapuk | lapuk | tua | 9279 |
-| 3610 | Laramie | Laramie | Laramie | 999999 |
-| 3611 | larangan | larangan | larangan | 3787 |
-| 3612 | laras | laras | laras | 11027 |
-| 3613 | larat | larat | larat | 9843 |
-| 3614 | largo | largo | largo | 999999 |
-| 3615 | lari | lari | lari | 455 |
-| 3616 | laringitis | laringitis | laringitis | 999999 |
-| 3617 | larutan | larutan | larutan | 23986 |
-| 3618 | larva | larva | larva | 26658 |
-| 3619 | las | las | las | 5632 |
-| 3620 | Las Cruces | Las Cruces | Las Cruces | 999999 |
-| 3621 | laser | laser | laser | 3861 |
-| 3622 | lat | lat | lat | 8256 |
-| 3623 | latar | latar | latar | 4065 |
-| 3624 | laten | laten | laten | 999999 |
-| 3625 | lateral | lateral | lateral | 999999 |
-| 3626 | Lateran | Lateran | Lateran | 999999 |
-| 3627 | latih tubi | latih tubi | latihan | 999999 |
-| 3628 | latitud | latitud | garis lintang | 14102 |
-| 3629 | Latvia | Latvia | Latvia | 999999 |
-| 3630 | lauk | lauk | lauk | 8812 |
-| 3631 | laungan | laungan | teriakan | 19991 |
-| 3632 | Lausanne | Lausanne | Lausanne | 999999 |
-| 3633 | Lausanne, Switzerland | Lausanne, Switzerland | Lausanne | 999999 |
-| 3634 | laut | laut | laut | 525 |
-| 3635 | Laut Adriatik | Laut Adriatik | Laut Adriatik | 999999 |
-| 3636 | Laut Andaman | Laut Andaman | Laut Andaman | 999999 |
-| 3637 | Laut Azov | Laut Azov | Laut Azov | 999999 |
-| 3638 | Laut Baltik | Laut Baltik | Laut Baltik | 999999 |
-| 3639 | Laut Hitam | Laut Hitam | Laut Hitam | 999999 |
-| 3640 | Laut Ionia | Laut Ionia | Laut Ionia | 999999 |
-| 3641 | Laut Ireland | Laut Ireland | Laut Irlandia | 999999 |
-| 3642 | Laut Kaspia | Laut Kaspia | Laut Kaspia | 999999 |
-| 3643 | Laut Kuning | Laut Kuning | Laut Kuning | 999999 |
-| 3644 | Laut Laptev | Laut Laptev | Laut Laptev | 999999 |
-| 3645 | Laut Mati | Laut Mati | Laut Mati | 999999 |
-| 3646 | Laut Okhotsk | Laut Okhotsk | Laut Okhotsk | 999999 |
-| 3647 | Laut Putih | Laut Putih | Laut Putih | 999999 |
-| 3648 | Laut Tasman | Laut Tasman | Laut Tasman | 999999 |
-| 3649 | Laut Utara | Laut Utara | Laut Utara | 999999 |
-| 3650 | lautan | lautan | lautan | 1007 |
-| 3651 | lavender | lavender | lavender | 18176 |
-| 3652 | lawan | lawan | lawan | 628 |
-| 3653 | lawrence | lawrence | lawrence | 3993 |
-| 3654 | lawrensium | lawrensium | lawrensium | 999999 |
-| 3655 | Lawton | Lawton | Lawton | 999999 |
-| 3656 | layu | layu | layu | 12589 |
-| 3657 | lazarus | lazarus | lazarus | 11028 |
-| 3658 | lazimnya | lazimnya | biasanya | 8416 |
-| 3659 | lb | lb | paun | 999999 |
-| 3660 | Le Duc Tho | Le Duc Tho | Le Duc Tho | 999999 |
-| 3661 | Le Havre | Le Havre | Le Havre | 999999 |
-| 3662 | lebah | lebah | lebah | 2998 |
-| 3663 | lebar | lebar | lebar | 3207 |
-| 3664 | lebih | lebih | lebih | 41 |
-| 3665 | leftenan jeneral | leftenan jeneral | letnan jenderal | 999999 |
-| 3666 | legap | legap | legap | 999999 |
-| 3667 | legum | legum | legum | 999999 |
-| 3668 | legung | legung | legung | 999999 |
-| 3669 | leher | leher | leher | 2245 |
-| 3670 | leher baju | leher baju | leher baju | 999999 |
-| 3671 | leher botol | leher botol | leher botol | 999999 |
-| 3672 | leicester | leicester | leicester | 8260 |
-| 3673 | leipzig | leipzig | leipzig | 18179 |
-| 3674 | lejar | lejar | lejar | 26670 |
-| 3675 | leksem | leksem | leksem | 999999 |
-| 3676 | leksikografi | leksikografi | leksikografi | 999999 |
-| 3677 | leksis | leksis | leksis | 999999 |
-| 3678 | lekuk | lekuk | lekuk | 23354 |
-| 3679 | lelabu | lelabu | labu | 999999 |
-| 3680 | lelaki | lelaki | pria | 71 |
-| 3681 | lemah | lemah | lemah | 1076 |
-| 3682 | lemak | lemak | lemak | 1814 |
-| 3683 | lembah | lembah | lembah | 2819 |
-| 3684 | lembap | lembap | lembap | 4806 |
-| 3685 | lembar | lembar | lembar | 15749 |
-| 3686 | lembing | lembing | lembing | 4895 |
-| 3687 | lembu | lembu | sapi | 1409 |
-| 3688 | Lembu Apis | Lembu Apis | Apis | 999999 |
-| 3689 | lembu daging | lembu daging | sapi | 999999 |
-| 3690 | lembu kasi | lembu kasi | lembu kasi | 999999 |
-| 3691 | lembur | lembur | lembur | 999999 |
-| 3692 | lembut | lembut | lembut | 1460 |
-| 3693 | lemur | lemur | lemur | 999999 |
-| 3694 | lencana | lencana | lencana | 2935 |
-| 3695 | lendir | lendir | lendir | 14871 |
-| 3696 | lengai | lengai | lengai | 21452 |
-| 3697 | lengan bawah | lengan bawah | lengan bawah | 999999 |
-| 3698 | lenggang | lenggang | lenggang | 17401 |
-| 3699 | lengkap | lengkap | lengkap | 1995 |
-| 3700 | lengket | lengket | lengket | 999999 |
-| 3701 | lengkuas | lengkuas | lengkuas | 999999 |
-| 3702 | lengkungan | lengkungan | lengkungan | 20353 |
-| 3703 | leo | leo | leo | 3545 |
-| 3704 | leon | leon | leon | 5462 |
-| 3705 | leonardo | leonardo | leonardo | 13250 |
-| 3706 | Leonberg | Leonberg | Leonberg | 999999 |
-| 3707 | leonidas | leonidas | leonidas | 20354 |
-| 3708 | lepa | lepa | lepa | 12208 |
-| 3709 | lepas | lepas | lepas | 311 |
-| 3710 | leper | leper | leper | 24543 |
-| 3711 | lereng | lereng | lereng | 18732 |
-| 3712 | lesbian | lesbian | lesbian | 8813 |
-| 3713 | lesen | lesen | kebebasan | 1674 |
-| 3714 | Lesseps | Lesseps | Lesseps | 999999 |
-| 3715 | lesu | lesu | lesu | 16596 |
-| 3716 | lesung | lesung | lesung | 14569 |
-| 3717 | leter | leter | leter | 999999 |
-| 3718 | letjen | letjen | letnan jenderal | 999999 |
-| 3719 | letkol | letkol | letnan kolonel | 13677 |
-| 3720 | letup-letup | letup-letup | letup-letup | 999999 |
-| 3721 | leukemia | leukemia | leukemia | 17702 |
-| 3722 | leukoma | leukoma | leukoma | 999999 |
-| 3723 | Levant | Levant | Levant | 999999 |
-| 3724 | levi | levi | cukai | 999999 |
-| 3725 | lewat | lewat | lewat | 1388 |
-| 3726 | lexington | lexington | lexington | 24545 |
-| 3727 | Lhotse | Lhotse | Lhotse | 999999 |
-| 3728 | Li Po | Li Po | Li Po | 999999 |
-| 3729 | liar | liar | liar | 1430 |
-| 3730 | libel | libel | fitnah | 999999 |
-| 3731 | liberal | liberal | liberal | 14571 |
-| 3732 | liberalisme | liberalisme | liberalisme | 9044 |
-| 3733 | Liberia | Liberia | Liberia | 999999 |
-| 3734 | libido | libido | libido | 999999 |
-| 3735 | libra | libra | libra | 15521 |
-| 3736 | Libreville | Libreville | Libreville | 999999 |
-| 3737 | liburan | liburan | liburan | 10192 |
-| 3738 | libya | libya | libya | 8261 |
-| 3739 | licin | licin | licin | 4618 |
-| 3740 | lidah | lidah | lidah | 3052 |
-| 3741 | lidah buaya | lidah buaya | lidah buaya | 999999 |
-| 3742 | lidah jin | lidah jin | lidah jin | 999999 |
-| 3743 | Liechtenstein | Liechtenstein | Liechtenstein | 999999 |
-| 3744 | Liepaja | Liepaja | Liepaja | 999999 |
-| 3745 | liga | liga | liga | 818 |
-| 3746 | ligamen | ligamen | ligamen | 23991 |
-| 3747 | lignin | lignin | lignin | 999999 |
-| 3748 | lignit | lignit | lignit | 999999 |
-| 3749 | Liguria | Liguria | Liguria | 999999 |
-| 3750 | lihat | lihat | lihat | 70 |
-| 3751 | lilitan | lilitan | lilitan | 26686 |
-| 3752 | Lille | Lille | Lille | 999999 |
-| 3753 | Lilongwe | Lilongwe | Lilongwe | 999999 |
-| 3754 | lima | lima | lima | 363 |
-| 3755 | limas | limas | limas | 999999 |
-| 3756 | limau bali | limau bali | jeruk bali | 999999 |
-| 3757 | Limeira | Limeira | Limeira | 999999 |
-| 3758 | limerik | limerik | seloka | 999999 |
-| 3759 | limfa | limfa | limfa | 999999 |
-| 3760 | limfoma | limfoma | limfoma | 13830 |
-| 3761 | limfosit | limfosit | limfosit | 999999 |
-| 3762 | limnologi | limnologi | limnologi | 999999 |
-| 3763 | limousin | limousin | limusin | 24546 |
-| 3764 | limpa | limpa | limpa | 16214 |
-| 3765 | limpahan | limpahan | limpahan | 18187 |
-| 3766 | lin | lin | lin | 5822 |
-| 3767 | lincoln | lincoln | lincoln | 3669 |
-| 3768 | Linear A | Linear A | Linear A | 999999 |
-| 3769 | Linear B | Linear B | Linear B | 999999 |
-| 3770 | linen | linen | linen | 25280 |
-| 3771 | Ling Pao | Ling Pao | Ling Pao | 999999 |
-| 3772 | lingga | lingga | lingga | 21461 |
-| 3773 | Lingkaran Kuiper | Lingkaran Kuiper | Sabuk Kuiper | 999999 |
-| 3774 | lingkungan | lingkungan | lingkungan | 4233 |
-| 3775 | lingsa | lingsa | lingsa | 999999 |
-| 3776 | linguistik | linguistik | linguistik | 21462 |
-| 3777 | lino | lino | linoleum | 999999 |
-| 3778 | linoleum | linoleum | linoleum | 999999 |
-| 3779 | lintah | lintah | lintah | 9392 |
-| 3780 | lintasan | lintasan | lintasan | 11126 |
-| 3781 | Linux | Linux | Linux | 999999 |
-| 3782 | lipan | lipan | lipan | 15522 |
-| 3783 | lipas | lipas | lipas | 8034 |
-| 3784 | lipatan | lipatan | lipatan | 9045 |
-| 3785 | lipid | lipid | lipid | 999999 |
-| 3786 | lipoprotein | lipoprotein | lipoprotein | 999999 |
-| 3787 | lirik | lirik | lirik | 1491 |
-| 3788 | liris | liris | liris | 999999 |
-| 3789 | lisan | lisan | lisan | 2880 |
-| 3790 | Lisianthus | Lisianthus | Lishianthus | 999999 |
-| 3791 | litar pintas | litar pintas | korsleting | 999999 |
-| 3792 | liter | liter | liter | 7267 |
-| 3793 | literasi | literasi | melek aksara | 21465 |
-| 3794 | litigan | litigan | pendakwa | 999999 |
-| 3795 | litigasi | litigasi | dakwaan | 999999 |
-| 3796 | litium | litium | litium | 23358 |
-| 3797 | litotes | litotes | litotes | 999999 |
-| 3798 | Little John | Little John | Little John | 999999 |
-| 3799 | Little Rock | Little Rock | Little Rock | 999999 |
-| 3800 | Little Rock, Arkansas | Little Rock, Arkansas | Little Rock | 999999 |
-| 3801 | Livonia | Livonia | Livonia | 999999 |
-| 3802 | Ljubljana | Ljubljana | Ljubljana | 999999 |
-| 3803 | lobak | lobak | lobak | 5464 |
-| 3804 | Lobito | Lobito | Lobito | 999999 |
-| 3805 | Lodz | Lodz | Lodz | 999999 |
-| 3806 | logamaya | logamaya | maya | 999999 |
-| 3807 | loghat | loghat | dialek | 3863 |
-| 3808 | logik | logik | koheren | 3670 |
-| 3809 | logistik | logistik | logistik | 11342 |
-| 3810 | Logrono | Logrono | Logrono | 999999 |
-| 3811 | lokasi | lokasi | lokasi | 709 |
-| 3812 | lokio | lokio | lokio | 999999 |
-| 3813 | lokomotif | lokomotif | lokomotif | 24547 |
-| 3814 | lolongan | lolongan | raungan | 26692 |
-| 3815 | Lome | Lome | Lome | 999999 |
-| 3816 | lompang | lompang | gersang | 26693 |
-| 3817 | lompat kijang | lompat kijang | lompat kijang | 999999 |
-| 3818 | london | london | london | 845 |
-| 3819 | Long Island | Long Island | Long Island | 999999 |
-| 3820 | longitud | longitud | membujur | 13833 |
-| 3821 | longkang | longkang | parit | 7147 |
-| 3822 | lori | lori | lori | 2936 |
-| 3823 | lorong | lorong | lorong | 2078 |
-| 3824 | Los Alamos | Los Alamos | Los Alamos | 999999 |
-| 3825 | Los Angeles | Los Angeles | Los Angeles | 999999 |
-| 3826 | loteri | loteri | undian | 12729 |
-| 3827 | Lothian Region | Lothian Region | Lothian Region | 999999 |
-| 3828 | lotong | lotong | hitam | 176 |
-| 3829 | Louis I | Louis I | Louis I | 999999 |
-| 3830 | Louis V | Louis V | Louis V | 999999 |
-| 3831 | Louis X | Louis X | Louis X | 999999 |
-| 3832 | Louisiana Purchase | Louisiana Purchase | Louisiana Purchase | 999999 |
-| 3833 | Low Countries | Low Countries | Low Countries | 999999 |
-| 3834 | Loxodonta | Loxodonta | Gajah Afrika | 999999 |
-| 3835 | lu | lu | kamu | 3671 |
-| 3836 | Luanda | Luanda | Luanda | 999999 |
-| 3837 | luar | luar | luar | 147 |
-| 3838 | luas | luas | luas | 1960 |
-| 3839 | lubang | lubang | lubang | 1614 |
-| 3840 | lubang butang | lubang butang | lubang kancing | 999999 |
-| 3841 | lubang hidung | lubang hidung | lubang hidung | 999999 |
-| 3842 | Lubavitch | Lubavitch | Lubavitch | 999999 |
-| 3843 | Lubbock | Lubbock | Lubbock | 999999 |
-| 3844 | Lubeck | Lubeck | Lubeck | 999999 |
-| 3845 | Lublin | Lublin | Lublin | 999999 |
-| 3846 | lubnan | lubnan | lubnan | 26701 |
-| 3847 | lubuk pusar | lubuk pusar | pusaran | 999999 |
-| 3848 | lucah | lucah | lucah | 3316 |
-| 3849 | lucknow | lucknow | lucknow | 22302 |
-| 3850 | ludah | ludah | meludah | 10517 |
-| 3851 | Lufkin | Lufkin | Lufkin | 999999 |
-| 3852 | luka | luka | luka | 1027 |
-| 3853 | lukis | lukis | lukis | 4896 |
-| 3854 | lumayan | lumayan | lumayan | 5465 |
-| 3855 | lumbago | lumbago | lumbago | 999999 |
-| 3856 | lumut | lumut | lumut | 9583 |
-| 3857 | lumut hati | lumut hati | lumut hati | 999999 |
-| 3858 | lunak | lunak | lunak | 14576 |
-| 3859 | lunas | lunas | lunas | 18197 |
-| 3860 | luncur | luncur | luncur | 6221 |
-| 3861 | luncur air | luncur air | selancar | 999999 |
-| 3862 | luncuran | luncuran | luncur | 999999 |
-| 3863 | Lund | Lund | Lund | 999999 |
-| 3864 | luntur | luntur | luntur | 22796 |
-| 3865 | lup | lup | lup | 999999 |
-| 3866 | lupa | lupa | lupa | 385 |
-| 3867 | lupus | lupus | lupus | 23364 |
-| 3868 | lurus | lurus | lurus | 2202 |
-| 3869 | Lusaka | Lusaka | Lusaka | 999999 |
-| 3870 | Lusitania | Lusitania | Lusitania | 999999 |
-| 3871 | Lut Desert | Lut Desert | Lut Desert | 999999 |
-| 3872 | lutut | lutut | lutut | 2561 |
-| 3873 | Lynchburg | Lynchburg | Lynchburg | 999999 |
-| 3874 | Lyonnais | Lyonnais | Lyonnais | 999999 |
-| 3875 | Lysander | Lysander | Lysander | 999999 |
-| 3876 | Lysimachus | Lysimachus | Lysimachus | 999999 |
-| 3877 | Lysippus | Lysippus | Lysippus | 999999 |
-| 3878 | M | M | M | 999999 |
-| 3879 | mabuk | mabuk | mabuk | 2617 |
-| 3880 | mabuk gunung | mabuk gunung | mabuk gunung | 999999 |
-| 3881 | mac | mac | tunjuk perasaan | 1230 |
-| 3882 | macam | macam | macam | 65 |
-| 3883 | macam mana | macam mana | bagaimana | 999999 |
-| 3884 | macbeth | macbeth | macbeth | 21474 |
-| 3885 | macet | macet | macet | 14261 |
-| 3886 | Machu Picchu | Machu Picchu | Machu Picchu | 999999 |
-| 3887 | Macon | Macon | Macon | 999999 |
-| 3888 | madinah | madinah | madinah | 4621 |
-| 3889 | madrasah | madrasah | madrasah | 9048 |
-| 3890 | madu | madu | madu | 1816 |
-| 3891 | mafela | mafela | mafela | 999999 |
-| 3892 | Maffeo Barberini | Maffeo Barberini | Maffeo Barberini | 999999 |
-| 3893 | mafia | mafia | mafia | 8669 |
-| 3894 | magma | magma | magma | 999999 |
-| 3895 | Magna Carta | Magna Carta | Magna Carta | 999999 |
-| 3896 | magnesium | magnesium | magnesium | 999999 |
-| 3897 | magnetit | magnetit | magnetit | 999999 |
-| 3898 | magnetometer | magnetometer | magnetometer | 999999 |
-| 3899 | Magnoliaceae | Magnoliaceae | Magnoliaceae | 999999 |
-| 3900 | Mahabharata | Mahabharata | Mahabharata | 999999 |
-| 3901 | mahakarya | mahakarya | mahakarya | 26718 |
-| 3902 | mahal | mahal | mahal | 1493 |
-| 3903 | maharaja | maharaja | maharaja | 2882 |
-| 3904 | Maharaja Suci Rom | Maharaja Suci Rom | Kaisar Romawi Suci | 999999 |
-| 3905 | maharani | maharani | maharani | 7907 |
-| 3906 | maharashtra | maharashtra | maharashtra | 15041 |
-| 3907 | mahasiswa | mahasiswa | mahasiswa | 3157 |
-| 3908 | mahkamah | mahkamah | mahkamah | 1305 |
-| 3909 | mahkamah agung | mahkamah agung | mahkamah agung | 999999 |
-| 3910 | Mahkamah Agung Amerika Syarikat | Mahkamah Agung Amerika Syarikat | Mahkamah Agung Amerika Serikat | 999999 |
-| 3911 | Mahkamah Keadilan Antarabangsa | Mahkamah Keadilan Antarabangsa | Mahkamah Internasional | 999999 |
-| 3912 | mahkota | mahkota | mahkota | 2282 |
-| 3913 | mahu | mahu | mau | 293 |
-| 3914 | mainan | mainan | mainan | 3053 |
-| 3915 | Maintenon | Maintenon | Maintenon | 999999 |
-| 3916 | majalah | majalah | majalah | 3672 |
-| 3917 | majlis | majlis | majlis | 441 |
-| 3918 | maju | maju | maju | 653 |
-| 3919 | mak | mak | mak | 94 |
-| 3920 | maka | maka | itu | 410 |
-| 3921 | makam | makam | makam | 3725 |
-| 3922 | makan | makan | makan | 122 |
-| 3923 | makanan laut | makanan laut | makanan laut | 999999 |
-| 3924 | makaroni | makaroni | makaroni | 23726 |
-| 3925 | maklumat | maklumat | maklumat | 419 |
-| 3926 | makmal | makmal | makmal | 1273 |
-| 3927 | makro | makro | makro | 999999 |
-| 3928 | maksimum | maksimum | maksimum | 4458 |
-| 3929 | maktab | maktab | maktab | 11350 |
-| 3930 | Malabo | Malabo | Malabo | 999999 |
-| 3931 | malaga | malaga | malaga | 21480 |
-| 3932 | malaikat | malaikat | malaikat | 2246 |
-| 3933 | malam | malam | malam | 74 |
-| 3934 | Malam Krismas | Malam Krismas | Malam Natal | 999999 |
-| 3935 | malang | malang | malang | 2618 |
-| 3936 | malangnya | malangnya | wahai | 3158 |
-| 3937 | malaria | malaria | malaria | 20005 |
-| 3938 | malas | malas | malas | 4978 |
-| 3939 | malaya | malaya | malaya | 2283 |
-| 3940 | malayalam | malayalam | bahasa malayalam | 19321 |
-| 3941 | malaysia | malaysia | malaya | 63 |
-| 3942 | Malebranche | Malebranche | Malebranche | 999999 |
-| 3943 | malformasi | malformasi | kecacatan | 999999 |
-| 3944 | malim | malim | malim | 11352 |
-| 3945 | Mallorca | Mallorca | Mallorca | 999999 |
-| 3946 | Malmo | Malmo | Malmo | 999999 |
-| 3947 | maltosa | maltosa | maltosa | 999999 |
-| 3948 | malu | malu | malu | 846 |
-| 3949 | malu-malu kucing | malu-malu kucing | malu-malu kucing | 999999 |
-| 3950 | Malvales | Malvales | Malvales | 999999 |
-| 3951 | mamahan | mamahan | mamahan | 999999 |
-| 3952 | mamai | mamai | mamai | 999999 |
-| 3953 | mamalia | mamalia | mamalia | 7271 |
-| 3954 | mambo | mambo | mambo | 15755 |
-| 3955 | mamografi | mamografi | mamografi | 999999 |
-| 3956 | mampir | mampir | mampir | 12966 |
-| 3957 | man | man | manusia | 698 |
-| 3958 | mana | mana | mana | 30 |
-| 3959 | mana-mana | mana-mana | mana-mana | 999999 |
-| 3960 | Managua | Managua | Managua | 999999 |
-| 3961 | manchester | manchester | manchester | 1584 |
-| 3962 | mandala | mandala | mandala | 26741 |
-| 3963 | mandat | mandat | mandat | 24003 |
-| 3964 | mandi | mandi | mandi | 961 |
-| 3965 | mandibel | mandibel | mandibula | 999999 |
-| 3966 | mandolin | mandolin | mandolin | 999999 |
-| 3967 | mandul | mandul | mandul | 13684 |
-| 3968 | Manes | Manes | Manes | 999999 |
-| 3969 | mangan | mangan | mangan | 999999 |
-| 3970 | manggis | manggis | manggis | 10038 |
-| 3971 | mangkuk | mangkuk | mangkuk | 4898 |
-| 3972 | manhattan | manhattan | manhattan | 6724 |
-| 3973 | manifesto | manifesto | manifesto | 10735 |
-| 3974 | manipulasi | manipulasi | manipulasi | 11356 |
-| 3975 | Manipur | Manipur | Manipur | 999999 |
-| 3976 | manira | manira | saya | 999999 |
-| 3977 | manis | manis | manis | 962 |
-| 3978 | manisan | manisan | manisan | 7493 |
-| 3979 | Manitoba | Manitoba | Manitoba | 999999 |
-| 3980 | Mannheim | Mannheim | Mannheim | 999999 |
-| 3981 | manset | manset | manset | 999999 |
-| 3982 | mantel | mantel | mantel | 9735 |
-| 3983 | Mantophasmatidae | Mantophasmatidae | Mantophasmatodea | 999999 |
-| 3984 | Mantophasmatodea | Mantophasmatodea | Mantophasmatodea | 999999 |
-| 3985 | manual | manual | manual | 3792 |
-| 3986 | manuk | manuk | burung | 999999 |
-| 3987 | Manusia Peking | Manusia Peking | Manusia Peking | 999999 |
-| 3988 | manuskrip | manuskrip | manuskrip | 13543 |
-| 3989 | Maoisme | Maoisme | Maoisme | 999999 |
-| 3990 | map | map | map | 3864 |
-| 3991 | Maputo | Maputo | Maputo | 999999 |
-| 3992 | Maracaibo | Maracaibo | Maracaibo | 999999 |
-| 3993 | Maracay | Maracay | Maracay | 999999 |
-| 3994 | marah | marah | marah | 371 |
-| 3995 | maraton | maraton | maraton | 10399 |
-| 3996 | marga | marga | marga | 999999 |
-| 3997 | marina | marina | marina | 9853 |
-| 3998 | markah | markah | markah | 3412 |
-| 3999 | markas | markas | markas | 2203 |
-| 4000 | marmalad | marmalad | selai | 999999 |
-| 4001 | martial | martial | martial | 26757 |
-| 4002 | martini | martini | martini | 999999 |
-| 4003 | maruah | maruah | kehormatan | 2659 |
-| 4004 | Mary Stuart | Mary Stuart | Mary Stuart | 999999 |
-| 4005 | maryland | maryland | maryland | 11628 |
-| 4006 | marzipan | marzipan | marzipan | 999999 |
-| 4007 | masa | masa | waktu | 86 |
-| 4008 | masak | masak | masak | 1363 |
-| 4009 | masam | masam | masam | 4900 |
-| 4010 | Maseru | Maseru | Maseru | 999999 |
-| 4011 | Mashriq | Mashriq | Mashriq | 999999 |
-| 4012 | masih | masih | masih | 112 |
-| 4013 | masin | masin | masin | 6323 |
-| 4014 | masir | masir | masir | 999999 |
-| 4015 | masjid | masjid | masjid | 555 |
-| 4016 | maskara | maskara | maskara | 999999 |
-| 4017 | maskot | maskot | maskot | 9284 |
-| 4018 | Mason City | Mason City | Mason City | 999999 |
-| 4019 | Massasoit | Massasoit | Massasoit | 999999 |
-| 4020 | mastektomi | mastektomi | mastektomi | 999999 |
-| 4021 | masyarakat ramai | masyarakat ramai | khalayak ramai | 999999 |
-| 4022 | mat | mat | mat | 1111 |
-| 4023 | mata | mata | mata | 161 |
-| 4024 | mata duitan | mata duitan | mata duitan | 999999 |
-| 4025 | matador | matador | matador | 17413 |
-| 4026 | matahari | matahari | matahari | 751 |
-| 4027 | Matamoros | Matamoros | Matamoros | 999999 |
-| 4028 | matematik | matematik | ilmu hisab | 2379 |
-| 4029 | materialis | materialis | materialis | 999999 |
-| 4030 | materialisme | materialisme | materialisme | 999999 |
-| 4031 | mati | mati | mati | 172 |
-| 4032 | mati syahid | mati syahid | mati syahid | 999999 |
-| 4033 | matlamat | matlamat | akhir | 2823 |
-| 4034 | matriks | matriks | matriks | 7911 |
-| 4035 | Maupassant | Maupassant | Maupassant | 999999 |
-| 4036 | maya | maya | maya | 2716 |
-| 4037 | mayones | mayones | mayones | 999999 |
-| 4038 | mayor | mayor | mayor | 6223 |
-| 4039 | Mazari Sharif | Mazari Sharif | Mazari Sharif | 999999 |
-| 4040 | Mazatlan | Mazatlan | Mazatlan | 999999 |
-| 4041 | Mazhab Ismailiyyah | Mazhab Ismailiyyah | Ismailiyah | 999999 |
-| 4042 | mazmur | mazmur | mazmur | 14110 |
-| 4043 | Mbabane | Mbabane | Mbabane | 999999 |
-| 4044 | Mbeya | Mbeya | Mbeya | 999999 |
-| 4045 | medan elektrik | medan elektrik | medan listrik | 999999 |
-| 4046 | media | media | media | 984 |
-| 4047 | medium | medium | medium | 18743 |
-| 4048 | megalomania | megalomania | megalomania | 999999 |
-| 4049 | mei | mei | mei | 2472 |
-| 4050 | meja | meja | meja | 985 |
-| 4051 | mejar | mejar | mayor | 3111 |
-| 4052 | mekah | mekah | mekah | 4901 |
-| 4053 | mekanik | mekanik | mekanik | 4623 |
-| 4054 | mekanikal | mekanikal | mekanis | 9394 |
-| 4055 | mekanis | mekanis | mekanis | 999999 |
-| 4056 | mekanisasi | mekanisasi | mekanisasi | 999999 |
-| 4057 | mekanisme | mekanisme | mekanisme | 12227 |
-| 4058 | mekong | mekong | mekong | 22313 |
-| 4059 | melahirkan | melahirkan | melahirkan | 1585 |
-| 4060 | melaksanakan | melaksanakan | melaksanakan | 2125 |
-| 4061 | melambung | melambung | melambung | 10306 |
-| 4062 | melamin | melamin | melamin | 999999 |
-| 4063 | melanda | melanda | melanda | 3112 |
-| 4064 | melanin | melanin | melanin | 999999 |
-| 4065 | melanisme | melanisme | melanisme | 999999 |
-| 4066 | melantun | melantun | melantun | 19325 |
-| 4067 | melapiskan | melapiskan | melapiskan | 999999 |
-| 4068 | melarang | melarang | melarang | 4153 |
-| 4069 | melarat | melarat | melarat | 20540 |
-| 4070 | melati | melati | melati | 7018 |
-| 4071 | melaungkan | melaungkan | melaungkan | 12834 |
-| 4072 | melayani | melayani | melayani | 4071 |
-| 4073 | melayu | melayu | melayu | 209 |
-| 4074 | melbourne | melbourne | melbourne | 18224 |
-| 4075 | melecit | melecit | melecit | 999999 |
-| 4076 | melemparkan | melemparkan | melemparkan | 10307 |
-| 4077 | melencong | melencong | menyimpang | 20371 |
-| 4078 | melengkapi | melengkapi | melengkapi | 8676 |
-| 4079 | meletus | meletus | meletus | 8816 |
-| 4080 | Meliaceae | Meliaceae | Meliaceae | 999999 |
-| 4081 | meliberalkan | meliberalkan | melonggarkan | 999999 |
-| 4082 | melingkar | melingkar | melingkar | 22812 |
-| 4083 | melintang | melintang | melintang | 18225 |
-| 4084 | melintasi | melintasi | melintasi | 3113 |
-| 4085 | melipat | melipat | melipat | 14111 |
-| 4086 | meliputi | meliputi | meliputi | 6131 |
-| 4087 | melodi | melodi | melodi | 5828 |
-| 4088 | melodrama | melodrama | melodrama | 23374 |
-| 4089 | melodramatik | melodramatik | melodramatik | 999999 |
-| 4090 | melonggarkan | melonggarkan | melonggarkan | 24011 |
-| 4091 | meluat | meluat | meluat | 15347 |
-| 4092 | melumpuhkan | melumpuhkan | melumpuhkan | 7793 |
-| 4093 | meluncur | meluncur | meluncur | 8678 |
-| 4094 | memabukkan | memabukkan | memabukkan | 12488 |
-| 4095 | memacu | memacu | memacu | 21509 |
-| 4096 | memain-mainkan | memain-mainkan | memutar-mutar | 999999 |
-| 4097 | memaksimumkan | memaksimumkan | memaksimalkan | 999999 |
-| 4098 | memancing | memancing | memancing | 5362 |
-| 4099 | memangga | memangga | mengunci | 999999 |
-| 4100 | memanjang | memanjang | memanjang | 5363 |
-| 4101 | memapakan | memapakan | memiskinkan | 999999 |
-| 4102 | memasukkan | memasukkan | memasukkan | 3056 |
-| 4103 | mematahkan | mematahkan | mematahkan | 6419 |
-| 4104 | mematikan | mematikan | mematikan | 4391 |
-| 4105 | membahayakan | membahayakan | membahayakan | 6134 |
-| 4106 | membajak | membajak | membajak | 22066 |
-| 4107 | membalak | membalak | pembalakan | 999999 |
-| 4108 | membandarkan | membandarkan | membandarkan | 999999 |
-| 4109 | membanting | membanting | membanting | 21511 |
-| 4110 | membarisi | membarisi | melapiki | 999999 |
-| 4111 | membasmi | membasmi | membasmi | 11363 |
-| 4112 | membatalkan | membatalkan | membatalkan | 4157 |
-| 4113 | membatu | membatu | membatu | 24285 |
-| 4114 | membayar | membayar | membayar | 1586 |
-| 4115 | membazir | membazir | boros | 6022 |
-| 4116 | membekukan | membekukan | membekukan | 15198 |
-| 4117 | membelat | membelat | membelat | 999999 |
-| 4118 | membelok | membelok | membelok | 12595 |
-| 4119 | memberontak | memberontak | memberontak | 6728 |
-| 4120 | membiaskan | membiaskan | membiaskan | 999999 |
-| 4121 | membimbangkan | membimbangkan | membimbangkan | 10404 |
-| 4122 | membimbing | membimbing | membimbing | 6226 |
-| 4123 | membingungkan | membingungkan | membingungkan | 7408 |
-| 4124 | membintangi | membintangi | membintangi | 24017 |
-| 4125 | membisikkan | membisikkan | membisikkan | 26811 |
-| 4126 | membongkok | membongkok | bongkok | 22068 |
-| 4127 | membosankan | membosankan | membosankan | 3996 |
-| 4128 | membotak | membotak | membotak | 999999 |
-| 4129 | membredel | membredel | memberangus | 999999 |
-| 4130 | membuat | membuat | membuat | 193 |
-| 4131 | membubarkan | membubarkan | membubarkan | 16249 |
-| 4132 | membuka pintu | membuka pintu | keluar | 999999 |
-| 4133 | membukukan | membukukan | membukukan | 999999 |
-| 4134 | membundarkan | membundarkan | membundarkan | 999999 |
-| 4135 | membunyikan | membunyikan | membunyikan | 15529 |
-| 4136 | memburukkan | memburukkan | memburukkan | 10309 |
-| 4137 | membusuk | membusuk | membusuk | 16250 |
-| 4138 | membutangkan | membutangkan | mengancingkan | 999999 |
-| 4139 | memelonco | memelonco | memelonco | 999999 |
-| 4140 | memendakkan | memendakkan | mengenap | 999999 |
-| 4141 | memendapkan | memendapkan | menenangkan | 999999 |
-| 4142 | memendekkan | memendekkan | memendekkan | 25302 |
-| 4143 | memenuhkan | memenuhkan | mengisi | 26816 |
-| 4144 | memerah | memerah | memerah | 12233 |
-| 4145 | memerang | memerang | memerang | 14882 |
-| 4146 | memerangkan | memerangkan | memerang | 999999 |
-| 4147 | memeras | memeras | memeras | 17561 |
-| 4148 | memesyuaratkan | memesyuaratkan | bersidang | 999999 |
-| 4149 | memetakan | memetakan | memetakan | 22814 |
-| 4150 | memfitnah | memfitnah | memfitnah | 15050 |
-| 4151 | memiliknegarakan | memiliknegarakan | menasionalisasikan | 999999 |
-| 4152 | memisahkan | memisahkan | memisahkan | 4076 |
-| 4153 | memiting | memiting | memiting | 999999 |
-| 4154 | memonopoli | memonopoli | memonopoli | 16938 |
-| 4155 | memorabilia | memorabilia | memorabilia | 999999 |
-| 4156 | mempamerkan | mempamerkan | mengumumkan | 14883 |
-| 4157 | memparafrasa | memparafrasa | memparafrasakan | 999999 |
-| 4158 | mempengerusikan | mempengerusikan | mengetuai | 21521 |
-| 4159 | memperkaya | memperkaya | memperkaya | 26821 |
-| 4160 | memperlahankan | memperlahankan | menyederhanakan | 11367 |
-| 4161 | memphis | memphis | memphis | 10913 |
-| 4162 | memprogramkan | memprogramkan | memprogram | 999999 |
-| 4163 | memuaskan | memuaskan | memuaskan | 4982 |
-| 4164 | memuja-muja | memuja-muja | memuja-muja | 999999 |
-| 4165 | memulai | memulai | mulai | 7152 |
-| 4166 | memulangkan | memulangkan | memulangkan | 15350 |
-| 4167 | memuliakan | memuliakan | memuliakan | 15764 |
-| 4168 | memuntahkan | memuntahkan | memuntahkan | 19332 |
-| 4169 | memutar | memutar | memutar | 14884 |
-| 4170 | memutus | memutus | memutus | 999999 |
-| 4171 | memvaksin | memvaksin | menyuntik | 999999 |
-| 4172 | menagih | menagih | menagih | 15765 |
-| 4173 | menaip | menaip | mengetik | 13283 |
-| 4174 | menakjubkan | menakjubkan | menakjubkan | 5924 |
-| 4175 | menaklukkan | menaklukkan | menaklukkan | 15351 |
-| 4176 | menampung | menampung | menampung | 4461 |
-| 4177 | menandakan | menandakan | menandakan | 4810 |
-| 4178 | menandatangani | menandatangani | menandatangani | 3483 |
-| 4179 | Menander | Menander | Menander | 999999 |
-| 4180 | menang | menang | menang | 321 |
-| 4181 | menangis | menangis | menangis | 587 |
-| 4182 | menantang | menantang | menantang | 15053 |
-| 4183 | menantu | menantu | menantu | 3728 |
-| 4184 | menara | menara | menara | 1138 |
-| 4185 | Menara Berkembar Petronas | Menara Berkembar Petronas | Menara Kembar Petronas | 999999 |
-| 4186 | Menara Condong Pisa | Menara Condong Pisa | Menara Pisa | 999999 |
-| 4187 | Menara Eiffel | Menara Eiffel | Menara Eiffel | 999999 |
-| 4188 | Menara London | Menara London | Menara London | 999999 |
-| 4189 | menari | menari | menari | 2943 |
-| 4190 | menasionalisasikan | menasionalisasikan | menasionalisasikan | 999999 |
-| 4191 | menayangkan | menayangkan | menayangkan | 22817 |
-| 4192 | mencabar | mencabar | menuduh | 3162 |
-| 4193 | mencabut | mencabut | mencabut | 10310 |
-| 4194 | mencalai | mencalai | menyelinap | 999999 |
-| 4195 | mencampurkan | mencampurkan | mencampurkan | 16940 |
-| 4196 | mencantikkan | mencantikkan | mencantikkan | 26827 |
-| 4197 | mencartakan | mencartakan | memetakan | 999999 |
-| 4198 | menceburkan | menceburkan | menceburkan | 999999 |
-| 4199 | mencela | mencela | mencela | 16941 |
-| 4200 | mencepak | mencepak | memamah | 999999 |
-| 4201 | menceroboh | menceroboh | menceroboh | 6603 |
-| 4202 | menciau | menciau | menggalahkan | 999999 |
-| 4203 | mencit | mencit | mencit | 999999 |
-| 4204 | mencubai | mencubai | uji | 999999 |
-| 4205 | mencukur | mencukur | mencukur | 12238 |
-| 4206 | mencuram | mencuram | mencuram | 999999 |
-| 4207 | mencurigakan | mencurigakan | mencurigakan | 14596 |
-| 4208 | mendaftarkan | mendaftarkan | mendaftarkan | 17418 |
-| 4209 | mendaratkan | mendaratkan | mendaratkan | 13969 |
-| 4210 | mendebarkan | mendebarkan | mendebarkan | 13970 |
-| 4211 | mendebitkan | mendebitkan | mendebitkan | 999999 |
-| 4212 | mendedahkan | mendedahkan | mendedahkan | 2885 |
-| 4213 | mendedikasikan | mendedikasikan | menuliskan | 13844 |
-| 4214 | mendekat | mendekat | mendekat | 7915 |
-| 4215 | mendelevium | mendelevium | mendelevium | 999999 |
-| 4216 | mendempul | mendempul | mendempul | 999999 |
-| 4217 | menderita | menderita | menderita | 2287 |
-| 4218 | mendiami | mendiami | mendiami | 13288 |
-| 4219 | mendiamkan | mendiamkan | mendiamkan | 18241 |
-| 4220 | mendinamit | mendinamit | mendinamit | 999999 |
-| 4221 | mendorong | mendorong | mendorong | 4462 |
-| 4222 | menduduki | menduduki | menduduki | 7643 |
-| 4223 | mendukung | mendukung | mendukung | 6527 |
-| 4224 | menebang | menebang | menebang | 15204 |
-| 4225 | menebus | menebus | menebus | 8818 |
-| 4226 | menekan | menekan | menekan | 5218 |
-| 4227 | menembak | menembak | menembak | 1963 |
-| 4228 | menembak mati | menembak mati | menembak | 999999 |
-| 4229 | menembok | menembok | menembok | 999999 |
-| 4230 | menembus | menembus | mendobrak | 15056 |
-| 4231 | menempa | menempa | menempa | 16745 |
-| 4232 | menempah | menempah | menempah | 7025 |
-| 4233 | menemukan | menemukan | menemukan | 3674 |
-| 4234 | menenggelamkan | menenggelamkan | menenggelamkan | 9206 |
-| 4235 | menentang | menentang | menentang | 946 |
-| 4236 | menerbangi | menerbangi | menerbangi | 999999 |
-| 4237 | menerima | menerima | menerima | 456 |
-| 4238 | menetap | menetap | menetap | 3998 |
-| 4239 | meneutralkan | meneutralkan | menetralkan | 18243 |
-| 4240 | mengabdi | mengabdi | mengabdi | 12601 |
-| 4241 | mengabdikan | mengabdikan | mengabdikan | 15205 |
-| 4242 | mengabjadkan | mengabjadkan | mengabjadkan | 999999 |
-| 4243 | mengabstrakkan | mengabstrakkan | mengabstrakkan | 999999 |
-| 4244 | mengaburkan | mengaburkan | mengaburkan | 18244 |
-| 4245 | mengaising | mengaising | membekukan | 999999 |
-| 4246 | mengakis | mengakis | vitriol | 999999 |
-| 4247 | mengakses | mengakses | mengakses | 7648 |
-| 4248 | mengaktifkan | mengaktifkan | mengaktifkan | 7282 |
-| 4249 | mengalirkan | mengalirkan | mengalirkan | 9288 |
-| 4250 | mengamalkan | mengamalkan | mengamalkan | 5368 |
-| 4251 | mengambang | mengambang | mengambang | 12971 |
-| 4252 | mengampuni | mengampuni | mengampuni | 6730 |
-| 4253 | mengampunkan | mengampunkan | mengampunkan | 20384 |
-| 4254 | mengamuk | mengamuk | mengamuk | 5137 |
-| 4255 | mengandalkan | mengandalkan | mengandalkan | 15767 |
-| 4256 | menganggarkan | menganggarkan | menganggarkan | 15531 |
-| 4257 | menganggur | menganggur | menganggur | 13552 |
-| 4258 | menganiaya | menganiaya | menganiaya | 14112 |
-| 4259 | mengantuk | mengantuk | mengantuk | 6140 |
-| 4260 | mengapa | mengapa | mengapa | 725 |
-| 4261 | mengapankan | mengapankan | mengafani | 999999 |
-| 4262 | mengapuri | mengapuri | mengapur | 999999 |
-| 4263 | mengasfalt | mengasfalt | menurap | 999999 |
-| 4264 | mengasingkan | mengasingkan | mengasingkan | 9397 |
-| 4265 | mengasramakan | mengasramakan | mengasramakan | 999999 |
-| 4266 | mengatapi | mengatapi | mengatapi | 999999 |
-| 4267 | mengatasi | mengatasi | mengatasi | 2381 |
-| 4268 | mengatur | mengatur | mengatur | 3323 |
-| 4269 | mengawan | mengawan | mengawan | 11631 |
-| 4270 | mengebalkan | mengebalkan | mengebalkan | 999999 |
-| 4271 | mengecas | mengecas | mengecas | 15355 |
-| 4272 | mengecewakan | mengecewakan | mengecewakan | 6327 |
-| 4273 | mengekek | mengekek | mengekek | 999999 |
-| 4274 | mengeksploit | mengeksploit | memerah | 999999 |
-| 4275 | mengelabukan | mengelabukan | menguban | 999999 |
-| 4276 | mengelamun | mengelamun | pelupa | 21538 |
-| 4277 | mengeluh | mengeluh | mengeluh | 2719 |
-| 4278 | mengemasi | mengemasi | mengemasi | 999999 |
-| 4279 | mengemat | mengemat | mengemat | 999999 |
-| 4280 | mengembalikan | mengembalikan | mengembalikan | 2887 |
-| 4281 | mengembek | mengembek | mengembik | 999999 |
-| 4282 | mengenalkan | mengenalkan | memperkenalkan | 15058 |
-| 4283 | mengeras | mengeras | mengeras | 15059 |
-| 4284 | mengerikan | mengerikan | mengerikan | 5138 |
-| 4285 | mengering | mengering | mengering | 18993 |
-| 4286 | mengeruhkan | mengeruhkan | mengeruhkan | 24028 |
-| 4287 | mengesahkan | mengesahkan | mengesahkan | 2518 |
-| 4288 | mengewap | mengewap | menguap | 999999 |
-| 4289 | mengewapi | mengewapi | berkukus | 999999 |
-| 4290 | mengezonkan | mengezonkan | menyekat | 999999 |
-| 4291 | menggadai janji | menggadai janji | cagar | 999999 |
-| 4292 | menggalah | menggalah | menggalahkan | 999999 |
-| 4293 | menggali | menggali | menggali | 6912 |
-| 4294 | menggambarkan | menggambarkan | menggambarkan | 4904 |
-| 4295 | menggari | menggari | menggari | 999999 |
-| 4296 | menggelapkan | menggelapkan | menggelapkan | 22330 |
-| 4297 | menggelar | menggelar | menggelar | 8279 |
-| 4298 | menggelenting | menggelenting | menggelenting | 999999 |
-| 4299 | menggemerencangkan | menggemerencangkan | bergerincing | 999999 |
-| 4300 | menggemparkan | menggemparkan | menggemparkan | 23392 |
-| 4301 | menggempur | menggempur | menggempur | 16945 |
-| 4302 | menggemukkan | menggemukkan | menggemukkan | 999999 |
-| 4303 | menggila | menggila | menggila | 7496 |
-| 4304 | menggolekkan | menggolekkan | menggolekkan | 999999 |
-| 4305 | menggoreng | menggoreng | menggoreng | 16268 |
-| 4306 | menggril | menggril | memanggang | 999999 |
-| 4307 | menggugurkan | menggugurkan | menggugurkan | 7028 |
-| 4308 | menggunakan | menggunakan | menggunakan | 348 |
-| 4309 | menghadapi | menghadapi | menghadapi | 1053 |
-| 4310 | menghadiri | menghadiri | menghadiri | 4161 |
-| 4311 | menghampari | menghampari | menghampari | 999999 |
-| 4312 | menghantui | menghantui | menghantui | 6026 |
-| 4313 | menghargai | menghargai | menghargai | 1889 |
-| 4314 | mengharungi | mengharungi | memercikkan | 7794 |
-| 4315 | menghayati | menghayati | menghayati | 13292 |
-| 4316 | menghebat | menghebat | menghebat | 999999 |
-| 4317 | menghembus | menghembus | menunjukkan | 23733 |
-| 4318 | menghembuskan | menghembuskan | menunjukkan | 14604 |
-| 4319 | menghidu | menghidu | menghidu | 19147 |
-| 4320 | menghidupkan | menghidupkan | menghidupkan | 3932 |
-| 4321 | menghijau | menghijau | menghijau | 25311 |
-| 4322 | menghodohkan | menghodohkan | memburukkan | 999999 |
-| 4323 | menghubung | menghubung | menjembatani | 999999 |
-| 4324 | menghujah | menghujah | memfitnah | 999999 |
-| 4325 | menghujani | menghujani | menghujani | 25312 |
-| 4326 | menghukum | menghukum | menghukum | 3547 |
-| 4327 | mengiau | mengiau | mengeong | 999999 |
-| 4328 | mengiklankan | mengiklankan | mengiklankan | 16270 |
-| 4329 | mengimbas | mengimbas | mengimbas | 11751 |
-| 4330 | mengimlakkan | mengimlakkan | merencanakan | 999999 |
-| 4331 | mengimunkan | mengimunkan | menyuntik | 999999 |
-| 4332 | mengindustrikan | mengindustrikan | mengindustrikan | 999999 |
-| 4333 | menginjak | menginjak | menginjak | 14116 |
-| 4334 | mengintip | mengintip | mengintip | 10751 |
-| 4335 | mengion | mengion | mengionkan | 999999 |
-| 4336 | mengira | mengira | mengira | 2519 |
-| 4337 | mengisi | mengisi | mengisi | 3057 |
-| 4338 | mengistilahkan | mengistilahkan | mengistilahkan | 999999 |
-| 4339 | mengisyaratkan | mengisyaratkan | mengisyaratkan | 21543 |
-| 4340 | mengkanunkan | mengkanunkan | menyusun | 999999 |
-| 4341 | mengkarung | mengkarung | mengkarung | 26856 |
-| 4342 | mengkategorikan | mengkategorikan | menggolongkan | 999999 |
-| 4343 | mengkreditkan | mengkreditkan | mengkreditkan | 999999 |
-| 4344 | menguap | menguap | menguap | 15532 |
-| 4345 | menguari | menguari | memecah | 999999 |
-| 4346 | mengukur | mengukur | mengukur | 8902 |
-| 4347 | mengulas | mengulas | mengulas | 12243 |
-| 4348 | mengunci | mengunci | mengunci | 10203 |
-| 4349 | mengundurkan | mengundurkan | mengundurkan | 11137 |
-| 4350 | menguntungkan | menguntungkan | menguntungkan | 4717 |
-| 4351 | mengupas | mengupas | mengupas | 15646 |
-| 4352 | mengurung | mengurung | mengurung | 12838 |
-| 4353 | menimbang | menimbang | menimbang | 12245 |
-| 4354 | menimbulkan | menimbulkan | menimbulkan | 2001 |
-| 4355 | meninggal (dunia) | meninggal (dunia) | mati | 109 |
-| 4356 | meningitis | meningitis | meningitis | 26864 |
-| 4357 | meniskus | meniskus | meniskus | 999999 |
-| 4358 | meniup | meniup | tiup | 98 |
-| 4359 | menjahit | menjahit | menjahit | 9062 |
-| 4360 | menjajah | menjajah | menjajah | 15207 |
-| 4361 | menjalin | menjalin | menjalin | 8282 |
-| 4362 | menjambatani | menjambatani | menjembatani | 999999 |
-| 4363 | menjamin | menjamin | menjamin | 3675 |
-| 4364 | menjanda | menjanda | menjanda | 999999 |
-| 4365 | menjangkau | menjangkau | menjangkau | 11037 |
-| 4366 | menjangkiti | menjangkiti | menular | 10918 |
-| 4367 | menjatuhkan | menjatuhkan | menjatuhkan | 2661 |
-| 4368 | menjayakan | menjayakan | menjayakan | 6141 |
-| 4369 | menjelagakan | menjelagakan | berjelaga | 999999 |
-| 4370 | menjelma | menjelma | menjelma | 9289 |
-| 4371 | menjijikkan | menjijikkan | menjijikkan | 12248 |
-| 4372 | menjinakkan | menjinakkan | menjinakkan | 20172 |
-| 4373 | menjodohkan | menjodohkan | menjodohkan | 26870 |
-| 4374 | menjugel | menjugel | menyulap | 999999 |
-| 4375 | menoleh | menoleh | menoleh | 8820 |
-| 4376 | menopengi | menopengi | menopengi | 999999 |
-| 4377 | menormalkan | menormalkan | menormalkan | 999999 |
-| 4378 | menservis | menservis | melayani | 999999 |
-| 4379 | Menshevik | Menshevik | Menshevik | 999999 |
-| 4380 | mensiang | mensiang | mensiang | 999999 |
-| 4381 | mensosialisasikan | mensosialisasikan | mensosialisasikan | 999999 |
-| 4382 | menstensil | menstensil | menstensil | 999999 |
-| 4383 | mentah | mentah | mentah | 3799 |
-| 4384 | mental | mental | mental | 2771 |
-| 4385 | mentega | mentega | mentega | 4303 |
-| 4386 | menteri | menteri | menteri | 475 |
-| 4387 | menu | menu | menu | 4304 |
-| 4388 | menuduh | menuduh | menuduh | 4718 |
-| 4389 | menukar haluan | menukar haluan | menukar | 999999 |
-| 4390 | menukarkan | menukarkan | menukarkan | 9860 |
-| 4391 | menukik | menukik | menukik | 999999 |
-| 4392 | menulangi | menulangi | menulangi | 999999 |
-| 4393 | menuliskan | menuliskan | menuliskan | 12605 |
-| 4394 | menumbuhkan | menumbuhkan | menumbuhkan | 16276 |
-| 4395 | menumpahkan darah | menumpahkan darah | menumpahkan darah | 999999 |
-| 4396 | menunggang | menunggang | menunggang | 3800 |
-| 4397 | menunggu | menunggu | menunggu | 509 |
-| 4398 | menunjukkan | menunjukkan | menunjukkan | 476 |
-| 4399 | menuruskan | menuruskan | menuruskan | 999999 |
-| 4400 | menurut | menurut | menurut | 964 |
-| 4401 | menyakitkan | menyakitkan | menyakitkan | 1185 |
-| 4402 | menyakitkan mata | menyakitkan mata | menyakitkan mata | 999999 |
-| 4403 | menyaksikan | menyaksikan | menyaksikan | 1965 |
-| 4404 | menyalak | menyalak | menyalak | 8287 |
-| 4405 | menyalir | menyalir | menyalir | 999999 |
-| 4406 | menyamai | menyamai | menyamai | 15773 |
-| 4407 | menyamakan | menyamakan | menyamakan | 8432 |
-| 4408 | menyamar | menyamar | menyamar | 4162 |
-| 4409 | menyamarkan diri | menyamarkan diri | menyamar | 999999 |
-| 4410 | menyambungkan | menyambungkan | menyambungkan | 11753 |
-| 4411 | menyangkal | menyangkal | menyangkal | 9400 |
-| 4412 | menyanjung | menyanjung | menyanjung | 19001 |
-| 4413 | menyebabkan | menyebabkan | menyebabkan | 833 |
-| 4414 | menyebut-nyebut | menyebut-nyebut | berdebat | 999999 |
-| 4415 | menyedarkan | menyedarkan | menghidupkan | 11635 |
-| 4416 | menyedihkan | menyedihkan | menyedihkan | 3870 |
-| 4417 | menyegarkan | menyegarkan | menyegarkan | 11380 |
-| 4418 | menyeimbangkan | menyeimbangkan | menyeimbangkan | 24034 |
-| 4419 | menyekat | menyekat | menyekat | 4984 |
-| 4420 | menyelerakan | menyelerakan | enak | 19343 |
-| 4421 | menyelinap | menyelinap | menyelinap | 11851 |
-| 4422 | menyemadikan | menyemadikan | bersemadi | 999999 |
-| 4423 | menyenangkan | menyenangkan | menyenangkan | 3871 |
-| 4424 | menyengaukan | menyengaukan | menyengaukan | 999999 |
-| 4425 | menyeramkan | menyeramkan | menyeramkan | 7921 |
-| 4426 | menyertakan | menyertakan | menyertakan | 16281 |
-| 4427 | menyerupai | menyerupai | menyerupai | 3489 |
-| 4428 | menyesuaikan | menyesuaikan | menyesuaikan | 4078 |
-| 4429 | menyiasat | menyiasat | menyiasat | 3059 |
-| 4430 | menyikat | menyikat | menyikat | 24036 |
-| 4431 | menyilaukan | menyilaukan | menyilaukan | 26884 |
-| 4432 | menyimpai | menyimpai | menyimpai | 999999 |
-| 4433 | menyimpang | menyimpang | menyimpang | 9066 |
-| 4434 | menyindir | menyindir | menyindir | 10757 |
-| 4435 | menyombongkan diri | menyombongkan diri | menggertak | 999999 |
-| 4436 | menyondol | menyondol | menanduk | 999999 |
-| 4437 | menyorok | menyorok | bersembunyi | 13297 |
-| 4438 | menyuarakan | menyuarakan | menyuarakan | 9616 |
-| 4439 | menyuburkan | menyuburkan | menyuburkan | 21561 |
-| 4440 | menyulap | menyulap | menyulap | 999999 |
-| 4441 | menyumpah | menyumpah | menyumpah | 18262 |
-| 4442 | menyungkup | menyungkup | menyungkup | 999999 |
-| 4443 | menyuntik | menyuntik | menyuntik | 13849 |
-| 4444 | meraba | meraba | meraba | 21562 |
-| 4445 | meracuni | meracuni | meracuni | 19002 |
-| 4446 | meradang | meradang | meradang | 25321 |
-| 4447 | meradiokan | meradiokan | meradiokan | 999999 |
-| 4448 | meragukan | meragukan | meragukan | 8686 |
-| 4449 | meragut | meragut | meragut | 9208 |
-| 4450 | merah | merah | merah | 449 |
-| 4451 | merak | merak | merak | 11040 |
-| 4452 | merakam | merakam | mendaftarkan | 3872 |
-| 4453 | merakamkan | merakamkan | mendaftarkan | 11382 |
-| 4454 | merawat | merawat | merawat | 3060 |
-| 4455 | merayu | merayu | merayu | 4986 |
-| 4456 | merbah | merbah | merbah | 999999 |
-| 4457 | merdu | merdu | merdu | 10054 |
-| 4458 | merebus | merebus | merebus | 22833 |
-| 4459 | mereka | mereka | mereka | 42 |
-| 4460 | merekam | merekam | merekam | 24973 |
-| 4461 | merekodkan | merekodkan | mendaftarkan | 19345 |
-| 4462 | meremangkan | meremangkan | meremangkan | 999999 |
-| 4463 | merencanakan | merencanakan | merencanakan | 10315 |
-| 4464 | mereput | mereput | membusuk | 9401 |
-| 4465 | meriam | meriam | meriam | 2566 |
-| 4466 | Meriam Gatling | Meriam Gatling | Senapan Gatling | 999999 |
-| 4467 | merisaukan | merisaukan | merisaukan | 22074 |
-| 4468 | merisik | merisik | merisik | 18269 |
-| 4469 | meristem | meristem | meristem | 999999 |
-| 4470 | merkuri | merkuri | merkuri | 18270 |
-| 4471 | merlin | merlin | merlin | 11852 |
-| 4472 | merogoh | merogoh | merogoh | 999999 |
-| 4473 | merokok | merokok | merokok | 2206 |
-| 4474 | merpati | merpati | merpati | 4396 |
-| 4475 | merpati dua sejoli | merpati dua sejoli | Columba | 999999 |
-| 4476 | Merpati Lahore | Merpati Lahore | Lahore | 999999 |
-| 4477 | merubah | merubah | mengubah | 6332 |
-| 4478 | merujukkan | merujukkan | menunjuk | 999999 |
-| 4479 | mes | mes | mes | 14126 |
-| 4480 | mesin cetak | mesin cetak | mesin cetak | 999999 |
-| 4481 | mesin jahit | mesin jahit | mesin jahit | 999999 |
-| 4482 | mesin pendua | mesin pendua | penyalin | 999999 |
-| 4483 | mesin tempel | mesin tempel | mesin tempel | 999999 |
-| 4484 | mesingan | mesingan | senapan mesin | 10407 |
-| 4485 | mesir | mesir | mesir | 2474 |
-| 4486 | mesiu | mesiu | mesiu | 23400 |
-| 4487 | meskipun | meskipun | meskipun | 1495 |
-| 4488 | mesosfera | mesosfera | mesosfer | 999999 |
-| 4489 | Mesozoik | Mesozoik | Mesozoikum | 999999 |
-| 4490 | messina | messina | messina | 12978 |
-| 4491 | mesti | mesti | mesti | 188 |
-| 4492 | metabahasa | metabahasa | metabahasa | 999999 |
-| 4493 | metabolisme | metabolisme | metabolisme | 20740 |
-| 4494 | metabolit | metabolit | metabolit | 999999 |
-| 4495 | metafora | metafora | metafora | 10408 |
-| 4496 | metal | metal | metal | 5222 |
-| 4497 | metamorfosis | metamorfosis | metamorfosis | 25324 |
-| 4498 | metanal | metanal | formalin | 999999 |
-| 4499 | metanol | metanol | metanol | 999999 |
-| 4500 | meteor | meteor | meteor | 7653 |
-| 4501 | meteorit | meteorit | meteorit | 15776 |
-| 4502 | meteorologi | meteorologi | meteorologi | 18272 |
-| 4503 | meter | meter | meter | 1159 |
-| 4504 | Methuselah | Methuselah | Methuselah | 999999 |
-| 4505 | metil | metil | metil | 999999 |
-| 4506 | metrik | metrik | metrik | 20028 |
-| 4507 | metro | metro | metro | 3616 |
-| 4508 | metrologi | metrologi | metrologi | 999999 |
-| 4509 | metronom | metronom | metronom | 999999 |
-| 4510 | metropolitan | metropolitan | metropolitan | 11043 |
-| 4511 | mewah | mewah | mewah | 2623 |
-| 4512 | mewajarkan | mewajarkan | mengumpulkan | 20742 |
-| 4513 | Mexicali | Mexicali | Mexicali | 999999 |
-| 4514 | mexico | mexico | mexico | 2002 |
-| 4515 | Mexico City | Mexico City | Mexico City | 999999 |
-| 4516 | meyakinkan | meyakinkan | meyakinkan | 3874 |
-| 4517 | mezanin | mezanin | mezanin | 999999 |
-| 4518 | mi | mi | mie | 2130 |
-| 4519 | miami | miami | miami | 5286 |
-| 4520 | Miami Beach | Miami Beach | Miami Beach | 999999 |
-| 4521 | Mickey Mouse | Mickey Mouse | Miki Tikus | 999999 |
-| 4522 | Midi-Pyrenees | Midi-Pyrenees | Midi-Pyrenees | 999999 |
-| 4523 | Midland | Midland | Midland | 999999 |
-| 4524 | Midrash | Midrash | Midras | 999999 |
-| 4525 | midwest | midwest | midwest | 24041 |
-| 4526 | mieloma | mieloma | mieloma | 999999 |
-| 4527 | migran | migran | migran | 16606 |
-| 4528 | mika | mika | mika | 7413 |
-| 4529 | mikologi | mikologi | mikologi | 999999 |
-| 4530 | mikosis | mikosis | mikosis | 999999 |
-| 4531 | mikotoksin | mikotoksin | mikotoksin | 999999 |
-| 4532 | mikrobiologi | mikrobiologi | mikrobiologi | 18277 |
-| 4533 | mikrofon | mikrofon | mikrofon | 9293 |
-| 4534 | mikrokomputer | mikrokomputer | mikrokomputer | 999999 |
-| 4535 | mikron | mikron | mikron | 999999 |
-| 4536 | mikropemproses | mikropemproses | mikroprosesor | 999999 |
-| 4537 | mikroskop | mikroskop | mikroskop | 19668 |
-| 4538 | mikroskop elektron | mikroskop elektron | mikroskop elektron | 999999 |
-| 4539 | miligram | miligram | miligram | 20551 |
-| 4540 | mililiter | mililiter | mililiter | 999999 |
-| 4541 | milimeter | milimeter | milimeter | 15212 |
-| 4542 | militer | militer | militer | 5646 |
-| 4543 | mim | mim | mim | 26912 |
-| 4544 | mimos | mimos | pantomim | 22834 |
-| 4545 | mimpi | mimpi | mimpi | 516 |
-| 4546 | min | min | rata-rata | 765 |
-| 4547 | mindi | mindi | mindi | 999999 |
-| 4548 | mindi kecil | mindi kecil | mindi | 999999 |
-| 4549 | mineralogi | mineralogi | mineralogi | 999999 |
-| 4550 | minggu | minggu | minggu | 365 |
-| 4551 | mingguan | mingguan | mingguan | 2044 |
-| 4552 | mini | mini | mini | 2568 |
-| 4553 | miniatur | miniatur | miniatur | 26916 |
-| 4554 | minikomputer | minikomputer | minikomputer | 999999 |
-| 4555 | minimum | minimum | minimum | 7288 |
-| 4556 | minit | minit | menit | 510 |
-| 4557 | Minneapolis | Minneapolis | Minneapolis | 999999 |
-| 4558 | Minnie Mouse | Minnie Mouse | Mini Tikus | 999999 |
-| 4559 | minoriti | minoriti | minoritas | 18751 |
-| 4560 | Minsk | Minsk | Minsk | 999999 |
-| 4561 | minta | minta | minta | 140 |
-| 4562 | minum | minum | minum | 556 |
-| 4563 | minuman | minuman | minuman | 1334 |
-| 4564 | minyak | minyak | minyak | 667 |
-| 4565 | minyak goreng | minyak goreng | minyak goreng | 999999 |
-| 4566 | minyak kelapa | minyak kelapa | minyak kelapa | 999999 |
-| 4567 | minyak masak | minyak masak | minyak goreng | 999999 |
-| 4568 | minyak rambut | minyak rambut | minyak rambut | 999999 |
-| 4569 | minyak samin | minyak samin | minyak samin | 999999 |
-| 4570 | miri | miri | miri | 4080 |
-| 4571 | mirip | mirip | mirip | 2829 |
-| 4572 | misa | misa | misa | 8437 |
-| 4573 | misai | misai | misai | 6145 |
-| 4574 | miselium | miselium | hifa | 999999 |
-| 4575 | misi | misi | misi | 699 |
-| 4576 | miskin | miskin | miskin | 1648 |
-| 4577 | Missoula | Missoula | Missoula | 999999 |
-| 4578 | misteri | misteri | misteri | 1752 |
-| 4579 | Mithridates | Mithridates | Mithridates | 999999 |
-| 4580 | mitologi | mitologi | mitologi | 24043 |
-| 4581 | Mitologi Rom | Mitologi Rom | Mitologi Romawi | 999999 |
-| 4582 | Mitos Rom | Mitos Rom | Mitologi Romawi | 999999 |
-| 4583 | mm | mm | milimeter | 999999 |
-| 4584 | mod | mod | ragam | 4815 |
-| 4585 | model | model | model | 1522 |
-| 4586 | modem | modem | modem | 14617 |
-| 4587 | moden | moden | baru | 3803 |
-| 4588 | moderator | moderator | moderator | 26927 |
-| 4589 | modul | modul | modul | 7655 |
-| 4590 | modus | modus | modus | 15535 |
-| 4591 | mogok lapar | mogok lapar | mogok makan | 999999 |
-| 4592 | mogok makan | mogok makan | mogok makan | 999999 |
-| 4593 | mol | mol | mol | 23404 |
-| 4594 | mole | mole | mole | 20031 |
-| 4595 | molekul | molekul | molekul | 7289 |
-| 4596 | molibdenum | molibdenum | molibdenum | 999999 |
-| 4597 | Moline | Moline | Moline | 999999 |
-| 4598 | Molise | Molise | Molise | 999999 |
-| 4599 | Molly Pitcher | Molly Pitcher | Molly Pitcher | 999999 |
-| 4600 | Mombasa | Mombasa | Mombasa | 999999 |
-| 4601 | momentum | momentum | momentum | 12738 |
-| 4602 | Monaco-Ville | Monaco-Ville | Monaco-Ville | 999999 |
-| 4603 | monarki | monarki | monarki | 999999 |
-| 4604 | Monera | Monera | Monera | 999999 |
-| 4605 | Moneran | Moneran | Monera | 999999 |
-| 4606 | mongol | mongol | mongol | 17208 |
-| 4607 | mongolia | mongolia | mongolia | 12612 |
-| 4608 | monitor | monitor | monitor | 6333 |
-| 4609 | monogami | monogami | monogami | 20401 |
-| 4610 | monokotiledon | monokotiledon | monokotiledon | 999999 |
-| 4611 | monoksida | monoksida | monoksida | 999999 |
-| 4612 | monokultur | monokultur | monokultur | 999999 |
-| 4613 | monolit | monolit | monolit | 999999 |
-| 4614 | monolitik | monolitik | monolitik | 999999 |
-| 4615 | monolog | monolog | monolog | 26931 |
-| 4616 | monomer | monomer | monomer | 999999 |
-| 4617 | monopoli | monopoli | monopoli | 23405 |
-| 4618 | Monopoly | Monopoly | monopoli | 999999 |
-| 4619 | monopsoni | monopsoni | monopsoni | 999999 |
-| 4620 | monorel | monorel | monorel | 18286 |
-| 4621 | monosakarida | monosakarida | monosakarida | 999999 |
-| 4622 | monosit | monosit | monosit | 999999 |
-| 4623 | monoteisme | monoteisme | monoteisme | 999999 |
-| 4624 | monroe | monroe | monroe | 11964 |
-| 4625 | Monrovia | Monrovia | Monrovia | 999999 |
-| 4626 | monsun | monsun | monsun | 16290 |
-| 4627 | Monte Carlo | Monte Carlo | Monte Carlo | 999999 |
-| 4628 | Montego Bay | Montego Bay | Montego Bay | 999999 |
-| 4629 | Monterrey | Monterrey | Monterrey | 999999 |
-| 4630 | Montespan | Montespan | Montespan | 999999 |
-| 4631 | Montesquieu | Montesquieu | Montesquieu | 999999 |
-| 4632 | Montevideo | Montevideo | Montevideo | 999999 |
-| 4633 | Montfort | Montfort | Montfort | 999999 |
-| 4634 | Montmartre | Montmartre | Montmartre | 999999 |
-| 4635 | Montreal | Montreal | Montreal | 999999 |
-| 4636 | Montserrat | Montserrat | Montserrat | 999999 |
-| 4637 | monumen | monumen | monumen | 12981 |
-| 4638 | monyet | monyet | monyet | 1966 |
-| 4639 | mop | mop | mop | 13850 |
-| 4640 | mor | mor | mur | 999999 |
-| 4641 | Moraceae | Moraceae | Moraceae | 999999 |
-| 4642 | moral | moral | moral | 3677 |
-| 4643 | Moravia | Moravia | Moravia | 999999 |
-| 4644 | mores | mores | mores | 999999 |
-| 4645 | morfem | morfem | morfem | 999999 |
-| 4646 | morfin | morfin | morfin | 999999 |
-| 4647 | morfina | morfina | morfin | 999999 |
-| 4648 | Morgan City | Morgan City | Morgan City | 999999 |
-| 4649 | Morgantown | Morgantown | Morgantown | 999999 |
-| 4650 | morocco | morocco | morocco | 11965 |
-| 4651 | Morristown | Morristown | Morristown | 999999 |
-| 4652 | Mortimer | Mortimer | Mortimer | 999999 |
-| 4653 | mossad | mossad | mossad | 19007 |
-| 4654 | Mosul | Mosul | Mosul | 999999 |
-| 4655 | motel | motel | motel | 15213 |
-| 4656 | motor | motor | motor | 2045 |
-| 4657 | motorsikal | motorsikal | motor | 14619 |
-| 4658 | motosikal | motosikal | sepeda motor | 2046 |
-| 4659 | Mr. Moto | Mr. Moto | Mr. Moto | 999999 |
-| 4660 | MS-DOS | MS-DOS | DOS | 999999 |
-| 4661 | mu | mu | mu | 588 |
-| 4662 | mual | mual | mual | 15777 |
-| 4663 | muara | muara | muara | 11387 |
-| 4664 | muda | muda | muda | 412 |
-| 4665 | mudah | mudah | mudah | 248 |
-| 4666 | mudarat | mudarat | mudarat | 26942 |
-| 4667 | mufrad | mufrad | mufrad | 999999 |
-| 4668 | muka | muka | muka | 420 |
-| 4669 | muka surat | muka surat | halaman | 999999 |
-| 4670 | muka taip | muka taip | fon | 999999 |
-| 4671 | mukim | mukim | mukim | 9069 |
-| 4672 | mukosa | mukosa | mukosa | 999999 |
-| 4673 | muktamad | muktamad | muktamad | 6609 |
-| 4674 | mulia | mulia | mulia | 986 |
-| 4675 | multilateral | multilateral | multilateral | 999999 |
-| 4676 | multimedia | multimedia | multimedia | 10760 |
-| 4677 | mulut | mulut | mulut | 668 |
-| 4678 | mumia | mumia | mumi | 13311 |
-| 4679 | munasabah | munasabah | munasabah | 7155 |
-| 4680 | Muncie | Muncie | Muncie | 999999 |
-| 4681 | muncung | muncung | muncung | 6534 |
-| 4682 | muntah | muntah | muntah | 2830 |
-| 4683 | mur | mur | mur | 20749 |
-| 4684 | murah | murah | murah | 1967 |
-| 4685 | murai | murai | murai | 6030 |
-| 4686 | mural | mural | mural | 21590 |
-| 4687 | murid | murid | murid | 1712 |
-| 4688 | Murmansk | Murmansk | Murmansk | 999999 |
-| 4689 | murung | murung | murung | 5066 |
-| 4690 | musang | musang | musang | 3734 |
-| 4691 | Muscovy | Muscovy | Muscovy | 999999 |
-| 4692 | musim | musim | musim | 710 |
-| 4693 | musim luruh | musim luruh | musim gugur | 999999 |
-| 4694 | Muskogee | Muskogee | Muskogee | 999999 |
-| 4695 | muslihat | muslihat | muslihat | 10316 |
-| 4696 | musnah | musnah | musnah | 2475 |
-| 4697 | Musset | Musset | Musset | 999999 |
-| 4698 | mustahil | mustahil | mustahil | 1783 |
-| 4699 | mutagen | mutagen | mutagen | 999999 |
-| 4700 | mutakhir | mutakhir | mutakhir | 26954 |
-| 4701 | mutan | mutan | mutan | 17210 |
-| 4702 | mutasi | mutasi | mutasi | 6031 |
-| 4703 | mutiara | mutiara | mutiara | 3735 |
-| 4704 | muzik | muzik | musik | 864 |
-| 4705 | muzikal | muzikal | musikal | 14130 |
-| 4706 | muzium | muzium | museum | 3117 |
-| 4707 | Mwanza | Mwanza | Mwanza | 999999 |
-| 4708 | Myrtales | Myrtales | Myrtales | 999999 |
-| 4709 | Nablus | Nablus | Nablus | 999999 |
-| 4710 | nada | nada | nada | 3618 |
-| 4711 | naf | naf | naf | 999999 |
-| 4712 | nafas | nafas | nafas | 1677 |
-| 4713 | nafkah | nafkah | nafkah | 11390 |
-| 4714 | nafsu makan | nafsu makan | selera | 999999 |
-| 4715 | nafta | nafta | nafta | 999999 |
-| 4716 | Nag Hammadi | Nag Hammadi | Nag Hammadi | 999999 |
-| 4717 | naga | naga | naga | 1650 |
-| 4718 | naga berapi | naga berapi | naga | 999999 |
-| 4719 | nagasaki | nagasaki | nagasaki | 25337 |
-| 4720 | Nagoya | Nagoya | Nagoya | 999999 |
-| 4721 | Naha City | Naha City | Naha City | 999999 |
-| 4722 | Nahum | Nahum | Nahum | 999999 |
-| 4723 | Naib Presiden Amerika Syarikat | Naib Presiden Amerika Syarikat | Daftar Wakil Presiden Amerika Serikat | 999999 |
-| 4724 | naif | naif | naif | 14627 |
-| 4725 | naik | naik | naik | 299 |
-| 4726 | naik takhta | naik takhta | naik takhta | 999999 |
-| 4727 | nairobi | nairobi | nairobi | 22838 |
-| 4728 | najam | najam | bintang | 999999 |
-| 4729 | nakal | nakal | nakal | 1524 |
-| 4730 | Nakuru | Nakuru | Nakuru | 999999 |
-| 4731 | Nalchik | Nalchik | Nalchik | 999999 |
-| 4732 | naluri | naluri | naluri | 8295 |
-| 4733 | nama | nama | nama | 106 |
-| 4734 | nama diri | nama diri | nama diri | 999999 |
-| 4735 | nama keluarga | nama keluarga | marga | 999999 |
-| 4736 | namibia | namibia | namibia | 14899 |
-| 4737 | Nampa | Nampa | Nampa | 999999 |
-| 4738 | Namur | Namur | Namur | 999999 |
-| 4739 | nan | nan | itu | 3619 |
-| 4740 | nanah | nanah | nanah | 20036 |
-| 4741 | Nanaimo | Nanaimo | Nanaimo | 999999 |
-| 4742 | nanas | nanas | nanas | 8689 |
-| 4743 | Nanchang | Nanchang | Nanchang | 999999 |
-| 4744 | nancy | nancy | nancy | 4722 |
-| 4745 | nangka | nangka | nangka | 6147 |
-| 4746 | Nanning | Nanning | Nanning | 999999 |
-| 4747 | nanometer | nanometer | nanometer | 999999 |
-| 4748 | Nantes | Nantes | Nantes | 999999 |
-| 4749 | napal | napal | napal | 999999 |
-| 4750 | napas | napas | napas | 18300 |
-| 4751 | naratif | naratif | naratif | 26982 |
-| 4752 | narsisisme | narsisisme | narsisme | 999999 |
-| 4753 | narwastu | narwastu | narwastu | 999999 |
-| 4754 | Naseby | Naseby | Naseby | 999999 |
-| 4755 | nasi | nasi | nasi | 987 |
-| 4756 | nasib | nasib | nasib | 654 |
-| 4757 | nasionalisme | nasionalisme | nasionalisme | 16306 |
-| 4758 | nasrani | nasrani | nasrani | 15780 |
-| 4759 | natal | natal | natal | 7292 |
-| 4760 | Natchez | Natchez | Natchez | 999999 |
-| 4761 | natijah | natijah | kesimpulan | 999999 |
-| 4762 | natrium bikarbonat | natrium bikarbonat | soda kue | 999999 |
-| 4763 | natural | natural | natural | 3493 |
-| 4764 | naturalisasi | naturalisasi | naturalisasi | 26989 |
-| 4765 | naturalisme | naturalisme | naturalisme | 999999 |
-| 4766 | nawa | nawa | sembilan | 999999 |
-| 4767 | nazak | nazak | geliang-geliut | 9071 |
-| 4768 | nebula | nebula | nebula | 8439 |
-| 4769 | Nefertiti | Nefertiti | Nefertiti | 999999 |
-| 4770 | nefritis | nefritis | nefritis | 999999 |
-| 4771 | nefrologi | nefrologi | nefrologi | 999999 |
-| 4772 | nefron | nefron | nefron | 999999 |
-| 4773 | nefrosis | nefrosis | nefrosis | 999999 |
-| 4774 | negara | negara | negara | 167 |
-| 4775 | negara membangun | negara membangun | negara berkembang | 999999 |
-| 4776 | Negara-Negara Komanwel | Negara-Negara Komanwel | Negara-Negara Persemakmuran | 999999 |
-| 4777 | negarawan | negarawan | negarawan | 12271 |
-| 4778 | negatif | negatif | negatif | 1892 |
-| 4779 | negeri | negeri | negeri | 294 |
-| 4780 | Negeri Arequipa | Negeri Arequipa | Arequipa | 999999 |
-| 4781 | negro | negro | negro | 10766 |
-| 4782 | nektar | nektar | nektar | 999999 |
-| 4783 | Nemertinea | Nemertinea | Nemertea | 999999 |
-| 4784 | Nemertini | Nemertini | Nemertea | 999999 |
-| 4785 | nenek | nenek | nenek | 1464 |
-| 4786 | neodimium | neodimium | neodimium | 999999 |
-| 4787 | neoklasik | neoklasik | neoklasik | 999999 |
-| 4788 | neokolonialisme | neokolonialisme | neokolonialisme | 999999 |
-| 4789 | neon | neon | neon | 18759 |
-| 4790 | nepal | nepal | nepal | 10767 |
-| 4791 | nepotisme | nepotisme | nepotisme | 999999 |
-| 4792 | neptunium | neptunium | neptunium | 999999 |
-| 4793 | neraca pembayaran | neraca pembayaran | neraca pembayaran | 999999 |
-| 4794 | neraca perdagangan | neraca perdagangan | neraca perdagangan | 999999 |
-| 4795 | neraka | neraka | neraka | 712 |
-| 4796 | Nestorius | Nestorius | Nestorius | 999999 |
-| 4797 | Neumann | Neumann | Neumann | 999999 |
-| 4798 | neuralgia | neuralgia | neuralgia | 999999 |
-| 4799 | neuritis | neuritis | neuritis | 999999 |
-| 4800 | neuron | neuron | neuron | 16309 |
-| 4801 | neutral | neutral | berkecuali | 12984 |
-| 4802 | neutron | neutron | neutron | 16953 |
-| 4803 | Never-Never | Never-Never | Never-Never | 999999 |
-| 4804 | New Delhi | New Delhi | New Delhi | 999999 |
-| 4805 | New England | New England | New England | 999999 |
-| 4806 | New Forest | New Forest | New Forest | 999999 |
-| 4807 | New Mexico | New Mexico | New Mexico | 999999 |
-| 4808 | New Orleans | New Orleans | New Orleans | 999999 |
-| 4809 | New South Wales | New South Wales | New South Wales | 999999 |
-| 4810 | Newburgh | Newburgh | Newburgh | 999999 |
-| 4811 | Newport News | Newport News | Newport News | 999999 |
-| 4812 | ngarai | ngarai | ngarai | 15065 |
-| 4813 | Niagara Falls | Niagara Falls | Niagara Falls | 999999 |
-| 4814 | Niamey | Niamey | Niamey | 999999 |
-| 4815 | Nicaea | Nicaea | Nicaea | 999999 |
-| 4816 | nicaragua | nicaragua | nicaragua | 24061 |
-| 4817 | nice | nice | nice | 2722 |
-| 4818 | nifas | nifas | nifas | 25345 |
-| 4819 | Niger | Niger | Niger | 999999 |
-| 4820 | nigeria | nigeria | nigeria | 8441 |
-| 4821 | nikel | nikel | nikel | 14132 |
-| 4822 | nikotin | nikotin | nikotin | 14632 |
-| 4823 | nikotina | nikotina | nikotin | 999999 |
-| 4824 | nilai | nilai | nilai | 1084 |
-| 4825 | nilai tara | nilai tara | nilai pari | 999999 |
-| 4826 | niobium | niobium | niobium | 999999 |
-| 4827 | nipis | nipis | tipis | 7037 |
-| 4828 | nisbah | nisbah | nisbah | 14133 |
-| 4829 | nitrat | nitrat | nitrat | 16313 |
-| 4830 | nitrogen | nitrogen | nitrogen | 10412 |
-| 4831 | Nob Hill | Nob Hill | Nob Hill | 999999 |
-| 4832 | nobelium | nobelium | nobelium | 999999 |
-| 4833 | nodus | nodus | nodus | 999999 |
-| 4834 | nodus limfa | nodus limfa | nodus | 999999 |
-| 4835 | nol | nol | nol | 15221 |
-| 4836 | nomad | nomad | nomad | 16317 |
-| 4837 | nombor atom | nombor atom | nomor atom | 999999 |
-| 4838 | Nome | Nome | Nome | 999999 |
-| 4839 | nominal | nominal | nominal | 27004 |
-| 4840 | Norfolk | Norfolk | Norfolk | 999999 |
-| 4841 | normal | normal | normal | 1115 |
-| 4842 | normatif | normatif | normatif | 27007 |
-| 4843 | North Platte | North Platte | North Platte | 999999 |
-| 4844 | North Temperate Zone | North Temperate Zone | North Temperate Zone | 999999 |
-| 4845 | Northumbria | Northumbria | Northumbria | 999999 |
-| 4846 | norway | norway | norway | 12846 |
-| 4847 | Nostradamus | Nostradamus | Nostradamus | 999999 |
-| 4848 | notis | notis | pemberitahuan | 5649 |
-| 4849 | Nouakchott | Nouakchott | Nouakchott | 999999 |
-| 4850 | nova | nova | nova | 4306 |
-| 4851 | Nova Scotia | Nova Scotia | Nova Scotia | 999999 |
-| 4852 | Novaya Zemlya | Novaya Zemlya | Novaya Zemlya | 999999 |
-| 4853 | novel | novel | novel | 2048 |
-| 4854 | Novgorod | Novgorod | Novgorod | 999999 |
-| 4855 | Novosibirsk | Novosibirsk | Novosibirsk | 999999 |
-| 4856 | Nowruz | Nowruz | Norouz | 999999 |
-| 4857 | nu | nu | nu | 5478 |
-| 4858 | Nubia | Nubia | Nubia | 999999 |
-| 4859 | Nubian Desert | Nubian Desert | Nubian Desert | 999999 |
-| 4860 | nuklear | nuklear | nukleus | 1465 |
-| 4861 | nukleolus | nukleolus | nukleolus | 999999 |
-| 4862 | nukleon | nukleon | nukleon | 999999 |
-| 4863 | nukleus | nukleus | nukleus | 25354 |
-| 4864 | Numidia | Numidia | Numidia | 999999 |
-| 4865 | Nunavut | Nunavut | Nunavut | 999999 |
-| 4866 | nuri | nuri | nuri | 20410 |
-| 4867 | nyala | nyala | nyala | 13325 |
-| 4868 | nyalaan | nyalaan | api | 13564 |
-| 4869 | nyaman | nyaman | nyaman | 8693 |
-| 4870 | nyamuk | nyamuk | nyamuk | 6149 |
-| 4871 | nyapnyap | nyapnyap | nyapnyap | 999999 |
-| 4872 | Nymphalidae | Nymphalidae | Nymphalidae | 999999 |
-| 4873 | Nynorsk | Nynorsk | Nynorsk | 999999 |
-| 4874 | nyonya rumah | nyonya rumah | nyonya rumah | 999999 |
-| 4875 | oahu | oahu | oahu | 20756 |
-| 4876 | Oaxaca | Oaxaca | Oaxaca | 999999 |
-| 4877 | obeng | obeng | obeng | 999999 |
-| 4878 | objektif | objektif | objektif | 4307 |
-| 4879 | objektiviti | objektiviti | objektivitas | 999999 |
-| 4880 | obo | obo | obo | 999999 |
-| 4881 | obsesi | obsesi | obsesi | 17567 |
-| 4882 | obstetrik | obstetrik | obstetri | 999999 |
-| 4883 | odessa | odessa | odessa | 16957 |
-| 4884 | odyssey | odyssey | odyssey | 20413 |
-| 4885 | oftalmoskop | oftalmoskop | oftalmoskop | 999999 |
-| 4886 | ohm | ohm | ohm | 17061 |
-| 4887 | okarina | okarina | okarina | 999999 |
-| 4888 | okey | okey | oke | 1390 |
-| 4889 | okinawa | okinawa | okinawa | 22847 |
-| 4890 | oksida | oksida | oksida | 22364 |
-| 4891 | oksigen | oksigen | oksigen | 2384 |
-| 4892 | oktaf | oktaf | oktaf | 999999 |
-| 4893 | oktagon | oktagon | oktagon | 999999 |
-| 4894 | oktana | oktana | oktana | 999999 |
-| 4895 | oktet | oktet | oktet | 999999 |
-| 4896 | Oktoberfest | Oktoberfest | Oktoberfest | 999999 |
-| 4897 | olahan | olahan | olahan | 999999 |
-| 4898 | olahraga | olahraga | olahraga | 4910 |
-| 4899 | oleh kerana | oleh kerana | karena | 206 |
-| 4900 | oligarki | oligarki | oligarki | 999999 |
-| 4901 | oligopoli | oligopoli | oligopoli | 999999 |
-| 4902 | omaha | omaha | omaha | 22848 |
-| 4903 | oman | oman | oman | 16323 |
-| 4904 | Omar Khayyam | Omar Khayyam | Omar Khayyam | 999999 |
-| 4905 | Omdurman | Omdurman | Omdurman | 999999 |
-| 4906 | omega | omega | omega | 8131 |
-| 4907 | omikron | omikron | omikron | 999999 |
-| 4908 | Omiya | Omiya | Omiya | 999999 |
-| 4909 | omnivor | omnivor | omnivor | 999999 |
-| 4910 | Omsk | Omsk | Omsk | 999999 |
-| 4911 | onderdil | onderdil | onderdil | 999999 |
-| 4912 | oniks | oniks | oniks | 999999 |
-| 4913 | onkologi | onkologi | onkologi | 999999 |
-| 4914 | onomastik | onomastik | onomastika | 999999 |
-| 4915 | onomatopeia | onomatopeia | onomatope | 999999 |
-| 4916 | OPEC | OPEC | Organisasi Negara-Negara Pengekspor Minyak Bumi | 999999 |
-| 4917 | Opel | Opel | Opel | 999999 |
-| 4918 | open | open | open | 2832 |
-| 4919 | opera | opera | opera | 5144 |
-| 4920 | oportunis | oportunis | oportunis | 999999 |
-| 4921 | oportunisme | oportunisme | oportunisme | 999999 |
-| 4922 | Oposum | Oposum | Oposum | 999999 |
-| 4923 | opsyen | opsyen | pilihan | 999999 |
-| 4924 | optik | optik | optik | 11760 |
-| 4925 | optimis | optimis | optimis | 15070 |
-| 4926 | optimistik | optimistik | optimis | 23124 |
-| 4927 | optimum | optimum | optimum | 22851 |
-| 4928 | oran | oran | oran | 12615 |
-| 4929 | Oran, Algeria | Oran, Algeria | Oran | 999999 |
-| 4930 | orang | orang | orang | 13 |
-| 4931 | orang Barat | orang Barat | orang Barat | 999999 |
-| 4932 | Orang Belanda | Orang Belanda | Bangsa Belanda | 999999 |
-| 4933 | Orang Cina | Orang Cina | Orang Cina | 999999 |
-| 4934 | orang dalam | orang dalam | orang dalam | 999999 |
-| 4935 | orang hobatan | orang hobatan | ahli sihir | 999999 |
-| 4936 | Orang Inggeris | Orang Inggeris | Bangsa Inggris | 999999 |
-| 4937 | orang jemputan | orang jemputan | tamu | 999999 |
-| 4938 | orang lama | orang lama | veteran | 999999 |
-| 4939 | Orang Putih | Orang Putih | Bangsa Inggris | 999999 |
-| 4940 | Orang Samaria | Orang Samaria | Orang Samaria | 999999 |
-| 4941 | orang udik | orang udik | orang udik | 999999 |
-| 4942 | orang upahan | orang upahan | kuli | 999999 |
-| 4943 | orang Yahudi | orang Yahudi | Yahudi | 999999 |
-| 4944 | orang-orangan | orang-orangan | orang-orangan | 999999 |
-| 4945 | orbit | orbit | orbit | 5839 |
-| 4946 | Orchidales | Orchidales | Orchidales | 999999 |
-| 4947 | ordinal | ordinal | ordinal | 999999 |
-| 4948 | ordinat | ordinat | ordinat | 999999 |
-| 4949 | organ | organ | organ | 3552 |
-| 4950 | organik | organik | organik | 5145 |
-| 4951 | origami | origami | origami | 21619 |
-| 4952 | Orissa | Orissa | Orissa | 999999 |
-| 4953 | Orizaba | Orizaba | Orizaba | 999999 |
-| 4954 | orkestra | orkestra | orkestra | 12849 |
-| 4955 | Orleanais | Orleanais | Orleanais | 999999 |
-| 4956 | orleans | orleans | orleans | 8699 |
-| 4957 | Orly | Orly | Orly | 999999 |
-| 4958 | ornitologi | ornitologi | ornitologi | 999999 |
-| 4959 | Orono | Orono | Orono | 999999 |
-| 4960 | ortopedik | ortopedik | ortopedis | 999999 |
-| 4961 | osaka | osaka | osaka | 8535 |
-| 4962 | osiloskop | osiloskop | osiloskop | 999999 |
-| 4963 | osmosa | osmosa | osmosis | 999999 |
-| 4964 | osmosis | osmosis | osmosis | 999999 |
-| 4965 | osteopati | osteopati | osteopati | 999999 |
-| 4966 | osteoporosis | osteoporosis | osteoporosis | 999999 |
-| 4967 | Ostrava | Ostrava | Ostrava | 999999 |
-| 4968 | otak | otak | otak | 738 |
-| 4969 | otitis | otitis | kopok | 999999 |
-| 4970 | otologi | otologi | otologi | 999999 |
-| 4971 | otot | otot | otot | 2569 |
-| 4972 | Ottawa | Ottawa | Ottawa | 999999 |
-| 4973 | Ottumwa | Ottumwa | Ottumwa | 999999 |
-| 4974 | output | output | hasil | 20758 |
-| 4975 | ovari | ovari | ovari | 24603 |
-| 4976 | overhed | overhed | perbelanjaan | 999999 |
-| 4977 | Oviedo | Oviedo | Oviedo | 999999 |
-| 4978 | ovum | ovum | ovum | 999999 |
-| 4979 | Owensboro | Owensboro | Owensboro | 999999 |
-| 4980 | oxford | oxford | oxford | 7039 |
-| 4981 | Oxford English Dictionary | Oxford English Dictionary | Oxford English Dictionary | 999999 |
-| 4982 | ozon | ozon | ozon | 22853 |
-| 4983 | pacal | pacal | saya | 999999 |
-| 4984 | pacar kuku | pacar kuku | inai | 999999 |
-| 4985 | Pacific Northwest | Pacific Northwest | Pacific Northwest | 999999 |
-| 4986 | pada | pada | pada | 23 |
-| 4987 | padang tembak | padang tembak | padang tembak | 999999 |
-| 4988 | padat | padat | padat | 2250 |
-| 4989 | padatan | padatan | padatan | 999999 |
-| 4990 | paderi | paderi | gerejawi | 2723 |
-| 4991 | padi | padi | padi | 3736 |
-| 4992 | padu | padu | padu | 3119 |
-| 4993 | paduan | paduan | paduan | 22855 |
-| 4994 | Paducah | Paducah | Paducah | 999999 |
-| 4995 | pagar | pagar | pagar | 2342 |
-| 4996 | pagi | pagi | pagi | 249 |
-| 4997 | pagi-pagi | pagi-pagi | pagi-pagi | 999999 |
-| 4998 | pagoda | pagoda | pagoda | 27044 |
-| 4999 | paha | paha | paha | 7661 |
-| 5000 | pahat | pahat | pahat | 4823 |
-| 5001 | pahat kuku | pahat kuku | pahat | 999999 |
-| 5002 | Pahat Ukir | Pahat Ukir | Caelum | 999999 |
-| 5003 | pai | pai | pai | 6034 |
-| 5004 | Painted Desert | Painted Desert | Painted Desert | 999999 |
-| 5005 | paip | paip | pipa | 3424 |
-| 5006 | pajak | pajak | pajak | 8537 |
-| 5007 | pakaian | pakaian | pakaian | 834 |
-| 5008 | pakaian sedondon | pakaian sedondon | sedondon | 999999 |
-| 5009 | pakan | pakan | pakan | 21630 |
-| 5010 | pakatan | pakatan | kolaborasi | 2724 |
-| 5011 | pakistan | pakistan | pakistan | 1714 |
-| 5012 | paksa | paksa | paksa | 1587 |
-| 5013 | paksi | paksi | paksi | 17726 |
-| 5014 | paku | paku | paku | 7299 |
-| 5015 | pala | pala | pala | 6337 |
-| 5016 | paladium | paladium | paladium | 999999 |
-| 5017 | palam pencucuh | palam pencucuh | busi | 999999 |
-| 5018 | paleografi | paleografi | paleografi | 999999 |
-| 5019 | paleontologi | paleontologi | paleontologi | 999999 |
-| 5020 | Palermo | Palermo | Palermo | 999999 |
-| 5021 | palestine | palestine | palestine | 27046 |
-| 5022 | Palestrina | Palestrina | Palestrina | 999999 |
-| 5023 | paling | paling | paling | 168 |
-| 5024 | Pall Mall | Pall Mall | Pall Mall | 999999 |
-| 5025 | Palm Beach | Palm Beach | Palm Beach | 999999 |
-| 5026 | palpitasi | palpitasi | debaran | 999999 |
-| 5027 | palung | palung | palung | 27048 |
-| 5028 | Pam Angin | Pam Angin | Antlia | 999999 |
-| 5029 | panama | panama | panama | 12990 |
-| 5030 | panas | panas | panas | 457 |
-| 5031 | panas baran | panas baran | cepat | 999999 |
-| 5032 | panas terik | panas terik | panas terik | 999999 |
-| 5033 | panca | panca | lima | 999999 |
-| 5034 | pancang | pancang | pancang | 19679 |
-| 5035 | pancaragam | pancaragam | pancaragam | 20759 |
-| 5036 | panci | panci | panci | 20044 |
-| 5037 | pancuran | pancuran | pancuran | 12991 |
-| 5038 | pancutan | pancutan | semburan | 11969 |
-| 5039 | panduan | panduan | panduan | 3214 |
-| 5040 | panel | panel | panel | 3621 |
-| 5041 | panggang | panggang | panggang | 4915 |
-| 5042 | panggil | panggil | panggil | 458 |
-| 5043 | panggilan | panggilan | panggilan | 1526 |
-| 5044 | panggung wayang | panggung wayang | bioskop | 999999 |
-| 5045 | pangkalan | pangkalan | pangkalan | 1496 |
-| 5046 | pangkalan data | pangkalan data | pangkalan data | 999999 |
-| 5047 | pangkat | pangkat | pangkat | 2664 |
-| 5048 | panglima | panglima | panglima | 4824 |
-| 5049 | Pangloss | Pangloss | Pangloss | 999999 |
-| 5050 | pangsit | pangsit | pangsit | 999999 |
-| 5051 | Panini | Panini | Panini | 999999 |
-| 5052 | panitia | panitia | panitia | 9296 |
-| 5053 | panjang | panjang | panjang | 589 |
-| 5054 | pantai | pantai | pantai | 849 |
-| 5055 | pantang | pantang | pantang | 7300 |
-| 5056 | Panthera | Panthera | Panthera | 999999 |
-| 5057 | papa | papa | ayah | 1310 |
-| 5058 | papain | papain | papain | 999999 |
-| 5059 | papan | papan | papan | 1679 |
-| 5060 | papan hitam | papan hitam | papan tulis | 999999 |
-| 5061 | papan pemuka | papan pemuka | dasbor | 999999 |
-| 5062 | papan tulis | papan tulis | papan tulis | 999999 |
-| 5063 | Papeete | Papeete | Papeete | 999999 |
-| 5064 | paprika | paprika | paprika | 18772 |
-| 5065 | papua | papua | papua | 7302 |
-| 5066 | par | par | par | 8303 |
-| 5067 | parabola | parabola | parabola | 24607 |
-| 5068 | paradoks | paradoks | paradoks | 15224 |
-| 5069 | parafrasa | parafrasa | parafrasa | 999999 |
-| 5070 | Paramaribo | Paramaribo | Paramaribo | 999999 |
-| 5071 | paramedik | paramedik | paramedis | 19020 |
-| 5072 | parameter | parameter | parameter | 13858 |
-| 5073 | parang | parang | parang | 8700 |
-| 5074 | paranoia | paranoia | paranoia | 23038 |
-| 5075 | paranoid | paranoid | paranoid | 14645 |
-| 5076 | paranormal | paranormal | paranormal | 11971 |
-| 5077 | paraplegia | paraplegia | paraplegia | 999999 |
-| 5078 | paras | paras | paras | 2479 |
-| 5079 | parasit | parasit | parasit | 6035 |
-| 5080 | pare | pare | pare | 27060 |
-| 5081 | paria | paria | paria | 27061 |
-| 5082 | parit | parit | parit | 4468 |
-| 5083 | Parkersburg | Parkersburg | Parkersburg | 999999 |
-| 5084 | parket | parket | parket | 999999 |
-| 5085 | parlementer | parlementer | parlementer | 999999 |
-| 5086 | parlimen | parlimen | parlementer | 1160 |
-| 5087 | Parmenides | Parmenides | Parmenides | 999999 |
-| 5088 | parodi | parodi | parodi | 11401 |
-| 5089 | Parthenon | Parthenon | Parthenon | 999999 |
-| 5090 | Parti Buruh Jerman Sosialis Nasional | Parti Buruh Jerman Sosialis Nasional | Nationalsozialistische Deutsche Arbeiterpartei | 999999 |
-| 5091 | Parti Konservatif | Parti Konservatif | Partai Konservatif | 999999 |
-| 5092 | parti politik | parti politik | partai politik | 999999 |
-| 5093 | pasal | pasal | pasal | 349 |
-| 5094 | pasangan | pasangan | pasangan | 865 |
-| 5095 | pasar | pasar | pasar | 1680 |
-| 5096 | pasaran saham | pasaran saham | bursa efek | 999999 |
-| 5097 | pascal | pascal | pascal | 21638 |
-| 5098 | Pashto | Pashto | Bahasa Pashtun | 999999 |
-| 5099 | pasif | pasif | pasif | 7303 |
-| 5100 | pasifisme | pasifisme | pasifisme | 999999 |
-| 5101 | pasir | pasir | pasir | 1652 |
-| 5102 | Pasitan Sepanyol | Pasitan Sepanyol | Inkuisisi Spanyol | 999999 |
-| 5103 | pasport | pasport | pas | 3680 |
-| 5104 | pasta | pasta | pasta | 6918 |
-| 5105 | pasta gigi | pasta gigi | pasta gigi | 999999 |
-| 5106 | pastel | pastel | pastel | 17218 |
-| 5107 | pasti | pasti | pasti | 295 |
-| 5108 | pastor | pastor | pastor | 11645 |
-| 5109 | pasukan | pasukan | pasukan | 197 |
-| 5110 | Patagonia | Patagonia | Patagonia | 999999 |
-| 5111 | Patagonian Desert | Patagonian Desert | Patagonian Desert | 999999 |
-| 5112 | patah | patah | patah | 988 |
-| 5113 | paten | paten | paten | 16761 |
-| 5114 | patera | patera | daun | 999999 |
-| 5115 | pateri | pateri | solder | 999999 |
-| 5116 | patik | patik | saya | 9625 |
-| 5117 | patogen | patogen | patogen | 22372 |
-| 5118 | patologi | patologi | patologi | 15786 |
-| 5119 | Patung Liberty | Patung Liberty | Patung Liberty | 999999 |
-| 5120 | paun | paun | paun | 3878 |
-| 5121 | pawagam | pawagam | bioskop | 7932 |
-| 5122 | pawaka | pawaka | api | 999999 |
-| 5123 | pawang | pawang | pawang | 22374 |
-| 5124 | payudara | payudara | payudara | 7800 |
-| 5125 | payung | payung | payung | 2344 |
-| 5126 | PBB | PBB | Perserikatan Bangsa-Bangsa | 999999 |
-| 5127 | pd | pd | paladium | 999999 |
-| 5128 | pd hakikatnya | pd hakikatnya | sebenarnya | 999999 |
-| 5129 | peanuts | peanuts | snoopy | 24611 |
-| 5130 | pear | pear | pir | 22858 |
-| 5131 | pecah | pecah | pecah | 1715 |
-| 5132 | pecahan | pecahan | pecahan | 9871 |
-| 5133 | pecomberan | pecomberan | lubang | 999999 |
-| 5134 | pecuk | pecuk | pecuk | 999999 |
-| 5135 | pedal | pedal | pedal | 14649 |
-| 5136 | pedas | pedas | pedas | 3425 |
-| 5137 | pedometer | pedometer | pedometer | 999999 |
-| 5138 | pegasus | pegasus | pegasus | 22376 |
-| 5139 | pegawai | pegawai | pegawai | 534 |
-| 5140 | peguam | peguam | peguam | 1117 |
-| 5141 | pegun | pegun | pegun | 17727 |
-| 5142 | pejabat | pejabat | kantor | 528 |
-| 5143 | pejuang | pejuang | pejuang | 1753 |
-| 5144 | pek | pek | pek | 5655 |
-| 5145 | peka | peka | peka | 8134 |
-| 5146 | pekak | pekak | pekak | 6037 |
-| 5147 | pekali | pekali | koefisien | 999999 |
-| 5148 | pekan | pekan | pekan | 2049 |
-| 5149 | pekat | pekat | pekat | 6541 |
-| 5150 | pekebun | pekebun | pekebun | 9411 |
-| 5151 | pekerja | pekerja | pekerja | 989 |
-| 5152 | pektin | pektin | pektin | 999999 |
-| 5153 | pelabuhan | pelabuhan | pelabuhan | 2386 |
-| 5154 | pelabur | pelabur | pelabur | 6919 |
-| 5155 | Pelagius | Pelagius | Pelagius | 999999 |
-| 5156 | pelajuan | pelajuan | pencepatan | 999999 |
-| 5157 | pelakuran | pelakuran | peleburan | 24612 |
-| 5158 | pelampau | pelampau | ekstremis | 24081 |
-| 5159 | pelampung | pelampung | pelampung | 14285 |
-| 5160 | pelana | pelana | pelana | 16345 |
-| 5161 | pelancar | pelancar | pelancar | 5292 |
-| 5162 | pelancong | pelancong | pelancong | 4470 |
-| 5163 | pelanggan | pelanggan | pelanggan | 1252 |
-| 5164 | pelanggar | pelanggar | pelanggar | 21649 |
-| 5165 | pelanggaran | pelanggaran | pelanggaran | 3879 |
-| 5166 | pelangi | pelangi | pelangi | 3810 |
-| 5167 | pelantikan | pelantikan | pelantikan | 10077 |
-| 5168 | pelari | pelari | pelari | 8305 |
-| 5169 | pelat | pelat | pelat | 20047 |
-| 5170 | pelata | pelata | pelata | 999999 |
-| 5171 | pelatih | pelatih | pelatih | 2571 |
-| 5172 | pelawak | pelawak | pelawak | 2835 |
-| 5173 | pelayan | pelayan | pelayan | 2208 |
-| 5174 | pelayaran | pelayaran | pelayaran | 7416 |
-| 5175 | pelaziman | pelaziman | penyesuaian | 999999 |
-| 5176 | peleburan | peleburan | peleburan | 24082 |
-| 5177 | pelembut | pelembut | pelembut | 999999 |
-| 5178 | pelengkap | pelengkap | pelengkap | 8306 |
-| 5179 | pelepah | pelepah | pelepah | 15788 |
-| 5180 | pelepas | pelepas | pelepas | 27080 |
-| 5181 | pelet | pelet | pelet | 20048 |
-| 5182 | pelincir | pelincir | pelumas | 24084 |
-| 5183 | pelindung | pelindung | pelindung | 3426 |
-| 5184 | pelobi | pelobi | pelobi | 999999 |
-| 5185 | peloncat | peloncat | pelompat | 999999 |
-| 5186 | peluang | peluang | peluang | 300 |
-| 5187 | pelucutan senjata | pelucutan senjata | perlucutan senjata | 999999 |
-| 5188 | peluh | peluh | peluh | 6341 |
-| 5189 | pelukan | pelukan | pelukan | 3273 |
-| 5190 | pelukis | pelukis | pelukis | 6428 |
-| 5191 | peluncur | peluncur | peluncur | 10771 |
-| 5192 | pelupa | pelupa | pelupa | 15789 |
-| 5193 | peluru | peluru | peluru | 714 |
-| 5194 | pemabuk | pemabuk | pemabuk | 27084 |
-| 5195 | pemacu | pemacu | pemacu | 6152 |
-| 5196 | pemadam api | pemadam api | pemadam api | 999999 |
-| 5197 | pemadaman | pemadaman | pemadaman | 24614 |
-| 5198 | pemahaman | pemahaman | pemahaman | 6038 |
-| 5199 | pemakan | pemakan | pemakan | 9413 |
-| 5200 | pemalas | pemalas | pemalas | 8307 |
-| 5201 | pemalsuan | pemalsuan | pemalsuan | 17729 |
-| 5202 | pemampat | pemampat | pemampat | 19025 |
-| 5203 | pemanah | pemanah | pemanah | 7510 |
-| 5204 | pemanas | pemanas | pemanas | 10531 |
-| 5205 | pemanasan | pemanasan | pemanasan | 6848 |
-| 5206 | pemancutan | pemancutan | ejakulasi | 999999 |
-| 5207 | pemandangan | pemandangan | pemandangan | 3274 |
-| 5208 | pemandu | pemandu | pemandu | 1187 |
-| 5209 | pemanggangan | pemanggangan | pemanggangan | 999999 |
-| 5210 | pemangku | pemangku | pemangku | 22379 |
-| 5211 | pemangsa | pemangsa | pemangsa | 3681 |
-| 5212 | pemanis | pemanis | pemanis | 16348 |
-| 5213 | pemantul | pemantul | reflektor | 999999 |
-| 5214 | pemarah | pemarah | pemarah | 14651 |
-| 5215 | pemasang | pemasang | pemasang | 999999 |
-| 5216 | pemasangan | pemasangan | pemasangan | 12617 |
-| 5217 | pemasaran | pemasaran | pemasaran | 10213 |
-| 5218 | pembabitan | pembabitan | penyertaan | 27087 |
-| 5219 | pembaca | pembaca | pembaca | 6920 |
-| 5220 | pembacaan | pembacaan | pembacaan | 13336 |
-| 5221 | pembaharuan | pembaharuan | reformasi | 11860 |
-| 5222 | pembajaan | pembajaan | penyuburan | 999999 |
-| 5223 | pembajak | pembajak | pembajak | 999999 |
-| 5224 | pembajakan | pembajakan | pembajakan | 999999 |
-| 5225 | pembakar | pembakar | pembakar | 10532 |
-| 5226 | pembakaran | pembakaran | pembakaran | 6613 |
-| 5227 | pembalak | pembalak | belandong | 999999 |
-| 5228 | pembalakan | pembalakan | pembalakan | 27088 |
-| 5229 | pembalasan | pembalasan | pembalasan | 9626 |
-| 5230 | pembalikan | pembalikan | pembalikan | 19685 |
-| 5231 | pembandaran | pembandaran | urbanisasi | 999999 |
-| 5232 | pembangun | pembangun | pembangun | 24617 |
-| 5233 | pembantah | pembantah | pembantah | 13337 |
-| 5234 | pembantaian | pembantaian | pembantaian | 21653 |
-| 5235 | pembantu | pembantu | pembantu | 1527 |
-| 5236 | pembaptisan | pembaptisan | pembaptisan | 19686 |
-| 5237 | pembaris | pembaris | penggaris | 21654 |
-| 5238 | pembatalan | pembatalan | pembatalan | 13567 |
-| 5239 | pembawa | pembawa | pembawa | 4310 |
-| 5240 | Pembawa Gentala | Pembawa Gentala | Auriga | 999999 |
-| 5241 | pembayar | pembayar | pembayar | 15227 |
-| 5242 | pembedahan | pembedahan | pembedahan | 2209 |
-| 5243 | pembedahan plastik | pembedahan plastik | bedah plastik | 999999 |
-| 5244 | pembekal | pembekal | pembekal | 8049 |
-| 5245 | pembeli | pembeli | pembeli | 5551 |
-| 5246 | pembelian | pembelian | pembelian | 4471 |
-| 5247 | pembentukan | pembentukan | pembentukan | 6747 |
-| 5248 | pemberat | pemberat | pemberat | 20417 |
-| 5249 | pemberatan | pemberatan | pemberatan | 999999 |
-| 5250 | pemberian | pemberian | pemberian | 3167 |
-| 5251 | pemberitahuan | pemberitahuan | pemberitahuan | 11648 |
-| 5252 | Pemberontakan Mexico | Pemberontakan Mexico | Revolusi Meksiko | 999999 |
-| 5253 | pembesar | pembesar | pembesar | 8050 |
-| 5254 | pembesar suara | pembesar suara | pengeras suara | 999999 |
-| 5255 | pembetulan | pembetulan | pembetulan | 9872 |
-| 5256 | pembetung | pembetung | betung | 23748 |
-| 5257 | pembiakan | pembiakan | pembiakan | 14140 |
-| 5258 | pembiakbakaan dalam | pembiakbakaan dalam | perkawinan sekerabat | 999999 |
-| 5259 | pembiayaan | pembiayaan | pembiayaan | 10215 |
-| 5260 | pembicara | pembicara | pembicara | 23429 |
-| 5261 | pembicaraan | pembicaraan | pembicaraan | 14288 |
-| 5262 | pembimbing | pembimbing | pembimbing | 16767 |
-| 5263 | pembocoran | pembocoran | pembocoran | 999999 |
-| 5264 | pembodek | pembodek | pengampu | 999999 |
-| 5265 | pemborosan | pemborosan | pemborosan | 999999 |
-| 5266 | pembuat | pembuat | pembuat | 3168 |
-| 5267 | pembuatan | pembuatan | pembuatan | 10078 |
-| 5268 | pembubar | pembubar | penerima | 999999 |
-| 5269 | pembubaran | pembubaran | pembubaran | 22860 |
-| 5270 | pembukuan | pembukuan | pembukuan | 999999 |
-| 5271 | pembunuh | pembunuh | pembunuh | 3169 |
-| 5272 | pembunuhan | pembunuhan | pembunuhan | 906 |
-| 5273 | pemburu | pemburu | pemburu | 1467 |
-| 5274 | pemecah | pemecah | pemecah | 10774 |
-| 5275 | pemecahan | pemecahan | pemecahan | 18348 |
-| 5276 | pemegang saham | pemegang saham | pemegang saham | 999999 |
-| 5277 | pemegangan | pemegangan | pemegangan | 999999 |
-| 5278 | pemenang | pemenang | pemenang | 1086 |
-| 5279 | pemendakan | pemendakan | presipitasi | 999999 |
-| 5280 | pemenjaraan | pemenjaraan | hukuman penjara | 22861 |
-| 5281 | pementasan | pementasan | pementasan | 8702 |
-| 5282 | pemeraman | pemeraman | pematangan | 999999 |
-| 5283 | pemerasan | pemerasan | pemerasan | 21657 |
-| 5284 | pemerintah | pemerintah | pemerintah | 2093 |
-| 5285 | pemerintah daerah | pemerintah daerah | pemerintah daerah | 999999 |
-| 5286 | pemikat | pemikat | pemikat | 22384 |
-| 5287 | pemilih | pemilih | pemilih | 12298 |
-| 5288 | pemilihan umum | pemilihan umum | pemilihan umum | 999999 |
-| 5289 | pemiliknegaraan | pemiliknegaraan | nasionalisasi | 999999 |
-| 5290 | pemimpin | pemimpin | pemimpin | 1030 |
-| 5291 | pemingitan | pemingitan | pengurungan | 999999 |
-| 5292 | peminjam | peminjam | peminjam | 22385 |
-| 5293 | peminta sedekah | peminta sedekah | pengemis | 999999 |
-| 5294 | pemintal | pemintal | pemintal | 999999 |
-| 5295 | pemisahan | pemisahan | pemisahan | 11649 |
-| 5296 | pemogok | pemogok | pemogok | 999999 |
-| 5297 | pemotong | pemotong | pemotong | 11650 |
-| 5298 | pempasteuran | pempasteuran | pasteurisasi | 999999 |
-| 5299 | pemukul | pemukul | pemukul | 11411 |
-| 5300 | pemula | pemula | pemula | 13712 |
-| 5301 | pemulihan | pemulihan | pemulihan | 3427 |
-| 5302 | pemumiaan | pemumiaan | mumifikasi | 999999 |
-| 5303 | pemungkiran | pemungkiran | penyangkalan | 999999 |
-| 5304 | pemuras | pemuras | pemuras | 999999 |
-| 5305 | pemusnah | pemusnah | pemusnah | 5293 |
-| 5306 | pemutusan | pemutusan | pemutusan | 24984 |
-| 5307 | pemuzik | pemuzik | musisi | 8912 |
-| 5308 | penaja | penaja | penaja | 7804 |
-| 5309 | penakik | penakik | penakik | 999999 |
-| 5310 | penaklukan | penaklukan | penaklukan | 12995 |
-| 5311 | penakung | penakung | takung | 999999 |
-| 5312 | penala | penala | penala | 999999 |
-| 5313 | penambah | penambah | penambah | 13568 |
-| 5314 | penanam | penanam | penanam | 999999 |
-| 5315 | penanaman | penanaman | penanaman | 18352 |
-| 5316 | penanda | penanda | penanda | 7512 |
-| 5317 | penandatanganan | penandatanganan | penandatanganan | 999999 |
-| 5318 | penangis | penangis | penangis | 999999 |
-| 5319 | penangkapan | penangkapan | penangkapan | 4727 |
-| 5320 | penanya | penanya | penanya | 999999 |
-| 5321 | penapis | penapis | penapis | 9416 |
-| 5322 | penari | penari | penari | 2480 |
-| 5323 | penaung | penaung | penaung | 19028 |
-| 5324 | pencabut | pencabut | pencabut | 999999 |
-| 5325 | pencahayaan | pencahayaan | pencahayaan | 16963 |
-| 5326 | pencakar langit | pencakar langit | pencakar langit | 999999 |
-| 5327 | pencanang | pencanang | pencanang | 999999 |
-| 5328 | pencapaian | pencapaian | pencapaian | 5150 |
-| 5329 | pencari | pencari | pencari | 5657 |
-| 5330 | pencarian | pencarian | pencarian | 2951 |
-| 5331 | pencatuan | pencatuan | pencatuan | 999999 |
-| 5332 | pencegah | pencegah | pencegah | 11413 |
-| 5333 | pencegahan | pencegahan | pencegahan | 5380 |
-| 5334 | pencemar | pencemar | pencemar | 20050 |
-| 5335 | pencemaran | pencemaran | pencemaran | 8137 |
-| 5336 | pencen | pencen | pensiun | 7043 |
-| 5337 | pencerita | pencerita | pencerita | 10217 |
-| 5338 | pencernaan | pencernaan | pencernaan | 17731 |
-| 5339 | pencerobohan | pencerobohan | pelanggaran | 4556 |
-| 5340 | pencetak | pencetak | pencetak | 12744 |
-| 5341 | pencipta | pencipta | pencipta | 3554 |
-| 5342 | penciuman | penciuman | penciuman | 999999 |
-| 5343 | pencorot | pencorot | pemalas | 999999 |
-| 5344 | pencuci | pencuci | pencuci | 4314 |
-| 5345 | pencucian | pencucian | pencucian | 20764 |
-| 5346 | pencucuh | pencucuh | cap | 13862 |
-| 5347 | pencucuhan | pencucuhan | pembakaran | 24087 |
-| 5348 | penculik | penculik | penculik | 15381 |
-| 5349 | penculikan | penculikan | penculikan | 6750 |
-| 5350 | pencuri | pencuri | pencuri | 5552 |
-| 5351 | pendaftaran | pendaftaran | pendaftaran | 4827 |
-| 5352 | pendahulu | pendahulu | pendahulu | 18353 |
-| 5353 | pendahuluan | pendahuluan | pendahuluan | 9875 |
-| 5354 | pendaki gunung | pendaki gunung | pendaki gunung | 999999 |
-| 5355 | pendakwa | pendakwa | pendakwa | 5553 |
-| 5356 | pendakwaan | pendakwaan | pendakwaan | 12619 |
-| 5357 | pendakwah | pendakwah | pendakwah | 9629 |
-| 5358 | pendalaman | pendalaman | pendalaman | 18354 |
-| 5359 | pendandan | pendandan | pengandam | 24088 |
-| 5360 | pendarahan | pendarahan | pendarahan | 5737 |
-| 5361 | pendaratan | pendaratan | pendaratan | 3005 |
-| 5362 | pendedahan | pendedahan | pendedahan | 8703 |
-| 5363 | pendek | pendek | pendek | 850 |
-| 5364 | pendemokrasian | pendemokrasian | pendemokrasian | 999999 |
-| 5365 | pendengar | pendengar | pendengar | 8310 |
-| 5366 | pendengaran | pendengaran | pendengaran | 6544 |
-| 5367 | penderia | penderia | sensor | 24619 |
-| 5368 | penderita | penderita | penderita | 27095 |
-| 5369 | penderitaan | penderitaan | penderitaan | 3682 |
-| 5370 | penderma | penderma | penderma | 7513 |
-| 5371 | pendeta | pendeta | pendeta | 3738 |
-| 5372 | pendidik | pendidik | pendidik | 10777 |
-| 5373 | pendorongan | pendorongan | mendorong | 20421 |
-| 5374 | pendosa | pendosa | pendosa | 11862 |
-| 5375 | penduduk | penduduk | penduduk | 947 |
-| 5376 | pendukung | pendukung | pendukung | 13342 |
-| 5377 | penebat | penebat | dielektrik | 23434 |
-| 5378 | penebusan | penebusan | penebusan | 15543 |
-| 5379 | penembak | penembak | penembak | 4636 |
-| 5380 | penembakan | penembakan | penembakan | 15544 |
-| 5381 | penemu | penemu | penemu | 22863 |
-| 5382 | penemu duga | penemu duga | pewawancara | 999999 |
-| 5383 | penemu ramah | penemu ramah | pewawancara | 999999 |
-| 5384 | penenggala | penenggala | pembajak | 999999 |
-| 5385 | penentang | penentang | penentang | 5738 |
-| 5386 | penentu | penentu | penentu | 9630 |
-| 5387 | penentuan | penentuan | penentuan | 13344 |
-| 5388 | penenun | penenun | penenun | 999999 |
-| 5389 | penenunan | penenunan | penenunan | 999999 |
-| 5390 | penepuan | penepuan | penyebaran | 999999 |
-| 5391 | penerang | penerang | penerang | 22389 |
-| 5392 | penerbang | penerbang | penerbang | 17732 |
-| 5393 | penerbangan | penerbangan | penerbangan | 866 |
-| 5394 | penerbit | penerbit | penerbit | 4996 |
-| 5395 | penerima | penerima | penerima | 3065 |
-| 5396 | penerimaan | penerimaan | penerimaan | 7664 |
-| 5397 | penetasan | penetasan | penetasan | 999999 |
-| 5398 | pengacara | pengacara | pengacara | 3881 |
-| 5399 | pengacau | pengacau | pengacau | 22864 |
-| 5400 | pengadil | pengadil | pengadil | 7665 |
-| 5401 | pengadilan | pengadilan | pengadilan | 5482 |
-| 5402 | pengadun | pengadun | pengadun | 27100 |
-| 5403 | pengagihan | pengagihan | pengagihan | 24089 |
-| 5404 | pengaktifan | pengaktifan | pengaktifan | 24090 |
-| 5405 | pengakuan | pengakuan | pengakuan | 4168 |
-| 5406 | pengalaman | pengalaman | pengalaman | 1279 |
-| 5407 | pengalir | pengalir | konduktor | 24091 |
-| 5408 | pengamal | pengamal | pengamal | 14293 |
-| 5409 | pengambilan | pengambilan | pengambilan | 3275 |
-| 5410 | pengamen | pengamen | pengamen | 999999 |
-| 5411 | pengampu | pengampu | pengampu | 999999 |
-| 5412 | pengampunan | pengampunan | pengampunan | 4728 |
-| 5413 | penganalisisan | penganalisisan | penganalisisan | 999999 |
-| 5414 | pengandam | pengandam | pengandam | 999999 |
-| 5415 | penganggur | penganggur | penganggur | 19689 |
-| 5416 | pengangguran | pengangguran | pengangguran | 9631 |
-| 5417 | pengangkut | pengangkut | pengangkut | 8541 |
-| 5418 | pengangkutan | pengangkutan | pengangkutan | 3066 |
-| 5419 | pengangkutan awam | pengangkutan awam | kendaraan umum | 999999 |
-| 5420 | penganiaya | penganiaya | penganiaya | 999999 |
-| 5421 | penganjur | penganjur | penganjur | 9632 |
-| 5422 | pengantara | pengantara | pengantara | 17439 |
-| 5423 | pengantaraan | pengantaraan | pengantaraan | 999999 |
-| 5424 | pengantin | pengantin | pengantin | 1754 |
-| 5425 | penganut | penganut | penganut | 8311 |
-| 5426 | penganyam | penganyam | penenun | 999999 |
-| 5427 | pengarah | pengarah | pengarah | 1311 |
-| 5428 | pengaruh | pengaruh | pengaruh | 3376 |
-| 5429 | pengasahan | pengasahan | pengasahan | 999999 |
-| 5430 | pengasingan | pengasingan | pengasingan | 5660 |
-| 5431 | pengasuh | pengasuh | pengasuh | 10927 |
-| 5432 | pengatur cara | pengatur cara | pemrogram | 999999 |
-| 5433 | pengaup | pengaup | pencedok | 999999 |
-| 5434 | pengaut | pengaut | pencedok | 999999 |
-| 5435 | pengawasan | pengawasan | pengawasan | 2775 |
-| 5436 | pengawet | pengawet | pengawet | 22392 |
-| 5437 | pengebom | pengebom | pengebom | 4472 |
-| 5438 | pengecaman | pengecaman | pengakuan | 9746 |
-| 5439 | pengecut | pengecut | pengecut | 3555 |
-| 5440 | pengecutan | pengecutan | penguncupan | 22866 |
-| 5441 | pengedar | pengedar | pengedar | 4916 |
-| 5442 | pengekstrakan | pengekstrakan | ekstraksi | 12621 |
-| 5443 | pengelamun | pengelamun | pengkhayal | 999999 |
-| 5444 | Pengelasan Perpuluhan Dewey | Pengelasan Perpuluhan Dewey | Klasifikasi Desimal Dewey | 999999 |
-| 5445 | pengembaraan | pengembaraan | pengembaraan | 2953 |
-| 5446 | pengemis | pengemis | pengemis | 7305 |
-| 5447 | pengemudi | pengemudi | pengemudi | 16615 |
-| 5448 | pengenaan | pengenaan | pengenaan | 21665 |
-| 5449 | pengeraman | pengeraman | pengeraman | 999999 |
-| 5450 | pengering | pengering | pengering | 19831 |
-| 5451 | pengesan | pengesan | sensor | 3882 |
-| 5452 | penggal | penggal | penggal | 7307 |
-| 5453 | penggali | penggali | penggali | 17575 |
-| 5454 | pengganas | pengganas | pengganas | 2133 |
-| 5455 | pengganggu | pengganggu | pengganggu | 11765 |
-| 5456 | pengganti | pengganti | pengganti | 2387 |
-| 5457 | penggantungan | penggantungan | penggantungan | 12854 |
-| 5458 | penggaris | penggaris | penggaris | 999999 |
-| 5459 | penggera | penggera | penggera | 14915 |
-| 5460 | penggergaji | penggergaji | penggergaji | 999999 |
-| 5461 | penggesek | penggesek | penggesek | 999999 |
-| 5462 | penggoda | penggoda | penggoda | 19832 |
-| 5463 | penggorengan | penggorengan | penggorengan | 999999 |
-| 5464 | penggubalan | penggubalan | pembuatan | 999999 |
-| 5465 | penghabisan | penghabisan | penghabisan | 23437 |
-| 5466 | penghadaman | penghadaman | pencernaan | 20052 |
-| 5467 | penghakisan | penghakisan | erosi | 999999 |
-| 5468 | penghalang | penghalang | penghalang | 6922 |
-| 5469 | penghambatan | penghambatan | penghambatan | 999999 |
-| 5470 | penghantar | penghantar | penghantar | 7667 |
-| 5471 | penghantaran | penghantaran | pengiriman | 2134 |
-| 5472 | penghasil | penghasil | penghasil | 18364 |
-| 5473 | penghasut | penghasut | penghasut | 27108 |
-| 5474 | penghentian | penghentian | penghentian | 18365 |
-| 5475 | penghibur | penghibur | penghibur | 11418 |
-| 5476 | penghijrahan | penghijrahan | penghijrahan | 15383 |
-| 5477 | penghinaan | penghinaan | penghinaan | 4009 |
-| 5478 | penghisap | penghisap | perokok | 23127 |
-| 5479 | penghormat | penghormat | penghormat | 999999 |
-| 5480 | penghubungan | penghubungan | penghubungan | 999999 |
-| 5481 | penghujung | penghujung | penghujung | 4010 |
-| 5482 | penghuni | penghuni | penghuni | 4087 |
-| 5483 | penghuni kampung | penghuni kampung | orang kampung | 999999 |
-| 5484 | pengijazahan | pengijazahan | kelulusan | 999999 |
-| 5485 | pengikis | pengikis | pengikis | 999999 |
-| 5486 | pengiklan | pengiklan | pengiklan | 999999 |
-| 5487 | pengiktirafan | pengiktirafan | pengakuan | 11652 |
-| 5488 | pengikut | pengikut | pengikut | 2345 |
-| 5489 | pengilang | pengilang | pengilang | 17733 |
-| 5490 | pengilat | pengilat | sampang | 999999 |
-| 5491 | pengimbang | pengimbang | pengimbang | 24094 |
-| 5492 | penginapan | penginapan | penginapan | 4315 |
-| 5493 | pengindustrian | pengindustrian | industrialisasi | 999999 |
-| 5494 | pengintip | pengintip | detektif | 9297 |
-| 5495 | pengintipan | pengintipan | spionase | 10535 |
-| 5496 | pengira | pengira | pembilang | 999999 |
-| 5497 | pengiraan | pengiraan | pengiraan | 5936 |
-| 5498 | pengiriman | pengiriman | pengiriman | 12855 |
-| 5499 | pengiring | pengiring | pengiring | 5842 |
-| 5500 | pengisi | pengisi | pengisi | 22396 |
-| 5501 | pengisian | pengisian | pengisian | 11420 |
-| 5502 | pengkhianat | pengkhianat | pengkhianat | 7308 |
-| 5503 | pengkhususan | pengkhususan | pengkhususan | 27112 |
-| 5504 | pengkhutbah | pengkhutbah | pensyarah | 24625 |
-| 5505 | pengkomposan | pengkomposan | kompos | 999999 |
-| 5506 | pengkonduksi | pengkonduksi | konduktor | 999999 |
-| 5507 | Pengkristianan | Pengkristianan | Kristenisasi | 999999 |
-| 5508 | pengkritik | pengkritik | pengkritik | 13347 |
-| 5509 | penglibatan | penglibatan | penyertaan | 8704 |
-| 5510 | penglihatan | penglihatan | penglihatan | 2891 |
-| 5511 | pengovuman | pengovuman | ovulasi | 999999 |
-| 5512 | penguat | penguat | penguat | 17225 |
-| 5513 | penguatan | penguatan | penguatan | 27113 |
-| 5514 | pengubah | pengubah | pengubah | 12997 |
-| 5515 | pengubatan | pengubatan | terapi | 20054 |
-| 5516 | penguin | penguin | penguin | 4401 |
-| 5517 | pengulangan | pengulangan | pengulangan | 15384 |
-| 5518 | pengumuman | pengumuman | pengumuman | 4998 |
-| 5519 | penguncupan | penguncupan | penguncupan | 999999 |
-| 5520 | pengundi | pengundi | pengundi | 9076 |
-| 5521 | pengundian | pengundian | pengundian | 18779 |
-| 5522 | pengungsian | pengungsian | pengungsian | 999999 |
-| 5523 | pengurusan | pengurusan | pengurusan | 2524 |
-| 5524 | pengusung | pengusung | pengusung | 999999 |
-| 5525 | peni | peni | peni | 27115 |
-| 5526 | peniaga | peniaga | peniaga | 3377 |
-| 5527 | penidur | penidur | penidur | 999999 |
-| 5528 | penilai | penilai | penilai | 17441 |
-| 5529 | penindas | penindas | penindas | 22870 |
-| 5530 | pening | pening | pusing | 3814 |
-| 5531 | pening-pening lalat | pening-pening lalat | gayang | 999999 |
-| 5532 | peningkatan | peningkatan | peningkatan | 5151 |
-| 5533 | peninjauan | peninjauan | peninjauan | 25383 |
-| 5534 | penipu | penipu | penipu | 2525 |
-| 5535 | penisilin | penisilin | penisilin | 23440 |
-| 5536 | peniup | peniup | tempeleng | 22605 |
-| 5537 | peniupan | peniupan | penggembungan | 999999 |
-| 5538 | penjaga | penjaga | penjaga | 1312 |
-| 5539 | penjahanam | penjahanam | pembunuh | 999999 |
-| 5540 | penjahat | penjahat | penjahat | 4999 |
-| 5541 | penjahat perang | penjahat perang | penjahat perang | 999999 |
-| 5542 | penjahit | penjahit | penjahit | 999999 |
-| 5543 | penjajap | penjajap | penjajap | 999999 |
-| 5544 | penjana | penjana | generator | 5938 |
-| 5545 | penjara | penjara | penjara | 1144 |
-| 5546 | penjarangan | penjarangan | penjarangan | 999999 |
-| 5547 | penjawab | penjawab | responden | 999999 |
-| 5548 | penjelasan | penjelasan | penjelasan | 2837 |
-| 5549 | penjelmaan | penjelmaan | penjelmaan | 12303 |
-| 5550 | penjenayah | penjenayah | pelanggar | 4012 |
-| 5551 | penjiplakan | penjiplakan | penjiplakan | 999999 |
-| 5552 | pennsylvania | pennsylvania | pennsylvania | 10321 |
-| 5553 | penolakan | penolakan | penolakan | 11422 |
-| 5554 | penolong | penolong | penolong | 6430 |
-| 5555 | penonton | penonton | penonton | 1896 |
-| 5556 | pensil | pensil | pensil | 9877 |
-| 5557 | pensiun | pensiun | pensiun | 21673 |
-| 5558 | penstoran | penstoran | penyimpanan | 999999 |
-| 5559 | pentadbir | pentadbir | pengarah | 20057 |
-| 5560 | pentadbiran | pentadbiran | pemberian | 4828 |
-| 5561 | pentafsiran | pentafsiran | terjemahan | 999999 |
-| 5562 | pentagon | pentagon | pentagon | 8914 |
-| 5563 | pentauliahan | pentauliahan | akreditasi | 999999 |
-| 5564 | penterjemahan | penterjemahan | terjemahan | 22400 |
-| 5565 | penternak | penternak | penanam | 19032 |
-| 5566 | penternakan | penternakan | pembiakan | 18780 |
-| 5567 | penuaan | penuaan | penuaan | 16360 |
-| 5568 | penubuhan | penubuhan | pembentukan | 7309 |
-| 5569 | penuh | penuh | penuh | 392 |
-| 5570 | penukar | penukar | penukar | 24629 |
-| 5571 | penumpahan darah | penumpahan darah | pertumpahan darah | 999999 |
-| 5572 | penumpangan | penumpangan | penumpangan | 999999 |
-| 5573 | penunggang | penunggang | penunggang | 4730 |
-| 5574 | penunjuk | penunjuk | penunjuk | 6431 |
-| 5575 | penutupan | penutupan | penutupan | 3556 |
-| 5576 | penutur asli | penutur asli | bahasa ibu | 999999 |
-| 5577 | penyajak | penyajak | penyajak | 24097 |
-| 5578 | Penyakit Addison | Penyakit Addison | Penyakit Addison | 999999 |
-| 5579 | Penyakit Alzheimer | Penyakit Alzheimer | bicara | 999999 |
-| 5580 | Penyakit Huntington | Penyakit Huntington | Penyakit Huntington | 999999 |
-| 5581 | penyakit jiwa | penyakit jiwa | paranoia | 999999 |
-| 5582 | penyakit kelamin | penyakit kelamin | penyakit kelamin | 999999 |
-| 5583 | penyakit mental | penyakit mental | gangguan | 999999 |
-| 5584 | penyalaan | penyalaan | pembakaran | 24630 |
-| 5585 | penyaliban | penyaliban | penyaliban | 999999 |
-| 5586 | penyamar | penyamar | penyamar | 20426 |
-| 5587 | penyamaran | penyamaran | penyamaran | 9748 |
-| 5588 | penyambungan | penyambungan | penyambungan | 20771 |
-| 5589 | penyapu ranjau | penyapu ranjau | kapal penyapu ranjau | 999999 |
-| 5590 | penyataan | penyataan | kenyataan | 27120 |
-| 5591 | penyebut | penyebut | penyebut | 999999 |
-| 5592 | penyedaran | penyedaran | kekecewaan | 999999 |
-| 5593 | penyedut | penyedut | sedotan | 22402 |
-| 5594 | penyeksa | penyeksa | penganiaya | 999999 |
-| 5595 | penyelam | penyelam | penyelam | 10323 |
-| 5596 | penyelamat | penyelamat | penyelamat | 2006 |
-| 5597 | penyelamatan | penyelamatan | penyelamatan | 5661 |
-| 5598 | penyelaras | penyelaras | koordinator | 25388 |
-| 5599 | penyelesai | penyelesai | penerima | 999999 |
-| 5600 | penyelesaian | penyelesaian | penyelesaian | 2007 |
-| 5601 | penyelia | penyelia | penyelia | 7514 |
-| 5602 | penyelidik | penyelidik | penyelidik | 10324 |
-| 5603 | penyelongkaran | penyelongkaran | penggeledahan | 999999 |
-| 5604 | penyeludupan | penyeludupan | penyeludupan | 7805 |
-| 5605 | penyeluk saku | penyeluk saku | pencuri | 999999 |
-| 5606 | penyembunyian | penyembunyian | penyembunyian | 999999 |
-| 5607 | penyempurnaan | penyempurnaan | penyempurnaan | 27121 |
-| 5608 | penyerang | penyerang | penyerang | 3068 |
-| 5609 | penyerap | penyerap | penyerap | 23444 |
-| 5610 | penyerapan | penyerapan | penyerapan | 14660 |
-| 5611 | penyerbukan | penyerbukan | penyerbukan | 999999 |
-| 5612 | penyesalan | penyesalan | penyesalan | 6236 |
-| 5613 | penyewa | penyewa | penyewa | 11423 |
-| 5614 | penyiar | penyiar | penyiar | 16365 |
-| 5615 | penyiasat | penyiasat | penanya | 5232 |
-| 5616 | penyimpan | penyimpan | penyimpan | 23446 |
-| 5617 | penyimpanan | penyimpanan | penyimpanan | 5485 |
-| 5618 | penyinar | penyinar | radiator | 999999 |
-| 5619 | penyingkiran | penyingkiran | penyingkiran | 12623 |
-| 5620 | penyodok | penyodok | penyodok | 27123 |
-| 5621 | penyongsangan | penyongsangan | pembalikan | 999999 |
-| 5622 | penyu | penyu | penyu | 3936 |
-| 5623 | penyuburan | penyuburan | penyuburan | 999999 |
-| 5624 | penyumbang | penyumbang | penyumbang | 10783 |
-| 5625 | penyunting | penyunting | penyunting | 14661 |
-| 5626 | penyusupan | penyusupan | penyusupan | 20427 |
-| 5627 | pepaya | pepaya | pepaya | 999999 |
-| 5628 | pepejal | pepejal | tegap | 15547 |
-| 5629 | Peperangan Tiga Puluh Tahun | Peperangan Tiga Puluh Tahun | Perang Tiga Puluh Tahun | 999999 |
-| 5630 | pepet | pepet | pepet | 999999 |
-| 5631 | Pepin | Pepin | Pepin | 999999 |
-| 5632 | peptida | peptida | peptida | 999999 |
-| 5633 | peptidase | peptidase | peptidase | 999999 |
-| 5634 | peragut | peragut | perampas | 22403 |
-| 5635 | perahu | perahu | perahu | 2136 |
-| 5636 | perahu layar | perahu layar | sekoci | 999999 |
-| 5637 | perak | perak | perak | 546 |
-| 5638 | perakaunan | perakaunan | akuntansi | 10930 |
-| 5639 | perakuan | perakuan | konsesi | 16367 |
-| 5640 | perakus | perakus | pelahap | 999999 |
-| 5641 | peramal | peramal | ahli nujum | 9638 |
-| 5642 | perampas | perampas | perampas | 8916 |
-| 5643 | perancang | perancang | perancang | 9213 |
-| 5644 | perancis | perancis | perancis | 1282 |
-| 5645 | perang | perang | perang | 341 |
-| 5646 | perang biologi | perang biologi | senjata biologi | 999999 |
-| 5647 | Perang Bunga Ros | Perang Bunga Ros | Perang Mawar | 999999 |
-| 5648 | Perang Enam Hari | Perang Enam Hari | Perang Enam Hari | 999999 |
-| 5649 | Perang Korea | Perang Korea | Perang Korea | 999999 |
-| 5650 | Perang Lepanto | Perang Lepanto | Pertempuran Lepanto | 999999 |
-| 5651 | Perang Ros | Perang Ros | Perang Mawar | 999999 |
-| 5652 | Perang Salib Kedua | Perang Salib Kedua | Perang Salib Kedua | 999999 |
-| 5653 | Perang Salib Keempat | Perang Salib Keempat | Perang Salib Keempat | 999999 |
-| 5654 | Perang Salib Keenam | Perang Salib Keenam | Perang Salib Keenam | 999999 |
-| 5655 | Perang Salib Kelima | Perang Salib Kelima | Perang Salib Kelima | 999999 |
-| 5656 | Perang Salib Ketiga | Perang Salib Ketiga | Perang Salib Ketiga | 999999 |
-| 5657 | Perang Salib Ketujuh | Perang Salib Ketujuh | Perang Salib Ketujuh | 999999 |
-| 5658 | Perang Salib Pertama | Perang Salib Pertama | Perang Salib Pertama | 999999 |
-| 5659 | perang saudara | perang saudara | perang saudara | 999999 |
-| 5660 | Perang Saudara Amerika | Perang Saudara Amerika | Perang Saudara Amerika Serikat | 999999 |
-| 5661 | Perang Saudara England | Perang Saudara England | Perang Saudara Inggris | 999999 |
-| 5662 | Perang Saudara Inggeris | Perang Saudara Inggeris | Perang Saudara Inggris | 999999 |
-| 5663 | Perang Saudara Sepanyol | Perang Saudara Sepanyol | Perang Saudara Spanyol | 999999 |
-| 5664 | Perang Seratus Tahun | Perang Seratus Tahun | Perang Seratus Tahun | 999999 |
-| 5665 | Perang Tiga Puluh Tahun | Perang Tiga Puluh Tahun | Perang Tiga Puluh Tahun | 999999 |
-| 5666 | Perang Warisan Sepanyol | Perang Warisan Sepanyol | Perang Suksesi Spanyol | 999999 |
-| 5667 | Perang Yom Kippur | Perang Yom Kippur | Perang Yom Kippur | 999999 |
-| 5668 | perangkat | perangkat | perangkat | 13989 |
-| 5669 | perangsang | perangsang | perangsang | 16967 |
-| 5670 | perantis | perantis | pelatih | 999999 |
-| 5671 | perarakan | perarakan | perarakan | 5001 |
-| 5672 | peras ugut | peras ugut | pemerasan | 999999 |
-| 5673 | perasa | perasa | perasa | 11056 |
-| 5674 | perasan | perasan | perasan | 1617 |
-| 5675 | perasmian | perasmian | pembukaan | 4402 |
-| 5676 | peraturan | peraturan | peraturan | 784 |
-| 5677 | perawan tua | perawan tua | perawan tua | 999999 |
-| 5678 | perawatan | perawatan | perawatan | 11976 |
-| 5679 | perayaan | perayaan | perayaan | 3378 |
-| 5680 | perayau | perayau | penipu | 12999 |
-| 5681 | perayu | perayu | perayu | 999999 |
-| 5682 | perbandaran | perbandaran | perbandaran | 13350 |
-| 5683 | perbarisan | perbarisan | perarakan | 10325 |
-| 5684 | perbualan | perbualan | perbualan | 4829 |
-| 5685 | perbudakan | perbudakan | perbudakan | 23752 |
-| 5686 | percaya | percaya | percaya | 231 |
-| 5687 | percetakan | percetakan | percetakan | 11426 |
-| 5688 | percubaan | percubaan | eksperimen | 2526 |
-| 5689 | percuma | percuma | gratis | 1313 |
-| 5690 | perdamaian | perdamaian | perdamaian | 5233 |
-| 5691 | perdana | perdana | perdana | 1528 |
-| 5692 | perebutan | perebutan | perebutan | 13717 |
-| 5693 | peredam | peredam | peredam | 999999 |
-| 5694 | peredaran | peredaran | peredaran | 11427 |
-| 5695 | pereka | pereka | desainer | 9639 |
-| 5696 | perempuan | perempuan | wanita | 179 |
-| 5697 | perempuan cabul | perempuan cabul | perempuan jalang | 999999 |
-| 5698 | perempuan simpanan | perempuan simpanan | perempuan simpanan | 999999 |
-| 5699 | perenang | perenang | perenang | 11058 |
-| 5700 | perenggan | perenggan | perenggan | 14662 |
-| 5701 | Pergamum | Pergamum | Pergamum | 999999 |
-| 5702 | pergelangan tangan | pergelangan tangan | pergelangan tangan | 999999 |
-| 5703 | Pergerakan Brown | Pergerakan Brown | Gerak Brown | 999999 |
-| 5704 | pergi | pergi | pergi | 87 |
-| 5705 | pergigian | pergigian | pergigian | 18369 |
-| 5706 | Pergunungan Ararat | Pergunungan Ararat | Ararat | 999999 |
-| 5707 | Pergunungan Carpathia | Pergunungan Carpathia | Pegunungan Carpathia | 999999 |
-| 5708 | Pergunungan Caucasus | Pergunungan Caucasus | Pegunungan Kaukasus | 999999 |
-| 5709 | Pergunungan Ural | Pergunungan Ural | Pegunungan Ural | 999999 |
-| 5710 | perhimpunan | perhimpunan | perhimpunan | 1118 |
-| 5711 | peri | peri | peri | 10088 |
-| 5712 | peribadi | peribadi | pribadi | 728 |
-| 5713 | perikanan | perikanan | perikanan | 14663 |
-| 5714 | perikardium | perikardium | perikardium | 999999 |
-| 5715 | Perikatan Utara | Perikatan Utara | Aliansi Utara | 999999 |
-| 5716 | Perikatan Utara Afghan | Perikatan Utara Afghan | Aliansi Utara | 999999 |
-| 5717 | Perikatan Utara Afghanistan | Perikatan Utara Afghanistan | Aliansi Utara | 999999 |
-| 5718 | perincian | perincian | perincian | 10327 |
-| 5719 | perintis | perintis | perintis | 13351 |
-| 5720 | perisai | perisai | perisai | 1589 |
-| 5721 | perisian | perisian | perangkat lunak | 5664 |
-| 5722 | perisik | perisik | risikan | 7312 |
-| 5723 | perisikan | perisikan | spionase | 3216 |
-| 5724 | periskop | periskop | periskop | 999999 |
-| 5725 | peristiwa | peristiwa | peristiwa | 2727 |
-| 5726 | perisytiharan | perisytiharan | pengumuman | 22877 |
-| 5727 | peritonitis | peritonitis | peritonitis | 999999 |
-| 5728 | periuk | periuk | periuk | 4014 |
-| 5729 | perjanjian | perjanjian | perjanjian | 633 |
-| 5730 | perkakasan | perkakasan | perangkat keras | 13572 |
-| 5731 | perkara | perkara | perkara | 313 |
-| 5732 | perkauman | perkauman | perkauman | 6345 |
-| 5733 | perkhatanan | perkhatanan | penyunatan | 999999 |
-| 5734 | perkhemahan | perkhemahan | kemah | 9298 |
-| 5735 | perkhidmatan | perkhidmatan | servis | 1529 |
-| 5736 | perkongsian | perkongsian | perkongsian | 4831 |
-| 5737 | perlembagaan | perlembagaan | perlembagaan | 6545 |
-| 5738 | Perlembagaan Amerika Syarikat | Perlembagaan Amerika Syarikat | Konstitusi Amerika Serikat | 999999 |
-| 5739 | perlindungan | perlindungan | perlindungan | 968 |
-| 5740 | perlumbaan | perlumbaan | mengumpulkan | 2050 |
-| 5741 | permainan | permainan | permainan | 422 |
-| 5742 | permaisuri | permaisuri | permaisuri | 1970 |
-| 5743 | permanganat | permanganat | permanganat | 999999 |
-| 5744 | permanian | permanian | inseminasi | 999999 |
-| 5745 | permanian beradas | permanian beradas | inseminasi buatan | 999999 |
-| 5746 | permata | permata | permata | 2574 |
-| 5747 | permen | permen | permen | 12507 |
-| 5748 | permintaan | permintaan | permintaan | 1145 |
-| 5749 | perminyakan | perminyakan | perminyakan | 999999 |
-| 5750 | permisif | permisif | permisif | 999999 |
-| 5751 | permit | permit | kebebasan | 9083 |
-| 5752 | permukaan | permukaan | permukaan | 2433 |
-| 5753 | permusuhan | permusuhan | permusuhan | 6620 |
-| 5754 | pernafasan | pernafasan | pernapasan | 4171 |
-| 5755 | pernah | pernah | pernah | 95 |
-| 5756 | pernyataan | pernyataan | pernyataan | 5382 |
-| 5757 | perokok | perokok | perokok | 16617 |
-| 5758 | peroksida | peroksida | peroksida | 999999 |
-| 5759 | perompak | perompak | perompak | 7807 |
-| 5760 | peronda | peronda | peronda | 8715 |
-| 5761 | perosak | perosak | kuman | 5296 |
-| 5762 | perpaduan | perpaduan | perpaduan | 2347 |
-| 5763 | perpuluhan | perpuluhan | perpuluhan | 20064 |
-| 5764 | perpustakaan | perpustakaan | perpustakaan | 3624 |
-| 5765 | persaraan | persaraan | bersara | 7515 |
-| 5766 | Persatuan Pembangunan Antarabangsa | Persatuan Pembangunan Antarabangsa | Asosiasi Pembangunan Internasional | 999999 |
-| 5767 | persaudaraan | persaudaraan | persaudaraan | 7163 |
-| 5768 | persekitaran | persekitaran | suasana | 3742 |
-| 5769 | persekutuan | persekutuan | persekutuan | 929 |
-| 5770 | persembunyian | persembunyian | persembunyian | 10328 |
-| 5771 | perseorangan | perseorangan | perseorangan | 9085 |
-| 5772 | Persepolis | Persepolis | Persepolis | 999999 |
-| 5773 | perseptif | perseptif | perseptif | 999999 |
-| 5774 | Persetiaan Versailles | Persetiaan Versailles | Perjanjian Versailles | 999999 |
-| 5775 | persetujuan | persetujuan | persetujuan | 2838 |
-| 5776 | persidangan | persidangan | persidangan | 3937 |
-| 5777 | persilangan | persilangan | persilangan | 15386 |
-| 5778 | personaliti | personaliti | tokoh | 6237 |
-| 5779 | perspektif | perspektif | perspektif | 8455 |
-| 5780 | perspirasi | perspirasi | berkeringat | 999999 |
-| 5781 | persuratan | persuratan | persuratan | 27151 |
-| 5782 | pertahanan | pertahanan | pertahanan | 1188 |
-| 5783 | pertanda | pertanda | pertanda | 12317 |
-| 5784 | pertanian | pertanian | pertanian | 4475 |
-| 5785 | pertapa | pertapa | pertapa | 20776 |
-| 5786 | pertarakan | pertarakan | pertarakan | 999999 |
-| 5787 | pertembungan | pertembungan | pertembungan | 11148 |
-| 5788 | Pertempuran Britain | Pertempuran Britain | Pertempuran Britania | 999999 |
-| 5789 | Pertempuran Lepanto | Pertempuran Lepanto | Pertempuran Lepanto | 999999 |
-| 5790 | Pertempuran Midway | Pertempuran Midway | Pertempuran Midway | 999999 |
-| 5791 | Pertempuran Navarino | Pertempuran Navarino | Pertempuran Navarino | 999999 |
-| 5792 | Pertempuran Solferino | Pertempuran Solferino | Pertempuran Solferino | 999999 |
-| 5793 | Pertempuran Zama | Pertempuran Zama | Pertempuran Zama | 999999 |
-| 5794 | pertemuan | pertemuan | pertemuan | 1717 |
-| 5795 | Pertubuhan Bangsa-Bangsa Bersatu | Pertubuhan Bangsa-Bangsa Bersatu | Perserikatan Bangsa-Bangsa | 999999 |
-| 5796 | Pertubuhan Buruh Antarabangsa | Pertubuhan Buruh Antarabangsa | Organisasi Buruh Internasional | 999999 |
-| 5797 | Pertubuhan Negara-Negara Amerika | Pertubuhan Negara-Negara Amerika | Oas, Albay | 999999 |
-| 5798 | Pertubuhan Pembebasan Palestin | Pertubuhan Pembebasan Palestin | Organisasi Pembebasan Palestina | 999999 |
-| 5799 | Pertubuhan Penerbangan Awam Antarabangsa | Pertubuhan Penerbangan Awam Antarabangsa | Organisasi Penerbangan Sipil Internasional | 999999 |
-| 5800 | Pertubuhan Perdagangan Sedunia | Pertubuhan Perdagangan Sedunia | Organisasi Perdagangan Dunia | 999999 |
-| 5801 | Pertubuhan Perjanjian Atlantik Utara | Pertubuhan Perjanjian Atlantik Utara | Pakta Pertahanan Atlantik Utara | 999999 |
-| 5802 | pertumpahan darah | pertumpahan darah | pertumpahan darah | 999999 |
-| 5803 | pertumpuan | pertumpuan | pertemuan | 999999 |
-| 5804 | pertunangan | pertunangan | pertunangan | 7164 |
-| 5805 | peru | peru | peru | 9881 |
-| 5806 | perubatan | perubatan | medis | 1393 |
-| 5807 | perumah | perumah | tuan rumah | 24102 |
-| 5808 | perumahan | perumahan | perumahan | 5742 |
-| 5809 | perunding | perunding | perunding | 8546 |
-| 5810 | perundingan | perundingan | perundingan | 10935 |
-| 5811 | Perundingan Menghadkan Senjata Strategik | Perundingan Menghadkan Senjata Strategik | garam | 999999 |
-| 5812 | peruntukan | peruntukan | peruntukan | 4088 |
-| 5813 | perut | perut | perut | 1370 |
-| 5814 | pesalah | pesalah | pelanggar | 7516 |
-| 5815 | pesantren | pesantren | pesantren | 7671 |
-| 5816 | pesara | pesara | pesara | 12318 |
-| 5817 | pesawat | pesawat | pesawat | 356 |
-| 5818 | peserta | peserta | peserta | 2294 |
-| 5819 | peshawar | peshawar | peshawar | 27157 |
-| 5820 | pesimis | pesimis | pesimis | 999999 |
-| 5821 | pesimisme | pesimisme | pesimisme | 999999 |
-| 5822 | pesimistik | pesimistik | pesimis | 999999 |
-| 5823 | Peso Chile | Peso Chile | Peso Chili | 999999 |
-| 5824 | Peso Mexico | Peso Mexico | Peso Meksiko | 999999 |
-| 5825 | pesuruhjaya | pesuruhjaya | duta | 2893 |
-| 5826 | peta | peta | peta | 1057 |
-| 5827 | petak | petak | petak | 4318 |
-| 5828 | petak umpet | petak umpet | petak umpet | 999999 |
-| 5829 | petang | petang | sore | 885 |
-| 5830 | Peter Pan | Peter Pan | Peter Pan | 999999 |
-| 5831 | petersburg | petersburg | petersburg | 22410 |
-| 5832 | peti | peti | peti | 1189 |
-| 5833 | peti besi | peti besi | peti besi | 999999 |
-| 5834 | petir | petir | petir | 4476 |
-| 5835 | petrokimia | petrokimia | petrokimia | 999999 |
-| 5836 | petrologi | petrologi | petrologi | 999999 |
-| 5837 | petua | petua | petunjuk | 9089 |
-| 5838 | petunjuk | petunjuk | petunjuk | 2575 |
-| 5839 | pewarna | pewarna | pewarna | 14667 |
-| 5840 | pewawancara | pewawancara | pewawancara | 999999 |
-| 5841 | Philip Augustus | Philip Augustus | Philip Augustus | 999999 |
-| 5842 | Philip V | Philip V | Philip V | 999999 |
-| 5843 | Philippi | Philippi | Philippi | 999999 |
-| 5844 | Philistia | Philistia | Philistia | 999999 |
-| 5845 | Photius | Photius | Photius | 999999 |
-| 5846 | pi | pi | pi | 5234 |
-| 5847 | piala | piala | piala | 1011 |
-| 5848 | piano | piano | piano | 3686 |
-| 5849 | piatu | piatu | piatu | 8316 |
-| 5850 | pica | pica | pica | 999999 |
-| 5851 | picagari | picagari | alat suntik | 999999 |
-| 5852 | Piciformes | Piciformes | Piciformes | 999999 |
-| 5853 | Pierrot | Pierrot | Pierrot | 999999 |
-| 5854 | pigmen | pigmen | pigmen | 999999 |
-| 5855 | pigmentasi | pigmentasi | pigmentasi | 999999 |
-| 5856 | pihak | pihak | pihak | 393 |
-| 5857 | pijin | pijin | pijin | 999999 |
-| 5858 | pika | pika | pika | 12627 |
-| 5859 | pikul | pikul | pikul | 16378 |
-| 5860 | pil | pil | pil | 5486 |
-| 5861 | pilihan raya umum | pilihan raya umum | pemilihan umum | 999999 |
-| 5862 | pin | pin | pin | 3496 |
-| 5863 | pinang | pinang | pinang | 1531 |
-| 5864 | Pine Bluff | Pine Bluff | Pine Bluff | 999999 |
-| 5865 | pinggan | pinggan | pinggan | 3560 |
-| 5866 | pinggang | pinggang | pinggang | 1590 |
-| 5867 | pinggiran | pinggiran | pinggiran | 5074 |
-| 5868 | pinggul | pinggul | pinggul | 9644 |
-| 5869 | Pinsk | Pinsk | Pinsk | 999999 |
-| 5870 | pintu | pintu | pintu | 460 |
-| 5871 | pintu belakang | pintu belakang | pintu belakang | 999999 |
-| 5872 | pion | pion | pion | 999999 |
-| 5873 | pipa | pipa | pipa | 17578 |
-| 5874 | pipet | pipet | pipet | 999999 |
-| 5875 | pipi | pipi | pipi | 6548 |
-| 5876 | pipit | pipit | pipit | 13356 |
-| 5877 | piramid | piramid | limas | 5235 |
-| 5878 | piring hitam | piring hitam | piring hitam | 999999 |
-| 5879 | piring terbang | piring terbang | piring terbang | 999999 |
-| 5880 | piromania | piromania | piromania | 999999 |
-| 5881 | Pisa | Pisa | Pisa | 999999 |
-| 5882 | pisah | pisah | pisah | 14919 |
-| 5883 | pisang | pisang | pisang | 2008 |
-| 5884 | pisau | pisau | pisau | 2009 |
-| 5885 | Pises | Pises | Pises | 999999 |
-| 5886 | pistil | pistil | putik | 999999 |
-| 5887 | pistol | pistol | pistol | 2388 |
-| 5888 | pita ukur | pita ukur | pengukur | 999999 |
-| 5889 | pittsburgh | pittsburgh | pittsburgh | 13867 |
-| 5890 | Pittsfield | Pittsfield | Pittsfield | 999999 |
-| 5891 | piutang | piutang | piutang | 999999 |
-| 5892 | piza | piza | piza | 10540 |
-| 5893 | planet | planet | planet | 766 |
-| 5894 | plankton | plankton | plankton | 13868 |
-| 5895 | plasma | plasma | plasma | 8721 |
-| 5896 | plasmodium | plasmodium | plasmodium | 999999 |
-| 5897 | plastid | plastid | plastid | 999999 |
-| 5898 | plastik | plastik | plastik | 3380 |
-| 5899 | plat | plat | plat | 2729 |
-| 5900 | Plataea | Plataea | Plataea | 999999 |
-| 5901 | platform | platform | platform | 5236 |
-| 5902 | platonik | platonik | platonik | 999999 |
-| 5903 | plebisit | plebisit | plebisit | 999999 |
-| 5904 | plosif | plosif | plosif | 999999 |
-| 5905 | plumbum | plumbum | plumbum | 11655 |
-| 5906 | pluto | pluto | pluto | 18380 |
-| 5907 | plutokrasi | plutokrasi | plutokrasi | 999999 |
-| 5908 | plutokrat | plutokrat | plutokrasi | 999999 |
-| 5909 | plutonium | plutonium | plutonium | 16619 |
-| 5910 | pneumonia | pneumonia | pneumonia | 999999 |
-| 5911 | Pocatello | Pocatello | Pocatello | 999999 |
-| 5912 | podium | podium | podium | 10094 |
-| 5913 | pogrom | pogrom | pogrom | 999999 |
-| 5914 | pohon | pohon | pohon | 3432 |
-| 5915 | pokok | pokok | pohon | 535 |
-| 5916 | Pokok Limau Kumkuat | Pokok Limau Kumkuat | Buah Kumkuat | 999999 |
-| 5917 | Pokok Strawberi | Pokok Strawberi | Fragaria | 999999 |
-| 5918 | Pokok Tebu | Pokok Tebu | Tebu | 999999 |
-| 5919 | pokok teh | pokok teh | teh | 999999 |
-| 5920 | polder | polder | polder | 999999 |
-| 5921 | polemik | polemik | polemik | 13360 |
-| 5922 | poliandri | poliandri | poliandri | 999999 |
-| 5923 | poligami | poligami | poligami | 13361 |
-| 5924 | poligon | poligon | poligon | 999999 |
-| 5925 | polimer | polimer | polimer | 17450 |
-| 5926 | Polinesia | Polinesia | Polinesia | 999999 |
-| 5927 | polio | polio | polio | 24643 |
-| 5928 | poliomielitis | poliomielitis | polio | 999999 |
-| 5929 | polis | polis | polisi | 323 |
-| 5930 | polis tentera | polis tentera | polisi militer | 999999 |
-| 5931 | polisakarida | polisakarida | polisakarida | 999999 |
-| 5932 | polisemi | polisemi | polisemi | 999999 |
-| 5933 | polisi | polisi | kebijakan | 1468 |
-| 5934 | politburo | politburo | politbiro | 999999 |
-| 5935 | politeknik | politeknik | politeknik | 6549 |
-| 5936 | politik | politik | politik | 670 |
-| 5937 | polo | polo | polo | 15389 |
-| 5938 | polo air | polo air | polo air | 999999 |
-| 5939 | polonium | polonium | polonium | 999999 |
-| 5940 | polos | polos | polos | 22883 |
-| 5941 | pompeii | pompeii | pompeii | 17451 |
-| 5942 | pondan | pondan | banci | 8142 |
-| 5943 | pondok | pondok | pondok | 4641 |
-| 5944 | ponen | ponen | banci | 999999 |
-| 5945 | Pontiac | Pontiac | Pontiac | 999999 |
-| 5946 | Pontius Pilate | Pontius Pilate | Pontius Pilatus | 999999 |
-| 5947 | Pontus | Pontus | Pontus | 999999 |
-| 5948 | pop | pop | pop | 2576 |
-| 5949 | popi | popi | popi | 22886 |
-| 5950 | Poplar Bluff | Poplar Bluff | Poplar Bluff | 999999 |
-| 5951 | popular | popular | pop | 1897 |
-| 5952 | populasi | populasi | populasi | 7518 |
-| 5953 | porselin | porselin | tembikar | 999999 |
-| 5954 | Port Louis | Port Louis | Port Louis | 999999 |
-| 5955 | Port Moresby | Port Moresby | Port Moresby | 999999 |
-| 5956 | Port Sudan | Port Sudan | Port Sudan | 999999 |
-| 5957 | Porte, Piedmont | Porte, Piedmont | Porte, Italia | 999999 |
-| 5958 | porter | porter | porter | 10423 |
-| 5959 | portland | portland | portland | 9301 |
-| 5960 | Porto Novo | Porto Novo | Porto Novo | 999999 |
-| 5961 | portugis | portugis | portugis | 5848 |
-| 5962 | pos | pos | pos | 1337 |
-| 5963 | positif | positif | positif | 1190 |
-| 5964 | positivisme | positivisme | positivisme | 999999 |
-| 5965 | positron | positron | positron | 999999 |
-| 5966 | poskad | poskad | kartu pos | 17232 |
-| 5967 | poskod | poskod | kodepos | 27189 |
-| 5968 | poster | poster | poster | 4479 |
-| 5969 | posyen | posyen | guna-guna | 999999 |
-| 5970 | potensi | potensi | potensi | 4089 |
-| 5971 | potong | potong | memotong | 1532 |
-| 5972 | Potsdam | Potsdam | Potsdam | 999999 |
-| 5973 | Praia | Praia | Praia | 999999 |
-| 5974 | prairie | prairie | prairi | 25404 |
-| 5975 | praktik | praktik | praktik | 25405 |
-| 5976 | pramugari | pramugari | pramugari | 10330 |
-| 5977 | pramuka | pramuka | pramuka | 16388 |
-| 5978 | prasejarah | prasejarah | prasejarah | 17744 |
-| 5979 | praseodimium | praseodimium | praseodimium | 999999 |
-| 5980 | Praxiteles | Praxiteles | Praxiteles | 999999 |
-| 5981 | prebet | prebet | tamtama | 8143 |
-| 5982 | prejudis | prejudis | segi | 23462 |
-| 5983 | premium | premium | premium | 6550 |
-| 5984 | prerogatif | prerogatif | prerogatif | 999999 |
-| 5985 | presbiopia | presbiopia | presbiopia | 999999 |
-| 5986 | presiden | presiden | presiden | 461 |
-| 5987 | presidium | presidium | presidium | 999999 |
-| 5988 | preskripsi | preskripsi | preskripsi | 16389 |
-| 5989 | Pretoria | Pretoria | Pretoria | 999999 |
-| 5990 | primer | primer | primer | 21715 |
-| 5991 | primitif | primitif | primitif | 7421 |
-| 5992 | Prinsip Pascal | Prinsip Pascal | Hukum Pascal | 999999 |
-| 5993 | prisma | prisma | prisma | 999999 |
-| 5994 | probosis | probosis | belalai | 999999 |
-| 5995 | profesion | profesion | pekerjaan | 14299 |
-| 5996 | profesional | profesional | profesional | 2010 |
-| 5997 | profil | profil | profil | 4321 |
-| 5998 | progesteron | progesteron | progesteron | 999999 |
-| 5999 | prognosis | prognosis | prognosis | 999999 |
-| 6000 | Program Apollo | Program Apollo | Program Apollo | 999999 |
-| 6001 | progresif | progresif | progresif | 22415 |
-| 6002 | projek | projek | rancangan | 1563 |
-| 6003 | prolaktin | prolaktin | laktogen | 999999 |
-| 6004 | prometheus | prometheus | prometheus | 13722 |
-| 6005 | prometium | prometium | prometium | 999999 |
-| 6006 | promosi | promosi | promosi | 2577 |
-| 6007 | promoter | promoter | penganjur | 24113 |
-| 6008 | propana | propana | propana | 999999 |
-| 6009 | prosa | prosa | prosa | 999999 |
-| 6010 | prosedur | prosedur | prosedur | 2956 |
-| 6011 | proses | proses | proses | 1620 |
-| 6012 | prostat | prostat | prostat | 25408 |
-| 6013 | protagonis | protagonis | protagonis | 999999 |
-| 6014 | protaktinium | protaktinium | protaktinium | 999999 |
-| 6015 | protein | protein | protein | 3433 |
-| 6016 | protektorat | protektorat | protektorat | 999999 |
-| 6017 | Proterozoik | Proterozoik | Proterozoikum | 999999 |
-| 6018 | protokol | protokol | protokol | 2730 |
-| 6019 | proton | proton | proton | 2213 |
-| 6020 | protozoa | protozoa | protozoa | 999999 |
-| 6021 | Provence | Provence | Provence | 999999 |
-| 6022 | pseudosiesis | pseudosiesis | kehamilan palsu | 999999 |
-| 6023 | psikiatri | psikiatri | psikiatri | 6852 |
-| 6024 | psikik | psikik | jiwa | 16971 |
-| 6025 | psikolinguistik | psikolinguistik | psikolinguistik | 999999 |
-| 6026 | psikologi | psikologi | psikologi | 2957 |
-| 6027 | psikosomatik | psikosomatik | psikosomatik | 999999 |
-| 6028 | psikoterapi | psikoterapi | psikoterapi | 999999 |
-| 6029 | psoriasis | psoriasis | psoriasis | 999999 |
-| 6030 | Ptah | Ptah | Ptah | 999999 |
-| 6031 | Ptolemy I | Ptolemy I | Ptolemy I | 999999 |
-| 6032 | puak kiri | puak kiri | pihak kiri | 999999 |
-| 6033 | puas | puas | puas | 2348 |
-| 6034 | puasa | puasa | puasa | 3817 |
-| 6035 | pub | pub | pub | 9303 |
-| 6036 | pucat | pucat | pucat | 6044 |
-| 6037 | pudina | pudina | pepermin | 13002 |
-| 6038 | puding | puding | puding | 8725 |
-| 6039 | Pueblo | Pueblo | Pueblo | 999999 |
-| 6040 | Puget Sound | Puget Sound | Puget Sound | 999999 |
-| 6041 | pujaan | pujaan | pujaan | 6045 |
-| 6042 | pujian | pujian | pujian | 2776 |
-| 6043 | pukul | pukul | memukul | 394 |
-| 6044 | pula | pula | pula | 283 |
-| 6045 | pulai | pulai | pulai | 14678 |
-| 6046 | pulas | pulas | pulas | 17749 |
-| 6047 | pulau | pulau | pulau | 590 |
-| 6048 | Pulau Bali | Pulau Bali | Bali | 999999 |
-| 6049 | Pulau Bouvet | Pulau Bouvet | Pulau Bouvet | 999999 |
-| 6050 | Pulau Man | Pulau Man | Pulau Man | 999999 |
-| 6051 | Pulau Selatan | Pulau Selatan | Pulau Selatan | 999999 |
-| 6052 | Pulau Wight | Pulau Wight | Pulau Wight | 999999 |
-| 6053 | pulih | pulih | pulih | 2732 |
-| 6054 | pulmonari | pulmonari | paru-paru | 999999 |
-| 6055 | puluh | puluh | sepuluh | 1439 |
-| 6056 | Puncak Adam | Puncak Adam | Puncak Adam | 999999 |
-| 6057 | pundi | pundi | pundi | 14679 |
-| 6058 | punggung | punggung | punggung | 5238 |
-| 6059 | Punta Arenas | Punta Arenas | Punta Arenas | 999999 |
-| 6060 | puntung api | puntung api | cap | 999999 |
-| 6061 | puntung rokok | puntung rokok | rokok | 999999 |
-| 6062 | purata | purata | rata-rata | 8321 |
-| 6063 | purba | purba | purba | 2733 |
-| 6064 | purnama | purnama | bulan | 7317 |
-| 6065 | Pusan | Pusan | Pusan | 999999 |
-| 6066 | pusat | pusat | pusat | 614 |
-| 6067 | pustakawan | pustakawan | pustakawan | 15233 |
-| 6068 | puteri | puteri | aru | 868 |
-| 6069 | Puteri Teratai | Puteri Teratai | Andromeda | 999999 |
-| 6070 | putih | putih | putih | 342 |
-| 6071 | putih telur | putih telur | putih telur | 999999 |
-| 6072 | putik | putik | putik | 19155 |
-| 6073 | puting | puting | puting | 5669 |
-| 6074 | putrajaya | putrajaya | putrajaya | 2894 |
-| 6075 | puyuh | puyuh | puyuh | 16974 |
-| 6076 | pyongyang | pyongyang | pyongyang | 9095 |
-| 6077 | Pyrenees | Pyrenees | Pirenia | 999999 |
-| 6078 | pythagoras | pythagoras | pythagoras | 12859 |
-| 6079 | qaf | qaf | qaf | 999999 |
-| 6080 | qatar | qatar | qatar | 11444 |
-| 6081 | Qin Shi Huang Ti | Qin Shi Huang Ti | Qin Shi Huang Ti | 999999 |
-| 6082 | quebec | quebec | quebec | 23467 |
-| 6083 | queens | queens | queens | 9096 |
-| 6084 | Quetzalcoatl | Quetzalcoatl | Quetzalcoatl | 999999 |
-| 6085 | Quintana Roo | Quintana Roo | Quintana Roo | 999999 |
-| 6086 | Quito | Quito | Quito | 999999 |
-| 6087 | Qum | Qum | Qum | 999999 |
-| 6088 | rabun senja | rabun senja | rabun senja | 999999 |
-| 6089 | rabung | rabung | rabung | 17455 |
-| 6090 | racun | racun | racun | 2529 |
-| 6091 | racun herba | racun herba | herbisida | 999999 |
-| 6092 | racun kulat | racun kulat | fungisida | 999999 |
-| 6093 | racun perosak | racun perosak | pestisida | 999999 |
-| 6094 | racun serangga | racun serangga | insektisida | 999999 |
-| 6095 | radang | radang | radang | 15234 |
-| 6096 | radang paru-paru | radang paru-paru | pneumonia | 999999 |
-| 6097 | radar | radar | radar | 3333 |
-| 6098 | radian | radian | radian | 999999 |
-| 6099 | radikal | radikal | radikal | 7318 |
-| 6100 | radioaktif | radioaktif | radioaktif | 7811 |
-| 6101 | radioterapi | radioterapi | radioterapi | 999999 |
-| 6102 | radium | radium | radium | 999999 |
-| 6103 | radius | radius | radius | 11447 |
-| 6104 | radon | radon | radon | 999999 |
-| 6105 | ragbi | ragbi | rugbi | 10098 |
-| 6106 | rahang | rahang | rahang | 8547 |
-| 6107 | rahib | rahib | rahib | 10331 |
-| 6108 | rahsia | rahsia | rahsia | 740 |
-| 6109 | Rahu | Rahu | Rahu | 999999 |
-| 6110 | rai | rai | rai | 7054 |
-| 6111 | raja | raja | raja | 284 |
-| 6112 | Raja Permaisuri Agung | Raja Permaisuri Agung | permaisuri | 999999 |
-| 6113 | rajah | rajah | rajah | 5386 |
-| 6114 | raket | raket | raket | 15236 |
-| 6115 | raksasa | raksasa | raksasa | 2841 |
-| 6116 | Raksasa Loch Ness | Raksasa Loch Ness | Monster Loch Ness | 999999 |
-| 6117 | rakyat | rakyat | rakyat | 270 |
-| 6118 | raleigh | raleigh | raleigh | 17582 |
-| 6119 | rali | rali | mengumpulkan | 999999 |
-| 6120 | ram | ram | ram | 3122 |
-| 6121 | rama | rama | ayah | 2434 |
-| 6122 | ramah | ramah | ramah | 4405 |
-| 6123 | ramalan | ramalan | ramalan | 3561 |
-| 6124 | Ramayana | Ramayana | Ramayana | 999999 |
-| 6125 | Rambouillet | Rambouillet | Rambouillet | 999999 |
-| 6126 | rambut | rambut | rambut | 656 |
-| 6127 | Rambut Berenice | Rambut Berenice | Coma Berenices | 999999 |
-| 6128 | rambutan | rambutan | rambutan | 6354 |
-| 6129 | rami | rami | rami | 10801 |
-| 6130 | rampasan | rampasan | rampasan | 4561 |
-| 6131 | ramping | ramping | kecil | 24652 |
-| 6132 | rancang | rancang | rancang | 3381 |
-| 6133 | rang | rang | rang | 5240 |
-| 6134 | rangka | rangka | rangka | 4645 |
-| 6135 | ransel | ransel | ransel | 999999 |
-| 6136 | ranti | ranti | ranti | 999999 |
-| 6137 | rapat | rapat | rapat | 1192 |
-| 6138 | Rapid City | Rapid City | Rapid City | 999999 |
-| 6139 | rapsodi | rapsodi | rapsodi | 999999 |
-| 6140 | raptai | raptai | latihan | 18409 |
-| 6141 | rapuh | rapuh | rapuh | 6356 |
-| 6142 | rasmi | rasmi | formal | 1034 |
-| 6143 | rasul | rasul | rasul | 2959 |
-| 6144 | rata | rata | rata | 1121 |
-| 6145 | ratu | ratu | ratu | 1163 |
-| 6146 | Ratu Kerusi | Ratu Kerusi | Cassiopeia | 999999 |
-| 6147 | ratus | ratus | ratus | 2670 |
-| 6148 | ratusan | ratusan | ratusan | 3627 |
-| 6149 | raungan | raungan | raungan | 27263 |
-| 6150 | Rawalpindi | Rawalpindi | Rawalpindi | 999999 |
-| 6151 | raya | raya | besar | 27 |
-| 6152 | rayuan | rayuan | rayuan | 2297 |
-| 6153 | reaktif | reaktif | reaktif | 27271 |
-| 6154 | reaktor | reaktor | reaktor | 5744 |
-| 6155 | realisme | realisme | realisme | 25417 |
-| 6156 | realistik | realistik | kenyataan | 11870 |
-| 6157 | realpolitik | realpolitik | realpolitik | 999999 |
-| 6158 | reban | reban | reban | 19043 |
-| 6159 | reben | reben | pita | 9304 |
-| 6160 | rebung | rebung | rebung | 16621 |
-| 6161 | rebusan | rebusan | rebusan | 21748 |
-| 6162 | Red Cloud | Red Cloud | Red Cloud | 999999 |
-| 6163 | Redding | Redding | Redding | 999999 |
-| 6164 | refleksi | refleksi | refleksi | 16622 |
-| 6165 | reflektor | reflektor | reflektor | 999999 |
-| 6166 | reformasi | reformasi | reformasi | 9651 |
-| 6167 | Reformasi Protestan | Reformasi Protestan | Reformasi Protestan | 999999 |
-| 6168 | regata | regata | regata | 999999 |
-| 6169 | reges | reges | reges | 999999 |
-| 6170 | Reggane | Reggane | Reggane | 999999 |
-| 6171 | regresif | regresif | regresif | 999999 |
-| 6172 | regu | regu | regu | 14925 |
-| 6173 | rekahan | rekahan | retakan | 13875 |
-| 6174 | rekan | rekan | rekan | 10806 |
-| 6175 | rekod | rekod | mendaftarkan | 1089 |
-| 6176 | rekonstruksi | rekonstruksi | rekonstruksi | 999999 |
-| 6177 | rekreasi | rekreasi | rekreasi | 14692 |
-| 6178 | rekrut | rekrut | rekrut | 11872 |
-| 6179 | rel | rel | rel | 7678 |
-| 6180 | relativisme | relativisme | relativisme | 999999 |
-| 6181 | relung | relung | relung | 20076 |
-| 6182 | rem | rem | rem | 11152 |
-| 6183 | rem tangan | rem tangan | rem tangan | 999999 |
-| 6184 | remaja | remaja | remaja | 1122 |
-| 6185 | remang | remang | remang | 999999 |
-| 6186 | Rembrandt | Rembrandt | Rembrandt | 999999 |
-| 6187 | rembulan | rembulan | bulan | 15086 |
-| 6188 | remeh | remeh | remeh | 5941 |
-| 6189 | rempah | rempah | rempah | 6553 |
-| 6190 | renang | renang | berenang | 3382 |
-| 6191 | rencana | rencana | rencana | 1216 |
-| 6192 | renda | renda | renda | 19392 |
-| 6193 | rendah | rendah | rendah | 615 |
-| 6194 | rendahan | rendahan | rendahan | 24128 |
-| 6195 | rendidih | rendidih | merebus | 999999 |
-| 6196 | Rene-Robert Cavelier | Rene-Robert Cavelier | Rene-Robert Cavelier | 999999 |
-| 6197 | rengga | rengga | rengga | 999999 |
-| 6198 | renin | renin | renin | 999999 |
-| 6199 | renium | renium | renium | 999999 |
-| 6200 | rentak | rentak | rentak | 7425 |
-| 6201 | rentetan | rentetan | rentetan | 15088 |
-| 6202 | renungan | renungan | renungan | 10335 |
-| 6203 | reorganisasi | reorganisasi | reorganisasi | 999999 |
-| 6204 | reorientasi | reorientasi | reorientasi | 999999 |
-| 6205 | reptilia | reptilia | reptilia | 15238 |
-| 6206 | republik | republik | republik | 5559 |
-| 6207 | Republik Rom | Republik Rom | Republik Romawi | 999999 |
-| 6208 | Republik Weimar | Republik Weimar | Republik Weimar | 999999 |
-| 6209 | republikan | republikan | republik | 24130 |
-| 6210 | reput fros | reput fros | pelepuhan | 999999 |
-| 6211 | reputasi | reputasi | reputasi | 4248 |
-| 6212 | reras | reras | reras | 999999 |
-| 6213 | resaman | resaman | organik | 999999 |
-| 6214 | resensi | resensi | resensi | 999999 |
-| 6215 | resep | resep | resep | 24131 |
-| 6216 | reseptor | reseptor | reseptor | 999999 |
-| 6217 | resimen | resimen | resimen | 999999 |
-| 6218 | resipi | resipi | resep | 6554 |
-| 6219 | resit | resit | tanda terima | 7426 |
-| 6220 | resital | resital | resital | 999999 |
-| 6221 | resmi | resmi | resmi | 9753 |
-| 6222 | respirator | respirator | respirator | 999999 |
-| 6223 | responden | responden | responden | 21758 |
-| 6224 | responsif | responsif | responsif | 21759 |
-| 6225 | retakan | retakan | retakan | 18794 |
-| 6226 | retina | retina | retina | 13579 |
-| 6227 | retorik | retorik | retorik | 17243 |
-| 6228 | reuben | reuben | reuben | 17458 |
-| 6229 | Revolusi Cuba | Revolusi Cuba | Revolusi Kuba | 999999 |
-| 6230 | Revolusi Kebudayaan | Revolusi Kebudayaan | Revolusi Kebudayaan | 999999 |
-| 6231 | Revolusi Mexico | Revolusi Mexico | Revolusi Meksiko | 999999 |
-| 6232 | Revolusi Perancis | Revolusi Perancis | Revolusi Perancis | 999999 |
-| 6233 | Revolusi Perindustrian | Revolusi Perindustrian | Revolusi Industri | 999999 |
-| 6234 | revolusioner | revolusioner | revolusioner | 22898 |
-| 6235 | Reykjavik | Reykjavik | Reykjavik | 999999 |
-| 6236 | Rhone-Alpes | Rhone-Alpes | Rhone-Alpes | 999999 |
-| 6237 | Rhynchocoela | Rhynchocoela | Nemertea | 999999 |
-| 6238 | riboflavin | riboflavin | riboflavin | 999999 |
-| 6239 | ribu | ribu | ribu | 1621 |
-| 6240 | ribuan | ribuan | ribuan | 2578 |
-| 6241 | ribut angin | ribut angin | taufan | 999999 |
-| 6242 | ribut salji | ribut salji | badai salju | 999999 |
-| 6243 | Richard I | Richard I | Richard I | 999999 |
-| 6244 | Riga | Riga | Riga | 999999 |
-| 6245 | Right Bank | Right Bank | Right Bank | 999999 |
-| 6246 | rim | rim | rim | 10545 |
-| 6247 | rima | rima | rima | 27306 |
-| 6248 | rimba | rimba | hutan | 52 |
-| 6249 | rimpang | rimpang | rimpang | 999999 |
-| 6250 | rindu | rindu | rindu | 1533 |
-| 6251 | ring | ring | ring | 6048 |
-| 6252 | ringan | ringan | ringan | 2298 |
-| 6253 | ringkasan | ringkasan | ringkasan | 10105 |
-| 6254 | rinitis | rinitis | rinitis | 999999 |
-| 6255 | rintangan | rintangan | rintangan | 4735 |
-| 6256 | rio | rio | rio | 2393 |
-| 6257 | risalah | risalah | risalah | 7524 |
-| 6258 | risikan | risikan | risikan | 8735 |
-| 6259 | ritual | ritual | ritual | 4919 |
-| 6260 | Riyadh | Riyadh | Riyadh | 999999 |
-| 6261 | rizom | rizom | rimpang | 999999 |
-| 6262 | ro | ro | ro | 12345 |
-| 6263 | Rob Roy | Rob Roy | Rob Roy | 999999 |
-| 6264 | Robespierre | Robespierre | Robespierre | 999999 |
-| 6265 | Robin Hood | Robin Hood | Robin Hood | 999999 |
-| 6266 | Robinson Crusoe | Robinson Crusoe | Robinson Crusoe | 999999 |
-| 6267 | robot | robot | robot | 2897 |
-| 6268 | Rochambeau | Rochambeau | Rochambeau | 999999 |
-| 6269 | rock | rock | musik rok | 1899 |
-| 6270 | Rock Springs | Rock Springs | Rock Springs | 999999 |
-| 6271 | rod | rod | batang | 8329 |
-| 6272 | roda | roda | roda | 2167 |
-| 6273 | rodium | rodium | rodium | 999999 |
-| 6274 | rohani | rohani | rohani | 7680 |
-| 6275 | rohaniwan | rohaniwan | rohaniwan | 999999 |
-| 6276 | roi | roi | roi | 27315 |
-| 6277 | rok | rok | rok | 9426 |
-| 6278 | roket | roket | roket | 2394 |
-| 6279 | rokok | rokok | rokok | 2672 |
-| 6280 | rolet | rolet | rolet | 999999 |
-| 6281 | Rolet Rusia | Rolet Rusia | Russian Roulette | 999999 |
-| 6282 | romania | romania | rumania | 7681 |
-| 6283 | romantis | romantis | romantis | 5389 |
-| 6284 | Roseau | Roseau | Roseau | 999999 |
-| 6285 | roset | roset | roset | 999999 |
-| 6286 | Rosh Hashana | Rosh Hashana | Rosh Hashanah | 999999 |
-| 6287 | Rosh Hashanah | Rosh Hashanah | Rosh Hashanah | 999999 |
-| 6288 | Rostock | Rostock | Rostock | 999999 |
-| 6289 | Rostov | Rostov | Rostov | 999999 |
-| 6290 | roswell | roswell | roswell | 24660 |
-| 6291 | rotan | rotan | rotan | 4563 |
-| 6292 | Rothschild | Rothschild | Rothschild | 999999 |
-| 6293 | roti | roti | roti | 1286 |
-| 6294 | Royal Society | Royal Society | Royal Society | 999999 |
-| 6295 | royalti | royalti | royalti | 21769 |
-| 6296 | ru | ru | ru | 10813 |
-| 6297 | ruang | ruang | ruang | 616 |
-| 6298 | ruang legar | ruang legar | dataran | 999999 |
-| 6299 | ruang udara | ruang udara | ruang udara | 999999 |
-| 6300 | Rubiaceae | Rubiaceae | Rubiaceae | 999999 |
-| 6301 | rubidium | rubidium | rubidium | 999999 |
-| 6302 | rujukan | rujukan | rujukan | 5670 |
-| 6303 | rum | rum | rum | 7816 |
-| 6304 | rumah | rumah | rumah | 102 |
-| 6305 | rumah asap | rumah asap | rumah asap | 999999 |
-| 6306 | rumah sembelih | rumah sembelih | pembantaian | 999999 |
-| 6307 | rumit | rumit | rumit | 2674 |
-| 6308 | rumpai | rumpai | rumput | 8056 |
-| 6309 | Rumpelstiltskin | Rumpelstiltskin | Rumpelstiltskin | 999999 |
-| 6310 | rumput | rumput | rumput | 2675 |
-| 6311 | rumput jalang | rumput jalang | tapak dara | 999999 |
-| 6312 | rumus | rumus | rumus | 13385 |
-| 6313 | rumusan | rumusan | formula | 16425 |
-| 6314 | runcit | runcit | runcit | 5390 |
-| 6315 | rundingan | rundingan | rundingan | 5746 |
-| 6316 | Rundstedt | Rundstedt | Rundstedt | 999999 |
-| 6317 | runtuhan | runtuhan | runtuhan | 5241 |
-| 6318 | rupa | rupa | rupa | 1147 |
-| 6319 | rupa taip | rupa taip | fon | 999999 |
-| 6320 | rupee | rupee | rupee | 15401 |
-| 6321 | rupiah | rupiah | rupiah | 18427 |
-| 6322 | Ruritanian | Ruritanian | Ruritanian | 999999 |
-| 6323 | Rus | Rus | Rus | 999999 |
-| 6324 | Rustbelt | Rustbelt | Rustbelt | 999999 |
-| 6325 | rusuk | rusuk | rusuk | 5076 |
-| 6326 | ruterfordium | ruterfordium | ruterfordium | 999999 |
-| 6327 | ruth | ruth | ruth | 6161 |
-| 6328 | Rutland | Rutland | Rutland | 999999 |
-| 6329 | saat | saat | saat | 489 |
-| 6330 | sabah | sabah | sabah | 715 |
-| 6331 | sabak | sabak | sabak | 7945 |
-| 6332 | sabatikal | sabatikal | sabatikal | 999999 |
-| 6333 | sabit | sabit | sabit | 11463 |
-| 6334 | sabun | sabun | sabun | 6241 |
-| 6335 | sabut | sabut | sabut | 23662 |
-| 6336 | sadap | sadap | sadap | 999999 |
-| 6337 | sadar | sadar | sadar | 4920 |
-| 6338 | saderi | saderi | seledri | 27340 |
-| 6339 | sadis | sadis | sadis | 17463 |
-| 6340 | sadisme | sadisme | sadisme | 999999 |
-| 6341 | saga | saga | saga | 10108 |
-| 6342 | Saginaw | Saginaw | Saginaw | 999999 |
-| 6343 | sagu | sagu | sagu | 14703 |
-| 6344 | sah | sah | sah | 1254 |
-| 6345 | sahaja | sahaja | saja | 305 |
-| 6346 | Sailor King | Sailor King | Sailor King | 999999 |
-| 6347 | sains | sains | sains | 1534 |
-| 6348 | Saint Joan | Saint Joan | Saint Joan | 999999 |
-| 6349 | saintifik | saintifik | sains | 5561 |
-| 6350 | sais | sais | sais | 999999 |
-| 6351 | saka | saka | saka | 7328 |
-| 6352 | sakit jantung | sakit jantung | serangan jantung | 999999 |
-| 6353 | saksi | saksi | saksi | 2484 |
-| 6354 | saksofon | saksofon | saksofon | 20446 |
-| 6355 | salad | salad | selada | 5747 |
-| 6356 | salah | salah | salah | 96 |
-| 6357 | salah agak | salah agak | salah agak | 999999 |
-| 6358 | salah laku | salah laku | kesalahan | 999999 |
-| 6359 | salah mengerti | salah mengerti | salah mengerti | 999999 |
-| 6360 | salai | salai | salai | 12870 |
-| 6361 | salib | salib | salib | 4019 |
-| 6362 | salin | salin | salin | 6163 |
-| 6363 | salinan | salinan | salinan | 2777 |
-| 6364 | saling | saling | saling | 908 |
-| 6365 | salji | salji | salju | 2629 |
-| 6366 | salju | salju | salju | 9107 |
-| 6367 | salmon | salmon | salmon | 11464 |
-| 6368 | salmonela | salmonela | salmonela | 999999 |
-| 6369 | Salome | Salome | Salome | 999999 |
-| 6370 | salon | salon | salon | 10339 |
-| 6371 | salur nadi | salur nadi | arteri | 999999 |
-| 6372 | saluran | saluran | saluran | 1442 |
-| 6373 | salzburg | salzburg | salzburg | 21783 |
-| 6374 | sama | sama | sama | 66 |
-| 6375 | sama ukur | sama ukur | simetri | 999999 |
-| 6376 | saman | saman | saman | 3175 |
-| 6377 | samara | samara | samara | 15664 |
-| 6378 | samaran | samaran | samaran | 5944 |
-| 6379 | Samaria | Samaria | Samaria | 999999 |
-| 6380 | samaritan | samaritan | orang samaria | 25435 |
-| 6381 | samarium | samarium | samarium | 999999 |
-| 6382 | samawi | samawi | samawi | 22443 |
-| 6383 | samba | samba | samba | 25436 |
-| 6384 | sambalewa | sambalewa | sambalewa | 999999 |
-| 6385 | sambat | sambat | sambat | 999999 |
-| 6386 | sambilan | sambilan | sambilan | 10427 |
-| 6387 | sambungan | sambungan | sambungan | 3222 |
-| 6388 | sampah | sampah | sampah | 870 |
-| 6389 | sampan | sampan | sampan | 9759 |
-| 6390 | sampang | sampang | sampang | 999999 |
-| 6391 | sampingan | sampingan | sampingan | 3945 |
-| 6392 | Samson | Samson | Samson | 999999 |
-| 6393 | samuel | samuel | samuel | 9657 |
-| 6394 | samurai | samurai | samurai | 5851 |
-| 6395 | San Angelo | San Angelo | San Angelo | 999999 |
-| 6396 | San Luis Potosi | San Luis Potosi | San Luis Potosi | 999999 |
-| 6397 | San Pedro Sula | San Pedro Sula | San Pedro Sula | 999999 |
-| 6398 | San Salvador | San Salvador | San Salvador | 999999 |
-| 6399 | sana | sana | sana | 351 |
-| 6400 | sanatorium | sanatorium | sanatorium | 999999 |
-| 6401 | sandang | sandang | sandang | 24142 |
-| 6402 | sandaran | sandaran | sandaran | 8548 |
-| 6403 | sandiwara | sandiwara | sandiwara | 9430 |
-| 6404 | sanga | sanga | sanga | 16790 |
-| 6405 | sangat | sangat | sangat | 150 |
-| 6406 | sangkar | sangkar | sangkar | 7168 |
-| 6407 | Santa Cruz, Bolivia | Santa Cruz, Bolivia | Santa Cruz | 999999 |
-| 6408 | santai | santai | santai | 3888 |
-| 6409 | santan | santan | santan | 13391 |
-| 6410 | Santapan Terakhir | Santapan Terakhir | Perjamuan Malam | 999999 |
-| 6411 | santiago | santiago | santiago | 7688 |
-| 6412 | Sao Goncalo | Sao Goncalo | Sao Goncalo | 999999 |
-| 6413 | Sao Louis | Sao Louis | Sao Louis | 999999 |
-| 6414 | Sao Paulo | Sao Paulo | Sao Paulo | 999999 |
-| 6415 | Sao Tome | Sao Tome | Sao Tome | 999999 |
-| 6416 | sapi | sapi | sapi | 6362 |
-| 6417 | Sapindales | Sapindales | Sapindales | 999999 |
-| 6418 | Sapporo | Sapporo | Sapporo | 999999 |
-| 6419 | sapta | sapta | tujuh | 999999 |
-| 6420 | Sarajevo | Sarajevo | Sarajevo | 999999 |
-| 6421 | sarang | sarang | sarang | 2350 |
-| 6422 | Sarasota | Sarasota | Sarasota | 999999 |
-| 6423 | Saratoga Springs | Saratoga Springs | Saratoga Springs | 999999 |
-| 6424 | Saratov | Saratov | Saratov | 999999 |
-| 6425 | sari | sari | sari | 1469 |
-| 6426 | sari kata | sari kata | judul | 999999 |
-| 6427 | sarjan | sarjan | sersan | 4738 |
-| 6428 | sarkas | sarkas | sirkus | 11664 |
-| 6429 | sarung | sarung | sarung | 2631 |
-| 6430 | Saskatchewan | Saskatchewan | Saskatchewan | 999999 |
-| 6431 | Saskatoon | Saskatoon | Saskatoon | 999999 |
-| 6432 | sastera | sastera | persuratan | 8331 |
-| 6433 | satelit | satelit | satelit | 1443 |
-| 6434 | satin | satin | satin | 20088 |
-| 6435 | satu | satu | satu | 44 |
-| 6436 | satu jam | satu jam | jam | 999999 |
-| 6437 | satuan | satuan | satuan | 12352 |
-| 6438 | saudara tua | saudara tua | saudara tua | 999999 |
-| 6439 | Sault Sainte Marie | Sault Sainte Marie | Sault Sainte Marie | 999999 |
-| 6440 | Saussure | Saussure | Saussure | 999999 |
-| 6441 | savana | savana | savana | 27377 |
-| 6442 | Savoy | Savoy | Savoy | 999999 |
-| 6443 | sawang | sawang | sawang | 999999 |
-| 6444 | sawo | sawo | sawo | 18440 |
-| 6445 | Saxo Grammaticus | Saxo Grammaticus | Saxo Grammaticus | 999999 |
-| 6446 | saya | saya | saya | 8 |
-| 6447 | sayang | sayang | sayang | 117 |
-| 6448 | sayap | sayap | sayap | 1656 |
-| 6449 | sayap kiri | sayap kiri | pihak kiri | 999999 |
-| 6450 | sayur | sayur | sayur | 2842 |
-| 6451 | scandinavia | scandinavia | scandinavia | 20450 |
-| 6452 | Schenectady | Schenectady | Schenectady | 999999 |
-| 6453 | Schiller | Schiller | Schiller | 999999 |
-| 6454 | Scotland Yard | Scotland Yard | Scotland Yard | 999999 |
-| 6455 | Scranton | Scranton | Scranton | 999999 |
-| 6456 | se | se | satu | 1535 |
-| 6457 | Sealyham | Sealyham | Sealyham | 999999 |
-| 6458 | seattle | seattle | seattle | 6243 |
-| 6459 | sebab | sebab | karena | 103 |
-| 6460 | sebahagian | sebahagian | separuh | 548 |
-| 6461 | sebaliknya | sebaliknya | sebaliknya | 1255 |
-| 6462 | sebanding | sebanding | sebanding | 20090 |
-| 6463 | sebatian | sebatian | campuran | 11876 |
-| 6464 | sebaya | sebaya | sebaya | 7331 |
-| 6465 | sebelas | sebelas | sebelas | 8550 |
-| 6466 | sebelum | sebelum | sebelum | 125 |
-| 6467 | sebenarnya | sebenarnya | sebenarnya | 198 |
-| 6468 | seberang | seberang | seberang | 2580 |
-| 6469 | sebisanya | sebisanya | sebisanya | 999999 |
-| 6470 | secara | secara | secara | 236 |
-| 6471 | secara automatik | secara automatik | mekanis | 999999 |
-| 6472 | secocok | secocok | menghubungkan | 22613 |
-| 6473 | Sedalia | Sedalia | Sedalia | 999999 |
-| 6474 | sedan | sedan | sedan | 17252 |
-| 6475 | sedang | sedang | sedang | 396 |
-| 6476 | sedap | sedap | enak | 799 |
-| 6477 | sedar | sedar | sadar | 592 |
-| 6478 | sedikit | sedikit | sedikit | 518 |
-| 6479 | sedondon | sedondon | sedondon | 999999 |
-| 6480 | sedu-sedan | sedu-sedan | tersedu-sedu | 999999 |
-| 6481 | seerti | seerti | sinonim | 999999 |
-| 6482 | segala | segala | semua | 17 |
-| 6483 | Segenting Darien | Segenting Darien | Tanah Genting Panama | 999999 |
-| 6484 | Segenting Panama | Segenting Panama | Tanah Genting Panama | 999999 |
-| 6485 | segi | segi | segi | 2844 |
-| 6486 | segi empat | segi empat | empat persegi | 999999 |
-| 6487 | seismogram | seismogram | seismogram | 999999 |
-| 6488 | seismologi | seismologi | seismologi | 20801 |
-| 6489 | sejadah | sejadah | sajadah | 15666 |
-| 6490 | sejak | sejak | sejak | 307 |
-| 6491 | sejalan | sejalan | sejalan | 21808 |
-| 6492 | sejauh mana | sejauh mana | peringkat | 999999 |
-| 6493 | sejuk | sejuk | dingin | 593 |
-| 6494 | sejumlah | sejumlah | sejumlah | 4180 |
-| 6495 | sekalian | sekalian | semua | 3014 |
-| 6496 | sekam | sekam | sekam | 19050 |
-| 6497 | sekarang | sekarang | sekarang | 110 |
-| 6498 | sekoci | sekoci | sekoci | 23486 |
-| 6499 | sekolah | sekolah | sekolah | 43 |
-| 6500 | sekolah pondok | sekolah pondok | pesantren | 999999 |
-| 6501 | sekretariat | sekretariat | sekretariat | 7691 |
-| 6502 | Sekretariat Pertubuhan Bangsa-Bangsa Bersatu | Sekretariat Pertubuhan Bangsa-Bangsa Bersatu | Sekretariat Perserikatan Bangsa-Bangsa | 999999 |
-| 6503 | sektarianisme | sektarianisme | sektarianisme | 999999 |
-| 6504 | sektor | sektor | sektor | 3889 |
-| 6505 | sekularisme | sekularisme | sekularisme | 999999 |
-| 6506 | sekunder | sekunder | sekunder | 20452 |
-| 6507 | sel | sel | sel | 1125 |
-| 6508 | selada air | selada air | selada air | 999999 |
-| 6509 | seladang | seladang | seladang | 17467 |
-| 6510 | selai | selai | selai | 999999 |
-| 6511 | selalu | selalu | selalu | 173 |
-| 6512 | selamat | selamat | selamat | 64 |
-| 6513 | selancar | selancar | selancar | 999999 |
-| 6514 | selang | selang | selang | 9661 |
-| 6515 | selapan | selapan | delapan | 999999 |
-| 6516 | selaran matahari | selaran matahari | jemur | 999999 |
-| 6517 | Selat Bering | Selat Bering | Selat Bering | 999999 |
-| 6518 | Selat Gibraltar | Selat Gibraltar | Selat Gibraltar | 999999 |
-| 6519 | Selat Korea | Selat Korea | Selat Korea | 999999 |
-| 6520 | Selat Torres | Selat Torres | Selat Torres | 999999 |
-| 6521 | selatan | selatan | selatan | 785 |
-| 6522 | selayaknya | selayaknya | selayaknya | 18450 |
-| 6523 | selekeh | selekeh | selekeh | 20453 |
-| 6524 | selendang | selendang | selendang | 8057 |
-| 6525 | selenium | selenium | selenium | 999999 |
-| 6526 | selera | selera | selera | 3946 |
-| 6527 | selerang | selerang | selerang | 999999 |
-| 6528 | selesa | selesa | selesa | 1470 |
-| 6529 | selesai | selesai | selesai | 1344 |
-| 6530 | selidik | selidik | selidik | 7528 |
-| 6531 | selitan | selitan | sisipan | 999999 |
-| 6532 | selo | selo | selo | 14713 |
-| 6533 | selofan | selofan | selofan | 999999 |
-| 6534 | seloka | seloka | seloka | 999999 |
-| 6535 | selokan | selokan | selokan | 24672 |
-| 6536 | seloki | seloki | seloki | 999999 |
-| 6537 | selompret | selompret | selompret | 999999 |
-| 6538 | seluar | seluar | celana | 993 |
-| 6539 | seluloid | seluloid | seluloid | 999999 |
-| 6540 | selulosa | selulosa | selulosa | 999999 |
-| 6541 | semafor | semafor | semafor | 999999 |
-| 6542 | semakin | semakin | semakin | 519 |
-| 6543 | semalam | semalam | kemarin | 658 |
-| 6544 | semangat | semangat | semangat | 949 |
-| 6545 | semangka | semangka | semangka | 23050 |
-| 6546 | semantik | semantik | semantik | 999999 |
-| 6547 | semarak | semarak | semarak | 8058 |
-| 6548 | semasa | semasa | semasa | 237 |
-| 6549 | sematan | sematan | sematan | 999999 |
-| 6550 | sembahyang | sembahyang | sembahyang | 3947 |
-| 6551 | sembarangan | sembarangan | sembarangan | 6558 |
-| 6552 | sembelit | sembelit | sembelit | 18806 |
-| 6553 | sembilan | sembilan | sembilan | 1471 |
-| 6554 | semboyan | semboyan | semboyan | 14714 |
-| 6555 | sembur | sembur | sembur | 15569 |
-| 6556 | semburan | semburan | semburan | 8151 |
-| 6557 | semen | semen | semen | 20455 |
-| 6558 | semenanjung | semenanjung | semenanjung | 2780 |
-| 6559 | Semenanjung Chukchi | Semenanjung Chukchi | Semenanjung Chukchi | 999999 |
-| 6560 | Semenanjung Iberia | Semenanjung Iberia | Iberia | 999999 |
-| 6561 | Semenanjung Scandinavia | Semenanjung Scandinavia | Scandinavia | 999999 |
-| 6562 | Semenanjung Sinai | Semenanjung Sinai | Semenanjung Sinai | 999999 |
-| 6563 | Semenanjung Taymyr | Semenanjung Taymyr | Semenanjung Taymyr | 999999 |
-| 6564 | sementara itu | sementara itu | syahdan | 999999 |
-| 6565 | semester | semester | semester | 7336 |
-| 6566 | semestinya | semestinya | semestinya | 1721 |
-| 6567 | seminar | seminar | seminar | 4921 |
-| 6568 | seminari | seminari | seminari | 999999 |
-| 6569 | semir sepatu | semir sepatu | semir sepatu | 999999 |
-| 6570 | Semitik | Semitik | Semitik | 999999 |
-| 6571 | sempit | sempit | sempit | 4328 |
-| 6572 | semput | semput | tercungap-cungap | 25449 |
-| 6573 | semua | semua | semua | 21 |
-| 6574 | semusim | semusim | tahunan | 9663 |
-| 6575 | semut | semut | semut | 4021 |
-| 6576 | sen | sen | sen | 2215 |
-| 6577 | sena | sena | sena | 6767 |
-| 6578 | senada | senada | serentak | 27416 |
-| 6579 | senarai | senarai | senarai | 933 |
-| 6580 | senario | senario | senario | 6927 |
-| 6581 | senat | senat | senat | 6437 |
-| 6582 | senator | senator | senator | 2138 |
-| 6583 | sendi | sendi | sendi | 8926 |
-| 6584 | sendiri | sendiri | sendiri | 123 |
-| 6585 | senegal | senegal | senegal | 21819 |
-| 6586 | sengaja | sengaja | sengaja | 1790 |
-| 6587 | sengau | sengau | sengau | 20094 |
-| 6588 | sengit | sengit | sengit | 5078 |
-| 6589 | sengkang | sengkang | sengkang | 17753 |
-| 6590 | sengsara | sengsara | sengsara | 5672 |
-| 6591 | seni kata | seni kata | lirik | 999999 |
-| 6592 | seni khat | seni khat | kaligrafi | 999999 |
-| 6593 | seni lukis | seni lukis | seni lukis | 999999 |
-| 6594 | seni muzik | seni muzik | musik | 999999 |
-| 6595 | senja | senja | senja | 4486 |
-| 6596 | senjakala | senjakala | senja | 999999 |
-| 6597 | senjata biologi | senjata biologi | senjata biologi | 999999 |
-| 6598 | senjata nuklear | senjata nuklear | senjata nuklir | 999999 |
-| 6599 | senonoh | senonoh | sopan | 9308 |
-| 6600 | sensasi | sensasi | sensasi | 7692 |
-| 6601 | sensitif | sensitif | sensitif | 3126 |
-| 6602 | sensor | sensor | sensor | 8742 |
-| 6603 | senter | senter | senter | 999999 |
-| 6604 | sentiasa | sentiasa | sentiasa | 357 |
-| 6605 | sentiliter | sentiliter | sentiliter | 999999 |
-| 6606 | sentimental | sentimental | sentimental | 15819 |
-| 6607 | sentimeter | sentimeter | sentimeter | 17755 |
-| 6608 | senyawa | senyawa | senyawa | 22097 |
-| 6609 | senyum | senyum | senyum | 1685 |
-| 6610 | seoul | seoul | seoul | 6170 |
-| 6611 | sepakat | sepakat | sepakat | 4922 |
-| 6612 | sepanjang | sepanjang | sepanjang | 386 |
-| 6613 | sepanyol | sepanyol | sepanyol | 2533 |
-| 6614 | separuh | separuh | separuh | 741 |
-| 6615 | sepatutnya | sepatutnya | sepatutnya | 1593 |
-| 6616 | sepeda | sepeda | sepeda | 10819 |
-| 6617 | sepemeluk | sepemeluk | sepemeluk | 999999 |
-| 6618 | sepicing | sepicing | sepicing | 999999 |
-| 6619 | sepina | sepina | saman | 999999 |
-| 6620 | sepit | sepit | sepit | 19719 |
-| 6621 | sepuh | sepuh | sepuh | 27427 |
-| 6622 | sepuluh | sepuluh | sepuluh | 1092 |
-| 6623 | serai | serai | serai | 6768 |
-| 6624 | seramik | seramik | tembikar | 14163 |
-| 6625 | serangan udara | serangan udara | serangan | 999999 |
-| 6626 | serangga | serangga | serangga | 3566 |
-| 6627 | serangkum | serangkum | sepemeluk | 999999 |
-| 6628 | serap | serap | serap | 17253 |
-| 6629 | serat | serat | serat | 11473 |
-| 6630 | seratus | seratus | seratus | 2964 |
-| 6631 | serbuk letupan | serbuk letupan | mesiu | 999999 |
-| 6632 | serebelum | serebelum | otak kecil | 999999 |
-| 6633 | seret | seret | seret | 11985 |
-| 6634 | seri | seri | seri | 971 |
-| 6635 | serigala | serigala | serigala | 1792 |
-| 6636 | sering | sering | sering | 497 |
-| 6637 | serium | serium | serium | 999999 |
-| 6638 | serong | serong | serong | 10119 |
-| 6639 | serpihan | serpihan | serpihan | 3567 |
-| 6640 | serta | serta | dengan | 203 |
-| 6641 | seruan | seruan | seruan | 5395 |
-| 6642 | servis | servis | servis | 6172 |
-| 6643 | sesak | sesak | sesak | 4654 |
-| 6644 | Sesar San Andreas | Sesar San Andreas | Patahan San Andreas | 999999 |
-| 6645 | sesetengah | sesetengah | sebagian | 1904 |
-| 6646 | sesiku | sesiku | segitiga | 999999 |
-| 6647 | sesium | sesium | sesium | 999999 |
-| 6648 | sesuatu | sesuatu | sesuatu | 423 |
-| 6649 | sesungguhnya | sesungguhnya | sesungguhnya | 2440 |
-| 6650 | sesungut | sesungut | tentakel | 17592 |
-| 6651 | set | set | set | 1236 |
-| 6652 | seta | seta | seta | 999999 |
-| 6653 | setanding | setanding | sebanding | 7337 |
-| 6654 | setara | setara | setara | 13407 |
-| 6655 | seteguk | seteguk | seteguk | 27431 |
-| 6656 | setia | setia | setia | 994 |
-| 6657 | setia kawan | setia kawan | setia kawan | 999999 |
-| 6658 | setiap | setiap | setiap | 157 |
-| 6659 | setiausaha | setiausaha | meja tulis | 2353 |
-| 6660 | setinggan | setinggan | kumuh | 14304 |
-| 6661 | setir | setir | setir | 999999 |
-| 6662 | Setubal | Setubal | Setubal | 999999 |
-| 6663 | sewa | sewa | sewa | 2354 |
-| 6664 | sfera | sfera | bulat | 13588 |
-| 6665 | Shamash | Shamash | Shamas | 999999 |
-| 6666 | shanghai | shanghai | shanghai | 4330 |
-| 6667 | Shavuot | Shavuot | Shavuot | 999999 |
-| 6668 | sherman | sherman | sherman | 6930 |
-| 6669 | Shevat | Shevat | Syebat | 999999 |
-| 6670 | Shikoku | Shikoku | Shikoku | 999999 |
-| 6671 | Shreveport | Shreveport | Shreveport | 999999 |
-| 6672 | Shylock | Shylock | Shylock | 999999 |
-| 6673 | si berhutang | si berhutang | debitur | 999999 |
-| 6674 | sian | sian | sian | 16458 |
-| 6675 | siang | siang | siang | 1373 |
-| 6676 | siap | siap | siap | 433 |
-| 6677 | siapa | siapa | siapa | 126 |
-| 6678 | siberia | siberia | siberia | 9313 |
-| 6679 | sibuk | sibuk | sibuk | 687 |
-| 6680 | sida | sida | mereka | 15572 |
-| 6681 | Siera Leon | Siera Leon | Sierra Leone | 999999 |
-| 6682 | Sierra Leone | Sierra Leone | Sierra Leone | 999999 |
-| 6683 | sifar | sifar | kosong | 4408 |
-| 6684 | sifat | sifat | sifat | 688 |
-| 6685 | sigando | sigando | sigando | 999999 |
-| 6686 | sigma | sigma | sigma | 999999 |
-| 6687 | signal | signal | sinyal | 4409 |
-| 6688 | sigung | sigung | sigung | 999999 |
-| 6689 | sihat | sihat | cantik | 995 |
-| 6690 | sijil | sijil | sijil | 1975 |
-| 6691 | sikap | sikap | sikap | 1793 |
-| 6692 | sikit | sikit | sikit | 490 |
-| 6693 | Sikkim | Sikkim | Sikkim | 999999 |
-| 6694 | siklotron | siklotron | siklotron | 999999 |
-| 6695 | siku | siku | siku | 6773 |
-| 6696 | siku keluang | siku keluang | siku keluang | 999999 |
-| 6697 | siku-siku | siku-siku | siku-siku | 999999 |
-| 6698 | silabik | silabik | suku kata | 999999 |
-| 6699 | silang kata | silang kata | teka teki silang | 999999 |
-| 6700 | silara | silara | silara | 999999 |
-| 6701 | silau | silau | silau | 12876 |
-| 6702 | Silicon Valley | Silicon Valley | Silicon Valley | 999999 |
-| 6703 | silika | silika | silika | 999999 |
-| 6704 | silikat | silikat | silikat | 999999 |
-| 6705 | silikon | silikon | silikon | 16459 |
-| 6706 | silikosis | silikosis | silikosis | 999999 |
-| 6707 | silinder | silinder | silinder | 12363 |
-| 6708 | siling | siling | langit-langit | 6932 |
-| 6709 | silo | silo | silo | 20809 |
-| 6710 | silogisme | silogisme | silogisme | 999999 |
-| 6711 | Silver City | Silver City | Silver City | 999999 |
-| 6712 | silvikultur | silvikultur | silvikultur | 999999 |
-| 6713 | simbiotik | simbiotik | simbiosis | 999999 |
-| 6714 | simbolisme | simbolisme | simbolisme | 999999 |
-| 6715 | simen | simen | semen | 10552 |
-| 6716 | simetri | simetri | simetri | 20810 |
-| 6717 | simfoni | simfoni | simfoni | 23495 |
-| 6718 | Simon Legree | Simon Legree | Simon Legree | 999999 |
-| 6719 | simpai | simpai | simpai | 999999 |
-| 6720 | simpang | simpang | simpang | 1257 |
-| 6721 | simposium | simposium | simposium | 999999 |
-| 6722 | Simpson Desert | Simpson Desert | Simpson Desert | 999999 |
-| 6723 | simulasi | simulasi | simulasi | 7341 |
-| 6724 | sinar gama | sinar gama | sinar gama | 999999 |
-| 6725 | sinaran elektromagnet | sinaran elektromagnet | gelombang elektromagnetik | 999999 |
-| 6726 | Sinbad | Sinbad | Sinbad | 999999 |
-| 6727 | sindiran | sindiran | sindiran | 10823 |
-| 6728 | Sindrom Klinefelter | Sindrom Klinefelter | Sindrom Klinefelter | 999999 |
-| 6729 | Sindrom Kurang Daya Tahan Melawan Penyakit | Sindrom Kurang Daya Tahan Melawan Penyakit | Aids | 999999 |
-| 6730 | singapura | singapura | singapura | 2216 |
-| 6731 | singgah | singgah | singgah | 3016 |
-| 6732 | sini | sini | sini | 164 |
-| 6733 | sinisisme | sinisisme | sinisme | 999999 |
-| 6734 | sinisme | sinisme | sinisme | 999999 |
-| 6735 | sinonim | sinonim | sinonim | 21841 |
-| 6736 | sinus | sinus | sinus | 27468 |
-| 6737 | sinusitis | sinusitis | sinusitis | 999999 |
-| 6738 | sinyal | sinyal | sinyal | 8469 |
-| 6739 | siren | siren | semboyan | 15100 |
-| 6740 | Siri Fourier | Siri Fourier | Deret Fourier | 999999 |
-| 6741 | sirih | sirih | sirih | 10825 |
-| 6742 | sirip | sirip | sirip | 10553 |
-| 6743 | sirkuit | sirkuit | sirkuit | 999999 |
-| 6744 | sirkumfleks | sirkumfleks | sirkumfleks | 999999 |
-| 6745 | sirsak | sirsak | sirsak | 999999 |
-| 6746 | sisal | sisal | sisal | 999999 |
-| 6747 | sisihan | sisihan | penyimpangan | 999999 |
-| 6748 | sisik | sisik | sisik | 22465 |
-| 6749 | Sistem Unit Antarabangsa | Sistem Unit Antarabangsa | Sistem Satuan Internasional | 999999 |
-| 6750 | sitar | sitar | sitar | 999999 |
-| 6751 | sitolisis | sitolisis | sitolisis | 999999 |
-| 6752 | sitoplasma | sitoplasma | sitoplasma | 999999 |
-| 6753 | Sitter | Sitter | Sitter | 999999 |
-| 6754 | situ | situ | situ | 972 |
-| 6755 | siwalan | siwalan | siwalan | 999999 |
-| 6756 | Siwan | Siwan | Siwan | 999999 |
-| 6757 | Siwan, Ibrani | Siwan, Ibrani | Siwan | 999999 |
-| 6758 | Skagway | Skagway | Skagway | 999999 |
-| 6759 | Skandal Watergate | Skandal Watergate | Skandal Watergate | 999999 |
-| 6760 | skandium | skandium | skandium | 999999 |
-| 6761 | skapula | skapula | tulang belikat | 999999 |
-| 6762 | skarf | skarf | selendang | 23499 |
-| 6763 | skema | skema | skema | 7072 |
-| 6764 | ski | ski | ski | 5858 |
-| 6765 | skirt | skirt | rok | 8745 |
-| 6766 | skizofrenia | skizofrenia | skizofrenia | 19724 |
-| 6767 | sklerosis | sklerosis | sklerosis | 999999 |
-| 6768 | skop | skop | skop | 10236 |
-| 6769 | skor | skor | skor | 5011 |
-| 6770 | Skorpio | Skorpio | Skorpio | 999999 |
-| 6771 | skrin | skrin | layar | 4099 |
-| 6772 | skrip filem | skrip filem | skenario | 999999 |
-| 6773 | skrotum | skrotum | skrotum | 999999 |
-| 6774 | skup | skup | eksklusif | 999999 |
-| 6775 | skuter | skuter | skuter | 10556 |
-| 6776 | slaid | slaid | sisip | 14165 |
-| 6777 | slander | slander | fitnah | 999999 |
-| 6778 | Sleeping Beauty | Sleeping Beauty | Sleeping Beauty | 999999 |
-| 6779 | slip | slip | slip | 13414 |
-| 6780 | slot | slot | jadwal | 8341 |
-| 6781 | Smolensk | Smolensk | Smolensk | 999999 |
-| 6782 | Snoopy | Snoopy | Snoopy | 999999 |
-| 6783 | soalan | soalan | pertanyaan | 406 |
-| 6784 | socrates | socrates | socrates | 25469 |
-| 6785 | soda | soda | soda | 9668 |
-| 6786 | sodom | sodom | sodom | 18487 |
-| 6787 | sofa | sofa | sofa | 7074 |
-| 6788 | sofisme | sofisme | sofisme | 999999 |
-| 6789 | sofistikasi | sofistikasi | kecanggihan | 999999 |
-| 6790 | sogokan | sogokan | sogokan | 27478 |
-| 6791 | soho | soho | soho | 22922 |
-| 6792 | Soissons | Soissons | Pertempuran Aisne | 999999 |
-| 6793 | soket | soket | soket | 20817 |
-| 6794 | Soledad | Soledad | Soledad | 999999 |
-| 6795 | Solingen | Solingen | Solingen | 999999 |
-| 6796 | solipsisme | solipsisme | solipsisme | 999999 |
-| 6797 | solo | solo | solo | 2901 |
-| 6798 | somalia | somalia | somalia | 15250 |
-| 6799 | sonar | sonar | sonar | 8062 |
-| 6800 | sonata | sonata | sonata | 999999 |
-| 6801 | songsang | songsang | terbalik | 14307 |
-| 6802 | Sonora | Sonora | Sonora | 999999 |
-| 6803 | Sonoran Desert | Sonoran Desert | Sonoran Desert | 999999 |
-| 6804 | sorak | sorak | sorak | 8747 |
-| 6805 | sorakan | sorakan | ledakan | 14736 |
-| 6806 | sorokan | sorokan | khazanah | 999999 |
-| 6807 | sosej | sosej | sosis | 8748 |
-| 6808 | sosialis | sosialis | sosialis | 22925 |
-| 6809 | sosialisme | sosialisme | sosialisme | 11486 |
-| 6810 | sosiolinguistik | sosiolinguistik | sosiolinguistik | 999999 |
-| 6811 | sosiologi | sosiologi | sosiologi | 14739 |
-| 6812 | sosiologis | sosiologis | sosiologis | 999999 |
-| 6813 | sotong | sotong | sotong | 5950 |
-| 6814 | sotong katak | sotong katak | sotong | 999999 |
-| 6815 | South Temperate Zone | South Temperate Zone | South Temperate Zone | 999999 |
-| 6816 | soviet | soviet | soviet | 4254 |
-| 6817 | Soweto | Soweto | Soweto | 999999 |
-| 6818 | spageti | spageti | spageti | 21861 |
-| 6819 | sparta | sparta | sparta | 7823 |
-| 6820 | spektrum | spektrum | spektrum | 12645 |
-| 6821 | spekulatif | spekulatif | spekulatif | 999999 |
-| 6822 | speleologi | speleologi | speleologi | 999999 |
-| 6823 | spesies | spesies | spesies | 3386 |
-| 6824 | spesifikasi | spesifikasi | spesifikasi | 14947 |
-| 6825 | Spinoza | Spinoza | Spinoza | 999999 |
-| 6826 | split | split | split | 10831 |
-| 6827 | spontan | spontan | spontan | 6060 |
-| 6828 | spora | spora | spora | 19065 |
-| 6829 | sporangium | sporangium | sporangium | 999999 |
-| 6830 | Spotsylvania | Spotsylvania | Spotsylvania | 999999 |
-| 6831 | springfield | springfield | springfield | 15578 |
-| 6832 | sputnik | sputnik | sputnik | 999999 |
-| 6833 | Squamata | Squamata | Squamata | 999999 |
-| 6834 | srikandi | srikandi | srikandi | 10832 |
-| 6835 | SS | SS | Schutzstaffel | 999999 |
-| 6836 | stabil | stabil | stabil | 2255 |
-| 6837 | Stael | Stael | Stael | 999999 |
-| 6838 | staf | staf | staf | 4100 |
-| 6839 | stail | stail | gaya | 11884 |
-| 6840 | stalagmit | stalagmit | stalagmit | 999999 |
-| 6841 | stalaktit | stalaktit | stalaktit | 999999 |
-| 6842 | standard | standard | baku | 2634 |
-| 6843 | Staten Island | Staten Island | Staten Island | 999999 |
-| 6844 | status | status | status | 889 |
-| 6845 | Stavanger | Stavanger | Stavanger | 999999 |
-| 6846 | stenografi | stenografi | stenografi | 999999 |
-| 6847 | stenosis | stenosis | penyempitan | 999999 |
-| 6848 | stensil | stensil | stensil | 999999 |
-| 6849 | steppe | steppe | stepa | 999999 |
-| 6850 | stereng | stereng | setir | 13417 |
-| 6851 | stereo | stereo | stereo | 18811 |
-| 6852 | steroid | steroid | steroid | 10560 |
-| 6853 | stesen | stesen | stasiun | 996 |
-| 6854 | stetoskop | stetoskop | stetoskop | 999999 |
-| 6855 | Steuben | Steuben | Steuben | 999999 |
-| 6856 | stigma | stigma | stigma | 16469 |
-| 6857 | stim | stim | uap | 8749 |
-| 6858 | stockholm | stockholm | stockholm | 24700 |
-| 6859 | stomatitis | stomatitis | stomatitis | 999999 |
-| 6860 | Stonehenge | Stonehenge | Stonehenge | 999999 |
-| 6861 | strategis | strategis | strategis | 14744 |
-| 6862 | stratifikasi sosial | stratifikasi sosial | stratifikasi | 999999 |
-| 6863 | stratigrafi | stratigrafi | stratigrafi | 999999 |
-| 6864 | stratosfera | stratosfera | stratosfer | 22478 |
-| 6865 | strawberi | strawberi | stroberi | 10432 |
-| 6866 | streptokokus | streptokokus | streptokokus | 999999 |
-| 6867 | streptomisin | streptomisin | streptomisin | 999999 |
-| 6868 | stres | stres | stres | 9122 |
-| 6869 | Stroheim | Stroheim | Stroheim | 999999 |
-| 6870 | strontium | strontium | strontium | 999999 |
-| 6871 | struktur | struktur | struktur | 4333 |
-| 6872 | stupa | stupa | stupa | 999999 |
-| 6873 | stuttgart | stuttgart | stuttgart | 27509 |
-| 6874 | suaka | suaka | suaka | 19068 |
-| 6875 | suami | suami | suami | 731 |
-| 6876 | suar | suar | suar | 11677 |
-| 6877 | suara | suara | suara | 499 |
-| 6878 | suasana | suasana | suasana | 2680 |
-| 6879 | subahat | subahat | pembantu | 21871 |
-| 6880 | subbudaya | subbudaya | subkultur | 999999 |
-| 6881 | subjektif | subjektif | subjektif | 11887 |
-| 6882 | subkultur | subkultur | subkultur | 999999 |
-| 6883 | subuh | subuh | subuh | 3502 |
-| 6884 | suci | suci | suci | 1094 |
-| 6885 | sucre | sucre | sucre | 14168 |
-| 6886 | sudah | sudah | sudah | 190 |
-| 6887 | sudan | sudan | sudan | 13890 |
-| 6888 | Sudbury | Sudbury | Sudbury | 999999 |
-| 6889 | sudi | sudi | sudi | 2965 |
-| 6890 | sudu | sudu | sendok | 7076 |
-| 6891 | Suez | Suez | Suez | 999999 |
-| 6892 | suhu | suhu | suhu | 2851 |
-| 6893 | suka | suka | suka | 80 |
-| 6894 | Sukan Olimpik | Sukan Olimpik | Olimpiade | 999999 |
-| 6895 | Sukan Olimpik Musim Sejuk | Sukan Olimpik Musim Sejuk | Olimpiade Musim Dingin | 999999 |
-| 6896 | sukarela | sukarela | sukarela | 4660 |
-| 6897 | sukarelawan | sukarelawan | sukarelawan | 4572 |
-| 6898 | sukatan pelajaran | sukatan pelajaran | kurikulum | 999999 |
-| 6899 | sukiyaki | sukiyaki | bawang | 999999 |
-| 6900 | sukrosa | sukrosa | sukrosa | 999999 |
-| 6901 | sula | sula | sula | 16472 |
-| 6902 | Sulawesi | Sulawesi | Sulawesi | 999999 |
-| 6903 | sulfat | sulfat | sulfat | 999999 |
-| 6904 | sulfur | sulfur | sulfur | 15252 |
-| 6905 | sulit | sulit | sulit | 1394 |
-| 6906 | sully | sully | sully | 22933 |
-| 6907 | sumatera | sumatera | sumatera | 7699 |
-| 6908 | sumbang | sumbang | sumbang | 10433 |
-| 6909 | sumbang saran | sumbang saran | sumbang saran | 999999 |
-| 6910 | sumber | sumber | sumber | 890 |
-| 6911 | sumbu | sumbu | sumbu | 11786 |
-| 6912 | sumpah bohong | sumpah bohong | sumpah bohong | 999999 |
-| 6913 | Sumpah Hippocrates | Sumpah Hippocrates | Sumpah Hippokrates | 999999 |
-| 6914 | Sun City | Sun City | Sun City | 999999 |
-| 6915 | Sun King | Sun King | Sun King | 999999 |
-| 6916 | Sun Valley | Sun Valley | Sun Valley | 999999 |
-| 6917 | Sun Yixian | Sun Yixian | Sun Yixian | 999999 |
-| 6918 | Sunbelt | Sunbelt | Sunbelt | 999999 |
-| 6919 | sunderland | sunderland | sunderland | 11492 |
-| 6920 | sungai | sungai | sungai | 852 |
-| 6921 | Sungai Amazon | Sungai Amazon | Sungai Amazon | 999999 |
-| 6922 | Sungai Amur | Sungai Amur | Sungai Amur | 999999 |
-| 6923 | Sungai Congo | Sungai Congo | Sungai Kongo | 999999 |
-| 6924 | Sungai Dajlah | Sungai Dajlah | Sungai Tigris | 999999 |
-| 6925 | Sungai Elbe | Sungai Elbe | Elbe | 999999 |
-| 6926 | Sungai Ganges | Sungai Ganges | Sungai Gangga | 999999 |
-| 6927 | Sungai Indus | Sungai Indus | Sungai Indus | 999999 |
-| 6928 | Sungai Jordan | Sungai Jordan | Sungai Yordan | 999999 |
-| 6929 | Sungai Mekong | Sungai Mekong | Mekong | 999999 |
-| 6930 | Sungai Mississippi | Sungai Mississippi | Sungai Mississippi | 999999 |
-| 6931 | Sungai Niagara | Sungai Niagara | Niagara | 999999 |
-| 6932 | Sungai Niger | Sungai Niger | Sungai Niger | 999999 |
-| 6933 | Sungai Nil | Sungai Nil | Sungai Nil | 999999 |
-| 6934 | Sungai Ob | Sungai Ob | Sungai Ob | 999999 |
-| 6935 | Sungai Oder, Poland | Sungai Oder, Poland | Sungai Oder, Polandia | 999999 |
-| 6936 | Sungai Panjang, China | Sungai Panjang, China | Sungai Panjang | 999999 |
-| 6937 | Sungai Ping | Sungai Ping | Sungai Ping | 999999 |
-| 6938 | Sungai Seine | Sungai Seine | Sungai Seine | 999999 |
-| 6939 | Sungai Thames | Sungai Thames | Sungai Thames | 999999 |
-| 6940 | Sungai Volga | Sungai Volga | Sungai Volga | 999999 |
-| 6941 | Sungai Yangtze | Sungai Yangtze | Sungai Panjang | 999999 |
-| 6942 | suntikan | suntikan | suntikan | 5397 |
-| 6943 | suntuk | suntuk | suntuk | 6063 |
-| 6944 | sup | sup | sup | 2256 |
-| 6945 | superkomputer | superkomputer | superkomputer | 999999 |
-| 6946 | supernova | supernova | supernova | 27529 |
-| 6947 | supersonik | supersonik | supersonik | 16474 |
-| 6948 | superstruktur | superstruktur | superstruktur | 999999 |
-| 6949 | suram | suram | suram | 7077 |
-| 6950 | surat | surat | surat | 520 |
-| 6951 | surat berantai | surat berantai | surat berantai | 999999 |
-| 6952 | surat cara | surat cara | sijil | 999999 |
-| 6953 | surat kuasa | surat kuasa | surat kuasa | 999999 |
-| 6954 | surealisme | surealisme | surealisme | 999999 |
-| 6955 | surgeri | surgeri | pembedahan | 25478 |
-| 6956 | suria | suria | matahari | 6178 |
-| 6957 | surrey | surrey | surrey | 19069 |
-| 6958 | suruhanjaya | suruhanjaya | majlis | 6064 |
-| 6959 | susu | susu | susu | 1375 |
-| 6960 | susu bubuk | susu bubuk | susu bubuk | 999999 |
-| 6961 | susun lapis | susun lapis | stratifikasi | 999999 |
-| 6962 | susunan | susunan | susunan | 8753 |
-| 6963 | susut | susut | susut | 11494 |
-| 6964 | sutera | sutera | sutra | 4661 |
-| 6965 | sutur | sutur | jahitan | 999999 |
-| 6966 | Suva | Suva | Suva | 999999 |
-| 6967 | Svengali | Svengali | Svengali | 999999 |
-| 6968 | swansea | swansea | swansea | 8557 |
-| 6969 | swastika | swastika | swastika | 25480 |
-| 6970 | Swaziland | Swaziland | Swaziland | 999999 |
-| 6971 | sweden | sweden | sweden | 10344 |
-| 6972 | syahid | syahid | syahid | 7431 |
-| 6973 | syaitan | syaitan | syaitan | 1316 |
-| 6974 | syajarat | syajarat | pohon | 999999 |
-| 6975 | syal | syal | syal | 16808 |
-| 6976 | syamsi | syamsi | matahari | 999999 |
-| 6977 | syarahan | syarahan | syarahan | 13427 |
-| 6978 | syarat | syarat | syarat | 1127 |
-| 6979 | syarikat subsidiari | syarikat subsidiari | anak kalimat | 999999 |
-| 6980 | sydney | sydney | sydney | 5248 |
-| 6981 | syeikh | syeikh | syekh | 4184 |
-| 6982 | syer | syer | saham | 27546 |
-| 6983 | syeri | syeri | kaca | 999999 |
-| 6984 | syif | syif | giliran | 999999 |
-| 6985 | syria | syria | syria | 3438 |
-| 6986 | Syrian Desert | Syrian Desert | Syrian Desert | 999999 |
-| 6987 | syurga | syurga | syurga | 1347 |
-| 6988 | ta | ta | ta | 3893 |
-| 6989 | taasub | taasub | taasub | 999999 |
-| 6990 | tab | tab | tong | 5680 |
-| 6991 | Tabasco | Tabasco | Tabasco | 999999 |
-| 6992 | tabik | tabik | tabik | 6179 |
-| 6993 | tablo | tablo | tablo | 25010 |
-| 6994 | tabloid | tabloid | tabloid | 999999 |
-| 6995 | Tabora | Tabora | Tabora | 999999 |
-| 6996 | Tabriz | Tabriz | Tabriz | 999999 |
-| 6997 | tabung | tabung | tabung | 2966 |
-| 6998 | Tabung Kewangan Antarabangsa | Tabung Kewangan Antarabangsa | Dana Moneter Internasional | 999999 |
-| 6999 | tadika | tadika | taman kanak-kanak | 5015 |
-| 7000 | tahan | tahan | tahan | 465 |
-| 7001 | tahanan | tahanan | tahanan | 1795 |
-| 7002 | tahi | tahi | tahi | 1796 |
-| 7003 | tahil | tahil | tahil | 999999 |
-| 7004 | tahiti | tahiti | tahiti | 13015 |
-| 7005 | tahniah | tahniah | tahniah | 871 |
-| 7006 | tahu | tahu | tahu | 46 |
-| 7007 | tahun | tahun | tahun | 76 |
-| 7008 | Tahun Baru Yahudi | Tahun Baru Yahudi | Rosh Hashanah | 999999 |
-| 7009 | tahun cahaya | tahun cahaya | tahun cahaya | 999999 |
-| 7010 | tahun fiskal | tahun fiskal | tahun fiskal | 999999 |
-| 7011 | tahunan | tahunan | tahunan | 6065 |
-| 7012 | Taif | Taif | Taif | 999999 |
-| 7013 | taip | taip | mengetik | 7079 |
-| 7014 | taiwan | taiwan | taiwan | 6782 |
-| 7015 | Taiyuan | Taiyuan | Taiyuan | 999999 |
-| 7016 | Taj Mahal | Taj Mahal | Taj Mahal | 999999 |
-| 7017 | tajam | tajam | tajam | 2488 |
-| 7018 | tajuk berita | tajuk berita | tajuk berita | 999999 |
-| 7019 | tak | tak | tidak | 4 |
-| 7020 | takal | takal | takal | 23510 |
-| 7021 | takat didih | takat didih | bisul | 999999 |
-| 7022 | takat lebur | takat lebur | titik lebur | 999999 |
-| 7023 | takhta rawan | takhta rawan | tandu | 999999 |
-| 7024 | takometer | takometer | takometer | 999999 |
-| 7025 | taksi | taksi | taksi | 27560 |
-| 7026 | taksiran | taksiran | taksiran | 21891 |
-| 7027 | takung | takung | takung | 999999 |
-| 7028 | takungan | takungan | reservoir | 14169 |
-| 7029 | takut | takut | takut | 174 |
-| 7030 | Takwim Julius | Takwim Julius | Kalender Julius | 999999 |
-| 7031 | takzim | takzim | takzim | 7352 |
-| 7032 | talasemia | talasemia | talasemia | 999999 |
-| 7033 | tali | tali | tali | 1626 |
-| 7034 | tali bawat | tali bawat | tali bawat | 999999 |
-| 7035 | tali busur | tali busur | tali busur | 999999 |
-| 7036 | tali pusat | tali pusat | tali pusat | 999999 |
-| 7037 | talium | talium | talium | 999999 |
-| 7038 | Talleyrand | Talleyrand | Talleyrand | 999999 |
-| 7039 | Talmud | Talmud | Talmud | 999999 |
-| 7040 | tamadun | tamadun | tamadun | 5400 |
-| 7041 | Tamale | Tamale | Tamale | 999999 |
-| 7042 | taman negara | taman negara | taman nasional | 999999 |
-| 7043 | Taman Negara Yellowstone | Taman Negara Yellowstone | Taman Nasional Yellowstone | 999999 |
-| 7044 | taman safari | taman safari | taman safari | 999999 |
-| 7045 | Taman Tergantung Babylon | Taman Tergantung Babylon | Taman Gantung Babilonia | 999999 |
-| 7046 | tambahan | tambahan | tambahan | 1395 |
-| 7047 | tambak | tambak | tambak | 18520 |
-| 7048 | tambang | tambang | tambang | 5683 |
-| 7049 | tamborin | tamborin | tamborin | 999999 |
-| 7050 | tampalan | tampalan | tampalan | 19732 |
-| 7051 | Tampico | Tampico | Tampico | 999999 |
-| 7052 | tampil | tampil | tampil | 3505 |
-| 7053 | tampon | tampon | tampon | 999999 |
-| 7054 | tamtama | tamtama | tamtama | 999999 |
-| 7055 | tamu | tamu | tamu | 4336 |
-| 7056 | tan | tan | tan | 1317 |
-| 7057 | tanah | tanah | tanah | 343 |
-| 7058 | tanah besar | tanah besar | benua | 999999 |
-| 7059 | tanah gambut | tanah gambut | gambut | 999999 |
-| 7060 | Tanakh | Tanakh | Tanakh | 999999 |
-| 7061 | tanaman | tanaman | tanaman | 2904 |
-| 7062 | Tancred | Tancred | Tancred | 999999 |
-| 7063 | tanda kurung siku | tanda kurung siku | kurungan | 999999 |
-| 7064 | tanda lahir | tanda lahir | tahi lalat | 999999 |
-| 7065 | tanda petik | tanda petik | tanda petik | 999999 |
-| 7066 | tanda seru | tanda seru | tanda seru | 999999 |
-| 7067 | tandai | tandai | menandakan | 999999 |
-| 7068 | tandas | tandas | tandas | 1376 |
-| 7069 | tandatangan | tandatangan | menandatangani | 7080 |
-| 7070 | tandu | tandu | tandu | 17597 |
-| 7071 | tanduk | tanduk | tanduk | 4573 |
-| 7072 | Tanduk Afrika | Tanduk Afrika | Tanduk Afrika | 999999 |
-| 7073 | tandus | tandus | tandus | 14955 |
-| 7074 | tangan | tangan | tangan | 261 |
-| 7075 | tangan kosong | tangan kosong | tangan kosong | 999999 |
-| 7076 | Tanganyika | Tanganyika | Tanganyika | 999999 |
-| 7077 | tangga | tangga | tangga | 1168 |
-| 7078 | tanggungan | tanggungan | tanggungan | 17480 |
-| 7079 | tangkai | tangkai | tangkai | 16482 |
-| 7080 | tangkal | tangkal | tangkal | 11501 |
-| 7081 | tangki | tangki | tangki | 3023 |
-| 7082 | Tangshan | Tangshan | Tangshan | 999999 |
-| 7083 | tangsi | tangsi | tangsi | 999999 |
-| 7084 | tanin | tanin | tanin | 999999 |
-| 7085 | tanjakan | tanjakan | tanjakan | 19733 |
-| 7086 | tanjung | tanjung | tanjung | 4025 |
-| 7087 | Tanjung Harapan, Afrika Selatan | Tanjung Harapan, Afrika Selatan | Tanjung Harapan | 999999 |
-| 7088 | tantalum | tantalum | ta | 999999 |
-| 7089 | tantangan | tantangan | tantangan | 16483 |
-| 7090 | tanya | tanya | tanya | 262 |
-| 7091 | tanzania | tanzania | tanzania | 18523 |
-| 7092 | Taos | Taos | Taos | 999999 |
-| 7093 | tapak kasut | tapak kasut | tapak | 999999 |
-| 7094 | tapak sulaiman | tapak sulaiman | bintang laut | 999999 |
-| 7095 | tapi | tapi | tapi | 15 |
-| 7096 | tar | tar | tar | 7432 |
-| 7097 | tarik | tarik | tarik | 571 |
-| 7098 | tarikan | tarikan | tarikan | 3749 |
-| 7099 | tarikh | tarikh | tarikh | 1060 |
-| 7100 | tartar | tartar | tartar | 999999 |
-| 7101 | Tartu | Tartu | Tartu | 999999 |
-| 7102 | taruhan | taruhan | taruhan | 13431 |
-| 7103 | tarum | tarum | tarum | 999999 |
-| 7104 | tas | tas | tas | 8352 |
-| 7105 | tasik | tasik | danau | 2104 |
-| 7106 | Tasik Baikal | Tasik Baikal | Danau Baikal | 999999 |
-| 7107 | Tasik Huron | Tasik Huron | Danau Huron | 999999 |
-| 7108 | Tasik Superior | Tasik Superior | Danau Superior | 999999 |
-| 7109 | Tasik Tanganyika | Tasik Tanganyika | Danau Tanganyika | 999999 |
-| 7110 | Tasik Victoria | Tasik Victoria | Danau Victoria | 999999 |
-| 7111 | Tasik-Tasik Besar | Tasik-Tasik Besar | Danau-Danau Besar | 999999 |
-| 7112 | Tasmania | Tasmania | Tasmania | 999999 |
-| 7113 | tataayat | tataayat | sintaksis | 999999 |
-| 7114 | tatacara | tatacara | prosedur | 25486 |
-| 7115 | tatatertib | tatatertib | disiplin | 27579 |
-| 7116 | tatu | tatu | cacah | 10841 |
-| 7117 | tau | tau | tau | 951 |
-| 7118 | tauhu | tauhu | tahu | 9682 |
-| 7119 | taukua | taukua | tahu | 999999 |
-| 7120 | taurus | taurus | taurus | 9443 |
-| 7121 | tawa | tawa | tawa | 100 |
-| 7122 | tawanan | tawanan | tawanan | 4664 |
-| 7123 | tawar | tawar | tawar | 1907 |
-| 7124 | tawaran | tawaran | tawaran | 1396 |
-| 7125 | tayar | tayar | ban | 4186 |
-| 7126 | teater | teater | teater | 4026 |
-| 7127 | tebal | tebal | tebal | 2219 |
-| 7128 | tebal jangat | tebal jangat | tebal jangat | 999999 |
-| 7129 | tebangan | tebangan | tebangan | 999999 |
-| 7130 | tebuan | tebuan | tebuan | 13739 |
-| 7131 | tebuk | tebuk | tebuk | 16487 |
-| 7132 | tebusan | tebusan | tebusan | 3632 |
-| 7133 | tegak | tegak | tegak | 5402 |
-| 7134 | tegang | tegang | tegang | 7176 |
-| 7135 | tegas | tegas | tegas | 3439 |
-| 7136 | Tegucigalpa | Tegucigalpa | Tegucigalpa | 999999 |
-| 7137 | teguh | teguh | teguh | 4490 |
-| 7138 | teh | teh | teh | 973 |
-| 7139 | teisme | teisme | teisme | 999999 |
-| 7140 | tekanan suara | tekanan suara | tekanan suara | 999999 |
-| 7141 | teknikal | teknikal | teknis | 2744 |
-| 7142 | teknokrasi | teknokrasi | teknokrasi | 999999 |
-| 7143 | teknologi | teknologi | teknologi | 1239 |
-| 7144 | teksi | teksi | taksi | 3440 |
-| 7145 | tekstur | tekstur | tekstur | 22485 |
-| 7146 | teladan | teladan | teladan | 8067 |
-| 7147 | telan | telan | telan | 5567 |
-| 7148 | telangkai | telangkai | telangkai | 999999 |
-| 7149 | telanjang | telanjang | telanjang | 8354 |
-| 7150 | telap | telap | telap | 999999 |
-| 7151 | telefon | telefon | telepon | 250 |
-| 7152 | telekomunikasi | telekomunikasi | telekomunikasi | 9135 |
-| 7153 | teleks | teleks | teleks | 999999 |
-| 7154 | telemetri | telemetri | telemetri | 999999 |
-| 7155 | telepati | telepati | telepati | 25490 |
-| 7156 | teleprinter | teleprinter | teleprinter | 999999 |
-| 7157 | teleskop | teleskop | teleskop | 9321 |
-| 7158 | televisi | televisi | televisi | 9683 |
-| 7159 | televisyen | televisyen | televisi | 4575 |
-| 7160 | telinga | telinga | telinga | 1377 |
-| 7161 | Tellus | Tellus | Tellus | 999999 |
-| 7162 | telu | telu | tiga | 24 |
-| 7163 | teluk | teluk | teluk | 2852 |
-| 7164 | Teluk Aden | Teluk Aden | Teluk Aden | 999999 |
-| 7165 | Teluk Bengal | Teluk Bengal | Teluk Benggala | 999999 |
-| 7166 | Teluk Finland | Teluk Finland | Teluk Finlandia | 999999 |
-| 7167 | Teluk Mexico | Teluk Mexico | Teluk Meksiko | 999999 |
-| 7168 | Teluk Parsi | Teluk Parsi | Teluk Persia | 999999 |
-| 7169 | Teluk Suez | Teluk Suez | Teluk Suez | 999999 |
-| 7170 | Teluk Thailand | Teluk Thailand | Teluk Thailand | 999999 |
-| 7171 | telur | telur | telur | 998 |
-| 7172 | telur dadar | telur dadar | telur dadar | 999999 |
-| 7173 | telur mata lembu | telur mata lembu | telur mata sapi | 999999 |
-| 7174 | telur mata sapi | telur mata sapi | telur mata sapi | 999999 |
-| 7175 | tema | tema | tema | 1908 |
-| 7176 | tembaga | tembaga | tembaga | 6936 |
-| 7177 | tembakan | tembakan | tembakan | 1658 |
-| 7178 | tembakau | tembakau | tembakau | 9444 |
-| 7179 | tembikar | tembikar | tembikar | 14315 |
-| 7180 | Tembok Hadrian | Tembok Hadrian | Tembok Hadrianus | 999999 |
-| 7181 | tembolok | tembolok | tembolok | 999999 |
-| 7182 | tembusan | tembusan | tembusan | 999999 |
-| 7183 | temikai | temikai | semangka | 999999 |
-| 7184 | tempah | tempah | tempah | 6251 |
-| 7185 | tempelan | tempelan | tempelan | 999999 |
-| 7186 | tempo | tempo | tempo | 9136 |
-| 7187 | tempolong | tempolong | tempolong | 999999 |
-| 7188 | tempurung lutut | tempurung lutut | tempurung lutut | 999999 |
-| 7189 | Temuco | Temuco | Temuco | 999999 |
-| 7190 | tenaga atom | tenaga atom | nuklir | 999999 |
-| 7191 | tenaga nuklear | tenaga nuklear | energi inti | 999999 |
-| 7192 | tenat | tenat | tenat | 7082 |
-| 7193 | tendang | tendang | tendang | 5403 |
-| 7194 | tendangan | tendangan | tendangan | 5684 |
-| 7195 | Tenerife | Tenerife | Pulau Tenerife | 999999 |
-| 7196 | tengah | tengah | tengah | 251 |
-| 7197 | tengah malam | tengah malam | tengah malam | 999999 |
-| 7198 | tenggara | tenggara | tenggara | 5953 |
-| 7199 | tenggelam timbul | tenggelam timbul | gerhana | 999999 |
-| 7200 | tengguli | tengguli | tengguli | 999999 |
-| 7201 | tengkorak | tengkorak | tengkorak | 4413 |
-| 7202 | tengkuk | tengkuk | tengkuk | 13437 |
-| 7203 | tengok | tengok | lihat | 101 |
-| 7204 | tenis | tenis | tenis | 8473 |
-| 7205 | tenis meja | tenis meja | tenis meja | 999999 |
-| 7206 | tentakel | tentakel | tentakel | 999999 |
-| 7207 | tentatif | tentatif | tentatif | 27595 |
-| 7208 | tentera | tentera | tentara | 272 |
-| 7209 | Tentera Laut Amerika Syarikat | Tentera Laut Amerika Syarikat | Angkatan Laut Amerika Serikat | 999999 |
-| 7210 | Tentera Udara Amerika Syarikat | Tentera Udara Amerika Syarikat | Angkatan Udara Amerika Serikat | 999999 |
-| 7211 | Tentera Udara Jerman | Tentera Udara Jerman | Luftwaffe | 999999 |
-| 7212 | Tenzing Norgay | Tenzing Norgay | Tenzing Norgay | 999999 |
-| 7213 | teodolit | teodolit | teodolit | 999999 |
-| 7214 | teori | teori | teori | 1687 |
-| 7215 | teosofi | teosofi | teosofi | 999999 |
-| 7216 | tepat | tepat | tepat | 702 |
-| 7217 | tepi | tepi | tepi | 634 |
-| 7218 | Tepic | Tepic | Tepic | 999999 |
-| 7219 | tepu | tepu | penuh | 10133 |
-| 7220 | tepukan | tepukan | tepukan | 17599 |
-| 7221 | tepung | tepung | tepung | 2257 |
-| 7222 | tepung terigu | tepung terigu | tepung | 999999 |
-| 7223 | terancam | terancam | terancam | 6067 |
-| 7224 | terap | terap | terap | 11506 |
-| 7225 | terapan | terapan | terapan | 999999 |
-| 7226 | terapi | terapi | terapi | 3441 |
-| 7227 | terapung | terapung | terapung | 4665 |
-| 7228 | teratas | teratas | tertinggi | 5171 |
-| 7229 | terbada | terbada | menjengkelkan | 999999 |
-| 7230 | terbagi | terbagi | terbagi | 11789 |
-| 7231 | terbalik | terbalik | terbalik | 4101 |
-| 7232 | terbang | terbang | terbang | 287 |
-| 7233 | terbatal | terbatal | batal | 17763 |
-| 7234 | terbeliak | terbeliak | terbeliak | 23521 |
-| 7235 | terbengkalai | terbengkalai | terbengkalai | 15111 |
-| 7236 | terbentang | terbentang | terbentang | 13892 |
-| 7237 | terbesar | terbesar | terbesar | 1149 |
-| 7238 | terbiar | terbiar | penganggur | 6937 |
-| 7239 | terbias | terbias | membiaskan | 999999 |
-| 7240 | terbitan | terbitan | terbitan | 8760 |
-| 7241 | terbium | terbium | terbium | 999999 |
-| 7242 | terbongkar | terbongkar | terbongkar | 7965 |
-| 7243 | terdahulu | terdahulu | terdahulu | 7830 |
-| 7244 | terdapat | terdapat | terdapat | 416 |
-| 7245 | terdedah | terdedah | terdedah | 2853 |
-| 7246 | terdekat | terdekat | terdekat | 3128 |
-| 7247 | terdengar | terdengar | terdengar | 3180 |
-| 7248 | terdesak | terdesak | terdesak | 8356 |
-| 7249 | terduga | terduga | terduga | 10439 |
-| 7250 | teregang | teregang | terentang | 999999 |
-| 7251 | terendak lampu | terendak lampu | tudung lampu | 999999 |
-| 7252 | terendam | terendam | terendam | 20116 |
-| 7253 | terenggang | terenggang | terdedah | 999999 |
-| 7254 | terentang | terentang | terentang | 999999 |
-| 7255 | teres | teres | teres | 18539 |
-| 7256 | terfokus | terfokus | terfokus | 999999 |
-| 7257 | tergamam | tergamam | diam | 22943 |
-| 7258 | tergontai-gontai | tergontai-gontai | tergontai-gontai | 999999 |
-| 7259 | tergopoh-gopoh | tergopoh-gopoh | gabas | 999999 |
-| 7260 | terhenti | terhenti | terhenti | 5499 |
-| 7261 | terhibur | terhibur | terhibur | 9445 |
-| 7262 | terhormat | terhormat | terhormat | 3387 |
-| 7263 | teri | teri | teri | 8762 |
-| 7264 | teriakan | teriakan | teriakan | 13445 |
-| 7265 | Terier Australia | Terier Australia | Terrier Australia | 999999 |
-| 7266 | Terier Bedlington | Terier Bedlington | Bedlington Terrier | 999999 |
-| 7267 | Terier Boston | Terier Boston | Boston Terrier | 999999 |
-| 7268 | Terier Scotland | Terier Scotland | Terrier Skotlandia | 999999 |
-| 7269 | Terier Sealyham | Terier Sealyham | Sealyham Terrier | 999999 |
-| 7270 | Terier Yorkshire | Terier Yorkshire | Yorkshire Terrier | 999999 |
-| 7271 | terik | terik | terik | 13601 |
-| 7272 | terikat | terikat | terikat | 2585 |
-| 7273 | terintegrasi | terintegrasi | padu | 999999 |
-| 7274 | terjangkau | terjangkau | terjangkau | 999999 |
-| 7275 | terjejas | terjejas | menderita | 5753 |
-| 7276 | terjemahan | terjemahan | terjemahan | 4415 |
-| 7277 | terjun | terjun | terjun | 1688 |
-| 7278 | terkawal | terkawal | tegang | 4416 |
-| 7279 | terkebawah | terkebawah | bawah | 999999 |
-| 7280 | terkecuali | terkecuali | terkecuali | 13447 |
-| 7281 | terkedang | terkedang | terentang | 999999 |
-| 7282 | terkembang | terkembang | terentang | 999999 |
-| 7283 | terkenal | terkenal | terkenal | 935 |
-| 7284 | terkesan | terkesan | terkesan | 7708 |
-| 7285 | terkini | terkini | trendi | 1013 |
-| 7286 | terkurung | terkurung | terkurung | 11509 |
-| 7287 | terkutuk | terkutuk | terkutuk | 13449 |
-| 7288 | terlaknat | terlaknat | terkutuk | 999999 |
-| 7289 | terlalu | terlalu | terlalu | 444 |
-| 7290 | terlampau | terlampau | terlampau | 4747 |
-| 7291 | terlatih | terlatih | terlatih | 5869 |
-| 7292 | terletak | terletak | terletak | 482 |
-| 7293 | terlewat | terlewat | terlewat | 15261 |
-| 7294 | terlihat | terlihat | terlihat | 1939 |
-| 7295 | terlindung | terlindung | terlindung | 7710 |
-| 7296 | terminal | terminal | terminal | 4839 |
-| 7297 | termodinamik | termodinamik | termodinamika | 20832 |
-| 7298 | termokimia | termokimia | termokimia | 999999 |
-| 7299 | termometer | termometer | termometer | 999999 |
-| 7300 | ternakan | ternakan | unggas | 8763 |
-| 7301 | teropong | teropong | teropong | 16814 |
-| 7302 | terowong | terowong | tembusan | 2856 |
-| 7303 | terpadu | terpadu | terpadu | 13450 |
-| 7304 | terpakai | terpakai | terpakai | 6377 |
-| 7305 | terpaksa | terpaksa | terpaksa | 537 |
-| 7306 | terpaku | terpaku | terpaku | 18546 |
-| 7307 | terpegun | terpegun | terpegun | 18547 |
-| 7308 | terpelihara | terpelihara | terpelihara | 10851 |
-| 7309 | terpencil | terpencil | terpencil | 6252 |
-| 7310 | terpendam | terpendam | terpendam | 11511 |
-| 7311 | terpercik | terpercik | gagal | 27624 |
-| 7312 | terperinci | terperinci | terperinci | 3338 |
-| 7313 | terpesong | terpesong | terpesong | 16502 |
-| 7314 | terpilih | terpilih | terpilih | 3282 |
-| 7315 | terpisah | terpisah | terpisah | 3283 |
-| 7316 | terpuji | terpuji | terpuji | 9322 |
-| 7317 | tersalah | tersalah | tersalah | 6184 |
-| 7318 | tersebut | tersebut | itu | 671 |
-| 7319 | tersekat | tersekat | tersekat | 3897 |
-| 7320 | terseksa | terseksa | sengsara | 8358 |
-| 7321 | terselindung | terselindung | tersembunyi | 20476 |
-| 7322 | tersengal-sengal | tersengal-sengal | tersengal-sengal | 999999 |
-| 7323 | tersenyum | tersenyum | tersenyum | 2259 |
-| 7324 | tersepit | tersepit | tersepit | 11512 |
-| 7325 | tersergam | tersergam | hebat | 18548 |
-| 7326 | terserlah | terserlah | menonjolkan | 10953 |
-| 7327 | tersilap | tersilap | tersalah | 8359 |
-| 7328 | tersinggung | tersinggung | tersinggung | 3954 |
-| 7329 | tersirat | tersirat | tersirat | 9139 |
-| 7330 | tersorok | tersorok | tersembunyi | 16815 |
-| 7331 | tertahan | tertahan | tertahan | 21928 |
-| 7332 | tertarik | tertarik | tertarik | 2534 |
-| 7333 | tertentu | tertentu | tertentu | 1761 |
-| 7334 | teruk | teruk | buruk | 186 |
-| 7335 | terukir | terukir | terukir | 10569 |
-| 7336 | Terumbu Sawar Besar | Terumbu Sawar Besar | Karang Penghalang Besar | 999999 |
-| 7337 | terung | terung | terung | 10139 |
-| 7338 | terung belanda | terung belanda | terung belanda | 999999 |
-| 7339 | terungkai | terungkai | terbuka | 24719 |
-| 7340 | terup | terup | terup | 24185 |
-| 7341 | Terusan Panama | Terusan Panama | Terusan Panama | 999999 |
-| 7342 | Terusan Suez | Terusan Suez | Terusan Suez | 999999 |
-| 7343 | terutama | terutama | terutama | 1830 |
-| 7344 | tesaurus | tesaurus | tesaurus | 999999 |
-| 7345 | testosteron | testosteron | testosteron | 27636 |
-| 7346 | teta | teta | teta | 999999 |
-| 7347 | tetamu | tetamu | tamu | 1978 |
-| 7348 | tetangga | tetangga | tetangga | 8360 |
-| 7349 | tetanus | tetanus | tetanus | 24720 |
-| 7350 | tetapi | tetapi | tetapi | 81 |
-| 7351 | Tethys | Tethys | Tethys | 999999 |
-| 7352 | tetikus | tetikus | tetikus | 17768 |
-| 7353 | tetulang | tetulang | tulang rusuk | 25497 |
-| 7354 | thai | thai | thai | 4417 |
-| 7355 | Thales | Thales | Thales | 999999 |
-| 7356 | thebes | thebes | thebes | 22494 |
-| 7357 | Thespis | Thespis | Thespis | 999999 |
-| 7358 | thor | thor | thor | 7970 |
-| 7359 | Thorshavn | Thorshavn | Thorshavn | 999999 |
-| 7360 | Thunder Bay | Thunder Bay | Thunder Bay | 999999 |
-| 7361 | Thuringia | Thuringia | Thuringia | 999999 |
-| 7362 | tiada | tiada | tidak ada | 72 |
-| 7363 | tiba | tiba | tiba | 417 |
-| 7364 | tibet | tibet | tibet | 17770 |
-| 7365 | tidak | tidak | tidak | 33 |
-| 7366 | tidak tertanggung | tidak tertanggung | menjengkelkan | 999999 |
-| 7367 | Tidewater | Tidewater | Tidewater | 999999 |
-| 7368 | tidur | tidur | tidur | 196 |
-| 7369 | tiga | tiga | tiga | 181 |
-| 7370 | Tigris | Tigris | Sungai Tigris | 999999 |
-| 7371 | tikam | tikam | menusuk | 3826 |
-| 7372 | tikus | tikus | tikus | 1538 |
-| 7373 | tikus belanda | tikus belanda | tikus belanda | 999999 |
-| 7374 | tikus kesturi | tikus kesturi | tikus kesturi | 999999 |
-| 7375 | tikus rumah | tikus rumah | tikus rumah | 999999 |
-| 7376 | tilam | tilam | tilam | 7711 |
-| 7377 | tilde | tilde | tilde | 999999 |
-| 7378 | timba | timba | timba | 16818 |
-| 7379 | Timbuktu | Timbuktu | Timbuktu | 999999 |
-| 7380 | timbul | timbul | timbul | 2970 |
-| 7381 | timbunan | timbunan | timbunan | 9771 |
-| 7382 | Times Square | Times Square | Times Square | 999999 |
-| 7383 | Timgad | Timgad | Timgad | 999999 |
-| 7384 | Timimoun | Timimoun | Timimoun | 999999 |
-| 7385 | timor | timor | timor | 7084 |
-| 7386 | timothy | timothy | timothy | 10352 |
-| 7387 | timun | timun | timun | 10142 |
-| 7388 | timur | timur | timur | 892 |
-| 7389 | tin | tin | tin | 3573 |
-| 7390 | tinggi | tinggi | tinggi | 296 |
-| 7391 | tingkap | tingkap | jendela | 2971 |
-| 7392 | tinjauan | tinjauan | tinjauan | 11516 |
-| 7393 | tinju | tinju | tinju | 5757 |
-| 7394 | tipikal | tipikal | tipikal | 16514 |
-| 7395 | tipis | tipis | tipis | 7179 |
-| 7396 | tiram | tiram | tiram | 12892 |
-| 7397 | tiroiditis | tiroiditis | tiroiditis | 999999 |
-| 7398 | tirus | tirus | tirus | 27652 |
-| 7399 | tisu | tisu | tisu | 2402 |
-| 7400 | titan | titan | titan | 5871 |
-| 7401 | titanium | titanium | titanium | 11517 |
-| 7402 | titik | titik | payudara | 89 |
-| 7403 | titik lebur | titik lebur | titik lebur | 999999 |
-| 7404 | titus | titus | titus | 11086 |
-| 7405 | tiub | tiub | saluran | 5956 |
-| 7406 | tiup | tiup | meniup | 6380 |
-| 7407 | Tobago | Tobago | Tobago | 999999 |
-| 7408 | Tocqueville | Tocqueville | Tocqueville | 999999 |
-| 7409 | todak | todak | todak | 999999 |
-| 7410 | toko buku | toko buku | toko buku | 999999 |
-| 7411 | tokoh | tokoh | tokoh | 5251 |
-| 7412 | toksemia | toksemia | toksemia | 999999 |
-| 7413 | toksik | toksik | beracun | 10143 |
-| 7414 | toksikologi | toksikologi | toksikologi | 19430 |
-| 7415 | toksin | toksin | toksin | 10571 |
-| 7416 | tol | tol | tol | 2635 |
-| 7417 | tolakan | tolakan | tolakan | 19743 |
-| 7418 | toledo | toledo | toledo | 25499 |
-| 7419 | toluena | toluena | toluena | 999999 |
-| 7420 | Tom Sawyer | Tom Sawyer | Tom Sawyer | 999999 |
-| 7421 | tomato | tomato | tomat | 5758 |
-| 7422 | tombak | tombak | tombak | 6444 |
-| 7423 | tomboi | tomboi | tomboi | 999999 |
-| 7424 | tombol | tombol | tombol | 17603 |
-| 7425 | ton | ton | ton | 5408 |
-| 7426 | Tonegawa Susumu | Tonegawa Susumu | Tonegawa Susumu | 999999 |
-| 7427 | tong | tong | tong | 2445 |
-| 7428 | tonga | tonga | tonga | 7361 |
-| 7429 | tongkat | tongkat | tongkat | 4259 |
-| 7430 | topi | topi | topi | 3446 |
-| 7431 | torium | torium | torium | 999999 |
-| 7432 | tork | tork | torsi | 999999 |
-| 7433 | toronto | toronto | toronto | 23533 |
-| 7434 | torpedo | torpedo | torpedo | 9449 |
-| 7435 | Torquemada | Torquemada | Torquemada | 999999 |
-| 7436 | Torreon | Torreon | Torreon | 999999 |
-| 7437 | totalisator | totalisator | totalisator | 999999 |
-| 7438 | Toulon | Toulon | Toulon | 999999 |
-| 7439 | Toulouse | Toulouse | Toulouse | 999999 |
-| 7440 | Tourette | Tourette | Tourette | 999999 |
-| 7441 | tours | tours | tours | 21942 |
-| 7442 | Toyonaki | Toyonaki | Toyonaki | 999999 |
-| 7443 | trafik | trafik | lalu lintas | 3956 |
-| 7444 | tragedi | tragedi | tragedi | 3899 |
-| 7445 | trajektori | trajektori | jalan | 17771 |
-| 7446 | trakoma | trakoma | trakoma | 999999 |
-| 7447 | traktor | traktor | traktor | 13024 |
-| 7448 | trampolin | trampolin | trampolin | 24875 |
-| 7449 | transaksi | transaksi | transaksi | 6070 |
-| 7450 | Transcaucasia | Transcaucasia | Transcaucasia | 999999 |
-| 7451 | transformer | transformer | transformator | 12524 |
-| 7452 | transfusi | transfusi | transfusi | 999999 |
-| 7453 | transistor | transistor | transistor | 999999 |
-| 7454 | transmisi | transmisi | transmisi | 7436 |
-| 7455 | transpor | transpor | transpor | 999999 |
-| 7456 | Transvaal | Transvaal | Transvaal | 999999 |
-| 7457 | transylvania | transylvania | transilvania | 12394 |
-| 7458 | trauma | trauma | trauma | 4932 |
-| 7459 | Traverse City | Traverse City | Traverse City | 999999 |
-| 7460 | treler | treler | karavan | 9222 |
-| 7461 | trem | trem | trem | 20482 |
-| 7462 | Trentino-Alto Adige | Trentino-Alto Adige | Trentino-Alto Adige | 999999 |
-| 7463 | tri | tri | tiga | 7712 |
-| 7464 | trikotomi | trikotomi | trikotomi | 999999 |
-| 7465 | Trilby | Trilby | Trilby | 999999 |
-| 7466 | trilion | trilion | triliun | 15591 |
-| 7467 | trilogi | trilogi | trilogi | 999999 |
-| 7468 | trio | trio | trio | 14772 |
-| 7469 | trisula | trisula | trisula | 13898 |
-| 7470 | triton | triton | triton | 27676 |
-| 7471 | trojan | trojan | trojan | 15116 |
-| 7472 | trombon | trombon | trombon | 999999 |
-| 7473 | trombosis | trombosis | trombosis | 999999 |
-| 7474 | trombus | trombus | trombus | 999999 |
-| 7475 | trompet | trompet | trompet | 17275 |
-| 7476 | tropika | tropika | tropika | 15117 |
-| 7477 | tropisme | tropisme | tropisme | 999999 |
-| 7478 | tropopaus | tropopaus | tropopause | 999999 |
-| 7479 | troposfera | troposfera | troposfer | 999999 |
-| 7480 | tsunami | tsunami | tsunami | 10144 |
-| 7481 | tu | tu | itu | 56 |
-| 7482 | tua | tua | tua | 445 |
-| 7483 | tuan | tuan | tuan | 436 |
-| 7484 | tuanku | tuanku | kamu | 1378 |
-| 7485 | tuba | tuba | tuba | 24196 |
-| 7486 | tucson | tucson | tucson | 23537 |
-| 7487 | tuduhan | tuduhan | tuduhan | 1865 |
-| 7488 | tudung lampu | tudung lampu | tudung lampu | 999999 |
-| 7489 | tugasan | tugasan | tugas | 3447 |
-| 7490 | tuhut | tuhut | lutut | 82 |
-| 7491 | tuil | tuil | tuil | 16635 |
-| 7492 | tuju | tuju | tuju | 6792 |
-| 7493 | tujuh | tujuh | tujuh | 872 |
-| 7494 | tukang | tukang | tukang | 1866 |
-| 7495 | tukang cerita | tukang cerita | pencerita | 999999 |
-| 7496 | tukang daging | tukang daging | jagal | 999999 |
-| 7497 | tukang gerobak | tukang gerobak | masinis | 999999 |
-| 7498 | tukang hias | tukang hias | desainer | 999999 |
-| 7499 | tukang pukul | tukang pukul | tukang pukul | 999999 |
-| 7500 | tukang sihir | tukang sihir | ahli sihir | 999999 |
-| 7501 | tukang tadah | tukang tadah | tukang tadah | 999999 |
-| 7502 | tukang tenun | tukang tenun | penenun | 999999 |
-| 7503 | tukul | tukul | tukul | 10355 |
-| 7504 | tulang | tulang | tulang | 1169 |
-| 7505 | tulang daun | tulang daun | tulang daun | 999999 |
-| 7506 | tulang hasta | tulang hasta | ulna | 999999 |
-| 7507 | tulang pipi | tulang pipi | tulang pipi | 999999 |
-| 7508 | tulang rusuk | tulang rusuk | tulang rusuk | 999999 |
-| 7509 | tulang selangka | tulang selangka | tulang selangka | 999999 |
-| 7510 | tulang sulbi | tulang sulbi | tulang sulbi | 999999 |
-| 7511 | tulang tumit | tulang tumit | tulang tumit | 999999 |
-| 7512 | tulen | tulen | tulen | 3957 |
-| 7513 | tulis | tulis | tulis | 1063 |
-| 7514 | tulium | tulium | tulium | 999999 |
-| 7515 | tulus | tulus | tulus | 11793 |
-| 7516 | tumbuhan | tumbuhan | tumbuhan | 4498 |
-| 7517 | tumbukan | tumbukan | tumbukan | 11683 |
-| 7518 | tumit | tumit | tumit | 11993 |
-| 7519 | tumpahan | tumpahan | tumpahan | 12654 |
-| 7520 | tumpangan | tumpangan | tumpangan | 13748 |
-| 7521 | tumpat | tumpat | tumpat | 16523 |
-| 7522 | tumpuan | tumpuan | tumpuan | 2637 |
-| 7523 | tumpul | tumpul | tumpul | 11529 |
-| 7524 | tunang | tunang | tunang | 4342 |
-| 7525 | tundra | tundra | tundra | 22509 |
-| 7526 | tundun | tundun | tundun | 999999 |
-| 7527 | tunggakan | tunggakan | tunggakan | 24198 |
-| 7528 | tunggal | tunggal | tunggal | 2746 |
-| 7529 | tunggangan | tunggangan | tunggangan | 13464 |
-| 7530 | tunggu | tunggu | tunggu | 182 |
-| 7531 | tunggul | tunggul | tunggul | 10443 |
-| 7532 | Tunis | Tunis | Tunis | 999999 |
-| 7533 | tunisia | tunisia | tunisia | 25504 |
-| 7534 | tunjang | tunjang | tunjang | 13026 |
-| 7535 | tupai | tupai | tupai | 5503 |
-| 7536 | Tupelo | Tupelo | Tupelo | 999999 |
-| 7537 | turbin | turbin | turbin | 11794 |
-| 7538 | turi | turi | turi | 999999 |
-| 7539 | turki | turki | turki | 3388 |
-| 7540 | turun | turun | turun | 549 |
-| 7541 | turut-turutan | turut-turutan | turut-turutan | 999999 |
-| 7542 | Turutan Fourier | Turutan Fourier | Deret Fourier | 999999 |
-| 7543 | Tuskegee | Tuskegee | Tuskegee | 999999 |
-| 7544 | Tutankhamen | Tutankhamen | Tutankhamen | 999999 |
-| 7545 | tutorial | tutorial | tutorial | 9452 |
-| 7546 | Tutsi | Tutsi | Tutsi | 999999 |
-| 7547 | tutup | tutup | tutup | 424 |
-| 7548 | Tuxtla Gutierrez | Tuxtla Gutierrez | Tuxtla Gutierrez | 999999 |
-| 7549 | Twin Cities | Twin Cities | Twin Cities | 999999 |
-| 7550 | Twin Falls | Twin Falls | Twin Falls | 999999 |
-| 7551 | tyler | tyler | tyler | 6794 |
-| 7552 | U | U | U | 999999 |
-| 7553 | uap | uap | uap | 22510 |
-| 7554 | ubat | ubat | obat | 743 |
-| 7555 | ubat bius | ubat bius | bius | 999999 |
-| 7556 | ubat gigi | ubat gigi | pasta gigi | 999999 |
-| 7557 | ubi | ubi | ubi | 5872 |
-| 7558 | ubi-ubian | ubi-ubian | ubi | 999999 |
-| 7559 | ubun-ubun | ubun-ubun | ubun-ubun | 999999 |
-| 7560 | udang | udang | udang | 3225 |
-| 7561 | udara | udara | udara | 500 |
-| 7562 | Ufa | Ufa | Ufa | 999999 |
-| 7563 | ufti | ufti | ufti | 999999 |
-| 7564 | uganda | uganda | uganda | 19085 |
-| 7565 | ukiran | ukiran | ukiran | 9326 |
-| 7566 | ukraine | ukraine | ukraine | 11795 |
-| 7567 | ukulele | ukulele | ukulele | 999999 |
-| 7568 | ulangan | ulangan | ulangan | 6072 |
-| 7569 | ular | ular | ular | 1475 |
-| 7570 | Ular Kapak | Ular Kapak | Beludak | 999999 |
-| 7571 | ular sawa | ular sawa | ular sawa | 999999 |
-| 7572 | ular sawa rendam | ular sawa rendam | ular sawah | 999999 |
-| 7573 | Ular Tedung India | Ular Tedung India | Kobra India | 999999 |
-| 7574 | ulat | ulat | ulat | 5309 |
-| 7575 | ulna | ulna | ulna | 999999 |
-| 7576 | ulser | ulser | borok | 14179 |
-| 7577 | Ulster | Ulster | Ulster | 999999 |
-| 7578 | ultimatum | ultimatum | ultimatum | 21958 |
-| 7579 | ultrabunyi | ultrabunyi | ultrasonik | 999999 |
-| 7580 | ultrasonik | ultrasonik | ultrasonik | 999999 |
-| 7581 | ulup | ulup | ulup | 999999 |
-| 7582 | uma | uma | ibu | 27702 |
-| 7583 | umang-umang | umang-umang | umang-umang | 999999 |
-| 7584 | umbisi | umbisi | umbisi | 999999 |
-| 7585 | umbra | umbra | umbra | 999999 |
-| 7586 | ummah | ummah | ummah | 5504 |
-| 7587 | umph | umph | dinamisme | 999999 |
-| 7588 | undang-undang | undang-undang | undang-undang | 27823 |
-| 7589 | undian | undian | undian | 5960 |
-| 7590 | undur | undur | undur | 2490 |
-| 7591 | undur-undur | undur-undur | undur-undur | 999999 |
-| 7592 | unggas | unggas | burung | 46 |
-| 7593 | unggun api | unggun api | api unggun | 999999 |
-| 7594 | ungu | ungu | ungu | 4191 |
-| 7595 | unilateral | unilateral | unilateral | 999999 |
-| 7596 | uniseks | uniseks | uniseks | 999999 |
-| 7597 | unit | unit | unit | 839 |
-| 7598 | universitas | universitas | universitas | 8769 |
-| 7599 | universiti | universiti | universitas | 1128 |
-| 7600 | Universiti Chicago | Universiti Chicago | Universitas Chicago | 999999 |
-| 7601 | Universiti Columbia | Universiti Columbia | Universitas Columbia | 999999 |
-| 7602 | Universiti Harvard | Universiti Harvard | Universitas Harvard | 999999 |
-| 7603 | Unix | Unix | Unix | 999999 |
-| 7604 | unjuran | unjuran | unjuran | 20488 |
-| 7605 | unsur | unsur | unsur | 4500 |
-| 7606 | unta | unta | unta | 5020 |
-| 7607 | untuk | untuk | untuk | 7 |
-| 7608 | upahan | upahan | upahan | 5873 |
-| 7609 | upsilon | upsilon | upsilon | 999999 |
-| 7610 | ur | ur | ur | 9328 |
-| 7611 | uranium | uranium | uranium | 8478 |
-| 7612 | Urbana | Urbana | Urbana | 999999 |
-| 7613 | urea | urea | urea | 18577 |
-| 7614 | ureter | ureter | ureter | 999999 |
-| 7615 | uretra | uretra | uretra | 999999 |
-| 7616 | Urodela | Urodela | Salamander | 999999 |
-| 7617 | urologi | urologi | urologi | 999999 |
-| 7618 | Urticales | Urticales | Urticales | 999999 |
-| 7619 | urus setia | urus setia | sekretariat | 999999 |
-| 7620 | usaha | usaha | usaha | 559 |
-| 7621 | usus | usus | usus | 7181 |
-| 7622 | usus buntu | usus buntu | usus buntu | 999999 |
-| 7623 | usus kecil | usus kecil | usus halus | 999999 |
-| 7624 | utara | utara | utara | 660 |
-| 7625 | utopia | utopia | utopia | 24734 |
-| 7626 | Uttar Pradesh | Uttar Pradesh | Uttar Pradesh | 999999 |
-| 7627 | Vaduz | Vaduz | Vaduz | 999999 |
-| 7628 | vaksin | vaksin | vaksin | 3182 |
-| 7629 | vaksinasi | vaksinasi | vaksinasi | 27718 |
-| 7630 | vakum | vakum | vakum | 9147 |
-| 7631 | Valdosta | Valdosta | Valdosta | 999999 |
-| 7632 | valencia | valencia | valencia | 8368 |
-| 7633 | Valenciennes | Valenciennes | Valenciennes | 999999 |
-| 7634 | valensi | valensi | valensi | 999999 |
-| 7635 | valkyrie | valkyrie | valkyrie | 22515 |
-| 7636 | Valle D’Aosta | Valle D’Aosta | Valle D’Aosta | 999999 |
-| 7637 | Valparaiso | Valparaiso | Valparaiso | 999999 |
-| 7638 | vanadium | vanadium | vanadium | 999999 |
-| 7639 | variasi | variasi | variasi | 20490 |
-| 7640 | varna | varna | varna | 20491 |
-| 7641 | vasektomi | vasektomi | vasektomi | 999999 |
-| 7642 | vaselin | vaselin | vaselin | 999999 |
-| 7643 | VD | VD | penyakit kelamin | 999999 |
-| 7644 | vega | vega | vega | 10575 |
-| 7645 | vegetarian | vegetarian | vegetarian | 8566 |
-| 7646 | vektor | vektor | vektor | 16823 |
-| 7647 | Velazquez | Velazquez | Velazquez | 999999 |
-| 7648 | venezuela | venezuela | venezuela | 21962 |
-| 7649 | venice | venice | venice | 7439 |
-| 7650 | verbal | verbal | verbal | 21965 |
-| 7651 | Verona | Verona | Verona | 999999 |
-| 7652 | versailles | versailles | versailles | 25515 |
-| 7653 | versi | versi | versi | 2789 |
-| 7654 | verso | verso | verso | 999999 |
-| 7655 | veteran | veteran | veteran | 6574 |
-| 7656 | veterinar | veterinar | dokter hewan | 21967 |
-| 7657 | veto | veto | veto | 21968 |
-| 7658 | Viborg | Viborg | Viborg | 999999 |
-| 7659 | Vicente Lopez | Vicente Lopez | Vicente Lopez | 999999 |
-| 7660 | Vichy | Vichy | Vichy | 999999 |
-| 7661 | Vicksburg | Vicksburg | Vicksburg | 999999 |
-| 7662 | victoria | victoria | victoria | 4501 |
-| 7663 | Victoria Land | Victoria Land | Victoria Land | 999999 |
-| 7664 | Vidalia | Vidalia | Vidalia | 999999 |
-| 7665 | Vienne | Vienne | Vienne | 999999 |
-| 7666 | Vientiane | Vientiane | Vientiane | 999999 |
-| 7667 | vietnam | vietnam | vietnam | 4419 |
-| 7668 | viking | viking | viking | 5875 |
-| 7669 | vila | vila | vila | 13755 |
-| 7670 | vinil | vinil | vinil | 999999 |
-| 7671 | violet | violet | violet | 9906 |
-| 7672 | vip | vip | pembesar | 7978 |
-| 7673 | Virginia Beach | Virginia Beach | Virginia Beach | 999999 |
-| 7674 | virgo | virgo | virgo | 14786 |
-| 7675 | virologi | virologi | virologi | 999999 |
-| 7676 | virus | virus | virus | 1150 |
-| 7677 | Vladivostok | Vladivostok | Vladivostok | 999999 |
-| 7678 | Vlaminck | Vlaminck | Vlaminck | 999999 |
-| 7679 | vodka | vodka | vodka | 19093 |
-| 7680 | voli | voli | voli | 22108 |
-| 7681 | volt | volt | volt | 11685 |
-| 7682 | vulkanologi | vulkanologi | vulkanologi | 999999 |
-| 7683 | vulva | vulva | vulva | 999999 |
-| 7684 | wabak | wabak | pandemik | 3085 |
-| 7685 | Waco | Waco | Waco | 999999 |
-| 7686 | Wagram | Wagram | Wagram | 999999 |
-| 7687 | wah | wah | wah | 1000 |
-| 7688 | wahai | wahai | wahai | 1476 |
-| 7689 | wahana | wahana | wahana | 21977 |
-| 7690 | wahyu | wahyu | wahyu | 5412 |
-| 7691 | Waikiki | Waikiki | Waikiki | 999999 |
-| 7692 | wajib | wajib | wajib | 2359 |
-| 7693 | wakil | wakil | wakil | 1598 |
-| 7694 | waktu | waktu | waktu | 219 |
-| 7695 | waktu maghrib | waktu maghrib | senja | 999999 |
-| 7696 | walabi | walabi | walabi | 999999 |
-| 7697 | wali | wali | wali | 5694 |
-| 7698 | wali kota | wali kota | wali kota | 999999 |
-| 7699 | Walkman | Walkman | Walkman | 999999 |
-| 7700 | Wall Street | Wall Street | Wall Street | 999999 |
-| 7701 | Walla Walla | Walla Walla | Walla Walla | 999999 |
-| 7702 | Wallenstein | Wallenstein | Wallenstein | 999999 |
-| 7703 | Walloon | Walloon | Walloon | 999999 |
-| 7704 | walrus | walrus | duyung | 999999 |
-| 7705 | Walter Mitty | Walter Mitty | Walter Mitty | 999999 |
-| 7706 | wang | wang | uang | 468 |
-| 7707 | wang perlindungan | wang perlindungan | perlindungan | 999999 |
-| 7708 | wang pokok | wang pokok | modal | 999999 |
-| 7709 | wanita | wanita | wanita | 124 |
-| 7710 | wap | wap | uap | 8481 |
-| 7711 | warna coklat | warna coklat | perang | 999999 |
-| 7712 | warna pastel | warna pastel | pastel | 999999 |
-| 7713 | warta | warta | warta | 10870 |
-| 7714 | waru | waru | waru | 999999 |
-| 7715 | wasap | wasap | asap | 22109 |
-| 7716 | wasit | wasit | wasit | 27740 |
-| 7717 | Wassermann | Wassermann | Wassermann | 999999 |
-| 7718 | Waterbury | Waterbury | Waterbury | 999999 |
-| 7719 | waterloo | waterloo | waterloo | 20127 |
-| 7720 | watt | watt | watt | 12411 |
-| 7721 | Wausau | Wausau | Wausau | 999999 |
-| 7722 | wawasan | wawasan | wawasan | 4671 |
-| 7723 | wazir | wazir | wazir | 999999 |
-| 7724 | Weimar | Weimar | Weimar | 999999 |
-| 7725 | wembley | wembley | wembley | 19096 |
-| 7726 | wessex | wessex | wessex | 13759 |
-| 7727 | West Coast | West Coast | West Coast | 999999 |
-| 7728 | West Country | West Country | West Country | 999999 |
-| 7729 | West End | West End | West End | 999999 |
-| 7730 | West Malaysia | West Malaysia | West Malaysia | 999999 |
-| 7731 | Westminster Abbey | Westminster Abbey | Westminster Abbey | 999999 |
-| 7732 | Wheeling | Wheeling | Wheeling | 999999 |
-| 7733 | Wichita Falls | Wichita Falls | Wichita Falls | 999999 |
-| 7734 | Wiesbaden | Wiesbaden | Wiesbaden | 999999 |
-| 7735 | wig | wig | wig | 27753 |
-| 7736 | wilayah | wilayah | wilayah | 759 |
-| 7737 | Wilayah Arequipa | Wilayah Arequipa | Arequipa | 999999 |
-| 7738 | Wilayah Hunan | Wilayah Hunan | Hunan | 999999 |
-| 7739 | Wilayah Persekutuan Putrajaya | Wilayah Persekutuan Putrajaya | Putrajaya | 999999 |
-| 7740 | Wilayah Tidak Diketahui | Wilayah Tidak Diketahui | Wilayah Tidak Dikenal | 999999 |
-| 7741 | Wilayah Yunan | Wilayah Yunan | Yunnan | 999999 |
-| 7742 | Wilkes Land | Wilkes Land | Wilkes Land | 999999 |
-| 7743 | Willebrand | Willebrand | Willebrand | 999999 |
-| 7744 | William I | William I | William I | 999999 |
-| 7745 | William Rufus | William Rufus | William Rufus | 999999 |
-| 7746 | Williamstown | Williamstown | Williamstown | 999999 |
-| 7747 | winchester | winchester | winchester | 9774 |
-| 7748 | Windhoek | Windhoek | Windhoek | 999999 |
-| 7749 | Windsor | Windsor | Windsor | 999999 |
-| 7750 | wirawati | wirawati | heroin | 22528 |
-| 7751 | wisel | wisel | peluit | 15269 |
-| 7752 | wiski | wiski | wiski | 20498 |
-| 7753 | World Trade Center | World Trade Center | World Trade Center | 999999 |
-| 7754 | wortel | wortel | wortel | 27762 |
-| 7755 | WTO | WTO | Organisasi Perdagangan Dunia | 999999 |
-| 7756 | Wuhan | Wuhan | Wuhan | 999999 |
-| 7757 | Wykeham | Wykeham | Wykeham | 999999 |
-| 7758 | xenofobia | xenofobia | xenofobia | 999999 |
-| 7759 | xenon | xenon | xenon | 999999 |
-| 7760 | Xenophanes | Xenophanes | Xenophanes | 999999 |
-| 7761 | xerofit | xerofit | xerofit | 999999 |
-| 7762 | Xerxes I | Xerxes I | Xerxes I | 999999 |
-| 7763 | xilem | xilem | xilem | 999999 |
-| 7764 | xilosa | xilosa | xilosa | 999999 |
-| 7765 | yah | yah | ayah | 1911 |
-| 7766 | Yahoo | Yahoo | Yahoo | 999999 |
-| 7767 | yahudi | yahudi | yahudi | 1797 |
-| 7768 | Yakima | Yakima | Yakima | 999999 |
-| 7769 | yakin | yakin | yakin | 823 |
-| 7770 | yakni | yakni | yakni | 3576 |
-| 7771 | Yalta | Yalta | Yalta | 999999 |
-| 7772 | Yamoussukro | Yamoussukro | Yamoussukro | 999999 |
-| 7773 | yang | yang | yang | 1 |
-| 7774 | Yaounde | Yaounde | Yaounde | 999999 |
-| 7775 | yaum | yaum | hari | 999999 |
-| 7776 | yeremia | yeremia | kitab yeremia | 25019 |
-| 7777 | yis | yis | ragi | 20854 |
-| 7778 | yoga | yoga | yoga | 6446 |
-| 7779 | yogi | yogi | yogi | 13611 |
-| 7780 | Yokohama | Yokohama | Yokohama | 999999 |
-| 7781 | Yom Kippur | Yom Kippur | Yom Kippur | 999999 |
-| 7782 | york | york | york, inggris | 802 |
-| 7783 | Yorkshire | Yorkshire | Yorkshire | 999999 |
-| 7784 | yorktown | yorktown | yorktown | 20503 |
-| 7785 | Yucatan | Yucatan | Yucatan | 999999 |
-| 7786 | Yule | Yule | Yule | 999999 |
-| 7787 | Yuma | Yuma | Yuma | 999999 |
-| 7788 | Yunan | Yunan | Yunnan | 999999 |
-| 7789 | Yunnan | Yunnan | Yunnan | 999999 |
-| 7790 | Zabrze | Zabrze | Zabrze | 999999 |
-| 7791 | Zagreb | Zagreb | Zagreb | 999999 |
-| 7792 | zaitun | zaitun | zaitun | 11542 |
-| 7793 | zaman air batu | zaman air batu | zaman es | 999999 |
-| 7794 | zaman purbakala | zaman purbakala | purba | 999999 |
-| 7795 | zambia | zambia | zambia | 14795 |
-| 7796 | zamrud | zamrud | zamrud | 17504 |
-| 7797 | Zanzibar | Zanzibar | Zanzibar | 999999 |
-| 7798 | Zaria | Zaria | Zaria | 999999 |
-| 7799 | zat | zat | zat | 5880 |
-| 7800 | zebra | zebra | zebra | 15845 |
-| 7801 | Zeppelin | Zeppelin | Zeppelin | 999999 |
-| 7802 | zeta | zeta | zeta | 15438 |
-| 7803 | zeus | zeus | zeus | 8071 |
-| 7804 | zigot | zigot | zigot | 999999 |
-| 7805 | zimase | zimase | zimase | 999999 |
-| 7806 | zirkonium | zirkonium | zirkonium | 999999 |
-| 7807 | ziter | ziter | ziter | 999999 |
-| 7808 | zodiak | zodiak | zodiak | 13485 |
-| 7809 | Zomba | Zomba | Zomba | 999999 |
-| 7810 | zon | zon | daerah | 1980 |
-| 7811 | zoo | zoo | kebun binatang | 4751 |
-| 7812 | zoofit | zoofit | zoofit | 999999 |
-| 7813 | zoofobia | zoofobia | zoofobia | 999999 |
-| 7814 | zoonosis | zoonosis | zoonosis | 999999 |
-| 7815 | zuhal | zuhal | saturnus | 13486 |
-| 7816 | zuhrah | zuhrah | venus | 27801 |
-| 7817 | zurich | zurich | zurich | 9332 |
+| 3497 | kupu-kupu | kupu-kupu | kupu-kupu | 999999 |
+| 3498 | kurang | kurang | kurang | 370 |
+| 3499 | kurap | kurap | kurap | 21432 |
+| 3500 | kurator | kurator | kurator | 13827 |
+| 3501 | Kurdish | Kurdish | Kurdi | 999999 |
+| 3502 | Kurdistan | Kurdistan | Kurdistan | 999999 |
+| 3503 | kurikulum | kurikulum | kurikulum | 9040 |
+| 3504 | kurium | kurium | kurium | 999999 |
+| 3505 | kursi | kursi | kursi | 6905 |
+| 3506 | Kursk | Kursk | Kursk | 999999 |
+| 3507 | kursor | kursor | kursor | 999999 |
+| 3508 | kurungan | kurungan | kurungan | 4149 |
+| 3509 | kurus | kurus | kurus | 3609 |
+| 3510 | kusyen | kusyen | bantal | 23347 |
+| 3511 | kutil | kutil | kutil | 999999 |
+| 3512 | kutu | kutu | kutu | 6125 |
+| 3513 | kutub | kutub | kutub | 5726 |
+| 3514 | kutubkhanah | kutubkhanah | perpustakaan | 999999 |
+| 3515 | kuyuk | kuyuk | anjing | 999999 |
+| 3516 | Kwangju | Kwangju | Kwangju | 999999 |
+| 3517 | kyoto | kyoto | kyoto | 13241 |
+| 3518 | kyushu | kyushu | kyushu | 22296 |
+| 3519 | la | la | la | 247 |
+| 3520 | La Crosse | La Crosse | La Crosse | 999999 |
+| 3521 | La Fontaine | La Fontaine | La Fontaine | 999999 |
+| 3522 | La Rochefoucauld | La Rochefoucauld | La Rochefoucauld | 999999 |
+| 3523 | La Spezia | La Spezia | La Spezia | 999999 |
+| 3524 | La Tour | La Tour | La Tour | 999999 |
+| 3525 | label | label | label | 4617 |
+| 3526 | laberang | laberang | laberang | 999999 |
+| 3527 | labial | labial | labial | 999999 |
+| 3528 | labirin | labirin | labirin | 18173 |
+| 3529 | labu | labu | labu | 6220 |
+| 3530 | laci | laci | laci | 6320 |
+| 3531 | lada | lada | lada | 6416 |
+| 3532 | ladam | ladam | ladam | 25270 |
+| 3533 | ladu | ladu | ladu | 12963 |
+| 3534 | ladung | ladung | ladung | 999999 |
+| 3535 | lagak | lagak | lagak | 14563 |
+| 3536 | lagi | lagi | lagi | 25 |
+| 3537 | Lagomorpha | Lagomorpha | Lagomorpha | 999999 |
+| 3538 | lagos | lagos | lagos | 13243 |
+| 3539 | lagu | lagu | lagu | 120 |
+| 3540 | lagu rakyat | lagu rakyat | musik rakyat | 999999 |
+| 3541 | lagun | lagun | laguna | 999999 |
+| 3542 | lahir | lahir | lahir | 533 |
+| 3543 | lahore | lahore | lahore | 12476 |
+| 3544 | lain | lain | lain | 55 |
+| 3545 | lakan | lakan | sakhlat | 999999 |
+| 3546 | lakaran | lakaran | lukisan | 7265 |
+| 3547 | laki-laki | laki-laki | lelaki | 37 |
+| 3548 | lakon | lakon | lakon | 16201 |
+| 3549 | lakon layar | lakon layar | skenario | 999999 |
+| 3550 | lakonan | lakonan | permainan | 1490 |
+| 3551 | laktasi | laktasi | laktasi | 999999 |
+| 3552 | laktosa | laktosa | laktosa | 23982 |
+| 3553 | laku | laku | laku | 1959 |
+| 3554 | lalai | lalai | lalai | 9205 |
+| 3555 | lalat | lalat | lalat | 3991 |
+| 3556 | lalat rumah | lalat rumah | lalat | 999999 |
+| 3557 | lali | lali | lali | 11622 |
+| 3558 | lalim | lalim | lalim | 999999 |
+| 3559 | laluan | laluan | laluan | 641 |
+| 3560 | lam | lam | lam | 4804 |
+| 3561 | lama | lama | lama | 115 |
+| 3562 | laman | laman | jarak | 1924 |
+| 3563 | Lamarck | Lamarck | Lamarck | 999999 |
+| 3564 | lambaian | lambaian | lambaian | 19990 |
+| 3565 | lambang | lambang | lambang | 4973 |
+| 3566 | lambat | lambat | lambat | 926 |
+| 3567 | lambung | lambung | lambung | 13245 |
+| 3568 | Lamiaceae | Lamiaceae | Lamiaceae | 999999 |
+| 3569 | lampin | lampin | lampin | 23723 |
+| 3570 | lampiran | lampiran | lampiran | 12588 |
+| 3571 | lampu | lampu | lampu | 844 |
+| 3572 | lampu kalimantang | lampu kalimantang | lampu neon | 999999 |
+| 3573 | lampu neon | lampu neon | lampu neon | 999999 |
+| 3574 | lampu pendarfluor | lampu pendarfluor | lampu neon | 999999 |
+| 3575 | lampu picit | lampu picit | senter | 999999 |
+| 3576 | lamun | lamun | lamun | 999999 |
+| 3577 | lancang | lancang | lancang | 15338 |
+| 3578 | lancar | lancar | lancar | 1331 |
+| 3579 | Lancashire | Lancashire | Lancashire | 999999 |
+| 3580 | landak | landak | landak | 13246 |
+| 3581 | landak laut | landak laut | bulu babi | 999999 |
+| 3582 | landasan | landasan | landasan | 2039 |
+| 3583 | landasan terbang | landasan terbang | makadam | 999999 |
+| 3584 | lander | lander | lander | 24535 |
+| 3585 | landskap | landskap | pemandangan | 25274 |
+| 3586 | langau | langau | langau | 999999 |
+| 3587 | langganan | langganan | langganan | 26652 |
+| 3588 | langgeng | langgeng | langgeng | 999999 |
+| 3589 | langit | langit | langit | 1047 |
+| 3590 | langkah | langkah | langkah | 750 |
+| 3591 | langking | langking | hitam | 999999 |
+| 3592 | langsir | langsir | langsir | 9388 |
+| 3593 | Languedoc-Roussillon | Languedoc-Roussillon | Languedoc-Roussillon | 999999 |
+| 3594 | lanjut | lanjut | lanjut | 1640 |
+| 3595 | lanset | lanset | lanset | 999999 |
+| 3596 | lantai | lantai | lantai | 2512 |
+| 3597 | lantanum | lantanum | lantanum | 999999 |
+| 3598 | lantik | lantik | lantik | 11026 |
+| 3599 | lao | lao | lao | 14101 |
+| 3600 | Laocoon | Laocoon | Laocoon | 999999 |
+| 3601 | lapan | lapan | delapan | 1210 |
+| 3602 | lapangan | lapangan | lapangan | 1048 |
+| 3603 | lapangan bola | lapangan bola | lapangan bola | 999999 |
+| 3604 | Lapangan Terbang Blagnac | Lapangan Terbang Blagnac | Toulouse | 999999 |
+| 3605 | lapel | lapel | lapel | 999999 |
+| 3606 | lapik | lapik | lapik | 16921 |
+| 3607 | lapisan | lapisan | lapisan | 3786 |
+| 3608 | Laplace | Laplace | Laplace | 999999 |
+| 3609 | laporan | laporan | laporan | 737 |
+| 3610 | lapuk | lapuk | tua | 9279 |
+| 3611 | Laramie | Laramie | Laramie | 999999 |
+| 3612 | larangan | larangan | larangan | 3787 |
+| 3613 | laras | laras | laras | 11027 |
+| 3614 | larat | larat | larat | 9843 |
+| 3615 | largo | largo | largo | 999999 |
+| 3616 | lari | lari | lari | 455 |
+| 3617 | laringitis | laringitis | laringitis | 999999 |
+| 3618 | larutan | larutan | larutan | 23986 |
+| 3619 | larva | larva | larva | 26658 |
+| 3620 | las | las | las | 5632 |
+| 3621 | Las Cruces | Las Cruces | Las Cruces | 999999 |
+| 3622 | laser | laser | laser | 3861 |
+| 3623 | lat | lat | lat | 8256 |
+| 3624 | latar | latar | latar | 4065 |
+| 3625 | laten | laten | laten | 999999 |
+| 3626 | lateral | lateral | lateral | 999999 |
+| 3627 | Lateran | Lateran | Lateran | 999999 |
+| 3628 | latih tubi | latih tubi | latihan | 999999 |
+| 3629 | latitud | latitud | garis lintang | 14102 |
+| 3630 | Latvia | Latvia | Latvia | 999999 |
+| 3631 | lauk | lauk | lauk | 8812 |
+| 3632 | laungan | laungan | teriakan | 19991 |
+| 3633 | Lausanne | Lausanne | Lausanne | 999999 |
+| 3634 | Lausanne, Switzerland | Lausanne, Switzerland | Lausanne | 999999 |
+| 3635 | laut | laut | laut | 525 |
+| 3636 | Laut Adriatik | Laut Adriatik | Laut Adriatik | 999999 |
+| 3637 | Laut Andaman | Laut Andaman | Laut Andaman | 999999 |
+| 3638 | Laut Azov | Laut Azov | Laut Azov | 999999 |
+| 3639 | Laut Baltik | Laut Baltik | Laut Baltik | 999999 |
+| 3640 | Laut Hitam | Laut Hitam | Laut Hitam | 999999 |
+| 3641 | Laut Ionia | Laut Ionia | Laut Ionia | 999999 |
+| 3642 | Laut Ireland | Laut Ireland | Laut Irlandia | 999999 |
+| 3643 | Laut Kaspia | Laut Kaspia | Laut Kaspia | 999999 |
+| 3644 | Laut Kuning | Laut Kuning | Laut Kuning | 999999 |
+| 3645 | Laut Laptev | Laut Laptev | Laut Laptev | 999999 |
+| 3646 | Laut Mati | Laut Mati | Laut Mati | 999999 |
+| 3647 | Laut Okhotsk | Laut Okhotsk | Laut Okhotsk | 999999 |
+| 3648 | Laut Putih | Laut Putih | Laut Putih | 999999 |
+| 3649 | Laut Tasman | Laut Tasman | Laut Tasman | 999999 |
+| 3650 | Laut Utara | Laut Utara | Laut Utara | 999999 |
+| 3651 | lautan | lautan | lautan | 1007 |
+| 3652 | lavender | lavender | lavender | 18176 |
+| 3653 | lawan | lawan | lawan | 628 |
+| 3654 | lawrence | lawrence | lawrence | 3993 |
+| 3655 | lawrensium | lawrensium | lawrensium | 999999 |
+| 3656 | Lawton | Lawton | Lawton | 999999 |
+| 3657 | layu | layu | layu | 12589 |
+| 3658 | lazarus | lazarus | lazarus | 11028 |
+| 3659 | lazimnya | lazimnya | biasanya | 8416 |
+| 3660 | lb | lb | paun | 999999 |
+| 3661 | Le Duc Tho | Le Duc Tho | Le Duc Tho | 999999 |
+| 3662 | Le Havre | Le Havre | Le Havre | 999999 |
+| 3663 | lebah | lebah | lebah | 2998 |
+| 3664 | lebar | lebar | lebar | 3207 |
+| 3665 | lebih | lebih | lebih | 41 |
+| 3666 | leftenan jeneral | leftenan jeneral | letnan jenderal | 999999 |
+| 3667 | legap | legap | legap | 999999 |
+| 3668 | legum | legum | legum | 999999 |
+| 3669 | legung | legung | legung | 999999 |
+| 3670 | leher | leher | leher | 2245 |
+| 3671 | leher baju | leher baju | leher baju | 999999 |
+| 3672 | leher botol | leher botol | leher botol | 999999 |
+| 3673 | leicester | leicester | leicester | 8260 |
+| 3674 | leipzig | leipzig | leipzig | 18179 |
+| 3675 | lejar | lejar | lejar | 26670 |
+| 3676 | leksem | leksem | leksem | 999999 |
+| 3677 | leksikografi | leksikografi | leksikografi | 999999 |
+| 3678 | leksis | leksis | leksis | 999999 |
+| 3679 | lekuk | lekuk | lekuk | 23354 |
+| 3680 | lelabu | lelabu | labu | 999999 |
+| 3681 | lelaki | lelaki | pria | 71 |
+| 3682 | lemah | lemah | lemah | 1076 |
+| 3683 | lemak | lemak | lemak | 1814 |
+| 3684 | lembah | lembah | lembah | 2819 |
+| 3685 | lembap | lembap | lembap | 4806 |
+| 3686 | lembar | lembar | lembar | 15749 |
+| 3687 | lembing | lembing | lembing | 4895 |
+| 3688 | lembu | lembu | sapi | 1409 |
+| 3689 | Lembu Apis | Lembu Apis | Apis | 999999 |
+| 3690 | lembu daging | lembu daging | sapi | 999999 |
+| 3691 | lembu kasi | lembu kasi | lembu kasi | 999999 |
+| 3692 | lembur | lembur | lembur | 999999 |
+| 3693 | lembut | lembut | lembut | 1460 |
+| 3694 | lemur | lemur | lemur | 999999 |
+| 3695 | lencana | lencana | lencana | 2935 |
+| 3696 | lendir | lendir | lendir | 14871 |
+| 3697 | lengai | lengai | lengai | 21452 |
+| 3698 | lengan bawah | lengan bawah | lengan bawah | 999999 |
+| 3699 | lenggang | lenggang | lenggang | 17401 |
+| 3700 | lengkap | lengkap | lengkap | 1995 |
+| 3701 | lengket | lengket | lengket | 999999 |
+| 3702 | lengkuas | lengkuas | lengkuas | 999999 |
+| 3703 | lengkungan | lengkungan | lengkungan | 20353 |
+| 3704 | leo | leo | leo | 3545 |
+| 3705 | leon | leon | leon | 5462 |
+| 3706 | leonardo | leonardo | leonardo | 13250 |
+| 3707 | Leonberg | Leonberg | Leonberg | 999999 |
+| 3708 | leonidas | leonidas | leonidas | 20354 |
+| 3709 | lepa | lepa | lepa | 12208 |
+| 3710 | lepas | lepas | lepas | 311 |
+| 3711 | leper | leper | leper | 24543 |
+| 3712 | lereng | lereng | lereng | 18732 |
+| 3713 | lesbian | lesbian | lesbian | 8813 |
+| 3714 | lesen | lesen | kebebasan | 1674 |
+| 3715 | Lesseps | Lesseps | Lesseps | 999999 |
+| 3716 | lesu | lesu | lesu | 16596 |
+| 3717 | lesung | lesung | lesung | 14569 |
+| 3718 | leter | leter | leter | 999999 |
+| 3719 | letjen | letjen | letnan jenderal | 999999 |
+| 3720 | letkol | letkol | letnan kolonel | 13677 |
+| 3721 | letup-letup | letup-letup | letup-letup | 999999 |
+| 3722 | leukemia | leukemia | leukemia | 17702 |
+| 3723 | leukoma | leukoma | leukoma | 999999 |
+| 3724 | Levant | Levant | Levant | 999999 |
+| 3725 | levi | levi | cukai | 999999 |
+| 3726 | lewat | lewat | lewat | 1388 |
+| 3727 | lexington | lexington | lexington | 24545 |
+| 3728 | Lhotse | Lhotse | Lhotse | 999999 |
+| 3729 | Li Po | Li Po | Li Po | 999999 |
+| 3730 | liar | liar | liar | 1430 |
+| 3731 | libel | libel | fitnah | 999999 |
+| 3732 | liberal | liberal | liberal | 14571 |
+| 3733 | liberalisme | liberalisme | liberalisme | 9044 |
+| 3734 | Liberia | Liberia | Liberia | 999999 |
+| 3735 | libido | libido | libido | 999999 |
+| 3736 | libra | libra | libra | 15521 |
+| 3737 | Libreville | Libreville | Libreville | 999999 |
+| 3738 | liburan | liburan | liburan | 10192 |
+| 3739 | libya | libya | libya | 8261 |
+| 3740 | licin | licin | licin | 4618 |
+| 3741 | lidah | lidah | lidah | 3052 |
+| 3742 | lidah buaya | lidah buaya | lidah buaya | 999999 |
+| 3743 | lidah jin | lidah jin | lidah jin | 999999 |
+| 3744 | Liechtenstein | Liechtenstein | Liechtenstein | 999999 |
+| 3745 | Liepaja | Liepaja | Liepaja | 999999 |
+| 3746 | liga | liga | liga | 818 |
+| 3747 | ligamen | ligamen | ligamen | 23991 |
+| 3748 | lignin | lignin | lignin | 999999 |
+| 3749 | lignit | lignit | lignit | 999999 |
+| 3750 | Liguria | Liguria | Liguria | 999999 |
+| 3751 | lihat | lihat | lihat | 70 |
+| 3752 | lilitan | lilitan | lilitan | 26686 |
+| 3753 | Lille | Lille | Lille | 999999 |
+| 3754 | Lilongwe | Lilongwe | Lilongwe | 999999 |
+| 3755 | lima | lima | lima | 363 |
+| 3756 | limas | limas | limas | 999999 |
+| 3757 | limau bali | limau bali | jeruk bali | 999999 |
+| 3758 | Limeira | Limeira | Limeira | 999999 |
+| 3759 | limerik | limerik | seloka | 999999 |
+| 3760 | limfa | limfa | limfa | 999999 |
+| 3761 | limfoma | limfoma | limfoma | 13830 |
+| 3762 | limfosit | limfosit | limfosit | 999999 |
+| 3763 | limnologi | limnologi | limnologi | 999999 |
+| 3764 | limousin | limousin | limusin | 24546 |
+| 3765 | limpa | limpa | limpa | 16214 |
+| 3766 | limpahan | limpahan | limpahan | 18187 |
+| 3767 | lin | lin | lin | 5822 |
+| 3768 | lincoln | lincoln | lincoln | 3669 |
+| 3769 | Linear A | Linear A | Linear A | 999999 |
+| 3770 | Linear B | Linear B | Linear B | 999999 |
+| 3771 | linen | linen | linen | 25280 |
+| 3772 | Ling Pao | Ling Pao | Ling Pao | 999999 |
+| 3773 | lingga | lingga | lingga | 21461 |
+| 3774 | Lingkaran Kuiper | Lingkaran Kuiper | Sabuk Kuiper | 999999 |
+| 3775 | lingkungan | lingkungan | lingkungan | 4233 |
+| 3776 | lingsa | lingsa | lingsa | 999999 |
+| 3777 | linguistik | linguistik | linguistik | 21462 |
+| 3778 | lino | lino | linoleum | 999999 |
+| 3779 | linoleum | linoleum | linoleum | 999999 |
+| 3780 | lintah | lintah | lintah | 9392 |
+| 3781 | lintasan | lintasan | lintasan | 11126 |
+| 3782 | Linux | Linux | Linux | 999999 |
+| 3783 | lipan | lipan | lipan | 15522 |
+| 3784 | lipas | lipas | lipas | 8034 |
+| 3785 | lipatan | lipatan | lipatan | 9045 |
+| 3786 | lipid | lipid | lipid | 999999 |
+| 3787 | lipoprotein | lipoprotein | lipoprotein | 999999 |
+| 3788 | lirik | lirik | lirik | 1491 |
+| 3789 | liris | liris | liris | 999999 |
+| 3790 | lisan | lisan | lisan | 2880 |
+| 3791 | Lisianthus | Lisianthus | Lishianthus | 999999 |
+| 3792 | litar pintas | litar pintas | korsleting | 999999 |
+| 3793 | liter | liter | liter | 7267 |
+| 3794 | literasi | literasi | melek aksara | 21465 |
+| 3795 | litigan | litigan | pendakwa | 999999 |
+| 3796 | litigasi | litigasi | dakwaan | 999999 |
+| 3797 | litium | litium | litium | 23358 |
+| 3798 | litotes | litotes | litotes | 999999 |
+| 3799 | Little John | Little John | Little John | 999999 |
+| 3800 | Little Rock | Little Rock | Little Rock | 999999 |
+| 3801 | Little Rock, Arkansas | Little Rock, Arkansas | Little Rock | 999999 |
+| 3802 | Livonia | Livonia | Livonia | 999999 |
+| 3803 | Ljubljana | Ljubljana | Ljubljana | 999999 |
+| 3804 | lobak | lobak | lobak | 5464 |
+| 3805 | Lobito | Lobito | Lobito | 999999 |
+| 3806 | Lodz | Lodz | Lodz | 999999 |
+| 3807 | logamaya | logamaya | maya | 999999 |
+| 3808 | loghat | loghat | dialek | 3863 |
+| 3809 | logik | logik | koheren | 3670 |
+| 3810 | logistik | logistik | logistik | 11342 |
+| 3811 | Logrono | Logrono | Logrono | 999999 |
+| 3812 | lokasi | lokasi | lokasi | 709 |
+| 3813 | lokio | lokio | lokio | 999999 |
+| 3814 | lokomotif | lokomotif | lokomotif | 24547 |
+| 3815 | lolongan | lolongan | raungan | 26692 |
+| 3816 | Lome | Lome | Lome | 999999 |
+| 3817 | lompang | lompang | gersang | 26693 |
+| 3818 | lompat kijang | lompat kijang | lompat kijang | 999999 |
+| 3819 | london | london | london | 845 |
+| 3820 | Long Island | Long Island | Long Island | 999999 |
+| 3821 | longitud | longitud | membujur | 13833 |
+| 3822 | longkang | longkang | parit | 7147 |
+| 3823 | lori | lori | lori | 2936 |
+| 3824 | lorong | lorong | lorong | 2078 |
+| 3825 | Los Alamos | Los Alamos | Los Alamos | 999999 |
+| 3826 | Los Angeles | Los Angeles | Los Angeles | 999999 |
+| 3827 | loteri | loteri | undian | 12729 |
+| 3828 | Lothian Region | Lothian Region | Lothian Region | 999999 |
+| 3829 | lotong | lotong | hitam | 176 |
+| 3830 | Louis I | Louis I | Louis I | 999999 |
+| 3831 | Louis V | Louis V | Louis V | 999999 |
+| 3832 | Louis X | Louis X | Louis X | 999999 |
+| 3833 | Louisiana Purchase | Louisiana Purchase | Louisiana Purchase | 999999 |
+| 3834 | Low Countries | Low Countries | Low Countries | 999999 |
+| 3835 | Loxodonta | Loxodonta | Gajah Afrika | 999999 |
+| 3836 | lu | lu | kamu | 3671 |
+| 3837 | Luanda | Luanda | Luanda | 999999 |
+| 3838 | luar | luar | luar | 147 |
+| 3839 | luas | luas | luas | 1960 |
+| 3840 | lubang | lubang | lubang | 1614 |
+| 3841 | lubang butang | lubang butang | lubang kancing | 999999 |
+| 3842 | lubang hidung | lubang hidung | lubang hidung | 999999 |
+| 3843 | Lubavitch | Lubavitch | Lubavitch | 999999 |
+| 3844 | Lubbock | Lubbock | Lubbock | 999999 |
+| 3845 | Lubeck | Lubeck | Lubeck | 999999 |
+| 3846 | Lublin | Lublin | Lublin | 999999 |
+| 3847 | lubnan | lubnan | lubnan | 26701 |
+| 3848 | lubuk pusar | lubuk pusar | pusaran | 999999 |
+| 3849 | lucah | lucah | lucah | 3316 |
+| 3850 | lucknow | lucknow | lucknow | 22302 |
+| 3851 | ludah | ludah | meludah | 10517 |
+| 3852 | Lufkin | Lufkin | Lufkin | 999999 |
+| 3853 | luka | luka | luka | 1027 |
+| 3854 | lukis | lukis | lukis | 4896 |
+| 3855 | lumayan | lumayan | lumayan | 5465 |
+| 3856 | lumbago | lumbago | lumbago | 999999 |
+| 3857 | lumut | lumut | lumut | 9583 |
+| 3858 | lumut hati | lumut hati | lumut hati | 999999 |
+| 3859 | lunak | lunak | lunak | 14576 |
+| 3860 | lunas | lunas | lunas | 18197 |
+| 3861 | luncur | luncur | luncur | 6221 |
+| 3862 | luncur air | luncur air | selancar | 999999 |
+| 3863 | luncuran | luncuran | luncur | 999999 |
+| 3864 | Lund | Lund | Lund | 999999 |
+| 3865 | luntur | luntur | luntur | 22796 |
+| 3866 | lup | lup | lup | 999999 |
+| 3867 | lupa | lupa | lupa | 385 |
+| 3868 | lupus | lupus | lupus | 23364 |
+| 3869 | lurus | lurus | lurus | 2202 |
+| 3870 | Lusaka | Lusaka | Lusaka | 999999 |
+| 3871 | Lusitania | Lusitania | Lusitania | 999999 |
+| 3872 | Lut Desert | Lut Desert | Lut Desert | 999999 |
+| 3873 | lutut | lutut | lutut | 2561 |
+| 3874 | Lynchburg | Lynchburg | Lynchburg | 999999 |
+| 3875 | Lyonnais | Lyonnais | Lyonnais | 999999 |
+| 3876 | Lysander | Lysander | Lysander | 999999 |
+| 3877 | Lysimachus | Lysimachus | Lysimachus | 999999 |
+| 3878 | Lysippus | Lysippus | Lysippus | 999999 |
+| 3879 | M | M | M | 999999 |
+| 3880 | mabuk | mabuk | mabuk | 2617 |
+| 3881 | mabuk gunung | mabuk gunung | mabuk gunung | 999999 |
+| 3882 | mac | mac | tunjuk perasaan | 1230 |
+| 3883 | macam | macam | macam | 65 |
+| 3884 | macam mana | macam mana | bagaimana | 999999 |
+| 3885 | macbeth | macbeth | macbeth | 21474 |
+| 3886 | macet | macet | macet | 14261 |
+| 3887 | Machu Picchu | Machu Picchu | Machu Picchu | 999999 |
+| 3888 | Macon | Macon | Macon | 999999 |
+| 3889 | madinah | madinah | madinah | 4621 |
+| 3890 | madrasah | madrasah | madrasah | 9048 |
+| 3891 | madu | madu | madu | 1816 |
+| 3892 | mafela | mafela | mafela | 999999 |
+| 3893 | Maffeo Barberini | Maffeo Barberini | Maffeo Barberini | 999999 |
+| 3894 | mafia | mafia | mafia | 8669 |
+| 3895 | magma | magma | magma | 999999 |
+| 3896 | Magna Carta | Magna Carta | Magna Carta | 999999 |
+| 3897 | magnesium | magnesium | magnesium | 999999 |
+| 3898 | magnetit | magnetit | magnetit | 999999 |
+| 3899 | magnetometer | magnetometer | magnetometer | 999999 |
+| 3900 | Magnoliaceae | Magnoliaceae | Magnoliaceae | 999999 |
+| 3901 | Mahabharata | Mahabharata | Mahabharata | 999999 |
+| 3902 | mahakarya | mahakarya | mahakarya | 26718 |
+| 3903 | mahal | mahal | mahal | 1493 |
+| 3904 | maharaja | maharaja | maharaja | 2882 |
+| 3905 | Maharaja Suci Rom | Maharaja Suci Rom | Kaisar Romawi Suci | 999999 |
+| 3906 | maharani | maharani | maharani | 7907 |
+| 3907 | maharashtra | maharashtra | maharashtra | 15041 |
+| 3908 | mahasiswa | mahasiswa | mahasiswa | 3157 |
+| 3909 | mahkamah | mahkamah | mahkamah | 1305 |
+| 3910 | mahkamah agung | mahkamah agung | mahkamah agung | 999999 |
+| 3911 | Mahkamah Agung Amerika Syarikat | Mahkamah Agung Amerika Syarikat | Mahkamah Agung Amerika Serikat | 999999 |
+| 3912 | Mahkamah Keadilan Antarabangsa | Mahkamah Keadilan Antarabangsa | Mahkamah Internasional | 999999 |
+| 3913 | mahkota | mahkota | mahkota | 2282 |
+| 3914 | mahu | mahu | mau | 293 |
+| 3915 | mainan | mainan | mainan | 3053 |
+| 3916 | Maintenon | Maintenon | Maintenon | 999999 |
+| 3917 | majalah | majalah | majalah | 3672 |
+| 3918 | majlis | majlis | majlis | 441 |
+| 3919 | maju | maju | maju | 653 |
+| 3920 | mak | mak | mak | 94 |
+| 3921 | maka | maka | itu | 410 |
+| 3922 | makam | makam | makam | 3725 |
+| 3923 | makan | makan | makan | 122 |
+| 3924 | makanan laut | makanan laut | makanan laut | 999999 |
+| 3925 | makaroni | makaroni | makaroni | 23726 |
+| 3926 | maklumat | maklumat | maklumat | 419 |
+| 3927 | makmal | makmal | makmal | 1273 |
+| 3928 | makro | makro | makro | 999999 |
+| 3929 | maksimum | maksimum | maksimum | 4458 |
+| 3930 | maktab | maktab | maktab | 11350 |
+| 3931 | Malabo | Malabo | Malabo | 999999 |
+| 3932 | malaga | malaga | malaga | 21480 |
+| 3933 | malaikat | malaikat | malaikat | 2246 |
+| 3934 | malam | malam | malam | 74 |
+| 3935 | Malam Krismas | Malam Krismas | Malam Natal | 999999 |
+| 3936 | malang | malang | malang | 2618 |
+| 3937 | malangnya | malangnya | wahai | 3158 |
+| 3938 | malaria | malaria | malaria | 20005 |
+| 3939 | malas | malas | malas | 4978 |
+| 3940 | malaya | malaya | malaya | 2283 |
+| 3941 | malayalam | malayalam | bahasa malayalam | 19321 |
+| 3942 | malaysia | malaysia | malaya | 63 |
+| 3943 | Malebranche | Malebranche | Malebranche | 999999 |
+| 3944 | malformasi | malformasi | kecacatan | 999999 |
+| 3945 | malim | malim | malim | 11352 |
+| 3946 | Mallorca | Mallorca | Mallorca | 999999 |
+| 3947 | Malmo | Malmo | Malmo | 999999 |
+| 3948 | maltosa | maltosa | maltosa | 999999 |
+| 3949 | malu | malu | malu | 846 |
+| 3950 | malu-malu kucing | malu-malu kucing | malu-malu kucing | 999999 |
+| 3951 | Malvales | Malvales | Malvales | 999999 |
+| 3952 | mamahan | mamahan | mamahan | 999999 |
+| 3953 | mamai | mamai | mamai | 999999 |
+| 3954 | mamalia | mamalia | mamalia | 7271 |
+| 3955 | mambo | mambo | mambo | 15755 |
+| 3956 | mamografi | mamografi | mamografi | 999999 |
+| 3957 | mampir | mampir | mampir | 12966 |
+| 3958 | man | man | manusia | 698 |
+| 3959 | mana | mana | mana | 30 |
+| 3960 | mana-mana | mana-mana | mana-mana | 999999 |
+| 3961 | Managua | Managua | Managua | 999999 |
+| 3962 | manchester | manchester | manchester | 1584 |
+| 3963 | mandala | mandala | mandala | 26741 |
+| 3964 | mandat | mandat | mandat | 24003 |
+| 3965 | mandi | mandi | mandi | 961 |
+| 3966 | mandibel | mandibel | mandibula | 999999 |
+| 3967 | mandolin | mandolin | mandolin | 999999 |
+| 3968 | mandul | mandul | mandul | 13684 |
+| 3969 | Manes | Manes | Manes | 999999 |
+| 3970 | mangan | mangan | mangan | 999999 |
+| 3971 | manggis | manggis | manggis | 10038 |
+| 3972 | mangkuk | mangkuk | mangkuk | 4898 |
+| 3973 | manhattan | manhattan | manhattan | 6724 |
+| 3974 | manifesto | manifesto | manifesto | 10735 |
+| 3975 | manipulasi | manipulasi | manipulasi | 11356 |
+| 3976 | Manipur | Manipur | Manipur | 999999 |
+| 3977 | manira | manira | saya | 999999 |
+| 3978 | manis | manis | manis | 962 |
+| 3979 | manisan | manisan | manisan | 7493 |
+| 3980 | Manitoba | Manitoba | Manitoba | 999999 |
+| 3981 | Mannheim | Mannheim | Mannheim | 999999 |
+| 3982 | manset | manset | manset | 999999 |
+| 3983 | mantel | mantel | mantel | 9735 |
+| 3984 | Mantophasmatidae | Mantophasmatidae | Mantophasmatodea | 999999 |
+| 3985 | Mantophasmatodea | Mantophasmatodea | Mantophasmatodea | 999999 |
+| 3986 | manual | manual | manual | 3792 |
+| 3987 | manuk | manuk | burung | 999999 |
+| 3988 | Manusia Peking | Manusia Peking | Manusia Peking | 999999 |
+| 3989 | manuskrip | manuskrip | manuskrip | 13543 |
+| 3990 | Maoisme | Maoisme | Maoisme | 999999 |
+| 3991 | map | map | map | 3864 |
+| 3992 | Maputo | Maputo | Maputo | 999999 |
+| 3993 | Maracaibo | Maracaibo | Maracaibo | 999999 |
+| 3994 | Maracay | Maracay | Maracay | 999999 |
+| 3995 | marah | marah | marah | 371 |
+| 3996 | maraton | maraton | maraton | 10399 |
+| 3997 | marga | marga | marga | 999999 |
+| 3998 | marina | marina | marina | 9853 |
+| 3999 | markah | markah | markah | 3412 |
+| 4000 | markas | markas | markas | 2203 |
+| 4001 | marmalad | marmalad | selai | 999999 |
+| 4002 | martial | martial | martial | 26757 |
+| 4003 | martini | martini | martini | 999999 |
+| 4004 | maruah | maruah | kehormatan | 2659 |
+| 4005 | Mary Stuart | Mary Stuart | Mary Stuart | 999999 |
+| 4006 | maryland | maryland | maryland | 11628 |
+| 4007 | marzipan | marzipan | marzipan | 999999 |
+| 4008 | masa | masa | waktu | 86 |
+| 4009 | masak | masak | masak | 1363 |
+| 4010 | masam | masam | masam | 4900 |
+| 4011 | Maseru | Maseru | Maseru | 999999 |
+| 4012 | Mashriq | Mashriq | Mashriq | 999999 |
+| 4013 | masih | masih | masih | 112 |
+| 4014 | masin | masin | masin | 6323 |
+| 4015 | masir | masir | masir | 999999 |
+| 4016 | masjid | masjid | masjid | 555 |
+| 4017 | maskara | maskara | maskara | 999999 |
+| 4018 | maskot | maskot | maskot | 9284 |
+| 4019 | Mason City | Mason City | Mason City | 999999 |
+| 4020 | Massasoit | Massasoit | Massasoit | 999999 |
+| 4021 | mastektomi | mastektomi | mastektomi | 999999 |
+| 4022 | masyarakat ramai | masyarakat ramai | khalayak ramai | 999999 |
+| 4023 | mat | mat | mat | 1111 |
+| 4024 | mata | mata | mata | 161 |
+| 4025 | mata duitan | mata duitan | mata duitan | 999999 |
+| 4026 | matador | matador | matador | 17413 |
+| 4027 | matahari | matahari | matahari | 751 |
+| 4028 | Matamoros | Matamoros | Matamoros | 999999 |
+| 4029 | matematik | matematik | ilmu hisab | 2379 |
+| 4030 | materialis | materialis | materialis | 999999 |
+| 4031 | materialisme | materialisme | materialisme | 999999 |
+| 4032 | mati | mati | mati | 172 |
+| 4033 | mati syahid | mati syahid | mati syahid | 999999 |
+| 4034 | matlamat | matlamat | akhir | 2823 |
+| 4035 | matriks | matriks | matriks | 7911 |
+| 4036 | Maupassant | Maupassant | Maupassant | 999999 |
+| 4037 | maya | maya | maya | 2716 |
+| 4038 | mayones | mayones | mayones | 999999 |
+| 4039 | mayor | mayor | mayor | 6223 |
+| 4040 | Mazari Sharif | Mazari Sharif | Mazari Sharif | 999999 |
+| 4041 | Mazatlan | Mazatlan | Mazatlan | 999999 |
+| 4042 | Mazhab Ismailiyyah | Mazhab Ismailiyyah | Ismailiyah | 999999 |
+| 4043 | mazmur | mazmur | mazmur | 14110 |
+| 4044 | Mbabane | Mbabane | Mbabane | 999999 |
+| 4045 | Mbeya | Mbeya | Mbeya | 999999 |
+| 4046 | medan elektrik | medan elektrik | medan listrik | 999999 |
+| 4047 | media | media | media | 984 |
+| 4048 | medium | medium | medium | 18743 |
+| 4049 | megalomania | megalomania | megalomania | 999999 |
+| 4050 | mei | mei | mei | 2472 |
+| 4051 | meja | meja | meja | 985 |
+| 4052 | mejar | mejar | mayor | 3111 |
+| 4053 | mekah | mekah | mekah | 4901 |
+| 4054 | mekanik | mekanik | mekanik | 4623 |
+| 4055 | mekanikal | mekanikal | mekanis | 9394 |
+| 4056 | mekanis | mekanis | mekanis | 999999 |
+| 4057 | mekanisasi | mekanisasi | mekanisasi | 999999 |
+| 4058 | mekanisme | mekanisme | mekanisme | 12227 |
+| 4059 | mekong | mekong | mekong | 22313 |
+| 4060 | melahirkan | melahirkan | melahirkan | 1585 |
+| 4061 | melaksanakan | melaksanakan | melaksanakan | 2125 |
+| 4062 | melambung | melambung | melambung | 10306 |
+| 4063 | melamin | melamin | melamin | 999999 |
+| 4064 | melanda | melanda | melanda | 3112 |
+| 4065 | melanin | melanin | melanin | 999999 |
+| 4066 | melanisme | melanisme | melanisme | 999999 |
+| 4067 | melantun | melantun | melantun | 19325 |
+| 4068 | melapiskan | melapiskan | melapiskan | 999999 |
+| 4069 | melarang | melarang | melarang | 4153 |
+| 4070 | melarat | melarat | melarat | 20540 |
+| 4071 | melati | melati | melati | 7018 |
+| 4072 | melaungkan | melaungkan | melaungkan | 12834 |
+| 4073 | melayani | melayani | melayani | 4071 |
+| 4074 | melayu | melayu | melayu | 209 |
+| 4075 | melbourne | melbourne | melbourne | 18224 |
+| 4076 | melecit | melecit | melecit | 999999 |
+| 4077 | melemparkan | melemparkan | melemparkan | 10307 |
+| 4078 | melencong | melencong | menyimpang | 20371 |
+| 4079 | melengkapi | melengkapi | melengkapi | 8676 |
+| 4080 | meletus | meletus | meletus | 8816 |
+| 4081 | Meliaceae | Meliaceae | Meliaceae | 999999 |
+| 4082 | meliberalkan | meliberalkan | melonggarkan | 999999 |
+| 4083 | melingkar | melingkar | melingkar | 22812 |
+| 4084 | melintang | melintang | melintang | 18225 |
+| 4085 | melintasi | melintasi | melintasi | 3113 |
+| 4086 | melipat | melipat | melipat | 14111 |
+| 4087 | meliputi | meliputi | meliputi | 6131 |
+| 4088 | melodi | melodi | melodi | 5828 |
+| 4089 | melodrama | melodrama | melodrama | 23374 |
+| 4090 | melodramatik | melodramatik | melodramatik | 999999 |
+| 4091 | melonggarkan | melonggarkan | melonggarkan | 24011 |
+| 4092 | meluat | meluat | meluat | 15347 |
+| 4093 | melumpuhkan | melumpuhkan | melumpuhkan | 7793 |
+| 4094 | meluncur | meluncur | meluncur | 8678 |
+| 4095 | memabukkan | memabukkan | memabukkan | 12488 |
+| 4096 | memacu | memacu | memacu | 21509 |
+| 4097 | memain-mainkan | memain-mainkan | memutar-mutar | 999999 |
+| 4098 | memaksimumkan | memaksimumkan | memaksimalkan | 999999 |
+| 4099 | memancing | memancing | memancing | 5362 |
+| 4100 | memangga | memangga | mengunci | 999999 |
+| 4101 | memanjang | memanjang | memanjang | 5363 |
+| 4102 | memapakan | memapakan | memiskinkan | 999999 |
+| 4103 | memasukkan | memasukkan | memasukkan | 3056 |
+| 4104 | mematahkan | mematahkan | mematahkan | 6419 |
+| 4105 | mematikan | mematikan | mematikan | 4391 |
+| 4106 | membahayakan | membahayakan | membahayakan | 6134 |
+| 4107 | membajak | membajak | membajak | 22066 |
+| 4108 | membalak | membalak | pembalakan | 999999 |
+| 4109 | membandarkan | membandarkan | membandarkan | 999999 |
+| 4110 | membanting | membanting | membanting | 21511 |
+| 4111 | membarisi | membarisi | melapiki | 999999 |
+| 4112 | membasmi | membasmi | membasmi | 11363 |
+| 4113 | membatalkan | membatalkan | membatalkan | 4157 |
+| 4114 | membatu | membatu | membatu | 24285 |
+| 4115 | membayar | membayar | membayar | 1586 |
+| 4116 | membazir | membazir | boros | 6022 |
+| 4117 | membekukan | membekukan | membekukan | 15198 |
+| 4118 | membelat | membelat | membelat | 999999 |
+| 4119 | membelok | membelok | membelok | 12595 |
+| 4120 | memberontak | memberontak | memberontak | 6728 |
+| 4121 | membiaskan | membiaskan | membiaskan | 999999 |
+| 4122 | membimbangkan | membimbangkan | membimbangkan | 10404 |
+| 4123 | membimbing | membimbing | membimbing | 6226 |
+| 4124 | membingungkan | membingungkan | membingungkan | 7408 |
+| 4125 | membintangi | membintangi | membintangi | 24017 |
+| 4126 | membisikkan | membisikkan | membisikkan | 26811 |
+| 4127 | membongkok | membongkok | bongkok | 22068 |
+| 4128 | membosankan | membosankan | membosankan | 3996 |
+| 4129 | membotak | membotak | membotak | 999999 |
+| 4130 | membredel | membredel | memberangus | 999999 |
+| 4131 | membuat | membuat | membuat | 193 |
+| 4132 | membubarkan | membubarkan | membubarkan | 16249 |
+| 4133 | membuka pintu | membuka pintu | keluar | 999999 |
+| 4134 | membukukan | membukukan | membukukan | 999999 |
+| 4135 | membundarkan | membundarkan | membundarkan | 999999 |
+| 4136 | membunyikan | membunyikan | membunyikan | 15529 |
+| 4137 | memburukkan | memburukkan | memburukkan | 10309 |
+| 4138 | membusuk | membusuk | membusuk | 16250 |
+| 4139 | membutangkan | membutangkan | mengancingkan | 999999 |
+| 4140 | memelonco | memelonco | memelonco | 999999 |
+| 4141 | memendakkan | memendakkan | mengenap | 999999 |
+| 4142 | memendapkan | memendapkan | menenangkan | 999999 |
+| 4143 | memendekkan | memendekkan | memendekkan | 25302 |
+| 4144 | memenuhkan | memenuhkan | mengisi | 26816 |
+| 4145 | memerah | memerah | memerah | 12233 |
+| 4146 | memerang | memerang | memerang | 14882 |
+| 4147 | memerangkan | memerangkan | memerang | 999999 |
+| 4148 | memeras | memeras | memeras | 17561 |
+| 4149 | memesyuaratkan | memesyuaratkan | bersidang | 999999 |
+| 4150 | memetakan | memetakan | memetakan | 22814 |
+| 4151 | memfitnah | memfitnah | memfitnah | 15050 |
+| 4152 | memiliknegarakan | memiliknegarakan | menasionalisasikan | 999999 |
+| 4153 | memisahkan | memisahkan | memisahkan | 4076 |
+| 4154 | memiting | memiting | memiting | 999999 |
+| 4155 | memonopoli | memonopoli | memonopoli | 16938 |
+| 4156 | memorabilia | memorabilia | memorabilia | 999999 |
+| 4157 | mempamerkan | mempamerkan | mengumumkan | 14883 |
+| 4158 | memparafrasa | memparafrasa | memparafrasakan | 999999 |
+| 4159 | mempengerusikan | mempengerusikan | mengetuai | 21521 |
+| 4160 | memperkaya | memperkaya | memperkaya | 26821 |
+| 4161 | memperlahankan | memperlahankan | menyederhanakan | 11367 |
+| 4162 | memphis | memphis | memphis | 10913 |
+| 4163 | memprogramkan | memprogramkan | memprogram | 999999 |
+| 4164 | memuaskan | memuaskan | memuaskan | 4982 |
+| 4165 | memuja-muja | memuja-muja | memuja-muja | 999999 |
+| 4166 | memulai | memulai | mulai | 7152 |
+| 4167 | memulangkan | memulangkan | memulangkan | 15350 |
+| 4168 | memuliakan | memuliakan | memuliakan | 15764 |
+| 4169 | memuntahkan | memuntahkan | memuntahkan | 19332 |
+| 4170 | memutar | memutar | memutar | 14884 |
+| 4171 | memutus | memutus | memutus | 999999 |
+| 4172 | memvaksin | memvaksin | menyuntik | 999999 |
+| 4173 | menagih | menagih | menagih | 15765 |
+| 4174 | menaip | menaip | mengetik | 13283 |
+| 4175 | menakjubkan | menakjubkan | menakjubkan | 5924 |
+| 4176 | menaklukkan | menaklukkan | menaklukkan | 15351 |
+| 4177 | menampung | menampung | menampung | 4461 |
+| 4178 | menandakan | menandakan | menandakan | 4810 |
+| 4179 | menandatangani | menandatangani | menandatangani | 3483 |
+| 4180 | Menander | Menander | Menander | 999999 |
+| 4181 | menang | menang | menang | 321 |
+| 4182 | menangis | menangis | menangis | 587 |
+| 4183 | menantang | menantang | menantang | 15053 |
+| 4184 | menantu | menantu | menantu | 3728 |
+| 4185 | menara | menara | menara | 1138 |
+| 4186 | Menara Berkembar Petronas | Menara Berkembar Petronas | Menara Kembar Petronas | 999999 |
+| 4187 | Menara Condong Pisa | Menara Condong Pisa | Menara Pisa | 999999 |
+| 4188 | Menara Eiffel | Menara Eiffel | Menara Eiffel | 999999 |
+| 4189 | Menara London | Menara London | Menara London | 999999 |
+| 4190 | menari | menari | menari | 2943 |
+| 4191 | menasionalisasikan | menasionalisasikan | menasionalisasikan | 999999 |
+| 4192 | menayangkan | menayangkan | menayangkan | 22817 |
+| 4193 | mencabar | mencabar | menuduh | 3162 |
+| 4194 | mencabut | mencabut | mencabut | 10310 |
+| 4195 | mencalai | mencalai | menyelinap | 999999 |
+| 4196 | mencampurkan | mencampurkan | mencampurkan | 16940 |
+| 4197 | mencantikkan | mencantikkan | mencantikkan | 26827 |
+| 4198 | mencartakan | mencartakan | memetakan | 999999 |
+| 4199 | menceburkan | menceburkan | menceburkan | 999999 |
+| 4200 | mencela | mencela | mencela | 16941 |
+| 4201 | mencepak | mencepak | memamah | 999999 |
+| 4202 | menceroboh | menceroboh | menceroboh | 6603 |
+| 4203 | menciau | menciau | menggalahkan | 999999 |
+| 4204 | mencit | mencit | mencit | 999999 |
+| 4205 | mencubai | mencubai | uji | 999999 |
+| 4206 | mencukur | mencukur | mencukur | 12238 |
+| 4207 | mencuram | mencuram | mencuram | 999999 |
+| 4208 | mencurigakan | mencurigakan | mencurigakan | 14596 |
+| 4209 | mendaftarkan | mendaftarkan | mendaftarkan | 17418 |
+| 4210 | mendaratkan | mendaratkan | mendaratkan | 13969 |
+| 4211 | mendebarkan | mendebarkan | mendebarkan | 13970 |
+| 4212 | mendebitkan | mendebitkan | mendebitkan | 999999 |
+| 4213 | mendedahkan | mendedahkan | mendedahkan | 2885 |
+| 4214 | mendedikasikan | mendedikasikan | menuliskan | 13844 |
+| 4215 | mendekat | mendekat | mendekat | 7915 |
+| 4216 | mendelevium | mendelevium | mendelevium | 999999 |
+| 4217 | mendempul | mendempul | mendempul | 999999 |
+| 4218 | menderita | menderita | menderita | 2287 |
+| 4219 | mendiami | mendiami | mendiami | 13288 |
+| 4220 | mendiamkan | mendiamkan | mendiamkan | 18241 |
+| 4221 | mendinamit | mendinamit | mendinamit | 999999 |
+| 4222 | mendorong | mendorong | mendorong | 4462 |
+| 4223 | menduduki | menduduki | menduduki | 7643 |
+| 4224 | mendukung | mendukung | mendukung | 6527 |
+| 4225 | menebang | menebang | menebang | 15204 |
+| 4226 | menebus | menebus | menebus | 8818 |
+| 4227 | menekan | menekan | menekan | 5218 |
+| 4228 | menembak | menembak | menembak | 1963 |
+| 4229 | menembak mati | menembak mati | menembak | 999999 |
+| 4230 | menembok | menembok | menembok | 999999 |
+| 4231 | menembus | menembus | mendobrak | 15056 |
+| 4232 | menempa | menempa | menempa | 16745 |
+| 4233 | menempah | menempah | menempah | 7025 |
+| 4234 | menemukan | menemukan | menemukan | 3674 |
+| 4235 | menenggelamkan | menenggelamkan | menenggelamkan | 9206 |
+| 4236 | menentang | menentang | menentang | 946 |
+| 4237 | menerbangi | menerbangi | menerbangi | 999999 |
+| 4238 | menerima | menerima | menerima | 456 |
+| 4239 | menetap | menetap | menetap | 3998 |
+| 4240 | meneutralkan | meneutralkan | menetralkan | 18243 |
+| 4241 | mengabdi | mengabdi | mengabdi | 12601 |
+| 4242 | mengabdikan | mengabdikan | mengabdikan | 15205 |
+| 4243 | mengabjadkan | mengabjadkan | mengabjadkan | 999999 |
+| 4244 | mengabstrakkan | mengabstrakkan | mengabstrakkan | 999999 |
+| 4245 | mengaburkan | mengaburkan | mengaburkan | 18244 |
+| 4246 | mengaising | mengaising | membekukan | 999999 |
+| 4247 | mengakis | mengakis | vitriol | 999999 |
+| 4248 | mengakses | mengakses | mengakses | 7648 |
+| 4249 | mengaktifkan | mengaktifkan | mengaktifkan | 7282 |
+| 4250 | mengalirkan | mengalirkan | mengalirkan | 9288 |
+| 4251 | mengamalkan | mengamalkan | mengamalkan | 5368 |
+| 4252 | mengambang | mengambang | mengambang | 12971 |
+| 4253 | mengampuni | mengampuni | mengampuni | 6730 |
+| 4254 | mengampunkan | mengampunkan | mengampunkan | 20384 |
+| 4255 | mengamuk | mengamuk | mengamuk | 5137 |
+| 4256 | mengandalkan | mengandalkan | mengandalkan | 15767 |
+| 4257 | menganggarkan | menganggarkan | menganggarkan | 15531 |
+| 4258 | menganggur | menganggur | menganggur | 13552 |
+| 4259 | menganiaya | menganiaya | menganiaya | 14112 |
+| 4260 | mengantuk | mengantuk | mengantuk | 6140 |
+| 4261 | mengapa | mengapa | mengapa | 725 |
+| 4262 | mengapankan | mengapankan | mengafani | 999999 |
+| 4263 | mengapuri | mengapuri | mengapur | 999999 |
+| 4264 | mengasfalt | mengasfalt | menurap | 999999 |
+| 4265 | mengasingkan | mengasingkan | mengasingkan | 9397 |
+| 4266 | mengasramakan | mengasramakan | mengasramakan | 999999 |
+| 4267 | mengatapi | mengatapi | mengatapi | 999999 |
+| 4268 | mengatasi | mengatasi | mengatasi | 2381 |
+| 4269 | mengatur | mengatur | mengatur | 3323 |
+| 4270 | mengawan | mengawan | mengawan | 11631 |
+| 4271 | mengebalkan | mengebalkan | mengebalkan | 999999 |
+| 4272 | mengecas | mengecas | mengecas | 15355 |
+| 4273 | mengecewakan | mengecewakan | mengecewakan | 6327 |
+| 4274 | mengekek | mengekek | mengekek | 999999 |
+| 4275 | mengeksploit | mengeksploit | memerah | 999999 |
+| 4276 | mengelabukan | mengelabukan | menguban | 999999 |
+| 4277 | mengelamun | mengelamun | pelupa | 21538 |
+| 4278 | mengeluh | mengeluh | mengeluh | 2719 |
+| 4279 | mengemasi | mengemasi | mengemasi | 999999 |
+| 4280 | mengemat | mengemat | mengemat | 999999 |
+| 4281 | mengembalikan | mengembalikan | mengembalikan | 2887 |
+| 4282 | mengembek | mengembek | mengembik | 999999 |
+| 4283 | mengenalkan | mengenalkan | memperkenalkan | 15058 |
+| 4284 | mengeras | mengeras | mengeras | 15059 |
+| 4285 | mengerikan | mengerikan | mengerikan | 5138 |
+| 4286 | mengering | mengering | mengering | 18993 |
+| 4287 | mengeruhkan | mengeruhkan | mengeruhkan | 24028 |
+| 4288 | mengesahkan | mengesahkan | mengesahkan | 2518 |
+| 4289 | mengewap | mengewap | menguap | 999999 |
+| 4290 | mengewapi | mengewapi | berkukus | 999999 |
+| 4291 | mengezonkan | mengezonkan | menyekat | 999999 |
+| 4292 | menggadai janji | menggadai janji | cagar | 999999 |
+| 4293 | menggalah | menggalah | menggalahkan | 999999 |
+| 4294 | menggali | menggali | menggali | 6912 |
+| 4295 | menggambarkan | menggambarkan | menggambarkan | 4904 |
+| 4296 | menggari | menggari | menggari | 999999 |
+| 4297 | menggelapkan | menggelapkan | menggelapkan | 22330 |
+| 4298 | menggelar | menggelar | menggelar | 8279 |
+| 4299 | menggelenting | menggelenting | menggelenting | 999999 |
+| 4300 | menggemerencangkan | menggemerencangkan | bergerincing | 999999 |
+| 4301 | menggemparkan | menggemparkan | menggemparkan | 23392 |
+| 4302 | menggempur | menggempur | menggempur | 16945 |
+| 4303 | menggemukkan | menggemukkan | menggemukkan | 999999 |
+| 4304 | menggila | menggila | menggila | 7496 |
+| 4305 | menggolekkan | menggolekkan | menggolekkan | 999999 |
+| 4306 | menggoreng | menggoreng | menggoreng | 16268 |
+| 4307 | menggril | menggril | memanggang | 999999 |
+| 4308 | menggugurkan | menggugurkan | menggugurkan | 7028 |
+| 4309 | menggunakan | menggunakan | menggunakan | 348 |
+| 4310 | menghadapi | menghadapi | menghadapi | 1053 |
+| 4311 | menghadiri | menghadiri | menghadiri | 4161 |
+| 4312 | menghampari | menghampari | menghampari | 999999 |
+| 4313 | menghantui | menghantui | menghantui | 6026 |
+| 4314 | menghargai | menghargai | menghargai | 1889 |
+| 4315 | mengharungi | mengharungi | memercikkan | 7794 |
+| 4316 | menghayati | menghayati | menghayati | 13292 |
+| 4317 | menghebat | menghebat | menghebat | 999999 |
+| 4318 | menghembus | menghembus | menunjukkan | 23733 |
+| 4319 | menghembuskan | menghembuskan | menunjukkan | 14604 |
+| 4320 | menghidu | menghidu | menghidu | 19147 |
+| 4321 | menghidupkan | menghidupkan | menghidupkan | 3932 |
+| 4322 | menghijau | menghijau | menghijau | 25311 |
+| 4323 | menghodohkan | menghodohkan | memburukkan | 999999 |
+| 4324 | menghubung | menghubung | menjembatani | 999999 |
+| 4325 | menghujah | menghujah | memfitnah | 999999 |
+| 4326 | menghujani | menghujani | menghujani | 25312 |
+| 4327 | menghukum | menghukum | menghukum | 3547 |
+| 4328 | mengiau | mengiau | mengeong | 999999 |
+| 4329 | mengiklankan | mengiklankan | mengiklankan | 16270 |
+| 4330 | mengimbas | mengimbas | mengimbas | 11751 |
+| 4331 | mengimlakkan | mengimlakkan | merencanakan | 999999 |
+| 4332 | mengimunkan | mengimunkan | menyuntik | 999999 |
+| 4333 | mengindustrikan | mengindustrikan | mengindustrikan | 999999 |
+| 4334 | menginjak | menginjak | menginjak | 14116 |
+| 4335 | mengintip | mengintip | mengintip | 10751 |
+| 4336 | mengion | mengion | mengionkan | 999999 |
+| 4337 | mengira | mengira | mengira | 2519 |
+| 4338 | mengisi | mengisi | mengisi | 3057 |
+| 4339 | mengistilahkan | mengistilahkan | mengistilahkan | 999999 |
+| 4340 | mengisyaratkan | mengisyaratkan | mengisyaratkan | 21543 |
+| 4341 | mengkanunkan | mengkanunkan | menyusun | 999999 |
+| 4342 | mengkarung | mengkarung | mengkarung | 26856 |
+| 4343 | mengkategorikan | mengkategorikan | menggolongkan | 999999 |
+| 4344 | mengkreditkan | mengkreditkan | mengkreditkan | 999999 |
+| 4345 | menguap | menguap | menguap | 15532 |
+| 4346 | menguari | menguari | memecah | 999999 |
+| 4347 | mengukur | mengukur | mengukur | 8902 |
+| 4348 | mengulas | mengulas | mengulas | 12243 |
+| 4349 | mengunci | mengunci | mengunci | 10203 |
+| 4350 | mengundurkan | mengundurkan | mengundurkan | 11137 |
+| 4351 | menguntungkan | menguntungkan | menguntungkan | 4717 |
+| 4352 | mengupas | mengupas | mengupas | 15646 |
+| 4353 | mengurung | mengurung | mengurung | 12838 |
+| 4354 | menimbang | menimbang | menimbang | 12245 |
+| 4355 | menimbulkan | menimbulkan | menimbulkan | 2001 |
+| 4356 | meninggal (dunia) | meninggal (dunia) | mati | 109 |
+| 4357 | meningitis | meningitis | meningitis | 26864 |
+| 4358 | meniskus | meniskus | meniskus | 999999 |
+| 4359 | meniup | meniup | tiup | 98 |
+| 4360 | menjahit | menjahit | menjahit | 9062 |
+| 4361 | menjajah | menjajah | menjajah | 15207 |
+| 4362 | menjalin | menjalin | menjalin | 8282 |
+| 4363 | menjambatani | menjambatani | menjembatani | 999999 |
+| 4364 | menjamin | menjamin | menjamin | 3675 |
+| 4365 | menjanda | menjanda | menjanda | 999999 |
+| 4366 | menjangkau | menjangkau | menjangkau | 11037 |
+| 4367 | menjangkiti | menjangkiti | menular | 10918 |
+| 4368 | menjatuhkan | menjatuhkan | menjatuhkan | 2661 |
+| 4369 | menjayakan | menjayakan | menjayakan | 6141 |
+| 4370 | menjelagakan | menjelagakan | berjelaga | 999999 |
+| 4371 | menjelma | menjelma | menjelma | 9289 |
+| 4372 | menjijikkan | menjijikkan | menjijikkan | 12248 |
+| 4373 | menjinakkan | menjinakkan | menjinakkan | 20172 |
+| 4374 | menjodohkan | menjodohkan | menjodohkan | 26870 |
+| 4375 | menjugel | menjugel | menyulap | 999999 |
+| 4376 | menoleh | menoleh | menoleh | 8820 |
+| 4377 | menopengi | menopengi | menopengi | 999999 |
+| 4378 | menormalkan | menormalkan | menormalkan | 999999 |
+| 4379 | menservis | menservis | melayani | 999999 |
+| 4380 | Menshevik | Menshevik | Menshevik | 999999 |
+| 4381 | mensiang | mensiang | mensiang | 999999 |
+| 4382 | mensosialisasikan | mensosialisasikan | mensosialisasikan | 999999 |
+| 4383 | menstensil | menstensil | menstensil | 999999 |
+| 4384 | mentah | mentah | mentah | 3799 |
+| 4385 | mental | mental | mental | 2771 |
+| 4386 | mentega | mentega | mentega | 4303 |
+| 4387 | menteri | menteri | menteri | 475 |
+| 4388 | menu | menu | menu | 4304 |
+| 4389 | menuduh | menuduh | menuduh | 4718 |
+| 4390 | menukar haluan | menukar haluan | menukar | 999999 |
+| 4391 | menukarkan | menukarkan | menukarkan | 9860 |
+| 4392 | menukik | menukik | menukik | 999999 |
+| 4393 | menulangi | menulangi | menulangi | 999999 |
+| 4394 | menuliskan | menuliskan | menuliskan | 12605 |
+| 4395 | menumbuhkan | menumbuhkan | menumbuhkan | 16276 |
+| 4396 | menumpahkan darah | menumpahkan darah | menumpahkan darah | 999999 |
+| 4397 | menunggang | menunggang | menunggang | 3800 |
+| 4398 | menunggu | menunggu | menunggu | 509 |
+| 4399 | menunjukkan | menunjukkan | menunjukkan | 476 |
+| 4400 | menuruskan | menuruskan | menuruskan | 999999 |
+| 4401 | menurut | menurut | menurut | 964 |
+| 4402 | menyakitkan | menyakitkan | menyakitkan | 1185 |
+| 4403 | menyakitkan mata | menyakitkan mata | menyakitkan mata | 999999 |
+| 4404 | menyaksikan | menyaksikan | menyaksikan | 1965 |
+| 4405 | menyalak | menyalak | menyalak | 8287 |
+| 4406 | menyalir | menyalir | menyalir | 999999 |
+| 4407 | menyamai | menyamai | menyamai | 15773 |
+| 4408 | menyamakan | menyamakan | menyamakan | 8432 |
+| 4409 | menyamar | menyamar | menyamar | 4162 |
+| 4410 | menyamarkan diri | menyamarkan diri | menyamar | 999999 |
+| 4411 | menyambungkan | menyambungkan | menyambungkan | 11753 |
+| 4412 | menyangkal | menyangkal | menyangkal | 9400 |
+| 4413 | menyanjung | menyanjung | menyanjung | 19001 |
+| 4414 | menyebabkan | menyebabkan | menyebabkan | 833 |
+| 4415 | menyebut-nyebut | menyebut-nyebut | berdebat | 999999 |
+| 4416 | menyedarkan | menyedarkan | menghidupkan | 11635 |
+| 4417 | menyedihkan | menyedihkan | menyedihkan | 3870 |
+| 4418 | menyegarkan | menyegarkan | menyegarkan | 11380 |
+| 4419 | menyeimbangkan | menyeimbangkan | menyeimbangkan | 24034 |
+| 4420 | menyekat | menyekat | menyekat | 4984 |
+| 4421 | menyelerakan | menyelerakan | enak | 19343 |
+| 4422 | menyelinap | menyelinap | menyelinap | 11851 |
+| 4423 | menyemadikan | menyemadikan | bersemadi | 999999 |
+| 4424 | menyenangkan | menyenangkan | menyenangkan | 3871 |
+| 4425 | menyengaukan | menyengaukan | menyengaukan | 999999 |
+| 4426 | menyeramkan | menyeramkan | menyeramkan | 7921 |
+| 4427 | menyertakan | menyertakan | menyertakan | 16281 |
+| 4428 | menyerupai | menyerupai | menyerupai | 3489 |
+| 4429 | menyesuaikan | menyesuaikan | menyesuaikan | 4078 |
+| 4430 | menyiasat | menyiasat | menyiasat | 3059 |
+| 4431 | menyikat | menyikat | menyikat | 24036 |
+| 4432 | menyilaukan | menyilaukan | menyilaukan | 26884 |
+| 4433 | menyimpai | menyimpai | menyimpai | 999999 |
+| 4434 | menyimpang | menyimpang | menyimpang | 9066 |
+| 4435 | menyindir | menyindir | menyindir | 10757 |
+| 4436 | menyombongkan diri | menyombongkan diri | menggertak | 999999 |
+| 4437 | menyondol | menyondol | menanduk | 999999 |
+| 4438 | menyorok | menyorok | bersembunyi | 13297 |
+| 4439 | menyuarakan | menyuarakan | menyuarakan | 9616 |
+| 4440 | menyuburkan | menyuburkan | menyuburkan | 21561 |
+| 4441 | menyulap | menyulap | menyulap | 999999 |
+| 4442 | menyumpah | menyumpah | menyumpah | 18262 |
+| 4443 | menyungkup | menyungkup | menyungkup | 999999 |
+| 4444 | menyuntik | menyuntik | menyuntik | 13849 |
+| 4445 | meraba | meraba | meraba | 21562 |
+| 4446 | meracuni | meracuni | meracuni | 19002 |
+| 4447 | meradang | meradang | meradang | 25321 |
+| 4448 | meradiokan | meradiokan | meradiokan | 999999 |
+| 4449 | meragukan | meragukan | meragukan | 8686 |
+| 4450 | meragut | meragut | meragut | 9208 |
+| 4451 | merah | merah | merah | 449 |
+| 4452 | merak | merak | merak | 11040 |
+| 4453 | merakam | merakam | mendaftarkan | 3872 |
+| 4454 | merakamkan | merakamkan | mendaftarkan | 11382 |
+| 4455 | merawat | merawat | merawat | 3060 |
+| 4456 | merayu | merayu | merayu | 4986 |
+| 4457 | merbah | merbah | merbah | 999999 |
+| 4458 | merdu | merdu | merdu | 10054 |
+| 4459 | merebus | merebus | merebus | 22833 |
+| 4460 | mereka | mereka | mereka | 42 |
+| 4461 | merekam | merekam | merekam | 24973 |
+| 4462 | merekodkan | merekodkan | mendaftarkan | 19345 |
+| 4463 | meremangkan | meremangkan | meremangkan | 999999 |
+| 4464 | merencanakan | merencanakan | merencanakan | 10315 |
+| 4465 | mereput | mereput | membusuk | 9401 |
+| 4466 | meriam | meriam | meriam | 2566 |
+| 4467 | Meriam Gatling | Meriam Gatling | Senapan Gatling | 999999 |
+| 4468 | merisaukan | merisaukan | merisaukan | 22074 |
+| 4469 | merisik | merisik | merisik | 18269 |
+| 4470 | meristem | meristem | meristem | 999999 |
+| 4471 | merkuri | merkuri | merkuri | 18270 |
+| 4472 | merlin | merlin | merlin | 11852 |
+| 4473 | merogoh | merogoh | merogoh | 999999 |
+| 4474 | merokok | merokok | merokok | 2206 |
+| 4475 | merpati | merpati | merpati | 4396 |
+| 4476 | merpati dua sejoli | merpati dua sejoli | Columba | 999999 |
+| 4477 | Merpati Lahore | Merpati Lahore | Lahore | 999999 |
+| 4478 | merubah | merubah | mengubah | 6332 |
+| 4479 | merujukkan | merujukkan | menunjuk | 999999 |
+| 4480 | mes | mes | mes | 14126 |
+| 4481 | mesin cetak | mesin cetak | mesin cetak | 999999 |
+| 4482 | mesin jahit | mesin jahit | mesin jahit | 999999 |
+| 4483 | mesin pendua | mesin pendua | penyalin | 999999 |
+| 4484 | mesin tempel | mesin tempel | mesin tempel | 999999 |
+| 4485 | mesingan | mesingan | senapan mesin | 10407 |
+| 4486 | mesir | mesir | mesir | 2474 |
+| 4487 | mesiu | mesiu | mesiu | 23400 |
+| 4488 | meskipun | meskipun | meskipun | 1495 |
+| 4489 | mesosfera | mesosfera | mesosfer | 999999 |
+| 4490 | Mesozoik | Mesozoik | Mesozoikum | 999999 |
+| 4491 | messina | messina | messina | 12978 |
+| 4492 | mesti | mesti | mesti | 188 |
+| 4493 | metabahasa | metabahasa | metabahasa | 999999 |
+| 4494 | metabolisme | metabolisme | metabolisme | 20740 |
+| 4495 | metabolit | metabolit | metabolit | 999999 |
+| 4496 | metafora | metafora | metafora | 10408 |
+| 4497 | metal | metal | metal | 5222 |
+| 4498 | metamorfosis | metamorfosis | metamorfosis | 25324 |
+| 4499 | metanal | metanal | formalin | 999999 |
+| 4500 | metanol | metanol | metanol | 999999 |
+| 4501 | meteor | meteor | meteor | 7653 |
+| 4502 | meteorit | meteorit | meteorit | 15776 |
+| 4503 | meteorologi | meteorologi | meteorologi | 18272 |
+| 4504 | meter | meter | meter | 1159 |
+| 4505 | Methuselah | Methuselah | Methuselah | 999999 |
+| 4506 | metil | metil | metil | 999999 |
+| 4507 | metrik | metrik | metrik | 20028 |
+| 4508 | metro | metro | metro | 3616 |
+| 4509 | metrologi | metrologi | metrologi | 999999 |
+| 4510 | metronom | metronom | metronom | 999999 |
+| 4511 | metropolitan | metropolitan | metropolitan | 11043 |
+| 4512 | mewah | mewah | mewah | 2623 |
+| 4513 | mewajarkan | mewajarkan | mengumpulkan | 20742 |
+| 4514 | Mexicali | Mexicali | Mexicali | 999999 |
+| 4515 | mexico | mexico | mexico | 2002 |
+| 4516 | Mexico City | Mexico City | Mexico City | 999999 |
+| 4517 | meyakinkan | meyakinkan | meyakinkan | 3874 |
+| 4518 | mezanin | mezanin | mezanin | 999999 |
+| 4519 | mi | mi | mie | 2130 |
+| 4520 | miami | miami | miami | 5286 |
+| 4521 | Miami Beach | Miami Beach | Miami Beach | 999999 |
+| 4522 | Mickey Mouse | Mickey Mouse | Miki Tikus | 999999 |
+| 4523 | Midi-Pyrenees | Midi-Pyrenees | Midi-Pyrenees | 999999 |
+| 4524 | Midland | Midland | Midland | 999999 |
+| 4525 | Midrash | Midrash | Midras | 999999 |
+| 4526 | midwest | midwest | midwest | 24041 |
+| 4527 | mieloma | mieloma | mieloma | 999999 |
+| 4528 | migran | migran | migran | 16606 |
+| 4529 | mika | mika | mika | 7413 |
+| 4530 | mikologi | mikologi | mikologi | 999999 |
+| 4531 | mikosis | mikosis | mikosis | 999999 |
+| 4532 | mikotoksin | mikotoksin | mikotoksin | 999999 |
+| 4533 | mikrobiologi | mikrobiologi | mikrobiologi | 18277 |
+| 4534 | mikrofon | mikrofon | mikrofon | 9293 |
+| 4535 | mikrokomputer | mikrokomputer | mikrokomputer | 999999 |
+| 4536 | mikron | mikron | mikron | 999999 |
+| 4537 | mikropemproses | mikropemproses | mikroprosesor | 999999 |
+| 4538 | mikroskop | mikroskop | mikroskop | 19668 |
+| 4539 | mikroskop elektron | mikroskop elektron | mikroskop elektron | 999999 |
+| 4540 | miligram | miligram | miligram | 20551 |
+| 4541 | mililiter | mililiter | mililiter | 999999 |
+| 4542 | milimeter | milimeter | milimeter | 15212 |
+| 4543 | militer | militer | militer | 5646 |
+| 4544 | mim | mim | mim | 26912 |
+| 4545 | mimos | mimos | pantomim | 22834 |
+| 4546 | mimpi | mimpi | mimpi | 516 |
+| 4547 | min | min | rata-rata | 765 |
+| 4548 | mindi | mindi | mindi | 999999 |
+| 4549 | mindi kecil | mindi kecil | mindi | 999999 |
+| 4550 | mineralogi | mineralogi | mineralogi | 999999 |
+| 4551 | minggu | minggu | minggu | 365 |
+| 4552 | mingguan | mingguan | mingguan | 2044 |
+| 4553 | mini | mini | mini | 2568 |
+| 4554 | miniatur | miniatur | miniatur | 26916 |
+| 4555 | minikomputer | minikomputer | minikomputer | 999999 |
+| 4556 | minimum | minimum | minimum | 7288 |
+| 4557 | minit | minit | menit | 510 |
+| 4558 | Minneapolis | Minneapolis | Minneapolis | 999999 |
+| 4559 | Minnie Mouse | Minnie Mouse | Mini Tikus | 999999 |
+| 4560 | minoriti | minoriti | minoritas | 18751 |
+| 4561 | Minsk | Minsk | Minsk | 999999 |
+| 4562 | minta | minta | minta | 140 |
+| 4563 | minum | minum | minum | 556 |
+| 4564 | minuman | minuman | minuman | 1334 |
+| 4565 | minyak | minyak | minyak | 667 |
+| 4566 | minyak goreng | minyak goreng | minyak goreng | 999999 |
+| 4567 | minyak kelapa | minyak kelapa | minyak kelapa | 999999 |
+| 4568 | minyak masak | minyak masak | minyak goreng | 999999 |
+| 4569 | minyak rambut | minyak rambut | minyak rambut | 999999 |
+| 4570 | minyak samin | minyak samin | minyak samin | 999999 |
+| 4571 | miri | miri | miri | 4080 |
+| 4572 | mirip | mirip | mirip | 2829 |
+| 4573 | misa | misa | misa | 8437 |
+| 4574 | misai | misai | misai | 6145 |
+| 4575 | miselium | miselium | hifa | 999999 |
+| 4576 | misi | misi | misi | 699 |
+| 4577 | miskin | miskin | miskin | 1648 |
+| 4578 | Missoula | Missoula | Missoula | 999999 |
+| 4579 | misteri | misteri | misteri | 1752 |
+| 4580 | Mithridates | Mithridates | Mithridates | 999999 |
+| 4581 | mitologi | mitologi | mitologi | 24043 |
+| 4582 | Mitologi Rom | Mitologi Rom | Mitologi Romawi | 999999 |
+| 4583 | Mitos Rom | Mitos Rom | Mitologi Romawi | 999999 |
+| 4584 | mm | mm | milimeter | 999999 |
+| 4585 | mod | mod | ragam | 4815 |
+| 4586 | model | model | model | 1522 |
+| 4587 | modem | modem | modem | 14617 |
+| 4588 | moden | moden | baru | 3803 |
+| 4589 | moderator | moderator | moderator | 26927 |
+| 4590 | modul | modul | modul | 7655 |
+| 4591 | modus | modus | modus | 15535 |
+| 4592 | mogok lapar | mogok lapar | mogok makan | 999999 |
+| 4593 | mogok makan | mogok makan | mogok makan | 999999 |
+| 4594 | mol | mol | mol | 23404 |
+| 4595 | mole | mole | mole | 20031 |
+| 4596 | molekul | molekul | molekul | 7289 |
+| 4597 | molibdenum | molibdenum | molibdenum | 999999 |
+| 4598 | Moline | Moline | Moline | 999999 |
+| 4599 | Molise | Molise | Molise | 999999 |
+| 4600 | Molly Pitcher | Molly Pitcher | Molly Pitcher | 999999 |
+| 4601 | Mombasa | Mombasa | Mombasa | 999999 |
+| 4602 | momentum | momentum | momentum | 12738 |
+| 4603 | Monaco-Ville | Monaco-Ville | Monaco-Ville | 999999 |
+| 4604 | monarki | monarki | monarki | 999999 |
+| 4605 | Monera | Monera | Monera | 999999 |
+| 4606 | Moneran | Moneran | Monera | 999999 |
+| 4607 | mongol | mongol | mongol | 17208 |
+| 4608 | mongolia | mongolia | mongolia | 12612 |
+| 4609 | monitor | monitor | monitor | 6333 |
+| 4610 | monogami | monogami | monogami | 20401 |
+| 4611 | monokotiledon | monokotiledon | monokotiledon | 999999 |
+| 4612 | monoksida | monoksida | monoksida | 999999 |
+| 4613 | monokultur | monokultur | monokultur | 999999 |
+| 4614 | monolit | monolit | monolit | 999999 |
+| 4615 | monolitik | monolitik | monolitik | 999999 |
+| 4616 | monolog | monolog | monolog | 26931 |
+| 4617 | monomer | monomer | monomer | 999999 |
+| 4618 | monopoli | monopoli | monopoli | 23405 |
+| 4619 | Monopoly | Monopoly | monopoli | 999999 |
+| 4620 | monopsoni | monopsoni | monopsoni | 999999 |
+| 4621 | monorel | monorel | monorel | 18286 |
+| 4622 | monosakarida | monosakarida | monosakarida | 999999 |
+| 4623 | monosit | monosit | monosit | 999999 |
+| 4624 | monoteisme | monoteisme | monoteisme | 999999 |
+| 4625 | monroe | monroe | monroe | 11964 |
+| 4626 | Monrovia | Monrovia | Monrovia | 999999 |
+| 4627 | monsun | monsun | monsun | 16290 |
+| 4628 | Monte Carlo | Monte Carlo | Monte Carlo | 999999 |
+| 4629 | Montego Bay | Montego Bay | Montego Bay | 999999 |
+| 4630 | Monterrey | Monterrey | Monterrey | 999999 |
+| 4631 | Montespan | Montespan | Montespan | 999999 |
+| 4632 | Montesquieu | Montesquieu | Montesquieu | 999999 |
+| 4633 | Montevideo | Montevideo | Montevideo | 999999 |
+| 4634 | Montfort | Montfort | Montfort | 999999 |
+| 4635 | Montmartre | Montmartre | Montmartre | 999999 |
+| 4636 | Montreal | Montreal | Montreal | 999999 |
+| 4637 | Montserrat | Montserrat | Montserrat | 999999 |
+| 4638 | monumen | monumen | monumen | 12981 |
+| 4639 | monyet | monyet | monyet | 1966 |
+| 4640 | mop | mop | mop | 13850 |
+| 4641 | mor | mor | mur | 999999 |
+| 4642 | Moraceae | Moraceae | Moraceae | 999999 |
+| 4643 | moral | moral | moral | 3677 |
+| 4644 | Moravia | Moravia | Moravia | 999999 |
+| 4645 | mores | mores | mores | 999999 |
+| 4646 | morfem | morfem | morfem | 999999 |
+| 4647 | morfin | morfin | morfin | 999999 |
+| 4648 | morfina | morfina | morfin | 999999 |
+| 4649 | Morgan City | Morgan City | Morgan City | 999999 |
+| 4650 | Morgantown | Morgantown | Morgantown | 999999 |
+| 4651 | morocco | morocco | morocco | 11965 |
+| 4652 | Morristown | Morristown | Morristown | 999999 |
+| 4653 | Mortimer | Mortimer | Mortimer | 999999 |
+| 4654 | mossad | mossad | mossad | 19007 |
+| 4655 | Mosul | Mosul | Mosul | 999999 |
+| 4656 | motel | motel | motel | 15213 |
+| 4657 | motor | motor | motor | 2045 |
+| 4658 | motorsikal | motorsikal | motor | 14619 |
+| 4659 | motosikal | motosikal | sepeda motor | 2046 |
+| 4660 | Mr. Moto | Mr. Moto | Mr. Moto | 999999 |
+| 4661 | MS-DOS | MS-DOS | DOS | 999999 |
+| 4662 | mu | mu | mu | 588 |
+| 4663 | mual | mual | mual | 15777 |
+| 4664 | muara | muara | muara | 11387 |
+| 4665 | muda | muda | muda | 412 |
+| 4666 | mudah | mudah | mudah | 248 |
+| 4667 | mudarat | mudarat | mudarat | 26942 |
+| 4668 | mufrad | mufrad | mufrad | 999999 |
+| 4669 | muka | muka | muka | 420 |
+| 4670 | muka surat | muka surat | halaman | 999999 |
+| 4671 | muka taip | muka taip | fon | 999999 |
+| 4672 | mukim | mukim | mukim | 9069 |
+| 4673 | mukosa | mukosa | mukosa | 999999 |
+| 4674 | muktamad | muktamad | muktamad | 6609 |
+| 4675 | mulia | mulia | mulia | 986 |
+| 4676 | multilateral | multilateral | multilateral | 999999 |
+| 4677 | multimedia | multimedia | multimedia | 10760 |
+| 4678 | mulut | mulut | mulut | 668 |
+| 4679 | mumia | mumia | mumi | 13311 |
+| 4680 | munasabah | munasabah | munasabah | 7155 |
+| 4681 | Muncie | Muncie | Muncie | 999999 |
+| 4682 | muncung | muncung | muncung | 6534 |
+| 4683 | muntah | muntah | muntah | 2830 |
+| 4684 | mur | mur | mur | 20749 |
+| 4685 | murah | murah | murah | 1967 |
+| 4686 | murai | murai | murai | 6030 |
+| 4687 | mural | mural | mural | 21590 |
+| 4688 | murid | murid | murid | 1712 |
+| 4689 | Murmansk | Murmansk | Murmansk | 999999 |
+| 4690 | murung | murung | murung | 5066 |
+| 4691 | musang | musang | musang | 3734 |
+| 4692 | Muscovy | Muscovy | Muscovy | 999999 |
+| 4693 | musim | musim | musim | 710 |
+| 4694 | musim luruh | musim luruh | musim gugur | 999999 |
+| 4695 | Muskogee | Muskogee | Muskogee | 999999 |
+| 4696 | muslihat | muslihat | muslihat | 10316 |
+| 4697 | musnah | musnah | musnah | 2475 |
+| 4698 | Musset | Musset | Musset | 999999 |
+| 4699 | mustahil | mustahil | mustahil | 1783 |
+| 4700 | mutagen | mutagen | mutagen | 999999 |
+| 4701 | mutakhir | mutakhir | mutakhir | 26954 |
+| 4702 | mutan | mutan | mutan | 17210 |
+| 4703 | mutasi | mutasi | mutasi | 6031 |
+| 4704 | mutiara | mutiara | mutiara | 3735 |
+| 4705 | muzik | muzik | musik | 864 |
+| 4706 | muzikal | muzikal | musikal | 14130 |
+| 4707 | muzium | muzium | museum | 3117 |
+| 4708 | Mwanza | Mwanza | Mwanza | 999999 |
+| 4709 | Myrtales | Myrtales | Myrtales | 999999 |
+| 4710 | Nablus | Nablus | Nablus | 999999 |
+| 4711 | nada | nada | nada | 3618 |
+| 4712 | naf | naf | naf | 999999 |
+| 4713 | nafas | nafas | nafas | 1677 |
+| 4714 | nafkah | nafkah | nafkah | 11390 |
+| 4715 | nafsu makan | nafsu makan | selera | 999999 |
+| 4716 | nafta | nafta | nafta | 999999 |
+| 4717 | Nag Hammadi | Nag Hammadi | Nag Hammadi | 999999 |
+| 4718 | naga | naga | naga | 1650 |
+| 4719 | naga berapi | naga berapi | naga | 999999 |
+| 4720 | nagasaki | nagasaki | nagasaki | 25337 |
+| 4721 | Nagoya | Nagoya | Nagoya | 999999 |
+| 4722 | Naha City | Naha City | Naha City | 999999 |
+| 4723 | Nahum | Nahum | Nahum | 999999 |
+| 4724 | Naib Presiden Amerika Syarikat | Naib Presiden Amerika Syarikat | Daftar Wakil Presiden Amerika Serikat | 999999 |
+| 4725 | naif | naif | naif | 14627 |
+| 4726 | naik | naik | naik | 299 |
+| 4727 | naik takhta | naik takhta | naik takhta | 999999 |
+| 4728 | nairobi | nairobi | nairobi | 22838 |
+| 4729 | najam | najam | bintang | 999999 |
+| 4730 | nakal | nakal | nakal | 1524 |
+| 4731 | Nakuru | Nakuru | Nakuru | 999999 |
+| 4732 | Nalchik | Nalchik | Nalchik | 999999 |
+| 4733 | naluri | naluri | naluri | 8295 |
+| 4734 | nama | nama | nama | 106 |
+| 4735 | nama diri | nama diri | nama diri | 999999 |
+| 4736 | nama keluarga | nama keluarga | marga | 999999 |
+| 4737 | namibia | namibia | namibia | 14899 |
+| 4738 | Nampa | Nampa | Nampa | 999999 |
+| 4739 | Namur | Namur | Namur | 999999 |
+| 4740 | nan | nan | itu | 3619 |
+| 4741 | nanah | nanah | nanah | 20036 |
+| 4742 | Nanaimo | Nanaimo | Nanaimo | 999999 |
+| 4743 | nanas | nanas | nanas | 8689 |
+| 4744 | Nanchang | Nanchang | Nanchang | 999999 |
+| 4745 | nancy | nancy | nancy | 4722 |
+| 4746 | nangka | nangka | nangka | 6147 |
+| 4747 | Nanning | Nanning | Nanning | 999999 |
+| 4748 | nanometer | nanometer | nanometer | 999999 |
+| 4749 | Nantes | Nantes | Nantes | 999999 |
+| 4750 | napal | napal | napal | 999999 |
+| 4751 | napas | napas | napas | 18300 |
+| 4752 | naratif | naratif | naratif | 26982 |
+| 4753 | narsisisme | narsisisme | narsisme | 999999 |
+| 4754 | narwastu | narwastu | narwastu | 999999 |
+| 4755 | Naseby | Naseby | Naseby | 999999 |
+| 4756 | nasi | nasi | nasi | 987 |
+| 4757 | nasib | nasib | nasib | 654 |
+| 4758 | nasionalisme | nasionalisme | nasionalisme | 16306 |
+| 4759 | nasrani | nasrani | nasrani | 15780 |
+| 4760 | natal | natal | natal | 7292 |
+| 4761 | Natchez | Natchez | Natchez | 999999 |
+| 4762 | natijah | natijah | kesimpulan | 999999 |
+| 4763 | natrium bikarbonat | natrium bikarbonat | soda kue | 999999 |
+| 4764 | natural | natural | natural | 3493 |
+| 4765 | naturalisasi | naturalisasi | naturalisasi | 26989 |
+| 4766 | naturalisme | naturalisme | naturalisme | 999999 |
+| 4767 | nawa | nawa | sembilan | 999999 |
+| 4768 | nazak | nazak | geliang-geliut | 9071 |
+| 4769 | nebula | nebula | nebula | 8439 |
+| 4770 | Nefertiti | Nefertiti | Nefertiti | 999999 |
+| 4771 | nefritis | nefritis | nefritis | 999999 |
+| 4772 | nefrologi | nefrologi | nefrologi | 999999 |
+| 4773 | nefron | nefron | nefron | 999999 |
+| 4774 | nefrosis | nefrosis | nefrosis | 999999 |
+| 4775 | negara | negara | negara | 167 |
+| 4776 | negara membangun | negara membangun | negara berkembang | 999999 |
+| 4777 | Negara-Negara Komanwel | Negara-Negara Komanwel | Negara-Negara Persemakmuran | 999999 |
+| 4778 | negarawan | negarawan | negarawan | 12271 |
+| 4779 | negatif | negatif | negatif | 1892 |
+| 4780 | negeri | negeri | negeri | 294 |
+| 4781 | Negeri Arequipa | Negeri Arequipa | Arequipa | 999999 |
+| 4782 | negro | negro | negro | 10766 |
+| 4783 | nektar | nektar | nektar | 999999 |
+| 4784 | Nemertinea | Nemertinea | Nemertea | 999999 |
+| 4785 | Nemertini | Nemertini | Nemertea | 999999 |
+| 4786 | nenek | nenek | nenek | 1464 |
+| 4787 | neodimium | neodimium | neodimium | 999999 |
+| 4788 | neoklasik | neoklasik | neoklasik | 999999 |
+| 4789 | neokolonialisme | neokolonialisme | neokolonialisme | 999999 |
+| 4790 | neon | neon | neon | 18759 |
+| 4791 | nepal | nepal | nepal | 10767 |
+| 4792 | nepotisme | nepotisme | nepotisme | 999999 |
+| 4793 | neptunium | neptunium | neptunium | 999999 |
+| 4794 | neraca pembayaran | neraca pembayaran | neraca pembayaran | 999999 |
+| 4795 | neraca perdagangan | neraca perdagangan | neraca perdagangan | 999999 |
+| 4796 | neraka | neraka | neraka | 712 |
+| 4797 | Nestorius | Nestorius | Nestorius | 999999 |
+| 4798 | Neumann | Neumann | Neumann | 999999 |
+| 4799 | neuralgia | neuralgia | neuralgia | 999999 |
+| 4800 | neuritis | neuritis | neuritis | 999999 |
+| 4801 | neuron | neuron | neuron | 16309 |
+| 4802 | neutral | neutral | berkecuali | 12984 |
+| 4803 | neutron | neutron | neutron | 16953 |
+| 4804 | Never-Never | Never-Never | Never-Never | 999999 |
+| 4805 | New Delhi | New Delhi | New Delhi | 999999 |
+| 4806 | New England | New England | New England | 999999 |
+| 4807 | New Forest | New Forest | New Forest | 999999 |
+| 4808 | New Mexico | New Mexico | New Mexico | 999999 |
+| 4809 | New Orleans | New Orleans | New Orleans | 999999 |
+| 4810 | New South Wales | New South Wales | New South Wales | 999999 |
+| 4811 | Newburgh | Newburgh | Newburgh | 999999 |
+| 4812 | Newport News | Newport News | Newport News | 999999 |
+| 4813 | ngarai | ngarai | ngarai | 15065 |
+| 4814 | Niagara Falls | Niagara Falls | Niagara Falls | 999999 |
+| 4815 | Niamey | Niamey | Niamey | 999999 |
+| 4816 | Nicaea | Nicaea | Nicaea | 999999 |
+| 4817 | nicaragua | nicaragua | nicaragua | 24061 |
+| 4818 | nice | nice | nice | 2722 |
+| 4819 | nifas | nifas | nifas | 25345 |
+| 4820 | Niger | Niger | Niger | 999999 |
+| 4821 | nigeria | nigeria | nigeria | 8441 |
+| 4822 | nikel | nikel | nikel | 14132 |
+| 4823 | nikotin | nikotin | nikotin | 14632 |
+| 4824 | nikotina | nikotina | nikotin | 999999 |
+| 4825 | nilai | nilai | nilai | 1084 |
+| 4826 | nilai tara | nilai tara | nilai pari | 999999 |
+| 4827 | niobium | niobium | niobium | 999999 |
+| 4828 | nipis | nipis | tipis | 7037 |
+| 4829 | nisbah | nisbah | nisbah | 14133 |
+| 4830 | nitrat | nitrat | nitrat | 16313 |
+| 4831 | nitrogen | nitrogen | nitrogen | 10412 |
+| 4832 | Nob Hill | Nob Hill | Nob Hill | 999999 |
+| 4833 | nobelium | nobelium | nobelium | 999999 |
+| 4834 | nodus | nodus | nodus | 999999 |
+| 4835 | nodus limfa | nodus limfa | nodus | 999999 |
+| 4836 | nol | nol | nol | 15221 |
+| 4837 | nomad | nomad | nomad | 16317 |
+| 4838 | nombor atom | nombor atom | nomor atom | 999999 |
+| 4839 | Nome | Nome | Nome | 999999 |
+| 4840 | nominal | nominal | nominal | 27004 |
+| 4841 | Norfolk | Norfolk | Norfolk | 999999 |
+| 4842 | normal | normal | normal | 1115 |
+| 4843 | normatif | normatif | normatif | 27007 |
+| 4844 | North Platte | North Platte | North Platte | 999999 |
+| 4845 | North Temperate Zone | North Temperate Zone | North Temperate Zone | 999999 |
+| 4846 | Northumbria | Northumbria | Northumbria | 999999 |
+| 4847 | norway | norway | norway | 12846 |
+| 4848 | Nostradamus | Nostradamus | Nostradamus | 999999 |
+| 4849 | notis | notis | pemberitahuan | 5649 |
+| 4850 | Nouakchott | Nouakchott | Nouakchott | 999999 |
+| 4851 | nova | nova | nova | 4306 |
+| 4852 | Nova Scotia | Nova Scotia | Nova Scotia | 999999 |
+| 4853 | Novaya Zemlya | Novaya Zemlya | Novaya Zemlya | 999999 |
+| 4854 | novel | novel | novel | 2048 |
+| 4855 | Novgorod | Novgorod | Novgorod | 999999 |
+| 4856 | Novosibirsk | Novosibirsk | Novosibirsk | 999999 |
+| 4857 | Nowruz | Nowruz | Norouz | 999999 |
+| 4858 | nu | nu | nu | 5478 |
+| 4859 | Nubia | Nubia | Nubia | 999999 |
+| 4860 | Nubian Desert | Nubian Desert | Nubian Desert | 999999 |
+| 4861 | nuklear | nuklear | nukleus | 1465 |
+| 4862 | nukleolus | nukleolus | nukleolus | 999999 |
+| 4863 | nukleon | nukleon | nukleon | 999999 |
+| 4864 | nukleus | nukleus | nukleus | 25354 |
+| 4865 | Numidia | Numidia | Numidia | 999999 |
+| 4866 | Nunavut | Nunavut | Nunavut | 999999 |
+| 4867 | nuri | nuri | nuri | 20410 |
+| 4868 | nyala | nyala | nyala | 13325 |
+| 4869 | nyalaan | nyalaan | api | 13564 |
+| 4870 | nyaman | nyaman | nyaman | 8693 |
+| 4871 | nyamuk | nyamuk | nyamuk | 6149 |
+| 4872 | nyapnyap | nyapnyap | nyapnyap | 999999 |
+| 4873 | Nymphalidae | Nymphalidae | Nymphalidae | 999999 |
+| 4874 | Nynorsk | Nynorsk | Nynorsk | 999999 |
+| 4875 | nyonya rumah | nyonya rumah | nyonya rumah | 999999 |
+| 4876 | oahu | oahu | oahu | 20756 |
+| 4877 | Oaxaca | Oaxaca | Oaxaca | 999999 |
+| 4878 | obeng | obeng | obeng | 999999 |
+| 4879 | objektif | objektif | objektif | 4307 |
+| 4880 | objektiviti | objektiviti | objektivitas | 999999 |
+| 4881 | obo | obo | obo | 999999 |
+| 4882 | obsesi | obsesi | obsesi | 17567 |
+| 4883 | obstetrik | obstetrik | obstetri | 999999 |
+| 4884 | odessa | odessa | odessa | 16957 |
+| 4885 | odyssey | odyssey | odyssey | 20413 |
+| 4886 | oftalmoskop | oftalmoskop | oftalmoskop | 999999 |
+| 4887 | ohm | ohm | ohm | 17061 |
+| 4888 | okarina | okarina | okarina | 999999 |
+| 4889 | okey | okey | oke | 1390 |
+| 4890 | okinawa | okinawa | okinawa | 22847 |
+| 4891 | oksida | oksida | oksida | 22364 |
+| 4892 | oksigen | oksigen | oksigen | 2384 |
+| 4893 | oktaf | oktaf | oktaf | 999999 |
+| 4894 | oktagon | oktagon | oktagon | 999999 |
+| 4895 | oktana | oktana | oktana | 999999 |
+| 4896 | oktet | oktet | oktet | 999999 |
+| 4897 | Oktoberfest | Oktoberfest | Oktoberfest | 999999 |
+| 4898 | olahan | olahan | olahan | 999999 |
+| 4899 | olahraga | olahraga | olahraga | 4910 |
+| 4900 | oleh kerana | oleh kerana | karena | 206 |
+| 4901 | oligarki | oligarki | oligarki | 999999 |
+| 4902 | oligopoli | oligopoli | oligopoli | 999999 |
+| 4903 | omaha | omaha | omaha | 22848 |
+| 4904 | oman | oman | oman | 16323 |
+| 4905 | Omar Khayyam | Omar Khayyam | Omar Khayyam | 999999 |
+| 4906 | Omdurman | Omdurman | Omdurman | 999999 |
+| 4907 | omega | omega | omega | 8131 |
+| 4908 | omikron | omikron | omikron | 999999 |
+| 4909 | Omiya | Omiya | Omiya | 999999 |
+| 4910 | omnivor | omnivor | omnivor | 999999 |
+| 4911 | Omsk | Omsk | Omsk | 999999 |
+| 4912 | onderdil | onderdil | onderdil | 999999 |
+| 4913 | oniks | oniks | oniks | 999999 |
+| 4914 | onkologi | onkologi | onkologi | 999999 |
+| 4915 | onomastik | onomastik | onomastika | 999999 |
+| 4916 | onomatopeia | onomatopeia | onomatope | 999999 |
+| 4917 | OPEC | OPEC | Organisasi Negara-Negara Pengekspor Minyak Bumi | 999999 |
+| 4918 | Opel | Opel | Opel | 999999 |
+| 4919 | open | open | open | 2832 |
+| 4920 | opera | opera | opera | 5144 |
+| 4921 | oportunis | oportunis | oportunis | 999999 |
+| 4922 | oportunisme | oportunisme | oportunisme | 999999 |
+| 4923 | Oposum | Oposum | Oposum | 999999 |
+| 4924 | opsyen | opsyen | pilihan | 999999 |
+| 4925 | optik | optik | optik | 11760 |
+| 4926 | optimis | optimis | optimis | 15070 |
+| 4927 | optimistik | optimistik | optimis | 23124 |
+| 4928 | optimum | optimum | optimum | 22851 |
+| 4929 | oran | oran | oran | 12615 |
+| 4930 | Oran, Algeria | Oran, Algeria | Oran | 999999 |
+| 4931 | orang | orang | orang | 13 |
+| 4932 | orang Barat | orang Barat | orang Barat | 999999 |
+| 4933 | Orang Belanda | Orang Belanda | Bangsa Belanda | 999999 |
+| 4934 | Orang Cina | Orang Cina | Orang Cina | 999999 |
+| 4935 | orang dalam | orang dalam | orang dalam | 999999 |
+| 4936 | orang hobatan | orang hobatan | ahli sihir | 999999 |
+| 4937 | Orang Inggeris | Orang Inggeris | Bangsa Inggris | 999999 |
+| 4938 | orang jemputan | orang jemputan | tamu | 999999 |
+| 4939 | orang lama | orang lama | veteran | 999999 |
+| 4940 | Orang Putih | Orang Putih | Bangsa Inggris | 999999 |
+| 4941 | Orang Samaria | Orang Samaria | Orang Samaria | 999999 |
+| 4942 | orang udik | orang udik | orang udik | 999999 |
+| 4943 | orang upahan | orang upahan | kuli | 999999 |
+| 4944 | orang Yahudi | orang Yahudi | Yahudi | 999999 |
+| 4945 | orang-orangan | orang-orangan | orang-orangan | 999999 |
+| 4946 | orbit | orbit | orbit | 5839 |
+| 4947 | Orchidales | Orchidales | Orchidales | 999999 |
+| 4948 | ordinal | ordinal | ordinal | 999999 |
+| 4949 | ordinat | ordinat | ordinat | 999999 |
+| 4950 | organ | organ | organ | 3552 |
+| 4951 | organik | organik | organik | 5145 |
+| 4952 | origami | origami | origami | 21619 |
+| 4953 | Orissa | Orissa | Orissa | 999999 |
+| 4954 | Orizaba | Orizaba | Orizaba | 999999 |
+| 4955 | orkestra | orkestra | orkestra | 12849 |
+| 4956 | Orleanais | Orleanais | Orleanais | 999999 |
+| 4957 | orleans | orleans | orleans | 8699 |
+| 4958 | Orly | Orly | Orly | 999999 |
+| 4959 | ornitologi | ornitologi | ornitologi | 999999 |
+| 4960 | Orono | Orono | Orono | 999999 |
+| 4961 | ortopedik | ortopedik | ortopedis | 999999 |
+| 4962 | osaka | osaka | osaka | 8535 |
+| 4963 | osiloskop | osiloskop | osiloskop | 999999 |
+| 4964 | osmosa | osmosa | osmosis | 999999 |
+| 4965 | osmosis | osmosis | osmosis | 999999 |
+| 4966 | osteopati | osteopati | osteopati | 999999 |
+| 4967 | osteoporosis | osteoporosis | osteoporosis | 999999 |
+| 4968 | Ostrava | Ostrava | Ostrava | 999999 |
+| 4969 | otak | otak | otak | 738 |
+| 4970 | otitis | otitis | kopok | 999999 |
+| 4971 | otologi | otologi | otologi | 999999 |
+| 4972 | otot | otot | otot | 2569 |
+| 4973 | Ottawa | Ottawa | Ottawa | 999999 |
+| 4974 | Ottumwa | Ottumwa | Ottumwa | 999999 |
+| 4975 | output | output | hasil | 20758 |
+| 4976 | ovari | ovari | ovari | 24603 |
+| 4977 | overhed | overhed | perbelanjaan | 999999 |
+| 4978 | Oviedo | Oviedo | Oviedo | 999999 |
+| 4979 | ovum | ovum | ovum | 999999 |
+| 4980 | Owensboro | Owensboro | Owensboro | 999999 |
+| 4981 | oxford | oxford | oxford | 7039 |
+| 4982 | Oxford English Dictionary | Oxford English Dictionary | Oxford English Dictionary | 999999 |
+| 4983 | ozon | ozon | ozon | 22853 |
+| 4984 | pacal | pacal | saya | 999999 |
+| 4985 | pacar kuku | pacar kuku | inai | 999999 |
+| 4986 | Pacific Northwest | Pacific Northwest | Pacific Northwest | 999999 |
+| 4987 | pada | pada | pada | 23 |
+| 4988 | padang tembak | padang tembak | padang tembak | 999999 |
+| 4989 | padat | padat | padat | 2250 |
+| 4990 | padatan | padatan | padatan | 999999 |
+| 4991 | paderi | paderi | gerejawi | 2723 |
+| 4992 | padi | padi | padi | 3736 |
+| 4993 | padu | padu | padu | 3119 |
+| 4994 | paduan | paduan | paduan | 22855 |
+| 4995 | Paducah | Paducah | Paducah | 999999 |
+| 4996 | pagar | pagar | pagar | 2342 |
+| 4997 | pagi | pagi | pagi | 249 |
+| 4998 | pagi-pagi | pagi-pagi | pagi-pagi | 999999 |
+| 4999 | pagoda | pagoda | pagoda | 27044 |
+| 5000 | paha | paha | paha | 7661 |
+| 5001 | pahat | pahat | pahat | 4823 |
+| 5002 | pahat kuku | pahat kuku | pahat | 999999 |
+| 5003 | Pahat Ukir | Pahat Ukir | Caelum | 999999 |
+| 5004 | pai | pai | pai | 6034 |
+| 5005 | Painted Desert | Painted Desert | Painted Desert | 999999 |
+| 5006 | paip | paip | pipa | 3424 |
+| 5007 | pajak | pajak | pajak | 8537 |
+| 5008 | pakaian | pakaian | pakaian | 834 |
+| 5009 | pakaian sedondon | pakaian sedondon | sedondon | 999999 |
+| 5010 | pakan | pakan | pakan | 21630 |
+| 5011 | pakatan | pakatan | kolaborasi | 2724 |
+| 5012 | pakistan | pakistan | pakistan | 1714 |
+| 5013 | paksa | paksa | paksa | 1587 |
+| 5014 | paksi | paksi | paksi | 17726 |
+| 5015 | paku | paku | paku | 7299 |
+| 5016 | pala | pala | pala | 6337 |
+| 5017 | paladium | paladium | paladium | 999999 |
+| 5018 | palam pencucuh | palam pencucuh | busi | 999999 |
+| 5019 | paleografi | paleografi | paleografi | 999999 |
+| 5020 | paleontologi | paleontologi | paleontologi | 999999 |
+| 5021 | Palermo | Palermo | Palermo | 999999 |
+| 5022 | palestine | palestine | palestine | 27046 |
+| 5023 | Palestrina | Palestrina | Palestrina | 999999 |
+| 5024 | paling | paling | paling | 168 |
+| 5025 | Pall Mall | Pall Mall | Pall Mall | 999999 |
+| 5026 | Palm Beach | Palm Beach | Palm Beach | 999999 |
+| 5027 | palpitasi | palpitasi | debaran | 999999 |
+| 5028 | palung | palung | palung | 27048 |
+| 5029 | Pam Angin | Pam Angin | Antlia | 999999 |
+| 5030 | panama | panama | panama | 12990 |
+| 5031 | panas | panas | panas | 457 |
+| 5032 | panas baran | panas baran | cepat | 999999 |
+| 5033 | panas terik | panas terik | panas terik | 999999 |
+| 5034 | panca | panca | lima | 999999 |
+| 5035 | pancang | pancang | pancang | 19679 |
+| 5036 | pancaragam | pancaragam | pancaragam | 20759 |
+| 5037 | panci | panci | panci | 20044 |
+| 5038 | pancuran | pancuran | pancuran | 12991 |
+| 5039 | pancutan | pancutan | semburan | 11969 |
+| 5040 | panduan | panduan | panduan | 3214 |
+| 5041 | panel | panel | panel | 3621 |
+| 5042 | panggang | panggang | panggang | 4915 |
+| 5043 | panggil | panggil | panggil | 458 |
+| 5044 | panggilan | panggilan | panggilan | 1526 |
+| 5045 | panggung wayang | panggung wayang | bioskop | 999999 |
+| 5046 | pangkalan | pangkalan | pangkalan | 1496 |
+| 5047 | pangkalan data | pangkalan data | pangkalan data | 999999 |
+| 5048 | pangkat | pangkat | pangkat | 2664 |
+| 5049 | panglima | panglima | panglima | 4824 |
+| 5050 | Pangloss | Pangloss | Pangloss | 999999 |
+| 5051 | pangsit | pangsit | pangsit | 999999 |
+| 5052 | Panini | Panini | Panini | 999999 |
+| 5053 | panitia | panitia | panitia | 9296 |
+| 5054 | panjang | panjang | panjang | 589 |
+| 5055 | pantai | pantai | pantai | 849 |
+| 5056 | pantang | pantang | pantang | 7300 |
+| 5057 | Panthera | Panthera | Panthera | 999999 |
+| 5058 | papa | papa | ayah | 1310 |
+| 5059 | papain | papain | papain | 999999 |
+| 5060 | papan | papan | papan | 1679 |
+| 5061 | papan hitam | papan hitam | papan tulis | 999999 |
+| 5062 | papan pemuka | papan pemuka | dasbor | 999999 |
+| 5063 | papan tulis | papan tulis | papan tulis | 999999 |
+| 5064 | Papeete | Papeete | Papeete | 999999 |
+| 5065 | paprika | paprika | paprika | 18772 |
+| 5066 | papua | papua | papua | 7302 |
+| 5067 | par | par | par | 8303 |
+| 5068 | parabola | parabola | parabola | 24607 |
+| 5069 | paradoks | paradoks | paradoks | 15224 |
+| 5070 | parafrasa | parafrasa | parafrasa | 999999 |
+| 5071 | Paramaribo | Paramaribo | Paramaribo | 999999 |
+| 5072 | paramedik | paramedik | paramedis | 19020 |
+| 5073 | parameter | parameter | parameter | 13858 |
+| 5074 | parang | parang | parang | 8700 |
+| 5075 | paranoia | paranoia | paranoia | 23038 |
+| 5076 | paranoid | paranoid | paranoid | 14645 |
+| 5077 | paranormal | paranormal | paranormal | 11971 |
+| 5078 | paraplegia | paraplegia | paraplegia | 999999 |
+| 5079 | paras | paras | paras | 2479 |
+| 5080 | parasit | parasit | parasit | 6035 |
+| 5081 | pare | pare | pare | 27060 |
+| 5082 | paria | paria | paria | 27061 |
+| 5083 | parit | parit | parit | 4468 |
+| 5084 | Parkersburg | Parkersburg | Parkersburg | 999999 |
+| 5085 | parket | parket | parket | 999999 |
+| 5086 | parlementer | parlementer | parlementer | 999999 |
+| 5087 | parlimen | parlimen | parlementer | 1160 |
+| 5088 | Parmenides | Parmenides | Parmenides | 999999 |
+| 5089 | parodi | parodi | parodi | 11401 |
+| 5090 | Parthenon | Parthenon | Parthenon | 999999 |
+| 5091 | Parti Buruh Jerman Sosialis Nasional | Parti Buruh Jerman Sosialis Nasional | Nationalsozialistische Deutsche Arbeiterpartei | 999999 |
+| 5092 | Parti Konservatif | Parti Konservatif | Partai Konservatif | 999999 |
+| 5093 | parti politik | parti politik | partai politik | 999999 |
+| 5094 | paru-paru | paru-paru | paru-paru | 999999 |
+| 5095 | pasal | pasal | pasal | 349 |
+| 5096 | pasangan | pasangan | pasangan | 865 |
+| 5097 | pasar | pasar | pasar | 1680 |
+| 5098 | pasaran saham | pasaran saham | bursa efek | 999999 |
+| 5099 | pascal | pascal | pascal | 21638 |
+| 5100 | Pashto | Pashto | Bahasa Pashtun | 999999 |
+| 5101 | pasif | pasif | pasif | 7303 |
+| 5102 | pasifisme | pasifisme | pasifisme | 999999 |
+| 5103 | pasir | pasir | pasir | 1652 |
+| 5104 | Pasitan Sepanyol | Pasitan Sepanyol | Inkuisisi Spanyol | 999999 |
+| 5105 | pasport | pasport | pas | 3680 |
+| 5106 | pasta | pasta | pasta | 6918 |
+| 5107 | pasta gigi | pasta gigi | pasta gigi | 999999 |
+| 5108 | pastel | pastel | pastel | 17218 |
+| 5109 | pasti | pasti | pasti | 295 |
+| 5110 | pastor | pastor | pastor | 11645 |
+| 5111 | pasukan | pasukan | pasukan | 197 |
+| 5112 | Patagonia | Patagonia | Patagonia | 999999 |
+| 5113 | Patagonian Desert | Patagonian Desert | Patagonian Desert | 999999 |
+| 5114 | patah | patah | patah | 988 |
+| 5115 | paten | paten | paten | 16761 |
+| 5116 | patera | patera | daun | 999999 |
+| 5117 | pateri | pateri | solder | 999999 |
+| 5118 | patik | patik | saya | 9625 |
+| 5119 | patogen | patogen | patogen | 22372 |
+| 5120 | patologi | patologi | patologi | 15786 |
+| 5121 | Patung Liberty | Patung Liberty | Patung Liberty | 999999 |
+| 5122 | paun | paun | paun | 3878 |
+| 5123 | pawagam | pawagam | bioskop | 7932 |
+| 5124 | pawaka | pawaka | api | 999999 |
+| 5125 | pawang | pawang | pawang | 22374 |
+| 5126 | payudara | payudara | payudara | 7800 |
+| 5127 | payung | payung | payung | 2344 |
+| 5128 | PBB | PBB | Perserikatan Bangsa-Bangsa | 999999 |
+| 5129 | pd | pd | paladium | 999999 |
+| 5130 | pd hakikatnya | pd hakikatnya | sebenarnya | 999999 |
+| 5131 | peanuts | peanuts | snoopy | 24611 |
+| 5132 | pear | pear | pir | 22858 |
+| 5133 | pecah | pecah | pecah | 1715 |
+| 5134 | pecahan | pecahan | pecahan | 9871 |
+| 5135 | pecomberan | pecomberan | lubang | 999999 |
+| 5136 | pecuk | pecuk | pecuk | 999999 |
+| 5137 | pedal | pedal | pedal | 14649 |
+| 5138 | pedas | pedas | pedas | 3425 |
+| 5139 | pedometer | pedometer | pedometer | 999999 |
+| 5140 | pegasus | pegasus | pegasus | 22376 |
+| 5141 | pegawai | pegawai | pegawai | 534 |
+| 5142 | peguam | peguam | peguam | 1117 |
+| 5143 | pegun | pegun | pegun | 17727 |
+| 5144 | pejabat | pejabat | kantor | 528 |
+| 5145 | pejuang | pejuang | pejuang | 1753 |
+| 5146 | pek | pek | pek | 5655 |
+| 5147 | peka | peka | peka | 8134 |
+| 5148 | pekak | pekak | pekak | 6037 |
+| 5149 | pekali | pekali | koefisien | 999999 |
+| 5150 | pekan | pekan | pekan | 2049 |
+| 5151 | pekat | pekat | pekat | 6541 |
+| 5152 | pekebun | pekebun | pekebun | 9411 |
+| 5153 | pekerja | pekerja | pekerja | 989 |
+| 5154 | pektin | pektin | pektin | 999999 |
+| 5155 | pelabuhan | pelabuhan | pelabuhan | 2386 |
+| 5156 | pelabur | pelabur | pelabur | 6919 |
+| 5157 | Pelagius | Pelagius | Pelagius | 999999 |
+| 5158 | pelajuan | pelajuan | pencepatan | 999999 |
+| 5159 | pelakuran | pelakuran | peleburan | 24612 |
+| 5160 | pelampau | pelampau | ekstremis | 24081 |
+| 5161 | pelampung | pelampung | pelampung | 14285 |
+| 5162 | pelana | pelana | pelana | 16345 |
+| 5163 | pelancar | pelancar | pelancar | 5292 |
+| 5164 | pelancong | pelancong | pelancong | 4470 |
+| 5165 | pelanggan | pelanggan | pelanggan | 1252 |
+| 5166 | pelanggar | pelanggar | pelanggar | 21649 |
+| 5167 | pelanggaran | pelanggaran | pelanggaran | 3879 |
+| 5168 | pelangi | pelangi | pelangi | 3810 |
+| 5169 | pelantikan | pelantikan | pelantikan | 10077 |
+| 5170 | pelari | pelari | pelari | 8305 |
+| 5171 | pelat | pelat | pelat | 20047 |
+| 5172 | pelata | pelata | pelata | 999999 |
+| 5173 | pelatih | pelatih | pelatih | 2571 |
+| 5174 | pelawak | pelawak | pelawak | 2835 |
+| 5175 | pelayan | pelayan | pelayan | 2208 |
+| 5176 | pelayaran | pelayaran | pelayaran | 7416 |
+| 5177 | pelaziman | pelaziman | penyesuaian | 999999 |
+| 5178 | peleburan | peleburan | peleburan | 24082 |
+| 5179 | pelembut | pelembut | pelembut | 999999 |
+| 5180 | pelengkap | pelengkap | pelengkap | 8306 |
+| 5181 | pelepah | pelepah | pelepah | 15788 |
+| 5182 | pelepas | pelepas | pelepas | 27080 |
+| 5183 | pelet | pelet | pelet | 20048 |
+| 5184 | pelincir | pelincir | pelumas | 24084 |
+| 5185 | pelindung | pelindung | pelindung | 3426 |
+| 5186 | pelobi | pelobi | pelobi | 999999 |
+| 5187 | peloncat | peloncat | pelompat | 999999 |
+| 5188 | peluang | peluang | peluang | 300 |
+| 5189 | pelucutan senjata | pelucutan senjata | perlucutan senjata | 999999 |
+| 5190 | peluh | peluh | peluh | 6341 |
+| 5191 | pelukan | pelukan | pelukan | 3273 |
+| 5192 | pelukis | pelukis | pelukis | 6428 |
+| 5193 | peluncur | peluncur | peluncur | 10771 |
+| 5194 | pelupa | pelupa | pelupa | 15789 |
+| 5195 | peluru | peluru | peluru | 714 |
+| 5196 | pemabuk | pemabuk | pemabuk | 27084 |
+| 5197 | pemacu | pemacu | pemacu | 6152 |
+| 5198 | pemadam api | pemadam api | pemadam api | 999999 |
+| 5199 | pemadaman | pemadaman | pemadaman | 24614 |
+| 5200 | pemahaman | pemahaman | pemahaman | 6038 |
+| 5201 | pemakan | pemakan | pemakan | 9413 |
+| 5202 | pemalas | pemalas | pemalas | 8307 |
+| 5203 | pemalsuan | pemalsuan | pemalsuan | 17729 |
+| 5204 | pemampat | pemampat | pemampat | 19025 |
+| 5205 | pemanah | pemanah | pemanah | 7510 |
+| 5206 | pemanas | pemanas | pemanas | 10531 |
+| 5207 | pemanasan | pemanasan | pemanasan | 6848 |
+| 5208 | pemancutan | pemancutan | ejakulasi | 999999 |
+| 5209 | pemandangan | pemandangan | pemandangan | 3274 |
+| 5210 | pemandu | pemandu | pemandu | 1187 |
+| 5211 | pemanggangan | pemanggangan | pemanggangan | 999999 |
+| 5212 | pemangku | pemangku | pemangku | 22379 |
+| 5213 | pemangsa | pemangsa | pemangsa | 3681 |
+| 5214 | pemanis | pemanis | pemanis | 16348 |
+| 5215 | pemantul | pemantul | reflektor | 999999 |
+| 5216 | pemarah | pemarah | pemarah | 14651 |
+| 5217 | pemasang | pemasang | pemasang | 999999 |
+| 5218 | pemasangan | pemasangan | pemasangan | 12617 |
+| 5219 | pemasaran | pemasaran | pemasaran | 10213 |
+| 5220 | pembabitan | pembabitan | penyertaan | 27087 |
+| 5221 | pembaca | pembaca | pembaca | 6920 |
+| 5222 | pembacaan | pembacaan | pembacaan | 13336 |
+| 5223 | pembaharuan | pembaharuan | reformasi | 11860 |
+| 5224 | pembajaan | pembajaan | penyuburan | 999999 |
+| 5225 | pembajak | pembajak | pembajak | 999999 |
+| 5226 | pembajakan | pembajakan | pembajakan | 999999 |
+| 5227 | pembakar | pembakar | pembakar | 10532 |
+| 5228 | pembakaran | pembakaran | pembakaran | 6613 |
+| 5229 | pembalak | pembalak | belandong | 999999 |
+| 5230 | pembalakan | pembalakan | pembalakan | 27088 |
+| 5231 | pembalasan | pembalasan | pembalasan | 9626 |
+| 5232 | pembalikan | pembalikan | pembalikan | 19685 |
+| 5233 | pembandaran | pembandaran | urbanisasi | 999999 |
+| 5234 | pembangun | pembangun | pembangun | 24617 |
+| 5235 | pembantah | pembantah | pembantah | 13337 |
+| 5236 | pembantaian | pembantaian | pembantaian | 21653 |
+| 5237 | pembantu | pembantu | pembantu | 1527 |
+| 5238 | pembaptisan | pembaptisan | pembaptisan | 19686 |
+| 5239 | pembaris | pembaris | penggaris | 21654 |
+| 5240 | pembatalan | pembatalan | pembatalan | 13567 |
+| 5241 | pembawa | pembawa | pembawa | 4310 |
+| 5242 | Pembawa Gentala | Pembawa Gentala | Auriga | 999999 |
+| 5243 | pembayar | pembayar | pembayar | 15227 |
+| 5244 | pembedahan | pembedahan | pembedahan | 2209 |
+| 5245 | pembedahan plastik | pembedahan plastik | bedah plastik | 999999 |
+| 5246 | pembekal | pembekal | pembekal | 8049 |
+| 5247 | pembeli | pembeli | pembeli | 5551 |
+| 5248 | pembelian | pembelian | pembelian | 4471 |
+| 5249 | pembentukan | pembentukan | pembentukan | 6747 |
+| 5250 | pemberat | pemberat | pemberat | 20417 |
+| 5251 | pemberatan | pemberatan | pemberatan | 999999 |
+| 5252 | pemberian | pemberian | pemberian | 3167 |
+| 5253 | pemberitahuan | pemberitahuan | pemberitahuan | 11648 |
+| 5254 | Pemberontakan Mexico | Pemberontakan Mexico | Revolusi Meksiko | 999999 |
+| 5255 | pembesar | pembesar | pembesar | 8050 |
+| 5256 | pembesar suara | pembesar suara | pengeras suara | 999999 |
+| 5257 | pembetulan | pembetulan | pembetulan | 9872 |
+| 5258 | pembetung | pembetung | betung | 23748 |
+| 5259 | pembiakan | pembiakan | pembiakan | 14140 |
+| 5260 | pembiakbakaan dalam | pembiakbakaan dalam | perkawinan sekerabat | 999999 |
+| 5261 | pembiayaan | pembiayaan | pembiayaan | 10215 |
+| 5262 | pembicara | pembicara | pembicara | 23429 |
+| 5263 | pembicaraan | pembicaraan | pembicaraan | 14288 |
+| 5264 | pembimbing | pembimbing | pembimbing | 16767 |
+| 5265 | pembocoran | pembocoran | pembocoran | 999999 |
+| 5266 | pembodek | pembodek | pengampu | 999999 |
+| 5267 | pemborosan | pemborosan | pemborosan | 999999 |
+| 5268 | pembuat | pembuat | pembuat | 3168 |
+| 5269 | pembuatan | pembuatan | pembuatan | 10078 |
+| 5270 | pembubar | pembubar | penerima | 999999 |
+| 5271 | pembubaran | pembubaran | pembubaran | 22860 |
+| 5272 | pembukuan | pembukuan | pembukuan | 999999 |
+| 5273 | pembunuh | pembunuh | pembunuh | 3169 |
+| 5274 | pembunuhan | pembunuhan | pembunuhan | 906 |
+| 5275 | pemburu | pemburu | pemburu | 1467 |
+| 5276 | pemecah | pemecah | pemecah | 10774 |
+| 5277 | pemecahan | pemecahan | pemecahan | 18348 |
+| 5278 | pemegang saham | pemegang saham | pemegang saham | 999999 |
+| 5279 | pemegangan | pemegangan | pemegangan | 999999 |
+| 5280 | pemenang | pemenang | pemenang | 1086 |
+| 5281 | pemendakan | pemendakan | presipitasi | 999999 |
+| 5282 | pemenjaraan | pemenjaraan | hukuman penjara | 22861 |
+| 5283 | pementasan | pementasan | pementasan | 8702 |
+| 5284 | pemeraman | pemeraman | pematangan | 999999 |
+| 5285 | pemerasan | pemerasan | pemerasan | 21657 |
+| 5286 | pemerintah | pemerintah | pemerintah | 2093 |
+| 5287 | pemerintah daerah | pemerintah daerah | pemerintah daerah | 999999 |
+| 5288 | pemikat | pemikat | pemikat | 22384 |
+| 5289 | pemilih | pemilih | pemilih | 12298 |
+| 5290 | pemilihan umum | pemilihan umum | pemilihan umum | 999999 |
+| 5291 | pemiliknegaraan | pemiliknegaraan | nasionalisasi | 999999 |
+| 5292 | pemimpin | pemimpin | pemimpin | 1030 |
+| 5293 | pemingitan | pemingitan | pengurungan | 999999 |
+| 5294 | peminjam | peminjam | peminjam | 22385 |
+| 5295 | peminta sedekah | peminta sedekah | pengemis | 999999 |
+| 5296 | pemintal | pemintal | pemintal | 999999 |
+| 5297 | pemisahan | pemisahan | pemisahan | 11649 |
+| 5298 | pemogok | pemogok | pemogok | 999999 |
+| 5299 | pemotong | pemotong | pemotong | 11650 |
+| 5300 | pempasteuran | pempasteuran | pasteurisasi | 999999 |
+| 5301 | pemukul | pemukul | pemukul | 11411 |
+| 5302 | pemula | pemula | pemula | 13712 |
+| 5303 | pemulihan | pemulihan | pemulihan | 3427 |
+| 5304 | pemumiaan | pemumiaan | mumifikasi | 999999 |
+| 5305 | pemungkiran | pemungkiran | penyangkalan | 999999 |
+| 5306 | pemuras | pemuras | pemuras | 999999 |
+| 5307 | pemusnah | pemusnah | pemusnah | 5293 |
+| 5308 | pemutusan | pemutusan | pemutusan | 24984 |
+| 5309 | pemuzik | pemuzik | musisi | 8912 |
+| 5310 | penaja | penaja | penaja | 7804 |
+| 5311 | penakik | penakik | penakik | 999999 |
+| 5312 | penaklukan | penaklukan | penaklukan | 12995 |
+| 5313 | penakung | penakung | takung | 999999 |
+| 5314 | penala | penala | penala | 999999 |
+| 5315 | penambah | penambah | penambah | 13568 |
+| 5316 | penanam | penanam | penanam | 999999 |
+| 5317 | penanaman | penanaman | penanaman | 18352 |
+| 5318 | penanda | penanda | penanda | 7512 |
+| 5319 | penandatanganan | penandatanganan | penandatanganan | 999999 |
+| 5320 | penangis | penangis | penangis | 999999 |
+| 5321 | penangkapan | penangkapan | penangkapan | 4727 |
+| 5322 | penanya | penanya | penanya | 999999 |
+| 5323 | penapis | penapis | penapis | 9416 |
+| 5324 | penari | penari | penari | 2480 |
+| 5325 | penaung | penaung | penaung | 19028 |
+| 5326 | pencabut | pencabut | pencabut | 999999 |
+| 5327 | pencahayaan | pencahayaan | pencahayaan | 16963 |
+| 5328 | pencakar langit | pencakar langit | pencakar langit | 999999 |
+| 5329 | pencanang | pencanang | pencanang | 999999 |
+| 5330 | pencapaian | pencapaian | pencapaian | 5150 |
+| 5331 | pencari | pencari | pencari | 5657 |
+| 5332 | pencarian | pencarian | pencarian | 2951 |
+| 5333 | pencatuan | pencatuan | pencatuan | 999999 |
+| 5334 | pencegah | pencegah | pencegah | 11413 |
+| 5335 | pencegahan | pencegahan | pencegahan | 5380 |
+| 5336 | pencemar | pencemar | pencemar | 20050 |
+| 5337 | pencemaran | pencemaran | pencemaran | 8137 |
+| 5338 | pencen | pencen | pensiun | 7043 |
+| 5339 | pencerita | pencerita | pencerita | 10217 |
+| 5340 | pencernaan | pencernaan | pencernaan | 17731 |
+| 5341 | pencerobohan | pencerobohan | pelanggaran | 4556 |
+| 5342 | pencetak | pencetak | pencetak | 12744 |
+| 5343 | pencipta | pencipta | pencipta | 3554 |
+| 5344 | penciuman | penciuman | penciuman | 999999 |
+| 5345 | pencorot | pencorot | pemalas | 999999 |
+| 5346 | pencuci | pencuci | pencuci | 4314 |
+| 5347 | pencucian | pencucian | pencucian | 20764 |
+| 5348 | pencucuh | pencucuh | cap | 13862 |
+| 5349 | pencucuhan | pencucuhan | pembakaran | 24087 |
+| 5350 | penculik | penculik | penculik | 15381 |
+| 5351 | penculikan | penculikan | penculikan | 6750 |
+| 5352 | pencuri | pencuri | pencuri | 5552 |
+| 5353 | pendaftaran | pendaftaran | pendaftaran | 4827 |
+| 5354 | pendahulu | pendahulu | pendahulu | 18353 |
+| 5355 | pendahuluan | pendahuluan | pendahuluan | 9875 |
+| 5356 | pendaki gunung | pendaki gunung | pendaki gunung | 999999 |
+| 5357 | pendakwa | pendakwa | pendakwa | 5553 |
+| 5358 | pendakwaan | pendakwaan | pendakwaan | 12619 |
+| 5359 | pendakwah | pendakwah | pendakwah | 9629 |
+| 5360 | pendalaman | pendalaman | pendalaman | 18354 |
+| 5361 | pendandan | pendandan | pengandam | 24088 |
+| 5362 | pendarahan | pendarahan | pendarahan | 5737 |
+| 5363 | pendaratan | pendaratan | pendaratan | 3005 |
+| 5364 | pendedahan | pendedahan | pendedahan | 8703 |
+| 5365 | pendek | pendek | pendek | 850 |
+| 5366 | pendemokrasian | pendemokrasian | pendemokrasian | 999999 |
+| 5367 | pendengar | pendengar | pendengar | 8310 |
+| 5368 | pendengaran | pendengaran | pendengaran | 6544 |
+| 5369 | penderia | penderia | sensor | 24619 |
+| 5370 | penderita | penderita | penderita | 27095 |
+| 5371 | penderitaan | penderitaan | penderitaan | 3682 |
+| 5372 | penderma | penderma | penderma | 7513 |
+| 5373 | pendeta | pendeta | pendeta | 3738 |
+| 5374 | pendidik | pendidik | pendidik | 10777 |
+| 5375 | pendorongan | pendorongan | mendorong | 20421 |
+| 5376 | pendosa | pendosa | pendosa | 11862 |
+| 5377 | penduduk | penduduk | penduduk | 947 |
+| 5378 | pendukung | pendukung | pendukung | 13342 |
+| 5379 | penebat | penebat | dielektrik | 23434 |
+| 5380 | penebusan | penebusan | penebusan | 15543 |
+| 5381 | penembak | penembak | penembak | 4636 |
+| 5382 | penembakan | penembakan | penembakan | 15544 |
+| 5383 | penemu | penemu | penemu | 22863 |
+| 5384 | penemu duga | penemu duga | pewawancara | 999999 |
+| 5385 | penemu ramah | penemu ramah | pewawancara | 999999 |
+| 5386 | penenggala | penenggala | pembajak | 999999 |
+| 5387 | penentang | penentang | penentang | 5738 |
+| 5388 | penentu | penentu | penentu | 9630 |
+| 5389 | penentuan | penentuan | penentuan | 13344 |
+| 5390 | penenun | penenun | penenun | 999999 |
+| 5391 | penenunan | penenunan | penenunan | 999999 |
+| 5392 | penepuan | penepuan | penyebaran | 999999 |
+| 5393 | penerang | penerang | penerang | 22389 |
+| 5394 | penerbang | penerbang | penerbang | 17732 |
+| 5395 | penerbangan | penerbangan | penerbangan | 866 |
+| 5396 | penerbit | penerbit | penerbit | 4996 |
+| 5397 | penerima | penerima | penerima | 3065 |
+| 5398 | penerimaan | penerimaan | penerimaan | 7664 |
+| 5399 | penetasan | penetasan | penetasan | 999999 |
+| 5400 | pengacara | pengacara | pengacara | 3881 |
+| 5401 | pengacau | pengacau | pengacau | 22864 |
+| 5402 | pengadil | pengadil | pengadil | 7665 |
+| 5403 | pengadilan | pengadilan | pengadilan | 5482 |
+| 5404 | pengadun | pengadun | pengadun | 27100 |
+| 5405 | pengagihan | pengagihan | pengagihan | 24089 |
+| 5406 | pengaktifan | pengaktifan | pengaktifan | 24090 |
+| 5407 | pengakuan | pengakuan | pengakuan | 4168 |
+| 5408 | pengalaman | pengalaman | pengalaman | 1279 |
+| 5409 | pengalir | pengalir | konduktor | 24091 |
+| 5410 | pengamal | pengamal | pengamal | 14293 |
+| 5411 | pengambilan | pengambilan | pengambilan | 3275 |
+| 5412 | pengamen | pengamen | pengamen | 999999 |
+| 5413 | pengampu | pengampu | pengampu | 999999 |
+| 5414 | pengampunan | pengampunan | pengampunan | 4728 |
+| 5415 | penganalisisan | penganalisisan | penganalisisan | 999999 |
+| 5416 | pengandam | pengandam | pengandam | 999999 |
+| 5417 | penganggur | penganggur | penganggur | 19689 |
+| 5418 | pengangguran | pengangguran | pengangguran | 9631 |
+| 5419 | pengangkut | pengangkut | pengangkut | 8541 |
+| 5420 | pengangkutan | pengangkutan | pengangkutan | 3066 |
+| 5421 | pengangkutan awam | pengangkutan awam | kendaraan umum | 999999 |
+| 5422 | penganiaya | penganiaya | penganiaya | 999999 |
+| 5423 | penganjur | penganjur | penganjur | 9632 |
+| 5424 | pengantara | pengantara | pengantara | 17439 |
+| 5425 | pengantaraan | pengantaraan | pengantaraan | 999999 |
+| 5426 | pengantin | pengantin | pengantin | 1754 |
+| 5427 | penganut | penganut | penganut | 8311 |
+| 5428 | penganyam | penganyam | penenun | 999999 |
+| 5429 | pengarah | pengarah | pengarah | 1311 |
+| 5430 | pengaruh | pengaruh | pengaruh | 3376 |
+| 5431 | pengasahan | pengasahan | pengasahan | 999999 |
+| 5432 | pengasingan | pengasingan | pengasingan | 5660 |
+| 5433 | pengasuh | pengasuh | pengasuh | 10927 |
+| 5434 | pengatur cara | pengatur cara | pemrogram | 999999 |
+| 5435 | pengaup | pengaup | pencedok | 999999 |
+| 5436 | pengaut | pengaut | pencedok | 999999 |
+| 5437 | pengawasan | pengawasan | pengawasan | 2775 |
+| 5438 | pengawet | pengawet | pengawet | 22392 |
+| 5439 | pengebom | pengebom | pengebom | 4472 |
+| 5440 | pengecaman | pengecaman | pengakuan | 9746 |
+| 5441 | pengecut | pengecut | pengecut | 3555 |
+| 5442 | pengecutan | pengecutan | penguncupan | 22866 |
+| 5443 | pengedar | pengedar | pengedar | 4916 |
+| 5444 | pengekstrakan | pengekstrakan | ekstraksi | 12621 |
+| 5445 | pengelamun | pengelamun | pengkhayal | 999999 |
+| 5446 | Pengelasan Perpuluhan Dewey | Pengelasan Perpuluhan Dewey | Klasifikasi Desimal Dewey | 999999 |
+| 5447 | pengembaraan | pengembaraan | pengembaraan | 2953 |
+| 5448 | pengemis | pengemis | pengemis | 7305 |
+| 5449 | pengemudi | pengemudi | pengemudi | 16615 |
+| 5450 | pengenaan | pengenaan | pengenaan | 21665 |
+| 5451 | pengeraman | pengeraman | pengeraman | 999999 |
+| 5452 | pengering | pengering | pengering | 19831 |
+| 5453 | pengesan | pengesan | sensor | 3882 |
+| 5454 | penggal | penggal | penggal | 7307 |
+| 5455 | penggali | penggali | penggali | 17575 |
+| 5456 | pengganas | pengganas | pengganas | 2133 |
+| 5457 | pengganggu | pengganggu | pengganggu | 11765 |
+| 5458 | pengganti | pengganti | pengganti | 2387 |
+| 5459 | penggantungan | penggantungan | penggantungan | 12854 |
+| 5460 | penggaris | penggaris | penggaris | 999999 |
+| 5461 | penggera | penggera | penggera | 14915 |
+| 5462 | penggergaji | penggergaji | penggergaji | 999999 |
+| 5463 | penggesek | penggesek | penggesek | 999999 |
+| 5464 | penggoda | penggoda | penggoda | 19832 |
+| 5465 | penggorengan | penggorengan | penggorengan | 999999 |
+| 5466 | penggubalan | penggubalan | pembuatan | 999999 |
+| 5467 | penghabisan | penghabisan | penghabisan | 23437 |
+| 5468 | penghadaman | penghadaman | pencernaan | 20052 |
+| 5469 | penghakisan | penghakisan | erosi | 999999 |
+| 5470 | penghalang | penghalang | penghalang | 6922 |
+| 5471 | penghambatan | penghambatan | penghambatan | 999999 |
+| 5472 | penghantar | penghantar | penghantar | 7667 |
+| 5473 | penghantaran | penghantaran | pengiriman | 2134 |
+| 5474 | penghasil | penghasil | penghasil | 18364 |
+| 5475 | penghasut | penghasut | penghasut | 27108 |
+| 5476 | penghentian | penghentian | penghentian | 18365 |
+| 5477 | penghibur | penghibur | penghibur | 11418 |
+| 5478 | penghijrahan | penghijrahan | penghijrahan | 15383 |
+| 5479 | penghinaan | penghinaan | penghinaan | 4009 |
+| 5480 | penghisap | penghisap | perokok | 23127 |
+| 5481 | penghormat | penghormat | penghormat | 999999 |
+| 5482 | penghubungan | penghubungan | penghubungan | 999999 |
+| 5483 | penghujung | penghujung | penghujung | 4010 |
+| 5484 | penghuni | penghuni | penghuni | 4087 |
+| 5485 | penghuni kampung | penghuni kampung | orang kampung | 999999 |
+| 5486 | pengijazahan | pengijazahan | kelulusan | 999999 |
+| 5487 | pengikis | pengikis | pengikis | 999999 |
+| 5488 | pengiklan | pengiklan | pengiklan | 999999 |
+| 5489 | pengiktirafan | pengiktirafan | pengakuan | 11652 |
+| 5490 | pengikut | pengikut | pengikut | 2345 |
+| 5491 | pengilang | pengilang | pengilang | 17733 |
+| 5492 | pengilat | pengilat | sampang | 999999 |
+| 5493 | pengimbang | pengimbang | pengimbang | 24094 |
+| 5494 | penginapan | penginapan | penginapan | 4315 |
+| 5495 | pengindustrian | pengindustrian | industrialisasi | 999999 |
+| 5496 | pengintip | pengintip | detektif | 9297 |
+| 5497 | pengintipan | pengintipan | spionase | 10535 |
+| 5498 | pengira | pengira | pembilang | 999999 |
+| 5499 | pengiraan | pengiraan | pengiraan | 5936 |
+| 5500 | pengiriman | pengiriman | pengiriman | 12855 |
+| 5501 | pengiring | pengiring | pengiring | 5842 |
+| 5502 | pengisi | pengisi | pengisi | 22396 |
+| 5503 | pengisian | pengisian | pengisian | 11420 |
+| 5504 | pengkhianat | pengkhianat | pengkhianat | 7308 |
+| 5505 | pengkhususan | pengkhususan | pengkhususan | 27112 |
+| 5506 | pengkhutbah | pengkhutbah | pensyarah | 24625 |
+| 5507 | pengkomposan | pengkomposan | kompos | 999999 |
+| 5508 | pengkonduksi | pengkonduksi | konduktor | 999999 |
+| 5509 | Pengkristianan | Pengkristianan | Kristenisasi | 999999 |
+| 5510 | pengkritik | pengkritik | pengkritik | 13347 |
+| 5511 | penglibatan | penglibatan | penyertaan | 8704 |
+| 5512 | penglihatan | penglihatan | penglihatan | 2891 |
+| 5513 | pengovuman | pengovuman | ovulasi | 999999 |
+| 5514 | penguat | penguat | penguat | 17225 |
+| 5515 | penguatan | penguatan | penguatan | 27113 |
+| 5516 | pengubah | pengubah | pengubah | 12997 |
+| 5517 | pengubatan | pengubatan | terapi | 20054 |
+| 5518 | penguin | penguin | penguin | 4401 |
+| 5519 | pengulangan | pengulangan | pengulangan | 15384 |
+| 5520 | pengumuman | pengumuman | pengumuman | 4998 |
+| 5521 | penguncupan | penguncupan | penguncupan | 999999 |
+| 5522 | pengundi | pengundi | pengundi | 9076 |
+| 5523 | pengundian | pengundian | pengundian | 18779 |
+| 5524 | pengungsian | pengungsian | pengungsian | 999999 |
+| 5525 | pengurusan | pengurusan | pengurusan | 2524 |
+| 5526 | pengusung | pengusung | pengusung | 999999 |
+| 5527 | peni | peni | peni | 27115 |
+| 5528 | peniaga | peniaga | peniaga | 3377 |
+| 5529 | penidur | penidur | penidur | 999999 |
+| 5530 | penilai | penilai | penilai | 17441 |
+| 5531 | penindas | penindas | penindas | 22870 |
+| 5532 | pening | pening | pusing | 3814 |
+| 5533 | pening-pening lalat | pening-pening lalat | gayang | 999999 |
+| 5534 | peningkatan | peningkatan | peningkatan | 5151 |
+| 5535 | peninjauan | peninjauan | peninjauan | 25383 |
+| 5536 | penipu | penipu | penipu | 2525 |
+| 5537 | penisilin | penisilin | penisilin | 23440 |
+| 5538 | peniup | peniup | tempeleng | 22605 |
+| 5539 | peniupan | peniupan | penggembungan | 999999 |
+| 5540 | penjaga | penjaga | penjaga | 1312 |
+| 5541 | penjahanam | penjahanam | pembunuh | 999999 |
+| 5542 | penjahat | penjahat | penjahat | 4999 |
+| 5543 | penjahat perang | penjahat perang | penjahat perang | 999999 |
+| 5544 | penjahit | penjahit | penjahit | 999999 |
+| 5545 | penjajap | penjajap | penjajap | 999999 |
+| 5546 | penjana | penjana | generator | 5938 |
+| 5547 | penjara | penjara | penjara | 1144 |
+| 5548 | penjarangan | penjarangan | penjarangan | 999999 |
+| 5549 | penjawab | penjawab | responden | 999999 |
+| 5550 | penjelasan | penjelasan | penjelasan | 2837 |
+| 5551 | penjelmaan | penjelmaan | penjelmaan | 12303 |
+| 5552 | penjenayah | penjenayah | pelanggar | 4012 |
+| 5553 | penjiplakan | penjiplakan | penjiplakan | 999999 |
+| 5554 | pennsylvania | pennsylvania | pennsylvania | 10321 |
+| 5555 | penolakan | penolakan | penolakan | 11422 |
+| 5556 | penolong | penolong | penolong | 6430 |
+| 5557 | penonton | penonton | penonton | 1896 |
+| 5558 | pensil | pensil | pensil | 9877 |
+| 5559 | pensiun | pensiun | pensiun | 21673 |
+| 5560 | penstoran | penstoran | penyimpanan | 999999 |
+| 5561 | pentadbir | pentadbir | pengarah | 20057 |
+| 5562 | pentadbiran | pentadbiran | pemberian | 4828 |
+| 5563 | pentafsiran | pentafsiran | terjemahan | 999999 |
+| 5564 | pentagon | pentagon | pentagon | 8914 |
+| 5565 | pentauliahan | pentauliahan | akreditasi | 999999 |
+| 5566 | penterjemahan | penterjemahan | terjemahan | 22400 |
+| 5567 | penternak | penternak | penanam | 19032 |
+| 5568 | penternakan | penternakan | pembiakan | 18780 |
+| 5569 | penuaan | penuaan | penuaan | 16360 |
+| 5570 | penubuhan | penubuhan | pembentukan | 7309 |
+| 5571 | penuh | penuh | penuh | 392 |
+| 5572 | penukar | penukar | penukar | 24629 |
+| 5573 | penumpahan darah | penumpahan darah | pertumpahan darah | 999999 |
+| 5574 | penumpangan | penumpangan | penumpangan | 999999 |
+| 5575 | penunggang | penunggang | penunggang | 4730 |
+| 5576 | penunjuk | penunjuk | penunjuk | 6431 |
+| 5577 | penutupan | penutupan | penutupan | 3556 |
+| 5578 | penutur asli | penutur asli | bahasa ibu | 999999 |
+| 5579 | penyajak | penyajak | penyajak | 24097 |
+| 5580 | Penyakit Addison | Penyakit Addison | Penyakit Addison | 999999 |
+| 5581 | Penyakit Alzheimer | Penyakit Alzheimer | bicara | 999999 |
+| 5582 | Penyakit Huntington | Penyakit Huntington | Penyakit Huntington | 999999 |
+| 5583 | penyakit jiwa | penyakit jiwa | paranoia | 999999 |
+| 5584 | penyakit kelamin | penyakit kelamin | penyakit kelamin | 999999 |
+| 5585 | penyakit mental | penyakit mental | gangguan | 999999 |
+| 5586 | penyalaan | penyalaan | pembakaran | 24630 |
+| 5587 | penyaliban | penyaliban | penyaliban | 999999 |
+| 5588 | penyamar | penyamar | penyamar | 20426 |
+| 5589 | penyamaran | penyamaran | penyamaran | 9748 |
+| 5590 | penyambungan | penyambungan | penyambungan | 20771 |
+| 5591 | penyapu ranjau | penyapu ranjau | kapal penyapu ranjau | 999999 |
+| 5592 | penyataan | penyataan | kenyataan | 27120 |
+| 5593 | penyebut | penyebut | penyebut | 999999 |
+| 5594 | penyedaran | penyedaran | kekecewaan | 999999 |
+| 5595 | penyedut | penyedut | sedotan | 22402 |
+| 5596 | penyeksa | penyeksa | penganiaya | 999999 |
+| 5597 | penyelam | penyelam | penyelam | 10323 |
+| 5598 | penyelamat | penyelamat | penyelamat | 2006 |
+| 5599 | penyelamatan | penyelamatan | penyelamatan | 5661 |
+| 5600 | penyelaras | penyelaras | koordinator | 25388 |
+| 5601 | penyelesai | penyelesai | penerima | 999999 |
+| 5602 | penyelesaian | penyelesaian | penyelesaian | 2007 |
+| 5603 | penyelia | penyelia | penyelia | 7514 |
+| 5604 | penyelidik | penyelidik | penyelidik | 10324 |
+| 5605 | penyelongkaran | penyelongkaran | penggeledahan | 999999 |
+| 5606 | penyeludupan | penyeludupan | penyeludupan | 7805 |
+| 5607 | penyeluk saku | penyeluk saku | pencuri | 999999 |
+| 5608 | penyembunyian | penyembunyian | penyembunyian | 999999 |
+| 5609 | penyempurnaan | penyempurnaan | penyempurnaan | 27121 |
+| 5610 | penyerang | penyerang | penyerang | 3068 |
+| 5611 | penyerap | penyerap | penyerap | 23444 |
+| 5612 | penyerapan | penyerapan | penyerapan | 14660 |
+| 5613 | penyerbukan | penyerbukan | penyerbukan | 999999 |
+| 5614 | penyesalan | penyesalan | penyesalan | 6236 |
+| 5615 | penyewa | penyewa | penyewa | 11423 |
+| 5616 | penyiar | penyiar | penyiar | 16365 |
+| 5617 | penyiasat | penyiasat | penanya | 5232 |
+| 5618 | penyimpan | penyimpan | penyimpan | 23446 |
+| 5619 | penyimpanan | penyimpanan | penyimpanan | 5485 |
+| 5620 | penyinar | penyinar | radiator | 999999 |
+| 5621 | penyingkiran | penyingkiran | penyingkiran | 12623 |
+| 5622 | penyodok | penyodok | penyodok | 27123 |
+| 5623 | penyongsangan | penyongsangan | pembalikan | 999999 |
+| 5624 | penyu | penyu | penyu | 3936 |
+| 5625 | penyuburan | penyuburan | penyuburan | 999999 |
+| 5626 | penyumbang | penyumbang | penyumbang | 10783 |
+| 5627 | penyunting | penyunting | penyunting | 14661 |
+| 5628 | penyusupan | penyusupan | penyusupan | 20427 |
+| 5629 | pepaya | pepaya | pepaya | 999999 |
+| 5630 | pepejal | pepejal | tegap | 15547 |
+| 5631 | Peperangan Tiga Puluh Tahun | Peperangan Tiga Puluh Tahun | Perang Tiga Puluh Tahun | 999999 |
+| 5632 | pepet | pepet | pepet | 999999 |
+| 5633 | Pepin | Pepin | Pepin | 999999 |
+| 5634 | peptida | peptida | peptida | 999999 |
+| 5635 | peptidase | peptidase | peptidase | 999999 |
+| 5636 | peragut | peragut | perampas | 22403 |
+| 5637 | perahu | perahu | perahu | 2136 |
+| 5638 | perahu layar | perahu layar | sekoci | 999999 |
+| 5639 | perak | perak | perak | 546 |
+| 5640 | perakaunan | perakaunan | akuntansi | 10930 |
+| 5641 | perakuan | perakuan | konsesi | 16367 |
+| 5642 | perakus | perakus | pelahap | 999999 |
+| 5643 | peramal | peramal | ahli nujum | 9638 |
+| 5644 | perampas | perampas | perampas | 8916 |
+| 5645 | perancang | perancang | perancang | 9213 |
+| 5646 | perancis | perancis | perancis | 1282 |
+| 5647 | perang | perang | perang | 341 |
+| 5648 | perang biologi | perang biologi | senjata biologi | 999999 |
+| 5649 | Perang Bunga Ros | Perang Bunga Ros | Perang Mawar | 999999 |
+| 5650 | Perang Enam Hari | Perang Enam Hari | Perang Enam Hari | 999999 |
+| 5651 | Perang Korea | Perang Korea | Perang Korea | 999999 |
+| 5652 | Perang Lepanto | Perang Lepanto | Pertempuran Lepanto | 999999 |
+| 5653 | Perang Ros | Perang Ros | Perang Mawar | 999999 |
+| 5654 | Perang Salib Kedua | Perang Salib Kedua | Perang Salib Kedua | 999999 |
+| 5655 | Perang Salib Keempat | Perang Salib Keempat | Perang Salib Keempat | 999999 |
+| 5656 | Perang Salib Keenam | Perang Salib Keenam | Perang Salib Keenam | 999999 |
+| 5657 | Perang Salib Kelima | Perang Salib Kelima | Perang Salib Kelima | 999999 |
+| 5658 | Perang Salib Ketiga | Perang Salib Ketiga | Perang Salib Ketiga | 999999 |
+| 5659 | Perang Salib Ketujuh | Perang Salib Ketujuh | Perang Salib Ketujuh | 999999 |
+| 5660 | Perang Salib Pertama | Perang Salib Pertama | Perang Salib Pertama | 999999 |
+| 5661 | perang saudara | perang saudara | perang saudara | 999999 |
+| 5662 | Perang Saudara Amerika | Perang Saudara Amerika | Perang Saudara Amerika Serikat | 999999 |
+| 5663 | Perang Saudara England | Perang Saudara England | Perang Saudara Inggris | 999999 |
+| 5664 | Perang Saudara Inggeris | Perang Saudara Inggeris | Perang Saudara Inggris | 999999 |
+| 5665 | Perang Saudara Sepanyol | Perang Saudara Sepanyol | Perang Saudara Spanyol | 999999 |
+| 5666 | Perang Seratus Tahun | Perang Seratus Tahun | Perang Seratus Tahun | 999999 |
+| 5667 | Perang Tiga Puluh Tahun | Perang Tiga Puluh Tahun | Perang Tiga Puluh Tahun | 999999 |
+| 5668 | Perang Warisan Sepanyol | Perang Warisan Sepanyol | Perang Suksesi Spanyol | 999999 |
+| 5669 | Perang Yom Kippur | Perang Yom Kippur | Perang Yom Kippur | 999999 |
+| 5670 | perangkat | perangkat | perangkat | 13989 |
+| 5671 | perangsang | perangsang | perangsang | 16967 |
+| 5672 | perantis | perantis | pelatih | 999999 |
+| 5673 | perarakan | perarakan | perarakan | 5001 |
+| 5674 | peras ugut | peras ugut | pemerasan | 999999 |
+| 5675 | perasa | perasa | perasa | 11056 |
+| 5676 | perasan | perasan | perasan | 1617 |
+| 5677 | perasmian | perasmian | pembukaan | 4402 |
+| 5678 | peraturan | peraturan | peraturan | 784 |
+| 5679 | perawan tua | perawan tua | perawan tua | 999999 |
+| 5680 | perawatan | perawatan | perawatan | 11976 |
+| 5681 | perayaan | perayaan | perayaan | 3378 |
+| 5682 | perayau | perayau | penipu | 12999 |
+| 5683 | perayu | perayu | perayu | 999999 |
+| 5684 | perbandaran | perbandaran | perbandaran | 13350 |
+| 5685 | perbarisan | perbarisan | perarakan | 10325 |
+| 5686 | perbualan | perbualan | perbualan | 4829 |
+| 5687 | perbudakan | perbudakan | perbudakan | 23752 |
+| 5688 | percaya | percaya | percaya | 231 |
+| 5689 | percetakan | percetakan | percetakan | 11426 |
+| 5690 | percubaan | percubaan | eksperimen | 2526 |
+| 5691 | percuma | percuma | gratis | 1313 |
+| 5692 | perdamaian | perdamaian | perdamaian | 5233 |
+| 5693 | perdana | perdana | perdana | 1528 |
+| 5694 | perebutan | perebutan | perebutan | 13717 |
+| 5695 | peredam | peredam | peredam | 999999 |
+| 5696 | peredaran | peredaran | peredaran | 11427 |
+| 5697 | pereka | pereka | desainer | 9639 |
+| 5698 | perempuan | perempuan | wanita | 179 |
+| 5699 | perempuan cabul | perempuan cabul | perempuan jalang | 999999 |
+| 5700 | perempuan simpanan | perempuan simpanan | perempuan simpanan | 999999 |
+| 5701 | perenang | perenang | perenang | 11058 |
+| 5702 | perenggan | perenggan | perenggan | 14662 |
+| 5703 | Pergamum | Pergamum | Pergamum | 999999 |
+| 5704 | pergelangan tangan | pergelangan tangan | pergelangan tangan | 999999 |
+| 5705 | Pergerakan Brown | Pergerakan Brown | Gerak Brown | 999999 |
+| 5706 | pergi | pergi | pergi | 87 |
+| 5707 | pergigian | pergigian | pergigian | 18369 |
+| 5708 | Pergunungan Ararat | Pergunungan Ararat | Ararat | 999999 |
+| 5709 | Pergunungan Carpathia | Pergunungan Carpathia | Pegunungan Carpathia | 999999 |
+| 5710 | Pergunungan Caucasus | Pergunungan Caucasus | Pegunungan Kaukasus | 999999 |
+| 5711 | Pergunungan Ural | Pergunungan Ural | Pegunungan Ural | 999999 |
+| 5712 | perhimpunan | perhimpunan | perhimpunan | 1118 |
+| 5713 | peri | peri | peri | 10088 |
+| 5714 | peribadi | peribadi | pribadi | 728 |
+| 5715 | perikanan | perikanan | perikanan | 14663 |
+| 5716 | perikardium | perikardium | perikardium | 999999 |
+| 5717 | Perikatan Utara | Perikatan Utara | Aliansi Utara | 999999 |
+| 5718 | Perikatan Utara Afghan | Perikatan Utara Afghan | Aliansi Utara | 999999 |
+| 5719 | Perikatan Utara Afghanistan | Perikatan Utara Afghanistan | Aliansi Utara | 999999 |
+| 5720 | perincian | perincian | perincian | 10327 |
+| 5721 | perintis | perintis | perintis | 13351 |
+| 5722 | perisai | perisai | perisai | 1589 |
+| 5723 | perisian | perisian | perangkat lunak | 5664 |
+| 5724 | perisik | perisik | risikan | 7312 |
+| 5725 | perisikan | perisikan | spionase | 3216 |
+| 5726 | periskop | periskop | periskop | 999999 |
+| 5727 | peristiwa | peristiwa | peristiwa | 2727 |
+| 5728 | perisytiharan | perisytiharan | pengumuman | 22877 |
+| 5729 | peritonitis | peritonitis | peritonitis | 999999 |
+| 5730 | periuk | periuk | periuk | 4014 |
+| 5731 | perjanjian | perjanjian | perjanjian | 633 |
+| 5732 | perkakasan | perkakasan | perangkat keras | 13572 |
+| 5733 | perkara | perkara | perkara | 313 |
+| 5734 | perkauman | perkauman | perkauman | 6345 |
+| 5735 | perkhatanan | perkhatanan | penyunatan | 999999 |
+| 5736 | perkhemahan | perkhemahan | kemah | 9298 |
+| 5737 | perkhidmatan | perkhidmatan | servis | 1529 |
+| 5738 | perkongsian | perkongsian | perkongsian | 4831 |
+| 5739 | perlembagaan | perlembagaan | perlembagaan | 6545 |
+| 5740 | Perlembagaan Amerika Syarikat | Perlembagaan Amerika Syarikat | Konstitusi Amerika Serikat | 999999 |
+| 5741 | perlindungan | perlindungan | perlindungan | 968 |
+| 5742 | perlumbaan | perlumbaan | mengumpulkan | 2050 |
+| 5743 | permainan | permainan | permainan | 422 |
+| 5744 | permaisuri | permaisuri | permaisuri | 1970 |
+| 5745 | permanganat | permanganat | permanganat | 999999 |
+| 5746 | permanian | permanian | inseminasi | 999999 |
+| 5747 | permanian beradas | permanian beradas | inseminasi buatan | 999999 |
+| 5748 | permata | permata | permata | 2574 |
+| 5749 | permen | permen | permen | 12507 |
+| 5750 | permintaan | permintaan | permintaan | 1145 |
+| 5751 | perminyakan | perminyakan | perminyakan | 999999 |
+| 5752 | permisif | permisif | permisif | 999999 |
+| 5753 | permit | permit | kebebasan | 9083 |
+| 5754 | permukaan | permukaan | permukaan | 2433 |
+| 5755 | permusuhan | permusuhan | permusuhan | 6620 |
+| 5756 | pernafasan | pernafasan | pernapasan | 4171 |
+| 5757 | pernah | pernah | pernah | 95 |
+| 5758 | pernyataan | pernyataan | pernyataan | 5382 |
+| 5759 | perokok | perokok | perokok | 16617 |
+| 5760 | peroksida | peroksida | peroksida | 999999 |
+| 5761 | perompak | perompak | perompak | 7807 |
+| 5762 | peronda | peronda | peronda | 8715 |
+| 5763 | perosak | perosak | kuman | 5296 |
+| 5764 | perpaduan | perpaduan | perpaduan | 2347 |
+| 5765 | perpuluhan | perpuluhan | perpuluhan | 20064 |
+| 5766 | perpustakaan | perpustakaan | perpustakaan | 3624 |
+| 5767 | persaraan | persaraan | bersara | 7515 |
+| 5768 | Persatuan Pembangunan Antarabangsa | Persatuan Pembangunan Antarabangsa | Asosiasi Pembangunan Internasional | 999999 |
+| 5769 | persaudaraan | persaudaraan | persaudaraan | 7163 |
+| 5770 | persekitaran | persekitaran | suasana | 3742 |
+| 5771 | persekutuan | persekutuan | persekutuan | 929 |
+| 5772 | persembunyian | persembunyian | persembunyian | 10328 |
+| 5773 | perseorangan | perseorangan | perseorangan | 9085 |
+| 5774 | Persepolis | Persepolis | Persepolis | 999999 |
+| 5775 | perseptif | perseptif | perseptif | 999999 |
+| 5776 | Persetiaan Versailles | Persetiaan Versailles | Perjanjian Versailles | 999999 |
+| 5777 | persetujuan | persetujuan | persetujuan | 2838 |
+| 5778 | persidangan | persidangan | persidangan | 3937 |
+| 5779 | persilangan | persilangan | persilangan | 15386 |
+| 5780 | personaliti | personaliti | tokoh | 6237 |
+| 5781 | perspektif | perspektif | perspektif | 8455 |
+| 5782 | perspirasi | perspirasi | berkeringat | 999999 |
+| 5783 | persuratan | persuratan | persuratan | 27151 |
+| 5784 | pertahanan | pertahanan | pertahanan | 1188 |
+| 5785 | pertanda | pertanda | pertanda | 12317 |
+| 5786 | pertanian | pertanian | pertanian | 4475 |
+| 5787 | pertapa | pertapa | pertapa | 20776 |
+| 5788 | pertarakan | pertarakan | pertarakan | 999999 |
+| 5789 | pertembungan | pertembungan | pertembungan | 11148 |
+| 5790 | Pertempuran Britain | Pertempuran Britain | Pertempuran Britania | 999999 |
+| 5791 | Pertempuran Lepanto | Pertempuran Lepanto | Pertempuran Lepanto | 999999 |
+| 5792 | Pertempuran Midway | Pertempuran Midway | Pertempuran Midway | 999999 |
+| 5793 | Pertempuran Navarino | Pertempuran Navarino | Pertempuran Navarino | 999999 |
+| 5794 | Pertempuran Solferino | Pertempuran Solferino | Pertempuran Solferino | 999999 |
+| 5795 | Pertempuran Zama | Pertempuran Zama | Pertempuran Zama | 999999 |
+| 5796 | pertemuan | pertemuan | pertemuan | 1717 |
+| 5797 | Pertubuhan Bangsa-Bangsa Bersatu | Pertubuhan Bangsa-Bangsa Bersatu | Perserikatan Bangsa-Bangsa | 999999 |
+| 5798 | Pertubuhan Buruh Antarabangsa | Pertubuhan Buruh Antarabangsa | Organisasi Buruh Internasional | 999999 |
+| 5799 | Pertubuhan Negara-Negara Amerika | Pertubuhan Negara-Negara Amerika | Oas, Albay | 999999 |
+| 5800 | Pertubuhan Pembebasan Palestin | Pertubuhan Pembebasan Palestin | Organisasi Pembebasan Palestina | 999999 |
+| 5801 | Pertubuhan Penerbangan Awam Antarabangsa | Pertubuhan Penerbangan Awam Antarabangsa | Organisasi Penerbangan Sipil Internasional | 999999 |
+| 5802 | Pertubuhan Perdagangan Sedunia | Pertubuhan Perdagangan Sedunia | Organisasi Perdagangan Dunia | 999999 |
+| 5803 | Pertubuhan Perjanjian Atlantik Utara | Pertubuhan Perjanjian Atlantik Utara | Pakta Pertahanan Atlantik Utara | 999999 |
+| 5804 | pertumpahan darah | pertumpahan darah | pertumpahan darah | 999999 |
+| 5805 | pertumpuan | pertumpuan | pertemuan | 999999 |
+| 5806 | pertunangan | pertunangan | pertunangan | 7164 |
+| 5807 | peru | peru | peru | 9881 |
+| 5808 | perubatan | perubatan | medis | 1393 |
+| 5809 | perumah | perumah | tuan rumah | 24102 |
+| 5810 | perumahan | perumahan | perumahan | 5742 |
+| 5811 | perunding | perunding | perunding | 8546 |
+| 5812 | perundingan | perundingan | perundingan | 10935 |
+| 5813 | Perundingan Menghadkan Senjata Strategik | Perundingan Menghadkan Senjata Strategik | garam | 999999 |
+| 5814 | peruntukan | peruntukan | peruntukan | 4088 |
+| 5815 | perut | perut | perut | 1370 |
+| 5816 | pesalah | pesalah | pelanggar | 7516 |
+| 5817 | pesantren | pesantren | pesantren | 7671 |
+| 5818 | pesara | pesara | pesara | 12318 |
+| 5819 | pesawat | pesawat | pesawat | 356 |
+| 5820 | peserta | peserta | peserta | 2294 |
+| 5821 | peshawar | peshawar | peshawar | 27157 |
+| 5822 | pesimis | pesimis | pesimis | 999999 |
+| 5823 | pesimisme | pesimisme | pesimisme | 999999 |
+| 5824 | pesimistik | pesimistik | pesimis | 999999 |
+| 5825 | Peso Chile | Peso Chile | Peso Chili | 999999 |
+| 5826 | Peso Mexico | Peso Mexico | Peso Meksiko | 999999 |
+| 5827 | pesuruhjaya | pesuruhjaya | duta | 2893 |
+| 5828 | peta | peta | peta | 1057 |
+| 5829 | petak | petak | petak | 4318 |
+| 5830 | petak umpet | petak umpet | petak umpet | 999999 |
+| 5831 | petang | petang | sore | 885 |
+| 5832 | Peter Pan | Peter Pan | Peter Pan | 999999 |
+| 5833 | petersburg | petersburg | petersburg | 22410 |
+| 5834 | peti | peti | peti | 1189 |
+| 5835 | peti besi | peti besi | peti besi | 999999 |
+| 5836 | petir | petir | petir | 4476 |
+| 5837 | petrokimia | petrokimia | petrokimia | 999999 |
+| 5838 | petrologi | petrologi | petrologi | 999999 |
+| 5839 | petua | petua | petunjuk | 9089 |
+| 5840 | petunjuk | petunjuk | petunjuk | 2575 |
+| 5841 | pewarna | pewarna | pewarna | 14667 |
+| 5842 | pewawancara | pewawancara | pewawancara | 999999 |
+| 5843 | Philip Augustus | Philip Augustus | Philip Augustus | 999999 |
+| 5844 | Philip V | Philip V | Philip V | 999999 |
+| 5845 | Philippi | Philippi | Philippi | 999999 |
+| 5846 | Philistia | Philistia | Philistia | 999999 |
+| 5847 | Photius | Photius | Photius | 999999 |
+| 5848 | pi | pi | pi | 5234 |
+| 5849 | piala | piala | piala | 1011 |
+| 5850 | piano | piano | piano | 3686 |
+| 5851 | piatu | piatu | piatu | 8316 |
+| 5852 | pica | pica | pica | 999999 |
+| 5853 | picagari | picagari | alat suntik | 999999 |
+| 5854 | Piciformes | Piciformes | Piciformes | 999999 |
+| 5855 | Pierrot | Pierrot | Pierrot | 999999 |
+| 5856 | pigmen | pigmen | pigmen | 999999 |
+| 5857 | pigmentasi | pigmentasi | pigmentasi | 999999 |
+| 5858 | pihak | pihak | pihak | 393 |
+| 5859 | pijin | pijin | pijin | 999999 |
+| 5860 | pika | pika | pika | 12627 |
+| 5861 | pikul | pikul | pikul | 16378 |
+| 5862 | pil | pil | pil | 5486 |
+| 5863 | pilihan raya umum | pilihan raya umum | pemilihan umum | 999999 |
+| 5864 | pin | pin | pin | 3496 |
+| 5865 | pinang | pinang | pinang | 1531 |
+| 5866 | Pine Bluff | Pine Bluff | Pine Bluff | 999999 |
+| 5867 | pinggan | pinggan | pinggan | 3560 |
+| 5868 | pinggang | pinggang | pinggang | 1590 |
+| 5869 | pinggiran | pinggiran | pinggiran | 5074 |
+| 5870 | pinggul | pinggul | pinggul | 9644 |
+| 5871 | Pinsk | Pinsk | Pinsk | 999999 |
+| 5872 | pintu | pintu | pintu | 460 |
+| 5873 | pintu belakang | pintu belakang | pintu belakang | 999999 |
+| 5874 | pion | pion | pion | 999999 |
+| 5875 | pipa | pipa | pipa | 17578 |
+| 5876 | pipet | pipet | pipet | 999999 |
+| 5877 | pipi | pipi | pipi | 6548 |
+| 5878 | pipit | pipit | pipit | 13356 |
+| 5879 | piramid | piramid | limas | 5235 |
+| 5880 | piring hitam | piring hitam | piring hitam | 999999 |
+| 5881 | piring terbang | piring terbang | piring terbang | 999999 |
+| 5882 | piromania | piromania | piromania | 999999 |
+| 5883 | Pisa | Pisa | Pisa | 999999 |
+| 5884 | pisah | pisah | pisah | 14919 |
+| 5885 | pisang | pisang | pisang | 2008 |
+| 5886 | pisau | pisau | pisau | 2009 |
+| 5887 | Pises | Pises | Pises | 999999 |
+| 5888 | pistil | pistil | putik | 999999 |
+| 5889 | pistol | pistol | pistol | 2388 |
+| 5890 | pita ukur | pita ukur | pengukur | 999999 |
+| 5891 | pittsburgh | pittsburgh | pittsburgh | 13867 |
+| 5892 | Pittsfield | Pittsfield | Pittsfield | 999999 |
+| 5893 | piutang | piutang | piutang | 999999 |
+| 5894 | piza | piza | piza | 10540 |
+| 5895 | planet | planet | planet | 766 |
+| 5896 | plankton | plankton | plankton | 13868 |
+| 5897 | plasma | plasma | plasma | 8721 |
+| 5898 | plasmodium | plasmodium | plasmodium | 999999 |
+| 5899 | plastid | plastid | plastid | 999999 |
+| 5900 | plastik | plastik | plastik | 3380 |
+| 5901 | plat | plat | plat | 2729 |
+| 5902 | Plataea | Plataea | Plataea | 999999 |
+| 5903 | platform | platform | platform | 5236 |
+| 5904 | platonik | platonik | platonik | 999999 |
+| 5905 | plebisit | plebisit | plebisit | 999999 |
+| 5906 | plosif | plosif | plosif | 999999 |
+| 5907 | plumbum | plumbum | plumbum | 11655 |
+| 5908 | pluto | pluto | pluto | 18380 |
+| 5909 | plutokrasi | plutokrasi | plutokrasi | 999999 |
+| 5910 | plutokrat | plutokrat | plutokrasi | 999999 |
+| 5911 | plutonium | plutonium | plutonium | 16619 |
+| 5912 | pneumonia | pneumonia | pneumonia | 999999 |
+| 5913 | Pocatello | Pocatello | Pocatello | 999999 |
+| 5914 | podium | podium | podium | 10094 |
+| 5915 | pogrom | pogrom | pogrom | 999999 |
+| 5916 | pohon | pohon | pohon | 3432 |
+| 5917 | pokok | pokok | pohon | 535 |
+| 5918 | Pokok Limau Kumkuat | Pokok Limau Kumkuat | Buah Kumkuat | 999999 |
+| 5919 | Pokok Strawberi | Pokok Strawberi | Fragaria | 999999 |
+| 5920 | Pokok Tebu | Pokok Tebu | Tebu | 999999 |
+| 5921 | pokok teh | pokok teh | teh | 999999 |
+| 5922 | polder | polder | polder | 999999 |
+| 5923 | polemik | polemik | polemik | 13360 |
+| 5924 | poliandri | poliandri | poliandri | 999999 |
+| 5925 | poligami | poligami | poligami | 13361 |
+| 5926 | poligon | poligon | poligon | 999999 |
+| 5927 | polimer | polimer | polimer | 17450 |
+| 5928 | Polinesia | Polinesia | Polinesia | 999999 |
+| 5929 | polio | polio | polio | 24643 |
+| 5930 | poliomielitis | poliomielitis | polio | 999999 |
+| 5931 | polis | polis | polisi | 323 |
+| 5932 | polis tentera | polis tentera | polisi militer | 999999 |
+| 5933 | polisakarida | polisakarida | polisakarida | 999999 |
+| 5934 | polisemi | polisemi | polisemi | 999999 |
+| 5935 | polisi | polisi | kebijakan | 1468 |
+| 5936 | politburo | politburo | politbiro | 999999 |
+| 5937 | politeknik | politeknik | politeknik | 6549 |
+| 5938 | politik | politik | politik | 670 |
+| 5939 | polo | polo | polo | 15389 |
+| 5940 | polo air | polo air | polo air | 999999 |
+| 5941 | polonium | polonium | polonium | 999999 |
+| 5942 | polos | polos | polos | 22883 |
+| 5943 | pompeii | pompeii | pompeii | 17451 |
+| 5944 | pondan | pondan | banci | 8142 |
+| 5945 | pondok | pondok | pondok | 4641 |
+| 5946 | ponen | ponen | banci | 999999 |
+| 5947 | Pontiac | Pontiac | Pontiac | 999999 |
+| 5948 | Pontius Pilate | Pontius Pilate | Pontius Pilatus | 999999 |
+| 5949 | Pontus | Pontus | Pontus | 999999 |
+| 5950 | pop | pop | pop | 2576 |
+| 5951 | popi | popi | popi | 22886 |
+| 5952 | Poplar Bluff | Poplar Bluff | Poplar Bluff | 999999 |
+| 5953 | popular | popular | pop | 1897 |
+| 5954 | populasi | populasi | populasi | 7518 |
+| 5955 | porselin | porselin | tembikar | 999999 |
+| 5956 | Port Louis | Port Louis | Port Louis | 999999 |
+| 5957 | Port Moresby | Port Moresby | Port Moresby | 999999 |
+| 5958 | Port Sudan | Port Sudan | Port Sudan | 999999 |
+| 5959 | Porte, Piedmont | Porte, Piedmont | Porte, Italia | 999999 |
+| 5960 | porter | porter | porter | 10423 |
+| 5961 | portland | portland | portland | 9301 |
+| 5962 | Porto Novo | Porto Novo | Porto Novo | 999999 |
+| 5963 | portugis | portugis | portugis | 5848 |
+| 5964 | pos | pos | pos | 1337 |
+| 5965 | positif | positif | positif | 1190 |
+| 5966 | positivisme | positivisme | positivisme | 999999 |
+| 5967 | positron | positron | positron | 999999 |
+| 5968 | poskad | poskad | kartu pos | 17232 |
+| 5969 | poskod | poskod | kodepos | 27189 |
+| 5970 | poster | poster | poster | 4479 |
+| 5971 | posyen | posyen | guna-guna | 999999 |
+| 5972 | potensi | potensi | potensi | 4089 |
+| 5973 | potong | potong | memotong | 1532 |
+| 5974 | Potsdam | Potsdam | Potsdam | 999999 |
+| 5975 | Praia | Praia | Praia | 999999 |
+| 5976 | prairie | prairie | prairi | 25404 |
+| 5977 | praktik | praktik | praktik | 25405 |
+| 5978 | pramugari | pramugari | pramugari | 10330 |
+| 5979 | pramuka | pramuka | pramuka | 16388 |
+| 5980 | prasejarah | prasejarah | prasejarah | 17744 |
+| 5981 | praseodimium | praseodimium | praseodimium | 999999 |
+| 5982 | Praxiteles | Praxiteles | Praxiteles | 999999 |
+| 5983 | prebet | prebet | tamtama | 8143 |
+| 5984 | prejudis | prejudis | segi | 23462 |
+| 5985 | premium | premium | premium | 6550 |
+| 5986 | prerogatif | prerogatif | prerogatif | 999999 |
+| 5987 | presbiopia | presbiopia | presbiopia | 999999 |
+| 5988 | presiden | presiden | presiden | 461 |
+| 5989 | presidium | presidium | presidium | 999999 |
+| 5990 | preskripsi | preskripsi | preskripsi | 16389 |
+| 5991 | Pretoria | Pretoria | Pretoria | 999999 |
+| 5992 | primer | primer | primer | 21715 |
+| 5993 | primitif | primitif | primitif | 7421 |
+| 5994 | Prinsip Pascal | Prinsip Pascal | Hukum Pascal | 999999 |
+| 5995 | prisma | prisma | prisma | 999999 |
+| 5996 | probosis | probosis | belalai | 999999 |
+| 5997 | profesion | profesion | pekerjaan | 14299 |
+| 5998 | profesional | profesional | profesional | 2010 |
+| 5999 | profil | profil | profil | 4321 |
+| 6000 | progesteron | progesteron | progesteron | 999999 |
+| 6001 | prognosis | prognosis | prognosis | 999999 |
+| 6002 | Program Apollo | Program Apollo | Program Apollo | 999999 |
+| 6003 | progresif | progresif | progresif | 22415 |
+| 6004 | projek | projek | rancangan | 1563 |
+| 6005 | prolaktin | prolaktin | laktogen | 999999 |
+| 6006 | prometheus | prometheus | prometheus | 13722 |
+| 6007 | prometium | prometium | prometium | 999999 |
+| 6008 | promosi | promosi | promosi | 2577 |
+| 6009 | promoter | promoter | penganjur | 24113 |
+| 6010 | propana | propana | propana | 999999 |
+| 6011 | prosa | prosa | prosa | 999999 |
+| 6012 | prosedur | prosedur | prosedur | 2956 |
+| 6013 | proses | proses | proses | 1620 |
+| 6014 | prostat | prostat | prostat | 25408 |
+| 6015 | protagonis | protagonis | protagonis | 999999 |
+| 6016 | protaktinium | protaktinium | protaktinium | 999999 |
+| 6017 | protein | protein | protein | 3433 |
+| 6018 | protektorat | protektorat | protektorat | 999999 |
+| 6019 | Proterozoik | Proterozoik | Proterozoikum | 999999 |
+| 6020 | protokol | protokol | protokol | 2730 |
+| 6021 | proton | proton | proton | 2213 |
+| 6022 | protozoa | protozoa | protozoa | 999999 |
+| 6023 | Provence | Provence | Provence | 999999 |
+| 6024 | pseudosiesis | pseudosiesis | kehamilan palsu | 999999 |
+| 6025 | psikiatri | psikiatri | psikiatri | 6852 |
+| 6026 | psikik | psikik | jiwa | 16971 |
+| 6027 | psikolinguistik | psikolinguistik | psikolinguistik | 999999 |
+| 6028 | psikologi | psikologi | psikologi | 2957 |
+| 6029 | psikosomatik | psikosomatik | psikosomatik | 999999 |
+| 6030 | psikoterapi | psikoterapi | psikoterapi | 999999 |
+| 6031 | psoriasis | psoriasis | psoriasis | 999999 |
+| 6032 | Ptah | Ptah | Ptah | 999999 |
+| 6033 | Ptolemy I | Ptolemy I | Ptolemy I | 999999 |
+| 6034 | puak kiri | puak kiri | pihak kiri | 999999 |
+| 6035 | puas | puas | puas | 2348 |
+| 6036 | puasa | puasa | puasa | 3817 |
+| 6037 | pub | pub | pub | 9303 |
+| 6038 | pucat | pucat | pucat | 6044 |
+| 6039 | pudina | pudina | pepermin | 13002 |
+| 6040 | puding | puding | puding | 8725 |
+| 6041 | Pueblo | Pueblo | Pueblo | 999999 |
+| 6042 | Puget Sound | Puget Sound | Puget Sound | 999999 |
+| 6043 | pujaan | pujaan | pujaan | 6045 |
+| 6044 | pujian | pujian | pujian | 2776 |
+| 6045 | pukul | pukul | memukul | 394 |
+| 6046 | pula | pula | pula | 283 |
+| 6047 | pulai | pulai | pulai | 14678 |
+| 6048 | pulas | pulas | pulas | 17749 |
+| 6049 | pulau | pulau | pulau | 590 |
+| 6050 | Pulau Bali | Pulau Bali | Bali | 999999 |
+| 6051 | Pulau Bouvet | Pulau Bouvet | Pulau Bouvet | 999999 |
+| 6052 | Pulau Man | Pulau Man | Pulau Man | 999999 |
+| 6053 | Pulau Selatan | Pulau Selatan | Pulau Selatan | 999999 |
+| 6054 | Pulau Wight | Pulau Wight | Pulau Wight | 999999 |
+| 6055 | pulih | pulih | pulih | 2732 |
+| 6056 | pulmonari | pulmonari | paru-paru | 999999 |
+| 6057 | puluh | puluh | sepuluh | 1439 |
+| 6058 | Puncak Adam | Puncak Adam | Puncak Adam | 999999 |
+| 6059 | pundi | pundi | pundi | 14679 |
+| 6060 | punggung | punggung | punggung | 5238 |
+| 6061 | Punta Arenas | Punta Arenas | Punta Arenas | 999999 |
+| 6062 | puntung api | puntung api | cap | 999999 |
+| 6063 | puntung rokok | puntung rokok | rokok | 999999 |
+| 6064 | purata | purata | rata-rata | 8321 |
+| 6065 | purba | purba | purba | 2733 |
+| 6066 | purnama | purnama | bulan | 7317 |
+| 6067 | Pusan | Pusan | Pusan | 999999 |
+| 6068 | pusat | pusat | pusat | 614 |
+| 6069 | pustakawan | pustakawan | pustakawan | 15233 |
+| 6070 | puteri | puteri | aru | 868 |
+| 6071 | Puteri Teratai | Puteri Teratai | Andromeda | 999999 |
+| 6072 | putih | putih | putih | 342 |
+| 6073 | putih telur | putih telur | putih telur | 999999 |
+| 6074 | putik | putik | putik | 19155 |
+| 6075 | puting | puting | puting | 5669 |
+| 6076 | putrajaya | putrajaya | putrajaya | 2894 |
+| 6077 | puyuh | puyuh | puyuh | 16974 |
+| 6078 | pyongyang | pyongyang | pyongyang | 9095 |
+| 6079 | Pyrenees | Pyrenees | Pirenia | 999999 |
+| 6080 | pythagoras | pythagoras | pythagoras | 12859 |
+| 6081 | qaf | qaf | qaf | 999999 |
+| 6082 | qatar | qatar | qatar | 11444 |
+| 6083 | Qin Shi Huang Ti | Qin Shi Huang Ti | Qin Shi Huang Ti | 999999 |
+| 6084 | quebec | quebec | quebec | 23467 |
+| 6085 | queens | queens | queens | 9096 |
+| 6086 | Quetzalcoatl | Quetzalcoatl | Quetzalcoatl | 999999 |
+| 6087 | Quintana Roo | Quintana Roo | Quintana Roo | 999999 |
+| 6088 | Quito | Quito | Quito | 999999 |
+| 6089 | Qum | Qum | Qum | 999999 |
+| 6090 | rabun senja | rabun senja | rabun senja | 999999 |
+| 6091 | rabung | rabung | rabung | 17455 |
+| 6092 | racun | racun | racun | 2529 |
+| 6093 | racun herba | racun herba | herbisida | 999999 |
+| 6094 | racun kulat | racun kulat | fungisida | 999999 |
+| 6095 | racun perosak | racun perosak | pestisida | 999999 |
+| 6096 | racun serangga | racun serangga | insektisida | 999999 |
+| 6097 | radang | radang | radang | 15234 |
+| 6098 | radang paru-paru | radang paru-paru | pneumonia | 999999 |
+| 6099 | radar | radar | radar | 3333 |
+| 6100 | radian | radian | radian | 999999 |
+| 6101 | radikal | radikal | radikal | 7318 |
+| 6102 | radioaktif | radioaktif | radioaktif | 7811 |
+| 6103 | radioterapi | radioterapi | radioterapi | 999999 |
+| 6104 | radium | radium | radium | 999999 |
+| 6105 | radius | radius | radius | 11447 |
+| 6106 | radon | radon | radon | 999999 |
+| 6107 | ragbi | ragbi | rugbi | 10098 |
+| 6108 | rahang | rahang | rahang | 8547 |
+| 6109 | rahib | rahib | rahib | 10331 |
+| 6110 | rahsia | rahsia | rahsia | 740 |
+| 6111 | Rahu | Rahu | Rahu | 999999 |
+| 6112 | rai | rai | rai | 7054 |
+| 6113 | raja | raja | raja | 284 |
+| 6114 | Raja Permaisuri Agung | Raja Permaisuri Agung | permaisuri | 999999 |
+| 6115 | rajah | rajah | rajah | 5386 |
+| 6116 | raket | raket | raket | 15236 |
+| 6117 | raksasa | raksasa | raksasa | 2841 |
+| 6118 | Raksasa Loch Ness | Raksasa Loch Ness | Monster Loch Ness | 999999 |
+| 6119 | rakyat | rakyat | rakyat | 270 |
+| 6120 | raleigh | raleigh | raleigh | 17582 |
+| 6121 | rali | rali | mengumpulkan | 999999 |
+| 6122 | ram | ram | ram | 3122 |
+| 6123 | rama | rama | ayah | 2434 |
+| 6124 | ramah | ramah | ramah | 4405 |
+| 6125 | ramalan | ramalan | ramalan | 3561 |
+| 6126 | Ramayana | Ramayana | Ramayana | 999999 |
+| 6127 | Rambouillet | Rambouillet | Rambouillet | 999999 |
+| 6128 | rambut | rambut | rambut | 656 |
+| 6129 | Rambut Berenice | Rambut Berenice | Coma Berenices | 999999 |
+| 6130 | rambutan | rambutan | rambutan | 6354 |
+| 6131 | rami | rami | rami | 10801 |
+| 6132 | rampasan | rampasan | rampasan | 4561 |
+| 6133 | ramping | ramping | kecil | 24652 |
+| 6134 | rancang | rancang | rancang | 3381 |
+| 6135 | rang | rang | rang | 5240 |
+| 6136 | rangka | rangka | rangka | 4645 |
+| 6137 | ransel | ransel | ransel | 999999 |
+| 6138 | ranti | ranti | ranti | 999999 |
+| 6139 | rapat | rapat | rapat | 1192 |
+| 6140 | Rapid City | Rapid City | Rapid City | 999999 |
+| 6141 | rapsodi | rapsodi | rapsodi | 999999 |
+| 6142 | raptai | raptai | latihan | 18409 |
+| 6143 | rapuh | rapuh | rapuh | 6356 |
+| 6144 | rasmi | rasmi | formal | 1034 |
+| 6145 | rasul | rasul | rasul | 2959 |
+| 6146 | rata | rata | rata | 1121 |
+| 6147 | ratu | ratu | ratu | 1163 |
+| 6148 | Ratu Kerusi | Ratu Kerusi | Cassiopeia | 999999 |
+| 6149 | ratus | ratus | ratus | 2670 |
+| 6150 | ratusan | ratusan | ratusan | 3627 |
+| 6151 | raungan | raungan | raungan | 27263 |
+| 6152 | Rawalpindi | Rawalpindi | Rawalpindi | 999999 |
+| 6153 | raya | raya | besar | 27 |
+| 6154 | rayuan | rayuan | rayuan | 2297 |
+| 6155 | reaktif | reaktif | reaktif | 27271 |
+| 6156 | reaktor | reaktor | reaktor | 5744 |
+| 6157 | realisme | realisme | realisme | 25417 |
+| 6158 | realistik | realistik | kenyataan | 11870 |
+| 6159 | realpolitik | realpolitik | realpolitik | 999999 |
+| 6160 | reban | reban | reban | 19043 |
+| 6161 | reben | reben | pita | 9304 |
+| 6162 | rebung | rebung | rebung | 16621 |
+| 6163 | rebusan | rebusan | rebusan | 21748 |
+| 6164 | Red Cloud | Red Cloud | Red Cloud | 999999 |
+| 6165 | Redding | Redding | Redding | 999999 |
+| 6166 | refleksi | refleksi | refleksi | 16622 |
+| 6167 | reflektor | reflektor | reflektor | 999999 |
+| 6168 | reformasi | reformasi | reformasi | 9651 |
+| 6169 | Reformasi Protestan | Reformasi Protestan | Reformasi Protestan | 999999 |
+| 6170 | regata | regata | regata | 999999 |
+| 6171 | reges | reges | reges | 999999 |
+| 6172 | Reggane | Reggane | Reggane | 999999 |
+| 6173 | regresif | regresif | regresif | 999999 |
+| 6174 | regu | regu | regu | 14925 |
+| 6175 | rekahan | rekahan | retakan | 13875 |
+| 6176 | rekan | rekan | rekan | 10806 |
+| 6177 | rekod | rekod | mendaftarkan | 1089 |
+| 6178 | rekonstruksi | rekonstruksi | rekonstruksi | 999999 |
+| 6179 | rekreasi | rekreasi | rekreasi | 14692 |
+| 6180 | rekrut | rekrut | rekrut | 11872 |
+| 6181 | rel | rel | rel | 7678 |
+| 6182 | relativisme | relativisme | relativisme | 999999 |
+| 6183 | relung | relung | relung | 20076 |
+| 6184 | rem | rem | rem | 11152 |
+| 6185 | rem tangan | rem tangan | rem tangan | 999999 |
+| 6186 | remaja | remaja | remaja | 1122 |
+| 6187 | remang | remang | remang | 999999 |
+| 6188 | Rembrandt | Rembrandt | Rembrandt | 999999 |
+| 6189 | rembulan | rembulan | bulan | 15086 |
+| 6190 | remeh | remeh | remeh | 5941 |
+| 6191 | rempah | rempah | rempah | 6553 |
+| 6192 | renang | renang | berenang | 3382 |
+| 6193 | rencana | rencana | rencana | 1216 |
+| 6194 | renda | renda | renda | 19392 |
+| 6195 | rendah | rendah | rendah | 615 |
+| 6196 | rendahan | rendahan | rendahan | 24128 |
+| 6197 | rendidih | rendidih | merebus | 999999 |
+| 6198 | Rene-Robert Cavelier | Rene-Robert Cavelier | Rene-Robert Cavelier | 999999 |
+| 6199 | rengga | rengga | rengga | 999999 |
+| 6200 | renin | renin | renin | 999999 |
+| 6201 | renium | renium | renium | 999999 |
+| 6202 | rentak | rentak | rentak | 7425 |
+| 6203 | rentetan | rentetan | rentetan | 15088 |
+| 6204 | renungan | renungan | renungan | 10335 |
+| 6205 | reorganisasi | reorganisasi | reorganisasi | 999999 |
+| 6206 | reorientasi | reorientasi | reorientasi | 999999 |
+| 6207 | reptilia | reptilia | reptilia | 15238 |
+| 6208 | republik | republik | republik | 5559 |
+| 6209 | Republik Rom | Republik Rom | Republik Romawi | 999999 |
+| 6210 | Republik Weimar | Republik Weimar | Republik Weimar | 999999 |
+| 6211 | republikan | republikan | republik | 24130 |
+| 6212 | reput fros | reput fros | pelepuhan | 999999 |
+| 6213 | reputasi | reputasi | reputasi | 4248 |
+| 6214 | reras | reras | reras | 999999 |
+| 6215 | resaman | resaman | organik | 999999 |
+| 6216 | resensi | resensi | resensi | 999999 |
+| 6217 | resep | resep | resep | 24131 |
+| 6218 | reseptor | reseptor | reseptor | 999999 |
+| 6219 | resimen | resimen | resimen | 999999 |
+| 6220 | resipi | resipi | resep | 6554 |
+| 6221 | resit | resit | tanda terima | 7426 |
+| 6222 | resital | resital | resital | 999999 |
+| 6223 | resmi | resmi | resmi | 9753 |
+| 6224 | respirator | respirator | respirator | 999999 |
+| 6225 | responden | responden | responden | 21758 |
+| 6226 | responsif | responsif | responsif | 21759 |
+| 6227 | retakan | retakan | retakan | 18794 |
+| 6228 | retina | retina | retina | 13579 |
+| 6229 | retorik | retorik | retorik | 17243 |
+| 6230 | reuben | reuben | reuben | 17458 |
+| 6231 | Revolusi Cuba | Revolusi Cuba | Revolusi Kuba | 999999 |
+| 6232 | Revolusi Kebudayaan | Revolusi Kebudayaan | Revolusi Kebudayaan | 999999 |
+| 6233 | Revolusi Mexico | Revolusi Mexico | Revolusi Meksiko | 999999 |
+| 6234 | Revolusi Perancis | Revolusi Perancis | Revolusi Perancis | 999999 |
+| 6235 | Revolusi Perindustrian | Revolusi Perindustrian | Revolusi Industri | 999999 |
+| 6236 | revolusioner | revolusioner | revolusioner | 22898 |
+| 6237 | Reykjavik | Reykjavik | Reykjavik | 999999 |
+| 6238 | Rhone-Alpes | Rhone-Alpes | Rhone-Alpes | 999999 |
+| 6239 | Rhynchocoela | Rhynchocoela | Nemertea | 999999 |
+| 6240 | riboflavin | riboflavin | riboflavin | 999999 |
+| 6241 | ribu | ribu | ribu | 1621 |
+| 6242 | ribuan | ribuan | ribuan | 2578 |
+| 6243 | ribut angin | ribut angin | taufan | 999999 |
+| 6244 | ribut salji | ribut salji | badai salju | 999999 |
+| 6245 | Richard I | Richard I | Richard I | 999999 |
+| 6246 | Riga | Riga | Riga | 999999 |
+| 6247 | Right Bank | Right Bank | Right Bank | 999999 |
+| 6248 | rim | rim | rim | 10545 |
+| 6249 | rima | rima | rima | 27306 |
+| 6250 | rimba | rimba | hutan | 52 |
+| 6251 | rimpang | rimpang | rimpang | 999999 |
+| 6252 | rindu | rindu | rindu | 1533 |
+| 6253 | ring | ring | ring | 6048 |
+| 6254 | ringan | ringan | ringan | 2298 |
+| 6255 | ringkasan | ringkasan | ringkasan | 10105 |
+| 6256 | rinitis | rinitis | rinitis | 999999 |
+| 6257 | rintangan | rintangan | rintangan | 4735 |
+| 6258 | rio | rio | rio | 2393 |
+| 6259 | risalah | risalah | risalah | 7524 |
+| 6260 | risikan | risikan | risikan | 8735 |
+| 6261 | ritual | ritual | ritual | 4919 |
+| 6262 | Riyadh | Riyadh | Riyadh | 999999 |
+| 6263 | rizom | rizom | rimpang | 999999 |
+| 6264 | ro | ro | ro | 12345 |
+| 6265 | Rob Roy | Rob Roy | Rob Roy | 999999 |
+| 6266 | Robespierre | Robespierre | Robespierre | 999999 |
+| 6267 | Robin Hood | Robin Hood | Robin Hood | 999999 |
+| 6268 | Robinson Crusoe | Robinson Crusoe | Robinson Crusoe | 999999 |
+| 6269 | robot | robot | robot | 2897 |
+| 6270 | Rochambeau | Rochambeau | Rochambeau | 999999 |
+| 6271 | rock | rock | musik rok | 1899 |
+| 6272 | Rock Springs | Rock Springs | Rock Springs | 999999 |
+| 6273 | rod | rod | batang | 8329 |
+| 6274 | roda | roda | roda | 2167 |
+| 6275 | rodium | rodium | rodium | 999999 |
+| 6276 | rohani | rohani | rohani | 7680 |
+| 6277 | rohaniwan | rohaniwan | rohaniwan | 999999 |
+| 6278 | roi | roi | roi | 27315 |
+| 6279 | rok | rok | rok | 9426 |
+| 6280 | roket | roket | roket | 2394 |
+| 6281 | rokok | rokok | rokok | 2672 |
+| 6282 | rolet | rolet | rolet | 999999 |
+| 6283 | Rolet Rusia | Rolet Rusia | Russian Roulette | 999999 |
+| 6284 | romania | romania | rumania | 7681 |
+| 6285 | romantis | romantis | romantis | 5389 |
+| 6286 | Roseau | Roseau | Roseau | 999999 |
+| 6287 | roset | roset | roset | 999999 |
+| 6288 | Rosh Hashana | Rosh Hashana | Rosh Hashanah | 999999 |
+| 6289 | Rosh Hashanah | Rosh Hashanah | Rosh Hashanah | 999999 |
+| 6290 | Rostock | Rostock | Rostock | 999999 |
+| 6291 | Rostov | Rostov | Rostov | 999999 |
+| 6292 | roswell | roswell | roswell | 24660 |
+| 6293 | rotan | rotan | rotan | 4563 |
+| 6294 | Rothschild | Rothschild | Rothschild | 999999 |
+| 6295 | roti | roti | roti | 1286 |
+| 6296 | Royal Society | Royal Society | Royal Society | 999999 |
+| 6297 | royalti | royalti | royalti | 21769 |
+| 6298 | ru | ru | ru | 10813 |
+| 6299 | ruang | ruang | ruang | 616 |
+| 6300 | ruang legar | ruang legar | dataran | 999999 |
+| 6301 | ruang udara | ruang udara | ruang udara | 999999 |
+| 6302 | Rubiaceae | Rubiaceae | Rubiaceae | 999999 |
+| 6303 | rubidium | rubidium | rubidium | 999999 |
+| 6304 | rujukan | rujukan | rujukan | 5670 |
+| 6305 | rum | rum | rum | 7816 |
+| 6306 | rumah | rumah | rumah | 102 |
+| 6307 | rumah asap | rumah asap | rumah asap | 999999 |
+| 6308 | rumah sembelih | rumah sembelih | pembantaian | 999999 |
+| 6309 | rumit | rumit | rumit | 2674 |
+| 6310 | rumpai | rumpai | rumput | 8056 |
+| 6311 | Rumpelstiltskin | Rumpelstiltskin | Rumpelstiltskin | 999999 |
+| 6312 | rumput | rumput | rumput | 2675 |
+| 6313 | rumput jalang | rumput jalang | tapak dara | 999999 |
+| 6314 | rumus | rumus | rumus | 13385 |
+| 6315 | rumusan | rumusan | formula | 16425 |
+| 6316 | runcit | runcit | runcit | 5390 |
+| 6317 | rundingan | rundingan | rundingan | 5746 |
+| 6318 | Rundstedt | Rundstedt | Rundstedt | 999999 |
+| 6319 | runtuhan | runtuhan | runtuhan | 5241 |
+| 6320 | rupa | rupa | rupa | 1147 |
+| 6321 | rupa taip | rupa taip | fon | 999999 |
+| 6322 | rupee | rupee | rupee | 15401 |
+| 6323 | rupiah | rupiah | rupiah | 18427 |
+| 6324 | Ruritanian | Ruritanian | Ruritanian | 999999 |
+| 6325 | Rus | Rus | Rus | 999999 |
+| 6326 | Rustbelt | Rustbelt | Rustbelt | 999999 |
+| 6327 | rusuk | rusuk | rusuk | 5076 |
+| 6328 | ruterfordium | ruterfordium | ruterfordium | 999999 |
+| 6329 | ruth | ruth | ruth | 6161 |
+| 6330 | Rutland | Rutland | Rutland | 999999 |
+| 6331 | saat | saat | saat | 489 |
+| 6332 | sabah | sabah | sabah | 715 |
+| 6333 | sabak | sabak | sabak | 7945 |
+| 6334 | sabatikal | sabatikal | sabatikal | 999999 |
+| 6335 | sabit | sabit | sabit | 11463 |
+| 6336 | sabun | sabun | sabun | 6241 |
+| 6337 | sabut | sabut | sabut | 23662 |
+| 6338 | sadap | sadap | sadap | 999999 |
+| 6339 | sadar | sadar | sadar | 4920 |
+| 6340 | saderi | saderi | seledri | 27340 |
+| 6341 | sadis | sadis | sadis | 17463 |
+| 6342 | sadisme | sadisme | sadisme | 999999 |
+| 6343 | saga | saga | saga | 10108 |
+| 6344 | Saginaw | Saginaw | Saginaw | 999999 |
+| 6345 | sagu | sagu | sagu | 14703 |
+| 6346 | sah | sah | sah | 1254 |
+| 6347 | sahaja | sahaja | saja | 305 |
+| 6348 | Sailor King | Sailor King | Sailor King | 999999 |
+| 6349 | sains | sains | sains | 1534 |
+| 6350 | Saint Joan | Saint Joan | Saint Joan | 999999 |
+| 6351 | saintifik | saintifik | sains | 5561 |
+| 6352 | sais | sais | sais | 999999 |
+| 6353 | saka | saka | saka | 7328 |
+| 6354 | sakit jantung | sakit jantung | serangan jantung | 999999 |
+| 6355 | saksi | saksi | saksi | 2484 |
+| 6356 | saksofon | saksofon | saksofon | 20446 |
+| 6357 | salad | salad | selada | 5747 |
+| 6358 | salah | salah | salah | 96 |
+| 6359 | salah agak | salah agak | salah agak | 999999 |
+| 6360 | salah laku | salah laku | kesalahan | 999999 |
+| 6361 | salah mengerti | salah mengerti | salah mengerti | 999999 |
+| 6362 | salai | salai | salai | 12870 |
+| 6363 | salib | salib | salib | 4019 |
+| 6364 | salin | salin | salin | 6163 |
+| 6365 | salinan | salinan | salinan | 2777 |
+| 6366 | saling | saling | saling | 908 |
+| 6367 | salji | salji | salju | 2629 |
+| 6368 | salju | salju | salju | 9107 |
+| 6369 | salmon | salmon | salmon | 11464 |
+| 6370 | salmonela | salmonela | salmonela | 999999 |
+| 6371 | Salome | Salome | Salome | 999999 |
+| 6372 | salon | salon | salon | 10339 |
+| 6373 | salur nadi | salur nadi | arteri | 999999 |
+| 6374 | saluran | saluran | saluran | 1442 |
+| 6375 | salzburg | salzburg | salzburg | 21783 |
+| 6376 | sama | sama | sama | 66 |
+| 6377 | sama ukur | sama ukur | simetri | 999999 |
+| 6378 | saman | saman | saman | 3175 |
+| 6379 | samara | samara | samara | 15664 |
+| 6380 | samaran | samaran | samaran | 5944 |
+| 6381 | Samaria | Samaria | Samaria | 999999 |
+| 6382 | samaritan | samaritan | orang samaria | 25435 |
+| 6383 | samarium | samarium | samarium | 999999 |
+| 6384 | samawi | samawi | samawi | 22443 |
+| 6385 | samba | samba | samba | 25436 |
+| 6386 | sambalewa | sambalewa | sambalewa | 999999 |
+| 6387 | sambat | sambat | sambat | 999999 |
+| 6388 | sambilan | sambilan | sambilan | 10427 |
+| 6389 | sambungan | sambungan | sambungan | 3222 |
+| 6390 | sampah | sampah | sampah | 870 |
+| 6391 | sampan | sampan | sampan | 9759 |
+| 6392 | sampang | sampang | sampang | 999999 |
+| 6393 | sampingan | sampingan | sampingan | 3945 |
+| 6394 | Samson | Samson | Samson | 999999 |
+| 6395 | samuel | samuel | samuel | 9657 |
+| 6396 | samurai | samurai | samurai | 5851 |
+| 6397 | San Angelo | San Angelo | San Angelo | 999999 |
+| 6398 | San Luis Potosi | San Luis Potosi | San Luis Potosi | 999999 |
+| 6399 | San Pedro Sula | San Pedro Sula | San Pedro Sula | 999999 |
+| 6400 | San Salvador | San Salvador | San Salvador | 999999 |
+| 6401 | sana | sana | sana | 351 |
+| 6402 | sanatorium | sanatorium | sanatorium | 999999 |
+| 6403 | sandang | sandang | sandang | 24142 |
+| 6404 | sandaran | sandaran | sandaran | 8548 |
+| 6405 | sandiwara | sandiwara | sandiwara | 9430 |
+| 6406 | sanga | sanga | sanga | 16790 |
+| 6407 | sangat | sangat | sangat | 150 |
+| 6408 | sangkar | sangkar | sangkar | 7168 |
+| 6409 | Santa Cruz, Bolivia | Santa Cruz, Bolivia | Santa Cruz | 999999 |
+| 6410 | santai | santai | santai | 3888 |
+| 6411 | santan | santan | santan | 13391 |
+| 6412 | Santapan Terakhir | Santapan Terakhir | Perjamuan Malam | 999999 |
+| 6413 | santiago | santiago | santiago | 7688 |
+| 6414 | Sao Goncalo | Sao Goncalo | Sao Goncalo | 999999 |
+| 6415 | Sao Louis | Sao Louis | Sao Louis | 999999 |
+| 6416 | Sao Paulo | Sao Paulo | Sao Paulo | 999999 |
+| 6417 | Sao Tome | Sao Tome | Sao Tome | 999999 |
+| 6418 | sapi | sapi | sapi | 6362 |
+| 6419 | Sapindales | Sapindales | Sapindales | 999999 |
+| 6420 | Sapporo | Sapporo | Sapporo | 999999 |
+| 6421 | sapta | sapta | tujuh | 999999 |
+| 6422 | Sarajevo | Sarajevo | Sarajevo | 999999 |
+| 6423 | sarang | sarang | sarang | 2350 |
+| 6424 | Sarasota | Sarasota | Sarasota | 999999 |
+| 6425 | Saratoga Springs | Saratoga Springs | Saratoga Springs | 999999 |
+| 6426 | Saratov | Saratov | Saratov | 999999 |
+| 6427 | sari | sari | sari | 1469 |
+| 6428 | sari kata | sari kata | judul | 999999 |
+| 6429 | sarjan | sarjan | sersan | 4738 |
+| 6430 | sarkas | sarkas | sirkus | 11664 |
+| 6431 | sarung | sarung | sarung | 2631 |
+| 6432 | Saskatchewan | Saskatchewan | Saskatchewan | 999999 |
+| 6433 | Saskatoon | Saskatoon | Saskatoon | 999999 |
+| 6434 | sastera | sastera | persuratan | 8331 |
+| 6435 | satelit | satelit | satelit | 1443 |
+| 6436 | satin | satin | satin | 20088 |
+| 6437 | satu | satu | satu | 44 |
+| 6438 | satu jam | satu jam | jam | 999999 |
+| 6439 | satuan | satuan | satuan | 12352 |
+| 6440 | saudara tua | saudara tua | saudara tua | 999999 |
+| 6441 | Sault Sainte Marie | Sault Sainte Marie | Sault Sainte Marie | 999999 |
+| 6442 | Saussure | Saussure | Saussure | 999999 |
+| 6443 | savana | savana | savana | 27377 |
+| 6444 | Savoy | Savoy | Savoy | 999999 |
+| 6445 | sawang | sawang | sawang | 999999 |
+| 6446 | sawo | sawo | sawo | 18440 |
+| 6447 | Saxo Grammaticus | Saxo Grammaticus | Saxo Grammaticus | 999999 |
+| 6448 | saya | saya | saya | 8 |
+| 6449 | sayang | sayang | sayang | 117 |
+| 6450 | sayap | sayap | sayap | 1656 |
+| 6451 | sayap kiri | sayap kiri | pihak kiri | 999999 |
+| 6452 | sayur | sayur | sayur | 2842 |
+| 6453 | scandinavia | scandinavia | scandinavia | 20450 |
+| 6454 | Schenectady | Schenectady | Schenectady | 999999 |
+| 6455 | Schiller | Schiller | Schiller | 999999 |
+| 6456 | Scotland Yard | Scotland Yard | Scotland Yard | 999999 |
+| 6457 | Scranton | Scranton | Scranton | 999999 |
+| 6458 | se | se | satu | 1535 |
+| 6459 | Sealyham | Sealyham | Sealyham | 999999 |
+| 6460 | seattle | seattle | seattle | 6243 |
+| 6461 | sebab | sebab | karena | 103 |
+| 6462 | sebahagian | sebahagian | separuh | 548 |
+| 6463 | sebaliknya | sebaliknya | sebaliknya | 1255 |
+| 6464 | sebanding | sebanding | sebanding | 20090 |
+| 6465 | sebatian | sebatian | campuran | 11876 |
+| 6466 | sebaya | sebaya | sebaya | 7331 |
+| 6467 | sebelas | sebelas | sebelas | 8550 |
+| 6468 | sebelum | sebelum | sebelum | 125 |
+| 6469 | sebenarnya | sebenarnya | sebenarnya | 198 |
+| 6470 | seberang | seberang | seberang | 2580 |
+| 6471 | sebisanya | sebisanya | sebisanya | 999999 |
+| 6472 | secara | secara | secara | 236 |
+| 6473 | secara automatik | secara automatik | mekanis | 999999 |
+| 6474 | secocok | secocok | menghubungkan | 22613 |
+| 6475 | Sedalia | Sedalia | Sedalia | 999999 |
+| 6476 | sedan | sedan | sedan | 17252 |
+| 6477 | sedang | sedang | sedang | 396 |
+| 6478 | sedap | sedap | enak | 799 |
+| 6479 | sedar | sedar | sadar | 592 |
+| 6480 | sedikit | sedikit | sedikit | 518 |
+| 6481 | sedondon | sedondon | sedondon | 999999 |
+| 6482 | sedu-sedan | sedu-sedan | tersedu-sedu | 999999 |
+| 6483 | seerti | seerti | sinonim | 999999 |
+| 6484 | segala | segala | semua | 17 |
+| 6485 | Segenting Darien | Segenting Darien | Tanah Genting Panama | 999999 |
+| 6486 | Segenting Panama | Segenting Panama | Tanah Genting Panama | 999999 |
+| 6487 | segi | segi | segi | 2844 |
+| 6488 | segi empat | segi empat | empat persegi | 999999 |
+| 6489 | seismogram | seismogram | seismogram | 999999 |
+| 6490 | seismologi | seismologi | seismologi | 20801 |
+| 6491 | sejadah | sejadah | sajadah | 15666 |
+| 6492 | sejak | sejak | sejak | 307 |
+| 6493 | sejalan | sejalan | sejalan | 21808 |
+| 6494 | sejauh mana | sejauh mana | peringkat | 999999 |
+| 6495 | sejuk | sejuk | dingin | 593 |
+| 6496 | sejumlah | sejumlah | sejumlah | 4180 |
+| 6497 | sekalian | sekalian | semua | 3014 |
+| 6498 | sekam | sekam | sekam | 19050 |
+| 6499 | sekarang | sekarang | sekarang | 110 |
+| 6500 | sekoci | sekoci | sekoci | 23486 |
+| 6501 | sekolah | sekolah | sekolah | 43 |
+| 6502 | sekolah pondok | sekolah pondok | pesantren | 999999 |
+| 6503 | sekretariat | sekretariat | sekretariat | 7691 |
+| 6504 | Sekretariat Pertubuhan Bangsa-Bangsa Bersatu | Sekretariat Pertubuhan Bangsa-Bangsa Bersatu | Sekretariat Perserikatan Bangsa-Bangsa | 999999 |
+| 6505 | sektarianisme | sektarianisme | sektarianisme | 999999 |
+| 6506 | sektor | sektor | sektor | 3889 |
+| 6507 | sekularisme | sekularisme | sekularisme | 999999 |
+| 6508 | sekunder | sekunder | sekunder | 20452 |
+| 6509 | sel | sel | sel | 1125 |
+| 6510 | selada air | selada air | selada air | 999999 |
+| 6511 | seladang | seladang | seladang | 17467 |
+| 6512 | selai | selai | selai | 999999 |
+| 6513 | selalu | selalu | selalu | 173 |
+| 6514 | selamat | selamat | selamat | 64 |
+| 6515 | selancar | selancar | selancar | 999999 |
+| 6516 | selang | selang | selang | 9661 |
+| 6517 | selapan | selapan | delapan | 999999 |
+| 6518 | selaran matahari | selaran matahari | jemur | 999999 |
+| 6519 | Selat Bering | Selat Bering | Selat Bering | 999999 |
+| 6520 | Selat Gibraltar | Selat Gibraltar | Selat Gibraltar | 999999 |
+| 6521 | Selat Korea | Selat Korea | Selat Korea | 999999 |
+| 6522 | Selat Torres | Selat Torres | Selat Torres | 999999 |
+| 6523 | selatan | selatan | selatan | 785 |
+| 6524 | selayaknya | selayaknya | selayaknya | 18450 |
+| 6525 | selekeh | selekeh | selekeh | 20453 |
+| 6526 | selendang | selendang | selendang | 8057 |
+| 6527 | selenium | selenium | selenium | 999999 |
+| 6528 | selera | selera | selera | 3946 |
+| 6529 | selerang | selerang | selerang | 999999 |
+| 6530 | selesa | selesa | selesa | 1470 |
+| 6531 | selesai | selesai | selesai | 1344 |
+| 6532 | selidik | selidik | selidik | 7528 |
+| 6533 | selitan | selitan | sisipan | 999999 |
+| 6534 | selo | selo | selo | 14713 |
+| 6535 | selofan | selofan | selofan | 999999 |
+| 6536 | seloka | seloka | seloka | 999999 |
+| 6537 | selokan | selokan | selokan | 24672 |
+| 6538 | seloki | seloki | seloki | 999999 |
+| 6539 | selompret | selompret | selompret | 999999 |
+| 6540 | seluar | seluar | celana | 993 |
+| 6541 | seluloid | seluloid | seluloid | 999999 |
+| 6542 | selulosa | selulosa | selulosa | 999999 |
+| 6543 | semafor | semafor | semafor | 999999 |
+| 6544 | semakin | semakin | semakin | 519 |
+| 6545 | semalam | semalam | kemarin | 658 |
+| 6546 | semangat | semangat | semangat | 949 |
+| 6547 | semangka | semangka | semangka | 23050 |
+| 6548 | semantik | semantik | semantik | 999999 |
+| 6549 | semarak | semarak | semarak | 8058 |
+| 6550 | semasa | semasa | semasa | 237 |
+| 6551 | sematan | sematan | sematan | 999999 |
+| 6552 | sembahyang | sembahyang | sembahyang | 3947 |
+| 6553 | sembarangan | sembarangan | sembarangan | 6558 |
+| 6554 | sembelit | sembelit | sembelit | 18806 |
+| 6555 | sembilan | sembilan | sembilan | 1471 |
+| 6556 | semboyan | semboyan | semboyan | 14714 |
+| 6557 | sembur | sembur | sembur | 15569 |
+| 6558 | semburan | semburan | semburan | 8151 |
+| 6559 | semen | semen | semen | 20455 |
+| 6560 | semenanjung | semenanjung | semenanjung | 2780 |
+| 6561 | Semenanjung Chukchi | Semenanjung Chukchi | Semenanjung Chukchi | 999999 |
+| 6562 | Semenanjung Iberia | Semenanjung Iberia | Iberia | 999999 |
+| 6563 | Semenanjung Scandinavia | Semenanjung Scandinavia | Scandinavia | 999999 |
+| 6564 | Semenanjung Sinai | Semenanjung Sinai | Semenanjung Sinai | 999999 |
+| 6565 | Semenanjung Taymyr | Semenanjung Taymyr | Semenanjung Taymyr | 999999 |
+| 6566 | sementara itu | sementara itu | syahdan | 999999 |
+| 6567 | semester | semester | semester | 7336 |
+| 6568 | semestinya | semestinya | semestinya | 1721 |
+| 6569 | seminar | seminar | seminar | 4921 |
+| 6570 | seminari | seminari | seminari | 999999 |
+| 6571 | semir sepatu | semir sepatu | semir sepatu | 999999 |
+| 6572 | Semitik | Semitik | Semitik | 999999 |
+| 6573 | sempit | sempit | sempit | 4328 |
+| 6574 | semput | semput | tercungap-cungap | 25449 |
+| 6575 | semua | semua | semua | 21 |
+| 6576 | semusim | semusim | tahunan | 9663 |
+| 6577 | semut | semut | semut | 4021 |
+| 6578 | sen | sen | sen | 2215 |
+| 6579 | sena | sena | sena | 6767 |
+| 6580 | senada | senada | serentak | 27416 |
+| 6581 | senarai | senarai | senarai | 933 |
+| 6582 | senario | senario | senario | 6927 |
+| 6583 | senat | senat | senat | 6437 |
+| 6584 | senator | senator | senator | 2138 |
+| 6585 | sendi | sendi | sendi | 8926 |
+| 6586 | sendiri | sendiri | sendiri | 123 |
+| 6587 | senegal | senegal | senegal | 21819 |
+| 6588 | sengaja | sengaja | sengaja | 1790 |
+| 6589 | sengau | sengau | sengau | 20094 |
+| 6590 | sengit | sengit | sengit | 5078 |
+| 6591 | sengkang | sengkang | sengkang | 17753 |
+| 6592 | sengsara | sengsara | sengsara | 5672 |
+| 6593 | seni kata | seni kata | lirik | 999999 |
+| 6594 | seni khat | seni khat | kaligrafi | 999999 |
+| 6595 | seni lukis | seni lukis | seni lukis | 999999 |
+| 6596 | seni muzik | seni muzik | musik | 999999 |
+| 6597 | senja | senja | senja | 4486 |
+| 6598 | senjakala | senjakala | senja | 999999 |
+| 6599 | senjata biologi | senjata biologi | senjata biologi | 999999 |
+| 6600 | senjata nuklear | senjata nuklear | senjata nuklir | 999999 |
+| 6601 | senonoh | senonoh | sopan | 9308 |
+| 6602 | sensasi | sensasi | sensasi | 7692 |
+| 6603 | sensitif | sensitif | sensitif | 3126 |
+| 6604 | sensor | sensor | sensor | 8742 |
+| 6605 | senter | senter | senter | 999999 |
+| 6606 | sentiasa | sentiasa | sentiasa | 357 |
+| 6607 | sentiliter | sentiliter | sentiliter | 999999 |
+| 6608 | sentimental | sentimental | sentimental | 15819 |
+| 6609 | sentimeter | sentimeter | sentimeter | 17755 |
+| 6610 | senyawa | senyawa | senyawa | 22097 |
+| 6611 | senyum | senyum | senyum | 1685 |
+| 6612 | seoul | seoul | seoul | 6170 |
+| 6613 | sepakat | sepakat | sepakat | 4922 |
+| 6614 | sepanjang | sepanjang | sepanjang | 386 |
+| 6615 | sepanyol | sepanyol | sepanyol | 2533 |
+| 6616 | separuh | separuh | separuh | 741 |
+| 6617 | sepatutnya | sepatutnya | sepatutnya | 1593 |
+| 6618 | sepeda | sepeda | sepeda | 10819 |
+| 6619 | sepemeluk | sepemeluk | sepemeluk | 999999 |
+| 6620 | sepicing | sepicing | sepicing | 999999 |
+| 6621 | sepina | sepina | saman | 999999 |
+| 6622 | sepit | sepit | sepit | 19719 |
+| 6623 | sepuh | sepuh | sepuh | 27427 |
+| 6624 | sepuluh | sepuluh | sepuluh | 1092 |
+| 6625 | serai | serai | serai | 6768 |
+| 6626 | seramik | seramik | tembikar | 14163 |
+| 6627 | serangan udara | serangan udara | serangan | 999999 |
+| 6628 | serangga | serangga | serangga | 3566 |
+| 6629 | serangkum | serangkum | sepemeluk | 999999 |
+| 6630 | serap | serap | serap | 17253 |
+| 6631 | serat | serat | serat | 11473 |
+| 6632 | seratus | seratus | seratus | 2964 |
+| 6633 | serbuk letupan | serbuk letupan | mesiu | 999999 |
+| 6634 | serebelum | serebelum | otak kecil | 999999 |
+| 6635 | seret | seret | seret | 11985 |
+| 6636 | seri | seri | seri | 971 |
+| 6637 | serigala | serigala | serigala | 1792 |
+| 6638 | sering | sering | sering | 497 |
+| 6639 | serium | serium | serium | 999999 |
+| 6640 | serong | serong | serong | 10119 |
+| 6641 | serpihan | serpihan | serpihan | 3567 |
+| 6642 | serta | serta | dengan | 203 |
+| 6643 | seruan | seruan | seruan | 5395 |
+| 6644 | servis | servis | servis | 6172 |
+| 6645 | sesak | sesak | sesak | 4654 |
+| 6646 | Sesar San Andreas | Sesar San Andreas | Patahan San Andreas | 999999 |
+| 6647 | sesetengah | sesetengah | sebagian | 1904 |
+| 6648 | sesiku | sesiku | segitiga | 999999 |
+| 6649 | sesium | sesium | sesium | 999999 |
+| 6650 | sesuatu | sesuatu | sesuatu | 423 |
+| 6651 | sesungguhnya | sesungguhnya | sesungguhnya | 2440 |
+| 6652 | sesungut | sesungut | tentakel | 17592 |
+| 6653 | set | set | set | 1236 |
+| 6654 | seta | seta | seta | 999999 |
+| 6655 | setanding | setanding | sebanding | 7337 |
+| 6656 | setara | setara | setara | 13407 |
+| 6657 | seteguk | seteguk | seteguk | 27431 |
+| 6658 | setia | setia | setia | 994 |
+| 6659 | setia kawan | setia kawan | setia kawan | 999999 |
+| 6660 | setiap | setiap | setiap | 157 |
+| 6661 | setiausaha | setiausaha | meja tulis | 2353 |
+| 6662 | setinggan | setinggan | kumuh | 14304 |
+| 6663 | setir | setir | setir | 999999 |
+| 6664 | Setubal | Setubal | Setubal | 999999 |
+| 6665 | sewa | sewa | sewa | 2354 |
+| 6666 | sfera | sfera | bulat | 13588 |
+| 6667 | Shamash | Shamash | Shamas | 999999 |
+| 6668 | shanghai | shanghai | shanghai | 4330 |
+| 6669 | Shavuot | Shavuot | Shavuot | 999999 |
+| 6670 | sherman | sherman | sherman | 6930 |
+| 6671 | Shevat | Shevat | Syebat | 999999 |
+| 6672 | Shikoku | Shikoku | Shikoku | 999999 |
+| 6673 | Shreveport | Shreveport | Shreveport | 999999 |
+| 6674 | Shylock | Shylock | Shylock | 999999 |
+| 6675 | si berhutang | si berhutang | debitur | 999999 |
+| 6676 | sian | sian | sian | 16458 |
+| 6677 | siang | siang | siang | 1373 |
+| 6678 | siap | siap | siap | 433 |
+| 6679 | siapa | siapa | siapa | 126 |
+| 6680 | siberia | siberia | siberia | 9313 |
+| 6681 | sibuk | sibuk | sibuk | 687 |
+| 6682 | sida | sida | mereka | 15572 |
+| 6683 | Siera Leon | Siera Leon | Sierra Leone | 999999 |
+| 6684 | Sierra Leone | Sierra Leone | Sierra Leone | 999999 |
+| 6685 | sifar | sifar | kosong | 4408 |
+| 6686 | sifat | sifat | sifat | 688 |
+| 6687 | sigando | sigando | sigando | 999999 |
+| 6688 | sigma | sigma | sigma | 999999 |
+| 6689 | signal | signal | sinyal | 4409 |
+| 6690 | sigung | sigung | sigung | 999999 |
+| 6691 | sihat | sihat | cantik | 995 |
+| 6692 | sijil | sijil | sijil | 1975 |
+| 6693 | sikap | sikap | sikap | 1793 |
+| 6694 | sikit | sikit | sikit | 490 |
+| 6695 | Sikkim | Sikkim | Sikkim | 999999 |
+| 6696 | siklotron | siklotron | siklotron | 999999 |
+| 6697 | siku | siku | siku | 6773 |
+| 6698 | siku keluang | siku keluang | siku keluang | 999999 |
+| 6699 | siku-siku | siku-siku | siku-siku | 999999 |
+| 6700 | silabik | silabik | suku kata | 999999 |
+| 6701 | silang kata | silang kata | teka teki silang | 999999 |
+| 6702 | silara | silara | silara | 999999 |
+| 6703 | silau | silau | silau | 12876 |
+| 6704 | Silicon Valley | Silicon Valley | Silicon Valley | 999999 |
+| 6705 | silika | silika | silika | 999999 |
+| 6706 | silikat | silikat | silikat | 999999 |
+| 6707 | silikon | silikon | silikon | 16459 |
+| 6708 | silikosis | silikosis | silikosis | 999999 |
+| 6709 | silinder | silinder | silinder | 12363 |
+| 6710 | siling | siling | langit-langit | 6932 |
+| 6711 | silo | silo | silo | 20809 |
+| 6712 | silogisme | silogisme | silogisme | 999999 |
+| 6713 | Silver City | Silver City | Silver City | 999999 |
+| 6714 | silvikultur | silvikultur | silvikultur | 999999 |
+| 6715 | simbiotik | simbiotik | simbiosis | 999999 |
+| 6716 | simbolisme | simbolisme | simbolisme | 999999 |
+| 6717 | simen | simen | semen | 10552 |
+| 6718 | simetri | simetri | simetri | 20810 |
+| 6719 | simfoni | simfoni | simfoni | 23495 |
+| 6720 | Simon Legree | Simon Legree | Simon Legree | 999999 |
+| 6721 | simpai | simpai | simpai | 999999 |
+| 6722 | simpang | simpang | simpang | 1257 |
+| 6723 | simposium | simposium | simposium | 999999 |
+| 6724 | Simpson Desert | Simpson Desert | Simpson Desert | 999999 |
+| 6725 | simulasi | simulasi | simulasi | 7341 |
+| 6726 | sinar gama | sinar gama | sinar gama | 999999 |
+| 6727 | sinaran elektromagnet | sinaran elektromagnet | gelombang elektromagnetik | 999999 |
+| 6728 | Sinbad | Sinbad | Sinbad | 999999 |
+| 6729 | sindiran | sindiran | sindiran | 10823 |
+| 6730 | Sindrom Klinefelter | Sindrom Klinefelter | Sindrom Klinefelter | 999999 |
+| 6731 | Sindrom Kurang Daya Tahan Melawan Penyakit | Sindrom Kurang Daya Tahan Melawan Penyakit | Aids | 999999 |
+| 6732 | singa | singa | singa | 2140 |
+| 6733 | singapura | singapura | singapura | 2216 |
+| 6734 | singgah | singgah | singgah | 3016 |
+| 6735 | sini | sini | sini | 164 |
+| 6736 | sinisisme | sinisisme | sinisme | 999999 |
+| 6737 | sinisme | sinisme | sinisme | 999999 |
+| 6738 | sinonim | sinonim | sinonim | 21841 |
+| 6739 | sinus | sinus | sinus | 27468 |
+| 6740 | sinusitis | sinusitis | sinusitis | 999999 |
+| 6741 | sinyal | sinyal | sinyal | 8469 |
+| 6742 | siren | siren | semboyan | 15100 |
+| 6743 | Siri Fourier | Siri Fourier | Deret Fourier | 999999 |
+| 6744 | sirih | sirih | sirih | 10825 |
+| 6745 | sirip | sirip | sirip | 10553 |
+| 6746 | sirkuit | sirkuit | sirkuit | 999999 |
+| 6747 | sirkumfleks | sirkumfleks | sirkumfleks | 999999 |
+| 6748 | sirsak | sirsak | sirsak | 999999 |
+| 6749 | sisal | sisal | sisal | 999999 |
+| 6750 | sisihan | sisihan | penyimpangan | 999999 |
+| 6751 | sisik | sisik | sisik | 22465 |
+| 6752 | Sistem Unit Antarabangsa | Sistem Unit Antarabangsa | Sistem Satuan Internasional | 999999 |
+| 6753 | sitar | sitar | sitar | 999999 |
+| 6754 | sitolisis | sitolisis | sitolisis | 999999 |
+| 6755 | sitoplasma | sitoplasma | sitoplasma | 999999 |
+| 6756 | Sitter | Sitter | Sitter | 999999 |
+| 6757 | situ | situ | situ | 972 |
+| 6758 | siwalan | siwalan | siwalan | 999999 |
+| 6759 | Siwan | Siwan | Siwan | 999999 |
+| 6760 | Siwan, Ibrani | Siwan, Ibrani | Siwan | 999999 |
+| 6761 | Skagway | Skagway | Skagway | 999999 |
+| 6762 | Skandal Watergate | Skandal Watergate | Skandal Watergate | 999999 |
+| 6763 | skandium | skandium | skandium | 999999 |
+| 6764 | skapula | skapula | tulang belikat | 999999 |
+| 6765 | skarf | skarf | selendang | 23499 |
+| 6766 | skema | skema | skema | 7072 |
+| 6767 | ski | ski | ski | 5858 |
+| 6768 | skirt | skirt | rok | 8745 |
+| 6769 | skizofrenia | skizofrenia | skizofrenia | 19724 |
+| 6770 | sklerosis | sklerosis | sklerosis | 999999 |
+| 6771 | skop | skop | skop | 10236 |
+| 6772 | skor | skor | skor | 5011 |
+| 6773 | Skorpio | Skorpio | Skorpio | 999999 |
+| 6774 | skrin | skrin | layar | 4099 |
+| 6775 | skrip filem | skrip filem | skenario | 999999 |
+| 6776 | skrotum | skrotum | skrotum | 999999 |
+| 6777 | skup | skup | eksklusif | 999999 |
+| 6778 | skuter | skuter | skuter | 10556 |
+| 6779 | slaid | slaid | sisip | 14165 |
+| 6780 | slander | slander | fitnah | 999999 |
+| 6781 | Sleeping Beauty | Sleeping Beauty | Sleeping Beauty | 999999 |
+| 6782 | slip | slip | slip | 13414 |
+| 6783 | slot | slot | jadwal | 8341 |
+| 6784 | Smolensk | Smolensk | Smolensk | 999999 |
+| 6785 | Snoopy | Snoopy | Snoopy | 999999 |
+| 6786 | soalan | soalan | pertanyaan | 406 |
+| 6787 | socrates | socrates | socrates | 25469 |
+| 6788 | soda | soda | soda | 9668 |
+| 6789 | sodom | sodom | sodom | 18487 |
+| 6790 | sofa | sofa | sofa | 7074 |
+| 6791 | sofisme | sofisme | sofisme | 999999 |
+| 6792 | sofistikasi | sofistikasi | kecanggihan | 999999 |
+| 6793 | sogokan | sogokan | sogokan | 27478 |
+| 6794 | soho | soho | soho | 22922 |
+| 6795 | Soissons | Soissons | Pertempuran Aisne | 999999 |
+| 6796 | soket | soket | soket | 20817 |
+| 6797 | Soledad | Soledad | Soledad | 999999 |
+| 6798 | Solingen | Solingen | Solingen | 999999 |
+| 6799 | solipsisme | solipsisme | solipsisme | 999999 |
+| 6800 | solo | solo | solo | 2901 |
+| 6801 | somalia | somalia | somalia | 15250 |
+| 6802 | sonar | sonar | sonar | 8062 |
+| 6803 | sonata | sonata | sonata | 999999 |
+| 6804 | songsang | songsang | terbalik | 14307 |
+| 6805 | Sonora | Sonora | Sonora | 999999 |
+| 6806 | Sonoran Desert | Sonoran Desert | Sonoran Desert | 999999 |
+| 6807 | sorak | sorak | sorak | 8747 |
+| 6808 | sorakan | sorakan | ledakan | 14736 |
+| 6809 | sorokan | sorokan | khazanah | 999999 |
+| 6810 | sosej | sosej | sosis | 8748 |
+| 6811 | sosialis | sosialis | sosialis | 22925 |
+| 6812 | sosialisme | sosialisme | sosialisme | 11486 |
+| 6813 | sosiolinguistik | sosiolinguistik | sosiolinguistik | 999999 |
+| 6814 | sosiologi | sosiologi | sosiologi | 14739 |
+| 6815 | sosiologis | sosiologis | sosiologis | 999999 |
+| 6816 | sotong | sotong | sotong | 5950 |
+| 6817 | sotong katak | sotong katak | sotong | 999999 |
+| 6818 | South Temperate Zone | South Temperate Zone | South Temperate Zone | 999999 |
+| 6819 | soviet | soviet | soviet | 4254 |
+| 6820 | Soweto | Soweto | Soweto | 999999 |
+| 6821 | spageti | spageti | spageti | 21861 |
+| 6822 | sparta | sparta | sparta | 7823 |
+| 6823 | spektrum | spektrum | spektrum | 12645 |
+| 6824 | spekulatif | spekulatif | spekulatif | 999999 |
+| 6825 | speleologi | speleologi | speleologi | 999999 |
+| 6826 | spesies | spesies | spesies | 3386 |
+| 6827 | spesifikasi | spesifikasi | spesifikasi | 14947 |
+| 6828 | Spinoza | Spinoza | Spinoza | 999999 |
+| 6829 | split | split | split | 10831 |
+| 6830 | spontan | spontan | spontan | 6060 |
+| 6831 | spora | spora | spora | 19065 |
+| 6832 | sporangium | sporangium | sporangium | 999999 |
+| 6833 | Spotsylvania | Spotsylvania | Spotsylvania | 999999 |
+| 6834 | springfield | springfield | springfield | 15578 |
+| 6835 | sputnik | sputnik | sputnik | 999999 |
+| 6836 | Squamata | Squamata | Squamata | 999999 |
+| 6837 | srikandi | srikandi | srikandi | 10832 |
+| 6838 | SS | SS | Schutzstaffel | 999999 |
+| 6839 | stabil | stabil | stabil | 2255 |
+| 6840 | Stael | Stael | Stael | 999999 |
+| 6841 | staf | staf | staf | 4100 |
+| 6842 | stail | stail | gaya | 11884 |
+| 6843 | stalagmit | stalagmit | stalagmit | 999999 |
+| 6844 | stalaktit | stalaktit | stalaktit | 999999 |
+| 6845 | standard | standard | baku | 2634 |
+| 6846 | Staten Island | Staten Island | Staten Island | 999999 |
+| 6847 | status | status | status | 889 |
+| 6848 | Stavanger | Stavanger | Stavanger | 999999 |
+| 6849 | stenografi | stenografi | stenografi | 999999 |
+| 6850 | stenosis | stenosis | penyempitan | 999999 |
+| 6851 | stensil | stensil | stensil | 999999 |
+| 6852 | steppe | steppe | stepa | 999999 |
+| 6853 | stereng | stereng | setir | 13417 |
+| 6854 | stereo | stereo | stereo | 18811 |
+| 6855 | steroid | steroid | steroid | 10560 |
+| 6856 | stesen | stesen | stasiun | 996 |
+| 6857 | stetoskop | stetoskop | stetoskop | 999999 |
+| 6858 | Steuben | Steuben | Steuben | 999999 |
+| 6859 | stigma | stigma | stigma | 16469 |
+| 6860 | stim | stim | uap | 8749 |
+| 6861 | stockholm | stockholm | stockholm | 24700 |
+| 6862 | stomatitis | stomatitis | stomatitis | 999999 |
+| 6863 | Stonehenge | Stonehenge | Stonehenge | 999999 |
+| 6864 | strategis | strategis | strategis | 14744 |
+| 6865 | stratifikasi sosial | stratifikasi sosial | stratifikasi | 999999 |
+| 6866 | stratigrafi | stratigrafi | stratigrafi | 999999 |
+| 6867 | stratosfera | stratosfera | stratosfer | 22478 |
+| 6868 | strawberi | strawberi | stroberi | 10432 |
+| 6869 | streptokokus | streptokokus | streptokokus | 999999 |
+| 6870 | streptomisin | streptomisin | streptomisin | 999999 |
+| 6871 | stres | stres | stres | 9122 |
+| 6872 | Stroheim | Stroheim | Stroheim | 999999 |
+| 6873 | strontium | strontium | strontium | 999999 |
+| 6874 | struktur | struktur | struktur | 4333 |
+| 6875 | stupa | stupa | stupa | 999999 |
+| 6876 | stuttgart | stuttgart | stuttgart | 27509 |
+| 6877 | suaka | suaka | suaka | 19068 |
+| 6878 | suami | suami | suami | 731 |
+| 6879 | suar | suar | suar | 11677 |
+| 6880 | suara | suara | suara | 499 |
+| 6881 | suasana | suasana | suasana | 2680 |
+| 6882 | subahat | subahat | pembantu | 21871 |
+| 6883 | subbudaya | subbudaya | subkultur | 999999 |
+| 6884 | subjektif | subjektif | subjektif | 11887 |
+| 6885 | subkultur | subkultur | subkultur | 999999 |
+| 6886 | subuh | subuh | subuh | 3502 |
+| 6887 | suci | suci | suci | 1094 |
+| 6888 | sucre | sucre | sucre | 14168 |
+| 6889 | sudah | sudah | sudah | 190 |
+| 6890 | sudan | sudan | sudan | 13890 |
+| 6891 | Sudbury | Sudbury | Sudbury | 999999 |
+| 6892 | sudi | sudi | sudi | 2965 |
+| 6893 | sudu | sudu | sendok | 7076 |
+| 6894 | Suez | Suez | Suez | 999999 |
+| 6895 | suhu | suhu | suhu | 2851 |
+| 6896 | suka | suka | suka | 80 |
+| 6897 | Sukan Olimpik | Sukan Olimpik | Olimpiade | 999999 |
+| 6898 | Sukan Olimpik Musim Sejuk | Sukan Olimpik Musim Sejuk | Olimpiade Musim Dingin | 999999 |
+| 6899 | sukarela | sukarela | sukarela | 4660 |
+| 6900 | sukarelawan | sukarelawan | sukarelawan | 4572 |
+| 6901 | sukatan pelajaran | sukatan pelajaran | kurikulum | 999999 |
+| 6902 | sukiyaki | sukiyaki | bawang | 999999 |
+| 6903 | sukrosa | sukrosa | sukrosa | 999999 |
+| 6904 | sula | sula | sula | 16472 |
+| 6905 | Sulawesi | Sulawesi | Sulawesi | 999999 |
+| 6906 | sulfat | sulfat | sulfat | 999999 |
+| 6907 | sulfur | sulfur | sulfur | 15252 |
+| 6908 | sulit | sulit | sulit | 1394 |
+| 6909 | sully | sully | sully | 22933 |
+| 6910 | sumatera | sumatera | sumatera | 7699 |
+| 6911 | sumbang | sumbang | sumbang | 10433 |
+| 6912 | sumbang saran | sumbang saran | sumbang saran | 999999 |
+| 6913 | sumber | sumber | sumber | 890 |
+| 6914 | sumbu | sumbu | sumbu | 11786 |
+| 6915 | sumpah bohong | sumpah bohong | sumpah bohong | 999999 |
+| 6916 | Sumpah Hippocrates | Sumpah Hippocrates | Sumpah Hippokrates | 999999 |
+| 6917 | Sun City | Sun City | Sun City | 999999 |
+| 6918 | Sun King | Sun King | Sun King | 999999 |
+| 6919 | Sun Valley | Sun Valley | Sun Valley | 999999 |
+| 6920 | Sun Yixian | Sun Yixian | Sun Yixian | 999999 |
+| 6921 | Sunbelt | Sunbelt | Sunbelt | 999999 |
+| 6922 | sunderland | sunderland | sunderland | 11492 |
+| 6923 | sungai | sungai | sungai | 852 |
+| 6924 | Sungai Amazon | Sungai Amazon | Sungai Amazon | 999999 |
+| 6925 | Sungai Amur | Sungai Amur | Sungai Amur | 999999 |
+| 6926 | Sungai Congo | Sungai Congo | Sungai Kongo | 999999 |
+| 6927 | Sungai Dajlah | Sungai Dajlah | Sungai Tigris | 999999 |
+| 6928 | Sungai Elbe | Sungai Elbe | Elbe | 999999 |
+| 6929 | Sungai Ganges | Sungai Ganges | Sungai Gangga | 999999 |
+| 6930 | Sungai Indus | Sungai Indus | Sungai Indus | 999999 |
+| 6931 | Sungai Jordan | Sungai Jordan | Sungai Yordan | 999999 |
+| 6932 | Sungai Mekong | Sungai Mekong | Mekong | 999999 |
+| 6933 | Sungai Mississippi | Sungai Mississippi | Sungai Mississippi | 999999 |
+| 6934 | Sungai Niagara | Sungai Niagara | Niagara | 999999 |
+| 6935 | Sungai Niger | Sungai Niger | Sungai Niger | 999999 |
+| 6936 | Sungai Nil | Sungai Nil | Sungai Nil | 999999 |
+| 6937 | Sungai Ob | Sungai Ob | Sungai Ob | 999999 |
+| 6938 | Sungai Oder, Poland | Sungai Oder, Poland | Sungai Oder, Polandia | 999999 |
+| 6939 | Sungai Panjang, China | Sungai Panjang, China | Sungai Panjang | 999999 |
+| 6940 | Sungai Ping | Sungai Ping | Sungai Ping | 999999 |
+| 6941 | Sungai Seine | Sungai Seine | Sungai Seine | 999999 |
+| 6942 | Sungai Thames | Sungai Thames | Sungai Thames | 999999 |
+| 6943 | Sungai Volga | Sungai Volga | Sungai Volga | 999999 |
+| 6944 | Sungai Yangtze | Sungai Yangtze | Sungai Panjang | 999999 |
+| 6945 | suntikan | suntikan | suntikan | 5397 |
+| 6946 | suntuk | suntuk | suntuk | 6063 |
+| 6947 | sup | sup | sup | 2256 |
+| 6948 | superkomputer | superkomputer | superkomputer | 999999 |
+| 6949 | supernova | supernova | supernova | 27529 |
+| 6950 | supersonik | supersonik | supersonik | 16474 |
+| 6951 | superstruktur | superstruktur | superstruktur | 999999 |
+| 6952 | suram | suram | suram | 7077 |
+| 6953 | surat | surat | surat | 520 |
+| 6954 | surat berantai | surat berantai | surat berantai | 999999 |
+| 6955 | surat cara | surat cara | sijil | 999999 |
+| 6956 | surat kuasa | surat kuasa | surat kuasa | 999999 |
+| 6957 | surealisme | surealisme | surealisme | 999999 |
+| 6958 | surgeri | surgeri | pembedahan | 25478 |
+| 6959 | suria | suria | matahari | 6178 |
+| 6960 | surrey | surrey | surrey | 19069 |
+| 6961 | suruhanjaya | suruhanjaya | majlis | 6064 |
+| 6962 | susu | susu | susu | 1375 |
+| 6963 | susu bubuk | susu bubuk | susu bubuk | 999999 |
+| 6964 | susun lapis | susun lapis | stratifikasi | 999999 |
+| 6965 | susunan | susunan | susunan | 8753 |
+| 6966 | susut | susut | susut | 11494 |
+| 6967 | sutera | sutera | sutra | 4661 |
+| 6968 | sutur | sutur | jahitan | 999999 |
+| 6969 | Suva | Suva | Suva | 999999 |
+| 6970 | Svengali | Svengali | Svengali | 999999 |
+| 6971 | swansea | swansea | swansea | 8557 |
+| 6972 | swastika | swastika | swastika | 25480 |
+| 6973 | Swaziland | Swaziland | Swaziland | 999999 |
+| 6974 | sweden | sweden | sweden | 10344 |
+| 6975 | syahid | syahid | syahid | 7431 |
+| 6976 | syaitan | syaitan | syaitan | 1316 |
+| 6977 | syajarat | syajarat | pohon | 999999 |
+| 6978 | syal | syal | syal | 16808 |
+| 6979 | syamsi | syamsi | matahari | 999999 |
+| 6980 | syarahan | syarahan | syarahan | 13427 |
+| 6981 | syarat | syarat | syarat | 1127 |
+| 6982 | syarikat subsidiari | syarikat subsidiari | anak kalimat | 999999 |
+| 6983 | sydney | sydney | sydney | 5248 |
+| 6984 | syeikh | syeikh | syekh | 4184 |
+| 6985 | syer | syer | saham | 27546 |
+| 6986 | syeri | syeri | kaca | 999999 |
+| 6987 | syif | syif | giliran | 999999 |
+| 6988 | syria | syria | syria | 3438 |
+| 6989 | Syrian Desert | Syrian Desert | Syrian Desert | 999999 |
+| 6990 | syurga | syurga | syurga | 1347 |
+| 6991 | ta | ta | ta | 3893 |
+| 6992 | taasub | taasub | taasub | 999999 |
+| 6993 | tab | tab | tong | 5680 |
+| 6994 | Tabasco | Tabasco | Tabasco | 999999 |
+| 6995 | tabik | tabik | tabik | 6179 |
+| 6996 | tablo | tablo | tablo | 25010 |
+| 6997 | tabloid | tabloid | tabloid | 999999 |
+| 6998 | Tabora | Tabora | Tabora | 999999 |
+| 6999 | Tabriz | Tabriz | Tabriz | 999999 |
+| 7000 | tabung | tabung | tabung | 2966 |
+| 7001 | Tabung Kewangan Antarabangsa | Tabung Kewangan Antarabangsa | Dana Moneter Internasional | 999999 |
+| 7002 | tadika | tadika | taman kanak-kanak | 5015 |
+| 7003 | tahan | tahan | tahan | 465 |
+| 7004 | tahanan | tahanan | tahanan | 1795 |
+| 7005 | tahi | tahi | tahi | 1796 |
+| 7006 | tahil | tahil | tahil | 999999 |
+| 7007 | tahiti | tahiti | tahiti | 13015 |
+| 7008 | tahniah | tahniah | tahniah | 871 |
+| 7009 | tahu | tahu | tahu | 46 |
+| 7010 | tahun | tahun | tahun | 76 |
+| 7011 | Tahun Baru Yahudi | Tahun Baru Yahudi | Rosh Hashanah | 999999 |
+| 7012 | tahun cahaya | tahun cahaya | tahun cahaya | 999999 |
+| 7013 | tahun fiskal | tahun fiskal | tahun fiskal | 999999 |
+| 7014 | tahunan | tahunan | tahunan | 6065 |
+| 7015 | Taif | Taif | Taif | 999999 |
+| 7016 | taip | taip | mengetik | 7079 |
+| 7017 | taiwan | taiwan | taiwan | 6782 |
+| 7018 | Taiyuan | Taiyuan | Taiyuan | 999999 |
+| 7019 | Taj Mahal | Taj Mahal | Taj Mahal | 999999 |
+| 7020 | tajam | tajam | tajam | 2488 |
+| 7021 | tajuk berita | tajuk berita | tajuk berita | 999999 |
+| 7022 | tak | tak | tidak | 4 |
+| 7023 | takal | takal | takal | 23510 |
+| 7024 | takat didih | takat didih | bisul | 999999 |
+| 7025 | takat lebur | takat lebur | titik lebur | 999999 |
+| 7026 | takhta rawan | takhta rawan | tandu | 999999 |
+| 7027 | takometer | takometer | takometer | 999999 |
+| 7028 | taksi | taksi | taksi | 27560 |
+| 7029 | taksiran | taksiran | taksiran | 21891 |
+| 7030 | takung | takung | takung | 999999 |
+| 7031 | takungan | takungan | reservoir | 14169 |
+| 7032 | takut | takut | takut | 174 |
+| 7033 | Takwim Julius | Takwim Julius | Kalender Julius | 999999 |
+| 7034 | takzim | takzim | takzim | 7352 |
+| 7035 | talasemia | talasemia | talasemia | 999999 |
+| 7036 | tali | tali | tali | 1626 |
+| 7037 | tali bawat | tali bawat | tali bawat | 999999 |
+| 7038 | tali busur | tali busur | tali busur | 999999 |
+| 7039 | tali pusat | tali pusat | tali pusat | 999999 |
+| 7040 | talium | talium | talium | 999999 |
+| 7041 | Talleyrand | Talleyrand | Talleyrand | 999999 |
+| 7042 | Talmud | Talmud | Talmud | 999999 |
+| 7043 | tamadun | tamadun | tamadun | 5400 |
+| 7044 | Tamale | Tamale | Tamale | 999999 |
+| 7045 | taman negara | taman negara | taman nasional | 999999 |
+| 7046 | Taman Negara Yellowstone | Taman Negara Yellowstone | Taman Nasional Yellowstone | 999999 |
+| 7047 | taman safari | taman safari | taman safari | 999999 |
+| 7048 | Taman Tergantung Babylon | Taman Tergantung Babylon | Taman Gantung Babilonia | 999999 |
+| 7049 | tambahan | tambahan | tambahan | 1395 |
+| 7050 | tambak | tambak | tambak | 18520 |
+| 7051 | tambang | tambang | tambang | 5683 |
+| 7052 | tamborin | tamborin | tamborin | 999999 |
+| 7053 | tampalan | tampalan | tampalan | 19732 |
+| 7054 | Tampico | Tampico | Tampico | 999999 |
+| 7055 | tampil | tampil | tampil | 3505 |
+| 7056 | tampon | tampon | tampon | 999999 |
+| 7057 | tamtama | tamtama | tamtama | 999999 |
+| 7058 | tamu | tamu | tamu | 4336 |
+| 7059 | tan | tan | tan | 1317 |
+| 7060 | tanah | tanah | tanah | 343 |
+| 7061 | tanah besar | tanah besar | benua | 999999 |
+| 7062 | tanah gambut | tanah gambut | gambut | 999999 |
+| 7063 | Tanakh | Tanakh | Tanakh | 999999 |
+| 7064 | tanaman | tanaman | tanaman | 2904 |
+| 7065 | Tancred | Tancred | Tancred | 999999 |
+| 7066 | tanda kurung siku | tanda kurung siku | kurungan | 999999 |
+| 7067 | tanda lahir | tanda lahir | tahi lalat | 999999 |
+| 7068 | tanda petik | tanda petik | tanda petik | 999999 |
+| 7069 | tanda seru | tanda seru | tanda seru | 999999 |
+| 7070 | tandai | tandai | menandakan | 999999 |
+| 7071 | tandas | tandas | tandas | 1376 |
+| 7072 | tandatangan | tandatangan | menandatangani | 7080 |
+| 7073 | tandu | tandu | tandu | 17597 |
+| 7074 | tanduk | tanduk | tanduk | 4573 |
+| 7075 | Tanduk Afrika | Tanduk Afrika | Tanduk Afrika | 999999 |
+| 7076 | tandus | tandus | tandus | 14955 |
+| 7077 | tangan | tangan | tangan | 261 |
+| 7078 | tangan kosong | tangan kosong | tangan kosong | 999999 |
+| 7079 | Tanganyika | Tanganyika | Tanganyika | 999999 |
+| 7080 | tangga | tangga | tangga | 1168 |
+| 7081 | tanggungan | tanggungan | tanggungan | 17480 |
+| 7082 | tangkai | tangkai | tangkai | 16482 |
+| 7083 | tangkal | tangkal | tangkal | 11501 |
+| 7084 | tangki | tangki | tangki | 3023 |
+| 7085 | Tangshan | Tangshan | Tangshan | 999999 |
+| 7086 | tangsi | tangsi | tangsi | 999999 |
+| 7087 | tanin | tanin | tanin | 999999 |
+| 7088 | tanjakan | tanjakan | tanjakan | 19733 |
+| 7089 | tanjung | tanjung | tanjung | 4025 |
+| 7090 | Tanjung Harapan, Afrika Selatan | Tanjung Harapan, Afrika Selatan | Tanjung Harapan | 999999 |
+| 7091 | tantalum | tantalum | ta | 999999 |
+| 7092 | tantangan | tantangan | tantangan | 16483 |
+| 7093 | tanya | tanya | tanya | 262 |
+| 7094 | tanzania | tanzania | tanzania | 18523 |
+| 7095 | Taos | Taos | Taos | 999999 |
+| 7096 | tapak kasut | tapak kasut | tapak | 999999 |
+| 7097 | tapak sulaiman | tapak sulaiman | bintang laut | 999999 |
+| 7098 | tapi | tapi | tapi | 15 |
+| 7099 | tar | tar | tar | 7432 |
+| 7100 | tarik | tarik | tarik | 571 |
+| 7101 | tarikan | tarikan | tarikan | 3749 |
+| 7102 | tarikh | tarikh | tarikh | 1060 |
+| 7103 | tartar | tartar | tartar | 999999 |
+| 7104 | Tartu | Tartu | Tartu | 999999 |
+| 7105 | taruhan | taruhan | taruhan | 13431 |
+| 7106 | tarum | tarum | tarum | 999999 |
+| 7107 | tas | tas | tas | 8352 |
+| 7108 | tasik | tasik | danau | 2104 |
+| 7109 | Tasik Baikal | Tasik Baikal | Danau Baikal | 999999 |
+| 7110 | Tasik Huron | Tasik Huron | Danau Huron | 999999 |
+| 7111 | Tasik Superior | Tasik Superior | Danau Superior | 999999 |
+| 7112 | Tasik Tanganyika | Tasik Tanganyika | Danau Tanganyika | 999999 |
+| 7113 | Tasik Victoria | Tasik Victoria | Danau Victoria | 999999 |
+| 7114 | Tasik-Tasik Besar | Tasik-Tasik Besar | Danau-Danau Besar | 999999 |
+| 7115 | Tasmania | Tasmania | Tasmania | 999999 |
+| 7116 | tataayat | tataayat | sintaksis | 999999 |
+| 7117 | tatacara | tatacara | prosedur | 25486 |
+| 7118 | tatatertib | tatatertib | disiplin | 27579 |
+| 7119 | tatu | tatu | cacah | 10841 |
+| 7120 | tau | tau | tau | 951 |
+| 7121 | tauhu | tauhu | tahu | 9682 |
+| 7122 | taukua | taukua | tahu | 999999 |
+| 7123 | taurus | taurus | taurus | 9443 |
+| 7124 | tawa | tawa | tawa | 100 |
+| 7125 | tawanan | tawanan | tawanan | 4664 |
+| 7126 | tawar | tawar | tawar | 1907 |
+| 7127 | tawaran | tawaran | tawaran | 1396 |
+| 7128 | tayar | tayar | ban | 4186 |
+| 7129 | teater | teater | teater | 4026 |
+| 7130 | tebal | tebal | tebal | 2219 |
+| 7131 | tebal jangat | tebal jangat | tebal jangat | 999999 |
+| 7132 | tebangan | tebangan | tebangan | 999999 |
+| 7133 | tebuan | tebuan | tebuan | 13739 |
+| 7134 | tebuk | tebuk | tebuk | 16487 |
+| 7135 | tebusan | tebusan | tebusan | 3632 |
+| 7136 | tegak | tegak | tegak | 5402 |
+| 7137 | tegang | tegang | tegang | 7176 |
+| 7138 | tegas | tegas | tegas | 3439 |
+| 7139 | Tegucigalpa | Tegucigalpa | Tegucigalpa | 999999 |
+| 7140 | teguh | teguh | teguh | 4490 |
+| 7141 | teh | teh | teh | 973 |
+| 7142 | teisme | teisme | teisme | 999999 |
+| 7143 | tekanan suara | tekanan suara | tekanan suara | 999999 |
+| 7144 | teknikal | teknikal | teknis | 2744 |
+| 7145 | teknokrasi | teknokrasi | teknokrasi | 999999 |
+| 7146 | teknologi | teknologi | teknologi | 1239 |
+| 7147 | teksi | teksi | taksi | 3440 |
+| 7148 | tekstur | tekstur | tekstur | 22485 |
+| 7149 | teladan | teladan | teladan | 8067 |
+| 7150 | telan | telan | telan | 5567 |
+| 7151 | telangkai | telangkai | telangkai | 999999 |
+| 7152 | telanjang | telanjang | telanjang | 8354 |
+| 7153 | telap | telap | telap | 999999 |
+| 7154 | telefon | telefon | telepon | 250 |
+| 7155 | telekomunikasi | telekomunikasi | telekomunikasi | 9135 |
+| 7156 | teleks | teleks | teleks | 999999 |
+| 7157 | telemetri | telemetri | telemetri | 999999 |
+| 7158 | telepati | telepati | telepati | 25490 |
+| 7159 | teleprinter | teleprinter | teleprinter | 999999 |
+| 7160 | teleskop | teleskop | teleskop | 9321 |
+| 7161 | televisi | televisi | televisi | 9683 |
+| 7162 | televisyen | televisyen | televisi | 4575 |
+| 7163 | telinga | telinga | telinga | 1377 |
+| 7164 | Tellus | Tellus | Tellus | 999999 |
+| 7165 | telu | telu | tiga | 24 |
+| 7166 | teluk | teluk | teluk | 2852 |
+| 7167 | Teluk Aden | Teluk Aden | Teluk Aden | 999999 |
+| 7168 | Teluk Bengal | Teluk Bengal | Teluk Benggala | 999999 |
+| 7169 | Teluk Finland | Teluk Finland | Teluk Finlandia | 999999 |
+| 7170 | Teluk Mexico | Teluk Mexico | Teluk Meksiko | 999999 |
+| 7171 | Teluk Parsi | Teluk Parsi | Teluk Persia | 999999 |
+| 7172 | Teluk Suez | Teluk Suez | Teluk Suez | 999999 |
+| 7173 | Teluk Thailand | Teluk Thailand | Teluk Thailand | 999999 |
+| 7174 | telur | telur | telur | 998 |
+| 7175 | telur dadar | telur dadar | telur dadar | 999999 |
+| 7176 | telur mata lembu | telur mata lembu | telur mata sapi | 999999 |
+| 7177 | telur mata sapi | telur mata sapi | telur mata sapi | 999999 |
+| 7178 | tema | tema | tema | 1908 |
+| 7179 | tembaga | tembaga | tembaga | 6936 |
+| 7180 | tembakan | tembakan | tembakan | 1658 |
+| 7181 | tembakau | tembakau | tembakau | 9444 |
+| 7182 | tembikar | tembikar | tembikar | 14315 |
+| 7183 | Tembok Hadrian | Tembok Hadrian | Tembok Hadrianus | 999999 |
+| 7184 | tembolok | tembolok | tembolok | 999999 |
+| 7185 | tembusan | tembusan | tembusan | 999999 |
+| 7186 | temikai | temikai | semangka | 999999 |
+| 7187 | tempah | tempah | tempah | 6251 |
+| 7188 | tempelan | tempelan | tempelan | 999999 |
+| 7189 | tempo | tempo | tempo | 9136 |
+| 7190 | tempolong | tempolong | tempolong | 999999 |
+| 7191 | tempurung lutut | tempurung lutut | tempurung lutut | 999999 |
+| 7192 | Temuco | Temuco | Temuco | 999999 |
+| 7193 | tenaga atom | tenaga atom | nuklir | 999999 |
+| 7194 | tenaga nuklear | tenaga nuklear | energi inti | 999999 |
+| 7195 | tenat | tenat | tenat | 7082 |
+| 7196 | tendang | tendang | tendang | 5403 |
+| 7197 | tendangan | tendangan | tendangan | 5684 |
+| 7198 | Tenerife | Tenerife | Pulau Tenerife | 999999 |
+| 7199 | tengah | tengah | tengah | 251 |
+| 7200 | tengah malam | tengah malam | tengah malam | 999999 |
+| 7201 | tenggara | tenggara | tenggara | 5953 |
+| 7202 | tenggelam timbul | tenggelam timbul | gerhana | 999999 |
+| 7203 | tengguli | tengguli | tengguli | 999999 |
+| 7204 | tengkorak | tengkorak | tengkorak | 4413 |
+| 7205 | tengkuk | tengkuk | tengkuk | 13437 |
+| 7206 | tengok | tengok | lihat | 101 |
+| 7207 | tenis | tenis | tenis | 8473 |
+| 7208 | tenis meja | tenis meja | tenis meja | 999999 |
+| 7209 | tentakel | tentakel | tentakel | 999999 |
+| 7210 | tentatif | tentatif | tentatif | 27595 |
+| 7211 | tentera | tentera | tentara | 272 |
+| 7212 | Tentera Laut Amerika Syarikat | Tentera Laut Amerika Syarikat | Angkatan Laut Amerika Serikat | 999999 |
+| 7213 | Tentera Udara Amerika Syarikat | Tentera Udara Amerika Syarikat | Angkatan Udara Amerika Serikat | 999999 |
+| 7214 | Tentera Udara Jerman | Tentera Udara Jerman | Luftwaffe | 999999 |
+| 7215 | Tenzing Norgay | Tenzing Norgay | Tenzing Norgay | 999999 |
+| 7216 | teodolit | teodolit | teodolit | 999999 |
+| 7217 | teori | teori | teori | 1687 |
+| 7218 | teosofi | teosofi | teosofi | 999999 |
+| 7219 | tepat | tepat | tepat | 702 |
+| 7220 | tepi | tepi | tepi | 634 |
+| 7221 | Tepic | Tepic | Tepic | 999999 |
+| 7222 | tepu | tepu | penuh | 10133 |
+| 7223 | tepukan | tepukan | tepukan | 17599 |
+| 7224 | tepung | tepung | tepung | 2257 |
+| 7225 | tepung terigu | tepung terigu | tepung | 999999 |
+| 7226 | terancam | terancam | terancam | 6067 |
+| 7227 | terap | terap | terap | 11506 |
+| 7228 | terapan | terapan | terapan | 999999 |
+| 7229 | terapi | terapi | terapi | 3441 |
+| 7230 | terapung | terapung | terapung | 4665 |
+| 7231 | teratas | teratas | tertinggi | 5171 |
+| 7232 | terbada | terbada | menjengkelkan | 999999 |
+| 7233 | terbagi | terbagi | terbagi | 11789 |
+| 7234 | terbalik | terbalik | terbalik | 4101 |
+| 7235 | terbang | terbang | terbang | 287 |
+| 7236 | terbatal | terbatal | batal | 17763 |
+| 7237 | terbeliak | terbeliak | terbeliak | 23521 |
+| 7238 | terbengkalai | terbengkalai | terbengkalai | 15111 |
+| 7239 | terbentang | terbentang | terbentang | 13892 |
+| 7240 | terbesar | terbesar | terbesar | 1149 |
+| 7241 | terbiar | terbiar | penganggur | 6937 |
+| 7242 | terbias | terbias | membiaskan | 999999 |
+| 7243 | terbitan | terbitan | terbitan | 8760 |
+| 7244 | terbium | terbium | terbium | 999999 |
+| 7245 | terbongkar | terbongkar | terbongkar | 7965 |
+| 7246 | terdahulu | terdahulu | terdahulu | 7830 |
+| 7247 | terdapat | terdapat | terdapat | 416 |
+| 7248 | terdedah | terdedah | terdedah | 2853 |
+| 7249 | terdekat | terdekat | terdekat | 3128 |
+| 7250 | terdengar | terdengar | terdengar | 3180 |
+| 7251 | terdesak | terdesak | terdesak | 8356 |
+| 7252 | terduga | terduga | terduga | 10439 |
+| 7253 | teregang | teregang | terentang | 999999 |
+| 7254 | terendak lampu | terendak lampu | tudung lampu | 999999 |
+| 7255 | terendam | terendam | terendam | 20116 |
+| 7256 | terenggang | terenggang | terdedah | 999999 |
+| 7257 | terentang | terentang | terentang | 999999 |
+| 7258 | teres | teres | teres | 18539 |
+| 7259 | terfokus | terfokus | terfokus | 999999 |
+| 7260 | tergamam | tergamam | diam | 22943 |
+| 7261 | tergontai-gontai | tergontai-gontai | tergontai-gontai | 999999 |
+| 7262 | tergopoh-gopoh | tergopoh-gopoh | gabas | 999999 |
+| 7263 | terhenti | terhenti | terhenti | 5499 |
+| 7264 | terhibur | terhibur | terhibur | 9445 |
+| 7265 | terhormat | terhormat | terhormat | 3387 |
+| 7266 | teri | teri | teri | 8762 |
+| 7267 | teriakan | teriakan | teriakan | 13445 |
+| 7268 | Terier Australia | Terier Australia | Terrier Australia | 999999 |
+| 7269 | Terier Bedlington | Terier Bedlington | Bedlington Terrier | 999999 |
+| 7270 | Terier Boston | Terier Boston | Boston Terrier | 999999 |
+| 7271 | Terier Scotland | Terier Scotland | Terrier Skotlandia | 999999 |
+| 7272 | Terier Sealyham | Terier Sealyham | Sealyham Terrier | 999999 |
+| 7273 | Terier Yorkshire | Terier Yorkshire | Yorkshire Terrier | 999999 |
+| 7274 | terik | terik | terik | 13601 |
+| 7275 | terikat | terikat | terikat | 2585 |
+| 7276 | terintegrasi | terintegrasi | padu | 999999 |
+| 7277 | terjangkau | terjangkau | terjangkau | 999999 |
+| 7278 | terjejas | terjejas | menderita | 5753 |
+| 7279 | terjemahan | terjemahan | terjemahan | 4415 |
+| 7280 | terjun | terjun | terjun | 1688 |
+| 7281 | terkawal | terkawal | tegang | 4416 |
+| 7282 | terkebawah | terkebawah | bawah | 999999 |
+| 7283 | terkecuali | terkecuali | terkecuali | 13447 |
+| 7284 | terkedang | terkedang | terentang | 999999 |
+| 7285 | terkembang | terkembang | terentang | 999999 |
+| 7286 | terkenal | terkenal | terkenal | 935 |
+| 7287 | terkesan | terkesan | terkesan | 7708 |
+| 7288 | terkini | terkini | trendi | 1013 |
+| 7289 | terkurung | terkurung | terkurung | 11509 |
+| 7290 | terkutuk | terkutuk | terkutuk | 13449 |
+| 7291 | terlaknat | terlaknat | terkutuk | 999999 |
+| 7292 | terlalu | terlalu | terlalu | 444 |
+| 7293 | terlampau | terlampau | terlampau | 4747 |
+| 7294 | terlatih | terlatih | terlatih | 5869 |
+| 7295 | terletak | terletak | terletak | 482 |
+| 7296 | terlewat | terlewat | terlewat | 15261 |
+| 7297 | terlihat | terlihat | terlihat | 1939 |
+| 7298 | terlindung | terlindung | terlindung | 7710 |
+| 7299 | terminal | terminal | terminal | 4839 |
+| 7300 | termodinamik | termodinamik | termodinamika | 20832 |
+| 7301 | termokimia | termokimia | termokimia | 999999 |
+| 7302 | termometer | termometer | termometer | 999999 |
+| 7303 | ternakan | ternakan | unggas | 8763 |
+| 7304 | teropong | teropong | teropong | 16814 |
+| 7305 | terowong | terowong | tembusan | 2856 |
+| 7306 | terpadu | terpadu | terpadu | 13450 |
+| 7307 | terpakai | terpakai | terpakai | 6377 |
+| 7308 | terpaksa | terpaksa | terpaksa | 537 |
+| 7309 | terpaku | terpaku | terpaku | 18546 |
+| 7310 | terpegun | terpegun | terpegun | 18547 |
+| 7311 | terpelihara | terpelihara | terpelihara | 10851 |
+| 7312 | terpencil | terpencil | terpencil | 6252 |
+| 7313 | terpendam | terpendam | terpendam | 11511 |
+| 7314 | terpercik | terpercik | gagal | 27624 |
+| 7315 | terperinci | terperinci | terperinci | 3338 |
+| 7316 | terpesong | terpesong | terpesong | 16502 |
+| 7317 | terpilih | terpilih | terpilih | 3282 |
+| 7318 | terpisah | terpisah | terpisah | 3283 |
+| 7319 | terpuji | terpuji | terpuji | 9322 |
+| 7320 | tersalah | tersalah | tersalah | 6184 |
+| 7321 | tersebut | tersebut | itu | 671 |
+| 7322 | tersekat | tersekat | tersekat | 3897 |
+| 7323 | terseksa | terseksa | sengsara | 8358 |
+| 7324 | terselindung | terselindung | tersembunyi | 20476 |
+| 7325 | tersengal-sengal | tersengal-sengal | tersengal-sengal | 999999 |
+| 7326 | tersenyum | tersenyum | tersenyum | 2259 |
+| 7327 | tersepit | tersepit | tersepit | 11512 |
+| 7328 | tersergam | tersergam | hebat | 18548 |
+| 7329 | terserlah | terserlah | menonjolkan | 10953 |
+| 7330 | tersilap | tersilap | tersalah | 8359 |
+| 7331 | tersinggung | tersinggung | tersinggung | 3954 |
+| 7332 | tersirat | tersirat | tersirat | 9139 |
+| 7333 | tersorok | tersorok | tersembunyi | 16815 |
+| 7334 | tertahan | tertahan | tertahan | 21928 |
+| 7335 | tertarik | tertarik | tertarik | 2534 |
+| 7336 | tertentu | tertentu | tertentu | 1761 |
+| 7337 | teruk | teruk | buruk | 186 |
+| 7338 | terukir | terukir | terukir | 10569 |
+| 7339 | Terumbu Sawar Besar | Terumbu Sawar Besar | Karang Penghalang Besar | 999999 |
+| 7340 | terung | terung | terung | 10139 |
+| 7341 | terung belanda | terung belanda | terung belanda | 999999 |
+| 7342 | terungkai | terungkai | terbuka | 24719 |
+| 7343 | terup | terup | terup | 24185 |
+| 7344 | Terusan Panama | Terusan Panama | Terusan Panama | 999999 |
+| 7345 | Terusan Suez | Terusan Suez | Terusan Suez | 999999 |
+| 7346 | terutama | terutama | terutama | 1830 |
+| 7347 | tesaurus | tesaurus | tesaurus | 999999 |
+| 7348 | testosteron | testosteron | testosteron | 27636 |
+| 7349 | teta | teta | teta | 999999 |
+| 7350 | tetamu | tetamu | tamu | 1978 |
+| 7351 | tetangga | tetangga | tetangga | 8360 |
+| 7352 | tetanus | tetanus | tetanus | 24720 |
+| 7353 | tetapi | tetapi | tetapi | 81 |
+| 7354 | Tethys | Tethys | Tethys | 999999 |
+| 7355 | tetikus | tetikus | tetikus | 17768 |
+| 7356 | tetulang | tetulang | tulang rusuk | 25497 |
+| 7357 | thai | thai | thai | 4417 |
+| 7358 | Thales | Thales | Thales | 999999 |
+| 7359 | thebes | thebes | thebes | 22494 |
+| 7360 | Thespis | Thespis | Thespis | 999999 |
+| 7361 | thor | thor | thor | 7970 |
+| 7362 | Thorshavn | Thorshavn | Thorshavn | 999999 |
+| 7363 | Thunder Bay | Thunder Bay | Thunder Bay | 999999 |
+| 7364 | Thuringia | Thuringia | Thuringia | 999999 |
+| 7365 | tiada | tiada | tidak ada | 72 |
+| 7366 | tiba | tiba | tiba | 417 |
+| 7367 | tibet | tibet | tibet | 17770 |
+| 7368 | tidak | tidak | tidak | 33 |
+| 7369 | tidak tertanggung | tidak tertanggung | menjengkelkan | 999999 |
+| 7370 | Tidewater | Tidewater | Tidewater | 999999 |
+| 7371 | tidur | tidur | tidur | 196 |
+| 7372 | tiga | tiga | tiga | 181 |
+| 7373 | Tigris | Tigris | Sungai Tigris | 999999 |
+| 7374 | tikam | tikam | menusuk | 3826 |
+| 7375 | tikus | tikus | tikus | 1538 |
+| 7376 | tikus belanda | tikus belanda | tikus belanda | 999999 |
+| 7377 | tikus kesturi | tikus kesturi | tikus kesturi | 999999 |
+| 7378 | tikus rumah | tikus rumah | tikus rumah | 999999 |
+| 7379 | tilam | tilam | tilam | 7711 |
+| 7380 | tilde | tilde | tilde | 999999 |
+| 7381 | timba | timba | timba | 16818 |
+| 7382 | Timbuktu | Timbuktu | Timbuktu | 999999 |
+| 7383 | timbul | timbul | timbul | 2970 |
+| 7384 | timbunan | timbunan | timbunan | 9771 |
+| 7385 | Times Square | Times Square | Times Square | 999999 |
+| 7386 | Timgad | Timgad | Timgad | 999999 |
+| 7387 | Timimoun | Timimoun | Timimoun | 999999 |
+| 7388 | timor | timor | timor | 7084 |
+| 7389 | timothy | timothy | timothy | 10352 |
+| 7390 | timun | timun | timun | 10142 |
+| 7391 | timur | timur | timur | 892 |
+| 7392 | tin | tin | tin | 3573 |
+| 7393 | tinggi | tinggi | tinggi | 296 |
+| 7394 | tingkap | tingkap | jendela | 2971 |
+| 7395 | tinjauan | tinjauan | tinjauan | 11516 |
+| 7396 | tinju | tinju | tinju | 5757 |
+| 7397 | tipikal | tipikal | tipikal | 16514 |
+| 7398 | tipis | tipis | tipis | 7179 |
+| 7399 | tiram | tiram | tiram | 12892 |
+| 7400 | tiroiditis | tiroiditis | tiroiditis | 999999 |
+| 7401 | tirus | tirus | tirus | 27652 |
+| 7402 | tisu | tisu | tisu | 2402 |
+| 7403 | titan | titan | titan | 5871 |
+| 7404 | titanium | titanium | titanium | 11517 |
+| 7405 | titik | titik | payudara | 89 |
+| 7406 | titik lebur | titik lebur | titik lebur | 999999 |
+| 7407 | titus | titus | titus | 11086 |
+| 7408 | tiub | tiub | saluran | 5956 |
+| 7409 | tiup | tiup | meniup | 6380 |
+| 7410 | Tobago | Tobago | Tobago | 999999 |
+| 7411 | Tocqueville | Tocqueville | Tocqueville | 999999 |
+| 7412 | todak | todak | todak | 999999 |
+| 7413 | toko buku | toko buku | toko buku | 999999 |
+| 7414 | tokoh | tokoh | tokoh | 5251 |
+| 7415 | toksemia | toksemia | toksemia | 999999 |
+| 7416 | toksik | toksik | beracun | 10143 |
+| 7417 | toksikologi | toksikologi | toksikologi | 19430 |
+| 7418 | toksin | toksin | toksin | 10571 |
+| 7419 | tol | tol | tol | 2635 |
+| 7420 | tolakan | tolakan | tolakan | 19743 |
+| 7421 | toledo | toledo | toledo | 25499 |
+| 7422 | toluena | toluena | toluena | 999999 |
+| 7423 | Tom Sawyer | Tom Sawyer | Tom Sawyer | 999999 |
+| 7424 | tomato | tomato | tomat | 5758 |
+| 7425 | tombak | tombak | tombak | 6444 |
+| 7426 | tomboi | tomboi | tomboi | 999999 |
+| 7427 | tombol | tombol | tombol | 17603 |
+| 7428 | ton | ton | ton | 5408 |
+| 7429 | Tonegawa Susumu | Tonegawa Susumu | Tonegawa Susumu | 999999 |
+| 7430 | tong | tong | tong | 2445 |
+| 7431 | tonga | tonga | tonga | 7361 |
+| 7432 | tongkat | tongkat | tongkat | 4259 |
+| 7433 | topi | topi | topi | 3446 |
+| 7434 | torium | torium | torium | 999999 |
+| 7435 | tork | tork | torsi | 999999 |
+| 7436 | toronto | toronto | toronto | 23533 |
+| 7437 | torpedo | torpedo | torpedo | 9449 |
+| 7438 | Torquemada | Torquemada | Torquemada | 999999 |
+| 7439 | Torreon | Torreon | Torreon | 999999 |
+| 7440 | totalisator | totalisator | totalisator | 999999 |
+| 7441 | Toulon | Toulon | Toulon | 999999 |
+| 7442 | Toulouse | Toulouse | Toulouse | 999999 |
+| 7443 | Tourette | Tourette | Tourette | 999999 |
+| 7444 | tours | tours | tours | 21942 |
+| 7445 | Toyonaki | Toyonaki | Toyonaki | 999999 |
+| 7446 | trafik | trafik | lalu lintas | 3956 |
+| 7447 | tragedi | tragedi | tragedi | 3899 |
+| 7448 | trajektori | trajektori | jalan | 17771 |
+| 7449 | trakoma | trakoma | trakoma | 999999 |
+| 7450 | traktor | traktor | traktor | 13024 |
+| 7451 | trampolin | trampolin | trampolin | 24875 |
+| 7452 | transaksi | transaksi | transaksi | 6070 |
+| 7453 | Transcaucasia | Transcaucasia | Transcaucasia | 999999 |
+| 7454 | transformer | transformer | transformator | 12524 |
+| 7455 | transfusi | transfusi | transfusi | 999999 |
+| 7456 | transistor | transistor | transistor | 999999 |
+| 7457 | transmisi | transmisi | transmisi | 7436 |
+| 7458 | transpor | transpor | transpor | 999999 |
+| 7459 | Transvaal | Transvaal | Transvaal | 999999 |
+| 7460 | transylvania | transylvania | transilvania | 12394 |
+| 7461 | trauma | trauma | trauma | 4932 |
+| 7462 | Traverse City | Traverse City | Traverse City | 999999 |
+| 7463 | treler | treler | karavan | 9222 |
+| 7464 | trem | trem | trem | 20482 |
+| 7465 | Trentino-Alto Adige | Trentino-Alto Adige | Trentino-Alto Adige | 999999 |
+| 7466 | tri | tri | tiga | 7712 |
+| 7467 | trikotomi | trikotomi | trikotomi | 999999 |
+| 7468 | Trilby | Trilby | Trilby | 999999 |
+| 7469 | trilion | trilion | triliun | 15591 |
+| 7470 | trilogi | trilogi | trilogi | 999999 |
+| 7471 | trio | trio | trio | 14772 |
+| 7472 | trisula | trisula | trisula | 13898 |
+| 7473 | triton | triton | triton | 27676 |
+| 7474 | trojan | trojan | trojan | 15116 |
+| 7475 | trombon | trombon | trombon | 999999 |
+| 7476 | trombosis | trombosis | trombosis | 999999 |
+| 7477 | trombus | trombus | trombus | 999999 |
+| 7478 | trompet | trompet | trompet | 17275 |
+| 7479 | tropika | tropika | tropika | 15117 |
+| 7480 | tropisme | tropisme | tropisme | 999999 |
+| 7481 | tropopaus | tropopaus | tropopause | 999999 |
+| 7482 | troposfera | troposfera | troposfer | 999999 |
+| 7483 | tsunami | tsunami | tsunami | 10144 |
+| 7484 | tu | tu | itu | 56 |
+| 7485 | tua | tua | tua | 445 |
+| 7486 | tuan | tuan | tuan | 436 |
+| 7487 | tuanku | tuanku | kamu | 1378 |
+| 7488 | tuba | tuba | tuba | 24196 |
+| 7489 | tucson | tucson | tucson | 23537 |
+| 7490 | tuduhan | tuduhan | tuduhan | 1865 |
+| 7491 | tudung lampu | tudung lampu | tudung lampu | 999999 |
+| 7492 | tugasan | tugasan | tugas | 3447 |
+| 7493 | tuhut | tuhut | lutut | 82 |
+| 7494 | tuil | tuil | tuil | 16635 |
+| 7495 | tuju | tuju | tuju | 6792 |
+| 7496 | tujuh | tujuh | tujuh | 872 |
+| 7497 | tukang | tukang | tukang | 1866 |
+| 7498 | tukang cerita | tukang cerita | pencerita | 999999 |
+| 7499 | tukang daging | tukang daging | jagal | 999999 |
+| 7500 | tukang gerobak | tukang gerobak | masinis | 999999 |
+| 7501 | tukang hias | tukang hias | desainer | 999999 |
+| 7502 | tukang pukul | tukang pukul | tukang pukul | 999999 |
+| 7503 | tukang sihir | tukang sihir | ahli sihir | 999999 |
+| 7504 | tukang tadah | tukang tadah | tukang tadah | 999999 |
+| 7505 | tukang tenun | tukang tenun | penenun | 999999 |
+| 7506 | tukul | tukul | tukul | 10355 |
+| 7507 | tulang | tulang | tulang | 1169 |
+| 7508 | tulang daun | tulang daun | tulang daun | 999999 |
+| 7509 | tulang hasta | tulang hasta | ulna | 999999 |
+| 7510 | tulang pipi | tulang pipi | tulang pipi | 999999 |
+| 7511 | tulang rusuk | tulang rusuk | tulang rusuk | 999999 |
+| 7512 | tulang selangka | tulang selangka | tulang selangka | 999999 |
+| 7513 | tulang sulbi | tulang sulbi | tulang sulbi | 999999 |
+| 7514 | tulang tumit | tulang tumit | tulang tumit | 999999 |
+| 7515 | tulen | tulen | tulen | 3957 |
+| 7516 | tulis | tulis | tulis | 1063 |
+| 7517 | tulium | tulium | tulium | 999999 |
+| 7518 | tulus | tulus | tulus | 11793 |
+| 7519 | tumbuhan | tumbuhan | tumbuhan | 4498 |
+| 7520 | tumbukan | tumbukan | tumbukan | 11683 |
+| 7521 | tumit | tumit | tumit | 11993 |
+| 7522 | tumpahan | tumpahan | tumpahan | 12654 |
+| 7523 | tumpangan | tumpangan | tumpangan | 13748 |
+| 7524 | tumpat | tumpat | tumpat | 16523 |
+| 7525 | tumpuan | tumpuan | tumpuan | 2637 |
+| 7526 | tumpul | tumpul | tumpul | 11529 |
+| 7527 | tunang | tunang | tunang | 4342 |
+| 7528 | tundra | tundra | tundra | 22509 |
+| 7529 | tundun | tundun | tundun | 999999 |
+| 7530 | tunggakan | tunggakan | tunggakan | 24198 |
+| 7531 | tunggal | tunggal | tunggal | 2746 |
+| 7532 | tunggangan | tunggangan | tunggangan | 13464 |
+| 7533 | tunggu | tunggu | tunggu | 182 |
+| 7534 | tunggul | tunggul | tunggul | 10443 |
+| 7535 | Tunis | Tunis | Tunis | 999999 |
+| 7536 | tunisia | tunisia | tunisia | 25504 |
+| 7537 | tunjang | tunjang | tunjang | 13026 |
+| 7538 | tupai | tupai | tupai | 5503 |
+| 7539 | Tupelo | Tupelo | Tupelo | 999999 |
+| 7540 | turbin | turbin | turbin | 11794 |
+| 7541 | turi | turi | turi | 999999 |
+| 7542 | turki | turki | turki | 3388 |
+| 7543 | turun | turun | turun | 549 |
+| 7544 | turut-turutan | turut-turutan | turut-turutan | 999999 |
+| 7545 | Turutan Fourier | Turutan Fourier | Deret Fourier | 999999 |
+| 7546 | Tuskegee | Tuskegee | Tuskegee | 999999 |
+| 7547 | Tutankhamen | Tutankhamen | Tutankhamen | 999999 |
+| 7548 | tutorial | tutorial | tutorial | 9452 |
+| 7549 | Tutsi | Tutsi | Tutsi | 999999 |
+| 7550 | tutup | tutup | tutup | 424 |
+| 7551 | Tuxtla Gutierrez | Tuxtla Gutierrez | Tuxtla Gutierrez | 999999 |
+| 7552 | Twin Cities | Twin Cities | Twin Cities | 999999 |
+| 7553 | Twin Falls | Twin Falls | Twin Falls | 999999 |
+| 7554 | tyler | tyler | tyler | 6794 |
+| 7555 | U | U | U | 999999 |
+| 7556 | uap | uap | uap | 22510 |
+| 7557 | ubat | ubat | obat | 743 |
+| 7558 | ubat bius | ubat bius | bius | 999999 |
+| 7559 | ubat gigi | ubat gigi | pasta gigi | 999999 |
+| 7560 | ubi | ubi | ubi | 5872 |
+| 7561 | ubi-ubian | ubi-ubian | ubi | 999999 |
+| 7562 | ubun-ubun | ubun-ubun | ubun-ubun | 999999 |
+| 7563 | udang | udang | udang | 3225 |
+| 7564 | udara | udara | udara | 500 |
+| 7565 | Ufa | Ufa | Ufa | 999999 |
+| 7566 | ufti | ufti | ufti | 999999 |
+| 7567 | uganda | uganda | uganda | 19085 |
+| 7568 | ukiran | ukiran | ukiran | 9326 |
+| 7569 | ukraine | ukraine | ukraine | 11795 |
+| 7570 | ukulele | ukulele | ukulele | 999999 |
+| 7571 | ulangan | ulangan | ulangan | 6072 |
+| 7572 | ular | ular | ular | 1475 |
+| 7573 | Ular Kapak | Ular Kapak | Beludak | 999999 |
+| 7574 | ular sawa | ular sawa | ular sawa | 999999 |
+| 7575 | ular sawa rendam | ular sawa rendam | ular sawah | 999999 |
+| 7576 | Ular Tedung India | Ular Tedung India | Kobra India | 999999 |
+| 7577 | ulat | ulat | ulat | 5309 |
+| 7578 | ulna | ulna | ulna | 999999 |
+| 7579 | ulser | ulser | borok | 14179 |
+| 7580 | Ulster | Ulster | Ulster | 999999 |
+| 7581 | ultimatum | ultimatum | ultimatum | 21958 |
+| 7582 | ultrabunyi | ultrabunyi | ultrasonik | 999999 |
+| 7583 | ultrasonik | ultrasonik | ultrasonik | 999999 |
+| 7584 | ulup | ulup | ulup | 999999 |
+| 7585 | uma | uma | ibu | 27702 |
+| 7586 | umang-umang | umang-umang | umang-umang | 999999 |
+| 7587 | umbisi | umbisi | umbisi | 999999 |
+| 7588 | umbra | umbra | umbra | 999999 |
+| 7589 | ummah | ummah | ummah | 5504 |
+| 7590 | umph | umph | dinamisme | 999999 |
+| 7591 | undang-undang | undang-undang | undang-undang | 27823 |
+| 7592 | undian | undian | undian | 5960 |
+| 7593 | undur | undur | undur | 2490 |
+| 7594 | undur-undur | undur-undur | undur-undur | 999999 |
+| 7595 | unggas | unggas | burung | 46 |
+| 7596 | unggun api | unggun api | api unggun | 999999 |
+| 7597 | ungu | ungu | ungu | 4191 |
+| 7598 | unilateral | unilateral | unilateral | 999999 |
+| 7599 | uniseks | uniseks | uniseks | 999999 |
+| 7600 | unit | unit | unit | 839 |
+| 7601 | universitas | universitas | universitas | 8769 |
+| 7602 | universiti | universiti | universitas | 1128 |
+| 7603 | Universiti Chicago | Universiti Chicago | Universitas Chicago | 999999 |
+| 7604 | Universiti Columbia | Universiti Columbia | Universitas Columbia | 999999 |
+| 7605 | Universiti Harvard | Universiti Harvard | Universitas Harvard | 999999 |
+| 7606 | Unix | Unix | Unix | 999999 |
+| 7607 | unjuran | unjuran | unjuran | 20488 |
+| 7608 | unsur | unsur | unsur | 4500 |
+| 7609 | unta | unta | unta | 5020 |
+| 7610 | untuk | untuk | untuk | 7 |
+| 7611 | upahan | upahan | upahan | 5873 |
+| 7612 | upsilon | upsilon | upsilon | 999999 |
+| 7613 | ur | ur | ur | 9328 |
+| 7614 | uranium | uranium | uranium | 8478 |
+| 7615 | Urbana | Urbana | Urbana | 999999 |
+| 7616 | urea | urea | urea | 18577 |
+| 7617 | ureter | ureter | ureter | 999999 |
+| 7618 | uretra | uretra | uretra | 999999 |
+| 7619 | Urodela | Urodela | Salamander | 999999 |
+| 7620 | urologi | urologi | urologi | 999999 |
+| 7621 | Urticales | Urticales | Urticales | 999999 |
+| 7622 | urus setia | urus setia | sekretariat | 999999 |
+| 7623 | usaha | usaha | usaha | 559 |
+| 7624 | usus | usus | usus | 7181 |
+| 7625 | usus buntu | usus buntu | usus buntu | 999999 |
+| 7626 | usus kecil | usus kecil | usus halus | 999999 |
+| 7627 | utara | utara | utara | 660 |
+| 7628 | utopia | utopia | utopia | 24734 |
+| 7629 | Uttar Pradesh | Uttar Pradesh | Uttar Pradesh | 999999 |
+| 7630 | Vaduz | Vaduz | Vaduz | 999999 |
+| 7631 | vaksin | vaksin | vaksin | 3182 |
+| 7632 | vaksinasi | vaksinasi | vaksinasi | 27718 |
+| 7633 | vakum | vakum | vakum | 9147 |
+| 7634 | Valdosta | Valdosta | Valdosta | 999999 |
+| 7635 | valencia | valencia | valencia | 8368 |
+| 7636 | Valenciennes | Valenciennes | Valenciennes | 999999 |
+| 7637 | valensi | valensi | valensi | 999999 |
+| 7638 | valkyrie | valkyrie | valkyrie | 22515 |
+| 7639 | Valle D’Aosta | Valle D’Aosta | Valle D’Aosta | 999999 |
+| 7640 | Valparaiso | Valparaiso | Valparaiso | 999999 |
+| 7641 | vanadium | vanadium | vanadium | 999999 |
+| 7642 | variasi | variasi | variasi | 20490 |
+| 7643 | varna | varna | varna | 20491 |
+| 7644 | vasektomi | vasektomi | vasektomi | 999999 |
+| 7645 | vaselin | vaselin | vaselin | 999999 |
+| 7646 | VD | VD | penyakit kelamin | 999999 |
+| 7647 | vega | vega | vega | 10575 |
+| 7648 | vegetarian | vegetarian | vegetarian | 8566 |
+| 7649 | vektor | vektor | vektor | 16823 |
+| 7650 | Velazquez | Velazquez | Velazquez | 999999 |
+| 7651 | venezuela | venezuela | venezuela | 21962 |
+| 7652 | venice | venice | venice | 7439 |
+| 7653 | verbal | verbal | verbal | 21965 |
+| 7654 | Verona | Verona | Verona | 999999 |
+| 7655 | versailles | versailles | versailles | 25515 |
+| 7656 | versi | versi | versi | 2789 |
+| 7657 | verso | verso | verso | 999999 |
+| 7658 | veteran | veteran | veteran | 6574 |
+| 7659 | veterinar | veterinar | dokter hewan | 21967 |
+| 7660 | veto | veto | veto | 21968 |
+| 7661 | Viborg | Viborg | Viborg | 999999 |
+| 7662 | Vicente Lopez | Vicente Lopez | Vicente Lopez | 999999 |
+| 7663 | Vichy | Vichy | Vichy | 999999 |
+| 7664 | Vicksburg | Vicksburg | Vicksburg | 999999 |
+| 7665 | victoria | victoria | victoria | 4501 |
+| 7666 | Victoria Land | Victoria Land | Victoria Land | 999999 |
+| 7667 | Vidalia | Vidalia | Vidalia | 999999 |
+| 7668 | Vienne | Vienne | Vienne | 999999 |
+| 7669 | Vientiane | Vientiane | Vientiane | 999999 |
+| 7670 | vietnam | vietnam | vietnam | 4419 |
+| 7671 | viking | viking | viking | 5875 |
+| 7672 | vila | vila | vila | 13755 |
+| 7673 | vinil | vinil | vinil | 999999 |
+| 7674 | violet | violet | violet | 9906 |
+| 7675 | vip | vip | pembesar | 7978 |
+| 7676 | Virginia Beach | Virginia Beach | Virginia Beach | 999999 |
+| 7677 | virgo | virgo | virgo | 14786 |
+| 7678 | virologi | virologi | virologi | 999999 |
+| 7679 | virus | virus | virus | 1150 |
+| 7680 | Vladivostok | Vladivostok | Vladivostok | 999999 |
+| 7681 | Vlaminck | Vlaminck | Vlaminck | 999999 |
+| 7682 | vodka | vodka | vodka | 19093 |
+| 7683 | voli | voli | voli | 22108 |
+| 7684 | volt | volt | volt | 11685 |
+| 7685 | vulkanologi | vulkanologi | vulkanologi | 999999 |
+| 7686 | vulva | vulva | vulva | 999999 |
+| 7687 | wabak | wabak | pandemik | 3085 |
+| 7688 | Waco | Waco | Waco | 999999 |
+| 7689 | Wagram | Wagram | Wagram | 999999 |
+| 7690 | wah | wah | wah | 1000 |
+| 7691 | wahai | wahai | wahai | 1476 |
+| 7692 | wahana | wahana | wahana | 21977 |
+| 7693 | wahyu | wahyu | wahyu | 5412 |
+| 7694 | Waikiki | Waikiki | Waikiki | 999999 |
+| 7695 | wajib | wajib | wajib | 2359 |
+| 7696 | wakil | wakil | wakil | 1598 |
+| 7697 | waktu | waktu | waktu | 219 |
+| 7698 | waktu maghrib | waktu maghrib | senja | 999999 |
+| 7699 | walabi | walabi | walabi | 999999 |
+| 7700 | wali | wali | wali | 5694 |
+| 7701 | wali kota | wali kota | wali kota | 999999 |
+| 7702 | Walkman | Walkman | Walkman | 999999 |
+| 7703 | Wall Street | Wall Street | Wall Street | 999999 |
+| 7704 | Walla Walla | Walla Walla | Walla Walla | 999999 |
+| 7705 | Wallenstein | Wallenstein | Wallenstein | 999999 |
+| 7706 | Walloon | Walloon | Walloon | 999999 |
+| 7707 | walrus | walrus | duyung | 999999 |
+| 7708 | Walter Mitty | Walter Mitty | Walter Mitty | 999999 |
+| 7709 | wang | wang | uang | 468 |
+| 7710 | wang perlindungan | wang perlindungan | perlindungan | 999999 |
+| 7711 | wang pokok | wang pokok | modal | 999999 |
+| 7712 | wanita | wanita | wanita | 124 |
+| 7713 | wap | wap | uap | 8481 |
+| 7714 | warna coklat | warna coklat | perang | 999999 |
+| 7715 | warna pastel | warna pastel | pastel | 999999 |
+| 7716 | warta | warta | warta | 10870 |
+| 7717 | waru | waru | waru | 999999 |
+| 7718 | wasap | wasap | asap | 22109 |
+| 7719 | wasit | wasit | wasit | 27740 |
+| 7720 | Wassermann | Wassermann | Wassermann | 999999 |
+| 7721 | Waterbury | Waterbury | Waterbury | 999999 |
+| 7722 | waterloo | waterloo | waterloo | 20127 |
+| 7723 | watt | watt | watt | 12411 |
+| 7724 | Wausau | Wausau | Wausau | 999999 |
+| 7725 | wawasan | wawasan | wawasan | 4671 |
+| 7726 | wazir | wazir | wazir | 999999 |
+| 7727 | Weimar | Weimar | Weimar | 999999 |
+| 7728 | wembley | wembley | wembley | 19096 |
+| 7729 | wessex | wessex | wessex | 13759 |
+| 7730 | West Coast | West Coast | West Coast | 999999 |
+| 7731 | West Country | West Country | West Country | 999999 |
+| 7732 | West End | West End | West End | 999999 |
+| 7733 | West Malaysia | West Malaysia | West Malaysia | 999999 |
+| 7734 | Westminster Abbey | Westminster Abbey | Westminster Abbey | 999999 |
+| 7735 | Wheeling | Wheeling | Wheeling | 999999 |
+| 7736 | Wichita Falls | Wichita Falls | Wichita Falls | 999999 |
+| 7737 | Wiesbaden | Wiesbaden | Wiesbaden | 999999 |
+| 7738 | wig | wig | wig | 27753 |
+| 7739 | wilayah | wilayah | wilayah | 759 |
+| 7740 | Wilayah Arequipa | Wilayah Arequipa | Arequipa | 999999 |
+| 7741 | Wilayah Hunan | Wilayah Hunan | Hunan | 999999 |
+| 7742 | Wilayah Persekutuan Putrajaya | Wilayah Persekutuan Putrajaya | Putrajaya | 999999 |
+| 7743 | Wilayah Tidak Diketahui | Wilayah Tidak Diketahui | Wilayah Tidak Dikenal | 999999 |
+| 7744 | Wilayah Yunan | Wilayah Yunan | Yunnan | 999999 |
+| 7745 | Wilkes Land | Wilkes Land | Wilkes Land | 999999 |
+| 7746 | Willebrand | Willebrand | Willebrand | 999999 |
+| 7747 | William I | William I | William I | 999999 |
+| 7748 | William Rufus | William Rufus | William Rufus | 999999 |
+| 7749 | Williamstown | Williamstown | Williamstown | 999999 |
+| 7750 | winchester | winchester | winchester | 9774 |
+| 7751 | Windhoek | Windhoek | Windhoek | 999999 |
+| 7752 | Windsor | Windsor | Windsor | 999999 |
+| 7753 | wirawati | wirawati | heroin | 22528 |
+| 7754 | wisel | wisel | peluit | 15269 |
+| 7755 | wiski | wiski | wiski | 20498 |
+| 7756 | World Trade Center | World Trade Center | World Trade Center | 999999 |
+| 7757 | wortel | wortel | wortel | 27762 |
+| 7758 | WTO | WTO | Organisasi Perdagangan Dunia | 999999 |
+| 7759 | Wuhan | Wuhan | Wuhan | 999999 |
+| 7760 | Wykeham | Wykeham | Wykeham | 999999 |
+| 7761 | xenofobia | xenofobia | xenofobia | 999999 |
+| 7762 | xenon | xenon | xenon | 999999 |
+| 7763 | Xenophanes | Xenophanes | Xenophanes | 999999 |
+| 7764 | xerofit | xerofit | xerofit | 999999 |
+| 7765 | Xerxes I | Xerxes I | Xerxes I | 999999 |
+| 7766 | xilem | xilem | xilem | 999999 |
+| 7767 | xilosa | xilosa | xilosa | 999999 |
+| 7768 | yah | yah | ayah | 1911 |
+| 7769 | Yahoo | Yahoo | Yahoo | 999999 |
+| 7770 | yahudi | yahudi | yahudi | 1797 |
+| 7771 | Yakima | Yakima | Yakima | 999999 |
+| 7772 | yakin | yakin | yakin | 823 |
+| 7773 | yakni | yakni | yakni | 3576 |
+| 7774 | Yalta | Yalta | Yalta | 999999 |
+| 7775 | Yamoussukro | Yamoussukro | Yamoussukro | 999999 |
+| 7776 | yang | yang | yang | 1 |
+| 7777 | Yaounde | Yaounde | Yaounde | 999999 |
+| 7778 | yaum | yaum | hari | 999999 |
+| 7779 | yeremia | yeremia | kitab yeremia | 25019 |
+| 7780 | yis | yis | ragi | 20854 |
+| 7781 | yoga | yoga | yoga | 6446 |
+| 7782 | yogi | yogi | yogi | 13611 |
+| 7783 | Yokohama | Yokohama | Yokohama | 999999 |
+| 7784 | Yom Kippur | Yom Kippur | Yom Kippur | 999999 |
+| 7785 | york | york | york, inggris | 802 |
+| 7786 | Yorkshire | Yorkshire | Yorkshire | 999999 |
+| 7787 | yorktown | yorktown | yorktown | 20503 |
+| 7788 | Yucatan | Yucatan | Yucatan | 999999 |
+| 7789 | Yule | Yule | Yule | 999999 |
+| 7790 | Yuma | Yuma | Yuma | 999999 |
+| 7791 | Yunan | Yunan | Yunnan | 999999 |
+| 7792 | Yunnan | Yunnan | Yunnan | 999999 |
+| 7793 | Zabrze | Zabrze | Zabrze | 999999 |
+| 7794 | Zagreb | Zagreb | Zagreb | 999999 |
+| 7795 | zaitun | zaitun | zaitun | 11542 |
+| 7796 | zaman air batu | zaman air batu | zaman es | 999999 |
+| 7797 | zaman purbakala | zaman purbakala | purba | 999999 |
+| 7798 | zambia | zambia | zambia | 14795 |
+| 7799 | zamrud | zamrud | zamrud | 17504 |
+| 7800 | Zanzibar | Zanzibar | Zanzibar | 999999 |
+| 7801 | Zaria | Zaria | Zaria | 999999 |
+| 7802 | zat | zat | zat | 5880 |
+| 7803 | zebra | zebra | zebra | 15845 |
+| 7804 | Zeppelin | Zeppelin | Zeppelin | 999999 |
+| 7805 | zeta | zeta | zeta | 15438 |
+| 7806 | zeus | zeus | zeus | 8071 |
+| 7807 | zigot | zigot | zigot | 999999 |
+| 7808 | zimase | zimase | zimase | 999999 |
+| 7809 | zirkonium | zirkonium | zirkonium | 999999 |
+| 7810 | ziter | ziter | ziter | 999999 |
+| 7811 | zodiak | zodiak | zodiak | 13485 |
+| 7812 | Zomba | Zomba | Zomba | 999999 |
+| 7813 | zon | zon | daerah | 1980 |
+| 7814 | zoo | zoo | kebun binatang | 4751 |
+| 7815 | zoofit | zoofit | zoofit | 999999 |
+| 7816 | zoofobia | zoofobia | zoofobia | 999999 |
+| 7817 | zoonosis | zoonosis | zoonosis | 999999 |
+| 7818 | zuhal | zuhal | saturnus | 13486 |
+| 7819 | zuhrah | zuhrah | venus | 27801 |
+| 7820 | zurich | zurich | zurich | 9332 |

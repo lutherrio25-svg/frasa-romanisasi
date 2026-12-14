@@ -55,3 +55,4 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 33 | ລາວດື່ມນ້ຳ | laoduemna | `kurasi-asisten swadesh` |
 | 34 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `kurasi-asisten swadesh` |
 | 35 | ມື້ນີ້ຮ້ອນ | muenihon | `kurasi-asisten swadesh` |
+| 36 | ຂ້ອຍ ກິນ ເຂົ້າ. | khoi kin khao. | Kurasi Sumber Lain [Saya makan nasi.] |

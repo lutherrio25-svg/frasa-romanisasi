@@ -84,3 +84,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 58 | เขารู้ | — | 3·เขา 103·รู้ |
 | 59 | น้ำใกล้ | — | 150·น้ำ 197·ใกล้ |
 | 60 | ฟันขาว | — | 77·ฟัน 175·ขาว |
+| 61 | ฉันกินข้าว | chan kinkhao | Kurasi Sumber Lain [Saya makan nasi.] |
+| 62 | บ้านของฉันอยู่ที่นี่ | ban khong chan yu thini | Kurasi Sumber Lain [Rumah saya di sini.] |

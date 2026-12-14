@@ -83,3 +83,5 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 57 | 彼は知っている。 | — | 3·彼 103·知る |
 | 58 | 水は近い。 | — | 150·水 197·近い |
 | 59 | 歯は白い。 | — | 77·歯 175·白 |
+| 60 | 私はご飯を食べます。 | watakushi wa gohan wo taberumasu | Kurasi Sumber Lain [Saya makan nasi.] |
+| 61 | 私の家はここです。 | watakushi no ie wa koko desu | Kurasi Sumber Lain [Rumah saya di sini.] |

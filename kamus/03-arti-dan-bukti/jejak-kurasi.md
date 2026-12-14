@@ -244,3 +244,12 @@ Contoh: tet `loron`=hari · `fó`=memberi · lo `ນ້ຳ`=air · `ໄຟ`=api 
 my `ရေ`=air · `ကြောင်`=kucing · km `ភ្លើង`=api · `ផ្ទះ`=rumah.
 Builder: `laboratorium/bangun/bangun_kurasi_lanjut.py` [idempoten,
 rom mesin, Frek = peringkat inventaris atau sentinel 999999].
+
+
+## Kurasi Sumber Lain — gelombang 2 [semua bahasa × semua lapis, 2026-12-14]
+
+01 kata: +34 baris netto [th/tl/en/vi/ms/ja/zh/ko/ru/tet — makna tunggal
+yakin; sebagian besar kandidat dilewati sudah-ada] · 02 kalimat: +20 baris
+[2/bahasa utama + 1 utk my/km/lo — S-P-O sederhana benar, kolom sumber
+memuat arti Indonesia] · 04 label: +8 nama/toponim [sebagian besar sudah
+ada dari panen kaikki]. Builder: bangun_kurasi_gelombang2.py [idempoten].

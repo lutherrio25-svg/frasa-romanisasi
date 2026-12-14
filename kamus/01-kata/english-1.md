@@ -370,521 +370,524 @@
 | 362 | horse | horse | kuda | 1739 |
 | 363 | hospital | hospital | rumah sakit | 867 |
 | 364 | host | host | tuan rumah | 1704 |
-| 365 | hound | hound | anjing | 47 |
-| 366 | hour | hour | jam | 645 |
-| 367 | house | house | rumah | 178 |
-| 368 | how | how | bagaimana | 66 |
-| 369 | however | however | namun | 227 |
-| 370 | human | human | manusia | 427 |
-| 371 | hungry | hungry | lapar | 3218 |
-| 372 | hunt | hunt | buru, berburu | 2982 |
-| 373 | husband | husband | suami | 1037 |
-| 374 | i | i | saya, aku, kawula | 7 |
-| 375 | ice | ice | es | 1038 |
-| 376 | idea | idea | ide | 418 |
-| 377 | if | if | kalau | 36 |
-| 378 | immediately | immediately | segera | 1077 |
-| 379 | important | important | penting | 334 |
-| 380 | in | in | dalam | 6 |
-| 381 | include | include | termasuk | 595 |
-| 382 | inside | inside | di dalam | 628 |
-| 383 | interesting | interesting | menarik | 1040 |
-| 384 | intestines | intestines | usus | 21113 |
-| 385 | iron | iron | besi | 1810 |
-| 386 | island | island | pulau | 1010 |
-| 387 | it | it | dia | 12 |
-| 388 | jacket | jacket | jaket | 4060 |
-| 389 | January | January | Januari | 815 |
-| 390 | job | job | pekerjaan | 285 |
-| 391 | joint | joint | sendi | 1943 |
-| 392 | judge | judge | hakim | 1149 |
-| 393 | juice | juice | jus | 3790 |
-| 394 | keep | keep | menjaga | 197 |
-| 395 | key | key | kunci | 755 |
-| 396 | kidney | kidney | ginjal | 6626 |
-| 397 | kill | kill | bunuh, membunuh | 816 |
-| 398 | kilogram | kilogram | kilogram | 27588 |
-| 399 | kilometer | kilometer | kilometer | 21964 |
-| 400 | kind | kind | baik hati | 324 |
-| 401 | king | king | raja | 666 |
-| 402 | kitchen | kitchen | dapur | 2189 |
-| 403 | knee | knee | lutut | 3990 |
-| 404 | knife | knife | pisau | 3475 |
-| 405 | know | know | tahu, mengetahui | 83 |
-| 406 | lake | lake | danau | 1512 |
-| 407 | lamp | lamp | lampu | 6415 |
-| 408 | later | later | nanti | 293 |
-| 409 | laugh | laugh | tawa, tertawa | 2150 |
-| 410 | law | law | hukum | 316 |
-| 411 | lawyer | lawyer | pengacara | 2099 |
-| 412 | lazy | lazy | malas | 4652 |
-| 413 | lead | lead | memimpin | 610 |
-| 414 | leaf | leaf | daun | 4835 |
-| 415 | learn | learn | belajar | 667 |
-| 416 | leather | leather | kulit | 3853 |
-| 417 | leave | leave | pergi | 439 |
-| 418 | left | left | kiri | 206 |
-| 419 | leg | leg | tungkai | 2151 |
-| 420 | length | length | panjang | 1711 |
-| 421 | lesson | lesson | pelajaran | 3093 |
-| 422 | let | let | membiarkan | 219 |
-| 423 | letter | letter | surat | 1152 |
-| 424 | library | library | perpustakaan | 1410 |
-| 425 | lie | lie | baring, berbaring | 1479 |
-| 426 | life | life | hidup | 129 |
-| 427 | light | light | ringan | 448 |
-| 428 | lightning | lightning | petir | 4837 |
-| 429 | like | like | suka | 41 |
-| 430 | line | line | garis | 295 |
-| 431 | lion | lion | singa | 4567 |
-| 432 | lip | lip | bibir | 5662 |
-| 433 | liter | liter | liter | 15375 |
-| 434 | little | little | kecil | 32 |
-| 435 | live | live | hidup | 252 |
-| 436 | liver | liver | hati | 5204 |
-| 437 | lizard | lizard | kadal | 12113 |
-| 438 | lock | lock | kunci gembok | 2872 |
-| 439 | long | long | panjang | 144 |
-| 440 | look | look | melihat | 145 |
-| 441 | lose | lose | kalah | 841 |
-| 442 | loud | loud | keras | 2762 |
-| 443 | loudly | loudly | keras | 9512 |
-| 444 | louse | louse | kutu | 45292 |
-| 445 | love | love | mencintai | 141 |
-| 446 | luck | luck | keberuntungan | 1267 |
-| 447 | lung | lung | paru-paru | 5919 |
-| 448 | lychee | lychee | leci | 67568 |
-| 449 | make | make | membuat | 86 |
-| 450 | man | man | manusia | 142 |
-| 451 | mango | mango | mangga | 13371 |
-| 452 | mangosteen | mangosteen | manggis | 108832 |
-| 453 | many | many | banyak | 126 |
-| 454 | market | market | pasar | 493 |
-| 455 | mattress | mattress | kasur | 11422 |
-| 456 | mayor | mayor | walikota | 2326 |
-| 457 | mean | mean | berarti | 263 |
-| 458 | meat | meat | daging | 2286 |
-| 459 | medicine | medicine | obat | 1850 |
-| 460 | meet | meet | bertemu | 523 |
-| 461 | merchant | merchant | pedagang | 6105 |
-| 462 | metal | metal | logam | 1554 |
-| 463 | meter | meter | meter | 6009 |
-| 464 | middle | middle | tengah | 647 |
-| 465 | milk | milk | susu | 2158 |
-| 466 | minister | minister | menteri | 931 |
-| 467 | minute | minute | menit | 1080 |
-| 468 | mirror | mirror | cermin | 3099 |
-| 469 | miss | miss | merindukan | 586 |
-| 470 | mist | mist | kabut | 161 |
-| 471 | moment | moment | saat | 553 |
-| 472 | Monday | Monday | Senin | 1612 |
-| 473 | money | money | uang | 201 |
-| 474 | monkey | monkey | monyet | 6218 |
-| 475 | month | month | bulan | 541 |
-| 476 | monument | monument | monumen | 8105 |
-| 477 | moon | moon | bulan | 1988 |
-| 478 | morning | morning | pagi | 451 |
-| 479 | mosque | mosque | masjid | 8238 |
-| 480 | mosquito | mosquito | nyamuk | 12454 |
-| 481 | mostly | mostly | kebanyakan | 1516 |
-| 482 | mother | mother | ibu | 554 |
-| 483 | motorcycle | motorcycle | sepeda motor | 6220 |
-| 484 | mountain | mountain | gunung | 1852 |
-| 485 | mouse | mouse | tikus | 4146 |
-| 486 | mouth | mouth | mulut | 1517 |
-| 487 | move | move | bergerak | 430 |
-| 488 | movie | movie | film | 684 |
-| 489 | mud | mud | lumpur | 5668 |
-| 490 | murderer | murderer | pembunuh | 9113 |
-| 491 | muscle | muscle | otot | 3290 |
-| 492 | museum | museum | museum | 1945 |
-| 493 | music | music | musik | 268 |
-| 494 | nail | nail | kuku | 4939 |
-| 495 | name | name | nama | 211 |
-| 496 | narrow | narrow | sempit | 3611 |
-| 497 | near | near | dekat | 494 |
-| 498 | nearly | nearly | hampir | 1047 |
-| 499 | necessary | necessary | perlu | 1270 |
-| 500 | neck | neck | leher | 2289 |
-| 501 | necklace | necklace | kalung | 8717 |
-| 502 | need | need | perlu | 108 |
-| 503 | needle | needle | jarum | 7172 |
-| 504 | neighbor | neighbor | tetangga | 5837 |
-| 505 | never | never | tidak pernah | 127 |
-| 506 | new | new | baru | 64 |
-| 507 | night | night | malam | 212 |
-| 508 | noisy | noisy | berisik | 11434 |
-| 509 | noodle | noodle | mi | 16244 |
-| 510 | north | north | utara | 440 |
-| 511 | nose | nose | hidung | 2874 |
-| 512 | not | not | bukan, tidak | 23 |
-| 513 | number | number | nomor | 207 |
-| 514 | nurse | nurse | perawat | 3544 |
-| 515 | offer | offer | menawarkan | 910 |
-| 516 | office | office | kantor | 374 |
-| 517 | often | often | sering | 364 |
-| 518 | old | old | lama, tua | 166 |
-| 519 | one | one | satu | 37 |
-| 520 | onion | onion | bawang | 8243 |
-| 521 | open | open | membuka | 302 |
-| 522 | orange | orange | jeruk | 2330 |
-| 523 | other | other | lain | 72 |
-| 524 | otherwise | otherwise | kalau tidak | 1354 |
-| 525 | outside | outside | di luar | 542 |
-| 526 | pair | pair | pasang | 1896 |
-| 527 | pan | pan | wajan | 3616 |
-| 528 | pants | pants | celana | 3036 |
-| 529 | papaya | papaya | pepaya | 32966 |
-| 530 | paper | paper | kertas | 872 |
-| 531 | part | part | bagian | 155 |
-| 532 | partly | partly | sebagian | 4208 |
-| 533 | party | party | pesta | 297 |
-| 534 | pass | pass | melewati | 911 |
-| 535 | patient | patient | sabar | 1715 |
-| 536 | pay | pay | membayar | 375 |
-| 537 | peanut | peanut | kacang tanah | 8111 |
-| 538 | people | people | orang-orang | 65 |
-| 539 | pepper | pepper | merica | 5578 |
-| 540 | per | per | per | 326 |
-| 541 | person | person | manusia | 246 |
-| 542 | piece | piece | potong | 934 |
-| 543 | pigeon | pigeon | merpati | 12472 |
-| 544 | pillow | pillow | bantal | 7394 |
-| 545 | pilot | pilot | pilot | 2822 |
-| 546 | pineapple | pineapple | nanas | 13021 |
-| 547 | place | place | tempat | 179 |
-| 548 | plane | plane | pesawat terbang | 1899 |
-| 549 | planet | planet | planet | 2060 |
-| 550 | plastic | plastic | plastik | 2878 |
-| 551 | plate | plate | piring | 2674 |
-| 552 | play | play | main, bermain | 213 |
-| 553 | pocket | pocket | saku | 3040 |
-| 554 | point | point | titik | 254 |
-| 555 | police | police | polisi | 452 |
-| 556 | polite | polite | sopan | 7868 |
-| 557 | politely | politely | sopan | 15205 |
-| 558 | pond | pond | kolam | 7179 |
-| 559 | poor | poor | miskin | 819 |
-| 560 | porridge | porridge | bubur | 24316 |
-| 561 | possible | possible | mungkin | 422 |
-| 562 | pot | pot | panci | 3551 |
-| 563 | potato | potato | kentang | 5848 |
-| 564 | power | power | kekuasaan | 269 |
-| 565 | price | price | harga | 570 |
-| 566 | prince | prince | pangeran | 1901 |
-| 567 | princess | princess | putri | 2770 |
-| 568 | problem | problem | masalah | 376 |
-| 569 | proud | proud | bangga | 1681 |
-| 570 | provide | provide | menyediakan | 706 |
-| 571 | public | public | publik | 233 |
-| 572 | pull | pull | tarik, menarik | 1558 |
-| 573 | push | push | dorong, mendorong | 1559 |
-| 574 | put | put | meletakkan | 200 |
-| 575 | queen | queen | ratu | 1417 |
-| 576 | question | question | pertanyaan | 431 |
-| 577 | quickly | quickly | dengan cepat | 1050 |
-| 578 | quiet | quiet | tenang | 2198 |
-| 579 | quietly | quietly | diam-diam | 5478 |
-| 580 | quite | quite | cukup | 498 |
-| 581 | rabbit | rabbit | kelinci | 6437 |
-| 582 | rain | rain | hujan | 1953 |
-| 583 | rainbow | rainbow | pelangi | 6240 |
-| 584 | raise | raise | mengangkat | 1781 |
-| 585 | rarely | rarely | jarang | 3431 |
-| 586 | rather | rather | agak | 459 |
-| 587 | reach | reach | mencapai | 1189 |
-| 588 | read | read | membaca | 255 |
-| 589 | ready | ready | siap | 511 |
-| 590 | real | real | nyata | 220 |
-| 591 | reason | reason | alasan | 460 |
-| 592 | receive | receive | menerima | 1446 |
-| 593 | red | red | merah | 461 |
-| 594 | remain | remain | tetap | 1522 |
-| 595 | remember | remember | mengingat | 401 |
-| 596 | research | research | penelitian | 386 |
-| 597 | result | result | hasil | 650 |
-| 598 | return | return | kembali | 633 |
-| 599 | rice | rice | nasi | 2681 |
-| 600 | rich | rich | kaya | 1273 |
-| 601 | right | right | kanan | 111 |
-| 602 | ring | ring | cincin | 1590 |
-| 603 | river | river | sungai | 960 |
-| 604 | road | road | jalan | 555 |
-| 605 | rock | rock | batu | 156 |
-| 606 | roof | roof | atap | 2683 |
-| 607 | room | room | kamar | 387 |
-| 608 | root | root | akar | 3491 |
-| 609 | rope | rope | tali | 6349 |
-| 610 | rotten | rotten | busuk | 9271 |
-| 611 | round | round | bulat | 722 |
-| 612 | rub | rub | gosok, menggosok | 7296 |
-| 613 | rude | rude | kasar | 4590 |
-| 614 | run | run | berlari | 298 |
-| 615 | sad | sad | sedih | 1485 |
-| 616 | safe | safe | aman | 876 |
-| 617 | salt | salt | garam | 2428 |
-| 618 | salty | salty | asin | 10320 |
-| 619 | same | same | sama | 149 |
-| 620 | sand | sand | pasir | 3302 |
-| 621 | sandal | sandal | sandal | 31405 |
-| 622 | Saturday | Saturday | Sabtu | 1391 |
-| 623 | saw | saw | gergaji | 441 |
-| 624 | say | say | kata, berkata | 130 |
-| 625 | scarf | scarf | syal | 11286 |
-| 626 | school | school | sekolah | 180 |
-| 627 | scissors | scissors | gunting | 13041 |
-| 628 | scratch | scratch | garuk, mengaruk | 5408 |
-| 629 | sea | sea | laut | 893 |
-| 630 | secondly | secondly | kedua | 8736 |
-| 631 | see | see | lihat, melihat | 84 |
-| 632 | seed | seed | biji | 3747 |
-| 633 | seem | seem | tampak | 845 |
-| 634 | sell | sell | menjual | 1084 |
-| 635 | send | send | mengirim | 782 |
-| 636 | serious | serious | serius | 800 |
-| 637 | seriously | seriously | serius | 1191 |
-| 638 | servant | servant | pelayan | 6024 |
-| 639 | serve | serve | melayani | 1452 |
-| 640 | service | service | layanan | 300 |
-| 641 | set | set | mengatur | 224 |
-| 642 | sew | sew | jahit, menjahit | 15635 |
-| 643 | shadow | shadow | bayangan | 3305 |
-| 644 | shallow | shallow | dangkal | 6558 |
-| 645 | shampoo | shampoo | sampo | 13044 |
-| 646 | shark | shark | hiu | 5946 |
-| 647 | sharp | sharp | tajam | 3053 |
-| 648 | she | she | dia | 63 |
-| 649 | sheep | sheep | domba | 5133 |
-| 650 | ship | ship | kapal laut | 1210 |
-| 651 | shirt | shirt | baju | 2297 |
-| 652 | shoes | shoes | sepatu | 2116 |
-| 653 | shop | shop | toko | 1361 |
-| 654 | short | short | pendek | 453 |
-| 655 | shoulder | shoulder | bahu | 2943 |
-| 656 | show | show | menunjukkan | 190 |
-| 657 | shrimp | shrimp | udang | 9547 |
-| 658 | shy | shy | pemalu | 5412 |
-| 659 | sick | sick | sakit | 1363 |
-| 660 | side | side | sisi | 286 |
-| 661 | silver | silver | perak | 1594 |
-| 662 | since | since | sejak | 167 |
-| 663 | sing | sing | nyanyi, bernyanyi | 2732 |
-| 664 | sister | sister | saudara perempuan | 1163 |
-| 665 | sit | sit | duduk ( action, state ) | 1309 |
-| 666 | skin | skin | kulit | 1274 |
-| 667 | skirt | skirt | rok | 7411 |
-| 668 | sky | sky | langit | 1909 |
-| 669 | slave | slave | budak | 4161 |
-| 670 | sleep | sleep | tidur | 916 |
-| 671 | slow | slow | lambat | 1454 |
-| 672 | slowly | slowly | perlahan | 2299 |
-| 673 | small | small | kecil | 280 |
-| 674 | smart | smart | pandai | 1526 |
-| 675 | smell | smell | bau, membau | 3003 |
-| 676 | smile | smile | tersenyum | 2247 |
-| 677 | smoke | smoke | asap | 2117 |
-| 678 | smooth | smooth | halus | 3559 |
-| 679 | snack | snack | camilan | 8135 |
-| 680 | snail | snail | siput | 11477 |
-| 681 | snake | snake | ular | 4773 |
-| 682 | snow | snow | salju | 2166 |
-| 683 | soap | soap | sabun | 5232 |
-| 684 | sock | sock | kaus kaki | 12505 |
-| 685 | soft | soft | lembut | 2067 |
-| 686 | softly | softly | pelan | 9857 |
-| 687 | soil | soil | tanah | 3435 |
-| 688 | soldier | soldier | tentara | 3173 |
-| 689 | some | some | beberapa | 68 |
-| 690 | sometimes | sometimes | kadang-kadang | 512 |
-| 691 | son | son | anak laki-laki | 513 |
-| 692 | song | song | lagu | 532 |
-| 693 | soon | soon | segera | 463 |
-| 694 | soup | soup | sup | 5487 |
-| 695 | sour | sour | asam | 8379 |
-| 696 | south | south | selatan | 377 |
-| 697 | space | space | ruang angkasa | 576 |
-| 698 | speak | speak | berbicara | 963 |
-| 699 | speed | speed | kecepatan | 1055 |
-| 700 | spend | spend | menghabiskan | 1108 |
-| 701 | spicy | spicy | pedas | 9410 |
-| 702 | spider | spider | laba-laba | 4596 |
-| 703 | spinach | spinach | bayam | 15046 |
-| 704 | spit | spit | ludah, meludah | 8742 |
-| 705 | split | split | belah, membelah | 2201 |
-| 706 | spoon | spoon | sendok | 8380 |
-| 707 | sport | sport | olahraga | 1863 |
-| 708 | spring | spring | mata air | 1242 |
-| 709 | squeeze | squeeze | peras, memeras | 7650 |
-| 710 | stab | stab | tusuk, menusuk | 9694 |
-| 711 | stair | stair | tangga | 20113 |
-| 712 | stand | stand | diri, berdiri ( action, state ) | 724 |
-| 713 | star | star | bintang | 636 |
-| 714 | start | start | mulai | 238 |
-| 715 | station | station | stasiun | 1019 |
-| 716 | stay | stay | tinggal | 454 |
-| 717 | stick | stick | ranting | 1747 |
-| 718 | still | still | masih | 123 |
-| 719 | stomach | stomach | perut | 3437 |
-| 720 | stone | stone | batu | 1622 |
-| 721 | stop | stop | berhenti | 272 |
-| 722 | storm | storm | badai | 2167 |
-| 723 | story | story | cerita | 328 |
-| 724 | straight | straight | lurus | 938 |
-| 725 | street | street | jalan | 514 |
-| 726 | strong | strong | kuat | 590 |
-| 727 | student | student | siswa | 989 |
-| 728 | study | study | belajar | 533 |
-| 729 | stupid | stupid | bodoh | 1193 |
-| 730 | suck | suck | hisap, menghisap | 3440 |
-| 731 | suddenly | suddenly | tiba-tiba | 2028 |
-| 732 | sugar | sugar | gula | 2069 |
-| 733 | sun | sun | matahari | 1110 |
-| 734 | Sunday | Sunday | Minggu | 1243 |
-| 735 | support | support | mendukung | 265 |
-| 736 | sure | sure | yakin | 193 |
-| 737 | sweet | sweet | manis | 1277 |
-| 738 | swell | swell | bengkak, membengkak | 11998 |
-| 739 | swim | swim | renang, berenang | 4964 |
-| 740 | system | system | sistem | 239 |
-| 741 | table | table | meja | 917 |
-| 742 | tail | tail | ekor | 3946 |
-| 743 | tailor | tailor | penjahit | 12513 |
-| 744 | take | take | mengambil | 124 |
-| 745 | talk | talk | berbicara | 354 |
-| 746 | tasteless | tasteless | tawar | 27062 |
-| 747 | taxi | taxi | taksi | 5142 |
-| 748 | tea | tea | teh | 1867 |
-| 749 | teacher | teacher | guru | 1364 |
-| 750 | team | team | tim | 194 |
-| 751 | tell | tell | memberitahu | 266 |
-| 752 | temple | temple | pura | 3250 |
-| 753 | terrible | terrible | mengerikan | 1960 |
-| 754 | test | test | tes | 637 |
-| 755 | that | that | itu | 10 |
-| 756 | there | there | di sana, di situ | 56 |
-| 757 | therefore | therefore | oleh karena itu | 1393 |
-| 758 | they | they | mereka | 35 |
-| 759 | thick | thick | tebal | 3176 |
-| 760 | thief | thief | pencuri | 8387 |
-| 761 | thin | thin | tipis | 3115 |
-| 762 | thing | thing | hal | 176 |
-| 763 | think | think | pikir, berpikir | 88 |
-| 764 | thirsty | thirsty | haus | 10338 |
-| 765 | this | this | ini | 15 |
-| 766 | thou | thou | kamu | 2 |
-| 767 | thread | thread | benang | 3309 |
-| 768 | three | three | tiga | 157 |
-| 769 | throat | throat | tenggorokan | 4229 |
-| 770 | throw | throw | lempar, melempar | 1529 |
-| 771 | throw up | throw up | muntah | 97 |
-| 772 | thunder | thunder | guntur | 5599 |
-| 773 | Thursday | Thursday | Kamis | 2342 |
-| 774 | ticket | ticket | karcis | 2398 |
-| 775 | tie | tie | ikat, mengikat | 2888 |
-| 776 | tiger | tiger | harimau | 4230 |
-| 777 | time | time | waktu | 59 |
-| 778 | tired | tired | capek | 1962 |
-| 779 | today | today | hari ini | 247 |
-| 780 | tofu | tofu | tahu | 19349 |
-| 781 | together | together | bersama | 318 |
-| 782 | tomorrow | tomorrow | besok | 990 |
-| 783 | tongue | tongue | lidah | 3754 |
-| 784 | tonight | tonight | malam ini | 966 |
-| 785 | tooth | tooth | gigi | 6144 |
-| 786 | toothbrush | toothbrush | sikat gigi | 17180 |
-| 787 | top | top | atas | 234 |
-| 788 | totally | totally | sepenuhnya | 1531 |
-| 789 | toward | toward | ke arah | 1911 |
-| 790 | towel | towel | handuk | 7661 |
-| 791 | tower | tower | menara | 2949 |
-| 792 | traffic | traffic | lalu lintas | 1457 |
-| 793 | train | train | kereta | 1132 |
-| 794 | tree | tree | pohon | 1458 |
-| 795 | truck | truck | truk | 2254 |
-| 796 | true | true | benar | 378 |
-| 797 | Tuesday | Tuesday | Selasa | 2304 |
-| 798 | tunnel | tunnel | terowongan | 4688 |
-| 799 | turn | turn | belok, berbelok | 465 |
-| 800 | turtle | turtle | kura-kura | 8009 |
-| 801 | two | two | dua | 85 |
-| 802 | umbrella | umbrella | payung | 8277 |
-| 803 | uncle | uncle | paman | 3253 |
-| 804 | understand | understand | mengerti | 411 |
-| 805 | uniform | uniform | seragam | 4023 |
-| 806 | unless | unless | kecuali | 1087 |
-| 807 | until | until | sampai | 214 |
-| 808 | use | use | menggunakan | 147 |
-| 809 | useful | useful | berguna | 1914 |
-| 810 | useless | useless | tidak berguna | 4873 |
-| 811 | usually | usually | biasanya | 712 |
-| 812 | valley | valley | lembah | 1915 |
-| 813 | vegetable | vegetable | sayur | 7667 |
-| 814 | victim | victim | korban | 2634 |
-| 815 | vomit | vomit | muntah | 14033 |
-| 816 | wait | wait | menunggu | 433 |
-| 817 | waiter | waiter | pelayan | 12525 |
-| 818 | wake | wake | bangun | 1752 |
-| 819 | walk | walk | jalan, berjalan | 853 |
-| 820 | wall | wall | dinding | 940 |
-| 821 | wallet | wallet | dompet | 5506 |
-| 822 | want | want | ingin | 94 |
-| 823 | war | war | perang | 319 |
-| 824 | wardrobe | wardrobe | lemari | 9430 |
-| 825 | warehouse | warehouse | gudang | 6154 |
-| 826 | warm | warm | hangat | 1966 |
-| 827 | wash | wash | cuci, mencuci | 3182 |
-| 828 | watch | watch | menonton | 443 |
-| 829 | water | water | air | 273 |
-| 830 | waterfall | waterfall | air terjun | 13835 |
-| 831 | watermelon | watermelon | semangka | 17879 |
-| 832 | wave | wave | ombak | 2353 |
-| 833 | way | way | jalan | 99 |
-| 834 | we | we | kami ( exclusive ), kita ( inclusive ) | 29 |
-| 835 | wear | wear | memakai | 1245 |
-| 836 | weather | weather | cuaca | 1396 |
-| 837 | wedding | wedding | pernikahan | 1533 |
-| 838 | Wednesday | Wednesday | Rabu | 2495 |
-| 839 | week | week | minggu | 241 |
-| 840 | weekend | weekend | akhir pekan | 1213 |
-| 841 | weight | weight | berat | 994 |
-| 842 | well | well | sumur | 97 |
-| 843 | west | west | barat | 501 |
-| 844 | wet | wet | basah | 2735 |
-| 845 | whale | whale | paus | 7215 |
-| 846 | what | what | apa | 45 |
-| 847 | wheel | wheel | roda | 2953 |
-| 848 | when | when | kapan | 47 |
-| 849 | where | where | di mana | 103 |
-| 850 | while | while | sementara | 138 |
-| 851 | white | white | putih | 282 |
-| 852 | who | who | siapa | 52 |
-| 853 | wide | wide | lebar | 1133 |
-| 854 | width | width | lebar | 6790 |
-| 855 | wife | wife | istri | 579 |
-| 856 | win | win | menang | 392 |
-| 857 | wind | wind | angin | 1496 |
-| 858 | window | window | jendela | 1626 |
-| 859 | wing | wing | sayap | 2401 |
-| 860 | wipe | wipe | hapus, menghapus | 6898 |
-| 861 | with | with | dengan | 14 |
-| 862 | within | within | dalam | 338 |
-| 863 | without | without | tanpa | 184 |
-| 864 | witness | witness | saksi | 2843 |
-| 865 | woman | woman | perempuan, wanita | 434 |
-| 866 | wood | wood | kayu | 1689 |
-| 867 | word | word | kata | 534 |
-| 868 | work | work | bekerja | 112 |
-| 869 | worker | worker | pekerja | 3371 |
-| 870 | world | world | dunia | 131 |
-| 871 | worm | worm | cacing | 9880 |
-| 872 | worry | worry | khawatir | 1497 |
-| 873 | wound | wound | luka | 4693 |
-| 874 | write | write | menulis | 967 |
-| 875 | wrong | wrong | salah | 393 |
-| 876 | yard | yard | halaman | 2582 |
-| 877 | year | year | tahun | 113 |
-| 878 | yellow | yellow | kuning | 2036 |
-| 879 | yesterday | yesterday | kemarin | 1280 |
-| 880 | yet | yet | belum | 258 |
-| 881 | you | you | kalian | 11 |
-| 882 | you all | you all | kalian | 5 |
+| 365 | hot | hot | panas | 680 |
+| 366 | hound | hound | anjing | 47 |
+| 367 | hour | hour | jam | 645 |
+| 368 | house | house | rumah | 178 |
+| 369 | how | how | bagaimana | 66 |
+| 370 | however | however | namun | 227 |
+| 371 | human | human | manusia | 427 |
+| 372 | hungry | hungry | lapar | 3218 |
+| 373 | hunt | hunt | buru, berburu | 2982 |
+| 374 | husband | husband | suami | 1037 |
+| 375 | i | i | saya, aku, kawula | 7 |
+| 376 | ice | ice | es | 1038 |
+| 377 | idea | idea | ide | 418 |
+| 378 | if | if | kalau | 36 |
+| 379 | immediately | immediately | segera | 1077 |
+| 380 | important | important | penting | 334 |
+| 381 | in | in | dalam | 6 |
+| 382 | include | include | termasuk | 595 |
+| 383 | inside | inside | di dalam | 628 |
+| 384 | interesting | interesting | menarik | 1040 |
+| 385 | intestines | intestines | usus | 21113 |
+| 386 | iron | iron | besi | 1810 |
+| 387 | island | island | pulau | 1010 |
+| 388 | it | it | dia | 12 |
+| 389 | jacket | jacket | jaket | 4060 |
+| 390 | January | January | Januari | 815 |
+| 391 | job | job | pekerjaan | 285 |
+| 392 | joint | joint | sendi | 1943 |
+| 393 | judge | judge | hakim | 1149 |
+| 394 | juice | juice | jus | 3790 |
+| 395 | keep | keep | menjaga | 197 |
+| 396 | key | key | kunci | 755 |
+| 397 | kidney | kidney | ginjal | 6626 |
+| 398 | kill | kill | bunuh, membunuh | 816 |
+| 399 | kilogram | kilogram | kilogram | 27588 |
+| 400 | kilometer | kilometer | kilometer | 21964 |
+| 401 | kind | kind | baik hati | 324 |
+| 402 | king | king | raja | 666 |
+| 403 | kitchen | kitchen | dapur | 2189 |
+| 404 | knee | knee | lutut | 3990 |
+| 405 | knife | knife | pisau | 3475 |
+| 406 | know | know | tahu, mengetahui | 83 |
+| 407 | lake | lake | danau | 1512 |
+| 408 | lamp | lamp | lampu | 6415 |
+| 409 | later | later | nanti | 293 |
+| 410 | laugh | laugh | tawa, tertawa | 2150 |
+| 411 | law | law | hukum | 316 |
+| 412 | lawyer | lawyer | pengacara | 2099 |
+| 413 | lazy | lazy | malas | 4652 |
+| 414 | lead | lead | memimpin | 610 |
+| 415 | leaf | leaf | daun | 4835 |
+| 416 | learn | learn | belajar | 667 |
+| 417 | leather | leather | kulit | 3853 |
+| 418 | leave | leave | pergi | 439 |
+| 419 | left | left | kiri | 206 |
+| 420 | leg | leg | tungkai | 2151 |
+| 421 | length | length | panjang | 1711 |
+| 422 | lesson | lesson | pelajaran | 3093 |
+| 423 | let | let | membiarkan | 219 |
+| 424 | letter | letter | surat | 1152 |
+| 425 | library | library | perpustakaan | 1410 |
+| 426 | lie | lie | baring, berbaring | 1479 |
+| 427 | life | life | hidup | 129 |
+| 428 | light | light | ringan | 448 |
+| 429 | lightning | lightning | petir | 4837 |
+| 430 | like | like | suka | 41 |
+| 431 | line | line | garis | 295 |
+| 432 | lion | lion | singa | 4567 |
+| 433 | lip | lip | bibir | 5662 |
+| 434 | liter | liter | liter | 15375 |
+| 435 | little | little | kecil | 32 |
+| 436 | live | live | hidup | 252 |
+| 437 | liver | liver | hati | 5204 |
+| 438 | lizard | lizard | kadal | 12113 |
+| 439 | lock | lock | kunci gembok | 2872 |
+| 440 | long | long | panjang | 144 |
+| 441 | look | look | melihat | 145 |
+| 442 | lose | lose | kalah | 841 |
+| 443 | loud | loud | keras | 2762 |
+| 444 | loudly | loudly | keras | 9512 |
+| 445 | louse | louse | kutu | 45292 |
+| 446 | love | love | mencintai | 141 |
+| 447 | luck | luck | keberuntungan | 1267 |
+| 448 | lung | lung | paru-paru | 5919 |
+| 449 | lychee | lychee | leci | 67568 |
+| 450 | make | make | membuat | 86 |
+| 451 | man | man | manusia | 142 |
+| 452 | mango | mango | mangga | 13371 |
+| 453 | mangosteen | mangosteen | manggis | 108832 |
+| 454 | many | many | banyak | 126 |
+| 455 | market | market | pasar | 493 |
+| 456 | mattress | mattress | kasur | 11422 |
+| 457 | mayor | mayor | walikota | 2326 |
+| 458 | mean | mean | berarti | 263 |
+| 459 | meat | meat | daging | 2286 |
+| 460 | medicine | medicine | obat | 1850 |
+| 461 | meet | meet | bertemu | 523 |
+| 462 | merchant | merchant | pedagang | 6105 |
+| 463 | metal | metal | logam | 1554 |
+| 464 | meter | meter | meter | 6009 |
+| 465 | middle | middle | tengah | 647 |
+| 466 | milk | milk | susu | 2158 |
+| 467 | minister | minister | menteri | 931 |
+| 468 | minute | minute | menit | 1080 |
+| 469 | mirror | mirror | cermin | 3099 |
+| 470 | miss | miss | merindukan | 586 |
+| 471 | mist | mist | kabut | 161 |
+| 472 | moment | moment | saat | 553 |
+| 473 | Monday | Monday | Senin | 1612 |
+| 474 | money | money | uang | 201 |
+| 475 | monkey | monkey | monyet | 6218 |
+| 476 | month | month | bulan | 541 |
+| 477 | monument | monument | monumen | 8105 |
+| 478 | moon | moon | bulan | 1988 |
+| 479 | morning | morning | pagi | 451 |
+| 480 | mosque | mosque | masjid | 8238 |
+| 481 | mosquito | mosquito | nyamuk | 12454 |
+| 482 | mostly | mostly | kebanyakan | 1516 |
+| 483 | mother | mother | ibu | 554 |
+| 484 | motorcycle | motorcycle | sepeda motor | 6220 |
+| 485 | mountain | mountain | gunung | 1852 |
+| 486 | mouse | mouse | tikus | 4146 |
+| 487 | mouth | mouth | mulut | 1517 |
+| 488 | move | move | bergerak | 430 |
+| 489 | movie | movie | film | 684 |
+| 490 | mud | mud | lumpur | 5668 |
+| 491 | murderer | murderer | pembunuh | 9113 |
+| 492 | muscle | muscle | otot | 3290 |
+| 493 | museum | museum | museum | 1945 |
+| 494 | music | music | musik | 268 |
+| 495 | nail | nail | kuku | 4939 |
+| 496 | name | name | nama | 211 |
+| 497 | narrow | narrow | sempit | 3611 |
+| 498 | near | near | dekat | 494 |
+| 499 | nearly | nearly | hampir | 1047 |
+| 500 | necessary | necessary | perlu | 1270 |
+| 501 | neck | neck | leher | 2289 |
+| 502 | necklace | necklace | kalung | 8717 |
+| 503 | need | need | perlu | 108 |
+| 504 | needle | needle | jarum | 7172 |
+| 505 | neighbor | neighbor | tetangga | 5837 |
+| 506 | never | never | tidak pernah | 127 |
+| 507 | new | new | baru | 64 |
+| 508 | night | night | malam | 212 |
+| 509 | no | no | tidak | 50 |
+| 510 | noisy | noisy | berisik | 11434 |
+| 511 | noodle | noodle | mi | 16244 |
+| 512 | north | north | utara | 440 |
+| 513 | nose | nose | hidung | 2874 |
+| 514 | not | not | bukan, tidak | 23 |
+| 515 | number | number | nomor | 207 |
+| 516 | nurse | nurse | perawat | 3544 |
+| 517 | offer | offer | menawarkan | 910 |
+| 518 | office | office | kantor | 374 |
+| 519 | often | often | sering | 364 |
+| 520 | old | old | lama, tua | 166 |
+| 521 | one | one | satu | 37 |
+| 522 | onion | onion | bawang | 8243 |
+| 523 | open | open | membuka | 302 |
+| 524 | orange | orange | jeruk | 2330 |
+| 525 | other | other | lain | 72 |
+| 526 | otherwise | otherwise | kalau tidak | 1354 |
+| 527 | outside | outside | di luar | 542 |
+| 528 | pair | pair | pasang | 1896 |
+| 529 | pan | pan | wajan | 3616 |
+| 530 | pants | pants | celana | 3036 |
+| 531 | papaya | papaya | pepaya | 32966 |
+| 532 | paper | paper | kertas | 872 |
+| 533 | part | part | bagian | 155 |
+| 534 | partly | partly | sebagian | 4208 |
+| 535 | party | party | pesta | 297 |
+| 536 | pass | pass | melewati | 911 |
+| 537 | patient | patient | sabar | 1715 |
+| 538 | pay | pay | membayar | 375 |
+| 539 | peanut | peanut | kacang tanah | 8111 |
+| 540 | people | people | orang-orang | 65 |
+| 541 | pepper | pepper | merica | 5578 |
+| 542 | per | per | per | 326 |
+| 543 | person | person | manusia | 246 |
+| 544 | piece | piece | potong | 934 |
+| 545 | pigeon | pigeon | merpati | 12472 |
+| 546 | pillow | pillow | bantal | 7394 |
+| 547 | pilot | pilot | pilot | 2822 |
+| 548 | pineapple | pineapple | nanas | 13021 |
+| 549 | place | place | tempat | 179 |
+| 550 | plane | plane | pesawat terbang | 1899 |
+| 551 | planet | planet | planet | 2060 |
+| 552 | plastic | plastic | plastik | 2878 |
+| 553 | plate | plate | piring | 2674 |
+| 554 | play | play | main, bermain | 213 |
+| 555 | pocket | pocket | saku | 3040 |
+| 556 | point | point | titik | 254 |
+| 557 | police | police | polisi | 452 |
+| 558 | polite | polite | sopan | 7868 |
+| 559 | politely | politely | sopan | 15205 |
+| 560 | pond | pond | kolam | 7179 |
+| 561 | poor | poor | miskin | 819 |
+| 562 | porridge | porridge | bubur | 24316 |
+| 563 | possible | possible | mungkin | 422 |
+| 564 | pot | pot | panci | 3551 |
+| 565 | potato | potato | kentang | 5848 |
+| 566 | power | power | kekuasaan | 269 |
+| 567 | price | price | harga | 570 |
+| 568 | prince | prince | pangeran | 1901 |
+| 569 | princess | princess | putri | 2770 |
+| 570 | problem | problem | masalah | 376 |
+| 571 | proud | proud | bangga | 1681 |
+| 572 | provide | provide | menyediakan | 706 |
+| 573 | public | public | publik | 233 |
+| 574 | pull | pull | tarik, menarik | 1558 |
+| 575 | push | push | dorong, mendorong | 1559 |
+| 576 | put | put | meletakkan | 200 |
+| 577 | queen | queen | ratu | 1417 |
+| 578 | question | question | pertanyaan | 431 |
+| 579 | quickly | quickly | dengan cepat | 1050 |
+| 580 | quiet | quiet | tenang | 2198 |
+| 581 | quietly | quietly | diam-diam | 5478 |
+| 582 | quite | quite | cukup | 498 |
+| 583 | rabbit | rabbit | kelinci | 6437 |
+| 584 | rain | rain | hujan | 1953 |
+| 585 | rainbow | rainbow | pelangi | 6240 |
+| 586 | raise | raise | mengangkat | 1781 |
+| 587 | rarely | rarely | jarang | 3431 |
+| 588 | rather | rather | agak | 459 |
+| 589 | reach | reach | mencapai | 1189 |
+| 590 | read | read | membaca | 255 |
+| 591 | ready | ready | siap | 511 |
+| 592 | real | real | nyata | 220 |
+| 593 | reason | reason | alasan | 460 |
+| 594 | receive | receive | menerima | 1446 |
+| 595 | red | red | merah | 461 |
+| 596 | remain | remain | tetap | 1522 |
+| 597 | remember | remember | mengingat | 401 |
+| 598 | research | research | penelitian | 386 |
+| 599 | result | result | hasil | 650 |
+| 600 | return | return | kembali | 633 |
+| 601 | rice | rice | nasi | 2681 |
+| 602 | rich | rich | kaya | 1273 |
+| 603 | right | right | kanan | 111 |
+| 604 | ring | ring | cincin | 1590 |
+| 605 | river | river | sungai | 960 |
+| 606 | road | road | jalan | 555 |
+| 607 | rock | rock | batu | 156 |
+| 608 | roof | roof | atap | 2683 |
+| 609 | room | room | kamar | 387 |
+| 610 | root | root | akar | 3491 |
+| 611 | rope | rope | tali | 6349 |
+| 612 | rotten | rotten | busuk | 9271 |
+| 613 | round | round | bulat | 722 |
+| 614 | rub | rub | gosok, menggosok | 7296 |
+| 615 | rude | rude | kasar | 4590 |
+| 616 | run | run | berlari | 298 |
+| 617 | sad | sad | sedih | 1485 |
+| 618 | safe | safe | aman | 876 |
+| 619 | salt | salt | garam | 2428 |
+| 620 | salty | salty | asin | 10320 |
+| 621 | same | same | sama | 149 |
+| 622 | sand | sand | pasir | 3302 |
+| 623 | sandal | sandal | sandal | 31405 |
+| 624 | Saturday | Saturday | Sabtu | 1391 |
+| 625 | saw | saw | gergaji | 441 |
+| 626 | say | say | kata, berkata | 130 |
+| 627 | scarf | scarf | syal | 11286 |
+| 628 | school | school | sekolah | 180 |
+| 629 | scissors | scissors | gunting | 13041 |
+| 630 | scratch | scratch | garuk, mengaruk | 5408 |
+| 631 | sea | sea | laut | 893 |
+| 632 | secondly | secondly | kedua | 8736 |
+| 633 | see | see | lihat, melihat | 84 |
+| 634 | seed | seed | biji | 3747 |
+| 635 | seem | seem | tampak | 845 |
+| 636 | sell | sell | menjual | 1084 |
+| 637 | send | send | mengirim | 782 |
+| 638 | serious | serious | serius | 800 |
+| 639 | seriously | seriously | serius | 1191 |
+| 640 | servant | servant | pelayan | 6024 |
+| 641 | serve | serve | melayani | 1452 |
+| 642 | service | service | layanan | 300 |
+| 643 | set | set | mengatur | 224 |
+| 644 | sew | sew | jahit, menjahit | 15635 |
+| 645 | shadow | shadow | bayangan | 3305 |
+| 646 | shallow | shallow | dangkal | 6558 |
+| 647 | shampoo | shampoo | sampo | 13044 |
+| 648 | shark | shark | hiu | 5946 |
+| 649 | sharp | sharp | tajam | 3053 |
+| 650 | she | she | dia | 63 |
+| 651 | sheep | sheep | domba | 5133 |
+| 652 | ship | ship | kapal laut | 1210 |
+| 653 | shirt | shirt | baju | 2297 |
+| 654 | shoes | shoes | sepatu | 2116 |
+| 655 | shop | shop | toko | 1361 |
+| 656 | short | short | pendek | 453 |
+| 657 | shoulder | shoulder | bahu | 2943 |
+| 658 | show | show | menunjukkan | 190 |
+| 659 | shrimp | shrimp | udang | 9547 |
+| 660 | shy | shy | pemalu | 5412 |
+| 661 | sick | sick | sakit | 1363 |
+| 662 | side | side | sisi | 286 |
+| 663 | silver | silver | perak | 1594 |
+| 664 | since | since | sejak | 167 |
+| 665 | sing | sing | nyanyi, bernyanyi | 2732 |
+| 666 | sister | sister | saudara perempuan | 1163 |
+| 667 | sit | sit | duduk ( action, state ) | 1309 |
+| 668 | skin | skin | kulit | 1274 |
+| 669 | skirt | skirt | rok | 7411 |
+| 670 | sky | sky | langit | 1909 |
+| 671 | slave | slave | budak | 4161 |
+| 672 | sleep | sleep | tidur | 916 |
+| 673 | slow | slow | lambat | 1454 |
+| 674 | slowly | slowly | perlahan | 2299 |
+| 675 | small | small | kecil | 280 |
+| 676 | smart | smart | pandai | 1526 |
+| 677 | smell | smell | bau, membau | 3003 |
+| 678 | smile | smile | tersenyum | 2247 |
+| 679 | smoke | smoke | asap | 2117 |
+| 680 | smooth | smooth | halus | 3559 |
+| 681 | snack | snack | camilan | 8135 |
+| 682 | snail | snail | siput | 11477 |
+| 683 | snake | snake | ular | 4773 |
+| 684 | snow | snow | salju | 2166 |
+| 685 | soap | soap | sabun | 5232 |
+| 686 | sock | sock | kaus kaki | 12505 |
+| 687 | soft | soft | lembut | 2067 |
+| 688 | softly | softly | pelan | 9857 |
+| 689 | soil | soil | tanah | 3435 |
+| 690 | soldier | soldier | tentara | 3173 |
+| 691 | some | some | beberapa | 68 |
+| 692 | sometimes | sometimes | kadang-kadang | 512 |
+| 693 | son | son | anak laki-laki | 513 |
+| 694 | song | song | lagu | 532 |
+| 695 | soon | soon | segera | 463 |
+| 696 | soup | soup | sup | 5487 |
+| 697 | sour | sour | asam | 8379 |
+| 698 | south | south | selatan | 377 |
+| 699 | space | space | ruang angkasa | 576 |
+| 700 | speak | speak | berbicara | 963 |
+| 701 | speed | speed | kecepatan | 1055 |
+| 702 | spend | spend | menghabiskan | 1108 |
+| 703 | spicy | spicy | pedas | 9410 |
+| 704 | spider | spider | laba-laba | 4596 |
+| 705 | spinach | spinach | bayam | 15046 |
+| 706 | spit | spit | ludah, meludah | 8742 |
+| 707 | split | split | belah, membelah | 2201 |
+| 708 | spoon | spoon | sendok | 8380 |
+| 709 | sport | sport | olahraga | 1863 |
+| 710 | spring | spring | mata air | 1242 |
+| 711 | squeeze | squeeze | peras, memeras | 7650 |
+| 712 | stab | stab | tusuk, menusuk | 9694 |
+| 713 | stair | stair | tangga | 20113 |
+| 714 | stand | stand | diri, berdiri ( action, state ) | 724 |
+| 715 | star | star | bintang | 636 |
+| 716 | start | start | mulai | 238 |
+| 717 | station | station | stasiun | 1019 |
+| 718 | stay | stay | tinggal | 454 |
+| 719 | stick | stick | ranting | 1747 |
+| 720 | still | still | masih | 123 |
+| 721 | stomach | stomach | perut | 3437 |
+| 722 | stone | stone | batu | 1622 |
+| 723 | stop | stop | berhenti | 272 |
+| 724 | storm | storm | badai | 2167 |
+| 725 | story | story | cerita | 328 |
+| 726 | straight | straight | lurus | 938 |
+| 727 | street | street | jalan | 514 |
+| 728 | strong | strong | kuat | 590 |
+| 729 | student | student | siswa | 989 |
+| 730 | study | study | belajar | 533 |
+| 731 | stupid | stupid | bodoh | 1193 |
+| 732 | suck | suck | hisap, menghisap | 3440 |
+| 733 | suddenly | suddenly | tiba-tiba | 2028 |
+| 734 | sugar | sugar | gula | 2069 |
+| 735 | sun | sun | matahari | 1110 |
+| 736 | Sunday | Sunday | Minggu | 1243 |
+| 737 | support | support | mendukung | 265 |
+| 738 | sure | sure | yakin | 193 |
+| 739 | sweet | sweet | manis | 1277 |
+| 740 | swell | swell | bengkak, membengkak | 11998 |
+| 741 | swim | swim | renang, berenang | 4964 |
+| 742 | system | system | sistem | 239 |
+| 743 | table | table | meja | 917 |
+| 744 | tail | tail | ekor | 3946 |
+| 745 | tailor | tailor | penjahit | 12513 |
+| 746 | take | take | mengambil | 124 |
+| 747 | talk | talk | berbicara | 354 |
+| 748 | tasteless | tasteless | tawar | 27062 |
+| 749 | taxi | taxi | taksi | 5142 |
+| 750 | tea | tea | teh | 1867 |
+| 751 | teacher | teacher | guru | 1364 |
+| 752 | team | team | tim | 194 |
+| 753 | tell | tell | memberitahu | 266 |
+| 754 | temple | temple | pura | 3250 |
+| 755 | terrible | terrible | mengerikan | 1960 |
+| 756 | test | test | tes | 637 |
+| 757 | that | that | itu | 10 |
+| 758 | there | there | di sana, di situ | 56 |
+| 759 | therefore | therefore | oleh karena itu | 1393 |
+| 760 | they | they | mereka | 35 |
+| 761 | thick | thick | tebal | 3176 |
+| 762 | thief | thief | pencuri | 8387 |
+| 763 | thin | thin | tipis | 3115 |
+| 764 | thing | thing | hal | 176 |
+| 765 | think | think | pikir, berpikir | 88 |
+| 766 | thirsty | thirsty | haus | 10338 |
+| 767 | this | this | ini | 15 |
+| 768 | thou | thou | kamu | 2 |
+| 769 | thread | thread | benang | 3309 |
+| 770 | three | three | tiga | 157 |
+| 771 | throat | throat | tenggorokan | 4229 |
+| 772 | throw | throw | lempar, melempar | 1529 |
+| 773 | throw up | throw up | muntah | 97 |
+| 774 | thunder | thunder | guntur | 5599 |
+| 775 | Thursday | Thursday | Kamis | 2342 |
+| 776 | ticket | ticket | karcis | 2398 |
+| 777 | tie | tie | ikat, mengikat | 2888 |
+| 778 | tiger | tiger | harimau | 4230 |
+| 779 | time | time | waktu | 59 |
+| 780 | tired | tired | capek | 1962 |
+| 781 | today | today | hari ini | 247 |
+| 782 | tofu | tofu | tahu | 19349 |
+| 783 | together | together | bersama | 318 |
+| 784 | tomorrow | tomorrow | besok | 990 |
+| 785 | tongue | tongue | lidah | 3754 |
+| 786 | tonight | tonight | malam ini | 966 |
+| 787 | tooth | tooth | gigi | 6144 |
+| 788 | toothbrush | toothbrush | sikat gigi | 17180 |
+| 789 | top | top | atas | 234 |
+| 790 | totally | totally | sepenuhnya | 1531 |
+| 791 | toward | toward | ke arah | 1911 |
+| 792 | towel | towel | handuk | 7661 |
+| 793 | tower | tower | menara | 2949 |
+| 794 | traffic | traffic | lalu lintas | 1457 |
+| 795 | train | train | kereta | 1132 |
+| 796 | tree | tree | pohon | 1458 |
+| 797 | truck | truck | truk | 2254 |
+| 798 | true | true | benar | 378 |
+| 799 | Tuesday | Tuesday | Selasa | 2304 |
+| 800 | tunnel | tunnel | terowongan | 4688 |
+| 801 | turn | turn | belok, berbelok | 465 |
+| 802 | turtle | turtle | kura-kura | 8009 |
+| 803 | two | two | dua | 85 |
+| 804 | umbrella | umbrella | payung | 8277 |
+| 805 | uncle | uncle | paman | 3253 |
+| 806 | understand | understand | mengerti | 411 |
+| 807 | uniform | uniform | seragam | 4023 |
+| 808 | unless | unless | kecuali | 1087 |
+| 809 | until | until | sampai | 214 |
+| 810 | use | use | menggunakan | 147 |
+| 811 | useful | useful | berguna | 1914 |
+| 812 | useless | useless | tidak berguna | 4873 |
+| 813 | usually | usually | biasanya | 712 |
+| 814 | valley | valley | lembah | 1915 |
+| 815 | vegetable | vegetable | sayur | 7667 |
+| 816 | victim | victim | korban | 2634 |
+| 817 | vomit | vomit | muntah | 14033 |
+| 818 | wait | wait | menunggu | 433 |
+| 819 | waiter | waiter | pelayan | 12525 |
+| 820 | wake | wake | bangun | 1752 |
+| 821 | walk | walk | jalan, berjalan | 853 |
+| 822 | wall | wall | dinding | 940 |
+| 823 | wallet | wallet | dompet | 5506 |
+| 824 | want | want | ingin | 94 |
+| 825 | war | war | perang | 319 |
+| 826 | wardrobe | wardrobe | lemari | 9430 |
+| 827 | warehouse | warehouse | gudang | 6154 |
+| 828 | warm | warm | hangat | 1966 |
+| 829 | wash | wash | cuci, mencuci | 3182 |
+| 830 | watch | watch | menonton | 443 |
+| 831 | water | water | air | 273 |
+| 832 | waterfall | waterfall | air terjun | 13835 |
+| 833 | watermelon | watermelon | semangka | 17879 |
+| 834 | wave | wave | ombak | 2353 |
+| 835 | way | way | jalan | 99 |
+| 836 | we | we | kami ( exclusive ), kita ( inclusive ) | 29 |
+| 837 | wear | wear | memakai | 1245 |
+| 838 | weather | weather | cuaca | 1396 |
+| 839 | wedding | wedding | pernikahan | 1533 |
+| 840 | Wednesday | Wednesday | Rabu | 2495 |
+| 841 | week | week | minggu | 241 |
+| 842 | weekend | weekend | akhir pekan | 1213 |
+| 843 | weight | weight | berat | 994 |
+| 844 | well | well | sumur | 97 |
+| 845 | west | west | barat | 501 |
+| 846 | wet | wet | basah | 2735 |
+| 847 | whale | whale | paus | 7215 |
+| 848 | what | what | apa | 45 |
+| 849 | wheel | wheel | roda | 2953 |
+| 850 | when | when | kapan | 47 |
+| 851 | where | where | di mana | 103 |
+| 852 | while | while | sementara | 138 |
+| 853 | white | white | putih | 282 |
+| 854 | who | who | siapa | 52 |
+| 855 | wide | wide | lebar | 1133 |
+| 856 | width | width | lebar | 6790 |
+| 857 | wife | wife | istri | 579 |
+| 858 | win | win | menang | 392 |
+| 859 | wind | wind | angin | 1496 |
+| 860 | window | window | jendela | 1626 |
+| 861 | wing | wing | sayap | 2401 |
+| 862 | wipe | wipe | hapus, menghapus | 6898 |
+| 863 | with | with | dengan | 14 |
+| 864 | within | within | dalam | 338 |
+| 865 | without | without | tanpa | 184 |
+| 866 | witness | witness | saksi | 2843 |
+| 867 | woman | woman | perempuan, wanita | 434 |
+| 868 | wood | wood | kayu | 1689 |
+| 869 | word | word | kata | 534 |
+| 870 | work | work | bekerja | 112 |
+| 871 | worker | worker | pekerja | 3371 |
+| 872 | world | world | dunia | 131 |
+| 873 | worm | worm | cacing | 9880 |
+| 874 | worry | worry | khawatir | 1497 |
+| 875 | wound | wound | luka | 4693 |
+| 876 | write | write | menulis | 967 |
+| 877 | wrong | wrong | salah | 393 |
+| 878 | yard | yard | halaman | 2582 |
+| 879 | year | year | tahun | 113 |
+| 880 | yellow | yellow | kuning | 2036 |
+| 881 | yes | yes | ya | 290 |
+| 882 | yesterday | yesterday | kemarin | 1280 |
+| 883 | yet | yet | belum | 258 |
+| 884 | you | you | kalian | 11 |
+| 885 | you all | you all | kalian | 5 |

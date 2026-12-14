@@ -76,3 +76,4 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 54 | គាត់ផឹកទឹក | kataphoektoek | `kurasi-asisten swadesh` |
 | 55 | ផ្ទះធំណាស់ | phtahthamnasa | `kurasi-asisten swadesh` |
 | 56 | ថ្ងៃនេះក្តៅ | thngaineahktau | `kurasi-asisten swadesh` |
+| 57 | ខ្ញុំ ស៊ី បាយ។ | khnhoam sei bay. | Kurasi Sumber Lain [Saya makan nasi.] |
