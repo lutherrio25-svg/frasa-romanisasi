@@ -59,3 +59,10 @@ mengonfirmasi 7% cocok persis → **tetap di bawah ambang 80%, ditahan jujur**.
 
 `mesin/terjemahan.py` (kaskade bukti) · `laboratorium/bangun/isi_arti.py` /
 `perawatan/perbarui_bank.py` · `alat/uji_terjemahan.py` · `alat/uji_e2e.py`.
+
+
+## Artefak turunan 01 [2026-12-15]
+
+- `mesin/status-arti-<bahasa>.jsonl` — SETIAP kata 01 punya status arti
+  [TERVERIFIKASI / ada-kandidat / kosong] = peta celah mesin yang bisa
+  dikueri. Dibangun `bangun_turunan_01.py` dari 01 + 07 + aliran kandidat.

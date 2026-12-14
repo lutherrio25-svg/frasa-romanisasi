@@ -91,3 +91,7 @@ partikel = pembuang penanda · ragam = register.
   [revisi penutur dipersilakan]
 - Frasa berperan komposisi (klausa verba) sengaja tidak dibuat entri frasa
 - `eats` (infleksi -s Inggris) belum lemmatisasi — celah lama, bukan regresi
+
+## Artefak turunan 01
+
+- `mesin/cakupan-pos-<bahasa>.jsonl` — cakupan POS & label per kata 01.

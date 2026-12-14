@@ -54,3 +54,7 @@ semakin pintar mesin.
 > Catatan insiden: model sebelumnya secara tak sengaja 'fossil' dari Leipzig
 > yang sudah dihapus; rebuild jujur mengeksposnya, URL Leipzig yang salah di
 > sumber/README diperbaiki [pola: corpora/ind_news_<tahun>_<ukuran>.tar.gz].
+
+## Artefak turunan 01
+
+- `kosakata-01-<bahasa>.txt` — batas kosakata LM dari leksikon induk [4,3jt kata].

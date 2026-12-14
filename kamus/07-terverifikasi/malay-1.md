@@ -1,6 +1,7 @@
-# malay — bank kata bermakna (Arti kurasi), bagian 1
+# malay — arti terverifikasi [kunci jawaban], bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · Arti = Indonesia,
+> MAKNA TUNGGAL [duplikat disatukan 2026-12-15] · urut abjad.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
