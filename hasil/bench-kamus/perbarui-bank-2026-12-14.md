@@ -17,7 +17,7 @@ Ambang: >80% · isi hanya kandidat TUNGGAL · hanya Tier-1 (Frek <= 10.000).
 | burmese | TAHAN | F2 0.0% | 0 | 1043 |
 | tetum | TAHAN | F2 0.0% | 0 | 306 |
 | english | TAHAN | F2 0.0% | 0 | 885 |
-| indonesian | TAHAN | F2 0.0% | 0 | 56 |
+| indonesian | TAHAN | F2 0.0% | 0 | 110 |
 daftar verifikasi: C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/verifikasi-th-multi-sense.md (0 kandidat ambigu tier-1)
 daftar verifikasi: C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/verifikasi-ja-multi-sense.md (0 kandidat ambigu tier-1)
 daftar verifikasi: C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/verifikasi-zh-multi-sense.md (0 kandidat ambigu tier-1)
