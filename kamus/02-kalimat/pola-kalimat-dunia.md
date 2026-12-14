@@ -138,3 +138,47 @@ DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
    *kopi panas*, bukan *panas kopi*.
 2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
    [kemarin · sedang · akan].
+
+
+## Hukum detail BURMESE (Myanmar) [operator, 2026-12-15]
+
+Pola **S-K-O-P [SOV]** — predikat SELALU di akhir; partikel purna-nomina
+[seperti Jepang/Korea].
+
+**Susunan unsur:**
+- S + partikel subjek [-ka/က, opsional dalam santai]
+- **K: WAKTU dahulu, TEMPAT kemudian** [-hma/မှာ 'di', -ko/ကို 'ke']
+- O + partikel objek [-ko/ကို; sering gugur utk benda mati]
+- P + **akhiran kalimat WAJIB**: -tal [တယ် = pernyataan] · -mal [မယ် = akan]
+
+**Contoh kanonik "Saya makan nasi di rumah":**
+ကျွန်တော် [S] အိမ်မှာ [K] ထမင်း [O] စားပါတယ် [P] =
+*Kya-naw ein-hma hta-min sar-par-tal.* [Saya di rumah nasi makan.]
+
+**Ciri khas:**
+1. Akhiran predikat = penanda waktu TANPA konjugasi: စားတယ် [kini/lampau] ·
+   စားမယ် [akan] · မစားဘူး [negatif].
+2. Hukum D-M: sifat purna-nomina — ein kyi = rumah besar.
+3. Subjek sering GUGUR bila konteks jelas.
+
+
+## Hukum detail MALAYSIA — Bahasa Melayu [operator, 2026-12-15]
+
+Pola **S-P-O-K** [identik Indonesia] + kerangka **FN + FK** [Frasa Nama +
+Frasa Kerja, Tatabahasa Dewan].
+
+**4 ayat dasar:** FN+FN [Abang saya (S) guru (P)] · FN+FK [Adik (S) sedang
+tidur (P)] · FN+FA [Rumah itu (S) sangat besar (P)] · FN+FS [Mereka (S) ke
+sekolah (P)].
+
+**Contoh kanonik:** *Ibu (S) membeli (P) ikan (O) di pasar pada waktu pagi (K).*
+
+**Diksi & partikel [baku / percakapan]:**
+- waktu: sedang|tengah · sudah|dah|telah · akan|nak
+- negasi: **tak/tidak** sebelum verba/adjektiva · **bukan** sebelum nomina/sendi
+  [Saya tak faham · Itu bukan kereta saya]
+- pronomina: saya|aku · awak|kamu|anda · dia|beliau · kami|kita · mereka|diorang
+- Hukum D-M: penjelas purna-inti [kereta baharu]
+
+Pilihan baku [formal] = default mesin; varian percakapan didukung lewat
+sinonim 04 [tengah/dah/nak/diorang].

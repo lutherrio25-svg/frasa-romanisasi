@@ -1224,7 +1224,7 @@ def _reorder(kode, kata, target="id"):
         if x[1].lower() in tanya and j > 0:
             kata.insert(0, kata.pop(j))
             break
-    return _rapikan_en(kata) if target == "en" else kata
+    return _rapikan_en(kata) if target == "en" else (_rapikan_my(kata) if target == "my" else kata)   # hukum target [en: MPT+to-be · my: K waktu-tempat + akhiran tal/mal]
 
 
 VERBA_ID = {"minum", "makan", "pergi", "datang", "tidur", "bekerja", "belajar",
@@ -1328,6 +1328,36 @@ def _rapikan_en(slots):
         # sisipkan setelah slot pertama [subjek]
         slots = [slots[0], ("kata kerja", be)] + slots[1:]
     return slots
+
+
+
+def _rapikan_my(slots):
+    """Hukum Burmese [operator 2026-12-15]: K = WAKTU lalu TEMPAT; predikat
+    di AKHIR + akhiran wajib: '-tal' [pernyataan] / '-mal' [akan] bila ada
+    penanda masa depan ['nanti'/'besok'/'akan' -> နောက်/မနက်ဖြန်/လာမယ့်]."""
+    if not slots:
+        return slots
+    k_idx = [i for i, s in enumerate(slots) if s[0] == "kata keterangan"]
+    if len(k_idx) > 1:
+        def kelas_k(w):
+            return 1 if re.search(r"[က-႟]*(မှာ|သို့|ကို)", w) else 0   # partikel tempat
+        kk = sorted((slots[i][1], kelas_k(slots[i][1])) for i in k_idx)
+        out, ki = [], 0
+        for i, s in enumerate(slots):
+            if i in k_idx:
+                out.append(("kata keterangan", kk[ki][0]))
+                ki += 1
+            else:
+                out.append(s)
+        slots = out
+    akhir = "မယ်" if any(re.search(r"(နောက်|မနက်ဖြန်|လာမယ့်)", s[1]) for s in slots) else "တယ်"
+    out = []
+    for i, s in enumerate(slots):
+        if s[0] == "kata kerja" and not re.search(r"(တယ်|မယ်|ဘူး)$", s[1]):
+            out.append((s[0], s[1] + akhir))
+        else:
+            out.append(s)
+    return out
 
 
 def _dari_id(teks, target):

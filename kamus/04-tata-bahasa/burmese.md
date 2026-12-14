@@ -59,3 +59,25 @@ DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
    *kopi panas*, bukan *panas kopi*.
 2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
    [kemarin · sedang · akan].
+
+
+## Hukum detail BURMESE (Myanmar) [operator, 2026-12-15]
+
+Pola **S-K-O-P [SOV]** — predikat SELALU di akhir; partikel purna-nomina
+[seperti Jepang/Korea].
+
+**Susunan unsur:**
+- S + partikel subjek [-ka/က, opsional dalam santai]
+- **K: WAKTU dahulu, TEMPAT kemudian** [-hma/မှာ 'di', -ko/ကို 'ke']
+- O + partikel objek [-ko/ကို; sering gugur utk benda mati]
+- P + **akhiran kalimat WAJIB**: -tal [တယ် = pernyataan] · -mal [မယ် = akan]
+
+**Contoh kanonik "Saya makan nasi di rumah":**
+ကျွန်တော် [S] အိမ်မှာ [K] ထမင်း [O] စားပါတယ် [P] =
+*Kya-naw ein-hma hta-min sar-par-tal.* [Saya di rumah nasi makan.]
+
+**Ciri khas:**
+1. Akhiran predikat = penanda waktu TANPA konjugasi: စားတယ် [kini/lampau] ·
+   စားမယ် [akan] · မစားဘူး [negatif].
+2. Hukum D-M: sifat purna-nomina — ein kyi = rumah besar.
+3. Subjek sering GUGUR bila konteks jelas.
