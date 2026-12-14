@@ -98,3 +98,5 @@ diambil di semua sumber — hanya headword.
 Catatan: SEAlang Tetum TIDAK ADA [404] — diganti GNU Tetum Project.
 Vietnam dan Burma memakai sumber terbuka setara sesuai instruksi operator
 ke subagent [jujur dicatat]. Definisi tetap tidak diambil.
+
+> Catatan 2026-12-15: file `kata-tetum-gnu.txt` [dulu salah dinamai sealang] = GNU Tetum Project, 1.017 kata, GNU GPL.

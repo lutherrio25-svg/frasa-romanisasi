@@ -22,7 +22,7 @@ KODE = {"burmese":"my","chinese":"zh","english":"en","indonesian":"id","japanese
 SPASI = {"english","indonesian","malay","tagalog","vietnamese","tetum","russian"}
 DICT = {"thai": "kata-thai-orst.txt", "malay": "kata-malay-prpm.txt",
         "tagalog": "kata-tagalog-kwf.txt", "khmer": "kata-khmer-sealang.txt",
-        "lao": "kata-lao-sealang.txt", "tetum": "kata-tetum-sealang.txt",
+        "lao": "kata-lao-sealang.txt", "tetum": "kata-tetum-gnu.txt",
         "burmese": "kata-burmese-sealang.txt", "vietnamese": "kata-vietnamese-sealang.txt",
         "japanese": "kata-japanese-kotobank.txt", "korean": "kata-korean-nikl.txt",
         "russian": "kata-russian-gramota.txt", "english": "kata-english-standard.txt",

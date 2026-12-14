@@ -1,6 +1,6 @@
-# korean — bank kata bermakna (Arti kurasi), bagian 1
+# korean — arti terverifikasi [kunci jawaban], bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · MAKNA TUNGGAL.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
