@@ -3,7 +3,7 @@
 > **Disusun ulang 2026-12-13 menurut URUTAN FUNGSIONAL** — urutan cara mesin
 > (`../mesin/terjemahan.py`) benar-benar memakai datanya, bukan urutan
 > abjad/visi. Angka = verifikasi programatik 2026-12-13.
-> **14 bahasa** · bank **137.590 baris bermakna** · kalimat **777** · label **173.830** ·
+> **14 bahasa** · bank **137.610 baris bermakna** · kalimat **777** · label **173.840** ·
 > POS **1,64 juta** · inventaris **2.426.497** ·
 > bench **0,415/0,387** [bigram 0,109] vs Google 0,641/0,635 [n=834, offline].
 

@@ -47,7 +47,7 @@ file · **maks 20.000 baris/file · tanpa kata terpotong** (aturan operator:
   tertinggi mesin; jejak bukti di `../03-arti-dan-bukti/`
 - **Frek** = peringkat frekuensi korpus (999999 = belum terhitung)
 
-## Isi — 137.590 baris bermakna · 14 bahasa [rapikan 2026-12-13: rom kosong 19.774 diisi · 0 duplikat]
+## Isi — 137.610 baris bermakna · 14 bahasa [rapikan 2026-12-13: rom kosong 19.774 diisi · 0 duplikat]
 
 | Bahasa | Baris | Bahasa | Baris |
 |---|---|---|---|
