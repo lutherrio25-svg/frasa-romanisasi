@@ -236,7 +236,7 @@ _CACHE = {}
 
 def _kunci(kode, w):
     w = norm(w)
-    if kode in ("ru", "uk", "pl", "en", "id", "ms", "tl", "vi", "tet", "la"):
+    if kode in ("ru", "en", "id", "ms", "tl", "vi", "tet"):
         # tanda Mn = metadata pelafalan/stres [harakat ar · aksen stres ru] —
         # bukan bagian kata; TH/KM/LO/MY/JA/ZH/KO TIDAK [tandanya fonem]
         w = "".join(c for c in w if not unicodedata.category(c).startswith("M"))

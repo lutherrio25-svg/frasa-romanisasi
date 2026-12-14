@@ -7,8 +7,8 @@ sys.path.insert(0, "C:/Users/STAR Corps/Documents/frasa/mesin")
 from romanisasi import _romanize_local
 
 K1 = "C:/Users/STAR Corps/Documents/frasa/kamus/01-kata"
-LATIN = {"indonesian", "malay", "tagalog", "vietnamese", "turkish",
-         "french", "german", "english"}
+LATIN = {"indonesian", "malay", "tagalog", "vietnamese", "english", "tetum"}
+# [dibersihkan 2026-12-14: turkish/french/german = bahasa di luar lingkup]
 DRY = "--dry" in sys.argv
 norm = lambda w: unicodedata.normalize("NFC", w).strip()
 

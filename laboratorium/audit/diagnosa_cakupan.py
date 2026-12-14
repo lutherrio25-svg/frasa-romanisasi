@@ -51,14 +51,14 @@ BAR = {}
 kode = None
 for ln in io.open(R + "/kamus/03-arti-dan-bukti/padanan-kalimat-tatoeba.md", encoding="utf-8").read().splitlines():
     if ln.startswith("## "):
-        kode = {"Hindi": "hi", "Thai": "th", "Japanese": "ja", "Malay": "ms", "Korean": "ko",
+        kode = {"Thai": "th", "Japanese": "ja", "Malay": "ms", "Korean": "ko",
                 "Russian": "ru"}.get(re.sub(r"^\d+\.\s*", "", ln[3:].strip()))
     elif kode and ln.startswith("|"):
         sel = [c.strip() for c in ln.strip().strip("|").split("|")]
         if len(sel) >= 6 and sel[0].isdigit():
             BAR.setdefault(kode, []).append((sel[1], sel[3]))
 
-NAMA = {"hi": "hindi", "th": "thai", "ja": "japanese", "ms": "malay", "ko": "korean", "ru": "russian"}
+NAMA = {"th": "thai", "ja": "japanese", "ms": "malay", "ko": "korean", "ru": "russian"}
 kel = ["# Diagnosa cakupan — token rujukan tanpa padanan (peringkat frekuensi)",
        "", "Sumber: 1.290 kalimat tatoeba (jalur mesin) · cakupan = bank 01 + kandidat 03.", ""]
 for k, nama in NAMA.items():

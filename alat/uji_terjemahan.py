@@ -15,8 +15,7 @@ TANDA = "(eng)" if TARGET == "en" else "(ind)"
 F = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti/padanan-kalimat-tatoeba.md"
 LOG = "C:/Users/STAR Corps/Documents/frasa/hasil/bench-kamus/uji-terjemahan%s.log" % ("" if TARGET == "id" else "-en")
 KODE = {"Thai": "th", "Japanese": "ja", "Chinese": "zh", "Korean": "ko", "Vietnamese": "vi", "Tagalog": "tl",
-        "Malay": "ms", "Russian": "ru", "French": "fr", "German": "de",
-        "English": "en", "Indonesian": "id"}
+        "Malay": "ms", "Russian": "ru"}
 tok = lambda s: Counter(w.lower() for w in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE))
 def bigram(s):
     w = [x.lower() for x in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE)]
