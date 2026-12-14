@@ -629,7 +629,7 @@
 {"kata": "ສັນຕະປາປາ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["paus", "ekor", "romawi", "katolik", "gereja"], "glosa": ["pope: head of the roman catholic church"]}
 {"kata": "ເຫລົ້າ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["basi"], "glosa": ["dated spelling of ເຫຼົ້າ (lao)"]}
 {"kata": "ຜັກ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["sayur-sayuran"], "glosa": ["vegetable"]}
-{"kata": "ກວາງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kijang"], "glosa": ["deer"]}
+{"kata": "ກວາງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kijang"], "glosa": ["deer"], "verifikasi": "TERVERIFIKASI", "koreksi": "rusa/kijang"}
 {"kata": "ຢູໂດ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["judo"], "glosa": ["judo"]}
 {"kata": "ອົກຊີແຊນ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["oksigen"], "glosa": ["oxygen"]}
 {"kata": "ກຸບ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["aur", "topi"], "glosa": ["bamboo hat"]}
@@ -863,7 +863,7 @@
 {"kata": "ກ້າ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["jurit malam"], "glosa": ["to dare"]}
 {"kata": "ແຕງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["melon", "ketimun"], "glosa": ["melon; gourd; cucumber"]}
 {"kata": "ໜວກ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["tuli"], "glosa": ["deaf"]}
-{"kata": "ກອດ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["memeluk"], "glosa": ["to embrace; to hug"]}
+{"kata": "ກອດ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["memeluk"], "glosa": ["to embrace; to hug"], "verifikasi": "TERVERIFIKASI", "koreksi": "memeluk"}
 {"kata": "ກ່ອນ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["mantan"], "glosa": ["previous; former"]}
 {"kata": "ຝັນ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bermimpi"], "glosa": ["dream"]}
 {"kata": "ປາທ່ອງໂກ໋", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["cakwe"], "glosa": ["youtiao"]}
@@ -1538,8 +1538,8 @@
 {"kata": "ວັນນະຄະດີ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kesusasteraan"], "glosa": ["literature"]}
 {"kata": "ກະຮອກ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bajing"], "glosa": ["squirrel"]}
 {"kata": "ແກ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["klakson", "trompet"], "glosa": ["horn", "trumpet"]}
-{"kata": "ກະຕ່າ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bakul"], "glosa": ["basket"]}
-{"kata": "ກະຊວງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kementerian"], "glosa": ["ministry"]}
+{"kata": "ກະຕ່າ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bakul"], "glosa": ["basket"], "verifikasi": "TERVERIFIKASI", "koreksi": "bakul"}
+{"kata": "ກະຊວງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kementerian"], "glosa": ["ministry"], "verifikasi": "TERVERIFIKASI", "koreksi": "kementerian"}
 {"kata": "ກະຣິຍາວິເສດ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["adverbia"], "glosa": ["adverb"]}
 {"kata": "ໄຟ່", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["memilih"], "glosa": ["to select"]}
 {"kata": "ໄພ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bencana"], "glosa": ["disaster"]}
@@ -1589,7 +1589,7 @@
 {"kata": "ເກ່ງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["keahlian"], "glosa": ["skill"]}
 {"kata": "ໂກງກາງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["spesies"], "glosa": ["a vine of the species hymenopyramis brachiata"]}
 {"kata": "ກົງສະເດັນ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["puring"], "glosa": ["careya herbacea, a species of tree", "croton haitiensis, a species of croton with medicinal uses"]}
-{"kata": "ກວາງຕຸ້ງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["guangdong"], "glosa": ["guangdong (a province of china)"]}
+{"kata": "ກວາງຕຸ້ງ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["guangdong"], "glosa": ["guangdong (a province of china)"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "ຈາມ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bersin"], "glosa": ["to sneeze"]}
 {"kata": "ຊອກດານີ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["yordan"], "glosa": ["jordan (a country in west asia in the middle east)"]}
 {"kata": "ຕັດສິນ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["hakim", "kalimat"], "glosa": ["to decide; to determine; to judge", "to sentence"]}

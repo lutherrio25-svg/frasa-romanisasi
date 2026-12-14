@@ -1788,7 +1788,7 @@
 {"kata": "จดทะเบียน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["daftar", "mendaftar"], "gloss_en": "to register; to enlist; to list.", "terpilih": "daftar"}
 {"kata": "จดหมายอากาศ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["aerogram"]}
 {"kata": "จตุภาค", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kuadran"]}
-{"kata": "จน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["miskin"], "gloss_en": "poor, not rich"}
+{"kata": "จน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["miskin"], "gloss_en": "poor, not rich", "verifikasi": "TERVERIFIKASI", "koreksi": "sampai/miskin"}
 {"kata": "จนกว่า", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kecuali"], "gloss_en": "right up until, till"}
 {"kata": "จม", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["wastafel", "bak cuci"], "gloss_en": "to sink", "terpilih": "wastafel"}
 {"kata": "จมน้ำตาย", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["menenggelamkan"]}
@@ -2766,7 +2766,7 @@
 {"kata": "ตู้โทรศัพท์", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bilik telepon"]}
 {"kata": "ตู้ไปรษณีย์", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bis surat"]}
 {"kata": "ต่วน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["satin"], "gloss_en": "satin."}
-{"kata": "ต่อ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tawon"], "gloss_en": "wasp"}
+{"kata": "ต่อ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tawon"], "gloss_en": "wasp", "verifikasi": "TERVERIFIKASI", "koreksi": "lanjut/tawon"}
 {"kata": "ต่อตาม", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tawar", "menawar"]}
 {"kata": "ต่อนัดต่อแนง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tawar", "menawar"]}
 {"kata": "ต่อม", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kelenjar", "glandula"], "gloss_en": "gland", "terpilih": "kelenjar"}
@@ -9302,7 +9302,7 @@
 {"kata": "แหลม", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tajam", "tanjung"], "gloss_en": "pointed; sharp; keen; pointy", "terpilih": "tajam"}
 {"kata": "แหล่งจ่ายไฟ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pencatu daya"]}
 {"kata": "แหวน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lingkaran", "cincin"], "gloss_en": "ring (ornament)", "terpilih": "cincin"}
-{"kata": "แห่ง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dari"], "gloss_en": "place"}
+{"kata": "แห่ง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dari"], "gloss_en": "place", "verifikasi": "TERVERIFIKASI", "koreksi": "yang di"}
 {"kata": "แอ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lemah"], "gloss_en": "small; young"}
 {"kata": "แอก", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kuk", "pasangan"], "gloss_en": "yoke", "terpilih": "kuk"}
 {"kata": "แอกคอร์เดียน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["akordeon"]}

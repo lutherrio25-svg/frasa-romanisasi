@@ -344,11 +344,11 @@
 {"kata": "tráng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bersih", "farak", "kurus", "mantel", "email"], "glosa": ["to clean or cleanse something that's hollow or capable of containing certain substances (mostly liquids) by rinsing", "to spread a thin layer of"]}
 {"kata": "ước", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["harapan"], "glosa": ["to wish in one's mind"]}
 {"kata": "xay", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["gebetan"], "glosa": ["to grind; to crush; to pulverize"]}
-{"kata": "tác", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["abad"], "glosa": ["age"]}
+{"kata": "tác", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["abad"], "glosa": ["age"], "verifikasi": "TERVERIFIKASI", "koreksi": "pengaruh"}
 {"kata": "Campuchia", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kamboja"], "glosa": ["alternative spelling of cam-pu-chia: cambodia (a country in southeast asia)"]}
 {"kata": "cụ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["besar", "kakek"], "glosa": ["great grandparent"]}
 {"kata": "dã", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bidang", "dataran"], "glosa": ["countryside; field; plain", "wild, savage, rustic"]}
-{"kata": "quốc", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kemampuan membaca"], "glosa": ["sino-vietnamese reading of 國"]}
+{"kata": "quốc", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kemampuan membaca"], "glosa": ["sino-vietnamese reading of 國"], "verifikasi": "TERVERIFIKASI", "koreksi": "negara"}
 {"kata": "trò", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kecohan", "humor", "hiburan", "bermain", "permainan"], "glosa": ["trick; artifice; antic", "comedy; amusement"]}
 {"kata": "nham", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bebatuan"], "glosa": ["rock"]}
 {"kata": "phận", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["peran"], "glosa": ["a role (the expected behavior of an individual in a society)"]}
@@ -386,7 +386,7 @@
 {"kata": "họp", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bertemu", "mengumpulkan"], "glosa": ["to meet; to gather; to convene"]}
 {"kata": "tráp", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kecil", "dari bahan kertas"], "glosa": ["casket", "a small wooden casket used to store paper, precious objects, and betel and areca"]}
 {"kata": "hiệp", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["separuh", "babak"], "glosa": ["half", "round"]}
-{"kata": "hiện", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bangkit"], "glosa": ["to rise, to appear, come into sight"]}
+{"kata": "hiện", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bangkit"], "glosa": ["to rise, to appear, come into sight"], "verifikasi": "TERVERIFIKASI", "koreksi": "muncul/sekarang"}
 {"kata": "chót", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["terakhir"], "glosa": ["last; final; closing"]}
 {"kata": "sụt", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["gugur"], "glosa": ["to fall; go down; drop", "to decrease; reduce"]}
 {"kata": "suất", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["angka"], "glosa": ["portion", "rate"]}
@@ -396,7 +396,7 @@
 {"kata": "Nguyễn", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["marga", "bahasa china"], "glosa": ["a surname from chinese"]}
 {"kata": "chướng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["buruk"], "glosa": ["unsightly; ugly; distasteful (especially in appearance)"]}
 {"kata": "rụng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["gugur", "hilang", "seseorang"], "glosa": ["to fall off something that it was attached to", "to lose something that's attached to someone or something"]}
-{"kata": "sử", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["histori"], "glosa": ["history"]}
+{"kata": "sử", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["histori"], "glosa": ["history"], "verifikasi": "TERVERIFIKASI", "koreksi": "sejarah"}
 {"kata": "vọng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["gema"], "glosa": ["to echo, to resound"]}
 {"kata": "điêu", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["banget", "berbaring"], "glosa": ["habitually dishonest; very inclined to lie"]}
 {"kata": "mộc", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["hutan", "cap"], "glosa": ["woodworking", "wood, one of the wu xing"]}
@@ -495,8 +495,8 @@
 {"kata": "biếng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bunga", "malas"], "glosa": ["disinclined; losing interest in", "lazy; indolent"]}
 {"kata": "Phan", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["marga", "bahasa china"], "glosa": ["a surname from chinese"]}
 {"kata": "trực", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kontinu", "permintaan", "kependekan (dari)"], "glosa": ["to be on continuous duty doing tasks on demand", "short for trực nhật"]}
-{"kata": "chức", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["biro"], "glosa": ["office (position); rank"]}
-{"kata": "giải", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kejadian"], "glosa": ["an accolade; a prize; an award", "an awards event"]}
+{"kata": "chức", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["biro"], "glosa": ["office (position); rank"], "verifikasi": "TERVERIFIKASI", "koreksi": "jabatan"}
+{"kata": "giải", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kejadian"], "glosa": ["an accolade; a prize; an award", "an awards event"], "verifikasi": "TERVERIFIKASI", "koreksi": "memecahkan"}
 {"kata": "dối", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["matang"], "glosa": ["carelessly done"]}
 {"kata": "đẫy", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["gemuk", "kenyang"], "glosa": ["fat; full"]}
 {"kata": "dõi", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["membayar"], "glosa": ["to follow closely; to keep track of"]}
@@ -516,7 +516,7 @@
 {"kata": "nhiễm", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["ambil", "buruk", "kesehatan", "menjadi", "hobi", "subbudaya"], "glosa": ["to inadvertently take in something bad for one's health", "to become so immersed in a particular hobby or subculture that it starts to affect behavior in real life; to larp"]}
 {"kata": "xướng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["menelepon", "kesatu", "baca"], "glosa": ["to call out (names)", "to initiate; to be first to advance"]}
 {"kata": "phú", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["prosa"], "glosa": ["a poetic genre of rhymed prose; rhapsody; poetic exposition"]}
-{"kata": "trình", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["laporan"], "glosa": ["to report"]}
+{"kata": "trình", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["laporan"], "glosa": ["to report"], "verifikasi": "TERVERIFIKASI", "koreksi": "menyajikan"}
 {"kata": "toả", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["farak"], "glosa": ["to shine upon; to emanate", "to spread; to emanate"]}
 {"kata": "tâng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["pujian"], "glosa": ["to extol; to praise", "to bandy; to flatter"]}
 {"kata": "hơ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kering", "hangat", "balik halaman", "dekat", "kalor", "narasumber"], "glosa": ["to dry or warm up (something) over or near a heat source"]}
@@ -582,7 +582,7 @@
 {"kata": "tẹo", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["sedikit"], "glosa": ["little bit, tiny bit"]}
 {"kata": "láy", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["mengulang", "kata padanan"], "glosa": ["to repeat, to reiterate", "to rhyme"]}
 {"kata": "rải", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["farak", "memijah"], "glosa": ["to spread, to sow, to scatter, to lay down", "to spawn eggs"]}
-{"kata": "thống", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["guci"], "glosa": ["large broad-mouthed bowl-shaped jar"]}
+{"kata": "thống", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["guci"], "glosa": ["large broad-mouthed bowl-shaped jar"], "verifikasi": "TERVERIFIKASI", "koreksi": "sistem"}
 {"kata": "xòe", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["tradisional", "nada"], "glosa": ["traditional tone placement spelling of xoè"]}
 {"kata": "chấn", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kemampuan membaca"], "glosa": ["sino-vietnamese reading of 震"]}
 {"kata": "dĩ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kemampuan membaca"], "glosa": ["sino-vietnamese reading of 已"]}
@@ -639,7 +639,7 @@
 {"kata": "mê", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["belek", "tersesat"], "glosa": ["to drop off to sleep, to lose consciousness", "to be keen (on something), to fancy, to be fascinated (by), to be crazy (about)"]}
 {"kata": "sô", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["baik", "selama"], "glosa": ["a kind of cloth chiefly used to make clothings worn during funerals"]}
 {"kata": "thiên hạ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["alam", "lain", "masyarakat"], "glosa": ["the world", "other people"]}
-{"kata": "cùng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["akhir"], "glosa": ["the end, limit"]}
+{"kata": "cùng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["akhir"], "glosa": ["the end, limit"], "verifikasi": "TERVERIFIKASI", "koreksi": "bersama"}
 {"kata": "trọng", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["memegang", "tinggi"], "glosa": ["to hold in high regard; to value"]}
 {"kata": "thốt", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["berbicara", "kata"], "glosa": ["to utter; to speak; to tell"]}
 {"kata": "thập", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kemampuan membaca"], "glosa": ["sino-vietnamese reading of 十"]}
@@ -790,7 +790,7 @@
 {"kata": "hô", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["menangis"], "glosa": ["to cry; to scream"]}
 {"kata": "khả", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kemampuan membaca"], "glosa": ["sino-vietnamese reading of 可"]}
 {"kata": "bấm", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kuku", "kliper", "jepretan"], "glosa": ["a nail clipper", "a stapler (device which binds paper)"]}
-{"kata": "nhất", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kesatu"], "glosa": ["first"]}
+{"kata": "nhất", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kesatu"], "glosa": ["first"], "verifikasi": "TERVERIFIKASI", "koreksi": "paling"}
 {"kata": "điền", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["urukan"], "glosa": ["to fill in"]}
 {"kata": "quanh", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bundaran"], "glosa": ["roundabout; indirect; sinuous; meandering", "evasive; sidestepping"]}
 {"kata": "tầm", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kuno", "satuan", "bujur", "kisaran", "derajat"], "glosa": ["an ancient unit of length", "range (extent of excursion; reach; scope)"]}

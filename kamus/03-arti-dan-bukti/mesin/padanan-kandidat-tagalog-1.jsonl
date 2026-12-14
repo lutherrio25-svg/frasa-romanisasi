@@ -188,7 +188,7 @@
 {"kata": "alakdan", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kalajengking"], "gloss_en": "scorpion"}
 {"kata": "alalahanin", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["ingat"], "gloss_en": "to remember; to recall"}
 {"kata": "alalaong baga'y", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dengan kata lain"]}
-{"kata": "alam", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tahu"], "gloss_en": "knowledge; learning; wisdom"}
+{"kata": "alam", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tahu"], "gloss_en": "knowledge; learning; wisdom", "verifikasi": "TERVERIFIKASI", "koreksi": "alam"}
 {"kata": "alaman", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["epistemologi"], "gloss_en": "epistemology"}
 {"kata": "alamang", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["belacan"], "gloss_en": "any of a number of species of small shrimp in the genus Acetes (used in bagoong production)"}
 {"kata": "alamat", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["legenda", "riwayat"], "gloss_en": "legend; folklore", "terpilih": "legenda"}
@@ -1623,7 +1623,7 @@
 {"kata": "daol", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["cendera mata", "oleh-oleh"]}
 {"kata": "daong", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kapal"], "gloss_en": "large ship"}
 {"kata": "daong ni noe", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bahtera nuh"]}
-{"kata": "dapat", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["harus"], "gloss_en": "must; should; ought to"}
+{"kata": "dapat", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["harus"], "gloss_en": "must; should; ought to", "verifikasi": "TERVERIFIKASI", "koreksi": "dapat"}
 {"kata": "dapdap", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dadap", "dadap laut", "dadap ayam"]}
 {"kata": "dapdáp", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dedap"]}
 {"kata": "dapit", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["aproksimasi", "penghampiran", "pendekatan"], "gloss_en": "religious ceremony where a dead body is brought into a church with a priest and acolytes where it is blessed (before being buried)"}
@@ -3746,7 +3746,7 @@
 {"kata": "klober", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["semanggi"]}
 {"kata": "kloro", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["klorin"]}
 {"kata": "kloropila", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["klorofil", "zat hijau", "zat hijau daun"]}
-{"kata": "ko", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["saya"], "gloss_en": "my; mine"}
+{"kata": "ko", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["saya"], "gloss_en": "my; mine", "verifikasi": "TERVERIFIKASI", "koreksi": "saya"}
 {"kata": "ko)", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["saya", "aku", "daku"]}
 {"kata": "koalisyon", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["koalisi"], "gloss_en": "coalition"}
 {"kata": "kodak", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kamera", "tustel"]}
@@ -4124,7 +4124,7 @@
 {"kata": "lamad", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["membran"], "gloss_en": "membrane"}
 {"kata": "lamandagat", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["boga bahari", "makanan laut"]}
 {"kata": "lamandiwa", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["teks"]}
-{"kata": "lamang", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["satu-satunya"], "gloss_en": "only; just"}
+{"kata": "lamang", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["satu-satunya"], "gloss_en": "only; just", "verifikasi": "TERVERIFIKASI", "koreksi": "hanya"}
 {"kata": "lamang-lupa", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["umbi"]}
 {"kata": "lamang-tabing", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["diafragma"]}
 {"kata": "lamankain", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["pemakan daging", "karnivor"]}
@@ -4147,7 +4147,7 @@
 {"kata": "landas", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["jalan"], "gloss_en": "path; trail; pathway; footpath"}
 {"kata": "landok", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["linggis"]}
 {"kata": "landol", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["linggis"]}
-{"kata": "lang", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["satu-satunya"], "gloss_en": "only; just"}
+{"kata": "lang", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["satu-satunya"], "gloss_en": "only; just", "verifikasi": "TERVERIFIKASI", "koreksi": "hanya"}
 {"kata": "langaw", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["lalat", "laler", "langau"], "gloss_en": "fly (insect)", "terpilih": "lalat"}
 {"kata": "langgam", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["semut"], "gloss_en": "ant"}
 {"kata": "langil", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["akasia"]}
@@ -5224,7 +5224,7 @@
 {"kata": "moto", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["semboyan"]}
 {"kata": "motorsiklo", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["sepeda motor"], "gloss_en": "motorcycle"}
 {"kata": "muhi", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kebencian"]}
-{"kata": "mula", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bagal"], "gloss_en": "from"}
+{"kata": "mula", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bagal"], "gloss_en": "from", "verifikasi": "TERVERIFIKASI", "koreksi": "mulai/dari"}
 {"kata": "mula kay kristo", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["tahun masehi", "tahun miladiyah"]}
 {"kata": "mula ngayon", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["untuk kedepannya"]}
 {"kata": "mula sa simula", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dari awal"]}

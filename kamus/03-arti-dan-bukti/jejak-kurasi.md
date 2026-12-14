@@ -253,3 +253,19 @@ yakin; sebagian besar kandidat dilewati sudah-ada] · 02 kalimat: +20 baris
 [2/bahasa utama + 1 utk my/km/lo — S-P-O sederhana benar, kolom sumber
 memuat arti Indonesia] · 04 label: +8 nama/toponim [sebagian besar sudah
 ada dari panen kaikki]. Builder: bangun_kurasi_gelombang2.py [idempoten].
+
+
+## Verifikasi Kurasi Sumber Lain — sampel tier-1 [2026-12-14]
+
+Sampel kandidat TUNGGAL frekuen-tertinggi per bahasa [15/bahasa] dinilai
+dari pengetahuan: 68 TERVERIFIKASI [diberi koreksi arti] · 13 KARANTINA
+['SALAH-JANGAN-PROMOSI'].
+
+**Temuan besar: kandidat TUNGGAL sering keliru** [en hampir separuh sampel
+salah: 'made'->'belatung' dkk; tl/vi juga parah] — kandidat tunggal terlihat
+pasti padahal bisa beracun. Inilah bukti empiris kenapa gerbang >80% wajib
+dan mengapa 'kandidat' tidak boleh naik hanya karena satu-satunya.
+
+Kualitas per bahasa: tet/th/lo/ms bagus · my/km lumayan [pinjaman tepat] ·
+zh/ko campur · en/tl/vi banyak salah · id/ru didominasi entri afiks [sah
+tapi bernilai rendah]. Builder: bangun_verifikasi_kurasi.py [idempoten].

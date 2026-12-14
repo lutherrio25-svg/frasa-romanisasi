@@ -2347,7 +2347,7 @@
 {"kata": "တရုတ်စံကား", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kemboja"], "glosa": ["frangipani"]}
 {"kata": "တရုတ်ဆီးသီး", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["leci"], "glosa": ["lychee"]}
 {"kata": "တရုတ်နှင်းသီး", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["biwa"], "glosa": ["loquat"]}
-{"kata": "ကချင်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["keadaan"], "glosa": ["kachin", "kachin state (an administrative subdivision in myanmar)"]}
+{"kata": "ကချင်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["keadaan"], "glosa": ["kachin", "kachin state (an administrative subdivision in myanmar)"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "အာလာပသလ္လာပ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["percakapan"], "glosa": ["informal conversation"]}
 {"kata": "ဝိသေသ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["luar biasa", "istimewa"], "glosa": ["extraordinary; special"]}
 {"kata": "ဝိသေသလက္ခဏာ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["istimewa", "menandatangani", "karakteristik", "fitur"], "glosa": ["special sign or characteristic; distinguishing feature"]}
@@ -2758,7 +2758,7 @@
 {"kata": "ပါးဟက်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["insang"], "glosa": ["gill (of fish, etc.)"]}
 {"kata": "ပင်ဂွင်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["angsa gempal"], "glosa": ["penguin"]}
 {"kata": "ဂီတသမား", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["musikus"], "glosa": ["musician"]}
-{"kata": "ကချေသည်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["penari"], "glosa": ["dancer"]}
+{"kata": "ကချေသည်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["penari"], "glosa": ["dancer"], "verifikasi": "TERVERIFIKASI", "koreksi": "penari"}
 {"kata": "အကြေး", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["timbangan"], "glosa": ["scales (of fish, reptiles, etc.)"]}
 {"kata": "စပါး", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["beras", "tanam", "masih"], "glosa": ["rice plant, paddy (oryza sativa)", "rice with the husk still attached"]}
 {"kata": "ရှက်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["berasa"], "glosa": ["to feel ashamed", "to feel shy, timid, bashful"]}
@@ -3582,7 +3582,7 @@
 {"kata": "ဘောပြား", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["lesbi", "tomboi"], "glosa": ["lesbian; tomboy"]}
 {"kata": "အာရ်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["huruf"], "glosa": ["the latin letter r/r"]}
 {"kata": "လက်ရှည်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bahasa hokkien"], "glosa": ["hokkien"]}
-{"kata": "စက", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["berkualitas"], "glosa": ["middling quality, size; neither here nor there; neither short nor long"]}
+{"kata": "စက", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["berkualitas"], "glosa": ["middling quality, size; neither here nor there; neither short nor long"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "ရသာ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["rasa"], "glosa": ["taste"]}
 {"kata": "ပြည်ကြီး", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bahasa myanmar"], "glosa": ["appellation for burmese kingdoms"]}
 {"kata": "ဉာဏလုပ်သား", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["buruh"], "glosa": ["white-collar worker"]}
@@ -4445,7 +4445,7 @@
 {"kata": "ရယူ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["ambil", "balik halaman"], "glosa": ["to take over, take possession of, obtain"]}
 {"kata": "ပယ်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["satuan", "bumi", "ukur"], "glosa": ["a unit of land measure (equivalent to 1.75 acres)"]}
 {"kata": "ဂျာနယ်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["jurnal"], "glosa": ["journal, periodical"]}
-{"kata": "မက", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["daripada"], "glosa": ["more than, not only"]}
+{"kata": "မက", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["daripada"], "glosa": ["more than, not only"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "အကြောင်းပြန်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["jawab", "bergaul", "kala lampau"], "glosa": ["to reply", "to relate past events"]}
 {"kata": "ဂီယာ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["roda gigi"], "glosa": ["gear"]}
 {"kata": "ပရိုတင်း", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["protein"], "glosa": ["protein"]}
@@ -5458,7 +5458,7 @@
 {"kata": "အမှတ်အသား", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["pengamatan", "markus"], "glosa": ["observation", "records"]}
 {"kata": "ဝေ့", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["apung"], "glosa": ["to whirl around", "to float"]}
 {"kata": "ထွာ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["ukur", "jengkal"], "glosa": ["to measure by handspan"]}
-{"kata": "ကကတစ်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kakap putih"], "glosa": ["a barramundi"]}
+{"kata": "ကကတစ်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kakap putih"], "glosa": ["a barramundi"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "တပ်မှူး", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["komandan"], "glosa": ["commander, commanding officer"]}
 {"kata": "တားမြစ်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["larang"], "glosa": ["to forbid, to prohibit"]}
 {"kata": "အခြင်", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["aur"], "glosa": ["common rafter made of bamboo"]}

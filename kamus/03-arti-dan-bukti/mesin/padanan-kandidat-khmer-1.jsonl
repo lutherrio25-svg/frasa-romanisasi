@@ -8,7 +8,7 @@
 {"kata": "មេសា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["april", "bandot", "biri-biri"], "glosa": ["april", "goat or sheep"]}
 {"kata": "ឧសភា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["barangkali", "banteng"], "glosa": ["may (month)", "bull"]}
 {"kata": "មិថុនា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["juni"], "glosa": ["june", "a couple (husband and wife)"]}
-{"kata": "កក្កដា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["juli"], "glosa": ["july"]}
+{"kata": "កក្កដា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["juli"], "glosa": ["july"], "verifikasi": "TERVERIFIKASI", "koreksi": "juli"}
 {"kata": "សីហា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["agustus", "singa", "leo"], "glosa": ["august", "lion"]}
 {"kata": "កញ្ញា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["september", "merindukan", "anak perempuan"], "glosa": ["september", "miss; (unmarried) girl, young woman"]}
 {"kata": "តុលា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["oktober", "timbangan"], "glosa": ["october", "scales, balance"]}
@@ -1450,7 +1450,7 @@
 {"kata": "ពេទ្យ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["doktor", "dokter", "rumah sakit"], "glosa": ["doctor; physician", "hospital"]}
 {"kata": "មន្ទីរ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["biro"], "glosa": ["office; bureau"]}
 {"kata": "ដំណឹង", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["berita"], "glosa": ["news, information"]}
-{"kata": "រយ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["ratus"], "glosa": ["hundred"]}
+{"kata": "រយ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["ratus"], "glosa": ["hundred"], "verifikasi": "TERVERIFIKASI", "koreksi": "ratus"}
 {"kata": "លាន", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["juta"], "glosa": ["million"]}
 {"kata": "កណ្ដុរ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["mouse komputer", "tikus"], "glosa": ["mouse; rat"]}
 {"kata": "ស្រូវ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["beras", "padi"], "glosa": ["rice paddy", "unhusked rice"]}
@@ -1462,7 +1462,7 @@
 {"kata": "ដងប៉ាកកា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["pen"], "glosa": ["pen (for writing)"]}
 {"kata": "ទាហាន", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["askar"], "glosa": ["soldier"]}
 {"kata": "រ៉ូម", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["roma"], "glosa": ["rome (a major city, the capital of italy and the italian region of lazio, located on the tiber river; the ancient capital of the roman empire)", "rome (a metropolitan city of lazio, italy)"]}
-{"kata": "កងទ័ព", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["angkatan darat"], "glosa": ["army; army corps"]}
+{"kata": "កងទ័ព", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["angkatan darat"], "glosa": ["army; army corps"], "verifikasi": "TERVERIFIKASI", "koreksi": "angkatan darat"}
 {"kata": "ទ័ព", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["jalan-jalan"], "glosa": ["walking; running", "playing (sports)"]}
 {"kata": "តស្ករ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["pencuri", "bandit", "angkatan darat"], "glosa": ["thief; bandit", "army"]}
 {"kata": "ប៉ូលិស", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["polisi"], "glosa": ["police"]}
@@ -2164,7 +2164,7 @@
 {"kata": "ពីជៈ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kuman", "embrio", "biji", "anakan", "menembak"], "glosa": ["germ; embryo", "bud; seed; sprout; shoot"]}
 {"kata": "មីក្រុប", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["mikrob"], "glosa": ["microbe"]}
 {"kata": "អតិសុខុមប្រាណ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kuman"], "glosa": ["germ, microbe"]}
-{"kata": "កងទ័ពជើងទឹក", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["angkatan laut"], "glosa": ["navy"]}
+{"kata": "កងទ័ពជើងទឹក", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["angkatan laut"], "glosa": ["navy"], "verifikasi": "TERVERIFIKASI", "koreksi": "angkatan laut"}
 {"kata": "ជំនួញ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["perdagangan"], "glosa": ["commerce, trade, business"]}
 {"kata": "ឈ្មួញ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["pedagang"], "glosa": ["merchant, salesman, tradesman, businessman"]}
 {"kata": "ពាណិជ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["pedagang", "pengusaha"], "glosa": ["merchant; salesman; tradesman; businessman"]}
@@ -2658,7 +2658,7 @@
 {"kata": "ជើងមេឃ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["cakrawala"], "glosa": ["horizon"]}
 {"kata": "បច្ចេកវិទ្យា", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["teknik"], "glosa": ["technology"]}
 {"kata": "តិកនិក", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["teknik"], "glosa": ["technology; technique"]}
-{"kata": "កល", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kecohan"], "glosa": ["trick, ruse, stratagem"]}
+{"kata": "កល", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kecohan"], "glosa": ["trick, ruse, stratagem"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "កណ្ឌ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bab", "anak panah", "peluru"], "glosa": ["chapter; volume", "arrow; bullet"]}
 {"kata": "កថាភាគ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["bab"], "glosa": ["chapter"]}
 {"kata": "ក្រុត", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["asam"], "glosa": ["acid"]}
@@ -3896,7 +3896,7 @@
 {"kata": "អធិក", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["ekstrem"], "glosa": ["to be vast, immense, preeminent, supreme, of the greatest magnitude or degree", "to be extreme, excessive"]}
 {"kata": "ប្រាប់", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kata"], "glosa": ["to tell, to say, to inform, to report"]}
 {"kata": "ថ្លែង", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["menjelaskan"], "glosa": ["to express, to declare, to state", "to explain"]}
-{"kata": "កម", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kudis"], "glosa": ["scabies, mange, itch"]}
+{"kata": "កម", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kudis"], "glosa": ["scabies, mange, itch"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "បែប", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["baik", "gaya", "metode"], "glosa": ["kind, sort, model, type", "style, shape, aspect, condition"]}
 {"kata": "កីឡាករ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["atlet"], "glosa": ["athlete, sportsperson"]}
 {"kata": "គម្រោង", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["berencana"], "glosa": ["planning, preparation", "plan, project, outline, draft"]}
@@ -4080,7 +4080,7 @@
 {"kata": "ទំនុក", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["metode", "lirik", "lagu"], "glosa": ["method of keeping, arrangement", "lyrics of a song"]}
 {"kata": "ច្រុះ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["dekat"], "glosa": ["to be close, close-set, closely spaced"]}
 {"kata": "សិច", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["jenis kelamin"], "glosa": ["sex (act of sexual intercourse)"]}
-{"kata": "ចម", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["atas"], "glosa": ["top, head, summit, peak apex, highest point"]}
+{"kata": "ចម", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["atas"], "glosa": ["top, head, summit, peak apex, highest point"], "verifikasi": "SALAH-JANGAN-PROMOSI"}
 {"kata": "ផ្គត់ផ្គង់", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["penawaran"], "glosa": ["to supply, to provide (with), to assist, to support (one's family), to make ends meet"]}
 {"kata": "ផ្គង់", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["penawaran"], "glosa": ["to supply, to support, to provide (to one's family)"]}
 {"kata": "មូលនិធិ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki penuh 2026-12-13, sejajar-sensi luas)", "kandidat": ["kapital", "investasi"], "glosa": ["capital investment, funds"]}
