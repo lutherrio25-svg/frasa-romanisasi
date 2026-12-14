@@ -1143,155 +1143,156 @@
 | 1135 | truck | truck | truk | 2254 |
 | 1136 | true | true | benar | 378 |
 | 1137 | trunkhose | trunkhose | pendek | 999999 |
-| 1138 | Tuesday | Tuesday | Selasa | 2304 |
-| 1139 | tunnel | tunnel | terowongan | 4688 |
-| 1140 | turn | turn | belok, berbelok | 465 |
-| 1141 | turtle | turtle | kura-kura | 8009 |
-| 1142 | tutti quanti | tutti quanti | semua | 999999 |
-| 1143 | twain | twain | dua | 16968 |
-| 1144 | tway | tway | dua | 178450 |
-| 1145 | twi- | twi- | dua | 999999 |
-| 1146 | two | two | dua | 85 |
-| 1147 | umbrella | umbrella | payung | 8277 |
-| 1148 | un- | un- | tidak | 999999 |
-| 1149 | uncle | uncle | paman | 3253 |
-| 1150 | understand | understand | mengerti | 411 |
-| 1151 | uni- | uni- | satu | 999999 |
-| 1152 | uniform | uniform | seragam | 4023 |
-| 1153 | universal solvent | universal solvent | air | 999999 |
-| 1154 | unless | unless | kecuali | 1087 |
-| 1155 | until | until | sampai | 214 |
-| 1156 | up | up | naik | 43 |
-| 1157 | us | us | kita | 301917 |
-| 1158 | use | use | menggunakan | 147 |
-| 1159 | useful | useful | berguna | 1914 |
-| 1160 | useless | useless | tidak berguna | 4873 |
-| 1161 | usually | usually | biasanya | 712 |
-| 1162 | utchy | utchy | saya | 999999 |
-| 1163 | valley | valley | lembah | 1915 |
-| 1164 | vegetable | vegetable | sayur | 7667 |
-| 1165 | vellus hair | vellus hair | pendek | 999999 |
-| 1166 | vermicelli | vermicelli | panjang | 78018 |
-| 1167 | vertically challenged | vertically challenged | pendek | 999999 |
-| 1168 | very | very | sangat | 102 |
-| 1169 | victim | victim | korban | 2634 |
-| 1170 | virid | virid | hijau | 999999 |
-| 1171 | vomit | vomit | muntah | 14033 |
-| 1172 | wait | wait | menunggu | 433 |
-| 1173 | waiter | waiter | pelayan | 12525 |
-| 1174 | wake | wake | bangun | 1752 |
-| 1175 | walk | walk | jalan, berjalan | 853 |
-| 1176 | wall | wall | dinding | 940 |
-| 1177 | wallet | wallet | dompet | 5506 |
-| 1178 | want | want | ingin | 94 |
-| 1179 | war | war | perang | 319 |
-| 1180 | wardrobe | wardrobe | lemari | 9430 |
-| 1181 | warehouse | warehouse | gudang | 6154 |
-| 1182 | warm | warm | hangat | 1966 |
-| 1183 | wash | wash | cuci, mencuci | 3182 |
-| 1184 | watch | watch | menonton | 443 |
-| 1185 | water | water | air | 273 |
-| 1186 | waterfall | waterfall | air terjun | 13835 |
-| 1187 | watermelon | watermelon | semangka | 17879 |
-| 1188 | wave | wave | ombak | 2353 |
-| 1189 | way | way | jalan | 99 |
-| 1190 | we | we | kami ( exclusive ), kita ( inclusive ) | 29 |
-| 1191 | we-uns | we-uns | kita | 999999 |
-| 1192 | wear | wear | memakai | 1245 |
-| 1193 | weather | weather | cuaca | 1396 |
-| 1194 | wedding | wedding | pernikahan | 1533 |
-| 1195 | Wednesday | Wednesday | Rabu | 2495 |
-| 1196 | wee | wee | kecil | 8511 |
-| 1197 | week | week | minggu | 241 |
-| 1198 | weekend | weekend | akhir pekan | 1213 |
-| 1199 | weight | weight | berat | 994 |
-| 1200 | well | well | sumur | 97 |
-| 1201 | west | west | barat | 501 |
-| 1202 | wet | wet | basah | 2735 |
-| 1203 | whale | whale | paus | 7215 |
-| 1204 | what | what | apa | 45 |
-| 1205 | whatten | whatten | apa | 999999 |
-| 1206 | wheel | wheel | roda | 2953 |
-| 1207 | when | when | kapan | 47 |
-| 1208 | where | where | di mana | 103 |
-| 1209 | whereas | whereas | di mana | 3500 |
-| 1210 | whereby | whereby | di mana | 10350 |
-| 1211 | wherein | wherein | bagaimana | 9714 |
-| 1212 | which | which | apa | 58 |
-| 1213 | while | while | sementara | 138 |
-| 1214 | white | white | putih | 282 |
-| 1215 | who | who | siapa | 52 |
-| 1216 | whore mouth | whore mouth | mulut | 999999 |
-| 1217 | whyte | whyte | putih | 26382 |
-| 1218 | wide | wide | lebar | 1133 |
-| 1219 | width | width | lebar | 6790 |
-| 1220 | wife | wife | istri | 579 |
-| 1221 | will | will | akan | 39 |
-| 1222 | win | win | menang | 392 |
-| 1223 | wind | wind | angin | 1496 |
-| 1224 | window | window | jendela | 1626 |
-| 1225 | wing | wing | sayap | 2401 |
-| 1226 | wipe | wipe | hapus, menghapus | 6898 |
-| 1227 | with | with | dengan | 14 |
-| 1228 | within | within | dalam | 338 |
-| 1229 | without | without | tanpa | 184 |
-| 1230 | witness | witness | saksi | 2843 |
-| 1231 | woman | woman | perempuan, wanita | 434 |
-| 1232 | wood | wood | kayu | 1689 |
-| 1233 | word | word | kata | 534 |
-| 1234 | work | work | bekerja | 112 |
-| 1235 | worker | worker | pekerja | 3371 |
-| 1236 | world | world | dunia | 131 |
-| 1237 | worm | worm | cacing | 9880 |
-| 1238 | worry | worry | khawatir | 1497 |
-| 1239 | wound | wound | luka | 4693 |
-| 1240 | write | write | menulis | 967 |
-| 1241 | wrong | wrong | salah | 393 |
-| 1242 | wrongminded | wrongminded | buruk | 999999 |
-| 1243 | wumman | wumman | perempuan | 999999 |
-| 1244 | wut | wut | apa | 27771 |
-| 1245 | xantho- | xantho- | kuning | 999999 |
-| 1246 | y'all | y'all | kamu | 999999 |
-| 1247 | yan | yan | satu | 14041 |
-| 1248 | yard | yard | halaman | 2582 |
-| 1249 | yarth | yarth | bumi | 999999 |
-| 1250 | ye | ye | kamu | 4610 |
-| 1251 | year | year | tahun | 113 |
-| 1252 | yees | yees | kamu | 156301 |
-| 1253 | yellow | yellow | kuning | 2036 |
-| 1254 | yerth | yerth | bumi | 999999 |
-| 1255 | yes | yes | ya | 290 |
-| 1256 | yesterday | yesterday | kemarin | 1280 |
-| 1257 | yet | yet | belum | 258 |
-| 1258 | yez | yez | kamu | 167994 |
-| 1259 | yinz | yinz | kamu | 147097 |
-| 1260 | you | you | kalian | 11 |
-| 1261 | you all | you all | kalian | 5 |
-| 1262 | you gals | you gals | kamu | 999999 |
-| 1263 | you guys | you guys | kamu | 999999 |
-| 1264 | you lot | you lot | kamu | 999999 |
-| 1265 | you man | you man | kamu | 999999 |
-| 1266 | you-uns | you-uns | kamu | 999999 |
-| 1267 | young'un | young'un | anak | 197227 |
-| 1268 | your | your | punya kamu | 31 |
-| 1269 | your ass | your ass | kamu | 999999 |
-| 1270 | your boy | your boy | saya | 999999 |
-| 1271 | your girl | your girl | saya | 999999 |
-| 1272 | Your Grace | Your Grace | kamu | 999999 |
-| 1273 | Your Honor | Your Honor | kamu | 999999 |
-| 1274 | yours trulies | yours trulies | kita | 999999 |
-| 1275 | yourselves | yourselves | kamu | 8641 |
-| 1276 | yous | yous | kamu | 30283 |
-| 1277 | yuh | yuh | kamu | 47201 |
-| 1278 | zed | zed | tidur | 27437 |
-| 1279 | zee | zee | tidur | 22933 |
-| 1280 | zzzs | zzzs | tidur | 999999 |
-| 1281 | ⠐⠅ | ⠐⠅ | tahu | 999999 |
-| 1282 | ⠐⠋ | ⠐⠋ | ayah | 999999 |
-| 1283 | ⠐⠍ | ⠐⠍ | ibu | 999999 |
-| 1284 | ⠐⠕ | ⠐⠕ | satu | 999999 |
-| 1285 | ⠐⠙ | ⠐⠙ | hari | 999999 |
-| 1286 | ⠐⠝ | ⠐⠝ | nama | 999999 |
-| 1287 | ⠐⠱ | ⠐⠱ | di mana | 999999 |
-| 1288 | ⠛⠙ | ⠛⠙ | baik | 999999 |
-| 1289 | ⠸⠍ | ⠸⠍ | banyak | 999999 |
+| 1138 | try | try | mencoba | 288 |
+| 1139 | Tuesday | Tuesday | Selasa | 2304 |
+| 1140 | tunnel | tunnel | terowongan | 4688 |
+| 1141 | turn | turn | belok, berbelok | 465 |
+| 1142 | turtle | turtle | kura-kura | 8009 |
+| 1143 | tutti quanti | tutti quanti | semua | 999999 |
+| 1144 | twain | twain | dua | 16968 |
+| 1145 | tway | tway | dua | 178450 |
+| 1146 | twi- | twi- | dua | 999999 |
+| 1147 | two | two | dua | 85 |
+| 1148 | umbrella | umbrella | payung | 8277 |
+| 1149 | un- | un- | tidak | 999999 |
+| 1150 | uncle | uncle | paman | 3253 |
+| 1151 | understand | understand | mengerti | 411 |
+| 1152 | uni- | uni- | satu | 999999 |
+| 1153 | uniform | uniform | seragam | 4023 |
+| 1154 | universal solvent | universal solvent | air | 999999 |
+| 1155 | unless | unless | kecuali | 1087 |
+| 1156 | until | until | sampai | 214 |
+| 1157 | up | up | naik | 43 |
+| 1158 | us | us | kita | 301917 |
+| 1159 | use | use | menggunakan | 147 |
+| 1160 | useful | useful | berguna | 1914 |
+| 1161 | useless | useless | tidak berguna | 4873 |
+| 1162 | usually | usually | biasanya | 712 |
+| 1163 | utchy | utchy | saya | 999999 |
+| 1164 | valley | valley | lembah | 1915 |
+| 1165 | vegetable | vegetable | sayur | 7667 |
+| 1166 | vellus hair | vellus hair | pendek | 999999 |
+| 1167 | vermicelli | vermicelli | panjang | 78018 |
+| 1168 | vertically challenged | vertically challenged | pendek | 999999 |
+| 1169 | very | very | sangat | 102 |
+| 1170 | victim | victim | korban | 2634 |
+| 1171 | virid | virid | hijau | 999999 |
+| 1172 | vomit | vomit | muntah | 14033 |
+| 1173 | wait | wait | menunggu | 433 |
+| 1174 | waiter | waiter | pelayan | 12525 |
+| 1175 | wake | wake | bangun | 1752 |
+| 1176 | walk | walk | jalan, berjalan | 853 |
+| 1177 | wall | wall | dinding | 940 |
+| 1178 | wallet | wallet | dompet | 5506 |
+| 1179 | want | want | ingin | 94 |
+| 1180 | war | war | perang | 319 |
+| 1181 | wardrobe | wardrobe | lemari | 9430 |
+| 1182 | warehouse | warehouse | gudang | 6154 |
+| 1183 | warm | warm | hangat | 1966 |
+| 1184 | wash | wash | cuci, mencuci | 3182 |
+| 1185 | watch | watch | menonton | 443 |
+| 1186 | water | water | air | 273 |
+| 1187 | waterfall | waterfall | air terjun | 13835 |
+| 1188 | watermelon | watermelon | semangka | 17879 |
+| 1189 | wave | wave | ombak | 2353 |
+| 1190 | way | way | jalan | 99 |
+| 1191 | we | we | kami ( exclusive ), kita ( inclusive ) | 29 |
+| 1192 | we-uns | we-uns | kita | 999999 |
+| 1193 | wear | wear | memakai | 1245 |
+| 1194 | weather | weather | cuaca | 1396 |
+| 1195 | wedding | wedding | pernikahan | 1533 |
+| 1196 | Wednesday | Wednesday | Rabu | 2495 |
+| 1197 | wee | wee | kecil | 8511 |
+| 1198 | week | week | minggu | 241 |
+| 1199 | weekend | weekend | akhir pekan | 1213 |
+| 1200 | weight | weight | berat | 994 |
+| 1201 | well | well | sumur | 97 |
+| 1202 | west | west | barat | 501 |
+| 1203 | wet | wet | basah | 2735 |
+| 1204 | whale | whale | paus | 7215 |
+| 1205 | what | what | apa | 45 |
+| 1206 | whatten | whatten | apa | 999999 |
+| 1207 | wheel | wheel | roda | 2953 |
+| 1208 | when | when | kapan | 47 |
+| 1209 | where | where | di mana | 103 |
+| 1210 | whereas | whereas | di mana | 3500 |
+| 1211 | whereby | whereby | di mana | 10350 |
+| 1212 | wherein | wherein | bagaimana | 9714 |
+| 1213 | which | which | apa | 58 |
+| 1214 | while | while | sementara | 138 |
+| 1215 | white | white | putih | 282 |
+| 1216 | who | who | siapa | 52 |
+| 1217 | whore mouth | whore mouth | mulut | 999999 |
+| 1218 | whyte | whyte | putih | 26382 |
+| 1219 | wide | wide | lebar | 1133 |
+| 1220 | width | width | lebar | 6790 |
+| 1221 | wife | wife | istri | 579 |
+| 1222 | will | will | akan | 39 |
+| 1223 | win | win | menang | 392 |
+| 1224 | wind | wind | angin | 1496 |
+| 1225 | window | window | jendela | 1626 |
+| 1226 | wing | wing | sayap | 2401 |
+| 1227 | wipe | wipe | hapus, menghapus | 6898 |
+| 1228 | with | with | dengan | 14 |
+| 1229 | within | within | dalam | 338 |
+| 1230 | without | without | tanpa | 184 |
+| 1231 | witness | witness | saksi | 2843 |
+| 1232 | woman | woman | perempuan, wanita | 434 |
+| 1233 | wood | wood | kayu | 1689 |
+| 1234 | word | word | kata | 534 |
+| 1235 | work | work | bekerja | 112 |
+| 1236 | worker | worker | pekerja | 3371 |
+| 1237 | world | world | dunia | 131 |
+| 1238 | worm | worm | cacing | 9880 |
+| 1239 | worry | worry | khawatir | 1497 |
+| 1240 | wound | wound | luka | 4693 |
+| 1241 | write | write | menulis | 967 |
+| 1242 | wrong | wrong | salah | 393 |
+| 1243 | wrongminded | wrongminded | buruk | 999999 |
+| 1244 | wumman | wumman | perempuan | 999999 |
+| 1245 | wut | wut | apa | 27771 |
+| 1246 | xantho- | xantho- | kuning | 999999 |
+| 1247 | y'all | y'all | kamu | 999999 |
+| 1248 | yan | yan | satu | 14041 |
+| 1249 | yard | yard | halaman | 2582 |
+| 1250 | yarth | yarth | bumi | 999999 |
+| 1251 | ye | ye | kamu | 4610 |
+| 1252 | year | year | tahun | 113 |
+| 1253 | yees | yees | kamu | 156301 |
+| 1254 | yellow | yellow | kuning | 2036 |
+| 1255 | yerth | yerth | bumi | 999999 |
+| 1256 | yes | yes | ya | 290 |
+| 1257 | yesterday | yesterday | kemarin | 1280 |
+| 1258 | yet | yet | belum | 258 |
+| 1259 | yez | yez | kamu | 167994 |
+| 1260 | yinz | yinz | kamu | 147097 |
+| 1261 | you | you | kalian | 11 |
+| 1262 | you all | you all | kalian | 5 |
+| 1263 | you gals | you gals | kamu | 999999 |
+| 1264 | you guys | you guys | kamu | 999999 |
+| 1265 | you lot | you lot | kamu | 999999 |
+| 1266 | you man | you man | kamu | 999999 |
+| 1267 | you-uns | you-uns | kamu | 999999 |
+| 1268 | young'un | young'un | anak | 197227 |
+| 1269 | your | your | punya kamu | 31 |
+| 1270 | your ass | your ass | kamu | 999999 |
+| 1271 | your boy | your boy | saya | 999999 |
+| 1272 | your girl | your girl | saya | 999999 |
+| 1273 | Your Grace | Your Grace | kamu | 999999 |
+| 1274 | Your Honor | Your Honor | kamu | 999999 |
+| 1275 | yours trulies | yours trulies | kita | 999999 |
+| 1276 | yourselves | yourselves | kamu | 8641 |
+| 1277 | yous | yous | kamu | 30283 |
+| 1278 | yuh | yuh | kamu | 47201 |
+| 1279 | zed | zed | tidur | 27437 |
+| 1280 | zee | zee | tidur | 22933 |
+| 1281 | zzzs | zzzs | tidur | 999999 |
+| 1282 | ⠐⠅ | ⠐⠅ | tahu | 999999 |
+| 1283 | ⠐⠋ | ⠐⠋ | ayah | 999999 |
+| 1284 | ⠐⠍ | ⠐⠍ | ibu | 999999 |
+| 1285 | ⠐⠕ | ⠐⠕ | satu | 999999 |
+| 1286 | ⠐⠙ | ⠐⠙ | hari | 999999 |
+| 1287 | ⠐⠝ | ⠐⠝ | nama | 999999 |
+| 1288 | ⠐⠱ | ⠐⠱ | di mana | 999999 |
+| 1289 | ⠛⠙ | ⠛⠙ | baik | 999999 |
+| 1290 | ⠸⠍ | ⠸⠍ | banyak | 999999 |

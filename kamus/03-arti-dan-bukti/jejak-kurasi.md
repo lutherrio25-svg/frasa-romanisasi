@@ -302,3 +302,16 @@ Temuan gap per bahasa: vi didominasi SUKU KATA TERPISAH [morfen terikat
 hasil tokenisasi korpus] — bukan sasaran kurasi; my & km gap tercemar
 kata Indonesia [artefak inventaris]; zh/en gap = kata fungsi inti yang
 justru paling dibutuhkan. Builder: bangun_kurasi_tier1b.py.
+
+
+## Kurasi tier-1 gelombang C [tl · th · km · vi · zh · en — 2026-12-14]
+
++73 baris [th +29 · tl +22 · km +14 · zh +7 · en +1 · vi +0; 53 dilewati
+sudah-ada — konvergensi pengetahuan vs bank makin tinggi, sisa gap makin
+teknis]. Isi: th kata fungsi+umum tier-2 [สำหรับ=untuk · กฎหมาย=hukum ·
+พัฒนา=mengembangkan] · tl [upang=untuk · pagkatapos=setelah · sarili=
+sendiri] · km kata kerja inti [រៀន=belajar · ជួយ=membantu · បើក=membuka] ·
+zh kata kerja [说/听/读/写/买/卖] · en [tell/ask/help/use] · vi ternyata
+SUDAH PENUH di area mandiri [0 baru — sisa gap = morfen terikat].
+
+bank 138.225 -> 138.298. Builder: bangun_kurasi_tier1c.py [idempoten].
