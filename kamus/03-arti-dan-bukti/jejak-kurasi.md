@@ -269,3 +269,21 @@ dan mengapa 'kandidat' tidak boleh naik hanya karena satu-satunya.
 Kualitas per bahasa: tet/th/lo/ms bagus · my/km lumayan [pinjaman tepat] ·
 zh/ko campur · en/tl/vi banyak salah · id/ru didominasi entri afiks [sah
 tapi bernilai rendah]. Builder: bangun_verifikasi_kurasi.py [idempoten].
+
+
+## Kurasi tier-1 gelombang 1 [tl · th · en · km — 2026-12-14]
+
+Menyasar kata FREKUEN bolong [cakupan tier-1 tl 5% · th 6% · en 8% · km 8%]:
++60 baris [tl +12 · th +25 · en +15 · km +8; 27 dilewati sudah-ada —
+pengetahuan ternyata banyak tumpang-tindih dgn isi lama].
+
+Isi: kata fungsi & umum yang paling sering dibutuhkan penerjemah
+[tl: 'lang'=hanya · 'kapag'=ketika · 'bakit'=kenapa · 'sino'=siapa]
+[th: 'จะ'=akan · 'เพราะ' · 'จึง'=maka · 'ปัญหา'=masalah]
+[en: 'or'=atau · 'can'=bisa · 'from'=dari · 'there'=sana]
+[km: ស្រី=perempuan · ប្រុស=laki-laki · លឿន=cepat · វេជ្ជបណ្ឌិត=dokter].
+
+Temuan pelengkap: gap km tercemar kata Indonesia [artefak inventaris korpus]
+— hanya kata aksara Khmer yang dikurasi; antrean kandidat tier-1 banyak
+salah ['the'->'dahulu'] sehingga tak dipakai sbg sumber arti.
+Builder: bangun_kurasi_tier1.py [idempoten].

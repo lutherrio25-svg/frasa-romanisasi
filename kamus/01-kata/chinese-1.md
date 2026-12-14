@@ -1,29 +1,31 @@
 # chinese — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
+> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
+> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
 | 1 | -化 | -hua | -sasi | 999999 |
-| 2 | ……佇英文來一下怎樣說 /……伫英文来一下怎样说 | ......zhu ying wen lai yi xia zen yang shuo yingwen yixia zenyang /......zhu ying wen lai yi xia zen yang shuo yingwen yixia zenyang | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
-| 3 | ……佇英文來一下怎樣講 /……伫英文来一下怎样讲 | ......zhu ying wen lai yi xia zen yang jiang yingwen yixia zenyangjiang zen yangjiang zenyang jiang /......zhu ying wen lai yi xia zen yang jiang yingwen yixia zenyang | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
-| 4 | ……佇英文來一下按怎說 /……伫英文来一下按怎说 | ......zhu ying wen lai yi xia an zen shuo yingwen yixia zenshuo /......zhu ying wen lai yi xia an zen shuo yingwen yixia zenshuo | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
-| 5 | ……佇英文來一下按怎講 /……伫英文来一下按怎讲 | ......zhu ying wen lai yi xia an zen jiang yingwen yixia zenjiang /......zhu ying wen lai yi xia an zen jiang yingwen yixia zenjiang | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
-| 6 | ……佇英文來一下障仔說 /……伫英文来一下障仔说 | ......zhu ying wen lai yi xia zhang zai shuo yingwen yixia zhangzai /......zhu ying wen lai yi xia zhang zai shuo yingwen yixia zhangzai | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
-| 7 | 1/10公升 | 1/10gong sheng gongsheng | desiliter | 999999 |
-| 8 | 100万 | 100wan | juta | 999999 |
-| 9 | 100周年庆典 | 100zhou nian qing dian zhounian qingdian | abad | 999999 |
-| 10 | 100周年庆祝 | 100zhou nian qing zhu zhounian qingzhu | abad | 999999 |
-| 11 | 100周年庆祝会 | 100zhou nian qing zhu hui zhounian qingzhuhui qing zhuhui qingzhu hui | abad | 999999 |
-| 12 | 100周年纪念 | 100zhou nian ji nian zhounianjinian zhou nianjinian zhounian jinian zhounianji nian | abad | 999999 |
-| 13 | 11路公交車 | 11lu gong jiao che gongjiao | kaki | 999999 |
-| 14 | 15分钟 | 15fen zhong fenzhong | seperempat jam | 999999 |
-| 15 | 1海里单位 | 1hai li dan wei haili danwei | telegram | 999999 |
-| 16 | 24小时 | 24xiao shi xiaoshi | hari | 999999 |
-| 17 | 5月 | 5yue | Mei | 999999 |
-| 18 | 5月份 | 5yue fen yuefen | Mei | 999999 |
-| 19 | 60分钟 | 60fen zhong fenzhong | jam | 999999 |
-| 20 | jio | jio | kaki | 999999 |
+| 2 | 1/10公升 | 1/10gong sheng gongsheng | desiliter | 999999 |
+| 3 | 100万 | 100wan | juta | 999999 |
+| 4 | 100周年庆典 | 100zhou nian qing dian zhounian qingdian | abad | 999999 |
+| 5 | 100周年庆祝 | 100zhou nian qing zhu zhounian qingzhu | abad | 999999 |
+| 6 | 100周年庆祝会 | 100zhou nian qing zhu hui zhounian qingzhuhui qing zhuhui qingzhu hui | abad | 999999 |
+| 7 | 100周年纪念 | 100zhou nian ji nian zhounianjinian zhou nianjinian zhounian jinian zhounianji nian | abad | 999999 |
+| 8 | 11路公交車 | 11lu gong jiao che gongjiao | kaki | 999999 |
+| 9 | 15分钟 | 15fen zhong fenzhong | seperempat jam | 999999 |
+| 10 | 1海里单位 | 1hai li dan wei haili danwei | telegram | 999999 |
+| 11 | 24小时 | 24xiao shi xiaoshi | hari | 999999 |
+| 12 | 5月 | 5yue | Mei | 999999 |
+| 13 | 5月份 | 5yue fen yuefen | Mei | 999999 |
+| 14 | 60分钟 | 60fen zhong fenzhong | jam | 999999 |
+| 15 | jio | jio | kaki | 999999 |
+| 16 | ……佇英文來一下怎樣說 /……伫英文来一下怎样说 | ......zhu ying wen lai yi xia zen yang shuo yingwen yixia zenyang /......zhu ying wen lai yi xia zen yang shuo yingwen yixia zenyang | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
+| 17 | ……佇英文來一下怎樣講 /……伫英文来一下怎样讲 | ......zhu ying wen lai yi xia zen yang jiang yingwen yixia zenyangjiang zen yangjiang zenyang jiang /......zhu ying wen lai yi xia zen yang jiang yingwen yixia zenyang | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
+| 18 | ……佇英文來一下按怎說 /……伫英文来一下按怎说 | ......zhu ying wen lai yi xia an zen shuo yingwen yixia zenshuo /......zhu ying wen lai yi xia an zen shuo yingwen yixia zenshuo | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
+| 19 | ……佇英文來一下按怎講 /……伫英文来一下按怎讲 | ......zhu ying wen lai yi xia an zen jiang yingwen yixia zenjiang /......zhu ying wen lai yi xia an zen jiang yingwen yixia zenjiang | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
+| 20 | ……佇英文來一下障仔說 /……伫英文来一下障仔说 | ......zhu ying wen lai yi xia zhang zai shuo yingwen yixia zhangzai /......zhu ying wen lai yi xia zhang zai shuo yingwen yixia zhangzai | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
 | 21 | 一 | yi | satu | 49 |
 | 22 | 一个星期 | yi ge xing qi yige xingqi | minggu | 999999 |
 | 23 | 一些 | yi xie yixie | beberapa | 176 |
@@ -620,8 +622,8 @@
 | 614 | 什乜 | shen mie shenmie | apa | 999999 |
 | 615 | 什伯 | shen bo shenbo | banyak | 999999 |
 | 616 | 什哩 | shen li shenli | apa | 999999 |
-| 617 | 什物？ | shi wu shiwu? | permisi | 999999 |
-| 618 | 什物代誌？ /什物代志？ | shi wu dai zhi shiwu daizhi? /shi wu dai zhi shiwu daizhi? | apa masalahnya? | 999999 |
+| 617 | 什物代誌？ /什物代志？ | shi wu dai zhi shiwu daizhi? /shi wu dai zhi shiwu daizhi? | apa masalahnya? | 999999 |
+| 618 | 什物？ | shi wu shiwu? | permisi | 999999 |
 | 619 | 什麼 | shen me shenme | apa | 128 |
 | 620 | 什麼 /什么 | shen me shenme /shen me shenme | apa | 999999 |
 | 621 | 什麼東東 | shen me dong dong shenme dongdong | apa | 999999 |
@@ -793,8 +795,8 @@
 | 787 | 何方 | he fang hefang | di mana | 13254 |
 | 788 | 何时 | he shi | tiga | 24 |
 | 789 | 何物 | he wu hewu | apa | 26877 |
-| 790 | 何物？ | he wu hewu? | permisi | 999999 |
-| 791 | 何物代誌？ /何物代志？ | he wu dai zhi hewu daizhi? /he wu dai zhi hewu daizhi? | apa masalahnya? | 999999 |
+| 790 | 何物代誌？ /何物代志？ | he wu dai zhi hewu daizhi? /he wu dai zhi hewu daizhi? | apa masalahnya? | 999999 |
+| 791 | 何物？ | he wu hewu? | permisi | 999999 |
 | 792 | 何至 | he zhi hezhi | di mana | 999999 |
 | 793 | 何至個 | he zhi ge hezhige he zhige hezhi ge | siapa | 999999 |
 | 794 | 何裡 | he li heli | bagaimana | 999999 |
@@ -2337,11 +2339,11 @@
 | 2331 | 品德良好+的 | pin de liang hao pinde lianghao+de | suci | 999999 |
 | 2332 | 品性正直+的 | pin xing zheng zhi pinxing zhengzhi+de | saleh | 999999 |
 | 2333 | 品行端正+的 | pin xing duan zheng pinxingduanzheng pin xingduanzheng pinxing duanzheng pinxingduan zheng+de | suci | 999999 |
-| 2334 | 哈？ | ha? | permisi | 999999 |
-| 2335 | 哈人 | ha ren haren | siapa | 999999 |
-| 2336 | 哈佛大学 | ha fu da xue hafudaxue ha fudaxue hafu daxue hafuda xue | universitas harvard | 9426 |
-| 2337 | 哈唏 | ha xi haxi | menguap | 999999 |
-| 2338 | 哈莱姆文艺复兴 | ha lai mu wen yi fu xing halaimu wenyifuxing ha laimu halai mu wen yifuxing wenyi fuxing wenyifu xing | Renaisans Harlem | 999999 |
+| 2334 | 哈人 | ha ren haren | siapa | 999999 |
+| 2335 | 哈佛大学 | ha fu da xue hafudaxue ha fudaxue hafu daxue hafuda xue | universitas harvard | 9426 |
+| 2336 | 哈唏 | ha xi haxi | menguap | 999999 |
+| 2337 | 哈莱姆文艺复兴 | ha lai mu wen yi fu xing halaimu wenyifuxing ha laimu halai mu wen yifuxing wenyi fuxing wenyifu xing | Renaisans Harlem | 999999 |
+| 2338 | 哈？ | ha? | permisi | 999999 |
 | 2339 | 哥伦比亚大学 | ge lun bi ya da xue gelunbiyadaxue ge lunbiyadaxue gelun biyadaxue gelunbi yadaxue gelunbiya daxue gelunbiyada xue | universitas columbia | 14543 |
 | 2340 | 哥哥 | ge ge gege | saudara | 1496 |
 | 2341 | 哪个 | na ge nage | apa | 1426 |
@@ -2402,11 +2404,11 @@
 | 2396 | 啥時 /啥时 | sha shi /sha shi | kapan | 999999 |
 | 2397 | 啥潲 | sha shao | apa-apaan | 999999 |
 | 2398 | 啥物 | sha wu | apa | 999999 |
-| 2399 | 啥物？ | sha wu? | permisi | 999999 |
-| 2400 | 啥物人 | sha wu ren wuren | siapa | 999999 |
-| 2401 | 啥物仔 | sha wu zai wuzai | apa | 999999 |
-| 2402 | 啥物代誌？ /啥物代志？ | sha wu dai zhi wudaizhi wu daizhi wudai zhi? /sha wu dai zhi wudaizhi wu daizhi wudai zhi? | apa masalahnya? | 999999 |
-| 2403 | 啥物時陣 /啥物时阵 | sha wu shi zhen wushizhen wu shizhen wushi zhen /sha wu shi zhen wushizhen wu shizhen wushi zhen | kapan | 999999 |
+| 2399 | 啥物人 | sha wu ren wuren | siapa | 999999 |
+| 2400 | 啥物仔 | sha wu zai wuzai | apa | 999999 |
+| 2401 | 啥物代誌？ /啥物代志？ | sha wu dai zhi wudaizhi wu daizhi wudai zhi? /sha wu dai zhi wudaizhi wu daizhi wudai zhi? | apa masalahnya? | 999999 |
+| 2402 | 啥物時陣 /啥物时阵 | sha wu shi zhen wushizhen wu shizhen wushi zhen /sha wu shi zhen wushizhen wu shizhen wushi zhen | kapan | 999999 |
+| 2403 | 啥物？ | sha wu? | permisi | 999999 |
 | 2404 | 啥貨 | sha huo shahuo | apa | 999999 |
 | 2405 | 啥貨 /啥货 | sha huo shahuo /sha huo | apa | 999999 |
 | 2406 | 啥貨仔 | sha huo zai huozai | apa | 999999 |
@@ -6003,8 +6005,8 @@
 | 5997 | 汝咧做啥？ | ru lie zuo sha? | apa yang sedang kamu lakukan? (id) | 999999 |
 | 5998 | 汝咧創啥？ /汝咧创啥？ | ru lie chuang sha ruliechuang ru liechuang rulie chuang? /ru lie chuang sha ruliechuang ru liechuang rulie chuang? | apa yang sedang kamu lakukan? (id) | 999999 |
 | 5999 | 汝咧啥潲？ | ru lie sha shao? | apa yang sedang kamu lakukan? (id) | 999999 |
-| 6000 | 汝咧敢哪？ | ru lie gan na ruliegan ru liegan rulie gan? | apa yang sedang kamu lakukan? (id) | 999999 |
-| 6001 | 汝咧敢哪誌？ /汝咧敢哪志？ | ru lie gan na zhi ruliegan nazhi ru liegan rulie gan? /ru lie gan na zhi ruliegan nazhi ru liegan rulie gan? | apa yang sedang kamu lakukan? (id) | 999999 |
+| 6000 | 汝咧敢哪誌？ /汝咧敢哪志？ | ru lie gan na zhi ruliegan nazhi ru liegan rulie gan? /ru lie gan na zhi ruliegan nazhi ru liegan rulie gan? | apa yang sedang kamu lakukan? (id) | 999999 |
+| 6001 | 汝咧敢哪？ | ru lie gan na ruliegan ru liegan rulie gan? | apa yang sedang kamu lakukan? (id) | 999999 |
 | 6002 | 汝咧物代？ | ru lie wu dai ruliewudai ru liewudai rulie wudai ruliewu dai? | apa yang sedang kamu lakukan? (id) | 999999 |
 | 6003 | 汝好 | ru hao ruhao | hai | 999999 |
 | 6004 | 汝好勢無 /汝好势无 | ru hao shi wu ruhaoshi ru haoshi ruhao shi /ru hao shi wu ruhaoshi ru haoshi ruhao shi | ada apa | 999999 |
@@ -6012,8 +6014,8 @@
 | 6006 | 汝好無？ /汝好无？ | ru hao wu ruhao? /ru hao wu ruhao? | apa kabar | 999999 |
 | 6007 | 汝幾歲囉？ /汝几岁啰？ | ru ji sui luo rujisui ru jisui ruji sui? /ru ji sui luo jisui? | berapa umurmu? | 999999 |
 | 6008 | 汝徛佗位？ | ru ji tuo wei? | kamu tinggal di mana? | 999999 |
-| 6009 | 汝徛佗落？ | ru ji tuo luo? | kamu tinggal di mana? | 999999 |
-| 6010 | 汝徛佗落仔？ | ru ji tuo luo zai? | kamu tinggal di mana? | 999999 |
+| 6009 | 汝徛佗落仔？ | ru ji tuo luo zai? | kamu tinggal di mana? | 999999 |
+| 6010 | 汝徛佗落？ | ru ji tuo luo? | kamu tinggal di mana? | 999999 |
 | 6011 | 汝怎樣囉 /汝怎样啰 | ru zen yang luo zenyang /ru zen yang luo zenyang | ada apa | 999999 |
 | 6012 | 汝按怎 | ru an zen | ada apa | 999999 |
 | 6013 | 汝按怎囉 /汝按怎啰 | ru an zen luo /ru an zen luo | ada apa | 999999 |
@@ -11248,4 +11250,3 @@
 | 11242 | 龜笑鱉無尾 /龟笑鳖无尾 | gui xiao bie wu wei guixiao wuwei /gui xiao bie wu wei guixiao wuwei | maling teriak maling | 999999 |
 | 11243 | 龜笑鱉無毛 /龟笑鳖无毛 | gui xiao bie wu mao guixiao wumao /gui xiao bie wu mao guixiao wumao | maling teriak maling | 999999 |
 | 11244 | 𣛮籃 | 𣛮lan | kecil | 999999 |
-| 11245 | 𲎿們 | 𲎿men | mereka | 999999 |
