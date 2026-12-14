@@ -1,393 +1,1523 @@
--hun	999999
-a'at	186
-aat	999999
-abut	57
-ada	2
-ade	999999
-agora	999999
-ahi	167
-ahin	999999
-ahu	168
-ai	51
-ai-fuan	54
-ai-funan	59
-ai-laran	52
-ai-tahan	56
-ain	80
-ain-tu'ur	82
-ak	4
-aku	2
-aman	43
-ami	2
 anak	1
 anda	1
-anemus	999999
-animál	44
-anin	163
 ano	1
-apakah	3
-appendix:tetum swadesh list	115
-asu	47
-aten	91
-atu	110
-atus	999999
-au	2
-baa	999999
-badak	33
 bagaimana	1
-bai	2
-baik	2
-bainhira	14
-balu	19
-barak	18
-batar	999999
-be	999999
-be'e	150
-bee	2
 belum	1
 berikan	1
-besik	197
-betek	999999
-betty	4
 bicara	1
-bo'ok	146
-bokon	194
-bokur	66
-bondia	4
-boot	2
-boot sira	999999
-buka	999999
-bulak	2
-busa	2
-dada	134
-dada iis	99
-dadi	999999
-dai	159
-dalan	170
-dehan	140
 delapan	1
-depois	999999
-di	8
-di'ak	999999
 diajak	1
-diak	999999
-diat	185
-dikur	68
-do'ok	198
-doben	999999
-dodok	187
-dook	999999
-du'ut	60
-dua	2
-dudu	135
-dulun	999999
-dun	999999
-e	7
 ekor	1
-ema	5
-emi	999999
 empat	1
 enam	1
 enggak	1
-eskola	2
-etu	2
-fase	132
-fatin	2
-fatuk	156
-fe'en	41
-ferik	999999
-feto	36
-fetu	999999
-fila	126
-fini	55
-fitun	149
-fo	2
-fo'er	188
-foho	171
-fota	999999
-foun	183
 fridu	1
-fu'uk	71
-fuan	90
-fulan	148
-fulin	999999
-fulun	70
-fuma	2
-funu	111
-futun	999999
-fó	128
 gila	1
-gosta	2
-ha	21
 ha'u	1
-haat	25
-hahu	999999
-hakat	999999
-hakerek	999999
-haksolok	999999
-hala	999999
-halak	999999
-haluha	999999
-hamnasa	100
-hamo'os	133
-hamri'ik	125
-han	4
-hanan	999999
-hanesan	999999
-hanoin	104
-hare	999999
-hare'e	101
-hasoru	999999
-hat	2
-hatene	103
-hatur	999999
-hau	3
-hemi	2
-hemu	92
-hetan	999999
-hili	999999
-hitu	2
-ho	203
-ho?	999999
-hodi	3
-hotu	17
-husi	999999
-huu	98
-ibun	76
-ida	8
-ida ne'e	7
-ida ne'ebá	8
-iha	11
-iha ne'e	9
-iha ne'ebá	10
-iha ne'ebé	13
-ika	999999
-ikan	45
-ikun	69
-imi	5
-in	999999
-ina	999999
 inan	1
-ini	2
-inus	75
-isin	63
-ita	4
 jangan	1
-jelu	165
-joga	142
-ka	6
-ka'er	129
 kabar	1
-kabun	85
-kakorok	87
-kalan	177
-kalohan	160
-kamu	3
-kanin	2
-kanta	141
-karee	6
-karuk	200
-kasih	4
-katuas	184
-ke'e	118
-kesi	137
-ki'ik	32
-kinur	174
-klo'ot	34
-koalia	3
-komprende	7
-kose	138
-kotuk	88
-kraik	999999
 kucing	1
-kukun	79
-kulit	62
-la	2
-la'en	40
-la'o	121
-la'ós	16
-labarik	39
-labele	2
-ladauk	2
-lae	8
-lafaek	48
-lagoa	153
 laki	1
 lakimu	1
-lalehan	162
 laran	1
-laran-manas	86
-lee	999999
-leten	999999
-lima	3
-liman	83
-liras	84
-livro	999999
-lo'os	196
-lombriga	50
-loro	999999
 loron	1
-los	999999
-luan	29
-mahar	30
-mai	2
-maka	3
 makan	1
-malirin	181
-mamuk	192
 mana	1
-manas	180
-mane	37
-manu	999999
-manu-rade	46
-manu-tolun	67
-maran	195
-mas	999999
-masin	155
-matak	999999
-matan	74
-matan-loron	999999
-mate	109
-maten	999999
-me'an	172
-mean	999999
 mengerti	1
-merkadu	999999
 merokok	1
-metan	176
-mihis	35
-monu	127
-moris	108
-mos	193
-mota	152
-muta	97
-mutin	175
-nabilan	999999
-nada	999999
-nain	2
-nakonu	182
-namlele	143
-nanal	78
-nani	119
-naran	207
-naruk	28
 nasi	1
-ne	7
-ne'e	999999
 nebee	1
-nee	2
-neen	999999
-nehan	77
-nen	2
-neve	164
-nia	3
-no	204
-o	11
-oan	3
-obrigada	4
-obrigadu	4
-oinsá	15
-onde	999999
 orang	1
-osan	2
-pagi	2
-paham	3
 parabens	1
-patpat	53
 perlu	1
-presija	3
 punya	1
-ra'an	64
-raan	999999
 rahun	1
-rai	999999
-rai-henek	157
-rai-rahun	158
-rain	999999
-rihun	999999
-rona	102
-roo	999999
-ru'in	65
-rua	4
 ruangan	1
-ruin	999999
-saida	12
-saidá	999999
 saja	1
-samea	49
-sanulu	4
-sasan	999999
 satu	1
-saya	7
-se	205
-selamat	3
-seluk	21
 sembilan	1
-semo	120
-sente	105
-sepatu	2
 sepatumu	1
-sepuluh	2
 seseorang	1
-sia	2
-sim	999999
-simu	999999
-sini	2
-sira	6
-so'e	136
-sosa	999999
-suar	166
 suka	1
-suli	144
-sunu	169
-sura	139
-surat	999999
-surik	999999
-susu	89
-sá	999999
-sé	11
-ta'uk	106
-tafui	96
-tahan	999999
-taka	999999
-taka laran	999999
-tali	61
-talun	999999
-tanba	206
-tasak	191
-tasi	154
-tata	94
-tebes	2
 teen	1
-tehin	999999
-temi	999999
-tempu	999999
-terima	4
 tidak	1
 tiga	1
+tujuh	1
+uangmu	1
+uma	1
+untuk	1
+ó	1
+ada	2
+aku	2
+ami	2
+au	2
+bai	2
+baik	2
+bee	2
+boot	2
+bulak	2
+busa	2
+dua	2
+eskola	2
+etu	2
+fatin	2
+fo	2
+fuma	2
+gosta	2
+hat	2
+hemi	2
+hitu	2
+ini	2
+kanin	2
+la	2
+labele	2
+ladauk	2
+mai	2
+nain	2
+nee	2
+nen	2
+osan	2
+pagi	2
+sepatu	2
+sepuluh	2
+sia	2
+sini	2
+tebes	2
+tolu	2
+ualu	2
+apakah	3
+hau	3
+hodi	3
+kamu	3
+koalia	3
+lima	3
+maka	3
+nia	3
+oan	3
+paham	3
+presija	3
+selamat	3
+ak	4
+betty	4
+bondia	4
+han	4
+ita	4
+kasih	4
+obrigada	4
+obrigadu	4
+rua	4
+sanulu	4
+terima	4
+ema	5
+imi	5
+ka	6
+karee	6
+sira	6
+e	7
+ida ne'e	7
+komprende	7
+ne	7
+saya	7
+di	8
+ida	8
+ida ne'ebá	8
+lae	8
+iha ne'e	9
+iha ne'ebá	10
+iha	11
+sé	11
+saida	12
+iha ne'ebé	13
+bainhira	14
+oinsá	15
+la'ós	16
+hotu	17
+barak	18
+balu	19
+uitoan de'it	20
+ha	21
+seluk	21
+u	21
+haat	25
+naruk	28
+luan	29
+mahar	30
+todan	31
+ki'ik	32
+badak	33
+klo'ot	34
+mihis	35
+feto	36
+mane	37
+labarik	39
+la'en	40
+fe'en	41
+aman	43
+animál	44
+ikan	45
+manu-rade	46
+asu	47
+lafaek	48
+samea	49
+lombriga	50
+ai	51
+ai-laran	52
+patpat	53
+ai-fuan	54
+fini	55
+ai-tahan	56
+abut	57
+ai-funan	59
+du'ut	60
+tali	61
+kulit	62
+isin	63
+ra'an	64
+ru'in	65
+bokur	66
+manu-tolun	67
+dikur	68
+ikun	69
+fulun	70
+fu'uk	71
+ulun	72
 tilun	73
-tinan	179
-to'o	999999
+matan	74
+inus	75
+ibun	76
+nehan	77
+nanal	78
+kukun	79
+ain	80
+ain-tu'ur	82
+liman	83
+liras	84
+kabun	85
+laran-manas	86
+kakorok	87
+kotuk	88
+susu	89
+fuan	90
+aten	91
+hemu	92
+tata	94
+tafui	96
+muta	97
+huu	98
+dada iis	99
+hamnasa	100
+hare'e	101
+rona	102
+hatene	103
+hanoin	104
+sente	105
+ta'uk	106
+moris	108
+mate	109
+atu	110
+funu	111
+appendix:tetum swadesh list	115
+ke'e	118
+nani	119
+semo	120
+la'o	121
 toba	123
+tu'ur	124
+hamri'ik	125
+fila	126
+monu	127
+ka'er	129
+fase	132
+hamo'os	133
+dada	134
+dudu	135
+so'e	136
+kesi	137
+kose	138
+sura	139
+dehan	140
+kanta	141
+joga	142
+namlele	143
+suli	144
+toos	145
+bo'ok	146
+fulan	148
+fitun	149
+be'e	150
+udan	151
+mota	152
+lagoa	153
+tasi	154
+masin	155
+fatuk	156
+rai-henek	157
+rai-rahun	158
+dai	159
+kalohan	160
+lalehan	162
+anin	163
+neve	164
+jelu	165
+suar	166
+ahi	167
+ahu	168
+sunu	169
+dalan	170
+foho	171
+me'an	172
+verde	173
+kinur	174
+mutin	175
+metan	176
+kalan	177
+tinan	179
+manas	180
+malirin	181
+nakonu	182
+foun	183
+katuas	184
+tuan	184
+diat	185
+a'at	186
+dodok	187
+fo'er	188
+tasak	191
+mamuk	192
+mos	193
+bokon	194
+maran	195
+lo'os	196
+besik	197
+do'ok	198
+karuk	200
+ho	203
+no	204
+tanba	206
+naran	207
+aan	999999
+aas	999999
+aat	999999
+aban	999999
+abríl	999999
+abuabu	999999
+abuzu	999999
+adat	999999
+ade	999999
+administrasaun	999999
+agora	999999
+agostu	999999
+ahi anar	999999
+ahi hahan	999999
+ahi kelan	999999
+ahi kose	999999
+ahi lakan	999999
+ahi oan	999999
+ahi suar	999999
+ahi-suar	999999
+ahin	999999
+ahu kresan	999999
+ahun	999999
+ai abut	999999
+ai balu	999999
+ai ben	999999
+ai bubur metan	999999
+ai dila	999999
+ai dila fuan	999999
+ai farina	999999
+ai fuan	999999
+ai fuan isin	999999
+ai fuan kulit	999999
+ai fuan musan	999999
+ai fukun	999999
+ai funan	999999
+ai hun	999999
+ai kameli	999999
+ai kebelak	999999
+ai kose	999999
+ai kulit	999999
+ai laran	999999
+ai lele	999999
+ai lia	999999
+ai lolon	999999
+ai los	999999
+ai luka	999999
+ai mahon	999999
+ai manas	999999
+ai moruk	999999
+ai nar	999999
+ai rahun	999999
+ai rii	999999
+ai riin	999999
+ai sar	999999
+ai sarian	999999
+ai snak	999999
+ai suak	999999
+ai sukat	999999
+ai tahan	999999
+ai tahan dikin	999999
+ai tahan sokat	999999
+ai tarak	999999
+ai uen	999999
+ai-nanás	999999
+ain fatin	999999
+ain hira	999999
+ain-kabun	999999
+ain-tuur	999999
+aka	999999
+alas	999999
+alin	999999
+alin feto	999999
+alu	999999
+alun	999999
+amak	999999
+aman boot	999999
+aman ki'ik	999999
+aman sarani	999999
+aman tuan	999999
+amigu	999999
+ananas	999999
+anar	999999
+anemus	999999
+anin boot	999999
+anin fuik	999999
+anjing gila	999999
+apoték	999999
+asu kutin	999999
+atan	999999
+aten metan	999999
+atensaun	999999
+atus	999999
+au funan kinas	999999
+au touhu	999999
+Austrália	999999
+ba	999999
+baa	999999
+baar	999999
+baba	999999
+babeta	999999
+baboo	999999
+babuku	999999
+baburit	999999
+badaak	999999
+badain	999999
+badain ai	999999
+baer	999999
+bain	999999
+bain hira	999999
+bainaka	999999
+baku	999999
+baku malu	999999
+balada	999999
+baleia	999999
+baliran	999999
+baliu	999999
+bandu	999999
+bani	999999
+bani ben	999999
+banin feto	999999
+banin mane	999999
+barata	999999
+barbeiru	999999
+baria	999999
+baruk	999999
+baruk teen	999999
+basar	999999
+batak	999999
+batar	999999
+batar fulin	999999
+batar nurak	999999
+baton	999999
+baur	999999
+be	999999
+be kolan	999999
+be matan	999999
+be'u	999999
+bee-morin	999999
+bee-moris	999999
+been	999999
+beibeik	999999
+beik	999999
+bein	999999
+belak	999999
+belar	999999
+bele	999999
+belo	999999
+belu	999999
+bero	999999
+besi	999999
+besi asu	999999
+besi-ahi	999999
+besi-asu	999999
+betek	999999
+bi'it	999999
+bibi	999999
+bibi malae	999999
+bibi rusa	999999
+bibi-malae	999999
+bidan	999999
+bidu	999999
+biin	999999
+biit	999999
+bikan	999999
+binatan	999999
+birak	999999
+biti	999999
+bobar	999999
+boek	999999
+bok	999999
+bokar	999999
+bolu	999999
+boot sira	999999
+boran	999999
+borboleta	999999
+borgol	999999
+bosok	999999
+botil	999999
+brinkedu	999999
+bua	999999
+buan	999999
+buat	999999
+buat ruma	999999
+bubu	999999
+buis	999999
+buka	999999
+buti	999999
+buu	999999
+da'an	999999
+dadeer	999999
+dader	999999
+dadi	999999
+dadinis	999999
+dadolin	999999
+dadur	999999
+dahuluk	999999
+dahur	999999
+dalan ida	999999
+dalen	999999
+dambua	999999
+dame	999999
+dapur	999999
+dasa	999999
+dato	999999
+daudaun	999999
+dauk	999999
+daun	999999
+de'it	999999
+deklarasaun	999999
+delek	999999
+demam berdarah	999999
+denyut jantung	999999
+denyut nadi	999999
+depois	999999
+depresi	999999
+derok	999999
+derok masin	999999
+desportu	999999
+dezembru	999999
+dezisaun	999999
+di'ak	999999
+diak	999999
+didin	999999
+dikin	999999
+dima	999999
+dinela	999999
+disionáriu	999999
+diuk	999999
+doben	999999
+dois	999999
+domin	999999
+domingu	999999
+dook	999999
+dosis	999999
+dukur	999999
+dulun	999999
+dun	999999
+durubasa	999999
+duuni	999999
+duut	999999
+edukasaun	999999
+eleisaun	999999
+eletrifikasaun	999999
+elétriku	999999
+ema dadur	999999
+ema fuik	999999
+emi	999999
+enamel	999999
+eravila	999999
+estasaun	999999
+estrika	999999
+Estónia	999999
+ezemplar	999999
+fa'an	999999
+fafulu	999999
+fahe	999999
+fahi	999999
+faho	999999
+fai	999999
+fali	999999
+faluk	999999
+falun	999999
+falur	999999
+fani	999999
+fanun	999999
+fasi	999999
+fasi mos	999999
+fatik	999999
+fatu kuak	999999
+feen	999999
+fehuk	999999
+fehuk mida	999999
+fehuk ropa	999999
+fehuk-midar	999999
+fehuk-ropa	999999
+fen	999999
+fera	999999
+ferik	999999
+feto faluk	999999
+feto foun	999999
+feto ran	999999
+fetok	999999
+feton	999999
+fetu	999999
+fevereiru	999999
+fila fali	999999
+filka	999999
+fitis	999999
+fodak	999999
+foho rai	999999
+fohon	999999
+foin	999999
+fokit	999999
+folin	999999
+forei	999999
+forei keli	999999
+forei rai	999999
+forsa	999999
+fos	999999
+fota	999999
+fuak	999999
+fuhur	999999
+fui	999999
+fuik	999999
+fukit	999999
+fulin	999999
+funan	999999
+furak	999999
+furin	999999
+fusyr	999999
+futi	999999
+futu	999999
+futun	999999
+fuuk	999999
+garfu	999999
+gazolina	999999
+governadór	999999
+governu	999999
+gratuitu	999999
+guru	999999
+ha'ak	999999
+ha'e	999999
+ha'u nain	999999
+haas	999999
+hadak	999999
+hadi'ak	999999
+hadomi	999999
+hae	999999
+haer	999999
+hafetu	999999
+hafila	999999
+hafoin	999999
+hafuik	999999
+hafulak	999999
+hahan	999999
+hahanek	999999
+hahouris	999999
+hahu	999999
+hakarak	999999
+hakat	999999
+hakat ain	999999
+hakdirun	999999
+hakerek	999999
+hakilar	999999
+haklalak	999999
+hakmahan	999999
+hakmatek	999999
+hakoi	999999
+haksesuk	999999
+haksi'ak	999999
+haksoit	999999
+haksolok	999999
+haksumik	999999
+hakurut	999999
+hala	999999
+halai	999999
+halak	999999
+halfodak	999999
+hali	999999
+halibur	999999
+halimar	999999
+halo	999999
+halo los	999999
+haluha	999999
+hamlaha	999999
+hamos	999999
+hamriik	999999
+hamrook	999999
+hamulak	999999
+hamutu	999999
+hamutuk	999999
+hana	999999
+hanan	999999
+hananu	999999
+hanek	999999
+hanesa	999999
+hanesan	999999
+hanourin	999999
+hare	999999
+hare fulin	999999
+hare kain	999999
+hare natar	999999
+haree	999999
+haris	999999
+haruka	999999
+hasai	999999
+hasan	999999
+hasoru	999999
+hatais	999999
+hatama	999999
+hatan	999999
+hatenu	999999
+hateten	999999
+hatudu	999999
+hatur	999999
+hein	999999
+hela	999999
+heli	999999
+hena	999999
+hetan	999999
+hili	999999
+hira	999999
+hirus	999999
+hirus matan	999999
+hitin	999999
+ho?	999999
+hopu	999999
+horik	999999
+horisehik	999999
+horok	999999
+horon	999999
+horon katak	999999
+horun	999999
+hosu	999999
+houri	999999
+housi	999999
+hu'in	999999
+hudi	999999
+hun	999999
+husar	999999
+husi	999999
+husik	999999
+husu	999999
+husu lia	999999
+huun	999999
+i	999999
+ibun kulit	999999
+ibun rahun	999999
+ida de'it	999999
+ida ida	999999
+ida ne'e duni	999999
+ida ne'e mazi	999999
+ida seluk	999999
+ide ne'e	999999
+ide ne'e ba	999999
+ide ne'e be	999999
+igreja	999999
+iha dook	999999
+iha karuk	999999
+iha kidun	999999
+iha klaran	999999
+iha kraik	999999
+iha kuana	999999
+iha laran	999999
+iha leet	999999
+iha leten	999999
+iha liman los	999999
+iha mos ne'e ba	999999
+iha nia oin	999999
+iha nia sourin	999999
+iha okos	999999
+iha oras ne'e	999999
+iha tutin	999999
+ihe ne'e ba	999999
+iis	999999
+ika	999999
+ikus	999999
+illa	999999
+imi nian	999999
+in	999999
+ina	999999
+ina ferik	999999
+inan boot	999999
+inan ki'ik	999999
+Indonézia	999999
+inglés	999999
+inur	999999
+inus been	999999
+isin malarin	999999
+isin manas	999999
+ita nia	999999
+ita nian	999999
+iu	999999
+jambua	999999
+janeiru	999999
+janela	999999
+jantar	999999
+jerasaun	999999
+jerikán	999999
+joga surat	999999
+jullu	999999
+juta	999999
+juñu	999999
+jérigen	999999
+ka'an	999999
+ka'i lisin	999999
+ka'it	999999
+ka'ut	999999
+kabaas	999999
+kabas	999999
+kabas fatuk	999999
+kabas lahan	999999
+kabeen	999999
+kabeer	999999
+kaben	999999
+kabuar	999999
+kabuk	999999
+kabun dulas	999999
+kabun moras	999999
+kadeli	999999
+kadesan	999999
+kadi	999999
+kado	999999
+kaer	999999
+kafe	999999
+kail	999999
+kair	999999
+kakatua	999999
+kakelun	999999
+kakeu	999999
+kaku	999999
+kakuluk	999999
+kakutak	999999
+kal	999999
+kalen	999999
+kalendáriu	999999
+kalilin	999999
+kamiza	999999
+kampu	999999
+kan	999999
+kanek	999999
+kangurú	999999
+kankru	999999
+kanotak	999999
+kanuru	999999
+kaoa	999999
+kapas	999999
+karak	999999
+karau	999999
+karau kulit	999999
+karau uaka	999999
+karau uaka aman	999999
+karau uaka oan	999999
+kareta	999999
+karik	999999
+karo	999999
+karreta	999999
+karudu	999999
+kasa	999999
+kasian	999999
+katar	999999
+kateri	999999
+kavalaria	999999
+kbas	999999
+kbelak	999999
+kbuu	999999
+kdoran	999999
+kebas	999999
+kedan	999999
+kedas	999999
+kedo	999999
+keiju	999999
+kela	999999
+kelen	999999
+kelen solan	999999
+keleur ona	999999
+keta	999999
+ketak	999999
+kfoli	999999
+kfui	999999
+kiak	999999
+kidan	999999
+kidun	999999
+kidun mean	999999
+kiki	999999
+kilat	999999
+kilat fuan	999999
+kinas	999999
+kinu	999999
+kiti lili	999999
+kiukae	999999
+klamar	999999
+klaran	999999
+kles	999999
+kleuk	999999
+kleur	999999
+kloot	999999
+klosan	999999
+kluni	999999
+kmaan	999999
+kmaha	999999
+kmanek	999999
+kmaus	999999
+kmii	999999
+knaar	999999
+kniku	999999
+knua	999999
+knuuk	999999
+ko'a	999999
+ko'a lia	999999
+ko'alia	999999
+kobarka	999999
+kohe	999999
+koi	999999
+koko	999999
+kokok	999999
+kokorok	999999
+kolar	999999
+kole	999999
+kolen	999999
+komunidade	999999
+komunikasaun	999999
+komunitariu	999999
+kona	999999
+konsellu	999999
+konstrusaun	999999
+korrupsaun	999999
+kortina	999999
+kosar	999999
+kotu	999999
+kotu kotuk	999999
+kou'us	999999
+kraik	999999
+kreda	999999
+kriasaun	999999
+kroat	999999
+ku'u	999999
+kuak	999999
+kualidade	999999
+kuana	999999
+Kuba	999999
+kuda	999999
+kuda hetin	999999
+kuda lubun	999999
+kuda luhan	999999
+kuda tailn	999999
+kudsa	999999
+kuik	999999
+kulan	999999
+kulat	999999
+kulu	999999
+kulu naka	999999
+kumbili	999999
+kunir	999999
+kunus	999999
+kurita	999999
+kuru	999999
+kusa	999999
+kutun	999999
+kuus	999999
+la bele	999999
+la buat ida	999999
+la dun	999999
+la dun barak	999999
+la ida	999999
+la iha	999999
+la los	999999
+la to'o	999999
+la tos	999999
+la'o de'it	999999
+la-os	999999
+laan	999999
+labadain	999999
+labarik feto	999999
+labarik mane	999999
+laek	999999
+laen	999999
+lafatik	999999
+laha	999999
+lahan	999999
+lahat	999999
+laho	999999
+lai	999999
+lailais	999999
+lakan	999999
+lakeru	999999
+laketeu	999999
+lakleur	999999
+lakoi	999999
+lakon	999999
+laku	999999
+lalais	999999
+lalar	999999
+lalatik	999999
+lalenok	999999
+lalkika	999999
+laloron	999999
+lamas	999999
+lan	999999
+lantent	999999
+lanu	999999
+lapis	999999
+laran aat	999999
+laran makerek	999999
+laran moras	999999
+lasan	999999
+lasan fuan	999999
+lata	999999
+latu	999999
+lauarik	999999
+le'u	999999
+lebo	999999
+lee	999999
+leet	999999
+lekirauk	999999
+lele	999999
+lemu	999999
+lena	999999
+lenuk	999999
+lere	999999
+les	999999
+lesu	999999
+let	999999
+leten	999999
+lia	999999
+lia suik	999999
+lian	999999
+libru	999999
+lilin	999999
+liman fuan	999999
+liman kabon	999999
+liman kukuun	999999
+liman tanen	999999
+lipa	999999
+lis asu	999999
+lis bot	999999
+lisan	999999
+liu	999999
+liu tan	999999
+liu tiha	999999
+liuliu	999999
+liur	999999
+liur fatiun	999999
+liurai	999999
+livro	999999
+livru	999999
+loja	999999
+lojistika	999999
+loke	999999
+loket	999999
+lokraik	999999
+lolon	999999
+loos	999999
+loraik	999999
+loro	999999
+loro lor	999999
+loro manas	999999
+loro natuntun	999999
+loro ruai	999999
+loro sa'e	999999
+loron naroman	999999
+loron-domingu	999999
+loron-kinta	999999
+loron-kuarta	999999
+loron-loron	999999
+loron-segunda	999999
+loron-sesta	999999
+loron-sábadu	999999
+loron-tersa	999999
+lorosa'e	999999
+loru	999999
+loru tahan	999999
+los	999999
+lotuk	999999
+louri	999999
+lroron monu	999999
+luak	999999
+luhan	999999
+lulik	999999
+lurón	999999
+lutu	999999
+luun	999999
+luun turu	999999
+maas	999999
+mahan	999999
+mai be	999999
+mai fali	999999
+maiu	999999
+mak	999999
+maka'as	999999
+makerek	999999
+makikit	999999
+maksorin	999999
+maksourin	999999
+malae	999999
+malahuk	999999
+malairin	999999
+malu	999999
+maluk	999999
+malus tahan	999999
+Malázia	999999
+mama	999999
+mamar	999999
+mamera	999999
+mamiik	999999
+manan	999999
+manduko	999999
+mandul	999999
+manen	999999
+manset	999999
+manteiga	999999
+mantolun	999999
+manu	999999
+manu futu	999999
+manu rade	999999
+manu rade boot	999999
+maromak	999999
+marsu	999999
+mas	999999
+masar	999999
+masin maidar	999999
+masin-midar	999999
+masán	999999
+matak	999999
+matan dook	999999
+matan fukun	999999
+matan kulit	999999
+matan oan	999999
+matan-loron	999999
+mate klamar	999999
+matek	999999
+maten	999999
+matenek	999999
+mau	999999
+mauk	999999
+maun	999999
+maus	999999
+me'ar	999999
+mean	999999
+meda	999999
+mehi	999999
+meias	999999
+mens	999999
+mensajen	999999
+merkadu	999999
+mesa	999999
+mesak	999999
+meskita	999999
+mestre	999999
+meti	999999
+metin	999999
+meza	999999
+midar	999999
+mii	999999
+mina	999999
+ministru	999999
+ministériu	999999
+modo	999999
+modo ben	999999
+modok	999999
+moe	999999
+molik	999999
+molok	999999
+morangu	999999
+moras	999999
+morin	999999
+mosu	999999
+mota ain	999999
+mota ibun	999999
+mota suli	999999
+moulik	999999
+mourin	999999
+mouris	999999
+mout	999999
+muda	999999
+murak	999999
+musan	999999
+muu	999999
+na'an	999999
+na'in	999999
+na'ok	999999
+na'uk	999999
+nabilan	999999
+nada	999999
+nafatin	999999
+naga	999999
+nahan	999999
+nahe	999999
+nahun	999999
+nakali	999999
+nakded ar	999999
+nakdoko	999999
+nakfunan	999999
+nakukun	999999
+naliun	999999
+nanu	999999
+nanun	999999
+naran buat	999999
+naran ida	999999
+naroma	999999
+nasu	999999
+nata	999999
+natar	999999
+nati	999999
+nawan	999999
+na’i	999999
+ne'e	999999
+ne'e ba	999999
+ne'e be	999999
+ne'e duni	999999
+ne'e mai	999999
+neen	999999
+neenulu	999999
+negosiu	999999
+nehan-kraik	999999
+nehek	999999
+neineik	999999
+neon	999999
+nesun	999999
+niki	999999
+nitrogen	999999
+nona	999999
+nonook	999999
+novembru	999999
+nu	999999
+nu'u ne'e	999999
+nu'u ne'e duni	999999
+nu'u sa	999999
+nudar	999999
+nurak	999999
+nutrisionista	999999
+nuu	999999
+oan fatin	999999
+oan feto	999999
+oan kiak	999999
+oan mane	999999
+obrigado	999999
+oda matan	999999
+odan	999999
+ohin	999999
+oho	999999
+oin	999999
+oin aat	999999
+oin kraik	999999
+oin seluk	999999
+okos	999999
+ona	999999
+onde	999999
+ook	999999
+oras	999999
+osan mean	999999
+osan mutin	999999
+osan naran	999999
+ospitál	999999
+outubru	999999
+parke	999999
+paun	999999
+pendarahan	999999
+perdua	999999
+piket	999999
+polísia	999999
+polítika	999999
+polítiku	999999
+portu	999999
+prasa	999999
+pregu	999999
+prezidente	999999
+projesaun	999999
+projetu	999999
+PSK	999999
+pájina	999999
+pérola	999999
+raan	999999
+raat	999999
+rabat	999999
+rai	999999
+rai ahu	999999
+rai foho	999999
+rai hela	999999
+rai henek	999999
+rai horun	999999
+rai hun	999999
+rai inus	999999
+rai kaburbur	999999
+rai klean	999999
+rai kuak	999999
+rai lolon	999999
+rai malirin	999999
+rai manas	999999
+rai maran	999999
+rai moulik	999999
+rai nakdodo	999999
+rai nakudu	999999
+rai sadere	999999
+rai suut	999999
+rai tartutu	999999
+rai udan	999999
+rai-lakan	999999
+rai-tarutu	999999
+rain	999999
+rama	999999
+rama isin	999999
+rame-rame	999999
+ran	999999
+rate	999999
+raut	999999
+re'i liman	999999
+reben	999999
+rebu	999999
+redi	999999
+regulasaun	999999
+relójiu	999999
+rendimentu	999999
+rentos	999999
+repúblika	999999
+resin	999999
+rian	999999
+rihun	999999
+riin	999999
+riti	999999
+ro	999999
+ro ahi	999999
+ro rii	999999
+roha	999999
+rohan	999999
+roo	999999
+ropa	999999
+rosak	999999
+ruanulu	999999
+ruin	999999
+ruma	999999
+rumah	999999
+rusa	999999
+rádiu	999999
+sa ida	999999
+sa'e	999999
+sa'e ro	999999
+saa	999999
+sabaun	999999
+sabraka	999999
+sabruka	999999
+sabulu	999999
+saburaka	999999
+saburaka siin	999999
+sadere	999999
+sadia	999999
+sai	999999
+sakunar	999999
+sala	999999
+salurik	999999
+sama	999999
+samodo	999999
+sanak	999999
+sanan	999999
+sanan besi	999999
+sapatu	999999
+saraf	999999
+sarak	999999
+sarani	999999
+sarauk	999999
+sasan	999999
+sasuit	999999
+sebi	999999
+see	999999
+sei	999999
+sei dauk	999999
+sele	999999
+selu	999999
+semana	999999
+sentina	999999
+serveja	999999
+setembru	999999
+si'ak	999999
+si'ik	999999
+sidadaun	999999
+siin	999999
+sikun	999999
+sim	999999
+simu	999999
+sinu	999999
+sirkulasaun	999999
+so'o	999999
+sobu	999999
+soe	999999
+solan	999999
+sona	999999
+soro	999999
+sosa	999999
+souri	999999
+souri-an	999999
+sourin balu	999999
+souru	999999
+souruk	999999
+SPK	999999
+stetoskop	999999
+strok	999999
+subar	999999
+subraka	999999
+subraka lotuk	999999
+subraka siin	999999
+substantivu	999999
+suhuk	999999
+sui	999999
+sukair	999999
+sukat	999999
+suku	999999
+sulan	999999
+sulas	999999
+sumik	999999
+sunat	999999
+surat	999999
+surat-tahan	999999
+surik	999999
+suru	999999
+susar	999999
+suspensaun	999999
+susu ben	999999
+susu matan	999999
+susuk	999999
+susun	999999
+suut	999999
+sá	999999
+taa	999999
+taa ulun	999999
+taan	999999
+tabaku	999999
+taha	999999
+tahan	999999
+tahu	999999
+tai tetu	999999
+tais	999999
+taka	999999
+taka laran	999999
+talas	999999
+talin	999999
+talun	999999
+tama	999999
+tamis	999999
+tan	999999
+tan ba	999999
+tanis	999999
+tara	999999
+taran	999999
+tarata	999999
+tarutu	999999
+tasi balun	999999
+tasi be	999999
+tasi boot	999999
+tasi ibun	999999
+tasi inus	999999
+tasi kidun	999999
+tasi maus	999999
+tasi nakonu	999999
+tasi si'ak	999999
+taska	999999
+tasti tun	999999
+tau	999999
+tautan	999999
+te	999999
+te'in	999999
+tebe dai	999999
+tehin	999999
+tein	999999
+teki	999999
+telefone	999999
+televizaun	999999
+temi	999999
+tempu	999999
+tene	999999
+terus	999999
+tesi	999999
+tetebes	999999
+Tetun	999999
+timir	999999
+to'o	999999
+to'os	999999
 tobah	999999
 tobin	999999
 tobos	999999
-todan	31
+tohu	999999
+toko	999999
+tolak	999999
+tolan	999999
 tolok	999999
-tolu	2
+tolun	999999
 tomak	999999
-toos	145
-tu'ur	124
-tuan	184
-tujuh	1
-u	21
-ualu	2
-uangmu	1
-udan	151
-uitoan de'it	20
-ulun	72
-uma	1
-untuk	1
-verde	173
+transportasaun	999999
+tranzmisaun	999999
+trotoár	999999
+tua	999999
+tuaka	999999
+tudik	999999
+tudu	999999
+tuku	999999
+tulun	999999
+tun	999999
+tuna	999999
+tutun	999999
+tuur	999999
+uain	999999
+uarta	999999
+uat	999999
+udan rahun	999999
+udan tau	999999
+ue	999999
+uhi	999999
+uit oan	999999
+uit oan deit	999999
+uitoan	999999
+ukun	999999
+ular	999999
+ulu	999999
+uluk	999999
+ulum	999999
+ulun fatuk	999999
+ulun moras	999999
+ulun moulik	999999
+ulun-fuhur	999999
+ulun-moras	999999
+ulun-ruin	999999
+uma han	999999
+uma kakuluk	999999
+uma krebek	999999
+uma kreda	999999
+uma talin	999999
+uma-han	999999
+uma-kidun	999999
+uma-kreda	999999
+uma-moras	999999
+uma-tali	999999
+universidade	999999
+universitas	999999
+uti	999999
+utu	999999
+utur	999999
+uu	999999
+uud	999999
+uut	999999
+vaksin	999999
+votu	999999
 walu	999999
-ó	1
+xoklate	999999
+xá	999999
+Ázia	999999
