@@ -693,7 +693,11 @@ def _FRASA_BELAJAR(kode):
     mentah = {}
     try:
         for f in sorted(os.listdir(dasar)):
-            if re.fullmatch(r"frasa-%s-\d+\.jsonl" % re.escape(kode), f):
+            # DUA keluarga: bershad [bangun_tabel_frasa] + polos [bangun_ibm1]
+            # — bug 2026-12-14: loader hanya mencari bentuk -N sehingga output
+            # ibm1 [frasa-<kode>.jsonl] pernah tak terbaca.
+            if (re.fullmatch(r"frasa-%s-\d+\.jsonl" % re.escape(kode), f)
+                    or re.fullmatch(r"frasa-%s\.jsonl" % re.escape(kode), f)):
                 for ln in io.open(os.path.join(dasar, f), encoding="utf-8"):
                     r = json.loads(ln)
                     k = r["frasa"]
