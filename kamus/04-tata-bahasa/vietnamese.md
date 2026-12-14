@@ -419,3 +419,10 @@ DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
    *kopi panas*, bukan *panas kopi*.
 2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
    [kemarin · sedang · akan].
+
+## Hukum detail VIETNAM [operator, 2026-12-14]
+S-P-O-K [analitik, tanpa konjugasi]. Penanda waktu DI DEPAN verba: sudah
+**đã** · sedang **đang** · akan **sẽ**. Negasi **không** sebelum verba;
+**không phải là** sebelum nomina. Tanya: **không?** di ujung. D-M [nhà lớn].
+K: tempat purna-objek; waktu di akhir/awal [penekanan]. Contoh kanonik:
+*Tôi ăn cơm ở nhà hôm nay.* [Hôm nay tôi ăn cơm ở nhà.]

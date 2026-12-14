@@ -414,3 +414,10 @@ Contoh lengkap: ms "Ali membaca buku di perpustakaan" · zh "今天我在家吃�
 
 Selaras dgn POLA_TARGET mesin [zh = S-K-P-O · ja/ko = S-K-O-P · ms/ru =
 S-P-O-Pel-K] — hukum diuji `alat/uji_tahap5.py` & `uji_tahap3.py`.
+
+## Hukum detail JEPANG [operator, 2026-12-14]
+**S + は/が - K[ waktu+に · tempat+で/に ] - O + を - P [WAJIB di akhir]**
+= SOV. Konjugasi predikat: -masu [kini/akan] · -masen [negasi] ·
+-mashita [lampau] · -masendeshita. **Hukum M-D: penjelas SEBELUM nomina**
+[大きい家 · 私の本]. Subjek sering gugur. Tanya: **か** di akhir.
+Contoh: *私は今日家でご飯を食べます.*

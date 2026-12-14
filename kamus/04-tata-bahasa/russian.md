@@ -414,3 +414,12 @@ Contoh lengkap: ms "Ali membaca buku di perpustakaan" · zh "今天我在家吃�
 
 Selaras dgn POLA_TARGET mesin [zh = S-K-P-O · ja/ko = S-K-O-P · ms/ru =
 S-P-O-Pel-K] — hukum diuji `alat/uji_tahap5.py` & `uji_tahap3.py`.
+
+## Hukum detail RUSIA [operator, 2026-12-14]
+Standar S-P-O-K [SVO] tapi **urutan fleksibel** [kasus!]. S=Nominativus ·
+P terkonjugasi [tanpa 'to be' kini] · O=Akusativus · K=Preposisional.
+- Topic-Comment: info baru di AKHIR [Knigu chitayu ya = Sayalah pembacanya].
+- **Hukum M-D: sifat SEBELUM nomina + berkesesuaian gender/jumlah**
+  [Bolshoy dom] — KEBALIKAN SEA!
+- Negasi **ne** sebelum kata disangkal · tanya = intonasi, urutan sama.
+Contoh: *Ya chitayu knigu v biblioteke segodnya.*

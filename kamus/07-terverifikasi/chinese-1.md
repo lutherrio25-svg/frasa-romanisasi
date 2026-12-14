@@ -1,6 +1,6 @@
-# chinese — arti terverifikasi [kunci jawaban], bagian 1
+# chinese — bank kata bermakna (Arti kurasi), bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · MAKNA TUNGGAL.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|

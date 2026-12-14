@@ -59,3 +59,10 @@ DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
    *kopi panas*, bukan *panas kopi*.
 2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
    [kemarin · sedang · akan].
+
+## Hukum detail TETUN [operator, 2026-12-14]
+S-P-O-K [hampir identik Indonesia; minim imbuhan, tanpa konjugasi].
+Penanda waktu: **hela** [sedang] & **ona** [sudah] SETELAH verba/akhir ·
+**sei** [akan] SEBELUM verba. Negasi **la** sebelum verba; **la'ós** sebelum
+nomina. D-M [uma boot]. Contoh: *Ha'u han etu iha uma ohin.* [Ohin ha'u
+han etu iha uma.] Serapan Portugis [obrigadu, servisu] lumrah.

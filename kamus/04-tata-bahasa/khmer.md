@@ -60,3 +60,10 @@ DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
    *kopi panas*, bukan *panas kopi*.
 2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
    [kemarin · sedang · akan].
+
+## Hukum detail KHMER [operator, 2026-12-14]
+S-P-O-K [analitik non-tonal, tanpa konjugasi]. Penanda waktu: **kompung**
+[sedang] / **neung** [akan] sebelum verba · **haey** [sudah] di AKHIR.
+Negasi **min ... te** [pengapit predikat-objek] · tanya **te?** di ujung.
+Partikel sopan baat/chaah. D-M [pteah thom]. Contoh:
+*Knyom nyam bay nov pteah thngai nih.*

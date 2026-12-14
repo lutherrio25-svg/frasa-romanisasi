@@ -59,3 +59,9 @@ DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
    *kopi panas*, bukan *panas kopi*.
 2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
    [kemarin · sedang · akan].
+
+## Hukum detail LAO [operator, 2026-12-14]
+S-P-O-K [analitik tonal, mirip Thailand, tanpa konjugasi]. Penanda waktu:
+**kamlang** [sedang] / **si/ja** [akan] sebelum verba · **laeo** [sudah]
+di AKHIR. Negasi **bo** [ບໍ່] sebelum verba · tanya **bo?** di ujung.
+D-M [huean nyai]. Contoh: *Khony kin khao yu huean mue ni.*

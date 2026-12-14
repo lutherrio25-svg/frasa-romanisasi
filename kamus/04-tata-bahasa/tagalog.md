@@ -419,3 +419,12 @@ DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
    *kopi panas*, bukan *panas kopi*.
 2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
    [kemarin · sedang · akan].
+
+## Hukum detail FILIPINA [operator, 2026-12-14]
+P-S-O-K [VSO] — predikat DI DEPAN + penanda: S+**ang/si**, O+**ng/ni**,
+K+**sa/kay**. Contoh: *Kumakain ako ng kanin sa bahay.*
+- Pola alternatif S-P-O-K dengan partikel **ay** [formal/kaku].
+- Aspek lewat afiks: kain [dasar] · kumain [lampau] · kumakain [kini] ·
+  kakain [akan].
+- Sifat: linker **-ng/na** [Malaking bahay / Bahay na malaki].
+- Negasi **hindi** di awal sebelum predikat.

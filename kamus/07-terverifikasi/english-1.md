@@ -1,6 +1,6 @@
-# english — arti terverifikasi [kunci jawaban], bagian 1
+# english — bank kata bermakna (Arti kurasi), bagian 1
 
-> Format `| № | Kata | Romanisasi | Arti | Frek |` · MAKNA TUNGGAL.
+> Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -727,14 +727,14 @@
 | 721 | not | not | bukan, tidak | 23 |
 | 722 | nouveau | nouveau | baru | 25607 |
 | 723 | now | now | sekarang | 71 |
-| 724 | nü | nü | baru | 214121 |
-| 725 | nuggety | nuggety | pendek | 252009 |
-| 726 | number | number | nomor | 207 |
-| 727 | number one | number one | hitam | 999999 |
-| 728 | number two | number two | putih | 999999 |
-| 729 | nurse | nurse | perawat | 3544 |
-| 730 | nycti- | nycti- | malam | 999999 |
-| 731 | nyem | nyem | nama | 999999 |
+| 724 | nuggety | nuggety | pendek | 252009 |
+| 725 | number | number | nomor | 207 |
+| 726 | number one | number one | hitam | 999999 |
+| 727 | number two | number two | putih | 999999 |
+| 728 | nurse | nurse | perawat | 3544 |
+| 729 | nycti- | nycti- | malam | 999999 |
+| 730 | nyem | nyem | nama | 999999 |
+| 731 | nü | nü | baru | 214121 |
 | 732 | occasional furniture | occasional furniture | kecil | 999999 |
 | 733 | octa- | octa- | delapan | 999999 |
 | 734 | octo- | octo- | delapan | 999999 |
@@ -1285,3 +1285,12 @@
 | 1279 | zed | zed | tidur | 27437 |
 | 1280 | zee | zee | tidur | 22933 |
 | 1281 | zzzs | zzzs | tidur | 999999 |
+| 1282 | ⠐⠅ | ⠐⠅ | tahu | 999999 |
+| 1283 | ⠐⠋ | ⠐⠋ | ayah | 999999 |
+| 1284 | ⠐⠍ | ⠐⠍ | ibu | 999999 |
+| 1285 | ⠐⠕ | ⠐⠕ | satu | 999999 |
+| 1286 | ⠐⠙ | ⠐⠙ | hari | 999999 |
+| 1287 | ⠐⠝ | ⠐⠝ | nama | 999999 |
+| 1288 | ⠐⠱ | ⠐⠱ | di mana | 999999 |
+| 1289 | ⠛⠙ | ⠛⠙ | baik | 999999 |
+| 1290 | ⠸⠍ | ⠸⠍ | banyak | 999999 |

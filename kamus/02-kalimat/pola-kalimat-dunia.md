@@ -202,3 +202,69 @@ Unsur: S [pronomina sopan: ผม lk / ฉัน pr] · P [verba/adjektiva] · O
 2. Hukum D-M: sifat purna-nomina — บ้านใหญ่ = rumah besar; น้ำร้อน = air panas.
 3. Negasi: **ไม่** tepat sebelum verba/adjektiva — *Phom mai kin khao.*
 4. Tanya: partikel **ไหม** di UJUNG tanpa mengubah urutan — *Khun kin khao mai?*
+
+## Hukum detail VIETNAM [operator, 2026-12-14]
+S-P-O-K [analitik, tanpa konjugasi]. Penanda waktu DI DEPAN verba: sudah
+**đã** · sedang **đang** · akan **sẽ**. Negasi **không** sebelum verba;
+**không phải là** sebelum nomina. Tanya: **không?** di ujung. D-M [nhà lớn].
+K: tempat purna-objek; waktu di akhir/awal [penekanan]. Contoh kanonik:
+*Tôi ăn cơm ở nhà hôm nay.* [Hôm nay tôi ăn cơm ở nhà.]
+
+## Hukum detail TETUN [operator, 2026-12-14]
+S-P-O-K [hampir identik Indonesia; minim imbuhan, tanpa konjugasi].
+Penanda waktu: **hela** [sedang] & **ona** [sudah] SETELAH verba/akhir ·
+**sei** [akan] SEBELUM verba. Negasi **la** sebelum verba; **la'ós** sebelum
+nomina. D-M [uma boot]. Contoh: *Ha'u han etu iha uma ohin.* [Ohin ha'u
+han etu iha uma.] Serapan Portugis [obrigadu, servisu] lumrah.
+
+## Hukum detail FILIPINA [operator, 2026-12-14]
+P-S-O-K [VSO] — predikat DI DEPAN + penanda: S+**ang/si**, O+**ng/ni**,
+K+**sa/kay**. Contoh: *Kumakain ako ng kanin sa bahay.*
+- Pola alternatif S-P-O-K dengan partikel **ay** [formal/kaku].
+- Aspek lewat afiks: kain [dasar] · kumain [lampau] · kumakain [kini] ·
+  kakain [akan].
+- Sifat: linker **-ng/na** [Malaking bahay / Bahay na malaki].
+- Negasi **hindi** di awal sebelum predikat.
+
+## Hukum detail LAO [operator, 2026-12-14]
+S-P-O-K [analitik tonal, mirip Thailand, tanpa konjugasi]. Penanda waktu:
+**kamlang** [sedang] / **si/ja** [akan] sebelum verba · **laeo** [sudah]
+di AKHIR. Negasi **bo** [ບໍ່] sebelum verba · tanya **bo?** di ujung.
+D-M [huean nyai]. Contoh: *Khony kin khao yu huean mue ni.*
+
+## Hukum detail KHMER [operator, 2026-12-14]
+S-P-O-K [analitik non-tonal, tanpa konjugasi]. Penanda waktu: **kompung**
+[sedang] / **neung** [akan] sebelum verba · **haey** [sudah] di AKHIR.
+Negasi **min ... te** [pengapit predikat-objek] · tanya **te?** di ujung.
+Partikel sopan baat/chaah. D-M [pteah thom]. Contoh:
+*Knyom nyam bay nov pteah thngai nih.*
+
+## Hukum detail RUSIA [operator, 2026-12-14]
+Standar S-P-O-K [SVO] tapi **urutan fleksibel** [kasus!]. S=Nominativus ·
+P terkonjugasi [tanpa 'to be' kini] · O=Akusativus · K=Preposisional.
+- Topic-Comment: info baru di AKHIR [Knigu chitayu ya = Sayalah pembacanya].
+- **Hukum M-D: sifat SEBELUM nomina + berkesesuaian gender/jumlah**
+  [Bolshoy dom] — KEBALIKAN SEA!
+- Negasi **ne** sebelum kata disangkal · tanya = intonasi, urutan sama.
+Contoh: *Ya chitayu knigu v biblioteke segodnya.*
+
+## Hukum detail MANDARIN [operator, 2026-12-14]
+**S - Waktu - Tempat - P - O** [aturan K ketat: waktu & tempat SEBELUM
+predikat; kesalahan umum = meniru posisi Indonesia]. Sifat = predikat
+dgn **很** [hěn] pendahulu; 'adalah/shì' jarang utk predikat adjektiva.
+Contoh: *我今天在家吃饭* [Wǒ jīntiān zài jiā chī fàn].
+
+## Hukum detail JEPANG [operator, 2026-12-14]
+**S + は/が - K[ waktu+に · tempat+で/に ] - O + を - P [WAJIB di akhir]**
+= SOV. Konjugasi predikat: -masu [kini/akan] · -masen [negasi] ·
+-mashita [lampau] · -masendeshita. **Hukum M-D: penjelas SEBELUM nomina**
+[大きい家 · 私の本]. Subjek sering gugur. Tanya: **か** di akhir.
+Contoh: *私は今日家でご飯を食べます.*
+
+## Hukum detail KOREA [operator, 2026-12-14]
+**S + 은/는|이/가 - K[ waktu+에 · tempat+에서/에 ] - O + 을/를 - P
+[WAJIB di akhir]** = SOV [kembar Jepang]. Konjugasi: 먹어요 [kini] ·
+먹었어요 [lampau] · 먹을 거예요 [akan]. Sifat = predikat [크다 langsung].
+**Hukum M-D** [큰 집]. Negasi **안** sebelum predikat. Tanya: intonasi
+[atau -ㅂ니까 utk formal].
+Contoh: *저는 오늘 집에서 밥을 먹어요.*

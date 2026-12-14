@@ -1225,7 +1225,7 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
             kata.insert(0, kata.pop(j))
             break
     return (_rapikan_th(kata, apakah_tanya=apakah_tanya) if target == "th" else
-            (_rapikan_en(kata) if target == "en" else (_rapikan_my(kata) if target == "my" else kata)))   # hukum target [en: MPT+to-be · my: K waktu-tempat + akhiran tal/mal]
+            (_rapikan_en(kata) if target == "en" else (_rapikan_my(kata) if target == "my" else _rapikan_dunia(kata, target, apakah_tanya))))   # hukum target [en: MPT+to-be · my: K waktu-tempat + akhiran tal/mal]
 
 
 VERBA_ID = {"minum", "makan", "pergi", "datang", "tidur", "bekerja", "belajar",
@@ -1382,6 +1382,61 @@ def _rapikan_th(slots, apakah_tanya=False):
     return out
 
 
+
+_TANYA_AKHIR = {"ja": "か", "vi": "không", "lo": "ບໍ່", "km": "ទេ",
+                "zh": "吗", "tet": "", "tl": "", "ru": "", "ko": "", "id": "", "en": "", "ms": "", "th": "", "my": ""}
+_SUDAH_AKHIR = {"tet": "ona", "km": "haey", "lo": "laeo"}
+_MD_DEPAN = {"ru", "ja", "ko"}     # hukum M-D: penjelas SEBELUM nomina
+
+
+def _rapikan_dunia(slots, target, apakah_tanya=False):
+    """Matriks aturan lintas bahasa [hukum operator 2026-12-14]:
+    partikel tanya di ujung · penanda 'sudah' ke akhir [tet/km/lo] ·
+    hukum M-D [ru/ja/ko: sifat sebelum nomina] · negasi filipina ke depan."""
+    if not slots:
+        return slots
+    # M-D: tukar (sifat, nomina) -> (nomina, sifat)? TIDAK — hukum M-D =
+    # penjelas SEBELUM nomina, jadi (sifat, nomina) sudah benar utk ru/ja/ko;
+    # sumber Indonesia 'rumah besar' = (nomina, sifat) -> TUKAR
+    if target in _MD_DEPAN:
+        out, i = [], 0
+        while i < len(slots):
+            if (slots[i][0] in ("kata benda", "lainnya") and i + 1 < len(slots)
+                    and slots[i + 1][0] == "kata sifat"):
+                out.append(slots[i + 1])
+                out.append(slots[i])
+                i += 2
+            else:
+                out.append(slots[i])
+                i += 1
+        slots = out
+    # penanda 'sudah' ke akhir
+    akhir = _SUDAH_AKHIR.get(target)
+    if target == "tet":
+        # hukum tet: penanda 'sudah' = 'ona' di akhir; kata sumber 'sudah'
+        # yg tak terpetakan jangan dibiarkan menggantung di tengah
+        slots = [(s[0], "ona") if s[1].strip() in ("sudah", "telah", "ona") else s
+                 for s in slots]
+    if akhir:
+        out, tunda = [], None
+        for s in slots:
+            if s[1].strip() == akhir:
+                tunda = (s[0], akhir)
+            else:
+                out.append(s)
+        if tunda:
+            out.append(tunda)
+        slots = out
+    # negasi filipina [hindi] ke depan
+    if target == "tl":
+        neg = [s for s in slots if s[0] == "negasi"]
+        slots = neg + [s for s in slots if s[0] != "negasi"]
+    # partikel tanya
+    if apakah_tanya and _TANYA_AKHIR.get(target):
+        slots = slots + [("partikel tanya", _TANYA_AKHIR[target])]
+    return slots
+
+
 def _dari_id(teks, target):
     """Terjemah Indonesia -> bahasa target [matriks 14x14]: kelas tutup +
     bank terbalik + frasa; peran S/P/O/K dari POS Indonesia lalu dirakit
@@ -1395,7 +1450,13 @@ def _dari_id(teks, target):
     kata = []
     for w in toks:
         kw = norm(w)
-        gol = next(iter(pos_id.get(kw, ())), None)
+        # gol prioritas TETAP [hukum windows-script-authoring #5: next(iter(set))
+        # nondeterministik — hash randomization mengacak pilihan gol!]
+        _POS = pos_id.get(kw, ())
+        gol = (next((x for x in ("kata kerja", "kata sifat", "kata benda",
+                                "kata keterangan", "kata ganti", "kata depan",
+                                "partikel", "negasi", "kata bilangan",
+                                "kata seru", "lainnya") if x in _POS), None))
         if kw in VERBA_ID:
             gol = "kata kerja"
         if kw in kelas:

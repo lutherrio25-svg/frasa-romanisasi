@@ -335,3 +335,11 @@ Contoh lengkap: ms "Ali membaca buku di perpustakaan" · zh "今天我在家吃�
 
 Selaras dgn POLA_TARGET mesin [zh = S-K-P-O · ja/ko = S-K-O-P · ms/ru =
 S-P-O-Pel-K] — hukum diuji `alat/uji_tahap5.py` & `uji_tahap3.py`.
+
+## Hukum detail KOREA [operator, 2026-12-14]
+**S + 은/는|이/가 - K[ waktu+에 · tempat+에서/에 ] - O + 을/를 - P
+[WAJIB di akhir]** = SOV [kembar Jepang]. Konjugasi: 먹어요 [kini] ·
+먹었어요 [lampau] · 먹을 거예요 [akan]. Sifat = predikat [크다 langsung].
+**Hukum M-D** [큰 집]. Negasi **안** sebelum predikat. Tanya: intonasi
+[atau -ㅂ니까 utk formal].
+Contoh: *저는 오늘 집에서 밥을 먹어요.*
