@@ -396,3 +396,21 @@ pronomina `ты/вы` = akrab/hormat · partikel `бы`,`же`,`ли`.
 - ✅ POS Swadesh + partikel + ragam (2026-12-10)
 - ⏳ **Perluasan POS** untuk bank kata (Wiktionary kategori POS + tagger offline ja/zh/th) → menyusul
 - ⏳ Kalimat terklasifikasi per pola → menyusul
+
+
+## Hukum pola 5 bahasa [operator, 2026-12-15] — melengkapi Indonesia & Inggris
+
+| Bahasa | Pola dasar | Ciri khas | Contoh "Saya makan nasi" |
+|---|---|---|---|
+| **Malaysia** | S-P-O-K (SVO) | identik dengan Indonesia | Saya (S) makan (P) nasi (O). |
+| **Cina** | S-Waktu-Tempat-P-O | waktu & tempat SEBELUM kata kerja | 今天我在家吃饭 |
+| **Rusia** | S-P-O-K (SVO) | urutan fleksibel [kasus] | Я ем рис |
+| **Jepang** | S-Topik-K-O-P (SOV) | **verba wajib di akhir** + partikel wa/ga/o/ni/de | 私はご飯を食べます |
+| **Korea** | S-Partikel-K-O-P (SOV) | verba di akhir + partikel eun/neun, i/ga, eul/reul, eseo | 저는 밥을 먹습니다 |
+
+Contoh lengkap: ms "Ali membaca buku di perpustakaan" · zh "今天我在家吃饭"
+[tempat/waktu mendahului P] · ru "Я читаю книгу в библиотеке" · ja
+"私は図書館で本を読みます" · ko "저는 도서관에서 책을 읽습니다".
+
+Selaras dgn POLA_TARGET mesin [zh = S-K-P-O · ja/ko = S-K-O-P · ms/ru =
+S-P-O-Pel-K] — hukum diuji `alat/uji_tahap5.py` & `uji_tahap3.py`.

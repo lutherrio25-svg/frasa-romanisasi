@@ -94,3 +94,4 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 68 | saya memberi nasi | saya memberi nasi | contoh pola turunan mesin [dari 01] |
 | 69 | saya membawa air | saya membawa air | contoh pola turunan mesin [dari 01] |
 | 70 | saya membawa nasi | saya membawa nasi | contoh pola turunan mesin [dari 01] |
+| 71 | saya sangat suka apel dari toko itu | saya sangat suka apel dari toko itu | contoh pola S-P-O-K [operator 2026-12-15: S=saya · P=sangat suka · O=apel · K=dari toko itu] |

@@ -396,3 +396,25 @@ phrasal verb + partikel (`up`,`out`) = pola verba majemuk.
 - ✅ POS Swadesh + partikel + ragam (2026-12-10)
 - ⏳ **Perluasan POS** untuk bank kata (Wiktionary kategori POS + tagger offline ja/zh/th) → menyusul
 - ⏳ Kalimat terklasifikasi per pola → menyusul
+
+
+## Hukum pola kalimat BAHASA INGGRIS [operator, 2026-12-15]
+
+Padanan SPOK Indonesia = **SVO** → **SVO-MPT** [Manner · Place · Time] →
+umum **SVOCA** [Subject · Verb · Object · Complement · Adverbial].
+
+Unsur: **S** pelaku [nomina/pronomina] · **V** WAJIB ada [padanan Predikat] ·
+**O** penerima tindakan · **C** pelengkap [setelah linking verb is/am/are/seem] ·
+**A** keterangan berurutan **Cara → Tempat → Waktu**.
+
+5 pola dasar:
+1. S+V — *She sleeps.* [Dia tidur.]
+2. S+V+O — *I drink coffee.* [Saya minum kopi.]
+3. S+V+C — *He is a doctor.* [Dia adalah seorang dokter.]
+4. S+V+IO+DO — *Mom gave me a book.* [Ibu memberi saya sebuah buku.]
+5. S+V+O+A — *They played football happily in the park yesterday.*
+   [Mereka bermain sepak bola dengan gembira di taman kemarin.]
+
+Perbedaan penting dgn SPOK Indonesia:
+- **Verb wajib** — tanpa aktivitas pun ditambah `to be`: "Saya lapar" -> "I am hungry".
+- **Urutan keterangan majemuk: Cara - Tempat - Waktu (MPT)**.

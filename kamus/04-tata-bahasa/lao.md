@@ -36,3 +36,26 @@
 |---|---|---|---|---|---|---|---|---|---|
 | ໜຶ່ງ | ສອງ | ສາມ | ສີ່ | ຫ້າ | ຫົກ | ເຈັດ | ແປດ | ເກົ້າ | ສິບ |
 
+
+
+## Hukum pola kalimat ASIA TENGGARA — 11 negara [operator, 2026-12-15]
+
+**S-P-O-K (SVO) — 9 negara** [sama dgn Indonesia]: Indonesia · Malaysia ·
+Brunei · Singapura [kecuali Tamil] · Timor-Leste [Tetun] · Thailand · Laos ·
+Kamboja · Vietnam. Contoh "Saya makan nasi di rumah":
+- th: *Phom kin khao thi ban* · lo: *Khony kin khao yu huean* ·
+  km: *Knyom nyam bay nov pteah* · vi: *Tôi ăn cơm ở nhà* ·
+  tet: *Ha'u han etu iha uma*
+
+**P-S-O-K (VSO/VOS) — 1 negara**: Filipina [Tagalog] + penanda ang/ng/sa —
+*Kumakain ako ng kanin sa bahay.* [Makan saya nasi di rumah.]
+
+**S-K-O-P (SOV) — 1 negara**: Myanmar [Burma] + Tamil Singapura — predikat
+DI AKHIR + partikel purna-nomina [mirip Jepang/Korea] —
+*Kya-naw ein-hma hta-min sar-par-tal.* [Saya di rumah nasi makan.]
+
+**Dua ciri umum SEA:**
+1. **Hukum D-M**: kata sifat SETELAH kata benda [kecuali Mandarin & Tamil]:
+   *kopi panas*, bukan *panas kopi*.
+2. **Efisiensi waktu**: verba TIDAK berkonjugasi — waktu lewat keterangan
+   [kemarin · sedang · akan].

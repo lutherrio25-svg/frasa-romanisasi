@@ -46,7 +46,8 @@ POLA_TARGET = {
     "ms": ("S", "P", "O", "Pel", "K"), "vi": ("S", "P", "O", "Pel", "K"),
     "ru": ("S", "P", "O", "Pel", "K"), "th": ("S", "P", "O", "Pel", "K"),
     "km": ("S", "P", "O", "Pel", "K"), "lo": ("S", "P", "O", "Pel", "K"),
-    "my": ("S", "P", "O", "Pel", "K"), "tet": ("S", "P", "O", "Pel", "K"),
+    "my": ("S", "K", "O", "Pel", "P"), "tet": ("S", "P", "O", "Pel", "K"),
+    # my = SOV [hukum operator 2026-12-15: predikat DI AKHIR, partikel purna-nomina]
     "ja": ("S", "K", "O", "Pel", "P"), "ko": ("S", "K", "O", "Pel", "P"),
     "zh": ("S", "K", "P", "O", "Pel"), "tl": ("P", "S", "O", "Pel", "K"),
 }
@@ -1223,7 +1224,7 @@ def _reorder(kode, kata, target="id"):
         if x[1].lower() in tanya and j > 0:
             kata.insert(0, kata.pop(j))
             break
-    return kata
+    return _rapikan_en(kata) if target == "en" else kata
 
 
 VERBA_ID = {"minum", "makan", "pergi", "datang", "tidur", "bekerja", "belajar",
@@ -1289,6 +1290,46 @@ def _balik_kelas(target):
     return h
 
 
+def _kelas_k_en(w):
+    """Klasifikasi keterangan Inggris utk urutan MPT [hukum operator
+    2026-12-15: Manner -> Place -> Time]. 0=Cara 1=Tempat 2=Waktu."""
+    s = w.lower()
+    if re.search(r"\b(yesterday|today|tonight|tomorrow|morning|evening|night|week|month|year|hour|\d+)\b", s):
+        return 2
+    if re.match(r"^(at|in|on|from|to|into|near|over|under|across)\b", s) or " shop" in s or " park" in s:
+        return 1
+    return 0
+
+
+def _rapikan_en(slots):
+    """Rakit ulang menurut hukum pola Inggris [operator 2026-12-15]:
+    1) K majemuk -> urut MPT [Manner-Cara, Place-Tempat, Time-Waktu]
+    2) Verb WAJIB: bila tak ada 'kata kerja', sisip to-be setelah subjek
+       [I am · he/she/it is · else are] — 'Saya lapar' -> 'I am hungry'."""
+    if not slots:
+        return slots
+    # 1) MPT: kumpulkan K [gol 'kata keterangan'] dan kelompokkan berurutan
+    k_idx = [i for i, s in enumerate(slots) if s[0] == "kata keterangan"]
+    if len(k_idx) > 1:
+        k_items = sorted(((slots[i][1], _kelas_k_en(slots[i][1])) for i in k_idx),
+                         key=lambda x: x[1])
+        out, ki = [], 0
+        for i, s in enumerate(slots):
+            if i in k_idx:
+                out.append(("kata keterangan", k_items[ki][0]))
+                ki += 1
+            else:
+                out.append(s)
+        slots = out
+    # 2) to-be insertion
+    if not any(s[0] == "kata kerja" for s in slots):
+        subj = slots[0][1].lower() if slots else ""
+        be = "is" if subj in ("he", "she", "it", "this", "that") else ("am" if subj == "i" else "are")
+        # sisipkan setelah slot pertama [subjek]
+        slots = [slots[0], ("kata kerja", be)] + slots[1:]
+    return slots
+
+
 def _dari_id(teks, target):
     """Terjemah Indonesia -> bahasa target [matriks 14x14]: kelas tutup +
     bank terbalik + frasa; peran S/P/O/K dari POS Indonesia lalu dirakit
@@ -1316,6 +1357,8 @@ def _dari_id(teks, target):
         else:
             kata.append((gol or "lainnya", w))    # nama = utuh
     hasil = _reorder("id", kata, target)
+    if target == "en":
+        hasil = _rapikan_en(hasil)          # MPT + to-be [hukum 2026-12-15]
     keluar = " ".join(x[1] for x in hasil if x[1])
     if target == "en":
         keluar = _poles_en(keluar)
