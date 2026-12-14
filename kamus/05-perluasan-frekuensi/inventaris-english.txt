@@ -1,4 +1,5 @@
 the	1
+thou	2
 to	2
 and	3
 of	4
@@ -25,12 +26,15 @@ not	23
 by	24
 but	25
 from	26
+great	27
 my	27
 or	28
+broad	29
 we	29
 an	30
 your	31
 all	32
+little	32
 so	33
 his	34
 they	35
@@ -42,9 +46,12 @@ just	40
 like	41
 about	42
 up	43
+beast	44
 out	44
 what	45
+fowl	46
 has	46
+hound	47
 when	47
 more	48
 do	49
@@ -57,10 +64,13 @@ their	55
 there	56
 her	57
 which	58
+blossom	59
 time	59
 get	60
 been	61
+hide	62
 would	62
+flesh	63
 she	63
 new	64
 people	65
@@ -95,6 +105,7 @@ these	93
 want	94
 because	95
 go	96
+throw up	97
 well	97
 said	98
 way	99
@@ -127,14 +138,16 @@ got	125
 many	126
 never	127
 those	128
+grasp	129
 life	129
 say	130
 world	131
 down	132
-great	133
+drag	134
 through	134
 you're	135
 last	136
+bind	137
 that's	137
 while	138
 best	139
@@ -154,16 +167,17 @@ every	152
 am	153
 come	154
 part	155
+rock	156
 state	156
 three	157
 around	158
 between	159
 always	160
 better	161
+mist	161
 find	162
 help	163
 high	164
-little	165
 old	166
 since	167
 another	168
@@ -186,6 +200,7 @@ without	184
 against	185
 didn't	186
 end	187
+filthy	188
 found	188
 must	189
 show	190
@@ -959,7 +974,6 @@ places	957
 respect	958
 response	959
 river	960
-rock	961
 shall	962
 speak	963
 specific	964
@@ -2715,7 +2729,6 @@ exciting	2713
 expansion	2714
 he'll	2715
 heavily	2716
-hide	2717
 incident	2718
 irish	2719
 linked	2720
@@ -2740,7 +2753,6 @@ ages	2738
 anniversary	2739
 attractive	2740
 bike	2741
-broad	2742
 burn	2743
 cake	2744
 causing	2745
@@ -4238,7 +4250,6 @@ accounting	4236
 alien	4237
 attacking	4238
 awkward	4239
-beast	4240
 beef	4241
 candy	4242
 carrier	4243
@@ -4258,7 +4269,6 @@ derived	4256
 dialogue	4257
 disabled	4258
 distinct	4259
-drag	4260
 educated	4261
 eligible	4262
 estimate	4263
@@ -5001,7 +5011,6 @@ dose	4999
 eighth	5000
 experiments	5001
 fa	5002
-flesh	5003
 flip	5004
 forty	5005
 generous	5006
@@ -7258,7 +7267,6 @@ frustration	7256
 geographic	7257
 glenn	7258
 grande	7259
-grasp	7260
 handy	7261
 hardcore	7262
 harmful	7263
@@ -9346,7 +9354,6 @@ evolve	9344
 explode	9345
 extraction	9346
 fatty	9347
-filthy	9348
 fletcher	9349
 flush	9350
 font	9351
@@ -10050,7 +10057,6 @@ atoms	10048
 attach	10049
 awaiting	10050
 bayern	10051
-bind	10052
 blessings	10053
 blu	10054
 bluetooth	10055
@@ -11422,7 +11428,6 @@ mattress	11422
 meredith	11423
 merged	11424
 merits	11425
-mist	11426
 mole	11427
 molecule	11428
 monarchy	11429
@@ -12199,7 +12204,6 @@ barbecue	12199
 beforehand	12200
 bipolar	12201
 bladder	12202
-blossom	12203
 body's	12204
 bolts	12205
 bombed	12206
@@ -15986,7 +15990,6 @@ hopping	15987
 horrendous	15988
 horrified	15989
 hostel	15990
-hound	15991
 hugged	15992
 illegitimate	15993
 illicit	15994
@@ -27875,7 +27878,6 @@ femur	27888
 ferrer	27889
 fluctuating	27890
 fong	27891
-fowl	27892
 foxy	27893
 franken	27894
 freckles	27895
@@ -299451,6 +299453,11 @@ $hit	999999
 +1	999999
 +1s	999999
 +2	999999
+-andry	999999
+-ja	999999
+-ling	999999
+-ope	999999
+-phyll	999999
 .22	999999
 .22s	999999
 .357	999999
@@ -1158602,7 +1158609,6 @@ Thottams	999999
 thottery	999999
 thotties	999999
 thottish	999999
-thou	999999
 thoubs	999999
 Thoudam	999999
 thoued	999999
@@ -1160158,7 +1160164,6 @@ throw to the wolves	999999
 throw together	999999
 throw true	999999
 throw under the bus	999999
-throw up	999999
 throw up a brick	999999
 throw up one's hands	999999
 throw up the sponge	999999

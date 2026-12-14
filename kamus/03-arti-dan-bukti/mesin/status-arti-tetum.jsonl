@@ -296,6 +296,7 @@
 {"kata": "no", "frek": 204, "status": "TERVERIFIKASI"}
 {"kata": "tanba", "frek": 206, "status": "TERVERIFIKASI"}
 {"kata": "naran", "frek": 207, "status": "TERVERIFIKASI"}
+{"kata": "-hun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "aan", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "aas", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "aat", "frek": 999999, "status": "TERVERIFIKASI"}

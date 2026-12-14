@@ -154,8 +154,6 @@
 | 147 | ~에 대한 | ~e daehan | tentang | 999999 |
 | 148 | ~에 대해 | ~e daehae | tentang | 999999 |
 | 149 | –당하다 | –danghada | ada | 999999 |
-| 150 | 「 | 「 | tanda petik | 999999 |
-| 151 | 」 | 」 | tanda petik | 999999 |
 | 152 | 가 | ga | wangsa | 10 |
 | 153 | 가가속도 | gagasokdo | sentakan | 999999 |
 | 154 | 가가우지아 | gagaujia | gagauzia | 999999 |

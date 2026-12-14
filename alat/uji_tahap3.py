@@ -6,6 +6,7 @@
   P3 PARTIKEL — penanda struktural sumber [は/を/는/은/သည်/...] tak boleh bocor
 Kasus: kalimat 02 nyata + kalimat kanonik operator ['dia kerja di tokyo' dll]."""
 import io, os, re, sys, json, unicodedata
+import sys
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 sys.path.insert(0, os.path.join(R, "mesin"))
@@ -187,3 +188,12 @@ for nama, kode in NAMA.items():
 print("P3: %d/%d tanpa kebocoran partikel" % (p3_ok, p3_tot))
 if gagal3[:5]:
     print("   contoh bocor:", gagal3[:5])
+
+
+# ===== KONTRAK EXIT [diperbarui 2026-12-15]: lantai historis =====
+# P1 >= 53 [baseline 54] · P2 >= 185 [baseline 187, noise sampling] ·
+# P3 HARUS 120/120 [hukum kaku: nol kebocoran partikel]
+if __name__ == "__main__":
+    ok = (p1_ok >= 53 and p2_ok >= 185 and p3_ok == p3_tot)
+    print("KONTRAK:", "OK" if ok else "DI BAWAH LANTAI -> exit 1")
+    sys.exit(0 if ok else 1)

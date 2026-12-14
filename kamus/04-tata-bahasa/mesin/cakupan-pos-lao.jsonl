@@ -55,6 +55,7 @@
 {"kata": "umur", "frek": 1, "pos": false, "label": false}
 {"kata": "umurnya", "frek": 1, "pos": false, "label": false}
 {"kata": "untuk", "frek": 1, "pos": false, "label": false}
+{"kata": "ກູ", "frek": 1, "pos": true, "label": false}
 {"kata": "ກປ", "frek": 1, "pos": false, "label": false}
 {"kata": "ຄ", "frek": 1, "pos": true, "label": false}
 {"kata": "ດເຂ", "frek": 1, "pos": false, "label": false}
@@ -167,50 +168,94 @@
 {"kata": "ສະບາຍດ", "frek": 5, "pos": true, "label": false}
 {"kata": "ຮ", "frek": 5, "pos": true, "label": false}
 {"kata": "ງ", "frek": 6, "pos": true, "label": false}
-{"kata": "ກ", "frek": 8, "pos": true, "label": false}
 {"kata": "ບ່ອນນີ້", "frek": 9, "pos": true, "label": false}
 {"kata": "ບ່ອນນັ້ນ", "frek": 10, "pos": true, "label": false}
 {"kata": "ເຈ", "frek": 11, "pos": false, "label": false}
 {"kata": "ອີ່ຫຍັງ", "frek": 12, "pos": true, "label": false}
 {"kata": "ຢູ່ໃສ", "frek": 13, "pos": true, "label": false}
+{"kata": "ໃສ", "frek": 13, "pos": true, "label": false}
 {"kata": "ຍາມໃດ", "frek": 14, "pos": true, "label": false}
 {"kata": "ເມື່ອໃດ", "frek": 14, "pos": true, "label": false}
 {"kata": "ຈັ່ງໃດ", "frek": 15, "pos": true, "label": false}
+{"kata": "ທັງຫມົດ", "frek": 17, "pos": true, "label": false}
 {"kata": "ຂ", "frek": 20, "pos": true, "label": false}
 {"kata": "ຫນັກ", "frek": 31, "pos": true, "label": false}
+{"kata": "ເມຍ", "frek": 40, "pos": true, "label": false}
+{"kata": "ຜົວ", "frek": 41, "pos": true, "label": false}
+{"kata": "ສັດ", "frek": 44, "pos": true, "label": false}
 {"kata": "ເມັ່ນ", "frek": 48, "pos": true, "label": true}
 {"kata": "ເຫົາ", "frek": 48, "pos": true, "label": false}
 {"kata": "ຫນອນ", "frek": 50, "pos": true, "label": false}
 {"kata": "ດົງ", "frek": 52, "pos": true, "label": false}
+{"kata": "ໄມ້", "frek": 53, "pos": true, "label": false}
 {"kata": "ເມັດ", "frek": 55, "pos": true, "label": false}
+{"kata": "ກາບ", "frek": 58, "pos": true, "label": false}
 {"kata": "ເປືອກ", "frek": 58, "pos": true, "label": false}
+{"kata": "ດອກ", "frek": 59, "pos": true, "label": false}
+{"kata": "ສາຍ", "frek": 61, "pos": true, "label": false}
+{"kata": "ເຊືອກ", "frek": 61, "pos": true, "label": false}
 {"kata": "ຫນັງ", "frek": 62, "pos": true, "label": false}
+{"kata": "ເນຶ້ອ", "frek": 63, "pos": true, "label": false}
+{"kata": "ໄຂ່", "frek": 67, "pos": true, "label": false}
+{"kata": "ຫາງ", "frek": 69, "pos": true, "label": false}
+{"kata": "ຂົນ", "frek": 70, "pos": true, "label": false}
+{"kata": "ຜົມ", "frek": 71, "pos": true, "label": false}
+{"kata": "ແຂ້ວ", "frek": 77, "pos": true, "label": false}
+{"kata": "ລີ້ນ", "frek": 78, "pos": true, "label": false}
+{"kata": "ເລັບ", "frek": 79, "pos": true, "label": false}
+{"kata": "ຂາ", "frek": 81, "pos": true, "label": false}
+{"kata": "ເຂົ່າ", "frek": 82, "pos": true, "label": true}
+{"kata": "ປີກ", "frek": 84, "pos": true, "label": false}
 {"kata": "ໂພ່ນ", "frek": 85, "pos": true, "label": false}
+{"kata": "ໄສ້", "frek": 86, "pos": true, "label": false}
+{"kata": "ນົມ", "frek": 89, "pos": true, "label": false}
+{"kata": "ຕັບ", "frek": 91, "pos": true, "label": false}
 {"kata": "ກັດ", "frek": 94, "pos": true, "label": false}
 {"kata": "ດູດ", "frek": 95, "pos": true, "label": false}
 {"kata": "ຄາຍ", "frek": 96, "pos": true, "label": false}
 {"kata": "ຖົ່ມ", "frek": 96, "pos": true, "label": false}
+{"kata": "ເປົ່າ", "frek": 98, "pos": true, "label": false}
 {"kata": "ຫາຽໃຈ", "frek": 99, "pos": true, "label": false}
 {"kata": "ຄຶດ", "frek": 104, "pos": true, "label": false}
+{"kata": "ຢ້ານ", "frek": 106, "pos": true, "label": false}
+{"kata": "ລ່າ", "frek": 112, "pos": true, "label": true}
+{"kata": "ຕັດ", "frek": 114, "pos": true, "label": false}
 {"kata": "ຜ່າ", "frek": 115, "pos": true, "label": false}
 {"kata": "ສຽບ", "frek": 116, "pos": true, "label": false}
 {"kata": "ແທງ", "frek": 116, "pos": true, "label": false}
 {"kata": "ເກົາ", "frek": 117, "pos": true, "label": false}
 {"kata": "ຂຸດ", "frek": 118, "pos": true, "label": false}
 {"kata": "ລອຍ", "frek": 119, "pos": true, "label": false}
+{"kata": "ບິນ", "frek": 120, "pos": true, "label": true}
+{"kata": "ຍ່າງ", "frek": 121, "pos": true, "label": false}
+{"kata": "ນັ່ງ", "frek": 124, "pos": true, "label": false}
+{"kata": "ຢືນ", "frek": 125, "pos": true, "label": false}
 {"kata": "ຫັນ", "frek": 126, "pos": true, "label": false}
 {"kata": "ຈັບ", "frek": 129, "pos": true, "label": false}
 {"kata": "ຄັ້ນ", "frek": 130, "pos": true, "label": false}
 {"kata": "ຖູ", "frek": 131, "pos": true, "label": false}
+{"kata": "ລ້າງ", "frek": 132, "pos": true, "label": false}
+{"kata": "ເຊັດ", "frek": 133, "pos": true, "label": false}
 {"kata": "ຊຸກ", "frek": 135, "pos": true, "label": false}
 {"kata": "ແກວ່ງ", "frek": 136, "pos": true, "label": false}
+{"kata": "ຜູກ", "frek": 137, "pos": true, "label": false}
+{"kata": "ຫຍິບ", "frek": 138, "pos": true, "label": false}
+{"kata": "ບອກ", "frek": 140, "pos": true, "label": false}
+{"kata": "ຮ້ອງ", "frek": 141, "pos": true, "label": false}
 {"kata": "ຫລິ້ນ", "frek": 142, "pos": true, "label": false}
+{"kata": "ໄຫລ", "frek": 144, "pos": true, "label": false}
 {"kata": "ແຊ່ເຢັນ", "frek": 145, "pos": true, "label": false}
 {"kata": "ບວມ", "frek": 146, "pos": true, "label": false}
 {"kata": "ຕະເວັນ", "frek": 147, "pos": true, "label": false}
+{"kata": "ເກືອ", "frek": 155, "pos": true, "label": false}
 {"kata": "ຊາຽ", "frek": 157, "pos": true, "label": false}
+{"kata": "ເມກ", "frek": 160, "pos": true, "label": true}
 {"kata": "ຫມອກ", "frek": 161, "pos": true, "label": false}
+{"kata": "ຫິມະ", "frek": 164, "pos": true, "label": false}
 {"kata": "ນ້ໍາກ້ອນ", "frek": 165, "pos": true, "label": false}
+{"kata": "ຄວັນ", "frek": 166, "pos": true, "label": false}
+{"kata": "ເທົ່າ", "frek": 168, "pos": true, "label": false}
+{"kata": "ເຜົາ", "frek": 169, "pos": true, "label": false}
 {"kata": "ກາງວັນ", "frek": 178, "pos": true, "label": false}
 {"kata": "ເຕັມ", "frek": 182, "pos": true, "label": false}
 {"kata": "ເຖົ້າ", "frek": 184, "pos": true, "label": false}
@@ -223,8 +268,14 @@
 {"kata": "ແຫຼມ", "frek": 191, "pos": true, "label": false}
 {"kata": "ຫມຸ່ມ", "frek": 192, "pos": true, "label": false}
 {"kata": "ລະມຸນ", "frek": 193, "pos": true, "label": false}
+{"kata": "ປຽກ", "frek": 194, "pos": true, "label": false}
+{"kata": "ແມ່ນ", "frek": 196, "pos": true, "label": false}
+{"kata": "ຂວາ", "frek": 199, "pos": true, "label": false}
+{"kata": "ໃນ", "frek": 202, "pos": true, "label": false}
 {"kata": "ນໍາ", "frek": 203, "pos": true, "label": false}
+{"kata": "ແລະ", "frek": 204, "pos": true, "label": false}
 {"kata": "ຖ້າ", "frek": 205, "pos": true, "label": false}
+{"kata": "ຍ້ອນ", "frek": 206, "pos": true, "label": false}
 {"kata": "ເພາະ", "frek": 206, "pos": true, "label": false}
 {"kata": "(ງູ) ສອງຫົວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "(ງູ) ສາມລຽມ", "frek": 999999, "pos": false, "label": false}
@@ -1564,7 +1615,6 @@
 {"kata": "ການໄຫ້ການ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ການໄຫລຮົ່ວອອກມາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ການໄຫວ້", "frek": 999999, "pos": false, "label": false}
-{"kata": "ກາບ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ກາບກີ້", "frek": 999999, "pos": false, "label": false}
 {"kata": "ກາບກ້ວງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ກາບກອນ", "frek": 999999, "pos": true, "label": false}
@@ -1821,7 +1871,6 @@
 {"kata": "ຂີ້ຕູ່ນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂີ້ທາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂໍທານ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ຂົນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຂີ້ນົກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂຶ້ນກອງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂັນກາບ", "frek": 999999, "pos": false, "label": false}
@@ -1956,7 +2005,6 @@
 {"kata": "ຂວບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂ້ວມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂວະ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຂວາ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຂວາກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂວ້າງ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຂວາງຫູຂວາງຕາ", "frek": 999999, "pos": false, "label": false}
@@ -2137,7 +2185,6 @@
 {"kata": "ຂະໂມຍ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຂະໂມຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂະໂໝງ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຂາ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຂາກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂາກົບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຂາກະເຍັຽ", "frek": 999999, "pos": false, "label": false}
@@ -2622,7 +2669,6 @@
 {"kata": "ຄວດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຄວັດໆ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຄົວທານ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຄວນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຄວນຊ້າງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຄວິນິນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຄວັນສົງຄາມ", "frek": 999999, "pos": false, "label": false}
@@ -4455,7 +4501,6 @@
 {"kata": "ຍອດມຸກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຍອດສເນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຍອດຫ້ວຽ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຍ້ອນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຍອບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຍອມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຍ່ອມຫາບໍ່ໄດ້", "frek": 999999, "pos": false, "label": false}
@@ -4477,7 +4522,6 @@
 {"kata": "ຍາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຍາກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຍາຄູ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຍ່າງ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຍາງຂາວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຍ່າງຍາຍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຍ່າງຍາຽ", "frek": 999999, "pos": false, "label": false}
@@ -4695,7 +4739,6 @@
 {"kata": "ດຸສນີ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ດູ່ສະເລັນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ດູຫມິ່ນ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ດອກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ດອກກຸຫລາບ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ດອກກຸຫຼາບ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ດອກຈັນ", "frek": 999999, "pos": false, "label": false}
@@ -4912,7 +4955,6 @@
 {"kata": "ຕູຍນີຊີ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕູຍນິດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕຸ່ຍໆ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຕັດ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຕິດຂັດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕິດຄຸກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕິດຍີ່ຫໍ້", "frek": 999999, "pos": false, "label": false}
@@ -4992,7 +5034,6 @@
 {"kata": "ຕັນໄຕ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕໍ່ນີ້ໄປ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕົ້ນໄມ້", "frek": 999999, "pos": true, "label": false}
-{"kata": "ຕັບ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຕົບຕີ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕູບຕັບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຕົບຕາ", "frek": 999999, "pos": false, "label": false}
@@ -5573,7 +5614,6 @@
 {"kata": "ທົ່ງນາ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ທັງນີ້ເພາະ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ທຸງລົມ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ທັງຫມົດ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ທຸງຫມາຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ທົງອຳນາດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ທັງເທັງ", "frek": 999999, "pos": false, "label": false}
@@ -6078,7 +6118,6 @@
 {"kata": "ນຄອນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ນິຄາໄລ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ນັຄເລດ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ນັ່ງ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ນັງຄັນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ນັງຄັມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ນິຈ", "frek": 999999, "pos": false, "label": false}
@@ -6152,7 +6191,6 @@
 {"kata": "ນິພັນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ນິພາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ນິພານ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ນຸ່ມ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ນົມຂຸ້ນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ນົມຄວາຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ນົມງົວ", "frek": 999999, "pos": false, "label": false}
@@ -6661,7 +6699,6 @@
 {"kata": "ບໍ່ທ່ຽງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບໍ່ທໍ່ໃດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບໍ່ທໍ່ໃດມຶ້", "frek": 999999, "pos": false, "label": false}
-{"kata": "ບິນ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ບຸນກິນນ້ຳສາບານ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບໍ່ນຶກບໍ່ຝັນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບໍ່ນຶກຢາກ", "frek": 999999, "pos": false, "label": false}
@@ -6950,7 +6987,6 @@
 {"kata": "ບໍ່ຫວ່າງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບໍ່ຫ່ອນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບໍ່ຫານ", "frek": 999999, "pos": false, "label": true}
-{"kata": "ບອກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ບອກນ້ຳມຶກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບອກປູນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບ໊ອກແມ່ພິມ", "frek": 999999, "pos": false, "label": false}
@@ -7109,7 +7145,6 @@
 {"kata": "ບໍ່ໄດ້", "frek": 999999, "pos": false, "label": false}
 {"kata": "ບໍ່ໄວ້ໃຈ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ປີ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ປີກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ປັກກິງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ປົກກະຕິ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ປັກຂີ", "frek": 999999, "pos": false, "label": false}
@@ -7795,7 +7830,6 @@
 {"kata": "ປາໄສ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ປ່ຳໆ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ປຸຽ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ປຽກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ປ່ຽງ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ປຽດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ປຽນ", "frek": 999999, "pos": false, "label": false}
@@ -7816,7 +7850,6 @@
 {"kata": "ປີ້ໆ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜີ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຜ]ງ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຜັກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຜູກກັມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜູ້ກໍ່ກັມທຳເຂັນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜູ້ກໍ່ກູ້ອິດສະຣະພາບ", "frek": 999999, "pos": false, "label": false}
@@ -7959,7 +7992,6 @@
 {"kata": "ຜູ້ພ່າຽແພ້", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜູ້ພາໄປ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜູ້ຟັງ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຜົມ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຜູ້ມີກຽດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜູ້ມີຄຸນສູງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜູ້ມີຄວາມສຸກ", "frek": 999999, "pos": false, "label": false}
@@ -7985,7 +8017,6 @@
 {"kata": "ຜລານິສົງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜລຽງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜູ້ລີ້ໄພ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ຜົວ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຜວນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜິວນ້ຳ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຜິວບາງ", "frek": 999999, "pos": false, "label": false}
@@ -9602,7 +9633,6 @@
 {"kata": "ຢູ່ຕູບຕອບຂອບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຢູ່ຕ່າງຫາກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຢູ່ຕາມລຳພັງ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຢືນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຢັນຕາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຢຸນນານ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ຢືນພຶ້ນ", "frek": 999999, "pos": false, "label": false}
@@ -9735,7 +9765,6 @@
 {"kata": "ຢ່າງໄຮ້", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຢາຍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຢາດ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຢ້ານ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຢ້ານກົວ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຢານາງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຢາມ", "frek": 999999, "pos": false, "label": false}
@@ -10072,7 +10101,6 @@
 {"kata": "ລັຖ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລໍຖ້າ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລຸທ້ອງ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ລີ້ນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ລັ່ນກຸນແຈ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລີ້ນງໍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລີ້ນງ້ວງ", "frek": 999999, "pos": false, "label": false}
@@ -10292,7 +10320,6 @@
 {"kata": "ລະໂມບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລະໄມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລະໄລ້", "frek": 999999, "pos": false, "label": false}
-{"kata": "ລາ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ລາກຄວາຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລາກົດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລາກນາ", "frek": 999999, "pos": false, "label": false}
@@ -10302,7 +10329,6 @@
 {"kata": "ລາຄະ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລາຄາ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ລຳຄານ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ລ້າງ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ລ້າງບາບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລ້າງຜານ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ລ້າງຟິມ", "frek": 999999, "pos": false, "label": false}
@@ -11097,7 +11123,6 @@
 {"kata": "ສີຍາຍອນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ສຍາມ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ສຍາຽ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ສັດ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ສິດຂາດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ສັດຈອງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ສັດຈະ", "frek": 999999, "pos": false, "label": false}
@@ -12309,7 +12334,6 @@
 {"kata": "ສາງຫມໍ້", "frek": 999999, "pos": false, "label": false}
 {"kata": "ສາງຫລາງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ສາງຮ່າ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ສາຍ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ສາຍການບິນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ສາຍຕາ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ສາຍັນ", "frek": 999999, "pos": false, "label": false}
@@ -12717,7 +12741,6 @@
 {"kata": "ຫຍຸຍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫຍຸດໆ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫຍັນ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຫຍິບ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຫຍັບຍ້າຽຊ້າຽສວຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫຍຸມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫຍວມ", "frek": 999999, "pos": false, "label": false}
@@ -12983,7 +13006,6 @@
 {"kata": "ຫມໍ້ອະວິຈີ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫມອຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫມອຽສາລີ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຫິມະ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຫິມະພານ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫມາກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຫມາກກະຈັບປີ່", "frek": 999999, "pos": false, "label": false}
@@ -13336,7 +13358,6 @@
 {"kata": "ຫາ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຫາ ... ພົບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫາກ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ຫາງ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຫາງກວງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫາງກະທິ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຫາງກາ", "frek": 999999, "pos": false, "label": false}
@@ -14730,7 +14751,6 @@
 {"kata": "ຮວຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຮູ້ສຶກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຮອກ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ຮ້ອງ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ຮ່ອງກົງ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ຮອງທ້ອງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ຮອງຜູ້ບັນຊາການທະຫານ", "frek": 999999, "pos": false, "label": false}
@@ -14856,7 +14876,6 @@
 {"kata": "ເກສະຣີ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເກສາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເກໜ້າກາຫລັງ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເກືອ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເກືອກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເກືອຍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເກືອດ", "frek": 999999, "pos": false, "label": false}
@@ -14941,7 +14960,6 @@
 {"kata": "ເຂື່ອນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຂືອຫໍາມ້າ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເຂືອຽ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເຂົາ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ເຂົ້າກອບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຂົ້າກະດູກດຳ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຂົ້າກ່ຳ", "frek": 999999, "pos": false, "label": false}
@@ -15435,7 +15453,6 @@
 {"kata": "ເຊີ້ງນາງແມວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊີງສະກອນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊິຍ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເຊັດ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເຊີດສິ່ງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊັດໜ້າ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊີດເນຶ້ອ", "frek": 999999, "pos": false, "label": false}
@@ -15457,7 +15474,6 @@
 {"kata": "ເຊລູຊາແລມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊ້ວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊຶ້ອ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເຊືອກ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເຊຶ້ອງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊື່ອຍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຊື່ອຍໆ", "frek": 999999, "pos": false, "label": false}
@@ -15690,7 +15706,6 @@
 {"kata": "ເທືອຍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເທຶ້ອມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເທືອຽ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເທົ່າ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເທັ້າທົ່ວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເທົ້າວັນເຖີ້ນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເທົ້າສານ", "frek": 999999, "pos": false, "label": false}
@@ -15726,7 +15741,6 @@
 {"kata": "ເນວາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເນວາດາ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ເນສາດ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເນຶ້ອ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເນຶ້ອຄູ່", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເນືອງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເນື່ອງຈາກ", "frek": 999999, "pos": true, "label": false}
@@ -15925,7 +15939,6 @@
 {"kata": "ເປືອຍ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເປືອຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເປະ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເປົ່າ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເປົ່າຂ່າວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເປົ່າຈິດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເປົ້າທອງ", "frek": 999999, "pos": false, "label": false}
@@ -15954,7 +15967,6 @@
 {"kata": "ເຜີ່ມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຜືອ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຜືອກ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເຜົາ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເຜາະ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຜີຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຜັຽະ", "frek": 999999, "pos": false, "label": false}
@@ -16019,13 +16031,11 @@
 {"kata": "ເຟືອນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເຟຶ້ອຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເມ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເມກ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ເມັກຊິໂກ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ເມຂະລາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເມຄາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເມັງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເມ່ງໆ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເມຍ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເມດຕາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເມດໄຕ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເມຖຸນ", "frek": 999999, "pos": false, "label": false}
@@ -16097,7 +16107,6 @@
 {"kata": "ເລນາ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເລັນເຊິງຜ້າ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ເລັນເລ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ເລັບ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເລັບຕີນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເລັບມື", "frek": 999999, "pos": true, "label": false}
 {"kata": "ເລັບມືນາງ", "frek": 999999, "pos": false, "label": false}
@@ -16699,7 +16708,6 @@
 {"kata": "ແຂບ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແຂບແຄ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແຂມ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ແຂ້ວ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ແຂວງ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ແຂວນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແຂ້ວຫມູ", "frek": 999999, "pos": false, "label": false}
@@ -17010,7 +17018,6 @@
 {"kata": "ແມດທຽນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແມ່ຕີນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແມ່ທັບ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ແມ່ນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ແມນບວກ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແມ່ນອນເວັນ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແມ່ນ້ໍາ", "frek": 999999, "pos": true, "label": true}
@@ -17058,7 +17065,6 @@
 {"kata": "ແລ້ວມື", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແລ້ວແຕ່", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແລ້ວໄປ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ແລະ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ແລະລາຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ແວກ", "frek": 999999, "pos": false, "label": false}
@@ -17879,7 +17885,6 @@
 {"kata": "ໃຕ້ຝ່າລະອອງທຸລີພະບາດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໃຕ້ລົມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໃຕ້ເທົ້າ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ໃນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໃນຂັ້ນຕໍ່ໄປ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໃນຂັ້ນນີ້", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໃນຄັ້ງສຸດທ້າຽ", "frek": 999999, "pos": false, "label": false}
@@ -17921,7 +17926,6 @@
 {"kata": "ໃຜ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໃຝ່", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໃພ້", "frek": 999999, "pos": false, "label": false}
-{"kata": "ໃສ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໃສ່ກະແຈ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໃສ່ຄວາມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໃສ້ຕະກຽງ", "frek": 999999, "pos": false, "label": false}
@@ -17995,7 +17999,6 @@
 {"kata": "ໄກສອນກ້ວຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄກ່ເກັ່ຽ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄກ່ເຕັ້ຽ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ໄຂ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄຂກະແຈ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄຂ່ຂຽດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄຂຄວງ", "frek": 999999, "pos": true, "label": true}
@@ -18127,7 +18130,6 @@
 {"kata": "ໄຟສັນຍານຈໍລະຈອນ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄຟສາຍ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄຟເດືອນຫ້າ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ໄມ້", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄມ້ກວາດ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄມ້ຄໍາພີ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄມ້ຈິກ", "frek": 999999, "pos": false, "label": false}
@@ -18186,7 +18188,6 @@
 {"kata": "ໄວ້ໃຈ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄວໄຟ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄວໆ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ໄສ້", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄສ້ຊ້າງ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄສຍະສາດ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄສຍະເວດ", "frek": 999999, "pos": false, "label": false}
@@ -18202,7 +18203,6 @@
 {"kata": "ໄຫມປ່ານ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄຫມພົມ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄຫມຫຍິບ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ໄຫລ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ໄຫລຊຶມເຂົ້າໄປ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄຫວ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ໄອ", "frek": 999999, "pos": true, "label": false}

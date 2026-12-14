@@ -8,6 +8,7 @@ một	6
 các	7
 không	8
 trong	9
+đằng này	9
 cho	10
 người	11
 này	12
@@ -42,6 +43,7 @@ bị	39
 học	40
 phải	41
 chính	42
+nam giới	42
 ngày	43
 số	44
 ông	45
@@ -94,8 +96,8 @@ do	97
 hội	98
 lên	99
 việt	100
+khạc	101
 hay	102
-khác	103
 nếu	104
 trước	105
 dân	107
@@ -110,9 +112,11 @@ dụng	116
 lý	117
 pháp	118
 cao	119
+bửa	120
 trường	121
 tên	122
 tốt	123
+xới	123
 cách	124
 thấy	125
 văn	126
@@ -120,6 +124,7 @@ chủ	127
 qua	128
 thích	129
 mới	131
+xoay	131
 phần	132
 giải	134
 bảo	135
@@ -570,7 +575,6 @@ vĩnh	973
 ích	975
 mừng	978
 vườn	982
-bữa	986
 kháng	989
 loạn	991
 sa	993
@@ -774,7 +778,6 @@ ngầm	1637
 nét	1638
 quái	1641
 đoạt	1645
-xoay	1656
 canada	1659
 league	1663
 na	1666
@@ -1204,7 +1207,6 @@ studio	2698
 trêu	2702
 uốn	2703
 vòm	2704
-xôi	2705
 đùi	2707
 alexander	2709
 bank	2710
@@ -2720,6 +2722,7 @@ mad	5131
 masters	5132
 mean	5133
 murray	5134
+jalan	5138
 piece	5139
 qu	5140
 rim	5142
@@ -6666,6 +6669,7 @@ ziri	9986
 (vào) quẹt bơ	999999
 (vị) nho	999999
 (đến) chào	999999
+-pedia	999999
 ... hoá	999999
 ... hơn	999999
 ... nghĩa là gì?	999999
@@ -30941,7 +30945,6 @@ j,J	999999
 j-pop	999999
 ja-két	999999
 ja-ven	999999
-jalan	999999
 jaz	999999
 jehovah	999999
 ju-đô	999999
@@ -40470,7 +40473,6 @@ nam cực quyền	999999
 nam dương	999999
 nam giao	999999
 nam giản	999999
-nam giới	999999
 nam hoa kinh	999999
 nam hoàng liên	999999
 nam hoá	999999
@@ -74579,7 +74581,6 @@ zích-zắc	999999
 đằng kia	999999
 đằng la	999999
 đằng ngà	999999
-đằng này	999999
 đằng sau một người đàn ông thành công luôn có bóng dáng người phụ nữ	999999
 đằng sau quay	999999
 đằng thằng	999999

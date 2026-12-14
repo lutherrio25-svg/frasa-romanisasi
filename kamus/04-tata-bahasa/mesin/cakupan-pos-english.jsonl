@@ -1,4 +1,5 @@
 {"kata": "the", "frek": 1, "pos": true, "label": true}
+{"kata": "thou", "frek": 2, "pos": true, "label": false}
 {"kata": "to", "frek": 2, "pos": true, "label": true}
 {"kata": "and", "frek": 3, "pos": true, "label": true}
 {"kata": "of", "frek": 4, "pos": true, "label": true}
@@ -25,12 +26,15 @@
 {"kata": "by", "frek": 24, "pos": true, "label": true}
 {"kata": "but", "frek": 25, "pos": true, "label": true}
 {"kata": "from", "frek": 26, "pos": true, "label": true}
+{"kata": "great", "frek": 27, "pos": true, "label": false}
 {"kata": "my", "frek": 27, "pos": true, "label": true}
 {"kata": "or", "frek": 28, "pos": true, "label": true}
+{"kata": "broad", "frek": 29, "pos": true, "label": true}
 {"kata": "we", "frek": 29, "pos": true, "label": true}
 {"kata": "an", "frek": 30, "pos": true, "label": true}
 {"kata": "your", "frek": 31, "pos": true, "label": false}
 {"kata": "all", "frek": 32, "pos": true, "label": true}
+{"kata": "little", "frek": 32, "pos": true, "label": true}
 {"kata": "so", "frek": 33, "pos": true, "label": true}
 {"kata": "his", "frek": 34, "pos": true, "label": false}
 {"kata": "they", "frek": 35, "pos": true, "label": false}
@@ -42,9 +46,12 @@
 {"kata": "like", "frek": 41, "pos": true, "label": true}
 {"kata": "about", "frek": 42, "pos": true, "label": false}
 {"kata": "up", "frek": 43, "pos": true, "label": false}
+{"kata": "beast", "frek": 44, "pos": true, "label": false}
 {"kata": "out", "frek": 44, "pos": true, "label": true}
 {"kata": "what", "frek": 45, "pos": true, "label": false}
+{"kata": "fowl", "frek": 46, "pos": true, "label": false}
 {"kata": "has", "frek": 46, "pos": true, "label": true}
+{"kata": "hound", "frek": 47, "pos": true, "label": false}
 {"kata": "when", "frek": 47, "pos": true, "label": false}
 {"kata": "more", "frek": 48, "pos": true, "label": true}
 {"kata": "do", "frek": 49, "pos": true, "label": true}
@@ -57,10 +64,13 @@
 {"kata": "there", "frek": 56, "pos": true, "label": false}
 {"kata": "her", "frek": 57, "pos": true, "label": true}
 {"kata": "which", "frek": 58, "pos": true, "label": false}
+{"kata": "blossom", "frek": 59, "pos": true, "label": true}
 {"kata": "time", "frek": 59, "pos": true, "label": true}
 {"kata": "get", "frek": 60, "pos": true, "label": true}
 {"kata": "been", "frek": 61, "pos": true, "label": true}
+{"kata": "hide", "frek": 62, "pos": true, "label": true}
 {"kata": "would", "frek": 62, "pos": true, "label": false}
+{"kata": "flesh", "frek": 63, "pos": true, "label": true}
 {"kata": "she", "frek": 63, "pos": true, "label": true}
 {"kata": "new", "frek": 64, "pos": true, "label": true}
 {"kata": "people", "frek": 65, "pos": true, "label": true}
@@ -95,6 +105,7 @@
 {"kata": "want", "frek": 94, "pos": true, "label": true}
 {"kata": "because", "frek": 95, "pos": true, "label": false}
 {"kata": "go", "frek": 96, "pos": true, "label": true}
+{"kata": "throw up", "frek": 97, "pos": true, "label": false}
 {"kata": "well", "frek": 97, "pos": true, "label": true}
 {"kata": "said", "frek": 98, "pos": true, "label": true}
 {"kata": "way", "frek": 99, "pos": true, "label": true}
@@ -127,14 +138,16 @@
 {"kata": "many", "frek": 126, "pos": true, "label": true}
 {"kata": "never", "frek": 127, "pos": true, "label": true}
 {"kata": "those", "frek": 128, "pos": true, "label": false}
+{"kata": "grasp", "frek": 129, "pos": true, "label": false}
 {"kata": "life", "frek": 129, "pos": true, "label": true}
 {"kata": "say", "frek": 130, "pos": true, "label": true}
 {"kata": "world", "frek": 131, "pos": true, "label": true}
 {"kata": "down", "frek": 132, "pos": true, "label": true}
-{"kata": "great", "frek": 133, "pos": true, "label": false}
+{"kata": "drag", "frek": 134, "pos": true, "label": true}
 {"kata": "through", "frek": 134, "pos": true, "label": false}
 {"kata": "you're", "frek": 135, "pos": true, "label": false}
 {"kata": "last", "frek": 136, "pos": true, "label": true}
+{"kata": "bind", "frek": 137, "pos": true, "label": false}
 {"kata": "that's", "frek": 137, "pos": true, "label": false}
 {"kata": "while", "frek": 138, "pos": true, "label": true}
 {"kata": "best", "frek": 139, "pos": true, "label": true}
@@ -154,16 +167,17 @@
 {"kata": "am", "frek": 153, "pos": true, "label": true}
 {"kata": "come", "frek": 154, "pos": true, "label": true}
 {"kata": "part", "frek": 155, "pos": true, "label": true}
+{"kata": "rock", "frek": 156, "pos": true, "label": true}
 {"kata": "state", "frek": 156, "pos": true, "label": true}
 {"kata": "three", "frek": 157, "pos": true, "label": false}
 {"kata": "around", "frek": 158, "pos": true, "label": false}
 {"kata": "between", "frek": 159, "pos": true, "label": false}
 {"kata": "always", "frek": 160, "pos": true, "label": false}
 {"kata": "better", "frek": 161, "pos": true, "label": true}
+{"kata": "mist", "frek": 161, "pos": true, "label": false}
 {"kata": "find", "frek": 162, "pos": true, "label": false}
 {"kata": "help", "frek": 163, "pos": true, "label": false}
 {"kata": "high", "frek": 164, "pos": true, "label": true}
-{"kata": "little", "frek": 165, "pos": true, "label": true}
 {"kata": "old", "frek": 166, "pos": true, "label": true}
 {"kata": "since", "frek": 167, "pos": true, "label": true}
 {"kata": "another", "frek": 168, "pos": true, "label": false}
@@ -186,6 +200,7 @@
 {"kata": "against", "frek": 185, "pos": true, "label": false}
 {"kata": "didn't", "frek": 186, "pos": true, "label": false}
 {"kata": "end", "frek": 187, "pos": true, "label": true}
+{"kata": "filthy", "frek": 188, "pos": true, "label": false}
 {"kata": "found", "frek": 188, "pos": true, "label": true}
 {"kata": "must", "frek": 189, "pos": true, "label": true}
 {"kata": "show", "frek": 190, "pos": true, "label": true}
@@ -959,7 +974,6 @@
 {"kata": "respect", "frek": 958, "pos": true, "label": false}
 {"kata": "response", "frek": 959, "pos": true, "label": false}
 {"kata": "river", "frek": 960, "pos": true, "label": true}
-{"kata": "rock", "frek": 961, "pos": true, "label": true}
 {"kata": "shall", "frek": 962, "pos": true, "label": true}
 {"kata": "speak", "frek": 963, "pos": true, "label": true}
 {"kata": "specific", "frek": 964, "pos": true, "label": false}
@@ -2715,7 +2729,6 @@
 {"kata": "expansion", "frek": 2714, "pos": true, "label": false}
 {"kata": "he'll", "frek": 2715, "pos": true, "label": true}
 {"kata": "heavily", "frek": 2716, "pos": true, "label": false}
-{"kata": "hide", "frek": 2717, "pos": true, "label": true}
 {"kata": "incident", "frek": 2718, "pos": true, "label": false}
 {"kata": "irish", "frek": 2719, "pos": true, "label": true}
 {"kata": "linked", "frek": 2720, "pos": true, "label": false}
@@ -2740,7 +2753,6 @@
 {"kata": "anniversary", "frek": 2739, "pos": true, "label": false}
 {"kata": "attractive", "frek": 2740, "pos": true, "label": false}
 {"kata": "bike", "frek": 2741, "pos": true, "label": false}
-{"kata": "broad", "frek": 2742, "pos": true, "label": true}
 {"kata": "burn", "frek": 2743, "pos": true, "label": true}
 {"kata": "cake", "frek": 2744, "pos": true, "label": true}
 {"kata": "causing", "frek": 2745, "pos": true, "label": true}
@@ -4238,7 +4250,6 @@
 {"kata": "alien", "frek": 4237, "pos": true, "label": false}
 {"kata": "attacking", "frek": 4238, "pos": true, "label": false}
 {"kata": "awkward", "frek": 4239, "pos": true, "label": true}
-{"kata": "beast", "frek": 4240, "pos": true, "label": false}
 {"kata": "beef", "frek": 4241, "pos": true, "label": false}
 {"kata": "candy", "frek": 4242, "pos": true, "label": true}
 {"kata": "carrier", "frek": 4243, "pos": true, "label": true}
@@ -4258,7 +4269,6 @@
 {"kata": "dialogue", "frek": 4257, "pos": true, "label": false}
 {"kata": "disabled", "frek": 4258, "pos": true, "label": false}
 {"kata": "distinct", "frek": 4259, "pos": true, "label": false}
-{"kata": "drag", "frek": 4260, "pos": true, "label": true}
 {"kata": "educated", "frek": 4261, "pos": true, "label": false}
 {"kata": "eligible", "frek": 4262, "pos": true, "label": false}
 {"kata": "estimate", "frek": 4263, "pos": true, "label": false}
@@ -5001,7 +5011,6 @@
 {"kata": "eighth", "frek": 5000, "pos": true, "label": false}
 {"kata": "experiments", "frek": 5001, "pos": true, "label": false}
 {"kata": "fa", "frek": 5002, "pos": true, "label": true}
-{"kata": "flesh", "frek": 5003, "pos": true, "label": true}
 {"kata": "flip", "frek": 5004, "pos": true, "label": false}
 {"kata": "forty", "frek": 5005, "pos": true, "label": true}
 {"kata": "generous", "frek": 5006, "pos": true, "label": true}
@@ -7258,7 +7267,6 @@
 {"kata": "geographic", "frek": 7257, "pos": true, "label": false}
 {"kata": "glenn", "frek": 7258, "pos": true, "label": true}
 {"kata": "grande", "frek": 7259, "pos": true, "label": true}
-{"kata": "grasp", "frek": 7260, "pos": true, "label": false}
 {"kata": "handy", "frek": 7261, "pos": true, "label": true}
 {"kata": "hardcore", "frek": 7262, "pos": true, "label": false}
 {"kata": "harmful", "frek": 7263, "pos": true, "label": false}
@@ -9346,7 +9354,6 @@
 {"kata": "explode", "frek": 9345, "pos": true, "label": false}
 {"kata": "extraction", "frek": 9346, "pos": true, "label": false}
 {"kata": "fatty", "frek": 9347, "pos": true, "label": true}
-{"kata": "filthy", "frek": 9348, "pos": true, "label": false}
 {"kata": "fletcher", "frek": 9349, "pos": true, "label": true}
 {"kata": "flush", "frek": 9350, "pos": true, "label": false}
 {"kata": "font", "frek": 9351, "pos": true, "label": true}
@@ -10050,7 +10057,6 @@
 {"kata": "attach", "frek": 10049, "pos": true, "label": false}
 {"kata": "awaiting", "frek": 10050, "pos": true, "label": false}
 {"kata": "bayern", "frek": 10051, "pos": true, "label": false}
-{"kata": "bind", "frek": 10052, "pos": true, "label": false}
 {"kata": "blessings", "frek": 10053, "pos": true, "label": false}
 {"kata": "blu", "frek": 10054, "pos": true, "label": true}
 {"kata": "bluetooth", "frek": 10055, "pos": true, "label": true}
@@ -11422,7 +11428,6 @@
 {"kata": "meredith", "frek": 11423, "pos": true, "label": true}
 {"kata": "merged", "frek": 11424, "pos": true, "label": false}
 {"kata": "merits", "frek": 11425, "pos": true, "label": false}
-{"kata": "mist", "frek": 11426, "pos": true, "label": false}
 {"kata": "mole", "frek": 11427, "pos": true, "label": true}
 {"kata": "molecule", "frek": 11428, "pos": true, "label": false}
 {"kata": "monarchy", "frek": 11429, "pos": true, "label": false}
@@ -12199,7 +12204,6 @@
 {"kata": "beforehand", "frek": 12200, "pos": true, "label": false}
 {"kata": "bipolar", "frek": 12201, "pos": true, "label": false}
 {"kata": "bladder", "frek": 12202, "pos": true, "label": false}
-{"kata": "blossom", "frek": 12203, "pos": true, "label": true}
 {"kata": "body's", "frek": 12204, "pos": false, "label": true}
 {"kata": "bolts", "frek": 12205, "pos": true, "label": true}
 {"kata": "bombed", "frek": 12206, "pos": true, "label": false}
@@ -15986,7 +15990,6 @@
 {"kata": "horrendous", "frek": 15988, "pos": true, "label": false}
 {"kata": "horrified", "frek": 15989, "pos": true, "label": false}
 {"kata": "hostel", "frek": 15990, "pos": true, "label": false}
-{"kata": "hound", "frek": 15991, "pos": true, "label": false}
 {"kata": "hugged", "frek": 15992, "pos": true, "label": false}
 {"kata": "illegitimate", "frek": 15993, "pos": true, "label": false}
 {"kata": "illicit", "frek": 15994, "pos": true, "label": false}
@@ -27875,7 +27878,6 @@
 {"kata": "ferrer", "frek": 27889, "pos": true, "label": true}
 {"kata": "fluctuating", "frek": 27890, "pos": true, "label": false}
 {"kata": "fong", "frek": 27891, "pos": true, "label": true}
-{"kata": "fowl", "frek": 27892, "pos": true, "label": false}
 {"kata": "foxy", "frek": 27893, "pos": true, "label": false}
 {"kata": "franken", "frek": 27894, "pos": true, "label": true}
 {"kata": "freckles", "frek": 27895, "pos": true, "label": false}
@@ -299058,6 +299060,13 @@
 {"kata": "five-year-old", "frek": 301914, "pos": true, "label": false}
 {"kata": "home’s", "frek": 301915, "pos": false, "label": true}
 {"kata": "us", "frek": 301917, "pos": true, "label": true}
+{"kata": "Chrimbos", "frek": 999999, "pos": false, "label": false}
+{"kata": "Chrimbus", "frek": 999999, "pos": false, "label": false}
+{"kata": "chrimsels", "frek": 999999, "pos": false, "label": false}
+{"kata": "Chris Kindle", "frek": 999999, "pos": false, "label": false}
+{"kata": "Chrisco", "frek": 999999, "pos": false, "label": false}
+{"kata": "Chriscoe", "frek": 999999, "pos": false, "label": false}
+{"kata": "Chriscoes", "frek": 999999, "pos": false, "label": false}
 {"kata": "Chriscos", "frek": 999999, "pos": false, "label": false}
 {"kata": "Chrishall", "frek": 999999, "pos": false, "label": false}
 {"kata": "Chrislam", "frek": 999999, "pos": false, "label": false}
@@ -1007953,7 +1007962,6 @@
 {"kata": "thottery", "frek": 999999, "pos": false, "label": false}
 {"kata": "thotties", "frek": 999999, "pos": false, "label": false}
 {"kata": "thottish", "frek": 999999, "pos": false, "label": false}
-{"kata": "thou", "frek": 999999, "pos": true, "label": false}
 {"kata": "thoubs", "frek": 999999, "pos": false, "label": false}
 {"kata": "Thoudam", "frek": 999999, "pos": false, "label": false}
 {"kata": "thoued", "frek": 999999, "pos": false, "label": false}
@@ -1009509,7 +1009517,6 @@
 {"kata": "throw together", "frek": 999999, "pos": true, "label": false}
 {"kata": "throw true", "frek": 999999, "pos": false, "label": false}
 {"kata": "throw under the bus", "frek": 999999, "pos": false, "label": false}
-{"kata": "throw up", "frek": 999999, "pos": true, "label": false}
 {"kata": "throw up a brick", "frek": 999999, "pos": false, "label": false}
 {"kata": "throw up one's hands", "frek": 999999, "pos": false, "label": false}
 {"kata": "throw up the sponge", "frek": 999999, "pos": false, "label": false}
@@ -1116812,6 +1116819,11 @@
 {"kata": "+1", "frek": 999999, "pos": false, "label": false}
 {"kata": "+1s", "frek": 999999, "pos": false, "label": false}
 {"kata": "+2", "frek": 999999, "pos": false, "label": false}
+{"kata": "-andry", "frek": 999999, "pos": false, "label": false}
+{"kata": "-ja", "frek": 999999, "pos": false, "label": false}
+{"kata": "-ling", "frek": 999999, "pos": false, "label": false}
+{"kata": "-ope", "frek": 999999, "pos": false, "label": false}
+{"kata": "-phyll", "frek": 999999, "pos": false, "label": false}
 {"kata": ".22", "frek": 999999, "pos": true, "label": false}
 {"kata": ".22s", "frek": 999999, "pos": false, "label": false}
 {"kata": ".357", "frek": 999999, "pos": false, "label": false}
@@ -1267343,10 +1267355,3 @@
 {"kata": "Chretiens", "frek": 999999, "pos": false, "label": false}
 {"kata": "Chrimbles", "frek": 999999, "pos": false, "label": false}
 {"kata": "Chrimbo", "frek": 999999, "pos": false, "label": false}
-{"kata": "Chrimbos", "frek": 999999, "pos": false, "label": false}
-{"kata": "Chrimbus", "frek": 999999, "pos": false, "label": false}
-{"kata": "chrimsels", "frek": 999999, "pos": false, "label": false}
-{"kata": "Chris Kindle", "frek": 999999, "pos": false, "label": false}
-{"kata": "Chrisco", "frek": 999999, "pos": false, "label": false}
-{"kata": "Chriscoe", "frek": 999999, "pos": false, "label": false}
-{"kata": "Chriscoes", "frek": 999999, "pos": false, "label": false}

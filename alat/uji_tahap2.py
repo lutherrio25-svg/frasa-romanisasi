@@ -6,6 +6,7 @@
   P3 AMAN — tameng tak boleh menelan kata umum di tengah kata Latin
 Kasus dibangun dari label-<lang>.json sendiri + kalimat 02. Keluar: ringkasan."""
 import io, os, re, sys, json, unicodedata
+import sys
 
 R = "C:/Users/STAR Corps/Documents/frasa"
 sys.path.insert(0, os.path.join(R, "mesin"))
@@ -80,3 +81,10 @@ for nama, kode in NAMA.items():
            n_p3, status), flush=True)
 n_ok = sum(1 for h in hasil if h[6] == "OK")
 print("\nRINGKASAN: %d/14 bahasa OK" % n_ok)
+
+
+# ===== KONTRAK EXIT [diperbarui 2026-12-15]: gagal HARUS exit non-nol =====
+if __name__ == "__main__":
+    ok = (n_ok == 14)
+    print("KONTRAK:", "OK [14/14]" if ok else "ADA BAHASA BELUM FIX -> exit 1")
+    sys.exit(0 if ok else 1)

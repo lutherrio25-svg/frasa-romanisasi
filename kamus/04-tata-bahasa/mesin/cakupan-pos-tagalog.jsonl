@@ -7,6 +7,7 @@
 {"kata": "isang", "frek": 7, "pos": true, "label": true}
 {"kata": "hindi", "frek": 8, "pos": true, "label": true}
 {"kata": "ito", "frek": 9, "pos": true, "label": true}
+{"kata": "doon", "frek": 10, "pos": true, "label": true}
 {"kata": "ko", "frek": 10, "pos": true, "label": true}
 {"kata": "kung", "frek": 11, "pos": true, "label": true}
 {"kata": "may", "frek": 12, "pos": true, "label": true}
@@ -29,6 +30,7 @@
 {"kata": "ka", "frek": 29, "pos": true, "label": true}
 {"kata": "dahil", "frek": 30, "pos": true, "label": false}
 {"kata": "din", "frek": 31, "pos": true, "label": true}
+{"kata": "munti", "frek": 32, "pos": true, "label": true}
 {"kata": "upang", "frek": 32, "pos": true, "label": false}
 {"kata": "kaya", "frek": 33, "pos": true, "label": true}
 {"kata": "nito", "frek": 34, "pos": true, "label": true}
@@ -52,6 +54,7 @@
 {"kata": "pang", "frek": 52, "pos": true, "label": true}
 {"kata": "buhay", "frek": 53, "pos": true, "label": true}
 {"kata": "wala", "frek": 54, "pos": true, "label": true}
+{"kata": "binhi", "frek": 55, "pos": true, "label": false}
 {"kata": "di", "frek": 55, "pos": true, "label": true}
 {"kata": "dapat", "frek": 56, "pos": true, "label": false}
 {"kata": "iba", "frek": 57, "pos": true, "label": true}
@@ -94,15 +97,19 @@
 {"kata": "pagkatapos", "frek": 94, "pos": true, "label": false}
 {"kata": "tulad", "frek": 95, "pos": true, "label": false}
 {"kata": "babae", "frek": 96, "pos": true, "label": false}
+{"kata": "dumura", "frek": 96, "pos": true, "label": false}
 {"kata": "bansa", "frek": 97, "pos": true, "label": true}
 {"kata": "maging", "frek": 98, "pos": true, "label": false}
+{"kata": "umihip", "frek": 98, "pos": true, "label": false}
 {"kata": "man", "frek": 99, "pos": true, "label": true}
 {"kata": "kailangan", "frek": 100, "pos": true, "label": false}
 {"kata": "loob", "frek": 101, "pos": true, "label": false}
 {"kata": "tayo", "frek": 102, "pos": true, "label": true}
 {"kata": "habang", "frek": 103, "pos": true, "label": false}
+{"kata": "mag-isip", "frek": 104, "pos": true, "label": false}
 {"kata": "talaga", "frek": 104, "pos": true, "label": true}
 {"kata": "kanya", "frek": 105, "pos": true, "label": true}
+{"kata": "umamoy", "frek": 105, "pos": true, "label": false}
 {"kata": "kayo", "frek": 106, "pos": true, "label": true}
 {"kata": "anak", "frek": 107, "pos": true, "label": true}
 {"kata": "buong", "frek": 108, "pos": false, "label": false}
@@ -110,10 +117,13 @@
 {"kata": "sarili", "frek": 110, "pos": true, "label": false}
 {"kata": "and", "frek": 111, "pos": false, "label": true}
 {"kata": "bago", "frek": 112, "pos": true, "label": true}
+{"kata": "mangaso", "frek": 112, "pos": true, "label": false}
 {"kata": "unang", "frek": 113, "pos": false, "label": false}
 {"kata": "to", "frek": 114, "pos": true, "label": true}
 {"kata": "bagong", "frek": 115, "pos": false, "label": false}
 {"kata": "dalawang", "frek": 116, "pos": false, "label": false}
+{"kata": "sumaksak", "frek": 116, "pos": true, "label": false}
+{"kata": "kamutin", "frek": 117, "pos": true, "label": false}
 {"kata": "mukha", "frek": 117, "pos": true, "label": true}
 {"kata": "itong", "frek": 118, "pos": false, "label": false}
 {"kata": "pilipinas", "frek": 119, "pos": true, "label": true}
@@ -128,20 +138,26 @@
 {"kata": "sabihin", "frek": 128, "pos": true, "label": false}
 {"kata": "akin", "frek": 129, "pos": true, "label": true}
 {"kata": "bayan", "frek": 130, "pos": true, "label": true}
+{"kata": "pumisil", "frek": 130, "pos": true, "label": false}
 {"kata": "ilalim", "frek": 131, "pos": true, "label": false}
+{"kata": "magkuskos", "frek": 131, "pos": true, "label": false}
 {"kata": "nya", "frek": 132, "pos": true, "label": true}
 {"kata": "diyos", "frek": 133, "pos": true, "label": true}
+{"kata": "magpunas", "frek": 133, "pos": true, "label": false}
 {"kata": "lalo", "frek": 134, "pos": true, "label": true}
 {"kata": "sakit", "frek": 135, "pos": true, "label": false}
 {"kata": "kang", "frek": 136, "pos": true, "label": true}
+{"kata": "magtali", "frek": 137, "pos": true, "label": false}
 {"kata": "uri", "frek": 137, "pos": true, "label": true}
 {"kata": "bawat", "frek": 138, "pos": true, "label": false}
+{"kata": "magtahi", "frek": 138, "pos": true, "label": false}
 {"kata": "in", "frek": 139, "pos": false, "label": true}
 {"kata": "lugar", "frek": 140, "pos": true, "label": true}
 {"kata": "yun", "frek": 141, "pos": true, "label": true}
 {"kata": "aaral", "frek": 142, "pos": false, "label": false}
 {"kata": "bahagi", "frek": 143, "pos": true, "label": false}
 {"kata": "tunay", "frek": 144, "pos": true, "label": true}
+{"kata": "umagos", "frek": 144, "pos": true, "label": false}
 {"kata": "huwag", "frek": 145, "pos": true, "label": false}
 {"kata": "mundo", "frek": 146, "pos": true, "label": true}
 {"kata": "sana", "frek": 147, "pos": true, "label": true}
@@ -503,7 +519,6 @@
 {"kata": "anyo", "frek": 503, "pos": true, "label": false}
 {"kata": "biglang", "frek": 504, "pos": false, "label": false}
 {"kata": "by", "frek": 505, "pos": false, "label": true}
-{"kata": "doon", "frek": 506, "pos": true, "label": true}
 {"kata": "edukasyon", "frek": 507, "pos": true, "label": false}
 {"kata": "game", "frek": 508, "pos": false, "label": true}
 {"kata": "ganda", "frek": 509, "pos": true, "label": true}
@@ -935,7 +950,6 @@
 {"kata": "nakatira", "frek": 935, "pos": false, "label": false}
 {"kata": "naninirahan", "frek": 936, "pos": false, "label": false}
 {"kata": "natagpuan", "frek": 937, "pos": false, "label": false}
-{"kata": "dumura", "frek": 938, "pos": true, "label": false}
 {"kata": "number", "frek": 938, "pos": false, "label": false}
 {"kata": "pakikipag", "frek": 939, "pos": false, "label": false}
 {"kata": "palaging", "frek": 940, "pos": false, "label": false}
@@ -6203,7 +6217,6 @@
 {"kata": "bango", "frek": 6202, "pos": true, "label": true}
 {"kata": "bawiin", "frek": 6203, "pos": true, "label": false}
 {"kata": "baywang", "frek": 6204, "pos": true, "label": false}
-{"kata": "binhi", "frek": 6205, "pos": true, "label": false}
 {"kata": "brazil", "frek": 6206, "pos": false, "label": true}
 {"kata": "bulkan", "frek": 6207, "pos": true, "label": false}
 {"kata": "busog", "frek": 6208, "pos": true, "label": false}
@@ -10466,7 +10479,6 @@
 {"kata": "mila", "frek": 10468, "pos": false, "label": true}
 {"kata": "minorya", "frek": 10469, "pos": true, "label": false}
 {"kata": "moderno", "frek": 10470, "pos": true, "label": false}
-{"kata": "munti", "frek": 10471, "pos": true, "label": true}
 {"kata": "musta", "frek": 10472, "pos": true, "label": true}
 {"kata": "nababahala", "frek": 10473, "pos": false, "label": false}
 {"kata": "nadamay", "frek": 10474, "pos": false, "label": false}
@@ -44947,7 +44959,6 @@
 {"kata": "kamuráhan", "frek": 999999, "pos": false, "label": false}
 {"kata": "kamusta ka na", "frek": 999999, "pos": true, "label": false}
 {"kata": "kamutihán", "frek": 999999, "pos": false, "label": false}
-{"kata": "kamutin", "frek": 999999, "pos": true, "label": false}
 {"kata": "kamya", "frek": 999999, "pos": true, "label": false}
 {"kata": "kamyas", "frek": 999999, "pos": true, "label": false}
 {"kata": "kamyon", "frek": 999999, "pos": true, "label": false}
@@ -49959,7 +49970,6 @@
 {"kata": "mag-iras", "frek": 999999, "pos": true, "label": false}
 {"kata": "mag-isa", "frek": 999999, "pos": true, "label": false}
 {"kata": "mag-isang-dibdib", "frek": 999999, "pos": true, "label": false}
-{"kata": "mag-isip", "frek": 999999, "pos": true, "label": false}
 {"kata": "mag-isíp-isíp", "frek": 999999, "pos": false, "label": false}
 {"kata": "mag-iskedyul", "frek": 999999, "pos": true, "label": false}
 {"kata": "mag-istambay", "frek": 999999, "pos": true, "label": false}
@@ -50304,7 +50314,6 @@
 {"kata": "magkurbata", "frek": 999999, "pos": true, "label": false}
 {"kata": "magkusang-loob", "frek": 999999, "pos": true, "label": false}
 {"kata": "magkusi", "frek": 999999, "pos": true, "label": false}
-{"kata": "magkuskos", "frek": 999999, "pos": true, "label": false}
 {"kata": "magkutsara", "frek": 999999, "pos": true, "label": false}
 {"kata": "magkutsaron", "frek": 999999, "pos": true, "label": false}
 {"kata": "magkuwenta", "frek": 999999, "pos": true, "label": false}
@@ -50569,7 +50578,6 @@
 {"kata": "magproseso", "frek": 999999, "pos": true, "label": false}
 {"kata": "magprotesta", "frek": 999999, "pos": true, "label": false}
 {"kata": "magpugót", "frek": 999999, "pos": false, "label": false}
-{"kata": "magpunas", "frek": 999999, "pos": true, "label": false}
 {"kata": "magpuyat", "frek": 999999, "pos": true, "label": false}
 {"kata": "magrasa", "frek": 999999, "pos": true, "label": false}
 {"kata": "magrasal", "frek": 999999, "pos": true, "label": false}
@@ -50649,12 +50657,10 @@
 {"kata": "magtábing", "frek": 999999, "pos": false, "label": false}
 {"kata": "magtae", "frek": 999999, "pos": true, "label": false}
 {"kata": "magtagísan", "frek": 999999, "pos": false, "label": false}
-{"kata": "magtahi", "frek": 999999, "pos": true, "label": false}
 {"kata": "magtahî-tahî", "frek": 999999, "pos": false, "label": false}
 {"kata": "magtaingang-kawali", "frek": 999999, "pos": true, "label": false}
 {"kata": "magtaksil", "frek": 999999, "pos": true, "label": false}
 {"kata": "magtalas", "frek": 999999, "pos": false, "label": true}
-{"kata": "magtali", "frek": 999999, "pos": true, "label": false}
 {"kata": "magtalo", "frek": 999999, "pos": true, "label": false}
 {"kata": "magtampo sa bigas", "frek": 999999, "pos": true, "label": false}
 {"kata": "magtanan", "frek": 999999, "pos": true, "label": false}
@@ -51883,7 +51889,6 @@
 {"kata": "mangasambahay", "frek": 999999, "pos": true, "label": false}
 {"kata": "mangaséra", "frek": 999999, "pos": false, "label": false}
 {"kata": "mangasím", "frek": 999999, "pos": false, "label": false}
-{"kata": "mangaso", "frek": 999999, "pos": true, "label": false}
 {"kata": "mangastilà", "frek": 999999, "pos": false, "label": false}
 {"kata": "mangasúl", "frek": 999999, "pos": false, "label": false}
 {"kata": "mangatal", "frek": 999999, "pos": true, "label": false}
@@ -60829,7 +60834,6 @@
 {"kata": "pumilípit", "frek": 999999, "pos": false, "label": false}
 {"kata": "puminid", "frek": 999999, "pos": true, "label": false}
 {"kata": "pumisik", "frek": 999999, "pos": true, "label": false}
-{"kata": "pumisil", "frek": 999999, "pos": true, "label": false}
 {"kata": "pumoon", "frek": 999999, "pos": false, "label": false}
 {"kata": "pumormál", "frek": 999999, "pos": false, "label": false}
 {"kata": "pumpon", "frek": 999999, "pos": true, "label": false}
@@ -64509,7 +64513,6 @@
 {"kata": "sumakláp", "frek": 999999, "pos": false, "label": false}
 {"kata": "sumakláy", "frek": 999999, "pos": false, "label": false}
 {"kata": "sumaklób", "frek": 999999, "pos": false, "label": false}
-{"kata": "sumaksak", "frek": 999999, "pos": true, "label": false}
 {"kata": "sumakses", "frek": 999999, "pos": true, "label": false}
 {"kata": "sumalahat", "frek": 999999, "pos": true, "label": false}
 {"kata": "sumalamin", "frek": 999999, "pos": true, "label": false}
@@ -67736,7 +67739,6 @@
 {"kata": "umabyóg-abyóg", "frek": 999999, "pos": false, "label": false}
 {"kata": "umagahas", "frek": 999999, "pos": true, "label": false}
 {"kata": "umagnas", "frek": 999999, "pos": true, "label": false}
-{"kata": "umagos", "frek": 999999, "pos": true, "label": false}
 {"kata": "Umajamnón", "frek": 999999, "pos": false, "label": false}
 {"kata": "umákab", "frek": 999999, "pos": false, "label": false}
 {"kata": "umákay", "frek": 999999, "pos": false, "label": false}
@@ -67752,7 +67754,6 @@
 {"kata": "umálon-alón", "frek": 999999, "pos": false, "label": false}
 {"kata": "umalulong", "frek": 999999, "pos": false, "label": false}
 {"kata": "umambon", "frek": 999999, "pos": true, "label": false}
-{"kata": "umamoy", "frek": 999999, "pos": true, "label": false}
 {"kata": "umampáng-ampáng", "frek": 999999, "pos": false, "label": false}
 {"kata": "umang", "frek": 999999, "pos": true, "label": false}
 {"kata": "umángan", "frek": 999999, "pos": false, "label": false}
@@ -67785,7 +67786,6 @@
 {"kata": "umeskála", "frek": 999999, "pos": false, "label": false}
 {"kata": "umid", "frek": 999999, "pos": true, "label": false}
 {"kata": "umido", "frek": 999999, "pos": true, "label": false}
-{"kata": "umihip", "frek": 999999, "pos": true, "label": false}
 {"kata": "Umiidlip", "frek": 999999, "pos": false, "label": false}
 {"kata": "umiintindi", "frek": 999999, "pos": true, "label": false}
 {"kata": "umikot asukal", "frek": 999999, "pos": false, "label": false}

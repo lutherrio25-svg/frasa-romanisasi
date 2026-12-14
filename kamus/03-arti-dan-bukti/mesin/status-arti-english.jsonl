@@ -1,4 +1,5 @@
 {"kata": "the", "frek": 1, "status": "ada-kandidat"}
+{"kata": "thou", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "to", "frek": 2, "status": "ada-kandidat"}
 {"kata": "and", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "of", "frek": 4, "status": "TERVERIFIKASI"}
@@ -25,12 +26,15 @@
 {"kata": "by", "frek": 24, "status": "TERVERIFIKASI"}
 {"kata": "but", "frek": 25, "status": "TERVERIFIKASI"}
 {"kata": "from", "frek": 26, "status": "TERVERIFIKASI"}
+{"kata": "great", "frek": 27, "status": "TERVERIFIKASI"}
 {"kata": "my", "frek": 27, "status": "TERVERIFIKASI"}
 {"kata": "or", "frek": 28, "status": "TERVERIFIKASI"}
+{"kata": "broad", "frek": 29, "status": "TERVERIFIKASI"}
 {"kata": "we", "frek": 29, "status": "TERVERIFIKASI"}
 {"kata": "an", "frek": 30, "status": "kosong"}
 {"kata": "your", "frek": 31, "status": "TERVERIFIKASI"}
 {"kata": "all", "frek": 32, "status": "TERVERIFIKASI"}
+{"kata": "little", "frek": 32, "status": "TERVERIFIKASI"}
 {"kata": "so", "frek": 33, "status": "TERVERIFIKASI"}
 {"kata": "his", "frek": 34, "status": "TERVERIFIKASI"}
 {"kata": "they", "frek": 35, "status": "TERVERIFIKASI"}
@@ -42,9 +46,12 @@
 {"kata": "like", "frek": 41, "status": "TERVERIFIKASI"}
 {"kata": "about", "frek": 42, "status": "TERVERIFIKASI"}
 {"kata": "up", "frek": 43, "status": "TERVERIFIKASI"}
+{"kata": "beast", "frek": 44, "status": "TERVERIFIKASI"}
 {"kata": "out", "frek": 44, "status": "TERVERIFIKASI"}
 {"kata": "what", "frek": 45, "status": "TERVERIFIKASI"}
+{"kata": "fowl", "frek": 46, "status": "TERVERIFIKASI"}
 {"kata": "has", "frek": 46, "status": "ada-kandidat"}
+{"kata": "hound", "frek": 47, "status": "TERVERIFIKASI"}
 {"kata": "when", "frek": 47, "status": "TERVERIFIKASI"}
 {"kata": "more", "frek": 48, "status": "TERVERIFIKASI"}
 {"kata": "do", "frek": 49, "status": "TERVERIFIKASI"}
@@ -57,10 +64,13 @@
 {"kata": "there", "frek": 56, "status": "TERVERIFIKASI"}
 {"kata": "her", "frek": 57, "status": "TERVERIFIKASI"}
 {"kata": "which", "frek": 58, "status": "TERVERIFIKASI"}
+{"kata": "blossom", "frek": 59, "status": "TERVERIFIKASI"}
 {"kata": "time", "frek": 59, "status": "TERVERIFIKASI"}
 {"kata": "get", "frek": 60, "status": "TERVERIFIKASI"}
 {"kata": "been", "frek": 61, "status": "ada-kandidat"}
+{"kata": "hide", "frek": 62, "status": "TERVERIFIKASI"}
 {"kata": "would", "frek": 62, "status": "ada-kandidat"}
+{"kata": "flesh", "frek": 63, "status": "TERVERIFIKASI"}
 {"kata": "she", "frek": 63, "status": "TERVERIFIKASI"}
 {"kata": "new", "frek": 64, "status": "TERVERIFIKASI"}
 {"kata": "people", "frek": 65, "status": "TERVERIFIKASI"}
@@ -95,6 +105,7 @@
 {"kata": "want", "frek": 94, "status": "TERVERIFIKASI"}
 {"kata": "because", "frek": 95, "status": "TERVERIFIKASI"}
 {"kata": "go", "frek": 96, "status": "TERVERIFIKASI"}
+{"kata": "throw up", "frek": 97, "status": "TERVERIFIKASI"}
 {"kata": "well", "frek": 97, "status": "TERVERIFIKASI"}
 {"kata": "said", "frek": 98, "status": "ada-kandidat"}
 {"kata": "way", "frek": 99, "status": "TERVERIFIKASI"}
@@ -127,14 +138,16 @@
 {"kata": "many", "frek": 126, "status": "TERVERIFIKASI"}
 {"kata": "never", "frek": 127, "status": "TERVERIFIKASI"}
 {"kata": "those", "frek": 128, "status": "ada-kandidat"}
+{"kata": "grasp", "frek": 129, "status": "TERVERIFIKASI"}
 {"kata": "life", "frek": 129, "status": "TERVERIFIKASI"}
 {"kata": "say", "frek": 130, "status": "TERVERIFIKASI"}
 {"kata": "world", "frek": 131, "status": "TERVERIFIKASI"}
 {"kata": "down", "frek": 132, "status": "ada-kandidat"}
-{"kata": "great", "frek": 133, "status": "TERVERIFIKASI"}
+{"kata": "drag", "frek": 134, "status": "TERVERIFIKASI"}
 {"kata": "through", "frek": 134, "status": "ada-kandidat"}
 {"kata": "you're", "frek": 135, "status": "kosong"}
 {"kata": "last", "frek": 136, "status": "ada-kandidat"}
+{"kata": "bind", "frek": 137, "status": "TERVERIFIKASI"}
 {"kata": "that's", "frek": 137, "status": "kosong"}
 {"kata": "while", "frek": 138, "status": "TERVERIFIKASI"}
 {"kata": "best", "frek": 139, "status": "ada-kandidat"}
@@ -154,16 +167,17 @@
 {"kata": "am", "frek": 153, "status": "ada-kandidat"}
 {"kata": "come", "frek": 154, "status": "TERVERIFIKASI"}
 {"kata": "part", "frek": 155, "status": "TERVERIFIKASI"}
+{"kata": "rock", "frek": 156, "status": "TERVERIFIKASI"}
 {"kata": "state", "frek": 156, "status": "ada-kandidat"}
 {"kata": "three", "frek": 157, "status": "TERVERIFIKASI"}
 {"kata": "around", "frek": 158, "status": "ada-kandidat"}
 {"kata": "between", "frek": 159, "status": "TERVERIFIKASI"}
 {"kata": "always", "frek": 160, "status": "TERVERIFIKASI"}
 {"kata": "better", "frek": 161, "status": "ada-kandidat"}
+{"kata": "mist", "frek": 161, "status": "TERVERIFIKASI"}
 {"kata": "find", "frek": 162, "status": "TERVERIFIKASI"}
 {"kata": "help", "frek": 163, "status": "TERVERIFIKASI"}
 {"kata": "high", "frek": 164, "status": "ada-kandidat"}
-{"kata": "little", "frek": 165, "status": "TERVERIFIKASI"}
 {"kata": "old", "frek": 166, "status": "TERVERIFIKASI"}
 {"kata": "since", "frek": 167, "status": "TERVERIFIKASI"}
 {"kata": "another", "frek": 168, "status": "ada-kandidat"}
@@ -186,6 +200,7 @@
 {"kata": "against", "frek": 185, "status": "TERVERIFIKASI"}
 {"kata": "didn't", "frek": 186, "status": "ada-kandidat"}
 {"kata": "end", "frek": 187, "status": "TERVERIFIKASI"}
+{"kata": "filthy", "frek": 188, "status": "TERVERIFIKASI"}
 {"kata": "found", "frek": 188, "status": "ada-kandidat"}
 {"kata": "must", "frek": 189, "status": "ada-kandidat"}
 {"kata": "show", "frek": 190, "status": "TERVERIFIKASI"}
@@ -959,7 +974,6 @@
 {"kata": "respect", "frek": 958, "status": "ada-kandidat"}
 {"kata": "response", "frek": 959, "status": "ada-kandidat"}
 {"kata": "river", "frek": 960, "status": "TERVERIFIKASI"}
-{"kata": "rock", "frek": 961, "status": "TERVERIFIKASI"}
 {"kata": "shall", "frek": 962, "status": "ada-kandidat"}
 {"kata": "speak", "frek": 963, "status": "TERVERIFIKASI"}
 {"kata": "specific", "frek": 964, "status": "ada-kandidat"}
@@ -2715,7 +2729,6 @@
 {"kata": "expansion", "frek": 2714, "status": "ada-kandidat"}
 {"kata": "he'll", "frek": 2715, "status": "kosong"}
 {"kata": "heavily", "frek": 2716, "status": "ada-kandidat"}
-{"kata": "hide", "frek": 2717, "status": "TERVERIFIKASI"}
 {"kata": "incident", "frek": 2718, "status": "ada-kandidat"}
 {"kata": "irish", "frek": 2719, "status": "ada-kandidat"}
 {"kata": "linked", "frek": 2720, "status": "kosong"}
@@ -2740,7 +2753,6 @@
 {"kata": "anniversary", "frek": 2739, "status": "ada-kandidat"}
 {"kata": "attractive", "frek": 2740, "status": "ada-kandidat"}
 {"kata": "bike", "frek": 2741, "status": "ada-kandidat"}
-{"kata": "broad", "frek": 2742, "status": "TERVERIFIKASI"}
 {"kata": "burn", "frek": 2743, "status": "TERVERIFIKASI"}
 {"kata": "cake", "frek": 2744, "status": "TERVERIFIKASI"}
 {"kata": "causing", "frek": 2745, "status": "ada-kandidat"}
@@ -4238,7 +4250,6 @@
 {"kata": "alien", "frek": 4237, "status": "ada-kandidat"}
 {"kata": "attacking", "frek": 4238, "status": "ada-kandidat"}
 {"kata": "awkward", "frek": 4239, "status": "ada-kandidat"}
-{"kata": "beast", "frek": 4240, "status": "TERVERIFIKASI"}
 {"kata": "beef", "frek": 4241, "status": "ada-kandidat"}
 {"kata": "candy", "frek": 4242, "status": "ada-kandidat"}
 {"kata": "carrier", "frek": 4243, "status": "ada-kandidat"}
@@ -4258,7 +4269,6 @@
 {"kata": "dialogue", "frek": 4257, "status": "ada-kandidat"}
 {"kata": "disabled", "frek": 4258, "status": "ada-kandidat"}
 {"kata": "distinct", "frek": 4259, "status": "ada-kandidat"}
-{"kata": "drag", "frek": 4260, "status": "TERVERIFIKASI"}
 {"kata": "educated", "frek": 4261, "status": "ada-kandidat"}
 {"kata": "eligible", "frek": 4262, "status": "ada-kandidat"}
 {"kata": "estimate", "frek": 4263, "status": "ada-kandidat"}
@@ -5001,7 +5011,6 @@
 {"kata": "eighth", "frek": 5000, "status": "kosong"}
 {"kata": "experiments", "frek": 5001, "status": "ada-kandidat"}
 {"kata": "fa", "frek": 5002, "status": "ada-kandidat"}
-{"kata": "flesh", "frek": 5003, "status": "TERVERIFIKASI"}
 {"kata": "flip", "frek": 5004, "status": "ada-kandidat"}
 {"kata": "forty", "frek": 5005, "status": "ada-kandidat"}
 {"kata": "generous", "frek": 5006, "status": "TERVERIFIKASI"}
@@ -7258,7 +7267,6 @@
 {"kata": "geographic", "frek": 7257, "status": "ada-kandidat"}
 {"kata": "glenn", "frek": 7258, "status": "ada-kandidat"}
 {"kata": "grande", "frek": 7259, "status": "ada-kandidat"}
-{"kata": "grasp", "frek": 7260, "status": "TERVERIFIKASI"}
 {"kata": "handy", "frek": 7261, "status": "ada-kandidat"}
 {"kata": "hardcore", "frek": 7262, "status": "ada-kandidat"}
 {"kata": "harmful", "frek": 7263, "status": "ada-kandidat"}
@@ -9346,7 +9354,6 @@
 {"kata": "explode", "frek": 9345, "status": "ada-kandidat"}
 {"kata": "extraction", "frek": 9346, "status": "ada-kandidat"}
 {"kata": "fatty", "frek": 9347, "status": "ada-kandidat"}
-{"kata": "filthy", "frek": 9348, "status": "TERVERIFIKASI"}
 {"kata": "fletcher", "frek": 9349, "status": "ada-kandidat"}
 {"kata": "flush", "frek": 9350, "status": "ada-kandidat"}
 {"kata": "font", "frek": 9351, "status": "ada-kandidat"}
@@ -10050,7 +10057,6 @@
 {"kata": "attach", "frek": 10049, "status": "ada-kandidat"}
 {"kata": "awaiting", "frek": 10050, "status": "ada-kandidat"}
 {"kata": "bayern", "frek": 10051, "status": "ada-kandidat"}
-{"kata": "bind", "frek": 10052, "status": "TERVERIFIKASI"}
 {"kata": "blessings", "frek": 10053, "status": "ada-kandidat"}
 {"kata": "blu", "frek": 10054, "status": "kosong"}
 {"kata": "bluetooth", "frek": 10055, "status": "ada-kandidat"}
@@ -11422,7 +11428,6 @@
 {"kata": "meredith", "frek": 11423, "status": "ada-kandidat"}
 {"kata": "merged", "frek": 11424, "status": "ada-kandidat"}
 {"kata": "merits", "frek": 11425, "status": "ada-kandidat"}
-{"kata": "mist", "frek": 11426, "status": "TERVERIFIKASI"}
 {"kata": "mole", "frek": 11427, "status": "ada-kandidat"}
 {"kata": "molecule", "frek": 11428, "status": "ada-kandidat"}
 {"kata": "monarchy", "frek": 11429, "status": "ada-kandidat"}
@@ -12199,7 +12204,6 @@
 {"kata": "beforehand", "frek": 12200, "status": "ada-kandidat"}
 {"kata": "bipolar", "frek": 12201, "status": "ada-kandidat"}
 {"kata": "bladder", "frek": 12202, "status": "ada-kandidat"}
-{"kata": "blossom", "frek": 12203, "status": "TERVERIFIKASI"}
 {"kata": "body's", "frek": 12204, "status": "kosong"}
 {"kata": "bolts", "frek": 12205, "status": "ada-kandidat"}
 {"kata": "bombed", "frek": 12206, "status": "ada-kandidat"}
@@ -15986,7 +15990,6 @@
 {"kata": "horrendous", "frek": 15988, "status": "ada-kandidat"}
 {"kata": "horrified", "frek": 15989, "status": "ada-kandidat"}
 {"kata": "hostel", "frek": 15990, "status": "ada-kandidat"}
-{"kata": "hound", "frek": 15991, "status": "TERVERIFIKASI"}
 {"kata": "hugged", "frek": 15992, "status": "ada-kandidat"}
 {"kata": "illegitimate", "frek": 15993, "status": "ada-kandidat"}
 {"kata": "illicit", "frek": 15994, "status": "ada-kandidat"}
@@ -27875,7 +27878,6 @@
 {"kata": "ferrer", "frek": 27889, "status": "kosong"}
 {"kata": "fluctuating", "frek": 27890, "status": "ada-kandidat"}
 {"kata": "fong", "frek": 27891, "status": "ada-kandidat"}
-{"kata": "fowl", "frek": 27892, "status": "TERVERIFIKASI"}
 {"kata": "foxy", "frek": 27893, "status": "ada-kandidat"}
 {"kata": "franken", "frek": 27894, "status": "ada-kandidat"}
 {"kata": "freckles", "frek": 27895, "status": "ada-kandidat"}
@@ -299058,6 +299060,13 @@
 {"kata": "five-year-old", "frek": 301914, "status": "kosong"}
 {"kata": "home’s", "frek": 301915, "status": "kosong"}
 {"kata": "us", "frek": 301917, "status": "TERVERIFIKASI"}
+{"kata": "Chrimbos", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Chrimbus", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "chrimsels", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Chris Kindle", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Chrisco", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Chriscoe", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Chriscoes", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Chriscos", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Chrishall", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Chrislam", "frek": 999999, "status": "ada-kandidat"}
@@ -1007953,7 +1007962,6 @@
 {"kata": "thottery", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "thotties", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "thottish", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "thou", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "thoubs", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Thoudam", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "thoued", "frek": 999999, "status": "ada-kandidat"}
@@ -1009509,7 +1009517,6 @@
 {"kata": "throw together", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "throw true", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "throw under the bus", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "throw up", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "throw up a brick", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "throw up one's hands", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "throw up the sponge", "frek": 999999, "status": "ada-kandidat"}
@@ -1116812,6 +1116819,11 @@
 {"kata": "+1", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "+1s", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "+2", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "-andry", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "-ja", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "-ling", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "-ope", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "-phyll", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": ".22", "frek": 999999, "status": "ada-kandidat"}
 {"kata": ".22s", "frek": 999999, "status": "ada-kandidat"}
 {"kata": ".357", "frek": 999999, "status": "ada-kandidat"}
@@ -1267343,10 +1267355,3 @@
 {"kata": "Chretiens", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Chrimbles", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Chrimbo", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Chrimbos", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Chrimbus", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "chrimsels", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Chris Kindle", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Chrisco", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Chriscoe", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Chriscoes", "frek": 999999, "status": "ada-kandidat"}

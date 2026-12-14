@@ -296,6 +296,7 @@
 {"kata": "no", "frek": 204, "pos": true, "label": false}
 {"kata": "tanba", "frek": 206, "pos": true, "label": false}
 {"kata": "naran", "frek": 207, "pos": true, "label": false}
+{"kata": "-hun", "frek": 999999, "pos": true, "label": false}
 {"kata": "aan", "frek": 999999, "pos": false, "label": false}
 {"kata": "aas", "frek": 999999, "pos": false, "label": false}
 {"kata": "aat", "frek": 999999, "pos": true, "label": false}

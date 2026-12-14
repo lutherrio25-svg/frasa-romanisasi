@@ -11,6 +11,7 @@ Anti-dobel [nkey] · frek: min antara sumber · cap 49.999/bagian · idempoten
 import io, os, re, json, glob, unicodedata
 R = "C:/Users/STAR Corps/Documents/frasa"
 def nkey(w):
+    w = w.replace("​", "")
     w = unicodedata.normalize("NFKD", w.strip().lower())
     w = "".join(c for c in w if unicodedata.category(c) != "Mn")
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", w))
@@ -31,11 +32,11 @@ KATA_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
 tot_semua = 0
 for nama, kode in KODE.items():
     kata = {}
-    def tambah(w, fr):
+    def tambah(w, fr, afiks=False):
         w = w.strip()
         if not w or len(w) < 1 or not any(c.isalnum() for c in w):
             return
-        if w.startswith("-"):
+        if w.startswith("-") and not afiks:
             return
         k = nkey(w)
         try: fr = int(fr)
@@ -54,6 +55,13 @@ for nama, kode in KODE.items():
     if f and os.path.isfile(os.path.join(R, "laboratorium", "sumber", f)):
         for ln in io.open(os.path.join(R, "laboratorium", "sumber", f), encoding="utf-8", errors="ignore"):
             tambah(ln.strip(), 999999)
+    # 2a) KUNCI JAWABAN 07 — kata terverifikasi WAJIB ada di induk leksikon
+    for g in sorted(os.listdir(os.path.join(R, "kamus", "07-terverifikasi"))):
+        if re.fullmatch(re.escape(nama) + r"-(\d+)\.md", g):
+            for ln in io.open(os.path.join(R, "kamus", "07-terverifikasi", g), encoding="utf-8", errors="ignore"):
+                m2 = re.match(r"^\| \d+ \| ([^|]+) \| [^|]* \| [^|]* \| (\d+) \|$", ln)
+                if m2:
+                    tambah(m2.group(1), m2.group(2), afiks=True)  # entri afiks sah ['-lah','-가']
     # 2b) KBBI VI khusus indonesian [sumber JSON, bukan file kata]
     if nama == "indonesian":
         pj = os.path.join(R, "laboratorium", "sumber", "kbbi", "kbbi_v6_data.json")

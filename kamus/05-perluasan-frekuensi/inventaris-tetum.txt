@@ -296,6 +296,7 @@ ho	203
 no	204
 tanba	206
 naran	207
+-hun	999999
 aan	999999
 aas	999999
 aat	999999

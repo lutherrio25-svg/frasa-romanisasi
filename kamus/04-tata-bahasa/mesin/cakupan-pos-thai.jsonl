@@ -3,21 +3,27 @@
 {"kata": "เป็น", "frek": 3, "pos": true, "label": false}
 {"kata": "ใน", "frek": 4, "pos": true, "label": false}
 {"kata": "ของ", "frek": 5, "pos": true, "label": false}
+{"kata": "พวกคุณ", "frek": 5, "pos": true, "label": false}
 {"kata": "พวกมัน", "frek": 6, "pos": true, "label": false}
 {"kata": "มี", "frek": 6, "pos": true, "label": false}
 {"kata": "จะ", "frek": 7, "pos": true, "label": false}
 {"kata": "และ", "frek": 8, "pos": true, "label": false}
+{"kata": "ที่นี่", "frek": 9, "pos": true, "label": true}
 {"kata": "ไม่", "frek": 9, "pos": true, "label": false}
+{"kata": "ที่นั่น", "frek": 10, "pos": true, "label": false}
 {"kata": "ได้", "frek": 10, "pos": true, "label": false}
+{"kata": "ผู้ใด", "frek": 11, "pos": true, "label": false}
 {"kata": "ให้", "frek": 11, "pos": true, "label": false}
 {"kata": "ว่า", "frek": 12, "pos": true, "label": true}
 {"kata": "ไป", "frek": 13, "pos": true, "label": false}
+{"kata": "ไหน", "frek": 13, "pos": true, "label": false}
 {"kata": "มา", "frek": 14, "pos": true, "label": true}
 {"kata": "ก็", "frek": 15, "pos": true, "label": false}
 {"kata": "ๆ", "frek": 16, "pos": true, "label": false}
 {"kata": "ความ", "frek": 17, "pos": true, "label": false}
 {"kata": "คน", "frek": 18, "pos": true, "label": false}
 {"kata": "กับ", "frek": 19, "pos": true, "label": true}
+{"kata": "สองสาม", "frek": 20, "pos": true, "label": false}
 {"kata": "แล้ว", "frek": 20, "pos": true, "label": false}
 {"kata": "อยู่", "frek": 21, "pos": true, "label": true}
 {"kata": "หรือ", "frek": 22, "pos": true, "label": false}
@@ -56,6 +62,8 @@
 {"kata": "คือ", "frek": 56, "pos": true, "label": false}
 {"kata": "เห็น", "frek": 57, "pos": true, "label": false}
 {"kata": "จึง", "frek": 58, "pos": true, "label": false}
+{"kata": "เปลือก", "frek": 58, "pos": true, "label": false}
+{"kata": "ดอก", "frek": 59, "pos": true, "label": false}
 {"kata": "ทําให้", "frek": 59, "pos": true, "label": false}
 {"kata": "กว่า", "frek": 60, "pos": true, "label": false}
 {"kata": "ไทย", "frek": 61, "pos": true, "label": true}
@@ -84,6 +92,7 @@
 {"kata": "เช่น", "frek": 84, "pos": true, "label": true}
 {"kata": "อื่น", "frek": 85, "pos": true, "label": false}
 {"kata": "ครั้ง", "frek": 87, "pos": true, "label": false}
+{"kata": "ศอ", "frek": 87, "pos": true, "label": false}
 {"kata": "รู้", "frek": 88, "pos": true, "label": false}
 {"kata": "เอา", "frek": 89, "pos": true, "label": false}
 {"kata": "สอง", "frek": 90, "pos": true, "label": false}
@@ -114,6 +123,7 @@
 {"kata": "เคย", "frek": 115, "pos": true, "label": false}
 {"kata": "กลุ่ม", "frek": 117, "pos": true, "label": false}
 {"kata": "ปัญหา", "frek": 118, "pos": true, "label": false}
+{"kata": "ว่าย", "frek": 119, "pos": true, "label": false}
 {"kata": "สังคม", "frek": 119, "pos": true, "label": false}
 {"kata": "ใคร", "frek": 120, "pos": true, "label": false}
 {"kata": "หา", "frek": 121, "pos": true, "label": false}
@@ -139,6 +149,8 @@
 {"kata": "ขอ", "frek": 143, "pos": true, "label": false}
 {"kata": "ทํางาน", "frek": 144, "pos": true, "label": false}
 {"kata": "ระบบ", "frek": 145, "pos": true, "label": false}
+{"kata": "แช่เย็น", "frek": 145, "pos": true, "label": false}
+{"kata": "บวม", "frek": 146, "pos": true, "label": false}
 {"kata": "ใหญ่", "frek": 146, "pos": true, "label": false}
 {"kata": "ลูก", "frek": 147, "pos": true, "label": false}
 {"kata": "เอง", "frek": 148, "pos": true, "label": false}
@@ -173,6 +185,7 @@
 {"kata": "นัก", "frek": 182, "pos": true, "label": true}
 {"kata": "จัด", "frek": 183, "pos": true, "label": false}
 {"kata": "ช่วง", "frek": 184, "pos": true, "label": false}
+{"kata": "เฒ่า", "frek": 184, "pos": true, "label": false}
 {"kata": "ฝ่าย", "frek": 185, "pos": true, "label": false}
 {"kata": "เพียง", "frek": 186, "pos": true, "label": false}
 {"kata": "ลักษณะ", "frek": 187, "pos": true, "label": false}
@@ -180,6 +193,7 @@
 {"kata": "จํานวน", "frek": 189, "pos": true, "label": false}
 {"kata": "พวก", "frek": 191, "pos": true, "label": false}
 {"kata": "ตน", "frek": 192, "pos": true, "label": false}
+{"kata": "ละมุน", "frek": 193, "pos": true, "label": false}
 {"kata": "เริ่ม", "frek": 194, "pos": true, "label": false}
 {"kata": "สาว", "frek": 195, "pos": true, "label": false}
 {"kata": "เพื่อน", "frek": 196, "pos": true, "label": false}
@@ -204,7 +218,6 @@
 {"kata": "สําคัญ", "frek": 219, "pos": true, "label": false}
 {"kata": "เปิด", "frek": 220, "pos": true, "label": true}
 {"kata": "เศรษฐกิจ", "frek": 221, "pos": true, "label": false}
-{"kata": "ไหน", "frek": 222, "pos": true, "label": false}
 {"kata": "กระทํา", "frek": 223, "pos": true, "label": false}
 {"kata": "ตั้ง", "frek": 224, "pos": true, "label": true}
 {"kata": "เข้าใจ", "frek": 225, "pos": true, "label": false}
@@ -721,7 +734,6 @@
 {"kata": "เช้า", "frek": 779, "pos": true, "label": false}
 {"kata": "โดน", "frek": 780, "pos": true, "label": false}
 {"kata": "โต๊ะ", "frek": 783, "pos": true, "label": false}
-{"kata": "ทุน", "frek": 784, "pos": true, "label": true}
 {"kata": "พ่อแม่", "frek": 785, "pos": true, "label": false}
 {"kata": "ศูนย์", "frek": 786, "pos": true, "label": false}
 {"kata": "กา", "frek": 787, "pos": true, "label": false}
@@ -848,7 +860,6 @@
 {"kata": "เถอะ", "frek": 928, "pos": true, "label": false}
 {"kata": "พวกเรา", "frek": 929, "pos": true, "label": false}
 {"kata": "เพชร", "frek": 930, "pos": true, "label": false}
-{"kata": "ดอก", "frek": 931, "pos": true, "label": false}
 {"kata": "โรงพยาบาล", "frek": 932, "pos": true, "label": false}
 {"kata": "ความสําเร็จ", "frek": 933, "pos": true, "label": false}
 {"kata": "ประโยค", "frek": 934, "pos": true, "label": false}
@@ -1951,7 +1962,6 @@
 {"kata": "เกรง", "frek": 2198, "pos": true, "label": false}
 {"kata": "บัดนี้", "frek": 2199, "pos": true, "label": false}
 {"kata": "กุศล", "frek": 2202, "pos": true, "label": false}
-{"kata": "เปลือก", "frek": 2203, "pos": true, "label": false}
 {"kata": "ทารก", "frek": 2204, "pos": true, "label": false}
 {"kata": "มหาดไทย", "frek": 2205, "pos": true, "label": true}
 {"kata": "ในที่สุด", "frek": 2206, "pos": true, "label": false}
@@ -2704,7 +2714,6 @@
 {"kata": "สละ", "frek": 3097, "pos": true, "label": false}
 {"kata": "ลีลา", "frek": 3100, "pos": true, "label": false}
 {"kata": "ปารีส", "frek": 3101, "pos": true, "label": true}
-{"kata": "วาย", "frek": 3102, "pos": true, "label": false}
 {"kata": "เปียก", "frek": 3103, "pos": true, "label": false}
 {"kata": "แว่น", "frek": 3104, "pos": true, "label": false}
 {"kata": "ภาพถ่าย", "frek": 3105, "pos": true, "label": false}
@@ -3150,7 +3159,6 @@
 {"kata": "สินทรัพย์", "frek": 3640, "pos": true, "label": false}
 {"kata": "เท่านี้", "frek": 3641, "pos": true, "label": false}
 {"kata": "สาหัส", "frek": 3642, "pos": true, "label": false}
-{"kata": "เฒ่า", "frek": 3643, "pos": true, "label": false}
 {"kata": "อธิการบดี", "frek": 3644, "pos": true, "label": false}
 {"kata": "แกรม", "frek": 3645, "pos": true, "label": false}
 {"kata": "รวบ", "frek": 3646, "pos": true, "label": false}
@@ -3299,7 +3307,6 @@
 {"kata": "หยาง", "frek": 3814, "pos": true, "label": false}
 {"kata": "พริกไทย", "frek": 3816, "pos": true, "label": false}
 {"kata": "สวดมนต์", "frek": 3818, "pos": true, "label": false}
-{"kata": "บวม", "frek": 3821, "pos": true, "label": false}
 {"kata": "สายลม", "frek": 3822, "pos": true, "label": false}
 {"kata": "โคลน", "frek": 3823, "pos": true, "label": false}
 {"kata": "ไมเนอร์", "frek": 3824, "pos": true, "label": false}
@@ -5804,7 +5811,6 @@
 {"kata": "เปร", "frek": 6886, "pos": true, "label": true}
 {"kata": "เงินปันผล", "frek": 6887, "pos": true, "label": false}
 {"kata": "คงเหลือ", "frek": 6888, "pos": true, "label": false}
-{"kata": "ละมุน", "frek": 6889, "pos": true, "label": false}
 {"kata": "ลําเอียง", "frek": 6890, "pos": true, "label": false}
 {"kata": "โฟม", "frek": 6891, "pos": true, "label": false}
 {"kata": "ต้มยํา", "frek": 6892, "pos": true, "label": false}
@@ -9289,7 +9295,6 @@
 {"kata": "เถาวัลย์", "frek": 10994, "pos": true, "label": false}
 {"kata": "คุณศัพท์", "frek": 10995, "pos": true, "label": false}
 {"kata": "โลม", "frek": 10996, "pos": true, "label": false}
-{"kata": "แช่เย็น", "frek": 10997, "pos": true, "label": false}
 {"kata": "พังผืด", "frek": 10998, "pos": true, "label": false}
 {"kata": "ทุกหน", "frek": 10999, "pos": true, "label": false}
 {"kata": "คลื่นแสง", "frek": 11000, "pos": true, "label": false}
@@ -10100,7 +10105,6 @@
 {"kata": "ปีกลาย", "frek": 11957, "pos": true, "label": false}
 {"kata": "เปรื่อง", "frek": 11958, "pos": true, "label": false}
 {"kata": "แพ้ท้อง", "frek": 11961, "pos": true, "label": false}
-{"kata": "ศอ", "frek": 11962, "pos": true, "label": false}
 {"kata": "ธรรมราชา", "frek": 11963, "pos": true, "label": false}
 {"kata": "บาห์เรน", "frek": 11964, "pos": true, "label": true}
 {"kata": "พจมาน", "frek": 11965, "pos": true, "label": false}
@@ -51942,7 +51946,6 @@
 {"kata": "ทุนที่มีความเสี่ยง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทุนที่ใช้ในการดําเนินงาน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทันธ-", "frek": 999999, "pos": false, "label": false}
-{"kata": "ที่นั่น", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทันนีย์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทุนนิยมโดยรัฐ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทุนนอน", "frek": 999999, "pos": false, "label": false}
@@ -64917,7 +64920,6 @@
 {"kata": "ผู้ใช้เงินมือเติบ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ผู้ใช้เงินสุรุ่ยสุร่าย", "frek": 999999, "pos": true, "label": false}
 {"kata": "ผู้ใช้แรงงาน", "frek": 999999, "pos": true, "label": false}
-{"kata": "ผู้ใด", "frek": 999999, "pos": true, "label": false}
 {"kata": "ผู้ใฝ่ต่างเพศ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ผู้ใฝ่รู้", "frek": 999999, "pos": true, "label": false}
 {"kata": "ผู้ให้", "frek": 999999, "pos": true, "label": false}
@@ -66859,7 +66861,6 @@
 {"kata": "พลูโรดอนต์", "frek": 999999, "pos": true, "label": false}
 {"kata": "พวกกอธ", "frek": 999999, "pos": true, "label": false}
 {"kata": "พวกขวาจัด", "frek": 999999, "pos": true, "label": false}
-{"kata": "พวกคุณ", "frek": 999999, "pos": true, "label": false}
 {"kata": "พวกคตินิยมเหนือเหตุผล", "frek": 999999, "pos": true, "label": false}
 {"kata": "พวกคนผิวดํา", "frek": 999999, "pos": true, "label": false}
 {"kata": "พวกความคิดสุดโต่ง", "frek": 999999, "pos": true, "label": false}
@@ -86762,7 +86763,6 @@
 {"kata": "สองส่วนสาม", "frek": 999999, "pos": true, "label": false}
 {"kata": "ส่องสว่าง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ส่องสว่างอย่างฟอสฟอรัส", "frek": 999999, "pos": true, "label": false}
-{"kata": "สองสาม", "frek": 999999, "pos": true, "label": false}
 {"kata": "สองสามนิ้ว", "frek": 999999, "pos": true, "label": false}
 {"kata": "สองหน้า", "frek": 999999, "pos": false, "label": false}
 {"kata": "สองเท่า", "frek": 999999, "pos": true, "label": false}

@@ -7,6 +7,7 @@ ay	6
 isang	7
 hindi	8
 ito	9
+doon	10
 ko	10
 kung	11
 may	12
@@ -29,6 +30,7 @@ rin	28
 ka	29
 dahil	30
 din	31
+munti	32
 upang	32
 kaya	33
 nito	34
@@ -52,6 +54,7 @@ kanilang	51
 pang	52
 buhay	53
 wala	54
+binhi	55
 di	55
 dapat	56
 iba	57
@@ -94,15 +97,19 @@ naging	93
 pagkatapos	94
 tulad	95
 babae	96
+dumura	96
 bansa	97
 maging	98
+umihip	98
 man	99
 kailangan	100
 loob	101
 tayo	102
 habang	103
+mag-isip	104
 talaga	104
 kanya	105
+umamoy	105
 kayo	106
 anak	107
 buong	108
@@ -110,10 +117,13 @@ daw	109
 sarili	110
 and	111
 bago	112
+mangaso	112
 unang	113
 to	114
 bagong	115
 dalawang	116
+sumaksak	116
+kamutin	117
 mukha	117
 itong	118
 pilipinas	119
@@ -128,20 +138,26 @@ parang	127
 sabihin	128
 akin	129
 bayan	130
+pumisil	130
 ilalim	131
+magkuskos	131
 nya	132
 diyos	133
+magpunas	133
 lalo	134
 sakit	135
 kang	136
+magtali	137
 uri	137
 bawat	138
+magtahi	138
 in	139
 lugar	140
 yun	141
 aaral	142
 bahagi	143
 tunay	144
+umagos	144
 huwag	145
 mundo	146
 sana	147
@@ -503,7 +519,6 @@ tahanan	502
 anyo	503
 biglang	504
 by	505
-doon	506
 edukasyon	507
 game	508
 ganda	509
@@ -935,7 +950,6 @@ naganap	934
 nakatira	935
 naninirahan	936
 natagpuan	937
-dumura	938
 number	938
 pakikipag	939
 palaging	940
@@ -6203,7 +6217,6 @@ bags	6201
 bango	6202
 bawiin	6203
 baywang	6204
-binhi	6205
 brazil	6206
 bulkan	6207
 busog	6208
@@ -10466,7 +10479,6 @@ meal	10467
 mila	10468
 minorya	10469
 moderno	10470
-munti	10471
 musta	10472
 nababahala	10473
 nadamay	10474
@@ -44947,7 +44959,6 @@ kamuplas	999999
 kamuráhan	999999
 kamusta ka na	999999
 kamutihán	999999
-kamutin	999999
 kamya	999999
 kamyas	999999
 kamyon	999999
@@ -49959,7 +49970,6 @@ mag-ipon	999999
 mag-iras	999999
 mag-isa	999999
 mag-isang-dibdib	999999
-mag-isip	999999
 mag-isíp-isíp	999999
 mag-iskedyul	999999
 mag-istambay	999999
@@ -50304,7 +50314,6 @@ magkumot	999999
 magkurbata	999999
 magkusang-loob	999999
 magkusi	999999
-magkuskos	999999
 magkutsara	999999
 magkutsaron	999999
 magkuwenta	999999
@@ -50569,7 +50578,6 @@ magprodukto	999999
 magproseso	999999
 magprotesta	999999
 magpugót	999999
-magpunas	999999
 magpuyat	999999
 magrasa	999999
 magrasal	999999
@@ -50649,12 +50657,10 @@ magtaban	999999
 magtábing	999999
 magtae	999999
 magtagísan	999999
-magtahi	999999
 magtahî-tahî	999999
 magtaingang-kawali	999999
 magtaksil	999999
 magtalas	999999
-magtali	999999
 magtalo	999999
 magtampo sa bigas	999999
 magtanan	999999
@@ -51883,7 +51889,6 @@ mangaroling	999999
 mangasambahay	999999
 mangaséra	999999
 mangasím	999999
-mangaso	999999
 mangastilà	999999
 mangasúl	999999
 mangatal	999999
@@ -60829,7 +60834,6 @@ pumiksí	999999
 pumilípit	999999
 puminid	999999
 pumisik	999999
-pumisil	999999
 pumoon	999999
 pumormál	999999
 pumpon	999999
@@ -64509,7 +64513,6 @@ sumakamáy	999999
 sumakláp	999999
 sumakláy	999999
 sumaklób	999999
-sumaksak	999999
 sumakses	999999
 sumalahat	999999
 sumalamin	999999
@@ -67736,7 +67739,6 @@ umabyad	999999
 umabyóg-abyóg	999999
 umagahas	999999
 umagnas	999999
-umagos	999999
 Umajamnón	999999
 umákab	999999
 umákay	999999
@@ -67752,7 +67754,6 @@ umalog	999999
 umálon-alón	999999
 umalulong	999999
 umambon	999999
-umamoy	999999
 umampáng-ampáng	999999
 umang	999999
 umángan	999999
@@ -67785,7 +67786,6 @@ umepal	999999
 umeskála	999999
 umid	999999
 umido	999999
-umihip	999999
 Umiidlip	999999
 umiintindi	999999
 umikot asukal	999999

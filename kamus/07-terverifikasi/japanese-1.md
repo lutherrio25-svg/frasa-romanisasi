@@ -44,10 +44,8 @@
 | 37 | -的 | -de | -if | 999999 |
 | 38 | -線 | -xian | pori | 999999 |
 | 39 | -者 | -zhe | orang | 999999 |
-| 40 | … | ... | tanda elipsis | 999999 |
 | 41 | ... ところ | ... tokoro | hampir saja | 999999 |
 | 42 | ... 万歳 | ... wan sui | hidup | 999999 |
-| 43 | …… | ...... | tanda elipsis | 999999 |
 | 44 | ……といいます | ...... to iimasu | nama saya | 999999 |
 | 45 | ……と申します | ...... to moushimasu | nama saya | 999999 |
 | 46 | ……により | ...... ni yori | karena | 999999 |
@@ -184,14 +182,8 @@
 | 177 | 70年代 | 70nian dai niandai | tahun tujuh puluhan | 999999 |
 | 178 | 80年代 | 80nian dai niandai | tahun delapan puluhan | 999999 |
 | 179 | 90年代 | 90nian dai niandai | tahun sembilan puluhan | 999999 |
-| 180 | ？ | ? | tanda tanya | 999999 |
 | 181 | ×印を付ける | x shirushi wo tsukeru | silang | 999999 |
-| 182 | 。 | 。 | titik | 999999 |
 | 183 | 〇 | rei | nol | 999999 |
-| 184 | 「 | 「 | tanda petik | 999999 |
-| 185 | 」 | 」 | tanda petik | 999999 |
-| 186 | 『 | 『 | tanda petik | 999999 |
-| 187 | 』 | 』 | tanda petik | 999999 |
 | 188 | 〔値段などで〕押し問答する | ( nedan nado de ) oshi mondou suru | tawar | 999999 |
 | 189 | 〜か | ~ ka | beberapa | 999999 |
 | 190 | 〜を見つけ出す | ~ wo mitsuke dasu | melacak | 999999 |

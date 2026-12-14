@@ -1,9 +1,11 @@
 yang	1
 dan	2
 di	3
+kami	4
 tak	4
 boleh	5
 dengan	6
+dia orang	6
 untuk	7
 saya	8
 ini	9
@@ -12,19 +14,24 @@ dalam	11
 dari	12
 orang	13
 aku	14
+apabila	14
 tapi	15
 kau	16
 kita	17
+segala	17
 nak	18
 adalah	19
 ke	20
 semua	21
 ada	22
+esa	22
 pada	23
 apa	24
+telu	24
 lagi	25
 buat	26
 dah	27
+raya	27
 bukan	28
 jadi	29
 mana	30
@@ -35,26 +42,34 @@ anda	34
 kepada	35
 daripada	36
 ialah	37
+laki-laki	37
 ia	38
+kanak-kanak	39
 telah	39
 baik	40
 lebih	41
 mereka	42
 sekolah	43
+haiwan	44
 satu	44
 jangan	45
 tahu	46
+unggas	46
+asu	47
 hari	47
 juga	48
 rasa	49
 kalau	50
 ni	51
 atau	52
+rimba	52
 bagi	53
 anak	54
+biji	55
 lain	55
 tu	56
 cakap	57
+kulit kayu	58
 seorang	58
 seperti	59
 akan	60
@@ -69,6 +84,7 @@ tempat	68
 baru	69
 lihat	70
 lelaki	71
+hulu	72
 tiada	72
 pun	73
 malam	74
@@ -80,13 +96,16 @@ kan	79
 suka	80
 tetapi	81
 beliau	82
+tuhut	82
 dua	83
 hidup	84
-kami	85
+kepak	84
 masa	86
 pergi	87
 banyak	88
+belakang	88
 bila	89
+titik	89
 dunia	90
 hati	91
 kena	92
@@ -96,12 +115,17 @@ pernah	95
 salah	96
 atas	97
 besar	98
+meniup	98
+hirup	99
 memang	99
 bersama	100
+tawa	100
 kampung	101
+tengok	101
 rumah	102
 sebab	103
 beberapa	104
+cium	105
 kawasan	105
 nama	106
 bahawa	107
@@ -117,6 +141,7 @@ lama	115
 oleh	116
 sayang	117
 ibu	118
+korek	118
 jika	119
 lagu	120
 betul	121
@@ -135,7 +160,6 @@ tuhan	133
 dulu	134
 ketika	135
 manusia	136
-tengok	137
 diri	138
 kemudian	139
 minta	140
@@ -174,8 +198,9 @@ mati	172
 selalu	173
 takut	174
 guna	175
+kinantan	175
+lotong	176
 perlu	176
-apabila	177
 keluarga	178
 perempuan	179
 selepas	180
@@ -185,6 +210,7 @@ ingat	183
 the	184
 cuba	185
 kanak	186
+teruk	186
 kereta	187
 mesti	188
 semula	189
@@ -200,19 +226,23 @@ sebenarnya	198
 bodoh	199
 cuma	200
 duduk	201
+di dalam	202
 kasih	202
 mendapat	203
+serta	203
 ok	204
+jikalau	205
 punya	205
 and	206
+oleh kerana	206
 ayah	207
+gelaran	207
 bandar	208
 melayu	209
 okay	210
 kini	211
 mungkin	212
 tadi	213
-belakang	214
 cinta	215
 depan	216
 kuat	217
@@ -230,7 +260,6 @@ faham	228
 mengambil	229
 on	230
 percaya	231
-raya	232
 berapa	233
 biasa	234
 hilang	235
@@ -329,7 +358,6 @@ jenis	327
 kerajaan	328
 main	329
 memiliki	330
-segala	331
 supaya	332
 anjing	333
 bahasa	334
@@ -481,7 +509,6 @@ semoga	479
 senjata	480
 sistem	481
 terletak	482
-teruk	483
 agak	484
 guru	485
 lupakan	486
@@ -774,7 +801,6 @@ bermakna	772
 bermaksud	773
 bertemu	774
 dewan	775
-haiwan	776
 hi	777
 kemana	778
 komputer	779
@@ -819,7 +845,6 @@ korang	817
 liga	818
 mas	819
 sebarang	820
-serta	821
 tubuh	822
 yakin	823
 bentuk	824
@@ -1199,7 +1224,6 @@ sekejap	1197
 seni	1198
 serahkan	1199
 terlepas	1200
-titik	1201
 untukmu	1202
 adil	1203
 diberikan	1204
@@ -2697,7 +2721,6 @@ bersamamu	2695
 bersihkan	2696
 bimbit	2697
 carl	2698
-cium	2699
 diganti	2700
 diminta	2701
 diterjemahkan	2702
@@ -3399,7 +3422,6 @@ christian	3397
 dialah	3398
 diselamatkan	3399
 ep	3400
-gelaran	3401
 general	3402
 hope	3403
 jaminan	3404
@@ -3835,7 +3857,6 @@ andai	3833
 award	3834
 beratus	3835
 besaran	3836
-biji	3837
 botak	3838
 cantiknya	3839
 case	3840
@@ -3920,7 +3941,6 @@ formula	3918
 fred	3919
 gary	3920
 hill	3921
-hulu	3922
 itik	3923
 jangkitan	3924
 ketenteraan	3925
@@ -6482,7 +6502,6 @@ diluluskan	6480
 dimanakah	6481
 dipelajari	6482
 diplomatik	6483
-esa	6484
 falls	6485
 fikirlah	6486
 firma	6487
@@ -6595,7 +6614,6 @@ ipad	6593
 iran	6594
 island	6595
 jenderal	6596
-jikalau	6597
 kapas	6598
 kekadang	6599
 kenny	6600
@@ -7521,7 +7539,6 @@ pu	7519
 reed	7520
 resepi	7521
 ride	7522
-rimba	7523
 risalah	7524
 romawi	7525
 sehinggakan	7526
@@ -7624,7 +7641,6 @@ kewajipan	7622
 klip	7623
 klon	7624
 komponen	7625
-korek	7626
 korporat	7627
 kuang	7628
 kue	7629
@@ -8238,7 +8254,6 @@ kebon	8236
 kelainan	8237
 kelana	8238
 kemewahan	8239
-kepak	8240
 kepelbagaian	8241
 kerani	8242
 kerat	8243
@@ -10565,7 +10580,6 @@ sure	10563
 syarikatnya	10564
 tamparan	10565
 tangkas	10566
-tawa	10567
 tertumpu	10568
 terukir	10569
 tiupan	10570
@@ -11374,7 +11388,6 @@ mengosongkan	11372
 mengukir	11373
 mengunyah	11374
 mengurniakan	11375
-meniup	11376
 menjaganya	11377
 menstabilkan	11378
 menuruni	11379
@@ -14489,7 +14502,6 @@ haq	14489
 haslam	14490
 heinz	14491
 hentakan	14492
-hirup	14493
 hisyam	14494
 hor	14495
 hunting	14496
@@ -22537,7 +22549,6 @@ apply	22540
 aramco	22541
 ario	22542
 ashita	22543
-asu	22544
 ayatnya	22545
 baitullah	22546
 barn	22547
@@ -27818,6 +27829,8 @@ undang-undang	27823
 usip	27824
 'abdi	999999
 (کڤولاوان کوکوس (کيليڠ	999999
+-kau	999999
+-ku	999999
 ... belas	999999
 ... بلس	999999
 1 makabe	999999
@@ -41490,7 +41503,6 @@ di atas	999999
 di bawah	999999
 di bawah umur	999999
 di belakang	999999
-di dalam	999999
 di depan	999999
 di luar	999999
 di luar dugaan	999999
@@ -41509,7 +41521,6 @@ di tengah	999999
 di-	999999
 di- -i	999999
 di- -kan	999999
-dia orang	999999
 dia-	999999
 diabahkan	999999
 diabar	999999
@@ -51823,7 +51834,6 @@ kamuskan	999999
 kanaah	999999
 kanaat	999999
 kanabis	999999
-kanak-kanak	999999
 kananga	999999
 kanaq	999999
 kanara	999999
@@ -55464,7 +55474,6 @@ kimpus	999999
 Kimura	999999
 kina	999999
 kinang	999999
-kinantan	999999
 kinar	999999
 kinayah	999999
 kinca	999999
@@ -56479,7 +56488,6 @@ kulit ari	999999
 kulit berwarna	999999
 kulit bumi	999999
 kulit hitam	999999
-kulit kayu	999999
 kulit kayu manis	999999
 kulit keras	999999
 kulit khatan	999999
@@ -56885,7 +56893,6 @@ lake district	999999
 lakeland	999999
 laken	999999
 lakeside	999999
-laki-laki	999999
 laklakan	999999
 lakmus	999999
 laknatullah	999999
@@ -58624,7 +58631,6 @@ lotik	999999
 lotion	999999
 loto	999999
 lotok	999999
-lotong	999999
 lottery	999999
 lotto	999999
 lotud	999999
@@ -70920,7 +70926,6 @@ olden	999999
 oldenburg	999999
 oleander	999999
 oleh itu	999999
-oleh kerana	999999
 oleh sebab	999999
 oleh sebab itu	999999
 oleh sebab yang demikian	999999
@@ -86938,7 +86943,6 @@ telling	999999
 tellus	999999
 telnet	999999
 telotak	999999
-telu	999999
 telu belas	999999
 telu likur	999999
 telugu	999999
@@ -89947,7 +89951,6 @@ tuhfatulajnas	999999
 tuhmah	999999
 tuhu	999999
 tuhus	999999
-tuhut	999999
 tuidi	999999
 tuileries	999999
 tuileries gardens	999999
@@ -90683,7 +90686,6 @@ ungar	999999
 unggal	999999
 unggang	999999
 unggang-unggit	999999
-unggas	999999
 unggas domestik	999999
 unggat	999999
 ungguk	999999

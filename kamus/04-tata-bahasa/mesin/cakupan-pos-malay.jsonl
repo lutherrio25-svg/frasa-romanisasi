@@ -1,9 +1,11 @@
 {"kata": "yang", "frek": 1, "pos": true, "label": true}
 {"kata": "dan", "frek": 2, "pos": true, "label": true}
 {"kata": "di", "frek": 3, "pos": true, "label": true}
+{"kata": "kami", "frek": 4, "pos": true, "label": true}
 {"kata": "tak", "frek": 4, "pos": true, "label": true}
 {"kata": "boleh", "frek": 5, "pos": true, "label": false}
 {"kata": "dengan", "frek": 6, "pos": true, "label": false}
+{"kata": "dia orang", "frek": 6, "pos": true, "label": false}
 {"kata": "untuk", "frek": 7, "pos": true, "label": false}
 {"kata": "saya", "frek": 8, "pos": true, "label": true}
 {"kata": "ini", "frek": 9, "pos": true, "label": true}
@@ -12,19 +14,24 @@
 {"kata": "dari", "frek": 12, "pos": true, "label": true}
 {"kata": "orang", "frek": 13, "pos": true, "label": true}
 {"kata": "aku", "frek": 14, "pos": true, "label": true}
+{"kata": "apabila", "frek": 14, "pos": true, "label": false}
 {"kata": "tapi", "frek": 15, "pos": true, "label": false}
 {"kata": "kau", "frek": 16, "pos": true, "label": true}
 {"kata": "kita", "frek": 17, "pos": true, "label": true}
+{"kata": "segala", "frek": 17, "pos": true, "label": true}
 {"kata": "nak", "frek": 18, "pos": true, "label": true}
 {"kata": "adalah", "frek": 19, "pos": true, "label": false}
 {"kata": "ke", "frek": 20, "pos": true, "label": true}
 {"kata": "semua", "frek": 21, "pos": true, "label": false}
 {"kata": "ada", "frek": 22, "pos": true, "label": true}
+{"kata": "esa", "frek": 22, "pos": true, "label": true}
 {"kata": "pada", "frek": 23, "pos": true, "label": true}
 {"kata": "apa", "frek": 24, "pos": true, "label": true}
+{"kata": "telu", "frek": 24, "pos": true, "label": false}
 {"kata": "lagi", "frek": 25, "pos": true, "label": true}
 {"kata": "buat", "frek": 26, "pos": true, "label": false}
 {"kata": "dah", "frek": 27, "pos": true, "label": true}
+{"kata": "raya", "frek": 27, "pos": true, "label": true}
 {"kata": "bukan", "frek": 28, "pos": true, "label": true}
 {"kata": "jadi", "frek": 29, "pos": true, "label": false}
 {"kata": "mana", "frek": 30, "pos": true, "label": true}
@@ -35,26 +42,34 @@
 {"kata": "kepada", "frek": 35, "pos": true, "label": false}
 {"kata": "daripada", "frek": 36, "pos": true, "label": false}
 {"kata": "ialah", "frek": 37, "pos": true, "label": false}
+{"kata": "laki-laki", "frek": 37, "pos": true, "label": false}
 {"kata": "ia", "frek": 38, "pos": true, "label": true}
+{"kata": "kanak-kanak", "frek": 39, "pos": true, "label": false}
 {"kata": "telah", "frek": 39, "pos": true, "label": false}
 {"kata": "baik", "frek": 40, "pos": true, "label": true}
 {"kata": "lebih", "frek": 41, "pos": true, "label": false}
 {"kata": "mereka", "frek": 42, "pos": true, "label": false}
 {"kata": "sekolah", "frek": 43, "pos": true, "label": false}
+{"kata": "haiwan", "frek": 44, "pos": true, "label": false}
 {"kata": "satu", "frek": 44, "pos": true, "label": false}
 {"kata": "jangan", "frek": 45, "pos": true, "label": false}
 {"kata": "tahu", "frek": 46, "pos": true, "label": false}
+{"kata": "unggas", "frek": 46, "pos": true, "label": false}
+{"kata": "asu", "frek": 47, "pos": true, "label": true}
 {"kata": "hari", "frek": 47, "pos": true, "label": true}
 {"kata": "juga", "frek": 48, "pos": true, "label": true}
 {"kata": "rasa", "frek": 49, "pos": true, "label": true}
 {"kata": "kalau", "frek": 50, "pos": true, "label": false}
 {"kata": "ni", "frek": 51, "pos": true, "label": true}
 {"kata": "atau", "frek": 52, "pos": true, "label": false}
+{"kata": "rimba", "frek": 52, "pos": true, "label": false}
 {"kata": "bagi", "frek": 53, "pos": true, "label": true}
 {"kata": "anak", "frek": 54, "pos": true, "label": true}
+{"kata": "biji", "frek": 55, "pos": true, "label": false}
 {"kata": "lain", "frek": 55, "pos": true, "label": true}
 {"kata": "tu", "frek": 56, "pos": true, "label": true}
 {"kata": "cakap", "frek": 57, "pos": true, "label": false}
+{"kata": "kulit kayu", "frek": 58, "pos": true, "label": false}
 {"kata": "seorang", "frek": 58, "pos": true, "label": false}
 {"kata": "seperti", "frek": 59, "pos": true, "label": false}
 {"kata": "akan", "frek": 60, "pos": true, "label": true}
@@ -69,6 +84,7 @@
 {"kata": "baru", "frek": 69, "pos": true, "label": true}
 {"kata": "lihat", "frek": 70, "pos": true, "label": false}
 {"kata": "lelaki", "frek": 71, "pos": true, "label": false}
+{"kata": "hulu", "frek": 72, "pos": true, "label": false}
 {"kata": "tiada", "frek": 72, "pos": true, "label": false}
 {"kata": "pun", "frek": 73, "pos": true, "label": true}
 {"kata": "malam", "frek": 74, "pos": true, "label": true}
@@ -80,13 +96,16 @@
 {"kata": "suka", "frek": 80, "pos": true, "label": true}
 {"kata": "tetapi", "frek": 81, "pos": true, "label": false}
 {"kata": "beliau", "frek": 82, "pos": true, "label": false}
+{"kata": "tuhut", "frek": 82, "pos": true, "label": false}
 {"kata": "dua", "frek": 83, "pos": true, "label": true}
 {"kata": "hidup", "frek": 84, "pos": true, "label": false}
-{"kata": "kami", "frek": 85, "pos": true, "label": true}
+{"kata": "kepak", "frek": 84, "pos": true, "label": false}
 {"kata": "masa", "frek": 86, "pos": true, "label": true}
 {"kata": "pergi", "frek": 87, "pos": true, "label": false}
 {"kata": "banyak", "frek": 88, "pos": true, "label": false}
+{"kata": "belakang", "frek": 88, "pos": true, "label": false}
 {"kata": "bila", "frek": 89, "pos": true, "label": true}
+{"kata": "titik", "frek": 89, "pos": true, "label": false}
 {"kata": "dunia", "frek": 90, "pos": true, "label": false}
 {"kata": "hati", "frek": 91, "pos": true, "label": false}
 {"kata": "kena", "frek": 92, "pos": true, "label": true}
@@ -96,12 +115,17 @@
 {"kata": "salah", "frek": 96, "pos": true, "label": true}
 {"kata": "atas", "frek": 97, "pos": true, "label": false}
 {"kata": "besar", "frek": 98, "pos": true, "label": true}
+{"kata": "meniup", "frek": 98, "pos": true, "label": false}
+{"kata": "hirup", "frek": 99, "pos": true, "label": false}
 {"kata": "memang", "frek": 99, "pos": true, "label": false}
 {"kata": "bersama", "frek": 100, "pos": true, "label": false}
+{"kata": "tawa", "frek": 100, "pos": true, "label": true}
 {"kata": "kampung", "frek": 101, "pos": true, "label": true}
+{"kata": "tengok", "frek": 101, "pos": true, "label": false}
 {"kata": "rumah", "frek": 102, "pos": true, "label": true}
 {"kata": "sebab", "frek": 103, "pos": true, "label": false}
 {"kata": "beberapa", "frek": 104, "pos": true, "label": false}
+{"kata": "cium", "frek": 105, "pos": true, "label": false}
 {"kata": "kawasan", "frek": 105, "pos": true, "label": false}
 {"kata": "nama", "frek": 106, "pos": true, "label": true}
 {"kata": "bahawa", "frek": 107, "pos": true, "label": false}
@@ -117,6 +141,7 @@
 {"kata": "oleh", "frek": 116, "pos": true, "label": false}
 {"kata": "sayang", "frek": 117, "pos": true, "label": false}
 {"kata": "ibu", "frek": 118, "pos": true, "label": false}
+{"kata": "korek", "frek": 118, "pos": true, "label": false}
 {"kata": "jika", "frek": 119, "pos": true, "label": false}
 {"kata": "lagu", "frek": 120, "pos": true, "label": false}
 {"kata": "betul", "frek": 121, "pos": true, "label": true}
@@ -135,7 +160,6 @@
 {"kata": "dulu", "frek": 134, "pos": true, "label": false}
 {"kata": "ketika", "frek": 135, "pos": true, "label": false}
 {"kata": "manusia", "frek": 136, "pos": true, "label": false}
-{"kata": "tengok", "frek": 137, "pos": true, "label": false}
 {"kata": "diri", "frek": 138, "pos": true, "label": true}
 {"kata": "kemudian", "frek": 139, "pos": true, "label": false}
 {"kata": "minta", "frek": 140, "pos": true, "label": true}
@@ -174,8 +198,9 @@
 {"kata": "selalu", "frek": 173, "pos": true, "label": false}
 {"kata": "takut", "frek": 174, "pos": true, "label": false}
 {"kata": "guna", "frek": 175, "pos": true, "label": true}
+{"kata": "kinantan", "frek": 175, "pos": true, "label": false}
+{"kata": "lotong", "frek": 176, "pos": true, "label": false}
 {"kata": "perlu", "frek": 176, "pos": true, "label": false}
-{"kata": "apabila", "frek": 177, "pos": true, "label": false}
 {"kata": "keluarga", "frek": 178, "pos": true, "label": false}
 {"kata": "perempuan", "frek": 179, "pos": true, "label": false}
 {"kata": "selepas", "frek": 180, "pos": true, "label": false}
@@ -185,6 +210,7 @@
 {"kata": "the", "frek": 184, "pos": false, "label": true}
 {"kata": "cuba", "frek": 185, "pos": true, "label": true}
 {"kata": "kanak", "frek": 186, "pos": true, "label": true}
+{"kata": "teruk", "frek": 186, "pos": true, "label": false}
 {"kata": "kereta", "frek": 187, "pos": true, "label": true}
 {"kata": "mesti", "frek": 188, "pos": true, "label": false}
 {"kata": "semula", "frek": 189, "pos": true, "label": false}
@@ -200,19 +226,23 @@
 {"kata": "bodoh", "frek": 199, "pos": true, "label": true}
 {"kata": "cuma", "frek": 200, "pos": true, "label": true}
 {"kata": "duduk", "frek": 201, "pos": true, "label": false}
+{"kata": "di dalam", "frek": 202, "pos": true, "label": false}
 {"kata": "kasih", "frek": 202, "pos": true, "label": false}
 {"kata": "mendapat", "frek": 203, "pos": true, "label": false}
+{"kata": "serta", "frek": 203, "pos": true, "label": false}
 {"kata": "ok", "frek": 204, "pos": false, "label": true}
+{"kata": "jikalau", "frek": 205, "pos": true, "label": false}
 {"kata": "punya", "frek": 205, "pos": true, "label": false}
 {"kata": "and", "frek": 206, "pos": false, "label": true}
+{"kata": "oleh kerana", "frek": 206, "pos": true, "label": false}
 {"kata": "ayah", "frek": 207, "pos": true, "label": false}
+{"kata": "gelaran", "frek": 207, "pos": true, "label": false}
 {"kata": "bandar", "frek": 208, "pos": true, "label": true}
 {"kata": "melayu", "frek": 209, "pos": true, "label": true}
 {"kata": "okay", "frek": 210, "pos": false, "label": true}
 {"kata": "kini", "frek": 211, "pos": true, "label": true}
 {"kata": "mungkin", "frek": 212, "pos": true, "label": false}
 {"kata": "tadi", "frek": 213, "pos": true, "label": false}
-{"kata": "belakang", "frek": 214, "pos": true, "label": false}
 {"kata": "cinta", "frek": 215, "pos": true, "label": false}
 {"kata": "depan", "frek": 216, "pos": true, "label": false}
 {"kata": "kuat", "frek": 217, "pos": true, "label": false}
@@ -230,7 +260,6 @@
 {"kata": "mengambil", "frek": 229, "pos": true, "label": false}
 {"kata": "on", "frek": 230, "pos": false, "label": true}
 {"kata": "percaya", "frek": 231, "pos": true, "label": false}
-{"kata": "raya", "frek": 232, "pos": true, "label": true}
 {"kata": "berapa", "frek": 233, "pos": true, "label": false}
 {"kata": "biasa", "frek": 234, "pos": true, "label": false}
 {"kata": "hilang", "frek": 235, "pos": true, "label": false}
@@ -329,7 +358,6 @@
 {"kata": "kerajaan", "frek": 328, "pos": true, "label": false}
 {"kata": "main", "frek": 329, "pos": true, "label": true}
 {"kata": "memiliki", "frek": 330, "pos": true, "label": false}
-{"kata": "segala", "frek": 331, "pos": true, "label": true}
 {"kata": "supaya", "frek": 332, "pos": true, "label": false}
 {"kata": "anjing", "frek": 333, "pos": true, "label": false}
 {"kata": "bahasa", "frek": 334, "pos": true, "label": false}
@@ -481,7 +509,6 @@
 {"kata": "senjata", "frek": 480, "pos": true, "label": false}
 {"kata": "sistem", "frek": 481, "pos": true, "label": false}
 {"kata": "terletak", "frek": 482, "pos": true, "label": false}
-{"kata": "teruk", "frek": 483, "pos": true, "label": false}
 {"kata": "agak", "frek": 484, "pos": true, "label": false}
 {"kata": "guru", "frek": 485, "pos": true, "label": true}
 {"kata": "lupakan", "frek": 486, "pos": false, "label": false}
@@ -774,7 +801,6 @@
 {"kata": "bermaksud", "frek": 773, "pos": true, "label": false}
 {"kata": "bertemu", "frek": 774, "pos": true, "label": false}
 {"kata": "dewan", "frek": 775, "pos": true, "label": true}
-{"kata": "haiwan", "frek": 776, "pos": true, "label": false}
 {"kata": "hi", "frek": 777, "pos": false, "label": true}
 {"kata": "kemana", "frek": 778, "pos": false, "label": false}
 {"kata": "komputer", "frek": 779, "pos": true, "label": false}
@@ -819,7 +845,6 @@
 {"kata": "liga", "frek": 818, "pos": true, "label": true}
 {"kata": "mas", "frek": 819, "pos": true, "label": true}
 {"kata": "sebarang", "frek": 820, "pos": true, "label": false}
-{"kata": "serta", "frek": 821, "pos": true, "label": false}
 {"kata": "tubuh", "frek": 822, "pos": true, "label": false}
 {"kata": "yakin", "frek": 823, "pos": true, "label": false}
 {"kata": "bentuk", "frek": 824, "pos": true, "label": false}
@@ -1199,7 +1224,6 @@
 {"kata": "seni", "frek": 1198, "pos": true, "label": true}
 {"kata": "serahkan", "frek": 1199, "pos": false, "label": false}
 {"kata": "terlepas", "frek": 1200, "pos": true, "label": false}
-{"kata": "titik", "frek": 1201, "pos": true, "label": false}
 {"kata": "untukmu", "frek": 1202, "pos": false, "label": false}
 {"kata": "adil", "frek": 1203, "pos": true, "label": true}
 {"kata": "diberikan", "frek": 1204, "pos": true, "label": false}
@@ -2697,7 +2721,6 @@
 {"kata": "bersihkan", "frek": 2696, "pos": false, "label": false}
 {"kata": "bimbit", "frek": 2697, "pos": false, "label": false}
 {"kata": "carl", "frek": 2698, "pos": false, "label": true}
-{"kata": "cium", "frek": 2699, "pos": true, "label": false}
 {"kata": "diganti", "frek": 2700, "pos": false, "label": false}
 {"kata": "diminta", "frek": 2701, "pos": false, "label": false}
 {"kata": "diterjemahkan", "frek": 2702, "pos": false, "label": false}
@@ -3399,7 +3422,6 @@
 {"kata": "dialah", "frek": 3398, "pos": false, "label": false}
 {"kata": "diselamatkan", "frek": 3399, "pos": false, "label": false}
 {"kata": "ep", "frek": 3400, "pos": false, "label": false}
-{"kata": "gelaran", "frek": 3401, "pos": true, "label": false}
 {"kata": "general", "frek": 3402, "pos": false, "label": true}
 {"kata": "hope", "frek": 3403, "pos": true, "label": true}
 {"kata": "jaminan", "frek": 3404, "pos": true, "label": false}
@@ -3835,7 +3857,6 @@
 {"kata": "award", "frek": 3834, "pos": true, "label": false}
 {"kata": "beratus", "frek": 3835, "pos": false, "label": false}
 {"kata": "besaran", "frek": 3836, "pos": false, "label": false}
-{"kata": "biji", "frek": 3837, "pos": true, "label": false}
 {"kata": "botak", "frek": 3838, "pos": true, "label": false}
 {"kata": "cantiknya", "frek": 3839, "pos": false, "label": false}
 {"kata": "case", "frek": 3840, "pos": false, "label": true}
@@ -3920,7 +3941,6 @@
 {"kata": "fred", "frek": 3919, "pos": false, "label": true}
 {"kata": "gary", "frek": 3920, "pos": true, "label": true}
 {"kata": "hill", "frek": 3921, "pos": true, "label": true}
-{"kata": "hulu", "frek": 3922, "pos": true, "label": false}
 {"kata": "itik", "frek": 3923, "pos": true, "label": false}
 {"kata": "jangkitan", "frek": 3924, "pos": true, "label": false}
 {"kata": "ketenteraan", "frek": 3925, "pos": true, "label": false}
@@ -6482,7 +6502,6 @@
 {"kata": "dimanakah", "frek": 6481, "pos": false, "label": false}
 {"kata": "dipelajari", "frek": 6482, "pos": false, "label": false}
 {"kata": "diplomatik", "frek": 6483, "pos": true, "label": false}
-{"kata": "esa", "frek": 6484, "pos": true, "label": true}
 {"kata": "falls", "frek": 6485, "pos": false, "label": true}
 {"kata": "fikirlah", "frek": 6486, "pos": false, "label": false}
 {"kata": "firma", "frek": 6487, "pos": true, "label": false}
@@ -6595,7 +6614,6 @@
 {"kata": "iran", "frek": 6594, "pos": true, "label": true}
 {"kata": "island", "frek": 6595, "pos": false, "label": true}
 {"kata": "jenderal", "frek": 6596, "pos": true, "label": false}
-{"kata": "jikalau", "frek": 6597, "pos": true, "label": false}
 {"kata": "kapas", "frek": 6598, "pos": true, "label": true}
 {"kata": "kekadang", "frek": 6599, "pos": false, "label": false}
 {"kata": "kenny", "frek": 6600, "pos": false, "label": true}
@@ -7521,7 +7539,6 @@
 {"kata": "reed", "frek": 7520, "pos": true, "label": true}
 {"kata": "resepi", "frek": 7521, "pos": false, "label": false}
 {"kata": "ride", "frek": 7522, "pos": false, "label": false}
-{"kata": "rimba", "frek": 7523, "pos": true, "label": false}
 {"kata": "risalah", "frek": 7524, "pos": true, "label": false}
 {"kata": "romawi", "frek": 7525, "pos": false, "label": false}
 {"kata": "sehinggakan", "frek": 7526, "pos": false, "label": false}
@@ -7624,7 +7641,6 @@
 {"kata": "klip", "frek": 7623, "pos": true, "label": false}
 {"kata": "klon", "frek": 7624, "pos": true, "label": false}
 {"kata": "komponen", "frek": 7625, "pos": true, "label": false}
-{"kata": "korek", "frek": 7626, "pos": true, "label": false}
 {"kata": "korporat", "frek": 7627, "pos": true, "label": false}
 {"kata": "kuang", "frek": 7628, "pos": true, "label": true}
 {"kata": "kue", "frek": 7629, "pos": false, "label": true}
@@ -8238,7 +8254,6 @@
 {"kata": "kelainan", "frek": 8237, "pos": true, "label": false}
 {"kata": "kelana", "frek": 8238, "pos": true, "label": false}
 {"kata": "kemewahan", "frek": 8239, "pos": true, "label": false}
-{"kata": "kepak", "frek": 8240, "pos": true, "label": false}
 {"kata": "kepelbagaian", "frek": 8241, "pos": true, "label": false}
 {"kata": "kerani", "frek": 8242, "pos": true, "label": false}
 {"kata": "kerat", "frek": 8243, "pos": true, "label": false}
@@ -10565,7 +10580,6 @@
 {"kata": "syarikatnya", "frek": 10564, "pos": false, "label": false}
 {"kata": "tamparan", "frek": 10565, "pos": true, "label": false}
 {"kata": "tangkas", "frek": 10566, "pos": true, "label": false}
-{"kata": "tawa", "frek": 10567, "pos": true, "label": true}
 {"kata": "tertumpu", "frek": 10568, "pos": true, "label": false}
 {"kata": "terukir", "frek": 10569, "pos": true, "label": false}
 {"kata": "tiupan", "frek": 10570, "pos": true, "label": false}
@@ -11374,7 +11388,6 @@
 {"kata": "mengukir", "frek": 11373, "pos": true, "label": false}
 {"kata": "mengunyah", "frek": 11374, "pos": true, "label": false}
 {"kata": "mengurniakan", "frek": 11375, "pos": true, "label": false}
-{"kata": "meniup", "frek": 11376, "pos": true, "label": false}
 {"kata": "menjaganya", "frek": 11377, "pos": false, "label": false}
 {"kata": "menstabilkan", "frek": 11378, "pos": true, "label": false}
 {"kata": "menuruni", "frek": 11379, "pos": true, "label": false}
@@ -14489,7 +14502,6 @@
 {"kata": "haslam", "frek": 14490, "pos": false, "label": true}
 {"kata": "heinz", "frek": 14491, "pos": true, "label": true}
 {"kata": "hentakan", "frek": 14492, "pos": false, "label": false}
-{"kata": "hirup", "frek": 14493, "pos": true, "label": false}
 {"kata": "hisyam", "frek": 14494, "pos": false, "label": false}
 {"kata": "hor", "frek": 14495, "pos": false, "label": true}
 {"kata": "hunting", "frek": 14496, "pos": false, "label": true}
@@ -22537,7 +22549,6 @@
 {"kata": "aramco", "frek": 22541, "pos": false, "label": false}
 {"kata": "ario", "frek": 22542, "pos": false, "label": true}
 {"kata": "ashita", "frek": 22543, "pos": false, "label": false}
-{"kata": "asu", "frek": 22544, "pos": true, "label": true}
 {"kata": "ayatnya", "frek": 22545, "pos": false, "label": false}
 {"kata": "baitullah", "frek": 22546, "pos": false, "label": false}
 {"kata": "barn", "frek": 22547, "pos": false, "label": true}
@@ -27818,6 +27829,8 @@
 {"kata": "usip", "frek": 27824, "pos": false, "label": false}
 {"kata": "'abdi", "frek": 999999, "pos": true, "label": false}
 {"kata": "(کڤولاوان کوکوس (کيليڠ", "frek": 999999, "pos": false, "label": false}
+{"kata": "-kau", "frek": 999999, "pos": true, "label": false}
+{"kata": "-ku", "frek": 999999, "pos": true, "label": false}
 {"kata": "... belas", "frek": 999999, "pos": false, "label": false}
 {"kata": "... بلس", "frek": 999999, "pos": false, "label": false}
 {"kata": "1 makabe", "frek": 999999, "pos": true, "label": false}
@@ -41491,7 +41504,6 @@
 {"kata": "di bawah", "frek": 999999, "pos": true, "label": false}
 {"kata": "di bawah umur", "frek": 999999, "pos": true, "label": false}
 {"kata": "di belakang", "frek": 999999, "pos": true, "label": false}
-{"kata": "di dalam", "frek": 999999, "pos": true, "label": false}
 {"kata": "di depan", "frek": 999999, "pos": true, "label": false}
 {"kata": "di luar", "frek": 999999, "pos": true, "label": false}
 {"kata": "di luar dugaan", "frek": 999999, "pos": true, "label": false}
@@ -41510,7 +41522,6 @@
 {"kata": "di-", "frek": 999999, "pos": true, "label": false}
 {"kata": "di- -i", "frek": 999999, "pos": true, "label": false}
 {"kata": "di- -kan", "frek": 999999, "pos": true, "label": false}
-{"kata": "dia orang", "frek": 999999, "pos": true, "label": false}
 {"kata": "dia-", "frek": 999999, "pos": true, "label": false}
 {"kata": "diabahkan", "frek": 999999, "pos": true, "label": false}
 {"kata": "diabar", "frek": 999999, "pos": true, "label": false}
@@ -51824,7 +51835,6 @@
 {"kata": "kanaah", "frek": 999999, "pos": false, "label": false}
 {"kata": "kanaat", "frek": 999999, "pos": false, "label": false}
 {"kata": "kanabis", "frek": 999999, "pos": false, "label": false}
-{"kata": "kanak-kanak", "frek": 999999, "pos": true, "label": false}
 {"kata": "kananga", "frek": 999999, "pos": true, "label": false}
 {"kata": "kanaq", "frek": 999999, "pos": false, "label": false}
 {"kata": "kanara", "frek": 999999, "pos": true, "label": false}
@@ -55465,7 +55475,6 @@
 {"kata": "Kimura", "frek": 999999, "pos": false, "label": false}
 {"kata": "kina", "frek": 999999, "pos": false, "label": false}
 {"kata": "kinang", "frek": 999999, "pos": false, "label": false}
-{"kata": "kinantan", "frek": 999999, "pos": true, "label": false}
 {"kata": "kinar", "frek": 999999, "pos": true, "label": false}
 {"kata": "kinayah", "frek": 999999, "pos": false, "label": false}
 {"kata": "kinca", "frek": 999999, "pos": false, "label": false}
@@ -56480,7 +56489,6 @@
 {"kata": "kulit berwarna", "frek": 999999, "pos": true, "label": false}
 {"kata": "kulit bumi", "frek": 999999, "pos": true, "label": false}
 {"kata": "kulit hitam", "frek": 999999, "pos": true, "label": false}
-{"kata": "kulit kayu", "frek": 999999, "pos": true, "label": false}
 {"kata": "kulit kayu manis", "frek": 999999, "pos": true, "label": false}
 {"kata": "kulit keras", "frek": 999999, "pos": true, "label": false}
 {"kata": "kulit khatan", "frek": 999999, "pos": true, "label": false}
@@ -56886,7 +56894,6 @@
 {"kata": "lakeland", "frek": 999999, "pos": true, "label": false}
 {"kata": "laken", "frek": 999999, "pos": false, "label": false}
 {"kata": "lakeside", "frek": 999999, "pos": false, "label": false}
-{"kata": "laki-laki", "frek": 999999, "pos": true, "label": false}
 {"kata": "laklakan", "frek": 999999, "pos": false, "label": false}
 {"kata": "lakmus", "frek": 999999, "pos": false, "label": false}
 {"kata": "laknatullah", "frek": 999999, "pos": true, "label": false}
@@ -58625,7 +58632,6 @@
 {"kata": "lotion", "frek": 999999, "pos": false, "label": false}
 {"kata": "loto", "frek": 999999, "pos": true, "label": false}
 {"kata": "lotok", "frek": 999999, "pos": false, "label": false}
-{"kata": "lotong", "frek": 999999, "pos": true, "label": false}
 {"kata": "lottery", "frek": 999999, "pos": false, "label": false}
 {"kata": "lotto", "frek": 999999, "pos": false, "label": false}
 {"kata": "lotud", "frek": 999999, "pos": false, "label": false}
@@ -70921,7 +70927,6 @@
 {"kata": "oldenburg", "frek": 999999, "pos": true, "label": false}
 {"kata": "oleander", "frek": 999999, "pos": false, "label": false}
 {"kata": "oleh itu", "frek": 999999, "pos": true, "label": false}
-{"kata": "oleh kerana", "frek": 999999, "pos": true, "label": false}
 {"kata": "oleh sebab", "frek": 999999, "pos": true, "label": false}
 {"kata": "oleh sebab itu", "frek": 999999, "pos": true, "label": false}
 {"kata": "oleh sebab yang demikian", "frek": 999999, "pos": false, "label": false}
@@ -86939,7 +86944,6 @@
 {"kata": "tellus", "frek": 999999, "pos": true, "label": false}
 {"kata": "telnet", "frek": 999999, "pos": false, "label": false}
 {"kata": "telotak", "frek": 999999, "pos": false, "label": false}
-{"kata": "telu", "frek": 999999, "pos": true, "label": false}
 {"kata": "telu belas", "frek": 999999, "pos": true, "label": false}
 {"kata": "telu likur", "frek": 999999, "pos": true, "label": false}
 {"kata": "telugu", "frek": 999999, "pos": false, "label": false}
@@ -89948,7 +89952,6 @@
 {"kata": "tuhmah", "frek": 999999, "pos": false, "label": false}
 {"kata": "tuhu", "frek": 999999, "pos": false, "label": false}
 {"kata": "tuhus", "frek": 999999, "pos": false, "label": false}
-{"kata": "tuhut", "frek": 999999, "pos": true, "label": false}
 {"kata": "tuidi", "frek": 999999, "pos": false, "label": false}
 {"kata": "tuileries", "frek": 999999, "pos": true, "label": false}
 {"kata": "tuileries gardens", "frek": 999999, "pos": true, "label": false}
@@ -90684,7 +90687,6 @@
 {"kata": "unggal", "frek": 999999, "pos": false, "label": false}
 {"kata": "unggang", "frek": 999999, "pos": false, "label": false}
 {"kata": "unggang-unggit", "frek": 999999, "pos": false, "label": false}
-{"kata": "unggas", "frek": 999999, "pos": true, "label": false}
 {"kata": "unggas domestik", "frek": 999999, "pos": false, "label": false}
 {"kata": "unggat", "frek": 999999, "pos": false, "label": false}
 {"kata": "ungguk", "frek": 999999, "pos": false, "label": false}

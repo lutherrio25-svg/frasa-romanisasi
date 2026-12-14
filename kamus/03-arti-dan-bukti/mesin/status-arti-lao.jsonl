@@ -55,6 +55,7 @@
 {"kata": "umur", "frek": 1, "status": "kosong"}
 {"kata": "umurnya", "frek": 1, "status": "kosong"}
 {"kata": "untuk", "frek": 1, "status": "kosong"}
+{"kata": "ກູ", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "ກປ", "frek": 1, "status": "kosong"}
 {"kata": "ຄ", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "ດເຂ", "frek": 1, "status": "kosong"}
@@ -167,50 +168,94 @@
 {"kata": "ສະບາຍດ", "frek": 5, "status": "ada-kandidat"}
 {"kata": "ຮ", "frek": 5, "status": "TERVERIFIKASI"}
 {"kata": "ງ", "frek": 6, "status": "TERVERIFIKASI"}
-{"kata": "ກ", "frek": 8, "status": "TERVERIFIKASI"}
 {"kata": "ບ່ອນນີ້", "frek": 9, "status": "TERVERIFIKASI"}
 {"kata": "ບ່ອນນັ້ນ", "frek": 10, "status": "TERVERIFIKASI"}
 {"kata": "ເຈ", "frek": 11, "status": "kosong"}
 {"kata": "ອີ່ຫຍັງ", "frek": 12, "status": "TERVERIFIKASI"}
 {"kata": "ຢູ່ໃສ", "frek": 13, "status": "TERVERIFIKASI"}
+{"kata": "ໃສ", "frek": 13, "status": "TERVERIFIKASI"}
 {"kata": "ຍາມໃດ", "frek": 14, "status": "TERVERIFIKASI"}
 {"kata": "ເມື່ອໃດ", "frek": 14, "status": "TERVERIFIKASI"}
 {"kata": "ຈັ່ງໃດ", "frek": 15, "status": "TERVERIFIKASI"}
+{"kata": "ທັງຫມົດ", "frek": 17, "status": "TERVERIFIKASI"}
 {"kata": "ຂ", "frek": 20, "status": "ada-kandidat"}
 {"kata": "ຫນັກ", "frek": 31, "status": "TERVERIFIKASI"}
+{"kata": "ເມຍ", "frek": 40, "status": "TERVERIFIKASI"}
+{"kata": "ຜົວ", "frek": 41, "status": "TERVERIFIKASI"}
+{"kata": "ສັດ", "frek": 44, "status": "TERVERIFIKASI"}
 {"kata": "ເມັ່ນ", "frek": 48, "status": "TERVERIFIKASI"}
 {"kata": "ເຫົາ", "frek": 48, "status": "TERVERIFIKASI"}
 {"kata": "ຫນອນ", "frek": 50, "status": "TERVERIFIKASI"}
 {"kata": "ດົງ", "frek": 52, "status": "TERVERIFIKASI"}
+{"kata": "ໄມ້", "frek": 53, "status": "TERVERIFIKASI"}
 {"kata": "ເມັດ", "frek": 55, "status": "TERVERIFIKASI"}
+{"kata": "ກາບ", "frek": 58, "status": "TERVERIFIKASI"}
 {"kata": "ເປືອກ", "frek": 58, "status": "TERVERIFIKASI"}
+{"kata": "ດອກ", "frek": 59, "status": "TERVERIFIKASI"}
+{"kata": "ສາຍ", "frek": 61, "status": "TERVERIFIKASI"}
+{"kata": "ເຊືອກ", "frek": 61, "status": "TERVERIFIKASI"}
 {"kata": "ຫນັງ", "frek": 62, "status": "TERVERIFIKASI"}
+{"kata": "ເນຶ້ອ", "frek": 63, "status": "TERVERIFIKASI"}
+{"kata": "ໄຂ່", "frek": 67, "status": "TERVERIFIKASI"}
+{"kata": "ຫາງ", "frek": 69, "status": "TERVERIFIKASI"}
+{"kata": "ຂົນ", "frek": 70, "status": "TERVERIFIKASI"}
+{"kata": "ຜົມ", "frek": 71, "status": "TERVERIFIKASI"}
+{"kata": "ແຂ້ວ", "frek": 77, "status": "TERVERIFIKASI"}
+{"kata": "ລີ້ນ", "frek": 78, "status": "TERVERIFIKASI"}
+{"kata": "ເລັບ", "frek": 79, "status": "TERVERIFIKASI"}
+{"kata": "ຂາ", "frek": 81, "status": "TERVERIFIKASI"}
+{"kata": "ເຂົ່າ", "frek": 82, "status": "TERVERIFIKASI"}
+{"kata": "ປີກ", "frek": 84, "status": "TERVERIFIKASI"}
 {"kata": "ໂພ່ນ", "frek": 85, "status": "TERVERIFIKASI"}
+{"kata": "ໄສ້", "frek": 86, "status": "TERVERIFIKASI"}
+{"kata": "ນົມ", "frek": 89, "status": "TERVERIFIKASI"}
+{"kata": "ຕັບ", "frek": 91, "status": "TERVERIFIKASI"}
 {"kata": "ກັດ", "frek": 94, "status": "TERVERIFIKASI"}
 {"kata": "ດູດ", "frek": 95, "status": "TERVERIFIKASI"}
 {"kata": "ຄາຍ", "frek": 96, "status": "TERVERIFIKASI"}
 {"kata": "ຖົ່ມ", "frek": 96, "status": "TERVERIFIKASI"}
+{"kata": "ເປົ່າ", "frek": 98, "status": "TERVERIFIKASI"}
 {"kata": "ຫາຽໃຈ", "frek": 99, "status": "TERVERIFIKASI"}
 {"kata": "ຄຶດ", "frek": 104, "status": "TERVERIFIKASI"}
+{"kata": "ຢ້ານ", "frek": 106, "status": "TERVERIFIKASI"}
+{"kata": "ລ່າ", "frek": 112, "status": "TERVERIFIKASI"}
+{"kata": "ຕັດ", "frek": 114, "status": "TERVERIFIKASI"}
 {"kata": "ຜ່າ", "frek": 115, "status": "TERVERIFIKASI"}
 {"kata": "ສຽບ", "frek": 116, "status": "TERVERIFIKASI"}
 {"kata": "ແທງ", "frek": 116, "status": "TERVERIFIKASI"}
 {"kata": "ເກົາ", "frek": 117, "status": "TERVERIFIKASI"}
 {"kata": "ຂຸດ", "frek": 118, "status": "TERVERIFIKASI"}
 {"kata": "ລອຍ", "frek": 119, "status": "TERVERIFIKASI"}
+{"kata": "ບິນ", "frek": 120, "status": "TERVERIFIKASI"}
+{"kata": "ຍ່າງ", "frek": 121, "status": "TERVERIFIKASI"}
+{"kata": "ນັ່ງ", "frek": 124, "status": "TERVERIFIKASI"}
+{"kata": "ຢືນ", "frek": 125, "status": "TERVERIFIKASI"}
 {"kata": "ຫັນ", "frek": 126, "status": "TERVERIFIKASI"}
 {"kata": "ຈັບ", "frek": 129, "status": "TERVERIFIKASI"}
 {"kata": "ຄັ້ນ", "frek": 130, "status": "TERVERIFIKASI"}
 {"kata": "ຖູ", "frek": 131, "status": "TERVERIFIKASI"}
+{"kata": "ລ້າງ", "frek": 132, "status": "TERVERIFIKASI"}
+{"kata": "ເຊັດ", "frek": 133, "status": "TERVERIFIKASI"}
 {"kata": "ຊຸກ", "frek": 135, "status": "TERVERIFIKASI"}
 {"kata": "ແກວ່ງ", "frek": 136, "status": "TERVERIFIKASI"}
+{"kata": "ຜູກ", "frek": 137, "status": "TERVERIFIKASI"}
+{"kata": "ຫຍິບ", "frek": 138, "status": "TERVERIFIKASI"}
+{"kata": "ບອກ", "frek": 140, "status": "TERVERIFIKASI"}
+{"kata": "ຮ້ອງ", "frek": 141, "status": "TERVERIFIKASI"}
 {"kata": "ຫລິ້ນ", "frek": 142, "status": "TERVERIFIKASI"}
+{"kata": "ໄຫລ", "frek": 144, "status": "TERVERIFIKASI"}
 {"kata": "ແຊ່ເຢັນ", "frek": 145, "status": "TERVERIFIKASI"}
 {"kata": "ບວມ", "frek": 146, "status": "TERVERIFIKASI"}
 {"kata": "ຕະເວັນ", "frek": 147, "status": "TERVERIFIKASI"}
+{"kata": "ເກືອ", "frek": 155, "status": "TERVERIFIKASI"}
 {"kata": "ຊາຽ", "frek": 157, "status": "TERVERIFIKASI"}
+{"kata": "ເມກ", "frek": 160, "status": "TERVERIFIKASI"}
 {"kata": "ຫມອກ", "frek": 161, "status": "TERVERIFIKASI"}
+{"kata": "ຫິມະ", "frek": 164, "status": "TERVERIFIKASI"}
 {"kata": "ນ້ໍາກ້ອນ", "frek": 165, "status": "TERVERIFIKASI"}
+{"kata": "ຄວັນ", "frek": 166, "status": "TERVERIFIKASI"}
+{"kata": "ເທົ່າ", "frek": 168, "status": "TERVERIFIKASI"}
+{"kata": "ເຜົາ", "frek": 169, "status": "TERVERIFIKASI"}
 {"kata": "ກາງວັນ", "frek": 178, "status": "TERVERIFIKASI"}
 {"kata": "ເຕັມ", "frek": 182, "status": "TERVERIFIKASI"}
 {"kata": "ເຖົ້າ", "frek": 184, "status": "TERVERIFIKASI"}
@@ -223,8 +268,14 @@
 {"kata": "ແຫຼມ", "frek": 191, "status": "TERVERIFIKASI"}
 {"kata": "ຫມຸ່ມ", "frek": 192, "status": "TERVERIFIKASI"}
 {"kata": "ລະມຸນ", "frek": 193, "status": "TERVERIFIKASI"}
+{"kata": "ປຽກ", "frek": 194, "status": "TERVERIFIKASI"}
+{"kata": "ແມ່ນ", "frek": 196, "status": "TERVERIFIKASI"}
+{"kata": "ຂວາ", "frek": 199, "status": "TERVERIFIKASI"}
+{"kata": "ໃນ", "frek": 202, "status": "TERVERIFIKASI"}
 {"kata": "ນໍາ", "frek": 203, "status": "TERVERIFIKASI"}
+{"kata": "ແລະ", "frek": 204, "status": "TERVERIFIKASI"}
 {"kata": "ຖ້າ", "frek": 205, "status": "TERVERIFIKASI"}
+{"kata": "ຍ້ອນ", "frek": 206, "status": "TERVERIFIKASI"}
 {"kata": "ເພາະ", "frek": 206, "status": "TERVERIFIKASI"}
 {"kata": "(ງູ) ສອງຫົວ", "frek": 999999, "status": "kosong"}
 {"kata": "(ງູ) ສາມລຽມ", "frek": 999999, "status": "kosong"}
@@ -1564,7 +1615,6 @@
 {"kata": "ການໄຫ້ການ", "frek": 999999, "status": "kosong"}
 {"kata": "ການໄຫລຮົ່ວອອກມາ", "frek": 999999, "status": "kosong"}
 {"kata": "ການໄຫວ້", "frek": 999999, "status": "kosong"}
-{"kata": "ກາບ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ກາບກີ້", "frek": 999999, "status": "kosong"}
 {"kata": "ກາບກ້ວງ", "frek": 999999, "status": "kosong"}
 {"kata": "ກາບກອນ", "frek": 999999, "status": "ada-kandidat"}
@@ -1821,7 +1871,6 @@
 {"kata": "ຂີ້ຕູ່ນ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂີ້ທາ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂໍທານ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ຂົນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຂີ້ນົກ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂຶ້ນກອງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂັນກາບ", "frek": 999999, "status": "kosong"}
@@ -1956,7 +2005,6 @@
 {"kata": "ຂວບ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂ້ວມ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂວະ", "frek": 999999, "status": "kosong"}
-{"kata": "ຂວາ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຂວາກ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂວ້າງ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ຂວາງຫູຂວາງຕາ", "frek": 999999, "status": "kosong"}
@@ -2137,7 +2185,6 @@
 {"kata": "ຂະໂມຍ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ຂະໂມຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂະໂໝງ", "frek": 999999, "status": "kosong"}
-{"kata": "ຂາ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຂາກ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂາກົບ", "frek": 999999, "status": "kosong"}
 {"kata": "ຂາກະເຍັຽ", "frek": 999999, "status": "kosong"}
@@ -2622,7 +2669,6 @@
 {"kata": "ຄວດ", "frek": 999999, "status": "kosong"}
 {"kata": "ຄວັດໆ", "frek": 999999, "status": "kosong"}
 {"kata": "ຄົວທານ", "frek": 999999, "status": "kosong"}
-{"kata": "ຄວນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຄວນຊ້າງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຄວິນິນ", "frek": 999999, "status": "kosong"}
 {"kata": "ຄວັນສົງຄາມ", "frek": 999999, "status": "kosong"}
@@ -4455,7 +4501,6 @@
 {"kata": "ຍອດມຸກ", "frek": 999999, "status": "kosong"}
 {"kata": "ຍອດສເນ", "frek": 999999, "status": "kosong"}
 {"kata": "ຍອດຫ້ວຽ", "frek": 999999, "status": "kosong"}
-{"kata": "ຍ້ອນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຍອບ", "frek": 999999, "status": "kosong"}
 {"kata": "ຍອມ", "frek": 999999, "status": "kosong"}
 {"kata": "ຍ່ອມຫາບໍ່ໄດ້", "frek": 999999, "status": "kosong"}
@@ -4477,7 +4522,6 @@
 {"kata": "ຍາ", "frek": 999999, "status": "kosong"}
 {"kata": "ຍາກ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ຍາຄູ", "frek": 999999, "status": "kosong"}
-{"kata": "ຍ່າງ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຍາງຂາວ", "frek": 999999, "status": "kosong"}
 {"kata": "ຍ່າງຍາຍ", "frek": 999999, "status": "kosong"}
 {"kata": "ຍ່າງຍາຽ", "frek": 999999, "status": "kosong"}
@@ -4695,7 +4739,6 @@
 {"kata": "ດຸສນີ", "frek": 999999, "status": "kosong"}
 {"kata": "ດູ່ສະເລັນ", "frek": 999999, "status": "kosong"}
 {"kata": "ດູຫມິ່ນ", "frek": 999999, "status": "kosong"}
-{"kata": "ດອກ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ດອກກຸຫລາບ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ດອກກຸຫຼາບ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ດອກຈັນ", "frek": 999999, "status": "kosong"}
@@ -4912,7 +4955,6 @@
 {"kata": "ຕູຍນີຊີ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕູຍນິດ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕຸ່ຍໆ", "frek": 999999, "status": "kosong"}
-{"kata": "ຕັດ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຕິດຂັດ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕິດຄຸກ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕິດຍີ່ຫໍ້", "frek": 999999, "status": "kosong"}
@@ -4992,7 +5034,6 @@
 {"kata": "ຕັນໄຕ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕໍ່ນີ້ໄປ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕົ້ນໄມ້", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ຕັບ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຕົບຕີ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕູບຕັບ", "frek": 999999, "status": "kosong"}
 {"kata": "ຕົບຕາ", "frek": 999999, "status": "kosong"}
@@ -5573,7 +5614,6 @@
 {"kata": "ທົ່ງນາ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ທັງນີ້ເພາະ", "frek": 999999, "status": "kosong"}
 {"kata": "ທຸງລົມ", "frek": 999999, "status": "kosong"}
-{"kata": "ທັງຫມົດ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ທຸງຫມາຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ທົງອຳນາດ", "frek": 999999, "status": "kosong"}
 {"kata": "ທັງເທັງ", "frek": 999999, "status": "kosong"}
@@ -6078,7 +6118,6 @@
 {"kata": "ນຄອນ", "frek": 999999, "status": "kosong"}
 {"kata": "ນິຄາໄລ", "frek": 999999, "status": "kosong"}
 {"kata": "ນັຄເລດ", "frek": 999999, "status": "kosong"}
-{"kata": "ນັ່ງ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ນັງຄັນ", "frek": 999999, "status": "kosong"}
 {"kata": "ນັງຄັມ", "frek": 999999, "status": "kosong"}
 {"kata": "ນິຈ", "frek": 999999, "status": "kosong"}
@@ -6152,7 +6191,6 @@
 {"kata": "ນິພັນ", "frek": 999999, "status": "kosong"}
 {"kata": "ນິພາ", "frek": 999999, "status": "kosong"}
 {"kata": "ນິພານ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ນຸ່ມ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ນົມຂຸ້ນ", "frek": 999999, "status": "kosong"}
 {"kata": "ນົມຄວາຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ນົມງົວ", "frek": 999999, "status": "kosong"}
@@ -6661,7 +6699,6 @@
 {"kata": "ບໍ່ທ່ຽງ", "frek": 999999, "status": "kosong"}
 {"kata": "ບໍ່ທໍ່ໃດ", "frek": 999999, "status": "kosong"}
 {"kata": "ບໍ່ທໍ່ໃດມຶ້", "frek": 999999, "status": "kosong"}
-{"kata": "ບິນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ບຸນກິນນ້ຳສາບານ", "frek": 999999, "status": "kosong"}
 {"kata": "ບໍ່ນຶກບໍ່ຝັນ", "frek": 999999, "status": "kosong"}
 {"kata": "ບໍ່ນຶກຢາກ", "frek": 999999, "status": "kosong"}
@@ -6950,7 +6987,6 @@
 {"kata": "ບໍ່ຫວ່າງ", "frek": 999999, "status": "kosong"}
 {"kata": "ບໍ່ຫ່ອນ", "frek": 999999, "status": "kosong"}
 {"kata": "ບໍ່ຫານ", "frek": 999999, "status": "kosong"}
-{"kata": "ບອກ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ບອກນ້ຳມຶກ", "frek": 999999, "status": "kosong"}
 {"kata": "ບອກປູນ", "frek": 999999, "status": "kosong"}
 {"kata": "ບ໊ອກແມ່ພິມ", "frek": 999999, "status": "kosong"}
@@ -7109,7 +7145,6 @@
 {"kata": "ບໍ່ໄດ້", "frek": 999999, "status": "kosong"}
 {"kata": "ບໍ່ໄວ້ໃຈ", "frek": 999999, "status": "kosong"}
 {"kata": "ປີ", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ປີກ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ປັກກິງ", "frek": 999999, "status": "kosong"}
 {"kata": "ປົກກະຕິ", "frek": 999999, "status": "kosong"}
 {"kata": "ປັກຂີ", "frek": 999999, "status": "kosong"}
@@ -7795,7 +7830,6 @@
 {"kata": "ປາໄສ", "frek": 999999, "status": "kosong"}
 {"kata": "ປ່ຳໆ", "frek": 999999, "status": "kosong"}
 {"kata": "ປຸຽ", "frek": 999999, "status": "kosong"}
-{"kata": "ປຽກ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ປ່ຽງ", "frek": 999999, "status": "kosong"}
 {"kata": "ປຽດ", "frek": 999999, "status": "kosong"}
 {"kata": "ປຽນ", "frek": 999999, "status": "kosong"}
@@ -7816,7 +7850,6 @@
 {"kata": "ປີ້ໆ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜີ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຜ]ງ", "frek": 999999, "status": "kosong"}
-{"kata": "ຜັກ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຜູກກັມ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜູ້ກໍ່ກັມທຳເຂັນ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜູ້ກໍ່ກູ້ອິດສະຣະພາບ", "frek": 999999, "status": "kosong"}
@@ -7959,7 +7992,6 @@
 {"kata": "ຜູ້ພ່າຽແພ້", "frek": 999999, "status": "kosong"}
 {"kata": "ຜູ້ພາໄປ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜູ້ຟັງ", "frek": 999999, "status": "kosong"}
-{"kata": "ຜົມ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຜູ້ມີກຽດ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜູ້ມີຄຸນສູງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜູ້ມີຄວາມສຸກ", "frek": 999999, "status": "kosong"}
@@ -7985,7 +8017,6 @@
 {"kata": "ຜລານິສົງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜລຽງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜູ້ລີ້ໄພ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ຜົວ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຜວນ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜິວນ້ຳ", "frek": 999999, "status": "kosong"}
 {"kata": "ຜິວບາງ", "frek": 999999, "status": "kosong"}
@@ -9602,7 +9633,6 @@
 {"kata": "ຢູ່ຕູບຕອບຂອບ", "frek": 999999, "status": "kosong"}
 {"kata": "ຢູ່ຕ່າງຫາກ", "frek": 999999, "status": "kosong"}
 {"kata": "ຢູ່ຕາມລຳພັງ", "frek": 999999, "status": "kosong"}
-{"kata": "ຢືນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຢັນຕາ", "frek": 999999, "status": "kosong"}
 {"kata": "ຢຸນນານ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ຢືນພຶ້ນ", "frek": 999999, "status": "kosong"}
@@ -9735,7 +9765,6 @@
 {"kata": "ຢ່າງໄຮ້", "frek": 999999, "status": "kosong"}
 {"kata": "ຢາຍ", "frek": 999999, "status": "kosong"}
 {"kata": "ຢາດ", "frek": 999999, "status": "kosong"}
-{"kata": "ຢ້ານ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຢ້ານກົວ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ຢານາງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຢາມ", "frek": 999999, "status": "kosong"}
@@ -10072,7 +10101,6 @@
 {"kata": "ລັຖ", "frek": 999999, "status": "kosong"}
 {"kata": "ລໍຖ້າ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ລຸທ້ອງ", "frek": 999999, "status": "kosong"}
-{"kata": "ລີ້ນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ລັ່ນກຸນແຈ", "frek": 999999, "status": "kosong"}
 {"kata": "ລີ້ນງໍ", "frek": 999999, "status": "kosong"}
 {"kata": "ລີ້ນງ້ວງ", "frek": 999999, "status": "kosong"}
@@ -10292,7 +10320,6 @@
 {"kata": "ລະໂມບ", "frek": 999999, "status": "kosong"}
 {"kata": "ລະໄມ", "frek": 999999, "status": "kosong"}
 {"kata": "ລະໄລ້", "frek": 999999, "status": "kosong"}
-{"kata": "ລາ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ລາກຄວາຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ລາກົດ", "frek": 999999, "status": "kosong"}
 {"kata": "ລາກນາ", "frek": 999999, "status": "kosong"}
@@ -10302,7 +10329,6 @@
 {"kata": "ລາຄະ", "frek": 999999, "status": "kosong"}
 {"kata": "ລາຄາ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ລຳຄານ", "frek": 999999, "status": "kosong"}
-{"kata": "ລ້າງ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ລ້າງບາບ", "frek": 999999, "status": "kosong"}
 {"kata": "ລ້າງຜານ", "frek": 999999, "status": "kosong"}
 {"kata": "ລ້າງຟິມ", "frek": 999999, "status": "kosong"}
@@ -11097,7 +11123,6 @@
 {"kata": "ສີຍາຍອນ", "frek": 999999, "status": "kosong"}
 {"kata": "ສຍາມ", "frek": 999999, "status": "kosong"}
 {"kata": "ສຍາຽ", "frek": 999999, "status": "kosong"}
-{"kata": "ສັດ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ສິດຂາດ", "frek": 999999, "status": "kosong"}
 {"kata": "ສັດຈອງ", "frek": 999999, "status": "kosong"}
 {"kata": "ສັດຈະ", "frek": 999999, "status": "kosong"}
@@ -12309,7 +12334,6 @@
 {"kata": "ສາງຫມໍ້", "frek": 999999, "status": "kosong"}
 {"kata": "ສາງຫລາງ", "frek": 999999, "status": "kosong"}
 {"kata": "ສາງຮ່າ", "frek": 999999, "status": "kosong"}
-{"kata": "ສາຍ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ສາຍການບິນ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ສາຍຕາ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ສາຍັນ", "frek": 999999, "status": "kosong"}
@@ -12717,7 +12741,6 @@
 {"kata": "ຫຍຸຍ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫຍຸດໆ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫຍັນ", "frek": 999999, "status": "kosong"}
-{"kata": "ຫຍິບ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຫຍັບຍ້າຽຊ້າຽສວຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫຍຸມ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫຍວມ", "frek": 999999, "status": "kosong"}
@@ -12983,7 +13006,6 @@
 {"kata": "ຫມໍ້ອະວິຈີ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫມອຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫມອຽສາລີ", "frek": 999999, "status": "kosong"}
-{"kata": "ຫິມະ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຫິມະພານ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫມາກ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ຫມາກກະຈັບປີ່", "frek": 999999, "status": "kosong"}
@@ -13336,7 +13358,6 @@
 {"kata": "ຫາ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຫາ ... ພົບ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫາກ", "frek": 999999, "status": "kosong"}
-{"kata": "ຫາງ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຫາງກວງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫາງກະທິ", "frek": 999999, "status": "kosong"}
 {"kata": "ຫາງກາ", "frek": 999999, "status": "kosong"}
@@ -14730,7 +14751,6 @@
 {"kata": "ຮວຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ຮູ້ສຶກ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ຮອກ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ຮ້ອງ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ຮ່ອງກົງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຮອງທ້ອງ", "frek": 999999, "status": "kosong"}
 {"kata": "ຮອງຜູ້ບັນຊາການທະຫານ", "frek": 999999, "status": "kosong"}
@@ -14856,7 +14876,6 @@
 {"kata": "ເກສະຣີ", "frek": 999999, "status": "kosong"}
 {"kata": "ເກສາ", "frek": 999999, "status": "kosong"}
 {"kata": "ເກໜ້າກາຫລັງ", "frek": 999999, "status": "kosong"}
-{"kata": "ເກືອ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເກືອກ", "frek": 999999, "status": "kosong"}
 {"kata": "ເກືອຍ", "frek": 999999, "status": "kosong"}
 {"kata": "ເກືອດ", "frek": 999999, "status": "kosong"}
@@ -14941,7 +14960,6 @@
 {"kata": "ເຂື່ອນ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຂືອຫໍາມ້າ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຂືອຽ", "frek": 999999, "status": "kosong"}
-{"kata": "ເຂົາ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເຂົ້າກອບ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຂົ້າກະດູກດຳ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຂົ້າກ່ຳ", "frek": 999999, "status": "kosong"}
@@ -15435,7 +15453,6 @@
 {"kata": "ເຊີ້ງນາງແມວ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊີງສະກອນ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊິຍ", "frek": 999999, "status": "kosong"}
-{"kata": "ເຊັດ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເຊີດສິ່ງ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊັດໜ້າ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊີດເນຶ້ອ", "frek": 999999, "status": "kosong"}
@@ -15457,7 +15474,6 @@
 {"kata": "ເຊລູຊາແລມ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊ້ວ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊຶ້ອ", "frek": 999999, "status": "kosong"}
-{"kata": "ເຊືອກ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເຊຶ້ອງ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊື່ອຍ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຊື່ອຍໆ", "frek": 999999, "status": "kosong"}
@@ -15690,7 +15706,6 @@
 {"kata": "ເທືອຍ", "frek": 999999, "status": "kosong"}
 {"kata": "ເທຶ້ອມ", "frek": 999999, "status": "kosong"}
 {"kata": "ເທືອຽ", "frek": 999999, "status": "kosong"}
-{"kata": "ເທົ່າ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເທັ້າທົ່ວ", "frek": 999999, "status": "kosong"}
 {"kata": "ເທົ້າວັນເຖີ້ນ", "frek": 999999, "status": "kosong"}
 {"kata": "ເທົ້າສານ", "frek": 999999, "status": "kosong"}
@@ -15726,7 +15741,6 @@
 {"kata": "ເນວາ", "frek": 999999, "status": "kosong"}
 {"kata": "ເນວາດາ", "frek": 999999, "status": "kosong"}
 {"kata": "ເນສາດ", "frek": 999999, "status": "kosong"}
-{"kata": "ເນຶ້ອ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເນຶ້ອຄູ່", "frek": 999999, "status": "kosong"}
 {"kata": "ເນືອງ", "frek": 999999, "status": "kosong"}
 {"kata": "ເນື່ອງຈາກ", "frek": 999999, "status": "ada-kandidat"}
@@ -15925,7 +15939,6 @@
 {"kata": "ເປືອຍ", "frek": 999999, "status": "kosong"}
 {"kata": "ເປືອຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ເປະ", "frek": 999999, "status": "kosong"}
-{"kata": "ເປົ່າ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເປົ່າຂ່າວ", "frek": 999999, "status": "kosong"}
 {"kata": "ເປົ່າຈິດ", "frek": 999999, "status": "kosong"}
 {"kata": "ເປົ້າທອງ", "frek": 999999, "status": "kosong"}
@@ -15954,7 +15967,6 @@
 {"kata": "ເຜີ່ມ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຜືອ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຜືອກ", "frek": 999999, "status": "kosong"}
-{"kata": "ເຜົາ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເຜາະ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຜີຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຜັຽະ", "frek": 999999, "status": "kosong"}
@@ -16019,13 +16031,11 @@
 {"kata": "ເຟືອນ", "frek": 999999, "status": "kosong"}
 {"kata": "ເຟຶ້ອຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ເມ", "frek": 999999, "status": "kosong"}
-{"kata": "ເມກ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເມັກຊິໂກ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ເມຂະລາ", "frek": 999999, "status": "kosong"}
 {"kata": "ເມຄາ", "frek": 999999, "status": "kosong"}
 {"kata": "ເມັງ", "frek": 999999, "status": "kosong"}
 {"kata": "ເມ່ງໆ", "frek": 999999, "status": "kosong"}
-{"kata": "ເມຍ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເມດຕາ", "frek": 999999, "status": "kosong"}
 {"kata": "ເມດໄຕ", "frek": 999999, "status": "kosong"}
 {"kata": "ເມຖຸນ", "frek": 999999, "status": "kosong"}
@@ -16097,7 +16107,6 @@
 {"kata": "ເລນາ", "frek": 999999, "status": "kosong"}
 {"kata": "ເລັນເຊິງຜ້າ", "frek": 999999, "status": "kosong"}
 {"kata": "ເລັນເລ", "frek": 999999, "status": "kosong"}
-{"kata": "ເລັບ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ເລັບຕີນ", "frek": 999999, "status": "kosong"}
 {"kata": "ເລັບມື", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ເລັບມືນາງ", "frek": 999999, "status": "kosong"}
@@ -16699,7 +16708,6 @@
 {"kata": "ແຂບ", "frek": 999999, "status": "kosong"}
 {"kata": "ແຂບແຄ", "frek": 999999, "status": "kosong"}
 {"kata": "ແຂມ", "frek": 999999, "status": "kosong"}
-{"kata": "ແຂ້ວ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ແຂວງ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ແຂວນ", "frek": 999999, "status": "kosong"}
 {"kata": "ແຂ້ວຫມູ", "frek": 999999, "status": "kosong"}
@@ -17010,7 +17018,6 @@
 {"kata": "ແມດທຽນ", "frek": 999999, "status": "kosong"}
 {"kata": "ແມ່ຕີນ", "frek": 999999, "status": "kosong"}
 {"kata": "ແມ່ທັບ", "frek": 999999, "status": "kosong"}
-{"kata": "ແມ່ນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ແມນບວກ", "frek": 999999, "status": "kosong"}
 {"kata": "ແມ່ນອນເວັນ", "frek": 999999, "status": "kosong"}
 {"kata": "ແມ່ນ້ໍາ", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -17058,7 +17065,6 @@
 {"kata": "ແລ້ວມື", "frek": 999999, "status": "kosong"}
 {"kata": "ແລ້ວແຕ່", "frek": 999999, "status": "kosong"}
 {"kata": "ແລ້ວໄປ", "frek": 999999, "status": "kosong"}
-{"kata": "ແລະ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ແລະລາຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ແວ", "frek": 999999, "status": "kosong"}
 {"kata": "ແວກ", "frek": 999999, "status": "kosong"}
@@ -17879,7 +17885,6 @@
 {"kata": "ໃຕ້ຝ່າລະອອງທຸລີພະບາດ", "frek": 999999, "status": "kosong"}
 {"kata": "ໃຕ້ລົມ", "frek": 999999, "status": "kosong"}
 {"kata": "ໃຕ້ເທົ້າ", "frek": 999999, "status": "kosong"}
-{"kata": "ໃນ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ໃນຂັ້ນຕໍ່ໄປ", "frek": 999999, "status": "kosong"}
 {"kata": "ໃນຂັ້ນນີ້", "frek": 999999, "status": "kosong"}
 {"kata": "ໃນຄັ້ງສຸດທ້າຽ", "frek": 999999, "status": "kosong"}
@@ -17921,7 +17926,6 @@
 {"kata": "ໃຜ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ໃຝ່", "frek": 999999, "status": "kosong"}
 {"kata": "ໃພ້", "frek": 999999, "status": "kosong"}
-{"kata": "ໃສ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ໃສ່ກະແຈ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ໃສ່ຄວາມ", "frek": 999999, "status": "kosong"}
 {"kata": "ໃສ້ຕະກຽງ", "frek": 999999, "status": "kosong"}
@@ -17995,7 +17999,6 @@
 {"kata": "ໄກສອນກ້ວຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄກ່ເກັ່ຽ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄກ່ເຕັ້ຽ", "frek": 999999, "status": "kosong"}
-{"kata": "ໄຂ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ໄຂກະແຈ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄຂ່ຂຽດ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄຂຄວງ", "frek": 999999, "status": "ada-kandidat"}
@@ -18127,7 +18130,6 @@
 {"kata": "ໄຟສັນຍານຈໍລະຈອນ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ໄຟສາຍ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ໄຟເດືອນຫ້າ", "frek": 999999, "status": "kosong"}
-{"kata": "ໄມ້", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ໄມ້ກວາດ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ໄມ້ຄໍາພີ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ໄມ້ຈິກ", "frek": 999999, "status": "kosong"}
@@ -18186,7 +18188,6 @@
 {"kata": "ໄວ້ໃຈ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ໄວໄຟ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄວໆ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ໄສ້", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ໄສ້ຊ້າງ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄສຍະສາດ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄສຍະເວດ", "frek": 999999, "status": "kosong"}
@@ -18202,7 +18203,6 @@
 {"kata": "ໄຫມປ່ານ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄຫມພົມ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄຫມຫຍິບ", "frek": 999999, "status": "kosong"}
-{"kata": "ໄຫລ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ໄຫລຊຶມເຂົ້າໄປ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄຫວ", "frek": 999999, "status": "kosong"}
 {"kata": "ໄອ", "frek": 999999, "status": "ada-kandidat"}

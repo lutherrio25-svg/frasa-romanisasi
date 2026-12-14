@@ -5,7 +5,6 @@
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
-| 1 | ))) | ))) | wkwkwk | 999999 |
 | 2 | -а́емый | -áyemyy | -abel | 999999 |
 | 3 | -а́н | -án | -ana | 999999 |
 | 4 | -а́рх | -árkh | -ark | 999999 |
@@ -104,7 +103,6 @@
 | 97 | [лека́рственный] ледене́ц | [lekárstvennyy] ledenéts | belah ketupat | 999999 |
 | 98 | [соса́тельная] табле́тка | [sosátel’naya] tablétka | belah ketupat | 999999 |
 | 99 | ~ с воем | ~ s voyem | rengekan | 999999 |
-| 100 | « | « | tanda petik | 999999 |
 | 101 | «бед энд бре́кфаст» | «bed end brékfast» | kost | 999999 |
 | 102 | «бе́лый воротничо́к» | «bélyy vorotnichók» | kerah putih | 999999 |
 | 103 | «бог из маши́ны» | «bog iz mashíny» | deus ex machina | 999999 |
@@ -113,7 +111,6 @@
 | 106 | «туре́цкие огурцы́» | «turétskiye ogurtsý» | keongan | 999999 |
 | 107 | «царь царе́й» | «tsar’ tsaréy» | raja segala raja | 999999 |
 | 108 | «чи́стый» | «chístyy» | kerah putih | 999999 |
-| 109 | » | » | tanda petik | 999999 |
 | 110 | а | a | dan | 8 |
 | 111 | а и́менно | a ímenno | yaitu | 999999 |
 | 112 | а ка́к же | a kák zhe | tentu | 999999 |
@@ -28228,6 +28225,3 @@
 | 28221 | я́щик | yáshchik | kotak | 999999 |
 | 28222 | я́щик пандо́ры | yáshchik pandóry | kotak pandora | 999999 |
 | 28223 | я́щичек | yáshchichek | kotak | 999999 |
-| 28224 | — | — | ada | 999999 |
-| 28225 | “ | “ | tanda petik | 999999 |
-| 28226 | „ | „ | tanda petik | 999999 |
