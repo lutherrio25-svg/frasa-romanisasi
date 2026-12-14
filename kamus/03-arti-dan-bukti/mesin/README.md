@@ -22,3 +22,19 @@ aturan operator; dedupe baris persis].
    gerbang >80%** — JANGAN dihapus [lihat `kamus/peta-kata-silang.md`].
 3. Penomoran bagian `-N` bisa berubah saat konsolidasi; pembaca memindai
    prefix, bukan nomor — aman.
+
+
+## Matriks cakupan [audit 2026-12-14]
+
+| Keluarga | Punya data | Kosong | Kenapa |
+|---|---|---|---|
+| padanan-kandidat | 13 bahasa | id · en | id/en = sisi target & hub; kandidat mereka menunggu kaikki English/Indonesian |
+| cedict | zh | selain zh | by design — kamus Mandarin |
+| omw | en · ja · zh · th · ms | ko · vi · tl · ru · km · lo · my · tet | **sumber OMW memang tidak memuat bahasa itu** [fakta sumber, bukan gagal panen] |
+| kandidat-online | 8 bahasa | km · lo · my · tet | cache tumbuh saat runtime; pemanasan butuh kuota MyMemory [lihat bawah] |
+
+### Batas resolver daring [keyless]
+- Wiktionary API: cakupan per bahasa tipis [kadang kosong utk kata umum].
+- MyMemory: **kuota gratis harian** — saat habis semua panggilan nihil
+  [pesan warning TIDAK dicache, sesuai desain]. Pemanasan cache ulang:
+  `panen/panen_cache_daring.py` [idempoten, santun 0,4s/call].
