@@ -31,9 +31,9 @@
    Sumber lanjutan: kaikki Tetum/Lao [sedang terunduh] · Swadesh sudah habis.
 4. **🟡 02 kalimat tipis merata** (34–64/bahasa, total 777) — matriks
    8 pola × 14 bahasa belum penuh; sumber: pasangan korpus yang kini
-   107.709 bisa dikonversi jadi contoh kalimat ber-ID [isi_02_sea style].
-5. **🟡 label nama SEA tipis** [tet 64 · lo 186 · km 722 · my 581 vs en 92.603]
-   — guard nama lemah di bahasa kering; bangun_label_nama kini 14 bahasa,
+   107.709 bisa dikonversi jadi contoh kalimat ber-ID [pola isi_02_korpus].
+5. **🟡 label nama 12 bahasa non-Latin tipis** [tet 64 · lo 186 · km 722 · my 581 vs en 92.603]
+   — guard nama lemah di bahasa berskala kecil; bangun_label_nama kini 14 bahasa,
    menunggu kaikki mendarat.
 6. **🟡 verifikasi penutur 0 di 9 bahasa** [cuma ja 250 · th 300 · ms 100 ·
    tl 50 · vi 50 yang punya daftar] — sesuai aturan: jalur pertumbuhan yang

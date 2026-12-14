@@ -318,7 +318,7 @@ for kunci, baru in FRASA_TAMBAH.items():
 io.open(p, "w", encoding="utf-8", newline="\n").write(json.dumps(d, ensure_ascii=False, indent=1))
 jejak.append("- **04/frasa-umum.json**: +%d pasang frasa" % sum(len(v) for v in FRASA_TAMBAH.values()))
 
-# 05: kandidat perluasan 4 bahasa SEA
+# 05: kandidat perluasan bahasa berdata-terbatas
 for kode, kata in KANDIDAT_TXT.items():
     p = os.path.join(K5, "kandidat-perluasan.md")   # file gabungan; bagian per bahasa
     dengan = []

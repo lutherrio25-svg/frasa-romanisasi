@@ -82,7 +82,7 @@ Kolom `terpilih` (gloss-sense) dikunci agar kandidat sampah tidak menang.
 
 # Jejak pengisian arti — GLOSA PERSIS (tier gloss-sense)
 
-Bukti: glosa Wiktionary persis makna inti [sama dgn jalur bank SEA,
+Bukti: glosa Wiktionary persis makna inti [sama dgn jalur bank 12 bahasa non-Latin,
 diuji 87-88%].
 
 | Bahasa | kata baru |
@@ -121,7 +121,7 @@ Sub-grup terukur >80% vs kunci (lihat hasil/bench-kamus/wordnet-id.md):
 
 **thai: 0 baris dipromosikan [kelas lolos: tidak ada]** — total kini 275
 
-## Panen Swadesh SEA [2026-12-13]
+## Panen Swadesh 12 bahasa non-Latin [2026-12-13]
 
 Sumber: Appendix Swadesh Wiktionary [Austroasiatic/Kra-Dai/Sino-Tibetan,
 CC BY-SA 4.0] dipasangkan per nomor konsep dgn Swadesh Indonesia [git
@@ -232,7 +232,7 @@ data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · Kurasi Sumber 
 [sudah terpanen; OMW tak memuat bahasa ini].
 
 
-## Kurasi Sumber Lain — bahasa kering [2026-12-14]
+## Kurasi Sumber Lain — bahasa berskala kecil [2026-12-14]
 
 Sumber: **Kurasi Sumber Lain** [bukan verifikasi penutur; revisi penutur
 dipersilakan]. Sasaran: kata frekuen tet/lo/my/km yang belum berarti bank

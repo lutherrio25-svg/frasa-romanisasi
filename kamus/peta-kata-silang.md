@@ -32,5 +32,5 @@ irisan mana yang **disebabkan desain** [jangan dihapus] dan mana yang bug.
 
 - `tetum`: kandidat 0 baris [tak ada stream kandidat sama sekali — bank
   252 kata bertumpu pada Swadesh + kurasi langsung].
-- `lao` 29 · `tet` 26 pasangan korpus — bahasa kering; sasaran panen
+- `lao` 29 · `tet` 26 pasangan korpus — bahasa berskala kecil; sasaran panen
   multi-pivot [lihat `laboratorium/panen/panen_corpus_multi_pivot.py`].

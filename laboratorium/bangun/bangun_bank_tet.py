@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""BANK TETUM (pertama dari 4 bahasa SEA) — dari Swadesh Wiktionary (CC BY-SA 4.0):
+"""BANK TETUM (salah satu bahasa berdata-terbatas) — dari Swadesh Wiktionary (CC BY-SA 4.0):
 207 konsep universal: kata Tetum (halaman Swadesh Wiktionary) x arti Indonesia
 (daftar Swadesh Indonesia, sumber sama). Format bank ramping. Frek = urutan
 konsep Swadesh (1 = paling universal; BUKAN korpus — dicatat jujur di header)."""

@@ -1271,7 +1271,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | 99 | Tom is always wearing the same clothes. | `14043740` | Tom selalu memakai baju yang sama. | `14044858` | 1 (ind) |
 | 100 | Why are you asking me "why?". | `14043739` | Kenapa kamu menanyaiku "kenapa?" | `14044859` | 1 (ind) |
 
-## Pasangan SEA [dari korpus-paralel, 2026-12-13]
+## Pasangan korpus-paralel [2026-12-13]
 
 > Sumber: Tatoeba [CC BY 2.0 FR] — atribusi via ID; pasangan yang jadi
 > ground-truth bench TIDAK ikut [anti-bocor].
