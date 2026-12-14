@@ -22,8 +22,8 @@ semakin pintar mesin.
 
 ## Isi
 
-- `ngram-indonesian.json` (21,3 MB) — **unigram 60.000 · bigram 162.357 · trigram 648.174**
-  tersimpan (dari korpus 205.993 unigram · 3.614.535 bigram · 9.215.997 trigram).
+- `ngram-indonesian.json` (21,3 MB) — **unigram 60.000 · bigram 162.357 · trigram 9.216.053**
+  tersimpan (dari korpus 205.995 unigram · 3.614.561 bigram · 9.215.997 trigram).
 - Sumber korpus (**1.029.375 kalimat**, 2026-12-13): **Tatoeba** Indonesia
   (CC BY 2.0 FR) + sisi IND pasangan ber-ID `03` + `korpus/*.txt` (leipzig
   news) — korpus mentah di `../../laboratorium/` (di-gitignore)
@@ -47,3 +47,10 @@ semakin pintar mesin.
 - Korpus wajib berlisensi (atribusi Tatoeba di `03`)
 - Model dibangun offline; runtime mesin tetap tanpa jaringan
 - `laboratorium/bangun_lm.py` idempoten — aman dijalankan ulang
+
+
+> Rebuild 2026-12-14: korpus 1.137.084 kalimat [Leipzig news 1M diunduh
+> ulang + sisi id korpus-paralel 107rb] — bigram tersimpan 162.357 -> 167.905.
+> Catatan insiden: model sebelumnya secara tak sengaja 'fossil' dari Leipzig
+> yang sudah dihapus; rebuild jujur mengeksposnya, URL Leipzig yang salah di
+> sumber/README diperbaiki [pola: corpora/ind_news_<tahun>_<ukuran>.tar.gz].

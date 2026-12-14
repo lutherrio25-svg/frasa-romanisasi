@@ -12,7 +12,7 @@ runner yang tercantum.
 | kaikki per bahasa | `https://kaikki.org/dictionary/<Language>/kaikki.org-dictionary-<Language>.jsonl` | `bangun/bangun_bank_sea.py` · `bangun/bangun_label_nama.py` · `panen/panen_kandidat_3.py` | bank · label-nama · kandidat | CC BY-SA 4.0 |
 | OMW / Wordnet Bahasa | `https://github.com/wn-bahasa/omw-bahasa` · `https://omwn.org` | `bangun/promosi_wordnet.py` · `audit/ukur_wordnet_id.py` | bank zh/th/ms · kandidat reference | CC BY 4.0 |
 | CEDICT | `https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz` | `panen/panen_kamus_luar.py` | `cedict-chinese-1.jsonl` | CC BY-SA 4.0 |
-| Leipzig ind-news | `https://downloads.wortschatz-leipzig.de/corpora/news_2024/ind_news_2024.tar.gz` | `bangun/bangun_frek_ind.py` | `frek-ind.json` (350.000 kata) | CC BY 4.0 |
+| Leipzig ind-news | `https://downloads.wortschatz-leipzig.de/corpora/ind_news_2024_1M.tar.gz [TERUJI 2026-12-14 unduh+ekstrak sukses; pola benar: corpora/ind_news_<tahun>_<ukuran>.tar.gz — TANPA subfolder tahun]` | `bangun/bangun_frek_ind.py` | `frek-ind.json` (350.000 kata) | CC BY 4.0 |
 | Swadesh Wiktionary | `https://en.wiktionary.org/wiki/Appendix:Swadesh_lists` | `panen/ekstrak_swadesh_extra.py` · `bangun/bangun_swadesh_sea.py` | bank kata inti 14 bahasa | CC BY-SA 4.0 (Wiktionary) — atribusi wajib bila didistribusikan ulang |
 
 > Aturan skill: tutupan ekstraksi dulu, hapus kemudian. Audit 2026-12-13

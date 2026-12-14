@@ -39,6 +39,19 @@ def kalimat_sumber():
                 sel = [c.strip() for c in ln.strip().strip("|").split("|")]
                 if len(sel) >= 5 and sel[0].isdigit():
                     yield sel[3]; n += 1
+    # sisi IND dari korpus-paralel [jarak 1&2 — kalimat manusia hasil panen]
+    KP = os.path.join(K, "laboratorium", "korpus-paralel")
+    if os.path.isdir(KP):
+        for f in sorted(os.listdir(KP)):
+            if not f.endswith(".jsonl"):
+                continue
+            for ln in io.open(os.path.join(KP, f), encoding="utf-8", errors="ignore"):
+                try:
+                    r = json.loads(ln)
+                except Exception:
+                    continue
+                if r.get("r"):
+                    yield r["r"]; n += 1
     print("total kalimat korpus:", n)
 
 uni, bi, tri = Counter(), Counter(), Counter()
