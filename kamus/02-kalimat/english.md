@@ -74,11 +74,11 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Mammals are warm. | — | `14151161` |
 | 49 | Tom is a dialect coach. | — | `14151160` |
 | 50 | There's a lot happening this month. | — | `14151159` |
-| 51 | I drink water. | I drink water. | `kurasi-asisten` |
-| 52 | Mother cooks rice. | Mother cooks rice. | `kurasi-asisten` |
-| 53 | The sky is very beautiful. | The sky is very beautiful. | `kurasi-asisten` |
-| 54 | We go to school. | We go to school. | `kurasi-asisten` |
-| 55 | Tonight is cold. | Tonight is cold. | `kurasi-asisten` |
+| 51 | I drink water. | I drink water. | `Kurasi Sumber Lain` |
+| 52 | Mother cooks rice. | Mother cooks rice. | `Kurasi Sumber Lain` |
+| 53 | The sky is very beautiful. | The sky is very beautiful. | `Kurasi Sumber Lain` |
+| 54 | We go to school. | We go to school. | `Kurasi Sumber Lain` |
+| 55 | Tonight is cold. | Tonight is cold. | `Kurasi Sumber Lain` |
 | 56 | Mother gives water. | — | 42·mother 128·give 150·water |
 | 57 | The dog eats fish. | — | 47·dog 93·eat 45·fish |
 | 58 | I see the sun. | — | 1·I 101·see 147·sun |

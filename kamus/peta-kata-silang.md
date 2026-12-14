@@ -34,3 +34,19 @@ irisan mana yang **disebabkan desain** [jangan dihapus] dan mana yang bug.
   252 kata bertumpu pada Swadesh + kurasi langsung].
 - `lao` 29 · `tet` 26 pasangan korpus — bahasa berskala kecil; sasaran panen
   multi-pivot [lihat `laboratorium/panen/panen_corpus_multi_pivot.py`].
+
+
+## Audit pengetahuan lapis-per-lapis [2026-12-15]
+
+| Lapis | Temuan dari pembacaan langsung | Tindakan |
+|---|---|---|
+| 01 | 81.627 penanda notasi [NIKL ^/- · CEDICT +] · 8.726 entri Hán-tunggal/dobel · 10.960 ZWSP Khmer | ✅ dibersih semua |
+| 02 | kalimat asli thai/khmer/jepang BENAR; kalimat pola = gramatikal ['ខ្ញុំ លើក បាយ' = 'I carry rice'] | ✅ |
+| 03 | status per kata akurat ['fatuk' TERVERIFIKASI sesuai isi 07] | ✅ |
+| 04 | cakupan-pos masuk akal | ✅ |
+| 05 | frek = urutan konsep Swadesh utk baris turunan [bukan peringkat — terdokumentasi] | ✅ catatan |
+| 06 | ngram 60rb unik vs kosakata-01-id 210.906 — konsisten | ✅ |
+| 07 | sampel thai/tetum benar-benar benar ['ซื้อ'=membeli · 'roo'=daun] | ✅ |
+
+Label lama 'kurasi-asisten' [tanda-hubung] yang lolos penggantian nama
+dibetulkan di 10 file.

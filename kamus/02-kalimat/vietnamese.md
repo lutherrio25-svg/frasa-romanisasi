@@ -74,11 +74,11 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Cổng ở đâu? | — | `14109345` |
 | 49 | Cảng ở đâu? | — | `14109344` |
 | 50 | Xin hãy lái nhanh lên, tôi đang vội. | — | `14109343` |
-| 51 | Tôi uống nước. | Tôi uống nước. | `kurasi-asisten` |
-| 52 | Mẹ nấu cơm. | Mẹ nấu cơm. | `kurasi-asisten` |
-| 53 | Bầu trời rất đẹp. | Bầu trời rất đẹp. | `kurasi-asisten` |
-| 54 | Chúng tôi đi đến trường. | Chúng tôi đi đến trường. | `kurasi-asisten` |
-| 55 | Đêm nay trời lạnh. | Đêm nay trời lạnh. | `kurasi-asisten` |
+| 51 | Tôi uống nước. | Tôi uống nước. | `Kurasi Sumber Lain` |
+| 52 | Mẹ nấu cơm. | Mẹ nấu cơm. | `Kurasi Sumber Lain` |
+| 53 | Bầu trời rất đẹp. | Bầu trời rất đẹp. | `Kurasi Sumber Lain` |
+| 54 | Chúng tôi đi đến trường. | Chúng tôi đi đến trường. | `Kurasi Sumber Lain` |
+| 55 | Đêm nay trời lạnh. | Đêm nay trời lạnh. | `Kurasi Sumber Lain` |
 | 56 | Mẹ cho tôi nước. | — | 42·mẹ 128·cho 1·tôi 150·nước |
 | 57 | Con chó ăn cá. | — | 47·chó 93·ăn 45·cá |
 | 58 | Tôi thấy mặt trời. | — | 1·tôi 101·thấy 147·mặt trời |

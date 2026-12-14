@@ -4,7 +4,7 @@
 > WordNet, Kurasi Sumber Lain]. Sumber & ambang terukur tercatat di tiap bagian.
 
 ---
-## kurasi-asisten-2026-12-13
+## Kurasi Sumber Lain-2026-12-13
 
 # Jejak Kurasi Sumber Lain — 2026-12-13
 
@@ -25,7 +25,7 @@
 Frasa natural id<->en: 66 pasang [04/frasa-umum.json]
 
 ---
-## kurasi-asisten-lengkap-2026-12-13
+## Kurasi Sumber Lain-lengkap-2026-12-13
 
 # Jejak Kurasi Sumber Lain — ISI SEMUA LAPISAN [2026-12-13]
 

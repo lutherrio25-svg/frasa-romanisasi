@@ -40,7 +40,7 @@ mesin dan referensi struktur bahasa.
 
 `<bahasa>.md` — tiap baris `| № | Kalimat | Romanisasi | Sumber |`. Dua jenis
 sumber: **Tatoeba** (CC BY 2.0 FR, atribusi via ID per kalimat) dan
-**`kurasi-asisten` / `disusun (orisinal)`** (kalimat sederhana disusun dari
+**`Kurasi Sumber Lain` / `disusun (orisinal)`** (kalimat sederhana disusun dari
 kosakata `07-terverifikasi`, mengikuti pola Indonesia baku).
 
 | Bahasa | Baris | Bahasa | Baris |

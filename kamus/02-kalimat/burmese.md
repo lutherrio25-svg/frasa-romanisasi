@@ -55,15 +55,15 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 33 | မဟုတ်ပါဘူး။ | mahu t pa bu။ | `3189903` |
 | 34 | မဟုတ်ဘူး။ | mahu t bu။ | `3189906` |
 | 35 | မင်္ဂလာပါ။ နေကောင်းလား။ | mang gala pa။ ne kau ng la။ | `3189925` |
-| 36 | ကျွန်တော်ရေသောက်သည် | kywan tau re sau k sany | `kurasi-asisten` |
-| 37 | အမေထမင်းချက်သည် | ame thamang khyak sany | `kurasi-asisten` |
-| 38 | ကောင်းကင်လှသည် | kau ng kang lhasany | `kurasi-asisten` |
-| 39 | ကျွန်ုပ်တို့ကျောင်းသွားသည် | kywanu p to kyau ng swa sany | `kurasi-asisten` |
-| 40 | ညနေအေးသည် | nyane e sany | `kurasi-asisten` |
-| 41 | ကျွန်တော်ထမင်းစားသည် | kywan tau thamang ca sany | `kurasi-asisten swadesh` |
-| 42 | သူရေသောက်သည် | su re sau k sany | `kurasi-asisten swadesh` |
-| 43 | အိမ်ကြီးသည် | i m kri sany | `kurasi-asisten swadesh` |
-| 44 | ဒီနေ့ပူသည် | di ne pu sany | `kurasi-asisten swadesh` |
+| 36 | ကျွန်တော်ရေသောက်သည် | kywan tau re sau k sany | `Kurasi Sumber Lain` |
+| 37 | အမေထမင်းချက်သည် | ame thamang khyak sany | `Kurasi Sumber Lain` |
+| 38 | ကောင်းကင်လှသည် | kau ng kang lhasany | `Kurasi Sumber Lain` |
+| 39 | ကျွန်ုပ်တို့ကျောင်းသွားသည် | kywanu p to kyau ng swa sany | `Kurasi Sumber Lain` |
+| 40 | ညနေအေးသည် | nyane e sany | `Kurasi Sumber Lain` |
+| 41 | ကျွန်တော်ထမင်းစားသည် | kywan tau thamang ca sany | `Kurasi Sumber Lain swadesh` |
+| 42 | သူရေသောက်သည် | su re sau k sany | `Kurasi Sumber Lain swadesh` |
+| 43 | အိမ်ကြီးသည် | i m kri sany | `Kurasi Sumber Lain swadesh` |
+| 44 | ဒီနေ့ပူသည် | di ne pu sany | `Kurasi Sumber Lain swadesh` |
 | 45 | ကျွန်တော် ထမင်း စားသည်။ | kywan tau thamang ca sany။ | Kurasi Sumber Lain [Saya makan nasi.] |
 | 46 | ကျွန်တော် စား ရေ | kywan tau ca re | contoh pola turunan mesin [dari 01] |
 | 47 | ကျွန်တော် စား ထမင်း | kywan tau ca thamang | contoh pola turunan mesin [dari 01] |

@@ -44,16 +44,16 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 22 | O nia sepatu iha ne'e. | O nia sepatu iha ne'e. | `3177380` |
 | 23 | Fo o nia osan mai. | Fo o nia osan mai. | `3177382` |
 | 24 | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | Ida, rua, tolu, hat, lima, nen, hitu, ualu, sia, sanulu. | `7918814` |
-| 25 | Au hemi bee. | Au hemi bee. | `kurasi-asisten` |
-| 26 | Inan han kanin. | Inan han kanin. | `kurasi-asisten` |
-| 27 | Laran boot tebes. | Laran boot tebes. | `kurasi-asisten` |
-| 28 | Ami bai eskola. | Ami bai eskola. | `kurasi-asisten` |
-| 29 | Ano-teen fridu. | Ano-teen fridu. | `kurasi-asisten` |
-| 30 | Au han kanin | Au han kanin | `kurasi-asisten swadesh` |
-| 31 | Nia hemi bee | Nia hemi bee | `kurasi-asisten swadesh` |
-| 32 | Uma boot tebes | Uma boot tebes | `kurasi-asisten swadesh` |
-| 33 | Ami bai eskola | Ami bai eskola | `kurasi-asisten swadesh` |
-| 34 | Loron ida rahun | Loron ida rahun | `kurasi-asisten swadesh` |
+| 25 | Au hemi bee. | Au hemi bee. | `Kurasi Sumber Lain` |
+| 26 | Inan han kanin. | Inan han kanin. | `Kurasi Sumber Lain` |
+| 27 | Laran boot tebes. | Laran boot tebes. | `Kurasi Sumber Lain` |
+| 28 | Ami bai eskola. | Ami bai eskola. | `Kurasi Sumber Lain` |
+| 29 | Ano-teen fridu. | Ano-teen fridu. | `Kurasi Sumber Lain` |
+| 30 | Au han kanin | Au han kanin | `Kurasi Sumber Lain swadesh` |
+| 31 | Nia hemi bee | Nia hemi bee | `Kurasi Sumber Lain swadesh` |
+| 32 | Uma boot tebes | Uma boot tebes | `Kurasi Sumber Lain swadesh` |
+| 33 | Ami bai eskola | Ami bai eskola | `Kurasi Sumber Lain swadesh` |
+| 34 | Loron ida rahun | Loron ida rahun | `Kurasi Sumber Lain swadesh` |
 | 35 | Ha'u han bein. | Ha'u han bein. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 36 | Uma hau iha ne'e. | Uma hau iha ne'e. | Kurasi Sumber Lain [Rumah saya di sini.] |
 | 37 | ha'u han be | ha'u han be | contoh pola turunan mesin [dari 01] |

@@ -67,15 +67,15 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 45 | កាន់! | kana! | `11476833` |
 | 46 | ចាំបន្តិច។ | chaambntech. | `11476834` |
 | 47 | នាងដើរ។ | nangdaeur. | `11478357` |
-| 48 | ខ្ញុំផឹកទឹក | khnhoamphoektoek | `kurasi-asisten` |
-| 49 | ម្ដាយចម្អិនបាយ | mdaychm'enbay | `kurasi-asisten` |
-| 50 | មេឃស្អាតណាស់ | mekhs'atnasa | `kurasi-asisten` |
-| 51 | យើងទៅសាលា | yaeungtausala | `kurasi-asisten` |
-| 52 | យប់នេះត្រជាក់ | ybaneahtrchaka | `kurasi-asisten` |
-| 53 | ខ្ញុំញ៉ាំបាយ | khnhoamnhaambay | `kurasi-asisten swadesh` |
-| 54 | គាត់ផឹកទឹក | kataphoektoek | `kurasi-asisten swadesh` |
-| 55 | ផ្ទះធំណាស់ | phtahthamnasa | `kurasi-asisten swadesh` |
-| 56 | ថ្ងៃនេះក្តៅ | thngaineahktau | `kurasi-asisten swadesh` |
+| 48 | ខ្ញុំផឹកទឹក | khnhoamphoektoek | `Kurasi Sumber Lain` |
+| 49 | ម្ដាយចម្អិនបាយ | mdaychm'enbay | `Kurasi Sumber Lain` |
+| 50 | មេឃស្អាតណាស់ | mekhs'atnasa | `Kurasi Sumber Lain` |
+| 51 | យើងទៅសាលា | yaeungtausala | `Kurasi Sumber Lain` |
+| 52 | យប់នេះត្រជាក់ | ybaneahtrchaka | `Kurasi Sumber Lain` |
+| 53 | ខ្ញុំញ៉ាំបាយ | khnhoamnhaambay | `Kurasi Sumber Lain swadesh` |
+| 54 | គាត់ផឹកទឹក | kataphoektoek | `Kurasi Sumber Lain swadesh` |
+| 55 | ផ្ទះធំណាស់ | phtahthamnasa | `Kurasi Sumber Lain swadesh` |
+| 56 | ថ្ងៃនេះក្តៅ | thngaineahktau | `Kurasi Sumber Lain swadesh` |
 | 57 | ខ្ញុំ ស៊ី បាយ។ | khnhoam sei bay. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 58 | ខ្ញុំ ស៊ី ទឹក | khnhoam sei toek | contoh pola turunan mesin [dari 01] |
 | 59 | ខ្ញុំ ស៊ី បាយ | khnhoam sei bay | contoh pola turunan mesin [dari 01] |

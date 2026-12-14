@@ -74,11 +74,11 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Penyakitnya telah bertambah teruk. | — | `13859215` |
 | 49 | Banyak rumah di kampung saya telah musnah kerana dilanda angin puting beliung. | — | `13859203` |
 | 50 | Alihkan kepala awak ke sebelah bantal adik awak. | — | `13859198` |
-| 51 | Saya minum air. | Saya minum air. | `kurasi-asisten` |
-| 52 | Ibu memasak nasi. | Ibu memasak nasi. | `kurasi-asisten` |
-| 53 | Langit sangat cantik. | Langit sangat cantik. | `kurasi-asisten` |
-| 54 | Kami pergi ke sekolah. | Kami pergi ke sekolah. | `kurasi-asisten` |
-| 55 | Malam ini sejuk. | Malam ini sejuk. | `kurasi-asisten` |
+| 51 | Saya minum air. | Saya minum air. | `Kurasi Sumber Lain` |
+| 52 | Ibu memasak nasi. | Ibu memasak nasi. | `Kurasi Sumber Lain` |
+| 53 | Langit sangat cantik. | Langit sangat cantik. | `Kurasi Sumber Lain` |
+| 54 | Kami pergi ke sekolah. | Kami pergi ke sekolah. | `Kurasi Sumber Lain` |
+| 55 | Malam ini sejuk. | Malam ini sejuk. | `Kurasi Sumber Lain` |
 | 56 | Ibu beri air. | — | 42·ibu 128·beri 150·air |
 | 57 | Ayah makan ikan. | — | 43·ayah 93·makan 45·ikan |
 | 58 | Anjing kecil makan. | — | 47·anjing 32·kecil 93·makan |

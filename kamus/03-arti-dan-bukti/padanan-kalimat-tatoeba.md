@@ -1278,21 +1278,21 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 
 | Bahasa | Sumber | ID sumber | Indonesia | ID IND | Jarak |
 |---|---|---|---|---|---|
-| Khmer | សុខ​សប្បាយ​? | `2847327` | Apa kabar? | `365986` | 1 |
-| Khmer | អាឡូ សុខ​សប្បាយ​? | `2847338` | Halo, apa kabar? | `751585` | 1 |
-| Khmer | តើ​លោក​ឈ្មោះ​អី ? | `3941412` | Siapa nama Anda? | `365994` | 1 |
+| Khmer | សុខសប្បាយ? | `2847327` | Apa kabar? | `365986` | 1 |
+| Khmer | អាឡូ សុខសប្បាយ? | `2847338` | Halo, apa kabar? | `751585` | 1 |
+| Khmer | តើលោកឈ្មោះអី ? | `3941412` | Siapa nama Anda? | `365994` | 1 |
 | Khmer | ខ្ញុំអត់សុំទោស ។ | `3742146` | Saya tidak akan minta maaf. | `4559279` | 1 |
 | Khmer | តោះ! ចាប់ផ្តើមញ៉ាំបាយទៅ ។ | `4526888` | Ayo! Kita mulai makan. | `4559281` | 1 |
 | Khmer | ខ្ញុំស្រលាញ់ឆ្មា ។ | `4504437` | Saya suka kucing. | `4559282` | 1 |
 | Khmer | តើអ្នកជួយខ្ញុំបានទេ? | `3742029` | Kamu mau membantu saya? | `4559283` | 1 |
 | Khmer | ម្ហូបស្រស់ៗ គឺ គួរឱ្យឆ្ងាញ់ណាស់ ។ | `4526993` | Makanan segar memang sangat lezat. | `4559287` | 1 |
-| Khmer | ម៉ាក់​ខ្ញុំ​ខឹង​។ | `2831764` | Ibu saya marah. | `4559288` | 1 |
+| Khmer | ម៉ាក់ខ្ញុំខឹង។ | `2831764` | Ibu saya marah. | `4559288` | 1 |
 | Khmer | អរគុណរឿងអី ? | `3719637` | Terima kasih untuk apa? | `4559289` | 1 |
-| Khmer | លាង​ចាន ។ | `3942341` | Cuci piring. | `4559290` | 1 |
+| Khmer | លាងចាន ។ | `3942341` | Cuci piring. | `4559290` | 1 |
 | Khmer | មកញ៉ាំបាយជាមួយខ្ញុំ ។ | `3742304` | Sini makan bersama saya. | `4559292` | 1 |
-| Khmer | អ្នក​ចូលចិត្ត​ភ្លេង​ទេ​? | `2831889` | Kamu suka lagu? | `4559293` | 1 |
-| Khmer | បំភ្លេច​ចោល​ទៅ​! | `2831838` | Lupakan sana! | `4559295` | 1 |
-| Khmer | ខ្ញុំរាគអាចម៍ដាក់ខោ​ ។ | `4283778` | Saya berak di celana. | `4559296` | 1 |
+| Khmer | អ្នកចូលចិត្តភ្លេងទេ? | `2831889` | Kamu suka lagu? | `4559293` | 1 |
+| Khmer | បំភ្លេចចោលទៅ! | `2831838` | Lupakan sana! | `4559295` | 1 |
+| Khmer | ខ្ញុំរាគអាចម៍ដាក់ខោ ។ | `4283778` | Saya berak di celana. | `4559296` | 1 |
 | Khmer | តើសប្បាយទេ ? | `4568086` | Apa kamu senang? | `5245018` | 1 |
 | Khmer | ចង់ញ៉ាំអី? | `5670463` | Mau makan apa? | `5865125` | 1 |
 | Khmer | ខ្ញុំកំពុងហូបបាយថ្ងៃត្រង់ | `9125652` | Aku sedang makan siang. | `10000284` | 1 |
@@ -1308,7 +1308,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | តុមួយណា? | `11536398` | Meja yang mana? | `4556952` | 1 |
 | Khmer | វ៉ាលីស៍ខ្ញុំនៅណា? | `6986585` | Koperku di mana? | `12309401` | 1 |
 | Khmer | ចង់ទៅមើលកុនអត់? | `6986593` | Mau pergi nonton film enggak? | `12309410` | 1 |
-| Khmer | សៀវភៅ​ខ្ញុំ​នៅ​ទី​នេះ​។ | `3165831` | Bukuku di sini. | `12399242` | 1 |
+| Khmer | សៀវភៅខ្ញុំនៅទីនេះ។ | `3165831` | Bukuku di sini. | `12399242` | 1 |
 | Khmer | សូមស្វាគមន៏! | `5668943` | Selamat datang! | `11406870` | 1 |
 | Khmer | យប់ជ្រៅហើយ ចូលគេងទៅ។ | `12478105` | Sudah malam, pergilah tidur. | `12576991` | 1 |
 | Khmer | ខ្ញុំញ៉ាំបាយថ្ងៃត្រង់ជាមួយនាងរាល់ថ្ងៃ។ | `6987349` | Aku makan siang dengannya setiap hari. | `12662781` | 1 |
@@ -1317,7 +1317,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ខ្ញុំមិនមែនជា គ្រូពេទ្យទេ ។ | `4567973` | Aku bukan dokter. | `5018129` | 1 |
 | Khmer | ខ្ញុំមិនមែនជា គ្រូពេទ្យទេ ។ | `4567973` | Saya bukan dokter. | `2661428` | 1 |
 | Khmer | ខ្ញុំមានឆ្មាពីរ ។ | `4567961` | Saya punya dua ekor kucing. | `3081432` | 1 |
-| Khmer | ខ្ញុំ​មិន​ចង់​ទៅ​សាលារៀន​ទេ ។ | `3693644` | Aku tidak mau pergi ke sekolah. | `12392764` | 1 |
+| Khmer | ខ្ញុំមិនចង់ទៅសាលារៀនទេ ។ | `3693644` | Aku tidak mau pergi ke sekolah. | `12392764` | 1 |
 | Khmer | ខ្ញុំចង់រស់។ | `2439261` | Aku ingin hidup. | `12747710` | 1 |
 | Khmer | ខ្ញុំចូលចិត្តទីក្រុងនេះ។ | `8864787` | Aku suka kota ini. | `12747732` | 1 |
 | Khmer | អរុណសួស្ដី! | `1897918` | Selamat pagi! | `373358` | 1 |
@@ -1329,7 +1329,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ចេញទៅ ! | `4567998` | Keluar! | `4345493` | 1 |
 | Khmer | ចេញទៅ ! | `4567998` | Pergi! | `4556833` | 1 |
 | Khmer | ឆ្លើយមក។ | `11481265` | Jawab! | `4556889` | 1 |
-| Khmer | ហេតុ​អ្វី​បង​មិន​មក ? | `3695367` | Kenapa kamu tidak datang? | `12815923` | 1 |
+| Khmer | ហេតុអ្វីបងមិនមក ? | `3695367` | Kenapa kamu tidak datang? | `12815923` | 1 |
 | Khmer | សត្វស្វាឡើងដើមឈើ។ | `11486123` | Monyet memanjat pohon. | `11474993` | 1 |
 | Khmer | នាងនឹងសរសេរសៀវភៅអំពីជីវវិទ្យា។ | `12930835` | Dia akan menulis buku tentang biologi. | `12932338` | 1 |
 | Khmer | ខ្ញុំដែរ។ | `11486566` | Aku juga. | `4345293` | 1 |
@@ -1342,16 +1342,16 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | អរគុណ ! | `4399930` | Terima kasih! | `2684648` | 1 |
 | Khmer | អរគុណ ! | `4399930` | Makasih! | `4701310` | 1 |
 | Khmer | ផ្ទះនៅណា? | `6987339` | Di mana rumahnya? | `13674492` | 1 |
-| Khmer | ខ្ញុំ​គឺជា​មនុស្ស​ស្រី ។ | `3763369` | Aku perempuan. | `7024445` | 1 |
-| Khmer | ខ្ញុំ​គឺជា​មនុស្ស​ស្រី ។ | `3763369` | Saya perempuan. | `10717847` | 1 |
+| Khmer | ខ្ញុំគឺជាមនុស្សស្រី ។ | `3763369` | Aku perempuan. | `7024445` | 1 |
+| Khmer | ខ្ញុំគឺជាមនុស្សស្រី ។ | `3763369` | Saya perempuan. | `10717847` | 1 |
 | Khmer | ខ្ញុំសុំទោស ។ | `4568011` | Saya minta maaf. | `11244526` | 1 |
 | Khmer | អាហ្វ្រិក គឺជាទ្វីបមួយ។ | `6992365` | Afrika adalah sebuah benua. | `10000287` | 1 |
 | Khmer | អ្នកក៏អាចធ្វើវាដូច្នោះដែរ។ | `11475193` | Kamu juga bisa melakukannya seperti itu. | `13682497` | 1 |
 | Khmer | ខ្ញុំគិត, ដូច្នោះខ្ញុំនៅ ។ | `4568084` | Aku berpikir maka aku ada. | `2577853` | 1 |
-| Khmer | ខ្ញុំ​ឈ្មោះ ជែក ។ | `3802066` | Nama saya Jack. | `365993` | 1 |
-| Khmer | ពួកម៉ាក​របស់​អ្នក​នៅ​ទីនេះ​។ | `3192874` | Temanmu di sini. | `13682522` | 1 |
+| Khmer | ខ្ញុំឈ្មោះ ជែក ។ | `3802066` | Nama saya Jack. | `365993` | 1 |
+| Khmer | ពួកម៉ាករបស់អ្នកនៅទីនេះ។ | `3192874` | Temanmu di sini. | `13682522` | 1 |
 | Khmer | ខ្ញុំអត់មានលុយទេ។ | `5669467` | Aku tak punya uang. | `10363928` | 1 |
-| Khmer | ក្មេងប្រុស​បោះ​ថ្ម​។ | `2831792` | Anak laki-laki itu melempar batu. | `13700499` | 1 |
+| Khmer | ក្មេងប្រុសបោះថ្ម។ | `2831792` | Anak laki-laki itu melempar batu. | `13700499` | 1 |
 | Khmer | ចាស ។ | `3779070` | Iya. | `11479327` | 1 |
 | Khmer | ចាស ។ | `3779070` | Ya. | `4345417` | 1 |
 | Khmer | ខ្ញុំមានពេល ។ | `4859592` | Aku punya waktu. | `10008934` | 1 |
@@ -1360,8 +1360,8 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | មុខឯងក្រហម។ | `11491053` | Mukamu merah. | `3810086` | 1 |
 | Khmer | ខ្ញុំ អត់ដឹង ។ | `4567952` | Aku tidak tahu. | `11418758` | 1 |
 | Khmer | ខ្ញុំ អត់ដឹង ។ | `4567952` | Saya tidak tahu. | `1109561` | 1 |
-| Khmer | តើ​អ្នក​ឈ្មោះ​អ្វី​? | `2847306` | Siapa namamu? | `3371508` | 1 |
-| Khmer | តើ​អ្នក​ឈ្មោះ​អ្វី​? | `2847306` | Nama kamu siapa? | `8945920` | 1 |
+| Khmer | តើអ្នកឈ្មោះអ្វី? | `2847306` | Siapa namamu? | `3371508` | 1 |
+| Khmer | តើអ្នកឈ្មោះអ្វី? | `2847306` | Nama kamu siapa? | `8945920` | 1 |
 | Khmer | ខ្ញុំអត់មានឆ្មា។ | `5669460` | Aku tidak punya kucing. | `13706797` | 1 |
 | Khmer | សួស្តី ឆ្នាំថ្មី ! | `4568005` | Selamat tahun baru! | `12245313` | 1 |
 | Khmer | កញ្ចក់ងាយនឹងបែក។ | `11472341` | Kaca mudah pecah. | `13717472` | 1 |
@@ -1373,7 +1373,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | មុនពេលញ៉ាំអី? | `11481054` | Sebelum makan? | `13776207` | 1 |
 | Khmer | ខ្ញុំឈឺក្បាល ។ | `4568026` | Aku sakit kepala. | `3804904` | 1 |
 | Khmer | គាត់ជា DJ។ | `11486655` | Dia adalah seorang DJ. | `7061855` | 1 |
-| Khmer | រីករាយ​ថ្ងៃ​ខួប​កំណើត ! | `3490511` | Selamat ulang tahun! | `1020243` | 1 |
+| Khmer | រីករាយថ្ងៃខួបកំណើត ! | `3490511` | Selamat ulang tahun! | `1020243` | 1 |
 | Khmer | ខ្ញុំឈឺ ។ | `4743174` | Aku sakit. | `13986954` | 1 |
 | Khmer | ដឹងមុននឹងទៅ។ | `11481068` | Tahu sebelum terjadi. | `337344` | 2 |
 | Khmer | ដឹងមុននឹងចេញទៅ។ | `11481069` | Tahu sebelum terjadi. | `337344` | 2 |
@@ -1404,25 +1404,25 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | អូនស្រលាញ់បង ! | `5046809` | Aku cinta kamu! | `2385626` | 2 |
 | Khmer | ខ្ញុំគិត, អញ្ជឹងខ្ញុំនៅ ។ | `4568083` | Aku berpikir maka aku ada. | `2577853` | 2 |
 | Khmer | ខ្ញុំចង់ទៅ។ | `4484417` | Saya ingin pergi. | `3335158` | 2 |
-| Khmer | តើ​លោក​ឈ្មោះ​អី ? | `3941412` | Nama kamu siapa? | `8945920` | 2 |
+| Khmer | តើលោកឈ្មោះអី ? | `3941412` | Nama kamu siapa? | `8945920` | 2 |
 | Khmer | តើគាត់ឈ្មោះអី? | `3742316` | Nama kamu siapa? | `8945920` | 2 |
 | Khmer | ឈ្មោះអី? | `5670311` | Nama kamu siapa? | `8945920` | 2 |
 | Khmer | ឈ្មោះអ្វី? | `13243912` | Nama kamu siapa? | `8945920` | 2 |
-| Khmer | ខ្ញុំ​ចង់​ទៅ​ជាមួយ​អ្នក​។ | `2844431` | Aku ingin pergi bersamamu. | `4445799` | 2 |
-| Khmer | ខ្ញុំ​មិន​ចង់​ធ្វើ​ឱ្យ ថម អាម៉ាស់​មុខ​ទេ​។ | `2871734` | Saya tidak ingin mempermalukan Tom. | `3478554` | 2 |
-| Khmer | ខ្ញុំ​មិន​មាន​បំណង ធ្វើ​ឱ្យ ថម​អាម៉ាស់​មុខ​ទេ​។ | `2871735` | Saya tidak ingin mempermalukan Tom. | `3478554` | 2 |
-| Khmer | អ្នក​ចូលចិត្ត​លេង​បោះប៊ូល​ទេ​? | `3160383` | Apakah kamu suka bowling? | `3479827` | 2 |
+| Khmer | ខ្ញុំចង់ទៅជាមួយអ្នក។ | `2844431` | Aku ingin pergi bersamamu. | `4445799` | 2 |
+| Khmer | ខ្ញុំមិនចង់ធ្វើឱ្យ ថម អាម៉ាស់មុខទេ។ | `2871734` | Saya tidak ingin mempermalukan Tom. | `3478554` | 2 |
+| Khmer | ខ្ញុំមិនមានបំណង ធ្វើឱ្យ ថមអាម៉ាស់មុខទេ។ | `2871735` | Saya tidak ingin mempermalukan Tom. | `3478554` | 2 |
+| Khmer | អ្នកចូលចិត្តលេងបោះប៊ូលទេ? | `3160383` | Apakah kamu suka bowling? | `3479827` | 2 |
 | Khmer | កំពុងមើលអីហ្នឹង? | `6986636` | Loe lagi ngeliatin apaan sih? | `8945902` | 2 |
 | Khmer | មានកោះជាច្រើន នៅក្នុងសមុទ្រ ។ | `4567950` | Ada pulau di laut. | `3690077` | 2 |
 | Khmer | តើអ្នករស់នៅទីនេះ ? | `4568055` | Apakah Anda tinggal di sini? | `3804826` | 2 |
 | Khmer | តើលោករស់នៅនេះ ? | `4568056` | Apakah Anda tinggal di sini? | `3804826` | 2 |
 | Khmer | រស់នៅទីនេះមែន ? | `4568057` | Apakah Anda tinggal di sini? | `3804826` | 2 |
-| Khmer | ម៉ោង​ដប់មួយ​ហើយ​។ | `2849466` | Sudah jam sebelas. | `3804898` | 2 |
+| Khmer | ម៉ោងដប់មួយហើយ។ | `2849466` | Sudah jam sebelas. | `3804898` | 2 |
 | Khmer | តើអ្នកប្រាកដហេ៎ ? | `4568002` | Apa kau yakin? | `4708728` | 2 |
 | Khmer | តើប្រាកដ ? | `4568003` | Apa kau yakin? | `4708728` | 2 |
 | Khmer | តើអ្នកច្បាស់ហេ៎ ? | `4568004` | Apa kau yakin? | `4708728` | 2 |
 | Khmer | ខ្ញុំឈឺឡាតែត ។ | `4566517` | Aku sakit kepala. | `3804904` | 2 |
-| Khmer | រងារ​។ | `2831831` | Dingin. | `3804905` | 2 |
+| Khmer | រងារ។ | `2831831` | Dingin. | `3804905` | 2 |
 | Khmer | ខ្ញុំស្រេកទឺក ។ | `4568042` | Aku haus. | `3804906` | 2 |
 | Khmer | ខ្ញុំឃ្លានទឹក ។ | `4568044` | Aku haus. | `3804906` | 2 |
 | Khmer | តើអ្នកចង់បានអ្វី ? | `4567978` | Apa yang Anda inginkan? | `3805566` | 2 |
@@ -1436,15 +1436,15 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ខ្ញុំ នឹងមកវិញលឿន ។ | `4567975` | Aku akan segera kembali. | `3806687` | 2 |
 | Khmer | ខ្ញុំ នឹងមកវិញឆាប់ៗនេះ ។ | `4567976` | Aku akan segera kembali. | `3806687` | 2 |
 | Khmer | ខ្ញុំ នឹងត្រលប់មកឆាប់ៗនេះ ។ | `4567977` | Aku akan segera kembali. | `3806687` | 2 |
-| Khmer | បក្សី​នៅ​លើ​មេឃ ។ | `3840128` | Burungnya ada di atas langit. | `3840171` | 2 |
+| Khmer | បក្សីនៅលើមេឃ ។ | `3840128` | Burungnya ada di atas langit. | `3840171` | 2 |
 | Khmer | តើអ្នកកំពុងនិយាយអំពីអ្វី ? | `4568038` | Apa yang sedang kamu bicarakan? | `3864786` | 2 |
 | Khmer | និយាយរឿងអី ? | `4568039` | Apa yang sedang kamu bicarakan? | `3864786` | 2 |
 | Khmer | បន្ទប់ទឹកនៅណា? | `6986586` | Di mana kamar kecilnya? | `3864927` | 2 |
-| Khmer | បង្គន់​នៅ​ណា​? | `3189053` | Di mana toiletnya? | `3897697` | 2 |
+| Khmer | បង្គន់នៅណា? | `3189053` | Di mana toiletnya? | `3897697` | 2 |
 | Khmer | តើឯងគិតយ៉ាងណា ? | `4662016` | Apa yang kau pikirkan? | `7669455` | 2 |
 | Khmer | ម្សៅត្រូវបានធ្វើទៅជានំប៉័ង។ | `11485978` | Tepungnya dibuat menjadi roti. | `3978499` | 2 |
 | Khmer | ខ្ញុំចូលចិត្តឆ្មា ។ | `4504429` | Saya suka kucing. | `4559282` | 2 |
-| Khmer | តាម​ចិត្ត​អ្នក​។ | `2846281` | Terserah padamu. | `4323196` | 2 |
+| Khmer | តាមចិត្តអ្នក។ | `2846281` | Terserah padamu. | `4323196` | 2 |
 | Khmer | ខ្ញុំនៅទីក្រុងឡុងដ៍ ។ | `4429624` | Aku ada di London. | `4325172` | 2 |
 | Khmer | ខ្ញុំមានវចនានុក្រម។ | `5669490` | Aku punya kamus. | `4325174` | 2 |
 | Khmer | តើអ្នកបានស្នាក់នៅរយៈពេលប៉ុន្មាន ? | `4568062` | Berapa lama kamu menginap? | `4325201` | 2 |
@@ -1459,20 +1459,20 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | សុខសប្បាយអត់ ? | `4580125` | Bagaimana kabar Anda? | `400939` | 2 |
 | Khmer | អត់ទេ ។ | `3780969` | Enggak. | `11479328` | 2 |
 | Khmer | ʔɑɑɾei. | `3780973` | Enggak. | `11479328` | 2 |
-| Khmer | ទិវា​សួស្ដី ។ | `3802084` | Selamat siang. | `1019433` | 2 |
+| Khmer | ទិវាសួស្ដី ។ | `3802084` | Selamat siang. | `1019433` | 2 |
 | Khmer | ច្បាស់ជាអញ្ចឹងហើយ! | `5668965` | Tentu saja! | `4345500` | 2 |
 | Khmer | សូមចាំបន្តិច ។ | `3742148` | Mohon tunggu sebentar. | `397191` | 2 |
 | Khmer | សុខសប្បាយអត់ ? | `4580125` | Apa kabar? | `365986` | 2 |
 | Khmer | សូមស្វាគមន៏ ។ | `4567974` | Selamat datang. | `4556759` | 2 |
-| Khmer | លា​សិន​ហើយ​។ | `1897917` | Sampai jumpa! | `4556792` | 2 |
-| Khmer | លា​ហើយ​! | `2847406` | Sampai jumpa! | `4556792` | 2 |
-| Khmer | ជំរាបលា​! | `2847408` | Sampai jumpa! | `4556792` | 2 |
+| Khmer | លាសិនហើយ។ | `1897917` | Sampai jumpa! | `4556792` | 2 |
+| Khmer | លាហើយ! | `2847406` | Sampai jumpa! | `4556792` | 2 |
+| Khmer | ជំរាបលា! | `2847408` | Sampai jumpa! | `4556792` | 2 |
 | Khmer | រត់! | `11474994` | Lari! | `4556820` | 2 |
 | Khmer | ល្អ។ | `5673734` | Bagus. | `4556832` | 2 |
 | Khmer | ទៅ! | `4484382` | Pergi! | `4556833` | 2 |
 | Khmer | ល្អ។ | `5673734` | Oke. | `4706161` | 2 |
-| Khmer | ចូរ​ស្ដាប់​។ | `2850902` | Dengarkan. | `11508212` | 2 |
-| Khmer | សូម​ស្ដាប់​។ | `2850904` | Dengarkan. | `11508212` | 2 |
+| Khmer | ចូរស្ដាប់។ | `2850902` | Dengarkan. | `11508212` | 2 |
+| Khmer | សូមស្ដាប់។ | `2850904` | Dengarkan. | `11508212` | 2 |
 | Khmer | ឆ្លើយ! | `11481100` | Jawab! | `4556889` | 2 |
 | Khmer | យល់អត់? | `6986743` | Mengerti? | `4556908` | 2 |
 | Khmer | តើកីឡាអីដែលឯងចូលចិត្ត ? | `4527932` | Olahraga apa yang paling Anda sukai? | `4568411` | 2 |
@@ -1500,7 +1500,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ឈប់! | `5669420` | Stop! | `12755809` | 2 |
 | Khmer | ងើបឈរឡើង! | `11513239` | Berdiri! | `4689850` | 2 |
 | Khmer | ខ្ញុំហត់នឿយ ! | `4566823` | Aku muak dengan hal itu! | `4691724` | 2 |
-| Khmer | ​អត់បញ្ហា។ | `5242310` | Tidak masalah. | `4259683` | 2 |
+| Khmer | អត់បញ្ហា។ | `5242310` | Tidak masalah. | `4259683` | 2 |
 | Khmer | អានតទៀត។ | `11486104` | Teruslah membaca. | `4691963` | 2 |
 | Khmer | បន្តការអាន។ | `11486105` | Teruslah membaca. | `4691963` | 2 |
 | Khmer | ចាំបន្តិច! | `11476831` | Tahan! | `4701255` | 2 |
@@ -1514,17 +1514,17 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ខ្ញុំសូមអរគុណដល់អ្នក ។ | `4417617` | Aku berterima kasih. | `4701311` | 2 |
 | Khmer | ɑɑ nah! | `3773496` | Itu bagus! | `4701342` | 2 |
 | Khmer | ល្អ។ | `5673734` | Baik. | `4556860` | 2 |
-| Khmer | យល់​ហើយ ។ | `3783027` | Saya paham. | `10716710` | 2 |
+| Khmer | យល់ហើយ ។ | `3783027` | Saya paham. | `10716710` | 2 |
 | Khmer | អញ្ចឹងមែន ? | `2847345` | Apa benar begitu? | `4708601` | 2 |
 | Khmer | មែនអេ៎ ? | `5668919` | Apa benar begitu? | `4708601` | 2 |
 | Khmer | ថ្ងៃក្រោយជួបគ្នា។ | `6986634` | Sampai jumpa lagi. | `2082782` | 2 |
-| Khmer | ​រីករាយទិវាសិទ្ធិនារីអន្តរជាតិ ! | `4960602` | Selamat Hari Perempuan Sedunia! | `4963878` | 2 |
+| Khmer | រីករាយទិវាសិទ្ធិនារីអន្តរជាតិ ! | `4960602` | Selamat Hari Perempuan Sedunia! | `4963878` | 2 |
 | Khmer | សូមស្វាគមន៍មកចូលរួម តាតូអេបា ! | `5021522` | Selamat datang di Tatoeba. | `5079091` | 2 |
 | Khmer | តាតូអេបា សូមស្វាគមន៍ ! | `5021524` | Selamat datang di Tatoeba. | `5079091` | 2 |
-| Khmer | មាន​រឿង​អី​? | `2851668` | Ada masalah? | `5177562` | 2 |
-| Khmer | មាន​បញ្ហា​អី​? | `2851664` | Ada masalah? | `5177562` | 2 |
+| Khmer | មានរឿងអី? | `2851668` | Ada masalah? | `5177562` | 2 |
+| Khmer | មានបញ្ហាអី? | `2851664` | Ada masalah? | `5177562` | 2 |
 | Khmer | Ceh yəy ɑŋgleih ɑt? | `3780586` | Apakah Anda bisa bahasa Inggris? | `10717802` | 2 |
-| Khmer | តើ​អ្នក​ចេះ​និយាយ​ភាសា​អង់គ្លេស​ទេ ? | `3780587` | Apakah Anda bisa bahasa Inggris? | `10717802` | 2 |
+| Khmer | តើអ្នកចេះនិយាយភាសាអង់គ្លេសទេ ? | `3780587` | Apakah Anda bisa bahasa Inggris? | `10717802` | 2 |
 | Khmer | តើអ្នកសប្បាយចិត្តទេ ? | `4568085` | Apa Anda bahagia? | `5245020` | 2 |
 | Khmer | តើសប្បាយទេ ? | `4568086` | Apa Anda bahagia? | `5245020` | 2 |
 | Khmer | សប្បាយអត់ ? | `4568087` | Apa Anda bahagia? | `5245020` | 2 |
@@ -1537,8 +1537,8 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ខ្ញុំឮអ្នក។ | `11517270` | Saya mendengar Anda. | `6000331` | 2 |
 | Khmer | ខ្ញុំឮឯង។ | `11517272` | Saya mendengar Anda. | `6000331` | 2 |
 | Khmer | ខ្ញុំឮអ្វីមួយ។ | `11517269` | Saya mendengar sesuatu. | `6000332` | 2 |
-| Khmer | តើ​អ្នក​ឈ្មោះ​អ្វី​? | `2847306` | Siapa nama Anda? | `365994` | 2 |
-| Khmer | អ្នក​ឈ្មោះ​អី​? | `2847307` | Siapa nama Anda? | `365994` | 2 |
+| Khmer | តើអ្នកឈ្មោះអ្វី? | `2847306` | Siapa nama Anda? | `365994` | 2 |
+| Khmer | អ្នកឈ្មោះអី? | `2847307` | Siapa nama Anda? | `365994` | 2 |
 | Khmer | តើគាត់ឈ្មោះអី? | `3742316` | Siapa nama Anda? | `365994` | 2 |
 | Khmer | Muuy, pii, bəy, buən, peam, mmuuy, mpəl, mbəy, mbuən, dɑp. | `3779285` | Satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh. | `7546079` | 2 |
 | Khmer | ចាប់ផ្តើមរត់។ | `11475012` | Mulailah berlari. | `7546969` | 2 |
@@ -1553,7 +1553,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | អស់កម្លាំងណាស់ ។ | `4568096` | Aku capek. | `11427325` | 2 |
 | Khmer | ហត់ដល់ហើយ ។ | `4568097` | Aku capek. | `11427325` | 2 |
 | Khmer | ចុយម៉ែវា ! | `4566782` | Keparat kau! | `7846744` | 2 |
-| Khmer | ខ្ញុំ​គឺ​និស្សិត​។ | `2831769` | Saya mahasiswa. | `7848332` | 2 |
+| Khmer | ខ្ញុំគឺនិស្សិត។ | `2831769` | Saya mahasiswa. | `7848332` | 2 |
 | Khmer | ផឹកទឹក។ | `11475253` | Minum air. | `7849722` | 2 |
 | Khmer | ញ៉ាំទឹក។ | `11475254` | Minum air. | `7849722` | 2 |
 | Khmer | ពិសាទឹក។ | `11475256` | Minum air. | `7849722` | 2 |
@@ -1561,29 +1561,29 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | Dɑp, maa ndɑp, pii ndɑp, bəy ndɑp, buən ndɑp, pʰam ndɑp, pəm muuy ndɑp, mpəl ndɑp, mbəy ndɑp, mbuən ndɑp, məʔpʰəy. | `3781083` | Sepuluh, sebelas, dua belas, tiga belas, empat belas, lima belas, enam belas, tujuh belas, delapan belas, sembilan belas, dua puluh. | `8000415` | 2 |
 | Khmer | នៅផ្ទះ។ | `8626634` | Tinggallah di rumah! | `8627409` | 2 |
 | Khmer | សូមមេត្តនៅផ្ទះ | `8642725` | Tinggallah di rumah! | `8627409` | 2 |
-| Khmer | ខ្ញុំ​ចង់​ស្លាប់​ជាង​។ | `2871731` | Lebih baik aku mati. | `8864827` | 2 |
+| Khmer | ខ្ញុំចង់ស្លាប់ជាង។ | `2871731` | Lebih baik aku mati. | `8864827` | 2 |
 | Khmer | យើងចង់បានប្រយោគពេញលេញ។ | `9549053` | Kami ingin kalimat lengkap. | `10000285` | 2 |
 | Khmer | នេះមិនមែនជាការសរសេររបស់គាត់ទេ។ | `8530713` | Ini bukan tulisan tangannya. | `10000286` | 2 |
 | Khmer | នំប៉័ងត្រូវបានធ្វើឡើងពីម្សៅ។ | `11485853` | Roti terbuat dari tepung. | `10059551` | 2 |
 | Khmer | សត្វស្វាស្រឡាញ់ចេក។ | `11486130` | Monyet suka pisang. | `10101767` | 2 |
 | Khmer | សត្វស្វាចូលចិត្តផ្លែចេក។ | `11486131` | Monyet suka pisang. | `10101767` | 2 |
-| Khmer | បាទ​! យល់ព្រម​ ។ | `2849557` | Oke, aku setuju. | `10134734` | 2 |
-| Khmer | ចា៎​! យល់ព្រម ​។ | `2849559` | Oke, aku setuju. | `10134734` | 2 |
+| Khmer | បាទ! យល់ព្រម ។ | `2849557` | Oke, aku setuju. | `10134734` | 2 |
+| Khmer | ចា៎! យល់ព្រម ។ | `2849559` | Oke, aku setuju. | `10134734` | 2 |
 | Khmer | រីករាយ ឆ្នាំថ្មី ! | `4568006` | Selamat tahun baru! | `12245313` | 2 |
 | Khmer | អបអរសាទរ ចូលឆ្នាំថ្មី ! | `4568007` | Selamat tahun baru! | `12245313` | 2 |
 | Khmer | បន្ទប់ទឹកនៅណា? | `6986586` | Di mana kamar mandinya? | `13986964` | 2 |
-| Khmer | ខ្ញុំ​ដឹង​ថា អ្នក​ចូលចិត្ត​គាត់​។ | `3160368` | Aku tahu kamu suka dia. | `10647740` | 2 |
+| Khmer | ខ្ញុំដឹងថា អ្នកចូលចិត្តគាត់។ | `3160368` | Aku tahu kamu suka dia. | `10647740` | 2 |
 | Khmer | តើអ្នកមានអាយុប៉ុន្មាន ? | `4567990` | Kamu umur berapa? | `13631195` | 2 |
 | Khmer | តើមានអាយុប៉ុន្មាន ? | `4567991` | Kamu umur berapa? | `13631195` | 2 |
 | Khmer | តើអាយុប៉ុន្មានទៅ ? | `4567992` | Kamu umur berapa? | `13631195` | 2 |
 | Khmer | អ្នកមកពីប្រទេសណា? | `1897916` | Anda berasal dari mana? | `14138954` | 2 |
-| Khmer | តើ​អ្នក​ជនជាតិ​អ្វី​? | `2847393` | Anda berasal dari mana? | `14138954` | 2 |
+| Khmer | តើអ្នកជនជាតិអ្វី? | `2847393` | Anda berasal dari mana? | `14138954` | 2 |
 | Khmer | តើអ្នកនៅកន្លែងណា ? | `4568021` | Kamu di mana? | `3806662` | 2 |
 | Khmer | តើនៅកន្លែងណា ? | `4568022` | Kamu di mana? | `3806662` | 2 |
 | Khmer | តើឯងនៅណា ? | `4568023` | Kamu di mana? | `3806662` | 2 |
 | Khmer | តើនៅណាហ្នឹង ? | `4568024` | Kamu di mana? | `3806662` | 2 |
 | Khmer | នៅណាហ្នឹង ? | `4568025` | Kamu di mana? | `3806662` | 2 |
-| Khmer | មើល​ខាងលើ។ | `11472378` | Lihat di atas | `10872020` | 2 |
+| Khmer | មើលខាងលើ។ | `11472378` | Lihat di atas | `10872020` | 2 |
 | Khmer | កាតព្វកិច្ចជាចំបង។ | `11472386` | kewajiban di atas segalanya | `10872023` | 2 |
 | Khmer | សំខាន់ជាងគេ ត្រូវអត់ធ្មត់។ | `11472390` | di atas segalanya, bersabarlah. | `10872026` | 2 |
 | Khmer | ចុះហត្ថលេខានៅខាងលើបន្ទាត់នេះ។ | `11472409` | Tanda tangan di atas garis ini. | `10873077` | 2 |
@@ -1607,14 +1607,14 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ចាំបន្តិច។ | `11476834` | Tunggu sebentar. | `3959505` | 2 |
 | Khmer | បិទសៀវភៅ។ | `11517131` | Tutup bukumu. | `11171998` | 2 |
 | Khmer | បិទសៀវភៅអ្នក។ | `11517132` | Tutup bukumu. | `11171998` | 2 |
-| Khmer | ខ្ញុំ​ចុះចាញ់​ហើយ​។ | `2847287` | Saya menyerah. | `11791496` | 2 |
+| Khmer | ខ្ញុំចុះចាញ់ហើយ។ | `2847287` | Saya menyerah. | `11791496` | 2 |
 | Khmer | Goat yiəy peam pʰiəsaa. | `3773482` | Dia berbicara lima bahasa. | `11228529` | 2 |
-| Khmer | គាត់​និយាយ​ប្រាំ​ភាសា ។ | `3773483` | Dia berbicara lima bahasa. | `11228529` | 2 |
+| Khmer | គាត់និយាយប្រាំភាសា ។ | `3773483` | Dia berbicara lima bahasa. | `11228529` | 2 |
 | Khmer | បាញ់! | `5673716` | Tembak! | `8539385` | 2 |
 | Khmer | រកឆ្មាមើល ។ | `4504451` | Temukan kucing itu. | `11229275` | 2 |
 | Khmer | រកឆ្មា។ | `11475083` | Temukan kucing itu. | `11229275` | 2 |
 | Khmer | ស្វែងរកឆ្មា។ | `11475085` | Temukan kucing itu. | `11229275` | 2 |
-| Khmer | រាត្រី​សួស្តី ! | `3802077` | Selamat malam! | `11231216` | 2 |
+| Khmer | រាត្រីសួស្តី ! | `3802077` | Selamat malam! | `11231216` | 2 |
 | Khmer | សុំទោសណា ។ | `4568012` | Saya minta maaf. | `11244526` | 2 |
 | Khmer | សុំទោស ។ | `3742113` | Saya minta maaf. | `11244526` | 2 |
 | Khmer | តើវាម៉ោងប៉ុន្មានហើយ ? | `4581986` | Jam berapa sekarang? | `7021377` | 2 |
@@ -1622,8 +1622,8 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Khmer | ទៅក្រៅទៅ ! | `4567999` | Pergi! | `4556833` | 2 |
 | Khmer | ទៅទៅ ! | `4568000` | Pergi! | `4556833` | 2 |
 | Khmer | ទៅឱ្យឆ្ងាយ ! | `4568001` | Pergi! | `4556833` | 2 |
-| Khmer | អត់​សំខាន់​ទេ​។ | `2846271` | Itu tidak penting. | `11281838` | 2 |
-| Khmer | មិន​សំខាន់​ទេ​។ | `2846272` | Itu tidak penting. | `11281838` | 2 |
+| Khmer | អត់សំខាន់ទេ។ | `2846271` | Itu tidak penting. | `11281838` | 2 |
+| Khmer | មិនសំខាន់ទេ។ | `2846272` | Itu tidak penting. | `11281838` | 2 |
 | Khmer | រត់។ | `11474995` | Lari! | `4556820` | 2 |
 | Khmer | គាត់រត់។ | `11475008` | Dia berlari. | `11252773` | 2 |
 | Khmer | ខ្ញុំរត់។ | `11475002` | Saya lari | `4897815` | 2 |
@@ -1701,7 +1701,7 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 | Lao | ສະບາຍດີ | `8670346` | Halo. | `4556877` | 2 |
 | Lao | ຂອບໃຈຫຼາຍ. | `8975752` | Terima kasih banyak. | `3363322` | 2 |
 | Lao | ເຈົ້າຊື່ຫຍັງ? | `1897940` | Siapa nama Anda? | `365994` | 2 |
-| Lao | ພວກເຮົາ​ຕ້ອງການ​ປະໂຫຍກທີ່ສົມບູນ | `9356681` | Kami ingin kalimat lengkap. | `10000285` | 2 |
+| Lao | ພວກເຮົາຕ້ອງການປະໂຫຍກທີ່ສົມບູນ | `9356681` | Kami ingin kalimat lengkap. | `10000285` | 2 |
 | Lao | ເຈົ້າອາຍຸຈັກປີ? | `8986481` | Kamu umur berapa? | `13631195` | 2 |
 | Lao | ຂ້ອຍຊື່ທອມ | `13115622` | Nama saya Tom. | `10717828` | 2 |
 | Lao | ຂ້ອຍຊື້ໝາກໄມ້ກັບຜັກຢູ່ຕະຫຼາດມື້ວານນີ້. | `8984944` | Saya membeli buah dan sayuran di pasar kemarin. | `11366945` | 2 |

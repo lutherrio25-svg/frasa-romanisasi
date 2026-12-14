@@ -74,11 +74,11 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 48 | Nahanap ko na ang susi na hinahanap ko. | — | `14141082` |
 | 49 | Magaling mag-gitara si Tom. | — | `14141081` |
 | 50 | Wala sa listahan si Tom. | — | `14141080` |
-| 51 | Uminom ako ng tubig. | Uminom ako ng tubig. | `kurasi-asisten` |
-| 52 | Nagluluto ang ina ng kanin. | Nagluluto ang ina ng kanin. | `kurasi-asisten` |
-| 53 | Napakaganda ng langit. | Napakaganda ng langit. | `kurasi-asisten` |
-| 54 | Pumunta kami sa paaralan. | Pumunta kami sa paaralan. | `kurasi-asisten` |
-| 55 | Malamig ang gabi. | Malamig ang gabi. | `kurasi-asisten` |
+| 51 | Uminom ako ng tubig. | Uminom ako ng tubig. | `Kurasi Sumber Lain` |
+| 52 | Nagluluto ang ina ng kanin. | Nagluluto ang ina ng kanin. | `Kurasi Sumber Lain` |
+| 53 | Napakaganda ng langit. | Napakaganda ng langit. | `Kurasi Sumber Lain` |
+| 54 | Pumunta kami sa paaralan. | Pumunta kami sa paaralan. | `Kurasi Sumber Lain` |
+| 55 | Malamig ang gabi. | Malamig ang gabi. | `Kurasi Sumber Lain` |
 | 56 | Kumain ang aso ng isda. | — | 47·aso 93·kumain 45·isda |
 | 57 | Nakikita ko ang araw. | — | 101·makita 147·araw |
 | 58 | Pula ang araw. | — | 172·pula 147·araw |

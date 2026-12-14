@@ -46,15 +46,15 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 24 | ເຈົ້າຫຼີ້ນເປຍໂນເປັນບໍ? | echoahlinepgnonepanbo? | `8990234` |
 | 25 | ລາວກຳລັງເຮັດອາຫານໃຫ້ໝາ. | laokาlanghetahanhaima. | `8990248` |
 | 26 | ພວກເຮົາຕ້ອງການປະໂຫຍກທີ່ສົມບູນ | phvkehoatngkanpaohgnkthisomboun | `9356681` |
-| 27 | ຂ້ອຍດື່ມນ້ຳ | khoiduemna | `kurasi-asisten` |
-| 28 | ແມ່ເຮັດເຂົ້າ | maehetkhao | `kurasi-asisten` |
-| 29 | ທ້ອງຟ້າງາມຫຼາຍ | thngfangamhlagn | `kurasi-asisten` |
-| 30 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `kurasi-asisten` |
-| 31 | ຄືນນີ້ຫນາວ | khuenninao | `kurasi-asisten` |
-| 32 | ຂ້ອຍກິນເຂົ້າ | khoikinkhao | `kurasi-asisten swadesh` |
-| 33 | ລາວດື່ມນ້ຳ | laoduemna | `kurasi-asisten swadesh` |
-| 34 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `kurasi-asisten swadesh` |
-| 35 | ມື້ນີ້ຮ້ອນ | muenihon | `kurasi-asisten swadesh` |
+| 27 | ຂ້ອຍດື່ມນ້ຳ | khoiduemna | `Kurasi Sumber Lain` |
+| 28 | ແມ່ເຮັດເຂົ້າ | maehetkhao | `Kurasi Sumber Lain` |
+| 29 | ທ້ອງຟ້າງາມຫຼາຍ | thngfangamhlagn | `Kurasi Sumber Lain` |
+| 30 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `Kurasi Sumber Lain` |
+| 31 | ຄືນນີ້ຫນາວ | khuenninao | `Kurasi Sumber Lain` |
+| 32 | ຂ້ອຍກິນເຂົ້າ | khoikinkhao | `Kurasi Sumber Lain swadesh` |
+| 33 | ລາວດື່ມນ້ຳ | laoduemna | `Kurasi Sumber Lain swadesh` |
+| 34 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `Kurasi Sumber Lain swadesh` |
+| 35 | ມື້ນີ້ຮ້ອນ | muenihon | `Kurasi Sumber Lain swadesh` |
 | 36 | ຂ້ອຍ ກິນ ເຂົ້າ. | khoi kin khao. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 37 | ຂ້ອຍ ກິນ ນ້ຳ | khoi kin na | contoh pola turunan mesin [dari 01] |
 | 38 | ຂ້ອຍ ກິນ ເຂົ້າ | khoi kin khao | contoh pola turunan mesin [dari 01] |
