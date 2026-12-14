@@ -1117,7 +1117,7 @@ def _demo_swap(kata):
     return kata
 
 
-def _reorder(kode, kata, target="id"):
+def _reorder(kode, kata, target="id", apakah_tanya=False):
     """RAKIT ke pola baku Indonesia — HUKUM OUTPUT/INPUT (lihat
     02-kalimat/pola-kalimat-dunia.md): 8 pola S-P-O-Pel-K.
       S-P · S-P-O · S-P-Pel · S-P-K · S-P-O-Pel · S-P-O-K · S-P-Pel-K · S-P-O-Pel-K
@@ -1224,7 +1224,8 @@ def _reorder(kode, kata, target="id"):
         if x[1].lower() in tanya and j > 0:
             kata.insert(0, kata.pop(j))
             break
-    return _rapikan_en(kata) if target == "en" else (_rapikan_my(kata) if target == "my" else kata)   # hukum target [en: MPT+to-be · my: K waktu-tempat + akhiran tal/mal]
+    return (_rapikan_th(kata, apakah_tanya=apakah_tanya) if target == "th" else
+            (_rapikan_en(kata) if target == "en" else (_rapikan_my(kata) if target == "my" else kata)))   # hukum target [en: MPT+to-be · my: K waktu-tempat + akhiran tal/mal]
 
 
 VERBA_ID = {"minum", "makan", "pergi", "datang", "tidur", "bekerja", "belajar",
@@ -1360,6 +1361,27 @@ def _rapikan_my(slots):
     return out
 
 
+
+def _rapikan_th(slots, apakah_tanya=False):
+    """Hukum Thailand [operator 2026-12-15, disederhanakan setelah uji]:
+    penanda waktu 'จะ'/'กำลัง' sudah TEPAT berada sebelum verba [urutan
+    alami sumber] — biarkan; 'แล้ว' [sudah] dipindah ke AKHIR; partikel
+    tanya 'ไหม' di ujung utk pertanyaan ya/tidak."""
+    if not slots:
+        return slots
+    out, lao = [], None
+    for s in slots:
+        if s[1].strip() == "แล้ว":   # gol-agnostik: แล้ว selalu ke akhir [hukum]
+            lao = ("kata keterangan", "แล้ว")
+        else:
+            out.append(s)
+    if lao:
+        out.append(lao)
+    if apakah_tanya:
+        out.append(("partikel tanya", "ไหม"))
+    return out
+
+
 def _dari_id(teks, target):
     """Terjemah Indonesia -> bahasa target [matriks 14x14]: kelas tutup +
     bank terbalik + frasa; peran S/P/O/K dari POS Indonesia lalu dirakit
@@ -1386,7 +1408,7 @@ def _dari_id(teks, target):
             kata.append(("negasi", balik.get(kw, kw)))
         else:
             kata.append((gol or "lainnya", w))    # nama = utuh
-    hasil = _reorder("id", kata, target)
+    hasil = _reorder("id", kata, target, apakah_tanya=teks.strip().endswith(("?", "？")))
     if target == "en":
         hasil = _rapikan_en(hasil)          # MPT + to-be [hukum 2026-12-15]
     keluar = " ".join(x[1] for x in hasil if x[1])

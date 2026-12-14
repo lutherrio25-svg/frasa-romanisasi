@@ -182,3 +182,23 @@ sekolah (P)].
 
 Pilihan baku [formal] = default mesin; varian percakapan didukung lewat
 sinonim 04 [tengah/dah/nak/diorang].
+
+
+## Hukum detail THAILAND [operator, 2026-12-15]
+
+Pola **S-P-O-K [SVO]** — sangat mirip Indonesia; verba TANPA konjugasi
+[waktu/jamak]. Adjektiva bisa langsung jadi predikat tanpa 'to be'.
+
+Unsur: S [pronomina sopan: ผม lk / ฉัน pr] · P [verba/adjektiva] · O ·
+**K di akhir** [tempat; waktu boleh di depan utk penekanan] + partikel sopan
+[ครับ lk / ค่ะ pr].
+
+**Contoh kanonik "Saya makan nasi di rumah":**
+ผม (S) กิน (P) ข้าว (O) ที่บ้าน (K) ครับ = *Phom kin khao thi ban khrap.*
+
+**Aturan operasional:**
+1. Penanda waktu TANPA konjugasi: **กำลัง** [sedang] sebelum verba · **จะ**
+   [akan] sebelum verba · **แล้ว** [sudah] di AKHIR kalimat.
+2. Hukum D-M: sifat purna-nomina — บ้านใหญ่ = rumah besar; น้ำร้อน = air panas.
+3. Negasi: **ไม่** tepat sebelum verba/adjektiva — *Phom mai kin khao.*
+4. Tanya: partikel **ไหม** di UJUNG tanpa mengubah urutan — *Khun kin khao mai?*
