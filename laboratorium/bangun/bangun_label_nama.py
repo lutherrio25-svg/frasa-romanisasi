@@ -18,6 +18,8 @@ sumber = {
     "thai": "Thai", "japanese": "Japanese", "korean": "Korean",
     "chinese": "Chinese", "russian": "Russian", "malay": "Malay",
     "tagalog": "Tagalog", "vietnamese": "Vietnamese",
+    "khmer": "Khmer", "lao": "Lao", "burmese": "Burmese", "tetum": "Tetum",
+    "english": "English", "indonesian": "Indonesian",
 }
 kumpul = {}     # nama_file -> {"nama": set, "toponim": set}
 for nama, f in sumber.items():

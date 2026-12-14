@@ -2,7 +2,7 @@
  "aturan": {
   "jenis": "nama/toponim/merek = JANGAN diterjemahkan (cukup romanisasi)",
   "sumber": "Kurasi Sumber Lain 2026-12-13 — revisi penutur dipersilakan",
-  "sumber_tambahan": "Kurasi Sumber Lain 2026-12-13 [revisi penutur dipersilakan]"
+  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12"
  },
  "jumlah_token_bank": 209,
  "nama": [
@@ -37,18 +37,23 @@
   "Ainaro",
   "Atauro",
   "Ataúro",
+  "Austrália",
   "Baucau",
   "Cova Lima",
   "Dare",
   "Dili",
   "Díli",
   "Ermera",
+  "Estónia",
+  "Indonézia",
   "Jaco",
+  "Kuba",
   "Lautém",
   "Likisá",
   "Liquiça",
   "Lospalos",
   "Maliana",
+  "Malázia",
   "Manatuto",
   "Manufahi",
   "Oecusse",
@@ -56,7 +61,12 @@
   "Suai",
   "Timor Lorosa'e",
   "Timor-Leste",
-  "Viqueque"
+  "Viqueque",
+  "foho",
+  "illa",
+  "mota",
+  "rain",
+  "suku"
  ],
  "kata+nama": [],
  "kata+toponim": [],

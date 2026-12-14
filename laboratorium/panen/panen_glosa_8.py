@@ -61,7 +61,11 @@ GLOSA_PERSIS = {
 KODE_NAMA = {"japanese": ("Japanese", "ja"), "thai": ("Thai", "th"),
              "korean": ("Korean", "ko"), "chinese": ("Chinese", "zh"),
              "russian": ("Russian", "ru"), "tagalog": ("Tagalog", "tl"),
-             "malay": ("Malay", "ms"), "vietnamese": ("Vietnamese", "vi")}
+             "malay": ("Malay", "ms"), "vietnamese": ("Vietnamese", "vi"),
+             "khmer": ("Khmer", "km"), "lao": ("Lao", "lo"),
+             "burmese": ("Burmese", "my"), "tetum": ("Tetum", "tet"),
+             "english": ("English", "en"), "indonesian": ("Indonesian", "id")}
+# [diperluas 8 -> 14 bahasa 2026-12-14: semua dimensi panen kini 14 bahasa]
 
 
 def nomor_berikut(folder, pola):

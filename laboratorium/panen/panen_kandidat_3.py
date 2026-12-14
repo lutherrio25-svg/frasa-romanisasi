@@ -46,7 +46,8 @@ for nama, f_kaikki in (("thai", "Thai"), ("japanese", "Japanese"), ("korean", "K
                        ("malay", "Malay"), ("vietnamese", "Vietnamese"),
                        ("tagalog", "Tagalog"),
                        ("khmer", "Khmer"), ("lao", "Lao"),
-                       ("burmese", "Burmese")):
+                       ("burmese", "Burmese"), ("tetum", "Tetum"),
+                       ("english", "English"), ("indonesian", "Indonesian")):
     p = os.path.join(KJ, f_kaikki + ".jsonl")
     if not os.path.isfile(p):
         print("%s: sumber belum ada" % nama, flush=True)
