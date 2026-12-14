@@ -58,6 +58,9 @@ for nama, f_kaikki, kode in (("khmer", "Khmer", "km"), ("lao", "Lao", "lo"),
                 if w0 and w0 not in lihat:
                     lihat.add(w0)
                     rows.append(r0)          # baris lama IKUT terbawa, bukan cuma dedupe
+    if not os.path.isfile(p):
+        print("%s: sumber belum ada" % nama, flush=True)
+        continue
     for ln in io.open(p, encoding="utf-8", errors="ignore"):
         try:
             r = json.loads(ln)

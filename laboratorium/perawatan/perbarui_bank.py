@@ -32,10 +32,13 @@ REGEN = "--regen-rom" in sys.argv
 
 KODE_FILE = {"indonesian": "id", "malay": "ms", "tagalog": "tl", "vietnamese": "vi",
              "thai": "th", "japanese": "ja", "chinese": "zh", "english": "en",
-             "russian": "ru", "korean": "ko", "arabic": "ar",
+             "russian": "ru", "korean": "ko",
+             "khmer": "km", "lao": "lo", "burmese": "my", "tetum": "tet", "english": "en",
              }
-TARGET = ["thai", "japanese", "chinese", "russian", "korean", "arabic", "hindi",
-          "malay", "tagalog", "vietnamese", "turkish", "french", "german"]
+TARGET = ["thai", "japanese", "chinese", "russian", "korean",
+          "malay", "tagalog", "vietnamese", "khmer", "lao", "burmese",
+          "tetum", "english", "indonesian"]
+# [sinkron-14 2026-12-14: ar/hi/tr/fr/de = di luar lingkup; km/lo/my/tet/en/id ditambah]
 
 
 def baca_baris_bank(nama, tier1_saja=False):
