@@ -230,3 +230,17 @@ Tercakup langsung: ja · zh · th · ms · en [OMW/WordNet/CEDICT].
 TIDAK tersentuh sumber luar: ko · ru · vi · tl · km · lo · my · tet · id —
 data mereka tetap dari Wiktionary/kaikki · Swadesh · Tatoeba · Kurasi Sumber Lain
 [sudah terpanen; OMW tak memuat bahasa ini].
+
+
+## Kurasi Sumber Lain — bahasa kering [2026-12-14]
+
+Sumber: **Kurasi Sumber Lain** [bukan verifikasi penutur; revisi penutur
+dipersilakan]. Sasaran: kata frekuen tet/lo/my/km yang belum berarti bank
+[audit `kamus/celah-lapisan.md`]. Aturan intake: HANYA makna tunggal +
+yakin tinggi — ambiguitas digugurkan. 39 baris masuk [tet +20 · lo +6 ·
+my +10 · km +3]; 170 kandidat lain DILEWATI karena sudah ada [idempoten].
+
+Contoh: tet `loron`=hari · `fó`=memberi · lo `ນ້ຳ`=air · `ໄຟ`=api ·
+my `ရေ`=air · `ကြောင်`=kucing · km `ភ្លើង`=api · `ផ្ទះ`=rumah.
+Builder: `laboratorium/bangun/bangun_kurasi_lanjut.py` [idempoten,
+rom mesin, Frek = peringkat inventaris atau sentinel 999999].
