@@ -1,8 +1,6 @@
 # english — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
-> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
-> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -729,14 +727,14 @@
 | 721 | not | not | bukan, tidak | 23 |
 | 722 | nouveau | nouveau | baru | 25607 |
 | 723 | now | now | sekarang | 71 |
-| 724 | nuggety | nuggety | pendek | 252009 |
-| 725 | number | number | nomor | 207 |
-| 726 | number one | number one | hitam | 999999 |
-| 727 | number two | number two | putih | 999999 |
-| 728 | nurse | nurse | perawat | 3544 |
-| 729 | nycti- | nycti- | malam | 999999 |
-| 730 | nyem | nyem | nama | 999999 |
-| 731 | nü | nü | baru | 214121 |
+| 724 | nü | nü | baru | 214121 |
+| 725 | nuggety | nuggety | pendek | 252009 |
+| 726 | number | number | nomor | 207 |
+| 727 | number one | number one | hitam | 999999 |
+| 728 | number two | number two | putih | 999999 |
+| 729 | nurse | nurse | perawat | 3544 |
+| 730 | nycti- | nycti- | malam | 999999 |
+| 731 | nyem | nyem | nama | 999999 |
 | 732 | occasional furniture | occasional furniture | kecil | 999999 |
 | 733 | octa- | octa- | delapan | 999999 |
 | 734 | octo- | octo- | delapan | 999999 |

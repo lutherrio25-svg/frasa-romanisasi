@@ -1,8 +1,6 @@
 # korean — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
-> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
-> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -75,86 +73,86 @@
 | 67 | ... 무슨 뜻이야? | ... museun tteusiya? | apakah arti dari ...? | 999999 |
 | 68 | ... 외에는 | ... oeeneun | kecuali | 999999 |
 | 69 | ...(은/는) 무슨 뜻이에요? | ...(eun/neun) museun tteusieyo? | apakah arti dari ...? | 999999 |
-| 70 | ...가 필요합니다 | ...ga piryohapnida | saya perlu ... | 999999 |
-| 71 | ...까지 | ...kkaji | di sebelah ... | 999999 |
-| 72 | ...든 ...든 | ...deun ...deun | antara ... atau | 999999 |
-| 73 | ...든지 ...든지 | ...deunji ...deunji | antara ... atau | 999999 |
-| 74 | ...때문에 | ...ttaemune | untuk | 999999 |
-| 75 | ...로 | ...ro | oleh | 999999 |
-| 76 | ...로서 | ...roseo | oleh | 999999 |
-| 77 | ...로써 | ...rosseo | oleh | 999999 |
-| 78 | ...만 | ...man | hanya | 999999 |
-| 79 | ...보다 | ...boda | daripada | 999999 |
-| 80 | ...아니다 | ...anida | tidak | 999999 |
-| 81 | ...아래에 | ...araee | di bawah | 999999 |
-| 82 | ...아래에서 | ...araeeseo | di bawah | 999999 |
-| 83 | ...아래의 | ...araeui | di bawah | 999999 |
-| 84 | ...없으면 | ...eopseumyeon | tanpa | 999999 |
-| 85 | ...없이 | ...eopsi | tanpa | 999999 |
-| 86 | ...에 | ...e | di dalam | 999999 |
-| 87 | ...에 관하여 | ...e gwanhayeo | terhadap | 999999 |
-| 88 | ...에 달려 있다 | ...e dalryeo itda | tergantung | 999999 |
-| 89 | ...에 둘러싸인 | ...e dulreossain | di dalam | 999999 |
-| 90 | ...에 따라 | ...e ttara | di sebelah ... | 999999 |
-| 91 | ...에 따르면 | ...e ttareumyeon | menurut | 999999 |
-| 92 | ...에 의해 | ...e uihae | oleh | 999999 |
-| 93 | ...에게 | ...ege | ke | 999999 |
-| 94 | ...옆에 | ...yeope | di samping | 999999 |
-| 95 | ...와 친한 사이다 | ...wa chinhan saida | kenal | 999999 |
-| 96 | ...우에 | ...ue | atas | 999999 |
-| 97 | ...위에 | ...wie | atas | 999999 |
-| 98 | ...으로 | ...euro | ke | 999999 |
-| 99 | ...을 빼면 | ...eul ppaemyeon | kecuali | 999999 |
-| 100 | ...을 위해 | ...eul wihae | terhadap | 999999 |
-| 101 | ...의 가까이에 | ...ui gakkaie | dekat | 999999 |
-| 102 | ...의 안에 | ...ui ane | di dalam | 999999 |
-| 103 | ...이 아니면 | ...i animyeon | kecuali | 999999 |
-| 104 | ...이 필요합니다 | ...i piryohapnida | saya perlu ... | 999999 |
-| 105 | ...처럼 | ...cheoreom | suka | 999999 |
-| 106 | 10대 | 10dae | remaja | 999999 |
-| 107 | 10번째 | 10beonjjae | ke-10 | 999999 |
-| 108 | 1달러 지폐 | 1dalreo jipye | satu | 999999 |
-| 109 | 1루타 | 1ruta | tembang | 999999 |
-| 110 | 1월 | 1wol | januari | 999999 |
-| 111 | 1인칭 | 1inching | orang pertama | 999999 |
-| 112 | 24시간제 | 24siganje | sistem 24 jam | 999999 |
-| 113 | 2달러 지폐 | 2dalreo jipye | dua | 999999 |
-| 114 | 2루타 | 2ruta | ganda | 999999 |
-| 115 | 2번째 | 2beonjjae | ke-2 | 999999 |
-| 116 | 2월 | 2wol | februari | 999999 |
-| 117 | 2인칭 | 2inching | orang kedua | 999999 |
-| 118 | 2주일 | 2juil | dwiminggu | 999999 |
-| 119 | 2주일간 | 2juilgan | dwiminggu | 999999 |
-| 120 | 3번째 | 3beonjjae | ke-3 | 999999 |
-| 121 | 3분의 1 | 3bunui 1 | ketiga | 999999 |
-| 122 | 3인칭 | 3inching | orang ketiga | 999999 |
-| 123 | 4번째 | 4beonjjae | ke-4 | 999999 |
-| 124 | 4분의 1 | 4bunui 1 | perempat | 999999 |
-| 125 | 5번째 | 5beonjjae | ke-5 | 999999 |
-| 126 | 60년대 | 60nyeondae | tahun enam puluhan | 999999 |
-| 127 | 6번째 | 6beonjjae | ke-6 | 999999 |
-| 128 | 6월 | 6wol | juni | 999999 |
-| 129 | 70년대 | 70nyeondae | tahun tujuh puluhan | 999999 |
-| 130 | 7번째 | 7beonjjae | ke-7 | 999999 |
-| 131 | 7월 | 7wol | juli | 999999 |
-| 132 | 80년대 | 80nyeondae | tahun delapan puluhan | 999999 |
-| 133 | 8번째 | 8beonjjae | ke-8 | 999999 |
-| 134 | 90년대 | 90nyeondae | tahun sembilan puluhan | 999999 |
-| 135 | 9번째 | 9beonjjae | ke-9 | 999999 |
-| 136 | […]만세 | [...]manse | hidup | 999999 |
-| 137 | […]안에 | [...]ane | dalam | 999999 |
-| 138 | […]에 | [...]e | dalam | 999999 |
-| 139 | OK | OK | baik | 999999 |
-| 140 | ~ 대신에 | ~ daesine | alih-alih | 999999 |
-| 141 | ~ 번째 | ~ beonjjae | ke- | 999999 |
-| 142 | ~ 주세요 | ~ juseyo | minta tolong | 999999 |
-| 143 | ~에 관한 | ~e gwanhan | tentang | 999999 |
-| 144 | ~에 관해 | ~e gwanhae | tentang | 999999 |
-| 145 | ~에 대한 | ~e daehan | tentang | 999999 |
-| 146 | ~에 대해 | ~e daehae | tentang | 999999 |
-| 147 | –당하다 | –danghada | ada | 999999 |
-| 148 | …(은/는) 무엇을 의미합니까? | ...(eun/neun) mueoseul uimihapnikka? | apakah arti dari ...? | 999999 |
-| 149 | …은 영어로 뭐라고 말합니까? | ...eun yeongeoro mworago malhapnikka? | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
+| 70 | …(은/는) 무엇을 의미합니까? | ...(eun/neun) mueoseul uimihapnikka? | apakah arti dari ...? | 999999 |
+| 71 | ...가 필요합니다 | ...ga piryohapnida | saya perlu ... | 999999 |
+| 72 | ...까지 | ...kkaji | di sebelah ... | 999999 |
+| 73 | ...든 ...든 | ...deun ...deun | antara ... atau | 999999 |
+| 74 | ...든지 ...든지 | ...deunji ...deunji | antara ... atau | 999999 |
+| 75 | ...때문에 | ...ttaemune | untuk | 999999 |
+| 76 | ...로 | ...ro | oleh | 999999 |
+| 77 | ...로서 | ...roseo | oleh | 999999 |
+| 78 | ...로써 | ...rosseo | oleh | 999999 |
+| 79 | ...만 | ...man | hanya | 999999 |
+| 80 | ...보다 | ...boda | daripada | 999999 |
+| 81 | ...아니다 | ...anida | tidak | 999999 |
+| 82 | ...아래에 | ...araee | di bawah | 999999 |
+| 83 | ...아래에서 | ...araeeseo | di bawah | 999999 |
+| 84 | ...아래의 | ...araeui | di bawah | 999999 |
+| 85 | ...없으면 | ...eopseumyeon | tanpa | 999999 |
+| 86 | ...없이 | ...eopsi | tanpa | 999999 |
+| 87 | ...에 | ...e | di dalam | 999999 |
+| 88 | ...에 관하여 | ...e gwanhayeo | terhadap | 999999 |
+| 89 | ...에 달려 있다 | ...e dalryeo itda | tergantung | 999999 |
+| 90 | ...에 둘러싸인 | ...e dulreossain | di dalam | 999999 |
+| 91 | ...에 따라 | ...e ttara | di sebelah ... | 999999 |
+| 92 | ...에 따르면 | ...e ttareumyeon | menurut | 999999 |
+| 93 | ...에 의해 | ...e uihae | oleh | 999999 |
+| 94 | ...에게 | ...ege | ke | 999999 |
+| 95 | ...옆에 | ...yeope | di samping | 999999 |
+| 96 | ...와 친한 사이다 | ...wa chinhan saida | kenal | 999999 |
+| 97 | ...우에 | ...ue | atas | 999999 |
+| 98 | ...위에 | ...wie | atas | 999999 |
+| 99 | ...으로 | ...euro | ke | 999999 |
+| 100 | …은 영어로 뭐라고 말합니까? | ...eun yeongeoro mworago malhapnikka? | bagaimana anda mengucapkan … dalam bahasa inggris? | 999999 |
+| 101 | ...을 빼면 | ...eul ppaemyeon | kecuali | 999999 |
+| 102 | ...을 위해 | ...eul wihae | terhadap | 999999 |
+| 103 | ...의 가까이에 | ...ui gakkaie | dekat | 999999 |
+| 104 | ...의 안에 | ...ui ane | di dalam | 999999 |
+| 105 | ...이 아니면 | ...i animyeon | kecuali | 999999 |
+| 106 | ...이 필요합니다 | ...i piryohapnida | saya perlu ... | 999999 |
+| 107 | ...처럼 | ...cheoreom | suka | 999999 |
+| 108 | 10대 | 10dae | remaja | 999999 |
+| 109 | 10번째 | 10beonjjae | ke-10 | 999999 |
+| 110 | 1달러 지폐 | 1dalreo jipye | satu | 999999 |
+| 111 | 1루타 | 1ruta | tembang | 999999 |
+| 112 | 1월 | 1wol | januari | 999999 |
+| 113 | 1인칭 | 1inching | orang pertama | 999999 |
+| 114 | 24시간제 | 24siganje | sistem 24 jam | 999999 |
+| 115 | 2달러 지폐 | 2dalreo jipye | dua | 999999 |
+| 116 | 2루타 | 2ruta | ganda | 999999 |
+| 117 | 2번째 | 2beonjjae | ke-2 | 999999 |
+| 118 | 2월 | 2wol | februari | 999999 |
+| 119 | 2인칭 | 2inching | orang kedua | 999999 |
+| 120 | 2주일 | 2juil | dwiminggu | 999999 |
+| 121 | 2주일간 | 2juilgan | dwiminggu | 999999 |
+| 122 | 3번째 | 3beonjjae | ke-3 | 999999 |
+| 123 | 3분의 1 | 3bunui 1 | ketiga | 999999 |
+| 124 | 3인칭 | 3inching | orang ketiga | 999999 |
+| 125 | 4번째 | 4beonjjae | ke-4 | 999999 |
+| 126 | 4분의 1 | 4bunui 1 | perempat | 999999 |
+| 127 | 5번째 | 5beonjjae | ke-5 | 999999 |
+| 128 | 60년대 | 60nyeondae | tahun enam puluhan | 999999 |
+| 129 | 6번째 | 6beonjjae | ke-6 | 999999 |
+| 130 | 6월 | 6wol | juni | 999999 |
+| 131 | 70년대 | 70nyeondae | tahun tujuh puluhan | 999999 |
+| 132 | 7번째 | 7beonjjae | ke-7 | 999999 |
+| 133 | 7월 | 7wol | juli | 999999 |
+| 134 | 80년대 | 80nyeondae | tahun delapan puluhan | 999999 |
+| 135 | 8번째 | 8beonjjae | ke-8 | 999999 |
+| 136 | 90년대 | 90nyeondae | tahun sembilan puluhan | 999999 |
+| 137 | 9번째 | 9beonjjae | ke-9 | 999999 |
+| 138 | […]만세 | [...]manse | hidup | 999999 |
+| 139 | […]안에 | [...]ane | dalam | 999999 |
+| 140 | […]에 | [...]e | dalam | 999999 |
+| 141 | OK | OK | baik | 999999 |
+| 142 | ~ 대신에 | ~ daesine | alih-alih | 999999 |
+| 143 | ~ 번째 | ~ beonjjae | ke- | 999999 |
+| 144 | ~ 주세요 | ~ juseyo | minta tolong | 999999 |
+| 145 | ~에 관한 | ~e gwanhan | tentang | 999999 |
+| 146 | ~에 관해 | ~e gwanhae | tentang | 999999 |
+| 147 | ~에 대한 | ~e daehan | tentang | 999999 |
+| 148 | ~에 대해 | ~e daehae | tentang | 999999 |
+| 149 | –당하다 | –danghada | ada | 999999 |
 | 150 | 「 | 「 | tanda petik | 999999 |
 | 151 | 」 | 」 | tanda petik | 999999 |
 | 152 | 가 | ga | wangsa | 10 |
@@ -9866,7 +9864,7 @@
 | 9858 | 업로드하다 | eoprodeuhada | unggah | 999999 |
 | 9859 | 업무 | eopmu | perusahaan | 1380 |
 | 9860 | 없는 | eopneun | absen | 999999 |
-| 9861 | 없다 | eopda | bukan | 26901 |
+| 9861 | 없다 | eopda | tidak ada | 26901 |
 | 9862 | 엉덩이 | eongdeongi | bokong | 2483 |
 | 9863 | 엉덩이 때리기 | eongdeongi ttaerigi | menggebuk | 999999 |
 | 9864 | 엉클 샘 | eongkeul saem | paman sam | 999999 |
@@ -12300,10 +12298,10 @@
 | 12292 | 저녁 식사 | jeonyeok siksa | makan malam | 999999 |
 | 12293 | 저녁놀 | jeonyeoknol | senja | 999999 |
 | 12294 | 저녁밥 | jeonyeokbap | makan malam | 999999 |
-| 12295 | 저는 ...이라고 합니다 | jeoneun ...irago hapnida | nama saya | 999999 |
-| 12296 | 저는 ...입니다 | jeoneun ...ipnida | nama saya | 999999 |
-| 12297 | 저는 …… 살이에요 | jeoneun ...... sarieyo | saya berumur ... tahun | 999999 |
-| 12298 | 저는 …… 세예요 | jeoneun ...... seyeyo | saya berumur ... tahun | 999999 |
+| 12295 | 저는 …… 살이에요 | jeoneun ...... sarieyo | saya berumur ... tahun | 999999 |
+| 12296 | 저는 …… 세예요 | jeoneun ...... seyeyo | saya berumur ... tahun | 999999 |
+| 12297 | 저는 ...이라고 합니다 | jeoneun ...irago hapnida | nama saya | 999999 |
+| 12298 | 저는 ...입니다 | jeoneun ...ipnida | nama saya | 999999 |
 | 12299 | 저는 결혼했습니다 | jeoneun gyeolhonhaetseupnida | saya sudah menikah | 999999 |
 | 12300 | 저는 독서를 좋아합니다 | jeoneun dokseoreul joahapnida | saya suka membaca | 999999 |
 | 12301 | 저는 독서를 좋아해요 | jeoneun dokseoreul joahaeyo | saya suka membaca | 999999 |

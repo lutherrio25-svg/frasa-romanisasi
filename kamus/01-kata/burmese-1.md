@@ -119,7 +119,7 @@
 | 111 | ချို | khyo | manis | 999999 |
 | 112 | ချိုင် | khyo ng | makan | 999999 |
 | 113 | ချွေး | khywe | keringat | 999999 |
-| 114 | ခြေ | khre | kecil | 999999 |
+| 114 | ခြေ | khre | kaki | 999999 |
 | 115 | ခြေကျင် | khre kyang | kaki | 999999 |
 | 116 | ခြေထောက် | khre thau k | kaki | 999999 |
 | 117 | ခြောက် | khrau k | enam | 999999 |
@@ -387,7 +387,7 @@
 | 379 | နံ | n | memberi | 999999 |
 | 380 | နံရံ | n r | dinding | 999999 |
 | 381 | နွေ | nwe | panas | 999999 |
-| 382 | နှင်း | နှင်း | lemak | 66 |
+| 382 | နှင်း | နှင်း | salju | 66 |
 | 383 | နှစ် | nhac | tahun | 999999 |
 | 384 | နှစ်ခု | nhac khu | dua | 999999 |
 | 385 | နှစ်ချောင်းငင် | nhac khyau ng ngang | nama | 999999 |
@@ -498,7 +498,7 @@
 | 490 | ဗညား | banya | nama | 999999 |
 | 491 | ဗထက်ခြိုက် | bathak khro k | nama | 999999 |
 | 492 | ဗလဝ | balawa | banyak | 999999 |
-| 493 | ဗိုက် | ဗိုက် | bau | 105 |
+| 493 | ဗိုက် | ဗိုက် | perut | 105 |
 | 494 | ဗီဇနာ | bi jana | enam | 999999 |
 | 495 | ဗုဒ္ဓ | bu d da | siapa | 999999 |
 | 496 | ဗုံ | bu | ikan | 999999 |
@@ -903,7 +903,7 @@
 | 895 | အကွာအဝေး | akwa awe | jarak | 999999 |
 | 896 | အချက်ပြ | akhyak pra | memberi | 999999 |
 | 897 | အချိုခြောက် | akhyokhrau k | hitam | 999999 |
-| 898 | အခွံ | အခွံ | akar | 57 |
+| 898 | အခွံ | အခွံ | sekarang | 57 |
 | 899 | အဂတိ | agati | satu | 999999 |
 | 900 | အင်ကြင်း | ang krang | pohon | 999999 |
 | 901 | အင်္ကျီ | ang kyi | baju | 999999 |

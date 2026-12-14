@@ -1,8 +1,6 @@
 # tetum — bank kata bermakna (Arti kurasi), bagian 1
 
 > Format `| № | Kata | Romanisasi | Arti | Frek |` · urut abjad · nomor lanjut.
-> Frek = peringkat korpus nyata · 999999 = belum terhitung ·
-> nomor kecil utk baris Swadesh = urutan konsep [bukan peringkat korpus].
 
 | № | Kata | Romanisasi | Arti | Frek |
 |---|---|---|---|---|
@@ -87,18 +85,18 @@
 | 79 | fini | fini | biji | 55 |
 | 80 | fitun | fitun | bintang | 149 |
 | 81 | fo | fo | memberi | 999999 |
-| 82 | fo'er | fo'er | kotor | 188 |
-| 83 | foho | foho | gunung | 171 |
-| 84 | fota | fota | menunggu | 999999 |
-| 85 | foun | foun | baru | 183 |
-| 86 | fu'uk | fu'uk | rambut | 71 |
-| 87 | fuan | fuan | jantung | 90 |
-| 88 | fulan | fulan | bulan | 148 |
-| 89 | fulin | fulin | telinga | 999999 |
-| 90 | fulun | fulun | bulu | 70 |
-| 91 | funu | funu | kelahi | 111 |
-| 92 | futun | futun | tulang | 999999 |
-| 93 | fó | fó | beri | 128 |
+| 82 | fó | fó | beri | 128 |
+| 83 | fo'er | fo'er | kotor | 188 |
+| 84 | foho | foho | gunung | 171 |
+| 85 | fota | fota | menunggu | 999999 |
+| 86 | foun | foun | baru | 183 |
+| 87 | fu'uk | fu'uk | rambut | 71 |
+| 88 | fuan | fuan | jantung | 90 |
+| 89 | fulan | fulan | bulan | 148 |
+| 90 | fulin | fulin | telinga | 999999 |
+| 91 | fulun | fulun | bulu | 70 |
+| 92 | funu | funu | kelahi | 111 |
+| 93 | futun | futun | tulang | 999999 |
 | 94 | ha'u | ha'u | saya | 1 |
 | 95 | haat | haat | empat | 25 |
 | 96 | hahu | hahu | tahu | 999999 |
@@ -252,63 +250,61 @@
 | 244 | ru'in | ru'in | tulang | 65 |
 | 245 | rua | rua | dua | 23 |
 | 246 | ruin | ruin | tulang | 999999 |
-| 247 | saida | saida | apa | 12 |
-| 248 | saidá | saidá | apa | 999999 |
+| 247 | sá | sá | apa | 999999 |
+| 248 | saida | saida | apa | 12 |
 | 249 | samea | samea | ular | 49 |
 | 250 | sanulu | sanulu | sepuluh | 999999 |
 | 251 | sasan | sasan | buku | 999999 |
 | 252 | se | se | kalau | 205 |
-| 253 | seluk | seluk | lain | 21 |
-| 254 | semo | semo | terbang | 120 |
-| 255 | sente | sente | bau | 105 |
-| 256 | sia | sia | sembilan | 2 |
-| 257 | sim | sim | ya | 999999 |
-| 258 | simu | simu | menerima | 999999 |
-| 259 | sira | sira | mereka | 6 |
-| 260 | so'e | so'e | lempar | 136 |
-| 261 | sosa | sosa | membeli | 999999 |
-| 262 | suar | suar | asap | 166 |
-| 263 | suli | suli | alir | 144 |
-| 264 | sunu | sunu | bakar | 169 |
-| 265 | sura | sura | hitung | 139 |
-| 266 | surat | surat | surat | 999999 |
-| 267 | surik | surik | emas | 999999 |
-| 268 | susu | susu | payudara | 89 |
-| 269 | sá | sá | apa | 999999 |
-| 270 | sé | sé | siapa | 11 |
-| 271 | ta'uk | ta'uk | takut | 106 |
-| 272 | tafui | tafui | ludah | 96 |
-| 273 | tahan | tahan | daun | 999999 |
-| 274 | taka | taka | menutup | 999999 |
-| 275 | taka laran | taka laran | menutup | 999999 |
-| 276 | tali | tali | tali | 61 |
-| 277 | talun | talun | rumput | 999999 |
-| 278 | tanba | tanba | karena | 206 |
-| 279 | tasak | tasak | tajam | 191 |
-| 280 | tasi | tasi | laut | 154 |
-| 281 | tata | tata | gigit | 94 |
-| 282 | tehin | tehin | menjual | 999999 |
-| 283 | temi | temi | mengingat | 999999 |
-| 284 | tempu | tempu | waktu | 999999 |
-| 285 | tilun | tilun | telinga | 73 |
-| 286 | tinan | tinan | tahun | 179 |
-| 287 | to'o | to'o | sampai | 999999 |
-| 288 | toba | toba | baring | 123 |
-| 289 | tobah | tobah | darah | 999999 |
-| 290 | tobin | tobin | pasir | 999999 |
-| 291 | tobos | tobos | lurus | 999999 |
-| 292 | todan | todan | berat | 31 |
-| 293 | tolok | tolok | menolong | 999999 |
-| 294 | tolu | tolu | tiga | 24 |
-| 295 | tomak | tomak | besok | 999999 |
-| 296 | toos | toos | beku | 145 |
-| 297 | tu'ur | tu'ur | duduk ( action | 124 |
-| 298 | tuan | tuan | lama | 184 |
-| 299 | ualu | ualu | delapan | 999999 |
-| 300 | udan | udan | hujan | 151 |
-| 301 | uitoan de'it | uitoan de'it | sedikit | 20 |
-| 302 | ulun | ulun | kepala | 72 |
-| 303 | uma | uma | rumah | 999999 |
-| 304 | verde | verde | hijau | 173 |
-| 305 | walu | walu | delapan | 999999 |
-| 306 | ó | ó | kamu | 2 |
+| 253 | sé | sé | siapa | 11 |
+| 254 | seluk | seluk | lain | 21 |
+| 255 | semo | semo | terbang | 120 |
+| 256 | sente | sente | bau | 105 |
+| 257 | sia | sia | sembilan | 2 |
+| 258 | sim | sim | ya | 999999 |
+| 259 | simu | simu | menerima | 999999 |
+| 260 | sira | sira | mereka | 6 |
+| 261 | so'e | so'e | lempar | 136 |
+| 262 | sosa | sosa | membeli | 999999 |
+| 263 | suar | suar | asap | 166 |
+| 264 | suli | suli | alir | 144 |
+| 265 | sunu | sunu | bakar | 169 |
+| 266 | sura | sura | hitung | 139 |
+| 267 | surat | surat | surat | 999999 |
+| 268 | surik | surik | emas | 999999 |
+| 269 | susu | susu | payudara | 89 |
+| 270 | ta'uk | ta'uk | takut | 106 |
+| 271 | tafui | tafui | ludah | 96 |
+| 272 | tahan | tahan | daun | 999999 |
+| 273 | taka | taka | menutup | 999999 |
+| 274 | taka laran | taka laran | menutup | 999999 |
+| 275 | tali | tali | tali | 61 |
+| 276 | talun | talun | rumput | 999999 |
+| 277 | tanba | tanba | karena | 206 |
+| 278 | tasak | tasak | tajam | 191 |
+| 279 | tasi | tasi | laut | 154 |
+| 280 | tata | tata | gigit | 94 |
+| 281 | tehin | tehin | menjual | 999999 |
+| 282 | temi | temi | mengingat | 999999 |
+| 283 | tempu | tempu | waktu | 999999 |
+| 284 | tilun | tilun | telinga | 73 |
+| 285 | tinan | tinan | tahun | 179 |
+| 286 | to'o | to'o | sampai | 999999 |
+| 287 | toba | toba | baring | 123 |
+| 288 | tobah | tobah | darah | 999999 |
+| 289 | tobin | tobin | pasir | 999999 |
+| 290 | tobos | tobos | lurus | 999999 |
+| 291 | todan | todan | berat | 31 |
+| 292 | tolok | tolok | menolong | 999999 |
+| 293 | tolu | tolu | tiga | 24 |
+| 294 | tomak | tomak | besok | 999999 |
+| 295 | toos | toos | beku | 145 |
+| 296 | tu'ur | tu'ur | duduk ( action | 124 |
+| 297 | tuan | tuan | lama | 184 |
+| 298 | ualu | ualu | delapan | 999999 |
+| 299 | udan | udan | hujan | 151 |
+| 300 | uitoan de'it | uitoan de'it | sedikit | 20 |
+| 301 | ulun | ulun | kepala | 72 |
+| 302 | uma | uma | rumah | 999999 |
+| 303 | verde | verde | hijau | 173 |
+| 304 | walu | walu | delapan | 999999 |
