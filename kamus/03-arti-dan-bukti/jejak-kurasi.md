@@ -315,3 +315,12 @@ zh kata kerja [说/听/读/写/买/卖] · en [tell/ask/help/use] · vi ternyata
 SUDAH PENUH di area mandiri [0 baru — sisa gap = morfen terikat].
 
 bank 138.225 -> 138.298. Builder: bangun_kurasi_tier1c.py [idempoten].
+
+
+## Kurasi tier-1 gelombang D [ko · ms — 2026-12-14, permintaan khusus]
+
++38 baris [ms +37 kognat Melayu-Indonesia [nak=mau · dah=sudah · nampak=
+tampak] · ko +1; 32 ko dilewati sudah-ada — bank ko sudah kaya di area
+pengetahuanku]. Gap ko ternyata = morfen korpus [는/을/하 hasil tokenisasi]
+seperti vi/km — bukan sasaran kurasi kata. bank 138.298 -> 138.336.
+Builder: bangun_kurasi_tier1d.py.

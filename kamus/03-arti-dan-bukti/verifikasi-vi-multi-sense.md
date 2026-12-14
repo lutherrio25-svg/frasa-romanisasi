@@ -5,3 +5,4 @@
 
 | № | Kata | Frek | Kandidat | ✍ Padanan penutur |
 |---|---|---|---|---|
+| 1 | nhập | 434 | sambung, ambil, barang-barang, menjadi |  |
