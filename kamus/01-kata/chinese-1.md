@@ -1,8 +1,8 @@
 # chinese — daftar KATA LENGKAP, bagian 1
 
-> Format `| № | Kata | Frek |` · 999999 = dari kamus sumber [belum
-> terhitung korpus]. Sumber: inventaris korpus + kamus resmi/terbuka
-> [lihat laboratorium/sumber/README.md — lisensi per sumber].
+> Format `| № | Kata | Frek |` · 999999 = belum terhitung korpus.
+> Sumber: inventaris korpus + kamus resmi + aliran kandidat + teks
+> korpus-paralel [bahasa spasi] — lihat laboratorium/sumber/README.md.
 
 | № | Kata | Frek |
 |---|---|---|

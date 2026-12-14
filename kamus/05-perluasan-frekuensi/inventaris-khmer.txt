@@ -254,7 +254,7 @@ mulai	2
 mulailah	1
 musik	1
 muuy	2
-məʔpʰəy	1
+məʔphəy	1
 nah	1
 naik	1
 nama	12
@@ -282,6 +282,8 @@ perempuan	3
 pergi	15
 pergilah	2
 perlu	1
+pham	1
+phiəsaa	1
 pii	2
 pikirkan	1
 pintunya	1
@@ -295,8 +297,6 @@ puluh	1
 pun	1
 punya	8
 pəm	1
-pʰam	1
-pʰiəsaa	1
 roti	2
 rumah	2
 rumahnya	1
@@ -4946,6 +4946,7 @@ yəy	1
 ប៉ូតាស្យូម	999999
 ប៉ូល	999999
 ប៉ូលិស	999999
+ប៉ូលីស	999999
 ប៉ូវ	999999
 ប៉ូវថៅ	999999
 ប៉ូឡូញ	999999

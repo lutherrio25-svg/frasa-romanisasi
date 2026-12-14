@@ -6,7 +6,7 @@
 | Sifat | Keterangan |
 |---|---|
 | Isi | `\| № \| Kata \| Frek \|` — kata + rangking frekuensi korpus |
-| Sumber | inventaris korpus [terfilter polusi] + **kamus resmi/terbuka** [KBBI · JMdict · NIKL · CEDICT · OpenRussian · SCOWL] [kata/turunan/varian saja — (c) Badan Bahasa, NON-KOMERSIAL, definisi tidak disalin] |
+| Sumber | inventaris korpus + kamus resmi/terbuka + **aliran kandidat** + **teks korpus-paralel** [bahasa spasi] [builder: `bangun_01_semua.py` — semua sumber menyatu idempoten] [kata/turunan/varian saja — (c) Badan Bahasa, NON-KOMERSIAL, definisi tidak disalin] |
 | Filter | kata fragmen ber-awalan '-' dibuang · kata asing-bahasa dibuang [cek skrip] · tanda baca murni dibuang |
 | Cap | 49.999 baris/bagian [aturan operator] |
 | Kegunaan | leksikon rujukan lengkap · basis cakupan · sumber pertumbuhan bank |

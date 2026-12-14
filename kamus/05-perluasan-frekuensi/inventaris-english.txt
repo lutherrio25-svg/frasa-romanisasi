@@ -1,4 +1,12 @@
+'ooman	999999
 'tween	999999
+'un	999999
+-andry	999999
+-ja	999999
+-ling	999999
+-ope	999999
+-phyll	999999
+/me	999999
 90s	301913
 a	5
 a bit	999999
@@ -140,6 +148,7 @@ aal	62721
 aala	185280
 aalam	243725
 aalborg	76319
+aald	999999
 aalen	199677
 aalesund	272981
 aali	231978
@@ -2408,6 +2417,7 @@ adaline	77185
 adalita	269636
 adam	2537
 adam's	21538
+adam's ale	999999
 adama	38164
 adama's	178661
 adamah	290837
@@ -3501,6 +3511,7 @@ aegon	42846
 aegon's	123064
 aegs	287157
 aegyo	168046
+aegyo sal	999999
 aegypti	76325
 aegyptiaca	266269
 aegyptiacus	187656
@@ -5090,6 +5101,7 @@ ailment	28479
 ailments	21000
 ails	51764
 ailsa	67960
+ailuro-	999999
 aim	2845
 aim's	138548
 aima	136980
@@ -6211,6 +6223,7 @@ albizia	207389
 albizu	202229
 albizzi	197311
 albo	77196
+albo-	999999
 albom	114666
 albon	98356
 albondigas	276566
@@ -6219,6 +6232,7 @@ alboran	243784
 alborn	287202
 albornoz	207390
 alborz	148851
+albous	999999
 albrecht	33502
 albrecht's	197312
 albrechts	256403
@@ -6774,6 +6788,7 @@ algerine	178690
 algernon	46127
 alghero	152567
 algic	294597
+algid	999999
 algie	126035
 algieri	141890
 algiers	27121
@@ -7581,6 +7596,7 @@ almoravid	234936
 almoravids	209899
 almos	158328
 almost	380
+almost all	999999
 almosts	226262
 almquist	150693
 almqvist	138555
@@ -8037,6 +8053,7 @@ aluma	234938
 alumina	38994
 aluminate	130618
 aluminium	10356
+aluminium nitrate	999999
 aluminized	126044
 aluminosilicate	158331
 aluminous	276587
@@ -8704,6 +8721,7 @@ americain	110722
 americaine	185341
 americal	172176
 american	292
+american pancake	999999
 american's	32693
 americana	21268
 americanah	192490
@@ -10018,6 +10036,7 @@ andritz	269733
 andrius	172186
 andriy	54780
 andro	69529
+andro-	999999
 androcentric	220635
 androcles	156378
 androecium	287255
@@ -10103,6 +10122,7 @@ anel	137004
 anelay	276617
 anele	164118
 anelka	86737
+anelli	999999
 anello	147160
 anemia	22399
 anemias	204807
@@ -12845,6 +12865,7 @@ aqsa	43429
 aqu	172205
 aqua	15907
 aqua's	181016
+aqua-	999999
 aquabats	174361
 aquacade	269765
 aquaculture	26106
@@ -18410,6 +18431,7 @@ avh	152642
 avhrr	166095
 avi	22132
 avi's	147211
+avi-	999999
 avia	84745
 avial	280245
 avian	23279
@@ -19327,6 +19349,7 @@ b'nai	73760
 b'rith	94043
 b'tselem	98404
 b'way	154541
+b-tier	999999
 ba	5616
 ba's	95147
 baa	30714
@@ -19524,6 +19547,7 @@ babus	156443
 babushka	95149
 babushkas	190173
 baby	526
+baby bangs	999999
 baby's	10691
 babybel	174408
 babyboomers	185420
@@ -20568,6 +20592,7 @@ baken	259872
 bakeoff	215287
 baker	4703
 baker's	26759
+baker's half dozen	999999
 bakeri	266465
 bakeries	31514
 bakerloo	110767
@@ -21496,6 +21521,7 @@ banffshire	138655
 banfi	181085
 banfield	60630
 bang	4031
+bang up	999999
 bang's	89857
 banga	68749
 bangabandhu	170154
@@ -28744,6 +28770,7 @@ bioluminescence	77274
 bioluminescent	75515
 biom	218068
 biomacromolecules	283797
+biomagnet	999999
 biomagnetic	283798
 biomagnification	223591
 bioman	259976
@@ -28943,6 +28970,7 @@ biped	88827
 bipedal	55431
 bipedalism	152701
 bipeds	114756
+bipgm	999999
 biphasic	99616
 biphenyl	140287
 biphenyls	99617
@@ -29649,6 +29677,7 @@ blackdown	148978
 blackduck	226478
 blacke	223601
 blacked	19904
+blackedy	999999
 blacken	67244
 blackened	28148
 blackening	80923
@@ -31063,6 +31092,7 @@ bny	88837
 bo	6911
 bo'ness	113399
 bo's	56680
+bo-peep	999999
 boa	22143
 boa's	137113
 boab	178866
@@ -32363,6 +32393,7 @@ boocock	260017
 bood	142054
 booda	298554
 boodle	99632
+boodler	999999
 boodles	154630
 boodman	291218
 boody	158488
@@ -32864,6 +32895,7 @@ borinquen	202458
 borio	212724
 boris	8411
 boris's	113407
+boris's den	999999
 borislav	162364
 borisov	54226
 borisov's	280404
@@ -33904,6 +33936,7 @@ boyishness	218113
 boyka	220831
 boykin	53613
 boykins	127639
+boykisser	999999
 boyko	84794
 boylan	60665
 boylan's	260030
@@ -34049,6 +34082,7 @@ brachman	241064
 bracho	287583
 bracht	238074
 brachy	283872
+brachy-	999999
 brachycephalic	137128
 brachydactyly	298577
 brachytherapy	84796
@@ -35228,6 +35262,7 @@ breveted	280431
 brevets	178901
 brevetted	156535
 brevi	244073
+brevi-	999999
 breviaries	260040
 breviarium	238089
 breviary	84798
@@ -37238,6 +37273,7 @@ budge	20760
 budged	73810
 budgen	149024
 budgens	250378
+budgeree	999999
 budgerigar	168293
 budgerigars	164282
 budges	253575
@@ -39299,6 +39335,7 @@ bảo	291310
 c	999999
 c'mere	105788
 c'mon	10062
+c@	999999
 ca	2085
 ca's	68793
 caa	29264
@@ -39505,6 +39542,7 @@ cackling	40430
 cacl	232338
 cacm	207669
 caco	99666
+caco-	999999
 cacodemon	276949
 cacoon	263418
 cacophonous	96305
@@ -48525,6 +48563,7 @@ chiriquí	273526
 chirk	112148
 chirnside	190437
 chiro	86857
+chiro-	999999
 chiron	45110
 chiron's	212846
 chironomid	250492
@@ -49018,6 +49057,7 @@ chopra	25141
 chopra's	100920
 chops	17019
 chopstick	69646
+chopstick legs	999999
 chopsticks	30336
 choptank	166313
 choque	232446
@@ -53162,6 +53202,7 @@ coldness	42940
 coldplay	26145
 coldplay's	75599
 coldrain	244258
+coldrife	999999
 colds	28905
 coldspring	273577
 coldstone	185681
@@ -56243,6 +56284,7 @@ consonances	266859
 consonant	24837
 consonantal	100947
 consonants	29636
+consopiation	999999
 consorcio	235365
 consort	21591
 consorted	108360
@@ -58023,6 +58065,7 @@ corporate's	160546
 corporately	100960
 corporates	39488
 corporation	2453
+corporation pop	999999
 corporation's	28557
 corporations	5270
 corporatisation	190500
@@ -60182,6 +60225,7 @@ crescenzo	280712
 cresco	130878
 cresent	158651
 cresol	166385
+crespelle	999999
 crespi	81990
 crespigny	179091
 crespin	142201
@@ -61301,6 +61345,7 @@ cryin	36452
 crying	2594
 cryme	190520
 cryo	44569
+cryo-	999999
 cryoablation	185721
 cryobank	273643
 cryobiology	223901
@@ -62101,6 +62146,7 @@ cuong	152882
 cuonzo	232562
 cuore	103411
 cup	770
+cup of tea	999999
 cup's	64300
 cupa	205259
 cupar	90023
@@ -63177,6 +63223,7 @@ d'souza	43532
 d'souza's	140492
 d'vorah	291567
 da	2705
+da kine	999999
 da's	47310
 da'vonne	156695
 da'wa	207859
@@ -65861,6 +65908,7 @@ debye	88956
 dec	4253
 dec's	104638
 deca	48986
+deca-	999999
 decad	205299
 decadal	73071
 decade	2806
@@ -65972,6 +66020,7 @@ decelerations	188141
 decelerator	158688
 decellularized	291600
 decem	143965
+decem-	999999
 decemb	263694
 december	863
 december's	90038
@@ -66051,6 +66100,7 @@ deciliter	137274
 decim	266957
 decima	72216
 decimal	19437
+decimal dozen	999999
 decimalisation	192929
 decimalization	266958
 decimals	48988
@@ -70222,6 +70272,7 @@ dhyan	126350
 dhyana	116275
 di	3970
 di's	101015
+di-	999999
 dia	17952
 dia's	110987
 diaa	176906
@@ -70648,6 +70699,7 @@ dickson	17953
 dickson's	113570
 dicksons	295319
 dickstein	110991
+dicksucking lips	999999
 dickus	215719
 dickwad	94218
 dickwads	250716
@@ -71973,6 +72025,7 @@ dirtybird	195390
 dirtying	121951
 dirtyphonics	291679
 dis	10392
+dis-	999999
 disa	67340
 disabilities	7706
 disability	4902
@@ -74145,6 +74198,7 @@ dolgin	235534
 dolgopolov	123391
 dolgov	202790
 doli	123392
+dolicho-	999999
 dolichocephalic	221223
 dolichos	229788
 dolin	129410
@@ -76311,6 +76365,7 @@ drinker	22197
 drinker's	162607
 drinkers	23608
 drinketh	232682
+drinkie	999999
 drinkies	235557
 drinkin	38282
 drinking	1934
@@ -77446,6 +77501,7 @@ dundie	250779
 dundies	158765
 dundon	111015
 dundonald	93143
+dundreary	999999
 dundrod	253994
 dundrum	123403
 dundun	295392
@@ -77619,6 +77675,7 @@ dunya	71390
 dunzo	235566
 duo	6074
 duo's	47888
+duo-	999999
 duoc	288106
 duochrome	205390
 duodecim	200334
@@ -77935,6 +77992,7 @@ dut	73115
 duta	123406
 dutasteride	174812
 dutch	3466
+dutch pink	999999
 dutch's	117704
 dutcher	113608
 dutches	235569
@@ -78276,6 +78334,7 @@ dyrham	295406
 dyro	280912
 dyrus	160683
 dys	79199
+dys-	999999
 dysart	80121
 dysarthria	140576
 dysautonomia	119085
@@ -78778,6 +78837,7 @@ eastend	166529
 eastender	288121
 eastenders	22482
 easter	5730
+easter grass	999999
 easter's	132593
 easterbrook	92130
 easterby	154922
@@ -83688,6 +83748,7 @@ enna	86968
 ennahda	149295
 ennals	202874
 enne	174851
+ennea-	999999
 ennead	170584
 enneads	229870
 enneagram	90116
@@ -86588,6 +86649,7 @@ etzebeth	250874
 etzel	142356
 etzion	99836
 etzioni	126423
+eu-	999999
 eua	83996
 euan	57458
 eub	238597
@@ -90119,6 +90181,7 @@ faqih	131045
 faqir	183761
 faqs	32425
 far	284
+far out	999999
 far's	250903
 far-flung	999999
 fara	60798
@@ -90170,6 +90233,7 @@ farces	83016
 farcical	42472
 farcically	205494
 farcry	170629
+farctate	999999
 farcy	270606
 fard	95402
 farda	197953
@@ -92933,6 +92997,7 @@ filia	134238
 filial	43026
 filiation	122042
 filiberto	210591
+filibranch	999999
 filibuster	32035
 filibustered	99859
 filibustering	78334
@@ -93744,6 +93809,7 @@ fise	284514
 fiserv	135820
 fisetin	221389
 fish	1293
+fish scrap	999999
 fish's	49609
 fishable	190743
 fishbach	195558
@@ -94399,6 +94465,7 @@ flavescens	158859
 flavia	46309
 flavian	101115
 flavians	250950
+flavid	999999
 flavien	257332
 flavin	69764
 flavio	69765
@@ -94433,6 +94500,7 @@ flavourings	84976
 flavourless	153101
 flavours	17067
 flavoursome	95416
+flavous	999999
 flavum	168644
 flavus	104762
 flaw	12614
@@ -102351,6 +102419,7 @@ gday	227125
 gdańsk	115073
 gdańska	135862
 gde	170713
+gdgd	999999
 gdi	46320
 gdna	251034
 gdo	200537
@@ -102554,6 +102623,7 @@ gege	179387
 gegeben	277664
 gegen	90168
 gegenwart	123512
+geggie	999999
 geh	92212
 geha	241701
 gehad	230029
@@ -103188,6 +103258,7 @@ genève	96546
 gené	232940
 geo	12428
 geo's	131093
+geo-	999999
 geoarchaeology	270752
 geobacter	292066
 geoblocking	267364
@@ -103911,6 +103982,7 @@ getz	53138
 getzlaf	74880
 getúlio	181653
 geu	203035
+geue	999999
 geul	244734
 geula	292073
 geum	73170
@@ -104142,6 +104214,7 @@ gholston	166693
 ghomeshi	101152
 ghoneim	281203
 ghonim	238752
+ghood	999999
 ghoom	299397
 ghor	116430
 ghora	257426
@@ -106151,6 +106224,7 @@ glycosyltransferases	244752
 glycyrrhiza	179419
 glycyrrhizin	277710
 glyde	149433
+glymmer	999999
 glyn	36073
 glyn's	254285
 glynco	208228
@@ -107159,6 +107233,7 @@ gooch	39155
 gooch's	218733
 goochland	108572
 good	77
+good faith	999999
 good will	999999
 good's	83066
 good'un	244762
@@ -107390,6 +107465,7 @@ goose	8801
 goose's	122126
 gooseberries	74034
 gooseberry	49072
+gooseberry tart	999999
 goosebump	157009
 goosebumps	27557
 goosed	134319
@@ -109041,6 +109117,7 @@ greeley	34432
 greeley's	238796
 greely	71476
 green	739
+green water	999999
 green's	27236
 greenacre	107342
 greenacres	120681
@@ -109424,6 +109501,7 @@ grex	203082
 grexit	144213
 grey	3022
 grey's	25531
+grey-haired	999999
 greyabbey	227193
 greyback	188446
 greybeard	158962
@@ -111832,6 +111910,7 @@ gyms	22515
 gymshark	233034
 gyn	41517
 gynae	172872
+gynaeco-	999999
 gynaecological	70661
 gynaecologist	56866
 gynaecologists	75749
@@ -111854,6 +111933,7 @@ gynoid	203107
 gynoids	235893
 gyns	151371
 gynt	108589
+gynæc-	999999
 gyo	88074
 gyokuro	257517
 gyong	235894
@@ -112385,6 +112465,7 @@ haem	149470
 haemal	277793
 haemaphysalis	292184
 haematite	160922
+haemato-	999999
 haematobium	179481
 haematocrit	264164
 haematological	139152
@@ -112493,6 +112574,7 @@ hagee	137509
 hagel	60164
 hagel's	235901
 hagelin	83081
+hagelslag	999999
 hageman	123546
 hagemann	147742
 hagen	27243
@@ -112974,6 +113056,7 @@ haley	14959
 haley's	57527
 haleyville	233052
 half	359
+half a dozen	999999
 half's	80249
 halfa	104832
 halfan	295839
@@ -113266,6 +113349,7 @@ halyburton	264175
 halys	164701
 halévy	216097
 ham	5738
+ham hands	999999
 ham's	54380
 hama	39589
 hamacher	195703
@@ -116391,6 +116475,7 @@ heatedly	94381
 heater	13534
 heater's	193354
 heaters	22229
+heatful	999999
 heath	9942
 heath's	75767
 heathcare	164720
@@ -117825,6 +117910,7 @@ hepplewhite	139182
 heppner	147776
 heps	203152
 hepta	227287
+hepta-	999999
 heptad	281357
 heptagon	200668
 heptagonal	233097
@@ -118594,6 +118680,7 @@ hewson's	281368
 hewwo	264228
 hex	18737
 hexa	82157
+hexa-	999999
 hexachord	270929
 hexacopter	203159
 hexadecimal	55602
@@ -120917,6 +121004,7 @@ holocaust	8215
 holocaust's	281392
 holocausts	137546
 holocene	43086
+holochoanitic	999999
 holocron	142549
 holocrons	251240
 holodeck	60194
@@ -121885,6 +121973,7 @@ horizons	15158
 horizont	233145
 horizontal	8084
 horizontality	186203
+horizontalize	999999
 horizontally	18983
 horizontals	135973
 horizonte	40565
@@ -122400,6 +122489,7 @@ hotseat	112456
 hotshoe	188556
 hotshot	41065
 hotshots	60867
+hotski	999999
 hotson	195764
 hotspot	22529
 hotspots	29728
@@ -123041,6 +123131,7 @@ hucks	172951
 huckster	87101
 huckstering	281420
 hucksters	94410
+hucow	999999
 hud	17758
 hud's	120756
 huda	50258
@@ -124080,6 +124171,7 @@ hwe	131199
 hwee	200713
 hwei	299675
 hwi	89155
+hwite	999999
 hwo	175128
 hwoarang	281432
 hwu	295960
@@ -124186,6 +124278,7 @@ hydrides	94415
 hydrilla	179576
 hydro	12096
 hydro's	135984
+hydro-	999999
 hydroacoustic	244953
 hydrobiology	195780
 hydroboration	281434
@@ -125437,6 +125530,7 @@ icho	257661
 ichor	128144
 ichs	274379
 ichthus	292331
+ichthyo-	999999
 ichthyofauna	299693
 ichthyological	200724
 ichthyologist	168877
@@ -126640,6 +126734,7 @@ ilkeston	106149
 ilkka	218923
 ilkley	76711
 ill	1888
+ill-usage	999999
 illa	63028
 illah	181810
 illam	157120
@@ -133881,6 +133976,7 @@ i̇t	230323
 i̇yi	213590
 i̇zmir	100034
 i️	123643
+j00	999999
 ja	10761
 ja'far	97721
 ja'mie	87133
@@ -133994,6 +134090,7 @@ jacinth	242004
 jacintha	162973
 jacinto	42547
 jack	1551
+jack nod	999999
 jack'd	216277
 jack's	19495
 jacka	96645
@@ -134508,6 +134605,7 @@ jalpaiguri	128179
 jalsa	162980
 jaluit	261111
 jam	5290
+jam tart	999999
 jam's	83144
 jama	29375
 jama'at	168939
@@ -138558,6 +138656,7 @@ jātaka	292482
 k'naan	205923
 k'nex	149625
 ka	8950
+ka pai	999999
 ka'b	257815
 ka'ba	153394
 ka'bah	139291
@@ -138664,6 +138763,7 @@ kabra	230363
 kabri	267748
 kabs	261161
 kabu	175225
+kabufuda	999999
 kabuki	45808
 kabukicho	179684
 kabul	16635
@@ -144897,6 +144997,7 @@ klonopin	73283
 kloof	112557
 kloop	251498
 kloos	205993
+klootchman	999999
 klop	216405
 klopas	267830
 klopfenstein	203382
@@ -145168,6 +145269,7 @@ knoch	208558
 knoche	239155
 knock	3852
 knock about	999999
+knock at the door	999999
 knock off	999999
 knockabout	118018
 knockaert	155352
@@ -152393,6 +152495,7 @@ legro	288997
 legroom	58892
 legros	126730
 legs	2100
+legs all the way to one's neck	999999
 legspinner	296321
 legue	281774
 leguin	179806
@@ -152634,6 +152737,7 @@ lell	203456
 lella	128258
 lello	147989
 lellouche	267926
+lellow	999999
 lelo	96723
 leloir	254775
 lelong	134550
@@ -152817,6 +152921,7 @@ lengthen	35292
 lengthened	32101
 lengthening	33303
 lengthens	72472
+lengthful	999999
 lengthier	77592
 lengthiest	173172
 lengthily	213803
@@ -153430,6 +153535,7 @@ leuke	239238
 leukemia	15371
 leukemias	108774
 leukemic	110075
+leuko-	999999
 leukocyte	64526
 leukocytes	66028
 leukocytosis	157301
@@ -155751,6 +155857,7 @@ lith	92391
 litha	219187
 litharge	292708
 lithe	52069
+lither	999999
 litherland	120904
 lithgow	49725
 lithia	91381
@@ -155848,6 +155955,7 @@ litters	42063
 littl	153508
 little	165
 little by little	999999
+little old me	999999
 little's	74169
 littlebigplanet	106268
 littlebit	267966
@@ -157188,6 +157296,7 @@ longfield	113963
 longfin	285285
 longford	50908
 longform	88212
+longful	999999
 longgang	285286
 longgg	278344
 longggg	233473
@@ -159120,6 +159229,7 @@ lungs	7274
 lungu	80388
 lungworm	203517
 luni	144495
+luni-	999999
 lunice	251646
 lunigiana	245350
 lunik	224769
@@ -160547,6 +160657,7 @@ macris	203530
 macritchie	203531
 macro	10770
 macro's	271423
+macro-	999999
 macroalgae	137755
 macrobert	186508
 macroberts	296424
@@ -160568,6 +160679,7 @@ macrocycles	230597
 macrocyclic	139423
 macrocystis	236354
 macrocytic	258078
+macrodactylous	999999
 macroeconomic	26253
 macroeconomics	41117
 macroeconomists	171143
@@ -160734,6 +160846,7 @@ maddux's	285332
 maddy	29050
 maddy's	125292
 made	122
+made of fail	999999
 madea	56299
 madea's	175411
 madein	271426
@@ -162151,6 +162264,7 @@ makybe	216581
 makélélé	236371
 mal	13558
 mal's	111370
+mal-	999999
 mala	32928
 malaa	219258
 malabar	43707
@@ -162841,6 +162955,7 @@ mamp	216582
 mamphela	222065
 mamre	151670
 mams	151671
+mamsie	999999
 mamta	91401
 mamu	115338
 mamuka	264741
@@ -163849,6 +163964,7 @@ manush	206167
 manushi	239362
 manusia	211201
 manusmriti	186527
+manusya	999999
 manutd	186528
 manute	123798
 manutius	186529
@@ -166356,6 +166472,7 @@ matres	222100
 matress	125319
 matresses	258138
 matri	111385
+matri-	999999
 matriarch	39664
 matriarchal	66056
 matriarchs	108848
@@ -166654,6 +166771,7 @@ maull	258141
 mauls	87262
 maulvi	115348
 maum	261498
+mauma	999999
 maumee	64566
 maumelle	188927
 maumoon	142820
@@ -168405,6 +168523,7 @@ mdta	222130
 mdu	118127
 mdy	206213
 me	301916
+me fellow	999999
 me'shell	261519
 mea	26260
 meaa	264801
@@ -169382,6 +169501,7 @@ meinrad	219330
 meins	236448
 meintjes	227793
 meio	136230
+meio-	999999
 meiofauna	224892
 meiosis	47514
 meiotic	80416
@@ -169492,6 +169612,7 @@ melanin	34519
 melanism	203621
 melanistic	179938
 melano	188962
+melano-	999999
 melanocortin	186583
 melanocyte	128330
 melanocytes	85222
@@ -171971,6 +172092,7 @@ micra	77664
 micrantha	300307
 micro	6107
 micro's	188988
+micro-retailing	999999
 microaerophilic	278559
 microaggression	155524
 microaggressions	97866
@@ -172029,6 +172151,7 @@ microcapsule	300308
 microcapsules	131472
 microcar	245488
 microcarpa	245489
+microcarrier	999999
 microcell	203647
 microcellular	227821
 microcenter	242399
@@ -172178,6 +172301,7 @@ micromanaging	80425
 micromax	81379
 micromechanical	198624
 micromechanics	255008
+micromentum	999999
 micrometeorite	248610
 micrometeorites	173318
 micrometeoroid	255009
@@ -176638,6 +176762,7 @@ monning	264879
 monnow	289310
 mono	13956
 mono's	239493
+mono-	999999
 monoamine	61682
 monoaminergic	230754
 monoamines	167187
@@ -178337,6 +178462,7 @@ motherjones	268224
 motherland	26270
 motherlands	289336
 motherless	58950
+motherling	999999
 motherload	163249
 motherlode	96826
 motherly	39239
@@ -181670,6 +181796,7 @@ n'jie	285593
 n'roll	222237
 n'roses	216772
 n'sync	153676
+n't	999999
 n'zogbia	211371
 n'zonzi	201203
 na	3420
@@ -182134,6 +182261,7 @@ naik	43736
 naik's	233714
 nail	4939
 nail down	999999
+nail scissors	999999
 nail's	180049
 naila	149905
 nailah	151775
@@ -186642,6 +186770,7 @@ nigripes	285655
 nigris	285656
 nigro	93576
 nigrostriatal	245668
+nigrous	999999
 nigrum	107685
 nigs	131547
 niguel	90458
@@ -186928,6 +187057,7 @@ ninetieth	122488
 ninetta	251974
 ninette	141195
 ninety	10781
+ninety days	999999
 ninetynine	275151
 ninevah	182285
 nineveh	37068
@@ -187901,6 +188031,7 @@ nomzamo	196320
 non	495
 nona	45349
 nona's	278744
+nona-	999999
 nonabelian	236634
 nonacademic	112751
 nonaccrual	278745
@@ -188048,6 +188179,7 @@ nonfederal	225063
 nonferrous	107689
 nonfiction	20049
 nonfictional	182293
+nonfinance	999999
 nonfinancial	122493
 nonfinite	271729
 nonflammable	169278
@@ -188162,6 +188294,7 @@ nonpermanent	245689
 nonperturbative	242575
 nonpharmacological	296781
 nonphysical	134755
+nonpitting	999999
 nonplanar	275167
 nonplused	278751
 nonplussed	78625
@@ -189694,6 +189827,8 @@ numbe	139575
 numbed	53947
 numbeo	282233
 number	207
+number one	999999
+number two	999999
 number's	81447
 numbered	9118
 numbering	19784
@@ -190168,6 +190303,7 @@ nycrr	175599
 nycs	300563
 nyct	275197
 nycta	255188
+nycti-	999999
 nyd	189145
 nydia	116814
 nydn	186756
@@ -190175,6 +190311,7 @@ nye	18535
 nye's	121096
 nyeh	206394
 nyein	216839
+nyem	999999
 nyeo	175600
 nyepi	261770
 nyer	169290
@@ -191120,6 +191257,7 @@ occam's	78636
 occasio	285716
 occasion	3674
 occasional	5748
+occasional furniture	999999
 occasionally	3614
 occasionaly	230906
 occasione	242592
@@ -191319,6 +191457,7 @@ ocsd	285722
 ocsp	198782
 oct	3860
 octa	62449
+octa-	999999
 octagon	31348
 octagonal	42644
 octagons	161436
@@ -191348,6 +191487,7 @@ octet	68412
 octets	125448
 octillery	265053
 octo	63192
+octo-	999999
 octob	203813
 october	779
 october's	69219
@@ -192024,6 +192164,7 @@ ogbuehi	285733
 ogburn	165256
 ogc	78640
 ogd	142981
+ogday	999999
 ogden	22001
 ogden's	122508
 ogdensburg	64628
@@ -192747,6 +192888,7 @@ oligarchies	121117
 oligarchs	31350
 oligarchy	33719
 oligo	114123
+oligo-	999999
 oligocene	53295
 oligochaeta	230924
 oligochaete	252044
@@ -193144,6 +193286,7 @@ omne	186781
 omnes	87347
 omni	25292
 omni's	201294
+omni-	999999
 omnia	50974
 omnibenevolent	214149
 omnibook	271792
@@ -193336,9 +193479,12 @@ one	37
 one after another	999999
 one at a time	999999
 one by one	999999
+one fat lady	999999
+one little duck	999999
 one time	999999
 one'll	177817
 one's	3615
+one-horse	999999
 one-sided	999999
 onea	258450
 oneal	122515
@@ -193523,6 +193669,7 @@ onomah	278810
 onomastic	186785
 onomasticon	268418
 onomastics	219546
+onomato-	999999
 onomatopoeia	75996
 onomatopoeic	133174
 onomatopoetic	261808
@@ -195521,6 +195668,7 @@ ossetian	103937
 ossetians	143003
 ossett	149993
 ossi	165267
+ossi-	999999
 ossia	214172
 ossian	70058
 ossianic	245779
@@ -195572,6 +195720,7 @@ ostentation	78653
 ostentatious	41160
 ostentatiously	77738
 osteo	119643
+osteo-	999999
 osteoarthritic	203845
 osteoarthritis	37538
 osteoblast	133183
@@ -195715,6 +195864,7 @@ osyth	248874
 osório	136357
 ot	8722
 ot's	155665
+ot-	999999
 ota	29086
 ota's	137955
 otacon	225144
@@ -196023,6 +196173,8 @@ ouko	184476
 oul	105153
 oula	203852
 ould	46463
+ould fella	999999
+ould one	999999
 oulipo	275264
 oulton	94680
 oulu	76874
@@ -196043,6 +196195,8 @@ oupa	169337
 oups	196400
 ouput	216906
 our	75
+our asses	999999
+our excellencies	999999
 oura	193972
 ouran	92532
 ourang	285788
@@ -198122,6 +198276,7 @@ paintwork	67699
 painty	230961
 paio	282316
 pair	1896
+pair of secateurs	999999
 pair's	62466
 pairc	180147
 paire	91531
@@ -198246,6 +198401,7 @@ palaeontological	105164
 palaeontologist	79559
 palaeontologists	96895
 palaeontology	63897
+palaeovirus	999999
 palaeozoic	100319
 palaestina	300657
 palaestra	182367
@@ -198697,6 +198853,7 @@ pamunkey	141248
 pamyu	118268
 pan	3616
 pan's	50980
+pan-	999999
 pana	55171
 panabaker	136372
 panacea	36658
@@ -199135,6 +199292,7 @@ pantip	265124
 pantless	146529
 pantnagar	214204
 panto	57033
+panto-	999999
 pantocrator	268468
 pantograph	110261
 pantographs	248898
@@ -200447,6 +200605,7 @@ parvin	102727
 parvis	173524
 parviz	123974
 parvo	105177
+parvo-	999999
 parvocellular	275316
 parvovirus	91537
 parvula	245822
@@ -200679,6 +200838,7 @@ passman	161483
 passmark	282342
 passmore	78672
 passo	100328
+passoline	999999
 passon	233920
 passos	70884
 passout	278912
@@ -201034,6 +201194,7 @@ patreons	214226
 patres	296966
 patrese	278916
 patri	81486
+patri-	999999
 patria	56393
 patriae	141263
 patriarca	222413
@@ -202065,6 +202226,7 @@ peech	252145
 peeche	300699
 peed	24651
 peedee	214235
+peedie	999999
 peehole	285860
 peeing	20618
 peekaboo	58995
@@ -202121,6 +202283,7 @@ peercoin	169381
 peered	42132
 peeress	222422
 peeresses	252147
+peerie	999999
 peering	28364
 peerj	196450
 peerless	37556
@@ -202810,6 +202973,7 @@ pensée	133220
 pensées	163403
 pent	29807
 penta	52724
+penta-	999999
 pentacene	255321
 pentachloride	219618
 pentachlorophenol	233939
@@ -205700,6 +205864,7 @@ phyllis's	186888
 phyllite	201401
 phyllites	289681
 phyllo	130092
+phyllo-	999999
 phyllodes	203929
 phyllosilicate	278971
 phyllosilicates	248971
@@ -205857,6 +206022,7 @@ pianistic	150065
 pianists	46479
 pianka	214269
 piano	4149
+piano fingers	999999
 piano's	101512
 pianoforte	59668
 pianola	148293
@@ -206410,6 +206576,7 @@ pikeys	182431
 piki	184554
 pikin	271942
 piking	278980
+pikkie	999999
 pikmin	76899
 piknik	297022
 piko	146561
@@ -207978,6 +208145,7 @@ platypuses	124008
 platyrhynchos	248988
 platys	271965
 platysma	255373
+platyspondylic	999999
 platz	57745
 platzer	171486
 platzman	297039
@@ -208272,6 +208440,7 @@ pleonastic	248990
 pleopods	252207
 plepler	242760
 pleroma	173593
+plerotic	999999
 ples	89458
 plesac	196487
 plesant	285943
@@ -208486,6 +208655,7 @@ plucking	33373
 plucknett	275426
 plucks	66155
 plucky	44288
+pluderhose	999999
 plue	252209
 plug	5581
 plug's	191677
@@ -209528,6 +209698,7 @@ polwart	249013
 polwarth	177941
 poly	11959
 poly's	150081
+poly-	999999
 polya	138034
 polyacetylene	255389
 polyacrylamide	96927
@@ -211752,6 +211923,7 @@ prasanth	293385
 prasar	222496
 prasat	203983
 prase	300801
+praseo-	999999
 praseodymium	153868
 prasert	289752
 prasetyo	191707
@@ -215342,6 +215514,7 @@ psychotronic	219712
 psychotropic	48701
 psychotropics	169461
 psychoville	262030
+psychro-	999999
 psychrometric	222535
 psychrophilic	236882
 psychs	173656
@@ -216750,6 +216923,7 @@ pyrithione	258698
 pyritic	293443
 pyrmont	61764
 pyro	42689
+pyro-	999999
 pyrochlore	239875
 pyroclastic	61765
 pyroclastics	262044
@@ -216785,6 +216959,7 @@ pyrotechnics	45398
 pyroxene	99174
 pyroxenes	217079
 pyroxenite	275521
+pyrrh-	999999
 pyrrha	127045
 pyrrhic	66951
 pyrrho	171535
@@ -217189,6 +217364,7 @@ quadrature	60370
 quadratus	124058
 quadrennial	65439
 quadri	104033
+quadri-	999999
 quadric	136478
 quadricentennial	289809
 quadricep	265291
@@ -217927,6 +218103,7 @@ quimica	209174
 quimper	111599
 quin	39294
 quin's	234075
+quin-	999999
 quina	122637
 quinacrine	242847
 quinary	204039
@@ -217982,6 +218159,7 @@ quinone	101563
 quinones	72653
 quinonez	293459
 quinque	133287
+quinque-	999999
 quinquefasciatus	268667
 quinquennial	171545
 quins	94761
@@ -217990,6 +218168,7 @@ quinsigamond	300870
 quinsy	228285
 quint	43257
 quint's	239887
+quint-	999999
 quinta	48160
 quintain	180271
 quintal	84411
@@ -218470,6 +218649,7 @@ racialist	99183
 racialization	159660
 racialized	63264
 racially	17366
+racially challenged	999999
 racicot	214368
 racier	155808
 raciest	178018
@@ -227334,6 +227514,7 @@ ridging	167526
 ridgley	163564
 ridgway	47065
 ridgy	282614
+ridgy-didge	999999
 ridha	114280
 ridhwan	289893
 ridi	159693
@@ -227886,6 +228067,7 @@ rinos	91616
 rinpoche	54030
 rinpoche's	191827
 rins	112936
+rinsate	999999
 rinse	15028
 rinsed	37143
 rinser	214437
@@ -229480,6 +229662,7 @@ romberg	95890
 romblon	189452
 rombo	268783
 rombouts	286184
+rombowline	999999
 romcom	58410
 romcoms	127105
 rome	3243
@@ -231064,6 +231247,7 @@ rubottom	301003
 rubra	82492
 rubric	38048
 rubrics	61797
+rubrous	999999
 rubrum	105302
 rubs	20655
 rubtsov	297277
@@ -232027,6 +232211,7 @@ ryding	165480
 rydon	237051
 rye	14201
 rye's	214468
+ryebuck	999999
 ryecroft	240038
 ryedale	165481
 ryegate	272217
@@ -232562,6 +232747,7 @@ sachsenhausen	101617
 sachsenring	201602
 saci	199083
 sack	7986
+sack drill	999999
 sack's	228401
 sackable	225475
 sackboy	196685
@@ -235700,6 +235886,7 @@ saucedo	139815
 saucepan	27691
 saucepans	100484
 saucer	26017
+saucer eyes	999999
 saucerful	204169
 saucers	41238
 sauces	22050
@@ -236021,6 +236208,7 @@ sawchuk	182662
 sawdust	33780
 sawe	258883
 sawed	35832
+sawed-off	999999
 saweetie	268844
 sawer	154008
 sawers	163633
@@ -236233,6 +236421,7 @@ scabious	184788
 scablands	268848
 scabra	196724
 scabrous	100488
+scabrule	999999
 scabs	46534
 scac	246178
 scacchi	159745
@@ -236252,6 +236441,7 @@ scaffolded	187130
 scaffolder	191899
 scaffolders	222719
 scaffolding	24691
+scaffolding tower	999999
 scaffolds	52210
 scag	111667
 scaggs	118438
@@ -239754,6 +239944,7 @@ selek	290052
 seleka	152132
 selektah	252509
 selen	191926
+selen-	999999
 selena	20376
 selena's	84488
 selene	50480
@@ -240588,11 +240779,13 @@ sepsis	27697
 sept	3877
 septa	40273
 septa's	275782
+septa-	999999
 septage	204212
 septal	60442
 septarian	222759
 septate	135011
 septem	93771
+septem-	999999
 septemb	268898
 september	709
 september's	64013
@@ -240604,6 +240797,7 @@ septentrionale	255700
 septentrionalis	201666
 septet	117053
 septi	243081
+septi-	999999
 septic	21480
 septicaemia	77001
 septicemia	94846
@@ -240615,11 +240809,13 @@ septimius	93772
 septimo	290062
 septimus	68555
 septo	293722
+septo-	999999
 septon	102904
 septons	290063
 septoplasty	237130
 septoria	201667
 septs	169614
+septua-	999999
 septuagenarian	109147
 septuagenarians	249307
 septuagesima	268899
@@ -241436,6 +241632,7 @@ sewri	255708
 sews	73542
 sex	588
 sex's	182689
+sexa-	999999
 sexagenarian	194336
 sexagesimal	199156
 sexaholics	286335
@@ -243692,6 +243889,7 @@ shioya	265587
 shiozaki	152157
 shiozawa	265588
 ship	1210
+ship tracks	999999
 ship's	13617
 shipboard	52228
 shipborne	204248
@@ -244343,6 +244541,7 @@ shorrock	201696
 shorrocks	246254
 shors	252547
 short	453
+short dozen	999999
 short's	85488
 shortage	7989
 shortages	14612
@@ -245002,6 +245201,7 @@ shusuke	255757
 shuswap	119898
 shut	1684
 shut off	999999
+shut-eye	999999
 shuta	217305
 shutdown	12333
 shutdowns	47654
@@ -246928,6 +247128,7 @@ sister	1163
 sister's	12866
 sisterhood	29492
 sisterhoods	231428
+sisterlocks	999999
 sisterly	61834
 sisteron	265619
 sisters	3363
@@ -246945,6 +247146,7 @@ sisulu	98134
 sisyphean	121365
 sisyphus	63328
 sit	1309
+sit-upon	999999
 sita	35843
 sita's	150308
 sitagliptin	182729
@@ -248166,6 +248368,7 @@ sleepwalks	201721
 sleepwear	66261
 sleepwell	209391
 sleepy	11294
+sleepy sand	999999
 sleepy's	240203
 sleepyhead	94883
 sleepyheads	196822
@@ -248227,6 +248430,7 @@ sliced	13231
 slicer	49891
 slicers	119910
 slices	12155
+slicht	999999
 slichter	184874
 slicing	23494
 slick	10821
@@ -248835,6 +249039,7 @@ smeeth	206882
 smeeton	249401
 smeets	225651
 smeg	101681
+smeggy	999999
 smegma	117105
 smel	286436
 smell	3003
@@ -249428,6 +249633,7 @@ snitched	64764
 snitches	51647
 snitchin	156007
 snitching	56496
+snithy	999999
 snitker	175999
 snitsky	290165
 snitzel	265639
@@ -249539,6 +249745,7 @@ snover	225657
 snow	2166
 snow's	49897
 snowball	22339
+snowball opacity	999999
 snowball's	102932
 snowballed	67027
 snowballing	83554
@@ -250744,6 +250951,7 @@ somnambulism	163720
 somnambulist	136648
 somnath	77913
 somner	297520
+somni-	999999
 somnia	269020
 somniferum	214651
 somnium	165609
@@ -253661,6 +253869,7 @@ sproat	146809
 sprocket	46006
 sprockets	67048
 sprog	127205
+sprogget	999999
 sprogs	237251
 sproing	255853
 sproles	67830
@@ -256552,6 +256761,7 @@ stomachs	25047
 stomata	83576
 stomatal	88568
 stomatitis	95998
+stomato-	999999
 stomatology	212019
 stomp	20394
 stompa	252660
@@ -261523,6 +261733,7 @@ swayam	237326
 swayambhu	262501
 swayamsevak	92731
 swayback	262502
+swaybacked	999999
 swayed	21774
 swayin	279568
 swaying	25370
@@ -263270,6 +263481,7 @@ tail	3946
 tail end	999999
 tail's	131926
 taila	276054
+tailard	999999
 tailback	63362
 tailbacks	145103
 tailbone	80713
@@ -264360,6 +264572,7 @@ tanwar	187320
 tanweer	234460
 tanx	283030
 tany	146881
+tany-	999999
 tanya	17176
 tanya's	104218
 tanyard	269166
@@ -264990,6 +265203,7 @@ tatem	165707
 tatemae	279616
 tater	45487
 taters	79760
+taters in the mould	999999
 tates	91737
 tatewaki	286618
 tateyama	163800
@@ -265752,6 +265966,7 @@ tecnam	279631
 tecnica	135138
 tecnico	171858
 tecno	100581
+tecno-	999999
 tecnologia	111797
 tecnologico	279632
 tecnology	220179
@@ -266322,6 +266537,7 @@ telluride	45490
 tellurides	269192
 tellurite	265810
 tellurium	75348
+telluro-	999999
 tellus	76213
 telly	21779
 telly's	265811
@@ -266873,6 +267089,7 @@ tequila's	237369
 tequilas	105457
 tequilla	222970
 ter	20122
+ter-	999999
 tera	38930
 tera's	279641
 terabit	182883
@@ -266971,6 +267188,7 @@ terezin	113104
 terezinha	259198
 terezín	228731
 terf	103010
+terf bangs	999999
 terfel	128831
 terfs	113105
 terga	301458
@@ -267302,6 +267520,7 @@ tessai	276101
 tessalit	262583
 tessanne	139961
 tessar	225820
+tessara-	999999
 tesselation	290375
 tessellate	171871
 tessellated	122873
@@ -267420,6 +267639,7 @@ tetouan	199377
 tetovo	246479
 tetra	39353
 tetra's	294069
+tetra-	999999
 tetrabenazine	286647
 tetrachloride	90760
 tetrachloroethylene	207033
@@ -267900,6 +268120,7 @@ thass	222981
 thassos	262585
 that	10
 that is to say	999999
+that there	999999
 that'a	180664
 that'd	10180
 that'll	7424
@@ -268550,6 +268771,7 @@ they'r	139970
 they're	309
 they's	145134
 they've	1748
+they-uns	999999
 theya	294094
 theyare	143412
 theydon	240380
@@ -268670,6 +268892,7 @@ thigns	252788
 thigpen	104236
 thigs	196990
 thii	283078
+thiick	999999
 thiis	158030
 thijs	113110
 thijssen	169780
@@ -268836,6 +269059,7 @@ thiruvananthapuram	65562
 thiry	122883
 thirza	265832
 this	15
+this here	999999
 this'd	114453
 this'll	31857
 this's	73617
@@ -271615,6 +271839,7 @@ tolworth	146934
 toly	265867
 tolzien	150454
 tom	1530
+tom mix	999999
 tom's	21511
 toma	47147
 toma's	301512
@@ -273359,6 +273584,7 @@ traditio	154241
 tradition	2950
 tradition's	159998
 traditional	1494
+traditional birth attendant	999999
 traditionalism	62655
 traditionalist	38120
 traditionalists	44401
@@ -274103,6 +274329,7 @@ trapezoid	66337
 trapezoidal	62658
 trapezoids	158065
 traphagen	246563
+traphole	999999
 trapiche	214840
 trapido	290456
 trapline	269273
@@ -274727,6 +274954,7 @@ trezza	225897
 trhe	297802
 tri	10840
 tri's	165780
+tri-	999999
 tria	68637
 triable	138359
 triabunna	249688
@@ -275929,6 +276157,7 @@ trungpa	122926
 trunk	6672
 trunk's	178432
 trunked	125849
+trunkhose	999999
 trunki	234580
 trunking	87630
 trunkless	283143
@@ -277270,6 +277499,7 @@ tutta	165803
 tutte	78884
 tutted	148677
 tutti	42265
+tutti quanti	999999
 tutting	100620
 tuttle	29536
 tuttle's	150486
@@ -277479,6 +277709,7 @@ twersky	140014
 twewy	256100
 twi	55332
 twi'lek	169838
+twi-	999999
 twic	132001
 twice	1495
 twice's	138377
@@ -279090,6 +279321,7 @@ umwelt	135215
 un	2345
 un'goro	265951
 un's	34266
+un-	999999
 una	15878
 una's	192224
 unabashed	45506
@@ -280604,6 +280836,7 @@ unhurt	49957
 unhygienic	57901
 uni	11177
 uni's	89703
+uni-	999999
 unia	124403
 uniacke	174104
 unian	194652
@@ -280913,6 +281146,7 @@ univerity	269358
 univers	68649
 universa	237514
 universal	3012
+universal solvent	999999
 universal's	61917
 universale	148690
 universalis	74526
@@ -283138,6 +283372,7 @@ utawarerumono	252924
 utb	143494
 utc	11009
 utca	135232
+utchy	999999
 utcs	259372
 utd	28456
 utd's	148703
@@ -285197,6 +285432,7 @@ vells	294294
 vellucci	301663
 vellum	48288
 vellus	207172
+vellus hair	999999
 velly	204581
 velma	44428
 velma's	223140
@@ -286007,6 +286243,7 @@ vertical	5504
 verticale	286857
 verticality	95000
 vertically	15454
+vertically challenged	999999
 verticals	54126
 vertices	29549
 verticillata	176251
@@ -287376,6 +287613,7 @@ virgos	120069
 viri	136857
 viriathus	286875
 viribus	217665
+virid	999999
 viridans	214946
 viride	176259
 viridescens	272797
@@ -291306,6 +291544,7 @@ we'r	114576
 we're	379
 we's	138460
 we've	942
+we-uns	999999
 wea	44436
 weaboo	207229
 wead	150573
@@ -292974,6 +293213,7 @@ whatsover	185211
 whatsup	169929
 whatt	172044
 whatta	85638
+whatten	999999
 whatthe	189953
 whatthefuck	162057
 whatthehell	249886
@@ -293716,6 +293956,7 @@ whopper	40346
 whoppers	76294
 whopping	21257
 whore	8639
+whore mouth	999999
 whore's	135287
 whored	138470
 whoredom	163984
@@ -296953,6 +297194,7 @@ wrongfulness	148782
 wrongheaded	105585
 wronging	152499
 wrongly	15458
+wrongminded	999999
 wrongness	77159
 wrongo	301819
 wrongs	18640
@@ -297079,6 +297321,7 @@ wulong	194773
 wulstan	294433
 wum	243642
 wumbo	138489
+wumman	999999
 wump	259547
 wumpa	283374
 wumpus	253066
@@ -297400,6 +297643,7 @@ xanthia	215039
 xanthine	117309
 xanthippe	226118
 xanthium	202117
+xantho-	999999
 xanthomonas	141824
 xanthophyll	266166
 xanthos	212386
@@ -297919,6 +298163,7 @@ xyloto	167985
 xylulose	301832
 xyy	147082
 xzibit	90865
+y'all	999999
 y'know	20995
 y's	65634
 y'see	140115
@@ -298477,6 +298722,7 @@ yarrow	49424
 yarrow's	301839
 yarrr	272930
 yars	187597
+yarth	999999
 yaru	240690
 yarwood	141829
 yas	38978
@@ -299002,6 +299248,7 @@ yersel	204690
 yerself	99492
 yersin	237695
 yersinia	85655
+yerth	999999
 yertle	215060
 yerushalayim	165949
 yerushalmi	133705
@@ -299717,6 +299964,10 @@ yotsuba	129008
 yotsuya	194793
 you	11
 you all	5
+you gals	999999
+you guys	999999
+you lot	999999
+you man	999999
 you'd	1534
 you'e	147102
 you'l	127429
@@ -299727,6 +299978,7 @@ you's	39895
 you'se	269567
 you'v	226147
 you've	748
+you-uns	999999
 youa	147103
 youand	240703
 youare	125992
@@ -299828,6 +300080,11 @@ younès	259577
 youp	290760
 youporn	72873
 your	31
+your ass	999999
+your boy	999999
+your girl	999999
+your grace	999999
+your honor	999999
 your're	90872
 yourcenar	237706
 yourdon	246829
@@ -299837,6 +300094,7 @@ yourn	223299
 yourname	168001
 yourr	217762
 yours	1794
+yours trulies	999999
 yourse	202139
 yoursef	298125
 yoursel	172089
@@ -302522,6 +302780,7 @@ zyxel	276500
 zyzz	231975
 zzyzx	194816
 zzzquil	290805
+zzzs	999999
 zzzzz	165975
 zzzzzz	192404
 zzzzzzz	212442
@@ -302757,3 +303016,12 @@ zürich	49433
 žižkov	283444
 și	231977
 ḥadīth	204723
+⠐⠅	999999
+⠐⠋	999999
+⠐⠍	999999
+⠐⠕	999999
+⠐⠙	999999
+⠐⠝	999999
+⠐⠱	999999
+⠛⠙	999999
+⠸⠍	999999

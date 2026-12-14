@@ -92,6 +92,7 @@ achilles	25403
 achmad	9619
 aci	20144
 acid	11207
+acil	999999
 acne	17096
 acoustic	23886
 acp	21788
@@ -353,6 +354,7 @@ ajay	16624
 aje	21254
 ajeng	15300
 aji	4538
+ajib	999999
 ajo	29288
 ajudan	23890
 ajukan	7275
@@ -372,6 +374,7 @@ akan	13
 akang	27800
 akankah	5858
 akar	2766
+akar kata	999999
 akari	28925
 akarnya	12830
 akashi	22077
@@ -492,6 +495,7 @@ alasannya	1808
 alasanya	26071
 alaska	9325
 alat	563
+alat pendengar	999999
 alatnya	18348
 alay	17337
 alba	14024
@@ -667,6 +671,7 @@ amatlah	27473
 amazing	9479
 ambang	6839
 ambar	24214
+ambara	999999
 ambarawa	22381
 ambassador	15930
 amber	9622
@@ -753,6 +758,7 @@ an	589
 ana	4290
 anai	29290
 anak	55
+anak-anak	999999
 anakan	18843
 anakku	5214
 anakmu	6840
@@ -781,6 +787,7 @@ ancam	23897
 ancaman	1744
 ancelotti	17872
 anchor	22084
+ancoa	999999
 ancol	9326
 and	575
 anda	21
@@ -988,6 +995,7 @@ aoa	21803
 aoi	19883
 aoki	26771
 aorta	25410
+aos	999999
 ap	7409
 apa	27
 apaan	1221
@@ -1201,6 +1209,7 @@ asad	28936
 asah	19629
 asahan	16635
 asahi	29296
+asak	999999
 asal	421
 asalan	20990
 asalkan	4179
@@ -1428,6 +1437,7 @@ awalnya	779
 awam	7063
 awan	2938
 awang	17347
+awang-awang	999999
 award	5861
 awards	7509
 aware	26086
@@ -1455,6 +1465,7 @@ ayam	1008
 ayamnya	13432
 ayan	25753
 ayana	19105
+ayanda	999999
 ayang	28573
 ayat	968
 aye	14030
@@ -1532,6 +1543,7 @@ badar	20991
 badge	22683
 badminton	9483
 baduga	29677
+baduk	999999
 badung	9484
 badut	6842
 baduy	22684
@@ -1618,6 +1630,7 @@ baju	762
 bajuku	26446
 bajunya	6844
 bak	3734
+bak mana	999999
 baka	13028
 bakal	811
 bakalan	4226
@@ -1683,6 +1696,7 @@ balok	7286
 balon	4769
 balotelli	20157
 baltimore	14647
+balung	999999
 baluran	28940
 balutan	20427
 bam	10384
@@ -1791,6 +1805,7 @@ bapak	922
 bapakku	27489
 bapakmu	28579
 bapaknya	8946
+bapang	999999
 bapanya	27131
 baper	15718
 bappeda	20700
@@ -1798,6 +1813,7 @@ bappenas	14257
 baptis	17348
 baptisan	28941
 baptiste	25128
+bapuk	999999
 baqarah	12644
 bar	2353
 bara	5216
@@ -2530,6 +2546,7 @@ berhutang	10915
 beri	1129
 beribadah	6191
 beribu	9492
+berida	999999
 berikan	530
 berikanlah	11580
 beriklan	18367
@@ -3861,6 +3878,7 @@ bulunya	12112
 bulus	12851
 bulutangkis	9782
 bum	14050
+bumantara	999999
 bumblebee	23319
 bumbu	3436
 bumbung	25775
@@ -3917,6 +3935,7 @@ burhan	16656
 burhanuddin	27150
 buritan	19388
 burke	14052
+burloka	999999
 burma	15124
 burn	16183
 burning	19906
@@ -3949,6 +3968,7 @@ busur	6413
 busway	17903
 but	3893
 buta	2358
+butala	999999
 butch	22702
 butet	21536
 butik	15741
@@ -3962,6 +3982,7 @@ butterfly	14899
 button	13048
 butuh	284
 butuhkan	1782
+butut	999999
 buu	20179
 buwono	25777
 buy	11945
@@ -4037,6 +4058,7 @@ cakrawala	11078
 cakung	18631
 cakupan	8533
 cal	13841
+calak	999999
 caleb	25778
 caleg	8534
 calendar	23003
@@ -4205,6 +4227,7 @@ cathy	18382
 cats	26799
 catu	23938
 catur	5872
+catur-	999999
 catwalk	29708
 cause	14053
 cavani	27154
@@ -4220,6 +4243,7 @@ ce	9783
 cece	22703
 cecep	26112
 cecil	17122
+cecongor	999999
 cedar	22415
 cedera	2118
 cederanya	25444
@@ -4264,6 +4288,7 @@ cemilan	7771
 cemoohan	29325
 cempaka	12854
 cen	27855
+cendala	999999
 cendana	14902
 cendawan	29711
 cendekia	27512
@@ -5151,6 +5176,7 @@ darwis	26127
 daryl	29727
 das	14278
 dasa	22431
+dasa-	999999
 dasar	320
 dasarnya	2392
 dasawarsa	23014
@@ -7289,6 +7315,7 @@ dukung	5493
 dukungan	1081
 dukungannya	9229
 dul	22734
+duli	999999
 dulu	181
 duluan	2055
 dulunya	2628
@@ -7950,6 +7977,7 @@ faktual	23979
 faktur	28662
 fakultas	1681
 falah	24894
+falak	999999
 falcao	23980
 falcon	11966
 fall	11252
@@ -9039,6 +9067,7 @@ gothic	15987
 gotik	13881
 gotong	9359
 gotta	29028
+gotun	999999
 gould	26180
 governance	16702
 government	17938
@@ -10344,6 +10373,7 @@ indramayu	7316
 indrawati	29806
 indri	16712
 indro	19450
+indu	999999
 induk	3174
 induknya	12147
 induksi	14723
@@ -10901,6 +10931,7 @@ janken	28321
 jannah	16962
 jantan	3617
 jantung	1234
+jantung hati	999999
 jantungku	9369
 jantungmu	29814
 jantungnya	12899
@@ -11774,6 +11805,7 @@ katun	10967
 katup	8574
 katy	12316
 kau	91
+kau-	999999
 kaulah	10286
 kaum	1057
 kauman	29405
@@ -11787,6 +11819,7 @@ kavling	29406
 kawa	28334
 kawah	6004
 kawaii	29818
+kawak	999999
 kawakan	24632
 kawal	15371
 kawan	863
@@ -13038,6 +13071,7 @@ kimono	19462
 kin	15791
 kinabalu	21363
 kinal	24027
+kinantan	999999
 kincir	14118
 kinclong	20259
 kind	11994
@@ -13615,6 +13649,7 @@ ksatria	5423
 ksi	26583
 kta	12526
 ku	192
+ku-	999999
 kua	13109
 kuadran	22508
 kuadrat	19203
@@ -13706,6 +13741,7 @@ kujadikan	25554
 kujaga	26230
 kujalani	24037
 kujual	22819
+kujur	999999
 kuk	27275
 kukar	11816
 kukatakan	12911
@@ -18918,6 +18954,7 @@ navigasi	7010
 navigator	19782
 navy	11311
 nawa	26633
+nawa-	999999
 nawacita	26976
 nawawi	15220
 nay	28410
@@ -19042,6 +19079,7 @@ ngambek	23164
 ngambil	16306
 ngamuk	29501
 ngan	19258
+ngana	999999
 nganggur	23782
 nganjuk	11007
 ngantri	27666
@@ -19425,6 +19463,7 @@ oda	21417
 odd	20587
 ode	24404
 oded	29507
+odeng	999999
 odessa	20875
 odin	20319
 odol	27332
@@ -20237,6 +20276,7 @@ pavilion	27343
 paviliun	18762
 paw	17264
 pawai	9567
+pawaka	999999
 pawan	29517
 pawang	21708
 pax	25011
@@ -20293,6 +20333,7 @@ pede	14795
 pedes	27687
 pedesaan	5635
 pedih	11506
+pedis	999999
 pedoman	5720
 pedro	8753
 pedrosa	14577
@@ -20339,6 +20380,7 @@ pekerjanya	22279
 pekerti	14796
 peking	26304
 pekon	23498
+peksi	999999
 pel	17777
 pela	28805
 pelabuhan	2339
@@ -20997,6 +21039,7 @@ pengarang	9722
 pengaruh	1505
 pengaruhi	20607
 pengaruhnya	7825
+pengasal	999999
 pengasih	14400
 pengasingan	12382
 pengasuh	7959
@@ -22884,11 +22927,14 @@ pure	11699
 puri	10673
 purn	20077
 purna	16808
+purna-	999999
 purnama	5196
 purnawirawan	23203
 purnomo	16334
 purple	17280
 purpose	26335
+purwa	999999
+purwa-	999999
 purwakarta	4933
 purwanto	19813
 purwarupa	24748
@@ -23019,6 +23065,7 @@ radiasi	4265
 radiator	18531
 radikal	3406
 radikalisme	12579
+radiks	999999
 radio	1453
 radioaktif	12580
 radionya	29957
@@ -25333,6 +25380,7 @@ setelan	8098
 setempat	1772
 setengah	967
 setengahnya	11341
+seter	999999
 seterusnya	3593
 setetes	14608
 seth	11889
@@ -25541,6 +25589,7 @@ shutter	23556
 shuttle	19837
 shy	18069
 si	253
+si jago merah	999999
 sia	1144
 siaan	26011
 siaga	5289
@@ -26712,6 +26761,7 @@ syair	7976
 syaitan	22936
 syal	15492
 syam	14619
+syamsi	999999
 syamsuddin	18565
 syamsudin	26379
 syamsul	17068
@@ -26958,6 +27008,7 @@ tanamkan	17556
 tancap	18080
 tancredi	30007
 tanda	495
+tanda bintang	999999
 tandai	15073
 tandang	9052
 tandanya	7158
@@ -27377,6 +27428,7 @@ tepercaya	19853
 tepi	2874
 tepian	12075
 tepinya	28516
+tepu	999999
 tepuk	6499
 tepukan	27433
 tepung	4853
@@ -29752,6 +29804,7 @@ worth	12825
 would	13606
 wow	1775
 wrap	29652
+wreda	999999
 wright	14020
 write	20679
 writer	17092
@@ -29802,6 +29855,7 @@ yaaa	12254
 yaah	15509
 yach	23880
 yacht	23881
+yad	999999
 yadi	23273
 yag	14639
 yagami	23274

@@ -1,0 +1,108 @@
+# -*- coding: utf-8 -*-
+"""BANGUN 01-kata [daftar KATA LENGKAP] dari SEMUA sumber kosakata:
+  1) inventaris korpus [05 — sudah memuat kaikki headword + bank]
+  2) daftar kata kamus resmi [laboratorium/sumber/kata-*.txt]
+  3) kata dari aliran kandidat [03/mesin padanan-kandidat & omw & online]
+  4) kata dari KORPUS-PARALEL sisi sumber [token spasi: latin/cyrilik —
+     bahasa tanpa spasi sudah tercakup kaikki/inventaris]
+  5) kata dari 02-kalimat [sama aturannya]
+Anti-dobel [nkey] · frek: min antara sumber · cap 49.999/bagian · idempoten
+[tulis ulang penuh tiap jalan]. Keluar: kamus/01-kata/<lang>-N.md."""
+import io, os, re, json, glob, unicodedata
+R = "C:/Users/STAR Corps/Documents/frasa"
+def nkey(w):
+    w = unicodedata.normalize("NFKD", w.strip().lower())
+    w = "".join(c for c in w if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFC", w))
+ROW = re.compile(r"^\| \d+ \| ([^|]+) \| (\d+) \|$")
+KODE = {"burmese":"my","chinese":"zh","english":"en","indonesian":"id","japanese":"ja",
+        "khmer":"km","korean":"ko","lao":"lo","malay":"ms","russian":"ru","tagalog":"tl",
+        "tetum":"tet","thai":"th","vietnamese":"vi"}
+SPASI = {"english","indonesian","malay","tagalog","vietnamese","tetum","russian"}
+DICT = {"thai": "kata-thai-orst.txt", "malay": "kata-malay-prpm.txt",
+        "tagalog": "kata-tagalog-kwf.txt", "khmer": "kata-khmer-sealang.txt",
+        "lao": "kata-lao-sealang.txt", "tetum": "kata-tetum-sealang.txt",
+        "burmese": "kata-burmese-sealang.txt", "vietnamese": "kata-vietnamese-sealang.txt",
+        "japanese": "kata-japanese-kotobank.txt", "korean": "kata-korean-nikl.txt",
+        "russian": "kata-russian-gramota.txt", "english": "kata-english-standard.txt",
+        "chinese": "kata-chinese-zdic.txt", "indonesian": "kata-kbbi.txt"}
+KATA_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
+
+tot_semua = 0
+for nama, kode in KODE.items():
+    kata = {}
+    def tambah(w, fr):
+        w = w.strip()
+        if not w or len(w) < 1 or not any(c.isalnum() for c in w):
+            return
+        if w.startswith("-"):
+            return
+        k = nkey(w)
+        try: fr = int(fr)
+        except Exception: fr = 999999
+        if k not in kata or fr < kata[k][1]:
+            kata[k] = (w, fr)
+    # 1) inventaris
+    p = os.path.join(R, "kamus", "05-perluasan-frekuensi", "inventaris-%s.txt" % nama)
+    if os.path.isfile(p):
+        for ln in io.open(p, encoding="utf-8", errors="ignore"):
+            if ln.strip():
+                w, _, fr = ln.rstrip("\n").rpartition("\t")
+                tambah(w, fr if fr.isdigit() else 999999)
+    # 2) kamus resmi
+    f = DICT.get(nama)
+    if f and os.path.isfile(os.path.join(R, "laboratorium", "sumber", f)):
+        for ln in io.open(os.path.join(R, "laboratorium", "sumber", f), encoding="utf-8", errors="ignore"):
+            tambah(ln.strip(), 999999)
+    # 2b) KBBI VI khusus indonesian [sumber JSON, bukan file kata]
+    if nama == "indonesian":
+        pj = os.path.join(R, "laboratorium", "sumber", "kbbi", "kbbi_v6_data.json")
+        if os.path.isfile(pj):
+            for e in json.load(io.open(pj, encoding="utf-8")):
+                kand = [e.get("kata", "")]
+                for tt in ("turunan", "varian", "dasar"):
+                    v = e.get(tt) or []
+                    if isinstance(v, list):
+                        kand += v
+                for w in kand:
+                    tambah(w, 999999)
+    # 3) kandidat kata
+    for pat in ("padanan-kandidat-%s-*" % nama, "omw-%s-*" % nama, "kandidat-online-%s-*" % nama):
+        for g in glob.glob(os.path.join(R, "kamus", "03-arti-dan-bukti", "mesin", pat + ".jsonl")):
+            for ln in io.open(g, encoding="utf-8", errors="ignore"):
+                try: tambah(json.loads(ln).get("kata", ""), 999999)
+                except Exception: pass
+    # 4) korpus-paralel sisi sumber [bahasa spasi]
+    if nama in SPASI:
+        for g in glob.glob(os.path.join(R, "laboratorium", "korpus-paralel", "%s.jsonl" % kode)):
+            for ln in io.open(g, encoding="utf-8", errors="ignore"):
+                try: s = json.loads(ln).get("s", "")
+                except Exception: continue
+                for w in KATA_RE.findall(s):
+                    tambah(w, 999999)
+        # 5) 02-kalimat
+        p2 = os.path.join(R, "kamus", "02-kalimat", "%s.md" % nama)
+        if os.path.isfile(p2):
+            for ln in io.open(p2, encoding="utf-8", errors="ignore"):
+                m = ROW.match(ln)
+                if m:
+                    for w in KATA_RE.findall(m.group(1)):
+                        tambah(w, 999999)
+    rows = sorted(kata.values(), key=lambda x: (x[1], nkey(x[0])))
+    p01 = os.path.join(R, "kamus", "01-kata")
+    for g in [g for g in os.listdir(p01) if re.fullmatch(re.escape(nama) + r"-\d+\.md", g)]:
+        os.remove(os.path.join(p01, g))
+    nf = 0
+    for i in range(0, len(rows), 49999):
+        nf += 1
+        out = ["# %s — daftar KATA LENGKAP, bagian %d" % (nama, nf), "",
+               "> Format `| № | Kata | Frek |` · 999999 = belum terhitung korpus.",
+               "> Sumber: inventaris korpus + kamus resmi + aliran kandidat + teks",
+               "> korpus-paralel [bahasa spasi] — lihat laboratorium/sumber/README.md.",
+               "", "| № | Kata | Frek |", "|---|---|---|"]
+        for j, (w, fr) in enumerate(rows[i:i+49999], i + 1):
+            out.append("| %d | %s | %d |" % (j, w, fr))
+        io.open(os.path.join(p01, "%s-%d.md" % (nama, nf)), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
+    tot_semua += len(rows)
+    print("%-10s %9d kata [%d bagian]" % (nama, len(rows), nf))
+print("TOTAL:", tot_semua)
