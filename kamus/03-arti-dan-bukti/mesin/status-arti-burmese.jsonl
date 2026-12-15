@@ -111,7 +111,7 @@
 {"kata": "ကမ", "frek": 1, "status": "ada-kandidat"}
 {"kata": "ခဏ", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "ခဏစ", "frek": 1, "status": "kosong"}
-{"kata": "ခန", "frek": 1, "status": "ada-kandidat"}
+{"kata": "ခန", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "ခရစ", "frek": 1, "status": "ada-kandidat"}
 {"kata": "ဂ", "frek": 1, "status": "ada-kandidat"}
 {"kata": "ဂရ", "frek": 1, "status": "ada-kandidat"}
@@ -894,7 +894,7 @@
 {"kata": "ကျော်စွာ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ကျောပိုးအိတ်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ကျောရိုး", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ကျေး", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ကျေး", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ကျေးဇူး", "frek": 999999, "status": "kosong"}
 {"kata": "ကျေးဇူးကန်း", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ကျေးဇူးတင်", "frek": 999999, "status": "kosong"}
@@ -1081,7 +1081,7 @@
 {"kata": "ခံတပ်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ခံတောင်း", "frek": 999999, "status": "kosong"}
 {"kata": "ခိုဒါ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ခုန်ချ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ခုန်ချ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ခုနစ်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ခုနစ်လ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ခန္တီ", "frek": 999999, "status": "ada-kandidat"}
@@ -2190,7 +2190,7 @@
 {"kata": "ဇေယျာပူရ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဇော်ဂျီ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဇောင်းပေး", "frek": 999999, "status": "kosong"}
-{"kata": "ဇီး", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ဇီး", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဇီးလျှော", "frek": 999999, "status": "kosong"}
 {"kata": "ဇီးသီး", "frek": 999999, "status": "kosong"}
 {"kata": "ဈ", "frek": 999999, "status": "kosong"}
@@ -3202,7 +3202,7 @@
 {"kata": "နားတောင်း", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "နားထင်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "နားထွင်း", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "နားထောင်", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "နားထောင်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "နွားထီး", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "နွားနို့", "frek": 999999, "status": "kosong"}
 {"kata": "နွားနို့ခေါက်ဆွဲ", "frek": 999999, "status": "ada-kandidat"}
@@ -4286,7 +4286,7 @@
 {"kata": "ဘေးဘယာ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဘေးမ", "frek": 999999, "status": "kosong"}
 {"kata": "ဘေးမဲ့ပေး", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ဘိုး", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ဘိုး", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဘီးကျဲ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဘူးဆို့", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဘိုးဘိုး", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -4330,7 +4330,7 @@
 {"kata": "မင်္ဂလာစကား", "frek": 999999, "status": "kosong"}
 {"kata": "မင်္ဂလာဆွမ်း", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "မင်္ဂလာဆောင်", "frek": 999999, "status": "kosong"}
-{"kata": "မင်္ဂလာပါ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "မင်္ဂလာပါ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "မင်္ဂလာရှိ", "frek": 999999, "status": "kosong"}
 {"kata": "မင်္ဂလာဦး", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "မင့်စ်", "frek": 999999, "status": "kosong"}
@@ -4597,7 +4597,7 @@
 {"kata": "မအလ", "frek": 999999, "status": "kosong"}
 {"kata": "မအူလက်တံရှည်", "frek": 999999, "status": "kosong"}
 {"kata": "မအေလိုး", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "မာ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "မာ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "မာကျောက်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "မွာချီး", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "မာစကတ်", "frek": 999999, "status": "ada-kandidat"}
@@ -6545,7 +6545,7 @@
 {"kata": "ဟင်္သာတ", "frek": 999999, "status": "kosong"}
 {"kata": "ဟင်္သာတာရာ", "frek": 999999, "status": "kosong"}
 {"kata": "ဟင့်အင်း", "frek": 999999, "status": "kosong"}
-{"kata": "ဟင်း", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ဟင်း", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဟင်းခတ်", "frek": 999999, "status": "kosong"}
 {"kata": "ဟင်းခါး", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဟင်းချို", "frek": 999999, "status": "ada-kandidat"}

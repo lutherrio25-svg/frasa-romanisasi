@@ -30,7 +30,7 @@
 {"kata": "nebee", "frek": 1, "status": "kosong"}
 {"kata": "ó", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "orang", "frek": 1, "status": "kosong"}
-{"kata": "parabens", "frek": 1, "status": "kosong"}
+{"kata": "parabens", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "perlu", "frek": 1, "status": "kosong"}
 {"kata": "punya", "frek": 1, "status": "kosong"}
 {"kata": "rahun", "frek": 1, "status": "kosong"}
@@ -76,7 +76,7 @@
 {"kata": "mai", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "nain", "frek": 2, "status": "kosong"}
 {"kata": "nee", "frek": 2, "status": "TERVERIFIKASI"}
-{"kata": "nen", "frek": 2, "status": "kosong"}
+{"kata": "nen", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "osan", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "pagi", "frek": 2, "status": "kosong"}
 {"kata": "sepatu", "frek": 2, "status": "kosong"}
@@ -87,16 +87,16 @@
 {"kata": "tolu", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "ualu", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "apakah", "frek": 3, "status": "kosong"}
-{"kata": "hau", "frek": 3, "status": "kosong"}
+{"kata": "hau", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "hodi", "frek": 3, "status": "kosong"}
 {"kata": "kamu", "frek": 3, "status": "kosong"}
-{"kata": "koalia", "frek": 3, "status": "kosong"}
+{"kata": "koalia", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "lima", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "maka", "frek": 3, "status": "kosong"}
 {"kata": "nia", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "oan", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "paham", "frek": 3, "status": "kosong"}
-{"kata": "presija", "frek": 3, "status": "kosong"}
+{"kata": "presija", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "selamat", "frek": 3, "status": "kosong"}
 {"kata": "ak", "frek": 4, "status": "kosong"}
 {"kata": "betty", "frek": 4, "status": "kosong"}
@@ -122,7 +122,7 @@
 {"kata": "di", "frek": 8, "status": "kosong"}
 {"kata": "ida", "frek": 8, "status": "TERVERIFIKASI"}
 {"kata": "ida ne'ebá", "frek": 8, "status": "TERVERIFIKASI"}
-{"kata": "lae", "frek": 8, "status": "kosong"}
+{"kata": "lae", "frek": 8, "status": "TERVERIFIKASI"}
 {"kata": "iha ne'e", "frek": 9, "status": "TERVERIFIKASI"}
 {"kata": "iha ne'ebá", "frek": 10, "status": "TERVERIFIKASI"}
 {"kata": "iha", "frek": 11, "status": "TERVERIFIKASI"}
@@ -136,7 +136,7 @@
 {"kata": "barak", "frek": 18, "status": "TERVERIFIKASI"}
 {"kata": "balu", "frek": 19, "status": "TERVERIFIKASI"}
 {"kata": "uitoan de'it", "frek": 20, "status": "TERVERIFIKASI"}
-{"kata": "ha", "frek": 21, "status": "kosong"}
+{"kata": "ha", "frek": 21, "status": "TERVERIFIKASI"}
 {"kata": "seluk", "frek": 21, "status": "TERVERIFIKASI"}
 {"kata": "u", "frek": 21, "status": "kosong"}
 {"kata": "haat", "frek": 25, "status": "TERVERIFIKASI"}

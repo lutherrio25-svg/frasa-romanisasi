@@ -369,7 +369,6 @@
 {"kata": "con mèo dưới gầm", "frasa": "con mèo dưới gầm", "padanan": ["kucing di bawah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13600526", "rid": "5264575", "jarak": 2}}
 {"kata": "con mèo trắng", "frasa": "con mèo trắng", "padanan": ["mempunyai kucing putih"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11141800", "rid": "2767390", "jarak": 2}}
 {"kata": "con mọt", "frasa": "con mọt", "padanan": ["kutu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8968029", "rid": "5881918", "jarak": 2}}
-{"kata": "con một", "frasa": "con một", "padanan": ["anak satu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9441239", "rid": "11227569", "jarak": 2}}
 {"kata": "con rùa", "frasa": "con rùa", "padanan": ["kura kura"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5561496", "rid": "5355136", "jarak": 2}}
 {"kata": "con đường dài", "frasa": "con đường dài", "padanan": ["jalannya panjang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "407107", "rid": "11326836", "jarak": 2}}
 {"kata": "con đường này", "frasa": "con đường này", "padanan": ["jalan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13710440", "rid": "13710480", "jarak": 2}}
@@ -988,7 +987,6 @@
 {"kata": "máu màu đỏ", "frasa": "máu màu đỏ", "padanan": ["darah itu merah", "darah berwarna merah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13598630", "rid": "10332234", "jarak": 2}}
 {"kata": "máu trên", "frasa": "máu trên", "padanan": ["darah di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4332928", "rid": "12108888", "jarak": 2}}
 {"kata": "máu trên lầu", "frasa": "máu trên lầu", "padanan": ["darah di lantai"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4332928", "rid": "12108888", "jarak": 2}}
-{"kata": "máu đỏ", "frasa": "máu đỏ", "padanan": ["darah berwarna merah", "darah itu merah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13598628", "rid": "10332235", "jarak": 2}}
 {"kata": "mãi mãi", "frasa": "mãi mãi", "padanan": ["hidup selamanya"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "11291151", "rid": "10008976", "jarak": 2}}
 {"kata": "mèo có", "frasa": "mèo có", "padanan": ["kucing"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6275274", "rid": "7062019", "jarak": 2}}
 {"kata": "mèo dưới", "frasa": "mèo dưới", "padanan": ["kucing di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13600526", "rid": "5264575", "jarak": 2}}
@@ -1571,7 +1569,6 @@
 {"kata": "tom cần", "frasa": "tom cần", "padanan": ["tom butuh"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13769734", "rid": "4445944", "jarak": 2}}
 {"kata": "tom cần nước", "frasa": "tom cần nước", "padanan": ["tom butuh air"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13769734", "rid": "4445944", "jarak": 2}}
 {"kata": "tom dạy", "frasa": "tom dạy", "padanan": ["tom mengajar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13334042", "rid": "11695230", "jarak": 2}}
-{"kata": "tom dậy", "frasa": "tom dậy", "padanan": ["tom sudah bangun"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13769851", "rid": "4245783", "jarak": 2}}
 {"kata": "tom dậy chưa", "frasa": "tom dậy chưa", "padanan": ["apakah tom sudah bangun"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13769851", "rid": "4245783", "jarak": 2}}
 {"kata": "tom ghét bỏ", "frasa": "tom ghét bỏ", "padanan": ["tom membenci"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13341022", "rid": "11723025", "jarak": 2}}
 {"kata": "tom ghét bỏ mary", "frasa": "tom ghét bỏ mary", "padanan": ["tom membenci mary"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13341022", "rid": "11723025", "jarak": 2}}
@@ -1628,7 +1625,6 @@
 {"kata": "tom đã không giữ", "frasa": "tom đã không giữ", "padanan": ["tom gagal menepati janjinya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1585627", "rid": "11572265", "jarak": 2}}
 {"kata": "tom đã mua", "frasa": "tom đã mua", "padanan": ["tom membeli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13666263", "rid": "13706699", "jarak": 2}}
 {"kata": "tom đã mua một", "frasa": "tom đã mua một", "padanan": ["tom membeli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13666263", "rid": "13706699", "jarak": 2}}
-{"kata": "tom đã múa", "frasa": "tom đã múa", "padanan": ["tom menari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13338432", "rid": "11922579", "jarak": 2}}
 {"kata": "tom đã ngất", "frasa": "tom đã ngất", "padanan": ["tom pingsan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13338441", "rid": "5868242", "jarak": 2}}
 {"kata": "tom đã ngất xỉu", "frasa": "tom đã ngất xỉu", "padanan": ["tom pingsan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13338441", "rid": "5868242", "jarak": 2}}
 {"kata": "tom đã ngủ", "frasa": "tom đã ngủ", "padanan": ["tom tidur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12618572", "rid": "12392673", "jarak": 2}}
@@ -1899,7 +1895,6 @@
 {"kata": "tôi thất", "frasa": "tôi thất", "padanan": ["kecewa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8947208", "rid": "7839421", "jarak": 2}}
 {"kata": "tôi thấy buồn", "frasa": "tôi thấy buồn", "padanan": ["sedih"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9011048", "rid": "7024395", "jarak": 2}}
 {"kata": "tôi thấy mệt", "frasa": "tôi thấy mệt", "padanan": ["lelah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13340716", "rid": "11427324", "jarak": 2}}
-{"kata": "tôi thật", "frasa": "tôi thật", "padanan": ["aku benar benar", "saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1550541", "rid": "4609982", "jarak": 2}}
 {"kata": "tôi thật sự", "frasa": "tôi thật sự", "padanan": ["aku benar benar", "saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1550541", "rid": "4609982", "jarak": 2}}
 {"kata": "tôi thật sự muốn", "frasa": "tôi thật sự muốn", "padanan": ["aku benar benar ingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1550541", "rid": "4609982", "jarak": 2}}
 {"kata": "tôi thật sự rất", "frasa": "tôi thật sự rất", "padanan": ["saya sangat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8839473", "rid": "5386702", "jarak": 2}}
@@ -1963,7 +1958,6 @@
 {"kata": "tôi đã bỏ", "frasa": "tôi đã bỏ", "padanan": ["menyerah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13640334", "rid": "11211337", "jarak": 2}}
 {"kata": "tôi đã cưới", "frasa": "tôi đã cưới", "padanan": ["saya sudah menikah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12557786", "rid": "12508394", "jarak": 2}}
 {"kata": "tôi đã cưới và", "frasa": "tôi đã cưới và", "padanan": ["saya sudah menikah dan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12557786", "rid": "12508394", "jarak": 2}}
-{"kata": "tôi đã cười", "frasa": "tôi đã cười", "padanan": ["aku tertawa", "saya tertawa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8981722", "rid": "11231206", "jarak": 2}}
 {"kata": "tôi đã cố gắng", "frasa": "tôi đã cố gắng", "padanan": ["aku berusaha"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8896225", "rid": "10732700", "jarak": 2}}
 {"kata": "tôi đã gần", "frasa": "tôi đã gần", "padanan": ["aku hampir"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12562884", "rid": "4321287", "jarak": 2}}
 {"kata": "tôi đã gặp", "frasa": "tôi đã gặp", "padanan": ["saya bertemu", "aku bertemu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8968516", "rid": "940023", "jarak": 2}}
@@ -2515,3 +2509,501 @@
 {"kata": "ở đây à", "frasa": "ở đây à", "padanan": ["ini tempat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5754904", "rid": "1033965", "jarak": 2}}
 {"kata": "ở đây được ba", "frasa": "ở đây được ba", "padanan": ["di sini selama tiga", "di sini tiga"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5175473", "rid": "10041373", "jarak": 2}}
 {"kata": "ở đó", "frasa": "ở đó", "padanan": ["di sana", "di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9015883", "rid": "5865092", "jarak": 2}}
+{"kata": "ai hiểu", "frasa": "ai hiểu", "padanan": ["ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anh có", "frasa": "anh có", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anh không", "frasa": "anh không", "padanan": ["inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anh ta", "frasa": "anh ta", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anh ấy không", "frasa": "anh ấy không", "padanan": ["tidak punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anh ấy là", "frasa": "anh ấy là", "padanan": ["seorang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anh ấy đã", "frasa": "anh ấy đã", "padanan": ["bunuh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bao giờ", "frasa": "bao giờ", "padanan": ["pernah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bao giờ là quá", "frasa": "bao giờ là quá", "padanan": ["untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "biết bơi", "frasa": "biết bơi", "padanan": ["bisa berenang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bài tập", "frasa": "bài tập", "padanan": ["pr yang", "pr yang harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bàn này", "frasa": "bàn này", "padanan": ["meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bây giờ", "frasa": "bây giờ", "padanan": ["sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bây giờ là", "frasa": "bây giờ là", "padanan": ["sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bé khỏe", "frasa": "bé khỏe", "padanan": ["melahirkan bayi", "melahirkan bayi yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bé khỏe mạnh", "frasa": "bé khỏe mạnh", "padanan": ["melahirkan bayi", "melahirkan bayi yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn có muốn", "frasa": "bạn có muốn", "padanan": ["apakah kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn khóc", "frasa": "bạn khóc", "padanan": ["kamu menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn không", "frasa": "bạn không", "padanan": ["kamu tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn là", "frasa": "bạn là", "padanan": ["ulang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn làm", "frasa": "bạn làm", "padanan": ["apa yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn làm gì", "frasa": "bạn làm gì", "padanan": ["apa yang kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn muốn", "frasa": "bạn muốn", "padanan": ["apa yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn nên", "frasa": "bạn nên", "padanan": ["harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn đang", "frasa": "bạn đang", "padanan": ["apa yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn đang nói", "frasa": "bạn đang nói", "padanan": ["kamu bicarakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bạn đã", "frasa": "bạn đã", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bất cứ màu", "frasa": "bất cứ màu", "padanan": ["pilih warna", "pilih warna yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bắt đầu", "frasa": "bắt đầu", "padanan": ["mulai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bắt đầu vào", "frasa": "bắt đầu vào", "padanan": ["dimulai pada", "dimulai pada bulan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bị đau", "frasa": "bị đau", "padanan": ["kepala"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bị đau đầu", "frasa": "bị đau đầu", "padanan": ["kepala"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bỏ thuốc", "frasa": "bỏ thuốc", "padanan": ["merokok"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bộ phim", "frasa": "bộ phim", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cao cấp", "frasa": "cao cấp", "padanan": ["mahal atas", "mahal atas dan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chuyến đi", "frasa": "chuyến đi", "padanan": ["tahan melakukan", "tahan melakukan perjalanan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chuyến đi dài", "frasa": "chuyến đi dài", "padanan": ["tahan melakukan", "tahan melakukan perjalanan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chuyện của", "frasa": "chuyện của", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chuyện của bạn", "frasa": "chuyện của bạn", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chào buổi", "frasa": "chào buổi", "padanan": ["selamat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chào mừng", "frasa": "chào mừng", "padanan": ["selamat datang", "selamat datang di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "châu mỹ", "frasa": "châu mỹ", "padanan": ["benua amerika"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "châu mỹ trước", "frasa": "châu mỹ trước", "padanan": ["benua amerika"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chú tôi", "frasa": "chú tôi", "padanan": ["pamanku membelikanku", "pamanku membelikanku buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chú tôi đã", "frasa": "chú tôi đã", "padanan": ["pamanku membelikanku", "pamanku membelikanku buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chú tôi đã mua", "frasa": "chú tôi đã mua", "padanan": ["pamanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chúc mừng", "frasa": "chúc mừng", "padanan": ["selamat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chúc mừng năm", "frasa": "chúc mừng năm", "padanan": ["selamat tahun", "selamat tahun baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chúc mừng năm mới", "frasa": "chúc mừng năm mới", "padanan": ["selamat tahun baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chúc mừng sinh", "frasa": "chúc mừng sinh", "padanan": ["selamat ulang", "selamat ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chảy máu", "frasa": "chảy máu", "padanan": ["kakinya berdarah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chắc là", "frasa": "chắc là", "padanan": ["yakin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chắc là không", "frasa": "chắc là không", "padanan": ["yakin tidak mau"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chắc là không muốn", "frasa": "chắc là không muốn", "padanan": ["yakin tidak mau tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chẳng có", "frasa": "chẳng có", "padanan": ["sekolah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chẳng có trường", "frasa": "chẳng có trường", "padanan": ["sekolah untuk belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chẳng có trường nào", "frasa": "chẳng có trường nào", "padanan": ["sekolah untuk belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chịu được", "frasa": "chịu được", "padanan": ["tahan melakukan", "tahan melakukan perjalanan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chọn bất", "frasa": "chọn bất", "padanan": ["pilih warna", "pilih warna yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chọn bất cứ", "frasa": "chọn bất cứ", "padanan": ["pilih warna", "pilih warna yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chỗ khác", "frasa": "chỗ khác", "padanan": ["singkirkan meja", "singkirkan meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chỗ khác đi", "frasa": "chỗ khác đi", "padanan": ["singkirkan meja", "singkirkan meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chờ ở", "frasa": "chờ ở", "padanan": ["menunggu di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "chờ ở đây", "frasa": "chờ ở đây", "padanan": ["menunggu di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "con chuột", "frasa": "con chuột", "padanan": ["tikus di", "tikus di bawah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cuối cùng", "frasa": "cuối cùng", "padanan": ["akhirnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "các bạn", "frasa": "các bạn", "padanan": ["apakah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cái bàn", "frasa": "cái bàn", "padanan": ["singkirkan meja", "singkirkan meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cái bàn này", "frasa": "cái bàn này", "padanan": ["singkirkan meja", "singkirkan meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cái hồ", "frasa": "cái hồ", "padanan": ["terindah yang", "terindah yang pernah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cái này", "frasa": "cái này", "padanan": ["itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cái đó", "frasa": "cái đó", "padanan": ["sangat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cám ơn", "frasa": "cám ơn", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cây vợt", "frasa": "cây vợt", "padanan": ["raket yang", "raket yang kau"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "còn đói", "frasa": "còn đói", "padanan": ["masih lapar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "còn đói không", "frasa": "còn đói không", "padanan": ["masih lapar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có chắc", "frasa": "có chắc", "padanan": ["yakin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có chắc là", "frasa": "có chắc là", "padanan": ["yakin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có chắc là không", "frasa": "có chắc là không", "padanan": ["yakin tidak mau"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có chịu", "frasa": "có chịu", "padanan": ["perjalanan jauh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có chịu được", "frasa": "có chịu được", "padanan": ["perjalanan jauh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có muốn", "frasa": "có muốn", "padanan": ["apakah kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có mấy cây", "frasa": "có mấy cây", "padanan": ["raket yang", "raket yang kau"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có một", "frasa": "có một", "padanan": ["punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có một con", "frasa": "có một con", "padanan": ["punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có nhiều", "frasa": "có nhiều", "padanan": ["pr"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có nhiều bài", "frasa": "có nhiều bài", "padanan": ["ada banyak", "ada banyak pr"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có nhiều bài tập", "frasa": "có nhiều bài tập", "padanan": ["pr yang harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có quen", "frasa": "có quen", "padanan": ["mengenal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có quen nhau", "frasa": "có quen nhau", "padanan": ["mengenal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có quen nhau không", "frasa": "có quen nhau không", "padanan": ["mengenal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có thể gọi", "frasa": "có thể gọi", "padanan": ["bisakah kau", "bisakah kau menelepon"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có trường", "frasa": "có trường", "padanan": ["belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có trường nào", "frasa": "có trường nào", "padanan": ["belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có xe", "frasa": "có xe", "padanan": ["sepeda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có xe đạp", "frasa": "có xe đạp", "padanan": ["sepeda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có yêu", "frasa": "có yêu", "padanan": ["kamu mencintaiku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có ô", "frasa": "có ô", "padanan": ["punya mobil"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có ô tô", "frasa": "có ô tô", "padanan": ["punya mobil"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có đói", "frasa": "có đói", "padanan": ["lapar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có ở nhà", "frasa": "có ở nhà", "padanan": ["rumah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "có ở nhà không", "frasa": "có ở nhà không", "padanan": ["rumah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cô ta", "frasa": "cô ta", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cô ấy có", "frasa": "cô ấy có", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cô ấy có chịu", "frasa": "cô ấy có chịu", "padanan": ["dia tahan melakukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cô ấy phải", "frasa": "cô ấy phải", "padanan": ["berhenti merokok"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cô ấy đã", "frasa": "cô ấy đã", "padanan": ["menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "công việc gì", "frasa": "công việc gì", "padanan": ["pekerjaan anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "công việc nếu", "frasa": "công việc nếu", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cẩn thận", "frasa": "cẩn thận", "padanan": ["hati hati"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "của ai", "frasa": "của ai", "padanan": ["punya siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "của tòa", "frasa": "của tòa", "padanan": ["pemilik gedung", "pemilik gedung ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "của tòa nhà", "frasa": "của tòa nhà", "padanan": ["pemilik gedung", "pemilik gedung ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "cứ màu", "frasa": "cứ màu", "padanan": ["pilih warna", "pilih warna yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "da của", "frasa": "da của", "padanan": ["pria lebih", "pria lebih berminyak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "dài không", "frasa": "dài không", "padanan": ["tahan melakukan", "tahan melakukan perjalanan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "dưới bàn", "frasa": "dưới bàn", "padanan": ["bawah meja"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "em bé", "frasa": "em bé", "padanan": ["melahirkan bayi", "melahirkan bayi yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "em bé khỏe", "frasa": "em bé khỏe", "padanan": ["melahirkan bayi", "melahirkan bayi yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ghét cà", "frasa": "ghét cà", "padanan": ["benci wortel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ghét cà rốt", "frasa": "ghét cà rốt", "padanan": ["benci wortel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "giúp đỡ", "frasa": "giúp đỡ", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "giúp đỡ của", "frasa": "giúp đỡ của", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "giới không", "frasa": "giới không", "padanan": ["tidak berputar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "giờ là quá", "frasa": "giờ là quá", "padanan": ["kata terlambat", "kata terlambat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "gì cả", "frasa": "gì cả", "padanan": ["apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hai ba", "frasa": "hai ba", "padanan": ["dua tiga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hoa xong", "frasa": "hoa xong", "padanan": ["bunga bunganya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hoa xong rồi", "frasa": "hoa xong rồi", "padanan": ["bunga bunganya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hãy đóng", "frasa": "hãy đóng", "padanan": ["tutup pintunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hôm nay", "frasa": "hôm nay", "padanan": ["hari ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hôm qua", "frasa": "hôm qua", "padanan": ["kemarin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hôm qua là", "frasa": "hôm qua là", "padanan": ["kemarin adalah hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "hôn bạn", "frasa": "hôn bạn", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "họ đã", "frasa": "họ đã", "padanan": ["mereka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học kỳ", "frasa": "học kỳ", "padanan": ["ajaran baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học kỳ mới", "frasa": "học kỳ mới", "padanan": ["ajaran baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học một", "frasa": "học một", "padanan": ["belajar bahasa", "belajar bahasa asing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học một ngoại", "frasa": "học một ngoại", "padanan": ["belajar bahasa", "belajar bahasa asing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học ngoại", "frasa": "học ngoại", "padanan": ["belajar bahasa", "belajar bahasa asing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học ngoại ngữ", "frasa": "học ngoại ngữ", "padanan": ["belajar bahasa", "belajar bahasa asing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học tiếng", "frasa": "học tiếng", "padanan": ["belajar bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "học tiếng anh", "frasa": "học tiếng anh", "padanan": ["belajar bahasa inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "khi nào", "frasa": "khi nào", "padanan": ["kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "khác đi", "frasa": "khác đi", "padanan": ["singkirkan meja", "singkirkan meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không 1 ai", "frasa": "không 1 ai", "padanan": ["tidak ada", "tidak ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "không ai", "frasa": "không ai", "padanan": ["tidak ada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không ai hiểu", "frasa": "không ai hiểu", "padanan": ["tidak ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không bao", "frasa": "không bao", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không bao giờ", "frasa": "không bao giờ", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không bao giờ là", "frasa": "không bao giờ là", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không biết", "frasa": "không biết", "padanan": ["tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không có xe", "frasa": "không có xe", "padanan": ["punya sepeda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không có xe đạp", "frasa": "không có xe đạp", "padanan": ["punya sepeda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không hiểu", "frasa": "không hiểu", "padanan": ["tidak mengerti"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không làm", "frasa": "không làm", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không muốn ngủ", "frasa": "không muốn ngủ", "padanan": ["mau tidur di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không muốn ngủ trên", "frasa": "không muốn ngủ trên", "padanan": ["mau tidur di atasnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không quan", "frasa": "không quan", "padanan": ["tidak penting"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không quan trọng", "frasa": "không quan trọng", "padanan": ["tidak penting"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không sao", "frasa": "không sao", "padanan": ["tidak masalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không thích", "frasa": "không thích", "padanan": ["tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không thể hoàn", "frasa": "không thể hoàn", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không thể hoàn thành", "frasa": "không thể hoàn thành", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không thể sống", "frasa": "không thể sống", "padanan": ["dapat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không thể sống thiếu", "frasa": "không thể sống thiếu", "padanan": ["dapat hidup tanpamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không tin", "frasa": "không tin", "padanan": ["tidak percaya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không xảy", "frasa": "không xảy", "padanan": ["tak kan", "tak kan terjadi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "không xảy ra", "frasa": "không xảy ra", "padanan": ["tak kan", "tak kan terjadi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "khỏe mạnh", "frasa": "khỏe mạnh", "padanan": ["melahirkan bayi", "melahirkan bayi yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "kia vậy", "frasa": "kia vậy", "padanan": ["membangun itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "kỳ mới", "frasa": "kỳ mới", "padanan": ["ajaran baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là chủ", "frasa": "là chủ", "padanan": ["adalah pemilik", "adalah pemilik gedung"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là cái", "frasa": "là cái", "padanan": ["siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là giáo", "frasa": "là giáo", "padanan": ["guru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là giáo viên", "frasa": "là giáo viên", "padanan": ["adalah seorang", "adalah seorang guru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là không", "frasa": "là không", "padanan": ["mau"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là không muốn", "frasa": "là không muốn", "padanan": ["mau tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là không muốn ngủ", "frasa": "là không muốn ngủ", "padanan": ["mau tidur di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là một", "frasa": "là một", "padanan": ["adalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là quá", "frasa": "là quá", "padanan": ["kata terlambat", "kata terlambat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "là quá muộn", "frasa": "là quá muộn", "padanan": ["kata terlambat", "kata terlambat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "làm công", "frasa": "làm công", "padanan": ["pekerjaan anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "làm công việc", "frasa": "làm công việc", "padanan": ["pekerjaan anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "làm gì", "frasa": "làm gì", "padanan": ["yang kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "làm việc ở", "frasa": "làm việc ở", "padanan": ["bekerja di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lại đây", "frasa": "lại đây", "padanan": ["datanglah ke", "datanglah ke sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lạnh của", "frasa": "lạnh của", "padanan": ["kulkas saya", "kulkas saya rusak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lạnh của tôi", "frasa": "lạnh của tôi", "padanan": ["kulkas saya", "kulkas saya rusak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lần nào", "frasa": "lần nào", "padanan": ["pernah makan", "pernah makan masakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lần nào chưa", "frasa": "lần nào chưa", "padanan": ["pernah makan", "pernah makan masakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lỏm được", "frasa": "lỏm được", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lỏm được cuộc", "frasa": "lỏm được cuộc", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mai là", "frasa": "mai là", "padanan": ["hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mai là thứ", "frasa": "mai là thứ", "padanan": ["besok hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "muốn ngủ", "frasa": "muốn ngủ", "padanan": ["tidur di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "muốn ngủ trên", "frasa": "muốn ngủ trên", "padanan": ["tidur di atasnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "muốn ngủ trên nó", "frasa": "muốn ngủ trên nó", "padanan": ["tidur di atasnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "muốn ăn", "frasa": "muốn ăn", "padanan": ["ingin makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "muộn để", "frasa": "muộn để", "padanan": ["terlambat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "muộn để bắt", "frasa": "muộn để bắt", "padanan": ["terlambat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mày là", "frasa": "mày là", "padanan": ["pikir kamu", "pikir kamu ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mày là cái", "frasa": "mày là cái", "padanan": ["pikir kamu", "pikir kamu ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mày nghĩ", "frasa": "mày nghĩ", "padanan": ["pikir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mày nghĩ mày", "frasa": "mày nghĩ mày", "padanan": ["pikir kamu", "pikir kamu ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mày nghĩ mày là", "frasa": "mày nghĩ mày là", "padanan": ["pikir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mùa đông", "frasa": "mùa đông", "padanan": ["musim dingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mấy cây", "frasa": "mấy cây", "padanan": ["berapa banyak", "berapa banyak raket"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mấy cây vợt", "frasa": "mấy cây vợt", "padanan": ["berapa banyak", "berapa banyak raket"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mấy giờ", "frasa": "mấy giờ", "padanan": ["berapa sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mẹ của", "frasa": "mẹ của", "padanan": ["apakah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mẹ tôi", "frasa": "mẹ tôi", "padanan": ["ibuku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mọi người", "frasa": "mọi người", "padanan": ["semua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mọi người đều", "frasa": "mọi người đều", "padanan": ["semua orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mỗi ngày", "frasa": "mỗi ngày", "padanan": ["setiap hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "một em", "frasa": "một em", "padanan": ["melahirkan bayi", "melahirkan bayi yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "một em bé", "frasa": "một em bé", "padanan": ["melahirkan bayi", "melahirkan bayi yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "một hai", "frasa": "một hai", "padanan": ["satu dua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "một hai ba", "frasa": "một hai ba", "padanan": ["satu dua tiga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "một ý", "frasa": "một ý", "padanan": ["yang bagus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mừng năm", "frasa": "mừng năm", "padanan": ["selamat tahun", "selamat tahun baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mừng năm mới", "frasa": "mừng năm mới", "padanan": ["selamat tahun", "selamat tahun baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mừng sinh", "frasa": "mừng sinh", "padanan": ["selamat ulang", "selamat ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "mừng sinh nhật", "frasa": "mừng sinh nhật", "padanan": ["selamat ulang", "selamat ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nay là", "frasa": "nay là", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nghe lỏm", "frasa": "nghe lỏm", "padanan": ["mendengar percakapanmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nghe lỏm được", "frasa": "nghe lỏm được", "padanan": ["mendengar percakapanmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nghe nhạc", "frasa": "nghe nhạc", "padanan": ["mendengarkan musik"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nghĩ mày", "frasa": "nghĩ mày", "padanan": ["pikir kamu", "pikir kamu ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nghĩ mày là", "frasa": "nghĩ mày là", "padanan": ["pikir kamu", "pikir kamu ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nghĩ mày là cái", "frasa": "nghĩ mày là cái", "padanan": ["siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngày mai", "frasa": "ngày mai", "padanan": ["hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngày mai là", "frasa": "ngày mai là", "padanan": ["hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngày mai là thứ", "frasa": "ngày mai là thứ", "padanan": ["besok hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngôn ngữ", "frasa": "ngôn ngữ", "padanan": ["apapun yang", "apapun yang kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "người ta", "frasa": "người ta", "padanan": ["bangsa viking"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "người ta nói", "frasa": "người ta nói", "padanan": ["bangsa viking"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "người viking", "frasa": "người viking", "padanan": ["bangsa viking"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "người viking đã", "frasa": "người viking đã", "padanan": ["bangsa viking"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngồi đây", "frasa": "ngồi đây", "padanan": ["duduk di", "duduk di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngồi đây được", "frasa": "ngồi đây được", "padanan": ["duduk di", "duduk di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngủ trên", "frasa": "ngủ trên", "padanan": ["di atasnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ngủ trên nó", "frasa": "ngủ trên nó", "padanan": ["di atasnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhiều bài", "frasa": "nhiều bài", "padanan": ["banyak pr", "banyak pr yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhiều bài tập", "frasa": "nhiều bài tập", "padanan": ["banyak pr", "banyak pr yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhiều tiền", "frasa": "nhiều tiền", "padanan": ["banyak uang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhà này", "frasa": "nhà này", "padanan": ["gedung ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhất mà", "frasa": "nhất mà", "padanan": ["pernah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhẫn này", "frasa": "nhẫn này", "padanan": ["ini berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhập gia", "frasa": "nhập gia", "padanan": ["di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhật bạn", "frasa": "nhật bạn", "padanan": ["ulang tahunmu", "ulang tahunmu kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhật bạn là", "frasa": "nhật bạn là", "padanan": ["ulang tahunmu", "ulang tahunmu kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhật bản học", "frasa": "nhật bản học", "padanan": ["ajaran baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhật bản học kỳ", "frasa": "nhật bản học kỳ", "padanan": ["ajaran baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nhật tôi", "frasa": "nhật tôi", "padanan": ["ulang tahunku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nào chưa", "frasa": "nào chưa", "padanan": ["kamu pernah", "kamu pernah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "này có", "frasa": "này có", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "này không", "frasa": "này không", "padanan": ["ini tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "này sẽ", "frasa": "này sẽ", "padanan": ["ini tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "này sẽ không", "frasa": "này sẽ không", "padanan": ["ini tidak", "ini tidak akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "này tôi", "frasa": "này tôi", "padanan": ["traktir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nói tiếng", "frasa": "nói tiếng", "padanan": ["bisa bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nói tiếng anh", "frasa": "nói tiếng anh", "padanan": ["bisa bahasa inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nói tiếng nhật", "frasa": "nói tiếng nhật", "padanan": ["bisa bahasa", "bisa bahasa jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "năm mới", "frasa": "năm mới", "padanan": ["tahun baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "năm sau", "frasa": "năm sau", "padanan": ["tahun depan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "năm sau tôi", "frasa": "năm sau tôi", "padanan": ["tahun depan aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "năm sau tôi sẽ", "frasa": "năm sau tôi sẽ", "padanan": ["tahun depan aku akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "nếu không", "frasa": "nếu không", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "osaka vào", "frasa": "osaka vào", "padanan": ["osaka pada", "osaka pada tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "osaka vào năm", "frasa": "osaka vào năm", "padanan": ["osaka pada", "osaka pada tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "phim này", "frasa": "phim này", "padanan": ["film ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "phải đi", "frasa": "phải đi", "padanan": ["harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "phải đi ngủ", "frasa": "phải đi ngủ", "padanan": ["harus tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "phố của", "frasa": "phố của", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "qua là", "frasa": "qua là", "padanan": ["kemarin adalah", "kemarin adalah hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "quen nhau", "frasa": "quen nhau", "padanan": ["mengenal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "quen nhau không", "frasa": "quen nhau không", "padanan": ["mengenal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "quen với", "frasa": "quen với", "padanan": ["terbiasa dengan", "terbiasa dengan kehidupan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "quen với cuộc", "frasa": "quen với cuộc", "padanan": ["terbiasa dengan", "terbiasa dengan kehidupan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "quyết định", "frasa": "quyết định", "padanan": ["untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "quá muộn", "frasa": "quá muộn", "padanan": ["kata terlambat", "kata terlambat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "quá muộn để", "frasa": "quá muộn để", "padanan": ["kata terlambat", "kata terlambat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ra châu", "frasa": "ra châu", "padanan": ["menemukan benua", "menemukan benua amerika"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ra châu mỹ", "frasa": "ra châu mỹ", "padanan": ["menemukan benua", "menemukan benua amerika"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ra chỗ", "frasa": "ra chỗ", "padanan": ["singkirkan meja", "singkirkan meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ra chỗ khác", "frasa": "ra chỗ khác", "padanan": ["singkirkan meja", "singkirkan meja ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ra ở", "frasa": "ra ở", "padanan": ["lahir di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ra ở osaka", "frasa": "ra ở osaka", "padanan": ["lahir di", "lahir di osaka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "rất xin", "frasa": "rất xin", "padanan": ["sangat menyesal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "rất xin lỗi", "frasa": "rất xin lỗi", "padanan": ["sangat menyesal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sao bạn khóc", "frasa": "sao bạn khóc", "padanan": ["mengapa kamu", "mengapa kamu menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sao bạn lại", "frasa": "sao bạn lại", "padanan": ["mengapa kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sao cô", "frasa": "sao cô", "padanan": ["kenapa dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sau tôi", "frasa": "sau tôi", "padanan": ["depan aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sau tôi sẽ", "frasa": "sau tôi sẽ", "padanan": ["depan aku akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sau tôi sẽ quay", "frasa": "sau tôi sẽ quay", "padanan": ["depan aku akan kembali"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sinh nhật bạn", "frasa": "sinh nhật bạn", "padanan": ["ulang tahunmu", "ulang tahunmu kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sinh nhật bạn là", "frasa": "sinh nhật bạn là", "padanan": ["kapan hari ulang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sinh nhật tôi", "frasa": "sinh nhật tôi", "padanan": ["ulang tahunku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sinh ra", "frasa": "sinh ra", "padanan": ["lahir di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sinh ra ở", "frasa": "sinh ra ở", "padanan": ["lahir di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sách của", "frasa": "sách của", "padanan": ["bukunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sách về", "frasa": "sách về", "padanan": ["buku tentang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ gọi", "frasa": "sẽ gọi", "padanan": ["akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ không", "frasa": "sẽ không", "padanan": ["tidak akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ không bao", "frasa": "sẽ không bao", "padanan": ["akan pernah", "akan pernah berakhir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ không xảy", "frasa": "sẽ không xảy", "padanan": ["kan terjadi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ quay", "frasa": "sẽ quay", "padanan": ["akan kembali"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ ăn", "frasa": "sẽ ăn", "padanan": ["malam ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ đợi", "frasa": "sẽ đợi", "padanan": ["akan menunggu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ đợi ở", "frasa": "sẽ đợi ở", "padanan": ["akan menunggu di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sẽ đợi ở đây", "frasa": "sẽ đợi ở đây", "padanan": ["akan menunggu di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sống thiếu", "frasa": "sống thiếu", "padanan": ["tanpamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sống ở", "frasa": "sống ở", "padanan": ["tinggal di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sống ở đây", "frasa": "sống ở đây", "padanan": ["tinggal di", "tinggal di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sở hữu", "frasa": "sở hữu", "padanan": ["gedung ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sự giúp", "frasa": "sự giúp", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sự giúp đỡ", "frasa": "sự giúp đỡ", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thành phố", "frasa": "thành phố", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thành phố của", "frasa": "thành phố của", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thôi nào", "frasa": "thôi nào", "padanan": ["mari kita"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thông minh", "frasa": "thông minh", "padanan": ["pintar ya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thế giới", "frasa": "thế giới", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thế giới không", "frasa": "thế giới không", "padanan": ["tidak berputar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thể gọi", "frasa": "thể gọi", "padanan": ["bisakah kau", "bisakah kau menelepon"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thể gọi lại", "frasa": "thể gọi lại", "padanan": ["bisakah kau", "bisakah kau menelepon"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thể hoàn", "frasa": "thể hoàn", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thể hoàn thành", "frasa": "thể hoàn thành", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thể sống", "frasa": "thể sống", "padanan": ["dapat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "thể sống thiếu", "frasa": "thể sống thiếu", "padanan": ["dapat hidup tanpamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tin tôi", "frasa": "tin tôi", "padanan": ["percaya padaku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tin vào", "frasa": "tin vào", "padanan": ["percaya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tiếng anh", "frasa": "tiếng anh", "padanan": ["bahasa inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tiếng anh không", "frasa": "tiếng anh không", "padanan": ["bahasa inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tiếng nhật", "frasa": "tiếng nhật", "padanan": ["bahasa jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tiếng pháp", "frasa": "tiếng pháp", "padanan": ["bahasa prancis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom bị", "frasa": "tom bị", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom ghét", "frasa": "tom ghét", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom không", "frasa": "tom không", "padanan": ["tom tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom thích", "frasa": "tom thích", "padanan": ["tom suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom đang", "frasa": "tom đang", "padanan": ["tom sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom đã", "frasa": "tom đã", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom đã tự", "frasa": "tom đã tự", "padanan": ["tom bunuh", "tom bunuh diri"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trong bệnh", "frasa": "trong bệnh", "padanan": ["di rumah", "di rumah sakit"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trong bệnh viện", "frasa": "trong bệnh viện", "padanan": ["di rumah", "di rumah sakit"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trong một", "frasa": "trong một", "padanan": ["restoran mahal", "restoran mahal atas"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trong thành", "frasa": "trong thành", "padanan": ["di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trong thành phố", "frasa": "trong thành phố", "padanan": ["di kota saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trong thành phố của", "frasa": "trong thành phố của", "padanan": ["di kota saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trên nó", "frasa": "trên nó", "padanan": ["atasnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trường nào", "frasa": "trường nào", "padanan": ["belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "trở thành", "frasa": "trở thành", "padanan": ["menjadi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tên là", "frasa": "tên là", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tên là gì", "frasa": "tên là gì", "padanan": ["nama kamu", "nama kamu siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tên tôi", "frasa": "tên tôi", "padanan": ["nama saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tên tôi là", "frasa": "tên tôi là", "padanan": ["nama saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tòa nhà này", "frasa": "tòa nhà này", "padanan": ["pemilik gedung", "pemilik gedung ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi bị", "frasa": "tôi bị", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi có", "frasa": "tôi có", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi có nhiều", "frasa": "tôi có nhiều", "padanan": ["harus kukerjakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi có nhiều bài", "frasa": "tôi có nhiều bài", "padanan": ["pr yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi cũng", "frasa": "tôi cũng", "padanan": ["aku juga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi hôn", "frasa": "tôi hôn", "padanan": ["aku menciummu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi hôn bạn", "frasa": "tôi hôn bạn", "padanan": ["aku menciummu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi không", "frasa": "tôi không", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi không biết", "frasa": "tôi không biết", "padanan": ["aku tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi không hiểu", "frasa": "tôi không hiểu", "padanan": ["saya tidak", "saya tidak mengerti"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi không muốn", "frasa": "tôi không muốn", "padanan": ["aku tidak ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi không thích", "frasa": "tôi không thích", "padanan": ["aku tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi không thể", "frasa": "tôi không thể", "padanan": ["aku tidak bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi là", "frasa": "tôi là", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi là chủ", "frasa": "tôi là chủ", "padanan": ["saya adalah", "saya adalah pemilik"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi là giáo", "frasa": "tôi là giáo", "padanan": ["guru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi muốn", "frasa": "tôi muốn", "padanan": ["aku ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi phải", "frasa": "tôi phải", "padanan": ["saya harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi phải đi", "frasa": "tôi phải đi", "padanan": ["saya harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi phải đi ngủ", "frasa": "tôi phải đi ngủ", "padanan": ["saya harus tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi sẽ", "frasa": "tôi sẽ", "padanan": ["aku akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi sẽ gọi", "frasa": "tôi sẽ gọi", "padanan": ["aku akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi sẽ không", "frasa": "tôi sẽ không", "padanan": ["aku tidak akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi sẽ quay", "frasa": "tôi sẽ quay", "padanan": ["aku akan kembali"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi thích", "frasa": "tôi thích", "padanan": ["aku suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi vừa", "frasa": "tôi vừa", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi vừa ăn", "frasa": "tôi vừa ăn", "padanan": ["saya baru saja"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi đang viết", "frasa": "tôi đang viết", "padanan": ["aku sedang menulis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi đã", "frasa": "tôi đã", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi đã không", "frasa": "tôi đã không", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi đã không thể", "frasa": "tôi đã không thể", "padanan": ["aku tidak akan bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi đã xem sách", "frasa": "tôi đã xem sách", "padanan": ["aku sedang membaca bukunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tôi đãi", "frasa": "tôi đãi", "padanan": ["aku yang", "aku yang traktir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tưới hoa", "frasa": "tưới hoa", "padanan": ["menyirami bunga", "menyirami bunga bunganya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tưới hoa xong", "frasa": "tưới hoa xong", "padanan": ["menyirami bunga", "menyirami bunga bunganya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tưới hoa xong rồi", "frasa": "tưới hoa xong rồi", "padanan": ["sudah selesai menyirami bunga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tại sao", "frasa": "tại sao", "padanan": ["mengapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tại sao bạn", "frasa": "tại sao bạn", "padanan": ["mengapa kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tối nay", "frasa": "tối nay", "padanan": ["malam ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tốt nghiệp", "frasa": "tốt nghiệp", "padanan": ["lulus smp"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tủ lạnh", "frasa": "tủ lạnh", "padanan": ["kulkas saya", "kulkas saya rusak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tủ lạnh của", "frasa": "tủ lạnh của", "padanan": ["kulkas saya", "kulkas saya rusak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "từng đi", "frasa": "từng đi", "padanan": ["pernah ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tự tử", "frasa": "tự tử", "padanan": ["bunuh diri"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "viết một", "frasa": "viết một", "padanan": ["menulis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "việc gì", "frasa": "việc gì", "padanan": ["pekerjaan anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "việc nếu", "frasa": "việc nếu", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "việc nếu không", "frasa": "việc nếu không", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vào năm", "frasa": "vào năm", "padanan": ["pada tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vào năm 1977", "frasa": "vào năm 1977", "padanan": ["pada tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "vào tháng", "frasa": "vào tháng", "padanan": ["pada bulan", "pada bulan april"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vì bạn", "frasa": "vì bạn", "padanan": ["karena kamu", "karena kamu perempuan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vì bạn là", "frasa": "vì bạn là", "padanan": ["karena kamu", "karena kamu perempuan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vì trời", "frasa": "vì trời", "padanan": ["karena hujan", "karena hujan sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vì trời mưa", "frasa": "vì trời mưa", "padanan": ["karena hujan", "karena hujan sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vấn đề", "frasa": "vấn đề", "padanan": ["ada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vẫn còn", "frasa": "vẫn còn", "padanan": ["masih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vẫn đang", "frasa": "vẫn đang", "padanan": ["masih tinggal", "masih tinggal bersama"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vẫn đang sống", "frasa": "vẫn đang sống", "padanan": ["masih tinggal", "masih tinggal bersama"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "với cuộc", "frasa": "với cuộc", "padanan": ["terbiasa dengan", "terbiasa dengan kehidupan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "với cuộc sống", "frasa": "với cuộc sống", "padanan": ["terbiasa dengan", "terbiasa dengan kehidupan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "vừa ăn", "frasa": "vừa ăn", "padanan": ["baru saja", "baru saja selesai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "xem sách", "frasa": "xem sách", "padanan": ["membaca bukunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "xem sách của", "frasa": "xem sách của", "padanan": ["membaca bukunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "xem ti", "frasa": "xem ti", "padanan": ["menonton tv"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "xem ti vi", "frasa": "xem ti vi", "padanan": ["menonton tv"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "xong rồi", "frasa": "xong rồi", "padanan": ["menyirami bunga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "xây cái", "frasa": "xây cái", "padanan": ["membangun itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "xây cái kia", "frasa": "xây cái kia", "padanan": ["membangun itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ý của", "frasa": "ý của", "padanan": ["apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ăn cơm", "frasa": "ăn cơm", "padanan": ["makan nasi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ăn ngoài", "frasa": "ăn ngoài", "padanan": ["makan di", "makan di luar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ăn đồ nhật", "frasa": "ăn đồ nhật", "padanan": ["makan masakan", "makan masakan jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang học", "frasa": "đang học", "padanan": ["sedang belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang học tiếng", "frasa": "đang học tiếng", "padanan": ["sedang belajar", "sedang belajar bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang mưa", "frasa": "đang mưa", "padanan": ["sedang turun", "sedang turun hujan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang nghe", "frasa": "đang nghe", "padanan": ["sedang mendengarkan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang nói", "frasa": "đang nói", "padanan": ["yang sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang viết", "frasa": "đang viết", "padanan": ["sedang menulis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang viết một", "frasa": "đang viết một", "padanan": ["sedang menulis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang xem", "frasa": "đang xem", "padanan": ["sedang menonton"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đang ăn", "frasa": "đang ăn", "padanan": ["sedang makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đau đầu", "frasa": "đau đầu", "padanan": ["kepala"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đi dài", "frasa": "đi dài", "padanan": ["tahan melakukan", "tahan melakukan perjalanan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đi dài không", "frasa": "đi dài không", "padanan": ["tahan melakukan", "tahan melakukan perjalanan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đi ngủ", "frasa": "đi ngủ", "padanan": ["harus tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "điều này", "frasa": "điều này", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "điều này sẽ", "frasa": "điều này sẽ", "padanan": ["ini tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "điều đó", "frasa": "điều đó", "padanan": ["tak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "điều đó sẽ", "frasa": "điều đó sẽ", "padanan": ["tak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "điều đó sẽ không", "frasa": "điều đó sẽ không", "padanan": ["tak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đây là", "frasa": "đây là", "padanan": ["ini adalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đây nhé", "frasa": "đây nhé", "padanan": ["sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đã không thể", "frasa": "đã không thể", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đã không thể hoàn", "frasa": "đã không thể hoàn", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đã tự", "frasa": "đã tự", "padanan": ["bunuh diri"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đã xem", "frasa": "đã xem", "padanan": ["membaca"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đã xem sách", "frasa": "đã xem sách", "padanan": ["membaca bukunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đã xem sách của", "frasa": "đã xem sách của", "padanan": ["membaca bukunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đó là", "frasa": "đó là", "padanan": ["itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đó sẽ", "frasa": "đó sẽ", "padanan": ["tak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đó sẽ không", "frasa": "đó sẽ không", "padanan": ["tak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đó sẽ không xảy", "frasa": "đó sẽ không xảy", "padanan": ["tak kan terjadi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đói không", "frasa": "đói không", "padanan": ["lapar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đóng cửa", "frasa": "đóng cửa", "padanan": ["tutup pintunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "được cuộc", "frasa": "được cuộc", "padanan": ["sengaja mendengar", "sengaja mendengar percakapanmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đầu vào tháng", "frasa": "đầu vào tháng", "padanan": ["dimulai pada", "dimulai pada bulan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đến từ", "frasa": "đến từ", "padanan": ["berasal dari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đến với", "frasa": "đến với", "padanan": ["datang di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "để học", "frasa": "để học", "padanan": ["untuk belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đọc cái", "frasa": "đọc cái", "padanan": ["baca ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đọc cái này", "frasa": "đọc cái này", "padanan": ["baca ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đồ nhật", "frasa": "đồ nhật", "padanan": ["masakan jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đồ nhật lần", "frasa": "đồ nhật lần", "padanan": ["masakan jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đỡ của", "frasa": "đỡ của", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đỡ của bạn", "frasa": "đỡ của bạn", "padanan": ["menyelesaikan pekerjaan", "menyelesaikan pekerjaan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đợi ở", "frasa": "đợi ở", "padanan": ["menunggu di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đợi ở đây", "frasa": "đợi ở đây", "padanan": ["menunggu di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đừng lo", "frasa": "đừng lo", "padanan": ["jangan khawatir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "đừng quên", "frasa": "đừng quên", "padanan": ["jangan lupa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ơn bạn", "frasa": "ơn bạn", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy có", "frasa": "ấy có", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy có chịu", "frasa": "ấy có chịu", "padanan": ["dia tahan", "dia tahan melakukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy có chịu được", "frasa": "ấy có chịu được", "padanan": ["dia tahan melakukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy không", "frasa": "ấy không", "padanan": ["tidak punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy không có", "frasa": "ấy không có", "padanan": ["tidak punya sepeda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy không có xe", "frasa": "ấy không có xe", "padanan": ["tidak punya sepeda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy là", "frasa": "ấy là", "padanan": ["seorang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy là một", "frasa": "ấy là một", "padanan": ["guru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy phải", "frasa": "ấy phải", "padanan": ["dia harus", "dia harus berhenti"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy đã khóc", "frasa": "ấy đã khóc", "padanan": ["dia menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ấy đã tự", "frasa": "ấy đã tự", "padanan": ["dia bunuh", "dia bunuh diri"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở nhà", "frasa": "ở nhà", "padanan": ["di rumah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở nhà không", "frasa": "ở nhà không", "padanan": ["di rumah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở osaka", "frasa": "ở osaka", "padanan": ["di osaka", "di osaka pada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở osaka vào", "frasa": "ở osaka vào", "padanan": ["di osaka", "di osaka pada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở thư", "frasa": "ở thư", "padanan": ["perpustakaan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở đâu", "frasa": "ở đâu", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở đây", "frasa": "ở đây", "padanan": ["di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ở đây nhé", "frasa": "ở đây nhé", "padanan": ["di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}

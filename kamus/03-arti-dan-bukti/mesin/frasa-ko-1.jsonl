@@ -917,3 +917,145 @@
 {"kata": "확신 하 어요", "frasa": "확신 하 어요", "padanan": ["aku yakin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13160120", "rid": "13706660", "jarak": 2}}
 {"kata": "확실 한 거 이", "frasa": "확실 한 거 이", "padanan": ["apa kau yakin dengan hal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13139939", "rid": "4708643", "jarak": 2}}
 {"kata": "확실하 ᆸ니까", "frasa": "확실하 ᆸ니까", "padanan": ["apakah anda yakin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951654", "rid": "3804976", "jarak": 2}}
+{"kata": "10월 20일", "frasa": "10월 20일", "padanan": ["puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "10월 20일 이", "frasa": "10월 20일 이", "padanan": ["puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "20일 이", "frasa": "20일 이", "padanan": ["puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "감 사합니다", "frasa": "감 사합니다", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "계 산서", "frasa": "계 산서", "padanan": ["bonnya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "고마 워", "frasa": "고마 워", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "고마 워요", "frasa": "고마 워요", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "고양 이", "frasa": "고양 이", "padanan": ["kucing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "고양 이 는", "frasa": "고양 이 는", "padanan": ["kucing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "그들 은", "frasa": "그들 은", "padanan": ["mereka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "그들 은 지하철을", "frasa": "그들 은 지하철을", "padanan": ["mereka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "금요일 토요일", "frasa": "금요일 토요일", "padanan": ["jumat sabtu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "금요일 토요일 일요일", "frasa": "금요일 토요일 일요일", "padanan": ["jumat sabtu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "나는 그녀를", "frasa": "나는 그녀를", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "나도 몰", "frasa": "나도 몰", "padanan": ["juga tidak", "juga tidak mengerti"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "너는 사과를", "frasa": "너는 사과를", "padanan": ["kamu suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "너무 늙었어", "frasa": "너무 늙었어", "padanan": ["terlalu tua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "누 구", "frasa": "누 구", "padanan": ["siapa ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "는 우리", "frasa": "는 우리", "padanan": ["sangat penting", "sangat penting bagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "는 우리 한", "frasa": "는 우리 한", "padanan": ["sangat penting", "sangat penting bagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "는 우리 한 테", "frasa": "는 우리 한 테", "padanan": ["bagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "는 일본", "frasa": "는 일본", "padanan": ["ibu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "는 일본 의", "frasa": "는 일본 의", "padanan": ["ibu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "는 일본 의 수도", "frasa": "는 일본 의 수도", "padanan": ["ibu kota jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "늘 은", "frasa": "늘 은", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "당신 은", "frasa": "당신 은", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "대만 은", "frasa": "대만 은", "padanan": ["taiwan bukanlah", "taiwan bukanlah thailand"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "대만 은 태국", "frasa": "대만 은 태국", "padanan": ["thailand"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "대만 은 태국 이", "frasa": "대만 은 태국 이", "padanan": ["thailand"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "도쿄 는", "frasa": "도쿄 는", "padanan": ["tokyo adalah", "tokyo adalah ibu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "도쿄 는 일본", "frasa": "도쿄 는 일본", "padanan": ["ibu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "도쿄 는 일본 의", "frasa": "도쿄 는 일본 의", "padanan": ["ibu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "동 을", "frasa": "동 을", "padanan": ["dalam hal", "dalam hal olahraga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "동 을 잘", "frasa": "동 을 잘", "padanan": ["dalam hal", "dalam hal olahraga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "두통 이", "frasa": "두통 이", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "만나서 반", "frasa": "만나서 반", "padanan": ["senang bertemu", "senang bertemu denganmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "몇 살", "frasa": "몇 살", "padanan": ["kamu umur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "몇 살 이", "frasa": "몇 살 이", "padanan": ["kamu umur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "몇 시에", "frasa": "몇 시에", "padanan": ["jam berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "목요일 금요일", "frasa": "목요일 금요일", "padanan": ["kamis jumat", "kamis jumat sabtu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "목요일 금요일 토요일", "frasa": "목요일 금요일 토요일", "padanan": ["kamis jumat", "kamis jumat sabtu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "배 우고", "frasa": "배 우고", "padanan": ["bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "배 우고 있어요", "frasa": "배 우고 있어요", "padanan": ["belajar bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "배 우는", "frasa": "배 우는", "padanan": ["belajar bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "배 우는 걸", "frasa": "배 우는 걸", "padanan": ["belajar bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "버스 요금", "frasa": "버스 요금", "padanan": ["ongkos"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "버스 요금 은", "frasa": "버스 요금 은", "padanan": ["ongkos"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "보 는", "frasa": "보 는", "padanan": ["informasi ini", "informasi ini sangat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "보 는 우리", "frasa": "보 는 우리", "padanan": ["informasi ini", "informasi ini sangat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "보 는 우리 한", "frasa": "보 는 우리 한", "padanan": ["bagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "보 러", "frasa": "보 러", "padanan": ["ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "사 랑", "frasa": "사 랑", "padanan": ["mencintai cinta"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "사람 이", "frasa": "사람 이", "padanan": ["orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "사람 이 에요", "frasa": "사람 이 에요", "padanan": ["orang korea"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "살 이", "frasa": "살 이", "padanan": ["umur berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "생일 은", "frasa": "생일 은", "padanan": ["kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "생일 은 10월", "frasa": "생일 은 10월", "padanan": ["tahunku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "생일 은 10월 20일", "frasa": "생일 은 10월 20일", "padanan": ["tahunku tanggal dua puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "선생 님", "frasa": "선생 님", "padanan": ["guru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "손 들어", "frasa": "손 들어", "padanan": ["angkat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "수도 입니다", "frasa": "수도 입니다", "padanan": ["ibu kota"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "수요일 목요일", "frasa": "수요일 목요일", "padanan": ["rabu kamis", "rabu kamis jumat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "수요일 목요일 금요일", "frasa": "수요일 목요일 금요일", "padanan": ["rabu kamis", "rabu kamis jumat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "수요일 목요일 금요일 토요일", "frasa": "수요일 목요일 금요일 토요일", "padanan": ["rabu kamis jumat sabtu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "신문을 읽고", "frasa": "신문을 읽고", "padanan": ["membaca koran"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "어떤 언어를", "frasa": "어떤 언어를", "padanan": ["kamu sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "어떤 언어를 배", "frasa": "어떤 언어를 배", "padanan": ["kamu sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "어떤 언어를 배 우고", "frasa": "어떤 언어를 배 우고", "padanan": ["kamu sedang belajar bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "어를 공부해요", "frasa": "어를 공부해요", "padanan": ["bahasa korea"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "어서 오", "frasa": "어서 오", "padanan": ["selamat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "어서 오 세요", "frasa": "어서 오 세요", "padanan": ["selamat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "언어를 배", "frasa": "언어를 배", "padanan": ["sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "언어를 배 우고", "frasa": "언어를 배 우고", "padanan": ["sedang belajar bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "여 보", "frasa": "여 보", "padanan": ["halo"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "여 보 세요", "frasa": "여 보 세요", "padanan": ["halo"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "여기에 살고", "frasa": "여기에 살고", "padanan": ["saya tinggal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "여든 이", "frasa": "여든 이", "padanan": ["beliau berusia", "beliau berusia delapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "여든 이 십니다", "frasa": "여든 이 십니다", "padanan": ["beliau berusia", "beliau berusia delapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "영 화", "frasa": "영 화", "padanan": ["kita"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "영 화 보", "frasa": "영 화 보", "padanan": ["kita"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "영 화 보 러", "frasa": "영 화 보 러", "padanan": ["ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "오 늘", "frasa": "오 늘", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "오 늘 은", "frasa": "오 늘 은", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "왜 울고", "frasa": "왜 울고", "padanan": ["mengapa kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "요금 은", "frasa": "요금 은", "padanan": ["ongkos"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "우리 한", "frasa": "우리 한", "padanan": ["bagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "우리 한 테", "frasa": "우리 한 테", "padanan": ["bagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "운 동", "frasa": "운 동", "padanan": ["jago dalam", "jago dalam hal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "운 동 을", "frasa": "운 동 을", "padanan": ["jago dalam", "jago dalam hal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "운 동 을 잘", "frasa": "운 동 을 잘", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "원숭 이", "frasa": "원숭 이", "padanan": ["monyet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "원숭 이 는", "frasa": "원숭 이 는", "padanan": ["monyet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "월요일 화요일", "frasa": "월요일 화요일", "padanan": ["senin selasa", "senin selasa rabu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "월요일 화요일 수요일", "frasa": "월요일 화요일 수요일", "padanan": ["senin selasa", "senin selasa rabu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "월요일 화요일 수요일 목요일", "frasa": "월요일 화요일 수요일 목요일", "padanan": ["senin selasa rabu kamis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 10월", "frasa": "은 10월", "padanan": ["tanggal dua", "tanggal dua puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "은 10월 20일", "frasa": "은 10월 20일", "padanan": ["puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "은 10월 20일 이", "frasa": "은 10월 20일 이", "padanan": ["puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "은 선생", "frasa": "은 선생", "padanan": ["dia guru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 선생 님", "frasa": "은 선생 님", "padanan": ["dia guru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 신문을", "frasa": "은 신문을", "padanan": ["membaca"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 신문을 읽고", "frasa": "은 신문을 읽고", "padanan": ["membaca koran"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 지하철을", "frasa": "은 지하철을", "padanan": ["mereka pergi", "mereka pergi dengan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 지하철을 타고", "frasa": "은 지하철을 타고", "padanan": ["mereka pergi", "mereka pergi dengan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 태국", "frasa": "은 태국", "padanan": ["thailand"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "은 태국 이", "frasa": "은 태국 이", "padanan": ["thailand"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "을 잘", "frasa": "을 잘", "padanan": ["jago dalam", "jago dalam hal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "의 수도", "frasa": "의 수도", "padanan": ["jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "의사가 아닙니다", "frasa": "의사가 아닙니다", "padanan": ["bukan dokter"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 거", "frasa": "이 거", "padanan": ["ini temanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 라고", "frasa": "이 라고", "padanan": ["panggil aku", "panggil aku tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 방", "frasa": "이 방", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 십니다", "frasa": "이 십니다", "padanan": ["puluh tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 정", "frasa": "이 정", "padanan": ["bagi kami"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 정 보", "frasa": "이 정 보", "padanan": ["bagi kami"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 해가", "frasa": "이 해가", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이 해가 안", "frasa": "이 해가 안", "padanan": ["tidak mengerti"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "이름 은", "frasa": "이름 은", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "일본 의", "frasa": "일본 의", "padanan": ["ibu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "일본 의 수도", "frasa": "일본 의 수도", "padanan": ["ibu kota jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "저를 사", "frasa": "저를 사", "padanan": ["apakah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "저를 사 랑", "frasa": "저를 사 랑", "padanan": ["apakah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "정 보", "frasa": "정 보", "padanan": ["informasi ini", "informasi ini sangat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "정 보 는", "frasa": "정 보 는", "padanan": ["informasi ini", "informasi ini sangat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "정 보 는 우리", "frasa": "정 보 는 우리", "padanan": ["bagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "제 이름", "frasa": "제 이름", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "제 이름 은", "frasa": "제 이름 은", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "제 친", "frasa": "제 친", "padanan": ["ini temanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "제 친 구", "frasa": "제 친 구", "padanan": ["ini temanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "태국 이", "frasa": "태국 이", "padanan": ["thailand"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "톰 은", "frasa": "톰 은", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "톰 은 신문을", "frasa": "톰 은 신문을", "padanan": ["tom sedang membaca"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "톰 은 신문을 읽고", "frasa": "톰 은 신문을 읽고", "padanan": ["tom sedang membaca koran"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "톰 이", "frasa": "톰 이", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "학교에 가야", "frasa": "학교에 가야", "padanan": ["kamu harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "해가 안", "frasa": "해가 안", "padanan": ["tidak mengerti"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "호 가", "frasa": "호 가", "padanan": ["nomor teleponmu", "nomor teleponmu berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "화 보", "frasa": "화 보", "padanan": ["kita"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "화 보 러", "frasa": "화 보 러", "padanan": ["ke bioskop"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "화요일 수요일", "frasa": "화요일 수요일", "padanan": ["selasa rabu", "selasa rabu kamis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "화요일 수요일 목요일", "frasa": "화요일 수요일 목요일", "padanan": ["selasa rabu", "selasa rabu kamis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "화요일 수요일 목요일 금요일", "frasa": "화요일 수요일 목요일 금요일", "padanan": ["selasa rabu kamis jumat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}

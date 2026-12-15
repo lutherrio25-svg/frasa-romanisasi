@@ -349,7 +349,6 @@
 {"kata": "ฉัน ร้องไห้ ตลอด", "frasa": "ฉัน ร้องไห้ ตลอด", "padanan": ["aku menangis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11471542", "rid": "4407504", "jarak": 2}}
 {"kata": "ฉัน ร้องไห้ ตลอด ทั้งคืน", "frasa": "ฉัน ร้องไห้ ตลอด ทั้งคืน", "padanan": ["aku menangis semalam suntuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11471542", "rid": "4407504", "jarak": 2}}
 {"kata": "ฉัน ลืม", "frasa": "ฉัน ลืม", "padanan": ["aku lupa", "saya lupa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8675767", "rid": "12295923", "jarak": 2}}
-{"kata": "ฉัน ล้ม", "frasa": "ฉัน ล้ม", "padanan": ["aku jatuh"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7784316", "rid": "13721502", "jarak": 2}}
 {"kata": "ฉัน วิ่ง เร็ว กว่า", "frasa": "ฉัน วิ่ง เร็ว กว่า", "padanan": ["bisa berlari lebih kencang ketika"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12740640", "rid": "13684166", "jarak": 2}}
 {"kata": "ฉัน สวย", "frasa": "ฉัน สวย", "padanan": ["aku cantik", "saya cantik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1368249", "rid": "12282147", "jarak": 1}}
 {"kata": "ฉัน สวย กว่า", "frasa": "ฉัน สวย กว่า", "padanan": ["aku lebih cantik darimu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8669071", "rid": "7666722", "jarak": 2}}
@@ -1385,3 +1384,68 @@
 {"kata": "ไม่ต้อง กังวล", "frasa": "ไม่ต้อง กังวล", "padanan": ["jangan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2978354", "rid": "3363014", "jarak": 2}}
 {"kata": "ไม่ต้อง ถาม", "frasa": "ไม่ต้อง ถาม", "padanan": ["jangan tanya aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11480906", "rid": "2764154", "jarak": 2}}
 {"kata": "ไหว อยู่ บ่อย ๆ", "frasa": "ไหว อยู่ บ่อย ๆ", "padanan": ["sering mengalami"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12740282", "rid": "9998300", "jarak": 2}}
+{"kata": "กิ นม", "frasa": "กิ นม", "padanan": ["terlalu banyak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "กิ นม าก", "frasa": "กิ นม าก", "padanan": ["terlalu banyak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "คิด ว่า", "frasa": "คิด ว่า", "padanan": ["pikir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "คุณ ชอบ", "frasa": "คุณ ชอบ", "padanan": ["apakah kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "คุณ รัก", "frasa": "คุณ รัก", "padanan": ["apakah kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉั นม", "frasa": "ฉั นม", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉั นม า", "frasa": "ฉั นม า", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน คิด", "frasa": "ฉัน คิด", "padanan": ["pikir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน คิด ว่า", "frasa": "ฉัน คิด ว่า", "padanan": ["pikir"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน จะ", "frasa": "ฉัน จะ", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน ชอบ", "frasa": "ฉัน ชอบ", "padanan": ["aku suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน ทน", "frasa": "ฉัน ทน", "padanan": ["aku sudah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน ทน มัน", "frasa": "ฉัน ทน มัน", "padanan": ["aku sudah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน นั่ง", "frasa": "ฉัน นั่ง", "padanan": ["saya duduk", "saya duduk di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน มี", "frasa": "ฉัน มี", "padanan": ["aku punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน มี รถ", "frasa": "ฉัน มี รถ", "padanan": ["aku punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน อยาก", "frasa": "ฉัน อยาก", "padanan": ["aku ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน เชื่อ", "frasa": "ฉัน เชื่อ", "padanan": ["aku percaya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน เป็น", "frasa": "ฉัน เป็น", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน ไม่ รู้", "frasa": "ฉัน ไม่ รู้", "padanan": ["saya tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน ไม่ สามารถ", "frasa": "ฉัน ไม่ สามารถ", "padanan": ["saya tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ฉัน ไม่ สามารถ กิน", "frasa": "ฉัน ไม่ สามารถ กิน", "padanan": ["saya tidak boleh makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ชอบ มัน", "frasa": "ชอบ มัน", "padanan": ["suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ตอนนี้ เวลา", "frasa": "ตอนนี้ เวลา", "padanan": ["sekarang pukul", "sekarang pukul berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ตอนนี้ เวลา เ", "frasa": "ตอนนี้ เวลา เ", "padanan": ["sekarang pukul", "sekarang pukul berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ทอม เป็น", "frasa": "ทอม เป็น", "padanan": ["tom adalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ท่า ไหร่", "frasa": "ท่า ไหร่", "padanan": ["berapa sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ทํา อะไร", "frasa": "ทํา อะไร", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "นั่น คือ", "frasa": "นั่น คือ", "padanan": ["itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "นี่ คือ", "frasa": "นี่ คือ", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "นี้ มี", "frasa": "นี้ มี", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "นี้ เป็น", "frasa": "นี้ เป็น", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "พวก เขา", "frasa": "พวก เขา", "padanan": ["mereka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "พูด ภาษา", "frasa": "พูด ภาษา", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ภาษา ฝรั่งเศส", "frasa": "ภาษา ฝรั่งเศส", "padanan": ["berbahasa prancis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ภาษา อังกฤษ", "frasa": "ภาษา อังกฤษ", "padanan": ["bahasa inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "มี รถ", "frasa": "มี รถ", "padanan": ["punya mobil"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "มี เวลา", "frasa": "มี เวลา", "padanan": ["punya waktu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "มี ใคร", "frasa": "มี ใคร", "padanan": ["ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "รู้ ว่า", "frasa": "รู้ ว่า", "padanan": ["tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "สามารถ กิน", "frasa": "สามารถ กิน", "padanan": ["makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "สามารถ ไป", "frasa": "สามารถ ไป", "padanan": ["pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "หนังสือ เล่ม", "frasa": "หนังสือ เล่ม", "padanan": ["buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "หนังสือ เล่ม นี้", "frasa": "หนังสือ เล่ม นี้", "padanan": ["buku ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "อยู่ ที่นี่", "frasa": "อยู่ ที่นี่", "padanan": ["tinggal di", "tinggal di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "อยู่ ที่ไหน", "frasa": "อยู่ ที่ไหน", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "เ ท่า ไหร่", "frasa": "เ ท่า ไหร่", "padanan": ["berapa sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "เขา ไม่", "frasa": "เขา ไม่", "padanan": ["dia tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "เป็น ครู", "frasa": "เป็น ครู", "padanan": ["seorang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "เล่ม นี้", "frasa": "เล่ม นี้", "padanan": ["buku ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "เวลา เ", "frasa": "เวลา เ", "padanan": ["jam berapa", "jam berapa sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "เวลา เ ท่า", "frasa": "เวลา เ ท่า", "padanan": ["jam berapa", "jam berapa sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "เวลา เ ท่า ไหร่", "frasa": "เวลา เ ท่า ไหร่", "padanan": ["sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไป โรงเรียน", "frasa": "ไป โรงเรียน", "padanan": ["pergi ke", "pergi ke sekolah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ ชอบ", "frasa": "ไม่ ชอบ", "padanan": ["tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ พอ", "frasa": "ไม่ พอ", "padanan": ["tidak cukup"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ มี", "frasa": "ไม่ มี", "padanan": ["tidak ada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ มี เวลา", "frasa": "ไม่ มี เวลา", "padanan": ["tidak punya", "tidak punya waktu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ มี ใคร", "frasa": "ไม่ มี ใคร", "padanan": ["tidak ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ รู้", "frasa": "ไม่ รู้", "padanan": ["tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ รู้ ว่า", "frasa": "ไม่ รู้ ว่า", "padanan": ["tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ สามารถ", "frasa": "ไม่ สามารถ", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ สามารถ กิน", "frasa": "ไม่ สามารถ กิน", "padanan": ["tidak boleh makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ เห็นด้วย", "frasa": "ไม่ เห็นด้วย", "padanan": ["tidak setuju"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ไม่ ได้", "frasa": "ไม่ ได้", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}

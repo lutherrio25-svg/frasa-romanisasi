@@ -3239,3 +3239,91 @@
 {"kata": "ശര ക ക", "frasa": "ശര ക ക", "padanan": ["benarkah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7896041", "rid": "", "jarak": 1}}
 {"kata": "സ വ ഗത", "frasa": "സ വ ഗത", "padanan": ["selamat datang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7896035", "rid": "", "jarak": 1}}
 {"kata": "ൻ ഇഷ ടമ ണ", "frasa": "ൻ ഇഷ ടമ ണ", "padanan": ["aku suka menonton tv"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "662295", "rid": "", "jarak": 1}}
+{"kata": "adakah anda", "frasa": "adakah anda", "padanan": ["apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "adakah anda nampak", "frasa": "adakah anda nampak", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "adalah nombor", "frasa": "adalah nombor", "padanan": ["adalah bilangan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "akan kembali", "frasa": "akan kembali", "padanan": ["akan kembali"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "akan pergi", "frasa": "akan pergi", "padanan": ["akan pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "anda masa", "frasa": "anda masa", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anda masa waktu", "frasa": "anda masa waktu", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anda nampak", "frasa": "anda nampak", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anda nampak pekerja", "frasa": "anda nampak pekerja", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "anjing itu", "frasa": "anjing itu", "padanan": ["anjing itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "awak ada", "frasa": "awak ada", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "awak tidak", "frasa": "awak tidak", "padanan": ["kamu tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bahasa inggeris", "frasa": "bahasa inggeris", "padanan": ["bahasa inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bahasa jepun", "frasa": "bahasa jepun", "padanan": ["bahasa jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bekerja di", "frasa": "bekerja di", "padanan": ["bekerja di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "bersempadan dengan", "frasa": "bersempadan dengan", "padanan": ["berbatasan dengan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "betul betul", "frasa": "betul betul", "padanan": ["benar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bilakah awak", "frasa": "bilakah awak", "padanan": ["kapan kamu", "kapan kamu akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bilik air", "frasa": "bilik air", "padanan": ["kamar mandi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "bolehkah saya", "frasa": "bolehkah saya", "padanan": ["bolehkah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "buku di", "frasa": "buku di", "padanan": ["buku di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "buku itu", "frasa": "buku itu", "padanan": ["buku itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "dan juga", "frasa": "dan juga", "padanan": ["dan juga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "dengan baik", "frasa": "dengan baik", "padanan": ["dengan baik"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di bawah", "frasa": "di bawah", "padanan": ["di bawah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di dalam", "frasa": "di dalam", "padanan": ["di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "di dalam bilik", "frasa": "di dalam bilik", "padanan": ["di kamar", "di kamar mandi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "di dunia", "frasa": "di dunia", "padanan": ["di dunia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di jalan", "frasa": "di jalan", "padanan": ["di jalan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di mana", "frasa": "di mana", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di persidangan", "frasa": "di persidangan", "padanan": ["di sebuah", "di sebuah konferensi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "di rumah", "frasa": "di rumah", "padanan": ["di rumah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di sana", "frasa": "di sana", "padanan": ["di sana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di sini", "frasa": "di sini", "padanan": ["di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "di taman", "frasa": "di taman", "padanan": ["di taman"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "dia hanya", "frasa": "dia hanya", "padanan": ["dia hanya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "dia telah", "frasa": "dia telah", "padanan": ["dia sudah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "dia tidak", "frasa": "dia tidak", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "dua ekor", "frasa": "dua ekor", "padanan": ["dua ekor"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "hari ini", "frasa": "hari ini", "padanan": ["hari ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "ingin tahu", "frasa": "ingin tahu", "padanan": ["penasaran"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ini adalah", "frasa": "ini adalah", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "ini sangat", "frasa": "ini sangat", "padanan": ["ini sangat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "jam tangan", "frasa": "jam tangan", "padanan": ["jam tangan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "kadang kadang saya", "frasa": "kadang kadang saya", "padanan": ["kadang aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "kadang saya", "frasa": "kadang saya", "padanan": ["kadang aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "kami tidak", "frasa": "kami tidak", "padanan": ["kami tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "ke paris", "frasa": "ke paris", "padanan": ["ke paris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "kenapa awak", "frasa": "kenapa awak", "padanan": ["kenapa kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "lebih baik", "frasa": "lebih baik", "padanan": ["lebih baik"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "makan epal", "frasa": "makan epal", "padanan": ["makan apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "masa waktu", "frasa": "masa waktu", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "masa waktu di", "frasa": "masa waktu di", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "menyelesaikan masalah", "frasa": "menyelesaikan masalah", "padanan": ["menyelesaikan masalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "nak pergi", "frasa": "nak pergi", "padanan": ["ingin pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "pekerja anda", "frasa": "pekerja anda", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "pekerja anda masa", "frasa": "pekerja anda masa", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "pergi ke sekolah", "frasa": "pergi ke sekolah", "padanan": ["ke sekolah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "perkara yang", "frasa": "perkara yang", "padanan": ["hal yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "pulau ini", "frasa": "pulau ini", "padanan": ["pulau itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sampai di", "frasa": "sampai di", "padanan": ["sampai di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "sampai di sana", "frasa": "sampai di sana", "padanan": ["sampai di", "sampai di sana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya akan", "frasa": "saya akan", "padanan": ["akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya ingin", "frasa": "saya ingin", "padanan": ["aku penasaran"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya ingin tahu", "frasa": "saya ingin tahu", "padanan": ["aku penasaran"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya mahu", "frasa": "saya mahu", "padanan": ["saya ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya nak", "frasa": "saya nak", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya sedang", "frasa": "saya sedang", "padanan": ["aku sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya suka", "frasa": "saya suka", "padanan": ["aku suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya tahu", "frasa": "saya tahu", "padanan": ["aku tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya tak", "frasa": "saya tak", "padanan": ["saya tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "saya tidak", "frasa": "saya tidak", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "sedang makan", "frasa": "sedang makan", "padanan": ["sedang makan", "sedang makan apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "setiap hari", "frasa": "setiap hari", "padanan": ["setiap hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "sungguh malang", "frasa": "sungguh malang", "padanan": ["celaka celaka", "celaka celaka celakalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tahun baru", "frasa": "tahun baru", "padanan": ["tahun baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "tahun lepas", "frasa": "tahun lepas", "padanan": ["tahun lalu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tertanya tanya", "frasa": "tertanya tanya", "padanan": ["penasaran"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tidak boleh", "frasa": "tidak boleh", "padanan": ["tidak bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tidak mempunyai", "frasa": "tidak mempunyai", "padanan": ["tidak punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tidak pernah", "frasa": "tidak pernah", "padanan": ["pernah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tidak suka", "frasa": "tidak suka", "padanan": ["tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "tom berkata", "frasa": "tom berkata", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom tidak", "frasa": "tom tidak", "padanan": ["tom tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "untuk membantu", "frasa": "untuk membantu", "padanan": ["untuk membantu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}
+{"kata": "waktu di", "frasa": "waktu di", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "waktu di persidangan", "frasa": "waktu di persidangan", "padanan": ["mantan majikan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "yang sama", "frasa": "yang sama", "padanan": ["yang sama"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "identik", "flag": ["identik"]}}

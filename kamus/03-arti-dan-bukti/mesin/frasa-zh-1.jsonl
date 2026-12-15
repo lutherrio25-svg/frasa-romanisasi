@@ -7229,3 +7229,741 @@
 {"kata": "黎巴嫩 菜肴", "frasa": "黎巴嫩 菜肴", "padanan": ["masakan lebanon"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12686314", "rid": "12662774", "jarak": 2}}
 {"kata": "黑色 的 貓嗎", "frasa": "黑色 的 貓嗎", "padanan": ["kucing hitam"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "832998", "rid": "7024456", "jarak": 2}}
 {"kata": "點了 蘋果汁", "frasa": "點了 蘋果汁", "padanan": ["memesan jus apel"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13166918", "rid": "11962179", "jarak": 2}}
+{"kata": ", 你", "frasa": ", 你", "padanan": ["punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "， 卻", "frasa": "， 卻", "padanan": ["tapi tidak", "tapi tidak ada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": ", 我", "frasa": ", 我", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "， 骨", "frasa": "， 骨", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "， 骨 頭就會", "frasa": "， 骨 頭就會", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "tom 是", "frasa": "tom 是", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "tom 是 我", "frasa": "tom 是 我", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一 整晚", "frasa": "一 整晚", "padanan": ["sepanjang malam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一张 近照", "frasa": "一张 近照", "padanan": ["terbaru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一张 近照 吗", "frasa": "一张 近照 吗", "padanan": ["terbaru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一张 近照 吗 ?", "frasa": "一张 近照 吗 ?", "padanan": ["terbaru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "一本 書", "frasa": "一本 書", "padanan": ["buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一杯 水", "frasa": "一杯 水", "padanan": ["segelas air"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一杯 水 。", "frasa": "一杯 水 。", "padanan": ["segelas air"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "一條 新", "frasa": "一條 新", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一條 新 裙子", "frasa": "一條 新 裙子", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "一條 新 裙子 給我", "frasa": "一條 新 裙子 給我", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "上 最高", "frasa": "上 最高", "padanan": ["langit tertinggi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "上 最高 的", "frasa": "上 最高 的", "padanan": ["langit tertinggi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "上帝 保", "frasa": "上帝 保", "padanan": ["tuhan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "下雨 。", "frasa": "下雨 。", "padanan": ["turun hujan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "下雨 了", "frasa": "下雨 了", "padanan": ["hujan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 可能", "frasa": "不 可能", "padanan": ["tidak mungkin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 同意", "frasa": "不 同意", "padanan": ["tidak setuju"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 喜", "frasa": "不 喜", "padanan": ["tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 喜 欢", "frasa": "不 喜 欢", "padanan": ["tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 喜 歡", "frasa": "不 喜 歡", "padanan": ["tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 太", "frasa": "不 太", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 明白", "frasa": "不 明白", "padanan": ["tidak mengerti"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 明白 。", "frasa": "不 明白 。", "padanan": ["tidak paham"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "不 看电视", "frasa": "不 看电视", "padanan": ["tidak menonton"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 看电视 。", "frasa": "不 看电视 。", "padanan": ["tidak menonton"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "不 知道", "frasa": "不 知道", "padanan": ["tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 知道 。", "frasa": "不 知道 。", "padanan": ["tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "不 知道 他", "frasa": "不 知道 他", "padanan": ["tidak tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 舒", "frasa": "不 舒", "padanan": ["tidak enak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 舒 服", "frasa": "不 舒 服", "padanan": ["tidak enak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 重要", "frasa": "不 重要", "padanan": ["tidak penting"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不 重要 。", "frasa": "不 重要 。", "padanan": ["tidak penting"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "不会 说", "frasa": "不会 说", "padanan": ["tidak bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不到 你", "frasa": "不到 你", "padanan": ["dapat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不好 意", "frasa": "不好 意", "padanan": ["maaf"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不好 意 思", "frasa": "不好 意 思", "padanan": ["maaf"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不好 意 思 ,", "frasa": "不好 意 思 ,", "padanan": ["maaf"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "不是 医生", "frasa": "不是 医生", "padanan": ["bukan dokter"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不是 我", "frasa": "不是 我", "padanan": ["bukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不是 我 的", "frasa": "不是 我 的", "padanan": ["bukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不是 猫", "frasa": "不是 猫", "padanan": ["bukan kucing", "bukan kucing itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不要 哭", "frasa": "不要 哭", "padanan": ["janganlah menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "不要 死", "frasa": "不要 死", "padanan": ["jangan mati"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "世界 上", "frasa": "世界 上", "padanan": ["pencakar langit"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "世界 上 最高", "frasa": "世界 上 最高", "padanan": ["pencakar langit tertinggi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "世界 上 最高 的", "frasa": "世界 上 最高 的", "padanan": ["pencakar langit tertinggi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "世界 的", "frasa": "世界 的", "padanan": ["dunia ini", "dunia ini mengecewakanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "世界 的 教", "frasa": "世界 的 教", "padanan": ["dunia ini", "dunia ini mengecewakanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "中国 菜", "frasa": "中国 菜", "padanan": ["makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "中文 。", "frasa": "中文 。", "padanan": ["berbahasa cina"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "举起手来 !", "frasa": "举起手来 !", "padanan": ["angkat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "么 ?", "frasa": "么 ?", "padanan": ["apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "么 时候", "frasa": "么 时候", "padanan": ["jam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "么 都", "frasa": "么 都", "padanan": ["apa apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "也 不", "frasa": "也 不", "padanan": ["juga tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "也 是", "frasa": "也 是", "padanan": ["juga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "也 說", "frasa": "也 說", "padanan": ["juga bisa", "juga bisa bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "也 說 法文", "frasa": "也 說 法文", "padanan": ["juga bisa", "juga bisa bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "买 了", "frasa": "买 了", "padanan": ["membeli"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 一條", "frasa": "了 一條", "padanan": ["rok baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 一條 新", "frasa": "了 一條 新", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 一條 新 裙子", "frasa": "了 一條 新 裙子", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 嗎", "frasa": "了 嗎", "padanan": ["makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 我", "frasa": "了 我", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 我 的", "frasa": "了 我 的", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 没", "frasa": "了 没", "padanan": ["sudah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 没有", "frasa": "了 没有", "padanan": ["sudah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 没有 ？", "frasa": "了 没有 ？", "padanan": ["sudah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "了 马路", "frasa": "了 马路", "padanan": ["menyeberang jalan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "了 马路 。", "frasa": "了 马路 。", "padanan": ["menyeberang jalan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "人 ?", "frasa": "人 ?", "padanan": ["mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "人 理解", "frasa": "人 理解", "padanan": ["yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "人 都", "frasa": "人 都", "padanan": ["orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "什 么", "frasa": "什 么", "padanan": ["apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "什 么 ?", "frasa": "什 么 ?", "padanan": ["apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "什 么 时候", "frasa": "什 么 时候", "padanan": ["jam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "什 么 都", "frasa": "什 么 都", "padanan": ["apa apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "什 麼 ?", "frasa": "什 麼 ?", "padanan": ["lakukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "今天 是", "frasa": "今天 是", "padanan": ["hari ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "从没 去过", "frasa": "从没 去过", "padanan": ["belum pernah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 不", "frasa": "他 不", "padanan": ["dia tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 不 喜", "frasa": "他 不 喜", "padanan": ["dia tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 不是", "frasa": "他 不是", "padanan": ["bukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 不是 我", "frasa": "他 不是 我", "padanan": ["dia bukan", "dia bukan pacarku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 从", "frasa": "他 从", "padanan": ["dia kembali"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 住", "frasa": "他 住", "padanan": ["dia tinggal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 住 在", "frasa": "他 住 在", "padanan": ["dia tinggal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 去", "frasa": "他 去", "padanan": ["dia pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 喜", "frasa": "他 喜", "padanan": ["dia suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 在", "frasa": "他 在", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 常常", "frasa": "他 常常", "padanan": ["dia sering"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 很", "frasa": "他 很", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 昨天", "frasa": "他 昨天", "padanan": ["dia meninggal", "dia meninggal kemarin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 是", "frasa": "他 是", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 是 个", "frasa": "他 是 个", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 是 個", "frasa": "他 是 個", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 是 我", "frasa": "他 是 我", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 是 我 的", "frasa": "他 是 我 的", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 没有", "frasa": "他 没有", "padanan": ["dia tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 的", "frasa": "他 的", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 跑", "frasa": "他 跑", "padanan": ["dia berlari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他 还", "frasa": "他 还", "padanan": ["dia masih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他們 在", "frasa": "他們 在", "padanan": ["mereka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他會 等", "frasa": "他會 等", "padanan": ["dia akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "他會 說", "frasa": "他會 說", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "伸 懶", "frasa": "伸 懶", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "伸 懶 腰", "frasa": "伸 懶 腰", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "住 在", "frasa": "住 在", "padanan": ["tinggal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "住 在 这里", "frasa": "住 在 这里", "padanan": ["tinggal di", "tinggal di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 不", "frasa": "你 不", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 不 喜", "frasa": "你 不 喜", "padanan": ["kamu tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 不必", "frasa": "你 不必", "padanan": ["kamu tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 为", "frasa": "你 为", "padanan": ["mengapa kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 为 什", "frasa": "你 为 什", "padanan": ["mengapa kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 为 什 么", "frasa": "你 为 什 么", "padanan": ["mengapa kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 什", "frasa": "你 什", "padanan": ["kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 什 么", "frasa": "你 什 么", "padanan": ["kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 什 麼", "frasa": "你 什 麼", "padanan": ["kapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 到底", "frasa": "你 到底", "padanan": ["kamu kenapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 去", "frasa": "你 去", "padanan": ["ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 叫", "frasa": "你 叫", "padanan": ["kamu siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 叫 什", "frasa": "你 叫 什", "padanan": ["kamu siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 可以", "frasa": "你 可以", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 吃饭", "frasa": "你 吃饭", "padanan": ["kamu sudah", "kamu sudah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 吃饭 了", "frasa": "你 吃饭 了", "padanan": ["kamu sudah", "kamu sudah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 喜 欢", "frasa": "你 喜 欢", "padanan": ["apakah kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 喜 歡", "frasa": "你 喜 歡", "padanan": ["olah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 在 看", "frasa": "你 在 看", "padanan": ["loe lagi", "loe lagi ngeliatin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 在 看 什", "frasa": "你 在 看 什", "padanan": ["apa yang sedang kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 完全", "frasa": "你 完全", "padanan": ["memang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 应该", "frasa": "你 应该", "padanan": ["harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 很", "frasa": "你 很", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 很 有钱", "frasa": "你 很 有钱", "padanan": ["kamu kaya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 必須", "frasa": "你 必須", "padanan": ["kamu harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 忙", "frasa": "你 忙", "padanan": ["anda sibuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 想 去", "frasa": "你 想 去", "padanan": ["anda ingin pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 會", "frasa": "你 會", "padanan": ["kamu bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 生日快乐", "frasa": "你 生日快乐", "padanan": ["selamat ulang", "selamat ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 生日快乐 。", "frasa": "你 生日快乐 。", "padanan": ["selamat ulang", "selamat ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "你 的", "frasa": "你 的", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 相信", "frasa": "你 相信", "padanan": ["apakah anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 相信 上帝", "frasa": "你 相信 上帝", "padanan": ["anda percaya", "anda percaya pada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 知道", "frasa": "你 知道", "padanan": ["apakah kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 确定", "frasa": "你 确定", "padanan": ["kau yakin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 确定 吗", "frasa": "你 确定 吗", "padanan": ["kau yakin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 要", "frasa": "你 要", "padanan": ["apa yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 该", "frasa": "你 该", "padanan": ["kamu harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 赢", "frasa": "你 赢", "padanan": ["kamu menang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你 赢 了", "frasa": "你 赢 了", "padanan": ["kamu menang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你们 去", "frasa": "你们 去", "padanan": ["mau ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "你好 !", "frasa": "你好 !", "padanan": ["halo"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "使用 我", "frasa": "使用 我", "padanan": ["menggunakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "使用 我 的", "frasa": "使用 我 的", "padanan": ["menggunakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "來 到 tatoeba", "frasa": "來 到 tatoeba", "padanan": ["datang di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "來 決定", "frasa": "來 決定", "padanan": ["terserah padamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "來 決定 。", "frasa": "來 決定 。", "padanan": ["terserah padamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "個 好人", "frasa": "個 好人", "padanan": ["yang baik"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "個 好人 。", "frasa": "個 好人 。", "padanan": ["yang baik"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "做 了 一條", "frasa": "做 了 一條", "padanan": ["membuatkan saya", "membuatkan saya rok"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "做 了 一條 新", "frasa": "做 了 一條 新", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "做 什", "frasa": "做 什", "padanan": ["kamu lakukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "做 什 麼", "frasa": "做 什 麼", "padanan": ["kamu lakukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "做 什 麼 ?", "frasa": "做 什 麼 ?", "padanan": ["kamu lakukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "像 他", "frasa": "像 他", "padanan": ["mirip dengan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "八十 歲", "frasa": "八十 歲", "padanan": ["beliau berusia", "beliau berusia delapan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "关门 。", "frasa": "关门 。", "padanan": ["tutup pintunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "再也 不", "frasa": "再也 不", "padanan": ["sudah tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "写信 。", "frasa": "写信 。", "padanan": ["surat untuk"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "准备 好了吗", "frasa": "准备 好了吗", "padanan": ["anda siap"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "准备 好了吗 ?", "frasa": "准备 好了吗 ?", "padanan": ["anda siap"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "几串 烤", "frasa": "几串 烤", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "几串 烤 羊", "frasa": "几串 烤 羊", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "几串 烤 羊 肉", "frasa": "几串 烤 羊 肉", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "几点 了", "frasa": "几点 了", "padanan": ["jam berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "几点 了 ？", "frasa": "几点 了 ？", "padanan": ["jam berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "几点 睡", "frasa": "几点 睡", "padanan": ["jam berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "几点 睡 的", "frasa": "几点 睡 的", "padanan": ["jam berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "出生 在", "frasa": "出生 在", "padanan": ["lahir di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "别 把", "frasa": "别 把", "padanan": ["jangan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "厕所 在", "frasa": "厕所 在", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 了", "frasa": "去 了", "padanan": ["ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 哪儿", "frasa": "去 哪儿", "padanan": ["pergi ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 哪裡", "frasa": "去 哪裡", "padanan": ["pergi ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 哪裡 ?", "frasa": "去 哪裡 ?", "padanan": ["pergi ke", "pergi ke mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "去 哪里", "frasa": "去 哪里", "padanan": ["ke mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 巴黎 。", "frasa": "去 巴黎 。", "padanan": ["pergi ke", "pergi ke paris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "去 看", "frasa": "去 看", "padanan": ["pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 看病", "frasa": "去 看病", "padanan": ["pergi ke", "pergi ke dokter"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 過非", "frasa": "去 過非", "padanan": ["pergi ke", "pergi ke afrika"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 過非 洲", "frasa": "去 過非 洲", "padanan": ["pergi ke", "pergi ke afrika"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 那裡", "frasa": "去 那裡", "padanan": ["pergi ke", "pergi ke sana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "去 那裡 。", "frasa": "去 那裡 。", "padanan": ["pergi ke", "pergi ke sana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "叫 什 么", "frasa": "叫 什 么", "padanan": ["nama kamu", "nama kamu siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "叫 什 么 名字", "frasa": "叫 什 么 名字", "padanan": ["nama anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "可以 使用", "frasa": "可以 使用", "padanan": ["menggunakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "可以 回家", "frasa": "可以 回家", "padanan": ["boleh pulang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "可以 把", "frasa": "可以 把", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 了", "frasa": "吃 了", "padanan": ["apakah kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 几串", "frasa": "吃 几串", "padanan": ["kebab yang", "kebab yang anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 几串 烤", "frasa": "吃 几串 烤", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 几串 烤 羊", "frasa": "吃 几串 烤 羊", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 午", "frasa": "吃 午", "padanan": ["makan siang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 晚飯", "frasa": "吃 晚飯", "padanan": ["makan malam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 晚飯 了", "frasa": "吃 晚飯 了", "padanan": ["makan malam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 米饭", "frasa": "吃 米饭", "padanan": ["makan nasi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 米饭 。", "frasa": "吃 米饭 。", "padanan": ["makan nasi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "吃 蘋", "frasa": "吃 蘋", "padanan": ["makan apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃 蘋 果", "frasa": "吃 蘋 果", "padanan": ["makan apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吃饭 了", "frasa": "吃饭 了", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "同意 你", "frasa": "同意 你", "padanan": ["setuju"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "名字 是", "frasa": "名字 是", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吸 煙", "frasa": "吸 煙", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "吸 煙 的", "frasa": "吸 煙 的", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "告诉 我", "frasa": "告诉 我", "padanan": ["beri tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "哪本 是", "frasa": "哪本 是", "padanan": ["bukumu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "哪本書 是", "frasa": "哪本書 是", "padanan": ["bukumu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "哪裡 ?", "frasa": "哪裡 ?", "padanan": ["ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "哪里 人", "frasa": "哪里 人", "padanan": ["dari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "哪里 人 ?", "frasa": "哪里 人 ?", "padanan": ["dari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "哭 了", "frasa": "哭 了", "padanan": ["menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢", "frasa": "喜 欢", "padanan": ["suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢 你", "frasa": "喜 欢 你", "padanan": ["suka kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢 唱歌", "frasa": "喜 欢 唱歌", "padanan": ["suka bernyanyi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢 巧", "frasa": "喜 欢 巧", "padanan": ["suka cokelat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢 巧 克力", "frasa": "喜 欢 巧 克力", "padanan": ["suka cokelat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢 日本", "frasa": "喜 欢 日本", "padanan": ["suka masakan", "suka masakan jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢猫", "frasa": "喜 欢猫", "padanan": ["suka kucing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢猫 。", "frasa": "喜 欢猫 。", "padanan": ["suka kucing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "喜 欢苹", "frasa": "喜 欢苹", "padanan": ["suka apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 欢苹 果", "frasa": "喜 欢苹 果", "padanan": ["suka apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡", "frasa": "喜 歡", "padanan": ["suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡 你", "frasa": "喜 歡 你", "padanan": ["suka kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡 喝咖啡", "frasa": "喜 歡 喝咖啡", "padanan": ["suka kopi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡吃西", "frasa": "喜 歡吃西", "padanan": ["suka makan", "suka makan semangka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡吃西 瓜", "frasa": "喜 歡吃西 瓜", "padanan": ["suka makan", "suka makan semangka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡聽", "frasa": "喜 歡聽", "padanan": ["suka mendengarkan", "suka mendengarkan radio"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡蘋", "frasa": "喜 歡蘋", "padanan": ["suka apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喜 歡蘋 果", "frasa": "喜 歡蘋 果", "padanan": ["suka apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喝 什", "frasa": "喝 什", "padanan": ["minum"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喝 什 么", "frasa": "喝 什 么", "padanan": ["minum apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "喝 什 么 ?", "frasa": "喝 什 么 ?", "padanan": ["minum apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "嗨 ,", "frasa": "嗨 ,", "padanan": ["hai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "嗨 , 你", "frasa": "嗨 , 你", "padanan": ["hai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "回家 了", "frasa": "回家 了", "padanan": ["rumah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "回来 了", "frasa": "回来 了", "padanan": ["cina"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "土 星是", "frasa": "土 星是", "padanan": ["saturnus adalah", "saturnus adalah planet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "土 星是 太陽系", "frasa": "土 星是 太陽系", "padanan": ["saturnus adalah", "saturnus adalah planet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "土 星是 太陽系 中", "frasa": "土 星是 太陽系 中", "padanan": ["saturnus adalah planet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 做", "frasa": "在 做", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 吃", "frasa": "在 吃", "padanan": ["sedang makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 吃 蘋", "frasa": "在 吃 蘋", "padanan": ["sedang makan apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 吃 蘋 果", "frasa": "在 吃 蘋 果", "padanan": ["sedang makan apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 哪", "frasa": "在 哪", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 哪裡", "frasa": "在 哪裡", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 哪裡 ?", "frasa": "在 哪裡 ?", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "在 哪里", "frasa": "在 哪里", "padanan": ["di mana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 哪里 ?", "frasa": "在 哪里 ?", "padanan": ["mana kamar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "在 找", "frasa": "在 找", "padanan": ["sesuatu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 找 什", "frasa": "在 找 什", "padanan": ["mencari sesuatu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 找 什 么", "frasa": "在 找 什 么", "padanan": ["sesuatu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 看", "frasa": "在 看", "padanan": ["yang sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 看 什", "frasa": "在 看 什", "padanan": ["loe lagi", "loe lagi ngeliatin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 聽", "frasa": "在 聽", "padanan": ["sedang mendengarkan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 这儿", "frasa": "在 这儿", "padanan": ["sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 这里", "frasa": "在 这里", "padanan": ["sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 这里 。", "frasa": "在 这里 。", "padanan": ["tinggal di", "tinggal di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "在 那裡", "frasa": "在 那裡", "padanan": ["di sana"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在 银行", "frasa": "在 银行", "padanan": ["bekerja di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "在家 吗", "frasa": "在家 吗", "padanan": ["kamu ada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "夏 天", "frasa": "夏 天", "padanan": ["musim panas"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "多 大", "frasa": "多 大", "padanan": ["umur berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "多久 ?", "frasa": "多久 ?", "padanan": ["di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "多少 ？", "frasa": "多少 ？", "padanan": ["teleponmu berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "夢 。", "frasa": "夢 。", "padanan": ["mimpiku semalam", "mimpiku semalam aneh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "大家 都", "frasa": "大家 都", "padanan": ["semua orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "太大 了", "frasa": "太大 了", "padanan": ["terlalu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "太陽系 中", "frasa": "太陽系 中", "padanan": ["planet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 不", "frasa": "她 不", "padanan": ["dia tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 不 喜", "frasa": "她 不 喜", "padanan": ["dia tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 出去", "frasa": "她 出去", "padanan": ["dia pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 出去 買些", "frasa": "她 出去 買些", "padanan": ["dia pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 在", "frasa": "她 在", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 很", "frasa": "她 很", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 想", "frasa": "她 想", "padanan": ["dia ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 是", "frasa": "她 是", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 是 我", "frasa": "她 是 我", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "她 是 我 的", "frasa": "她 是 我 的", "padanan": ["dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "好了吗 ?", "frasa": "好了吗 ?", "padanan": ["siap"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "孩 子", "frasa": "孩 子", "padanan": ["anak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "完成 了", "frasa": "完成 了", "padanan": ["selesai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "富士山 。", "frasa": "富士山 。", "padanan": ["mendaki gunung", "mendaki gunung fuji"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "对不起 ,", "frasa": "对不起 ,", "padanan": ["maaf"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "對 的", "frasa": "對 的", "padanan": ["benar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "對 西", "frasa": "對 西", "padanan": ["tertarik dengan", "tertarik dengan catur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "對 西 洋", "frasa": "對 西 洋", "padanan": ["tertarik dengan", "tertarik dengan catur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "就是 人生", "frasa": "就是 人生", "padanan": ["adalah kehidupan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "巧 克力", "frasa": "巧 克力", "padanan": ["cokelat panas"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "己 做", "frasa": "己 做", "padanan": ["sendiri"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "巴黎 是", "frasa": "巴黎 是", "padanan": ["paris adalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "幽 默 感", "frasa": "幽 默 感", "padanan": ["selera humor", "selera humor yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "很 多次", "frasa": "很 多次", "padanan": ["berkali kali"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "很 好", "frasa": "很 好", "padanan": ["baik"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "很 热", "frasa": "很 热", "padanan": ["sangat panas"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "很 热 。", "frasa": "很 热 。", "padanan": ["sangat panas"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "很 高興", "frasa": "很 高興", "padanan": ["bertemu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "很多 书", "frasa": "很多 书", "padanan": ["banyak buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "很多 书 。", "frasa": "很多 书 。", "padanan": ["banyak buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "很多 钱", "frasa": "很多 钱", "padanan": ["banyak uang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "很多 钱 。", "frasa": "很多 钱 。", "padanan": ["banyak uang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "得 這樣", "frasa": "得 這樣", "padanan": ["merasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "忘 了", "frasa": "忘 了", "padanan": ["lupa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "快樂 !", "frasa": "快樂 !", "padanan": ["tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "想 去", "frasa": "想 去", "padanan": ["ingin pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 去 哪裡", "frasa": "想 去 哪裡", "padanan": ["ingin pergi ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 吃 几串", "frasa": "想 吃 几串", "padanan": ["kebab yang", "kebab yang anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 吃 几串 烤", "frasa": "想 吃 几串 烤", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 和", "frasa": "想 和", "padanan": ["ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 喝", "frasa": "想 喝", "padanan": ["ingin minum"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 喝 什", "frasa": "想 喝 什", "padanan": ["ingin minum"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 喝 什 么", "frasa": "想 喝 什 么", "padanan": ["ingin minum apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 喝點", "frasa": "想 喝點", "padanan": ["mau"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 的", "frasa": "想 的", "padanan": ["berpikir begitu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 的 。", "frasa": "想 的 。", "padanan": ["berpikir begitu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "想 知道", "frasa": "想 知道", "padanan": ["ingin tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "想 知道 。", "frasa": "想 知道 。", "padanan": ["ingin tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "愛 你", "frasa": "愛 你", "padanan": ["cinta kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "愛 你 ！", "frasa": "愛 你 ！", "padanan": ["cinta kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "感 。", "frasa": "感 。", "padanan": ["selera humor", "selera humor yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "懶 腰", "frasa": "懶 腰", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "懶 腰 ，", "frasa": "懶 腰 ，", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "我 16", "frasa": "我 16", "padanan": ["umur saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "我 一杯", "frasa": "我 一杯", "padanan": ["segelas air", "segelas air putih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 一杯 水", "frasa": "我 一杯 水", "padanan": ["segelas air", "segelas air putih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不", "frasa": "我 不", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不 同意", "frasa": "我 不 同意", "padanan": ["aku tidak setuju"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不 喜 欢", "frasa": "我 不 喜 欢", "padanan": ["aku tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不 喜 歡", "frasa": "我 不 喜 歡", "padanan": ["saya tidak suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不 知道 他", "frasa": "我 不 知道 他", "padanan": ["aku tidak tahu dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不会", "frasa": "我 不会", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不在乎", "frasa": "我 不在乎", "padanan": ["aku tidak", "aku tidak peduli"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不想", "frasa": "我 不想", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不是", "frasa": "我 不是", "padanan": ["aku bukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不會", "frasa": "我 不會", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 不能", "frasa": "我 不能", "padanan": ["saya tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 也", "frasa": "我 也", "padanan": ["aku juga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 也 不", "frasa": "我 也 不", "padanan": ["aku juga", "aku juga tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 也 是", "frasa": "我 也 是", "padanan": ["aku juga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 伸", "frasa": "我 伸", "padanan": ["bunyinya kretek", "bunyinya kretek kretek"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 伸 懶", "frasa": "我 伸 懶", "padanan": ["bunyinya kretek", "bunyinya kretek kretek"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 住", "frasa": "我 住", "padanan": ["saya tinggal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 住 在", "frasa": "我 住 在", "padanan": ["saya tinggal"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 做", "frasa": "我 做", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 做 不到", "frasa": "我 做 不到", "padanan": ["aku tidak bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 再也", "frasa": "我 再也", "padanan": ["aku sudah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 再也 不", "frasa": "我 再也 不", "padanan": ["aku sudah tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 出生", "frasa": "我 出生", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 去", "frasa": "我 去", "padanan": ["saya pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 叫", "frasa": "我 叫", "padanan": ["nama saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 可以", "frasa": "我 可以", "padanan": ["boleh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 可以 看看", "frasa": "我 可以 看看", "padanan": ["saya melihat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 吃", "frasa": "我 吃", "padanan": ["aku makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 吧", "frasa": "我 吧", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 哭", "frasa": "我 哭", "padanan": ["aku menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 哭 了", "frasa": "我 哭 了", "padanan": ["aku menangis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 喜", "frasa": "我 喜", "padanan": ["aku suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 喜 欢", "frasa": "我 喜 欢", "padanan": ["aku suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 喜 歡", "frasa": "我 喜 歡", "padanan": ["aku suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 在", "frasa": "我 在", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 在 吃", "frasa": "我 在 吃", "padanan": ["saya sedang", "saya sedang makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 好", "frasa": "我 好", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 学习", "frasa": "我 学习", "padanan": ["saya belajar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 对", "frasa": "我 对", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 對", "frasa": "我 對", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 對 西", "frasa": "我 對 西", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 對 西 洋", "frasa": "我 對 西 洋", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 已經", "frasa": "我 已經", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 已经", "frasa": "我 已经", "padanan": ["aku sudah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 希望", "frasa": "我 希望", "padanan": ["aku harap"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 從", "frasa": "我 從", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 從 來", "frasa": "我 從 來", "padanan": ["aku belum", "aku belum pernah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 必须", "frasa": "我 必须", "padanan": ["aku harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 想 去", "frasa": "我 想 去", "padanan": ["saya ingin pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 想 和", "frasa": "我 想 和", "padanan": ["ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 想要", "frasa": "我 想要", "padanan": ["aku ingin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 昨天", "frasa": "我 昨天", "padanan": ["kemarin aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 昨晚", "frasa": "我 昨晚", "padanan": ["semalam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 昨晚 做", "frasa": "我 昨晚 做", "padanan": ["semalam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 昨晚 做 了", "frasa": "我 昨晚 做 了", "padanan": ["semalam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 是 个", "frasa": "我 是 个", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 是 日本", "frasa": "我 是 日本", "padanan": ["saya orang", "saya orang jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 最", "frasa": "我 最", "padanan": ["kesukaanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 最 喜", "frasa": "我 最 喜", "padanan": ["kesukaanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 有", "frasa": "我 有", "padanan": ["aku punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 来自", "frasa": "我 来自", "padanan": ["saya dari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 正在", "frasa": "我 正在", "padanan": ["aku sedang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 比", "frasa": "我 比", "padanan": ["aku lebih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 比 你", "frasa": "我 比 你", "padanan": ["aku lebih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 永", "frasa": "我 永", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 永 遠不會", "frasa": "我 永 遠不會", "padanan": ["aku tidak akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 沒", "frasa": "我 沒", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 没", "frasa": "我 没", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 没有", "frasa": "我 没有", "padanan": ["aku tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 父", "frasa": "我 父", "padanan": ["ayah saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 由", "frasa": "我 由", "padanan": ["saya ucapkan", "saya ucapkan terima"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 由 衷", "frasa": "我 由 衷", "padanan": ["saya ucapkan", "saya ucapkan terima"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 的", "frasa": "我 的", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 的 名字", "frasa": "我 的 名字", "padanan": ["saya tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 的 名字 是", "frasa": "我 的 名字 是", "padanan": ["nama saya tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 的 母", "frasa": "我 的 母", "padanan": ["bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 看", "frasa": "我 看", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 看到", "frasa": "我 看到", "padanan": ["aku melihat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 看见", "frasa": "我 看见", "padanan": ["aku melihat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 知道", "frasa": "我 知道", "padanan": ["aku tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 知道 你", "frasa": "我 知道 你", "padanan": ["aku tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 聽", "frasa": "我 聽", "padanan": ["aku dengar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 聽 不到", "frasa": "我 聽 不到", "padanan": ["saya tidak dapat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 聽 不到 你", "frasa": "我 聽 不到 你", "padanan": ["saya tidak dapat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 聽 說", "frasa": "我 聽 說", "padanan": ["aku dengar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 說 的", "frasa": "我 說 的", "padanan": ["aku katakan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 该", "frasa": "我 该", "padanan": ["saya harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 还", "frasa": "我 还", "padanan": ["aku belum"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 还 没", "frasa": "我 还 没", "padanan": ["aku belum"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 需要", "frasa": "我 需要", "padanan": ["aku membutuhkan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我 非常", "frasa": "我 非常", "padanan": ["aku sangat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我们 必须", "frasa": "我们 必须", "padanan": ["kita harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我們 開始", "frasa": "我們 開始", "padanan": ["kita mulai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我們 開始 吧", "frasa": "我們 開始 吧", "padanan": ["kita mulai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我家 离", "frasa": "我家 离", "padanan": ["rumahku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我會給 你", "frasa": "我會給 你", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我現 在", "frasa": "我現 在", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我要 去", "frasa": "我要 去", "padanan": ["saya harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "我覺 得", "frasa": "我覺 得", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "房间 里", "frasa": "房间 里", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "所有 的", "frasa": "所有 的", "padanan": ["semua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "手举 起来", "frasa": "手举 起来", "padanan": ["angkat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "手套 。", "frasa": "手套 。", "padanan": ["sarung tangan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "打 119", "frasa": "打 119", "padanan": ["kebakaran hubungi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit"]}}
+{"kata": "打 119 。", "frasa": "打 119 。", "padanan": ["kebakaran hubungi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["digit", "pinggir"]}}
+{"kata": "打 網球", "frasa": "打 網球", "padanan": ["tenis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "打开 。", "frasa": "打开 。", "padanan": ["nyalakan radionya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "打开 收音机", "frasa": "打开 收音机", "padanan": ["nyalakan radionya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "打开 收音机 。", "frasa": "打开 收音机 。", "padanan": ["nyalakan radionya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "打得 很", "frasa": "打得 很", "padanan": ["pandai bermain", "pandai bermain tenis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "打得 很 好", "frasa": "打得 很 好", "padanan": ["pandai bermain", "pandai bermain tenis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "找 什", "frasa": "找 什", "padanan": ["mencari sesuatu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "找 什 么", "frasa": "找 什 么", "padanan": ["mencari sesuatu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "搬 到", "frasa": "搬 到", "padanan": ["pindah ke"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "救命 呀", "frasa": "救命 呀", "padanan": ["tolong"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "教 育", "frasa": "教 育", "padanan": ["pendidikan di", "pendidikan di dunia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "新 的", "frasa": "新 的", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "新 裙子", "frasa": "新 裙子", "padanan": ["membuatkan saya", "membuatkan saya rok"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "新 裙子 給我", "frasa": "新 裙子 給我", "padanan": ["membuatkan saya", "membuatkan saya rok"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "新年 快樂", "frasa": "新年 快樂", "padanan": ["selamat tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "新年 快樂 !", "frasa": "新年 快樂 !", "padanan": ["selamat tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "新年快乐 !", "frasa": "新年快乐 !", "padanan": ["selamat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "新车 。", "frasa": "新车 。", "padanan": ["mobil baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "无限 的", "frasa": "无限 的", "padanan": ["bahwa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "日本 人", "frasa": "日本 人", "padanan": ["orang jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "明天 早上", "frasa": "明天 早上", "padanan": ["besok pagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "星是 太陽系", "frasa": "星是 太陽系", "padanan": ["adalah planet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "星是 太陽系 中", "frasa": "星是 太陽系 中", "padanan": ["adalah planet"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "昨天 我", "frasa": "昨天 我", "padanan": ["kemarin aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "昨天 是", "frasa": "昨天 是", "padanan": ["kemarin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "昨天 病", "frasa": "昨天 病", "padanan": ["kemarin aku", "kemarin aku sakit"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "昨天 病 了", "frasa": "昨天 病 了", "padanan": ["kemarin aku", "kemarin aku sakit"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "昨晚 做", "frasa": "昨晚 做", "padanan": ["semalam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "昨晚 做 了", "frasa": "昨晚 做 了", "padanan": ["semalam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 個", "frasa": "是 個", "padanan": ["yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 医生", "frasa": "是 医生", "padanan": ["seorang dokter"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 哪里", "frasa": "是 哪里", "padanan": ["berasal dari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 哪里 人", "frasa": "是 哪里 人", "padanan": ["berasal dari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 哪里 人 ?", "frasa": "是 哪里 人 ?", "padanan": ["berasal dari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "是 多少", "frasa": "是 多少", "padanan": ["teleponmu berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 多少 ？", "frasa": "是 多少 ？", "padanan": ["teleponmu berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "是 我", "frasa": "是 我", "padanan": ["adalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 新", "frasa": "是 新", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 新 的", "frasa": "是 新 的", "padanan": ["baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 日本 人", "frasa": "是 日本 人", "padanan": ["orang jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 狗", "frasa": "是 狗", "padanan": ["itu bukan", "itu bukan kucing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 狗 。", "frasa": "是 狗 。", "padanan": ["itu bukan", "itu bukan kucing"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "是 谁", "frasa": "是 谁", "padanan": ["siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 谁 ？", "frasa": "是 谁 ？", "padanan": ["itu siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "是 谁 的", "frasa": "是 谁 的", "padanan": ["milik siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "是 谁 的 ?", "frasa": "是 谁 的 ?", "padanan": ["siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "時間 ？", "frasa": "時間 ？", "padanan": ["waktu berapa", "waktu berapa lama"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "晚上 好", "frasa": "晚上 好", "padanan": ["selamat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "晚上 好 !", "frasa": "晚上 好 !", "padanan": ["selamat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "最 喜", "frasa": "最 喜", "padanan": ["kesukaanku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "最大 的", "frasa": "最大 的", "padanan": ["di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "最深 的", "frasa": "最深 的", "padanan": ["terdalam di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "最高 的", "frasa": "最高 的", "padanan": ["tertinggi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "會 說", "frasa": "會 說", "padanan": ["anda bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "有 一个", "frasa": "有 一个", "padanan": ["punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "有 两个", "frasa": "有 两个", "padanan": ["punya dua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "有 两个 孩", "frasa": "有 两个 孩", "padanan": ["punya dua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "有 很多", "frasa": "有 很多", "padanan": ["punya banyak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "有 很多 书", "frasa": "有 很多 书", "padanan": ["punya banyak", "punya banyak buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "服 穿", "frasa": "服 穿", "padanan": ["gaun ini", "gaun ini kelihatan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "服 穿 起來", "frasa": "服 穿 起來", "padanan": ["gaun ini", "gaun ini kelihatan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "服 穿 起來 是不是", "frasa": "服 穿 起來 是不是", "padanan": ["gaun ini kelihatan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "東西 在", "frasa": "東西 在", "padanan": ["barang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "東西 在 哪裡", "frasa": "東西 在 哪裡", "padanan": ["barang barangmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "果 ？", "frasa": "果 ？", "padanan": ["buah apa", "buah apa yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "校 的", "frasa": "校 的", "padanan": ["sekolah kami"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "欢 你", "frasa": "欢 你", "padanan": ["suka kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "欢 巧", "frasa": "欢 巧", "padanan": ["suka cokelat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "欢 巧 克力", "frasa": "欢 巧 克力", "padanan": ["suka cokelat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "欢 日本", "frasa": "欢 日本", "padanan": ["masakan jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "欢 迎", "frasa": "欢 迎", "padanan": ["datang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "欢 迎 来到", "frasa": "欢 迎 来到", "padanan": ["datang di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "歡 你", "frasa": "歡 你", "padanan": ["suka kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "歡 你 。", "frasa": "歡 你 。", "padanan": ["suka kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "歡 迎", "frasa": "歡 迎", "padanan": ["datang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "歡 迎 來", "frasa": "歡 迎 來", "padanan": ["datang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "歡 迎 來 到", "frasa": "歡 迎 來 到", "padanan": ["datang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "歲 了", "frasa": "歲 了", "padanan": ["berusia delapan", "berusia delapan puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "歲 了 。", "frasa": "歲 了 。", "padanan": ["berusia delapan", "berusia delapan puluh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "死 了", "frasa": "死 了", "padanan": ["mati"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每个 人", "frasa": "每个 人", "padanan": ["orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每個 人", "frasa": "每個 人", "padanan": ["orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每個 人 都", "frasa": "每個 人 都", "padanan": ["semua orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每天 早上", "frasa": "每天 早上", "padanan": ["setiap pagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每天 早上 去", "frasa": "每天 早上 去", "padanan": ["setiap pagi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每天 都", "frasa": "每天 都", "padanan": ["kamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每天 都 学习", "frasa": "每天 都 学习", "padanan": ["setiap hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每當 我", "frasa": "每當 我", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "每當 我 伸", "frasa": "每當 我 伸", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "比 你", "frasa": "比 你", "padanan": ["lebih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "比 較", "frasa": "比 較", "padanan": ["yang lebih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "比 較 高", "frasa": "比 較 高", "padanan": ["lebih tinggi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "水 果 ？", "frasa": "水 果 ？", "padanan": ["buah apa", "buah apa yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "永 远", "frasa": "永 远", "padanan": ["tak akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "永 远 不会", "frasa": "永 远 不会", "padanan": ["pernah sendirian"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汁 。", "frasa": "汁 。", "padanan": ["jus apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "池 塘", "frasa": "池 塘", "padanan": ["kolam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 不", "frasa": "汤姆 不", "padanan": ["tom tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 不 喜", "frasa": "汤姆 不 喜", "padanan": ["tom tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 在", "frasa": "汤姆 在", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 很", "frasa": "汤姆 很", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 是", "frasa": "汤姆 是", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 有", "frasa": "汤姆 有", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 的", "frasa": "汤姆 的", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "汤姆 还", "frasa": "汤姆 还", "padanan": ["tom masih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "決定 。", "frasa": "決定 。", "padanan": ["terserah padamu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "沒 有", "frasa": "沒 有", "padanan": ["tidak punya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "沒 有人", "frasa": "沒 有人", "padanan": ["tidak ada"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "没 人", "frasa": "没 人", "padanan": ["tidak ada", "tidak ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "没 人 理解", "frasa": "没 人 理解", "padanan": ["tidak ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "没吃过 中国", "frasa": "没吃过 中国", "padanan": ["pernah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "没吃过 中国 菜", "frasa": "没吃过 中国 菜", "padanan": ["pernah makan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "没有 人", "frasa": "没有 人", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "没有 人 理解", "frasa": "没有 人 理解", "padanan": ["ada yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "洋 子", "frasa": "洋 子", "padanan": ["yoko"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "游 泳", "frasa": "游 泳", "padanan": ["berenang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "游 泳 。", "frasa": "游 泳 。", "padanan": ["berenang di", "berenang di sungai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "湯姆 不", "frasa": "湯姆 不", "padanan": ["tom tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "湯姆 也", "frasa": "湯姆 也", "padanan": ["tom juga"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "湯姆 也 說", "frasa": "湯姆 也 說", "padanan": ["tom juga", "tom juga bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "湯姆 也 說 法文", "frasa": "湯姆 也 說 法文", "padanan": ["tom juga bisa bahasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "湯姆 和", "frasa": "湯姆 和", "padanan": ["tom dan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "湯姆 對", "frasa": "湯姆 對", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "湯姆 是", "frasa": "湯姆 是", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "湯姆 是 我", "frasa": "湯姆 是 我", "padanan": ["tom adalah"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "準備 好", "frasa": "準備 好", "padanan": ["siap"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "為 什 麼 在", "frasa": "為 什 麼 在", "padanan": ["kamu di sini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "烤 羊", "frasa": "烤 羊", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "烤 羊 肉", "frasa": "烤 羊 肉", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "烤 羊 肉 ?", "frasa": "烤 羊 肉 ?", "padanan": ["anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "煙 的", "frasa": "煙 的", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "煙 的 。", "frasa": "煙 的 。", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "爱 你们", "frasa": "爱 你们", "padanan": ["kelasmu cintai", "kelasmu cintai kedua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "爱 你们 的", "frasa": "爱 你们 的", "padanan": ["kelasmu cintai", "kelasmu cintai kedua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "父 母", "frasa": "父 母", "padanan": ["tua"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "现在 是", "frasa": "现在 是", "padanan": ["sekarang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "理解 我", "frasa": "理解 我", "padanan": ["mengerti aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "甚 麼", "frasa": "甚 麼", "padanan": ["tidak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "生日 快樂", "frasa": "生日 快樂", "padanan": ["ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "生日快乐 。", "frasa": "生日快乐 。", "padanan": ["ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "生病 了", "frasa": "生病 了", "padanan": ["sakit"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "由 衷", "frasa": "由 衷", "padanan": ["lubuk hati", "lubuk hati yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "电话号码 是", "frasa": "电话号码 是", "padanan": ["nomor teleponmu", "nomor teleponmu berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "电话号码 是 多少", "frasa": "电话号码 是 多少", "padanan": ["nomor teleponmu", "nomor teleponmu berapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "病 了", "frasa": "病 了", "padanan": ["sakit"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "百 ，", "frasa": "百 ，", "padanan": ["ratus tiga", "ratus tiga ratus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "的 名字", "frasa": "的 名字", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 名字 是", "frasa": "的 名字 是", "padanan": ["tom"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 夢", "frasa": "的 夢", "padanan": ["mimpiku semalam", "mimpiku semalam aneh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 夢 。", "frasa": "的 夢 。", "padanan": ["mimpiku semalam", "mimpiku semalam aneh"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "的 天氣", "frasa": "的 天氣", "padanan": ["new"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 教", "frasa": "的 教", "padanan": ["pendidikan di", "pendidikan di dunia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 教 育", "frasa": "的 教 育", "padanan": ["pendidikan di", "pendidikan di dunia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 日本", "frasa": "的 日本", "padanan": ["berbeda dengan", "berbeda dengan jepang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 朋", "frasa": "的 朋", "padanan": ["teman"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 朋 友", "frasa": "的 朋 友", "padanan": ["teman"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 東西", "frasa": "的 東西", "padanan": ["barang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 東西 在", "frasa": "的 東西 在", "padanan": ["barang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 東西 在 哪裡", "frasa": "的 東西 在 哪裡", "padanan": ["barang barangmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 母", "frasa": "的 母", "padanan": ["ibunya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 翻译", "frasa": "的 翻译", "padanan": ["dipengaruhi oleh", "dipengaruhi oleh terjemahkan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 行星", "frasa": "的 行星", "padanan": ["surya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 運動 ？", "frasa": "的 運動 ？", "padanan": ["raga macam", "raga macam apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "的 首都", "frasa": "的 首都", "padanan": ["prancis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "的 駕駛執照", "frasa": "的 駕駛執照", "padanan": ["sim anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "相信 上帝", "frasa": "相信 上帝", "padanan": ["anda percaya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "看 什", "frasa": "看 什", "padanan": ["ngeliatin"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "看起来 很", "frasa": "看起来 很", "padanan": ["terlihat"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "眼睛 是", "frasa": "眼睛 是", "padanan": ["biru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "眼睛 是 蓝色", "frasa": "眼睛 是 蓝色", "padanan": ["biru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "眼睛 是 蓝色 的", "frasa": "眼睛 是 蓝色 的", "padanan": ["biru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "睏 了", "frasa": "睏 了", "padanan": ["aku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "睡 了", "frasa": "睡 了", "padanan": ["tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "知道 他", "frasa": "知道 他", "padanan": ["tahu dia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "知道 你", "frasa": "知道 你", "padanan": ["tahu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "祝 你", "frasa": "祝 你", "padanan": ["ulang tahun"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "稍 等", "frasa": "稍 等", "padanan": ["tunggu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "稍 等 一下", "frasa": "稍 等 一下", "padanan": ["tunggu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "穿 起來", "frasa": "穿 起來", "padanan": ["gaun ini", "gaun ini kelihatan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "穿 起來 是不是", "frasa": "穿 起來 是不是", "padanan": ["gaun ini", "gaun ini kelihatan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "穿过 了", "frasa": "穿过 了", "padanan": ["menyeberang jalan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "穿过 了 马路", "frasa": "穿过 了 马路", "padanan": ["menyeberang jalan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "笑 了", "frasa": "笑 了", "padanan": ["tertawa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "笑 什", "frasa": "笑 什", "padanan": ["menertawakan apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "笑 什 么", "frasa": "笑 什 么", "padanan": ["menertawakan apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "等 。", "frasa": "等 。", "padanan": ["tunggu sebentar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "等 一下", "frasa": "等 一下", "padanan": ["tunggu sebentar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "等 一下 。", "frasa": "等 一下 。", "padanan": ["tunggu sebentar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "紐約 的", "frasa": "紐約 的", "padanan": ["cuaca"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "紐約 的 天氣", "frasa": "紐約 的 天氣", "padanan": ["cuaca di new"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "總 是", "frasa": "總 是", "padanan": ["selalu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "總覺 得", "frasa": "總覺 得", "padanan": ["merasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "總覺 得 這樣", "frasa": "總覺 得 這樣", "padanan": ["merasa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "羊 肉", "frasa": "羊 肉", "padanan": ["kebab yang", "kebab yang anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "羊 肉 ？", "frasa": "羊 肉 ？", "padanan": ["kebab yang", "kebab yang anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "耶稣 是", "frasa": "耶稣 是", "padanan": ["yesus dilahirkan", "yesus dilahirkan maria"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "聽 說", "frasa": "聽 說", "padanan": ["dengar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "肉 ？", "frasa": "肉 ？", "padanan": ["kebab yang", "kebab yang anda"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "腰 ，", "frasa": "腰 ，", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "腰 ， 骨", "frasa": "腰 ， 骨", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "自 己", "frasa": "自 己", "padanan": ["sendiri"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "自 己 做", "frasa": "自 己 做", "padanan": ["sendiri"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "舒 服", "frasa": "舒 服", "padanan": ["enak"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "英語 嗎", "frasa": "英語 嗎", "padanan": ["bahasa inggris"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "苹 果", "frasa": "苹 果", "padanan": ["apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "蘋 果", "frasa": "蘋 果", "padanan": ["apel"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "裙子 給我", "frasa": "裙子 給我", "padanan": ["rok baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "裙子 給我 。", "frasa": "裙子 給我 。", "padanan": ["rok baru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "要 去", "frasa": "要 去", "padanan": ["ingin pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "見 到 你", "frasa": "見 到 你", "padanan": ["bertemu denganmu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "见 !", "frasa": "见 !", "padanan": ["jumpa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "說 法文", "frasa": "說 法文", "padanan": ["bahasa prancis"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "誰 的", "frasa": "誰 的", "padanan": ["siapa ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "請 你", "frasa": "請 你", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "請 你 把", "frasa": "請 你 把", "padanan": ["bisa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "請給 我", "frasa": "請給 我", "padanan": ["tolong"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "讓 我", "frasa": "讓 我", "padanan": ["membuatku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "讓 我們", "frasa": "讓 我們", "padanan": ["kita"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "讓 我們 開始", "frasa": "讓 我們 開始", "padanan": ["kita mulai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "讓 我們 開始 吧", "frasa": "讓 我們 開始 吧", "padanan": ["kita mulai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "让 我", "frasa": "让 我", "padanan": ["saya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "让 我们", "frasa": "让 我们", "padanan": ["kita"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "该 去", "frasa": "该 去", "padanan": ["harus"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "该 去 睡觉", "frasa": "该 去 睡觉", "padanan": ["harus tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "该 去 睡觉 了", "frasa": "该 去 睡觉 了", "padanan": ["harus tidur"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "请 你", "frasa": "请 你", "padanan": ["tolong"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "请 把", "frasa": "请 把", "padanan": ["tolong"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "请 稍", "frasa": "请 稍", "padanan": ["mohon tunggu", "mohon tunggu sebentar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "请 稍 等", "frasa": "请 稍 等", "padanan": ["mohon tunggu", "mohon tunggu sebentar"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "请 给", "frasa": "请 给", "padanan": ["tolong"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "请问 ,", "frasa": "请问 ,", "padanan": ["maaf"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "谁 ?", "frasa": "谁 ?", "padanan": ["siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "谁 的", "frasa": "谁 的", "padanan": ["siapa ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "谁 的 ?", "frasa": "谁 的 ?", "padanan": ["siapa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "谢谢 。", "frasa": "谢谢 。", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "谢谢 你", "frasa": "谢谢 你", "padanan": ["terima"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "谢谢 你 。", "frasa": "谢谢 你 。", "padanan": ["terima kasih"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "谢谢您 的", "frasa": "谢谢您 的", "padanan": ["terima"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "買 了", "frasa": "買 了", "padanan": ["membeli"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "赢 了", "frasa": "赢 了", "padanan": ["menang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "走 了", "frasa": "走 了", "padanan": ["pergi"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "起來 是不是", "frasa": "起來 是不是", "padanan": ["gaun ini", "gaun ini kelihatan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "足球 。", "frasa": "足球 。", "padanan": ["sepak bola"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "跟 我 说话", "frasa": "跟 我 说话", "padanan": ["bicara padaku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "踢足球 。", "frasa": "踢足球 。", "padanan": ["sepak bola"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "过去 。", "frasa": "过去 。", "padanan": ["masa lalu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "迎 !", "frasa": "迎 !", "padanan": ["datang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "迎 來", "frasa": "迎 來", "padanan": ["datang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "迎 來 到", "frasa": "迎 來 到", "padanan": ["datang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "迎 来到", "frasa": "迎 来到", "padanan": ["datang di"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "近照 吗", "frasa": "近照 吗", "padanan": ["terbaru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "近照 吗 ?", "frasa": "近照 吗 ?", "padanan": ["terbaru"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "还 没", "frasa": "还 没", "padanan": ["belum"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "这 是", "frasa": "这 是", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "这 是 我", "frasa": "这 是 我", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "这 是 我 的", "frasa": "这 是 我 的", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "这 本书", "frasa": "这 本书", "padanan": ["buku ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "这是 什", "frasa": "这是 什", "padanan": ["apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "这条 鱼", "frasa": "这条 鱼", "padanan": ["ikan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "远 不会", "frasa": "远 不会", "padanan": ["akan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這 不是", "frasa": "這 不是", "padanan": ["ini bukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這個 世界", "frasa": "這個 世界", "padanan": ["pendidikan di", "pendidikan di dunia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這個 世界 的", "frasa": "這個 世界 的", "padanan": ["pendidikan di", "pendidikan di dunia"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這張 書桌", "frasa": "這張 書桌", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這房間 是", "frasa": "這房間 是", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這房間 是 禁止", "frasa": "這房間 是 禁止", "padanan": ["ruangan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這把 椅子", "frasa": "這把 椅子", "padanan": ["kursi ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這是 你", "frasa": "這是 你", "padanan": ["apakah ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這是 我", "frasa": "這是 我", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這是 我 的", "frasa": "這是 我 的", "padanan": ["ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "這本書 。", "frasa": "這本書 。", "padanan": ["buku ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "這本書 是", "frasa": "這本書 是", "padanan": ["buku"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "道歉 。", "frasa": "道歉 。", "padanan": ["minta maaf"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "那 不是", "frasa": "那 不是", "padanan": ["itu bukan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "那 是", "frasa": "那 是", "padanan": ["itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "那 是 什", "frasa": "那 是 什", "padanan": ["itu apa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "那 是 我", "frasa": "那 是 我", "padanan": ["itu"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "都 在", "frasa": "都 在", "padanan": ["semua orang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "都 学习", "frasa": "都 学习", "padanan": ["setiap hari"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "開始 吧", "frasa": "開始 吧", "padanan": ["mulai"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "非常 喜", "frasa": "非常 喜", "padanan": ["sangat suka"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "頭就會 發出", "frasa": "頭就會 發出", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "類型 的", "frasa": "類型 的", "padanan": ["olah raga", "olah raga macam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "類型 的 運動", "frasa": "類型 的 運動", "padanan": ["olah raga", "olah raga macam"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "马路 。", "frasa": "马路 。", "padanan": ["menyeberang jalan"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "骨 頭就會", "frasa": "骨 頭就會", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "骨 頭就會 發出", "frasa": "骨 頭就會 發出", "padanan": ["meregangkan badan", "meregangkan badan bunyinya"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "鱼 是", "frasa": "鱼 是", "padanan": ["ikan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "鱼 是 什", "frasa": "鱼 是 什", "padanan": ["ikan ini"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "麼 事", "frasa": "麼 事", "padanan": ["yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "麼 事 。", "frasa": "麼 事 。", "padanan": ["terjadi di", "terjadi di masa"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}
+{"kata": "默 感", "frasa": "默 感", "padanan": ["selera humor", "selera humor yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "bersih", "flag": []}}
+{"kata": "默 感 。", "frasa": "默 感 。", "padanan": ["selera humor", "selera humor yang"], "hitung": 1, "bukti": {"sumber": "DK padanan-terjemah/frasa", "mutu": "dicurigai", "flag": ["pinggir"]}}

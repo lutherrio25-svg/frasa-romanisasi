@@ -528,7 +528,7 @@
 {"kata": "혼자", "frek": 516, "status": "ada-kandidat"}
 {"kata": "갔", "frek": 517, "status": "kosong"}
 {"kata": "과정", "frek": 518, "status": "TERVERIFIKASI"}
-{"kata": "누가", "frek": 519, "status": "ada-kandidat"}
+{"kata": "누가", "frek": 519, "status": "TERVERIFIKASI"}
 {"kata": "대로", "frek": 520, "status": "ada-kandidat"}
 {"kata": "대부분", "frek": 521, "status": "ada-kandidat"}
 {"kata": "맡", "frek": 522, "status": "kosong"}
@@ -890,7 +890,7 @@
 {"kata": "여름", "frek": 878, "status": "TERVERIFIKASI"}
 {"kata": "일단", "frek": 879, "status": "ada-kandidat"}
 {"kata": "장소", "frek": 880, "status": "TERVERIFIKASI"}
-{"kata": "절대", "frek": 881, "status": "kosong"}
+{"kata": "절대", "frek": 881, "status": "TERVERIFIKASI"}
 {"kata": "책임", "frek": 882, "status": "TERVERIFIKASI"}
 {"kata": "형태", "frek": 883, "status": "TERVERIFIKASI"}
 {"kata": "건물", "frek": 884, "status": "TERVERIFIKASI"}
@@ -1111,7 +1111,7 @@
 {"kata": "시리즈", "frek": 1099, "status": "TERVERIFIKASI"}
 {"kata": "실패", "frek": 1100, "status": "TERVERIFIKASI"}
 {"kata": "실험", "frek": 1101, "status": "ada-kandidat"}
-{"kata": "아냐", "frek": 1102, "status": "kosong"}
+{"kata": "아냐", "frek": 1102, "status": "TERVERIFIKASI"}
 {"kata": "아도", "frek": 1103, "status": "ada-kandidat"}
 {"kata": "접근", "frek": 1104, "status": "TERVERIFIKASI"}
 {"kata": "진정", "frek": 1105, "status": "ada-kandidat"}
@@ -1162,7 +1162,7 @@
 {"kata": "건가", "frek": 1150, "status": "kosong"}
 {"kata": "공사", "frek": 1151, "status": "ada-kandidat"}
 {"kata": "국", "frek": 1152, "status": "TERVERIFIKASI"}
-{"kata": "그만", "frek": 1153, "status": "ada-kandidat"}
+{"kata": "그만", "frek": 1153, "status": "TERVERIFIKASI"}
 {"kata": "기여", "frek": 1154, "status": "TERVERIFIKASI"}
 {"kata": "기존", "frek": 1155, "status": "ada-kandidat"}
 {"kata": "높이", "frek": 1156, "status": "ada-kandidat"}
@@ -1271,12 +1271,12 @@
 {"kata": "주문", "frek": 1259, "status": "TERVERIFIKASI"}
 {"kata": "주인", "frek": 1260, "status": "TERVERIFIKASI"}
 {"kata": "중간", "frek": 1261, "status": "TERVERIFIKASI"}
-{"kata": "지내", "frek": 1262, "status": "ada-kandidat"}
+{"kata": "지내", "frek": 1262, "status": "TERVERIFIKASI"}
 {"kata": "지정", "frek": 1263, "status": "kosong"}
 {"kata": "지지", "frek": 1264, "status": "TERVERIFIKASI"}
 {"kata": "직", "frek": 1265, "status": "TERVERIFIKASI"}
 {"kata": "청", "frek": 1266, "status": "TERVERIFIKASI"}
-{"kata": "출신", "frek": 1267, "status": "ada-kandidat"}
+{"kata": "출신", "frek": 1267, "status": "TERVERIFIKASI"}
 {"kata": "폰", "frek": 1268, "status": "TERVERIFIKASI"}
 {"kata": "고자", "frek": 1269, "status": "ada-kandidat"}
 {"kata": "공주", "frek": 1270, "status": "TERVERIFIKASI"}
@@ -1436,7 +1436,7 @@
 {"kata": "핵", "frek": 1424, "status": "TERVERIFIKASI"}
 {"kata": "협력", "frek": 1425, "status": "TERVERIFIKASI"}
 {"kata": "형성", "frek": 1426, "status": "ada-kandidat"}
-{"kata": "훨씬", "frek": 1427, "status": "ada-kandidat"}
+{"kata": "훨씬", "frek": 1427, "status": "TERVERIFIKASI"}
 {"kata": "강화", "frek": 1428, "status": "ada-kandidat"}
 {"kata": "게요", "frek": 1429, "status": "kosong"}
 {"kata": "권리", "frek": 1430, "status": "TERVERIFIKASI"}
@@ -1629,7 +1629,7 @@
 {"kata": "폭발", "frek": 1617, "status": "TERVERIFIKASI"}
 {"kata": "피해자", "frek": 1618, "status": "TERVERIFIKASI"}
 {"kata": "해야지", "frek": 1619, "status": "kosong"}
-{"kata": "확실", "frek": 1620, "status": "ada-kandidat"}
+{"kata": "확실", "frek": 1620, "status": "TERVERIFIKASI"}
 {"kata": "힘든", "frek": 1621, "status": "kosong"}
 {"kata": "개혁", "frek": 1622, "status": "ada-kandidat"}
 {"kata": "구분", "frek": 1623, "status": "ada-kandidat"}
@@ -1967,7 +1967,7 @@
 {"kata": "단독", "frek": 1955, "status": "TERVERIFIKASI"}
 {"kata": "당한", "frek": 1956, "status": "kosong"}
 {"kata": "돌려", "frek": 1957, "status": "kosong"}
-{"kata": "드디어", "frek": 1958, "status": "ada-kandidat"}
+{"kata": "드디어", "frek": 1958, "status": "TERVERIFIKASI"}
 {"kata": "룸", "frek": 1959, "status": "kosong"}
 {"kata": "박근혜", "frek": 1960, "status": "kosong"}
 {"kata": "반복", "frek": 1961, "status": "ada-kandidat"}
@@ -2201,7 +2201,7 @@
 {"kata": "후회", "frek": 2189, "status": "TERVERIFIKASI"}
 {"kata": "가방", "frek": 2190, "status": "TERVERIFIKASI"}
 {"kata": "곁", "frek": 2191, "status": "kosong"}
-{"kata": "그분", "frek": 2192, "status": "ada-kandidat"}
+{"kata": "그분", "frek": 2192, "status": "TERVERIFIKASI"}
 {"kata": "노동자", "frek": 2193, "status": "TERVERIFIKASI"}
 {"kata": "대만", "frek": 2194, "status": "TERVERIFIKASI"}
 {"kata": "대장", "frek": 2195, "status": "TERVERIFIKASI"}
@@ -2386,7 +2386,7 @@
 {"kata": "식물", "frek": 2374, "status": "TERVERIFIKASI"}
 {"kata": "아닐", "frek": 2375, "status": "kosong"}
 {"kata": "아동", "frek": 2376, "status": "TERVERIFIKASI"}
-{"kata": "아파", "frek": 2377, "status": "kosong"}
+{"kata": "아파", "frek": 2377, "status": "TERVERIFIKASI"}
 {"kata": "연대", "frek": 2378, "status": "TERVERIFIKASI"}
 {"kata": "오직", "frek": 2379, "status": "TERVERIFIKASI"}
 {"kata": "위반", "frek": 2380, "status": "ada-kandidat"}
@@ -3766,7 +3766,7 @@
 {"kata": "아뇨", "frek": 3754, "status": "TERVERIFIKASI"}
 {"kata": "양쪽", "frek": 3755, "status": "ada-kandidat"}
 {"kata": "어두운", "frek": 3756, "status": "ada-kandidat"}
-{"kata": "어머", "frek": 3757, "status": "ada-kandidat"}
+{"kata": "어머", "frek": 3757, "status": "TERVERIFIKASI"}
 {"kata": "연재", "frek": 3758, "status": "kosong"}
 {"kata": "오리", "frek": 3759, "status": "TERVERIFIKASI"}
 {"kata": "왠지", "frek": 3760, "status": "ada-kandidat"}
@@ -4011,7 +4011,7 @@
 {"kata": "부패", "frek": 3999, "status": "TERVERIFIKASI"}
 {"kata": "불가", "frek": 4000, "status": "ada-kandidat"}
 {"kata": "비극", "frek": 4001, "status": "TERVERIFIKASI"}
-{"kata": "빌려", "frek": 4002, "status": "kosong"}
+{"kata": "빌려", "frek": 4002, "status": "TERVERIFIKASI"}
 {"kata": "뻗", "frek": 4003, "status": "kosong"}
 {"kata": "서구", "frek": 4004, "status": "TERVERIFIKASI"}
 {"kata": "성당", "frek": 4005, "status": "TERVERIFIKASI"}
@@ -4304,7 +4304,7 @@
 {"kata": "입원", "frek": 4292, "status": "TERVERIFIKASI"}
 {"kata": "전적", "frek": 4293, "status": "kosong"}
 {"kata": "조종", "frek": 4294, "status": "ada-kandidat"}
-{"kata": "주차", "frek": 4295, "status": "ada-kandidat"}
+{"kata": "주차", "frek": 4295, "status": "TERVERIFIKASI"}
 {"kata": "중력", "frek": 4296, "status": "TERVERIFIKASI"}
 {"kata": "지각", "frek": 4297, "status": "TERVERIFIKASI"}
 {"kata": "지부", "frek": 4298, "status": "kosong"}
@@ -4349,7 +4349,7 @@
 {"kata": "발명", "frek": 4337, "status": "TERVERIFIKASI"}
 {"kata": "발목", "frek": 4338, "status": "TERVERIFIKASI"}
 {"kata": "벌레", "frek": 4339, "status": "TERVERIFIKASI"}
-{"kata": "베이징", "frek": 4340, "status": "ada-kandidat"}
+{"kata": "베이징", "frek": 4340, "status": "TERVERIFIKASI"}
 {"kata": "부드럽", "frek": 4341, "status": "kosong"}
 {"kata": "붐", "frek": 4342, "status": "ada-kandidat"}
 {"kata": "성소", "frek": 4343, "status": "kosong"}
@@ -4519,7 +4519,7 @@
 {"kata": "야간", "frek": 4507, "status": "kosong"}
 {"kata": "약자", "frek": 4508, "status": "TERVERIFIKASI"}
 {"kata": "어딘가", "frek": 4509, "status": "ada-kandidat"}
-{"kata": "어째서", "frek": 4510, "status": "ada-kandidat"}
+{"kata": "어째서", "frek": 4510, "status": "TERVERIFIKASI"}
 {"kata": "염", "frek": 4511, "status": "TERVERIFIKASI"}
 {"kata": "와중", "frek": 4512, "status": "kosong"}
 {"kata": "욕심", "frek": 4513, "status": "TERVERIFIKASI"}
@@ -4644,7 +4644,7 @@
 {"kata": "갈색", "frek": 4632, "status": "TERVERIFIKASI"}
 {"kata": "건전", "frek": 4633, "status": "kosong"}
 {"kata": "견해", "frek": 4634, "status": "TERVERIFIKASI"}
-{"kata": "고양", "frek": 4635, "status": "ada-kandidat"}
+{"kata": "고양", "frek": 4635, "status": "TERVERIFIKASI"}
 {"kata": "공작", "frek": 4636, "status": "TERVERIFIKASI"}
 {"kata": "교양", "frek": 4637, "status": "TERVERIFIKASI"}
 {"kata": "구별", "frek": 4638, "status": "TERVERIFIKASI"}
@@ -4969,7 +4969,7 @@
 {"kata": "내지", "frek": 4957, "status": "ada-kandidat"}
 {"kata": "대다수", "frek": 4958, "status": "ada-kandidat"}
 {"kata": "두산", "frek": 4959, "status": "kosong"}
-{"kata": "드세요", "frek": 4960, "status": "kosong"}
+{"kata": "드세요", "frek": 4960, "status": "TERVERIFIKASI"}
 {"kata": "득점", "frek": 4961, "status": "TERVERIFIKASI"}
 {"kata": "디아", "frek": 4962, "status": "kosong"}
 {"kata": "딱히", "frek": 4963, "status": "kosong"}
@@ -5624,7 +5624,7 @@
 {"kata": "시집", "frek": 5612, "status": "TERVERIFIKASI"}
 {"kata": "실래요", "frek": 5613, "status": "kosong"}
 {"kata": "실체", "frek": 5614, "status": "TERVERIFIKASI"}
-{"kata": "안녕히", "frek": 5615, "status": "kosong"}
+{"kata": "안녕히", "frek": 5615, "status": "TERVERIFIKASI"}
 {"kata": "았었", "frek": 5616, "status": "kosong"}
 {"kata": "앤디", "frek": 5617, "status": "kosong"}
 {"kata": "어리", "frek": 5618, "status": "ada-kandidat"}
@@ -6167,7 +6167,7 @@
 {"kata": "범행", "frek": 6155, "status": "TERVERIFIKASI"}
 {"kata": "병역", "frek": 6156, "status": "TERVERIFIKASI"}
 {"kata": "보복", "frek": 6157, "status": "TERVERIFIKASI"}
-{"kata": "부디", "frek": 6158, "status": "kosong"}
+{"kata": "부디", "frek": 6158, "status": "TERVERIFIKASI"}
 {"kata": "부친", "frek": 6159, "status": "TERVERIFIKASI"}
 {"kata": "브라우저", "frek": 6160, "status": "TERVERIFIKASI"}
 {"kata": "브루스", "frek": 6161, "status": "kosong"}
@@ -6843,7 +6843,7 @@
 {"kata": "휴먼", "frek": 6831, "status": "kosong"}
 {"kata": "각성", "frek": 6832, "status": "kosong"}
 {"kata": "감금", "frek": 6833, "status": "ada-kandidat"}
-{"kata": "갑시다", "frek": 6834, "status": "ada-kandidat"}
+{"kata": "갑시다", "frek": 6834, "status": "TERVERIFIKASI"}
 {"kata": "객체", "frek": 6835, "status": "TERVERIFIKASI"}
 {"kata": "건의", "frek": 6836, "status": "ada-kandidat"}
 {"kata": "경유", "frek": 6837, "status": "ada-kandidat"}
@@ -8992,7 +8992,7 @@
 {"kata": "검출", "frek": 8980, "status": "ada-kandidat"}
 {"kata": "겄", "frek": 8981, "status": "kosong"}
 {"kata": "겹", "frek": 8982, "status": "kosong"}
-{"kata": "고마", "frek": 8983, "status": "kosong"}
+{"kata": "고마", "frek": 8983, "status": "TERVERIFIKASI"}
 {"kata": "고마운", "frek": 8984, "status": "kosong"}
 {"kata": "관문", "frek": 8985, "status": "ada-kandidat"}
 {"kata": "관습", "frek": 8986, "status": "TERVERIFIKASI"}
@@ -9926,7 +9926,7 @@
 {"kata": "완주", "frek": 9914, "status": "kosong"}
 {"kata": "왕성", "frek": 9915, "status": "kosong"}
 {"kata": "외벽", "frek": 9916, "status": "kosong"}
-{"kata": "요일", "frek": 9917, "status": "ada-kandidat"}
+{"kata": "요일", "frek": 9917, "status": "TERVERIFIKASI"}
 {"kata": "원더", "frek": 9918, "status": "kosong"}
 {"kata": "유부남", "frek": 9919, "status": "ada-kandidat"}
 {"kata": "이방인", "frek": 9920, "status": "ada-kandidat"}
@@ -11259,7 +11259,7 @@
 {"kata": "트러블", "frek": 11247, "status": "kosong"}
 {"kata": "특위", "frek": 11248, "status": "kosong"}
 {"kata": "패닉", "frek": 11249, "status": "TERVERIFIKASI"}
-{"kata": "퍼펙트", "frek": 11250, "status": "ada-kandidat"}
+{"kata": "퍼펙트", "frek": 11250, "status": "TERVERIFIKASI"}
 {"kata": "펄스", "frek": 11251, "status": "kosong"}
 {"kata": "포탈", "frek": 11252, "status": "kosong"}
 {"kata": "프라이드", "frek": 11253, "status": "kosong"}
@@ -11295,7 +11295,7 @@
 {"kata": "고비", "frek": 11283, "status": "ada-kandidat"}
 {"kata": "고스톱", "frek": 11284, "status": "ada-kandidat"}
 {"kata": "고온", "frek": 11285, "status": "ada-kandidat"}
-{"kata": "고파", "frek": 11286, "status": "kosong"}
+{"kata": "고파", "frek": 11286, "status": "TERVERIFIKASI"}
 {"kata": "골수", "frek": 11287, "status": "TERVERIFIKASI"}
 {"kata": "공판", "frek": 11288, "status": "TERVERIFIKASI"}
 {"kata": "광교", "frek": 11289, "status": "kosong"}
@@ -22522,7 +22522,7 @@
 {"kata": "고위직", "frek": 22510, "status": "kosong"}
 {"kata": "고조선", "frek": 22511, "status": "ada-kandidat"}
 {"kata": "고졸", "frek": 22512, "status": "kosong"}
-{"kata": "고파요", "frek": 22513, "status": "kosong"}
+{"kata": "고파요", "frek": 22513, "status": "TERVERIFIKASI"}
 {"kata": "공복", "frek": 22514, "status": "kosong"}
 {"kata": "관영", "frek": 22515, "status": "kosong"}
 {"kata": "구면", "frek": 22516, "status": "kosong"}
@@ -26824,11 +26824,11 @@
 {"kata": "흘러갔", "frek": 26812, "status": "kosong"}
 {"kata": "흥분제", "frek": 26813, "status": "ada-kandidat"}
 {"kata": "히가시", "frek": 26814, "status": "kosong"}
-{"kata": "가고", "frek": 26815, "status": "kosong"}
+{"kata": "가고", "frek": 26815, "status": "TERVERIFIKASI"}
 {"kata": "가능하면", "frek": 26816, "status": "kosong"}
 {"kata": "같아", "frek": 26817, "status": "kosong"}
 {"kata": "같은", "frek": 26818, "status": "ada-kandidat"}
-{"kata": "개가", "frek": 26819, "status": "kosong"}
+{"kata": "개가", "frek": 26819, "status": "TERVERIFIKASI"}
 {"kata": "거예요", "frek": 26820, "status": "kosong"}
 {"kata": "것만", "frek": 26821, "status": "kosong"}
 {"kata": "것을", "frek": 26822, "status": "kosong"}
@@ -26845,13 +26845,13 @@
 {"kata": "그와", "frek": 26833, "status": "kosong"}
 {"kata": "그의", "frek": 26834, "status": "ada-kandidat"}
 {"kata": "길에", "frek": 26835, "status": "kosong"}
-{"kata": "나는", "frek": 26836, "status": "kosong"}
+{"kata": "나는", "frek": 26836, "status": "TERVERIFIKASI"}
 {"kata": "나래를", "frek": 26837, "status": "kosong"}
-{"kata": "내가", "frek": 26838, "status": "ada-kandidat"}
+{"kata": "내가", "frek": 26838, "status": "TERVERIFIKASI"}
 {"kata": "내일이", "frek": 26839, "status": "kosong"}
 {"kata": "너가", "frek": 26840, "status": "kosong"}
-{"kata": "너는", "frek": 26841, "status": "kosong"}
-{"kata": "네가", "frek": 26842, "status": "ada-kandidat"}
+{"kata": "너는", "frek": 26841, "status": "TERVERIFIKASI"}
+{"kata": "네가", "frek": 26842, "status": "TERVERIFIKASI"}
 {"kata": "누워있어요", "frek": 26843, "status": "kosong"}
 {"kata": "뉴스회사들은", "frek": 26844, "status": "kosong"}
 {"kata": "다양한", "frek": 26845, "status": "kosong"}
@@ -26941,7 +26941,7 @@
 {"kata": "자본주의에", "frek": 26929, "status": "kosong"}
 {"kata": "자신은", "frek": 26930, "status": "kosong"}
 {"kata": "재벌적인", "frek": 26931, "status": "kosong"}
-{"kata": "저는", "frek": 26932, "status": "kosong"}
+{"kata": "저는", "frek": 26932, "status": "TERVERIFIKASI"}
 {"kata": "적절했다", "frek": 26933, "status": "kosong"}
 {"kata": "전에", "frek": 26934, "status": "TERVERIFIKASI"}
 {"kata": "전화기는", "frek": 26935, "status": "kosong"}
@@ -26956,7 +26956,7 @@
 {"kata": "지난주에", "frek": 26944, "status": "kosong"}
 {"kata": "집에", "frek": 26945, "status": "TERVERIFIKASI"}
 {"kata": "짓을", "frek": 26946, "status": "kosong"}
-{"kata": "책을", "frek": 26947, "status": "kosong"}
+{"kata": "책을", "frek": 26947, "status": "TERVERIFIKASI"}
 {"kata": "책이에요", "frek": 26948, "status": "kosong"}
 {"kata": "친구들에게", "frek": 26949, "status": "kosong"}
 {"kata": "칠해도", "frek": 26950, "status": "kosong"}
@@ -27238,6 +27238,7 @@
 {"kata": "mp3 플레이어", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "mp4 플레이어", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "mr", "frek": 999999, "status": "kosong"}
+{"kata": "muiriel", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "mv", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "n", "frek": 999999, "status": "kosong"}
 {"kata": "n 번째", "frek": 999999, "status": "ada-kandidat"}
@@ -52350,7 +52351,7 @@
 {"kata": "가애하다", "frek": 999999, "status": "kosong"}
 {"kata": "가액", "frek": 999999, "status": "kosong"}
 {"kata": "가액-하다", "frek": 999999, "status": "kosong"}
-{"kata": "가야", "frek": 999999, "status": "kosong"}
+{"kata": "가야", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "가야-고", "frek": 999999, "status": "kosong"}
 {"kata": "가야-관", "frek": 999999, "status": "kosong"}
 {"kata": "가야-국", "frek": 999999, "status": "kosong"}
@@ -52751,7 +52752,7 @@
 {"kata": "가입자^표시기", "frek": 999999, "status": "kosong"}
 {"kata": "가입전신", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "가입하다", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "가자", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "가자", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "가자 지구", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "가자-군", "frek": 999999, "status": "kosong"}
 {"kata": "가자-나무", "frek": 999999, "status": "kosong"}
@@ -53137,7 +53138,7 @@
 {"kata": "가지^역병", "frek": 999999, "status": "kosong"}
 {"kata": "가지^향수", "frek": 999999, "status": "kosong"}
 {"kata": "가지가지", "frek": 999999, "status": "kosong"}
-{"kata": "가지고", "frek": 999999, "status": "kosong"}
+{"kata": "가지고", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "가지고 놀다", "frek": 999999, "status": "kosong"}
 {"kata": "가지급-금", "frek": 999999, "status": "kosong"}
 {"kata": "가지급-되다", "frek": 999999, "status": "kosong"}
@@ -61732,7 +61733,7 @@
 {"kata": "거례", "frek": 999999, "status": "kosong"}
 {"kata": "거례-법", "frek": 999999, "status": "kosong"}
 {"kata": "거례-하다", "frek": 999999, "status": "kosong"}
-{"kata": "거로", "frek": 999999, "status": "kosong"}
+{"kata": "거로", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "거로-가", "frek": 999999, "status": "kosong"}
 {"kata": "거론-되다", "frek": 999999, "status": "kosong"}
 {"kata": "거론-하다", "frek": 999999, "status": "kosong"}
@@ -74397,7 +74398,7 @@
 {"kata": "고풍-채", "frek": 999999, "status": "kosong"}
 {"kata": "고풍스레", "frek": 999999, "status": "kosong"}
 {"kata": "고풍작목", "frek": 999999, "status": "kosong"}
-{"kata": "고프다", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "고프다", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "고프먼", "frek": 999999, "status": "kosong"}
 {"kata": "고필", "frek": 999999, "status": "kosong"}
 {"kata": "고필-가", "frek": 999999, "status": "kosong"}
@@ -122789,6 +122790,7 @@
 {"kata": "달력-장", "frek": 999999, "status": "kosong"}
 {"kata": "달련", "frek": 999999, "status": "kosong"}
 {"kata": "달련-하다", "frek": 999999, "status": "kosong"}
+{"kata": "달렸다", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "달례", "frek": 999999, "status": "kosong"}
 {"kata": "달례-하다", "frek": 999999, "status": "kosong"}
 {"kata": "달로화적", "frek": 999999, "status": "kosong"}
@@ -139385,7 +139387,7 @@
 {"kata": "들음-들음", "frek": 999999, "status": "kosong"}
 {"kata": "들음직", "frek": 999999, "status": "kosong"}
 {"kata": "들음직-하다", "frek": 999999, "status": "kosong"}
-{"kata": "들이", "frek": 999999, "status": "kosong"}
+{"kata": "들이", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "들이-", "frek": 999999, "status": "kosong"}
 {"kata": "들이-갈기다", "frek": 999999, "status": "kosong"}
 {"kata": "들이-곱다", "frek": 999999, "status": "kosong"}
@@ -142915,6 +142917,7 @@
 {"kata": "뚱뚱보", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "뚱뚱이", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "뚱뚱하다", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "뚱뚱해", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "뚱싯", "frek": 999999, "status": "kosong"}
 {"kata": "뚱싯-거리다", "frek": 999999, "status": "kosong"}
 {"kata": "뚱싯-대다", "frek": 999999, "status": "kosong"}
@@ -149878,7 +149881,7 @@
 {"kata": "말대답질-하다", "frek": 999999, "status": "kosong"}
 {"kata": "말더듬-이", "frek": 999999, "status": "kosong"}
 {"kata": "말더듬-증", "frek": 999999, "status": "kosong"}
-{"kata": "말도", "frek": 999999, "status": "kosong"}
+{"kata": "말도", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "말도 사촌까지 상피한다", "frek": 999999, "status": "kosong"}
 {"kata": "말도 안 되다", "frek": 999999, "status": "kosong"}
 {"kata": "말동무", "frek": 999999, "status": "ada-kandidat"}
@@ -150467,6 +150470,7 @@
 {"kata": "맛없는 국이 뜨겁기만 하다", "frek": 999999, "status": "kosong"}
 {"kata": "맛없는 음식도 배고프면 달게 먹는다", "frek": 999999, "status": "kosong"}
 {"kata": "맛없다", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "맛을", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "맛의^사면체", "frek": 999999, "status": "kosong"}
 {"kata": "맛이 좋으면 넘기고 쓰면 뱉는다", "frek": 999999, "status": "kosong"}
 {"kata": "맛있게 드세요", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -168708,7 +168712,7 @@
 {"kata": "밀양^백중놀이", "frek": 999999, "status": "kosong"}
 {"kata": "밀양^아리랑", "frek": 999999, "status": "kosong"}
 {"kata": "밀양^영남루", "frek": 999999, "status": "kosong"}
-{"kata": "밀어", "frek": 999999, "status": "kosong"}
+{"kata": "밀어", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "밀어-내다", "frek": 999999, "status": "kosong"}
 {"kata": "밀어-닥치다", "frek": 999999, "status": "kosong"}
 {"kata": "밀어-뜨리다", "frek": 999999, "status": "kosong"}
@@ -197386,7 +197390,7 @@
 {"kata": "비^염색체", "frek": 999999, "status": "kosong"}
 {"kata": "비^전원", "frek": 999999, "status": "kosong"}
 {"kata": "비^전지", "frek": 999999, "status": "kosong"}
-{"kata": "비가", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "비가", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "비가 오나 눈이 오나", "frek": 999999, "status": "kosong"}
 {"kata": "비가 오면 모종하듯 조상의 무덤을 이장해라", "frek": 999999, "status": "kosong"}
 {"kata": "비가 옵니다", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -236421,7 +236425,7 @@
 {"kata": "쉬안화", "frek": 999999, "status": "kosong"}
 {"kata": "쉬야", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "쉬야-하다", "frek": 999999, "status": "kosong"}
-{"kata": "쉬어", "frek": 999999, "status": "kosong"}
+{"kata": "쉬어", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "쉬엄-쉬엄", "frek": 999999, "status": "kosong"}
 {"kata": "쉬엄쉬엄-하다", "frek": 999999, "status": "kosong"}
 {"kata": "쉬었음 청년", "frek": 999999, "status": "ada-kandidat"}
@@ -236474,6 +236478,7 @@
 {"kata": "쉽기가 손바닥 뒤집기다", "frek": 999999, "status": "kosong"}
 {"kata": "쉽다", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "쉽사리", "frek": 999999, "status": "kosong"}
+{"kata": "쉽지", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "슁키막-질", "frek": 999999, "status": "kosong"}
 {"kata": "슈-크림", "frek": 999999, "status": "kosong"}
 {"kata": "슈가대디", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -246328,6 +246333,7 @@
 {"kata": "싸움짓거리-하다", "frek": 999999, "status": "kosong"}
 {"kata": "싸움터", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "싸움해 이(利)한 데 없고 굿해 해(害)한 데 없다", "frek": 999999, "status": "kosong"}
+{"kata": "싸웠어", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "싸이다", "frek": 999999, "status": "kosong"}
 {"kata": "싸이오-산", "frek": 999999, "status": "kosong"}
 {"kata": "싸이오-요소", "frek": 999999, "status": "kosong"}
@@ -248830,7 +248836,7 @@
 {"kata": "아니스-산", "frek": 999999, "status": "kosong"}
 {"kata": "아니스-유", "frek": 999999, "status": "kosong"}
 {"kata": "아니시딘", "frek": 999999, "status": "kosong"}
-{"kata": "아니야", "frek": 999999, "status": "kosong"}
+{"kata": "아니야", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "아니에요", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "아니오", "frek": 999999, "status": "kosong"}
 {"kata": "아니온", "frek": 999999, "status": "kosong"}
@@ -253793,7 +253799,7 @@
 {"kata": "앉음-앉이", "frek": 999999, "status": "kosong"}
 {"kata": "앉음-판", "frek": 999999, "status": "kosong"}
 {"kata": "앉힐-낚시", "frek": 999999, "status": "kosong"}
-{"kata": "않다", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "않다", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "알 게 뭐야[뭐나]", "frek": 999999, "status": "kosong"}
 {"kata": "알 게 뭐예요", "frek": 999999, "status": "kosong"}
 {"kata": "알 게 뭡니까", "frek": 999999, "status": "kosong"}
@@ -253962,7 +253968,7 @@
 {"kata": "알격", "frek": 999999, "status": "kosong"}
 {"kata": "알격-하다", "frek": 999999, "status": "kosong"}
 {"kata": "알견", "frek": 999999, "status": "kosong"}
-{"kata": "알고", "frek": 999999, "status": "kosong"}
+{"kata": "알고", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "알고 보니 수원 나그네", "frek": 999999, "status": "kosong"}
 {"kata": "알고 있는 일일수록 더욱 명치에 가둬야 한다", "frek": 999999, "status": "kosong"}
 {"kata": "알고-하다", "frek": 999999, "status": "kosong"}
@@ -263417,6 +263423,7 @@
 {"kata": "얼마-나", "frek": 999999, "status": "kosong"}
 {"kata": "얼마만큼", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "얼마에요?", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "얼마예요", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "얼마예요?", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "얼마입니까?", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "얼마큼", "frek": 999999, "status": "kosong"}
@@ -283356,6 +283363,7 @@
 {"kata": "용서-성", "frek": 999999, "status": "kosong"}
 {"kata": "용서-하다", "frek": 999999, "status": "kosong"}
 {"kata": "용서하다", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "용서해", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "용석", "frek": 999999, "status": "kosong"}
 {"kata": "용선-로", "frek": 999999, "status": "kosong"}
 {"kata": "용선-료", "frek": 999999, "status": "kosong"}
@@ -287899,6 +287907,7 @@
 {"kata": "원숙-히", "frek": 999999, "status": "kosong"}
 {"kata": "원순", "frek": 999999, "status": "kosong"}
 {"kata": "원순^모음", "frek": 999999, "status": "kosong"}
+{"kata": "원숭", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "원숭이 달 잡기", "frek": 999999, "status": "kosong"}
 {"kata": "원숭이 똥구멍같이 말갛다", "frek": 999999, "status": "kosong"}
 {"kata": "원숭이 볼기짝인가", "frek": 999999, "status": "kosong"}
@@ -313604,7 +313613,7 @@
 {"kata": "잠기다", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "잠길-여", "frek": 999999, "status": "kosong"}
 {"kata": "잠깐-잠깐", "frek": 999999, "status": "kosong"}
-{"kata": "잠깐만", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "잠깐만", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "잠꼬대-하다", "frek": 999999, "status": "kosong"}
 {"kata": "잠꾸러기", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "잠꾸러기 집은 잠꾸러기만 모인다", "frek": 999999, "status": "kosong"}
@@ -318279,7 +318288,7 @@
 {"kata": "저대", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "저대-도록", "frek": 999999, "status": "kosong"}
 {"kata": "저대-하다", "frek": 999999, "status": "kosong"}
-{"kata": "저도", "frek": 999999, "status": "kosong"}
+{"kata": "저도", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "저돌", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "저돌-적", "frek": 999999, "status": "kosong"}
 {"kata": "저돌-하다", "frek": 999999, "status": "kosong"}
@@ -328663,7 +328672,7 @@
 {"kata": "제5공화국", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "제6공화국", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "제^길이^수축", "frek": 999999, "status": "kosong"}
-{"kata": "제가", "frek": 999999, "status": "kosong"}
+{"kata": "제가", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "제가 기른 개에게 발꿈치 물린다", "frek": 999999, "status": "kosong"}
 {"kata": "제가 제 무덤을 판다", "frek": 999999, "status": "kosong"}
 {"kata": "제가 제 뺨을 친다", "frek": 999999, "status": "kosong"}
@@ -334990,7 +334999,7 @@
 {"kata": "좇추", "frek": 999999, "status": "kosong"}
 {"kata": "좋-이", "frek": 999999, "status": "kosong"}
 {"kata": "좋든 싫든 간에", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "좋아", "frek": 999999, "status": "kosong"}
+{"kata": "좋아", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "좋아-지내다", "frek": 999999, "status": "kosong"}
 {"kata": "좋아-지다", "frek": 999999, "status": "kosong"}
 {"kata": "좋아-하다", "frek": 999999, "status": "kosong"}
@@ -337804,7 +337813,7 @@
 {"kata": "죽계-별곡", "frek": 999999, "status": "kosong"}
 {"kata": "죽계-육일", "frek": 999999, "status": "kosong"}
 {"kata": "죽계-지", "frek": 999999, "status": "kosong"}
-{"kata": "죽고", "frek": 999999, "status": "kosong"}
+{"kata": "죽고", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "죽고 못 살다", "frek": 999999, "status": "kosong"}
 {"kata": "죽공", "frek": 999999, "status": "kosong"}
 {"kata": "죽공이", "frek": 999999, "status": "kosong"}
@@ -337942,6 +337951,7 @@
 {"kata": "죽어서 상여 뒤에 따라와야 자식이다", "frek": 999999, "status": "kosong"}
 {"kata": "죽어서도 넋두리를 한다", "frek": 999999, "status": "kosong"}
 {"kata": "죽어서도 무당 빌려 말하는데 살아서 말 못 할까", "frek": 999999, "status": "kosong"}
+{"kata": "죽었나", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "죽었다", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "죽었다 깨어도[깨더라도/깨도]", "frek": 999999, "status": "kosong"}
 {"kata": "죽었다는 헛소문이 돈 사람은 오래 산다", "frek": 999999, "status": "kosong"}
@@ -364608,6 +364618,7 @@
 {"kata": "춤치-칼", "frek": 999999, "status": "kosong"}
 {"kata": "춥기는 삼청 냉돌이라", "frek": 999999, "status": "kosong"}
 {"kata": "춥다", "frek": 999999, "status": "TERVERIFIKASI"}
+{"kata": "춥습니다", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "춥지 않은 소한 없고 추운 대한 없다", "frek": 999999, "status": "kosong"}
 {"kata": "충-나다", "frek": 999999, "status": "kosong"}
 {"kata": "충-복통", "frek": 999999, "status": "kosong"}
@@ -372030,7 +372041,7 @@
 {"kata": "크-기", "frek": 999999, "status": "kosong"}
 {"kata": "크-넓다", "frek": 999999, "status": "kosong"}
 {"kata": "크-다랗다", "frek": 999999, "status": "kosong"}
-{"kata": "크게", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "크게", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "크게^돌기", "frek": 999999, "status": "kosong"}
 {"kata": "크게보임-증", "frek": 999999, "status": "kosong"}
 {"kata": "크고 단 참외", "frek": 999999, "status": "kosong"}
@@ -373625,7 +373636,7 @@
 {"kata": "타경", "frek": 999999, "status": "kosong"}
 {"kata": "타계-관", "frek": 999999, "status": "kosong"}
 {"kata": "타계-하다", "frek": 999999, "status": "kosong"}
-{"kata": "타고", "frek": 999999, "status": "kosong"}
+{"kata": "타고", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "타고-나다", "frek": 999999, "status": "kosong"}
 {"kata": "타고-하다", "frek": 999999, "status": "kosong"}
 {"kata": "타고난 재주 사람마다 하나씩은 있다", "frek": 999999, "status": "kosong"}
@@ -401036,7 +401047,7 @@
 {"kata": "해항-하다", "frek": 999999, "status": "kosong"}
 {"kata": "해항^검역", "frek": 999999, "status": "kosong"}
 {"kata": "해항^검역소", "frek": 999999, "status": "kosong"}
-{"kata": "해해", "frek": 999999, "status": "kosong"}
+{"kata": "해해", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "해해-거리다", "frek": 999999, "status": "kosong"}
 {"kata": "해해-대다", "frek": 999999, "status": "kosong"}
 {"kata": "해해-연년", "frek": 999999, "status": "kosong"}

@@ -189,7 +189,7 @@
 {"kata": "cấp", "frek": 205, "status": "TERVERIFIKASI"}
 {"kata": "kinh", "frek": 206, "status": "TERVERIFIKASI"}
 {"kata": "tham", "frek": 207, "status": "TERVERIFIKASI"}
-{"kata": "toàn", "frek": 208, "status": "ada-kandidat"}
+{"kata": "toàn", "frek": 208, "status": "TERVERIFIKASI"}
 {"kata": "bắt", "frek": 209, "status": "TERVERIFIKASI"}
 {"kata": "giáo", "frek": 210, "status": "TERVERIFIKASI"}
 {"kata": "nghiệp", "frek": 212, "status": "ada-kandidat"}
@@ -306,7 +306,7 @@
 {"kata": "nhỏ", "frek": 386, "status": "TERVERIFIKASI"}
 {"kata": "phục", "frek": 387, "status": "TERVERIFIKASI"}
 {"kata": "tranh", "frek": 388, "status": "TERVERIFIKASI"}
-{"kata": "danh", "frek": 393, "status": "ada-kandidat"}
+{"kata": "danh", "frek": 393, "status": "TERVERIFIKASI"}
 {"kata": "gặp", "frek": 394, "status": "TERVERIFIKASI"}
 {"kata": "tuổi", "frek": 398, "status": "TERVERIFIKASI"}
 {"kata": "âm", "frek": 401, "status": "TERVERIFIKASI"}
@@ -317,7 +317,7 @@
 {"kata": "rõ", "frek": 410, "status": "TERVERIFIKASI"}
 {"kata": "giữ", "frek": 411, "status": "TERVERIFIKASI"}
 {"kata": "hoàn", "frek": 412, "status": "TERVERIFIKASI"}
-{"kata": "hữu", "frek": 413, "status": "ada-kandidat"}
+{"kata": "hữu", "frek": 413, "status": "TERVERIFIKASI"}
 {"kata": "trẻ", "frek": 415, "status": "TERVERIFIKASI"}
 {"kata": "gồm", "frek": 418, "status": "TERVERIFIKASI"}
 {"kata": "quyết", "frek": 419, "status": "kosong"}
@@ -483,7 +483,7 @@
 {"kata": "luyện", "frek": 727, "status": "ada-kandidat"}
 {"kata": "mong", "frek": 730, "status": "TERVERIFIKASI"}
 {"kata": "ngon", "frek": 733, "status": "TERVERIFIKASI"}
-{"kata": "quanh", "frek": 734, "status": "ada-kandidat"}
+{"kata": "quanh", "frek": 734, "status": "TERVERIFIKASI"}
 {"kata": "xuân", "frek": 737, "status": "TERVERIFIKASI"}
 {"kata": "coi", "frek": 740, "status": "TERVERIFIKASI"}
 {"kata": "khỏe", "frek": 744, "status": "TERVERIFIKASI"}
@@ -838,7 +838,7 @@
 {"kata": "protein", "frek": 1812, "status": "TERVERIFIKASI"}
 {"kata": "quát", "frek": 1814, "status": "TERVERIFIKASI"}
 {"kata": "xi", "frek": 1816, "status": "TERVERIFIKASI"}
-{"kata": "ưa", "frek": 1817, "status": "ada-kandidat"}
+{"kata": "ưa", "frek": 1817, "status": "TERVERIFIKASI"}
 {"kata": "gánh", "frek": 1821, "status": "ada-kandidat"}
 {"kata": "khoác", "frek": 1823, "status": "TERVERIFIKASI"}
 {"kata": "mary", "frek": 1826, "status": "TERVERIFIKASI"}
@@ -868,7 +868,7 @@
 {"kata": "nhựa", "frek": 1891, "status": "TERVERIFIKASI"}
 {"kata": "ranh", "frek": 1894, "status": "TERVERIFIKASI"}
 {"kata": "sướng", "frek": 1895, "status": "TERVERIFIKASI"}
-{"kata": "thoảng", "frek": 1896, "status": "ada-kandidat"}
+{"kata": "thoảng", "frek": 1896, "status": "TERVERIFIKASI"}
 {"kata": "vành", "frek": 1900, "status": "ada-kandidat"}
 {"kata": "william", "frek": 1901, "status": "kosong"}
 {"kata": "bưu", "frek": 1902, "status": "ada-kandidat"}
@@ -1525,8 +1525,8 @@
 {"kata": "i'm", "frek": 3314, "status": "kosong"}
 {"kata": "jae", "frek": 3315, "status": "kosong"}
 {"kata": "karl", "frek": 3316, "status": "kosong"}
-{"kata": "mỉm", "frek": 3319, "status": "ada-kandidat"}
-{"kata": "noel", "frek": 3321, "status": "kosong"}
+{"kata": "mỉm", "frek": 3319, "status": "TERVERIFIKASI"}
+{"kata": "noel", "frek": 3321, "status": "TERVERIFIKASI"}
 {"kata": "street", "frek": 3322, "status": "kosong"}
 {"kata": "thét", "frek": 3324, "status": "ada-kandidat"}
 {"kata": "vóc", "frek": 3325, "status": "TERVERIFIKASI"}
@@ -2218,7 +2218,7 @@
 {"kata": "teo", "frek": 4395, "status": "ada-kandidat"}
 {"kata": "today", "frek": 4397, "status": "kosong"}
 {"kata": "true", "frek": 4399, "status": "kosong"}
-{"kata": "tánh", "frek": 4402, "status": "ada-kandidat"}
+{"kata": "tánh", "frek": 4402, "status": "TERVERIFIKASI"}
 {"kata": "uruguay", "frek": 4404, "status": "kosong"}
 {"kata": "winston", "frek": 4406, "status": "kosong"}
 {"kata": "annie", "frek": 4409, "status": "kosong"}
@@ -3505,7 +3505,7 @@
 {"kata": "vector", "frek": 6174, "status": "kosong"}
 {"kata": "vietsub", "frek": 6175, "status": "kosong"}
 {"kata": "window", "frek": 6176, "status": "kosong"}
-{"kata": "ôtô", "frek": 6178, "status": "kosong"}
+{"kata": "ôtô", "frek": 6178, "status": "TERVERIFIKASI"}
 {"kata": "alexandria", "frek": 6181, "status": "kosong"}
 {"kata": "anita", "frek": 6182, "status": "kosong"}
 {"kata": "atlantis", "frek": 6183, "status": "kosong"}
@@ -10542,7 +10542,7 @@
 {"kata": "bắt bóng dè chừng", "frek": 999999, "status": "kosong"}
 {"kata": "bắt bóng đè chừng", "frek": 999999, "status": "kosong"}
 {"kata": "bắt bú", "frek": 999999, "status": "kosong"}
-{"kata": "bắt buộc", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "bắt buộc", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bát bửu", "frek": 999999, "status": "kosong"}
 {"kata": "bắt cá", "frek": 999999, "status": "kosong"}
 {"kata": "bắt cá hai tay", "frek": 999999, "status": "TERVERIFIKASI"}
