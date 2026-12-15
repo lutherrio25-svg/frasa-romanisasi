@@ -350,3 +350,32 @@ bank 07: 137.991 -> 139.239 baris. Builder: `bangun_kurasi_gelombang_f.py`
 [idempoten, rom = romanisasi_baris, frek = inventaris 05].
 Gerbang: `dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 ->
 bangun_turunan_01` · `alat/uji_tahap7.py` SEMUA HIJAU · `alat/uji_e2e.py` exit 0.
+
+---
+## Kurasi gelombang G [ja · ru · th · tl · km · en — 2026-12-15]
+
++1.037 baris ke 07 [ja +153 · ru +145 · km +222 · tl +180 · th +158 · en +179;
+0 dilewati-sudah-ada di builder, idempoten: run kedua = 0 baris].
+
+Sumber & ambang [semua diverifikasi satu per satu, >80% keyakinan, MAKNA TUNGGAL]:
+- **ja/ru** = `hasil/review-japanese.json` + `hasil/review-russian.json` entri
+  BERGLOSA yang belum ada di 07, diurut frekuen tertinggi; glosa wiktionary =
+  bukti makna, kolom `kand` mesin tidak dipakai sendirian. Bentuk infleksi
+  [genitive plural of · comparative degree of · short feminine of] dan
+  patronimik/proper-plural DILEWATI; entri multi-sense [semicolon] dilewati.
+- **th/tl/km/en** = `hasil/g-kandidat-*.tsv` top-10k yang punya glosa,
+  glosa tunggal tanpa `;` [yang multi-sense · dated spelling · abstract noun of
+  · alternative spelling of DILEWATI]. Kandidat mesin `kand` sering keliru
+  [th ดังกล่าว->tersebut benar, tapi km ម្ហូប->makanan pun dipakai glosa,
+  bukan kand] — arti selalu diturunkan dari glosa.
+
+Cakupan top-10k [inventaris 05 urut file ∩ 07, ukur identik sesudah]:
+ja 59,5% · ru 46,1% · en 10,0% · th 7,0% · km 7,6% · tl 6,3%.
+[Delta vs laporan gelombang F: ja 57,9->59,5 · ru 44,7->46,1 · km 6,7->7,6;
+th/tl/en naik di bawah 0,1 poin [enti baru mayoritas di luar top-10k —
+th 7,0 · tl 6,3 · en 10,0 pada pembulatan 1 desimal].]
+
+bank 07: 139.239 -> 140.276 baris. Builder: `bangun_kurasi_gelombang_g.py`
+[idempoten, rom = romanisasi_baris, frek = inventaris 05, pola gelombang_f].
+Gerbang: `dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 ->
+bangun_turunan_01` · `alat/uji_tahap7.py` SEMUA HIJAU · `alat/uji_e2e.py` exit 0.
