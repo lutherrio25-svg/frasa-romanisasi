@@ -36,7 +36,7 @@ pola S-P-O-Pel-K `02` = hukum perakitan peran; 8 pola baku Indonesia
 **Peran**: kalimat contoh per bahasa + peta pola kalimat dunia — bahan uji
 mesin dan referensi struktur bahasa.
 
-## Isi — 3.592 kalimat [dihitung dari disk 2026-12-15; 140 di antaranya contoh pola turunan mesin] · 14 file bahasa
+## Isi — 3.588 kalimat [dihitung dari disk 2026-12-15; 140 di antaranya contoh pola turunan mesin] · 14 file bahasa
 
 `<bahasa>.md` — tiap baris `| № | Kalimat | Romanisasi | Sumber |`. Dua jenis
 sumber: **Tatoeba** (CC BY 2.0 FR, atribusi via ID per kalimat) dan
@@ -45,9 +45,10 @@ kosakata `07-terverifikasi`, mengikuti pola Indonesia baku).
 
 | Bahasa | Baris | Bahasa | Baris |
 |---|---|---|---|
-| english · chinese · indonesian · japanese · khmer · korean · malay · russian · tagalog · thai · vietnamese | 300 | burmese | 194 |
-| lao | 50 | tetum | 48 |
-| **Σ** | **3.592** | | |
+| english · chinese · indonesian · japanese · korean · malay · tagalog · thai · vietnamese | 300 | burmese | 194 |
+| khmer | 298 | russian | 299 |
+| lao | 49 | tetum | 48 |
+| **Σ** | **3.588** | | |
 
 ## Referensi
 
@@ -73,4 +74,4 @@ tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifika
 `mesin/terjemahan.py` (pola & uji pola) · `alat/uji_terjemahan.py` ·
 `laboratorium/penilai_cakupan.py` (sampel) · `alat/uji_e2e.py`.
 
-> **TOTAL 3592 kalimat [dihitung dari disk 2026-12-15]** — sumber: Tatoeba [ID per baris] + korpus-paralel [107.709 pasangan].
+> **TOTAL 3588 kalimat [dihitung dari disk 2026-12-15]** — sumber: Tatoeba [ID per baris] + korpus-paralel [107.709 pasangan].

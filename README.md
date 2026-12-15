@@ -29,9 +29,9 @@ hasil/                output bench & laporan
    kurasi POS-cocok → kandidat POS-cocok → kandidat-1 → romanisasi (tak
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 834 pasangan ber-ID 8 bahasa
    (`alat/uji_terjemahan.py`) — recall 0,404 / precision 0,375.
-3. **`kamus/` + laboratorium ukur** — bank 20.654 baris bermakna 14 bahasa + inventaris 1.405.156 kata
-   (Arti 18.560 sah + 938.178 kandidat terkelola; inventaris penuh di 05/) +
-   label jenis + POS 850rb rekaman; bench romanisasi vs **romanisasi buatan
+3. **`kamus/` + laboratorium ukur** — bank 148.564 baris [118.580 berarti] 14 bahasa + inventaris 4.351.371 kata
+   (Arti 118.580 sah + 2.719.450 kandidat terkelola; inventaris penuh di 05/) +
+   label jenis 382.553 + POS 1.636.583 rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 
 ## Bahasa (12 runner — 8 berbank terjemahan + 4 romanisasi Asia Tenggara)

@@ -58,7 +58,7 @@ partikel = pembuang penanda · ragam = register.
 | Jenis | File | Keterangan |
 |---|---|---|
 | **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (20 file) | **1.636.583 rekaman** `{kata, pos, golongan, sumber}` [TAG Wiktionary + tagger offline · dihitung ulang dari disk 2026-12-15: russian 425.873 · chinese 379.683 · english 295.967 · japanese 248.111 · thai 105.351 · korean 45.129 · malay 43.174 · vietnamese 32.802 · tagalog 29.958 · indonesian 11.587 · khmer 8.727 · burmese 7.728 · lao 2.187 · tetum 306]
-| **Label jenis** | `label-<bahasa>.json` (14 file) | **382.632 entri terlabel** [377.964 nama/toponim/merek + 4.668 kata_* · dihitung ulang dari disk] (2026-12-15): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
+| **Label jenis** | `label-<bahasa>.json` (14 file) | **382.553 entri terlabel** [377.885 nama/toponim/merek + 4.668 kata_* · dihitung ulang dari disk] (2026-12-15): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
 | **Catatan tata bahasa** | `<bahasa>.md` (14 file) | pola kalimat, partikel/konjungsi/adposisi, negasi, ragam per bahasa |
 | **Data Indonesia** | `normalisasi-indonesian.json` · `sinonim-indonesian.json` · `frasa-umum.json` | normalisasi lisan→baku · sinonim & register · frasa lazim id↔en |
 | Fondasi | `sumber-tata-bahasa.md` | sumber + lisensi |
@@ -67,7 +67,7 @@ partikel = pembuang penanda · ragam = register.
 
 | en | ja | ru | tl | ms | id | vi | zh | ko | th | my | km | lo | tet |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 257.987 | 22.878 | 15.339 | 12.298 | 9.508 | 10.338 | 9.609 | 32.662 | 6.048 | 2.732 | 1.319 | 1.419 | 424 | 71 |
+| 257.987 | 22.878 | 15.339 | 12.284 | 9.505 | 10.332 | 9.553 | 32.662 | 6.048 | 2.732 | 1.319 | 1.419 | 424 | 71 |
 
 ## Aturan penegakan label (di `mesin/terjemahan.py`)
 

@@ -36,9 +36,9 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 | `sumber-arti.md` | fondasi: sumber padanan + koreksi KBBI + batas jujur |
 | `verifikasi-thai/malay/japanese/tagalog/vietnamese.md` | **daftar verifikasi penutur** — isi kolom ✍, setiap konfirmasi = satu baris naik ke bank |
 
-## `mesin/` (37 file) — kandidat PERLU VERIFIKASI
+## `mesin/` (299 file jsonl · 7.070.821 baris) — kandidat PERLU VERIFIKASI
 
-`padanan-kandidat-*` (kaikki v2, 408.090 baris dlm 25 stream + omw, recall 83,5%) + daftar
+`padanan-kandidat-*` (kaikki v2, 1.809.034 baris dlm 239 file + omw 530.088 baris, recall 83,5%) + daftar
 kandidat per bahasa. Kandidat **bukan padanan resmi** — hanya boleh naik ke
 `07-terverifikasi` lewat ambang >80% atau konfirmasi penutur.
 

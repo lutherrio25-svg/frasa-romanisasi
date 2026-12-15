@@ -66,7 +66,6 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 44 | ຂ້ອຍ ໃຫ້ ເຂົ້າ | khoi hai khao | contoh pola turunan mesin [dari 01] |
 | 45 | ຂ້ອຍ ອຸ້ມ ນ້ຳ | khoi um na | contoh pola turunan mesin [dari 01] |
 | 46 | ຂ້ອຍ ອຸ້ມ ເຂົ້າ | khoi um khao | contoh pola turunan mesin [dari 01] |
-| 47 | ພວກເຮົາ​ຕ້ອງການ​ປະໂຫຍກທີ່ສົມບູນ | phuakhao ​tongkan paohgnkthisomboun | `9356681` |
-| 48 | ເຈົ້າອາຍຸຈັກປີ? | echoaagnouchakpi ? | `8986481` |
-| 49 | ຂ້ອຍຊື່ທອມ | khoisuethom | `13115622` |
-| 50 | ສະບາຍດີ! | sabaidi ! | `1897933` |
+| 47 | ເຈົ້າອາຍຸຈັກປີ? | echoaagnouchakpi ? | `8986481` |
+| 48 | ຂ້ອຍຊື່ທອມ | khoisuethom | `13115622` |
+| 49 | ສະບາຍດີ! | sabaidi ! | `1897933` |

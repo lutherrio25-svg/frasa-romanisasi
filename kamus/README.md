@@ -2,9 +2,9 @@
 
 > **Disusun ulang 2026-12-13 menurut URUTAN FUNGSIONAL** — urutan cara mesin
 > (`../mesin/terjemahan.py`) benar-benar memakai datanya, bukan urutan
-> abjad/visi. Angka = verifikasi programatik 2026-12-13.
-> **14 bahasa** · bank **137.610 baris bermakna** · kalimat **777** · label **173.840** ·
-> POS **1,64 juta** · inventaris **2.426.497** ·
+> abjad/visi. Angka = verifikasi programatik 2026-12-15.
+> **14 bahasa** · bank **148.564 baris** [118.580 berarti] · kalimat **3.588** ·
+> label **382.553** · POS **1.636.583** · inventaris **4.351.371** ·
 > bench **0,415/0,387** [bigram 0,109] vs Google 0,641/0,635 [n=834, offline].
 
 ## Peta fungsional — alur kerja mesin per tahap
@@ -39,14 +39,14 @@ MASUKAN (teks sumber)
 | Urut fungsi | Lapisan | Peran di mesin | Isi terverifikasi |
 |---|---|---|---|
 | **1** | [`00-karakter/`](00-karakter/) | normalisasi & identifikasi skrip masukan | 60 aksara · 2.247 titik angka/119 blok · P\*860 + S\*8.760 (UCD 18.0.0) · peta 7 kelas + 12 jebakan |
-| **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **173.830** entri [nama/toponim/merek = jangan diterjemahkan] |
-| **2** | [`05-perluasan-frekuensi/`](05-perluasan-frekuensi/) **(inventaris)** | kamus segmentasi km/lo/my + tier T1-T3 | inventaris **2.200.000+** baris [kata+Frek] · kandidat-perluasan [antrian terukur] |
-| **2–3** | [`07-terverifikasi/`](07-terverifikasi/) | leksikon utama + kunci jawaban verifikasi | **4.330.580 kata** 14 bahasa · `Kata · Frek` · terfilter polusi |
-| **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.488** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
-| **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` ±247rb kandidat PERLU VERIFIKASI · jejak promosi terukur |
-| **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **777 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
+| **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **382.553** entri [nama/toponim/merek = jangan diterjemahkan] |
+| **2** | [`05-perluasan-frekuensi/`](05-perluasan-frekuensi/) **(inventaris)** | kamus segmentasi km/lo/my + tier T1-T3 | inventaris **4.351.371** baris [kata+Frek] · kandidat-perluasan [antrian terukur] |
+| **2–3** | [`07-terverifikasi/`](07-terverifikasi/) | leksikon utama + kunci jawaban verifikasi | **148.564 baris** 14 bahasa · `Kata · Romanisasi · Arti · Frek` · makna tunggal |
+| **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.583** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
+| **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` **2.719.450** rekaman kandidat PERLU VERIFIKASI · jejak promosi terukur |
+| **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **3.588 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
 | **5–6** | [`05/`](05-perluasan-frekuensi/) **(Frek)** | peringkat kandidat | tier T1 ≤10.000 · T2 ≤100.000 · T3 sisanya |
-| **6** | [`06-kelancaran/`](06-kelancaran/) | model bahasa target [pemilih akhir] | ngram-id: unigram 60rb · bigram 162rb · **trigram 648rb** [backoff penuh] |
+| **6** | [`06-kelancaran/`](06-kelancaran/) | model bahasa target [pemilih akhir] | ngram-id: unigram 60.000 · bigram 167.905 · **trigram 692.156** [backoff penuh] |
 
 > Penomoran folder **sengaja stabil** [00–06 = urutan visi linguistik:
 > karakter→kata→kalimat→arti→tata bahasa→frekuensi→kelancaran] — dipakai

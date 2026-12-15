@@ -141,182 +141,180 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 119 | មួយ ពីរ បី បួន ប្រាំ ប្រាំមួយ ប្រាំពីរ ប្រាំបី ប្រាំបួន ដប់។ | muoy  peir  bei  buon  braam  braammuoy  braampeir  braambei  braambuon  dba. | `3160193` |
 | 120 | អរគុណ ! | 'rkon   ! | `4399930` |
 | 121 | ផ្ទះនៅណា? | phtahnauna ? | `6987339` |
-| 122 | ខ្ញុំ​គឺជា​មនុស្ស​ស្រី ។ | khnhoam keucha mnoss srei  ។ | `3763369` |
-| 123 | ខ្ញុំសុំទោស ។ | khnhoamsoamtaos  ។ | `4568011` |
-| 124 | ខ្ញុំគិត, ដូច្នោះខ្ញុំនៅ ។ | khnhoamket ,  douchnaoahkhnhoamnau  ។ | `4568084` |
-| 125 | ខ្ញុំ​ឈ្មោះ ជែក ។ | khnhoam chhmaoah  chaek  ។ | `3802066` |
-| 126 | ពួកម៉ាក​របស់​អ្នក​នៅ​ទីនេះ​។ | puokmak rbsa 'nk nau teineah ​។ | `3192874` |
-| 127 | ក្មេងប្រុស​បោះ​ថ្ម​។ | kmengbros baoah thm ​។ | `2831792` |
-| 128 | ចាស ។ | chas  ។ | `3779070` |
-| 129 | អត់មានសាក្សីម្នាក់សោះ ។ | 'tamansakseimnakasaoah  ។ | `4522811` |
-| 130 | នេះជាសៀវភៅរបស់អ្នកណាគេ? | neahchasievphaurbsa'nknake ? | `11486590` |
-| 131 | មុខឯងក្រហម។ | mokhaengkrhm. | `11491053` |
-| 132 | តើ​អ្នក​ឈ្មោះ​អ្វី​? | taeu 'nk chhmaoah 'vei ​ ? | `2847306` |
-| 133 | ខ្ញុំអត់មានឆ្មា។ | khnhoam'tamanchhma. | `5669460` |
-| 134 | សួស្តី ឆ្នាំថ្មី ! | suostei  chhnaamthmei   ! | `4568005` |
-| 135 | ក្មេងៗ ភាគច្រើន ចូលចិត្ត ការ៉េមណាស់។ | kmeng-  phakchraeun  choulchett  karemnasa. | `12478070` |
-| 136 | ខ្ញុំ មិនយល់ទេ ។ | khnhoam  menylate  ។ | `4567993` |
-| 137 | មុនពេលញ៉ាំអី? | monpelnhaam'ei ? | `11481054` |
-| 138 | ខ្ញុំឈឺក្បាល ។ | khnhoamchheukbal  ។ | `4568026` |
-| 139 | គាត់ជា DJ។ | katacha   D J។ | `11486655` |
-| 140 | រីករាយ​ថ្ងៃ​ខួប​កំណើត ! | reikray thngai khuob kamnaeut   ! | `3490511` |
-| 141 | ខ្ញុំឈឺ ។ | khnhoamchheu  ។ | `4743174` |
-| 142 | ពួកគាត់បានចាកចេញម្តងមួយៗ។ | puokkatabanchakchenhmtngmuoy-. | `12144553` |
-| 143 | ដឹងមុននឹងទៅ។ | doengmonnoengtau. | `11481068` |
-| 144 | ដឹងមុននឹងចេញទៅ។ | doengmonnoengchenhtau. | `11481069` |
-| 145 | «អរគុណ» «អត់អីអេ៎» | « 'rkon »   <<'ta'ei'e! » | `2831841` |
-| 146 | អូនស្រលាញ់បង។ | 'ounsrlanhabng. | `5670301` |
-| 147 | បងស្រលាញ់អូន។ | bngsrlanha'oun. | `5670300` |
-| 148 | កុំបារម្ភអី ។ | koambarmph'ei  ។ | `4567982` |
-| 149 | កុំព្រួយណា៎ ។ | koampruoyna!  ។ | `4567983` |
-| 150 | កុំភ័យអី ។ | koamphay'ei  ។ | `4567984` |
-| 151 | តើខ្ញុំអាចជួយអ្នកបានអត់ ? | taeukhnhoam'achchuoy'nkban'ta   ? | `4568045` |
-| 152 | តើខ្ញុំអាចជួយអីបានទេ ? | taeukhnhoam'achchuoy'eibante   ? | `4568047` |
-| 153 | ខ្ញុំជួយអីបានអត់ ? | khnhoamchuoy'eiban'ta   ? | `4568048` |
-| 154 | អបអរសាទរ! | 'b'rsatr ! | `5673687` |
-| 155 | គ្មានគំនិតទេ ! | kmankamnette   ! | `4568088` |
-| 156 | ចប់ហើយ ! | chbahaeuy   ! | `4568089` |
-| 157 | អត់មានទេ ! | 'tamante   ! | `4568090` |
-| 158 | គ្មានយោបល់ទេ ! | kmanyaoblate   ! | `4568091` |
-| 159 | គ្តៀនគំនិត ! | ktienkamnet   ! | `4568092` |
-| 160 | កប់យោបល់ ! | kbayaobla   ! | `4568093` |
-| 161 | ខ្ញុំឈឺធ្មេញ ។ | khnhoamchheuthmenh  ។ | `4583353` |
-| 162 | ខ្ញុំ មិនដឹងអីទេ ។ | khnhoam  mendoeng'eite  ។ | `4567953` |
-| 163 | ស្អែកជួបគ្នា ! | s'aekchuobkna   ! | `4581998` |
-| 164 | បច្ចុប្បន្ននេះ បឹច ខាលីហ្វា គឺជាអគារដែលខ្ពស់ជាងគេនៅលើពិភពលោក ។ | bchchobbnnneah  boech  khaleihva  keucha'kardaelkhpsachangkenaulaeupephplaok  ។ | `4382882` |
-| 165 | ស្ងាត់ ! | sngata   ! | `4568080` |
-| 166 | ស្ងាត់ភ្លាម ! | sngataphlam   ! | `4568081` |
-| 167 | អូនស្រលាញ់បង ! | 'ounsrlanhabng   ! | `5046809` |
-| 168 | ខ្ញុំគិត, អញ្ជឹងខ្ញុំនៅ ។ | khnhoamket ,  'nhchoengkhnhoamnau  ។ | `4568083` |
-| 169 | ខ្ញុំចង់ទៅ។ | khnhoamchngatau. | `4484417` |
-| 170 | តើគាត់ឈ្មោះអី? | taeukatachhmaoah'ei ? | `3742316` |
-| 171 | ឈ្មោះអី? | chhmaoah'ei ? | `5670311` |
-| 172 | ឈ្មោះអ្វី? | chhmaoah'vei ? | `13243912` |
-| 173 | ខ្ញុំ​ចង់​ទៅ​ជាមួយ​អ្នក​។ | khnhoam chnga tau chamuoy 'nk ​។ | `2844431` |
-| 174 | ខ្ញុំ​មិន​ចង់​ធ្វើ​ឱ្យ ថម អាម៉ាស់​មុខ​ទេ​។ | khnhoam men chnga thvaeu aoy  thm  'amasa mokh te ​។ | `2871734` |
-| 175 | ខ្ញុំ​មិន​មាន​បំណង ធ្វើ​ឱ្យ ថម​អាម៉ាស់​មុខ​ទេ​។ | khnhoam men man bamnng  thvaeu aoy  thm 'amasa mokh te ​។ | `2871735` |
-| 176 | អ្នក​ចូលចិត្ត​លេង​បោះប៊ូល​ទេ​? | 'nk choulchett leng baoahboul te ​ ? | `3160383` |
-| 177 | កំពុងមើលអីហ្នឹង? | kampongmaeul'eihnoeng ? | `6986636` |
-| 178 | មានកោះជាច្រើន នៅក្នុងសមុទ្រ ។ | mankaoahchachraeun  nauknongsmotr  ។ | `4567950` |
-| 179 | តើអ្នករស់នៅទីនេះ ? | taeu'nkrsanauteineah   ? | `4568055` |
-| 180 | តើលោករស់នៅនេះ ? | taeulaokrsanauneah   ? | `4568056` |
-| 181 | រស់នៅទីនេះមែន ? | rsanauteineahmaen   ? | `4568057` |
-| 182 | ម៉ោង​ដប់មួយ​ហើយ​។ | maong dbamuoy haeuy ​។ | `2849466` |
-| 183 | តើអ្នកប្រាកដហេ៎ ? | taeu'nkbrakdhe!   ? | `4568002` |
-| 184 | តើប្រាកដ ? | taeubrakd   ? | `4568003` |
-| 185 | តើអ្នកច្បាស់ហេ៎ ? | taeu'nkchbasahe!   ? | `4568004` |
-| 186 | ខ្ញុំឈឺឡាតែត ។ | khnhoamchheulataet  ។ | `4566517` |
-| 187 | រងារ​។ | rngar ​។ | `2831831` |
-| 188 | ខ្ញុំស្រេកទឺក ។ | khnhoamsrekteuk  ។ | `4568042` |
-| 189 | ខ្ញុំឃ្លានទឹក ។ | khnhoamkhlantoek  ។ | `4568044` |
-| 190 | តើអ្នកចង់បានអ្វី ? | taeu'nkchngaban'vei   ? | `4567978` |
-| 191 | តើចង់បានអីហ្នឹង ? | taeuchngaban'eihnoeng   ? | `4567979` |
-| 192 | តើឯងចង់បានអី ? | taeuaengchngaban'ei   ? | `4567980` |
-| 193 | ចង់បានអី ? | chngaban'ei   ? | `4567981` |
-| 194 | ពាក្យសម្ងាត់ គឺ « មុយរាល » ។ | pakysmngata  keu   «  moyral   »  ។ | `4568063` |
-| 195 | ពាក្យសំងាត់ គឺ « មុយរាល » ។ | pakysamngata  keu   «  moyral   »  ។ | `4568064` |
-| 196 | លេខសម្ងាត់ គឺ « មុយរាល » ។ | lekhsmngata  keu   «  moyral   »  ។ | `4568065` |
-| 197 | លេខសំងាត់ គឺ « មុយរាល » ។ | lekhsamngata  keu   «  moyral   »  ។ | `4568066` |
-| 198 | ខ្ញុំ នឹងមកវិញលឿន ។ | khnhoam  noengmkvenhloean  ។ | `4567975` |
-| 199 | ខ្ញុំ នឹងមកវិញឆាប់ៗនេះ ។ | khnhoam  noengmkvenhchhaba-neah  ។ | `4567976` |
-| 200 | ខ្ញុំ នឹងត្រលប់មកឆាប់ៗនេះ ។ | khnhoam  noengtrlbamkchhaba-neah  ។ | `4567977` |
-| 201 | បក្សី​នៅ​លើ​មេឃ ។ | bksei nau laeu mekh  ។ | `3840128` |
-| 202 | តើអ្នកកំពុងនិយាយអំពីអ្វី ? | taeu'nkkampongneyay'ampei'vei   ? | `4568038` |
-| 203 | និយាយរឿងអី ? | neyayroeang'ei   ? | `4568039` |
-| 204 | បន្ទប់ទឹកនៅណា? | bntbatoeknauna ? | `6986586` |
-| 205 | បង្គន់​នៅ​ណា​? | bngkna nau na ​ ? | `3189053` |
-| 206 | តើឯងគិតយ៉ាងណា ? | taeuaengketyangna   ? | `4662016` |
-| 207 | ម្សៅត្រូវបានធ្វើទៅជានំប៉័ង។ | msautrouvbanthvaeutauchanambang. | `11485978` |
-| 208 | តាម​ចិត្ត​អ្នក​។ | tam chett 'nk ​។ | `2846281` |
-| 209 | ខ្ញុំនៅទីក្រុងឡុងដ៍ ។ | khnhoamnauteikronglongd  ។ | `4429624` |
-| 210 | ខ្ញុំមានវចនានុក្រម។ | khnhoammanvchnanokrm. | `5669490` |
-| 211 | តើអ្នកបានស្នាក់នៅរយៈពេលប៉ុន្មាន ? | taeu'nkbansnakanauryakpelbonman   ? | `4568062` |
-| 212 | វាមើលទៅដូចជិត។ | vamaeultaudouchchet. | `11517134` |
-| 213 | ដែលវានៅជិត។ | daelvanauchet. | `11517140` |
-| 214 | តើកីឡាអីដែលឯងចូលចិត្ត ? | taeukeila'eidaelaengchoulchett   ? | `4527932` |
-| 215 | តើអ្នកហត់ឬទេ ? | taeu'nkhtarueute   ? | `4568033` |
-| 216 | តើអ្នកអស់កម្លាំង ? | taeu'nk'sakmlaamng   ? | `4568034` |
-| 217 | ហត់អត់ ? | hta'ta   ? | `4568035` |
-| 218 | អ្នកសុខសប្បាយទេ? | 'nksokhsbbayte ? | `1897915` |
-| 219 | សុខសប្បាយអត់ ? | sokhsbbay'ta   ? | `4580125` |
-| 220 | អត់ទេ ។ | 'tate  ។ | `3780969` |
-| 221 | ʔɑɑɾei. | ʔɑɑɾei. | `3780973` |
-| 222 | ទិវា​សួស្ដី ។ | teva suosdei  ។ | `3802084` |
-| 223 | ច្បាស់ជាអញ្ចឹងហើយ! | chbasacha'nhchoenghaeuy ! | `5668965` |
-| 224 | សូមចាំបន្តិច ។ | soumchaambntech  ។ | `3742148` |
-| 225 | សូមស្វាគមន៏ ។ | soumsvakmn  ។ | `4567974` |
-| 226 | លា​សិន​ហើយ​។ | la sen haeuy ​។ | `1897917` |
-| 227 | លា​ហើយ​! | la haeuy ​ ! | `2847406` |
-| 228 | ជំរាបលា​! | chamrabla ​ ! | `2847408` |
-| 229 | រត់! | rta ! | `11474994` |
-| 230 | ល្អ។ | l'. | `5673734` |
-| 231 | ទៅ! | tau ! | `4484382` |
-| 232 | ចូរ​ស្ដាប់​។ | chour sdaba ​។ | `2850902` |
-| 233 | សូម​ស្ដាប់​។ | soum sdaba ​។ | `2850904` |
-| 234 | ឆ្លើយ! | chhlaeuy ! | `11481100` |
-| 235 | យល់អត់? | yla'ta ? | `6986743` |
-| 236 | ខ្ញុំឃ្លាន ! | khnhoamkhlan   ! | `4568058` |
-| 237 | ខ្ញុំហេវ ! | khnhoamhev   ! | `4568059` |
-| 238 | ឃ្លានបាយ ! | khlanbay   ! | `4568060` |
-| 239 | ហេវបាយ ! | hevbay   ! | `4568061` |
-| 240 | ហើយម៉េច? | haeuymech ? | `11486149` |
-| 241 | ហើយយ៉ាងម៉េច? | haeuyyangmech ? | `11486150` |
-| 242 | ហើយម៉េចទៀត? | haeuymechtiet ? | `11486151` |
-| 243 | តើលោកត្រូវការទៅណា ? | taeulaoktrouvkartauna   ? | `4567955` |
-| 244 | តើឯងទៅណាហ្នឹង ? | taeuaengtaunahnoeng   ? | `4567956` |
-| 245 | តើអ្នកទៅកន្លែងណា ? | taeu'nktauknlaengna   ? | `4567958` |
-| 246 | តើលោកត្រូវទៅណា ? | taeulaoktrouvtauna   ? | `4567959` |
-| 247 | តើអូនចង់ញ៉ាំអី ? | taeu'ounchnganhaam'ei   ? | `4527189` |
-| 248 | ទៅក្រៅទៅ ! | taukrautau   ! | `4567999` |
-| 249 | អ្វី? | 'vei ? | `5668878` |
-| 250 | អីគេ? | 'eike ? | `5668879` |
-| 251 | ថាម៉េច? | thamech ? | `5668881` |
-| 252 | ជល់មួយ ! | chlamuoy   ! | `3767566` |
-| 253 | បាទ ។ | bat  ។ | `3776650` |
-| 254 | ញ៉ាំ ! | nhaam   ! | `4965206` |
-| 255 | ឈប់! | chhba ! | `5669420` |
-| 256 | ងើបឈរឡើង! | ngaeubchhrlaeung ! | `11513239` |
-| 257 | ខ្ញុំហត់នឿយ ! | khnhoamhtanoeay   ! | `4566823` |
-| 258 | ​អត់បញ្ហា។ | ​ 'tabnhha. | `5242310` |
-| 259 | អានតទៀត។ | 'anttiet. | `11486104` |
-| 260 | បន្តការអាន។ | bntkar'an. | `11486105` |
-| 261 | តើអ្នកឃ្លានទេ ? | taeu'nkkhlante   ? | `4568030` |
-| 262 | ឃ្លានអត់ ? | khlan'ta   ? | `4568031` |
-| 263 | ចង់ញ៉ាំអីអត់ ? | chnganhaam'ei'ta   ? | `4568032` |
-| 264 | ស្បើយ! | sbaeuy ! | `3767560` |
-| 265 | Baəy ! | Baəy ! | `3767561` |
-| 266 | ខ្ញុំសូមអរគុណដល់អ្នក ។ | khnhoamsoum'rkondla'nk  ។ | `4417617` |
-| 267 | ɑɑ nah! | ɑɑ nah! | `3773496` |
-| 268 | យល់​ហើយ ។ | yla haeuy  ។ | `3783027` |
-| 269 | អញ្ចឹងមែន ? | 'nhchoengmaen   ? | `2847345` |
-| 270 | មែនអេ៎ ? | maen'e!   ? | `5668919` |
-| 271 | ថ្ងៃក្រោយជួបគ្នា។ | thngaikraoychuobkna. | `6986634` |
-| 272 | ​រីករាយទិវាសិទ្ធិនារីអន្តរជាតិ ! | ​ reikraytevasetthenarei'ntrchate   ! | `4960602` |
-| 273 | សូមស្វាគមន៍មកចូលរួម តាតូអេបា ! | soumsvakmnmkchoulruom  tatou'eba   ! | `5021522` |
-| 274 | តាតូអេបា សូមស្វាគមន៍ ! | tatou'eba  soumsvakmn   ! | `5021524` |
-| 275 | មាន​រឿង​អី​? | man roeang 'ei ​ ? | `2851668` |
-| 276 | មាន​បញ្ហា​អី​? | man bnhha 'ei ​ ? | `2851664` |
-| 277 | Ceh yəy ɑŋgleih ɑt? | Ceh yəy ɑŋgleih ɑt? | `3780586` |
-| 278 | តើ​អ្នក​ចេះ​និយាយ​ភាសា​អង់គ្លេស​ទេ ? | taeu 'nk cheah neyay phasa 'ngakles te   ? | `3780587` |
-| 279 | តើអ្នកសប្បាយចិត្តទេ ? | taeu'nksbbaychettte   ? | `4568085` |
-| 280 | សប្បាយអត់ ? | sbbay'ta   ? | `4568087` |
-| 281 | អណ្តើកមិនមានធ្មេញ។ | 'ntaeukmenmanthmenh. | `5720806` |
-| 282 | តោះយើងចាប់ផ្តើមធ្វើការ ។ | taoahyaeungchabaphtaeumthvaeukar  ។ | `4427546` |
-| 283 | ខ្ញុំវាយថម។ | khnhoamvaythm. | `11498871` |
-| 284 | ខ្ញុំវៃថម។ | khnhoamvaithm. | `11498872` |
-| 285 | ស្នាក់នៅណា? | snakanauna ? | `6987340` |
-| 286 | ខ្ញុំឮចម្រៀង។ | khnhoamlueuchmrieng. | `11517267` |
-| 287 | ខ្ញុំឮអ្នក។ | khnhoamlueu'nk. | `11517270` |
-| 288 | ខ្ញុំឮឯង។ | khnhoamlueuaeng. | `11517272` |
-| 289 | ខ្ញុំឮអ្វីមួយ។ | khnhoamlueu'veimuoy. | `11517269` |
-| 290 | អ្នក​ឈ្មោះ​អី​? | 'nk chhmaoah 'ei ​ ? | `2847307` |
-| 291 | Muuy, pii, bəy, buən, peam, mmuuy, mpəl, mbəy, mbuən, dɑp. | Muuy, pii, bəy, buən, peam, mmuuy, mpəl, mbəy, mbuən, dɑp. | `3779285` |
-| 292 | ទុកខ្ញុំនៅម្នាក់ឯងបានហើយ ! | tokkhnhoamnaumnakaaengbanhaeuy   ! | `4568067` |
-| 293 | ឱ្យខ្ញុំនៅម្នាក់់ឯង ! | aoykhnhoamnaumnakaaaeng   ! | `4568068` |
-| 294 | ទុកខ្ញុំនៅស្ងាត់សិន ! | tokkhnhoamnausngatasen   ! | `4568069` |
-| 295 | នេះគឺជា អាហារ ។ | neahkeucha  'ahar  ។ | `4524854` |
-| 296 | ឆ្មាស្អប់ទឹក ។ | chhmas'batoek  ។ | `4504434` |
-| 297 | កុំខ្លាច។ | koamkhlach. | `6986744` |
-| 298 | ខ្ញុំ គឺ ហត់ ។ | khnhoam  keu  hta  ។ | `4568094` |
-| 299 | ខ្ញុំអស់កម្លាំង ។ | khnhoam'sakmlaamng  ។ | `4568095` |
-| 300 | អស់កម្លាំងណាស់ ។ | 'sakmlaamngnasa  ។ | `4568096` |
+| 122 | ខ្ញុំសុំទោស ។ | khnhoamsoamtaos  ។ | `4568011` |
+| 123 | ខ្ញុំគិត, ដូច្នោះខ្ញុំនៅ ។ | khnhoamket ,  douchnaoahkhnhoamnau  ។ | `4568084` |
+| 124 | ខ្ញុំ​ឈ្មោះ ជែក ។ | khnhoam chhmaoah  chaek  ។ | `3802066` |
+| 125 | ពួកម៉ាក​របស់​អ្នក​នៅ​ទីនេះ​។ | puokmak rbsa 'nk nau teineah ​។ | `3192874` |
+| 126 | ក្មេងប្រុស​បោះ​ថ្ម​។ | kmengbros baoah thm ​។ | `2831792` |
+| 127 | ចាស ។ | chas  ។ | `3779070` |
+| 128 | អត់មានសាក្សីម្នាក់សោះ ។ | 'tamansakseimnakasaoah  ។ | `4522811` |
+| 129 | នេះជាសៀវភៅរបស់អ្នកណាគេ? | neahchasievphaurbsa'nknake ? | `11486590` |
+| 130 | មុខឯងក្រហម។ | mokhaengkrhm. | `11491053` |
+| 131 | តើ​អ្នក​ឈ្មោះ​អ្វី​? | taeu 'nk chhmaoah 'vei ​ ? | `2847306` |
+| 132 | ខ្ញុំអត់មានឆ្មា។ | khnhoam'tamanchhma. | `5669460` |
+| 133 | សួស្តី ឆ្នាំថ្មី ! | suostei  chhnaamthmei   ! | `4568005` |
+| 134 | ក្មេងៗ ភាគច្រើន ចូលចិត្ត ការ៉េមណាស់។ | kmeng-  phakchraeun  choulchett  karemnasa. | `12478070` |
+| 135 | ខ្ញុំ មិនយល់ទេ ។ | khnhoam  menylate  ។ | `4567993` |
+| 136 | មុនពេលញ៉ាំអី? | monpelnhaam'ei ? | `11481054` |
+| 137 | ខ្ញុំឈឺក្បាល ។ | khnhoamchheukbal  ។ | `4568026` |
+| 138 | គាត់ជា DJ។ | katacha   D J។ | `11486655` |
+| 139 | ខ្ញុំឈឺ ។ | khnhoamchheu  ។ | `4743174` |
+| 140 | ពួកគាត់បានចាកចេញម្តងមួយៗ។ | puokkatabanchakchenhmtngmuoy-. | `12144553` |
+| 141 | ដឹងមុននឹងទៅ។ | doengmonnoengtau. | `11481068` |
+| 142 | ដឹងមុននឹងចេញទៅ។ | doengmonnoengchenhtau. | `11481069` |
+| 143 | «អរគុណ» «អត់អីអេ៎» | « 'rkon »   <<'ta'ei'e! » | `2831841` |
+| 144 | អូនស្រលាញ់បង។ | 'ounsrlanhabng. | `5670301` |
+| 145 | បងស្រលាញ់អូន។ | bngsrlanha'oun. | `5670300` |
+| 146 | កុំបារម្ភអី ។ | koambarmph'ei  ។ | `4567982` |
+| 147 | កុំព្រួយណា៎ ។ | koampruoyna!  ។ | `4567983` |
+| 148 | កុំភ័យអី ។ | koamphay'ei  ។ | `4567984` |
+| 149 | តើខ្ញុំអាចជួយអ្នកបានអត់ ? | taeukhnhoam'achchuoy'nkban'ta   ? | `4568045` |
+| 150 | តើខ្ញុំអាចជួយអីបានទេ ? | taeukhnhoam'achchuoy'eibante   ? | `4568047` |
+| 151 | ខ្ញុំជួយអីបានអត់ ? | khnhoamchuoy'eiban'ta   ? | `4568048` |
+| 152 | អបអរសាទរ! | 'b'rsatr ! | `5673687` |
+| 153 | គ្មានគំនិតទេ ! | kmankamnette   ! | `4568088` |
+| 154 | ចប់ហើយ ! | chbahaeuy   ! | `4568089` |
+| 155 | អត់មានទេ ! | 'tamante   ! | `4568090` |
+| 156 | គ្មានយោបល់ទេ ! | kmanyaoblate   ! | `4568091` |
+| 157 | គ្តៀនគំនិត ! | ktienkamnet   ! | `4568092` |
+| 158 | កប់យោបល់ ! | kbayaobla   ! | `4568093` |
+| 159 | ខ្ញុំឈឺធ្មេញ ។ | khnhoamchheuthmenh  ។ | `4583353` |
+| 160 | ខ្ញុំ មិនដឹងអីទេ ។ | khnhoam  mendoeng'eite  ។ | `4567953` |
+| 161 | ស្អែកជួបគ្នា ! | s'aekchuobkna   ! | `4581998` |
+| 162 | បច្ចុប្បន្ននេះ បឹច ខាលីហ្វា គឺជាអគារដែលខ្ពស់ជាងគេនៅលើពិភពលោក ។ | bchchobbnnneah  boech  khaleihva  keucha'kardaelkhpsachangkenaulaeupephplaok  ។ | `4382882` |
+| 163 | ស្ងាត់ ! | sngata   ! | `4568080` |
+| 164 | ស្ងាត់ភ្លាម ! | sngataphlam   ! | `4568081` |
+| 165 | អូនស្រលាញ់បង ! | 'ounsrlanhabng   ! | `5046809` |
+| 166 | ខ្ញុំគិត, អញ្ជឹងខ្ញុំនៅ ។ | khnhoamket ,  'nhchoengkhnhoamnau  ។ | `4568083` |
+| 167 | ខ្ញុំចង់ទៅ។ | khnhoamchngatau. | `4484417` |
+| 168 | តើគាត់ឈ្មោះអី? | taeukatachhmaoah'ei ? | `3742316` |
+| 169 | ឈ្មោះអី? | chhmaoah'ei ? | `5670311` |
+| 170 | ឈ្មោះអ្វី? | chhmaoah'vei ? | `13243912` |
+| 171 | ខ្ញុំ​ចង់​ទៅ​ជាមួយ​អ្នក​។ | khnhoam chnga tau chamuoy 'nk ​។ | `2844431` |
+| 172 | ខ្ញុំ​មិន​ចង់​ធ្វើ​ឱ្យ ថម អាម៉ាស់​មុខ​ទេ​។ | khnhoam men chnga thvaeu aoy  thm  'amasa mokh te ​។ | `2871734` |
+| 173 | ខ្ញុំ​មិន​មាន​បំណង ធ្វើ​ឱ្យ ថម​អាម៉ាស់​មុខ​ទេ​។ | khnhoam men man bamnng  thvaeu aoy  thm 'amasa mokh te ​។ | `2871735` |
+| 174 | អ្នក​ចូលចិត្ត​លេង​បោះប៊ូល​ទេ​? | 'nk choulchett leng baoahboul te ​ ? | `3160383` |
+| 175 | កំពុងមើលអីហ្នឹង? | kampongmaeul'eihnoeng ? | `6986636` |
+| 176 | មានកោះជាច្រើន នៅក្នុងសមុទ្រ ។ | mankaoahchachraeun  nauknongsmotr  ។ | `4567950` |
+| 177 | តើអ្នករស់នៅទីនេះ ? | taeu'nkrsanauteineah   ? | `4568055` |
+| 178 | តើលោករស់នៅនេះ ? | taeulaokrsanauneah   ? | `4568056` |
+| 179 | រស់នៅទីនេះមែន ? | rsanauteineahmaen   ? | `4568057` |
+| 180 | ម៉ោង​ដប់មួយ​ហើយ​។ | maong dbamuoy haeuy ​។ | `2849466` |
+| 181 | តើអ្នកប្រាកដហេ៎ ? | taeu'nkbrakdhe!   ? | `4568002` |
+| 182 | តើប្រាកដ ? | taeubrakd   ? | `4568003` |
+| 183 | តើអ្នកច្បាស់ហេ៎ ? | taeu'nkchbasahe!   ? | `4568004` |
+| 184 | ខ្ញុំឈឺឡាតែត ។ | khnhoamchheulataet  ។ | `4566517` |
+| 185 | រងារ​។ | rngar ​។ | `2831831` |
+| 186 | ខ្ញុំស្រេកទឺក ។ | khnhoamsrekteuk  ។ | `4568042` |
+| 187 | ខ្ញុំឃ្លានទឹក ។ | khnhoamkhlantoek  ។ | `4568044` |
+| 188 | តើអ្នកចង់បានអ្វី ? | taeu'nkchngaban'vei   ? | `4567978` |
+| 189 | តើចង់បានអីហ្នឹង ? | taeuchngaban'eihnoeng   ? | `4567979` |
+| 190 | តើឯងចង់បានអី ? | taeuaengchngaban'ei   ? | `4567980` |
+| 191 | ចង់បានអី ? | chngaban'ei   ? | `4567981` |
+| 192 | ពាក្យសម្ងាត់ គឺ « មុយរាល » ។ | pakysmngata  keu   «  moyral   »  ។ | `4568063` |
+| 193 | ពាក្យសំងាត់ គឺ « មុយរាល » ។ | pakysamngata  keu   «  moyral   »  ។ | `4568064` |
+| 194 | លេខសម្ងាត់ គឺ « មុយរាល » ។ | lekhsmngata  keu   «  moyral   »  ។ | `4568065` |
+| 195 | លេខសំងាត់ គឺ « មុយរាល » ។ | lekhsamngata  keu   «  moyral   »  ។ | `4568066` |
+| 196 | ខ្ញុំ នឹងមកវិញលឿន ។ | khnhoam  noengmkvenhloean  ។ | `4567975` |
+| 197 | ខ្ញុំ នឹងមកវិញឆាប់ៗនេះ ។ | khnhoam  noengmkvenhchhaba-neah  ។ | `4567976` |
+| 198 | ខ្ញុំ នឹងត្រលប់មកឆាប់ៗនេះ ។ | khnhoam  noengtrlbamkchhaba-neah  ។ | `4567977` |
+| 199 | បក្សី​នៅ​លើ​មេឃ ។ | bksei nau laeu mekh  ។ | `3840128` |
+| 200 | តើអ្នកកំពុងនិយាយអំពីអ្វី ? | taeu'nkkampongneyay'ampei'vei   ? | `4568038` |
+| 201 | និយាយរឿងអី ? | neyayroeang'ei   ? | `4568039` |
+| 202 | បន្ទប់ទឹកនៅណា? | bntbatoeknauna ? | `6986586` |
+| 203 | បង្គន់​នៅ​ណា​? | bngkna nau na ​ ? | `3189053` |
+| 204 | តើឯងគិតយ៉ាងណា ? | taeuaengketyangna   ? | `4662016` |
+| 205 | ម្សៅត្រូវបានធ្វើទៅជានំប៉័ង។ | msautrouvbanthvaeutauchanambang. | `11485978` |
+| 206 | តាម​ចិត្ត​អ្នក​។ | tam chett 'nk ​។ | `2846281` |
+| 207 | ខ្ញុំនៅទីក្រុងឡុងដ៍ ។ | khnhoamnauteikronglongd  ។ | `4429624` |
+| 208 | ខ្ញុំមានវចនានុក្រម។ | khnhoammanvchnanokrm. | `5669490` |
+| 209 | តើអ្នកបានស្នាក់នៅរយៈពេលប៉ុន្មាន ? | taeu'nkbansnakanauryakpelbonman   ? | `4568062` |
+| 210 | វាមើលទៅដូចជិត។ | vamaeultaudouchchet. | `11517134` |
+| 211 | ដែលវានៅជិត។ | daelvanauchet. | `11517140` |
+| 212 | តើកីឡាអីដែលឯងចូលចិត្ត ? | taeukeila'eidaelaengchoulchett   ? | `4527932` |
+| 213 | តើអ្នកហត់ឬទេ ? | taeu'nkhtarueute   ? | `4568033` |
+| 214 | តើអ្នកអស់កម្លាំង ? | taeu'nk'sakmlaamng   ? | `4568034` |
+| 215 | ហត់អត់ ? | hta'ta   ? | `4568035` |
+| 216 | អ្នកសុខសប្បាយទេ? | 'nksokhsbbayte ? | `1897915` |
+| 217 | សុខសប្បាយអត់ ? | sokhsbbay'ta   ? | `4580125` |
+| 218 | អត់ទេ ។ | 'tate  ។ | `3780969` |
+| 219 | ʔɑɑɾei. | ʔɑɑɾei. | `3780973` |
+| 220 | ទិវា​សួស្ដី ។ | teva suosdei  ។ | `3802084` |
+| 221 | ច្បាស់ជាអញ្ចឹងហើយ! | chbasacha'nhchoenghaeuy ! | `5668965` |
+| 222 | សូមចាំបន្តិច ។ | soumchaambntech  ។ | `3742148` |
+| 223 | សូមស្វាគមន៏ ។ | soumsvakmn  ។ | `4567974` |
+| 224 | លា​សិន​ហើយ​។ | la sen haeuy ​។ | `1897917` |
+| 225 | លា​ហើយ​! | la haeuy ​ ! | `2847406` |
+| 226 | ជំរាបលា​! | chamrabla ​ ! | `2847408` |
+| 227 | រត់! | rta ! | `11474994` |
+| 228 | ល្អ។ | l'. | `5673734` |
+| 229 | ទៅ! | tau ! | `4484382` |
+| 230 | ចូរ​ស្ដាប់​។ | chour sdaba ​។ | `2850902` |
+| 231 | សូម​ស្ដាប់​។ | soum sdaba ​។ | `2850904` |
+| 232 | ឆ្លើយ! | chhlaeuy ! | `11481100` |
+| 233 | យល់អត់? | yla'ta ? | `6986743` |
+| 234 | ខ្ញុំឃ្លាន ! | khnhoamkhlan   ! | `4568058` |
+| 235 | ខ្ញុំហេវ ! | khnhoamhev   ! | `4568059` |
+| 236 | ឃ្លានបាយ ! | khlanbay   ! | `4568060` |
+| 237 | ហេវបាយ ! | hevbay   ! | `4568061` |
+| 238 | ហើយម៉េច? | haeuymech ? | `11486149` |
+| 239 | ហើយយ៉ាងម៉េច? | haeuyyangmech ? | `11486150` |
+| 240 | ហើយម៉េចទៀត? | haeuymechtiet ? | `11486151` |
+| 241 | តើលោកត្រូវការទៅណា ? | taeulaoktrouvkartauna   ? | `4567955` |
+| 242 | តើឯងទៅណាហ្នឹង ? | taeuaengtaunahnoeng   ? | `4567956` |
+| 243 | តើអ្នកទៅកន្លែងណា ? | taeu'nktauknlaengna   ? | `4567958` |
+| 244 | តើលោកត្រូវទៅណា ? | taeulaoktrouvtauna   ? | `4567959` |
+| 245 | តើអូនចង់ញ៉ាំអី ? | taeu'ounchnganhaam'ei   ? | `4527189` |
+| 246 | ទៅក្រៅទៅ ! | taukrautau   ! | `4567999` |
+| 247 | អ្វី? | 'vei ? | `5668878` |
+| 248 | អីគេ? | 'eike ? | `5668879` |
+| 249 | ថាម៉េច? | thamech ? | `5668881` |
+| 250 | ជល់មួយ ! | chlamuoy   ! | `3767566` |
+| 251 | បាទ ។ | bat  ។ | `3776650` |
+| 252 | ញ៉ាំ ! | nhaam   ! | `4965206` |
+| 253 | ឈប់! | chhba ! | `5669420` |
+| 254 | ងើបឈរឡើង! | ngaeubchhrlaeung ! | `11513239` |
+| 255 | ខ្ញុំហត់នឿយ ! | khnhoamhtanoeay   ! | `4566823` |
+| 256 | ​អត់បញ្ហា។ | ​ 'tabnhha. | `5242310` |
+| 257 | អានតទៀត។ | 'anttiet. | `11486104` |
+| 258 | បន្តការអាន។ | bntkar'an. | `11486105` |
+| 259 | តើអ្នកឃ្លានទេ ? | taeu'nkkhlante   ? | `4568030` |
+| 260 | ឃ្លានអត់ ? | khlan'ta   ? | `4568031` |
+| 261 | ចង់ញ៉ាំអីអត់ ? | chnganhaam'ei'ta   ? | `4568032` |
+| 262 | ស្បើយ! | sbaeuy ! | `3767560` |
+| 263 | Baəy ! | Baəy ! | `3767561` |
+| 264 | ខ្ញុំសូមអរគុណដល់អ្នក ។ | khnhoamsoum'rkondla'nk  ។ | `4417617` |
+| 265 | ɑɑ nah! | ɑɑ nah! | `3773496` |
+| 266 | យល់​ហើយ ។ | yla haeuy  ។ | `3783027` |
+| 267 | អញ្ចឹងមែន ? | 'nhchoengmaen   ? | `2847345` |
+| 268 | មែនអេ៎ ? | maen'e!   ? | `5668919` |
+| 269 | ថ្ងៃក្រោយជួបគ្នា។ | thngaikraoychuobkna. | `6986634` |
+| 270 | ​រីករាយទិវាសិទ្ធិនារីអន្តរជាតិ ! | ​ reikraytevasetthenarei'ntrchate   ! | `4960602` |
+| 271 | សូមស្វាគមន៍មកចូលរួម តាតូអេបា ! | soumsvakmnmkchoulruom  tatou'eba   ! | `5021522` |
+| 272 | តាតូអេបា សូមស្វាគមន៍ ! | tatou'eba  soumsvakmn   ! | `5021524` |
+| 273 | មាន​រឿង​អី​? | man roeang 'ei ​ ? | `2851668` |
+| 274 | មាន​បញ្ហា​អី​? | man bnhha 'ei ​ ? | `2851664` |
+| 275 | Ceh yəy ɑŋgleih ɑt? | Ceh yəy ɑŋgleih ɑt? | `3780586` |
+| 276 | តើ​អ្នក​ចេះ​និយាយ​ភាសា​អង់គ្លេស​ទេ ? | taeu 'nk cheah neyay phasa 'ngakles te   ? | `3780587` |
+| 277 | តើអ្នកសប្បាយចិត្តទេ ? | taeu'nksbbaychettte   ? | `4568085` |
+| 278 | សប្បាយអត់ ? | sbbay'ta   ? | `4568087` |
+| 279 | អណ្តើកមិនមានធ្មេញ។ | 'ntaeukmenmanthmenh. | `5720806` |
+| 280 | តោះយើងចាប់ផ្តើមធ្វើការ ។ | taoahyaeungchabaphtaeumthvaeukar  ។ | `4427546` |
+| 281 | ខ្ញុំវាយថម។ | khnhoamvaythm. | `11498871` |
+| 282 | ខ្ញុំវៃថម។ | khnhoamvaithm. | `11498872` |
+| 283 | ស្នាក់នៅណា? | snakanauna ? | `6987340` |
+| 284 | ខ្ញុំឮចម្រៀង។ | khnhoamlueuchmrieng. | `11517267` |
+| 285 | ខ្ញុំឮអ្នក។ | khnhoamlueu'nk. | `11517270` |
+| 286 | ខ្ញុំឮឯង។ | khnhoamlueuaeng. | `11517272` |
+| 287 | ខ្ញុំឮអ្វីមួយ។ | khnhoamlueu'veimuoy. | `11517269` |
+| 288 | អ្នក​ឈ្មោះ​អី​? | 'nk chhmaoah 'ei ​ ? | `2847307` |
+| 289 | Muuy, pii, bəy, buən, peam, mmuuy, mpəl, mbəy, mbuən, dɑp. | Muuy, pii, bəy, buən, peam, mmuuy, mpəl, mbəy, mbuən, dɑp. | `3779285` |
+| 290 | ទុកខ្ញុំនៅម្នាក់ឯងបានហើយ ! | tokkhnhoamnaumnakaaengbanhaeuy   ! | `4568067` |
+| 291 | ឱ្យខ្ញុំនៅម្នាក់់ឯង ! | aoykhnhoamnaumnakaaaeng   ! | `4568068` |
+| 292 | ទុកខ្ញុំនៅស្ងាត់សិន ! | tokkhnhoamnausngatasen   ! | `4568069` |
+| 293 | នេះគឺជា អាហារ ។ | neahkeucha  'ahar  ។ | `4524854` |
+| 294 | ឆ្មាស្អប់ទឹក ។ | chhmas'batoek  ។ | `4504434` |
+| 295 | កុំខ្លាច។ | koamkhlach. | `6986744` |
+| 296 | ខ្ញុំ គឺ ហត់ ។ | khnhoam  keu  hta  ។ | `4568094` |
+| 297 | ខ្ញុំអស់កម្លាំង ។ | khnhoam'sakmlaamng  ។ | `4568095` |
+| 298 | អស់កម្លាំងណាស់ ។ | 'sakmlaamngnasa  ។ | `4568096` |
