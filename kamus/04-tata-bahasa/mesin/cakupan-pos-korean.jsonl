@@ -27238,6 +27238,7 @@
 {"kata": "mp3 플레이어", "frek": 999999, "pos": true, "label": false}
 {"kata": "mp4 플레이어", "frek": 999999, "pos": true, "label": false}
 {"kata": "mr", "frek": 999999, "pos": true, "label": false}
+{"kata": "muiriel", "frek": 999999, "pos": false, "label": false}
 {"kata": "mv", "frek": 999999, "pos": true, "label": false}
 {"kata": "n", "frek": 999999, "pos": true, "label": false}
 {"kata": "n 번째", "frek": 999999, "pos": true, "label": false}
@@ -122789,6 +122790,7 @@
 {"kata": "달력-장", "frek": 999999, "pos": false, "label": false}
 {"kata": "달련", "frek": 999999, "pos": false, "label": false}
 {"kata": "달련-하다", "frek": 999999, "pos": false, "label": false}
+{"kata": "달렸다", "frek": 999999, "pos": false, "label": false}
 {"kata": "달례", "frek": 999999, "pos": false, "label": false}
 {"kata": "달례-하다", "frek": 999999, "pos": false, "label": false}
 {"kata": "달로화적", "frek": 999999, "pos": true, "label": false}
@@ -142915,6 +142917,7 @@
 {"kata": "뚱뚱보", "frek": 999999, "pos": true, "label": false}
 {"kata": "뚱뚱이", "frek": 999999, "pos": true, "label": false}
 {"kata": "뚱뚱하다", "frek": 999999, "pos": true, "label": false}
+{"kata": "뚱뚱해", "frek": 999999, "pos": false, "label": false}
 {"kata": "뚱싯", "frek": 999999, "pos": false, "label": false}
 {"kata": "뚱싯-거리다", "frek": 999999, "pos": false, "label": false}
 {"kata": "뚱싯-대다", "frek": 999999, "pos": false, "label": false}
@@ -150467,6 +150470,7 @@
 {"kata": "맛없는 국이 뜨겁기만 하다", "frek": 999999, "pos": false, "label": false}
 {"kata": "맛없는 음식도 배고프면 달게 먹는다", "frek": 999999, "pos": false, "label": false}
 {"kata": "맛없다", "frek": 999999, "pos": true, "label": false}
+{"kata": "맛을", "frek": 999999, "pos": false, "label": false}
 {"kata": "맛의^사면체", "frek": 999999, "pos": false, "label": false}
 {"kata": "맛이 좋으면 넘기고 쓰면 뱉는다", "frek": 999999, "pos": false, "label": false}
 {"kata": "맛있게 드세요", "frek": 999999, "pos": true, "label": false}
@@ -236474,6 +236478,7 @@
 {"kata": "쉽기가 손바닥 뒤집기다", "frek": 999999, "pos": false, "label": false}
 {"kata": "쉽다", "frek": 999999, "pos": true, "label": false}
 {"kata": "쉽사리", "frek": 999999, "pos": true, "label": false}
+{"kata": "쉽지", "frek": 999999, "pos": false, "label": false}
 {"kata": "슁키막-질", "frek": 999999, "pos": false, "label": false}
 {"kata": "슈-크림", "frek": 999999, "pos": false, "label": false}
 {"kata": "슈가대디", "frek": 999999, "pos": false, "label": false}
@@ -246328,6 +246333,7 @@
 {"kata": "싸움짓거리-하다", "frek": 999999, "pos": false, "label": false}
 {"kata": "싸움터", "frek": 999999, "pos": true, "label": false}
 {"kata": "싸움해 이(利)한 데 없고 굿해 해(害)한 데 없다", "frek": 999999, "pos": false, "label": false}
+{"kata": "싸웠어", "frek": 999999, "pos": false, "label": false}
 {"kata": "싸이다", "frek": 999999, "pos": true, "label": false}
 {"kata": "싸이오-산", "frek": 999999, "pos": false, "label": false}
 {"kata": "싸이오-요소", "frek": 999999, "pos": false, "label": false}
@@ -263417,6 +263423,7 @@
 {"kata": "얼마-나", "frek": 999999, "pos": false, "label": false}
 {"kata": "얼마만큼", "frek": 999999, "pos": true, "label": false}
 {"kata": "얼마에요?", "frek": 999999, "pos": false, "label": false}
+{"kata": "얼마예요", "frek": 999999, "pos": false, "label": false}
 {"kata": "얼마예요?", "frek": 999999, "pos": false, "label": false}
 {"kata": "얼마입니까?", "frek": 999999, "pos": false, "label": false}
 {"kata": "얼마큼", "frek": 999999, "pos": true, "label": false}
@@ -283356,6 +283363,7 @@
 {"kata": "용서-성", "frek": 999999, "pos": false, "label": false}
 {"kata": "용서-하다", "frek": 999999, "pos": false, "label": false}
 {"kata": "용서하다", "frek": 999999, "pos": true, "label": false}
+{"kata": "용서해", "frek": 999999, "pos": false, "label": false}
 {"kata": "용석", "frek": 999999, "pos": false, "label": false}
 {"kata": "용선-로", "frek": 999999, "pos": false, "label": false}
 {"kata": "용선-료", "frek": 999999, "pos": false, "label": false}
@@ -287899,6 +287907,7 @@
 {"kata": "원숙-히", "frek": 999999, "pos": false, "label": false}
 {"kata": "원순", "frek": 999999, "pos": false, "label": false}
 {"kata": "원순^모음", "frek": 999999, "pos": false, "label": false}
+{"kata": "원숭", "frek": 999999, "pos": false, "label": false}
 {"kata": "원숭이 달 잡기", "frek": 999999, "pos": false, "label": false}
 {"kata": "원숭이 똥구멍같이 말갛다", "frek": 999999, "pos": false, "label": false}
 {"kata": "원숭이 볼기짝인가", "frek": 999999, "pos": false, "label": false}
@@ -337942,6 +337951,7 @@
 {"kata": "죽어서 상여 뒤에 따라와야 자식이다", "frek": 999999, "pos": false, "label": false}
 {"kata": "죽어서도 넋두리를 한다", "frek": 999999, "pos": false, "label": false}
 {"kata": "죽어서도 무당 빌려 말하는데 살아서 말 못 할까", "frek": 999999, "pos": false, "label": false}
+{"kata": "죽었나", "frek": 999999, "pos": false, "label": false}
 {"kata": "죽었다", "frek": 999999, "pos": false, "label": false}
 {"kata": "죽었다 깨어도[깨더라도/깨도]", "frek": 999999, "pos": false, "label": false}
 {"kata": "죽었다는 헛소문이 돈 사람은 오래 산다", "frek": 999999, "pos": false, "label": false}
@@ -364608,6 +364618,7 @@
 {"kata": "춤치-칼", "frek": 999999, "pos": false, "label": false}
 {"kata": "춥기는 삼청 냉돌이라", "frek": 999999, "pos": false, "label": false}
 {"kata": "춥다", "frek": 999999, "pos": true, "label": false}
+{"kata": "춥습니다", "frek": 999999, "pos": false, "label": false}
 {"kata": "춥지 않은 소한 없고 추운 대한 없다", "frek": 999999, "pos": false, "label": false}
 {"kata": "충-나다", "frek": 999999, "pos": false, "label": false}
 {"kata": "충-복통", "frek": 999999, "pos": false, "label": false}

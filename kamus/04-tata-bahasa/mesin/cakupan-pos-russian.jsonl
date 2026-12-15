@@ -685056,6 +685056,7 @@
 {"kata": "выжжем", "frek": 999999, "pos": true, "label": false}
 {"kata": "выжжете", "frek": 999999, "pos": true, "label": false}
 {"kata": "выжжешь", "frek": 999999, "pos": true, "label": false}
+{"kata": "выживu", "frek": 999999, "pos": false, "label": false}
 {"kata": "выживав", "frek": 999999, "pos": true, "label": false}
 {"kata": "выживавши", "frek": 999999, "pos": true, "label": false}
 {"kata": "выживавший", "frek": 999999, "pos": true, "label": false}
@@ -703877,6 +703878,7 @@
 {"kata": "ехидством", "frek": 999999, "pos": true, "label": false}
 {"kata": "ехидству", "frek": 999999, "pos": true, "label": false}
 {"kata": "Ёхн", "frek": 999999, "pos": false, "label": false}
+{"kata": "ёшево", "frek": 999999, "pos": false, "label": false}
 {"kata": "ещё бы", "frek": 999999, "pos": true, "label": false}
 {"kata": "ещё как", "frek": 999999, "pos": true, "label": false}
 {"kata": "ещё какой", "frek": 999999, "pos": true, "label": false}
@@ -814592,6 +814594,7 @@
 {"kata": "пырнувши", "frek": 999999, "pos": true, "label": false}
 {"kata": "пырнувший", "frek": 999999, "pos": true, "label": false}
 {"kata": "пырнуло", "frek": 999999, "pos": true, "label": false}
+{"kata": "пытааться", "frek": 999999, "pos": false, "label": false}
 {"kata": "пытав", "frek": 999999, "pos": true, "label": false}
 {"kata": "пытавши", "frek": 999999, "pos": true, "label": false}
 {"kata": "пытавший", "frek": 999999, "pos": true, "label": false}
@@ -854244,6 +854247,7 @@
 {"kata": "узнаваниям", "frek": 999999, "pos": true, "label": false}
 {"kata": "узнаваниями", "frek": 999999, "pos": true, "label": false}
 {"kata": "узнаваниях", "frek": 999999, "pos": true, "label": false}
+{"kata": "узнаёte", "frek": 999999, "pos": false, "label": false}
 {"kata": "у́зник со́вести", "frek": 999999, "pos": false, "label": false}
 {"kata": "узникузница", "frek": 999999, "pos": false, "label": false}
 {"kata": "узористо", "frek": 999999, "pos": false, "label": false}
@@ -857750,6 +857754,7 @@
 {"kata": "успеваемостями", "frek": 999999, "pos": true, "label": false}
 {"kata": "успеваемостях", "frek": 999999, "pos": true, "label": false}
 {"kata": "успевши", "frek": 999999, "pos": true, "label": false}
+{"kata": "успевю", "frek": 999999, "pos": false, "label": false}
 {"kata": "успениям", "frek": 999999, "pos": true, "label": false}
 {"kata": "успениями", "frek": 999999, "pos": true, "label": false}
 {"kata": "успениях", "frek": 999999, "pos": true, "label": false}

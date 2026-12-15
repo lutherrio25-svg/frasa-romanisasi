@@ -213219,6 +213219,9 @@
 {"kata": "霍夫", "frek": 213208, "pos": true, "label": true}
 {"kata": "飯", "frek": 213209, "pos": true, "label": false}
 {"kata": "麽", "frek": 213210, "pos": true, "label": false}
+{"kata": "车骑将军", "frek": 999999, "pos": false, "label": false}
+{"kata": "车龙", "frek": 999999, "pos": false, "label": false}
+{"kata": "车𫽥", "frek": 999999, "pos": false, "label": false}
 {"kata": "轧光棉布", "frek": 999999, "pos": true, "label": false}
 {"kata": "轧刀", "frek": 999999, "pos": true, "label": false}
 {"kata": "轧勿拢", "frek": 999999, "pos": false, "label": false}
@@ -268671,6 +268674,7 @@
 {"kata": "tg", "frek": 999999, "pos": false, "label": true}
 {"kata": "thank you", "frek": 999999, "pos": true, "label": false}
 {"kata": "tho͘-má-to͘h", "frek": 999999, "pos": false, "label": false}
+{"kata": "time", "frek": 999999, "pos": false, "label": false}
 {"kata": "timing", "frek": 999999, "pos": true, "label": false}
 {"kata": "title", "frek": 999999, "pos": true, "label": false}
 {"kata": "TM", "frek": 999999, "pos": true, "label": false}
@@ -325510,6 +325514,7 @@
 {"kata": "哪着", "frek": 999999, "pos": false, "label": false}
 {"kata": "哪知", "frek": 999999, "pos": true, "label": false}
 {"kata": "哪知道", "frek": 999999, "pos": false, "label": false}
+{"kata": "哪種", "frek": 999999, "pos": false, "label": false}
 {"kata": "哪能", "frek": 999999, "pos": true, "label": false}
 {"kata": "哪能办", "frek": 999999, "pos": false, "label": false}
 {"kata": "哪能辦", "frek": 999999, "pos": true, "label": false}
@@ -361985,6 +361990,7 @@
 {"kata": "張王", "frek": 999999, "pos": false, "label": true}
 {"kata": "張王李趙", "frek": 999999, "pos": true, "label": true}
 {"kata": "張皇", "frek": 999999, "pos": true, "label": false}
+{"kata": "張票", "frek": 999999, "pos": false, "label": false}
 {"kata": "張穿", "frek": 999999, "pos": true, "label": false}
 {"kata": "張簡", "frek": 999999, "pos": false, "label": true}
 {"kata": "張羅", "frek": 999999, "pos": true, "label": false}
@@ -503930,6 +503936,3 @@
 {"kata": "车飞", "frek": 999999, "pos": false, "label": false}
 {"kata": "车马骈溢", "frek": 999999, "pos": false, "label": false}
 {"kata": "车马骈阗", "frek": 999999, "pos": false, "label": false}
-{"kata": "车骑将军", "frek": 999999, "pos": false, "label": false}
-{"kata": "车龙", "frek": 999999, "pos": false, "label": false}
-{"kata": "车𫽥", "frek": 999999, "pos": false, "label": false}
