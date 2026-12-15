@@ -36,7 +36,7 @@ inventaris `05` = bahan kamus segmentasi km/lo/my + sumber tier T1-T3 saat token
 
 | Isi | Keterangan |
 |---|---|
-| `inventaris-<bahasa>.txt` (14) | **kata + Frek** untuk 14 bahasa (**2.150.554 baris**, disegar dari kaikki penuh 2026-12-13) — sumber tier T1/T2/T3, data Frek bank, & kamus segmentasi km/lo/my |
+| `inventaris-<bahasa>.txt` (14) | **kata + Frek** untuk 14 bahasa (**4.337.889 baris**, turunan penuh dari `01` — dihitung dari disk 2026-12-15) — sumber tier T1/T2/T3, data Frek bank, & kamus segmentasi km/lo/my |
 | `kandidat-perluasan.md` | antrian kandidat per bahasa [penilai + Kurasi Sumber Lain] — menunggu validasi/konfirmasi sebelum naik ke bank |
 
 **Alat**: `../../laboratorium/penilai_cakupan.py` — menghitung cakupan lirik

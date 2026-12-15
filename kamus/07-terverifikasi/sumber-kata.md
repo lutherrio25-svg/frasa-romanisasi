@@ -230,7 +230,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## 2. Daftar kata — BANK PENUH (30.053 baris, 2 file, urut abjad, nomor lanjut)
 
-[`indonesian-1.md`](indonesian-1.md), [`indonesian-2.md`](indonesian-2.md)
+[`indonesian-1.md`](indonesian-1.md), [`indonesian-2.md`](indonesian-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -267,7 +267,7 @@ lapisan kata (tak ada pembagian latin/non-latin, sesuai keputusan struktur).
 
 ## 2. Daftar kata — BANK PENUH (160.898 baris, 9 file, urut abjad, nomor lanjut)
 
-[`japanese-1.md`](japanese-1.md), [`japanese-2.md`](japanese-2.md), [`japanese-3.md`](japanese-1.md), [`japanese-4.md`](japanese-1.md), [`japanese-5.md`](japanese-1.md), [`japanese-6.md`](japanese-1.md), [`japanese-7.md`](japanese-1.md), [`japanese-8.md`](japanese-1.md), [`japanese-9.md`](japanese-1.md)
+[`japanese-1.md`](japanese-1.md), [`japanese-2.md`](japanese-1.md), [`japanese-3.md`](japanese-1.md), [`japanese-4.md`](japanese-1.md), [`japanese-5.md`](japanese-1.md), [`japanese-6.md`](japanese-1.md), [`japanese-7.md`](japanese-1.md), [`japanese-8.md`](japanese-1.md), [`japanese-9.md`](japanese-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
@@ -379,7 +379,7 @@ MENTAH tanpa arti · sumber+lisensi wajib · verifikasi programatik · bentuk da
 
 ## 2. Daftar kata — BANK PENUH (665.719 baris, 34 file, urut abjad, nomor lanjut)
 
-[`russian-1.md`](russian-1.md), [`russian-2.md`](russian-2.md), [`russian-3.md`](russian-1.md), [`russian-4.md`](russian-1.md), [`russian-5.md`](russian-1.md), [`russian-6.md`](russian-1.md), [`russian-7.md`](russian-1.md), [`russian-8.md`](russian-1.md), [`russian-9.md`](russian-1.md), [`russian-10.md`](russian-1.md), [`russian-11.md`](russian-1.md), [`russian-12.md`](russian-1.md), [`russian-13.md`](russian-1.md), [`russian-14.md`](russian-1.md), [`russian-15.md`](russian-1.md), [`russian-16.md`](russian-1.md), [`russian-17.md`](russian-1.md), [`russian-18.md`](russian-1.md), [`russian-19.md`](russian-1.md), [`russian-20.md`](russian-1.md), [`russian-21.md`](russian-1.md), [`russian-22.md`](russian-1.md), [`russian-23.md`](russian-1.md), [`russian-24.md`](russian-1.md), [`russian-25.md`](russian-1.md), [`russian-26.md`](russian-1.md), [`russian-27.md`](russian-1.md), [`russian-28.md`](russian-1.md), [`russian-29.md`](russian-1.md), [`russian-30.md`](russian-1.md), [`russian-31.md`](russian-1.md), [`russian-32.md`](russian-1.md), [`russian-33.md`](russian-1.md), [`russian-34.md`](russian-1.md)
+[`russian-1.md`](russian-1.md), [`russian-2.md`](russian-1.md), [`russian-3.md`](russian-1.md), [`russian-4.md`](russian-1.md), [`russian-5.md`](russian-1.md), [`russian-6.md`](russian-1.md), [`russian-7.md`](russian-1.md), [`russian-8.md`](russian-1.md), [`russian-9.md`](russian-1.md), [`russian-10.md`](russian-1.md), [`russian-11.md`](russian-1.md), [`russian-12.md`](russian-1.md), [`russian-13.md`](russian-1.md), [`russian-14.md`](russian-1.md), [`russian-15.md`](russian-1.md), [`russian-16.md`](russian-1.md), [`russian-17.md`](russian-1.md), [`russian-18.md`](russian-1.md), [`russian-19.md`](russian-1.md), [`russian-20.md`](russian-1.md), [`russian-21.md`](russian-1.md), [`russian-22.md`](russian-1.md), [`russian-23.md`](russian-1.md), [`russian-24.md`](russian-1.md), [`russian-25.md`](russian-1.md), [`russian-26.md`](russian-1.md), [`russian-27.md`](russian-1.md), [`russian-28.md`](russian-1.md), [`russian-29.md`](russian-1.md), [`russian-30.md`](russian-1.md), [`russian-31.md`](russian-1.md), [`russian-32.md`](russian-1.md), [`russian-33.md`](russian-1.md), [`russian-34.md`](russian-1.md)
 
 > **Susun kamus**: urut **abjad** per bahasa · kolom `Frek` = peringkat frekuensi
 > korpus asli (1 = tersering — dipakai analisis top-N lirik). Format bank: `| № | Kata | Romanisasi | Arti | Frek |` — Romanisasi + Arti kini **sudah terisi** (output mesin + padanan `03`) · **maks 20.000 baris/file** · tanpa potong.
