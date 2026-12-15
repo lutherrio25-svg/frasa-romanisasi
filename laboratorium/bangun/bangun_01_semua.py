@@ -20,13 +20,23 @@ KODE = {"burmese":"my","chinese":"zh","english":"en","indonesian":"id","japanese
         "khmer":"km","korean":"ko","lao":"lo","malay":"ms","russian":"ru","tagalog":"tl",
         "tetum":"tet","thai":"th","vietnamese":"vi"}
 SPASI = {"english","indonesian","malay","tagalog","vietnamese","tetum","russian"}
-DICT = {"thai": "kata-thai-orst.txt", "malay": "kata-malay-prpm.txt",
-        "tagalog": "kata-tagalog-kwf.txt", "khmer": "kata-khmer-sealang.txt",
-        "lao": "kata-lao-sealang.txt", "tetum": "kata-tetum-gnu.txt",
-        "burmese": "kata-burmese-sealang.txt", "vietnamese": "kata-vietnamese-sealang.txt",
-        "japanese": "kata-japanese-kotobank.txt", "korean": "kata-korean-nikl.txt",
-        "russian": "kata-russian-gramota.txt", "english": "kata-english-standard.txt",
-        "chinese": "kata-chinese-zdic.txt", "indonesian": "kata-kbbi.txt"}
+DICT = {"thai": ["kata-thai-inventaris.txt", "kata-thai-pythainlp.txt"],
+        "malay": ["kata-malay-inventaris.txt"],
+        "tagalog": ["kata-tagalog-inventaris.txt"],
+        "khmer": ["kata-khmer-sealang.txt"],
+        "lao": ["kata-lao-sealang.txt"],
+        "tetum": ["kata-tetum-gnu.txt"],
+        "burmese": ["kata-burmese-sealang.txt"],
+        "vietnamese": ["kata-vietnamese-sealang.txt"],
+        "japanese": ["kata-japanese-kotobank.txt"],
+        "korean": ["kata-korean-nikl.txt"],
+        "russian": ["kata-russian-inventaris.txt", "kata-russian-wiktionary.txt"],
+        "english": ["kata-english-standard.txt"],
+        "chinese": ["kata-chinese-zdic.txt"],
+        "indonesian": ["kata-indonesian-inventaris.txt"]}
+# [sinkron-lisensi 2026-12-15] 4 sumber restriktif Dibuang dari repo + DICT,
+# digantikan padanan terbuka DK: orst->inventaris+pythainlp [CC0] · prpm->inventaris
+# [CC BY-SA] · kwf->inventaris · gramota->inventaris+wiktionary · kbbi->inventaris.
 KATA_RE = re.compile(r"[^\W\d_]+", re.UNICODE)
 
 tot_semua = 0
@@ -52,11 +62,22 @@ for nama, kode in KODE.items():
             if ln.strip():
                 w, _, fr = ln.rstrip("\n").rpartition("\t")
                 tambah(w, fr if fr.isdigit() else 999999)
-    # 2) kamus resmi
-    f = DICT.get(nama)
-    if f and os.path.isfile(os.path.join(R, "laboratorium", "sumber", f)):
-        for ln in io.open(os.path.join(R, "laboratorium", "sumber", f), encoding="utf-8", errors="ignore"):
-            tambah(ln.strip(), 999999)
+    # 2) kamus resmi [daftar per bahasa — bisa >1 file]
+    # [fix 2026-12-15] file DK bentuk 'kata<TAB>frek' — kolom frek Dibuang,
+    # kata saja; kalau tidak, '999999' ikut menempel di lema [audited: +210.906
+    # baris hantu indonesian sebelum fix]. Frek korpus DK BUKAN frek kita —
+    # lema baru diberi 999999 [jujur: belum terhitung korpus].
+    for f in DICT.get(nama) or []:
+        p = os.path.join(R, "laboratorium", "sumber", f)
+        if os.path.isfile(p):
+            for ln in io.open(p, encoding="utf-8", errors="ignore"):
+                w = ln.rstrip("\n").strip()
+                if not w:
+                    continue
+                pot = w.rsplit(None, 1)
+                if len(pot) == 2 and pot[1].isdigit():
+                    w = pot[0]
+                tambah(w, 999999)
     # 2a) KUNCI JAWABAN 07 — kata terverifikasi WAJIB ada di induk leksikon
     for g in sorted(os.listdir(os.path.join(R, "kamus", "07-terverifikasi"))):
         if re.fullmatch(re.escape(nama) + r"-(\d+)\.md", g):

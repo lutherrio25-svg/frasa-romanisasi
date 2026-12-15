@@ -31,6 +31,28 @@ runner yang tercantum.
 | Runner | `panen/panen_kbbi.py` [idempoten] |
 | File mentah | `kbbi/kbbi_v6_data.json` [46MB, lokal saja — tidak di-push] |
 
+## PENGANTIAN LISENSI 2026-12-15 [operator: 5 sumber restriktif → padanan terbuka]
+
+5 file restriktif **Dihapus dari repo + DICT `bangun_01_semua.py`**, digantikan
+padanan terbuka dari `D:/KAMUS Kata Lengkap SEA + RU,JA,ZH,KO,EN/daftar-kata/`:
+
+| Dibuang [restriktif] | Pengganti [terbuka] | Lisensi pengganti | Cakupan |
+|---|---|---|---|
+| `kata-thai-orst.txt` [Royal Society+NECTEC, NON-KOMERSIAL] | `kata-thai-inventaris.txt` + `kata-thai-pythainlp.txt` | kaikki CC BY-SA 4.0 · PyThaiNLP **CC0-1.0** | 117.461 + 62.109 baris |
+| `kata-malay-prpm.txt` [(c) DBP, izin bertulis] | `kata-malay-inventaris.txt` | kaikki CC BY-SA 4.0 | 97.355 baris |
+| `kata-tagalog-kwf.txt` [All Rights Reserved] | `kata-tagalog-inventaris.txt` | kaikki CC BY-SA 4.0 | 70.006 baris |
+| `kata-russian-gramota.txt` [gramota.ru] | `kata-russian-inventaris.txt` + `kata-russian-wiktionary.txt` | kaikki CC BY-SA 4.0 · Wiktionary CC BY-SA 4.0 | 873.160 + 446.188 baris |
+| `kata-kbbi.txt` / `kbbi/` [(c) BPBP, dilarang komersial] | `kata-indonesian-inventaris.txt` | kaikki CC BY-SA 4.0 | 210.906 baris |
+
+Format file pengganti: `kata<TAB>frek` [frek DK BUKAN frek kita — kolom frek
+dibuang saat dibaca, lema baru diberi 999999; lihat komentar `bangun_01_semua.py`].
+File fisik pengganti = salinan byte dari DK; file restriktif sudah dihapus.
+
+> ⚠️ **`kata-english-standard.txt` [SCOWL MIT + google-10000 + slug Cambridge
+> Inggris-Indonesia] — BAGIAN CAMBRIDGE [kamus proprietary] TAK TERKONFIRMASI.**
+> File TIDAK ditimpa [instruksi operator], tapi statusnya ⚠️ perlu verifikasi
+> sebelum distribusi — sama seperti catatan di `D:/KAMUS .../LISENSI.md` §1 #11.
+
 ## Sumber kamus resmi per negara [dirujuk operator 2026-12-14]
 
 | Bahasa | Sumber resmi | Situs |
