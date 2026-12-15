@@ -55804,6 +55804,7 @@
 {"kata": "organdi", "frek": 999999, "pos": true, "label": false}
 {"kata": "organisadór", "frek": 999999, "pos": false, "label": false}
 {"kata": "organisasyon ng tratado ng hilagang atlantiko", "frek": 999999, "pos": false, "label": false}
+{"kata": "organisme", "frek": 999999, "pos": false, "label": false}
 {"kata": "organista", "frek": 999999, "pos": true, "label": false}
 {"kata": "orgánza", "frek": 999999, "pos": false, "label": false}
 {"kata": "orgulyo", "frek": 999999, "pos": true, "label": false}
@@ -60923,6 +60924,7 @@
 {"kata": "puntás", "frek": 999999, "pos": false, "label": false}
 {"kata": "puntéro", "frek": 999999, "pos": false, "label": false}
 {"kata": "punterya", "frek": 999999, "pos": true, "label": false}
+{"kata": "puntir", "frek": 999999, "pos": false, "label": false}
 {"kata": "punto de bista", "frek": 999999, "pos": true, "label": false}
 {"kata": "punto ng artikulasyon", "frek": 999999, "pos": true, "label": false}
 {"kata": "punto ng pagkulo", "frek": 999999, "pos": true, "label": false}
@@ -61942,6 +61944,7 @@
 {"kata": "sabi-sabi", "frek": 999999, "pos": true, "label": false}
 {"kata": "sabíd", "frek": 999999, "pos": false, "label": false}
 {"kata": "sabik sa pag-uwi", "frek": 999999, "pos": false, "label": false}
+{"kata": "sabikin", "frek": 999999, "pos": false, "label": false}
 {"kata": "sabila", "frek": 999999, "pos": true, "label": false}
 {"kata": "sabila pinya", "frek": 999999, "pos": true, "label": false}
 {"kata": "sabila-pinya", "frek": 999999, "pos": true, "label": false}
@@ -62748,6 +62751,7 @@
 {"kata": "sangkatlo", "frek": 999999, "pos": true, "label": false}
 {"kata": "sangke", "frek": 999999, "pos": true, "label": false}
 {"kata": "sangki", "frek": 999999, "pos": true, "label": false}
+{"kata": "sangkla", "frek": 999999, "pos": false, "label": false}
 {"kata": "sangkletas", "frek": 999999, "pos": true, "label": false}
 {"kata": "sangko", "frek": 999999, "pos": true, "label": false}
 {"kata": "sangkong", "frek": 999999, "pos": true, "label": false}
@@ -65369,6 +65373,7 @@
 {"kata": "talákan", "frek": 999999, "pos": false, "label": false}
 {"kata": "talakátak", "frek": 999999, "pos": false, "label": false}
 {"kata": "talakay", "frek": 999999, "pos": true, "label": false}
+{"kata": "talakdan", "frek": 999999, "pos": false, "label": false}
 {"kata": "talakitok", "frek": 999999, "pos": true, "label": false}
 {"kata": "talákop", "frek": 999999, "pos": false, "label": false}
 {"kata": "talaksan", "frek": 999999, "pos": true, "label": false}
@@ -66287,6 +66292,7 @@
 {"kata": "test kit", "frek": 999999, "pos": false, "label": false}
 {"kata": "test paper", "frek": 999999, "pos": false, "label": false}
 {"kata": "testadór", "frek": 999999, "pos": false, "label": false}
+{"kata": "teste", "frek": 999999, "pos": false, "label": false}
 {"kata": "téster", "frek": 999999, "pos": false, "label": false}
 {"kata": "testimonyo", "frek": 999999, "pos": true, "label": false}
 {"kata": "téstis", "frek": 999999, "pos": false, "label": false}
@@ -66774,6 +66780,7 @@
 {"kata": "tiyuka", "frek": 999999, "pos": true, "label": false}
 {"kata": "tiyutor", "frek": 999999, "pos": true, "label": false}
 {"kata": "tlg", "frek": 999999, "pos": true, "label": false}
+{"kata": "tnandiyan", "frek": 999999, "pos": false, "label": false}
 {"kata": "tnt", "frek": 999999, "pos": true, "label": false}
 {"kata": "toaster", "frek": 999999, "pos": false, "label": false}
 {"kata": "tobalats", "frek": 999999, "pos": true, "label": false}

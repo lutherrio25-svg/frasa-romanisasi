@@ -55804,6 +55804,7 @@ org	999999
 organdi	999999
 organisadór	999999
 organisasyon ng tratado ng hilagang atlantiko	999999
+organisme	999999
 organista	999999
 orgánza	999999
 orgulyo	999999
@@ -60923,6 +60924,7 @@ púntadiyamánte	999999
 puntás	999999
 puntéro	999999
 punterya	999999
+puntir	999999
 punto de bista	999999
 punto ng artikulasyon	999999
 punto ng pagkulo	999999
@@ -61942,6 +61944,7 @@ sabi nila	999999
 sabi-sabi	999999
 sabíd	999999
 sabik sa pag-uwi	999999
+sabikin	999999
 sabila	999999
 sabila pinya	999999
 sabila-pinya	999999
@@ -62748,6 +62751,7 @@ sangkaterba	999999
 sangkatlo	999999
 sangke	999999
 sangki	999999
+sangkla	999999
 sangkletas	999999
 sangko	999999
 sangkong	999999
@@ -65369,6 +65373,7 @@ talakag	999999
 talákan	999999
 talakátak	999999
 talakay	999999
+talakdan	999999
 talakitok	999999
 talákop	999999
 talaksan	999999
@@ -66287,6 +66292,7 @@ tesorero	999999
 test kit	999999
 test paper	999999
 testadór	999999
+teste	999999
 téster	999999
 testimonyo	999999
 téstis	999999
@@ -66774,6 +66780,7 @@ tiyubibo	999999
 tiyuka	999999
 tiyutor	999999
 tlg	999999
+tnandiyan	999999
 tnt	999999
 toaster	999999
 tobalats	999999

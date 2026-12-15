@@ -4659,7 +4659,7 @@
 {"kata": "памятника", "frek": 4664, "status": "ada-kandidat"}
 {"kata": "пенсии", "frek": 4665, "status": "ada-kandidat"}
 {"kata": "поддержать", "frek": 4666, "status": "TERVERIFIKASI"}
-{"kata": "подмосковье", "frek": 4667, "status": "ada-kandidat"}
+{"kata": "подмосковье", "frek": 4667, "status": "TERVERIFIKASI"}
 {"kata": "подтвердил", "frek": 4668, "status": "ada-kandidat"}
 {"kata": "поехали", "frek": 4669, "status": "TERVERIFIKASI"}
 {"kata": "полно", "frek": 4670, "status": "ada-kandidat"}
@@ -10148,7 +10148,7 @@
 {"kata": "большинством", "frek": 10206, "status": "ada-kandidat"}
 {"kata": "боялась", "frek": 10207, "status": "ada-kandidat"}
 {"kata": "быков", "frek": 10208, "status": "ada-kandidat"}
-{"kata": "вечерний", "frek": 10209, "status": "ada-kandidat"}
+{"kata": "вечерний", "frek": 10209, "status": "TERVERIFIKASI"}
 {"kata": "влюбился", "frek": 10210, "status": "ada-kandidat"}
 {"kata": "внешняя", "frek": 10211, "status": "kosong"}
 {"kata": "воздушные", "frek": 10212, "status": "kosong"}
@@ -10271,7 +10271,7 @@
 {"kata": "потолок", "frek": 10330, "status": "TERVERIFIKASI"}
 {"kata": "празднования", "frek": 10331, "status": "ada-kandidat"}
 {"kata": "предложено", "frek": 10332, "status": "kosong"}
-{"kata": "предоставление", "frek": 10333, "status": "ada-kandidat"}
+{"kata": "предоставление", "frek": 10333, "status": "TERVERIFIKASI"}
 {"kata": "премьеры", "frek": 10334, "status": "ada-kandidat"}
 {"kata": "препарат", "frek": 10335, "status": "TERVERIFIKASI"}
 {"kata": "прибыла", "frek": 10336, "status": "ada-kandidat"}
@@ -10492,7 +10492,7 @@
 {"kata": "подобрать", "frek": 10553, "status": "ada-kandidat"}
 {"kata": "подругу", "frek": 10554, "status": "ada-kandidat"}
 {"kata": "поймут", "frek": 10555, "status": "ada-kandidat"}
-{"kata": "покончить", "frek": 10556, "status": "ada-kandidat"}
+{"kata": "покончить", "frek": 10556, "status": "TERVERIFIKASI"}
 {"kata": "полагают", "frek": 10557, "status": "ada-kandidat"}
 {"kata": "получены", "frek": 10558, "status": "kosong"}
 {"kata": "поселке", "frek": 10559, "status": "ada-kandidat"}
@@ -10575,7 +10575,7 @@
 {"kata": "четвертого", "frek": 10636, "status": "kosong"}
 {"kata": "читатели", "frek": 10637, "status": "TERVERIFIKASI"}
 {"kata": "широкие", "frek": 10638, "status": "kosong"}
-{"kata": "школьный", "frek": 10639, "status": "ada-kandidat"}
+{"kata": "школьный", "frek": 10639, "status": "TERVERIFIKASI"}
 {"kata": "эволюция", "frek": 10640, "status": "TERVERIFIKASI"}
 {"kata": "экскурсии", "frek": 10641, "status": "ada-kandidat"}
 {"kata": "эстафете", "frek": 10642, "status": "ada-kandidat"}
@@ -10630,7 +10630,7 @@
 {"kata": "заблуждение", "frek": 10691, "status": "TERVERIFIKASI"}
 {"kata": "завоевали", "frek": 10692, "status": "ada-kandidat"}
 {"kata": "задавать", "frek": 10693, "status": "TERVERIFIKASI"}
-{"kata": "задолго", "frek": 10694, "status": "ada-kandidat"}
+{"kata": "задолго", "frek": 10694, "status": "TERVERIFIKASI"}
 {"kata": "закрыто", "frek": 10695, "status": "ada-kandidat"}
 {"kata": "змей", "frek": 10696, "status": "TERVERIFIKASI"}
 {"kata": "значительных", "frek": 10697, "status": "kosong"}
@@ -10895,7 +10895,7 @@
 {"kata": "медведя", "frek": 10957, "status": "ada-kandidat"}
 {"kata": "механики", "frek": 10958, "status": "ada-kandidat"}
 {"kata": "миграции", "frek": 10959, "status": "ada-kandidat"}
-{"kata": "минфин", "frek": 10960, "status": "ada-kandidat"}
+{"kata": "минфин", "frek": 10960, "status": "TERVERIFIKASI"}
 {"kata": "митрополит", "frek": 10961, "status": "ada-kandidat"}
 {"kata": "миша", "frek": 10962, "status": "kosong"}
 {"kata": "молодость", "frek": 10963, "status": "TERVERIFIKASI"}
@@ -11283,7 +11283,7 @@
 {"kata": "воспринимать", "frek": 11349, "status": "TERVERIFIKASI"}
 {"kata": "восстановлению", "frek": 11350, "status": "ada-kandidat"}
 {"kata": "врезался", "frek": 11351, "status": "ada-kandidat"}
-{"kata": "вручную", "frek": 11352, "status": "ada-kandidat"}
+{"kata": "вручную", "frek": 11352, "status": "TERVERIFIKASI"}
 {"kata": "выбирают", "frek": 11353, "status": "ada-kandidat"}
 {"kata": "выехал", "frek": 11354, "status": "ada-kandidat"}
 {"kata": "выстрелил", "frek": 11355, "status": "ada-kandidat"}
@@ -11497,7 +11497,7 @@
 {"kata": "активная", "frek": 11569, "status": "kosong"}
 {"kata": "алена", "frek": 11570, "status": "ada-kandidat"}
 {"kata": "артиста", "frek": 11571, "status": "ada-kandidat"}
-{"kata": "бал", "frek": 11572, "status": "ada-kandidat"}
+{"kata": "бал", "frek": 11572, "status": "TERVERIFIKASI"}
 {"kata": "бегут", "frek": 11573, "status": "ada-kandidat"}
 {"kata": "безработных", "frek": 11574, "status": "ada-kandidat"}
 {"kata": "бета", "frek": 11575, "status": "TERVERIFIKASI"}
@@ -11618,7 +11618,7 @@
 {"kata": "отметила", "frek": 11691, "status": "ada-kandidat"}
 {"kata": "относились", "frek": 11692, "status": "ada-kandidat"}
 {"kata": "отправила", "frek": 11693, "status": "ada-kandidat"}
-{"kata": "охотно", "frek": 11694, "status": "ada-kandidat"}
+{"kata": "охотно", "frek": 11694, "status": "TERVERIFIKASI"}
 {"kata": "пенсионеров", "frek": 11695, "status": "ada-kandidat"}
 {"kata": "передавать", "frek": 11696, "status": "TERVERIFIKASI"}
 {"kata": "повторно", "frek": 11697, "status": "ada-kandidat"}
@@ -11918,7 +11918,7 @@
 {"kata": "сотрудничеству", "frek": 11992, "status": "ada-kandidat"}
 {"kata": "социальным", "frek": 11993, "status": "kosong"}
 {"kata": "спасает", "frek": 11994, "status": "ada-kandidat"}
-{"kata": "спец", "frek": 11995, "status": "ada-kandidat"}
+{"kata": "спец", "frek": 11995, "status": "TERVERIFIKASI"}
 {"kata": "спи", "frek": 11996, "status": "ada-kandidat"}
 {"kata": "статистике", "frek": 11997, "status": "ada-kandidat"}
 {"kata": "студентами", "frek": 11998, "status": "ada-kandidat"}
@@ -12070,7 +12070,7 @@
 {"kata": "напитков", "frek": 12145, "status": "ada-kandidat"}
 {"kata": "напомним", "frek": 12146, "status": "ada-kandidat"}
 {"kata": "наркотиками", "frek": 12147, "status": "ada-kandidat"}
-{"kata": "насквозь", "frek": 12148, "status": "ada-kandidat"}
+{"kata": "насквозь", "frek": 12148, "status": "TERVERIFIKASI"}
 {"kata": "невозможности", "frek": 12149, "status": "ada-kandidat"}
 {"kata": "никакая", "frek": 12150, "status": "ada-kandidat"}
 {"kata": "ночных", "frek": 12151, "status": "kosong"}
@@ -12113,7 +12113,7 @@
 {"kata": "почки", "frek": 12189, "status": "TERVERIFIKASI"}
 {"kata": "правилами", "frek": 12190, "status": "ada-kandidat"}
 {"kata": "правильного", "frek": 12191, "status": "kosong"}
-{"kata": "представительство", "frek": 12192, "status": "ada-kandidat"}
+{"kata": "представительство", "frek": 12192, "status": "TERVERIFIKASI"}
 {"kata": "препарата", "frek": 12193, "status": "ada-kandidat"}
 {"kata": "престол", "frek": 12194, "status": "TERVERIFIKASI"}
 {"kata": "приветствую", "frek": 12195, "status": "ada-kandidat"}
@@ -12221,7 +12221,7 @@
 {"kata": "бомбу", "frek": 12299, "status": "ada-kandidat"}
 {"kata": "браслет", "frek": 12300, "status": "TERVERIFIKASI"}
 {"kata": "бытовых", "frek": 12301, "status": "kosong"}
-{"kata": "вдали", "frek": 12302, "status": "ada-kandidat"}
+{"kata": "вдали", "frek": 12302, "status": "TERVERIFIKASI"}
 {"kata": "везет", "frek": 12303, "status": "ada-kandidat"}
 {"kata": "венесуэлы", "frek": 12304, "status": "kosong"}
 {"kata": "вере", "frek": 12305, "status": "ada-kandidat"}
@@ -12321,7 +12321,7 @@
 {"kata": "недостатков", "frek": 12400, "status": "ada-kandidat"}
 {"kata": "ненавидят", "frek": 12401, "status": "ada-kandidat"}
 {"kata": "необходимую", "frek": 12402, "status": "kosong"}
-{"kata": "ничуть", "frek": 12403, "status": "ada-kandidat"}
+{"kata": "ничуть", "frek": 12403, "status": "TERVERIFIKASI"}
 {"kata": "носителя", "frek": 12404, "status": "ada-kandidat"}
 {"kata": "обмануть", "frek": 12405, "status": "TERVERIFIKASI"}
 {"kata": "обрести", "frek": 12406, "status": "kosong"}
@@ -12380,7 +12380,7 @@
 {"kata": "раскрыл", "frek": 12459, "status": "ada-kandidat"}
 {"kata": "рассматриваться", "frek": 12460, "status": "kosong"}
 {"kata": "революционных", "frek": 12461, "status": "kosong"}
-{"kata": "регулирование", "frek": 12462, "status": "ada-kandidat"}
+{"kata": "регулирование", "frek": 12462, "status": "TERVERIFIKASI"}
 {"kata": "режиссера", "frek": 12463, "status": "ada-kandidat"}
 {"kata": "рубеже", "frek": 12464, "status": "ada-kandidat"}
 {"kata": "рукопись", "frek": 12465, "status": "TERVERIFIKASI"}
@@ -12433,7 +12433,7 @@
 {"kata": "фантастика", "frek": 12512, "status": "TERVERIFIKASI"}
 {"kata": "ферма", "frek": 12513, "status": "TERVERIFIKASI"}
 {"kata": "франков", "frek": 12514, "status": "ada-kandidat"}
-{"kata": "хорошенько", "frek": 12515, "status": "ada-kandidat"}
+{"kata": "хорошенько", "frek": 12515, "status": "TERVERIFIKASI"}
 {"kata": "ху", "frek": 12516, "status": "ada-kandidat"}
 {"kata": "чечне", "frek": 12517, "status": "kosong"}
 {"kata": "чиновника", "frek": 12518, "status": "ada-kandidat"}
@@ -12551,7 +12551,7 @@
 {"kata": "несчастный", "frek": 12630, "status": "TERVERIFIKASI"}
 {"kata": "низко", "frek": 12631, "status": "ada-kandidat"}
 {"kata": "ниндзя", "frek": 12632, "status": "TERVERIFIKASI"}
-{"kata": "нисколько", "frek": 12633, "status": "ada-kandidat"}
+{"kata": "нисколько", "frek": 12633, "status": "TERVERIFIKASI"}
 {"kata": "новгородской", "frek": 12634, "status": "kosong"}
 {"kata": "новичок", "frek": 12635, "status": "TERVERIFIKASI"}
 {"kata": "нынешний", "frek": 12636, "status": "TERVERIFIKASI"}
@@ -12675,7 +12675,7 @@
 {"kata": "точный", "frek": 12757, "status": "TERVERIFIKASI"}
 {"kata": "трасса", "frek": 12758, "status": "TERVERIFIKASI"}
 {"kata": "тренировку", "frek": 12759, "status": "ada-kandidat"}
-{"kata": "триста", "frek": 12760, "status": "ada-kandidat"}
+{"kata": "триста", "frek": 12760, "status": "TERVERIFIKASI"}
 {"kata": "трупы", "frek": 12761, "status": "ada-kandidat"}
 {"kata": "тэц", "frek": 12762, "status": "kosong"}
 {"kata": "уезжает", "frek": 12763, "status": "ada-kandidat"}
@@ -12735,7 +12735,7 @@
 {"kata": "внутренним", "frek": 12817, "status": "kosong"}
 {"kata": "вождя", "frek": 12818, "status": "ada-kandidat"}
 {"kata": "возбуждения", "frek": 12819, "status": "ada-kandidat"}
-{"kata": "возглавить", "frek": 12820, "status": "ada-kandidat"}
+{"kata": "возглавить", "frek": 12820, "status": "TERVERIFIKASI"}
 {"kata": "восприятия", "frek": 12821, "status": "ada-kandidat"}
 {"kata": "восстановлении", "frek": 12822, "status": "ada-kandidat"}
 {"kata": "впредь", "frek": 12823, "status": "TERVERIFIKASI"}
@@ -12865,7 +12865,7 @@
 {"kata": "попробовал", "frek": 12948, "status": "ada-kandidat"}
 {"kata": "порошок", "frek": 12949, "status": "TERVERIFIKASI"}
 {"kata": "посвящены", "frek": 12950, "status": "kosong"}
-{"kata": "посидеть", "frek": 12951, "status": "ada-kandidat"}
+{"kata": "посидеть", "frek": 12951, "status": "TERVERIFIKASI"}
 {"kata": "последовал", "frek": 12952, "status": "ada-kandidat"}
 {"kata": "поставлены", "frek": 12953, "status": "kosong"}
 {"kata": "потрясающий", "frek": 12954, "status": "TERVERIFIKASI"}
@@ -12939,7 +12939,7 @@
 {"kata": "уступает", "frek": 13022, "status": "ada-kandidat"}
 {"kata": "утверждается", "frek": 13023, "status": "ada-kandidat"}
 {"kata": "учебной", "frek": 13024, "status": "kosong"}
-{"kata": "фан", "frek": 13025, "status": "ada-kandidat"}
+{"kata": "фан", "frek": 13025, "status": "TERVERIFIKASI"}
 {"kata": "фигуру", "frek": 13026, "status": "ada-kandidat"}
 {"kata": "фильтр", "frek": 13027, "status": "ada-kandidat"}
 {"kata": "фирме", "frek": 13028, "status": "ada-kandidat"}
@@ -13295,7 +13295,7 @@
 {"kata": "выражении", "frek": 13381, "status": "ada-kandidat"}
 {"kata": "выстрелов", "frek": 13382, "status": "ada-kandidat"}
 {"kata": "гаи", "frek": 13383, "status": "ada-kandidat"}
-{"kata": "гвардия", "frek": 13384, "status": "ada-kandidat"}
+{"kata": "гвардия", "frek": 13384, "status": "TERVERIFIKASI"}
 {"kata": "геологии", "frek": 13385, "status": "ada-kandidat"}
 {"kata": "годовщину", "frek": 13386, "status": "ada-kandidat"}
 {"kata": "государь", "frek": 13387, "status": "TERVERIFIKASI"}
@@ -13319,7 +13319,7 @@
 {"kata": "живыми", "frek": 13405, "status": "kosong"}
 {"kata": "заботы", "frek": 13406, "status": "ada-kandidat"}
 {"kata": "законодательного", "frek": 13407, "status": "kosong"}
-{"kata": "зам", "frek": 13408, "status": "ada-kandidat"}
+{"kata": "зам", "frek": 13408, "status": "TERVERIFIKASI"}
 {"kata": "запомни", "frek": 13409, "status": "ada-kandidat"}
 {"kata": "запустил", "frek": 13410, "status": "ada-kandidat"}
 {"kata": "захотят", "frek": 13411, "status": "ada-kandidat"}
@@ -13466,7 +13466,7 @@
 {"kata": "ружья", "frek": 13553, "status": "ada-kandidat"}
 {"kata": "рыбаков", "frek": 13554, "status": "ada-kandidat"}
 {"kata": "рядов", "frek": 13555, "status": "ada-kandidat"}
-{"kata": "своевременно", "frek": 13556, "status": "ada-kandidat"}
+{"kata": "своевременно", "frek": 13556, "status": "TERVERIFIKASI"}
 {"kata": "сделок", "frek": 13557, "status": "ada-kandidat"}
 {"kata": "семинар", "frek": 13558, "status": "TERVERIFIKASI"}
 {"kata": "семьям", "frek": 13559, "status": "ada-kandidat"}
@@ -13646,7 +13646,7 @@
 {"kata": "нахожусь", "frek": 13736, "status": "ada-kandidat"}
 {"kata": "начнутся", "frek": 13737, "status": "ada-kandidat"}
 {"kata": "небеса", "frek": 13738, "status": "TERVERIFIKASI"}
-{"kata": "негде", "frek": 13739, "status": "ada-kandidat"}
+{"kata": "негде", "frek": 13739, "status": "TERVERIFIKASI"}
 {"kata": "недостатка", "frek": 13740, "status": "ada-kandidat"}
 {"kata": "неизвестных", "frek": 13741, "status": "ada-kandidat"}
 {"kata": "необходимого", "frek": 13742, "status": "kosong"}
@@ -13931,7 +13931,7 @@
 {"kata": "модификации", "frek": 14023, "status": "TERVERIFIKASI"}
 {"kata": "модуль", "frek": 14024, "status": "ada-kandidat"}
 {"kata": "молитва", "frek": 14025, "status": "TERVERIFIKASI"}
-{"kata": "моментально", "frek": 14026, "status": "ada-kandidat"}
+{"kata": "моментально", "frek": 14026, "status": "TERVERIFIKASI"}
 {"kata": "мостов", "frek": 14027, "status": "ada-kandidat"}
 {"kata": "мурманской", "frek": 14028, "status": "kosong"}
 {"kata": "мысленно", "frek": 14029, "status": "ada-kandidat"}
@@ -14030,7 +14030,7 @@
 {"kata": "стой", "frek": 14123, "status": "ada-kandidat"}
 {"kata": "стоянки", "frek": 14125, "status": "ada-kandidat"}
 {"kata": "страдал", "frek": 14126, "status": "ada-kandidat"}
-{"kata": "страховой", "frek": 14127, "status": "ada-kandidat"}
+{"kata": "страховой", "frek": 14127, "status": "TERVERIFIKASI"}
 {"kata": "стрельбу", "frek": 14128, "status": "ada-kandidat"}
 {"kata": "строительный", "frek": 14129, "status": "TERVERIFIKASI"}
 {"kata": "строчку", "frek": 14130, "status": "ada-kandidat"}
@@ -14292,7 +14292,7 @@
 {"kata": "слушателей", "frek": 14389, "status": "ada-kandidat"}
 {"kata": "созданной", "frek": 14390, "status": "kosong"}
 {"kata": "спасла", "frek": 14391, "status": "ada-kandidat"}
-{"kata": "спереди", "frek": 14392, "status": "ada-kandidat"}
+{"kata": "спереди", "frek": 14392, "status": "TERVERIFIKASI"}
 {"kata": "спецслужбы", "frek": 14393, "status": "ada-kandidat"}
 {"kata": "сражались", "frek": 14394, "status": "ada-kandidat"}
 {"kata": "становилась", "frek": 14395, "status": "ada-kandidat"}
@@ -14303,7 +14303,7 @@
 {"kata": "стражей", "frek": 14400, "status": "ada-kandidat"}
 {"kata": "стреляют", "frek": 14401, "status": "ada-kandidat"}
 {"kata": "существенные", "frek": 14402, "status": "kosong"}
-{"kata": "сформировать", "frek": 14403, "status": "ada-kandidat"}
+{"kata": "сформировать", "frek": 14403, "status": "TERVERIFIKASI"}
 {"kata": "сыром", "frek": 14404, "status": "ada-kandidat"}
 {"kata": "татьяны", "frek": 14405, "status": "kosong"}
 {"kata": "творить", "frek": 14406, "status": "TERVERIFIKASI"}
@@ -14351,7 +14351,7 @@
 {"kata": "экзаменов", "frek": 14449, "status": "ada-kandidat"}
 {"kata": "электрические", "frek": 14450, "status": "kosong"}
 {"kata": "эффективным", "frek": 14451, "status": "kosong"}
-{"kata": "юбилейный", "frek": 14452, "status": "ada-kandidat"}
+{"kata": "юбилейный", "frek": 14452, "status": "TERVERIFIKASI"}
 {"kata": "югославии", "frek": 14453, "status": "kosong"}
 {"kata": "южную", "frek": 14454, "status": "kosong"}
 {"kata": "ярости", "frek": 14455, "status": "ada-kandidat"}
@@ -14368,7 +14368,7 @@
 {"kata": "белорусских", "frek": 14466, "status": "kosong"}
 {"kata": "болото", "frek": 14467, "status": "TERVERIFIKASI"}
 {"kata": "борец", "frek": 14468, "status": "TERVERIFIKASI"}
-{"kata": "быт", "frek": 14469, "status": "ada-kandidat"}
+{"kata": "быт", "frek": 14469, "status": "TERVERIFIKASI"}
 {"kata": "велосипеде", "frek": 14470, "status": "ada-kandidat"}
 {"kata": "виделись", "frek": 14471, "status": "ada-kandidat"}
 {"kata": "виден", "frek": 14472, "status": "ada-kandidat"}
@@ -14738,10 +14738,10 @@
 {"kata": "мужей", "frek": 14841, "status": "ada-kandidat"}
 {"kata": "мышей", "frek": 14842, "status": "ada-kandidat"}
 {"kata": "мягкие", "frek": 14843, "status": "kosong"}
-{"kata": "мясной", "frek": 14844, "status": "ada-kandidat"}
+{"kata": "мясной", "frek": 14844, "status": "TERVERIFIKASI"}
 {"kata": "набережная", "frek": 14845, "status": "TERVERIFIKASI"}
 {"kata": "навести", "frek": 14846, "status": "ada-kandidat"}
-{"kata": "наглядно", "frek": 14847, "status": "ada-kandidat"}
+{"kata": "наглядно", "frek": 14847, "status": "TERVERIFIKASI"}
 {"kata": "нагрузку", "frek": 14848, "status": "ada-kandidat"}
 {"kata": "наибольший", "frek": 14849, "status": "TERVERIFIKASI"}
 {"kata": "напоминать", "frek": 14850, "status": "TERVERIFIKASI"}
@@ -14777,7 +14777,7 @@
 {"kata": "переведены", "frek": 14880, "status": "kosong"}
 {"kata": "пещеры", "frek": 14881, "status": "ada-kandidat"}
 {"kata": "племя", "frek": 14882, "status": "TERVERIFIKASI"}
-{"kata": "поверх", "frek": 14883, "status": "ada-kandidat"}
+{"kata": "поверх", "frek": 14883, "status": "TERVERIFIKASI"}
 {"kata": "поворота", "frek": 14884, "status": "ada-kandidat"}
 {"kata": "повсеместно", "frek": 14885, "status": "ada-kandidat"}
 {"kata": "подавления", "frek": 14886, "status": "ada-kandidat"}
@@ -14787,11 +14787,11 @@
 {"kata": "покажи", "frek": 14890, "status": "ada-kandidat"}
 {"kata": "показан", "frek": 14891, "status": "kosong"}
 {"kata": "покушение", "frek": 14892, "status": "TERVERIFIKASI"}
-{"kata": "политолог", "frek": 14893, "status": "ada-kandidat"}
+{"kata": "политолог", "frek": 14893, "status": "TERVERIFIKASI"}
 {"kata": "помогу", "frek": 14894, "status": "ada-kandidat"}
 {"kata": "поручения", "frek": 14895, "status": "ada-kandidat"}
 {"kata": "посвященной", "frek": 14896, "status": "kosong"}
-{"kata": "посередине", "frek": 14897, "status": "ada-kandidat"}
+{"kata": "посередине", "frek": 14897, "status": "TERVERIFIKASI"}
 {"kata": "постараемся", "frek": 14898, "status": "ada-kandidat"}
 {"kata": "постараться", "frek": 14899, "status": "TERVERIFIKASI"}
 {"kata": "построение", "frek": 14900, "status": "TERVERIFIKASI"}
@@ -14807,7 +14807,7 @@
 {"kata": "приготовила", "frek": 14910, "status": "ada-kandidat"}
 {"kata": "приезжать", "frek": 14911, "status": "TERVERIFIKASI"}
 {"kata": "прикрытием", "frek": 14912, "status": "ada-kandidat"}
-{"kata": "притом", "frek": 14913, "status": "ada-kandidat"}
+{"kata": "притом", "frek": 14913, "status": "TERVERIFIKASI"}
 {"kata": "проверяют", "frek": 14914, "status": "ada-kandidat"}
 {"kata": "проводиться", "frek": 14915, "status": "kosong"}
 {"kata": "прогноза", "frek": 14916, "status": "ada-kandidat"}
@@ -14867,7 +14867,7 @@
 {"kata": "ступень", "frek": 14971, "status": "TERVERIFIKASI"}
 {"kata": "сухого", "frek": 14972, "status": "kosong"}
 {"kata": "счастливые", "frek": 14973, "status": "kosong"}
-{"kata": "сырье", "frek": 14974, "status": "ada-kandidat"}
+{"kata": "сырье", "frek": 14974, "status": "TERVERIFIKASI"}
 {"kata": "тай", "frek": 14975, "status": "ada-kandidat"}
 {"kata": "тарелку", "frek": 14976, "status": "ada-kandidat"}
 {"kata": "текущем", "frek": 14977, "status": "kosong"}
@@ -15313,7 +15313,7 @@
 {"kata": "истребитель", "frek": 15427, "status": "TERVERIFIKASI"}
 {"kata": "исходит", "frek": 15428, "status": "ada-kandidat"}
 {"kata": "исчезают", "frek": 15429, "status": "ada-kandidat"}
-{"kata": "итого", "frek": 15430, "status": "ada-kandidat"}
+{"kata": "итого", "frek": 15430, "status": "TERVERIFIKASI"}
 {"kata": "итогов", "frek": 15431, "status": "ada-kandidat"}
 {"kata": "канцлер", "frek": 15432, "status": "TERVERIFIKASI"}
 {"kata": "касающихся", "frek": 15433, "status": "kosong"}
@@ -15369,7 +15369,7 @@
 {"kata": "налогообложения", "frek": 15483, "status": "ada-kandidat"}
 {"kata": "нападающего", "frek": 15484, "status": "ada-kandidat"}
 {"kata": "напиши", "frek": 15485, "status": "ada-kandidat"}
-{"kata": "нарочно", "frek": 15486, "status": "ada-kandidat"}
+{"kata": "нарочно", "frek": 15486, "status": "TERVERIFIKASI"}
 {"kata": "наследник", "frek": 15487, "status": "TERVERIFIKASI"}
 {"kata": "насчитывает", "frek": 15488, "status": "ada-kandidat"}
 {"kata": "насчитывалось", "frek": 15489, "status": "ada-kandidat"}
@@ -15395,7 +15395,7 @@
 {"kata": "одобрение", "frek": 15510, "status": "TERVERIFIKASI"}
 {"kata": "одобрения", "frek": 15511, "status": "ada-kandidat"}
 {"kata": "окне", "frek": 15512, "status": "ada-kandidat"}
-{"kata": "оливье", "frek": 15513, "status": "ada-kandidat"}
+{"kata": "оливье", "frek": 15513, "status": "TERVERIFIKASI"}
 {"kata": "опустился", "frek": 15514, "status": "ada-kandidat"}
 {"kata": "орбите", "frek": 15515, "status": "ada-kandidat"}
 {"kata": "осознал", "frek": 15516, "status": "ada-kandidat"}
@@ -15455,7 +15455,7 @@
 {"kata": "ресурсами", "frek": 15570, "status": "ada-kandidat"}
 {"kata": "рецензии", "frek": 15571, "status": "ada-kandidat"}
 {"kata": "решило", "frek": 15572, "status": "ada-kandidat"}
-{"kata": "рота", "frek": 15573, "status": "ada-kandidat"}
+{"kata": "рота", "frek": 15573, "status": "TERVERIFIKASI"}
 {"kata": "рязань", "frek": 15574, "status": "ada-kandidat"}
 {"kata": "саммита", "frek": 15575, "status": "ada-kandidat"}
 {"kata": "самок", "frek": 15576, "status": "ada-kandidat"}
@@ -15589,7 +15589,7 @@
 {"kata": "гранат", "frek": 15706, "status": "TERVERIFIKASI"}
 {"kata": "гроза", "frek": 15707, "status": "TERVERIFIKASI"}
 {"kata": "губернаторы", "frek": 15708, "status": "ada-kandidat"}
-{"kata": "даль", "frek": 15709, "status": "ada-kandidat"}
+{"kata": "даль", "frek": 15709, "status": "TERVERIFIKASI"}
 {"kata": "девиз", "frek": 15710, "status": "TERVERIFIKASI"}
 {"kata": "действовала", "frek": 15711, "status": "ada-kandidat"}
 {"kata": "декларация", "frek": 15712, "status": "TERVERIFIKASI"}
@@ -15809,7 +15809,7 @@
 {"kata": "хранитель", "frek": 15928, "status": "TERVERIFIKASI"}
 {"kata": "хьюстон", "frek": 15929, "status": "ada-kandidat"}
 {"kata": "цветков", "frek": 15930, "status": "ada-kandidat"}
-{"kata": "целевой", "frek": 15931, "status": "ada-kandidat"}
+{"kata": "целевой", "frek": 15931, "status": "TERVERIFIKASI"}
 {"kata": "челюсть", "frek": 15932, "status": "TERVERIFIKASI"}
 {"kata": "четвертом", "frek": 15933, "status": "kosong"}
 {"kata": "чи", "frek": 15934, "status": "TERVERIFIKASI"}
@@ -15889,7 +15889,7 @@
 {"kata": "деловых", "frek": 16009, "status": "kosong"}
 {"kata": "депрессия", "frek": 16010, "status": "TERVERIFIKASI"}
 {"kata": "деревом", "frek": 16011, "status": "ada-kandidat"}
-{"kata": "детально", "frek": 16012, "status": "ada-kandidat"}
+{"kata": "детально", "frek": 16012, "status": "TERVERIFIKASI"}
 {"kata": "детки", "frek": 16013, "status": "ada-kandidat"}
 {"kata": "джексона", "frek": 16014, "status": "kosong"}
 {"kata": "джош", "frek": 16015, "status": "kosong"}
@@ -16187,7 +16187,7 @@
 {"kata": "археологии", "frek": 16309, "status": "ada-kandidat"}
 {"kata": "астрономы", "frek": 16310, "status": "ada-kandidat"}
 {"kata": "асфальт", "frek": 16311, "status": "TERVERIFIKASI"}
-{"kata": "аудио", "frek": 16312, "status": "ada-kandidat"}
+{"kata": "аудио", "frek": 16312, "status": "TERVERIFIKASI"}
 {"kata": "африканских", "frek": 16313, "status": "kosong"}
 {"kata": "бедной", "frek": 16314, "status": "kosong"}
 {"kata": "беду", "frek": 16315, "status": "ada-kandidat"}
@@ -16284,7 +16284,7 @@
 {"kata": "коммерческого", "frek": 16406, "status": "kosong"}
 {"kata": "конвой", "frek": 16407, "status": "TERVERIFIKASI"}
 {"kata": "коней", "frek": 16408, "status": "ada-kandidat"}
-{"kata": "конституционный", "frek": 16409, "status": "ada-kandidat"}
+{"kata": "конституционный", "frek": 16409, "status": "TERVERIFIKASI"}
 {"kata": "конструкцию", "frek": 16410, "status": "ada-kandidat"}
 {"kata": "конфликте", "frek": 16411, "status": "ada-kandidat"}
 {"kata": "концы", "frek": 16412, "status": "ada-kandidat"}
@@ -16388,7 +16388,7 @@
 {"kata": "постановку", "frek": 16511, "status": "ada-kandidat"}
 {"kata": "поступление", "frek": 16512, "status": "TERVERIFIKASI"}
 {"kata": "посчитал", "frek": 16513, "status": "ada-kandidat"}
-{"kata": "поучаствовать", "frek": 16514, "status": "ada-kandidat"}
+{"kata": "поучаствовать", "frek": 16514, "status": "TERVERIFIKASI"}
 {"kata": "почек", "frek": 16515, "status": "ada-kandidat"}
 {"kata": "поэма", "frek": 16516, "status": "TERVERIFIKASI"}
 {"kata": "правильная", "frek": 16517, "status": "kosong"}
@@ -16606,7 +16606,7 @@
 {"kata": "измерение", "frek": 16731, "status": "TERVERIFIKASI"}
 {"kata": "изнасилование", "frek": 16732, "status": "TERVERIFIKASI"}
 {"kata": "имеющим", "frek": 16733, "status": "kosong"}
-{"kata": "инструктор", "frek": 16734, "status": "ada-kandidat"}
+{"kata": "инструктор", "frek": 16734, "status": "TERVERIFIKASI"}
 {"kata": "иосифа", "frek": 16735, "status": "kosong"}
 {"kata": "историка", "frek": 16736, "status": "ada-kandidat"}
 {"kata": "казну", "frek": 16737, "status": "ada-kandidat"}
@@ -16616,7 +16616,7 @@
 {"kata": "категориях", "frek": 16741, "status": "ada-kandidat"}
 {"kata": "кении", "frek": 16742, "status": "ada-kandidat"}
 {"kata": "киевом", "frek": 16743, "status": "kosong"}
-{"kata": "колодец", "frek": 16744, "status": "ada-kandidat"}
+{"kata": "колодец", "frek": 16744, "status": "TERVERIFIKASI"}
 {"kata": "колокола", "frek": 16745, "status": "ada-kandidat"}
 {"kata": "коммунизма", "frek": 16746, "status": "ada-kandidat"}
 {"kata": "контрольных", "frek": 16747, "status": "ada-kandidat"}
@@ -16872,7 +16872,7 @@
 {"kata": "вспомнили", "frek": 16999, "status": "ada-kandidat"}
 {"kata": "встанет", "frek": 17000, "status": "ada-kandidat"}
 {"kata": "выбирай", "frek": 17001, "status": "ada-kandidat"}
-{"kata": "выехать", "frek": 17002, "status": "ada-kandidat"}
+{"kata": "выехать", "frek": 17002, "status": "TERVERIFIKASI"}
 {"kata": "вынесли", "frek": 17003, "status": "ada-kandidat"}
 {"kata": "выпила", "frek": 17004, "status": "ada-kandidat"}
 {"kata": "выпуски", "frek": 17005, "status": "ada-kandidat"}
@@ -17079,7 +17079,7 @@
 {"kata": "привлекают", "frek": 17208, "status": "ada-kandidat"}
 {"kata": "приземлился", "frek": 17209, "status": "ada-kandidat"}
 {"kata": "примечания", "frek": 17210, "status": "ada-kandidat"}
-{"kata": "прислать", "frek": 17211, "status": "ada-kandidat"}
+{"kata": "прислать", "frek": 17211, "status": "TERVERIFIKASI"}
 {"kata": "проверил", "frek": 17212, "status": "ada-kandidat"}
 {"kata": "прогремел", "frek": 17213, "status": "ada-kandidat"}
 {"kata": "проектами", "frek": 17214, "status": "ada-kandidat"}
@@ -17090,7 +17090,7 @@
 {"kata": "пугачева", "frek": 17219, "status": "kosong"}
 {"kata": "пуль", "frek": 17220, "status": "ada-kandidat"}
 {"kata": "пустыми", "frek": 17221, "status": "kosong"}
-{"kata": "пятьсот", "frek": 17222, "status": "ada-kandidat"}
+{"kata": "пятьсот", "frek": 17222, "status": "TERVERIFIKASI"}
 {"kata": "равенства", "frek": 17223, "status": "ada-kandidat"}
 {"kata": "радиации", "frek": 17224, "status": "ada-kandidat"}
 {"kata": "разгрома", "frek": 17225, "status": "ada-kandidat"}
@@ -17103,7 +17103,7 @@
 {"kata": "ри", "frek": 17233, "status": "ada-kandidat"}
 {"kata": "роджерс", "frek": 17234, "status": "kosong"}
 {"kata": "рождаются", "frek": 17235, "status": "ada-kandidat"}
-{"kata": "рождественский", "frek": 17236, "status": "ada-kandidat"}
+{"kata": "рождественский", "frek": 17236, "status": "TERVERIFIKASI"}
 {"kata": "рон", "frek": 17237, "status": "kosong"}
 {"kata": "роскошь", "frek": 17238, "status": "TERVERIFIKASI"}
 {"kata": "саммит", "frek": 17239, "status": "TERVERIFIKASI"}
@@ -17141,7 +17141,7 @@
 {"kata": "точь", "frek": 17271, "status": "kosong"}
 {"kata": "трав", "frek": 17272, "status": "ada-kandidat"}
 {"kata": "транспортное", "frek": 17273, "status": "ada-kandidat"}
-{"kata": "транспортный", "frek": 17274, "status": "ada-kandidat"}
+{"kata": "транспортный", "frek": 17274, "status": "TERVERIFIKASI"}
 {"kata": "треки", "frek": 17275, "status": "ada-kandidat"}
 {"kata": "триумф", "frek": 17276, "status": "TERVERIFIKASI"}
 {"kata": "трудной", "frek": 17277, "status": "kosong"}
@@ -17337,8 +17337,8 @@
 {"kata": "надела", "frek": 17473, "status": "ada-kandidat"}
 {"kata": "надеялась", "frek": 17474, "status": "ada-kandidat"}
 {"kata": "называемое", "frek": 17475, "status": "kosong"}
-{"kata": "наизусть", "frek": 17476, "status": "ada-kandidat"}
-{"kata": "налоговый", "frek": 17477, "status": "ada-kandidat"}
+{"kata": "наизусть", "frek": 17476, "status": "TERVERIFIKASI"}
+{"kata": "налоговый", "frek": 17477, "status": "TERVERIFIKASI"}
 {"kata": "напомнила", "frek": 17478, "status": "ada-kandidat"}
 {"kata": "напомню", "frek": 17479, "status": "ada-kandidat"}
 {"kata": "наследника", "frek": 17480, "status": "ada-kandidat"}
@@ -17480,7 +17480,7 @@
 {"kata": "ставится", "frek": 17619, "status": "ada-kandidat"}
 {"kata": "стандартам", "frek": 17620, "status": "ada-kandidat"}
 {"kata": "становилось", "frek": 17621, "status": "ada-kandidat"}
-{"kata": "становление", "frek": 17622, "status": "ada-kandidat"}
+{"kata": "становление", "frek": 17622, "status": "TERVERIFIKASI"}
 {"kata": "становления", "frek": 17623, "status": "ada-kandidat"}
 {"kata": "статуя", "frek": 17624, "status": "TERVERIFIKASI"}
 {"kata": "столицей", "frek": 17625, "status": "ada-kandidat"}
@@ -17689,7 +17689,7 @@
 {"kata": "найдутся", "frek": 17829, "status": "ada-kandidat"}
 {"kata": "налоговые", "frek": 17830, "status": "kosong"}
 {"kata": "нанесения", "frek": 17831, "status": "ada-kandidat"}
-{"kata": "наподобие", "frek": 17832, "status": "ada-kandidat"}
+{"kata": "наподобие", "frek": 17832, "status": "TERVERIFIKASI"}
 {"kata": "наполи", "frek": 17833, "status": "kosong"}
 {"kata": "нарисовать", "frek": 17834, "status": "TERVERIFIKASI"}
 {"kata": "народную", "frek": 17835, "status": "kosong"}
@@ -17702,7 +17702,7 @@
 {"kata": "нижнюю", "frek": 17842, "status": "kosong"}
 {"kata": "новостями", "frek": 17843, "status": "ada-kandidat"}
 {"kata": "нормальную", "frek": 17844, "status": "kosong"}
-{"kata": "ночевать", "frek": 17845, "status": "ada-kandidat"}
+{"kata": "ночевать", "frek": 17845, "status": "TERVERIFIKASI"}
 {"kata": "ночная", "frek": 17846, "status": "kosong"}
 {"kata": "нравилась", "frek": 17847, "status": "ada-kandidat"}
 {"kata": "обвиняемый", "frek": 17848, "status": "TERVERIFIKASI"}
@@ -17859,10 +17859,10 @@
 {"kata": "философию", "frek": 18003, "status": "ada-kandidat"}
 {"kata": "философский", "frek": 18004, "status": "ada-kandidat"}
 {"kata": "фонде", "frek": 18005, "status": "ada-kandidat"}
-{"kata": "форвард", "frek": 18006, "status": "ada-kandidat"}
+{"kata": "форвард", "frek": 18006, "status": "TERVERIFIKASI"}
 {"kata": "фрай", "frek": 18007, "status": "kosong"}
 {"kata": "фронтом", "frek": 18008, "status": "ada-kandidat"}
-{"kata": "хоккейный", "frek": 18009, "status": "ada-kandidat"}
+{"kata": "хоккейный", "frek": 18009, "status": "TERVERIFIKASI"}
 {"kata": "целям", "frek": 18010, "status": "ada-kandidat"}
 {"kata": "ценное", "frek": 18011, "status": "kosong"}
 {"kata": "честью", "frek": 18012, "status": "ada-kandidat"}
@@ -18002,7 +18002,7 @@
 {"kata": "кредитование", "frek": 18151, "status": "kosong"}
 {"kata": "крепкого", "frek": 18152, "status": "kosong"}
 {"kata": "критериев", "frek": 18153, "status": "ada-kandidat"}
-{"kata": "круглосуточно", "frek": 18154, "status": "ada-kandidat"}
+{"kata": "круглосуточно", "frek": 18154, "status": "TERVERIFIKASI"}
 {"kata": "культурная", "frek": 18155, "status": "kosong"}
 {"kata": "культурное", "frek": 18156, "status": "kosong"}
 {"kata": "лат", "frek": 18157, "status": "ada-kandidat"}
@@ -18124,7 +18124,7 @@
 {"kata": "ртом", "frek": 18275, "status": "ada-kandidat"}
 {"kata": "сайтах", "frek": 18276, "status": "ada-kandidat"}
 {"kata": "самки", "frek": 18277, "status": "ada-kandidat"}
-{"kata": "самочувствие", "frek": 18278, "status": "ada-kandidat"}
+{"kata": "самочувствие", "frek": 18278, "status": "TERVERIFIKASI"}
 {"kata": "санаторий", "frek": 18279, "status": "TERVERIFIKASI"}
 {"kata": "саратова", "frek": 18280, "status": "kosong"}
 {"kata": "саундтрек", "frek": 18281, "status": "ada-kandidat"}
@@ -18297,7 +18297,7 @@
 {"kata": "задних", "frek": 18448, "status": "kosong"}
 {"kata": "законным", "frek": 18449, "status": "kosong"}
 {"kata": "законодательные", "frek": 18450, "status": "kosong"}
-{"kata": "заполучить", "frek": 18451, "status": "ada-kandidat"}
+{"kata": "заполучить", "frek": 18451, "status": "TERVERIFIKASI"}
 {"kata": "запустила", "frek": 18452, "status": "ada-kandidat"}
 {"kata": "заработная", "frek": 18453, "status": "kosong"}
 {"kata": "заседаниях", "frek": 18454, "status": "ada-kandidat"}
@@ -18604,7 +18604,7 @@
 {"kata": "важнейшим", "frek": 18758, "status": "kosong"}
 {"kata": "васильевой", "frek": 18759, "status": "kosong"}
 {"kata": "вводят", "frek": 18760, "status": "ada-kandidat"}
-{"kata": "вглубь", "frek": 18761, "status": "ada-kandidat"}
+{"kata": "вглубь", "frek": 18761, "status": "TERVERIFIKASI"}
 {"kata": "вдохновение", "frek": 18762, "status": "TERVERIFIKASI"}
 {"kata": "ве", "frek": 18763, "status": "ada-kandidat"}
 {"kata": "везут", "frek": 18764, "status": "ada-kandidat"}
@@ -18612,7 +18612,7 @@
 {"kata": "взорвалась", "frek": 18766, "status": "ada-kandidat"}
 {"kata": "внесение", "frek": 18767, "status": "ada-kandidat"}
 {"kata": "внучка", "frek": 18768, "status": "TERVERIFIKASI"}
-{"kata": "вовсю", "frek": 18769, "status": "ada-kandidat"}
+{"kata": "вовсю", "frek": 18769, "status": "TERVERIFIKASI"}
 {"kata": "водный", "frek": 18770, "status": "ada-kandidat"}
 {"kata": "возвращению", "frek": 18771, "status": "ada-kandidat"}
 {"kata": "возобновил", "frek": 18772, "status": "ada-kandidat"}
@@ -18673,7 +18673,7 @@
 {"kata": "европейское", "frek": 18827, "status": "kosong"}
 {"kata": "епископа", "frek": 18828, "status": "ada-kandidat"}
 {"kata": "ефремов", "frek": 18829, "status": "ada-kandidat"}
-{"kata": "забастовка", "frek": 18830, "status": "ada-kandidat"}
+{"kata": "забастовка", "frek": 18830, "status": "TERVERIFIKASI"}
 {"kata": "заблокировали", "frek": 18831, "status": "ada-kandidat"}
 {"kata": "завершилось", "frek": 18832, "status": "ada-kandidat"}
 {"kata": "заинтересованность", "frek": 18833, "status": "kosong"}
@@ -18816,7 +18816,7 @@
 {"kata": "предыдущим", "frek": 18972, "status": "kosong"}
 {"kata": "президентов", "frek": 18973, "status": "ada-kandidat"}
 {"kata": "преимуществом", "frek": 18974, "status": "ada-kandidat"}
-{"kata": "пресвятой", "frek": 18975, "status": "ada-kandidat"}
+{"kata": "пресвятой", "frek": 18975, "status": "TERVERIFIKASI"}
 {"kata": "привлек", "frek": 18976, "status": "ada-kandidat"}
 {"kata": "приглашены", "frek": 18977, "status": "kosong"}
 {"kata": "приготовил", "frek": 18978, "status": "ada-kandidat"}
@@ -18858,7 +18858,7 @@
 {"kata": "сближения", "frek": 19014, "status": "ada-kandidat"}
 {"kata": "свидетельству", "frek": 19015, "status": "ada-kandidat"}
 {"kata": "священный", "frek": 19016, "status": "TERVERIFIKASI"}
-{"kata": "себестоимость", "frek": 19017, "status": "ada-kandidat"}
+{"kata": "себестоимость", "frek": 19017, "status": "TERVERIFIKASI"}
 {"kata": "седьмом", "frek": 19018, "status": "kosong"}
 {"kata": "секция", "frek": 19019, "status": "TERVERIFIKASI"}
 {"kata": "семьях", "frek": 19020, "status": "ada-kandidat"}
@@ -19011,7 +19011,7 @@
 {"kata": "единственно", "frek": 19169, "status": "ada-kandidat"}
 {"kata": "жилище", "frek": 19170, "status": "TERVERIFIKASI"}
 {"kata": "забив", "frek": 19171, "status": "ada-kandidat"}
-{"kata": "заводской", "frek": 19172, "status": "ada-kandidat"}
+{"kata": "заводской", "frek": 19172, "status": "TERVERIFIKASI"}
 {"kata": "заинтересовать", "frek": 19173, "status": "TERVERIFIKASI"}
 {"kata": "зайду", "frek": 19174, "status": "ada-kandidat"}
 {"kata": "заката", "frek": 19175, "status": "ada-kandidat"}
@@ -19255,7 +19255,7 @@
 {"kata": "традициям", "frek": 19416, "status": "ada-kandidat"}
 {"kata": "треста", "frek": 19417, "status": "ada-kandidat"}
 {"kata": "тупые", "frek": 19418, "status": "kosong"}
-{"kata": "туристический", "frek": 19419, "status": "ada-kandidat"}
+{"kata": "туристический", "frek": 19419, "status": "TERVERIFIKASI"}
 {"kata": "турниры", "frek": 19420, "status": "ada-kandidat"}
 {"kata": "уведомление", "frek": 19421, "status": "TERVERIFIKASI"}
 {"kata": "увеличит", "frek": 19422, "status": "ada-kandidat"}
@@ -19384,7 +19384,7 @@
 {"kata": "жаловался", "frek": 19545, "status": "ada-kandidat"}
 {"kata": "жанров", "frek": 19546, "status": "ada-kandidat"}
 {"kata": "жесткого", "frek": 19547, "status": "kosong"}
-{"kata": "жительство", "frek": 19548, "status": "ada-kandidat"}
+{"kata": "жительство", "frek": 19548, "status": "TERVERIFIKASI"}
 {"kata": "забирают", "frek": 19549, "status": "ada-kandidat"}
 {"kata": "забросил", "frek": 19550, "status": "ada-kandidat"}
 {"kata": "задают", "frek": 19551, "status": "ada-kandidat"}
@@ -19531,7 +19531,7 @@
 {"kata": "покидают", "frek": 19695, "status": "ada-kandidat"}
 {"kata": "полетели", "frek": 19696, "status": "ada-kandidat"}
 {"kata": "полков", "frek": 19697, "status": "ada-kandidat"}
-{"kata": "полмиллиона", "frek": 19698, "status": "ada-kandidat"}
+{"kata": "полмиллиона", "frek": 19698, "status": "TERVERIFIKASI"}
 {"kata": "полотенце", "frek": 19699, "status": "TERVERIFIKASI"}
 {"kata": "полудня", "frek": 19700, "status": "ada-kandidat"}
 {"kata": "попадали", "frek": 19701, "status": "ada-kandidat"}
@@ -19622,7 +19622,7 @@
 {"kata": "темное", "frek": 19788, "status": "kosong"}
 {"kata": "техническими", "frek": 19790, "status": "kosong"}
 {"kata": "технологической", "frek": 19791, "status": "kosong"}
-{"kata": "типография", "frek": 19792, "status": "ada-kandidat"}
+{"kata": "типография", "frek": 19792, "status": "TERVERIFIKASI"}
 {"kata": "традиционное", "frek": 19793, "status": "kosong"}
 {"kata": "тяжкие", "frek": 19794, "status": "kosong"}
 {"kata": "убытков", "frek": 19795, "status": "ada-kandidat"}
@@ -19670,7 +19670,7 @@
 {"kata": "артиллерия", "frek": 19839, "status": "TERVERIFIKASI"}
 {"kata": "аэродрома", "frek": 19840, "status": "ada-kandidat"}
 {"kata": "аэрофлот", "frek": 19841, "status": "ada-kandidat"}
-{"kata": "баллотироваться", "frek": 19842, "status": "ada-kandidat"}
+{"kata": "баллотироваться", "frek": 19842, "status": "TERVERIFIKASI"}
 {"kata": "барби", "frek": 19843, "status": "ada-kandidat"}
 {"kata": "бегает", "frek": 19844, "status": "ada-kandidat"}
 {"kata": "беженцы", "frek": 19845, "status": "ada-kandidat"}
@@ -19797,7 +19797,7 @@
 {"kata": "медведей", "frek": 19966, "status": "ada-kandidat"}
 {"kata": "медиков", "frek": 19967, "status": "ada-kandidat"}
 {"kata": "миллера", "frek": 19968, "status": "kosong"}
-{"kata": "минздрав", "frek": 19969, "status": "ada-kandidat"}
+{"kata": "минздрав", "frek": 19969, "status": "TERVERIFIKASI"}
 {"kata": "мириться", "frek": 19970, "status": "ada-kandidat"}
 {"kata": "митинга", "frek": 19971, "status": "ada-kandidat"}
 {"kata": "молодежной", "frek": 19972, "status": "kosong"}
@@ -19826,7 +19826,7 @@
 {"kata": "ночном", "frek": 19996, "status": "kosong"}
 {"kata": "обмене", "frek": 19997, "status": "ada-kandidat"}
 {"kata": "обмену", "frek": 19998, "status": "ada-kandidat"}
-{"kata": "обменять", "frek": 19999, "status": "ada-kandidat"}
+{"kata": "обменять", "frek": 19999, "status": "TERVERIFIKASI"}
 {"kata": "обожает", "frek": 20000, "status": "ada-kandidat"}
 {"kata": "общеобразовательных", "frek": 20001, "status": "kosong"}
 {"kata": "общими", "frek": 20002, "status": "kosong"}
@@ -20127,7 +20127,7 @@
 {"kata": "европой", "frek": 20300, "status": "ada-kandidat"}
 {"kata": "естественные", "frek": 20301, "status": "kosong"}
 {"kata": "забываю", "frek": 20302, "status": "ada-kandidat"}
-{"kata": "заживо", "frek": 20303, "status": "ada-kandidat"}
+{"kata": "заживо", "frek": 20303, "status": "TERVERIFIKASI"}
 {"kata": "заинтересовался", "frek": 20304, "status": "ada-kandidat"}
 {"kata": "заканчивая", "frek": 20305, "status": "ada-kandidat"}
 {"kata": "закончено", "frek": 20306, "status": "kosong"}
@@ -20208,7 +20208,7 @@
 {"kata": "назначением", "frek": 20382, "status": "ada-kandidat"}
 {"kata": "нанесла", "frek": 20383, "status": "ada-kandidat"}
 {"kata": "нападению", "frek": 20384, "status": "ada-kandidat"}
-{"kata": "написание", "frek": 20385, "status": "ada-kandidat"}
+{"kata": "написание", "frek": 20385, "status": "TERVERIFIKASI"}
 {"kata": "напишет", "frek": 20386, "status": "ada-kandidat"}
 {"kata": "направляет", "frek": 20387, "status": "ada-kandidat"}
 {"kata": "наркотик", "frek": 20388, "status": "TERVERIFIKASI"}
@@ -20287,7 +20287,7 @@
 {"kata": "полезна", "frek": 20461, "status": "ada-kandidat"}
 {"kata": "полетел", "frek": 20462, "status": "ada-kandidat"}
 {"kata": "полигон", "frek": 20463, "status": "TERVERIFIKASI"}
-{"kata": "полноценный", "frek": 20464, "status": "ada-kandidat"}
+{"kata": "полноценный", "frek": 20464, "status": "TERVERIFIKASI"}
 {"kata": "положительной", "frek": 20465, "status": "kosong"}
 {"kata": "положительную", "frek": 20466, "status": "kosong"}
 {"kata": "пользовалась", "frek": 20467, "status": "ada-kandidat"}
@@ -20307,7 +20307,7 @@
 {"kata": "предоставлено", "frek": 20482, "status": "kosong"}
 {"kata": "предоставлять", "frek": 20483, "status": "TERVERIFIKASI"}
 {"kata": "предупредила", "frek": 20484, "status": "ada-kandidat"}
-{"kata": "премиум", "frek": 20485, "status": "ada-kandidat"}
+{"kata": "премиум", "frek": 20485, "status": "TERVERIFIKASI"}
 {"kata": "прибывает", "frek": 20486, "status": "ada-kandidat"}
 {"kata": "прибытие", "frek": 20487, "status": "TERVERIFIKASI"}
 {"kata": "привилегии", "frek": 20488, "status": "ada-kandidat"}
@@ -20438,7 +20438,7 @@
 {"kata": "аппаратом", "frek": 20615, "status": "ada-kandidat"}
 {"kata": "арестованных", "frek": 20616, "status": "ada-kandidat"}
 {"kata": "астрономии", "frek": 20617, "status": "ada-kandidat"}
-{"kata": "банковский", "frek": 20618, "status": "ada-kandidat"}
+{"kata": "банковский", "frek": 20618, "status": "TERVERIFIKASI"}
 {"kata": "бедного", "frek": 20619, "status": "ada-kandidat"}
 {"kata": "безопасное", "frek": 20620, "status": "kosong"}
 {"kata": "бела", "frek": 20621, "status": "ada-kandidat"}
@@ -20556,7 +20556,7 @@
 {"kata": "купец", "frek": 20734, "status": "TERVERIFIKASI"}
 {"kata": "купола", "frek": 20735, "status": "ada-kandidat"}
 {"kata": "купцов", "frek": 20736, "status": "ada-kandidat"}
-{"kata": "кур", "frek": 20737, "status": "ada-kandidat"}
+{"kata": "кур", "frek": 20737, "status": "TERVERIFIKASI"}
 {"kata": "лаура", "frek": 20738, "status": "ada-kandidat"}
 {"kata": "лент", "frek": 20739, "status": "ada-kandidat"}
 {"kata": "леонтьев", "frek": 20740, "status": "ada-kandidat"}
@@ -20691,7 +20691,7 @@
 {"kata": "развитой", "frek": 20872, "status": "ada-kandidat"}
 {"kata": "размножения", "frek": 20873, "status": "ada-kandidat"}
 {"kata": "районам", "frek": 20874, "status": "ada-kandidat"}
-{"kata": "рапорт", "frek": 20875, "status": "ada-kandidat"}
+{"kata": "рапорт", "frek": 20875, "status": "TERVERIFIKASI"}
 {"kata": "рассел", "frek": 20876, "status": "kosong"}
 {"kata": "рассматривались", "frek": 20877, "status": "ada-kandidat"}
 {"kata": "рассчитывали", "frek": 20878, "status": "ada-kandidat"}
@@ -20854,7 +20854,7 @@
 {"kata": "воронежский", "frek": 21037, "status": "ada-kandidat"}
 {"kata": "врет", "frek": 21038, "status": "ada-kandidat"}
 {"kata": "встретятся", "frek": 21039, "status": "ada-kandidat"}
-{"kata": "втрое", "frek": 21040, "status": "ada-kandidat"}
+{"kata": "втрое", "frek": 21040, "status": "TERVERIFIKASI"}
 {"kata": "вузе", "frek": 21041, "status": "ada-kandidat"}
 {"kata": "выбросил", "frek": 21042, "status": "ada-kandidat"}
 {"kata": "выдержит", "frek": 21043, "status": "ada-kandidat"}
@@ -20988,7 +20988,7 @@
 {"kata": "морис", "frek": 21174, "status": "ada-kandidat"}
 {"kata": "муниципалитета", "frek": 21175, "status": "ada-kandidat"}
 {"kata": "набирать", "frek": 21176, "status": "TERVERIFIKASI"}
-{"kata": "надевать", "frek": 21177, "status": "ada-kandidat"}
+{"kata": "надевать", "frek": 21177, "status": "TERVERIFIKASI"}
 {"kata": "назначается", "frek": 21178, "status": "ada-kandidat"}
 {"kata": "наружной", "frek": 21179, "status": "kosong"}
 {"kata": "наткнулся", "frek": 21180, "status": "ada-kandidat"}
@@ -21251,7 +21251,7 @@
 {"kata": "четвертое", "frek": 21440, "status": "kosong"}
 {"kata": "читается", "frek": 21441, "status": "ada-kandidat"}
 {"kata": "чужими", "frek": 21442, "status": "ada-kandidat"}
-{"kata": "чуток", "frek": 21443, "status": "ada-kandidat"}
+{"kata": "чуток", "frek": 21443, "status": "TERVERIFIKASI"}
 {"kata": "шанса", "frek": 21444, "status": "ada-kandidat"}
 {"kata": "шведского", "frek": 21445, "status": "ada-kandidat"}
 {"kata": "шведской", "frek": 21446, "status": "kosong"}
@@ -21305,7 +21305,7 @@
 {"kata": "вооружены", "frek": 21494, "status": "ada-kandidat"}
 {"kata": "ворвались", "frek": 21495, "status": "ada-kandidat"}
 {"kata": "вручили", "frek": 21496, "status": "ada-kandidat"}
-{"kata": "вторично", "frek": 21497, "status": "ada-kandidat"}
+{"kata": "вторично", "frek": 21497, "status": "TERVERIFIKASI"}
 {"kata": "выдающимся", "frek": 21498, "status": "kosong"}
 {"kata": "выделенные", "frek": 21499, "status": "kosong"}
 {"kata": "выкинуть", "frek": 21500, "status": "TERVERIFIKASI"}
@@ -21408,7 +21408,7 @@
 {"kata": "корпусом", "frek": 21599, "status": "ada-kandidat"}
 {"kata": "коррупция", "frek": 21600, "status": "TERVERIFIKASI"}
 {"kata": "коснулся", "frek": 21601, "status": "ada-kandidat"}
-{"kata": "кредитный", "frek": 21602, "status": "ada-kandidat"}
+{"kata": "кредитный", "frek": 21602, "status": "TERVERIFIKASI"}
 {"kata": "кроется", "frek": 21603, "status": "ada-kandidat"}
 {"kata": "крылов", "frek": 21604, "status": "ada-kandidat"}
 {"kata": "крыльях", "frek": 21605, "status": "ada-kandidat"}
@@ -21446,7 +21446,7 @@
 {"kata": "научными", "frek": 21639, "status": "kosong"}
 {"kata": "невы", "frek": 21640, "status": "kosong"}
 {"kata": "нежелание", "frek": 21641, "status": "ada-kandidat"}
-{"kata": "незачем", "frek": 21642, "status": "ada-kandidat"}
+{"kata": "незачем", "frek": 21642, "status": "TERVERIFIKASI"}
 {"kata": "неотъемлемой", "frek": 21643, "status": "kosong"}
 {"kata": "новосибирский", "frek": 21644, "status": "kosong"}
 {"kata": "обещаний", "frek": 21645, "status": "ada-kandidat"}
@@ -21572,7 +21572,7 @@
 {"kata": "рыбка", "frek": 21766, "status": "ada-kandidat"}
 {"kata": "самбо", "frek": 21767, "status": "ada-kandidat"}
 {"kata": "сахарной", "frek": 21768, "status": "kosong"}
-{"kata": "свадебный", "frek": 21769, "status": "ada-kandidat"}
+{"kata": "свадебный", "frek": 21769, "status": "TERVERIFIKASI"}
 {"kata": "свердловск", "frek": 21770, "status": "ada-kandidat"}
 {"kata": "свидетельствовать", "frek": 21771, "status": "TERVERIFIKASI"}
 {"kata": "сгорания", "frek": 21772, "status": "ada-kandidat"}
@@ -21657,7 +21657,7 @@
 {"kata": "ценами", "frek": 21852, "status": "ada-kandidat"}
 {"kata": "чаша", "frek": 21853, "status": "TERVERIFIKASI"}
 {"kata": "человечески", "frek": 21854, "status": "ada-kandidat"}
-{"kata": "чемпионский", "frek": 21855, "status": "ada-kandidat"}
+{"kata": "чемпионский", "frek": 21855, "status": "TERVERIFIKASI"}
 {"kata": "черти", "frek": 21856, "status": "ada-kandidat"}
 {"kata": "чинов", "frek": 21857, "status": "ada-kandidat"}
 {"kata": "шаге", "frek": 21858, "status": "ada-kandidat"}
@@ -21763,7 +21763,7 @@
 {"kata": "зависти", "frek": 21960, "status": "ada-kandidat"}
 {"kata": "заводу", "frek": 21961, "status": "ada-kandidat"}
 {"kata": "заглянул", "frek": 21962, "status": "ada-kandidat"}
-{"kata": "заказывать", "frek": 21963, "status": "ada-kandidat"}
+{"kata": "заказывать", "frek": 21963, "status": "TERVERIFIKASI"}
 {"kata": "закрытом", "frek": 21964, "status": "kosong"}
 {"kata": "замечали", "frek": 21965, "status": "ada-kandidat"}
 {"kata": "замечаний", "frek": 21966, "status": "ada-kandidat"}
@@ -21779,7 +21779,7 @@
 {"kata": "израильских", "frek": 21976, "status": "kosong"}
 {"kata": "икры", "frek": 21977, "status": "ada-kandidat"}
 {"kata": "имение", "frek": 21978, "status": "ada-kandidat"}
-{"kata": "инвестиционный", "frek": 21979, "status": "ada-kandidat"}
+{"kata": "инвестиционный", "frek": 21979, "status": "TERVERIFIKASI"}
 {"kata": "инвестиционных", "frek": 21980, "status": "kosong"}
 {"kata": "индикатор", "frek": 21981, "status": "TERVERIFIKASI"}
 {"kata": "иркутская", "frek": 21982, "status": "kosong"}
@@ -21820,7 +21820,7 @@
 {"kata": "лестер", "frek": 22017, "status": "ada-kandidat"}
 {"kata": "литературой", "frek": 22018, "status": "ada-kandidat"}
 {"kata": "литовского", "frek": 22019, "status": "ada-kandidat"}
-{"kata": "лицевой", "frek": 22020, "status": "ada-kandidat"}
+{"kata": "лицевой", "frek": 22020, "status": "TERVERIFIKASI"}
 {"kata": "лицея", "frek": 22021, "status": "ada-kandidat"}
 {"kata": "лови", "frek": 22022, "status": "ada-kandidat"}
 {"kata": "ложиться", "frek": 22023, "status": "TERVERIFIKASI"}
@@ -21866,7 +21866,7 @@
 {"kata": "неправильное", "frek": 22064, "status": "kosong"}
 {"kata": "несправедливость", "frek": 22065, "status": "TERVERIFIKASI"}
 {"kata": "несчастью", "frek": 22066, "status": "ada-kandidat"}
-{"kata": "новогодний", "frek": 22067, "status": "ada-kandidat"}
+{"kata": "новогодний", "frek": 22067, "status": "TERVERIFIKASI"}
 {"kata": "нормальном", "frek": 22068, "status": "kosong"}
 {"kata": "нужном", "frek": 22069, "status": "kosong"}
 {"kata": "обитатели", "frek": 22070, "status": "ada-kandidat"}
@@ -21876,7 +21876,7 @@
 {"kata": "обстрелы", "frek": 22074, "status": "ada-kandidat"}
 {"kata": "общ", "frek": 22075, "status": "ada-kandidat"}
 {"kata": "огромном", "frek": 22077, "status": "kosong"}
-{"kata": "одержать", "frek": 22078, "status": "ada-kandidat"}
+{"kata": "одержать", "frek": 22078, "status": "TERVERIFIKASI"}
 {"kata": "одесский", "frek": 22079, "status": "ada-kandidat"}
 {"kata": "ознакомления", "frek": 22080, "status": "ada-kandidat"}
 {"kata": "оккупированных", "frek": 22081, "status": "kosong"}
@@ -21946,7 +21946,7 @@
 {"kata": "прикрытия", "frek": 22145, "status": "ada-kandidat"}
 {"kata": "примирения", "frek": 22146, "status": "ada-kandidat"}
 {"kata": "присяжные", "frek": 22147, "status": "TERVERIFIKASI"}
-{"kata": "причинить", "frek": 22148, "status": "ada-kandidat"}
+{"kata": "причинить", "frek": 22148, "status": "TERVERIFIKASI"}
 {"kata": "пробил", "frek": 22149, "status": "ada-kandidat"}
 {"kata": "пробовать", "frek": 22150, "status": "TERVERIFIKASI"}
 {"kata": "провинция", "frek": 22151, "status": "TERVERIFIKASI"}
@@ -22138,7 +22138,7 @@
 {"kata": "владимире", "frek": 22338, "status": "kosong"}
 {"kata": "влюбиться", "frek": 22339, "status": "TERVERIFIKASI"}
 {"kata": "внешнем", "frek": 22340, "status": "kosong"}
-{"kata": "воедино", "frek": 22341, "status": "ada-kandidat"}
+{"kata": "воедино", "frek": 22341, "status": "TERVERIFIKASI"}
 {"kata": "возникнет", "frek": 22342, "status": "ada-kandidat"}
 {"kata": "возникшие", "frek": 22343, "status": "kosong"}
 {"kata": "возобновление", "frek": 22344, "status": "ada-kandidat"}
@@ -22156,7 +22156,7 @@
 {"kata": "вражеских", "frek": 22356, "status": "kosong"}
 {"kata": "всевозможных", "frek": 22357, "status": "kosong"}
 {"kata": "встречаем", "frek": 22358, "status": "ada-kandidat"}
-{"kata": "входной", "frek": 22359, "status": "ada-kandidat"}
+{"kata": "входной", "frek": 22359, "status": "TERVERIFIKASI"}
 {"kata": "входящий", "frek": 22360, "status": "ada-kandidat"}
 {"kata": "вцик", "frek": 22361, "status": "kosong"}
 {"kata": "выбирали", "frek": 22362, "status": "ada-kandidat"}
@@ -22172,7 +22172,7 @@
 {"kata": "гонконг", "frek": 22372, "status": "TERVERIFIKASI"}
 {"kata": "господином", "frek": 22373, "status": "ada-kandidat"}
 {"kata": "госпожи", "frek": 22374, "status": "ada-kandidat"}
-{"kata": "госсекретарь", "frek": 22375, "status": "ada-kandidat"}
+{"kata": "госсекретарь", "frek": 22375, "status": "TERVERIFIKASI"}
 {"kata": "государя", "frek": 22376, "status": "ada-kandidat"}
 {"kata": "готового", "frek": 22377, "status": "kosong"}
 {"kata": "графе", "frek": 22378, "status": "ada-kandidat"}
@@ -22324,7 +22324,7 @@
 {"kata": "перейдем", "frek": 22524, "status": "ada-kandidat"}
 {"kata": "перейдет", "frek": 22525, "status": "ada-kandidat"}
 {"kata": "переменных", "frek": 22526, "status": "ada-kandidat"}
-{"kata": "перестрелка", "frek": 22527, "status": "ada-kandidat"}
+{"kata": "перестрелка", "frek": 22527, "status": "TERVERIFIKASI"}
 {"kata": "песком", "frek": 22528, "status": "ada-kandidat"}
 {"kata": "пещеру", "frek": 22529, "status": "ada-kandidat"}
 {"kata": "пикассо", "frek": 22530, "status": "ada-kandidat"}
@@ -22343,7 +22343,7 @@
 {"kata": "позаботиться", "frek": 22543, "status": "ada-kandidat"}
 {"kata": "позавчера", "frek": 22544, "status": "TERVERIFIKASI"}
 {"kata": "показывая", "frek": 22545, "status": "ada-kandidat"}
-{"kata": "полвека", "frek": 22546, "status": "ada-kandidat"}
+{"kata": "полвека", "frek": 22546, "status": "TERVERIFIKASI"}
 {"kata": "полицейской", "frek": 22547, "status": "ada-kandidat"}
 {"kata": "положительная", "frek": 22548, "status": "kosong"}
 {"kata": "полтавской", "frek": 22549, "status": "ada-kandidat"}
@@ -22461,7 +22461,7 @@
 {"kata": "текстах", "frek": 22662, "status": "ada-kandidat"}
 {"kata": "телевизионных", "frek": 22663, "status": "kosong"}
 {"kata": "телеграмму", "frek": 22664, "status": "ada-kandidat"}
-{"kata": "тематика", "frek": 22665, "status": "ada-kandidat"}
+{"kata": "тематика", "frek": 22665, "status": "TERVERIFIKASI"}
 {"kata": "терминов", "frek": 22667, "status": "ada-kandidat"}
 {"kata": "теряю", "frek": 22668, "status": "ada-kandidat"}
 {"kata": "титана", "frek": 22669, "status": "ada-kandidat"}
@@ -22605,7 +22605,7 @@
 {"kata": "железнодорожников", "frek": 22807, "status": "ada-kandidat"}
 {"kata": "женским", "frek": 22808, "status": "kosong"}
 {"kata": "жестокого", "frek": 22809, "status": "kosong"}
-{"kata": "забег", "frek": 22810, "status": "ada-kandidat"}
+{"kata": "забег", "frek": 22810, "status": "TERVERIFIKASI"}
 {"kata": "забивать", "frek": 22811, "status": "ada-kandidat"}
 {"kata": "задумалась", "frek": 22813, "status": "ada-kandidat"}
 {"kata": "займа", "frek": 22814, "status": "ada-kandidat"}
@@ -22647,7 +22647,7 @@
 {"kata": "кастинг", "frek": 22852, "status": "ada-kandidat"}
 {"kata": "каток", "frek": 22853, "status": "ada-kandidat"}
 {"kata": "киевских", "frek": 22854, "status": "kosong"}
-{"kata": "кинофестиваль", "frek": 22855, "status": "ada-kandidat"}
+{"kata": "кинофестиваль", "frek": 22855, "status": "TERVERIFIKASI"}
 {"kata": "кировский", "frek": 22856, "status": "kosong"}
 {"kata": "кладут", "frek": 22857, "status": "ada-kandidat"}
 {"kata": "кодов", "frek": 22858, "status": "ada-kandidat"}
@@ -22656,7 +22656,7 @@
 {"kata": "коломойского", "frek": 22861, "status": "kosong"}
 {"kata": "комментариями", "frek": 22862, "status": "ada-kandidat"}
 {"kata": "комнатах", "frek": 22863, "status": "ada-kandidat"}
-{"kata": "компьютерный", "frek": 22864, "status": "ada-kandidat"}
+{"kata": "компьютерный", "frek": 22864, "status": "TERVERIFIKASI"}
 {"kata": "конкретном", "frek": 22865, "status": "kosong"}
 {"kata": "консул", "frek": 22866, "status": "TERVERIFIKASI"}
 {"kata": "контракту", "frek": 22867, "status": "ada-kandidat"}
@@ -22786,7 +22786,7 @@
 {"kata": "принятым", "frek": 22994, "status": "kosong"}
 {"kata": "приостановить", "frek": 22995, "status": "ada-kandidat"}
 {"kata": "прицел", "frek": 22996, "status": "TERVERIFIKASI"}
-{"kata": "причастность", "frek": 22997, "status": "ada-kandidat"}
+{"kata": "причастность", "frek": 22997, "status": "TERVERIFIKASI"}
 {"kata": "прическа", "frek": 22998, "status": "TERVERIFIKASI"}
 {"kata": "проверок", "frek": 22999, "status": "ada-kandidat"}
 {"kata": "продана", "frek": 23000, "status": "kosong"}
@@ -22906,7 +22906,7 @@
 {"kata": "успенский", "frek": 23118, "status": "ada-kandidat"}
 {"kata": "успокаивает", "frek": 23119, "status": "ada-kandidat"}
 {"kata": "утверждено", "frek": 23120, "status": "kosong"}
-{"kata": "утренний", "frek": 23121, "status": "ada-kandidat"}
+{"kata": "утренний", "frek": 23121, "status": "TERVERIFIKASI"}
 {"kata": "ушами", "frek": 23122, "status": "ada-kandidat"}
 {"kata": "фигурки", "frek": 23123, "status": "ada-kandidat"}
 {"kata": "философы", "frek": 23124, "status": "ada-kandidat"}
@@ -23075,11 +23075,11 @@
 {"kata": "иерусалима", "frek": 23289, "status": "kosong"}
 {"kata": "избранное", "frek": 23290, "status": "ada-kandidat"}
 {"kata": "извиняться", "frek": 23291, "status": "ada-kandidat"}
-{"kata": "изделие", "frek": 23292, "status": "ada-kandidat"}
+{"kata": "изделие", "frek": 23292, "status": "TERVERIFIKASI"}
 {"kata": "изобретений", "frek": 23293, "status": "ada-kandidat"}
 {"kata": "имеющей", "frek": 23294, "status": "kosong"}
 {"kata": "иммигрантов", "frek": 23295, "status": "ada-kandidat"}
-{"kata": "инсульт", "frek": 23297, "status": "ada-kandidat"}
+{"kata": "инсульт", "frek": 23297, "status": "TERVERIFIKASI"}
 {"kata": "исключая", "frek": 23298, "status": "TERVERIFIKASI"}
 {"kata": "искусственной", "frek": 23299, "status": "kosong"}
 {"kata": "испанская", "frek": 23300, "status": "kosong"}
@@ -23118,7 +23118,7 @@
 {"kata": "личными", "frek": 23334, "status": "kosong"}
 {"kata": "ложью", "frek": 23335, "status": "ada-kandidat"}
 {"kata": "лось", "frek": 23336, "status": "ada-kandidat"}
-{"kata": "любезно", "frek": 23337, "status": "ada-kandidat"}
+{"kata": "любезно", "frek": 23337, "status": "TERVERIFIKASI"}
 {"kata": "мали", "frek": 23338, "status": "ada-kandidat"}
 {"kata": "машиностроение", "frek": 23339, "status": "TERVERIFIKASI"}
 {"kata": "милиционер", "frek": 23340, "status": "TERVERIFIKASI"}
@@ -23330,7 +23330,7 @@
 {"kata": "темам", "frek": 23550, "status": "ada-kandidat"}
 {"kata": "тео", "frek": 23551, "status": "kosong"}
 {"kata": "терроризм", "frek": 23552, "status": "TERVERIFIKASI"}
-{"kata": "типично", "frek": 23553, "status": "ada-kandidat"}
+{"kata": "типично", "frek": 23553, "status": "TERVERIFIKASI"}
 {"kata": "титан", "frek": 23554, "status": "TERVERIFIKASI"}
 {"kata": "товарищами", "frek": 23555, "status": "ada-kandidat"}
 {"kata": "тора", "frek": 23556, "status": "TERVERIFIKASI"}
@@ -23566,7 +23566,7 @@
 {"kata": "моменте", "frek": 23788, "status": "ada-kandidat"}
 {"kata": "монахов", "frek": 23789, "status": "ada-kandidat"}
 {"kata": "монумент", "frek": 23790, "status": "TERVERIFIKASI"}
-{"kata": "мурашки", "frek": 23791, "status": "ada-kandidat"}
+{"kata": "мурашки", "frek": 23791, "status": "TERVERIFIKASI"}
 {"kata": "мятеж", "frek": 23792, "status": "TERVERIFIKASI"}
 {"kata": "нагрузкой", "frek": 23793, "status": "ada-kandidat"}
 {"kata": "нагрузок", "frek": 23794, "status": "ada-kandidat"}
@@ -23861,7 +23861,7 @@
 {"kata": "выучил", "frek": 24088, "status": "ada-kandidat"}
 {"kata": "вычислений", "frek": 24089, "status": "ada-kandidat"}
 {"kata": "выявил", "frek": 24090, "status": "ada-kandidat"}
-{"kata": "выяснять", "frek": 24091, "status": "ada-kandidat"}
+{"kata": "выяснять", "frek": 24091, "status": "TERVERIFIKASI"}
 {"kata": "гад", "frek": 24092, "status": "TERVERIFIKASI"}
 {"kata": "ганы", "frek": 24093, "status": "kosong"}
 {"kata": "гаража", "frek": 24094, "status": "ada-kandidat"}
@@ -23984,7 +23984,7 @@
 {"kata": "мишени", "frek": 24212, "status": "ada-kandidat"}
 {"kata": "моду", "frek": 24213, "status": "ada-kandidat"}
 {"kata": "молекулярной", "frek": 24214, "status": "kosong"}
-{"kata": "молодежный", "frek": 24215, "status": "ada-kandidat"}
+{"kata": "молодежный", "frek": 24215, "status": "TERVERIFIKASI"}
 {"kata": "молочный", "frek": 24216, "status": "TERVERIFIKASI"}
 {"kata": "наблюдала", "frek": 24217, "status": "ada-kandidat"}
 {"kata": "наборы", "frek": 24218, "status": "ada-kandidat"}
@@ -24118,7 +24118,7 @@
 {"kata": "пустыню", "frek": 24348, "status": "ada-kandidat"}
 {"kata": "радикальных", "frek": 24349, "status": "kosong"}
 {"kata": "радиусе", "frek": 24350, "status": "ada-kandidat"}
-{"kata": "раздавать", "frek": 24351, "status": "ada-kandidat"}
+{"kata": "раздавать", "frek": 24351, "status": "TERVERIFIKASI"}
 {"kata": "раскрывается", "frek": 24352, "status": "ada-kandidat"}
 {"kata": "распространено", "frek": 24353, "status": "kosong"}
 {"kata": "реализацией", "frek": 24354, "status": "ada-kandidat"}
@@ -24188,7 +24188,7 @@
 {"kata": "универсальная", "frek": 24419, "status": "kosong"}
 {"kata": "университетах", "frek": 24420, "status": "ada-kandidat"}
 {"kata": "упоминал", "frek": 24421, "status": "ada-kandidat"}
-{"kata": "усиленно", "frek": 24422, "status": "ada-kandidat"}
+{"kata": "усиленно", "frek": 24422, "status": "TERVERIFIKASI"}
 {"kata": "усилиям", "frek": 24423, "status": "ada-kandidat"}
 {"kata": "уступая", "frek": 24424, "status": "ada-kandidat"}
 {"kata": "учителями", "frek": 24425, "status": "ada-kandidat"}
@@ -24219,14 +24219,14 @@
 {"kata": "японское", "frek": 24450, "status": "kosong"}
 {"kata": "яркого", "frek": 24451, "status": "kosong"}
 {"kata": "абсолютного", "frek": 24452, "status": "ada-kandidat"}
-{"kata": "авиационный", "frek": 24453, "status": "ada-kandidat"}
+{"kata": "авиационный", "frek": 24453, "status": "TERVERIFIKASI"}
 {"kata": "австралию", "frek": 24454, "status": "kosong"}
 {"kata": "агата", "frek": 24455, "status": "ada-kandidat"}
 {"kata": "академиком", "frek": 24456, "status": "ada-kandidat"}
 {"kata": "активизации", "frek": 24457, "status": "ada-kandidat"}
 {"kata": "актуальной", "frek": 24458, "status": "kosong"}
 {"kata": "альтернативных", "frek": 24459, "status": "kosong"}
-{"kata": "амплуа", "frek": 24460, "status": "ada-kandidat"}
+{"kata": "амплуа", "frek": 24460, "status": "TERVERIFIKASI"}
 {"kata": "андреевна", "frek": 24461, "status": "kosong"}
 {"kata": "антонина", "frek": 24462, "status": "ada-kandidat"}
 {"kata": "аренде", "frek": 24463, "status": "ada-kandidat"}
@@ -24404,7 +24404,7 @@
 {"kata": "напиться", "frek": 24637, "status": "ada-kandidat"}
 {"kata": "наследником", "frek": 24638, "status": "ada-kandidat"}
 {"kata": "национализации", "frek": 24639, "status": "ada-kandidat"}
-{"kata": "некого", "frek": 24640, "status": "ada-kandidat"}
+{"kata": "некого", "frek": 24640, "status": "TERVERIFIKASI"}
 {"kata": "неофициально", "frek": 24641, "status": "kosong"}
 {"kata": "неприятное", "frek": 24642, "status": "kosong"}
 {"kata": "неприятные", "frek": 24643, "status": "kosong"}
@@ -24662,7 +24662,7 @@
 {"kata": "баскетболист", "frek": 24897, "status": "TERVERIFIKASI"}
 {"kata": "бегали", "frek": 24898, "status": "ada-kandidat"}
 {"kata": "бейкер", "frek": 24899, "status": "TERVERIFIKASI"}
-{"kata": "беркут", "frek": 24900, "status": "ada-kandidat"}
+{"kata": "беркут", "frek": 24900, "status": "TERVERIFIKASI"}
 {"kata": "берлинской", "frek": 24901, "status": "kosong"}
 {"kata": "бетти", "frek": 24902, "status": "kosong"}
 {"kata": "биографию", "frek": 24903, "status": "ada-kandidat"}
@@ -24766,7 +24766,7 @@
 {"kata": "знанием", "frek": 25004, "status": "ada-kandidat"}
 {"kata": "идеологию", "frek": 25005, "status": "ada-kandidat"}
 {"kata": "идущие", "frek": 25006, "status": "kosong"}
-{"kata": "измерить", "frek": 25007, "status": "ada-kandidat"}
+{"kata": "измерить", "frek": 25007, "status": "TERVERIFIKASI"}
 {"kata": "имения", "frek": 25008, "status": "ada-kandidat"}
 {"kata": "инвентарь", "frek": 25009, "status": "TERVERIFIKASI"}
 {"kata": "инвестиционной", "frek": 25010, "status": "kosong"}
@@ -24792,7 +24792,7 @@
 {"kata": "командировку", "frek": 25030, "status": "ada-kandidat"}
 {"kata": "компонента", "frek": 25031, "status": "ada-kandidat"}
 {"kata": "конечных", "frek": 25032, "status": "kosong"}
-{"kata": "консервы", "frek": 25033, "status": "ada-kandidat"}
+{"kata": "консервы", "frek": 25033, "status": "TERVERIFIKASI"}
 {"kata": "конституционной", "frek": 25034, "status": "kosong"}
 {"kata": "конструктора", "frek": 25035, "status": "ada-kandidat"}
 {"kata": "концами", "frek": 25036, "status": "ada-kandidat"}
@@ -25278,7 +25278,7 @@
 {"kata": "консолидации", "frek": 25527, "status": "ada-kandidat"}
 {"kata": "константинович", "frek": 25528, "status": "kosong"}
 {"kata": "концах", "frek": 25529, "status": "ada-kandidat"}
-{"kata": "коробок", "frek": 25530, "status": "ada-kandidat"}
+{"kata": "коробок", "frek": 25530, "status": "TERVERIFIKASI"}
 {"kata": "крестный", "frek": 25531, "status": "TERVERIFIKASI"}
 {"kata": "кривая", "frek": 25532, "status": "TERVERIFIKASI"}
 {"kata": "кроссовки", "frek": 25533, "status": "TERVERIFIKASI"}
@@ -25527,7 +25527,7 @@
 {"kata": "тарелке", "frek": 25778, "status": "ada-kandidat"}
 {"kata": "телевизоров", "frek": 25779, "status": "ada-kandidat"}
 {"kata": "тенге", "frek": 25780, "status": "TERVERIFIKASI"}
-{"kata": "теннисный", "frek": 25781, "status": "ada-kandidat"}
+{"kata": "теннисный", "frek": 25781, "status": "TERVERIFIKASI"}
 {"kata": "теннису", "frek": 25782, "status": "ada-kandidat"}
 {"kata": "теоремы", "frek": 25783, "status": "ada-kandidat"}
 {"kata": "теплого", "frek": 25784, "status": "kosong"}
@@ -25609,7 +25609,7 @@
 {"kata": "апартаменты", "frek": 25861, "status": "ada-kandidat"}
 {"kata": "апокалипсис", "frek": 25862, "status": "TERVERIFIKASI"}
 {"kata": "аптеки", "frek": 25863, "status": "ada-kandidat"}
-{"kata": "армейский", "frek": 25864, "status": "ada-kandidat"}
+{"kata": "армейский", "frek": 25864, "status": "TERVERIFIKASI"}
 {"kata": "арсения", "frek": 25865, "status": "kosong"}
 {"kata": "арх", "frek": 25866, "status": "kosong"}
 {"kata": "астана", "frek": 25867, "status": "TERVERIFIKASI"}
@@ -25620,7 +25620,7 @@
 {"kata": "баскетбола", "frek": 25872, "status": "ada-kandidat"}
 {"kata": "бегства", "frek": 25873, "status": "ada-kandidat"}
 {"kata": "беременная", "frek": 25874, "status": "TERVERIFIKASI"}
-{"kata": "бесследно", "frek": 25875, "status": "ada-kandidat"}
+{"kata": "бесследно", "frek": 25875, "status": "TERVERIFIKASI"}
 {"kata": "близкое", "frek": 25876, "status": "kosong"}
 {"kata": "бойцам", "frek": 25877, "status": "ada-kandidat"}
 {"kata": "боку", "frek": 25878, "status": "ada-kandidat"}
@@ -25646,7 +25646,7 @@
 {"kata": "виртуальных", "frek": 25898, "status": "kosong"}
 {"kata": "вишневский", "frek": 25899, "status": "ada-kandidat"}
 {"kata": "водоросли", "frek": 25900, "status": "TERVERIFIKASI"}
-{"kata": "водоснабжение", "frek": 25901, "status": "ada-kandidat"}
+{"kata": "водоснабжение", "frek": 25901, "status": "TERVERIFIKASI"}
 {"kata": "водятся", "frek": 25902, "status": "ada-kandidat"}
 {"kata": "возвращалась", "frek": 25903, "status": "ada-kandidat"}
 {"kata": "возвращены", "frek": 25904, "status": "kosong"}
@@ -25881,7 +25881,7 @@
 {"kata": "престижных", "frek": 26137, "status": "kosong"}
 {"kata": "прибалтике", "frek": 26138, "status": "kosong"}
 {"kata": "приближении", "frek": 26139, "status": "ada-kandidat"}
-{"kata": "приват", "frek": 26140, "status": "ada-kandidat"}
+{"kata": "приват", "frek": 26140, "status": "TERVERIFIKASI"}
 {"kata": "приветствовал", "frek": 26141, "status": "ada-kandidat"}
 {"kata": "прививки", "frek": 26142, "status": "ada-kandidat"}
 {"kata": "прикладных", "frek": 26143, "status": "kosong"}
@@ -26046,7 +26046,7 @@
 {"kata": "базирования", "frek": 26302, "status": "ada-kandidat"}
 {"kata": "бдительность", "frek": 26303, "status": "ada-kandidat"}
 {"kata": "бедствий", "frek": 26304, "status": "ada-kandidat"}
-{"kata": "беспрепятственно", "frek": 26305, "status": "ada-kandidat"}
+{"kata": "беспрепятственно", "frek": 26305, "status": "TERVERIFIKASI"}
 {"kata": "бикини", "frek": 26306, "status": "TERVERIFIKASI"}
 {"kata": "благотворительных", "frek": 26307, "status": "kosong"}
 {"kata": "блогеры", "frek": 26308, "status": "ada-kandidat"}
@@ -26104,7 +26104,7 @@
 {"kata": "гуманитарную", "frek": 26363, "status": "kosong"}
 {"kata": "гюго", "frek": 26364, "status": "ada-kandidat"}
 {"kata": "двинулись", "frek": 26365, "status": "ada-kandidat"}
-{"kata": "двоюродный", "frek": 26366, "status": "ada-kandidat"}
+{"kata": "двоюродный", "frek": 26366, "status": "TERVERIFIKASI"}
 {"kata": "дебил", "frek": 26367, "status": "TERVERIFIKASI"}
 {"kata": "дежурство", "frek": 26368, "status": "TERVERIFIKASI"}
 {"kata": "диалоге", "frek": 26369, "status": "ada-kandidat"}
@@ -26115,7 +26115,7 @@
 {"kata": "длительные", "frek": 26374, "status": "kosong"}
 {"kata": "добиваются", "frek": 26375, "status": "ada-kandidat"}
 {"kata": "дождавшись", "frek": 26376, "status": "ada-kandidat"}
-{"kata": "дозвониться", "frek": 26377, "status": "ada-kandidat"}
+{"kata": "дозвониться", "frek": 26377, "status": "TERVERIFIKASI"}
 {"kata": "дозор", "frek": 26378, "status": "TERVERIFIKASI"}
 {"kata": "доле", "frek": 26379, "status": "ada-kandidat"}
 {"kata": "допускают", "frek": 26380, "status": "ada-kandidat"}
@@ -26128,7 +26128,7 @@
 {"kata": "ежедневной", "frek": 26387, "status": "kosong"}
 {"kata": "ежедневные", "frek": 26388, "status": "kosong"}
 {"kata": "елене", "frek": 26389, "status": "kosong"}
-{"kata": "еспч", "frek": 26390, "status": "ada-kandidat"}
+{"kata": "еспч", "frek": 26390, "status": "TERVERIFIKASI"}
 {"kata": "ешьте", "frek": 26391, "status": "ada-kandidat"}
 {"kata": "жалкие", "frek": 26392, "status": "kosong"}
 {"kata": "жанры", "frek": 26393, "status": "ada-kandidat"}
@@ -26280,7 +26280,7 @@
 {"kata": "оснащены", "frek": 26540, "status": "kosong"}
 {"kata": "основанное", "frek": 26541, "status": "kosong"}
 {"kata": "остатками", "frek": 26542, "status": "ada-kandidat"}
-{"kata": "отвезти", "frek": 26543, "status": "ada-kandidat"}
+{"kata": "отвезти", "frek": 26543, "status": "TERVERIFIKASI"}
 {"kata": "отделениях", "frek": 26544, "status": "ada-kandidat"}
 {"kata": "относит", "frek": 26545, "status": "ada-kandidat"}
 {"kata": "оуэн", "frek": 26546, "status": "kosong"}
@@ -26319,7 +26319,7 @@
 {"kata": "подтверждена", "frek": 26579, "status": "kosong"}
 {"kata": "подчас", "frek": 26580, "status": "TERVERIFIKASI"}
 {"kata": "позитивно", "frek": 26581, "status": "ada-kandidat"}
-{"kata": "полдня", "frek": 26582, "status": "ada-kandidat"}
+{"kata": "полдня", "frek": 26582, "status": "TERVERIFIKASI"}
 {"kata": "полость", "frek": 26583, "status": "TERVERIFIKASI"}
 {"kata": "получению", "frek": 26584, "status": "ada-kandidat"}
 {"kata": "полученная", "frek": 26585, "status": "kosong"}
@@ -26327,7 +26327,7 @@
 {"kata": "поляне", "frek": 26587, "status": "ada-kandidat"}
 {"kata": "понятна", "frek": 26589, "status": "ada-kandidat"}
 {"kata": "поприще", "frek": 26590, "status": "TERVERIFIKASI"}
-{"kata": "попрощаться", "frek": 26591, "status": "ada-kandidat"}
+{"kata": "попрощаться", "frek": 26591, "status": "TERVERIFIKASI"}
 {"kata": "популярное", "frek": 26592, "status": "kosong"}
 {"kata": "поразила", "frek": 26593, "status": "ada-kandidat"}
 {"kata": "поручик", "frek": 26594, "status": "TERVERIFIKASI"}
@@ -26342,7 +26342,7 @@
 {"kata": "посылаю", "frek": 26603, "status": "ada-kandidat"}
 {"kata": "посылают", "frek": 26604, "status": "ada-kandidat"}
 {"kata": "поучиться", "frek": 26605, "status": "ada-kandidat"}
-{"kata": "походу", "frek": 26606, "status": "ada-kandidat"}
+{"kata": "походу", "frek": 26606, "status": "TERVERIFIKASI"}
 {"kata": "почтового", "frek": 26607, "status": "kosong"}
 {"kata": "прапорщик", "frek": 26608, "status": "ada-kandidat"}
 {"kata": "превзойти", "frek": 26609, "status": "TERVERIFIKASI"}
@@ -26500,7 +26500,7 @@
 {"kata": "цирке", "frek": 26764, "status": "ada-kandidat"}
 {"kata": "часом", "frek": 26765, "status": "ada-kandidat"}
 {"kata": "частичной", "frek": 26766, "status": "kosong"}
-{"kata": "четыреста", "frek": 26767, "status": "ada-kandidat"}
+{"kata": "четыреста", "frek": 26767, "status": "TERVERIFIKASI"}
 {"kata": "чинить", "frek": 26768, "status": "TERVERIFIKASI"}
 {"kata": "чудовища", "frek": 26769, "status": "ada-kandidat"}
 {"kata": "шкуру", "frek": 26770, "status": "ada-kandidat"}
@@ -26563,7 +26563,7 @@
 {"kata": "василию", "frek": 26827, "status": "kosong"}
 {"kata": "венесуэла", "frek": 26828, "status": "TERVERIFIKASI"}
 {"kata": "взломали", "frek": 26830, "status": "ada-kandidat"}
-{"kata": "видеозапись", "frek": 26831, "status": "ada-kandidat"}
+{"kata": "видеозапись", "frek": 26831, "status": "TERVERIFIKASI"}
 {"kata": "видимой", "frek": 26832, "status": "kosong"}
 {"kata": "виноградова", "frek": 26833, "status": "kosong"}
 {"kata": "вкратце", "frek": 26834, "status": "TERVERIFIKASI"}
@@ -26590,7 +26590,7 @@
 {"kata": "выявлению", "frek": 26855, "status": "ada-kandidat"}
 {"kata": "гамлет", "frek": 26856, "status": "TERVERIFIKASI"}
 {"kata": "гарольд", "frek": 26857, "status": "ada-kandidat"}
-{"kata": "генпрокуратура", "frek": 26858, "status": "ada-kandidat"}
+{"kata": "генпрокуратура", "frek": 26858, "status": "TERVERIFIKASI"}
 {"kata": "геолого", "frek": 26859, "status": "kosong"}
 {"kata": "глухих", "frek": 26860, "status": "ada-kandidat"}
 {"kata": "голд", "frek": 26861, "status": "kosong"}
@@ -26743,7 +26743,7 @@
 {"kata": "новички", "frek": 27010, "status": "ada-kandidat"}
 {"kata": "новорожденного", "frek": 27011, "status": "ada-kandidat"}
 {"kata": "новостной", "frek": 27012, "status": "ada-kandidat"}
-{"kata": "норматив", "frek": 27013, "status": "ada-kandidat"}
+{"kata": "норматив", "frek": 27013, "status": "TERVERIFIKASI"}
 {"kata": "ньютон", "frek": 27014, "status": "TERVERIFIKASI"}
 {"kata": "обладая", "frek": 27015, "status": "ada-kandidat"}
 {"kata": "обрабатывать", "frek": 27016, "status": "TERVERIFIKASI"}
@@ -27009,7 +27009,7 @@
 {"kata": "чище", "frek": 27283, "status": "ada-kandidat"}
 {"kata": "чудесным", "frek": 27284, "status": "kosong"}
 {"kata": "шахтах", "frek": 27285, "status": "ada-kandidat"}
-{"kata": "шепотом", "frek": 27286, "status": "ada-kandidat"}
+{"kata": "шепотом", "frek": 27286, "status": "TERVERIFIKASI"}
 {"kata": "шрифт", "frek": 27287, "status": "TERVERIFIKASI"}
 {"kata": "штатами", "frek": 27288, "status": "ada-kandidat"}
 {"kata": "штрафных", "frek": 27289, "status": "ada-kandidat"}
@@ -27037,7 +27037,7 @@
 {"kata": "африканского", "frek": 27311, "status": "kosong"}
 {"kata": "байден", "frek": 27312, "status": "ada-kandidat"}
 {"kata": "бали", "frek": 27313, "status": "TERVERIFIKASI"}
-{"kata": "барышня", "frek": 27314, "status": "ada-kandidat"}
+{"kata": "барышня", "frek": 27314, "status": "TERVERIFIKASI"}
 {"kata": "безопаснее", "frek": 27315, "status": "kosong"}
 {"kata": "бендер", "frek": 27316, "status": "kosong"}
 {"kata": "бесконечных", "frek": 27317, "status": "kosong"}
@@ -27206,7 +27206,7 @@
 {"kata": "ложное", "frek": 27481, "status": "kosong"}
 {"kata": "ляжет", "frek": 27482, "status": "ada-kandidat"}
 {"kata": "маккартни", "frek": 27483, "status": "kosong"}
-{"kata": "маловато", "frek": 27484, "status": "ada-kandidat"}
+{"kata": "маловато", "frek": 27484, "status": "TERVERIFIKASI"}
 {"kata": "мальцев", "frek": 27485, "status": "ada-kandidat"}
 {"kata": "мара", "frek": 27486, "status": "ada-kandidat"}
 {"kata": "материальный", "frek": 27487, "status": "TERVERIFIKASI"}
@@ -27413,7 +27413,7 @@
 {"kata": "сюрпризом", "frek": 27689, "status": "ada-kandidat"}
 {"kata": "тайге", "frek": 27690, "status": "ada-kandidat"}
 {"kata": "тактические", "frek": 27691, "status": "kosong"}
-{"kata": "таможенный", "frek": 27692, "status": "ada-kandidat"}
+{"kata": "таможенный", "frek": 27692, "status": "TERVERIFIKASI"}
 {"kata": "тараса", "frek": 27693, "status": "kosong"}
 {"kata": "творческим", "frek": 27694, "status": "kosong"}
 {"kata": "творческом", "frek": 27695, "status": "kosong"}
@@ -27436,7 +27436,7 @@
 {"kata": "трибун", "frek": 27713, "status": "ada-kandidat"}
 {"kata": "триполи", "frek": 27714, "status": "TERVERIFIKASI"}
 {"kata": "трусов", "frek": 27715, "status": "ada-kandidat"}
-{"kata": "тюремный", "frek": 27716, "status": "ada-kandidat"}
+{"kata": "тюремный", "frek": 27716, "status": "TERVERIFIKASI"}
 {"kata": "убежала", "frek": 27718, "status": "ada-kandidat"}
 {"kata": "убираться", "frek": 27719, "status": "ada-kandidat"}
 {"kata": "увд", "frek": 27720, "status": "kosong"}
@@ -27577,7 +27577,7 @@
 {"kata": "гороскоп", "frek": 27856, "status": "TERVERIFIKASI"}
 {"kata": "горох", "frek": 27857, "status": "TERVERIFIKASI"}
 {"kata": "господство", "frek": 27858, "status": "TERVERIFIKASI"}
-{"kata": "гостевой", "frek": 27859, "status": "ada-kandidat"}
+{"kata": "гостевой", "frek": 27859, "status": "TERVERIFIKASI"}
 {"kata": "гостиниц", "frek": 27860, "status": "ada-kandidat"}
 {"kata": "грамматики", "frek": 27861, "status": "ada-kandidat"}
 {"kata": "графы", "frek": 27862, "status": "ada-kandidat"}
@@ -799074,6 +799074,7 @@
 {"kata": "почуявши", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "почуяло", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "почуянный", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "почще", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "пошагав", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "пошагавши", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "пошагавший", "frek": 999999, "status": "ada-kandidat"}

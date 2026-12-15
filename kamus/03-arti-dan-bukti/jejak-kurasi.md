@@ -379,3 +379,36 @@ bank 07: 139.239 -> 140.276 baris. Builder: `bangun_kurasi_gelombang_g.py`
 [idempoten, rom = romanisasi_baris, frek = inventaris 05, pola gelombang_f].
 Gerbang: `dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 ->
 bangun_turunan_01` · `alat/uji_tahap7.py` SEMUA HIJAU · `alat/uji_e2e.py` exit 0.
+
+---
+## Kurasi gelombang H [ru · en · th · tl · km — 2026-12-15]
+
++808 baris ke 07 [ru +151 · en +143 · th +180 · tl +127 · km +207; 12
+dilewati-sudah-ada di builder, idempoten: run kedua = 0 baris].
+
+Sumber & ambang [semua diverifikasi satu per satu, >80% keyakinan, MAKNA TUNGGAL]:
+- **ru/en/th/tl/km** = gabungan `hasil/g-kandidat-{english,khmer,russian,
+  tagalog,thai}.tsv` + `hasil/review-{japanese,russian}.json` + `kamus/
+  03-arti-dan-bukti/mesin/padanan-kandidat-{russian,english,thai,tagalog,
+  khmer}-*.jsonl` — kandidat BERGLOSA, top-10k frekuensi, yang belum ada di 07.
+  Glosa = bukti makna; kolom `kand` mesin TIDAK dipakai untuk menurunkan arti.
+- DILEWATI: glosa multi-sense [pakai ";"], infleksi [inflection of · plural of ·
+  comparative/superlative degree of · aspect of · past indicative], patronimik
+  & bentuk afiks [-ерство, -ский], bentuk ejaan/varian [nonstandard spelling ·
+  ellipsis of · short for], nama huruf & kode morse, entri ragu.
+- Contoh: ru забастовка=mogok kerja · себестоимость=harga pokok ·
+  генпрокуратура=kejaksaan agung; en periodic table=tabel periodik ·
+  stem cell=sel punca · Greece=Yunani; th สาธารณสุข=kesehatan masyarakat ·
+  ศาลฎีกา=Mahkamah Agung · นักเตะ=pemain sepak bola; tl talambuhay=biografi ·
+  amihan=angin timur laut; km ទូទឹកកក=kulkas · សណ្ដែកបណ្ដុះ=toge ·
+  អន្ទង់=belut.
+
+Cakupan top-10k [inventaris 05 urut file ∩ 07, nkey, ukur sesudah]:
+ru 46,1% · ja 59,5% · en 10,9% · th 8,8% · tl 7,5% · km 8,6%.
+[Delta vs laporan gelombang G: th 7,0->8,8 · tl 6,3->7,5 · km 7,6->8,6 ·
+en 10,0->10,9 · ru 46,1 tidak berubah · ja 59,5 tidak berubah.]
+
+bank 07: 140.276 -> 141.084 baris. Builder: `bangun_kurasi_gelombang_h.py`
+[idempoten, rom = romanisasi_baris, frek = inventaris 05, pola gelombang_g].
+Gerbang: `dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 ->
+bangun_turunan_01` · `alat/uji_tahap7.py` SEMUA HIJAU · `alat/uji_e2e.py` exit 0.

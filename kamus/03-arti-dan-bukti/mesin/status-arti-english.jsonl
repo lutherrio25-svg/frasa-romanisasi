@@ -422,7 +422,7 @@
 {"kata": "needs", "frek": 406, "status": "ada-kandidat"}
 {"kata": "nice", "frek": 407, "status": "ada-kandidat"}
 {"kata": "playing", "frek": 408, "status": "ada-kandidat"}
-{"kata": "probably", "frek": 409, "status": "ada-kandidat"}
+{"kata": "probably", "frek": 409, "status": "TERVERIFIKASI"}
 {"kata": "saying", "frek": 410, "status": "ada-kandidat"}
 {"kata": "understand", "frek": 411, "status": "TERVERIFIKASI"}
 {"kata": "yeah", "frek": 412, "status": "ada-kandidat"}
@@ -505,7 +505,7 @@
 {"kata": "behind", "frek": 489, "status": "TERVERIFIKASI"}
 {"kata": "building", "frek": 490, "status": "ada-kandidat"}
 {"kata": "easy", "frek": 491, "status": "TERVERIFIKASI"}
-{"kata": "gonna", "frek": 492, "status": "ada-kandidat"}
+{"kata": "gonna", "frek": 492, "status": "TERVERIFIKASI"}
 {"kata": "market", "frek": 493, "status": "TERVERIFIKASI"}
 {"kata": "near", "frek": 494, "status": "TERVERIFIKASI"}
 {"kata": "non", "frek": 495, "status": "ada-kandidat"}
@@ -777,7 +777,7 @@
 {"kata": "science", "frek": 761, "status": "ada-kandidat"}
 {"kata": "trade", "frek": 762, "status": "ada-kandidat"}
 {"kata": "upon", "frek": 763, "status": "kosong"}
-{"kata": "various", "frek": 764, "status": "ada-kandidat"}
+{"kata": "various", "frek": 764, "status": "TERVERIFIKASI"}
 {"kata": "attention", "frek": 765, "status": "ada-kandidat"}
 {"kata": "brother", "frek": 766, "status": "TERVERIFIKASI"}
 {"kata": "cannot", "frek": 767, "status": "ada-kandidat"}
@@ -805,7 +805,7 @@
 {"kata": "complete", "frek": 789, "status": "ada-kandidat"}
 {"kata": "dog", "frek": 790, "status": "TERVERIFIKASI"}
 {"kata": "economic", "frek": 791, "status": "ada-kandidat"}
-{"kata": "hell", "frek": 792, "status": "ada-kandidat"}
+{"kata": "hell", "frek": 792, "status": "TERVERIFIKASI"}
 {"kata": "involved", "frek": 793, "status": "ada-kandidat"}
 {"kata": "itself", "frek": 794, "status": "ada-kandidat"}
 {"kata": "language", "frek": 795, "status": "ada-kandidat"}
@@ -931,7 +931,7 @@
 {"kata": "schools", "frek": 915, "status": "ada-kandidat"}
 {"kata": "sleep", "frek": 916, "status": "TERVERIFIKASI"}
 {"kata": "table", "frek": 917, "status": "TERVERIFIKASI"}
-{"kata": "ten", "frek": 918, "status": "ada-kandidat"}
+{"kata": "ten", "frek": 918, "status": "TERVERIFIKASI"}
 {"kata": "truth", "frek": 919, "status": "ada-kandidat"}
 {"kata": "ball", "frek": 920, "status": "TERVERIFIKASI"}
 {"kata": "box", "frek": 921, "status": "ada-kandidat"}
@@ -946,7 +946,7 @@
 {"kata": "mine", "frek": 930, "status": "kosong"}
 {"kata": "minister", "frek": 931, "status": "TERVERIFIKASI"}
 {"kata": "note", "frek": 932, "status": "ada-kandidat"}
-{"kata": "percent", "frek": 933, "status": "ada-kandidat"}
+{"kata": "percent", "frek": 933, "status": "TERVERIFIKASI"}
 {"kata": "piece", "frek": 934, "status": "TERVERIFIKASI"}
 {"kata": "products", "frek": 935, "status": "ada-kandidat"}
 {"kata": "recent", "frek": 936, "status": "ada-kandidat"}
@@ -1041,7 +1041,7 @@
 {"kata": "campaign", "frek": 1026, "status": "ada-kandidat"}
 {"kata": "certainly", "frek": 1027, "status": "ada-kandidat"}
 {"kata": "completely", "frek": 1028, "status": "TERVERIFIKASI"}
-{"kata": "content", "frek": 1029, "status": "ada-kandidat"}
+{"kata": "content", "frek": 1029, "status": "TERVERIFIKASI"}
 {"kata": "credit", "frek": 1030, "status": "ada-kandidat"}
 {"kata": "cross", "frek": 1031, "status": "ada-kandidat"}
 {"kata": "described", "frek": 1032, "status": "ada-kandidat"}
@@ -1193,7 +1193,7 @@
 {"kata": "france", "frek": 1178, "status": "ada-kandidat"}
 {"kata": "growing", "frek": 1179, "status": "ada-kandidat"}
 {"kata": "hurt", "frek": 1180, "status": "ada-kandidat"}
-{"kata": "image", "frek": 1181, "status": "ada-kandidat"}
+{"kata": "image", "frek": 1181, "status": "TERVERIFIKASI"}
 {"kata": "insurance", "frek": 1182, "status": "ada-kandidat"}
 {"kata": "majority", "frek": 1183, "status": "ada-kandidat"}
 {"kata": "meant", "frek": 1184, "status": "ada-kandidat"}
@@ -1245,7 +1245,7 @@
 {"kata": "lack", "frek": 1230, "status": "ada-kandidat"}
 {"kata": "latest", "frek": 1231, "status": "ada-kandidat"}
 {"kata": "learning", "frek": 1232, "status": "ada-kandidat"}
-{"kata": "multiple", "frek": 1233, "status": "ada-kandidat"}
+{"kata": "multiple", "frek": 1233, "status": "TERVERIFIKASI"}
 {"kata": "older", "frek": 1234, "status": "ada-kandidat"}
 {"kata": "operation", "frek": 1235, "status": "ada-kandidat"}
 {"kata": "organization", "frek": 1236, "status": "ada-kandidat"}
@@ -2074,7 +2074,7 @@
 {"kata": "performed", "frek": 2059, "status": "ada-kandidat"}
 {"kata": "planet", "frek": 2060, "status": "TERVERIFIKASI"}
 {"kata": "relationships", "frek": 2061, "status": "ada-kandidat"}
-{"kata": "restaurant", "frek": 2062, "status": "ada-kandidat"}
+{"kata": "restaurant", "frek": 2062, "status": "TERVERIFIKASI"}
 {"kata": "scotland", "frek": 2063, "status": "ada-kandidat"}
 {"kata": "selected", "frek": 2064, "status": "ada-kandidat"}
 {"kata": "shared", "frek": 2065, "status": "ada-kandidat"}
@@ -2206,7 +2206,7 @@
 {"kata": "leads", "frek": 2191, "status": "ada-kandidat"}
 {"kata": "maintain", "frek": 2192, "status": "ada-kandidat"}
 {"kata": "measure", "frek": 2193, "status": "ada-kandidat"}
-{"kata": "numerous", "frek": 2194, "status": "ada-kandidat"}
+{"kata": "numerous", "frek": 2194, "status": "TERVERIFIKASI"}
 {"kata": "owners", "frek": 2195, "status": "ada-kandidat"}
 {"kata": "posts", "frek": 2196, "status": "ada-kandidat"}
 {"kata": "properties", "frek": 2197, "status": "ada-kandidat"}
@@ -2217,14 +2217,14 @@
 {"kata": "task", "frek": 2202, "status": "ada-kandidat"}
 {"kata": "taxes", "frek": 2203, "status": "ada-kandidat"}
 {"kata": "taylor", "frek": 2204, "status": "ada-kandidat"}
-{"kata": "twenty", "frek": 2205, "status": "ada-kandidat"}
+{"kata": "twenty", "frek": 2205, "status": "TERVERIFIKASI"}
 {"kata": "urban", "frek": 2206, "status": "ada-kandidat"}
 {"kata": "acts", "frek": 2207, "status": "kosong"}
 {"kata": "affected", "frek": 2208, "status": "ada-kandidat"}
 {"kata": "aircraft", "frek": 2209, "status": "ada-kandidat"}
 {"kata": "applications", "frek": 2210, "status": "ada-kandidat"}
 {"kata": "approved", "frek": 2211, "status": "ada-kandidat"}
-{"kata": "approximately", "frek": 2212, "status": "ada-kandidat"}
+{"kata": "approximately", "frek": 2212, "status": "TERVERIFIKASI"}
 {"kata": "argument", "frek": 2213, "status": "ada-kandidat"}
 {"kata": "arrested", "frek": 2214, "status": "ada-kandidat"}
 {"kata": "claimed", "frek": 2215, "status": "ada-kandidat"}
@@ -2355,7 +2355,7 @@
 {"kata": "talked", "frek": 2340, "status": "ada-kandidat"}
 {"kata": "theme", "frek": 2341, "status": "ada-kandidat"}
 {"kata": "thursday", "frek": 2342, "status": "TERVERIFIKASI"}
-{"kata": "tiny", "frek": 2343, "status": "ada-kandidat"}
+{"kata": "tiny", "frek": 2343, "status": "TERVERIFIKASI"}
 {"kata": "typically", "frek": 2344, "status": "ada-kandidat"}
 {"kata": "un", "frek": 2345, "status": "kosong"}
 {"kata": "unfortunately", "frek": 2346, "status": "ada-kandidat"}
@@ -2444,7 +2444,7 @@
 {"kata": "scared", "frek": 2429, "status": "ada-kandidat"}
 {"kata": "scottish", "frek": 2430, "status": "ada-kandidat"}
 {"kata": "shares", "frek": 2431, "status": "ada-kandidat"}
-{"kata": "statistics", "frek": 2432, "status": "ada-kandidat"}
+{"kata": "statistics", "frek": 2432, "status": "TERVERIFIKASI"}
 {"kata": "switch", "frek": 2433, "status": "ada-kandidat"}
 {"kata": "territory", "frek": 2434, "status": "ada-kandidat"}
 {"kata": "threat", "frek": 2435, "status": "ada-kandidat"}
@@ -2454,7 +2454,7 @@
 {"kata": "affect", "frek": 2439, "status": "ada-kandidat"}
 {"kata": "appointed", "frek": 2440, "status": "ada-kandidat"}
 {"kata": "armed", "frek": 2441, "status": "ada-kandidat"}
-{"kata": "aside", "frek": 2442, "status": "ada-kandidat"}
+{"kata": "aside", "frek": 2442, "status": "TERVERIFIKASI"}
 {"kata": "assistance", "frek": 2443, "status": "ada-kandidat"}
 {"kata": "bell", "frek": 2444, "status": "TERVERIFIKASI"}
 {"kata": "blow", "frek": 2445, "status": "TERVERIFIKASI"}
@@ -2496,7 +2496,7 @@
 {"kata": "receiving", "frek": 2481, "status": "ada-kandidat"}
 {"kata": "register", "frek": 2482, "status": "ada-kandidat"}
 {"kata": "resolution", "frek": 2483, "status": "ada-kandidat"}
-{"kata": "rural", "frek": 2484, "status": "ada-kandidat"}
+{"kata": "rural", "frek": 2484, "status": "TERVERIFIKASI"}
 {"kata": "ryan", "frek": 2485, "status": "ada-kandidat"}
 {"kata": "saving", "frek": 2486, "status": "ada-kandidat"}
 {"kata": "sees", "frek": 2487, "status": "ada-kandidat"}
@@ -2618,7 +2618,7 @@
 {"kata": "excuse", "frek": 2603, "status": "ada-kandidat"}
 {"kata": "expert", "frek": 2604, "status": "ada-kandidat"}
 {"kata": "frequently", "frek": 2605, "status": "TERVERIFIKASI"}
-{"kata": "golf", "frek": 2606, "status": "ada-kandidat"}
+{"kata": "golf", "frek": 2606, "status": "TERVERIFIKASI"}
 {"kata": "grace", "frek": 2607, "status": "ada-kandidat"}
 {"kata": "hopefully", "frek": 2608, "status": "ada-kandidat"}
 {"kata": "identify", "frek": 2609, "status": "ada-kandidat"}
@@ -2752,7 +2752,7 @@
 {"kata": "ages", "frek": 2738, "status": "ada-kandidat"}
 {"kata": "anniversary", "frek": 2739, "status": "ada-kandidat"}
 {"kata": "attractive", "frek": 2740, "status": "ada-kandidat"}
-{"kata": "bike", "frek": 2741, "status": "ada-kandidat"}
+{"kata": "bike", "frek": 2741, "status": "TERVERIFIKASI"}
 {"kata": "burn", "frek": 2743, "status": "TERVERIFIKASI"}
 {"kata": "cake", "frek": 2744, "status": "TERVERIFIKASI"}
 {"kata": "causing", "frek": 2745, "status": "ada-kandidat"}
@@ -2784,7 +2784,7 @@
 {"kata": "protein", "frek": 2771, "status": "ada-kandidat"}
 {"kata": "puts", "frek": 2772, "status": "ada-kandidat"}
 {"kata": "raw", "frek": 2773, "status": "ada-kandidat"}
-{"kata": "reform", "frek": 2774, "status": "ada-kandidat"}
+{"kata": "reform", "frek": 2774, "status": "TERVERIFIKASI"}
 {"kata": "regions", "frek": 2775, "status": "ada-kandidat"}
 {"kata": "represented", "frek": 2776, "status": "kosong"}
 {"kata": "respond", "frek": 2777, "status": "ada-kandidat"}
@@ -2917,7 +2917,7 @@
 {"kata": "dancing", "frek": 2904, "status": "ada-kandidat"}
 {"kata": "document", "frek": 2905, "status": "ada-kandidat"}
 {"kata": "eggs", "frek": 2906, "status": "ada-kandidat"}
-{"kata": "employee", "frek": 2907, "status": "ada-kandidat"}
+{"kata": "employee", "frek": 2907, "status": "TERVERIFIKASI"}
 {"kata": "en", "frek": 2908, "status": "ada-kandidat"}
 {"kata": "engineer", "frek": 2909, "status": "TERVERIFIKASI"}
 {"kata": "equivalent", "frek": 2910, "status": "ada-kandidat"}
@@ -2938,7 +2938,7 @@
 {"kata": "marked", "frek": 2925, "status": "ada-kandidat"}
 {"kata": "memories", "frek": 2926, "status": "ada-kandidat"}
 {"kata": "miller", "frek": 2927, "status": "ada-kandidat"}
-{"kata": "monthly", "frek": 2928, "status": "ada-kandidat"}
+{"kata": "monthly", "frek": 2928, "status": "TERVERIFIKASI"}
 {"kata": "mountains", "frek": 2929, "status": "ada-kandidat"}
 {"kata": "neighborhood", "frek": 2930, "status": "ada-kandidat"}
 {"kata": "operate", "frek": 2931, "status": "ada-kandidat"}
@@ -3041,7 +3041,7 @@
 {"kata": "latin", "frek": 3028, "status": "ada-kandidat"}
 {"kata": "lewis", "frek": 3029, "status": "ada-kandidat"}
 {"kata": "meal", "frek": 3030, "status": "ada-kandidat"}
-{"kata": "meanwhile", "frek": 3031, "status": "ada-kandidat"}
+{"kata": "meanwhile", "frek": 3031, "status": "TERVERIFIKASI"}
 {"kata": "meetings", "frek": 3032, "status": "ada-kandidat"}
 {"kata": "naturally", "frek": 3033, "status": "ada-kandidat"}
 {"kata": "necessarily", "frek": 3034, "status": "ada-kandidat"}
@@ -3065,7 +3065,7 @@
 {"kata": "sessions", "frek": 3052, "status": "ada-kandidat"}
 {"kata": "sharp", "frek": 3053, "status": "TERVERIFIKASI"}
 {"kata": "simon", "frek": 3054, "status": "ada-kandidat"}
-{"kata": "soccer", "frek": 3055, "status": "ada-kandidat"}
+{"kata": "soccer", "frek": 3055, "status": "TERVERIFIKASI"}
 {"kata": "stable", "frek": 3056, "status": "ada-kandidat"}
 {"kata": "structures", "frek": 3057, "status": "ada-kandidat"}
 {"kata": "supplies", "frek": 3058, "status": "ada-kandidat"}
@@ -3074,7 +3074,7 @@
 {"kata": "tested", "frek": 3061, "status": "ada-kandidat"}
 {"kata": "trick", "frek": 3062, "status": "ada-kandidat"}
 {"kata": "attended", "frek": 3063, "status": "ada-kandidat"}
-{"kata": "audio", "frek": 3064, "status": "ada-kandidat"}
+{"kata": "audio", "frek": 3064, "status": "TERVERIFIKASI"}
 {"kata": "bone", "frek": 3065, "status": "TERVERIFIKASI"}
 {"kata": "brian", "frek": 3066, "status": "ada-kandidat"}
 {"kata": "bullshit", "frek": 3067, "status": "ada-kandidat"}
@@ -3118,7 +3118,7 @@
 {"kata": "province", "frek": 3105, "status": "ada-kandidat"}
 {"kata": "purchased", "frek": 3106, "status": "ada-kandidat"}
 {"kata": "recognition", "frek": 3107, "status": "ada-kandidat"}
-{"kata": "reputation", "frek": 3108, "status": "ada-kandidat"}
+{"kata": "reputation", "frek": 3108, "status": "TERVERIFIKASI"}
 {"kata": "rolling", "frek": 3109, "status": "ada-kandidat"}
 {"kata": "shortly", "frek": 3110, "status": "ada-kandidat"}
 {"kata": "situations", "frek": 3111, "status": "ada-kandidat"}
@@ -3195,7 +3195,7 @@
 {"kata": "wash", "frek": 3182, "status": "TERVERIFIKASI"}
 {"kata": "acid", "frek": 3183, "status": "ada-kandidat"}
 {"kata": "actress", "frek": 3184, "status": "ada-kandidat"}
-{"kata": "administrative", "frek": 3185, "status": "ada-kandidat"}
+{"kata": "administrative", "frek": 3185, "status": "TERVERIFIKASI"}
 {"kata": "alan", "frek": 3186, "status": "kosong"}
 {"kata": "alongside", "frek": 3187, "status": "kosong"}
 {"kata": "angel", "frek": 3188, "status": "ada-kandidat"}
@@ -3264,7 +3264,7 @@
 {"kata": "tracks", "frek": 3251, "status": "ada-kandidat"}
 {"kata": "trail", "frek": 3252, "status": "ada-kandidat"}
 {"kata": "uncle", "frek": 3253, "status": "TERVERIFIKASI"}
-{"kata": "unusual", "frek": 3254, "status": "ada-kandidat"}
+{"kata": "unusual", "frek": 3254, "status": "TERVERIFIKASI"}
 {"kata": "waters", "frek": 3255, "status": "ada-kandidat"}
 {"kata": "woods", "frek": 3256, "status": "ada-kandidat"}
 {"kata": "yo", "frek": 3257, "status": "ada-kandidat"}
@@ -3322,7 +3322,7 @@
 {"kata": "thread", "frek": 3309, "status": "TERVERIFIKASI"}
 {"kata": "victoria", "frek": 3310, "status": "ada-kandidat"}
 {"kata": "visiting", "frek": 3311, "status": "ada-kandidat"}
-{"kata": "wage", "frek": 3312, "status": "ada-kandidat"}
+{"kata": "wage", "frek": 3312, "status": "TERVERIFIKASI"}
 {"kata": "we'd", "frek": 3313, "status": "kosong"}
 {"kata": "wings", "frek": 3314, "status": "ada-kandidat"}
 {"kata": "andy", "frek": 3315, "status": "ada-kandidat"}
@@ -3351,7 +3351,7 @@
 {"kata": "farmers", "frek": 3338, "status": "ada-kandidat"}
 {"kata": "fbi", "frek": 3339, "status": "ada-kandidat"}
 {"kata": "grounds", "frek": 3340, "status": "ada-kandidat"}
-{"kata": "gym", "frek": 3341, "status": "ada-kandidat"}
+{"kata": "gym", "frek": 3341, "status": "TERVERIFIKASI"}
 {"kata": "helpful", "frek": 3342, "status": "ada-kandidat"}
 {"kata": "horror", "frek": 3343, "status": "ada-kandidat"}
 {"kata": "iphone", "frek": 3344, "status": "ada-kandidat"}
@@ -3377,7 +3377,7 @@
 {"kata": "speaks", "frek": 3364, "status": "ada-kandidat"}
 {"kata": "stages", "frek": 3365, "status": "ada-kandidat"}
 {"kata": "strategic", "frek": 3366, "status": "ada-kandidat"}
-{"kata": "swimming", "frek": 3367, "status": "ada-kandidat"}
+{"kata": "swimming", "frek": 3367, "status": "TERVERIFIKASI"}
 {"kata": "welfare", "frek": 3368, "status": "ada-kandidat"}
 {"kata": "winners", "frek": 3369, "status": "ada-kandidat"}
 {"kata": "wire", "frek": 3370, "status": "ada-kandidat"}
@@ -3404,7 +3404,7 @@
 {"kata": "dressed", "frek": 3391, "status": "ada-kandidat"}
 {"kata": "economics", "frek": 3392, "status": "ada-kandidat"}
 {"kata": "efficient", "frek": 3393, "status": "ada-kandidat"}
-{"kata": "electrical", "frek": 3394, "status": "ada-kandidat"}
+{"kata": "electrical", "frek": 3394, "status": "TERVERIFIKASI"}
 {"kata": "employed", "frek": 3395, "status": "kosong"}
 {"kata": "enjoying", "frek": 3396, "status": "ada-kandidat"}
 {"kata": "entering", "frek": 3397, "status": "ada-kandidat"}
@@ -3645,8 +3645,8 @@
 {"kata": "subsequent", "frek": 3632, "status": "ada-kandidat"}
 {"kata": "towns", "frek": 3633, "status": "ada-kandidat"}
 {"kata": "translation", "frek": 3634, "status": "ada-kandidat"}
-{"kata": "visible", "frek": 3635, "status": "ada-kandidat"}
-{"kata": "yep", "frek": 3636, "status": "ada-kandidat"}
+{"kata": "visible", "frek": 3635, "status": "TERVERIFIKASI"}
+{"kata": "yep", "frek": 3636, "status": "TERVERIFIKASI"}
 {"kata": "adds", "frek": 3637, "status": "ada-kandidat"}
 {"kata": "allen", "frek": 3638, "status": "ada-kandidat"}
 {"kata": "amendment", "frek": 3639, "status": "ada-kandidat"}
@@ -3673,7 +3673,7 @@
 {"kata": "gifts", "frek": 3660, "status": "ada-kandidat"}
 {"kata": "grass", "frek": 3661, "status": "TERVERIFIKASI"}
 {"kata": "hence", "frek": 3662, "status": "ada-kandidat"}
-{"kata": "increasingly", "frek": 3663, "status": "ada-kandidat"}
+{"kata": "increasingly", "frek": 3663, "status": "TERVERIFIKASI"}
 {"kata": "incredibly", "frek": 3664, "status": "ada-kandidat"}
 {"kata": "iv", "frek": 3665, "status": "ada-kandidat"}
 {"kata": "jay", "frek": 3666, "status": "ada-kandidat"}
@@ -3703,12 +3703,12 @@
 {"kata": "subjects", "frek": 3690, "status": "ada-kandidat"}
 {"kata": "sucks", "frek": 3691, "status": "ada-kandidat"}
 {"kata": "suitable", "frek": 3692, "status": "ada-kandidat"}
-{"kata": "thirty", "frek": 3693, "status": "ada-kandidat"}
+{"kata": "thirty", "frek": 3693, "status": "TERVERIFIKASI"}
 {"kata": "valid", "frek": 3694, "status": "ada-kandidat"}
 {"kata": "vital", "frek": 3695, "status": "ada-kandidat"}
 {"kata": "whilst", "frek": 3696, "status": "ada-kandidat"}
 {"kata": "year's", "frek": 3697, "status": "kosong"}
-{"kata": "agriculture", "frek": 3698, "status": "ada-kandidat"}
+{"kata": "agriculture", "frek": 3698, "status": "TERVERIFIKASI"}
 {"kata": "alleged", "frek": 3699, "status": "ada-kandidat"}
 {"kata": "anna", "frek": 3700, "status": "ada-kandidat"}
 {"kata": "atlanta", "frek": 3701, "status": "ada-kandidat"}
@@ -3896,7 +3896,7 @@
 {"kata": "terrorist", "frek": 3883, "status": "ada-kandidat"}
 {"kata": "theater", "frek": 3884, "status": "ada-kandidat"}
 {"kata": "ties", "frek": 3885, "status": "ada-kandidat"}
-{"kata": "twelve", "frek": 3886, "status": "ada-kandidat"}
+{"kata": "twelve", "frek": 3886, "status": "TERVERIFIKASI"}
 {"kata": "versions", "frek": 3887, "status": "ada-kandidat"}
 {"kata": "virgin", "frek": 3888, "status": "ada-kandidat"}
 {"kata": "voices", "frek": 3889, "status": "ada-kandidat"}
@@ -3914,7 +3914,7 @@
 {"kata": "bull", "frek": 3901, "status": "ada-kandidat"}
 {"kata": "cameras", "frek": 3902, "status": "ada-kandidat"}
 {"kata": "commonwealth", "frek": 3903, "status": "ada-kandidat"}
-{"kata": "contribute", "frek": 3904, "status": "ada-kandidat"}
+{"kata": "contribute", "frek": 3904, "status": "TERVERIFIKASI"}
 {"kata": "contribution", "frek": 3905, "status": "ada-kandidat"}
 {"kata": "contributions", "frek": 3906, "status": "ada-kandidat"}
 {"kata": "couples", "frek": 3907, "status": "ada-kandidat"}
@@ -4118,7 +4118,7 @@
 {"kata": "bite", "frek": 4105, "status": "TERVERIFIKASI"}
 {"kata": "blocked", "frek": 4106, "status": "ada-kandidat"}
 {"kata": "boards", "frek": 4107, "status": "ada-kandidat"}
-{"kata": "burned", "frek": 4108, "status": "ada-kandidat"}
+{"kata": "burned", "frek": 4108, "status": "TERVERIFIKASI"}
 {"kata": "categories", "frek": 4109, "status": "ada-kandidat"}
 {"kata": "checks", "frek": 4110, "status": "ada-kandidat"}
 {"kata": "chip", "frek": 4111, "status": "ada-kandidat"}
@@ -4159,7 +4159,7 @@
 {"kata": "mouse", "frek": 4146, "status": "TERVERIFIKASI"}
 {"kata": "oscar", "frek": 4147, "status": "ada-kandidat"}
 {"kata": "packed", "frek": 4148, "status": "ada-kandidat"}
-{"kata": "piano", "frek": 4149, "status": "ada-kandidat"}
+{"kata": "piano", "frek": 4149, "status": "TERVERIFIKASI"}
 {"kata": "praise", "frek": 4150, "status": "ada-kandidat"}
 {"kata": "presentation", "frek": 4151, "status": "ada-kandidat"}
 {"kata": "psychology", "frek": 4152, "status": "ada-kandidat"}
@@ -4169,7 +4169,7 @@
 {"kata": "ruin", "frek": 4156, "status": "ada-kandidat"}
 {"kata": "saudi", "frek": 4157, "status": "kosong"}
 {"kata": "sean", "frek": 4158, "status": "kosong"}
-{"kata": "sec", "frek": 4159, "status": "ada-kandidat"}
+{"kata": "sec", "frek": 4159, "status": "TERVERIFIKASI"}
 {"kata": "secrets", "frek": 4160, "status": "ada-kandidat"}
 {"kata": "slave", "frek": 4161, "status": "TERVERIFIKASI"}
 {"kata": "stability", "frek": 4162, "status": "ada-kandidat"}
@@ -4212,7 +4212,7 @@
 {"kata": "hurts", "frek": 4199, "status": "ada-kandidat"}
 {"kata": "intellectual", "frek": 4200, "status": "ada-kandidat"}
 {"kata": "invite", "frek": 4201, "status": "ada-kandidat"}
-{"kata": "involvement", "frek": 4202, "status": "ada-kandidat"}
+{"kata": "involvement", "frek": 4202, "status": "TERVERIFIKASI"}
 {"kata": "kentucky", "frek": 4203, "status": "ada-kandidat"}
 {"kata": "madrid", "frek": 4204, "status": "ada-kandidat"}
 {"kata": "mi", "frek": 4205, "status": "ada-kandidat"}
@@ -4223,7 +4223,7 @@
 {"kata": "phrase", "frek": 4210, "status": "ada-kandidat"}
 {"kata": "physically", "frek": 4211, "status": "ada-kandidat"}
 {"kata": "protecting", "frek": 4212, "status": "ada-kandidat"}
-{"kata": "racial", "frek": 4213, "status": "ada-kandidat"}
+{"kata": "racial", "frek": 4213, "status": "TERVERIFIKASI"}
 {"kata": "rated", "frek": 4214, "status": "ada-kandidat"}
 {"kata": "regime", "frek": 4215, "status": "ada-kandidat"}
 {"kata": "rivers", "frek": 4216, "status": "ada-kandidat"}
@@ -4231,7 +4231,7 @@
 {"kata": "ruled", "frek": 4218, "status": "ada-kandidat"}
 {"kata": "sa", "frek": 4219, "status": "kosong"}
 {"kata": "sauce", "frek": 4220, "status": "ada-kandidat"}
-{"kata": "seal", "frek": 4221, "status": "ada-kandidat"}
+{"kata": "seal", "frek": 4221, "status": "TERVERIFIKASI"}
 {"kata": "separated", "frek": 4222, "status": "ada-kandidat"}
 {"kata": "shield", "frek": 4223, "status": "ada-kandidat"}
 {"kata": "similarly", "frek": 4224, "status": "ada-kandidat"}
@@ -4274,7 +4274,7 @@
 {"kata": "estimate", "frek": 4263, "status": "ada-kandidat"}
 {"kata": "execution", "frek": 4264, "status": "ada-kandidat"}
 {"kata": "existed", "frek": 4265, "status": "ada-kandidat"}
-{"kata": "fifty", "frek": 4266, "status": "ada-kandidat"}
+{"kata": "fifty", "frek": 4266, "status": "TERVERIFIKASI"}
 {"kata": "followers", "frek": 4267, "status": "ada-kandidat"}
 {"kata": "fool", "frek": 4268, "status": "ada-kandidat"}
 {"kata": "framework", "frek": 4269, "status": "ada-kandidat"}
@@ -4348,7 +4348,7 @@
 {"kata": "galaxy", "frek": 4337, "status": "ada-kandidat"}
 {"kata": "globe", "frek": 4338, "status": "ada-kandidat"}
 {"kata": "grades", "frek": 4339, "status": "ada-kandidat"}
-{"kata": "greece", "frek": 4340, "status": "ada-kandidat"}
+{"kata": "greece", "frek": 4340, "status": "TERVERIFIKASI"}
 {"kata": "gulf", "frek": 4341, "status": "ada-kandidat"}
 {"kata": "highlights", "frek": 4342, "status": "ada-kandidat"}
 {"kata": "hoped", "frek": 4343, "status": "ada-kandidat"}
@@ -4369,7 +4369,7 @@
 {"kata": "odds", "frek": 4358, "status": "ada-kandidat"}
 {"kata": "peaceful", "frek": 4359, "status": "ada-kandidat"}
 {"kata": "philip", "frek": 4360, "status": "ada-kandidat"}
-{"kata": "photographer", "frek": 4361, "status": "ada-kandidat"}
+{"kata": "photographer", "frek": 4361, "status": "TERVERIFIKASI"}
 {"kata": "pin", "frek": 4362, "status": "ada-kandidat"}
 {"kata": "prevention", "frek": 4363, "status": "ada-kandidat"}
 {"kata": "printing", "frek": 4364, "status": "ada-kandidat"}
@@ -4379,7 +4379,7 @@
 {"kata": "repeated", "frek": 4368, "status": "ada-kandidat"}
 {"kata": "replied", "frek": 4369, "status": "ada-kandidat"}
 {"kata": "requests", "frek": 4370, "status": "ada-kandidat"}
-{"kata": "revenge", "frek": 4371, "status": "ada-kandidat"}
+{"kata": "revenge", "frek": 4371, "status": "TERVERIFIKASI"}
 {"kata": "satisfied", "frek": 4372, "status": "ada-kandidat"}
 {"kata": "seeds", "frek": 4373, "status": "ada-kandidat"}
 {"kata": "signals", "frek": 4374, "status": "ada-kandidat"}
@@ -4503,7 +4503,7 @@
 {"kata": "intervention", "frek": 4492, "status": "ada-kandidat"}
 {"kata": "jerry", "frek": 4493, "status": "ada-kandidat"}
 {"kata": "lover", "frek": 4494, "status": "ada-kandidat"}
-{"kata": "mainstream", "frek": 4495, "status": "ada-kandidat"}
+{"kata": "mainstream", "frek": 4495, "status": "TERVERIFIKASI"}
 {"kata": "menu", "frek": 4496, "status": "ada-kandidat"}
 {"kata": "missouri", "frek": 4497, "status": "ada-kandidat"}
 {"kata": "mounted", "frek": 4498, "status": "kosong"}
@@ -4627,11 +4627,11 @@
 {"kata": "artificial", "frek": 4616, "status": "ada-kandidat"}
 {"kata": "belongs", "frek": 4617, "status": "ada-kandidat"}
 {"kata": "beneath", "frek": 4618, "status": "ada-kandidat"}
-{"kata": "bitcoin", "frek": 4619, "status": "ada-kandidat"}
+{"kata": "bitcoin", "frek": 4619, "status": "TERVERIFIKASI"}
 {"kata": "bullet", "frek": 4620, "status": "ada-kandidat"}
 {"kata": "burns", "frek": 4621, "status": "ada-kandidat"}
 {"kata": "carl", "frek": 4622, "status": "ada-kandidat"}
-{"kata": "celebrated", "frek": 4623, "status": "ada-kandidat"}
+{"kata": "celebrated", "frek": 4623, "status": "TERVERIFIKASI"}
 {"kata": "consistently", "frek": 4624, "status": "ada-kandidat"}
 {"kata": "conversion", "frek": 4625, "status": "ada-kandidat"}
 {"kata": "copyright", "frek": 4626, "status": "ada-kandidat"}
@@ -4732,7 +4732,7 @@
 {"kata": "controversial", "frek": 4721, "status": "ada-kandidat"}
 {"kata": "denver", "frek": 4722, "status": "ada-kandidat"}
 {"kata": "describing", "frek": 4723, "status": "ada-kandidat"}
-{"kata": "differently", "frek": 4724, "status": "ada-kandidat"}
+{"kata": "differently", "frek": 4724, "status": "TERVERIFIKASI"}
 {"kata": "directions", "frek": 4725, "status": "ada-kandidat"}
 {"kata": "discipline", "frek": 4726, "status": "ada-kandidat"}
 {"kata": "discussing", "frek": 4727, "status": "ada-kandidat"}
@@ -4754,7 +4754,7 @@
 {"kata": "invasion", "frek": 4743, "status": "ada-kandidat"}
 {"kata": "jacob", "frek": 4744, "status": "ada-kandidat"}
 {"kata": "jumping", "frek": 4745, "status": "ada-kandidat"}
-{"kata": "laptop", "frek": 4746, "status": "ada-kandidat"}
+{"kata": "laptop", "frek": 4746, "status": "TERVERIFIKASI"}
 {"kata": "legendary", "frek": 4747, "status": "ada-kandidat"}
 {"kata": "leo", "frek": 4748, "status": "ada-kandidat"}
 {"kata": "maker", "frek": 4749, "status": "ada-kandidat"}
@@ -4764,9 +4764,9 @@
 {"kata": "outdoor", "frek": 4753, "status": "ada-kandidat"}
 {"kata": "palm", "frek": 4754, "status": "ada-kandidat"}
 {"kata": "parker", "frek": 4755, "status": "ada-kandidat"}
-{"kata": "photograph", "frek": 4756, "status": "ada-kandidat"}
+{"kata": "photograph", "frek": 4756, "status": "TERVERIFIKASI"}
 {"kata": "pole", "frek": 4757, "status": "ada-kandidat"}
-{"kata": "pub", "frek": 4758, "status": "ada-kandidat"}
+{"kata": "pub", "frek": 4758, "status": "TERVERIFIKASI"}
 {"kata": "quarters", "frek": 4759, "status": "ada-kandidat"}
 {"kata": "queensland", "frek": 4760, "status": "ada-kandidat"}
 {"kata": "rangers", "frek": 4761, "status": "ada-kandidat"}
@@ -4793,7 +4793,7 @@
 {"kata": "tasks", "frek": 4782, "status": "ada-kandidat"}
 {"kata": "trips", "frek": 4783, "status": "ada-kandidat"}
 {"kata": "ultra", "frek": 4784, "status": "ada-kandidat"}
-{"kata": "unexpected", "frek": 4785, "status": "ada-kandidat"}
+{"kata": "unexpected", "frek": 4785, "status": "TERVERIFIKASI"}
 {"kata": "usage", "frek": 4786, "status": "ada-kandidat"}
 {"kata": "utah", "frek": 4787, "status": "ada-kandidat"}
 {"kata": "worlds", "frek": 4788, "status": "ada-kandidat"}
@@ -4827,14 +4827,14 @@
 {"kata": "developments", "frek": 4816, "status": "ada-kandidat"}
 {"kata": "dig", "frek": 4817, "status": "TERVERIFIKASI"}
 {"kata": "eagles", "frek": 4818, "status": "ada-kandidat"}
-{"kata": "employer", "frek": 4819, "status": "ada-kandidat"}
+{"kata": "employer", "frek": 4819, "status": "TERVERIFIKASI"}
 {"kata": "evans", "frek": 4820, "status": "ada-kandidat"}
 {"kata": "explosion", "frek": 4821, "status": "ada-kandidat"}
 {"kata": "fever", "frek": 4822, "status": "TERVERIFIKASI"}
 {"kata": "fluid", "frek": 4823, "status": "ada-kandidat"}
 {"kata": "folk", "frek": 4824, "status": "ada-kandidat"}
 {"kata": "generate", "frek": 4825, "status": "ada-kandidat"}
-{"kata": "gop", "frek": 4826, "status": "ada-kandidat"}
+{"kata": "gop", "frek": 4826, "status": "TERVERIFIKASI"}
 {"kata": "handsome", "frek": 4827, "status": "ada-kandidat"}
 {"kata": "ho", "frek": 4828, "status": "ada-kandidat"}
 {"kata": "holidays", "frek": 4829, "status": "ada-kandidat"}
@@ -4903,7 +4903,7 @@
 {"kata": "collections", "frek": 4892, "status": "ada-kandidat"}
 {"kata": "continuous", "frek": 4893, "status": "ada-kandidat"}
 {"kata": "converted", "frek": 4894, "status": "ada-kandidat"}
-{"kata": "correctly", "frek": 4895, "status": "ada-kandidat"}
+{"kata": "correctly", "frek": 4895, "status": "TERVERIFIKASI"}
 {"kata": "creator", "frek": 4896, "status": "ada-kandidat"}
 {"kata": "creatures", "frek": 4897, "status": "ada-kandidat"}
 {"kata": "criteria", "frek": 4898, "status": "ada-kandidat"}
@@ -4945,7 +4945,7 @@
 {"kata": "lied", "frek": 4934, "status": "ada-kandidat"}
 {"kata": "listened", "frek": 4935, "status": "ada-kandidat"}
 {"kata": "males", "frek": 4936, "status": "ada-kandidat"}
-{"kata": "manufacturer", "frek": 4937, "status": "ada-kandidat"}
+{"kata": "manufacturer", "frek": 4937, "status": "TERVERIFIKASI"}
 {"kata": "meters", "frek": 4938, "status": "ada-kandidat"}
 {"kata": "nail", "frek": 4939, "status": "TERVERIFIKASI"}
 {"kata": "nasa", "frek": 4940, "status": "ada-kandidat"}
@@ -4960,10 +4960,10 @@
 {"kata": "poet", "frek": 4949, "status": "ada-kandidat"}
 {"kata": "quoted", "frek": 4950, "status": "ada-kandidat"}
 {"kata": "relating", "frek": 4951, "status": "ada-kandidat"}
-{"kata": "repeatedly", "frek": 4952, "status": "ada-kandidat"}
+{"kata": "repeatedly", "frek": 4952, "status": "TERVERIFIKASI"}
 {"kata": "robinson", "frek": 4953, "status": "ada-kandidat"}
 {"kata": "rolled", "frek": 4954, "status": "ada-kandidat"}
-{"kata": "scientist", "frek": 4955, "status": "ada-kandidat"}
+{"kata": "scientist", "frek": 4955, "status": "TERVERIFIKASI"}
 {"kata": "sink", "frek": 4956, "status": "ada-kandidat"}
 {"kata": "skip", "frek": 4957, "status": "ada-kandidat"}
 {"kata": "slavery", "frek": 4958, "status": "ada-kandidat"}
@@ -4971,7 +4971,7 @@
 {"kata": "sorts", "frek": 4960, "status": "ada-kandidat"}
 {"kata": "souls", "frek": 4961, "status": "ada-kandidat"}
 {"kata": "stole", "frek": 4962, "status": "ada-kandidat"}
-{"kata": "swedish", "frek": 4963, "status": "ada-kandidat"}
+{"kata": "swedish", "frek": 4963, "status": "TERVERIFIKASI"}
 {"kata": "swim", "frek": 4964, "status": "TERVERIFIKASI"}
 {"kata": "swiss", "frek": 4965, "status": "ada-kandidat"}
 {"kata": "tennessee", "frek": 4966, "status": "ada-kandidat"}
@@ -4989,7 +4989,7 @@
 {"kata": "bored", "frek": 4978, "status": "ada-kandidat"}
 {"kata": "bronze", "frek": 4979, "status": "ada-kandidat"}
 {"kata": "bug", "frek": 4980, "status": "ada-kandidat"}
-{"kata": "caring", "frek": 4981, "status": "ada-kandidat"}
+{"kata": "caring", "frek": 4981, "status": "TERVERIFIKASI"}
 {"kata": "catching", "frek": 4982, "status": "ada-kandidat"}
 {"kata": "cave", "frek": 4983, "status": "TERVERIFIKASI"}
 {"kata": "cheating", "frek": 4984, "status": "ada-kandidat"}
@@ -5012,7 +5012,7 @@
 {"kata": "experiments", "frek": 5001, "status": "ada-kandidat"}
 {"kata": "fa", "frek": 5002, "status": "ada-kandidat"}
 {"kata": "flip", "frek": 5004, "status": "ada-kandidat"}
-{"kata": "forty", "frek": 5005, "status": "ada-kandidat"}
+{"kata": "forty", "frek": 5005, "status": "TERVERIFIKASI"}
 {"kata": "generous", "frek": 5006, "status": "TERVERIFIKASI"}
 {"kata": "germans", "frek": 5007, "status": "ada-kandidat"}
 {"kata": "hated", "frek": 5008, "status": "kosong"}
@@ -5065,7 +5065,7 @@
 {"kata": "alaska", "frek": 5055, "status": "ada-kandidat"}
 {"kata": "albums", "frek": 5056, "status": "ada-kandidat"}
 {"kata": "america's", "frek": 5057, "status": "kosong"}
-{"kata": "anytime", "frek": 5058, "status": "ada-kandidat"}
+{"kata": "anytime", "frek": 5058, "status": "TERVERIFIKASI"}
 {"kata": "bacteria", "frek": 5059, "status": "ada-kandidat"}
 {"kata": "beings", "frek": 5060, "status": "ada-kandidat"}
 {"kata": "beside", "frek": 5061, "status": "ada-kandidat"}
@@ -5119,7 +5119,7 @@
 {"kata": "nightmare", "frek": 5109, "status": "ada-kandidat"}
 {"kata": "operators", "frek": 5110, "status": "ada-kandidat"}
 {"kata": "overnight", "frek": 5111, "status": "ada-kandidat"}
-{"kata": "partially", "frek": 5112, "status": "ada-kandidat"}
+{"kata": "partially", "frek": 5112, "status": "TERVERIFIKASI"}
 {"kata": "participating", "frek": 5113, "status": "ada-kandidat"}
 {"kata": "pie", "frek": 5114, "status": "ada-kandidat"}
 {"kata": "platforms", "frek": 5115, "status": "ada-kandidat"}
@@ -5249,7 +5249,7 @@
 {"kata": "ukrainian", "frek": 5239, "status": "ada-kandidat"}
 {"kata": "unnecessary", "frek": 5240, "status": "ada-kandidat"}
 {"kata": "verse", "frek": 5241, "status": "ada-kandidat"}
-{"kata": "victor", "frek": 5242, "status": "ada-kandidat"}
+{"kata": "victor", "frek": 5242, "status": "TERVERIFIKASI"}
 {"kata": "vintage", "frek": 5243, "status": "ada-kandidat"}
 {"kata": "warned", "frek": 5244, "status": "ada-kandidat"}
 {"kata": "watson", "frek": 5245, "status": "ada-kandidat"}
@@ -5264,7 +5264,7 @@
 {"kata": "aviation", "frek": 5254, "status": "ada-kandidat"}
 {"kata": "barrel", "frek": 5255, "status": "ada-kandidat"}
 {"kata": "beds", "frek": 5256, "status": "ada-kandidat"}
-{"kata": "beloved", "frek": 5257, "status": "ada-kandidat"}
+{"kata": "beloved", "frek": 5257, "status": "TERVERIFIKASI"}
 {"kata": "bless", "frek": 5258, "status": "ada-kandidat"}
 {"kata": "boxing", "frek": 5259, "status": "ada-kandidat"}
 {"kata": "celebrating", "frek": 5260, "status": "ada-kandidat"}
@@ -5273,7 +5273,7 @@
 {"kata": "chuck", "frek": 5263, "status": "ada-kandidat"}
 {"kata": "cinema", "frek": 5264, "status": "ada-kandidat"}
 {"kata": "colonial", "frek": 5265, "status": "ada-kandidat"}
-{"kata": "comics", "frek": 5266, "status": "ada-kandidat"}
+{"kata": "comics", "frek": 5266, "status": "TERVERIFIKASI"}
 {"kata": "compliance", "frek": 5267, "status": "ada-kandidat"}
 {"kata": "contrary", "frek": 5268, "status": "ada-kandidat"}
 {"kata": "controlling", "frek": 5269, "status": "ada-kandidat"}
@@ -5325,7 +5325,7 @@
 {"kata": "scandal", "frek": 5315, "status": "ada-kandidat"}
 {"kata": "shine", "frek": 5316, "status": "ada-kandidat"}
 {"kata": "si", "frek": 5317, "status": "ada-kandidat"}
-{"kata": "simultaneously", "frek": 5318, "status": "ada-kandidat"}
+{"kata": "simultaneously", "frek": 5318, "status": "TERVERIFIKASI"}
 {"kata": "substitute", "frek": 5319, "status": "ada-kandidat"}
 {"kata": "surveillance", "frek": 5320, "status": "ada-kandidat"}
 {"kata": "tactics", "frek": 5321, "status": "ada-kandidat"}
@@ -5343,7 +5343,7 @@
 {"kata": "acceptance", "frek": 5333, "status": "ada-kandidat"}
 {"kata": "accidents", "frek": 5334, "status": "ada-kandidat"}
 {"kata": "affects", "frek": 5335, "status": "ada-kandidat"}
-{"kata": "annually", "frek": 5336, "status": "ada-kandidat"}
+{"kata": "annually", "frek": 5336, "status": "TERVERIFIKASI"}
 {"kata": "apologize", "frek": 5337, "status": "ada-kandidat"}
 {"kata": "appreciated", "frek": 5338, "status": "ada-kandidat"}
 {"kata": "approached", "frek": 5339, "status": "ada-kandidat"}
@@ -5392,7 +5392,7 @@
 {"kata": "marathon", "frek": 5382, "status": "ada-kandidat"}
 {"kata": "marvel", "frek": 5383, "status": "ada-kandidat"}
 {"kata": "michelle", "frek": 5384, "status": "ada-kandidat"}
-{"kata": "moreover", "frek": 5385, "status": "ada-kandidat"}
+{"kata": "moreover", "frek": 5385, "status": "TERVERIFIKASI"}
 {"kata": "neil", "frek": 5386, "status": "ada-kandidat"}
 {"kata": "organisations", "frek": 5387, "status": "ada-kandidat"}
 {"kata": "ours", "frek": 5388, "status": "ada-kandidat"}
@@ -5450,7 +5450,7 @@
 {"kata": "caps", "frek": 5440, "status": "ada-kandidat"}
 {"kata": "casting", "frek": 5441, "status": "ada-kandidat"}
 {"kata": "cattle", "frek": 5442, "status": "ada-kandidat"}
-{"kata": "classroom", "frek": 5443, "status": "ada-kandidat"}
+{"kata": "classroom", "frek": 5443, "status": "TERVERIFIKASI"}
 {"kata": "collins", "frek": 5444, "status": "ada-kandidat"}
 {"kata": "colours", "frek": 5445, "status": "ada-kandidat"}
 {"kata": "compromise", "frek": 5446, "status": "ada-kandidat"}
@@ -5470,7 +5470,7 @@
 {"kata": "hates", "frek": 5460, "status": "ada-kandidat"}
 {"kata": "incidents", "frek": 5461, "status": "ada-kandidat"}
 {"kata": "inform", "frek": 5462, "status": "ada-kandidat"}
-{"kata": "ion", "frek": 5463, "status": "ada-kandidat"}
+{"kata": "ion", "frek": 5463, "status": "TERVERIFIKASI"}
 {"kata": "jeremy", "frek": 5464, "status": "ada-kandidat"}
 {"kata": "lesbian", "frek": 5465, "status": "ada-kandidat"}
 {"kata": "lovers", "frek": 5466, "status": "ada-kandidat"}
@@ -5543,7 +5543,7 @@
 {"kata": "emily", "frek": 5533, "status": "ada-kandidat"}
 {"kata": "encouraging", "frek": 5534, "status": "ada-kandidat"}
 {"kata": "farms", "frek": 5535, "status": "ada-kandidat"}
-{"kata": "fifteen", "frek": 5536, "status": "ada-kandidat"}
+{"kata": "fifteen", "frek": 5536, "status": "TERVERIFIKASI"}
 {"kata": "flows", "frek": 5537, "status": "ada-kandidat"}
 {"kata": "ga", "frek": 5538, "status": "kosong"}
 {"kata": "genes", "frek": 5539, "status": "ada-kandidat"}
@@ -5597,7 +5597,7 @@
 {"kata": "scream", "frek": 5587, "status": "ada-kandidat"}
 {"kata": "stairs", "frek": 5588, "status": "ada-kandidat"}
 {"kata": "staring", "frek": 5589, "status": "ada-kandidat"}
-{"kata": "statistical", "frek": 5590, "status": "ada-kandidat"}
+{"kata": "statistical", "frek": 5590, "status": "TERVERIFIKASI"}
 {"kata": "sticks", "frek": 5591, "status": "ada-kandidat"}
 {"kata": "strangers", "frek": 5592, "status": "ada-kandidat"}
 {"kata": "succeeded", "frek": 5593, "status": "ada-kandidat"}
@@ -5605,7 +5605,7 @@
 {"kata": "switched", "frek": 5595, "status": "ada-kandidat"}
 {"kata": "syrian", "frek": 5596, "status": "ada-kandidat"}
 {"kata": "tattoo", "frek": 5597, "status": "ada-kandidat"}
-{"kata": "teenage", "frek": 5598, "status": "ada-kandidat"}
+{"kata": "teenage", "frek": 5598, "status": "TERVERIFIKASI"}
 {"kata": "thunder", "frek": 5599, "status": "TERVERIFIKASI"}
 {"kata": "tours", "frek": 5600, "status": "ada-kandidat"}
 {"kata": "tragedy", "frek": 5601, "status": "ada-kandidat"}
@@ -5652,7 +5652,7 @@
 {"kata": "embassy", "frek": 5642, "status": "ada-kandidat"}
 {"kata": "engaging", "frek": 5643, "status": "ada-kandidat"}
 {"kata": "fascinating", "frek": 5644, "status": "ada-kandidat"}
-{"kata": "financing", "frek": 5645, "status": "ada-kandidat"}
+{"kata": "financing", "frek": 5645, "status": "TERVERIFIKASI"}
 {"kata": "fitted", "frek": 5646, "status": "ada-kandidat"}
 {"kata": "flexible", "frek": 5647, "status": "ada-kandidat"}
 {"kata": "gaining", "frek": 5648, "status": "ada-kandidat"}
@@ -5705,11 +5705,11 @@
 {"kata": "sterling", "frek": 5695, "status": "ada-kandidat"}
 {"kata": "stuart", "frek": 5696, "status": "ada-kandidat"}
 {"kata": "surgeon", "frek": 5697, "status": "ada-kandidat"}
-{"kata": "theft", "frek": 5698, "status": "ada-kandidat"}
+{"kata": "theft", "frek": 5698, "status": "TERVERIFIKASI"}
 {"kata": "um", "frek": 5699, "status": "ada-kandidat"}
 {"kata": "understands", "frek": 5700, "status": "ada-kandidat"}
 {"kata": "valve", "frek": 5701, "status": "ada-kandidat"}
-{"kata": "visa", "frek": 5702, "status": "ada-kandidat"}
+{"kata": "visa", "frek": 5702, "status": "TERVERIFIKASI"}
 {"kata": "washing", "frek": 5703, "status": "ada-kandidat"}
 {"kata": "adjacent", "frek": 5704, "status": "ada-kandidat"}
 {"kata": "agreements", "frek": 5705, "status": "ada-kandidat"}
@@ -5722,7 +5722,7 @@
 {"kata": "blew", "frek": 5712, "status": "ada-kandidat"}
 {"kata": "blocking", "frek": 5713, "status": "ada-kandidat"}
 {"kata": "brad", "frek": 5714, "status": "ada-kandidat"}
-{"kata": "caribbean", "frek": 5715, "status": "ada-kandidat"}
+{"kata": "caribbean", "frek": 5715, "status": "TERVERIFIKASI"}
 {"kata": "charm", "frek": 5716, "status": "ada-kandidat"}
 {"kata": "chasing", "frek": 5717, "status": "ada-kandidat"}
 {"kata": "climbing", "frek": 5718, "status": "ada-kandidat"}
@@ -5739,11 +5739,11 @@
 {"kata": "divide", "frek": 5729, "status": "ada-kandidat"}
 {"kata": "easter", "frek": 5730, "status": "ada-kandidat"}
 {"kata": "electoral", "frek": 5731, "status": "kosong"}
-{"kata": "eleven", "frek": 5732, "status": "ada-kandidat"}
+{"kata": "eleven", "frek": 5732, "status": "TERVERIFIKASI"}
 {"kata": "entity", "frek": 5733, "status": "ada-kandidat"}
 {"kata": "excessive", "frek": 5734, "status": "ada-kandidat"}
 {"kata": "exercises", "frek": 5735, "status": "ada-kandidat"}
-{"kata": "feminist", "frek": 5736, "status": "ada-kandidat"}
+{"kata": "feminist", "frek": 5736, "status": "TERVERIFIKASI"}
 {"kata": "governing", "frek": 5737, "status": "ada-kandidat"}
 {"kata": "ham", "frek": 5738, "status": "ada-kandidat"}
 {"kata": "heal", "frek": 5739, "status": "ada-kandidat"}
@@ -10438,7 +10438,7 @@
 {"kata": "lava", "frek": 10432, "status": "ada-kandidat"}
 {"kata": "longtime", "frek": 10433, "status": "ada-kandidat"}
 {"kata": "madonna", "frek": 10434, "status": "ada-kandidat"}
-{"kata": "magnet", "frek": 10435, "status": "ada-kandidat"}
+{"kata": "magnet", "frek": 10435, "status": "TERVERIFIKASI"}
 {"kata": "mann", "frek": 10436, "status": "ada-kandidat"}
 {"kata": "metaphor", "frek": 10437, "status": "ada-kandidat"}
 {"kata": "millionaire", "frek": 10438, "status": "ada-kandidat"}
@@ -319879,7 +319879,7 @@
 {"kata": "compound predicate words", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "compound proportion", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "compound proportions", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "compound sentence", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "compound sentence", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "compound sentences", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "compound symbol", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "compound symbols", "frek": 999999, "status": "ada-kandidat"}
@@ -320199,7 +320199,7 @@
 {"kata": "computer illiterate", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer lab", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer labs", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "computer language", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "computer language", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "computer languages", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer literacies", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer literacy", "frek": 999999, "status": "ada-kandidat"}
@@ -320223,7 +320223,7 @@
 {"kata": "computer programmings", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer programs", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer says no", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "computer science", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "computer science", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "computer sciences", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer scientist", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "computer scientists", "frek": 999999, "status": "ada-kandidat"}
@@ -324003,7 +324003,7 @@
 {"kata": "contact juggling", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "contact language", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "contact languages", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "contact lens", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "contact lens", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "contact lenses", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "contact level", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "contact levels", "frek": 999999, "status": "ada-kandidat"}
@@ -326361,7 +326361,7 @@
 {"kata": "Coordinated Universal Time", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "coördinateness", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "coordinatewise", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "coordinating conjunction", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "coordinating conjunction", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "coordinating conjunctions", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "coordination chemistry", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "coordination complexes", "frek": 999999, "status": "ada-kandidat"}
@@ -402480,7 +402480,7 @@
 {"kata": "East Tennessee", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "East Thetford", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "East Tilbury", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "East Timor", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "East Timor", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "East Tisted", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "East Tocharian", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "East Troy", "frek": 999999, "status": "ada-kandidat"}
@@ -433664,7 +433664,7 @@
 {"kata": "Falkland Island wolves", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Falkland Islander", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Falkland Islanders", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Falkland Islands", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Falkland Islands", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Falkland Islands wolves", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Falkland Sound", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Falklander", "frek": 999999, "status": "ada-kandidat"}
@@ -436002,7 +436002,7 @@
 {"kata": "Faroe Island", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Faroe Islander", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Faroe Islanders", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Faroe Islands", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Faroe Islands", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Faroeish", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Faröelites", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Faroffistan", "frek": 999999, "status": "ada-kandidat"}
@@ -461809,7 +461809,7 @@
 {"kata": "French grey", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "French grip", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "French grips", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "French Guiana", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "French Guiana", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "French Guinea", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "French Gulch", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "French Guyana", "frek": 999999, "status": "ada-kandidat"}
@@ -489076,7 +489076,7 @@
 {"kata": "golden ducks", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "golden dyssodia", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "golden dyssodias", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "golden eagle", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "golden eagle", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "golden eagles", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "golden ears", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "golden egg", "frek": 999999, "status": "ada-kandidat"}
@@ -557185,7 +557185,7 @@
 {"kata": "industrial metal", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "industrial methylated spirits", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "industrial music", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "industrial output", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "industrial output", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "industrial outputs", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "industrial park", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "industrial parks", "frek": 999999, "status": "ada-kandidat"}
@@ -559313,7 +559313,7 @@
 {"kata": "initial object", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "initial objects", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "initial points", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "initial public offering", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "initial public offering", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "initial public offerings", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "initial reject", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "initial rejects", "frek": 999999, "status": "ada-kandidat"}
@@ -563842,7 +563842,7 @@
 {"kata": "international organisations", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "international organization", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "international organizations", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "International Phonetic Alphabet", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "International Phonetic Alphabet", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "international relations", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "international reply coupon", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "international reply coupons", "frek": 999999, "status": "ada-kandidat"}
@@ -603263,7 +603263,7 @@
 {"kata": "lapta", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Laptev Sea", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "laptimes", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "laptop computer", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "laptop computer", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "laptop computers", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "laptop hobo", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "laptop hobos", "frek": 999999, "status": "ada-kandidat"}
@@ -608995,7 +608995,7 @@
 {"kata": "legal effects", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "legal effects and consequences", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "legal entities", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "legal entity", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "legal entity", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "legal fiction", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "legal fictions", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "legal force", "frek": 999999, "status": "ada-kandidat"}
@@ -611039,7 +611039,7 @@
 {"kata": "lesser evilism", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "lesser evilists", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "lesser evils", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "lesser flamingo", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "lesser flamingo", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lesser flamingoes", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "lesser flamingos", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "lesser galangal", "frek": 999999, "status": "ada-kandidat"}
@@ -638157,7 +638157,7 @@
 {"kata": "man of honor", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man of Kent", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man of law", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "man of letters", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "man of letters", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "man of many parts", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man of means", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man of parts", "frek": 999999, "status": "ada-kandidat"}
@@ -638169,7 +638169,7 @@
 {"kata": "man of the match", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man of the moment", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man of the people", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "man of the world", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "man of the world", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "man on", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man on horseback", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "man on the Bondi tram", "frek": 999999, "status": "ada-kandidat"}
@@ -642826,7 +642826,7 @@
 {"kata": "marshaling yards", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "marshalings", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Marshall Islanders", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Marshall Islands", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Marshall Islands", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Marshall law", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Marshall Meadows", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Marshall Plan", "frek": 999999, "status": "ada-kandidat"}
@@ -647392,7 +647392,7 @@
 {"kata": "McJarrows", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "McJesus", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "McJimsey", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "McJob", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "McJob", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "McJournalism", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "McJunkins", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "McJunkinses", "frek": 999999, "status": "ada-kandidat"}
@@ -690019,7 +690019,7 @@
 {"kata": "musk orchid", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "musk orchids", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "musk orchis", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "musk ox", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "musk ox", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "musk oxen", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "musk pear", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "musk pears", "frek": 999999, "status": "ada-kandidat"}
@@ -701443,7 +701443,7 @@
 {"kata": "Netherlander", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Netherlandian", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "netherlandophones", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Netherlands Antilles", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Netherlands Antilles", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Netherlands New Guinea", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "netherling", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "netherlings", "frek": 999999, "status": "ada-kandidat"}
@@ -722669,7 +722669,7 @@
 {"kata": "North Khorasan", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "North Kilworth", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "North Kingstown", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "North Korea", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "North Korea", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "North Korean", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "North Koreans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "North Lakeport", "frek": 999999, "status": "ada-kandidat"}
@@ -723222,7 +723222,7 @@
 {"kata": "Northwest Imperative", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Northwest Passage", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Northwest Territorial Imperative", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Northwest Territories", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Northwest Territories", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Northwest Territory", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "northwestbound", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "northwester", "frek": 999999, "status": "ada-kandidat"}
@@ -737168,7 +737168,7 @@
 {"kata": "operating room table", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "operating room tables", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "operating rooms", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "operating system", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "operating system", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "operating systems", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "operating table", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "operating tables", "frek": 999999, "status": "ada-kandidat"}
@@ -764083,7 +764083,7 @@
 {"kata": "part exchanging", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "part number", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "part numbers", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "part of speech", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "part of speech", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "part of the furniture", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "part off", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "part out", "frek": 999999, "status": "ada-kandidat"}
@@ -774779,7 +774779,7 @@
 {"kata": "periodic sentences", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "periodic structure", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "periodic structures", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "periodic table", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "periodic table", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "periodic tables", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "periodic-table", "frek": 999999, "status": "kosong"}
 {"kata": "periodical cicada", "frek": 999999, "status": "ada-kandidat"}
@@ -822064,7 +822064,7 @@
 {"kata": "proper motions", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "proper name", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "proper names", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "proper noun", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "proper noun", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "proper nounhood", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "proper nouns", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "proper right", "frek": 999999, "status": "ada-kandidat"}
@@ -829536,7 +829536,7 @@
 {"kata": "pull the string", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "pull the trigger", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "pull the wires", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "pull the wool over someone's eyes", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "pull the wool over someone's eyes", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "pull through", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "pull throughs", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "pull time", "frek": 999999, "status": "ada-kandidat"}
@@ -878469,7 +878469,7 @@
 {"kata": "ronts", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Ronya", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ronyons", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "roo bar", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "roo bar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "roo bars", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "rooburger", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "rooburgers", "frek": 999999, "status": "ada-kandidat"}
@@ -886381,7 +886381,7 @@
 {"kata": "Safawids", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Safawis", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "safe account scam", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "safe and sound", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "safe and sound", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "safe area", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "safe areas", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "safe as a kitten", "frek": 999999, "status": "ada-kandidat"}
@@ -887281,7 +887281,7 @@
 {"kata": "Saint Johnstown", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Joseph", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Kitts", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Saint Kitts and Nevis", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Saint Kitts and Nevis", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Saint Lawrence Island shrews", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Lawrence River", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Lazare", "frek": 999999, "status": "ada-kandidat"}
@@ -887291,7 +887291,7 @@
 {"kata": "Saint Louisan", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Louisans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Louisians", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Saint Lucia", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Saint Lucia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Saint Lucian Creole French", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Lucians", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Martin", "frek": 999999, "status": "ada-kandidat"}
@@ -887327,7 +887327,7 @@
 {"kata": "Saint Valentine's Day", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Verhaegen", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Vincent", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Saint Vincent and the Grenadines", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Saint Vincent and the Grenadines", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Saint Vincentian", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Vincentians", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Saint Vitus' dance", "frek": 999999, "status": "ada-kandidat"}
@@ -891174,7 +891174,7 @@
 {"kata": "São Paulo", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "São Pedro do Sul", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "São Tomé", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "São Tomé and Príncipe", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "São Tomé and Príncipe", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "São Toméans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "São Vicente", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "saofai", "frek": 999999, "status": "ada-kandidat"}
@@ -918566,7 +918566,7 @@
 {"kata": "shoe leathers", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "shoe lift", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "shoe lifts", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "shoe polish", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "shoe polish", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "shoe polishes", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "shoe prints", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "shoe protector", "frek": 999999, "status": "ada-kandidat"}
@@ -939358,7 +939358,7 @@
 {"kata": "sole right", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "sole rights", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Sole Street", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "sole trader", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "sole trader", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "sole traders", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "sole-like", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "soleal", "frek": 999999, "status": "ada-kandidat"}
@@ -942474,7 +942474,7 @@
 {"kata": "South Chelmsford", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South Chicago", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South China", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "South China Sea", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "South China Sea", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "South Chungcheong", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South Church", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South Cockerington", "frek": 999999, "status": "ada-kandidat"}
@@ -942594,7 +942594,7 @@
 {"kata": "South Kingsville", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South Kirkby", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South Kirkby and Moorthorpe", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "South Korea", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "South Korea", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "South Korean", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South Koreans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "South Lake Tahoe", "frek": 999999, "status": "ada-kandidat"}
@@ -958564,7 +958564,7 @@
 {"kata": "stelznerite", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "stem borer", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "stem borers", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "stem cell", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "stem cell", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "stem cells", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "stem duchies", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "stem duchy", "frek": 999999, "status": "ada-kandidat"}
@@ -970624,7 +970624,7 @@
 {"kata": "subordinances", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "subordinaries", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "subordinary", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "subordinate clause", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "subordinate clause", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "subordinate clauses", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "subordinate court", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "subordinate courts", "frek": 999999, "status": "ada-kandidat"}
@@ -1082386,7 +1082386,7 @@
 {"kata": "Wallington Demesne", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Wallingtons", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Wallins", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Wallis and Futuna", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Wallis and Futuna", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Wallis and Futuna Islander", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Wallis and Futuna Islanders", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Wallis and Futuna Islands", "frek": 999999, "status": "ada-kandidat"}
@@ -1090235,7 +1090235,7 @@
 {"kata": "West Bedlington", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "West Bend", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "West Bendigo", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "West Bengal", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "West Bengal", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "West Benue-Congo", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "West Benue–Congo", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "West Berkshire", "frek": 999999, "status": "ada-kandidat"}
@@ -1098829,7 +1098829,7 @@
 {"kata": "Wisdom of Solomon", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "wisdom of the crowd", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "wisdom teeth", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "wisdom tooth", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "wisdom tooth", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "wisdom-tooth", "frek": 999999, "status": "kosong"}
 {"kata": "wisdome", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "wisdomes", "frek": 999999, "status": "ada-kandidat"}
@@ -1141779,7 +1141779,7 @@
 {"kata": "American rounds", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "American Saddlebred", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "American Saddlebreds", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "American Samoa", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "American Samoa", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "American Samoan", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "American Samoans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "American shads", "frek": 999999, "status": "ada-kandidat"}
@@ -1145444,7 +1145444,7 @@
 {"kata": "andalusites", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Andalyp", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Andaman and Nicobar", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Andaman and Nicobar Islands", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Andaman and Nicobar Islands", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Andaman boobook", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Andaman boobooks", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Andaman crakes", "frek": 999999, "status": "ada-kandidat"}
@@ -1151644,7 +1151644,7 @@
 {"kata": "antigriddles", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "antigropelos", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "antigrowth", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Antigua and Barbuda", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Antigua and Barbuda", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Antigua and Barbuda Creole English", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Antigua least gecko", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Antiguan and Barbudan Creole", "frek": 999999, "status": "ada-kandidat"}
@@ -1169420,7 +1169420,7 @@
 {"kata": "Australian bugs", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Australian bush hat", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Australian bush hats", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Australian Capital Territory", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Australian Capital Territory", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Australian cattle dog", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Australian cattle dogs", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Australian Central Daylight Time", "frek": 999999, "status": "ada-kandidat"}
@@ -1173379,7 +1173379,7 @@
 {"kata": "Ayerbe", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Ayerbes", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Ayere", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Ayers Rock", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Ayers Rock", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Ayesh", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Ayeshes", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "aygulets", "frek": 999999, "status": "ada-kandidat"}
@@ -1214480,7 +1214480,7 @@
 {"kata": "bone lace", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bone laces", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bone loss", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "bone marrow", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "bone marrow", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bone marrows", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bone meal", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bone meals", "frek": 999999, "status": "ada-kandidat"}
@@ -1217260,7 +1217260,7 @@
 {"kata": "bosminid", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bosminids", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Bosnia and Hercegovina", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Bosnia and Herzegovina", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Bosnia and Herzegovina", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Bosnia and Herzegovinans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Bosnia and Herzegovinians", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Bosnia-Herzegovinans", "frek": 999999, "status": "ada-kandidat"}
@@ -1224971,7 +1224971,7 @@
 {"kata": "British bulldogs", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British California", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British Central Africa", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "British Columbia", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "British Columbia", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "British Columbia Coast", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British Columbia Interior", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British Columbians", "frek": 999999, "status": "ada-kandidat"}
@@ -1225016,7 +1225016,7 @@
 {"kata": "British Togoland", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British Virgin Islander", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British Virgin Islanders", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "British Virgin Islands", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "British Virgin Islands", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "British West Indies", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British wine", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "British wines", "frek": 999999, "status": "ada-kandidat"}
@@ -1230433,7 +1230433,7 @@
 {"kata": "bulky waste", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bull and cow", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bull ants", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "bull bar", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "bull bar", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "bull bars", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bull butter", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "bull con", "frek": 999999, "status": "ada-kandidat"}
@@ -1253590,7 +1253590,7 @@
 {"kata": "Central African", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Central African Empire", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Central African Federation", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "Central African Republic", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "Central African Republic", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Central African Republicans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Central Africans", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Central Alaskan Yupik", "frek": 999999, "status": "ada-kandidat"}
@@ -1258794,7 +1258794,7 @@
 {"kata": "chat group", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "chat groups", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "Chat Moss", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "chat room", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "chat room", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "chat rooms", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "chat shit", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "chat show", "frek": 999999, "status": "ada-kandidat"}
@@ -1262711,7 +1262711,7 @@
 {"kata": "child grooms", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "child labor", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "child labour", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "child language", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "child language", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "child lifter", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "child lock", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "child locks", "frek": 999999, "status": "ada-kandidat"}
