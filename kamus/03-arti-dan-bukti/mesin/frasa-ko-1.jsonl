@@ -1,0 +1,919 @@
+{"kata": "ᆫ 피하 ᆯ 수", "frasa": "ᆫ 피하 ᆯ 수", "padanan": ["bisa dihindari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8533868", "rid": "11922585", "jarak": 2}}
+{"kata": "ᆫ 확실 한 거", "frasa": "ᆫ 확실 한 거", "padanan": ["apa kau yakin dengan hal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13139939", "rid": "4708643", "jarak": 2}}
+{"kata": "ᆯ 것 이다", "frasa": "ᆯ 것 이다", "padanan": ["aku akan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106391", "rid": "13831212", "jarak": 2}}
+{"kata": "ᆯ 때", "frasa": "ᆯ 때", "padanan": ["saat", "dalam"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13118508", "rid": "8872614", "jarak": 2}}
+{"kata": "ᆯ 수 있 길", "frasa": "ᆯ 수 있 길", "padanan": ["aku harap aku bisa melakukannya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3716054", "rid": "3716062", "jarak": 2}}
+{"kata": "가 ᆸ니다", "frasa": "가 ᆸ니다", "padanan": ["saya pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8700737", "rid": "", "jarak": 1}}
+{"kata": "가 ᆸ시다", "frasa": "가 ᆸ시다", "padanan": ["ayo kita", "ayo kita ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236516", "rid": "13712784", "jarak": 2}}
+{"kata": "가 고 싶", "frasa": "가 고 싶", "padanan": ["ingin pergi ke", "ingin pergi", "aku ingin pergi", "ingin"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "3421775", "rid": "4622885", "jarak": 2}}
+{"kata": "가 고 싶 니", "frasa": "가 고 싶 니", "padanan": ["anda ingin pergi ke", "ingin pergi ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7166507", "rid": "4622885", "jarak": 2}}
+{"kata": "가 고 싶 어", "frasa": "가 고 싶 어", "padanan": ["ingin pergi", "ingin"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "961977", "rid": "4622885", "jarak": 2}}
+{"kata": "가 고 싶 어요", "frasa": "가 고 싶 어요", "padanan": ["aku ingin pergi", "ingin pergi ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1003651", "rid": "10670743", "jarak": 2}}
+{"kata": "가 고 싶 으세요", "frasa": "가 고 싶 으세요", "padanan": ["ingin pergi"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "961978", "rid": "4622885", "jarak": 2}}
+{"kata": "가 사과 하 ᆯ게", "frasa": "가 사과 하 ᆯ게", "padanan": ["mohon maaf"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363411", "rid": "4556948", "jarak": 2}}
+{"kata": "가 아프", "frasa": "가 아프", "padanan": ["sakitnya", "sakitnya di", "sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13192223", "rid": "12442769", "jarak": 2}}
+{"kata": "가 어야 하 어요", "frasa": "가 어야 하 어요", "padanan": ["kamu harus pergi", "kamu harus"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "330714", "rid": "3804837", "jarak": 2}}
+{"kata": "가 읽", "frasa": "가 읽", "padanan": ["membaca"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8061821", "rid": "869054", "jarak": 2}}
+{"kata": "가 자", "frasa": "가 자", "padanan": ["ayo kita", "kita"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106131", "rid": "13684387", "jarak": 2}}
+{"kata": "가나 ᆯ 물 었", "frasa": "가나 ᆯ 물 었", "padanan": ["aku baru saja digigit nyamuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106682", "rid": "7497130", "jarak": 2}}
+{"kata": "가는 중", "frasa": "가는 중", "padanan": ["mau pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250249", "rid": "4604211", "jarak": 2}}
+{"kata": "가는 중 이", "frasa": "가는 중 이", "padanan": ["mau pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250249", "rid": "4604211", "jarak": 2}}
+{"kata": "가는 중 이 ᆫ가요", "frasa": "가는 중 이 ᆫ가요", "padanan": ["kau mau pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250249", "rid": "4604211", "jarak": 2}}
+{"kata": "가어 보 ᆫ 적", "frasa": "가어 보 ᆫ 적", "padanan": ["pernah ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362263", "rid": "11844842", "jarak": 2}}
+{"kata": "가오 ᆯ", "frasa": "가오 ᆯ", "padanan": ["akan turun"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "6820038", "rid": "4410678", "jarak": 2}}
+{"kata": "가오 ᆯ 것", "frasa": "가오 ᆯ 것", "padanan": ["akan turun"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "6820038", "rid": "4410678", "jarak": 2}}
+{"kata": "가오 ᆯ 것 같", "frasa": "가오 ᆯ 것 같", "padanan": ["sepertinya akan turun"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "6820038", "rid": "4410678", "jarak": 2}}
+{"kata": "가장 좋아하", "frasa": "가장 좋아하", "padanan": ["favoritmu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "12373707", "rid": "7153028", "jarak": 2}}
+{"kata": "가장 좋아하 는", "frasa": "가장 좋아하 는", "padanan": ["favoritmu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "12373707", "rid": "7153028", "jarak": 2}}
+{"kata": "가장 좋아하 는 음식", "frasa": "가장 좋아하 는 음식", "padanan": ["makanan favoritmu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "12373707", "rid": "7153028", "jarak": 2}}
+{"kata": "가지 고 있 나요", "frasa": "가지 고 있 나요", "padanan": ["apakah kamu punya", "kamu punya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13194811", "rid": "9665404", "jarak": 2}}
+{"kata": "갖 고", "frasa": "갖 고", "padanan": ["mau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11161800", "rid": "12905971", "jarak": 2}}
+{"kata": "갖 고 싶", "frasa": "갖 고 싶", "padanan": ["aku mau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11161800", "rid": "12905971", "jarak": 2}}
+{"kata": "갖 고 싶 어", "frasa": "갖 고 싶 어", "padanan": ["aku mau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11161800", "rid": "12905971", "jarak": 2}}
+{"kata": "같 어요", "frasa": "같 어요", "padanan": ["terlihat seperti"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13254387", "rid": "11470423", "jarak": 2}}
+{"kata": "걔 알", "frasa": "걔 알", "padanan": ["kenal mereka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11153312", "rid": "12453757", "jarak": 2}}
+{"kata": "걔 알 어", "frasa": "걔 알 어", "padanan": ["kenal mereka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11153312", "rid": "12453757", "jarak": 2}}
+{"kata": "거리 가", "frasa": "거리 가", "padanan": ["jalan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13153599", "rid": "13817197", "jarak": 2}}
+{"kata": "거리 가 좋", "frasa": "거리 가 좋", "padanan": ["aku suka jalan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13153599", "rid": "13817197", "jarak": 2}}
+{"kata": "거리 가 좋 어", "frasa": "거리 가 좋 어", "padanan": ["aku suka jalan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13153599", "rid": "13817197", "jarak": 2}}
+{"kata": "거의 다 헤", "frasa": "거의 다 헤", "padanan": ["aku hampir selesai"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "967189", "rid": "4321287", "jarak": 2}}
+{"kata": "거의 다 헤 었", "frasa": "거의 다 헤 었", "padanan": ["aku hampir selesai"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "967189", "rid": "4321287", "jarak": 2}}
+{"kata": "것 이 모두 금은", "frasa": "것 이 모두 금은", "padanan": ["semua kertas kecil adalah cek"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4948583", "rid": "1019385", "jarak": 2}}
+{"kata": "겉모습 만 보 어서", "frasa": "겉모습 만 보 어서", "padanan": ["semua kertas kecil adalah cek"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13549827", "rid": "1019385", "jarak": 2}}
+{"kata": "게하 어서", "frasa": "게하 어서", "padanan": ["membuatmu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "게하 어서 미안", "frasa": "게하 어서 미안", "padanan": ["maaf membuatmu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "게하 어서 미안 하", "frasa": "게하 어서 미안 하", "padanan": ["maaf membuatmu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "겠 어", "frasa": "겠 어", "padanan": ["mengerti", "aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2652663", "rid": "4230563", "jarak": 2}}
+{"kata": "겠 어요", "frasa": "겠 어요", "padanan": ["sebaiknya", "saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5369", "rid": "10715984", "jarak": 2}}
+{"kata": "겨울 방학", "frasa": "겨울 방학", "padanan": ["musim"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4708449", "rid": "5898251", "jarak": 2}}
+{"kata": "겨울 방학 은", "frasa": "겨울 방학 은", "padanan": ["musim"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4708449", "rid": "5898251", "jarak": 2}}
+{"kata": "계란 이", "frasa": "계란 이", "padanan": ["suka telur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1197805", "rid": "7163242", "jarak": 2}}
+{"kata": "고 싶 니", "frasa": "고 싶 니", "padanan": ["anda ingin", "ingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7166507", "rid": "4622885", "jarak": 2}}
+{"kata": "고 싶 어요", "frasa": "고 싶 어요", "padanan": ["saya suka", "aku ingin", "ingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "12289316", "jarak": 2}}
+{"kata": "고 싶 은데요", "frasa": "고 싶 은데요", "padanan": ["ingin bertemu dengan beliau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13143778", "rid": "5196279", "jarak": 2}}
+{"kata": "고 있 어요", "frasa": "고 있 어요", "padanan": ["yang kamu", "kamu sedang", "kamu", "sedang"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13172420", "rid": "4230837", "jarak": 2}}
+{"kata": "고대 언어", "frasa": "고대 언어", "padanan": ["bahasa bahasa kuno"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363839", "rid": "4963131", "jarak": 2}}
+{"kata": "고대 언어 를", "frasa": "고대 언어 를", "padanan": ["bahasa bahasa kuno"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363839", "rid": "4963131", "jarak": 2}}
+{"kata": "고대 언어 를 배우", "frasa": "고대 언어 를 배우", "padanan": ["belajar bahasa bahasa kuno"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363839", "rid": "4963131", "jarak": 2}}
+{"kata": "고맙 어", "frasa": "고맙 어", "padanan": ["makasih", "terima kasih banyak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305129", "rid": "", "jarak": 1}}
+{"kata": "고양이 두 마리", "frasa": "고양이 두 마리", "padanan": ["ekor kucing", "dua ekor kucing"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13017483", "rid": "13018588", "jarak": 2}}
+{"kata": "고양이 두 마리 가", "frasa": "고양이 두 마리 가", "padanan": ["ekor kucing"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13017483", "rid": "13018588", "jarak": 2}}
+{"kata": "고양이 두 마리 를", "frasa": "고양이 두 마리 를", "padanan": ["dua ekor kucing"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3081414", "rid": "", "jarak": 1}}
+{"kata": "골반 은 날씬하다", "frasa": "골반 은 날씬하다", "padanan": ["punya pinggul yang ramping"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11597107", "rid": "4788260", "jarak": 2}}
+{"kata": "공 은 둥글다", "frasa": "공 은 둥글다", "padanan": ["bola itu bulat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106404", "rid": "11482528", "jarak": 2}}
+{"kata": "공부 는 매일", "frasa": "공부 는 매일", "padanan": ["belajar setiap hari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250521", "rid": "4245609", "jarak": 2}}
+{"kata": "공부 는 매일 하", "frasa": "공부 는 매일 하", "padanan": ["belajar setiap hari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250521", "rid": "4245609", "jarak": 2}}
+{"kata": "공부 하", "frasa": "공부 하", "padanan": ["aku belajar", "belajar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2499810", "rid": "11231207", "jarak": 2}}
+{"kata": "공부 하 어요", "frasa": "공부 하 어요", "padanan": ["saya belajar", "aku belajar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2499810", "rid": "11791492", "jarak": 2}}
+{"kata": "과 놀", "frasa": "과 놀", "padanan": ["bermain dengan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8735002", "rid": "7022029", "jarak": 2}}
+{"kata": "굉장하 어", "frasa": "굉장하 어", "padanan": ["mengagumkan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355884", "rid": "1038004", "jarak": 2}}
+{"kata": "교사 이", "frasa": "교사 이", "padanan": ["seorang guru"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119527", "rid": "12297723", "jarak": 2}}
+{"kata": "교사 이 ᆸ니다", "frasa": "교사 이 ᆸ니다", "padanan": ["saya seorang guru"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119527", "rid": "12297723", "jarak": 2}}
+{"kata": "교실 에", "frasa": "교실 에", "padanan": ["kelas"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13576004", "rid": "13576008", "jarak": 2}}
+{"kata": "교회 에 거의 가지", "frasa": "교회 에 거의 가지", "padanan": ["jarang pergi ke gereja"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105722", "rid": "894589", "jarak": 2}}
+{"kata": "그 남자 는 자가용", "frasa": "그 남자 는 자가용", "padanan": ["dia punya mobil sendiri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1533272", "rid": "11699007", "jarak": 2}}
+{"kata": "그 는 곧", "frasa": "그 는 곧", "padanan": ["ia akan segera"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105679", "rid": "4568598", "jarak": 2}}
+{"kata": "그 는 꽤", "frasa": "그 는 꽤", "padanan": ["dia lumayan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9435540", "rid": "4083416", "jarak": 2}}
+{"kata": "그 는 꽤 나", "frasa": "그 는 꽤 나", "padanan": ["dia lumayan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9435540", "rid": "4083416", "jarak": 2}}
+{"kata": "그 는 순진", "frasa": "그 는 순진", "padanan": ["dia naif"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8408619", "rid": "11228509", "jarak": 2}}
+{"kata": "그 는 순진 하", "frasa": "그 는 순진 하", "padanan": ["dia naif"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8408619", "rid": "11228509", "jarak": 2}}
+{"kata": "그 는 아직", "frasa": "그 는 아직", "padanan": ["dia masih"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13160104", "rid": "3478824", "jarak": 2}}
+{"kata": "그 는 어제 죽", "frasa": "그 는 어제 죽", "padanan": ["dia meninggal kemaren"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8306572", "rid": "3046372", "jarak": 2}}
+{"kata": "그 는 웃", "frasa": "그 는 웃", "padanan": ["dia tertawa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106951", "rid": "12515244", "jarak": 2}}
+{"kata": "그 는 웃 었", "frasa": "그 는 웃 었", "padanan": ["dia tertawa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106951", "rid": "12515244", "jarak": 2}}
+{"kata": "그 는 의사", "frasa": "그 는 의사", "padanan": ["dia seorang dokter"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "505456", "rid": "902822", "jarak": 2}}
+{"kata": "그 는 의사 이", "frasa": "그 는 의사 이", "padanan": ["dia seorang dokter"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "505456", "rid": "902822", "jarak": 2}}
+{"kata": "그 는 자살", "frasa": "그 는 자살", "padanan": ["dia bunuh diri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304883", "rid": "11752550", "jarak": 2}}
+{"kata": "그 는 자살 하", "frasa": "그 는 자살 하", "padanan": ["dia bunuh diri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304883", "rid": "11752550", "jarak": 2}}
+{"kata": "그 를 깨우", "frasa": "그 를 깨우", "padanan": ["bangunkan dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106046", "rid": "5999318", "jarak": 2}}
+{"kata": "그 를 깨우 지", "frasa": "그 를 깨우 지", "padanan": ["bangunkan dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106046", "rid": "5999318", "jarak": 2}}
+{"kata": "그 사람 어디 있", "frasa": "그 사람 어디 있", "padanan": ["di mana dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "942325", "rid": "12278925", "jarak": 2}}
+{"kata": "그 사람 에 대하", "frasa": "그 사람 에 대하", "padanan": ["lupakan dia", "lupakan dirinya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363297", "rid": "11994060", "jarak": 2}}
+{"kata": "그 사람 을 좋아하", "frasa": "그 사람 을 좋아하", "padanan": ["suka dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "934032", "rid": "4766879", "jarak": 2}}
+{"kata": "그거 ᆫ", "frasa": "그거 ᆫ", "padanan": ["hal itu", "itu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6845341", "rid": "878872", "jarak": 2}}
+{"kata": "그거 ᆫ 사과 같", "frasa": "그거 ᆫ 사과 같", "padanan": ["itu terlihat seperti apel"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13254387", "rid": "11470423", "jarak": 2}}
+{"kata": "그녀 는 나의 자매", "frasa": "그녀 는 나의 자매", "padanan": ["dia adikku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13559052", "rid": "4629643", "jarak": 2}}
+{"kata": "그녀 는 왜 안", "frasa": "그녀 는 왜 안", "padanan": ["kenapa dia tidak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2799620", "rid": "4610026", "jarak": 2}}
+{"kata": "그녀 는 죽었다", "frasa": "그녀 는 죽었다", "padanan": ["dia meninggal", "dia mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104727", "rid": "12687658", "jarak": 2}}
+{"kata": "그녀 를 사랑", "frasa": "그녀 를 사랑", "padanan": ["mencintainya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304976", "rid": "11418754", "jarak": 2}}
+{"kata": "그녀 를 사랑 하", "frasa": "그녀 를 사랑 하", "padanan": ["mencintainya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304976", "rid": "11418754", "jarak": 2}}
+{"kata": "그들 은 채식주의자", "frasa": "그들 은 채식주의자", "padanan": ["mereka vegetarian"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106528", "rid": "11228494", "jarak": 2}}
+{"kata": "그들 은 채식주의자 이다", "frasa": "그들 은 채식주의자 이다", "padanan": ["mereka vegetarian"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106528", "rid": "11228494", "jarak": 2}}
+{"kata": "그들 이 거짓말", "frasa": "그들 이 거짓말", "padanan": ["mereka berbohong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368305", "rid": "11874199", "jarak": 2}}
+{"kata": "그들 이 거짓말 치", "frasa": "그들 이 거짓말 치", "padanan": ["mereka berbohong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368305", "rid": "11874199", "jarak": 2}}
+{"kata": "그렇게 나 지치", "frasa": "그렇게 나 지치", "padanan": ["kau sangat lelah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250792", "rid": "4454838", "jarak": 2}}
+{"kata": "그렇게 나 지치 어", "frasa": "그렇게 나 지치 어", "padanan": ["kau sangat lelah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250792", "rid": "4454838", "jarak": 2}}
+{"kata": "그리스 는", "frasa": "그리스 는", "padanan": ["yunani"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3935491", "rid": "3935501", "jarak": 2}}
+{"kata": "그분 이 누구", "frasa": "그분 이 누구", "padanan": ["siapa dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2812853", "rid": "11868356", "jarak": 2}}
+{"kata": "그분 이 누구 이", "frasa": "그분 이 누구 이", "padanan": ["siapa dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2812853", "rid": "11868356", "jarak": 2}}
+{"kata": "금연석 이 있 습니까", "frasa": "금연석 이 있 습니까", "padanan": ["apakah ada area bebas rokok"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8624122", "rid": "3810031", "jarak": 2}}
+{"kata": "기다리 ᆯ 수 밖에", "frasa": "기다리 ᆯ 수 밖에", "padanan": ["hanya bisa menunggu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2852409", "rid": "4230724", "jarak": 2}}
+{"kata": "기다리 게하", "frasa": "기다리 게하", "padanan": ["membuatmu menunggu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "기다리 게하 어서", "frasa": "기다리 게하 어서", "padanan": ["membuatmu menunggu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "기다리 게하 어서 미안", "frasa": "기다리 게하 어서 미안", "padanan": ["maaf membuatmu menunggu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "기다리 어", "frasa": "기다리 어", "padanan": ["tunggu", "menunggu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355896", "rid": "4345435", "jarak": 2}}
+{"kata": "기억 이 안", "frasa": "기억 이 안", "padanan": ["tidak ingat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13164906", "rid": "8558174", "jarak": 2}}
+{"kata": "기타 를 칠 줄", "frasa": "기타 를 칠 줄", "padanan": ["saya bisa memainkan gitar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13177533", "rid": "13385951", "jarak": 2}}
+{"kata": "꺼지 어", "frasa": "꺼지 어", "padanan": ["pergi sana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305161", "rid": "11262524", "jarak": 2}}
+{"kata": "꽃 을 좋아하 ᆫ다고", "frasa": "꽃 을 좋아하 ᆫ다고", "padanan": ["dia bilang dia suka bunga"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1587232", "rid": "4975299", "jarak": 2}}
+{"kata": "꽤 나 멋지다", "frasa": "꽤 나 멋지다", "padanan": ["lumayan hebat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9435540", "rid": "4083416", "jarak": 2}}
+{"kata": "끝내주 네", "frasa": "끝내주 네", "padanan": ["fantastis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355882", "rid": "4701338", "jarak": 2}}
+{"kata": "나 기대", "frasa": "나 기대", "padanan": ["aku menantikannya", "saya menantikannya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3610758", "rid": "3610761", "jarak": 2}}
+{"kata": "나 기대 하", "frasa": "나 기대 하", "padanan": ["saya menantikannya", "aku menantikannya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3610758", "rid": "4390524", "jarak": 2}}
+{"kata": "나 기대 하 고", "frasa": "나 기대 하 고", "padanan": ["aku menantikannya", "saya menantikannya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3610758", "rid": "3610761", "jarak": 2}}
+{"kata": "나 내일", "frasa": "나 내일", "padanan": ["besok aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10788984", "rid": "11133075", "jarak": 2}}
+{"kata": "나 너무", "frasa": "나 너무", "padanan": ["aku terlalu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106519", "rid": "1101406", "jarak": 2}}
+{"kata": "나 너무 뚱뚱", "frasa": "나 너무 뚱뚱", "padanan": ["aku terlalu gemuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106519", "rid": "1101406", "jarak": 2}}
+{"kata": "나 너무 뚱뚱 하", "frasa": "나 너무 뚱뚱 하", "padanan": ["aku terlalu gemuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106519", "rid": "1101406", "jarak": 2}}
+{"kata": "나 는", "frasa": "나 는", "padanan": ["aku sangat", "aku", "saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13540985", "rid": "4582677", "jarak": 2}}
+{"kata": "나 는 계란 노른자", "frasa": "나 는 계란 노른자", "padanan": ["aku suka kuning telur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13540091", "rid": "9991762", "jarak": 2}}
+{"kata": "나 는 그녀", "frasa": "나 는 그녀", "padanan": ["aku memeluknya", "aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10576555", "rid": "11578844", "jarak": 2}}
+{"kata": "나 는 그녀 를", "frasa": "나 는 그녀 를", "padanan": ["aku memeluknya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10576555", "rid": "11578844", "jarak": 2}}
+{"kata": "나 는 기절", "frasa": "나 는 기절", "padanan": ["aku pingsan", "saya pingsan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355939", "rid": "11324663", "jarak": 2}}
+{"kata": "나 는 기절 하", "frasa": "나 는 기절 하", "padanan": ["saya pingsan", "aku pingsan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355939", "rid": "11791515", "jarak": 2}}
+{"kata": "나 는 누구", "frasa": "나 는 누구", "padanan": ["aku siapa", "siapa aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105975", "rid": "12747680", "jarak": 2}}
+{"kata": "나 는 누구 인가", "frasa": "나 는 누구 인가", "padanan": ["siapa aku", "aku siapa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105975", "rid": "12747678", "jarak": 2}}
+{"kata": "나 는 달리", "frasa": "나 는 달리", "padanan": ["saya berlari", "aku berlari"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "11597195", "rid": "4897813", "jarak": 2}}
+{"kata": "나 는 달리 ᆫ다", "frasa": "나 는 달리 ᆫ다", "padanan": ["aku berlari", "saya berlari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11597195", "rid": "11306624", "jarak": 2}}
+{"kata": "나 는 부득이", "frasa": "나 는 부득이", "padanan": ["aku dipaksa pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7999634", "rid": "10976234", "jarak": 2}}
+{"kata": "나 는 부득이 하", "frasa": "나 는 부득이 하", "padanan": ["aku dipaksa pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7999634", "rid": "10976234", "jarak": 2}}
+{"kata": "나 는 산 에", "frasa": "나 는 산 에", "padanan": ["aku di gunung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5362", "rid": "3807520", "jarak": 2}}
+{"kata": "나 는 수박 맛", "frasa": "나 는 수박 맛", "padanan": ["aku sangat suka rasanya semangka", "aku suka rasanya semangka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13540985", "rid": "4582677", "jarak": 2}}
+{"kata": "나 는 아름답다", "frasa": "나 는 아름답다", "padanan": ["aku cantik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106731", "rid": "12282147", "jarak": 2}}
+{"kata": "나 는 웃", "frasa": "나 는 웃", "padanan": ["aku tertawa", "saya tertawa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355980", "rid": "11231206", "jarak": 2}}
+{"kata": "나 는 웃 었", "frasa": "나 는 웃 었", "padanan": ["saya tertawa", "aku tertawa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355980", "rid": "11791491", "jarak": 2}}
+{"kata": "나 는 화장실 에", "frasa": "나 는 화장실 에", "padanan": ["ke toilet"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3626685", "rid": "3626629", "jarak": 2}}
+{"kata": "나 멋지다", "frasa": "나 멋지다", "padanan": ["hebat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9435540", "rid": "4083416", "jarak": 2}}
+{"kata": "나 혼자 이 에요", "frasa": "나 혼자 이 에요", "padanan": ["apakah aku sendirian"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106118", "rid": "10675240", "jarak": 2}}
+{"kata": "나가 내", "frasa": "나가 내", "padanan": ["saya yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11072596", "rid": "5868224", "jarak": 2}}
+{"kata": "나가 내 ᆯ게", "frasa": "나가 내 ᆯ게", "padanan": ["biarkan saya yang membayar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11072596", "rid": "5868224", "jarak": 2}}
+{"kata": "나가 쏘 ᆫ다", "frasa": "나가 쏘 ᆫ다", "padanan": ["biarkan saya yang membayar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106479", "rid": "5868224", "jarak": 2}}
+{"kata": "나가 일등", "frasa": "나가 일등", "padanan": ["aku yang pertama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4705819", "rid": "4059211", "jarak": 2}}
+{"kata": "나가 일등 이다", "frasa": "나가 일등 이다", "padanan": ["aku yang pertama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4705819", "rid": "4059211", "jarak": 2}}
+{"kata": "나가 있 으니까", "frasa": "나가 있 으니까", "padanan": ["aku di sini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104889", "rid": "12112190", "jarak": 2}}
+{"kata": "나라 에", "frasa": "나라 에", "padanan": ["di negara"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "나라 에 는", "frasa": "나라 에 는", "padanan": ["di negara"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "나라 에 는 일자리", "frasa": "나라 에 는 일자리", "padanan": ["ada pekerjaan lagi di negara"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "나라 이 든 역사", "frasa": "나라 이 든 역사", "padanan": ["setiap negara memiliki sejarahnya sendiri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304263", "rid": "11699009", "jarak": 2}}
+{"kata": "나의 취미 는 오래", "frasa": "나의 취미 는 오래", "padanan": ["saya adalah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106742", "rid": "11482533", "jarak": 2}}
+{"kata": "나의 친구", "frasa": "나의 친구", "padanan": ["seorang temanku", "temanku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12215341", "rid": "4579969", "jarak": 2}}
+{"kata": "나의 친구 이다", "frasa": "나의 친구 이다", "padanan": ["adalah temanku", "adalah seorang temanku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12215341", "rid": "4549893", "jarak": 2}}
+{"kata": "나이 야", "frasa": "나이 야", "padanan": ["harus saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4038390", "rid": "4556928", "jarak": 2}}
+{"kata": "난 귀엽 은 아이", "frasa": "난 귀엽 은 아이", "padanan": ["aku anak yang imut kan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9833461", "rid": "11222384", "jarak": 2}}
+{"kata": "난 너무 늙", "frasa": "난 너무 늙", "padanan": ["aku sudah terlalu tua"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8490999", "rid": "11815363", "jarak": 2}}
+{"kata": "난 너무 늙 었", "frasa": "난 너무 늙 었", "padanan": ["aku sudah terlalu tua"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8490999", "rid": "11815363", "jarak": 2}}
+{"kata": "난 돈", "frasa": "난 돈", "padanan": ["uang saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2857885", "rid": "2860095", "jarak": 2}}
+{"kata": "난 돈 이다", "frasa": "난 돈 이다", "padanan": ["uang saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2857885", "rid": "2860095", "jarak": 2}}
+{"kata": "난 돈 이다 떨어지", "frasa": "난 돈 이다 떨어지", "padanan": ["uang saya habis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2857885", "rid": "2860095", "jarak": 2}}
+{"kata": "난 모르", "frasa": "난 모르", "padanan": ["gak tau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4038404", "rid": "11344758", "jarak": 2}}
+{"kata": "난 모르 어", "frasa": "난 모르 어", "padanan": ["gak tau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4038404", "rid": "11344758", "jarak": 2}}
+{"kata": "난 목이 마르다", "frasa": "난 목이 마르다", "padanan": ["kerongkongan saya kering"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "505322", "rid": "4642805", "jarak": 2}}
+{"kata": "난 수박 좋아하", "frasa": "난 수박 좋아하", "padanan": ["aku suka semangka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8386258", "rid": "4582678", "jarak": 2}}
+{"kata": "난 수박 좋아하 어", "frasa": "난 수박 좋아하 어", "padanan": ["aku suka semangka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8386258", "rid": "4582678", "jarak": 2}}
+{"kata": "난 아마", "frasa": "난 아마", "padanan": ["saya mungkin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8491002", "rid": "11796508", "jarak": 2}}
+{"kata": "난 아마 너무 늙", "frasa": "난 아마 너무 늙", "padanan": ["saya mungkin sudah terlalu tua"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8491002", "rid": "11796508", "jarak": 2}}
+{"kata": "난이 학교", "frasa": "난이 학교", "padanan": ["cinta sekolah ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8394170", "rid": "11475158", "jarak": 2}}
+{"kata": "난이 학교 를", "frasa": "난이 학교 를", "padanan": ["cinta sekolah ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8394170", "rid": "11475158", "jarak": 2}}
+{"kata": "난이 학교 를 좋", "frasa": "난이 학교 를 좋", "padanan": ["aku cinta sekolah ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8394170", "rid": "11475158", "jarak": 2}}
+{"kata": "날 믿", "frasa": "날 믿", "padanan": ["percaya padaku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363324", "rid": "4691962", "jarak": 2}}
+{"kata": "날 믿 어", "frasa": "날 믿 어", "padanan": ["percaya padaku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363324", "rid": "4691962", "jarak": 2}}
+{"kata": "날 용서", "frasa": "날 용서", "padanan": ["maafkan aku", "maafkan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363342", "rid": "11643331", "jarak": 2}}
+{"kata": "날 용서 하", "frasa": "날 용서 하", "padanan": ["maafkan aku", "maafkan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363342", "rid": "11643331", "jarak": 2}}
+{"kata": "날씨 가", "frasa": "날씨 가", "padanan": ["cuacanya", "panas"], "hitung": 3, "bukti": {"sumber": "korpus-paralel", "sid": "13252717", "rid": "11475156", "jarak": 2}}
+{"kata": "날씨 가 너무 좋", "frasa": "날씨 가 너무 좋", "padanan": ["cuacanya bagus sekali"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9628522", "rid": "13732610", "jarak": 2}}
+{"kata": "날씨 가 매우 덥다", "frasa": "날씨 가 매우 덥다", "padanan": ["sangat panas"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "938500", "rid": "751470", "jarak": 2}}
+{"kata": "내 에 돌아오", "frasa": "내 에 돌아오", "padanan": ["akan kembali dalam"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105400", "rid": "11475142", "jarak": 2}}
+{"kata": "내 에 돌아오 ᆯ", "frasa": "내 에 돌아오 ᆯ", "padanan": ["akan kembali dalam"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105400", "rid": "11475142", "jarak": 2}}
+{"kata": "내 이름 기억 하", "frasa": "내 이름 기억 하", "padanan": ["apakah anda ingat nama saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105605", "rid": "13076109", "jarak": 2}}
+{"kata": "내일 만나", "frasa": "내일 만나", "padanan": ["sampai jumpa besok", "sampai ketemu besok"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951665", "rid": "11908488", "jarak": 2}}
+{"kata": "내일 만나 ᆸ시다", "frasa": "내일 만나 ᆸ시다", "padanan": ["sampai ketemu besok", "sampai jumpa besok"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951665", "rid": "11908494", "jarak": 2}}
+{"kata": "내일 비 가 안", "frasa": "내일 비 가 안", "padanan": ["besok tidak hujan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4737188", "rid": "13328891", "jarak": 2}}
+{"kata": "너 ᆫ 이미", "frasa": "너 ᆫ 이미", "padanan": ["kau sudah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6441217", "rid": "11570350", "jarak": 2}}
+{"kata": "너 ᆫ 이미 죽", "frasa": "너 ᆫ 이미 죽", "padanan": ["kau sudah mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6441217", "rid": "11570350", "jarak": 2}}
+{"kata": "너무 기대", "frasa": "너무 기대", "padanan": ["terlalu berharap padanya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362071", "rid": "4734013", "jarak": 2}}
+{"kata": "너무 무리", "frasa": "너무 무리", "padanan": ["memaksakan diri ya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710383", "rid": "5861233", "jarak": 2}}
+{"kata": "너무 오래", "frasa": "너무 오래", "padanan": ["begitu lama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "너무 오래 기다리", "frasa": "너무 오래 기다리", "padanan": ["menunggu begitu lama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "년 에 설립 되", "frasa": "년 에 설립 되", "padanan": ["kampus ini didirikan pada tahun"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250866", "rid": "4059051", "jarak": 2}}
+{"kata": "누구 가 그렇게", "frasa": "누구 가 그렇게", "padanan": ["siapa yang mengatakan itu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13151244", "rid": "11764529", "jarak": 2}}
+{"kata": "누구 가 그렇게 말", "frasa": "누구 가 그렇게 말", "padanan": ["siapa yang mengatakan itu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13151244", "rid": "11764529", "jarak": 2}}
+{"kata": "누구 나 거짓말", "frasa": "누구 나 거짓말", "padanan": ["orang berbohong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368180", "rid": "13703496", "jarak": 2}}
+{"kata": "누구 나 거짓말 하", "frasa": "누구 나 거짓말 하", "padanan": ["semua orang berbohong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368180", "rid": "13703496", "jarak": 2}}
+{"kata": "누구 이 ᆫ가요", "frasa": "누구 이 ᆫ가요", "padanan": ["kamu siapa", "siapa kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13197321", "rid": "4556409", "jarak": 2}}
+{"kata": "누구 이 니", "frasa": "누구 이 니", "padanan": ["siapa kamu", "kamu siapa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13197333", "rid": "12579227", "jarak": 2}}
+{"kata": "누구 이 시", "frasa": "누구 이 시", "padanan": ["bolehkah saya tahu siapa", "siapa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13114261", "rid": "4261567", "jarak": 2}}
+{"kata": "누구 이 시 ᆸ니까", "frasa": "누구 이 시 ᆸ니까", "padanan": ["bolehkah saya tahu siapa anda", "siapa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13114261", "rid": "4261567", "jarak": 2}}
+{"kata": "눈 이다", "frasa": "눈 이다", "padanan": ["ah ada salju"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710365", "rid": "7024393", "jarak": 2}}
+{"kata": "는 것 이다", "frasa": "는 것 이다", "padanan": ["ini adalah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681035", "rid": "1267497", "jarak": 2}}
+{"kata": "는 고양이 두 마리", "frasa": "는 고양이 두 마리", "padanan": ["dua ekor kucing"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3081414", "rid": "", "jarak": 1}}
+{"kata": "는 곧", "frasa": "는 곧", "padanan": ["ia akan segera"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105679", "rid": "4568598", "jarak": 2}}
+{"kata": "는 그녀", "frasa": "는 그녀", "padanan": ["memeluknya", "dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10576555", "rid": "11578844", "jarak": 2}}
+{"kata": "는 그녀 를", "frasa": "는 그녀 를", "padanan": ["memeluknya", "dia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10576555", "rid": "11578844", "jarak": 2}}
+{"kata": "는 꽃 을 좋아하", "frasa": "는 꽃 을 좋아하", "padanan": ["dia bilang dia suka bunga"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1587232", "rid": "4975299", "jarak": 2}}
+{"kata": "는 꽤 나 멋지다", "frasa": "는 꽤 나 멋지다", "padanan": ["lumayan hebat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9435540", "rid": "4083416", "jarak": 2}}
+{"kata": "는 대만의 수도 이다", "frasa": "는 대만의 수도 이다", "padanan": ["taipei adalah ibu kota taiwan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13547835", "rid": "11633947", "jarak": 2}}
+{"kata": "는 바나나 를 먹지", "frasa": "는 바나나 를 먹지", "padanan": ["makan pisang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13542264", "rid": "5018086", "jarak": 2}}
+{"kata": "는 북한", "frasa": "는 북한", "padanan": ["korea"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13189822", "rid": "11781685", "jarak": 2}}
+{"kata": "는 붉다", "frasa": "는 붉다", "padanan": ["darah berwarna merah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304943", "rid": "10332235", "jarak": 2}}
+{"kata": "는 사과 를 먹", "frasa": "는 사과 를 먹", "padanan": ["makan apel"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3581318", "rid": "11475116", "jarak": 2}}
+{"kata": "는 사람 있 어", "frasa": "는 사람 있 어", "padanan": ["ini ada orang yang kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710377", "rid": "5891467", "jarak": 2}}
+{"kata": "는 산", "frasa": "는 산", "padanan": ["gunung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5362", "rid": "3807520", "jarak": 2}}
+{"kata": "는 산 에", "frasa": "는 산 에", "padanan": ["di gunung", "berada di gunung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5362", "rid": "3807520", "jarak": 2}}
+{"kata": "는 산 에 있", "frasa": "는 산 에 있", "padanan": ["di gunung", "berada di gunung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5362", "rid": "3807520", "jarak": 2}}
+{"kata": "는 아프리카", "frasa": "는 아프리카", "padanan": ["afrika"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7337904", "rid": "13682381", "jarak": 2}}
+{"kata": "는 아프리카 에서", "frasa": "는 아프리카 에서", "padanan": ["di afrika"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7337904", "rid": "13682381", "jarak": 2}}
+{"kata": "는 어제", "frasa": "는 어제", "padanan": ["kemaren"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8306572", "rid": "3046372", "jarak": 2}}
+{"kata": "는 여기 서", "frasa": "는 여기 서", "padanan": ["sini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9383606", "rid": "1099193", "jarak": 2}}
+{"kata": "는 의사 이 예요", "frasa": "는 의사 이 예요", "padanan": ["adalah seorang dokter", "seorang dokter"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "505456", "rid": "7061854", "jarak": 2}}
+{"kata": "는 이틀 전에 돌아가", "frasa": "는 이틀 전에 돌아가", "padanan": ["berpulang dua hari yang lalu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1600280", "rid": "13851782", "jarak": 2}}
+{"kata": "는 일자리", "frasa": "는 일자리", "padanan": ["ada pekerjaan lagi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "는 자식 이 열", "frasa": "는 자식 이 열", "padanan": ["sepuluh anak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106403", "rid": "3452371", "jarak": 2}}
+{"kata": "는 전기", "frasa": "는 전기", "padanan": ["listrik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13548061", "rid": "11362361", "jarak": 2}}
+{"kata": "는 전세계 의 우표", "frasa": "는 전세계 의 우표", "padanan": ["mengumpulkan perangko dari seluruh dunia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1637171", "rid": "7163626", "jarak": 2}}
+{"kata": "는 정글", "frasa": "는 정글", "padanan": ["hutan", "rimba"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "11259930", "jarak": 2}}
+{"kata": "는 정글 의", "frasa": "는 정글 의", "padanan": ["hutan", "rimba"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "11259930", "jarak": 2}}
+{"kata": "는 정글 의 왕", "frasa": "는 정글 의 왕", "padanan": ["raja rimba", "raja hutan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "2788651", "jarak": 2}}
+{"kata": "는 죽었다", "frasa": "는 죽었다", "padanan": ["dia mati", "dia meninggal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104727", "rid": "11691150", "jarak": 2}}
+{"kata": "는 톰 과 놀", "frasa": "는 톰 과 놀", "padanan": ["bermain dengan tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8735002", "rid": "7022029", "jarak": 2}}
+{"kata": "는 프랑스의 수도 이다", "frasa": "는 프랑스의 수도 이다", "padanan": ["paris adalah ibukota dari prancis", "paris adalah ibu kota prancis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4963126", "rid": "4453137", "jarak": 2}}
+{"kata": "는 하루 종일", "frasa": "는 하루 종일", "padanan": ["sepanjang hari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3684990", "rid": "4303719", "jarak": 2}}
+{"kata": "는 한국", "frasa": "는 한국", "padanan": ["korea"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13172058", "rid": "11781685", "jarak": 2}}
+{"kata": "는 항상 자전거", "frasa": "는 항상 자전거", "padanan": ["selalu naik sepeda menuju"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11082860", "rid": "11082848", "jarak": 2}}
+{"kata": "는 항상 자전거 로", "frasa": "는 항상 자전거 로", "padanan": ["selalu naik sepeda menuju ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11082860", "rid": "11082848", "jarak": 2}}
+{"kata": "는 홀수 이다", "frasa": "는 홀수 이다", "padanan": ["lima adalah bilangan ganjil"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3752914", "rid": "11475114", "jarak": 2}}
+{"kata": "는 화장실", "frasa": "는 화장실", "padanan": ["kamar mandi", "toilet"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6083123", "rid": "11474996", "jarak": 2}}
+{"kata": "는 화장실 에", "frasa": "는 화장실 에", "padanan": ["ke toilet", "di kamar mandi"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3626685", "rid": "3626629", "jarak": 2}}
+{"kata": "는 화장실 에 가", "frasa": "는 화장실 에 가", "padanan": ["pergi ke toilet"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3626685", "rid": "3626629", "jarak": 2}}
+{"kata": "는지 설명", "frasa": "는지 설명", "padanan": ["hal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5388", "rid": "10200376", "jarak": 2}}
+{"kata": "는지 설명 하", "frasa": "는지 설명 하", "padanan": ["hal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5388", "rid": "10200376", "jarak": 2}}
+{"kata": "는지 잘", "frasa": "는지 잘", "padanan": ["tau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5364", "rid": "4230559", "jarak": 2}}
+{"kata": "다 들", "frasa": "다 들", "padanan": ["semua orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104887", "rid": "13376725", "jarak": 2}}
+{"kata": "다고 하 었 잖아", "frasa": "다고 하 었 잖아", "padanan": ["kan aku sudah bilang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4708230", "rid": "13028817", "jarak": 2}}
+{"kata": "다로 밥 먹 어", "frasa": "다로 밥 먹 어", "padanan": ["taro makan malam sudah siap"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13253013", "rid": "13700995", "jarak": 2}}
+{"kata": "당신 말", "frasa": "당신 말", "padanan": ["kau memang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105998", "rid": "4579865", "jarak": 2}}
+{"kata": "당신 말 이", "frasa": "당신 말 이", "padanan": ["kau memang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105998", "rid": "4579865", "jarak": 2}}
+{"kata": "당신 은 그분", "frasa": "당신 은 그분", "padanan": ["apakah kamu mengenal mereka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951771", "rid": "638805", "jarak": 2}}
+{"kata": "당신 은 그분 들", "frasa": "당신 은 그분 들", "padanan": ["apakah kamu mengenal mereka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951771", "rid": "638805", "jarak": 2}}
+{"kata": "당신 은 수박 을사", "frasa": "당신 은 수박 을사", "padanan": ["kamu sudah beli semangka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105137", "rid": "5879037", "jarak": 2}}
+{"kata": "당신 좀 자", "frasa": "당신 좀 자", "padanan": ["kamu tidur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5369", "rid": "10715984", "jarak": 2}}
+{"kata": "당신 좀 자 어야", "frasa": "당신 좀 자 어야", "padanan": ["kamu harus tidur", "kamu tidur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5369", "rid": "1063737", "jarak": 2}}
+{"kata": "당신의 생일", "frasa": "당신의 생일", "padanan": ["anda berulang tahun", "ulang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106003", "rid": "1032067", "jarak": 2}}
+{"kata": "당신의 생일 은", "frasa": "당신의 생일 은", "padanan": ["anda berulang tahun", "ulang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106003", "rid": "1032067", "jarak": 2}}
+{"kata": "당신의 생일 은 언제", "frasa": "당신의 생일 은 언제", "padanan": ["kapan anda berulang tahun", "kapan ulang tahunmu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106003", "rid": "1032067", "jarak": 2}}
+{"kata": "당장 죽", "frasa": "당장 죽", "padanan": ["cepat mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305138", "rid": "5029718", "jarak": 2}}
+{"kata": "당장 죽 고", "frasa": "당장 죽 고", "padanan": ["cepat mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305138", "rid": "5029718", "jarak": 2}}
+{"kata": "당장 죽 고 싶", "frasa": "당장 죽 고 싶", "padanan": ["aku ingin cepat mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305138", "rid": "5029718", "jarak": 2}}
+{"kata": "더 필요", "frasa": "더 필요", "padanan": ["lagi", "lain"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4440419", "rid": "4691950", "jarak": 2}}
+{"kata": "더 필요 한", "frasa": "더 필요 한", "padanan": ["ada lagi", "ada yang lain"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4440419", "rid": "4691950", "jarak": 2}}
+{"kata": "더 필요 한 거", "frasa": "더 필요 한 거", "padanan": ["ada yang lain", "ada lagi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4440419", "rid": "9666100", "jarak": 2}}
+{"kata": "던 적 이 있", "frasa": "던 적 이 있", "padanan": ["pernahkah kamu menjadi guru"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362258", "rid": "7269659", "jarak": 2}}
+{"kata": "도대체 뭐", "frasa": "도대체 뭐", "padanan": ["sebenarnya apa yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250658", "rid": "5177565", "jarak": 2}}
+{"kata": "도대체 뭐 가", "frasa": "도대체 뭐 가", "padanan": ["sebenarnya apa yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250658", "rid": "5177565", "jarak": 2}}
+{"kata": "도대체 뭐 가 일어나", "frasa": "도대체 뭐 가 일어나", "padanan": ["sebenarnya apa yang terjadi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250658", "rid": "5177565", "jarak": 2}}
+{"kata": "도안 되 ᆫ다", "frasa": "도안 되 ᆫ다", "padanan": ["itu omong kosong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105593", "rid": "4689953", "jarak": 2}}
+{"kata": "도와주 어야", "frasa": "도와주 어야", "padanan": ["harus menolong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13146414", "rid": "3494020", "jarak": 2}}
+{"kata": "도와주 어야 하", "frasa": "도와주 어야 하", "padanan": ["harus menolong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13146414", "rid": "3494020", "jarak": 2}}
+{"kata": "도와주 어야 하 는데", "frasa": "도와주 어야 하 는데", "padanan": ["aku harus menolong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13146414", "rid": "3494020", "jarak": 2}}
+{"kata": "돈 이 필요", "frasa": "돈 이 필요", "padanan": ["membutuhkan uang", "perlu uang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305060", "rid": "4321289", "jarak": 2}}
+{"kata": "돈 이 필요 하", "frasa": "돈 이 필요 하", "padanan": ["aku membutuhkan uang", "aku perlu uang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305060", "rid": "4321289", "jarak": 2}}
+{"kata": "돕 어", "frasa": "돕 어", "padanan": ["tolong aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355885", "rid": "11916766", "jarak": 2}}
+{"kata": "돕 어 주어", "frasa": "돕 어 주어", "padanan": ["tolong aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355885", "rid": "11916766", "jarak": 2}}
+{"kata": "동안 한국", "frasa": "동안 한국", "padanan": ["korea selama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119468", "rid": "11489831", "jarak": 2}}
+{"kata": "동안 한국 에서", "frasa": "동안 한국 에서", "padanan": ["di korea selama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119468", "rid": "11489831", "jarak": 2}}
+{"kata": "동안 한국 에서 살", "frasa": "동안 한국 에서 살", "padanan": ["tinggal di korea selama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119468", "rid": "11489831", "jarak": 2}}
+{"kata": "동의 하", "frasa": "동의 하", "padanan": ["aku setuju", "setuju"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368151", "rid": "7838433", "jarak": 2}}
+{"kata": "동의 하 어", "frasa": "동의 하 어", "padanan": ["aku setuju", "setuju"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368151", "rid": "7838433", "jarak": 2}}
+{"kata": "되 ᆫ 나라", "frasa": "되 ᆫ 나라", "padanan": ["negara yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3935491", "rid": "3935501", "jarak": 2}}
+{"kata": "되 ᆫ 나라 이다", "frasa": "되 ᆫ 나라 이다", "padanan": ["negara yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3935491", "rid": "3935501", "jarak": 2}}
+{"kata": "두 마리", "frasa": "두 마리", "padanan": ["dua ekor", "ekor"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3081414", "rid": "", "jarak": 1}}
+{"kata": "두 마리 를", "frasa": "두 마리 를", "padanan": ["dua ekor"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3081414", "rid": "", "jarak": 1}}
+{"kata": "두 마리 를 가지", "frasa": "두 마리 를 가지", "padanan": ["punya dua ekor"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3081414", "rid": "", "jarak": 1}}
+{"kata": "듣 어", "frasa": "듣 어", "padanan": ["dengar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355900", "rid": "4556878", "jarak": 2}}
+{"kata": "들어가기 전에", "frasa": "들어가기 전에", "padanan": ["sebelum"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6829691", "rid": "8864677", "jarak": 2}}
+{"kata": "들어오 어", "frasa": "들어오 어", "padanan": ["masuklah", "sini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363304", "rid": "11251707", "jarak": 2}}
+{"kata": "들어오 어요", "frasa": "들어오 어요", "padanan": ["masuklah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13162840", "rid": "11251707", "jarak": 2}}
+{"kata": "떠나 어요", "frasa": "떠나 어요", "padanan": ["akan berangkat", "berangkat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13152215", "rid": "5032937", "jarak": 2}}
+{"kata": "뚱뚱 하", "frasa": "뚱뚱 하", "padanan": ["gemuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106519", "rid": "1101406", "jarak": 2}}
+{"kata": "뚱뚱 하 어", "frasa": "뚱뚱 하 어", "padanan": ["gemuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106519", "rid": "1101406", "jarak": 2}}
+{"kata": "뜻 이", "frasa": "뜻 이", "padanan": ["artinya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3695235", "rid": "8902802", "jarak": 2}}
+{"kata": "뜻 이 에요", "frasa": "뜻 이 에요", "padanan": ["artinya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3695235", "rid": "8902802", "jarak": 2}}
+{"kata": "라이터 있 어", "frasa": "라이터 있 어", "padanan": ["kau punya korek api"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106505", "rid": "4407557", "jarak": 2}}
+{"kata": "러 가 ᆸ시다", "frasa": "러 가 ᆸ시다", "padanan": ["ayo kita pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236516", "rid": "13712784", "jarak": 2}}
+{"kata": "러 가 자", "frasa": "러 가 자", "padanan": ["kita pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236515", "rid": "13712784", "jarak": 2}}
+{"kata": "를 배우 어야", "frasa": "를 배우 어야", "padanan": ["aku harus belajar bahasa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13235969", "rid": "5268917", "jarak": 2}}
+{"kata": "를 배우 어야 하", "frasa": "를 배우 어야 하", "padanan": ["aku harus belajar bahasa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13235969", "rid": "5268917", "jarak": 2}}
+{"kata": "를 사랑 하 ᆫ다", "frasa": "를 사랑 하 ᆫ다", "padanan": ["orang menyukainya", "orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304981", "rid": "11420014", "jarak": 2}}
+{"kata": "를 탈수 있 어", "frasa": "를 탈수 있 어", "padanan": ["apakah kamu bisa bermain ski"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13160201", "rid": "13576086", "jarak": 2}}
+{"kata": "마시 ᆸ니까", "frasa": "마시 ᆸ니까", "padanan": ["anda ingin minum", "mau minum", "anda mau minum"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4587813", "rid": "4626380", "jarak": 2}}
+{"kata": "마실 것 이", "frasa": "마실 것 이", "padanan": ["menginginkan sesuatu untuk diminum"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106569", "rid": "4405177", "jarak": 2}}
+{"kata": "마실 것 이 있", "frasa": "마실 것 이 있", "padanan": ["menginginkan sesuatu untuk diminum"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106569", "rid": "4405177", "jarak": 2}}
+{"kata": "만나 ᆸ시다", "frasa": "만나 ᆸ시다", "padanan": ["sampai ketemu", "sampai jumpa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951665", "rid": "11908494", "jarak": 2}}
+{"kata": "만나 고 싶", "frasa": "만나 고 싶", "padanan": ["saya ingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13143778", "rid": "5196279", "jarak": 2}}
+{"kata": "만나 고 싶 은데요", "frasa": "만나 고 싶 은데요", "padanan": ["saya ingin bertemu dengan beliau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13143778", "rid": "5196279", "jarak": 2}}
+{"kata": "만자 어", "frasa": "만자 어", "padanan": ["sepanjang waktu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358623", "rid": "5026567", "jarak": 2}}
+{"kata": "많은 돈 을 가지", "frasa": "많은 돈 을 가지", "padanan": ["punya banyak uang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250345", "rid": "5087819", "jarak": 2}}
+{"kata": "말 도안 되 ᆫ다", "frasa": "말 도안 되 ᆫ다", "padanan": ["itu omong kosong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105593", "rid": "4689953", "jarak": 2}}
+{"kata": "말 이", "frasa": "말 이", "padanan": ["memang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105998", "rid": "4579865", "jarak": 2}}
+{"kata": "말 좀", "frasa": "말 좀", "padanan": ["yang sudah", "yang", "aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13174880", "rid": "13987459", "jarak": 2}}
+{"kata": "말 좀 믿", "frasa": "말 좀 믿", "padanan": ["pada yang sudah", "percaya pada yang", "pada", "yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13174880", "rid": "13987459", "jarak": 2}}
+{"kata": "맞 어", "frasa": "맞 어", "padanan": ["tepat sekali", "benar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8013129", "rid": "4345508", "jarak": 2}}
+{"kata": "먹 고 싶", "frasa": "먹 고 싶", "padanan": ["aku ingin makan", "makan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "11226942", "jarak": 2}}
+{"kata": "먹 어", "frasa": "먹 어", "padanan": ["makanlah", "makan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363395", "rid": "4691967", "jarak": 2}}
+{"kata": "명 을 고용 하", "frasa": "명 을 고용 하", "padanan": ["pabrik ban itu mempekerjakan orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681056", "rid": "1104781", "jarak": 2}}
+{"kata": "명 있다", "frasa": "명 있다", "padanan": ["mempunyai"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106403", "rid": "3452371", "jarak": 2}}
+{"kata": "모기 가나 ᆯ", "frasa": "모기 가나 ᆯ", "padanan": ["baru saja digigit nyamuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106682", "rid": "7497130", "jarak": 2}}
+{"kata": "모기 가나 ᆯ 물", "frasa": "모기 가나 ᆯ 물", "padanan": ["aku baru saja digigit nyamuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106682", "rid": "7497130", "jarak": 2}}
+{"kata": "모든 가족 이 키", "frasa": "모든 가족 이 키", "padanan": ["semua anggota keluarganya berbadan tinggi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13559619", "rid": "11470340", "jarak": 2}}
+{"kata": "목소리 를 듣", "frasa": "목소리 를 듣", "padanan": ["aku mendengar suara"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368449", "rid": "13704497", "jarak": 2}}
+{"kata": "목소리 를 듣 었", "frasa": "목소리 를 듣 었", "padanan": ["aku mendengar suara"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368449", "rid": "13704497", "jarak": 2}}
+{"kata": "못하 겠", "frasa": "못하 겠", "padanan": ["tetapi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4948585", "rid": "10006698", "jarak": 2}}
+{"kata": "못하 겠 어요", "frasa": "못하 겠 어요", "padanan": ["tetapi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4948585", "rid": "10006698", "jarak": 2}}
+{"kata": "무섭 습니다", "frasa": "무섭 습니다", "padanan": ["aku takut"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13194094", "rid": "8945916", "jarak": 2}}
+{"kata": "무성 영화 가 싫", "frasa": "무성 영화 가 싫", "padanan": ["saya benci film bisu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105369", "rid": "4556037", "jarak": 2}}
+{"kata": "무슨 일이", "frasa": "무슨 일이", "padanan": ["ada apa denganmu", "ada apa", "ada", "ada masalah apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1240298", "rid": "4405178", "jarak": 2}}
+{"kata": "무슨 일이 에요", "frasa": "무슨 일이 에요", "padanan": ["ada masalah apa", "ada apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13174332", "rid": "5177560", "jarak": 2}}
+{"kata": "무어 인가", "frasa": "무어 인가", "padanan": ["sesuatu telah", "sesuatu telah terjadi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368198", "rid": "2767455", "jarak": 2}}
+{"kata": "무엇 을", "frasa": "무엇 을", "padanan": ["apa yang sedang", "apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13172424", "rid": "3753188", "jarak": 2}}
+{"kata": "무엇 을 마시", "frasa": "무엇 을 마시", "padanan": ["mau minum apa", "ingin minum apa"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "4587813", "rid": "4410744", "jarak": 2}}
+{"kata": "무엇 을 마시 ᆸ니까", "frasa": "무엇 을 마시 ᆸ니까", "padanan": ["anda ingin minum apa", "mau minum apa", "anda mau minum apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4587813", "rid": "4626380", "jarak": 2}}
+{"kata": "무엇 을 찾", "frasa": "무엇 을 찾", "padanan": ["kamu sedang mencari apa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13183374", "rid": "7846842", "jarak": 2}}
+{"kata": "무엇 을 찾 고", "frasa": "무엇 을 찾 고", "padanan": ["apa yang sedang kamu cari", "kamu sedang mencari apa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13183374", "rid": "3806655", "jarak": 2}}
+{"kata": "무엇 을 하", "frasa": "무엇 을 하", "padanan": ["ngapain", "apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9211125", "rid": "6896185", "jarak": 2}}
+{"kata": "무엇 을 하 고", "frasa": "무엇 을 하 고", "padanan": ["ngapain", "sedang apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9211125", "rid": "6896185", "jarak": 2}}
+{"kata": "무엇 을 하시", "frasa": "무엇 을 하시", "padanan": ["kamu sedang apa", "kamu lagi ngapain", "apa yang kamu lakukan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13172424", "rid": "3804718", "jarak": 2}}
+{"kata": "무엇 을 하시 ᆸ니까", "frasa": "무엇 을 하시 ᆸ니까", "padanan": ["kamu lagi ngapain", "kamu sedang apa", "apa yang kamu lakukan", "apa yang sedang kamu lakukan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13172424", "rid": "6896185", "jarak": 2}}
+{"kata": "무엇 이 문제", "frasa": "무엇 이 문제", "padanan": ["masalah apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5383", "rid": "5177560", "jarak": 2}}
+{"kata": "무엇 이 문제 이", "frasa": "무엇 이 문제 이", "padanan": ["masalah apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5383", "rid": "5177560", "jarak": 2}}
+{"kata": "무엇 이 필요 하시", "frasa": "무엇 이 필요 하시", "padanan": ["kamu butuh apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13185621", "rid": "11227089", "jarak": 2}}
+{"kata": "물 이 따뜻하다", "frasa": "물 이 따뜻하다", "padanan": ["airnya hangat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105978", "rid": "12201554", "jarak": 2}}
+{"kata": "물 이 필요하다", "frasa": "물 이 필요하다", "padanan": ["butuh air"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105963", "rid": "4445944", "jarak": 2}}
+{"kata": "물 좀", "frasa": "물 좀", "padanan": ["aku air"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12212821", "rid": "7061810", "jarak": 2}}
+{"kata": "물 좀 주", "frasa": "물 좀 주", "padanan": ["tolong beri aku air"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12212821", "rid": "7061810", "jarak": 2}}
+{"kata": "물 좀 주 세요", "frasa": "물 좀 주 세요", "padanan": ["tolong beri aku air"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12212821", "rid": "7061810", "jarak": 2}}
+{"kata": "물고기 좋아하 나요", "frasa": "물고기 좋아하 나요", "padanan": ["apakah kamu suka ikan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5383170", "rid": "11345256", "jarak": 2}}
+{"kata": "뭐 에 쓰 려고", "frasa": "뭐 에 쓰 려고", "padanan": ["untuk apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710368", "rid": "4556925", "jarak": 2}}
+{"kata": "뭐 찾 으세요", "frasa": "뭐 찾 으세요", "padanan": ["kamu sedang mencari apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13183367", "rid": "7846842", "jarak": 2}}
+{"kata": "뭐 하 고 있", "frasa": "뭐 하 고 있", "padanan": ["apa yang sedang kamu lakukan", "kamu sedang apa", "kamu lagi ngapain", "apa yang kamu lakukan"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "11105696", "rid": "3753188", "jarak": 2}}
+{"kata": "뭐 하 니", "frasa": "뭐 하 니", "padanan": ["apa yang kamu lakukan", "kamu sedang apa", "kamu lagi ngapain"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13185674", "rid": "4230837", "jarak": 2}}
+{"kata": "뭐 하 러", "frasa": "뭐 하 러", "padanan": ["untuk apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367614", "rid": "4556925", "jarak": 2}}
+{"kata": "민주주의 가", "frasa": "민주주의 가", "padanan": ["itu demokrasi"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13203664", "rid": "13678587", "jarak": 2}}
+{"kata": "믿 니", "frasa": "믿 니", "padanan": ["kau percaya pada", "percaya pada"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8522928", "rid": "4184021", "jarak": 2}}
+{"kata": "믿 어주", "frasa": "믿 어주", "padanan": ["pada", "tolong percaya pada", "percaya pada", "percaya"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13174880", "rid": "13987459", "jarak": 2}}
+{"kata": "밀 어", "frasa": "밀 어", "padanan": ["dorong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13111672", "rid": "4556865", "jarak": 2}}
+{"kata": "바나나 를 먹지", "frasa": "바나나 를 먹지", "padanan": ["makan pisang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13542264", "rid": "5018086", "jarak": 2}}
+{"kata": "바닷가 로 가 자", "frasa": "바닷가 로 가 자", "padanan": ["mari kita pergi ke pantai"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "938443", "rid": "4449993", "jarak": 2}}
+{"kata": "바쁘 세요", "frasa": "바쁘 세요", "padanan": ["anda sibuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "500823", "rid": "14049903", "jarak": 2}}
+{"kata": "배우 이 ᆸ니다", "frasa": "배우 이 ᆸ니다", "padanan": ["adalah aktor"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2088346", "rid": "7153024", "jarak": 2}}
+{"kata": "베이징 은", "frasa": "베이징 은", "padanan": ["beijing"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "10842098", "rid": "12816280", "jarak": 2}}
+{"kata": "별로 이 라서", "frasa": "별로 이 라서", "padanan": ["kalau penjelasannya kurang baik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4861575", "rid": "4144780", "jarak": 2}}
+{"kata": "병원 에 가 자", "frasa": "병원 에 가 자", "padanan": ["ayo kita ke rumah sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106131", "rid": "13684387", "jarak": 2}}
+{"kata": "병원 으로 가 ᆸ시다", "frasa": "병원 으로 가 ᆸ시다", "padanan": ["ayo kita ke rumah sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106130", "rid": "13684387", "jarak": 2}}
+{"kata": "병원 이 어디", "frasa": "병원 이 어디", "padanan": ["mana rumah sakit"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3684994", "rid": "4642714", "jarak": 2}}
+{"kata": "병원 이 어디 이", "frasa": "병원 이 어디 이", "padanan": ["mana rumah sakit"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3684994", "rid": "4642714", "jarak": 2}}
+{"kata": "보 러 가 ᆸ시다", "frasa": "보 러 가 ᆸ시다", "padanan": ["ayo kita pergi ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236516", "rid": "13712784", "jarak": 2}}
+{"kata": "보 러 가 자", "frasa": "보 러 가 자", "padanan": ["kita pergi ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236515", "rid": "13712784", "jarak": 2}}
+{"kata": "보다 동생 을 더", "frasa": "보다 동생 을 더", "padanan": ["ibuku menyukai adikku lebih dari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358408", "rid": "4731718", "jarak": 2}}
+{"kata": "보이 어주 시 ᆯ래", "frasa": "보이 어주 시 ᆯ래", "padanan": ["boleh saya lihat yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4748065", "rid": "13580523", "jarak": 2}}
+{"kata": "부탁 은 하나 뿐", "frasa": "부탁 은 하나 뿐", "padanan": ["aku hanya punya satu permintaan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4965203", "rid": "10964228", "jarak": 2}}
+{"kata": "비 가", "frasa": "비 가", "padanan": ["hujan"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "11105386", "rid": "4410670", "jarak": 2}}
+{"kata": "비 가 내리", "frasa": "비 가 내리", "padanan": ["hujan turun", "turun hujan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "465577", "rid": "11159917", "jarak": 2}}
+{"kata": "비 가 내리 어서", "frasa": "비 가 내리 어서", "padanan": ["hujan turun"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "465577", "rid": "11159917", "jarak": 2}}
+{"kata": "비 가 안", "frasa": "비 가 안", "padanan": ["tidak hujan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4737188", "rid": "13328891", "jarak": 2}}
+{"kata": "비 가 안 오", "frasa": "비 가 안 오", "padanan": ["tidak hujan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4737188", "rid": "13328891", "jarak": 2}}
+{"kata": "비 가오", "frasa": "비 가오", "padanan": ["turun hujan", "sedang turun hujan"], "hitung": 3, "bukti": {"sumber": "korpus-paralel", "sid": "13172492", "rid": "1104735", "jarak": 2}}
+{"kata": "비 가오 ᆯ", "frasa": "비 가오 ᆯ", "padanan": ["akan turun hujan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "6820038", "rid": "4410678", "jarak": 2}}
+{"kata": "비 가오 ᆯ 것", "frasa": "비 가오 ᆯ 것", "padanan": ["akan turun hujan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "6820038", "rid": "4410678", "jarak": 2}}
+{"kata": "빌리 어주 ᆯ래", "frasa": "빌리 어주 ᆯ래", "padanan": ["aku pinjam", "aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8988948", "rid": "5013277", "jarak": 2}}
+{"kata": "빨리 하 ᆯ수록 좋다", "frasa": "빨리 하 ᆯ수록 좋다", "padanan": ["lebih cepat lebih baik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6820032", "rid": "11259782", "jarak": 2}}
+{"kata": "뻥 이", "frasa": "뻥 이", "padanan": ["cuma bercanda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2846029", "rid": "7846598", "jarak": 2}}
+{"kata": "뻥 이 야", "frasa": "뻥 이 야", "padanan": ["cuma bercanda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2846029", "rid": "7846598", "jarak": 2}}
+{"kata": "사 었", "frasa": "사 었", "padanan": ["beli", "membeli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710372", "rid": "7848333", "jarak": 2}}
+{"kata": "사 었 어", "frasa": "사 었 어", "padanan": ["beli", "membeli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710372", "rid": "7848333", "jarak": 2}}
+{"kata": "사과 를 먹", "frasa": "사과 를 먹", "padanan": ["makan apel"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3581318", "rid": "11475116", "jarak": 2}}
+{"kata": "사과 를 먹 고", "frasa": "사과 를 먹 고", "padanan": ["sedang makan apel"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3581318", "rid": "11475116", "jarak": 2}}
+{"kata": "사과 하 ᆯ게", "frasa": "사과 하 ᆯ게", "padanan": ["mohon maaf"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363411", "rid": "4556948", "jarak": 2}}
+{"kata": "사과 하 어야", "frasa": "사과 하 어야", "padanan": ["harus minta maaf"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13177640", "rid": "3941852", "jarak": 2}}
+{"kata": "사과 하 어야 하", "frasa": "사과 하 어야 하", "padanan": ["harus minta maaf"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13177640", "rid": "3941852", "jarak": 2}}
+{"kata": "사람 누구", "frasa": "사람 누구", "padanan": ["siapa orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106260", "rid": "741127", "jarak": 2}}
+{"kata": "사람 은", "frasa": "사람 은", "padanan": ["orang itu", "orang"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "11106259", "rid": "13650037", "jarak": 2}}
+{"kata": "사람 이 ᆸ니다", "frasa": "사람 이 ᆸ니다", "padanan": ["saya orang", "orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119522", "rid": "11781685", "jarak": 2}}
+{"kata": "사람 이 약간 다치", "frasa": "사람 이 약간 다치", "padanan": ["orang mengalami luka ringan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5526649", "rid": "11160576", "jarak": 2}}
+{"kata": "사람 있 어", "frasa": "사람 있 어", "padanan": ["ada orang yang kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710377", "rid": "5891467", "jarak": 2}}
+{"kata": "사람 한테 너무 기대", "frasa": "사람 한테 너무 기대", "padanan": ["berharap terlalu banyak padanya", "terlalu berharap padanya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362071", "rid": "4734023", "jarak": 2}}
+{"kata": "사람들 은 서로 포옹", "frasa": "사람들 은 서로 포옹", "padanan": ["mereka berpelukan", "mereka saling berpelukan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363450", "rid": "11555841", "jarak": 2}}
+{"kata": "사랑 하 ᆫ다", "frasa": "사랑 하 ᆫ다", "padanan": ["orang menyukainya", "orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304981", "rid": "11420014", "jarak": 2}}
+{"kata": "사랑 하 어요", "frasa": "사랑 하 어요", "padanan": ["saya cinta kamu", "cinta mencintai cinta"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "330719", "rid": "367205", "jarak": 2}}
+{"kata": "사전 을", "frasa": "사전 을", "padanan": ["kamus", "kamus enggak"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13194811", "rid": "9665405", "jarak": 2}}
+{"kata": "사전 이 있 나요", "frasa": "사전 이 있 나요", "padanan": ["apakah kamu punya kamus", "kamu punya kamus enggak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13194812", "rid": "9665404", "jarak": 2}}
+{"kata": "사진 최근 거", "frasa": "사진 최근 거", "padanan": ["ini gambar yang tadi", "ini adalah foto terbaru"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5363", "rid": "3807522", "jarak": 2}}
+{"kata": "산 에", "frasa": "산 에", "padanan": ["berada di gunung", "di gunung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5362", "rid": "4230562", "jarak": 2}}
+{"kata": "산 에 있", "frasa": "산 에 있", "padanan": ["berada di gunung", "di gunung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5362", "rid": "4230562", "jarak": 2}}
+{"kata": "산 에 있 었", "frasa": "산 에 있 었", "padanan": ["sudah berada di gunung", "di gunung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5362", "rid": "4230562", "jarak": 2}}
+{"kata": "살 이 ᆸ니다", "frasa": "살 이 ᆸ니다", "padanan": ["berumur", "tahun"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5356", "rid": "2167927", "jarak": 2}}
+{"kata": "상관없 어", "frasa": "상관없 어", "padanan": ["gue gak peduli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10572252", "rid": "11578843", "jarak": 2}}
+{"kata": "새 가", "frasa": "새 가", "padanan": ["burung", "burung burung"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363296", "rid": "12438598", "jarak": 2}}
+{"kata": "새 가 날", "frasa": "새 가 날", "padanan": ["burung terbang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363296", "rid": "12438598", "jarak": 2}}
+{"kata": "새 가 날 고", "frasa": "새 가 날 고", "padanan": ["burung terbang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363296", "rid": "12438598", "jarak": 2}}
+{"kata": "새 가 노래", "frasa": "새 가 노래", "padanan": ["burung burung bernyanyi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363295", "rid": "11251127", "jarak": 2}}
+{"kata": "새 가 노래 하", "frasa": "새 가 노래 하", "padanan": ["burung burung bernyanyi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363295", "rid": "11251127", "jarak": 2}}
+{"kata": "생각 하", "frasa": "생각 하", "padanan": ["pikir kau", "kau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106166", "rid": "4329152", "jarak": 2}}
+{"kata": "생각 하 ᆫ다", "frasa": "생각 하 ᆫ다", "padanan": ["pikir kau", "kau"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106166", "rid": "4329152", "jarak": 2}}
+{"kata": "생신 은", "frasa": "생신 은", "padanan": ["ulang tahunmu", "berulang tahun"], "hitung": 3, "bukti": {"sumber": "korpus-paralel", "sid": "13222123", "rid": "366005", "jarak": 2}}
+{"kata": "생일 이", "frasa": "생일 이", "padanan": ["berulang tahun", "ulang tahun", "ulang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119559", "rid": "1032067", "jarak": 2}}
+{"kata": "서두르 어", "frasa": "서두르 어", "padanan": ["buruan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "4710369", "rid": "4556844", "jarak": 2}}
+{"kata": "서부터 시작", "frasa": "서부터 시작", "padanan": ["mulai dari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "서부터 시작 하", "frasa": "서부터 시작 하", "padanan": ["mulai dari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "서부터 시작 하 ᆯ지", "frasa": "서부터 시작 하 ᆯ지", "padanan": ["tahu mulai dari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "서운 하", "frasa": "서운 하", "padanan": ["aku sangat kecewa", "sangat kecewa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2654583", "rid": "11248649", "jarak": 2}}
+{"kata": "서운 하 어요", "frasa": "서운 하 어요", "padanan": ["saya sangat kecewa", "aku sangat kecewa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2654583", "rid": "11791522", "jarak": 2}}
+{"kata": "성 에", "frasa": "성 에", "padanan": ["di istana"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "10854507", "rid": "10854525", "jarak": 2}}
+{"kata": "성 에 살", "frasa": "성 에 살", "padanan": ["tinggal di istana"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "10854507", "rid": "10854525", "jarak": 2}}
+{"kata": "성 에 살 ᆸ니다", "frasa": "성 에 살 ᆸ니다", "padanan": ["tinggal di istana"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "10854507", "rid": "10854525", "jarak": 2}}
+{"kata": "성탄 을", "frasa": "성탄 을", "padanan": ["hari natal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951662", "rid": "11210365", "jarak": 2}}
+{"kata": "소설 을 쓰", "frasa": "소설 을 쓰", "padanan": ["sedang menulis novel"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106763", "rid": "12465431", "jarak": 2}}
+{"kata": "소설 을 쓰 고", "frasa": "소설 을 쓰 고", "padanan": ["sedang menulis novel"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106763", "rid": "12465431", "jarak": 2}}
+{"kata": "수 있 길 바라", "frasa": "수 있 길 바라", "padanan": ["aku harap aku bisa melakukannya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3716054", "rid": "3716062", "jarak": 2}}
+{"kata": "수박 을사 었 니", "frasa": "수박 을사 었 니", "padanan": ["kamu sudah beli semangka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105136", "rid": "5879037", "jarak": 2}}
+{"kata": "수박 좋아하", "frasa": "수박 좋아하", "padanan": ["suka semangka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8386258", "rid": "4582678", "jarak": 2}}
+{"kata": "수박 좋아하 어", "frasa": "수박 좋아하 어", "padanan": ["suka semangka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8386258", "rid": "4582678", "jarak": 2}}
+{"kata": "숙이 어", "frasa": "숙이 어", "padanan": ["awas kepala"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106942", "rid": "10714342", "jarak": 2}}
+{"kata": "숙제 는 스스로", "frasa": "숙제 는 스스로", "padanan": ["kerjakan pr mu sendiri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250744", "rid": "9677037", "jarak": 2}}
+{"kata": "숙제 는 스스로 하", "frasa": "숙제 는 스스로 하", "padanan": ["kerjakan pr mu sendiri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250744", "rid": "9677037", "jarak": 2}}
+{"kata": "스키 를 탈수 있", "frasa": "스키 를 탈수 있", "padanan": ["apakah kamu bisa bermain ski"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13160201", "rid": "13576086", "jarak": 2}}
+{"kata": "시 ᆸ니까", "frasa": "시 ᆸ니까", "padanan": ["kalian"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13220231", "rid": "4924453", "jarak": 2}}
+{"kata": "시 에 떠나", "frasa": "시 에 떠나", "padanan": ["kau akan berangkat", "berangkat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13152215", "rid": "5032937", "jarak": 2}}
+{"kata": "시 에 떠나 어요", "frasa": "시 에 떠나 어요", "padanan": ["kau akan berangkat", "berangkat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13152215", "rid": "5032937", "jarak": 2}}
+{"kata": "시간 이", "frasa": "시간 이", "padanan": ["punya waktu", "waktu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681023", "rid": "3362980", "jarak": 2}}
+{"kata": "시간 이 에요", "frasa": "시간 이 에요", "padanan": ["waktu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10297021", "rid": "5885793", "jarak": 2}}
+{"kata": "시간 있", "frasa": "시간 있", "padanan": ["apakah ada waktu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5364", "rid": "4230559", "jarak": 2}}
+{"kata": "시간 있 는지", "frasa": "시간 있 는지", "padanan": ["tau apakah ada waktu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5364", "rid": "4230559", "jarak": 2}}
+{"kata": "시간 있 는지 잘", "frasa": "시간 있 는지 잘", "padanan": ["tau apakah ada waktu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5364", "rid": "4230559", "jarak": 2}}
+{"kata": "시계 얼마 이 예요", "frasa": "시계 얼마 이 예요", "padanan": ["berapa harga jam tangan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8394915", "rid": "3963658", "jarak": 2}}
+{"kata": "시끄럽 어", "frasa": "시끄럽 어", "padanan": ["berisik", "diam"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305163", "rid": "4345627", "jarak": 2}}
+{"kata": "시작 하 ᆯ지", "frasa": "시작 하 ᆯ지", "padanan": ["tahu mulai"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "시작 하 ᆯ지 잘", "frasa": "시작 하 ᆯ지 잘", "padanan": ["tahu mulai"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "신 만이 알 실", "frasa": "신 만이 알 실", "padanan": ["hanya tuhan yang tahu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4719747", "rid": "12245355", "jarak": 2}}
+{"kata": "신 을 믿", "frasa": "신 을 믿", "padanan": ["percaya pada tuhan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13141782", "rid": "1019412", "jarak": 2}}
+{"kata": "신 을 믿 어요", "frasa": "신 을 믿 어요", "padanan": ["percaya pada tuhan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13141783", "rid": "1019412", "jarak": 2}}
+{"kata": "신 이시여", "frasa": "신 이시여", "padanan": ["alhamdulillah", "puji tuhan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106956", "rid": "11613964", "jarak": 2}}
+{"kata": "신 이시여 감사합니다", "frasa": "신 이시여 감사합니다", "padanan": ["puji tuhan", "alhamdulillah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106956", "rid": "12059146", "jarak": 2}}
+{"kata": "신경 안 쓰 어", "frasa": "신경 안 쓰 어", "padanan": ["gue gak peduli", "tidak peduli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13202264", "rid": "11578843", "jarak": 2}}
+{"kata": "실례 이", "frasa": "실례 이", "padanan": ["permisi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "911908", "rid": "11464984", "jarak": 2}}
+{"kata": "실례 이 지만", "frasa": "실례 이 지만", "padanan": ["permisi anda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "911908", "rid": "11464984", "jarak": 2}}
+{"kata": "심심 하", "frasa": "심심 하", "padanan": ["aku bosan", "bosan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13150917", "rid": "4582652", "jarak": 2}}
+{"kata": "심심 하 어", "frasa": "심심 하 어", "padanan": ["bosan", "aku bosan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13150918", "rid": "3669330", "jarak": 2}}
+{"kata": "심심 하 어요", "frasa": "심심 하 어요", "padanan": ["saya bosan", "aku bosan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13150917", "rid": "3669330", "jarak": 2}}
+{"kata": "싶 니", "frasa": "싶 니", "padanan": ["anda ingin", "ingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7166507", "rid": "4622885", "jarak": 2}}
+{"kata": "싶 어요", "frasa": "싶 어요", "padanan": ["saya suka", "ingin", "aku ingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "12289316", "jarak": 2}}
+{"kata": "쌍둥이 언니 가 있다", "frasa": "쌍둥이 언니 가 있다", "padanan": ["punya saudara kembar kakak perempuan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4965202", "rid": "4733907", "jarak": 2}}
+{"kata": "아래 를", "frasa": "아래 를", "padanan": ["di bawah ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358318", "rid": "4556932", "jarak": 2}}
+{"kata": "아래 를 보", "frasa": "아래 를 보", "padanan": ["lihat di bawah ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358318", "rid": "4556932", "jarak": 2}}
+{"kata": "아래 를 보 어", "frasa": "아래 를 보 어", "padanan": ["lihat di bawah ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358318", "rid": "4556932", "jarak": 2}}
+{"kata": "아래 의", "frasa": "아래 의", "padanan": ["di bawah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250468", "rid": "5053344", "jarak": 2}}
+{"kata": "아래 의 문장", "frasa": "아래 의 문장", "padanan": ["baca tulisan di bawah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250468", "rid": "5053344", "jarak": 2}}
+{"kata": "아래 의 문장 을", "frasa": "아래 의 문장 을", "padanan": ["baca tulisan di bawah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250468", "rid": "5053344", "jarak": 2}}
+{"kata": "아름답 으시", "frasa": "아름답 으시", "padanan": ["kamu cantik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4739152", "rid": "12747656", "jarak": 2}}
+{"kata": "아름답 으시 네요", "frasa": "아름답 으시 네요", "padanan": ["kamu cantik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4739152", "rid": "12747656", "jarak": 2}}
+{"kata": "아무도 그 를 믿", "frasa": "아무도 그 를 믿", "padanan": ["ada yang percaya padanya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8248403", "rid": "4396603", "jarak": 2}}
+{"kata": "아빠 에 그 아들", "frasa": "아빠 에 그 아들", "padanan": ["seperti ayah seperti anak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305189", "rid": "776022", "jarak": 2}}
+{"kata": "아직 저녁 을 안", "frasa": "아직 저녁 을 안", "padanan": ["sudah makan malam belum"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6845340", "rid": "5198247", "jarak": 2}}
+{"kata": "아프리카 에서", "frasa": "아프리카 에서", "padanan": ["di afrika"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7337904", "rid": "13682381", "jarak": 2}}
+{"kata": "안 드세", "frasa": "안 드세", "padanan": ["tidak makan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10609012", "rid": "13010365", "jarak": 2}}
+{"kata": "안 드세 어요", "frasa": "안 드세 어요", "padanan": ["tidak makan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10609012", "rid": "13010365", "jarak": 2}}
+{"kata": "안 무섭", "frasa": "안 무섭", "padanan": ["tidak takut", "enggak takut"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106014", "rid": "7024463", "jarak": 2}}
+{"kata": "안 무섭 어", "frasa": "안 무섭 어", "padanan": ["tidak takut", "enggak takut"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106014", "rid": "7024463", "jarak": 2}}
+{"kata": "안 쓰", "frasa": "안 쓰", "padanan": ["gak", "tidak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13202264", "rid": "11578843", "jarak": 2}}
+{"kata": "안 쓰 어", "frasa": "안 쓰 어", "padanan": ["gak", "tidak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13202264", "rid": "11578843", "jarak": 2}}
+{"kata": "안녕 하시", "frasa": "안녕 하시", "padanan": ["selamat sore"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13174764", "rid": "4691985", "jarak": 2}}
+{"kata": "안녕 하시 ᆸ니까", "frasa": "안녕 하시 ᆸ니까", "padanan": ["selamat sore"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13174764", "rid": "4691985", "jarak": 2}}
+{"kata": "안녕하세요 세계", "frasa": "안녕하세요 세계", "padanan": ["halo dunia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1078300", "rid": "7163253", "jarak": 2}}
+{"kata": "알 겠", "frasa": "알 겠", "padanan": ["aku mengerti"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363299", "rid": "4701352", "jarak": 2}}
+{"kata": "알 겠 어", "frasa": "알 겠 어", "padanan": ["aku mengerti"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363299", "rid": "4701352", "jarak": 2}}
+{"kata": "알 어", "frasa": "알 어", "padanan": ["aku tahu", "saya tahu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363298", "rid": "11306625", "jarak": 2}}
+{"kata": "알래스카 에 살", "frasa": "알래스카 에 살", "padanan": ["saya tinggal di alaska"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12835316", "rid": "12850127", "jarak": 2}}
+{"kata": "알래스카 에 살 어요", "frasa": "알래스카 에 살 어요", "padanan": ["saya tinggal di alaska"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12835316", "rid": "12850127", "jarak": 2}}
+{"kata": "앞에서 었", "frasa": "앞에서 었", "padanan": ["berdiri di depan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11107543", "rid": "11769198", "jarak": 2}}
+{"kata": "앞에서 었 다", "frasa": "앞에서 었 다", "padanan": ["berdiri di depan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11107543", "rid": "11769198", "jarak": 2}}
+{"kata": "약속 하", "frasa": "약속 하", "padanan": ["aku janji"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363486", "rid": "4327321", "jarak": 2}}
+{"kata": "약속 하 ᆯ게", "frasa": "약속 하 ᆯ게", "padanan": ["aku janji"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363486", "rid": "4327321", "jarak": 2}}
+{"kata": "어 질 예정 이다", "frasa": "어 질 예정 이다", "padanan": ["selanjutnya akan berlangsung pada bulan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11107608", "rid": "11229287", "jarak": 2}}
+{"kata": "어디 가", "frasa": "어디 가", "padanan": ["mau ke mana", "mana", "pergi ke mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9383242", "rid": "4607167", "jarak": 2}}
+{"kata": "어디 가 고 싶", "frasa": "어디 가 고 싶", "padanan": ["ingin pergi ke mana"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "3421775", "rid": "4622885", "jarak": 2}}
+{"kata": "어디 가 니", "frasa": "어디 가 니", "padanan": ["kamu mau ke mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9383242", "rid": "4607167", "jarak": 2}}
+{"kata": "어디 서부터", "frasa": "어디 서부터", "padanan": ["dari mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "어디 서부터 시작", "frasa": "어디 서부터 시작", "padanan": ["mulai dari mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "어디 서부터 시작 하", "frasa": "어디 서부터 시작 하", "padanan": ["mulai dari mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362091", "rid": "5386263", "jarak": 2}}
+{"kata": "어디 에", "frasa": "어디 에", "padanan": ["mau ke mana", "ke mana", "mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1084668", "rid": "4607167", "jarak": 2}}
+{"kata": "어디 에 가", "frasa": "어디 에 가", "padanan": ["akan pergi ke mana", "pergi ke mana", "mau pergi ke mana", "mau ke mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1084668", "rid": "4604227", "jarak": 2}}
+{"kata": "어디 에 가는", "frasa": "어디 에 가는", "padanan": ["mau pergi ke mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250249", "rid": "4604211", "jarak": 2}}
+{"kata": "어디 에 가는 중", "frasa": "어디 에 가는 중", "padanan": ["mau pergi ke mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250249", "rid": "4604211", "jarak": 2}}
+{"kata": "어디 출신 이 세요", "frasa": "어디 출신 이 세요", "padanan": ["dari mana anda berasal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119553", "rid": "11244575", "jarak": 2}}
+{"kata": "어떻게 오 었 어요", "frasa": "어떻게 오 었 어요", "padanan": ["ada yang bisa saya bantu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13117391", "rid": "4407497", "jarak": 2}}
+{"kata": "어떻게 오시 었 어요", "frasa": "어떻게 오시 었 어요", "padanan": ["ada yang bisa saya bantu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13117390", "rid": "4407497", "jarak": 2}}
+{"kata": "어야 하", "frasa": "어야 하", "padanan": ["hati", "harus"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "532207", "rid": "532204", "jarak": 2}}
+{"kata": "어야 하 는데", "frasa": "어야 하 는데", "padanan": ["aku harus"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13146414", "rid": "3494020", "jarak": 2}}
+{"kata": "어제 는 일요일", "frasa": "어제 는 일요일", "padanan": ["kemarin hari minggu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105205", "rid": "13668433", "jarak": 2}}
+{"kata": "어제 는 일요일 이", "frasa": "어제 는 일요일 이", "padanan": ["kemarin hari minggu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105205", "rid": "13668433", "jarak": 2}}
+{"kata": "어주 ᆯ래", "frasa": "어주 ᆯ래", "padanan": ["pinjam"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8988948", "rid": "5013277", "jarak": 2}}
+{"kata": "어주 시", "frasa": "어주 시", "padanan": ["silakan", "tolong", "saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250468", "rid": "5053344", "jarak": 2}}
+{"kata": "어주 시 ᆸ시오", "frasa": "어주 시 ᆸ시오", "padanan": ["silakan", "tolong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250468", "rid": "5053344", "jarak": 2}}
+{"kata": "어째서 알 고", "frasa": "어째서 알 고", "padanan": ["bagaimana kau bisa mengetahuinya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710393", "rid": "4311909", "jarak": 2}}
+{"kata": "어째서 알 고 있", "frasa": "어째서 알 고 있", "padanan": ["bagaimana kau bisa mengetahuinya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710393", "rid": "4311909", "jarak": 2}}
+{"kata": "언어 를", "frasa": "언어 를", "padanan": ["bahasa bahasa", "bahasa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363839", "rid": "4963131", "jarak": 2}}
+{"kata": "언어 를 배우", "frasa": "언어 를 배우", "padanan": ["belajar bahasa bahasa", "belajar bahasa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363839", "rid": "4963131", "jarak": 2}}
+{"kata": "언어 를 배우 고", "frasa": "언어 를 배우 고", "padanan": ["sedang belajar bahasa"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "13215097", "rid": "13217295", "jarak": 2}}
+{"kata": "언어 를 배우 는", "frasa": "언어 를 배우 는", "padanan": ["belajar bahasa bahasa", "belajar bahasa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363839", "rid": "4963131", "jarak": 2}}
+{"kata": "얼마나 걸리 나요", "frasa": "얼마나 걸리 나요", "padanan": ["butuh waktu berapa lama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13152193", "rid": "3369267", "jarak": 2}}
+{"kata": "에 가 ᆸ니다", "frasa": "에 가 ᆸ니다", "padanan": ["saya pergi ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8700737", "rid": "", "jarak": 1}}
+{"kata": "에 가 고 싶", "frasa": "에 가 고 싶", "padanan": ["ingin pergi ke", "aku ingin pergi ke"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "961977", "rid": "4622885", "jarak": 2}}
+{"kata": "에 가 어야", "frasa": "에 가 어야", "padanan": ["harus berangkat", "kamu harus berangkat", "harus pergi ke"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "13215163", "rid": "13217293", "jarak": 2}}
+{"kata": "에 가 어야 되", "frasa": "에 가 어야 되", "padanan": ["kamu harus berangkat", "harus berangkat"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13215169", "rid": "13217293", "jarak": 2}}
+{"kata": "에 가 어야 하", "frasa": "에 가 어야 하", "padanan": ["harus pergi ke", "kamu harus berangkat", "harus berangkat"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3626685", "rid": "3626629", "jarak": 2}}
+{"kata": "에 가 자", "frasa": "에 가 자", "padanan": ["ayo kita ke", "ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106131", "rid": "13684387", "jarak": 2}}
+{"kata": "에 그 아들", "frasa": "에 그 아들", "padanan": ["seperti ayah seperti anak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305189", "rid": "776022", "jarak": 2}}
+{"kata": "에 는 일자리", "frasa": "에 는 일자리", "padanan": ["ada pekerjaan lagi di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "에 있", "frasa": "에 있", "padanan": ["ada di", "di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6083123", "rid": "11474996", "jarak": 2}}
+{"kata": "에 있 어요", "frasa": "에 있 어요", "padanan": ["ada di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6083123", "rid": "11474996", "jarak": 2}}
+{"kata": "에서 태어나 었 습니다", "frasa": "에서 태어나 었 습니다", "padanan": ["saya lahir di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13189760", "rid": "12507300", "jarak": 2}}
+{"kata": "에서 태어나 었 어요", "frasa": "에서 태어나 었 어요", "padanan": ["saya lahir di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13189759", "rid": "12507300", "jarak": 2}}
+{"kata": "엔 으로 충분 한가", "frasa": "엔 으로 충분 한가", "padanan": ["apakah seribu yen cukup"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106713", "rid": "1046589", "jarak": 2}}
+{"kata": "여기 나 혼자", "frasa": "여기 나 혼자", "padanan": ["aku sendirian di sini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106118", "rid": "10675240", "jarak": 2}}
+{"kata": "여기 나 혼자 이", "frasa": "여기 나 혼자 이", "padanan": ["aku sendirian di sini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106118", "rid": "10675240", "jarak": 2}}
+{"kata": "여기 서", "frasa": "여기 서", "padanan": ["dari sini", "di sini", "sini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363466", "rid": "11228525", "jarak": 2}}
+{"kata": "여기 요", "frasa": "여기 요", "padanan": ["woi", "hei"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13175053", "rid": "11519900", "jarak": 2}}
+{"kata": "여기 정말 덥", "frasa": "여기 정말 덥", "padanan": ["di sini panas banget"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11115067", "rid": "11489853", "jarak": 2}}
+{"kata": "여기 정말 덥 어", "frasa": "여기 정말 덥 어", "padanan": ["di sini panas banget"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11115067", "rid": "11489853", "jarak": 2}}
+{"kata": "여러분 안녕하세요", "frasa": "여러분 안녕하세요", "padanan": ["selamat pagi semuanya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105250", "rid": "365995", "jarak": 2}}
+{"kata": "여섯 마리", "frasa": "여섯 마리", "padanan": ["dan enam ekor"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106219", "rid": "4556298", "jarak": 2}}
+{"kata": "여섯 마리 를", "frasa": "여섯 마리 를", "padanan": ["dan enam ekor"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106219", "rid": "4556298", "jarak": 2}}
+{"kata": "역 까지", "frasa": "역 까지", "padanan": ["jam"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10297021", "rid": "5885793", "jarak": 2}}
+{"kata": "연필 누구", "frasa": "연필 누구", "padanan": ["pensil siapa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "11105228", "rid": "3963651", "jarak": 2}}
+{"kata": "연필 누구 거", "frasa": "연필 누구 거", "padanan": ["ini pensil siapa", "pensil siapa ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105228", "rid": "11934689", "jarak": 2}}
+{"kata": "연필 누구 거 이", "frasa": "연필 누구 거 이", "padanan": ["ini pensil siapa", "pensil siapa ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105228", "rid": "11934689", "jarak": 2}}
+{"kata": "연필 을 입 에", "frasa": "연필 을 입 에", "padanan": ["pensil di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3790725", "rid": "10644348", "jarak": 2}}
+{"kata": "열리 ᆫ다", "frasa": "열리 ᆫ다", "padanan": ["rapatnya akan dilaksanakan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9383594", "rid": "4398782", "jarak": 2}}
+{"kata": "열리 었", "frasa": "열리 었", "padanan": ["itu diadakan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9383606", "rid": "1099193", "jarak": 2}}
+{"kata": "열리 었 다", "frasa": "열리 었 다", "padanan": ["itu diadakan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9383606", "rid": "1099193", "jarak": 2}}
+{"kata": "열여섯 살 이 ᆸ니다", "frasa": "열여섯 살 이 ᆸ니다", "padanan": ["umur saya enam belas tahun"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4002432", "rid": "12229385", "jarak": 2}}
+{"kata": "영어 를", "frasa": "영어 를", "padanan": ["inggris", "mengerti bahasa inggris"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4032493", "rid": "3938808", "jarak": 2}}
+{"kata": "영어 하 ᆯ 줄", "frasa": "영어 하 ᆯ 줄", "padanan": ["bisa bahasa inggris"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "911908", "rid": "11464984", "jarak": 2}}
+{"kata": "영화 를", "frasa": "영화 를", "padanan": ["bioskop", "film"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236516", "rid": "13712784", "jarak": 2}}
+{"kata": "영화 를 보", "frasa": "영화 를 보", "padanan": ["ke bioskop"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236516", "rid": "13712784", "jarak": 2}}
+{"kata": "영화 를 보 러", "frasa": "영화 를 보 러", "padanan": ["pergi ke bioskop"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13236516", "rid": "13712784", "jarak": 2}}
+{"kata": "오 어", "frasa": "오 어", "padanan": ["datanglah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355962", "rid": "10653906", "jarak": 2}}
+{"kata": "오 었", "frasa": "오 었", "padanan": ["sini", "datang", "ada"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305027", "rid": "13660172", "jarak": 2}}
+{"kata": "오늘 그렇게 나 지치", "frasa": "오늘 그렇게 나 지치", "padanan": ["kau sangat lelah hari ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250792", "rid": "4454838", "jarak": 2}}
+{"kata": "오래 기다리", "frasa": "오래 기다리", "padanan": ["menunggu begitu lama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8361954", "rid": "3472517", "jarak": 2}}
+{"kata": "오래 되 ᆫ 나라", "frasa": "오래 되 ᆫ 나라", "padanan": ["adalah negara yang tua"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3935491", "rid": "3935501", "jarak": 2}}
+{"kata": "오랜만 에 할머니 를", "frasa": "오랜만 에 할머니 를", "padanan": ["lama aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250298", "rid": "11469628", "jarak": 2}}
+{"kata": "오른쪽 으로", "frasa": "오른쪽 으로", "padanan": ["kanan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13152294", "rid": "5898230", "jarak": 2}}
+{"kata": "오른쪽 으로 돌 어주", "frasa": "오른쪽 으로 돌 어주", "padanan": ["tolong belok kanan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13152294", "rid": "5898230", "jarak": 2}}
+{"kata": "와 만나 고 싶", "frasa": "와 만나 고 싶", "padanan": ["saya ingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13143778", "rid": "5196279", "jarak": 2}}
+{"kata": "와 학교", "frasa": "와 학교", "padanan": ["sekolah dengan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367808", "rid": "4449871", "jarak": 2}}
+{"kata": "와 학교 에", "frasa": "와 학교 에", "padanan": ["ke sekolah dengan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367808", "rid": "4449871", "jarak": 2}}
+{"kata": "와 학교 에 가", "frasa": "와 학교 에 가", "padanan": ["pergi ke sekolah dengan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367808", "rid": "4449871", "jarak": 2}}
+{"kata": "왕 은", "frasa": "왕 은", "padanan": ["raja itu", "raja"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10854507", "rid": "10854526", "jarak": 2}}
+{"kata": "왕 이다", "frasa": "왕 이다", "padanan": ["adalah raja"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "2788651", "jarak": 2}}
+{"kata": "왜 그렇게 생각", "frasa": "왜 그렇게 생각", "padanan": ["kenapa kau berpikir begitu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710394", "rid": "4405116", "jarak": 2}}
+{"kata": "왜 그렇게 생각 하", "frasa": "왜 그렇게 생각 하", "padanan": ["kenapa kau berpikir begitu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710394", "rid": "4405116", "jarak": 2}}
+{"kata": "왜 나이", "frasa": "왜 나이", "padanan": ["kenapa harus saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4038390", "rid": "4556928", "jarak": 2}}
+{"kata": "왜 나이 야", "frasa": "왜 나이 야", "padanan": ["kenapa harus saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4038390", "rid": "4556928", "jarak": 2}}
+{"kata": "우리 는 시도", "frasa": "우리 는 시도", "padanan": ["kami mencoba"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355971", "rid": "4713376", "jarak": 2}}
+{"kata": "우리 는 시도 하", "frasa": "우리 는 시도 하", "padanan": ["kami mencoba"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8355971", "rid": "4713376", "jarak": 2}}
+{"kata": "우리 는 알", "frasa": "우리 는 알", "padanan": ["kami tahu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10585668", "rid": "8540065", "jarak": 2}}
+{"kata": "우리 는 알 ᆫ다", "frasa": "우리 는 알 ᆫ다", "padanan": ["kami tahu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10585668", "rid": "8540065", "jarak": 2}}
+{"kata": "우리 의 의무", "frasa": "우리 의 의무", "padanan": ["tanggungjawab kami untuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681035", "rid": "1267497", "jarak": 2}}
+{"kata": "우리 의 의무 는", "frasa": "우리 의 의무 는", "padanan": ["tanggungjawab kami untuk"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681035", "rid": "1267497", "jarak": 2}}
+{"kata": "울 지 말", "frasa": "울 지 말", "padanan": ["janganlah menangis", "menangis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13134895", "rid": "1021762", "jarak": 2}}
+{"kata": "울 지 말 세요", "frasa": "울 지 말 세요", "padanan": ["janganlah menangis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13134895", "rid": "1021762", "jarak": 2}}
+{"kata": "원하 어요", "frasa": "원하 어요", "padanan": ["inginkan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13185558", "rid": "3805564", "jarak": 2}}
+{"kata": "위에 고양이 가 있", "frasa": "위에 고양이 가 있", "padanan": ["ada kucing di atas meja"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13306352", "rid": "1212251", "jarak": 2}}
+{"kata": "유감 스럽", "frasa": "유감 스럽", "padanan": ["sayang benar", "benar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5371", "rid": "3807638", "jarak": 2}}
+{"kata": "유감 스럽 게", "frasa": "유감 스럽 게", "padanan": ["sayangnya itu benar", "sayang benar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5371", "rid": "3807641", "jarak": 2}}
+{"kata": "유감 스럽 게 도", "frasa": "유감 스럽 게 도", "padanan": ["sayang benar", "sayangnya itu benar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5371", "rid": "3807638", "jarak": 2}}
+{"kata": "으로 가 ᆸ시다", "frasa": "으로 가 ᆸ시다", "padanan": ["ayo kita ke"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106130", "rid": "13684387", "jarak": 2}}
+{"kata": "은 나의 친구", "frasa": "은 나의 친구", "padanan": ["temanku", "seorang temanku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12215341", "rid": "4549893", "jarak": 2}}
+{"kata": "은 나의 친구 이다", "frasa": "은 나의 친구 이다", "padanan": ["adalah seorang temanku", "adalah temanku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12215341", "rid": "4579969", "jarak": 2}}
+{"kata": "은 둥글다", "frasa": "은 둥글다", "padanan": ["bulat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106404", "rid": "11482528", "jarak": 2}}
+{"kata": "은 멍청하다", "frasa": "은 멍청하다", "padanan": ["bodoh"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106783", "rid": "11485924", "jarak": 2}}
+{"kata": "은 물 이 필요하다", "frasa": "은 물 이 필요하다", "padanan": ["butuh air"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105963", "rid": "4445944", "jarak": 2}}
+{"kata": "은 배우 이 ᆸ니다", "frasa": "은 배우 이 ᆸ니다", "padanan": ["adalah aktor"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2088346", "rid": "7153024", "jarak": 2}}
+{"kata": "은 병원", "frasa": "은 병원", "padanan": ["rumah sakit yang", "rumah sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3684994", "rid": "4642714", "jarak": 2}}
+{"kata": "은 병원 이", "frasa": "은 병원 이", "padanan": ["rumah sakit yang", "rumah sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3684994", "rid": "4642714", "jarak": 2}}
+{"kata": "은 병원 이 어디", "frasa": "은 병원 이 어디", "padanan": ["mana rumah sakit yang", "mana rumah sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3684994", "rid": "4642714", "jarak": 2}}
+{"kata": "은 성", "frasa": "은 성", "padanan": ["istana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10854507", "rid": "10854525", "jarak": 2}}
+{"kata": "은 성 에", "frasa": "은 성 에", "padanan": ["di istana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10854507", "rid": "10854525", "jarak": 2}}
+{"kata": "은 성 에 살", "frasa": "은 성 에 살", "padanan": ["itu tinggal di istana", "tinggal di istana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10854507", "rid": "10854526", "jarak": 2}}
+{"kata": "은 야구 선수 이다", "frasa": "은 야구 선수 이다", "padanan": ["bill adalah seorang pemain bisbol"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13545943", "rid": "4449882", "jarak": 2}}
+{"kata": "은 저혈압 이다", "frasa": "은 저혈압 이다", "padanan": ["memiliki tekanan darah rendah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304953", "rid": "3479051", "jarak": 2}}
+{"kata": "은 전기 기사", "frasa": "은 전기 기사", "padanan": ["seorang sarjana arus kuat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681058", "rid": "4454926", "jarak": 2}}
+{"kata": "은 전기 기사 이다", "frasa": "은 전기 기사 이다", "padanan": ["adalah seorang sarjana arus kuat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681058", "rid": "4454926", "jarak": 2}}
+{"kata": "은 진화론 을 믿", "frasa": "은 진화론 을 믿", "padanan": ["percaya evolusi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8522927", "rid": "7836354", "jarak": 2}}
+{"kata": "은 혼자", "frasa": "은 혼자", "padanan": ["sendirian"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11060899", "rid": "11060888", "jarak": 2}}
+{"kata": "을 고용 하 ᆫ다", "frasa": "을 고용 하 ᆫ다", "padanan": ["pabrik ban itu mempekerjakan orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3681056", "rid": "1104781", "jarak": 2}}
+{"kata": "을 마시", "frasa": "을 마시", "padanan": ["mau minum", "ingin minum"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "4587813", "rid": "4410744", "jarak": 2}}
+{"kata": "을 마시 ᆸ니까", "frasa": "을 마시 ᆸ니까", "padanan": ["anda mau minum", "mau minum", "anda ingin minum"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4587813", "rid": "4410744", "jarak": 2}}
+{"kata": "을 먹 고 싶", "frasa": "을 먹 고 싶", "padanan": ["aku ingin makan", "makan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "11226942", "jarak": 2}}
+{"kata": "을 믿 니", "frasa": "을 믿 니", "padanan": ["kau percaya pada"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8522928", "rid": "4184021", "jarak": 2}}
+{"kata": "을 왜", "frasa": "을 왜", "padanan": ["mengapa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13146414", "rid": "3494020", "jarak": 2}}
+{"kata": "을 찾", "frasa": "을 찾", "padanan": ["sedang kamu cari", "kamu sedang mencari"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13183374", "rid": "3806655", "jarak": 2}}
+{"kata": "을 하 고", "frasa": "을 하 고", "padanan": ["lakukan", "sedang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9211125", "rid": "4230837", "jarak": 2}}
+{"kata": "을 하 고 있", "frasa": "을 하 고 있", "padanan": ["sedang kamu lakukan", "kamu sedang", "kamu", "kamu lakukan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9211125", "rid": "3753188", "jarak": 2}}
+{"kata": "을 하시", "frasa": "을 하시", "padanan": ["yang kamu lakukan", "kamu sedang", "kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13172424", "rid": "4230837", "jarak": 2}}
+{"kata": "을 하시 ᆸ니까", "frasa": "을 하시 ᆸ니까", "padanan": ["yang sedang kamu lakukan", "kamu sedang", "kamu", "yang kamu lakukan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13172424", "rid": "3753188", "jarak": 2}}
+{"kata": "을사 었", "frasa": "을사 었", "padanan": ["sudah beli"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "11105136", "rid": "5879037", "jarak": 2}}
+{"kata": "을사 었 니", "frasa": "을사 었 니", "padanan": ["kamu sudah beli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105136", "rid": "5879037", "jarak": 2}}
+{"kata": "을사 었 습니까", "frasa": "을사 었 습니까", "padanan": ["sudah beli"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105137", "rid": "5879037", "jarak": 2}}
+{"kata": "음식 을 먹", "frasa": "음식 을 먹", "padanan": ["makan makanan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "11226942", "jarak": 2}}
+{"kata": "음식 을 먹 고", "frasa": "음식 을 먹 고", "padanan": ["makan makanan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "11226942", "jarak": 2}}
+{"kata": "의 골반 은 날씬하다", "frasa": "의 골반 은 날씬하다", "padanan": ["punya pinggul yang ramping"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11597107", "rid": "4788260", "jarak": 2}}
+{"kata": "의 손", "frasa": "의 손", "padanan": ["tangan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367810", "rid": "4449873", "jarak": 2}}
+{"kata": "의 손 을", "frasa": "의 손 을", "padanan": ["tangan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367810", "rid": "4449873", "jarak": 2}}
+{"kata": "의 왕", "frasa": "의 왕", "padanan": ["raja"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "2788651", "jarak": 2}}
+{"kata": "의 왕 이다", "frasa": "의 왕 이다", "padanan": ["adalah raja"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "2788651", "jarak": 2}}
+{"kata": "의사 이 예요", "frasa": "의사 이 예요", "padanan": ["adalah seorang dokter", "seorang dokter"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "505456", "rid": "7061854", "jarak": 2}}
+{"kata": "이 거리", "frasa": "이 거리", "padanan": ["jalan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13153599", "rid": "13817197", "jarak": 2}}
+{"kata": "이 거리 가", "frasa": "이 거리 가", "padanan": ["jalan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13153599", "rid": "13817197", "jarak": 2}}
+{"kata": "이 거리 가 좋", "frasa": "이 거리 가 좋", "padanan": ["aku suka jalan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13153599", "rid": "13817197", "jarak": 2}}
+{"kata": "이 나라", "frasa": "이 나라", "padanan": ["negara ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "이 나라 에", "frasa": "이 나라 에", "padanan": ["di negara ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "이 나라 에 는", "frasa": "이 나라 에 는", "padanan": ["di negara ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5989187", "rid": "13197038", "jarak": 2}}
+{"kata": "이 따뜻하다", "frasa": "이 따뜻하다", "padanan": ["airnya hangat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105978", "rid": "12201554", "jarak": 2}}
+{"kata": "이 만화", "frasa": "이 만화", "padanan": ["tau komik ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250367", "rid": "8300663", "jarak": 2}}
+{"kata": "이 별로 이 라서", "frasa": "이 별로 이 라서", "padanan": ["kalau penjelasannya kurang baik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4861575", "rid": "4144780", "jarak": 2}}
+{"kata": "이 사진 최근 거", "frasa": "이 사진 최근 거", "padanan": ["ini gambar yang tadi", "ini adalah foto terbaru"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5363", "rid": "3807522", "jarak": 2}}
+{"kata": "이 시", "frasa": "이 시", "padanan": ["bolehkah saya tahu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13114261", "rid": "4261567", "jarak": 2}}
+{"kata": "이 시계 얼마 이", "frasa": "이 시계 얼마 이", "padanan": ["berapa harga jam tangan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8394915", "rid": "3963658", "jarak": 2}}
+{"kata": "이 연필 누구", "frasa": "이 연필 누구", "padanan": ["pensil siapa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "11105228", "rid": "3963651", "jarak": 2}}
+{"kata": "이 연필 누구 거", "frasa": "이 연필 누구 거", "padanan": ["pensil siapa ini", "ini pensil siapa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105228", "rid": "3963651", "jarak": 2}}
+{"kata": "이 열", "frasa": "이 열", "padanan": ["sepuluh"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106403", "rid": "3452371", "jarak": 2}}
+{"kata": "이 자전거 는 누구", "frasa": "이 자전거 는 누구", "padanan": ["sepeda siapa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "1007995", "rid": "3897749", "jarak": 2}}
+{"kata": "이 책 을 읽", "frasa": "이 책 을 읽", "padanan": ["buku ini", "baca buku ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4950448", "rid": "11171991", "jarak": 2}}
+{"kata": "이 책 읽", "frasa": "이 책 읽", "padanan": ["bacalah buku ini", "baca buku ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4950447", "rid": "11171991", "jarak": 2}}
+{"kata": "이 책 읽 어", "frasa": "이 책 읽 어", "padanan": ["bacalah buku ini", "baca buku ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4950447", "rid": "11171991", "jarak": 2}}
+{"kata": "이 필요", "frasa": "이 필요", "padanan": ["membutuhkan", "butuh", "perlu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305060", "rid": "4321289", "jarak": 2}}
+{"kata": "이 필요 하", "frasa": "이 필요 하", "padanan": ["aku membutuhkan", "butuh", "aku perlu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305060", "rid": "4321289", "jarak": 2}}
+{"kata": "이 필요 하 어요", "frasa": "이 필요 하 어요", "padanan": ["aku membutuhkan", "aku perlu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305060", "rid": "4321289", "jarak": 2}}
+{"kata": "이거 ᆫ 저의 컴퓨터", "frasa": "이거 ᆫ 저의 컴퓨터", "padanan": ["ini komputer"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2346871", "rid": "2346899", "jarak": 2}}
+{"kata": "이거 ᆯ 끝내", "frasa": "이거 ᆯ 끝내", "padanan": ["selesaikan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368355", "rid": "11980884", "jarak": 2}}
+{"kata": "이거 ᆯ 끝내 어", "frasa": "이거 ᆯ 끝내 어", "padanan": ["selesaikan ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368355", "rid": "11980884", "jarak": 2}}
+{"kata": "이거 ᆯ 읽", "frasa": "이거 ᆯ 읽", "padanan": ["baca ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363326", "rid": "12591007", "jarak": 2}}
+{"kata": "이거 ᆯ 읽 어", "frasa": "이거 ᆯ 읽 어", "padanan": ["baca ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363326", "rid": "12591007", "jarak": 2}}
+{"kata": "이거 갖", "frasa": "이거 갖", "padanan": ["mau ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11161800", "rid": "12905971", "jarak": 2}}
+{"kata": "이거 갖 고", "frasa": "이거 갖 고", "padanan": ["mau ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11161800", "rid": "12905971", "jarak": 2}}
+{"kata": "이거 갖 고 싶", "frasa": "이거 갖 고 싶", "padanan": ["aku mau ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11161800", "rid": "12905971", "jarak": 2}}
+{"kata": "이거 보", "frasa": "이거 보", "padanan": ["lihat ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13306346", "rid": "10807104", "jarak": 2}}
+{"kata": "이거 보 어", "frasa": "이거 보 어", "padanan": ["lihat ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13306346", "rid": "10807104", "jarak": 2}}
+{"kata": "이것 은 책", "frasa": "이것 은 책", "padanan": ["ini buku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2812867", "rid": "13475012", "jarak": 2}}
+{"kata": "이것 은 책 이", "frasa": "이것 은 책 이", "padanan": ["ini buku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2812867", "rid": "13475012", "jarak": 2}}
+{"kata": "이것 이 무슨 뜻", "frasa": "이것 이 무슨 뜻", "padanan": ["apa artinya ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3695235", "rid": "8902802", "jarak": 2}}
+{"kata": "이것 이 사랑", "frasa": "이것 이 사랑", "padanan": ["ini cinta"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10617669", "rid": "3478834", "jarak": 2}}
+{"kata": "이것 이 사랑 이", "frasa": "이것 이 사랑 이", "padanan": ["ini cinta"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10617669", "rid": "3478834", "jarak": 2}}
+{"kata": "이것 좀 보이", "frasa": "이것 좀 보이", "padanan": ["yang ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4748065", "rid": "13580523", "jarak": 2}}
+{"kata": "이것 좀 보이 어주", "frasa": "이것 좀 보이 어주", "padanan": ["yang ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4748065", "rid": "13580523", "jarak": 2}}
+{"kata": "이발소 에 가 거라", "frasa": "이발소 에 가 거라", "padanan": ["pergilah ke tukang potong rambut"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9383668", "rid": "9983128", "jarak": 2}}
+{"kata": "이봐 요", "frasa": "이봐 요", "padanan": ["hei", "woi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13175047", "rid": "11783133", "jarak": 2}}
+{"kata": "이시여 감사합니다", "frasa": "이시여 감사합니다", "padanan": ["puji", "alhamdulillah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106956", "rid": "12059146", "jarak": 2}}
+{"kata": "이틀 전에 돌아가 시", "frasa": "이틀 전에 돌아가 시", "padanan": ["berpulang dua hari yang lalu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1600280", "rid": "13851782", "jarak": 2}}
+{"kata": "인가 하 어 보자", "frasa": "인가 하 어 보자", "padanan": ["mari kita mencoba melakukan sesuatu", "mari kita coba sesuatu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5350", "rid": "4713467", "jarak": 2}}
+{"kata": "인생 은 체스 한판", "frasa": "인생 은 체스 한판", "padanan": ["hidup bagaikan permainan catur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105502", "rid": "4555903", "jarak": 2}}
+{"kata": "일등 이다", "frasa": "일등 이다", "padanan": ["yang pertama"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4705819", "rid": "4059211", "jarak": 2}}
+{"kata": "일본어 를 배우 어야", "frasa": "일본어 를 배우 어야", "padanan": ["aku harus belajar bahasa jepang"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13235969", "rid": "5268917", "jarak": 2}}
+{"kata": "일이 야", "frasa": "일이 야", "padanan": ["yang terjadi", "ada", "ada masalah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1240298", "rid": "5177559", "jarak": 2}}
+{"kata": "일이 에요", "frasa": "일이 에요", "padanan": ["ada masalah", "ada"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13174332", "rid": "5177560", "jarak": 2}}
+{"kata": "읽 고 있 습니까", "frasa": "읽 고 있 습니까", "padanan": ["yang sedang membaca"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8061821", "rid": "869054", "jarak": 2}}
+{"kata": "있 는지", "frasa": "있 는지", "padanan": ["tau apakah ada"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5364", "rid": "4230559", "jarak": 2}}
+{"kata": "있 는지 잘", "frasa": "있 는지 잘", "padanan": ["tau apakah ada"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5364", "rid": "4230559", "jarak": 2}}
+{"kata": "있 습니까", "frasa": "있 습니까", "padanan": ["kamu lagi", "kamu", "yang", "yang kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9211125", "rid": "6896185", "jarak": 2}}
+{"kata": "있 어", "frasa": "있 어", "padanan": ["kamu di", "kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13162795", "rid": "13660172", "jarak": 2}}
+{"kata": "있 어요", "frasa": "있 어요", "padanan": ["apakah kamu", "kamu", "yang kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8396631", "rid": "12392744", "jarak": 2}}
+{"kata": "있 으니까", "frasa": "있 으니까", "padanan": ["aku di sini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104889", "rid": "12112190", "jarak": 2}}
+{"kata": "있 잖아", "frasa": "있 잖아", "padanan": ["eh"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8533846", "rid": "4556794", "jarak": 2}}
+{"kata": "있 지", "frasa": "있 지", "padanan": ["eh", "di"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8533845", "rid": "4556794", "jarak": 2}}
+{"kata": "자 고 싶다", "frasa": "자 고 싶다", "padanan": ["aku ingin tidur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4038397", "rid": "7026217", "jarak": 2}}
+{"kata": "자 고 있", "frasa": "자 고 있", "padanan": ["kamu lagi tidur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710363", "rid": "5898210", "jarak": 2}}
+{"kata": "자 고 있 어", "frasa": "자 고 있 어", "padanan": ["kamu lagi tidur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710363", "rid": "5898210", "jarak": 2}}
+{"kata": "자식 이 열", "frasa": "자식 이 열", "padanan": ["sepuluh anak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106403", "rid": "3452371", "jarak": 2}}
+{"kata": "자식 이 열 명", "frasa": "자식 이 열 명", "padanan": ["mempunyai sepuluh anak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106403", "rid": "3452371", "jarak": 2}}
+{"kata": "자전거 는 누구", "frasa": "자전거 는 누구", "padanan": ["sepeda siapa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "1007995", "rid": "3897749", "jarak": 2}}
+{"kata": "자전거 를 사", "frasa": "자전거 를 사", "padanan": ["membeli sepeda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13548061", "rid": "11362361", "jarak": 2}}
+{"kata": "자전거 를 사 었", "frasa": "자전거 를 사 었", "padanan": ["membeli sepeda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13548061", "rid": "11362361", "jarak": 2}}
+{"kata": "잘 하", "frasa": "잘 하", "padanan": ["kerja bagus"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8363330", "rid": "4701334", "jarak": 2}}
+{"kata": "잘 하 었", "frasa": "잘 하 었", "padanan": ["kerja yang bagus", "kerja bagus"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8363330", "rid": "4345389", "jarak": 2}}
+{"kata": "잘 하 었 어", "frasa": "잘 하 었 어", "padanan": ["kerja bagus", "kerja yang bagus"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "8363330", "rid": "4701334", "jarak": 2}}
+{"kata": "잠깐 실례합니다", "frasa": "잠깐 실례합니다", "padanan": ["permisi sebentar"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "7802525", "rid": "10716686", "jarak": 2}}
+{"kata": "장례식 은", "frasa": "장례식 은", "padanan": ["pemakamannya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305227", "rid": "12844398", "jarak": 2}}
+{"kata": "장례식 은 어제", "frasa": "장례식 은 어제", "padanan": ["pemakamannya kemarin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305227", "rid": "12844398", "jarak": 2}}
+{"kata": "장례식 은 어제 이", "frasa": "장례식 은 어제 이", "padanan": ["pemakamannya kemarin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305227", "rid": "12844398", "jarak": 2}}
+{"kata": "재미 없", "frasa": "재미 없", "padanan": ["ini membuatku bosan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105313", "rid": "7842103", "jarak": 2}}
+{"kata": "재미 없 어", "frasa": "재미 없 어", "padanan": ["ini membuatku bosan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105313", "rid": "7842103", "jarak": 2}}
+{"kata": "저 는 그리스", "frasa": "저 는 그리스", "padanan": ["saya dari yunani"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6845314", "rid": "10062791", "jarak": 2}}
+{"kata": "저 는 그리스 사람", "frasa": "저 는 그리스 사람", "padanan": ["saya dari yunani"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6845314", "rid": "10062791", "jarak": 2}}
+{"kata": "저 는 일본 사람", "frasa": "저 는 일본 사람", "padanan": ["saya orang jepang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13172051", "rid": "13576070", "jarak": 2}}
+{"kata": "저 는 항상 자전거", "frasa": "저 는 항상 자전거", "padanan": ["saya selalu naik sepeda menuju"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11082860", "rid": "11082848", "jarak": 2}}
+{"kata": "저 는 현실주의자 이", "frasa": "저 는 현실주의자 이", "padanan": ["aku adalah orang yang realistis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13163589", "rid": "7163638", "jarak": 2}}
+{"kata": "저 사람 누구", "frasa": "저 사람 누구", "padanan": ["siapa orang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106260", "rid": "741127", "jarak": 2}}
+{"kata": "저 사람 은", "frasa": "저 사람 은", "padanan": ["orang itu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "11106259", "rid": "13650037", "jarak": 2}}
+{"kata": "저의 말 좀", "frasa": "저의 말 좀", "padanan": ["yang sudah", "yang", "aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13174880", "rid": "13987459", "jarak": 2}}
+{"kata": "저의 말 좀 믿", "frasa": "저의 말 좀 믿", "padanan": ["percaya pada yang", "pada yang sudah", "pada", "yang"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13174880", "rid": "13987454", "jarak": 2}}
+{"kata": "저의 이름 기억", "frasa": "저의 이름 기억", "padanan": ["anda ingat nama saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105604", "rid": "13076109", "jarak": 2}}
+{"kata": "저의 이름 기억 하시", "frasa": "저의 이름 기억 하시", "padanan": ["anda ingat nama saya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105604", "rid": "13076109", "jarak": 2}}
+{"kata": "전공 하 고 싶다", "frasa": "전공 하 고 싶다", "padanan": ["ingin belajar"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "922010", "rid": "11543205", "jarak": 2}}
+{"kata": "전기 자전거 를 사", "frasa": "전기 자전거 를 사", "padanan": ["membeli sepeda listrik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13548061", "rid": "11362361", "jarak": 2}}
+{"kata": "전세계 의 우표 를", "frasa": "전세계 의 우표 를", "padanan": ["mengumpulkan perangko dari seluruh dunia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1637171", "rid": "7163626", "jarak": 2}}
+{"kata": "전에 보 ᆫ 적", "frasa": "전에 보 ᆫ 적", "padanan": ["kau pernah bertemu dengannya sebelumnya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104613", "rid": "4297070", "jarak": 2}}
+{"kata": "정글 의", "frasa": "정글 의", "padanan": ["rimba", "hutan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "2788651", "jarak": 2}}
+{"kata": "정글 의 왕", "frasa": "정글 의 왕", "padanan": ["raja hutan", "raja rimba"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "11259930", "jarak": 2}}
+{"kata": "정글 의 왕 이다", "frasa": "정글 의 왕 이다", "padanan": ["adalah raja hutan", "adalah raja rimba"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2788645", "rid": "11259930", "jarak": 2}}
+{"kata": "정말 서운", "frasa": "정말 서운", "padanan": ["sangat kecewa"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "2654583", "rid": "11791522", "jarak": 2}}
+{"kata": "정말 서운 하", "frasa": "정말 서운 하", "padanan": ["aku sangat kecewa", "sangat kecewa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2654583", "rid": "11248649", "jarak": 2}}
+{"kata": "정말 서운 하 어요", "frasa": "정말 서운 하 어요", "padanan": ["saya sangat kecewa", "aku sangat kecewa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2654583", "rid": "11791522", "jarak": 2}}
+{"kata": "정말 이", "frasa": "정말 이", "padanan": ["yakin", "benarkah", "itu benar"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "5372", "rid": "3804902", "jarak": 2}}
+{"kata": "제발 그만", "frasa": "제발 그만", "padanan": ["tolong hentikan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104790", "rid": "4717215", "jarak": 2}}
+{"kata": "제발 그만 하", "frasa": "제발 그만 하", "padanan": ["tolong hentikan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104790", "rid": "4717215", "jarak": 2}}
+{"kata": "제발 그만 하 어", "frasa": "제발 그만 하 어", "padanan": ["tolong hentikan itu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104790", "rid": "4717215", "jarak": 2}}
+{"kata": "제발 멈추", "frasa": "제발 멈추", "padanan": ["tolong berhenti"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363482", "rid": "4717213", "jarak": 2}}
+{"kata": "제발 멈추 어", "frasa": "제발 멈추 어", "padanan": ["tolong berhenti"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363482", "rid": "4717213", "jarak": 2}}
+{"kata": "조금 춥", "frasa": "조금 춥", "padanan": ["merasa dingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4708187", "rid": "3810093", "jarak": 2}}
+{"kata": "조금 춥 지", "frasa": "조금 춥 지", "padanan": ["merasa dingin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4708187", "rid": "3810093", "jarak": 2}}
+{"kata": "존 이 공항", "frasa": "존 이 공항", "padanan": ["john ada di bandara"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961638", "rid": "10644336", "jarak": 2}}
+{"kata": "존 이 공항 에", "frasa": "존 이 공항 에", "padanan": ["john ada di bandara"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961638", "rid": "10644336", "jarak": 2}}
+{"kata": "좀 믿", "frasa": "좀 믿", "padanan": ["percaya pada yang", "pada yang", "pada", "yang"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13174880", "rid": "13987454", "jarak": 2}}
+{"kata": "좀 빌리 어주 ᆯ래", "frasa": "좀 빌리 어주 ᆯ래", "padanan": ["aku pinjam", "aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8988948", "rid": "5013277", "jarak": 2}}
+{"kata": "좀 주", "frasa": "좀 주", "padanan": ["tolong beri aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12212821", "rid": "7061810", "jarak": 2}}
+{"kata": "좀 주 세요", "frasa": "좀 주 세요", "padanan": ["tolong beri aku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12212821", "rid": "7061810", "jarak": 2}}
+{"kata": "좋아하 나요", "frasa": "좋아하 나요", "padanan": ["kamu suka"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5383170", "rid": "11345256", "jarak": 2}}
+{"kata": "주 세요", "frasa": "주 세요", "padanan": ["tolong beri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12212821", "rid": "7061810", "jarak": 2}}
+{"kata": "주차 금지", "frasa": "주차 금지", "padanan": ["dilarang parkir"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13177731", "rid": "12059134", "jarak": 2}}
+{"kata": "죽 고 싶다", "frasa": "죽 고 싶다", "padanan": ["ingin mati", "mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "922682", "rid": "1036799", "jarak": 2}}
+{"kata": "죽 을 준비", "frasa": "죽 을 준비", "padanan": ["siap untuk mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8361922", "rid": "10002278", "jarak": 2}}
+{"kata": "죽 을 준비 가", "frasa": "죽 을 준비 가", "padanan": ["siap untuk mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8361922", "rid": "10002278", "jarak": 2}}
+{"kata": "죽음 이 두렵", "frasa": "죽음 이 두렵", "padanan": ["takut mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1587216", "rid": "4975289", "jarak": 2}}
+{"kata": "죽음 이 두렵 지", "frasa": "죽음 이 두렵 지", "padanan": ["takut mati"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1587216", "rid": "4975289", "jarak": 2}}
+{"kata": "준비 하", "frasa": "준비 하", "padanan": ["bersiap", "bersiaplah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368253", "rid": "940018", "jarak": 2}}
+{"kata": "준비 하 어", "frasa": "준비 하 어", "padanan": ["bersiaplah", "bersiap"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368253", "rid": "11805156", "jarak": 2}}
+{"kata": "지루 하", "frasa": "지루 하", "padanan": ["sangat bosan", "bosan", "aku bosan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13150916", "rid": "9154151", "jarak": 2}}
+{"kata": "직업 이", "frasa": "직업 이", "padanan": ["apa pekerjaan", "apa pekerjaanmu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13172398", "rid": "6000220", "jarak": 2}}
+{"kata": "직업 이 뭐", "frasa": "직업 이 뭐", "padanan": ["apa pekerjaanmu", "apa pekerjaan"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13172398", "rid": "1503883", "jarak": 2}}
+{"kata": "직업 이 뭐 이", "frasa": "직업 이 뭐 이", "padanan": ["apa pekerjaan", "apa pekerjaanmu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13172398", "rid": "6000220", "jarak": 2}}
+{"kata": "진심 이", "frasa": "진심 이", "padanan": ["serius", "masa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5548651", "rid": "4556850", "jarak": 2}}
+{"kata": "진심 이 야", "frasa": "진심 이 야", "padanan": ["serius", "masa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5548651", "rid": "4556850", "jarak": 2}}
+{"kata": "진화론 을 믿", "frasa": "진화론 을 믿", "padanan": ["percaya pada evolusi", "percaya evolusi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8522928", "rid": "4184021", "jarak": 2}}
+{"kata": "진화론 을 믿 니", "frasa": "진화론 을 믿 니", "padanan": ["kau percaya pada evolusi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8522928", "rid": "4184021", "jarak": 2}}
+{"kata": "진화론 을 믿 지", "frasa": "진화론 을 믿 지", "padanan": ["percaya evolusi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8522927", "rid": "7836354", "jarak": 2}}
+{"kata": "집 이 비어", "frasa": "집 이 비어", "padanan": ["rumah itu kosong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106684", "rid": "10047142", "jarak": 2}}
+{"kata": "집 이 비어 있다", "frasa": "집 이 비어 있다", "padanan": ["rumah itu kosong"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106684", "rid": "10047142", "jarak": 2}}
+{"kata": "집 있 어요", "frasa": "집 있 어요", "padanan": ["apakah kamu punya rumah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8396631", "rid": "12392744", "jarak": 2}}
+{"kata": "창피 하", "frasa": "창피 하", "padanan": ["aku malu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8365860", "rid": "7021472", "jarak": 2}}
+{"kata": "창피 하 어", "frasa": "창피 하 어", "padanan": ["aku malu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8365860", "rid": "7021472", "jarak": 2}}
+{"kata": "책 을 읽", "frasa": "책 을 읽", "padanan": ["buku ini", "baca buku ini"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4950448", "rid": "11171991", "jarak": 2}}
+{"kata": "천천히 먹", "frasa": "천천히 먹", "padanan": ["makan pelan pelan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368219", "rid": "4642838", "jarak": 2}}
+{"kata": "천천히 먹 어", "frasa": "천천히 먹 어", "padanan": ["makan pelan pelan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368219", "rid": "4642838", "jarak": 2}}
+{"kata": "체스 한판 과", "frasa": "체스 한판 과", "padanan": ["seperti permainan catur", "bagaikan permainan catur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105502", "rid": "11606563", "jarak": 2}}
+{"kata": "체크아웃 하", "frasa": "체크아웃 하", "padanan": ["mau memeriksa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105935", "rid": "3864929", "jarak": 2}}
+{"kata": "체크아웃 하 고", "frasa": "체크아웃 하 고", "padanan": ["mau memeriksa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105935", "rid": "3864929", "jarak": 2}}
+{"kata": "체크아웃 하 고 싶", "frasa": "체크아웃 하 고 싶", "padanan": ["aku mau memeriksa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105935", "rid": "3864929", "jarak": 2}}
+{"kata": "최고 이", "frasa": "최고 이", "padanan": ["yang terbaik", "saya yang terbaik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13537080", "rid": "8002855", "jarak": 2}}
+{"kata": "최고 이 ᆸ니다", "frasa": "최고 이 ᆸ니다", "padanan": ["yang terbaik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13537080", "rid": "8002855", "jarak": 2}}
+{"kata": "최근 거 이 에요", "frasa": "최근 거 이 에요", "padanan": ["apakah ini gambar yang tadi", "ini adalah foto terbaru"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5363", "rid": "3807522", "jarak": 2}}
+{"kata": "출신 이", "frasa": "출신 이", "padanan": ["tempat asal", "dari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13151106", "rid": "5894654", "jarak": 2}}
+{"kata": "출신 이 ᆸ니다", "frasa": "출신 이 ᆸ니다", "padanan": ["tempat asal", "dari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13151106", "rid": "5894654", "jarak": 2}}
+{"kata": "치르 어 질 예정", "frasa": "치르 어 질 예정", "padanan": ["selanjutnya akan berlangsung pada bulan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11107608", "rid": "11229287", "jarak": 2}}
+{"kata": "친구 이다", "frasa": "친구 이다", "padanan": ["adalah seorang temanku", "adalah temanku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "12215341", "rid": "4579969", "jarak": 2}}
+{"kata": "카드 되 어요", "frasa": "카드 되 어요", "padanan": ["bisa pakai kartu kredit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3752924", "rid": "4555882", "jarak": 2}}
+{"kata": "커피 한잔 더 마시", "frasa": "커피 한잔 더 마시", "padanan": ["anda ingin segelas kopi lagi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250279", "rid": "5881912", "jarak": 2}}
+{"kata": "키스 하 어", "frasa": "키스 하 어", "padanan": ["cium aku", "cium"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104712", "rid": "4897823", "jarak": 2}}
+{"kata": "키스 하 어 주어", "frasa": "키스 하 어 주어", "padanan": ["cium aku", "cium"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11104712", "rid": "4897823", "jarak": 2}}
+{"kata": "타이베이 는 대만의 수도", "frasa": "타이베이 는 대만의 수도", "padanan": ["taipei adalah ibu kota taiwan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13547835", "rid": "11633947", "jarak": 2}}
+{"kata": "태어나 었 습니다", "frasa": "태어나 었 습니다", "padanan": ["saya lahir", "lahir"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13189760", "rid": "12507300", "jarak": 2}}
+{"kata": "태어나 었 어요", "frasa": "태어나 었 어요", "padanan": ["saya lahir"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13189759", "rid": "12507300", "jarak": 2}}
+{"kata": "택시 한대", "frasa": "택시 한대", "padanan": ["satupun taksi yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13547829", "rid": "11222468", "jarak": 2}}
+{"kata": "택시 한대 도", "frasa": "택시 한대 도", "padanan": ["ada satupun taksi yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13547829", "rid": "11222468", "jarak": 2}}
+{"kata": "택시 한대 도 멈추", "frasa": "택시 한대 도 멈추", "padanan": ["ada satupun taksi yang berhenti"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13547829", "rid": "11222468", "jarak": 2}}
+{"kata": "테이블 위에 고양이 가", "frasa": "테이블 위에 고양이 가", "padanan": ["ada kucing di atas meja"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13306352", "rid": "1212251", "jarak": 2}}
+{"kata": "토마스 가", "frasa": "토마스 가", "padanan": ["thomas sedang menonton"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961992", "rid": "11263823", "jarak": 2}}
+{"kata": "토마스 가 영화", "frasa": "토마스 가 영화", "padanan": ["thomas sedang menonton film"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961992", "rid": "11263823", "jarak": 2}}
+{"kata": "토마스 가 영화 를", "frasa": "토마스 가 영화 를", "padanan": ["thomas sedang menonton film"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "961992", "rid": "11263823", "jarak": 2}}
+{"kata": "톰 과 놀", "frasa": "톰 과 놀", "padanan": ["bermain dengan tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8735002", "rid": "7022029", "jarak": 2}}
+{"kata": "톰 과 놀 러", "frasa": "톰 과 놀 러", "padanan": ["pergi bermain dengan tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8735002", "rid": "7022029", "jarak": 2}}
+{"kata": "톰 목소리", "frasa": "톰 목소리", "padanan": ["suara tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368449", "rid": "13704497", "jarak": 2}}
+{"kata": "톰 목소리 를 듣", "frasa": "톰 목소리 를 듣", "padanan": ["aku mendengar suara tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368449", "rid": "13704497", "jarak": 2}}
+{"kata": "톰 은 고혈압", "frasa": "톰 은 고혈압", "padanan": ["tom punya darah tinggi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304955", "rid": "7061818", "jarak": 2}}
+{"kata": "톰 은 고혈압 이다", "frasa": "톰 은 고혈압 이다", "padanan": ["tom punya darah tinggi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304955", "rid": "7061818", "jarak": 2}}
+{"kata": "톰 은 기다리", "frasa": "톰 은 기다리", "padanan": ["tom menunggu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363421", "rid": "11922552", "jarak": 2}}
+{"kata": "톰 은 기다리 었", "frasa": "톰 은 기다리 었", "padanan": ["tom menunggu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363421", "rid": "11922552", "jarak": 2}}
+{"kata": "톰 은 너무 늙", "frasa": "톰 은 너무 늙", "padanan": ["tom sudah terlalu tua"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4785992", "rid": "12191826", "jarak": 2}}
+{"kata": "톰 은 맨날 잠", "frasa": "톰 은 맨날 잠", "padanan": ["tom tidur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358623", "rid": "5026567", "jarak": 2}}
+{"kata": "톰 은 멍청하다", "frasa": "톰 은 멍청하다", "padanan": ["tom bodoh"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106783", "rid": "11485924", "jarak": 2}}
+{"kata": "톰 은 메리 앞에서", "frasa": "톰 은 메리 앞에서", "padanan": ["tom berdiri di depan mary"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11107543", "rid": "11769198", "jarak": 2}}
+{"kata": "톰 은 아프", "frasa": "톰 은 아프", "padanan": ["tom sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367684", "rid": "5891454", "jarak": 2}}
+{"kata": "톰 은 아프 어", "frasa": "톰 은 아프 어", "padanan": ["tom sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367684", "rid": "5891454", "jarak": 2}}
+{"kata": "톰 은 약간 위험", "frasa": "톰 은 약간 위험", "padanan": ["tom terlihat sedikit berbahaya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8396330", "rid": "11086307", "jarak": 2}}
+{"kata": "톰 은 울", "frasa": "톰 은 울", "padanan": ["tom menangis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363439", "rid": "5868221", "jarak": 2}}
+{"kata": "톰 은 울 었", "frasa": "톰 은 울 었", "padanan": ["tom menangis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363439", "rid": "5868221", "jarak": 2}}
+{"kata": "톰 은 자살", "frasa": "톰 은 자살", "padanan": ["tom bunuh diri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304897", "rid": "12283101", "jarak": 2}}
+{"kata": "톰 은 자살 하", "frasa": "톰 은 자살 하", "padanan": ["tom bunuh diri"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304897", "rid": "12283101", "jarak": 2}}
+{"kata": "톰 은 저혈압 이다", "frasa": "톰 은 저혈압 이다", "padanan": ["tom memiliki tekanan darah rendah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304953", "rid": "3479051", "jarak": 2}}
+{"kata": "톰 은 지금", "frasa": "톰 은 지금", "padanan": ["sekarang tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106763", "rid": "12465431", "jarak": 2}}
+{"kata": "톰 은 충격", "frasa": "톰 은 충격", "padanan": ["tom terlihat syok"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2941397", "rid": "5199981", "jarak": 2}}
+{"kata": "톰 은 충격 을", "frasa": "톰 은 충격 을", "padanan": ["tom terlihat syok"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2941397", "rid": "5199981", "jarak": 2}}
+{"kata": "톰 을 만나 러", "frasa": "톰 을 만나 러", "padanan": ["mengunjungi tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105952", "rid": "3479835", "jarak": 2}}
+{"kata": "톰 을 잡", "frasa": "톰 을 잡", "padanan": ["tangkap tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363377", "rid": "4290477", "jarak": 2}}
+{"kata": "톰 을 잡 어", "frasa": "톰 을 잡 어", "padanan": ["tangkap tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363377", "rid": "4290477", "jarak": 2}}
+{"kata": "톰 이 기절", "frasa": "톰 이 기절", "padanan": ["tom pingsan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368273", "rid": "5868242", "jarak": 2}}
+{"kata": "톰 이 기절 하", "frasa": "톰 이 기절 하", "padanan": ["tom pingsan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368273", "rid": "5868242", "jarak": 2}}
+{"kata": "톰 이 나를 실망", "frasa": "톰 이 나를 실망", "padanan": ["tom membuatku kecewa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "10576607", "rid": "7153018", "jarak": 2}}
+{"kata": "톰 이 뜨개질", "frasa": "톰 이 뜨개질", "padanan": ["tom merajut"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363433", "rid": "11922553", "jarak": 2}}
+{"kata": "톰 이 뜨개질 하", "frasa": "톰 이 뜨개질 하", "padanan": ["tom merajut"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363433", "rid": "11922553", "jarak": 2}}
+{"kata": "톰 이 사과", "frasa": "톰 이 사과", "padanan": ["tom meminta maaf"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363443", "rid": "11470445", "jarak": 2}}
+{"kata": "톰 이 사과 하", "frasa": "톰 이 사과 하", "padanan": ["tom meminta maaf"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363443", "rid": "11470445", "jarak": 2}}
+{"kata": "톰 이 사라지", "frasa": "톰 이 사라지", "padanan": ["tom menghilang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363328", "rid": "11262799", "jarak": 2}}
+{"kata": "톰 이 사라지 었", "frasa": "톰 이 사라지 었", "padanan": ["tom menghilang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363328", "rid": "11262799", "jarak": 2}}
+{"kata": "톰 이 실패", "frasa": "톰 이 실패", "padanan": ["tom gagal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368276", "rid": "11572262", "jarak": 2}}
+{"kata": "톰 이 실패 하", "frasa": "톰 이 실패 하", "padanan": ["tom gagal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368276", "rid": "11572262", "jarak": 2}}
+{"kata": "톰 이 이기", "frasa": "톰 이 이기", "padanan": ["tom menang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363388", "rid": "5894650", "jarak": 2}}
+{"kata": "톰 이 이기 었", "frasa": "톰 이 이기 었", "padanan": ["tom menang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363388", "rid": "5894650", "jarak": 2}}
+{"kata": "톰 이 잊", "frasa": "톰 이 잊", "padanan": ["tom lupa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368278", "rid": "11922556", "jarak": 2}}
+{"kata": "톰 이 잊 었", "frasa": "톰 이 잊 었", "padanan": ["tom lupa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368278", "rid": "11922556", "jarak": 2}}
+{"kata": "톰 이 주장", "frasa": "톰 이 주장", "padanan": ["tom memaksa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363435", "rid": "7846789", "jarak": 2}}
+{"kata": "톰 이 주장 하", "frasa": "톰 이 주장 하", "padanan": ["tom memaksa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363435", "rid": "7846789", "jarak": 2}}
+{"kata": "톰 이 죽", "frasa": "톰 이 죽", "padanan": ["tom meninggal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363385", "rid": "11248591", "jarak": 2}}
+{"kata": "톰 이 죽 었", "frasa": "톰 이 죽 었", "padanan": ["tom meninggal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363385", "rid": "11248591", "jarak": 2}}
+{"kata": "톰 이 지", "frasa": "톰 이 지", "padanan": ["tom kalah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368258", "rid": "7061809", "jarak": 2}}
+{"kata": "톰 이 지 었", "frasa": "톰 이 지 었", "padanan": ["tom kalah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8368258", "rid": "7061809", "jarak": 2}}
+{"kata": "톰 이 하품", "frasa": "톰 이 하품", "padanan": ["tom menguap"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363382", "rid": "11922551", "jarak": 2}}
+{"kata": "톰 이 하품 하", "frasa": "톰 이 하품 하", "padanan": ["tom menguap"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363382", "rid": "11922551", "jarak": 2}}
+{"kata": "톰 한테 답장", "frasa": "톰 한테 답장", "padanan": ["ada balasan dari tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710388", "rid": "5865123", "jarak": 2}}
+{"kata": "톰 한테 답장 오", "frasa": "톰 한테 답장 오", "padanan": ["ada balasan dari tom"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710388", "rid": "5865123", "jarak": 2}}
+{"kata": "틀리 었", "frasa": "틀리 었", "padanan": ["beda", "salah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13535140", "rid": "8389254", "jarak": 2}}
+{"kata": "틀리 었 다고 생각", "frasa": "틀리 었 다고 생각", "padanan": ["aku pikir kau salah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106166", "rid": "4329152", "jarak": 2}}
+{"kata": "틀리 었 어", "frasa": "틀리 었 어", "padanan": ["beda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13535140", "rid": "8389254", "jarak": 2}}
+{"kata": "파리 는 프랑스의 수도", "frasa": "파리 는 프랑스의 수도", "padanan": ["paris adalah ibu kota prancis", "paris adalah ibukota dari prancis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4963126", "rid": "11259940", "jarak": 2}}
+{"kata": "표준 영어 를 배우", "frasa": "표준 영어 를 배우", "padanan": ["mempelajari bahasa inggris yang baku"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4032493", "rid": "3938808", "jarak": 2}}
+{"kata": "프랑스어 는", "frasa": "프랑스어 는", "padanan": ["bahasa prancis"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8410330", "rid": "12041804", "jarak": 2}}
+{"kata": "프랑스어 는 흥미", "frasa": "프랑스어 는 흥미", "padanan": ["bahasa prancis itu menarik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8410330", "rid": "12041804", "jarak": 2}}
+{"kata": "프랑스어 는 흥미 롭", "frasa": "프랑스어 는 흥미 롭", "padanan": ["bahasa prancis itu menarik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8410330", "rid": "12041804", "jarak": 2}}
+{"kata": "피 는 붉다", "frasa": "피 는 붉다", "padanan": ["darah berwarna merah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6304943", "rid": "10332235", "jarak": 2}}
+{"kata": "피곤 하", "frasa": "피곤 하", "padanan": ["aku lelah", "lelah"], "hitung": 3, "bukti": {"sumber": "korpus-paralel", "sid": "13171791", "rid": "7061845", "jarak": 2}}
+{"kata": "피곤 하 ᆸ니다", "frasa": "피곤 하 ᆸ니다", "padanan": ["saya lelah", "aku lelah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13171791", "rid": "11427324", "jarak": 2}}
+{"kata": "피곤 하 어", "frasa": "피곤 하 어", "padanan": ["lelah", "aku lelah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13171794", "rid": "11427324", "jarak": 2}}
+{"kata": "피곤 하 어요", "frasa": "피곤 하 어요", "padanan": ["aku lelah", "saya lelah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8624196", "rid": "7061845", "jarak": 2}}
+{"kata": "피하 ᆯ 수", "frasa": "피하 ᆯ 수", "padanan": ["bisa dihindari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8533868", "rid": "11922585", "jarak": 2}}
+{"kata": "필요 하", "frasa": "필요 하", "padanan": ["aku perlu", "butuh"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6305060", "rid": "4254597", "jarak": 2}}
+{"kata": "하 ᆯ게", "frasa": "하 ᆯ게", "padanan": ["mohon"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8363411", "rid": "4556948", "jarak": 2}}
+{"kata": "하 ᆯ수록 좋다", "frasa": "하 ᆯ수록 좋다", "padanan": ["lebih cepat lebih baik"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6820032", "rid": "11259782", "jarak": 2}}
+{"kata": "하 고", "frasa": "하 고", "padanan": ["lakukan", "sedang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "9211125", "rid": "4230837", "jarak": 2}}
+{"kata": "하 고 있 어요", "frasa": "하 고 있 어요", "padanan": ["yang kamu", "kamu sedang", "kamu", "yang sedang kamu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13172420", "rid": "4230837", "jarak": 2}}
+{"kata": "하 니", "frasa": "하 니", "padanan": ["yang sedang kamu", "kamu sedang", "kamu", "yang kamu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13185674", "rid": "3753188", "jarak": 2}}
+{"kata": "하 어", "frasa": "하 어", "padanan": ["yang sedang", "aku", "itu", "yang"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5352", "rid": "3753188", "jarak": 2}}
+{"kata": "하 어 보자", "frasa": "하 어 보자", "padanan": ["mari kita coba sesuatu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5350", "rid": "4713462", "jarak": 2}}
+{"kata": "하 어야 하", "frasa": "하 어야 하", "padanan": ["hati", "harus"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "532207", "rid": "532204", "jarak": 2}}
+{"kata": "하기 전에", "frasa": "하기 전에", "padanan": ["sebelum"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8258408", "rid": "8258404", "jarak": 2}}
+{"kata": "하느님 감사합니다", "frasa": "하느님 감사합니다", "padanan": ["alhamdulillah", "puji tuhan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11469909", "rid": "11613964", "jarak": 2}}
+{"kata": "하루 종일", "frasa": "하루 종일", "padanan": ["sepanjang hari"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "3684990", "rid": "4303719", "jarak": 2}}
+{"kata": "하시 ᆸ니까", "frasa": "하시 ᆸ니까", "padanan": ["kamu lakukan", "kamu"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13172424", "rid": "4230837", "jarak": 2}}
+{"kata": "학교 를", "frasa": "학교 를", "padanan": ["sekolah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8394170", "rid": "11475158", "jarak": 2}}
+{"kata": "학교 에", "frasa": "학교 에", "padanan": ["berangkat sekolah", "ke sekolah"], "hitung": 6, "bukti": {"sumber": "korpus-paralel", "sid": "13215163", "rid": "13217293", "jarak": 2}}
+{"kata": "학교 에 가", "frasa": "학교 에 가", "padanan": ["berangkat sekolah", "pergi ke sekolah"], "hitung": 6, "bukti": {"sumber": "korpus-paralel", "sid": "13215163", "rid": "13217293", "jarak": 2}}
+{"kata": "학교 에 가 ᆸ니다", "frasa": "학교 에 가 ᆸ니다", "padanan": ["saya pergi ke sekolah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8700737", "rid": "", "jarak": 1}}
+{"kata": "학교 에 가 어야", "frasa": "학교 에 가 어야", "padanan": ["harus berangkat sekolah", "kamu harus berangkat sekolah"], "hitung": 4, "bukti": {"sumber": "korpus-paralel", "sid": "13215163", "rid": "13217293", "jarak": 2}}
+{"kata": "학교 에 가 어요", "frasa": "학교 에 가 어요", "padanan": ["sekolah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11082860", "rid": "11082848", "jarak": 2}}
+{"kata": "학교 에 가 었", "frasa": "학교 에 가 었", "padanan": ["pergi ke sekolah"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8367808", "rid": "4449871", "jarak": 2}}
+{"kata": "학교 에 는 어떻게", "frasa": "학교 에 는 어떻게", "padanan": ["ke sekolah dengan"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13575924", "rid": "4331579", "jarak": 2}}
+{"kata": "학생 이", "frasa": "학생 이", "padanan": ["pelajar", "siswa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2812855", "rid": "3921858", "jarak": 2}}
+{"kata": "한 마리 를 사", "frasa": "한 마리 를 사", "padanan": ["membeli kuda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8365127", "rid": "13711795", "jarak": 2}}
+{"kata": "한가 하", "frasa": "한가 하", "padanan": ["nganggur nggak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710361", "rid": "4345454", "jarak": 2}}
+{"kata": "한가 하 어", "frasa": "한가 하 어", "padanan": ["nganggur nggak"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "4710361", "rid": "4345454", "jarak": 2}}
+{"kata": "한국 에", "frasa": "한국 에", "padanan": ["ke korea"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1003651", "rid": "10670743", "jarak": 2}}
+{"kata": "한국 에 가", "frasa": "한국 에 가", "padanan": ["pergi ke korea"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1003651", "rid": "10670743", "jarak": 2}}
+{"kata": "한국 에 가 고", "frasa": "한국 에 가 고", "padanan": ["pergi ke korea"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "1003651", "rid": "10670743", "jarak": 2}}
+{"kata": "한국 에서", "frasa": "한국 에서", "padanan": ["di korea"], "hitung": 3, "bukti": {"sumber": "korpus-paralel", "sid": "13189759", "rid": "12507300", "jarak": 2}}
+{"kata": "한국 에서 살", "frasa": "한국 에서 살", "padanan": ["tinggal di korea"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119468", "rid": "11489831", "jarak": 2}}
+{"kata": "한국 에서 살 었", "frasa": "한국 에서 살 었", "padanan": ["tinggal di korea"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8119468", "rid": "11489831", "jarak": 2}}
+{"kata": "한국 에서 태어나", "frasa": "한국 에서 태어나", "padanan": ["lahir di korea"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13189759", "rid": "12507300", "jarak": 2}}
+{"kata": "한국 에서 태어나 었", "frasa": "한국 에서 태어나 었", "padanan": ["lahir di korea"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "13189759", "rid": "12507300", "jarak": 2}}
+{"kata": "한국 음식", "frasa": "한국 음식", "padanan": ["makanan korea"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "11226942", "jarak": 2}}
+{"kata": "한국 음식 을", "frasa": "한국 음식 을", "padanan": ["makanan korea"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "11226942", "jarak": 2}}
+{"kata": "한국 음식 을 먹", "frasa": "한국 음식 을 먹", "padanan": ["makan makanan korea"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "961888", "rid": "11226942", "jarak": 2}}
+{"kata": "한잔 더 마시 겠", "frasa": "한잔 더 마시 겠", "padanan": ["anda ingin segelas kopi lagi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13250279", "rid": "5881912", "jarak": 2}}
+{"kata": "한테 너무 기대", "frasa": "한테 너무 기대", "padanan": ["berharap terlalu banyak padanya", "terlalu berharap padanya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8362071", "rid": "4734023", "jarak": 2}}
+{"kata": "한판 과", "frasa": "한판 과", "padanan": ["seperti permainan catur", "bagaikan permainan catur"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11105502", "rid": "11606563", "jarak": 2}}
+{"kata": "항상 행복하다", "frasa": "항상 행복하다", "padanan": ["dia selalu bahagia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "912404", "rid": "11794566", "jarak": 2}}
+{"kata": "핸드폰 있", "frasa": "핸드폰 있", "padanan": ["bawa handphone"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13170767", "rid": "8539493", "jarak": 2}}
+{"kata": "핸드폰 있 어", "frasa": "핸드폰 있 어", "padanan": ["bawa handphone"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13170767", "rid": "8539493", "jarak": 2}}
+{"kata": "행복 이", "frasa": "행복 이", "padanan": ["kebahagiaan itu"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358435", "rid": "7026211", "jarak": 2}}
+{"kata": "행복 이 뭐", "frasa": "행복 이 뭐", "padanan": ["kebahagiaan itu apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358435", "rid": "7026211", "jarak": 2}}
+{"kata": "행복 이 뭐 이", "frasa": "행복 이 뭐 이", "padanan": ["kebahagiaan itu apa"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "8358435", "rid": "7026211", "jarak": 2}}
+{"kata": "호주 출신 이", "frasa": "호주 출신 이", "padanan": ["tempat asal saya australia", "saya dari australia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13151106", "rid": "5894654", "jarak": 2}}
+{"kata": "호주 출신 이 ᆸ니다", "frasa": "호주 출신 이 ᆸ니다", "padanan": ["tempat asal saya australia", "saya dari australia"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13151106", "rid": "5894654", "jarak": 2}}
+{"kata": "혼자 이 에요", "frasa": "혼자 이 에요", "padanan": ["apakah aku sendirian"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106118", "rid": "10675240", "jarak": 2}}
+{"kata": "화장실 에", "frasa": "화장실 에", "padanan": ["di kamar mandi", "ke toilet"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "6083123", "rid": "11474996", "jarak": 2}}
+{"kata": "화장실 에 가", "frasa": "화장실 에 가", "padanan": ["pergi ke toilet"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3626685", "rid": "3626629", "jarak": 2}}
+{"kata": "화장실 에 가 어야", "frasa": "화장실 에 가 어야", "padanan": ["harus pergi ke toilet"], "hitung": 2, "bukti": {"sumber": "korpus-paralel", "sid": "3626685", "rid": "3626629", "jarak": 2}}
+{"kata": "화장실 이 어디", "frasa": "화장실 이 어디", "padanan": ["di manakah toilet"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2076351", "rid": "3897696", "jarak": 2}}
+{"kata": "화장실 이 어디 이", "frasa": "화장실 이 어디 이", "padanan": ["di manakah toilet"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "2076351", "rid": "3897696", "jarak": 2}}
+{"kata": "확신 하", "frasa": "확신 하", "padanan": ["aku yakin", "yakin dengan hal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13160120", "rid": "13706660", "jarak": 2}}
+{"kata": "확신 하 고", "frasa": "확신 하 고", "padanan": ["yakin dengan hal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "11106503", "rid": "4708642", "jarak": 2}}
+{"kata": "확신 하 어요", "frasa": "확신 하 어요", "padanan": ["aku yakin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13160120", "rid": "13706660", "jarak": 2}}
+{"kata": "확실 한 거 이", "frasa": "확실 한 거 이", "padanan": ["apa kau yakin dengan hal"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13139939", "rid": "4708643", "jarak": 2}}
+{"kata": "확실하 ᆸ니까", "frasa": "확실하 ᆸ니까", "padanan": ["apakah anda yakin"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "5951654", "rid": "3804976", "jarak": 2}}

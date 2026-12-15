@@ -691,22 +691,26 @@ def _FRASA_BELAJAR(kode):
     h = {}
     dasar = os.path.join(_DATA,
                          "laboratorium", "mesin")
+    # [tabel03] frasa padanan multi-kata lapisan 03 — dibangun
+    # bangun_frasa_03.py dari korpus-paralel anti-bocor; kunci lama di
+    # laboratorium menang [setdefault] supaya tambahan murni MENAMBAH.
     mentah = {}
-    try:
-        for f in sorted(os.listdir(dasar)):
-            # DUA keluarga: bershad [bangun_tabel_frasa] + polos [bangun_ibm1]
-            # — bug 2026-12-14: loader hanya mencari bentuk -N sehingga output
-            # ibm1 [frasa-<kode>.jsonl] pernah tak terbaca.
-            if (re.fullmatch(r"frasa-%s-\d+\.jsonl" % re.escape(kode), f)
-                    or re.fullmatch(r"frasa-%s\.jsonl" % re.escape(kode), f)):
-                for ln in io.open(os.path.join(dasar, f), encoding="utf-8"):
-                    r = json.loads(ln)
-                    k = r["frasa"]
-                    v = r.get("padanan") or []
-                    if k and v:
-                        mentah[k] = v
-    except Exception:
-        pass
+    for dasar in (dasar, os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")):
+        try:
+            for f in sorted(os.listdir(dasar)):
+                # DUA keluarga: bershad [bangun_tabel_frasa] + polos [bangun_ibm1]
+                # — bug 2026-12-14: loader hanya mencari bentuk -N sehingga output
+                # ibm1 [frasa-<kode>.jsonl] pernah tak terbaca.
+                if (re.fullmatch(r"frasa-%s-\d+\.jsonl" % re.escape(kode), f)
+                        or re.fullmatch(r"frasa-%s\.jsonl" % re.escape(kode), f)):
+                    for ln in io.open(os.path.join(dasar, f), encoding="utf-8"):
+                        r = json.loads(ln)
+                        k = r["frasa"]
+                        v = r.get("padanan") or []
+                        if k and v:
+                            mentah.setdefault(k, v)
+        except Exception:
+            pass
     # saring artefak: padanan[0] yang menjadi jawaban >2 kunci berbeda = bukti
     # alignment sampah [mis. 'mantan majikan' utk 3 frasa Melayu tak berhubungan]
     hitung = {}
@@ -1875,7 +1879,11 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 if isinstance(_val, (list, tuple)):
                     _op = list(_val)
                     _op.sort(key=lambda c: -_FREK_IND.get(c.lower(), 0) if _FREK_IND else 0)                         if _FREK_IND is not None else None
-                    _val = _rank_kand(_op, kata[-1][1].split()[-1] if kata else None)                         or _paling_lazim(_op) or _op[0]
+                    # crash-guard 2026-12-15: padanan SEBELUM bisa kosong ['' —
+                    # frasa tutup-kelas th 'หน่อย'->''] sehingga .split()[-1]
+                    # IndexError saat frasa belajar cocok tepat setelahnya.
+                    _seb = kata[-1][1].split() if kata else []
+                    _val = _rank_kand(_op, _seb[-1] if _seb else None)                         or _paling_lazim(_op) or _op[0]
                 kata.append((_gol_frasa(_val), _val))
                 i += cocok[0]
                 continue

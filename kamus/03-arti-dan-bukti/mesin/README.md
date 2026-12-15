@@ -13,6 +13,7 @@ aturan operator; dedupe baris persis].
 | `omw-<bhs>-N.jsonl` | kandidat reference WordNet/OMW | alat ukur · promosi_wordnet |
 | `kandidat-online-<bhs>-N.jsonl` | hasil resolver daring [kunci ganda] | `muat()` [pilihan] |
 | `cedict-chinese-N.jsonl` | padanan CEDICT zh | panen_kamus_luar |
+| `frasa-<kode>-N.jsonl` | frasa sumber 2-4 kata -> padanan Indonesia [korpus-paralel anti-bocor, kunci = tokenisasi dekoder] | `_FRASA_BELAJAR` [beam frasa tahap-2] |
 | `online-cache.json` | cache resolver daring [inkremental] | `_cari_online` |
 
 ## Aturan
