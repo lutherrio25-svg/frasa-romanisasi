@@ -324,3 +324,29 @@ tampak] · ko +1; 32 ko dilewati sudah-ada — bank ko sudah kaya di area
 pengetahuanku]. Gap ko ternyata = morfen korpus [는/을/하 hasil tokenisasi]
 seperti vi/km — bukan sasaran kurasi kata. bank 138.298 -> 138.336.
 Builder: bangun_kurasi_tier1d.py.
+
+---
+## Kurasi gelombang F [ja · ru · th · tl · km · en — 2026-12-15]
+
++1.248 baris ke 07 [ja +442 · ru +341 · en +127 · km +116 · tl +114 · th +108;
+0 dilewati-sudah-ada di builder, idempoten: run kedua = 0 baris].
+
+Sumber & ambang [semua diverifikasi satu per satu, >80% keyakinan]:
+- **ja/ru** = antrian `hasil/miss07-*.json` + `review-*.json` yang belum ada
+  di 07, diurut frekuen tertinggi; glosa wiktionary = bukti makna, kolom
+  `kand` mesin sering keliru [made->belatung, kay->markus] jadi tidak jadi
+  satu-satunya dasar. Bentuk infleksi Rusia diambil hanya bila lemma & artinya
+  tunggal dan jelas [читал=membaca · году=tahun]; yang multi-sense
+  [пор · курса · судов] DILEWATI.
+- **th/tl/km/en** = `03-arti-dan-bukti/mesin/padanan-kandidat-*` top-10k yang
+  punya glosa & bukan SALAH-JANGAN-PROMOSI; kandidat tunggal tanpa glosa tidak
+  dipakai [the->dahulu contoh yang digugurkan].
+
+Cakupan top-10k [ukur identik sebelum/sesudah, `inventaris 05` urut file ∩ 07]:
+ja 53,5% -> 57,9% · ru 41,3% -> 44,7% · en 8,7% -> 10,0% · th 5,9% -> 7,0% ·
+km 5,5% -> 6,7% · tl 5,2% -> 6,3% [bahasa lain tidak berubah].
+
+bank 07: 137.991 -> 139.239 baris. Builder: `bangun_kurasi_gelombang_f.py`
+[idempoten, rom = romanisasi_baris, frek = inventaris 05].
+Gerbang: `dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 ->
+bangun_turunan_01` · `alat/uji_tahap7.py` SEMUA HIJAU · `alat/uji_e2e.py` exit 0.
