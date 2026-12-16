@@ -132,3 +132,9 @@ ke subagent [jujur dicatat]. Definisi tetap tidak diambil.
 > Kotobank mati sejak awal; file yang beredar [467.066 baris] = isi JMdict yang
 > salah nama [identik dgn `kata-japanese-jmdict.txt`]. Dihapus; sumber ja resmi =
 > **JMdict** [CC BY-SA 4.0, EDRDG].
+
+## kamus-luar [2026-12-16]
+Impor kamus offline dari `kamus-luar/` [pyglossary; lihat `kamus-luar/README.md` utk URL & lisensi].
+Konversi `laboratorium/bangun/siap_kamus_luar.py` -> `kata-<bhs>-kamus-luar.txt` [kolom kata,
+varian `|` dipecah, satu kata per baris] utk DICT bangun_01_semua [thai/tagalog/khmer/lao/burmese],
+arti [markup HTML dibuang] -> `kamus/03-arti-dan-bukti/mesin/kamus-luar-<bhs>.jsonl` {"kata","pilihan"}.

@@ -566,6 +566,7 @@
 {"kata": "ကယ်လဆီယမ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကွယ်လွန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကိုယ်လုပ်တော်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ကယ်လီဖိုးနီးယား", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကွယ်ဝှက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကိုယ်ဝန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကိုယ်ဝန်ဆောင်", "frek": 999999, "pos": true, "label": false}
@@ -617,6 +618,7 @@
 {"kata": "ကုလားအချုပ်၊ တရုတ်အခြယ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကုလားအချုပ်၊ တရုတ်အထည်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကုလားအုတ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ကုလားအုပ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကုလားအော်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကိလေသာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကလောင်", "frek": 999999, "pos": true, "label": false}
@@ -809,6 +811,7 @@
 {"kata": "ကျိန္တလီ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ကျွန်တော့်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကျွန်တော် မြန်မာပါ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ကျွန်တော် မြန်မာပါ။", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကျွန်တော်တို့", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကျွန်တော်မျိုး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကျွန်နေမျိုး သားသတိုး", "frek": 999999, "pos": false, "label": false}
@@ -816,9 +819,11 @@
 {"kata": "ကျွန်ုပ်တို့", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကျွန်မ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကျွန်မ မြန်မာပါ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ကျွန်မ မြန်မာပါ။", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကျွန်မတို့", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကျနော်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကျန်း", "frek": 999999, "pos": true, "label": true}
+{"kata": "ကျွန်းကိုင်းမှီ ကိုင်းကျွန်းမှီ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကျွန်းကိုင်းမှီကိုင်းကျွန်းမှီ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကျွန်းကလေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကျွန်းစု", "frek": 999999, "pos": true, "label": false}
@@ -945,6 +950,7 @@
 {"kata": "ကြံကြံဖန်ဖန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကြံ့ခိုင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကြခတ်ဝါး", "frek": 999999, "pos": true, "label": false}
+{"kata": "ကြခပ်ဝါး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ကြင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကြင်စဦး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ကြင်နာ", "frek": 999999, "pos": true, "label": false}
@@ -1265,6 +1271,7 @@
 {"kata": "ချား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ချားရဟတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ချားလ်", "frek": 999999, "pos": false, "label": true}
+{"kata": "ချားလ်စ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ချေ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ချေနက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ချော", "frek": 999999, "pos": true, "label": true}
@@ -1321,6 +1328,7 @@
 {"kata": "ခြေဟန်လက်ဟန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ခြေအိတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ခြောက်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ခြောက်#Burmese:_dry", "frek": 999999, "pos": false, "label": false}
 {"kata": "ခြောက်လ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ခြောက်သွေ့", "frek": 999999, "pos": true, "label": false}
 {"kata": "ခြူး", "frek": 999999, "pos": true, "label": false}
@@ -1334,6 +1342,7 @@
 {"kata": "ဂဏန်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဂဏန်းတွက်စက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဂုဏ်ပြု", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဂုဏ်သိက္ခါ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဂုဏ်သိက္ခာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဂိုဏ်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဂိုဏ်းချုပ်", "frek": 999999, "pos": true, "label": false}
@@ -1354,6 +1363,7 @@
 {"kata": "ဂန်ဒူး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဂန္ဓာရ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ဂုန်နီအိတ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဂနေ့", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဂမ်ဘီယာ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဂမ္ဘီရ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဂိမှာန်", "frek": 999999, "pos": true, "label": false}
@@ -1576,6 +1586,7 @@
 {"kata": "စင်တီမီတာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "စိုင်ပြင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "စင်း", "frek": 999999, "pos": true, "label": false}
+{"kata": "စင်းစား", "frek": 999999, "pos": false, "label": false}
 {"kata": "စစ်ကဲ", "frek": 999999, "pos": true, "label": false}
 {"kata": "စစ်ကိုင်း", "frek": 999999, "pos": false, "label": true}
 {"kata": "စစ်ခွေး", "frek": 999999, "pos": true, "label": false}
@@ -1699,6 +1710,7 @@
 {"kata": "စန်း", "frek": 999999, "pos": true, "label": true}
 {"kata": "စပ်စု", "frek": 999999, "pos": true, "label": false}
 {"kata": "စုပ်စုပ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "စံပုတိတ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "စပွတ်နစ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "စပိန်", "frek": 999999, "pos": false, "label": true}
 {"kata": "စိပ်ပုတီး", "frek": 999999, "pos": true, "label": false}
@@ -1725,6 +1737,7 @@
 {"kata": "စမုန်စပါး", "frek": 999999, "pos": true, "label": false}
 {"kata": "စမုန်နက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "စမုန်ဖြူ", "frek": 999999, "pos": true, "label": false}
+{"kata": "စမ္ပာ", "frek": 999999, "pos": false, "label": false}
 {"kata": "စမ်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "စိမ်းကား", "frek": 999999, "pos": true, "label": false}
 {"kata": "စမ်းချောင်း", "frek": 999999, "pos": true, "label": true}
@@ -2086,6 +2099,7 @@
 {"kata": "ဆောရီး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဆေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဆေးကုလားမ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဆေးကျော", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဆေးကြော", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဆေးခန်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဆေးခြောက်", "frek": 999999, "pos": true, "label": false}
@@ -2137,6 +2151,7 @@
 {"kata": "ဇိမ်ကျ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဇိမ်ခံ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဇမ္ဗူ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဇမ္ဗူဒိပ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဇမ္ဗူဒီပါ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ဇမ္ဗူပနီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဇမ္ဗုသပြေ", "frek": 999999, "pos": true, "label": false}
@@ -2158,6 +2173,7 @@
 {"kata": "ဇီဝဗေဒ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဇဝေဇဝါ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဇာ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဇာဂဏာ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဇာဂနာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဇာဂရက်", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဇာတိ", "frek": 999999, "pos": true, "label": false}
@@ -2315,6 +2331,7 @@
 {"kata": "တခြား", "frek": 999999, "pos": true, "label": false}
 {"kata": "တိုဂို", "frek": 999999, "pos": false, "label": true}
 {"kata": "တင့်", "frek": 999999, "pos": true, "label": true}
+{"kata": "တင်#Burmese:_put_upon", "frek": 999999, "pos": false, "label": false}
 {"kata": "တိုင်ကီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "တင့်ကား", "frek": 999999, "pos": true, "label": false}
 {"kata": "တင်ကူး", "frek": 999999, "pos": true, "label": false}
@@ -2378,6 +2395,7 @@
 {"kata": "တစ်လ", "frek": 999999, "pos": true, "label": false}
 {"kata": "တစ်လျှောက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "တစ်ဝန်း", "frek": 999999, "pos": true, "label": true}
+{"kata": "တစ်ဝှမ်း", "frek": 999999, "pos": false, "label": false}
 {"kata": "တစ်သက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "တစ်သဝေမတိမ်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "တစောင်း", "frek": 999999, "pos": true, "label": false}
@@ -2436,6 +2454,7 @@
 {"kata": "တန်ဆောင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "တန်ဆောင်မုန်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "တန်ဇေးနီးယား", "frek": 999999, "pos": false, "label": true}
+{"kata": "တန်တား", "frek": 999999, "pos": false, "label": false}
 {"kata": "တန်ဖိုး", "frek": 999999, "pos": false, "label": false}
 {"kata": "တန်ရင်ဆေး လွန်ရင်ဘေး", "frek": 999999, "pos": false, "label": false}
 {"kata": "တုန်လှုပ်", "frek": 999999, "pos": true, "label": false}
@@ -2473,6 +2492,7 @@
 {"kata": "တုံ့ပြန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "တိုဖူး", "frek": 999999, "pos": true, "label": false}
 {"kata": "တဖြည်းဖြည်း", "frek": 999999, "pos": true, "label": false}
+{"kata": "တဖြေးဖြေး", "frek": 999999, "pos": false, "label": false}
 {"kata": "တီဗီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "တီဘီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "တဘက်", "frek": 999999, "pos": true, "label": false}
@@ -2528,6 +2548,7 @@
 {"kata": "တလည်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "တိုလီမိုလီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "တလူလူ", "frek": 999999, "pos": true, "label": false}
+{"kata": "တဝန်း", "frek": 999999, "pos": false, "label": false}
 {"kata": "တဝမ်းပူ", "frek": 999999, "pos": true, "label": false}
 {"kata": "တုသိတာ", "frek": 999999, "pos": false, "label": true}
 {"kata": "တီဟီရန်", "frek": 999999, "pos": false, "label": true}
@@ -2579,11 +2600,13 @@
 {"kata": "တောင်ဆူဒန်", "frek": 999999, "pos": false, "label": true}
 {"kata": "တောင်ဇလပ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "တောင်တန်း", "frek": 999999, "pos": true, "label": true}
+{"kata": "တောင်တလည်း", "frek": 999999, "pos": false, "label": false}
 {"kata": "တောင်ထိပ်", "frek": 999999, "pos": true, "label": true}
 {"kata": "တောင်ပို့", "frek": 999999, "pos": true, "label": false}
 {"kata": "တောင်ပိုင်းသမုဒ္ဒရာ", "frek": 999999, "pos": false, "label": true}
 {"kata": "တောင်ပြုန်းပွဲ", "frek": 999999, "pos": true, "label": true}
 {"kata": "တောင်ဖက်ဝန်း", "frek": 999999, "pos": true, "label": false}
+{"kata": "တောင်ဘက်ဝန်း", "frek": 999999, "pos": false, "label": false}
 {"kata": "တောင်ရှည်ပုဆိုး", "frek": 999999, "pos": true, "label": false}
 {"kata": "တောင်ရိုး", "frek": 999999, "pos": false, "label": true}
 {"kata": "တောင်သူ", "frek": 999999, "pos": true, "label": true}
@@ -2737,6 +2760,7 @@
 {"kata": "ထော", "frek": 999999, "pos": true, "label": false}
 {"kata": "ထောက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ထောက်ကြံ့", "frek": 999999, "pos": true, "label": true}
+{"kata": "ထောက်ကြန့်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ထောက်ခံ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ထောက်ညှာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ထောက်ထား", "frek": 999999, "pos": true, "label": false}
@@ -2781,6 +2805,7 @@
 {"kata": "ဒကာမ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဒဂုံ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဒုဂ္ဂတိ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဒီဂနေ့", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဒီဂရီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဒီဃ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဒင်", "frek": 999999, "pos": true, "label": false}
@@ -2870,6 +2895,7 @@
 {"kata": "ဒါမှမဟုတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဒါယကာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဒါလီ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဒါး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဒွာရ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဒေတာဘေ့စ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဒေလီယာ", "frek": 999999, "pos": true, "label": false}
@@ -2948,6 +2974,7 @@
 {"kata": "ဓာတ်မီးပူ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဓာတ်လှေကား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဓာတ်သွား", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဓာတ်အို", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဓာတ်အား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဓာတ်အားပေးစက်ရုံ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဓာတ်အိုး", "frek": 999999, "pos": true, "label": false}
@@ -2970,6 +2997,8 @@
 {"kata": "နှိုက်နှိုက်ချွတ်ချွတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "နက်နက်နဲနဲ", "frek": 999999, "pos": true, "label": false}
 {"kata": "နက်ပကျွန်း", "frek": 999999, "pos": false, "label": true}
+{"kata": "နက်ဖန်", "frek": 999999, "pos": false, "label": false}
+{"kata": "နက်ဖြင်", "frek": 999999, "pos": false, "label": false}
 {"kata": "နက်ဖြန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "နက်ဗျူလာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "နိကာယ", "frek": 999999, "pos": true, "label": false}
@@ -3209,6 +3238,7 @@
 {"kata": "နားနားနေနေ", "frek": 999999, "pos": true, "label": false}
 {"kata": "နွားနောက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "နွားမ", "frek": 999999, "pos": true, "label": false}
+{"kata": "နားမှာ", "frek": 999999, "pos": false, "label": false}
 {"kata": "နားရွက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "နားရည်ဝ", "frek": 999999, "pos": true, "label": false}
 {"kata": "နွားရှေ့ ထွန်ကျူး", "frek": 999999, "pos": false, "label": false}
@@ -3308,6 +3338,7 @@
 {"kata": "ပိုကာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပီကေ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပကောဋိ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပဲကူး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပဲကျပ်ပျဉ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပဲကျား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပဲကြာဆံ", "frek": 999999, "pos": true, "label": false}
@@ -3381,6 +3412,7 @@
 {"kata": "ပုံဆောင်ခဲ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပူဆွေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပုဆိုး", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပုဇွန်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပဇာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပူဇော်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပဉ္စ", "frek": 999999, "pos": true, "label": false}
@@ -3392,6 +3424,7 @@
 {"kata": "ပဉ္စရူပ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ပဉ္စလက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပဉ္စသီလ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပဉ္ဉာ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပုည", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပညတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပညတ်တော်", "frek": 999999, "pos": true, "label": false}
@@ -3517,11 +3550,13 @@
 {"kata": "ပန်းမုန်လာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပန်းမုန်လာစိမ်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပန်းမုန်လာဖြူ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပန်းယ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပန်းယွန်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပန်းရွဲ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပုန်းရည်ကြီး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပန်းရန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပန်းဝတ်ရည်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပန်းသုန်းတိုင်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပန်းသေရောဂါ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပန်းသေး", "frek": 999999, "pos": false, "label": true}
 {"kata": "ပန်းသေးခေါက်ဆွဲ", "frek": 999999, "pos": true, "label": false}
@@ -3662,6 +3697,7 @@
 {"kata": "ပွေ့ချီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပေစာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပေမဲ့", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပေမယ့်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပေယျာလ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပေရ်သျှုပ်စ်", "frek": 999999, "pos": false, "label": true}
 {"kata": "ပေါ", "frek": 999999, "pos": true, "label": false}
@@ -3838,6 +3874,7 @@
 {"kata": "ပြောင်းပြန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပြောင်းဖူး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပြောင်းလဲ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပြောင်းလှဲး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပြောစကား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပြောဆို", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပြောဆိုချက်", "frek": 999999, "pos": true, "label": false}
@@ -3854,6 +3891,7 @@
 {"kata": "ပြဿဒါး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပြဿနာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ပိဿာ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ပၐ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ပၑ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖက်ဆစ်", "frek": 999999, "pos": true, "label": false}
@@ -3912,6 +3950,7 @@
 {"kata": "ဖွယ်ရာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖယောင်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖယောင်းတိုင်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဖယဲး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဖရု", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖဲရိုက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖရင်းချား", "frek": 999999, "pos": true, "label": false}
@@ -3946,6 +3985,7 @@
 {"kata": "ဖေါ်ပြချက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖော", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖောက်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဖောက်ကြံ့", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဖောက်ပြန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖောက်သည်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖောခြင်းသောခြင်း", "frek": 999999, "pos": true, "label": false}
@@ -3963,6 +4003,7 @@
 {"kata": "ဖူးစာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖူးစာရေးနတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖိုးသူတော်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဖိုးအေ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဖျ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖျက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖျက်ဆီး", "frek": 999999, "pos": true, "label": false}
@@ -3975,6 +4016,7 @@
 {"kata": "ဖျား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖျော်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖျောက်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဖျောက်ဆိတ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဖျောက်ဆိပ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖျောင်းဖျ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖျော်ဖြေ", "frek": 999999, "pos": true, "label": false}
@@ -3998,6 +4040,8 @@
 {"kata": "ဖြေရှင်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖြောင့်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖြောဖြော", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဖြေး", "frek": 999999, "pos": false, "label": false}
+{"kata": "ဖြေးဖြေး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဖြီး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဖုဿ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဖုဿဘုရား", "frek": 999999, "pos": false, "label": true}
@@ -4005,6 +4049,7 @@
 {"kata": "ဗိုက်ဆာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗိုက်ဆာတယ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗက်တီးရီးယား", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဗဂိုး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဗင်နီဇွဲလား", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဗိုင်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗိုင်းငင်", "frek": 999999, "pos": true, "label": false}
@@ -4023,6 +4068,7 @@
 {"kata": "ဗုဒ္ဓဟူးဂြိုဟ်", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဗီဒီယို", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗွီဒီယိုဂိမ်း", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဗန်ကောက်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဗန်တို", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗိန္ဒု", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗန်ရှည်", "frek": 999999, "pos": true, "label": false}
@@ -4090,7 +4136,11 @@
 {"kata": "ဗျူရိုကရေစီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗျူဟာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗျာ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဗျာတိတ်, ဗျာတိစ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဗျာဒိတ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဗျာဒေသ်", "frek": 999999, "pos": false, "label": false}
+{"kata": "ဗျာဒေဿ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ဗျာဒိဿ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဗျာဓိ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗျာပါဆံ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဗြက်", "frek": 999999, "pos": true, "label": false}
@@ -4153,6 +4203,7 @@
 {"kata": "ဘဒ္ဒန္တ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘန်ကောက်", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဘီနင်", "frek": 999999, "pos": false, "label": true}
+{"kata": "ဘိနပ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဘန်ပါ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘန့်ပွေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘန်း", "frek": 999999, "pos": true, "label": true}
@@ -4173,6 +4224,7 @@
 {"kata": "ဘူမိဗေဒ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘုမ္မစိုး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘူမိရူပဗေဒ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဘမ်း", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဘမ်းပရုတ်ဆီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘယက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘယ်တုန်းက", "frek": 999999, "pos": true, "label": false}
@@ -4182,6 +4234,7 @@
 {"kata": "ဘယ်နှစ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘယ်မှ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘယ်ရီလီယမ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဘွယ်ရာ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဘယ်လို", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘယ်လ်ဂျီယမ်", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဘယ်လောက်", "frek": 999999, "pos": true, "label": false}
@@ -4256,9 +4309,11 @@
 {"kata": "ဘာသာရေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘားကုဒ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဘားပြုပ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဘွားဘွား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘေ့စ်ဘော", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘေရွတ်", "frek": 999999, "pos": false, "label": true}
+{"kata": "ဘေါ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဘော", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘောက်ချာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဘောက်ဆူး", "frek": 999999, "pos": true, "label": false}
@@ -4354,12 +4409,14 @@
 {"kata": "မင်းမြောက်တန်ဆာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "မင်းရဲကျော်ထင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မင်းလက်ထပ်ပြီးပြီလား", "frek": 999999, "pos": true, "label": false}
+{"kata": "မင်းလက်ထပ်ပြီးပြီလား။", "frek": 999999, "pos": false, "label": false}
 {"kata": "မိုင်းလုပ်သား", "frek": 999999, "pos": true, "label": false}
 {"kata": "မင်းလမ်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "မှိုင်းလုံးကော်ဇော", "frek": 999999, "pos": true, "label": false}
 {"kata": "မင်းသမီး", "frek": 999999, "pos": true, "label": false}
 {"kata": "မင်းသား", "frek": 999999, "pos": true, "label": false}
 {"kata": "မင်းအိမ်ထောင်ရှိလား", "frek": 999999, "pos": true, "label": false}
+{"kata": "မင်းအိမ်ထောင်ရှိလား။", "frek": 999999, "pos": false, "label": false}
 {"kata": "မှီငြမ်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "မှီငြမ်းပြု", "frek": 999999, "pos": true, "label": false}
 {"kata": "မစင်", "frek": 999999, "pos": true, "label": false}
@@ -4392,6 +4449,7 @@
 {"kata": "မဏိပူရ", "frek": 999999, "pos": false, "label": true}
 {"kata": "မဏိမေခလာ", "frek": 999999, "pos": false, "label": true}
 {"kata": "မဏိဩဂ", "frek": 999999, "pos": true, "label": false}
+{"kata": "မဏိဩဃ", "frek": 999999, "pos": false, "label": false}
 {"kata": "မိတ်ကပ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မတကဘတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မှတ်ကျောက်", "frek": 999999, "pos": true, "label": false}
@@ -4443,6 +4501,8 @@
 {"kata": "မနက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မနက်စာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "မှန်ကန်", "frek": 999999, "pos": true, "label": false}
+{"kata": "မနက်ဖန်", "frek": 999999, "pos": false, "label": false}
+{"kata": "မနက်ဖြင်", "frek": 999999, "pos": false, "label": false}
 {"kata": "မနက်ဖြန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မုန့်ကွမ်းယာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "မန်ကျည်း", "frek": 999999, "pos": true, "label": false}
@@ -4527,6 +4587,7 @@
 {"kata": "မိဘမဲ့ဂေဟာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "မိဘမောင်ဖား", "frek": 999999, "pos": true, "label": false}
 {"kata": "မမ", "frek": 999999, "pos": true, "label": false}
+{"kata": "မိမ္မ", "frek": 999999, "pos": false, "label": false}
 {"kata": "မယ်ဇယ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မယ်ဇလီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "မယ်တော်", "frek": 999999, "pos": true, "label": false}
@@ -4584,6 +4645,7 @@
 {"kata": "မဟာဘာရတ", "frek": 999999, "pos": false, "label": true}
 {"kata": "မဟာမင်းကြီး", "frek": 999999, "pos": true, "label": false}
 {"kata": "မဟာမိတ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "မုဟာမ္မဒ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "မဟာမောဂ္ဂလာန်", "frek": 999999, "pos": false, "label": true}
 {"kata": "မဟာယာန", "frek": 999999, "pos": false, "label": true}
 {"kata": "မဟာရဋ္ဌ", "frek": 999999, "pos": false, "label": true}
@@ -4669,6 +4731,8 @@
 {"kata": "မော်လ်ဒိုဗာ", "frek": 999999, "pos": false, "label": true}
 {"kata": "မော်လမြိုင်", "frek": 999999, "pos": false, "label": true}
 {"kata": "မော်လဝီ", "frek": 999999, "pos": true, "label": false}
+{"kata": "မောဟမ္မဒ်", "frek": 999999, "pos": false, "label": false}
+{"kata": "မောဟမ္မာဒ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "မေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "မေးခိုင်ရောဂါ", "frek": 999999, "pos": true, "label": false}
 {"kata": "မေးခွန်း", "frek": 999999, "pos": true, "label": false}
@@ -4689,6 +4753,7 @@
 {"kata": "မိုးကုပ်စက်ဝိုင်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "မိုးကာအင်္ကျီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "မိုးကျရွှေကိုယ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "မီးခို", "frek": 999999, "pos": false, "label": false}
 {"kata": "မီးခွက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မီးခတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "မီးခံသေတ္တာ", "frek": 999999, "pos": true, "label": false}
@@ -5003,6 +5068,7 @@
 {"kata": "ယာဉ်မောင်းလိုင်စင်", "frek": 999999, "pos": true, "label": true}
 {"kata": "ယာဉ်ရပ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ယာဘ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ယာမ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ယာမာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ယာယီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ယား", "frek": 999999, "pos": true, "label": false}
@@ -5092,6 +5158,7 @@
 {"kata": "ရင်းနှီးမြှုပ်နှံမှု", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရင်းနှီးမြှုပ်နှံသူ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရှင်းပြ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ရင်းမာ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ရင်းမြစ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရင်းရဲ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရှင်းရှင်း", "frek": 999999, "pos": true, "label": false}
@@ -5330,12 +5397,14 @@
 {"kata": "ရွှေပြည်စိုး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရွှေဖရုံသီး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရွှေဖြူ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ရေဗူး", "frek": 999999, "pos": false, "label": false}
 {"kata": "ရွှေဘို", "frek": 999999, "pos": false, "label": true}
 {"kata": "ရေဘေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရေဘေးဒုက္ခသည်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရေဘူး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရေမိုင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရေမှုတ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ရေမနေ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ရေမွှေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရွှေမျက်ပါး", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရေမြင်း", "frek": 999999, "pos": true, "label": false}
@@ -5406,6 +5475,7 @@
 {"kata": "ရူးသွပ်ခြင်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရိုးသား", "frek": 999999, "pos": true, "label": false}
 {"kata": "ရဿ", "frek": 999999, "pos": true, "label": false}
+{"kata": "လက်#Burmese:_arm", "frek": 999999, "pos": false, "label": false}
 {"kata": "လက်ကွက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "လက်ကိုင်တုတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "လက်ကိုင်ပဝါ", "frek": 999999, "pos": true, "label": false}
@@ -5455,6 +5525,7 @@
 {"kata": "လက်ပွေ့အိတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "လိုက်ပြေး", "frek": 999999, "pos": true, "label": false}
 {"kata": "လက်ဖက်", "frek": 999999, "pos": true, "label": false}
+{"kata": "လက်ဖက်#Burmese:_tea_plant", "frek": 999999, "pos": false, "label": false}
 {"kata": "လက်ဖက်ခြောက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "လက်ဖက်စို", "frek": 999999, "pos": true, "label": false}
 {"kata": "လက်ဖက်ထုပ်", "frek": 999999, "pos": true, "label": false}
@@ -5639,6 +5710,7 @@
 {"kata": "လပြည့်", "frek": 999999, "pos": true, "label": false}
 {"kata": "လပြည့်နေ့", "frek": 999999, "pos": true, "label": false}
 {"kata": "လပြည့်ဝန်း", "frek": 999999, "pos": true, "label": false}
+{"kata": "လဖက်", "frek": 999999, "pos": false, "label": false}
 {"kata": "လံဗား", "frek": 999999, "pos": true, "label": false}
 {"kata": "လ္ဘက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "လူဘယာနာ", "frek": 999999, "pos": false, "label": true}
@@ -5720,6 +5792,8 @@
 {"kata": "လူ့အဖွဲ့အစည်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "လူဦးရေ", "frek": 999999, "pos": true, "label": false}
 {"kata": "လာ", "frek": 999999, "pos": true, "label": false}
+{"kata": "လာ#Burmese:_cited", "frek": 999999, "pos": false, "label": false}
+{"kata": "လာ#Burmese:_come", "frek": 999999, "pos": false, "label": false}
 {"kata": "လာဘ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "လာဘ်စား", "frek": 999999, "pos": true, "label": false}
 {"kata": "လာဘ်တိတ်", "frek": 999999, "pos": true, "label": false}
@@ -5930,6 +6004,7 @@
 {"kata": "ဝိပဿနာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဝိပဿီဘုရား", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဝိဘတ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဝမ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဝမရှိဘဲ ဝိမလုပ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဝမ်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဝမ်းကွဲ", "frek": 999999, "pos": true, "label": false}
@@ -6006,6 +6081,7 @@
 {"kata": "ဝေသာလီ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဝေဟင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဝေါ", "frek": 999999, "pos": true, "label": true}
+{"kata": "ဝေါန်", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဝေါဟာရ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဝေါဟာရဗေဒ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဝေး", "frek": 999999, "pos": true, "label": false}
@@ -6015,6 +6091,7 @@
 {"kata": "ဝေဿဘူ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဝေဿဘူဘုရား", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဝိုးဝင်း", "frek": 999999, "pos": true, "label": false}
+{"kata": "သံ#Burmese:_voice", "frek": 999999, "pos": false, "label": false}
 {"kata": "သူ-", "frek": 999999, "pos": true, "label": false}
 {"kata": "သက်", "frek": 999999, "pos": true, "label": true}
 {"kata": "သက္ကတ", "frek": 999999, "pos": false, "label": true}
@@ -6109,12 +6186,16 @@
 {"kata": "သူငယ်တန်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "သူငယ်မ", "frek": 999999, "pos": true, "label": false}
 {"kata": "သင်လက်ထပ်ပြီးပြီလား", "frek": 999999, "pos": true, "label": false}
+{"kata": "သင်လက်ထပ်ပြီးပြီလား။", "frek": 999999, "pos": false, "label": false}
 {"kata": "သင်္သကရိုက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သွင်သွင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သင်အိမ်ထောင်ရှိလား", "frek": 999999, "pos": true, "label": false}
+{"kata": "သင်အိမ်ထောင်ရှိလား။", "frek": 999999, "pos": false, "label": false}
 {"kata": "သင်း", "frek": 999999, "pos": true, "label": false}
+{"kata": "သင်းကတူး", "frek": 999999, "pos": false, "label": false}
 {"kata": "သွင်းကုန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သင်းပိုင်", "frek": 999999, "pos": true, "label": false}
+{"kata": "သင်းဘော", "frek": 999999, "pos": false, "label": false}
 {"kata": "သင်းဝင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်ကိုင်း", "frek": 999999, "pos": true, "label": false}
@@ -6125,6 +6206,7 @@
 {"kata": "သစ်ခွ", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်ခွရည်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်ငုတ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "သစ်စိမ်း", "frek": 999999, "pos": false, "label": false}
 {"kata": "သစ်စိမ်းချိုးချိုး", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ္စာ", "frek": 999999, "pos": true, "label": true}
 {"kata": "သစ္စာစောင့်", "frek": 999999, "pos": true, "label": false}
@@ -6141,6 +6223,7 @@
 {"kata": "သံစုံတီးဝိုင်း", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်နက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်ပင်", "frek": 999999, "pos": true, "label": false}
+{"kata": "သစ်ပုတ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "သစ်ပုပ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်ဖြူ", "frek": 999999, "pos": true, "label": false}
 {"kata": "သစ်မန်ကျည်း", "frek": 999999, "pos": true, "label": false}
@@ -6281,6 +6364,7 @@
 {"kata": "သံပရာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "သို့ပေမဲ့", "frek": 999999, "pos": true, "label": false}
 {"kata": "သံပေါက်", "frek": 999999, "pos": true, "label": false}
+{"kata": "သပျစ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "သပြု", "frek": 999999, "pos": true, "label": false}
 {"kata": "သံပြိုင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "သပြေ", "frek": 999999, "pos": true, "label": false}
@@ -6583,6 +6667,7 @@
 {"kata": "ဟယ်လ်ဆင်ကီ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဟရိဘုဉ္ဇ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ဟဲလို", "frek": 999999, "pos": true, "label": false}
+{"kata": "ဟလင်း", "frek": 999999, "pos": false, "label": false}
 {"kata": "ဟီလီယမ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဟလဝါ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ဟူသည်", "frek": 999999, "pos": false, "label": false}
@@ -6719,6 +6804,7 @@
 {"kata": "အခမ်းအနားမှူး", "frek": 999999, "pos": true, "label": false}
 {"kata": "အခါ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အခါတစ်ပါး", "frek": 999999, "pos": true, "label": false}
+{"kata": "အခါတပါး", "frek": 999999, "pos": false, "label": false}
 {"kata": "အခါယ", "frek": 999999, "pos": false, "label": true}
 {"kata": "အခါး", "frek": 999999, "pos": true, "label": false}
 {"kata": "အခွေ", "frek": 999999, "pos": true, "label": false}
@@ -6809,6 +6895,7 @@
 {"kata": "အိုင်ယာလန်", "frek": 999999, "pos": false, "label": true}
 {"kata": "အိုင်အိုင်", "frek": 999999, "pos": true, "label": false}
 {"kata": "အင်အား", "frek": 999999, "pos": true, "label": false}
+{"kata": "အငှါး", "frek": 999999, "pos": false, "label": false}
 {"kata": "အငှါးကား", "frek": 999999, "pos": true, "label": false}
 {"kata": "အငှား", "frek": 999999, "pos": true, "label": false}
 {"kata": "အငွေ့", "frek": 999999, "pos": true, "label": false}
@@ -6984,6 +7071,7 @@
 {"kata": "အဲဒီဟာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အဲဒါ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အဲဒါဘာလဲ", "frek": 999999, "pos": true, "label": false}
+{"kata": "အဲဒါဘာလဲ။", "frek": 999999, "pos": false, "label": false}
 {"kata": "အဒေါ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "အဓိက", "frek": 999999, "pos": true, "label": false}
 {"kata": "အဓိကဇာတ်ကောင်", "frek": 999999, "pos": true, "label": false}
@@ -6991,6 +7079,7 @@
 {"kata": "အဓိဋ္ဌာန်", "frek": 999999, "pos": true, "label": false}
 {"kata": "အဓိပတိ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အဓိပ္ပါယ်", "frek": 999999, "pos": true, "label": false}
+{"kata": "အဓိပ္ပာယ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "အဓမ္မ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အနို့", "frek": 999999, "pos": true, "label": false}
 {"kata": "အနက်", "frek": 999999, "pos": true, "label": false}
@@ -7080,6 +7169,7 @@
 {"kata": "အိပ်မက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "အိပ်မက်ဆိုး", "frek": 999999, "pos": true, "label": false}
 {"kata": "အိပ်မက်မက်", "frek": 999999, "pos": true, "label": false}
+{"kata": "အုပ်ရှစ်", "frek": 999999, "pos": false, "label": false}
 {"kata": "အိပ်ရာ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အိပ်ရာထ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အိပ်ရာလိပ်", "frek": 999999, "pos": true, "label": false}
@@ -7126,6 +7216,7 @@
 {"kata": "အပြော", "frek": 999999, "pos": true, "label": false}
 {"kata": "အပြောက်", "frek": 999999, "pos": true, "label": false}
 {"kata": "အပြောင်းအလဲ", "frek": 999999, "pos": true, "label": false}
+{"kata": "အပြောင်းအလှဲး", "frek": 999999, "pos": false, "label": false}
 {"kata": "အပြုံး", "frek": 999999, "pos": true, "label": false}
 {"kata": "အပြီးသတ်", "frek": 999999, "pos": true, "label": false}
 {"kata": "အဖ", "frek": 999999, "pos": true, "label": false}
@@ -7588,6 +7679,7 @@
 {"kata": "အေ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အေဂျင်စီ", "frek": 999999, "pos": true, "label": false}
 {"kata": "အေဂျင်ပင်လယ်", "frek": 999999, "pos": false, "label": true}
+{"kata": "အေပြီ", "frek": 999999, "pos": false, "label": false}
 {"kata": "အေသင်", "frek": 999999, "pos": false, "label": true}
 {"kata": "အော့", "frek": 999999, "pos": true, "label": false}
 {"kata": "အောက်", "frek": 999999, "pos": false, "label": false}
@@ -7742,7 +7834,17 @@
 {"kata": "ဪ", "frek": 999999, "pos": true, "label": false}
 {"kata": "၀", "frek": 999999, "pos": true, "label": false}
 {"kata": "၁", "frek": 999999, "pos": true, "label": false}
+{"kata": "၁၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀၀၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀၀၀၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀၀၀၀၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀၀၀၀၀၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀၀၀၀၀၀၀၀", "frek": 999999, "pos": false, "label": false}
+{"kata": "၁၀၀၀၀၀၀၀၀၀၀၀၀", "frek": 999999, "pos": false, "label": false}
 {"kata": "၂", "frek": 999999, "pos": true, "label": false}
+{"kata": "၂၀", "frek": 999999, "pos": false, "label": false}
 {"kata": "၃", "frek": 999999, "pos": true, "label": false}
 {"kata": "၄", "frek": 999999, "pos": true, "label": false}
 {"kata": "၅", "frek": 999999, "pos": true, "label": false}

@@ -20,13 +20,13 @@ KODE = {"burmese":"my","chinese":"zh","english":"en","indonesian":"id","japanese
         "khmer":"km","korean":"ko","lao":"lo","malay":"ms","russian":"ru","tagalog":"tl",
         "tetum":"tet","thai":"th","vietnamese":"vi"}
 SPASI = {"english","indonesian","malay","tagalog","vietnamese","tetum","russian"}
-DICT = {"thai": ["kata-thai-inventaris.txt", "kata-thai-pythainlp.txt"],
+DICT = {"thai": ["kata-thai-inventaris.txt", "kata-thai-pythainlp.txt", "kata-thai-kamus-luar.txt"],
         "malay": ["kata-malay-inventaris.txt"],
-        "tagalog": ["kata-tagalog-inventaris.txt"],
-        "khmer": ["kata-khmer-sealang.txt"],
-        "lao": ["kata-lao-sealang.txt"],
+        "tagalog": ["kata-tagalog-inventaris.txt", "kata-tagalog-kamus-luar.txt"],
+        "khmer": ["kata-khmer-sealang.txt", "kata-khmer-kamus-luar.txt"],
+        "lao": ["kata-lao-sealang.txt", "kata-lao-kamus-luar.txt"],
         "tetum": ["kata-tetum-gnu.txt"],
-        "burmese": ["kata-burmese-sealang.txt"],
+        "burmese": ["kata-burmese-sealang.txt", "kata-burmese-kamus-luar.txt"],
         "vietnamese": ["kata-vietnamese-sealang.txt"],
         "japanese": ["kata-japanese-jmdict.txt"],  # [2026-12-16] Kotobank TIDAK PERNAH bisa diakses — file lama bernama kotobank = isi JMdict [467.066 baris identik, salah nama] -> dihapus, JMdict [CC BY-SA EDRDG] = sumber ja resmi
         "korean": ["kata-korean-nikl.txt"],
