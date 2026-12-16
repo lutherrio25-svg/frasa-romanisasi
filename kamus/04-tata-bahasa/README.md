@@ -33,6 +33,57 @@ POS `04` + turunan ARTI = gol kata utk penandaan peran
 > dicatat jujur, tidak dipermak.
 
 
+## Pemerkayaan label bahasa TIPIS — 2026-12-17 · sumber lokal saja
+
+Label nama/toponim/merek utk bahasa tipis diperkaya HANYA dari sumber yang sudah ada
+di repo — builder idempoten `laboratorium/bangun/bangun_label_tambahan.py`
+[format label lama TETAP, hanya daftar yang bertambah; ulang jalan = nol tambahan]:
+
+| Bahasa | +label | Sumber |
+|---|---|---|
+| tetum | +1 | `korpus-paralel/tet.jsonl` · `02-kalimat/tetum.md` · `padanan-kandidat-tetum-*` |
+| lao | +54 | `korpus-paralel/lo.jsonl` · `02-kalimat/lao.md` · `kamus-luar/wiktionary-stardict-lo-en` · `padanan-kandidat-lao-*` |
+| burmese | +29 | `korpus-paralel/my.jsonl` · `02-kalimat/burmese.md` · `kamus-luar/wiktionary-stardict-my-en` · `padanan-kandidat-burmese-*` |
+| khmer | +1 | `korpus-paralel/km.jsonl` · `02-kalimat/khmer.md` · `kamus-luar/khmer-chuon-nath-spice` · `padanan-kandidat-khmer-*` |
+| thai | +313 | `korpus-paralel/th.jsonl` · `02-kalimat/thai.md` · `kamus-luar/wiktionary-stardict-th-en` · `padanan-kandidat-thai-*` |
+
+Aturan penilaian [jujur, tanpa karangan]: kapitalisasi **awal kalimat** TIDAK dihitung
+nama · marker longgar [city/person/name/place] baru diterima bila BENAR nama/tempat —
+glosa kerja ['to place'] & benda umum ['person on-call', 'a place where'] ditolak ·
+headword kamus-luar wajib kapital/bermulti-kata/`Proper noun` · sumber habis = berhenti
+[total di bawah target 50 utk tetum/lao — memang sumbernya tipis].
+
+Sinkron turunan: `python laboratorium/bangun/bangun_turunan_01.py`
+[`status-arti-*` + `cakupan-pos-*`]. Gerbang: `python alat/uji_tahap7.py` +
+`python alat/uji_e2e.py` (2026-12-17).
+
+
+## Pemerkayaan label bahasa TIPIS — 2026-12-17 · sumber lokal saja
+
+Label nama/toponim/merek utk bahasa tipis diperkaya HANYA dari sumber yang sudah ada
+di repo — builder idempoten `laboratorium/bangun/bangun_label_tambahan.py`
+[format label lama TETAP; ulang jalan = nol tambahan]:
+
+| Bahasa | +label | Sumber |
+|---|---|---|
+| tetum | +1 | `korpus-paralel/tet.jsonl` · `02-kalimat/tetum.md` · `padanan-kandidat-tetum-*` |
+| lao | +55 | `kamus-luar/wiktionary-stardict-lo-en` · `padanan-kandidat-lao-*` |
+| burmese | +30 | `kamus-luar/wiktionary-stardict-my-en` · `padanan-kandidat-burmese-*` · `korpus-paralel/my.jsonl` |
+| khmer | +5 | `padanan-kandidat-khmer-*` · `korpus-paralel/km.jsonl` |
+| thai | +338 | `kamus-luar/wiktionary-stardict-th-en` · `padanan-kandidat-thai-*` · `korpus-paralel/th.jsonl` |
+
+Aturan penilaian [jujur, tanpa karangan]: kapitalisasi **awal kalimat** TIDAK dihitung
+nama · marker longgar [city/person/name/place] baru diterima bila ada **bukti spesifik**
+[glosa kurung '(a country in …)', '<kategori> of/in <tempat>' di awal glosa, kandidat =
+nama tempat persis ['timor leste'], 'name of a man/woman/…', headword `Proper noun` di
+kamus-luar] · glosa KONSEP ['strait','bank','nickname','proper noun','also known as',
+'name of the letter'] = benda umum -> DITOLAK · 'laos' tunggal ditolak [galangal di id].
+
+Sinkron turunan: `python laboratorium/bangun/bangun_turunan_01.py`
+[`status-arti-*` + `cakupan-pos-*`]. Gerbang: `python alat/uji_tahap7.py` +
+`python alat/uji_e2e.py` (2026-12-17).
+
+
 ## Peran TAHAP 2 — TAMENG NAMA · gerbang `alat/uji_tahap2.py` ✅ 14/14 (2026-12-13, diulang pasca-panen kamus luar)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 2 [tokenisasi & tameng]**:

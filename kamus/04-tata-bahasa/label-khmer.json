@@ -1,7 +1,17 @@
 {
  "aturan": {
   "jenis": "nama/toponim/merek = JANGAN diterjemahkan (cukup romanisasi)",
-  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12"
+  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12",
+  "label_tambahan_2026-12-17": {
+   "sumber": [
+    "laboratorium/korpus-paralel/km.jsonl + kamus/02-kalimat/khmer.md",
+    "laboratorium/sumber/kamus-luar/khmer-chuon-nath-spice.txt",
+    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-khmer-*.jsonl"
+   ],
+   "builder": "laboratorium/bangun/bangun_label_tambahan.py",
+   "tambahan": 0,
+   "kandidat_total": 0
+  }
  },
  "jumlah_token_bank": 0,
  "nama": [
@@ -878,7 +888,8 @@
   "ឱម",
   "ឱរ៉ាល់",
   "ឱរ៉ុប",
-  "ឱរ៉ូប"
+  "ឱរ៉ូប",
+  "ចក្រី"
  ],
  "toponim": [
   "កង់បេរ៉ា",

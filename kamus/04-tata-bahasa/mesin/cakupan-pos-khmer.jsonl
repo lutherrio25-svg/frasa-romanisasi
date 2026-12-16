@@ -4195,7 +4195,7 @@
 {"kata": "ចក្ខាយតន", "frek": 999999, "pos": false, "label": false}
 {"kata": "ចំកួត", "frek": 999999, "pos": false, "label": false}
 {"kata": "ចំកយ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ចក្រ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ចក្រ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ចក្រក្រឹស្ណ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ចក្រុន", "frek": 999999, "pos": false, "label": false}
 {"kata": "ចក្របាណី", "frek": 999999, "pos": false, "label": false}

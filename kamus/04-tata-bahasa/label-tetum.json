@@ -2,7 +2,17 @@
  "aturan": {
   "jenis": "nama/toponim/merek = JANGAN diterjemahkan (cukup romanisasi)",
   "sumber": "Kurasi Sumber Lain 2026-12-13 — revisi penutur dipersilakan",
-  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12"
+  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12",
+  "label_tambahan_2026-12-17": {
+   "sumber": [
+    "laboratorium/korpus-paralel/tet.jsonl + kamus/02-kalimat/tetum.md",
+    "laboratorium/sumber/kamus-luar/-",
+    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-tetum-*.jsonl"
+   ],
+   "builder": "laboratorium/bangun/bangun_label_tambahan.py",
+   "tambahan": 0,
+   "kandidat_total": 0
+  }
  },
  "jumlah_token_bank": 209,
  "nama": [
@@ -37,7 +47,8 @@
   "Timor",
   "Timór",
   "Xanana",
-  "Ázia"
+  "Ázia",
+  "Betty"
  ],
  "toponim": [
   "Aileu",

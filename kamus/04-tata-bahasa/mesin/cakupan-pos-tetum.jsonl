@@ -99,7 +99,7 @@
 {"kata": "presija", "frek": 3, "pos": false, "label": false}
 {"kata": "selamat", "frek": 3, "pos": false, "label": false}
 {"kata": "ak", "frek": 4, "pos": false, "label": false}
-{"kata": "betty", "frek": 4, "pos": false, "label": false}
+{"kata": "betty", "frek": 4, "pos": false, "label": true}
 {"kata": "bondia", "frek": 4, "pos": false, "label": false}
 {"kata": "han", "frek": 4, "pos": true, "label": false}
 {"kata": "ita", "frek": 4, "pos": true, "label": false}

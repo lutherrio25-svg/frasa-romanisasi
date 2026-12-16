@@ -152,7 +152,7 @@
 {"kata": "แช่เย็น", "frek": 145, "pos": true, "label": false}
 {"kata": "บวม", "frek": 146, "pos": true, "label": false}
 {"kata": "ใหญ่", "frek": 146, "pos": true, "label": false}
-{"kata": "ลูก", "frek": 147, "pos": true, "label": false}
+{"kata": "ลูก", "frek": 147, "pos": true, "label": true}
 {"kata": "เอง", "frek": 148, "pos": true, "label": false}
 {"kata": "พอ", "frek": 150, "pos": true, "label": false}
 {"kata": "ที่สุด", "frek": 151, "pos": true, "label": false}
@@ -288,7 +288,7 @@
 {"kata": "ใส่", "frek": 293, "pos": true, "label": false}
 {"kata": "ศึกษา", "frek": 294, "pos": true, "label": false}
 {"kata": "เก็บ", "frek": 295, "pos": true, "label": false}
-{"kata": "ชั้น", "frek": 296, "pos": true, "label": false}
+{"kata": "ชั้น", "frek": 296, "pos": true, "label": true}
 {"kata": "เดียวกัน", "frek": 297, "pos": true, "label": false}
 {"kata": "สิทธิ", "frek": 298, "pos": true, "label": false}
 {"kata": "ประโยชน์", "frek": 299, "pos": true, "label": false}
@@ -547,7 +547,7 @@
 {"kata": "เหมาะสม", "frek": 576, "pos": true, "label": false}
 {"kata": "ดาว", "frek": 577, "pos": true, "label": true}
 {"kata": "ที่สําคัญ", "frek": 578, "pos": true, "label": false}
-{"kata": "เส้น", "frek": 579, "pos": true, "label": false}
+{"kata": "เส้น", "frek": 579, "pos": true, "label": true}
 {"kata": "ธรรม", "frek": 580, "pos": true, "label": false}
 {"kata": "จ่าย", "frek": 581, "pos": true, "label": false}
 {"kata": "ป่า", "frek": 582, "pos": true, "label": false}
@@ -707,7 +707,7 @@
 {"kata": "ลําดับ", "frek": 750, "pos": true, "label": false}
 {"kata": "แนวทาง", "frek": 751, "pos": true, "label": false}
 {"kata": "ชวน", "frek": 752, "pos": true, "label": false}
-{"kata": "ศพ", "frek": 753, "pos": true, "label": false}
+{"kata": "ศพ", "frek": 753, "pos": true, "label": true}
 {"kata": "อันเป็น", "frek": 754, "pos": true, "label": false}
 {"kata": "บ่อย", "frek": 755, "pos": true, "label": false}
 {"kata": "พลัง", "frek": 756, "pos": true, "label": false}
@@ -742,7 +742,7 @@
 {"kata": "ไร้", "frek": 792, "pos": true, "label": true}
 {"kata": "กล่าวถึง", "frek": 794, "pos": true, "label": false}
 {"kata": "สถาน", "frek": 795, "pos": true, "label": false}
-{"kata": "องค์", "frek": 796, "pos": true, "label": false}
+{"kata": "องค์", "frek": 796, "pos": true, "label": true}
 {"kata": "รายละเอียด", "frek": 797, "pos": true, "label": false}
 {"kata": "เรียนรู้", "frek": 799, "pos": true, "label": false}
 {"kata": "สถานการณ์", "frek": 801, "pos": true, "label": false}
@@ -1039,7 +1039,7 @@
 {"kata": "ไม่ทัน", "frek": 1132, "pos": true, "label": false}
 {"kata": "โร", "frek": 1134, "pos": true, "label": false}
 {"kata": "ขนส่ง", "frek": 1135, "pos": true, "label": false}
-{"kata": "ชั่ว", "frek": 1136, "pos": true, "label": false}
+{"kata": "ชั่ว", "frek": 1136, "pos": true, "label": true}
 {"kata": "ฝรั่งเศส", "frek": 1137, "pos": true, "label": true}
 {"kata": "หน้าตา", "frek": 1138, "pos": true, "label": false}
 {"kata": "อันดับ", "frek": 1139, "pos": true, "label": false}
@@ -1159,7 +1159,7 @@
 {"kata": "หลาน", "frek": 1279, "pos": true, "label": false}
 {"kata": "กระตุ้น", "frek": 1280, "pos": true, "label": false}
 {"kata": "ศักดิ์", "frek": 1282, "pos": true, "label": false}
-{"kata": "ไท", "frek": 1283, "pos": true, "label": false}
+{"kata": "ไท", "frek": 1283, "pos": true, "label": true}
 {"kata": "ขอบคุณ", "frek": 1284, "pos": true, "label": false}
 {"kata": "นั่นคือ", "frek": 1285, "pos": true, "label": false}
 {"kata": "เมตร", "frek": 1286, "pos": true, "label": false}
@@ -1170,7 +1170,7 @@
 {"kata": "ทะเบียน", "frek": 1291, "pos": true, "label": false}
 {"kata": "วิญญาณ", "frek": 1292, "pos": true, "label": false}
 {"kata": "คณะรัฐมนตรี", "frek": 1293, "pos": true, "label": false}
-{"kata": "สนาม", "frek": 1294, "pos": true, "label": false}
+{"kata": "สนาม", "frek": 1294, "pos": true, "label": true}
 {"kata": "ยกเว้น", "frek": 1295, "pos": true, "label": false}
 {"kata": "การลงทุน", "frek": 1296, "pos": true, "label": false}
 {"kata": "แสดงออก", "frek": 1297, "pos": true, "label": false}
@@ -1201,7 +1201,7 @@
 {"kata": "เห็นด้วย", "frek": 1328, "pos": true, "label": false}
 {"kata": "ไล่", "frek": 1329, "pos": true, "label": false}
 {"kata": "ทรัพย์", "frek": 1331, "pos": true, "label": false}
-{"kata": "กร", "frek": 1332, "pos": true, "label": false}
+{"kata": "กร", "frek": 1332, "pos": true, "label": true}
 {"kata": "เหนื่อย", "frek": 1333, "pos": true, "label": false}
 {"kata": "ความร่วมมือ", "frek": 1334, "pos": true, "label": false}
 {"kata": "ฟิลิปปินส์", "frek": 1335, "pos": true, "label": true}
@@ -2146,7 +2146,7 @@
 {"kata": "โมฆะ", "frek": 2407, "pos": true, "label": false}
 {"kata": "สิงห์", "frek": 2408, "pos": true, "label": true}
 {"kata": "จักรยาน", "frek": 2410, "pos": true, "label": false}
-{"kata": "โยน", "frek": 2411, "pos": true, "label": false}
+{"kata": "โยน", "frek": 2411, "pos": true, "label": true}
 {"kata": "ชํานาญ", "frek": 2412, "pos": true, "label": false}
 {"kata": "ไผ่", "frek": 2413, "pos": true, "label": false}
 {"kata": "ท้องฟ้า", "frek": 2414, "pos": true, "label": false}
@@ -2209,7 +2209,7 @@
 {"kata": "นักร้อง", "frek": 2486, "pos": true, "label": false}
 {"kata": "ผู้ตาย", "frek": 2487, "pos": true, "label": false}
 {"kata": "ประกันภัย", "frek": 2490, "pos": true, "label": false}
-{"kata": "สุร", "frek": 2491, "pos": true, "label": false}
+{"kata": "สุร", "frek": 2491, "pos": true, "label": true}
 {"kata": "ทวีป", "frek": 2492, "pos": true, "label": true}
 {"kata": "ถึงขนาด", "frek": 2493, "pos": true, "label": false}
 {"kata": "ตรัส", "frek": 2494, "pos": true, "label": false}
@@ -2795,7 +2795,7 @@
 {"kata": "ไว้ใจ", "frek": 3198, "pos": true, "label": false}
 {"kata": "จุดอ่อน", "frek": 3199, "pos": true, "label": false}
 {"kata": "จําลอง", "frek": 3200, "pos": true, "label": false}
-{"kata": "วิจิตร", "frek": 3201, "pos": true, "label": false}
+{"kata": "วิจิตร", "frek": 3201, "pos": true, "label": true}
 {"kata": "แสงแดด", "frek": 3202, "pos": true, "label": false}
 {"kata": "อุดมคติ", "frek": 3203, "pos": true, "label": false}
 {"kata": "สมทบ", "frek": 3204, "pos": true, "label": false}
@@ -2997,7 +2997,7 @@
 {"kata": "ปราบ", "frek": 3444, "pos": true, "label": false}
 {"kata": "เดินหน้า", "frek": 3445, "pos": true, "label": false}
 {"kata": "หลอกลวง", "frek": 3446, "pos": true, "label": false}
-{"kata": "กรีก", "frek": 3447, "pos": true, "label": false}
+{"kata": "กรีก", "frek": 3447, "pos": true, "label": true}
 {"kata": "บิต", "frek": 3448, "pos": true, "label": false}
 {"kata": "แวดล้อม", "frek": 3449, "pos": true, "label": false}
 {"kata": "บัง", "frek": 3450, "pos": true, "label": false}
@@ -3010,7 +3010,7 @@
 {"kata": "ราด", "frek": 3457, "pos": true, "label": false}
 {"kata": "เล็บ", "frek": 3458, "pos": true, "label": false}
 {"kata": "บังคับบัญชา", "frek": 3459, "pos": true, "label": false}
-{"kata": "ต้าน", "frek": 3460, "pos": true, "label": false}
+{"kata": "ต้าน", "frek": 3460, "pos": true, "label": true}
 {"kata": "เชื้อชาติ", "frek": 3461, "pos": true, "label": false}
 {"kata": "บริวาร", "frek": 3463, "pos": true, "label": false}
 {"kata": "ว่างเปล่า", "frek": 3466, "pos": true, "label": false}
@@ -3030,7 +3030,7 @@
 {"kata": "กลอน", "frek": 3482, "pos": true, "label": false}
 {"kata": "ผอม", "frek": 3483, "pos": true, "label": false}
 {"kata": "เชี่ยวชาญ", "frek": 3484, "pos": true, "label": false}
-{"kata": "โศก", "frek": 3485, "pos": true, "label": false}
+{"kata": "โศก", "frek": 3485, "pos": true, "label": true}
 {"kata": "คู่แข่ง", "frek": 3486, "pos": true, "label": false}
 {"kata": "แฮะ", "frek": 3487, "pos": true, "label": false}
 {"kata": "ซับ", "frek": 3488, "pos": true, "label": false}
@@ -3635,7 +3635,7 @@
 {"kata": "เล็ง", "frek": 4226, "pos": true, "label": false}
 {"kata": "ปล่อยตัว", "frek": 4227, "pos": true, "label": false}
 {"kata": "สวิส", "frek": 4228, "pos": true, "label": true}
-{"kata": "เจ้าอยู่หัว", "frek": 4230, "pos": true, "label": false}
+{"kata": "เจ้าอยู่หัว", "frek": 4230, "pos": true, "label": true}
 {"kata": "หลุดพ้น", "frek": 4231, "pos": true, "label": false}
 {"kata": "วอน", "frek": 4232, "pos": true, "label": false}
 {"kata": "พวง", "frek": 4233, "pos": true, "label": false}
@@ -3760,7 +3760,7 @@
 {"kata": "กตัญญู", "frek": 4380, "pos": true, "label": false}
 {"kata": "เซ็นทรัล", "frek": 4381, "pos": true, "label": false}
 {"kata": "กรรมวาจก", "frek": 4382, "pos": true, "label": false}
-{"kata": "ไตร", "frek": 4384, "pos": true, "label": false}
+{"kata": "ไตร", "frek": 4384, "pos": true, "label": true}
 {"kata": "เพคะ", "frek": 4385, "pos": true, "label": false}
 {"kata": "เพชรบุรี", "frek": 4388, "pos": true, "label": true}
 {"kata": "ตั้งตัว", "frek": 4389, "pos": true, "label": false}
@@ -4052,7 +4052,7 @@
 {"kata": "พระราชนิพนธ์", "frek": 4744, "pos": true, "label": false}
 {"kata": "นลิน", "frek": 4745, "pos": true, "label": false}
 {"kata": "คําร้องขอ", "frek": 4746, "pos": true, "label": false}
-{"kata": "อาหรับ", "frek": 4750, "pos": true, "label": false}
+{"kata": "อาหรับ", "frek": 4750, "pos": true, "label": true}
 {"kata": "มาด", "frek": 4751, "pos": true, "label": false}
 {"kata": "ดับเพลิง", "frek": 4752, "pos": true, "label": false}
 {"kata": "ตอกย้ํา", "frek": 4754, "pos": true, "label": false}
@@ -5065,7 +5065,7 @@
 {"kata": "แรงงานสัมพันธ์", "frek": 5982, "pos": true, "label": false}
 {"kata": "ความหลัง", "frek": 5983, "pos": true, "label": false}
 {"kata": "เสบียง", "frek": 5984, "pos": true, "label": false}
-{"kata": "ตุลา", "frek": 5986, "pos": true, "label": false}
+{"kata": "ตุลา", "frek": 5986, "pos": true, "label": true}
 {"kata": "แม่เหล็ก", "frek": 5988, "pos": true, "label": false}
 {"kata": "รื่นรมย์", "frek": 5990, "pos": true, "label": false}
 {"kata": "ยอง", "frek": 5991, "pos": true, "label": false}
@@ -5372,7 +5372,7 @@
 {"kata": "เจีย", "frek": 6356, "pos": true, "label": false}
 {"kata": "โอ้โฮ", "frek": 6358, "pos": true, "label": false}
 {"kata": "เถร", "frek": 6359, "pos": true, "label": false}
-{"kata": "พละ", "frek": 6361, "pos": true, "label": false}
+{"kata": "พละ", "frek": 6361, "pos": true, "label": true}
 {"kata": "แพท", "frek": 6362, "pos": true, "label": false}
 {"kata": "หน้าซีด", "frek": 6363, "pos": true, "label": false}
 {"kata": "เถา", "frek": 6364, "pos": true, "label": false}
@@ -6616,7 +6616,7 @@
 {"kata": "ที่มั่น", "frek": 7837, "pos": true, "label": false}
 {"kata": "ค่อยยังชั่ว", "frek": 7838, "pos": true, "label": false}
 {"kata": "สัณฐาน", "frek": 7839, "pos": true, "label": false}
-{"kata": "ภูมิประเทศ", "frek": 7840, "pos": true, "label": false}
+{"kata": "ภูมิประเทศ", "frek": 7840, "pos": true, "label": true}
 {"kata": "พัชร", "frek": 7841, "pos": true, "label": false}
 {"kata": "เผยแผ่", "frek": 7842, "pos": true, "label": false}
 {"kata": "ปรางค์", "frek": 7843, "pos": true, "label": false}
@@ -6724,7 +6724,7 @@
 {"kata": "สมโภช", "frek": 7969, "pos": true, "label": false}
 {"kata": "วิกตอเรีย", "frek": 7971, "pos": true, "label": true}
 {"kata": "นิรโทษกรรม", "frek": 7973, "pos": true, "label": false}
-{"kata": "ละตินอเมริกา", "frek": 7974, "pos": true, "label": false}
+{"kata": "ละตินอเมริกา", "frek": 7974, "pos": true, "label": true}
 {"kata": "สลึง", "frek": 7975, "pos": true, "label": false}
 {"kata": "บริกร", "frek": 7976, "pos": true, "label": false}
 {"kata": "แคมป์", "frek": 7977, "pos": true, "label": false}
@@ -7477,9 +7477,9 @@
 {"kata": "ละห้อย", "frek": 8849, "pos": true, "label": false}
 {"kata": "กึกก้อง", "frek": 8850, "pos": true, "label": false}
 {"kata": "คมกริบ", "frek": 8851, "pos": true, "label": false}
-{"kata": "สิวะ", "frek": 8852, "pos": true, "label": false}
+{"kata": "สิวะ", "frek": 8852, "pos": true, "label": true}
 {"kata": "โฮป", "frek": 8853, "pos": true, "label": false}
-{"kata": "ศิว", "frek": 8855, "pos": true, "label": false}
+{"kata": "ศิว", "frek": 8855, "pos": true, "label": true}
 {"kata": "อิทธิฤทธิ์", "frek": 8856, "pos": true, "label": false}
 {"kata": "เวอร์ชั่น", "frek": 8858, "pos": true, "label": false}
 {"kata": "ไมโครเวฟ", "frek": 8859, "pos": true, "label": false}
@@ -7717,7 +7717,7 @@
 {"kata": "บริดจ์", "frek": 9137, "pos": true, "label": false}
 {"kata": "ฤทัย", "frek": 9138, "pos": true, "label": false}
 {"kata": "ละเอียดลออ", "frek": 9139, "pos": true, "label": false}
-{"kata": "มิน่า", "frek": 9140, "pos": true, "label": false}
+{"kata": "มิน่า", "frek": 9140, "pos": true, "label": true}
 {"kata": "กะละมัง", "frek": 9141, "pos": true, "label": false}
 {"kata": "ลูกอม", "frek": 9143, "pos": true, "label": false}
 {"kata": "ชาร์ป", "frek": 9144, "pos": true, "label": false}
@@ -8297,7 +8297,7 @@
 {"kata": "โมไนย", "frek": 9825, "pos": true, "label": false}
 {"kata": "ประจันหน้า", "frek": 9826, "pos": true, "label": false}
 {"kata": "นิกร", "frek": 9827, "pos": true, "label": false}
-{"kata": "ปาล", "frek": 9828, "pos": true, "label": false}
+{"kata": "ปาล", "frek": 9828, "pos": true, "label": true}
 {"kata": "อ่อนช้อย", "frek": 9829, "pos": true, "label": false}
 {"kata": "เดรส", "frek": 9830, "pos": true, "label": false}
 {"kata": "งบดุล", "frek": 9831, "pos": true, "label": false}
@@ -8359,7 +8359,7 @@
 {"kata": "พระเถระ", "frek": 9897, "pos": true, "label": false}
 {"kata": "มาร์กซิสม์", "frek": 9898, "pos": true, "label": false}
 {"kata": "เซ้าซี้", "frek": 9899, "pos": true, "label": false}
-{"kata": "ไทยใหญ่", "frek": 9900, "pos": true, "label": false}
+{"kata": "ไทยใหญ่", "frek": 9900, "pos": true, "label": true}
 {"kata": "ทรัพยสิทธิ", "frek": 9901, "pos": true, "label": false}
 {"kata": "วงใน", "frek": 9903, "pos": true, "label": false}
 {"kata": "เล่าลือ", "frek": 9904, "pos": true, "label": false}
@@ -9417,7 +9417,7 @@
 {"kata": "พระเยาว์", "frek": 11135, "pos": true, "label": false}
 {"kata": "น้ําข้าว", "frek": 11136, "pos": true, "label": false}
 {"kata": "กุ้งมังกร", "frek": 11138, "pos": true, "label": false}
-{"kata": "จันท์", "frek": 11140, "pos": true, "label": false}
+{"kata": "จันท์", "frek": 11140, "pos": true, "label": true}
 {"kata": "ลายสือ", "frek": 11141, "pos": true, "label": false}
 {"kata": "ไทยน้อย", "frek": 11142, "pos": true, "label": false}
 {"kata": "เจ๊สัว", "frek": 11143, "pos": true, "label": false}
@@ -9485,7 +9485,7 @@
 {"kata": "ทัศนา", "frek": 11217, "pos": true, "label": false}
 {"kata": "บวบ", "frek": 11218, "pos": true, "label": false}
 {"kata": "ออสเตรเลียน", "frek": 11219, "pos": true, "label": false}
-{"kata": "กัญ", "frek": 11220, "pos": true, "label": false}
+{"kata": "กัญ", "frek": 11220, "pos": true, "label": true}
 {"kata": "ลมร้อน", "frek": 11221, "pos": true, "label": false}
 {"kata": "สายโลหิต", "frek": 11223, "pos": true, "label": false}
 {"kata": "พรหมพันธุ์", "frek": 11224, "pos": true, "label": false}
@@ -9537,7 +9537,7 @@
 {"kata": "อภิชาต", "frek": 11277, "pos": true, "label": false}
 {"kata": "ฟลอริดา", "frek": 11278, "pos": true, "label": true}
 {"kata": "ละลาน", "frek": 11280, "pos": true, "label": false}
-{"kata": "โยนก", "frek": 11281, "pos": true, "label": false}
+{"kata": "โยนก", "frek": 11281, "pos": true, "label": true}
 {"kata": "อ้อมแอ้ม", "frek": 11282, "pos": true, "label": false}
 {"kata": "สรรพากร", "frek": 11283, "pos": true, "label": false}
 {"kata": "ยากแค้น", "frek": 11284, "pos": true, "label": false}
@@ -9724,8 +9724,8 @@
 {"kata": "คนสวน", "frek": 11501, "pos": true, "label": false}
 {"kata": "ลําเค็ญ", "frek": 11502, "pos": true, "label": false}
 {"kata": "ปลาเค็ม", "frek": 11503, "pos": true, "label": false}
-{"kata": "เพท", "frek": 11504, "pos": true, "label": false}
-{"kata": "ฉิ่ง", "frek": 11505, "pos": true, "label": false}
+{"kata": "เพท", "frek": 11504, "pos": true, "label": true}
+{"kata": "ฉิ่ง", "frek": 11505, "pos": true, "label": true}
 {"kata": "ภูผา", "frek": 11507, "pos": true, "label": false}
 {"kata": "เหตุบังเอิญ", "frek": 11509, "pos": true, "label": false}
 {"kata": "แพรว", "frek": 11510, "pos": true, "label": false}
@@ -10242,7 +10242,7 @@
 {"kata": "หลักแหลม", "frek": 12120, "pos": true, "label": false}
 {"kata": "โทมนัส", "frek": 12121, "pos": true, "label": false}
 {"kata": "จํานวนเต็ม", "frek": 12125, "pos": true, "label": false}
-{"kata": "อุตริ", "frek": 12126, "pos": true, "label": false}
+{"kata": "อุตริ", "frek": 12126, "pos": true, "label": true}
 {"kata": "ป้อมปราการ", "frek": 12127, "pos": true, "label": false}
 {"kata": "อาจหาญ", "frek": 12128, "pos": true, "label": false}
 {"kata": "แมกไม้", "frek": 12129, "pos": true, "label": false}
@@ -10613,7 +10613,7 @@
 {"kata": "เสี่ยงชีวิต", "frek": 12553, "pos": true, "label": false}
 {"kata": "หักโหม", "frek": 12554, "pos": true, "label": false}
 {"kata": "สายบัว", "frek": 12555, "pos": true, "label": false}
-{"kata": "เทศาภิบาล", "frek": 12556, "pos": true, "label": false}
+{"kata": "เทศาภิบาล", "frek": 12556, "pos": true, "label": true}
 {"kata": "สเตอร์", "frek": 12558, "pos": true, "label": false}
 {"kata": "ปฐพี", "frek": 12559, "pos": true, "label": false}
 {"kata": "รองท้อง", "frek": 12561, "pos": true, "label": false}
@@ -10701,7 +10701,7 @@
 {"kata": "เสลด", "frek": 12648, "pos": true, "label": false}
 {"kata": "รับขวัญ", "frek": 12649, "pos": true, "label": false}
 {"kata": "ตะไคร้หอม", "frek": 12650, "pos": true, "label": false}
-{"kata": "กันยา", "frek": 12651, "pos": true, "label": false}
+{"kata": "กันยา", "frek": 12651, "pos": true, "label": true}
 {"kata": "คูปอง", "frek": 12654, "pos": true, "label": false}
 {"kata": "ค่อนขอด", "frek": 12655, "pos": true, "label": false}
 {"kata": "ครองเรือน", "frek": 12656, "pos": true, "label": false}
@@ -10961,7 +10961,7 @@
 {"kata": "เศวตฉัตร", "frek": 12954, "pos": true, "label": false}
 {"kata": "ปทานุกรม", "frek": 12955, "pos": true, "label": false}
 {"kata": "อุปรากร", "frek": 12956, "pos": true, "label": false}
-{"kata": "อิศร", "frek": 12957, "pos": true, "label": false}
+{"kata": "อิศร", "frek": 12957, "pos": true, "label": true}
 {"kata": "ข้าวเม่า", "frek": 12959, "pos": true, "label": false}
 {"kata": "กระแทกกระทั้น", "frek": 12960, "pos": true, "label": false}
 {"kata": "วอด", "frek": 12961, "pos": true, "label": false}
@@ -10992,7 +10992,7 @@
 {"kata": "ตะพาบน้ํา", "frek": 12989, "pos": true, "label": false}
 {"kata": "หน้าบูด", "frek": 12990, "pos": true, "label": false}
 {"kata": "ราชครู", "frek": 12991, "pos": true, "label": false}
-{"kata": "ประนม", "frek": 12992, "pos": true, "label": false}
+{"kata": "ประนม", "frek": 12992, "pos": true, "label": true}
 {"kata": "เบรค", "frek": 12994, "pos": true, "label": false}
 {"kata": "บังตา", "frek": 12995, "pos": true, "label": false}
 {"kata": "ปิดตาย", "frek": 12996, "pos": true, "label": false}
@@ -11655,7 +11655,7 @@
 {"kata": "อัครราชทูต", "frek": 13773, "pos": true, "label": false}
 {"kata": "ตู้นิรภัย", "frek": 13775, "pos": true, "label": false}
 {"kata": "เพชรนิลจินดา", "frek": 13776, "pos": true, "label": false}
-{"kata": "แขม", "frek": 13777, "pos": true, "label": false}
+{"kata": "แขม", "frek": 13777, "pos": true, "label": true}
 {"kata": "ไหว้วาน", "frek": 13778, "pos": true, "label": false}
 {"kata": "ฝอยทอง", "frek": 13779, "pos": true, "label": false}
 {"kata": "หาเช้ากินค่ํา", "frek": 13780, "pos": true, "label": false}
@@ -11887,7 +11887,7 @@
 {"kata": "วิปลาส", "frek": 14046, "pos": true, "label": false}
 {"kata": "บุคคลสิทธิ", "frek": 14048, "pos": true, "label": false}
 {"kata": "แบเบาะ", "frek": 14049, "pos": true, "label": false}
-{"kata": "นครบาล", "frek": 14050, "pos": true, "label": false}
+{"kata": "นครบาล", "frek": 14050, "pos": true, "label": true}
 {"kata": "ถอดสี", "frek": 14051, "pos": true, "label": false}
 {"kata": "หัต", "frek": 14052, "pos": true, "label": false}
 {"kata": "พัฒนากร", "frek": 14053, "pos": true, "label": false}
@@ -11946,7 +11946,7 @@
 {"kata": "เถลไถล", "frek": 14117, "pos": true, "label": false}
 {"kata": "ควงแขน", "frek": 14118, "pos": true, "label": false}
 {"kata": "ภาพจริง", "frek": 14119, "pos": true, "label": false}
-{"kata": "กรอม", "frek": 14120, "pos": true, "label": false}
+{"kata": "กรอม", "frek": 14120, "pos": true, "label": true}
 {"kata": "เครื่องพิมพ์ดีด", "frek": 14121, "pos": true, "label": false}
 {"kata": "สะระแหน่", "frek": 14122, "pos": true, "label": false}
 {"kata": "นิกเกิล", "frek": 14123, "pos": true, "label": false}
@@ -12059,7 +12059,7 @@
 {"kata": "กํามะลอ", "frek": 14252, "pos": true, "label": false}
 {"kata": "นายท้าย", "frek": 14253, "pos": true, "label": false}
 {"kata": "แอนเดอร์สัน", "frek": 14254, "pos": true, "label": false}
-{"kata": "กุมภา", "frek": 14255, "pos": true, "label": false}
+{"kata": "กุมภา", "frek": 14255, "pos": true, "label": true}
 {"kata": "เฝ้าไข้", "frek": 14257, "pos": true, "label": false}
 {"kata": "งุ่มง่าม", "frek": 14258, "pos": true, "label": false}
 {"kata": "ภัตตาหาร", "frek": 14259, "pos": true, "label": false}
@@ -12083,7 +12083,7 @@
 {"kata": "ละโว้", "frek": 14284, "pos": true, "label": false}
 {"kata": "ซอกแซก", "frek": 14285, "pos": true, "label": false}
 {"kata": "ทะนาน", "frek": 14286, "pos": true, "label": false}
-{"kata": "ไชนะ", "frek": 14287, "pos": true, "label": false}
+{"kata": "ไชนะ", "frek": 14287, "pos": true, "label": true}
 {"kata": "กระจัง", "frek": 14288, "pos": true, "label": false}
 {"kata": "หางจระเข้", "frek": 14289, "pos": true, "label": false}
 {"kata": "เฟะ", "frek": 14290, "pos": true, "label": false}
@@ -12782,7 +12782,7 @@
 {"kata": "องก์", "frek": 15107, "pos": true, "label": false}
 {"kata": "โซเซ", "frek": 15108, "pos": true, "label": false}
 {"kata": "โมนาลิซ่า", "frek": 15109, "pos": true, "label": false}
-{"kata": "นิวกินี", "frek": 15110, "pos": true, "label": false}
+{"kata": "นิวกินี", "frek": 15110, "pos": true, "label": true}
 {"kata": "ปลดทุกข์", "frek": 15111, "pos": true, "label": false}
 {"kata": "เอาถ่าน", "frek": 15112, "pos": true, "label": false}
 {"kata": "บังคับใจ", "frek": 15113, "pos": true, "label": false}
@@ -12991,7 +12991,7 @@
 {"kata": "โซ่ง", "frek": 15346, "pos": true, "label": false}
 {"kata": "เหลือบ่ากว่าแรง", "frek": 15347, "pos": true, "label": false}
 {"kata": "เบจ", "frek": 15349, "pos": true, "label": false}
-{"kata": "ศยาม", "frek": 15351, "pos": true, "label": false}
+{"kata": "ศยาม", "frek": 15351, "pos": true, "label": true}
 {"kata": "อิ่มอกอิ่มใจ", "frek": 15352, "pos": true, "label": false}
 {"kata": "โพลาร์", "frek": 15353, "pos": true, "label": false}
 {"kata": "เชื่อวัน", "frek": 15354, "pos": true, "label": false}
@@ -13597,7 +13597,7 @@
 {"kata": "จับหลัก", "frek": 16045, "pos": true, "label": false}
 {"kata": "หินชั้น", "frek": 16046, "pos": true, "label": false}
 {"kata": "เฮี้ยว", "frek": 16047, "pos": true, "label": false}
-{"kata": "อารบิก", "frek": 16048, "pos": true, "label": false}
+{"kata": "อารบิก", "frek": 16048, "pos": true, "label": true}
 {"kata": "เสนาสนะ", "frek": 16049, "pos": true, "label": false}
 {"kata": "แหยะ", "frek": 16050, "pos": true, "label": false}
 {"kata": "บานเย็น", "frek": 16051, "pos": true, "label": false}
@@ -14154,7 +14154,7 @@
 {"kata": "ไทยดํา", "frek": 16683, "pos": true, "label": false}
 {"kata": "หักกลบลบหนี้", "frek": 16684, "pos": true, "label": false}
 {"kata": "ผัสสาหาร", "frek": 16685, "pos": true, "label": false}
-{"kata": "เนาว์", "frek": 16686, "pos": true, "label": false}
+{"kata": "เนาว์", "frek": 16686, "pos": true, "label": true}
 {"kata": "พรีเซนเตอร์", "frek": 16687, "pos": true, "label": false}
 {"kata": "ถนิม", "frek": 16688, "pos": true, "label": false}
 {"kata": "เรือนไฟ", "frek": 16689, "pos": true, "label": false}
@@ -14364,7 +14364,7 @@
 {"kata": "ไม้เบื่อไม้เมา", "frek": 16921, "pos": true, "label": false}
 {"kata": "ศูนย์เยาวชน", "frek": 16922, "pos": true, "label": false}
 {"kata": "ตระพัง", "frek": 16923, "pos": true, "label": false}
-{"kata": "วิสาขา", "frek": 16924, "pos": true, "label": false}
+{"kata": "วิสาขา", "frek": 16924, "pos": true, "label": true}
 {"kata": "จะเกร็ง", "frek": 16925, "pos": true, "label": false}
 {"kata": "ไวตามิน", "frek": 16926, "pos": true, "label": false}
 {"kata": "หัวขาด", "frek": 16927, "pos": true, "label": false}
@@ -14763,7 +14763,7 @@
 {"kata": "สาธุการ", "frek": 17389, "pos": true, "label": false}
 {"kata": "คิดการใหญ่", "frek": 17390, "pos": true, "label": false}
 {"kata": "กรมสามัญศึกษา", "frek": 17391, "pos": true, "label": false}
-{"kata": "จารีตนครบาล", "frek": 17392, "pos": true, "label": false}
+{"kata": "จารีตนครบาล", "frek": 17392, "pos": true, "label": true}
 {"kata": "กระดานชนวน", "frek": 17395, "pos": true, "label": false}
 {"kata": "ผู้รับเหมาก่อสร้าง", "frek": 17396, "pos": true, "label": false}
 {"kata": "ผลา", "frek": 17397, "pos": true, "label": false}
@@ -15685,7 +15685,7 @@
 {"kata": "คออ่อน", "frek": 18456, "pos": true, "label": false}
 {"kata": "ล้างท้อง", "frek": 18457, "pos": true, "label": false}
 {"kata": "บัลแกเรีย", "frek": 18458, "pos": true, "label": true}
-{"kata": "อาร์เมเนีย", "frek": 18459, "pos": true, "label": false}
+{"kata": "อาร์เมเนีย", "frek": 18459, "pos": true, "label": true}
 {"kata": "โฆษณาการ", "frek": 18461, "pos": true, "label": false}
 {"kata": "กงสี", "frek": 18462, "pos": true, "label": false}
 {"kata": "ภูมิรัฐศาสตร์", "frek": 18463, "pos": true, "label": false}
@@ -15792,7 +15792,7 @@
 {"kata": "ดาการ์", "frek": 18581, "pos": true, "label": true}
 {"kata": "พิฆเนศ", "frek": 18582, "pos": true, "label": false}
 {"kata": "แต้มต่อ", "frek": 18583, "pos": true, "label": false}
-{"kata": "กระเหรี่ยง", "frek": 18584, "pos": true, "label": false}
+{"kata": "กระเหรี่ยง", "frek": 18584, "pos": true, "label": true}
 {"kata": "พญายา", "frek": 18585, "pos": true, "label": false}
 {"kata": "โลเคชั่น", "frek": 18586, "pos": true, "label": false}
 {"kata": "สลักเพชร", "frek": 18587, "pos": true, "label": false}
@@ -16137,7 +16137,7 @@
 {"kata": "หนําเลี้ยบ", "frek": 18969, "pos": true, "label": false}
 {"kata": "พีชคณิต", "frek": 18970, "pos": true, "label": false}
 {"kata": "ผูกหู", "frek": 18971, "pos": true, "label": false}
-{"kata": "กรวิก", "frek": 18972, "pos": true, "label": false}
+{"kata": "กรวิก", "frek": 18972, "pos": true, "label": true}
 {"kata": "งวยงง", "frek": 18973, "pos": true, "label": false}
 {"kata": "กําภู", "frek": 18974, "pos": true, "label": false}
 {"kata": "กะเมีย", "frek": 18975, "pos": true, "label": false}
@@ -17479,13 +17479,13 @@
 {"kata": "คอปาด", "frek": 20511, "pos": true, "label": false}
 {"kata": "น้ําซาวข้าว", "frek": 20512, "pos": true, "label": false}
 {"kata": "สําหรวด", "frek": 20513, "pos": true, "label": false}
-{"kata": "อวิจี", "frek": 20514, "pos": true, "label": false}
+{"kata": "อวิจี", "frek": 20514, "pos": true, "label": true}
 {"kata": "ถ่ายยา", "frek": 20515, "pos": true, "label": false}
 {"kata": "พุ่มข้าวบิณฑ์", "frek": 20516, "pos": true, "label": false}
 {"kata": "จีบพลู", "frek": 20517, "pos": true, "label": false}
 {"kata": "ปัจจามิตร", "frek": 20518, "pos": true, "label": false}
 {"kata": "ดามพ์", "frek": 20519, "pos": true, "label": false}
-{"kata": "จักริน", "frek": 20520, "pos": true, "label": false}
+{"kata": "จักริน", "frek": 20520, "pos": true, "label": true}
 {"kata": "ข้อไข", "frek": 20521, "pos": true, "label": false}
 {"kata": "สทิง", "frek": 20522, "pos": true, "label": false}
 {"kata": "สรรคบุรี", "frek": 20523, "pos": true, "label": false}
@@ -17664,7 +17664,7 @@
 {"kata": "สภาค", "frek": 20714, "pos": true, "label": false}
 {"kata": "เส้นแข็ง", "frek": 20715, "pos": true, "label": false}
 {"kata": "วิระ", "frek": 20716, "pos": true, "label": false}
-{"kata": "มังคละ", "frek": 20717, "pos": true, "label": false}
+{"kata": "มังคละ", "frek": 20717, "pos": true, "label": true}
 {"kata": "บาร์ท", "frek": 20718, "pos": true, "label": false}
 {"kata": "ได้กัน", "frek": 20720, "pos": true, "label": false}
 {"kata": "บ้องหู", "frek": 20721, "pos": true, "label": false}
@@ -18986,7 +18986,7 @@
 {"kata": "ประคําดีควาย", "frek": 22224, "pos": true, "label": false}
 {"kata": "ดอกจอก", "frek": 22225, "pos": true, "label": false}
 {"kata": "ฟยอร์ด", "frek": 22226, "pos": true, "label": false}
-{"kata": "อุตม", "frek": 22227, "pos": true, "label": false}
+{"kata": "อุตม", "frek": 22227, "pos": true, "label": true}
 {"kata": "มะคะ", "frek": 22229, "pos": true, "label": false}
 {"kata": "ราชปะแตน", "frek": 22230, "pos": true, "label": false}
 {"kata": "กระบาล", "frek": 22231, "pos": true, "label": false}
@@ -19008,7 +19008,7 @@
 {"kata": "ตระเวนไพร", "frek": 22247, "pos": true, "label": false}
 {"kata": "เกลือสมุทร", "frek": 22248, "pos": true, "label": false}
 {"kata": "ผักเบี้ย", "frek": 22249, "pos": true, "label": false}
-{"kata": "สุรภี", "frek": 22250, "pos": true, "label": false}
+{"kata": "สุรภี", "frek": 22250, "pos": true, "label": true}
 {"kata": "เป็นใด", "frek": 22251, "pos": true, "label": false}
 {"kata": "ปอดชื้น", "frek": 22252, "pos": true, "label": false}
 {"kata": "มหาพน", "frek": 22253, "pos": true, "label": false}
@@ -19058,7 +19058,7 @@
 {"kata": "ขานไข", "frek": 22306, "pos": true, "label": false}
 {"kata": "กินปลี", "frek": 22307, "pos": true, "label": false}
 {"kata": "ฟักข้าว", "frek": 22308, "pos": true, "label": false}
-{"kata": "บัณฑุกัมพล", "frek": 22309, "pos": true, "label": false}
+{"kata": "บัณฑุกัมพล", "frek": 22309, "pos": true, "label": true}
 {"kata": "อางขนาง", "frek": 22310, "pos": true, "label": false}
 {"kata": "พลอมแพลม", "frek": 22311, "pos": true, "label": false}
 {"kata": "พวงหยก", "frek": 22314, "pos": true, "label": false}
@@ -19638,7 +19638,7 @@
 {"kata": "ดีหลี", "frek": 22987, "pos": true, "label": false}
 {"kata": "ใบเบิกร่อง", "frek": 22988, "pos": true, "label": false}
 {"kata": "พฤศจิก", "frek": 22989, "pos": true, "label": false}
-{"kata": "วิษณุโลก", "frek": 22990, "pos": true, "label": false}
+{"kata": "วิษณุโลก", "frek": 22990, "pos": true, "label": true}
 {"kata": "ขนาย", "frek": 22991, "pos": true, "label": false}
 {"kata": "ฟ่องฟู", "frek": 22992, "pos": true, "label": false}
 {"kata": "ประแดะ", "frek": 22993, "pos": true, "label": false}
@@ -19699,7 +19699,7 @@
 {"kata": "ปะกํา", "frek": 23056, "pos": true, "label": false}
 {"kata": "หมูเทโพ", "frek": 23057, "pos": true, "label": false}
 {"kata": "ติรัจฉาน", "frek": 23058, "pos": true, "label": false}
-{"kata": "จักรพาล", "frek": 23059, "pos": true, "label": false}
+{"kata": "จักรพาล", "frek": 23059, "pos": true, "label": true}
 {"kata": "โพรไฟล์", "frek": 23060, "pos": true, "label": false}
 {"kata": "รูทเบียร์", "frek": 23061, "pos": true, "label": false}
 {"kata": "ปะทะปะทัง", "frek": 23063, "pos": true, "label": false}
@@ -19804,7 +19804,7 @@
 {"kata": "อินวอยซ์", "frek": 23171, "pos": true, "label": false}
 {"kata": "ขี้อ้าย", "frek": 23172, "pos": true, "label": false}
 {"kata": "คาดหน้า", "frek": 23175, "pos": true, "label": false}
-{"kata": "กัมโพช", "frek": 23176, "pos": true, "label": false}
+{"kata": "กัมโพช", "frek": 23176, "pos": true, "label": true}
 {"kata": "มัตสยา", "frek": 23177, "pos": true, "label": false}
 {"kata": "ดรธาน", "frek": 23178, "pos": true, "label": false}
 {"kata": "ทรัพย์สินส่วนพระองค์", "frek": 23179, "pos": true, "label": false}
@@ -20718,7 +20718,7 @@
 {"kata": "คามณี", "frek": 24214, "pos": true, "label": false}
 {"kata": "วิวัฏ", "frek": 24215, "pos": true, "label": false}
 {"kata": "เสความ", "frek": 24216, "pos": true, "label": false}
-{"kata": "ประทม", "frek": 24217, "pos": true, "label": false}
+{"kata": "ประทม", "frek": 24217, "pos": true, "label": true}
 {"kata": "โฟลเดอร์", "frek": 24218, "pos": true, "label": false}
 {"kata": "ลิกนิน", "frek": 24219, "pos": true, "label": false}
 {"kata": "แขม็บ", "frek": 24220, "pos": true, "label": false}
@@ -22106,7 +22106,7 @@
 {"kata": "ก๊าซน้ําตา", "frek": 25784, "pos": true, "label": false}
 {"kata": "จําเนียน", "frek": 25785, "pos": true, "label": false}
 {"kata": "ชันนะตุ", "frek": 25786, "pos": true, "label": false}
-{"kata": "เยาวนะ", "frek": 25787, "pos": true, "label": false}
+{"kata": "เยาวนะ", "frek": 25787, "pos": true, "label": true}
 {"kata": "เซอร์โคเนีย", "frek": 25788, "pos": true, "label": false}
 {"kata": "แสยงขน", "frek": 25789, "pos": true, "label": false}
 {"kata": "สมุจเฉทปหาน", "frek": 25790, "pos": true, "label": false}
@@ -22702,7 +22702,7 @@
 {"kata": "หนามพุงดอ", "frek": 26448, "pos": true, "label": false}
 {"kata": "ประหวัด", "frek": 26449, "pos": true, "label": false}
 {"kata": "โลปะ", "frek": 26450, "pos": true, "label": false}
-{"kata": "บริบวรณ์", "frek": 26451, "pos": true, "label": false}
+{"kata": "บริบวรณ์", "frek": 26451, "pos": true, "label": true}
 {"kata": "ไพโดร", "frek": 26452, "pos": true, "label": false}
 {"kata": "เปลื้องเครื่องสุกําศพ", "frek": 26453, "pos": true, "label": false}
 {"kata": "ขัดแค้น", "frek": 26455, "pos": true, "label": false}
@@ -22768,7 +22768,7 @@
 {"kata": "ลาเพ", "frek": 26521, "pos": true, "label": false}
 {"kata": "ธรรมปฏิรูป", "frek": 26522, "pos": true, "label": false}
 {"kata": "เสาะแสะ", "frek": 26523, "pos": true, "label": false}
-{"kata": "มิถุน", "frek": 26524, "pos": true, "label": false}
+{"kata": "มิถุน", "frek": 26524, "pos": true, "label": true}
 {"kata": "ฉกามาพจร", "frek": 26525, "pos": true, "label": false}
 {"kata": "กลอกกลับ", "frek": 26526, "pos": true, "label": false}
 {"kata": "กุลาตีไม้", "frek": 26527, "pos": true, "label": false}
@@ -23440,14 +23440,14 @@
 {"kata": "กถามุข", "frek": 999999, "pos": true, "label": false}
 {"kata": "กถามรรค", "frek": 999999, "pos": false, "label": false}
 {"kata": "กถามรรคเทศนา", "frek": 999999, "pos": false, "label": false}
-{"kata": "กท", "frek": 999999, "pos": false, "label": false}
+{"kata": "กท", "frek": 999999, "pos": false, "label": true}
 {"kata": "กทช.", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุทัณฑ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "กทท.", "frek": 999999, "pos": false, "label": false}
 {"kata": "กทธ.", "frek": 999999, "pos": false, "label": false}
 {"kata": "กทพ.", "frek": 999999, "pos": false, "label": false}
 {"kata": "กทภ.", "frek": 999999, "pos": false, "label": false}
-{"kata": "กทม", "frek": 999999, "pos": false, "label": false}
+{"kata": "กทม", "frek": 999999, "pos": false, "label": true}
 {"kata": "กทม.", "frek": 999999, "pos": true, "label": true}
 {"kata": "กทรรป", "frek": 999999, "pos": false, "label": false}
 {"kata": "กี่ทอผ้า", "frek": 999999, "pos": true, "label": false}
@@ -23559,7 +23559,7 @@
 {"kata": "กินมื้อเช้า", "frek": 999999, "pos": true, "label": false}
 {"kata": "กั้นม่าน", "frek": 999999, "pos": true, "label": false}
 {"kata": "กินยุง", "frek": 999999, "pos": false, "label": false}
-{"kata": "กันยาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "กันยาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "กินรุก", "frek": 999999, "pos": false, "label": false}
 {"kata": "กินรังแตน", "frek": 999999, "pos": false, "label": false}
 {"kata": "กินรินเลียบถ้ำ", "frek": 999999, "pos": false, "label": false}
@@ -23760,7 +23760,7 @@
 {"kata": "กุมปันหญี", "frek": 999999, "pos": true, "label": false}
 {"kata": "กุมปันหยี", "frek": 999999, "pos": true, "label": false}
 {"kata": "กัมประโด", "frek": 999999, "pos": false, "label": false}
-{"kata": "กัมพุช", "frek": 999999, "pos": false, "label": false}
+{"kata": "กัมพุช", "frek": 999999, "pos": false, "label": true}
 {"kata": "กัมพุช-", "frek": 999999, "pos": false, "label": false}
 {"kata": "กัมพุชพากย์", "frek": 999999, "pos": false, "label": false}
 {"kata": "กัมพูชาธิบดี", "frek": 999999, "pos": false, "label": true}
@@ -23770,7 +23770,7 @@
 {"kata": "กุมภัณฑ-", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุมภัณฑยักษ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุมภนิยา", "frek": 999999, "pos": false, "label": false}
-{"kata": "กุมภาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "กุมภาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "กัมมัชวาต", "frek": 999999, "pos": false, "label": false}
 {"kata": "กัมมันต์", "frek": 999999, "pos": false, "label": false}
 {"kata": "กัมมันตะ", "frek": 999999, "pos": false, "label": false}
@@ -23801,7 +23801,7 @@
 {"kata": "ก็ยังงั้นๆ", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุยฉ่าย", "frek": 999999, "pos": false, "label": false}
 {"kata": "กยต.", "frek": 999999, "pos": false, "label": false}
-{"kata": "กุยยาน", "frek": 999999, "pos": false, "label": false}
+{"kata": "กุยยาน", "frek": 999999, "pos": false, "label": true}
 {"kata": "กัยวิกัย", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุยเซ็ปเป กวาร์นิเอรี", "frek": 999999, "pos": true, "label": false}
 {"kata": "กีย์เซอร์", "frek": 999999, "pos": true, "label": false}
@@ -23809,9 +23809,9 @@
 {"kata": "กรก-", "frek": 999999, "pos": false, "label": false}
 {"kata": "กรุกกรู๊", "frek": 999999, "pos": false, "label": false}
 {"kata": "กริกกริว", "frek": 999999, "pos": false, "label": false}
-{"kata": "กรกฎา", "frek": 999999, "pos": true, "label": false}
-{"kata": "กรกฎาฯ", "frek": 999999, "pos": false, "label": false}
-{"kata": "กรกฏ", "frek": 999999, "pos": false, "label": false}
+{"kata": "กรกฎา", "frek": 999999, "pos": true, "label": true}
+{"kata": "กรกฎาฯ", "frek": 999999, "pos": false, "label": true}
+{"kata": "กรกฏ", "frek": 999999, "pos": false, "label": true}
 {"kata": "กรกฏา", "frek": 999999, "pos": true, "label": false}
 {"kata": "กรกฏาคม", "frek": 999999, "pos": true, "label": false}
 {"kata": "กรีกดรัคมา", "frek": 999999, "pos": true, "label": false}
@@ -23992,9 +23992,9 @@
 {"kata": "กรุงเตหะราน", "frek": 999999, "pos": true, "label": false}
 {"kata": "กริ่งเตือนภัย", "frek": 999999, "pos": true, "label": false}
 {"kata": "กรุงเทพ ฯ", "frek": 999999, "pos": false, "label": true}
-{"kata": "กรุงเทพพระมหานคร", "frek": 999999, "pos": false, "label": false}
+{"kata": "กรุงเทพพระมหานคร", "frek": 999999, "pos": false, "label": true}
 {"kata": "กรุงเทพมหานคร", "frek": 999999, "pos": true, "label": true}
-{"kata": "กรุงเทพมหานคร อมรรัตนโกสินทร์ มหินทรายุทธยา มหาดิลกภพ นพรัตนราชธานีบูรีรมย์ อุดมราชนิเวศน์มหาสถาน อมรพิมานอวตารสถิต สักกะทัตติยวิษณุกรรมประสิทธิ์", "frek": 999999, "pos": false, "label": false}
+{"kata": "กรุงเทพมหานคร อมรรัตนโกสินทร์ มหินทรายุทธยา มหาดิลกภพ นพรัตนราชธานีบูรีรมย์ อุดมราชนิเวศน์มหาสถาน อมรพิมานอวตารสถิต สักกะทัตติยวิษณุกรรมประสิทธิ์", "frek": 999999, "pos": false, "label": true}
 {"kata": "กรุงเทพมหานคร อมรรัตนโกสินทร์ มหินทรายุธยา มหาดิลกภพ นพรัตนราชธานีบูรีรมย์ อุดมราชนิเวศน์มหาสถาน อมรพิมานอวตารสถิต สักกะทัตติยวิษณุกรรมประสิทธิ์", "frek": 999999, "pos": false, "label": true}
 {"kata": "กรุงเทพฯ", "frek": 999999, "pos": true, "label": true}
 {"kata": "กรุงเทอาวีฟ", "frek": 999999, "pos": true, "label": false}
@@ -25239,7 +25239,7 @@
 {"kata": "กระผลีกระผลาม", "frek": 999999, "pos": false, "label": false}
 {"kata": "กระผาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "กระพัก", "frek": 999999, "pos": false, "label": false}
-{"kata": "กระพงสวาย", "frek": 999999, "pos": false, "label": false}
+{"kata": "กระพงสวาย", "frek": 999999, "pos": false, "label": true}
 {"kata": "กระพังเหิร", "frek": 999999, "pos": false, "label": false}
 {"kata": "กระพัดแม่ม่าย", "frek": 999999, "pos": false, "label": false}
 {"kata": "กระพัตร", "frek": 999999, "pos": false, "label": false}
@@ -25774,7 +25774,7 @@
 {"kata": "กรีเซอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "กิริเนศวร", "frek": 999999, "pos": false, "label": false}
 {"kata": "กฤด-", "frek": 999999, "pos": false, "label": false}
-{"kata": "กฤดีกา", "frek": 999999, "pos": true, "label": false}
+{"kata": "กฤดีกา", "frek": 999999, "pos": true, "label": true}
 {"kata": "กฤดยาเกียรณ", "frek": 999999, "pos": false, "label": false}
 {"kata": "กฤดาการ", "frek": 999999, "pos": false, "label": false}
 {"kata": "กฤดาญชลี", "frek": 999999, "pos": false, "label": false}
@@ -25782,7 +25782,7 @@
 {"kata": "กฤดายุค", "frek": 999999, "pos": false, "label": false}
 {"kata": "กฤดาอัญชลี", "frek": 999999, "pos": false, "label": false}
 {"kata": "กฤตย-", "frek": 999999, "pos": false, "label": false}
-{"kata": "กฤตยฎีกา", "frek": 999999, "pos": true, "label": false}
+{"kata": "กฤตยฎีกา", "frek": 999999, "pos": true, "label": true}
 {"kata": "กฤษฎาญ", "frek": 999999, "pos": false, "label": false}
 {"kata": "กฤษฎาญชลี", "frek": 999999, "pos": false, "label": false}
 {"kata": "กฤษณะ", "frek": 999999, "pos": false, "label": false}
@@ -26811,7 +26811,7 @@
 {"kata": "กวานีน", "frek": 999999, "pos": true, "label": false}
 {"kata": "กว้านสมอเรือ", "frek": 999999, "pos": true, "label": false}
 {"kata": "กวารานิ", "frek": 999999, "pos": true, "label": false}
-{"kata": "กวาเดอลูป", "frek": 999999, "pos": false, "label": false}
+{"kata": "กวาเดอลูป", "frek": 999999, "pos": false, "label": true}
 {"kata": "กว่าเพื่อน", "frek": 999999, "pos": false, "label": false}
 {"kata": "กวาโนซีน", "frek": 999999, "pos": true, "label": false}
 {"kata": "กิวเซปเป แมสซินี", "frek": 999999, "pos": true, "label": false}
@@ -26858,7 +26858,7 @@
 {"kata": "กษีร-", "frek": 999999, "pos": false, "label": false}
 {"kata": "กษีรธารา", "frek": 999999, "pos": false, "label": false}
 {"kata": "กษีรรส", "frek": 999999, "pos": false, "label": false}
-{"kata": "กษีรสาคาร", "frek": 999999, "pos": true, "label": false}
+{"kata": "กษีรสาคาร", "frek": 999999, "pos": true, "label": true}
 {"kata": "กษีระ", "frek": 999999, "pos": true, "label": false}
 {"kata": "กษีรามพุ", "frek": 999999, "pos": true, "label": false}
 {"kata": "กษีรารณพ", "frek": 999999, "pos": true, "label": false}
@@ -26876,8 +26876,8 @@
 {"kata": "กสท.", "frek": 999999, "pos": false, "label": false}
 {"kata": "กสทช.", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุสินารา", "frek": 999999, "pos": false, "label": false}
-{"kata": "กัสป", "frek": 999999, "pos": false, "label": false}
-{"kata": "กัสปะ", "frek": 999999, "pos": false, "label": false}
+{"kata": "กัสป", "frek": 999999, "pos": false, "label": true}
+{"kata": "กัสปะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "กุสุม", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุสุม-", "frek": 999999, "pos": false, "label": false}
 {"kata": "กุสุมิตลดาเวลลิตา", "frek": 999999, "pos": false, "label": false}
@@ -27178,14 +27178,14 @@
 {"kata": "กอร์กี ซูคอฟ", "frek": 999999, "pos": true, "label": false}
 {"kata": "กอร์กอน", "frek": 999999, "pos": true, "label": false}
 {"kata": "กอร์กอนโซล่า", "frek": 999999, "pos": true, "label": false}
-{"kata": "กอร์ซีกา", "frek": 999999, "pos": false, "label": false}
+{"kata": "กอร์ซีกา", "frek": 999999, "pos": false, "label": true}
 {"kata": "กอร์ดอง เบลอ", "frek": 999999, "pos": true, "label": false}
 {"kata": "กอร์ดอน โฮว์", "frek": 999999, "pos": true, "label": false}
 {"kata": "กอร์ดอนบลูเนื้อวัว", "frek": 999999, "pos": true, "label": false}
 {"kata": "กอร์ดิอุส", "frek": 999999, "pos": true, "label": false}
 {"kata": "กอร์ดิเมอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "กอร์บาชอฟ", "frek": 999999, "pos": true, "label": false}
-{"kata": "กอร์ส", "frek": 999999, "pos": false, "label": false}
+{"kata": "กอร์ส", "frek": 999999, "pos": false, "label": true}
 {"kata": "ก้อร่อ", "frek": 999999, "pos": false, "label": false}
 {"kata": "กือราเซา", "frek": 999999, "pos": false, "label": true}
 {"kata": "กอร์เตส", "frek": 999999, "pos": true, "label": false}
@@ -27623,7 +27623,7 @@
 {"kata": "กาฝากสังคม", "frek": 999999, "pos": true, "label": false}
 {"kata": "กำพู", "frek": 999999, "pos": false, "label": false}
 {"kata": "กำพง", "frek": 999999, "pos": false, "label": false}
-{"kata": "กำพงสวาย", "frek": 999999, "pos": false, "label": false}
+{"kata": "กำพงสวาย", "frek": 999999, "pos": false, "label": true}
 {"kata": "กำพต", "frek": 999999, "pos": false, "label": false}
 {"kata": "กําพระหัตถ์", "frek": 999999, "pos": true, "label": false}
 {"kata": "กำพราก", "frek": 999999, "pos": false, "label": false}
@@ -30197,7 +30197,7 @@
 {"kata": "การบริบาล", "frek": 999999, "pos": true, "label": false}
 {"kata": "การบูรป่า", "frek": 999999, "pos": false, "label": false}
 {"kata": "การบริภาษ", "frek": 999999, "pos": false, "label": false}
-{"kata": "การบูรีย", "frek": 999999, "pos": false, "label": false}
+{"kata": "การบูรีย", "frek": 999999, "pos": false, "label": true}
 {"kata": "การบรรจุ", "frek": 999999, "pos": true, "label": false}
 {"kata": "การบรรจุกล่อง", "frek": 999999, "pos": true, "label": false}
 {"kata": "การบรรจบ", "frek": 999999, "pos": false, "label": false}
@@ -31993,7 +31993,7 @@
 {"kata": "การลำไย", "frek": 999999, "pos": false, "label": false}
 {"kata": "การลู่เข้า", "frek": 999999, "pos": false, "label": false}
 {"kata": "การวี", "frek": 999999, "pos": false, "label": false}
-{"kata": "การวิก", "frek": 999999, "pos": false, "label": false}
+{"kata": "การวิก", "frek": 999999, "pos": false, "label": true}
 {"kata": "การวิ่ง", "frek": 999999, "pos": true, "label": false}
 {"kata": "การวิ่งควาย", "frek": 999999, "pos": false, "label": false}
 {"kata": "การวิ่งย้อน", "frek": 999999, "pos": true, "label": false}
@@ -33067,7 +33067,7 @@
 {"kata": "การฮาราคีรี", "frek": 999999, "pos": true, "label": false}
 {"kata": "การะบูร", "frek": 999999, "pos": false, "label": false}
 {"kata": "การะบุหนิง", "frek": 999999, "pos": false, "label": false}
-{"kata": "การะเวก", "frek": 999999, "pos": true, "label": false}
+{"kata": "การะเวก", "frek": 999999, "pos": true, "label": true}
 {"kata": "กำราก", "frek": 999999, "pos": false, "label": false}
 {"kata": "การางหัวขวาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "กำราล", "frek": 999999, "pos": false, "label": false}
@@ -37028,7 +37028,7 @@
 {"kata": "ฃอ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฃ้อความ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฃอง", "frek": 999999, "pos": true, "label": false}
-{"kata": "ฃอม", "frek": 999999, "pos": false, "label": false}
+{"kata": "ฃอม", "frek": 999999, "pos": false, "label": true}
 {"kata": "ฃ๋า", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฃ้าง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฃ้าม", "frek": 999999, "pos": false, "label": false}
@@ -39333,7 +39333,7 @@
 {"kata": "คฤกค้ฤๅน", "frek": 999999, "pos": true, "label": false}
 {"kata": "คฤธร", "frek": 999999, "pos": false, "label": false}
 {"kata": "คฤธระ", "frek": 999999, "pos": false, "label": false}
-{"kata": "คฤสตศักราช", "frek": 999999, "pos": true, "label": false}
+{"kata": "คฤสตศักราช", "frek": 999999, "pos": true, "label": true}
 {"kata": "คฤห-", "frek": 999999, "pos": false, "label": false}
 {"kata": "คฤหปัตนี", "frek": 999999, "pos": false, "label": false}
 {"kata": "คฤหา", "frek": 999999, "pos": false, "label": false}
@@ -43237,7 +43237,7 @@
 {"kata": "คาบสมุทรอะนาโตเลีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "คาบสมุทรอะแลสกา", "frek": 999999, "pos": true, "label": false}
 {"kata": "คาบสมุทรอาระเบียน", "frek": 999999, "pos": true, "label": false}
-{"kata": "คาบสมุทรอาหรับ", "frek": 999999, "pos": false, "label": false}
+{"kata": "คาบสมุทรอาหรับ", "frek": 999999, "pos": false, "label": true}
 {"kata": "คาบสมุทรเกาหลี", "frek": 999999, "pos": true, "label": true}
 {"kata": "คาบสมุทรเคปคอด", "frek": 999999, "pos": true, "label": false}
 {"kata": "คาบสมุทรเคปยอร์ก", "frek": 999999, "pos": true, "label": false}
@@ -44349,7 +44349,7 @@
 {"kata": "จักรพรรดิแห่งโรมัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "จักรพรรดิโรมัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "จักรพาก", "frek": 999999, "pos": false, "label": false}
-{"kata": "จักรพาฬ", "frek": 999999, "pos": false, "label": false}
+{"kata": "จักรพาฬ", "frek": 999999, "pos": false, "label": true}
 {"kata": "จักรยานขี่สองคน", "frek": 999999, "pos": true, "label": false}
 {"kata": "จักรยานติดสกี", "frek": 999999, "pos": true, "label": false}
 {"kata": "จักรยานภูเขา", "frek": 999999, "pos": true, "label": false}
@@ -44377,7 +44377,7 @@
 {"kata": "จักรวาลศาสตร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "จักรวาฬ", "frek": 999999, "pos": false, "label": true}
 {"kata": "จักระ", "frek": 999999, "pos": false, "label": false}
-{"kata": "จักรา", "frek": 999999, "pos": false, "label": false}
+{"kata": "จักรา", "frek": 999999, "pos": false, "label": true}
 {"kata": "จักรเย็บ", "frek": 999999, "pos": true, "label": false}
 {"kata": "จักรเย็บผ้า", "frek": 999999, "pos": true, "label": false}
 {"kata": "จักลึก", "frek": 999999, "pos": true, "label": false}
@@ -44908,7 +44908,7 @@
 {"kata": "จันทรมาส", "frek": 999999, "pos": true, "label": false}
 {"kata": "จันทรวาร", "frek": 999999, "pos": false, "label": false}
 {"kata": "จันทร์ส่องหล้า", "frek": 999999, "pos": false, "label": false}
-{"kata": "จันทรา", "frek": 999999, "pos": true, "label": false}
+{"kata": "จันทรา", "frek": 999999, "pos": true, "label": true}
 {"kata": "จันทรเกษม", "frek": 999999, "pos": false, "label": false}
 {"kata": "จันทร์เพ็ญ", "frek": 999999, "pos": false, "label": false}
 {"kata": "จันทรเม็ด", "frek": 999999, "pos": false, "label": false}
@@ -44948,7 +44948,7 @@
 {"kata": "จันเลาะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "จีนแดง", "frek": 999999, "pos": true, "label": true}
 {"kata": "จนแต้ม", "frek": 999999, "pos": false, "label": false}
-{"kata": "จีนแผ่นดินใหญ่", "frek": 999999, "pos": false, "label": false}
+{"kata": "จีนแผ่นดินใหญ่", "frek": 999999, "pos": false, "label": true}
 {"kata": "จีนแส", "frek": 999999, "pos": true, "label": false}
 {"kata": "จีนแสโสกา", "frek": 999999, "pos": false, "label": false}
 {"kata": "จันโจษ", "frek": 999999, "pos": false, "label": false}
@@ -45881,7 +45881,7 @@
 {"kata": "จำใจต้อง", "frek": 999999, "pos": false, "label": false}
 {"kata": "จําใส่ใจ", "frek": 999999, "pos": true, "label": false}
 {"kata": "จําได้", "frek": 999999, "pos": true, "label": false}
-{"kata": "จาไมกา", "frek": 999999, "pos": false, "label": false}
+{"kata": "จาไมกา", "frek": 999999, "pos": false, "label": true}
 {"kata": "จาไมก้าควาสเซีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "จาไมก้ารัม", "frek": 999999, "pos": true, "label": false}
 {"kata": "จําไม่ได้", "frek": 999999, "pos": true, "label": false}
@@ -46085,7 +46085,7 @@
 {"kata": "ฉวยโอกาส", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฉวยโอกาสขึ้นราคา", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฉวะ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ฉวา", "frek": 999999, "pos": false, "label": false}
+{"kata": "ฉวา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ฉิวเฉียด", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฉี่หนู", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฉอก", "frek": 999999, "pos": false, "label": false}
@@ -46133,11 +46133,11 @@
 {"kata": "ฉายแวว", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฉายแสง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฉายไฟ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ฉ่ําสมิหลา สงขลา ปัตตานี แฟนตาซีภูเก็ต", "frek": 999999, "pos": true, "label": false}
-{"kata": "ฉ่ําสะมิหลา สงขลา ปัตตานี แฟนตาซีภูเก็ต", "frek": 999999, "pos": true, "label": false}
+{"kata": "ฉ่ําสมิหลา สงขลา ปัตตานี แฟนตาซีภูเก็ต", "frek": 999999, "pos": true, "label": true}
+{"kata": "ฉ่ําสะมิหลา สงขลา ปัตตานี แฟนตาซีภูเก็ต", "frek": 999999, "pos": true, "label": true}
 {"kata": "ฉำเฉง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฉำแฉะ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ฉเชิงเซา", "frek": 999999, "pos": false, "label": false}
+{"kata": "ฉเชิงเซา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ช.ค.", "frek": 999999, "pos": false, "label": false}
 {"kata": "ช.ค.บ.", "frek": 999999, "pos": false, "label": false}
 {"kata": "ช.บ.ร.", "frek": 999999, "pos": false, "label": false}
@@ -46953,7 +46953,7 @@
 {"kata": "ชลจัณฑ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "ชัลดรอน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ชิลีด็อก", "frek": 999999, "pos": true, "label": false}
-{"kata": "ชลดา", "frek": 999999, "pos": false, "label": false}
+{"kata": "ชลดา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ชลิตา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ชลธิศ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ชลธารก", "frek": 999999, "pos": false, "label": false}
@@ -47344,7 +47344,7 @@
 {"kata": "ช่องแคบสแกเกอร์แรก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ช่องแคบอังกฤษ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ช่องแคบฮอร์มุซ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ช่องแคบเกาหลี", "frek": 999999, "pos": true, "label": false}
+{"kata": "ช่องแคบเกาหลี", "frek": 999999, "pos": true, "label": true}
 {"kata": "ช่องแคบเซนต์จอร์จ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ช่องแคบเบริง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ช่องแคบเมสซินา", "frek": 999999, "pos": true, "label": false}
@@ -47356,7 +47356,7 @@
 {"kata": "ช่องแคบโซเลนต์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ช่องแคบโดเวอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ช่องแคบโมซัมบิก", "frek": 999999, "pos": true, "label": false}
-{"kata": "ช่องแคบไต้หวัน", "frek": 999999, "pos": false, "label": false}
+{"kata": "ช่องแคบไต้หวัน", "frek": 999999, "pos": false, "label": true}
 {"kata": "ช่องแช่ผักผลไม้", "frek": 999999, "pos": false, "label": false}
 {"kata": "ช่องแช่แข็ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ช้องแมว", "frek": 999999, "pos": false, "label": false}
@@ -47489,7 +47489,7 @@
 {"kata": "ชะลาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "ชะล่าใจ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ชะวัง", "frek": 999999, "pos": false, "label": false}
-{"kata": "ชะวา", "frek": 999999, "pos": false, "label": false}
+{"kata": "ชะวา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ชะวาก", "frek": 999999, "pos": false, "label": false}
 {"kata": "ชะวาด", "frek": 999999, "pos": false, "label": false}
 {"kata": "ชะเง้อชะแง้", "frek": 999999, "pos": false, "label": false}
@@ -51085,14 +51085,14 @@
 {"kata": "ดิก ฟอสเบอรี", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดุก เวย์น", "frek": 999999, "pos": true, "label": false}
 {"kata": "ด๊ก ๆ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ดักกา", "frek": 999999, "pos": false, "label": false}
+{"kata": "ดักกา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ดักควาย", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดูกค่าง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ดิกซี", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดักซุ่ม", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดักด้วยบ่วง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดักดา", "frek": 999999, "pos": true, "label": false}
-{"kata": "ดึกดำบรร", "frek": 999999, "pos": false, "label": false}
+{"kata": "ดึกดำบรร", "frek": 999999, "pos": false, "label": true}
 {"kata": "ดุกทะเล", "frek": 999999, "pos": false, "label": false}
 {"kata": "ดักทาง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ดีกัน", "frek": 999999, "pos": false, "label": false}
@@ -51787,7 +51787,7 @@
 {"kata": "ดิวเบอร์รี่", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดีวีไอ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ดุษฎีสังเวย", "frek": 999999, "pos": false, "label": false}
-{"kata": "ดุษิต", "frek": 999999, "pos": false, "label": false}
+{"kata": "ดุษิต", "frek": 999999, "pos": false, "label": true}
 {"kata": "ดิสก์คอนโทรลเลอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดิสก์สเปซ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดิสก์เบรก", "frek": 999999, "pos": true, "label": false}
@@ -51797,7 +51797,7 @@
 {"kata": "ดิสก์โอเวอร์เฮด", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดิสก์ไดรฟ์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดิสคัฟเวอรี่", "frek": 999999, "pos": false, "label": false}
-{"kata": "ดุสิดา", "frek": 999999, "pos": false, "label": false}
+{"kata": "ดุสิดา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ดุสิดาลัย", "frek": 999999, "pos": false, "label": false}
 {"kata": "ดัสติน ฮอฟแมน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ดุสิตรีสอร์ท", "frek": 999999, "pos": false, "label": false}
@@ -56126,7 +56126,7 @@
 {"kata": "ตราเครื่องหมาย", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตราแผ่นดิน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตราไปรษณีย์", "frek": 999999, "pos": true, "label": false}
-{"kata": "ตุรเก", "frek": 999999, "pos": false, "label": false}
+{"kata": "ตุรเก", "frek": 999999, "pos": false, "label": true}
 {"kata": "ตรีเกสรมาศ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ตูร์เกเนฟ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตูร์เดอฟรองซ์", "frek": 999999, "pos": true, "label": false}
@@ -56255,7 +56255,7 @@
 {"kata": "ตลาดแรงงาน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตลาดโต้รุ่ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ตลาดโลก", "frek": 999999, "pos": false, "label": false}
-{"kata": "ตุลาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ตุลาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ตัวกันชน", "frek": 999999, "pos": false, "label": false}
 {"kata": "ตัวกินมด", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตัวกินมดยักษ์", "frek": 999999, "pos": true, "label": false}
@@ -56565,7 +56565,7 @@
 {"kata": "ตีศีรษะ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตีสุดแรง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตีสุดแรงเกิด", "frek": 999999, "pos": true, "label": false}
-{"kata": "ตุสิต", "frek": 999999, "pos": false, "label": false}
+{"kata": "ตุสิต", "frek": 999999, "pos": false, "label": true}
 {"kata": "ตู้สูบบุหรี่", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตู้สัมภาระ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ติสส", "frek": 999999, "pos": false, "label": true}
@@ -56604,7 +56604,7 @@
 {"kata": "ต้องการอย่างมาก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ต้องการอ้างอิง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ต้องการไป", "frek": 999999, "pos": true, "label": false}
-{"kata": "ตองงู", "frek": 999999, "pos": false, "label": false}
+{"kata": "ตองงู", "frek": 999999, "pos": false, "label": true}
 {"kata": "ตองงา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ตองตึง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ตองตอย", "frek": 999999, "pos": false, "label": false}
@@ -57496,7 +57496,7 @@
 {"kata": "ตีโบกี้", "frek": 999999, "pos": true, "label": false}
 {"kata": "ตโม-", "frek": 999999, "pos": false, "label": false}
 {"kata": "ตโมนุท", "frek": 999999, "pos": false, "label": false}
-{"kata": "ตีโมร์-แลชต์", "frek": 999999, "pos": false, "label": false}
+{"kata": "ตีโมร์-แลชต์", "frek": 999999, "pos": false, "label": true}
 {"kata": "ตโมหร", "frek": 999999, "pos": false, "label": false}
 {"kata": "ตโมไพรี", "frek": 999999, "pos": false, "label": false}
 {"kata": "ตีโฮมรัน", "frek": 999999, "pos": true, "label": false}
@@ -58940,7 +58940,7 @@
 {"kata": "ที่ปิด", "frek": 999999, "pos": true, "label": false}
 {"kata": "ที่ปัดน้ําฝน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ที่ปิดผนึก", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทัปตี", "frek": 999999, "pos": false, "label": false}
+{"kata": "ทัปตี", "frek": 999999, "pos": false, "label": true}
 {"kata": "ทัปนะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทุปปัญญา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ที่ปั๊ม", "frek": 999999, "pos": true, "label": false}
@@ -60109,7 +60109,7 @@
 {"kata": "ทวีปลอเรเซีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทวีปอัฟริกา", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทวีปออสเตรเลีย", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทวีปอเมริกา", "frek": 999999, "pos": true, "label": false}
+{"kata": "ทวีปอเมริกา", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทวีปอเมริกาเหนือ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทวีปอเมริกาใต้", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทวีปเอเชีย", "frek": 999999, "pos": true, "label": false}
@@ -60248,7 +60248,7 @@
 {"kata": "ทส.", "frek": 999999, "pos": false, "label": false}
 {"kata": "ที่สุขภาพดี", "frek": 999999, "pos": true, "label": false}
 {"kata": "ที่สุขภาพไม่ดี", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทัสคานี", "frek": 999999, "pos": false, "label": false}
+{"kata": "ทัสคานี", "frek": 999999, "pos": false, "label": true}
 {"kata": "ที่สูง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ที่ส่งกลิ่น", "frek": 999999, "pos": true, "label": false}
 {"kata": "ที่ส่งกลิ่นหอม", "frek": 999999, "pos": true, "label": false}
@@ -60779,16 +60779,16 @@
 {"kata": "ทะเลคอรัล", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลคอร์เทส", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลคารา", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทะเลจีนตะวันออก", "frek": 999999, "pos": true, "label": false}
+{"kata": "ทะเลจีนตะวันออก", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลจีนใต้", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลชุกชี", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลชวา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทะเลซิซิลี", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทะเลซัลตัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลซาร์แกสโซ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทะเลญี่ปุ่น", "frek": 999999, "pos": true, "label": false}
+{"kata": "ทะเลญี่ปุ่น", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลดํา", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทะเลติมอร์", "frek": 999999, "pos": true, "label": false}
+{"kata": "ทะเลติมอร์", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลติร์เรเนียน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลตาย", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทะเลทรายกิบสัน", "frek": 999999, "pos": true, "label": false}
@@ -60827,7 +60827,7 @@
 {"kata": "ทะเลบิวฟอร์ต", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลบิสมาร์ก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลบอลติก", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทะเลฟิลิปปิน", "frek": 999999, "pos": false, "label": false}
+{"kata": "ทะเลฟิลิปปิน", "frek": 999999, "pos": false, "label": true}
 {"kata": "ทะเลภายใน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลมาร์มะรา", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลรอสซี", "frek": 999999, "pos": true, "label": false}
@@ -60892,7 +60892,7 @@
 {"kata": "ทะเลสาบโอเนกา", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลสาบไบคาล", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทะเลสาบไอร์", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทะเลสาป", "frek": 999999, "pos": true, "label": false}
+{"kata": "ทะเลสาป", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลสาปคาแนนไดกัว", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลสาปเอ็ดเวิร์ด", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลสาปโปยาง", "frek": 999999, "pos": true, "label": false}
@@ -60904,7 +60904,7 @@
 {"kata": "ทะเลอะเดรียติก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลอารัล", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลอาราฟูรา", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทะเลอาหรับ", "frek": 999999, "pos": true, "label": false}
+{"kata": "ทะเลอาหรับ", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลอีเจียน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลาะวิวาท", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลเคลติก", "frek": 999999, "pos": false, "label": false}
@@ -60916,7 +60916,7 @@
 {"kata": "ทะเลเหลือง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลเอเจียน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลเอเดรียติก", "frek": 999999, "pos": false, "label": false}
-{"kata": "ทะเลแคริบเบียน", "frek": 999999, "pos": true, "label": false}
+{"kata": "ทะเลแคริบเบียน", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลแคสเปียน", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทะเลแดง", "frek": 999999, "pos": true, "label": true}
 {"kata": "ทะเลแทสมัน", "frek": 999999, "pos": false, "label": false}
@@ -60926,7 +60926,7 @@
 {"kata": "ทะเลโอค็อตสก์", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทะเลโอค็อตสค์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลใต้", "frek": 999999, "pos": true, "label": false}
-{"kata": "ทะเลไซบีเรียตะวันออก", "frek": 999999, "pos": false, "label": false}
+{"kata": "ทะเลไซบีเรียตะวันออก", "frek": 999999, "pos": false, "label": true}
 {"kata": "ทะเลไหล่ทวีป", "frek": 999999, "pos": false, "label": false}
 {"kata": "ทะเลไอริช", "frek": 999999, "pos": true, "label": false}
 {"kata": "ทะเลไอโอเนียน", "frek": 999999, "pos": true, "label": false}
@@ -63090,8 +63090,8 @@
 {"kata": "ธนุรมารค", "frek": 999999, "pos": false, "label": false}
 {"kata": "ธนุรวิทยา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ธนุรเวท", "frek": 999999, "pos": false, "label": false}
-{"kata": "ธันวา", "frek": 999999, "pos": true, "label": false}
-{"kata": "ธันวาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ธันวา", "frek": 999999, "pos": true, "label": true}
+{"kata": "ธันวาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ธนูศิลป์", "frek": 999999, "pos": false, "label": false}
 {"kata": "ธนิษฐะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ธนสิน", "frek": 999999, "pos": false, "label": false}
@@ -63220,7 +63220,7 @@
 {"kata": "ธรรมสังเวช", "frek": 999999, "pos": false, "label": false}
 {"kata": "ธรรมสถิติ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ธรรมสรีระ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ธรรมสาตร", "frek": 999999, "pos": false, "label": false}
+{"kata": "ธรรมสาตร", "frek": 999999, "pos": false, "label": true}
 {"kata": "ธรรมสามี", "frek": 999999, "pos": false, "label": false}
 {"kata": "ธรรมสามิสร", "frek": 999999, "pos": false, "label": false}
 {"kata": "ธรรมะธรรมโม", "frek": 999999, "pos": true, "label": false}
@@ -64835,7 +64835,7 @@
 {"kata": "นี่คือหนังสือ", "frek": 999999, "pos": false, "label": false}
 {"kata": "นี้คืออะไร", "frek": 999999, "pos": false, "label": false}
 {"kata": "นคะ", "frek": 999999, "pos": false, "label": false}
-{"kata": "นิคารากัว", "frek": 999999, "pos": true, "label": false}
+{"kata": "นิคารากัว", "frek": 999999, "pos": true, "label": true}
 {"kata": "นิคาลัย", "frek": 999999, "pos": false, "label": false}
 {"kata": "นิคาหก", "frek": 999999, "pos": false, "label": false}
 {"kata": "นิคาหก-", "frek": 999999, "pos": false, "label": false}
@@ -65300,7 +65300,7 @@
 {"kata": "นิวเซลลัส", "frek": 999999, "pos": true, "label": false}
 {"kata": "นิวเซาท์เวลส์", "frek": 999999, "pos": false, "label": true}
 {"kata": "นิวเดลี", "frek": 999999, "pos": false, "label": true}
-{"kata": "นิวเดลฮี", "frek": 999999, "pos": false, "label": false}
+{"kata": "นิวเดลฮี", "frek": 999999, "pos": false, "label": true}
 {"kata": "นิวเทอร์ริทอรี่ส์", "frek": 999999, "pos": false, "label": false}
 {"kata": "นิ้วเท้า", "frek": 999999, "pos": true, "label": false}
 {"kata": "นิวเนเธอร์แลนด์", "frek": 999999, "pos": true, "label": false}
@@ -66130,8 +66130,8 @@
 {"kata": "น่ารับประทาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "นารีบูร", "frek": 999999, "pos": false, "label": false}
 {"kata": "นารีสูร", "frek": 999999, "pos": false, "label": false}
-{"kata": "นารอด", "frek": 999999, "pos": false, "label": false}
-{"kata": "นารอท", "frek": 999999, "pos": false, "label": false}
+{"kata": "นารอด", "frek": 999999, "pos": false, "label": true}
+{"kata": "นารอท", "frek": 999999, "pos": false, "label": true}
 {"kata": "น้ำร้อน", "frek": 999999, "pos": false, "label": false}
 {"kata": "น้ำร้อนน้ำชา", "frek": 999999, "pos": false, "label": false}
 {"kata": "น้ำร้อนปลาเป็น", "frek": 999999, "pos": false, "label": false}
@@ -66509,12 +66509,12 @@
 {"kata": "บี-มีซอน", "frek": 999999, "pos": true, "label": false}
 {"kata": "บี-เมซอน", "frek": 999999, "pos": true, "label": false}
 {"kata": "บ.", "frek": 999999, "pos": true, "label": true}
-{"kata": "บ.ก.", "frek": 999999, "pos": true, "label": false}
+{"kata": "บ.ก.", "frek": 999999, "pos": true, "label": true}
 {"kata": "บ.ด.ท.", "frek": 999999, "pos": false, "label": false}
 {"kata": "บ/ช", "frek": 999999, "pos": true, "label": false}
 {"kata": "บิก บิล ทิลเดน", "frek": 999999, "pos": true, "label": false}
 {"kata": "บูกี-วูกี", "frek": 999999, "pos": true, "label": false}
-{"kata": "บก.", "frek": 999999, "pos": false, "label": false}
+{"kata": "บก.", "frek": 999999, "pos": false, "label": true}
 {"kata": "บก.จร.", "frek": 999999, "pos": false, "label": false}
 {"kata": "บักกิงแฮมพาเลซ", "frek": 999999, "pos": true, "label": false}
 {"kata": "บักกุ๊ดเต๋", "frek": 999999, "pos": true, "label": false}
@@ -66906,7 +66906,7 @@
 {"kata": "บทพูดเดี่ยว", "frek": 999999, "pos": true, "label": false}
 {"kata": "บทพิสูจน์", "frek": 999999, "pos": false, "label": false}
 {"kata": "บทภาพยนตร์", "frek": 999999, "pos": false, "label": false}
-{"kata": "บัทม์", "frek": 999999, "pos": false, "label": false}
+{"kata": "บัทม์", "frek": 999999, "pos": false, "label": true}
 {"kata": "บิทูมาสติก", "frek": 999999, "pos": true, "label": false}
 {"kata": "บทย่อ", "frek": 999999, "pos": true, "label": false}
 {"kata": "บีทริค", "frek": 999999, "pos": true, "label": false}
@@ -66974,7 +66974,7 @@
 {"kata": "บันจวบ", "frek": 999999, "pos": false, "label": false}
 {"kata": "บันจอย", "frek": 999999, "pos": false, "label": false}
 {"kata": "บันชา", "frek": 999999, "pos": false, "label": false}
-{"kata": "บันดุง", "frek": 999999, "pos": false, "label": false}
+{"kata": "บันดุง", "frek": 999999, "pos": false, "label": true}
 {"kata": "บันดา", "frek": 999999, "pos": false, "label": false}
 {"kata": "บันดาร์เซอรีเบอกาวัน", "frek": 999999, "pos": false, "label": true}
 {"kata": "บันดาร์เสรีเบกาวัน", "frek": 999999, "pos": false, "label": true}
@@ -67021,7 +67021,7 @@
 {"kata": "บันทึกไมโครฟิลม์", "frek": 999999, "pos": true, "label": false}
 {"kata": "บันทึกไว้", "frek": 999999, "pos": true, "label": false}
 {"kata": "บันทึง", "frek": 999999, "pos": false, "label": false}
-{"kata": "บันทัด", "frek": 999999, "pos": false, "label": false}
+{"kata": "บันทัด", "frek": 999999, "pos": false, "label": true}
 {"kata": "บินทดสอบ", "frek": 999999, "pos": true, "label": false}
 {"kata": "บันทูล", "frek": 999999, "pos": false, "label": false}
 {"kata": "บันทายมีชัย", "frek": 999999, "pos": false, "label": true}
@@ -68180,7 +68180,7 @@
 {"kata": "บ้าหอบฟาง", "frek": 999999, "pos": false, "label": false}
 {"kata": "บ้าห้าร้อยจำพวก", "frek": 999999, "pos": false, "label": false}
 {"kata": "บาห์เรนดินาร์", "frek": 999999, "pos": true, "label": false}
-{"kata": "บาฬี", "frek": 999999, "pos": false, "label": false}
+{"kata": "บาฬี", "frek": 999999, "pos": false, "label": true}
 {"kata": "บ้าอำนาจ", "frek": 999999, "pos": false, "label": false}
 {"kata": "บาเคอรา", "frek": 999999, "pos": true, "label": false}
 {"kata": "บาเซนจิ", "frek": 999999, "pos": true, "label": false}
@@ -68695,7 +68695,7 @@
 {"kata": "ปัตถร", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปัตถะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปตท.", "frek": 999999, "pos": false, "label": false}
-{"kata": "ปัตบอง", "frek": 999999, "pos": false, "label": false}
+{"kata": "ปัตบอง", "frek": 999999, "pos": false, "label": true}
 {"kata": "ปูตูมายัม", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปติยัต", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปีติยินดี", "frek": 999999, "pos": true, "label": false}
@@ -69100,7 +69100,7 @@
 {"kata": "ปริภาษณ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปรม-", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปริมัท", "frek": 999999, "pos": false, "label": false}
-{"kata": "ปริมนทล", "frek": 999999, "pos": false, "label": false}
+{"kata": "ปริมนทล", "frek": 999999, "pos": false, "label": true}
 {"kata": "ปุริมพรรษา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปรมราชาธิราช", "frek": 999999, "pos": true, "label": false}
 {"kata": "ปริมลฑล", "frek": 999999, "pos": false, "label": false}
@@ -69411,7 +69411,7 @@
 {"kata": "ประทับวันที่", "frek": 999999, "pos": true, "label": false}
 {"kata": "ประทับเครื่องหมาย", "frek": 999999, "pos": true, "label": false}
 {"kata": "ประทับเครื่องหมายการค้า", "frek": 999999, "pos": true, "label": false}
-{"kata": "ประทุมธานี", "frek": 999999, "pos": false, "label": false}
+{"kata": "ประทุมธานี", "frek": 999999, "pos": false, "label": true}
 {"kata": "ประทุมราค", "frek": 999999, "pos": false, "label": false}
 {"kata": "ประท้วงหยุดงาน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ประทุษกรรม", "frek": 999999, "pos": false, "label": false}
@@ -69873,7 +69873,7 @@
 {"kata": "ประเทศในทวีปแอฟริกา", "frek": 999999, "pos": true, "label": false}
 {"kata": "ประเทศในเครือสหราชอาณาจักร", "frek": 999999, "pos": true, "label": false}
 {"kata": "ประเทศไต้หวัน", "frek": 999999, "pos": true, "label": false}
-{"kata": "ประเทศไทย", "frek": 999999, "pos": true, "label": false}
+{"kata": "ประเทศไทย", "frek": 999999, "pos": true, "label": true}
 {"kata": "ประเทศไนจีเรีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "ประเทศไนเจอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ประเทศไลบีเรีย", "frek": 999999, "pos": true, "label": false}
@@ -71207,7 +71207,7 @@
 {"kata": "ปางมะค่า", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปางอุ๋ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปาจิงโกะ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ปาจีน", "frek": 999999, "pos": false, "label": false}
+{"kata": "ปาจีน", "frek": 999999, "pos": false, "label": true}
 {"kata": "ปาจนะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ปาจารยสาร", "frek": 999999, "pos": false, "label": false}
 {"kata": "ป่าชัฏ", "frek": 999999, "pos": false, "label": false}
@@ -73992,7 +73992,7 @@
 {"kata": "ฝรั่งอั้งม้อ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฝรั่งเชอรี่", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฝรั่งเศษ", "frek": 999999, "pos": false, "label": true}
-{"kata": "ฝรั่งเสศ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ฝรั่งเสศ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ฝีรอบทอนซิล", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฝีหมอบ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ฝีหัวขาด", "frek": 999999, "pos": false, "label": false}
@@ -74217,10 +74217,10 @@
 {"kata": "พึ่งลำแข้งตัวเอง", "frek": 999999, "pos": false, "label": false}
 {"kata": "พงศ-", "frek": 999999, "pos": false, "label": false}
 {"kata": "พงศพัศ", "frek": 999999, "pos": false, "label": false}
-{"kata": "พงศาวดาน", "frek": 999999, "pos": true, "label": false}
+{"kata": "พงศาวดาน", "frek": 999999, "pos": true, "label": true}
 {"kata": "พงศาวลี", "frek": 999999, "pos": false, "label": false}
 {"kata": "พงษ์ลาภ", "frek": 999999, "pos": false, "label": false}
-{"kata": "พงษาวดาร", "frek": 999999, "pos": true, "label": false}
+{"kata": "พงษาวดาร", "frek": 999999, "pos": true, "label": true}
 {"kata": "พงส.", "frek": 999999, "pos": false, "label": false}
 {"kata": "พุ่งสูงขึ้นอย่างรวดเร็ว", "frek": 999999, "pos": true, "label": false}
 {"kata": "พึงสังเกต", "frek": 999999, "pos": false, "label": false}
@@ -74599,7 +74599,7 @@
 {"kata": "พุทธศาสนานิกายมหายาน", "frek": 999999, "pos": true, "label": false}
 {"kata": "พุทธศาสนานิกายเซน", "frek": 999999, "pos": true, "label": false}
 {"kata": "พุทธศาสนานิกายเถรวาท", "frek": 999999, "pos": true, "label": false}
-{"kata": "พุทธสักราช", "frek": 999999, "pos": false, "label": false}
+{"kata": "พุทธสักราช", "frek": 999999, "pos": false, "label": true}
 {"kata": "พุทธสถาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "พุทธสมาคม", "frek": 999999, "pos": false, "label": false}
 {"kata": "พุทธองค์", "frek": 999999, "pos": false, "label": false}
@@ -74926,7 +74926,7 @@
 {"kata": "พนมศพ", "frek": 999999, "pos": false, "label": false}
 {"kata": "พนมสารคาม", "frek": 999999, "pos": false, "label": false}
 {"kata": "พื้นมาแคดัม", "frek": 999999, "pos": true, "label": false}
-{"kata": "พนมเพ็ญ", "frek": 999999, "pos": false, "label": false}
+{"kata": "พนมเพ็ญ", "frek": 999999, "pos": false, "label": true}
 {"kata": "พนมเพลิง", "frek": 999999, "pos": false, "label": false}
 {"kata": "พนียก", "frek": 999999, "pos": false, "label": false}
 {"kata": "พินัยกรรมชีวิต", "frek": 999999, "pos": true, "label": false}
@@ -75180,7 +75180,7 @@
 {"kata": "พยายามเลียนแบบ", "frek": 999999, "pos": true, "label": false}
 {"kata": "พยาล-", "frek": 999999, "pos": false, "label": false}
 {"kata": "พยาลมฤค", "frek": 999999, "pos": false, "label": false}
-{"kata": "พยาว", "frek": 999999, "pos": false, "label": false}
+{"kata": "พยาว", "frek": 999999, "pos": false, "label": true}
 {"kata": "พีร-", "frek": 999999, "pos": false, "label": false}
 {"kata": "พริกกระต่าย", "frek": 999999, "pos": false, "label": false}
 {"kata": "พริกขี้หนู", "frek": 999999, "pos": true, "label": false}
@@ -75648,8 +75648,8 @@
 {"kata": "พระราชบัลลังก์", "frek": 999999, "pos": false, "label": false}
 {"kata": "พระราชปณิธาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "พระราชูปถัมภ์", "frek": 999999, "pos": false, "label": false}
-{"kata": "พระราชประหยัด", "frek": 999999, "pos": false, "label": false}
-{"kata": "พระราชประหยัษ", "frek": 999999, "pos": false, "label": false}
+{"kata": "พระราชประหยัด", "frek": 999999, "pos": false, "label": true}
+{"kata": "พระราชประหยัษ", "frek": 999999, "pos": false, "label": true}
 {"kata": "พระราชพงศาวดาร", "frek": 999999, "pos": false, "label": false}
 {"kata": "พระราชภารกิจ", "frek": 999999, "pos": false, "label": false}
 {"kata": "พระราชวังบักกิงแฮม", "frek": 999999, "pos": false, "label": false}
@@ -76128,11 +76128,11 @@
 {"kata": "พฤนท์", "frek": 999999, "pos": false, "label": false}
 {"kata": "พฤภูษณะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "พฤภูษิต", "frek": 999999, "pos": false, "label": false}
-{"kata": "พฤศจิกา", "frek": 999999, "pos": true, "label": false}
-{"kata": "พฤศจิกาฯ", "frek": 999999, "pos": false, "label": false}
-{"kata": "พฤษภา", "frek": 999999, "pos": true, "label": false}
+{"kata": "พฤศจิกา", "frek": 999999, "pos": true, "label": true}
+{"kata": "พฤศจิกาฯ", "frek": 999999, "pos": false, "label": true}
+{"kata": "พฤษภา", "frek": 999999, "pos": true, "label": true}
 {"kata": "พฤษภาทมิฬ", "frek": 999999, "pos": false, "label": false}
-{"kata": "พฤษภาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "พฤษภาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "พฤหัศบดี", "frek": 999999, "pos": false, "label": false}
 {"kata": "พฤหัส", "frek": 999999, "pos": true, "label": false}
 {"kata": "พฤหัสปติ", "frek": 999999, "pos": false, "label": false}
@@ -76398,8 +76398,8 @@
 {"kata": "พิวรีน", "frek": 999999, "pos": false, "label": false}
 {"kata": "พิวเตอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "พิวเทรสซีน", "frek": 999999, "pos": true, "label": false}
-{"kata": "พิศณุโลก", "frek": 999999, "pos": false, "label": false}
-{"kata": "พิศณุโลกย์", "frek": 999999, "pos": false, "label": false}
+{"kata": "พิศณุโลก", "frek": 999999, "pos": false, "label": true}
+{"kata": "พิศณุโลกย์", "frek": 999999, "pos": false, "label": true}
 {"kata": "พัศดีหญิง", "frek": 999999, "pos": true, "label": false}
 {"kata": "พัศดีหญิงในเรือนจํา", "frek": 999999, "pos": true, "label": false}
 {"kata": "พัศดีเรือนจํา", "frek": 999999, "pos": true, "label": false}
@@ -76654,7 +76654,7 @@
 {"kata": "พะยุพยุง", "frek": 999999, "pos": false, "label": false}
 {"kata": "พะยา", "frek": 999999, "pos": false, "label": false}
 {"kata": "พะยาน", "frek": 999999, "pos": true, "label": false}
-{"kata": "พะยาว", "frek": 999999, "pos": false, "label": false}
+{"kata": "พะยาว", "frek": 999999, "pos": false, "label": true}
 {"kata": "พะวา", "frek": 999999, "pos": true, "label": false}
 {"kata": "พะสิม", "frek": 999999, "pos": false, "label": false}
 {"kata": "พะอากพะอำ", "frek": 999999, "pos": false, "label": false}
@@ -77485,7 +77485,7 @@
 {"kata": "ฟีเทียส", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฟีเทอร์ฟอยล์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฟูเฟื่อง", "frek": 999999, "pos": false, "label": false}
-{"kata": "ฟีเรนเซ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ฟีเรนเซ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ฟูแรน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฟิแลกกริน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ฟิโตเลย์", "frek": 999999, "pos": false, "label": false}
@@ -77548,7 +77548,7 @@
 {"kata": "ภัญชะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ภญาณ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ภิญโญภาพ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ภูฐาน", "frek": 999999, "pos": false, "label": false}
+{"kata": "ภูฐาน", "frek": 999999, "pos": false, "label": true}
 {"kata": "ภัณฑ-", "frek": 999999, "pos": false, "label": false}
 {"kata": "ภัณฑูกรรม", "frek": 999999, "pos": false, "label": false}
 {"kata": "ภัณฑครรภ", "frek": 999999, "pos": false, "label": false}
@@ -78460,7 +78460,7 @@
 {"kata": "ภาษายูโตแอซเต็ก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาษาริกสมอล", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาษาริวคิว", "frek": 999999, "pos": true, "label": false}
-{"kata": "ภาษารัสเซีย", "frek": 999999, "pos": true, "label": false}
+{"kata": "ภาษารัสเซีย", "frek": 999999, "pos": true, "label": true}
 {"kata": "ภาษารอน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาษาระดับทางการ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ภาษาระดับพิธีการ", "frek": 999999, "pos": false, "label": false}
@@ -78518,7 +78518,7 @@
 {"kata": "ภาษาสวีเดน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาษาสอบถาม", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาษาสากล", "frek": 999999, "pos": false, "label": false}
-{"kata": "ภาษาสเปน", "frek": 999999, "pos": true, "label": false}
+{"kata": "ภาษาสเปน", "frek": 999999, "pos": true, "label": true}
 {"kata": "ภาษาสเปนที่หมายถึง&quot;miss&quot;,คุณหนู,หล่อน,นางสาว", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาษาสเปนที่หมายถึง&quot;mister&quot;", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาษาสเปนที่หมายถึง&quot;mrs.&quot;,คุณนาย,คุณผู้หญิง,นาง", "frek": 999999, "pos": true, "label": false}
@@ -78829,7 +78829,7 @@
 {"kata": "ภาสน์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภาสุระ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ภาสวร", "frek": 999999, "pos": false, "label": false}
-{"kata": "ภูเก็จ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ภูเก็จ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ภูเขียว", "frek": 999999, "pos": false, "label": true}
 {"kata": "ภูเขากันเจนชุงคา", "frek": 999999, "pos": true, "label": false}
 {"kata": "ภูเขากาเชอร์บรัม", "frek": 999999, "pos": true, "label": false}
@@ -78912,7 +78912,7 @@
 {"kata": "ม.ร.ว.", "frek": 999999, "pos": false, "label": false}
 {"kata": "ม.ล.", "frek": 999999, "pos": false, "label": false}
 {"kata": "ม.ศ.", "frek": 999999, "pos": false, "label": true}
-{"kata": "ม.ส.", "frek": 999999, "pos": false, "label": false}
+{"kata": "ม.ส.", "frek": 999999, "pos": false, "label": true}
 {"kata": "ม.สุรนารี", "frek": 999999, "pos": false, "label": false}
 {"kata": "มิก แจ็กเกอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "มก.", "frek": 999999, "pos": true, "label": false}
@@ -78945,8 +78945,8 @@
 {"kata": "มีกิริยา", "frek": 999999, "pos": false, "label": false}
 {"kata": "มีกรรมสิทธิ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "มุกุระ", "frek": 999999, "pos": false, "label": false}
-{"kata": "มกรา", "frek": 999999, "pos": true, "label": false}
-{"kata": "มกราฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "มกรา", "frek": 999999, "pos": true, "label": true}
+{"kata": "มกราฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "มกุล", "frek": 999999, "pos": false, "label": false}
 {"kata": "มีกลิ่น", "frek": 999999, "pos": true, "label": false}
 {"kata": "มีกลิ่นกระเทียม", "frek": 999999, "pos": true, "label": false}
@@ -79029,9 +79029,9 @@
 {"kata": "มีความเชี่ยวชาญ", "frek": 999999, "pos": true, "label": false}
 {"kata": "มีความเป็นไปได้", "frek": 999999, "pos": true, "label": false}
 {"kata": "มีความแตกต่าง", "frek": 999999, "pos": true, "label": false}
-{"kata": "มิคสิร", "frek": 999999, "pos": false, "label": false}
+{"kata": "มิคสิร", "frek": 999999, "pos": false, "label": true}
 {"kata": "มิคสิร-", "frek": 999999, "pos": false, "label": false}
-{"kata": "มิคสิระ", "frek": 999999, "pos": false, "label": false}
+{"kata": "มิคสิระ", "frek": 999999, "pos": false, "label": true}
 {"kata": "มิคอว์เบอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "มิคะ", "frek": 999999, "pos": true, "label": false}
 {"kata": "มีค่า", "frek": 999999, "pos": true, "label": false}
@@ -79042,7 +79042,7 @@
 {"kata": "มิคาอิล อีวาโนวิช คาลีนิน", "frek": 999999, "pos": true, "label": false}
 {"kata": "มีค่าเท่ากับ", "frek": 999999, "pos": true, "label": false}
 {"kata": "มิคาเอล", "frek": 999999, "pos": true, "label": false}
-{"kata": "มิคเศียร", "frek": 999999, "pos": false, "label": false}
+{"kata": "มิคเศียร", "frek": 999999, "pos": false, "label": true}
 {"kata": "มฆวัน", "frek": 999999, "pos": false, "label": false}
 {"kata": "มัฆวา", "frek": 999999, "pos": false, "label": false}
 {"kata": "มัฆวานฯ", "frek": 999999, "pos": false, "label": false}
@@ -79364,8 +79364,8 @@
 {"kata": "มิตเตอร์รองด์", "frek": 999999, "pos": true, "label": false}
 {"kata": "มิตเตอร์แรนด์", "frek": 999999, "pos": true, "label": false}
 {"kata": "มัตเธียส ชไลเด็น", "frek": 999999, "pos": true, "label": false}
-{"kata": "มิถุนา", "frek": 999999, "pos": true, "label": false}
-{"kata": "มิถุนาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "มิถุนา", "frek": 999999, "pos": true, "label": true}
+{"kata": "มิถุนาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "มิถยา", "frek": 999999, "pos": false, "label": false}
 {"kata": "มถุรา", "frek": 999999, "pos": false, "label": false}
 {"kata": "มิถิลา", "frek": 999999, "pos": false, "label": false}
@@ -79526,7 +79526,7 @@
 {"kata": "มีนามแฝงว่า", "frek": 999999, "pos": true, "label": false}
 {"kata": "มนาว", "frek": 999999, "pos": false, "label": false}
 {"kata": "มีน้ําหนัก", "frek": 999999, "pos": true, "label": false}
-{"kata": "มีนาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "มีนาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "มีน้ําแข็งปกคลุม", "frek": 999999, "pos": true, "label": false}
 {"kata": "มีน้ำใจ", "frek": 999999, "pos": false, "label": false}
 {"kata": "มันเขี้ยว", "frek": 999999, "pos": false, "label": false}
@@ -79738,7 +79738,7 @@
 {"kata": "มฤคินทร์", "frek": 999999, "pos": false, "label": false}
 {"kata": "มฤคย์", "frek": 999999, "pos": false, "label": false}
 {"kata": "มฤคระเริง", "frek": 999999, "pos": false, "label": false}
-{"kata": "มฤคศิร", "frek": 999999, "pos": false, "label": false}
+{"kata": "มฤคศิร", "frek": 999999, "pos": false, "label": true}
 {"kata": "มฤคศิรมาส", "frek": 999999, "pos": false, "label": false}
 {"kata": "มฤคศิรัส", "frek": 999999, "pos": false, "label": false}
 {"kata": "มฤคศิระ", "frek": 999999, "pos": false, "label": true}
@@ -79946,7 +79946,7 @@
 {"kata": "ม้วนกระดาษ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ม้วนกระดาษชําระ", "frek": 999999, "pos": true, "label": false}
 {"kata": "มวนก้าน", "frek": 999999, "pos": false, "label": false}
-{"kata": "มิวนิค", "frek": 999999, "pos": false, "label": false}
+{"kata": "มิวนิค", "frek": 999999, "pos": false, "label": true}
 {"kata": "มวนชิด", "frek": 999999, "pos": false, "label": false}
 {"kata": "ม้วนด้วยรอก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ม้วนตัว", "frek": 999999, "pos": false, "label": false}
@@ -80109,7 +80109,7 @@
 {"kata": "มหิบดี", "frek": 999999, "pos": true, "label": false}
 {"kata": "มหิป", "frek": 999999, "pos": false, "label": false}
 {"kata": "มหัพภาคคู่", "frek": 999999, "pos": false, "label": false}
-{"kata": "มหมัด", "frek": 999999, "pos": false, "label": false}
+{"kata": "มหมัด", "frek": 999999, "pos": false, "label": true}
 {"kata": "มีหมอก", "frek": 999999, "pos": true, "label": false}
 {"kata": "มหรณพ", "frek": 999999, "pos": false, "label": false}
 {"kata": "มหุรดี", "frek": 999999, "pos": false, "label": false}
@@ -80129,7 +80129,7 @@
 {"kata": "มหากาพย์อีนีด", "frek": 999999, "pos": true, "label": false}
 {"kata": "มหาขันธกะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "มหาจักรพรรดิจัสติเนียน", "frek": 999999, "pos": true, "label": false}
-{"kata": "มหาดไท", "frek": 999999, "pos": false, "label": false}
+{"kata": "มหาดไท", "frek": 999999, "pos": false, "label": true}
 {"kata": "มหาติมิระ", "frek": 999999, "pos": false, "label": false}
 {"kata": "มหาตมะ คานธี", "frek": 999999, "pos": false, "label": false}
 {"kata": "มหาตมะคานธี", "frek": 999999, "pos": true, "label": false}
@@ -80492,10 +80492,10 @@
 {"kata": "มะกอกพราน", "frek": 999999, "pos": false, "label": false}
 {"kata": "มะกอกสามตะกร้าปาไม่ถูก", "frek": 999999, "pos": false, "label": false}
 {"kata": "มะก่อง", "frek": 999999, "pos": false, "label": false}
-{"kata": "มะกะ", "frek": 999999, "pos": false, "label": false}
+{"kata": "มะกะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "มะกะโท", "frek": 999999, "pos": false, "label": false}
 {"kata": "มะกะโรนีและชีส", "frek": 999999, "pos": true, "label": false}
-{"kata": "มะกาว", "frek": 999999, "pos": false, "label": false}
+{"kata": "มะกาว", "frek": 999999, "pos": false, "label": true}
 {"kata": "มะข่วง", "frek": 999999, "pos": false, "label": false}
 {"kata": "มะขามคราบหมู", "frek": 999999, "pos": false, "label": false}
 {"kata": "มะขามป้อมดง", "frek": 999999, "pos": false, "label": false}
@@ -80581,7 +80581,7 @@
 {"kata": "มะเร็งเม็ดเลือดขาว", "frek": 999999, "pos": true, "label": false}
 {"kata": "มะเร็งเม็ดเลือดขาวชนิดเฉียบพลัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "มะเร็งเม็ดเลือดขาวชนิดเรื้อรัง", "frek": 999999, "pos": true, "label": false}
-{"kata": "มะเสญ", "frek": 999999, "pos": false, "label": false}
+{"kata": "มะเสญ", "frek": 999999, "pos": false, "label": true}
 {"kata": "มะเหมื่อย", "frek": 999999, "pos": false, "label": false}
 {"kata": "มะแข่น", "frek": 999999, "pos": false, "label": false}
 {"kata": "มะแขว่น", "frek": 999999, "pos": true, "label": false}
@@ -81820,7 +81820,7 @@
 {"kata": "ยูบีอา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยูบีเอส เอจี", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยิบๆ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ยี่ปุ่น", "frek": 999999, "pos": false, "label": false}
+{"kata": "ยี่ปุ่น", "frek": 999999, "pos": false, "label": true}
 {"kata": "ยัปปี้", "frek": 999999, "pos": true, "label": false}
 {"kata": "ยี่ปั๊ว", "frek": 999999, "pos": true, "label": false}
 {"kata": "ยูปะ", "frek": 999999, "pos": false, "label": false}
@@ -82108,7 +82108,7 @@
 {"kata": "ยะยาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยะย้าว", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยะรม", "frek": 999999, "pos": false, "label": true}
-{"kata": "ยะวา", "frek": 999999, "pos": false, "label": false}
+{"kata": "ยะวา", "frek": 999999, "pos": false, "label": true}
 {"kata": "ยะหิทา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยะแย้ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยะโส", "frek": 999999, "pos": false, "label": false}
@@ -82741,7 +82741,7 @@
 {"kata": "ยูโรเปียนไวลด์แคท", "frek": 999999, "pos": true, "label": false}
 {"kata": "ยูโรเพียม", "frek": 999999, "pos": true, "label": false}
 {"kata": "ยูโรโซน", "frek": 999999, "pos": false, "label": false}
-{"kata": "ยโศธร", "frek": 999999, "pos": false, "label": false}
+{"kata": "ยโศธร", "frek": 999999, "pos": false, "label": true}
 {"kata": "ยโสธรา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยูโอบี", "frek": 999999, "pos": false, "label": false}
 {"kata": "ยุให้รำตำให้รั่ว", "frek": 999999, "pos": false, "label": false}
@@ -85323,7 +85323,7 @@
 {"kata": "ราชินีโจคัสต้า", "frek": 999999, "pos": true, "label": false}
 {"kata": "ราชินีไทเทเนีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "ราชบัญฑิตยสถาน", "frek": 999999, "pos": false, "label": false}
-{"kata": "ราชบัณฑิตย์", "frek": 999999, "pos": false, "label": false}
+{"kata": "ราชบัณฑิตย์", "frek": 999999, "pos": false, "label": true}
 {"kata": "ราชบัณฑิตยสภา", "frek": 999999, "pos": false, "label": false}
 {"kata": "ราชบัลลังก์", "frek": 999999, "pos": false, "label": false}
 {"kata": "ราชบัลลังก์ดอกเบญจมาศ", "frek": 999999, "pos": false, "label": false}
@@ -85416,7 +85416,7 @@
 {"kata": "ราชอาณาจักรสวาซิแลนด์", "frek": 999999, "pos": true, "label": false}
 {"kata": "ราชอาณาจักรสวีเดน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ราชอาณาจักรสเปน", "frek": 999999, "pos": true, "label": false}
-{"kata": "ราชอาณาจักรอังกฤษ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ราชอาณาจักรอังกฤษ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ราชอาณาจักรอิตาลี", "frek": 999999, "pos": false, "label": false}
 {"kata": "ราชอาณาจักรอารากอน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ราชอาณาจักรฮัชไมต์จอร์แดน", "frek": 999999, "pos": true, "label": false}
@@ -86228,7 +86228,7 @@
 {"kata": "ลักษณะนาม", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลักษณะบ่งชี้", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลักษณะพิเศษ", "frek": 999999, "pos": false, "label": false}
-{"kata": "ลักษณะภูมิประเทศ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ลักษณะภูมิประเทศ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ลักษณะมันเงา", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลักษณะสําคัญ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลักษณะอาการ", "frek": 999999, "pos": false, "label": false}
@@ -87070,7 +87070,7 @@
 {"kata": "ลมพายุ", "frek": 999999, "pos": true, "label": false}
 {"kata": "ล่มฟ้า", "frek": 999999, "pos": false, "label": false}
 {"kata": "ลมฟ้าอากาศ", "frek": 999999, "pos": true, "label": false}
-{"kata": "ลัมภางค์", "frek": 999999, "pos": false, "label": false}
+{"kata": "ลัมภางค์", "frek": 999999, "pos": false, "label": true}
 {"kata": "ลมมรสุม", "frek": 999999, "pos": true, "label": false}
 {"kata": "ล้มมวย", "frek": 999999, "pos": false, "label": false}
 {"kata": "ลัมมา", "frek": 999999, "pos": true, "label": false}
@@ -87305,7 +87305,7 @@
 {"kata": "ล้อมกําแพง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ล้อมคอก", "frek": 999999, "pos": false, "label": false}
 {"kata": "ล้อมัจจุราช", "frek": 999999, "pos": false, "label": false}
-{"kata": "ลอมบาร์ดี", "frek": 999999, "pos": false, "label": false}
+{"kata": "ลอมบาร์ดี", "frek": 999999, "pos": false, "label": true}
 {"kata": "ลอมบาร์เดีย", "frek": 999999, "pos": false, "label": true}
 {"kata": "ล้อมปรวด", "frek": 999999, "pos": false, "label": false}
 {"kata": "ล้อมรั้ว", "frek": 999999, "pos": true, "label": false}
@@ -87666,14 +87666,14 @@
 {"kata": "ลาพิส ลาซูลี", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลำพองใจ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ลาพอน", "frek": 999999, "pos": false, "label": false}
-{"kata": "ลำพาง", "frek": 999999, "pos": false, "label": false}
+{"kata": "ลำพาง", "frek": 999999, "pos": false, "label": true}
 {"kata": "ลาฟตัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลำภุขัน", "frek": 999999, "pos": false, "label": false}
 {"kata": "ลาภงอก", "frek": 999999, "pos": false, "label": false}
 {"kata": "ลาภปาก", "frek": 999999, "pos": false, "label": false}
 {"kata": "ลาภผล", "frek": 999999, "pos": false, "label": false}
 {"kata": "ลาภลอย", "frek": 999999, "pos": false, "label": false}
-{"kata": "ลำภาง", "frek": 999999, "pos": false, "label": false}
+{"kata": "ลำภาง", "frek": 999999, "pos": false, "label": true}
 {"kata": "ลามกจกเปรต", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลามกอนาจาร", "frek": 999999, "pos": true, "label": false}
 {"kata": "ลามิวูดีน", "frek": 999999, "pos": true, "label": false}
@@ -90053,8 +90053,8 @@
 {"kata": "วัยขบเผาะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "วยัคฆ์", "frek": 999999, "pos": true, "label": false}
 {"kata": "วัยคะนอง", "frek": 999999, "pos": false, "label": false}
-{"kata": "วยง", "frek": 999999, "pos": false, "label": false}
-{"kata": "วยงจนน", "frek": 999999, "pos": false, "label": false}
+{"kata": "วยง", "frek": 999999, "pos": false, "label": true}
+{"kata": "วยงจนน", "frek": 999999, "pos": false, "label": true}
 {"kata": "วัยงาม", "frek": 999999, "pos": false, "label": false}
 {"kata": "วัยจูง", "frek": 999999, "pos": false, "label": false}
 {"kata": "วัยฉกรรจ์", "frek": 999999, "pos": false, "label": false}
@@ -90158,7 +90158,7 @@
 {"kata": "วิราวะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "วรเชษฐ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "วฤก", "frek": 999999, "pos": false, "label": false}
-{"kata": "วฤษภ", "frek": 999999, "pos": false, "label": false}
+{"kata": "วฤษภ", "frek": 999999, "pos": false, "label": true}
 {"kata": "วฤษละ", "frek": 999999, "pos": false, "label": false}
 {"kata": "วัลก์", "frek": 999999, "pos": false, "label": false}
 {"kata": "วิลกินส์", "frek": 999999, "pos": true, "label": false}
@@ -90484,7 +90484,7 @@
 {"kata": "วัสสาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "วัสสาน-", "frek": 999999, "pos": false, "label": false}
 {"kata": "วัสสานฤดู", "frek": 999999, "pos": false, "label": false}
-{"kata": "วิสาข", "frek": 999999, "pos": true, "label": false}
+{"kata": "วิสาข", "frek": 999999, "pos": true, "label": true}
 {"kata": "วิสาข-", "frek": 999999, "pos": false, "label": false}
 {"kata": "วิสามัญฯ", "frek": 999999, "pos": true, "label": false}
 {"kata": "วิสามานยนาม", "frek": 999999, "pos": true, "label": false}
@@ -91072,7 +91072,7 @@
 {"kata": "ศิขัณฑ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศุขะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศิขา", "frek": 999999, "pos": false, "label": false}
-{"kata": "ศุขาภิบาล", "frek": 999999, "pos": false, "label": false}
+{"kata": "ศุขาภิบาล", "frek": 999999, "pos": false, "label": true}
 {"kata": "ศิคาล", "frek": 999999, "pos": true, "label": false}
 {"kata": "ศังกุ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศังกร", "frek": 999999, "pos": false, "label": false}
@@ -91234,7 +91234,7 @@
 {"kata": "ศรศิลป์ไม่กินกัน", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศีรษะช้าง", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศีรษะด้านหลัง", "frek": 999999, "pos": true, "label": false}
-{"kata": "ศรีษะเกษ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ศรีษะเกษ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ศีรษะเนื้อ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศีรษะโค", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศรีสังคีต", "frek": 999999, "pos": false, "label": false}
@@ -91242,7 +91242,7 @@
 {"kata": "ศรีสมเด็จ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศรีสุวรรณ", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศรีสวัสดิ์", "frek": 999999, "pos": false, "label": false}
-{"kata": "ศรีสะเกศ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ศรีสะเกศ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ศรีสะเกษ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ศรีสาคร", "frek": 999999, "pos": false, "label": false}
 {"kata": "ศรีสำโรง", "frek": 999999, "pos": false, "label": false}
@@ -95264,7 +95264,7 @@
 {"kata": "สุคนธชาติ", "frek": 999999, "pos": false, "label": false}
 {"kata": "สุคนธบำบัด", "frek": 999999, "pos": false, "label": false}
 {"kata": "สคบ.", "frek": 999999, "pos": false, "label": false}
-{"kata": "สัคบดี", "frek": 999999, "pos": false, "label": false}
+{"kata": "สัคบดี", "frek": 999999, "pos": false, "label": true}
 {"kata": "สคูบ้า", "frek": 999999, "pos": true, "label": false}
 {"kata": "สคิปิโอ", "frek": 999999, "pos": true, "label": false}
 {"kata": "สคิปิโอ แอฟริกานัส", "frek": 999999, "pos": true, "label": false}
@@ -95314,7 +95314,7 @@
 {"kata": "สุงกะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "สังกะวัง", "frek": 999999, "pos": false, "label": false}
 {"kata": "สังกะแวง", "frek": 999999, "pos": false, "label": false}
-{"kata": "สิงกะโประ", "frek": 999999, "pos": false, "label": false}
+{"kata": "สิงกะโประ", "frek": 999999, "pos": false, "label": true}
 {"kata": "สุงกากร", "frek": 999999, "pos": false, "label": false}
 {"kata": "ส่งกําลัง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ส่งกําลังไปป้อมปราการ", "frek": 999999, "pos": true, "label": false}
@@ -95708,13 +95708,13 @@
 {"kata": "สิงห์สาราสัตว์", "frek": 999999, "pos": false, "label": false}
 {"kata": "สิ่งห่อหุ้ม", "frek": 999999, "pos": true, "label": false}
 {"kata": "สิ่งห่อหุ่มก๊าซ", "frek": 999999, "pos": true, "label": false}
-{"kata": "สิงหา", "frek": 999999, "pos": true, "label": false}
+{"kata": "สิงหา", "frek": 999999, "pos": true, "label": true}
 {"kata": "สั่งห้าม", "frek": 999999, "pos": true, "label": false}
 {"kata": "สังหาริมะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "สังหารหมู่", "frek": 999999, "pos": true, "label": false}
-{"kata": "สิงหาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "สิงหาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "สิงหเสนี", "frek": 999999, "pos": false, "label": false}
-{"kata": "สิงห์โต", "frek": 999999, "pos": false, "label": false}
+{"kata": "สิงห์โต", "frek": 999999, "pos": false, "label": true}
 {"kata": "สิ่งอุดตันเส้นเลือด", "frek": 999999, "pos": true, "label": false}
 {"kata": "ส่งอิทธิพล", "frek": 999999, "pos": true, "label": false}
 {"kata": "สั่งออร์เดอร์", "frek": 999999, "pos": true, "label": false}
@@ -95861,7 +95861,7 @@
 {"kata": "สีชาด", "frek": 999999, "pos": true, "label": false}
 {"kata": "สุชาต", "frek": 999999, "pos": true, "label": true}
 {"kata": "สชาติกมโนคติ", "frek": 999999, "pos": false, "label": false}
-{"kata": "สุชาตา", "frek": 999999, "pos": false, "label": false}
+{"kata": "สุชาตา", "frek": 999999, "pos": false, "label": true}
 {"kata": "สีซีด", "frek": 999999, "pos": false, "label": false}
 {"kata": "สีซีด สีตก", "frek": 999999, "pos": true, "label": false}
 {"kata": "สซิลาร์ด", "frek": 999999, "pos": true, "label": false}
@@ -96930,7 +96930,7 @@
 {"kata": "สันตะปาปาเออร์บันที่ 6", "frek": 999999, "pos": true, "label": false}
 {"kata": "สันตะปาปาเออร์บันที่ 8", "frek": 999999, "pos": true, "label": false}
 {"kata": "สันตะสํานัก", "frek": 999999, "pos": false, "label": true}
-{"kata": "สันตาป", "frek": 999999, "pos": false, "label": false}
+{"kata": "สันตาป", "frek": 999999, "pos": false, "label": true}
 {"kata": "สิ้นตำรา", "frek": 999999, "pos": false, "label": false}
 {"kata": "สันตาลี", "frek": 999999, "pos": false, "label": true}
 {"kata": "สันถัต", "frek": 999999, "pos": false, "label": false}
@@ -98038,7 +98038,7 @@
 {"kata": "สยามคราฟท์", "frek": 999999, "pos": false, "label": false}
 {"kata": "สยามดิสคัฟเวอรี่", "frek": 999999, "pos": false, "label": false}
 {"kata": "สยามินทร์", "frek": 999999, "pos": true, "label": false}
-{"kata": "สยามินทราธิราช", "frek": 999999, "pos": true, "label": false}
+{"kata": "สยามินทราธิราช", "frek": 999999, "pos": true, "label": true}
 {"kata": "สยามประเทศ", "frek": 999999, "pos": true, "label": false}
 {"kata": "สยามพารากอน", "frek": 999999, "pos": false, "label": false}
 {"kata": "สยามสแควร์", "frek": 999999, "pos": false, "label": false}
@@ -98230,7 +98230,7 @@
 {"kata": "สร้างไว้ล่วงหน้า", "frek": 999999, "pos": true, "label": false}
 {"kata": "สิราช-อุด-ดอลา", "frek": 999999, "pos": true, "label": false}
 {"kata": "สราด", "frek": 999999, "pos": false, "label": false}
-{"kata": "สุราบายา", "frek": 999999, "pos": false, "label": false}
+{"kata": "สุราบายา", "frek": 999999, "pos": false, "label": true}
 {"kata": "สุรารักษ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "สร้าวเสียว", "frek": 999999, "pos": false, "label": false}
 {"kata": "สุราษฎร์ธานี", "frek": 999999, "pos": false, "label": true}
@@ -99110,7 +99110,7 @@
 {"kata": "สาธารณรัฐคองโก", "frek": 999999, "pos": true, "label": true}
 {"kata": "สาธารณรัฐจีน", "frek": 999999, "pos": false, "label": true}
 {"kata": "สาธารณรัฐซิมบับเว", "frek": 999999, "pos": true, "label": false}
-{"kata": "สาธารณรัฐตุรกี", "frek": 999999, "pos": false, "label": false}
+{"kata": "สาธารณรัฐตุรกี", "frek": 999999, "pos": false, "label": true}
 {"kata": "สาธารณรัฐนอร์ทมาซิโดเนีย", "frek": 999999, "pos": false, "label": false}
 {"kata": "สาธารณรัฐนากอร์โน-คาราบัค", "frek": 999999, "pos": false, "label": false}
 {"kata": "สาธารณรัฐนามิเบีย", "frek": 999999, "pos": true, "label": false}
@@ -99124,17 +99124,17 @@
 {"kata": "สาธารณรัฐประชาธิปไตยประชาชนเกาหลี", "frek": 999999, "pos": false, "label": false}
 {"kata": "สาธารณรัฐประชาธิปไตยเยอรมัน", "frek": 999999, "pos": false, "label": false}
 {"kata": "สาธารณรัฐฝรั่งเศส", "frek": 999999, "pos": true, "label": true}
-{"kata": "สาธารณรัฐฟิลิปปินส์", "frek": 999999, "pos": false, "label": false}
+{"kata": "สาธารณรัฐฟิลิปปินส์", "frek": 999999, "pos": false, "label": true}
 {"kata": "สาธารณรัฐมอลตา", "frek": 999999, "pos": false, "label": false}
 {"kata": "สาธารณรัฐมาซิโดเนียเหนือ", "frek": 999999, "pos": false, "label": false}
 {"kata": "สาธารณรัฐมาดากัสการ์", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐรวันดา", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐสังคมนิยมโซเวียต", "frek": 999999, "pos": false, "label": false}
-{"kata": "สาธารณรัฐสิงคโปร์", "frek": 999999, "pos": false, "label": false}
+{"kata": "สาธารณรัฐสิงคโปร์", "frek": 999999, "pos": false, "label": true}
 {"kata": "สาธารณรัฐสหกรณ์กายอานา", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐสโลวัก", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐอินเดีย", "frek": 999999, "pos": false, "label": false}
-{"kata": "สาธารณรัฐอินโดนีเซีย", "frek": 999999, "pos": false, "label": false}
+{"kata": "สาธารณรัฐอินโดนีเซีย", "frek": 999999, "pos": false, "label": true}
 {"kata": "สาธารณรัฐอิสลามอัฟกานิสถาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "สาธารณรัฐอิสลามอิหร่าน", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐออสเตรีย", "frek": 999999, "pos": true, "label": false}
@@ -99144,14 +99144,14 @@
 {"kata": "สาธารณรัฐอาร์เมเนีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐอาหรับซีเรีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐอาหรับอียิปต์", "frek": 999999, "pos": true, "label": false}
-{"kata": "สาธารณรัฐเกาหลี", "frek": 999999, "pos": false, "label": false}
+{"kata": "สาธารณรัฐเกาหลี", "frek": 999999, "pos": false, "label": true}
 {"kata": "สาธารณรัฐเช็ก", "frek": 999999, "pos": true, "label": true}
 {"kata": "สาธารณรัฐเบลารุส", "frek": 999999, "pos": false, "label": false}
-{"kata": "สาธารณรัฐเฮลเลนิก", "frek": 999999, "pos": true, "label": false}
+{"kata": "สาธารณรัฐเฮลเลนิก", "frek": 999999, "pos": true, "label": true}
 {"kata": "สาธารณรัฐแซมเบีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐแองโกลา", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐแอฟริกากลาง", "frek": 999999, "pos": true, "label": true}
-{"kata": "สาธารณรัฐแอฟริกาใต้", "frek": 999999, "pos": true, "label": false}
+{"kata": "สาธารณรัฐแอฟริกาใต้", "frek": 999999, "pos": true, "label": true}
 {"kata": "สาธารณรัฐโกตดิวัวร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "สาธารณรัฐโดมินิกัน", "frek": 999999, "pos": true, "label": true}
 {"kata": "สาธารณรัฐโตโก", "frek": 999999, "pos": true, "label": false}
@@ -100033,7 +100033,7 @@
 {"kata": "สเปงเลอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "สเปซคราฟต์", "frek": 999999, "pos": true, "label": false}
 {"kata": "สเปซบาร์", "frek": 999999, "pos": true, "label": false}
-{"kata": "สเปญ", "frek": 999999, "pos": false, "label": false}
+{"kata": "สเปญ", "frek": 999999, "pos": false, "label": true}
 {"kata": "สเปดคาสิโน", "frek": 999999, "pos": true, "label": false}
 {"kata": "สเปนิช พอยน์เตอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "สเปนิชปาปริกา", "frek": 999999, "pos": true, "label": false}
@@ -100301,7 +100301,7 @@
 {"kata": "หงุ่ย", "frek": 999999, "pos": false, "label": false}
 {"kata": "หงษ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "หงษบาท", "frek": 999999, "pos": false, "label": false}
-{"kata": "หงษาวดี", "frek": 999999, "pos": false, "label": false}
+{"kata": "หงษาวดี", "frek": 999999, "pos": false, "label": true}
 {"kata": "หงส-", "frek": 999999, "pos": false, "label": false}
 {"kata": "หงส์ขาว", "frek": 999999, "pos": true, "label": false}
 {"kata": "หงส์ขาวหลังดํา", "frek": 999999, "pos": true, "label": false}
@@ -100318,7 +100318,7 @@
 {"kata": "หงสลีลา", "frek": 999999, "pos": false, "label": false}
 {"kata": "หงส์สิบบาท", "frek": 999999, "pos": false, "label": false}
 {"kata": "หงส์ฮูเปอร์", "frek": 999999, "pos": true, "label": false}
-{"kata": "หงสาพดี", "frek": 999999, "pos": false, "label": false}
+{"kata": "หงสาพดี", "frek": 999999, "pos": false, "label": true}
 {"kata": "หงสาวดี", "frek": 999999, "pos": false, "label": true}
 {"kata": "หงส์เพศเมีย", "frek": 999999, "pos": true, "label": false}
 {"kata": "หงส์แดง", "frek": 999999, "pos": false, "label": false}
@@ -102453,8 +102453,8 @@
 {"kata": "หรทึก", "frek": 999999, "pos": false, "label": false}
 {"kata": "หรบ ๆ", "frek": 999999, "pos": false, "label": false}
 {"kata": "หริภุญชัย", "frek": 999999, "pos": false, "label": true}
-{"kata": "หริภุญไชย", "frek": 999999, "pos": false, "label": false}
-{"kata": "หรุ่มโต้ระกี่", "frek": 999999, "pos": false, "label": false}
+{"kata": "หริภุญไชย", "frek": 999999, "pos": false, "label": true}
+{"kata": "หรุ่มโต้ระกี่", "frek": 999999, "pos": false, "label": true}
 {"kata": "หรยาณา", "frek": 999999, "pos": false, "label": true}
 {"kata": "หรรม", "frek": 999999, "pos": true, "label": false}
 {"kata": "หรรษ-", "frek": 999999, "pos": false, "label": false}
@@ -103959,11 +103959,11 @@
 {"kata": "อังกิด", "frek": 999999, "pos": false, "label": false}
 {"kata": "อังกนะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "อึ้งกิมกี่", "frek": 999999, "pos": true, "label": false}
-{"kata": "อังกริด", "frek": 999999, "pos": false, "label": false}
+{"kata": "อังกริด", "frek": 999999, "pos": false, "label": true}
 {"kata": "อิงกริด เบิร์กแมน", "frek": 999999, "pos": true, "label": false}
-{"kata": "อังกริส", "frek": 999999, "pos": false, "label": false}
+{"kata": "อังกริส", "frek": 999999, "pos": false, "label": true}
 {"kata": "อังกุระ", "frek": 999999, "pos": false, "label": false}
-{"kata": "อังกฤศ", "frek": 999999, "pos": false, "label": false}
+{"kata": "อังกฤศ", "frek": 999999, "pos": false, "label": true}
 {"kata": "อังกูลาตา", "frek": 999999, "pos": true, "label": false}
 {"kata": "อังกวด", "frek": 999999, "pos": false, "label": false}
 {"kata": "อังกอร์", "frek": 999999, "pos": true, "label": false}
@@ -104363,11 +104363,11 @@
 {"kata": "อติชาต-", "frek": 999999, "pos": false, "label": false}
 {"kata": "อติชาตบุตร", "frek": 999999, "pos": false, "label": false}
 {"kata": "อุตดม", "frek": 999999, "pos": false, "label": false}
-{"kata": "อุตดร", "frek": 999999, "pos": false, "label": false}
+{"kata": "อุตดร", "frek": 999999, "pos": false, "label": true}
 {"kata": "อัตต", "frek": 999999, "pos": true, "label": false}
 {"kata": "อัตตัตถนิยม", "frek": 999999, "pos": false, "label": false}
-{"kata": "อุตตม", "frek": 999999, "pos": false, "label": false}
-{"kata": "อุตตร", "frek": 999999, "pos": false, "label": false}
+{"kata": "อุตตม", "frek": 999999, "pos": false, "label": true}
+{"kata": "อุตตร", "frek": 999999, "pos": false, "label": true}
 {"kata": "อุตตรประเทศ", "frek": 999999, "pos": false, "label": true}
 {"kata": "อุตตรผลคุนี", "frek": 999999, "pos": false, "label": false}
 {"kata": "อุตตรภัททะ", "frek": 999999, "pos": false, "label": false}
@@ -105343,7 +105343,7 @@
 {"kata": "อินเตอร์รัปเตอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "อินเตอร์ลิวคิน", "frek": 999999, "pos": true, "label": false}
 {"kata": "อินเตอร์เนชั่นเนลแกรนด์มาสเตอร์", "frek": 999999, "pos": true, "label": false}
-{"kata": "อินเตอร์เน็ต", "frek": 999999, "pos": true, "label": false}
+{"kata": "อินเตอร์เน็ต", "frek": 999999, "pos": true, "label": true}
 {"kata": "อินเตอร์เน็ตไซต์", "frek": 999999, "pos": true, "label": false}
 {"kata": "อินเตอร์เฟซ", "frek": 999999, "pos": true, "label": false}
 {"kata": "อินเตอร์เฟซด้วยกราฟฟิก", "frek": 999999, "pos": true, "label": false}
@@ -105365,7 +105365,7 @@
 {"kata": "อันเป็นที่รัก", "frek": 999999, "pos": true, "label": false}
 {"kata": "อันเป็นเนื้อแท้", "frek": 999999, "pos": true, "label": false}
 {"kata": "อนิเมชั่น", "frek": 999999, "pos": false, "label": false}
-{"kata": "อนิเมะ", "frek": 999999, "pos": false, "label": false}
+{"kata": "อนิเมะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "อนิเมเตอร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "อินเลิฟ", "frek": 999999, "pos": false, "label": false}
 {"kata": "อันเวส", "frek": 999999, "pos": false, "label": false}
@@ -105694,7 +105694,7 @@
 {"kata": "อัพภันตร-", "frek": 999999, "pos": false, "label": false}
 {"kata": "อัพภาน", "frek": 999999, "pos": false, "label": false}
 {"kata": "อัพภาส", "frek": 999999, "pos": false, "label": false}
-{"kata": "อพยบ", "frek": 999999, "pos": false, "label": false}
+{"kata": "อพยบ", "frek": 999999, "pos": false, "label": true}
 {"kata": "อพยพตามฤดูกาล", "frek": 999999, "pos": true, "label": false}
 {"kata": "อพยพย้ายถิ่นฐาน", "frek": 999999, "pos": true, "label": false}
 {"kata": "อัพยากฤต", "frek": 999999, "pos": false, "label": false}
@@ -105725,7 +105725,7 @@
 {"kata": "อัฟกานิ", "frek": 999999, "pos": true, "label": false}
 {"kata": "อีฟีดรีน", "frek": 999999, "pos": true, "label": false}
 {"kata": "อีฟนิ่ง", "frek": 999999, "pos": false, "label": false}
-{"kata": "อัฟริกา", "frek": 999999, "pos": true, "label": false}
+{"kata": "อัฟริกา", "frek": 999999, "pos": true, "label": true}
 {"kata": "อัฟริกาตะวันตก", "frek": 999999, "pos": true, "label": false}
 {"kata": "อัฟริกาเหนือ", "frek": 999999, "pos": true, "label": false}
 {"kata": "อัฟริกาใต้", "frek": 999999, "pos": false, "label": false}
@@ -105895,8 +105895,8 @@
 {"kata": "อุ๊ยต๊ายตาย", "frek": 999999, "pos": false, "label": false}
 {"kata": "อยู่ถัดมา", "frek": 999999, "pos": true, "label": false}
 {"kata": "อยุทธ์", "frek": 999999, "pos": false, "label": false}
-{"kata": "อยุทธยา", "frek": 999999, "pos": false, "label": false}
-{"kata": "อยุทยา", "frek": 999999, "pos": false, "label": false}
+{"kata": "อยุทธยา", "frek": 999999, "pos": false, "label": true}
+{"kata": "อยุทยา", "frek": 999999, "pos": false, "label": true}
 {"kata": "อยู่ท่ามกลาง", "frek": 999999, "pos": true, "label": false}
 {"kata": "อยุธยานุสรณ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "อยน", "frek": 999999, "pos": false, "label": false}
@@ -107007,10 +107007,10 @@
 {"kata": "อรช-", "frek": 999999, "pos": false, "label": false}
 {"kata": "อรชรอ้อนแอ้น", "frek": 999999, "pos": false, "label": false}
 {"kata": "อรัญ-", "frek": 999999, "pos": false, "label": false}
-{"kata": "อรัญญวาสี", "frek": 999999, "pos": false, "label": false}
+{"kata": "อรัญญวาสี", "frek": 999999, "pos": false, "label": true}
 {"kata": "อรัญฯ", "frek": 999999, "pos": false, "label": false}
 {"kata": "อรณ-", "frek": 999999, "pos": false, "label": false}
-{"kata": "อรัณยวาสี", "frek": 999999, "pos": true, "label": false}
+{"kata": "อรัณยวาสี", "frek": 999999, "pos": true, "label": true}
 {"kata": "อรุณรุ่ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "อรุณราชวราราม", "frek": 999999, "pos": false, "label": false}
 {"kata": "อรุณสวัสดิ์", "frek": 999999, "pos": true, "label": false}
@@ -108121,7 +108121,7 @@
 {"kata": "อะเมซอน", "frek": 999999, "pos": false, "label": false}
 {"kata": "อะเมดิโอ โมดิลยานิ", "frek": 999999, "pos": true, "label": false}
 {"kata": "อะเมทิสต์", "frek": 999999, "pos": true, "label": false}
-{"kata": "อะเมริกา", "frek": 999999, "pos": false, "label": false}
+{"kata": "อะเมริกา", "frek": 999999, "pos": false, "label": true}
 {"kata": "อะเมริกาโน", "frek": 999999, "pos": false, "label": false}
 {"kata": "อะเมริเซียม", "frek": 999999, "pos": true, "label": false}
 {"kata": "อะเล็กซานเดรีย", "frek": 999999, "pos": false, "label": true}
@@ -108984,7 +108984,7 @@
 {"kata": "อ่าวมอนเทรีย์", "frek": 999999, "pos": true, "label": false}
 {"kata": "อ่าวมะตะบัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "อ่าวริกา", "frek": 999999, "pos": true, "label": false}
-{"kata": "อ่าวสยาม", "frek": 999999, "pos": true, "label": false}
+{"kata": "อ่าวสยาม", "frek": 999999, "pos": true, "label": true}
 {"kata": "อ่าวสุเอซ", "frek": 999999, "pos": true, "label": false}
 {"kata": "อ่าวอันตัลยา", "frek": 999999, "pos": true, "label": false}
 {"kata": "อ่าวอลาสกา", "frek": 999999, "pos": true, "label": false}
@@ -109201,7 +109201,7 @@
 {"kata": "อาเซ็ม", "frek": 999999, "pos": false, "label": false}
 {"kata": "อาเซียนดา", "frek": 999999, "pos": true, "label": false}
 {"kata": "อาเซอร์วูลัส", "frek": 999999, "pos": true, "label": false}
-{"kata": "อาเซอร์ไบจัน", "frek": 999999, "pos": false, "label": false}
+{"kata": "อาเซอร์ไบจัน", "frek": 999999, "pos": false, "label": true}
 {"kata": "อาเด๊ะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "อาเทศ", "frek": 999999, "pos": true, "label": false}
 {"kata": "อาเทสนา", "frek": 999999, "pos": false, "label": false}
@@ -109406,7 +109406,7 @@
 {"kata": "อุโมงค์เหมืองแร่", "frek": 999999, "pos": true, "label": false}
 {"kata": "อุโมงค์แนวระดับ", "frek": 999999, "pos": true, "label": false}
 {"kata": "อุโมงค์ใต้ดิน", "frek": 999999, "pos": true, "label": false}
-{"kata": "อโยธยา", "frek": 999999, "pos": false, "label": false}
+{"kata": "อโยธยา", "frek": 999999, "pos": false, "label": true}
 {"kata": "อโรคยา", "frek": 999999, "pos": false, "label": false}
 {"kata": "อีโรจีเนียสโซน", "frek": 999999, "pos": true, "label": false}
 {"kata": "อีโรติก", "frek": 999999, "pos": false, "label": false}
@@ -111008,7 +111008,7 @@
 {"kata": "เคซีย์ สเตนเกล", "frek": 999999, "pos": true, "label": false}
 {"kata": "เคซิล แฟรงค์ โพเวลล์", "frek": 999999, "pos": true, "label": false}
 {"kata": "เคณฑะ", "frek": 999999, "pos": false, "label": false}
-{"kata": "เคดาห์", "frek": 999999, "pos": false, "label": false}
+{"kata": "เคดาห์", "frek": 999999, "pos": false, "label": true}
 {"kata": "เคดเจอรี", "frek": 999999, "pos": true, "label": false}
 {"kata": "เค็ตชัป", "frek": 999999, "pos": true, "label": false}
 {"kata": "เคตามีน", "frek": 999999, "pos": true, "label": false}
@@ -112024,7 +112024,7 @@
 {"kata": "เคเปรา", "frek": 999999, "pos": true, "label": false}
 {"kata": "เคเรชั่น", "frek": 999999, "pos": true, "label": false}
 {"kata": "เคเรนสกี", "frek": 999999, "pos": true, "label": false}
-{"kata": "เคเรส", "frek": 999999, "pos": false, "label": false}
+{"kata": "เคเรส", "frek": 999999, "pos": false, "label": true}
 {"kata": "เคเอฟซี", "frek": 999999, "pos": false, "label": false}
 {"kata": "เคโม", "frek": 999999, "pos": false, "label": false}
 {"kata": "เฆมี", "frek": 999999, "pos": false, "label": false}
@@ -112553,7 +112553,7 @@
 {"kata": "เจ้าป่า", "frek": 999999, "pos": true, "label": false}
 {"kata": "เจ้าผู้ครองนคร", "frek": 999999, "pos": false, "label": false}
 {"kata": "เจ้าผู้ครองเมือง", "frek": 999999, "pos": false, "label": false}
-{"kata": "เจ้าพญา", "frek": 999999, "pos": true, "label": false}
+{"kata": "เจ้าพญา", "frek": 999999, "pos": true, "label": true}
 {"kata": "เจ้าพนักงานทันตสาธารณสุข", "frek": 999999, "pos": true, "label": false}
 {"kata": "เจ้าพนักงานภูษามาลา", "frek": 999999, "pos": false, "label": false}
 {"kata": "เจ้าพนักงานยึดทรัพย์สิน", "frek": 999999, "pos": true, "label": false}
@@ -112561,9 +112561,9 @@
 {"kata": "เจ้าพนักงานศาล", "frek": 999999, "pos": true, "label": false}
 {"kata": "เจ้าพนักงานสนมพลเรือน", "frek": 999999, "pos": false, "label": false}
 {"kata": "เจ้าพนักงานอัศวรักษ์", "frek": 999999, "pos": true, "label": false}
-{"kata": "เจ้าพรญา", "frek": 999999, "pos": false, "label": false}
+{"kata": "เจ้าพรญา", "frek": 999999, "pos": false, "label": true}
 {"kata": "เจ้าพระคุณ", "frek": 999999, "pos": false, "label": false}
-{"kata": "เจ้าพระญา", "frek": 999999, "pos": false, "label": false}
+{"kata": "เจ้าพระญา", "frek": 999999, "pos": false, "label": true}
 {"kata": "เจ้าพระยาทิพากรวงศ์มหาโกษาธิบดี", "frek": 999999, "pos": false, "label": false}
 {"kata": "เจ้าพระยาปาร์ค", "frek": 999999, "pos": false, "label": false}
 {"kata": "เจ้าพระเดชนายพระคุณ", "frek": 999999, "pos": false, "label": false}
@@ -113541,7 +113541,7 @@
 {"kata": "เซอร์ไกย์ เพวโลวิช ดิอะกิเลฟ", "frek": 999999, "pos": true, "label": false}
 {"kata": "เซอร์ไอแซค นิวตัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "เซอร์ไอแซ็ค พิตแมน", "frek": 999999, "pos": true, "label": false}
-{"kata": "เซอูล", "frek": 999999, "pos": false, "label": false}
+{"kata": "เซอูล", "frek": 999999, "pos": false, "label": true}
 {"kata": "เซอวาริกซ์", "frek": 999999, "pos": false, "label": false}
 {"kata": "เซอะซะ", "frek": 999999, "pos": false, "label": false}
 {"kata": "เซอเรน โอบึย เคียร์เคอกอร์", "frek": 999999, "pos": true, "label": false}
@@ -114294,7 +114294,7 @@
 {"kata": "เตอร์กิชดีไลต์", "frek": 999999, "pos": true, "label": false}
 {"kata": "เตอร์กิสถาน", "frek": 999999, "pos": true, "label": false}
 {"kata": "เตอร์เติลโดฟ", "frek": 999999, "pos": true, "label": false}
-{"kata": "เตอเก", "frek": 999999, "pos": false, "label": false}
+{"kata": "เตอเก", "frek": 999999, "pos": false, "label": true}
 {"kata": "เตะกลางอากาศ", "frek": 999999, "pos": true, "label": false}
 {"kata": "เตะขึ้น", "frek": 999999, "pos": true, "label": false}
 {"kata": "เต๊ะจุ๊ย", "frek": 999999, "pos": false, "label": false}
@@ -116417,7 +116417,7 @@
 {"kata": "เปียโนที่เล่นได้เอง", "frek": 999999, "pos": true, "label": false}
 {"kata": "เปียโนอัตโนมัติ", "frek": 999999, "pos": true, "label": false}
 {"kata": "เปียโนโซนาตา", "frek": 999999, "pos": true, "label": false}
-{"kata": "เปรัก", "frek": 999999, "pos": false, "label": false}
+{"kata": "เปรัก", "frek": 999999, "pos": false, "label": true}
 {"kata": "เปร็ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "เปรญา", "frek": 999999, "pos": false, "label": false}
 {"kata": "เปรต-", "frek": 999999, "pos": false, "label": false}
@@ -116444,7 +116444,7 @@
 {"kata": "เปรื้อย", "frek": 999999, "pos": false, "label": false}
 {"kata": "เปรอะเปื้อน", "frek": 999999, "pos": true, "label": false}
 {"kata": "เประ", "frek": 999999, "pos": false, "label": true}
-{"kata": "เประก์", "frek": 999999, "pos": false, "label": false}
+{"kata": "เประก์", "frek": 999999, "pos": false, "label": true}
 {"kata": "เปราะบาง", "frek": 999999, "pos": false, "label": false}
 {"kata": "เปราะแประ", "frek": 999999, "pos": false, "label": false}
 {"kata": "เปล่งประกาย", "frek": 999999, "pos": true, "label": false}
@@ -116809,7 +116809,7 @@
 {"kata": "เพชรตัดเพชร", "frek": 999999, "pos": true, "label": false}
 {"kata": "เพชรน้ำค้าง", "frek": 999999, "pos": false, "label": false}
 {"kata": "เพชรน้ำเอก", "frek": 999999, "pos": false, "label": false}
-{"kata": "เพชรบูรีย", "frek": 999999, "pos": false, "label": false}
+{"kata": "เพชรบูรีย", "frek": 999999, "pos": false, "label": true}
 {"kata": "เพชรพลอย", "frek": 999999, "pos": false, "label": false}
 {"kata": "เพชรรัตนการุณ", "frek": 999999, "pos": false, "label": false}
 {"kata": "เพชรร้าว", "frek": 999999, "pos": false, "label": false}
@@ -117495,7 +117495,7 @@
 {"kata": "เมดูซา", "frek": 999999, "pos": true, "label": false}
 {"kata": "เม็ดดิซิน", "frek": 999999, "pos": false, "label": false}
 {"kata": "เม็ดทราย", "frek": 999999, "pos": false, "label": false}
-{"kata": "เมดัน", "frek": 999999, "pos": false, "label": false}
+{"kata": "เมดัน", "frek": 999999, "pos": false, "label": true}
 {"kata": "เมดีนา", "frek": 999999, "pos": false, "label": false}
 {"kata": "เม็ดน้ำค้าง", "frek": 999999, "pos": false, "label": false}
 {"kata": "เม็ดบัว", "frek": 999999, "pos": true, "label": false}
@@ -117698,18 +117698,18 @@
 {"kata": "เมลไคต์", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมษบาล", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมษปิศาจ", "frek": 999999, "pos": true, "label": false}
-{"kata": "เมษา", "frek": 999999, "pos": true, "label": false}
+{"kata": "เมษา", "frek": 999999, "pos": true, "label": true}
 {"kata": "เมษาหน้าโง่", "frek": 999999, "pos": false, "label": false}
-{"kata": "เมษาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "เมษาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "เมสคอล", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมสคาลีน", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมสซาจูเซตต์", "frek": 999999, "pos": false, "label": false}
 {"kata": "เมสตรานอล", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมสัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมสสิยาห์", "frek": 999999, "pos": true, "label": false}
-{"kata": "เมสา", "frek": 999999, "pos": false, "label": false}
-{"kata": "เมสายน", "frek": 999999, "pos": false, "label": false}
-{"kata": "เมสาฯ", "frek": 999999, "pos": false, "label": false}
+{"kata": "เมสา", "frek": 999999, "pos": false, "label": true}
+{"kata": "เมสายน", "frek": 999999, "pos": false, "label": true}
+{"kata": "เมสาฯ", "frek": 999999, "pos": false, "label": true}
 {"kata": "เมสเซนเจอร์อาร์เอ็นเอ", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมสเตอร์ เอกฮาร์ต", "frek": 999999, "pos": true, "label": false}
 {"kata": "เมสเนอร์", "frek": 999999, "pos": true, "label": false}
@@ -119136,7 +119136,7 @@
 {"kata": "เยอร์ซิน", "frek": 999999, "pos": true, "label": false}
 {"kata": "เยอร์ซิเนียเพสติส", "frek": 999999, "pos": true, "label": false}
 {"kata": "เยอร์บีร่า", "frek": 999999, "pos": false, "label": false}
-{"kata": "เยอรมันตะวันตก", "frek": 999999, "pos": true, "label": false}
+{"kata": "เยอรมันตะวันตก", "frek": 999999, "pos": true, "label": true}
 {"kata": "เยอรมันตะวันอก", "frek": 999999, "pos": true, "label": false}
 {"kata": "เยอรมันเชฟเฟิร์ด", "frek": 999999, "pos": false, "label": false}
 {"kata": "เยื่อลาเมลลา", "frek": 999999, "pos": true, "label": false}
@@ -119557,7 +119557,7 @@
 {"kata": "เรือนทรงมลิลา", "frek": 999999, "pos": false, "label": false}
 {"kata": "เรือนปั้นหยา", "frek": 999999, "pos": false, "label": false}
 {"kata": "เรือนฝาขัดแตะ", "frek": 999999, "pos": false, "label": false}
-{"kata": "เรอูนียง", "frek": 999999, "pos": false, "label": false}
+{"kata": "เรอูนียง", "frek": 999999, "pos": false, "label": true}
 {"kata": "เรือนรับรอง", "frek": 999999, "pos": false, "label": false}
 {"kata": "เรอนัวร์", "frek": 999999, "pos": true, "label": false}
 {"kata": "เรือนหลวง", "frek": 999999, "pos": false, "label": false}
@@ -120514,8 +120514,8 @@
 {"kata": "เวมัติก-", "frek": 999999, "pos": false, "label": false}
 {"kata": "เวมบลีย์", "frek": 999999, "pos": true, "label": false}
 {"kata": "เวมาติก", "frek": 999999, "pos": false, "label": false}
-{"kata": "เวียงจัน", "frek": 999999, "pos": false, "label": false}
-{"kata": "เวียงจันท์", "frek": 999999, "pos": false, "label": false}
+{"kata": "เวียงจัน", "frek": 999999, "pos": false, "label": true}
+{"kata": "เวียงจันท์", "frek": 999999, "pos": false, "label": true}
 {"kata": "เวียงจันทน์", "frek": 999999, "pos": false, "label": true}
 {"kata": "เวียงวัง", "frek": 999999, "pos": false, "label": false}
 {"kata": "เวียงสา", "frek": 999999, "pos": false, "label": false}
@@ -120558,7 +120558,7 @@
 {"kata": "เวิร์ม", "frek": 999999, "pos": false, "label": false}
 {"kata": "เวรมณี", "frek": 999999, "pos": true, "label": false}
 {"kata": "เวรัมพวาต", "frek": 999999, "pos": false, "label": true}
-{"kata": "เวรัมพะ", "frek": 999999, "pos": false, "label": false}
+{"kata": "เวรัมพะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "เวรัมภ", "frek": 999999, "pos": false, "label": true}
 {"kata": "เวรัมภวาต", "frek": 999999, "pos": false, "label": true}
 {"kata": "เวรัมภะ", "frek": 999999, "pos": false, "label": true}
@@ -121095,7 +121095,7 @@
 {"kata": "เสบียงอาหาร", "frek": 999999, "pos": true, "label": false}
 {"kata": "เสบียงอาหารในครัวเรือน", "frek": 999999, "pos": true, "label": false}
 {"kata": "เสป็ค", "frek": 999999, "pos": false, "label": false}
-{"kata": "เสปน", "frek": 999999, "pos": false, "label": false}
+{"kata": "เสปน", "frek": 999999, "pos": false, "label": true}
 {"kata": "เสพกาม", "frek": 999999, "pos": true, "label": false}
 {"kata": "เสพติด", "frek": 999999, "pos": false, "label": false}
 {"kata": "เสพประเวณี", "frek": 999999, "pos": false, "label": false}
@@ -123749,7 +123749,7 @@
 {"kata": "แขนเสื้อ", "frek": 999999, "pos": true, "label": false}
 {"kata": "แขนโยก", "frek": 999999, "pos": true, "label": false}
 {"kata": "แขม็บ ๆ", "frek": 999999, "pos": false, "label": false}
-{"kata": "แขมร์", "frek": 999999, "pos": false, "label": false}
+{"kata": "แขมร์", "frek": 999999, "pos": false, "label": true}
 {"kata": "แขม่วท้อง", "frek": 999999, "pos": false, "label": false}
 {"kata": "แขย็ก", "frek": 999999, "pos": false, "label": false}
 {"kata": "แขย็ก ๆ", "frek": 999999, "pos": false, "label": false}
@@ -124036,7 +124036,7 @@
 {"kata": "แคแล", "frek": 999999, "pos": false, "label": false}
 {"kata": "แฅ่ง", "frek": 999999, "pos": true, "label": false}
 {"kata": "แฅน", "frek": 999999, "pos": true, "label": false}
-{"kata": "แฅว", "frek": 999999, "pos": true, "label": false}
+{"kata": "แฅว", "frek": 999999, "pos": true, "label": true}
 {"kata": "แง ๆ", "frek": 999999, "pos": false, "label": false}
 {"kata": "แง่กระดูก", "frek": 999999, "pos": true, "label": false}
 {"kata": "แง่คิด", "frek": 999999, "pos": false, "label": false}
@@ -125860,7 +125860,7 @@
 {"kata": "แม่น้ําแยงซีเกียง", "frek": 999999, "pos": true, "label": false}
 {"kata": "แม่น้ําแห่งความลืม", "frek": 999999, "pos": true, "label": false}
 {"kata": "แม่น้ําแองการา", "frek": 999999, "pos": true, "label": false}
-{"kata": "แม่น้ำแอมะซอน", "frek": 999999, "pos": false, "label": false}
+{"kata": "แม่น้ำแอมะซอน", "frek": 999999, "pos": false, "label": true}
 {"kata": "แม่น้ําแอละแบมา", "frek": 999999, "pos": true, "label": false}
 {"kata": "แม่น้ําโขง", "frek": 999999, "pos": true, "label": true}
 {"kata": "แม่น้ําโคซิตัส", "frek": 999999, "pos": true, "label": false}
@@ -127142,7 +127142,7 @@
 {"kata": "แอพพลิเคชั่น", "frek": 999999, "pos": true, "label": false}
 {"kata": "แอพริคอต", "frek": 999999, "pos": true, "label": false}
 {"kata": "แอพริคอทแห้ง", "frek": 999999, "pos": true, "label": false}
-{"kata": "แอพรุ้ง", "frek": 999999, "pos": false, "label": false}
+{"kata": "แอพรุ้ง", "frek": 999999, "pos": false, "label": true}
 {"kata": "แอพเพียนเวย์", "frek": 999999, "pos": true, "label": false}
 {"kata": "แอพเพริท", "frek": 999999, "pos": false, "label": false}
 {"kata": "แอพเพอริทิฟ", "frek": 999999, "pos": true, "label": false}
@@ -127576,7 +127576,7 @@
 {"kata": "โค้ชเบสบอล", "frek": 999999, "pos": true, "label": false}
 {"kata": "โคซีบู", "frek": 999999, "pos": true, "label": false}
 {"kata": "โคซิโม เดอ เมดิคี", "frek": 999999, "pos": true, "label": false}
-{"kata": "โคดม", "frek": 999999, "pos": false, "label": false}
+{"kata": "โคดม", "frek": 999999, "pos": false, "label": true}
 {"kata": "โค้ดลับ", "frek": 999999, "pos": false, "label": false}
 {"kata": "โคดอน", "frek": 999999, "pos": true, "label": false}
 {"kata": "โคตม", "frek": 999999, "pos": false, "label": true}
@@ -127663,7 +127663,7 @@
 {"kata": "โครงการแมนฮัตตัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "โครงการในพระบรมราชานุเคราะห์", "frek": 999999, "pos": false, "label": false}
 {"kata": "โครงข่าย", "frek": 999999, "pos": false, "label": false}
-{"kata": "โครงข่ายประสาท", "frek": 999999, "pos": true, "label": false}
+{"kata": "โครงข่ายประสาท", "frek": 999999, "pos": true, "label": true}
 {"kata": "โครงค้ํา", "frek": 999999, "pos": true, "label": false}
 {"kata": "โครงงาน", "frek": 999999, "pos": true, "label": false}
 {"kata": "โครงตารางรูปพัด", "frek": 999999, "pos": true, "label": false}
@@ -128465,9 +128465,9 @@
 {"kata": "โตรกไตร", "frek": 999999, "pos": false, "label": false}
 {"kata": "โต้รุ่ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "โตรอนโต", "frek": 999999, "pos": false, "label": false}
-{"kata": "โต้ระกี่", "frek": 999999, "pos": false, "label": false}
+{"kata": "โต้ระกี่", "frek": 999999, "pos": false, "label": true}
 {"kata": "โตราห์", "frek": 999999, "pos": true, "label": false}
-{"kata": "โตรเก", "frek": 999999, "pos": false, "label": false}
+{"kata": "โตรเก", "frek": 999999, "pos": false, "label": true}
 {"kata": "โตลูอิกแอซิด", "frek": 999999, "pos": true, "label": false}
 {"kata": "โต่วต๋ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "โต้หลง", "frek": 999999, "pos": false, "label": false}
@@ -128534,7 +128534,7 @@
 {"kata": "โถปัสสาวะ", "frek": 999999, "pos": true, "label": false}
 {"kata": "โถมนาการ", "frek": 999999, "pos": false, "label": false}
 {"kata": "โถวหยุย", "frek": 999999, "pos": false, "label": false}
-{"kata": "โถะ", "frek": 999999, "pos": false, "label": false}
+{"kata": "โถะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "โถเครื่องแป้ง", "frek": 999999, "pos": false, "label": false}
 {"kata": "โทกเทก", "frek": 999999, "pos": false, "label": false}
 {"kata": "โทคาแมค", "frek": 999999, "pos": true, "label": false}
@@ -128873,7 +128873,7 @@
 {"kata": "โปรดฯ", "frek": 999999, "pos": false, "label": false}
 {"kata": "โปรดเกล้าฯ", "frek": 999999, "pos": true, "label": false}
 {"kata": "โปรดเกล้าโปรดกระหม่อม", "frek": 999999, "pos": true, "label": false}
-{"kata": "โปรดุเกส", "frek": 999999, "pos": false, "label": false}
+{"kata": "โปรดุเกส", "frek": 999999, "pos": false, "label": true}
 {"kata": "โปรตีนจากข้าวสาลี", "frek": 999999, "pos": true, "label": false}
 {"kata": "โปรตีนจากข้าวโพด", "frek": 999999, "pos": true, "label": false}
 {"kata": "โปรตีนซี -รีแอกทีฟ", "frek": 999999, "pos": true, "label": false}
@@ -130320,7 +130320,7 @@
 {"kata": "โสมอเมริกัน", "frek": 999999, "pos": true, "label": false}
 {"kata": "โสมาภาพัฒนา", "frek": 999999, "pos": false, "label": false}
 {"kata": "โสมแดง", "frek": 999999, "pos": true, "label": true}
-{"kata": "โสร", "frek": 999999, "pos": false, "label": false}
+{"kata": "โสร", "frek": 999999, "pos": false, "label": true}
 {"kata": "โสร่งแขก", "frek": 999999, "pos": false, "label": false}
 {"kata": "โสรจ", "frek": 999999, "pos": false, "label": false}
 {"kata": "โสรตะ", "frek": 999999, "pos": false, "label": false}
@@ -130403,7 +130403,7 @@
 {"kata": "โอซิป เอมิเลวิช แมนเดลสตัม", "frek": 999999, "pos": true, "label": false}
 {"kata": "โอซิป แมนเดลสตัม", "frek": 999999, "pos": true, "label": false}
 {"kata": "โอซิริส", "frek": 999999, "pos": true, "label": false}
-{"kata": "โอซะกะ", "frek": 999999, "pos": false, "label": false}
+{"kata": "โอซะกะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "โอซากะ", "frek": 999999, "pos": false, "label": true}
 {"kata": "โอซาก้า", "frek": 999999, "pos": false, "label": true}
 {"kata": "โอซาว่า", "frek": 999999, "pos": true, "label": false}
@@ -131761,8 +131761,8 @@
 {"kata": "ไชน่า", "frek": 999999, "pos": false, "label": false}
 {"kata": "ไชน่าทาวน์", "frek": 999999, "pos": false, "label": false}
 {"kata": "ไชย-", "frek": 999999, "pos": false, "label": false}
-{"kata": "ไชยนาท", "frek": 999999, "pos": false, "label": false}
-{"kata": "ไชยภูมิ", "frek": 999999, "pos": false, "label": false}
+{"kata": "ไชยนาท", "frek": 999999, "pos": false, "label": true}
+{"kata": "ไชยภูมิ", "frek": 999999, "pos": false, "label": true}
 {"kata": "ไชยานุชิต", "frek": 999999, "pos": false, "label": false}
 {"kata": "ไชยเภท", "frek": 999999, "pos": false, "label": false}
 {"kata": "ไชเท้า", "frek": 999999, "pos": true, "label": false}
@@ -133730,7 +133730,7 @@
 {"kata": "ไหลซึม", "frek": 999999, "pos": true, "label": false}
 {"kata": "ไหลซึมออก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ไหลตามทางส่งน้ํา", "frek": 999999, "pos": true, "label": false}
-{"kata": "ไหลตาย", "frek": 999999, "pos": true, "label": false}
+{"kata": "ไหลตาย", "frek": 999999, "pos": true, "label": true}
 {"kata": "ไหลทะลัก", "frek": 999999, "pos": true, "label": false}
 {"kata": "ไหลนอง", "frek": 999999, "pos": true, "label": false}
 {"kata": "ไหลน้ำ", "frek": 999999, "pos": false, "label": false}

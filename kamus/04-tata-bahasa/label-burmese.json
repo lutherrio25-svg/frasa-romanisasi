@@ -1,7 +1,17 @@
 {
  "aturan": {
   "jenis": "nama/toponim/merek = JANGAN diterjemahkan (cukup romanisasi)",
-  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12"
+  "sumber_tambahan": "gloss Wiktionary (kaikki) 2026-12-12",
+  "label_tambahan_2026-12-17": {
+   "sumber": [
+    "laboratorium/korpus-paralel/my.jsonl + kamus/02-kalimat/burmese.md",
+    "laboratorium/sumber/kamus-luar/wiktionary-stardict-my-en.txt",
+    "kamus/03-arti-dan-bukti/mesin/padanan-kandidat-burmese-*.jsonl"
+   ],
+   "builder": "laboratorium/bangun/bangun_label_tambahan.py",
+   "tambahan": 0,
+   "kandidat_total": 0
+  }
  },
  "jumlah_token_bank": 0,
  "nama": [
@@ -848,7 +858,20 @@
   "ဧရာဝတီ",
   "ဩစတြီးယား",
   "ဩစတြေးလျ",
-  "ဩရိဿ"
+  "ဩရိဿ",
+  "ချားလ်စ်",
+  "ဆီးဂိမ်း",
+  "ထောက်ကြန့်",
+  "ပန်းယ",
+  "ဖောက်ကြံ့",
+  "ဗဟန်း",
+  "မဟမ္မဒ်",
+  "မုဟာမ္မဒ်",
+  "မောဟမ္မဒ်",
+  "မောဟမ္မာဒ်",
+  "မြင့်မိုရ်",
+  "ယောက်",
+  "ၐြီ"
  ],
  "toponim": [
   "ကင်ညာ",
@@ -1319,7 +1342,23 @@
   "ဦလန်ဘာတာ",
   "ဧရာဝတီ",
   "ဩစတြီးယား",
-  "ဩစတြေးလျ"
+  "ဩစတြေးလျ",
+  "ကယ်လီဖိုးနီးယား",
+  "ထီးလင်း",
+  "ပလိပ်",
+  "ပေါက်",
+  "ပဲကူး",
+  "ဖားကန့်",
+  "ဗဂိုး",
+  "ဗန်ကောက်",
+  "ဗမာ့",
+  "မင်းပြား",
+  "မြန်မာ့",
+  "မြမ္မာ",
+  "မြံမာ",
+  "လပွတ္တာ",
+  "ဝမ်းတွင်း",
+  "ဟလင်း"
  ],
  "kata+nama": [],
  "kata+toponim": [],
