@@ -1,6 +1,6 @@
 # 07-terverifikasi — ARTI TERVERIFIKASI [KUNCI JAWABAN]
 
-> **JUMLAH: 151531 baris** [dihitung dari disk 2026-12-15].
+> **JUMLAH: 727070 baris** [dihitung dari disk 2026-12-16].
 
 | Sifat | Keterangan |
 |---|---|
@@ -12,3 +12,7 @@
 ## Impor DK 2026-12-15
 
 +7.480 baris dari `D:/KAMUS .../hasil-kurasi/kurasi_verif_*.json` [19.869 entri · hanya `benar=true` · makna tunggal · 6 ganda-sense dibuang · 5.035 dobel [nkey] sudah ada di 07 dibuang · 8 dobel internal dibuang] · 34 baris id `—` → arti nyata [OVERRIDE].
+
+## Gelombang J 2026-12-16
+
++575.539 baris dari pool kandidat BER-GLOSA [padanan-kandidat-*.jsonl kolom `glosa` · review-pengetahuan/*.txt kolom `glosa=` · pool_draft.json sisa] · aturan ketat: Arti = GLOSA [bukan kolom kand] · makna tunggal [glosa `;` = skip] · infleksi = skip · ragu = skip [SALAH-JANGAN-PROMOSI + _rej.json] · rom = romanisasi_baris · frek = inventaris 05 · builder idempoten `laboratorium/bangun/bangun_kurasi_gelombang_j.py`.
