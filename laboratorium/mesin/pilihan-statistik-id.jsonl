@@ -250,3 +250,7 @@
 {"kata": "wanita", "pilihan": ["wanita"]}
 {"kata": "ya", "pilihan": ["iya"]}
 {"kata": "yang", "pilihan": ["yang"]}
+{"kata": "ada", "pilihan": ["tinggi", "ada", "di", "tidak"]}
+{"kata": "banyak", "pilihan": ["gedung", "banyak", "tinggi", "kota"]}
+{"kata": "dua", "pilihan": ["dua"]}
+{"kata": "kita", "pilihan": ["yang"]}

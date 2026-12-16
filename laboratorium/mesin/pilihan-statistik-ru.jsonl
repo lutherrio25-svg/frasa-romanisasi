@@ -7566,3 +7566,755 @@
 {"kata": "ящики", "pilihan": ["kotak", "ini"]}
 {"kata": "ёко", "pilihan": ["yoko"]}
 {"kata": "ёхн", "pilihan": ["yokhen"]}
+{"kata": "java", "pilihan": ["java", "c", "dan"]}
+{"kata": "августе", "pilihan": ["agustus", "bulan", "pada", "pergi"]}
+{"kata": "адрес", "pilihan": ["alamatnya", "alamatmu", "alamat", "memberinya"]}
+{"kata": "апреле", "pilihan": ["ajaran", "april", "dimulai", "bulan"]}
+{"kata": "арестован", "pilihan": ["ditangkap"]}
+{"kata": "бабушка", "pilihan": ["neneknya", "nenekku", "dibesarkan", "oleh"]}
+{"kata": "бабушку", "pilihan": ["nenek"]}
+{"kata": "бегает", "pilihan": ["joging", "berlari", "bill", "cepat"]}
+{"kata": "без", "pilihan": ["tanpanya", "tanpamu", "tanpa", "seperempat"]}
+{"kata": "беспокоиться", "pilihan": ["kuatir", "khawatir", "perlu", "tidak"]}
+{"kata": "благоразумнее", "pilihan": ["rasional", "lebih", "kau"]}
+{"kata": "боимся", "pilihan": ["takut"]}
+{"kata": "болезнь", "pilihan": ["tidak"]}
+{"kata": "боль", "pilihan": ["menyakitimu", "bermaksud", "rasa", "sakit"]}
+{"kata": "больше", "pilihan": ["mengunjungimu", "menahannya", "membicarakannya", "bertepi"]}
+{"kata": "большие", "pilihan": ["besar"]}
+{"kata": "брат", "pilihan": ["abangku", "saudaraku", "saudaramu", "kakak"]}
+{"kata": "брата", "pilihan": ["saudara", "lakimu", "saudaramu", "adik"]}
+{"kata": "британии", "pilihan": ["inggris", "pernah", "ke"]}
+{"kata": "будете", "pilihan": ["minum", "jika", "kalau", "mati"]}
+{"kata": "будешь", "pilihan": ["menyangka", "lo", "santa", "nggak"]}
+{"kata": "будьте", "pilihan": ["pesimis", "janganlah", "jadilah", "hati"]}
+{"kata": "бы", "pilihan": ["periuk", "belanga", "menunjukkanku", "akankah"]}
+{"kata": "бывает", "pilihan": ["pernah", "dia", "tidak"]}
+{"kata": "был", "pilihan": ["jawabanya", "ditandatangani", "dijatuhi", "hukuman"]}
+{"kata": "была", "pilihan": ["ditutup", "bisu", "airnya", "tuli"]}
+{"kata": "были", "pilihan": ["sedingin", "maksudmu", "tangannya", "uangnya"]}
+{"kata": "было", "pilihan": ["mempersiapkan", "pidatonya", "menyiapkan", "hadir"]}
+{"kata": "быть", "pilihan": ["setenang", "rasional", "berpenampilan", "berhati"]}
+{"kata": "вам", "pilihan": ["sebisaku", "memintaku", "kubantu", "kemampuanku"]}
+{"kata": "вас", "pilihan": ["menemukanmu", "area", "gambarmu", "tentangmu"]}
+{"kata": "ваш", "pilihan": ["paspor", "ukuranmu", "sepedamu", "inggrismu"]}
+{"kata": "ваша", "pilihan": ["kritis", "bantuanmu", "ibumu", "tim"]}
+{"kata": "ваше", "pilihan": ["terkabul", "harapanmu", "bersulang", "tawaran"]}
+{"kata": "вашего", "pilihan": ["lakimu", "nama", "laki", "siapa"]}
+{"kata": "вашей", "pilihan": ["kamarmu", "lakukan", "anda", "di"]}
+{"kata": "ваши", "pilihan": ["tuamu", "kesini", "milikmu", "sim"]}
+{"kata": "вашим", "pilihan": ["ponselmu", "toiletnya", "ponsel", "pendapat"]}
+{"kata": "вашу", "pilihan": ["perempuanmu", "mobilmu", "ibumu", "meminjam"]}
+{"kata": "вдвое", "pilihan": ["lipat", "kali", "dua"]}
+{"kata": "вдохновил", "pilihan": ["tom"]}
+{"kata": "ведь", "pilihan": ["kesana", "memperbaikinya", "kan", "dulu"]}
+{"kata": "вероятно", "pilihan": ["kemungkinan", "rupanya", "turun", "mungkin"]}
+{"kata": "веселиться", "pilihan": ["bersenang", "senang"]}
+{"kata": "вести", "pilihan": ["lo", "santa", "mengemudi", "nggak"]}
+{"kata": "весь", "pilihan": ["seharian", "penuh", "sepanjang", "sehari"]}
+{"kata": "вещи", "pilihan": ["mengepaknya", "barangmu", "barang", "selesai"]}
+{"kata": "вещь", "pilihan": ["hal", "satu", "yang", "ini"]}
+{"kata": "вздор", "pilihan": ["ini"]}
+{"kata": "вздумается", "pilihan": ["pun", "pergi"]}
+{"kata": "взял", "pilihan": ["mengambilnya", "payungmu", "libur", "membawa"]}
+{"kata": "взять", "pilihan": ["menyewa", "punyaku", "harusnya", "pinjam"]}
+{"kata": "вид", "pilihan": ["pemandangan", "olah", "berlaku", "seolah"]}
+{"kata": "видеть", "pilihan": ["isinya", "gelap", "tas", "agar"]}
+{"kata": "видит", "pilihan": ["berlaku", "seolah", "olah", "kacamata"]}
+{"kata": "видно", "pilihan": ["melihat", "mereka", "bisa", "kamu"]}
+{"kata": "викинги", "pilihan": ["viking", "columbus", "benua", "bangsa"]}
+{"kata": "винить", "pilihan": ["menyalahkan", "bisa", "yang", "tidak"]}
+{"kata": "виноват", "pilihan": ["kesalahanku", "salahku", "bersalah", "maaf"]}
+{"kata": "висит", "pilihan": ["menggantung", "kalender", "dinding", "di"]}
+{"kata": "влияние", "pilihan": ["memengaruhi"]}
+{"kata": "вместе", "pilihan": ["bersama", "puluh", "dan", "mary"]}
+{"kata": "внутри", "pilihan": ["isinya", "tas", "agar", "buka"]}
+{"kata": "во", "pilihan": ["tutupnya", "membangunkanmu", "membutuhkanku", "galaksi"]}
+{"kata": "волка", "pilihan": ["waspadalah", "berbulu", "serigala", "ayam"]}
+{"kata": "волнуют", "pilihan": ["peduli", "uang", "dengan", "tidak"]}
+{"kata": "волосы", "pilihan": ["sutra", "mewarnai", "rambutmu", "rambutnya"]}
+{"kata": "воля", "pilihan": ["jalan", "ada"]}
+{"kata": "вон", "pilihan": ["gedung", "putih", "sana", "bisakah"]}
+{"kata": "вообще", "pilihan": ["memahamimu", "roti", "sekali", "bicarakan"]}
+{"kata": "вопрос", "pilihan": ["mengajukan", "pertanyaanmu", "menjawab", "pertanyaannya"]}
+{"kata": "ворота", "pilihan": ["gerbang"]}
+{"kata": "восьмого", "pilihan": ["lewat", "tujuh", "pukul", "malam"]}
+{"kata": "впервые", "pilihan": ["kalinya", "pertama", "kali", "bertemu"]}
+{"kata": "время", "pilihan": ["waktumu", "menelponku", "mencurinya", "meminjamnya"]}
+{"kata": "всего", "pilihan": ["bersabarlah", "segalanya", "sukai", "paling"]}
+{"kata": "всем", "pilihan": ["peduli", "semuanya", "semua", "ada"]}
+{"kata": "всему", "pilihan": ["seluruh", "dunia", "di"]}
+{"kata": "всех", "pilihan": ["secepatnya", "kalianlah", "membunuh", "terbaik"]}
+{"kata": "встретила", "pilihan": ["bertemu", "aku"]}
+{"kata": "встречу", "pilihan": ["rapat"]}
+{"kata": "всё", "pilihan": ["seluruhnya", "memikirkanmu", "segala", "segalanya"]}
+{"kata": "вызывает", "pilihan": ["menyebabkan"]}
+{"kata": "выйдет", "pilihan": ["depan", "akan"]}
+{"kata": "выполнить", "pilihan": ["harus", "kau"]}
+{"kata": "высокий", "pilihan": ["setinggi", "tertinggi", "kakaknya", "ayahmu"]}
+{"kata": "выходил", "pilihan": ["keluar"]}
+{"kata": "вышла", "pilihan": ["cowo", "menikahi", "uangnya", "menikah"]}
+{"kata": "вышли", "pilihan": ["keluar", "mengapa", "pergi", "kamu"]}
+{"kata": "гавайях", "pilihan": ["hawaii", "kau", "ke"]}
+{"kata": "глаз", "pilihan": ["matanya", "buta", "mata", "saya"]}
+{"kata": "глазами", "pilihan": ["kantung", "bangku", "mataku", "tertutup"]}
+{"kata": "глубоко", "pilihan": ["dalam"]}
+{"kata": "говорил", "pilihan": ["konsernya", "mempercayai", "membosankan", "berkata"]}
+{"kata": "говорила", "pilihan": ["konsernya", "mempercayai", "membosankan", "berkata"]}
+{"kata": "говорили", "pilihan": ["membicarakan", "berbicara", "apa", "kamu"]}
+{"kata": "говорит", "pilihan": ["sebaik", "perancis", "berbahasa", "cina"]}
+{"kata": "говорите", "pilihan": ["sadar", "bicarakan", "berbahasa", "bicara"]}
+{"kata": "говорить", "pilihan": ["lanjut", "membicarakan", "berbicara", "pelan"]}
+{"kata": "говоришь", "pilihan": ["sadar", "bicarakan", "berbahasa", "bicara"]}
+{"kata": "говоря", "pilihan": ["itu", "tidak", "aku"]}
+{"kata": "говорят", "pilihan": ["viking", "columbus", "benua", "dikatakan"]}
+{"kata": "года", "pilihan": ["maret", "november", "berhitung", "januari"]}
+{"kata": "группа", "pilihan": ["golongan", "darah", "sangat", "adalah"]}
+{"kata": "грядеши", "pilihan": ["mau", "mana", "ke"]}
+{"kata": "давно", "pilihan": ["kesana", "dahulu", "sejak", "lama"]}
+{"kata": "дал", "pilihan": ["memberiku", "memberinya", "menepatinya", "alamatnya"]}
+{"kata": "дала", "pilihan": ["memberinya", "memberikan", "diminum", "teleponnya"]}
+{"kata": "дальше", "pilihan": ["ceritamu", "teruslah", "lanjutkan", "selanjutnya"]}
+{"kata": "даёт", "pilihan": ["segala", "memberikannya", "minta", "ia"]}
+{"kata": "двадцать", "pilihan": ["puluh", "berumur", "dua", "umur"]}
+{"kata": "движения", "pilihan": ["pengendara", "lintas", "peraturan", "lalu"]}
+{"kata": "двое", "pilihan": ["berdua", "menikah", "dua", "anak"]}
+{"kata": "двух", "pilihan": ["mil", "terletak", "dua", "satu"]}
+{"kata": "девочка", "pilihan": ["gadis", "kecil", "anak", "itu"]}
+{"kata": "девушка", "pilihan": ["tercantik", "pacarnya", "pacarku", "gadis"]}
+{"kata": "девяносто", "pilihan": ["sembilan", "puluh", "tahun", "tolong"]}
+{"kata": "дед", "pilihan": ["kakeknya", "lo", "santa", "kanker"]}
+{"kata": "дедушка", "pilihan": ["kakek", "kakeknya", "itu"]}
+{"kata": "делает", "pilihan": ["diluar", "ken", "dilakukan", "penasaran"]}
+{"kata": "делай", "pilihan": ["kerjakan", "sendiri", "lakukan", "yang"]}
+{"kata": "делайте", "pilihan": ["kerjakan", "lakukan", "apa", "yang"]}
+{"kata": "делал", "pilihan": ["kamarmu", "tanpamu", "kulakukan", "lakukan"]}
+{"kata": "делать", "pilihan": ["menentukan", "berdiskusi", "berbuat", "selanjutnya"]}
+{"kata": "деле", "pilihan": ["benarkah", "sebenarnya", "terjadi", "yang"]}
+{"kata": "дело", "pilihan": ["urusanmu", "tentu", "bukan", "masalah"]}
+{"kata": "десятого", "pilihan": ["sekarang"]}
+{"kata": "детстве", "pilihan": ["kecil", "saat", "masih", "aku"]}
+{"kata": "дешёвый", "pilihan": ["murah", "di", "yang"]}
+{"kata": "для", "pilihan": ["jangkauan", "area", "segar", "obatan"]}
+{"kata": "до", "pilihan": ["hitung", "berjarak", "banknya", "kutunggu"]}
+{"kata": "добры", "pilihan": ["anda", "saya"]}
+{"kata": "довольна", "pilihan": ["senang", "apa"]}
+{"kata": "довольно", "pilihan": ["agak", "aneh", "cukup", "sudah"]}
+{"kata": "домашнее", "pilihan": ["mengerjakan"]}
+{"kata": "дороге", "pilihan": ["jalanan", "lubang", "awas", "jalan"]}
+{"kata": "дорогие", "pilihan": ["mahal"]}
+{"kata": "доступ", "pilihan": ["akses"]}
+{"kata": "дочери", "pilihan": ["putrinya", "perempuannya", "menulis", "anak"]}
+{"kata": "друг", "pilihan": ["saling", "temanku", "temanmu", "bertahun"]}
+{"kata": "друга", "pilihan": ["saling", "bertahun", "kenal", "teman"]}
+{"kata": "другие", "pilihan": ["lain"]}
+{"kata": "другим", "pilihan": ["pendekatan", "meninjau", "sudut", "sisi"]}
+{"kata": "другой", "pilihan": ["lainnya", "berbeda", "lain", "pintu"]}
+{"kata": "другом", "pilihan": ["menyangka", "menganggapmu", "berpura", "temanku"]}
+{"kata": "другому", "pilihan": ["lain", "tom"]}
+{"kata": "дружить", "pilihan": ["menjadi", "ingin", "tidak"]}
+{"kata": "думает", "pilihan": ["segalanya", "berpikir", "pikir", "tahu"]}
+{"kata": "думаете", "pilihan": ["menurutmu", "pikirkan", "memikirkan", "pendapatmu"]}
+{"kata": "думаешь", "pilihan": ["sebodoh", "menurutmu", "pikirkan", "pendapatmu"]}
+{"kata": "думал", "pilihan": ["kukira", "berpikiran", "kira", "mengira"]}
+{"kata": "думали", "pilihan": ["kami", "kamu"]}
+{"kata": "дядя", "pilihan": ["pamanku", "paman", "meninggal", "ini"]}
+{"kata": "его", "pilihan": ["musiknya", "menepatinya", "mencontohnya", "memanggilnya"]}
+{"kata": "едва", "pilihan": ["hampir", "uang", "aku"]}
+{"kata": "едет", "pilihan": ["biarkan", "jika", "pergi", "ingin"]}
+{"kata": "единственная", "pilihan": ["satunya", "membantuku", "kamulah", "satu"]}
+{"kata": "единственный", "pilihan": ["satunya", "membantuku", "kamulah", "satu"]}
+{"kata": "еду", "pilihan": ["makanan", "cina", "eropa", "minggu"]}
+{"kata": "ее", "pilihan": ["tidak", "dia"]}
+{"kata": "ездил", "pilihan": ["liburan", "musim", "jalan", "panas"]}
+{"kata": "ездить", "pilihan": ["menunggang", "mengendarai", "dapatkah", "kuda"]}
+{"kata": "если", "pilihan": ["bila", "jika", "rasakan", "ragu"]}
+{"kata": "есть", "pilihan": ["atm", "kembar", "apotek", "penggemar"]}
+{"kata": "еще", "pilihan": ["bir", "menerima", "belum", "lagi"]}
+{"kata": "её", "pilihan": ["mintalah", "menuduhnya", "memeluknya", "wajahnya"]}
+{"kata": "жаль", "pilihan": ["bergabung", "andai", "sayang", "kasihan"]}
+{"kata": "ждали", "pilihan": ["stasiun", "tunggu", "menunggu", "siapa"]}
+{"kata": "жду", "pilihan": ["mengharapkan", "menyangka", "menunggunya", "menantikannya"]}
+{"kata": "же", "pilihan": ["secantik", "menulislah", "secepat", "persis"]}
+{"kata": "желаете", "pilihan": ["minum", "mau", "anda", "apa"]}
+{"kata": "жена", "pilihan": ["istriku", "rasakan", "istrimu", "istri"]}
+{"kata": "женился", "pilihan": ["menikah"]}
+{"kata": "жены", "pilihan": ["istri", "istrinya", "istriku", "tahun"]}
+{"kata": "жизни", "pilihan": ["kehidupanku", "monoton", "hidupmu", "hidupnya"]}
+{"kata": "жизнь", "pilihan": ["bankir", "seumur", "bagaikan", "hidupku"]}
+{"kata": "жизнью", "pilihan": ["menjalani", "hidup"]}
+{"kata": "за", "pilihan": ["sewanya", "sewa", "seharga", "mengkhawatirkanmu"]}
+{"kata": "заговорил", "pilihan": ["orang"]}
+{"kata": "замешательстве", "pilihan": ["bingung"]}
+{"kata": "занимается", "pilihan": ["belajar", "melakukan", "sedang", "apa"]}
+{"kata": "занимались", "pilihan": ["lakukan", "kau", "apa", "yang"]}
+{"kata": "занимался", "pilihan": ["pekan", "akhir", "lakukan", "sekali"]}
+{"kata": "запах", "pilihan": ["bau", "suka", "yang", "tidak"]}
+{"kata": "заплатил", "pilihan": ["membayarnya", "pajak", "membayar", "sudah"]}
+{"kata": "зарабатываете", "pilihan": ["apa"]}
+{"kata": "зарплата", "pilihan": ["gaji"]}
+{"kata": "заставил", "pilihan": ["membuatmu", "membuat", "menunggu", "maaf"]}
+{"kata": "застрелен", "pilihan": ["dan", "tom"]}
+{"kata": "застрелили", "pilihan": ["dan", "tom"]}
+{"kata": "затор", "pilihan": ["kemacetan", "kecelakaan"]}
+{"kata": "захочешь", "pilihan": ["mau", "yang", "kamu"]}
+{"kata": "здание", "pilihan": ["bangunan", "gedung", "putih", "besar"]}
+{"kata": "здорово", "pilihan": ["kedengarannya", "bagus", "sangat", "bisa"]}
+{"kata": "знаем", "pilihan": ["tau", "bertahun", "berdua", "ketahui"]}
+{"kata": "знаете", "pilihan": ["tahukah", "brown", "lengkap", "ketahui"]}
+{"kata": "знаешь", "pilihan": ["tahukah", "brown", "lengkap", "ketahui"]}
+{"kata": "знакома", "pilihan": ["tidak"]}
+{"kata": "знакомы", "pilihan": ["bertahun", "saling", "mengenalnya", "kenal"]}
+{"kata": "знали", "pilihan": ["tahu", "di", "kamu"]}
+{"kata": "значение", "pilihan": ["arti", "kata", "dari", "tahu"]}
+{"kata": "значит", "pilihan": ["artinya", "berarti", "maksudnya", "tahu"]}
+{"kata": "зрители", "pilihan": ["nampak", "bosan"]}
+{"kata": "иврит", "pilihan": ["ibrani", "bahasa"]}
+{"kata": "иголку", "pilihan": ["bagai", "mencari", "dalam", "ini"]}
+{"kata": "играли", "pilihan": ["sepak", "tenis", "bola", "taman"]}
+{"kata": "игру", "pilihan": ["pertandingan", "permainan", "melihat", "itu"]}
+{"kata": "идешь", "pilihan": ["mau", "mana", "ke"]}
+{"kata": "иди", "pilihan": ["kemarilah", "duluan", "pulanglah", "keparat"]}
+{"kata": "идите", "pilihan": ["mengikutimu", "ikuti", "jalan", "cepat"]}
+{"kata": "идёт", "pilihan": ["dibongkar", "bangunan", "gedung", "salju"]}
+{"kata": "избавимся", "pilihan": ["saja", "kita", "dia"]}
+{"kata": "изучения", "pilihan": ["bahasa"]}
+{"kata": "имеет", "pilihan": ["hubungannya", "pendapatnya", "pendapat", "penting"]}
+{"kata": "имеешь", "pilihan": ["maksudmu", "apa", "tahu", "yang"]}
+{"kata": "имеют", "pilihan": ["mereka", "yang"]}
+{"kata": "интересно", "pilihan": ["heran", "penasaran", "menarik", "dilakukan"]}
+{"kata": "интернете", "pilihan": ["internet", "baca", "benar", "semua"]}
+{"kata": "интернетом", "pilihan": ["internetku"]}
+{"kata": "искать", "pilihan": ["bagai", "mencari", "dalam", "ini"]}
+{"kata": "исполнится", "pilihan": ["belas", "tahun"]}
+{"kata": "исправил", "pilihan": ["tom"]}
+{"kata": "ка", "pilihan": ["liat", "coba", "lihat", "sini"]}
+{"kata": "каждые", "pilihan": ["golf", "pekan", "busnya", "akhir"]}
+{"kata": "кажется", "pilihan": ["semudah", "kelihatannya", "kurasa", "tampak"]}
+{"kata": "казались", "pilihan": ["nampak", "bosan"]}
+{"kata": "как", "pilihan": ["sutra", "setinggi", "setenang", "sesegera"]}
+{"kata": "какая", "pilihan": ["favoritkan", "eksoplanet", "duit", "aja"]}
+{"kata": "какие", "pilihan": ["ragu", "perubahan", "adanya", "untukku"]}
+{"kata": "каких", "pilihan": ["sejak", "musik", "kapan", "saja"]}
+{"kata": "каков", "pilihan": ["mirip", "anak", "dengan"]}
+{"kata": "какое", "pilihan": ["hobimu", "sementara", "angka", "kesukaanmu"]}
+{"kata": "какой", "pilihan": ["beralkohol", "tinggimu", "kesukaanmu", "sukai"]}
+{"kata": "каком", "pilihan": ["tinggali", "naiki", "instrumen", "memainkan"]}
+{"kata": "какую", "pilihan": ["kubeli", "membelikan", "pakaian", "apapun"]}
+{"kata": "календарь", "pilihan": ["menggantung", "kalender", "dinding", "di"]}
+{"kata": "камень", "pilihan": ["pindahkan", "batu", "melempar", "laki"]}
+{"kata": "камо", "pilihan": ["mau", "mana", "ke"]}
+{"kata": "каникулы", "pilihan": ["liburan", "menghabiskan", "musim", "panas"]}
+{"kata": "кататься", "pilihan": ["ski", "bermain", "bisa", "pergi"]}
+{"kata": "кислород", "pilihan": ["oksigen", "adalah"]}
+{"kata": "китай", "pilihan": ["tiongkok"]}
+{"kata": "киты", "pilihan": ["paus"]}
+{"kata": "классе", "pilihan": ["kelasnya", "kelas", "kelasmu", "murid"]}
+{"kata": "ключ", "pilihan": ["sakunya", "kunci", "mengeluarkan", "kuncinya"]}
+{"kata": "ко", "pilihan": ["merendahkanku", "ganggu", "untukku", "sentuh"]}
+{"kata": "когда", "pilihan": ["roma", "pertunjukannya", "kulihat", "kapankah"]}
+{"kata": "кое", "pilihan": ["memberikanmu", "barang", "sesuatu", "memberi"]}
+{"kata": "колумба", "pilihan": ["viking", "columbus", "benua", "bangsa"]}
+{"kata": "кольцо", "pilihan": ["cincin", "mencuri", "harganya", "berapa"]}
+{"kata": "комнаты", "pilihan": ["kamar", "sendiri", "anak", "dari"]}
+{"kata": "конце", "pilihan": ["akhirnya"]}
+{"kata": "котором", "pilihan": ["bahasa", "adalah", "yang", "di"]}
+{"kata": "котёнок", "pilihan": ["kucing", "anak"]}
+{"kata": "крайней", "pilihan": ["setidaknya", "aku"]}
+{"kata": "красивый", "pilihan": ["pemandangan", "tampan", "indah", "penyanyi"]}
+{"kata": "кровать", "pilihan": ["kokoh", "ranjang", "tampak", "ini"]}
+{"kata": "крупнее", "pilihan": ["besar", "lebih"]}
+{"kata": "крыша", "pilihan": ["atap", "rumahku", "merah"]}
+{"kata": "кухню", "pilihan": ["masakan", "yunani", "dapur", "italia"]}
+{"kata": "кушаю", "pilihan": ["nasi", "sekarang", "makan", "sedang"]}
+{"kata": "ли", "pilihan": ["kan", "kubantu", "mengetahui", "jawaban"]}
+{"kata": "либо", "pilihan": ["kulihat", "terindah", "terburuk", "danau"]}
+{"kata": "литовский", "pilihan": ["lituavi", "bahasa"]}
+{"kata": "лица", "pilihan": ["mukanya", "melihat", "pernah", "tidak"]}
+{"kata": "лишь", "pilihan": ["hanyalah", "hanya", "waktu", "satu"]}
+{"kata": "лучше", "pilihan": ["tempayan", "pulpenmu", "guruh", "ditumpahkan"]}
+{"kata": "лучших", "pilihan": ["terbaik", "salah", "satu", "adalah"]}
+{"kata": "любил", "pilihan": ["mencintai", "mencintainya", "seseorang", "sekali"]}
+{"kata": "любимая", "pilihan": ["favoritkan", "tim", "pizza", "favorit"]}
+{"kata": "любимый", "pilihan": ["beralkohol", "favoritmu", "kesukaanku", "kesukaanmu"]}
+{"kata": "любом", "pilihan": ["tatoeba", "apapun", "menulis", "dapat"]}
+{"kata": "любую", "pilihan": ["manapun", "membelikan", "pakaian", "saja"]}
+{"kata": "любят", "pilihan": ["mencintainya", "menyukai", "menyukainya", "semua"]}
+{"kata": "лёгкостью", "pilihan": ["mudah", "dengan"]}
+{"kata": "маму", "pilihan": ["ibumu", "siapa", "aku"]}
+{"kata": "мамы", "pilihan": ["ibuku", "ibu", "maaf", "rumah"]}
+{"kata": "мать", "pilihan": ["secantik", "kritis", "ibumu", "ibunya"]}
+{"kata": "машин", "pilihan": ["mobil", "banyak"]}
+{"kata": "мебели", "pilihan": ["di"]}
+{"kata": "мексике", "pilihan": ["meksiko", "pernah", "ke", "apakah"]}
+{"kata": "менее", "pilihan": ["lebih", "tidak"]}
+{"kata": "меня", "pilihan": ["strok", "sambungan", "receh", "pusing"]}
+{"kata": "места", "pilihan": ["ruang", "kursi", "tempat", "masih"]}
+{"kata": "месте", "pilihan": ["jangkauan", "obatan", "jauhkan", "jadi"]}
+{"kata": "место", "pilihan": ["dudukmu", "tempat", "memerlukan", "disebut"]}
+{"kata": "месяц", "pilihan": ["bulan", "kali", "dalam", "pergi"]}
+{"kata": "месяцев", "pilihan": ["enam", "bulan", "hidup"]}
+{"kata": "млечный путь", "pilihan": ["sakti", "bima"]}
+{"kata": "мнение", "pilihan": ["pendapatnya", "pendapatku", "masing", "pendapatmu"]}
+{"kata": "многих", "pilihan": ["banyak"]}
+{"kata": "множество", "pilihan": ["banyak", "di"]}
+{"kata": "мной", "pilihan": ["terhadapku", "perlakukan", "menyapaku", "bernyanyilah"]}
+{"kata": "мобильный", "pilihan": ["ponsel"]}
+{"kata": "могли", "pilihan": ["isinya", "menunjukkanku", "kecilkan", "volume"]}
+{"kata": "моего", "pilihan": ["sakura", "mengundurkan", "atap", "menghadap"]}
+{"kata": "моей", "pilihan": ["pernikahanku", "kausku", "acara", "anjingku"]}
+{"kata": "моему", "pilihan": ["punyamu", "menurutku", "suamiku", "sadar"]}
+{"kata": "может", "pilihan": ["mengatasi", "membacanya", "mungkin", "gimana"]}
+{"kata": "можешь", "pilihan": ["mengandalkan", "mendekat", "mengandalkannya", "menebak"]}
+{"kata": "можно", "pilihan": ["gambarmu", "dipercaya", "diandalkan", "pensilmu"]}
+{"kata": "мои", "pilihan": ["jamku", "kembalikan", "kacamataku", "dewasa"]}
+{"kata": "моим", "pilihan": ["menyangka", "belakang", "rumahku", "berpura"]}
+{"kata": "мой", "pilihan": ["pasporku", "pamanku", "kadoku", "abangku"]}
+{"kata": "молодых", "pilihan": ["muda", "untuk"]}
+{"kata": "молчала", "pilihan": ["belanga"]}
+{"kata": "момент", "pilihan": ["tepat", "saat", "waktu", "kapan"]}
+{"kata": "мосту", "pilihan": ["jembatan", "berdiri", "kenal", "atas"]}
+{"kata": "мою", "pilihan": ["tanganku", "mobilku", "lepaskan", "sentuh"]}
+{"kata": "моя", "pilihan": ["bibi", "giliranku", "istriku", "nenekku"]}
+{"kata": "моё", "pilihan": ["pesanku", "hobiku", "hatiku", "koin"]}
+{"kata": "моём", "pilihan": ["di", "saya", "aku"]}
+{"kata": "муж", "pilihan": ["ketigaku", "suami", "suamimu", "membelikanku"]}
+{"kata": "мужчин", "pilihan": ["pria", "wanita", "ketimbang", "daripada"]}
+{"kata": "на", "pilihan": ["walaupun", "tikar", "tergeletak", "tempelkan"]}
+{"kata": "над", "pilihan": ["mempermainkan", "memikirkan", "lain", "atas"]}
+{"kata": "надеть", "pilihan": ["memakai", "tom"]}
+{"kata": "надоело", "pilihan": ["muak", "bosan", "hal", "dengan"]}
+{"kata": "назвать", "pilihan": ["memerlukan", "disebut", "tempat", "semua"]}
+{"kata": "называется", "pilihan": ["judul", "disebut", "lagu", "jepang"]}
+{"kata": "нами", "pilihan": ["mengikuti", "bersama", "ikut", "kita"]}
+{"kata": "напился", "pilihan": ["mabuk"]}
+{"kata": "наплевать", "pilihan": ["peduli", "yang", "tidak"]}
+{"kata": "напротив", "pilihan": ["sakura", "pohon", "rumahku", "depan"]}
+{"kata": "нарисовал", "pilihan": ["menggambar", "siapa", "yang"]}
+{"kata": "нас", "pilihan": ["persediaan", "kehabisan", "sempit", "menghentikan"]}
+{"kata": "насколько", "pilihan": ["sejauh", "membunuh", "diri", "mencoba"]}
+{"kata": "настоящее", "pilihan": ["asli", "saat", "dunia", "nama"]}
+{"kata": "насчёт", "pilihan": ["bioskop", "yakin", "hal", "bagaimana"]}
+{"kata": "начало", "pilihan": ["dan"]}
+{"kata": "начальник", "pilihan": ["bosku", "mengundurkan", "dipaksa", "bosnya"]}
+{"kata": "начать", "pilihan": ["asing", "terlambat", "mulai", "kata"]}
+{"kata": "начинается", "pilihan": ["ajaran", "pertunjukannya", "april", "filmnya"]}
+{"kata": "наш", "pilihan": ["semakin", "kota", "guru", "kita"]}
+{"kata": "наша", "pilihan": ["negara", "sekolah", "kami", "kita"]}
+{"kata": "наше", "pilihan": ["ekspektasi", "perilaku", "memengaruhi", "tingkah"]}
+{"kata": "нашей", "pilihan": ["sekolah", "kami", "kita", "ada"]}
+{"kata": "наши", "pilihan": ["kita", "kami", "di", "yang"]}
+{"kata": "нашу", "pilihan": ["pesta", "datang", "kami", "anda"]}
+{"kata": "него", "pilihan": ["mempersiapkan", "membolehkanku", "membiarkanku", "cowo"]}
+{"kata": "недалеко", "pilihan": ["rebung", "balai", "pohonnya", "jauh"]}
+{"kata": "недели", "pilihan": ["minggu", "bayi", "tiga", "berada"]}
+{"kata": "ней", "pilihan": ["menghubunginya", "menikahinya", "ikuti", "dengannya"]}
+{"kata": "немедленно", "pilihan": ["segera", "juga", "sekarang", "harus"]}
+{"kata": "немного", "pilihan": ["pidatonya", "agak", "tambahkan", "sedikit"]}
+{"kata": "нему", "pilihan": ["merindukannya", "dia"]}
+{"kata": "неплохо", "pilihan": ["buruk"]}
+{"kata": "несладкого", "pilihan": ["manis", "sesuatu", "makan", "ingin"]}
+{"kata": "несмотря", "pilihan": ["walaupun", "mereka", "yang"]}
+{"kata": "несправедливо", "pilihan": ["adil", "tidak"]}
+{"kata": "неё", "pilihan": ["berpenampilan", "terhadapnya", "pandangan", "mengandalkannya"]}
+{"kata": "ни", "pilihan": ["manapun", "menikahinya", "mengikutimu", "pun"]}
+{"kata": "нибудь", "pilihan": ["tulisi", "instrumen", "gitu", "ufo"]}
+{"kata": "ниже", "pilihan": ["derajat", "pendek", "lebih", "di"]}
+{"kata": "никому", "pilihan": ["memberitahukannya", "siapapun", "rahasia", "peduli"]}
+{"kata": "ним", "pilihan": ["bersamanya", "depanku", "pribadi", "dengannya"]}
+{"kata": "ничуть", "pilihan": ["berubah", "tidak", "kamu"]}
+{"kata": "но", "pilihan": ["mengingatku", "tetapi", "tapi", "sombong"]}
+{"kata": "новом", "pilihan": ["barunya", "bagaimana"]}
+{"kata": "новости", "pilihan": ["berita", "kabar", "melihat", "ada"]}
+{"kata": "ноги", "pilihan": ["kakiku", "sakit", "masih", "yang"]}
+{"kata": "ногу", "pilihan": ["kaki"]}
+{"kata": "ночью", "pilihan": ["semalam", "dicuri", "malam", "tadi"]}
+{"kata": "нравилось", "pilihan": ["tidak"]}
+{"kata": "ну", "pilihan": ["sarankan", "jadi", "ayo", "lalu"]}
+{"kata": "нужно", "pilihan": ["perlukan", "butuhkan", "memerlukan", "perlu"]}
+{"kata": "нём", "pilihan": ["ketahui", "membutuhkannya", "lupakan", "tentang"]}
+{"kata": "об", "pilihan": ["membicarakannya", "membicarakan", "tanyakan", "minta"]}
+{"kata": "обеда", "pilihan": ["siang", "setelah", "makan", "bisa"]}
+{"kata": "обедали", "pilihan": ["makan"]}
+{"kata": "обо", "pilihan": ["melupakanku", "khawatirkan", "suatu", "nanti"]}
+{"kata": "образом", "pilihan": ["bantu", "cara", "mari", "lakukan"]}
+{"kata": "обсудили", "pilihan": ["berdiskusi", "kami", "sudah"]}
+{"kata": "обязан", "pilihan": ["perlu", "tidak"]}
+{"kata": "обязаны", "pilihan": ["ini"]}
+{"kata": "одежду", "pilihan": ["pakaiannya", "menyetrika", "pakaian", "membelikan"]}
+{"kata": "один", "pilihan": ["kulihat", "tambah", "sendirian", "terburuk"]}
+{"kata": "одинаковое", "pilihan": ["berdua", "nama", "sama", "punya"]}
+{"kata": "одна", "pilihan": ["kebenaran", "sendirian", "kemari", "yumi"]}
+{"kata": "однажды", "pilihan": ["terwujud", "mimpimu", "suatu", "melupakanku"]}
+{"kata": "одни", "pilihan": ["sendirian", "apa"]}
+{"kata": "одним", "pilihan": ["pergi", "kau", "tidak"]}
+{"kata": "одно", "pilihan": ["berdua", "satu", "sama", "hanya"]}
+{"kata": "одного", "pilihan": ["membiarkan", "seusia", "prancisku", "usianya"]}
+{"kata": "одну", "pilihan": ["menginap", "semalam", "tinggalkan", "kesalahan"]}
+{"kata": "ожидал", "pilihan": ["tidak", "aku"]}
+{"kata": "ожидаю", "pilihan": ["aku"]}
+{"kata": "озера", "pilihan": ["tepi", "danau", "berada", "rumah"]}
+{"kata": "означает", "pilihan": ["singkatan", "artinya", "dari", "adalah"]}
+{"kata": "оказывают", "pilihan": ["memengaruhi", "lain", "kita", "orang"]}
+{"kata": "опасно", "pilihan": ["berbahaya", "tempat", "sana", "tolong"]}
+{"kata": "организация объединённых наций", "pilihan": ["singkatan", "perserikatan", "pbb", "bangsa"]}
+{"kata": "оставалось", "pilihan": ["di"]}
+{"kata": "осталось", "pilihan": ["tersisa", "enam", "bulan", "hidup"]}
+{"kata": "остался", "pilihan": ["tetap", "di", "aku"]}
+{"kata": "останешься", "pilihan": ["sementara", "maukah", "tinggal", "sini"]}
+{"kata": "остаться", "pilihan": ["menginap", "tetap", "semalam", "lama"]}
+{"kata": "от", "pilihan": ["rebung", "pencandu", "overdosis", "mengharapkan"]}
+{"kata": "ответ", "pilihan": ["membalasnya", "jawabanya", "jawabannya", "menjawabnya"]}
+{"kata": "ответа", "pilihan": ["jawaban", "benar", "ada", "yang"]}
+{"kata": "ответит", "pilihan": ["menjawab", "akan"]}
+{"kata": "отец", "pilihan": ["membolehkanku", "membiarkanku", "bapaknya", "pianis"]}
+{"kata": "открытку", "pilihan": ["kartu"]}
+{"kata": "отношения", "pilihan": ["hubungannya", "denganmu", "ada", "ini"]}
+{"kata": "отправляется", "pilihan": ["berangkat"]}
+{"kata": "отрежь", "pilihan": ["pisau", "sebuah", "dengan"]}
+{"kata": "отрежьте", "pilihan": ["pisau", "sebuah", "dengan"]}
+{"kata": "отсутствует", "pilihan": ["tidak"]}
+{"kata": "отца", "pilihan": ["ayahnya", "ayahku", "ayahmu", "milik"]}
+{"kata": "ошибку", "pilihan": ["mengakui", "kesalahannya", "kesalahan", "sengaja"]}
+{"kata": "падает", "pilihan": ["rebung", "pohonnya", "jauh", "jatuh"]}
+{"kata": "парень", "pilihan": ["pacarmu", "pacarku", "pacar", "tapi"]}
+{"kata": "пару", "pilihan": ["beberapa", "aku"]}
+{"kata": "первая", "pilihan": ["duluan", "pertama", "negeri", "cinta"]}
+{"kata": "первой", "pilihan": ["pertama", "mati", "adalah", "yang"]}
+{"kata": "первый", "pilihan": ["menunggangi", "pertamaku", "kalinya", "pertama"]}
+{"kata": "передать", "pilihan": ["garamnya", "ambilkan", "minta", "tolong"]}
+{"kata": "перережь", "pilihan": ["pisau", "sebuah", "dengan"]}
+{"kata": "перережьте", "pilihan": ["pisau", "sebuah", "dengan"]}
+{"kata": "переходила", "pilihan": ["menyeberang", "jalan", "aku"]}
+{"kata": "пессимисткой", "pilihan": ["pesimis"]}
+{"kata": "пессимистом", "pilihan": ["pesimis"]}
+{"kata": "писать", "pilihan": ["tulisi", "tatoeba", "menulis", "apapun"]}
+{"kata": "пистолет", "pilihan": ["pistol"]}
+{"kata": "письменный", "pilihan": ["meja", "ini"]}
+{"kata": "платье", "pilihan": ["gaunmu", "gaun", "baju", "indah"]}
+{"kata": "плохо", "pilihan": ["buruk", "nyenyak", "merasa", "terlihat"]}
+{"kata": "плохой", "pilihan": ["buruk", "yang"]}
+{"kata": "по", "pilihan": ["setidaknya", "sebisaku", "sampulnya", "menilai"]}
+{"kata": "поведение", "pilihan": ["tingkah", "perilaku", "laku", "ekspektasi"]}
+{"kata": "поводу", "pilihan": ["pajak", "mengenai", "pendapat", "setuju"]}
+{"kata": "повторите", "pilihan": ["lagi", "tolong"]}
+{"kata": "погиб", "pilihan": ["tewas", "dia"]}
+{"kata": "под", "pilihan": ["pendekatan", "meninjau", "dibongkar", "kantung"]}
+{"kata": "подарила", "pilihan": ["dia"]}
+{"kata": "подарок", "pilihan": ["kadoku", "hadiah", "menerima", "ulang"]}
+{"kata": "подарю", "pilihan": ["tahunmu", "sepeda", "ulang", "berikan"]}
+{"kata": "поднять", "pilihan": ["lengan", "mengangkat", "bisa", "tidak"]}
+{"kata": "подумал", "pilihan": ["kira", "tepat", "pergi", "itu"]}
+{"kata": "поездка", "pilihan": ["pertama", "negeri", "luar", "ke"]}
+{"kata": "поем", "pilihan": ["makan", "akan"]}
+{"kata": "пожениться", "pilihan": ["menikah"]}
+{"kata": "пожилой", "pilihan": ["tua"]}
+{"kata": "позволить", "pilihan": ["biasanya", "tapi", "luar", "setiap"]}
+{"kata": "поздно", "pilihan": ["asing", "terlambat", "kata", "belajar"]}
+{"kata": "пойдешь", "pilihan": ["pergi"]}
+{"kata": "пока", "pilihan": ["reda", "selagi", "dadah", "hujannya"]}
+{"kata": "показал", "pilihan": ["menunjukkan", "mary", "tom", "dia"]}
+{"kata": "показать", "pilihan": ["menunjukkanku", "menunjukkannya", "menunjukkan", "cara"]}
+{"kata": "показаться", "pilihan": ["dokter"]}
+{"kata": "покорми", "pilihan": ["burungnya", "beri", "makan"]}
+{"kata": "полдесятого", "pilihan": ["sekarang"]}
+{"kata": "полезен", "pilihan": ["bantu", "untuk", "bisa", "ada"]}
+{"kata": "положить", "pilihan": ["meletakannya", "dapatkah", "meja", "di"]}
+{"kata": "получил", "pilihan": ["menerima", "nilai", "suratmu", "mendapat"]}
+{"kata": "получили", "pilihan": ["menerima", "kamu"]}
+{"kata": "пользоваться", "pilihan": ["menggunakannya", "kalkulator", "menunjukkan", "menggunakan"]}
+{"kata": "помните", "pilihan": ["mengingatku", "mengingatmu", "tapi", "mungkin"]}
+{"kata": "помнишь", "pilihan": ["ingat", "mungkin", "kau", "apakah"]}
+{"kata": "помог", "pilihan": ["menolong", "membantu", "membantunya", "ayahku"]}
+{"kata": "помогать", "pilihan": ["sebisaku", "kemampuanku", "batas", "menolong"]}
+{"kata": "помолиться", "pilihan": ["dapat", "sini", "anda", "di"]}
+{"kata": "помочь", "pilihan": ["kubantu", "bantu", "membantuku", "memintaku"]}
+{"kata": "понадобится", "pilihan": ["butuhkan", "memerlukan", "pulpen", "pensil"]}
+{"kata": "понимаю", "pilihan": ["memahamimu", "perasaanmu", "ah", "paham"]}
+{"kata": "понравится", "pilihan": ["menyukainya", "yakin", "harap", "suka"]}
+{"kata": "понять", "pilihan": ["teorinya", "dimengerti", "memahami", "sulit"]}
+{"kata": "попал", "pilihan": ["terjebak", "di", "aku"]}
+{"kata": "поправляйся", "pilihan": ["sembuh", "semoga"]}
+{"kata": "пор", "pilihan": ["semenjak", "sejak", "masih", "sakit"]}
+{"kata": "порежь", "pilihan": ["pisau", "sebuah", "dengan"]}
+{"kata": "порежьте", "pilihan": ["pisau", "sebuah", "dengan"]}
+{"kata": "португальский", "pilihan": ["portugis", "inggris", "dan", "bahasa"]}
+{"kata": "после", "pilihan": ["setelah", "badanku", "operasi", "perjalanan"]}
+{"kata": "последние", "pilihan": ["belakangan", "terakhir", "minggu", "dalam"]}
+{"kata": "посмотреть", "pilihan": ["daftar", "melihatnya", "biarkan", "menonton"]}
+{"kata": "посоветовал", "pilihan": ["tom"]}
+{"kata": "потом", "pilihan": ["menghubungimu", "nanti", "selanjutnya", "habis"]}
+{"kata": "поужинала", "pilihan": ["malam", "makan", "sudah"]}
+{"kata": "похоже", "pilihan": ["nampaknya", "buahan", "kelihatannya", "sepertinya"]}
+{"kata": "починил", "pilihan": ["memperbaiki", "tom"]}
+{"kata": "поэтому", "pilihan": ["itulah", "jadi", "karena", "ia"]}
+{"kata": "право", "pilihan": ["orang", "dan", "untuk", "tidak"]}
+{"kata": "предложений", "pilihan": ["kalimat", "tatoeba", "menulis", "dalam"]}
+{"kata": "прежде", "pilihan": ["bersabarlah", "segalanya", "sebelum", "atas"]}
+{"kata": "при", "pilihan": ["mendidih", "derajat", "suhu", "air"]}
+{"kata": "придется", "pilihan": ["harus"]}
+{"kata": "приехала", "pilihan": ["tiba", "jepang", "sampai", "datang"]}
+{"kata": "приехали", "pilihan": ["tiba", "jepang", "sampai", "datang"]}
+{"kata": "принял", "pilihan": ["menerima", "obat", "minum", "sudah"]}
+{"kata": "приходит", "pilihan": ["datang", "pernah", "sudah", "ke"]}
+{"kata": "причина", "pilihan": ["penyebabnya"]}
+{"kata": "про", "pilihan": ["tentangmu", "lupakan", "tahunku", "dirinya"]}
+{"kata": "пробки", "pilihan": ["kemacetan", "lintas", "terlambat", "karena"]}
+{"kata": "пробку", "pilihan": ["kemacetan", "lintas", "kecelakaan", "lalu"]}
+{"kata": "пробовал", "pilihan": ["kamu"]}
+{"kata": "программа", "pilihan": ["program", "ini", "tidak"]}
+{"kata": "просил", "pilihan": ["minta", "padaku", "katakan", "melakukan"]}
+{"kata": "просто", "pilihan": ["berdoalah", "cuma", "semudah", "bergurau"]}
+{"kata": "простудился", "pilihan": ["supaya", "pilek", "bayinya", "terkena"]}
+{"kata": "профессия", "pilihan": ["apa"]}
+{"kata": "прочитали", "pilihan": ["buku", "ini", "kamu"]}
+{"kata": "прошло", "pilihan": ["kencanmu", "wawancara", "berlalu", "berjalan"]}
+{"kata": "прошлой", "pilihan": ["semalam", "minggu", "tadi", "lalu"]}
+{"kata": "прошлым", "pilihan": ["musim", "panas", "lalu"]}
+{"kata": "прошёл", "pilihan": ["bagaimana"]}
+{"kata": "прямо", "pilihan": ["lurus", "langsung", "terus", "bertanya"]}
+{"kata": "птичку", "pilihan": ["burungnya", "beri", "makan"]}
+{"kata": "путешествие", "pilihan": ["dunia"]}
+{"kata": "путешествовать", "pilihan": ["berpergian", "perjalanan", "sendirian", "melakukan"]}
+{"kata": "пути", "pilihan": ["jalanku", "berada", "kau", "di"]}
+{"kata": "путь", "pilihan": ["jalan", "ada"]}
+{"kata": "пытается", "pilihan": ["berusaha", "untuk", "tom", "tidak"]}
+{"kata": "пытаются", "pilihan": ["menghubunginya", "mereka"]}
+{"kata": "пятнадцати", "pilihan": ["seperempat", "kurang", "jam", "sekarang"]}
+{"kata": "пятьдесят", "pilihan": ["lima", "puluh"]}
+{"kata": "работу", "pilihan": ["pekerjaanku", "pekerjaannya", "mengerjakannya", "pekerjaan"]}
+{"kata": "раз", "pilihan": ["berkali", "bercermin", "bacakan", "menunggangi"]}
+{"kata": "разве", "pilihan": ["musuhmu", "bukankah", "musuh", "mendengarnya"]}
+{"kata": "разговаривать", "pilihan": ["mengobrol", "berbicara", "dengannya", "denganmu"]}
+{"kata": "разрешается", "pilihan": ["di"]}
+{"kata": "разрешают", "pilihan": ["kesini", "membiarkan", "tuamu", "percaya"]}
+{"kata": "рано", "pilihan": ["awal", "bangun", "terbiasa", "pagi"]}
+{"kata": "раньше", "pilihan": ["sebelumnya", "andai", "dulunya", "awal"]}
+{"kata": "расскажи", "pilihan": ["ceritakan", "beritahu", "beri", "tentang"]}
+{"kata": "расскажите", "pilihan": ["ceritakan", "beritahu", "tentang", "aku"]}
+{"kata": "рассказал", "pilihan": ["memberitahukan", "memberitahu", "soal", "tentang"]}
+{"kata": "рассказать", "pilihan": ["memberi", "sesuatu", "tahu", "ingin"]}
+{"kata": "рассказывал", "pilihan": ["mary", "yang", "tom", "aku"]}
+{"kata": "рассказывать", "pilihan": ["tidak"]}
+{"kata": "растения", "pilihan": ["tumbuhan"]}
+{"kata": "ребёнком", "pilihan": ["kecil", "anak", "yang", "aku"]}
+{"kata": "ребёнку", "pilihan": ["tiga", "anak"]}
+{"kata": "регги", "pilihan": ["reggae", "tentang", "apa"]}
+{"kata": "ресторан", "pilihan": ["makan"]}
+{"kata": "ресторане", "pilihan": ["restoran", "makan", "di", "itu"]}
+{"kata": "речь", "pilihan": ["pidato", "dia", "yang", "itu"]}
+{"kata": "решение", "pilihan": ["solusi", "keputusan", "setuju", "kalian"]}
+{"kata": "решить", "pilihan": ["kubeli", "memilih", "masalah", "sendiri"]}
+{"kata": "ровно", "pilihan": ["tepat", "itu"]}
+{"kata": "родителей", "pilihan": ["tuanya", "kedua", "tua", "orang"]}
+{"kata": "руках", "pilihan": ["kendalikan", "mengendalikan", "dirimu", "harus"]}
+{"kata": "рукой", "pilihan": ["kiri", "tangan", "dengan"]}
+{"kata": "ручку", "pilihan": ["pulpen"]}
+{"kata": "самое", "pilihan": ["terindah", "hendak", "danau", "kepadamu"]}
+{"kata": "самом", "pilihan": ["benarkah", "sebenarnya", "terjadi", "yang"]}
+{"kata": "самых", "pilihan": ["salah", "satu", "adalah", "di"]}
+{"kata": "свидание", "pilihan": ["kencanmu", "kencan", "bagaimana", "dengan"]}
+{"kata": "своего", "pilihan": ["beruangnya", "memeluk", "ayahnya", "boneka"]}
+{"kata": "своей", "pilihan": ["putrinya", "putriku", "membersihkan", "keluarganya"]}
+{"kata": "своему", "pilihan": ["dia"]}
+{"kata": "свои", "pilihan": ["uangmu", "kacamataku", "mobilnya", "kunci"]}
+{"kata": "своим", "pilihan": ["dipijak", "dijunjung", "bumi", "tuaku"]}
+{"kata": "своими", "pilihan": ["tuaku", "teman", "kepada", "bermain"]}
+{"kata": "своих", "pilihan": ["sebisaku", "kemampuanku", "batas", "anaknya"]}
+{"kata": "свой", "pilihan": ["catatanku", "tiketku", "meminjamkanmu", "pisaumu"]}
+{"kata": "свою", "pilihan": ["menyetrika", "pakaiannya", "bajumu", "pekerjaanku"]}
+{"kata": "своя", "pilihan": ["setiap", "sendiri", "memiliki"]}
+{"kata": "своё", "pilihan": ["dudukmu", "pendapatnya", "alamat", "tulis"]}
+{"kata": "своём", "pilihan": ["tentang", "dalam", "di", "dia"]}
+{"kata": "связаться", "pilihan": ["menghubungi", "mereka"]}
+{"kata": "сделаете", "pilihan": ["berdua", "melakukannya", "jika", "terjadi"]}
+{"kata": "сделаешь", "pilihan": ["berdua", "melakukannya", "jika", "terjadi"]}
+{"kata": "сделай", "pilihan": ["volume", "lakukan"]}
+{"kata": "сделайте", "pilihan": ["volume", "lakukan"]}
+{"kata": "сделал", "pilihan": ["berlaku", "seolah", "olah", "foto"]}
+{"kata": "сделала", "pilihan": ["sengaja", "melakukannya", "lakukan", "melakukan"]}
+{"kata": "сделали", "pilihan": ["habis", "melakukan", "lakukan", "melakukannya"]}
+{"kata": "сделать", "pilihan": ["payahnya", "menawakkan", "menaupkan", "melakukanya"]}
+{"kata": "себе", "pilihan": ["wow", "memotong", "dirinya", "biasanya"]}
+{"kata": "себя", "pilihan": ["kendalikan", "dipermalukan", "bertingkah", "berdaya"]}
+{"kata": "секунд", "pilihan": ["detik", "menit", "enam", "puluh"]}
+{"kata": "семи", "pilihan": ["ribu", "tujuh", "dunia", "dari"]}
+{"kata": "семье", "pilihan": ["keluarganya", "tom"]}
+{"kata": "семья", "pilihan": ["keluargamu", "keluargaku", "keluarga", "kabar"]}
+{"kata": "сена", "pilihan": ["bagai", "mencari", "dalam", "ini"]}
+{"kata": "сердце", "pilihan": ["hatiku"]}
+{"kata": "сестра", "pilihan": ["adikmu", "kakaknya", "adiknya", "kakakku"]}
+{"kata": "сестры", "pilihan": ["saudara", "kakak", "perempuan", "tiga"]}
+{"kata": "сильно", "pilihan": ["sangat", "terlalu", "jangan", "tahu"]}
+{"kata": "сильный", "pilihan": ["deras", "yang"]}
+{"kata": "скажи", "pilihan": ["beritahu", "beritahukan", "katakan", "sebenarnya"]}
+{"kata": "скажите", "pilihan": ["beritahu", "sebenarnya", "katakan", "beri"]}
+{"kata": "сказал", "pilihan": ["perkataanku", "paula", "memberitahukanmu", "kausku"]}
+{"kata": "сказала", "pilihan": ["serangan", "jantung", "bu", "terkena"]}
+{"kata": "сказали", "pilihan": ["memberitahuku", "bilang", "katakan", "padanya"]}
+{"kata": "сказать", "pilihan": ["payahnya", "menawakkan", "menaupkan", "kuberitahukan"]}
+{"kata": "скорее", "pilihan": ["sembuh", "semoga", "mungkin", "cepat"]}
+{"kata": "слабое", "pilihan": ["internetku", "lambat"]}
+{"kata": "следующего", "pilihan": ["depan", "akan"]}
+{"kata": "следующий", "pilihan": ["selanjutnya", "senin", "lain", "kali"]}
+{"kata": "слова", "pilihan": ["arti", "kata", "ketahui", "pun"]}
+{"kata": "случае", "pilihan": ["kebakaran", "sekali", "sama", "tidak"]}
+{"kata": "сможешь", "pilihan": ["bisa"]}
+{"kata": "смотрел", "pilihan": ["pertandingan", "menonton", "tv", "melihat"]}
+{"kata": "смотрели", "pilihan": ["menonton", "kali", "kamu"]}
+{"kata": "смысле", "pilihan": ["apa", "yang"]}
+{"kata": "сначала", "pilihan": ["awalnya", "mengira", "dulu", "aku"]}
+{"kata": "снимал", "pilihan": ["foto", "mengambil", "mana", "itu"]}
+{"kata": "снимали", "pilihan": ["mana", "itu", "di", "kamu"]}
+{"kata": "снос", "pilihan": ["dibongkar", "bangunan", "gedung", "akan"]}
+{"kata": "со", "pilihan": ["perlakukan", "menyapaku", "dipijak", "dijunjung"]}
+{"kata": "собирался", "pilihan": ["hendak", "kepadamu", "bertanya", "hal"]}
+{"kata": "собой", "pilihan": ["berjaga", "belakangmu", "bawalah", "membawa"]}
+{"kata": "собрание", "pilihan": ["rapat", "aku"]}
+{"kata": "совершить", "pilihan": ["tom"]}
+{"kata": "совсем", "pilihan": ["berubah", "sekali", "sama", "sedikit"]}
+{"kata": "содержит", "pilihan": ["mengandung", "ini"]}
+{"kata": "солнца", "pilihan": ["matahari"]}
+{"kata": "составляет", "pilihan": ["adalah", "ini"]}
+{"kata": "состоянии", "pilihan": ["kritis", "keadaan", "ibumu", "dalam"]}
+{"kata": "спорить", "pilihan": ["tom"]}
+{"kata": "способен", "pilihan": ["bisa", "itu"]}
+{"kata": "справиться", "pilihan": ["mengatasi", "bisa", "tidak", "dia"]}
+{"kata": "спрашивал", "pilihan": ["tanyakan", "bertanya", "kepada", "padamu"]}
+{"kata": "спросил", "pilihan": ["tanyakan", "meminta", "bertanya", "tua"]}
+{"kata": "спросить", "pilihan": ["hendak", "menanyakan", "bertanya", "tanyakan"]}
+{"kata": "ста", "pilihan": ["seratus", "berhitung", "mendidih", "suhu"]}
+{"kata": "стал", "pilihan": ["peningkatan", "inggrismu", "mengalami", "menjadi"]}
+{"kata": "стало", "pilihan": ["kasihan", "meninggal", "merasa", "pada"]}
+{"kata": "становится", "pilihan": ["semakin", "menjadi"]}
+{"kata": "старший", "pilihan": ["tahtanya", "penerus", "abangku", "tertua"]}
+{"kata": "старших", "pilihan": ["harus", "yang"]}
+{"kata": "старые", "pilihan": ["tua", "lama", "dan", "aku"]}
+{"kata": "статью", "pilihan": ["artikel", "membaca", "apa", "kamu"]}
+{"kata": "сто", "pilihan": ["seratus", "saling", "kenal", "lama"]}
+{"kata": "стоге", "pilihan": ["bagai", "mencari", "dalam", "ini"]}
+{"kata": "стоило", "pilihan": ["seharusnya", "tidak"]}
+{"kata": "стоит", "pilihan": ["harga", "tepi", "berharga", "harganya"]}
+{"kata": "столько", "pilihan": ["prancisku", "seusia", "usianya", "denganku"]}
+{"kata": "стороне", "pilihan": ["di"]}
+{"kata": "стоящего", "pilihan": ["jembatan", "berdiri", "kenal", "atas"]}
+{"kata": "стран", "pilihan": ["negara", "dunia", "salah", "satu"]}
+{"kata": "стране", "pilihan": ["negara"]}
+{"kata": "студент", "pilihan": ["mahasiswa", "pelajar", "siswa", "jepang"]}
+{"kata": "студентов", "pilihan": ["murid", "siswa", "ini", "yang"]}
+{"kata": "студенты", "pilihan": ["murid", "para", "tertawa", "siswa"]}
+{"kata": "стул", "pilihan": ["kursimu", "persis", "kursi", "milikku"]}
+{"kata": "счастью", "pilihan": ["untungnya", "tom", "tidak", "dia"]}
+{"kata": "считал", "pilihan": ["menganggapmu", "teman", "selalu", "aku"]}
+{"kata": "считала", "pilihan": ["menganggapmu", "teman", "selalu", "aku"]}
+{"kata": "считать", "pilihan": ["berhitung", "seratus", "berumur", "tetapi"]}
+{"kata": "сша", "pilihan": ["serikat", "as", "amerika", "dunia"]}
+{"kata": "сын", "pilihan": ["tahtanya", "penerus", "tertua", "claus"]}
+{"kata": "сына", "pilihan": ["menyapaku", "menamai", "lakimu", "sopan"]}
+{"kata": "сыном", "pilihan": ["anakku", "laki", "anak", "dengan"]}
+{"kata": "сюда", "pilihan": ["kesini", "kemari", "kemarilah", "membiarkan"]}
+{"kata": "та", "pilihan": ["baca", "masalah", "sama", "buku"]}
+{"kata": "так", "pilihan": ["setidak", "semudah", "sekaget", "secepat"]}
+{"kata": "такая", "pilihan": ["kepercayaan", "egois", "banget", "cantik"]}
+{"kata": "таким", "pilihan": ["cara", "merasa", "mari", "seperti"]}
+{"kata": "такого", "pilihan": ["berkata", "terjadi", "pernah", "mengatakan"]}
+{"kata": "такой", "pilihan": ["tato", "sebodoh", "persis", "kursimu"]}
+{"kata": "таком", "pilihan": ["tempat", "di", "itu", "ini"]}
+{"kata": "татоэбе", "pilihan": ["tatoeba", "apapun", "menulis", "kalimat"]}
+{"kata": "твоего", "pilihan": ["lakimu", "nama", "laki", "bertemu"]}
+{"kata": "твоей", "pilihan": ["sekolahmu", "kamarmu", "tentang", "lakukan"]}
+{"kata": "твоему", "pilihan": ["menurutmu", "siapa", "yang"]}
+{"kata": "твои", "pilihan": ["kesini", "tuamu", "membiarkan", "lucu"]}
+{"kata": "твоим", "pilihan": ["pensilmu", "pajak", "pendapat", "mengenai"]}
+{"kata": "твой", "pilihan": ["pacarmu", "tulisanmu", "ukuranmu", "suamimu"]}
+{"kata": "твою", "pilihan": ["mobilmu", "ibumu", "meminjam", "nama"]}
+{"kata": "твоя", "pilihan": ["belanga", "bukumu", "masalahmu", "kritis"]}
+{"kata": "твоё", "pilihan": ["suratmu", "waktumu", "urusanmu", "pendapatmu"]}
+{"kata": "твоём", "pilihan": ["jadi", "kalau", "berapa", "akan"]}
+{"kata": "тебе", "pilihan": ["umurmu", "memikirkanmu", "memberitahukanmu", "melukaimu"]}
+{"kata": "тебя", "pilihan": ["panggilanmu", "handphone", "menipumu", "tanpamu"]}
+{"kata": "телевизору", "pilihan": ["pertandingan", "televisi", "tv", "menonton"]}
+{"kata": "телефон", "pilihan": ["berdering", "teleponmu", "telepon", "nomor"]}
+{"kata": "тем", "pilihan": ["bertepi", "nafsu", "makin", "semakin"]}
+{"kata": "терпеть", "pilihan": ["penghinaan", "tahan", "benci", "bagaimana"]}
+{"kata": "тех", "pilihan": ["semenjak", "sejak", "sudah", "yang"]}
+{"kata": "течение", "pilihan": ["selama", "satu", "tahun", "dalam"]}
+{"kata": "тихий океан", "pilihan": ["pasifik", "samudra", "sungai", "di"]}
+{"kata": "тихо", "pilihan": ["tenang", "diam", "harap", "jangan"]}
+{"kata": "тише", "pilihan": ["jangan"]}
+{"kata": "то", "pilihan": ["perkataanku", "nih", "membisikkan", "bener"]}
+{"kata": "того", "pilihan": ["inginkan", "setelah", "daripada", "mau"]}
+{"kata": "только", "pilihan": ["mencurinya", "meminjamnya", "pokoknya", "sesegera"]}
+{"kata": "тормоза", "pilihan": ["remnya"]}
+{"kata": "тоскую", "pilihan": ["aku"]}
+{"kata": "тот", "pilihan": ["kunci", "naik", "pria", "kuda"]}
+{"kata": "точно", "pilihan": ["tepatnya", "dilahirkan", "pasti", "yakin"]}
+{"kata": "травоядное", "pilihan": ["hewan", "ini"]}
+{"kata": "тридцать", "pilihan": ["dolar", "puluh", "setengah", "tiga"]}
+{"kata": "трёх", "pilihan": ["tiga", "dari"]}
+{"kata": "туалете", "pilihan": ["mandi", "kamar", "di", "dia"]}
+{"kata": "тысяч", "pilihan": ["ribu", "yen", "sekitar", "tujuh"]}
+{"kata": "тысяча", "pilihan": ["seribu", "tanggal", "lahir", "pada"]}
+{"kata": "тюрьмы", "pilihan": ["penjara", "dari"]}
+{"kata": "увидеть", "pilihan": ["paspor", "melihatmu", "melihatnya", "bertemu"]}
+{"kata": "углом", "pilihan": ["pendekatan", "meninjau", "sudut", "sisi"]}
+{"kata": "угодно", "pilihan": ["lego", "kuberikan", "membangun", "untukmu"]}
+{"kata": "уж", "pilihan": ["apakah", "itu", "tidak", "tom"]}
+{"kata": "узнал", "pilihan": ["dari", "yang", "kamu", "dia"]}
+{"kata": "указывает", "pilihan": ["menunjukkan"]}
+{"kata": "уметь", "pilihan": ["bahasa", "bisa"]}
+{"kata": "упорнее", "pilihan": ["lebih"]}
+{"kata": "уроки", "pilihan": ["pr", "kerjakan", "mu", "mengerjakan"]}
+{"kata": "уроков", "pilihan": ["banyak", "hari", "ada"]}
+{"kata": "утомлёнными", "pilihan": ["nampak", "bosan"]}
+{"kata": "учебный", "pilihan": ["ajaran", "april", "dimulai", "bulan"]}
+{"kata": "учеников", "pilihan": ["kelasmu", "murid", "kelas", "siswa"]}
+{"kata": "учи", "pilihan": ["bahasa"]}
+{"kata": "учит", "pilihan": ["jerman", "belajar", "bahasa", "prancis"]}
+{"kata": "учёный", "pilihan": ["ilmuwan"]}
+{"kata": "уши", "pilihan": ["telinga"]}
+{"kata": "ушла", "pilihan": ["rasakan", "meninggalkanmu", "istrimu", "ketika"]}
+{"kata": "факт", "pilihan": ["yang"]}
+{"kata": "фильмов", "pilihan": ["kulihat", "terburuk", "film", "salah"]}
+{"kata": "флаг", "pilihan": ["bendera", "biru", "berwarna", "memiliki"]}
+{"kata": "футболки", "pilihan": ["kausku", "warna", "dia", "tom"]}
+{"kata": "хватает", "pilihan": ["kangen", "merindukanmu", "rindu", "hilang"]}
+{"kata": "ходит", "pilihan": ["baju", "berjalan", "memakai", "pakaian"]}
+{"kata": "ходят", "pilihan": ["dipijak", "dijunjung", "bumi", "langit"]}
+{"kata": "хорошие", "pilihan": ["baik", "teman", "dan", "adalah"]}
+{"kata": "хорошим", "pilihan": ["mengajarimu", "santun", "sopan", "tuamu"]}
+{"kata": "хорошо", "pilihan": ["pokoknya", "pelajarilah", "nyenyak", "pandai"]}
+{"kata": "хотите", "pilihan": ["inginkan", "punyaku", "mencobanya", "ikut"]}
+{"kata": "хоть", "pilihan": ["di"]}
+{"kata": "хотят", "pilihan": ["bukankah", "inginkan", "bahagia", "mereka"]}
+{"kata": "хочется", "pilihan": ["haus", "ngantuk", "sesuatu", "sana"]}
+{"kata": "цель", "pilihan": ["tujuan", "ingin", "aku"]}
+{"kata": "центре", "pilihan": ["di"]}
+{"kata": "час", "pilihan": ["sejam", "permisi", "jam", "lalu"]}
+{"kata": "часа", "pilihan": ["jam", "selama", "tiga", "pukul"]}
+{"kata": "часов", "pilihan": ["mengoleksi", "butuhkan", "pukul", "delapan"]}
+{"kata": "чашка", "pilihan": ["mangkok", "gram", "cangkir", "kurang"]}
+{"kata": "чего", "pilihan": ["takutkan", "menulislah", "maumu", "inginkan"]}
+{"kata": "человек", "pilihan": ["andalkan", "diandalkan", "populasi", "lelaki"]}
+{"kata": "человека", "pilihan": ["jembatan", "berdiri", "kenal", "manusia"]}
+{"kata": "человеком", "pilihan": ["orang"]}
+{"kata": "чем", "pilihan": ["tempayan", "payahnya", "menawakkan", "menaupkan"]}
+{"kata": "через", "pilihan": ["menyeberangi", "menyeberang", "menit", "berumur"]}
+{"kata": "честно", "pilihan": ["sejujurnya", "itu", "tidak", "aku"]}
+{"kata": "честным", "pilihan": ["jujur"]}
+{"kata": "чешский", "pilihan": ["ceko", "bahasa"]}
+{"kata": "число", "pilihan": ["angka", "bilangan", "favoritmu", "tanggal"]}
+{"kata": "что", "pilihan": ["viking", "tulisi", "terimakasih", "setidak"]}
+{"kata": "чтобы", "pilihan": ["topeng", "supaya", "memilikinya", "mengambilnya"]}
+{"kata": "чувства", "pilihan": ["perasaanmu", "mengerti", "aku", "tidak"]}
+{"kata": "чувство", "pilihan": ["humor", "selera", "bagus", "punya"]}
+{"kata": "шести", "pilihan": ["enam", "sampai", "jam", "dari"]}
+{"kata": "шестьдесят", "pilihan": ["detik", "enam", "puluh", "menit"]}
+{"kata": "шёл", "pilihan": ["seharian", "penuh", "turun", "salju"]}
+{"kata": "этим", "pilihan": ["musim", "panas", "sendirian", "pagi"]}
+{"kata": "этого", "pilihan": ["menginginkannya", "mengerjakannya", "seumur", "kuberikan"]}
+{"kata": "этом", "pilihan": ["membicarakannya", "membicarakan", "tanyakan", "toko"]}
+{"kata": "яблони", "pilihan": ["jauh", "apel", "dari", "tidak"]}
+{"kata": "яблоньки", "pilihan": ["jauh", "dari", "tidak"]}
+{"kata": "яблочко", "pilihan": ["jauh", "dari", "tidak"]}
+{"kata": "японским", "pilihan": ["jepang"]}

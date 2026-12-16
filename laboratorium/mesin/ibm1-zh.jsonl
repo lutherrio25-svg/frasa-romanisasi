@@ -79,7 +79,7 @@
 {"kata": "一行", "pilihan": ["tulislah", "baris"], "skor": [0.25, 0.25]}
 {"kata": "一见钟情", "pilihan": ["pandangan"], "skor": [0.342]}
 {"kata": "一語", "pilihan": ["bijak"], "skor": [0.143]}
-{"kata": "一起", "pilihan": ["bersamamu", "bareng", "bersama", "dick"], "skor": [0.254, 0.25, 0.224, 0.167]}
+{"kata": "一起", "pilihan": ["bersamamu", "bareng", "bersama", "dick"], "skor": [0.327, 0.246, 0.23, 0.167]}
 {"kata": "一輛", "pilihan": ["truk", "menabrak", "sport"], "skor": [0.143, 0.143, 0.125]}
 {"kata": "一转眼", "pilihan": ["sekejap"], "skor": [0.167]}
 {"kata": "一辆", "pilihan": ["abu"], "skor": [0.125]}
@@ -113,7 +113,7 @@
 {"kata": "上场", "pilihan": ["sir", "pemainnya", "mengganti", "ferguson"], "skor": [0.056, 0.056, 0.056, 0.056]}
 {"kata": "上學", "pilihan": ["bukannya"], "skor": [0.111]}
 {"kata": "上山", "pilihan": ["menapaki"], "skor": [0.2]}
-{"kata": "上帝", "pilihan": ["ciptaan", "tuhan", "memberkatimu", "terberkatilah"], "skor": [0.493, 0.458, 0.25, 0.2]}
+{"kata": "上帝", "pilihan": ["tuhan", "ciptaan", "memberkatimu", "terberkatilah"], "skor": [0.497, 0.475, 0.248, 0.2]}
 {"kata": "上画", "pilihan": ["papan", "lingkaran"], "skor": [0.1, 0.1]}
 {"kata": "上能", "pilihan": ["web", "laman"], "skor": [0.111, 0.111]}
 {"kata": "上面", "pilihan": ["taruh", "sekolahnya", "diduduki"], "skor": [0.167, 0.143, 0.111]}
@@ -151,8 +151,8 @@
 {"kata": "不難", "pilihan": ["tidaklah"], "skor": [0.222]}
 {"kata": "不顧", "pilihan": ["nasihatku", "mengindahkan"], "skor": [0.167, 0.167]}
 {"kata": "世上", "pilihan": ["kamulah"], "skor": [0.143]}
-{"kata": "世界", "pilihan": ["dunia", "miliar", "mengelilingimu", "pencakar"], "skor": [0.183, 0.143, 0.143, 0.142]}
-{"kata": "世界语", "pilihan": ["esperanto", "zamenhof", "pakar", "oftalmologi"], "skor": [0.161, 0.143, 0.1, 0.1]}
+{"kata": "世界", "pilihan": ["dunia", "miliar", "mengelilingimu", "pendidikan", "pencakar"], "skor": [0.209, 0.143, 0.143, 0.139, 0.142]}
+{"kata": "世界语", "pilihan": ["esperanto", "zamenhof", "pakar", "oftalmologi"], "skor": [0.23, 0.142, 0.1, 0.1]}
 {"kata": "世紀會", "pilihan": ["abad"], "skor": [0.091]}
 {"kata": "丛林", "pilihan": ["rimba"], "skor": [0.2]}
 {"kata": "东京", "pilihan": ["ramai", "dibandingkan"], "skor": [0.167, 0.167]}
@@ -178,7 +178,7 @@
 {"kata": "主要", "pilihan": ["sawit", "penebangan", "indonesia"], "skor": [0.067, 0.067, 0.067]}
 {"kata": "主題", "pilihan": ["topik", "pewawancara"], "skor": [0.143, 0.143]}
 {"kata": "之一", "pilihan": ["hidangan"], "skor": [0.091]}
-{"kata": "之前", "pilihan": ["sumpit", "ketuk", "memakannya"], "skor": [0.1, 0.1, 0.077]}
+{"kata": "之前", "pilihan": ["engkau", "sumpit", "ketuk", "memakannya"], "skor": [0.143, 0.1, 0.1, 0.077]}
 {"kata": "之外", "pilihan": ["kuberikan"], "skor": [0.125]}
 {"kata": "之王", "pilihan": ["rimba"], "skor": [0.2]}
 {"kata": "乌克兰", "pilihan": ["kyiv", "kiev"], "skor": [0.167, 0.167]}
@@ -248,7 +248,7 @@
 {"kata": "代表", "pilihan": ["perserikatan", "bangsa", "palu", "melambangkan"], "skor": [0.2, 0.2, 0.167, 0.167]}
 {"kata": "令人", "pilihan": ["mengejutkan", "menyemangatkan"], "skor": [0.167, 0.111]}
 {"kata": "以償", "pilihan": ["terkabul", "harapannya"], "skor": [0.167, 0.167]}
-{"kata": "以前", "pilihan": ["sebelumnya", "kala", "seenak"], "skor": [0.324, 0.143, 0.125]}
+{"kata": "以前", "pilihan": ["sebelumnya", "kala", "seenak", "tinggali"], "skor": [0.327, 0.143, 0.125, 0.111]}
 {"kata": "以后", "pilihan": ["kelak"], "skor": [0.111]}
 {"kata": "以外", "pilihan": ["selain", "ranjang", "lapuk"], "skor": [0.091, 0.062, 0.062]}
 {"kata": "任何", "pilihan": ["komentar", "majalah", "taruh", "ngapa"], "skor": [0.25, 0.2, 0.167, 0.125]}
@@ -275,7 +275,7 @@
 {"kata": "你们", "pilihan": ["kelasmu", "airmu", "cintai", "membacanya"], "skor": [0.25, 0.25, 0.25, 0.2]}
 {"kata": "你們", "pilihan": ["elevator", "berdua", "rokok", "kotamu"], "skor": [0.2, 0.167, 0.143, 0.143]}
 {"kata": "你养", "pilihan": ["peliharaan"], "skor": [0.25]}
-{"kata": "你好", "pilihan": ["halo", "sore", "kabar", "sukses"], "skor": [0.458, 0.09, 0.089, 0.083]}
+{"kata": "你好", "pilihan": ["halo", "sore", "kabar", "sukses"], "skor": [0.46, 0.09, 0.089, 0.083]}
 {"kata": "你會讀", "pilihan": ["kanji"], "skor": [0.2]}
 {"kata": "你演", "pilihan": ["instrumen"], "skor": [0.1]}
 {"kata": "使用", "pilihan": ["skype", "sumpit", "smithlah", "mengajariku"], "skor": [0.2, 0.1, 0.1, 0.1]}
@@ -314,8 +314,8 @@
 {"kata": "做饭", "pilihan": ["masak"], "skor": [0.111]}
 {"kata": "停止", "pilihan": ["terhenti", "rotasi", "misalnya"], "skor": [0.077, 0.077, 0.077]}
 {"kata": "停車", "pilihan": ["parkir"], "skor": [0.164]}
-{"kata": "偶然", "pilihan": ["sengaja", "kebetulan", "antik"], "skor": [0.173, 0.143, 0.077]}
-{"kata": "傑克", "pilihan": ["jack", "mengandalkan"], "skor": [0.245, 0.2]}
+{"kata": "偶然", "pilihan": ["sengaja", "kebetulan", "antik"], "skor": [0.177, 0.143, 0.077]}
+{"kata": "傑克", "pilihan": ["jack", "mengandalkan"], "skor": [0.251, 0.2]}
 {"kata": "傷害", "pilihan": ["melukaimu", "perkataannya", "menyakitkan"], "skor": [0.2, 0.111, 0.111]}
 {"kata": "價格", "pilihan": ["ubah", "harinya"], "skor": [0.143, 0.143]}
 {"kata": "優格", "pilihan": ["yoghurt"], "skor": [0.2]}
@@ -345,7 +345,7 @@
 {"kata": "八十", "pilihan": ["mangkok", "gram"], "skor": [0.143, 0.143]}
 {"kata": "八点", "pilihan": ["menjemputmu"], "skor": [0.167]}
 {"kata": "公主", "pilihan": ["mario"], "skor": [0.1]}
-{"kata": "公司", "pilihan": ["pengapalan", "seragam", "perusahan", "karyawannya"], "skor": [0.143, 0.1, 0.1, 0.1]}
+{"kata": "公司", "pilihan": ["perusahaan", "pengapalan", "seragam", "perusahan", "karyawannya"], "skor": [0.157, 0.143, 0.1, 0.1, 0.1]}
 {"kata": "公平", "pilihan": ["adil"], "skor": [0.498]}
 {"kata": "公式", "pilihan": ["z", "rumus", "riil", "nol"], "skor": [0.067, 0.067, 0.067, 0.067]}
 {"kata": "公斤", "pilihan": ["kilo"], "skor": [0.143]}
@@ -360,7 +360,7 @@
 {"kata": "关了门", "pilihan": ["menutup"], "skor": [0.167]}
 {"kata": "关于", "pilihan": ["perbintangan"], "skor": [0.2]}
 {"kata": "关联", "pilihan": ["hubungan"], "skor": [0.125]}
-{"kata": "其中", "pilihan": ["kelantan", "hidangan"], "skor": [0.091, 0.091]}
+{"kata": "其中", "pilihan": ["kawanku", "kelantan", "hidangan"], "skor": [0.1, 0.091, 0.091]}
 {"kata": "其他人", "pilihan": ["bagilah"], "skor": [0.125]}
 {"kata": "典故", "pilihan": ["menimpa", "menelaah", "kisah", "kerumitan"], "skor": [0.083, 0.083, 0.083, 0.083]}
 {"kata": "兼職", "pilihan": ["paruh"], "skor": [0.125]}
@@ -388,7 +388,7 @@
 {"kata": "出去", "pilihan": ["keluar"], "skor": [0.226]}
 {"kata": "出来", "pilihan": ["ceritakan", "kebenarannya"], "skor": [0.2, 0.125]}
 {"kata": "出版", "pilihan": ["diterbitkan"], "skor": [0.091]}
-{"kata": "出生", "pilihan": ["lahir", "lennon", "juli"], "skor": [0.374, 0.111, 0.1]}
+{"kata": "出生", "pilihan": ["lahir", "lennon", "juli"], "skor": [0.382, 0.111, 0.1]}
 {"kata": "出神", "pilihan": ["tanganku", "ciptakan"], "skor": [0.067, 0.067]}
 {"kata": "出門", "pilihan": ["semir"], "skor": [0.111]}
 {"kata": "出门", "pilihan": ["malas"], "skor": [0.2]}
@@ -408,7 +408,7 @@
 {"kata": "利物浦", "pilihan": ["tarif", "liverpool"], "skor": [0.143, 0.143]}
 {"kata": "利用", "pilihan": ["mempergunakan"], "skor": [0.143]}
 {"kata": "别动", "pilihan": ["situ", "bergerak"], "skor": [0.125, 0.061]}
-{"kata": "别忘了", "pilihan": ["lupakan", "payungmu"], "skor": [0.121, 0.054]}
+{"kata": "别忘了", "pilihan": ["lupakan", "payungmu"], "skor": [0.173, 0.126]}
 {"kata": "别生气", "pilihan": ["dong"], "skor": [0.5]}
 {"kata": "别碰", "pilihan": ["sentuh"], "skor": [0.493]}
 {"kata": "到达", "pilihan": ["narita"], "skor": [0.167]}
@@ -516,7 +516,7 @@
 {"kata": "可不可以", "pilihan": ["membangunkanku"], "skor": [0.111]}
 {"kata": "可以", "pilihan": ["shinjuku", "memberitahu", "kredit", "mengandalkannya"], "skor": [0.983, 0.491, 0.244, 0.2]}
 {"kata": "可怜", "pilihan": ["malang"], "skor": [0.25]}
-{"kata": "可惜", "pilihan": ["sayangnya", "sayang", "disayangkan"], "skor": [0.25, 0.169, 0.111]}
+{"kata": "可惜", "pilihan": ["sayang", "sayangnya", "disayangkan"], "skor": [0.315, 0.25, 0.111]}
 {"kata": "可憐", "pilihan": ["sayang"], "skor": [0.062]}
 {"kata": "可是", "pilihan": ["ahlinya"], "skor": [0.091]}
 {"kata": "可爱", "pilihan": ["imut"], "skor": [0.167]}
@@ -535,7 +535,7 @@
 {"kata": "合作", "pilihan": ["kooperatif"], "skor": [0.25]}
 {"kata": "同一", "pilihan": ["kupunya", "situasi"], "skor": [0.125, 0.111]}
 {"kata": "同乐", "pilihan": ["rayakan", "meriah"], "skor": [0.333, 0.333]}
-{"kata": "同意", "pilihan": ["sependapat", "setuju"], "skor": [0.333, 0.325]}
+{"kata": "同意", "pilihan": ["setuju", "sependapat"], "skor": [0.348, 0.333]}
 {"kata": "名字", "pilihan": ["namamu", "namanya", "nama", "pasaran"], "skor": [0.477, 0.392, 0.161, 0.143]}
 {"kata": "听到", "pilihan": ["tentangmu", "mempercayai"], "skor": [0.167, 0.067]}
 {"kata": "吵醒", "pilihan": ["bangunin"], "skor": [0.143]}
@@ -589,7 +589,7 @@
 {"kata": "回來", "pilihan": ["sydney", "membawanya", "pas", "gua"], "skor": [0.167, 0.143, 0.091, 0.091]}
 {"kata": "回到", "pilihan": ["dudukmu"], "skor": [0.2]}
 {"kata": "回复", "pilihan": ["menjawabnya"], "skor": [0.167]}
-{"kata": "回家", "pilihan": ["pulang", "medingan", "berkemudi", "mu"], "skor": [0.354, 0.2, 0.143, 0.111]}
+{"kata": "回家", "pilihan": ["pulang", "medingan", "berkemudi", "mu"], "skor": [0.43, 0.2, 0.143, 0.111]}
 {"kata": "回应", "pilihan": ["balasan"], "skor": [0.167]}
 {"kata": "回收", "pilihan": ["mendaur"], "skor": [0.143]}
 {"kata": "回答", "pilihan": ["pertanyaanmu"], "skor": [0.332]}
@@ -651,7 +651,7 @@
 {"kata": "够不够", "pilihan": ["seribu"], "skor": [0.125]}
 {"kata": "大叫", "pilihan": ["membentak"], "skor": [0.2]}
 {"kata": "大学", "pilihan": ["perkuliahan", "oxford", "universitas", "tufts"], "skor": [0.25, 0.143, 0.093, 0.083]}
-{"kata": "大學", "pilihan": ["cambridge", "mark", "harvard"], "skor": [0.125, 0.111, 0.111]}
+{"kata": "大學", "pilihan": ["jurusan", "tempuh", "kuliahnya", "cambridge", "mark"], "skor": [0.143, 0.143, 0.143, 0.125, 0.111]}
 {"kata": "大學時", "pilihan": ["tempuh", "kuliahnya", "jurusan"], "skor": [0.167, 0.167, 0.167]}
 {"kata": "大家", "pilihan": ["disampingnya", "kelak", "semuanya"], "skor": [0.125, 0.111, 0.057]}
 {"kata": "大楼", "pilihan": ["dikenal"], "skor": [0.167]}
@@ -663,14 +663,14 @@
 {"kata": "大腦", "pilihan": ["otak"], "skor": [0.143]}
 {"kata": "大象", "pilihan": ["gajah", "belalai"], "skor": [0.25, 0.25]}
 {"kata": "大農場", "pilihan": ["sawah", "colorado"], "skor": [0.143, 0.143]}
-{"kata": "大阪", "pilihan": ["osaka", "seluas"], "skor": [0.263, 0.2]}
+{"kata": "大阪", "pilihan": ["osaka", "seluas"], "skor": [0.272, 0.2]}
 {"kata": "天上", "pilihan": ["awan", "terkian", "berkerlapan"], "skor": [0.25, 0.167, 0.167]}
 {"kata": "天使", "pilihan": ["malaikat"], "skor": [0.983]}
 {"kata": "天文", "pilihan": ["astronomi", "membahas"], "skor": [0.331, 0.143]}
 {"kata": "天是", "pilihan": ["favoritku"], "skor": [0.1]}
 {"kata": "天横", "pilihan": ["samudera", "mengarungi"], "skor": [0.125, 0.125]}
 {"kata": "天气预报", "pilihan": ["ramalan"], "skor": [0.496]}
-{"kata": "天氣", "pilihan": ["cuaca"], "skor": [0.105]}
+{"kata": "天氣", "pilihan": ["cuaca"], "skor": [0.114]}
 {"kata": "天空", "pilihan": ["langitnya", "cerah"], "skor": [0.495, 0.125]}
 {"kata": "天花板", "pilihan": ["capung"], "skor": [0.143]}
 {"kata": "天變", "pilihan": ["menggelap"], "skor": [0.25]}
@@ -721,7 +721,7 @@
 {"kata": "嬰兒車", "pilihan": ["trotoar", "mendorong"], "skor": [0.1, 0.1]}
 {"kata": "子们", "pilihan": ["surga"], "skor": [0.111]}
 {"kata": "子長", "pilihan": ["gajah", "belalai"], "skor": [0.25, 0.25]}
-{"kata": "字典", "pilihan": ["kamusku", "kamus"], "skor": [0.197, 0.189]}
+{"kata": "字典", "pilihan": ["kamus", "kamusku"], "skor": [0.301, 0.194]}
 {"kata": "学习", "pilihan": ["giat"], "skor": [0.1]}
 {"kata": "学会", "pilihan": ["selaras"], "skor": [0.125]}
 {"kata": "学医", "pilihan": ["kedokteran"], "skor": [0.167]}
@@ -807,7 +807,7 @@
 {"kata": "已經過", "pilihan": ["zaman", "mini"], "skor": [0.2, 0.2]}
 {"kata": "已经", "pilihan": ["kacamata", "hawaii", "potter", "harry"], "skor": [0.167, 0.143, 0.1, 0.1]}
 {"kata": "巴西", "pilihan": ["brasil", "brazil"], "skor": [0.497, 0.25]}
-{"kata": "巴黎", "pilihan": ["paris", "mimpinya"], "skor": [0.879, 0.143]}
+{"kata": "巴黎", "pilihan": ["paris", "mimpinya"], "skor": [0.891, 0.143]}
 {"kata": "市區", "pilihan": ["antarkan"], "skor": [0.2]}
 {"kata": "市場", "pilihan": ["pasar", "supermarketnya"], "skor": [0.333, 0.167]}
 {"kata": "布朗", "pilihan": ["brown"], "skor": [0.167]}
@@ -898,7 +898,7 @@
 {"kata": "忘记", "pilihan": ["lacinya"], "skor": [0.2]}
 {"kata": "忠告", "pilihan": ["nasihatku", "mengindahkan"], "skor": [0.167, 0.167]}
 {"kata": "快乐", "pilihan": ["paskah", "hatiku", "kecilku"], "skor": [0.333, 0.167, 0.143]}
-{"kata": "快樂", "pilihan": ["natal", "aiba"], "skor": [0.206, 0.2]}
+{"kata": "快樂", "pilihan": ["natal", "aiba"], "skor": [0.272, 0.2]}
 {"kata": "快点", "pilihan": ["dibikin"], "skor": [0.125]}
 {"kata": "快车", "pilihan": ["bandingkan"], "skor": [0.111]}
 {"kata": "快點", "pilihan": ["buruan", "cepatlah"], "skor": [0.167, 0.164]}
@@ -979,7 +979,7 @@
 {"kata": "我要", "pilihan": ["pedang", "bersenang", "puncak", "kitadake"], "skor": [0.25, 0.25, 0.167, 0.167]}
 {"kata": "我覺", "pilihan": ["rokmu"], "skor": [0.125]}
 {"kata": "我讀", "pilihan": ["mendebarkan"], "skor": [0.125]}
-{"kata": "我该", "pilihan": ["seksual", "hasrat", "bawa"], "skor": [0.125, 0.125, 0.1]}
+{"kata": "我该", "pilihan": ["bawa", "seksual", "hasrat"], "skor": [0.133, 0.125, 0.125]}
 {"kata": "我載", "pilihan": ["menurunkanmu"], "skor": [0.2]}
 {"kata": "我還", "pilihan": ["menentukannya"], "skor": [0.25]}
 {"kata": "戒酒", "pilihan": ["si", "memberitahu"], "skor": [0.2, 0.1]}
@@ -1047,7 +1047,7 @@
 {"kata": "捐過", "pilihan": ["mendonorkan"], "skor": [0.2]}
 {"kata": "据我所知", "pilihan": ["desus", "desas"], "skor": [0.143, 0.143]}
 {"kata": "捷克", "pilihan": ["ceko"], "skor": [0.167]}
-{"kata": "掉落", "pilihan": ["tumpah", "cucuran", "bubungan", "batang"], "skor": [0.1, 0.1, 0.1, 0.1]}
+{"kata": "掉落", "pilihan": ["tumpah", "rumpunnya", "rumpun", "cucuran", "bubungan"], "skor": [0.111, 0.111, 0.111, 0.111, 0.1]}
 {"kata": "排球", "pilihan": ["voli"], "skor": [0.985]}
 {"kata": "掛在", "pilihan": ["menggantung", "kalender", "sangkutan", "gantung"], "skor": [0.167, 0.167, 0.125, 0.125]}
 {"kata": "採訪", "pilihan": ["topik", "pewawancara"], "skor": [0.143, 0.143]}
@@ -1085,7 +1085,7 @@
 {"kata": "收拾", "pilihan": ["mengepaknya"], "skor": [0.125]}
 {"kata": "收集", "pilihan": ["mengoleksi", "koleksi"], "skor": [0.489, 0.2]}
 {"kata": "收音", "pilihan": ["besarkan", "radiomu", "radionya"], "skor": [0.167, 0.111, 0.075]}
-{"kata": "收音机", "pilihan": ["radionya"], "skor": [0.115]}
+{"kata": "收音机", "pilihan": ["radionya"], "skor": [0.191]}
 {"kata": "改变", "pilihan": ["pikiranmu"], "skor": [0.111]}
 {"kata": "改正", "pilihan": ["luxemburg", "berkas"], "skor": [0.083, 0.083]}
 {"kata": "改變", "pilihan": ["pikiran"], "skor": [0.494]}
@@ -1135,13 +1135,13 @@
 {"kata": "日内瓦", "pilihan": ["jenewa"], "skor": [0.111]}
 {"kata": "日出", "pilihan": ["maret"], "skor": [0.091]}
 {"kata": "日期", "pilihan": ["mengundur", "batas"], "skor": [0.1, 0.1]}
-{"kata": "日本", "pilihan": ["jepang", "melanda", "dikelilingi", "fujinya"], "skor": [0.338, 0.25, 0.25, 0.2]}
+{"kata": "日本", "pilihan": ["jepang", "melanda", "dikelilingi", "fujinya"], "skor": [0.353, 0.25, 0.25, 0.2]}
 {"kata": "日語", "pilihan": ["giat"], "skor": [0.071]}
 {"kata": "日语", "pilihan": ["contohnya"], "skor": [0.1]}
 {"kata": "旧书", "pilihan": ["menyingkirkan", "lamanya"], "skor": [0.125, 0.125]}
 {"kata": "早上", "pilihan": ["muka", "ulangan", "membangunkanku", "pagi"], "skor": [0.2, 0.143, 0.111, 0.091]}
 {"kata": "早安", "pilihan": ["nunggu"], "skor": [0.1]}
-{"kata": "早日", "pilihan": ["sembuh"], "skor": [0.254]}
+{"kata": "早日", "pilihan": ["sembuh", "lekas"], "skor": [0.263, 0.25]}
 {"kata": "早睡早起", "pilihan": ["kesehatannya"], "skor": [0.091]}
 {"kata": "早餐", "pilihan": ["sarapan", "dadar"], "skor": [0.584, 0.167]}
 {"kata": "早點", "pilihan": ["menghalangimu"], "skor": [0.166]}
@@ -1149,7 +1149,7 @@
 {"kata": "时间", "pilihan": ["tesis", "menjelaskan"], "skor": [0.091, 0.091]}
 {"kata": "昆明", "pilihan": ["kunming"], "skor": [0.167]}
 {"kata": "明人", "pilihan": ["bijak"], "skor": [0.143]}
-{"kata": "明天", "pilihan": ["besok", "dilaksanakan", "tahunnya", "ketemu"], "skor": [0.578, 0.2, 0.167, 0.163]}
+{"kata": "明天", "pilihan": ["besok", "dilaksanakan", "ketemu", "membangunkanku", "tahunnya"], "skor": [0.589, 0.2, 0.168, 0.111, 0.167]}
 {"kata": "明早", "pilihan": ["menjemputmu"], "skor": [0.167]}
 {"kata": "明白", "pilihan": ["perasaanmu", "maksud", "ucapanmu"], "skor": [0.167, 0.143, 0.111]}
 {"kata": "易學", "pilihan": ["baginya"], "skor": [0.091]}
@@ -1157,7 +1157,7 @@
 {"kata": "星座", "pilihan": ["zodiakmu"], "skor": [0.143]}
 {"kata": "星星", "pilihan": ["perbintangan", "terkian", "berkerlapan", "telanjang"], "skor": [0.2, 0.167, 0.167, 0.143]}
 {"kata": "星是", "pilihan": ["saturnus", "raksasa"], "skor": [0.306, 0.111]}
-{"kata": "星期", "pilihan": ["terun"], "skor": [0.167]}
+{"kata": "星期", "pilihan": ["minggu", "sabtu", "terun", "jumat"], "skor": [0.262, 0.2, 0.167, 0.167]}
 {"kata": "星期一", "pilihan": ["panasnya"], "skor": [0.1]}
 {"kata": "星期二", "pilihan": ["selasa"], "skor": [0.292]}
 {"kata": "星期五", "pilihan": ["jumat"], "skor": [0.346]}
@@ -1176,7 +1176,7 @@
 {"kata": "晕晕乎乎", "pilihan": ["pusing"], "skor": [0.2]}
 {"kata": "晚上", "pilihan": ["bersinar"], "skor": [0.167]}
 {"kata": "晚安", "pilihan": ["timmy"], "skor": [0.25]}
-{"kata": "暑假", "pilihan": ["liburan", "panasnya"], "skor": [0.25, 0.1]}
+{"kata": "暑假", "pilihan": ["liburan", "panasnya"], "skor": [0.251, 0.1]}
 {"kata": "暴风雨", "pilihan": ["terperangkap"], "skor": [0.167]}
 {"kata": "更明", "pilihan": ["rasional"], "skor": [0.167]}
 {"kata": "曼谷", "pilihan": ["bangkok"], "skor": [0.2]}
@@ -1202,7 +1202,7 @@
 {"kata": "有害", "pilihan": ["efek"], "skor": [0.111]}
 {"kata": "有志者事竟成", "pilihan": ["kemauan"], "skor": [0.5]}
 {"kata": "有意", "pilihan": ["kelihatannya"], "skor": [0.2]}
-{"kata": "有时", "pilihan": ["kadang"], "skor": [0.22]}
+{"kata": "有时", "pilihan": ["kadang"], "skor": [0.28]}
 {"kata": "有点", "pilihan": ["udaranya"], "skor": [0.25]}
 {"kata": "有点儿", "pilihan": ["tersentuh"], "skor": [0.25]}
 {"kata": "有用", "pilihan": ["berguna"], "skor": [0.143]}
@@ -1346,7 +1346,7 @@
 {"kata": "海王星", "pilihan": ["neptunus", "kedelapan"], "skor": [0.167, 0.167]}
 {"kata": "海關", "pilihan": ["petugas", "diperiksa", "cukai", "bea"], "skor": [0.125, 0.125, 0.125, 0.125]}
 {"kata": "海龟", "pilihan": ["reptil"], "skor": [0.25]}
-{"kata": "消失", "pilihan": ["menghilang"], "skor": [0.083]}
+{"kata": "消失", "pilihan": ["menghilang"], "skor": [0.146]}
 {"kata": "消息", "pilihan": ["menyemangatkan", "mempercayai"], "skor": [0.111, 0.067]}
 {"kata": "涉及", "pilihan": ["membahas"], "skor": [0.143]}
 {"kata": "深度", "pilihan": ["sungainya", "mengukur"], "skor": [0.125, 0.125]}
@@ -1437,7 +1437,7 @@
 {"kata": "球體", "pilihan": ["magnet"], "skor": [0.083]}
 {"kata": "理发店", "pilihan": ["dipotong"], "skor": [0.167]}
 {"kata": "理念", "pilihan": ["konsep"], "skor": [0.25]}
-{"kata": "理解", "pilihan": ["dipahami", "dibicarakan"], "skor": [0.125, 0.125]}
+{"kata": "理解", "pilihan": ["dipahami", "dibicarakan"], "skor": [0.143, 0.125]}
 {"kata": "理论", "pilihan": ["teorinya"], "skor": [0.167]}
 {"kata": "琴家", "pilihan": ["pianis", "bapaknya"], "skor": [0.249, 0.071]}
 {"kata": "瑞典", "pilihan": ["swedia"], "skor": [0.2]}
@@ -1488,7 +1488,7 @@
 {"kata": "發出", "pilihan": ["meregangkan", "kretek"], "skor": [0.072, 0.072]}
 {"kata": "發明", "pilihan": ["edison"], "skor": [0.167]}
 {"kata": "發現", "pilihan": ["radium", "tercatat", "penemuan", "antik"], "skor": [0.2, 0.091, 0.091, 0.077]}
-{"kata": "發生", "pilihan": ["dick", "terjadi", "kebetulan", "kecelakaan"], "skor": [0.167, 0.165, 0.143, 0.141]}
+{"kata": "發生", "pilihan": ["terjadi", "dick", "kebetulan", "kecelakaan"], "skor": [0.168, 0.167, 0.143, 0.121]}
 {"kata": "發音", "pilihan": ["pelafalanmu"], "skor": [0.143]}
 {"kata": "白人", "pilihan": ["tersangkanya", "kaukasia"], "skor": [0.167, 0.167]}
 {"kata": "白猫", "pilihan": ["putih", "entah"], "skor": [0.12, 0.091]}
@@ -1500,7 +1500,7 @@
 {"kata": "盤子", "pilihan": ["piringnya"], "skor": [0.333]}
 {"kata": "目標", "pilihan": ["tujuan"], "skor": [0.2]}
 {"kata": "直升", "pilihan": ["pemerintah", "helikopter"], "skor": [0.1, 0.1]}
-{"kata": "相信", "pilihan": ["percaya", "claus", "percayalah", "kusampaikan"], "skor": [0.382, 0.2, 0.167, 0.167]}
+{"kata": "相信", "pilihan": ["percaya", "mempercayai", "claus", "percayalah", "kusampaikan"], "skor": [0.424, 0.313, 0.25, 0.167, 0.167]}
 {"kata": "相当", "pilihan": ["relatif"], "skor": [0.2]}
 {"kata": "相機", "pilihan": ["dapatkan"], "skor": [0.167]}
 {"kata": "省省", "pilihan": ["ampun"], "skor": [0.167]}
@@ -1563,9 +1563,9 @@
 {"kata": "穿着", "pilihan": ["pemakaian", "cucilah"], "skor": [0.167, 0.167]}
 {"kata": "穿著", "pilihan": ["gaunmu"], "skor": [0.167]}
 {"kata": "突然", "pilihan": ["padam"], "skor": [0.2]}
-{"kata": "窗戶", "pilihan": ["jendelanya"], "skor": [0.128]}
+{"kata": "窗戶", "pilihan": ["jendelanya"], "skor": [0.13]}
 {"kata": "笑声", "pilihan": ["tawanya", "matian"], "skor": [0.167, 0.167]}
-{"kata": "第一次", "pilihan": ["menunggangi", "kalinya"], "skor": [0.331, 0.331]}
+{"kata": "第一次", "pilihan": ["kalinya", "menunggangi"], "skor": [0.879, 0.319]}
 {"kata": "第九", "pilihan": ["halaman"], "skor": [0.485]}
 {"kata": "第五", "pilihan": ["penjualan"], "skor": [0.167]}
 {"kata": "第八个", "pilihan": ["neptunus", "kedelapan"], "skor": [0.167, 0.167]}
@@ -1575,7 +1575,7 @@
 {"kata": "简直", "pilihan": ["mempercayai"], "skor": [0.067]}
 {"kata": "管好", "pilihan": ["urusi"], "skor": [0.062]}
 {"kata": "箭头", "pilihan": ["panah", "dihalui"], "skor": [0.167, 0.167]}
-{"kata": "箱子", "pilihan": ["kotak", "berisi"], "skor": [0.347, 0.143]}
+{"kata": "箱子", "pilihan": ["kotak", "bukalah", "berisi"], "skor": [0.374, 0.333, 0.167]}
 {"kata": "箱根", "pilihan": ["hakone", "berkendara"], "skor": [0.143, 0.143]}
 {"kata": "箱裡", "pilihan": ["yoghurt"], "skor": [0.2]}
 {"kata": "節食", "pilihan": ["diet"], "skor": [0.25]}
@@ -1586,7 +1586,7 @@
 {"kata": "約翰", "pilihan": ["john", "sakunya"], "skor": [0.151, 0.125]}
 {"kata": "紅色", "pilihan": ["sport", "terusan", "dipakainya"], "skor": [0.125, 0.1, 0.1]}
 {"kata": "紅蘋", "pilihan": ["tornike"], "skor": [0.125]}
-{"kata": "紐約", "pilihan": ["york", "new"], "skor": [0.117, 0.117]}
+{"kata": "紐約", "pilihan": ["york", "new"], "skor": [0.194, 0.194]}
 {"kata": "紐西蘭", "pilihan": ["selandia"], "skor": [0.2]}
 {"kata": "純粹", "pilihan": ["menghadiri", "bersosialisasi"], "skor": [0.091, 0.091]}
 {"kata": "素描", "pilihan": ["sketsa", "jiro"], "skor": [0.125, 0.125]}
@@ -1615,7 +1615,7 @@
 {"kata": "總會", "pilihan": ["membentak"], "skor": [0.2]}
 {"kata": "繩子", "pilihan": ["tali", "pegang"], "skor": [0.333, 0.167]}
 {"kata": "繼續", "pilihan": ["teruslah"], "skor": [0.488]}
-{"kata": "红色", "pilihan": ["antares", "pecahkan"], "skor": [0.125, 0.077]}
+{"kata": "红色", "pilihan": ["antares", "pecahkan"], "skor": [0.143, 0.077]}
 {"kata": "约翰", "pilihan": ["lennon", "john"], "skor": [0.111, 0.101]}
 {"kata": "纸箱", "pilihan": ["kardus", "simpan", "diambil"], "skor": [0.083, 0.083, 0.083]}
 {"kata": "经常", "pilihan": ["absen"], "skor": [0.25]}
@@ -1637,19 +1637,19 @@
 {"kata": "美元", "pilihan": ["berhutang", "dollar", "seharga", "sewa"], "skor": [0.167, 0.143, 0.111, 0.083]}
 {"kata": "美味", "pilihan": ["kuemu"], "skor": [0.2]}
 {"kata": "美国", "pilihan": ["serikat", "kedokteran", "amerika"], "skor": [0.491, 0.167, 0.074]}
-{"kata": "美國", "pilihan": ["amerika", "mengibarkan", "nasa"], "skor": [0.188, 0.167, 0.083]}
+{"kata": "美國", "pilihan": ["amerika", "mengibarkan", "nasa"], "skor": [0.239, 0.166, 0.083]}
 {"kata": "美梦", "pilihan": ["mimpi"], "skor": [0.111]}
-{"kata": "美的", "pilihan": ["terjun"], "skor": [0.125]}
+{"kata": "美的", "pilihan": ["sempurna", "retak", "gading", "cacatnya", "terjun"], "skor": [0.237, 0.199, 0.199, 0.199, 0.125]}
 {"kata": "美麗", "pilihan": ["italy"], "skor": [0.143]}
 {"kata": "義務", "pilihan": ["tanggungjawab"], "skor": [0.167]}
 {"kata": "義大利", "pilihan": ["italy"], "skor": [0.143]}
 {"kata": "習慣", "pilihan": ["terbiasa"], "skor": [0.497]}
 {"kata": "翘课", "pilihan": ["absen"], "skor": [0.25]}
 {"kata": "翻譯", "pilihan": ["terjemahan", "google"], "skor": [0.143, 0.143]}
-{"kata": "翻译", "pilihan": ["tesis", "dipengaruhi", "menerjemahkan"], "skor": [0.091, 0.07, 0.062]}
+{"kata": "翻译", "pilihan": ["dipengaruhi", "menerjemahkan", "tesis"], "skor": [0.147, 0.115, 0.091]}
 {"kata": "老人", "pilihan": ["claus", "sinterklas", "kutub"], "skor": [0.2, 0.167, 0.167]}
 {"kata": "老婆", "pilihan": ["istri", "seksual", "hasrat"], "skor": [0.135, 0.125, 0.125]}
-{"kata": "老师", "pilihan": ["gurumu"], "skor": [0.09]}
+{"kata": "老师", "pilihan": ["gurumu"], "skor": [0.134]}
 {"kata": "老師", "pilihan": ["guruku", "aula"], "skor": [0.2, 0.125]}
 {"kata": "老板", "pilihan": ["napas"], "skor": [0.1]}
 {"kata": "老鼠", "pilihan": ["tikus", "penakut", "entah"], "skor": [0.483, 0.167, 0.091]}
@@ -1763,7 +1763,7 @@
 {"kata": "西亚", "pilihan": ["sawit", "penebangan", "indonesia"], "skor": [0.067, 0.067, 0.067]}
 {"kata": "西在", "pilihan": ["sumpit"], "skor": [0.1]}
 {"kata": "西弄", "pilihan": ["kacamatanya"], "skor": [0.143]}
-{"kata": "西班牙", "pilihan": ["spanyol"], "skor": [0.247]}
+{"kata": "西班牙", "pilihan": ["spanyol"], "skor": [0.29]}
 {"kata": "要命", "pilihan": ["rela"], "skor": [0.167]}
 {"kata": "要少", "pilihan": ["kurangi"], "skor": [0.2]}
 {"kata": "要成", "pilihan": ["ditakdirkan"], "skor": [0.125]}
@@ -1786,7 +1786,7 @@
 {"kata": "討論", "pilihan": ["mendiskusikannya", "gunanya", "mendiskusikan"], "skor": [0.2, 0.2, 0.143]}
 {"kata": "訓練", "pilihan": ["pelatihan"], "skor": [0.333]}
 {"kata": "記住", "pilihan": ["ingatlah", "situasi"], "skor": [0.975, 0.111]}
-{"kata": "記得", "pilihan": ["mengingatmu"], "skor": [0.06]}
+{"kata": "記得", "pilihan": ["mengingatmu"], "skor": [0.101]}
 {"kata": "訪客", "pilihan": ["tamunya"], "skor": [0.167]}
 {"kata": "設法", "pilihan": ["mario"], "skor": [0.1]}
 {"kata": "設計師", "pilihan": ["desainer"], "skor": [0.167]}
@@ -1834,7 +1834,7 @@
 {"kata": "语里", "pilihan": ["maroko", "maghrib", "al"], "skor": [0.1, 0.1, 0.1]}
 {"kata": "说话", "pilihan": ["yah", "ngomongnya", "relatif", "keller"], "skor": [0.25, 0.25, 0.2, 0.091]}
 {"kata": "说谎", "pilihan": ["perbuatan"], "skor": [0.167]}
-{"kata": "请原谅", "pilihan": ["maafkan"], "skor": [0.087]}
+{"kata": "请原谅", "pilihan": ["maafkan"], "skor": [0.122]}
 {"kata": "请问", "pilihan": ["metro", "georgia", "secangkir"], "skor": [0.167, 0.125, 0.062]}
 {"kata": "读完", "pilihan": ["potter", "harry"], "skor": [0.1, 0.1]}
 {"kata": "谈判", "pilihan": ["negosiasinya", "dibatalkan"], "skor": [0.25, 0.25]}
@@ -1859,9 +1859,9 @@
 {"kata": "走近", "pilihan": ["dekati"], "skor": [0.167]}
 {"kata": "起來", "pilihan": ["kelihatan", "gaun", "kedengarannya", "aula"], "skor": [0.198, 0.198, 0.125, 0.125]}
 {"kata": "起初", "pilihan": ["bebicara"], "skor": [0.143]}
-{"kata": "起床", "pilihan": ["bangun", "bangunkan", "sewaktu", "membangunkanku"], "skor": [0.303, 0.246, 0.2, 0.111]}
+{"kata": "起床", "pilihan": ["kasur", "bangun", "bangunkan", "sewaktu", "membangunkanku"], "skor": [0.5, 0.283, 0.237, 0.2, 0.111]}
 {"kata": "起搏器", "pilihan": ["pacu", "jantung", "alat"], "skor": [0.167, 0.167, 0.056]}
-{"kata": "起来", "pilihan": ["kaum", "buruh", "angkat", "menyanyi"], "skor": [0.167, 0.167, 0.15, 0.143]}
+{"kata": "起来", "pilihan": ["angkat", "kaum", "buruh", "menyanyi"], "skor": [0.176, 0.167, 0.167, 0.143]}
 {"kata": "起立", "pilihan": ["berdiri"], "skor": [0.25]}
 {"kata": "超級", "pilihan": ["supermarketnya"], "skor": [0.167]}
 {"kata": "超越", "pilihan": ["rintangan"], "skor": [0.167]}
@@ -1906,7 +1906,7 @@
 {"kata": "这座", "pilihan": ["tingginya", "dpl", "meletus", "berapi"], "skor": [0.167, 0.167, 0.111, 0.111]}
 {"kata": "这张", "pilihan": ["singkirkan"], "skor": [0.167]}
 {"kata": "这是", "pilihan": ["sayangnya", "mengakhiri", "kipas", "jenis"], "skor": [0.25, 0.167, 0.167, 0.167]}
-{"kata": "这条", "pilihan": ["bermuara", "melaluinya", "warnanya"], "skor": [0.167, 0.143, 0.095]}
+{"kata": "这条", "pilihan": ["bermuara", "melaluinya", "warnanya"], "skor": [0.2, 0.143, 0.095]}
 {"kata": "这样", "pilihan": ["nakutiku", "menakut"], "skor": [0.167, 0.167]}
 {"kata": "这汤", "pilihan": ["bikinnya"], "skor": [0.2]}
 {"kata": "这种", "pilihan": ["teknologi", "semacam", "kelebihan"], "skor": [0.125, 0.111, 0.062]}
@@ -1917,7 +1917,7 @@
 {"kata": "这间", "pilihan": ["sinar"], "skor": [0.167]}
 {"kata": "进口", "pilihan": ["mengurangi", "impor"], "skor": [0.125, 0.125]}
 {"kata": "进度", "pilihan": ["signifikan", "menimbulkan", "insiden", "dampak"], "skor": [0.125, 0.125, 0.125, 0.125]}
-{"kata": "进来", "pilihan": ["masuklah"], "skor": [0.262]}
+{"kata": "进来", "pilihan": ["masuklah"], "skor": [0.273]}
 {"kata": "进站", "pilihan": ["jenewa"], "skor": [0.111]}
 {"kata": "远离", "pilihan": ["jauhkan"], "skor": [0.143]}
 {"kata": "连续", "pilihan": ["berjam"], "skor": [0.143]}
@@ -1993,7 +1993,7 @@
 {"kata": "還不懂", "pilihan": ["penjumlahan"], "skor": [0.167]}
 {"kata": "還在", "pilihan": ["berhubungan"], "skor": [0.143]}
 {"kata": "還是", "pilihan": ["timbel"], "skor": [0.1]}
-{"kata": "還沒來", "pilihan": ["bisnya"], "skor": [0.25]}
+{"kata": "還沒來", "pilihan": ["bisnya"], "skor": [0.333]}
 {"kata": "還沒有", "pilihan": ["komentar", "grace"], "skor": [0.25, 0.167]}
 {"kata": "那不勒斯", "pilihan": ["naples"], "skor": [0.111]}
 {"kata": "那个", "pilihan": ["peter", "pasaran", "akulah"], "skor": [0.143, 0.143, 0.111]}
@@ -2043,7 +2043,7 @@
 {"kata": "鐘能", "pilihan": ["mengetik"], "skor": [0.125]}
 {"kata": "钢琴", "pilihan": ["selain", "pianonya"], "skor": [0.091, 0.083]}
 {"kata": "钢笔", "pilihan": ["sebagus", "pulpen"], "skor": [0.111, 0.1]}
-{"kata": "铅笔", "pilihan": ["pensil"], "skor": [0.083]}
+{"kata": "铅笔", "pilihan": ["pensil"], "skor": [0.102]}
 {"kata": "铅笔头", "pilihan": ["ujung", "pensilnya"], "skor": [0.25, 0.25]}
 {"kata": "银行", "pilihan": ["pos", "bank"], "skor": [0.143, 0.052]}
 {"kata": "错误", "pilihan": ["mengakui"], "skor": [0.269]}
@@ -2055,7 +2055,7 @@
 {"kata": "閉嘴", "pilihan": ["diamlah", "bacot"], "skor": [0.5, 0.5]}
 {"kata": "閉眼", "pilihan": ["pejamkan"], "skor": [0.333]}
 {"kata": "開卡車", "pilihan": ["truknya", "dallas"], "skor": [0.2, 0.2]}
-{"kata": "開始", "pilihan": ["dimulai", "mulai", "embarkasinya", "ajaran"], "skor": [0.35, 0.185, 0.143, 0.143]}
+{"kata": "開始", "pilihan": ["dimulai", "mulai", "embarkasinya", "ajaran"], "skor": [0.353, 0.166, 0.143, 0.143]}
 {"kata": "開心", "pilihan": ["liburanmu", "menikmati"], "skor": [0.2, 0.067]}
 {"kata": "開放", "pilihan": ["renangnya"], "skor": [0.199]}
 {"kata": "開火", "pilihan": ["tembak"], "skor": [0.147]}
@@ -2080,7 +2080,7 @@
 {"kata": "附近", "pilihan": ["apartemen"], "skor": [0.125]}
 {"kata": "陌生人", "pilihan": ["dikenal"], "skor": [0.167]}
 {"kata": "院而", "pilihan": ["viharanya", "kuil"], "skor": [0.091, 0.091]}
-{"kata": "除了", "pilihan": ["kuberikan", "selain", "ranjang", "lapuk"], "skor": [0.125, 0.091, 0.062, 0.062]}
+{"kata": "除了", "pilihan": ["kecuali", "kuberikan", "selain", "ranjang", "lapuk"], "skor": [0.135, 0.125, 0.091, 0.062, 0.062]}
 {"kata": "除掉", "pilihan": ["pecat"], "skor": [0.111]}
 {"kata": "除非", "pilihan": ["remnya"], "skor": [0.083]}
 {"kata": "陷阱", "pilihan": ["jebakan"], "skor": [0.985]}
@@ -2094,7 +2094,7 @@
 {"kata": "雜的", "pilihan": ["otak"], "skor": [0.143]}
 {"kata": "雞肉", "pilihan": ["ayamnya", "ayam", "matang"], "skor": [0.25, 0.2, 0.125]}
 {"kata": "離婚", "pilihan": ["perceraian", "bercerai"], "skor": [0.975, 0.2]}
-{"kata": "離樹幹", "pilihan": ["tumpah", "cucuran", "bubungan", "batang"], "skor": [0.1, 0.1, 0.1, 0.1]}
+{"kata": "離樹幹", "pilihan": ["tumpah", "rumpunnya", "rumpun", "cucuran", "bubungan"], "skor": [0.111, 0.111, 0.111, 0.111, 0.1]}
 {"kata": "離開", "pilihan": ["susan", "pas", "gua", "entar"], "skor": [0.143, 0.091, 0.091, 0.091]}
 {"kata": "難堪", "pilihan": ["bermaksud"], "skor": [0.143]}
 {"kata": "雪梨", "pilihan": ["sydney"], "skor": [0.167]}
@@ -2168,3 +2168,22 @@
 {"kata": "黑板", "pilihan": ["papan", "lingkaran"], "skor": [0.1, 0.1]}
 {"kata": "黑猫", "pilihan": ["entah"], "skor": [0.091]}
 {"kata": "黑貓", "pilihan": ["menyebabkan", "kesialan"], "skor": [0.111, 0.111]}
+{"kata": "不知", "pilihan": ["esok"], "skor": [0.125]}
+{"kata": "受傷", "pilihan": ["engkau"], "skor": [0.143]}
+{"kata": "土星", "pilihan": ["saturnus", "raksasa"], "skor": [0.272, 0.125]}
+{"kata": "天大", "pilihan": ["pencakar", "khalifa", "burj"], "skor": [0.109, 0.109, 0.109]}
+{"kata": "天气", "pilihan": ["esok"], "skor": [0.125]}
+{"kata": "太平洋", "pilihan": ["pasifik", "samudra", "bermuara", "samudera"], "skor": [0.487, 0.438, 0.2, 0.143]}
+{"kata": "女儿", "pilihan": ["perempuannya"], "skor": [0.11]}
+{"kata": "妹妹", "pilihan": ["adikmu"], "skor": [0.167]}
+{"kata": "巴士", "pilihan": ["bisnya", "halte"], "skor": [0.333, 0.186]}
+{"kata": "愛麗絲", "pilihan": ["alice"], "skor": [0.12]}
+{"kata": "愿意", "pilihan": ["akankah"], "skor": [0.2]}
+{"kata": "木星", "pilihan": ["jupiter", "raksasa"], "skor": [0.307, 0.125]}
+{"kata": "葡萄", "pilihan": ["anggur", "sebotol"], "skor": [0.852, 0.2]}
+{"kata": "蘋果", "pilihan": ["apelnya", "apel", "kupaslah", "kupas"], "skor": [0.903, 0.263, 0.2, 0.2]}
+{"kata": "試試", "pilihan": ["mencobanya"], "skor": [0.1]}
+{"kata": "道明", "pilihan": ["esok"], "skor": [0.125]}
+{"kata": "钱包", "pilihan": ["dompetku"], "skor": [0.101]}
+{"kata": "阿拉伯", "pilihan": ["arab", "dipahami", "maroko", "maghrib"], "skor": [0.453, 0.143, 0.111, 0.111]}
+{"kata": "非洲", "pilihan": ["afrika"], "skor": [0.79]}

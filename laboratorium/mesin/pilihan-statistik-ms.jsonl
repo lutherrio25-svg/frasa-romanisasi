@@ -1201,3 +1201,114 @@
 {"kata": "አሰናይኩም", "pilihan": ["selamat"]}
 {"kata": "ⴼⵓⵜⵜ", "pilihan": ["salah"]}
 {"kata": "ⵣⴽⴽⵜ", "pilihan": ["hentikan"]}
+{"kata": "ada", "pilihan": ["meja", "ada", "tetapi", "punya"]}
+{"kata": "apabila", "pilihan": ["ketika", "besar", "saat", "sudah"]}
+{"kata": "bahawa", "pilihan": ["bahwa", "kalau", "pernah", "tahu"]}
+{"kata": "bapanya", "pilihan": ["tuanya", "ayahnya", "orang", "dia"]}
+{"kata": "beberapa", "pilihan": ["beberapa", "di", "saya"]}
+{"kata": "begitu", "pilihan": ["begitu", "tidak"]}
+{"kata": "berbahasa", "pilihan": ["inggris", "bisa", "dia"]}
+{"kata": "besar", "pilihan": ["besar"]}
+{"kata": "buat", "pilihan": ["ngapain", "melakukan", "lakukan", "lagi"]}
+{"kata": "cara", "pilihan": ["menyelesaikan", "cara", "masalah", "tidak"]}
+{"kata": "cinta", "pilihan": ["cinta"]}
+{"kata": "cuba", "pilihan": ["coba", "mencoba"]}
+{"kata": "cuma", "pilihan": ["aku"]}
+{"kata": "dalam", "pilihan": ["dalam", "mandi", "kamar", "banyak"]}
+{"kata": "dapat", "pilihan": ["menyelesaikan", "dapat", "bisa", "karena"]}
+{"kata": "daripada", "pilihan": ["terbuat", "daripada", "lebih", "dari"]}
+{"kata": "dekat", "pilihan": ["di"]}
+{"kata": "depan", "pilihan": ["di"]}
+{"kata": "dimana", "pilihan": ["di"]}
+{"kata": "diri", "pilihan": ["diri", "sendiri", "pernah", "untuk"]}
+{"kata": "dua", "pilihan": ["dua", "ekor", "waktu", "untuk"]}
+{"kata": "dunia", "pilihan": ["dunia", "di"]}
+{"kata": "hasil", "pilihan": ["dan"]}
+{"kata": "hidup", "pilihan": ["hidup", "dan", "yang"]}
+{"kata": "ia", "pilihan": ["itu", "ini", "tidak", "di"]}
+{"kata": "ibu", "pilihan": ["tuanya", "ibu", "orang"]}
+{"kata": "ingin", "pilihan": ["penasaran", "besar", "menjadi", "mau"]}
+{"kata": "jadi", "pilihan": ["jadi", "apa"]}
+{"kata": "jika", "pilihan": ["jika", "dia"]}
+{"kata": "kalau", "pilihan": ["kalau", "itu", "akan"]}
+{"kata": "kamu", "pilihan": ["paris", "pernah", "kau", "kamu"]}
+{"kata": "katakan", "pilihan": ["yang", "aku"]}
+{"kata": "kehidupan", "pilihan": ["hidup", "yang", "tidak"]}
+{"kata": "kelihatan", "pilihan": ["terlihat"]}
+{"kata": "kemalangan", "pilihan": ["kecelakaan", "satu"]}
+{"kata": "kepada", "pilihan": ["kepada", "tuhan", "percaya", "kami"]}
+{"kata": "kini", "pilihan": ["saat", "ini"]}
+{"kata": "lain", "pilihan": ["lain", "orang", "dan", "yang"]}
+{"kata": "lakukan", "pilihan": ["lakukan", "sedang", "apa", "kita"]}
+{"kata": "lama", "pilihan": ["lama", "dengan", "tidak", "dia"]}
+{"kata": "lebih", "pilihan": ["daripada", "lebih", "baik", "tom"]}
+{"kata": "makanan", "pilihan": ["makanan", "apa"]}
+{"kata": "masa", "pilihan": ["mantan", "majikan", "konferensi", "waktu"]}
+{"kata": "masalah", "pilihan": ["menyelesaikan", "masalah", "cara", "yang"]}
+{"kata": "meletakkan", "pilihan": ["untuk"]}
+{"kata": "melihat", "pilihan": ["melihat", "dan"]}
+{"kata": "memberitahu", "pilihan": ["memberi", "tahu", "tom", "saya"]}
+{"kata": "membuat", "pilihan": ["membuat", "akan", "yang", "aku"]}
+{"kata": "mempunyai", "pilihan": ["mempunyai", "memiliki", "punya", "teman"]}
+{"kata": "menarik", "pilihan": ["menarik", "yang"]}
+{"kata": "mencari", "pilihan": ["mencari"]}
+{"kata": "mendengar", "pilihan": ["mendengar", "yang", "aku", "dia"]}
+{"kata": "menerima", "pilihan": ["menerima"]}
+{"kata": "menjadi", "pilihan": ["menjadi", "seorang", "akan", "aku"]}
+{"kata": "menulis", "pilihan": ["menulis"]}
+{"kata": "menyelesaikan", "pilihan": ["menyelesaikan", "cara", "masalah", "untuk"]}
+{"kata": "minit", "pilihan": ["menit"]}
+{"kata": "nampak", "pilihan": ["mantan", "majikan", "konferensi", "melihat"]}
+{"kata": "nanti", "pilihan": ["nanti", "kalau", "akan", "kita"]}
+{"kata": "negara", "pilihan": ["negeri", "negara", "karena", "di"]}
+{"kata": "nombor", "pilihan": ["bilangan", "adalah"]}
+{"kata": "oleh", "pilihan": ["oleh", "dengan", "itu", "di"]}
+{"kata": "orang", "pilihan": ["orang", "semua", "lain", "mereka"]}
+{"kata": "pada", "pilihan": ["tujuh", "tepat", "pada", "sekolah"]}
+{"kata": "panas", "pilihan": ["musim", "hangat", "panas", "ini"]}
+{"kata": "pelajar", "pilihan": ["murid"]}
+{"kata": "perlahan", "pilihan": ["berjalan", "karena"]}
+{"kata": "pernah", "pilihan": ["pernah", "diri", "belum", "kalau"]}
+{"kata": "pertama", "pilihan": ["pertama"]}
+{"kata": "pukul", "pilihan": ["tujuh", "pukul", "permisi", "jam"]}
+{"kata": "pun", "pilihan": ["apapun", "tidak"]}
+{"kata": "rasa", "pilihan": ["rasa", "akan", "tidak", "aku"]}
+{"kata": "raya", "pilihan": ["raya", "yang"]}
+{"kata": "sahaja", "pilihan": ["saja"]}
+{"kata": "sama", "pilihan": ["sama", "mereka", "dan", "dengan"]}
+{"kata": "sana", "pilihan": ["sana", "sampai", "saat", "pergi"]}
+{"kata": "sangat", "pilihan": ["dingin", "sangat", "sekali", "rumah"]}
+{"kata": "satu", "pilihan": ["satu", "salah", "adalah", "lagi"]}
+{"kata": "sebiji", "pilihan": ["apel", "sedang"]}
+{"kata": "seekor", "pilihan": ["kucing"]}
+{"kata": "sehingga", "pilihan": ["sampai", "ini"]}
+{"kata": "semasa", "pilihan": ["saat"]}
+{"kata": "sempadan", "pilihan": ["perbatasan", "dekat", "malaysia", "indonesia"]}
+{"kata": "semuanya", "pilihan": ["semuanya"]}
+{"kata": "sendiri", "pilihan": ["sendiri", "untuk", "kamu", "tidak"]}
+{"kata": "sesuai", "pilihan": ["cocok"]}
+{"kata": "si", "pilihan": ["penasaran", "tom", "apa", "aku"]}
+{"kata": "tadi", "pilihan": ["tadi"]}
+{"kata": "tanah", "pilihan": ["tanah"]}
+{"kata": "tanya", "pilihan": ["sekarang", "penasaran", "berapa", "apa"]}
+{"kata": "tapi", "pilihan": ["tapi", "tetapi", "tidak"]}
+{"kata": "telah", "pilihan": ["telah", "sudah", "buku", "kita"]}
+{"kata": "telefon", "pilihan": ["telepon"]}
+{"kata": "tempat", "pilihan": ["tempat", "tinggal", "di"]}
+{"kata": "tentang", "pilihan": ["tentang", "yang"]}
+{"kata": "tepat", "pilihan": ["tepat"]}
+{"kata": "terbang", "pilihan": ["bandara", "pesawat", "akan", "ke"]}
+{"kata": "tetapi", "pilihan": ["tetapi", "tapi", "dan", "bisa"]}
+{"kata": "tiba", "pilihan": ["tiba"]}
+{"kata": "tiga", "pilihan": ["tiga", "satu", "dan", "aku"]}
+{"kata": "tinggi", "pilihan": ["tinggi", "di"]}
+{"kata": "tumpang", "pilihan": ["sekarang", "berapa"]}
+{"kata": "untuk", "pilihan": ["terkadang", "sulit", "menuju", "lupa"]}
+{"kata": "windows", "pilihan": ["windows", "menggunakan", "tom"]}
+{"kata": "അവന", "pilihan": ["dia"]}
+{"kata": "അവൻ", "pilihan": ["dia"]}
+{"kata": "ആര", "pilihan": ["ada", "yang", "tidak"]}
+{"kata": "ഇഷ", "pilihan": ["suka", "aku"]}
+{"kata": "എന", "pilihan": ["suka", "aku", "tidak"]}
+{"kata": "ങള", "pilihan": ["kami"]}
+{"kata": "ടമ", "pilihan": ["suka"]}

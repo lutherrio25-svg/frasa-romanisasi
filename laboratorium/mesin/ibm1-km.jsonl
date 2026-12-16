@@ -27,7 +27,7 @@
 {"kata": "ក្រហម", "pilihan": ["merah"], "skor": [0.961]}
 {"kata": "ក្រៅ", "pilihan": ["turun", "luar", "lo"], "skor": [0.2, 0.2, 0.2]}
 {"kata": "ខាងលើ", "pilihan": ["tangan", "tanda", "garis"], "skor": [0.167, 0.167, 0.167]}
-{"kata": "ខាន់", "pilihan": ["bersabarlah"], "skor": [0.091]}
+{"kata": "ខាន់", "pilihan": ["bersabarlah"], "skor": [0.1]}
 {"kata": "ខុស", "pilihan": ["salah", "beda"], "skor": [0.499, 0.333]}
 {"kata": "ខៀវ", "pilihan": ["matanya", "biru"], "skor": [0.167, 0.167]}
 {"kata": "ខោ", "pilihan": ["celana", "pipis", "berak"], "skor": [0.2, 0.167, 0.143]}
@@ -38,15 +38,15 @@
 {"kata": "ខ្លះ", "pilihan": ["berkata", "seperti"], "skor": [0.2, 0.067]}
 {"kata": "គាត់", "pilihan": ["dj", "dia", "mandarin", "ia"], "skor": [0.25, 0.233, 0.2, 0.2]}
 {"kata": "គិត", "pilihan": ["gratis", "pikirkan"], "skor": [0.25, 0.2]}
-{"kata": "គឺ", "pilihan": ["makanan", "sebuah", "benua", "afrika"], "skor": [0.175, 0.167, 0.167, 0.167]}
+{"kata": "គឺ", "pilihan": ["makanan", "sebuah", "benua", "afrika"], "skor": [0.177, 0.167, 0.167, 0.167]}
 {"kata": "គួរ", "pilihan": ["membosankan", "facebook", "segar", "memang"], "skor": [0.1, 0.1, 0.083, 0.083]}
 {"kata": "គេ", "pilihan": ["l", "bersabarlah", "tunggu"], "skor": [0.326, 0.091, 0.08]}
-{"kata": "គេង", "pilihan": ["tidur", "pergilah", "ngantuk"], "skor": [0.333, 0.333, 0.258]}
+{"kata": "គេង", "pilihan": ["tidur", "pergilah", "ngantuk"], "skor": [0.336, 0.329, 0.273]}
 {"kata": "គ្", "pilihan": ["mungkin"], "skor": [0.2]}
 {"kata": "គ្នា", "pilihan": ["besok", "sampai", "jumpa"], "skor": [0.25, 0.072, 0.072]}
 {"kata": "គ្រូពេទ្យ", "pilihan": ["dokter"], "skor": [0.143]}
 {"kata": "ឃ្លាន", "pilihan": ["lapar"], "skor": [0.494]}
-{"kata": "ងងុយ", "pilihan": ["ngantuk"], "skor": [0.258]}
+{"kata": "ងងុយ", "pilihan": ["ngantuk"], "skor": [0.273]}
 {"kata": "ងាយ", "pilihan": ["pecah", "kaca"], "skor": [0.2, 0.2]}
 {"kata": "ងើប", "pilihan": ["berdiri"], "skor": [0.333]}
 {"kata": "ចង់", "pilihan": ["ingin", "inginkan", "hidup", "nonton"], "skor": [0.609, 0.319, 0.25, 0.167]}
@@ -56,7 +56,7 @@
 {"kata": "ចាន", "pilihan": ["piring"], "skor": [0.25]}
 {"kata": "ចាប", "pilihan": ["burung", "terbang", "seekor", "melayang"], "skor": [0.498, 0.333, 0.167, 0.167]}
 {"kata": "ចាប់", "pilihan": ["aksi", "mulailah", "mulai", "kita"], "skor": [0.2, 0.167, 0.166, 0.166]}
-{"kata": "ចាំ", "pilihan": ["tunggu", "sebentar", "mohon"], "skor": [0.751, 0.333, 0.25]}
+{"kata": "ចាំ", "pilihan": ["tunggu", "sebentar", "l", "mohon"], "skor": [0.972, 0.331, 0.24, 0.2]}
 {"kata": "ចិត្ត", "pilihan": ["sedih", "khawatirkan"], "skor": [0.331, 0.2]}
 {"kata": "ចិន", "pilihan": ["mandarin", "ia", "fasih"], "skor": [0.2, 0.2, 0.2]}
 {"kata": "ចុង", "pilihan": ["saudara", "mary", "ipar"], "skor": [0.1, 0.1, 0.1]}
@@ -101,7 +101,7 @@
 {"kata": "ដេក", "pilihan": ["harus", "tidur"], "skor": [0.25, 0.075]}
 {"kata": "ដែរ", "pilihan": ["juga", "melakukannya", "perasaanmu", "ketika"], "skor": [0.495, 0.143, 0.125, 0.125]}
 {"kata": "ដែល", "pilihan": ["terlambat", "sukai", "paling", "cd"], "skor": [0.167, 0.143, 0.143, 0.125]}
-{"kata": "ណា", "pilihan": ["rumahnya", "mandinya", "kecilnya", "kamar"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "ណា", "pilihan": ["mana", "rumahnya", "mandinya", "kecilnya", "kamar"], "skor": [0.299, 0.25, 0.25, 0.25, 0.25]}
 {"kata": "ណាស់", "pilihan": ["fantastis", "sayang", "spanyol", "kebanyakan"], "skor": [0.25, 0.2, 0.167, 0.167]}
 {"kata": "ណា៎", "pilihan": ["malang"], "skor": [0.167]}
 {"kata": "ណ្", "pilihan": ["kura", "mempunyai"], "skor": [0.143, 0.143]}
@@ -109,11 +109,11 @@
 {"kata": "តាង", "pilihan": ["sejak", "kapan"], "skor": [0.333, 0.331]}
 {"kata": "តាយ", "pilihan": ["sayang"], "skor": [0.2]}
 {"kata": "តុ", "pilihan": ["meja"], "skor": [0.918]}
-{"kata": "តូ", "pilihan": ["tatoeba"], "skor": [0.143]}
+{"kata": "តូ", "pilihan": ["naik", "motor", "tatoeba"], "skor": [0.167, 0.167, 0.125]}
 {"kata": "តើ", "pilihan": ["yakin", "mencintaiku", "pikirkan", "aksi"], "skor": [0.479, 0.329, 0.2, 0.2]}
 {"kata": "តើក", "pilihan": ["kura", "mempunyai"], "skor": [0.143, 0.143]}
 {"kata": "តោះ", "pilihan": ["ayo", "mulai", "kita", "mari"], "skor": [0.893, 0.166, 0.166, 0.125]}
-{"kata": "ត់", "pilihan": ["bersabarlah"], "skor": [0.091]}
+{"kata": "ត់", "pilihan": ["capek", "bacot", "mabuk", "nganggur", "bersabarlah"], "skor": [0.316, 0.249, 0.247, 0.2, 0.091]}
 {"kata": "ត្", "pilihan": ["memancing", "awas", "malam"], "skor": [0.249, 0.2, 0.056]}
 {"kata": "ត្រឹមត្រូវ", "pilihan": ["betul"], "skor": [0.5]}
 {"kata": "ត្រូវ", "pilihan": ["ya", "roti", "terbuat", "tepungnya"], "skor": [0.167, 0.166, 0.166, 0.111]}
@@ -162,7 +162,7 @@
 {"kata": "បន្តិច", "pilihan": ["sebentar", "mohon"], "skor": [0.333, 0.25]}
 {"kata": "បន្ទប់ទឹក", "pilihan": ["mandinya", "kecilnya", "kamar"], "skor": [0.25, 0.25, 0.25]}
 {"kata": "បន្ទាត់", "pilihan": ["tangan", "tanda", "garis"], "skor": [0.167, 0.167, 0.167]}
-{"kata": "បា", "pilihan": ["tatoeba"], "skor": [0.143]}
+{"kata": "បា", "pilihan": ["mabuk", "tatoeba"], "skor": [0.247, 0.125]}
 {"kata": "បាត់", "pilihan": ["mabuk"], "skor": [0.333]}
 {"kata": "បាទ", "pilihan": ["tentu"], "skor": [0.115]}
 {"kata": "បាន", "pilihan": ["dimengerti", "beli", "inginkan", "roti"], "skor": [0.333, 0.333, 0.319, 0.166]}
@@ -187,7 +187,7 @@
 {"kata": "ពិត", "pilihan": ["membosankan", "facebook"], "skor": [0.1, 0.1]}
 {"kata": "ពិបាក", "pilihan": ["sedih", "khawatirkan"], "skor": [0.331, 0.2]}
 {"kata": "ពី", "pilihan": ["dari", "sejak", "kapan", "terbuat"], "skor": [0.512, 0.333, 0.331, 0.166]}
-{"kata": "ពីរ", "pilihan": ["dua", "ekor", "telur", "campur"], "skor": [0.218, 0.167, 0.111, 0.111]}
+{"kata": "ពីរ", "pilihan": ["dua", "ekor", "telur", "campur"], "skor": [0.309, 0.167, 0.111, 0.111]}
 {"kata": "ពួកគេ", "pilihan": ["mereka", "berkata", "seperti"], "skor": [0.535, 0.2, 0.067]}
 {"kata": "ពេញ", "pilihan": ["lengkap", "kalimat"], "skor": [0.125, 0.125]}
 {"kata": "ពេល", "pilihan": ["waktu", "perasaanmu", "ketika", "bertemu"], "skor": [0.25, 0.125, 0.125, 0.125]}
@@ -206,7 +206,7 @@
 {"kata": "មិញ", "pilihan": ["suara"], "skor": [0.2]}
 {"kata": "មិន", "pilihan": ["bukan", "kura", "dokter", "mempunyai"], "skor": [0.166, 0.143, 0.143, 0.143]}
 {"kata": "មិនអីទេ", "pilihan": ["gak"], "skor": [0.25]}
-{"kata": "មុ", "pilihan": ["passwordnya", "muiriel"], "skor": [0.123, 0.057]}
+{"kata": "មុ", "pilihan": ["sebelum", "terjadi", "passwordnya", "muiriel"], "skor": [0.481, 0.199, 0.12, 0.057]}
 {"kata": "មុខ", "pilihan": ["mukamu"], "skor": [0.499]}
 {"kata": "មុន", "pilihan": ["sebelum", "terjadi"], "skor": [0.991, 0.25]}
 {"kata": "មួយ", "pilihan": ["satu", "bersulang", "seekor", "sebuah"], "skor": [0.602, 0.333, 0.167, 0.167]}
@@ -283,7 +283,7 @@
 {"kata": "សំ", "pilihan": ["suara", "bersabarlah"], "skor": [0.2, 0.091]}
 {"kata": "ស៊ិ", "pilihan": ["meksiko", "masakan"], "skor": [0.1, 0.1]}
 {"kata": "ស៍", "pilihan": ["koperku"], "skor": [0.143]}
-{"kata": "ស្", "pilihan": ["sayang", "segar", "memang", "lezat"], "skor": [0.2, 0.083, 0.083, 0.083]}
+{"kata": "ស្", "pilihan": ["bacot", "mati", "benci", "sayang", "segar"], "skor": [0.249, 0.219, 0.2, 0.167, 0.083]}
 {"kata": "ស្ងាត់", "pilihan": ["bacot"], "skor": [0.5]}
 {"kata": "ស្ដាប់", "pilihan": ["dengerin"], "skor": [0.5]}
 {"kata": "ស្ទូច", "pilihan": ["memancing"], "skor": [0.249]}
@@ -303,7 +303,7 @@
 {"kata": "ហូ", "pilihan": ["makanan", "meksiko", "masakan", "segar"], "skor": [0.114, 0.1, 0.1, 0.083]}
 {"kata": "ហើយ", "pilihan": ["tentu", "cukup", "sudah", "saja"], "skor": [0.694, 0.499, 0.429, 0.379]}
 {"kata": "ហើរ", "pilihan": ["terbang"], "skor": [0.333]}
-{"kata": "ហេតុអី", "pilihan": ["mengapa"], "skor": [0.122]}
+{"kata": "ហេតុអី", "pilihan": ["mengapa"], "skor": [0.189]}
 {"kata": "ហែលទឹក", "pilihan": ["berenang"], "skor": [0.2]}
 {"kata": "ហោះ", "pilihan": ["seekor", "melayang"], "skor": [0.167, 0.167]}
 {"kata": "ហ៊ូ", "pilihan": ["berhasil"], "skor": [0.333]}
@@ -319,7 +319,7 @@
 {"kata": "អត់", "pilihan": ["nganggur", "saksi", "pun", "nonton"], "skor": [0.25, 0.167, 0.167, 0.167]}
 {"kata": "អត់ទេ", "pilihan": ["enggak"], "skor": [0.167]}
 {"kata": "អរគុណ", "pilihan": ["makasih", "terima", "kasih", "berterima"], "skor": [0.996, 0.989, 0.498, 0.167]}
-{"kata": "អស់កម្លាំង", "pilihan": ["capek"], "skor": [0.161]}
+{"kata": "អស់កម្លាំង", "pilihan": ["capek"], "skor": [0.21]}
 {"kata": "អា", "pilihan": ["mengimpor", "amerika"], "skor": [0.1, 0.1]}
 {"kata": "អាកាសធាតុ", "pilihan": ["panas", "cuacanya"], "skor": [0.25, 0.25]}
 {"kata": "អាច", "pilihan": ["melakukannya", "seperti", "bisa"], "skor": [0.143, 0.095, 0.058]}
@@ -342,3 +342,19 @@
 {"kata": "ឯង", "pilihan": ["pikirkan", "sukai", "paling"], "skor": [0.2, 0.143, 0.143]}
 {"kata": "ឱ្យ", "pilihan": ["segar", "memang", "lezat"], "skor": [0.083, 0.083, 0.083]}
 {"kata": "ឲ្យ", "pilihan": ["menggiling", "membosankan", "facebook"], "skor": [0.166, 0.1, 0.1]}
+{"kata": "គិ", "pilihan": ["gratis", "pikirkan"], "skor": [0.2, 0.167]}
+{"kata": "គួ", "pilihan": ["membosankan", "facebook"], "skor": [0.111, 0.111]}
+{"kata": "ងា", "pilihan": ["bacot"], "skor": [0.249]}
+{"kata": "ង់", "pilihan": ["ingin", "inginkan", "hidup", "nonton"], "skor": [0.297, 0.231, 0.2, 0.125]}
+{"kata": "ចា", "pilihan": ["aksi", "mulailah", "mulai", "kita"], "skor": [0.167, 0.143, 0.141, 0.141]}
+{"kata": "ជិ", "pilihan": ["tadi", "hampir", "dekat"], "skor": [0.246, 0.246, 0.2]}
+{"kata": "ជួ", "pilihan": ["besok", "perasaanmu", "ketika", "bertemu"], "skor": [0.2, 0.111, 0.111, 0.111]}
+{"kata": "ប់", "pilihan": ["mati", "aksi", "mulailah", "mulai"], "skor": [0.219, 0.167, 0.143, 0.141]}
+{"kata": "ប្", "pilihan": ["awas", "lima", "tujuh", "tiga"], "skor": [0.2, 0.163, 0.16, 0.16]}
+{"kata": "ពិ", "pilihan": ["membosankan", "facebook"], "skor": [0.111, 0.111]}
+{"kata": "មិ", "pilihan": ["mempunyai", "kura", "bukan", "dokter"], "skor": [0.167, 0.167, 0.137, 0.125]}
+{"kata": "លា", "pilihan": ["mati"], "skor": [0.219]}
+{"kata": "ល់", "pilihan": ["berterima"], "skor": [0.125]}
+{"kata": "សូ", "pilihan": ["berdirilah", "datang", "mohon", "berterima"], "skor": [0.482, 0.348, 0.2, 0.125]}
+{"kata": "ស់", "pilihan": ["fantastis", "sayang", "kebanyakan", "dipelajari"], "skor": [0.25, 0.167, 0.143, 0.111]}
+{"kata": "ឡូយ", "pilihan": ["fantastis"], "skor": [0.25]}

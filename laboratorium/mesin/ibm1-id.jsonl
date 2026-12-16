@@ -145,7 +145,7 @@
 {"kata": "karnivor", "pilihan": ["pemakan", "daging"], "skor": [0.25, 0.25]}
 {"kata": "kasih", "pilihan": ["makasih"], "skor": [0.5]}
 {"kata": "kau", "pilihan": ["lu", "sama", "cepatan", "kangen"], "skor": [0.987, 0.293, 0.2, 0.143]}
-{"kata": "ke", "pilihan": ["ke", "universitas", "kampus", "mengendarai"], "skor": [0.403, 0.25, 0.25, 0.167]}
+{"kata": "ke", "pilihan": ["ke", "universitas", "kampus", "mengendarai"], "skor": [0.405, 0.25, 0.25, 0.167]}
 {"kata": "kelas", "pilihan": ["kelas", "smp", "anak", "delapan"], "skor": [0.333, 0.25, 0.127, 0.1]}
 {"kata": "kemewahan", "pilihan": ["mewah"], "skor": [0.25]}
 {"kata": "kenapa", "pilihan": ["mengapa"], "skor": [1.0]}
@@ -176,7 +176,7 @@
 {"kata": "main", "pilihan": ["bermain", "tuh", "seragam", "oh"], "skor": [0.2, 0.111, 0.111, 0.111]}
 {"kata": "makan", "pilihan": ["makan", "memakan", "sakit", "perut"], "skor": [0.651, 0.25, 0.2, 0.2]}
 {"kata": "makasih", "pilihan": ["terima", "kasih"], "skor": [1.0, 1.0]}
-{"kata": "mana", "pilihan": ["mana"], "skor": [0.05]}
+{"kata": "mana", "pilihan": ["mana"], "skor": [0.109]}
 {"kata": "mandi", "pilihan": ["mandi", "kamar"], "skor": [0.25, 0.167]}
 {"kata": "mari", "pilihan": ["biarkan", "mencoba"], "skor": [0.333, 0.167]}
 {"kata": "mary", "pilihan": ["mary", "cuman", "ama", "gue"], "skor": [0.219, 0.1, 0.1, 0.1]}
