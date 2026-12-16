@@ -807,7 +807,7 @@
 {"kata": "เปรียบเทียบ", "frek": 868, "status": "ada-kandidat"}
 {"kata": "สาขา", "frek": 869, "status": "ada-kandidat"}
 {"kata": "ชัย", "frek": 870, "status": "ada-kandidat"}
-{"kata": "เงียบ", "frek": 872, "status": "ada-kandidat"}
+{"kata": "เงียบ", "frek": 872, "status": "TERVERIFIKASI"}
 {"kata": "ผู้คน", "frek": 873, "status": "TERVERIFIKASI"}
 {"kata": "แต่งงาน", "frek": 874, "status": "ada-kandidat"}
 {"kata": "เยอะ", "frek": 875, "status": "ada-kandidat"}
@@ -1730,7 +1730,7 @@
 {"kata": "ร่วมมือ", "frek": 1932, "status": "ada-kandidat"}
 {"kata": "กาแฟ", "frek": 1933, "status": "ada-kandidat"}
 {"kata": "กลางคืน", "frek": 1934, "status": "TERVERIFIKASI"}
-{"kata": "เท่าไร", "frek": 1935, "status": "ada-kandidat"}
+{"kata": "เท่าไร", "frek": 1935, "status": "TERVERIFIKASI"}
 {"kata": "สงสาร", "frek": 1936, "status": "ada-kandidat"}
 {"kata": "พร้อมทั้ง", "frek": 1938, "status": "kosong"}
 {"kata": "มิตร", "frek": 1939, "status": "ada-kandidat"}
@@ -75786,7 +75786,7 @@
 {"kata": "พระอัศวิน", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "พระอิศวร", "frek": 999999, "status": "kosong"}
 {"kata": "พระอัสสุ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "พระอาทิตย์", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "พระอาทิตย์", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "พระอาทิตย์ขึ้น", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "พระอาทิตย์ตก", "frek": 999999, "status": "kosong"}
 {"kata": "พระอาทิตย์ตกดิน", "frek": 999999, "status": "kosong"}
@@ -98625,6 +98625,7 @@
 {"kata": "สวิสสเต็ก", "frek": 999999, "status": "kosong"}
 {"kata": "สวิสอัลมอลด์ออยล์", "frek": 999999, "status": "kosong"}
 {"kata": "สวิสเซิล", "frek": 999999, "status": "kosong"}
+{"kata": "สวิสเซอร์แลนด์", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "สิวหัวช้าง", "frek": 999999, "status": "kosong"}
 {"kata": "สิวหัวดํา", "frek": 999999, "status": "kosong"}
 {"kata": "สวอมเมอร์ดัม", "frek": 999999, "status": "ada-kandidat"}
@@ -112453,7 +112454,7 @@
 {"kata": "เจสซิกา แทนดี้", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "เจสัน", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "เจสเปอร์ จอห์นส์", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "เจอกัน", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "เจอกัน", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "เจอกันใหม่", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "เจอของดี", "frek": 999999, "status": "kosong"}
 {"kata": "เจือจุน", "frek": 999999, "status": "kosong"}
@@ -128646,7 +128647,7 @@
 {"kata": "โทรศัพท์ในพื้นที่", "frek": 999999, "status": "kosong"}
 {"kata": "โทรศัพท์่ไร้สาย", "frek": 999999, "status": "kosong"}
 {"kata": "โทร่ห", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "โทรหา", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "โทรหา", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "โทรอนโต", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "โทรเข้า", "frek": 999999, "status": "kosong"}
 {"kata": "โทร์เทิลลินี", "frek": 999999, "status": "kosong"}

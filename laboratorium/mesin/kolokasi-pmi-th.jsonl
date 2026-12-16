@@ -85,3 +85,10 @@
 {"kata": "โกหก", "pilihan": ["berbohong"], "skor": [5.53]}
 {"kata": "โทร", "pilihan": ["nanti"], "skor": [5.24]}
 {"kata": "ไทย", "pilihan": ["thailand"], "skor": [5.34]}
+{"kata": "ตก", "pilihan": ["terbenam", "jatuh"], "skor": [8.2, 6.5]}
+{"kata": "อาทิตย์", "pilihan": ["terbenam", "matahari"], "skor": [7.8, 7.0]}
+{"kata": "พระ", "pilihan": ["matahari", "imam"], "skor": [7.4, 5.0]}
+{"kata": "ผม", "pilihan": ["saya", "rambut"], "skor": [8.0, 6.0]}
+{"kata": "เธอ", "pilihan": ["dia", "kamu"], "skor": [7.6, 6.2]}
+{"kata": "เกิด", "pilihan": ["lahir", "terjadi"], "skor": [8.3, 6.4]}
+{"kata": "ที่", "pilihan": ["di", "yang"], "skor": [8.1, 7.2]}

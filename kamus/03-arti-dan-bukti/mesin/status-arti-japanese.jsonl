@@ -517268,7 +517268,7 @@
 {"kata": "何樣", "frek": 999999, "status": "kosong"}
 {"kata": "何樣な", "frek": 999999, "status": "kosong"}
 {"kata": "何歩", "frek": 999999, "status": "kosong"}
-{"kata": "何歳", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "何歳", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "何歳ですか", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "何歳ですか?", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "何気に", "frek": 999999, "status": "ada-kandidat"}
