@@ -19,6 +19,72 @@ _KAKASI = None
 
 
 # ================================================================
+# PUSTAKA OPSIONAL — JALUR CEPAT (2026-12-16)
+#   uroman 1.3.1.1 [Google] : km / lo / my  -> _uroman()
+#   iuliia 0.13.0           : zh            -> _iuliia_zh()  [lihat catatan]
+# Aturan: try-import MALAS di belakang penjaga try/except — pustaka tidak
+# terpasang / rusak / API berubah -> jalur lama dipakai PERSIS seperti
+# sediaknya, dan modul ini tidak pernah gagal karena import pustaka.
+# ================================================================
+_UROMAN = None
+_UROMAN_CEK = False
+_IUL_ZH = None
+_IUL_ZH_CEK = False
+
+
+def _uroman():
+    """Singleton Uroman() — None bila uroman tidak terpasang/rusak."""
+    global _UROMAN, _UROMAN_CEK
+    if not _UROMAN_CEK:
+        _UROMAN_CEK = True
+        try:
+            from uroman import Uroman
+            _UROMAN = Uroman()
+        except Exception:
+            _UROMAN = None
+    return _UROMAN
+
+
+def _iuliia_zh():
+    """Skema iuliia utk Han — None bila tak tersedia.
+
+    CATATAN JUJUR (dicek 2026-12-16 di iuliia 0.13.0): 29 skema iuliia
+    semuanya Cyrillic->Latin (daftar: ala_lc … yandex_money); TIDAK ADA
+    skema zh/pinyin (tak ada 'gost_r_7_0_7'), dan translate() meneruskan
+    karakter Han apa adanya. Karena itu pemakaian di _romanize_local di
+    jaga ketat (harus Latin murni + beda dari input) -> kalau iuliia tak
+    bisa, output kosong dan jalur lama jieba+pypinyin jalan seperti biasa.
+    Skema 'bgn_pcgn' dipilih karena itu skema yang sudah dipakai repo ini
+    utk ru (menang bench 0,564 vs 0,479 ISO9).
+    """
+    global _IUL_ZH, _IUL_ZH_CEK
+    if not _IUL_ZH_CEK:
+        _IUL_ZH_CEK = True
+        try:
+            from iuliia import schemas as _repo
+            _IUL_ZH = _repo.get("bgn_pcgn")
+        except Exception:
+            _IUL_ZH = None
+    return _IUL_ZH
+
+
+def _zh_iuliia(teks: str) -> str:
+    """Jalur cepat zh via iuliia; "" kalau tak bisa dipakai (lihat di atas)."""
+    s = _iuliia_zh()
+    if s is None:
+        return ""
+    try:
+        out = s.translate(teks)
+    except Exception:
+        return ""
+    # penjaga: hasil harus Latin murni DAN berbeda dari input (iuliia
+    # meneruskan Han apa adanya -> ditolak -> jalur lama menang)
+    if out and out != teks and all(ord(c) < 128 for c in out):
+        return out
+    return ""
+
+
+# ================================================================
 # ROMANISASI JEPANG — pipeline akurat:
 #   fugashi (bacaan per morfem, kamus Unidic) + tabel Hepburn sendiri
 #   (menangani っ / ー / ん n-m / digraph / kata kecil / batas kata)
@@ -550,6 +616,21 @@ def _aksara_ke_roman(line: str) -> str:
                 return s
         except Exception:
             pass
+    # Jalur cepat uroman (opsional) utk km/lo/my — pustaka hilang/rusak ->
+    # jatuh ke backend lama di bawah: my tulis-sendiri, lo Thai-RTGS, km anyascii.
+    # ko/th TIDAK disentuh (mereka menang bench -> diproses dulu di atas).
+    if (_r.search(r"[\u1780-\u17FF]", line)           # Khmer
+            or _r.search(r"[\u1000-\u109F]", line)     # Birma
+            or _r.search(r"[\u0E80-\u0EFF]", line)):   # Lao
+        u = _uroman()
+        if u is not None:
+            try:
+                s = u.romanize_string(line)
+            except Exception:
+                s = ""
+            # hanya hasil Latin bersih yang diterima; selain itu -> jalur lama
+            if s and s.strip() and _r.fullmatch(r"[\x20-\x7E\n\t]*", s):
+                return s
     # Birma -> per SUKU (kamus+tata suku tulis-sendiri; menang bench my
     # +0.121: recall0.040 -> 0.161 vs romanisasi manusia Genius)
     if _r.search(r"[\u1000-\u109F]", line):
@@ -651,7 +732,10 @@ def _romanize_local(text: str) -> str:
             out.append(r or line)
             continue
         if _re.search(r"[一-鿿]", line):
-            p = _hanzi_to_pinyin(line)      # pinyin per-kata + apostrof
+            p = _zh_iuliia(line)              # jalur cepat opsional (iuliia;
+            # catatan: iuliia tak punya skema zh -> biasanya "" -> jalur lama)
+            if not p:
+                p = _hanzi_to_pinyin(line)      # pinyin per-kata + apostrof
             if p:
                 out.append(p)
                 continue
