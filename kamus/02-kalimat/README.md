@@ -73,4 +73,27 @@ tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifika
 `mesin/terjemahan.py` (pola & uji pola) · `alat/uji_terjemahan.py` ·
 `laboratorium/penilai_cakupan.py` (sampel) · `alat/uji_e2e.py`.
 
-> **TOTAL 3588 kalimat [dihitung dari disk 2026-12-15]** — sumber: Tatoeba [ID per baris] + korpus-paralel [107.709 pasangan].
+## Audit pola dasar (2026-12-17)
+
+`laboratorium/audit/audit_pola_02.py` menguji **3.592 kalimat** vs hukum pola
+[`pola-kalimat-dunia.md`](pola-kalimat-dunia.md): id/ms/tet/th/lo/km/vi/en =
+S-P-O-K [K di akhir] · ja/ko = S-K-O-P [verba WAJIB di akhir] · my =
+S-K-O-P + akhiran တယ်/မယ်/ပြီ · zh = S-Waktu-Tempat-P-O · ru = S-P-O-K
+[fleksibel] · tl = P-S-O-K [predikat depan + penanda ang/ng/sa].
+
+| Hasil | Σ | Keterangan |
+|---|---|---|
+| TAAT | 2.559 | pola dasar terpenuhi |
+| MELANGGAR | 1 | ko #46 bentuk akhir `된` anomali sumber — DITANDAI, tak diperbaiki |
+| RAGU | 1.032 | tanya/imperatif/kutipan/topikalisasi/POS tak dikenal — tak dipaksa |
+
+**Perbaikan: 40 baris · dihapus: 0.** Baris "contoh pola turunan mesin
+[dari 01]" memakai pola S-P-O untuk semua bahasa — diperbaiki sesuai hukum
+target (10 per bahasa): ja/ko `S-P-O → S-O-P` · my `S-P-O → S-O-P + akhiran
+တယ်` · tl `S-P-O → P-S-O + penanda ng`. Romanisasi (mesin) di-regenerasi
+untuk baris yang berubah. Contoh pelanggaran sebelum perbaikan:
+ja `私は 食べる 水` [verba sebelum objek] · ko `나는 먹는다 물` [sama] ·
+my `ကျွန်တော် စား ရေ` [verba tengah + tanpa akhiran] ·
+tl `ako kumain tubig` [subjek di depan tanpa 'ay'].
+
+> **TOTAL 3.592 kalimat [dihitung dari disk 2026-12-17]** — sumber: Tatoeba [ID per baris] + korpus-paralel [107.709 pasangan].

@@ -85,16 +85,16 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 59 | 歯は白い。 | — | 77·歯 175·白 |
 | 60 | 私はご飯を食べます。 | watakushi wa gohan wo taberumasu | Kurasi Sumber Lain [Saya makan nasi.] |
 | 61 | 私の家はここです。 | watakushi no ie wa koko desu | Kurasi Sumber Lain [Rumah saya di sini.] |
-| 62 | 私は 食べる 水 | watakushi wa taberu mizu | contoh pola turunan mesin [dari 01] |
-| 63 | 私は 食べる ご飯 | watakushi wa taberu gohan | contoh pola turunan mesin [dari 01] |
-| 64 | 私は 見る 水 | watakushi wa miru mizu | contoh pola turunan mesin [dari 01] |
-| 65 | 私は 見る ご飯 | watakushi wa miru gohan | contoh pola turunan mesin [dari 01] |
-| 66 | 私は 作る 水 | watakushi wa tsukuru mizu | contoh pola turunan mesin [dari 01] |
-| 67 | 私は 作る ご飯 | watakushi wa tsukuru gohan | contoh pola turunan mesin [dari 01] |
-| 68 | 私は あげる 水 | watakushi wa ageru mizu | contoh pola turunan mesin [dari 01] |
-| 69 | 私は あげる ご飯 | watakushi wa ageru gohan | contoh pola turunan mesin [dari 01] |
-| 70 | 私は 持つ 水 | watakushi wa motsu mizu | contoh pola turunan mesin [dari 01] |
-| 71 | 私は 持つ ご飯 | watakushi wa motsu gohan | contoh pola turunan mesin [dari 01] |
+| 62 | 私は 水 食べる | watakushi wa mizu taberu | contoh pola turunan mesin [dari 01] |  |
+| 63 | 私は ご飯 食べる | watakushi wa gohan taberu | contoh pola turunan mesin [dari 01] |  |
+| 64 | 私は 水 見る | watakushi wa mizu miru | contoh pola turunan mesin [dari 01] |  |
+| 65 | 私は ご飯 見る | watakushi wa gohan miru | contoh pola turunan mesin [dari 01] |  |
+| 66 | 私は 水 作る | watakushi wa mizu tsukuru | contoh pola turunan mesin [dari 01] |  |
+| 67 | 私は ご飯 作る | watakushi wa gohan tsukuru | contoh pola turunan mesin [dari 01] |  |
+| 68 | 私は 水 あげる | watakushi wa mizu ageru | contoh pola turunan mesin [dari 01] |  |
+| 69 | 私は ご飯 あげる | watakushi wa gohan ageru | contoh pola turunan mesin [dari 01] |  |
+| 70 | 私は 水 持つ | watakushi wa mizu motsu | contoh pola turunan mesin [dari 01] |  |
+| 71 | 私は ご飯 持つ | watakushi wa gohan motsu | contoh pola turunan mesin [dari 01] |  |
 | 72 | 誰にでも長所と短所がある。 | dare ni da mo choushoto tanshoga aru 。 | `4870` |
 | 73 | 木村さんという人からあなたにお電話です。 | kimura san to iu hito kara anata ni odenwa desu 。 | `80069` |
 | 74 | 彼女は来るかもしれない。 | kanojowa kuru ka mo shirerunai 。 | `92933` |

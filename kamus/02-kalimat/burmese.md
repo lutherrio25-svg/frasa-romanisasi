@@ -65,16 +65,16 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 43 | အိမ်ကြီးသည် | i m kri sany | `Kurasi Sumber Lain swadesh` |
 | 44 | ဒီနေ့ပူသည် | di ne pu sany | `Kurasi Sumber Lain swadesh` |
 | 45 | ကျွန်တော် ထမင်း စားသည်။ | kywan tau thamang ca sany။ | Kurasi Sumber Lain [Saya makan nasi.] |
-| 46 | ကျွန်တော် စား ရေ | kywan tau ca re | contoh pola turunan mesin [dari 01] |
-| 47 | ကျွန်တော် စား ထမင်း | kywan tau ca thamang | contoh pola turunan mesin [dari 01] |
-| 48 | ကျွန်တော် မြင် ရေ | kywan tau mrang re | contoh pola turunan mesin [dari 01] |
-| 49 | ကျွန်တော် မြင် ထမင်း | kywan tau mrang thamang | contoh pola turunan mesin [dari 01] |
-| 50 | ကျွန်တော် လုပ် ရေ | kywan tau lu p re | contoh pola turunan mesin [dari 01] |
-| 51 | ကျွန်တော် လုပ် ထမင်း | kywan tau lu p thamang | contoh pola turunan mesin [dari 01] |
-| 52 | ကျွန်တော် ပေး ရေ | kywan tau pe re | contoh pola turunan mesin [dari 01] |
-| 53 | ကျွန်တော် ပေး ထမင်း | kywan tau pe thamang | contoh pola turunan mesin [dari 01] |
-| 54 | ကျွန်တော် သယ် ရေ | kywan tau say re | contoh pola turunan mesin [dari 01] |
-| 55 | ကျွန်တော် သယ် ထမင်း | kywan tau say thamang | contoh pola turunan mesin [dari 01] |
+| 46 | ကျွန်တော် ရေ စားတယ် | kywan tau re ca tay | contoh pola turunan mesin [dari 01] |  |
+| 47 | ကျွန်တော် ထမင်း စားတယ် | kywan tau thamang ca tay | contoh pola turunan mesin [dari 01] |  |
+| 48 | ကျွန်တော် ရေ မြင်တယ် | kywan tau re mrang tay | contoh pola turunan mesin [dari 01] |  |
+| 49 | ကျွန်တော် ထမင်း မြင်တယ် | kywan tau thamang mrang tay | contoh pola turunan mesin [dari 01] |  |
+| 50 | ကျွန်တော် ရေ လုပ်တယ် | kywan tau re lu p tay | contoh pola turunan mesin [dari 01] |  |
+| 51 | ကျွန်တော် ထမင်း လုပ်တယ် | kywan tau thamang lu p tay | contoh pola turunan mesin [dari 01] |  |
+| 52 | ကျွန်တော် ရေ ပေးတယ် | kywan tau re pe tay | contoh pola turunan mesin [dari 01] |  |
+| 53 | ကျွန်တော် ထမင်း ပေးတယ် | kywan tau thamang pe tay | contoh pola turunan mesin [dari 01] |  |
+| 54 | ကျွန်တော် ရေ သယ်တယ် | kywan tau re say tay | contoh pola turunan mesin [dari 01] |  |
+| 55 | ကျွန်တော် ထမင်း သယ်တယ် | kywan tau thamang say tay | contoh pola turunan mesin [dari 01] |  |
 | 56 | ကျွန်တော့် နာမည် တွမ်ပါ။ | kywan tau na many twam pa။ | `13115582` |
 | 57 | "ကျေးဇူးတန်ပါတယ်။" "ရပါတယ်။" | " kye ju tan pa tay။ "   "rapa tay။ " | `3189936` |
 | 58 | ငါ နားမလည် ဘူး။ | nga na malany bu။ | `3189987` |

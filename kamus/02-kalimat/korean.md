@@ -82,16 +82,16 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 56 | 이빨은 하얗다. | — | 77·이빨 175·하얗다 |
 | 57 | 나는 밥을 먹는다. | naneun babeul meokneunda. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 58 | 우리 집은 여기 있다. | uri jibeun yeogi itda. | Kurasi Sumber Lain [Rumah saya di sini.] |
-| 59 | 나는 먹는다 물 | naneun meokneunda mul | contoh pola turunan mesin [dari 01] |
-| 60 | 나는 먹는다 밥 | naneun meokneunda bap | contoh pola turunan mesin [dari 01] |
-| 61 | 나는 본다 물 | naneun bonda mul | contoh pola turunan mesin [dari 01] |
-| 62 | 나는 본다 밥 | naneun bonda bap | contoh pola turunan mesin [dari 01] |
-| 63 | 나는 만든다 물 | naneun mandeunda mul | contoh pola turunan mesin [dari 01] |
-| 64 | 나는 만든다 밥 | naneun mandeunda bap | contoh pola turunan mesin [dari 01] |
-| 65 | 나는 준다 물 | naneun junda mul | contoh pola turunan mesin [dari 01] |
-| 66 | 나는 준다 밥 | naneun junda bap | contoh pola turunan mesin [dari 01] |
-| 67 | 나는 든다 물 | naneun deunda mul | contoh pola turunan mesin [dari 01] |
-| 68 | 나는 든다 밥 | naneun deunda bap | contoh pola turunan mesin [dari 01] |
+| 59 | 나는 물 먹는다 | naneun mul meokneunda | contoh pola turunan mesin [dari 01] |  |
+| 60 | 나는 밥 먹는다 | naneun bap meokneunda | contoh pola turunan mesin [dari 01] |  |
+| 61 | 나는 물 본다 | naneun mul bonda | contoh pola turunan mesin [dari 01] |  |
+| 62 | 나는 밥 본다 | naneun bap bonda | contoh pola turunan mesin [dari 01] |  |
+| 63 | 나는 물 만든다 | naneun mul mandeunda | contoh pola turunan mesin [dari 01] |  |
+| 64 | 나는 밥 만든다 | naneun bap mandeunda | contoh pola turunan mesin [dari 01] |  |
+| 65 | 나는 물 준다 | naneun mul junda | contoh pola turunan mesin [dari 01] |  |
+| 66 | 나는 밥 준다 | naneun bap junda | contoh pola turunan mesin [dari 01] |  |
+| 67 | 나는 물 든다 | naneun mul deunda | contoh pola turunan mesin [dari 01] |  |
+| 68 | 나는 밥 든다 | naneun bap deunda | contoh pola turunan mesin [dari 01] |  |
 | 69 | 실례합니다, 화장실이 어디에요? | silryehapnida ,  hwajangsiri  eodieyo ? | `13557034` |
 | 70 | 바나나파이를 먹어 본 적이 있습니까? | bananapaireul  meogeo  bon  jeogi  itseupnikka ? | `13593963` |
 | 71 | 월요일, 화요일, 수요일, 목요일, 금요일, 토요일, 일요일. | woryoil ,  hwayoil ,  suyoil ,  mogyoil ,  geumyoil ,  toyoil ,  iryoil . | `13658265` |

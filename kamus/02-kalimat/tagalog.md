@@ -90,16 +90,16 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 64 | Malapit ang tubig. | — | 197·malapit 150·tubig |
 | 65 | Kumain ako ng kanin. | Kumain ako ng kanin. | Kurasi Sumber Lain [Saya makan nasi.] |
 | 66 | Nasa bahay ako. | Nasa bahay ako. | Kurasi Sumber Lain [Saya di rumah.] |
-| 67 | ako kumain tubig | ako kumain tubig | contoh pola turunan mesin [dari 01] |
-| 68 | ako kumain kanin | ako kumain kanin | contoh pola turunan mesin [dari 01] |
-| 69 | ako makita tubig | ako makita tubig | contoh pola turunan mesin [dari 01] |
-| 70 | ako makita kanin | ako makita kanin | contoh pola turunan mesin [dari 01] |
-| 71 | ako gumawa tubig | ako gumawa tubig | contoh pola turunan mesin [dari 01] |
-| 72 | ako gumawa kanin | ako gumawa kanin | contoh pola turunan mesin [dari 01] |
-| 73 | ako magbigay tubig | ako magbigay tubig | contoh pola turunan mesin [dari 01] |
-| 74 | ako magbigay kanin | ako magbigay kanin | contoh pola turunan mesin [dari 01] |
-| 75 | ako magdala tubig | ako magdala tubig | contoh pola turunan mesin [dari 01] |
-| 76 | ako magdala kanin | ako magdala kanin | contoh pola turunan mesin [dari 01] |
+| 67 | kumain ako ng tubig | kumain ako ng tubig | contoh pola turunan mesin [dari 01] |  |
+| 68 | kumain ako ng kanin | kumain ako ng kanin | contoh pola turunan mesin [dari 01] |  |
+| 69 | makita ako ng tubig | makita ako ng tubig | contoh pola turunan mesin [dari 01] |  |
+| 70 | makita ako ng kanin | makita ako ng kanin | contoh pola turunan mesin [dari 01] |  |
+| 71 | gumawa ako ng tubig | gumawa ako ng tubig | contoh pola turunan mesin [dari 01] |  |
+| 72 | gumawa ako ng kanin | gumawa ako ng kanin | contoh pola turunan mesin [dari 01] |  |
+| 73 | magbigay ako ng tubig | magbigay ako ng tubig | contoh pola turunan mesin [dari 01] |  |
+| 74 | magbigay ako ng kanin | magbigay ako ng kanin | contoh pola turunan mesin [dari 01] |  |
+| 75 | magdala ako ng tubig | magdala ako ng tubig | contoh pola turunan mesin [dari 01] |  |
+| 76 | magdala ako ng kanin | magdala ako ng kanin | contoh pola turunan mesin [dari 01] |  |
 | 77 | Totoo! | Totoo! | `1387379` |
 | 78 | Umiiyak siya. | Umiiyak siya. | `13930133` |
 | 79 | Sino ang tatay mo? | Sino ang tatay mo? | `2312069` |
