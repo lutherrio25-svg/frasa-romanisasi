@@ -2169,13 +2169,39 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     if ar and ar not in opsi:
                         opsi.append(ar)
             if not opsi:
-                rom_t = romanisasi_baris(t, kode)
-                daring = (_cari_online(kode, k) or _cari_online(kode, (lem or k)) or
-                          (rom_t if rom_t != t else None) and _cari_online(kode, rom_t))
-                if daring:
-                    opsi = [daring]
+                # LEMMATISER OOV [mesin/lemmatizer.py] — HANYA jalur OOV:
+                # exact-match di atas tak tersentuh [nol regresi]. Kandidat
+                # lemma harus COCOK di bank dulu [anti over-stemming]; gagal
+                # -> jalur lama [online/romanisasi] apa adanya [fallback-safe].
+                _lem_jadi = None
+                try:
+                    try:
+                        from frasa.lemmatizer import lemmatize_token, gabung_arti
+                    except ImportError:
+                        from lemmatizer import lemmatize_token, gabung_arti
+                    _ada_bank = (lambda c: bank_k.get(_kunci(kode, c),
+                                 ("", ""))[1] not in ("", "\u2014"))
+                    _dl = lemmatize_token(t, kode, _ada_bank)
+                    if _dl.get("lemma") and (_dl["lemma"] != k or
+                                             _dl.get("prefix_id") or
+                                             _dl.get("suffix_id")):
+                        _ar = bank_k.get(_kunci(kode, _dl["lemma"]),
+                                         ("", ""))[1]
+                        if _ar and _ar != "\u2014":
+                            _lem_jadi = gabung_arti(
+                                _dl, _bersih_kandidat(_ar) or _ar)
+                except Exception:
+                    _lem_jadi = None
+                if _lem_jadi:
+                    opsi = [_lem_jadi]
                 else:
-                    opsi = [romanisasi_baris(kn or t, kode)]
+                    rom_t = romanisasi_baris(t, kode)
+                    daring = (_cari_online(kode, k) or _cari_online(kode, (lem or k)) or
+                              (rom_t if rom_t != t else None) and _cari_online(kode, rom_t))
+                    if daring:
+                        opsi = [daring]
+                    else:
+                        opsi = [romanisasi_baris(kn or t, kode)]
             if target == "id":
                 st = None
                 for v in varian:
