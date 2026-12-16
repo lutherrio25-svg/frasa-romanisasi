@@ -1832,6 +1832,34 @@ def _alias_kelas_tutup():
                 d |= {x for x in tambah if x}
 
 
+def _rapikan_tumpang_tindih(slots):
+    """Buang padanan yang TUMPANG TINDIH/TERULANG di output [bug repetisi th
+    2026-12-16: 'อยู่'->'di' + 'ตรงไหน'->'di mana?' menghasilkan 'di di mana?';
+    'ด้วยเหตุนี้' & 'จึง' sama2 ->'oleh karena itu,']. Aturan:
+      (i) slot kata tunggal yang jadi KATA AWAL padanan multi-kata berikutnya
+          = redundan [di + di mana? -> di mana?] — buang yang tunggal;
+      (ii) padanan multi-kata identik yang sudah muncul = satu kali saja.
+    Reduplikasi kata tunggal ['hati hati', 'gadis gadis'] TIDAK disentuh."""
+    def _awal(s):
+        w = (s or "").strip().split()
+        return w[0].lower().strip(".,!?;:()\"'") if w else ""
+    keluar = []
+    for s in slots:
+        teks = (s[1] or "").strip()
+        if not teks:
+            continue
+        if keluar:
+            p = keluar[-1][1].strip()
+            pp = p.lower().strip(".,!?;:()\"'")
+            if " " in teks and " " not in p and pp and _awal(teks) == pp:
+                keluar.pop()          # (i) 'di' + 'di mana?' -> 'di mana?'
+        if " " in teks and any(o[1].strip().lower() == teks.lower()
+                               for o in keluar):
+            continue                  # (ii) frasa identik berulang -> satu
+        keluar.append(s)
+    return keluar
+
+
 def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
     if target not in ("id", "en") and kode != target:
         if kode == "id":
@@ -2217,6 +2245,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             kata = max(kandidat_kal, key=_skor_seq)
         else:
             kata = _reorder(kode, kata, target)
+        kata = _rapikan_tumpang_tindih(kata)   # anti-repetisi: padanan tumpang tindih/berulang
         baris_keluar = " ".join(x[1] for x in kata if x[1])
         if target == "en":
             baris_keluar = _poles_en(baris_keluar)

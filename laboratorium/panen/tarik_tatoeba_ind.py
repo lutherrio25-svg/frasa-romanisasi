@@ -9,7 +9,7 @@ import io, os, sys, json, time, urllib.request, urllib.parse
 K3 = "C:/Users/STAR Corps/Documents/frasa/kamus/03-arti-dan-bukti"
 KODE = {"thai": "tha", "japanese": "jpn", "chinese": "cmn", "korean": "kor",
         "arabic": "ara", "vietnamese": "vie",
-        "tagalog": "tgl", "malay": "msa", "russian": "rus", "english": "eng"}
+        "tagalog": "tgl", "malay": "zsm", "russian": "rus", "english": "eng"}
 JUMLAH = 200
 if "--jumlah" in sys.argv:
     JUMLAH = int(sys.argv[sys.argv.index("--jumlah") + 1])
@@ -32,6 +32,11 @@ def tarik(t3, batas):
         if not hasil:
             break
         for row in hasil:
+            # FIX 2026-12-16: API Tatoeba MENGABAIKAN from=kode-tak-dikenal
+            # ['msa' bukan kode Tatoeba; Malay='zsm'] sehingga SEMUA bahasa
+            # lolos — wajib validasi row['lang'] == bahasa yang diminta.
+            if row.get("lang") != t3:
+                continue
             tr = row.get("translations") or [[], []]
             langsung = tr[0] if len(tr) > 0 else []
             tak_langsung = tr[1] if len(tr) > 1 else []

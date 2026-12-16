@@ -960,106 +960,110 @@ Jarak 1 = terjemahan langsung · 2 = transitif.
 
 | № | Kalimat (sumber) | ID sumber | Padanan (IND) | ID padanan | Jarak |
 |---|---|---|---|---|---|
-| 1 | Ich lerne, Gitarre zu spielen. | `14153290` | Aku belajar bermain gitar. | `14149431` | 2 (ind) |
-| 2 | Gestern habe ich Schach gespielt. | `14153289` | Kemarin aku bermain catur. | `14149429` | 2 (ind) |
-| 3 | So etwas passiert oft vielmehr durch Zufall als durch Vorsatz. | `14153241` | Hal semacam itu seringkali terjadi karena kecelakaan ketimbang direncanakan. | `4731776` | 2 (ind) |
-| 4 | Tom est un vidéaste Web. | `14152835` | Tom adalah seorang YouTuber. | `11390419` | 2 (ind) |
-| 5 | Ман аз Муғулистонам. | `14152750` | Saya dari Mongolia. | `13732218` | 2 (ind) |
-| 6 | Dokunmayın bana. | `14152660` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 7 | Bana dokunmayın. | `14152659` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 8 | Dokunma bana! | `14152657` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 9 | Dokunma bana. | `14152652` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 10 | Nie dotykaj mnie. | `14152643` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 11 | מבינה. | `14152598` | Aku mengerti. | `4706178` | 2 (ind) |
-| 12 | מבין. | `14152597` | Aku mengerti. | `4706178` | 2 (ind) |
-| 13 | Ja, ik zie het. | `14152477` | Ya, saya melihatnya. | `12181496` | 2 (ind) |
-| 14 | አነ አየ ህሌኮ? | `14152444` | Di mana aku? | `11008336` | 2 (ind) |
-| 15 | Она каждое утро красится. | `14152414` | Dia berdandan setiap pagi. | `7463999` | 2 (ind) |
-| 16 | Она красится каждое утро. | `14152413` | Dia berdandan setiap pagi. | `7463999` | 2 (ind) |
-| 17 | Toms ir izsalcis. | `14152409` | Tom lapar. | `11572307` | 2 (ind) |
-| 18 | Hinalikan ni Tom ang palaka. | `14152350` | Tom mencium sang katak. | `14151414` | 2 (ind) |
-| 19 | Я бы предпочёл побыть дома. | `14152181` | Aku lebih memilih tinggal di rumah. | `4402768` | 2 (ind) |
-| 20 | ¿Esto es el infierno? | `14152125` | Ini neraka? | `14152424` | 1 (ind) |
-| 21 | Usted tiene que salir de ahí. | `14152069` | Kamu harus pergi dari situ. | `14152425` | 2 (ind) |
-| 22 | Tienes que salir de ahí. | `14152068` | Kamu harus pergi dari situ. | `14152425` | 1 (ind) |
-| 23 | En esta vida nada es gratis. | `14152055` | Di kehidupan ini, tidak ada yang gratis. | `14152426` | 1 (ind) |
-| 24 | Homa kreemo estas senlima. | `14152035` | Kreativitas manusia tidak ada batasnya. | `13691959` | 2 (ind) |
-| 25 | Tessaram ad teqqel d tacennayt. | `14151982` | Dia ingin menjadi seorang penyanyi. | `3253733` | 2 (ind) |
-| 26 | ¡Despierta, perezoso, ve a trabajar! ¿Quieres pasarte todo el día durmiendo? | `14151949` | Bangun, pemalas! Pergi kerja! Kamu mau menghabiskan seharian tidur saja? | `14152428` | 1 (ind) |
-| 27 | Acorda, preguiçoso, vai trabalhar. Queres passar o dia todo dormindo? | `14151921` | Bangun, pemalas! Pergi kerja! Kamu mau menghabiskan seharian tidur saja? | `14152428` | 2 (ind) |
-| 28 | እንትን ስገ ትበለዐ። | `14151869` | Kalian makan daging. | `13975923` | 2 (ind) |
-| 29 | Netopiere nie sú myši. | `14151776` | Kelelawar itu bukan tikus. | `12055410` | 2 (ind) |
-| 30 | Rühr mich nicht an. | `14151728` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 31 | Ба ман даст назан! | `14151724` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 32 | Ба ман даст назан. | `14151722` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 33 | Ба ман даст назанед. | `14151720` | Jangan sentuh aku! | `10005780` | 2 (ind) |
-| 34 | Tom hanya menonton TV pada hari Sabtu. | `14151468` | Tom tidak menonton TV kecuali hari Sabtu. | `3295707` | 2 (ind) |
-| 35 | Apakah Tom juga seorang guru? | `14151427` | Apakah Tom juga guru? | `14151426` | 2 (ind) |
-| 36 | Apakah Tom juga guru? | `14151426` | Apakah Tom juga seorang guru? | `14151427` | 2 (ind) |
-| 37 | ꦲꦏꦸꦲꦶꦱꦶꦃꦢꦸꦮꦺꦥꦶꦠꦏꦺꦴꦤꦤ꧀꧈ | `14151408` | Aku masih ada pertanyaan. | `14151402` | 1 (ind) |
-| 38 | Aku isih duwé pitakonan. | `14151407` | Aku masih ada pertanyaan. | `14151402` | 1 (ind) |
-| 39 | Aku masih ada pertanyaan. | `14151402` | Saya masih punya pertanyaan. | `14151395` | 2 (ind) |
-| 40 | ꦏꦸꦭꦠꦏ꧀ꦱꦶꦃꦒꦝꦃꦥꦶꦠꦏꦺꦤ꧀꧈ | `14151399` | Saya masih punya pertanyaan. | `14151395` | 1 (ind) |
-| 41 | Kula taksih gadhah pitakèn. | `14151398` | Saya masih punya pertanyaan. | `14151395` | 1 (ind) |
-| 42 | Saya masih punya pertanyaan. | `14151395` | Aku masih ada pertanyaan. | `14151402` | 2 (ind) |
-| 43 | Hwanon cymst ðū? | `14151327` | Dari mana asalmu? | `3806678` | 2 (ind) |
-| 44 | Мне надо заснуть. | `14151324` | Aku harus pergi tidur. | `1063736` | 2 (ind) |
-| 45 | Ðōmas sċēat Marīan. | `14151312` | Tom menembak Mary. | `11723031` | 2 (ind) |
-| 46 | Thomas shet Marie. | `14151300` | Tom menembak Mary. | `11723031` | 2 (ind) |
-| 47 | Whennes comestow? | `14151285` | Dari mana asalmu? | `3806678` | 2 (ind) |
-| 48 | Tom besó a la rana. | `14151278` | Tom mencium sang katak. | `14151414` | 1 (ind) |
-| 49 | Ya besa si Tom cunel palaka. | `14151277` | Tom mencium sang katak. | `14151414` | 2 (ind) |
-| 50 | Добро пожаловать в девяностые. | `14151270` | Selamat datang di tahun 90-an! | `14151388` | 2 (ind) |
-| 51 | Vom Mond aus ist er zu sehen. | `14151171` | Dari Bulan pun terlihat. | `14151382` | 2 (ind) |
-| 52 | A Holdról is látszik. | `14151170` | Dari Bulan pun terlihat. | `14151382` | 1 (ind) |
-| 53 | Az emlősök melegvérűek. | `14151169` | Mamalia itu berdarah panas. | `14151386` | 1 (ind) |
-| 54 | Üdv a 90-es években! | `14151167` | Selamat datang di tahun 90-an! | `14151388` | 1 (ind) |
-| 55 | Welcome to the 90s. | `14151163` | Selamat datang di tahun 90-an! | `14151388` | 1 (ind) |
-| 56 | Mammals are warm. | `14151161` | Mamalia itu berdarah panas. | `14151386` | 2 (ind) |
-| 57 | Redere, I spoused him. | `14151139` | Pembaca, aku menikahinya. | `5085710` | 2 (ind) |
-| 58 | Tom ya ha cenado. | `14151053` | Tom sudah makan malam. | `14151410` | 1 (ind) |
-| 59 | Todavía tengo preguntas. | `14151051` | Saya masih punya pertanyaan. | `14151395` | 1 (ind) |
-| 60 | Čitatelju, ja jesm omužila se s nim. | `14150919` | Pembaca, aku menikahinya. | `5085710` | 2 (ind) |
-| 61 | קורא, התחתנתי איתו. | `14150906` | Pembaca, aku menikahinya. | `5085710` | 2 (ind) |
-| 62 | Афина пойтахти Юнон аст. | `14150904` | Athena adalah ibu kota Yunani. | `11222332` | 2 (ind) |
-| 63 | jan lukin o, mi en ona li kama wan. | `14150901` | Pembaca, aku menikahinya. | `5085710` | 2 (ind) |
-| 64 | In my opinion, she is the most beautiful and talented actress in Türkiye. | `14150876` | Menurutku, dia aktris yang paling cantik dan paling berbakat di Turki. | `14151418` | 1 (ind) |
-| 65 | En mi opinión, ella es la actriz más bella y talentosa de Turquía. | `14150874` | Menurutku, dia aktris yang paling cantik dan paling berbakat di Turki. | `14151418` | 1 (ind) |
-| 66 | Na minha opinião, ela é a atriz mais bela e talentosa da Turquia. | `14150863` | Menurutku, dia aktris yang paling cantik dan paling berbakat di Turki. | `14151418` | 2 (ind) |
-| 67 | Минск пойтахти Беларус аст. | `14150781` | Minsk adalah ibu kota Belarus. | `12297720` | 2 (ind) |
-| 68 | What a scorcher! | `14150724` | Panasnya! | `12515248` | 2 (ind) |
-| 69 | Шумо англисӣ гап мезанед? | `14150653` | Apa Anda menggunakan bahasa Inggris? | `5198205` | 2 (ind) |
-| 70 | Ту англисӣ гап мезанӣ? | `14150652` | Apa Anda menggunakan bahasa Inggris? | `5198205` | 2 (ind) |
-| 71 | Падари шумо кист? | `14150587` | Siapa ayahmu? | `4556643` | 2 (ind) |
-| 72 | Падари ту кист? | `14150586` | Siapa ayahmu? | `4556643` | 2 (ind) |
-| 73 | То, что Вы говорите, — бессмыслица. | `14150585` | Yang kamu katakan itu tidak masuk akal. | `1019432` | 2 (ind) |
-| 74 | То, что Вы говорите, лишено смысла. | `14150581` | Yang kamu katakan itu tidak masuk akal. | `1019432` | 2 (ind) |
-| 75 | То, что Вы говорите, не имеет смысла. | `14150580` | Yang kamu katakan itu tidak masuk akal. | `1019432` | 2 (ind) |
-| 76 | То, что вы говорите, не имеет смысла. | `14150574` | Yang kamu katakan itu tidak masuk akal. | `1019432` | 2 (ind) |
-| 77 | A drink in a carton would be nice. | `14150573` | Minuman bungkus karton itu enak ya. | `13063849` | 2 (ind) |
-| 78 | A juice box drink would be nice. | `14150570` | Minuman bungkus karton itu enak ya. | `13063849` | 2 (ind) |
-| 79 | То, что вы говорите, — бессмыслица. | `14150569` | Yang kamu katakan itu tidak masuk akal. | `1019432` | 2 (ind) |
-| 80 | То, что ты говоришь, — бессмыслица. | `14150567` | Yang kamu katakan itu tidak masuk akal. | `1019432` | 2 (ind) |
-| 81 | То, что ты говоришь, лишено смысла. | `14150565` | Yang kamu katakan itu tidak masuk akal. | `1019432` | 2 (ind) |
-| 82 | Mother was the backbone of this house. | `14150546` | Di rumah tangga ini ibu adalah tulang punggungnya. | `13063850` | 2 (ind) |
-| 83 | If it lyketh yow nat, ye mowen it yelden ageyn. | `14150543` | Jika kamu tidak suka, kamu boleh mengembalikannya. | `13349554` | 2 (ind) |
-| 84 | The person was of average height. | `14150542` | Dia orang yang bertinggi sedang loh. | `13061871` | 2 (ind) |
-| 85 | Ġif ēow hit ne līcað, magon ġe hit āġiefan. | `14150541` | Jika kamu tidak suka, kamu boleh mengembalikannya. | `13349554` | 2 (ind) |
-| 86 | Ġif ðē hit ne līcað, miht ðū hit āġifan. | `14150540` | Jika kamu tidak suka, kamu boleh mengembalikannya. | `13349554` | 2 (ind) |
-| 87 | Том гурусна аст. | `14150478` | Tom lapar. | `11572307` | 2 (ind) |
-| 88 | Ӯ гурусна аст. | `14150477` | Dia lapar. | `12119868` | 2 (ind) |
-| 89 | እግል ሕንብስ ምን እገይስ አትሐይስ። | `14150462` | Aku lebih memilih pergi berenang. | `4321271` | 2 (ind) |
-| 90 | አነ እት አካንከ ምን እገብእ ቶም አስክ ኦውስትራልየ እግል ልጊስ ወኢሰምሐኮ እግሉ። | `14150460` | Kalau jadi kamu, saya tidak akan mengizinkan Tom pergi ke Australia. | `11470237` | 2 (ind) |
-| 91 | Лучше не пить сладких напитков. | `14150446` | Sebaiknya hindari minum minuman manis. | `14104030` | 2 (ind) |
-| 92 | Ich bin achtundzwanzig Jahre alt. | `14150441` | Umurku dua puluh delapan tahun. | `14148294` | 2 (ind) |
-| 93 | Kinder spielen gerne Fußball. | `14150440` | Anak-anak suka bermain sepak bola. | `14148293` | 2 (ind) |
-| 94 | Вы уже видели его жену? | `14150402` | Sudahkah kamu melihat istrinya? | `14150300` | 2 (ind) |
-| 95 | Ты уже видел его жену? | `14150401` | Sudahkah kamu melihat istrinya? | `14150300` | 2 (ind) |
-| 96 | Он мне друг, а не парень. | `14150393` | Dia temanku, bukan pacarku. | `14150358` | 2 (ind) |
-| 97 | Он мой друг, а не парень. | `14150392` | Dia temanku, bukan pacarku. | `14150358` | 2 (ind) |
-| 98 | Маро бубахш! | `14150389` | Maafkan aku! | `11643332` | 2 (ind) |
-| 99 | Маро бубахш. | `14150388` | maafkan aku | `11132537` | 2 (ind) |
-| 100 | Омин. | `14150384` | Amin. | `11938140` | 1 (ind) |
+
+*(dikoreksi 2026-12-16: baris lama berisi kalimat NON-Melayu — panen `from=msa` [kode tak dikenal Tatoeba; Malay=`zsm`] tanpa validasi `row.lang`. Ditarik ulang `from=zsm` + validasi bahasa; baris lama [100] dibuang.)*
+
+| 1 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 2 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 3 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 4 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 5 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 6 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 7 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 8 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 9 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 10 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 11 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 12 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 13 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 14 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 15 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 16 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 17 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 18 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 19 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 20 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 21 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 22 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 23 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 24 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 25 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 26 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 27 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 28 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 29 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 30 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 31 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 32 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 33 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 34 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 35 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 36 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 37 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 38 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 39 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 40 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 41 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 42 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 43 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 44 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 45 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 46 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 47 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 48 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 49 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 50 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 51 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 52 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 53 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 54 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 55 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 56 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 57 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 58 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 59 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 60 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 61 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 62 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 63 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 64 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 65 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 66 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 67 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 68 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 69 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 70 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 71 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 72 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 73 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 74 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 75 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 76 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 77 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 78 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 79 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 80 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 81 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 82 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 83 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 84 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 85 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 86 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 87 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 88 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 89 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 90 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+| 91 | Rumah ini berhampiran sempadan Malaysia–Indonesia. | `13958214` | Rumah ini berada dekat perbatasan Malaysia–Indonesia. | `13958215` | 1 (ind) |
+| 92 | Ruang tamu berada di Indonesia, manakala dapur berada di Malaysia. | `13958208` | Ruang tamu berada di Indonesia, sedangkan dapur berada di Malaysia. | `13958210` | 1 (ind) |
+| 93 | Daging ni mahal sangat. | `13949661` | Ini daging mahal banget. | `13949665` | 1 (ind) |
+| 94 | Alamak! Apa yang terjadi kepadanya, sehingga berjalan terhincut-hincut. | `13903202` | Aduh! Apa yang terjadi padanya sampai jalannya pincang begitu? | `13903205` | 2 (ind) |
+| 95 | Terjemahkan apa yang dikatakannya kepada saya. | `13902941` | Tolong artiin apa yang dia bilang ke gue. | `13902942` | 2 (ind) |
+| 96 | Apa maksud anda berkata demikian? | `13902913` | Apa maksudmu berkata begitu? | `13902915` | 2 (ind) |
+| 97 | Budak itu fasih bertutur dalam bahasa Kadazan. | `13902268` | Anak itu lancar ngomong bahasa Kadazan. | `13902280` | 2 (ind) |
+| 98 | Budak itu cepat menjadi petah. | `13902222` | Anak itu cepat bisa ngomong. | `13902224` | 2 (ind) |
+| 99 | Ayah mu berpesan pada ku, 'jika kau bertemu dgn anak ku, katakan padanya "suruh dia balik" ayah mu bilang. | `13895032` | Bokap lo bilang ke gue, 'kalo ketemu anak gue, bilang "suruh dia balik" kata bokap lo. | `13895035` | 2 (ind) |
+| 100 | Dia baru sahaja pergi. | `13893592` | Dia barusan pergi. | `13893593` | 1 (ind) |
+
 
 ### russian (tambahan)
 
