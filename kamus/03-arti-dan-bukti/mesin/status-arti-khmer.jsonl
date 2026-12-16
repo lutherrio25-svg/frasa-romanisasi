@@ -309,7 +309,7 @@
 {"kata": "ហស", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "អណ", "frek": 1, "status": "ada-kandidat"}
 {"kata": "អន", "frek": 1, "status": "kosong"}
-{"kata": "អប", "frek": 1, "status": "ada-kandidat"}
+{"kata": "អប", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "អភ", "frek": 1, "status": "kosong"}
 {"kata": "អរ", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "ឬទ", "frek": 1, "status": "kosong"}
@@ -532,7 +532,7 @@
 {"kata": "uang", "frek": 3, "status": "kosong"}
 {"kata": "yakin", "frek": 3, "status": "kosong"}
 {"kata": "កគ", "frek": 3, "status": "kosong"}
-{"kata": "កល", "frek": 3, "status": "ada-kandidat"}
+{"kata": "កល", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "ងគ", "frek": 3, "status": "kosong"}
 {"kata": "ងត", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "ងព", "frek": 3, "status": "kosong"}
@@ -623,7 +623,7 @@
 {"kata": "sendiri", "frek": 5, "status": "kosong"}
 {"kata": "កទ", "frek": 5, "status": "kosong"}
 {"kata": "កន", "frek": 5, "status": "TERVERIFIKASI"}
-{"kata": "កម", "frek": 5, "status": "ada-kandidat"}
+{"kata": "កម", "frek": 5, "status": "TERVERIFIKASI"}
 {"kata": "គមន", "frek": 5, "status": "kosong"}
 {"kata": "ឃ", "frek": 5, "status": "TERVERIFIKASI"}
 {"kata": "ងណ", "frek": 5, "status": "kosong"}
