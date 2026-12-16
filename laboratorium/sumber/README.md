@@ -122,3 +122,8 @@ Vietnam dan Burma memakai sumber terbuka setara sesuai instruksi operator
 ke subagent [jujur dicatat]. Definisi tetap tidak diambil.
 
 > Catatan 2026-12-15: file `kata-tetum-gnu.txt` [dulu salah dinamai sealang] = GNU Tetum Project, 1.017 kata, GNU GPL.
+
+> **Backup raw kaikki [2026-12-16]:** dump asli 14 bahasa [byte-identik] masih ada di
+> `D:\KAMUS Kata Lengkap SEA + RU,JA,ZH,KO,EN\bank-entri\` [110 file chunk, 6,6 GB].
+> `kaikki-baru/` kita sudah dihapus [hemat 6,2 GB] — bila perlu menjalankan ulang
+> `bangun_label_nama.py`, salin dari sana [atau unduh ulang: URL di tabel atas].
