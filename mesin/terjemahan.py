@@ -679,6 +679,24 @@ def _STAT(kode):
 
 
 _CACHE_FBEL = {}
+def _sumber_tanpa_verba(kode, key):
+    """True bila SEMUA token frasa sumber punya POS diketahui dan tak satu pun
+    verba [arti bank juga dicek sbg cadangan POS]. POS tak dikenal = RAGU ->
+    False [jangan dihukum]. Dipakai saring kebocoran predikat di bawah."""
+    bank, label, kand, pil, pos, pos_id = muat(kode)
+    for x in key.split():
+        k = _kunci(kode, x)
+        g = _gol_urut(pos.get(k))
+        # POS kosong ATAU 'lainnya' [kelas ambigu, dominan di zh] = RAGU
+        if g is None or g in ("kata kerja", "lainnya"):
+            return False
+        ar = bank.get(k, ("", ""))[1]
+        ar = _bersih_kandidat(ar).split(",")[0].strip().lower() if ar else ""
+        if ar in VERBA_ID:
+            return False
+    return True
+
+
 def _FRASA_BELAJAR(kode):
     """Tabel frasa 2-4 kata hasil alignment paralel — unit parafraz manusia
     (mendapat ramai -> punya banyak). Kunci = kunci token mesin (sudah selaras
@@ -731,6 +749,16 @@ def _FRASA_BELAJAR(kode):
         # [sisa kalimat negatif Tatoeba: 'buku yang dibaca' -> 'aku tidak punya']
         if NEG.search(p0) and not re.search(r"(ない|なか|ず|нет|не\b|tidak|bukan|"
                                             r"ไม่|ไม|不|没|안)", k):
+            continue
+        # kelas teracuni 3: BOCORAN PREDIKAT — padanan punya kata kerja Indonesia
+        # padahal frasa SUMBER terbukti tanpa verba [POS bank + arti bank].
+        # Frasa '私 は 本' -> 'saya suka membaca' adalah artefak alignment: verba
+        # padanan datang dari LUAR rentang frasa [klausa sumber penuh dipotong
+        # jadi fragmen]. Dipakai greedy, fragmen menelan S+O lalu verba asli
+        # menyusul -> 'saya suka membaca baca' utk 私は本を読む [P2 tahap5].
+        # Token berPOS tak dikenal = RAGU -> jangan dihukum [ POS ja/zh sering
+        # kosong utk kata jarang ]; hanya bukti POSLENGKAP tanpa verba yg menolak.
+        if any(x in VERBA_ID for x in w) and _sumber_tanpa_verba(kode, k):
             continue
         h[k] = v
     _CACHE_FBEL[kode] = h
