@@ -89,3 +89,5 @@ Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 48 | ຂ້ອຍ ກິນ ເຂົ້າ ໃນເມືອງ | khoi kin khao naimueang | contoh pola turunan mesin [dari 01] |
 | 49 | ຂ້ອຍ ກິນ ເຂົ້າ ທີ່ສວນ | khoi kin khao thisuan | contoh pola turunan mesin [dari 01] |
 | 50 | ຂ້ອຍ ກິນ ເຂົ້າ ທີ່ຮ້ານ | khoi kin khao thihan | contoh pola turunan mesin [dari 01] |
+| 51 | ຂ້ອຍຮັກແອບເປີ້ນ | ຂ້ອຍຮັກແອບເປີ້ນ | `8670349` |
+| 52 | ຂ້ອຍຈະບໍ່ຊື້ປຶ້ມຫົວນີ້ | ຂ້ອຍຈະບໍ່ຊື້ປຶ້ມຫົວນີ້ | `14057539` |

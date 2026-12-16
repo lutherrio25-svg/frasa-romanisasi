@@ -100,3 +100,4 @@ Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 46 | Ha'u hemu bein ba merkadu | Ha'u hemu bein ba merkadu | contoh pola turunan mesin [dari 01] |
 | 47 | Ha'u hemu bein husi toko | Ha'u hemu bein husi toko | contoh pola turunan mesin [dari 01] |
 | 48 | Ha'u hemu bein iha cidade | Ha'u hemu bein iha cidade | contoh pola turunan mesin [dari 01] |
+| 49 | Ha'u la hatene | Ha'u la hatene | `11294980` |

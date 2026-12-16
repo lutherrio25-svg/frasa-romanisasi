@@ -36,7 +36,7 @@ pola S-P-O-Pel-K `02` = hukum perakitan peran; 8 pola baku Indonesia
 **Peran**: kalimat contoh per bahasa + peta pola kalimat dunia — bahan uji
 mesin dan referensi struktur bahasa.
 
-## Isi — 3.592 kalimat [dihitung dari disk 2026-12-16; 140 di antaranya contoh pola turunan mesin] · 14 file bahasa
+## Isi — 3.612 kalimat [dihitung dari disk 2026-12-17; 140 di antaranya contoh pola turunan mesin] · 14 file bahasa
 
 `<bahasa>.md` — tiap baris `| № | Kalimat | Romanisasi | Sumber |`. Dua jenis
 sumber: **Tatoeba** (CC BY 2.0 FR, atribusi via ID per kalimat) dan
@@ -45,18 +45,18 @@ kosakata `07-terverifikasi`, mengikuti pola Indonesia baku).
 
 | Bahasa | Baris | Bahasa | Baris |
 |---|---|---|---|
-| english · chinese · indonesian · japanese · korean · malay · tagalog · thai · vietnamese · khmer · russian | 300 | burmese | 194 |
-| lao | 50 | tetum | 48 |
+| english · chinese · indonesian · japanese · korean · malay · tagalog · thai · vietnamese · khmer · russian | 300 | burmese | 211 |
+| lao | 52 | tetum | 49 |
 
 ### Status audit pola [2026-12-17] — `laboratorium/audit/audit_pola_02.py`
 
-Isi ulang melanggar+ragu selesai: **3.592 kalimat = TAAT 3.503 · MELANGGAR 0 · RAGU 89**.
+Isi ulang melanggar+ragu selesai: **3.612 kalimat = TAAT 3.523 · MELANGGAR 0 · RAGU 89**.
 89 RAGU semuanya berada di **25 baris awal** [kontrak tahap-2, wajib utuh] —
 **ditandai, tidak dihapus** [rincian per bahasa di catatan audit tiap file].
 Di luar 25 baris awal: **100% TAAT**. Isian baru = korpus-paralel [ID Tatoeba asli]
 + contoh pola turunan mesin sesuai hukum bahasa target [ja/ko S-O-P, my +တယ်,
 tl P-S-O ng, lainnya K-di-akhir].
-| **Σ** | **3.592** | | |
+| **Σ** | **3.612** | | |
 
 ## Referensi
 
@@ -84,7 +84,7 @@ tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifika
 
 ## Audit pola dasar (2026-12-17)
 
-`laboratorium/audit/audit_pola_02.py` menguji **3.592 kalimat** vs hukum pola
+`laboratorium/audit/audit_pola_02.py` menguji **3.612 kalimat** vs hukum pola
 [`pola-kalimat-dunia.md`](pola-kalimat-dunia.md): id/ms/tet/th/lo/km/vi/en =
 S-P-O-K [K di akhir] · ja/ko = S-K-O-P [verba WAJIB di akhir] · my =
 S-K-O-P + akhiran တယ်/မယ်/ပြီ · zh = S-Waktu-Tempat-P-O · ru = S-P-O-K
