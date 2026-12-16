@@ -267,17 +267,14 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 
 | № | Kata | Ucapan | Kandidat arti | Bukti | Asal |
 |---|---|---|---|---|---|
-| 225 | 不是 | bu shi | bin | tatoeba:14143421↔2137352 | gloss EN (jarak 2) |
 | 226 | 的 | de | hier | tatoeba:14143421↔2137352 | gloss EN (jarak 2) |
 | 227 | 简直 | jian zhi | oli | tatoeba:14135266↔11965538 | gloss EN (jarak 2) |
-| 228 | 就是 | jiu shi | kuin | tatoeba:14135266↔11965538 | gloss EN (jarak 2) |
 | 229 | 天使 | tian shi | enkeli | tatoeba:14135266↔11965538 | gloss EN (jarak 2) |
 | 230 | 我试 | wo shi | i | tatoeba:14135265↔254988 | gloss EN (jarak 2) |
 | 231 | 着 | zhe | tried | tatoeba:14135265↔254988 | gloss EN (jarak 2) |
 | 232 | 写 | xie | writing | tatoeba:14135265↔254988 | gloss EN (jarak 2) |
 | 233 | 过 | guo | a | tatoeba:14135265↔254988 | gloss EN (jarak 2) |
 | 234 | 小说 | xiao shuo | novel | tatoeba:14135265↔254988 | gloss EN (jarak 2) |
-| 235 | 昨晚 | zuo wan | slept | tatoeba:14135258↔10899619 | gloss EN (jarak 2) |
 | 236 | 了 | le | hours | tatoeba:14135258↔10899619 | gloss EN (jarak 2) |
 | 237 | 八个 | ba ge | last | tatoeba:14135258↔10899619 | gloss EN (jarak 2) |
 | 238 | 小时 | xiao shi | night | tatoeba:14135258↔10899619 | gloss EN (jarak 2) |
@@ -296,7 +293,6 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 | 251 | 找 | zhao | un | tatoeba:14133799↔966420 | gloss EN (jarak 2) |
 | 252 | 有 | you | facile | tatoeba:14133799↔966420 | gloss EN (jarak 2) |
 | 253 | 标振 | biao zhen | à | tatoeba:14133799↔966420 | gloss EN (jarak 2) |
-| 254 | 假名 | jia ming | lire | tatoeba:14133799↔966420 | gloss EN (jarak 2) |
 | 255 | 的 | de | et | tatoeba:14133799↔966420 | gloss EN (jarak 2) |
 | 256 | 简单 | jian dan | avec | tatoeba:14133799↔966420 | gloss EN (jarak 2) |
 | 257 | 的 | de | des | tatoeba:14133799↔966420 | gloss EN (jarak 2) |
@@ -312,15 +308,11 @@ Indonesia (keputusan lapisan ejaan-baku lama) · penutur menang atas isi saat ve
 | 267 | 桌子 | zhuo zi | tuossa | tatoeba:14132510↔3584478 | gloss EN (jarak 2) |
 | 268 | 有 | you | on | tatoeba:14132510↔3584478 | gloss EN (jarak 2) |
 | 269 | 有 | you | need | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
-| 270 | 必要 | bi yao | to | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
 | 271 | 学 | xue | learn | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
-| 272 | 一下 | yi xia | how | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
 | 273 | 用 | yong | order | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
 | 274 | 法语 | fa yu | food | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
 | 275 | 点菜 | dian cai | in | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
 | 276 | 了 | le | french | tatoeba:14132506↔8267305 | gloss EN (jarak 2) |
-| 277 | 打算 | da suan | price | tatoeba:14132503↔66530 | gloss EN (jarak 2) |
-| 278 | 多少 | duo shao | you | tatoeba:14132503↔66530 | gloss EN (jarak 2) |
 | 279 | 钱 | qian | give | tatoeba:14132503↔66530 | gloss EN (jarak 2) |
 | 280 | 买 | mai | for | tatoeba:14132503↔66530 | gloss EN (jarak 2) |
 | 281 | 感觉 | gan jue | että | tatoeba:14132501↔3083020 | gloss EN (jarak 2) |

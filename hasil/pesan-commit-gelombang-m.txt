@@ -1,0 +1,20 @@
+gelombang M: +268 padanan benar ke 07 [th 59 · tl 62 · km 42 · zh 67 · ko 38]
+
+Sumber: padanan-kandidat/frasa/kamus-luar bahasa lemah [th/tl/km/zh/ko],
+dinilai kurator per entri: arti BENAR + makna tunggal -> 07
+[format `| № | Kata | Romanisasi | Arti | Frek |`], ragu = skip
+[contoh salah dibuang: made->belatung]. Builder idempoten:
+laboratorium/bangun/bangun_kurasi_gelombang_m.py.
+
+Junk parah di 03 dibuang: 51 entri
+- mesin padanan-kandidat/kamus-luar: 27 [th 4 · tl 0 · km 12 · zh 2 · ko 9]
+- tabel 03 md [arti fatal salah, mis. gloss EN 'orang' utk benda konkret]: 24
+  [th 3 · tl 5 · km 0 · zh 8 · ko 8]
+Yang ragu tidak disentuh.
+
+Rantai turunan: dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 ->
+bangun_turunan_01 [SELESAI, semua exit 0].
+Gerbang: uji_tahap7 SEMUA HIJAU [07: 172016 arti, klaim README disesuaikan]
+· uji_e2e SEMUA HIJAU.
+Bench TERJEMAH_ONLINE=0 sekali: TOTAL n=834 · recall 0.465 · prec 0.452
+[sebelum 0,465 · target 0,641 · kelas arti-salah masih dominan utk wave berikut].

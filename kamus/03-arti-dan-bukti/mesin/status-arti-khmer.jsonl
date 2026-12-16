@@ -1139,7 +1139,7 @@
 {"kata": "ក្ដាត", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ក្ដាន់", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ក្ដាប់", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ក្ដាម", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ក្ដាម", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ក្ដាមទូក", "frek": 999999, "status": "kosong"}
 {"kata": "ក្ដារ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ក្ដារខៀន", "frek": 999999, "status": "ada-kandidat"}
@@ -1706,7 +1706,7 @@
 {"kata": "កម្ពុជ", "frek": 999999, "status": "kosong"}
 {"kata": "កម្ពុជ ឬកម្ពុជា", "frek": 999999, "status": "kosong"}
 {"kata": "កម្ពុជរដ្ឋ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "កម្ពុជា", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "កម្ពុជា", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "កម្ពុជាក្រោម", "frek": 999999, "status": "kosong"}
 {"kata": "កម្ពុជាប្រជាធិបតេយ្យ", "frek": 999999, "status": "kosong"}
 {"kata": "កុម្ពណ្ឌ", "frek": 999999, "status": "ada-kandidat"}
@@ -1819,7 +1819,7 @@
 {"kata": "ក្រខុប", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ក្រខ្សត់", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ក្រគរ", "frek": 999999, "status": "kosong"}
-{"kata": "កំរង", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "កំរង", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ក្រង៉ិកក្រង៉ក់", "frek": 999999, "status": "kosong"}
 {"kata": "ក្រុងក្រៅ", "frek": 999999, "status": "kosong"}
 {"kata": "ក្រុងកែប", "frek": 999999, "status": "kosong"}
@@ -1940,7 +1940,7 @@
 {"kata": "ក្រពាត់", "frek": 999999, "status": "kosong"}
 {"kata": "ក្រពាត់ជ្រូក", "frek": 999999, "status": "kosong"}
 {"kata": "ក្រពាត់ដៃ", "frek": 999999, "status": "kosong"}
-{"kata": "ក្រពើ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ក្រពើ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ក្រពេញ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ក្រពេន", "frek": 999999, "status": "kosong"}
 {"kata": "ក្រពះ", "frek": 999999, "status": "ada-kandidat"}
@@ -2136,7 +2136,7 @@
 {"kata": "ក្រៀមក្រោះ", "frek": 999999, "status": "kosong"}
 {"kata": "ក្រៀល", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "កំរៀវ", "frek": 999999, "status": "kosong"}
-{"kata": "កូរ៉េ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "កូរ៉េ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "កូរ៉េខាងជើង", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "កូរ៉េខាងត្បូង", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ក្រេដ", "frek": 999999, "status": "kosong"}
@@ -2528,7 +2528,7 @@
 {"kata": "កាយា", "frek": 999999, "status": "kosong"}
 {"kata": "កាយ៉ាក់", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ការ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ការកំណត់", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ការកំណត់", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ការកនាម", "frek": 999999, "status": "kosong"}
 {"kata": "ការក្បត់", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ការក្រ", "frek": 999999, "status": "ada-kandidat"}
@@ -3352,7 +3352,7 @@
 {"kata": "ខៀវ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ខេ", "frek": 999999, "status": "kosong"}
 {"kata": "ខេខឹង", "frek": 999999, "status": "kosong"}
-{"kata": "ខេត្ត", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ខេត្ត", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ខេត្តបករណ៍", "frek": 999999, "status": "kosong"}
 {"kata": "ខេត្តុប្បករណ៍", "frek": 999999, "status": "kosong"}
 {"kata": "ខេន", "frek": 999999, "status": "kosong"}
@@ -3586,7 +3586,7 @@
 {"kata": "គន្លោង", "frek": 999999, "status": "kosong"}
 {"kata": "គន្លឹះ", "frek": 999999, "status": "kosong"}
 {"kata": "គំនូស", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "គ្នា", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "គ្នា", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "គំនាក់", "frek": 999999, "status": "kosong"}
 {"kata": "គំនាត", "frek": 999999, "status": "kosong"}
 {"kata": "គ្នាន់", "frek": 999999, "status": "kosong"}
@@ -3815,7 +3815,7 @@
 {"kata": "គ្រើម", "frek": 999999, "status": "kosong"}
 {"kata": "គំរើយ", "frek": 999999, "status": "kosong"}
 {"kata": "គំរើល", "frek": 999999, "status": "kosong"}
-{"kata": "គ្រឿង", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "គ្រឿង", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "គ្រឿងញៀន", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "គ្រឿងតុទូ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "គ្រឿងថត", "frek": 999999, "status": "ada-kandidat"}
@@ -4518,7 +4518,7 @@
 {"kata": "ចំបាំង", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ចំបាច់", "frek": 999999, "status": "kosong"}
 {"kata": "ចំប៉ាដាក់", "frek": 999999, "status": "kosong"}
-{"kata": "ចំបាប់", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ចំបាប់", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ច្បាប់ក្រម", "frek": 999999, "status": "kosong"}
 {"kata": "ច្បាប់ប្រុស", "frek": 999999, "status": "kosong"}
 {"kata": "ច្បាប់ស្រី", "frek": 999999, "status": "kosong"}
@@ -4583,7 +4583,7 @@
 {"kata": "ចម្រាស", "frek": 999999, "status": "kosong"}
 {"kata": "ចម្រើន", "frek": 999999, "status": "kosong"}
 {"kata": "ចម្រៀក", "frek": 999999, "status": "kosong"}
-{"kata": "ចម្រៀង", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ចម្រៀង", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ចម្រេះ", "frek": 999999, "status": "kosong"}
 {"kata": "ចម្រោះ", "frek": 999999, "status": "kosong"}
 {"kata": "ចម្រុះ", "frek": 999999, "status": "kosong"}
@@ -5740,7 +5740,7 @@
 {"kata": "ជីវង្គត", "frek": 999999, "status": "kosong"}
 {"kata": "ជីវជាតិ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ជុំវិញ", "frek": 999999, "status": "kosong"}
-{"kata": "ជីវិត", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ជីវិត", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ជីវិតក្ស័យ", "frek": 999999, "status": "kosong"}
 {"kata": "ជីវិតន្តរាយ", "frek": 999999, "status": "kosong"}
 {"kata": "ជីវិតិន្ទ្រិយ", "frek": 999999, "status": "kosong"}
@@ -6538,7 +6538,7 @@
 {"kata": "ដាល", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ដាលវ៉ាល", "frek": 999999, "status": "kosong"}
 {"kata": "ដាល់អំបុក", "frek": 999999, "status": "kosong"}
-{"kata": "ដាវ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ដាវ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ដាស់", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ដាស់ដែ", "frek": 999999, "status": "kosong"}
 {"kata": "ដាស់ដៃ", "frek": 999999, "status": "kosong"}
@@ -8122,7 +8122,7 @@
 {"kata": "ទទ្រេតទទ្រោត", "frek": 999999, "status": "kosong"}
 {"kata": "ទទ្រែមទទ្រម", "frek": 999999, "status": "kosong"}
 {"kata": "ទទ្រោម", "frek": 999999, "status": "kosong"}
-{"kata": "ទទួល", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ទទួល", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ទទួលខុសត្រូវ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ទទួលទាន", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ទទួលស្គាល់", "frek": 999999, "status": "kosong"}
@@ -8200,7 +8200,7 @@
 {"kata": "ទន្ទេប", "frek": 999999, "status": "kosong"}
 {"kata": "ទន្ទែង", "frek": 999999, "status": "kosong"}
 {"kata": "ទំនន់", "frek": 999999, "status": "kosong"}
-{"kata": "ទិន្នន័យ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ទិន្នន័យ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ទិន្នផល", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ទិន្នភណ្ឌ", "frek": 999999, "status": "kosong"}
 {"kata": "ទិន្នវត្ថុ", "frek": 999999, "status": "kosong"}
@@ -8677,7 +8677,7 @@
 {"kata": "ទឡ្ហមិត្ត", "frek": 999999, "status": "kosong"}
 {"kata": "ទឡ្ហាគម", "frek": 999999, "status": "kosong"}
 {"kata": "ទឡ្ហៈ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ទា", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ទា", "frek": 999999, "status": "kosong"}
 {"kata": "ទាក", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ទាក់ទង", "frek": 999999, "status": "kosong"}
 {"kata": "ទាក់ទិន", "frek": 999999, "status": "kosong"}
@@ -9316,7 +9316,7 @@
 {"kata": "និទស្សន្ត", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "និទាឃ", "frek": 999999, "status": "kosong"}
 {"kata": "និទាឃៈ", "frek": 999999, "status": "kosong"}
-{"kata": "និទាន", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "និទាន", "frek": 999999, "status": "kosong"}
 {"kata": "និទានកថា", "frek": 999999, "status": "kosong"}
 {"kata": "និទេ៌ស", "frek": 999999, "status": "kosong"}
 {"kata": "នន្ត", "frek": 999999, "status": "kosong"}
@@ -9418,7 +9418,7 @@
 {"kata": "ន័យប្រតិបត្តិ", "frek": 999999, "status": "kosong"}
 {"kata": "ន័យផ្ទុយ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "និយម", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "និយមន័យ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "និយមន័យ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "និយ្យានិកធម៌", "frek": 999999, "status": "kosong"}
 {"kata": "នយលក្ខណៈ", "frek": 999999, "status": "kosong"}
 {"kata": "និយុវដ្ឋាន", "frek": 999999, "status": "ada-kandidat"}
@@ -9575,7 +9575,7 @@
 {"kata": "នាំ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "នាក់", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "នាកាល", "frek": 999999, "status": "kosong"}
-{"kata": "នាគ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "នាគ", "frek": 999999, "status": "kosong"}
 {"kata": "នាគទន្ត", "frek": 999999, "status": "kosong"}
 {"kata": "នាំគ្នា", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "នាគប្រក់", "frek": 999999, "status": "kosong"}
@@ -11580,7 +11580,7 @@
 {"kata": "ប្រហែក", "frek": 999999, "status": "kosong"}
 {"kata": "ប្រហែង", "frek": 999999, "status": "kosong"}
 {"kata": "ប្រហែងប្រហោង", "frek": 999999, "status": "kosong"}
-{"kata": "ប្រហែល", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ប្រហែល", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ប្រហែលជា", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ប្រហែស", "frek": 999999, "status": "kosong"}
 {"kata": "ប្រហោង", "frek": 999999, "status": "ada-kandidat"}
@@ -11679,7 +11679,7 @@
 {"kata": "បរាសនី", "frek": 999999, "status": "kosong"}
 {"kata": "ប្រាស្រ័យ", "frek": 999999, "status": "kosong"}
 {"kata": "ប្រាស៊ីលីយ៉ា", "frek": 999999, "status": "kosong"}
-{"kata": "ប្រាសាទ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ប្រាសាទ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ប្រាសាទលលៃ", "frek": 999999, "status": "kosong"}
 {"kata": "ប្រាសេអូឌឹម", "frek": 999999, "status": "kosong"}
 {"kata": "ប្រាអៀវ", "frek": 999999, "status": "kosong"}
@@ -12550,7 +12550,7 @@
 {"kata": "ផ្សង", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ផ្សងផ្សូរ", "frek": 999999, "status": "kosong"}
 {"kata": "ផ្សងព្រេង", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ផ្សិត", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ផ្សិត", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ផុសនា", "frek": 999999, "status": "kosong"}
 {"kata": "ផ្សំផ្គុំ", "frek": 999999, "status": "kosong"}
 {"kata": "ផ្សព្វ", "frek": 999999, "status": "kosong"}
@@ -12785,7 +12785,7 @@
 {"kata": "ពុតធ្លេ", "frek": 999999, "status": "kosong"}
 {"kata": "ពិតប្រាកដ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ពិតពិល", "frek": 999999, "status": "kosong"}
-{"kata": "ពត៌មាន", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ពត៌មាន", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ពត៌មានវិទ្យា", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ពុតលំញង", "frek": 999999, "status": "kosong"}
 {"kata": "ពីតាករ", "frek": 999999, "status": "ada-kandidat"}
@@ -13490,7 +13490,7 @@
 {"kata": "ពាក់កង", "frek": 999999, "status": "kosong"}
 {"kata": "ពាក់កណ្ដាល", "frek": 999999, "status": "kosong"}
 {"kata": "ពាក់ព័ន្ធ", "frek": 999999, "status": "kosong"}
-{"kata": "ពាក្យ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ពាក្យ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ពាក្យកំព្រា", "frek": 999999, "status": "kosong"}
 {"kata": "ពាក្យកម្ចី", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ពាក្យក្លាយ", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -13692,7 +13692,7 @@
 {"kata": "ពៅអ៊ី", "frek": 999999, "status": "kosong"}
 {"kata": "ពះ !", "frek": 999999, "status": "kosong"}
 {"kata": "ពះ!", "frek": 999999, "status": "kosong"}
-{"kata": "ភក់", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ភក់", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ភក្ខ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ភិក្ខុនី", "frek": 999999, "status": "kosong"}
 {"kata": "ភិក្ខវោ", "frek": 999999, "status": "kosong"}
@@ -13961,7 +13961,7 @@
 {"kata": "ភ្លេងជាតិ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ភ្លេច", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ភ្លេ្លីីតភ្លើន", "frek": 999999, "status": "kosong"}
-{"kata": "ភ្លែត", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ភ្លែត", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ភ្លែមៗ", "frek": 999999, "status": "kosong"}
 {"kata": "ភ្លែល", "frek": 999999, "status": "kosong"}
 {"kata": "ភ្លោះ", "frek": 999999, "status": "ada-kandidat"}
@@ -14396,7 +14396,7 @@
 {"kata": "ម៉ូតែល", "frek": 999999, "status": "kosong"}
 {"kata": "មិថុន", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "មិថុនរាសី", "frek": 999999, "status": "kosong"}
-{"kata": "មិថុនា", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "មិថុនា", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "មិថ្យាចារ", "frek": 999999, "status": "kosong"}
 {"kata": "មិថិលា", "frek": 999999, "status": "kosong"}
 {"kata": "មុទុ", "frek": 999999, "status": "kosong"}
@@ -14499,7 +14499,7 @@
 {"kata": "មនុសារ", "frek": 999999, "status": "kosong"}
 {"kata": "មិនអីទេ", "frek": 999999, "status": "kosong"}
 {"kata": "មិនអ្វីទេ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "មីនា", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "មីនា", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ម្នាក់", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ម្នាក់ៗ", "frek": 999999, "status": "kosong"}
 {"kata": "ម្នាង", "frek": 999999, "status": "kosong"}
@@ -16455,7 +16455,7 @@
 {"kata": "រួសរ៉ាវ", "frek": 999999, "status": "kosong"}
 {"kata": "រសុល", "frek": 999999, "status": "kosong"}
 {"kata": "រសូវ", "frek": 999999, "status": "kosong"}
-{"kata": "រស្ស", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "រស្ស", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "រស្សកជាតិ", "frek": 999999, "status": "kosong"}
 {"kata": "រស្សកសត្ត", "frek": 999999, "status": "kosong"}
 {"kata": "រស្សកាល", "frek": 999999, "status": "kosong"}
@@ -17361,7 +17361,7 @@
 {"kata": "លាយឡំ", "frek": 999999, "status": "kosong"}
 {"kata": "លាំលើស", "frek": 999999, "status": "kosong"}
 {"kata": "លាលោក", "frek": 999999, "status": "kosong"}
-{"kata": "លាវ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "លាវ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "លាវក", "frek": 999999, "status": "kosong"}
 {"kata": "លាវិកា", "frek": 999999, "status": "kosong"}
 {"kata": "លាវកៈ", "frek": 999999, "status": "kosong"}
@@ -18423,7 +18423,7 @@
 {"kata": "វាសុទេព", "frek": 999999, "status": "kosong"}
 {"kata": "វាសនដ្ឋាន", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "វ៉ាស៊ីនតោន", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "វាសនា", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "វាសនា", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "វាសរ", "frek": 999999, "status": "kosong"}
 {"kata": "វាសរសង្គា ភិវាទ", "frek": 999999, "status": "kosong"}
 {"kata": "វាសរសង្គាភិវាទ", "frek": 999999, "status": "kosong"}
@@ -18457,7 +18457,7 @@
 {"kata": "វៀចវាង", "frek": 999999, "status": "kosong"}
 {"kata": "វៀចវេរ", "frek": 999999, "status": "kosong"}
 {"kata": "វៀតកុង", "frek": 999999, "status": "kosong"}
-{"kata": "វៀតណាម", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "វៀតណាម", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "វៀតណាមខាងជើង", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "វៀតណាមខាងត្បូង", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "វៀតមិញ", "frek": 999999, "status": "kosong"}
@@ -19971,7 +19971,7 @@
 {"kata": "សម្បូណ៌", "frek": 999999, "status": "kosong"}
 {"kata": "សម្បូណ៌ាជ្ញានិយម", "frek": 999999, "status": "kosong"}
 {"kata": "សម្បូណ៌ាជ្ញាសិទ្ធិរាជ្យ", "frek": 999999, "status": "kosong"}
-{"kata": "សម្បត្តិ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "សម្បត្តិ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "សមីបតា", "frek": 999999, "status": "kosong"}
 {"kata": "សូម្បីតែ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "សម្បថ", "frek": 999999, "status": "kosong"}
@@ -20239,7 +20239,7 @@
 {"kata": "សមាហិតចិត្ត", "frek": 999999, "status": "kosong"}
 {"kata": "សមាហរណ", "frek": 999999, "status": "kosong"}
 {"kata": "សមាហារ", "frek": 999999, "status": "kosong"}
-{"kata": "ស្មើ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ស្មើ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ស្មឿក", "frek": 999999, "status": "kosong"}
 {"kata": "ស្មៀន", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ស្មេ", "frek": 999999, "status": "kosong"}
@@ -20364,7 +20364,7 @@
 {"kata": "ស្រួចស្រាល់", "frek": 999999, "status": "kosong"}
 {"kata": "ស្រិចៗ", "frek": 999999, "status": "kosong"}
 {"kata": "ស្រជែត", "frek": 999999, "status": "kosong"}
-{"kata": "ស្រីញី", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ស្រីញី", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ស្រដី", "frek": 999999, "status": "kosong"}
 {"kata": "ស្រដាស់", "frek": 999999, "status": "kosong"}
 {"kata": "ស្រដៀង", "frek": 999999, "status": "kosong"}
@@ -20902,7 +20902,7 @@
 {"kata": "ស្វាគត", "frek": 999999, "status": "kosong"}
 {"kata": "ស្វាគតំ !", "frek": 999999, "status": "kosong"}
 {"kata": "ស្វាគតំ!", "frek": 999999, "status": "kosong"}
-{"kata": "ស្វាគមន៍", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ស្វាគមន៍", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ស្វាង", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ស្វាង្គ", "frek": 999999, "status": "kosong"}
 {"kata": "ស្វាង្គនា", "frek": 999999, "status": "kosong"}
@@ -21536,7 +21536,7 @@
 {"kata": "សៀនមមៀន", "frek": 999999, "status": "kosong"}
 {"kata": "សៀបប្រៀប", "frek": 999999, "status": "kosong"}
 {"kata": "សៀប្រៀប", "frek": 999999, "status": "kosong"}
-{"kata": "សៀម", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "សៀម", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "សៀមប្រៀម", "frek": 999999, "status": "kosong"}
 {"kata": "សៀមរាប", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "សៀរ", "frek": 999999, "status": "kosong"}
@@ -22508,7 +22508,7 @@
 {"kata": "អុកស៊ីត", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "អក្សទេវិន", "frek": 999999, "status": "kosong"}
 {"kata": "អក្សមា", "frek": 999999, "status": "kosong"}
-{"kata": "អក្សរ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "អក្សរ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "អក្សរ --", "frek": 999999, "status": "kosong"}
 {"kata": "អក្សរ-", "frek": 999999, "status": "kosong"}
 {"kata": "អក្សរក្រម", "frek": 999999, "status": "ada-kandidat"}
@@ -22683,7 +22683,7 @@
 {"kata": "អង្គប់", "frek": 999999, "status": "kosong"}
 {"kata": "អង្គប្រជុំ", "frek": 999999, "status": "kosong"}
 {"kata": "អង្គុយចាំតែ", "frek": 999999, "status": "kosong"}
-{"kata": "អង្គរ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "អង្គរ", "frek": 999999, "status": "kosong"}
 {"kata": "អង្គរ --", "frek": 999999, "status": "kosong"}
 {"kata": "អង្គរ-", "frek": 999999, "status": "kosong"}
 {"kata": "អង់គ្រ័ក", "frek": 999999, "status": "kosong"}
@@ -23133,7 +23133,7 @@
 {"kata": "អតិសោភ័ណ", "frek": 999999, "status": "kosong"}
 {"kata": "អត់អី", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "អត់អ្វីទេ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "អ៊ីតាលី", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "អ៊ីតាលី", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "អូតាវ៉ា", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "អ៊ីតើ", "frek": 999999, "status": "kosong"}
 {"kata": "អតេកិច្ច", "frek": 999999, "status": "kosong"}
@@ -24680,7 +24680,7 @@
 {"kata": "អសត្យ --", "frek": 999999, "status": "kosong"}
 {"kata": "អសត្យ-", "frek": 999999, "status": "kosong"}
 {"kata": "អសីត្យានុព្យញ្ជនៈ", "frek": 999999, "status": "kosong"}
-{"kata": "អូស្ត្រាលី", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "អូស្ត្រាលី", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "អូស្ត្រាលីយ័ង", "frek": 999999, "status": "kosong"}
 {"kata": "អសីតិសាវក", "frek": 999999, "status": "kosong"}
 {"kata": "អស្តា", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -24942,7 +24942,7 @@
 {"kata": "អាកានសាស", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "អាការ", "frek": 999999, "status": "kosong"}
 {"kata": "អាការសាហាវ", "frek": 999999, "status": "kosong"}
-{"kata": "អាកាស", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "អាកាស", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "អាកាស --", "frek": 999999, "status": "kosong"}
 {"kata": "អាកាស-", "frek": 999999, "status": "kosong"}
 {"kata": "អាកាសចរ", "frek": 999999, "status": "ada-kandidat"}
@@ -25487,7 +25487,7 @@
 {"kata": "អាស់សង់ស័រ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "អាសហ្គាបាត", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "អាស្ហូត", "frek": 999999, "status": "kosong"}
-{"kata": "អាស៊ីអាគ្នេយ៍", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "អាស៊ីអាគ្នេយ៍", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "អាសអាភាស", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "អាសា", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "អាសាញ់", "frek": 999999, "status": "kosong"}
@@ -25793,7 +25793,7 @@
 {"kata": "ឦសូរ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ឦសរៈ", "frek": 999999, "status": "kosong"}
 {"kata": "ឦស្វរៈ", "frek": 999999, "status": "kosong"}
-{"kata": "ឦសាន", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ឦសាន", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ឧ", "frek": 999999, "status": "kosong"}
 {"kata": "ឧ.", "frek": 999999, "status": "kosong"}
 {"kata": "ឧ. ស.", "frek": 999999, "status": "kosong"}
@@ -26019,7 +26019,7 @@
 {"kata": "ឧបទ្ទវ --", "frek": 999999, "status": "kosong"}
 {"kata": "ឧបទ្ទវ-", "frek": 999999, "status": "kosong"}
 {"kata": "ឧបទ្រព", "frek": 999999, "status": "TERVERIFIKASI"}
-{"kata": "ឧបទ្វីប", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ឧបទ្វីប", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ឧបទិស", "frek": 999999, "status": "kosong"}
 {"kata": "ឧបទេស", "frek": 999999, "status": "kosong"}
 {"kata": "ឧបធិ", "frek": 999999, "status": "kosong"}
@@ -26183,7 +26183,7 @@
 {"kata": "ឧសភ", "frek": 999999, "status": "kosong"}
 {"kata": "ឧសភា", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ឧសុម", "frek": 999999, "status": "kosong"}
-{"kata": "ឧស្ម័ន", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ឧស្ម័ន", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ឧស្ម័នកំរ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ឧស្ម័នធម្មជាតិ", "frek": 999999, "status": "kosong"}
 {"kata": "ឧស្ម័នបង្ហូរទឹកភ្នែក", "frek": 999999, "status": "ada-kandidat"}

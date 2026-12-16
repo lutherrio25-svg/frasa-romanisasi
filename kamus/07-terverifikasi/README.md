@@ -1,6 +1,6 @@
 # 07-terverifikasi — ARTI TERVERIFIKASI [KUNCI JAWABAN]
 
-> **JUMLAH: 171748 baris** [dihitung dari disk 2026-12-16].
+> **JUMLAH: 172016 baris** [dihitung dari disk 2026-12-16].
 
 | Sifat | Keterangan |
 |---|---|

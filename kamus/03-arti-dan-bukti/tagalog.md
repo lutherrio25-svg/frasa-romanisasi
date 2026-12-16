@@ -491,14 +491,12 @@ penutur menang atas isi · **anti-dobel**: daftar hidup engine tetap di
 | № | Kata | Ucapan | Arti | Bukti | Asal |
 |---|---|---|---|---|---|
 | 378 | Napapatawa | — | i | tatoeba:14146108↔8585399 | gloss EN (jarak 1) |
-| 379 | ko | — | can | tatoeba:14146108↔8585399 | gloss EN (jarak 1) |
 | 380 | ang | — | make | tatoeba:14146108↔8585399 | gloss EN (jarak 1) |
 | 381 | kahit | — | anybody | tatoeba:14146108↔8585399 | gloss EN (jarak 1) |
 | 382 | sino | — | laugh | tatoeba:14146108↔8585399 | gloss EN (jarak 1) |
 | 383 | Ang | — | my | tatoeba:14144042↔8776848 | gloss EN (jarak 1) |
 | 384 | pangarap | — | goal | tatoeba:14144042↔8776848 | gloss EN (jarak 1) |
 | 385 | ko | — | is | tatoeba:14144042↔8776848 | gloss EN (jarak 1) |
-| 386 | ay | — | to | tatoeba:14144042↔8776848 | gloss EN (jarak 1) |
 | 387 | maging | — | become | tatoeba:14144042↔8776848 | gloss EN (jarak 1) |
 | 388 | sikat | — | a | tatoeba:14144042↔8776848 | gloss EN (jarak 1) |
 | 389 | na | — | famous | tatoeba:14144042↔8776848 | gloss EN (jarak 1) |
@@ -577,7 +575,6 @@ penutur menang atas isi · **anti-dobel**: daftar hidup engine tetap di
 | 454 | sinusubukan | — | вы | tatoeba:14146664↔4937264 | gloss EN (jarak 2) |
 | 455 | mong | — | пытаетесь | tatoeba:14146664↔4937264 | gloss EN (jarak 2) |
 | 456 | Napapatawa | — | i | tatoeba:14146108↔8585398 | gloss EN (jarak 2) |
-| 457 | ko | — | can | tatoeba:14146108↔8585398 | gloss EN (jarak 2) |
 | 458 | ang | — | make | tatoeba:14146108↔8585398 | gloss EN (jarak 2) |
 | 459 | kahit | — | anyone | tatoeba:14146108↔8585398 | gloss EN (jarak 2) |
 | 460 | sino | — | laugh | tatoeba:14146108↔8585398 | gloss EN (jarak 2) |
@@ -708,7 +705,6 @@ penutur menang atas isi · **anti-dobel**: daftar hidup engine tetap di
 | 585 | tayo | — | в | tatoeba:14144024↔4299603 | gloss EN (jarak 2) |
 | 586 | dito | — | гостях | tatoeba:14144024↔4299603 | gloss EN (jarak 2) |
 | 587 | Ako | — | ich | tatoeba:14144023↔626769 | gloss EN (jarak 2) |
-| 588 | ay | — | bin | tatoeba:14144023↔626769 | gloss EN (jarak 2) |
 | 589 | tao | — | menschlich | tatoeba:14144023↔626769 | gloss EN (jarak 2) |
 | 590 | Ako | — | je | tatoeba:14144023↔7550 | gloss EN (jarak 2) |
 | 591 | ay | — | suis | tatoeba:14144023↔7550 | gloss EN (jarak 2) |
@@ -730,7 +726,6 @@ penutur menang atas isi · **anti-dobel**: daftar hidup engine tetap di
 | 607 | tao | — | ვარ | tatoeba:14144023↔2311259 | gloss EN (jarak 2) |
 | 608 | Ako | — | me | tatoeba:14144023↔8466685 | gloss EN (jarak 2) |
 | 609 | ay | — | es | tatoeba:14144023↔8466685 | gloss EN (jarak 2) |
-| 610 | Ako | — | you | tatoeba:14144023↔12045143 | gloss EN (jarak 2) |
 | 611 | ay | — | sou | tatoeba:14144023↔12045143 | gloss EN (jarak 2) |
 | 612 | tao | — | houmano | tatoeba:14144023↔12045143 | gloss EN (jarak 2) |
 | 613 | Ako | — | eu | tatoeba:14144023↔1205193 | gloss EN (jarak 2) |

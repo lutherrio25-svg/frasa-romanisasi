@@ -130,7 +130,6 @@
 {"kata": "กระทรวง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kementerian"], "gloss_en": "kind; type; sort; category"}
 {"kata": "กระทรวงการต่างประเทศ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kementerian luar negeri"]}
 {"kata": "กระทะ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["wajan"], "gloss_en": "frying pan"}
-{"kata": "กระทำกับ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["traktir"]}
 {"kata": "กระทำบาป", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["dosa"]}
 {"kata": "กระทิง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["seladang"], "gloss_en": "gaur"}
 {"kata": "กระทุง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["burung undan", "pelikan"], "gloss_en": "(นก~) (classifier ตัว) spot-billed pelican: the bird Pelecanus philippensis of the family Pelecanidae.", "terpilih": "burung undan"}
@@ -148,9 +147,7 @@
 {"kata": "กระบือ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kerbau"], "gloss_en": "synonym of ควาย (kwaai)"}
 {"kata": "กระปุก", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kendi"], "gloss_en": "canister; jar; pot; jug; tin; can"}
 {"kata": "กระปุกหมู", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["celengan", "kumbara"]}
-{"kata": "กระปุกออมสิน", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bank", "gosong"]}
 {"kata": "กระป๋อง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kaleng"], "gloss_en": "can; tin can."}
-{"kata": "กระป๋องรดน้ำ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kaleng"]}
 {"kata": "กระพัง", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["rawa-rawa", "rawa", "paya"], "gloss_en": "alternative form of ตระพัง (dtrà-pang)"}
 {"kata": "กระรอก", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["bajing", "tupai"], "gloss_en": "squirrel", "terpilih": "bajing"}
 {"kata": "กระวานเทศ", "status": "PERLU VERIFIKASI", "sumber": "wiktionary (kaikki raw-wiktextract 2026-12-11, join v2 sejajar-sensi)", "kandidat": ["kapulaga"]}
