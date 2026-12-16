@@ -24,6 +24,17 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 |---|---|---|
 | № | Kalimat | Romanisasi | Sumber |
 |---|---|---|---|
+
+
+## Catatan audit pola [2026-12-17] — DITANDAI, TIDAK DIHAPUS
+
+Baris №1–25 = **kontrak tahap-2** [`alat/uji_tahap2.py`] — wajib tetap utuh.
+Baris berikut berstatus **RAGU** menurut audit [tak bisa diputus aturan sederhana;
+bukan pelanggaran pola] — ditandai sesuai perintah operator, tidak dihapus:
+
+- №13 — Trong tiếng Phần Lan, Phần Lan được gọi là "Suomi". — RAGU [keterangan 'Trong' difronting di depan subjek / keterangan waktu — topikalisasi lazim; tak bisa diputus]
+
+Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 1 | Ông từ đâu đến? | — | `14138951` |
 | 2 | Họ đã đi bộ được mười bảy ki-lô-mét. | — | `14111781` |
 | 3 | Bốn mươi ngày đã trôi qua. | — | `14111780` |
@@ -71,256 +82,256 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 45 | Tôi nói tiếng Anh cổ. | — | `14109349` |
 | 46 | Bạn có vấn đề gì về sức khoẻ không? | — | `14109348` |
 | 47 | Tôi đang học lịch sử. | — | `14109346` |
-| 48 | Cổng ở đâu? | — | `14109345` |
-| 49 | Cảng ở đâu? | — | `14109344` |
-| 50 | Xin hãy lái nhanh lên, tôi đang vội. | — | `14109343` |
-| 51 | Tôi uống nước. | Tôi uống nước. | `Kurasi Sumber Lain` |
-| 52 | Mẹ nấu cơm. | Mẹ nấu cơm. | `Kurasi Sumber Lain` |
-| 53 | Bầu trời rất đẹp. | Bầu trời rất đẹp. | `Kurasi Sumber Lain` |
-| 54 | Chúng tôi đi đến trường. | Chúng tôi đi đến trường. | `Kurasi Sumber Lain` |
-| 55 | Đêm nay trời lạnh. | Đêm nay trời lạnh. | `Kurasi Sumber Lain` |
-| 56 | Mẹ cho tôi nước. | — | 42·mẹ 128·cho 1·tôi 150·nước |
-| 57 | Con chó ăn cá. | — | 47·chó 93·ăn 45·cá |
-| 58 | Tôi thấy mặt trời. | — | 1·tôi 101·thấy 147·mặt trời |
-| 59 | Mặt trời đỏ. | — | 147·mặt trời 172·đỏ |
-| 60 | Đêm đen. | — | 177·đêm 176·đen |
-| 61 | Ai đến? | — | 11·ai 122·đến |
-| 62 | Anh ấy biết. | — | 3·anh ấy 103·biết |
-| 63 | Nước gần. | — | 150·nước 197·gần |
-| 64 | Răng trắng. | — | 77·răng 175·trắng |
-| 65 | Tôi ăn cơm. | Tôi ăn cơm. | Kurasi Sumber Lain [Saya makan nasi.] |
-| 66 | Nhà tôi ở đây. | Nhà tôi ở đây. | Kurasi Sumber Lain [Rumah saya di sini.] |
-| 67 | tôi ăn nước | tôi ăn nước | contoh pola turunan mesin [dari 01] |
-| 68 | tôi ăn cơm | tôi ăn cơm | contoh pola turunan mesin [dari 01] |
-| 69 | tôi thấy nước | tôi thấy nước | contoh pola turunan mesin [dari 01] |
-| 70 | tôi thấy cơm | tôi thấy cơm | contoh pola turunan mesin [dari 01] |
-| 71 | tôi làm nước | tôi làm nước | contoh pola turunan mesin [dari 01] |
-| 72 | tôi làm cơm | tôi làm cơm | contoh pola turunan mesin [dari 01] |
-| 73 | tôi cho nước | tôi cho nước | contoh pola turunan mesin [dari 01] |
-| 74 | tôi cho cơm | tôi cho cơm | contoh pola turunan mesin [dari 01] |
-| 75 | tôi mang nước | tôi mang nước | contoh pola turunan mesin [dari 01] |
-| 76 | tôi mang cơm | tôi mang cơm | contoh pola turunan mesin [dari 01] |
-| 77 | Cảm ơn! | Cảm ơn! | `12069739` |
-| 78 | Tôi sẽ ăn. | Tôi sẽ ăn. | `3606829` |
-| 79 | Tôi sẽ đợi ở đây. | Tôi sẽ đợi ở đây. | `10043691` |
-| 80 | Tôi đợi ở đây nhé. | Tôi đợi ở đây nhé. | `10043692` |
-| 81 | Tôi sẽ đợi ở đây nhé. | Tôi sẽ đợi ở đây nhé. | `10043693` |
-| 82 | Tôi sẽ chờ ở đây. | Tôi sẽ chờ ở đây. | `10043694` |
-| 83 | Tôi sẽ chờ ở đây nhé. | Tôi sẽ chờ ở đây nhé. | `10043695` |
-| 84 | Vì sao bạn khóc? | Vì sao bạn khóc? | `10053309` |
-| 85 | Sao bạn lại khóc? | Sao bạn lại khóc? | `10053311` |
-| 86 | Sao bạn khóc thế? | Sao bạn khóc thế? | `10053315` |
-| 87 | Câu của bạn không được thêm vào vì (các) câu sau đã tồn tại. | Câu của bạn không được thêm vào vì (các) câu sau đã tồn tại. | `10054375` |
-| 88 | Anh ấy đang nuôi một con mèo trắng. | Anh ấy đang nuôi một con mèo trắng. | `10127935` |
-| 89 | Ông ấy có nuôi một con mèo trắng. | Ông ấy có nuôi một con mèo trắng. | `10127936` |
-| 90 | Mẹ tôi là giáo viên dạy cấp 3. | Mẹ tôi là giáo viên dạy cấp 3. | `10146673` |
-| 91 | Mẹ tôi là giáo viên cấp 3. | Mẹ tôi là giáo viên cấp 3. | `10146674` |
-| 92 | Cỏ ướt đấy. | Cỏ ướt đấy. | `10257478` |
-| 93 | Học đi! | Học đi! | `10257571` |
-| 94 | Tại sao phải học ngoại ngữ khi tất cả mọi người đều nói tiếng Anh? | Tại sao phải học ngoại ngữ khi tất cả mọi người đều nói tiếng Anh? | `10257676` |
-| 95 | Tôi bán xe rồi. | Tôi bán xe rồi. | `10257726` |
-| 96 | Tom rời khỏi quân đội ba năm trước. | Tom rời khỏi quân đội ba năm trước. | `10257811` |
-| 97 | Cô ấy ba mươi ba tuổi. | Cô ấy ba mươi ba tuổi. | `10258860` |
-| 98 | Chúng ta thử xem. | Chúng ta thử xem. | `10261091` |
-| 99 | Cô ấy phải dừng hút thuốc. | Cô ấy phải dừng hút thuốc. | `10266639` |
-| 100 | Không chạm vào mắt , mũi, miệng của bạn. | Không chạm vào mắt , mũi, miệng của bạn. | `10268464` |
-| 101 | Hãy coi chừng những con sói đội lốt cừu. | Hãy coi chừng những con sói đội lốt cừu. | `10269452` |
-| 102 | Tôi không phải là nhà báo. | Tôi không phải là nhà báo. | `10270682` |
-| 103 | Bạn muốn uống gì? | Bạn muốn uống gì? | `10274134` |
-| 104 | Bạn có đói không? | Bạn có đói không? | `10280472` |
-| 105 | Một nửa dân số thế giới sống ở các thành phố. | Một nửa dân số thế giới sống ở các thành phố. | `10282107` |
-| 106 | Tom thích xem Vtuber. | Tom thích xem Vtuber. | `10299544` |
-| 107 | Bạn có muốn thức uống gì không? | Bạn có muốn thức uống gì không? | `10557698` |
-| 108 | Bạn khỏe không? | Bạn khỏe không? | `10669089` |
-| 109 | Họ đã viết lá thư khi nào? | Họ đã viết lá thư khi nào? | `10669095` |
-| 110 | Tôi bị đau họng. | Tôi bị đau họng. | `10669109` |
-| 111 | Bạn làm nghề gì? | Bạn làm nghề gì? | `10670113` |
-| 112 | Tạm biệt! | Tạm biệt! | `10670132` |
-| 113 | Chúc bạn may mắn! | Chúc bạn may mắn! | `10670140` |
-| 114 | Tên tôi là Jack | Tên tôi là Jack | `10670164` |
-| 115 | Tên tôi là Yamada | Tên tôi là Yamada | `10670166` |
-| 116 | Tên tôi là Hashimoto. | Tên tôi là Hashimoto. | `10670174` |
-| 117 | Tên tôi là John. | Tên tôi là John. | `10670182` |
-| 118 | Tên tôi là Ricardo | Tên tôi là Ricardo | `10670188` |
-| 119 | Tên tôi là Peter | Tên tôi là Peter | `10670202` |
-| 120 | Tôi không tin bạn. | Tôi không tin bạn. | `10671757` |
-| 121 | Bạn đang cố giết tôi à? | Bạn đang cố giết tôi à? | `10703664` |
-| 122 | Tại sao bạn không giúp anh ấy? | Tại sao bạn không giúp anh ấy? | `10703669` |
-| 123 | Bạn có muốn đi ra ngoài không? | Bạn có muốn đi ra ngoài không? | `10703684` |
-| 124 | Bây giờ tôi sống ở đây. | Bây giờ tôi sống ở đây. | `10703687` |
-| 125 | Xàm! | Xàm! | `10704106` |
-| 126 | Đợi! | Đợi! | `10705727` |
-| 127 | Tôi phải đi vệ sinh. | Tôi phải đi vệ sinh. | `10713240` |
-| 128 | Muỗi là côn trùng. | Muỗi là côn trùng. | `10713899` |
-| 129 | Tôi thích lòng đỏ trứng. | Tôi thích lòng đỏ trứng. | `10713903` |
-| 130 | Bạn có thể viết bằng bất kỳ ngôn ngữ nào mà bạn muốn. Ở Tatoeba, tất cả mọi ngôn ngữ đều bình đẳng. | Bạn có thể viết bằng bất kỳ ngôn ngữ nào mà bạn muốn. Ở Tatoeba, tất cả mọi ngôn ngữ đều bình đẳng. | `1074596` |
-| 131 | Chào chị. | Chào chị. | `10750856` |
-| 132 | Anh có khoẻ không? | Anh có khoẻ không? | `10750861` |
-| 133 | Tôi chơi môn quần vợt. | Tôi chơi môn quần vợt. | `1076046` |
-| 134 | Tôi đã có đủ sự nghèo nàn phản khoa học của bạn. | Tôi đã có đủ sự nghèo nàn phản khoa học của bạn. | `10789628` |
-| 135 | Tới năm 2030, thì 21 phần trăm dân số sẽ vượt 65 tuổi. | Tới năm 2030, thì 21 phần trăm dân số sẽ vượt 65 tuổi. | `1084000` |
-| 136 | Tom không muốn trở thành bác sĩ thú y. | Tom không muốn trở thành bác sĩ thú y. | `10849885` |
-| 137 | Bạn có biết thị trấn nơi anh ấy ở không? | Bạn có biết thị trấn nơi anh ấy ở không? | `1089425` |
-| 138 | Tôi có một con mèo trắng. | Tôi có một con mèo trắng. | `11141800` |
-| 139 | Có tiền thì mới có quyền. | Có tiền thì mới có quyền. | `11165767` |
-| 140 | Có tiền mới làm phiền thiên hạ. | Có tiền mới làm phiền thiên hạ. | `11165768` |
-| 141 | Diễn! | Diễn! | `11248554` |
-| 142 | To nữa lên | To nữa lên | `11248556` |
-| 143 | Sao lại thế? | Sao lại thế? | `11248559` |
-| 144 | Xin lỗi mừ... | Xin lỗi mừ... | `11248560` |
-| 145 | Anh ấy không có bạn để nói chuyện cùng | Anh ấy không có bạn để nói chuyện cùng | `11254280` |
-| 146 | Bạn nên tự hào về tôi. | Bạn nên tự hào về tôi. | `11265043` |
-| 147 | Giá cả bao nhiêu? | Giá cả bao nhiêu? | `11267974` |
-| 148 | Thành phố của chúng tôi đang ngày càng lớn hơn. | Thành phố của chúng tôi đang ngày càng lớn hơn. | `11274328` |
-| 149 | Tôi có thể xem qua cái quần jeans đó ở đằng kia được không? | Tôi có thể xem qua cái quần jeans đó ở đằng kia được không? | `11277783` |
-| 150 | Tôi muốn sống mãi mãi. | Tôi muốn sống mãi mãi. | `11291151` |
-| 151 | Tôi không muốn sống mãi mãi. | Tôi không muốn sống mãi mãi. | `11291152` |
-| 152 | Tối nay chúng ta sẽ ăn ở đâu? | Tối nay chúng ta sẽ ăn ở đâu? | `11291340` |
-| 153 | Người quản lý giới hạn chi tiêu ở mức 50.000 đô la. | Người quản lý giới hạn chi tiêu ở mức 50.000 đô la. | `11295374` |
-| 154 | Tôi đã mua 3kg táo. | Tôi đã mua 3kg táo. | `11295386` |
-| 155 | Cá sống trong nước. | Cá sống trong nước. | `11303232` |
-| 156 | Cha tôi đã nói như vậy. | Cha tôi đã nói như vậy. | `11317994` |
-| 157 | Tom nên ở đây. | Tom nên ở đây. | `11326216` |
-| 158 | Tôi đang học. | Tôi đang học. | `11326303` |
-| 159 | Cậu ấy là em trai tôi. | Cậu ấy là em trai tôi. | `11326838` |
-| 160 | Tôi đang nhịn ăn. | Tôi đang nhịn ăn. | `11333162` |
-| 161 | Người Hồi giáo nhịn ăn trong suốt tháng Ramadan. | Người Hồi giáo nhịn ăn trong suốt tháng Ramadan. | `11333177` |
-| 162 | Khi nào là sinh nhật của bạn? | Khi nào là sinh nhật của bạn? | `11356303` |
-| 163 | Tôi luôn tưới cây vào buổi sáng. | Tôi luôn tưới cây vào buổi sáng. | `11362882` |
-| 164 | Tôi thích chụp ảnh bằng chiếc máy ảnh mới của mình. | Tôi thích chụp ảnh bằng chiếc máy ảnh mới của mình. | `11363185` |
-| 165 | Cửa sổ nhìn ra hướng nam. | Cửa sổ nhìn ra hướng nam. | `11363191` |
-| 166 | Tôi đã không nhìn thấy trụ cứu hỏa. | Tôi đã không nhìn thấy trụ cứu hỏa. | `11365332` |
-| 167 | Chúng tôi lúc đó đang cố gắng bảo vệ bạn. | Chúng tôi lúc đó đang cố gắng bảo vệ bạn. | `11365333` |
-| 168 | Tôi không thể sống thiếu cô ấy. | Tôi không thể sống thiếu cô ấy. | `11369803` |
-| 169 | Tôi là một người đàn ông tự do. | Tôi là một người đàn ông tự do. | `11380382` |
-| 170 | Xin chúc mừng, bạn đã trúng số! | Xin chúc mừng, bạn đã trúng số! | `11395266` |
-| 171 | Tom đã quét mã QR bằng điện thoại của mình. | Tom đã quét mã QR bằng điện thoại của mình. | `11406886` |
-| 172 | Tình trạng hôn nhân của bạn là gì? | Tình trạng hôn nhân của bạn là gì? | `11418835` |
-| 173 | Tên của mẹ bạn là gì? | Tên của mẹ bạn là gì? | `11426568` |
-| 174 | Mẹ của bạn tên gì? | Mẹ của bạn tên gì? | `11426569` |
-| 175 | Mary đội một chiếc khăn trùm đầu. | Mary đội một chiếc khăn trùm đầu. | `11432301` |
-| 176 | Bánh này rất ngọt. | Bánh này rất ngọt. | `11452751` |
-| 177 | Aoi nhảy. | Aoi nhảy. | `11475641` |
-| 178 | Tui muốn ăn pizza. | Tui muốn ăn pizza. | `11475765` |
-| 179 | Người ta trả lời chưa? | Người ta trả lời chưa? | `11475773` |
-| 180 | Công nhận! | Công nhận! | `11489800` |
-| 181 | Tôi ngất đi. | Tôi ngất đi. | `11489801` |
-| 182 | Tui xỉu. | Tui xỉu. | `11489802` |
-| 183 | Sami không còn làm việc ở đây nữa. | Sami không còn làm việc ở đây nữa. | `11534327` |
-| 184 | Tui có một đứa bạn làm việc ở NASA. | Tui có một đứa bạn làm việc ở NASA. | `11534460` |
-| 185 | Hả? | Hả? | `11534940` |
-| 186 | Sao? | Sao? | `11534942` |
-| 187 | Vì răng? | Vì răng? | `11534943` |
-| 188 | Xin lỗi... | Xin lỗi... | `11534947` |
-| 189 | Đương nhiên rồi. | Đương nhiên rồi. | `11534952` |
-| 190 | Vớ vẫn! | Vớ vẫn! | `11534954` |
-| 191 | Hắt xì! | Hắt xì! | `11534956` |
-| 192 | Chào bạn! | Chào bạn! | `11534958` |
-| 193 | Tên khốn! | Tên khốn! | `11534959` |
-| 194 | Đủ rồi! | Đủ rồi! | `11534960` |
-| 195 | Mẹ nó! | Mẹ nó! | `11534961` |
-| 196 | Cứu tôi! | Cứu tôi! | `11534962` |
-| 197 | Cảm ơn nha! | Cảm ơn nha! | `11534967` |
-| 198 | Đói hả? | Đói hả? | `11534968` |
-| 199 | Điên rồi! | Điên rồi! | `11534970` |
-| 200 | Không. | Không. | `11534971` |
-| 201 | Vâng. | Vâng. | `11534972` |
-| 202 | Dạ. | Dạ. | `11534973` |
-| 203 | Dô! | Dô! | `11534974` |
-| 204 | Sao cũng được! | Sao cũng được! | `11534981` |
-| 205 | Bai nha! | Bai nha! | `11534983` |
-| 206 | Đồ ngốc! | Đồ ngốc! | `11534985` |
-| 207 | Ờm... | Ờm... | `11534987` |
-| 208 | Hông. | Hông. | `11534988` |
-| 209 | Ô kê! | Ô kê! | `11534989` |
-| 210 | Được thôi! | Được thôi! | `11534990` |
-| 211 | Lại đây! | Lại đây! | `11534991` |
-| 212 | Lạ thật. | Lạ thật. | `11534996` |
-| 213 | Cẩn thận kìa! | Cẩn thận kìa! | `11534999` |
-| 214 | Nhảy đi! | Nhảy đi! | `11535008` |
-| 215 | Phắn đi! | Phắn đi! | `11535010` |
-| 216 | Vĩnh biệt! | Vĩnh biệt! | `11535020` |
-| 217 | Được. | Được. | `11535021` |
-| 218 | Đi đi! | Đi đi! | `11535022` |
-| 219 | Đọc đi! | Đọc đi! | `11535023` |
-| 220 | Rõ! | Rõ! | `11535025` |
-| 221 | Biến! | Biến! | `11535028` |
-| 222 | Nghe này. | Nghe này. | `11535029` |
-| 223 | Tởm quá! | Tởm quá! | `11535031` |
-| 224 | Kéo đi! | Kéo đi! | `11535032` |
-| 225 | Nhanh hơn nữa! | Nhanh hơn nữa! | `11535036` |
-| 226 | Xong. | Xong. | `11535037` |
-| 227 | Ô kê. | Ô kê. | `11535040` |
-| 228 | Im lặng! | Im lặng! | `11535043` |
-| 229 | Nữa á? | Nữa á? | `11535044` |
-| 230 | Lại nữa sao? | Lại nữa sao? | `11535045` |
-| 231 | Đẩy đi! | Đẩy đi! | `11535046` |
-| 232 | Đợi đã! | Đợi đã! | `11535054` |
-| 233 | Bắt đầu! | Bắt đầu! | `11535057` |
-| 234 | Lẹ! | Lẹ! | `11535063` |
-| 235 | Lẹ lên! | Lẹ lên! | `11535064` |
-| 236 | Tôi đang tiết kiệm tiền để an hưởng tuổi già. | Tôi đang tiết kiệm tiền để an hưởng tuổi già. | `11578574` |
-| 237 | Tôi đang tích tiền để dành cho tuổi già. | Tôi đang tích tiền để dành cho tuổi già. | `11578575` |
-| 238 | Bạn chắc chắn không? | Bạn chắc chắn không? | `11751602` |
-| 239 | Em muốn đi đâu? | Em muốn đi đâu? | `11751619` |
-| 240 | Em muốn ăn gì? | Em muốn ăn gì? | `11751622` |
-| 241 | Anh trả lới câu hỏi. | Anh trả lới câu hỏi. | `11864622` |
-| 242 | Xin chào, bạn khỏe không? | Xin chào, bạn khỏe không? | `11973450` |
-| 243 | Đó là ai? | Đó là ai? | `12017294` |
-| 244 | Tôi đây. | Tôi đây. | `12017297` |
-| 245 | Anh ấy yêu cô ấy. | Anh ấy yêu cô ấy. | `12052571` |
-| 246 | Cho tôi xem cái đó. | Cho tôi xem cái đó. | `12056081` |
-| 247 | Đừng lo lắng về quá khứ. | Đừng lo lắng về quá khứ. | `12056246` |
-| 248 | Tôi vẫn ở đây. | Tôi vẫn ở đây. | `12060112` |
-| 249 | Vâng! | Vâng! | `12069740` |
-| 250 | Xin lỗi bạn. | Xin lỗi bạn. | `12069746` |
-| 251 | Tôi không có con. | Tôi không có con. | `12110207` |
-| 252 | Đây là bố mẹ tôi. | Đây là bố mẹ tôi. | `12110220` |
-| 253 | Tôi làm việc trong bệnh viện. | Tôi làm việc trong bệnh viện. | `12117935` |
-| 254 | Điều đó không vấn đề. | Điều đó không vấn đề. | `12119059` |
-| 255 | Xạo! | Xạo! | `12188262` |
-| 256 | Buồn ngủ! | Buồn ngủ! | `12188269` |
-| 257 | Cái này chúng tôi chưa từng có | Cái này chúng tôi chưa từng có | `12314325` |
-| 258 | Có thể cho mình lời khuyên không? | Có thể cho mình lời khuyên không? | `12314326` |
-| 259 | Một số sách trên bàn không phải của tôi. | Một số sách trên bàn không phải của tôi. | `12314327` |
-| 260 | Chúng mình không dám hỏi Tom. | Chúng mình không dám hỏi Tom. | `12314328` |
-| 261 | Mình muốn đặt bàn. | Mình muốn đặt bàn. | `12314329` |
-| 262 | Taro ơi, cơm tối xong rồi đấy! | Taro ơi, cơm tối xong rồi đấy! | `1250176` |
-| 263 | Chúng nó chẳng bao giờ nghe lời bố mẹ cả. | Chúng nó chẳng bao giờ nghe lời bố mẹ cả. | `1250178` |
-| 264 | Anh ta quyết định bỏ thuốc. | Anh ta quyết định bỏ thuốc. | `1250181` |
-| 265 | Tôi sẽ đợi ở đây đến khi nào cô ấy tới. | Tôi sẽ đợi ở đây đến khi nào cô ấy tới. | `1250183` |
-| 266 | Họ lỗ mất tận 1 triệu yên. | Họ lỗ mất tận 1 triệu yên. | `1250210` |
-| 267 | hãy cùng cố gắng nào | hãy cùng cố gắng nào | `12528549` |
-| 268 | Tôi phải đi ngủ | Tôi phải đi ngủ | `12528551` |
-| 269 | Điều này chưa bao giờ đi đến kết thúc | Điều này chưa bao giờ đi đến kết thúc | `12528552` |
-| 270 | Tôi chưa biết gì để nói | Tôi chưa biết gì để nói | `12528553` |
-| 271 | Tôi đã ở trên núi | Tôi đã ở trên núi | `12528554` |
-| 272 | Nó là bức ảnh gần đây đúng không | Nó là bức ảnh gần đây đúng không | `12528555` |
-| 273 | Bạn ở trên con đường của tôi | Bạn ở trên con đường của tôi | `12528560` |
-| 274 | Điều đó sẽ không xảy ra | Điều đó sẽ không xảy ra | `12528561` |
-| 275 | Tôi nhớ bạn | Tôi nhớ bạn | `12528568` |
-| 276 | Bạn nên đi ngủ | Bạn nên đi ngủ | `12528570` |
-| 277 | Tôi sẽ đi ngủ | Tôi sẽ đi ngủ | `12528571` |
-| 278 | Tôi bảo họ gửi tôi thẻ khác | Tôi bảo họ gửi tôi thẻ khác | `12528572` |
-| 279 | Tôi không thể sống tốt cho đời này | Tôi không thể sống tốt cho đời này | `12528575` |
-| 280 | Tôi muốn 1 lần trở thành 1 nhà vật lí thiên văn học | Tôi muốn 1 lần trở thành 1 nhà vật lí thiên văn học | `12528576` |
-| 281 | Hầu hết mọi người nghĩ tôi bị điên | Hầu hết mọi người nghĩ tôi bị điên | `12529250` |
-| 282 | Bạn chắc chứ | Bạn chắc chứ | `12529251` |
-| 283 | Đó là điều ngu nhất mà tôi đã từng nói | Đó là điều ngu nhất mà tôi đã từng nói | `12529255` |
-| 284 | Khi tôi sinh ra, tôi muốn làm 1 nhà vua | Khi tôi sinh ra, tôi muốn làm 1 nhà vua | `12529256` |
-| 285 | Điều đó là có lẽ là đã ảnh hưởng đến quyết định của họ | Điều đó là có lẽ là đã ảnh hưởng đến quyết định của họ | `12529258` |
-| 286 | tôi luôn tự hỏi sẽ như thế nào khi có anh chị sinh đôi | tôi luôn tự hỏi sẽ như thế nào khi có anh chị sinh đôi | `12533999` |
-| 287 | đó là bởi vì bạn là 1 cô gái | đó là bởi vì bạn là 1 cô gái | `12534001` |
-| 288 | Bạn đã ở đây bao lâu | Bạn đã ở đây bao lâu | `12534031` |
-| 289 | Tôi đã không biết nó đã đến từ đâu | Tôi đã không biết nó đã đến từ đâu | `12534035` |
-| 290 | Tôi không biết bạn nghĩ gì | Tôi không biết bạn nghĩ gì | `12538140` |
-| 291 | Nó có thể được diễn đạt theo cách khác không | Nó có thể được diễn đạt theo cách khác không | `12538147` |
-| 292 | Tôi không thích bạn nữa | Tôi không thích bạn nữa | `12538154` |
-| 293 | Tôi tò mò | Tôi tò mò | `12538156` |
-| 294 | Tôi không muốn đợi lâu | Tôi không muốn đợi lâu | `12538158` |
-| 295 | Tôi không có thứ gì tốt hơn để làm | Tôi không có thứ gì tốt hơn để làm | `12538227` |
-| 296 | Tôi cũng không thể giải thích nó | Tôi cũng không thể giải thích nó | `12538229` |
-| 297 | Mẹ tôi không nói tiếng anh giỏi | Mẹ tôi không nói tiếng anh giỏi | `12538242` |
-| 298 | Căn phòng khá là rộng rãi. | Căn phòng khá là rộng rãi. | `12543126` |
-| 299 | Không 1 ai hiểu tôi | Không 1 ai hiểu tôi | `12543193` |
-| 300 | Tôi sẽ mất quá nhiều thời gian hơn để giải thích cho bạn tại sao nó không làm việc | Tôi sẽ mất quá nhiều thời gian hơn để giải thích cho bạn tại sao nó không làm việc | `12547640` |
+| 48 | Xin hãy lái nhanh lên, tôi đang vội. | — | `14109343` |
+| 49 | Tôi uống nước. | Tôi uống nước. | `Kurasi Sumber Lain` |
+| 50 | Mẹ nấu cơm. | Mẹ nấu cơm. | `Kurasi Sumber Lain` |
+| 51 | Bầu trời rất đẹp. | Bầu trời rất đẹp. | `Kurasi Sumber Lain` |
+| 52 | Chúng tôi đi đến trường. | Chúng tôi đi đến trường. | `Kurasi Sumber Lain` |
+| 53 | Mẹ cho tôi nước. | — | 42·mẹ 128·cho 1·tôi 150·nước |
+| 54 | Con chó ăn cá. | — | 47·chó 93·ăn 45·cá |
+| 55 | Tôi thấy mặt trời. | — | 1·tôi 101·thấy 147·mặt trời |
+| 56 | Ai đến? | — | 11·ai 122·đến |
+| 57 | Anh ấy biết. | — | 3·anh ấy 103·biết |
+| 58 | Tôi ăn cơm. | Tôi ăn cơm. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 59 | Nhà tôi ở đây. | Nhà tôi ở đây. | Kurasi Sumber Lain [Rumah saya di sini.] |
+| 60 | tôi ăn nước | tôi ăn nước | contoh pola turunan mesin [dari 01] |
+| 61 | tôi ăn cơm | tôi ăn cơm | contoh pola turunan mesin [dari 01] |
+| 62 | tôi thấy nước | tôi thấy nước | contoh pola turunan mesin [dari 01] |
+| 63 | tôi thấy cơm | tôi thấy cơm | contoh pola turunan mesin [dari 01] |
+| 64 | tôi làm nước | tôi làm nước | contoh pola turunan mesin [dari 01] |
+| 65 | tôi làm cơm | tôi làm cơm | contoh pola turunan mesin [dari 01] |
+| 66 | tôi cho nước | tôi cho nước | contoh pola turunan mesin [dari 01] |
+| 67 | tôi cho cơm | tôi cho cơm | contoh pola turunan mesin [dari 01] |
+| 68 | tôi mang nước | tôi mang nước | contoh pola turunan mesin [dari 01] |
+| 69 | tôi mang cơm | tôi mang cơm | contoh pola turunan mesin [dari 01] |
+| 70 | Cảm ơn! | Cảm ơn! | `12069739` |
+| 71 | Tôi sẽ ăn. | Tôi sẽ ăn. | `3606829` |
+| 72 | Tôi sẽ đợi ở đây. | Tôi sẽ đợi ở đây. | `10043691` |
+| 73 | Tôi đợi ở đây nhé. | Tôi đợi ở đây nhé. | `10043692` |
+| 74 | Tôi sẽ đợi ở đây nhé. | Tôi sẽ đợi ở đây nhé. | `10043693` |
+| 75 | Tôi sẽ chờ ở đây. | Tôi sẽ chờ ở đây. | `10043694` |
+| 76 | Tôi sẽ chờ ở đây nhé. | Tôi sẽ chờ ở đây nhé. | `10043695` |
+| 77 | Vì sao bạn khóc? | Vì sao bạn khóc? | `10053309` |
+| 78 | Sao bạn lại khóc? | Sao bạn lại khóc? | `10053311` |
+| 79 | Sao bạn khóc thế? | Sao bạn khóc thế? | `10053315` |
+| 80 | Câu của bạn không được thêm vào vì (các) câu sau đã tồn tại. | Câu của bạn không được thêm vào vì (các) câu sau đã tồn tại. | `10054375` |
+| 81 | Anh ấy đang nuôi một con mèo trắng. | Anh ấy đang nuôi một con mèo trắng. | `10127935` |
+| 82 | Ông ấy có nuôi một con mèo trắng. | Ông ấy có nuôi một con mèo trắng. | `10127936` |
+| 83 | Mẹ tôi là giáo viên dạy cấp 3. | Mẹ tôi là giáo viên dạy cấp 3. | `10146673` |
+| 84 | Mẹ tôi là giáo viên cấp 3. | Mẹ tôi là giáo viên cấp 3. | `10146674` |
+| 85 | Học đi! | Học đi! | `10257571` |
+| 86 | Tại sao phải học ngoại ngữ khi tất cả mọi người đều nói tiếng Anh? | Tại sao phải học ngoại ngữ khi tất cả mọi người đều nói tiếng Anh? | `10257676` |
+| 87 | Tôi bán xe rồi. | Tôi bán xe rồi. | `10257726` |
+| 88 | Tom rời khỏi quân đội ba năm trước. | Tom rời khỏi quân đội ba năm trước. | `10257811` |
+| 89 | Chúng ta thử xem. | Chúng ta thử xem. | `10261091` |
+| 90 | Cô ấy phải dừng hút thuốc. | Cô ấy phải dừng hút thuốc. | `10266639` |
+| 91 | Không chạm vào mắt , mũi, miệng của bạn. | Không chạm vào mắt , mũi, miệng của bạn. | `10268464` |
+| 92 | Hãy coi chừng những con sói đội lốt cừu. | Hãy coi chừng những con sói đội lốt cừu. | `10269452` |
+| 93 | Tôi không phải là nhà báo. | Tôi không phải là nhà báo. | `10270682` |
+| 94 | Bạn muốn uống gì? | Bạn muốn uống gì? | `10274134` |
+| 95 | Bạn có đói không? | Bạn có đói không? | `10280472` |
+| 96 | Một nửa dân số thế giới sống ở các thành phố. | Một nửa dân số thế giới sống ở các thành phố. | `10282107` |
+| 97 | Tom thích xem Vtuber. | Tom thích xem Vtuber. | `10299544` |
+| 98 | Bạn có muốn thức uống gì không? | Bạn có muốn thức uống gì không? | `10557698` |
+| 99 | Bạn khỏe không? | Bạn khỏe không? | `10669089` |
+| 100 | Họ đã viết lá thư khi nào? | Họ đã viết lá thư khi nào? | `10669095` |
+| 101 | Tôi bị đau họng. | Tôi bị đau họng. | `10669109` |
+| 102 | Bạn làm nghề gì? | Bạn làm nghề gì? | `10670113` |
+| 103 | Tạm biệt! | Tạm biệt! | `10670132` |
+| 104 | Chúc bạn may mắn! | Chúc bạn may mắn! | `10670140` |
+| 105 | Tên tôi là Jack | Tên tôi là Jack | `10670164` |
+| 106 | Tên tôi là Yamada | Tên tôi là Yamada | `10670166` |
+| 107 | Tên tôi là Hashimoto. | Tên tôi là Hashimoto. | `10670174` |
+| 108 | Tên tôi là John. | Tên tôi là John. | `10670182` |
+| 109 | Tên tôi là Ricardo | Tên tôi là Ricardo | `10670188` |
+| 110 | Tên tôi là Peter | Tên tôi là Peter | `10670202` |
+| 111 | Tôi không tin bạn. | Tôi không tin bạn. | `10671757` |
+| 112 | Bạn đang cố giết tôi à? | Bạn đang cố giết tôi à? | `10703664` |
+| 113 | Tại sao bạn không giúp anh ấy? | Tại sao bạn không giúp anh ấy? | `10703669` |
+| 114 | Bạn có muốn đi ra ngoài không? | Bạn có muốn đi ra ngoài không? | `10703684` |
+| 115 | Bây giờ tôi sống ở đây. | Bây giờ tôi sống ở đây. | `10703687` |
+| 116 | Đợi! | Đợi! | `10705727` |
+| 117 | Tôi phải đi vệ sinh. | Tôi phải đi vệ sinh. | `10713240` |
+| 118 | Muỗi là côn trùng. | Muỗi là côn trùng. | `10713899` |
+| 119 | Tôi thích lòng đỏ trứng. | Tôi thích lòng đỏ trứng. | `10713903` |
+| 120 | Bạn có thể viết bằng bất kỳ ngôn ngữ nào mà bạn muốn. Ở Tatoeba, tất cả mọi ngôn ngữ đều bình đẳng. | Bạn có thể viết bằng bất kỳ ngôn ngữ nào mà bạn muốn. Ở Tatoeba, tất cả mọi ngôn ngữ đều bình đẳng. | `1074596` |
+| 121 | Chào chị. | Chào chị. | `10750856` |
+| 122 | Anh có khoẻ không? | Anh có khoẻ không? | `10750861` |
+| 123 | Tôi chơi môn quần vợt. | Tôi chơi môn quần vợt. | `1076046` |
+| 124 | Tôi đã có đủ sự nghèo nàn phản khoa học của bạn. | Tôi đã có đủ sự nghèo nàn phản khoa học của bạn. | `10789628` |
+| 125 | Tới năm 2030, thì 21 phần trăm dân số sẽ vượt 65 tuổi. | Tới năm 2030, thì 21 phần trăm dân số sẽ vượt 65 tuổi. | `1084000` |
+| 126 | Tom không muốn trở thành bác sĩ thú y. | Tom không muốn trở thành bác sĩ thú y. | `10849885` |
+| 127 | Bạn có biết thị trấn nơi anh ấy ở không? | Bạn có biết thị trấn nơi anh ấy ở không? | `1089425` |
+| 128 | Tôi có một con mèo trắng. | Tôi có một con mèo trắng. | `11141800` |
+| 129 | Có tiền thì mới có quyền. | Có tiền thì mới có quyền. | `11165767` |
+| 130 | Có tiền mới làm phiền thiên hạ. | Có tiền mới làm phiền thiên hạ. | `11165768` |
+| 131 | Diễn! | Diễn! | `11248554` |
+| 132 | To nữa lên | To nữa lên | `11248556` |
+| 133 | Sao lại thế? | Sao lại thế? | `11248559` |
+| 134 | Xin lỗi mừ... | Xin lỗi mừ... | `11248560` |
+| 135 | Anh ấy không có bạn để nói chuyện cùng | Anh ấy không có bạn để nói chuyện cùng | `11254280` |
+| 136 | Bạn nên tự hào về tôi. | Bạn nên tự hào về tôi. | `11265043` |
+| 137 | Giá cả bao nhiêu? | Giá cả bao nhiêu? | `11267974` |
+| 138 | Thành phố của chúng tôi đang ngày càng lớn hơn. | Thành phố của chúng tôi đang ngày càng lớn hơn. | `11274328` |
+| 139 | Tôi có thể xem qua cái quần jeans đó ở đằng kia được không? | Tôi có thể xem qua cái quần jeans đó ở đằng kia được không? | `11277783` |
+| 140 | Tôi muốn sống mãi mãi. | Tôi muốn sống mãi mãi. | `11291151` |
+| 141 | Tôi không muốn sống mãi mãi. | Tôi không muốn sống mãi mãi. | `11291152` |
+| 142 | Tối nay chúng ta sẽ ăn ở đâu? | Tối nay chúng ta sẽ ăn ở đâu? | `11291340` |
+| 143 | Người quản lý giới hạn chi tiêu ở mức 50.000 đô la. | Người quản lý giới hạn chi tiêu ở mức 50.000 đô la. | `11295374` |
+| 144 | Tôi đã mua 3kg táo. | Tôi đã mua 3kg táo. | `11295386` |
+| 145 | Cá sống trong nước. | Cá sống trong nước. | `11303232` |
+| 146 | Cha tôi đã nói như vậy. | Cha tôi đã nói như vậy. | `11317994` |
+| 147 | Tom nên ở đây. | Tom nên ở đây. | `11326216` |
+| 148 | Tôi đang học. | Tôi đang học. | `11326303` |
+| 149 | Cậu ấy là em trai tôi. | Cậu ấy là em trai tôi. | `11326838` |
+| 150 | Tôi đang nhịn ăn. | Tôi đang nhịn ăn. | `11333162` |
+| 151 | Người Hồi giáo nhịn ăn trong suốt tháng Ramadan. | Người Hồi giáo nhịn ăn trong suốt tháng Ramadan. | `11333177` |
+| 152 | Khi nào là sinh nhật của bạn? | Khi nào là sinh nhật của bạn? | `11356303` |
+| 153 | Tôi luôn tưới cây vào buổi sáng. | Tôi luôn tưới cây vào buổi sáng. | `11362882` |
+| 154 | Tôi thích chụp ảnh bằng chiếc máy ảnh mới của mình. | Tôi thích chụp ảnh bằng chiếc máy ảnh mới của mình. | `11363185` |
+| 155 | Cửa sổ nhìn ra hướng nam. | Cửa sổ nhìn ra hướng nam. | `11363191` |
+| 156 | Tôi đã không nhìn thấy trụ cứu hỏa. | Tôi đã không nhìn thấy trụ cứu hỏa. | `11365332` |
+| 157 | Chúng tôi lúc đó đang cố gắng bảo vệ bạn. | Chúng tôi lúc đó đang cố gắng bảo vệ bạn. | `11365333` |
+| 158 | Tôi không thể sống thiếu cô ấy. | Tôi không thể sống thiếu cô ấy. | `11369803` |
+| 159 | Tôi là một người đàn ông tự do. | Tôi là một người đàn ông tự do. | `11380382` |
+| 160 | Xin chúc mừng, bạn đã trúng số! | Xin chúc mừng, bạn đã trúng số! | `11395266` |
+| 161 | Tom đã quét mã QR bằng điện thoại của mình. | Tom đã quét mã QR bằng điện thoại của mình. | `11406886` |
+| 162 | Tình trạng hôn nhân của bạn là gì? | Tình trạng hôn nhân của bạn là gì? | `11418835` |
+| 163 | Tên của mẹ bạn là gì? | Tên của mẹ bạn là gì? | `11426568` |
+| 164 | Mẹ của bạn tên gì? | Mẹ của bạn tên gì? | `11426569` |
+| 165 | Mary đội một chiếc khăn trùm đầu. | Mary đội một chiếc khăn trùm đầu. | `11432301` |
+| 166 | Aoi nhảy. | Aoi nhảy. | `11475641` |
+| 167 | Tui muốn ăn pizza. | Tui muốn ăn pizza. | `11475765` |
+| 168 | Người ta trả lời chưa? | Người ta trả lời chưa? | `11475773` |
+| 169 | Công nhận! | Công nhận! | `11489800` |
+| 170 | Tôi ngất đi. | Tôi ngất đi. | `11489801` |
+| 171 | Tui xỉu. | Tui xỉu. | `11489802` |
+| 172 | Sami không còn làm việc ở đây nữa. | Sami không còn làm việc ở đây nữa. | `11534327` |
+| 173 | Tui có một đứa bạn làm việc ở NASA. | Tui có một đứa bạn làm việc ở NASA. | `11534460` |
+| 174 | Hả? | Hả? | `11534940` |
+| 175 | Sao? | Sao? | `11534942` |
+| 176 | Xin lỗi... | Xin lỗi... | `11534947` |
+| 177 | Đương nhiên rồi. | Đương nhiên rồi. | `11534952` |
+| 178 | Vớ vẫn! | Vớ vẫn! | `11534954` |
+| 179 | Hắt xì! | Hắt xì! | `11534956` |
+| 180 | Chào bạn! | Chào bạn! | `11534958` |
+| 181 | Đủ rồi! | Đủ rồi! | `11534960` |
+| 182 | Cứu tôi! | Cứu tôi! | `11534962` |
+| 183 | Cảm ơn nha! | Cảm ơn nha! | `11534967` |
+| 184 | Đói hả? | Đói hả? | `11534968` |
+| 185 | Điên rồi! | Điên rồi! | `11534970` |
+| 186 | Vâng. | Vâng. | `11534972` |
+| 187 | Dạ. | Dạ. | `11534973` |
+| 188 | Sao cũng được! | Sao cũng được! | `11534981` |
+| 189 | Đồ ngốc! | Đồ ngốc! | `11534985` |
+| 190 | Hông. | Hông. | `11534988` |
+| 191 | Ô kê! | Ô kê! | `11534989` |
+| 192 | Được thôi! | Được thôi! | `11534990` |
+| 193 | Lại đây! | Lại đây! | `11534991` |
+| 194 | Nhảy đi! | Nhảy đi! | `11535008` |
+| 195 | Phắn đi! | Phắn đi! | `11535010` |
+| 196 | Vĩnh biệt! | Vĩnh biệt! | `11535020` |
+| 197 | Được. | Được. | `11535021` |
+| 198 | Đi đi! | Đi đi! | `11535022` |
+| 199 | Đọc đi! | Đọc đi! | `11535023` |
+| 200 | Biến! | Biến! | `11535028` |
+| 201 | Nghe này. | Nghe này. | `11535029` |
+| 202 | Tởm quá! | Tởm quá! | `11535031` |
+| 203 | Kéo đi! | Kéo đi! | `11535032` |
+| 204 | Xong. | Xong. | `11535037` |
+| 205 | Ô kê. | Ô kê. | `11535040` |
+| 206 | Lại nữa sao? | Lại nữa sao? | `11535045` |
+| 207 | Đẩy đi! | Đẩy đi! | `11535046` |
+| 208 | Đợi đã! | Đợi đã! | `11535054` |
+| 209 | Bắt đầu! | Bắt đầu! | `11535057` |
+| 210 | Lẹ lên! | Lẹ lên! | `11535064` |
+| 211 | Tôi đang tiết kiệm tiền để an hưởng tuổi già. | Tôi đang tiết kiệm tiền để an hưởng tuổi già. | `11578574` |
+| 212 | Tôi đang tích tiền để dành cho tuổi già. | Tôi đang tích tiền để dành cho tuổi già. | `11578575` |
+| 213 | Bạn chắc chắn không? | Bạn chắc chắn không? | `11751602` |
+| 214 | Em muốn đi đâu? | Em muốn đi đâu? | `11751619` |
+| 215 | Em muốn ăn gì? | Em muốn ăn gì? | `11751622` |
+| 216 | Anh trả lới câu hỏi. | Anh trả lới câu hỏi. | `11864622` |
+| 217 | Xin chào, bạn khỏe không? | Xin chào, bạn khỏe không? | `11973450` |
+| 218 | Đó là ai? | Đó là ai? | `12017294` |
+| 219 | Tôi đây. | Tôi đây. | `12017297` |
+| 220 | Anh ấy yêu cô ấy. | Anh ấy yêu cô ấy. | `12052571` |
+| 221 | Cho tôi xem cái đó. | Cho tôi xem cái đó. | `12056081` |
+| 222 | Đừng lo lắng về quá khứ. | Đừng lo lắng về quá khứ. | `12056246` |
+| 223 | Tôi vẫn ở đây. | Tôi vẫn ở đây. | `12060112` |
+| 224 | Vâng! | Vâng! | `12069740` |
+| 225 | Xin lỗi bạn. | Xin lỗi bạn. | `12069746` |
+| 226 | Tôi không có con. | Tôi không có con. | `12110207` |
+| 227 | Đây là bố mẹ tôi. | Đây là bố mẹ tôi. | `12110220` |
+| 228 | Tôi làm việc trong bệnh viện. | Tôi làm việc trong bệnh viện. | `12117935` |
+| 229 | Điều đó không vấn đề. | Điều đó không vấn đề. | `12119059` |
+| 230 | Xạo! | Xạo! | `12188262` |
+| 231 | Buồn ngủ! | Buồn ngủ! | `12188269` |
+| 232 | Cái này chúng tôi chưa từng có | Cái này chúng tôi chưa từng có | `12314325` |
+| 233 | Có thể cho mình lời khuyên không? | Có thể cho mình lời khuyên không? | `12314326` |
+| 234 | Chúng mình không dám hỏi Tom. | Chúng mình không dám hỏi Tom. | `12314328` |
+| 235 | Mình muốn đặt bàn. | Mình muốn đặt bàn. | `12314329` |
+| 236 | Taro ơi, cơm tối xong rồi đấy! | Taro ơi, cơm tối xong rồi đấy! | `1250176` |
+| 237 | Chúng nó chẳng bao giờ nghe lời bố mẹ cả. | Chúng nó chẳng bao giờ nghe lời bố mẹ cả. | `1250178` |
+| 238 | Anh ta quyết định bỏ thuốc. | Anh ta quyết định bỏ thuốc. | `1250181` |
+| 239 | Tôi sẽ đợi ở đây đến khi nào cô ấy tới. | Tôi sẽ đợi ở đây đến khi nào cô ấy tới. | `1250183` |
+| 240 | Họ lỗ mất tận 1 triệu yên. | Họ lỗ mất tận 1 triệu yên. | `1250210` |
+| 241 | hãy cùng cố gắng nào | hãy cùng cố gắng nào | `12528549` |
+| 242 | Tôi phải đi ngủ | Tôi phải đi ngủ | `12528551` |
+| 243 | Điều này chưa bao giờ đi đến kết thúc | Điều này chưa bao giờ đi đến kết thúc | `12528552` |
+| 244 | Tôi chưa biết gì để nói | Tôi chưa biết gì để nói | `12528553` |
+| 245 | Tôi đã ở trên núi | Tôi đã ở trên núi | `12528554` |
+| 246 | Nó là bức ảnh gần đây đúng không | Nó là bức ảnh gần đây đúng không | `12528555` |
+| 247 | Bạn ở trên con đường của tôi | Bạn ở trên con đường của tôi | `12528560` |
+| 248 | Điều đó sẽ không xảy ra | Điều đó sẽ không xảy ra | `12528561` |
+| 249 | Tôi nhớ bạn | Tôi nhớ bạn | `12528568` |
+| 250 | Bạn nên đi ngủ | Bạn nên đi ngủ | `12528570` |
+| 251 | Tôi sẽ đi ngủ | Tôi sẽ đi ngủ | `12528571` |
+| 252 | Tôi bảo họ gửi tôi thẻ khác | Tôi bảo họ gửi tôi thẻ khác | `12528572` |
+| 253 | Tôi không thể sống tốt cho đời này | Tôi không thể sống tốt cho đời này | `12528575` |
+| 254 | Tôi muốn 1 lần trở thành 1 nhà vật lí thiên văn học | Tôi muốn 1 lần trở thành 1 nhà vật lí thiên văn học | `12528576` |
+| 255 | Hầu hết mọi người nghĩ tôi bị điên | Hầu hết mọi người nghĩ tôi bị điên | `12529250` |
+| 256 | Bạn chắc chứ | Bạn chắc chứ | `12529251` |
+| 257 | Đó là điều ngu nhất mà tôi đã từng nói | Đó là điều ngu nhất mà tôi đã từng nói | `12529255` |
+| 258 | Khi tôi sinh ra, tôi muốn làm 1 nhà vua | Khi tôi sinh ra, tôi muốn làm 1 nhà vua | `12529256` |
+| 259 | Điều đó là có lẽ là đã ảnh hưởng đến quyết định của họ | Điều đó là có lẽ là đã ảnh hưởng đến quyết định của họ | `12529258` |
+| 260 | tôi luôn tự hỏi sẽ như thế nào khi có anh chị sinh đôi | tôi luôn tự hỏi sẽ như thế nào khi có anh chị sinh đôi | `12533999` |
+| 261 | đó là bởi vì bạn là 1 cô gái | đó là bởi vì bạn là 1 cô gái | `12534001` |
+| 262 | Bạn đã ở đây bao lâu | Bạn đã ở đây bao lâu | `12534031` |
+| 263 | Tôi đã không biết nó đã đến từ đâu | Tôi đã không biết nó đã đến từ đâu | `12534035` |
+| 264 | Tôi không biết bạn nghĩ gì | Tôi không biết bạn nghĩ gì | `12538140` |
+| 265 | Nó có thể được diễn đạt theo cách khác không | Nó có thể được diễn đạt theo cách khác không | `12538147` |
+| 266 | Tôi không thích bạn nữa | Tôi không thích bạn nữa | `12538154` |
+| 267 | Tôi tò mò | Tôi tò mò | `12538156` |
+| 268 | Tôi không muốn đợi lâu | Tôi không muốn đợi lâu | `12538158` |
+| 269 | Tôi không có thứ gì tốt hơn để làm | Tôi không có thứ gì tốt hơn để làm | `12538227` |
+| 270 | Tôi cũng không thể giải thích nó | Tôi cũng không thể giải thích nó | `12538229` |
+| 271 | Mẹ tôi không nói tiếng anh giỏi | Mẹ tôi không nói tiếng anh giỏi | `12538242` |
+| 272 | Căn phòng khá là rộng rãi. | Căn phòng khá là rộng rãi. | `12543126` |
+| 273 | Không 1 ai hiểu tôi | Không 1 ai hiểu tôi | `12543193` |
+| 274 | Tôi sẽ mất quá nhiều thời gian hơn để giải thích cho bạn tại sao nó không làm việc | Tôi sẽ mất quá nhiều thời gian hơn để giải thích cho bạn tại sao nó không làm việc | `12547640` |
+| 275 | Bạn có muốn thứ gì đó để uống không | Bạn có muốn thứ gì đó để uống không | `12547655` |
+| 276 | Họ có giống nhau không | Họ có giống nhau không | `12547724` |
+| 277 | ồ tôi xin lỗi | ồ tôi xin lỗi | `12550051` |
+| 278 | Bạn sẽ quên chúng tôi 1 ngày nào đó | Bạn sẽ quên chúng tôi 1 ngày nào đó | `12550069` |
+| 279 | Tôi không thể sống thiếu ti vi | Tôi không thể sống thiếu ti vi | `12550081` |
+| 280 | Đã 11 giờ rồi | Đã 11 giờ rồi | `12554057` |
+| 281 | Tôi nghỉ tôi sẽ đi ngủ | Tôi nghỉ tôi sẽ đi ngủ | `12554094` |
+| 282 | Nó có xa nơi đây không ? | Nó có xa nơi đây không ? | `12554101` |
+| 283 | Bạn có thích nhảy cùng tôi không | Bạn có thích nhảy cùng tôi không | `12554114` |
+| 284 | Ý là một đất nước rất đẹp | Ý là một đất nước rất đẹp | `12554118` |
+| 285 | Tôi muốn ở trong 1 đêm | Tôi muốn ở trong 1 đêm | `12554135` |
+| 286 | Không 1 ai đến | Không 1 ai đến | `12556760` |
+| 287 | Tôi mệt | Tôi mệt | `12556800` |
+| 288 | Vui lòng kiểm tra | Vui lòng kiểm tra | `12556817` |
+| 289 | Tôi bị đau đầu | Tôi bị đau đầu | `12556818` |
+| 290 | Tôi không cảm thấy khỏe | Tôi không cảm thấy khỏe | `12556826` |
+| 291 | Tôi sẽ rất thích tặng anh ấy 1 món quá cho ngày sinh nhật của anh ấy | Tôi sẽ rất thích tặng anh ấy 1 món quá cho ngày sinh nhật của anh ấy | `12557783` |
+| 292 | Tôi đã cưới và có 2 đứa con | Tôi đã cưới và có 2 đứa con | `12557786` |
+| 293 | Anh ấy chơi piano rất giỏi | Anh ấy chơi piano rất giỏi | `12557789` |
+| 294 | Bạn không biết tôi là ai | Bạn không biết tôi là ai | `12557799` |
+| 295 | Tại sao bạn không ăn rau củ | Tại sao bạn không ăn rau củ | `12557802` |
+| 296 | Tôi hứa với bạn | Tôi hứa với bạn | `12557865` |
+| 297 | Tôi khát nước | Tôi khát nước | `12557904` |
+| 298 | vui lòng bạn có thể gọi lại sau đó | vui lòng bạn có thể gọi lại sau đó | `12557926` |
+| 299 | Tôi đang nói chuyện với ai | Tôi đang nói chuyện với ai | `12557927` |
+| 300 | Bạn làm cái gì để thay đổi ý kiến của mình | Bạn làm cái gì để thay đổi ý kiến của mình | `12560328` |

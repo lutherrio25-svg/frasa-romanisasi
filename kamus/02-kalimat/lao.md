@@ -20,6 +20,25 @@ verifikasi programatik · atribusi via ID Tatoeba.
 |---|---|---|---|
 | № | Kalimat | Romanisasi | Sumber |
 |---|---|---|---|
+
+
+## Catatan audit pola [2026-12-17] — DITANDAI, TIDAK DIHAPUS
+
+Baris №1–25 = **kontrak tahap-2** [`alat/uji_tahap2.py`] — wajib tetap utuh.
+Baris berikut berstatus **RAGU** menurut audit [tak bisa diputus aturan sederhana;
+bukan pelanggaran pola] — ditandai sesuai perintah operator, tidak dihapus:
+
+- №3 — ເຈົ້າຊື່ຫຍັງ? — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №5 — ບໍ່ເຂົ້າໃຈ. — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №8 — ລາກ່ອນ! — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №9 — ຊ່ວຍແດ່່ ! — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №14 — ຂ້ອຍຮັກເຈົ້າ. — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №15 — ເຈົ້າເມື່ອຍບໍ່? — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №18 — ຂໍໂທດ. — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №22 — ຂ້ອຍອາຍຸຊາວຫ້າປີ. — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+- №23 — ລາວອາຍຸເທົ່າໃດ? — RAGU [verba tak terdeteksi (POS tak dikenal) — pola tak bisa diputus]
+
+Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 1 | ນາງຈະຂຽນຫນັງສືກ່ຽວກັບຊີວະສາດ | nangchakhynhnangsukyvkabxivasad | `12930922` |
 | 2 | ຂ້ອຍບໍ່ຢາກໄປໂຮງຮຽນ | khgnboyakaipohnghyn | `14057584` |
 | 3 | ເຈົ້າຊື່ຫຍັງ? | chaosueyang? | `1897940` |
@@ -48,25 +67,25 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 26 | ພວກເຮົາຕ້ອງການປະໂຫຍກທີ່ສົມບູນ | phvkehoatngkanpaohgnkthisomboun | `9356681` |
 | 27 | ຂ້ອຍດື່ມນ້ຳ | khoiduemna | `Kurasi Sumber Lain` |
 | 28 | ແມ່ເຮັດເຂົ້າ | maehetkhao | `Kurasi Sumber Lain` |
-| 29 | ທ້ອງຟ້າງາມຫຼາຍ | thngfangamhlagn | `Kurasi Sumber Lain` |
-| 30 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `Kurasi Sumber Lain` |
-| 31 | ຄືນນີ້ຫນາວ | khuenninao | `Kurasi Sumber Lain` |
-| 32 | ຂ້ອຍກິນເຂົ້າ | khoikinkhao | `Kurasi Sumber Lain swadesh` |
-| 33 | ລາວດື່ມນ້ຳ | laoduemna | `Kurasi Sumber Lain swadesh` |
-| 34 | ເຮືອນໃຫຍ່ຫຼາຍ | ehunaihgnhlagn | `Kurasi Sumber Lain swadesh` |
-| 35 | ມື້ນີ້ຮ້ອນ | muenihon | `Kurasi Sumber Lain swadesh` |
-| 36 | ຂ້ອຍ ກິນ ເຂົ້າ. | khoi kin khao. | Kurasi Sumber Lain [Saya makan nasi.] |
-| 37 | ຂ້ອຍ ກິນ ນ້ຳ | khoi kin na | contoh pola turunan mesin [dari 01] |
-| 38 | ຂ້ອຍ ກິນ ເຂົ້າ | khoi kin khao | contoh pola turunan mesin [dari 01] |
-| 39 | ຂ້ອຍ ເບິ່ງ ນ້ຳ | khoi boeng na | contoh pola turunan mesin [dari 01] |
-| 40 | ຂ້ອຍ ເບິ່ງ ເຂົ້າ | khoi boeng khao | contoh pola turunan mesin [dari 01] |
-| 41 | ຂ້ອຍ ເຮັດ ນ້ຳ | khoi het na | contoh pola turunan mesin [dari 01] |
-| 42 | ຂ້ອຍ ເຮັດ ເຂົ້າ | khoi het khao | contoh pola turunan mesin [dari 01] |
-| 43 | ຂ້ອຍ ໃຫ້ ນ້ຳ | khoi hai na | contoh pola turunan mesin [dari 01] |
-| 44 | ຂ້ອຍ ໃຫ້ ເຂົ້າ | khoi hai khao | contoh pola turunan mesin [dari 01] |
-| 45 | ຂ້ອຍ ອຸ້ມ ນ້ຳ | khoi um na | contoh pola turunan mesin [dari 01] |
-| 46 | ຂ້ອຍ ອຸ້ມ ເຂົ້າ | khoi um khao | contoh pola turunan mesin [dari 01] |
-| 47 | ເຈົ້າອາຍຸຈັກປີ? | echoaagnouchakpi ? | `8986481` |
-| 48 | ຂ້ອຍຊື່ທອມ | khoisuethom | `13115622` |
-| 49 | ສະບາຍດີ! | sabaidi ! | `1897933` |
-| 50 | ພວກເຮົາ​ຕ້ອງການ​ປະໂຫຍກທີ່ສົມບູນ | phuakhao ​tongkan paohgnkthisomboun | `9356681` |
+| 29 | ພວກເຮົາໄປໂຮງຮຽນ | phvkehoaaipohnghyn | `Kurasi Sumber Lain` |
+| 30 | ຄືນນີ້ຫນາວ | khuenninao | `Kurasi Sumber Lain` |
+| 31 | ຂ້ອຍກິນເຂົ້າ | khoikinkhao | `Kurasi Sumber Lain swadesh` |
+| 32 | ລາວດື່ມນ້ຳ | laoduemna | `Kurasi Sumber Lain swadesh` |
+| 33 | ຂ້ອຍ ກິນ ເຂົ້າ. | khoi kin khao. | Kurasi Sumber Lain [Saya makan nasi.] |
+| 34 | ຂ້ອຍ ກິນ ນ້ຳ | khoi kin na | contoh pola turunan mesin [dari 01] |
+| 35 | ຂ້ອຍ ກິນ ເຂົ້າ | khoi kin khao | contoh pola turunan mesin [dari 01] |
+| 36 | ຂ້ອຍ ເບິ່ງ ນ້ຳ | khoi boeng na | contoh pola turunan mesin [dari 01] |
+| 37 | ຂ້ອຍ ເບິ່ງ ເຂົ້າ | khoi boeng khao | contoh pola turunan mesin [dari 01] |
+| 38 | ຂ້ອຍ ເຮັດ ນ້ຳ | khoi het na | contoh pola turunan mesin [dari 01] |
+| 39 | ຂ້ອຍ ເຮັດ ເຂົ້າ | khoi het khao | contoh pola turunan mesin [dari 01] |
+| 40 | ຂ້ອຍ ໃຫ້ ນ້ຳ | khoi hai na | contoh pola turunan mesin [dari 01] |
+| 41 | ຂ້ອຍ ໃຫ້ ເຂົ້າ | khoi hai khao | contoh pola turunan mesin [dari 01] |
+| 42 | ສະບາຍດີ! | sabaidi ! | `1897933` |
+| 43 | ພວກເຮົາ​ຕ້ອງການ​ປະໂຫຍກທີ່ສົມບູນ | phuakhao ​tongkan paohgnkthisomboun | `9356681` |
+| 44 | ຂ້ອຍ ກິນ ເຂົ້າ ທີ່ບ້ານ | khoi kin khao thiban | contoh pola turunan mesin [dari 01] |
+| 45 | ຂ້ອຍ ກິນ ເຂົ້າ ທີ່ໂຮງຮຽນ | khgn kin ekhoa thiohnghyn | contoh pola turunan mesin [dari 01] |
+| 46 | ຂ້ອຍ ກິນ ເຂົ້າ ໃນຄົວ | khoi kin khao naikho | contoh pola turunan mesin [dari 01] |
+| 47 | ຂ້ອຍ ກິນ ເຂົ້າ ທີ່ຕະຫຼາດ | khgn kin ekhoa thitahlad | contoh pola turunan mesin [dari 01] |
+| 48 | ຂ້ອຍ ກິນ ເຂົ້າ ໃນເມືອງ | khoi kin khao naimueang | contoh pola turunan mesin [dari 01] |
+| 49 | ຂ້ອຍ ກິນ ເຂົ້າ ທີ່ສວນ | khoi kin khao thisuan | contoh pola turunan mesin [dari 01] |
+| 50 | ຂ້ອຍ ກິນ ເຂົ້າ ທີ່ຮ້ານ | khoi kin khao thihan | contoh pola turunan mesin [dari 01] |

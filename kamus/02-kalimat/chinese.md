@@ -25,6 +25,25 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 |---|---|---|
 | № | Kalimat | Romanisasi | Sumber |
 |---|---|---|---|
+
+
+## Catatan audit pola [2026-12-17] — DITANDAI, TIDAK DIHAPUS
+
+Baris №1–25 = **kontrak tahap-2** [`alat/uji_tahap2.py`] — wajib tetap utuh.
+Baris berikut berstatus **RAGU** menurut audit [tak bisa diputus aturan sederhana;
+bukan pelanggaran pola] — ditandai sesuai perintah operator, tidak dihapus:
+
+- №2 — 这个庭院挺漂亮。 — RAGU [predikat tak terdeteksi (POS tak dikenal)]
+- №3 — 這牆上怎麼坑坑疤疤的？ — RAGU [kalimat tanya — urutan tak bisa diputus aturan dasar]
+- №4 — 信耶穌，得永生。 — RAGU [predikat tak terdeteksi (POS tak dikenal)]
+- №8 — 以後跟著我，吃香喝辣，絕不讓弟兄們去當砲灰！ — RAGU [imperatif/seruan — pola kalimat utuh tak bisa diputus]
+- №10 — 有点热了，我去开窗。 — RAGU [predikat tak terdeteksi (POS tak dikenal)]
+- №12 — 怎么用法语说“谢谢”？ — RAGU [kalimat tanya — urutan tak bisa diputus aturan dasar]
+- №15 — 为什么血尝着有铁的味道？ — RAGU [kalimat tanya — urutan tak bisa diputus aturan dasar]
+- №23 — 汤姆有赢的可能性吗？ — RAGU [kalimat tanya — urutan tak bisa diputus aturan dasar]
+- №25 — 我昨晚睡了八个小时。 — RAGU [predikat tak terdeteksi (POS tak dikenal)]
+
+Semua baris lain di file ini **TAAT** hukum pola-kalimat-dunia.md.
 | 1 | 这很容易让人误会。 | zhe hen rong yi rang ren wu hui rongyi wuhui。 | `14152403` |
 | 2 | 这个庭院挺漂亮。 | zhe ge ting yuan ting piao liang zhege tingyuan piaoliang。 | `14152391` |
 | 3 | 這牆上怎麼坑坑疤疤的？ | zhe qiang shang zen me keng keng ba ba de zheqiang zenme kengkeng baba? | `14151515` |
@@ -51,277 +70,277 @@ struktur; padanan arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 24 | 规矩就是用来打破的。 | gui ju jiu shi yong lai da po de guiju jiushi yonglai dapo。 | `14135261` |
 | 25 | 我昨晚睡了八个小时。 | wo zuo wan shui le ba ge xiao shi zuowan bage xiaoshi。 | `14135258` |
 | 26 | 汤姆认识玛丽的父亲。 | tang mu ren shi ma li de fu qin tangmu renshi mali fuqin。 | `14135257` |
-| 27 | 要我帮你做作业吗？ | yao wo bang ni zuo zuo ye ma zuozuoye zuo zuoye zuozuo ye? | `14135255` |
-| 28 | 他在花园里挖了个洞。 | ta zai hua yuan li wa le ge dong huayuanli hua yuanli huayuan li。 | `14135253` |
-| 29 | 你的建议对我完全没用。 | ni de jian yi dui wo wan quan mei yong jianyi wanquan meiyong。 | `14134928` |
-| 30 | 毛衣上的图案是怎么织出来的？ | mao yi shang de tu an shi zen me zhi chu lai de maoyi tu'an zenme chulai? | `14133970` |
-| 31 | 我的表姐给我寄了一条围巾。 | wo de biao jie gei wo ji le yi tiao wei jin biaojie yitiao weijin。 | `14133969` |
-| 32 | 请大家听听我的想法。 | qing da jia ting ting wo de xiang fa dajia tingting xiangfa。 | `14133800` |
-| 33 | 我在找一些有标振假名的简单的漫画。 | wo zai zhao yi xie you biao zhen jia ming de jian dan de man hua yixie biaozhen jiaming jiandan manhua。 | `14133799` |
-| 34 | 那真是美好的一天。 | na zhen shi mei hao de yi tian zhenshi meihao yitian。 | `14133798` |
-| 35 | 一滴毒素足以杀死160人。 | yi di du su zu yi sha si yidi dusu zuyi shasi160ren。 | `14133797` |
-| 36 | 不许在在这个湖中游泳。 | bu xu zai zai zhe ge hu zhong you yong buxu zhege huzhong youyong。 | `14133796` |
-| 37 | 柴门霍夫是一个有才能的男人。 | chai men huo fu shi yi ge you cai neng de nan ren chaimen huofu yige caineng nanren。 | `14133795` |
-| 38 | 那张桌子里有什么？ | na zhang zhuo zi li you shen me nazhang zhuozi shenme? | `14132510` |
-| 39 | 我有必要学一下怎么用法语点菜了。 | wo you bi yao xue yi xia zen me yong fa yu dian cai le biyao yixia zenme fayu diancai。 | `14132506` |
-| 40 | 3乘5等于15。 | 3cheng5deng yu dengyu15。 | `14132505` |
-| 41 | 你打算花多少钱买它？ | ni da suan hua duo shao qian mai ta dasuan duoshao? | `14132503` |
-| 42 | 我感觉我有点发烧了。 | wo gan jue wo you dian fa shao le ganjue youdian fashao。 | `14132501` |
-| 43 | 你太瘦了，该多吃点。 | ni tai shou le,gai duo chi dian。 | `14132073` |
-| 44 | 那麽，祝各位有美好的一天。 | na mo,zhu ge wei you mei hao de yi tian gewei meihao yitian。 | `14132065` |
-| 45 | 妳說的對，我們兩個確實是天壤之別。 | ni shuo de dui,wo men liang ge que shi shi tian rang zhi bie women liangge queshi tianrang zhibie。 | `14132064` |
-| 46 | 把美好的回忆留在心中。 | ba mei hao de hui yi liu zai xin zhong meihao huiyi liuzai xinzhong。 | `14132062` |
-| 47 | 或許你可能喜歡看女孩子睡覺。 | huo xu ni ke neng xi huan kan nv hai zi shui jue huoxu keneng xihuan nvhaizi shuijue nv haizi nvhai zi。 | `14132059` |
-| 48 | 訪客……也許你是我的第一個訪客。但我也不總是一個人吃飯。 | fang ke fangke......ye xu ni shi wo de di yi ge fang ke yexu diyi fangke。dan wo ye bu zong shi yi ge ren chi fan yige。 | `14132058` |
-| 49 | 我怀疑这份数据是假的。 | wo huai yi zhe fen shu ju shi jia de huaiyi zhefen shuju。 | `14123923` |
-| 50 | 我们在不同的城市工作。 | wo men zai bu tong de cheng shi gong zuo women butong chengshi gongzuo。 | `14123686` |
-| 51 | 我喝水。 | — | 1·我 92·喝 150·水 |
-| 52 | 妈妈给我水。 | — | 42·妈妈 128·给 1·我 150·水 |
-| 53 | 狗吃鱼。 | — | 47·狗 93·吃 45·鱼 |
-| 54 | 我看太阳。 | — | 1·我 101·看 147·太阳 |
-| 55 | 太阳是红的。 | — | 147·太阳 172·红 |
-| 56 | 夜晚是黑的。 | — | 177·夜晚 176·黑 |
-| 57 | 谁来了？ | — | 11·谁 122·来 |
-| 58 | 他知道。 | — | 3·他 103·知道 |
-| 59 | 水很近。 | — | 150·水 197·近 |
-| 60 | 牙齿是白的。 | — | 77·牙齿 175·白 |
-| 61 | 我吃饭。 | wo chi fan。 | Kurasi Sumber Lain [Saya makan nasi.] |
-| 62 | 我的家在这里。 | wo de jia zai zhe li。 | Kurasi Sumber Lain [Rumah saya di sini.] |
-| 63 | 我 吃 水 | wo chi shui | contoh pola turunan mesin [dari 01] |
-| 64 | 我 吃 饭 | wo chi fan | contoh pola turunan mesin [dari 01] |
-| 65 | 我 看 水 | wo kan shui | contoh pola turunan mesin [dari 01] |
-| 66 | 我 看 饭 | wo kan fan | contoh pola turunan mesin [dari 01] |
-| 67 | 我 做 水 | wo zuo shui | contoh pola turunan mesin [dari 01] |
-| 68 | 我 做 饭 | wo zuo fan | contoh pola turunan mesin [dari 01] |
-| 69 | 我 给 水 | wo gei shui | contoh pola turunan mesin [dari 01] |
-| 70 | 我 给 饭 | wo gei fan | contoh pola turunan mesin [dari 01] |
-| 71 | 我 拿 水 | wo na shui | contoh pola turunan mesin [dari 01] |
-| 72 | 我 拿 饭 | wo na fan | contoh pola turunan mesin [dari 01] |
-| 73 | 我今天有空。 | waga ima ten yuu kuu 。 | `333310` |
-| 74 | 我叫Tom。 | waga sakebi T o m 。 | `1850476` |
-| 75 | 我吃豆腐。 | waga toufu 。 | `3380557` |
-| 76 | 祝你生日快樂。 | shuku hi kairaku 。 | `13511810` |
-| 77 | 這工作很困難 | saku nan | `6388887` |
-| 78 | 热死了！ | ryou ! | `4515027` |
-| 79 | 我叫湯姆。 | waga sakebi yu 。 | `6292456` |
-| 80 | 土星是太陽系中的第二大行星。 | do sei ze taiyou keichuuteki da i ni tai kou sei 。 | `13605119` |
-| 81 | 海嘯襲擊日本。 | kai shiyoo ka sa ne nippon 。 | `13519472` |
-| 82 | 你的衬衫脏了。 | ni de chen shan zang le 。 | `13911124` |
-| 83 | 放在外头的几个空纸箱被人捡走了。 | houzai gai tsukue hi hito ryou 。 | `13913368` |
-| 84 | 我還有問題。 | waga mondai 。 | `10538064` |
-| 85 | 我們試試看！ | waga miru miru ! | `1` |
-| 86 | 我不知道。 | waga fuchi dou 。 | `10` |
-| 87 | 我没买面包。 | waga bo tsu tsutsumi 。 | `10002066` |
-| 88 | 我一天到晚看电视。 | waga itten itaru 。 | `10019658` |
-| 89 | 我没钱了。 | waga bo tsu 。 | `10019726` |
-| 90 | 他们什么都不给。 | ta fu 。 | `10019763` |
-| 91 | 你认真的？ | shinteki ? | `10024445` |
-| 92 | 你睡着了吗？ | gi ryou ? | `10024485` |
-| 93 | 我比你聪明。 | waga hi mei 。 | `1004691` |
-| 94 | 这个几块？ | tsukue ? | `10052320` |
-| 95 | 这个多少钱？ | ta shou ? | `10052325` |
-| 96 | 我懂。 | waga 。 | `10052400` |
-| 97 | 你说英语吗？ | ei ? | `10052415` |
-| 98 | 您无法添加这个句子，因为以下句子已经存在。 | hou tenka kushi moto shimo no ku ko sonzai 。 | `10056007` |
-| 99 | 我很疲惫。 | waga 。 | `10058468` |
-| 100 | 托马斯小姐教我们历史。 | taku shao jekyou wagashi 。 | `10059326` |
-| 101 | 我非常喜欢跳舞。 | waga hijouki mai 。 | `10062417` |
-| 102 | 无意冒犯！ | bou han ! | `10064220` |
-| 103 | 随便！ | sui bian ! | `10064230` |
-| 104 | 祝贺！ | shuku ! | `10066362` |
-| 105 | 你喜欢阅读吗？ | ni xi huan yue du ma ? | `10073076` |
-| 106 | 还在等什么呢！ | tou ! | `10083987` |
-| 107 | 我们有一些令人鼓舞的消息。 | waga ichi sarei nin kobuteki shouso ku 。 | `10099066` |
-| 108 | 我是你。 | waga ze 。 | `10121659` |
-| 109 | 我们在下周的这个时候要做些什么呢。 | waga shita shuuteki you 。 | `10157008` |
-| 110 | 我们测量了这条河的深度。 | waga ryou ryou kawateki shindo 。 | `10160409` |
-| 111 | 把我的钱给我。 | wa ga teki ware 。 | `10182745` |
-| 112 | 他是我的老朋友。 | ta ze ga teki rou hou yuu 。 | `10182749` |
-| 113 | 突然间，玛丽和我孤身一人。 | totsuzen waga komihitori 。 | `10184252` |
-| 114 | 台湾不是泰国。 | tai wanfu ze tai koku 。 | `10188039` |
-| 115 | 加拿大毗邻阿拉斯加州。 | ka da daia heshageru kaku ka shuu 。 | `10188619` |
-| 116 | 欢迎来到维基百科。 | rai itaru hyakka 。 | `10188662` |
-| 117 | 新加坡是城邦。 | shin ka wa ze joukuni 。 | `10189714` |
-| 118 | 我身上没有钱。 | waga shinjou bo tsu yuu 。 | `10192320` |
-| 119 | 世界语语法很简单。 | sekai hou 。 | `10192360` |
-| 120 | 柴门霍夫是世界语的创造者。 | shibaotto ze sekaisha 。 | `10192374` |
-| 121 | 我哭了整个晚上。 | waga sei ue 。 | `1019302` |
-| 122 | 我是个会计师。 | waga ze 。 | `10193684` |
-| 123 | 联合国的正式语文是阿拉伯文，中文，英文，法文，俄文，和西班牙文。 | kokuteki seishiki zea heshageru haku bun chuu bun e i bun hou bun niwakabun wa su pe in bun 。 | `10194160` |
-| 124 | 我！ | ware ! | `10194940` |
-| 125 | 我在街上遇到他。 | waga zai ga ijou hoka 。 | `1019864` |
-| 126 | 给我老公打电话。 | roukou da 。 | `10199327` |
-| 127 | 很高興再次見到你。 | kyou sai tsugi miru itaru 。 | `1020002` |
-| 128 | 你昨晚在哪里？ | ni zuo wan zai na li ? | `1020100` |
-| 129 | 他们是演员。 | ta 。 | `1020113` |
-| 130 | 你疯了吗？ | ryou ? | `1020119` |
-| 131 | 钱不是万能的。 | ze bannouteki 。 | `1021007` |
-| 132 | 我想当医生。 | waga sou atari i sei 。 | `10227809` |
-| 133 | 所以你来自另外一个星球？ | yuenji ichi tama ? | `10230462` |
-| 134 | 箭头表示行进方向。 | ya hyouji gyou houkou 。 | `10245928` |
-| 135 | 這是湯姆的手套。 | yu shutou 。 | `10256221` |
-| 136 | 別把我的電話號碼給湯姆。 | betsu wa ga teki denwa kyuutou 。 | `10256754` |
-| 137 | 你相信上帝嗎？ | shinjoutei ? | `10256763` |
-| 138 | 湯姆很嚴格。 | yu 。 | `10256957` |
-| 139 | 我不知道，我也不想知道。 | waga fuchi dou ware nari fu sou to mo michi 。 | `10258117` |
-| 140 | 他不能来了。 | ta funou rai ryou 。 | `10260734` |
-| 141 | 我不讨厌你。 | waga fu 。 | `10260741` |
-| 142 | 我不恨你。 | waga fuhan 。 | `10260742` |
-| 143 | 这是一座房子，那是一座清真寺。 | ichiza fusako na ze ichiza seishinji 。 | `10260756` |
-| 144 | 我怀疑他的故事。 | waga tateki koji 。 | `10260785` |
-| 145 | 这是本有趣的书，不是吗？ | ho n yuu omomukiteki fu ze ? | `10262024` |
-| 146 | 湯姆被逮捕了。 | yu tai ho ryou 。 | `10263760` |
-| 147 | 我這段時間在東京工作。 | waga jikanzai toukyou kousaku 。 | `10268542` |
-| 148 | 我的母親想讓我去瑞士上學。 | wareteki haha oya omoeru yuzuru ware saruzu ishi jougaku 。 | `10268733` |
-| 149 | 和你的朋友們玩兒去。 | wa hou yuu 。 | `10270534` |
-| 150 | 痛！ | itai ! | `10271702` |
-| 151 | 我幹了什麼？ | waga kan ryou in mo ? | `10272105` |
-| 152 | 我出生不久之後我的爺爺就去世了。 | waga shusshiyoo fuhisa yukigo ga te ki ji i ji i sei ryou 。 | `10272601` |
-| 153 | 我出生不久之後我的外公就去世了。 | waga shusshiyoo fuhisa yukigo ga teki ga i kou sei ryou 。 | `10272602` |
-| 154 | 我們聽點音樂吧。 | wagaten onraku 。 | `10275082` |
-| 155 | 我們七點鐘吃早飯。 | waga nanaten shiyoohan 。 | `10275083` |
-| 156 | 到我家来吧。 | itaru waga kerai 。 | `10275185` |
-| 157 | 我母親在高中教書。 | waga haha oya ari da ka chuu kyou sho 。 | `10280080` |
-| 158 | 有人把我的錢都偷了。 | yuu ji n wa ga teki sen to 。 | `10280089` |
-| 159 | 那頂帽子很配湯姆。 | na chou boushi yu 。 | `10280122` |
-| 160 | 這句不對。 | futai 。 | `10280138` |
-| 161 | 你們可以在這兒學習。 | ka motsu zai gaku 。 | `10283285` |
-| 162 | 雨剛停了，我們走吧。 | ame goutei ryou waga 。 | `10283400` |
-| 163 | 我的兒子！ | ware teki ! | `10287435` |
-| 164 | 別再打我了！ | betsu sai da waga ryou ! | `10299642` |
-| 165 | 他從不睡覺。 | ta nemui satoru 。 | `10299648` |
-| 166 | 你想要些茶嗎？ | yousa cha ? | `10301349` |
-| 167 | 你不用著急。 | you chokyuu 。 | `10301540` |
-| 168 | 我1977年在大阪市出生。 | ware 1 9 7 nenzai oosaka shi shusshou 。 | `10301555` |
-| 169 | 我們放學以後做吧。 | waga gaku i go 。 | `10303606` |
-| 170 | 這是我的電郵地址。 | gateki denshi 。 | `1030368` |
-| 171 | 你們是什麼時候開始戴隱形眼鏡的呀？ | ze in mo ji kou kai shitai megane teki ? | `10304820` |
-| 172 | 湯姆太老了。 | yu rou ryou 。 | `10305689` |
-| 173 | 我的車昨晚被偷了。 | waga matoshasaku 。 | `10305692` |
-| 174 | 您要去哪兒？ | saru ? | `10305949` |
-| 175 | 你臉色看起來好蒼白。你沒事吧？ | iro miruki souhaku koto ? | `10308334` |
-| 176 | 您喜歡巧克力嗎？ | katsu ri yoku ? | `10308988` |
-| 177 | 雨一連下了一星期。 | ame ichi ren ka ryoui chi sei ki 。 | `10311633` |
-| 178 | 她住在鄉下。 | zai 。 | `10311934` |
-| 179 | 湯姆怕啥呀？ | yu ? | `10314045` |
-| 180 | 湯姆是左撇子。 | yu hidari 。 | `10314319` |
-| 181 | 週日見！ | shuuji tsu mi ! | `10314792` |
-| 182 | 我已經不像從前那樣健康了。 | waga fuzou na kou ryou 。 | `10317613` |
-| 183 | 我来自泰国。 | waga rai jitai koku 。 | `10320036` |
-| 184 | 他現在在寫一本書。 | ta genzaizai honsho 。 | `10320534` |
-| 185 | 瑪麗在機場。 | zai kijou 。 | `10320604` |
-| 186 | 他曉得你做了什麼嗎？ | ta akatsuki toku ryou in mo ? | `10324243` |
-| 187 | 貓會做夢嗎？ | mao hui zuo meng ma ? | `10325708` |
-| 188 | 別做夢了。 | betsu ryou 。 | `10325722` |
-| 189 | 別癡心幻想了。 | betsu chi shinge n sou ryou 。 | `10325725` |
-| 190 | 這是場夢嗎？ | ba yume ? | `10325726` |
-| 191 | 我昨晚做了個很奇怪的夢。 | waga saku ryouko kaite ki yume 。 | `10325748` |
-| 192 | 我昨晚做了個奇怪的夢。 | waga saku ryouko kikkaiteki yume 。 | `10326058` |
-| 193 | 我在我的夢裡見到了你們。 | waga zai ga teki muri miru itaru ryou 。 | `10326062` |
-| 194 | 我在我的夢裡見到了你。 | waga zai ga teki muri miru itaru ryou 。 | `10326065` |
-| 195 | 我們認得這首歌。 | waga toku uta 。 | `10329367` |
-| 196 | 您還年輕。 | nen 。 | `10329791` |
-| 197 | 你們怎麼就是沒相信我呢？ | shin waga ? | `10329955` |
-| 198 | 你是什麼時候搬到柏林的呀？ | in mo ji kou hakurinteki ? | `10329963` |
-| 199 | 我們越早開始做就會越早做完。 | waga haya ka ishi kai koshi wa ya 。 | `10332882` |
-| 200 | 我不認識他。 | waga fu nin shiki hoka 。 | `10332956` |
-| 201 | 那不是我的車。 | na fuze ga teki kuruma 。 | `10334408` |
-| 202 | 那不是我在找的東西。 | na fu ze waga zai to uzai 。 | `10335029` |
-| 203 | 你吃夠了嗎？ | ni chi gou le ma ? | `10335138` |
-| 204 | 我教生物和法語。 | waga kyou sei bu tsu wa hou go 。 | `10339557` |
-| 205 | 我喜欢地理学和历史。 | waga kiri gaku wa 。 | `10342269` |
-| 206 | 你們還年輕。 | ni men hai nian qing 。 | `10349192` |
-| 207 | 您的鞋帶散了。 | kutsu ryou 。 | `10350390` |
-| 208 | 在印度，牛是一種神聖的動物。 | zai indo ushi ze i shushinseiteki doubutsu 。 | `10355206` |
-| 209 | 沒人知道她的名字。 | tomo michi myouji 。 | `10358847` |
-| 210 | 湯姆在聽。 | yu 。 | `10360605` |
-| 211 | 我才剛開始。 | waga sai gou kaishi 。 | `10360662` |
-| 212 | 他不喜歡寫作。 | ta fuki saku 。 | `10360663` |
-| 213 | 原諒她。 | hara ryou 。 | `10360673` |
-| 214 | 我們坐地鐵去吧。 | waga chi tetsu saru 。 | `10362492` |
-| 215 | 湯姆在外頭玩兒呢。 | yu so to atama 。 | `10362524` |
-| 216 | 我的膝蓋疼。 | ware tekishi tsugai 。 | `10368432` |
-| 217 | 請將按鈕按下。 | ukechuu a n shita 。 | `10368457` |
-| 218 | 我朋友的父親是位有名的作家。 | waga hou yuuteki chichi oya ze kurai yuumeiteki sakka 。 | `10368479` |
-| 219 | 我喜歡那件紫色的上衣。 | waga kiken murasaki irote ki uwa gi 。 | `10368487` |
-| 220 | 她開了門。 | ryou mon 。 | `10368491` |
-| 221 | 把這扇門打開。 | wa monda ka i 。 | `10368751` |
-| 222 | 我有兩條紅魚。 | waga yuu kurenai sakana 。 | `10369277` |
-| 223 | 你去過澳大利亞嗎？ | sugiri a ? | `10369282` |
-| 224 | 我喜歡藝術。 | waga ki jutsu 。 | `10371714` |
-| 225 | 你会跳多高，就跳多高。 | toberu ooi da ka ooi da ka 。 | `1039696` |
-| 226 | 好像挺有趣。 | kou zou chou yuu omomuki 。 | `1039974` |
-| 227 | 我也同樣不喜歡。 | ware nari dou you fuki 。 | `10400648` |
-| 228 | 你非常美丽。 | tsune bi 。 | `1041661` |
-| 229 | 行，你赢了。 | kou ryou 。 | `10449478` |
-| 230 | 好吧，你赢了。 | kou ryou 。 | `10449481` |
-| 231 | 我打了湯姆。 | ga da ryou yu 。 | `10450949` |
-| 232 | 她剛生了孩子。 | sei ryou gaishi 。 | `10457378` |
-| 233 | 完成你的工作。 | kansei kousaku 。 | `10457866` |
-| 234 | 我們已經付了錢了。 | waga tsuke ryou sen ryou 。 | `10464509` |
-| 235 | 你为什么不吃？ | fu ? | `10471312` |
-| 236 | 世上有三種人：會數數的和不會數數的。 | se jouu mitane nin kai suu suute ki wa fu kai suu suute ki 。 | `10478499` |
-| 237 | 我會把它拿回來的。 | waga kai wa ka i 。 | `10481698` |
-| 238 | 慢慢吃。 | ma n ma n 。 | `10483588` |
-| 239 | 振奋起来！ | buri rai ! | `10484061` |
-| 240 | 本住在新加坡。 | honjuu zai shin ka wa 。 | `10484069` |
-| 241 | 垃圾桶空了。 | oke sora ryou 。 | `10484073` |
-| 242 | 我父親剛回到日本。 | waga chichi oya gou kai itaru nippon 。 | `10484886` |
-| 243 | 妳是世上最美的姑娘。 | se jousaibiteki ku nyan 。 | `10484897` |
-| 244 | 我一無所有。 | waga ichi mushoyuu 。 | `10485475` |
-| 245 | 他在吃蘋果。 | ta zai hin ka 。 | `10485557` |
-| 246 | 汤姆可能受伤了。 | kanou ju 。 | `10491167` |
-| 247 | 他出生在俄羅斯。 | ta shutsu seizai ni wakara koko 。 | `10495862` |
-| 248 | 他不是我的男朋友，他是我的哥哥。 | ta fuze ga teki otoko hou yuu ta ze ga teki ka ka 。 | `10495869` |
-| 249 | 他不是我男友，他是我弟。 | ta fu ze waga otoko to mo ta ze waga otouto 。 | `10495870` |
-| 250 | 您有駕照嗎？ | ga terashi ? | `10495871` |
-| 251 | 牆上有隻蜘蛛。 | yuuseki kumo 。 | `10503992` |
-| 252 | 那無關緊要。 | na mu kinyou 。 | `10504032` |
-| 253 | 你养宠物吗？ | ni yang chong wu ma ? | `1050428` |
-| 254 | 我是老师。 | waga ze rou 。 | `1050441` |
-| 255 | 他没有很多钱。 | ta bo tsu yuu 。 | `1050443` |
-| 256 | 你們可以把車停到旅館背後。 | ka i wa shatei itaru ryokan wa i go 。 | `10510970` |
-| 257 | 汤姆不喜欢猫。 | fuki 。 | `1051807` |
-| 258 | 您把文件存在哪個文件夾裡了呀？ | bun ken sonzai bun ken ryou ? | `10522529` |
-| 259 | 您何時開始的？ | ji kai shite ki ? | `10523912` |
-| 260 | 我不相信黑貓與厄運有關係。 | waga fu sou shi n kuro ya ku un yuu kankei 。 | `10526741` |
-| 261 | 但願我會游泳啊。 | tadashi gan waga ka i yuu e i 。 | `10530641` |
-| 262 | 別對他有太高的期望。 | betsu tai hoka yuuta da ka tekiki mochi 。 | `10531116` |
-| 263 | 他怕他老婆。 | hoka kowaita rou ba 。 | `10536285` |
-| 264 | 沒壞。 | mei huai 。 | `10538072` |
-| 265 | 你知道这部漫画吗？ | michi manga ? | `10538257` |
-| 266 | 我咀嚼困難。 | waga soshaku konnan 。 | `10540056` |
-| 267 | 好，算你贏。 | yoshimi san 。 | `10540064` |
-| 268 | 她還未成年。 | miseinen 。 | `10541697` |
-| 269 | 湯姆很聰明。 | yu soumei 。 | `10543825` |
-| 270 | 湯姆對數學感興趣。 | yu suu gaku kan kyou shu 。 | `10546756` |
-| 271 | 我們管我們的狗叫Johnnie。 | waga ga inu sakebi J o h n n i e 。 | `10547942` |
-| 272 | 汤姆爱慕玛丽。 | tang mu ai mu ma li 。 | `10548822` |
-| 273 | 你好啊！早上好！ | ni hao a haya ue yoshimi ! | `10552179` |
-| 274 | 不對。 | futai 。 | `10555758` |
-| 275 | 湯姆還在醫院。 | yuzai 。 | `10557610` |
-| 276 | 若有火警，撥打119。 | wakai yuu ka kei bachi da 1 1 9 。 | `10557618` |
-| 277 | 你要是在這兒就好了。 | zezai ryou 。 | `10559122` |
-| 278 | 她給我打了很多次電話。 | ga da ryou tsugi denwa 。 | `10559325` |
-| 279 | 因為我母親今天病了，會由我父親做飯。 | moto tame waga haha oya konten byou ryou ka i yu wa ga chichi oya 。 | `10560000` |
-| 280 | 別讓我笑出來。 | betsu yuzuru waga warai dekiru 。 | `10569124` |
-| 281 | 她不想要小孩兒。 | sou you shou 。 | `10579601` |
-| 282 | 她們撒了謊。 | ta men sa le huang 。 | `10579616` |
-| 283 | 「你一天到晚都幹些什麼？」「吃。」 | 「 te n itaru mikisa in mo ? 」 「chi 。 」 | `10580115` |
-| 284 | 怎麼了？ | ryou ? | `1059238` |
-| 285 | 我受不了了。 | ware ukefu ryou ryou 。 | `10600450` |
-| 286 | 我们觉得他一会儿就会回来。 | waga tokuta ichie kai kai rai 。 | `10606777` |
-| 287 | 我們去海邊吧。 | waga umi 。 | `10609046` |
-| 288 | 她有兩千本書。 | hon sho 。 | `10610500` |
-| 289 | 這東西怎麼吃啊？ | ni shi ? | `10617194` |
-| 290 | 在下雨吗？ | zaige u ? | `10617221` |
-| 291 | 嗯。 | n 。 | `10624583` |
-| 292 | 我覺得你的裙子太短了。 | waga satoruto ku kun su futo shita n ryou 。 | `10637257` |
-| 293 | 你為什麼去了東京？ | in mo saru ryou toukyou ? | `10637263` |
-| 294 | 謝天謝地。 | shatakashi shachi 。 | `10645538` |
-| 295 | 告訴她們我不喝酒。 | koku so waga fu katsu shu 。 | `10645554` |
-| 296 | 这杯咖啡是甜的。 | ze 。 | `10648989` |
-| 297 | 玛丽的妻子是双性恋。 | teki saishi ze sou sei koi 。 | `10649004` |
-| 298 | 和你无关。 | wa 。 | `10649048` |
-| 299 | 我发烧了。 | waga ryou 。 | `1065847` |
-| 300 | 我不確定這個單詞該怎麼讀。 | waga fu kakute ita n shigai 。 | `10664970` |
+| 27 | 我的表姐给我寄了一条围巾。 | wo de biao jie gei wo ji le yi tiao wei jin biaojie yitiao weijin。 | `14133969` |
+| 28 | 请大家听听我的想法。 | qing da jia ting ting wo de xiang fa dajia tingting xiangfa。 | `14133800` |
+| 29 | 我在找一些有标振假名的简单的漫画。 | wo zai zhao yi xie you biao zhen jia ming de jian dan de man hua yixie biaozhen jiaming jiandan manhua。 | `14133799` |
+| 30 | 那真是美好的一天。 | na zhen shi mei hao de yi tian zhenshi meihao yitian。 | `14133798` |
+| 31 | 我有必要学一下怎么用法语点菜了。 | wo you bi yao xue yi xia zen me yong fa yu dian cai le biyao yixia zenme fayu diancai。 | `14132506` |
+| 32 | 3乘5等于15。 | 3cheng5deng yu dengyu15。 | `14132505` |
+| 33 | 把美好的回忆留在心中。 | ba mei hao de hui yi liu zai xin zhong meihao huiyi liuzai xinzhong。 | `14132062` |
+| 34 | 或許你可能喜歡看女孩子睡覺。 | huo xu ni ke neng xi huan kan nv hai zi shui jue huoxu keneng xihuan nvhaizi shuijue nv haizi nvhai zi。 | `14132059` |
+| 35 | 我们在不同的城市工作。 | wo men zai bu tong de cheng shi gong zuo women butong chengshi gongzuo。 | `14123686` |
+| 36 | 我喝水。 | — | 1·我 92·喝 150·水 |
+| 37 | 妈妈给我水。 | — | 42·妈妈 128·给 1·我 150·水 |
+| 38 | 我看太阳。 | — | 1·我 101·看 147·太阳 |
+| 39 | 他知道。 | — | 3·他 103·知道 |
+| 40 | 我 看 水 | wo kan shui | contoh pola turunan mesin [dari 01] |
+| 41 | 我 看 饭 | wo kan fan | contoh pola turunan mesin [dari 01] |
+| 42 | 我 给 水 | wo gei shui | contoh pola turunan mesin [dari 01] |
+| 43 | 我 给 饭 | wo gei fan | contoh pola turunan mesin [dari 01] |
+| 44 | 我今天有空。 | waga ima ten yuu kuu 。 | `333310` |
+| 45 | 我吃豆腐。 | waga toufu 。 | `3380557` |
+| 46 | 祝你生日快樂。 | shuku hi kairaku 。 | `13511810` |
+| 47 | 這工作很困難 | saku nan | `6388887` |
+| 48 | 海嘯襲擊日本。 | kai shiyoo ka sa ne nippon 。 | `13519472` |
+| 49 | 放在外头的几个空纸箱被人捡走了。 | houzai gai tsukue hi hito ryou 。 | `13913368` |
+| 50 | 我還有問題。 | waga mondai 。 | `10538064` |
+| 51 | 我不知道。 | waga fuchi dou 。 | `10` |
+| 52 | 我一天到晚看电视。 | waga itten itaru 。 | `10019658` |
+| 53 | 他们什么都不给。 | ta fu 。 | `10019763` |
+| 54 | 您无法添加这个句子，因为以下句子已经存在。 | hou tenka kushi moto shimo no ku ko sonzai 。 | `10056007` |
+| 55 | 我非常喜欢跳舞。 | waga hijouki mai 。 | `10062417` |
+| 56 | 我们有一些令人鼓舞的消息。 | waga ichi sarei nin kobuteki shouso ku 。 | `10099066` |
+| 57 | 我们在下周的这个时候要做些什么呢。 | waga shita shuuteki you 。 | `10157008` |
+| 58 | 把我的钱给我。 | wa ga teki ware 。 | `10182745` |
+| 59 | 台湾不是泰国。 | tai wanfu ze tai koku 。 | `10188039` |
+| 60 | 给我老公打电话。 | roukou da 。 | `10199327` |
+| 61 | 钱不是万能的。 | ze bannouteki 。 | `1021007` |
+| 62 | 箭头表示行进方向。 | ya hyouji gyou houkou 。 | `10245928` |
+| 63 | 我不知道，我也不想知道。 | waga fuchi dou ware nari fu sou to mo michi 。 | `10258117` |
+| 64 | 他不能来了。 | ta funou rai ryou 。 | `10260734` |
+| 65 | 我不讨厌你。 | waga fu 。 | `10260741` |
+| 66 | 湯姆被逮捕了。 | yu tai ho ryou 。 | `10263760` |
+| 67 | 我這段時間在東京工作。 | waga jikanzai toukyou kousaku 。 | `10268542` |
+| 68 | 我的母親想讓我去瑞士上學。 | wareteki haha oya omoeru yuzuru ware saruzu ishi jougaku 。 | `10268733` |
+| 69 | 和你的朋友們玩兒去。 | wa hou yuu 。 | `10270534` |
+| 70 | 我出生不久之後我的爺爺就去世了。 | waga shusshiyoo fuhisa yukigo ga te ki ji i ji i sei ryou 。 | `10272601` |
+| 71 | 我出生不久之後我的外公就去世了。 | waga shusshiyoo fuhisa yukigo ga teki ga i kou sei ryou 。 | `10272602` |
+| 72 | 我母親在高中教書。 | waga haha oya ari da ka chuu kyou sho 。 | `10280080` |
+| 73 | 有人把我的錢都偷了。 | yuu ji n wa ga teki sen to 。 | `10280089` |
+| 74 | 你們可以在這兒學習。 | ka motsu zai gaku 。 | `10283285` |
+| 75 | 雨剛停了，我們走吧。 | ame goutei ryou waga 。 | `10283400` |
+| 76 | 他從不睡覺。 | ta nemui satoru 。 | `10299648` |
+| 77 | 你不用著急。 | you chokyuu 。 | `10301540` |
+| 78 | 我1977年在大阪市出生。 | ware 1 9 7 nenzai oosaka shi shusshou 。 | `10301555` |
+| 79 | 別癡心幻想了。 | betsu chi shinge n sou ryou 。 | `10325725` |
+| 80 | 我昨晚做了個很奇怪的夢。 | waga saku ryouko kaite ki yume 。 | `10325748` |
+| 81 | 我昨晚做了個奇怪的夢。 | waga saku ryouko kikkaiteki yume 。 | `10326058` |
+| 82 | 我們認得這首歌。 | waga toku uta 。 | `10329367` |
+| 83 | 我們越早開始做就會越早做完。 | waga haya ka ishi kai koshi wa ya 。 | `10332882` |
+| 84 | 我不認識他。 | waga fu nin shiki hoka 。 | `10332956` |
+| 85 | 那不是我的車。 | na fuze ga teki kuruma 。 | `10334408` |
+| 86 | 那不是我在找的東西。 | na fu ze waga zai to uzai 。 | `10335029` |
+| 87 | 沒人知道她的名字。 | tomo michi myouji 。 | `10358847` |
+| 88 | 原諒她。 | hara ryou 。 | `10360673` |
+| 89 | 我們坐地鐵去吧。 | waga chi tetsu saru 。 | `10362492` |
+| 90 | 湯姆在外頭玩兒呢。 | yu so to atama 。 | `10362524` |
+| 91 | 我的膝蓋疼。 | ware tekishi tsugai 。 | `10368432` |
+| 92 | 我朋友的父親是位有名的作家。 | waga hou yuuteki chichi oya ze kurai yuumeiteki sakka 。 | `10368479` |
+| 93 | 你会跳多高，就跳多高。 | toberu ooi da ka ooi da ka 。 | `1039696` |
+| 94 | 好像挺有趣。 | kou zou chou yuu omomuki 。 | `1039974` |
+| 95 | 行，你赢了。 | kou ryou 。 | `10449478` |
+| 96 | 好吧，你赢了。 | kou ryou 。 | `10449481` |
+| 97 | 完成你的工作。 | kansei kousaku 。 | `10457866` |
+| 98 | 世上有三種人：會數數的和不會數數的。 | se jouu mitane nin kai suu suute ki wa fu kai suu suute ki 。 | `10478499` |
+| 99 | 我會把它拿回來的。 | waga kai wa ka i 。 | `10481698` |
+| 100 | 我父親剛回到日本。 | waga chichi oya gou kai itaru nippon 。 | `10484886` |
+| 101 | 妳是世上最美的姑娘。 | se jousaibiteki ku nyan 。 | `10484897` |
+| 102 | 我一無所有。 | waga ichi mushoyuu 。 | `10485475` |
+| 103 | 汤姆可能受伤了。 | kanou ju 。 | `10491167` |
+| 104 | 他出生在俄羅斯。 | ta shutsu seizai ni wakara koko 。 | `10495862` |
+| 105 | 他不是我的男朋友，他是我的哥哥。 | ta fuze ga teki otoko hou yuu ta ze ga teki ka ka 。 | `10495869` |
+| 106 | 他不是我男友，他是我弟。 | ta fu ze waga otoko to mo ta ze waga otouto 。 | `10495870` |
+| 107 | 你們可以把車停到旅館背後。 | ka i wa shatei itaru ryokan wa i go 。 | `10510970` |
+| 108 | 我不相信黑貓與厄運有關係。 | waga fu sou shi n kuro ya ku un yuu kankei 。 | `10526741` |
+| 109 | 但願我會游泳啊。 | tadashi gan waga ka i yuu e i 。 | `10530641` |
+| 110 | 別對他有太高的期望。 | betsu tai hoka yuuta da ka tekiki mochi 。 | `10531116` |
+| 111 | 我咀嚼困難。 | waga soshaku konnan 。 | `10540056` |
+| 112 | 好，算你贏。 | yoshimi san 。 | `10540064` |
+| 113 | 我們管我們的狗叫Johnnie。 | waga ga inu sakebi J o h n n i e 。 | `10547942` |
+| 114 | 別讓我笑出來。 | betsu yuzuru waga warai dekiru 。 | `10569124` |
+| 115 | 她不想要小孩兒。 | sou you shou 。 | `10579601` |
+| 116 | 我受不了了。 | ware ukefu ryou ryou 。 | `10600450` |
+| 117 | 我们觉得他一会儿就会回来。 | waga tokuta ichie kai kai rai 。 | `10606777` |
+| 118 | 告訴她們我不喝酒。 | koku so waga fu katsu shu 。 | `10645554` |
+| 119 | 我看电视时睡着了。 | wo kan dian shi shi shui zhao le。 | `10696071` |
+| 120 | 你是安全的。 | ni shi an quan de。 | `10699370` |
+| 121 | 汤姆，谢谢你。 | tang mu,xie xie ni。 | `10704615` |
+| 122 | 这本笔记本不是你的，是他的。 | zhe ben bi ji ben bu shi ni de,shi ta de。 | `10707389` |
+| 123 | 湯姆睡得不夠。 | tang mu shui de bu gou。 | `10715272` |
+| 124 | 我和汤姆说了，我觉得这个主意很好。 | wo he tang mu shuo le,wo jue de zhe ge zhu yi hen hao。 | `10731126` |
+| 125 | 完成了。 | wan cheng le。 | `10981488` |
+| 126 | 你必须在两点半之前完成它。 | ni bi xu zai liang dian ban zhi qian wan cheng ta。 | `10982825` |
+| 127 | 抱歉... | bao qian... | `10983687` |
+| 128 | 回答。 | hui da。 | `10983902` |
+| 129 | 我的汉语不太好。 | wo de han yu bu tai hao。 | `1105572` |
+| 130 | 我已經搬出去了。 現在我自己一個人住。 | wo yi jing ban chu qu le。 xian zai wo zi ji yi ge ren zhu。 | `11060891` |
+| 131 | 這個程式無法在DOS模式下執行。 | zhe ge cheng shi wu fa zaiDOSmo shi xia zhi xing。 | `11110227` |
+| 132 | 明天是我的生日，而我將會17歲。 | ming tian shi wo de sheng ri,er wo jiang hui17sui。 | `1112832` |
+| 133 | 我一次也没见过他。 | wo yi ci ye mei jian guo ta。 | `11236323` |
+| 134 | 我不看报纸。 | wo bu kan bao zhi。 | `11239872` |
+| 135 | 禁止吐痰。 | jin zhi tu tan。 | `11239888` |
+| 136 | 请原谅我吧。 | qing yuan liang wo ba。 | `11243419` |
+| 137 | 我還沒有準備好。 | wo hai mei you zhun bei hao。 | `1132275` |
+| 138 | 如果我把這件事告訴媽媽，她會很擔心的，所以我想還是不說比較好。 | ru guo wo ba zhe jian shi gao su ma ma,ta hui hen dan xin de,suo yi wo xiang hai shi bu shuo bi jiao hao。 | `1132287` |
+| 139 | 人們對語言的起源作出過許多猜想，但是真實的情況其實根本沒有人知道。 | ren men dui yu yan de qi yuan zuo chu guo xu duo cai xiang,dan shi zhen shi de qing kuang qi shi gen ben mei you ren zhi dao。 | `1132295` |
+| 140 | 他们在聊天。 | ta men zai liao tian。 | `11510522` |
+| 141 | 他把包放在桌子下面。 | ta ba bao fang zai zhuo zi xia mian。 | `11524950` |
+| 142 | 我想要永远活下去。 | wo xiang yao yong yuan huo xia qu。 | `1171203` |
+| 143 | 我弟弟在看電視。 | wo di di zai kan dian shi。 | `1178261` |
+| 144 | 閉眼睡覺。 | bi yan shui jue。 | `1178956` |
+| 145 | 這件事很重要。 | zhe jian shi hen zhong yao。 | `1178969` |
+| 146 | 他們一個一個死亡。 | ta men yi ge yi ge si wang。 | `1179156` |
+| 147 | 世界上有超過一百五十個國家。 | shi jie shang you chao guo yi bai wu shi ge guo jia。 | `1180689` |
+| 148 | 到底發生了什麽事。 | dao di fa sheng le shen mo shi。 | `1180717` |
+| 149 | 上帝就是造物主。天空，土地以及人类，一切都出自上帝之手，除了上帝自身以外。 | shang di jiu shi zao wu zhu。tian kong,tu di yi ji ren lei,yi qie dou chu zi shang di zhi shou,chu le shang di zi shen yi wai。 | `1185688` |
+| 150 | 你最好把烟戒掉。 | ni zui hao ba yan jie diao。 | `1190255` |
+| 151 | 這個永遠完不了了。 | zhe ge yong yuan wan bu liao le。 | `12` |
+| 152 | 如果一個人在成人前沒有機會習得目標語言，他對該語言的認識達到母語者程度的機會是相當小的。 | ru guo yi ge ren zai cheng ren qian mei you ji hui xi de mu biao yu yan,ta dui gai yu yan de ren shi da dao mu yu zhe cheng du de ji hui shi xiang dang xiao de。 | `1205914` |
+| 153 | 我動不了。 | wo dong bu liao。 | `12162573` |
+| 154 | 他們在下棋。 | ta men zai xia qi。 | `1219096` |
+| 155 | 每個人都應該做自己命運的主人。 | mei ge ren dou ying gai zuo zi ji ming yun de zhu ren。 | `1221042` |
+| 156 | 說的比做的簡單。 | shuo de bi zuo de jian dan。 | `1221259` |
+| 157 | 在夏天的晚上，我們睡得不是很好。 | zai xia tian de wan shang,wo men shui de bu shi hen hao。 | `1225672` |
+| 158 | 我在等他。 | wo zai deng ta。 | `1227093` |
+| 159 | 我的眼睛疼。 | wo de yan jing teng。 | `12278115` |
+| 160 | 不知道他什麼時候才回來。 | bu zhi dao ta shen me shi hou cai hui lai。 | `12278141` |
+| 161 | 明白。 | ming bai。 | `12278487` |
+| 162 | 你可以回家。 | ni ke yi hui jia。 | `1228436` |
+| 163 | 站起來。 | zhan qi lai。 | `1231042` |
+| 164 | 我覺得湯姆說謊。 | wo jue de tang mu shuo huang。 | `12336154` |
+| 165 | 此事故发生在周日3点左右。 | ci shi gu fa sheng zai zhou ri3dian zuo you。 | `1235425` |
+| 166 | 為了健康，我不再抽菸。 | wei le jian kang,wo bu zai chou yan。 | `1239324` |
+| 167 | 他为了孩子的幸福，拼命的工作。 | ta wei le hai zi de xing fu,pin ming de gong zuo。 | `12422336` |
+| 168 | 無人准翻譯此句。 | wu ren zhun fan yi ci ju。 | `12433893` |
+| 169 | 我作業做完了，想睡覺了，可是又到得去上學的時候了。 | wo zuo ye zuo wan le,xiang shui jue le,ke shi you dao de qu shang xue de shi hou le。 | `12435658` |
+| 170 | 所有人的作品，不管是文學、音樂、畫作、建築或者任何載體的，都是他自己的肖像。 | suo you ren de zuo pin,bu guan shi wen xue、yin le、hua zuo、jian zhu huo zhe ren he zai ti de,dou shi ta zi ji de xiao xiang。 | `12487887` |
+| 171 | 我们相信上帝。 | wo men xiang xin shang di。 | `12615504` |
+| 172 | 我爬山。 | wo pa shan。 | `1266522` |
+| 173 | 我在战争中失去了手臂。 | wo zai zhan zheng zhong shi qu le shou bi。 | `12686213` |
+| 174 | 希望你喜欢黎巴嫩菜肴。 | xi wang ni xi huan li ba nen cai yao。 | `12686314` |
+| 175 | 他在一家工廠工作。 | ta zai yi jia gong chang gong zuo。 | `1278566` |
+| 176 | 禁止越過白線。 | jin zhi yue guo bai xian。 | `12838586` |
+| 177 | 湯姆試著克制笑容。 | tang mu shi zhu ke zhi xiao rong。 | `12850468` |
+| 178 | 我不會打麻將。 | wo bu hui da ma jiang。 | `12963949` |
+| 179 | 我只是不知道應該說什麼而已…… | wo zhi shi bu zhi dao ying gai shuo shen me er yi...... | `13` |
+| 180 | 他被車撞了之後便過世了。 | ta bei che zhuang le zhi hou bian guo shi le。 | `1304158` |
+| 181 | 這隻腕表需要修理。 | zhe zhi wan biao xu yao xiu li。 | `13108738` |
+| 182 | 她強迫他坐下。 | ta qiang po ta zuo xia。 | `13108753` |
+| 183 | 那些人一見面就吵架。 | na xie ren yi jian mian jiu chao jia。 | `13109154` |
+| 184 | 初次見面。 | chu ci jian mian。 | `13117522` |
+| 185 | 認識他的人都愛慕他。 | ren shi ta de ren dou ai mu ta。 | `13119407` |
+| 186 | 我沒想要讓你難堪。 | wo mei xiang yao rang ni nan kan。 | `13138228` |
+| 187 | 沒人能理解。 | mei ren neng li jie。 | `13138832` |
+| 188 | 待在家裡。 | dai zai jia li。 | `13138840` |
+| 189 | 以姓名搜尋。 | yi xing ming sou xun。 | `13138986` |
+| 190 | 我從九點工作到六點。 | wo cong jiu dian gong zuo dao liu dian。 | `13150721` |
+| 191 | 控制住自己。 | kong zhi zhu zi ji。 | `13153758` |
+| 192 | 所有蘋果都是紅色的。 | suo you ping guo dou shi hong se de。 | `13167233` |
+| 193 | 我出生在韓國。 | wo chu sheng zai han guo。 | `13189765` |
+| 194 | 我很害怕。 | wo hen hai pa。 | `13194090` |
+| 195 | 湯姆在看報紙。 | tang mu zai kan bao zhi。 | `13195171` |
+| 196 | 湯姆在看報。 | tang mu zai kan bao。 | `13195172` |
+| 197 | 瑪格準備早餐。 | ma ge zhun bei zao can。 | `13199768` |
+| 198 | 我今天早上在電視上看到新聞了。 | wo jin tian zao shang zai dian shi shang kan dao xin wen le。 | `13202203` |
+| 199 | 請翻譯這個。 | qing fan yi zhe ge。 | `13203790` |
+| 200 | 我不是在開玩笑。 | wo bu shi zai kai wan xiao。 | `13205094` |
+| 201 | 他的脾氣不受控制。 | ta de pi qi bu shou kong zhi。 | `13206405` |
+| 202 | 從現在開始，請叫我湯姆。 | cong xian zai kai shi,qing jiao wo tang mu。 | `13209513` |
+| 203 | 她好想知道。 | ta hao xiang zhi dao。 | `13210554` |
+| 204 | 她想知道。 | ta xiang zhi dao。 | `13210555` |
+| 205 | 她想要知道。 | ta xiang yao zhi dao。 | `13210556` |
+| 206 | 你必須去上學。 | ni bi xu qu shang xue。 | `13215148` |
+| 207 | 我的生日是十月二十號。 | wo de sheng ri shi shi yue er shi hao。 | `13222152` |
+| 208 | 一口气吹灭生日蛋糕上所有的蜡烛。 | yi kou qi chui mie sheng ri dan gao shang suo you de la zhu。 | `1323477` |
+| 209 | 別擔心，一切都會好轉。 | bie dan xin,yi qie dou hui hao zhuan。 | `13235732` |
+| 210 | 我應該學習日語。 | wo ying gai xue xi ri yu。 | `13236016` |
+| 211 | 我必須學習日語。 | wo bi xu xue xi ri yu。 | `13236018` |
+| 212 | 阿拉伯語的語法很難理解。 | a la bo yu de yu fa hen nan li jie。 | `13236120` |
+| 213 | 我們去看電影吧。 | wo men qu kan dian ying ba。 | `13236502` |
+| 214 | 她在機場工作。 | ta zai ji chang gong zuo。 | `13237584` |
+| 215 | 我知道他会接受的。 | wo zhi dao ta hui jie shou de。 | `1323983` |
+| 216 | 母親是唯一一個真正理解我的人。 | mu qin shi wei yi yi ge zhen zheng li jie wo de ren。 | `1324918` |
+| 217 | 他强迫她坐下。 | ta qiang po ta zuo xia。 | `1325243` |
+| 218 | 他們將會幫忙。 | ta men jiang hui bang mang。 | `13261939` |
+| 219 | 不要放棄。 | bu yao fang qi。 | `13263289` |
+| 220 | 我很晚上床睡覺。 | wo hen wan shang chuang shui jue。 | `13264858` |
+| 221 | 我很晚起床。 | wo hen wan qi chuang。 | `13264859` |
+| 222 | 跑。 | pao。 | `13276165` |
+| 223 | 如果他当时再小心一点点，事故就不会发生了。 | ru guo ta dang shi zai xiao xin yi dian dian,shi gu jiu bu hui fa sheng le。 | `1328064` |
+| 224 | 我肯定你会成功。 | wo ken ding ni hui cheng gong。 | `1328174` |
+| 225 | 我聽不到你。 | wo ting bu dao ni。 | `13319053` |
+| 226 | 我聽不到你喔。 | wo ting bu dao ni o。 | `13319054` |
+| 227 | 人不吃東西就會死。 | ren bu chi dong xi jiu hui si。 | `1343283` |
+| 228 | 無關緊要。 | wu guan jin yao。 | `13502089` |
+| 229 | 我在讀書。 | wo zai du shu。 | `13524061` |
+| 230 | 我告訴警察了。 | wo gao su jing cha le。 | `13524181` |
+| 231 | 從這裡開始。 | cong zhe li kai shi。 | `13531819` |
+| 232 | 湯姆叫了起來。 | tang mu jiao le qi lai。 | `13532031` |
+| 233 | 我不太知道從哪裡開始。 | wo bu tai zhi dao cong na li kai shi。 | `13532042` |
+| 234 | 湯姆唱起「生日快樂」來。 | tang mu chang qi「sheng ri kuai le」lai。 | `13532045` |
+| 235 | 對不起，我遲到了。 | dui bu qi,wo chi dao le。 | `13549431` |
+| 236 | 那把刀太鈍了，根本切不動肉，我只好拿出我的小刀。 | na ba dao tai dun le,gen ben qie bu dong rou,wo zhi hao na chu wo de xiao dao。 | `13549536` |
+| 237 | 我希望我們的教室有冷氣。 | wo xi wang wo men de jiao shi you leng qi。 | `13573511` |
+| 238 | 他下個月要去那裡。 | ta xia ge yue yao qu na li。 | `13575543` |
+| 239 | 湯姆不是馬。 | tang mu bu shi ma。 | `13578803` |
+| 240 | 让我们开始吧。 | rang wo men kai shi ba。 | `1358651` |
+| 241 | 我知道這是你的主意。 | wo zhi dao zhe shi ni de zhu yi。 | `13600252` |
+| 242 | 他的头撞倒了一块岩石。 | ta de tou zhuang dao le yi kuai yan shi。 | `1361954` |
+| 243 | 他们一个接着一个地离开了。 | ta men yi ge jie zhe yi ge di li kai le。 | `1361969` |
+| 244 | 你可以选择任何你想要的。 | ni ke yi xuan ze ren he ni xiang yao de。 | `1361976` |
+| 245 | 等你。 | deng ni。 | `13631148` |
+| 246 | 他們把湯姆銬起來了。 | ta men ba tang mu kao qi lai le。 | `13656783` |
+| 247 | 歷史自會重演。 | li shi zi hui chong yan。 | `1365924` |
+| 248 | 我现在还没有吃过午饭。 | wo xian zai hai mei you chi guo wu fan。 | `1366179` |
+| 249 | 他給我們看了一些照片。 | ta gei wo men kan le yi xie zhao pian。 | `13671134` |
+| 250 | 我無法回答你的問題。 | wo wu fa hui da ni de wen ti。 | `1368309` |
+| 251 | 我正在给妈妈写信。 | wo zheng zai gei ma ma xie xin。 | `13717742` |
+| 252 | Tom没有找到他要找到东西。 | Tommei you zhao dao ta yao zhao dao dong xi。 | `13717749` |
+| 253 | 你明天應該給湯姆打電話。 | ni ming tian ying gai gei tang mu da dian hua。 | `13736372` |
+| 254 | 這張圖片經過數位修改。 | zhe zhang tu pian jing guo shu wei xiu gai。 | `13736377` |
+| 255 | 問題是我們錢不夠。 | wen ti shi wo men qian bu gou。 | `13738277` |
+| 256 | 我们必须找出问题的根源。 | wo men bi xu zhao chu wen ti de gen yuan。 | `13748480` |
+| 257 | 我觉得邮局还没开门。 | wo jue de you ju hai mei kai men。 | `13749874` |
+| 258 | 没人问你这个。 | mei ren wen ni zhe ge。 | `13751977` |
+| 259 | 我只認識一百來個國字。 | wo zhi ren shi yi bai lai ge guo zi。 | `13837444` |
+| 260 | 還有誰有問題？就你吧，穿白色上衣的那位。 | hai you shui you wen ti?jiu ni ba,chuan bai se shang yi de na wei。 | `13838901` |
+| 261 | 我做了蘑菇汤。 | wo zuo le mo gu tang。 | `13839306` |
+| 262 | 我們決定延長申請截止日期。 | wo men jue ding yan zhang shen qing jie zhi ri qi。 | `13847476` |
+| 263 | 我看到湯姆推著嬰兒車走在人行道上。 | wo kan dao tang mu tui zhu ying er che zou zai ren xing dao shang。 | `13854216` |
+| 264 | 此公式對所有實部大於零的複數 z 均成立。 | ci gong shi dui suo you shi bu da yu ling de fu shu z jun cheng li。 | `13857121` |
+| 265 | 不要閉上眼睛。 | bu yao bi shang yan jing。 | `1387312` |
+| 266 | 那你就可以反駁他。 | na ni jiu ke yi fan bo ta。 | `13876586` |
+| 267 | 我們開始吧。 | wo men kai shi ba。 | `13882153` |
+| 268 | 你不想去的話不必去。 | ni bu xiang qu de hua bu bi qu。 | `1388516` |
+| 269 | 杨不是很喜欢我的朋友。 | yang bu shi hen xi huan wo de peng you。 | `13890317` |
+| 270 | 已经开始下雨了。 | yi jing kai shi xia yu le。 | `13893352` |
+| 271 | 我必须走了。 | wo bi xu zou le。 | `13897396` |
+| 272 | 这句话虽然语法没错，但我认为现实中几乎没人会这么说。 | zhe ju hua sui ran yu fa mei cuo,dan wo ren wei xian shi zhong ji hu mei ren hui zhe me shuo。 | `13901046` |
+| 273 | 我不會傷害你。 | wo bu hui shang hai ni。 | `1393487` |
+| 274 | 需要我的時候就打給我吧。 | xu yao wo de shi hou jiu da gei wo ba。 | `1398678` |
+| 275 | 他的新小說將會在下個月出版。 | ta de xin xiao shuo jiang hui zai xia ge yue chu ban。 | `1398680` |
+| 276 | 我們應該好好照顧父母。 | wo men ying gai hao hao zhao gu fu mu。 | `1399778` |
+| 277 | 希望她會幫我吧。 | xi wang ta hui bang wo ba。 | `1401688` |
+| 278 | 汤姆的吃相象只猪. | tang mu de chi xiang xiang zhi zhu. | `1401825` |
+| 279 | 汤姆踢了玛丽。 | tang mu ti le ma li。 | `1405441` |
+| 280 | 汤姆掉进了池塘。 | tang mu diao jin le chi tang。 | `1408023` |
+| 281 | 这将永远继续下去。 | zhe jiang yong yuan ji xu xia qu。 | `1411602` |
+| 282 | 疼痛消失了。 | teng tong xiao shi le。 | `1411730` |
+| 283 | 我记得见过他。 | wo ji de jian guo ta。 | `1415766` |
+| 284 | 她开始哭泣。 | ta kai shi ku qi。 | `1416086` |
+| 285 | 她在银行工作。 | ta zai yin hang gong zuo。 | `1419300` |
+| 286 | 日本的新學年在四月開始。 | ri ben de xin xue nian zai si yue kai shi。 | `1423383` |
+| 287 | 沒有人知道未來會發生什麼事。 | mei you ren zhi dao wei lai hui fa sheng shen me shi。 | `1423385` |
+| 288 | 我不是加拿大人。 | wo bu shi jia na da ren。 | `1423388` |
+| 289 | 是史密斯先生教我使用那台机器的。 | shi shi mi si xian sheng jiao wo shi yong na tai ji qi de。 | `1426525` |
+| 290 | 这是一个你必须自己解决的问题。 | zhe shi yi ge ni bi xu zi ji jie jue de wen ti。 | `1426531` |
+| 291 | 他将他的成功归功于好运。 | ta jiang ta de cheng gong gui gong yu hao yun。 | `1438327` |
+| 292 | 看起来像个苹果。 | kan qi lai xiang ge ping guo。 | `1438409` |
+| 293 | 不知是谁在敲门。 | bu zhi shi shui zai qiao men。 | `1438471` |
+| 294 | 我没有其他更好的事情去做。 | wo mei you qi ta geng hao de shi qing qu zuo。 | `1446800` |
+| 295 | 我将考虑考虑。 | wo jiang kao lv kao lv。 | `1446908` |
+| 296 | 我打算向她求婚。 | wo da suan xiang ta qiu hun。 | `1446918` |
+| 297 | 我永遠不會離開你。 | wo yong yuan bu hui li kai ni。 | `1449866` |
+| 298 | 我感到房子在搖動。 | wo gan dao fang zi zai yao dong。 | `1452247` |
+| 299 | 語言一定要自學才會學得好。 | yu yan yi ding yao zi xue cai hui xue de hao。 | `1452301` |
+| 300 | 你是唯一一個能夠幫我的人。 | ni shi wei yi yi ge neng gou bang wo de ren。 | `1455148` |

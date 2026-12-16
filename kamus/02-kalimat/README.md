@@ -47,6 +47,15 @@ kosakata `07-terverifikasi`, mengikuti pola Indonesia baku).
 |---|---|---|---|
 | english · chinese · indonesian · japanese · korean · malay · tagalog · thai · vietnamese · khmer · russian | 300 | burmese | 194 |
 | lao | 50 | tetum | 48 |
+
+### Status audit pola [2026-12-17] — `laboratorium/audit/audit_pola_02.py`
+
+Isi ulang melanggar+ragu selesai: **3.592 kalimat = TAAT 3.503 · MELANGGAR 0 · RAGU 89**.
+89 RAGU semuanya berada di **25 baris awal** [kontrak tahap-2, wajib utuh] —
+**ditandai, tidak dihapus** [rincian per bahasa di catatan audit tiap file].
+Di luar 25 baris awal: **100% TAAT**. Isian baru = korpus-paralel [ID Tatoeba asli]
++ contoh pola turunan mesin sesuai hukum bahasa target [ja/ko S-O-P, my +တယ်,
+tl P-S-O ng, lainnya K-di-akhir].
 | **Σ** | **3.592** | | |
 
 ## Referensi

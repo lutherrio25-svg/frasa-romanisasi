@@ -13,6 +13,23 @@ karangan di luar pola kalimat yang dideklarasikan eksplisit di skrip ini."""
 import io, os, re, json, glob, sys, unicodedata
 sys.path.insert(0, os.path.join(R if False else 'C:/Users/STAR Corps/Documents/frasa', 'mesin'))
 from terjemahan import romanisasi_baris
+sys.path.insert(0, 'C:/Users/STAR Corps/Documents/frasa/laboratorium/audit')
+import audit_pola_02 as AU
+QUOTA02 = {"burmese": 194, "chinese": 300, "english": 300, "indonesian": 300,
+           "japanese": 300, "khmer": 300, "korean": 300, "lao": 50, "malay": 300,
+           "russian": 300, "tagalog": 300, "tetum": 48, "thai": 300,
+           "vietnamese": 300}
+def taat(nama, kode, kal):
+    """status audit pola [audit_pola_02] utk satu kalimat."""
+    pos = AU.muat_pos(nama)
+    AU.pos = AU.pos_ja = AU.pos_ko = AU.pos_my = AU.pos_zh = AU.pos_ru = pos
+    toks = AU.tokenkan(kode, kal)
+    if kode in ("id", "ms", "tet", "th", "lo", "km", "vi", "en"):
+        st, _ = AU.cek_spok(kode, kal, toks, pos)
+    else:
+        st, _ = {"ja": AU.cek_ja, "ko": AU.cek_ko, "my": AU.cek_my, "zh": AU.cek_zh,
+                 "ru": AU.cek_ru}.get(kode, AU.cek_tl)(toks, kal)
+    return st
 R = "C:/Users/STAR Corps/Documents/frasa"
 def nkey(w):
     w = unicodedata.normalize("NFKD", w.strip().lower())
@@ -112,18 +129,41 @@ POLA = {
 def kalimat_pola(nama):
     if nama not in POLA: return 0
     subj, verbs, objs = POLA[nama]
+    kode = NAMA2.get(nama)
+    def josa(w):                       # ko: 을/를 sesuai fonem akhir
+        c = ord(w[-1]) - 0xAC00
+        return "\ub97c" if (0 <= c and c % 28 == 0) else "\uc744"
     rows = []
     for v in verbs:
         for o in objs[:2]:
-            rows.append("%s %s %s" % (subj, v, o))
+            if kode == "ja":           # S-K-O-P: verba di akhir
+                rows.append("%s\u306f%s\u3092%s" % (subj, o, v))
+            elif kode == "ko":         # S-K-O-P: verba di akhir
+                rows.append("%s %s%s %s" % (subj, o, josa(o), v))
+            elif kode == "my":         # S-K-O-P + akhiran wajib
+                rows.append("%s %s %s\u1010\u101a\u103a" % (subj, o, v))
+            elif kode == "tl":         # P-S-O + penanda ng
+                rows.append("%s %s ng %s" % (v, subj, o))
+            elif kode == "zh":         # S-P-O [waktu bila ada sebelum P]
+                rows.append("%s%s%s" % (subj, v, o))
+            else:                      # SPOK lain: K di akhir
+                rows.append("%s %s %s" % (subj, v, o))
     p = os.path.join(R, "kamus", "02-kalimat", "%s.md" % nama)
     teks = io.open(p, encoding="utf-8").read().splitlines()
     sudah = set(nkey(l.split("|")[2]) for l in teks if re.match(r"^\| \d+ \|", l))
     kepala = [l for l in teks if not re.match(r"^\| \d+ \|", l)]
     lama = [l for l in teks if re.match(r"^\| \d+ \|", l)]
-    baru = [r for r in rows if nkey(r) not in sudah]
     KODE2 = {v: k for k, v in NAMA2.items()}
     kode = NAMA2.get(nama)
+    # hanya baris TAAT & tidak duplikat; jangan melewati kuota 02
+    baru = []
+    for r in rows:
+        if nkey(r) in sudah:
+            continue
+        if len(lama) + len(baru) >= QUOTA02.get(nama, 300):
+            break
+        if taat(nama, kode, r) == "TAAT":
+            baru.append(r)
     out = kepala + lama + ["| %d | %s | %s | contoh pola turunan mesin [dari 01] |" %
                            (len(lama) + i + 1, r,
                             r if nama in ("english","indonesian","malay","tagalog","vietnamese","tetum")
