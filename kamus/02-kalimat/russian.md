@@ -323,3 +323,4 @@ arti kalimat = lapisan `03-arti-dan-bukti` (menyusul).
 | 297 | Согласна? | Soglasna ? | `11161432` |
 | 298 | Я тогда ещё даже не родился. | Ya  togda  yeshchё  dazhe  ne  rodilsya . | `11171967` |
 | 299 | Я тогда ещё даже не родилась. | Ya  togda  yeshchё  dazhe  ne  rodilas’ . | `11171968` |
+| 300 | У вас трое детей. | U  vas  troye  detey . | `10072482` |

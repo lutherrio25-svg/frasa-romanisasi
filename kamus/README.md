@@ -3,7 +3,7 @@
 > **Disusun ulang 2026-12-13 menurut URUTAN FUNGSIONAL** — urutan cara mesin
 > (`../mesin/terjemahan.py`) benar-benar memakai datanya, bukan urutan
 > abjad/visi. Angka = verifikasi programatik 2026-12-15.
-> **14 bahasa** · bank **151.531 baris** [118.580 berarti] · kalimat **3.588** ·
+> **14 bahasa** · bank **151.531 baris** [118.580 berarti] · kalimat **3.592** ·
 > label **382.553** · POS **1.636.583** · inventaris **4.351.371** ·
 > bench **0,415/0,387** [bigram 0,109] vs Google 0,641/0,635 [n=834, offline].
 
@@ -44,7 +44,7 @@ MASUKAN (teks sumber)
 | **2–3** | [`07-terverifikasi/`](07-terverifikasi/) | leksikon utama + kunci jawaban verifikasi | **151.531 baris** 14 bahasa · `Kata · Romanisasi · Arti · Frek` · makna tunggal |
 | **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.583** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
 | **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` **2.719.450** rekaman kandidat PERLU VERIFIKASI · jejak promosi terukur |
-| **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **3.588 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
+| **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **3.592 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
 | **5–6** | [`05/`](05-perluasan-frekuensi/) **(Frek)** | peringkat kandidat | tier T1 ≤10.000 · T2 ≤100.000 · T3 sisanya |
 | **6** | [`06-kelancaran/`](06-kelancaran/) | model bahasa target [pemilih akhir] | ngram-id: unigram 60.000 · bigram 167.905 · **trigram 692.156** [backoff penuh] |
 

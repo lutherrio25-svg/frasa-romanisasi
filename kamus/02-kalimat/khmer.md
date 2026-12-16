@@ -318,3 +318,5 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 296 | ខ្ញុំ គឺ ហត់ ។ | khnhoam  keu  hta  ។ | `4568094` |
 | 297 | ខ្ញុំអស់កម្លាំង ។ | khnhoam'sakmlaamng  ។ | `4568095` |
 | 298 | អស់កម្លាំងណាស់ ។ | 'sakmlaamngnasa  ។ | `4568096` |
+| 299 | ខ្ញុំ​គឺជា​មនុស្ស​ស្រី ។ | khnhoam keucha mnoss srei  ។ | `3763369` |
+| 300 | រីករាយ​ថ្ងៃ​ខួប​កំណើត ! | reikray thngai khuob kamnaeut   ! | `3490511` |

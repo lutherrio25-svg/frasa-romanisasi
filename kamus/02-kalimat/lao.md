@@ -69,3 +69,4 @@ verifikasi programatik · atribusi via ID Tatoeba.
 | 47 | ເຈົ້າອາຍຸຈັກປີ? | echoaagnouchakpi ? | `8986481` |
 | 48 | ຂ້ອຍຊື່ທອມ | khoisuethom | `13115622` |
 | 49 | ສະບາຍດີ! | sabaidi ! | `1897933` |
+| 50 | ພວກເຮົາ​ຕ້ອງການ​ປະໂຫຍກທີ່ສົມບູນ | phuakhao ​tongkan paohgnkthisomboun | `9356681` |
