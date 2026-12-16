@@ -98,6 +98,10 @@ KATA_BAKU = {
            "ボタン": "kancing", "蓋": "penutup", "押しつぶす": "menghancurkan",
            "始め": "awal", "傷つく": "terluka", "強さ": "kekuatan", "痛み": "rasa sakit",
            "音": "suara", "度": "sekali", "寂しい": "sepi", "さみしい": "sepi",
+           # kurasi chunk reorder 2026-12-16: verba inti polos
+           "私": "saya", "わたし": "saya", "僕": "saya",
+           "読み": "membaca", "読みます": "membaca", "読む": "membaca",
+           "読": "membaca", "行く": "pergi", "来る": "datang", "来た": "datang",
            "眩しい": "menyilaukan", "エキストラ": "figuran", "エスコート": "eskort",
            "本当": "benar", "ぎこちない": "kaku", "押す": "dorong", "暗い": "gelap",
            "拭う": "mengelap", "必ず": "pasti", "掛け違える": "salah pasang"},
@@ -126,6 +130,11 @@ KATA_BAKU = {
            "ngạc nhiên": "kaget", "cuộc sống": "kehidupan", "thế giới": "dunia",
            "ánh sáng": "cahaya", "bài hát": "lagu", "giọng": "suara", "từ": "kata",
            "đêm": "malam", "giấc mơ": "mimpi", "tình yêu": "cinta"},
+    "my": {"ပန်းသီး": "apel", "မြင်": "melihat", "စားပွဲ": "meja",
+           "ကျွန်တော်": "saya", "မိတ်ဆွေ": "teman", "သူငယ်ချင်း": "teman",
+           "စျေး": "pasar", "စာအုပ်": "buku", "ဝယ်": "membeli",
+           "ဖတ်": "membaca", "သွား": "pergi", "စား": "makan",
+           "မနေ့က": "kemarin", "မနက်ဖြန်": "besok", "ဒီနေ့": "hari ini"},
     "ms": {"hidup": "kehidupan"},   # catatan: padanan identik (dunia->dunia dst) sengaja TIDAK dicatat (no-op)
     "ko": {"무슨": "apa", "매년": "setiap tahun", "방금": "baru saja",
            "반드시": "pasti", "분명히": "jelas", "인도네시아": "Indonesia",
@@ -1257,6 +1266,331 @@ def _demo_swap(kata):
     return kata
 
 
+# ==== CHUNK REORDER ja/ko/my -> id [blueprint operator 2026-12-16] ========
+# TAHAP A: segmentasi chunk per partikel [tabel partikel -> preposisi id] ·
+# TAHAP B: dalam chunk — partikel akhir jadi preposisi depan; kepunyaan
+# no/의/ရဲ့ & penjelas depan nomina dibalik ke D-M ['teman punya buku' ->
+# 'buku teman'] · TAHAP C: antar-chunk — susun id baku K-Waktu + S-P-O-K per
+# klausa [kata sambung から/けど/時 dll -> klausa diproses mandiri]; khusus
+# my: apitan negasi မ...ဘူး -> 'tidak'+verba; penanda akhir တယ်/မယ်/ပြီ ->
+# aspek [akan/sudah] — kaidah akhiran sama dgn _rapikan_my di bawah.
+# HANYA sumber ja/ko/my [11 bahasa lain identik — tak tersentuh].
+_PARTIKEL_CHUNK = {
+    "ja": {"は": "S", "が": "S", "を": "O", "へ": "ke", "に": "ke",
+           "で": "di", "から": "dari", "と": "dengan", "の": "M",
+           "まで": "sampai", "より": "dari"},
+    "ko": {"은": "S", "는": "S", "이": "S", "가": "S", "를": "O", "을": "O",
+           "에": "ke", "에서": "di", "로": "dengan", "으로": "dengan",
+           "와": "dengan", "과": "dengan", "의": "M"},
+    "my": {"သည်": "S", "က": "S", "ကို": "O", "သို့": "ke", "မှာ": "di",
+           "တွင်": "di", "မှ": "dari", "ဖြင့်": "dengan", "နဲ့": "dengan",
+           "ရဲ့": "M", "၏": "M"},
+}
+_PARTIKEL_TEMPEL = {"ja": ("の",), "ko": ("의",), "my": ("ရဲ့", "၏")}
+_KONJ_CHUNK = {
+    "ja": {"けど", "けれど", "けれども", "しかし", "そして", "それで",
+           "だから", "時", "とき"},
+    "ko": {"하지만", "그런데", "그래서", "그리고", "때", "지만"},
+    "my": {"ဒါကြောင့်", "ဒါပေမယ့်", "ပြီးတော့", "တဲ့အခါ", "ရင်"},
+}
+_KONJ_KATA = {"時": "ketika", "とき": "ketika", "때": "ketika",
+              "けど": "tetapi", "けれど": "tetapi", "けれども": "tetapi",
+              "しかし": "tetapi", "하지만": "tetapi", "그런데": "tetapi",
+              "但是": "tetapi", "그래서": "jadi", "それで": "jadi",
+              "그리고": "dan", "そして": "dan", "だから": "jadi",
+              "ဒါပေမယ့်": "tetapi", "ဒါကြောင့်": "jadi", "ပြီးတော့": "lalu"}
+_WAKTU_ID = re.compile(r"(kemarin|besok|tadi|nanti|sekarang|lusa|kelak|"
+                       r"hari ini|pagi|siang|sore|malam)")
+_WAKTU_SRC = {"어제", "오늘", "내일", "모레", "昨日", "今日", "明日", "今",
+              "さっき", "朝", "昼", "夜", "今朝", "今夜", "昨天", "今天",
+              "明天", "မနေ့က", "မနက်ဖြန်", "ဒီနေ့", "အခု", "မကြာခင်"}
+_ASPEK_MY = (("မယ်", "akan"), ("ပြီ", "sudah"), ("တယ်", ""))
+_AKHIRAN_MY = {"တ", "ယ", "ယ်", "မယ်", "တယ်", "ပြီ", "ဘူး", "ခဲ့", "တဲ့",
+               "ပါ", "သည်", "ကြ", "ဦး", "တာ", "လို့", "ထား", "နေ"}
+_CORE_MY = ("ဘူး", "တယ်", "မယ်", "ပြီ", "ရဲ့", "၏", "ခဲ့", "တဲ့", "ပါ", "သည်")
+
+
+def _artiku(kode, w):
+    """Arti terkurasi/bank utk kata sumber UTUH [jalur run-lookup my/chunk]."""
+    w = (w or "").strip()
+    if not w:
+        return ""
+    kb = KATA_BAKU.get(kode, {}).get(w)
+    if not kb:                                  # cadangan: normalisasi NFC
+        wn = unicodedata.normalize("NFC", w)
+        kb = next((v for k2, v in KATA_BAKU.get(kode, {}).items()
+                   if unicodedata.normalize("NFC", k2) == wn), None)
+    if kb and not kb.startswith("("):
+        return kb
+    bank, _l, _k, _p, _po, _pi = muat(kode)
+    ar = bank.get(_kunci(kode, w), ("", ""))[1] if bank else ""
+    if ar and ar != "\u2014":
+        return _bersih_kandidat(ar) or ar
+    return ""
+
+
+def _chunk_reorder(slots, target, toks=None, gols=None):
+    """RULE-BASED CHUNK REORDERING utk sumber ja/ko/my -> slot id baku.
+    slots = catatan [gol, kata, i_tok_awal, i_tok_akhir] (jejak tokenisasi);
+    target = kode bahasa chunk (ja/ko/my). Keluaran = [gol, kata] siap
+    assembly _reorder [K-Waktu di depan + S-P-O-K + klausa mandiri]."""
+    if target not in _PARTIKEL_CHUNK or not slots:
+        return [list(x[:2]) for x in slots]
+    toks = list(toks or [])
+    gols = list(gols or [])
+    T = _PARTIKEL_CHUNK[target]
+    tem = _PARTIKEL_TEMPEL[target]
+    konj_set = _KONJ_CHUNK[target]
+    n_tok = len(toks)
+    # ---- TAHAP A: anotasi token: isi | (partikel jenis) | konj | afix -----
+    anot = ["isi"] * n_tok
+    for i in range(n_tok):
+        t = (toks[i] or "").strip()
+        g_tok = gols[i] if i < len(gols) else None
+        g_prev = gols[i - 1] if 0 < i <= len(gols) else None
+        prev_verba = g_prev in ("kata kerja", "kata sifat")
+        jenis = T.get(t)
+        if t == "が" and prev_verba:
+            anot[i] = ("konj", _KONJ_KATA["けど"])   # が klausa vs が subjek
+        elif jenis and not (prev_verba and jenis in ("S", "M")):
+            anot[i] = ("partikel", jenis)            # partikel kasus utuh
+        elif not prev_verba and any(t.endswith(x) and t != x for x in tem):
+            anot[i] = ("isi_m", t)                   # kepunyaan menempel [친구의]
+        elif t in konj_set:
+            anot[i] = ("konj", _KONJ_KATA.get(t, t))
+        elif prev_verba and jenis in ("S", "M"):
+            anot[i] = "afix"                         # 늂/の adnominal pasca-verba
+        elif target == "my" and (g_tok == "partikel" or t in _AKHIRAN_MY):
+            anot[i] = "afix"      # akhiran my [ခဲ့/တ/ယ်/မယ်] nempel ke verba
+        else:
+            anot[i] = "isi"
+    # petakan slot -> rentang token sumber
+    slot_tok = {}
+    for j, x in enumerate(slots):
+        i0 = x[2] if len(x) >= 4 else -1
+        if i0 >= 0:
+            slot_tok.setdefault(i0, []).append(j)   # token AWAL saja
+    # ---- susun chunk: isi+afix ditutup partikel/konj/akhir ---------------
+    chunks = []
+    kini = {"isi": [], "peran": None, "prep": "", "poss": False, "konj": None,
+            "tok": []}
+
+    def _tutup():
+        nonlocal kini
+        if kini["isi"] or kini["peran"] or kini["konj"] or kini["tok"]:
+            chunks.append(kini)
+        kini = {"isi": [], "peran": None, "prep": "", "poss": False,
+                "konj": None, "tok": []}
+
+    g_sebelum = None
+    for i in range(n_tok):
+        a = anot[i]
+        js = slot_tok.get(i, [])
+        g_tok = gols[i] if i < len(gols) else None
+        if isinstance(a, tuple) and a[0] == "partikel":
+            kini["tok"].append(i)
+            if a[1] == "M":                      # kepunyaan: balik ke D-M
+                if kini["isi"]:
+                    kini["poss"] = True
+                    _tutup()
+                elif chunks:
+                    chunks[-1]["poss"] = True
+            else:
+                kini["peran"] = a[1]
+                kini["prep"] = a[1] if a[1] not in ("S", "O") else ""
+                _tutup()                         # slot partikel ikut tergantikan
+        elif isinstance(a, tuple) and a[0] == "konj":
+            _tutup()
+            chunks.append({"isi": js, "peran": None, "prep": "",
+                           "poss": False, "konj": a[1], "tok": [i]})
+        else:
+            if (kini["isi"] and a != "afix" and
+                    (g_tok in ("kata kerja", "kata ganti") or
+                     g_sebelum in ("kata kerja", "kata ganti"))):
+                _tutup()        # batas alami: predikat / pronomina berdiri sendiri
+            kini["isi"] += js
+            kini["tok"].append(i)
+            if a != "afix":
+                g_sebelum = g_tok or g_sebelum
+            if isinstance(a, tuple) and a[0] == "isi_m":
+                kini["poss"] = True              # kepunyaan menempel [친구의]
+                _tutup()
+    _tutup()
+    # ---- TAHAP B: isi per chunk [run-lookup my · kurasi · balik D-M] -----
+    for c in chunks:
+        if c["konj"] is not None:
+            c["hasil"] = [("kata sambung", c["konj"])]
+            continue
+        sumber = "".join(toks[i] for i in c["tok"]
+                         if not (isinstance(anot[i], tuple)
+                                 and anot[i][0] == "partikel")).strip()
+        hasil = []
+        batas = max(c["tok"]) + 1 if c["tok"] else -1
+        silang = any(len(slots[j]) >= 4 and slots[j][3] > batas
+                     for j in c["isi"])
+        punya_isi_tok = any(gols[i] in ("kata kerja", "kata benda", "kata ganti",
+                                        "kata sifat", "kata keterangan")
+                            for i in c["tok"] if i < len(gols))
+        # run-lookup: my selalu; non-my hanya chunk TANPA slot [frasa belajar
+        # lintas-partikel menelan slotnya] atau slot lintas-partikel ber-kata
+        # majemuk ['berangkat menuju ke sekolah'] — akhiran [ます/는다] jangan
+        perlu = target == "my" or (punya_isi_tok and (
+            not c["isi"] or (silang and any(" " in (slots[j][1] or "")
+                                            for j in c["isi"]))))
+        if perlu and sumber:
+            # run utuh: satukan pecahan segmenter + deteksi မ...ဘူး / တယ်·မယ်·ပြီ
+            neg = sumber.startswith("မ") and "ဘူး" in sumber
+            aspek = ""
+            for m, kata_a in _ASPEK_MY:
+                if sumber.endswith(m):
+                    aspek = kata_a
+                    break
+            if sumber.endswith("ဘူး") and not aspek:
+                aspek = ""
+            calon, s = [], sumber
+            if neg:
+                s2 = s[1:]
+                if s2:
+                    calon.append(s2)
+                    s = s2
+            for _ in range(4):
+                s2 = s
+                for m in _CORE_MY:
+                    if s2.endswith(m) and len(s2) > len(m) + 1:
+                        s2 = s2[:-len(m)]
+                        break
+                if s2 == s:
+                    break
+                calon.append(s2)
+                s = s2
+            arti = ""
+            for w in [sumber] + calon:
+                arti = _artiku(target, w)
+                if arti:
+                    break
+            if arti:
+                _g_isi = ([gols[i] for i in c["tok"] if i < len(gols)]
+                          + [slots[j][0] for j in c["isi"]])
+                gol = ("kata kerja" if (neg or aspek or "kata kerja" in _g_isi)
+                       else "kata ganti" if "kata ganti" in _g_isi
+                       else "kata sifat" if "kata sifat" in _g_isi
+                       else "kata benda")
+                if neg:
+                    hasil.append(("negasi", "tidak"))
+                if aspek:
+                    hasil.append(("kata bantu", aspek))
+                hasil.append((gol, arti))
+        if not hasil:
+            for j in c["isi"]:
+                g, w = slots[j][0], slots[j][1]
+                i0 = slots[j][2] if len(slots[j]) >= 4 else -1
+                src = (toks[i0].strip() if 0 <= i0 < n_tok else "")
+                kb = KATA_BAKU.get(target, {}).get(src)   # kurasi menang
+                hasil.append((g, kb if kb and not kb.startswith("(") else w))
+        c["hasil"] = hasil
+    # TAHAP B: gabung chunk kepunyaan ke chunk berikutnya lalu balik D-M
+    # ['teman punya buku' -> 'buku teman']
+    gabung = set()
+    for n in range(len(chunks) - 1):
+        if (chunks[n]["poss"] and n not in gabung
+                and chunks[n]["konj"] is None and chunks[n + 1]["konj"] is None):
+            chunks[n + 1]["hasil"] = chunks[n]["hasil"] + chunks[n + 1]["hasil"]
+            chunks[n + 1]["balik"] = True
+            gabung.add(n)
+    for n, c in enumerate(chunks):
+        if n in gabung:
+            continue
+        if c.get("balik") or any(h[0] in ("kata sifat", "kata ganti")
+                                 for h in c["hasil"][:-1]):
+            c["hasil"] = c["hasil"][::-1]
+    # ---- TAHAP C: peran antar-chunk per klausa --------------------------
+    segmen, cur = [], []
+    for _n, c in enumerate(chunks):
+        if _n in gabung:
+            continue                            # sudah digabung ke pemilik D-M
+        if c["konj"] is not None:
+            segmen.append(cur)
+            segmen.append([c])
+            cur = []
+        else:
+            cur.append(c)
+    segmen.append(cur)
+
+    def _olah(seg):
+        idx_p = next((n for n, c in enumerate(seg)
+                      if any(h[0] in ("kata kerja", "kata bantu")
+                             for h in c["hasil"])), None)
+        ada_O = False
+        ada_S = False
+        for n, c in enumerate(seg):
+            if not c["hasil"]:
+                c["role"] = "K"                 # kosong: tak berperan
+                continue
+            peran = c["peran"]
+            if any(h[0] in ("kata kerja", "kata bantu") for h in c["hasil"]) \
+                    and peran not in ("S", "O"):
+                c["role"] = "P"
+            elif peran == "S":
+                c["role"] = "S" if not ada_S else "Pel"
+                ada_S = True
+            elif peran == "O":
+                c["role"] = "O" if not ada_O else "Pel"
+                ada_O = True
+            elif peran in ("ke", "di", "dari", "dengan", "sampai"):
+                waktu = (any(_WAKTU_ID.search((h[1] or "").lower())
+                             for h in c["hasil"]) or
+                         any((toks[i] or "").strip() in _WAKTU_SRC
+                             for i in c["tok"]))
+                c["role"] = "Kw" if waktu else "K"
+            elif (any(_WAKTU_ID.search((h[1] or "").lower())
+                      for h in c["hasil"]) or
+                  any((toks[i] or "").strip() in _WAKTU_SRC
+                      for i in c["tok"])):
+                c["role"] = "Kw"
+            elif all(h[0] == "kata ganti" for h in c["hasil"]) and c["hasil"]:
+                c["role"] = "S" if not ada_S else "Pel"
+                ada_S = True
+            elif idx_p is not None and n > idx_p:
+                c["role"] = "K"
+            else:
+                c["role"] = "O" if not ada_O else "Pel"
+                ada_O = True
+        urut = {"Kw": [], "S": [], "P": [], "O": [], "Pel": [], "K": []}
+        for c in seg:
+            urut.setdefault(c["role"], []).append(c)
+        out = []
+        for nama in ("Kw", "S", "P", "O", "Pel", "K"):
+            for c in urut.get(nama, []):
+                if c["prep"]:
+                    out.append(("kata depan baku", c["prep"]))
+                for h in c["hasil"]:
+                    out.append(["keterangan waktu", h[1]]
+                               if nama == "Kw" else list(h))
+        return out
+
+    keluar = []
+    for seg in segmen:
+        if not seg:
+            continue
+        if len(seg) == 1 and seg[0]["konj"] is not None:
+            keluar += [list(h) for h in seg[0]["hasil"]]
+        else:
+            keluar += _olah(seg)
+    ada_subjek = any(c.get("role") == "S" for seg in segmen for c in seg)
+    # subjek implisit ja/ko/my -> 'saya' utk kalimat baku berpredikat
+    if (any(h[0] in ("kata kerja", "kata bantu") for h in keluar)
+            and not ada_subjek
+            and not any(h[0] == "kata ganti" for h in keluar)):
+        pos = next((n for n, h in enumerate(keluar)
+                    if h[0] in ("kata kerja", "kata bantu")), None)
+        if pos is not None:
+            keluar.insert(pos, ["kata ganti", "saya"])
+    for _n, _h in enumerate(keluar):            # id baku: 'saya', bukan 'aku'
+        if _h[0] == "kata ganti" and (_h[1] or "").lower() in ("aku", "aku besar"):
+            keluar[_n] = ["kata ganti", "saya"]
+    return keluar
+
+
 def _reorder(kode, kata, target="id", apakah_tanya=False):
     """RAKIT ke pola baku Indonesia — HUKUM OUTPUT/INPUT (lihat
     02-kalimat/pola-kalimat-dunia.md): 8 pola S-P-O-Pel-K.
@@ -1265,6 +1599,25 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
     Frasa nomina utuh tak terpecah ('kalung emas' tetap bersama).
     Sumber S-O-V (ja/ko) & V-S-O (tl) dirakit ulang; aturan tata bahasa di atas
     statistik korpus."""
+    # BARRIER KLAUSA [chunk reorder ja/ko/my]: 'kata sambung' memisah
+    # klausa — tiap klausa dirakit mandiri, penanda sambung di antaranya.
+    if kode in ("ja", "ko", "my") and any(x[0] == "kata sambung" for x in kata):
+        segmen, tanda, cur = [], [], []
+        for x in kata:
+            if x[0] == "kata sambung":
+                segmen.append(cur)
+                tanda.append([list(x)])
+                cur = []
+            else:
+                cur.append(list(x))
+        segmen.append(cur)
+        keluar = []
+        for _n, _s in enumerate(segmen):
+            if _s:
+                keluar += _reorder(kode, _s, target, apakah_tanya=False)
+            if _n < len(tanda):
+                keluar += tanda[_n]
+        return keluar
     # DEMONSTRATIF PASCA-NOMINA: 'buku ini', bukan 'ini buku' [penunjuk
     # Indonesia mengikuti nomina; Inggris/Jepang 'this book'/'この本' ->
     # 'buku ini'] — tukar dgn nomina di sebelahnya bila salah urutan.
@@ -1285,8 +1638,9 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
     i = 0
     while i < len(kata):
         g, w = kata[i]
-        if g == "kata depan":                     # K: preposisi + keterangannya
-            if kode in POSTPOSISI and frasa and frasa[-1][0] == "NP":
+        if g in ("kata depan", "kata depan baku"):   # K: preposisi + keterangannya
+            if (g == "kata depan" and kode in POSTPOSISI and frasa
+                    and frasa[-1][0] == "NP"):
                 # postposisi (ja で/に, ko 에서): keterangannya DI DEPAN partikel
                 # 'tokyo di' -> blok [di, tokyo] (preposisi dahulu utk target id)
                 frasa.append(("K", [kata[i]] + frasa.pop()[1]))
@@ -1298,6 +1652,9 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
                 blok.append(kata[i])
                 i += 1
             frasa.append(("K", blok))
+        elif g == "keterangan waktu":        # K-Waktu chunk reorder [depan]
+            frasa.append(("Kw", [kata[i]]))
+            i += 1
         elif g == "negasi":
             frasa.append(("N", [kata[i]]))
             i += 1
@@ -1341,10 +1698,12 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
                 r = "O" if n_np == 2 else "Pel"
         peran.append((r, blok))
     # 3) rakit menurut HUKUM pola: S+ | P | O | Pel | K
-    kelompok = {"S+": [], "S": [], "P": [], "O": [], "Pel": [], "K": [], "N": []}
+    kelompok = {"S+": [], "S": [], "P": [], "O": [], "Pel": [], "K": [], "N": [], "Kw": []}
     for r, blok in peran:
         kelompok.setdefault(r, []).append(blok)
     keluar = []
+    for blok in kelompok.get("Kw", []):   # K-Waktu id baku SELALU di depan
+        keluar.extend(blok)
     # rakit menurut POLA BAHASA TARGET (hukum: pola milik target)
     for k in POLA_TARGET.get(target, POLA_TARGET["id"]):
         if k == "S":
@@ -2360,11 +2719,28 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 kata.append((g or "lain", _pilih_an))
             _KONTEKS[:] = [_pilih_an]
             i += 1
+        _chunk = kode in ("ja", "ko", "my") and target == "id"
+        if _chunk:                     # chunk reorder ja/ko/my [blueprint]
+            _akhir_jejak = jejak + [(len(toks), len(kata))]
+            _peta = [None] * len(kata)
+            for _n in range(len(_akhir_jejak) - 1):
+                (_i1, _s1), (_i2, _s2) = _akhir_jejak[_n], _akhir_jejak[_n + 1]
+                for _s in range(_s1, min(_s2, len(_peta))):
+                    _peta[_s] = (_i1, _i2)
+
+        def _susun(sek):
+            if not _chunk:
+                return _reorder(kode, [list(x) for x in sek], target)
+            _al = [[g, w] + list(_peta[j] if j < len(_peta) and _peta[j] else (0, 0))
+                   for j, (g, w) in enumerate(sek)]
+            _hasil = _chunk_reorder(_al, kode, toks, gols)
+            return _reorder(kode, [list(x) for x in _hasil], target)
+
         if target == "id":
             kandidat_kal = []
             if titik:
                 for sek in _nbest(kata, titik, atas=5):
-                    kandidat_kal.append(_reorder(kode, [list(x) for x in sek], target))
+                    kandidat_kal.append(_susun(sek))
                     # urutan polos hanya berlomba utk bahasa berorde dekat Indonesia
                     # (S-P-O); utk S-O-V [ja/ko] & V-S-O, aturan tata bahasa MENANG
                     # atas statistik korpus — kasus 'saya air minum' vs 'saya minum
@@ -2372,13 +2748,14 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     if kode not in SOV and kode not in VSO:
                         kandidat_kal.append(_demo_swap(sek))
             else:
-                kandidat_kal.append(_reorder(kode, kata, target))
+                kandidat_kal.append(_susun(kata))
             # TAHAP-2 dekoder FRASA: beam segmentasi sumber -> unit frasa +
             # kombinasi padanan (skor LM Indonesia) + reorder akhir — kandidat
             # beam bersaing dgn baseline di skor yang sama [_skor_seq]
-            for kand_frasa in _beam_frasa(kode, toks, kata, jejak, target):
-                if kand_frasa not in kandidat_kal:
-                    kandidat_kal.append(kand_frasa)
+            if not _chunk:      # beam mentah kalah struktur dgn chunk reorder
+                for kand_frasa in _beam_frasa(kode, toks, kata, jejak, target):
+                    if kand_frasa not in kandidat_kal:
+                        kandidat_kal.append(kand_frasa)
             kata = max(kandidat_kal, key=_skor_seq)
         else:
             kata = _reorder(kode, kata, target)
