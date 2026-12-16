@@ -1,0 +1,355 @@
+{"kata": "ada", "pilihan": ["gunanya", "ada", "nasihat", "memberinya"], "skor": [0.333, 0.273, 0.25, 0.25]}
+{"kata": "adalah", "pilihan": ["adalah", "singa", "binatang", "penggagas"], "skor": [0.909, 0.333, 0.333, 0.25]}
+{"kata": "adam", "pilihan": ["adam", "kompeten", "ahli", "sangat"], "skor": [0.2, 0.167, 0.167, 0.133]}
+{"kata": "agama", "pilihan": ["buddhisme"], "skor": [0.2]}
+{"kata": "ahli", "pilihan": ["kompeten"], "skor": [0.167]}
+{"kata": "akan", "pilihan": ["bakal", "akan", "jerukmu", "tak"], "skor": [0.999, 0.684, 0.333, 0.25]}
+{"kata": "akar", "pilihan": ["kuadrat", "akar", "sembilan", "ratus"], "skor": [0.186, 0.186, 0.143, 0.143]}
+{"kata": "akhirin", "pilihan": ["berakhir"], "skor": [0.167]}
+{"kata": "aku", "pilihan": ["mau", "membutuhkan", "waktunya", "mobilku"], "skor": [0.994, 0.992, 0.992, 0.992]}
+{"kata": "allah", "pilihan": ["allah", "utusan", "tuhan", "tiada"], "skor": [0.987, 0.987, 0.987, 0.987]}
+{"kata": "anak", "pilihan": ["kelas", "smp", "anakmu", "cuma"], "skor": [0.333, 0.25, 0.25, 0.167]}
+{"kata": "anakku", "pilihan": ["punya", "hanya"], "skor": [0.333, 0.067]}
+{"kata": "anakmu", "pilihan": ["lakimu", "laki", "anak"], "skor": [0.5, 0.5, 0.125]}
+{"kata": "anaknya", "pilihan": ["anaknya", "seorang"], "skor": [0.5, 0.25]}
+{"kata": "anda", "pilihan": ["apakah", "beresiko", "tidakkah", "berisiko"], "skor": [0.275, 0.2, 0.167, 0.167]}
+{"kata": "apa", "pilihan": ["pun", "menemukan", "apa", "bilangin"], "skor": [0.994, 0.874, 0.666, 0.456]}
+{"kata": "apaan", "pilihan": ["tuh", "seragam", "oh", "hoki"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "apakah", "pilihan": ["suka", "membaca", "pekerjaannya", "tidakkah"], "skor": [0.333, 0.333, 0.21, 0.167]}
+{"kata": "atas", "pilihan": ["meja", "kotak", "atas"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "atau", "pilihan": ["terlambat", "atau", "cepatlah", "cepatan"], "skor": [0.497, 0.497, 0.2, 0.2]}
+{"kata": "ayahku", "pilihan": ["sibuk", "ayahku", "sedang"], "skor": [0.5, 0.5, 0.125]}
+{"kata": "bagus", "pilihan": ["bagus", "gajinya", "bayarannya"], "skor": [0.996, 0.5, 0.5]}
+{"kata": "bahawa", "pilihan": ["mempercayai", "karena", "berpendapat", "bahwa"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "bahwa", "pilihan": ["percaya", "kerana", "bahawa"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "bakal", "pilihan": ["akan", "cepatlah", "berakhir"], "skor": [0.26, 0.2, 0.167]}
+{"kata": "bantuannya", "pilihan": ["bantuannya", "butuh"], "skor": [0.499, 0.333]}
+{"kata": "banyak", "pilihan": ["gedung", "tingginya", "memiliki", "ungkapan"], "skor": [0.242, 0.143, 0.143, 0.111]}
+{"kata": "baru", "pilihan": ["baru"], "skor": [0.333]}
+{"kata": "basri", "pilihan": ["pak", "istrinya", "basri", "mencintai"], "skor": [0.333, 0.333, 0.333, 0.2]}
+{"kata": "bayarannya", "pilihan": ["gajinya"], "skor": [0.5]}
+{"kata": "belum", "pilihan": ["mengerjakan", "belum", "rumahnya", "nya"], "skor": [0.332, 0.332, 0.2, 0.2]}
+{"kata": "berada", "pilihan": ["tepi", "danau", "berada", "rumah"], "skor": [0.25, 0.25, 0.25, 0.2]}
+{"kata": "berakhir", "pilihan": ["gak", "akhirin"], "skor": [0.167, 0.167]}
+{"kata": "berapa", "pilihan": ["waktu", "permisi", "pelajari", "berapa"], "skor": [0.25, 0.25, 0.199, 0.133]}
+{"kata": "berasal", "pilihan": ["india", "berasal", "buddha", "agama"], "skor": [0.333, 0.333, 0.25, 0.25]}
+{"kata": "bercerita", "pilihan": ["menceritakan"], "skor": [0.25]}
+{"kata": "beresiko", "pilihan": ["tidakkah", "berisiko", "pikir"], "skor": [0.167, 0.167, 0.083]}
+{"kata": "berfikir", "pilihan": ["tidakkah", "berisiko", "mempercayai", "karena"], "skor": [0.167, 0.167, 0.091, 0.091]}
+{"kata": "bergerak", "pilihan": ["jangan", "bergerak"], "skor": [0.5, 0.5]}
+{"kata": "berharga", "pilihan": ["harganya"], "skor": [0.2]}
+{"kata": "berhenti", "pilihan": ["merokok", "berhenti", "harus"], "skor": [0.498, 0.498, 0.333]}
+{"kata": "beri", "pilihan": ["beri", "sebuah", "satu"], "skor": [0.992, 0.333, 0.083]}
+{"kata": "berikan", "pilihan": ["sini"], "skor": [0.333]}
+{"kata": "berisiko", "pilihan": ["beresiko", "berfikir"], "skor": [0.2, 0.1]}
+{"kata": "beritahu", "pilihan": ["cuman", "ama", "gue", "si"], "skor": [0.1, 0.1, 0.1, 0.05]}
+{"kata": "bermain", "pilihan": ["sama"], "skor": [0.062]}
+{"kata": "bermuara", "pilihan": ["samudra", "sungai", "pasifik", "bermuara"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "berpendapat", "pilihan": ["percaya", "kerana", "bahawa"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "berpikir", "pilihan": ["menduga", "memberitahukan"], "skor": [0.111, 0.111]}
+{"kata": "bersaudara", "pilihan": ["saudaraan"], "skor": [0.5]}
+{"kata": "berusaha", "pilihan": ["tertawa", "mencoba"], "skor": [0.25, 0.125]}
+{"kata": "besar", "pilihan": ["terlalu", "ruangan", "dilahirkan", "dibesarkan"], "skor": [0.25, 0.2, 0.167, 0.167]}
+{"kata": "biarkan", "pilihan": ["mari", "coba"], "skor": [0.333, 0.333]}
+{"kata": "bidang", "pilihan": ["soalnya"], "skor": [0.091]}
+{"kata": "bilangin", "pilihan": ["padaku", "beritahu", "memberi", "hanya"], "skor": [0.497, 0.497, 0.248, 0.099]}
+{"kata": "binatang", "pilihan": ["singa", "binatang", "pemakan", "daging"], "skor": [0.333, 0.333, 0.25, 0.25]}
+{"kata": "bisa", "pilihan": ["tersedia", "peladen", "dapat", "hanya"], "skor": [0.125, 0.125, 0.125, 0.077]}
+{"kata": "bolehkah", "pilihan": ["bolehkah", "ikut", "dengamu", "denganmu"], "skor": [0.498, 0.25, 0.25, 0.125]}
+{"kata": "buddha", "pilihan": ["buddhisme"], "skor": [0.2]}
+{"kata": "buddhisme", "pilihan": ["buddha", "agama"], "skor": [0.25, 0.25]}
+{"kata": "bukan", "pilihan": ["bukan", "temanmu", "pacarku"], "skor": [0.998, 0.333, 0.333]}
+{"kata": "buku", "pilihan": ["dolar", "buku", "harganya", "berharga"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "bulan", "pilihan": ["bulan", "siapakah", "siapa"], "skor": [0.499, 0.25, 0.056]}
+{"kata": "burung", "pilihan": ["terlampaui", "pulau", "dayung", "tiga"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "cantik", "pilihan": ["cantik", "sekali", "sangat"], "skor": [0.499, 0.167, 0.111]}
+{"kata": "cepatan", "pilihan": ["cepatlah"], "skor": [0.2]}
+{"kata": "cepatlah", "pilihan": ["cepatan"], "skor": [0.2]}
+{"kata": "cinta", "pilihan": ["cinta", "mencintai"], "skor": [0.222, 0.2]}
+{"kata": "coba", "pilihan": ["biarkan", "mencoba"], "skor": [0.333, 0.167]}
+{"kata": "cuma", "pilihan": ["punya", "hanya"], "skor": [0.333, 0.067]}
+{"kata": "daging", "pilihan": ["karnivor"], "skor": [0.2]}
+{"kata": "dalam", "pilihan": ["dalam", "mewah", "mobilnya", "program"], "skor": [0.745, 0.25, 0.25, 0.143]}
+{"kata": "dan", "pilihan": ["dan", "osaka", "lahir", "dilahirkan"], "skor": [0.837, 0.25, 0.167, 0.167]}
+{"kata": "danau", "pilihan": ["tepi", "danau", "berada", "rumah"], "skor": [0.25, 0.25, 0.25, 0.2]}
+{"kata": "dari", "pilihan": ["dari", "turisme", "india", "berasal"], "skor": [0.999, 0.333, 0.333, 0.333]}
+{"kata": "daripada", "pilihan": ["ketimbang"], "skor": [0.2]}
+{"kata": "datang", "pilihan": ["datang", "ikut", "dengamu"], "skor": [0.333, 0.25, 0.25]}
+{"kata": "dayung", "pilihan": ["kerikil", "burung", "membunuh"], "skor": [0.167, 0.167, 0.056]}
+{"kata": "delapan", "pilihan": ["smp"], "skor": [0.25]}
+{"kata": "dengamu", "pilihan": ["denganmu", "datang"], "skor": [0.125, 0.083]}
+{"kata": "dengan", "pilihan": ["kemewahan", "terlampaui", "pulau", "mengendarai"], "skor": [0.25, 0.167, 0.167, 0.167]}
+{"kata": "denganmu", "pilihan": ["ikut", "dengamu", "sama"], "skor": [0.25, 0.25, 0.062]}
+{"kata": "depan", "pilihan": ["depan", "pohon", "eropa", "minggu"], "skor": [0.979, 0.167, 0.143, 0.095]}
+{"kata": "di", "pilihan": ["rumahku", "di", "tinggi", "ada"], "skor": [0.948, 0.943, 0.402, 0.362]}
+{"kata": "dia", "pilihan": ["ia", "dia", "lakimu", "laki"], "skor": [0.993, 0.828, 0.5, 0.5]}
+{"kata": "diakses", "pilihan": ["tersedia", "peladen"], "skor": [0.125, 0.125]}
+{"kata": "dibesarkan", "pilihan": ["lahir", "besar"], "skor": [0.167, 0.056]}
+{"kata": "diimpor", "pilihan": ["impor"], "skor": [0.333]}
+{"kata": "dijalankan", "pilihan": ["program", "mode", "dos", "dijalankan"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "dilahirkan", "pilihan": ["lahir", "besar"], "skor": [0.167, 0.056]}
+{"kata": "dokter", "pilihan": ["dokter", "anaknya", "seorang", "adam"], "skor": [1.0, 0.5, 0.25, 0.2]}
+{"kata": "dolar", "pilihan": ["dolar", "buku", "harganya", "berharga"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "dos", "pilihan": ["program", "mode", "dos", "dijalankan"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "dua", "pilihan": ["dua", "anak", "punya", "terlampaui"], "skor": [0.66, 0.355, 0.333, 0.167]}
+{"kata": "entj", "pilihan": ["entj", "tipe", "kepribadianku"], "skor": [0.995, 0.5, 0.5]}
+{"kata": "eropa", "pilihan": ["eropa", "minggu"], "skor": [0.143, 0.095]}
+{"kata": "esperanto", "pilihan": ["zamenhof", "esperanto", "inisiator", "penggagas"], "skor": [0.499, 0.499, 0.333, 0.25]}
+{"kata": "gajinya", "pilihan": ["bayarannya"], "skor": [0.5]}
+{"kata": "gak", "pilihan": ["berakhir"], "skor": [0.167]}
+{"kata": "gedung", "pilihan": ["gedung", "tingginya", "memiliki"], "skor": [0.242, 0.143, 0.143]}
+{"kata": "gelasnya", "pilihan": ["gelasnya", "berikan", "sini", "kepadaku"], "skor": [0.995, 0.5, 0.333, 0.167]}
+{"kata": "gue", "pilihan": ["padaku", "beritahu", "memberi", "hanya"], "skor": [0.497, 0.497, 0.248, 0.099]}
+{"kata": "gula", "pilihan": ["tawar"], "skor": [0.167]}
+{"kata": "gunanya", "pilihan": ["gunanya", "nasihat", "memberinya", "menasihatinya"], "skor": [0.333, 0.25, 0.25, 0.2]}
+{"kata": "hal", "pilihan": ["hal", "gak", "berakhir", "akhirin"], "skor": [0.332, 0.167, 0.167, 0.167]}
+{"kata": "hanya", "pilihan": ["vpn", "melalui", "cuma", "anakku"], "skor": [0.2, 0.2, 0.167, 0.167]}
+{"kata": "harganya", "pilihan": ["berharga"], "skor": [0.2]}
+{"kata": "harus", "pilihan": ["harus"], "skor": [0.333]}
+{"kata": "hidup", "pilihan": ["hidup", "penghidupan", "mewah", "kemewahan"], "skor": [0.704, 0.25, 0.25, 0.25]}
+{"kata": "hoki", "pilihan": ["tuh", "seragam", "oh", "hoki"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "ia", "pilihan": ["dia"], "skor": [0.076]}
+{"kata": "ibu", "pilihan": ["myanmar", "ibu", "taw", "pyi"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "idiom", "pilihan": ["ungkapan", "sampai"], "skor": [0.111, 0.111]}
+{"kata": "ikut", "pilihan": ["denganmu", "datang"], "skor": [0.125, 0.083]}
+{"kata": "impor", "pilihan": ["diimpor"], "skor": [0.333]}
+{"kata": "india", "pilihan": ["india", "berasal", "buddha", "agama"], "skor": [0.333, 0.333, 0.25, 0.25]}
+{"kata": "ingin", "pilihan": ["sama"], "skor": [0.062]}
+{"kata": "ini", "pilihan": ["ini", "kertas", "impor", "diimpor"], "skor": [0.952, 0.499, 0.333, 0.333]}
+{"kata": "inisiator", "pilihan": ["penggagas"], "skor": [0.25]}
+{"kata": "internet", "pilihan": ["menggunakan", "internet"], "skor": [0.25, 0.25]}
+{"kata": "istrinya", "pilihan": ["pak", "istrinya", "basri", "mencintai"], "skor": [0.333, 0.333, 0.333, 0.2]}
+{"kata": "ite", "pilihan": ["nama", "siapa"], "skor": [0.333, 0.056]}
+{"kata": "itu", "pilihan": ["itu", "banyak", "transformator", "trafo"], "skor": [0.903, 0.698, 0.5, 0.5]}
+{"kata": "iya", "pilihan": ["ya"], "skor": [1.0]}
+{"kata": "jadilah", "pilihan": ["batu", "seperti", "kuat", "karang"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "jam", "pilihan": ["pukul", "waktu", "permisi"], "skor": [0.333, 0.25, 0.25]}
+{"kata": "jangan", "pilihan": ["jangan", "bergerak"], "skor": [0.5, 0.5]}
+{"kata": "jasmu", "pilihan": ["nggak", "jas", "bakarin"], "skor": [0.125, 0.125, 0.125]}
+{"kata": "jauh", "pilihan": ["penting", "jauh"], "skor": [0.25, 0.25]}
+{"kata": "jerukmu", "pilihan": ["jerukmu", "memakan"], "skor": [0.333, 0.25]}
+{"kata": "jika", "pilihan": ["jika"], "skor": [0.669]}
+{"kata": "jumat", "pilihan": ["senin", "selasa", "sabtu", "rabu"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "kakak", "pilihan": ["kakakku"], "skor": [0.2]}
+{"kata": "kakakku", "pilihan": ["perempuanku", "kakak"], "skor": [0.25, 0.25]}
+{"kata": "kakek", "pilihan": ["meninggal", "kakek", "tiga"], "skor": [0.167, 0.167, 0.071]}
+{"kata": "kalian", "pilihan": ["kalian", "saudaraan", "bersaudara", "mengendarai"], "skor": [1.0, 0.5, 0.5, 0.167]}
+{"kata": "kamar", "pilihan": ["mandi", "ruangan", "kamar"], "skor": [0.25, 0.2, 0.167]}
+{"kata": "kami", "pilihan": ["kami", "bolehkah", "turisme", "penghidupan"], "skor": [0.792, 0.498, 0.333, 0.25]}
+{"kata": "kamis", "pilihan": ["senin", "selasa", "sabtu", "rabu"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "kampus", "pilihan": ["universitas"], "skor": [0.25]}
+{"kata": "kamu", "pilihan": ["lo", "kalo", "kamu", "cantik"], "skor": [0.987, 0.987, 0.64, 0.499]}
+{"kata": "kamus", "pilihan": ["kamus", "perempuanku", "kakak", "kakakku"], "skor": [0.333, 0.25, 0.25, 0.2]}
+{"kata": "karang", "pilihan": ["batu", "seperti", "kuat", "karang"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "karena", "pilihan": ["percaya", "kerana", "bahawa"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "karnivor", "pilihan": ["pemakan", "daging"], "skor": [0.25, 0.25]}
+{"kata": "kasih", "pilihan": ["makasih"], "skor": [0.5]}
+{"kata": "kau", "pilihan": ["lu", "sama", "cepatan", "kangen"], "skor": [0.987, 0.293, 0.2, 0.143]}
+{"kata": "ke", "pilihan": ["ke", "universitas", "kampus", "mengendarai"], "skor": [0.403, 0.25, 0.25, 0.167]}
+{"kata": "kelas", "pilihan": ["kelas", "smp", "anak", "delapan"], "skor": [0.333, 0.25, 0.127, 0.1]}
+{"kata": "kemewahan", "pilihan": ["mewah"], "skor": [0.25]}
+{"kata": "kenapa", "pilihan": ["mengapa"], "skor": [1.0]}
+{"kata": "kepada", "pilihan": ["mencintai"], "skor": [0.2]}
+{"kata": "kepadaku", "pilihan": ["sini", "berpikir", "menduga", "memberitahukan"], "skor": [0.333, 0.125, 0.111, 0.111]}
+{"kata": "kerana", "pilihan": ["mempercayai", "karena", "berpendapat", "bahwa"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "kerikil", "pilihan": ["terlampaui", "pulau", "dayung", "tiga"], "skor": [0.167, 0.167, 0.167, 0.083]}
+{"kata": "kerjakan", "pilihan": ["sendiri", "kerjakan", "rumahmu", "mu"], "skor": [0.498, 0.498, 0.25, 0.25]}
+{"kata": "kertas", "pilihan": ["kertas", "impor", "diimpor"], "skor": [0.499, 0.333, 0.333]}
+{"kata": "ketika", "pilihan": ["ketika", "kangen"], "skor": [0.298, 0.143]}
+{"kata": "ketimbang", "pilihan": ["daripada"], "skor": [0.2]}
+{"kata": "kita", "pilihan": ["pelajari", "berapa", "sejauh", "idiom"], "skor": [0.199, 0.133, 0.125, 0.125]}
+{"kata": "kompeten", "pilihan": ["ahli"], "skor": [0.167]}
+{"kata": "kota", "pilihan": ["kota", "myanmar", "ibu", "gedung"], "skor": [0.997, 0.25, 0.25, 0.242]}
+{"kata": "kotak", "pilihan": ["meja", "kotak", "atas"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "kuadrat", "pilihan": ["kuadrat", "akar", "sembilan", "ratus"], "skor": [0.186, 0.186, 0.143, 0.143]}
+{"kata": "kuat", "pilihan": ["batu", "seperti", "kuat", "karang"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "lahir", "pilihan": ["dilahirkan", "dibesarkan"], "skor": [0.167, 0.167]}
+{"kata": "lain", "pilihan": ["tanya", "lain", "saja", "selain"], "skor": [0.333, 0.333, 0.2, 0.083]}
+{"kata": "laki", "pilihan": ["anakmu"], "skor": [0.25]}
+{"kata": "lakimu", "pilihan": ["anakmu"], "skor": [0.25]}
+{"kata": "lalu", "pilihan": ["lalu", "meninggal", "kakek", "tiga"], "skor": [0.25, 0.167, 0.167, 0.071]}
+{"kata": "lebih", "pilihan": ["lebih", "penting", "jauh", "tua"], "skor": [0.988, 0.25, 0.25, 0.25]}
+{"kata": "lo", "pilihan": ["sebanyak", "kalau", "sakit", "perut"], "skor": [0.988, 0.988, 0.2, 0.2]}
+{"kata": "lu", "pilihan": ["merindukanmu", "membakar", "jasmu", "kau"], "skor": [0.987, 0.987, 0.987, 0.599]}
+{"kata": "maaf", "pilihan": ["waktu", "permisi"], "skor": [0.25, 0.25]}
+{"kata": "maafkan", "pilihan": ["maafkan"], "skor": [0.5]}
+{"kata": "main", "pilihan": ["bermain", "tuh", "seragam", "oh"], "skor": [0.2, 0.111, 0.111, 0.111]}
+{"kata": "makan", "pilihan": ["makan", "memakan", "sakit", "perut"], "skor": [0.651, 0.25, 0.2, 0.2]}
+{"kata": "makasih", "pilihan": ["terima", "kasih"], "skor": [1.0, 1.0]}
+{"kata": "mana", "pilihan": ["mana"], "skor": [0.05]}
+{"kata": "mandi", "pilihan": ["mandi", "kamar"], "skor": [0.25, 0.167]}
+{"kata": "mari", "pilihan": ["biarkan", "mencoba"], "skor": [0.333, 0.167]}
+{"kata": "mary", "pilihan": ["mary", "cuman", "ama", "gue"], "skor": [0.219, 0.1, 0.1, 0.1]}
+{"kata": "mati", "pilihan": ["mati", "tak", "wanita", "kau"], "skor": [0.983, 0.25, 0.199, 0.133]}
+{"kata": "mau", "pilihan": ["inginkan", "sekolah", "bermain", "berangkat"], "skor": [0.994, 0.25, 0.2, 0.167]}
+{"kata": "meja", "pilihan": ["meja", "kotak", "atas"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "melalui", "pilihan": ["vpn", "melalui", "server", "diakses"], "skor": [0.2, 0.2, 0.143, 0.143]}
+{"kata": "membaca", "pilihan": ["suka", "membaca", "apakah"], "skor": [0.333, 0.333, 0.102]}
+{"kata": "membakar", "pilihan": ["nggak", "jas", "bakarin"], "skor": [0.125, 0.125, 0.125]}
+{"kata": "membakarnya", "pilihan": ["membakarnya"], "skor": [0.996]}
+{"kata": "membandingkan", "pilihan": ["membandingkan"], "skor": [0.05]}
+{"kata": "membawakanku", "pilihan": ["teh", "secangkir", "membawakanku", "tanpa"], "skor": [0.25, 0.25, 0.25, 0.2]}
+{"kata": "memberi", "pilihan": ["menduga", "memberitahukan", "cuman", "ama"], "skor": [0.111, 0.111, 0.1, 0.1]}
+{"kata": "memberinya", "pilihan": ["menasihatinya"], "skor": [0.2]}
+{"kata": "memberitahukan", "pilihan": ["berpikir", "memberi"], "skor": [0.125, 0.062]}
+{"kata": "membunuh", "pilihan": ["terlampaui", "pulau", "dayung", "membunuh"], "skor": [0.167, 0.167, 0.167, 0.133]}
+{"kata": "membutuhkan", "pilihan": ["perlu", "butuh"], "skor": [0.333, 0.333]}
+{"kata": "mempercayai", "pilihan": ["percaya", "kerana", "bahawa"], "skor": [0.091, 0.091, 0.091]}
+{"kata": "menahan", "pilihan": ["tertawa", "mencoba"], "skor": [0.25, 0.125]}
+{"kata": "menasihatinya", "pilihan": ["nasihat", "memberinya"], "skor": [0.25, 0.25]}
+{"kata": "menceritakan", "pilihan": ["tentang", "bercerita"], "skor": [0.333, 0.333]}
+{"kata": "mencintai", "pilihan": ["kepada", "cinta"], "skor": [0.125, 0.083]}
+{"kata": "mencoba", "pilihan": ["mari", "coba", "tawa", "menahan"], "skor": [0.333, 0.333, 0.25, 0.25]}
+{"kata": "mendengar", "pilihan": ["semuanya", "mendengar"], "skor": [0.333, 0.333]}
+{"kata": "menduga", "pilihan": ["berpikir", "memberi"], "skor": [0.125, 0.062]}
+{"kata": "mengapa", "pilihan": ["kenapa"], "skor": [1.0]}
+{"kata": "mengatakan", "pilihan": ["berkata"], "skor": [0.2]}
+{"kata": "mengerjakan", "pilihan": ["mengerjakan", "belum", "rumahnya", "nya"], "skor": [0.332, 0.332, 0.2, 0.2]}
+{"kata": "menggunakan", "pilihan": ["menggunakan", "internet"], "skor": [0.25, 0.25]}
+{"kata": "mengilhamiku", "pilihan": ["menginspirasiku"], "skor": [0.5]}
+{"kata": "menginspirasiku", "pilihan": ["mengilhamiku"], "skor": [0.5]}
+{"kata": "meninggal", "pilihan": ["meninggal", "kakek", "tiga"], "skor": [0.167, 0.167, 0.071]}
+{"kata": "menyarap", "pilihan": ["sarapan"], "skor": [0.333]}
+{"kata": "merah", "pilihan": ["berwarna", "telepon", "merah"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "mereka", "pilihan": ["melakukan", "katakan", "dilakukan", "lakuin"], "skor": [0.985, 0.985, 0.985, 0.983]}
+{"kata": "merindukanmu", "pilihan": ["kangen"], "skor": [0.143]}
+{"kata": "merokok", "pilihan": ["merokok", "berhenti", "harus"], "skor": [0.498, 0.498, 0.333]}
+{"kata": "mewah", "pilihan": ["kemewahan"], "skor": [0.25]}
+{"kata": "milik", "pilihan": ["milik", "bulan", "kamus", "siapakah"], "skor": [0.994, 0.499, 0.333, 0.25]}
+{"kata": "minggu", "pilihan": ["eropa", "ahad", "minggu"], "skor": [0.143, 0.143, 0.095]}
+{"kata": "minum", "pilihan": ["minum"], "skor": [0.333]}
+{"kata": "mobilnya", "pilihan": ["mobilnya"], "skor": [0.25]}
+{"kata": "mode", "pilihan": ["program", "mode", "dos", "dijalankan"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "mu", "pilihan": ["rumahmu"], "skor": [0.25]}
+{"kata": "myanmar", "pilihan": ["myanmar", "ibu", "taw", "pyi"], "skor": [0.25, 0.25, 0.2, 0.2]}
+{"kata": "nama", "pilihan": ["ngasang", "ite", "si"], "skor": [0.333, 0.333, 0.167]}
+{"kata": "nasihat", "pilihan": ["menasihatinya"], "skor": [0.2]}
+{"kata": "nay", "pilihan": ["naypyidaw"], "skor": [0.143]}
+{"kata": "naypyidaw", "pilihan": ["taw", "pyi", "nay"], "skor": [0.2, 0.2, 0.2]}
+{"kata": "ngasang", "pilihan": ["nama", "siapa"], "skor": [0.333, 0.056]}
+{"kata": "nya", "pilihan": ["rumahnya"], "skor": [0.2]}
+{"kata": "oh", "pilihan": ["tuh", "seragam", "oh", "hoki"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "orang", "pilihan": ["orang", "tanya", "lain", "menggunakan"], "skor": [0.908, 0.333, 0.333, 0.25]}
+{"kata": "osaka", "pilihan": ["osaka", "lahir", "dilahirkan", "dibesarkan"], "skor": [0.25, 0.167, 0.167, 0.167]}
+{"kata": "pacarku", "pilihan": ["pacarku"], "skor": [0.333]}
+{"kata": "padaku", "pilihan": ["cuman", "ama", "gue", "si"], "skor": [0.1, 0.1, 0.1, 0.05]}
+{"kata": "pak", "pilihan": ["pak", "istrinya", "basri", "mencintai"], "skor": [0.333, 0.333, 0.333, 0.2]}
+{"kata": "pasifik", "pilihan": ["samudra", "sungai", "pasifik", "bermuara"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "pekerjaan", "pilihan": ["pr", "membandingkan", "berdua", "pekerjaan"], "skor": [0.987, 0.894, 0.499, 0.305]}
+{"kata": "pekerjaannya", "pilihan": ["pekerjaannya", "apakah", "anda", "pekerjaan"], "skor": [0.29, 0.2, 0.167, 0.143]}
+{"kata": "peladen", "pilihan": ["server", "diakses"], "skor": [0.143, 0.143]}
+{"kata": "pelajari", "pilihan": ["pelajari", "berapa", "sejauh", "idiom"], "skor": [0.199, 0.133, 0.125, 0.125]}
+{"kata": "pemakan", "pilihan": ["karnivor"], "skor": [0.2]}
+{"kata": "pengalamannya", "pilihan": ["pengalamannya", "tentang", "bercerita", "menceritakan"], "skor": [0.499, 0.333, 0.333, 0.25]}
+{"kata": "penggagas", "pilihan": ["inisiator"], "skor": [0.333]}
+{"kata": "penghidupan", "pilihan": ["hidup"], "skor": [0.05]}
+{"kata": "penting", "pilihan": ["penting", "jauh"], "skor": [0.25, 0.25]}
+{"kata": "percaya", "pilihan": ["mempercayai", "karena", "berpendapat", "bahwa"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "perempuanku", "pilihan": ["kakakku"], "skor": [0.2]}
+{"kata": "pergi", "pilihan": ["pergi", "juga", "ke", "ketika"], "skor": [0.862, 0.817, 0.403, 0.298]}
+{"kata": "pergilah", "pilihan": ["sana"], "skor": [0.5]}
+{"kata": "permisi", "pilihan": ["maaf", "jam", "berapa"], "skor": [0.25, 0.125, 0.083]}
+{"kata": "pernah", "pilihan": ["pernah", "mengatakan", "tas", "tangan"], "skor": [0.933, 0.332, 0.332, 0.332]}
+{"kata": "perut", "pilihan": ["sakit", "perut"], "skor": [0.2, 0.2]}
+{"kata": "pikir", "pilihan": ["beresiko", "berfikir"], "skor": [0.2, 0.1]}
+{"kata": "pohon", "pilihan": ["pohon", "sebatang"], "skor": [0.167, 0.056]}
+{"kata": "pr", "pilihan": ["pekerjaan", "rumahmu", "rumahnya"], "skor": [0.255, 0.25, 0.2]}
+{"kata": "program", "pilihan": ["program", "mode", "dos", "dijalankan"], "skor": [0.143, 0.143, 0.143, 0.143]}
+{"kata": "pukul", "pilihan": ["jam"], "skor": [0.167]}
+{"kata": "pulang", "pilihan": ["siap", "pulang", "untuk"], "skor": [0.25, 0.25, 0.167]}
+{"kata": "pulau", "pilihan": ["kerikil", "burung", "membunuh"], "skor": [0.167, 0.167, 0.056]}
+{"kata": "punya", "pilihan": ["cuma", "anakku"], "skor": [0.167, 0.167]}
+{"kata": "pyi", "pilihan": ["naypyidaw"], "skor": [0.143]}
+{"kata": "rabu", "pilihan": ["senin", "selasa", "sabtu", "rabu"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "ratus", "pilihan": ["kuadrat", "akar"], "skor": [0.221, 0.221]}
+{"kata": "rokok", "pilihan": ["rokok", "sebatang", "nggak", "jas"], "skor": [0.296, 0.198, 0.125, 0.125]}
+{"kata": "ruangan", "pilihan": ["kamar"], "skor": [0.067]}
+{"kata": "rumahku", "pilihan": ["rumah", "pohon", "sebatang"], "skor": [0.2, 0.167, 0.056]}
+{"kata": "rumahmu", "pilihan": ["mu"], "skor": [0.25]}
+{"kata": "rumahnya", "pilihan": ["nya"], "skor": [0.2]}
+{"kata": "sabtu", "pilihan": ["senin", "selasa", "sabtu", "rabu"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "saja", "pilihan": ["selain"], "skor": [0.083]}
+{"kata": "sakit", "pilihan": ["sakit", "perut"], "skor": [0.2, 0.2]}
+{"kata": "sama", "pilihan": ["bermain", "denganmu"], "skor": [0.2, 0.1]}
+{"kata": "sampai", "pilihan": ["sejauh", "idiom"], "skor": [0.125, 0.125]}
+{"kata": "sana", "pilihan": ["pergilah"], "skor": [0.5]}
+{"kata": "sangat", "pilihan": ["adam", "sekali", "kompeten", "ahli"], "skor": [0.2, 0.167, 0.167, 0.167]}
+{"kata": "sarapan", "pilihan": ["menyarap"], "skor": [0.333]}
+{"kata": "satu", "pilihan": ["sebuah", "terlampaui", "pulau", "dayung"], "skor": [0.333, 0.167, 0.167, 0.167]}
+{"kata": "saudaraan", "pilihan": ["bersaudara"], "skor": [0.5]}
+{"kata": "saya", "pilihan": ["saya", "mari", "coba", "biarkan"], "skor": [0.664, 0.333, 0.333, 0.333]}
+{"kata": "sebatang", "pilihan": ["rokok", "sebatang", "nggak", "jas"], "skor": [0.296, 0.198, 0.125, 0.125]}
+{"kata": "sebuah", "pilihan": ["satu"], "skor": [0.083]}
+{"kata": "secangkir", "pilihan": ["teh", "secangkir", "membawakanku", "tanpa"], "skor": [0.25, 0.25, 0.25, 0.2]}
+{"kata": "sedang", "pilihan": ["sarapan", "menyarap", "sedang"], "skor": [0.333, 0.333, 0.25]}
+{"kata": "sejauh", "pilihan": ["ungkapan", "sampai"], "skor": [0.111, 0.111]}
+{"kata": "sekali", "pilihan": ["kerikil", "burung", "sangat", "membunuh"], "skor": [0.167, 0.167, 0.111, 0.056]}
+{"kata": "sekarang", "pilihan": ["sekarang", "pukul", "waktu", "permisi"], "skor": [0.583, 0.333, 0.25, 0.25]}
+{"kata": "sekolah", "pilihan": ["sekolah", "berangkat"], "skor": [0.25, 0.167]}
+{"kata": "selain", "pilihan": ["saja"], "skor": [0.2]}
+{"kata": "selamat", "pilihan": ["selamat", "ulang", "datang", "baru"], "skor": [0.983, 0.333, 0.333, 0.333]}
+{"kata": "selasa", "pilihan": ["senin", "selasa", "sabtu", "rabu"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "semua", "pilihan": ["semua", "ketika", "menggunakan", "kenal"], "skor": [0.796, 0.298, 0.25, 0.25]}
+{"kata": "semuanya", "pilihan": ["semuanya", "mendengar"], "skor": [0.333, 0.333]}
+{"kata": "sendiri", "pilihan": ["sendiri", "kerjakan", "rumahmu", "mu"], "skor": [0.498, 0.498, 0.25, 0.25]}
+{"kata": "senin", "pilihan": ["senin", "selasa", "sabtu", "rabu"], "skor": [0.167, 0.167, 0.167, 0.167]}
+{"kata": "seorang", "pilihan": ["mempercayai", "karena", "berpendapat", "bahwa"], "skor": [0.091, 0.091, 0.091, 0.091]}
+{"kata": "seperti", "pilihan": ["batu", "seperti", "kuat", "karang"], "skor": [0.25, 0.25, 0.25, 0.25]}
+{"kata": "sepuluh", "pilihan": ["sepuluh", "pukul", "jam"], "skor": [0.884, 0.333, 0.167]}
+{"kata": "seragam", "pilihan": ["tuh", "seragam", "oh", "hoki"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "server", "pilihan": ["tersedia", "peladen"], "skor": [0.125, 0.125]}
+{"kata": "si", "pilihan": ["nama", "siapa"], "skor": [0.333, 0.056]}
+{"kata": "siap", "pilihan": ["siap", "pulang", "untuk"], "skor": [0.25, 0.25, 0.167]}
+{"kata": "siapa", "pilihan": ["siapa", "ngasang", "ite", "siapakah"], "skor": [0.663, 0.333, 0.333, 0.25]}
+{"kata": "siapakah", "pilihan": ["siapa"], "skor": [0.056]}
+{"kata": "sibuk", "pilihan": ["sibuk", "ayahku", "sedang"], "skor": [0.5, 0.5, 0.125]}
+{"kata": "sih", "pilihan": ["soalnya"], "skor": [0.091]}
+{"kata": "singa", "pilihan": ["singa", "binatang", "pemakan", "daging"], "skor": [0.333, 0.333, 0.25, 0.25]}
+{"kata": "sini", "pilihan": ["berikan", "kepadaku"], "skor": [0.5, 0.167]}
+{"kata": "smp", "pilihan": ["delapan"], "skor": [0.1]}
+{"kata": "soalnya", "pilihan": ["sih", "bidang"], "skor": [0.1, 0.1]}
+{"kata": "sudah", "pilihan": ["sudah", "semuanya", "mendengar", "pelajari"], "skor": [0.857, 0.333, 0.333, 0.199]}
+{"kata": "suka", "pilihan": ["suka", "membaca", "apakah"], "skor": [0.333, 0.333, 0.102]}
+{"kata": "sungai", "pilihan": ["samudra", "sungai", "pasifik", "bermuara"], "skor": [0.2, 0.2, 0.2, 0.2]}
+{"kata": "tahu", "pilihan": ["tau", "ga", "kenal", "menduga"], "skor": [0.333, 0.333, 0.25, 0.111]}
+{"kata": "tahun", "pilihan": ["tahun", "ulang", "baru", "umur"], "skor": [0.993, 0.333, 0.333, 0.333]}
+{"kata": "tanpa", "pilihan": ["tawar"], "skor": [0.167]}
+{"kata": "tanya", "pilihan": ["tanya", "lain", "saja", "selain"], "skor": [0.333, 0.333, 0.2, 0.083]}
+{"kata": "taw", "pilihan": ["naypyidaw"], "skor": [0.143]}
+{"kata": "tawa", "pilihan": ["tertawa", "mencoba"], "skor": [0.25, 0.125]}
+{"kata": "tawar", "pilihan": ["tanpa", "gula"], "skor": [0.2, 0.2]}
+{"kata": "teh", "pilihan": ["teh", "secangkir", "membawakanku", "tanpa"], "skor": [0.25, 0.25, 0.25, 0.2]}
+{"kata": "telepon", "pilihan": ["berwarna", "telepon", "merah"], "skor": [0.333, 0.333, 0.333]}
+{"kata": "temanmu", "pilihan": ["temanmu"], "skor": [0.333]}
+{"kata": "tentang", "pilihan": ["menceritakan"], "skor": [0.25]}
+{"kata": "tepi", "pilihan": ["tepi", "danau", "berada", "rumah"], "skor": [0.25, 0.25, 0.25, 0.2]}
+{"kata": "terima", "pilihan": ["makasih"], "skor": [0.5]}
+{"kata": "terlalu", "pilihan": ["terlalu", "ruangan", "besar", "kamar"], "skor": [0.25, 0.2, 0.167, 0.067]}
+{"kata": "terlambat", "pilihan": ["terlambat", "atau", "cepatlah", "cepatan"], "skor": [0.497, 0.497, 0.2, 0.2]}
+{"kata": "terlampaui", "pilihan": ["kerikil", "burung", "membunuh"], "skor": [0.167, 0.167, 0.056]}
+{"kata": "tersedia", "pilihan": ["server", "diakses"], "skor": [0.143, 0.143]}
+{"kata": "tertawa", "pilihan": ["tawa", "menahan", "berusaha"], "skor": [0.25, 0.25, 0.25]}
+{"kata": "tidak", "pilihan": ["udara", "menit", "selama", "meskipun"], "skor": [0.986, 0.986, 0.981, 0.981]}
+{"kata": "tidakkah", "pilihan": ["beresiko", "berfikir"], "skor": [0.2, 0.1]}
+{"kata": "tidur", "pilihan": ["tidur", "sana", "pergilah", "mobilnya"], "skor": [0.997, 0.5, 0.5, 0.25]}
+{"kata": "tiga", "pilihan": ["kerikil", "burung", "membunuh"], "skor": [0.167, 0.167, 0.056]}
+{"kata": "tinggi", "pilihan": ["tinggi", "pohon", "tingginya", "memiliki"], "skor": [0.402, 0.167, 0.143, 0.143]}
+{"kata": "tom", "pilihan": ["tom", "menginspirasiku", "mengilhamiku", "sarapan"], "skor": [1.0, 0.5, 0.5, 0.333]}
+{"kata": "trafo", "pilihan": ["transformator"], "skor": [0.5]}
+{"kata": "transformator", "pilihan": ["trafo"], "skor": [0.5]}
+{"kata": "tua", "pilihan": ["tua", "ketimbang", "daripada"], "skor": [0.25, 0.2, 0.2]}
+{"kata": "tuh", "pilihan": ["tuh", "seragam", "oh", "hoki"], "skor": [0.111, 0.111, 0.111, 0.111]}
+{"kata": "turisme", "pilihan": ["turisme", "penghidupan", "hidup"], "skor": [0.333, 0.25, 0.05]}
+{"kata": "uang", "pilihan": ["uang", "perlu"], "skor": [0.499, 0.333]}
+{"kata": "ujian", "pilihan": ["sesusah", "sesulit", "ujian", "susahnya"], "skor": [0.498, 0.498, 0.495, 0.333]}
+{"kata": "ulang", "pilihan": ["ulang"], "skor": [0.333]}
+{"kata": "umur", "pilihan": ["umur", "belas", "enam"], "skor": [0.333, 0.25, 0.083]}
+{"kata": "ungkapan", "pilihan": ["sejauh", "idiom"], "skor": [0.125, 0.125]}
+{"kata": "universitas", "pilihan": ["kampus"], "skor": [0.25]}
+{"kata": "untuk", "pilihan": ["siap", "pulang", "untuk"], "skor": [0.25, 0.25, 0.167]}
+{"kata": "vpn", "pilihan": ["vpn", "melalui", "server", "diakses"], "skor": [0.2, 0.2, 0.143, 0.143]}
+{"kata": "waktu", "pilihan": ["maaf", "jam", "berapa"], "skor": [0.25, 0.125, 0.083]}
+{"kata": "wanita", "pilihan": ["wanita", "percaya", "mempercayai", "kerana"], "skor": [0.199, 0.091, 0.091, 0.091]}
+{"kata": "ya", "pilihan": ["iya"], "skor": [1.0]}
+{"kata": "yang", "pilihan": ["yang", "bilangin", "kita", "lalu"], "skor": [0.91, 0.456, 0.448, 0.25]}
+{"kata": "zamenhof", "pilihan": ["zamenhof", "esperanto", "inisiator", "penggagas"], "skor": [0.499, 0.499, 0.333, 0.25]}

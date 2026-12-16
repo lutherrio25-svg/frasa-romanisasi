@@ -127,3 +127,8 @@ ke subagent [jujur dicatat]. Definisi tetap tidak diambil.
 > `D:\KAMUS Kata Lengkap SEA + RU,JA,ZH,KO,EN\bank-entri\` [110 file chunk, 6,6 GB].
 > `kaikki-baru/` kita sudah dihapus [hemat 6,2 GB] — bila perlu menjalankan ulang
 > `bangun_label_nama.py`, salin dari sana [atau unduh ulang: URL di tabel atas].
+
+> **Koreksi ja [2026-12-16]:** `kata-japanese-kotobank.txt` TIDAK PERNAH ada — URL
+> Kotobank mati sejak awal; file yang beredar [467.066 baris] = isi JMdict yang
+> salah nama [identik dgn `kata-japanese-jmdict.txt`]. Dihapus; sumber ja resmi =
+> **JMdict** [CC BY-SA 4.0, EDRDG].
