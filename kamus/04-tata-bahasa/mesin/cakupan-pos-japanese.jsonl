@@ -183132,6 +183132,7 @@
 {"kata": "夰", "frek": 999999, "pos": false, "label": false}
 {"kata": "失", "frek": 999999, "pos": true, "label": false}
 {"kata": "失く+する", "frek": 999999, "pos": true, "label": false}
+{"kata": "失くし", "frek": 999999, "pos": false, "label": false}
 {"kata": "失くしもの", "frek": 999999, "pos": false, "label": false}
 {"kata": "失くし物", "frek": 999999, "pos": false, "label": false}
 {"kata": "失くす", "frek": 999999, "pos": true, "label": false}
@@ -189680,6 +189681,7 @@
 {"kata": "寝ぼけ眼", "frek": 999999, "pos": false, "label": false}
 {"kata": "寝ぼすけ", "frek": 999999, "pos": false, "label": false}
 {"kata": "寝まき", "frek": 999999, "pos": false, "label": false}
+{"kata": "寝よう", "frek": 999999, "pos": false, "label": false}
 {"kata": "寝るこは育つ", "frek": 999999, "pos": false, "label": false}
 {"kata": "寝るほど楽はなかりけり", "frek": 999999, "pos": false, "label": false}
 {"kata": "寝るほど楽は無かりけり", "frek": 999999, "pos": false, "label": false}

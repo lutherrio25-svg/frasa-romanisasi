@@ -1099,6 +1099,20 @@ def _pilih(kode, k, g):
     return arti or None
 
 
+SETARA = {
+    # Lematisasi eksplisit: bentuk ber-imbuhan -> kata dasar [lookup bank].
+    # ms: gap lematisasi kasus bench 2026-12-16 ['dikatakannya' dst tak punya
+    # entri padahal akarnya ada]. Pasangan tambahan utk bahasa lain = di sini.
+    "ms": {"katakan": "kata", "dikatakannya": "kata", "terhincut": "hincut",
+           "kepadanya": "kepada"},
+}
+
+
+def _setara(kode, k):
+    """Kandidat bentuk dasar dari tabel SETARA [hanya bahasa yang punya pasangan]."""
+    return [SETARA[kode][n] for n in (k.lower(), k) if n in SETARA.get(kode, {})]
+
+
 def _akar_imbuhan(kode, k):
     """Kandidat akar kata dari imbuhan Melayu/Tagalog (meN-/peN-/ber-/ter-/di-/
     ke-/-kan/-i/-an; mag-/nag-/ma-/na-/-in). Morfologi terbukti utk ko & ru —
@@ -1959,6 +1973,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                      (_varian_ko(k) if kode == "ko" else [])
             if kode in ("ms", "tl"):
                 varian += [_kunci(kode, a) for a in _akar_imbuhan(kode, k)]
+            varian += [_kunci(kode, a) for a in _setara(kode, k)]
             if kode == "en":                # lemmatisasi -s/-ed/-ing/-ly + tak beraturan
                 varian += [_kunci("en", a) for a in _lemma_en(k)]
             varian = [v for v in dict.fromkeys(varian) if v]

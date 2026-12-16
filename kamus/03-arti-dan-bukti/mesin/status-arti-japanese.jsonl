@@ -2543,7 +2543,7 @@
 {"kata": "不要", "frek": 2556, "status": "TERVERIFIKASI"}
 {"kata": "仕組み", "frek": 2557, "status": "TERVERIFIKASI"}
 {"kata": "任務", "frek": 2558, "status": "TERVERIFIKASI"}
-{"kata": "会える", "frek": 2559, "status": "kosong"}
+{"kata": "会える", "frek": 2559, "status": "TERVERIFIKASI"}
 {"kata": "低下", "frek": 2560, "status": "TERVERIFIKASI"}
 {"kata": "住む", "frek": 2561, "status": "TERVERIFIKASI"}
 {"kata": "余計", "frek": 2562, "status": "ada-kandidat"}
@@ -6396,7 +6396,7 @@
 {"kata": "図鑑", "frek": 6497, "status": "ada-kandidat"}
 {"kata": "圧縮", "frek": 6498, "status": "ada-kandidat"}
 {"kata": "外す", "frek": 6499, "status": "TERVERIFIKASI"}
-{"kata": "夢見", "frek": 6500, "status": "kosong"}
+{"kata": "夢見", "frek": 6500, "status": "TERVERIFIKASI"}
 {"kata": "太鼓", "frek": 6501, "status": "TERVERIFIKASI"}
 {"kata": "失点", "frek": 6502, "status": "ada-kandidat"}
 {"kata": "女装", "frek": 6503, "status": "TERVERIFIKASI"}
@@ -10239,7 +10239,7 @@
 {"kata": "手がけ", "frek": 10439, "status": "kosong"}
 {"kata": "抹殺", "frek": 10440, "status": "ada-kandidat"}
 {"kata": "持ち込む", "frek": 10441, "status": "ada-kandidat"}
-{"kata": "振り回さ", "frek": 10442, "status": "ada-kandidat"}
+{"kata": "振り回さ", "frek": 10442, "status": "TERVERIFIKASI"}
 {"kata": "振込", "frek": 10443, "status": "kosong"}
 {"kata": "捉える", "frek": 10444, "status": "ada-kandidat"}
 {"kata": "摩擦", "frek": 10445, "status": "TERVERIFIKASI"}
@@ -12687,7 +12687,7 @@
 {"kata": "尼崎", "frek": 12955, "status": "kosong"}
 {"kata": "岸田", "frek": 12956, "status": "ada-kandidat"}
 {"kata": "帝王", "frek": 12957, "status": "TERVERIFIKASI"}
-{"kata": "引きずっ", "frek": 12958, "status": "ada-kandidat"}
+{"kata": "引きずっ", "frek": 12958, "status": "TERVERIFIKASI"}
 {"kata": "引っ張ら", "frek": 12959, "status": "kosong"}
 {"kata": "弱者", "frek": 12960, "status": "TERVERIFIKASI"}
 {"kata": "彷彿", "frek": 12961, "status": "kosong"}
@@ -13306,7 +13306,7 @@
 {"kata": "褐色", "frek": 13587, "status": "TERVERIFIKASI"}
 {"kata": "見逃せ", "frek": 13588, "status": "kosong"}
 {"kata": "言い出す", "frek": 13589, "status": "ada-kandidat"}
-{"kata": "訳し", "frek": 13590, "status": "kosong"}
+{"kata": "訳し", "frek": 13590, "status": "TERVERIFIKASI"}
 {"kata": "論点", "frek": 13591, "status": "ada-kandidat"}
 {"kata": "譲る", "frek": 13592, "status": "TERVERIFIKASI"}
 {"kata": "賑やか", "frek": 13593, "status": "TERVERIFIKASI"}
@@ -16138,7 +16138,7 @@
 {"kata": "まいっ", "frek": 16489, "status": "kosong"}
 {"kata": "まつげ", "frek": 16490, "status": "TERVERIFIKASI"}
 {"kata": "みなす", "frek": 16491, "status": "kosong"}
-{"kata": "むくみ", "frek": 16492, "status": "kosong"}
+{"kata": "むくみ", "frek": 16492, "status": "TERVERIFIKASI"}
 {"kata": "むちゃくちゃ", "frek": 16493, "status": "kosong"}
 {"kata": "もろもろ", "frek": 16494, "status": "kosong"}
 {"kata": "やかん", "frek": 16495, "status": "ada-kandidat"}
@@ -69064,7 +69064,7 @@
 {"kata": "ゃんねる", "frek": 71285, "status": "kosong"}
 {"kata": "ゆるむ", "frek": 71286, "status": "kosong"}
 {"kata": "ょうじょ", "frek": 71287, "status": "kosong"}
-{"kata": "゙る", "frek": 71288, "status": "ada-kandidat"}
+{"kata": "゙る", "frek": 71288, "status": "TERVERIFIKASI"}
 {"kata": "アイネ", "frek": 71289, "status": "kosong"}
 {"kata": "アイーシャ", "frek": 71290, "status": "kosong"}
 {"kata": "アクトビラ", "frek": 71291, "status": "kosong"}
@@ -183132,6 +183132,7 @@
 {"kata": "夰", "frek": 999999, "status": "kosong"}
 {"kata": "失", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "失く+する", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "失くし", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "失くしもの", "frek": 999999, "status": "kosong"}
 {"kata": "失くし物", "frek": 999999, "status": "kosong"}
 {"kata": "失くす", "frek": 999999, "status": "ada-kandidat"}
@@ -188521,7 +188522,7 @@
 {"kata": "宣誓証言", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "宣誓陳述書", "frek": 999999, "status": "kosong"}
 {"kata": "宣賜", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "室", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "室", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "室内コート", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "室内ソナタ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "室内プール", "frek": 999999, "status": "kosong"}
@@ -189680,6 +189681,7 @@
 {"kata": "寝ぼけ眼", "frek": 999999, "status": "kosong"}
 {"kata": "寝ぼすけ", "frek": 999999, "status": "kosong"}
 {"kata": "寝まき", "frek": 999999, "status": "kosong"}
+{"kata": "寝よう", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "寝るこは育つ", "frek": 999999, "status": "kosong"}
 {"kata": "寝るほど楽はなかりけり", "frek": 999999, "status": "kosong"}
 {"kata": "寝るほど楽は無かりけり", "frek": 999999, "status": "kosong"}
@@ -354115,7 +354117,7 @@
 {"kata": "lf", "frek": 999999, "status": "kosong"}
 {"kata": "ＬＦＧ", "frek": 999999, "status": "kosong"}
 {"kata": "lgbt", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ＬＧＢＴＱ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ＬＧＢＴＱ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "lh", "frek": 999999, "status": "kosong"}
 {"kata": "lh2", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "lhc", "frek": 999999, "status": "kosong"}

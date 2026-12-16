@@ -3430,7 +3430,7 @@
 {"kata": "ชายหาด", "frek": 3969, "status": "TERVERIFIKASI"}
 {"kata": "ของเก่า", "frek": 3970, "status": "ada-kandidat"}
 {"kata": "ราบรื่น", "frek": 3971, "status": "ada-kandidat"}
-{"kata": "แลนด์", "frek": 3972, "status": "ada-kandidat"}
+{"kata": "แลนด์", "frek": 3972, "status": "TERVERIFIKASI"}
 {"kata": "ผจญภัย", "frek": 3973, "status": "ada-kandidat"}
 {"kata": "เพลิดเพลิน", "frek": 3974, "status": "ada-kandidat"}
 {"kata": "มาตร", "frek": 3975, "status": "ada-kandidat"}
@@ -22820,7 +22820,7 @@
 {"kata": "ภาษาไทย", "frek": 26583, "status": "ada-kandidat"}
 {"kata": "สง่าราศี", "frek": 26584, "status": "ada-kandidat"}
 {"kata": "สถานีรถไฟ", "frek": 26585, "status": "ada-kandidat"}
-{"kata": "สังเกตว่า", "frek": 26586, "status": "ada-kandidat"}
+{"kata": "สังเกตว่า", "frek": 26586, "status": "TERVERIFIKASI"}
 {"kata": "หมายความว่า", "frek": 26587, "status": "TERVERIFIKASI"}
 {"kata": "อยากรู้", "frek": 26588, "status": "ada-kandidat"}
 {"kata": "เดินเล่น", "frek": 26589, "status": "ada-kandidat"}
@@ -22849,7 +22849,7 @@
 {"kata": "1 มกราคม", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "1 สิงหาคม", "frek": 999999, "status": "kosong"}
 {"kata": "1 เอสรา", "frek": 999999, "status": "kosong"}
-{"kata": "10", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "10", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "100", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "1000", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "1000 ปี", "frek": 999999, "status": "ada-kandidat"}
@@ -22906,7 +22906,7 @@
 {"kata": "19 มีนาคม", "frek": 999999, "status": "kosong"}
 {"kata": "190", "frek": 999999, "status": "kosong"}
 {"kata": "1พงศ์กษัตริย์", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "2", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "2", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "2 กุมภาพันธ์", "frek": 999999, "status": "kosong"}
 {"kata": "2 พฤศจิกายน", "frek": 999999, "status": "kosong"}
 {"kata": "2 มีนาคม", "frek": 999999, "status": "kosong"}
@@ -62585,7 +62585,7 @@
 {"kata": "นอนเหยียดยาว", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "นอนเอือก", "frek": 999999, "status": "kosong"}
 {"kata": "นอนแผ่", "frek": 999999, "status": "kosong"}
-{"kata": "นอนไม่หลับ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "นอนไม่หลับ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "นอภ.", "frek": 999999, "status": "kosong"}
 {"kata": "นอม ชอมสกี", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "น้อมตัว", "frek": 999999, "status": "kosong"}

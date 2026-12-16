@@ -16219,7 +16219,7 @@
 {"kata": "louisiana", "frek": 16219, "status": "kosong"}
 {"kata": "luc", "frek": 16220, "status": "kosong"}
 {"kata": "lucban", "frek": 16221, "status": "ada-kandidat"}
-{"kata": "lumalakad", "frek": 16222, "status": "ada-kandidat"}
+{"kata": "lumalakad", "frek": 16222, "status": "TERVERIFIKASI"}
 {"kata": "maa", "frek": 16223, "status": "kosong"}
 {"kata": "mabababang", "frek": 16224, "status": "kosong"}
 {"kata": "mabubuti", "frek": 16225, "status": "ada-kandidat"}
@@ -54592,7 +54592,7 @@
 {"kata": "nagbaon", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "nagbebenta ng laman", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "nagbibilang ng poste", "frek": 999999, "status": "kosong"}
-{"kata": "nagbilin", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "nagbilin", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "Nagbubuko", "frek": 999999, "status": "kosong"}
 {"kata": "nagbukel", "frek": 999999, "status": "kosong"}
 {"kata": "nagcarlan", "frek": 999999, "status": "kosong"}

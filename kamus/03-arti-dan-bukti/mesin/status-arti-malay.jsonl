@@ -1084,7 +1084,7 @@
 {"kata": "sisi", "frek": 1058, "status": "TERVERIFIKASI"}
 {"kata": "sri", "frek": 1059, "status": "kosong"}
 {"kata": "tarikh", "frek": 1060, "status": "TERVERIFIKASI"}
-{"kata": "terjadi", "frek": 1061, "status": "ada-kandidat"}
+{"kata": "terjadi", "frek": 1061, "status": "TERVERIFIKASI"}
 {"kata": "this", "frek": 1062, "status": "ada-kandidat"}
 {"kata": "tulis", "frek": 1063, "status": "TERVERIFIKASI"}
 {"kata": "acara", "frek": 1064, "status": "TERVERIFIKASI"}
@@ -1603,7 +1603,7 @@
 {"kata": "fuck", "frek": 1578, "status": "kosong"}
 {"kata": "kacak", "frek": 1579, "status": "ada-kandidat"}
 {"kata": "karena", "frek": 1580, "status": "ada-kandidat"}
-{"kata": "kepadanya", "frek": 1581, "status": "kosong"}
+{"kata": "kepadanya", "frek": 1581, "status": "TERVERIFIKASI"}
 {"kata": "ketinggian", "frek": 1582, "status": "TERVERIFIKASI"}
 {"kata": "lukisan", "frek": 1583, "status": "TERVERIFIKASI"}
 {"kata": "manchester", "frek": 1584, "status": "TERVERIFIKASI"}
@@ -2226,7 +2226,7 @@
 {"kata": "legenda", "frek": 2201, "status": "ada-kandidat"}
 {"kata": "lurus", "frek": 2202, "status": "TERVERIFIKASI"}
 {"kata": "markas", "frek": 2203, "status": "TERVERIFIKASI"}
-{"kata": "menentukan", "frek": 2204, "status": "ada-kandidat"}
+{"kata": "menentukan", "frek": 2204, "status": "TERVERIFIKASI"}
 {"kata": "mengesan", "frek": 2205, "status": "ada-kandidat"}
 {"kata": "merokok", "frek": 2206, "status": "TERVERIFIKASI"}
 {"kata": "now", "frek": 2207, "status": "kosong"}
@@ -7829,7 +7829,7 @@
 {"kata": "randy", "frek": 7812, "status": "kosong"}
 {"kata": "rasional", "frek": 7813, "status": "TERVERIFIKASI"}
 {"kata": "rocket", "frek": 7814, "status": "kosong"}
-{"kata": "ronald", "frek": 7815, "status": "kosong"}
+{"kata": "ronald", "frek": 7815, "status": "TERVERIFIKASI"}
 {"kata": "rum", "frek": 7816, "status": "TERVERIFIKASI"}
 {"kata": "sabarlah", "frek": 7817, "status": "kosong"}
 {"kata": "sat", "frek": 7818, "status": "ada-kandidat"}
@@ -23250,7 +23250,7 @@
 {"kata": "didermakan", "frek": 23244, "status": "kosong"}
 {"kata": "diedit", "frek": 23245, "status": "kosong"}
 {"kata": "dijajah", "frek": 23246, "status": "kosong"}
-{"kata": "dikatakannya", "frek": 23247, "status": "kosong"}
+{"kata": "dikatakannya", "frek": 23247, "status": "TERVERIFIKASI"}
 {"kata": "dilangsungkan", "frek": 23248, "status": "kosong"}
 {"kata": "dileraikan", "frek": 23249, "status": "kosong"}
 {"kata": "dimalam", "frek": 23250, "status": "kosong"}
@@ -24106,7 +24106,7 @@
 {"kata": "perkeso", "frek": 24100, "status": "kosong"}
 {"kata": "perlepasan", "frek": 24101, "status": "ada-kandidat"}
 {"kata": "perumah", "frek": 24102, "status": "TERVERIFIKASI"}
-{"kata": "petah", "frek": 24103, "status": "ada-kandidat"}
+{"kata": "petah", "frek": 24103, "status": "TERVERIFIKASI"}
 {"kata": "pickles", "frek": 24104, "status": "kosong"}
 {"kata": "pioneer", "frek": 24105, "status": "kosong"}
 {"kata": "pirates", "frek": 24106, "status": "kosong"}
@@ -48179,7 +48179,7 @@
 {"kata": "hinault", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "hinayana", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "hincit", "frek": 999999, "status": "kosong"}
-{"kata": "hincut", "frek": 999999, "status": "kosong"}
+{"kata": "hincut", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "hindar", "frek": 999999, "status": "kosong"}
 {"kata": "hindemith", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "hindenburg", "frek": 999999, "status": "TERVERIFIKASI"}
@@ -87782,6 +87782,7 @@
 {"kata": "terhijab", "frek": 999999, "status": "kosong"}
 {"kata": "terhimpit", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "terhimpun", "frek": 999999, "status": "kosong"}
+{"kata": "terhincut", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "terhincut-hincut", "frek": 999999, "status": "kosong"}
 {"kata": "terhindarkan", "frek": 999999, "status": "kosong"}
 {"kata": "terhinggut-hinggut", "frek": 999999, "status": "ada-kandidat"}

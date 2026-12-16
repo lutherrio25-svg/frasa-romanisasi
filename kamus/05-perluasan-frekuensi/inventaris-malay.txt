@@ -87781,6 +87781,7 @@ terhidrat	999999
 terhijab	999999
 terhimpit	999999
 terhimpun	999999
+terhincut	999999
 terhincut-hincut	999999
 terhindarkan	999999
 terhinggut-hinggut	999999
