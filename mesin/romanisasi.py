@@ -93,6 +93,112 @@ def _zh_iuliia(teks: str) -> str:
 
 
 # ================================================================
+# TOKENISER OPSIONAL — segmentasi ko/zh/ja (2026-12-16)
+#   kiwipiepy  : ko -> _seg_ko()    (fragmen bench ['거예요'] -> 거/이/예요)
+#   pkuseg     : zh -> _seg_zh()    (fragmen bench ['这本']   -> per kata)
+#   fugashi    : ja -> _ja_to_roman() sudah try-import di bawah
+# Aturan sama seperti uroman di atas: try-import MALAS di belakang
+# penjaga try/except — pustaka hilang / rusak / API berubah -> fungsi
+# mengembalikan None dan jalur lama jalan PERSIS seperti sediaknya.
+# Matikan eksplisit: env FRASA_TOKENISER=0.
+# ================================================================
+_KIWI = None
+_KIWI_CEK = False
+_PKUSEG = None
+_PKUSEG_CEK = False
+
+
+def _tokeniser_aktif() -> bool:
+    import os as _os
+    return _os.environ.get("FRASA_TOKENISER") != "0"
+
+
+def _kiwi():
+    """Singleton Kiwi() — None bila kiwipiepy tidak terpasang/rusak."""
+    global _KIWI, _KIWI_CEK
+    if not _KIWI_CEK:
+        _KIWI_CEK = True
+        try:
+            from kiwipiepy import Kiwi
+            _KIWI = Kiwi()
+        except Exception:
+            _KIWI = None
+    return _KIWI
+
+
+def _pkuseg_zh():
+    """Singleton pkuseg() — None bila pkuseg tidak terpasang/rusak."""
+    global _PKUSEG, _PKUSEG_CEK
+    if not _PKUSEG_CEK:
+        _PKUSEG_CEK = True
+        try:
+            import pkuseg
+            _PKUSEG = pkuseg.pkuseg()
+        except Exception:
+            _PKUSEG = None
+    return _PKUSEG
+
+
+def _seg_ko(line: str):
+    """Segmentasi Hangul via kiwipiepy -> daftar SPAN kata (awal,akhir) di teks
+    asli; None = jalur lama. Batas kata dari offset token kiwi, tapi kata
+    diromanisasi UTUH (bukan per morfem — cek gerbang 사랑해 -> saranghae).
+    Awal kata: POS kuat (kata benda/kerja/verba bantu utama); sisanya
+    (partikel/akhiran/awalan) menempel ke kata sebelumnya."""
+    if not _tokeniser_aktif():
+        return None
+    k = _kiwi()
+    if k is None:
+        return None
+    try:
+        token = [(t.start, t.end, getattr(t, "tag", "") or "")
+                 for t in k.tokenize(line)]
+    except Exception:
+        return None
+    AWAL = ("NNG", "NNP", "NP", "VV", "VA", "MA", "IC",
+            "SL", "SN", "SH", "SR", "SW", "SY")
+    hasil, span = [], None
+    for s, e, tag in token:
+        if s is None or e is None or not (0 <= s < e <= len(line)) \
+                or not line[s:e].strip():
+            if span:
+                hasil.append(span)
+                span = None
+            continue
+        if span is None or tag[:3] in AWAL or tag[:2] in ("VV", "VA"):
+            if span:
+                hasil.append(span)
+            span = (s, e)
+        else:
+            span = (span[0], e)
+    if span:
+        hasil.append(span)
+    if not hasil:
+        return None
+    # validasi: span menaik & tidak tumpang tindih -> selain itu jalur lama
+    pos = 0
+    for s, e in hasil:
+        if s < pos:
+            return None
+        pos = e
+    return hasil
+
+
+def _seg_zh(line: str):
+    """Segmentasi Tionghoa via pkuseg -> daftar token; None = jalur lama (jieba)."""
+    if not _tokeniser_aktif():
+        return None
+    p = _pkuseg_zh()
+    if p is None:
+        return None
+    try:
+        kata = [w for w in p.cut(line) if (w or "").strip()]
+    except Exception:
+        return None
+    return kata or None
+
+
+# ================================================================
 # ROMANISASI JEPANG — pipeline akurat:
 #   fugashi (bacaan per morfem, kamus Unidic) + tabel Hepburn sendiri
 #   (menangani っ / ー / ん n-m / digraph / kata kecil / batas kata)
@@ -410,7 +516,7 @@ def _hanzi_to_pinyin(line: str) -> str:
             return " ".join(lazy_pinyin(line))
         except Exception:
             return ""
-    token = jieba.lcut(line)
+    token = _seg_zh(line) or jieba.lcut(line)   # pkuseg opsional; hilang -> jieba
     keluar: list = []
     i = 0
     while i < len(token):
@@ -601,6 +707,16 @@ def _aksara_ke_roman(line: str) -> str:
     if _r.search(r"[가-힯]", line):
         try:
             from korean_romanizer.romanizer import Romanizer
+            seg = _seg_ko(line)          # tokeniser opsional (kiwipiepy);
+            if seg is not None:          # span kata; None -> jalur lama utuh
+                out, pos = "", 0
+                for s, e in seg:
+                    jeda = line[pos:s]
+                    if out and not jeda:
+                        jeda = " "        # run rekat -> pisah per kata
+                    out += jeda + Romanizer(line[s:e]).romanize()
+                    pos = e
+                return out + line[pos:]
             return Romanizer(line).romanize()
         except Exception:
             pass
