@@ -119,7 +119,7 @@
 {"kata": "爪", "frek": 113, "status": "TERVERIFIKASI"}
 {"kata": "只", "frek": 114, "status": "ada-kandidat"}
 {"kata": "向", "frek": 115, "status": "ada-kandidat"}
-{"kata": "计划", "frek": 116, "status": "ada-kandidat"}
+{"kata": "计划", "frek": 116, "status": "TERVERIFIKASI"}
 {"kata": "前", "frek": 117, "status": "TERVERIFIKASI"}
 {"kata": "成为", "frek": 118, "status": "ada-kandidat"}
 {"kata": "时间", "frek": 119, "status": "TERVERIFIKASI"}
@@ -164,7 +164,7 @@
 {"kata": "谁", "frek": 144, "status": "TERVERIFIKASI"}
 {"kata": "不会", "frek": 145, "status": "TERVERIFIKASI"}
 {"kata": "以及", "frek": 146, "status": "TERVERIFIKASI"}
-{"kata": "情况", "frek": 147, "status": "ada-kandidat"}
+{"kata": "情况", "frek": 147, "status": "TERVERIFIKASI"}
 {"kata": "真的", "frek": 148, "status": "TERVERIFIKASI"}
 {"kata": "组织", "frek": 149, "status": "ada-kandidat"}
 {"kata": "人民", "frek": 150, "status": "TERVERIFIKASI"}
@@ -260,12 +260,12 @@
 {"kata": "虽然", "frek": 238, "status": "ada-kandidat"}
 {"kata": "走", "frek": 239, "status": "TERVERIFIKASI"}
 {"kata": "中心", "frek": 240, "status": "ada-kandidat"}
-{"kata": "人们", "frek": 241, "status": "ada-kandidat"}
+{"kata": "人们", "frek": 241, "status": "TERVERIFIKASI"}
 {"kata": "今天", "frek": 242, "status": "TERVERIFIKASI"}
 {"kata": "代表", "frek": 243, "status": "ada-kandidat"}
 {"kata": "吃", "frek": 244, "status": "TERVERIFIKASI"}
 {"kata": "岁", "frek": 245, "status": "ada-kandidat"}
-{"kata": "支持", "frek": 246, "status": "ada-kandidat"}
+{"kata": "支持", "frek": 246, "status": "TERVERIFIKASI"}
 {"kata": "无", "frek": 247, "status": "ada-kandidat"}
 {"kata": "而且", "frek": 248, "status": "ada-kandidat"}
 {"kata": "话", "frek": 249, "status": "ada-kandidat"}
@@ -279,10 +279,10 @@
 {"kata": "市场", "frek": 257, "status": "TERVERIFIKASI"}
 {"kata": "最后", "frek": 258, "status": "ada-kandidat"}
 {"kata": "约", "frek": 259, "status": "kosong"}
-{"kata": "继续", "frek": 260, "status": "ada-kandidat"}
+{"kata": "继续", "frek": 260, "status": "TERVERIFIKASI"}
 {"kata": "者", "frek": 261, "status": "kosong"}
 {"kata": "东西", "frek": 262, "status": "TERVERIFIKASI"}
-{"kata": "之后", "frek": 263, "status": "kosong"}
+{"kata": "之后", "frek": 263, "status": "TERVERIFIKASI"}
 {"kata": "内容", "frek": 264, "status": "ada-kandidat"}
 {"kata": "对于", "frek": 265, "status": "kosong"}
 {"kata": "开", "frek": 266, "status": "ada-kandidat"}
@@ -297,7 +297,7 @@
 {"kata": "学校", "frek": 275, "status": "TERVERIFIKASI"}
 {"kata": "方式", "frek": 276, "status": "TERVERIFIKASI"}
 {"kata": "朋友", "frek": 277, "status": "TERVERIFIKASI"}
-{"kata": "目前", "frek": 278, "status": "ada-kandidat"}
+{"kata": "目前", "frek": 278, "status": "TERVERIFIKASI"}
 {"kata": "站", "frek": 279, "status": "TERVERIFIKASI"}
 {"kata": "表示", "frek": 280, "status": "ada-kandidat"}
 {"kata": "资料", "frek": 281, "status": "ada-kandidat"}
@@ -330,12 +330,12 @@
 {"kata": "参加", "frek": 308, "status": "ada-kandidat"}
 {"kata": "当时", "frek": 309, "status": "ada-kandidat"}
 {"kata": "过去", "frek": 310, "status": "TERVERIFIKASI"}
-{"kata": "那些", "frek": 311, "status": "kosong"}
+{"kata": "那些", "frek": 311, "status": "TERVERIFIKASI"}
 {"kata": "产品", "frek": 312, "status": "ada-kandidat"}
 {"kata": "会议", "frek": 313, "status": "ada-kandidat"}
 {"kata": "单位", "frek": 314, "status": "ada-kandidat"}
 {"kata": "即", "frek": 315, "status": "ada-kandidat"}
-{"kata": "完全", "frek": 316, "status": "ada-kandidat"}
+{"kata": "完全", "frek": 316, "status": "TERVERIFIKASI"}
 {"kata": "建立", "frek": 317, "status": "ada-kandidat"}
 {"kata": "得到", "frek": 318, "status": "ada-kandidat"}
 {"kata": "有关", "frek": 319, "status": "ada-kandidat"}
@@ -347,7 +347,7 @@
 {"kata": "委员会", "frek": 325, "status": "ada-kandidat"}
 {"kata": "总", "frek": 326, "status": "kosong"}
 {"kata": "然后", "frek": 327, "status": "kosong"}
-{"kata": "选择", "frek": 328, "status": "ada-kandidat"}
+{"kata": "选择", "frek": 328, "status": "TERVERIFIKASI"}
 {"kata": "那个", "frek": 329, "status": "TERVERIFIKASI"}
 {"kata": "一切", "frek": 330, "status": "TERVERIFIKASI"}
 {"kata": "一次", "frek": 331, "status": "ada-kandidat"}
@@ -359,7 +359,7 @@
 {"kata": "管理", "frek": 337, "status": "ada-kandidat"}
 {"kata": "能够", "frek": 338, "status": "TERVERIFIKASI"}
 {"kata": "记者", "frek": 339, "status": "ada-kandidat"}
-{"kata": "进入", "frek": 340, "status": "ada-kandidat"}
+{"kata": "进入", "frek": 340, "status": "TERVERIFIKASI"}
 {"kata": "领导", "frek": 341, "status": "ada-kandidat"}
 {"kata": "上海", "frek": 342, "status": "ada-kandidat"}
 {"kata": "个人", "frek": 343, "status": "ada-kandidat"}
@@ -419,7 +419,7 @@
 {"kata": "英国", "frek": 397, "status": "TERVERIFIKASI"}
 {"kata": "各", "frek": 398, "status": "ada-kandidat"}
 {"kata": "市", "frek": 399, "status": "ada-kandidat"}
-{"kata": "接受", "frek": 400, "status": "ada-kandidat"}
+{"kata": "接受", "frek": 400, "status": "TERVERIFIKASI"}
 {"kata": "改变", "frek": 401, "status": "TERVERIFIKASI"}
 {"kata": "政策", "frek": 402, "status": "ada-kandidat"}
 {"kata": "方法", "frek": 403, "status": "TERVERIFIKASI"}
@@ -435,7 +435,7 @@
 {"kata": "合作", "frek": 413, "status": "ada-kandidat"}
 {"kata": "故事", "frek": 414, "status": "TERVERIFIKASI"}
 {"kata": "方面", "frek": 415, "status": "ada-kandidat"}
-{"kata": "有些", "frek": 416, "status": "ada-kandidat"}
+{"kata": "有些", "frek": 416, "status": "TERVERIFIKASI"}
 {"kata": "未", "frek": 417, "status": "ada-kandidat"}
 {"kata": "次", "frek": 418, "status": "TERVERIFIKASI"}
 {"kata": "省", "frek": 419, "status": "TERVERIFIKASI"}
@@ -453,14 +453,14 @@
 {"kata": "女人", "frek": 431, "status": "TERVERIFIKASI"}
 {"kata": "小时", "frek": 432, "status": "TERVERIFIKASI"}
 {"kata": "成立", "frek": 433, "status": "ada-kandidat"}
-{"kata": "是否", "frek": 434, "status": "ada-kandidat"}
+{"kata": "是否", "frek": 434, "status": "TERVERIFIKASI"}
 {"kata": "科学", "frek": 435, "status": "TERVERIFIKASI"}
 {"kata": "经", "frek": 436, "status": "kosong"}
-{"kata": "规定", "frek": 437, "status": "ada-kandidat"}
-{"kata": "举行", "frek": 438, "status": "kosong"}
+{"kata": "规定", "frek": 437, "status": "TERVERIFIKASI"}
+{"kata": "举行", "frek": 438, "status": "TERVERIFIKASI"}
 {"kata": "了解", "frek": 439, "status": "ada-kandidat"}
 {"kata": "副", "frek": 440, "status": "ada-kandidat"}
-{"kata": "处理", "frek": 441, "status": "ada-kandidat"}
+{"kata": "处理", "frek": 441, "status": "TERVERIFIKASI"}
 {"kata": "多少", "frek": 442, "status": "TERVERIFIKASI"}
 {"kata": "感觉", "frek": 443, "status": "ada-kandidat"}
 {"kata": "拥有", "frek": 444, "status": "ada-kandidat"}
@@ -527,7 +527,7 @@
 {"kata": "实现", "frek": 505, "status": "ada-kandidat"}
 {"kata": "怎样", "frek": 506, "status": "TERVERIFIKASI"}
 {"kata": "据", "frek": 507, "status": "ada-kandidat"}
-{"kata": "控制", "frek": 508, "status": "ada-kandidat"}
+{"kata": "控制", "frek": 508, "status": "TERVERIFIKASI"}
 {"kata": "根本", "frek": 509, "status": "ada-kandidat"}
 {"kata": "男人", "frek": 510, "status": "TERVERIFIKASI"}
 {"kata": "结束", "frek": 511, "status": "ada-kandidat"}
@@ -543,7 +543,7 @@
 {"kata": "才能", "frek": 521, "status": "ada-kandidat"}
 {"kata": "整个", "frek": 522, "status": "kosong"}
 {"kata": "来自", "frek": 523, "status": "TERVERIFIKASI"}
-{"kata": "经过", "frek": 524, "status": "ada-kandidat"}
+{"kata": "经过", "frek": 524, "status": "TERVERIFIKASI"}
 {"kata": "群众", "frek": 525, "status": "kosong"}
 {"kata": "选举", "frek": 526, "status": "ada-kandidat"}
 {"kata": "以下", "frek": 527, "status": "ada-kandidat"}
@@ -598,7 +598,7 @@
 {"kata": "指", "frek": 577, "status": "ada-kandidat"}
 {"kata": "是不是", "frek": 578, "status": "ada-kandidat"}
 {"kata": "显示", "frek": 579, "status": "ada-kandidat"}
-{"kata": "经验", "frek": 580, "status": "ada-kandidat"}
+{"kata": "经验", "frek": 580, "status": "TERVERIFIKASI"}
 {"kata": "语言", "frek": 581, "status": "TERVERIFIKASI"}
 {"kata": "专家", "frek": 582, "status": "ada-kandidat"}
 {"kata": "价格", "frek": 583, "status": "ada-kandidat"}
@@ -615,7 +615,7 @@
 {"kata": "法", "frek": 594, "status": "ada-kandidat"}
 {"kata": "说明", "frek": 595, "status": "ada-kandidat"}
 {"kata": "这次", "frek": 596, "status": "kosong"}
-{"kata": "部门", "frek": 597, "status": "ada-kandidat"}
+{"kata": "部门", "frek": 597, "status": "TERVERIFIKASI"}
 {"kata": "全", "frek": 598, "status": "ada-kandidat"}
 {"kata": "变", "frek": 599, "status": "ada-kandidat"}
 {"kata": "可是", "frek": 600, "status": "ada-kandidat"}
@@ -632,7 +632,7 @@
 {"kata": "别人", "frek": 611, "status": "kosong"}
 {"kata": "后来", "frek": 612, "status": "kosong"}
 {"kata": "女性", "frek": 613, "status": "TERVERIFIKASI"}
-{"kata": "意见", "frek": 614, "status": "ada-kandidat"}
+{"kata": "意见", "frek": 614, "status": "TERVERIFIKASI"}
 {"kata": "执行", "frek": 615, "status": "ada-kandidat"}
 {"kata": "最高", "frek": 616, "status": "TERVERIFIKASI"}
 {"kata": "机关", "frek": 617, "status": "ada-kandidat"}
@@ -640,7 +640,7 @@
 {"kata": "生", "frek": 619, "status": "ada-kandidat"}
 {"kata": "用户", "frek": 620, "status": "ada-kandidat"}
 {"kata": "确定", "frek": 621, "status": "TERVERIFIKASI"}
-{"kata": "解释", "frek": 622, "status": "ada-kandidat"}
+{"kata": "解释", "frek": 622, "status": "TERVERIFIKASI"}
 {"kata": "中央", "frek": 623, "status": "TERVERIFIKASI"}
 {"kata": "以前", "frek": 624, "status": "ada-kandidat"}
 {"kata": "俄罗斯", "frek": 625, "status": "kosong"}
@@ -651,7 +651,7 @@
 {"kata": "工程", "frek": 630, "status": "ada-kandidat"}
 {"kata": "父亲", "frek": 631, "status": "TERVERIFIKASI"}
 {"kata": "理论", "frek": 632, "status": "ada-kandidat"}
-{"kata": "简单", "frek": 633, "status": "ada-kandidat"}
+{"kata": "简单", "frek": 633, "status": "TERVERIFIKASI"}
 {"kata": "结构", "frek": 634, "status": "ada-kandidat"}
 {"kata": "综合", "frek": 635, "status": "kosong"}
 {"kata": "老师", "frek": 636, "status": "TERVERIFIKASI"}
@@ -659,8 +659,8 @@
 {"kata": "证明", "frek": 638, "status": "ada-kandidat"}
 {"kata": "采用", "frek": 639, "status": "ada-kandidat"}
 {"kata": "一位", "frek": 640, "status": "kosong"}
-{"kata": "不到", "frek": 641, "status": "ada-kandidat"}
-{"kata": "儿子", "frek": 642, "status": "kosong"}
+{"kata": "不到", "frek": 641, "status": "TERVERIFIKASI"}
+{"kata": "儿子", "frek": 642, "status": "TERVERIFIKASI"}
 {"kata": "全部", "frek": 643, "status": "TERVERIFIKASI"}
 {"kata": "公开", "frek": 644, "status": "ada-kandidat"}
 {"kata": "发表", "frek": 645, "status": "ada-kandidat"}
@@ -675,7 +675,7 @@
 {"kata": "介绍", "frek": 654, "status": "ada-kandidat"}
 {"kata": "以为", "frek": 655, "status": "ada-kandidat"}
 {"kata": "功能", "frek": 656, "status": "ada-kandidat"}
-{"kata": "坚持", "frek": 657, "status": "ada-kandidat"}
+{"kata": "坚持", "frek": 657, "status": "TERVERIFIKASI"}
 {"kata": "学院", "frek": 658, "status": "ada-kandidat"}
 {"kata": "意思", "frek": 659, "status": "ada-kandidat"}
 {"kata": "找到", "frek": 660, "status": "ada-kandidat"}
@@ -713,10 +713,10 @@
 {"kata": "永远", "frek": 692, "status": "ada-kandidat"}
 {"kata": "消息", "frek": 693, "status": "ada-kandidat"}
 {"kata": "然而", "frek": 694, "status": "ada-kandidat"}
-{"kata": "电视", "frek": 695, "status": "ada-kandidat"}
+{"kata": "电视", "frek": 695, "status": "TERVERIFIKASI"}
 {"kata": "看看", "frek": 696, "status": "ada-kandidat"}
 {"kata": "精神", "frek": 697, "status": "ada-kandidat"}
-{"kata": "考虑", "frek": 698, "status": "ada-kandidat"}
+{"kata": "考虑", "frek": 698, "status": "TERVERIFIKASI"}
 {"kata": "重点", "frek": 699, "status": "ada-kandidat"}
 {"kata": "位于", "frek": 700, "status": "TERVERIFIKASI"}
 {"kata": "免费", "frek": 701, "status": "kosong"}
@@ -740,7 +740,7 @@
 {"kata": "美元", "frek": 719, "status": "TERVERIFIKASI"}
 {"kata": "设备", "frek": 720, "status": "ada-kandidat"}
 {"kata": "足球", "frek": 721, "status": "TERVERIFIKASI"}
-{"kata": "里面", "frek": 722, "status": "ada-kandidat"}
+{"kata": "里面", "frek": 722, "status": "TERVERIFIKASI"}
 {"kata": "领域", "frek": 723, "status": "ada-kandidat"}
 {"kata": "产业", "frek": 724, "status": "ada-kandidat"}
 {"kata": "亿", "frek": 725, "status": "kosong"}
@@ -788,7 +788,7 @@
 {"kata": "明显", "frek": 767, "status": "kosong"}
 {"kata": "现场", "frek": 768, "status": "kosong"}
 {"kata": "现象", "frek": 769, "status": "ada-kandidat"}
-{"kata": "目的", "frek": 770, "status": "ada-kandidat"}
+{"kata": "目的", "frek": 770, "status": "TERVERIFIKASI"}
 {"kata": "确实", "frek": 771, "status": "kosong"}
 {"kata": "稳定", "frek": 772, "status": "ada-kandidat"}
 {"kata": "系", "frek": 773, "status": "TERVERIFIKASI"}
@@ -841,7 +841,7 @@
 {"kata": "有没有", "frek": 820, "status": "TERVERIFIKASI"}
 {"kata": "来源", "frek": 821, "status": "TERVERIFIKASI"}
 {"kata": "现代", "frek": 822, "status": "kosong"}
-{"kata": "理解", "frek": 823, "status": "ada-kandidat"}
+{"kata": "理解", "frek": 823, "status": "TERVERIFIKASI"}
 {"kata": "知识", "frek": 824, "status": "ada-kandidat"}
 {"kata": "行业", "frek": 825, "status": "ada-kandidat"}
 {"kata": "谈", "frek": 826, "status": "ada-kandidat"}
@@ -876,7 +876,7 @@
 {"kata": "至少", "frek": 855, "status": "TERVERIFIKASI"}
 {"kata": "规模", "frek": 856, "status": "ada-kandidat"}
 {"kata": "进一步", "frek": 857, "status": "kosong"}
-{"kata": "错误", "frek": 858, "status": "ada-kandidat"}
+{"kata": "错误", "frek": 858, "status": "TERVERIFIKASI"}
 {"kata": "黑", "frek": 859, "status": "TERVERIFIKASI"}
 {"kata": "交易", "frek": 860, "status": "ada-kandidat"}
 {"kata": "仍然", "frek": 861, "status": "ada-kandidat"}
@@ -894,11 +894,11 @@
 {"kata": "积极", "frek": 873, "status": "kosong"}
 {"kata": "经常", "frek": 874, "status": "TERVERIFIKASI"}
 {"kata": "经营", "frek": 875, "status": "ada-kandidat"}
-{"kata": "绝对", "frek": 876, "status": "kosong"}
+{"kata": "绝对", "frek": 876, "status": "TERVERIFIKASI"}
 {"kata": "花", "frek": 877, "status": "TERVERIFIKASI"}
 {"kata": "苏联", "frek": 878, "status": "kosong"}
 {"kata": "谢谢", "frek": 879, "status": "TERVERIFIKASI"}
-{"kata": "身体", "frek": 880, "status": "ada-kandidat"}
+{"kata": "身体", "frek": 880, "status": "TERVERIFIKASI"}
 {"kata": "那样", "frek": 881, "status": "kosong"}
 {"kata": "部", "frek": 882, "status": "TERVERIFIKASI"}
 {"kata": "采取", "frek": 883, "status": "ada-kandidat"}
@@ -909,7 +909,7 @@
 {"kata": "体育", "frek": 888, "status": "ada-kandidat"}
 {"kata": "农村", "frek": 889, "status": "ada-kandidat"}
 {"kata": "分享", "frek": 890, "status": "ada-kandidat"}
-{"kata": "到底", "frek": 891, "status": "ada-kandidat"}
+{"kata": "到底", "frek": 891, "status": "TERVERIFIKASI"}
 {"kata": "同意", "frek": 892, "status": "TERVERIFIKASI"}
 {"kata": "和平", "frek": 893, "status": "TERVERIFIKASI"}
 {"kata": "好像", "frek": 894, "status": "ada-kandidat"}
@@ -927,7 +927,7 @@
 {"kata": "公布", "frek": 906, "status": "ada-kandidat"}
 {"kata": "关", "frek": 907, "status": "ada-kandidat"}
 {"kata": "创新", "frek": 908, "status": "kosong"}
-{"kata": "创造", "frek": 909, "status": "ada-kandidat"}
+{"kata": "创造", "frek": 909, "status": "TERVERIFIKASI"}
 {"kata": "协议", "frek": 910, "status": "ada-kandidat"}
 {"kata": "即使", "frek": 911, "status": "ada-kandidat"}
 {"kata": "在于", "frek": 912, "status": "ada-kandidat"}
@@ -952,10 +952,10 @@
 {"kata": "利益", "frek": 931, "status": "ada-kandidat"}
 {"kata": "制作", "frek": 932, "status": "ada-kandidat"}
 {"kata": "加拿大", "frek": 933, "status": "TERVERIFIKASI"}
-{"kata": "压力", "frek": 934, "status": "ada-kandidat"}
+{"kata": "压力", "frek": 934, "status": "TERVERIFIKASI"}
 {"kata": "宪法", "frek": 935, "status": "ada-kandidat"}
 {"kata": "方向", "frek": 936, "status": "TERVERIFIKASI"}
-{"kata": "有点", "frek": 937, "status": "ada-kandidat"}
+{"kata": "有点", "frek": 937, "status": "TERVERIFIKASI"}
 {"kata": "电脑", "frek": 938, "status": "TERVERIFIKASI"}
 {"kata": "破坏", "frek": 939, "status": "ada-kandidat"}
 {"kata": "突然", "frek": 940, "status": "TERVERIFIKASI"}
@@ -975,7 +975,7 @@
 {"kata": "作者", "frek": 954, "status": "ada-kandidat"}
 {"kata": "刚", "frek": 955, "status": "ada-kandidat"}
 {"kata": "制造", "frek": 956, "status": "ada-kandidat"}
-{"kata": "医疗", "frek": 957, "status": "kosong"}
+{"kata": "医疗", "frek": 957, "status": "TERVERIFIKASI"}
 {"kata": "原则", "frek": 958, "status": "ada-kandidat"}
 {"kata": "同志", "frek": 959, "status": "TERVERIFIKASI"}
 {"kata": "团体", "frek": 960, "status": "ada-kandidat"}
@@ -1038,7 +1038,7 @@
 {"kata": "设", "frek": 1017, "status": "kosong"}
 {"kata": "调整", "frek": 1018, "status": "ada-kandidat"}
 {"kata": "购买", "frek": 1019, "status": "ada-kandidat"}
-{"kata": "身上", "frek": 1020, "status": "ada-kandidat"}
+{"kata": "身上", "frek": 1020, "status": "TERVERIFIKASI"}
 {"kata": "需求", "frek": 1021, "status": "ada-kandidat"}
 {"kata": "首先", "frek": 1022, "status": "ada-kandidat"}
 {"kata": "几", "frek": 1023, "status": "kosong"}
@@ -1079,7 +1079,7 @@
 {"kata": "文件", "frek": 1058, "status": "ada-kandidat"}
 {"kata": "明天", "frek": 1059, "status": "TERVERIFIKASI"}
 {"kata": "群", "frek": 1060, "status": "ada-kandidat"}
-{"kata": "评论", "frek": 1061, "status": "ada-kandidat"}
+{"kata": "评论", "frek": 1061, "status": "TERVERIFIKASI"}
 {"kata": "软件", "frek": 1062, "status": "TERVERIFIKASI"}
 {"kata": "通常", "frek": 1063, "status": "TERVERIFIKASI"}
 {"kata": "逼", "frek": 1064, "status": "ada-kandidat"}
@@ -1112,7 +1112,7 @@
 {"kata": "英语", "frek": 1091, "status": "TERVERIFIKASI"}
 {"kata": "获", "frek": 1092, "status": "TERVERIFIKASI"}
 {"kata": "角色", "frek": 1093, "status": "ada-kandidat"}
-{"kata": "记得", "frek": 1094, "status": "ada-kandidat"}
+{"kata": "记得", "frek": 1094, "status": "TERVERIFIKASI"}
 {"kata": "越来越", "frek": 1095, "status": "kosong"}
 {"kata": "过来", "frek": 1096, "status": "kosong"}
 {"kata": "重大", "frek": 1097, "status": "ada-kandidat"}
@@ -1136,7 +1136,7 @@
 {"kata": "维护", "frek": 1115, "status": "ada-kandidat"}
 {"kata": "论坛", "frek": 1116, "status": "ada-kandidat"}
 {"kata": "道路", "frek": 1117, "status": "TERVERIFIKASI"}
-{"kata": "停止", "frek": 1118, "status": "ada-kandidat"}
+{"kata": "停止", "frek": 1118, "status": "TERVERIFIKASI"}
 {"kata": "先进", "frek": 1119, "status": "kosong"}
 {"kata": "公共", "frek": 1120, "status": "ada-kandidat"}
 {"kata": "共产党", "frek": 1121, "status": "kosong"}
@@ -1152,7 +1152,7 @@
 {"kata": "广东", "frek": 1131, "status": "kosong"}
 {"kata": "影片", "frek": 1132, "status": "ada-kandidat"}
 {"kata": "懂", "frek": 1133, "status": "ada-kandidat"}
-{"kata": "成绩", "frek": 1134, "status": "ada-kandidat"}
+{"kata": "成绩", "frek": 1134, "status": "TERVERIFIKASI"}
 {"kata": "批评", "frek": 1135, "status": "ada-kandidat"}
 {"kata": "担任", "frek": 1136, "status": "ada-kandidat"}
 {"kata": "按照", "frek": 1137, "status": "ada-kandidat"}
@@ -1225,7 +1225,7 @@
 {"kata": "推荐", "frek": 1205, "status": "ada-kandidat"}
 {"kata": "样子", "frek": 1206, "status": "ada-kandidat"}
 {"kata": "漂亮", "frek": 1207, "status": "ada-kandidat"}
-{"kata": "相对", "frek": 1208, "status": "kosong"}
+{"kata": "相对", "frek": 1208, "status": "TERVERIFIKASI"}
 {"kata": "离", "frek": 1209, "status": "kosong"}
 {"kata": "秘密", "frek": 1210, "status": "TERVERIFIKASI"}
 {"kata": "程序", "frek": 1211, "status": "ada-kandidat"}
@@ -1236,7 +1236,7 @@
 {"kata": "下午", "frek": 1216, "status": "ada-kandidat"}
 {"kata": "下去", "frek": 1217, "status": "ada-kandidat"}
 {"kata": "不可", "frek": 1218, "status": "ada-kandidat"}
-{"kata": "不够", "frek": 1219, "status": "kosong"}
+{"kata": "不够", "frek": 1219, "status": "TERVERIFIKASI"}
 {"kata": "习惯", "frek": 1220, "status": "TERVERIFIKASI"}
 {"kata": "书记", "frek": 1221, "status": "TERVERIFIKASI"}
 {"kata": "亚", "frek": 1222, "status": "kosong"}
@@ -1274,9 +1274,9 @@
 {"kata": "喝", "frek": 1254, "status": "TERVERIFIKASI"}
 {"kata": "复杂", "frek": 1255, "status": "kosong"}
 {"kata": "女子", "frek": 1256, "status": "ada-kandidat"}
-{"kata": "对方", "frek": 1257, "status": "kosong"}
+{"kata": "对方", "frek": 1257, "status": "TERVERIFIKASI"}
 {"kata": "少数", "frek": 1258, "status": "kosong"}
-{"kata": "打开", "frek": 1259, "status": "ada-kandidat"}
+{"kata": "打开", "frek": 1259, "status": "TERVERIFIKASI"}
 {"kata": "指导", "frek": 1260, "status": "ada-kandidat"}
 {"kata": "明确", "frek": 1261, "status": "kosong"}
 {"kata": "来到", "frek": 1262, "status": "TERVERIFIKASI"}
@@ -1290,7 +1290,7 @@
 {"kata": "苹果", "frek": 1270, "status": "ada-kandidat"}
 {"kata": "著", "frek": 1271, "status": "TERVERIFIKASI"}
 {"kata": "表演", "frek": 1272, "status": "ada-kandidat"}
-{"kata": "计算", "frek": 1273, "status": "ada-kandidat"}
+{"kata": "计算", "frek": 1273, "status": "TERVERIFIKASI"}
 {"kata": "货币", "frek": 1274, "status": "ada-kandidat"}
 {"kata": "赢", "frek": 1275, "status": "ada-kandidat"}
 {"kata": "邀请", "frek": 1276, "status": "ada-kandidat"}
@@ -1303,7 +1303,7 @@
 {"kata": "值", "frek": 1283, "status": "ada-kandidat"}
 {"kata": "单", "frek": 1284, "status": "kosong"}
 {"kata": "南京", "frek": 1285, "status": "ada-kandidat"}
-{"kata": "否则", "frek": 1286, "status": "kosong"}
+{"kata": "否则", "frek": 1286, "status": "TERVERIFIKASI"}
 {"kata": "周", "frek": 1287, "status": "ada-kandidat"}
 {"kata": "基金", "frek": 1288, "status": "ada-kandidat"}
 {"kata": "学者", "frek": 1289, "status": "ada-kandidat"}
@@ -1324,7 +1324,7 @@
 {"kata": "移民", "frek": 1304, "status": "ada-kandidat"}
 {"kata": "类型", "frek": 1305, "status": "TERVERIFIKASI"}
 {"kata": "语", "frek": 1306, "status": "kosong"}
-{"kata": "进步", "frek": 1307, "status": "ada-kandidat"}
+{"kata": "进步", "frek": 1307, "status": "TERVERIFIKASI"}
 {"kata": "连续", "frek": 1308, "status": "ada-kandidat"}
 {"kata": "遭", "frek": 1309, "status": "kosong"}
 {"kata": "鼓励", "frek": 1310, "status": "ada-kandidat"}
@@ -1358,10 +1358,10 @@
 {"kata": "看着", "frek": 1338, "status": "TERVERIFIKASI"}
 {"kata": "科", "frek": 1339, "status": "TERVERIFIKASI"}
 {"kata": "等等", "frek": 1340, "status": "TERVERIFIKASI"}
-{"kata": "纽约", "frek": 1341, "status": "kosong"}
+{"kata": "纽约", "frek": 1341, "status": "TERVERIFIKASI"}
 {"kata": "美丽", "frek": 1342, "status": "kosong"}
 {"kata": "老婆", "frek": 1343, "status": "TERVERIFIKASI"}
-{"kata": "老板", "frek": 1344, "status": "ada-kandidat"}
+{"kata": "老板", "frek": 1344, "status": "TERVERIFIKASI"}
 {"kata": "英文", "frek": 1345, "status": "TERVERIFIKASI"}
 {"kata": "警方", "frek": 1346, "status": "ada-kandidat"}
 {"kata": "访问", "frek": 1347, "status": "ada-kandidat"}
@@ -1369,7 +1369,7 @@
 {"kata": "贡献", "frek": 1349, "status": "ada-kandidat"}
 {"kata": "财产", "frek": 1350, "status": "ada-kandidat"}
 {"kata": "距离", "frek": 1351, "status": "ada-kandidat"}
-{"kata": "那种", "frek": 1352, "status": "kosong"}
+{"kata": "那种", "frek": 1352, "status": "TERVERIFIKASI"}
 {"kata": "重视", "frek": 1353, "status": "ada-kandidat"}
 {"kata": "页", "frek": 1354, "status": "TERVERIFIKASI"}
 {"kata": "食品", "frek": 1355, "status": "ada-kandidat"}
@@ -1410,7 +1410,7 @@
 {"kata": "化", "frek": 1390, "status": "kosong"}
 {"kata": "官", "frek": 1391, "status": "ada-kandidat"}
 {"kata": "尔", "frek": 1392, "status": "kosong"}
-{"kata": "开心", "frek": 1393, "status": "kosong"}
+{"kata": "开心", "frek": 1393, "status": "TERVERIFIKASI"}
 {"kata": "救", "frek": 1394, "status": "ada-kandidat"}
 {"kata": "更好", "frek": 1395, "status": "ada-kandidat"}
 {"kata": "最新", "frek": 1396, "status": "ada-kandidat"}
@@ -1450,7 +1450,7 @@
 {"kata": "块", "frek": 1430, "status": "ada-kandidat"}
 {"kata": "境内", "frek": 1431, "status": "kosong"}
 {"kata": "大部分", "frek": 1432, "status": "ada-kandidat"}
-{"kata": "学会", "frek": 1433, "status": "ada-kandidat"}
+{"kata": "学会", "frek": 1433, "status": "TERVERIFIKASI"}
 {"kata": "当年", "frek": 1434, "status": "kosong"}
 {"kata": "怕", "frek": 1435, "status": "TERVERIFIKASI"}
 {"kata": "文字", "frek": 1436, "status": "ada-kandidat"}
@@ -1473,7 +1473,7 @@
 {"kata": "驻", "frek": 1453, "status": "kosong"}
 {"kata": "之中", "frek": 1454, "status": "ada-kandidat"}
 {"kata": "产", "frek": 1455, "status": "kosong"}
-{"kata": "修改", "frek": 1456, "status": "ada-kandidat"}
+{"kata": "修改", "frek": 1456, "status": "TERVERIFIKASI"}
 {"kata": "培训", "frek": 1457, "status": "ada-kandidat"}
 {"kata": "如今", "frek": 1458, "status": "ada-kandidat"}
 {"kata": "山东", "frek": 1459, "status": "kosong"}
@@ -1485,24 +1485,24 @@
 {"kata": "新加坡", "frek": 1465, "status": "TERVERIFIKASI"}
 {"kata": "机制", "frek": 1466, "status": "kosong"}
 {"kata": "机器", "frek": 1467, "status": "ada-kandidat"}
-{"kata": "爆发", "frek": 1468, "status": "ada-kandidat"}
+{"kata": "爆发", "frek": 1468, "status": "TERVERIFIKASI"}
 {"kata": "留下", "frek": 1469, "status": "ada-kandidat"}
 {"kata": "社会主义", "frek": 1470, "status": "kosong"}
 {"kata": "竞争", "frek": 1471, "status": "ada-kandidat"}
 {"kata": "第一个", "frek": 1472, "status": "kosong"}
 {"kata": "紧张", "frek": 1473, "status": "ada-kandidat"}
 {"kata": "纪念", "frek": 1474, "status": "ada-kandidat"}
-{"kata": "自身", "frek": 1475, "status": "ada-kandidat"}
+{"kata": "自身", "frek": 1475, "status": "TERVERIFIKASI"}
 {"kata": "论", "frek": 1476, "status": "ada-kandidat"}
 {"kata": "超", "frek": 1477, "status": "ada-kandidat"}
 {"kata": "运行", "frek": 1478, "status": "ada-kandidat"}
 {"kata": "陈", "frek": 1479, "status": "kosong"}
-{"kata": "集中", "frek": 1480, "status": "ada-kandidat"}
+{"kata": "集中", "frek": 1480, "status": "TERVERIFIKASI"}
 {"kata": "面前", "frek": 1481, "status": "ada-kandidat"}
 {"kata": "风", "frek": 1482, "status": "TERVERIFIKASI"}
 {"kata": "食物", "frek": 1483, "status": "TERVERIFIKASI"}
 {"kata": "不知", "frek": 1484, "status": "TERVERIFIKASI"}
-{"kata": "不足", "frek": 1485, "status": "ada-kandidat"}
+{"kata": "不足", "frek": 1485, "status": "TERVERIFIKASI"}
 {"kata": "东京", "frek": 1486, "status": "TERVERIFIKASI"}
 {"kata": "东北", "frek": 1487, "status": "ada-kandidat"}
 {"kata": "事务", "frek": 1488, "status": "kosong"}
@@ -1518,7 +1518,7 @@
 {"kata": "处于", "frek": 1498, "status": "ada-kandidat"}
 {"kata": "娱乐", "frek": 1499, "status": "ada-kandidat"}
 {"kata": "实验", "frek": 1500, "status": "ada-kandidat"}
-{"kata": "家人", "frek": 1501, "status": "ada-kandidat"}
+{"kata": "家人", "frek": 1501, "status": "TERVERIFIKASI"}
 {"kata": "展开", "frek": 1502, "status": "ada-kandidat"}
 {"kata": "形象", "frek": 1503, "status": "ada-kandidat"}
 {"kata": "战", "frek": 1504, "status": "ada-kandidat"}
@@ -1545,15 +1545,15 @@
 {"kata": "贴", "frek": 1525, "status": "kosong"}
 {"kata": "这件", "frek": 1526, "status": "kosong"}
 {"kata": "非洲", "frek": 1527, "status": "TERVERIFIKASI"}
-{"kata": "上面", "frek": 1528, "status": "ada-kandidat"}
+{"kata": "上面", "frek": 1528, "status": "TERVERIFIKASI"}
 {"kata": "两年", "frek": 1529, "status": "kosong"}
 {"kata": "发动", "frek": 1530, "status": "ada-kandidat"}
 {"kata": "口", "frek": 1531, "status": "TERVERIFIKASI"}
 {"kata": "合", "frek": 1532, "status": "ada-kandidat"}
-{"kata": "同学", "frek": 1533, "status": "kosong"}
+{"kata": "同学", "frek": 1533, "status": "TERVERIFIKASI"}
 {"kata": "团结", "frek": 1534, "status": "ada-kandidat"}
 {"kata": "天津", "frek": 1535, "status": "ada-kandidat"}
-{"kata": "好好", "frek": 1536, "status": "ada-kandidat"}
+{"kata": "好好", "frek": 1536, "status": "TERVERIFIKASI"}
 {"kata": "安", "frek": 1537, "status": "kosong"}
 {"kata": "实际上", "frek": 1538, "status": "kosong"}
 {"kata": "客户", "frek": 1539, "status": "ada-kandidat"}
@@ -1584,7 +1584,7 @@
 {"kata": "听说", "frek": 1564, "status": "TERVERIFIKASI"}
 {"kata": "培养", "frek": 1565, "status": "ada-kandidat"}
 {"kata": "天下", "frek": 1566, "status": "ada-kandidat"}
-{"kata": "完美", "frek": 1567, "status": "ada-kandidat"}
+{"kata": "完美", "frek": 1567, "status": "TERVERIFIKASI"}
 {"kata": "并非", "frek": 1568, "status": "kosong"}
 {"kata": "心里", "frek": 1569, "status": "kosong"}
 {"kata": "怀疑", "frek": 1570, "status": "ada-kandidat"}
@@ -1634,7 +1634,7 @@
 {"kata": "众多", "frek": 1614, "status": "kosong"}
 {"kata": "依然", "frek": 1615, "status": "ada-kandidat"}
 {"kata": "倍", "frek": 1616, "status": "ada-kandidat"}
-{"kata": "公平", "frek": 1617, "status": "ada-kandidat"}
+{"kata": "公平", "frek": 1617, "status": "TERVERIFIKASI"}
 {"kata": "包含", "frek": 1618, "status": "ada-kandidat"}
 {"kata": "卫生", "frek": 1619, "status": "ada-kandidat"}
 {"kata": "国王", "frek": 1620, "status": "ada-kandidat"}
@@ -1744,7 +1744,7 @@
 {"kata": "家族", "frek": 1724, "status": "TERVERIFIKASI"}
 {"kata": "就算", "frek": 1725, "status": "ada-kandidat"}
 {"kata": "市长", "frek": 1726, "status": "TERVERIFIKASI"}
-{"kata": "往往", "frek": 1727, "status": "ada-kandidat"}
+{"kata": "往往", "frek": 1727, "status": "TERVERIFIKASI"}
 {"kata": "抗议", "frek": 1728, "status": "ada-kandidat"}
 {"kata": "损失", "frek": 1729, "status": "ada-kandidat"}
 {"kata": "时刻", "frek": 1730, "status": "ada-kandidat"}
@@ -1834,7 +1834,7 @@
 {"kata": "颜色", "frek": 1814, "status": "TERVERIFIKASI"}
 {"kata": "馆", "frek": 1815, "status": "kosong"}
 {"kata": "丈夫", "frek": 1816, "status": "TERVERIFIKASI"}
-{"kata": "不行", "frek": 1817, "status": "ada-kandidat"}
+{"kata": "不行", "frek": 1817, "status": "TERVERIFIKASI"}
 {"kata": "中间", "frek": 1818, "status": "ada-kandidat"}
 {"kata": "交换", "frek": 1819, "status": "ada-kandidat"}
 {"kata": "体验", "frek": 1820, "status": "ada-kandidat"}
@@ -1889,7 +1889,7 @@
 {"kata": "房子", "frek": 1869, "status": "TERVERIFIKASI"}
 {"kata": "报纸", "frek": 1870, "status": "TERVERIFIKASI"}
 {"kata": "指挥", "frek": 1871, "status": "ada-kandidat"}
-{"kata": "方便", "frek": 1872, "status": "ada-kandidat"}
+{"kata": "方便", "frek": 1872, "status": "TERVERIFIKASI"}
 {"kata": "既然", "frek": 1873, "status": "ada-kandidat"}
 {"kata": "楼", "frek": 1874, "status": "ada-kandidat"}
 {"kata": "泰国", "frek": 1875, "status": "kosong"}
@@ -1947,7 +1947,7 @@
 {"kata": "高中", "frek": 1927, "status": "TERVERIFIKASI"}
 {"kata": "鱼", "frek": 1928, "status": "TERVERIFIKASI"}
 {"kata": "下降", "frek": 1929, "status": "ada-kandidat"}
-{"kata": "不久", "frek": 1930, "status": "ada-kandidat"}
+{"kata": "不久", "frek": 1930, "status": "TERVERIFIKASI"}
 {"kata": "东部", "frek": 1931, "status": "kosong"}
 {"kata": "两种", "frek": 1932, "status": "kosong"}
 {"kata": "乡村", "frek": 1933, "status": "ada-kandidat"}
@@ -1956,7 +1956,7 @@
 {"kata": "决议", "frek": 1936, "status": "ada-kandidat"}
 {"kata": "原本", "frek": 1937, "status": "kosong"}
 {"kata": "及时", "frek": 1938, "status": "kosong"}
-{"kata": "可怕", "frek": 1939, "status": "ada-kandidat"}
+{"kata": "可怕", "frek": 1939, "status": "TERVERIFIKASI"}
 {"kata": "合理", "frek": 1940, "status": "TERVERIFIKASI"}
 {"kata": "地址", "frek": 1941, "status": "TERVERIFIKASI"}
 {"kata": "增强", "frek": 1942, "status": "ada-kandidat"}
@@ -1974,16 +1974,16 @@
 {"kata": "所有人", "frek": 1954, "status": "ada-kandidat"}
 {"kata": "抢", "frek": 1955, "status": "ada-kandidat"}
 {"kata": "掌握", "frek": 1956, "status": "ada-kandidat"}
-{"kata": "收集", "frek": 1957, "status": "ada-kandidat"}
+{"kata": "收集", "frek": 1957, "status": "TERVERIFIKASI"}
 {"kata": "暴力", "frek": 1958, "status": "TERVERIFIKASI"}
-{"kata": "期待", "frek": 1959, "status": "ada-kandidat"}
+{"kata": "期待", "frek": 1959, "status": "TERVERIFIKASI"}
 {"kata": "物", "frek": 1960, "status": "ada-kandidat"}
 {"kata": "生存", "frek": 1961, "status": "ada-kandidat"}
 {"kata": "留", "frek": 1962, "status": "ada-kandidat"}
 {"kata": "知", "frek": 1963, "status": "ada-kandidat"}
 {"kata": "罪", "frek": 1964, "status": "TERVERIFIKASI"}
 {"kata": "股", "frek": 1965, "status": "TERVERIFIKASI"}
-{"kata": "要是", "frek": 1966, "status": "ada-kandidat"}
+{"kata": "要是", "frek": 1966, "status": "TERVERIFIKASI"}
 {"kata": "费", "frek": 1967, "status": "ada-kandidat"}
 {"kata": "赢得", "frek": 1968, "status": "ada-kandidat"}
 {"kata": "马来西亚", "frek": 1969, "status": "kosong"}
@@ -2021,13 +2021,13 @@
 {"kata": "简称", "frek": 2001, "status": "kosong"}
 {"kata": "航空", "frek": 2002, "status": "TERVERIFIKASI"}
 {"kata": "英", "frek": 2003, "status": "ada-kandidat"}
-{"kata": "讨厌", "frek": 2004, "status": "ada-kandidat"}
+{"kata": "讨厌", "frek": 2004, "status": "TERVERIFIKASI"}
 {"kata": "证券", "frek": 2005, "status": "ada-kandidat"}
 {"kata": "请求", "frek": 2006, "status": "ada-kandidat"}
 {"kata": "财政", "frek": 2007, "status": "kosong"}
 {"kata": "走向", "frek": 2008, "status": "ada-kandidat"}
 {"kata": "达成", "frek": 2009, "status": "ada-kandidat"}
-{"kata": "进来", "frek": 2010, "status": "kosong"}
+{"kata": "进来", "frek": 2010, "status": "TERVERIFIKASI"}
 {"kata": "追求", "frek": 2011, "status": "ada-kandidat"}
 {"kata": "逻辑", "frek": 2012, "status": "TERVERIFIKASI"}
 {"kata": "集体", "frek": 2013, "status": "kosong"}
@@ -2043,7 +2043,7 @@
 {"kata": "党员", "frek": 2023, "status": "kosong"}
 {"kata": "具备", "frek": 2024, "status": "kosong"}
 {"kata": "厅", "frek": 2025, "status": "kosong"}
-{"kata": "厉害", "frek": 2026, "status": "kosong"}
+{"kata": "厉害", "frek": 2026, "status": "TERVERIFIKASI"}
 {"kata": "司机", "frek": 2027, "status": "TERVERIFIKASI"}
 {"kata": "周围", "frek": 2028, "status": "ada-kandidat"}
 {"kata": "咨询", "frek": 2029, "status": "ada-kandidat"}
@@ -2114,12 +2114,12 @@
 {"kata": "保险", "frek": 2094, "status": "ada-kandidat"}
 {"kata": "全民", "frek": 2095, "status": "ada-kandidat"}
 {"kata": "到处", "frek": 2096, "status": "kosong"}
-{"kata": "前进", "frek": 2097, "status": "ada-kandidat"}
+{"kata": "前进", "frek": 2097, "status": "TERVERIFIKASI"}
 {"kata": "化学", "frek": 2098, "status": "TERVERIFIKASI"}
 {"kata": "博物馆", "frek": 2099, "status": "TERVERIFIKASI"}
 {"kata": "占领", "frek": 2100, "status": "ada-kandidat"}
 {"kata": "发起", "frek": 2101, "status": "kosong"}
-{"kata": "同一", "frek": 2102, "status": "ada-kandidat"}
+{"kata": "同一", "frek": 2102, "status": "TERVERIFIKASI"}
 {"kata": "命", "frek": 2103, "status": "ada-kandidat"}
 {"kata": "年底", "frek": 2104, "status": "ada-kandidat"}
 {"kata": "当选", "frek": 2105, "status": "kosong"}
@@ -2219,10 +2219,10 @@
 {"kata": "这场", "frek": 2199, "status": "kosong"}
 {"kata": "阶级", "frek": 2200, "status": "ada-kandidat"}
 {"kata": "高速", "frek": 2201, "status": "kosong"}
-{"kata": "黑暗", "frek": 2202, "status": "ada-kandidat"}
+{"kata": "黑暗", "frek": 2202, "status": "TERVERIFIKASI"}
 {"kata": "乌克兰", "frek": 2203, "status": "kosong"}
 {"kata": "亲", "frek": 2204, "status": "ada-kandidat"}
-{"kata": "今晚", "frek": 2205, "status": "ada-kandidat"}
+{"kata": "今晚", "frek": 2205, "status": "TERVERIFIKASI"}
 {"kata": "休息", "frek": 2206, "status": "TERVERIFIKASI"}
 {"kata": "优惠", "frek": 2207, "status": "TERVERIFIKASI"}
 {"kata": "供应", "frek": 2208, "status": "ada-kandidat"}
@@ -2230,7 +2230,7 @@
 {"kata": "充分", "frek": 2210, "status": "ada-kandidat"}
 {"kata": "八", "frek": 2211, "status": "TERVERIFIKASI"}
 {"kata": "剩下", "frek": 2212, "status": "ada-kandidat"}
-{"kata": "发明", "frek": 2213, "status": "ada-kandidat"}
+{"kata": "发明", "frek": 2213, "status": "TERVERIFIKASI"}
 {"kata": "吨", "frek": 2214, "status": "ada-kandidat"}
 {"kata": "呼吁", "frek": 2215, "status": "kosong"}
 {"kata": "回应", "frek": 2216, "status": "kosong"}
@@ -2263,7 +2263,7 @@
 {"kata": "课", "frek": 2243, "status": "ada-kandidat"}
 {"kata": "身", "frek": 2244, "status": "ada-kandidat"}
 {"kata": "选手", "frek": 2245, "status": "ada-kandidat"}
-{"kata": "飞行", "frek": 2246, "status": "ada-kandidat"}
+{"kata": "飞行", "frek": 2246, "status": "TERVERIFIKASI"}
 {"kata": "黄金", "frek": 2247, "status": "kosong"}
 {"kata": "上升", "frek": 2248, "status": "ada-kandidat"}
 {"kata": "不该", "frek": 2249, "status": "kosong"}
@@ -2303,7 +2303,7 @@
 {"kata": "自从", "frek": 2283, "status": "kosong"}
 {"kata": "苏", "frek": 2284, "status": "TERVERIFIKASI"}
 {"kata": "药", "frek": 2285, "status": "TERVERIFIKASI"}
-{"kata": "荷兰", "frek": 2286, "status": "kosong"}
+{"kata": "荷兰", "frek": 2286, "status": "TERVERIFIKASI"}
 {"kata": "装置", "frek": 2287, "status": "ada-kandidat"}
 {"kata": "观看", "frek": 2288, "status": "ada-kandidat"}
 {"kata": "证实", "frek": 2289, "status": "ada-kandidat"}
@@ -2319,7 +2319,7 @@
 {"kata": "题", "frek": 2299, "status": "kosong"}
 {"kata": "一级", "frek": 2300, "status": "kosong"}
 {"kata": "一面", "frek": 2301, "status": "ada-kandidat"}
-{"kata": "不如", "frek": 2302, "status": "ada-kandidat"}
+{"kata": "不如", "frek": 2302, "status": "TERVERIFIKASI"}
 {"kata": "不必", "frek": 2303, "status": "TERVERIFIKASI"}
 {"kata": "不满", "frek": 2304, "status": "ada-kandidat"}
 {"kata": "产量", "frek": 2305, "status": "ada-kandidat"}
@@ -2334,7 +2334,7 @@
 {"kata": "射", "frek": 2314, "status": "ada-kandidat"}
 {"kata": "将来", "frek": 2315, "status": "ada-kandidat"}
 {"kata": "小心", "frek": 2316, "status": "TERVERIFIKASI"}
-{"kata": "慢慢", "frek": 2317, "status": "ada-kandidat"}
+{"kata": "慢慢", "frek": 2317, "status": "TERVERIFIKASI"}
 {"kata": "成都", "frek": 2318, "status": "kosong"}
 {"kata": "户", "frek": 2319, "status": "ada-kandidat"}
 {"kata": "排名", "frek": 2320, "status": "ada-kandidat"}
@@ -2351,7 +2351,7 @@
 {"kata": "虽", "frek": 2331, "status": "kosong"}
 {"kata": "表面", "frek": 2332, "status": "TERVERIFIKASI"}
 {"kata": "诗", "frek": 2333, "status": "ada-kandidat"}
-{"kata": "负责人", "frek": 2334, "status": "kosong"}
+{"kata": "负责人", "frek": 2334, "status": "TERVERIFIKASI"}
 {"kata": "逮捕", "frek": 2335, "status": "ada-kandidat"}
 {"kata": "铁", "frek": 2336, "status": "TERVERIFIKASI"}
 {"kata": "陪", "frek": 2337, "status": "ada-kandidat"}
@@ -2363,14 +2363,14 @@
 {"kata": "共和国", "frek": 2343, "status": "ada-kandidat"}
 {"kata": "兴奋", "frek": 2344, "status": "ada-kandidat"}
 {"kata": "利", "frek": 2345, "status": "TERVERIFIKASI"}
-{"kata": "到达", "frek": 2346, "status": "ada-kandidat"}
+{"kata": "到达", "frek": 2346, "status": "TERVERIFIKASI"}
 {"kata": "华", "frek": 2347, "status": "TERVERIFIKASI"}
 {"kata": "厕所", "frek": 2348, "status": "TERVERIFIKASI"}
 {"kata": "发达", "frek": 2349, "status": "kosong"}
 {"kata": "古", "frek": 2350, "status": "ada-kandidat"}
 {"kata": "同事", "frek": 2351, "status": "TERVERIFIKASI"}
 {"kata": "巴", "frek": 2352, "status": "TERVERIFIKASI"}
-{"kata": "建成", "frek": 2353, "status": "ada-kandidat"}
+{"kata": "建成", "frek": 2353, "status": "TERVERIFIKASI"}
 {"kata": "弟弟", "frek": 2354, "status": "ada-kandidat"}
 {"kata": "形势", "frek": 2355, "status": "ada-kandidat"}
 {"kata": "彼此", "frek": 2356, "status": "ada-kandidat"}
@@ -2420,13 +2420,13 @@
 {"kata": "吓", "frek": 2400, "status": "ada-kandidat"}
 {"kata": "唱", "frek": 2401, "status": "TERVERIFIKASI"}
 {"kata": "嘴", "frek": 2402, "status": "TERVERIFIKASI"}
-{"kata": "失望", "frek": 2403, "status": "ada-kandidat"}
+{"kata": "失望", "frek": 2403, "status": "TERVERIFIKASI"}
 {"kata": "女士", "frek": 2404, "status": "ada-kandidat"}
 {"kata": "学科", "frek": 2405, "status": "ada-kandidat"}
 {"kata": "平衡", "frek": 2406, "status": "TERVERIFIKASI"}
 {"kata": "很少", "frek": 2407, "status": "ada-kandidat"}
 {"kata": "得以", "frek": 2408, "status": "ada-kandidat"}
-{"kata": "心情", "frek": 2409, "status": "ada-kandidat"}
+{"kata": "心情", "frek": 2409, "status": "TERVERIFIKASI"}
 {"kata": "思维", "frek": 2410, "status": "ada-kandidat"}
 {"kata": "撤销", "frek": 2411, "status": "kosong"}
 {"kata": "旁边", "frek": 2412, "status": "kosong"}
@@ -2485,7 +2485,7 @@
 {"kata": "素质", "frek": 2465, "status": "kosong"}
 {"kata": "细节", "frek": 2466, "status": "ada-kandidat"}
 {"kata": "老公", "frek": 2467, "status": "TERVERIFIKASI"}
-{"kata": "自行", "frek": 2468, "status": "ada-kandidat"}
+{"kata": "自行", "frek": 2468, "status": "TERVERIFIKASI"}
 {"kata": "营", "frek": 2469, "status": "kosong"}
 {"kata": "计", "frek": 2470, "status": "kosong"}
 {"kata": "贫困", "frek": 2471, "status": "ada-kandidat"}
@@ -2521,7 +2521,7 @@
 {"kata": "根", "frek": 2501, "status": "TERVERIFIKASI"}
 {"kata": "毫无", "frek": 2502, "status": "kosong"}
 {"kata": "港", "frek": 2503, "status": "ada-kandidat"}
-{"kata": "火车", "frek": 2504, "status": "ada-kandidat"}
+{"kata": "火车", "frek": 2504, "status": "TERVERIFIKASI"}
 {"kata": "理", "frek": 2505, "status": "ada-kandidat"}
 {"kata": "男女", "frek": 2506, "status": "ada-kandidat"}
 {"kata": "相似", "frek": 2507, "status": "ada-kandidat"}
@@ -2598,7 +2598,7 @@
 {"kata": "修", "frek": 2578, "status": "kosong"}
 {"kata": "到来", "frek": 2579, "status": "ada-kandidat"}
 {"kata": "吹", "frek": 2580, "status": "TERVERIFIKASI"}
-{"kata": "周末", "frek": 2581, "status": "ada-kandidat"}
+{"kata": "周末", "frek": 2581, "status": "TERVERIFIKASI"}
 {"kata": "围绕", "frek": 2582, "status": "ada-kandidat"}
 {"kata": "地下", "frek": 2583, "status": "ada-kandidat"}
 {"kata": "大道", "frek": 2584, "status": "ada-kandidat"}
@@ -2659,12 +2659,12 @@
 {"kata": "在家", "frek": 2639, "status": "TERVERIFIKASI"}
 {"kata": "多种", "frek": 2640, "status": "kosong"}
 {"kata": "大使", "frek": 2641, "status": "TERVERIFIKASI"}
-{"kata": "大楼", "frek": 2642, "status": "ada-kandidat"}
+{"kata": "大楼", "frek": 2642, "status": "TERVERIFIKASI"}
 {"kata": "奥", "frek": 2643, "status": "kosong"}
 {"kata": "居然", "frek": 2644, "status": "TERVERIFIKASI"}
 {"kata": "工会", "frek": 2645, "status": "ada-kandidat"}
 {"kata": "带领", "frek": 2646, "status": "ada-kandidat"}
-{"kata": "帮忙", "frek": 2647, "status": "ada-kandidat"}
+{"kata": "帮忙", "frek": 2647, "status": "TERVERIFIKASI"}
 {"kata": "异常", "frek": 2648, "status": "kosong"}
 {"kata": "微软", "frek": 2649, "status": "kosong"}
 {"kata": "意味着", "frek": 2650, "status": "ada-kandidat"}
@@ -2787,7 +2787,7 @@
 {"kata": "支援", "frek": 2767, "status": "ada-kandidat"}
 {"kata": "改为", "frek": 2768, "status": "kosong"}
 {"kata": "效应", "frek": 2769, "status": "kosong"}
-{"kata": "无限", "frek": 2770, "status": "kosong"}
+{"kata": "无限", "frek": 2770, "status": "TERVERIFIKASI"}
 {"kata": "有时候", "frek": 2771, "status": "kosong"}
 {"kata": "有权", "frek": 2772, "status": "kosong"}
 {"kata": "杭州", "frek": 2773, "status": "ada-kandidat"}
@@ -2815,7 +2815,7 @@
 {"kata": "钟", "frek": 2795, "status": "ada-kandidat"}
 {"kata": "上班", "frek": 2796, "status": "ada-kandidat"}
 {"kata": "两岸", "frek": 2797, "status": "kosong"}
-{"kata": "义务", "frek": 2798, "status": "ada-kandidat"}
+{"kata": "义务", "frek": 2798, "status": "TERVERIFIKASI"}
 {"kata": "伊", "frek": 2799, "status": "TERVERIFIKASI"}
 {"kata": "公正", "frek": 2800, "status": "ada-kandidat"}
 {"kata": "内心", "frek": 2801, "status": "ada-kandidat"}
@@ -2863,7 +2863,7 @@
 {"kata": "覆盖", "frek": 2843, "status": "ada-kandidat"}
 {"kata": "解", "frek": 2844, "status": "ada-kandidat"}
 {"kata": "言论", "frek": 2845, "status": "kosong"}
-{"kata": "论文", "frek": 2846, "status": "ada-kandidat"}
+{"kata": "论文", "frek": 2846, "status": "TERVERIFIKASI"}
 {"kata": "转化", "frek": 2847, "status": "ada-kandidat"}
 {"kata": "近期", "frek": 2848, "status": "ada-kandidat"}
 {"kata": "逃", "frek": 2849, "status": "ada-kandidat"}
@@ -2936,8 +2936,8 @@
 {"kata": "似的", "frek": 2916, "status": "ada-kandidat"}
 {"kata": "公告", "frek": 2917, "status": "ada-kandidat"}
 {"kata": "再度", "frek": 2918, "status": "ada-kandidat"}
-{"kata": "再说", "frek": 2919, "status": "kosong"}
-{"kata": "删除", "frek": 2920, "status": "ada-kandidat"}
+{"kata": "再说", "frek": 2919, "status": "TERVERIFIKASI"}
+{"kata": "删除", "frek": 2920, "status": "TERVERIFIKASI"}
 {"kata": "剧", "frek": 2921, "status": "kosong"}
 {"kata": "右", "frek": 2922, "status": "TERVERIFIKASI"}
 {"kata": "吻", "frek": 2923, "status": "TERVERIFIKASI"}
@@ -2999,7 +2999,7 @@
 {"kata": "封锁", "frek": 2979, "status": "ada-kandidat"}
 {"kata": "尸体", "frek": 2980, "status": "ada-kandidat"}
 {"kata": "工艺", "frek": 2981, "status": "ada-kandidat"}
-{"kata": "干嘛", "frek": 2982, "status": "kosong"}
+{"kata": "干嘛", "frek": 2982, "status": "TERVERIFIKASI"}
 {"kata": "平民", "frek": 2983, "status": "ada-kandidat"}
 {"kata": "并未", "frek": 2984, "status": "kosong"}
 {"kata": "幻想", "frek": 2985, "status": "ada-kandidat"}
@@ -3049,9 +3049,9 @@
 {"kata": "商", "frek": 3029, "status": "ada-kandidat"}
 {"kata": "在内", "frek": 3030, "status": "kosong"}
 {"kata": "外汇", "frek": 3031, "status": "kosong"}
-{"kata": "好多", "frek": 3032, "status": "ada-kandidat"}
+{"kata": "好多", "frek": 3032, "status": "TERVERIFIKASI"}
 {"kata": "客", "frek": 3033, "status": "ada-kandidat"}
-{"kata": "尽量", "frek": 3034, "status": "kosong"}
+{"kata": "尽量", "frek": 3034, "status": "TERVERIFIKASI"}
 {"kata": "屠杀", "frek": 3035, "status": "kosong"}
 {"kata": "布局", "frek": 3036, "status": "ada-kandidat"}
 {"kata": "平时", "frek": 3037, "status": "kosong"}
@@ -3192,16 +3192,16 @@
 {"kata": "贵族", "frek": 3172, "status": "ada-kandidat"}
 {"kata": "资助", "frek": 3173, "status": "ada-kandidat"}
 {"kata": "赵", "frek": 3174, "status": "kosong"}
-{"kata": "赶快", "frek": 3175, "status": "ada-kandidat"}
+{"kata": "赶快", "frek": 3175, "status": "TERVERIFIKASI"}
 {"kata": "辞职", "frek": 3176, "status": "ada-kandidat"}
-{"kata": "还好", "frek": 3177, "status": "kosong"}
+{"kata": "还好", "frek": 3177, "status": "TERVERIFIKASI"}
 {"kata": "这部", "frek": 3178, "status": "kosong"}
 {"kata": "遵守", "frek": 3179, "status": "ada-kandidat"}
-{"kata": "那天", "frek": 3180, "status": "kosong"}
+{"kata": "那天", "frek": 3180, "status": "TERVERIFIKASI"}
 {"kata": "骄傲", "frek": 3181, "status": "ada-kandidat"}
 {"kata": "魔", "frek": 3182, "status": "ada-kandidat"}
 {"kata": "一会", "frek": 3183, "status": "kosong"}
-{"kata": "下次", "frek": 3184, "status": "ada-kandidat"}
+{"kata": "下次", "frek": 3184, "status": "TERVERIFIKASI"}
 {"kata": "专用", "frek": 3185, "status": "kosong"}
 {"kata": "他妈的", "frek": 3186, "status": "ada-kandidat"}
 {"kata": "优质", "frek": 3187, "status": "kosong"}
@@ -3220,7 +3220,7 @@
 {"kata": "女友", "frek": 3200, "status": "ada-kandidat"}
 {"kata": "好事", "frek": 3201, "status": "ada-kandidat"}
 {"kata": "小型", "frek": 3202, "status": "ada-kandidat"}
-{"kata": "层面", "frek": 3203, "status": "kosong"}
+{"kata": "层面", "frek": 3203, "status": "TERVERIFIKASI"}
 {"kata": "山西", "frek": 3204, "status": "ada-kandidat"}
 {"kata": "差别", "frek": 3205, "status": "kosong"}
 {"kata": "延长", "frek": 3206, "status": "ada-kandidat"}
@@ -3286,7 +3286,7 @@
 {"kata": "批", "frek": 3266, "status": "TERVERIFIKASI"}
 {"kata": "抽", "frek": 3267, "status": "kosong"}
 {"kata": "揭露", "frek": 3268, "status": "ada-kandidat"}
-{"kata": "敏感", "frek": 3269, "status": "ada-kandidat"}
+{"kata": "敏感", "frek": 3269, "status": "TERVERIFIKASI"}
 {"kata": "有机", "frek": 3270, "status": "kosong"}
 {"kata": "松", "frek": 3271, "status": "TERVERIFIKASI"}
 {"kata": "油", "frek": 3272, "status": "TERVERIFIKASI"}
@@ -3309,7 +3309,7 @@
 {"kata": "足", "frek": 3289, "status": "TERVERIFIKASI"}
 {"kata": "边缘", "frek": 3290, "status": "ada-kandidat"}
 {"kata": "返回", "frek": 3291, "status": "ada-kandidat"}
-{"kata": "那边", "frek": 3292, "status": "kosong"}
+{"kata": "那边", "frek": 3292, "status": "TERVERIFIKASI"}
 {"kata": "银", "frek": 3293, "status": "TERVERIFIKASI"}
 {"kata": "镜头", "frek": 3294, "status": "ada-kandidat"}
 {"kata": "门口", "frek": 3295, "status": "ada-kandidat"}
@@ -3363,7 +3363,7 @@
 {"kata": "火箭", "frek": 3343, "status": "TERVERIFIKASI"}
 {"kata": "然", "frek": 3344, "status": "ada-kandidat"}
 {"kata": "玻璃", "frek": 3345, "status": "TERVERIFIKASI"}
-{"kata": "理性", "frek": 3346, "status": "ada-kandidat"}
+{"kata": "理性", "frek": 3346, "status": "TERVERIFIKASI"}
 {"kata": "瑞典", "frek": 3347, "status": "TERVERIFIKASI"}
 {"kata": "祈祷", "frek": 3348, "status": "ada-kandidat"}
 {"kata": "第二次", "frek": 3349, "status": "ada-kandidat"}
@@ -3508,7 +3508,7 @@
 {"kata": "严肃", "frek": 3488, "status": "ada-kandidat"}
 {"kata": "元素", "frek": 3489, "status": "ada-kandidat"}
 {"kata": "关联", "frek": 3490, "status": "ada-kandidat"}
-{"kata": "几次", "frek": 3491, "status": "kosong"}
+{"kata": "几次", "frek": 3491, "status": "TERVERIFIKASI"}
 {"kata": "出门", "frek": 3492, "status": "TERVERIFIKASI"}
 {"kata": "制裁", "frek": 3493, "status": "ada-kandidat"}
 {"kata": "加州", "frek": 3494, "status": "ada-kandidat"}
@@ -3666,7 +3666,7 @@
 {"kata": "残酷", "frek": 3647, "status": "ada-kandidat"}
 {"kata": "流通", "frek": 3648, "status": "ada-kandidat"}
 {"kata": "渐渐", "frek": 3649, "status": "kosong"}
-{"kata": "热爱", "frek": 3650, "status": "ada-kandidat"}
+{"kata": "热爱", "frek": 3650, "status": "TERVERIFIKASI"}
 {"kata": "男生", "frek": 3651, "status": "ada-kandidat"}
 {"kata": "疫情", "frek": 3652, "status": "ada-kandidat"}
 {"kata": "监", "frek": 3653, "status": "kosong"}
@@ -3685,7 +3685,7 @@
 {"kata": "诸多", "frek": 3666, "status": "kosong"}
 {"kata": "账户", "frek": 3667, "status": "kosong"}
 {"kata": "贯彻", "frek": 3668, "status": "ada-kandidat"}
-{"kata": "车站", "frek": 3669, "status": "ada-kandidat"}
+{"kata": "车站", "frek": 3669, "status": "TERVERIFIKASI"}
 {"kata": "选出", "frek": 3670, "status": "kosong"}
 {"kata": "透明", "frek": 3671, "status": "ada-kandidat"}
 {"kata": "通报", "frek": 3672, "status": "kosong"}
@@ -3699,7 +3699,7 @@
 {"kata": "下令", "frek": 3680, "status": "ada-kandidat"}
 {"kata": "不准", "frek": 3681, "status": "ada-kandidat"}
 {"kata": "专辑", "frek": 3682, "status": "kosong"}
-{"kata": "世上", "frek": 3683, "status": "ada-kandidat"}
+{"kata": "世上", "frek": 3683, "status": "TERVERIFIKASI"}
 {"kata": "丝", "frek": 3684, "status": "ada-kandidat"}
 {"kata": "丧失", "frek": 3685, "status": "ada-kandidat"}
 {"kata": "中东", "frek": 3686, "status": "kosong"}
@@ -3772,7 +3772,7 @@
 {"kata": "高速公路", "frek": 3754, "status": "ada-kandidat"}
 {"kata": "黑龙江", "frek": 3755, "status": "kosong"}
 {"kata": "三星", "frek": 3756, "status": "ada-kandidat"}
-{"kata": "上下", "frek": 3757, "status": "ada-kandidat"}
+{"kata": "上下", "frek": 3757, "status": "TERVERIFIKASI"}
 {"kata": "信用", "frek": 3758, "status": "ada-kandidat"}
 {"kata": "债务", "frek": 3759, "status": "ada-kandidat"}
 {"kata": "册", "frek": 3760, "status": "ada-kandidat"}
@@ -3868,7 +3868,7 @@
 {"kata": "屋", "frek": 3850, "status": "ada-kandidat"}
 {"kata": "崩溃", "frek": 3851, "status": "ada-kandidat"}
 {"kata": "开幕", "frek": 3852, "status": "kosong"}
-{"kata": "当成", "frek": 3853, "status": "kosong"}
+{"kata": "当成", "frek": 3853, "status": "TERVERIFIKASI"}
 {"kata": "心脏", "frek": 3854, "status": "TERVERIFIKASI"}
 {"kata": "恶", "frek": 3855, "status": "ada-kandidat"}
 {"kata": "惊讶", "frek": 3856, "status": "ada-kandidat"}
@@ -3910,7 +3910,7 @@
 {"kata": "部份", "frek": 3892, "status": "kosong"}
 {"kata": "长江", "frek": 3893, "status": "kosong"}
 {"kata": "阴谋", "frek": 3894, "status": "ada-kandidat"}
-{"kata": "随意", "frek": 3895, "status": "kosong"}
+{"kata": "随意", "frek": 3895, "status": "TERVERIFIKASI"}
 {"kata": "露出", "frek": 3896, "status": "ada-kandidat"}
 {"kata": "食", "frek": 3897, "status": "TERVERIFIKASI"}
 {"kata": "首相", "frek": 3898, "status": "TERVERIFIKASI"}
@@ -3959,7 +3959,7 @@
 {"kata": "画家", "frek": 3941, "status": "ada-kandidat"}
 {"kata": "称呼", "frek": 3942, "status": "ada-kandidat"}
 {"kata": "空军", "frek": 3943, "status": "kosong"}
-{"kata": "签名", "frek": 3944, "status": "ada-kandidat"}
+{"kata": "签名", "frek": 3944, "status": "TERVERIFIKASI"}
 {"kata": "罢了", "frek": 3945, "status": "kosong"}
 {"kata": "老实", "frek": 3946, "status": "kosong"}
 {"kata": "胡", "frek": 3947, "status": "ada-kandidat"}
@@ -4034,7 +4034,7 @@
 {"kata": "补助", "frek": 4016, "status": "kosong"}
 {"kata": "译", "frek": 4017, "status": "kosong"}
 {"kata": "走进", "frek": 4018, "status": "kosong"}
-{"kata": "错过", "frek": 4019, "status": "ada-kandidat"}
+{"kata": "错过", "frek": 4019, "status": "TERVERIFIKASI"}
 {"kata": "风景", "frek": 4020, "status": "ada-kandidat"}
 {"kata": "饮料", "frek": 4021, "status": "TERVERIFIKASI"}
 {"kata": "魅力", "frek": 4022, "status": "ada-kandidat"}
@@ -4118,7 +4118,7 @@
 {"kata": "采", "frek": 4100, "status": "ada-kandidat"}
 {"kata": "钢铁", "frek": 4101, "status": "ada-kandidat"}
 {"kata": "防御", "frek": 4102, "status": "kosong"}
-{"kata": "集合", "frek": 4103, "status": "ada-kandidat"}
+{"kata": "集合", "frek": 4103, "status": "TERVERIFIKASI"}
 {"kata": "面包", "frek": 4104, "status": "TERVERIFIKASI"}
 {"kata": "音", "frek": 4105, "status": "ada-kandidat"}
 {"kata": "予以", "frek": 4106, "status": "ada-kandidat"}
@@ -4190,7 +4190,7 @@
 {"kata": "网易", "frek": 4172, "status": "kosong"}
 {"kata": "罕见", "frek": 4173, "status": "kosong"}
 {"kata": "耶", "frek": 4174, "status": "kosong"}
-{"kata": "自信", "frek": 4175, "status": "ada-kandidat"}
+{"kata": "自信", "frek": 4175, "status": "TERVERIFIKASI"}
 {"kata": "般的", "frek": 4176, "status": "kosong"}
 {"kata": "蔬菜", "frek": 4177, "status": "TERVERIFIKASI"}
 {"kata": "街上", "frek": 4178, "status": "ada-kandidat"}
@@ -4255,7 +4255,7 @@
 {"kata": "激励", "frek": 4237, "status": "ada-kandidat"}
 {"kata": "热带", "frek": 4238, "status": "kosong"}
 {"kata": "热门", "frek": 4239, "status": "kosong"}
-{"kata": "独自", "frek": 4240, "status": "kosong"}
+{"kata": "独自", "frek": 4240, "status": "TERVERIFIKASI"}
 {"kata": "瓦", "frek": 4241, "status": "ada-kandidat"}
 {"kata": "甚么", "frek": 4242, "status": "kosong"}
 {"kata": "癌症", "frek": 4243, "status": "TERVERIFIKASI"}
@@ -4382,7 +4382,7 @@
 {"kata": "剥削", "frek": 4364, "status": "ada-kandidat"}
 {"kata": "医师", "frek": 4365, "status": "ada-kandidat"}
 {"kata": "南海", "frek": 4366, "status": "ada-kandidat"}
-{"kata": "双手", "frek": 4367, "status": "kosong"}
+{"kata": "双手", "frek": 4367, "status": "TERVERIFIKASI"}
 {"kata": "口味", "frek": 4368, "status": "ada-kandidat"}
 {"kata": "古巴", "frek": 4369, "status": "ada-kandidat"}
 {"kata": "后悔", "frek": 4370, "status": "ada-kandidat"}
@@ -4523,7 +4523,7 @@
 {"kata": "一行", "frek": 4505, "status": "ada-kandidat"}
 {"kata": "业绩", "frek": 4506, "status": "kosong"}
 {"kata": "介入", "frek": 4507, "status": "ada-kandidat"}
-{"kata": "假期", "frek": 4508, "status": "ada-kandidat"}
+{"kata": "假期", "frek": 4508, "status": "TERVERIFIKASI"}
 {"kata": "做爱", "frek": 4509, "status": "kosong"}
 {"kata": "先锋", "frek": 4510, "status": "ada-kandidat"}
 {"kata": "光明", "frek": 4511, "status": "ada-kandidat"}
@@ -4570,7 +4570,7 @@
 {"kata": "特区", "frek": 4552, "status": "kosong"}
 {"kata": "特权", "frek": 4553, "status": "TERVERIFIKASI"}
 {"kata": "独裁", "frek": 4554, "status": "kosong"}
-{"kata": "眼镜", "frek": 4555, "status": "ada-kandidat"}
+{"kata": "眼镜", "frek": 4555, "status": "TERVERIFIKASI"}
 {"kata": "砍", "frek": 4556, "status": "ada-kandidat"}
 {"kata": "研制", "frek": 4557, "status": "kosong"}
 {"kata": "祭", "frek": 4558, "status": "kosong"}
@@ -4653,7 +4653,7 @@
 {"kata": "碰到", "frek": 4635, "status": "ada-kandidat"}
 {"kata": "穷", "frek": 4636, "status": "ada-kandidat"}
 {"kata": "穿过", "frek": 4637, "status": "TERVERIFIKASI"}
-{"kata": "第五", "frek": 4638, "status": "ada-kandidat"}
+{"kata": "第五", "frek": 4638, "status": "TERVERIFIKASI"}
 {"kata": "红军", "frek": 4639, "status": "kosong"}
 {"kata": "缺", "frek": 4640, "status": "ada-kandidat"}
 {"kata": "莱", "frek": 4641, "status": "kosong"}
@@ -4664,7 +4664,7 @@
 {"kata": "遥远", "frek": 4646, "status": "kosong"}
 {"kata": "随机", "frek": 4647, "status": "kosong"}
 {"kata": "隔离", "frek": 4648, "status": "ada-kandidat"}
-{"kata": "面试", "frek": 4649, "status": "kosong"}
+{"kata": "面试", "frek": 4649, "status": "TERVERIFIKASI"}
 {"kata": "额外", "frek": 4650, "status": "kosong"}
 {"kata": "一处", "frek": 4651, "status": "kosong"}
 {"kata": "三级", "frek": 4652, "status": "kosong"}
@@ -4695,7 +4695,7 @@
 {"kata": "字母", "frek": 4677, "status": "TERVERIFIKASI"}
 {"kata": "孙", "frek": 4678, "status": "kosong"}
 {"kata": "审", "frek": 4679, "status": "kosong"}
-{"kata": "对面", "frek": 4680, "status": "kosong"}
+{"kata": "对面", "frek": 4680, "status": "TERVERIFIKASI"}
 {"kata": "尺寸", "frek": 4681, "status": "ada-kandidat"}
 {"kata": "市委", "frek": 4682, "status": "ada-kandidat"}
 {"kata": "帝", "frek": 4683, "status": "ada-kandidat"}
@@ -4779,7 +4779,7 @@
 {"kata": "复制", "frek": 4761, "status": "ada-kandidat"}
 {"kata": "奥地利", "frek": 4762, "status": "ada-kandidat"}
 {"kata": "完毕", "frek": 4763, "status": "kosong"}
-{"kata": "客气", "frek": 4764, "status": "kosong"}
+{"kata": "客气", "frek": 4764, "status": "TERVERIFIKASI"}
 {"kata": "履行", "frek": 4765, "status": "ada-kandidat"}
 {"kata": "崇拜", "frek": 4766, "status": "TERVERIFIKASI"}
 {"kata": "市政府", "frek": 4767, "status": "ada-kandidat"}
@@ -4813,7 +4813,7 @@
 {"kata": "罪名", "frek": 4795, "status": "ada-kandidat"}
 {"kata": "美国政府", "frek": 4796, "status": "kosong"}
 {"kata": "考生", "frek": 4797, "status": "ada-kandidat"}
-{"kata": "耐心", "frek": 4798, "status": "ada-kandidat"}
+{"kata": "耐心", "frek": 4798, "status": "TERVERIFIKASI"}
 {"kata": "股市", "frek": 4799, "status": "ada-kandidat"}
 {"kata": "要素", "frek": 4800, "status": "ada-kandidat"}
 {"kata": "观测", "frek": 4801, "status": "ada-kandidat"}
@@ -4871,10 +4871,10 @@
 {"kata": "当下", "frek": 4853, "status": "kosong"}
 {"kata": "影音", "frek": 4854, "status": "ada-kandidat"}
 {"kata": "很棒", "frek": 4855, "status": "kosong"}
-{"kata": "快点", "frek": 4856, "status": "kosong"}
+{"kata": "快点", "frek": 4856, "status": "TERVERIFIKASI"}
 {"kata": "抑制", "frek": 4857, "status": "ada-kandidat"}
 {"kata": "拍照", "frek": 4858, "status": "ada-kandidat"}
-{"kata": "拥抱", "frek": 4859, "status": "ada-kandidat"}
+{"kata": "拥抱", "frek": 4859, "status": "TERVERIFIKASI"}
 {"kata": "教室", "frek": 4860, "status": "TERVERIFIKASI"}
 {"kata": "新年", "frek": 4861, "status": "TERVERIFIKASI"}
 {"kata": "暗示", "frek": 4862, "status": "ada-kandidat"}
@@ -4910,7 +4910,7 @@
 {"kata": "一刻", "frek": 4892, "status": "ada-kandidat"}
 {"kata": "一号", "frek": 4893, "status": "kosong"}
 {"kata": "一点点", "frek": 4894, "status": "ada-kandidat"}
-{"kata": "不易", "frek": 4895, "status": "ada-kandidat"}
+{"kata": "不易", "frek": 4895, "status": "TERVERIFIKASI"}
 {"kata": "严", "frek": 4896, "status": "kosong"}
 {"kata": "为期", "frek": 4897, "status": "kosong"}
 {"kata": "主力", "frek": 4898, "status": "ada-kandidat"}
@@ -4955,7 +4955,7 @@
 {"kata": "开口", "frek": 4937, "status": "ada-kandidat"}
 {"kata": "思路", "frek": 4938, "status": "ada-kandidat"}
 {"kata": "性命", "frek": 4939, "status": "TERVERIFIKASI"}
-{"kata": "想像", "frek": 4940, "status": "ada-kandidat"}
+{"kata": "想像", "frek": 4940, "status": "TERVERIFIKASI"}
 {"kata": "折", "frek": 4941, "status": "ada-kandidat"}
 {"kata": "护", "frek": 4942, "status": "kosong"}
 {"kata": "拆除", "frek": 4943, "status": "ada-kandidat"}
@@ -5098,12 +5098,12 @@
 {"kata": "颗", "frek": 5080, "status": "kosong"}
 {"kata": "鸡巴", "frek": 5081, "status": "kosong"}
 {"kata": "一一", "frek": 5082, "status": "ada-kandidat"}
-{"kata": "上周", "frek": 5083, "status": "kosong"}
+{"kata": "上周", "frek": 5083, "status": "TERVERIFIKASI"}
 {"kata": "上线", "frek": 5084, "status": "kosong"}
-{"kata": "上课", "frek": 5085, "status": "kosong"}
+{"kata": "上课", "frek": 5085, "status": "TERVERIFIKASI"}
 {"kata": "中方", "frek": 5086, "status": "ada-kandidat"}
 {"kata": "临床", "frek": 5087, "status": "kosong"}
-{"kata": "习俗", "frek": 5088, "status": "ada-kandidat"}
+{"kata": "习俗", "frek": 5088, "status": "TERVERIFIKASI"}
 {"kata": "交谈", "frek": 5089, "status": "ada-kandidat"}
 {"kata": "亮", "frek": 5090, "status": "ada-kandidat"}
 {"kata": "亲人", "frek": 5091, "status": "kosong"}
@@ -5198,7 +5198,7 @@
 {"kata": "冰", "frek": 5180, "status": "TERVERIFIKASI"}
 {"kata": "净", "frek": 5181, "status": "kosong"}
 {"kata": "出租车", "frek": 5182, "status": "TERVERIFIKASI"}
-{"kata": "出自", "frek": 5183, "status": "ada-kandidat"}
+{"kata": "出自", "frek": 5183, "status": "TERVERIFIKASI"}
 {"kata": "前景", "frek": 5184, "status": "ada-kandidat"}
 {"kata": "办学", "frek": 5185, "status": "kosong"}
 {"kata": "助手", "frek": 5186, "status": "TERVERIFIKASI"}
@@ -5243,7 +5243,7 @@
 {"kata": "榜", "frek": 5225, "status": "ada-kandidat"}
 {"kata": "此处", "frek": 5226, "status": "kosong"}
 {"kata": "武士", "frek": 5227, "status": "ada-kandidat"}
-{"kata": "比利时", "frek": 5228, "status": "kosong"}
+{"kata": "比利时", "frek": 5228, "status": "TERVERIFIKASI"}
 {"kata": "气温", "frek": 5229, "status": "kosong"}
 {"kata": "水中", "frek": 5230, "status": "ada-kandidat"}
 {"kata": "汇报", "frek": 5231, "status": "kosong"}
@@ -5356,7 +5356,7 @@
 {"kata": "蔡", "frek": 5338, "status": "kosong"}
 {"kata": "薄", "frek": 5339, "status": "TERVERIFIKASI"}
 {"kata": "解散", "frek": 5340, "status": "ada-kandidat"}
-{"kata": "贝尔", "frek": 5341, "status": "kosong"}
+{"kata": "贝尔", "frek": 5341, "status": "TERVERIFIKASI"}
 {"kata": "赛事", "frek": 5342, "status": "kosong"}
 {"kata": "过滤", "frek": 5343, "status": "ada-kandidat"}
 {"kata": "远远", "frek": 5344, "status": "kosong"}
@@ -5395,8 +5395,8 @@
 {"kata": "参议院", "frek": 5377, "status": "kosong"}
 {"kata": "双重", "frek": 5378, "status": "kosong"}
 {"kata": "叔叔", "frek": 5379, "status": "ada-kandidat"}
-{"kata": "受不了", "frek": 5380, "status": "ada-kandidat"}
-{"kata": "可笑", "frek": 5381, "status": "ada-kandidat"}
+{"kata": "受不了", "frek": 5380, "status": "TERVERIFIKASI"}
+{"kata": "可笑", "frek": 5381, "status": "TERVERIFIKASI"}
 {"kata": "同行", "frek": 5382, "status": "ada-kandidat"}
 {"kata": "哥伦比亚", "frek": 5383, "status": "kosong"}
 {"kata": "啤酒", "frek": 5384, "status": "TERVERIFIKASI"}
@@ -5444,7 +5444,7 @@
 {"kata": "痕迹", "frek": 5426, "status": "ada-kandidat"}
 {"kata": "瞄准", "frek": 5427, "status": "ada-kandidat"}
 {"kata": "研究院", "frek": 5428, "status": "ada-kandidat"}
-{"kata": "确切", "frek": 5429, "status": "kosong"}
+{"kata": "确切", "frek": 5429, "status": "TERVERIFIKASI"}
 {"kata": "福州", "frek": 5430, "status": "ada-kandidat"}
 {"kata": "细", "frek": 5431, "status": "kosong"}
 {"kata": "聊", "frek": 5432, "status": "ada-kandidat"}
@@ -5468,7 +5468,7 @@
 {"kata": "鲜明", "frek": 5450, "status": "kosong"}
 {"kata": "一番", "frek": 5451, "status": "ada-kandidat"}
 {"kata": "一贯", "frek": 5452, "status": "kosong"}
-{"kata": "一阵", "frek": 5453, "status": "kosong"}
+{"kata": "一阵", "frek": 5453, "status": "TERVERIFIKASI"}
 {"kata": "七个", "frek": 5454, "status": "kosong"}
 {"kata": "不成", "frek": 5455, "status": "ada-kandidat"}
 {"kata": "中介", "frek": 5456, "status": "ada-kandidat"}
@@ -5495,7 +5495,7 @@
 {"kata": "导向", "frek": 5477, "status": "TERVERIFIKASI"}
 {"kata": "小孩子", "frek": 5478, "status": "TERVERIFIKASI"}
 {"kata": "尤", "frek": 5479, "status": "kosong"}
-{"kata": "尽可能", "frek": 5480, "status": "kosong"}
+{"kata": "尽可能", "frek": 5480, "status": "TERVERIFIKASI"}
 {"kata": "工商", "frek": 5481, "status": "ada-kandidat"}
 {"kata": "带给", "frek": 5482, "status": "kosong"}
 {"kata": "常规", "frek": 5483, "status": "kosong"}
@@ -5546,7 +5546,7 @@
 {"kata": "荣获", "frek": 5528, "status": "kosong"}
 {"kata": "觉醒", "frek": 5529, "status": "TERVERIFIKASI"}
 {"kata": "讲座", "frek": 5530, "status": "ada-kandidat"}
-{"kata": "误解", "frek": 5531, "status": "kosong"}
+{"kata": "误解", "frek": 5531, "status": "TERVERIFIKASI"}
 {"kata": "说不定", "frek": 5532, "status": "kosong"}
 {"kata": "谋", "frek": 5533, "status": "kosong"}
 {"kata": "跪", "frek": 5534, "status": "ada-kandidat"}
@@ -5594,7 +5594,7 @@
 {"kata": "善良", "frek": 5576, "status": "ada-kandidat"}
 {"kata": "喷", "frek": 5577, "status": "ada-kandidat"}
 {"kata": "嘴里", "frek": 5578, "status": "kosong"}
-{"kata": "回复", "frek": 5579, "status": "kosong"}
+{"kata": "回复", "frek": 5579, "status": "TERVERIFIKASI"}
 {"kata": "场地", "frek": 5580, "status": "ada-kandidat"}
 {"kata": "场面", "frek": 5581, "status": "kosong"}
 {"kata": "外观", "frek": 5582, "status": "kosong"}
@@ -5613,12 +5613,12 @@
 {"kata": "推测", "frek": 5595, "status": "ada-kandidat"}
 {"kata": "无奈", "frek": 5596, "status": "kosong"}
 {"kata": "无意", "frek": 5597, "status": "kosong"}
-{"kata": "星期六", "frek": 5598, "status": "ada-kandidat"}
+{"kata": "星期六", "frek": 5598, "status": "TERVERIFIKASI"}
 {"kata": "最快", "frek": 5599, "status": "kosong"}
 {"kata": "有利于", "frek": 5600, "status": "ada-kandidat"}
 {"kata": "服饰", "frek": 5601, "status": "ada-kandidat"}
 {"kata": "机密", "frek": 5602, "status": "ada-kandidat"}
-{"kata": "来临", "frek": 5603, "status": "ada-kandidat"}
+{"kata": "来临", "frek": 5603, "status": "TERVERIFIKASI"}
 {"kata": "棉花", "frek": 5604, "status": "ada-kandidat"}
 {"kata": "止", "frek": 5605, "status": "ada-kandidat"}
 {"kata": "沿", "frek": 5606, "status": "ada-kandidat"}
@@ -5650,7 +5650,7 @@
 {"kata": "迁移", "frek": 5632, "status": "ada-kandidat"}
 {"kata": "进球", "frek": 5633, "status": "TERVERIFIKASI"}
 {"kata": "选项", "frek": 5634, "status": "ada-kandidat"}
-{"kata": "闻名", "frek": 5635, "status": "kosong"}
+{"kata": "闻名", "frek": 5635, "status": "TERVERIFIKASI"}
 {"kata": "陌生", "frek": 5636, "status": "ada-kandidat"}
 {"kata": "面貌", "frek": 5637, "status": "ada-kandidat"}
 {"kata": "马克思", "frek": 5638, "status": "kosong"}
@@ -5877,9 +5877,9 @@
 {"kata": "参选", "frek": 5859, "status": "kosong"}
 {"kata": "又名", "frek": 5860, "status": "ada-kandidat"}
 {"kata": "名词", "frek": 5861, "status": "ada-kandidat"}
-{"kata": "周五", "frek": 5862, "status": "ada-kandidat"}
+{"kata": "周五", "frek": 5862, "status": "TERVERIFIKASI"}
 {"kata": "唱片", "frek": 5863, "status": "ada-kandidat"}
-{"kata": "嘲笑", "frek": 5864, "status": "ada-kandidat"}
+{"kata": "嘲笑", "frek": 5864, "status": "TERVERIFIKASI"}
 {"kata": "回事", "frek": 5865, "status": "kosong"}
 {"kata": "墙上", "frek": 5866, "status": "kosong"}
 {"kata": "外籍", "frek": 5867, "status": "ada-kandidat"}
@@ -5892,7 +5892,7 @@
 {"kata": "容", "frek": 5874, "status": "ada-kandidat"}
 {"kata": "峰", "frek": 5875, "status": "kosong"}
 {"kata": "年级", "frek": 5876, "status": "ada-kandidat"}
-{"kata": "度假", "frek": 5877, "status": "ada-kandidat"}
+{"kata": "度假", "frek": 5877, "status": "TERVERIFIKASI"}
 {"kata": "战机", "frek": 5878, "status": "kosong"}
 {"kata": "手下", "frek": 5879, "status": "ada-kandidat"}
 {"kata": "扶贫", "frek": 5880, "status": "kosong"}
@@ -6014,7 +6014,7 @@
 {"kata": "用力", "frek": 5996, "status": "ada-kandidat"}
 {"kata": "用品", "frek": 5997, "status": "ada-kandidat"}
 {"kata": "申诉", "frek": 5998, "status": "kosong"}
-{"kata": "疼痛", "frek": 5999, "status": "ada-kandidat"}
+{"kata": "疼痛", "frek": 5999, "status": "TERVERIFIKASI"}
 {"kata": "登录", "frek": 6000, "status": "kosong"}
 {"kata": "直径", "frek": 6001, "status": "TERVERIFIKASI"}
 {"kata": "礼", "frek": 6002, "status": "ada-kandidat"}
@@ -6114,7 +6114,7 @@
 {"kata": "电源", "frek": 6096, "status": "kosong"}
 {"kata": "相连", "frek": 6097, "status": "kosong"}
 {"kata": "着手", "frek": 6098, "status": "ada-kandidat"}
-{"kata": "短信", "frek": 6099, "status": "ada-kandidat"}
+{"kata": "短信", "frek": 6099, "status": "TERVERIFIKASI"}
 {"kata": "科目", "frek": 6100, "status": "ada-kandidat"}
 {"kata": "秘", "frek": 6101, "status": "ada-kandidat"}
 {"kata": "租赁", "frek": 6102, "status": "ada-kandidat"}
@@ -6149,7 +6149,7 @@
 {"kata": "不远", "frek": 6131, "status": "kosong"}
 {"kata": "世代", "frek": 6132, "status": "ada-kandidat"}
 {"kata": "举措", "frek": 6133, "status": "kosong"}
-{"kata": "五十", "frek": 6134, "status": "ada-kandidat"}
+{"kata": "五十", "frek": 6134, "status": "TERVERIFIKASI"}
 {"kata": "便于", "frek": 6135, "status": "kosong"}
 {"kata": "保密", "frek": 6136, "status": "ada-kandidat"}
 {"kata": "倡议", "frek": 6137, "status": "ada-kandidat"}
@@ -6176,7 +6176,7 @@
 {"kata": "威力", "frek": 6158, "status": "ada-kandidat"}
 {"kata": "宪章", "frek": 6159, "status": "kosong"}
 {"kata": "导", "frek": 6160, "status": "kosong"}
-{"kata": "将近", "frek": 6161, "status": "ada-kandidat"}
+{"kata": "将近", "frek": 6161, "status": "TERVERIFIKASI"}
 {"kata": "库存", "frek": 6162, "status": "ada-kandidat"}
 {"kata": "废物", "frek": 6163, "status": "ada-kandidat"}
 {"kata": "开拓", "frek": 6164, "status": "kosong"}
@@ -6199,7 +6199,7 @@
 {"kata": "沉重", "frek": 6181, "status": "ada-kandidat"}
 {"kata": "泄露", "frek": 6182, "status": "ada-kandidat"}
 {"kata": "派对", "frek": 6183, "status": "kosong"}
-{"kata": "海边", "frek": 6184, "status": "kosong"}
+{"kata": "海边", "frek": 6184, "status": "TERVERIFIKASI"}
 {"kata": "深远", "frek": 6185, "status": "kosong"}
 {"kata": "演说", "frek": 6186, "status": "ada-kandidat"}
 {"kata": "犹如", "frek": 6187, "status": "kosong"}
@@ -6267,7 +6267,7 @@
 {"kata": "变量", "frek": 6249, "status": "TERVERIFIKASI"}
 {"kata": "台上", "frek": 6250, "status": "kosong"}
 {"kata": "右派", "frek": 6251, "status": "ada-kandidat"}
-{"kata": "周一", "frek": 6252, "status": "ada-kandidat"}
+{"kata": "周一", "frek": 6252, "status": "TERVERIFIKASI"}
 {"kata": "命题", "frek": 6253, "status": "ada-kandidat"}
 {"kata": "圣诞节", "frek": 6254, "status": "TERVERIFIKASI"}
 {"kata": "塑料", "frek": 6255, "status": "TERVERIFIKASI"}
@@ -6298,7 +6298,7 @@
 {"kata": "星球", "frek": 6280, "status": "ada-kandidat"}
 {"kata": "样本", "frek": 6281, "status": "ada-kandidat"}
 {"kata": "楼下", "frek": 6282, "status": "kosong"}
-{"kata": "歌唱", "frek": 6283, "status": "ada-kandidat"}
+{"kata": "歌唱", "frek": 6283, "status": "TERVERIFIKASI"}
 {"kata": "民营", "frek": 6284, "status": "kosong"}
 {"kata": "汗", "frek": 6285, "status": "TERVERIFIKASI"}
 {"kata": "江苏省", "frek": 6286, "status": "kosong"}
@@ -6478,7 +6478,7 @@
 {"kata": "地板", "frek": 6460, "status": "TERVERIFIKASI"}
 {"kata": "填", "frek": 6461, "status": "kosong"}
 {"kata": "外出", "frek": 6462, "status": "TERVERIFIKASI"}
-{"kata": "大海", "frek": 6463, "status": "ada-kandidat"}
+{"kata": "大海", "frek": 6463, "status": "TERVERIFIKASI"}
 {"kata": "天生", "frek": 6464, "status": "ada-kandidat"}
 {"kata": "奠定", "frek": 6465, "status": "ada-kandidat"}
 {"kata": "妻", "frek": 6466, "status": "ada-kandidat"}
@@ -6491,7 +6491,7 @@
 {"kata": "左翼", "frek": 6473, "status": "ada-kandidat"}
 {"kata": "布朗", "frek": 6474, "status": "ada-kandidat"}
 {"kata": "干燥", "frek": 6475, "status": "ada-kandidat"}
-{"kata": "年内", "frek": 6476, "status": "kosong"}
+{"kata": "年内", "frek": 6476, "status": "TERVERIFIKASI"}
 {"kata": "廉价", "frek": 6477, "status": "kosong"}
 {"kata": "当晚", "frek": 6478, "status": "kosong"}
 {"kata": "彩色", "frek": 6479, "status": "ada-kandidat"}
@@ -6500,7 +6500,7 @@
 {"kata": "抢救", "frek": 6482, "status": "ada-kandidat"}
 {"kata": "护理", "frek": 6483, "status": "ada-kandidat"}
 {"kata": "担保", "frek": 6484, "status": "ada-kandidat"}
-{"kata": "指望", "frek": 6485, "status": "ada-kandidat"}
+{"kata": "指望", "frek": 6485, "status": "TERVERIFIKASI"}
 {"kata": "损伤", "frek": 6486, "status": "ada-kandidat"}
 {"kata": "授", "frek": 6487, "status": "ada-kandidat"}
 {"kata": "排斥", "frek": 6488, "status": "ada-kandidat"}
@@ -6571,7 +6571,7 @@
 {"kata": "出动", "frek": 6553, "status": "kosong"}
 {"kata": "出境", "frek": 6554, "status": "ada-kandidat"}
 {"kata": "出面", "frek": 6555, "status": "ada-kandidat"}
-{"kata": "初次", "frek": 6556, "status": "ada-kandidat"}
+{"kata": "初次", "frek": 6556, "status": "TERVERIFIKASI"}
 {"kata": "割", "frek": 6557, "status": "TERVERIFIKASI"}
 {"kata": "力气", "frek": 6558, "status": "ada-kandidat"}
 {"kata": "劳", "frek": 6559, "status": "kosong"}
@@ -6634,7 +6634,7 @@
 {"kata": "灯光", "frek": 6616, "status": "kosong"}
 {"kata": "特朗普", "frek": 6617, "status": "ada-kandidat"}
 {"kata": "献给", "frek": 6618, "status": "kosong"}
-{"kata": "玩笑", "frek": 6619, "status": "ada-kandidat"}
+{"kata": "玩笑", "frek": 6619, "status": "TERVERIFIKASI"}
 {"kata": "球场", "frek": 6620, "status": "ada-kandidat"}
 {"kata": "用以", "frek": 6621, "status": "ada-kandidat"}
 {"kata": "电器", "frek": 6622, "status": "kosong"}
@@ -6644,7 +6644,7 @@
 {"kata": "看上去", "frek": 6626, "status": "TERVERIFIKASI"}
 {"kata": "神父", "frek": 6627, "status": "ada-kandidat"}
 {"kata": "穴", "frek": 6628, "status": "ada-kandidat"}
-{"kata": "窗户", "frek": 6629, "status": "ada-kandidat"}
+{"kata": "窗户", "frek": 6629, "status": "TERVERIFIKASI"}
 {"kata": "精品", "frek": 6630, "status": "ada-kandidat"}
 {"kata": "自豪", "frek": 6631, "status": "ada-kandidat"}
 {"kata": "蝴蝶", "frek": 6632, "status": "TERVERIFIKASI"}
@@ -6660,7 +6660,7 @@
 {"kata": "进士", "frek": 6642, "status": "kosong"}
 {"kata": "进度", "frek": 6643, "status": "kosong"}
 {"kata": "适宜", "frek": 6644, "status": "ada-kandidat"}
-{"kata": "避开", "frek": 6645, "status": "ada-kandidat"}
+{"kata": "避开", "frek": 6645, "status": "TERVERIFIKASI"}
 {"kata": "邓", "frek": 6646, "status": "kosong"}
 {"kata": "阁", "frek": 6647, "status": "kosong"}
 {"kata": "防守", "frek": 6648, "status": "ada-kandidat"}
@@ -6944,7 +6944,7 @@
 {"kata": "无形", "frek": 6926, "status": "kosong"}
 {"kata": "无情", "frek": 6927, "status": "ada-kandidat"}
 {"kata": "无视", "frek": 6928, "status": "ada-kandidat"}
-{"kata": "晚餐", "frek": 6929, "status": "ada-kandidat"}
+{"kata": "晚餐", "frek": 6929, "status": "TERVERIFIKASI"}
 {"kata": "最新消息", "frek": 6930, "status": "kosong"}
 {"kata": "未成年", "frek": 6931, "status": "kosong"}
 {"kata": "本性", "frek": 6932, "status": "ada-kandidat"}
@@ -6993,7 +6993,7 @@
 {"kata": "了不起", "frek": 6976, "status": "ada-kandidat"}
 {"kata": "云南省", "frek": 6977, "status": "kosong"}
 {"kata": "产地", "frek": 6978, "status": "kosong"}
-{"kata": "亲切", "frek": 6979, "status": "ada-kandidat"}
+{"kata": "亲切", "frek": 6979, "status": "TERVERIFIKASI"}
 {"kata": "传染", "frek": 6980, "status": "ada-kandidat"}
 {"kata": "供电", "frek": 6981, "status": "kosong"}
 {"kata": "俗称", "frek": 6982, "status": "kosong"}
@@ -7028,7 +7028,7 @@
 {"kata": "威尼斯", "frek": 7011, "status": "ada-kandidat"}
 {"kata": "婚", "frek": 7012, "status": "ada-kandidat"}
 {"kata": "实业", "frek": 7013, "status": "kosong"}
-{"kata": "家具", "frek": 7014, "status": "ada-kandidat"}
+{"kata": "家具", "frek": 7014, "status": "TERVERIFIKASI"}
 {"kata": "少将", "frek": 7015, "status": "kosong"}
 {"kata": "山地", "frek": 7016, "status": "ada-kandidat"}
 {"kata": "左边", "frek": 7017, "status": "TERVERIFIKASI"}
@@ -7096,7 +7096,7 @@
 {"kata": "防空", "frek": 7079, "status": "ada-kandidat"}
 {"kata": "阿拉", "frek": 7080, "status": "TERVERIFIKASI"}
 {"kata": "霍", "frek": 7081, "status": "ada-kandidat"}
-{"kata": "预约", "frek": 7082, "status": "ada-kandidat"}
+{"kata": "预约", "frek": 7082, "status": "TERVERIFIKASI"}
 {"kata": "风俗", "frek": 7083, "status": "ada-kandidat"}
 {"kata": "饰", "frek": 7084, "status": "ada-kandidat"}
 {"kata": "首度", "frek": 7085, "status": "ada-kandidat"}
@@ -7131,7 +7131,7 @@
 {"kata": "反对派", "frek": 7114, "status": "ada-kandidat"}
 {"kata": "反恐", "frek": 7115, "status": "ada-kandidat"}
 {"kata": "发电厂", "frek": 7116, "status": "kosong"}
-{"kata": "发音", "frek": 7117, "status": "ada-kandidat"}
+{"kata": "发音", "frek": 7117, "status": "TERVERIFIKASI"}
 {"kata": "召唤", "frek": 7118, "status": "ada-kandidat"}
 {"kata": "右边", "frek": 7119, "status": "ada-kandidat"}
 {"kata": "号称", "frek": 7120, "status": "kosong"}
@@ -7307,7 +7307,7 @@
 {"kata": "星际", "frek": 7290, "status": "kosong"}
 {"kata": "晋升", "frek": 7291, "status": "ada-kandidat"}
 {"kata": "晋级", "frek": 7292, "status": "kosong"}
-{"kata": "最少", "frek": 7293, "status": "ada-kandidat"}
+{"kata": "最少", "frek": 7293, "status": "TERVERIFIKASI"}
 {"kata": "最美", "frek": 7294, "status": "kosong"}
 {"kata": "机车", "frek": 7295, "status": "ada-kandidat"}
 {"kata": "来源于", "frek": 7296, "status": "kosong"}
@@ -7357,7 +7357,7 @@
 {"kata": "雕塑", "frek": 7340, "status": "ada-kandidat"}
 {"kata": "震动", "frek": 7341, "status": "ada-kandidat"}
 {"kata": "韦", "frek": 7342, "status": "kosong"}
-{"kata": "饥饿", "frek": 7343, "status": "ada-kandidat"}
+{"kata": "饥饿", "frek": 7343, "status": "TERVERIFIKASI"}
 {"kata": "香烟", "frek": 7344, "status": "TERVERIFIKASI"}
 {"kata": "一千", "frek": 7345, "status": "TERVERIFIKASI"}
 {"kata": "上床", "frek": 7346, "status": "TERVERIFIKASI"}
@@ -7381,7 +7381,7 @@
 {"kata": "再生", "frek": 7364, "status": "ada-kandidat"}
 {"kata": "凝聚", "frek": 7365, "status": "ada-kandidat"}
 {"kata": "几种", "frek": 7366, "status": "kosong"}
-{"kata": "出事", "frek": 7367, "status": "ada-kandidat"}
+{"kata": "出事", "frek": 7367, "status": "TERVERIFIKASI"}
 {"kata": "列举", "frek": 7368, "status": "ada-kandidat"}
 {"kata": "十六", "frek": 7369, "status": "ada-kandidat"}
 {"kata": "南亚", "frek": 7370, "status": "kosong"}
@@ -7483,7 +7483,7 @@
 {"kata": "高中生", "frek": 7466, "status": "TERVERIFIKASI"}
 {"kata": "高原", "frek": 7467, "status": "ada-kandidat"}
 {"kata": "一切都是", "frek": 7468, "status": "kosong"}
-{"kata": "三十", "frek": 7469, "status": "ada-kandidat"}
+{"kata": "三十", "frek": 7469, "status": "TERVERIFIKASI"}
 {"kata": "上年", "frek": 7470, "status": "ada-kandidat"}
 {"kata": "上路", "frek": 7471, "status": "ada-kandidat"}
 {"kata": "东莞", "frek": 7472, "status": "kosong"}
@@ -7521,7 +7521,7 @@
 {"kata": "定性", "frek": 7504, "status": "ada-kandidat"}
 {"kata": "客厅", "frek": 7505, "status": "kosong"}
 {"kata": "宪政", "frek": 7506, "status": "kosong"}
-{"kata": "容纳", "frek": 7507, "status": "ada-kandidat"}
+{"kata": "容纳", "frek": 7507, "status": "TERVERIFIKASI"}
 {"kata": "小人", "frek": 7508, "status": "ada-kandidat"}
 {"kata": "巴拿马", "frek": 7509, "status": "kosong"}
 {"kata": "市政", "frek": 7510, "status": "ada-kandidat"}
@@ -7628,7 +7628,7 @@
 {"kata": "加热", "frek": 7611, "status": "ada-kandidat"}
 {"kata": "北韩", "frek": 7612, "status": "kosong"}
 {"kata": "单词", "frek": 7613, "status": "ada-kandidat"}
-{"kata": "厨师", "frek": 7614, "status": "ada-kandidat"}
+{"kata": "厨师", "frek": 7614, "status": "TERVERIFIKASI"}
 {"kata": "友人", "frek": 7615, "status": "TERVERIFIKASI"}
 {"kata": "史料", "frek": 7616, "status": "ada-kandidat"}
 {"kata": "合肥", "frek": 7617, "status": "kosong"}
@@ -7779,7 +7779,7 @@
 {"kata": "图表", "frek": 7762, "status": "ada-kandidat"}
 {"kata": "圆满", "frek": 7763, "status": "TERVERIFIKASI"}
 {"kata": "圣母", "frek": 7764, "status": "kosong"}
-{"kata": "圣诞", "frek": 7765, "status": "kosong"}
+{"kata": "圣诞", "frek": 7765, "status": "TERVERIFIKASI"}
 {"kata": "地中海", "frek": 7766, "status": "ada-kandidat"}
 {"kata": "坊", "frek": 7767, "status": "ada-kandidat"}
 {"kata": "声誉", "frek": 7768, "status": "ada-kandidat"}
@@ -7804,7 +7804,7 @@
 {"kata": "感叹", "frek": 7787, "status": "kosong"}
 {"kata": "戳", "frek": 7788, "status": "ada-kandidat"}
 {"kata": "打出", "frek": 7789, "status": "kosong"}
-{"kata": "打扰", "frek": 7790, "status": "ada-kandidat"}
+{"kata": "打扰", "frek": 7790, "status": "TERVERIFIKASI"}
 {"kata": "扶持", "frek": 7791, "status": "ada-kandidat"}
 {"kata": "抄", "frek": 7792, "status": "kosong"}
 {"kata": "挥", "frek": 7793, "status": "TERVERIFIKASI"}
@@ -7921,7 +7921,7 @@
 {"kata": "备受", "frek": 7904, "status": "kosong"}
 {"kata": "复活", "frek": 7905, "status": "ada-kandidat"}
 {"kata": "大象", "frek": 7906, "status": "ada-kandidat"}
-{"kata": "太好了", "frek": 7907, "status": "kosong"}
+{"kata": "太好了", "frek": 7907, "status": "TERVERIFIKASI"}
 {"kata": "央行", "frek": 7908, "status": "ada-kandidat"}
 {"kata": "失效", "frek": 7909, "status": "ada-kandidat"}
 {"kata": "委内瑞拉", "frek": 7910, "status": "kosong"}
@@ -8060,7 +8060,7 @@
 {"kata": "垫", "frek": 8043, "status": "kosong"}
 {"kata": "基础设施", "frek": 8044, "status": "ada-kandidat"}
 {"kata": "填写", "frek": 8045, "status": "kosong"}
-{"kata": "复习", "frek": 8046, "status": "ada-kandidat"}
+{"kata": "复习", "frek": 8046, "status": "TERVERIFIKASI"}
 {"kata": "外交官", "frek": 8047, "status": "TERVERIFIKASI"}
 {"kata": "多位", "frek": 8048, "status": "kosong"}
 {"kata": "大王", "frek": 8049, "status": "ada-kandidat"}
@@ -8084,7 +8084,7 @@
 {"kata": "懒", "frek": 8067, "status": "ada-kandidat"}
 {"kata": "或者说", "frek": 8068, "status": "kosong"}
 {"kata": "户外", "frek": 8069, "status": "kosong"}
-{"kata": "托马斯", "frek": 8070, "status": "kosong"}
+{"kata": "托马斯", "frek": 8070, "status": "TERVERIFIKASI"}
 {"kata": "拉丁", "frek": 8071, "status": "kosong"}
 {"kata": "捧", "frek": 8072, "status": "kosong"}
 {"kata": "搭乘", "frek": 8073, "status": "ada-kandidat"}
@@ -8373,7 +8373,7 @@
 {"kata": "获悉", "frek": 8356, "status": "kosong"}
 {"kata": "蛋白", "frek": 8357, "status": "ada-kandidat"}
 {"kata": "诊所", "frek": 8358, "status": "TERVERIFIKASI"}
-{"kata": "词典", "frek": 8359, "status": "ada-kandidat"}
+{"kata": "词典", "frek": 8359, "status": "TERVERIFIKASI"}
 {"kata": "说好", "frek": 8360, "status": "kosong"}
 {"kata": "赞赏", "frek": 8361, "status": "ada-kandidat"}
 {"kata": "车间", "frek": 8362, "status": "ada-kandidat"}
@@ -8464,7 +8464,7 @@
 {"kata": "无能为力", "frek": 8447, "status": "kosong"}
 {"kata": "无非", "frek": 8448, "status": "kosong"}
 {"kata": "易于", "frek": 8449, "status": "ada-kandidat"}
-{"kata": "星期二", "frek": 8450, "status": "ada-kandidat"}
+{"kata": "星期二", "frek": 8450, "status": "TERVERIFIKASI"}
 {"kata": "晋", "frek": 8451, "status": "kosong"}
 {"kata": "暑假", "frek": 8452, "status": "TERVERIFIKASI"}
 {"kata": "最高法院", "frek": 8453, "status": "ada-kandidat"}
@@ -8480,7 +8480,7 @@
 {"kata": "活泼", "frek": 8463, "status": "TERVERIFIKASI"}
 {"kata": "漫画家", "frek": 8464, "status": "kosong"}
 {"kata": "潜水", "frek": 8465, "status": "ada-kandidat"}
-{"kata": "点儿", "frek": 8466, "status": "kosong"}
+{"kata": "点儿", "frek": 8466, "status": "TERVERIFIKASI"}
 {"kata": "烈士", "frek": 8467, "status": "ada-kandidat"}
 {"kata": "烫", "frek": 8468, "status": "kosong"}
 {"kata": "熟练", "frek": 8469, "status": "ada-kandidat"}
@@ -8520,7 +8520,7 @@
 {"kata": "风雨", "frek": 8503, "status": "kosong"}
 {"kata": "骚乱", "frek": 8504, "status": "ada-kandidat"}
 {"kata": "高科技", "frek": 8505, "status": "kosong"}
-{"kata": "一口气", "frek": 8506, "status": "ada-kandidat"}
+{"kata": "一口气", "frek": 8506, "status": "TERVERIFIKASI"}
 {"kata": "一票", "frek": 8507, "status": "ada-kandidat"}
 {"kata": "一脸", "frek": 8508, "status": "kosong"}
 {"kata": "一阵子", "frek": 8509, "status": "kosong"}
@@ -8531,7 +8531,7 @@
 {"kata": "二号", "frek": 8514, "status": "kosong"}
 {"kata": "仁", "frek": 8515, "status": "ada-kandidat"}
 {"kata": "优异", "frek": 8516, "status": "kosong"}
-{"kata": "低估", "frek": 8517, "status": "ada-kandidat"}
+{"kata": "低估", "frek": 8517, "status": "TERVERIFIKASI"}
 {"kata": "侵蚀", "frek": 8518, "status": "ada-kandidat"}
 {"kata": "倒数", "frek": 8519, "status": "kosong"}
 {"kata": "全美", "frek": 8520, "status": "ada-kandidat"}
@@ -8564,7 +8564,7 @@
 {"kata": "始建", "frek": 8547, "status": "ada-kandidat"}
 {"kata": "子公司", "frek": 8548, "status": "ada-kandidat"}
 {"kata": "存放", "frek": 8549, "status": "ada-kandidat"}
-{"kata": "左手", "frek": 8550, "status": "ada-kandidat"}
+{"kata": "左手", "frek": 8550, "status": "TERVERIFIKASI"}
 {"kata": "已知", "frek": 8551, "status": "kosong"}
 {"kata": "幕", "frek": 8552, "status": "ada-kandidat"}
 {"kata": "干旱", "frek": 8553, "status": "ada-kandidat"}
@@ -8586,7 +8586,7 @@
 {"kata": "揉", "frek": 8569, "status": "TERVERIFIKASI"}
 {"kata": "收缩", "frek": 8570, "status": "ada-kandidat"}
 {"kata": "斤", "frek": 8571, "status": "TERVERIFIKASI"}
-{"kata": "星期四", "frek": 8572, "status": "ada-kandidat"}
+{"kata": "星期四", "frek": 8572, "status": "TERVERIFIKASI"}
 {"kata": "有的是", "frek": 8573, "status": "ada-kandidat"}
 {"kata": "机电", "frek": 8574, "status": "kosong"}
 {"kata": "机能", "frek": 8575, "status": "ada-kandidat"}
@@ -8775,7 +8775,7 @@
 {"kata": "货运", "frek": 8758, "status": "ada-kandidat"}
 {"kata": "贪腐", "frek": 8759, "status": "kosong"}
 {"kata": "越是", "frek": 8760, "status": "kosong"}
-{"kata": "轮流", "frek": 8761, "status": "ada-kandidat"}
+{"kata": "轮流", "frek": 8761, "status": "TERVERIFIKASI"}
 {"kata": "辞", "frek": 8762, "status": "kosong"}
 {"kata": "运算", "frek": 8763, "status": "TERVERIFIKASI"}
 {"kata": "远方", "frek": 8764, "status": "kosong"}
@@ -8960,7 +8960,7 @@
 {"kata": "一世", "frek": 8943, "status": "ada-kandidat"}
 {"kata": "一整天", "frek": 8944, "status": "kosong"}
 {"kata": "上场", "frek": 8945, "status": "kosong"}
-{"kata": "不下", "frek": 8946, "status": "ada-kandidat"}
+{"kata": "不下", "frek": 8946, "status": "TERVERIFIKASI"}
 {"kata": "与否", "frek": 8947, "status": "kosong"}
 {"kata": "东汉", "frek": 8948, "status": "kosong"}
 {"kata": "中队", "frek": 8949, "status": "kosong"}
@@ -9260,7 +9260,7 @@
 {"kata": "顾虑", "frek": 9243, "status": "ada-kandidat"}
 {"kata": "颁奖", "frek": 9244, "status": "kosong"}
 {"kata": "饥荒", "frek": 9245, "status": "kosong"}
-{"kata": "驾车", "frek": 9246, "status": "ada-kandidat"}
+{"kata": "驾车", "frek": 9246, "status": "TERVERIFIKASI"}
 {"kata": "骚货", "frek": 9247, "status": "kosong"}
 {"kata": "鲸", "frek": 9248, "status": "ada-kandidat"}
 {"kata": "一双", "frek": 9249, "status": "ada-kandidat"}
@@ -9268,7 +9268,7 @@
 {"kata": "一次性", "frek": 9251, "status": "ada-kandidat"}
 {"kata": "一连串", "frek": 9252, "status": "kosong"}
 {"kata": "上天", "frek": 9253, "status": "ada-kandidat"}
-{"kata": "下周", "frek": 9254, "status": "kosong"}
+{"kata": "下周", "frek": 9254, "status": "TERVERIFIKASI"}
 {"kata": "不详", "frek": 9255, "status": "kosong"}
 {"kata": "不足以", "frek": 9256, "status": "ada-kandidat"}
 {"kata": "两倍", "frek": 9257, "status": "kosong"}
@@ -9366,7 +9366,7 @@
 {"kata": "瑞", "frek": 9349, "status": "kosong"}
 {"kata": "瓜", "frek": 9350, "status": "TERVERIFIKASI"}
 {"kata": "电缆", "frek": 9351, "status": "ada-kandidat"}
-{"kata": "电视机", "frek": 9352, "status": "kosong"}
+{"kata": "电视机", "frek": 9352, "status": "TERVERIFIKASI"}
 {"kata": "画作", "frek": 9353, "status": "kosong"}
 {"kata": "皇", "frek": 9354, "status": "ada-kandidat"}
 {"kata": "看作", "frek": 9355, "status": "kosong"}
@@ -9745,7 +9745,7 @@
 {"kata": "哈萨克", "frek": 9728, "status": "kosong"}
 {"kata": "商会", "frek": 9729, "status": "kosong"}
 {"kata": "商城", "frek": 9730, "status": "ada-kandidat"}
-{"kata": "嘲讽", "frek": 9731, "status": "kosong"}
+{"kata": "嘲讽", "frek": 9731, "status": "TERVERIFIKASI"}
 {"kata": "四季", "frek": 9732, "status": "ada-kandidat"}
 {"kata": "国企", "frek": 9733, "status": "kosong"}
 {"kata": "地下水", "frek": 9734, "status": "ada-kandidat"}
@@ -9870,7 +9870,7 @@
 {"kata": "主题曲", "frek": 9853, "status": "kosong"}
 {"kata": "举止", "frek": 9854, "status": "ada-kandidat"}
 {"kata": "乞丐", "frek": 9855, "status": "ada-kandidat"}
-{"kata": "买单", "frek": 9856, "status": "kosong"}
+{"kata": "买单", "frek": 9856, "status": "TERVERIFIKASI"}
 {"kata": "买家", "frek": 9857, "status": "kosong"}
 {"kata": "京东", "frek": 9858, "status": "kosong"}
 {"kata": "介于", "frek": 9859, "status": "kosong"}
@@ -9959,7 +9959,7 @@
 {"kata": "独一无二", "frek": 9942, "status": "kosong"}
 {"kata": "疑虑", "frek": 9943, "status": "kosong"}
 {"kata": "痴", "frek": 9944, "status": "kosong"}
-{"kata": "眼看", "frek": 9945, "status": "ada-kandidat"}
+{"kata": "眼看", "frek": 9945, "status": "TERVERIFIKASI"}
 {"kata": "知情", "frek": 9946, "status": "ada-kandidat"}
 {"kata": "福建省", "frek": 9947, "status": "kosong"}
 {"kata": "移居", "frek": 9948, "status": "ada-kandidat"}
@@ -10078,7 +10078,7 @@
 {"kata": "无用", "frek": 10061, "status": "kosong"}
 {"kata": "日元", "frek": 10062, "status": "TERVERIFIKASI"}
 {"kata": "时速", "frek": 10063, "status": "kosong"}
-{"kata": "星期三", "frek": 10064, "status": "ada-kandidat"}
+{"kata": "星期三", "frek": 10064, "status": "TERVERIFIKASI"}
 {"kata": "星空", "frek": 10065, "status": "ada-kandidat"}
 {"kata": "昵称", "frek": 10066, "status": "kosong"}
 {"kata": "暴徒", "frek": 10067, "status": "ada-kandidat"}
@@ -10144,7 +10144,7 @@
 {"kata": "裤", "frek": 10127, "status": "kosong"}
 {"kata": "西雅图", "frek": 10128, "status": "kosong"}
 {"kata": "要不是", "frek": 10129, "status": "ada-kandidat"}
-{"kata": "要紧", "frek": 10130, "status": "ada-kandidat"}
+{"kata": "要紧", "frek": 10130, "status": "TERVERIFIKASI"}
 {"kata": "议事", "frek": 10131, "status": "kosong"}
 {"kata": "诺贝尔奖", "frek": 10132, "status": "kosong"}
 {"kata": "读完", "frek": 10133, "status": "kosong"}
@@ -10339,7 +10339,7 @@
 {"kata": "免得", "frek": 10323, "status": "ada-kandidat"}
 {"kata": "八点", "frek": 10324, "status": "TERVERIFIKASI"}
 {"kata": "六个月", "frek": 10325, "status": "kosong"}
-{"kata": "六十", "frek": 10326, "status": "ada-kandidat"}
+{"kata": "六十", "frek": 10326, "status": "TERVERIFIKASI"}
 {"kata": "关上", "frek": 10327, "status": "ada-kandidat"}
 {"kata": "关节", "frek": 10328, "status": "ada-kandidat"}
 {"kata": "兼容", "frek": 10329, "status": "ada-kandidat"}
@@ -10540,7 +10540,7 @@
 {"kata": "呼叫", "frek": 10524, "status": "ada-kandidat"}
 {"kata": "哆", "frek": 10525, "status": "kosong"}
 {"kata": "唇", "frek": 10526, "status": "ada-kandidat"}
-{"kata": "地毯", "frek": 10527, "status": "ada-kandidat"}
+{"kata": "地毯", "frek": 10527, "status": "TERVERIFIKASI"}
 {"kata": "坎", "frek": 10528, "status": "ada-kandidat"}
 {"kata": "坠落", "frek": 10529, "status": "ada-kandidat"}
 {"kata": "堕胎", "frek": 10530, "status": "ada-kandidat"}
@@ -10614,7 +10614,7 @@
 {"kata": "触发", "frek": 10598, "status": "kosong"}
 {"kata": "讯号", "frek": 10599, "status": "kosong"}
 {"kata": "贡", "frek": 10600, "status": "kosong"}
-{"kata": "跑步", "frek": 10601, "status": "ada-kandidat"}
+{"kata": "跑步", "frek": 10601, "status": "TERVERIFIKASI"}
 {"kata": "车里", "frek": 10602, "status": "kosong"}
 {"kata": "转折", "frek": 10603, "status": "kosong"}
 {"kata": "较量", "frek": 10604, "status": "kosong"}
@@ -10665,7 +10665,7 @@
 {"kata": "功绩", "frek": 10649, "status": "kosong"}
 {"kata": "加之", "frek": 10650, "status": "ada-kandidat"}
 {"kata": "化身", "frek": 10651, "status": "ada-kandidat"}
-{"kata": "十七", "frek": 10652, "status": "ada-kandidat"}
+{"kata": "十七", "frek": 10652, "status": "TERVERIFIKASI"}
 {"kata": "十八年", "frek": 10653, "status": "kosong"}
 {"kata": "十分钟", "frek": 10654, "status": "kosong"}
 {"kata": "十天", "frek": 10655, "status": "kosong"}
@@ -10673,7 +10673,7 @@
 {"kata": "卑鄙", "frek": 10657, "status": "ada-kandidat"}
 {"kata": "卖出", "frek": 10658, "status": "ada-kandidat"}
 {"kata": "卢布", "frek": 10659, "status": "kosong"}
-{"kata": "卫生间", "frek": 10660, "status": "kosong"}
+{"kata": "卫生间", "frek": 10660, "status": "TERVERIFIKASI"}
 {"kata": "历届", "frek": 10661, "status": "kosong"}
 {"kata": "参赛者", "frek": 10662, "status": "kosong"}
 {"kata": "双胞胎", "frek": 10663, "status": "ada-kandidat"}
@@ -10719,7 +10719,7 @@
 {"kata": "拨打", "frek": 10703, "status": "kosong"}
 {"kata": "掷", "frek": 10704, "status": "ada-kandidat"}
 {"kata": "搞定", "frek": 10705, "status": "ada-kandidat"}
-{"kata": "摄影机", "frek": 10706, "status": "kosong"}
+{"kata": "摄影机", "frek": 10706, "status": "TERVERIFIKASI"}
 {"kata": "改用", "frek": 10707, "status": "ada-kandidat"}
 {"kata": "放学", "frek": 10708, "status": "kosong"}
 {"kata": "救护车", "frek": 10709, "status": "ada-kandidat"}
@@ -10925,7 +10925,7 @@
 {"kata": "生化", "frek": 10909, "status": "ada-kandidat"}
 {"kata": "用药", "frek": 10910, "status": "kosong"}
 {"kata": "留守", "frek": 10911, "status": "ada-kandidat"}
-{"kata": "疲惫", "frek": 10912, "status": "kosong"}
+{"kata": "疲惫", "frek": 10912, "status": "TERVERIFIKASI"}
 {"kata": "盘子", "frek": 10913, "status": "ada-kandidat"}
 {"kata": "直言", "frek": 10914, "status": "ada-kandidat"}
 {"kata": "相见", "frek": 10915, "status": "ada-kandidat"}
@@ -11114,7 +11114,7 @@
 {"kata": "自律", "frek": 11098, "status": "kosong"}
 {"kata": "致电", "frek": 11099, "status": "kosong"}
 {"kata": "节度使", "frek": 11100, "status": "kosong"}
-{"kata": "西边", "frek": 11101, "status": "kosong"}
+{"kata": "西边", "frek": 11101, "status": "TERVERIFIKASI"}
 {"kata": "警示", "frek": 11102, "status": "ada-kandidat"}
 {"kata": "评判", "frek": 11103, "status": "ada-kandidat"}
 {"kata": "评委", "frek": 11104, "status": "kosong"}
@@ -11176,7 +11176,7 @@
 {"kata": "合伙人", "frek": 11160, "status": "ada-kandidat"}
 {"kata": "向下", "frek": 11161, "status": "kosong"}
 {"kata": "吸取", "frek": 11162, "status": "ada-kandidat"}
-{"kata": "哈里", "frek": 11163, "status": "ada-kandidat"}
+{"kata": "哈里", "frek": 11163, "status": "TERVERIFIKASI"}
 {"kata": "售", "frek": 11164, "status": "ada-kandidat"}
 {"kata": "商用", "frek": 11165, "status": "ada-kandidat"}
 {"kata": "喇嘛", "frek": 11166, "status": "kosong"}
@@ -11416,7 +11416,7 @@
 {"kata": "电网", "frek": 11400, "status": "kosong"}
 {"kata": "盟", "frek": 11401, "status": "ada-kandidat"}
 {"kata": "真假", "frek": 11402, "status": "ada-kandidat"}
-{"kata": "着火", "frek": 11403, "status": "ada-kandidat"}
+{"kata": "着火", "frek": 11403, "status": "TERVERIFIKASI"}
 {"kata": "知觉", "frek": 11404, "status": "ada-kandidat"}
 {"kata": "福田", "frek": 11405, "status": "ada-kandidat"}
 {"kata": "科学研究", "frek": 11406, "status": "kosong"}
@@ -11832,7 +11832,7 @@
 {"kata": "九点", "frek": 11816, "status": "TERVERIFIKASI"}
 {"kata": "乱七八糟", "frek": 11817, "status": "ada-kandidat"}
 {"kata": "二位", "frek": 11818, "status": "kosong"}
-{"kata": "介意", "frek": 11819, "status": "ada-kandidat"}
+{"kata": "介意", "frek": 11819, "status": "TERVERIFIKASI"}
 {"kata": "代购", "frek": 11820, "status": "kosong"}
 {"kata": "仿", "frek": 11821, "status": "ada-kandidat"}
 {"kata": "会议室", "frek": 11822, "status": "kosong"}
@@ -12207,7 +12207,7 @@
 {"kata": "魂", "frek": 12193, "status": "ada-kandidat"}
 {"kata": "麻醉", "frek": 12194, "status": "ada-kandidat"}
 {"kata": "一刀", "frek": 12195, "status": "ada-kandidat"}
-{"kata": "一无所知", "frek": 12196, "status": "kosong"}
+{"kata": "一无所知", "frek": 12196, "status": "TERVERIFIKASI"}
 {"kata": "万亩", "frek": 12197, "status": "kosong"}
 {"kata": "万年", "frek": 12198, "status": "kosong"}
 {"kata": "三号", "frek": 12199, "status": "kosong"}
@@ -12446,7 +12446,7 @@
 {"kata": "信息技术", "frek": 12432, "status": "kosong"}
 {"kata": "修补", "frek": 12433, "status": "ada-kandidat"}
 {"kata": "值得注意", "frek": 12434, "status": "kosong"}
-{"kata": "元旦", "frek": 12435, "status": "ada-kandidat"}
+{"kata": "元旦", "frek": 12435, "status": "TERVERIFIKASI"}
 {"kata": "全套", "frek": 12436, "status": "ada-kandidat"}
 {"kata": "公信力", "frek": 12437, "status": "ada-kandidat"}
 {"kata": "公文", "frek": 12438, "status": "ada-kandidat"}
@@ -12567,7 +12567,7 @@
 {"kata": "演练", "frek": 12553, "status": "ada-kandidat"}
 {"kata": "炎热", "frek": 12554, "status": "kosong"}
 {"kata": "烤肉", "frek": 12555, "status": "ada-kandidat"}
-{"kata": "熟人", "frek": 12556, "status": "ada-kandidat"}
+{"kata": "熟人", "frek": 12556, "status": "TERVERIFIKASI"}
 {"kata": "特效", "frek": 12557, "status": "ada-kandidat"}
 {"kata": "珠江", "frek": 12558, "status": "ada-kandidat"}
 {"kata": "男孩子", "frek": 12559, "status": "ada-kandidat"}
@@ -12576,7 +12576,7 @@
 {"kata": "癌", "frek": 12562, "status": "ada-kandidat"}
 {"kata": "白衣", "frek": 12563, "status": "ada-kandidat"}
 {"kata": "百名", "frek": 12564, "status": "kosong"}
-{"kata": "相邻", "frek": 12565, "status": "kosong"}
+{"kata": "相邻", "frek": 12565, "status": "TERVERIFIKASI"}
 {"kata": "看病", "frek": 12566, "status": "TERVERIFIKASI"}
 {"kata": "碑", "frek": 12567, "status": "TERVERIFIKASI"}
 {"kata": "礼部", "frek": 12568, "status": "kosong"}
@@ -12686,7 +12686,7 @@
 {"kata": "土匪", "frek": 12672, "status": "ada-kandidat"}
 {"kata": "地貌", "frek": 12673, "status": "ada-kandidat"}
 {"kata": "塑胶", "frek": 12674, "status": "TERVERIFIKASI"}
-{"kata": "声响", "frek": 12675, "status": "kosong"}
+{"kata": "声响", "frek": 12675, "status": "TERVERIFIKASI"}
 {"kata": "外交政策", "frek": 12676, "status": "ada-kandidat"}
 {"kata": "多月", "frek": 12677, "status": "kosong"}
 {"kata": "大不了", "frek": 12678, "status": "ada-kandidat"}
@@ -13191,7 +13191,7 @@
 {"kata": "简体", "frek": 13177, "status": "kosong"}
 {"kata": "粉色", "frek": 13178, "status": "ada-kandidat"}
 {"kata": "经文", "frek": 13179, "status": "kosong"}
-{"kata": "结成", "frek": 13180, "status": "kosong"}
+{"kata": "结成", "frek": 13180, "status": "TERVERIFIKASI"}
 {"kata": "统帅", "frek": 13181, "status": "ada-kandidat"}
 {"kata": "维奇", "frek": 13182, "status": "kosong"}
 {"kata": "编队", "frek": 13183, "status": "ada-kandidat"}
@@ -13335,7 +13335,7 @@
 {"kata": "攻克", "frek": 13321, "status": "ada-kandidat"}
 {"kata": "政界", "frek": 13322, "status": "ada-kandidat"}
 {"kata": "救命", "frek": 13323, "status": "TERVERIFIKASI"}
-{"kata": "教书", "frek": 13324, "status": "kosong"}
+{"kata": "教书", "frek": 13324, "status": "TERVERIFIKASI"}
 {"kata": "敬畏", "frek": 13325, "status": "ada-kandidat"}
 {"kata": "整数", "frek": 13326, "status": "TERVERIFIKASI"}
 {"kata": "新作", "frek": 13327, "status": "ada-kandidat"}
@@ -13371,7 +13371,7 @@
 {"kata": "潇洒", "frek": 13357, "status": "kosong"}
 {"kata": "物件", "frek": 13358, "status": "TERVERIFIKASI"}
 {"kata": "现货", "frek": 13359, "status": "kosong"}
-{"kata": "班上", "frek": 13360, "status": "ada-kandidat"}
+{"kata": "班上", "frek": 13360, "status": "TERVERIFIKASI"}
 {"kata": "电磁", "frek": 13361, "status": "kosong"}
 {"kata": "畔", "frek": 13362, "status": "ada-kandidat"}
 {"kata": "畜牧", "frek": 13363, "status": "ada-kandidat"}
@@ -13385,7 +13385,7 @@
 {"kata": "睡不着", "frek": 13371, "status": "TERVERIFIKASI"}
 {"kata": "矫正", "frek": 13372, "status": "ada-kandidat"}
 {"kata": "神灵", "frek": 13373, "status": "kosong"}
-{"kata": "科幻", "frek": 13374, "status": "ada-kandidat"}
+{"kata": "科幻", "frek": 13374, "status": "TERVERIFIKASI"}
 {"kata": "究", "frek": 13375, "status": "ada-kandidat"}
 {"kata": "突尼斯", "frek": 13376, "status": "ada-kandidat"}
 {"kata": "端的", "frek": 13377, "status": "ada-kandidat"}
@@ -13493,7 +13493,7 @@
 {"kata": "合影", "frek": 13479, "status": "ada-kandidat"}
 {"kata": "同属", "frek": 13480, "status": "kosong"}
 {"kata": "周报", "frek": 13481, "status": "kosong"}
-{"kata": "哥伦布", "frek": 13482, "status": "kosong"}
+{"kata": "哥伦布", "frek": 13482, "status": "TERVERIFIKASI"}
 {"kata": "啃", "frek": 13483, "status": "kosong"}
 {"kata": "喀", "frek": 13484, "status": "kosong"}
 {"kata": "囊", "frek": 13485, "status": "ada-kandidat"}
@@ -13503,7 +13503,7 @@
 {"kata": "埋怨", "frek": 13489, "status": "ada-kandidat"}
 {"kata": "塌", "frek": 13490, "status": "kosong"}
 {"kata": "壹", "frek": 13491, "status": "ada-kandidat"}
-{"kata": "复活节", "frek": 13492, "status": "ada-kandidat"}
+{"kata": "复活节", "frek": 13492, "status": "TERVERIFIKASI"}
 {"kata": "大全", "frek": 13493, "status": "ada-kandidat"}
 {"kata": "大城", "frek": 13494, "status": "ada-kandidat"}
 {"kata": "奋战", "frek": 13495, "status": "kosong"}
@@ -13653,7 +13653,7 @@
 {"kata": "中美洲", "frek": 13639, "status": "ada-kandidat"}
 {"kata": "乔丹", "frek": 13640, "status": "kosong"}
 {"kata": "五一", "frek": 13641, "status": "ada-kandidat"}
-{"kata": "交际", "frek": 13642, "status": "ada-kandidat"}
+{"kata": "交际", "frek": 13642, "status": "TERVERIFIKASI"}
 {"kata": "人类学", "frek": 13643, "status": "ada-kandidat"}
 {"kata": "仆", "frek": 13644, "status": "kosong"}
 {"kata": "仓储", "frek": 13645, "status": "kosong"}
@@ -14022,7 +14022,7 @@
 {"kata": "舅舅", "frek": 14008, "status": "ada-kandidat"}
 {"kata": "莉莉", "frek": 14009, "status": "ada-kandidat"}
 {"kata": "蓝光", "frek": 14010, "status": "kosong"}
-{"kata": "藏书", "frek": 14011, "status": "kosong"}
+{"kata": "藏书", "frek": 14011, "status": "TERVERIFIKASI"}
 {"kata": "被子", "frek": 14012, "status": "ada-kandidat"}
 {"kata": "裕", "frek": 14013, "status": "kosong"}
 {"kata": "裸", "frek": 14014, "status": "ada-kandidat"}
@@ -14157,7 +14157,7 @@
 {"kata": "戒烟", "frek": 14143, "status": "TERVERIFIKASI"}
 {"kata": "扎克", "frek": 14144, "status": "kosong"}
 {"kata": "打响", "frek": 14145, "status": "kosong"}
-{"kata": "把手", "frek": 14146, "status": "ada-kandidat"}
+{"kata": "把手", "frek": 14146, "status": "TERVERIFIKASI"}
 {"kata": "抠", "frek": 14147, "status": "kosong"}
 {"kata": "拦", "frek": 14148, "status": "ada-kandidat"}
 {"kata": "挂钩", "frek": 14149, "status": "kosong"}
@@ -14281,7 +14281,7 @@
 {"kata": "顺畅", "frek": 14267, "status": "kosong"}
 {"kata": "飞过", "frek": 14268, "status": "kosong"}
 {"kata": "高利贷", "frek": 14269, "status": "ada-kandidat"}
-{"kata": "高尔夫球", "frek": 14270, "status": "ada-kandidat"}
+{"kata": "高尔夫球", "frek": 14270, "status": "TERVERIFIKASI"}
 {"kata": "鹏", "frek": 14271, "status": "kosong"}
 {"kata": "麦克风", "frek": 14272, "status": "TERVERIFIKASI"}
 {"kata": "麻木", "frek": 14273, "status": "ada-kandidat"}
@@ -14407,7 +14407,7 @@
 {"kata": "汉城", "frek": 14393, "status": "kosong"}
 {"kata": "洛斯", "frek": 14394, "status": "kosong"}
 {"kata": "活活", "frek": 14395, "status": "ada-kandidat"}
-{"kata": "淹死", "frek": 14396, "status": "ada-kandidat"}
+{"kata": "淹死", "frek": 14396, "status": "TERVERIFIKASI"}
 {"kata": "清白", "frek": 14397, "status": "ada-kandidat"}
 {"kata": "清纯", "frek": 14398, "status": "kosong"}
 {"kata": "渗入", "frek": 14399, "status": "ada-kandidat"}
@@ -14668,7 +14668,7 @@
 {"kata": "男主角", "frek": 14654, "status": "kosong"}
 {"kata": "男方", "frek": 14655, "status": "ada-kandidat"}
 {"kata": "相对论", "frek": 14656, "status": "kosong"}
-{"kata": "看得见", "frek": 14657, "status": "kosong"}
+{"kata": "看得见", "frek": 14657, "status": "TERVERIFIKASI"}
 {"kata": "眼下", "frek": 14658, "status": "ada-kandidat"}
 {"kata": "眼界", "frek": 14659, "status": "ada-kandidat"}
 {"kata": "瞄", "frek": 14660, "status": "kosong"}
@@ -15017,7 +15017,7 @@
 {"kata": "剑桥大学", "frek": 15003, "status": "TERVERIFIKASI"}
 {"kata": "勃", "frek": 15004, "status": "ada-kandidat"}
 {"kata": "匕首", "frek": 15005, "status": "ada-kandidat"}
-{"kata": "北海道", "frek": 15006, "status": "ada-kandidat"}
+{"kata": "北海道", "frek": 15006, "status": "TERVERIFIKASI"}
 {"kata": "医护", "frek": 15007, "status": "kosong"}
 {"kata": "十次", "frek": 15008, "status": "kosong"}
 {"kata": "南北朝", "frek": 15009, "status": "ada-kandidat"}
@@ -15189,7 +15189,7 @@
 {"kata": "三分之二", "frek": 15175, "status": "kosong"}
 {"kata": "上班族", "frek": 15176, "status": "ada-kandidat"}
 {"kata": "不可或缺", "frek": 15177, "status": "ada-kandidat"}
-{"kata": "不得了", "frek": 15178, "status": "ada-kandidat"}
+{"kata": "不得了", "frek": 15178, "status": "TERVERIFIKASI"}
 {"kata": "不得已", "frek": 15179, "status": "ada-kandidat"}
 {"kata": "不远处", "frek": 15180, "status": "kosong"}
 {"kata": "不锈钢", "frek": 15181, "status": "kosong"}
@@ -15310,7 +15310,7 @@
 {"kata": "拷问", "frek": 15296, "status": "ada-kandidat"}
 {"kata": "拼搏", "frek": 15297, "status": "ada-kandidat"}
 {"kata": "掏出", "frek": 15298, "status": "kosong"}
-{"kata": "排球", "frek": 15299, "status": "ada-kandidat"}
+{"kata": "排球", "frek": 15299, "status": "TERVERIFIKASI"}
 {"kata": "接壤", "frek": 15300, "status": "ada-kandidat"}
 {"kata": "攀", "frek": 15301, "status": "ada-kandidat"}
 {"kata": "收支", "frek": 15302, "status": "ada-kandidat"}
@@ -15336,7 +15336,7 @@
 {"kata": "毁灭性", "frek": 15322, "status": "kosong"}
 {"kata": "气愤", "frek": 15323, "status": "kosong"}
 {"kata": "汲取", "frek": 15324, "status": "ada-kandidat"}
-{"kata": "洗手间", "frek": 15325, "status": "kosong"}
+{"kata": "洗手间", "frek": 15325, "status": "TERVERIFIKASI"}
 {"kata": "洗钱", "frek": 15326, "status": "kosong"}
 {"kata": "活人", "frek": 15327, "status": "ada-kandidat"}
 {"kata": "测算", "frek": 15328, "status": "kosong"}
@@ -15393,7 +15393,7 @@
 {"kata": "行省", "frek": 15379, "status": "ada-kandidat"}
 {"kata": "表白", "frek": 15380, "status": "ada-kandidat"}
 {"kata": "衫", "frek": 15381, "status": "TERVERIFIKASI"}
-{"kata": "讲课", "frek": 15382, "status": "ada-kandidat"}
+{"kata": "讲课", "frek": 15382, "status": "TERVERIFIKASI"}
 {"kata": "诋毁", "frek": 15383, "status": "kosong"}
 {"kata": "诡计", "frek": 15384, "status": "ada-kandidat"}
 {"kata": "说唱", "frek": 15385, "status": "kosong"}
@@ -15470,7 +15470,7 @@
 {"kata": "关进", "frek": 15456, "status": "kosong"}
 {"kata": "内乱", "frek": 15457, "status": "kosong"}
 {"kata": "内蒙", "frek": 15458, "status": "kosong"}
-{"kata": "写字", "frek": 15459, "status": "kosong"}
+{"kata": "写字", "frek": 15459, "status": "TERVERIFIKASI"}
 {"kata": "军装", "frek": 15460, "status": "kosong"}
 {"kata": "剌", "frek": 15461, "status": "kosong"}
 {"kata": "动力学", "frek": 15462, "status": "kosong"}
@@ -15613,7 +15613,7 @@
 {"kata": "狂野", "frek": 15599, "status": "ada-kandidat"}
 {"kata": "珍藏", "frek": 15600, "status": "ada-kandidat"}
 {"kata": "瑟夫", "frek": 15601, "status": "kosong"}
-{"kata": "男子汉", "frek": 15602, "status": "kosong"}
+{"kata": "男子汉", "frek": 15602, "status": "TERVERIFIKASI"}
 {"kata": "画展", "frek": 15603, "status": "kosong"}
 {"kata": "病因", "frek": 15604, "status": "ada-kandidat"}
 {"kata": "病症", "frek": 15605, "status": "TERVERIFIKASI"}
@@ -15707,7 +15707,7 @@
 {"kata": "下文", "frek": 15693, "status": "ada-kandidat"}
 {"kata": "下注", "frek": 15694, "status": "ada-kandidat"}
 {"kata": "不正", "frek": 15695, "status": "ada-kandidat"}
-{"kata": "世事", "frek": 15696, "status": "ada-kandidat"}
+{"kata": "世事", "frek": 15696, "status": "TERVERIFIKASI"}
 {"kata": "业内人士", "frek": 15697, "status": "kosong"}
 {"kata": "东面", "frek": 15698, "status": "kosong"}
 {"kata": "两架", "frek": 15699, "status": "kosong"}
@@ -16965,10 +16965,10 @@
 {"kata": "刘德华", "frek": 16951, "status": "kosong"}
 {"kata": "刘翔", "frek": 16952, "status": "kosong"}
 {"kata": "券商", "frek": 16953, "status": "ada-kandidat"}
-{"kata": "前天", "frek": 16954, "status": "ada-kandidat"}
+{"kata": "前天", "frek": 16954, "status": "TERVERIFIKASI"}
 {"kata": "加沙", "frek": 16955, "status": "kosong"}
 {"kata": "加泰罗尼亚", "frek": 16956, "status": "kosong"}
-{"kata": "北风", "frek": 16957, "status": "kosong"}
+{"kata": "北风", "frek": 16957, "status": "TERVERIFIKASI"}
 {"kata": "千古", "frek": 16958, "status": "ada-kandidat"}
 {"kata": "及早", "frek": 16959, "status": "ada-kandidat"}
 {"kata": "反转", "frek": 16960, "status": "kosong"}
@@ -18100,7 +18100,7 @@
 {"kata": "洞口", "frek": 18086, "status": "ada-kandidat"}
 {"kata": "海战", "frek": 18087, "status": "kosong"}
 {"kata": "海牙", "frek": 18088, "status": "ada-kandidat"}
-{"kata": "海龟", "frek": 18089, "status": "kosong"}
+{"kata": "海龟", "frek": 18089, "status": "TERVERIFIKASI"}
 {"kata": "液态", "frek": 18090, "status": "TERVERIFIKASI"}
 {"kata": "深造", "frek": 18091, "status": "ada-kandidat"}
 {"kata": "清扫", "frek": 18092, "status": "ada-kandidat"}
@@ -18800,7 +18800,7 @@
 {"kata": "几近", "frek": 18786, "status": "kosong"}
 {"kata": "凶猛", "frek": 18787, "status": "ada-kandidat"}
 {"kata": "出价", "frek": 18788, "status": "ada-kandidat"}
-{"kata": "出生地", "frek": 18789, "status": "ada-kandidat"}
+{"kata": "出生地", "frek": 18789, "status": "TERVERIFIKASI"}
 {"kata": "利比里亚", "frek": 18790, "status": "kosong"}
 {"kata": "前导", "frek": 18791, "status": "ada-kandidat"}
 {"kata": "加冕", "frek": 18792, "status": "ada-kandidat"}
@@ -19106,7 +19106,7 @@
 {"kata": "向阳", "frek": 19092, "status": "kosong"}
 {"kata": "告示", "frek": 19093, "status": "ada-kandidat"}
 {"kata": "咒骂", "frek": 19094, "status": "ada-kandidat"}
-{"kata": "善用", "frek": 19095, "status": "ada-kandidat"}
+{"kata": "善用", "frek": 19095, "status": "TERVERIFIKASI"}
 {"kata": "四日", "frek": 19096, "status": "kosong"}
 {"kata": "国学", "frek": 19097, "status": "kosong"}
 {"kata": "国庆日", "frek": 19098, "status": "kosong"}
@@ -19292,7 +19292,7 @@
 {"kata": "顺势", "frek": 19278, "status": "kosong"}
 {"kata": "领导班子", "frek": 19279, "status": "kosong"}
 {"kata": "飞快", "frek": 19280, "status": "kosong"}
-{"kata": "餐具", "frek": 19281, "status": "ada-kandidat"}
+{"kata": "餐具", "frek": 19281, "status": "TERVERIFIKASI"}
 {"kata": "驻外", "frek": 19282, "status": "kosong"}
 {"kata": "骨髓", "frek": 19283, "status": "ada-kandidat"}
 {"kata": "高僧", "frek": 19284, "status": "TERVERIFIKASI"}
@@ -19549,7 +19549,7 @@
 {"kata": "赛尔", "frek": 19536, "status": "kosong"}
 {"kata": "起降", "frek": 19537, "status": "kosong"}
 {"kata": "跳楼", "frek": 19538, "status": "kosong"}
-{"kata": "达拉斯", "frek": 19539, "status": "kosong"}
+{"kata": "达拉斯", "frek": 19539, "status": "TERVERIFIKASI"}
 {"kata": "达斯", "frek": 19540, "status": "kosong"}
 {"kata": "过半", "frek": 19541, "status": "kosong"}
 {"kata": "近代史", "frek": 19542, "status": "ada-kandidat"}
@@ -19586,7 +19586,7 @@
 {"kata": "高音", "frek": 19573, "status": "ada-kandidat"}
 {"kata": "鲜活", "frek": 19574, "status": "kosong"}
 {"kata": "麻省理工学院", "frek": 19575, "status": "TERVERIFIKASI"}
-{"kata": "一天到晚", "frek": 19576, "status": "ada-kandidat"}
+{"kata": "一天到晚", "frek": 19576, "status": "TERVERIFIKASI"}
 {"kata": "一席之地", "frek": 19577, "status": "ada-kandidat"}
 {"kata": "一致性", "frek": 19578, "status": "ada-kandidat"}
 {"kata": "万平方公里", "frek": 19579, "status": "kosong"}
@@ -19712,7 +19712,7 @@
 {"kata": "捐给", "frek": 19699, "status": "kosong"}
 {"kata": "掉头", "frek": 19700, "status": "kosong"}
 {"kata": "探亲", "frek": 19701, "status": "kosong"}
-{"kata": "探险家", "frek": 19702, "status": "kosong"}
+{"kata": "探险家", "frek": 19702, "status": "TERVERIFIKASI"}
 {"kata": "掳", "frek": 19703, "status": "kosong"}
 {"kata": "搏击", "frek": 19704, "status": "kosong"}
 {"kata": "搞砸", "frek": 19705, "status": "ada-kandidat"}
@@ -20463,7 +20463,7 @@
 {"kata": "党务", "frek": 20450, "status": "kosong"}
 {"kata": "入世", "frek": 20451, "status": "ada-kandidat"}
 {"kata": "全副武装", "frek": 20452, "status": "kosong"}
-{"kata": "公共汽车", "frek": 20453, "status": "ada-kandidat"}
+{"kata": "公共汽车", "frek": 20453, "status": "TERVERIFIKASI"}
 {"kata": "六天", "frek": 20454, "status": "kosong"}
 {"kata": "典籍", "frek": 20455, "status": "ada-kandidat"}
 {"kata": "内需", "frek": 20456, "status": "kosong"}
@@ -20576,7 +20576,7 @@
 {"kata": "提供商", "frek": 20563, "status": "kosong"}
 {"kata": "摆动", "frek": 20564, "status": "ada-kandidat"}
 {"kata": "放眼", "frek": 20565, "status": "ada-kandidat"}
-{"kata": "放肆", "frek": 20566, "status": "ada-kandidat"}
+{"kata": "放肆", "frek": 20566, "status": "TERVERIFIKASI"}
 {"kata": "教科", "frek": 20567, "status": "ada-kandidat"}
 {"kata": "教育厅", "frek": 20568, "status": "kosong"}
 {"kata": "整风", "frek": 20569, "status": "kosong"}
@@ -20918,7 +20918,7 @@
 {"kata": "第三位", "frek": 20905, "status": "kosong"}
 {"kata": "算不上", "frek": 20906, "status": "kosong"}
 {"kata": "管好", "frek": 20907, "status": "kosong"}
-{"kata": "紧要", "frek": 20908, "status": "kosong"}
+{"kata": "紧要", "frek": 20908, "status": "TERVERIFIKASI"}
 {"kata": "红烧", "frek": 20909, "status": "kosong"}
 {"kata": "纵观", "frek": 20910, "status": "kosong"}
 {"kata": "纸巾", "frek": 20911, "status": "kosong"}
@@ -20984,7 +20984,7 @@
 {"kata": "饭菜", "frek": 20971, "status": "TERVERIFIKASI"}
 {"kata": "驰", "frek": 20972, "status": "kosong"}
 {"kata": "高盛", "frek": 20973, "status": "kosong"}
-{"kata": "鬼神", "frek": 20974, "status": "ada-kandidat"}
+{"kata": "鬼神", "frek": 20974, "status": "TERVERIFIKASI"}
 {"kata": "麦子", "frek": 20975, "status": "kosong"}
 {"kata": "黔", "frek": 20976, "status": "ada-kandidat"}
 {"kata": "鼎", "frek": 20977, "status": "TERVERIFIKASI"}
@@ -21761,7 +21761,7 @@
 {"kata": "法术", "frek": 21748, "status": "kosong"}
 {"kata": "法王", "frek": 21749, "status": "ada-kandidat"}
 {"kata": "波特兰", "frek": 21750, "status": "kosong"}
-{"kata": "洗脸", "frek": 21751, "status": "ada-kandidat"}
+{"kata": "洗脸", "frek": 21751, "status": "TERVERIFIKASI"}
 {"kata": "深奥", "frek": 21752, "status": "kosong"}
 {"kata": "混为一谈", "frek": 21753, "status": "kosong"}
 {"kata": "渡假", "frek": 21754, "status": "kosong"}
@@ -22543,8 +22543,8 @@
 {"kata": "黄金周", "frek": 22531, "status": "kosong"}
 {"kata": "黑猫", "frek": 22532, "status": "kosong"}
 {"kata": "一团糟", "frek": 22533, "status": "ada-kandidat"}
-{"kata": "一打", "frek": 22534, "status": "ada-kandidat"}
-{"kata": "一月份", "frek": 22535, "status": "ada-kandidat"}
+{"kata": "一打", "frek": 22534, "status": "TERVERIFIKASI"}
+{"kata": "一月份", "frek": 22535, "status": "TERVERIFIKASI"}
 {"kata": "上届", "frek": 22536, "status": "kosong"}
 {"kata": "下葬", "frek": 22537, "status": "ada-kandidat"}
 {"kata": "不争", "frek": 22538, "status": "kosong"}
@@ -23109,7 +23109,7 @@
 {"kata": "疤痕", "frek": 23097, "status": "ada-kandidat"}
 {"kata": "病虫害", "frek": 23098, "status": "kosong"}
 {"kata": "痕", "frek": 23099, "status": "ada-kandidat"}
-{"kata": "的哥", "frek": 23100, "status": "ada-kandidat"}
+{"kata": "的哥", "frek": 23100, "status": "TERVERIFIKASI"}
 {"kata": "皇朝", "frek": 23101, "status": "ada-kandidat"}
 {"kata": "益智", "frek": 23102, "status": "ada-kandidat"}
 {"kata": "直率", "frek": 23103, "status": "kosong"}
@@ -24319,7 +24319,7 @@
 {"kata": "审阅", "frek": 24307, "status": "kosong"}
 {"kata": "密苏里州", "frek": 24308, "status": "kosong"}
 {"kata": "导管", "frek": 24309, "status": "ada-kandidat"}
-{"kata": "小女", "frek": 24310, "status": "ada-kandidat"}
+{"kata": "小女", "frek": 24310, "status": "TERVERIFIKASI"}
 {"kata": "小径", "frek": 24311, "status": "ada-kandidat"}
 {"kata": "小黑", "frek": 24312, "status": "kosong"}
 {"kata": "尤文图斯", "frek": 24313, "status": "kosong"}
@@ -26360,7 +26360,7 @@
 {"kata": "桑拿", "frek": 26348, "status": "ada-kandidat"}
 {"kata": "检定", "frek": 26349, "status": "kosong"}
 {"kata": "欠佳", "frek": 26350, "status": "ada-kandidat"}
-{"kata": "欠债", "frek": 26351, "status": "kosong"}
+{"kata": "欠债", "frek": 26351, "status": "TERVERIFIKASI"}
 {"kata": "次郎", "frek": 26352, "status": "kosong"}
 {"kata": "毒瘾", "frek": 26353, "status": "kosong"}
 {"kata": "比价", "frek": 26354, "status": "kosong"}
@@ -26512,7 +26512,7 @@
 {"kata": "中国青年报", "frek": 26500, "status": "kosong"}
 {"kata": "临安", "frek": 26501, "status": "kosong"}
 {"kata": "主治", "frek": 26502, "status": "ada-kandidat"}
-{"kata": "乐子", "frek": 26503, "status": "kosong"}
+{"kata": "乐子", "frek": 26503, "status": "TERVERIFIKASI"}
 {"kata": "事务局", "frek": 26504, "status": "kosong"}
 {"kata": "二年级", "frek": 26505, "status": "kosong"}
 {"kata": "云林", "frek": 26506, "status": "kosong"}
@@ -26635,7 +26635,7 @@
 {"kata": "尧", "frek": 26623, "status": "kosong"}
 {"kata": "屁事", "frek": 26624, "status": "ada-kandidat"}
 {"kata": "层楼", "frek": 26625, "status": "kosong"}
-{"kata": "山田", "frek": 26626, "status": "ada-kandidat"}
+{"kata": "山田", "frek": 26626, "status": "TERVERIFIKASI"}
 {"kata": "巫山", "frek": 26627, "status": "kosong"}
 {"kata": "巴勒斯坦人", "frek": 26628, "status": "kosong"}
 {"kata": "巴恩斯", "frek": 26629, "status": "kosong"}
@@ -26822,7 +26822,7 @@
 {"kata": "远去", "frek": 26810, "status": "kosong"}
 {"kata": "逊色", "frek": 26811, "status": "kosong"}
 {"kata": "那不勒斯", "frek": 26812, "status": "kosong"}
-{"kata": "酷爱", "frek": 26813, "status": "kosong"}
+{"kata": "酷爱", "frek": 26813, "status": "TERVERIFIKASI"}
 {"kata": "链子", "frek": 26814, "status": "ada-kandidat"}
 {"kata": "错位", "frek": 26815, "status": "kosong"}
 {"kata": "锯齿", "frek": 26816, "status": "kosong"}
@@ -27770,7 +27770,7 @@
 {"kata": "撕下", "frek": 27758, "status": "ada-kandidat"}
 {"kata": "撤走", "frek": 27759, "status": "kosong"}
 {"kata": "收编", "frek": 27760, "status": "kosong"}
-{"kata": "改天", "frek": 27761, "status": "ada-kandidat"}
+{"kata": "改天", "frek": 27761, "status": "TERVERIFIKASI"}
 {"kata": "政务院", "frek": 27762, "status": "kosong"}
 {"kata": "故事情节", "frek": 27763, "status": "kosong"}
 {"kata": "数一数二", "frek": 27764, "status": "kosong"}
@@ -29485,7 +29485,7 @@
 {"kata": "团团", "frek": 29473, "status": "kosong"}
 {"kata": "国语版", "frek": 29474, "status": "kosong"}
 {"kata": "国防军", "frek": 29475, "status": "kosong"}
-{"kata": "国际象棋", "frek": 29476, "status": "kosong"}
+{"kata": "国际象棋", "frek": 29476, "status": "TERVERIFIKASI"}
 {"kata": "图拉", "frek": 29477, "status": "kosong"}
 {"kata": "圆梦", "frek": 29478, "status": "kosong"}
 {"kata": "在此期间", "frek": 29479, "status": "kosong"}
@@ -29600,7 +29600,7 @@
 {"kata": "武松", "frek": 29588, "status": "kosong"}
 {"kata": "比萨饼", "frek": 29589, "status": "kosong"}
 {"kata": "毯", "frek": 29590, "status": "ada-kandidat"}
-{"kata": "毯子", "frek": 29591, "status": "ada-kandidat"}
+{"kata": "毯子", "frek": 29591, "status": "TERVERIFIKASI"}
 {"kata": "气垫", "frek": 29592, "status": "ada-kandidat"}
 {"kata": "水边", "frek": 29593, "status": "kosong"}
 {"kata": "求爱", "frek": 29594, "status": "ada-kandidat"}
@@ -29762,7 +29762,7 @@
 {"kata": "领导力", "frek": 29750, "status": "kosong"}
 {"kata": "颠", "frek": 29751, "status": "kosong"}
 {"kata": "风湿", "frek": 29752, "status": "TERVERIFIKASI"}
-{"kata": "食物中毒", "frek": 29753, "status": "ada-kandidat"}
+{"kata": "食物中毒", "frek": 29753, "status": "TERVERIFIKASI"}
 {"kata": "食用油", "frek": 29754, "status": "ada-kandidat"}
 {"kata": "首期", "frek": 29755, "status": "ada-kandidat"}
 {"kata": "首级", "frek": 29756, "status": "kosong"}
@@ -31710,7 +31710,7 @@
 {"kata": "选任", "frek": 31698, "status": "kosong"}
 {"kata": "递送", "frek": 31699, "status": "ada-kandidat"}
 {"kata": "逝者", "frek": 31700, "status": "ada-kandidat"}
-{"kata": "造物主", "frek": 31701, "status": "ada-kandidat"}
+{"kata": "造物主", "frek": 31701, "status": "TERVERIFIKASI"}
 {"kata": "逼供", "frek": 31702, "status": "ada-kandidat"}
 {"kata": "道路交通", "frek": 31703, "status": "kosong"}
 {"kata": "避风港", "frek": 31704, "status": "ada-kandidat"}
@@ -34231,7 +34231,7 @@
 {"kata": "上皮", "frek": 34219, "status": "ada-kandidat"}
 {"kata": "不以为意", "frek": 34220, "status": "kosong"}
 {"kata": "不成问题", "frek": 34221, "status": "kosong"}
-{"kata": "不用谢", "frek": 34222, "status": "kosong"}
+{"kata": "不用谢", "frek": 34222, "status": "TERVERIFIKASI"}
 {"kata": "世俗化", "frek": 34223, "status": "kosong"}
 {"kata": "世卫", "frek": 34224, "status": "kosong"}
 {"kata": "东南角", "frek": 34225, "status": "kosong"}
@@ -36286,7 +36286,7 @@
 {"kata": "西昌", "frek": 36274, "status": "kosong"}
 {"kata": "西沙群岛", "frek": 36275, "status": "kosong"}
 {"kata": "解码器", "frek": 36276, "status": "kosong"}
-{"kata": "试穿", "frek": 36277, "status": "kosong"}
+{"kata": "试穿", "frek": 36277, "status": "TERVERIFIKASI"}
 {"kata": "试管", "frek": 36278, "status": "kosong"}
 {"kata": "诺福克", "frek": 36279, "status": "kosong"}
 {"kata": "读卖新闻", "frek": 36280, "status": "kosong"}
@@ -37534,7 +37534,7 @@
 {"kata": "烹", "frek": 37522, "status": "ada-kandidat"}
 {"kata": "然则", "frek": 37523, "status": "kosong"}
 {"kata": "熙宁", "frek": 37524, "status": "kosong"}
-{"kata": "爬行动物", "frek": 37525, "status": "ada-kandidat"}
+{"kata": "爬行动物", "frek": 37525, "status": "TERVERIFIKASI"}
 {"kata": "爱知县", "frek": 37526, "status": "kosong"}
 {"kata": "版税", "frek": 37527, "status": "TERVERIFIKASI"}
 {"kata": "特种兵", "frek": 37528, "status": "kosong"}
@@ -41471,7 +41471,7 @@
 {"kata": "名胜古迹", "frek": 41459, "status": "kosong"}
 {"kata": "后会有期", "frek": 41460, "status": "kosong"}
 {"kata": "君主立宪制", "frek": 41461, "status": "kosong"}
-{"kata": "听讲", "frek": 41462, "status": "kosong"}
+{"kata": "听讲", "frek": 41462, "status": "TERVERIFIKASI"}
 {"kata": "吹哨", "frek": 41463, "status": "ada-kandidat"}
 {"kata": "呜呼", "frek": 41464, "status": "kosong"}
 {"kata": "商都", "frek": 41465, "status": "ada-kandidat"}
@@ -43155,7 +43155,7 @@
 {"kata": "环保署", "frek": 43143, "status": "kosong"}
 {"kata": "环绕着", "frek": 43144, "status": "kosong"}
 {"kata": "珈", "frek": 43145, "status": "kosong"}
-{"kata": "球拍", "frek": 43146, "status": "ada-kandidat"}
+{"kata": "球拍", "frek": 43146, "status": "TERVERIFIKASI"}
 {"kata": "球蛋白", "frek": 43147, "status": "kosong"}
 {"kata": "理器", "frek": 43148, "status": "kosong"}
 {"kata": "理论体系", "frek": 43149, "status": "kosong"}
@@ -44148,7 +44148,7 @@
 {"kata": "相互尊重", "frek": 44136, "status": "kosong"}
 {"kata": "真命天子", "frek": 44137, "status": "ada-kandidat"}
 {"kata": "眼影", "frek": 44138, "status": "ada-kandidat"}
-{"kata": "砂糖", "frek": 44139, "status": "ada-kandidat"}
+{"kata": "砂糖", "frek": 44139, "status": "TERVERIFIKASI"}
 {"kata": "碑亭", "frek": 44140, "status": "ada-kandidat"}
 {"kata": "碾碎", "frek": 44141, "status": "ada-kandidat"}
 {"kata": "礼乐", "frek": 44142, "status": "kosong"}
@@ -44352,7 +44352,7 @@
 {"kata": "净化器", "frek": 44340, "status": "kosong"}
 {"kata": "凝视着", "frek": 44341, "status": "kosong"}
 {"kata": "凯歌", "frek": 44342, "status": "kosong"}
-{"kata": "出神", "frek": 44343, "status": "ada-kandidat"}
+{"kata": "出神", "frek": 44343, "status": "TERVERIFIKASI"}
 {"kata": "分子结构", "frek": 44344, "status": "kosong"}
 {"kata": "切沃", "frek": 44345, "status": "kosong"}
 {"kata": "利尿", "frek": 44346, "status": "TERVERIFIKASI"}
@@ -45284,7 +45284,7 @@
 {"kata": "铸成", "frek": 45272, "status": "kosong"}
 {"kata": "镣铐", "frek": 45273, "status": "ada-kandidat"}
 {"kata": "长宽", "frek": 45274, "status": "kosong"}
-{"kata": "问路", "frek": 45275, "status": "kosong"}
+{"kata": "问路", "frek": 45275, "status": "TERVERIFIKASI"}
 {"kata": "防部", "frek": 45276, "status": "kosong"}
 {"kata": "阳光灿烂", "frek": 45277, "status": "kosong"}
 {"kata": "阳历", "frek": 45278, "status": "ada-kandidat"}
@@ -46652,7 +46652,7 @@
 {"kata": "确凿证据", "frek": 46640, "status": "kosong"}
 {"kata": "碓", "frek": 46641, "status": "ada-kandidat"}
 {"kata": "碲", "frek": 46642, "status": "kosong"}
-{"kata": "礼拜五", "frek": 46643, "status": "ada-kandidat"}
+{"kata": "礼拜五", "frek": 46643, "status": "TERVERIFIKASI"}
 {"kata": "礼拜六", "frek": 46644, "status": "ada-kandidat"}
 {"kata": "祛斑", "frek": 46645, "status": "ada-kandidat"}
 {"kata": "神谷", "frek": 46646, "status": "kosong"}
@@ -50865,7 +50865,7 @@
 {"kata": "措词", "frek": 50854, "status": "kosong"}
 {"kata": "提货", "frek": 50855, "status": "kosong"}
 {"kata": "插足", "frek": 50856, "status": "ada-kandidat"}
-{"kata": "搬动", "frek": 50857, "status": "kosong"}
+{"kata": "搬动", "frek": 50857, "status": "TERVERIFIKASI"}
 {"kata": "摩拉维亚", "frek": 50858, "status": "kosong"}
 {"kata": "擢升", "frek": 50859, "status": "ada-kandidat"}
 {"kata": "收网", "frek": 50860, "status": "kosong"}
@@ -51764,7 +51764,7 @@
 {"kata": "僻", "frek": 51753, "status": "ada-kandidat"}
 {"kata": "光山县", "frek": 51754, "status": "kosong"}
 {"kata": "光鲜亮丽", "frek": 51755, "status": "kosong"}
-{"kata": "入乡随俗", "frek": 51756, "status": "kosong"}
+{"kata": "入乡随俗", "frek": 51756, "status": "TERVERIFIKASI"}
 {"kata": "全面推行", "frek": 51757, "status": "kosong"}
 {"kata": "全高清", "frek": 51758, "status": "ada-kandidat"}
 {"kata": "八宝", "frek": 51759, "status": "kosong"}
@@ -52889,7 +52889,7 @@
 {"kata": "务工人员", "frek": 52878, "status": "kosong"}
 {"kata": "劻", "frek": 52879, "status": "kosong"}
 {"kata": "募股", "frek": 52880, "status": "ada-kandidat"}
-{"kata": "包被", "frek": 52881, "status": "kosong"}
+{"kata": "包被", "frek": 52881, "status": "TERVERIFIKASI"}
 {"kata": "北街", "frek": 52882, "status": "kosong"}
 {"kata": "十七世纪", "frek": 52883, "status": "kosong"}
 {"kata": "半叶", "frek": 52884, "status": "kosong"}
@@ -56235,7 +56235,7 @@
 {"kata": "责任编辑", "frek": 56224, "status": "kosong"}
 {"kata": "货到付款", "frek": 56225, "status": "kosong"}
 {"kata": "贫户", "frek": 56226, "status": "kosong"}
-{"kata": "购物袋", "frek": 56227, "status": "kosong"}
+{"kata": "购物袋", "frek": 56227, "status": "TERVERIFIKASI"}
 {"kata": "贯注", "frek": 56228, "status": "kosong"}
 {"kata": "资本金", "frek": 56229, "status": "kosong"}
 {"kata": "资金投入", "frek": 56230, "status": "kosong"}
@@ -65686,7 +65686,7 @@
 {"kata": "瞽", "frek": 65675, "status": "ada-kandidat"}
 {"kata": "砸坏", "frek": 65676, "status": "kosong"}
 {"kata": "硕士论文", "frek": 65677, "status": "kosong"}
-{"kata": "礼拜四", "frek": 65678, "status": "ada-kandidat"}
+{"kata": "礼拜四", "frek": 65678, "status": "TERVERIFIKASI"}
 {"kata": "祝你幸福", "frek": 65679, "status": "kosong"}
 {"kata": "神怪", "frek": 65680, "status": "ada-kandidat"}
 {"kata": "神经科", "frek": 65681, "status": "kosong"}
@@ -73409,7 +73409,7 @@
 {"kata": "洪大", "frek": 73398, "status": "kosong"}
 {"kata": "流涕", "frek": 73399, "status": "ada-kandidat"}
 {"kata": "流行起来", "frek": 73400, "status": "kosong"}
-{"kata": "浇花", "frek": 73401, "status": "kosong"}
+{"kata": "浇花", "frek": 73401, "status": "TERVERIFIKASI"}
 {"kata": "浪涌", "frek": 73402, "status": "kosong"}
 {"kata": "海獭", "frek": 73403, "status": "kosong"}
 {"kata": "海砂", "frek": 73404, "status": "kosong"}
@@ -137422,7 +137422,7 @@
 {"kata": "警告牌", "frek": 137411, "status": "kosong"}
 {"kata": "计件工资", "frek": 137412, "status": "kosong"}
 {"kata": "计算环境", "frek": 137413, "status": "kosong"}
-{"kata": "认账", "frek": 137414, "status": "kosong"}
+{"kata": "认账", "frek": 137414, "status": "TERVERIFIKASI"}
 {"kata": "记分员", "frek": 137415, "status": "kosong"}
 {"kata": "讲演会", "frek": 137416, "status": "kosong"}
 {"kata": "许留山", "frek": 137417, "status": "kosong"}
@@ -161501,7 +161501,7 @@
 {"kata": "女流之辈", "frek": 161490, "status": "kosong"}
 {"kata": "奴隶起义", "frek": 161491, "status": "kosong"}
 {"kata": "好利来", "frek": 161492, "status": "kosong"}
-{"kata": "好好儿", "frek": 161493, "status": "kosong"}
+{"kata": "好好儿", "frek": 161493, "status": "TERVERIFIKASI"}
 {"kata": "好色的人", "frek": 161494, "status": "kosong"}
 {"kata": "如箭在弦", "frek": 161495, "status": "kosong"}
 {"kata": "妄作", "frek": 161496, "status": "ada-kandidat"}
@@ -229065,7 +229065,7 @@
 {"kata": "闪露", "frek": 999999, "status": "kosong"}
 {"kata": "闪音", "frek": 999999, "status": "kosong"}
 {"kata": "闪𫞠", "frek": 999999, "status": "kosong"}
-{"kata": "闭上", "frek": 999999, "status": "kosong"}
+{"kata": "闭上", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "闭上嘴巴", "frek": 999999, "status": "kosong"}
 {"kata": "闭会祈祷", "frek": 999999, "status": "kosong"}
 {"kata": "闭关政策", "frek": 999999, "status": "kosong"}
@@ -278221,7 +278221,7 @@
 {"kata": "上操", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "上擺", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "上數", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "上文", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "上文", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "上文下理", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "上斋", "frek": 999999, "status": "kosong"}
 {"kata": "上斜", "frek": 999999, "status": "ada-kandidat"}
@@ -278687,7 +278687,7 @@
 {"kata": "下丘", "frek": 999999, "status": "kosong"}
 {"kata": "下丘脑+的", "frek": 999999, "status": "kosong"}
 {"kata": "下丘腦", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "下个", "frek": 999999, "status": "kosong"}
+{"kata": "下个", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "下中農", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "下中音", "frek": 999999, "status": "kosong"}
 {"kata": "下主音", "frek": 999999, "status": "kosong"}
@@ -280034,7 +280034,7 @@
 {"kata": "不履行责任", "frek": 999999, "status": "kosong"}
 {"kata": "不差", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "不差累黍", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "不带", "frek": 999999, "status": "kosong"}
+{"kata": "不带", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "不带感情+的", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "不带电", "frek": 999999, "status": "kosong"}
 {"kata": "不带电+的", "frek": 999999, "status": "kosong"}
@@ -289661,7 +289661,7 @@
 {"kata": "他殺", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "他汀", "frek": 999999, "status": "kosong"}
 {"kata": "他生", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "他用", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "他用", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "他稱", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "他笔", "frek": 999999, "status": "kosong"}
 {"kata": "他筆", "frek": 999999, "status": "ada-kandidat"}

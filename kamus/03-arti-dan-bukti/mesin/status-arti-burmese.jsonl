@@ -139,7 +139,7 @@
 {"kata": "ဟမ", "frek": 1, "status": "kosong"}
 {"kata": "အဆ", "frek": 1, "status": "ada-kandidat"}
 {"kata": "အပ", "frek": 1, "status": "TERVERIFIKASI"}
-{"kata": "အသက", "frek": 1, "status": "ada-kandidat"}
+{"kata": "အသက", "frek": 1, "status": "TERVERIFIKASI"}
 {"kata": "အဟ", "frek": 1, "status": "kosong"}
 {"kata": "အဦသည", "frek": 1, "status": "kosong"}
 {"kata": "air", "frek": 2, "status": "kosong"}
@@ -254,7 +254,7 @@
 {"kata": "dia", "frek": 6, "status": "kosong"}
 {"kata": "kamu", "frek": 6, "status": "kosong"}
 {"kata": "selamat", "frek": 6, "status": "kosong"}
-{"kata": "ကယ", "frek": 6, "status": "ada-kandidat"}
+{"kata": "ကယ", "frek": 6, "status": "TERVERIFIKASI"}
 {"kata": "မည", "frek": 6, "status": "ada-kandidat"}
 {"kata": "apa", "frek": 7, "status": "kosong"}
 {"kata": "ခင", "frek": 7, "status": "ada-kandidat"}
@@ -1361,7 +1361,7 @@
 {"kata": "ဂယ်လက်ဆီ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဂီယာ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဂရင်းလန်", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ဂရုစိုက်", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ဂရုစိုက်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဂရုတစိုက်", "frek": 999999, "status": "kosong"}
 {"kata": "ဂရိတ်ဗြိတိန်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဂရန်", "frek": 999999, "status": "kosong"}
@@ -2488,7 +2488,7 @@
 {"kata": "တို့များ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "တံမြက်စည်း", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "တယ်လင်း", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "တယ်လီဖုန်း", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "တယ်လီဖုန်း", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "တယ်လီဗီးရှင်း", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "တယော", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "တရ", "frek": 999999, "status": "ada-kandidat"}
@@ -3103,7 +3103,7 @@
 {"kata": "နို့ပူတင်း", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "နပန်း", "frek": 999999, "status": "kosong"}
 {"kata": "နပုလ္လိင်", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "နိပါတ်", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "နိပါတ်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "နံပါတ်ဖိုး", "frek": 999999, "status": "kosong"}
 {"kata": "နိပေါ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "နံပြား", "frek": 999999, "status": "ada-kandidat"}
@@ -3744,7 +3744,7 @@
 {"kata": "ပျော်ပျော်", "frek": 999999, "status": "kosong"}
 {"kata": "ပျော်ရွှင်မှု", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ပျိုး", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ပြ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ပြ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ပြက်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ပြက္ခဒိန်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ပြခန်း", "frek": 999999, "status": "ada-kandidat"}
@@ -5009,7 +5009,7 @@
 {"kata": "ယေဘုယျ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ယေရှု", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ယေရေဗန်", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "ယောက်", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ယောက်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ယောက္ခ", "frek": 999999, "status": "kosong"}
 {"kata": "ယောက္ခထီး", "frek": 999999, "status": "kosong"}
 {"kata": "ယောက္ခမ", "frek": 999999, "status": "kosong"}
@@ -6555,7 +6555,7 @@
 {"kata": "ဟိုင်းအီနာ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဟစ်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဟစ်တလာ", "frek": 999999, "status": "kosong"}
-{"kata": "ဟိတ်", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "ဟိတ်", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "ဟုတ်ကဲ့", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဟတ်ဇ်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "ဟုတ်တာပေါ့", "frek": 999999, "status": "ada-kandidat"}
@@ -7215,7 +7215,7 @@
 {"kata": "အမဲလိုက်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "အိမ်လည်", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "အိမ်သူ", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "အိမ်သာ", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "အိမ်သာ", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "အိမ်သာသုံးစက္ကူ", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "အမဲသား", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "အမဲသားမစားပါဘူး", "frek": 999999, "status": "TERVERIFIKASI"}

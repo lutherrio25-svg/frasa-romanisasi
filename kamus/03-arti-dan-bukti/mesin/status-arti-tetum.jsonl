@@ -56,7 +56,7 @@
 {"kata": "baik", "frek": 2, "status": "kosong"}
 {"kata": "bee", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "boot", "frek": 2, "status": "TERVERIFIKASI"}
-{"kata": "bulak", "frek": 2, "status": "kosong"}
+{"kata": "bulak", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "busa", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "dua", "frek": 2, "status": "kosong"}
 {"kata": "eskola", "frek": 2, "status": "TERVERIFIKASI"}
@@ -88,7 +88,7 @@
 {"kata": "ualu", "frek": 2, "status": "TERVERIFIKASI"}
 {"kata": "apakah", "frek": 3, "status": "kosong"}
 {"kata": "hau", "frek": 3, "status": "TERVERIFIKASI"}
-{"kata": "hodi", "frek": 3, "status": "kosong"}
+{"kata": "hodi", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "kamu", "frek": 3, "status": "kosong"}
 {"kata": "koalia", "frek": 3, "status": "TERVERIFIKASI"}
 {"kata": "lima", "frek": 3, "status": "TERVERIFIKASI"}

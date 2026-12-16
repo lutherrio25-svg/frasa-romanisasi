@@ -3,7 +3,7 @@
 > **Disusun ulang 2026-12-13 menurut URUTAN FUNGSIONAL** — urutan cara mesin
 > (`../mesin/terjemahan.py`) benar-benar memakai datanya, bukan urutan
 > abjad/visi. Angka = verifikasi programatik 2026-12-15.
-> **14 bahasa** · bank **148.564 baris** [118.580 berarti] · kalimat **3.588** ·
+> **14 bahasa** · bank **151.531 baris** [118.580 berarti] · kalimat **3.588** ·
 > label **382.553** · POS **1.636.583** · inventaris **4.351.371** ·
 > bench **0,415/0,387** [bigram 0,109] vs Google 0,641/0,635 [n=834, offline].
 
@@ -41,7 +41,7 @@ MASUKAN (teks sumber)
 | **1** | [`00-karakter/`](00-karakter/) | normalisasi & identifikasi skrip masukan | 60 aksara · 2.247 titik angka/119 blok · P\*860 + S\*8.760 (UCD 18.0.0) · peta 7 kelas + 12 jebakan |
 | **2** | [`04-tata-bahasa/`](04-tata-bahasa/) **(label)** | tameng nama saat tokenisasi | label 14 bahasa **382.553** entri [nama/toponim/merek = jangan diterjemahkan] |
 | **2** | [`05-perluasan-frekuensi/`](05-perluasan-frekuensi/) **(inventaris)** | kamus segmentasi km/lo/my + tier T1-T3 | inventaris **4.351.371** baris [kata+Frek] · kandidat-perluasan [antrian terukur] |
-| **2–3** | [`07-terverifikasi/`](07-terverifikasi/) | leksikon utama + kunci jawaban verifikasi | **148.564 baris** 14 bahasa · `Kata · Romanisasi · Arti · Frek` · makna tunggal |
+| **2–3** | [`07-terverifikasi/`](07-terverifikasi/) | leksikon utama + kunci jawaban verifikasi | **151.531 baris** 14 bahasa · `Kata · Romanisasi · Arti · Frek` · makna tunggal |
 | **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.583** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
 | **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` **2.719.450** rekaman kandidat PERLU VERIFIKASI · jejak promosi terukur |
 | **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **3.588 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
