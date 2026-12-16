@@ -835,6 +835,7 @@ _KONTEKS = []          # kata terakhir yang sudah diterjemahkan (utk bigram)
 # === WSD kolokasi-pmi [laboratorium/mesin/kolokasi-pmi-<kode>.jsonl] =========
 # HANYA jalur multi-kandidat; exact-match / arti bank / gloss tak tersentuh.
 # Loader lazy + try/except: file hilang atau kosong -> perilaku lama utuh.
+_PMI_MIN = 7.0        # [tuning WSD 2026-12-16] ambang PMI (skala log) utk WSD
 _WIN = [[], -1]         # (tokens sumber, indeks) -> jendela +/-2 utk WSD
 _KOLOK = {}
 
@@ -881,20 +882,21 @@ def _akar_id(w):
 
 
 def _cocok_id(a, b):
+    """Cocok kandidat WSD: EXACT / STEM saja [tuning 2026-12-16].
+    Substring dibuang — terlalu longgar, bikin flip WSD meleset."""
     a, b = norm(a.lower()), norm(b.lower())
     if not a or not b:
         return False
-    if a == b or (len(b) >= 4 and (b in a or a in b)):
+    if a == b:
         return True
-    aa, bb = _akar_id(a), _akar_id(b)
-    return aa == bb or (len(bb) >= 4 and (bb in aa or aa in bb))
-
-
+    return _akar_id(a) == _akar_id(b)
 def _wsd(kode, kunci_kata, kand):
     """WSD kolokasi-pmi, HANYA bila kata punya >1 kandidat: ada tetangga dalam
     jendela +/-2 token yang cocok dengan kunci kolokasi ['kata'+'tetangga'] ->
     pilih 'pilihan' ber-PMI tertinggi yang cocok dengan kandidat. None =
     perilaku lama (_rank_kand) utuh."""
+    if os.environ.get("FRASA_WSD") != "1":   # DEFAULT OFF [pola uroman FRASA_UROMAN]
+        return None                          # flip WSD meleset: prec 0,453->0,445
     if len(kand) <= 1:
         return None
     toks, i = _WIN
@@ -914,6 +916,7 @@ def _wsd(kode, kunci_kata, kand):
         return None
     terbaik, skor = None, None
     for pil, pmi in baris:                                # PMI tertinggi menang
+        if pmi < _PMI_MIN: continue   # ambang PMI [tuning 2026-12-16]
         for c in kand:
             if not _cocok_id(c, pil):
                 continue
