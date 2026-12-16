@@ -899,6 +899,93 @@ def _cocok_id(a, b):
     if a == b:
         return True
     return _akar_id(a) == _akar_id(b)
+_CACHE_KL = {}
+def _kamus_luar(kode):
+    """Kamus-luar [kamus/03-arti-dan-bukti/mesin/kamus-luar-<bhs>.jsonl] —
+    kunci multi-kata ber-spasi ['\u0e01 \u0e01\u0e32'] + glosa. Sumber cadangan lookup frasa-unit;
+    glosa kamus-luar = definisi Inggris mentah, jadi hanya padanan ber-kata
+    Indonesia asli [frek-ind >= 1, kaidah bangun_frasa_03] yang boleh lolos —
+    sisanya tak boleh bocor ke keluaran id."""
+    if kode in _CACHE_KL:
+        return _CACHE_KL[kode]
+    h = {}
+    nama = KODE_FILE.get(kode, kode)
+    d = os.path.join(KAMUS, "03-arti-dan-bukti", "mesin")
+    try:
+        for f in sorted(os.listdir(d)):
+            if f.startswith("kamus-luar-%s-" % nama) and f.endswith(".jsonl"):
+                for ln in io.open(os.path.join(d, f), encoding="utf-8").read().splitlines():
+                    try:
+                        r = json.loads(ln)
+                    except Exception:
+                        continue
+                    k = _kunci(kode, r.get("kata") or "")
+                    v = r.get("pilihan") or []
+                    if k and v and k not in h:
+                        h[k] = [str(x) for x in v]
+    except Exception:
+        pass
+    _CACHE_KL[kode] = h
+    return h
+
+
+def _kata_indonesia(teks):
+    """True bila minimal satu kata Indonesia asli [frek-ind] — saring glosa
+    Inggris kamus-luar [padanan wajib kata Indonesia asli]."""
+    global _FREK_IND
+    if _FREK_IND is None:
+        _paling_lazim(["x"])                     # pemicu muat frek-ind
+    if not _FREK_IND:
+        return True
+    return any(x in _FREK_IND for x in str(teks).lower().split())
+
+
+def _cari_unit(kode, toks, i):
+    """LOOKUP FRASA-UNIT [gelombang L]: gabungan 2-3 token BERURUTAN dicari
+    dulu SEBELUM jalur per kata — bentuk segmen ['\u0e42\u0e17\u0e23'+'\u0e2b\u0e32' -> '\u0e42\u0e17\u0e23\u0e2b\u0e32']
+    maupun bentuk ber-spasi [kunci multi-kata kamus-luar / frasa belajar].
+    Sumber: bank 07 + kamus-luar + _FRASA_BELAJAR [urut itu]. Nilai = daftar
+    kandidat unik utk _rank_kand di pemanggil; None = jatuh ke lookup kata."""
+    n = len(toks)
+    bank = muat(kode)[0]
+    kl = _kamus_luar(kode)
+    bel = _FRASA_BELAJAR(kode)
+    for L in (3, 2):
+        if i + L > n:
+            continue
+        potong = toks[i:i + L]
+        kunci2 = list(dict.fromkeys([_kunci(kode, "".join(potong)),
+                                     " ".join(_kunci(kode, x) for x in potong)]))
+        for sumber in (0, 1, 2):       # bank 07 > kamus-luar > frasa belajar
+            alts = []                          # (kandidat, dari_kamus_luar)
+            for kk in kunci2:
+                if sumber == 0:
+                    isi = bank.get(kk)
+                    if isi:
+                        for c in str(isi[1]).split(","):
+                            c = _bersih_kandidat(c)
+                            if c and c != "\u2014":
+                                alts.append((c, False))
+                elif sumber == 1:
+                    for c in (kl.get(kk) or []):
+                        alts.append((_bersih_kandidat(c), True))
+                else:
+                    for c in (bel.get(kk) or []):
+                        alts.append((str(c), False))
+            unik = []
+            for a, dari_kl in alts:
+                if not a or a in unik:
+                    continue
+                if any(c.isalpha() and not c.isascii() for c in a):
+                    continue                # fragmen non-Latin bocor -> buang
+                if dari_kl and not _kata_indonesia(a):
+                    continue                # glosa Inggris kamus-luar -> buang
+                unik.append(a)
+            if unik:
+                return (L, unik)
+    return None
+
+
 def _wsd(kode, kunci_kata, kand):
     """WSD kolokasi-pmi, HANYA bila kata punya >1 kandidat: ada tetangga dalam
     jendela +/-2 token yang cocok dengan kunci kolokasi ['kata'+'tetangga'] ->
@@ -2385,6 +2472,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                     if kk in frasa:
                         cocok = (L, frasa[kk])
                         break
+            if not cocok:
+                cocok = _cari_unit(kode, toks, i)   # frasa-unit 2-3 token [gelombang L]
             if not cocok:
                 bel = _FRASA_BELAJAR(kode)
                 if bel:
