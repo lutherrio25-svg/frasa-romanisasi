@@ -832,6 +832,97 @@ def _rank_kand(kand, prev):
 _CACHE_EN = {}
 _KONTEKS = []          # kata terakhir yang sudah diterjemahkan (utk bigram)
 
+# === WSD kolokasi-pmi [laboratorium/mesin/kolokasi-pmi-<kode>.jsonl] =========
+# HANYA jalur multi-kandidat; exact-match / arti bank / gloss tak tersentuh.
+# Loader lazy + try/except: file hilang atau kosong -> perilaku lama utuh.
+_WIN = [[], -1]         # (tokens sumber, indeks) -> jendela +/-2 utk WSD
+_KOLOK = {}
+
+
+def _kolok(kode):
+    """{kata: [(pilihan, skor PMI), ...]} dari kolokasi-pmi-<kode>.jsonl.
+    File tak ada / gagal dibaca = {} = fallback ke perilaku lookup lama."""
+    if kode in _KOLOK:
+        return _KOLOK[kode]
+    t = {}
+    try:
+        for root in (_DATA, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))):
+            f = os.path.join(root, "laboratorium", "mesin", "kolokasi-pmi-%s.jsonl" % kode)
+            if os.path.isfile(f):
+                for ln in io.open(f, encoding="utf-8").read().splitlines():
+                    try:
+                        r = json.loads(ln)
+                    except Exception:
+                        continue
+                    pas, sk = r.get("pilihan") or [], r.get("skor") or []
+                    if r.get("kata") and pas:
+                        t.setdefault(_kunci(kode, r["kata"]), []).extend(
+                            zip(pas, sk + [0.0] * len(pas)))
+                break
+    except Exception:
+        t = {}
+    _KOLOK[kode] = t
+    return t
+
+
+def _akar_id(w):
+    """Kupas awalan/akhiran ID kasar: 'menelepon' ~ 'telepon', 'berlari' ~ 'lari'."""
+    w = norm(w.lower())
+    for pre in ("memper", "diper", "peny", "meny", "peng", "meng", "pem", "mem",
+                "pen", "men", "per", "ber", "ter", "di", "ke", "se", "me", "pe"):
+        if w.startswith(pre) and len(w) - len(pre) >= 4:
+            w = w[len(pre):]
+            break
+    for suf in ("nya", "lah", "kah", "kan", "an", "i"):
+        if w.endswith(suf) and len(w) - len(suf) >= 4:
+            w = w[:-len(suf)]
+            break
+    return w
+
+
+def _cocok_id(a, b):
+    a, b = norm(a.lower()), norm(b.lower())
+    if not a or not b:
+        return False
+    if a == b or (len(b) >= 4 and (b in a or a in b)):
+        return True
+    aa, bb = _akar_id(a), _akar_id(b)
+    return aa == bb or (len(bb) >= 4 and (bb in aa or aa in bb))
+
+
+def _wsd(kode, kunci_kata, kand):
+    """WSD kolokasi-pmi, HANYA bila kata punya >1 kandidat: ada tetangga dalam
+    jendela +/-2 token yang cocok dengan kunci kolokasi ['kata'+'tetangga'] ->
+    pilih 'pilihan' ber-PMI tertinggi yang cocok dengan kandidat. None =
+    perilaku lama (_rank_kand) utuh."""
+    if len(kand) <= 1:
+        return None
+    toks, i = _WIN
+    if not toks or not (0 <= i < len(toks)):
+        return None
+    t = _kolok(kode)
+    if not t:
+        return None
+    tetangga = [_kunci(kode, toks[j]) for j in range(max(0, i - 2),
+                min(len(toks), i + 3)) if j != i]
+    if not tetangga:
+        return None
+    baris = list(t.get(_kunci(kode, kunci_kata), ()))     # kunci 'kata'
+    for n in tetangga:                                    # kunci 'tetangga'
+        baris.extend(t.get(n, ()))
+    if not baris:
+        return None
+    terbaik, skor = None, None
+    for pil, pmi in baris:                                # PMI tertinggi menang
+        for c in kand:
+            if not _cocok_id(c, pil):
+                continue
+            # skor PMI dulu; seri -> padanan lebih spesifik (lebih panjang)
+            if skor is None or (pmi, len(c)) > (skor, len(terbaik)):
+                terbaik, skor = c, pmi
+    return terbaik
+
+
 
 def _muat_en(kode):
     """(kandidat_en, terpilih_en, id2en) — padanan EN dari 03/mesin/padanan-en-*."""
@@ -1093,9 +1184,9 @@ def _pilih(kode, k, g):
     if g and kand:                               # kandidat POS-cocok -> paling lancar
         cocok = [c for c in kand if g in pos_id.get(norm(c), set())]
         if cocok:
-            return _rank_kand(cocok, _KONTEKS[0] if _KONTEKS else "")
+            return _wsd(kode, k, cocok) or _rank_kand(cocok, _KONTEKS[0] if _KONTEKS else "")
     if kand:
-        return pilihan.get(k) or _rank_kand(kand, _KONTEKS[0] if _KONTEKS else "")
+        return pilihan.get(k) or _wsd(kode, k, kand) or _rank_kand(kand, _KONTEKS[0] if _KONTEKS else "")
     return arti or None
 
 
@@ -2147,6 +2238,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 i += 1
                 continue
             opsi = []
+            _WIN[:] = [toks, i]   # jendela sumber utk WSD kolokasi-pmi
             bank_k, _, kand_k, pil_k, _, _ = muat(kode)
             punya_utuh = bool(bank_k.get(k, ("", ""))[1] not in ("", "\u2014")) \
                          or bool(bank_k.get(kn or "\x00", ("", ""))[1] not in ("", "\u2014"))
@@ -2249,7 +2341,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 if not terkunci:
                     titik.append((len(kata), opsi[:4]))
             # id: kata ASLI = maknanya sendiri; kolom Arti utk variasi gaya saja
-            _pilih_an = k if (kode == "id" and target == "id" and k) else opsi[0]
+            _pilih_an = k if (kode == "id" and target == "id" and k) else \
+                ((not punya_utuh and _wsd(kode, k, opsi)) or opsi[0])
             kata.append((g or "lain", _pilih_an))
             # KOLOKASI ID [rumah sakit, terima kasih, ...] tak boleh diubah
             # sinonim variasi ['rumah sakit' jangan jadi 'kediaman sakit']
