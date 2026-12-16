@@ -33,7 +33,15 @@ _IUL_ZH_CEK = False
 
 
 def _uroman():
-    """Singleton Uroman() — None bila uroman tidak terpasang/rusak."""
+    """Singleton Uroman() — None bila uroman tidak terpasang/rusak.
+
+    DEFAULT OFF [keputusan 2026-12-16]: uroman menurunkan exact-match thd
+    bank 07 [km 0,925->0,023 · lo 0,675->0,083 · my 0,986->0,264] — output
+    tak konsisten dgn romanisasi bank terverifikasi. Aktifkan hanya bila
+    eksplisit: env FRASA_UROMAN=1."""
+    import os as _os
+    if _os.environ.get("FRASA_UROMAN") != "1":
+        return None
     global _UROMAN, _UROMAN_CEK
     if not _UROMAN_CEK:
         _UROMAN_CEK = True
