@@ -1,0 +1,300 @@
+  1. kan | rank=79 | kand=kan | glosa=
+  2. walaupun | rank=191 | kand=walau; walaupun; meski; meskipun | glosa=
+  3. pelajar | rank=195 | kand=murid; pelajar; siswa; siswi | glosa=
+  4. cuma | rank=200 | kand=anging | glosa=only, merely
+  5. ok | rank=204 | kand=oke | glosa=
+  6. kini | rank=211 | kand=sedang; sekarang; kini | glosa=
+  7. mengambil | rank=229 | kand=ambil | glosa=
+  8. terbaik | rank=238 | kand=keren | glosa=
+  9. seluruh | rank=239 | kand=seluruh; antero | glosa=
+ 10. antara | rank=240 | kand=di antara; antara | glosa=
+ 11. membawa | rank=265 | kand=bawa; membawa | glosa=
+ 12. ketua | rank=269 | kand=kepala; pemimpin; ketua; penghulu | glosa=
+ 13. si | rank=271 | kand=si; sang; itu; al; -nya | glosa=
+ 14. kira | rank=274 | kand=jika; kalau; apabila; menghitung; hitung | glosa=
+ 15. ahli | rank=277 | kand=anggota | glosa=
+ 16. asal | rank=278 | kand=asal-usul | glosa=
+ 17. lumpur | rank=281 | kand=lumpur | glosa=
+ 18. tentang | rank=286 | kand=tentang | glosa=
+ 19. memberi | rank=298 | kand=beri; memberi; memberikan | glosa=
+ 20. kenal | rank=304 | kand=kenal | glosa=
+ 21. lalu | rank=310 | kand=yang lalu | glosa=
+ 22. cara | rank=315 | kand=cara; metode | glosa=
+ 23. rancangan | rank=318 | kand=acara; programa | glosa=
+ 24. makanan | rank=320 | kand=makanan; pangan | glosa=
+ 25. badan | rank=325 | kand=tubuh; badan | glosa=
+ 26. main | rank=329 | kand=entot; mengentot; ngentot; ngewe; mengancuk; bermain | glosa=
+ 27. supaya | rank=332 | kand=agar; supaya | glosa=
+ 28. demi | rank=338 | kand=di sebelah ...; oleh; kena | glosa=
+ 29. bawa | rank=344 | kand=bawa; membawa | glosa=
+ 30. mengenai | rank=347 | kand=tentang | glosa=
+ 31. pilihan | rank=350 | kand=pilihan; opsi | glosa=
+ 32. video | rank=353 | kand=video | glosa=
+ 33. you | rank=354 | kand=kata ganti | glosa=second-person pronoun
+ 34. kehidupan | rank=361 | kand=hidup | glosa=
+ 35. kematian | rank=362 | kand=kematian | glosa=
+ 36. memberikan | rank=364 | kand=beri; memberi; memberikan | glosa=
+ 37. terakhir | rank=366 | kand=terakhir | glosa=
+ 38. zaman | rank=367 | kand=waktu; era; masa; jaman; periode; kala | glosa=
+ 39. melaka | rank=374 | kand=melaka; malaka | glosa=
+ 40. setelah | rank=376 | kand=setelah | glosa=after (subsequently to the time when)
+ 41. suruh | rank=377 | kand=aba-aba; seseorang | glosa=to order someone to do something
+ 42. adik | rank=378 | kand=kakak; adik; saudara | glosa=
+ 43. hal | rank=381 | kand=materi; bisnis; situasi; keadaan; barang; mata kuliah | glosa=matter; affair; business ;; situation; condition; state of affairs
+ 44. kebangsaan | rank=384 | kand=nasional | glosa=
+ 45. tetap | rank=387 | kand=abadi | glosa=steady, fixed ;; eternal
+ 46. akhir | rank=397 | kand=akhir; ujung | glosa=
+ 47. kaum | rank=402 | kand=masyarakat; suku; grup | glosa=people, community ;; tribe, clan
+ 48. nombor | rank=405 | kand=angka; bilangan | glosa=
+ 49. melihat | rank=411 | kand=menonton | glosa=
+ 50. kelantan | rank=414 | kand=kelantan | glosa=
+ 51. bantu | rank=425 | kand=bantu | glosa=
+ 52. kat | rank=428 | kand=terhadap; markus; spasial; cita-cita; arah; gerakan | glosa=at, in, or on; used to indicate a location, position, or point in time ;; to or toward; used to mark a spatial goal, destination, or recipient
+ 53. terengganu | rank=434 | kand=terengganu | glosa=
+ 54. para | rank=442 | kand=awalan; bentuk jamak | glosa=definitive prefix used to denote that the word preceded is plural
+ 55. senang | rank=443 | kand=gampang; mujur | glosa=easy ;; happy
+ 56. benar | rank=446 | kand=benar; tepat | glosa=
+ 57. mencari | rank=448 | kand=mencari; mencari-cari; geledah | glosa=
+ 58. sebelah | rank=451 | kand=arah; separuh | glosa=side; direction (a place, space, or direction relative to something) ;; half; one of a pair (one part of something that naturally comes in twos or has been split)
+ 59. Ahmad | rank=452 | kand=jantan; menamai; abjad arab | glosa=a male given name from arabic
+ 60. pelakon | rank=459 | kand=aktor; pemeran; aktris | glosa=
+ 61. serangan | rank=462 | kand=serangan; serbuan | glosa=
+ 62. syarikat | rank=464 | kand=perusahaan; firma; syarikat; badan usaha | glosa=
+ 63. tanda | rank=466 | kand=markus; tanda; menandatangani | glosa=
+ 64. turut | rank=467 | kand=sambung; datang | glosa=to follow; to obey; to comply (to act according to an instruction, rule, or advice) ;; to join; to participate; to come along
+ 65. muslim | rank=477 | kand=orang muslim; muslim | glosa=
+ 66. semoga | rank=479 | kand=boleh; dapat; bisa; mungkin; barangkali; bisa jadi | glosa=
+ 67. senjata | rank=480 | kand=senjata | glosa=
+ 68. sistem | rank=481 | kand=sistem | glosa=
+ 69. perasaan | rank=487 | kand=perasaan | glosa=
+ 70. rakan | rank=488 | kand=teman; sahabat; kawan; sobat; rekan | glosa=
+ 71. utama | rank=491 | kand=terutama; paling penting | glosa=
+ 72. hubungan | rank=493 | kand=relasi; hubungan | glosa=
+ 73. menarik | rank=496 | kand=menarik | glosa=
+ 74. kisah | rank=506 | kand=kisah; hikayat; cerita | glosa=
+ 75. arahan | rank=511 | kand=instruksi | glosa=
+ 76. berharap | rank=512 | kand=harap; berharap | glosa=
+ 77. padang | rank=517 | kand=bidang; padang | glosa=
+ 78. bahaya | rank=521 | kand=bahaya | glosa=
+ 79. hai | rank=524 | kand=hai; salam | glosa=
+ 80. meninggal | rank=526 | kand=mati; meninggal | glosa=
+ 81. muncul | rank=527 | kand=muncul | glosa=
+ 82. kedudukan | rank=532 | kand=peringkat | glosa=
+ 83. alat | rank=538 | kand=alat; peranti; perangkat | glosa=
+ 84. hantar | rank=542 | kand=kirim; mengirim | glosa=
+ 85. agar | rank=550 | kand=agar; supaya | glosa=
+ 86. bangunan | rank=551 | kand=bangunan; gedung | glosa=
+ 87. harus | rank=553 | kand=punya | glosa=have to, must, should
+ 88. selain | rank=557 | kand=penambahan | glosa=in addition to, besides ;; aside from, apart from
+ 89. kumpulan | rank=562 | kand=kelompok; grup; koleksi; kumpulan | glosa=
+ 90. menjaga | rank=563 | kand=perawatan; asuhan; peduli | glosa=
+ 91. perhatian | rank=565 | kand=siap | glosa=attention
+ 92. perlawanan | rank=566 | kand=pertandingan | glosa=
+ 93. sempurna | rank=569 | kand=sempurna; komplit; kenyang | glosa=perfect; complete; full
+ 94. sungguh | rank=570 | kand=benar; riil; serius | glosa=true; real; authentic (in accordance with fact or reality) ;; serious; earnest (sincere and showing deep intent)
+ 95. sementara | rank=577 | kand=sementara; seraya | glosa=
+ 96. risau | rank=591 | kand=khawatir | glosa=
+ 97. berkata | rank=594 | kand=berkata | glosa=to say
+ 98. letak | rank=599 | kand=taruh; letak | glosa=
+ 99. simpan | rank=603 | kand=simpan; rekam | glosa=
+100. UMNO | rank=605 | kand=nasional | glosa=acronym of united malays national organisation (“a malay conservative political party in malaysia”)
+101. ilmu | rank=609 | kand=ilmu; ilmu pengetahuan; pengetahuan | glosa=
+102. pilih | rank=613 | kand=memilih; pilih | glosa=
+103. sukan | rank=617 | kand=olahraga | glosa=
+104. susah | rank=618 | kand=sulit; sukar; susah | glosa=
+105. warna | rank=619 | kand=warna; kasta | glosa=
+106. alasan | rank=620 | kand=alasan; sebab | glosa=
+107. artis | rank=622 | kand=seniman; artis; seniwati | glosa=
+108. calon | rank=625 | kand=kandidat; calon | glosa=
+109. kekal | rank=627 | kand=permanen; langgeng; kekal; abadi; daim | glosa=
+110. milik | rank=642 | kand=harta; milik | glosa=
+111. nabi | rank=643 | kand=nabi | glosa=
+112. penyakit | rank=644 | kand=penyakit | glosa=
+113. semuanya | rank=645 | kand=segala sesuatu; semuanya | glosa=
+114. isu | rank=651 | kand=emisi | glosa=issue (question or situation to be resolved)
+115. sejarah | rank=657 | kand=sejarah; histori | glosa=
+116. tindakan | rank=659 | kand=aksi; tindakan; perlakuan; perbuatan | glosa=
+117. contoh | rank=664 | kand=misal; contoh; teladan | glosa=
+118. pandang | rank=669 | kand=pandangi; tataplah; pandangan; anggap | glosa=to look; to gaze; to view (to direct one's eyes towards someone or something) ;; to consider; to regard; to view (to think of someone or something in a particular way)
+119. bangsa | rank=672 | kand=bangsa; ras; negara; nasional | glosa=
+120. latihan | rank=677 | kand=latihan; simulasi; dril | glosa=
+121. malah | rank=678 | kand=bahkan | glosa=in fact; even; moreover; on the contrary (used to emphasize that something goes further than or is contrary to the previous statement)
+122. musuh | rank=682 | kand=musuh; lawan | glosa=
+123. saudara | rank=685 | kand=bruder (christian); dansanak; kerabat | glosa=
+124. ajar | rank=689 | kand=ajar | glosa=to teach
+125. anggota | rank=690 | kand=anggota | glosa=
+126. harapan | rank=693 | kand=mimpi; impian; harapan | glosa=
+127. hingga | rank=694 | kand=jauh | glosa=until; till; up to; as far as (indicating a limit in time, space, or degree)
+128. tenaga | rank=701 | kand=tenaga; energi | glosa=
+129. tujuan | rank=703 | kand=tujuan; sasaran; cita-cita | glosa=
+130. ujian | rank=704 | kand=tes; ujian | glosa=
+131. asing | rank=705 | kand=luar negeri | glosa=
+132. kejadian | rank=708 | kand=kitab kejadian; kejadian; genesis | glosa=
+133. nah | rank=711 | kand=nah | glosa=here! (when giving something)
+134. pelbagai | rank=713 | kand=sama | glosa=various; diverse; all kinds of
+135. walau | rank=718 | kand=walau; walaupun; meski; meskipun | glosa=
+136. bekas | rank=721 | kand=mantan; impresi | glosa=
+137. mengatakan | rank=726 | kand=berkata; kata | glosa=to say ;; to tell (something)
+138. produk | rank=729 | kand=darab; benda | glosa=a product; an item, service or any other thing that is produced by a factory or offered by an institution and others
+139. serius | rank=730 | kand=serius | glosa=
+140. tingkat | rank=733 | kand=tingkat; lantai | glosa=
+141. iman | rank=735 | kand=keyakinan; kepercayaan; iman | glosa=
+142. pelik | rank=739 | kand=aneh | glosa=
+143. akal | rank=744 | kand=intelek; akal; akal sehat | glosa=
+144. askar | rank=745 | kand=prajurit; tamtama; tentara; serdadu; laskar; askar | glosa=
+145. cik | rank=746 | kand=nona | glosa=
+146. menyerang | rank=753 | kand=serangan; serbuan; anfal; kritis | glosa=
+147. tipu | rank=756 | kand=bohong; berbohong; membohongi; dusta; berdusta; mendustai | glosa=
+148. tugas | rank=757 | kand=tanggung jawab | glosa=duty ;; task, assignment
+149. as | rank=760 | kand=as | glosa=
+150. teman | rank=771 | kand=teman; sahabat; kawan; sobat; rekan | glosa=
+151. bertemu | rank=774 | kand=bertemu; menemui | glosa=
+152. maksud | rank=780 | kand=makna; arti; maksud | glosa=
+153. operasi | rank=783 | kand=operasi; pembedahan | glosa=
+154. termasuk | rank=787 | kand=termasuk | glosa=
+155. kesilapan | rank=793 | kand=kesalahan; kekeliruan | glosa=
+156. kosong | rank=794 | kand=nol; kosong | glosa=
+157. sebaik | rank=798 | kand=derajat; bagus; baik; nice | glosa=equative degree of baik: as good as; as kind as; as nice as
+158. wajah | rank=801 | kand=muka; wajah; paras; rupa | glosa=
+159. bahagia | rank=804 | kand=senang | glosa=
+160. dewa | rank=807 | kand=tuhan; dewa | glosa=
+161. jawapan | rank=813 | kand=jawaban | glosa=
+162. sebarang | rank=820 | kand=apa pun | glosa=any
+163. tubuh | rank=822 | kand=tubuh; badan | glosa=
+164. bentuk | rank=824 | kand=bentuk | glosa=
+165. menjalankan | rank=832 | kand=menjalankan | glosa=
+166. perkahwinan | rank=836 | kand=pernikahan; perkawinan; nikah | glosa=
+167. silap | rank=838 | kand=buatan | glosa=false (untrue, not factual, wrong)
+168. alih | rank=840 | kand=pindah | glosa=
+169. cina | rank=842 | kand=tiongkok; cina; tionghoa; orang tiongkok; orang cina; orang tionghoa | glosa=
+170. mengalami | rank=847 | kand=mengalami | glosa=to experience; to undergo; to sustain; to suffer (to physically or mentally go through a situation, often a difficult one)
+171. warga | rank=853 | kand=anggota; kasta | glosa=member (of a family, etc.) ;; caste
+172. jujur | rank=856 | kand=jujur | glosa=honest, truthful
+173. kebenaran | rank=857 | kand=ketelitian; ketepatan; kecermatan; keakuratan; kebenaran; izin | glosa=
+174. kecuali | rank=858 | kand=tetapi; tapi | glosa=
+175. menulis | rank=863 | kand=membakar; merekam | glosa=
+176. mengikut | rank=882 | kand=di sebelah ...; oleh; kena | glosa=
+177. pertandingan | rank=884 | kand=pertandingan; kompetisi; sayembara; perlombaan | glosa=
+178. sebut | rank=886 | kand=menyebut; berkata | glosa=to mention; to say ;; to pronounce; to utter
+179. soal | rank=888 | kand=minta | glosa=to ask, to question, to interrogate
+180. tekanan | rank=891 | kand=aksen; tekanan; stres | glosa=
+181. aman | rank=893 | kand=damai; kedamaian; keamanan | glosa=
+182. gerak | rank=900 | kand=gerakan; aksi | glosa=movement; motion; action (the act or process of moving)
+183. jawatan | rank=901 | kand=kiriman; pos | glosa=
+184. kelihatan | rank=903 | kand=pandangi; bisa | glosa=to look; to appear; to seem (to give a certain visual impression) ;; to be visible; can be seen
+185. pakar | rank=905 | kand=ahli; pakar; eksper; spesialis | glosa=
+186. sukar | rank=909 | kand=sukar; susah; sulit | glosa=
+187. imam | rank=920 | kand=pendeta; imam | glosa=
+188. laju | rank=925 | kand=cepat | glosa=
+189. menuju | rank=927 | kand=menuju | glosa=
+190. peperangan | rank=928 | kand=perang | glosa=
+191. rosak | rank=931 | kand=rusak | glosa=
+192. rusia | rank=932 | kand=rusia; bahasa rusia | glosa=
+193. hasil | rank=941 | kand=pendapatan | glosa=
+194. isi | rank=942 | kand=daging | glosa=flesh ;; flesh
+195. meletakkan | rank=945 | kand=meletakkan | glosa=
+196. sabar | rank=948 | kand=sabar; kesabaran | glosa=
+197. do | rank=956 | kand=biasanya; akhir; kalimat | glosa=usually tagged at the end of a sentence to express discontent, shock, exhaustion or exasperation, in a close and compassion expression
+198. kejayaan | rank=959 | kand=keberhasilan | glosa=success
+199. pandangan | rank=966 | kand=pandangan; bidikan; opini; perspektif; tataplah; pandangi | glosa=view; sight; scenery ;; opinion; viewpoint; perspective
+200. ulang | rank=975 | kand=mengulang | glosa=
+201. angkat | rank=976 | kand=angkat | glosa=
+202. dasar | rank=979 | kand=ranjang; tempat tidur | glosa=
+203. entah | rank=981 | kand=entah | glosa=
+204. kekasih | rank=983 | kand=kekasih | glosa=
+205. selagi | rank=992 | kand=panjang; sementara | glosa=as long as; while. (used to indicate a condition or a period of time during which something is true)
+206. tahap | rank=997 | kand=fase | glosa=
+207. kemerdekaan | rank=1004 | kand=kemerdekaan | glosa=
+208. mangsa | rank=1009 | kand=mangsa | glosa=
+209. tukar | rank=1014 | kand=ubah; berubah | glosa=
+210. bin | rank=1017 | kand=putera | glosa=son (of)
+211. china | rank=1018 | kand=tiongkok; cina | glosa=
+212. go | rank=1021 | kand=igo; go | glosa=
+213. hah | rank=1022 | kand=ha | glosa=
+214. idea | rank=1024 | kand=ide | glosa=idea
+215. mengawal | rank=1029 | kand=mengendalikan; mengontrol | glosa=
+216. peminat | rank=1031 | kand=penyuka; penggemar | glosa=
+217. sang | rank=1035 | kand=si; sang; itu; al; -nya | glosa=
+218. angkasa | rank=1036 | kand=antariksa | glosa=
+219. anugerah | rank=1037 | kand=hadiah; kasih karunia; anugerah | glosa=award; prize (a mark of recognition given in honor of an achievement) ;; gift; grace; bestowment; blessing (something given out of grace or favor, especially by god or royalty)
+220. awam | rank=1038 | kand=menyeluruh; umum; jenderal; terbuka; publik; khalayak | glosa=
+221. bertanggungjawab | rank=1040 | kand=bertanggung jawab | glosa=
+222. menutup | rank=1054 | kand=tutup; menutup; menyumpal; membungkam | glosa=
+223. perintah | rank=1056 | kand=perintah; aba-aba | glosa=
+224. sisi | rank=1058 | kand=perspektif; faksi | glosa=side ;; perspective; side
+225. acara | rank=1064 | kand=acara; programa | glosa=
+226. anggap | rank=1065 | kand=anggap; pandangan | glosa=to consider; to regard; to deem; to view (to hold an opinion about someone or something; to treat as) ;; to assume; to presume; to suppose (to take something for granted without proof)
+227. menyesal | rank=1079 | kand=menyesal | glosa=to regret
+228. puak | rank=1087 | kand=suku; suku bangsa | glosa=
+229. puan | rank=1088 | kand=puan; nyonya; ibu | glosa=
+230. segera | rank=1091 | kand=dengan cepat; instan | glosa=
+231. sokongan | rank=1093 | kand=dukungan; solidaritas; penyangga; sokongan; penyokong; rekomendasi | glosa=
+232. takdir | rank=1095 | kand=nasib; takdir | glosa=
+233. ubah | rank=1097 | kand=berubah | glosa=to change (to become something different) ;; to change (to make something into something different)
+234. celaka | rank=1101 | kand=persetan | glosa=
+235. kelakar | rank=1110 | kand=lucu | glosa=
+236. pusingan | rank=1119 | kand=revolusi | glosa=
+237. putera | rank=1120 | kand=pangeran; putera | glosa=
+238. sederhana | rank=1123 | kand=cenayang; nilai rerata | glosa=medium; moderate; average
+239. sekiranya | rank=1124 | kand=jika; kalau; apabila | glosa=
+240. april | rank=1130 | kand=april | glosa=
+241. hukuman | rank=1133 | kand=vonis; hukuman | glosa=
+242. kemalangan | rank=1135 | kand=kecelakaan | glosa=
+243. merdeka | rank=1141 | kand=merdeka; kebebasan; kemerdekaan | glosa=
+244. pekerjaan | rank=1143 | kand=pekerjaan; profesi | glosa=
+245. pindah | rank=1146 | kand=pindah | glosa=to move; to transfer; to relocate (to go from one place, position, or residence to another)
+246. istimewa | rank=1154 | kand=khusus; istimewa; khas; spesial | glosa=
+247. jumlah | rank=1155 | kand=kuantitas; jumlah | glosa=
+248. kemungkinan | rank=1156 | kand=kemungkinan; kelayakan; kelaikan; keterlaksanaan; fisibilitas | glosa=
+249. kepercayaan | rank=1157 | kand=agama; din; kepercayaan | glosa=
+250. persembahan | rank=1161 | kand=pertunjukan; kinerja; performa; unjuk kerja; persembahan; penampilan | glosa=
+251. pertempuran | rank=1162 | kand=pertempuran; pertarungan | glosa=
+252. solat | rank=1166 | kand=doa; sembahyang; salat; solat | glosa=
+253. tamat | rank=1167 | kand=tamat | glosa=
+254. daftar | rank=1173 | kand=warna bahasa; laras bahasa; daftar; mendaftar | glosa=
+255. laki | rank=1180 | kand=suami | glosa=
+256. masukkan | rank=1181 | kand=masuk; memasukkan | glosa=
+257. masyarakat | rank=1182 | kand=komunitas; masyarakat | glosa=
+258. mencipta | rank=1183 | kand=menciptakan | glosa=
+259. palsu | rank=1186 | kand=buatan; gadungan; palsu | glosa=
+260. puisi | rank=1191 | kand=syair; puisi | glosa=
+261. saham | rank=1193 | kand=saham | glosa=
+262. sangka | rank=1195 | kand=fikir | glosa=to think; to suppose; to presume (to believe based on likelihood rather than certainty) ;; to suspect (to believe to be guilty or questionable)
+263. seni | rank=1198 | kand=seni | glosa=
+264. terlepas | rank=1200 | kand=himpunan; bebas; merindukan; kabur | glosa=to be released; to be set free ;; to miss (an opportunity, chance, or target)
+265. adil | rank=1203 | kand=legal | glosa=fair, just, right ;; legal
+266. kos | rank=1209 | kand=menghabiskan biaya | glosa=
+267. prinsip | rank=1215 | kand=prinsip | glosa=
+268. berjanji | rank=1223 | kand=berjanji; menjanjikan | glosa=
+269. bertukar | rank=1225 | kand=pertukaran | glosa=
+270. enjin | rank=1229 | kand=mesin; motor; enjin | glosa=
+271. makhluk | rank=1231 | kand=makhluk | glosa=
+272. memasuki | rank=1232 | kand=masuk; ambil; bagian | glosa=to enter (into a place) ;; to enroll (in a course, school, etc.)
+273. pesan | rank=1234 | kand=amanat; instruksi; advis | glosa=message; instruction; advice (information, a directive, or a reminder left for someone)
+274. sudut | rank=1237 | kand=sudut | glosa=
+275. sultan | rank=1238 | kand=sultan | glosa=
+276. berbuat | rank=1241 | kand=perbuatan; aksi | glosa=to do; to act; to perform an action ;; to behave; to conduct oneself
+277. jaya | rank=1247 | kand=kata padanan | glosa=synonym of kejayaan (“victory, success”)
+278. kapten | rank=1248 | kand=kapten; nakhoda | glosa=
+279. kejar | rank=1249 | kand=mengejar | glosa=to chase
+280. pengguna | rank=1253 | kand=konsumen; pengguna | glosa=
+281. tajuk | rank=1258 | kand=judul | glosa=
+282. am | rank=1259 | kand=menyeluruh; umum | glosa=
+283. bersetuju | rank=1263 | kand=menyetujui; berjanji | glosa=
+284. letupan | rank=1271 | kand=ledakan; letupan; eksplosi | glosa=
+285. makcik | rank=1272 | kand=bibi; tante | glosa=
+286. melainkan | rank=1274 | kand=kecuali | glosa=
+287. mengeluarkan | rank=1275 | kand=manufaktur; ambil; bawa; ekstrak; suara | glosa=to produce; to manufacture (to make or create goods) ;; to take out; to bring out; to extract (to remove something from inside a place or container)
+288. menjawab | rank=1276 | kand=beri; balas; pertanyaan; jawab | glosa=to give an answer to a question; to answer ;; to reply or respond to (something or someone)
+289. pengawal | rank=1280 | kand=pengawal | glosa=
+290. peranan | rank=1281 | kand=peranan | glosa=
+291. permulaan | rank=1284 | kand=wisuda | glosa=
+292. sempadan | rank=1288 | kand=perbatasan | glosa=
+293. sir | rank=1289 | kand=rahasia; sir | glosa=
+294. terang | rank=1290 | kand=pintar | glosa=
+295. umat | rank=1291 | kand=masyarakat; komunitas; insan; berpacu | glosa=people ;; community, especially a religious community
+296. berbahaya | rank=1294 | kand=berbahaya; bahaya | glosa=
+297. berdoa | rank=1295 | kand=berdoa | glosa=
+298. ekonomi | rank=1299 | kand=ekonomi; ilmu ekonomi | glosa=
+299. nyawa | rank=1309 | kand=hidup; ruh | glosa=
+300. rakaman | rank=1314 | kand=rekaman | glosa=

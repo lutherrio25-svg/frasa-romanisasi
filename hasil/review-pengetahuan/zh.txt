@@ -1,0 +1,300 @@
+  1. 可以 | rank=38 | kand=bisa; barangkali; boleh | glosa=can; may ;; can; to be able to
+  2. 自己 | rank=60 | kand=sendiri | glosa=self; oneself
+  3. 就是 | rank=85 | kand=kosong; lain; daripada | glosa=to be precisely; to be none other than; it is ... that
+  4. 公司 | rank=96 | kand=besuk; teguh; perseroan terbatas terbuka; klan; aula | glosa=company; firm; corporation (classifier: 個／个; 家; 間／间) ;; kongsi; clan hall (benevolent organisation of overseas chinese of the same origin) (classifier: 個／个; 家; 間／间)
+  5. 需要 | rank=121 | kand=memerlukan | glosa=to need; to require
+  6. 什麼時候 | rank=128 | kand=jika; apa; jaman | glosa=when; what time
+  7. 石頭 | rank=128 | kand=batu; bebatuan | glosa=stone; rock (classifier: 塊／块 m c; 嚿 c)
+  8. 使用 | rank=134 | kand=memakai | glosa=to use; to utilize; to employ; to apply
+  9. 主要 | rank=153 | kand=penting; guru kepala; paling penting; jurusan; pokok | glosa=most important; principal; main; major; primary
+ 10. 地方 | rank=155 | kand=menempatkan; daerah; kawasan; bagian | glosa=place; region; area (classifier: 個／个 m; 笪 c) ;; part; location
+ 11. 所以 | rank=167 | kand=kesatu; bagian; kalimat; alasan; akan; detik | glosa=therefore; so; consequently ;; used in the first part of a sentence to indicate a reason that will be explained in the second part of the sentence
+ 12. 北京 | rank=187 | kand=kapital | glosa=beijing (a direct-administered municipality, the capital city of china) ;; beijing (the government of the people's republic of china)
+ 13. 不同 | rank=207 | kand=beda | glosa=to be different; to differ; to disagree
+ 14. 只是 | rank=215 | kand=anging | glosa=only; merely; just ;; simply
+ 15. 研究 | rank=217 | kand=penelitian; kajian; sengaja; mengkaji | glosa=to research; to study ;; to deliberate; to discuss; to investigate
+ 16. 任何 | rank=225 | kand=apa pun; sama | glosa=any; all
+ 17. 只有 | rank=226 | kand=anging; kependekan (dari); sementara; yang lalu | glosa=only; merely; just ;; only a short while ago; just
+ 18. 一起 | rank=231 | kand=bersama; sama; menempatkan | glosa=together; with ;; in the same place
+ 19. 因此 | rank=232 | kand=karena | glosa=because of this; thus; consequently
+ 20. 中心 | rank=240 | kand=pusat | glosa=center (point in the interior of a circle or sphere) ;; center (main part of a thing); core
+ 21. 代表 | rank=243 | kand=menamai | glosa=to represent (to stand or act in place of, or be a political representative) ;; to embody; to represent
+ 22. 支持 | rank=246 | kand=mendukung; belakang; memegang | glosa=to support; to back ;; to sustain; to hold out
+ 23. 而且 | rank=248 | kand=penambahan | glosa=furthermore; in addition; moreover
+ 24. 一直 | rank=251 | kand=lurus; sama; selalu; terus-menerus; panjang; jaman | glosa=straight; straight ahead ;; all along; always; constantly; long; the entire time
+ 25. 目前 | rank=278 | kand=memperkenalkan; jaman; arus | glosa=the present time; the current time; the current moment
+ 26. 表示 | rank=280 | kand=keadaan; berarti | glosa=to express; to state; to indicate; to opine; to declare ;; to mean; to signify
+ 27. 安全 | rank=288 | kand=brankas; mengamankan; buruk | glosa=safe; secure ;; unattractive; ugly
+ 28. 有人 | rank=306 | kand=punya; seseorang; cup cup | glosa=to have someone there; to be occupied; to be manned
+ 29. 建立 | rank=317 | kand=himpunan | glosa=to found; to set up; to establish
+ 30. 得到 | rank=318 | kand=menang | glosa=to obtain; to acquire; to get; to win; to achieve; to receive
+ 31. 一次 | rank=331 | kand=jaman | glosa=one time
+ 32. 管理 | rank=337 | kand=berhasil; pandangi; setelah; membayar; bagus; kawalan | glosa=to manage; to administer; to supervise; to regulate; to oversee ;; to look after (people or animals); to tend; to keep good control of
+ 33. 上海 | rank=342 | kand=pusat kota; kota; pusat | glosa=shanghai (a major port city and direct-administered municipality of china, the largest urban area in china) ;; (historical) shanghai (a former county of shanghai, china)
+ 34. 提出 | rank=359 | kand=letak; maju; bawa; minta; datang; hunus | glosa=to put forward; to put forth; to raise; to bring up; to ask (a question); to make (an application, suggestion, criticism, etc.); to come up with; to formulate ;; to draw; to withdraw (e.g. from a bank
+ 35. 民主 | rank=360 | kand=demokrasi; raja; fungsionaris; pejabat | glosa=democracy ;; monarch
+ 36. 甚至 | rank=361 | kand=bahkan; jauh | glosa=even; even if; go so far as to; to the extent that
+ 37. 直接 | rank=374 | kand=menyutradarai | glosa=direct
+ 38. 事情 | rank=379 | kand=materi; bisnis; barang; bekerja; kekeliruan; kebetulan | glosa=matter; affair; something; business; thing; stuff (classifier: 件) ;; job; task; work
+ 39. 或者 | rank=389 | kand=antara ... atau | glosa=or ;; either ... or ...; or
+ 40. 最大 | rank=392 | kand=maksimum; maksimal | glosa=largest; biggest; greatest; maximum; maximal
+ 41. 照片 | rank=395 | kand=foto; gambar | glosa=photograph; picture (classifier: 張／张; 套; 幅)
+ 42. 接受 | rank=400 | kand=menerima; ambil | glosa=to accept (treatment, gift, punishment, etc.); to receive (education, honours, invitation, interview, etc.); to take (criticism)
+ 43. 政策 | rank=402 | kand=kebijakan | glosa=policy (principle of behaviour expressed by a government or other authoritative body) (classifier: 項／项 m)
+ 44. 科技 | rank=406 | kand=ilmu; teknik; getah; medis; penanganan | glosa=science and technology ;; juice; 'roid (anabolic steroid for bodybuilding)
+ 45. 一下 | rank=408 | kand=jaman; sementara; beri; mencicipi | glosa=one time; once ;; a (short) while; a moment
+ 46. 合作 | rank=413 | kand=berkhianat; bekerja; bersama | glosa=to cooperate; to collaborate; to work together
+ 47. 方面 | rank=415 | kand=flu singapura; faset; hormat; arah | glosa=aspect; side; (on the one) hand; facet; respect (classifier: 個／个 m) ;; direction
+ 48. 有些 | rank=416 | kand=beberapa | glosa=some
+ 49. 之前 | rank=426 | kand=dahulu; hadapan; dulu | glosa=before; in front of; ahead of ;; before; previously
+ 50. 成立 | rank=433 | kand=memegang; air | glosa=to found; to establish ;; to hold water; to be tenable
+ 51. 是否 | rank=434 | kand=bukan | glosa=whether or not; if
+ 52. 了解 | rank=439 | kand=memahami; belajar; kenal; akan; menemukan | glosa=to understand; to comprehend; to learn; to know ;; to inquire about; to find out about; to acquaint oneself with
+ 53. 能力 | rank=447 | kand=kemampuan; kapabilitas; kapasitas; fakultas | glosa=ability; capability; capacity; faculty; competence
+ 54. 全球 | rank=452 | kand=antero; alam; bola dunia | glosa=whole world; entire world; globe
+ 55. 真正 | rank=476 | kand=tulen; riil; benar | glosa=genuine; real; true
+ 56. 增加 | rank=484 | kand=menambah | glosa=to add; to augment; to increase; to raise; to boost
+ 57. 造成 | rank=488 | kand=bawa; akan; kausa; timbal | glosa=to bring about; to cause; to lead to (typically a negative outcome)
+ 58. 作品 | rank=489 | kand=bekerja; komposisi; seni; karya seni | glosa=work (literary, artistic, or intellectual production); composition ;; work of art; art piece; artwork
+ 59. 具有 | rank=503 | kand=punya; memiliki | glosa=to have; to possess
+ 60. 控制 | rank=508 | kand=kawalan; kandung | glosa=to control; to contain; to dominate
+ 61. 根本 | rank=509 | kand=esensial | glosa=fundamental; basic; essential
+ 62. 努力 | rank=516 | kand=upaya; berjuang; bekerja; keras | glosa=to make an effort; to strive; to endeavor; to work hard
+ 63. 只要 | rank=517 | kand=panjang | glosa=as long as; provided; so long as
+ 64. 如此 | rank=519 | kand=kayak; cara | glosa=like this; so; such; the case; this way
+ 65. 才能 | rank=521 | kand=kemampuan; bakat; orang | glosa=ability; talent; competence ;; person of talent
+ 66. 以下 | rank=527 | kand=bawah | glosa=below; under ;; the following; as follows; hereinafter
+ 67. 利用 | rank=528 | kand=memanfaatkan; ambil | glosa=to use; to utilise; to make use of ;; to take advantage of; to make use of; to exploit
+ 68. 制度 | rank=529 | kand=sistem; institusi | glosa=system; institution
+ 69. 以上 | rank=537 | kand=atas; daripada; balik halaman; sederajat | glosa=above; more than; over ;; greater than or equal to
+ 70. 年代 | rank=542 | kand=abad; era; masa; angka; kelas; hitung | glosa=age; era; period ;; number of years; year count
+ 71. 基本 | rank=551 | kand=akar | glosa=basis; root; fundament
+ 72. 注意 | rank=554 | kand=membayar; siap; ambil; not; jam tangan | glosa=to pay attention to; to take note of; to require attention; to notice; to mind; to watch for
+ 73. 除了 | rank=558 | kand=kecuali; selain; penambahan; antara ... atau | glosa=except; except for ;; besides; in addition to
+ 74. 加入 | rank=559 | kand=menambah; mencampurkan; menjadi; letak; sambung; anggota | glosa=to add in; to mix into; to put in ;; to join; to become a member of; to accede to
+ 75. 形成 | rank=565 | kand=borang; ambil; bentuk; menjadi; jumlah | glosa=to form (after undergoing many changes); to take shape; to evolve and become (a certain form) ;; to constitute; to represent; to amount to
+ 76. 行政 | rank=568 | kand=administrasi; pemerintah | glosa=administration; administration of government ;; executive (branch of government)
+ 77. 是不是 | rank=578 | kand=bukan | glosa=whether or not
+ 78. 指出 | rank=588 | kand=koma | glosa=to point out; to indicate
+ 79. 可是 | rank=600 | kand=kecuali | glosa=however; but
+ 80. 改革 | rank=601 | kand=berubah | glosa=to reform ;; to change
+ 81. 系列 | rank=604 | kand=cerbung | glosa=series
+ 82. 人物 | rank=609 | kand=sosok; ciri-ciri; personel | glosa=figure; personage ;; character (in a story)
+ 83. 以前 | rank=624 | kand=kali; dulu | glosa=earlier times; formerly; previously
+ 84. 工程 | rank=630 | kand=perekayasaan; proyek | glosa=engineering ;; project (classifier: 個／个; 項／项)
+ 85. 不到 | rank=641 | kand=bukan; namun; capai; acara | glosa=to not yet reach; to not yet arrive at ;; to not arrive; to not show up
+ 86. 今年 | rank=653 | kand=kelas | glosa=this year
+ 87. 功能 | rank=656 | kand=faal; fitur; kapabilitas | glosa=function; feature; capability; competence
+ 88. 意思 | rank=659 | kand=arti; bunga; mengisyaratkan; jejak; menandatangani; indikator | glosa=meaning (of words, symbols, or concepts); significance ;; interest; fun
+ 89. 例如 | rank=665 | kand=ambil; contoh | glosa=to take for example; for example; for instance; such as
+ 90. 共同 | rank=666 | kand=cimeng; kolaboratif | glosa=mutual; common; joint; collaborative; shared
+ 91. 力量 | rank=668 | kand=daya; forsa; kemampuan; kapabilitas; fakultas | glosa=strength (of body or mind) ;; power; force; might
+ 92. 土地 | rank=672 | kand=tanah; bumi; daerah | glosa=ground; soil; land ;; territory
+ 93. 正式 | rank=676 | kand=pejabat; riil | glosa=official ;; formal; real; substantial
+ 94. 民族 | rank=677 | kand=masyarakat; bangsa; etnik; grup; berpacu; kependekan (dari) | glosa=people; nation; nationality; ethnic group; minority; ethnos; race (classifier: 個／个) ;; short for 少數民族／少数民族 (shǎoshù mínzú, “ethnic minority”)
+ 95. 一天 | rank=681 | kand=hari; siang | glosa=one day (twenty-four hours) ;; the entire daytime of one day
+ 96. 大量 | rank=686 | kand=besar; jumlah; angka; dermawan | glosa=great amount of; large quantity of; large number of; a lot of ;; magnanimous; generous
+ 97. 容易 | rank=688 | kand=gampang; mudah; berisiko; hidup | glosa=easy; simple ;; likely; liable; prone
+ 98. 消息 | rank=693 | kand=amanat; berita; informasi; menandatangani; petunjuk; mekanis | glosa=message; news; information (classifier: 條／条; 個／个) ;; sign; clue
+ 99. 然而 | rank=694 | kand=kecuali; namun | glosa=but; yet
+100. 看看 | rank=696 | kand=ambil; pandangi; punya; biang jari; lewat; survei | glosa=to glance at; to take a quick look at; to have a look-see; to thumb through (a book, etc.) ;; to examine and survey; to see
+101. 精神 | rank=697 | kand=jiwa; insan; akan; mental; keadaan; kandar | glosa=spirit; soul; will ;; mind; mental state
+102. 另外 | rank=704 | kand=lain | glosa=other; another; else
+103. 想要 | rank=710 | kand=kayak; hendak; harapan; punya | glosa=would like; want; wish to have
+104. 作用 | rank=726 | kand=faal; peran; tujuan; aksi | glosa=function; role; purpose ;; effect; action
+105. 十分 | rank=729 | kand=banget | glosa=very; extremely; utterly; absolutely
+106. 唯一 | rank=745 | kand=anging; sol; unik | glosa=only; sole; unique
+107. 居民 | rank=747 | kand=dokter residen; pemukim | glosa=resident; inhabitant (classifier: 名 m; 位 m)
+108. 而是 | rank=754 | kand=kecuali | glosa=but; rather
+109. 人士 | rank=759 | kand=khalayak; sosok; orang; cendekiawan; insan | glosa=public figure; personage ;; person (member a group of people which share a particular attribute); individual
+110. 引起 | rank=764 | kand=beri; bangkit; timbal; kausa; hunus | glosa=to give rise to; to lead to; to cause; to draw; to attract
+111. 目的 | rank=770 | kand=objektif; cita-cita; bidik; tujuan; niat | glosa=objective; goal; target; aim; purpose; intention (classifier: 個／个 m)
+112. 重新 | rank=774 | kand=lagi | glosa=again; anew; afresh
+113. 模式 | rank=782 | kand=pola; modus; model | glosa=pattern; mode; model ;; mode
+114. 西方 | rank=789 | kand=barat; menamai | glosa=west ;; alternative name for 西天 (xītiān, “western paradise”)
+115. 更加 | rank=799 | kand=bahkan | glosa=more; even more
+116. 感到 | rank=817 | kand=berasa; arti; punya; perasaan | glosa=to feel; to sense; to have a feeling that
+117. 理解 | rank=823 | kand=memahami | glosa=to understand; to comprehend
+118. 保持 | rank=834 | kand=membayar; cagar alam; latihan | glosa=to keep; to maintain; to preserve; to remain; to stay; to exercise
+119. 失去 | rank=840 | kand=hilang | glosa=to lose (to be no longer in one's possession)
+120. 女孩 | rank=841 | kand=anak perempuan; muda; perempuan | glosa=girl ;; young woman; lass
+121. 形式 | rank=844 | kand=borang | glosa=form (visible shape) (classifier: 個／个) ;; form (as opposed to content) (classifier: 個／个)
+122. 交易 | rank=860 | kand=berdagang; bisnis | glosa=to trade; to transact; to make a business deal
+123. 仍然 | rank=861 | kand=masih; namun; dahulu | glosa=still; yet; as before
+124. 只能 | rank=864 | kand=lain; kecuali; bisa; anging | glosa=having no other choice but; can only
+125. 思想 | rank=866 | kand=ide; niat; fikir; ideologi; falsafah; konsep | glosa=idea; intention; thought ;; ideology; philosophy; thought; concept (often political); teachings; thinking; principles
+126. 此外 | rank=870 | kand=selain; penambahan | glosa=besides; moreover; in addition; furthermore
+127. 清楚 | rank=871 | kand=bening; awataksa; dataran; khas | glosa=clear; lucid ;; clear (about a matter); unambiguous
+128. 一名 | rank=885 | kand=orang; menamai | glosa=one person ;; an alternate name
+129. 分享 | rank=890 | kand=saham | glosa=to share (information, benefits, rights, joy, etc.)
+130. 到底 | rank=891 | kand=setelah; sama; akhir; jika; tersebut; matang | glosa=actually; exactly ;; after all; in the end; all in all
+131. 好像 | rank=894 | kand=kayak; mirip; ambil; contoh | glosa=to seem; to be like; as if ;; to be similar (to); to be analogous (to)
+132. 尤其 | rank=896 | kand=lebih-lebih | glosa=especially; particularly
+133. 方案 | rank=898 | kand=berencana; lamaran; acara; peraturan | glosa=plan; scheme; proposal; program ;; rule; regulation
+134. 青年 | rank=903 | kand=pemuda; adolesens; muda; orang | glosa=youth; adolescence (period) ;; young person; youngster; youth (person) (classifier: 名 m)
+135. 公布 | rank=906 | kand=khalayak; pemakluman | glosa=to make a public announcement; to publish; to announce
+136. 即使 | rank=911 | kand=bahkan; bagaimanapun juga | glosa=even though; even if
+137. 正常 | rank=920 | kand=biasa; beraturan | glosa=normal; regular; ordinary
+138. 限制 | rank=925 | kand=batas | glosa=to limit; to impose restrictions; to confine; to restrict
+139. 利益 | rank=931 | kand=bagus; bunga; faedah | glosa=benefit; advantage; good; interest ;; profit (excess of revenue over cost)
+140. 中共 | rank=950 | kand=kependekan (dari); republik; cina; merah | glosa=short for 中國共產黨／中国共产党 (zhōngguó gòngchǎndǎng, “communist party of china”) ;; people's republic of china; red china
+141. 主任 | rank=951 | kand=direktur; ketua; perwira | glosa=director; chairman; supervisor ;; officer
+142. 交流 | rank=953 | kand=bursa; simpang susun; alir; bersama | glosa=to exchange; to interchange; to communicate ;; to converge and flow; to interflow; to flow together
+143. 作者 | rank=954 | kand=pengarang; kreator; peletak dasar; pembangun | glosa=author; writer ;; creator; founder
+144. 版本 | rank=965 | kand=versi | glosa=version (classifier: 個／个) ;; version (classifier: 個／个)
+145. 不少 | rank=972 | kand=banyak | glosa=many; much; a lot
+146. 有效 | rank=985 | kand=valid; efektif; bekerja | glosa=to be valid; to be effective; to work
+147. 程度 | rank=987 | kand=derajat; baku; hukum; angka; tempo | glosa=degree; extent; level; standard ;; rule; law
+148. 今日 | rank=997 | kand=dewasa ini; pada masa kini; memperkenalkan; jaman | glosa=today ;; nowadays; the present time
+149. 全面 | rank=1000 | kand=komprehensif; kenyang | glosa=comprehensive; all-out; all-encompassing; overall; all-round; full
+150. 水平 | rank=1012 | kand=horisontal | glosa=horizontal; level
+151. 身上 | rank=1020 | kand=badan; kesehatan; flu singapura; orang; seseorang | glosa=one's body; one's health ;; at hand; with or on oneself; on one's person
+152. 需求 | rank=1021 | kand=permintaan; memerlukan | glosa=demand; need; requirement
+153. 首先 | rank=1022 | kand=kesatu; sama | glosa=first of all; first; firstly ;; primarily
+154. 左右 | rank=1030 | kand=kiri; benar; keduanya | glosa=left and right ;; left and right sides; both sides
+155. 速度 | rank=1041 | kand=kecepatan; kelajuan; angka | glosa=velocity ;; speed; rate; pace
+156. 作家 | rank=1046 | kand=pengarang | glosa=author; writer ;; connoisseur
+157. 再次 | rank=1048 | kand=lagi; jaman | glosa=once more; once again; one more time
+158. 多年 | rank=1054 | kand=banyak | glosa=many years
+159. 文件 | rank=1058 | kand=dokumen; berkas | glosa=document (collection of papers, or official paper); file (classifier: 份 m) ;; (computer) file; document (classifier: 個／个 m)
+160. 不管 | rank=1070 | kand=materi | glosa=no matter (what, how, etc.); regardless of; whether
+161. 父母 | rank=1087 | kand=bunda; ayah; mama; kependekan (dari) | glosa=parents; mother and father; mum and dad ;; short for 父母官 (fùmǔguān)
+162. 角色 | rank=1093 | kand=peran; bagian; ciri-ciri; faal | glosa=role; part (in a play, film, etc.); character (in a story, video game, etc.) (classifier: 個／个) ;; character (classifier: 隻／只)
+163. 重大 | rank=1097 | kand=penting; besar; jurusan; serius; kubur; berat | glosa=important; significant; great; major ;; serious; grave; heavy
+164. 各地 | rank=1107 | kand=banyak; di mana-mana; sama; balik halaman | glosa=many places; everywhere; all over
+165. 相同 | rank=1114 | kand=sama | glosa=identical; same
+166. 停止 | rank=1118 | kand=berhenti; dekat | glosa=to stop; to suspend; to close
+167. 公共 | rank=1120 | kand=khalayak | glosa=public; communal
+168. 取消 | rank=1124 | kand=bungkus | glosa=to cancel; to remove
+169. 地位 | rank=1125 | kand=menempatkan | glosa=position (in society, the world, etc.); standing; status (classifier: 個／个 m) ;; location; position; place
+170. 基地 | rank=1126 | kand=alkali | glosa=base (place or structure)
+171. 工人 | rank=1130 | kand=buruh; dalam negeri; penolong; babu | glosa=worker; laborer ;; domestic helper; maid; domestic worker
+172. 影片 | rank=1132 | kand=gerakan; gambar; film; kaset video | glosa=film; motion picture; movie (classifier: 部 m c) ;; video clip (classifier: 個／个 m; 支 m; 條／条 c)
+173. 按照 | rank=1137 | kand=cahaya; kepatuhan | glosa=according to; in accordance with; in light of; in a manner conforming to; in compliance with
+174. 改善 | rank=1138 | kand=lebih baik | glosa=to improve; to better
+175. 效果 | rank=1139 | kand=akibat; bunyi; iluminasi | glosa=effect; result; outcome ;; sound and lighting effects
+176. 更新 | rank=1141 | kand=memperbarui; lagi | glosa=to update; to replace; to renew; to refresh ;; to grow again; to rejuvenate (a forest)
+177. 有限公司 | rank=1142 | kand=terbatas; besuk | glosa=limited company; co. ltd. (classifier: 個／个; 家; 間／间) ;; limited level
+178. 位置 | rank=1153 | kand=menempatkan; kiriman; biro | glosa=location; position; place (classifier: 個／个 m c) ;; post; office; position (classifier: 個／个 m)
+179. 值得 | rank=1154 | kand=bobot | glosa=to be worth; to merit; to deserve; to be worthy of
+180. 推出 | rank=1164 | kand=meluncurkan; memperkenalkan; khalayak; dorong; pesawat udara; kapisa | glosa=to release; to launch; to present to the public ;; to push out
+181. 一部分 | rank=1172 | kand=bagian; beberapa | glosa=a part (of); a portion (of); some (of)
+182. 安排 | rank=1176 | kand=berencana | glosa=to arrange; to plan; to make arrangements
+183. 收入 | rank=1179 | kand=ambil | glosa=to take in; to receive ;; to reflect; to shine
+184. 合法 | rank=1199 | kand=legal | glosa=legal; lawful; legitimate ;; grammatical
+185. 漂亮 | rank=1207 | kand=cantik; ayu; ganteng; berlian | glosa=pretty; beautiful; handsome ;; brilliant; splendid
+186. 程序 | rank=1211 | kand=proses; komputer; acara | glosa=procedure; sequence; process ;; computer program
+187. 避免 | rank=1214 | kand=mencegah | glosa=to avoid; to refrain from; to prevent
+188. 下午 | rank=1216 | kand=sore | glosa=afternoon; p.m. (classifier: 個／个)
+189. 下去 | rank=1217 | kand=kata kerja | glosa=to go down ;; down (away from oneself)
+190. 不可 | rank=1218 | kand=bukan; harus | glosa=cannot ;; should not; must not
+191. 大型 | rank=1229 | kand=jurusan | glosa=large-scale; large; major
+192. 巨大 | rank=1230 | kand=besar | glosa=enormous; gigantic; massive; huge; immense; tremendous; colossal; great
+193. 快速 | rank=1232 | kand=cepat; jeram | glosa=fast; rapid; high-speed
+194. 特色 | rank=1237 | kand=istimewa; karakteristik; berkualitas; fitur; ciri | glosa=something special; characteristic; distinguishing quality; feature; specialty; trait
+195. 男子 | rank=1238 | kand=insan; jantan; putera | glosa=man; male (classifier: 個／个 m c; 名 m c) ;; son
+196. 背景 | rank=1239 | kand=konteks | glosa=background ;; backdrop
+197. 著名 | rank=1240 | kand=terkenal; masyur | glosa=famous; well-known; noted; renowned
+198. 身份 | rank=1243 | kand=peran; kapasitas; legal | glosa=status (of a person); identity ;; role; capacity
+199. 通知 | rank=1244 | kand=memberitahu; mempengaruhi | glosa=to notify; to inform
+200. 女子 | rank=1256 | kand=perempuan; betina; anak perempuan; perawan | glosa=woman; female (classifier: 名 m; 個／个 m) ;; daughter
+201. 犯罪 | rank=1265 | kand=kejahatan; dosa | glosa=to commit a crime ;; to sin
+202. 理由 | rank=1266 | kand=alasan | glosa=reason; grounds; justification
+203. 缺乏 | rank=1268 | kand=defisien; kependekan (dari) | glosa=to lack; to be deficient in; to be short of
+204. 表演 | rank=1272 | kand=perbuatan; bermain; letak; asana | glosa=to perform; to act; to play ;; to demonstrate
+205. 不得 | rank=1279 | kand=harus; bukan | glosa=must not; should not; not be allowed ;; to not receive
+206. 基金 | rank=1288 | kand=dana | glosa=fund
+207. 材料 | rank=1298 | kand=bahan; data; acuan; dokumen; dokumentasi; informasi | glosa=material; stuff; ingredient ;; data
+208. 核心 | rank=1299 | kand=penting; bagian; inti; kernel | glosa=core; centre; the most important part ;; nucleus; kernel
+209. 特殊 | rank=1302 | kand=istimewa | glosa=special; exceptional
+210. 移民 | rank=1304 | kand=mati | glosa=to immigrate; to emigrate; to migrate ;; to die; to pass away
+211. 制定 | rank=1318 | kand=rebah; hunus; himpunan | glosa=to make (a plan, policy, law, etc.); to lay down; to draw up; to formulate; to draft; to set; to develop
+212. 因素 | rank=1323 | kand=faktor | glosa=factor; element
+213. 手段 | rank=1326 | kand=metode; keahlian; kemampuan; teknik; kecohan; strategi | glosa=procedure; method; means (to an end) ;; skill; ability; technique
+214. 措施 | rank=1329 | kand=akhir; campur tangan | glosa=measures; means to an end; intervention
+215. 概念 | rank=1335 | kand=konsep; ide | glosa=concept; notion; idea (classifier: 個／个 m)
+216. 警方 | rank=1346 | kand=polisi | glosa=police
+217. 食品 | rank=1355 | kand=makanan; bahan makanan | glosa=food; foodstuff (classifier: 個／个 m; 種／种 m)
+218. 不好 | rank=1356 | kand=buruk; bukan; bagus | glosa=bad; not good; poor ;; unsuitable or inappropriate (to do something)
+219. 保障 | rank=1359 | kand=garansi | glosa=to assure; to ensure; to provide guarantee ;; to defend; to protect
+220. 加上 | rank=1364 | kand=penambahan | glosa=in addition; plus
+221. 博士 | rank=1366 | kand=doktor; gelanggang; akademikus | glosa=doctorate; ph.d ;; doctor (someone with a ph.d.)
+222. 感受 | rank=1371 | kand=mengalami; berasa | glosa=to experience; to feel; to be affected by
+223. 投入 | rank=1372 | kand=lempar; menjadi; letak; masuk; berinvestasi | glosa=to throw into; to put into; to insert ;; to go into; to enter
+224. 人人 | rank=1388 | kand=sama; kekasih; kawan | glosa=everyone; everybody; all of us ;; refers to a lover or intimate friend
+225. 更好 | rank=1395 | kand=lebih baik | glosa=to be better (as in, more desirable or satisfactory)
+226. 最新 | rank=1396 | kand=baru saja | glosa=the newest; the latest; the most recent; up-to-date
+227. 案件 | rank=1398 | kand=kejadian; insiden; keterjadian; berkas | glosa=case (legal matter, proceeding or lawsuit) (classifier: 宗 m c; 樁／桩 m c; 起 m; 單／单 c) ;; event; incident; occurrence (classifier: 個／个 m; 起 m)
+228. 男性 | rank=1399 | kand=jantan; jenis kelamin; insan | glosa=the male sex; male ;; man; male
+229. 福利 | rank=1401 | kand=kesejahteraan | glosa=welfare; well-being ;; benefit (payment provided by a government or organisation)
+230. 迅速 | rank=1407 | kand=jeram | glosa=rapid; quick
+231. 遇到 | rank=1408 | kand=datang; punya; bertemu; berlari; menjadi; menemukan | glosa=to come across; to encounter; to have (an accident); to meet with; to run into; to find
+232. 享受 | rank=1414 | kand=menikmati | glosa=to enjoy; to relish; to delight in
+233. 人才 | rank=1415 | kand=bakat; aktiva; personel | glosa=talent; abilities that make one an asset ;; talented individual; skilled or trained individual (in education or employment); qualified personnel
+234. 命令 | rank=1425 | kand=aba-aba | glosa=order; command; directive
+235. 商品 | rank=1427 | kand=bagus; barang | glosa=good; commodity (classifier: 件 m) ;; merchandise (classifier: 件 m)
+236. 大部分 | rank=1432 | kand=mayoritas; bagian | glosa=the majority; most; the greater part; the bulk
+237. 文字 | rank=1436 | kand=karangan; teks; gaya; bahasa | glosa=written symbols; writing; script; text; characters (classifier: 種／种; 個／个) ;; writing style; wording; language (classifier: 種／种; 個／个)
+238. 至今 | rank=1443 | kand=kini; jauh; kencan; hari; masih | glosa=up to now; so far; to date; to this day; still
+239. 首次 | rank=1452 | kand=kesatu; jaman | glosa=first time
+240. 之中 | rank=1454 | kand=antara; dalam; kursus; aksi; pertengahan | glosa=among ;; inside of; in
+241. 修改 | rank=1456 | kand=memodifikasi; berubah | glosa=to revise; to alter; to modify; to amend; to rework; to revamp; to mend ;; to change; to alter; to modify
+242. 如今 | rank=1458 | kand=pada masa kini; kini | glosa=nowadays; now
+243. 提升 | rank=1464 | kand=memutakhirkan; angkat | glosa=to promote (to a higher position); to exalt; to upgrade ;; to boost; to improve; to advance
+244. 留下 | rank=1469 | kand=berangkat | glosa=to leave behind (a person, object, scar, etc.); to leave ;; to stay behind
+245. 自身 | rank=1475 | kand=sendiri | glosa=self; oneself; one's own
+246. 集中 | rank=1480 | kand=fokus; bawa; bersama; berkumpul | glosa=to concentrate; to focus ;; to bring together; to assemble; to converge
+247. 面前 | rank=1481 | kand=hadapan; bacot; memperkenalkan; jaman; kesatu; pertemuan | glosa=in front of one's face; in front ;; the present time
+248. 不足 | rank=1485 | kand=inadekuat | glosa=insufficient; inadequate; lacking
+249. 反映 | rank=1493 | kand=cermin; opini; eselon; laporan | glosa=to reflect; to mirror ;; to indicate; to reflect
+250. 吸引 | rank=1495 | kand=hunus; banding | glosa=to attract (the attention of someone or something); to entice; to draw; to fascinate; to appeal to
+251. 家人 | rank=1501 | kand=famili; masyarakat; jelata; plebian; madani; orang | glosa=one's family or family members ;; ordinary people; commoner; plebeian; civilian; everyday person; person of humble birth
+252. 形象 | rank=1503 | kand=bayangan; borang; kenampakan | glosa=image (visual appearance, or public perception) ;; form; appearance
+253. 打算 | rank=1505 | kand=berencana; berniat | glosa=to plan; to intend
+254. 支付 | rank=1508 | kand=membayar | glosa=to pay
+255. 符合 | rank=1519 | kand=kesepakatan; kotak; bon; memuaskan; hidup; korek api | glosa=to accord with; to tally with; to conform to; to be in keeping with; to square check; to satisfy; to live up to; to correspond to; to match with; to meet
+256. 上面 | rank=1528 | kand=atas; balik halaman; permukaan | glosa=above; over; on top of ;; surface (of something)
+257. 天津 | rank=1535 | kand=cara; kependekan (dari) | glosa=tianjin (a direct-administered municipality and major city in northern china) ;; the milky way
+258. 好好 | rank=1536 | kand=sama; hearts; keras | glosa=all out; to one's heart's content; earnestly; hard (of way of working) ;; behaving oneself
+259. 想到 | rank=1544 | kand=fikir; menelepon | glosa=to think of; to call to mind; to anticipate; to occur (to somebody); to suspect
+260. 批准 | rank=1545 | kand=sanksi | glosa=to approve; to ratify; to sanction
+261. 比例 | rank=1549 | kand=nisbah; proporsi; persentase; saham; sisik | glosa=ratio; proportion ;; proportion; percentage; share
+262. 降低 | rank=1555 | kand=memotong | glosa=to reduce; to lower; to cut down; to drop
+263. 使得 | rank=1559 | kand=bisa; boleh; kausa; bawa; akan | glosa=to be feasible; to be usable ;; can; to be able
+264. 天下 | rank=1566 | kand=alam; segala sesuatu; bawah; langit; sama; cina | glosa=the world; everything under the sky; all under heaven ;; china; the chinese nation
+265. 完美 | rank=1567 | kand=sempurna; tanpa cacat | glosa=perfect; consummate; flawless
+266. 想法 | rank=1572 | kand=ide; fikir; niat; opini; pandangan | glosa=idea; thought; intention ;; opinion; view
+267. 成本 | rank=1573 | kand=menghabiskan biaya | glosa=cost (involved in the production of something)
+268. 操作 | rank=1576 | kand=manuver; memanipulasi; badaniah; bekerja; panduan; kerja | glosa=to operate; to maneuver; to manipulate (with the hands) ;; to do physical work; to do manual labour; to toil
+269. 正是 | rank=1578 | kand=terjadi; kosong; lain; daripada | glosa=to be precisely; to just happen to be; to be exactly; to be none other than
+270. 私人 | rank=1581 | kand=partekelir; hidup; homofon | glosa=private (as opposed to public); personal ;; concerning one's private life; personal
+271. 而已 | rank=1584 | kand=sama | glosa=that's all; nothing more; is all
+272. 一旦 | rank=1587 | kand=segera | glosa=once; as soon as
+273. 完整 | rank=1592 | kand=komplit; intak; integritas | glosa=complete; intact; having integrity
+274. 直播 | rank=1602 | kand=siaran; hidup; anak sungai; menyutradarai | glosa=to broadcast live; to livestream; to stream ;; to do direct seeding
+275. 良好 | rank=1605 | kand=bagus; denda; sumur | glosa=good; fine; well; desirable; favourable; positive
+276. 一步 | rank=1611 | kand=berjalan; singel | glosa=one step; a single step
+277. 依然 | rank=1615 | kand=dahulu; masih | glosa=as it was before; still
+278. 包含 | rank=1618 | kand=kandung | glosa=to contain; to include; to embody
+279. 少女 | rank=1625 | kand=muda; perempuan; anak perempuan | glosa=young woman; girl ;; youngest daughter
+280. 心理 | rank=1628 | kand=psikologi | glosa=psychology ;; mentality
+281. 或是 | rank=1630 | kand=antara ... atau | glosa=either ... or ...; or
+282. 投票 | rank=1631 | kand=pemungutan suara; gips; kertas suara | glosa=to vote; to cast a vote; to cast a ballot; to poll
+283. 日子 | rank=1634 | kand=kencan; hari; jaman; hidup | glosa=date; day ;; time
+284. 某些 | rank=1636 | kand=beberapa | glosa=some; certain (things)
+285. 立即 | rank=1644 | kand=segera | glosa=promptly; immediately; at once
+286. 自我 | rank=1646 | kand=sendiri | glosa=self; oneself
+287. 道德 | rank=1648 | kand=moralitas; etika | glosa=morality; morals; ethics
+288. 不敢 | rank=1652 | kand=bukan; jurit malam; harus | glosa=to not dare (to do something) ;; cannot; must not; should not
+289. 大概 | rank=1657 | kand=kira-kira; akan; kemungkinan | glosa=approximately; roughly; about ;; probably; likely
+290. 尊重 | rank=1659 | kand=hormat; memegang; tinggi; traktir | glosa=to respect (someone); to hold in high esteem ;; to value (an idea, etc.); to respect; to treat seriously
+291. 少年 | rank=1661 | kand=dini; pemuda; muda; insan; anak laki-laki | glosa=early youth (from ten to sixteen years old) ;; juvenile; youngster
+292. 平等 | rank=1664 | kand=sederajat | glosa=equal (having the same status, rights, or opportunities)
+293. 普遍 | rank=1668 | kand=universal; jenderal | glosa=common; widespread; universal; pervasive; general; ubiquitous
+294. 酒店 | rank=1678 | kand=hotel; rumah inap; bar; kedai; botol | glosa=hotel; inn (classifier: 家 m; 間／间 c) ;; bar; pub; tavern (classifier: 家 m)
+295. 代理 | rank=1679 | kand=perbuatan; agen; wakil; proksi | glosa=to act as an agent; to be a representative; to act as a proxy
+296. 全世界 | rank=1680 | kand=sedunia; universal; alam | glosa=worldwide; universal; of the world
+297. 共有 | rank=1681 | kand=saham; punya | glosa=to share; to have in common ;; to have altogether
+298. 出席 | rank=1684 | kand=memperkenalkan; berangkat; berdiri | glosa=to attend; to be present ;; to leave one's seat; to stand up
+299. 品牌 | rank=1688 | kand=jenama; menamai; merek dagang | glosa=brand name; trademark; brand ;; branding (promotion of a commercial brand of product in order to give it greater public awareness)
+300. 就要 | rank=1691 | kand=akan; koma; segera; flu singapura | glosa=about to; on the point of; going to; soon; at hand; around the corner

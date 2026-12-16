@@ -1,0 +1,300 @@
+  1. quốc | rank=80 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 國
+  2. giại | rank=134 | kand=menayangkan | glosa=screen placed at the porch
+  3. liền | rank=140 | kand=kontinu; suksesif | glosa=continuous; successive
+  4. nghiệp | rank=212 | kand=berdagang | glosa=trade, profession ;; karma
+  5. nhiên | rank=214 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 然
+  6. đều | rank=261 | kand=sederajat; ukuran; matra; konstan | glosa=equal in size or dimension ;; constant
+  7. hoạt | rank=270 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 活
+  8. phẩm | rank=334 | kand=pencelup | glosa=dye, colorant or coloring
+  9. nhiêm | rank=359 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 呥 ;; sino-vietnamese reading of 姌
+ 10. chiếc | rank=383 | kand=generik; populer | glosa=indicates generic inanimate tangible things ;; indicates popular vehicles, such as bicycles, motorcycles, cars, etc
+ 11. dướng | rank=432 | kand=dari bahan kertas; bebesaran | glosa=paper mulberry (broussonetia papyrifera)
+ 12. duy | rank=544 | kand=anging | glosa=only
+ 13. phép | rank=551 | kand=adat; izin; otorisasi; metodologi | glosa=custom ;; permission; authorization
+ 14. dức | rank=586 | kand=menyalahgunakan; mencela | glosa=to deride; to abuse; to insult; to reprove
+ 15. doanh | rank=596 | kand=militer; alkali | glosa=military base, encampment
+ 16. thiếu | rank=605 | kand=kependekan (dari); bulan | glosa=to be short of, to lack ;; having 29 days a month
+ 17. thoại | rank=606 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 話
+ 18. thạo | rank=613 | kand=mahir | glosa=proficient, skilled, experienced
+ 19. uy | rank=628 | kand=daya; dampak; kewenangan | glosa=majestic demeanor ;; power; influence; authority
+ 20. hoạch | rank=635 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 畫 (“to sketch, outline, draw”)
+ 21. khảo | rank=660 | kand=tes; pengetahuan; sudah; wawasan; bukti | glosa=to test for knowledge that was already taught or presented ;; to gain insight by comparing or collating evidence or materials
+ 22. nguỵ | rank=665 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 僞
+ 23. nịnh | rank=666 | kand=anak rusa | glosa=to flatter; to fawn (upon)
+ 24. thuần | rank=669 | kand=seragam | glosa=pure; uniform
+ 25. luận | rank=676 | kand=esai | glosa=essay
+ 26. chập | rank=714 | kand=aneh | glosa=weird; unusual; wacky
+ 27. giác | rank=724 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 角
+ 28. luyện | rank=727 | kand=kereta | glosa=to train, to drill ;; to refine (metals)
+ 29. suy | rank=758 | kand=balik halaman; fikir | glosa=to ponder over; to think carefully
+ 30. nan | rank=769 | kand=aur | glosa=bamboo tape (for basketwork); bamboo slat (of a paper fan)
+ 31. xuyên | rank=779 | kand=sungai | glosa=river
+ 32. hiệp | rank=798 | kand=separuh; babak | glosa=half ;; round
+ 33. trao | rank=804 | kand=flu singapura; balik halaman; mempercayakan | glosa=to pass (to); to hand over (to) ;; to entrust (with)
+ 34. trách | rank=830 | kand=menuduh; mencela | glosa=to reproach; to blame; to reprove
+ 35. xửng | rank=863 | kand=kukus; kapal uap | glosa=steam boiler (often for sticky rice); steamer
+ 36. ước | rank=865 | kand=harapan | glosa=to wish in one's mind
+ 37. ngọc | rank=882 | kand=permata; berharga; batu | glosa=gem; precious stone
+ 38. suất | rank=885 | kand=angka | glosa=portion ;; rate
+ 39. truy | rank=888 | kand=mengejar; geledah; alasan; kausa; biak silang | glosa=to follow; to persue; to chase ;; to search for a reason or cause
+ 40. khúc | rank=903 | kand=bagian | glosa=a part, section, segment or cut of something
+ 41. video | rank=910 | kand=kaset video | glosa=video
+ 42. xét | rank=911 | kand=anggap; bon | glosa=to examine; to consider ;; to check
+ 43. hung | rank=918 | kand=jika; marah | glosa=violent when getting angry
+ 44. soát | rank=926 | kand=bon; buktikan | glosa=to check; to verify
+ 45. góp | rank=950 | kand=sambung; membayar | glosa=to contribute; to donate; to join (in) ;; to pay jointly with others or on instalment
+ 46. khạng | rank=989 | kand=pelan-pelan; kesukaran | glosa=to walk slowly or awkwardly ;; to walk with difficulty
+ 47. loán | rank=991 | kand=farak | glosa=to spread
+ 48. xực | rank=996 | kand=makan | glosa=to eat
+ 49. khắp | rank=1053 | kand=sama; balik halaman | glosa=all over; throughout
+ 50. khảnh | rank=1067 | kand=rewel | glosa=fussy, fastidious (when it comes to food)
+ 51. ngước | rank=1071 | kand=pandangi | glosa=to look up
+ 52. giảnh | rank=1127 | kand=bedebah | glosa=to prick up (one's ears)
+ 53. mệnh | rank=1133 | kand=hidup; nasib; aba-aba; raja | glosa=life ;; fate
+ 54. doa | rank=1156 | kand=berlatih; beberapa | glosa=to drill by using some sort of reamer
+ 55. phiếu | rank=1162 | kand=bon; voucer; slip; karcis; kartu; pemungutan suara | glosa=receipt; voucher; slip; ticket; coupon; card ;; vote; ballot
+ 56. lộc | rank=1182 | kand=beberapa | glosa=some sort of pay/salary of a mandarin/courtier
+ 57. Huân | rank=1233 | kand=jantan; menamai; bahasa china | glosa=a male given name from chinese
+ 58. lui | rank=1317 | kand=berjalan; belakang; pindah; khalwat | glosa=to step back; to recede; to move backward; to retreat ;; to (fall, look, think) back
+ 59. phước | rank=1343 | kand=bagus; keberuntungan; kebahagiaan | glosa=good fortune; good luck; happiness; bliss; felicity
+ 60. kịp | rank=1350 | kand=jaman; sederajat | glosa=in time ;; as equal
+ 61. thính | rank=1369 | kand=beras; dedak; umpan; ikan; udang | glosa=powdered grilled rice (used to make food) ;; roasted bran used as bait for fish or shrimp
+ 62. dược | rank=1416 | kand=apotek | glosa=pharmacy
+ 63. tước | rank=1436 | kand=feodal; hak kebendaan | glosa=feudal title
+ 64. dóc | rank=1443 | kand=berbaring | glosa=to lie
+ 65. dứt | rank=1461 | kand=akhir; datang | glosa=to cease; to end; to come to an end
+ 66. hĩ | rank=1462 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 矣
+ 67. huệ | rank=1464 | kand=sedap malam | glosa=tuberose
+ 68. ngạc | rank=1469 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 噩 ;; sino-vietnamese reading of 愕
+ 69. khuôn | rank=1498 | kand=bentuk | glosa=shape, pattern, mold
+ 70. duyệt | rank=1508 | kand=setelah; peninjauan kembali; lihat | glosa=to approve after a review ;; to browse
+ 71. phẫu | rank=1537 | kand=kependekan (dari) | glosa=short for phẫu thuật (“surgery”)
+ 72. kín | rank=1551 | kand=tertutup; rahasia; partekelir | glosa=closed; covered; sealed; enclosed ;; secret; private
+ 73. nhuần | rank=1592 | kand=basah | glosa=to moisten; to wet
+ 74. album | rank=1597 | kand=album | glosa=album (book of photographs)
+ 75. khuẩn | rank=1600 | kand=mikrob | glosa=bacteria; microbe
+ 76. chép | rank=1614 | kand=catat; eksemplar; rekor | glosa=to write down; to jot down ;; to copy
+ 77. duyễn | rank=1615 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 兗 /兖 ;; sino-vietnamese reading of 沇
+ 78. nguyệt | rank=1636 | kand=bulan | glosa=the moon
+ 79. đoạt | rank=1645 | kand=ambil; kerasukan; menang | glosa=to seize; to grab; to take possession of; to win (prize)
+ 80. nường | rank=1670 | kand=farji; selama; fertilitas; beberapa; vietnam | glosa=symbolic vagina used during fertility rites in some northern vietnam villages
+ 81. khen | rank=1681 | kand=pujian | glosa=to praise, to compliment, to commend
+ 82. triết | rank=1706 | kand=spesies; cerpelai | glosa=certain species of weasel
+ 83. Sửu | rank=1722 | kand=uniseks; menamai; bahasa china; detik; batang | glosa=a unisex given name from chinese ;; the second earthly branch represented by the ox
+ 84. thiếp | rank=1735 | kand=selir | glosa=concubine
+ 85. kiếp | rank=1760 | kand=hidup; inkarnasi | glosa=a life; an incarnation
+ 86. nhịp | rank=1765 | kand=ritme; angka | glosa=rhythm; rate; beat
+ 87. nạt | rank=1777 | kand=lembu; guntur | glosa=to bully; to cow ;; to browbeat; to thunder
+ 88. dịp | rank=1786 | kand=kesempatan; jaman | glosa=opportunity; chance; occasion; time
+ 89. file | rank=1787 | kand=berkas | glosa=file
+ 90. ghép | rank=1788 | kand=sambung; cangkok | glosa=to join; to couple; to graft
+ 91. gánh | rank=1821 | kand=bahu; lewat; kutub | glosa=to carry (something) on one's shoulder via a shoulder pole; to shoulder ;; to shoulder (responsibility)
+ 92. ngoan | rank=1827 | kand=bagus; submisif | glosa=good; well-behaved; well-mannered; submissive
+ 93. Diệp | rank=1849 | kand=marga; bahasa china; betina; menamai | glosa=a surname from chinese ;; a female given name from chinese
+ 94. lếch | rank=1854 | kand=anging | glosa=reduplicant of thếch, only used in lếch thếch ;; only used in tê-lếch (“telex”)
+ 95. khuyết | rank=1884 | kand=inkomplet; defisien | glosa=crescent ;; incomplete; deficient
+ 96. lọt | rank=1886 | kand=gugur; lewat | glosa=to fall through; to pass through ;; to fall, to tumble (from a high place)
+ 97. vành | rank=1900 | kand=luar; cincin | glosa=rim; outer ring
+ 98. bưu | rank=1902 | kand=kiriman | glosa=post (service or system that delivers parcels or letters)
+ 99. tuế | rank=1922 | kand=kelas; abad | glosa=year of age
+100. Campuchia | rank=1929 | kand=kamboja | glosa=alternative spelling of cam-pu-chia: cambodia (a country in southeast asia)
+101. rảo | rank=1948 | kand=dengan cepat | glosa=to walk quickly; to hasten one's steps
+102. khoanh | rank=1976 | kand=babak | glosa=coil; round piece; slice
+103. chiết | rank=1999 | kand=ekstrak; cangkok | glosa=to extract ;; to transplant
+104. luỵ | rank=2004 | kand=pantai; balik halaman; hubungan | glosa=to involve ;; to beach
+105. nghịch | rank=2010 | kand=proporsional | glosa=non-dominant ;; inversely proportional
+106. bịch | rank=2019 | kand=pukul; keras | glosa=to hit hard
+107. nhiếp | rank=2119 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 攝
+108. khiếu | rank=2131 | kand=bakat; hadiah | glosa=talent; knack; gift
+109. hít | rank=2147 | kand=bernafas | glosa=to breathe in; to inhale
+110. Uyên | rank=2174 | kand=betina; menamai; bahasa china | glosa=a female given name from chinese
+111. rụi | rank=2187 | kand=gugur | glosa=to wither ;; to fall down, collapse, slump
+112. khía | rank=2200 | kand=memotong; baris | glosa=to notch; to cut a deep line in
+113. miếu | rank=2210 | kand=kelenteng | glosa=temple, shrine
+114. ngâu | rank=2211 | kand=spesies | glosa=various aglaia species, such as aglaia duperreana (ngâu ta) and aglaia odorata (ngâu tàu)
+115. dập | rank=2248 | kand=menutup; letak | glosa=to bury; to cover (with soil or sand) ;; to extinguish; to put out
+116. trạc | rank=2259 | kand=baik; aur; bakul | glosa=kind of bamboo basket
+117. xen | rank=2262 | kand=datang; antara | glosa=to edge oneself; to insert; to come between ;; to interfere; to meddle; to intervene
+118. hạch | rank=2269 | kand=batu; getah bening; nodus | glosa=a stone ;; a lymph node
+119. sút | rank=2281 | kand=mematahkan | glosa=to break off, to slip
+120. nhuốc | rank=2297 | kand=kotor | glosa=shameful, discrediting, degrading ;; dirty, soiled; only used in nhem nhuốc
+121. quĩ | rank=2301 | kand=dana; perbendaharaan; bank | glosa=fund; treasury; bank
+122. thiêng | rank=2302 | kand=keramat; berharga; anda; berbicara; seseorang; barang | glosa=sacred; holy ;; precious
+123. viếng | rank=2307 | kand=membayar; kunjung | glosa=to pay a visit of condolence (to someone) ;; to visit (a person or a place)
+124. dìu | rank=2317 | kand=bantu; maju; mereka; menyandarkan; panduan | glosa=to help (someone) forward by letting them lean on oneself ;; to help progress; to guide
+125. rạch | rank=2323 | kand=mengiris; belah | glosa=to slit; to slash; to split; to divide
+126. khiếp | rank=2334 | kand=takut; kaget | glosa=to be seized by fear; to be frightened
+127. khuất | rank=2335 | kand=bidikan; absen; punya | glosa=to be hidden; to be out of sight ;; to be absent
+128. rèn | rank=2344 | kand=kereta | glosa=to forge ;; to train
+129. xái | rank=2473 | kand=ampas; tembakau; apiun | glosa=dregs of used tobacco or opium
+130. xách | rank=2474 | kand=pegangan; menarik | glosa=to carry (suitcase, etc.) by the handle ;; to pull up; to hitch up
+131. khưởng | rank=2488 | kand=anging | glosa=only used in khất khưởng (“staggering, wobbly”)
+132. chip | rank=2508 | kand=cip | glosa=chip; microchip
+133. thẩu | rank=2527 | kand=vas | glosa=short-necked glassware or plastic vase
+134. alpha | rank=2533 | kand=bahasa yunani; huruf | glosa=alpha; the greek letter α, α
+135. khuynh | rank=2539 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 傾
+136. phác | rank=2545 | kand=sketsa | glosa=to sketch; to outline
+137. rực | rank=2547 | kand=pintar | glosa=bright, glowing, blazing, flaring up brightly, shining bright
+138. sex | rank=2602 | kand=porno | glosa=porn
+139. team | rank=2604 | kand=tim | glosa=team (group of people)
+140. nghiệt | rank=2622 | kand=kejam | glosa=harsh; stern; cruel
+141. Khuê | rank=2654 | kand=betina; menamai; bahasa china | glosa=a female given name from chinese
+142. live | rank=2655 | kand=kependekan (dari) | glosa=short for livestream
+143. nơm | rank=2660 | kand=bakul; aur; ikan | glosa=bell-shaped trapping basket made of bamboo for capturing fish
+144. yếm | rank=2686 | kand=mirip; fesyen; bawah; cangkang | glosa=a yem, a vietnamese bodice based on the chinese dudou ;; a garment that looks similar and that is worn in a similar fashion, such as a bib or a dudou
+145. uôn | rank=2703 | kand=won | glosa=won
+146. gìn | rank=2764 | kand=membayar; garda | glosa=to keep; to guard
+147. thuở | rank=2775 | kand=lama; jaman | glosa=the old time, a time period from the far past
+148. dẻo | rank=2783 | kand=lembut | glosa=flexible; malleable; soft; pliable ;; lithe; lissom; supple
+149. ún | rank=2810 | kand=adik | glosa=younger sibling
+150. ngưu | rank=2829 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 牛 (“bovine”)
+151. tụm | rank=2840 | kand=mengumpulkan; berkumpul | glosa=to gather; to amass; to assemble
+152. nick | rank=2863 | kand=akun | glosa=an account
+153. mép | rank=2891 | kand=muara | glosa=corner of the mouth ;; edge, border
+154. nghênh | rank=2893 | kand=sombong | glosa=visibly self-confident or arrogant
+155. Scotland | rank=2898 | kand=skotlandia | glosa=scotland (a constituent country of the united kingdom)
+156. bít | rank=2907 | kand=menutup | glosa=to cover, to seal, to stop up
+157. chênh | rank=2911 | kand=beda | glosa=tilted; slanting ;; unequal; of different levels
+158. chuộc | rank=2962 | kand=tebusan | glosa=to redeem (by payment); to ransom ;; to redeem (sin); to atone; to expiate
+159. khép | rank=2970 | kand=dekat; kecuali; bukan; berhenti; mengecam | glosa=to close but not locked or secured ;; to stop discuss, communicate or think about something, but not completely forget about it
+160. oải | rank=2979 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 矮
+161. review | rank=3031 | kand=peninjauan kembali | glosa=to review
+162. nhao | rank=3118 | kand=ribut | glosa=noisy; turbulent
+163. then | rank=3128 | kand=bar; selot | glosa=bar, peg (used for locking a door) ;; latch
+164. siết | rank=3157 | kand=berlari; teguh; memotong | glosa=to run vigorously, describing the river's flow ;; to tighten with a firm grip, stranglehold or chokehold; compare thắt (“to tighten with a string or rope”)
+165. oằn | rank=3218 | kand=kurva; bengkok | glosa=to bend (down due to having to endure a great force); to curve; to be bent
+166. xắn | rank=3226 | kand=alat; memotong | glosa=to roll up ;; to use a tool to cut out a piece
+167. xáp | rank=3259 | kand=hunus; dekat; datang | glosa=to draw close; to come near
+168. khuếch | rank=3280 | kand=difus | glosa=to amplify ;; to diffuse
+169. ad | rank=3303 | kand=kependekan (dari) | glosa=short for admin
+170. duệ | rank=3307 | kand=kemampuan membaca | glosa=sino-vietnamese reading of 丆 ;; sino-vietnamese reading of 勩 /勚
+171. thết | rank=3324 | kand=traktir; tawaran | glosa=to entertain; to treat; to offer (especially to guests; with a feast)
+172. phách | rank=3353 | kand=cara | glosa=way; manner
+173. Tuất | rank=3367 | kand=uniseks; menamai; bahasa china; batang; anjing | glosa=a unisex given name from chinese ;; the eleventh earthly branch represented by the dog
+174. tút | rank=3368 | kand=menyentuh | glosa=to touch, to retouch, to improve the appearance
+175. vấp | rank=3371 | kand=perjalanan; bertemu; datang | glosa=to stumble; to trip ;; to meet with (difficulty); to come up against
+176. Bin | rank=3373 | kand=jantan; rumah; menamai | glosa=a male home name
+177. trốt | rank=3398 | kand=tornado | glosa=tornado, twister
+178. uất | rank=3399 | kand=geram | glosa=to be indignant (and yet have to contain one's anger)
+179. code | rank=3408 | kand=kitab undang-undang | glosa=code
+180. khoát | rank=3418 | kand=alun | glosa=to beckon; to wave
+181. rẻo | rank=3429 | kand=residu | glosa=scrap; remnant; piece; residue
+182. Thìn | rank=3432 | kand=uniseks; menamai; bahasa china; naga | glosa=a unisex given name from chinese ;; dragon (chinese zodiac)
+183. CPU | rank=3446 | kand=kata padanan | glosa=synonym of bộ xử lí trung tâm (“central processing unit”)
+184. biếng | rank=3484 | kand=bunga; malas | glosa=disinclined; losing interest in ;; lazy; indolent
+185. lim | rank=3573 | kand=baik; denda; vietnam | glosa=kind of fine timber native to vietnam (erythrophleum fordii)
+186. dốt | rank=3604 | kand=bebal | glosa=ignorant; slow-witted; stupid
+187. soái | rank=3620 | kand=marsekal; jenderal | glosa=marshal, commander ;; general, a piece labeled with the characters 帥 /帅 (shuài, red) and 將 /将 (tướng, black)
+188. FA | rank=3641 | kand=singel | glosa=single
+189. Vy | rank=3663 | kand=betina; menamai; bahasa china | glosa=a female given name from chinese
+190. Doãn | rank=3670 | kand=marga; bahasa china | glosa=a surname from chinese
+191. lia | rank=3677 | kand=lempar; sudut | glosa=to throw at an angle, to throw with a spin
+192. ngoắt | rank=3726 | kand=kata padanan | glosa=synonym of ngoặt (“to turn in another direction”)
+193. chùn | rank=3747 | kand=memperkecil; belakang; ragu | glosa=to recoil; to shrink back; to flinch ;; to hesitate
+194. khuây | rank=3762 | kand=bebas | glosa=relieved; free
+195. nạnh | rank=3771 | kand=cemburu | glosa=to envy; to be jealous of
+196. nhuyễn | rank=3774 | kand=menjadi; denda; misa | glosa=kneaded or mashed into a fine mass ;; smoothly textured
+197. Vatican | rank=3790 | kand=vatikan; kota | glosa=vatican (the official residence of the pope within vatican city, the vatican or apostolic palace) ;; vatican city (a city-state in southern europe, an enclave within the city of rome, italy)
+198. oà | rank=3814 | kand=letupan; menjadi | glosa=to burst into tears
+199. xát | rank=3826 | kand=gosok | glosa=to rub
+200. lết | rank=3849 | kand=pindah; pelan-pelan; badan; tanah | glosa=to move slowly with parts of one's body on the ground continuously; to shuffle, to crawl, etc
+201. thêu | rank=3865 | kand=sekop | glosa=spade
+202. blu | rank=3870 | kand=bule; mantel | glosa=white coat
+203. hĩm | rank=3886 | kand=bayi; anak perempuan; sedikit; menamai; menelepon; dekat | glosa=baby girl; little girl (as used by a farmer) ;; name used to call a close farmer friend who has a first-born baby girl
+204. nhích | rank=3897 | kand=dim | glosa=to inch
+205. trẩy | rank=3916 | kand=maret | glosa=to go (to a festival) ;; to march
+206. niêu | rank=3948 | kand=kecil; tanah liat | glosa=a small pot ;; a small pot made from clay
+207. núm | rank=3949 | kand=kenop | glosa=teat ;; knob
+208. sụm | rank=3957 | kand=gugur | glosa=to fall; drop; collapse
+209. nghệt | rank=4027 | kand=masih | glosa=staying still, having a dull look due to stress, worries, or surprises; daunted or flabbergasted
+210. xiếm | rank=4047 | kand=kata dasar; panel; kemudi | glosa=stem board for steering ;; daggerboard
+211. phốt | rank=4078 | kand=kekeliruan; kesalahan; patahan; skandal | glosa=mistake (especially in writing); error; misdeed; fault ;; something scandalous; disgrace; scandal
+212. rinh | rank=4083 | kand=ambil | glosa=to carry (something with both hands to another place); to carry away; to take away
+213. dùm | rank=4139 | kand=cara baca | glosa=pronunciation spelling of giùm
+214. les | rank=4148 | kand=lesbi | glosa=lesbian
+215. đúp | rank=4173 | kand=mengulang; kajian | glosa=to repeat another grade/year of study
+216. miết | rank=4200 | kand=pindah; jari; telapak tangan; sementara; tekanan | glosa=to move one's finger or palm while applying pressure
+217. trừu | rank=4220 | kand=biri-biri | glosa=sheep (of the genus ovis)
+218. khét | rank=4254 | kand=aroma; keren | glosa=having a burning smell ;; cool; awesome
+219. test | rank=4283 | kand=tes | glosa=a test (examination)
+220. giùm | rank=4305 | kand=seseorang; membantu | glosa=in someone else's stead
+221. ngủm | rank=4323 | kand=mati; menguak | glosa=to drop dead; to croak
+222. teo | rank=4395 | kand=memperkecil | glosa=to shrink, to shrivel
+223. xốp | rank=4439 | kand=porus | glosa=porous ;; polystyrene
+224. nhụt | rank=4472 | kand=majal | glosa=blunt, dull ;; dampened, blunted
+225. oxi | rank=4473 | kand=oksigen | glosa=oxygen
+226. lép | rank=4506 | kand=bukan; datar | glosa=not well-filled; empty; hollow; flat; deflated ;; second-rate, of inferior station
+227. lượm | rank=4509 | kand=memetik | glosa=to pick up, to take up
+228. nịt | rank=4519 | kand=sabuk; adjustar | glosa=to belt (one's belly); to fit tightly
+229. nhoáng | rank=4612 | kand=kependekan (dari); sementara | glosa=a short while, a moment
+230. Perú | rank=4615 | kand=peru | glosa=peru (a country in south america)
+231. Wales | rank=4627 | kand=wales | glosa=wales (a constituent country of the united kingdom)
+232. côca | rank=4747 | kand=tanam; kacang | glosa=coca plant ;; coca-cola; cola (drink)
+233. Ukraina | rank=4791 | kand=ukraina | glosa=alternative spelling of u-crai-na: ukraine (a country in eastern europe, bordering on the north shore of the black sea)
+234. đóa | rank=4796 | kand=tradisional; nada | glosa=traditional tone placement spelling of đoá
+235. cook | rank=4803 | kand=kata padanan | glosa=synonym of cút (“to beat it; to take a hike; to get lost”)
+236. Nhuệ | rank=4820 | kand=sungai | glosa=a river in hanoi, vietnam
+237. níu | rank=4822 | kand=menarik; belakang | glosa=to grab and pull; to pull back
+238. ship | rank=4829 | kand=kapal; barang-barang | glosa=to ship goods, to make a delivery
+239. vía | rank=4847 | kand=objek; dari bahan kertas; badan | glosa=po (the soul which does not leave the body after death) ;; mind, spirit
+240. Panamá | rank=4876 | kand=panama | glosa=panama (a country in central america)
+241. phiếm | rank=4877 | kand=gabut; jenderal; indefinit | glosa=idle; aimless; general; indefinite; widely
+242. cocktail | rank=4908 | kand=koktail | glosa=cocktail
+243. liếc | rank=4921 | kand=apa pun; arah; lain; daripada; maju; bilah | glosa=to avert one's eyes towards any direction other than forward ;; to whet a blade
+244. khuỷu | rank=4968 | kand=siku; sudut; belok | glosa=elbow ;; a bend; angle; turn (especially of landscape)
+245. nhún | rank=4977 | kand=melompat; mata air | glosa=to slightly bend one's legs to jump up; to spring, bounce ;; to lower oneself, be humble; to yield, back down
+246. rích | rank=4983 | kand=jahanam | glosa=as hell, very
+247. chiêng | rank=5057 | kand=gong | glosa=gong
+248. chếch | rank=5059 | kand=bengkok | glosa=crooked; askew; tilted; slanted; oblique
+249. ngợm | rank=5084 | kand=ada; kayak; insan; kecuali | glosa=being that looks like a human but lacks basic human decency
+250. trui | rank=5096 | kand=arang | glosa=to temper, to anneal ;; to grill on burning charcoal
+251. rim | rank=5142 | kand=koki; makanan; kecil; jumlah; air; balik halaman | glosa=to cook food with a small amount of water over a period of time in order for salt or sugar to penetrate the food
+252. giễu | rank=5170 | kand=candaan | glosa=to make fun of; to mock; to joke; to banter
+253. thím | rank=5199 | kand=antara; jantan | glosa=paternal aunt-in-law, father's younger brother's wife ;; term of endearment among male homosexuals
+254. Jakarta | rank=5237 | kand=batavia | glosa=jakarta (a province and capital city of indonesia)
+255. đoài | rank=5269 | kand=detik; delapan; barat | glosa=the second trigram (☱) of the eight trigrams (representing marsh, metal, southeast and then west) ;; west
+256. toát | rank=5324 | kand=manifes | glosa=to manifest ;; to exude, to perspire
+257. ngoắc | rank=5372 | kand=heng | glosa=hang (on a hook), hook
+258. thún | rank=5388 | kand=baik; gelap | glosa=kind of black algae
+259. xiết | rank=5438 | kand=gosok; pencet; permukaan; tabung | glosa=to rub and press on the surface of something else by a tube ;; to deprive of something, especially the property of someone, regardless of their disapproval, as in xiết nợ
+260. xoàng | rank=5439 | kand=lumrah | glosa=commonplace; mediocre; trivial; weaksauce
+261. xốc | rank=5440 | kand=angkat | glosa=to lift up ;; to arrange, to organize
+262. credit | rank=5453 | kand=akuan | glosa=credit (acknowledgement of a contribution)
+263. ghềnh | rank=5464 | kand=jeram | glosa=rapid (a rough section of a river, stream or sea which is difficult to navigate due to the swift and turbulent motion of the water.)
+264. híp | rank=5468 | kand=tertutup | glosa=to be nearly closed
+265. ỉu | rank=5471 | kand=lembut; melempem; sedih; biru | glosa=soft (due to having a high moisture content); doughy; soggy ;; in low spirits; gloomy; sad; blue
+266. alô | rank=5585 | kand=hai; orang; ada; kemampuan mendengar; kejutan | glosa=hello (when making a call or answering at the beginning of a call) ;; used to confirm that the person being addressed is listening, or to confirm if anyone is listening
+267. amen | rank=5587 | kand=amin | glosa=amen
+268. biếm | rank=5593 | kand=turun pangkat; mengecam | glosa=to demote; to downgrade; to declass ;; to vilify; to ridicule; to condemn
+269. boa | rank=5595 | kand=berangkat; beri | glosa=to leave a tip; to give gratuity
+270. truất | rank=5701 | kand=api | glosa=to dismiss; to fire; to dethrone
+271. vâm | rank=5705 | kand=gajah | glosa=elephant
+272. vênh | rank=5706 | kand=pongah | glosa=warped, tottering ;; cocky, arrogant
+273. ươm | rank=5710 | kand=babi betina; mereka; menjadi; muda; yang mana; barangkali | glosa=to sow seeds and cultivate them into young plants which may be planted elsewhere, as in a plant nursery ;; to pull the silk thread out of a silkworm's cocoon while the cocoon is steeped in boiling wat
+274. Cebu | rank=5718 | kand=cebu; kota | glosa=cebu (an island of central visayas, visayas, philippines) ;; cebu (a province of central visayas, visayas, philippines; capital and largest city: cebu city)
+275. thụi | rank=5762 | kand=pukul | glosa=to punch, thump, slug
+276. óp | rank=5876 | kand=datar | glosa=hollow; deflated; flat
+277. volume | rank=5896 | kand=bunyi; alat | glosa=strength of sound of a device
+278. víu | rank=5897 | kand=bergantung | glosa=to cling
+279. khịt | rank=5945 | kand=lewat; hidung | glosa=to make audible exhalation through the nose; to snort
+280. xoe | rank=5987 | kand=babak | glosa=perfectly round
+281. electron | rank=6003 | kand=elektron | glosa=electron
+282. khoét | rank=6014 | kand=memperdalam | glosa=to bore, to perforate ;; to deepen
+283. chịt | rank=6054 | kand=abklats; balok | glosa=to squeeze; to tighten; to choke ;; to block; to obstruct (an opening)
+284. gút | rank=6074 | kand=asam urat | glosa=gout
+285. gồng | rank=6075 | kand=badan | glosa=to tense up one's body ;; to arm-wrestle
+286. hoè | rank=6078 | kand=bahasa china; cendekiawan; pohon | glosa=chinese scholar tree (styphnolobium japonicum)
+287. thụt | rank=6108 | kand=menarik; belakang; lempar; pukul | glosa=to pull back ;; to throw a punch, to punch
+288. nghếch | rank=6153 | kand=pandangi | glosa=look bewildered, look puzzled ;; look up (at something)
+289. típ | rank=6171 | kand=mengetik | glosa=a type ;; a type
+290. bụm | rank=6267 | kand=cangkir; flu singapura; bersembunyi; menutup | glosa=to scoop up with the hands ;; to cup one's hand and use it to hide or cover something
+291. Congo | rank=6272 | kand=republik; lautan | glosa=democratic republic of the congo (a country in central africa, larger and to the east of the republic of the congo) ;; republic of the congo (a country in central africa, smaller and to the west of th
+292. loè | rank=6300 | kand=bego | glosa=to flash; to dazzle ;; to bluff; to fool
+293. Vưu | rank=6331 | kand=marga; bahasa china | glosa=a surname from chinese
+294. ngớp | rank=6365 | kand=kaget | glosa=to be frightened; to dread
+295. nhếch | rank=6446 | kand=pindah | glosa=to slightly move
+296. VOA | rank=6470 | kand=suara | glosa=voice of america
+297. lụm | rank=6519 | kand=memetik | glosa=to pick up
+298. ngoảy | rank=6526 | kand=belok; amarah | glosa=to turn away in anger
+299. xỉa | rank=6560 | kand=memetik | glosa=to pick (one's teeth); to jab ;; to interfere
+300. mic | rank=6601 | kand=mikrofon | glosa=microphone

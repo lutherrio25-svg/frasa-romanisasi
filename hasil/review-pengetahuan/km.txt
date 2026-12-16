@@ -1,0 +1,300 @@
+  1. ចម | rank=1 | kand=atas | glosa=top, head, summit, peak apex, highest point
+  2. ផង | rank=1 | kand=bahkan; bagaimanapun juga | glosa=and, with, along with ;; even though
+  3. មិច | rank=1 | kand=mengedipkan; mencubit | glosa=to wink or blink the eyes (as a signal); to wink at ;; to pinch gently (e.g. on the cheek)
+  4. អណូ | rank=1 | kand=molekul; tradisional; satuan; sederajat | glosa=particle ;; molecule
+  5. អប់ | rank=1 | kand=parfum | glosa=to perfume, to scent
+  6. កុញ | rank=2 | kand=ukuran | glosa=to be reduced in size, especially by folding); compressed, compacted, packed ;; to be coagulated, curdled
+  7. រុន | rank=2 | kand=baik; belukar | glosa=a kind of shrub, the screw pine (pandanus pierrei; the leaves are used for weaving mats)
+  8. សំណ | rank=2 | kand=timbal; timah; seng | glosa=lead; tin; zinc
+  9. កល | rank=3 | kand=kecohan | glosa=trick, ruse, stratagem
+ 10. យម | rank=4 | kand=kematian; iblis; setan | glosa=death; devil; satan; yama
+ 11. កម | rank=5 | kand=kudis | glosa=scabies, mange, itch
+ 12. នឹម | rank=9 | kand=kuk | glosa=yoke (of a cart or plow) ;; pair, team, yoke (of draft animals)
+ 13. នំអ៊ី | rank=9 | kand=ronde | glosa=tangyuan (a kind of dessert of chinese origin made of sticky rice flour formed into marble-sized pieces and cooked in a sweet thick sauce)
+ 14. ជី | rank=38 | kand=tradisional; satuan; berat | glosa=traditional cambodian unit of weight, equal to 10 ហ៊ុន (hun)
+ 15. ចំ | rank=67 | kand=hubung | glosa=to coincide (precisely) with ;; to bind (the edge of something), hem
+ 16. កកិល | rank=? | kand=pindah; sedikit; gelongsor; sementara | glosa=to move something little by little ;; to slide along while seated, edge forward on one's buttocks
+ 17. កកេះ | rank=? | kand=garuk; sering; bersikeras | glosa=to scratch often, to pick out or off ;; to insist on
+ 18. កងដាក់ក្នុងស្បូន | rank=? | kand=alat | glosa=intrauterine device (iud)
+ 19. កង្ខើញ | rank=? | kand=menarik | glosa=to pull up (pants, skirt) ;; to clench, to double up (one's fists); to threaten to hit
+ 20. កង្ខើញដៃចូលដាល់ | rank=? | kand=letak | glosa=to put up the fists (ready to fight)
+ 21. កង្ហិច | rank=? | kand=berbelang; bajing | glosa=cambodian striped squirrel (tamiops rodolphii)
+ 22. កង្ហែន | rank=? | kand=tanah; bajing | glosa=berdmore's ground squirrel (menetes berdmorei)
+ 23. កញ្ចែ | rank=? | kand=bersiul | glosa=whistle
+ 24. កញ្ជ្រួច | rank=? | kand=kembang api; pompa; semprotan | glosa=fireworks ;; pump
+ 25. កណិការ | rank=? | kand=mengetik; tanam | glosa=a type of plant, pterospermum acerifolium
+ 26. កណ្ដុរសំពៅ | rank=? | kand=babi | glosa=guinea pig (rodent)
+ 27. កណ្ដៀតក្អម | rank=? | kand=pinggang; cimeng | glosa=hip joint ;; waist, hip
+ 28. កណ្ដោល | rank=? | kand=bakau | glosa=the freshwater mangrove (barringtonia acutangula)
+ 29. កណ្ឌ | rank=? | kand=bab; anak panah; peluru | glosa=chapter; volume ;; arrow; bullet
+ 30. កត្តិក | rank=? | kand=keduabelas; bulan; tradisional; agenda | glosa=the twelfth and final month of the traditional cambodian lunar calendar (corresponding to mid-october to mid-november)
+ 31. កនិដ្ឋា | rank=? | kand=adik perempuan; tercinta | glosa=younger sister ;; beloved (addressing a female)
+ 32. កន្តាំង | rank=? | kand=satuan; kering | glosa=unit of dry measurement (two កន្តាំង equal one តៅ (taw))
+ 33. កន្ត្រង | rank=? | kand=mengetik; kadal | glosa=strainer, sieve, colander ;; a type of lizard
+ 34. កន្ទប | rank=? | kand=cawat; lap; orang | glosa=diaper/nappy; loincloth; rag ;; vietnamese person
+ 35. កន្ទោងត្រង | rank=? | kand=corong | glosa=funnel
+ 36. កន្ធរ | rank=? | kand=gurami | glosa=the snakeskin gourami (trichopodus pectoralis)
+ 37. កន្ធាយ | rank=? | kand=penyu | glosa=soft-shell turtle
+ 38. កន្លង | rank=? | kand=biak silang; melampaui | glosa=to cross, to pass over, to jump over ;; to transgress, to violate
+ 39. កន្លងទៅ | rank=? | kand=kala lampau; yang lalu | glosa=the past..., last ;; ago
+ 40. កន្លងមក | rank=? | kand=kala lampau | glosa=the past (month, year,...)
+ 41. កន្លាត | rank=? | kand=kacoa | glosa=cockroach
+ 42. កន្លុក | rank=? | kand=anfal | glosa=to attack, to assault
+ 43. កន្លេង | rank=? | kand=sedih | glosa=sad
+ 44. កន្លែងហាត់ប្រាណ | rank=? | kand=gimnasium | glosa=gymnasium, gym
+ 45. កន្សែងដៃ | rank=? | kand=kacu | glosa=handkerchief
+ 46. កន្សោម | rank=? | kand=glandula; air muka | glosa=gland ;; bunch, cluster
+ 47. កន្សោមពាក្យ | rank=? | kand=frasa | glosa=phrase
+ 48. កប៉ាល់ចម្បាំង | rank=? | kand=kapal perang | glosa=warship
+ 49. កប៉ាល់ហោះ | rank=? | kand=kapal terbang | glosa=airplane
+ 50. កប៉ាល់ហោះប្រតិកម្ម | rank=? | kand=kapal terbang | glosa=jet plane
+ 51. កប៌ូរ | rank=? | kand=kamper | glosa=camphor
+ 52. កប្បាស | rank=? | kand=kapas | glosa=cotton
+ 53. កម្ចី | rank=? | kand=pinjaman | glosa=loan
+ 54. កម្ជិល | rank=? | kand=malas; orang; kemalasan | glosa=lazy person ;; sloth
+ 55. កម្ញី | rank=? | kand=beludru | glosa=velvet; velour
+ 56. កម្ពុជរដ្ឋ | rank=? | kand=kamboja | glosa=cambodia (a country in southeast asia)
+ 57. កម្ពុជា | rank=? | kand=kamboja | glosa=cambodia (a country in southeast asia); kampuchea
+ 58. កម្ពោជិក | rank=? | kand=bahasa khmer | glosa=cambodian; khmer
+ 59. កម្ម | rank=? | kand=aksi; aktivitas | glosa=action, act, deed, manual work ;; activity
+ 60. កម្មករ | rank=? | kand=buruh | glosa=worker, workman, hired hand, laborer
+ 61. កម្មករនាវា | rank=? | kand=kelasi; anggota; buruh; kapal | glosa=sailor; crew member; worker on a ship
+ 62. កម្មករអណ្ដូងរ៉ែ | rank=? | kand=penambang | glosa=miner
+ 63. កម្មករអណ្តូងរ៉ែ | rank=? | kand=penambang | glosa=miner
+ 64. កម្មការិនី | rank=? | kand=betina; buruh | glosa=female worker
+ 65. កម្មន្ត | rank=? | kand=bekerja | glosa=work; deed
+ 66. កម្មន្តសាល | rank=? | kand=kilang | glosa=factory, plant
+ 67. កម្មបទ | rank=? | kand=objek | glosa=object
+ 68. កម្មវិធី | rank=? | kand=acara; jadwal | glosa=program; schedule ;; program, software
+ 69. កម្មវិធីទូរទស្សន៍ | rank=? | kand=televisi; acara | glosa=television program, television show
+ 70. កម្មសិទ្ធិ | rank=? | kand=harta | glosa=property, possession, ownership
+ 71. កម្មាធិការ | rank=? | kand=anggota | glosa=member (of a committee)
+ 72. កលហ | rank=? | kand=percekcokan; bentrok; kelahi | glosa=quarrel; conflict; fight
+ 73. កលហៈ | rank=? | kand=percekcokan | glosa=quarrel, dispute, fight
+ 74. កុលាប | rank=? | kand=bunga mawar | glosa=rose
+ 75. កលាបនិយម | rank=? | kand=fasisme | glosa=fascism
+ 76. កលិយុគ | rank=? | kand=krisis | glosa=crisis, turmoil, unrest, hard times
+ 77. កល្យាណ | rank=? | kand=ayu | glosa=to be virtuous, morally excellent ;; beautiful; magnificent, splendid, wonderful
+ 78. កវី | rank=? | kand=penyair; pengarang; artis | glosa=poet; writer; artist
+ 79. កសាង | rank=? | kand=membangun; orang | glosa=to build ;; to reeducate a person
+ 80. កសិកម្ម | rank=? | kand=pertanian | glosa=agriculture
+ 81. កសិករ | rank=? | kand=petani | glosa=farmer
+ 82. កសិដ្ឋាន | rank=? | kand=ladang | glosa=farm
+ 83. កសិណ | rank=? | kand=saksi | glosa=witness, proof, evidence
+ 84. កសិណសាក្សី | rank=? | kand=saksi | glosa=witness
+ 85. កស្បូន | rank=? | kand=serviks | glosa=cervix
+ 86. កស្រូវ | rank=? | kand=seksi; kata dasar; duri; beras; tanam | glosa=the section of stem just below the spike of a rice plant
+ 87. កាំ | rank=? | kand=rak; berjalan; roda | glosa=shelf ;; step (of stairs), rung (of a ladder)
+ 88. កាក់ | rank=? | kand=kesepuluh; keping; luar; tanpa | glosa=tenth of a riel, cambodian dime ;; coin, small change
+ 89. កាញ់ | rank=? | kand=fikir | glosa=to think, consider, ponder; to calculate
+ 90. កាដុងជី | rank=? | kand=kamerad | glosa=comrade
+ 91. កាដូ | rank=? | kand=hadiah | glosa=gift
+ 92. កាណាដា | rank=? | kand=kanada | glosa=canada (a country in north america)
+ 93. កាណុង | rank=? | kand=meriam; barel | glosa=cannon ;; barrel (of a gun)
+ 94. កាតា | rank=? | kand=qatar | glosa=qatar (a country in west asia in the middle east)
+ 95. កាតឹប | rank=? | kand=dongkrak | glosa=jack
+ 96. កាតូត | rank=? | kand=katode | glosa=cathode
+ 97. កាតូលិក | rank=? | kand=katolik | glosa=a catholic
+ 98. កាបូន | rank=? | kand=karbon | glosa=carbon
+ 99. កាបូនអ៊ីដ្រាត | rank=? | kand=karbohidrat | glosa=carbohydrate
+100. កាបូប | rank=? | kand=dompet | glosa=wallet, billfold ;; purse, bag
+101. កាបូបយួរ | rank=? | kand=tas tangan | glosa=handbag
+102. កាបូបលុយ | rank=? | kand=dompet | glosa=wallet
+103. កាបូអ៊ីដ្រាត | rank=? | kand=karbohidrat | glosa=carbohydrate
+104. កាប៊ុល | rank=? | kand=kabul | glosa=kabul (the capital city of afghanistan)
+105. កាប់វែរ | rank=? | kand=tanjung | glosa=cape verde (an archipelago and country in west africa)
+106. កាពិ | rank=? | kand=udang | glosa=shrimp paste, fish paste
+107. កាព្យ | rank=? | kand=puisi | glosa=poetry, verse
+108. កាម | rank=? | kand=dorongan; hasrat; nafsu | glosa=passion; desire; lust; enjoyment
+109. កាមគុណ | rank=? | kand=sensual; kenikmatan; objek | glosa=sensual pleasure, sensual satisfaction ;; object of sensual pleasure (form, sound, odor, taste, tangible object)
+110. កាមសុខ | rank=? | kand=kebahagiaan; sensual; kenikmatan | glosa=happiness; sensual pleasure
+111. កាមីញ៉ុង | rank=? | kand=prahoto | glosa=truck; lorry
+112. កាមេរ៉ា | rank=? | kand=kamera | glosa=camera, video recorder
+113. កាយ៉ាក់ | rank=? | kand=kayak | glosa=kayak
+114. ការ | rank=? | kand=abstrak | glosa=nominalizer creating abstract nouns from verbs, also sometimes from adjectives
+115. ការកែ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of កែ (kae)
+116. ការកែទំរង់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of កែទំរង់ (kae tumrŭəng): reform
+117. ការកំណត់ | rank=? | kand=determinasi | glosa=registration, recording, noting ;; determination
+118. ការក្បត់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ក្បត់ (kbɑt): betrayal, treason
+119. ការក្រ | rank=? | kand=abstrak; kata benda; kekurangan | glosa=abstract noun of ក្រ (krɑɑ): poverty
+120. ការក្រវែល | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ក្រវែល (krɑɑvael)
+121. ការខិតខំ | rank=? | kand=abstrak; kata benda; upaya | glosa=abstract noun of ខិតខំ (khət khɑm): effort
+122. ការខ្លាច | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ខ្លាច (khlaac)
+123. ការគក់ច្របាច់ | rank=? | kand=abstrak; kata benda; pijat | glosa=abstract noun of គក់ច្របាច់ (kŭək crɑɑbac): massage
+124. ការគុត | rank=? | kand=abstrak; kata benda | glosa=abstract noun of គុត (kut)
+125. ការគួរ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of គួរ (kuə)
+126. ការគោរព | rank=? | kand=abstrak; kata benda | glosa=abstract noun of គោរព (koorup)
+127. ការគំរាមកំហែង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of គំរាមកំហែង (kumriəm kɑmhaeng)
+128. ការឃាត | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ឃាត (khiət)
+129. ការឃោសនា | rank=? | kand=propaganda; kampanye | glosa=propaganda ;; advertising campaign, political campaign
+130. ការចង់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ចង់ (cɑng)
+131. ការចម្លងសំឡេង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ចម្លងសំឡេង (cɑɑmlɑɑng sɑmleeng)
+132. ការចរចា | rank=? | kand=abstrak; kata benda; negosiasi | glosa=abstract noun of ចរចា (cɑɑcaa): negotiation, talks
+133. ការចរចាសន្តិភាព | rank=? | kand=damai | glosa=peace talks
+134. ការចាញ់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ចាញ់ (cañ)
+135. ការចាប់ដៃ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ចាប់ដៃ (cap day)
+136. ការចាប់ផ្ដើម | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ចាប់ផ្ដើម (cap phdaəm)
+137. ការចាប់អារម្មណ៍ | rank=? | kand=impresi | glosa=impression
+138. ការចំណាំ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ចំណាំ (cɑmnam)
+139. ការឆ្លើយតប | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ឆ្លើយតប (chlaəy tɑɑp)
+140. ការជក់បារី | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ជក់បារី (cŭək baarəy)
+141. ការជូនដំណឹង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ជូនដំណឹង (cuun dɑmnəng)
+142. ការឈឺចាប់ | rank=? | kand=nyeri | glosa=pain
+143. ការឈ្នះ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ឈ្នះ (chnĕəh)
+144. ការឈ្លានពាន | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ឈ្លានពាន (chliən piən)
+145. ការដង្ហែក្បួន | rank=? | kand=ambalan | glosa=procession, parade
+146. ការដាច់រយះ | rank=? | kand=abrasi | glosa=abrasion
+147. ការដឹកជញ្ជូនសាធារណៈ | rank=? | kand=khalayak | glosa=public transport
+148. ការដើរផ្សងព្រេង | rank=? | kand=avontur | glosa=adventure
+149. ការដេញថ្លៃ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ដេញថ្លៃ (dəñ thlay)
+150. ការណដ្ឋាន | rank=? | kand=kilang; bangunan | glosa=factory, mill ;; building
+151. ការណ៍ | rank=? | kand=aksi; kejadian; kausa | glosa=deed; action; event; cause
+152. ការតាយ | rank=? | kand=abstrak; kata benda; kematian | glosa=abstract noun of តាយ (taay): death
+153. ការត្រួតត្រា | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ត្រួតត្រា (truət traa)
+154. ការទទួលខុសត្រូវ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ទទួលខុសត្រូវ (tɔɔtɔtuəl khoh trəw)
+155. ការទាក់ទង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ទាក់ទង (tĕək tɔɔng)
+156. ការធានា | rank=? | kand=abstrak; kata benda; garansi | glosa=abstract noun of ធានា (thiəniə): guarantee
+157. ការធ្វើចំណាកស្រុក | rank=? | kand=hijrah | glosa=migration
+158. ការធ្វើបាប | rank=? | kand=abstrak; kata benda; pemerkosaan | glosa=abstract noun of ធ្វើបាប (thvəə baap): rape
+159. ការនាំចូល | rank=? | kand=abstrak; kata benda; impor | glosa=abstract noun of នាំចូល (nŏəm coul): import
+160. ការនាំចេញ | rank=? | kand=abstrak; kata benda; ekspor | glosa=abstract noun of នាំចេញ (nŏəm cəñ): export, exportation, act of exporting
+161. ការនិរទេស | rank=? | kand=abstrak; kata benda | glosa=abstract noun of និរទេស (niteih)
+162. ការនេសាទ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of នេសាទ (neesaat)
+163. ការន្ត | rank=? | kand=huruf hidup; artikel | glosa=the final vowel of pali words ;; article (part of speech)
+164. ការបកប្រែ | rank=? | kand=abstrak; kata benda; alih bahasa | glosa=abstract noun of បកប្រែ (bɑɑk prae): translation
+165. ការបកសំឡេង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of បកសំឡេង (bɑɑk sɑmleeng)
+166. ការបញ្ចុះ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of បញ្ចុះ (bɑɑbɑñcoh)
+167. ការបញ្ចុះតម្លៃ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of បញ្ចុះតម្លៃ (bɑɑbɑñcoh tɑmlay)
+168. ការបញ្ចុះថ្លៃ | rank=? | kand=diskon | glosa=discount, price reduction
+169. ការបញ្ចេញសំឡេង | rank=? | kand=cara baca | glosa=pronunciation
+170. ការបដិវត្តន៍ | rank=? | kand=revolusi | glosa=revolution
+171. ការបរបាញ់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of បរបាញ់ (bɑɑ bañ)
+172. ការបាក់ឆ្អឹង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of បាក់ឆ្អឹង (bak chʼəng)
+173. ការបោន | rank=? | kand=karbon | glosa=carbon
+174. ការបំពុល | rank=? | kand=abstrak; kata benda | glosa=abstract noun of បំពុល (bɑmpul)
+175. ការប៉ុនប៉ង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ប៉ុនប៉ង (pon pɑɑng)
+176. ការប្រកាស | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ប្រកាស (prɑɑkaah)
+177. ការប្រឌិត | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ប្រឌិត (prɑɑdɨt)
+178. ការប្រហារ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ប្រហារ (prɑɑhaa)
+179. ការប្រាក់ | rank=? | kand=bunga | glosa=interest (on loan)
+180. ការប្រើប្រាស់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ប្រើប្រាស់ (praə prah)
+181. ការប្រែ | rank=? | kand=abstrak; kata benda; alih bahasa | glosa=abstract noun of ប្រែ (prae): translation
+182. ការផ្គត់ផ្គង់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ផ្គត់ផ្គង់ (phkŭət phkŭəng)
+183. ការផ្តល់ជូន | rank=? | kand=tawaran | glosa=offer
+184. ការផ្ទុះ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ផ្ទុះ (phtuh)
+185. ការផ្លាស់ប្ដូរ | rank=? | kand=abstrak; kata benda; berubah | glosa=abstract noun of ផ្លាស់ប្ដូរ (phlah pdou): change, exchange
+186. ការផ្សាយ | rank=? | kand=iklan; propaganda | glosa=advertisement ;; propaganda
+187. ការផ្សាយពាណិជ្ជកម្ម | rank=? | kand=iklan | glosa=commercial advertisement; commercial
+188. ការផ្អាកសង្គ្រាម | rank=? | kand=gencatan senjata | glosa=truce, ceasefire
+189. ការពន្យល់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ពន្យល់ (pɔɔpŭənyŭəl)
+190. ការពិនិត្យ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ពិនិត្យ (pinɨt)
+191. ការពិសោធន៍ | rank=? | kand=mengalami | glosa=experience
+192. ការព្យាករណ៍អាកាសធាតុ | rank=? | kand=cuaca; memperkirakan | glosa=weather forecast
+193. ការភ្នាល់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ភ្នាល់ (phnŏəl)
+194. ការមួល | rank=? | kand=abstrak; kata benda; kunci pas | glosa=abstract noun of មួល (muəl) ;; spanner, wrench
+195. ការយល់ព្រម | rank=? | kand=abstrak; kata benda | glosa=abstract noun of យល់ព្រម (yŭəl prɔɔm)
+196. ការយល់សប្តិ | rank=? | kand=abstrak; kata benda; bermimpi | glosa=abstract noun of យល់សប្តិ (yŭəl sɑp): dream
+197. ការរត់ប្រណាំង | rank=? | kand=berpacu | glosa=race (e.g. horse race)
+198. ការរលាក់ដៃ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of រលាក់ដៃ (rɔɔrɔlĕək day)
+199. ការរំលូតកូន | rank=? | kand=aborsi | glosa=abortion
+200. ការរឹតត្បិត | rank=? | kand=abstrak; kata benda | glosa=abstract noun of រឹតត្បិត (rɨt tbət)
+201. ការរួមភេទ | rank=? | kand=abstrak; kata benda; jenis kelamin | glosa=abstract noun of រួមភេទ (ruəm pheit): having sex
+202. ការរំលាយអាហារ | rank=? | kand=pencernaan | glosa=digestion
+203. ការរំលោភ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of រំលោភ (rumloop)
+204. ការរ៉ាប់រង | rank=? | kand=abstrak; kata benda; garansi | glosa=abstract noun of រ៉ាប់រង (rap rɔɔng): guarantee
+205. ការលក់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of លក់ (lŭək)
+206. ការលាឈប់ | rank=? | kand=abstrak; kata benda; pengunduran diri | glosa=abstract noun of លាឈប់ (liə chup): resignation
+207. ការលុកលុយ | rank=? | kand=abstrak; kata benda; invasi | glosa=abstract noun of លុកលុយ (luk luy): invasion
+208. ការលេង | rank=? | kand=abstrak; kata benda | glosa=abstract noun of លេង (leeng)
+209. ការលែងលះ | rank=? | kand=perceraian | glosa=divorce
+210. ការវិវត្តន៍ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of វិវត្តន៍ (vivŏət)
+211. ការវះកាត់ | rank=? | kand=bedah | glosa=surgery, operation
+212. ការសង្ស័យ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of សង្ស័យ (sɑɑsɑngsay)
+213. ការសមសែម | rank=? | kand=abstrak; kata benda | glosa=abstract noun of សមសែម (sɑɑmsaem)
+214. ការសម្ងាត់ | rank=? | kand=abstrak; kata benda; rahasia | glosa=abstract noun of សម្ងាត់ (sɑmngat): keeping secret
+215. ការសម្រេចចិត្ត | rank=? | kand=abstrak; kata benda; resolusi | glosa=abstract noun of សម្រេចចិត្ត (sɑɑmrac cət): making a resolution
+216. ការសរសេរ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of សរសេរ (sɑɑsɑsee)
+217. ការសារភាព | rank=? | kand=abstrak; kata benda | glosa=abstract noun of សារភាព (saa phiəp)
+218. ការសិក្សា | rank=? | kand=abstrak; kata benda | glosa=abstract noun of សិក្សា (səksaa): learning, study, education
+219. ការសុំទោស | rank=? | kand=apologi | glosa=apology
+220. ការស៊ើបអង្កេត | rank=? | kand=investigasi | glosa=investigation
+221. ការស្ទូចត្រី | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ស្ទូចត្រី (stuuc trəy)
+222. ការស្នេហា | rank=? | kand=abstrak; kata benda; bercinta | glosa=abstract noun of ស្នេហា (snaehaa): love
+223. ការស្នេហាជាតិ | rank=? | kand=cinta bangsa | glosa=patriotism
+224. ការហែល | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ហែល (hael)
+225. ការហែលទឹក | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ហែលទឹក (hael tɨk)
+226. ការហោះហើរ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ហោះហើរ (hɑh haə)
+227. ការអាម៉ាស់ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of អាម៉ាស់ (ʼaamah)
+228. ការអាម៉ាស់មុខ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of អាម៉ាស់មុខ (ʼaamah muk)
+229. ការអុក | rank=? | kand=varian; catur; abstrak; kata benda | glosa=variant of cambodian chess ;; abstract noun of អុក (ʼok)
+230. ការឱបរឹត | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ឱបរឹត (ʼaoprɨt): hugging
+231. ការឲ្យយោបល់ | rank=? | kand=abstrak; kata benda; advis | glosa=abstract noun of ឲ្យយោបល់ (ʼaoy yoobɑl): suggestion; advice
+232. ការាត់ | rank=? | kand=karat | glosa=carat
+233. ការិនី | rank=? | kand=betina; buruh; karyawan | glosa=female worker; female employee
+234. ការិយកម្ម | rank=? | kand=latihan; berlatih | glosa=exercise; practice; drill
+235. ការិយកិច្ច | rank=? | kand=latihan; berlatih | glosa=exercise; practice; drill
+236. ការិយាធិបតេយ្យ | rank=? | kand=birokrasi | glosa=bureaucracy
+237. ការិយាល័យ | rank=? | kand=biro | glosa=office
+238. ការុង | rank=? | kand=karung; rumput | glosa=a sack made of woven grass, reeds, or leaves (larger than a ថង់ (thɑng) and smaller than a បាវ (baaw); often used for carrying paddy rice)
+239. ការ៉ូលីណាខាងជើង | rank=? | kand=utara | glosa=north carolina (a state of the united states, situated on the east coast of the north american mainland north of south carolina and south of virginia)
+240. ការ៉េ | rank=? | kand=kotak | glosa=square ;; square, power of two
+241. ការ៉េម | rank=? | kand=air beku; krem | glosa=ice cream
+242. កាល | rank=? | kand=jaman; era | glosa=time, moment, period of time ;; era, epoch
+243. កាលកិរិយា | rank=? | kand=kematian | glosa=death
+244. កាលណា | rank=? | kand=jika | glosa=when
+245. កាលបរិច្ឆេត | rank=? | kand=kencan | glosa=date
+246. កាលបរិច្ឆេទ | rank=? | kand=kencan | glosa=date, schedule
+247. កាលប្បវត្តិវិទ្យា | rank=? | kand=kronologi | glosa=chronology
+248. កាលប្រវត្តិ | rank=? | kand=babad | glosa=chronicle
+249. កាលពីព្រេងនាយ | rank=? | kand=kuno; kali | glosa=in ancient times, long ago, once upon a time
+250. កាលវិភាគ | rank=? | kand=jadwal | glosa=schedule; timetable
+251. កាល់ស្យូម | rank=? | kand=kalsium | glosa=calcium
+252. កាវ | rank=? | kand=lem | glosa=glue
+253. កាវស | rank=? | kand=sperma | glosa=sperm
+254. កាសិត | rank=? | kand=kaset | glosa=cassette
+255. កាសែត | rank=? | kand=koran | glosa=newspaper
+256. កាស៊ីណូ | rank=? | kand=kasino | glosa=casino
+257. កាហ្វេដោះគោទឹកកក | rank=? | kand=biji kopi | glosa=iced coffee
+258. កាហ្វេទឹកដោះគោទឹកកក | rank=? | kand=biji kopi | glosa=iced coffee (specifically including milk)
+259. កាហ្វេអ៊ីន | rank=? | kand=kafein | glosa=caffeine
+260. កាហ្សាក់ស្ថាន | rank=? | kand=kazakhstan | glosa=kazakhstan (a country in central asia and eastern europe)
+261. កាឡាក់ស៊ី | rank=? | kand=galaksi | glosa=galaxy
+262. កាឡូរី | rank=? | kand=kalori | glosa=calorie
+263. កាឡេដូស្កុប | rank=? | kand=kaleidoskop | glosa=kaleidoscope
+264. កាំជណ្ដើរ | rank=? | kand=tangga; anak tangga; jenjang | glosa=stair, stairsteps, steps of a stairway ;; rung of a ladder
+265. កាំជ្រួច | rank=? | kand=kembang api; misil; pompa | glosa=firework ;; missile, rocket
+266. កាំបិតកោរ | rank=? | kand=pisau cukur | glosa=razor
+267. កាំបិតស្នៀត | rank=? | kand=belati | glosa=dagger, knife (that can be inserted or hidden in a belt)
+268. កាំភ្លើង | rank=? | kand=pistol | glosa=gun, firearm
+269. កាំភ្លើងខ្លី | rank=? | kand=pistol | glosa=pistol
+270. កាំភ្លើងដៃ | rank=? | kand=pistol; beceng | glosa=pistol; handgun
+271. កាំភ្លើងធំ | rank=? | kand=meriam | glosa=cannon
+272. កាំភ្លើងមេរៀម | rank=? | kand=meriam | glosa=cannon
+273. កាំភ្លើងយន្ត | rank=? | kand=gapah; pistol | glosa=machine gun
+274. កាំភ្លើងស្វ័យប្រវត្តិ | rank=? | kand=senapan | glosa=automatic rifle
+275. កាំរស្មី | rank=? | kand=pari | glosa=ray (of light)
+276. កិច្ច | rank=? | kand=perbuatan; kata benda; lain; pidato | glosa=act, deed; affair, matter; task, work ;; commonly occurs as a nominalizing particle deriving nouns and noun phrases from other parts of speech, like ការ (kaa), ភាព (phiəp) or សេចក្តី (sackdəy)
+277. កិច្ចការ | rank=? | kand=materi | glosa=job, work ;; matter, affair(s)
+278. កិច្ចប្រជុំ | rank=? | kand=pertemuan; konferensi | glosa=meeting; conference
+279. កិច្ចប្រឹងប្រែង | rank=? | kand=upaya | glosa=effort, determination, exertion
+280. កិច្ចពិភាក្សា | rank=? | kand=diskusi | glosa=discussion, conference, deliberation, debate
+281. កិច្ចព្រមព្រៀង | rank=? | kand=perjanjian; pengertian | glosa=agreement; understanding
+282. កិច្ចសង្គ្រោះ | rank=? | kand=bantu | glosa=help, assistance
+283. កិច្ចសន្យា | rank=? | kand=kontrak | glosa=contract, agreement, commitment
+284. កិត្តិនាម | rank=? | kand=reputasi | glosa=reputation, prestige
+285. កិត្យានុភាព | rank=? | kand=gengsi | glosa=prestige, authority
+286. កិនស្រូវ | rank=? | kand=beras | glosa=to husk rice, to grind rice
+287. កិរិយា | rank=? | kand=kata kerja | glosa=manner; behaviour; attitude ;; verb
+288. កិរិយាវិសេសន៍ | rank=? | kand=adverbia | glosa=adverb
+289. កិរ្តិ៍ | rank=? | kand=legasi | glosa=glory, fame, reputation ;; legacy, heritage
+290. កីឡាករ | rank=? | kand=atlet | glosa=athlete, sportsperson
+291. កីឡាដ្ឋាន | rank=? | kand=gor | glosa=stadium
+292. កឹះ | rank=? | kand=gamit; menyentuh; seseorang; jari telunjuk; aba-aba; siap | glosa=to tap to touch someone lightly with the forefinger in order to attract his attention ;; to pull a trigger
+293. កុងតាក់ | rank=? | kand=sakelar | glosa=switch ;; ignition switch (in cars)
+294. កុងទ័រ | rank=? | kand=meteran | glosa=meter (measuring instrument)
+295. កុងស៊ុល | rank=? | kand=konsul | glosa=consul
+296. កុងហ្គោ | rank=? | kand=republik; lautan | glosa=democratic republic of the congo (a country in central africa, larger and to the east of the republic of the congo) ;; republic of the congo (a country in central africa, smaller and to the west of th
+297. កុងអាន | rank=? | kand=khalayak; keamanan | glosa=public security, public safety, police
+298. កុង្សីយ៍ | rank=? | kand=penasehat; konselor | glosa=advisor; counselor
+299. កុដធារិកា | rank=? | kand=betina; budak | glosa=female slave
+300. កុណ្ឌល | rank=? | kand=mengetik; kini; anging | glosa=a type earrings formerly worn by cambodian women now only worn by dancers

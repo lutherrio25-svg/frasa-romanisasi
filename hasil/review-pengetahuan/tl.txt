@@ -1,0 +1,300 @@
+  1. mula | rank=18 | kand=bagal | glosa=
+  2. kaya | rank=33 | kand=kemampuan; kapabilitas | glosa=ability; capability; competence ;; means; resources; wealth; wherewithal
+  3. nang | rank=42 | kand=jika | glosa=when, at the time of (referring to past events) ;; for, so that, in order to
+  4. nga | rank=50 | kand=menamai; huruf | glosa=the name of the latin script letter ng/ng, in the abakada alphabet
+  5. Pang | rank=52 | kand=bahasa china; filipina; marga; bahasa hokkien | glosa=a chinese filipino surname from hokkien
+  6. dapat | rank=56 | kand=harus | glosa=
+  7. pilipinas | rank=119 | kand=filipina | glosa=
+  8. sabi | rank=120 | kand=pepatah | glosa=
+  9. ibig | rank=121 | kand=cinta | glosa=
+ 10. lugar | rank=140 | kand=tempat | glosa=
+ 11. bahagi | rank=143 | kand=bagian | glosa=
+ 12. sana | rank=147 | kand=harap; berharap | glosa=
+ 13. matapos | rank=158 | kand=berakhirkan; berakhir; tamat; selesai; habis | glosa=
+ 14. gawin | rank=160 | kand=buat; laku; melakukan | glosa=
+ 15. aking | rank=163 | kand=saya | glosa=
+ 16. pagitan | rank=168 | kand=spasi | glosa=
+ 17. nakita | rank=169 | kand=gergaji | glosa=
+ 18. mayroon | rank=174 | kand=beberapa; ada | glosa=
+ 19. on | rank=176 | kand=hubungan; seseorang | glosa=in a relationship with someone
+ 20. pilipino | rank=178 | kand=filipina | glosa=
+ 21. dating | rank=180 | kand=kedatangan | glosa=
+ 22. gaya | rank=183 | kand=peniruan | glosa=imitation; copying
+ 23. pala | rank=187 | kand=pengki | glosa=
+ 24. halimbawa | rank=202 | kand=misal; contoh; misalnya | glosa=
+ 25. halos | rank=205 | kand=dekat | glosa=
+ 26. talagang | rank=216 | kand=sangat; nian; sekali; banget; benar-benar | glosa=
+ 27. batas | rank=220 | kand=hukum; undang-undang | glosa=
+ 28. kita | rank=225 | kand=kamu; engkau; dikau; kau; anda; penghasilan | glosa=
+ 29. paraan | rank=228 | kand=jalan; jalur | glosa=
+ 30. tanong | rank=238 | kand=pertanyaan; soal | glosa=
+ 31. ma | rank=242 | kand=menamai; huruf | glosa=the name of the latin script letter m/m, in the abakada alphabet
+ 32. sobrang | rank=250 | kand=sangat; nian; sekali; banget | glosa=
+ 33. una | rank=251 | kand=pertama; perdana; kesatu | glosa=
+ 34. maaari | rank=253 | kand=boleh; dapat; bisa; mungkin; barangkali; bisa jadi | glosa=
+ 35. madalas | rank=258 | kand=sering | glosa=
+ 36. gawa | rank=264 | kand=tindakan; perlakuan; perbuatan; undang-undang | glosa=
+ 37. Love | rank=266 | kand=betina; menamai; bahasa inggris | glosa=a female given name from english
+ 38. katulad | rank=271 | kand=serupa | glosa=
+ 39. silang | rank=276 | kand=kelahiran; bangkit | glosa=birth; nativity ;; rise; rising (of the sun, moon, stars, etc.)
+ 40. pamahalaan | rank=287 | kand=pemerintah; mengendalikan; mengontrol | glosa=
+ 41. masaya | rank=291 | kand=senang; untung; mujur | glosa=
+ 42. sina | rank=292 | kand=bentuk jamak; menyutradarai; dahulu; alamat; masyarakat | glosa=plural direct marker placed before names or terms of address of people
+ 43. ari | rank=294 | kand=penis; titit; burung; zakar | glosa=
+ 44. galing | rank=295 | kand=keahlian; kemampuan | glosa=recovery (from illness) ;; skill; ability; expertness; mastery
+ 45. mahirap | rank=297 | kand=sulit; sukar; susah; miskin | glosa=
+ 46. muli | rank=304 | kand=lagi | glosa=
+ 47. laki | rank=310 | kand=ukuran; pertumbuhan | glosa=bigness; largeness ;; size; measurement (especially in bigness)
+ 48. simula | rank=311 | kand=mulai | glosa=
+ 49. kapangyarihan | rank=316 | kand=kendali; kawalan; kontrol | glosa=
+ 50. kundi | rank=318 | kand=namun; tetapi | glosa=
+ 51. niyo | rank=320 | kand=kalian | glosa=
+ 52. pagbabago | rank=321 | kand=perubahan; pergantian; pertukaran | glosa=
+ 53. is | rank=323 | kand=sarkasme | glosa=a tmesis used for sarcasm
+ 54. maayos | rank=326 | kand=oke | glosa=
+ 55. mawala | rank=329 | kand=lenyap; menghilang | glosa=
+ 56. papa | rank=332 | kand=bapa; bapak; ayah; ayahanda; paus | glosa=
+ 57. gaano | rank=340 | kand=seberapa; berapa | glosa=
+ 58. medyo | rank=343 | kand=sedikit | glosa=
+ 59. pangulo | rank=345 | kand=presiden | glosa=
+ 60. programa | rank=346 | kand=acara; programa | glosa=
+ 61. edad | rank=354 | kand=usia; umur | glosa=
+ 62. gawain | rank=355 | kand=pekerjaan | glosa=
+ 63. kuwento | rank=356 | kand=cerita; kisah | glosa=
+ 64. nina | rank=358 | kand=oleh | glosa=
+ 65. halaga | rank=360 | kand=harga | glosa=
+ 66. relasyon | rank=364 | kand=relasi; hubungan | glosa=
+ 67. rito | rank=365 | kand=sini | glosa=
+ 68. tuloy | rank=366 | kand=perbuatan; menempatkan; tamu; pengunjung | glosa=act of continuing or going on (as planned or scheduled) ;; act of staying temporarily in someone's place (especially overnight)
+ 69. tagalog | rank=372 | kand=uji darah; sampel darah | glosa=
+ 70. be | rank=376 | kand=menamai; huruf | glosa=the name of the latin script letter b/b, in the abecedario
+ 71. mang | rank=379 | kand=bung; bun | glosa=
+ 72. barangay | rank=381 | kand=penyelesaian; selama; masa | glosa=barangay (the smallest administrative division in the philippines, a subdivision of cities and municipalities) ;; local polity or settlement during the philippine precolonial period
+ 73. paggawa | rank=386 | kand=pembangunan; konstruksi | glosa=
+ 74. basta | rank=389 | kand=selama | glosa=
+ 75. filipino | rank=391 | kand=filipina | glosa=
+ 76. hesus | rank=400 | kand=yesus; isa | glosa=
+ 77. pumasok | rank=406 | kand=masuk | glosa=
+ 78. tignan | rank=408 | kand=melihat; menyaksikan; menonton; memandang | glosa=
+ 79. gulang | rank=414 | kand=abad; lama | glosa=age ;; maturity; old age
+ 80. kasaysayan | rank=415 | kand=sejarah; histori | glosa=
+ 81. lagi | rank=416 | kand=selalu | glosa=
+ 82. pakiramdam | rank=418 | kand=perasaan | glosa=
+ 83. tingnan | rank=420 | kand=pandangi | glosa=
+ 84. madaling | rank=436 | kand=mudah; gampang | glosa=
+ 85. kahulugan | rank=444 | kand=definisi; arti; makna; maksud | glosa=
+ 86. pagkakataon | rank=448 | kand=kesempatan | glosa=
+ 87. impormasyon | rank=455 | kand=informasi; maklumat | glosa=
+ 88. sistema | rank=458 | kand=sistem | glosa=
+ 89. antas | rank=459 | kand=derajat | glosa=
+ 90. halaman | rank=463 | kand=tumbuhan | glosa=
+ 91. israel | rank=464 | kand=israel | glosa=
+ 92. iyo | rank=465 | kand=-mu; kamu; anda | glosa=
+ 93. pangyayari | rank=480 | kand=kejadian | glosa=
+ 94. sapagkat | rank=481 | kand=untuk; bagi | glosa=
+ 95. harap | rank=485 | kand=hadapan; ambang; depan hadapan; bangunan | glosa=front; forefront ;; threshold
+ 96. ibabaw | rank=486 | kand=atas | glosa=
+ 97. juan | rank=487 | kand=yohanes | glosa=
+ 98. pagmamahal | rank=492 | kand=cinta; suka | glosa=
+ 99. tawag | rank=495 | kand=telepon; istilah; terminologi; peristilahan; panggilan telepon | glosa=
+100. usapan | rank=496 | kand=perjanjian; persetujuan | glosa=
+101. produkto | rank=501 | kand=hasil kali; darab | glosa=
+102. tahanan | rank=502 | kand=rumah | glosa=
+103. anyo | rank=503 | kand=formulir; borang | glosa=
+104. edukasyon | rank=507 | kand=pendidikan | glosa=
+105. lupain | rank=515 | kand=wilayah; teritorium; daerah | glosa=
+106. magkaroon | rank=516 | kand=punya | glosa=
+107. mamamayan | rank=517 | kand=warga negara; rakyat | glosa=
+108. dulo | rank=528 | kand=akhir; ujung; bokong | glosa=
+109. saka | rank=532 | kand=dan | glosa=
+110. negosyo | rank=539 | kand=perusahaan | glosa=
+111. kaharian | rank=549 | kand=kerajaan | glosa=
+112. katangian | rank=550 | kand=karakteristik; karekteristik; atribut; sifat | glosa=
+113. maynila | rank=555 | kand=manila | glosa=
+114. ninyo | rank=556 | kand=kalian | glosa=
+115. proseso | rank=558 | kand=proses | glosa=
+116. artista | rank=560 | kand=bintang; aktor; pemeran; aktris | glosa=
+117. kamatayan | rank=564 | kand=kematian; malaikat maut | glosa=
+118. kasalukuyan | rank=565 | kand=kontemporer | glosa=
+119. kuya | rank=566 | kand=saudara; kakak laki-laki; abang; adik laki-laki | glosa=
+120. haba | rank=581 | kand=jawa; pulau jawa; panjang; bujur | glosa=
+121. pamamaraan | rank=584 | kand=metode | glosa=
+122. Rizal | rank=585 | kand=marga; bahasa spanyol | glosa=rizal (a province of calabarzon, luzon, philippines; capital and largest city: antipolo) ;; josé rizal (national hero of the philippines)
+123. yugto | rank=590 | kand=fase | glosa=
+124. day | rank=592 | kand=hari | glosa=alternative spelling of 'day
+125. labanan | rank=595 | kand=pertempuran; pertarungan | glosa=
+126. listahan | rank=597 | kand=daftar | glosa=
+127. pagsusuri | rank=599 | kand=analisis | glosa=
+128. sikat | rank=601 | kand=bangkit | glosa=rise; rising (on the sky of the sun, moon, stars, etc.) ;; rays (of the sun, etc.)
+129. jose | rank=603 | kand=yusuf | glosa=
+130. mismo | rank=607 | kand=tepat | glosa=
+131. ekonomiya | rank=609 | kand=ekonomi | glosa=
+132. estado | rank=610 | kand=situasi; keadaan | glosa=
+133. karapatan | rank=612 | kand=hak | glosa=
+134. katotohanan | rank=613 | kand=kebenaran | glosa=
+135. marcos | rank=614 | kand=markus | glosa=
+136. pong | rank=617 | kand=jika | glosa=pung (a set of three identical tiles) ;; the word that the tagged it says when catching a playmate, as in the game of hide and seek
+137. Aquino | rank=620 | kand=marga; bahasa spanyol | glosa=a surname from spanish
+138. dala | rank=624 | kand=bawa; membawa | glosa=
+139. handa | rank=627 | kand=siap | glosa=
+140. kakayahan | rank=630 | kand=kemampuan; kesanggupan; kepandaian | glosa=
+141. maliban | rank=632 | kand=tetapi; tapi; kecuali | glosa=
+142. utak | rank=639 | kand=otak; benak | glosa=
+143. aktor | rank=640 | kand=aktor; pemeran; aktris | glosa=
+144. bibliya | rank=641 | kand=alkitab | glosa=
+145. kultura | rank=645 | kand=budaya | glosa=
+146. tauhan | rank=649 | kand=ciri-ciri; personel | glosa=character (being in a story) ;; workers; employees; personnel
+147. Don | rank=655 | kand=hak kebendaan; tuan | glosa=title of a gentleman: sir; sir
+148. John | rank=657 | kand=jantan; menamai; bahasa inggris | glosa=a male given name from english
+149. la | rank=659 | kand=binatang; berhenti | glosa=used in directing an animal to stop, especially carabaos and cattle
+150. mangyari | rank=662 | kand=terjadi | glosa=
+151. David | rank=671 | kand=daud; jantan; menamai; bahasa inggris | glosa=david ;; a male given name from english
+152. isipin | rank=674 | kand=pikir | glosa=
+153. paniniwala | rank=681 | kand=kepercayaan | glosa=
+154. proyekto | rank=683 | kand=proyek | glosa=
+155. Quezon | rank=684 | kand=marga; bahasa spanyol; belok; bahasa hokkien | glosa=quezon (a province of calabarzon, luzon, philippines; former name:tayabas; capital and largest city: lucena) ;; manuel quezon (2nd president of the philippines)
+156. pahayag | rank=699 | kand=ruas; pernyataan; wahyu | glosa=
+157. teknolohiya | rank=703 | kand=teknologi; teknik | glosa=
+158. lalawigan | rank=708 | kand=propinsi; provinsi; wilayah | glosa=
+159. gobyerno | rank=722 | kand=pemerintah | glosa=
+160. kalusugan | rank=724 | kand=kesehatan | glosa=
+161. operasyon | rank=729 | kand=operasi; pembedahan | glosa=
+162. ulat | rank=733 | kand=pernyataan | glosa=
+163. go | rank=738 | kand=igo; go | glosa=
+164. hanay | rank=739 | kand=baris | glosa=
+165. mababa | rank=742 | kand=bermaksud; berarti; jahat; rata-rata; rerata; purata | glosa=
+166. linya | rank=748 | kand=baris; garis | glosa=
+167. patungo | rank=752 | kand=terhadap | glosa=
+168. madali | rank=764 | kand=mudah; gampang | glosa=
+169. paksa | rank=767 | kand=mata kuliah; tema | glosa=subject ;; topic
+170. pamamahala | rank=768 | kand=kendali; kawalan; kontrol | glosa=
+171. tagumpay | rank=771 | kand=keberhasilan; kesuksesan; kemenangan | glosa=
+172. maria | rank=778 | kand=mariam; maria | glosa=
+173. pinoy | rank=786 | kand=filipina | glosa=
+174. rehiyon | rank=788 | kand=wilayah; kawasan; daerah | glosa=
+175. tula | rank=791 | kand=syair | glosa=
+176. amerika | rank=795 | kand=amerika serikat; amerika; benua amerika | glosa=
+177. boses | rank=798 | kand=suara | glosa=
+178. kalagayan | rank=801 | kand=situasi; keadaan | glosa=
+179. magaling | rank=804 | kand=baik; bagus; sumur | glosa=
+180. pagkakaiba | rank=806 | kand=perbedaan | glosa=
+181. tunog | rank=809 | kand=bunyi | glosa=
+182. pagsasanay | rank=816 | kand=latihan | glosa=
+183. pangangailangan | rank=817 | kand=keperluan; kebutuhan | glosa=
+184. sukat | rank=820 | kand=ukuran | glosa=
+185. tanggapin | rank=821 | kand=menerima | glosa=
+186. pangkat | rank=835 | kand=seksi | glosa=
+187. asya | rank=838 | kand=asia | glosa=
+188. damdamin | rank=840 | kand=emosi | glosa=
+189. maya | rank=851 | kand=berangan; burung gereja; pohon | glosa=chestnut munia (lonchura atricapilla) ;; sparrow
+190. ok | rank=854 | kand=oke | glosa=
+191. Pablo | rank=855 | kand=jantan; menamai; bahasa spanyol | glosa=paul ;; a male given name from spanish
+192. panganib | rank=856 | kand=bahaya | glosa=
+193. pari | rank=857 | kand=pendeta; imam | glosa=
+194. pedro | rank=858 | kand=petrus | glosa=
+195. suot | rank=862 | kand=pakaian; apa; ayat; menjadi; ketat; sempit | glosa=clothing; clothes; what one is wearing ;; entry into somewhere extremely tight or narrow (such as a hole, small opening, thick forest, etc.)
+196. tandaan | rank=863 | kand=ingat | glosa=
+197. kasal | rank=871 | kand=pernikahan; perkawinan; nikah | glosa=
+198. maka | rank=875 | kand=kali | glosa=
+199. order | rank=880 | kand=pesanan | glosa=
+200. palabas | rank=881 | kand=pertunjukan; acara; programa | glosa=
+201. Yang | rank=888 | kand=bahasa china; marga; bahasa mandarin | glosa=a chinese surname from mandarin
+202. ayos | rank=892 | kand=oke | glosa=
+203. english | rank=893 | kand=inggris | glosa=
+204. kaugnayan | rank=896 | kand=relasi; hubungan | glosa=
+205. regular | rank=906 | kand=beraturan; abadi; seragam; bukan | glosa=regular; usual; ordinary ;; habitual; steady; permanent
+206. serye | rank=907 | kand=cerbung; episode; versi | glosa=series (things alike in a row) ;; series; episode; serialized version
+207. simple | rank=908 | kand=sederhana; mudah | glosa=
+208. sitwasyon | rank=909 | kand=situasi; keadaan | glosa=
+209. suporta | rank=910 | kand=penyangga; sokongan; penyokong; tunjangan | glosa=
+210. tungo | rank=914 | kand=perbuatan; destinasi; arah; bidik; tujuan; objektif | glosa=act of going or leaving towards a certain destination ;; direction (of the wind, etc.)
+211. utang | rank=918 | kand=utang | glosa=
+212. ya | rank=919 | kand=menamai; huruf | glosa=the name of the latin script letter y/y, in the abakada alphabet
+213. am | rank=920 | kand=tajin | glosa=
+214. bagaman | rank=921 | kand=bagaimanapun juga; meski; bahkan | glosa=though; although; even though
+215. Daniel | rank=922 | kand=jantan; menamai; bahasa spanyol; belok; bahasa ibrani | glosa=daniel (biblical book and prophet) ;; a male given name from spanish [in turn from hebrew], equivalent to english daniel
+216. estudyante | rank=923 | kand=murid; pelajar; siswa; siswi; mahasiswa; mahasiswi | glosa=
+217. interes | rank=924 | kand=bunga; renten; kepentingan | glosa=
+218. kanser | rank=927 | kand=kanker | glosa=
+219. kapamilya | rank=928 | kand=anggota; sama; famili; karyawan; siaran; jaringan | glosa=member of the same family (especially one's direct family) ;; an employee of the broadcast network abs-cbn
+220. lahi | rank=929 | kand=ras | glosa=
+221. lumikha | rank=930 | kand=menciptakan; keping | glosa=to create ;; to invent
+222. mark | rank=932 | kand=markus | glosa=
+223. naganap | rank=934 | kand=kala lampau | glosa=
+224. populasyon | rank=942 | kand=populasi | glosa=
+225. timog | rank=945 | kand=selatan | glosa=
+226. bayani | rank=946 | kand=pahlawan | glosa=
+227. bus | rank=947 | kand=bus; bis; otobis | glosa=
+228. ibalik | rank=950 | kand=balik; membalik; pulang; retur; sembuh; sembuh kembali | glosa=
+229. kolehiyo | rank=952 | kand=kampus; universitas; sekunder; departemen | glosa=college ;; university
+230. krus | rank=953 | kand=biak silang; keping | glosa=cross ;; reverse side of a coin; tails
+231. mama | rank=957 | kand=om; apa pun; bertalian; ayah; bunda | glosa=a term used in referring to, or in addressing, a male unknown to the speaker ;; uncle (parent's younger brother)
+232. manggagawa | rank=958 | kand=buruh | glosa=
+233. marunong | rank=959 | kand=bijaksana; bijak; wicak | glosa=
+234. milyon | rank=960 | kand=sejuta; juta | glosa=
+235. real | rank=963 | kand=benar; riil; tulen; paling penting | glosa=true; real; genuine ;; main (of a street)
+236. sangkap | rank=964 | kand=kimia; kimiawi | glosa=
+237. senador | rank=965 | kand=senator | glosa=
+238. Amoy | rank=968 | kand=bahasa hokkien; bahasa; mantan; menamai; kota; fujian | glosa=the hokkien language ;; former name of xiamen: a prefecture-level city and subprovincial city of fujian, in southeastern china
+239. are | rank=969 | kand=ini | glosa=
+240. kapanahunan | rank=975 | kand=zaman; abad | glosa=
+241. malinaw | rank=977 | kand=bening; manifes | glosa=clear (such as liquid, etc.) ;; clear; evident; manifest
+242. nakaraan | rank=978 | kand=masa lalu | glosa=
+243. samahan | rank=984 | kand=perkumpulan; persekutuan | glosa=
+244. tila | rank=986 | kand=kayak | glosa=it seems like; it appears that
+245. album | rank=989 | kand=album | glosa=
+246. basahin | rank=990 | kand=baca | glosa=
+247. bili | rank=991 | kand=membeli | glosa=
+248. enerhiya | rank=995 | kand=energi; forsa | glosa=energy; vigor; force ;; energy
+249. larangan | rank=1000 | kand=bidang; aksi; medan perang; pertarungan; perang | glosa=field of action; field of endeavor (in sports, arts, letters, etc.) ;; battlefield
+250. makuha | rank=1002 | kand=boleh | glosa=to be able to be obtained ;; to be able to be understood
+251. pagod | rank=1006 | kand=lelah; kelelahan | glosa=
+252. palitan | rank=1008 | kand=pertukaran | glosa=
+253. hanapin | rank=1019 | kand=menemukan | glosa=
+254. Heart | rank=1020 | kand=betina; menamai; bahasa inggris | glosa=a female given name from english
+255. labi | rank=1024 | kand=bibir | glosa=
+256. marahil | rank=1027 | kand=kemungkinan; barangkali | glosa=probably; maybe; perhaps
+257. matagumpay | rank=1028 | kand=gemilang; berhasil | glosa=triumphant; victorious; glorious ;; successful
+258. Mindanao | rank=1029 | kand=marga | glosa=mindanao (the second largest island of the philippines) ;; a surname from tagalog, prevalent in batangas, quezon and oriental mindoro
+259. tagal | rank=1032 | kand=panjang | glosa=
+260. alis | rank=1034 | kand=keberangkatan | glosa=departure ;; removal
+261. artikulo | rank=1035 | kand=artikel | glosa=article (of magazines, newspapers, etc.) ;; article
+262. bumuo | rank=1036 | kand=borang; komplit | glosa=to form; to make up; to construct; to constitute ;; complete aspect of bumuo
+263. desisyon | rank=1038 | kand=vonis | glosa=
+264. dinala | rank=1039 | kand=komplit | glosa=complete aspect of dalhin ;; complete aspect of dalin
+265. ebanghelyo | rank=1040 | kand=injil | glosa=
+266. kesa | rank=1045 | kand=cara baca | glosa=pronunciation spelling of kaysa
+267. kondisyon | rank=1046 | kand=keadaan; situasi | glosa=condition; state; situation ;; conditions; terms; stipulations; provisions
+268. nilalang | rank=1053 | kand=makhluk | glosa=
+269. pagsulat | rank=1055 | kand=karangan; perbuatan; huruf; amanat | glosa=writing; act of writing ;; act of writing a letter or message
+270. pahina | rank=1056 | kand=halaman; laman | glosa=
+271. santo | rank=1059 | kand=santo; santa | glosa=
+272. amerikano | rank=1066 | kand=orang amerika | glosa=
+273. Cruz | rank=1068 | kand=marga; bahasa spanyol | glosa=a surname from spanish, equivalent to spanish cruz
+274. dulot | rank=1069 | kand=akibat; tawaran | glosa=result; effect ;; offering; offer
+275. indibidwal | rank=1072 | kand=orang | glosa=individual; person
+276. kastila | rank=1075 | kand=spanyol; bahasa spanyol | glosa=
+277. lubos | rank=1077 | kand=komplit; kenyang; absolut | glosa=complete; full; absolute
+278. Manalo | rank=1080 | kand=marga | glosa=a common surname from tagalog
+279. manunulat | rank=1081 | kand=penulis; pengarang | glosa=
+280. orihinal | rank=1082 | kand=orisinal | glosa=
+281. palang | rank=1083 | kand=mengetik; pisau | glosa=a type of bolo; large knife; butcher's knife
+282. panginoon | rank=1084 | kand=allah; tuhan; rabi | glosa=
+283. punto | rank=1085 | kand=koma; logat | glosa=
+284. alagad | rank=1089 | kand=kaki tangan; antek; rasul | glosa=
+285. hinaharap | rank=1091 | kand=masa depan | glosa=
+286. iwan | rank=1094 | kand=kiri; sendiri | glosa=to be left behind (a person or thing) ;; to be abandoned; to be forsaken; to be let alone
+287. kagamitan | rank=1096 | kand=instrumen; alat; peranti; perangkat; fasilitas | glosa=tools; instrument; device; apparatus; appliance ;; equipment
+288. kalaban | rank=1097 | kand=lawan | glosa=enemy ;; opponent
+289. kapalit | rank=1098 | kand=bursa; pengganti | glosa=something given in exchange ;; substitute
+290. kapayapaan | rank=1099 | kand=damai; kedamaian; keamanan | glosa=
+291. kristo | rank=1100 | kand=kristus; al-masih; diurapi | glosa=
+292. lumaki | rank=1102 | kand=sebar; menyebar; farak | glosa=
+293. magawa | rank=1104 | kand=boleh; matang | glosa=to be able to be done
+294. paglalarawan | rank=1109 | kand=deskripsi | glosa=
+295. pananampalataya | rank=1110 | kand=keyakinan; kepercayaan; iman | glosa=
+296. agosto | rank=1117 | kand=agustus | glosa=
+297. baga | rank=1118 | kand=paru-paru; rabu; bara | glosa=
+298. burat | rank=1119 | kand=burung; kontol; titit; kanjut; peler; penis | glosa=
+299. dagdag | rank=1121 | kand=penambahan; perbuatan | glosa=addition; act of adding something ;; addition (arithmetic)
+300. langis | rank=1129 | kand=minyak | glosa=

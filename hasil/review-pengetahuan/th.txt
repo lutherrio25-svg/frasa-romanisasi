@@ -1,0 +1,300 @@
+  1. เลีย | rank=70 | kand=jilat | glosa=
+  2. น่ะ | rank=95 | kand=akhir; kalimat; setelah; kata benda; frasa; tema | glosa=particle used at the end of a sentence to make it softer, more persuasive or less abrupt ;; particle used after a noun or a phrase to highlight it as the topic of the sentence
+  3. พระ | rank=108 | kand=pendeta; imam; rahib; biksu | glosa=
+  4. ลักษณะ | rank=187 | kand=atribut | glosa=
+  5. จำนวน | rank=189 | kand=angka; bilangan; kuantitas; jumlah | glosa=
+  6. สาว | rank=195 | kand=muda; gadis; perawan | glosa=
+  7. พิจารณา | rank=201 | kand=anggap; mempertimbangkan | glosa=
+  8. อำนาจ | rank=202 | kand=otoritas; kewenangan; kekuasaan | glosa=
+  9. วันที่ | rank=204 | kand=tanggal; tarikh | glosa=
+ 10. ภาพ | rank=205 | kand=gambar; foto; fotograf; ke- -an | glosa=
+ 11. ผ่าน | rank=208 | kand=lewat; melalui | glosa=
+ 12. ห้อง | rank=209 | kand=bilik; kamar; ruang | glosa=
+ 13. ข้อมูล | rank=211 | kand=informasi; maklumat; data | glosa=
+ 14. เพิ่ม | rank=214 | kand=tambah; menambah; ekstra | glosa=
+ 15. ตั้งแต่ | rank=216 | kand=sejak; dari; mulai; sejak dari; mulai dari | glosa=
+ 16. เศรษฐกิจ | rank=221 | kand=ekonomi | glosa=
+ 17. ตั่ง | rank=224 | kand=kursi | glosa=
+ 18. ตอน | rank=230 | kand=masa; bab; bagian; mengebiri | glosa=
+ 19. รัฐ | rank=231 | kand=negara; bangsa; negara bagian | glosa=
+ 20. การศึกษา | rank=232 | kand=pendidikan | glosa=
+ 21. ก็ได้ | rank=233 | kand=oke | glosa=
+ 22. ขนาด | rank=235 | kand=ukuran | glosa=
+ 23. ชาติ | rank=240 | kand=negara; bangsa; ras; nasional | glosa=
+ 24. รัฐบาล | rank=242 | kand=pemerintah | glosa=
+ 25. ภายใน | rank=249 | kand=dalam | glosa=
+ 26. แต่ละ | rank=250 | kand=setiap | glosa=
+ 27. ละ | rank=251 | kand=mengabaikan | glosa=
+ 28. รูป | rank=257 | kand=bentuk; gambar; foto; fotograf | glosa=
+ 29. ประชาชน | rank=259 | kand=rakyat; masyarakat; orang; orang-orang; umum; publik | glosa=
+ 30. มนุษย์ | rank=261 | kand=orang; manusia; insan | glosa=
+ 31. การเมือง | rank=268 | kand=politik; siasat; siasah | glosa=
+ 32. เสนอ | rank=270 | kand=proyek; tawaran; melamar; meminang | glosa=
+ 33. รักษา | rank=275 | kand=traktir | glosa=
+ 34. เลือก | rank=276 | kand=memilih; pilih | glosa=
+ 35. ระยะ | rank=282 | kand=lat; selang; fase | glosa=
+ 36. ค่ะ | rank=283 | kand=ya | glosa=
+ 37. ตลอด | rank=284 | kand=selalu | glosa=
+ 38. ความคิด | rank=286 | kand=pikir; fikir; pikiran; ide; konsep | glosa=
+ 39. หน้าที่ | rank=288 | kand=tanggung jawab | glosa=
+ 40. ใส | rank=293 | kand=bening; tembus pandang; transparan | glosa=
+ 41. ศึกษา | rank=294 | kand=belajar; mempelajari | glosa=
+ 42. เก็บ | rank=295 | kand=simpan | glosa=
+ 43. ประโยชน์ | rank=299 | kand=berguna | glosa=
+ 44. คณะกรรมการ | rank=300 | kand=komite; panitia; panitera; komisi | glosa=
+ 45. เปลี่ยน | rank=302 | kand=ubah; berubah; berpaling; ganti | glosa=
+ 46. ปัจจุบัน | rank=303 | kand=masa sekarang; dewasa ini; kala kini | glosa=
+ 47. เจ้า | rank=304 | kand=kamu; pangeran; putera | glosa=
+ 48. พินทุ | rank=305 | kand=titik; anuswara | glosa=
+ 49. วิธี | rank=307 | kand=cara; metode | glosa=
+ 50. ตำแหน่ง | rank=308 | kand=kiriman; pos | glosa=
+ 51. พยายาม | rank=311 | kand=berupaya; berusaha; coba; mencoba; berniat; berjuang | glosa=
+ 52. เนื่องจาก | rank=312 | kand=karena; lantaran | glosa=
+ 53. โอกาส | rank=313 | kand=kesempatan | glosa=
+ 54. สมัย | rank=315 | kand=zaman; era; masa; jaman; periode | glosa=
+ 55. ประเภท | rank=318 | kand=kelas | glosa=
+ 56. เหตุ | rank=319 | kand=alasan; sebab | glosa=
+ 57. วัฒนธรรม | rank=321 | kand=budaya; kultural | glosa=
+ 58. ตนเอง | rank=322 | kand=diri | glosa=
+ 59. สินค้า | rank=325 | kand=barang; barang-barang; barang dagangan; kargo | glosa=
+ 60. จำเป็น | rank=327 | kand=perlu; penting; perlu, harus, wajib; harus | glosa=
+ 61. ถือ | rank=329 | kand=bawa; membawa; memegang; menganggap | glosa=
+ 62. เล่า | rank=330 | kand=menceritakan | glosa=
+ 63. ประกอบ | rank=331 | kand=letak; bersama; berkumpul | glosa=to put together; to assemble ;; to do; to perform
+ 64. ชนิด | rank=332 | kand=spesies; kelas | glosa=
+ 65. กระทรวง | rank=333 | kand=kementerian | glosa=
+ 66. แล้วก็ | rank=335 | kand=lalu | glosa=
+ 67. จังหวัด | rank=340 | kand=propinsi; provinsi; wilayah; daerah | glosa=
+ 68. เกิน | rank=344 | kand=terlalu | glosa=
+ 69. สุข | rank=345 | kand=kebahagiaan; kegembiraan; kesenangan; keceriaan | glosa=
+ 70. ดังนั้น | rank=349 | kand=jadi | glosa=
+ 71. บริการ | rank=351 | kand=jawa | glosa=
+ 72. ทราบ | rank=352 | kand=tahu; memahami; mengerti | glosa=
+ 73. โครงการ | rank=356 | kand=proyek; program | glosa=
+ 74. ตัวอย่าง | rank=357 | kand=misal; contoh | glosa=
+ 75. ภาค | rank=359 | kand=zona; kawasan | glosa=
+ 76. หรอก | rank=362 | kand=sama sekali | glosa=
+ 77. โรค | rank=363 | kand=penyakit; gangguan | glosa=
+ 78. อาการ | rank=364 | kand=gejala; simtom | glosa=
+ 79. ความรู้สึก | rank=373 | kand=perasaan | glosa=
+ 80. แทน | rank=374 | kand=malah; alih-alih; bukannya | glosa=
+ 81. ลาน | rank=377 | kand=lapangan | glosa=
+ 82. ครอบครัว | rank=380 | kand=keluarga; famili | glosa=
+ 83. คณะ | rank=385 | kand=partai; partai politik; fakultas | glosa=
+ 84. สภาพ | rank=387 | kand=kondisi; keadaan | glosa=
+ 85. พรรค | rank=389 | kand=partai; partai politik | glosa=
+ 86. ประกาศ | rank=391 | kand=maklumat | glosa=
+ 87. แรง | rank=395 | kand=gaya; kakas; forsa; kekuatan; tenaga | glosa=
+ 88. วิจัย | rank=400 | kand=penelitian; riset | glosa=
+ 89. ยก | rank=406 | kand=angkat | glosa=
+ 90. ยอม | rank=408 | kand=menyerah; menyerahkan; berhenti; mengabaikan; mengumpulkan | glosa=
+ 91. นโยบาย | rank=411 | kand=kebijakan; prinsip | glosa=
+ 92. ความรู้ | rank=414 | kand=pengetahuan | glosa=
+ 93. ควบคุม | rank=417 | kand=mengendalikan; mengontrol | glosa=
+ 94. ธรรมชาติ | rank=418 | kand=alam; kodrat | glosa=
+ 95. วาง | rank=419 | kand=heng; rebah; taruh; letak | glosa=
+ 96. ประการ | rank=423 | kand=borang; cara | glosa=form; manner; means; way
+ 97. สมาชิก | rank=426 | kand=anggota | glosa=
+ 98. นิยม | rank=427 | kand=prinsip; teori; doktrin | glosa=principle ;; theory; doctrine
+ 99. อนุญาต | rank=432 | kand=lisensi; izin; keizinan; perkenan; permisi; mengizinkan | glosa=
+100. เปล่า | rank=437 | kand=tidak | glosa=
+101. แก้ไข | rank=440 | kand=tepat; perbaikan | glosa=
+102. พิเศษ | rank=442 | kand=khusus; istimewa; khas; ekstra | glosa=
+103. จัดการ | rank=443 | kand=mengontrol | glosa=
+104. เป็นต้น | rank=445 | kand=dan sebagainya; misalnya | glosa=
+105. ความหมาย | rank=446 | kand=arti; makna; maksud | glosa=
+106. บริเวณ | rank=447 | kand=kawasan; tempat; wilayah | glosa=
+107. ทั้งนี้ | rank=449 | kand=sama; dulu | glosa=all of this/these; this/these all; all of the previously mentioned
+108. ยุค | rank=450 | kand=zaman; era; masa; jaman; periode; kala | glosa=
+109. บท | rank=452 | kand=bab; bagian | glosa=
+110. เขต | rank=454 | kand=kawasan; distrik; zona | glosa=
+111. ดูแล | rank=455 | kand=perawatan; asuhan; peduli | glosa=
+112. หาย | rank=456 | kand=hilang; menghilang; sembuh; sembuh kembali | glosa=
+113. บังคับ | rank=459 | kand=kekuatan; gaya; kakas; forsa | glosa=
+114. ยาก | rank=460 | kand=sulit; sukar; susah | glosa=
+115. ได้แก่ | rank=463 | kand=gugur; menjadi; kerasukan; kepemilikan | glosa=to belong to; to fall into or be in the possession or ownership of; to be at the disposal of ;; to be; to be equivalent to; to be akin to
+116. เช้ง | rank=464 | kand=manis; jeruk | glosa=sweet orange
+117. ตรวจ | rank=465 | kand=periksa | glosa=
+118. สำนักงาน | rank=467 | kand=kantor; biro | glosa=
+119. สัมภาษณ์ | rank=469 | kand=wawancara | glosa=
+120. ทันที | rank=470 | kand=seketika | glosa=
+121. ยอมรับ | rank=472 | kand=menerima; menyetujui | glosa=
+122. เจ้าของ | rank=473 | kand=empunya; pemilik | glosa=
+123. ชุมชน | rank=476 | kand=komunitas | glosa=
+124. ขาด | rank=478 | kand=robek; sobek; cabik; carik; air mata | glosa=
+125. เจ้าหน้าที่ | rank=483 | kand=otoritas | glosa=
+126. รายงาน | rank=484 | kand=laporan | glosa=
+127. สถาบัน | rank=489 | kand=institusi; institut | glosa=
+128. ประธาน | rank=490 | kand=ketua; subyek; subjek | glosa=
+129. ปรับ | rank=491 | kand=baik; halus; lumat; denda | glosa=
+130. สนับสนุน | rank=492 | kand=mendukung; menunjang | glosa=
+131. แพทย์ | rank=495 | kand=dokter; praktisi medis | glosa=
+132. เสมอ | rank=497 | kand=lukis; tarik; hunus; undi; selalu | glosa=
+133. เครื่อง | rank=500 | kand=mesin; sawat; alat; peranti; perangkat | glosa=
+134. เหลือ | rank=503 | kand=tinggal; meninggalkan | glosa=
+135. ระเบียบ | rank=504 | kand=aturan; susunan | glosa=
+136. วิเคราะห์ | rank=505 | kand=menelaah | glosa=
+137. อารมณ์ | rank=507 | kand=emosi | glosa=
+138. จิต | rank=508 | kand=jiwa; roh | glosa=
+139. ช่วยเหลือ | rank=509 | kand=bantu | glosa=
+140. เหตุผล | rank=514 | kand=alasan; sebab | glosa=
+141. ต่างประเทศ | rank=516 | kand=asing | glosa=
+142. แบ่ง | rank=521 | kand=saham | glosa=
+143. ปกครอง | rank=522 | kand=memerintah | glosa=
+144. ถือว่า | rank=525 | kand=menganggap | glosa=
+145. รูปแบบ | rank=526 | kand=gaya; model | glosa=
+146. ความสำคัญ | rank=527 | kand=prioritas | glosa=
+147. หมายถึง | rank=529 | kand=berarti | glosa=
+148. ธุรกิจ | rank=531 | kand=perdagangan; perusahaan; firma; syarikat; badan usaha; tata niaga | glosa=
+149. ชัดเจน | rank=532 | kand=jelas | glosa=
+150. โอ | rank=536 | kand=mengetik | glosa=a type of lacquerware, being a bowl, sometimes found with a pedestal, used for containing various objects
+151. อาจารย์ | rank=541 | kand=guru; pengajar; dosen; lektor | glosa=
+152. ศาล | rank=544 | kand=pengadilan; mahkamah; tribunal | glosa=
+153. ความผิด | rank=546 | kand=kesalahan | glosa=
+154. มหาวิทยาลัย | rank=547 | kand=universitas; universitet | glosa=
+155. สาร | rank=555 | kand=esensi; materi; zat; informasi; berita; dokumen | glosa=essence; matter; substance ;; information; news
+156. แรงงาน | rank=556 | kand=tenaga kerja; kerja | glosa=
+157. เหตุการณ์ | rank=561 | kand=kejadian; insiden; peristiwa | glosa=
+158. รายได้ | rank=563 | kand=penghasilan; pendapatan | glosa=
+159. กระบวนการ | rank=567 | kand=proses | glosa=
+160. อธิบาย | rank=569 | kand=menjelaskan | glosa=
+161. กรุงเทพ | rank=574 | kand=kerajaan | glosa=ayutthaya kingdom (a kingdom based in present-day phra nakhon si ayutthaya province, thailand) ;; thon buri kingdom (a kingdom based in present-day thon buri district, thailand, the successor of ayutt
+162. แจง | rank=575 | kand=menjelaskan | glosa=
+163. เส้น | rank=579 | kand=baris; garis | glosa=
+164. ธรรม | rank=580 | kand=baik | glosa=
+165. จ่าย | rank=581 | kand=membayar | glosa=
+166. ป้องกัน | rank=585 | kand=mencegah | glosa=
+167. ปัจจัย | rank=589 | kand=akhiran; faktor | glosa=
+168. อุตสาหกรรม | rank=593 | kand=industri | glosa=
+169. สายตา | rank=595 | kand=penglihatan | glosa=
+170. คำถาม | rank=597 | kand=pertanyaan; soal | glosa=
+171. พระราชบัญญัติ | rank=604 | kand=rancangan undang-undang; kitab ulangan; ulangan | glosa=
+172. ศร | rank=605 | kand=panah; anak panah | glosa=
+173. ที่ดิน | rank=606 | kand=alur; harta; milik; sifat | glosa=
+174. ซี | rank=609 | kand=zet | glosa=
+175. พฤติกรรม | rank=612 | kand=tingkah laku; perilaku; sifat; kebiasaan | glosa=
+176. กรม | rank=613 | kand=resimen | glosa=
+177. โครงสร้าง | rank=615 | kand=struktur | glosa=
+178. เสร็จ | rank=618 | kand=tamat; selesai; datang; mendatangi; mendatang; mendatangkan | glosa=
+179. เลี้ยง | rank=619 | kand=traktir | glosa=
+180. ตรวจสอบ | rank=623 | kand=periksa | glosa=
+181. รอย | rank=624 | kand=jalan; jejak | glosa=
+182. ราช | rank=626 | kand=raja; kerajaan | glosa=
+183. คอย | rank=628 | kand=simpan; memenuhi; membayar | glosa=
+184. รายการ | rank=631 | kand=siaran; daftar; acara; programa; katalog | glosa=
+185. ผู้นำ | rank=632 | kand=kepala; pemimpin; ketua; penghulu | glosa=
+186. คุณภาพ | rank=633 | kand=kualitas | glosa=
+187. ความจริง | rank=634 | kand=kebenaran | glosa=
+188. ศาสนา | rank=635 | kand=agama; din | glosa=
+189. กิจกรรม | rank=636 | kand=kegiatan; aktivitas | glosa=
+190. ร้อยละ | rank=637 | kand=persen | glosa=
+191. อดีต | rank=638 | kand=mantan; masa lalu | glosa=
+192. อาชีพ | rank=645 | kand=pekerjaan; profesi; karier | glosa=
+193. ข้าพเจ้า | rank=646 | kand=saya; aku; daku | glosa=
+194. บทบาท | rank=652 | kand=peranan | glosa=
+195. สถานที่ | rank=653 | kand=tempat | glosa=
+196. หน่อย | rank=656 | kand=sedikit | glosa=
+197. เพศ | rank=657 | kand=jenis; jenis kelamin; seks | glosa=
+198. ความสามารถ | rank=659 | kand=kemampuan; kesanggupan; kepandaian | glosa=
+199. ทฤษฎี | rank=660 | kand=teori | glosa=
+200. สหรัฐ | rank=661 | kand=as | glosa=
+201. เกษตร | rank=663 | kand=bumi; kawasan; daerah; distrik; alam; ladang | glosa=land; tract of land ;; area; region; district; territory; realm
+202. ภาษี | rank=664 | kand=pajak; cukai | glosa=
+203. โทษ | rank=666 | kand=hukuman; menuduh; menyalahi | glosa=
+204. ตกลง | rank=668 | kand=menyetujui; setuju; rela; oke | glosa=
+205. หมู่บ้าน | rank=672 | kand=desa; kampung | glosa=
+206. คำสั่ง | rank=679 | kand=perintah; aba-aba; pesanan; mandat | glosa=
+207. มาตรฐาน | rank=681 | kand=standar | glosa=
+208. วิชา | rank=685 | kand=mata pelajaran; mata kuliah; pengetahuan; disiplin ilmu | glosa=
+209. สำนัก | rank=688 | kand=akademi; kantor; biro | glosa=
+210. ประสบ | rank=691 | kand=bertemu; menemui | glosa=
+211. เจตนา | rank=692 | kand=niat | glosa=
+212. องค์กร | rank=695 | kand=organisasi | glosa=
+213. ดำเนิน | rank=697 | kand=jalan-jalan; berjalan; biasa; gerakan | glosa=(พระ~, พระราช~, ราช~) walk; walking; step; pedestrian movement
+214. แสน | rank=698 | kand=sangat; nian; sekali; banget; seratus ribu; cepeceng | glosa=
+215. ข้าราชการ | rank=701 | kand=pegawai negeri; amtenar; pamong praja | glosa=
+216. น้ำมัน | rank=706 | kand=minyak; minyak bumi; bensin | glosa=
+217. หมายความ | rank=708 | kand=berarti | glosa=
+218. สบาย | rank=711 | kand=sumur | glosa=
+219. งบประมาณ | rank=712 | kand=anggaran; bujet | glosa=
+220. ช่าง | rank=714 | kand=saya tidak peduli; bodo amat | glosa=
+221. ในขณะที่ | rank=716 | kand=sementara; seraya | glosa=
+222. ทรัพย์สิน | rank=721 | kand=harta; milik | glosa=
+223. ภาวะ | rank=722 | kand=kondisi; keadaan; keberadaan; ada | glosa=
+224. วรรค | rank=723 | kand=kelas; grup; bagian; seksi; baris | glosa=class; group ;; part; section; division
+225. เอ | rank=724 | kand=as | glosa=
+226. ชม | rank=741 | kand=menonton | glosa=
+227. แปลก | rank=742 | kand=aneh | glosa=
+228. ทุกข์ | rank=743 | kand=kesedihan; duka | glosa=
+229. สาเหตุ | rank=745 | kand=kausa; penyebab; alasan; sebab | glosa=
+230. จำกัด | rank=746 | kand=ketat | glosa=
+231. รา | rank=747 | kand=kapang | glosa=
+232. กล้า | rank=749 | kand=berani | glosa=
+233. ลำดับ | rank=750 | kand=aturan; susunan; seri | glosa=
+234. แนวทาง | rank=751 | kand=panduan; garis panduan | glosa=
+235. ศพ | rank=753 | kand=mayat; jenazah; batang | glosa=
+236. บ่อย | rank=755 | kand=sering | glosa=
+237. พลัง | rank=756 | kand=energi | glosa=
+238. บัญชี | rank=758 | kand=rekening; akun | glosa=
+239. ธรรมดา | rank=759 | kand=normal; biasa | glosa=
+240. ยอด | rank=760 | kand=atas | glosa=
+241. นายกรัฐมนตรี | rank=763 | kand=perdana menteri; kanselir | glosa=
+242. เมืองไทย | rank=764 | kand=tailan; thailand | glosa=
+243. เอกสาร | rank=767 | kand=dokumen; dokumentasi | glosa=
+244. บันทึก | rank=769 | kand=simpan; rekam | glosa=
+245. คราว | rank=770 | kand=generasi | glosa=
+246. ปรมาณู | rank=774 | kand=atom; nuklir | glosa=
+247. เที่ยว | rank=775 | kand=perjalanan | glosa=
+248. แนวคิด | rank=776 | kand=konsep | glosa=
+249. กรรม | rank=777 | kand=aksi; tindakan; nasib; takdir; objek | glosa=
+250. โดน | rank=780 | kand=ada; berada | glosa=
+251. ศูนย์ | rank=786 | kand=nol | glosa=
+252. กา | rank=787 | kand=burung gagak; gagak; poci; poci teh; teko; ketel | glosa=
+253. หวัง | rank=790 | kand=harap; berharap | glosa=
+254. ไร่ | rank=792 | kand=ladang; perkebunan | glosa=
+255. กล่าวถึง | rank=794 | kand=menyebut | glosa=
+256. สถานี | rank=795 | kand=pusat; stasiun; stasiun kereta api | glosa=
+257. องค์ | rank=796 | kand=anggota | glosa=
+258. รายละเอียด | rank=797 | kand=rinci | glosa=
+259. เรียนรู้ | rank=799 | kand=belajar | glosa=
+260. สถานการณ์ | rank=801 | kand=situasi; keadaan | glosa=
+261. รัฐธรรมนูญ | rank=802 | kand=konstitusi; undang-undang dasar | glosa=
+262. คำตอบ | rank=803 | kand=jawaban | glosa=
+263. ค่อนข้าง | rank=804 | kand=cantik | glosa=
+264. อันตราย | rank=806 | kand=bahaya; berbahaya; luka; cedera | glosa=
+265. โน้ต | rank=808 | kand=not | glosa=
+266. พิมพ์ | rank=810 | kand=mengetik | glosa=
+267. พื้นฐาน | rank=811 | kand=dasar | glosa=
+268. เทคโนโลยี | rank=814 | kand=teknologi; teknik | glosa=
+269. ก็อง | rank=816 | kand=gent | glosa=
+270. ดวง | rank=818 | kand=nasib; takdir | glosa=
+271. เท่ากับ | rank=820 | kand=ada; berada; sederajat | glosa=
+272. ความต้องการ | rank=823 | kand=keinginan; kemauan; kehendak; permintaan; keperluan; kebutuhan | glosa=
+273. นคร | rank=824 | kand=kota; kotamadya | glosa=
+274. ซา | rank=825 | kand=relief; insan | glosa=to decrease; to diminish; to moderate; to relief ;; human
+275. อิทธิพล | rank=830 | kand=pengaruh | glosa=
+276. ประสบการณ์ | rank=832 | kand=pengalaman | glosa=
+277. ภายใต้ | rank=833 | kand=di bawah; bawah | glosa=
+278. สิ่งแวดล้อม | rank=838 | kand=lingkungan | glosa=
+279. งั้น | rank=839 | kand=begitu | glosa=
+280. เป้าหมาย | rank=840 | kand=sasaran; tujuan; cita-cita | glosa=
+281. กาย | rank=841 | kand=tubuh; badan | glosa=
+282. สุขภาพ | rank=842 | kand=kesehatan | glosa=
+283. อู่ | rank=846 | kand=buaian | glosa=
+284. พระเจ้า | rank=850 | kand=tuhan; dewa; allah; astaga; ya tuhan | glosa=
+285. ผู้ใหญ่ | rank=851 | kand=dewasa | glosa=
+286. ตั้งใจ | rank=853 | kand=berniat; bermaksud | glosa=
+287. แตง | rank=855 | kand=melon | glosa=
+288. เงื่อนไข | rank=858 | kand=kondisi | glosa=
+289. ปลอดภัย | rank=859 | kand=brankas | glosa=
+290. อนาคต | rank=862 | kand=masa depan | glosa=
+291. เปิดเผย | rank=865 | kand=papar; membeberkan; menyingkap | glosa=
+292. ประวัติศาสตร์ | rank=867 | kand=historis; bersejarah; sejarah; histori | glosa=
+293. เปรียบเทียบ | rank=868 | kand=bandingkan | glosa=
+294. สาขา | rank=869 | kand=disiplin; disiplin ilmu | glosa=
+295. ชัย | rank=870 | kand=kemenangan | glosa=
+296. เงียบ | rank=872 | kand=damai; kedamaian; keamanan; diam!; bisu; gagu | glosa=
+297. แต่งงาน | rank=874 | kand=menikah | glosa=
+298. เยอะ | rank=875 | kand=banyak | glosa=
+299. อะ | rank=876 | kand=nih | glosa=
+300. กรง | rank=878 | kand=sel; sangkar; kandang | glosa=

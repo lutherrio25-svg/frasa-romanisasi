@@ -1,0 +1,300 @@
+  1. the | rank=1 | kand=dahulu; kata benda; frasa | glosa=used before a noun phrase, including a simple noun ;; used before a noun phrase, including a simple noun
+  2. to | rank=2 | kand=kata kerja; atas; bagian | glosa=a particle used for marking the following verb as an infinitive ;; as above, with the verb implied
+  3. as | rank=18 | kand=derajat; sama; contoh | glosa=to such an extent or degree; to the same extent or degree ;; considered to be, in relation to something else; in the relation (specified)
+  4. been | rank=61 | kand=kala lampau; partisip | glosa=past participle of be
+  5. even | rank=104 | kand=datar; tanpa; besar; sederajat; proporsi | glosa=flat and level ;; without great variation
+  6. off | rank=120 | kand=arah; bahasawan; lain; acuan; koma; menjadi | glosa=in a direction away from the speaker or other reference point ;; into a state of non-operation or non-existence
+  7. made | rank=122 | kand=belatung | glosa=a grub or maggot
+  8. got | rank=125 | kand=punya; harus | glosa=expressing obligation; used with have ;; must; have/has (to)
+  9. those | rank=128 | kand=bentuk jamak | glosa=plural of that
+ 10. trying | rank=310 | kand=sukar; menderita | glosa=difficult to endure; arduous ;; irritating, stressful or bothersome
+ 11. means | rank=336 | kand=bentuk jamak; berarti | glosa=plural of mean
+ 12. guy | rank=372 | kand=insan; hari ulang tahun; bubuk mesiu; alur; orang; kenampakan | glosa=an effigy of a man burned on a bonfire on the anniversary of the gunpowder plot (5th november) ;; a person of eccentric appearance or dress; a "fright"
+ 13. known | rank=383 | kand=spesifik; mengetik; terkenal | glosa=identified as a specific type; famous, renowned ;; accepted, familiar, researched
+ 14. taking | rank=390 | kand=infeksius | glosa=alluring; attractive ;; infectious; contagious
+ 15. university | rank=391 | kand=institusi; pendidikan; ajaran; grup; sama; kelas | glosa=an institution of higher education that provides facilities for teaching, research, and the conferral of academic degrees across undergraduate, graduate, and often professional levels ;; the entirety 
+ 16. along | rank=394 | kand=bujur; baris | glosa=by the length of; in a line with the length of; lengthwise next to ;; in a line with, with a progressive motion on; onward on; forward on
+ 17. anyone | rank=395 | kand=apa pun; orang | glosa=any person; anybody
+ 18. else | rank=396 | kand=lain; penambahan; dulu | glosa=other; in addition to previously mentioned items
+ 19. matter | rank=399 | kand=bahan; zat | glosa=material; substance ;; material; substance
+ 20. pretty | rank=400 | kand=bidikan; lain; anging; kecuali; sedikit; zat | glosa=pleasant to the sight or other senses; attractive, especially of women or children ;; of objects or things: nice-looking, appealing
+ 21. bit | rank=403 | kand=kecil; jumlah; logam; muara; menyutradarai; binatang | glosa=a small amount of something ;; a piece of metal placed in a horse's mouth and connected to the reins to direct the animal
+ 22. needs | rank=406 | kand=antara ... atau; kata kerja | glosa=either directly or indirectly preceded or followed by an auxiliary verb, often must: of necessity or need; necessarily, indispensably
+ 23. nice | rank=407 | kand=orang; ramah | glosa=pleasant, satisfactory, complimentary ;; of a person: friendly, attractive
+ 24. saying | rank=410 | kand=memperkenalkan; partisip; berkata | glosa=present participle and gerund of say
+ 25. comes | rank=416 | kand=tunggal; mudah; memperkenalkan; datang | glosa=third-person singular simple present indicative of come
+ 26. international | rank=419 | kand=daripada | glosa=of or having to do with more than one nation ;; of or having to do with more than one nation
+ 27. past | rank=421 | kand=masa; jaman; sudah; kala lampau | glosa=the period of time that has already happened, in contrast to the present and the future ;; the past tense
+ 28. cause | rank=424 | kand=narasumber; alasan; cita-cita | glosa=the source of, or reason for, an event or action; that which produces or effects a result ;; sufficient reason
+ 29. due | rank=425 | kand=sesuai | glosa=owed or owing ;; appropriate
+ 30. series | rank=432 | kand=angka; setelah; lain; televisi; jejaring radio; acara | glosa=a number of things that follow on one after the other or are connected one after the other ;; a television or radio program consisting of several episodes that are broadcast at regular intervals
+ 31. special | rank=442 | kand=unik; bunga; tercinta | glosa=distinguished by a unique, particular, or unusual quality ;; of particular value or interest; dear; beloved
+ 32. won't | rank=444 | kand=akan; bukan; masa depan; aksi; hendak | glosa=will not (negative auxiliary); used to indicate a future non-occurring action ;; doesn't want to
+ 33. either | rank=445 | kand=apa pun; masing-masing; dua; keduanya | glosa=any one (of two) ;; each of two; both
+ 34. fucking | rank=446 | kand=perbuatan; seksual; penganiayaan | glosa=an act of sexual intercourse, especially one lacking passion or a feeling of sincere love ;; an act of mistreatment
+ 35. future | rank=447 | kand=jaman; namun; akan; terjadi; datang; apa | glosa=the time ahead; those moments yet to be experienced ;; something that will happen in moments yet to come
+ 36. low | rank=449 | kand=dekat | glosa=situated close to, or even below, the ground or another normal reference plane; not high or lofty ;; situated close to, or even below, the ground or another normal reference plane; not high or lofty
+ 37. taken | rank=455 | kand=serius; hubungan | glosa=infatuated; fond of or attracted to ;; in a serious romantic relationship
+ 38. age | rank=456 | kand=jumlah; jaman; beberapa; ada; keadaan; lama | glosa=the amount of time that some being has been alive, or that some thing has been in existence, as measured from its birth or origin until the present or until some other given reference point. (often me
+ 39. deal | rank=458 | kand=bagian; indefinit; jumlah | glosa=a division, a portion, a share, a part, a piece ;; an indefinite quantity or amount; a lot (now usually qualified by great or good)
+ 40. report | rank=462 | kand=bergaul; mengulang; ambil; bimbingan; mendukung; banding | glosa=to relate details of (an event or incident); to recount, describe (something) ;; to repeat (something one has heard), to retell; to pass on, convey (a message, information etc.)
+ 41. whether | rank=466 | kand=mudah; pertanyaan; bimbang; antara; paling penting | glosa=introduces a simple indirect question (with no correlative) ;; indicates doubt between possibilities (usually with correlative or)
+ 42. check | rank=468 | kand=inspeksi; pemeriksaan; kawalan; batas; berhenti; situasi | glosa=an inspection or examination ;; a control; a limit or stop
+ 43. development | rank=469 | kand=proses; berkembang; pertumbuhan; yang mana; organisme; bagian | glosa=the process of developing; growth, directed change ;; the process by which a mature multicellular organism or part of an organism is produced by the addition of new cells
+ 44. form | rank=470 | kand=bentuk | glosa=to do with shape ;; to do with shape
+ 45. further | rank=471 | kand=bantu; maju; pertumbuhan; mendukung | glosa=to help forward; to assist ;; to encourage growth; to support progress or growth of something; to promote
+ 46. services | rank=475 | kand=yang mana; bentuk jamak; dinas | glosa=that which is produced, then traded, bought or sold, then finally consumed and consists of an action or work ;; plural of service
+ 47. yourself | rank=476 | kand=-mu; sendiri; anda; bahkan; jika; bukan | glosa=your own self (singular) ;; you (singular); used emphatically, especially to indicate exclusiveness of the referent's participation in the predicate, i.e., that no one else is involved
+ 48. asked | rank=479 | kand=mudah; kala lampau; partisip; minta | glosa=simple past and past participle of ask
+ 49. living | rank=483 | kand=memperkenalkan; partisip; hidup | glosa=present participle of live
+ 50. major | rank=484 | kand=martabat; angka; terkenal | glosa=greater in dignity, rank, importance, significance, or interest ;; greater in number, quantity, or extent
+ 51. media | rank=485 | kand=pertengahan; dinding; darah; kapal; getah bening; yang mana | glosa=the middle layer of the wall of a blood vessel or lymph vessel which is composed of connective and muscular tissue ;; a voiced stop consonant
+ 52. phone | rank=486 | kand=alat; lain; riil; jaman; memanggil; angka | glosa=a device for transmitting conversations and other sounds in real time across distances, now often a small portable unit also capable of running software etc ;; a person's telephone number (as a means 
+ 53. players | rank=487 | kand=bentuk jamak; pemain | glosa=plural of player
+ 54. building | rank=490 | kand=perbuatan; proses; yang mana; konstruksi; tertutup; struktur | glosa=the act or process by which something is built; construction ;; a closed structure with walls and a roof
+ 55. non | rank=495 | kand=arti; adjektiva; awalan | glosa=used to negate or invert the meaning of the following adjective. more properly written as the prefix non-
+ 56. plan | rank=496 | kand=teknis; bangunan; himpunan; atas; atap | glosa=a drawing showing technical details of a building, machine, etc., with unwanted details omitted, and often using symbols rather than detailed drawing to represent doors, valves, etc ;; a set of intend
+ 57. political | rank=497 | kand=politik; penghitungan | glosa=concerning or relating to politics, the art and process of governing ;; concerning a polity or its administrative components
+ 58. according | rank=503 | kand=memperkenalkan; partisip; kesepakatan | glosa=present participle and gerund of accord
+ 59. available | rank=504 | kand=barangkali; ada; tujuan; valid | glosa=such as one may avail oneself of; capable of being used for the accomplishment of a purpose ;; readily obtainable
+ 60. final | rank=506 | kand=pemeriksaan; tes; akhir; kelas; kursus; terakhir | glosa=a final examination; a test or examination given at the end of a term or class; the test that concludes a class ;; a final examination taken at the end of the final year of an undergraduate course, wh
+ 61. college | rank=517 | kand=akademik; institusi | glosa=an academic institution ;; an academic institution
+ 62. current | rank=518 | kand=biasanya; gerakan; gas; cair; bagian; arah | glosa=the generally unidirectional movement of a gas or fluid ;; the part of a fluid that moves continuously in a certain direction, especially (oceanography) ellipsis of ocean current
+ 63. program | rank=524 | kand=himpunan; terstruktur; berencana; aksi; informasi; akan | glosa=a set of structured activities; a plan of action ;; a leaflet listing information about a play, game or other activity
+ 64. type | rank=525 | kand=pengelompokan; kelas | glosa=a grouping based on shared characteristics; a class ;; a grouping based on shared characteristics; a class
+ 65. chance | rank=527 | kand=kemungkinan; acak; keterjadian; keberuntungan | glosa=an opportunity or possibility ;; random occurrence; luck
+ 66. process | rank=530 | kand=cerbung; interlini; akibat; darab; himpunan; manufaktur | glosa=a series of events leading to a result or product ;; the set of procedures used in the manufacture of a product, especially in the food and chemical industries
+ 67. clear | rank=537 | kand=bening; pintar; berkilau; bukan; gelap; bebas | glosa=transparent in colour ;; bright; luminous; not dark or obscured
+ 68. gave | rank=538 | kand=mudah; kala lampau; beri; partisip | glosa=simple past of give ;; past participle of give
+ 69. gets | rank=539 | kand=tunggal; mudah; memperkenalkan | glosa=third-person singular simple present indicative of get
+ 70. himself | rank=540 | kand=jantan; objek; kata kerja; kata depan; juga; mata kuliah | glosa=him; the male object of a verb or preposition that also appears as the subject ;; he; used as an intensifier, often to emphasize that the referent is the exclusive participant in the predicate
+ 71. self | rank=543 | kand=diri | glosa=himself, herself, itself, themself, themselves; that specific (person mentioned) ;; myself, oneself
+ 72. students | rank=544 | kand=bentuk jamak; mahasiswa | glosa=plural of student
+ 73. board | rank=546 | kand=panjang; alat; lain; kawalan; datar; permukaan | glosa=a relatively long, wide and thin piece of any material, usually wood or similar, often for use in construction or furniture-making ;; a device (e.g., switchboard) containing electrical switches and ot
+ 74. cost | rank=547 | kand=beban; pembayaran; harga; kausa; tersesat; dibawa | glosa=to incur a charge of; to require payment of a (specified) price ;; to cause something to be lost; to cause the expenditure or relinquishment of
+ 75. held | rank=550 | kand=mudah; kala lampau; partisip; memegang | glosa=simple past and past participle of hold
+ 76. instead | rank=551 | kand=menempatkan; pengganti | glosa=in the place of something (usually mentioned earlier); as a substitute or alternative
+ 77. seems | rank=556 | kand=tunggal; mudah; memperkenalkan | glosa=third-person singular simple present indicative of seem
+ 78. thinking | rank=557 | kand=aksi; proses; anggap; alasan; akan; fikir | glosa=the action or process of using one's mind to consider or reason about something ;; a thought
+ 79. de | rank=560 | kand=menamai; huruf | glosa=the name of the cyrillic script letter д / д
+ 80. department | rank=561 | kand=bagian; khas; kursus; hidup; berkualitas | glosa=a part, portion, or subdivision ;; a distinct course of life, action, study, or the like
+ 81. energy | rank=562 | kand=sama; gerakan; aktivitas; kapasitas; bekerja; jumlah | glosa=the impetus behind all motion and all activity ;; the capacity to do work
+ 82. force | rank=565 | kand=kemampuan; dampak; energi; badan; daya; kapasitas | glosa=ability to influence; strength or energy of body or mind; active power; vigour; might; capacity of exercising an influence or producing an effect ;; a physical quantity that denotes ability to push, p
+ 83. points | rank=569 | kand=bentuk jamak; koma | glosa=plural of point
+ 84. re | rank=571 | kand=akan | glosa=about, regarding, with reference to; used especially in letters, documents, emails and case law
+ 85. rest | rank=572 | kand=relief; bekerja; aktivitas; belek; apa pun; keadaan | glosa=relief from work or activity by sleeping; sleep ;; any relief from exertion; a state of quiet and relaxation
+ 86. results | rank=573 | kand=bentuk jamak; akibat | glosa=plural of result
+ 87. running | rank=574 | kand=memperkenalkan; partisip; berlari | glosa=present participle and gerund of run
+ 88. shows | rank=575 | kand=bentuk jamak; acara | glosa=plural of show
+ 89. term | rank=578 | kand=yang mana; apa pun; batas; keadaan | glosa=that which limits the extent of anything; limit, extremity, bound, boundary, terminus ;; a condition or restriction
+ 90. date | rank=582 | kand=buah; kencan; telapak tangan; abaimana | glosa=the fruit of the date palm, phoenix dactylifera, somewhat in the shape of an olive, containing a soft, sweet pulp and enclosing a hard kernel ;; the date palm
+ 91. goes | rank=583 | kand=tunggal; mudah; memperkenalkan | glosa=third-person singular simple present indicative of go
+ 92. killed | rank=584 | kand=mudah; kala lampau; partisip; membunuh | glosa=simple past and past participle of kill
+ 93. land | rank=585 | kand=bagian; bumi; yang mana; bukan; tertutup; lain | glosa=the part of earth which is not covered by oceans or other bodies of water ;; real estate or landed property; a partitioned and measurable area which is owned and acquired and on which buildings and st
+ 94. project | rank=587 | kand=gabut; desain | glosa=a planned endeavor, usually with a specific goal and accomplished in several steps or stages ;; an urban, low-income housing building
+ 95. sex | rank=588 | kand=menjadi; yang mana; spesies; sistem | glosa=a category into which sexually-reproducing organisms are divided on the basis of their reproductive roles in their species; the system of such categories, which can differ by organism or by taxonomic 
+ 96. you'll | rank=591 | kand=anda; akan | glosa=you will ;; you shall
+ 97. eyes | rank=594 | kand=bentuk jamak; mata | glosa=plural of eye
+ 98. period | rank=598 | kand=bujur; jaman; histori; singel; kala; tanda baca | glosa=a length of time ;; a length of time in history seen as a single coherent entity; an epoch, era
+ 99. position | rank=599 | kand=menempatkan; kiriman | glosa=a place or location ;; a post of employment; a job
+100. record | rank=600 | kand=benda; informasi; letak; menjadi; abadi; badaniah | glosa=an item of information put into a temporary or permanent physical medium ;; any instance of a physical medium on which information was put for the purpose of preserving it and making it available for 
+101. total | rank=602 | kand=jumlah; penambahan | glosa=an amount obtained by the addition of smaller amounts ;; sum
+102. common | rank=605 | kand=daripada; adanya; antara; sama; masyarakat; universal | glosa=mutual; shared by more than one ;; existing among virtually all people; universal
+103. likely | rank=611 | kand=kesempatan; sesuai | glosa=probable; having a greater-than-even chance of occurring ;; reasonably to be expected; apparently destined, probable
+104. military | rank=612 | kand=karakteristik; angkatan darat; perang | glosa=characteristic of members of the armed forces ;; relating to armed forces such as the army, marines, navy and air force (often as distinguished from civilians or police forces)
+105. personal | rank=614 | kand=orang; akan; yang mana; bukan; khalayak; pandangan | glosa=pertaining to persons (human beings as opposed to things or animals) ;; of or pertaining to a particular person; relating to, or affecting, an individual, or each of many individuals
+106. security | rank=615 | kand=keadaan; bukan; ada; organisasi; departemen; bertanggung jawab | glosa=the condition of not being threatened, especially physically, psychologically, emotionally, or financially ;; something that secures
+107. share | rank=616 | kand=finansial; instrumen; bagian; besuk; terbatas; konfigurasi | glosa=a portion of something, especially a portion given or allotted to someone ;; a financial instrument that shows that one owns a part of a company that provides the benefit of limited liability
+108. what's | rank=617 | kand=apa | glosa=what is ;; what has
+109. won | rank=618 | kand=mudah; kala lampau; partisip; menang | glosa=simple past and past participle of win
+110. county | rank=621 | kand=bumi; hitung; daerah; geografis | glosa=the land ruled by a count or a countess ;; an administrative or geographical region of various countries, including bhutan, canada, china, croatia, ireland, japan, new zealand, norway, poland, romania
+111. couple | rank=622 | kand=dua; sama; baik; bersama; seksual; hubungan | glosa=two of the same kind connected or considered together ;; two partners in a romantic or sexual relationship
+112. industry | rank=627 | kand=kecenderungan; bekerja; sama; mengetik; barang-barang | glosa=the tendency to work persistently ;; businesses of the same type, considered as a whole; trade
+113. issues | rank=629 | kand=bentuk jamak; emisi | glosa=plural of issue
+114. private | rank=631 | kand=orang; grup; pejabat; sering; bukan; rahasia | glosa=belonging or pertaining to an individual person, group of people, or entity that is not the state ;; relating to an individual or group of individuals outside of their official roles; often, sensitive
+115. rights | rank=634 | kand=bentuk jamak; benar | glosa=plural of right
+116. sense | rank=635 | kand=apa pun; yang mana; badaniah; alam; bidikan; lewat | glosa=any of the manners by which living beings perceive the physical world: for humans sight, smell, hearing, touch, taste ;; perception through the intellect; apprehension; awareness
+117. view | rank=638 | kand=visual | glosa=visual perception ;; visual perception
+118. companies | rank=642 | kand=bentuk jamak; besuk | glosa=plural of company ;; plural of companie
+119. event | rank=643 | kand=keterjadian; aktivitas; kompetisi | glosa=an occurrence; something that happens ;; a prearranged social activity (function, etc.)
+120. needed | rank=648 | kand=penting; ada | glosa=necessary; being required
+121. present | rank=649 | kand=kini | glosa=relating to now, for the time being; current ;; located in the immediate vicinity
+122. takes | rank=652 | kand=tunggal; mudah; memperkenalkan; ambil | glosa=third-person singular simple present indicative of take
+123. wish | rank=654 | kand=hasrat; air muka; barang | glosa=a desire, hope, or longing for something or for something to happen ;; an expression of such a desire, often connected with ideas of magic and supernatural power
+124. wouldn't | rank=655 | kand=bukan | glosa=would not (negative auxiliary)
+125. design | rank=658 | kand=spesifikasi; objek; proses; berencana; struktur; artefak | glosa=a specification of an object or process, referring to requirements to be satisfied and thus conditions to be met for them to solve a problem ;; a plan (with more or less detail) for the structure and 
+126. girls | rank=660 | kand=bentuk jamak; anak perempuan | glosa=plural of girl
+127. guess | rank=663 | kand=kesimpulan; berspekulasi; tepat | glosa=to reach a partly (or totally) unconfirmed conclusion; to engage in conjecture; to speculate ;; to solve by a correct conjecture; to conjecture rightly
+128. interest | rank=664 | kand=harga; apa pun; balik halaman; atas; akurat; besar | glosa=the price paid for obtaining, or price received for providing, money or goods in a credit transaction, calculated as a fraction of the amount or value of what was borrowed ;; any excess over and above
+129. policy | rank=668 | kand=prinsip; dokumen; kebijakan; bijak | glosa=a principle of behaviour, conduct which an entity (government, organization, etc.) applies or seeks to follow, especially as formally expressed by an authoritative body ;; a document describing such a
+130. added | rank=670 | kand=mudah; kala lampau; partisip; menambah | glosa=simple past and past participle of add
+131. brought | rank=675 | kand=mudah; kala lampau; partisip; bawa | glosa=simple past and past participle of bring
+132. hands | rank=679 | kand=bentuk jamak; flu singapura | glosa=plural of hand
+133. let's | rank=681 | kand=borang | glosa=used to form the cohortative of verbs, equivalent of the first-person plural imperative in some other languages ;; used to form the hortative of verbs, equivalent of the second-person plural imperativ
+134. original | rank=685 | kand=asal; sama; kesatu; cerbung | glosa=relating to the origin or beginning; preceding all others ;; first in a series of copies or versions
+135. performance | rank=687 | kand=perbuatan; menjadi; aksi; representasi; yang mana; telah jadi | glosa=the act of performing; carrying into execution or action; execution; achievement; accomplishment; representation by action ;; that which is performed or accomplished; a thing done or carried through; 
+136. press | rank=688 | kand=tekanan; alat; benda | glosa=an instance of applying pressure; an instance of pressing ;; a device used to apply pressure to an item
+137. received | rank=689 | kand=mudah; kala lampau; partisip | glosa=simple past and past participle of receive
+138. rôle | rank=690 | kand=basi; peran | glosa=dated spelling of role
+139. sent | rank=691 | kand=mudah; kala lampau; partisip; kirim | glosa=simple past and past participle of send
+140. themselves | rank=692 | kand=dia | glosa=the reflexive case of they, the third-person plural personal pronoun. the group of people, animals, or objects previously mentioned, as the object of a verb or following a preposition (also used for e
+141. areas | rank=696 | kand=bentuk jamak; kawasan | glosa=plural of area
+142. became | rank=697 | kand=mudah; kala lampau; menjadi; partisip | glosa=simple past of become ;; past participle of become
+143. director | rank=701 | kand=siapa; orang; beban; departemen; direktorat; anggota | glosa=one who directs; the person in charge of managing a department or directorate (e.g., director of engineering), project, or production (as in a show or film, e.g., film director) ;; a member of a board
+144. giving | rank=703 | kand=memperkenalkan; partisip; beri | glosa=present participle and gerund of give
+145. meeting | rank=705 | kand=perbuatan; bertemu; tujuan; perakitan; masyarakat | glosa=the act of persons or things that meet ;; a gathering of persons for a purpose; an assembly
+146. relationship | rank=708 | kand=hubungan; asosiasi; keadaan; ada; antara; bilangan | glosa=a connection or association; the condition of being related ;; the links between the x-values and y-values of ordered pairs of numbers especially coordinates
+147. sound | rank=710 | kand=komplit; harta | glosa=healthy ;; complete, solid, or secure
+148. source | rank=711 | kand=orang; mata air; apa pun; koleksi; air; bawah | glosa=the person, place, or thing from which something (information, goods, etc.) comes or is acquired ;; spring; fountainhead; wellhead; any collection of water on or under the surface of the ground in whi
+149. value | rank=713 | kand=berkualitas; bobot; derajat; yang mana | glosa=the quality that renders something desirable or valuable; worth ;; the degree of importance given to something
+150. OK | rank=718 | kand=endorsemen; akseptasi; akuisens | glosa=endorsement; approval; acceptance; acquiescence
+151. production | rank=719 | kand=perbuatan; maju; ada | glosa=the act of producing, making or creating something ;; the act of bringing something forward, out, etc., for use or consideration
+152. rate | rank=720 | kand=bobot; proporsional; hubungan; antara; jumlah; kelajuan | glosa=the worth of something; value ;; the proportional relationship between one amount, value etc. and another
+153. save | rank=723 | kand=mencegah; kesukaran | glosa=to prevent harm or difficulty ;; to prevent harm or difficulty
+154. whatever | rank=727 | kand=barang; orang; punya siapa; menamai; tak diketahui | glosa=a thing or person whose actual name is unknown or forgotten
+155. amount | rank=728 | kand=berjumlah; jumlah; angka; himpunan | glosa=the total, aggregate or sum of material (not applicable to discrete numbers or units or items in standard english) ;; a quantity or volume
+156. countries | rank=730 | kand=bentuk jamak; bangsa | glosa=plural of country
+157. David | rank=731 | kand=jantan; menamai; bahasa ibrani; detik; raja; israel | glosa=a male given name from hebrew ;; the second king of judah and israel, the successor of king saul in the hebrew bible; the son of jesse and the father of nathan and king solomon
+158. federal | rank=736 | kand=liga; perjanjian; antara; nasional; pemerintah; serikat | glosa=pertaining to a league or treaty; derived from an agreement or covenant between parties, especially between nations ;; pertaining to the national government level in a federal nation, as opposed to st
+159. feeling | rank=737 | kand=baper; besar | glosa=emotionally sensitive ;; expressive of great sensibility; attended by, or evincing, sensibility
+160. league | rank=740 | kand=grup; asosiasi; organisasi; yang mana; bermain; kejuaraan | glosa=a group or association of cooperating members ;; an organization of sports teams which play against one another for a championship
+161. management | rank=741 | kand=administrasi; terbatas; akhir | glosa=administration; the use of limited resources combined with forecasting, planning, leadership and execution skills to achieve predetermined specific goals ;; the executives of an organisation, especial
+162. match | rank=742 | kand=apa pun; cobaan; keahlian; kesamaan; kompetisi | glosa=any contest or trial of strength or skill, or to determine superiority ;; any contest or trial of strength or skill, or to determine superiority
+163. model | rank=743 | kand=orang; siapa; mata kuliah; visual; acuan; artis | glosa=a person who poses as a subject or visual reference for an artist ;; a person who wears and showcases clothing, accessories, or cosmetics to promote or display them to an audience
+164. picture | rank=744 | kand=representasi; apa pun; bayangan; imajinasi; lukisan | glosa=a representation of anything (as a person, a landscape, a building) upon canvas, paper, or other surface, by drawing, painting, printing, photography, etc ;; an image; a representation as in the imagi
+165. size | rank=745 | kand=barang; bagaimana; agung; spesifik; himpunan; artikel | glosa=the dimensions or magnitude of a thing; how big something is ;; a specific set of dimensions for a manufactured article, especially clothing
+166. step | rank=746 | kand=gerakan; lain; beristirahat; bagian; sekop | glosa=an advance or movement made from one foot to the other; a pace ;; a rest, or one of a set of rests, for the foot in ascending or descending, as a stair, or a rung of a ladder
+167. trust | rank=747 | kand=beberapa; orang; berkualitas; masa depan; berharap; pembayaran | glosa=confidence in or reliance on some person or quality ;; dependence upon something in the future; hope
+168. central | rank=749 | kand=ada; banget; penting | glosa=being in the centre ;; having or containing the centre of something
+169. forward | rank=752 | kand=terhadap; hadapan; akting; arah; yang mana; seseorang | glosa=situated toward or at the front of something ;; situated toward or at the front of something
+170. groups | rank=753 | kand=bentuk jamak; grup | glosa=plural of group
+171. hey | rank=754 | kand=siap; hardik; air muka; kejutan | glosa=an exclamation to get attention ;; a protest or reprimand
+172. paid | rank=758 | kand=mudah; kala lampau; partisip; membayar | glosa=simple past and past participle of pay
+173. range | rank=759 | kand=baris; cerbung; perapian; api; lain; alat | glosa=a line or series of mountains, buildings, etc ;; a fireplace; a fire or other cooking apparatus; now specifically, a large cooking stove with many burners (hotplates)
+174. review | rank=760 | kand=detik; kemampuan membaca; teks; artefak; berniat; baharu | glosa=a second or subsequent reading of a text or artifact in an attempt to gain new insights ;; an account intended as a critical evaluation of a text or a piece of work
+175. science | rank=761 | kand=disiplin; batang; pengetahuan; alami; lewat; kajian | glosa=a particular discipline or branch of knowledge that is natural, measurable or consisting of systematic principles rather than intuition or technical skill ;; specifically the natural sciences
+176. trade | rank=762 | kand=barang-barang; memasarkan; ide; strategi; investasi | glosa=the buying and selling of goods and services on a market ;; a particular instance of buying or selling, or a series of related transactions executed as a single investment
+177. attention | rank=765 | kand=mental; fokus; aksi; bunga; seseorang; keadaan | glosa=mental focus ;; an action or remark expressing concern for or interest in someone or something, especially romantic interest
+178. character | rank=768 | kand=ada; aksi; cerita; fitur; karakteristik; ciri | glosa=a being involved in the action of a story; a persona ;; a distinguishing feature; characteristic; trait; nature; phene
+179. chief | rank=769 | kand=kepala; ekor; suku; atas; bagian; melindungi | glosa=the leader or head of a tribe, organisation, business unit, or other group ;; headship, the status of being a chief or leader
+180. looked | rank=776 | kand=mudah; kala lampau; partisip; pandangi | glosa=simple past and past participle of look
+181. lower | rank=777 | kand=bawah; daripada; pertengahan; objek; tanah | glosa=bottom; more towards the bottom than the middle of an object ;; situated on lower ground, nearer a coast, or more southerly
+182. natural | rank=778 | kand=adanya; alam | glosa=existing in nature ;; existing in nature
+183. property | rank=780 | kand=riil; bisnis | glosa=something that is owned ;; a piece of real estate, such as a parcel of land
+184. quality | rank=781 | kand=baik; singel; ciri; bagus; kebebasan | glosa=the kind, condition, and/or the set of characteristics of something, as opposed to the quantity of something ;; a single trait
+185. style | rank=783 | kand=kurus | glosa=senses relating to a thin, pointed object ;; senses relating to a thin, pointed object
+186. vote | rank=784 | kand=bersangkut; biro; laporan konferensi; akan; legal; perselisihan | glosa=a formalized choice on legally relevant measures such as employment or appointment to office or a proceeding about a legal dispute ;; an act or instance of participating in such a choice, e.g., by sub
+187. China | rank=788 | kand=kultural; daerah; peradaban; timur; asia; bangsa | glosa=a cultural region and civilization in east asia, occupying the region around the yellow, yangtze, and pearl rivers, taken as a whole under its various dynasties ;; a large country in east asia, occupy
+188. complete | rank=789 | kand=selesai; matang; akhir; antero; menelepon; kecil | glosa=to finish; to make done; to reach the end ;; to make whole or entire
+189. economic | rank=791 | kand=ekonomi; murah; kajian; duit; gerakan | glosa=pertaining to an economy ;; frugal; cheap (in the sense of representing good value); economical
+190. involved | rank=793 | kand=rumit; seseorang | glosa=complicated ;; associated with others, be a participant or make someone be a participant (in a crime, process, etc.)
+191. itself | rank=794 | kand=barang; objek; kata kerja; kata depan; juga; mata kuliah | glosa=it; a thing as the object of a verb or preposition that also appears as the subject ;; it; used to intensify the subject, especially to emphasize that it is the only participant in the predicate
+192. lord | rank=796 | kand=magister; feodal | glosa=the master of the servants of a household; (historical) the master of a feudal manor ;; the master of the servants of a household; (historical) the master of a feudal manor
+193. related | rank=799 | kand=hubungan; ada; bertalian | glosa=standing in relation or connection ;; being a relative of
+194. stage | rank=801 | kand=fase; alat; yang mana; aba-aba; anjungan; permukaan | glosa=a phase ;; one of the portions of a device (such as a rocket or thermonuclear weapon) which are used or activated in a particular order, one after another
+195. terms | rank=802 | kand=bentuk jamak | glosa=plural of term
+196. article | rank=805 | kand=karangan; cerita; objek; bagian; pidato | glosa=a piece of nonfiction writing such as a story, report, opinion piece, or entry in a newspaper, magazine, journal, encyclopedia, etc ;; an object, a member of a group or class
+197. couldn't | rank=808 | kand=bukan | glosa=could not (negative auxiliary)
+198. damn | rank=809 | kand=mengecam; hukuman; letak; puing; etiket | glosa=to condemn ;; to condemn; to declare guilty; to doom; to adjudge to punishment
+199. entire | rank=813 | kand=antero; komplit; halus; tanpa; apa pun; singel | glosa=whole; complete ;; having a smooth margin without any indentation
+200. situation | rank=821 | kand=kombinasi; keadaan; cara; yang mana; menempatkan | glosa=the combination of circumstances at a given moment; a state of affairs ;; the way in which something is positioned vis-à-vis its surroundings
+201. turned | rank=823 | kand=mudah; kala lampau; partisip; belok; pola | glosa=simple past and past participle of turn ;; in the pattern "x turned y", indicates that someone has turned (changed) from x into y
+202. choice | rank=825 | kand=opsi; keputusan; memilih; daya; yang mana | glosa=an option; a decision; an opportunity to choose or select something ;; the power to choose
+203. council | rank=829 | kand=komite; diskusi | glosa=a committee that leads or governs (e.g. city council, student council) ;; a committee that leads or governs (e.g. city council, student council)
+204. cover | rank=830 | kand=tudung; kawasan; situasi; yang mana; orang; barang | glosa=a lid ;; area or situation which screens a person or thing from view
+205. election | rank=833 | kand=proses; kepala; wakil; populer; pemungutan suara; opsi | glosa=a process of choosing a leader, members of parliament, councillors, or other representatives by popular vote ;; the choice of a leader or representative by popular vote
+206. events | rank=835 | kand=bentuk jamak; kejadian | glosa=plural of event
+207. foreign | rank=837 | kand=bangsa; menempatkan; beda | glosa=located outside a country or place, especially one's own ;; originating from, characteristic of, belonging to, or being a citizen of a country or place other than the one under discussion
+208. increase | rank=839 | kand=menjadi; produksi; muda; subur | glosa=(of a quantity, etc.) to become larger or greater, to greaten ;; to make (a quantity, etc.) larger
+209. legal | rank=840 | kand=hukum; ada | glosa=relating to the law or to lawyers ;; having its basis in the law
+210. pick | rank=843 | kand=alat; belencong; jangkar; palu; pengolahan bahan galian | glosa=a tool used for digging; a pickaxe ;; an anchor
+211. race | rank=844 | kand=antara; masyarakat; walet; jeram; gerakan; tinggi | glosa=a contest between people, animals, vehicles, etc. where the goal is to be the first to reach some objective ;; swift progress; rapid motion; an instance of moving or driving at high speed
+212. sign | rank=847 | kand=barangkali; terjadi | glosa=a visible fact that shows that something exists or may happen ;; a visible fact that shows that something exists or may happen
+213. simple | rank=848 | kand=kekompleksan; gampang; bukan; sukar; tanpa; dataran | glosa=uncomplicated; lacking complexity; taken by itself, with nothing added ;; easy; not difficult
+214. simply | rank=849 | kand=mudah; cara; keadaan; tanpa; penambahan; sendiri | glosa=in a simple way or state; considered in or by itself; without addition; alone ;; plainly; without art or subtlety
+215. staff | rank=850 | kand=panjang; cerbung; horisontal; yang mana; balok not; masyarakat | glosa=a long, straight, thick wooden rod or stick, especially one used to assist in walking ;; a series of horizontal lines on which musical notes are written; a stave
+216. career | rank=858 | kand=hidup; pekerjaan; profesi; kursus; jenderal; aksi | glosa=one’s calling in life; one's working occupation or profession, especially when pursued seriously or over a long period of time ;; the course, evolution, and ongoing advancement of one's working life, 
+217. daily | rank=861 | kand=setiap; hari | glosa=that occurs or attends every day, or at least every working day ;; diurnal: by daylight
+218. figure | rank=866 | kand=diagram; informasi; representasi; apa pun; borang; orang | glosa=a drawing or diagram conveying information ;; the representation of any form, as by drawing, painting, modelling, carving, embroidering, etc.; especially, a representation of the human body
+219. loss | rank=869 | kand=akibat; objek; puing | glosa=the result of no longer possessing an object, a function, or a characteristic due to external causes or misplacement ;; the destruction or ruin of an object
+220. ones | rank=871 | kand=bentuk jamak | glosa=plural of one
+221. popular | rank=874 | kand=antara; jenderal; khalayak; biasanya; masyarakat | glosa=common among the general public; generally accepted ;; concerning the people; public
+222. published | rank=875 | kand=mudah; kala lampau; partisip | glosa=simple past and past participle of publish
+223. starting | rank=877 | kand=memperkenalkan; partisip; mulai | glosa=present participle and gerund of start
+224. systems | rank=878 | kand=bentuk jamak; sistem | glosa=plural of system
+225. version | rank=879 | kand=spesifik; borang; alih bahasa; bahasa; departemen; latihan | glosa=a specific form or variation of something ;; a translation from one language to another
+226. voice | rank=880 | kand=bunyi; muara; lewat; vibrasi; lisan; nada | glosa=sound uttered by the mouth, especially by human beings in speech or song; sound thus uttered considered as possessing some special quality or character ;; sound made through vibration of the vocal cor
+227. forget | rank=886 | kand=hilang; bukan; berangkat | glosa=to lose remembrance of ;; to unintentionally not do, neglect
+228. huge | rank=888 | kand=banget; kuat; menarik | glosa=very large ;; very strong, powerful, or dedicated
+229. listen | rank=889 | kand=arti; mendengar; cara; sengaja; membayar; siap | glosa=to use one's sense of hearing and auditory cognition in an intentional way; to make deliberate use of one's ears; to pay attention to or wait for a specific sound ;; to accept advice or obey instructi
+230. practice | rank=891 | kand=aktivitas; keahlian | glosa=repetition of an activity to improve a skill ;; repetition of an activity to improve a skill
+231. sir | rank=894 | kand=insan; alamat | glosa=a man of a higher rank or position ;; a respectful term of address to a man of higher rank or position, particularly
+232. success | rank=895 | kand=bidik; cita-cita; finansial; profitabilitas; siapa | glosa=the achievement of one's aim or goal ;; financial profitability
+233. ways | rank=898 | kand=bentuk jamak; cara | glosa=plural of way
+234. access | rank=899 | kand=cara; jalan masuk; pasase; perbuatan; benar; kemampuan | glosa=a way or means of approaching or entering; an entrance; a passage ;; the act of approaching or entering; an advance
+235. aren't | rank=900 | kand=bukan | glosa=are not (negative auxiliary)
+236. base | rank=901 | kand=yang mana; lain; yayasan; koma; deduksi; fikir | glosa=something from which other things extend; a foundation ;; something from which other things extend; a foundation
+237. created | rank=903 | kand=menjadi; adanya | glosa=brought into existence by making
+238. lä | rank=906 | kand=keenam; nada; sisik | glosa=sixth tone of the diatonic scale
+239. risk | rank=914 | kand=kemungkinan; negatif; keputusan; kejadian; potensi | glosa=the probability of a negative outcome to a decision or event ;; the magnitude of possible loss consequent to a decision or event
+240. schools | rank=915 | kand=bentuk jamak; departemen | glosa=plural of school
+241. truth | rank=919 | kand=benar; kenyataan; keadaan; berkualitas; ada; seseorang | glosa=true facts, genuine depiction or statements of reality ;; conformity to fact or reality; correctness, accuracy
+242. cases | rank=924 | kand=bentuk jamak | glosa=plural of case
+243. district | rank=926 | kand=bagian; kawasan; daerah; beberapa; fitur; kabupaten | glosa=an administrative division of an area ;; an area or region marked by some distinguishing feature
+244. note | rank=932 | kand=anotasi | glosa=a symbol or annotation ;; a symbol or annotation
+245. products | rank=935 | kand=bentuk jamak; darab | glosa=plural of product
+246. recent | rank=936 | kand=kependekan (dari); sementara; yang lalu; bukan; basi; matang | glosa=having happened a short while ago ;; up-to-date; not old-fashioned or dated
+247. seeing | rank=937 | kand=memperkenalkan; partisip; melihat | glosa=present participle and gerund of see
+248. visit | rank=939 | kand=kenyamanan; mereka; bertemu; perbuatan; allah | glosa=to habitually go to (someone in distress, sickness etc.) to comfort them. (now generally merged into later senses, below.) ;; to go and meet (a person) as an act of friendliness or sociability
+249. wanna | rank=941 | kand=cara baca; hendak | glosa=represents a contracted pronunciation of want to ;; represents a contracted pronunciation of want a
+250. allowed | rank=944 | kand=mudah; kala lampau; partisip | glosa=simple past and past participle of allow
+251. fans | rank=948 | kand=bentuk jamak; kipas | glosa=plural of fan
+252. gives | rank=950 | kand=tunggal; mudah; memperkenalkan; beri | glosa=third-person singular simple present indicative of give
+253. growth | rank=951 | kand=ukuran; tanda elipsis; pertumbuhan; psikologis; daya bingkas; kemampuan | glosa=an increase in size, number, value, or strength ;; ellipsis of economic growth
+254. included | rank=952 | kand=mudah; kala lampau; partisip | glosa=simple past and past participle of include
+255. officer | rank=954 | kand=siapa; kewenangan; hierarkis; organisasi; alamat; perwira | glosa=one who has a position of authority in a hierarchical organization, especially in military, police or government organizations ;; a respectful term of address for an officer, especially a police offic
+256. pain | rank=955 | kand=nyeri; keadaan; menyiksa; lebih-lebih; mental | glosa=an ache or bodily suffering, or an instance of this; an unpleasant sensation, resulting from a derangement of functions, disease, or injury by violence; hurt ;; an ache or bodily suffering, or an inst
+257. respect | rank=958 | kand=konsiderasi; tinggi; perasaan; bagus; opini; sopan | glosa=an attitude of consideration or high regard; a feeling of admiration or esteem ;; good opinion, honor, or admiration
+258. response | rank=959 | kand=balas; jawab; perbuatan | glosa=an answer or reply, or something in the nature of an answer or reply ;; the act of responding or replying; reply: as, to speak in response to a question
+259. shall | rank=962 | kand=dahulu; kata kerja; mudah; masa depan; kesatu; orang | glosa=used before a verb to indicate the simple future tense in the first person singular or plural ;; used similarly to indicate determination or obligation in the second and third persons singular or plur
+260. specific | rank=964 | kand=definit; spesies; istimewa | glosa=explicit or definite ;; pertaining to a species, as a taxon or taxa at the rank of species
+261. standard | rank=965 | kand=kisaran; ukuran; sendiri; tanam; bukan; kiriman | glosa=falling within an accepted range of size, amount, power, quality, etc ;; growing alone as a free-standing plant; not trained on a post etc
+262. century | rank=969 | kand=masa; ratus; sering; konvensional; mulai; akhir | glosa=a period of one hundred consecutive years; often specifically a numbered period with conventional start and end dates, e.g., the twentieth century, which stretches from (strictly) 1901 through 2000, o
+263. charge | rank=970 | kand=jumlah; duit; dinas; anfal; yang mana; lawan | glosa=the amount of money levied for a service ;; an attack in which combatants rush towards an enemy in an attempt to engage in close combat
+264. effect | rank=973 | kand=akibat; kausa; impresi; kiri; kinerja; realisasi | glosa=the result or outcome of a cause ;; impression left on the mind; sensation produced
+265. limited | rank=979 | kand=mudah; kala lampau; partisip; batas | glosa=simple past and past participle of limit
+266. moving | rank=980 | kand=pindah | glosa=that moves or move ;; causing or evoking deep emotions
+267. network | rank=981 | kand=apa pun; grup; sistem | glosa=any interconnected group or system ;; any interconnected group or system
+268. required | rank=985 | kand=mudah; kala lampau; partisip | glosa=simple past and past participle of require
+269. sales | rank=986 | kand=bentuk jamak; penjualan; barang-barang; jumlah | glosa=plural of sale ;; the activities involved in selling goods or services
+270. spent | rank=987 | kand=ikan; akibat; legislasi; pemeragaan; forsa; sama | glosa=consumed, used up, exhausted, depleted ;; of fish: exhausted as a result of having spawned
+271. track | rank=991 | kand=markus; kiri; impresi; permukaan; tersebut | glosa=a mark left by something that has passed along ;; a mark or impression left by the foot, either of man or animal
+272. watching | rank=993 | kand=memperkenalkan; partisip; jam tangan | glosa=present participle and gerund of watch
+273. addition | rank=995 | kand=perbuatan; apa pun; aritmetika; operasi | glosa=the act of adding anything ;; anything that is added
+274. ahead | rank=996 | kand=hadapan; arah; masa depan | glosa=at or towards the front; in the direction one is facing or moving ;; so as to be further advanced, either spatially or in an abstract sense; to be superior
+275. anti | rank=998 | kand=sudut; antara | glosa=opposed to something ;; that has a torsion angle between 90° and 180°
+276. association | rank=999 | kand=perbuatan; keadaan; ada; hubungan; afiliasi; apa pun | glosa=the act of associating ;; the state of being associated; a connection to or an affiliation with something
+277. beat | rank=1000 | kand=apopleksi; tiup; nadi | glosa=a stroke; a blow ;; a pulsation or throb
+278. brown | rank=1001 | kand=kayak; cokelat; biji kopi; biji peler; snoker; gelap | glosa=a colour like that of chocolate or coffee ;; one of the colour balls used in snooker, with a value of 4 points
+279. conference | rank=1005 | kand=perbuatan; bersama; serius; percakapan; diskusi; simpang susun | glosa=the act of consulting together formally; serious conversation or discussion; interchange of views ;; the act of comparing two or more things together; comparison
+280. difference | rank=1006 | kand=berkualitas; ada; beda; karakteristik; ketidaksetujuan | glosa=the quality of being different ;; a characteristic of something that makes it different from something else
+281. double | rank=1007 | kand=dua; pemadanan; komplementer; jumlah; famili; hubungan | glosa=made up of two matching or complementary elements ;; of twice the quantity
+282. gas | rank=1009 | kand=materi; menengah; keadaan; antara; cair; bisa | glosa=matter in an intermediate state between liquid and plasma that can be contained only if it is fully surrounded by a solid (or in a bubble of liquid, or held together by gravitational pull); it can con
+283. population | rank=1014 | kand=masyarakat; karakteristik; hitung; angka; kota | glosa=the people living within a political or geographical boundary ;; the people with a given characteristic
+284. potential | rank=1015 | kand=sedang; kemampuan; potensi; komponen; bidang; bekerja | glosa=a currently unrealized ability (with the most common adposition being to) ;; the gravitational potential: the radial (irrotational, static) component of a gravitational field, also known as the newton
+285. pressure | rank=1016 | kand=forsa; permukaan; jumlah; balik halaman; kawasan; ukuran | glosa=a pressing; a force applied to a surface ;; the amount of force that is applied over a given area divided by the size of this area; force per unit area
+286. radio | rank=1017 | kand=teknik; bunyi; lain; modulasi; alat; bisa | glosa=the technology that allows for the transmission of sound or other signals by modulation of electromagnetic waves ;; a device that can capture (receive) the signal sent over radio waves and render the 
+287. text | rank=1020 | kand=karangan; multipel; buku; apa pun; mata kuliah | glosa=a writing consisting of multiple glyphs, characters, symbols or sentences ;; a book, tome or other set of writings
+288. treatment | rank=1021 | kand=proses; seseorang; medis; asuhan; penyakit; cedera | glosa=the process or manner of treating someone or something ;; medical care for an illness or injury
+289. western | rank=1022 | kand=angin | glosa=of, facing, situated in, or related to the west ;; of a wind, blowing from the west; westerly
+290. ass | rank=1023 | kand=apa pun; spesies; bebal; orang | glosa=any of several species of horselike animals, especially equus asinus, the domesticated of which are used as beasts of burden ;; any of several species of horselike animals, especially equus asinus, th
+291. certainly | rank=1027 | kand=cara; yang mana; tanpa; bimbang; balas; kursus | glosa=in a way which is certain; with certainty ;; without doubt, surely
+292. cross | rank=1031 | kand=sosok; dua; lurus; masing-masing; lain; mereka | glosa=a geometrical figure consisting of two straight lines or bars intersecting each other such that at least one of them is bisected by the other ;; any geometric figure having this or a similar shape, su
+293. described | rank=1032 | kand=mudah; kala lampau; partisip | glosa=simple past and past participle of describe
+294. female | rank=1034 | kand=jenis kelamin; yang mana; khas; karakteristik; timbal; pembangunan | glosa=belonging to the sex which typically produces eggs (ova), or to the gender which is typically associated with it ;; characteristic of this sex/gender. (compare feminine, womanly.)
+295. individual | rank=1039 | kand=orang; sendiri; singel; badaniah; insan; ada | glosa=a person considered alone, rather than as belonging to a group of people ;; a single physical human being as a legal subject, as opposed to a legal person such as a corporation
+296. join | rank=1041 | kand=menjadi; letak; bersama; datang; bertemu; masuk | glosa=to connect or combine into one; to put together ;; to come together; to meet
+297. kept | rank=1042 | kand=mudah; kala lampau; partisip; membayar | glosa=simple past and past participle of keep
+298. leading | rank=1043 | kand=memperkenalkan; partisip; timbal | glosa=present participle and gerund of lead
+299. loved | rank=1044 | kand=mudah; kala lampau; partisip; bercinta | glosa=simple past and past participle of love
+300. message | rank=1045 | kand=komunikasi; kedai | glosa=a communication, or what is communicated; any concept or information conveyed ;; an errand

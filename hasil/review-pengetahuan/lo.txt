@@ -1,0 +1,300 @@
+  1. ໄດ້ | rank=2 | kand=boleh; bisa | glosa=to be able (to do something); can ;; to get, obtain, reach
+  2. ຂໍ | rank=20 | kand=kait | glosa=hook
+  3. ກວາງຕຸ້ງ | rank=? | kand=guangdong | glosa=guangdong (a province of china)
+  4. ກວາດ | rank=? | kand=menyapu | glosa=to sweep
+  5. ກວຽນ | rank=? | kand=kereta | glosa=cart, oxcart
+  6. ກວ່າ | rank=? | kand=setelah; borang; komparatif; balik halaman | glosa=more ;; used after adjectives to form a comparative
+  7. ກອງ | rank=? | kand=tumpukan | glosa=heap; pile; stack; mound
+  8. ກອງທັບ | rank=? | kand=angkatan darat | glosa=army
+  9. ກອງທັບບົກ | rank=? | kand=angkatan darat | glosa=army, ground forces
+ 10. ກອງທັບອາກາດ | rank=? | kand=hawa; forsa | glosa=air force, airforce
+ 11. ກອດ | rank=? | kand=memeluk | glosa=to embrace; to hug
+ 12. ກະຊວງ | rank=? | kand=kementerian | glosa=ministry
+ 13. ກະດານ | rank=? | kand=panel; papan | glosa=board; wooden plank
+ 14. ກະດານດຳ | rank=? | kand=papan tulis | glosa=blackboard
+ 15. ກະດິງ | rank=? | kand=bel | glosa=bell
+ 16. ກະດຸມ | rank=? | kand=butang | glosa=button (on clothes)
+ 17. ກະດ້າງ | rank=? | kand=kasar; keras | glosa=rough; rigid; hard
+ 18. ກະຕິກາ | rank=? | kand=perjanjian; peraturan | glosa=agreement, pact ;; regulation, rule
+ 19. ກະຕ່າ | rank=? | kand=bakul | glosa=basket
+ 20. ກະຕ່າຍ | rank=? | kand=kelinci; tegalan; kelapa | glosa=rabbit; hare ;; coconut grater
+ 21. ກະຖາ | rank=? | kand=risalah | glosa=treatise, elocution, words, story
+ 22. ກະຖຸນ | rank=? | kand=katapel | glosa=slingshot
+ 23. ກະທິ | rank=? | kand=kelapa | glosa=coconut milk
+ 24. ກະທົບ | rank=? | kand=gamit; pukul; afek | glosa=to tap, to percuss ;; to hit, to strike, to clash, to collide
+ 25. ກະບາ | rank=? | kand=lubang; beludak | glosa=malayan pit viper (calloselasma rhodostoma)
+ 26. ກະປິ | rank=? | kand=udang | glosa=fermented shrimp paste used as a condiment
+ 27. ກະປ່ອງ | rank=? | kand=bisa | glosa=can, tin can
+ 28. ກະຣິຍາວິເສດ | rank=? | kand=adverbia | glosa=adverb
+ 29. ກະລາມ | rank=? | kand=gram | glosa=gram
+ 30. ກະລາສີ | rank=? | kand=kelasi | glosa=sailor, seaman
+ 31. ກະລາເປົ໋າ | rank=? | kand=bakpao | glosa=baozi
+ 32. ກະລ່ຳປີ | rank=? | kand=kol | glosa=cabbage
+ 33. ກະວີ | rank=? | kand=penyair | glosa=poet
+ 34. ກະສິກຳ | rank=? | kand=pertanian | glosa=agriculture
+ 35. ກະສຸນ | rank=? | kand=peluru | glosa=bullet
+ 36. ກະຮອກ | rank=? | kand=bajing | glosa=squirrel
+ 37. ກະເກນ | rank=? | kand=forsa; seseorang | glosa=to raise (funds) ;; to force someone
+ 38. ກະເດືອນ | rank=? | kand=cacing tanah | glosa=earthworm
+ 39. ກະເບື້ອ | rank=? | kand=gegat; kupu-kupu | glosa=moth ;; butterfly
+ 40. ກະເປົາຖື | rank=? | kand=tas tangan | glosa=handbag
+ 41. ກະເປົາເງິນ | rank=? | kand=dompet | glosa=wallet
+ 42. ກະເພາະ | rank=? | kand=lambung | glosa=stomach
+ 43. ກະເລັກ | rank=? | kand=greece | glosa=greece (a country in southeastern europe)
+ 44. ກະແຈ | rank=? | kand=kunci | glosa=key; lock, padlock
+ 45. ກະແຈມື | rank=? | kand=borgol | glosa=handcuff
+ 46. ກະແຕ | rank=? | kand=berbelang; bajing | glosa=asiatic striped squirrel (temiops sp.)
+ 47. ກະແລັມ | rank=? | kand=air beku; krem | glosa=ice cream
+ 48. ກະໂຈມ | rank=? | kand=kemah | glosa=tent
+ 49. ກະໂຫລກ | rank=? | kand=basi | glosa=dated spelling of ກະໂຫຼກ (ka lōk)
+ 50. ກະໂຫຼກ | rank=? | kand=batok kepala | glosa=skull
+ 51. ກັງວານ | rank=? | kand=pertalunan | glosa=resonance, sonority, echo
+ 52. ກັດຕິກາ | rank=? | kand=keduabelas; bulan; tradisional; bahasa laos; agenda | glosa=twelfth month of the traditional lao lunar calendar
+ 53. ກັນຍາ | rank=? | kand=september | glosa=september ;; (ລາສີ~) virgo
+ 54. ກັບຄືນ | rank=? | kand=balik | glosa=to return (go back)
+ 55. ກັບພາສີ | rank=? | kand=cukai | glosa=to tax
+ 56. ກັບໄຟ | rank=? | kand=korek api | glosa=match
+ 57. ກຳ | rank=? | kand=tinju | glosa=to fist; to grasp
+ 58. ກາກ | rank=? | kand=sampah; sekam | glosa=garbage; rubbish; trash ;; chaff; husk
+ 59. ກາງແກ | rank=? | kand=burung dara | glosa=pigeon
+ 60. ກາຍຍະສິນ | rank=? | kand=sirkus | glosa=circus
+ 61. ກາດ | rank=? | kand=memasarkan | glosa=market
+ 62. ການ | rank=? | kand=bekerja; misi; perbuatan | glosa=work, business ;; mission, responsibility, duty
+ 63. ການກາບ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ກາບ (kāp)
+ 64. ການຄົນ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຄົນ (khon)
+ 65. ການຄ້າ | rank=? | kand=abstrak; kata benda; perdagangan | glosa=abstract noun of ຄ້າ (khā): commerce, trade
+ 66. ການຊຸມນຸມ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຊຸມນຸມ (sum num)
+ 67. ການຕາຍ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຕາຍ (tāi)
+ 68. ການທ່ອງທ່ຽວ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ທ່ອງທ່ຽວ (thǭng thiāu, “to travel”): traveling, tourism
+ 69. ການທຳຮ້າຍ | rank=? | kand=anfal | glosa=attack
+ 70. ການປະຊຸມ | rank=? | kand=abstrak; kata benda; konferensi; pertemuan | glosa=abstract noun of ປະຊຸມ (pa sum): conference; meeting
+ 71. ການປະຕິວັດ | rank=? | kand=revolusi | glosa=revolution
+ 72. ການປະພຶດ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ປະພຶດ (pa phưt)
+ 73. ການຟອກເງິນ | rank=? | kand=abstrak; kata benda; duit | glosa=abstract noun of ຟອກເງິນ (fǭk ngœn): (law) money laundering
+ 74. ການລົງທຶນ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ລົງທຶນ (long thưn)
+ 75. ການວິເຄາະ | rank=? | kand=abstrak; kata benda; analisis | glosa=abstract noun of ວິເຄາະ (wi khǫ): analyzing; analysis
+ 76. ການສະບາຍດີ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ສະບາຍດີ (sa bāi dī)
+ 77. ການສະເພາະ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ສະເພາະ (sa phǫ)
+ 78. ການສີ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ສີ (sī)
+ 79. ການສຶກສາ | rank=? | kand=abstrak; kata benda; pendidikan | glosa=abstract noun of ສຶກສາ (sưk sā): education
+ 80. ການສົນທະນາ | rank=? | kand=abstrak; kata benda; percakapan | glosa=abstract noun of ສົນທະນາ (son tha nā): conversation
+ 81. ການສໍ້ລາດບັງຫຼວງ | rank=? | kand=abstrak; kata benda; korupsi | glosa=abstract noun of ສໍ້ລາດບັງຫຼວງ (sǭ lāt bang lūang): corruption
+ 82. ການອອກສຽງ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ອອກສຽງ (ʼǭk sīang, “pronunciation”)
+ 83. ການຮັກ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຮັກ (hak)
+ 84. ການາດາ | rank=? | kand=kanada | glosa=canada (a country in north america)
+ 85. ການເກົ້າ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ເກົ້າ (kao)
+ 86. ການເດີນທາງ | rank=? | kand=abstrak; kata benda; perjalanan | glosa=abstract noun of ເດີນທາງ (dœ̄n thāng): journey, trip
+ 87. ການເມືອງ | rank=? | kand=politik | glosa=politics
+ 88. ການເລືອກຕັ້ງ | rank=? | kand=pemilihan | glosa=election
+ 89. ການແປ | rank=? | kand=abstrak; kata benda; alih bahasa | glosa=abstract noun of ແປ (pǣ): translation
+ 90. ການໂຄສະນາ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ໂຄສະນາ (khō sa nā): advertising, advertisement; propaganda, agitation
+ 91. ການໂຈມຕີ | rank=? | kand=anfal | glosa=attack
+ 92. ກາບກອນ | rank=? | kand=puisi; pantun | glosa=poetry, verse ;; poem
+ 93. ກາລະວັດ | rank=? | kand=dasi | glosa=necktie
+ 94. ກາວ | rank=? | kand=lem | glosa=glue
+ 95. ກາເຟ | rank=? | kand=biji kopi | glosa=coffee
+ 96. ກາເຟເຢັນ | rank=? | kand=biji kopi | glosa=iced coffee
+ 97. ກາແຊັດ | rank=? | kand=kaset | glosa=cassette (small flat case containing magnetic tape)
+ 98. ກິນລ້ຽງ | rank=? | kand=andrawina | glosa=banquet
+ 99. ກິລາ | rank=? | kand=olahraga | glosa=sport
+100. ກິລິຍາ | rank=? | kand=kata kerja | glosa=(ຄຳ~) verb
+101. ກິໂລ | rank=? | kand=kilometer | glosa=kilo, kilogram ;; kilometre, kilometer, km
+102. ກິໂລແມັດ | rank=? | kand=kilometer | glosa=kilometre, kilometer
+103. ກີຕ້າ | rank=? | kand=gitar | glosa=guitar
+104. ກຸງເທບ | rank=? | kand=bangkok | glosa=bangkok (the capital city of thailand)
+105. ກຸມພາ | rank=? | kand=februari | glosa=february
+106. ກຸຫລາບ | rank=? | kand=basi | glosa=dated spelling of ກຸຫຼາບ (ku lāp)
+107. ກຸຫຼາບ | rank=? | kand=bunga mawar | glosa=rose ;; wild rose (rosa tunquinensis crep)
+108. ກົກສາຍປາຍເຫດ | rank=? | kand=alasan; paling penting; motivasi | glosa=reason; main motivation
+109. ກົງສະເດັນ | rank=? | kand=puring | glosa=careya herbacea, a species of tree ;; croton haitiensis, a species of croton with medicinal uses
+110. ກົງສຸນ | rank=? | kand=konsul | glosa=consul
+111. ກົດໝາຍ | rank=? | kand=hukum; ketetapan hukum | glosa=law; statute
+112. ກ່ອນ | rank=? | kand=mantan | glosa=previous; former
+113. ກ່ຽວ | rank=? | kand=arit | glosa=to sickle; to scythe
+114. ກ້ວຍ | rank=? | kand=pisang | glosa=banana
+115. ກ້ວຽ | rank=? | kand=basi | glosa=dated spelling of ກ້ວຍ (kuāi)
+116. ກ້ອງຖ່າຍຮູບ | rank=? | kand=kamera | glosa=camera
+117. ກ້ອງໂທລະທັດ | rank=? | kand=teleskop | glosa=telescope
+118. ກ້ານພູ | rank=? | kand=cengkih | glosa=clove
+119. ກໍລະກົດ | rank=? | kand=juli | glosa=july
+120. ກຳປັ່ນ | rank=? | kand=kapal | glosa=ship ;; coffer, strongbox, safe
+121. ກຳປູເຈຍ | rank=? | kand=kamboja | glosa=cambodia (a country in southeast asia)
+122. ກຳພູຊາ | rank=? | kand=kamboja | glosa=cambodia (a country in southeast asia)
+123. ກຳມະຖັນ | rank=? | kand=belerang | glosa=sulfur
+124. ກຳມະບານ | rank=? | kand=berdagang; gabungan | glosa=trade union
+125. ກຳມະຫຍີ່ | rank=? | kand=beludru | glosa=velvet; velour
+126. ກຳລັງ | rank=? | kand=aksi; proses | glosa=indicating continuing action: be in the process of, be ...ing
+127. ກຳເນີດ | rank=? | kand=kelahiran; asal | glosa=birth ;; origin
+128. ກຳແພງ | rank=? | kand=dinding | glosa=wall
+129. ກຳໄລ | rank=? | kand=faedah | glosa=profit
+130. ຂວດ | rank=? | kand=botol | glosa=bottle
+131. ຂວານ | rank=? | kand=kapak | glosa=axe, ax
+132. ຂວ້າງ | rank=? | kand=lempar | glosa=to throw
+133. ຂອງ | rank=? | kand=barang | glosa=thing, object
+134. ຂອງຫລີ້ນ | rank=? | kand=mainan | glosa=toy (something to play with)
+135. ຂອງຫວານ | rank=? | kand=disert | glosa=dessert
+136. ຂອບ | rank=? | kand=daerah; ekstermitas | glosa=margin, edge, rim, border, frame ;; region
+137. ຂະຍຸ | rank=? | kand=bebatuan; tikus | glosa=laotian rock rat
+138. ຂະຍົມ | rank=? | kand=pelayan | glosa=servant
+139. ຂະບວນການ | rank=? | kand=proses; gerakan | glosa=process ;; movement
+140. ຂະບວນແຫ່ | rank=? | kand=ambalan | glosa=procession, parade
+141. ຂະຫນາດ | rank=? | kand=ukuran; matra | glosa=size ;; dimension
+142. ຂະເໝນ | rank=? | kand=bahasa khmer | glosa=khmer
+143. ຂະໂມຍ | rank=? | kand=pencuri | glosa=thief
+144. ຂັບ | rank=? | kand=kandar | glosa=to drive ;; to drive away
+145. ຂັ້ນໃດ | rank=? | kand=tangga | glosa=stairs
+146. ຂັ້ນໃດເລື່ອນ | rank=? | kand=eskalator | glosa=escalator
+147. ຂັ້ນໄດໄຟຟ້າ | rank=? | kand=angkat; eskalator | glosa=lift, elevator ;; escalator
+148. ຂາມ | rank=? | kand=asam jawa | glosa=tamarind (tree)
+149. ຂີງ | rank=? | kand=jahe | glosa=ginger
+150. ຂີ້ເລື່ອຍ | rank=? | kand=serbuk gergaji | glosa=sawdust
+151. ຂົນຕາ | rank=? | kand=bulu mata | glosa=eyelash
+152. ຂຽບ | rank=? | kand=kustar; apel | glosa=custard apple
+153. ຂ່າວສານ | rank=? | kand=berita | glosa=news
+154. ຂ້ອຍຂ້າມ້າໃຊ້ | rank=? | kand=budak | glosa=slave
+155. ຂ້າພຣະພຸດທະເຈົ້າ | rank=? | kand=kesatu; orang; kata ganti | glosa=a first person pronoun, employed by a commoner when addressing a monarch or high-ranking royal person
+156. ຂໍກະແຈ | rank=? | kand=kunci | glosa=key
+157. ຂໍທານ | rank=? | kand=mengemis | glosa=to beg, to beg for alms
+158. ຂໍໂທດ | rank=? | kand=maaf | glosa=sorry, excuse me
+159. ຂໍ້ຄວາມ | rank=? | kand=teks; amanat | glosa=text; message
+160. ຂໍ້ຕົກລົງ | rank=? | kand=perjanjian | glosa=agreement, pact
+161. ຂໍ້ຜິດພາດ | rank=? | kand=kekeliruan | glosa=mistake
+162. ຂໍ້ມູນ | rank=? | kand=informasi | glosa=information, data
+163. ຄວາມ | rank=? | kand=bahasa; arti | glosa=language, speech ;; word
+164. ຄວາມກວ້າງ | rank=? | kand=abstrak; kata benda; lebar | glosa=abstract noun of ກວ້າງ (kuāng): width, breadth
+165. ຄວາມຄຶດ | rank=? | kand=abstrak; kata benda; ide | glosa=abstract noun of ຄຶດ (khưt); idea
+166. ຄວາມຈິງ | rank=? | kand=abstrak; kata benda; kebenaran | glosa=abstract noun of ຈິງ (ching): truth (true facts)
+167. ຄວາມຊົງຈຳ | rank=? | kand=ingatan | glosa=memory
+168. ຄວາມຊຳນານ | rank=? | kand=mengalami | glosa=experience
+169. ຄວາມຕາຍ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຕາຍ (tāi)
+170. ຄວາມຕື່ນເຕັ້ນ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຕື່ນເຕັ້ນ (tư̄n ten); excitement
+171. ຄວາມບໍ່ຮູ້ໜັງສື | rank=? | kand=buta aksara | glosa=illiteracy
+172. ຄວາມຝັນ | rank=? | kand=bermimpi | glosa=dream
+173. ຄວາມພົ້ນ | rank=? | kand=abstrak; kata benda; keselamatan | glosa=abstract noun of ພົ້ນ (phon) ;; salvation
+174. ຄວາມສຳພັນ | rank=? | kand=abstrak; kata benda; hubungan | glosa=abstract noun of ສຳພັນ (sam phan); relationship
+175. ຄວາມໝາຍ | rank=? | kand=arti | glosa=meaning
+176. ຄວາມຫວັງ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຫວັງ (huang, “hope, expectation, desire”)
+177. ຄວາມຮັກ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ຮັກ (hak)
+178. ຄວາມຮູ້ສຶກ | rank=? | kand=abstrak; kata benda; perasaan | glosa=abstract noun of ຮູ້ສຶກ (hū sưk); feeling, sensation, impression
+179. ຄວາມເຈັບ | rank=? | kand=abstrak; kata benda; nyeri | glosa=abstract noun of ເຈັບ (chep); pain
+180. ຄວາມໂສກເສົ້າ | rank=? | kand=kesedihan; pilu | glosa=sadness ;; grief
+181. ຄວາມໄວ | rank=? | kand=abstrak; kata benda | glosa=abstract noun of ໄວ (wai)
+182. ຄອນເສີດ | rank=? | kand=konser | glosa=concert
+183. ຄອບຄົວ | rank=? | kand=famili | glosa=family
+184. ຄອມພິວເຕີ | rank=? | kand=komputer | glosa=computer
+185. ຄອມມູນິດ | rank=? | kand=komunisme | glosa=communism ;; communist
+186. ຄະນະ | rank=? | kand=grup; departemen | glosa=group, party ;; department, faculty
+187. ຄະນະກຳມະການ | rank=? | kand=komite | glosa=committee, commission, board
+188. ຄະນິດຕະສາດ | rank=? | kand=matematika | glosa=mathematics
+189. ຄະນິດສາດ | rank=? | kand=matematika | glosa=mathematics
+190. ຄະແນນ | rank=? | kand=koma; pemungutan suara | glosa=point, mark, score, grade ;; vote
+191. ຄຸກ | rank=? | kand=bui; basemen | glosa=jail, prison ;; cellar
+192. ຄິງ | rank=? | kand=raja | glosa=king (royal person) ;; king
+193. ຄັນຄາກ | rank=? | kand=katak | glosa=toad
+194. ຄັນທະນູ | rank=? | kand=busur | glosa=bow (weapon)
+195. ຄັບ | rank=? | kand=sempit | glosa=narrow
+196. ຄາງ | rank=? | kand=dagu | glosa=chin
+197. ຄ້ານ | rank=? | kand=objek | glosa=to object ;; to protest
+198. ຄາວຽກ | rank=? | kand=ramai | glosa=busy
+199. ຄິ້ວ | rank=? | kand=alis | glosa=eyebrow
+200. ຄືກັນ | rank=? | kand=mirip | glosa=similar
+201. ຄຸຍ | rank=? | kand=kongko | glosa=to chat ;; to boast; to brag
+202. ຄົນຂໍທານ | rank=? | kand=pengemis | glosa=beggar
+203. ຄົນແຈ້ | rank=? | kand=sedikit; orang | glosa=little person, dwarf, midget
+204. ຄົວກິນ | rank=? | kand=koki | glosa=to cook
+205. ຄົວຊ່ອງ | rank=? | kand=kroisan | glosa=croissant
+206. ຄົວເຮືອນ | rank=? | kand=famili | glosa=family, household
+207. ຄຼິສຕຽນ | rank=? | kand=kristen | glosa=christian
+208. ຄຽດ | rank=? | kand=marah | glosa=angry
+209. ຄ້ອງ | rank=? | kand=gong | glosa=gong
+210. ຄຳກຳມະ | rank=? | kand=kata kerja | glosa=verb
+211. ຄຳຂາວ | rank=? | kand=emas kodok | glosa=platinum, white gold
+212. ຄຳຕອບ | rank=? | kand=balas | glosa=answer
+213. ຄຳຖາມ | rank=? | kand=pertanyaan | glosa=question
+214. ຄຳນາມ | rank=? | kand=kata benda | glosa=noun
+215. ຄຳສັນຍາ | rank=? | kand=berjanji | glosa=promise
+216. ຄຳສັບ | rank=? | kand=kosakata | glosa=vocabulary ;; term, word, expression
+217. ຄຳສັ່ງ | rank=? | kand=aba-aba; dekret | glosa=order; command; injunction; decree
+218. ງາ | rank=? | kand=bijan | glosa=sesame
+219. ງານ | rank=? | kand=bekerja | glosa=job; work ;; task
+220. ງານກິນລ້ຽງ | rank=? | kand=partai | glosa=party
+221. ງາມ | rank=? | kand=ayu | glosa=beautiful
+222. ງົບປະມານ | rank=? | kand=anggaran | glosa=budget
+223. ງົວແດງ | rank=? | kand=banteng | glosa=banteng
+224. ງ່າຍ | rank=? | kand=gampang | glosa=easy, simple
+225. ຈອກ | rank=? | kand=gelas; burung gereja | glosa=glass, goblet ;; water-lettuce
+226. ຈອກແກ້ວ | rank=? | kand=gelas | glosa=glass
+227. ຈອດ | rank=? | kand=parkir | glosa=to park
+228. ຈະ | rank=? | kand=berhenti | glosa=to stop, discontinue
+229. ຈະຫລວດ | rank=? | kand=roket | glosa=rocket, missile
+230. ຈັກກະພັດ | rank=? | kand=imperium | glosa=empire
+231. ຈັກກະວານ | rank=? | kand=alam semesta | glosa=universe, world, cosmos
+232. ຈັກຄິດໄລ່ | rank=? | kand=kalkulator | glosa=calculator
+233. ຈັກຈັ່ນ | rank=? | kand=tonggeret; belalang | glosa=cicada; grasshopper
+234. ຈັກຊັກຜ້າ | rank=? | kand=gapah | glosa=washing machine
+235. ຈັກຊັກເຄື່ອງ | rank=? | kand=gapah | glosa=washing machine
+236. ຈັກດູດຝຸ່ນ | rank=? | kand=hampa udara | glosa=vacuum cleaner
+237. ຈັງຫວັດ | rank=? | kand=propinsi | glosa=province, territory, region
+238. ຈາກາຕາ | rank=? | kand=batavia | glosa=jakarta (the capital city of indonesia)
+239. ຈາມ | rank=? | kand=bersin | glosa=to sneeze
+240. ຈາລະຈອນ | rank=? | kand=lalu lintas | glosa=traffic
+241. ຈິກຈອກ | rank=? | kand=rubah | glosa=fox
+242. ຈຶ່ງ | rank=? | kand=lalu | glosa=so; then
+243. ຈິງໂຈ້ | rank=? | kand=kanguru | glosa=kangaroo
+244. ຈິງໃຈ | rank=? | kand=bersih hati | glosa=sincere
+245. ຈິດຕະຣະ | rank=? | kand=kelima; bulan; tradisional; bahasa laos; agenda | glosa=fifth month of the traditional lao lunar calendar
+246. ຈິດໃຈ | rank=? | kand=perasaan; akal | glosa=mind, heart, will ;; feeling, emotion
+247. ຈື່ຈຳ | rank=? | kand=ingat | glosa=to remember ;; to memorize
+248. ຈຸດ | rank=? | kand=koma; markus | glosa=point (location, position) ;; spot, beauty spot
+249. ຈຸດໝາຍປາຍທາງ | rank=? | kand=destinasi | glosa=destination, ultimate goal
+250. ຈົວ | rank=? | kand=biksu | glosa=novice monk
+251. ຈຳນວນ | rank=? | kand=jumlah | glosa=amount
+252. ຈຳປາ | rank=? | kand=kemboja | glosa=frangipani (michelia champaca l. or plumeria acutifolia poir)
+253. ຈໍເຈຍ | rank=? | kand=georgia | glosa=georgia (a transcontinental country in the caucasus region of europe and asia, on the coast of the black sea) ;; georgia (a state in the southern united states)
+254. ຊວງ | rank=? | kand=buah dada | glosa=breast, chest
+255. ຊອກ | rank=? | kand=pandangi | glosa=to look for, seek
+256. ຊອກດານີ | rank=? | kand=yordan | glosa=jordan (a country in west asia in the middle east)
+257. ຊອກຮູ້ | rank=? | kand=menemukan | glosa=to find out (about)
+258. ຊ່ອງ | rank=? | kand=lubang | glosa=hole, opening, orifice ;; pass
+259. ຊອຍ | rank=? | kand=duduk; -mu | glosa=dice, mince, chop up, cut into strips, shred ;; to crumble, crush, reduce to fragments, pound
+260. ຊະນະ | rank=? | kand=menang | glosa=to win
+261. ຊະນິດ | rank=? | kand=baik; kelas; spesies | glosa=kind, type, sort ;; class, category
+262. ຊະແລງ | rank=? | kand=linggis; pengungkit | glosa=crowbar ;; lever
+263. ຊັບພະຍາກອນ | rank=? | kand=sumber daya | glosa=resource
+264. ຊີ້ນ | rank=? | kand=daging | glosa=meat
+265. ຊາຍແດນ | rank=? | kand=perbatasan | glosa=border, boundary
+266. ຊາດ | rank=? | kand=kelahiran; hidup; famili; klan | glosa=birth ;; life
+267. ຊາວ | rank=? | kand=dua puluh | glosa=twenty
+268. ຊິວຫາ | rank=? | kand=lidah | glosa=tongue
+269. ຊີມ | rank=? | kand=rasa; sampel | glosa=to taste; to sample (food)
+270. ຊີມັງ | rank=? | kand=semen | glosa=cement
+271. ຊີວະປະຫວັດ | rank=? | kand=biografi | glosa=biography
+272. ຊີວິດ | rank=? | kand=hidup | glosa=life
+273. ຊີເບລີ | rank=? | kand=siberia | glosa=siberia (the region of russia in asia)
+274. ຊື່ນ້ອຍ | rank=? | kand=menjuluki | glosa=nickname
+275. ຊຸດ | rank=? | kand=setelan; kostum; himpunan; cerbung | glosa=suit; costume; dress; set ;; set; series
+276. ຊຸມຊົນ | rank=? | kand=komunitas | glosa=community
+277. ຊຸມນຸມ | rank=? | kand=mengumpulkan | glosa=to gather, assemble (informally) ;; to congregate, cluster
+278. ຊູລີ | rank=? | kand=mouse komputer | glosa=mouse (computing)
+279. ຊູແອດ | rank=? | kand=swedia | glosa=sweden (a country in scandinavia in northern europe)
+280. ຊົງຈຳ | rank=? | kand=ingat | glosa=to remember, to recall
+281. ຊົງຜົມ | rank=? | kand=gaya rambut | glosa=hairstyle; hairdo
+282. ຊົນຊາດ | rank=? | kand=berpacu; bangsa | glosa=race; nationality
+283. ຊົນນະບົດ | rank=? | kand=propinsi | glosa=province, outlying district; outskirts ;; countryside
+284. ຊຽງ | rank=? | kand=kota; pangeran | glosa=city, town ;; prince
+285. ຊຽງຂວາງ | rank=? | kand=propinsi | glosa=xiangkhouang province (a province in northeastern laos)
+286. ຊ່ອງຄອດ | rank=? | kand=farji | glosa=vagina
+287. ຊ້າງ | rank=? | kand=gajah | glosa=elephant
+288. ຊ່າງຕັດຜົມ | rank=? | kand=penata rambut | glosa=hairdresser
+289. ຊ່າງມືມັນຍາກ ຊ່າງປາກມັນງ່າຍ | rank=? | kand=tersebut; daripada; matang | glosa=easier said than done
+290. ຊ້າງນ້ຳ | rank=? | kand=kuda nil | glosa=hippopotamus
+291. ຊ້າໆ | rank=? | kand=pelan-pelan | glosa=slowly
+292. ຊຳນານ | rank=? | kand=ahli | glosa=to be skillful; to be expert in; to be experienced in
+293. ຊຳເລົາ | rank=? | kand=rahasia | glosa=secret, confidential
+294. ຍາກ | rank=? | kand=sukar | glosa=difficult, hard
+295. ຍານ | rank=? | kand=apa pun; baik | glosa=conveyance of any kind (land, sea, or air)
+296. ຍານພາຫະນະ | rank=? | kand=kendaraan | glosa=vehicle, means of transportation
+297. ຍານອະວະກາດ | rank=? | kand=pesawat luar angkasa | glosa=spaceship, spacecraft
+298. ຍານອາວະກາດ | rank=? | kand=pesawat luar angkasa | glosa=spacecraft
+299. ຍາມແລງ | rank=? | kand=petang | glosa=evening
+300. ຍິ້ມ | rank=? | kand=senyum | glosa=smile

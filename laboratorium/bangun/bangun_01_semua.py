@@ -28,7 +28,7 @@ DICT = {"thai": ["kata-thai-inventaris.txt", "kata-thai-pythainlp.txt"],
         "tetum": ["kata-tetum-gnu.txt"],
         "burmese": ["kata-burmese-sealang.txt"],
         "vietnamese": ["kata-vietnamese-sealang.txt"],
-        "japanese": ["kata-japanese-kotobank.txt"],
+        "japanese": ["kata-japanese-kotobank.txt", "kata-japanese-jmdict.txt"],  # [E 2026-12-16] JMdict 467rb lema dari DK [CC BY-SA EDRDG]
         "korean": ["kata-korean-nikl.txt"],
         "russian": ["kata-russian-inventaris.txt", "kata-russian-wiktionary.txt"],
         "english": ["kata-english-standard.txt"],

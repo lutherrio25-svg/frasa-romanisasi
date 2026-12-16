@@ -1,0 +1,300 @@
+  1. ကိုင် | rank=1 | kand=memegang; pegangan | glosa=to hold (in the hand) (grasp) ;; to handle, fondle
+  2. ကွမ် | rank=1 | kand=buka; jendela; bebatuan | glosa=to open a window in the 'rind' of a gem-bearing rock, to reveal a fraction of the embedded jade stone
+  3. ခရစ် | rank=1 | kand=al-masih | glosa=christ
+  4. ဂူ | rank=1 | kand=gua | glosa=cave ;; cave shrine
+  5. ဂရိ | rank=1 | kand=greece; bahasa yunani | glosa=greece (a country in southeastern europe); greek
+  6. ငတ် | rank=1 | kand=kelaparan | glosa=to starve, be famished, be hungry or thirsty ;; to crave for, hunger for (a film, play, etc.)
+  7. စစ် | rank=1 | kand=perang | glosa=war
+  8. ဆိုက် | rank=1 | kand=ukuran | glosa=size
+  9. ညွန့် | rank=1 | kand=latihan | glosa=to taper upward ;; to be the choicest, be the best, be the pick of the lot
+ 10. ညှပ် | rank=1 | kand=memotong; memegang; bawah; lengan; antara | glosa=to clamp, put something between two things, interlard, sandwich ;; to cut (divide with a sharp instrument), to cut with scissors
+ 11. တန် | rank=1 | kand=bobot; adjustar | glosa=to be worth ;; to be worthy of, deserve
+ 12. ပွိုင့် | rank=1 | kand=koma | glosa=point ;; caliber of guns (in decimals of an inch)
+ 13. ပစ် | rank=1 | kand=lempar; menembak; berangkat | glosa=to throw (cause an object to move rapidly through the air), toss away, fling, hurtle ;; to shoot (to fire a weapon), fire
+ 14. ရှိန် | rank=1 | kand=hangat | glosa=warm (due to heat of sun or fire, fever, etc.)
+ 15. အဆီ | rank=1 | kand=gemuk; esensi | glosa=fat ;; essence
+ 16. အသက် | rank=1 | kand=hidup; abad; napas | glosa=life ;; age
+ 17. စက် | rank=2 | kand=lingkaran; roda; gapah | glosa=circle; wheel; cycle ;; weaponry
+ 18. ဆူရှီ | rank=2 | kand=sushi | glosa=sushi
+ 19. မူလ | rank=2 | kand=asal; paling penting; barang | glosa=origin ;; the main thing
+ 20. ဝံ | rank=2 | kand=bawa | glosa=bear
+ 21. ဝန် | rank=2 | kand=membebani; tanggung jawab; perwira | glosa=burden; load ;; responsibility
+ 22. ဟင် | rank=2 | kand=kekecewaan | glosa=exclamation registering disappointment, disapproval, or surprise
+ 23. အဆင့် | rank=2 | kand=fase | glosa=tier, shelf ;; status, position, grade, standard
+ 24. ထုတ် | rank=3 | kand=ambil; dorongan | glosa=to take out, extract ;; to remove, dismiss, expel
+ 25. ကူလီ | rank=4 | kand=kuli | glosa=coolie
+ 26. မံသ | rank=4 | kand=daging | glosa=meat; flesh
+ 27. ဥုံ | rank=5 | kand=keramat | glosa=a sacred, mystical syllable used in prayer and meditation, for example at the beginning of a mantra: om
+ 28. ကိုယ် | rank=6 | kand=badan | glosa=torso ;; body
+ 29. မည် | rank=6 | kand=berarti | glosa=to be called, be named, be said ;; to mean, signify
+ 30. ခင် | rank=7 | kand=ramah | glosa=to be friendly with, be loving, be fond of, have an attachment for (someone) ;; to be favorable, to ready (used in conjunction with မ (ma.))
+ 31. ရပ် | rank=7 | kand=berhenti; berdiri | glosa=to stop (cease moving; come to an end) ;; to stop (cause to cease moving; bring to an end)
+ 32. အိုင် | rank=7 | kand=kolam; lagu; frasa | glosa=pond, puddle, pool ;; folk song beginning with the phrase ချစ်တဲ့သူငယ်လေ (hkyactai.su-ngaile), sung by paddy transplanters
+ 33. မိုက် | rank=8 | kand=gelap; bebal | glosa=dark ;; stupid, foolish, unruly
+ 34. သီလ | rank=8 | kand=moralitas | glosa=morals; precepts ;; morality, one of the ten perfections
+ 35. စိမ့် | rank=9 | kand=berasa | glosa=to seep, ooze ;; to seep, ooze
+ 36. ဇွဲ | rank=9 | kand=kegigihan | glosa=tenacity, perseverance, steadfastness, determination
+ 37. မိုင် | rank=9 | kand=mil | glosa=mile (measure of length)
+ 38. ယူ | rank=13 | kand=ambil; menerima | glosa=to take ;; to accept
+ 39. သုည | rank=14 | kand=kosong | glosa=zero
+ 40. စို | rank=29 | kand=basah; pintar | glosa=wet ;; bright (of colors)
+ 41. ခွဲ | rank=40 | kand=belah; mematahkan; memisahkan | glosa=to split (divide along a more or less straight line); to break, divide, part ;; to separate, divide into parts, differentiate, discriminate
+ 42. ကကတစ် | rank=? | kand=kakap putih | glosa=a barramundi
+ 43. ကက်စီနို | rank=? | kand=kasino | glosa=casino
+ 44. ကက်ဆက် | rank=? | kand=kaset | glosa=cassette (small flat case containing magnetic tape)
+ 45. ကက်တလောက် | rank=? | kand=katalog | glosa=catalogue
+ 46. ကက်ပတိန် | rank=? | kand=kapten | glosa=captain
+ 47. ကက်ဗိနက် | rank=? | kand=dewan menteri | glosa=cabinet
+ 48. ကက်သလစ် | rank=? | kand=katolik; kroket | glosa=catholic ;; croquette
+ 49. ကချင် | rank=? | kand=keadaan | glosa=kachin ;; kachin state (an administrative subdivision in myanmar)
+ 50. ကချလာ | rank=? | kand=payah; orang | glosa=good-for-nothing; useless person
+ 51. ကချေသည် | rank=? | kand=penari | glosa=dancer
+ 52. ကင်ဆာ | rank=? | kand=kanker | glosa=cancer
+ 53. ကင်ဆာရောဂါ | rank=? | kand=kanker | glosa=cancer
+ 54. ကင်ညာ | rank=? | kand=kenya | glosa=kenya (a country in east africa)
+ 55. ကင်ပေတိုင် | rank=? | kand=kempetai; militer; polisi; bahasa jepang; angkatan darat; pekerjaan | glosa=kenpeitai: military police belonging to the japanese army of occupation during world war ii
+ 56. ကင်ပွန်း | rank=? | kand=sabun; akasia | glosa=soap acacia, also known as shikakai (acacia concinna)
+ 57. ကင်ဘာရာ | rank=? | kand=canberra | glosa=canberra (the capital city of australia; located in the australian capital territory)
+ 58. ကင်မရာ | rank=? | kand=kamera | glosa=camera (device for taking photographs)
+ 59. ကွင်း | rank=? | kand=hunus; menjadi; lingkaran | glosa=to draw (metal) into a circle, loop, ring ;; to circle, avoid
+ 60. ကင်းခြေများ | rank=? | kand=kelabang | glosa=centipede
+ 61. ကင်းစီး | rank=? | kand=huruf | glosa=a miniature symbol of devowelized င် superscripted on the following letter (င်္)
+ 62. ကင်းထောက် | rank=? | kand=pramuka | glosa=to scout, reconnoitre
+ 63. ကင်းထောက်လေယာဉ် | rank=? | kand=pengintaian; kapal terbang | glosa=reconnaissance plane
+ 64. ကင်းမြီးကောက် | rank=? | kand=kalajengking | glosa=scorpion
+ 65. ကင်းမွန် | rank=? | kand=sotong | glosa=cuttlefish, a sea creature with eight short arms and two long arms with suction cups, and a sponge called an exoskeleton
+ 66. ကစား | rank=? | kand=bermain; ambil; bagian; berjudi | glosa=to play or take part in sports or games (such as football, volleyball, etc.) ;; to gamble (in a game of chance)
+ 67. ကစားစရာ | rank=? | kand=mainan | glosa=toy, plaything
+ 68. ကစိုကရွား | rank=? | kand=perjanjian | glosa=agreement
+ 69. ကစီ | rank=? | kand=beras; pure; bubur | glosa=rice puree; congee
+ 70. ကစီဓာတ် | rank=? | kand=karbohidrat | glosa=carbohydrate
+ 71. ကဆုန်နယုန် ဆွေ့ဆွေ့ခုန် | rank=? | kand=acuan; hangat; musim panas | glosa=used in reference to warm summer months (lit. kason and nayon, [enough to induce] convulsive leaps)
+ 72. ကဆုန်လပြည့်နေ့ | rank=? | kand=waisak | glosa=vesak
+ 73. ကညာ | rank=? | kand=muda; gadis | glosa=young maiden
+ 74. ကညွတ် | rank=? | kand=akar parsi | glosa=asparagus (asparagus officinalis)
+ 75. ကညွတ်ရိုး | rank=? | kand=akar parsi | glosa=asparagus shoots
+ 76. ကဏန်း | rank=? | kand=kepiting | glosa=crab
+ 77. ကဏန်းလက်မ | rank=? | kand=kunci pas | glosa=spanner, wrench
+ 78. ကဏ္ဍ | rank=? | kand=seksi | glosa=section
+ 79. ကုတ် | rank=? | kand=garuk; pengungkit; berjuang | glosa=to scratch, claw (rub a surface with a sharp object) ;; to lever
+ 80. ကတိတည် | rank=? | kand=membayar; berjanji | glosa=to keep a promise, keep one's word
+ 81. ကတိသစ္စာပြု | rank=? | kand=ambil; sumpah | glosa=to take an oath
+ 82. ကတွတ် | rank=? | kand=ara | glosa=drooping fig (ficus semicordata)
+ 83. ကတ္တား | rank=? | kand=anjungan; timbangan | glosa=platform scales
+ 84. ကတ္တီပါ | rank=? | kand=beludru | glosa=velvet
+ 85. ကတ်ကြေး | rank=? | kand=gunting | glosa=scissors
+ 86. ကတ်ကြေးကိုက် | rank=? | kand=bahasa myanmar; beras; kacang | glosa=burmese fried rice noodles with bean sprouts, meat, and egg, originating in mergui ;; cutpurse
+ 87. ကတ်ပြား | rank=? | kand=kartu | glosa=card
+ 88. ကတ်သလိတ် | rank=? | kand=kroket | glosa=croquette
+ 89. ကတ်သီးကတ်သတ် | rank=? | kand=besar; kesukaran; kata padanan | glosa=in a cramped or restricted manner ;; with great difficulty
+ 90. ကတွတ်ယို | rank=? | kand=ara; selai; cagar alam | glosa=fig jam or preserve
+ 91. ကထိက | rank=? | kand=dosen | glosa=lecturer (of an educational institution)
+ 92. ကဒတ် | rank=? | kand=ubi; spesies | glosa=a yam of species dioscorea wallichii
+ 93. ကနခို | rank=? | kand=puring | glosa=purging croton, croton oil plant (croton tiglium); seeds have a strong laxative effect
+ 94. ကနစိုး | rank=? | kand=bahasa myanmar; anggur; buah; bisa dimakan; mentah; kecuali | glosa=burmese grape (baccaurea ramiflora, syn. b. sapida); fruit edible raw but sour
+ 95. ကနား | rank=? | kand=paviliun | glosa=pavilion
+ 96. ကနုကမာ | rank=? | kand=tiram; cangkang | glosa=oyster shell ;; mother-of-pearl
+ 97. ကနုတ် | rank=? | kand=desain; tradisional; seni; rumit | glosa=a design in traditional art depicting convoluted lotus stems, buds, blossoms, etc
+ 98. ကနေဒါ | rank=? | kand=kanada; orang kanada | glosa=canada (a country in north america) ;; canadian
+ 99. ကုန် | rank=? | kand=barang-barang; barang | glosa=goods; commodity; merchandise
+100. ကန့်ကွက် | rank=? | kand=objek | glosa=to object; protest
+101. ကန့်လန့်ကာ | rank=? | kand=menayangkan | glosa=screen, curtain
+102. ကန့်လန့်တိုက် | rank=? | kand=perbuatan | glosa=to act in defiance, thumb one's nose at someone
+103. ကန္တာရ | rank=? | kand=sukar; perjalanan; gurun | glosa=difficult journey ;; desert
+104. ကန်စွန်းဥ | rank=? | kand=manis; kentang | glosa=sweet potato (tuber)
+105. ကန်တော့ | rank=? | kand=membayar; telapak tangan; menyentuh; dahi; sembah; memperkenalkan | glosa=to pay obeisance with one's hands clasped palm to palm and raised to touch one's forehead; to perform a wai ;; to present a gift in respect and gratitude
+106. ကန်ထရိုက် | rank=? | kand=kontrak | glosa=contract
+107. ကိန်း | rank=? | kand=angka; kejadian | glosa=number ;; numeral
+108. ကပ္ပလီ | rank=? | kand=negro | glosa=negro, black person
+109. ကပ္ပလီပင်လယ် | rank=? | kand=laut | glosa=andaman sea
+110. ကပ္ပီတန် | rank=? | kand=kapten | glosa=captain
+111. ကပ် | rank=? | kand=kala; bencana | glosa=kalpa ;; epoch
+112. ကပ်စေးနှဲ | rank=? | kand=pelit; orang; lengket; gula-gula | glosa=stingy person, miserly person ;; sticky candy
+113. ကပ်နာ | rank=? | kand=epidemi; penyakit | glosa=epidemic disease
+114. ကပ်ပယ် | rank=? | kand=timbangan; balans; buah zakar | glosa=scales; balance ;; testicle, testis
+115. ကပ်ရောဂါ | rank=? | kand=pandemi | glosa=pandemic
+116. ကပြား | rank=? | kand=orang | glosa=a person of mixed parentage, a mixed-blood
+117. ကပွဲရုံ | rank=? | kand=konser; aula | glosa=theatre; concert hall
+118. ကဗျာ | rank=? | kand=pantun | glosa=poem, poetry ;; verse
+119. ကဗျာဆရာ | rank=? | kand=penyair | glosa=poet
+120. ကဗျာလွတ် | rank=? | kand=bahasa myanmar; menari | glosa=gabyalut: a burmese basic dance solely accompanied by rhythmic beats (i.e. without lyrics)
+121. ကဘတ် | rank=? | kand=kebab | glosa=kebab
+122. ကဘူးလ် | rank=? | kand=kabul | glosa=kabul (the capital city of afghanistan)
+123. ကမာ | rank=? | kand=tiram | glosa=oyster
+124. ကမ္ပည်း | rank=? | kand=karangan | glosa=writing; inscription
+125. ကမ္ပည်းထိုး | rank=? | kand=rekor; karangan | glosa=to record in writing; inscribe
+126. ကမ္ဘာစစ် | rank=? | kand=alam; perang | glosa=world war, global warfare
+127. ကမ္ဘာ့ဖလား | rank=? | kand=alam; cangkir | glosa=world cup
+128. ကမ္ဘာရန် | rank=? | kand=abadi; lawan | glosa=eternal enemy, mortal enemy, arch-enemy
+129. ကမ္ဘာလုံး | rank=? | kand=bola dunia | glosa=the (terrestrial) globe, the world
+130. ကမ္ဘာလုံးခြမ်း | rank=? | kand=belahan bumi | glosa=hemisphere
+131. ကမ္ဘာလှည့်ခရီးသည် | rank=? | kand=turis | glosa=tourist
+132. ကမ္ဘောဒီးယား | rank=? | kand=kamboja | glosa=cambodia (a country in southeast asia) ;; cambodian
+133. ကမ္မဝါ | rank=? | kand=kata padanan | glosa=synonym of ကမ္မဝါစာ (kamma.waca)
+134. ကမ်းခြေ | rank=? | kand=pantai | glosa=shore, coast, beach, bank
+135. ကမ်းပါး | rank=? | kand=bank | glosa=bank (of river, stream, etc.) ;; side (of hill, mountain)
+136. ကမ်းလှမ်း | rank=? | kand=tawaran | glosa=to offer
+137. ကယား | rank=? | kand=keadaan | glosa=kayah, an ethnic group in myanmar (burma) ;; kayah state (an administrative subdivision in myanmar)
+138. ကယ်တင် | rank=? | kand=kata padanan | glosa=synonym of ကယ် (kai, “to save”)
+139. ကယ်တင်ရှင် | rank=? | kand=juruselamat | glosa=savior
+140. ကယ်လဆီယမ် | rank=? | kand=kalsium | glosa=calcium
+141. ကရကဋ် | rank=? | kand=kanker | glosa=cancer, the fourth sign of the zodiac
+142. ကရက် | rank=? | kand=karat | glosa=carat
+143. ကရင် | rank=? | kand=keadaan | glosa=karen or kayin ;; kayin state (an administrative subdivision in myanmar)
+144. ကရမက် | rank=? | kand=anak haram; cendana | glosa=bastard sandalwood, mansonia gagei
+145. ကရာတေး | rank=? | kand=karate | glosa=karate
+146. ကရိန်း | rank=? | kand=bangau | glosa=crane (machinery)
+147. ကရုဏာ | rank=? | kand=belas kasih; empati | glosa=compassion; sympathy
+148. ကရုဏာ လဟုနာဖြစ် | rank=? | kand=jika; perbuatan; belas kasih | glosa=used when an act of compassion ends in vain (lit. "compassion becomes futile")
+149. ကလပ် | rank=? | kand=klab | glosa=club
+150. ကလမောင်း | rank=? | kand=timbangan | glosa=pair of scales
+151. ကလာပ်စည်း | rank=? | kand=sel | glosa=cell
+152. ကလိုရင်း | rank=? | kand=klorin | glosa=chlorine
+153. ကလီစာ | rank=? | kand=babat | glosa=tripe, viscera ;; inner parts (of clock, radio, etc.)
+154. ကလောင် | rank=? | kand=pen | glosa=pen (writing tool)
+155. ကလေးဖျက် | rank=? | kand=menghentikan | glosa=to abort (a fetus)
+156. ကလဲ့စားချေ | rank=? | kand=ambil; balas dendam | glosa=to take revenge, avenge, retaliate
+157. ကဝေ | rank=? | kand=ahli sihir | glosa=wizard, witch
+158. ကာ | rank=? | kand=melindungi | glosa=shield (defensive armor)
+159. ကာကီ | rank=? | kand=kaki | glosa=khaki
+160. ကာကွယ် | rank=? | kand=mencegah | glosa=to defend, protect ;; to prevent
+161. ကာကွယ်ဆေး | rank=? | kand=dokter; profilaksis; vaksin | glosa=preventive medicine; prophylactic ;; vaccine
+162. ကာကွယ်မှု | rank=? | kand=perlindungan | glosa=protection ;; prevention
+163. ကာကွယ်ရေး | rank=? | kand=pertahanan | glosa=defense
+164. ကာဂစ်စတန် | rank=? | kand=kirgizstan | glosa=kyrgyzstan (a country in central asia, bordering on kazakhstan, uzbekistan, tajikistan and china)
+165. ကာဂျစ္စတန် | rank=? | kand=kirgizstan | glosa=kyrgyzstan (a country in central asia, bordering on kazakhstan, uzbekistan, tajikistan and china)
+166. ကာဇက်စတန် | rank=? | kand=kazakhstan | glosa=kazakhstan (a country in central asia and eastern europe)
+167. ကာတာ | rank=? | kand=qatar | glosa=qatar (a country in west asia in the middle east)
+168. ကာတွန်း | rank=? | kand=karton | glosa=carton
+169. ကာဗွန် | rank=? | kand=karbon | glosa=carbon
+170. ကာမ | rank=? | kand=dorongan; hasrat; nafsu | glosa=passion; desire; lust
+171. ကာယ | rank=? | kand=struktur; badan | glosa=structure of the body, physique
+172. ကာယကံ | rank=? | kand=aksi | glosa=bodily action (one of three types of action in buddhist philosophy, also known as ကံသုံးပါး (kamsum:pa:)), deed
+173. ကာယကံရှင် | rank=? | kand=orang; bertanggung jawab; perbuatan; partai | glosa=person responsible for a deed or act ;; party most concerned, the party involved
+174. ကာယပညာ | rank=? | kand=badaniah; pendidikan | glosa=physical education
+175. ကာရန် | rank=? | kand=huruf hidup; bunyi; huruf | glosa=rhyme ;; vowel sound of the letter
+176. ကာရာအိုကေ | rank=? | kand=karaoke | glosa=karaoke
+177. ကာလ | rank=? | kand=jaman; memperkenalkan | glosa=time, period, age ;; the present time
+178. ကာလသား | rank=? | kand=kesarjanaan | glosa=bachelor, young man
+179. ကာလသားရောဂါ | rank=? | kand=penyakit | glosa=venereal disease
+180. ကားခ | rank=? | kand=pasasir | glosa=passenger fare
+181. ကားချပ် | rank=? | kand=tangga lagu | glosa=chart
+182. ကားဂိတ် | rank=? | kand=bis; stasiun | glosa=bus station
+183. ကားမှတ်တိုင် | rank=? | kand=bis; berhenti | glosa=bus stop
+184. ကားရုံ | rank=? | kand=bengkel | glosa=garage
+185. ကိစ္စ | rank=? | kand=materi | glosa=matter, affair
+186. ကိတ်ဂြိုဟ် | rank=? | kand=kata padanan | glosa=synonym of ကိတ် (kit)
+187. ကိတ်ဗာဒီ | rank=? | kand=tanjung | glosa=cape verde (an archipelago and country in west africa)
+188. ကိတ်မုန့် | rank=? | kand=kue | glosa=cake
+189. ကိန်းဂဏန်း | rank=? | kand=angka | glosa=numeral, number, digit
+190. ကိန်းရှင် | rank=? | kand=peubah | glosa=variable
+191. ကိမိလဗေဒ | rank=? | kand=entomologi | glosa=entomology
+192. ကိရိယာ | rank=? | kand=alat | glosa=tool, instrument, implement
+193. ကိလေသာ | rank=? | kand=dorongan; nafsu | glosa=klesha ;; defilement; passion; lust
+194. ကိုက်လန် | rank=? | kand=kailan | glosa=kailan, brassica alboglabra
+195. ကိုင်ရို | rank=? | kand=kairo | glosa=cairo (the capital city of egypt)
+196. ကိုဆိုဗို | rank=? | kand=kosovo | glosa=kosovo (a partly-recognized country on the balkan peninsula in southeastern europe)
+197. ကိုပင်ဟေဂင် | rank=? | kand=kopenhagen | glosa=copenhagen (the capital and largest city of denmark)
+198. ကိုယ့်ကိုယ်ကိုယ် | rank=? | kand=sendiri | glosa=self-
+199. ကိုယ့်ကိုယ်ကိုသတ်သေ | rank=? | kand=bunuh diri | glosa=to commit suicide
+200. ကိုယ့်ဥမှဥထင် | rank=? | kand=anging; sendiri | glosa=to recognize only one's offspring as one's own
+201. ကိုယ်စားလှယ် | rank=? | kand=wakil | glosa=representative, delegate, agent, proxy
+202. ကိုယ်တော် | rank=? | kand=alamat; royalti | glosa=reverential term of address for monks and royalty
+203. ကိုယ်တွေ့ | rank=? | kand=mengalami | glosa=personal experience
+204. ကိုယ်ပိုင် | rank=? | kand=sendiri | glosa=one's own
+205. ကိုယ်လုပ်တော် | rank=? | kand=raja; banci; teman; tanpa; selir | glosa=personal attendant to a king or queen ;; lesser companion of a monarch without the rank of queen; concubine
+206. ကိုယ်ဝန် | rank=? | kand=kehamilan | glosa=pregnancy
+207. ကိုယ်ဝန်ဆောင် | rank=? | kand=menjadi; hamil | glosa=to become pregnant
+208. ကိုယ်ဝန်ဖျက် | rank=? | kand=menghentikan | glosa=to abort (a fetus)
+209. ကိုယ်ဝန်ရှိ | rank=? | kand=menjadi; hamil | glosa=to become pregnant
+210. ကိုရိုနာဗိုင်းရပ်စ် | rank=? | kand=koronavirus | glosa=coronavirus
+211. ကိုရီးယား | rank=? | kand=korea; bahasa korea | glosa=korea (a geographic region in east asia, consisting of two countries, commonly known as south korea and north korea; formerly a single country) ;; korea (a peninsula in east asia, containing the count
+212. ကိုလိုနီ | rank=? | kand=koloni | glosa=colony
+213. ကိုလိုနီခေတ် | rank=? | kand=era | glosa=colonial era
+214. ကိုလိုနီဝါဒ | rank=? | kand=kolonialisme | glosa=colonialism
+215. ကိုလံဘို | rank=? | kand=kolombo | glosa=colombo (the capital city of sri lanka)
+216. ကိုလံဘီယာ | rank=? | kand=kolombia | glosa=colombia (a country in south america)
+217. ကိုး | rank=? | kand=kepercayaan; mengarahkan; jiwa | glosa=to trust in, rely on ;; to refer to
+218. ကိုးကား | rank=? | kand=mengarahkan; bekerja; kutipan | glosa=to refer to an authoritative work ;; to quote
+219. ကိုးကွယ် | rank=? | kand=sembah | glosa=to worship, revere ;; to rely on
+220. ကိုးရိုးကားရား | rank=? | kand=kata padanan | glosa=awkwardly, clumsily, in disorder ;; synonym of ကိုးလိုးကန့်လန့် (kui:lui:kan.lan., “obstructively, contrarily”)
+221. ကိုးလ | rank=? | kand=september | glosa=september (used in the context of stating specific dates)
+222. ကီလိုဂရမ် | rank=? | kand=kilogram | glosa=kilogram
+223. ကီလိုမီတာ | rank=? | kand=kilometer | glosa=kilometre
+224. ကီးမားပလာတာ | rank=? | kand=martabak | glosa=murtabak (stuffed paratha)
+225. ကီးယက် | rank=? | kand=kiev | glosa=kyiv (the capital city of ukraine)
+226. ကုက္ကား | rank=? | kand=bengkok; aur; batang | glosa=kokkar: bent bamboo stick tied to a flagstaff
+227. ကုတ်ကတ် | rank=? | kand=pelit | glosa=to be stingy
+228. ကုတ်ကုတ်ကတ်ကတ် | rank=? | kand=besar; kesukaran | glosa=with great difficulty
+229. ကုတ်ဟီးနာ | rank=? | kand=asma | glosa=asthma
+230. ကုန်ကား | rank=? | kand=prahoto | glosa=truck, lorry
+231. ကုန်ကူး | rank=? | kand=berdagang | glosa=to trade
+232. ကုန်စည် | rank=? | kand=barang-barang; barang | glosa=goods; merchandise
+233. ကုန်စည်ပြပွဲ | rank=? | kand=berdagang | glosa=trade fair, exposition, expo
+234. ကုန်ဈေးနှုန်း | rank=? | kand=barang | glosa=commodity prices
+235. ကုန်တင်ကား | rank=? | kand=prahoto | glosa=truck, lorry
+236. ကုန်တိုက် | rank=? | kand=departemen | glosa=department store
+237. ကုန်ထုတ်သမဝါယမ | rank=? | kand=koperasi | glosa=producers' cooperative (enterprise)
+238. ကုန်ပစ္စည်း | rank=? | kand=barang | glosa=commodity, goods
+239. ကုန်ပဒေသာဆိုင် | rank=? | kand=departemen | glosa=department store
+240. ကုန်ပို့လွှာ | rank=? | kand=faktur | glosa=invoice
+241. ကုန်သည် | rank=? | kand=pedagang | glosa=trader; merchant
+242. ကုန်သည်ကြီး | rank=? | kand=pedagang | glosa=merchant
+243. ကုန်သည်များအသင်း | rank=? | kand=dewan; perdagangan | glosa=chamber of commerce
+244. ကုန်သွယ်ရေး | rank=? | kand=berdagang; perdagangan | glosa=trade and commerce
+245. ကုန်သွယ်ရေးသမဂ္ဂ | rank=? | kand=berdagang; gabungan | glosa=trade union
+246. ကုန်းနှီး | rank=? | kand=daging pelana | glosa=saddle
+247. ကုန်းဘောင်ကြီး | rank=? | kand=ayam | glosa=kung pao chicken
+248. ကုန်းဘောင်ခေတ် | rank=? | kand=era | glosa=the konbaung era, the era encompassing the dynasty of eleven kings founded by alaunghpaya constituting the final succession of myanmar's monarchs (1752 to 1885)
+249. ကုဗ | rank=? | kand=kubus | glosa=cube
+250. ကုဗ္ဘီး | rank=? | kand=makanan; ada; almarhum; orang; kiriman; barat laut | glosa=food offering to a celestial being ;; food offering to a deceased person
+251. ကုမ္ပဏီ | rank=? | kand=besuk | glosa=company, firm
+252. ကုလားနို့ | rank=? | kand=tradisional; bahasa myanmar; betina; pinggang; jaket | glosa=pendulous appendages on the traditional burmese female hip jacket called ထိုင်မသိမ်း (htuingma.sim:)
+253. ကုလားပဲ | rank=? | kand=gram | glosa=gram, chickpea
+254. ကုလားမနိုင် ရခိုင်မဲ | rank=? | kand=acuan; grup | glosa=used in reference to retaliating or scapegoating a weaker individual or group (pick on the arakanese if you can't win against the bengalis)
+255. ကုလားအချုပ်၊ တရုတ်အခြယ် | rank=? | kand=acuan; india | glosa=used in reference to indian community's tailoring skills, and the chinese community's painting skills
+256. ကုလားအချုပ်၊ တရုတ်အထည် | rank=? | kand=acuan; india | glosa=used in reference to indian community's tailoring skills, and the chinese community's silkweaving skills
+257. ကုလားအုတ် | rank=? | kand=unta | glosa=camel
+258. ကုသမှု | rank=? | kand=medis; penanganan | glosa=medical treatment
+259. ကုသိုလ် | rank=? | kand=aksi | glosa=virtuous action ;; merit
+260. ကုသိုလ်ကံ | rank=? | kand=keberuntungan | glosa=karma ;; one's fortune or luck
+261. ကုသိုလ်ရှင် | rank=? | kand=donor | glosa=donor
+262. ကုံကုမံ | rank=? | kand=kuma-kuma | glosa=saffron
+263. ကူညီ | rank=? | kand=bantu | glosa=to help
+264. ကူဝိတ် | rank=? | kand=kuwait | glosa=kuwait (a country in west asia in the middle east)
+265. ကူးစက် | rank=? | kand=farak | glosa=to spread ;; to spread, infect
+266. ကူးစက်ရောဂါ | rank=? | kand=infeksius; penyakit | glosa=infectious disease, communicable disease
+267. ကူးတို့ | rank=? | kand=feri | glosa=ferry
+268. ကူးတို့ဆိပ် | rank=? | kand=feri | glosa=ferry
+269. ကူးပြောင်း | rank=? | kand=pindah; berubah | glosa=to move; to shift
+270. ကူးပြောင်းဆဲကာလ | rank=? | kand=masa | glosa=the changing period ;; a period of transition
+271. ကူးလောင်း | rank=? | kand=coulomb | glosa=coulomb
+272. ကူးသန်း | rank=? | kand=berdagang | glosa=to travel ;; to go across
+273. ကူးသန်းရောင်းဝယ်ရေး | rank=? | kand=perdagangan | glosa=commerce, trade
+274. ကေဒါ | rank=? | kand=kader | glosa=cadre
+275. ကေသာ | rank=? | kand=bulu | glosa=hair
+276. ကော | rank=? | kand=debu; ekor; kepunahan; menjadi; berguna | glosa=to silt up ;; to head towards extinction, become obsolescent, lie dormant
+277. ကောက် | rank=? | kand=beras; padi | glosa=rice (japonica) ;; paddy
+278. ကောက်ကာငင်ကာ | rank=? | kand=dengan cepat | glosa=spontaneously, suddenly ;; quickly and easily
+279. ကောက်ကျစ် | rank=? | kand=bengkok | glosa=crooked, dishonest, cunning, deceitful
+280. ကောက်ညှင်း | rank=? | kand=beras | glosa=glutinous rice
+281. ကောက်ညှင်းပေါင်း | rank=? | kand=beras | glosa=steamed glutinous rice
+282. ကောက်ညှင်းမှုန့် | rank=? | kand=beras; tepung | glosa=glutinous rice flour
+283. ကောက်ရိတ် | rank=? | kand=panen | glosa=to harvest, reap (paddy)
+284. ကောက်ရိုး | rank=? | kand=jerami | glosa=straw
+285. ကောက်သစ်စားပွဲ | rank=? | kand=tradisional; seremoni; pemakanan; kesatu; tembolok | glosa=traditional ceremony of eating the first crop, new harvest festival
+286. ကောင် | rank=? | kand=borang; badan; kadaver; jenazah; binatang | glosa=corporeal form; physique; body ;; cadaver; corpse
+287. ကောင်ကလေး | rank=? | kand=sedikit; anak laki-laki | glosa=little boy
+288. ကောင်စစ်ဝန် | rank=? | kand=konsul | glosa=consul
+289. ကောင်စစ်ဝန်ရုံး | rank=? | kand=konsulat | glosa=consulate
+290. ကောင်စီ | rank=? | kand=dewan | glosa=council
+291. ကောင်တာ | rank=? | kand=loket | glosa=counter (in a bank or a shop)
+292. ကောင်မ | rank=? | kand=betina | glosa=term for a female
+293. ကောင်မလေး | rank=? | kand=sedikit; anak perempuan | glosa=little girl
+294. ကောင်လေး | rank=? | kand=sedikit; anak laki-laki | glosa=little boy
+295. ကောင်းကင်ကြိုး | rank=? | kand=aerial; tinggi; kawat; sirkus | glosa=aerial, antenna ;; high wire for circus acts
+296. ကောင်းကင်တမန် | rank=? | kand=apsari | glosa=angel
+297. ကောင်းကင်ဘုံ | rank=? | kand=langit | glosa=heaven, paradise
+298. ကောင်းကျိုး | rank=? | kand=ganjaran | glosa=benefit; merit; reward
+299. ကောင်းရာသုဂတိ | rank=? | kand=lebih baik; masa depan; adanya | glosa=better future existence (cf. better place in english)
+300. ကောလာဟလ | rank=? | kand=proklamasi; kejadian; desas-desus | glosa=proclamation of impending event ;; rumor
