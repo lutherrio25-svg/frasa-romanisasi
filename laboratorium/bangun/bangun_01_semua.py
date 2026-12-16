@@ -119,7 +119,10 @@ for nama, kode in KODE.items():
                 if m:
                     for w in KATA_RE.findall(m.group(1)):
                         tambah(w, 999999)
-    rows = sorted(kata.values(), key=lambda x: (x[1], nkey(x[0])))
+    # [urut-tier 2026-12-16] OPSI B: TIER 1 [frek <=10.000] dulu, lalu TIER 2
+    # [<=50.000], lalu TIER 3 [>50.000 / 999999 belum terhitung -> paling akhir];
+    # dalam tiap tier frek TURUN. Format baris `| № | Kata | Frek |` tidak berubah.
+    rows = sorted(kata.values(), key=lambda x: (1 if x[1] <= 10000 else (2 if x[1] <= 50000 else 3), -x[1], nkey(x[0])))
     p01 = os.path.join(R, "kamus", "01-kata")
     for g in [g for g in os.listdir(p01) if re.fullmatch(re.escape(nama) + r"-\d+\.md", g)]:
         os.remove(os.path.join(p01, g))
