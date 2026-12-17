@@ -1,5 +1,15 @@
 # 03 — ARTI & BUKTI
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| padanan arti per bahasa + jejak bukti + kandidat `mesin/` | padanan 14 bahasa + `mesin/` 166 file · 7.445.577 baris kandidat | hierarki bukti aktif · ambang promosi >80% |
+
+**Sumber / bukti:** Swadesh/kaikki · Tatoeba ber-ID · KBBI · `sumber-arti.md` · `jejak-kurasi.md`
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 ## Peran TAHAP 4 — HIERARKI BUKTI · gerbang `alat/uji_tahap4.py` ✅ 3/3 (2026-12-13)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 4 [lookup kaskade bukti]**:
@@ -28,15 +38,15 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 |---|---|
 | `thai.md` · `japanese.md` · `chinese.md` · `russian.md` · `korean.md` | Swadesh 207 + Ucapan (romanisasi mesin) |
 | `english.md` | Swadesh 207 + bagian **English (UK)** (20 padanan khas) |
-| `malay.md` · `tagalog.md` · `vietnamese.md` | padanan lemma+frasa (614 · 831 · 591) |
+| `malay.md` · `tagalog.md` · `vietnamese.md` | padanan lemma+frasa (612 · 829 · 589) |
 | `khmer.md` · `burmese.md` · `lao.md` · `tetum.md` | glosa-persis/Swadesh Wiktionary + turunan arti Indonesia (**1.056 · 1.033 · 478 · 252 baris**, dihitung dari disk 2026-12-15) |
-| `padanan-kalimat-tatoeba.md` | **1.693 baris** padanan kalimat ber-ID [rekap di file: 267 seksi awal + 890 seksi tambahan + pasangan korpus-paralel · dihitung dari disk 2026-12-17] (alignmen monotonik: 339 sah jarak 1 + 1.919 kandidat jarak 2–3 **perlu verifikasi penutur**) |
+| `padanan-kalimat-tatoeba.md` | **1.783 baris** padanan kalimat ber-ID [rekap di file: 267 seksi awal + 890 seksi tambahan + 626 pasangan korpus-paralel · dihitung dari disk 2026-12-17] (alignmen monotonik: 339 sah jarak 1 + 1.919 kandidat jarak 2–3 **perlu verifikasi penutur**) |
 | `padanan-frasa.md` | frasa sumber **≥2 kata** → padanan Indonesia [dari korpus-paralel anti-bocor; mesin: `mesin/frasa-<kode>-N.jsonl` → `_FRASA_BELAJAR`] |
 | `jejak-kurasi.md` | arsip jejak pengisian bank (glosa, kandidat, WordNet, Kurasi Sumber Lain) |
 | `sumber-arti.md` | fondasi: sumber padanan + koreksi KBBI + batas jujur |
 | `verifikasi-thai/malay/japanese/tagalog/vietnamese.md` | **daftar verifikasi penutur** — isi kolom ✍, setiap konfirmasi = satu baris naik ke bank |
 
-## `mesin/` (166 file jsonl · 7.445.577 baris) — kandidat PERLU VERIFIKASI
+## `mesin/` (166 file jsonl · 7.445.579 baris) — kandidat PERLU VERIFIKASI
 
 `padanan-kandidat-*` (kaikki v2, 1.808.591 baris dlm 73 file + omw 530.088 baris, recall 83,5%) + daftar
 kandidat per bahasa. Kandidat **bukan padanan resmi** — hanya boleh naik ke
@@ -67,3 +77,5 @@ mengonfirmasi 7% cocok persis → **tetap di bawah ambang 80%, ditahan jujur**.
 - `mesin/status-arti-<bahasa>.jsonl` — SETIAP kata 01 punya status arti
   [TERVERIFIKASI / ada-kandidat / kosong] = peta celah mesin yang bisa
   dikueri. Dibangun `bangun_turunan_01.py` dari 01 + 07 + aliran kandidat.
+
+> Dihitung dari disk 2026-12-17

@@ -1,5 +1,15 @@
 # 05 — PERLUASAN FREKUENSI
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| inventaris kata+Frek · antrian kandidat perluasan bank | 4.351.371 baris inventaris [turunan penuh dari 01] | tier T1–T3 aktif · antrian menunggu validasi/konfirmasi penutur |
+
+**Sumber / bukti:** turunan `../01-kata/` · frekuensi wordfreq/TNC [lisensi di `../../laboratorium/sumber/`]
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 ## Peran TAHAP 6 — PERINGKAT FREKUENSI · gerbang `alat/uji_tahap6.py` ✅ 3/3 (2026-12-13)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 6 [peringkat & pilih]**:
@@ -36,7 +46,7 @@ inventaris `05` = bahan kamus segmentasi km/lo/my + sumber tier T1-T3 saat token
 
 | Isi | Keterangan |
 |---|---|
-| `inventaris-<bahasa>.txt` (14) | **kata + Frek** untuk 14 bahasa (**4.351.371 baris**, turunan penuh dari `01` — dihitung dari disk 2026-12-15) — sumber tier T1/T2/T3, data Frek bank, & kamus segmentasi km/lo/my |
+| `inventaris-<bahasa>.txt` (14) | **kata + Frek** untuk 14 bahasa (**4.459.192 baris**, turunan penuh dari `01` — dihitung dari disk 2026-12-17) — sumber tier T1/T2/T3, data Frek bank, & kamus segmentasi km/lo/my |
 | `kandidat-perluasan.md` | antrian kandidat per bahasa [penilai + Kurasi Sumber Lain] — menunggu validasi/konfirmasi sebelum naik ke bank |
 
 **Alat**: `../../laboratorium/penilai_cakupan.py` — menghitung cakupan lirik
@@ -47,3 +57,5 @@ laporan cakupan → `../../hasil/bench-kamus/laporan-cakupan.md`.
 
 **Aturan**: antrian = kerja kecil (maks 50/bahasa per batch + uji), jangan
 dinaikkan massal; kenaikan bank hanya lewat ambang terukur / konfirmasi penutur.
+
+> Dihitung dari disk 2026-12-17

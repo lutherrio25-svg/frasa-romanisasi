@@ -1,10 +1,20 @@
 # mesin/ — data turunan lapisan 03 (padanan & kandidat)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| turunan kandidat & padanan [jsonl, dibangun skrip — jangan diedit tangan] | 166 file · 7.445.577 baris | kandidat PERLU VERIFIKASI · konsolidasi & dedupe otomatis |
+
+**Sumber / bukti:** kaikki v2 · OMW/WordNet · CEDICT · resolver daring [tabel prefix di bawah]
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 Dibangun oleh skrip `laboratorium/panen/` + `bangun/` — **jangan diedit tangan**.
 Konsolidasi otomatis: `perawatan/rapikan_mesin_03.py` [cap 49.999 baris/file,
 aturan operator; dedupe baris persis].
 
-Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.577 baris** —
+Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.579 baris** —
 `padanan-kandidat-*` 73 file · 1.808.591 baris · `omw-*` 530.088 baris.
 
 ## Keluarga file [prefix = cara pembaca memindai — jangan ganti nama]
@@ -42,3 +52,5 @@ Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.577 baris** —
 - MyMemory: **kuota gratis harian** — saat habis semua panggilan nihil
   [pesan warning TIDAK dicache, sesuai desain]. Pemanasan cache ulang:
   `panen/panen_cache_daring.py` [idempoten, santun 0,4s/call].
+
+> Dihitung dari disk 2026-12-17

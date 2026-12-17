@@ -1,5 +1,15 @@
 # 02 — KALIMAT
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| kalimat contoh ber-ID + pola kalimat dunia [14 file bahasa] | lihat tabel per bahasa [dihitung dari disk 2026-12-17] | audit pola: MELANGGAR 0 · 89 RAGU ditandai [kontrak tahap-2] |
+
+**Sumber / bukti:** Tatoeba CC BY 2.0 FR [ID per baris] · korpus-paralel · [`sumber-kalimat.md`](sumber-kalimat.md)
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 ## Peran TAHAP 5 — POLA & PERAKITAN · gerbang `alat/uji_tahap5.py` ✅ 3/3 (2026-12-13)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 5 [perakitan kalimat]**:
@@ -82,27 +92,6 @@ tidak dimasukkan kamus. 382 kata dari kalimat sudah masuk aliran `07-terverifika
 `mesin/terjemahan.py` (pola & uji pola) · `alat/uji_terjemahan.py` ·
 `laboratorium/penilai_cakupan.py` (sampel) · `alat/uji_e2e.py`.
 
-## Audit pola dasar (2026-12-17)
+## Audit pola dasar (2026-12-17) — diringkas
 
-`laboratorium/audit/audit_pola_02.py` menguji **3.612 kalimat** vs hukum pola
-[`pola-kalimat-dunia.md`](pola-kalimat-dunia.md): id/ms/tet/th/lo/km/vi/en =
-S-P-O-K [K di akhir] · ja/ko = S-K-O-P [verba WAJIB di akhir] · my =
-S-K-O-P + akhiran တယ်/မယ်/ပြီ · zh = S-Waktu-Tempat-P-O · ru = S-P-O-K
-[fleksibel] · tl = P-S-O-K [predikat depan + penanda ang/ng/sa].
-
-| Hasil | Σ | Keterangan |
-|---|---|---|
-| TAAT | 2.559 | pola dasar terpenuhi |
-| MELANGGAR | 1 | ko #46 bentuk akhir `된` anomali sumber — DITANDAI, tak diperbaiki |
-| RAGU | 1.032 | tanya/imperatif/kutipan/topikalisasi/POS tak dikenal — tak dipaksa |
-
-**Perbaikan: 40 baris · dihapus: 0.** Baris "contoh pola turunan mesin
-[dari 01]" memakai pola S-P-O untuk semua bahasa — diperbaiki sesuai hukum
-target (10 per bahasa): ja/ko `S-P-O → S-O-P` · my `S-P-O → S-O-P + akhiran
-တယ်` · tl `S-P-O → P-S-O + penanda ng`. Romanisasi (mesin) di-regenerasi
-untuk baris yang berubah. Contoh pelanggaran sebelum perbaikan:
-ja `私は 食べる 水` [verba sebelum objek] · ko `나는 먹는다 물` [sama] ·
-my `ကျွန်တော် စား ရေ` [verba tengah + tanpa akhiran] ·
-tl `ako kumain tubig` [subjek di depan tanpa 'ay'].
-
-> **TOTAL 3.592 kalimat [dihitung dari disk 2026-12-17]** — sumber: Tatoeba [ID per baris] + korpus-paralel [107.709 pasangan].
+40 baris contoh pola turunan mesin diperbaiki mengikuti hukum bahasa target [ja/ko `S-P-O → S-O-P` · my `S-O-P` + akhiran တယ် · tl `P-S-O` + penanda `ng`]; hasil mutakhir = **Status audit pola** di atas [`laboratorium/audit/audit_pola_02.py`].

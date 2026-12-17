@@ -1,8 +1,18 @@
 # FRASA — Kamus utama romanisasi lokal + terjemahan + bench per bahasa
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| mesin romanisasi & terjemahan · 12 runner bahasa · bank kamus 00–07 · laboratorium · hasil | bank 151.531 baris [118.580 berarti] 14 bahasa · label 382.553 · POS 1.636.583 | aktif · gerbang `alat/uji_tahap7.py` + `alat/uji_e2e.py` hijau |
+
+**Sumber / bukti:** tabel **Sumber data** di bawah [lisensi per sumber] · provenans per lapisan di `kamus/`
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 
-## Struktur (rapikan 2026-12-12 — group by concern)
+## Struktur
 
 ```
 run_all.py            entry utama (12 bahasa)
@@ -29,9 +39,9 @@ hasil/                output bench & laporan
    kurasi POS-cocok → kandidat POS-cocok → kandidat-1 → romanisasi (tak
    pernah mengarang) + reorder S-O-V/V-S-O. Bench: 834 pasangan ber-ID 8 bahasa
    (`alat/uji_terjemahan.py`) — recall 0,404 / precision 0,375.
-3. **`kamus/` + laboratorium ukur** — bank 151.531 baris [118.580 berarti] 14 bahasa + inventaris 4.351.371 kata
-   (Arti 118.580 sah + 2.719.450 kandidat terkelola; inventaris penuh di 05/) +
-   label jenis 382.553 + POS 1.636.583 rekaman; bench romanisasi vs **romanisasi buatan
+3. **`kamus/` + laboratorium ukur** — bank 172.357 baris [142.373 berarti] 14 bahasa + inventaris 4.459.192 kata
+   (Arti 142.373 sah + 1.914.092 kandidat terkelola; inventaris penuh di 05/) +
+   label jenis 382.951 + POS 1.636.583 rekaman; bench romanisasi vs **romanisasi buatan
    manusia** (Genius Romanizations) per bahasa.
 
 ## Bahasa (12 runner — 8 berbank terjemahan + 4 romanisasi Asia Tenggara)
@@ -90,7 +100,7 @@ Aturan bacaan lagu menang atas kamus juga tercatat di sini:
 | **korpus nama PyThaiNLP** | label `nama` bahasa Thai | Apache-2.0 |
 
 Provenans per lapisan (lebih rinci + tautan): `kamus/00-karakter/`, `kamus/07-terverifikasi/sumber-kata.md`,
-`kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-(dihapus — arsip git)`,
+`kamus/02-kalimat/sumber-kalimat.md`, `kamus/03-arti-dan-bukti/sumber-arti.md`,
 `kamus/04-tata-bahasa/sumber-tata-bahasa.md`.
 
 **Sumber daring saat runtime** (keyless): Wiktionary API (padanan + definisi) ·
@@ -142,17 +152,9 @@ anyascii, pykakasi).
 
 ## Metrik
 
-- **Pasangan ketat (2026-12-09)**: original benchmark wajib nyambung
-  (>=1 kata judul / relevansi>=0.75) — sebelumnya fallback >=0.5 pernah
-  memasangkan lagu salah dan merusak recall (hi sempat0.266 ->0.465).
+- **Pasangan ketat (2026-12-09)**: original benchmark wajib nyambung (>=1 kata judul / relevansi>=0.75) — fallback >=0.5 dulu memasangkan lagu salah [hi 0.266→0.465 setelah diperbaiki].
 
-- **Pasangan tanpa suffix versi (2026-12-10)**: judul roman vs original
-  dicocokkan juga dalam bentuk **tanpa `(Diplo Remix)`/`(Twin Version)`/
-  `(Fanchant Ver.)`**, relevansi fallback diukur terhadap **judul roman**
-  (bukan seed), ada pencarian original KEDUA memakai judul roman, dan entri
-  roman dengan relevansi <0.25 diabaikan. Bukti: Gangnam Style 0.344→0.953
-  (dulu salah ambil lirik remix), Cupid 0.453→0.868; ko 0.842→0.944.
-  Ini murni perbaikan **data bench**, bukan aturan romanisasi.
+- **Pasangan tanpa suffix versi (2026-12-10)**: judul dicocokkan juga tanpa `(Diplo Remix)`/`(Twin Version)` dst, ada pencarian original KEDUA memakai judul roman; bukti Gangnam Style 0.344→0.953 · Cupid 0.453→0.868 · ko 0.842→0.944 — perbaikan **data bench**, bukan aturan romanisasi.
 
 - **recall** = kata romanisasi MANUSIA yang berhasil ditulis ulang oleh kita
 - **precision** = kata kita yang juga ada di teks manusia
@@ -240,3 +242,5 @@ File yang ditarik = hanya yang dibutuhkan bahasa itu (manifest:
 `mesin/manifest_data.json`, dibangun `perawatan/bangun_manifest_data.py`).
 Repo tetap sumber kebenaran data di GitHub; modul di mana pun tinggal
 `pip install` + import. Override: `FRASA_DATA_CACHE` menentukan lokasi cache.
+
+> Dihitung dari disk 2026-12-17

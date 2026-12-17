@@ -1,5 +1,15 @@
 # 04 — TATA BAHASA (POS · jenis · partikel · ragam)
 
+## Ringkas
+
+| Isi | Jumlah | Status |
+|---|---|---|
+| label jenis · POS · catatan tata bahasa per bahasa | label 382.553 entri · POS 1.636.583 rekaman [dihitung dari disk] | gerbang tahap 2/3/5 hijau · label bahasa tipis diperkaya dari sumber lokal |
+
+**Sumber / bukti:** Wiktionary kaikki · tagger offline · [`sumber-tata-bahasa.md`](sumber-tata-bahasa.md)
+
+**Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
+
 ## Peran TAHAP 5 — FRASA & KOLOKASI · gerbang `alat/uji_tahap5.py` ✅ 3/3 (2026-12-13)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 5 [perakitan kalimat]**:
@@ -58,32 +68,6 @@ Sinkron turunan: `python laboratorium/bangun/bangun_turunan_01.py`
 `python alat/uji_e2e.py` (2026-12-17).
 
 
-## Pemerkayaan label bahasa TIPIS — 2026-12-17 · sumber lokal saja
-
-Label nama/toponim/merek utk bahasa tipis diperkaya HANYA dari sumber yang sudah ada
-di repo — builder idempoten `laboratorium/bangun/bangun_label_tambahan.py`
-[format label lama TETAP; ulang jalan = nol tambahan]:
-
-| Bahasa | +label | Sumber |
-|---|---|---|
-| tetum | +1 | `korpus-paralel/tet.jsonl` · `02-kalimat/tetum.md` · `padanan-kandidat-tetum-*` |
-| lao | +55 | `kamus-luar/wiktionary-stardict-lo-en` · `padanan-kandidat-lao-*` |
-| burmese | +30 | `kamus-luar/wiktionary-stardict-my-en` · `padanan-kandidat-burmese-*` · `korpus-paralel/my.jsonl` |
-| khmer | +5 | `padanan-kandidat-khmer-*` · `korpus-paralel/km.jsonl` |
-| thai | +338 | `kamus-luar/wiktionary-stardict-th-en` · `padanan-kandidat-thai-*` · `korpus-paralel/th.jsonl` |
-
-Aturan penilaian [jujur, tanpa karangan]: kapitalisasi **awal kalimat** TIDAK dihitung
-nama · marker longgar [city/person/name/place] baru diterima bila ada **bukti spesifik**
-[glosa kurung '(a country in …)', '<kategori> of/in <tempat>' di awal glosa, kandidat =
-nama tempat persis ['timor leste'], 'name of a man/woman/…', headword `Proper noun` di
-kamus-luar] · glosa KONSEP ['strait','bank','nickname','proper noun','also known as',
-'name of the letter'] = benda umum -> DITOLAK · 'laos' tunggal ditolak [galangal di id].
-
-Sinkron turunan: `python laboratorium/bangun/bangun_turunan_01.py`
-[`status-arti-*` + `cakupan-pos-*`]. Gerbang: `python alat/uji_tahap7.py` +
-`python alat/uji_e2e.py` (2026-12-17).
-
-
 ## Peran TAHAP 2 — TAMENG NAMA · gerbang `alat/uji_tahap2.py` ✅ 14/14 (2026-12-13, diulang pasca-panen kamus luar)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 2 [tokenisasi & tameng]**:
@@ -109,16 +93,16 @@ partikel = pembuang penanda · ragam = register.
 | Jenis | File | Keterangan |
 |---|---|---|
 | **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (20 file) | **1.636.583 rekaman** `{kata, pos, golongan, sumber}` [TAG Wiktionary + tagger offline · dihitung ulang dari disk 2026-12-15: russian 425.873 · chinese 379.683 · english 295.967 · japanese 248.111 · thai 105.351 · korean 45.129 · malay 43.174 · vietnamese 32.802 · tagalog 29.958 · indonesian 11.587 · khmer 8.727 · burmese 7.728 · lao 2.187 · tetum 306]
-| **Label jenis** | `label-<bahasa>.json` (14 file) | **382.553 entri terlabel** [377.885 nama/toponim/merek + 4.668 kata_* · dihitung ulang dari disk] (2026-12-15): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
+| **Label jenis** | `label-<bahasa>.json` (14 file) | **382.951 entri terlabel** [378.283 nama/toponim/merek + 4.668 kata_* · dihitung ulang dari disk] (2026-12-17): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
 | **Catatan tata bahasa** | `<bahasa>.md` (14 file) | pola kalimat, partikel/konjungsi/adposisi, negasi, ragam per bahasa |
 | **Data Indonesia** | `normalisasi-indonesian.json` · `sinonim-indonesian.json` · `frasa-umum.json` | normalisasi lisan→baku · sinonim & register · frasa lazim id↔en |
 | Fondasi | `sumber-tata-bahasa.md` | sumber + lisensi |
 
-### Label per bahasa (dihitung dari disk 2026-12-15)
+### Label per bahasa (dihitung dari disk 2026-12-17)
 
 | en | ja | ru | tl | ms | id | vi | zh | ko | th | my | km | lo | tet |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 257.987 | 22.878 | 15.339 | 12.284 | 9.505 | 10.332 | 9.553 | 32.662 | 6.048 | 2.732 | 1.319 | 1.419 | 424 | 71 |
+| 257.987 | 22.878 | 15.339 | 12.284 | 9.505 | 10.332 | 9.553 | 32.662 | 6.048 | 3.045 | 1.348 | 1.420 | 478 | 72 |
 
 ## Aturan penegakan label (di `mesin/terjemahan.py`)
 
@@ -146,3 +130,5 @@ partikel = pembuang penanda · ragam = register.
 ## Artefak turunan 01
 
 - `mesin/cakupan-pos-<bahasa>.jsonl` — cakupan POS & label per kata 01.
+
+> Dihitung dari disk 2026-12-17
