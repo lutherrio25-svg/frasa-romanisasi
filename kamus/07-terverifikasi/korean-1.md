@@ -1339,9 +1339,9 @@
 | 1333 | 광학 | gwanghak | optika | 8050 |
 | 1334 | 광합성 | gwanghapseong | fotosintesis | 23137 |
 | 1335 | 괘이 | gwaei | kucing | 999999 |
-| 1336 | 괜찮다 | gwaenchanta | oke | 999999 |
+| 1336 | 괜찮다 | gwaenchanta | tidak apa-apa, baik saja | 999999 |
 | 1337 | 괜찮아 | gwaenchana | oke | 999999 |
-| 1338 | 괜찮아요 | gwaenchanayo | terima kasih kembali | 999999 |
+| 1338 | 괜찮아요 | gwaenchanayo | tidak apa-apa, oke | 999999 |
 | 1339 | 괴경 | goegyeong | umbi | 999999 |
 | 1340 | 괴로움 | goeroum | tersiksa | 12927 |
 | 1341 | 괴로워하다 | goerowohada | tersiksa | 999999 |
@@ -2488,7 +2488,7 @@
 | 2482 | 넘어지다 | neomeojida | jatuh | 999999 |
 | 2483 | 넘치다 | neomchida | banjir | 999999 |
 | 2484 | 넝마 | neongma | lap | 999999 |
-| 2485 | 네 | ne | empat | 75 |
+| 2485 | 네 | ne | ya, iya | 75 |
 | 2486 | 네? | ne? | maaf | 999999 |
 | 2487 | 네가 | nega | kau | 26842 |
 | 2488 | 네거리 | negeori | persimpangan | 23165 |

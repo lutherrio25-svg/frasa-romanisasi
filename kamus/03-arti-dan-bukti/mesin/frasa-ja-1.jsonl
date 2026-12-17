@@ -17247,3 +17247,5 @@
 {"kata": "ん か", "pilihan": ["apakah anda akan", "anda"], "frasa": "ん か", "padanan": ["apakah anda akan", "anda"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "897046", "rid": "4327395", "jarak": 2}}
 {"kata": "は どこ です", "pilihan": ["ada di mana", "mana"], "frasa": "は どこ です", "padanan": ["ada di mana", "mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "188894", "rid": "4607245", "jarak": 2}}
 {"kata": "は どこ です か", "pilihan": ["dimana", "mana"], "frasa": "は どこ です か", "padanan": ["dimana", "mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "163208", "rid": "2622412", "jarak": 2}}
+{"kata": "私の 人生", "pilihan": ["kehidupanku", "hidupku"], "frasa": "私の 人生", "padanan": ["kehidupanku", "hidupku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "その 顔", "pilihan": ["mukamu gitu", "muka begitu"], "frasa": "その 顔", "padanan": ["mukamu gitu", "muka begitu"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}

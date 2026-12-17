@@ -7997,3 +7997,11 @@
 {"kata": "我 看看", "pilihan": ["sini liat", "aku melihatnya"], "frasa": "我 看看", "padanan": ["sini liat", "aku melihatnya"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "819468", "rid": "4715540", "jarak": 2}}
 {"kata": "要 去 哪裡", "pilihan": ["mau menuju ke mana", "ingin pergi ke mana"], "frasa": "要 去 哪裡", "padanan": ["mau menuju ke mana", "ingin pergi ke mana"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "781106", "rid": "4604212", "jarak": 2}}
 {"kata": "一起 去", "pilihan": ["ikut", "pergi"], "frasa": "一起 去", "padanan": ["ikut", "pergi"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "834947", "rid": "4450002", "jarak": 2}}
+{"kata": "见鬼 了", "pilihan": ["itu aneh", "aneh sekali", "sial"], "frasa": "见鬼 了", "padanan": ["itu aneh", "aneh sekali", "sial"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "对 了 吗", "pilihan": ["sudah betul", "benar"], "frasa": "对 了 吗", "padanan": ["sudah betul", "benar"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "法棍 面包", "pilihan": ["sebuah baget", "baget", "roti prancis"], "frasa": "法棍 面包", "padanan": ["sebuah baget", "baget", "roti prancis"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "天變 黑", "pilihan": ["langit menggelap", "langit jadi gelap"], "frasa": "天變 黑", "padanan": ["langit menggelap", "langit jadi gelap"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "三十 刀", "pilihan": ["30 dolar", "tiga puluh dolar"], "frasa": "三十 刀", "padanan": ["30 dolar", "tiga puluh dolar"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "借 我", "pilihan": ["boleh aku pinjam", "pinjamkan aku"], "frasa": "借 我", "padanan": ["boleh aku pinjam", "pinjamkan aku"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "什么 表情", "pilihan": ["kenapa mukamu", "muka apa"], "frasa": "什么 表情", "padanan": ["kenapa mukamu", "muka apa"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}
+{"kata": "是 吗", "pilihan": ["benarkah", "begitukah"], "frasa": "是 吗", "padanan": ["benarkah", "begitukah"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}

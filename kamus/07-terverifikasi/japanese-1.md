@@ -277,7 +277,7 @@
 | 271 | あんな | anna | begitu | 1469 |
 | 272 | あんなに | annada | sebegitu | 4457 |
 | 273 | あんよ | anyo | kaki | 999999 |
-| 274 | いい | ii | baik | 12 |
+| 274 | いい | ii | baik, bagus | 12 |
 | 275 | いいえ | iie | terima kasih kembali | 4378 |
 | 276 | いいね! | ii ne ! | suka | 999999 |
 | 277 | いいね!する | ii ne ! suru | suka | 999999 |
@@ -11457,7 +11457,7 @@
 | 11451 | 口頭の | koutou no | lisan | 999999 |
 | 11452 | 口風琴 | kou feng qin koufengqin kou fengqin koufeng qin | harmonika | 999999 |
 | 11453 | 口髭 | kou zi | kumis | 40974 |
-| 11454 | 古い | furui | lama, tua | 1209 |
+| 11454 | 古い | furui | tua, lama | 1209 |
 | 11455 | 古く | furui | lama | 4596 |
 | 11456 | 古人類学 | gu ren lei xue guren leixue | paleoantropologi | 999999 |
 | 11457 | 古代 | gu dai gudai | antikuitas | 2988 |
@@ -17248,7 +17248,7 @@
 | 17242 | 止める | tomeru | larang | 3729 |
 | 17243 | 止めろ | tomero | cukup | 12424 |
 | 17244 | 止め処ない | tome tokoro nai | tak terhentikan | 999999 |
-| 17245 | 正しい | tadashii | benar | 1042 |
+| 17245 | 正しい | tadashii | betul, benar | 1042 |
 | 17246 | 正しく | tadashiku | si | 3513 |
 | 17247 | 正しく調整する | masashiku chousei suru | benar | 999999 |
 | 17248 | 正す | tadasu | tepat | 20037 |
@@ -20132,7 +20132,7 @@
 | 20126 | 禿鸛 | tu guan tuguan | ajudan | 999999 |
 | 20127 | 秀でた | hiideta | unggul | 999999 |
 | 20128 | 秀才 | xiu cai xiucai | otak | 27472 |
-| 20129 | 私 | si | saya | 136 |
+| 20129 | 私 | watakushi | saya, aku | 136 |
 | 20130 | 私がレイプされました | watashi ga reipu saremashita | saya diperkosa | 999999 |
 | 20131 | 私が強姦されました | watashi ga goukan saremashita | saya diperkosa | 999999 |
 | 20132 | 私が死にます | watashi ga shinimasu | saya sekarat | 999999 |

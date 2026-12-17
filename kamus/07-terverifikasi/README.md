@@ -4,13 +4,13 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| `\| № \| Kata \| Romanisasi \| Arti \| Frek \|` — kunci jawaban, makna tunggal | 172.427 baris [dihitung dari disk] | bank terverifikasi · sumber tier TERVERIFIKASI di 03 |
+| `\| № \| Kata \| Romanisasi \| Arti \| Frek \|` — kunci jawaban, makna tunggal | 172.433 baris [dihitung dari disk] | bank terverifikasi · sumber tier TERVERIFIKASI di 03 |
 
 **Sumber / bukti:** `sumber-kata.md` · impor DK 2026-12-15 · gelombang J-2/O [jejak: `../03-arti-dan-bukti/jejak-kurasi.md`]
 
 **Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
 
-> **JUMLAH: 172427 baris** [dihitung dari disk 2026-12-17].
+> **JUMLAH: 172433 baris** [dihitung dari disk 2026-12-17].
 
 | Sifat | Keterangan |
 |---|---|

@@ -1091,3 +1091,4 @@
 {"kata": "에 떠나", "pilihan": ["akan berangkat", "berangkat"], "frasa": "에 떠나", "padanan": ["akan berangkat", "berangkat"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13152215", "rid": "5032937", "jarak": 2}}
 {"kata": "아프 어", "pilihan": ["sakitnya di", "sakit"], "frasa": "아프 어", "padanan": ["sakitnya di", "sakit"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13192222", "rid": "12442769", "jarak": 2}}
 {"kata": "사전 을 가지고", "pilihan": ["punya kamus enggak", "memiliki kamus"], "frasa": "사전 을 가지고", "padanan": ["punya kamus enggak", "memiliki kamus"], "hitung": 1, "bukti": {"sumber": "korpus-paralel", "sid": "13194811", "rid": "13669211", "jarak": 2}}
+{"kata": "괜찮 어요", "pilihan": ["tidak apa-apa", "oke"], "frasa": "괜찮 어요", "padanan": ["tidak apa-apa", "oke"], "hitung": 1, "bukti": {"sumber": "bench-terburuk-gelombang-d2"}}

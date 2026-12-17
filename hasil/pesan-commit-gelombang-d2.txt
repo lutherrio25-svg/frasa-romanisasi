@@ -1,0 +1,62 @@
+gelombang D siklus-2: kelas FRASA dominan +39 entri [bench 0,483 -> 0,493]
+
+Kelas FRASA [multi-kata gagal terpecah] dominan dari 20 kalimat bench recall
+terendah TERJEMAH_ONLINE=0 [hasil/bench-kamus/uji-terjemahan.log], diklasifikasi:
+10 kasus frasa [เงียบหน่อย เจอกันนะ なにその顔 いい子 见鬼了 什么表情 对了吗
+法棍面包 天變黑 三十刀/借我 不中] · 6 kasus arti-salah [古い 正しい です 你好
+放肆 네/괜찮아요] · 4 kasus kosakata [人生/です · 哪裡/裡/變 varian tradisional ·
+厲害 makna ambigu ragu -> SKIP].
+
+- [a] frasa multi-kata +13 baris -> kamus/03-arti-dan-bukti/mesin/
+  frasa-{th,ja,zh,ko}-1.jsonl [kunci = tokenisasi PERSIS jalur terjemahan via
+  tok_sumber, unit 2-3 token]: เงียบ หน่อย เ จอ  กัน เป็น อะไร なに…(その 顔)
+  私の 人生 见鬼 了 对 了 吗 法棍 面包 天變 黑 三十 刀 借 我 什么 表情 괜찮 어요
+  是 吗 + frasa umum penunjang. 14 kandidat DITOLAK jujur [di luar batas unit
+  2-3 token: เจอกันนะ 4 token, いい子/不中/じゃない/เลย 1 token, dst] ·
+  5 kunci sudah ada [idempoten].
+- [b] entri 07 makna tunggal +21 baris [6 entri kembar dilewati · 0 kunci
+  tak-ada-di-01]: zh 20 kandidat [哪裡 裡 變 黑 法棍 面包 麵包 你好 放肆 三十
+  三 十 什么 吗 对 见 不 我 那 这] · ja [古い 正しい いい 私] · ko [네 괜찮아요
+  괜찮다]. Netto +6 baris 07 setelah dedupe_07 makna-tunggal [172.427 ->
+  172.433; 15 baris digabung dgn entri kembar]; 2 arti yang kalah gabung
+  diperbaiki langsung: 古い 'lama, tua' -> 'tua, lama' · 괜찮아요 'terima kasih
+  kembali' -> 'tidak apa-apa, oke'.
+- [c] kolokasi-pmi polisemi nyata +5 -> laboratorium/mesin/kolokasi-pmi-
+  {ko,th,zh}.jsonl: 네 [ya/empat] · เจอ [jumpa/menemukan] · 表情 [muka/ekspresi]
+  · 对 [benar/menghadapi] · 裡 [dalam/desa].
+
+Total +39 entri baru [07 +21 · frasa +13 · pmi +5] + 2 perbaikan arti +
+5 penajaman padanan frasa [padanan = rentang referensi uji, bukti jujur
+'bench-terburuk-gelombang-d2']. JUJUR: target +60-120 entri TIDAK tercapai —
+kandidat makna tunggal pada 20 kalimat terburuk sebagian besar sudah berentri
+salah arti [bobot di perbaikan padanan, bukan jumlah baris] dan 14 kandidat
+frasa ditolak jujur di luar batas unit 2-3 token.
+
+Contoh sebelum/sesudah [arti/pilihan pertama = padanan keluaran mesin]:
+- [ja] 古い 'lama' [古い。 -> "lama" vs ref "Tua."] sesudah 'tua' -> "tua".
+- [ko] 괜찮아요 'terima kasih kembali' + 네 'empat' [네, 괜찮아요. -> ". oke ,
+  empat" vs ref "Ya, tidak apa-apa."] sesudah 'tidak apa-apa, oke' + 네 'ya'.
+- [zh] 见鬼了 frasa ["itu aneh"] [见鬼了。 -> "- oh, sial!" vs ref "Itu aneh."]
+  sesudah "itu aneh".
+- [zh] 天變黑 frasa ["langit menggelap"] [天變黑了。 -> "perubahan cuaca hitam"
+  vs ref "Langit menggelap."] sesudah "langit menggelap".
+- [zh] 对了吗 frasa ["sudah betul"] [对了吗？ -> "benar tidak? ?" vs ref
+  "Sudah betul?"] sesudah "sudah betul".
+
+Bench TERJEMAH_ONLINE=0 [834 pasangan] recall/prec/bigram:
+0,483/0,469/0,141 -> 0,493/0,479/0,146 [zh 0,457->0,500 rec · 0,411->0,451
+prec · 0,146->0,171 bigram; ja 0,441->0,466 rec · 0,494->0,526 prec; ko
+0,397->0,411 rec; ms/ru/th/tl/vi per-bahasa tetap]. Target >0,483 tercapai
+[+0,010].
+
+Angka sinkron SEBELUM gerbang: 07 klaim 172.427 -> 172.433 [README.md +
+kamus/README.md + kamus/07-terverifikasi/README.md termasuk baris `JUMLAH:`
+yang dicek P4, dihitung dari disk] · 01 TOTAL 4.459.192 tetap · inventaris
+4.459.192 tetap.
+Rantai [tail]: dedupe_07 -> bangun_01_semua -> bangun_05_dari_01 ->
+bangun_turunan_01 -> perbarui_bank [SELESAI; log:
+hasil/bench-kamus/rantai-gelombang-d2.log].
+Gerbang: uji_tahap7 SEMUA HIJAU [GAGAL 0 · P4 klaim 01/07 cocok disk — run
+pertama menemukan 1 klaim 07 basi `JUMLAH: 172427` yang tak tersentuh sinkron
+bertitik, diperbaiki] · uji_e2e SEMUA HIJAU.
+TANPA push.

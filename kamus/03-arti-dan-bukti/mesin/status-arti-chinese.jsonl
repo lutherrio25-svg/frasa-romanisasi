@@ -22,7 +22,7 @@
 {"kata": "上", "frek": 22, "status": "TERVERIFIKASI"}
 {"kata": "说", "frek": 23, "status": "TERVERIFIKASI"}
 {"kata": "何时", "frek": 24, "status": "TERVERIFIKASI"}
-{"kata": "吗", "frek": 24, "status": "ada-kandidat"}
+{"kata": "吗", "frek": 24, "status": "TERVERIFIKASI"}
 {"kata": "我们", "frek": 25, "status": "TERVERIFIKASI"}
 {"kata": "会", "frek": 26, "status": "TERVERIFIKASI"}
 {"kata": "到", "frek": 27, "status": "TERVERIFIKASI"}
@@ -316,7 +316,7 @@
 {"kata": "分", "frek": 294, "status": "TERVERIFIKASI"}
 {"kata": "很多", "frek": 295, "status": "TERVERIFIKASI"}
 {"kata": "死", "frek": 296, "status": "TERVERIFIKASI"}
-{"kata": "见", "frek": 297, "status": "ada-kandidat"}
+{"kata": "见", "frek": 297, "status": "TERVERIFIKASI"}
 {"kata": "非常", "frek": 298, "status": "TERVERIFIKASI"}
 {"kata": "买", "frek": 299, "status": "TERVERIFIKASI"}
 {"kata": "叫", "frek": 300, "status": "TERVERIFIKASI"}
@@ -358548,7 +358548,7 @@
 {"kata": "法术力", "frek": 999999, "status": "kosong"}
 {"kata": "法条", "frek": 999999, "status": "kosong"}
 {"kata": "法條", "frek": 999999, "status": "ada-kandidat"}
-{"kata": "法棍", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "法棍", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "法權", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "法治国", "frek": 999999, "status": "kosong"}
 {"kata": "法治國", "frek": 999999, "status": "ada-kandidat"}
@@ -433824,7 +433824,7 @@
 {"kata": "裝點", "frek": 999999, "status": "kosong"}
 {"kata": "裞", "frek": 999999, "status": "kosong"}
 {"kata": "裠", "frek": 999999, "status": "kosong"}
-{"kata": "裡", "frek": 999999, "status": "kosong"}
+{"kata": "裡", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "裡便", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "裡勢", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "裡向", "frek": 999999, "status": "ada-kandidat"}
@@ -439668,7 +439668,7 @@
 {"kata": "讅", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "讆", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "讇", "frek": 999999, "status": "kosong"}
-{"kata": "變", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "變", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "變亂", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "變位", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "變位思考", "frek": 999999, "status": "ada-kandidat"}
@@ -488442,7 +488442,7 @@
 {"kata": "麵人兒", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "麵份", "frek": 999999, "status": "ada-kandidat"}
 {"kata": "麵兒", "frek": 999999, "status": "kosong"}
-{"kata": "麵包", "frek": 999999, "status": "ada-kandidat"}
+{"kata": "麵包", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "麵包 /面包", "frek": 999999, "status": "TERVERIFIKASI"}
 {"kata": "麵包乾", "frek": 999999, "status": "kosong"}
 {"kata": "麵包價", "frek": 999999, "status": "ada-kandidat"}
