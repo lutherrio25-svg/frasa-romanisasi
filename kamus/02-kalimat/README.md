@@ -18,7 +18,7 @@ pola S-P-O-Pel-K `02` = hukum perakitan; demonstratif pasca-nomina & urutan targ
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
 | **P1 FRASA UTUH** | 5/5 | kolokasi tak boleh tercerai ['rumah sakit' ≠ 'kediaman sakit'] — 21 pasangan `KOLOKASI_ID` mengunci kata & menonaktifkan variasi sinonim |
-| **P2 POLA TARGET** | 4/4 | keluaran mengikuti pola bahasa target [ja S-O-V -> id S-P-O; id -> en S-V-O], bukan menyalin sumber |
+| **P2 POLA TARGET** | 3/4 | keluaran mengikuti pola bahasa target [ja S-O-V -> id S-P-O; id -> en S-V-O], bukan menyalin sumber — kasus `ko` '나는 사과를 먹는다' masih meleset [jujur dicatat 2026-12-17] |
 | **P3 NP UTUH** | 4/4 | demonstratif **pasca-nomina** ['buku ini', bukan 'ini buku'] + menempel sebagai bagian NP |
 
 > Jalankan: `python alat/uji_tahap5.py`. Pelajaran besar tahap ini: kolom
@@ -27,14 +27,14 @@ pola S-P-O-Pel-K `02` = hukum perakitan; demonstratif pasca-nomina & urutan targ
 > **arti bank > glosa 'to X'** ['book' = nomina bila artinya 'buku'].
 
 
-## Peran TAHAP 3 — POLA KALIMAT · gerbang `alat/uji_tahap3.py` ✅ (2026-12-13)
+## Peran TAHAP 3 — POLA KALIMAT · gerbang `alat/uji_tahap3.py` ✅ (2026-12-13, diulang 2026-12-17)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 3 [penandaan peran]**:
 pola S-P-O-Pel-K `02` = hukum perakitan peran; 8 pola baku Indonesia
 
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
-| **P1 GOL** | 54/61 | verba/kata benda/ganti terdeteksi dari ARTI [basis perakitan peran] |
+| **P1 GOL** | 58/63 | verba/kata benda/ganti terdeteksi dari ARTI [basis perakitan peran] |
 | **P2 K-AKHIR** | 187/195 | hukum operator: frasa K [di/ke/dari] di akhir atau difronting — **K menyela di tengah = salah**; nilai per klausa |
 | **P3 PARTIKEL** | 120/120 | penanda struktural sumber [は/を/는/은/သည်/…] tak boleh bocor ke keluaran |
 
@@ -57,6 +57,7 @@ kosakata `07-terverifikasi`, mengikuti pola Indonesia baku).
 |---|---|---|---|
 | english · chinese · indonesian · japanese · korean · malay · tagalog · thai · vietnamese · khmer · russian | 300 | burmese | 211 |
 | lao | 52 | tetum | 49 |
+| **Σ** | **3.612** | | |
 
 ### Status audit pola [2026-12-17] — `laboratorium/audit/audit_pola_02.py`
 
@@ -66,7 +67,6 @@ Isi ulang melanggar+ragu selesai: **3.612 kalimat = TAAT 3.523 · MELANGGAR 0 ·
 Di luar 25 baris awal: **100% TAAT**. Isian baru = korpus-paralel [ID Tatoeba asli]
 + contoh pola turunan mesin sesuai hukum bahasa target [ja/ko S-O-P, my +တယ်,
 tl P-S-O ng, lainnya K-di-akhir].
-| **Σ** | **3.612** | | |
 
 ## Referensi
 

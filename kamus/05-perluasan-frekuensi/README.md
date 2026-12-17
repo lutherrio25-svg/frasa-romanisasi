@@ -18,7 +18,7 @@ tier T1-T3 `05` = prioritas pemilihan kandidat saat peringkat
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
 | **P1 FREK MENANG** | 5/5 | antar kandidat sinonim, kata paling lazim yang dipilih ['anak' > 'bocah'] |
-| **P2 KUNCI GANDA** | 24/24 | pilihan statistik + arti bank = **terkunci**; beam tak boleh menggeser ke sinonim lain [diuji pada kaskade OFFLINE] |
+| **P2 KUNCI GANDA** | 27/27 | pilihan statistik + arti bank = **terkunci**; beam tak boleh menggeser ke sinonim lain [diuji pada kaskade OFFLINE] |
 | **P3 LM BACKOFF** | 5/5 | kalimat alami > kocokan — trigram→bigram→unigram bekerja |
 
 > Jalankan: `python alat/uji_tahap6.py`. Catatan jujur: **jalur daring**
@@ -53,7 +53,7 @@ inventaris `05` = bahan kamus segmentasi km/lo/my + sumber tier T1-T3 saat token
 per bahasa dari inventaris + menulis ulang bagiannya di `kandidat-perluasan.md`;
 laporan cakupan → `../../hasil/bench-kamus/laporan-cakupan.md`.
 
-**Tier**: T1 Frek ≤ 10.000 (inti lirik) · T2 ≤ 100.000 · T3 sisanya.
+**Tier**: T1 Frek ≤ 10.000 (inti lirik) · T2 ≤ 50.000 · T3 sisanya.
 
 **Aturan**: antrian = kerja kecil (maks 50/bahasa per batch + uji), jangan
 dinaikkan massal; kenaikan bank hanya lewat ambang terukur / konfirmasi penutur.

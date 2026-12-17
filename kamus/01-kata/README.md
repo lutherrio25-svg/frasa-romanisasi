@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| `| № | Kata | Frek |` — leksikon induk 14 bahasa, terurut per tier | 4.459.192 kata [dihitung dari disk] | induk leksikon · turunan 02–06 dan kunci 07 berakar di sini |
+| `\| № \| Kata \| Frek \|` — leksikon induk 14 bahasa, terurut per tier | 4.459.192 kata [dihitung dari disk] | induk leksikon · turunan 02–06 dan kunci 07 berakar di sini |
 
 **Sumber / bukti:** kamus resmi terbuka [kaikki · JMdict · NIKL · CEDICT · SEAlang · Viet74K · GNU Tetum · PyThaiNLP] — lihat `../laboratorium/sumber/README.md`
 

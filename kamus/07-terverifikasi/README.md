@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| `| № | Kata | Romanisasi | Arti | Frek |` — kunci jawaban, makna tunggal | 172.357 baris [dihitung dari disk] | bank terverifikasi · sumber tier TERVERIFIKASI di 03 |
+| `\| № \| Kata \| Romanisasi \| Arti \| Frek \|` — kunci jawaban, makna tunggal | 172.357 baris [dihitung dari disk] | bank terverifikasi · sumber tier TERVERIFIKASI di 03 |
 
 **Sumber / bukti:** `sumber-kata.md` · impor DK 2026-12-15 · gelombang J-2/O [jejak: `../03-arti-dan-bukti/jejak-kurasi.md`]
 
@@ -29,7 +29,7 @@
 
 ## Gelombang O 2026-12-17
 
-+172357 baris bersih dari pool sisa [padanan-kandidat-{english,russian,thai,tagalog,khmer,chinese,vietnamese}-*.jsonl · hasil/review-pengetahuan/*.txt [verdicts.json lo/ms/vi] · hasil/review-{japanese,russian}.json] yg belum ada di 07 [ja 303 · tl 14 · vi 7 · en 6 · th 6 · ru 3 · ms 2]. Kurasi manual: arti BENAR + makna tunggal · ragu SKIP [contoh salah: made->belatung] · meta/infleksi/proper obscure skip · nkey sudah ada = skip. Rom = `romanisasi_baris` · frek = inventaris 05. Builder idempoten: `laboratorium/bangun/bangun_kurasi_gelombang_o.py` [entri: `entri_gelombang_o.txt`].
++341 baris bersih dari pool sisa [padanan-kandidat-{english,russian,thai,tagalog,khmer,chinese,vietnamese}-*.jsonl · hasil/review-pengetahuan/*.txt [verdicts.json lo/ms/vi] · hasil/review-{japanese,russian}.json] yg belum ada di 07 [ja 303 · tl 14 · vi 7 · en 6 · th 6 · ru 3 · ms 2]. Kurasi manual: arti BENAR + makna tunggal · ragu SKIP [contoh salah: made->belatung] · meta/infleksi/proper obscure skip · nkey sudah ada = skip. Rom = `romanisasi_baris` · frek = inventaris 05. Builder idempoten: `laboratorium/bangun/bangun_kurasi_gelombang_o.py` [entri: `entri_gelombang_o.txt`].
 
 
 **Gerbang** — `python alat/uji_tahap7.py`

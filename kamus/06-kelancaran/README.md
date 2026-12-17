@@ -18,7 +18,7 @@ Pada alur mesin, lapisan ini dipakai di **TAHAP 6 [peringkat & pilih]**:
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
 | **P1 FREK MENANG** | 5/5 | antar kandidat sinonim, kata paling lazim yang dipilih ['anak' > 'bocah'] |
-| **P2 KUNCI GANDA** | 24/24 | pilihan statistik + arti bank = **terkunci**; beam tak boleh menggeser ke sinonim lain [diuji pada kaskade OFFLINE] |
+| **P2 KUNCI GANDA** | 27/27 | pilihan statistik + arti bank = **terkunci**; beam tak boleh menggeser ke sinonim lain [diuji pada kaskade OFFLINE] |
 | **P3 LM BACKOFF** | 5/5 | kalimat alami > kocokan — trigram→bigram→unigram bekerja |
 
 > Jalankan: `python alat/uji_tahap6.py`. Catatan jujur: **jalur daring**
@@ -42,9 +42,9 @@ semakin pintar mesin.
 
 - `terjemahan._rank_kand()` — memilih kandidat padanan paling lancar menurut
   **trigram [konteks 2 kata] > bigram** (adaptif: model tumbuh → membaik)
-- `terjemahan.skor_kelancaran(kata)` — log-prob dengan backoff
-  **trigram→bigram→unigram**
-- `terjemahan.skor_kelancaran(kata)` — skor log-prob kalimat (validasi)
+- `terjemahan.skor_kelancaran(kata)` — skor log-prob dengan backoff
+  **trigram→bigram→unigram**; dipakai utk peringkat kandidat maupun
+  validasi kalimat (daftar token)
 
 ## Validasi (2026-12-11)
 

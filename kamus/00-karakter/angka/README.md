@@ -49,7 +49,7 @@ Kelas mengikuti arbiter [`../batas-kelas-karakter.md`](../batas-kelas-karakter.m
 - **Verifikasi programatik sebelum menyebut kode titik**: parse `UnicodeData.txt` +
   `Scripts.txt` (bukan ingatan); yang belum dicek ditandai **perlu verifikasi**.
 - Untuk bahasa Latin (ms/tl/tet/vi/tr): angka = standar Arab (0-9) — dicatat sebagai
-  "standar" + pengecualian (mis. Vietn: pemisah `,` desimal / `.` ribuan).
+  "standar" + pengecualian (mis. Vietnam: pemisah `,` desimal / `.` ribuan).
 
 ## Sitasi utama
 - **Unicode UCD 18.0.0** — `Blocks.txt`, `UnicodeData.txt`, `Scripts.txt`

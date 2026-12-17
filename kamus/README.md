@@ -60,7 +60,7 @@ MASUKAN (teks sumber)
 | **3** | [`04-tata-bahasa/`](04-tata-bahasa/) **(POS)** | penandaan gol/penata urutan | POS **1.636.583** rekaman [tag Wiktionary + tagger offline] · tabel pronomina/negasi/partikel/angka per bahasa |
 | **3–4** | [`03-arti-dan-bukti/`](03-arti-dan-bukti/) | hierarki bukti lookup | padanan per bahasa + bukti [Swadesh № · kaikki · Tatoeba ID · kurasi] · `mesin/` **1.914.092** rekaman kandidat PERLU VERIFIKASI · jejak promosi terukur |
 | **4–5** | [`02-kalimat/`](02-kalimat/) | pola kalimat & contoh berbukti | **3.612 kalimat** [Tatoeba ber-ID + disusun] · 8 pola baku S-P-O-Pel-K · peta urutan bahasa dunia |
-| **5–6** | [`05/`](05-perluasan-frekuensi/) **(Frek)** | peringkat kandidat | tier T1 ≤10.000 · T2 ≤100.000 · T3 sisanya |
+| **5–6** | [`05/`](05-perluasan-frekuensi/) **(Frek)** | peringkat kandidat | tier T1 ≤10.000 · T2 ≤50.000 · T3 sisanya |
 | **6** | [`06-kelancaran/`](06-kelancaran/) | model bahasa target [pemilih akhir] | ngram-id: unigram 60.000 · bigram 167.905 · **trigram 692.156** [backoff penuh] |
 
 > Penomoran folder **sengaja stabil** [00–06 = urutan visi linguistik:

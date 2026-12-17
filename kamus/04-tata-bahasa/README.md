@@ -18,7 +18,7 @@ frasa/aturan `04` + `KOLOKASI_ID` = pengunci satuan makna saat perakitan
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
 | **P1 FRASA UTUH** | 5/5 | kolokasi tak boleh tercerai ['rumah sakit' ≠ 'kediaman sakit'] — 21 pasangan `KOLOKASI_ID` mengunci kata & menonaktifkan variasi sinonim |
-| **P2 POLA TARGET** | 4/4 | keluaran mengikuti pola bahasa target [ja S-O-V -> id S-P-O; id -> en S-V-O], bukan menyalin sumber |
+| **P2 POLA TARGET** | 3/4 | keluaran mengikuti pola bahasa target [ja S-O-V -> id S-P-O; id -> en S-V-O], bukan menyalin sumber — kasus `ko` '나는 사과를 먹는다' masih meleset [jujur dicatat 2026-12-17] |
 | **P3 NP UTUH** | 4/4 | demonstratif **pasca-nomina** ['buku ini', bukan 'ini buku'] + menempel sebagai bagian NP |
 
 > Jalankan: `python alat/uji_tahap5.py`. Pelajaran besar tahap ini: kolom
@@ -27,14 +27,14 @@ frasa/aturan `04` + `KOLOKASI_ID` = pengunci satuan makna saat perakitan
 > **arti bank > glosa 'to X'** ['book' = nomina bila artinya 'buku'].
 
 
-## Peran TAHAP 3 — POS & PERAN · gerbang `alat/uji_tahap3.py` ✅ (2026-12-13)
+## Peran TAHAP 3 — POS & PERAN · gerbang `alat/uji_tahap3.py` ✅ (2026-12-13, diulang 2026-12-17)
 
 Pada alur mesin, lapisan ini dipakai di **TAHAP 3 [penandaan peran]**:
 POS `04` + turunan ARTI = gol kata utk penandaan peran
 
 | Properti gerbang | Hasil | Yang dijaga |
 |---|---|---|
-| **P1 GOL** | 54/61 | verba/kata benda/ganti terdeteksi dari ARTI [basis perakitan peran] |
+| **P1 GOL** | 58/63 | verba/kata benda/ganti terdeteksi dari ARTI [basis perakitan peran] |
 | **P2 K-AKHIR** | 187/195 | hukum operator: frasa K [di/ke/dari] di akhir atau difronting — **K menyela di tengah = salah**; nilai per klausa |
 | **P3 PARTIKEL** | 120/120 | penanda struktural sumber [は/を/는/은/သည်/…] tak boleh bocor ke keluaran |
 
@@ -92,7 +92,7 @@ partikel = pembuang penanda · ragam = register.
 
 | Jenis | File | Keterangan |
 |---|---|---|
-| **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (20 file) | **1.636.583 rekaman** `{kata, pos, golongan, sumber}` [TAG Wiktionary + tagger offline · dihitung ulang dari disk 2026-12-15: russian 425.873 · chinese 379.683 · english 295.967 · japanese 248.111 · thai 105.351 · korean 45.129 · malay 43.174 · vietnamese 32.802 · tagalog 29.958 · indonesian 11.587 · khmer 8.727 · burmese 7.728 · lao 2.187 · tetum 306]
+| **POS mesin** | `mesin/pos-<bahasa>-N.jsonl` (20 file) | **1.636.583 rekaman** `{kata, pos, golongan, sumber}` [TAG Wiktionary + tagger offline · dihitung ulang dari disk 2026-12-15: russian 425.873 · chinese 379.683 · english 295.967 · japanese 248.111 · thai 105.351 · korean 45.129 · malay 43.174 · vietnamese 32.802 · tagalog 29.958 · indonesian 11.587 · khmer 8.727 · burmese 7.728 · lao 2.187 · tetum 306] |
 | **Label jenis** | `label-<bahasa>.json` (14 file) | **382.951 entri terlabel** [378.283 nama/toponim/merek + 4.668 kata_* · dihitung ulang dari disk] (2026-12-17): `nama`/`toponim`/`merek` = **jangan diterjemahkan** (cukup romanisasi) · `kata+<jenis>` = homograf dilindungi · tanpa label = kata umum |
 | **Catatan tata bahasa** | `<bahasa>.md` (14 file) | pola kalimat, partikel/konjungsi/adposisi, negasi, ragam per bahasa |
 | **Data Indonesia** | `normalisasi-indonesian.json` · `sinonim-indonesian.json` · `frasa-umum.json` | normalisasi lisan→baku · sinonim & register · frasa lazim id↔en |

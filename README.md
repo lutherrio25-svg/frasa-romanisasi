@@ -10,8 +10,6 @@
 
 **Catatan aturan:** maks **49.999 baris/file** · **07 ⊆ 01** [dan 02–06 turunan 01] · **angka = dihitung dari disk** [verifikasi programatik; ragu → `perlu verifikasi`].
 
-Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
-
 ## Struktur
 
 ```
@@ -20,10 +18,11 @@ mesin/                inti mesin: romanisasi.py · terjemahan.py · common.py
 runner/               11 runner bahasa (ja ko zh ru th vi tl km lo my tet)
 alat/                 alat ukur: uji_e2e.py · uji_terjemahan.py · bench_tool.py
 laboratorium/         skrip bangun data + korpus + model (ibm1/frasa/statistik) + sumber
-kamus/                data kamus 00-06 (sistem catatan; HANDOFF/MAPPING lokal)
+kamus/                data kamus 00-07 (sistem catatan; HANDOFF/MAPPING lokal)
 hasil/                output bench & laporan
 ```
 
+Repo ini punya **tiga peran** (semua offline, tanpa LLM di runtime):
 
 1. **`mesin/romanisasi.py` — MESIN ROMANISASI LOKAL (kamus utama).**
    Dipanggil `song-id/lirik.py` (path repo ini didahulukan di `sys.path`);
@@ -59,7 +58,7 @@ hasil/                output bench & laporan
 
 Uji asap lematisasi: `python mesin/lemmatizer.py` (15 kasus + 5 regresi).
 
-## Bahasa (11 runner — 8 berbank terjemahan + 4 romanisasi Asia Tenggara; ms = Latin pass-through tanpa runner)
+## Bahasa (11 runner · 12 bahasa — 8 bahasa berbank terjemahan [termasuk ms, tanpa runner] + 4 romanisasi Asia Tenggara)
 
 > Lingkup operator 2026-12-12: **semua bahasa Asia Tenggara masuk, kecuali
 > Jawa & Sunda** (km/lo/my/tet dikembalikan; fr/de/hi/tr dibuang permanen).
@@ -138,7 +137,7 @@ CC BY 4.0 GeoNames, dst. pada tabel di atas); atribusi wajib saat redistribusi.
 | `run_all.py` | jalankan bench semua/sebagian bahasa → `hasil/` |
 | `runner/ja.py … runner/tet.py` | seed lagu + catatan + field `pelajaran` per bahasa (11 runner) |
 | `uji_e2e.py` | **uji menyeluruh repo** (kompilasi · mesin · integritas bank · alat · kredensial) — satu perintah |
-| `kamus/` | bank kata + label + POS + dokumen lapisan 00–05 |
+| `kamus/` | bank kata + label + POS + dokumen lapisan 00–07 |
 | `laboratorium/` | alat kelola bank: `perawatan/perbarui_bank.py` (pipeline mutu ambang >80%), `bangun/regen_rom.py`, `bangun/isi_arti.py`, `uji/bench_kamus.py` |
 | `hasil/` | keluaran ukur (`ringkasan.json`, `<kode>.json`, `bench-kamus/`) — **tertimpa tiap run** |
 
@@ -230,7 +229,7 @@ Build sendiri: `pip wheel . -w dist --no-deps`.
 
 ## Lisensi
 
-**Apache License2.0** — lihat [`LICENSE`](LICENSE). ©2026 STAR Corps Bks.
+**Apache License 2.0** — lihat [`LICENSE`](LICENSE). ©2026 STAR Corps Bks.
 
 
 ## Pemakaian sebagai modul (API ala anyascii)
@@ -281,6 +280,15 @@ Repo tetap sumber kebenaran data di GitHub; modul di mana pun tinggal
 ---
 
 > Status terakhir: 2026-12-17 · gerbang tahap7+e2e hijau
+
+## Riwayat pembaruan dokumen 2026-12-17 [tahap 1-7]
+- **Tahap 1** — sinkronisasi angka README dengan disk (bank 172.357 · label 382.951 · POS 1.636.583 · inventaris 4.459.192).
+- **Tahap 2** — rapikan struktur & narasi 20 README, tautan silang antar file dibenarkan.
+- **Tahap 3** — verifikasi silang antar README: 5 inkonsisten klaim ditemukan & diperbaiki.
+- **Tahap 4** — dokumentasi kemampuan mesin & cara pakai di 20 README (fitur, sakelar env, perintah inti).
+- **Tahap 5** — daftar file README akurat vs disk [+234 entri · -0 entri].
+- **Tahap 6** — contoh & perintah README diuji nyata [7 contoh diperbaiki].
+- **Tahap 7** — verifikasi final: 41 perbaikan minor (tabel pecah, klaim gelombang O "+172357"→"+341", ambang T2 ≤50.000, hasil gerbang basi 4/4→3/4 & 24/24→27/27, kata terpotong), tautan 0 mati, `blocks_tmp.json` dibersihkan, matriks `uji_tahap1..7` + `uji_e2e` **GAGAL: 0**.
 
 ## Daftar file (sinkron disk 2026-12-17)
 
