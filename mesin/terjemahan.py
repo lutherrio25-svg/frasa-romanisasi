@@ -14,7 +14,7 @@ Kaskade keyakinan per token:
 
 Bench: python uji_terjemahan.py (49 pasangan Tatoeba ber-ID).
 """
-import io, os, re, json, unicodedata
+import io, os, re, json, html, unicodedata
 import urllib.request, urllib.parse
 
 # Basis data kamus: repo [dua tingkat naik dari file ini] — atau override env
@@ -139,7 +139,10 @@ KATA_BAKU = {
            "会": "bisa", "會": "bisa", "很": "sangat", "做": "melakukan",
            "没": "tidak", "沒": "tidak", "生活": "kehidupan", "世界": "dunia",
            "光": "cahaya", "歌": "lagu", "声音": "suara", "話": "kata",
-           "夜": "malam", "风": "angin", "風": "angin", "梦": "mimpi", "夢": "mimpi"},
+           "夜": "malam", "风": "angin", "風": "angin", "梦": "mimpi", "夢": "mimpi",
+           "了": "sudah", "着": "sedang", "过": "pernah",
+           "的": "yang", "在": "di", "这": "ini", "這": "ini",
+           "是": "adalah", "对": "betul", "對": "betul"},
     "ru": {"меня": "saya", "моя": "saya", "мой": "saya", "я": "saya",
            "его": "dia", "её": "dia", "их": "mereka", "наш": "kita",
            "есть": "adalah", "был": "pernah", "быть": "menjadi", "может": "bisa",
@@ -162,7 +165,8 @@ KATA_BAKU = {
            "စျေး": "pasar", "စာအုပ်": "buku", "ဝယ်": "membeli",
            "ဖတ်": "membaca", "သွား": "pergi", "စား": "makan",
            "မနေ့က": "kemarin", "မနက်ဖြန်": "besok", "ဒီနေ့": "hari ini"},
-    "ms": {"hidup": "kehidupan"},   # catatan: padanan identik (dunia->dunia dst) sengaja TIDAK dicatat (no-op)
+    "ms": {"hidup": "kehidupan", "terjemahkan": "terjemahkan",
+           "dikatakannya": "katanya", "tarikh": "tanggal"},   # catatan: padanan identik (dunia->dunia dst) sengaja TIDAK dicatat (no-op)
     "ko": {"무슨": "apa", "매년": "setiap tahun", "방금": "baru saja",
            "반드시": "pasti", "분명히": "jelas", "인도네시아": "Indonesia",
            "사랑": "cinta", "인생": "kehidupan", "세상": "dunia", "빛": "cahaya",
@@ -237,11 +241,27 @@ FRASA = {
            ("どうして",): "mengapa", ("なぜ",): "mengapa", ("いつ",): "kapan",
            ("だれ",): "siapa", ("誰",): "siapa", ("どう",): "bagaimana"},
     "ru": {("меня", "зовут"): "nama saya", ("не",): "tidak", ("нет",): "tidak"},
-    "zh": {("哪里",): "di mana", ("哪儿",): "di mana", ("什么",): "apa",
+    "zh": {("了",): "sudah", ("的",): "yang", ("着",): "sedang",
+           ("过",): "pernah", ("在",): "di",
+           ("哪里",): "di mana", ("哪儿",): "di mana", ("什么",): "apa",
            ("为什么",): "mengapa", ("怎么",): "bagaimana", ("什么时候",): "kapan",
            ("谁",): "siapa", ("多少",): "berapa", ("不是",): "bukan",
            ("这里",): "di sini", ("那里",): "di sana"},
-    "ko": {("어디",): "di mana", ("무엇",): "apa", ("뭐",): "apa",
+    "ko": {("배", "가", "부르", "어요"): "kenyang",
+           ("배", "가", "불러", "요"): "kenyang",
+           ("배", "가", "부릅", "니다"): "kenyang",
+           ("배", "가", "불러"): "kenyang",
+           ("저는", "잘못", "하", "어요"): "saya tidak bisa",
+           ("나는", "잘못", "하", "어요"): "saya tidak bisa",
+           ("나", "잘못", "하", "어요"): "saya tidak bisa",
+           ("저", "잘못", "하", "어요"): "saya tidak bisa",
+           ("그는", "잘못", "하", "어요"): "dia tidak bisa",
+           ("저는", "잘", "못", "해요"): "saya tidak bisa",
+           ("잘못", "하", "어요"): "tidak bisa",
+           ("잘", "못", "하", "어요"): "tidak bisa",
+           ("잘", "못해요"): "tidak bisa", ("잘못", "해요"): "tidak bisa",
+           ("잘못", "하", "다"): "tidak bisa",
+           ("어디",): "di mana", ("무엇",): "apa", ("뭐",): "apa",
            ("왜",): "mengapa", ("어떻게",): "bagaimana", ("언제",): "kapan",
            ("누구",): "siapa", ("아니다",): "bukan", ("여기",): "di sini",
            ("거기",): "di sana"},
@@ -1327,9 +1347,16 @@ def _tag(kode, tokens):
 
 
 def _bersih_kandidat(c):
-    s = re.sub(r"\s*\([^)]*\)", "", str(c).split(",")[0]).strip()
+    s = html.unescape(str(c))
+    s = re.sub(r"[\x00-\x1f]", " ", s)
+    s = re.sub(r"\s*\([^)]*\)", "", s.split(",")[0]).strip()
     # [audit-3.4] tolak kandidat berisi glosa sampah kamus-luar
     if re.search(r"&#|&|\.\.|[#@$~^*=<>{}\[\]\\|]", s):
+        return ""
+    # [audit-4.2] tolak glosa sampah: entitas numerik, elipsis, prefiks '- ',
+    # glosa Inggris 'to ...', tanda tanya/seru/kutip [blokir '&#13;',
+    # '- itu benar!', 'to translate']
+    if re.search(r"&#\d+;|\.\.\.|^-\s|\bto\s+[a-z]{3,}\b|[?!\"']", s):
         return ""
     return s
 
@@ -1339,6 +1366,10 @@ def _pilih(kode, k, g):
     > kandidat POS-cocok > kandidat-1. Tagger POS bisa salah; jangan tinggalkan
     arti sah hanya karena satu tebakan POS bertentangan bila bukti gloss
     mendukung arti (kasus เด็ก: arti 'anak' nyaris diganti 'muda')."""
+    # [audit-4.2] homograf ko 살/살다 [tinggal vs daging]: POS verba ->
+    # 'tinggal'; diputuskan SEBELUM hierarki bukti memilih arti bank.
+    if kode == "ko" and g == "kata kerja" and str(k).startswith("\uc0b4"):
+        return "tinggal"
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     arti = bank.get(k, ("", ""))[1]
     arti = "" if arti == "\u2014" else _bersih_kandidat(arti)
@@ -1403,6 +1434,46 @@ def _akar_imbuhan(kode, k):
     # akar terpanjang dulu: 'memakan' -> 'makan' (5) menang atas 'akan' (4)
     return sorted((d for d in dict.fromkeys(dasar) if d != k and len(d) >= 2),
                   key=lambda d: -len(d))
+
+
+
+def _rapikan_tumpang_tindih(kata, titik=None):
+    """[audit-4.3] buang unit tumpang-tindih dgn frasa: ekor frasa == unit
+    kata tunggal [kolong meja + meja -> kolong meja], juga saat terpisah
+    sampai 2 posisi. Posisi titik dipetakan ulang [kandidat alternatif jangan
+    salah indeks -> IndexError di _nbest]."""
+    tanda = [False] * len(kata)
+    for idx, (g, w) in enumerate(kata):
+        w = (w or "").strip()
+        kata[idx] = (g, w)
+        if not w:
+            tanda[idx] = True
+    ekor = {}
+    for idx, (g, w) in enumerate(kata):
+        b = w.split()
+        if len(b) >= 2:
+            ekor.setdefault(b[-1], []).append(idx)
+    for idx, (g, w) in enumerate(kata):
+        b = w.split()
+        if len(b) == 1 and any(j2 != idx for j2 in ekor.get(b[0], ())):
+            tanda[idx] = True
+    for idx in range(1, len(kata)):
+        if tanda[idx] or tanda[idx - 1]:
+            continue
+        b, pb = kata[idx][1].split(), kata[idx - 1][1].split()
+        if len(pb) >= 2 and b == pb[-1:]:
+            tanda[idx] = True
+        elif len(b) >= 2 and len(pb) == 1 and b[-1] == pb[0]:
+            tanda[idx - 1] = True
+    out, peta = [], {}
+    for idx, (g, w) in enumerate(kata):
+        if tanda[idx]:
+            continue
+        peta[idx] = len(out)
+        out.append((g, w))
+    if titik is not None:
+        titik[:] = [(peta[pos], o) for pos, o in titik if pos in peta]
+    return out
 
 
 def _demo_swap(kata):
@@ -1487,6 +1558,29 @@ def _artiku(kode, w):
 
 
 def _chunk_reorder(slots, target, toks=None, gols=None, imperatif=False):
+    # [audit-4.2] unit multi-kata [frasa belajar/FRASA] utuh: ganti sementara
+    # dgn token penanda satu kata supaya _chunk_reorder_asli tak memotongnya
+    # jadi kata pertama; nilai asli dipulihkan sesudah reorder.
+    simpan = {}
+    slots2 = []
+    for x in slots:
+        x = list(x)
+        w = str(x[1])
+        if len(w.split()) > 1:
+            kk = "qfrasaunitq%d" % len(simpan)
+            simpan[kk] = x[1]
+            x[1] = kk
+        slots2.append(x)
+    out = _chunk_reorder_asli(slots2, target, toks, gols, imperatif=imperatif)
+    out2 = []
+    for y in out:
+        y = list(y)
+        y[1] = simpan.get(str(y[1]), y[1])
+        out2.append(y)
+    return out2
+
+
+def _chunk_reorder_asli(slots, target, toks=None, gols=None, imperatif=False):
     """RULE-BASED CHUNK REORDERING utk sumber ja/ko/my -> slot id baku.
     slots = catatan [gol, kata, i_tok_awal, i_tok_akhir] (jejak tokenisasi);
     target = kode bahasa chunk (ja/ko/my). Keluaran = [gol, kata] siap
@@ -2506,33 +2600,6 @@ def _alias_kelas_tutup():
                 d |= {x for x in tambah if x}
 
 
-def _rapikan_tumpang_tindih(slots):
-    """Buang padanan yang TUMPANG TINDIH/TERULANG di output [bug repetisi th
-    2026-12-16: 'อยู่'->'di' + 'ตรงไหน'->'di mana?' menghasilkan 'di di mana?';
-    'ด้วยเหตุนี้' & 'จึง' sama2 ->'oleh karena itu,']. Aturan:
-      (i) slot kata tunggal yang jadi KATA AWAL padanan multi-kata berikutnya
-          = redundan [di + di mana? -> di mana?] — buang yang tunggal;
-      (ii) padanan multi-kata identik yang sudah muncul = satu kali saja.
-    Reduplikasi kata tunggal ['hati hati', 'gadis gadis'] TIDAK disentuh."""
-    def _awal(s):
-        w = (s or "").strip().split()
-        return w[0].lower().strip(".,!?;:()\"'") if w else ""
-    keluar = []
-    for s in slots:
-        teks = (s[1] or "").strip()
-        if not teks:
-            continue
-        if keluar:
-            p = keluar[-1][1].strip()
-            pp = p.lower().strip(".,!?;:()\"'")
-            if " " in teks and " " not in p and pp and _awal(teks) == pp:
-                keluar.pop()          # (i) 'di' + 'di mana?' -> 'di mana?'
-        if " " in teks and any(o[1].strip().lower() == teks.lower()
-                               for o in keluar):
-            continue                  # (ii) frasa identik berulang -> satu
-        keluar.append(s)
-    return keluar
-
 
 def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
     if target not in ("id", "en") and kode != target:
@@ -2546,6 +2613,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
     _alias_kelas_tutup()
     _id_data()
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
+    teks = html.unescape(teks or "").replace("\r", " ")  # [audit-4.4] pintu masuk
     keluar = []
     for baris in teks.splitlines():
         # [audit-2A] PISAHKAN tanda baca akhir kalimat [.,!?。！？] sebelum
@@ -2654,10 +2722,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                         kata.append(("lain", "si"))   # penanda nama orang
                     i += 1
                     continue
-                if lw == "ng":
-                    if kata and kata[-1][0] in ("kata benda", "kata ganti",
-                                                "lain", "kata sifat"):
-                        kata.append(("kata depan", "dari"))   # antar-nomina
+                if lw in ("ng", "nang", "mga"):
+                    # [audit-4.3] ng/nang/mga -> dibuang; frasa sudah bawa
+                    # preposisinya sendiri ['ilalim ng mesa' -> 'kolong meja']
                     i += 1
                     continue
                 if lw == "sa":
@@ -2991,6 +3058,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 kata.append((g or "lain", _pilih_an))
             _KONTEKS.append(_pilih_an)   # [BUG1] akumulasi konteks utk trigram
             i += 1
+        kata = _rapikan_tumpang_tindih(kata, titik)   # [audit-4.3] frasa+token
         _chunk = kode in ("ja", "ko", "my") and target == "id"
         if _chunk:                     # chunk reorder ja/ko/my [blueprint]
             _akhir_jejak = jejak + [(len(toks), len(kata))]
@@ -3052,7 +3120,7 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             kata = max(kandidat_kal, key=_skor_seq)
         else:
             kata = _reorder(kode, kata, target)
-        kata = _rapikan_tumpang_tindih(kata)   # anti-repetisi: padanan tumpang tindih/berulang
+        kata = _rapikan_tumpang_tindih(kata, titik)   # anti-repetisi: padanan tumpang tindih/berulang
         baris_keluar = " ".join(x[1] for x in kata if x[1])
         if target == "en":
             baris_keluar = _poles_en(baris_keluar)

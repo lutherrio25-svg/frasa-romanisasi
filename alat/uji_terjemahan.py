@@ -29,6 +29,8 @@ def bigram(s):
 baris = io.open(F, encoding="utf-8").read().splitlines()
 kode = None
 uji = []
+seen = set()   # [audit-4.1] dedupe (kode, sumber): korpus ms berisi 10
+               # kalimat diulang 10x [100/109 baris] -> rerata jangan dikunci
 for ln in baris:
     m = re.match(r"^## \d+\. (\w+)", ln)
     if not m:
@@ -41,6 +43,10 @@ for ln in baris:
         continue
     sel = [c.strip() for c in ln.strip().strip("|").split("|")]
     if len(sel) >= 5 and sel[0].isdigit():
+        kunci_uji = (kode, sel[1])
+        if kunci_uji in seen:
+            continue
+        seen.add(kunci_uji)
         uji.append((kode, sel[1], sel[3]))
 print("pasangan (ind) terbaca: %d" % len(uji), flush=True)
 
