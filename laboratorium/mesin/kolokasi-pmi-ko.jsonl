@@ -130,3 +130,4 @@
 {"kata": "화관에", "pilihan": ["bioskop", "ayo"], "skor": [5.63, 5.15]}
 {"kata": "화요일", "pilihan": ["senin", "selasa", "sabtu", "rabu"], "skor": [6.32, 6.1, 5.81, 5.81]}
 {"kata": "확실", "pilihan": ["yakin"], "skor": [5.23]}
+{"kata": "나", "tetangga": "뭐", "pilihan": ["aku"], "skor": [9.5]}

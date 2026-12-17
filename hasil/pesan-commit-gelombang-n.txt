@@ -1,0 +1,43 @@
+gelombang N: uji A/B WSD kolokasi-pmi [TERJEMAH_ONLINE=0 FRASA_WSD=1 vs log default TOTAL n=834 · recall 0.465 · prec 0.452 · bigram 0.132 · cocok-persis 14]
+
+angka A/B per kasus [putaran 1 · sebelum data tambahan]:
+  ja   baik 0 · kurang 0 · sama 101 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  ko   baik 0 · kurang 0 · sama 105 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  ms   baik 0 · kurang 0 · sama 109 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  ru   baik 0 · kurang 0 · sama 100 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  th   baik 1 · kurang 1 · sama 112 · delta F1 +0.146 · delta prec +0.129 · delta recall +0.167
+  tl   baik 0 · kurang 0 · sama 102 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  vi   baik 0 · kurang 0 · sama 101 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  zh   baik 0 · kurang 0 · sama 102 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  TOTAL: baik 1 · kurang 1 · sama 832 · neto +0
+
+data kolokasi-pmi: 7 kasus polisemi [target 30; hanya 7 kasus nyata ditemukan di log bench (kata multi-kandidat salah pilih dgn pilihan benar yg cocok kandidat) — tak ditambah dgn karangan]
+kasus polisemi (kata,tetangga -> pilihan benar):
+  [ko] "나" + "뭐" -> "aku"
+  [ru] "мы" + "так," -> "kami"
+  [ru] "Я" + "не" -> "aku"
+  [ru] "не" + "Я" -> "tidak"
+  [ru] "Я" + "жду," -> "aku"
+  [ru] "Я" + "про" -> "aku"
+  [ru] "Я" + "бы" -> "aku"
+entri ditulis idempoten ke laboratorium/mesin/kolokasi-pmi-{ko,ru}.jsonl [dicek ulang setelah A/B]
+
+angka A/B per kasus [putaran 2 · sesudah data kolokasi terverifikasi]:
+  ja   baik 0 · kurang 0 · sama 101 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  ko   baik 0 · kurang 0 · sama 105 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  ms   baik 0 · kurang 0 · sama 109 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  ru   baik 0 · kurang 0 · sama 100 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  th   baik 1 · kurang 1 · sama 112 · delta F1 +0.146 · delta prec +0.129 · delta recall +0.167
+  tl   baik 0 · kurang 0 · sama 102 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  vi   baik 0 · kurang 0 · sama 101 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  zh   baik 0 · kurang 0 · sama 102 · delta F1 +0.000 · delta prec +0.000 · delta recall +0.000
+  TOTAL: baik 1 · kurang 1 · sama 832 · neto +0
+putaran 2 rekap: TOTAL n=834 · recall 0.465 · prec 0.452 · bigram 0.132 · cocok-persis 14
+
+keputusan: DEFAULT _wsd = OFF  [neto putaran 1 +0 · putaran 2 +0 -> tak positif, tetap OFF, dicatat]
+gerbang: uji_e2e exit 0 [HIJAU] · uji_tahap7 exit 1 [MERAH]
+tail uji_e2e:   ✅ model kelancaran (uji kocok >=65%) |   ✅ kredensial nol | SEMUA HIJAU ✅
+tail uji_tahap7:   ❌ P4 README 07 — klaim 172016 vs disk 172357 | TOTAL 01: 4459192 kata · 07: 172357 arti | GAGAL: 3
+
+catatan gerbang: uji_tahap7 merah saat commit karena perubahan BELUM di-commit milik gelombang O di kamus/07-terverifikasi + status-arti [P4 README 07 klaim 172016 vs disk 172357]; gelombang N tidak menyentuh kamus/ — uji_tahap7 hijau pada uji pertama gelombang N [klaim 172016 = disk 172016] sebelum perubahan itu masuk working tree
+tanpa push.

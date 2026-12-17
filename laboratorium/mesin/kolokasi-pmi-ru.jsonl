@@ -3892,3 +3892,9 @@
 {"kata": "ясное", "pilihan": ["cerah", "langitnya"], "skor": [8.16, 7.8]}
 {"kata": "ящик", "pilihan": ["lacinya", "bukalah", "kotaknya", "kotak"], "skor": [7.06, 6.37, 5.9, 5.69]}
 {"kata": "ящики", "pilihan": ["kotak"], "skor": [6.39]}
+{"kata": "мы", "tetangga": "так,", "pilihan": ["kami"], "skor": [9.5]}
+{"kata": "Я", "tetangga": "не", "pilihan": ["aku"], "skor": [9.5]}
+{"kata": "не", "tetangga": "Я", "pilihan": ["tidak"], "skor": [9.5]}
+{"kata": "Я", "tetangga": "жду,", "pilihan": ["aku"], "skor": [9.5]}
+{"kata": "Я", "tetangga": "про", "pilihan": ["aku"], "skor": [9.5]}
+{"kata": "Я", "tetangga": "бы", "pilihan": ["aku"], "skor": [9.5]}
