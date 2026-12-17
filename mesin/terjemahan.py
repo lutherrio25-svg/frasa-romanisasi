@@ -114,7 +114,25 @@ KATA_BAKU = {
            "拭う": "mengelap", "必ず": "pasti", "掛け違える": "salah pasang"},
     "th": {"หัวใจ": "hati", "ความรัก": "cinta", "น้ำตา": "air mata",
            "ชีวิต": "kehidupan", "โลก": "dunia", "แสง": "cahaya", "เพลง": "lagu",
-           "เสียง": "suara", "คำ": "kata", "คืน": "malam", "เช้า": "pagi", "ลม": "angin"},
+           "เสียง": "suara", "คำ": "kata", "คืน": "malam", "เช้า": "pagi", "ลม": "angin",
+                  # [audit-2C] inti fungsional: kunci arti pendek wajar utk menangkis
+                  # arti kotor kamus-luar ['kh payudara' dll]; kurasi menang atas bank
+                  "คน": "orang", "ที่": "yang", "ว่า": "bahwa", "ให้": "beri", "มาก": "sangat",
+                  "ดี": "baik", "จะ": "akan", "แล้ว": "sudah", "ผม": "saya", "ดิฉัน": "saya",
+                  "ฉัน": "saya", "คุณ": "kamu", "เขา": "dia", "เรา": "kita", "พวกเขา": "mereka",
+                  "นี้": "ini", "นั้น": "itu", "อะไร": "apa", "ใคร": "siapa", "ที่ไหน": "di mana",
+                  "เมื่อไหร่": "kapan", "ทำไม": "mengapa", "อย่างไร": "bagaimana", "เท่าไหร่": "berapa",
+                  "ไม่": "tidak", "ไม่ใช่": "bukan", "อยู่": "ada", "มี": "punya", "กับ": "dengan",
+                  "ของ": "punya", "ใน": "dalam", "บน": "atas", "แต่": "tapi", "และ": "dan",
+                  "หรือ": "atau", "เพราะ": "karena", "ถ้า": "jika", "เมื่อ": "ketika", "จน": "sampai",
+                  "ใหญ่": "besar", "เล็ก": "kecil", "ใหม่": "baru", "เก่า": "lama", "ร้อน": "panas",
+                  "เย็น": "dingin", "กิน": "makan", "ดื่ม": "minum", "นอน": "tidur", "ไป": "pergi",
+                  "มา": "datang", "ทำ": "buat", "พูด": "bicara", "อ่าน": "baca", "เขียน": "tulis",
+                  "ดู": "lihat", "ฟัง": "dengar", "รู้": "tahu", "อยาก": "ingin", "ชอบ": "suka",
+                  "รัก": "cinta", "วัน": "hari", "เดือน": "bulan", "ปี": "tahun", "ตอนนี้": "sekarang",
+                  "เมื่อวาน": "kemarin", "พรุ่งนี้": "besok", "น้ำ": "air", "ข้าว": "nasi",
+                  "บ้าน": "rumah", "ชื่อ": "nama", "เงิน": "uang", "หนึ่ง": "satu", "สอง": "dua",
+                  "สาม": "tiga"},
     "zh": {"愛": "cinta", "爱": "cinta", "喜欢": "suka", "喜歡": "suka",
            "会": "bisa", "會": "bisa", "很": "sangat", "做": "melakukan",
            "没": "tidak", "沒": "tidak", "生活": "kehidupan", "世界": "dunia",
@@ -1893,8 +1911,16 @@ def _reorder(kode, kata, target="id", apakah_tanya=False):
                 keluar.extend(blok)
     kata = keluar
     # 4) fronting kata tanya — Indonesia mendahulukan kata tanya
+    # [audit-2B] JANGAN tarik kata tanya dari anak klausa setelah konjungsi
+    # bawahan [bahwa/karena/ketika/kalau/jika/yang ...]: 'saya tidak tahu dia
+    # di mana' harus tetap, bukan jadi 'di mana saya bahwa dia tidak tahu'.
+    _KONJ_BAWAH = {"bahwa", "karena", "ketika", "kalau", "jika", "yang",
+                   "walaupun", "meskipun", "supaya", "agar", "setelah",
+                   "sebelum", "sementara", "sejak", "daripada"}
     for j, x in enumerate(kata):
         if x[1].lower() in tanya and j > 0:
+            if any((y[1] or "").lower() in _KONJ_BAWAH for y in kata[:j]):
+                continue                   # kata tanya anak klausa: jangan
             kata.insert(0, kata.pop(j))
             break
     return (_rapikan_th(kata, apakah_tanya=apakah_tanya) if target == "th" else
@@ -2515,6 +2541,20 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
     bank, label, kandidat, pilihan, pos, pos_id = muat(kode)
     keluar = []
     for baris in teks.splitlines():
+        # [audit-2A] PISAHKAN tanda baca akhir kalimat [.,!?。！？] sebelum
+        # diterjemahkan — token tanda baca jadi kata kotor ['saya . orang
+        # ibrani', '! diam dulu']; disimpan utk ditempel kembali di akhir
+        # sekaligus menentukan apakah_tanya. CJK dinormalkan ke .!? utk id/en.
+        _tanda_akhir = ""
+        _bl = (baris or "").rstrip()
+        while _bl and _bl[-1] in ".,!?。！？":
+            _tanda_akhir = _bl[-1] + _tanda_akhir
+            _bl = _bl[:-1].rstrip()
+        baris = _bl
+        if target in ("id", "en"):
+            _tanda_akhir = (_tanda_akhir.replace("。", ".")
+                            .replace("！", "!").replace("？", "?"))
+        apakah_tanya = "?" in _tanda_akhir
         kana2 = [None]
         ko = _ko_baca(baris) if kode == "ko" else None
         ja = _ja_baca(baris) if kode == "ja" else None
@@ -2927,7 +2967,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
 
         def _susun(sek):
             if not _chunk:
-                return _reorder(kode, [list(x) for x in sek], target)
+                return _reorder(kode, [list(x) for x in sek], target,
+                                apakah_tanya=apakah_tanya)
             _al = [[g, w] + list(_peta[j] if j < len(_peta) and _peta[j] else (0, 0))
                    for j, (g, w) in enumerate(sek)]
             _hasil = _chunk_reorder(_al, kode, toks, gols)
@@ -2940,7 +2981,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 for _x in _hasil:
                     if _x[0] == "kata sambung":
                         if _cur:
-                            _kel += _reorder("id", [list(y) for y in _cur], target)
+                            _kel += _reorder("id", [list(y) for y in _cur], target,
+                                             apakah_tanya=apakah_tanya)
                             _cur = []
                         _kel.append(list(_x))
                     else:
@@ -2948,7 +2990,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 if _cur:
                     _kel += _reorder("id", [list(y) for y in _cur], target)
                 return _kel
-            return _reorder("id", [list(x) for x in _hasil], target)
+            return _reorder("id", [list(x) for x in _hasil], target,
+                            apakah_tanya=apakah_tanya)
 
         if target == "id":
             kandidat_kal = []
@@ -2977,6 +3020,9 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
         baris_keluar = " ".join(x[1] for x in kata if x[1])
         if target == "en":
             baris_keluar = _poles_en(baris_keluar)
+        if _tanda_akhir and baris_keluar and \
+                baris_keluar[-1] not in ".,!?。！？":
+            baris_keluar += _tanda_akhir    # [audit-2A] tempel kembali
         keluar.append(baris_keluar)
     return "\n".join(x for x in keluar if x)
 
