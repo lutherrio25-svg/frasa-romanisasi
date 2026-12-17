@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| turunan kandidat & padanan [jsonl, dibangun skrip — jangan diedit tangan] | 166 file · 7.445.579 baris | kandidat PERLU VERIFIKASI · konsolidasi & dedupe otomatis |
+| turunan kandidat & padanan [jsonl, dibangun skrip — jangan diedit tangan] | 166 file · 7.445.807 baris | kandidat PERLU VERIFIKASI · konsolidasi & dedupe otomatis |
 
 **Sumber / bukti:** kaikki v2 · OMW/WordNet · CEDICT · resolver daring [tabel prefix di bawah]
 
@@ -14,7 +14,7 @@ Dibangun oleh skrip `laboratorium/panen/` + `bangun/` — **jangan diedit tangan
 Konsolidasi otomatis: `perawatan/rapikan_mesin_03.py` [cap 49.999 baris/file,
 aturan operator; dedupe baris persis].
 
-Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.579 baris** —
+Isi disk (dihitung 2026-12-17): **166 file jsonl · 7.445.807 baris** —
 `padanan-kandidat-*` 73 file · 1.808.591 baris · `omw-*` 530.088 baris.
 
 ## Keluarga file [prefix = cara pembaca memindai — jangan ganti nama]

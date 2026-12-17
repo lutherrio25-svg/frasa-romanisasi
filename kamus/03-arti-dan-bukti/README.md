@@ -4,7 +4,7 @@
 
 | Isi | Jumlah | Status |
 |---|---|---|
-| padanan arti per bahasa + jejak bukti + kandidat `mesin/` | padanan 14 bahasa + `mesin/` 166 file · 7.445.579 baris kandidat | hierarki bukti aktif · ambang promosi >80% |
+| padanan arti per bahasa + jejak bukti + kandidat `mesin/` | padanan 14 bahasa + `mesin/` 166 file · 7.445.807 baris kandidat | hierarki bukti aktif · ambang promosi >80% |
 
 **Sumber / bukti:** Swadesh/kaikki · Tatoeba ber-ID · KBBI · `sumber-arti.md` · `jejak-kurasi.md`
 
@@ -46,7 +46,7 @@ sisi Indonesia · penutur menang atas isi saat verifikasi.
 | `sumber-arti.md` | fondasi: sumber padanan + koreksi KBBI + batas jujur |
 | `verifikasi-thai/malay/japanese/tagalog/vietnamese.md` | **daftar verifikasi penutur** — isi kolom ✍, setiap konfirmasi = satu baris naik ke bank |
 
-## `mesin/` (166 file jsonl · 7.445.579 baris) — kandidat PERLU VERIFIKASI
+## `mesin/` (166 file jsonl · 7.445.807 baris) — kandidat PERLU VERIFIKASI
 
 `padanan-kandidat-*` (kaikki v2, 1.808.591 baris dlm 73 file + omw 530.088 baris, recall 83,5%) + daftar
 kandidat per bahasa. Kandidat **bukan padanan resmi** — hanya boleh naik ke

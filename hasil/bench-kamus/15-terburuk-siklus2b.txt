@@ -1,0 +1,71 @@
+total pasangan: 834
+--- th rec=0.00 prec=0.00
+  sumber : เงียบหน่อย!
+  mesin  : diam !
+  manusia: Jangan ribut!
+--- th rec=0.00 prec=0.00
+  sumber : เจอกันนะ
+  mesin  : bertemu
+  manusia: Sampai jumpa lagi.
+--- ja rec=0.00 prec=0.00
+  sumber : なにその顔？
+  mesin  : apa muka itu
+  manusia: Kenapa mukamu gitu?
+--- ja rec=0.00 prec=0.00
+  sumber : 古い。
+  mesin  : lama
+  manusia: Tua.
+--- ja rec=0.00 prec=0.00
+  sumber : これが私の人生です。
+  mesin  : ini saya kehidupan saya
+  manusia: Itu adalah kehidupanku.
+--- ja rec=0.00 prec=0.00
+  sumber : 正しい？
+  mesin  : benar
+  manusia: Sudah betul?
+--- ja rec=0.00 prec=0.00
+  sumber : バゲットです。
+  mesin  : roti baguette saya
+  manusia: Aku sebuah baget.
+--- ja rec=0.00 prec=0.00
+  sumber : いい子ね！
+  mesin  : baik
+  manusia: Anak pintar!
+--- zh rec=0.00 prec=0.00
+  sumber : 你好？
+  mesin  : hai ?
+  manusia: Halo?
+--- zh rec=0.00 prec=0.00
+  sumber : 你記住！
+  mesin  : kamu ingatlah !
+  manusia: Ingat!
+--- zh rec=0.00 prec=0.00
+  sumber : 放肆！
+  mesin  : kurang ajar !
+  manusia: Berani-beraninya!
+--- zh rec=0.00 prec=0.00
+  sumber : 见鬼了。
+  mesin  : - oh, sial! &#13; .
+  manusia: Itu aneh.
+--- zh rec=0.00 prec=0.00
+  sumber : 你那是什么表情？
+  mesin  : apa kamu kursus expression ?
+  manusia: Kenapa mukamu gitu?
+--- zh rec=0.00 prec=0.00
+  sumber : 厉害。
+  mesin  : hebat .
+  manusia: Mengagumkan.
+--- zh rec=0.00 prec=0.00
+  sumber : 对了吗？
+  mesin  : benar &#13; tidak? ?
+  manusia: Sudah betul?
+
+REKAP TOTAL:
+  ja n=101
+  ko n=105
+  ms n=109
+  ru n=100
+  th n=114
+  tl n=102
+  vi n=101
+  zh n=102

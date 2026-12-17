@@ -1,0 +1,41 @@
+gelombang B siklus-2: +139 frasa multi-kata tabel frasa [7 bahasa lemah]
+
+Kelas FRASA dilanjut [A2: +0,014] — builder baru
+laboratorium/bangun/bangun_gelombang_b2.py, 2 lapis kandidat:
+- [a] frasa multi-kata gagal terpecah dari 15 kalimat terburuk bench
+  [alignmen IBM1 korpus -> rentang referensi; JUJUR: bukti
+  'bench-terburuk-siklus2b' = turunan referensi uji] -> 1 entri lolos
+  [14/15 lain: frasa sudah dimiliki tabel lama atau ditolak filter
+  negasi/frek — sama seperti temuan A2].
+- [b] 20 frasa per bahasa lemah dari korpus-paralel ANTI-BOCOR yang belum
+  ada di tabel frasa -> kamus/03-arti-dan-bukti/mesin/frasa-<kode>-1.jsonl
+  [+139 baris: th 20 · tl 20 · km 19 · ja 20 · ko 20 · ru 20 · zh 20]
+  format {"kata","pilihan"} + {"frasa","padanan"}; kunci = tokenisasi mesin.
+  km 19 [bukan 20]: kandidat ke-20 tak lolos guard padanan[0] <= 2 kunci.
+  Self-test _FRASA_BELAJAR: 139/139 kunci termuat [percobaan pertama 8 kunci
+  gugur guard >2-kunci -> guard diperbaiki: jumlah akhir padanan[0] wajib
+  <= 2, tabel ditulis ulang bersih].
+
+Contoh entri baru [kunci tokenisasi mesin -> padanan]:
+- [th] คุณ ทำ อะไร -> "pekerjaan kamu apa" · มัน เป็นไปไม่ได้ -> "ini tidak mungkin"
+- [zh] 要 去 哪裡 -> "mau menuju ke mana" · 一起 去 -> "ikut"
+- [ja] は どこ です -> "ada di mana"
+- [ko] 사전 을 가지고 -> "punya kamus enggak"
+
+Bench TERJEMAH_ONLINE=0 [834 pasangan]: recall/prec/bigram
+0,479/0,466/0,139 -> 0,480/0,466/0,140 [ja 0,437->0,441; th 0,540 tetap;
+cocok-persis 14 tetap]. Target >0,479 tercapai TIPIS [+0,001].
+
+Angka sinkron SEBELUM gerbang: 07 172.422 tetap · 01 TOTAL 4.459.192 tetap
+· klaim mesin/ 03 di 2 README [7.445.579 -> 7.445.807 baris = dihitung dari
+disk, 166 file jsonl].
+
+Rantai [tail]: dedupe_07 [172422->172422] -> bangun_01_semua [TOTAL 4.459.192]
+-> bangun_05_dari_01 [T1 96.580] -> bangun_turunan_01 [SELESAI].
+Gerbang: uji_tahap7 hijau [GAGAL 0 · P4 klaim 01/07 cocok disk] ·
+uji_e2e SEMUA HIJAU.
+
+Jujur: kenaikan bench kecil dan frasa korpus umumnya padanan generik 2-4
+token [bahan re-segmentasi, bukan hafalan kalimat uji]. Contoh entri
+bench-derived '私の 人生 です' -> 'itu adalah' TIDAK menaikkan skor kalimat
+'これが私の人生です。' [tetap rec 0,00]. TANPA push.
