@@ -1027,22 +1027,22 @@ def _kata_indonesia(teks):
 
 
 def _cari_unit(kode, toks, i):
-    """LOOKUP FRASA-UNIT [gelombang L]: gabungan 2-3 token BERURUTAN dicari
+    """LOOKUP FRASA-UNIT [gelombang L]: gabungan 2-4 token BERURUTAN dicari
     dulu SEBELUM jalur per kata — bentuk segmen ['\u0e42\u0e17\u0e23'+'\u0e2b\u0e32' -> '\u0e42\u0e17\u0e23\u0e2b\u0e32']
     maupun bentuk ber-spasi [kunci multi-kata kamus-luar / frasa belajar].
-    Sumber: bank 07 + kamus-luar + _FRASA_BELAJAR [urut itu]. Nilai = daftar
+    Sumber: bank 07 + _FRASA_BELAJAR + kamus-luar [urut itu, tuning 2026-12-17]. Nilai = daftar
     kandidat unik utk _rank_kand di pemanggil; None = jatuh ke lookup kata."""
     n = len(toks)
     bank = muat(kode)[0]
     kl = _kamus_luar(kode)
     bel = _FRASA_BELAJAR(kode)
-    for L in (3, 2):
+    for L in (4, 3, 2):
         if i + L > n:
             continue
         potong = toks[i:i + L]
         kunci2 = list(dict.fromkeys([_kunci(kode, "".join(potong)),
                                      " ".join(_kunci(kode, x) for x in potong)]))
-        for sumber in (0, 1, 2):       # bank 07 > kamus-luar > frasa belajar
+        for sumber in (0, 1, 2):       # bank 07 > frasa belajar > kamus-luar
             alts = []                          # (kandidat, dari_kamus_luar)
             for kk in kunci2:
                 if sumber == 0:
@@ -1053,11 +1053,11 @@ def _cari_unit(kode, toks, i):
                             if c and c != "\u2014":
                                 alts.append((c, False))
                 elif sumber == 1:
-                    for c in (kl.get(kk) or []):
-                        alts.append((_bersih_kandidat(c), True))
-                else:
                     for c in (bel.get(kk) or []):
                         alts.append((str(c), False))
+                else:
+                    for c in (kl.get(kk) or []):
+                        alts.append((_bersih_kandidat(c), True))
             unik = []
             for a, dari_kl in alts:
                 if not a or a in unik:
@@ -2462,8 +2462,17 @@ def _poles_en(kalimat: str) -> str:
 
 
 def _skor_seq(c):
+    """Skor sekuens kandidat [tuning dekoder 2026-12-17]:
+    - normalisasi len^0.85 [anti bias kalimat pendek]
+    - bonus kata +1.8/kata [cegah dekoder buang kata bantu demi rerata]
+    - bonus frasa +2.5/unit multi-kata [unit frasa utuh lebih unggul]"""
     w = [x[1] for x in c if x[1]]
-    return skor_kelancaran(w) / max(len(w), 1)
+    if not w:
+        return 0.0
+    kata = [k for x in w for k in str(x).split()]
+    n = max(len(kata), 1)
+    bonus = 1.8 * n + 2.5 * sum(1 for x in w if len(str(x).split()) > 1)
+    return skor_kelancaran(kata) / (n ** 0.85) + bonus
 
 
 def _nbest(kata, titik, beam=24, atas=5):
@@ -2529,8 +2538,11 @@ def _opsi_frasa(kode, toks, target="id"):
 def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
     """TAHAP-2 dekoder FRASA: beam segmentasi kalimat sumber ke unit frasa +
     pemilihan kombinasi padanan (tabel frasa 03 + belajar) dgn skor konteks LM
-    Indonesia, lalu reorder akhir. Kandidat dikembalikan SUDAH direorder;
-    pemilih akhir tetap max(_skor_seq) di pemanggil (baseline selalu ikut).
+    Indonesia, lalu reorder akhir. [tuning 2026-12-17] kandidat dikembalikan
+    sbg slot 4-kolom (gol, kata, i_tok_awal, i_tok_akhir) TANPA reorder;
+    pemanggil meneruskan ke _susun [_chunk_reorder utk ja/ko SEKALI, tanpa
+    double-reorder]. Pemilih akhir tetap max(_skor_seq) di pemanggil
+    (baseline selalu ikut).
     Beam lebar kecil [4] supaya offline & cepat; deterministik murni
     [tanpa iterasi set — lihat windows-script-authoring #5]."""
     if not toks or target != "id":
@@ -2545,7 +2557,7 @@ def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
     for idx, (i0, s0) in enumerate(jejak):
         i1 = jejak[idx + 1][0] if idx + 1 < len(jejak) else n
         s1 = jejak[idx + 1][1] if idx + 1 < len(jejak) else len(kata)
-        unit[i0] = (i1 - i0, [tuple(x) for x in kata[s0:s1]])
+        unit[i0] = (i1 - i0, [tuple(x[:2]) + (i0, i1) for x in kata[s0:s1]])
     kolam = {}                               # posisi token -> [(skor, slot)]
     kolam[0] = [(0.0, tuple())]
     for pos in range(n):
@@ -2557,7 +2569,7 @@ def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
             daftar = []
             for L, alts in mulai.get(pos, ()):
                 for alt in alts:
-                    daftar.append((L, [(_gol_frasa(alt), alt)]))
+                    daftar.append((L, [(_gol_frasa(alt), alt, pos, pos + L)]))
             if pos in unit:
                 pan, sl = unit[pos]
                 daftar.append((pan, list(sl)))
@@ -2566,14 +2578,13 @@ def _beam_frasa(kode, toks, kata, jejak, target="id", lebar=4, atas=5):
             # output Indonesia ['是', 'con']; kandidat baseline tetap tersedia
             for pan, sl in daftar:
                 slots2 = slots + tuple(tuple(x) for x in sl)
-                w = [x[1] for x in slots2 if x[1]]
-                maju.append((pos + pan, skor_kelancaran(w) / max(len(w), 1), slots2))
+                maju.append((pos + pan, _skor_seq(slots2), slots2))
         for tujuan, skor2, slots2 in maju:
             kolam.setdefault(tujuan, []).append((skor2, slots2))
     akhir = sorted(kolam.get(n, ()), key=lambda c: -c[0])[:atas]
     keluar = []
     for _, slots in akhir:
-        r = _reorder(kode, [list(x) for x in slots], target)
+        r = [list(x) for x in slots]   # slot 4-kolom (gol, kata, tok_awal, tok_akhir)
         if r not in keluar:
             keluar.append(r)
     return keluar
@@ -3070,10 +3081,15 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
 
         def _susun(sek):
             if not _chunk:
-                return _reorder(kode, [list(x) for x in sek], target,
+                return _reorder(kode, [list(x[:2]) for x in sek], target,
                                 apakah_tanya=apakah_tanya)
-            _al = [[g, w] + list(_peta[j] if j < len(_peta) and _peta[j] else (0, 0))
-                   for j, (g, w) in enumerate(sek)]
+            if sek and len(list(sek[0])) >= 4:
+                # slot beam 4-kolom bawa rentang token sendiri -> _chunk_reorder
+                # tepat sasaran [jangan pakai _peta baseline: indeksnya beda]
+                _al = [[g, w, i0, i1] for g, w, i0, i1 in (list(x) for x in sek)]
+            else:
+                _al = [[g, w] + list(_peta[j] if j < len(_peta) and _peta[j] else (0, 0))
+                       for j, (g, w) in enumerate(sek)]
             _hasil = _chunk_reorder(_al, kode, toks, gols,
                                     imperatif=(_tanda_akhir.endswith(("!", "?"))))
             _hasil = _urut_aux(_hasil)   # [BUG4] negasi/auxiliar didepan predikat
@@ -3113,10 +3129,14 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
             # TAHAP-2 dekoder FRASA: beam segmentasi sumber -> unit frasa +
             # kombinasi padanan (skor LM Indonesia) + reorder akhir — kandidat
             # beam bersaing dgn baseline di skor yang sama [_skor_seq]
-            if not _chunk:      # beam mentah kalah struktur dgn chunk reorder
+            # [tuning 2026-12-17] beam ja/ko DIAKTIFKAN: slot beam 4-kolom
+            # dilewatkan ke _susun -> _chunk_reorder SEKALI [tanpa double-
+            # reorder]; my tetap non-beam [beam mentah kalah struktur].
+            if not (_chunk and kode == "my"):
                 for kand_frasa in _beam_frasa(kode, toks, kata, jejak, target):
-                    if kand_frasa not in kandidat_kal:
-                        kandidat_kal.append(kand_frasa)
+                    _kf = _susun(kand_frasa)
+                    if _kf not in kandidat_kal:
+                        kandidat_kal.append(_kf)
             kata = max(kandidat_kal, key=_skor_seq)
         else:
             kata = _reorder(kode, kata, target)

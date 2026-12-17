@@ -2,8 +2,12 @@
 """Bench mesin terjemahan TANPA LLM vs terjemahan manusia (Tatoeba ber-ID).
 Kunci jawaban: 03/padanan-kalimat-tatoeba.md baris ber-pasangan (ind).
 Metrik: recall/precision token Indonesia (multiset) + cocok-persis.
-Keluaran: hasil/bench-kamus/uji-terjemahan.log
-Pakai: python uji_terjemahan.py"""
+Keluaran: hasil/bench-kamus/uji-terjemahan[-en][-semua].log
+Pakai: python uji_terjemahan.py [--semua]
+  [default] : 8 bahasa historis [th/ja/zh/ko/vi/tl/ms/ru] — komparasi
+              historis tetap apple-to-apple [n=709 terdedupe]
+  --semua   : 12 bahasa [+ km/lo/my/tet dari 'Pasangan korpus-paralel']
+"""
 import io, os, re, sys
 try:
     import sacrebleu
@@ -15,12 +19,18 @@ from collections import Counter
 from terjemahan import terjemahkan
 TARGET = "en" if "--en" in sys.argv else "id"
 TANDA = "(eng)" if TARGET == "en" else "(ind)"
+SEMUA = "--semua" in sys.argv
 
 _ROOT = _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))
 F = os.path.join(_ROOT, "kamus", "03-arti-dan-bukti", "padanan-kalimat-tatoeba.md")
-LOG = os.path.join(_ROOT, "hasil", "bench-kamus", "uji-terjemahan%s.log" % ("" if TARGET == "id" else "-en"))
+LOG = os.path.join(_ROOT, "hasil", "bench-kamus", "uji-terjemahan%s%s.log"
+                   % ("" if TARGET == "id" else "-en", "-semua" if SEMUA else ""))
 KODE = {"Thai": "th", "Japanese": "ja", "Chinese": "zh", "Korean": "ko", "Vietnamese": "vi", "Tagalog": "tl",
-        "Malay": "ms", "Russian": "ru"}
+        "Malay": "ms", "Russian": "ru",
+        "Khmer": "km", "Lao": "lo", "Burmese": "my", "Tetum": "tet"}
+BAHASA_8 = {"th", "ja", "zh", "ko", "vi", "tl", "ms", "ru"}     # filter default
+BAHASA_4 = {"km", "lo", "my", "tet"}                            # hanya --semua
+BOLEH = BAHASA_8 | (BAHASA_4 if SEMUA else set())
 tok = lambda s: Counter(w.lower() for w in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE))
 def bigram(s):
     w = [x.lower() for x in re.findall(r"[^\W\d_]+", s, flags=re.UNICODE)]
@@ -39,19 +49,31 @@ for ln in baris:
         nama = m.group(1)
         kode = KODE.get(nama) or KODE.get(nama.capitalize())
         continue
-    if not ln.startswith("|") or TANDA not in ln or kode in (None, "id", "en"):
+    if not ln.startswith("|"):
         continue
     sel = [c.strip() for c in ln.strip().strip("|").split("|")]
-    if len(sel) >= 5 and sel[0].isdigit():
+    # format lama: | nomor | sumber | rom | (ind) ref | ... [8 bahasa]
+    if TANDA in ln and len(sel) >= 5 and sel[0].isdigit():
+        if kode in (None, "id", "en") or kode not in BOLEH:
+            continue
         kunci_uji = (kode, sel[1])
         if kunci_uji in seen:
             continue
         seen.add(kunci_uji)
         uji.append((kode, sel[1], sel[3]))
-print("pasangan (ind) terbaca: %d" % len(uji), flush=True)
+    # format korpus-paralel [km/lo/my/tet]: | Khmer | sumber | `id` | Indonesia | `id` | jarak |
+    elif SEMUA and len(sel) >= 5 and sel[0] in KODE and KODE[sel[0]] in BAHASA_4:
+        k2 = KODE[sel[0]]
+        kunci_uji = (k2, sel[1])
+        if kunci_uji in seen or not sel[1] or not sel[3]:
+            continue
+        seen.add(kunci_uji)
+        uji.append((k2, sel[1], sel[3]))
+print("pasangan (%s) terbaca: %d [%s]" % (TANDA, len(uji), "12 bhs --semua" if SEMUA else "8 bhs"), flush=True)
 
 keluaran = ["# Uji mesin terjemahan TANPA LLM (rute bank kata) vs terjemahan manusia",
-            "# kunci jawaban: padanan-kalimat-tatoeba.md baris %s · %d pasangan · target=%s" % (TANDA, len(uji), TARGET), ""]
+            "# kunci jawaban: padanan-kalimat-tatoeba.md baris %s · %d pasangan · target=%s · mode=%s"
+            % (TANDA, len(uji), TARGET, "semua-12" if SEMUA else "default-8"), ""]
 per = {}
 per_kal = {}
 tot_r = tot_p = tot_sama = tot_n = tot_bi = 0
