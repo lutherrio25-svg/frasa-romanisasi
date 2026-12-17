@@ -83,6 +83,8 @@ PRONOMINA_ID = {                 # kelas tutup -> padanan Indonesia baku
     "ko": {"나": "saya", "저": "saya", "너": "kamu", "당신": "kamu",
            "그": "dia", "그녀": "dia", "우리": "kita", "저희": "kita",
            "여러분": "semua orang"},
+    "vi": {"tôi": "saya", "bạn": "kamu", "anh ấy": "dia", "cô ấy": "dia",
+           "chúng tôi": "kami", "chúng ta": "kita", "nó": "itu"},
 }
 # Kurasi sense kata lirik paling umum (pengetahuan bahasa, bukan dari baris uji) —
 # menang atas kandidat/kurasi bila keduanya sense-nya salah utk konteks lirik.
@@ -204,6 +206,7 @@ PRONOMINA = {                            # fakta linguistik: penstabil POS konte
     "ja": {"私", "わたし", "僕", "俺", "あなた", "君", "彼", "彼女", "我々", "みんな"},
     "zh": {"我", "你", "您", "他", "她", "它", "我们", "你们", "他们", "大家"},
     "ko": {"나", "저", "너", "당신", "그", "그녀", "우리", "저희", "여러분"},
+    "vi": {"tôi", "bạn", "anh", "cô", "chúng", "nó", "mình", "ta"},
 }
 # Frasa tutup-kelas + kolokasi umum (kurasi tata bahasa generik 2026-12-11 —
 # kata tanya, negasi majemuk, kopula; BUKAN disalin dari baris uji).
@@ -1324,7 +1327,11 @@ def _tag(kode, tokens):
 
 
 def _bersih_kandidat(c):
-    return re.sub(r"\s*\([^)]*\)", "", str(c).split(",")[0]).strip()
+    s = re.sub(r"\s*\([^)]*\)", "", str(c).split(",")[0]).strip()
+    # [audit-3.4] tolak kandidat berisi glosa sampah kamus-luar
+    if re.search(r"&#|&|\.\.|[#@$~^*=<>{}\[\]\\|]", s):
+        return ""
+    return s
 
 
 def _pilih(kode, k, g):
@@ -1479,7 +1486,7 @@ def _artiku(kode, w):
     return ""
 
 
-def _chunk_reorder(slots, target, toks=None, gols=None):
+def _chunk_reorder(slots, target, toks=None, gols=None, imperatif=False):
     """RULE-BASED CHUNK REORDERING utk sumber ja/ko/my -> slot id baku.
     slots = catatan [gol, kata, i_tok_awal, i_tok_akhir] (jejak tokenisasi);
     target = kode bahasa chunk (ja/ko/my). Keluaran = [gol, kata] siap
@@ -1733,7 +1740,7 @@ def _chunk_reorder(slots, target, toks=None, gols=None):
     ada_subjek = any(c.get("role") == "S" for seg in segmen for c in seg)
     # subjek implisit ja/ko/my -> 'saya' utk kalimat baku berpredikat
     if (any(h[0] in ("kata kerja", "kata bantu") for h in keluar)
-            and not ada_subjek
+            and not ada_subjek and not imperatif   # [audit-3.4] perintah/seru
             and not any(h[0] == "kata ganti" for h in keluar)):
         pos = next((n for n, h in enumerate(keluar)
                     if h[0] in ("kata kerja", "kata bantu")), None)
@@ -2629,6 +2636,34 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                 i += cocok[0]
                 continue
             t = toks[i]
+            # [audit-3.1] token murni tanda baca: JANGAN pernah dicari ke
+            # kamus mana pun ['.' -> 'tn.' nyasar ke tengah 100 kalimat ru];
+            # tanda baca akhir sudah ditangani tanda_akhir di atas loop.
+            if not re.search(r"\w", t or ""):
+                i += 1
+                continue
+            # [audit-3.2] ATURAN KHUSUS TAGALOG — dikumpulkan di satu tempat:
+            # ang -> 'si' HANYA utk nama orang kapital [benda mati: dibuang],
+            # ng penanda objek -> dibuang, ng antar-nomina -> 'dari' [D-M],
+            # sa -> 'di/ke'.
+            if kode == "tl":
+                lw = (t or "").lower()
+                nxt = toks[i + 1] if i + 1 < len(toks) else ""
+                if lw in ("ang", "si"):
+                    if nxt[:1].isupper() and nxt[:1].isalpha():
+                        kata.append(("lain", "si"))   # penanda nama orang
+                    i += 1
+                    continue
+                if lw == "ng":
+                    if kata and kata[-1][0] in ("kata benda", "kata ganti",
+                                                "lain", "kata sifat"):
+                        kata.append(("kata depan", "dari"))   # antar-nomina
+                    i += 1
+                    continue
+                if lw == "sa":
+                    kata.append(("kata depan", "di"))
+                    i += 1
+                    continue
             k = _kunci(kode, t)
             dup = False                       # reduplikasi Melayu: gadis-gadis, sama-sama
             if kode in ("ms", "tl") and "-" in k:
@@ -2971,7 +3006,8 @@ def terjemahkan(teks: str, kode: str, target: str = "id") -> str:
                                 apakah_tanya=apakah_tanya)
             _al = [[g, w] + list(_peta[j] if j < len(_peta) and _peta[j] else (0, 0))
                    for j, (g, w) in enumerate(sek)]
-            _hasil = _chunk_reorder(_al, kode, toks, gols)
+            _hasil = _chunk_reorder(_al, kode, toks, gols,
+                                    imperatif=(_tanda_akhir.endswith(("!", "?"))))
             _hasil = _urut_aux(_hasil)   # [BUG4] negasi/auxiliar didepan predikat
             # [BUG2] chunk SUDAH merakit S-P-O-K — susun ulang dgn kaidah id,
             # jangan aturan SOV kode asli dua kali; klausa ber-konjungsi
